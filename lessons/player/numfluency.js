@@ -222,12 +222,18 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:non
 .nf .pgside{width:340px;flex:none;display:flex;flex-direction:column;gap:10px;background:#fff;border:2px solid var(--line);border-radius:14px;padding:14px;overflow:auto}.nf .pgside .go{width:100%}.nf .pgsecs{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}.nf .pgsecs .b{min-height:48px;padding:0 6px}
 .nf .pglast{display:flex;flex-direction:column;gap:6px}.nf .pglast .sup{flex-direction:column;align-items:flex-start;padding:10px 14px;gap:10px}.nf .pglast .spic{zoom:.6}.nf .pglast .sst{font-size:18px}.nf .pglast .secho{font-size:17px}
 .nf .box.sel{outline:4px solid #F6C96A;outline-offset:-2px}
+.nf .fb{padding:64px 24px 24px}.nf .fb>.n{width:54px;height:54px;font-size:26px;left:16px;top:16px}.nf .fb .bf{color:#1C2733}.nf .fb.on{border-color:#2E7D32;background:#F1F8F1}.nf .fb.on .ab i{color:#C62828}
+.nf .ccol{display:flex;flex-direction:column;align-items:center;gap:22px;width:100%;padding:16px}.nf .ctrk{display:flex;gap:10px;align-items:center;justify-content:center}
+.nf .cst,.nf .cgo{width:92px;height:92px;border-radius:50%;background:#1F4E8C;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;font:700 34px Andika,Lexend;flex:none}.nf .cst small,.nf .cgo{font:700 13px Lexend;letter-spacing:.08em;text-transform:uppercase}.nf .cgo{background:none;color:#1F4E8C}
+.nf .ctl{min-width:84px;height:72px;border:2px solid #9DB0C8;border-radius:12px;background:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;font:700 26px Andika,Lexend;padding:0 8px;color:#1C2733;flex:none}.nf .ctl small{font:400 14px Lexend;color:var(--mute)}
+.nf .ctl.now{background:#F6C96A;border-color:#1A1614}.nf .ctl.todo{border-style:dashed;color:#8A9BB3}.nf .ctl.cr{min-width:clamp(140px,9.5vw,190px);height:clamp(132px,17vh,184px);gap:2px;font-size:clamp(26px,3vh,34px)}.nf .ctl.cr b{font:700 clamp(46px,5.6vh,64px)/1.1 Andika,Lexend;color:#8A9BB3}.nf .ctl.cr.on b{color:#C62828}.nf .ctl.cr.now{background:#FFF4DC}
+.nf .cbig{font-size:200px;line-height:1.05;white-space:nowrap;color:#1F4E8C;max-width:100%}.nf .csay{font:400 26px Lexend;color:#38424D;text-align:center}
 .nf .mk1 .bigf{line-height:1.1;white-space:nowrap}
 @media (max-width:1100px){.nf .side{width:330px}.nf .t{min-width:0;padding:0 12px}.nf .t small{display:none}}
 `;
 
   /* ---------------------------------------------------------------- settings (no student data, settings only) */
-  const DEF = { sec: 7, count: 10, answer: 'paper', sound: 'loud', beeps3: true, beepEach: true, rw: true, end: 'boxes', who: 'class', seats: 10, rec: '10x4', ptype: 'across', pcount: 'fit', ptimer: 0, pkey: true, psets: 1, pnod: false, nodHalf: 0 };
+  const DEF = { sec: 7, count: 10, answer: 'paper', sound: 'loud', beeps3: true, beepEach: true, rw: true, end: 'boxes', who: 'class', seats: 10, rec: '10x4', ptype: 'across', pcount: 'fit', ptimer: 0, pkey: true, psets: 1, pnod: false, nodHalf: 0, round: 'one', csteps: 8 };
   let SET = Object.assign({}, DEF);
   try { Object.assign(SET, JSON.parse(localStorage.getItem('awsajNF:set') || '{}')); } catch (e) { }
   const save = () => { try { localStorage.setItem('awsajNF:set', JSON.stringify(SET)); } catch (e) { } };
@@ -436,7 +442,7 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:non
   function side() {
     const n = SET.count, s = SET.sec === 'tap' ? 'tap to go on' : SET.sec + ' seconds each';
     return `<div class="side"><div class="playbox"><div class="gh">${I('play')} Play</div>
-      <button class="big" data-act="play" data-who="class">${I('monitor')}<span><b>Whole class on the board</b><small>${n} problems · ${s} · ${SET.answer === 'say' ? 'say it, around the class' : 'write on the recording paper'}</small></span></button>
+      <button class="big" data-act="play" data-who="class">${I('monitor')}<span><b>Whole class on the board</b><small>${clsLine() || `${n} problems · ${s} · ${SET.answer === 'say' ? 'say it, around the class' : 'write on the recording paper'}`}</small></span></button>
       <button class="big w" data-act="play" data-who="one">${I('user')}<span><b>One student</b><small>${n} problems · says the answer · you tap Right or Wrong</small></span></button>
       <button class="big w" data-tab="set">${I('timer')}<span><b>Settings</b><small>Time, problems, how students answer, sounds</small></span></button></div>
       <div class="printbox"><div class="gh">${I('printer')} Print</div>
@@ -459,7 +465,7 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:non
     return `<div class="body"><div style="flex:1;display:flex;flex-direction:column;min-width:0"><div class="tabs">${T('ladder', 'Skill ladders', 'level by level')}${T('strand', 'By strand', (INDEX ? INDEX.strands.length : 6) + ' strands')}${T('grade', 'By grade', 'PK4 to Grade 5')}</div><div class="tabpanel">${inner}</div></div>
       <div class="side"><div class="card" style="flex:1;display:flex;flex-direction:column;overflow:auto"><div class="kick">Your pick</div><div class="h2" style="margin:4px 0 10px">${picks.length} ${picks.length === 1 ? 'choice' : 'choices'}${picks.length > 1 ? ', mixed' : ''}</div>${yp || '<div class="sub">Tick a level or a skill to add it.</div>'}
       ${picks.length ? '' : '<div class="sub" style="margin-top:4px">Tick to add, tap ✕ to take one out. Up to 6. Problems take turns from each choice.</div>'}<span class="sp"></span>
-      <button class="go" data-act="play" data-who="class" ${picks.length ? '' : 'disabled'}><span>${I('monitor')} Whole class</span><small>${SET.count} problems · ${SET.sec === 'tap' ? 'tap to go on' : SET.sec + ' s each'}</small></button>
+      <button class="go" data-act="play" data-who="class" ${picks.length ? '' : 'disabled'}><span>${I('monitor')} Whole class</span><small>${clsLine() || `${SET.count} problems · ${SET.sec === 'tap' ? 'tap to go on' : SET.sec + ' s each'}`}</small></button>
       <button class="b" style="margin-top:8px;width:100%" data-act="play" data-who="one" ${picks.length ? '' : 'disabled'}>${I('user')} One student</button>
       <div class="lab" style="margin:14px 0 6px;display:flex;align-items:center;gap:8px">${I('printer')} Print these skills</div>
       <div class="pq"><button class="b" data-act="pquick" data-t="across" ${picks.length ? '' : 'disabled'}><b>Mixed</b><small>one page, shuffled</small></button><button class="b" data-act="pquick" data-t="sections" ${picks.length > 1 ? '' : 'disabled'}><b>By section</b><small>A, B, C bands</small></button><button class="b" data-act="pquick" data-t="each" ${picks.length ? '' : 'disabled'}><b>Page each</b><small>one per skill</small></button></div>
@@ -499,21 +505,22 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:non
   function sw(key, b, s) { return `<div class="sw"><div style="flex:1"><b>${b}</b><small>${s}</small></div><button class="tog${SET[key] ? ' on' : ''}" data-tg="${key}" role="switch" aria-checked="${!!SET[key]}" aria-label="${esc(b)}"></button></div>`; }
   function chips() { return picks.map((p, i) => `<span class="chip pl" style="font-size:15px;padding:6px 10px"><span class="n" style="width:26px;height:26px;font-size:14px">${LET[i]}</span>${esc(pickName(p).t)}</span>`).join(''); }
   function setView() {
-    const who = SET.who;
-    const goT = who === 'one' ? `Start: one student, ${SET.count} problems` : `Start: ${SET.count} problems, ${SET.sec === 'tap' ? 'tap to go on' : SET.sec + ' seconds each'}`;
-    const goS = who === 'one' ? 'The student says each answer · you tap Right or Wrong' : (SET.beeps3 ? '3 beeps, then ' : '') + (SET.answer === 'say' ? 'one seat answers each problem' : 'answers as boxes at the end');
+    const who = SET.who, rd = who === 'class' ? SET.round : 'one', b3 = SET.beeps3 ? '3 beeps, then ' : '';
+    const goT = who === 'one' ? `Start: one student, ${SET.count} problems` : rd !== 'one' ? 'Start: ' + clsLine().replace(/ · /g, ', ').toLowerCase() : `Start: ${SET.count} problems, ${SET.sec === 'tap' ? 'tap to go on' : SET.sec + ' seconds each'}`;
+    const goS = who === 'one' ? 'The student says each answer · you tap Right or Wrong' : rd === 'four' ? b3 + '4 problems at once · tap a box to show its answer · four-box paper' : rd === 'chain' ? b3 + 'one step at a time · students write each total on the chain paper · then review' : b3 + (SET.answer === 'say' ? 'one seat answers each problem' : 'answers as boxes at the end');
     return `<div class="body" style="flex-direction:column"><div class="card" style="flex:1;overflow:auto;display:flex;flex-direction:column">
       <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding-bottom:12px;border-bottom:1px solid var(--line)">${I('timer')}<span class="h1">${who === 'one' ? 'One student' : 'Class round'}</span>${chips()}<span class="sp"></span><span class="sub">Saved on this device</span></div>
       <div style="display:flex;gap:40px;margin-top:6px;flex-wrap:wrap">
       <div style="flex:1;min-width:380px"><div class="lab">Who plays</div>${seg('who', [['class', 'Whole class'], ['one', 'One student']])}
-       <div class="lab">Time for each problem</div>${seg('sec', [[3, '3 s'], [5, '5 s'], [7, '7 s'], [10, '10 s'], [15, '15 s'], [20, '20 s'], ['tap', 'Tap']])}
-       <div class="lab">Problems</div>${seg('count', [[10, '10'], [15, '15'], [20, '20']])}
-       ${who === 'class' ? `<div class="lab">How students answer</div>${seg('answer', [['paper', 'Write on the recording paper'], ['say', 'Say it, around the class']])}
+       ${who === 'class' ? `<div class="lab">Round</div>${seg('round', [['one', 'One at a time'], ['four', 'Four boxes'], ['chain', 'Chain']])}` : ''}
+       <div class="lab">${rd === 'chain' ? 'Time for each step' : 'Time for each problem'}</div>${seg('sec', [[3, '3 s'], [5, '5 s'], [7, '7 s'], [10, '10 s'], [15, '15 s'], [20, '20 s'], ['tap', 'Tap']])}
+       ${rd === 'four' ? `<div class="sub" style="margin-top:8px">A set of 4 gets 4 times this: ${SET.sec === 'tap' ? 'no timer' : SET.sec * 4 + ' seconds'}. Two sets, as on the four-box answer sheet.</div>` : rd === 'chain' ? `<div class="lab">Steps in a chain</div>${seg('csteps', [[5, '5'], [8, '8'], [10, '10']])}<div class="sub" style="margin-top:8px">Three chains, as on the chain answer sheet.</div>` : `<div class="lab">Problems</div>${seg('count', [[10, '10'], [15, '15'], [20, '20']])}`}
+       ${who === 'class' && rd === 'one' ? `<div class="lab">How students answer</div>${seg('answer', [['paper', 'Write on the recording paper'], ['say', 'Say it, around the class']])}
        <div class="sub" style="margin-top:8px">Recording paper: answers at the end as boxes. Say it: one seat for each problem, you tap thumbs up or down.</div>
-       ${SET.answer === 'say' ? `<div class="lab">Seats</div>${seg('seats', [[6, '6'], [8, '8'], [10, '10'], [12, '12']])}` : ''}` : `<div class="sub" style="margin-top:12px">The student says the answer out loud. You tap Right or Wrong (or press R, W, S to skip). When time runs out the problem counts as not yet.</div>`}</div>
+       ${SET.answer === 'say' ? `<div class="lab">Seats</div>${seg('seats', [[6, '6'], [8, '8'], [10, '10'], [12, '12']])}` : ''}` : who === 'class' ? `<div class="sub" style="margin-top:8px">Print the answer sheet: Print, Recording paper, More answer sheets (${rd === 'four' ? 'four boxes' : 'chains'}).</div>` : `<div class="sub" style="margin-top:12px">The student says the answer out loud. You tap Right or Wrong (or press R, W, S to skip). When time runs out the problem counts as not yet.</div>`}</div>
       <div style="flex:1;min-width:380px"><div class="lab">Sounds</div>${seg('sound', [['loud', 'Loud'], ['soft', 'Soft'], ['off', 'Off']])}
        ${sw('beeps3', '3 beeps before it starts', 'Beep 3, beep 2, beep 1, then problem 1.')}${sw('beepEach', 'Beep on each new problem', 'A loud beep when the next problem comes.')}${sw('rw', 'Right and Wrong sounds', 'A happy sound for thumbs up, a low sound for thumbs down.')}
-       ${who === 'class' && SET.answer === 'paper' ? `<div class="lab">At the end</div>${seg('end', [['boxes', 'Problems as boxes'], ['all', 'Show every answer']])}` : ''}</div></div>
+       ${who === 'class' && rd === 'one' && SET.answer === 'paper' ? `<div class="lab">At the end</div>${seg('end', [['boxes', 'Problems as boxes'], ['all', 'Show every answer']])}` : ''}</div></div>
       </div><div style="display:flex;gap:12px;margin-top:12px"><button class="b" style="min-height:76px" data-tab="mix">${I('left')} Back</button><button class="go" style="flex:1;min-height:76px" data-act="play" data-who="${who}"><span>${I('play')} ${goT}</span><small>${goS}</small></button></div></div>`;
   }
 
@@ -654,6 +661,7 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
   function startPlay(who) {
     if (!picks.length) return;
     Promise.all(picks.map(p => loadV(p.g))).then(() => {
+      if (who === 'class' && SET.round !== 'one') return startBoard();
       const list = facts(picks, +SET.count);
       if (!list.length) return;
       stopPlay();
@@ -664,6 +672,7 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
     });
   }
   function steps() {
+    if (G.hd) return G.hd();
     return G.list.map((f, i) => { const m = G.marks[i]; // paper rounds have no marks: the problems shown are plain filled numbers (students mark their own paper)
       const cls = i === G.i && !G.end ? 'n now' : m === 'r' ? 'n done' : m === 'w' || m === 't' ? 'n miss' : m === 's' ? 'n off' : i < G.i ? 'n' : 'n todo';
       return `<span class="${cls}">${m === 'r' ? I('check') : i + 1}</span>`; }).join('');
@@ -672,12 +681,12 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
     return `<div class="top"><button class="b" data-act="stop">${I('x')} Stop</button>${TILE(40)}<div class="ttl"><b>${esc(title())}</b><small>${sub}</small></div><span class="sp"></span>
       <div class="steps">${steps()}</div><button class="b" data-act="snd">${I(SET.sound === 'off' ? 'mute' : 'vol')} Sound ${SET.sound === 'off' ? 'off' : 'on'}</button>${G.end ? '' : `<button class="b" data-act="pause">${I(G.paused ? 'play' : 'pause')} ${G.paused ? 'Go on' : 'Pause'}</button>`}</div>`;
   }
-  const subOf = () => G.mode === 'one' ? 'One student · says it out loud' : G.mode === 'say' ? 'Whole class · say it, around the class' : 'Whole class · write the answer on your paper';
+  const subOf = () => G.mode === 'one' ? 'One student · says it out loud' : G.mode === 'say' ? 'Whole class · say it, around the class' : G.mode === 'four' ? 'Whole class · four boxes · work in the same box on your paper' : G.mode === 'chain' ? 'Whole class · chain · write each total on your paper' : 'Whole class · write the answer on your paper';
   function countIn() {
     let k = 3;
-    const draw = () => { root.innerHTML = top(subOf()) + `<div class="stage"><div class="pc"><div style="text-align:center"><div class="sub" style="font-size:28px">Get ready</div><div class="count">${k}</div><div class="sub" style="font-size:22px">${G.mode === 'paper' ? 'Pencils ready. Write each answer in its box.' : G.mode === 'say' ? 'Seat 1 answers first.' : 'Say each answer out loud.'}</div></div></div></div>`; SND.count(); };
+    const draw = () => { root.innerHTML = top(subOf()) + `<div class="stage"><div class="pc"><div style="text-align:center"><div class="sub" style="font-size:28px">Get ready</div><div class="count">${k}</div><div class="sub" style="font-size:22px">${G.mode === 'say' ? 'Seat 1 answers first.' : G.mode === 'one' ? 'Say each answer out loud.' : 'Pencils ready. Write each answer in its box.'}</div></div></div></div>`; SND.count(); };
     draw();
-    G.intv = setInterval(() => { if (!G || G.paused) return; k--; if (k <= 0) { clearInterval(G.intv); G.intv = null; SND.start(); showProblem(true); } else draw(); }, 1000);
+    G.intv = setInterval(() => { if (!G || G.paused) return; k--; if (k <= 0) { clearInterval(G.intv); G.intv = null; SND.start(); (G.draw || showProblem)(true); } else draw(); }, 1000);
     keyFn = e => { if (e.key === 'Escape') stopToPanel(); };
   }
   function fit() {
@@ -709,7 +718,7 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
     if (!manual) runTimer();
   }
   function runTimer() {
-    const dur = SET.sec * 1000; G.left = G.left != null ? G.left : dur; let last = performance.now();
+    const dur = G.dur || SET.sec * 1000; G.left = G.left != null ? G.left : dur; let last = performance.now();
     cancelAnimationFrame(G.raf);
     const tick = now => {
       if (!G) return;
@@ -717,7 +726,7 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
       const bar = root.querySelector('#nfBar'), lt = root.querySelector('#nfLeft');
       if (bar) bar.style.width = Math.max(0, G.left / dur * 100) + '%';
       if (lt) lt.textContent = Math.max(0, Math.ceil(G.left / 1000)) + ' s';
-      if (G.left <= 0) { G.left = null; if (G.mode === 'paper') next(); else mark('t'); return; }
+      if (G.left <= 0) { G.left = null; if (G.onEnd) G.onEnd(); else if (G.mode === 'paper') next(); else mark('t'); return; }
       G.raf = requestAnimationFrame(tick);
     };
     G.raf = requestAnimationFrame(tick);
@@ -732,7 +741,7 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
   function togglePause() {
     if (!G || G.end) return; G.paused = !G.paused;
     if (G.intv) { root.querySelector('.top').outerHTML = top(subOf()); return; }
-    const left = G.left; showProblem(true); G.left = left; if (SET.sec !== 'tap') runTimer();
+    const left = G.left; (G.draw || showProblem)(true); G.left = left; if (SET.sec !== 'tap' && !G.draw) runTimer();
   }
   function finish() {
     G.end = true; cancelAnimationFrame(G.raf); SND.done();
@@ -770,6 +779,103 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
     keyFn = e => { if (e.key === 'Escape') stopToPanel(); };
   }
   function stopToPanel() { stopPlay(); root.classList.remove('full'); root.style.top = headerBottom() + 'px'; render(); }
+
+  /* ---------------------------------------------------------------- board rounds (Tim 18 Dec; catalog S10, S12; mockups print/png/39, 40)
+     Four boxes: 2 sets of 4 problems in a 2 x 2 (one for each sign the picks have), one timer for the set (4 x the seconds),
+     tap a box or press 1 to 4 for its answer. Paper: answer sheet 'recfour'. Chain: 3 chains shown one step at a time
+     (steps from nfpages-b.js, NP.chainFor); students write each running total on 'recchain', then a review shows them. */
+  function clsLine() {
+    const t = SET.sec === 'tap';
+    return SET.round === 'four' ? 'Four boxes · 2 sets · ' + (t ? 'tap to go on' : SET.sec * 4 + ' seconds a set') : SET.round === 'chain' ? 'Chain · 3 chains of ' + SET.csteps + ' steps · ' + (t ? 'tap to go on' : SET.sec + ' seconds a step') : '';
+  }
+  const SIGNS = ['+', '−', '×', '÷'];
+  const sgn = f => f.g || f.p || f.d ? '' : f.f && f.x ? '÷' : (s => s.length === 1 ? s[0] : '')(SIGNS.filter(o => f.t.indexOf(o) >= 0));
+  const fkey = f => f.t + '|' + f.a, si = f => (SIGNS.indexOf(sgn(f)) + 5) % 5;
+  function fourSets() {
+    const all = picks.flatMap(p => pool(p).map(f => Object.assign({ pick: p }, f))), used = new Set(), sets = [];
+    const add = (s, f) => { s.push(f); used.add(fkey(f)); };
+    for (let k = 0; k < 2; k++) {
+      const s = [];
+      SIGNS.forEach(o => { const c = all.filter(f => sgn(f) === o && !used.has(fkey(f))); if (c.length) add(s, c[Math.floor(Math.random() * c.length)]); });
+      facts(picks, 24).forEach(f => s.length < 4 && !used.has(fkey(f)) && add(s, f));
+      while (s.length < 4) s.push(facts(picks, 1)[0]);   // a very small pool: a fact can come twice
+      sets.push(s.sort((a, b) => si(a) - si(b)));
+    }
+    return sets;
+  }
+  function startBoard() {
+    const go = () => {
+      stopPlay();
+      const NP = window.AwsajNFPrint, len = +SET.csteps || 8, all = picks.flatMap(pool), C = [];
+      if (SET.round === 'four') G = { who: 'class', mode: 'four', sets: fourSets(), set: 0, draw: drawFour, fit: fitBoard };
+      else {
+        for (let k = 0; k < 3 && NP && NP.chainFor; k++) { const p = picks[k % picks.length], c = (picks.length > 1 && NP.chainFor(pool(p), len, Math.random)) || NP.chainFor(all, len, Math.random); if (!c) break; C.push(c); }
+        G = { who: 'class', mode: 'chain', chains: C.length === 3 ? C : [], c: 0, draw: drawChain, fit: fitBoard };
+      }
+      G.hd = () => `<span class="chip pl" style="font-size:18px;padding:8px 14px">${G.mode === 'four' ? 'Set ' + (G.set + 1) + ' of 2' : 'Chain ' + (G.c + 1) + ' of 3 · ' + (G.rev ? 'review' : G.k ? 'step ' + G.k + ' of ' + len : 'start')}</span>`;
+      root.classList.add('full'); root.style.top = '0px';
+      boardGo();
+    };
+    Promise.all(picks.map(p => loadV(p.g))).then(() => SET.round === 'chain' ? NPload(go) : go());
+  }
+  function boardGo() {   // a new set or chain: 3 beeps (when on), then its first step
+    const C = G.chains && G.chains[G.c];
+    Object.assign(G, { list: G.mode === 'four' ? G.sets[G.set] : [], k: 0, rev: false, last: null, left: null, up: false, paused: false, dur: 0, onEnd: null });
+    G.shown = (G.mode === 'four' ? G.list : C ? C.steps : []).map(() => false);
+    if (SET.beeps3 && (G.mode === 'four' || C)) countIn(); else G.draw();
+  }
+  const pauseHTML = () => G.paused ? `<div class="paused">${I('pause')} Paused<button class="b pri" data-act="pause">${I('play')} Go on</button></div>` : '';
+  const timing = () => SET.sec !== 'tap' && !G.up && !G.rev;
+  function strip(meta, btns) {
+    return `<div class="tstrip">${I('timer')}${timing() ? `<span class="left" id="nfLeft">${Math.ceil((G.left != null ? G.left : G.dur) / 1000)} s</span><div class="tbar"><i id="nfBar"></i></div>` : ''}<span class="meta" style="${timing() ? '' : 'flex:1;white-space:normal'}">${meta}</span>${btns}</div>`;
+  }
+  function boardKeys(more) {
+    keyFn = e => { const k = e.key.toLowerCase(); if (k === 'escape') return stopToPanel(); if (k === 'p' && timing()) return togglePause(); more(k, e); };
+  }
+  function drawFour(noBeep) {
+    if (!noBeep) SND.next();
+    const S = G.list, last = G.set === 1; G.dur = SET.sec * 4000; G.onEnd = () => { G.up = true; SND.done(); drawFour(true); };
+    const cells = S.map((f, i) => `<button class="box fb${G.shown[i] ? ' on' : ''}${G.last === i ? ' sel' : ''}" data-act="fflip" data-i="${i}"><span class="n">${i + 1}</span><span class="bf fact">${factHTML(f, G.shown[i])}</span></button>`).join('');
+    root.innerHTML = top(subOf()) + `<div class="stage" style="position:relative"><div class="grid" style="grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr">${cells}</div>
+      ${G.last != null && supHTML(S[G.last]) ? `<div class="supbar"><span class="n">${G.last + 1}</span>${supHTML(S[G.last])}</div>` : ''}
+      ${strip(timing() ? SET.sec * 4 + ' seconds for all 4' : (G.up ? '<b>Time is up.</b> ' : '') + 'Tap a box (or press 1 to 4) to show its answer.', `<button class="b" data-act="fall">${I('eye')} Show all</button>${last ? `<button class="b" data-act="again">${I('redo')} New problems</button><button class="b pri" data-act="done">Done</button>` : `<button class="b pri" data-act="fnext">Next set ${I('right')}</button>`}`)}${pauseHTML()}</div>`;
+    fitBoard(); if (timing()) runTimer();
+    boardKeys((k, e) => { if (k >= '1' && k <= '4') root.querySelector(`[data-i="${+k - 1}"]`).click(); else if (k === 'a') root.querySelector('[data-act="fall"]').click(); else if (k === 'enter' || k === 'n' || k === 'arrowright') { const b = root.querySelector('[data-act="fnext"]'); if (b) b.click(); } else if (k === ' ' && timing()) togglePause(); });
+  }
+  const cf = n => n.toLocaleString('en-US');
+  const cop = s => s.op === 'double' ? 'double' : s.op === 'halve' ? 'halve' : s.op + ' ' + cf(s.b);
+  function cnext() {
+    if (!G || G.paused) return; cancelAnimationFrame(G.raf); G.left = null;
+    if (G.k >= G.chains[G.c].steps.length) { G.rev = true; SND.done(); return drawChain(true); }
+    G.k++; drawChain();
+  }
+  function drawChain(noBeep) {
+    const C = G.chains[G.c];
+    if (!C) { root.innerHTML = top(subOf()) + `<div class="stage"><div class="pc"><div class="csay" style="padding:30px">These skills have no whole-number steps for a chain.<br>Pick skills like 7 + 5, 6 × 4, double or half.<br><br><button class="b pri" data-act="stop">${I('left')} Back</button></div></div></div>`; return boardKeys(() => 0); }
+    const len = C.steps.length, k = G.k, more = G.c < 2;
+    if (G.rev) {   // review: each running total, tap to show
+      const tile = j => { const s = C.steps[j]; return `<button class="ctl cr${G.shown[j] ? ' on' : ''}${G.last === j ? ' now' : ''}" data-act="fflip" data-i="${j}"><small>step ${j + 1}</small>${esc(cop(s))}<b>${G.shown[j] ? cf(s.x) : '?'}</b></button>`; };
+      const rows = []; for (let j = 0; j < len; j += 5) rows.push(`<div class="ctrk">${j ? '<span class="cgo">Go on</span>' : `<span class="cst"><small>Start</small>${cf(C.start)}</span>`}${C.steps.slice(j, j + 5).map((_, q) => tile(j + q)).join('')}</div>`);
+      const L = G.last, prev = L ? C.steps[L - 1].x : C.start, s = L != null && C.steps[L];
+      const sf = s && { t: s.op === 'double' ? 'Double ' + cf(prev) : s.op === 'halve' ? 'Half of ' + cf(prev) : cf(prev) + ' ' + s.op + ' ' + cf(s.b), a: cf(s.x) };
+      root.innerHTML = top(subOf()) + `<div class="stage"><div class="pc"><div class="ccol"><div class="csay">Check your chain. Tap a step to show its total.</div>${rows.join('')}</div></div>
+        ${sf && supHTML(sf) ? `<div class="supbar"><span class="n">${L + 1}</span>${supHTML(sf)}</div>` : ''}
+        ${strip('The last total is the answer to circle.', `<button class="b" data-act="fone" ${G.shown.every(x => x) ? 'disabled' : ''}>${I('eye')} Show next</button><button class="b" data-act="fall">${I('eye')} Show all</button><button class="b" data-act="fhide">Hide all</button>${more ? `<button class="b pri" data-act="fnext">Next chain ${I('right')}</button>` : `<button class="b" data-act="again">${I('redo')} New chains</button><button class="b pri" data-act="done">Done</button>`}`)}</div>`;
+      return boardKeys(k => { if (/^[0-9]$/.test(k)) { const b = root.querySelector(`[data-i="${(+k + 9) % 10}"]`); if (b) b.click(); } else if (k === ' ' || k === 'enter' || k === 'arrowright') root.querySelector('[data-act="fone"]').click(); else if (k === 'a') root.querySelector('[data-act="fall"]').click(); else if (k === 'n' && more) root.querySelector('[data-act="fnext"]').click(); });
+    }
+    if (!noBeep) SND.next();
+    G.dur = SET.sec * 1000; G.onEnd = cnext;
+    const trk = `<div class="ctrk"><span class="cst"><small>Start</small>${cf(C.start)}</span>${C.steps.map((x, j) => `<span class="ctl${j + 1 === k ? ' now' : j >= k ? ' todo' : ''}"><small>step ${j + 1}</small>${j < k ? esc(cop(x)) : '?'}</span>`).join('')}</div>`;
+    root.innerHTML = top(subOf()) + `<div class="stage" style="position:relative"><div class="pc"><div class="ccol">${trk}<div class="cbig fact">${k ? esc(cop(C.steps[k - 1])) : 'Start with ' + cf(C.start)}</div>
+      <div class="csay">${k ? 'Keep the total in your head. Write it in step box ' + k + '.' : 'Write ' + cf(C.start) + ' in the START circle.'}</div></div></div>
+      ${strip(timing() ? SET.sec + ' seconds a step' : 'Tap Next step when the class is ready.', `<button class="b" data-act="crev">Review steps</button><button class="go" style="width:auto;min-height:56px;padding:4px 22px" data-act="cnext"><span>${k < len ? 'Next step' : 'Review'} ${I('right')}</span><small>or press Space</small></button>`)}${pauseHTML()}</div>`;
+    fitBoard(); if (timing()) runTimer();
+    boardKeys(k => { if (k === ' ' || k === 'enter' || k === 'arrowright' || k === 'n') cnext(); });
+  }
+  function fitBoard() {   // the biggest font that fits each box
+    root.querySelectorAll('.fb .bf, .cbig').forEach(e => { const b = e.parentNode, cb = e.classList.contains('cbig'); let fs = Math.min(cb ? b.parentNode.clientHeight * 0.42 : b.clientHeight * 0.5, cb ? 220 : 130); e.style.fontSize = fs + 'px';
+      for (let i = 0; i < 40 && (e.scrollWidth > b.clientWidth - (cb ? 40 : 64) || (!cb && e.scrollHeight > b.clientHeight - 70)); i++) { fs *= 0.92; e.style.fontSize = fs + 'px'; } });
+  }
 
   /* ---------------------------------------------------------------- sheet codes (Tim 18 Dec: the code holds the whole sheet)
      NF-<4-digit seed>-<letters>[-set]. The letters carry the page type, problems, timer, twin sets and the picks, so the
@@ -1071,6 +1177,7 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
     // in play
     if (a === 'stop') return stopToPanel();
     if (a === 'pause') return togglePause();
+    if (a === 'snd' && G && G.draw && !G.intv) { SET.sound = SET.sound === 'off' ? 'loud' : 'off'; save(); return G.draw(true); }
     if (a === 'snd') { SET.sound = SET.sound === 'off' ? 'loud' : 'off'; save(); const t = root.querySelector('.top'); if (t) t.outerHTML = top(G.end ? (G.mode === 'paper' ? 'Time is up · mark your paper' : 'Finished') : subOf()); return; }
     if (a === 'mark') return mark(d.m);
     if (a === 'next') return next();
@@ -1080,6 +1187,13 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
     if (a === 'hideall') { G.shown = G.list.map(() => false); G.last = null; return boxes(); }
     if (a === 'shownext') { const i = G.shown.indexOf(false); if (i >= 0) { G.shown[i] = true; G.last = i; } return boxes(); }
     if (a === 'score') { b.textContent = 'Hands up: ' + G.list.length + ' right? ' + (G.list.length - 1) + '? ' + (G.list.length - 2) + '?…'; return; }
+    if (a === 'fflip') { const i = +d.i; G.shown[i] = !G.shown[i]; G.last = G.shown[i] ? i : null; return G.draw(true); }
+    if (a === 'fall') { G.shown = G.shown.map(() => true); G.last = null; return G.draw(true); }
+    if (a === 'fhide') { G.shown = G.shown.map(() => false); G.last = null; return G.draw(true); }
+    if (a === 'fone') { const i = G.shown.indexOf(false); if (i >= 0) { G.shown[i] = true; G.last = i; } return G.draw(true); }
+    if (a === 'fnext') { if (G.mode === 'four') G.set++; else G.c++; return boardGo(); }
+    if (a === 'cnext') return cnext();
+    if (a === 'crev') { cancelAnimationFrame(G.raf); G.left = null; G.rev = true; return G.draw(true); }
     if (a === 'again') { const who = G.who; return startPlay(who); }
     if (a === 'levelup') { const p = picks[0]; picks = [{ g: p.g, k: 'L', id: p.id + 1 }]; return stopToPanel(); }
     if (a === 'done') return stopToPanel();
@@ -1091,7 +1205,7 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
     if (keyFn && root.classList.contains('full')) { e.preventDefault(); e.stopImmediatePropagation(); keyFn(e); return; }
     if (e.key === 'Escape') { e.stopImmediatePropagation(); close(); }
   }, true);
-  window.addEventListener('resize', () => { if (isOpen() && !root.classList.contains('full')) root.style.top = headerBottom() + 'px'; if (G && !G.end) fit(); });
+  window.addEventListener('resize', () => { if (isOpen() && !root.classList.contains('full')) root.style.top = headerBottom() + 'px'; if (G && G.fit) G.fit(); else if (G && !G.end) fit(); });
 
   /* ---------------------------------------------------------------- the header button */
   let bound = false;

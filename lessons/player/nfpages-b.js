@@ -185,6 +185,7 @@
     return null;
   }
   function chainFor(facts, len, r) { const S = stepsOf(facts); if (!hasSteps(S)) return null; return chain(S, len, r, false) || chain(S, len, r, true); }
+  NP.chainFor = chainFor;   // the board's chain round (numfluency.js) uses the same steps as the paper
   const opText = s => s.op === 'double' ? 'double' : s.op === 'halve' ? 'halve' : s.op + ' ' + fmt(s.b);
   const stepT = (v, s) => s.op === 'double' ? 'Double ' + fmt(v) + ' = □' : s.op === 'halve' ? 'Half of ' + fmt(v) + ' = □' : fmt(v) + ' ' + s.op + ' ' + fmt(s.b) + ' = □';
   function opsLine(steps) {
