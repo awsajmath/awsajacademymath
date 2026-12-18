@@ -1,4 +1,4 @@
-"""Round 5 (18 Dec) rules of the Fractions strand: Tiny checks, circle the shape, shade it, circle all, lettered picks,
+"""Round 5 (18 Dec) and round 6 (r3: word problems) rules of the Fractions strand: Tiny checks, circle the shape, shade it, circle all, lettered picks,
 rows and columns, scaling (lessons/regen/strands/fractions.js, section ROUND 5), written into fractions_rules.json.
 
 As multdiv_rules_build4.py: each rule goes to the front of "rules" (first match wins) with a lookahead on the old
@@ -18,7 +18,7 @@ import fractions_params as fp  # noqa: E402
 RULES = [
     {"type": "fractions_claim", "grades": "G1 G2 G3 G4 G5", "note": "round 5: one claim said by Tiny or a name (True or False, Yes or No, Agree)",
      "pattern": fp.CLAIM_PATTERN},
-] + fp.ROUND5_RULES
+] + fp.ROUND5_RULES + fp.ROUND6_RULES
 
 # lesson problems a round 5 rule matches but the type cannot make at the lesson's own level: left not yet
 SKIP = fp.ROUND5_SKIP
@@ -27,7 +27,7 @@ SKIP = fp.ROUND5_SKIP
 def main():
     p = HERE / "fractions_rules.json"
     d = json.loads(p.read_text())
-    d["rules"] = [r for r in d["rules"] if "round 5" not in r.get("note", "")]
+    d["rules"] = [r for r in d["rules"] if "round 5" not in r.get("note", "") and "round 6" not in r.get("note", "")]
     old = d["not_yet"]
     if old.startswith("(?#skip5)"):
         old = old[old.index("(?#endskip5)|") + len("(?#endskip5)|"):]

@@ -598,6 +598,19 @@ function tinyStatement(x, prompt) {
     m = /^([\d,]+) (\+|−) ([\d,]+)$/.exec(x); const a = n(m[1]), b = n(m[3]);
     return { truth: m[2] === '+' ? a % 10 + b % 10 >= 10 : a % 10 < b % 10, score: [nd(a) - 2] };
   }
+  if ((m = /^Double (\d+) is ([\d,]+)\.$/.exec(x))) {
+    const d = 2 * +m[1];
+    return { truth: n(m[2]) === d, score: [d <= 4 ? 0 : d <= 10 ? 1 : 2] };
+  }
+  if ((m = /^(1|10) (more|less) than ([\d,]+) is ([\d,]+)\.$/.exec(x))) {
+    const d = +m[1], a = n(m[3]), v = m[2] === 'more' ? a + d : a - d;
+    return { truth: n(m[4]) === v, score: [d === 1 ? 0 : Math.floor(a / 100) !== Math.floor(v / 100) ? 2 : 1] };
+  }
+  if ((m = /^(\d) \+ (\d) = (\d+), so ([\d,]+) \+ ([\d,]+) = ([\d,]+)\.$/.exec(x))) {
+    const A = n(m[4]), B = n(m[5]);
+    H0.ok(+m[1] + +m[2] === +m[3] && A % 10 === +m[1] % 10 && B % 10 === +m[2] % 10 || A === +m[1] * 10 && B === +m[2] * 10 || A === +m[1] * 100 && B === +m[2] * 100, 'addsub_tiny: the known fact is true and leads to the sum');
+    return { truth: A + B === n(m[6]), score: [A % 100 === 0 && B % 100 === 0 ? 2 : A % 10 === 0 && B % 10 === 0 ? 0 : 1] };
+  }
   if ((m = /^Do they make ([\d,]+)\?/.exec(prompt))) {
     const N = n(m[1]), s = /^([\d,]+) \+ ([\d,]+)$/.exec(x), a = n(s[1]), b = n(s[2]);
     return { truth: a + b === N, score: [N === 10 ? 0 : N === 100 ? (a % 10 === 0 ? 1 : 2) : 3] };
@@ -616,11 +629,27 @@ function tinyStatement(x, prompt) {
     const k = D >= 4 ? 4 : D === 3 ? 3 : /= 10 \+ \d+$/.test(x) && n(m[1]) < 10 ? 1 : Math.max(n(m[1]), n(m[4])) <= 20 ? 0 : 2;
     return { truth: L === R2, score: [k] };
   }
+  if ((m = /^Round to the nearest ([\d,]+)\./.exec(prompt))) {
+    const U = n(m[1]), rnd = (x) => Math.round(x / U) * U;
+    let q = /^([\d,]+) (\+|−) ([\d,]+) is about ([\d,]+)\.$/.exec(x);
+    if (q) return { truth: calc(rnd(n(q[1])), q[2], rnd(n(q[3]))) === n(q[4]), score: [nd(n(q[1]))] };
+    q = /^([\d,]+) (\+|−) ([\d,]+) = ([\d,]+)\. So \4 is a good estimate for ([\d,]+) \2 ([\d,]+)\.$/.exec(x);
+    H0.ok(calc(n(q[1]), q[2], n(q[3])) === n(q[4]), 'addsub_tiny: the shown estimate is worked right');
+    return { truth: n(q[1]) === rnd(n(q[5])) && n(q[3]) === rnd(n(q[6])), score: [nd(n(q[5]))] };
+  }
+  if (/^(?:Check with|Estimate to check)/.test(prompt)) {
+    m = /^([\d,]+) (\+|−) ([\d,]+) = ([\d,]+)$/.exec(x); const c = calc(n(m[1]), m[2], n(m[3])), claim = n(m[4]);
+    if (/^Check with/.test(prompt)) H0.ok(prompt.startsWith('Check with ' + (m[2] === '+' ? 'subtraction' : 'addition')), 'addsub_tiny: the check is the inverse');
+    else H0.ok(claim === c || Math.abs(claim - c) >= 0.25 * c, 'addsub_tiny: a wrong claim is far from the estimate');
+    return { truth: claim === c, score: [nd(n(m[1]))] };
+  }
   m = /^([\d,]+) (\+|−) ([\d,]+) = ([\d,]+)$/.exec(x);
   const a = n(m[1]), b = n(m[3]), c = calc(a, m[2], b), top = Math.max(a, c);
-  return { truth: c === n(m[4]), score: [b >= 10 && top > 20 ? 9 : top <= 10 ? 0 : top <= 20 && nd(a) <= 2 && a <= 20 ? 1 : nd(a)] };
+  return { truth: c === n(m[4]), score: [b >= 10 && top > 20 ? 9 + nd(a) : top <= 10 ? 0 : top <= 20 && nd(a) <= 2 && a <= 20 ? 1 : nd(a)] };
 }
+let H0 = null;
 S.addsub_tiny = function (p, H) {
+  H0 = H;
   const c = p.choices, items = c.items;
   H.ok(JSON.stringify(items) === '["True","False"]' || JSON.stringify(items) === '["Yes","No"]', 'addsub_tiny: True / False or Yes / No');
   H.ok(/Circle True or False\.|Circle Yes or No/.test(p.prompt), 'addsub_tiny: the prompt says what to circle');
@@ -650,7 +679,10 @@ Object.assign(module.exports.params, {
     { kind: 'eq', lines: 2, op: '+', grades: ['G2'] }, { kind: 'eq', lines: 2, op: '−', grades: ['G2'] }, { kind: 'eq', lines: 2, grades: ['G1'] },
     { kind: 'exch', lines: 2, op: '+', grades: ['G1'] }, { kind: 'make', lines: 4, grades: ['G2'] },
     { kind: 'story', op: '−', who: 'tiny', grades: ['K'] }, { kind: 'story', op: '−', who: 'name', grades: ['K'] }, { kind: 'story', op: '+', who: 'tiny', ask: 'yesno', grades: ['K'] },
-    { kind: 'parts', who: 'tiny', ask: 'yesno', grades: ['K'] }, { kind: 'parts', pform: 'other', who: 'none', grades: ['K'] }]
+    { kind: 'parts', who: 'tiny', ask: 'yesno', grades: ['K'] }, { kind: 'parts', pform: 'other', who: 'none', grades: ['K'] },
+    { kind: 'dbl', who: 'tiny', grades: ['K', 'G1'] }, { kind: 'ml10', who: 'name', ask: 'yesno', grades: ['G1', 'G2'] }, { kind: 'ml10', op: '−', who: 'tiny', ask: 'yesno', grades: ['G1'] },
+    { kind: 'so', who: 'name', ask: 'yesno', grades: ['G1', 'G2'] }, { kind: 'calc', check: 'inv', who: 'name', ask: 'yesno', grades: ['G2', 'G3'] },
+    { kind: 'calc', check: 'inv', op: '−', who: 'none', ask: 'yesno', grades: ['G2'] }, { kind: 'calc', check: 'est', who: 'name', ask: 'yesno', grades: ['G2', 'G3', 'G4'] }, { kind: 'calc', who: 'name', op: '−', ask: 'tf', grades: ['G4'] }, { kind: 'about', who: 'none', grades: ['G4'] }, { kind: 'about', form: 'good', op: '−', who: 'none', grades: ['G3', 'G4'] }]
 });
 module.exports.pages.push([[{ type: 'addsub_tiny', params: { grade: 'G1', kind: 'two', who: 'none' } }], { count: 8, level: 'mixed' }]);
 
@@ -792,3 +824,238 @@ S.addsub_machine = function (p, H) {
 module.exports.leak = Object.assign(module.exports.leak || {}, { addsub_machine: () => false });
 Object.assign(module.exports.params, { addsub_machine: [{ form: 'out' }, { form: 'in' }, { form: 'steps' }, { form: 'out', op: '−' }, { form: 'in', op: '−' }, { form: 'steps', op: '−' }] });
 module.exports.pages.push([[{ type: 'addsub_machine', params: { grade: 'G2', form: 'out' } }, { type: 'addsub_machine', params: { grade: 'G2', form: 'in' } }], { count: 6, level: 'mixed' }]);
+
+// ------------------------------------------------------------ round 3 (regen-80, r3-as): fill in the frame
+S.addsub_fill = function (p, H) {
+  const P = p.prompt, F = p.frame, pic = p.picture || '';
+  const T = (pic.match(/<text[^>]*>[^<]*<\/text>/g) || []).map((x) => />([^<]*)</.exec(x)[1]);
+  let m;
+  if ((m = /^(?:Find|What is) ([\d,]+) (more|less) than ([\d,]+)[.?]$/.exec(P))) {
+    const A = n(m[1]), B = n(m[3]), c = m[2] === 'more' ? B + A : B - A;
+    H.ok(F === '[]' && c > 0, 'addsub_fill: one box, a positive answer');
+    return { answer: [c.toLocaleString('en-US')], score: [nd(Math.max(B, c))] };
+  }
+  if (/^Swap the parts\. Complete\.$/.test(P)) {
+    m = /^(\d+) \+ (\d+) = \[\]$/.exec(F); const b = +m[1], a = +m[2];
+    H.ok(/data-tool="1"/.test(pic) && T.includes(a + ' + ' + b + ' = ' + (a + b)), 'addsub_fill swap: the picture gives the fact with the parts the other way');
+    H.ok(H.countFill(pic, RED) === a && H.countFill(pic, YEL) === b, 'addsub_fill swap: the counters show the parts');
+    const w = a + b; return { answer: [String(w)], score: [w <= 4 ? 0 : w <= 5 ? 1 : w <= 10 ? 2 : 3] };
+  }
+  if (/^Find the difference\.$/.test(P)) {
+    m = /^The difference between (\d+) and (\d+) is \[\]\.\n(\d+) − (\d+) = \[\]$/.exec(F);
+    H.ok(m && m[1] === m[3] && m[2] === m[4] && +m[1] > +m[2], 'addsub_fill diff: the same two numbers, bigger first');
+    const a = +m[1], d = a - +m[2]; return { answer: [String(d), String(d)], score: [a <= 5 ? 0 : a <= 10 ? 1 : 2] };
+  }
+  if ((m = /^(?:Count the jumps from (\d+) to (\d+)\.|Draw the jumps from (\d+) back to (\d+)\. Count them\.) Complete\.$/.exec(P))) {
+    const a = +(m[1] || m[3]), b = +(m[2] || m[4]), d = a - b, hops = (pic.match(/data-part="hop"/g) || []).length;
+    H.ok(F === a + ' − [] = ' + b, 'addsub_fill jumps: the frame matches the words');
+    H.ok(m[1] ? hops === d : hops === 0, 'addsub_fill jumps: the hops to count are drawn (none when the student draws them)');
+    if (m[3]) H.ok((p.meta.keyPicture.match(/data-part="hop"/g) || []).length === d, 'addsub_fill jumps: the key shows the jumps');
+    return { answer: [String(d)], score: [a <= 5 ? 0 : a <= 10 ? 1 : 2] };
+  }
+  if (/^Find the missing number\. Make both sides the same\.$/.test(P)) {
+    m = /^(\d+) \+ (\d+) = (\d+) \+ \[\]$/.exec(F); const s0 = +m[1] + +m[2], d = s0 - +m[3];
+    H.ok(d > 0, 'addsub_fill sides: a positive missing number');
+    return { answer: [String(d)], score: [s0 <= 10 ? 0 : s0 <= 20 ? 1 : 2] };
+  }
+  if (/^Complete the sentences\.$/.test(P)) {
+    const ls = F.split('\n'), out = [], ks = [];
+    for (const l of ls) {
+      m = /^(1|10|100) (more|less) than (?:([\d,]+) is \[\]|\[\] is ([\d,]+))$/.exec(l); const d = +m[1], sg = m[2] === 'more' ? 1 : -1;
+      const x = m[3] ? n(m[3]) + sg * d : n(m[4]) - sg * d; out.push(H.fmt(x));
+      const pair = [x, m[3] ? n(m[3]) : n(m[4])];
+      ks.push(d === 1 ? 0 : d === 100 ? 3 : Math.floor(pair[0] / 100) !== Math.floor(pair[1] / 100) ? 2 : 1);
+    }
+    return { answer: out, score: [Math.max(...ks)] };
+  }
+  if ((m = /^Find ([\d,]+) \+ (\d)\.$/.exec(P))) {
+    const a = n(m[1]), b = +m[2], need = 10 - a % 10, T2 = a + need;
+    H.ok(F === m[1] + ' + [] = []\n[] + [] = []' && b > need, 'addsub_fill bridge: the frame, and the number crosses the next 10');
+    return { answer: [String(need), H.fmt(T2), H.fmt(T2), String(b - need), H.fmt(a + b)], score: [a < 10 ? 0 : a < 100 ? 1 : 2] };
+  }
+  const U = ['ones', 'tens', 'hundreds', 'thousands'], U1 = ['one', 'ten', 'hundred', 'thousand'], ui = (w) => Math.max(U.indexOf(w), U1.indexOf(w));
+  if ((m = /^How many (\w+) make (\d) (\w+)\?$/.exec(P)) || (m = /^(?:)/.exec('') && null)) {
+    const sm = ui(m[1]), bg = ui(m[3]); H.ok(bg === sm + 1 && F === '[] ' + m[1], 'addsub_fill unit: the next unit up');
+    return { answer: [H.fmt(+m[2] * 10)], score: [sm, sm === 0 && +m[2] >= 3 ? 1 : 0] };
+  }
+  if ((m = /^(\d) (\w+) = \[\] (\w+)$/.exec(F))) {
+    const bg = ui(m[2]), sm = ui(m[3]); H.ok(bg === sm + 1, 'addsub_fill unit: the next unit up');
+    return { answer: [H.fmt(+m[1] * 10)], score: [sm, sm === 0 && +m[1] >= 3 ? 1 : 0] };
+  }
+  if ((m = /^([\d,]+) = \[\] (tens|hundreds)$/.exec(F))) {
+    const v = n(m[1]), u = m[2] === 'tens' ? 10 : 100; H.ok(v % u === 0, 'addsub_fill unit: a whole number of ' + m[2]);
+    return { answer: [H.fmt(v / u)], score: [u === 100 ? 2 : v < 100 ? 0 : 1] };
+  }
+  if ((m = /^([\d,]+) has \[\] (\w+)$/.exec(F)) || (m = /^Write how many (\w+) are in ([\d,]+)\.$/.exec(P))) {
+    const num = /^\d/.test(m[1]) ? n(m[1]) : n(m[2]), place = ui(/^\d/.test(m[1]) ? m[2] : m[1]);
+    if (pic) H.ok(H.readBlocks(pic) === num, 'addsub_fill has: the blocks show the number');
+    return { answer: [String(Math.floor(num / 10 ** place) % 10)], score: [num < 20 ? 0 : String(num).length - 1] };
+  }
+  if ((m = /^(\d+) (\w+) (?:is 1 (\w+) and \[\] \w+|= \[\] (\w+) (?:and|\+) \[\] \w+)$/.exec(F))) {
+    const N = +m[1], sm = ui(m[2]), bg = ui(m[3] || m[4]); H.ok(bg === sm + 1 && N > 10 && N < 20, 'addsub_fill regroup: 10 of one unit make the next');
+    return { answer: m[3] ? [String(N - 10)] : ['1', String(N - 10)], score: [sm] };
+  }
+  if ((m = /^Count (back|on|)(?: ?in (tens|hundreds|10s|100s))?(?: from (\d+))?(?:\.|: ([\d, ]+)\. Circle the next number\.)$/.exec(P))) {
+    const nums = (m[4] ? m[4] : F.replace(', []', '')).split(', ').map(n), st = nums[1] - nums[0], nx = nums[2] + st;
+    H.ok(nums.length === 3 && nums[2] - nums[1] === st && Math.abs(st) === ({ tens: 10, '10s': 10, hundreds: 100, '100s': 100 }[m[2]] || 1) && (m[1] === 'back') === (st < 0) && (m[1] || m[2]), 'addsub_fill seq: the numbers count by the step');
+    if (m[3]) H.ok(+m[3] === nums[0], 'addsub_fill seq: counts on from the first number');
+    const a = Math.abs(st), top = Math.max(...nums, nx), k = a === 1 ? (top <= 5 ? 0 : top <= 10 ? 1 : 2) : a === 100 ? 5 : Math.floor(nums[2] / 100) !== Math.floor(nx / 100) ? 4 : 3;
+    if (p.choices) { const right = p.choices.items.indexOf(H.fmt(nx)); H.ok(right >= 0 && new Set(p.choices.items).size === 3, 'addsub_fill seq: three different numbers, one right'); return { right, answer: [H.fmt(nx)], score: [k] }; }
+    return { answer: [H.fmt(nx)], score: [k] };
+  }
+  throw new Error('addsub_fill: unknown form ' + P + ' | ' + F);
+};
+module.exports.leak = Object.assign(module.exports.leak || {}, {
+  // swap: the given fact is the tool in the picture (data-tool), its whole is the answer by design; everything else is checked
+  addsub_fill(p, text, H) {
+    const t = [p.story, p.prompt, p.frame.replace(/\[\]/g, ' '), p.picture.replace(/<text[^>]*data-(?:tool|scale)="1"[^>]*>[^<]*<\/text>/g, '').replace(/<[^>]+>/g, ' ')].join(' ');
+    const toks = (t.match(/\d[\d,]*/g) || []).map((x) => x.replace(/,/g, ''));
+    if (p.leak === 'joined') return t.replace(/\s+/g, ' ').indexOf(p.answer) >= 0;
+    return p.answerParts.some((x) => toks.includes(x.replace(/,/g, '')));
+  }
+});
+Object.assign(module.exports.params, {
+  addsub_fill: [{ form: 'swap', grades: ['K', 'G1'] }, { form: 'diff', grades: ['K', 'G1'] }, { form: 'jumps', grades: ['K', 'G1'] }, { form: 'jumps', draw: 1, grades: ['K'] },
+    { form: 'sides', grades: ['K', 'G1', 'G2'] }, { form: 'more10', grades: ['K', 'G1', 'G2'] }, { form: 'more10', lines: 4, grades: ['G1'] }, { form: 'bridge', grades: ['G1', 'G2'] },
+    { form: 'unit', ask: 'how', grades: ['G3'] }, { form: 'unit', ask: 'eq', grades: ['G1', 'G3', 'G4'] }, { form: 'unit', ask: 'num', grades: ['G2'] },
+    { form: 'has', place: 'tens', grades: ['G2'] }, { form: 'has', place: 'tens', pic: 1, grades: ['G2'] }, { form: 'has', place: 'hundreds', pic: 1, grades: ['G2'] }, { form: 'has', place: 'ones', ask: 'write', grades: ['G1'] },
+    { form: 'regroup', ask: 'and', grades: ['G3'] }, { form: 'regroup', ask: 'two', grades: ['G1', 'G4'] }, { form: 'regroup', ask: 'plus', grades: ['G2'] },
+    { form: 'seq', grades: ['K', 'G2'] }, { form: 'seq', dir: 'on', grades: ['K'] }, { form: 'seq', dir: 'on', circle: 1, grades: ['G2'] }]
+});
+module.exports.pages.push([[{ type: 'addsub_fill', params: { grade: 'G1', form: 'bridge' } }, { type: 'addsub_fill', params: { grade: 'G1', form: 'more10' } }], { count: 6, level: 'mixed' }]);
+
+// circle all: 4 lettered cards, the letters of the right ones on a line (as multdiv_circlex)
+S.addsub_circleall = function (p, H) {
+  const pr = p.prompt, lines = p.frame.split('\n'), cards = lines.map((l, i) => { const m = /^([a-d])\) (.*)$/.exec(l); H.ok(m && m[1] === 'abcd'[i], 'addsub_circleall: lettered cards'); return m[2]; });
+  H.ok(/ Write the letters\.$/.test(pr) && cards.length === 4, 'addsub_circleall: 4 cards, asks for letters');
+  const ev = (s) => { const t = s.split(' '); let v = n(t[0]); for (let i = 1; i < t.length; i += 2) v = calc(v, t[i], n(t[i + 1])); return v; };
+  const ex = (a, b, op) => { let c = 0, k = 0; while (a > 0 || b > 0) { const x = a % 10, y = b % 10; if (op === '+' ? x + y + k >= 10 : x - k < y) { c++; k = 1; } else k = 0; a = Math.floor(a / 10); b = Math.floor(b / 10); } return c; };
+  let m, test, score;
+  const D = Math.max(...cards.map((c) => String(n(c.split(' ')[0])).length));
+  if (/cross a 10\./.test(pr)) test = (c) => { const [a, op, b] = c.split(' '); return op === '+' ? n(a) % 10 + n(b) >= 10 : n(a) % 10 < n(b); };
+  else if (/cross a hundred\./.test(pr)) test = (c) => { const [a, op, b] = c.split(' '); const t = Math.floor(n(a) / 10) % 10; return op === '+' ? t + n(b) / 10 >= 10 : t < n(b) / 10; };
+  else if (/need no exchange\./.test(pr)) test = (c) => { const [a, op, b] = c.split(' '); return ex(n(a), n(b), op) === 0; };
+  else if (/only the tens digit changes\./.test(pr)) test = (c) => { const [a, , b] = c.split(' '), x = n(a), s = x + n(b); const ch = []; for (let i = 0; i <= 6; i++) if (Math.floor(x / 10 ** i) % 10 !== Math.floor(s / 10 ** i) % 10) ch.push(i); return ch.length === 1 && ch[0] === 1; };
+  else if (/that are true\./.test(pr)) test = (c) => { const [l, r] = c.split(' = '); return ev(l) === n(r); };
+  else if ((m = /make ([\d,]+)\./.exec(pr))) { const N = n(m[1]); test = (c) => ev(c) === N; score = [N <= 10 ? 1 : N <= 20 ? 2 : 3]; }
+  else if ((m = /equal to ([\d,]+)\./.exec(pr))) { const N = n(m[1]); test = (c) => ev(c) === N; score = [N >= 100 ? 4 : cards[0].split(' + ').length === 3 ? 3 : 2]; }
+  else if ((m = /(sums|differences) that are (greater|less) than ([\d,]+)\./.exec(pr))) { const N = n(m[3]); H.ok(cards.every((c) => c.includes(m[1] === 'sums' ? ' + ' : ' − ')), 'addsub_circleall: sums or differences as asked'); test = (c) => (m[2] === 'less' ? ev(c) < N : ev(c) > N); score = [String(N).length]; }
+  else if ((m = /greater than ([\d,]+ [+−] [\d,]+)\./.exec(pr))) { const B = ev(m[1]); test = (c) => ev(c) > B; score = [String(n(m[1].split(' ')[0])).length]; }
+  else throw new Error('addsub_circleall: unknown ' + pr);
+  const right = []; cards.forEach((c, i) => { if (test(c)) right.push('abcd'[i]); });
+  H.ok(right.length >= 2 && right.length <= 3, 'addsub_circleall: 2 or 3 right, the rest wrong');
+  const want = right.join(',');
+  const value = (a) => String(a).replace(/ and /g, ', ').split(', ').map((x) => x.trim()).sort().join(',') === want;
+  return { answer: [right.join(', ')], value, score: score || [D] };
+};
+Object.assign(module.exports.params, {
+  addsub_circleall: [{ kind: 'cross10', op: '+', right: 3, grades: ['G2'] }, { kind: 'cross10', op: '−', right: 3, grades: ['G2'] }, { kind: 'cross100', op: '−', grades: ['G2'] },
+    { kind: 'noexch', op: '−', grades: ['G2'] }, { kind: 'tensonly', grades: ['G2'] }, { kind: 'true', grades: ['G2'] }, { kind: 'make', right: 3, grades: ['G1'] },
+    { kind: 'eq', right: 3, grades: ['G2'] }, { kind: 'gt', grades: ['G4'] }, { kind: 'gt', op: '−', dir: 'less', grades: ['G4'] }, { kind: 'cmp', grades: ['G4'] }, { kind: 'cmp', op: '−', right: 3, grades: ['G4'] }]
+});
+module.exports.pages.push([[{ type: 'addsub_circleall', params: { grade: 'G2', kind: 'cross10', op: '+', right: 3 } }], { count: 6, level: 'mixed' }]);
+
+// ---- addsub_wp2 (two-step word problems): reads the story and the question, works both steps, fills the frame's boxes
+S.addsub_wp2 = function (p, H) {
+  const st = p.story || p.prompt.replace(/ Find the difference between the numbers\.$/, ''), q = p.prompt, f = p.frame, nums = (st.match(/\d[\d,]*/g) || []).map(n);
+  H.ok(/\?$|\.$/.test(q), 'addsub_wp2: a question');
+  let m, first, res, kids = [];
+  if ((m = /^Two numbers have a total of ([\d,]+)\. One number is ([\d,]+)\.$/.exec(st)) || (m = /^There are ([\d,]+) [a-z]+ at \w+'s [a-z ]+\. ([\d,]+) are (\w+)\. The rest are (\w+)\.$/.exec(st))) {
+    const T = n(m[1]), p1 = n(m[2]), o = T - p1; first = o; res = Math.abs(o - p1);
+    if (m[3]) H.ok(q === 'How many more ' + (o > p1 ? m[4] + ' than ' + m[3] : m[3] + ' than ' + m[4]) + ' are there?', 'addsub_wp2: asks more of the greater part');
+    kids = [o, res];
+  } else if ((m = /^(\w+) has (\d+) \w+\. (\w+) has (\d+) (more|fewer) \w+(?: than \1)?\.$/.exec(st)) && /^Find how many \w+ \w+ has\.$/.test(q)) {
+    const a = +m[2], d = +m[4]; first = m[5] === 'more' ? a + d : a - d; res = first; kids = [res];
+    if (/\[\] = /.test(f) || / = \[\]$/.test(f)) H.ok(f === a + ' ' + (m[5] === 'more' ? '+' : '−') + ' ' + d + ' = []', 'addsub_wp2: the number sentence matches the story');
+  } else if ((m = /^(\w+) has (\d+) \w+\. (\w+) has (\d+) \w+\.$/.exec(st))) {
+    const a = +m[2], b = +m[4]; first = res = Math.abs(b - a);
+    if (/^How many more does (\w+) have\?$/.test(q)) H.ok(q.includes(b > a ? m[3] : m[1]), 'addsub_wp2: more is asked of the one with more');
+    if (/^How many fewer does (\w+) have\?$/.test(q)) H.ok(q.includes(b > a ? m[1] : m[3]), 'addsub_wp2: fewer is asked of the one with fewer');
+    kids = (f.match(/\[\]/g) || []).map(() => res);
+  } else if ((m = /^(\w+) has (\d+) \w+\. \1 has (\d+) more \w+ than (\w+)\.$/.exec(st))) {
+    first = res = +m[2] - +m[3]; kids = [res]; H.ok(f.startsWith(m[4] + ' has []'), 'addsub_wp2: the frame names the one asked about');
+  } else if ((m = /^(\w+) has (?:QR )?([\d,]+)(?: \w+)?\. (\w+) has (?:QR )?([\d,]+) more (?:\w+ )?than \1\. (\w+) has (?:QR )?([\d,]+) (?:less|fewer \w+) than \1\.$/.exec(st))) {
+    first = n(m[2]) + n(m[4]); res = n(m[2]) - n(m[6]); kids = [first, res];
+    H.ok(f.startsWith(m[3] + ' has ') && f.includes('\n' + m[5] + ' has '), 'addsub_wp2: one line for each');
+  } else if ((m = /^(\w+) has ([\d,]+)\. (\w+) has ([\d,]+) (more|less) than \1\. (\w+) has ([\d,]+) (more|less) than \3\.$/.exec(st))) {
+    first = n(m[2]) + (m[5] === 'more' ? 1 : -1) * n(m[4]); res = first + (m[8] === 'more' ? 1 : -1) * n(m[7]); kids = [first, first, res];
+    H.ok(q === 'Find ' + m[6] + "'s number.", 'addsub_wp2: asks for the last one');
+  } else if ((m = /^(\w+) says, “I (add|subtract) ([\d,]+) (?:to|from) my number\. I get ([\d,]+)\.”$/.exec(st)) || (m = /^(\w+) says, “([\d,]+) (more|less) than my number is ([\d,]+)\.”$/.exec(st)) || (m = /^(\w+) (adds|subtracts) ([\d,]+) (?:to|from) a number\. \1 gets ([\d,]+)\.$/.exec(st))) {
+    const up = /add|more/.test(m[2] + m[3]), A = n(/\d/.test(m[2]) ? m[2] : m[3]), B = n(m[4]);
+    first = res = up ? B - A : B + A; kids = [res];
+    if (/\[\] [+−]/.test(f)) H.ok(f === '[] ' + (up ? '+' : '−') + ' ' + A.toLocaleString('en-US') + ' = ' + B.toLocaleString('en-US'), 'addsub_wp2: the frame is the story forward');
+  } else if ((m = /^(\w+) needs (\d+) \w+\. \1 has (\d+), then gets (\d+)\.$/.exec(st))) {
+    first = +m[3] + +m[4]; res = +m[2] - first; kids = /\[\] \+ \[\]/.test(f) ? [first, first, res] : [res];
+  } else if ((m = /^(\w+) has (?:QR )?([\d,]+)(?: \w+)?\. (\w+) has (?:QR )?([\d,]+) (?:(more|fewer) \w+|(more|less)) than \1\.$/.exec(st)) || (m = /^(\w+) \w+ ([\d,]+) (\w+) on Monday\. On Tuesday \1 \w+ ([\d,]+) \3 (more|fewer)\.$/.exec(st))) {
+    const a = n(m[2]), d = n(m[4]), more = (m[5] || m[6]) === 'more'; first = more ? a + d : a - d; res = a + first;
+    const lines = f.split('\n').length, boxes = (f.match(/\[\]/g) || []).length;
+    kids = boxes === 1 ? [res] : boxes === 2 ? [first, res] : [first, first, res];
+    H.ok(lines <= 2, 'addsub_wp2: two lines at most');
+  } else if ((m = /^\w+ has (\d+) red, (\d+) blue and (\d+) green \w+\.$/.exec(st)) || /fans come to match 3\.$|eggs on Wednesday\.$/.test(st)) {
+    const v = m ? [+m[1], +m[2], +m[3]] : [...st.matchAll(/([\d,]+) (?:fans|eggs) /g)].map((x) => n(x[1]));
+    H.ok(v.length === 3, 'addsub_wp2: three numbers');
+    first = v[0] + v[1]; res = first + v[2]; kids = /\n/.test(f) ? [first, first, res] : [res];
+  } else {
+    // chain: start, then a change, then another change (or two days of selling at once)
+    const S0 = nums[0], sents = st.split(/\. /).slice(1).join('. ');
+    const sign = (s) => (/ (gets|collects|bakes) /.test(s) ? 1 : / (gives away|sells|lends|spends|uses) /.test(s) ? -1 : 0);
+    if ((m = / on Monday and ([\d,]+) \w+ on Tuesday\.$/.exec(st))) {
+      const A = nums[1], B = nums[2]; H.ok(sign(sents) === -1, 'addsub_wp2: two days taken away'); first = A + B; res = S0 - first;
+      kids = /\n/.test(f) ? [first, res] : [res];
+    } else {
+      const parts = sents.split(/ Then /); H.ok(parts.length === 2, 'addsub_wp2: then ... then');
+      const A = n(parts[0].match(/\d[\d,]*/)[0]), B = n(parts[1].match(/\d[\d,]*/)[0]), s1 = sign(parts[0]), s2 = sign(parts[1]);
+      H.ok(s1 && s2, 'addsub_wp2: each change adds or takes away');
+      first = S0 + s1 * A; res = first + s2 * B;
+      if (s1 < 0 && s2 < 0 && !/money/.test(q)) H.ok(/are left\?$/.test(q), 'addsub_wp2: two take aways ask how many are left');
+      kids = /\n/.test(f) ? [first, first, res] : [res];
+    }
+  }
+  H.ok(first > 0 && res > 0, 'addsub_wp2: both steps stay positive');
+  H.ok((f.match(/\[\]/g) || []).length === kids.length, 'addsub_wp2: one box for each step answer');
+  const mx = Math.max(...nums, first, res);
+  return { answer: kids.map((x) => x.toLocaleString('en-US')), score: [mx <= 10 ? 0 : mx <= 20 ? 1 : nd(mx), mx] };
+};
+Object.assign(module.exports.params, {
+  addsub_wp2: [{ kind: 'cmp2', d: 10, money: 1, grades: ['G1'] }, { kind: 'cmp2', grades: ['G2'] }, { kind: 'chain', ctx: 'cmp', ops: '−+', grades: ['G1'] }, { kind: 'think', form: 'add', grades: ['G4'] }, { kind: 'think', form: 'sub', frame: 'none', grades: ['G4'] }, { kind: 'think', form: 'less', small: 1, frame: 'eq', grades: ['K'] },
+    { kind: 'think', form: 'more', frame: 'none', grades: ['G1'] }, { kind: 'think', form: 'subtracts', frame: 'labels', grades: ['G2'] }, { kind: 'cmp1', ask: 'res', small: 1, grades: ['K'] }, { kind: 'cmp1', ask: 'res', op: '−', small: 1, short: 1, frame: 'none', grades: ['K'] }, { kind: 'cmp1', ask: 'diff', frame: 'both', grades: ['K'] },
+    { kind: 'cmp1', ask: 'diff', op: '−', grades: ['K'] }, { kind: 'cmp1', ask: 'diff', find: 1, frame: 'diff', grades: ['K', 'G1'] }, { kind: 'cmp1', ask: 'diff', frame: 'short', grades: ['K'] }, { kind: 'cmp1', ask: 'start', grades: ['K', 'G1'] },
+    { kind: 'chain', grades: ['K', 'G1', 'G2'], frame: 'none' }, { kind: 'chain', grades: ['G1'], round: 10 }, { kind: 'chain', u: 1, place: 1, grades: ['G2'] },
+    { kind: 'chain', u: 10, money: 1, grades: ['G2'] }, { kind: 'chain', u: 100, place: 1, grades: ['G2'] }, { kind: 'chain', sold: 1, place: 1, grades: ['G3', 'G4'] }, { kind: 'chain', sold: 1, frame: 'none', grades: ['G3'] },
+    { kind: 'chain', ops: '−−', grades: ['K'] }, { kind: 'three', frame: 'none', grades: ['G1', 'G2', 'G4'] }, { kind: 'three', grades: ['K'] },
+    { kind: 'cmp', op: '+', grades: ['K', 'G1', 'G3'] }, { kind: 'cmp', op: '−', grades: ['G2'] }, { kind: 'cmp', op: '+', frame: 'none', grades: ['G3'] }, { kind: 'cmp', op: '−', money: 1, frame: 'labels', grades: ['G4'] },
+    { kind: 'cmp', op: '+', days: 1, frame: 'labels', grades: ['G4'] }, { kind: 'cmp', op: '−', days: 1, frame: 'labels', grades: ['G4'] },
+    { kind: 'diff', frame: 'labels', round: 100, grades: ['G4'] }, { kind: 'diff', ctx: 'people', grades: ['G4'] }, { kind: 'need', grades: ['K', 'G1'] }]
+});
+module.exports.pages.push([[{ type: 'addsub_wp2', params: { grade: 'G2', kind: 'chain' } }, { type: 'addsub_wp2', params: { grade: 'G4', kind: 'diff', frame: 'labels' } }], { count: 6, level: 'mixed' }]);
+
+// ---- addsub_xone: counts the exchanges column by column, ones first
+const exColsT = (a, b, op) => { const out = []; let c = 0; const D = Math.max(nd(a), nd(b)); for (let k = 0; k < D; k++) { const x = Math.floor(a / 10 ** k) % 10, y = Math.floor(b / 10 ** k) % 10; c = op === '+' ? (x + y + c >= 10 ? 1 : 0) : (x - c < y ? 1 : 0); out.push(!!c); } return out; };
+S.addsub_xone = function (p, H) {
+  const c = p.choices, items = c.items, pr = p.prompt, st = p.story || '';
+  const parse = (s) => { const m = /^(?:[a-d]\) )?([\d,]+) ([+−]) ([\d,]+)$/.exec(s); return { a: n(m[1]), op: m[2], b: n(m[3]) }; };
+  let right, m, D;
+  if ((m = /^Which (sum|subtraction) (needs an exchange in the ones|needs an exchange in the tens|has 2 exchanges|needs 2 exchanges|needs no exchange)\? Circle (?:one|it)\.$/.exec(pr))) {
+    const fits = items.map((s) => { const q = parse(s), cols = exColsT(q.a, q.b, q.op), k = cols.filter(Boolean).length; H.ok((q.op === '+') === (m[1] === 'sum'), 'addsub_xone: the cards match the question'); return /ones/.test(m[2]) ? cols[0] && k === 1 : /tens/.test(m[2]) ? cols[1] && k === 1 : /2 exch/.test(m[2]) ? k === 2 : k === 0; });
+    H.ok(fits.filter(Boolean).length === 1, 'addsub_xone: exactly one card fits'); right = fits.indexOf(true); D = nd(parse(items[0]).a);
+  } else if ((m = /^How many exchanges are in ([\d,]+) ([+−]) ([\d,]+)\? Circle one\.$/.exec(pr))) {
+    const k = exColsT(n(m[1]), n(m[3]), m[2]).filter(Boolean).length; right = items.indexOf(String(k)); D = nd(n(m[1]));
+  } else if ((m = /^(?:\w+ says |True or false\? )?([\d,]+) ([+−]) ([\d,]+) (has only one exchange|only has an exchange in the ones|has no exchange in the tens)\.$/.exec(st || pr))) {
+    const cols = exColsT(n(m[1]), n(m[3]), m[2]), k = cols.filter(Boolean).length;
+    const t = /only one/.test(m[4]) ? k === 1 : /in the ones/.test(m[4]) ? cols[0] && k === 1 : !cols[1];
+    right = t ? 0 : 1; D = nd(n(m[1])); H.ok(items.join() === 'True,False', 'addsub_xone: True or False');
+  } else {
+    m = /^Does ([\d,]+) ([+−]) ([\d,]+) need an exchange\? Circle (?:Yes or No|yes or no)\.$/.exec(pr);
+    right = exColsT(n(m[1]), n(m[3]), m[2]).some(Boolean) ? 0 : 1; D = nd(n(m[1]));
+  }
+  H.ok(right >= 0 && c.why.every((w, i) => (i === right) === !w), 'addsub_xone: each wrong choice says why');
+  return { right, answer: [items[right]], score: [D] };
+};
+Object.assign(module.exports.params, {
+  addsub_xone: [{ form: 'which', cond: 'tens', grades: ['G3'] }, { form: 'which', cond: 'two', n: 4, grades: ['G3'] }, { form: 'which', cond: 'two', op: '−', letters: 1, it: 1, grades: ['G3'] },
+    { form: 'which', cond: 'ones', op: '−', n: 2, grades: ['G2'] }, { form: 'count', grades: ['G3'] }, { form: 'claim', claim: 'one', grades: ['G3'] }, { form: 'claim', claim: 'onesonly', grades: ['G2'] },
+    { form: 'claim', claim: 'notens', who: 'none', grades: ['G2'] }, { form: 'need', op: '−', lower: 1, grades: ['G3'] }]
+});
+module.exports.pages.push([[{ type: 'addsub_xone', params: { grade: 'G3', form: 'which', cond: 'tens' } }, { type: 'addsub_xone', params: { grade: 'G3', form: 'count' } }], { count: 6, level: 'mixed' }]);
+
+module.exports.params.addsub_fill.push({ form: 'nmore', ask: 'what', grades: ['G2'] }, { form: 'nmore', grades: ['G3'] }, { form: 'nmore', op: '−', u: 50, round: 1, grades: ['G3'] });
