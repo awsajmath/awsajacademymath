@@ -7125,7 +7125,10 @@
      Left out: claims (Tiny, true or false, explain), comparing and ordering (compare-multi-digit), rounding, number lines, fractions to
      decimals, money and measures, digit cards, "a number between", sequences, adding and subtracting. */
   const DPV_FULL = { 1: 'Tens', 0: 'Ones', '-1': 'Tenths', '-2': 'Hundredths', '-3': 'Thousandths' };
-  const DPV_BG = { 1: '#FFF6DA', 0: '#FDECEC', '-1': '#FCE4EF', '-2': '#E0F4F5', '-3': '#EFEBE9' };
+  const DPV_BG = { 1: '#FFF6DA', 0: '#f8cfca', '-1': '#fadbe8', '-2': '#e4ddf0', '-3': '#d2ecef' };   // the cards' heading colors
+  // the cards' counter colors (10 gold, 1 red, 0.1 pink, 0.01 purple, 0.001 light teal), their label colors, and heading text colors
+  const DPV_COL = { 1: '#f2b705', 0: '#e04a3a', '-1': '#e86fa6', '-2': '#7d5ba6', '-3': '#d2ecef' }, DPV_LAB = { 1: '#222', 0: '#fff', '-1': '#fff', '-2': '#fff', '-3': '#222' };
+  const DPV_HC = { 1: '#8A6300', 0: '#C62828', '-1': '#C2185B', '-2': '#5E3F8A', '-3': '#00727F' };
   const DPV_HD = { Tens: 1, Ones: 0, Tenths: -1, Hundredths: -2, Thousandths: -3, Tth: -1, Hth: -2, Thth: -3, T: 1, O: 0, t: -1, h: -2, th: -3 };
   const DPV_KN = { ten: 1, one: 0, whole: 0, tenth: -1, hundredth: -2, thousandth: -3 };
   const dpvNm = (k, n) => P10_W[k][n === 1 ? 0 : 1];
@@ -7146,6 +7149,8 @@
   const dpvSay = (c, o) => { o = o || {}; return dpvList(Object.keys(c).map(Number).filter(k => c[k] || o.zeros).sort((a, b) => b - a).map(k => o.ctr ? `${c[k]} ${P10_W[k][0]} counter${c[k] === 1 ? '' : 's'}` : `${c[k]} ${dpvNm(k, c[k])}`)); };
   // a digit's value in words of the steps: how to write it (never the value itself)
   const dpvHow = k => k >= 1 ? 'Write its value: the digit, then a 0 for the ones.' : k === 0 ? 'Write its value: just the digit.' : k === -1 ? 'Write its value: 0, the decimal point, then the digit.' : k === -2 ? 'Write its value: 0, the decimal point, a 0 for the tenths, then the digit.' : 'Write its value: 0, the decimal point, a 0 for the tenths and a 0 for the hundredths, then the digit.';
+  // how to write the value of a digit after the point, in short steps (lo: the number's last place)
+  const dpvAfter = lo => lo >= -1 ? ['For the tenths digit, write 0, the decimal point, then the digit.'] : ['For a digit after the point, write 0 and the decimal point.', 'Then write a 0 for each empty place, then the digit.'];
   const dpvPlaces = (hi, lo) => { const a = []; for (let k = hi; k >= lo; k--) a.push(k); return a; };
   // the place value chart: cells {k: text | '' (empty box) | null}; decimal point between the ones and the tenths at digit mid-height;
   // o.ring k (gold), o.gold {k} (a 0 written in gold), o.top text over it, o.heads {k: text} over the headings
@@ -7156,37 +7161,44 @@
     if (o.top) s += txt(W / 2, 30, o.top, { size: 28 });
     for (let k = hi; k >= lo; k--) { const x = xk(k), v = cells[k], nm = DPV_FULL[k];
       if (o.heads && o.heads[k]) s += txt(x + CW / 2, Y0 - 18, o.heads[k], { size: 18, w: 700, fill: '#6E4300' });
-      s += `<rect x="${x}" y="${Y0}" width="${CW}" height="38" fill="${DPV_BG[k]}" stroke="${INK}" stroke-width="2"/>` + txt(x + CW / 2, Y0 + 20, nm, { size: nm.length > 9 && CW < 130 ? 15 : nm.length > 9 ? 17 : 19, fill: P10_COL[k] });
+      s += `<rect x="${x}" y="${Y0}" width="${CW}" height="38" fill="${DPV_BG[k]}" stroke="${INK}" stroke-width="2"/>` + txt(x + CW / 2, Y0 + 20, nm, { size: nm.length > 9 && CW < 130 ? 15 : nm.length > 9 ? 17 : 19, fill: DPV_HC[k] });
       s += `<rect x="${x}" y="${Y0 + 38}" width="${CW}" height="82" fill="#fff" stroke="${INK}" stroke-width="2"/>`;
       if (v === '') s += `<rect x="${x + CW / 2 - 28}" y="${Y0 + 55}" width="56" height="48" rx="6" fill="#fff" stroke="${MUTE}" stroke-width="2.2" stroke-dasharray="6 4"/>`;
       else if (v != null) s += txt(x + CW / 2, Y0 + 80, v, { size: String(v).length > 2 ? 30 : 42, w: 800, fill: o.gold && o.gold[k] ? GOLD : INK }); }
     if (o.ring != null) s += `<rect x="${xk(o.ring) + 3}" y="${Y0 + 2}" width="${CW - 6}" height="116" rx="14" fill="none" stroke="${GOLD}" stroke-width="5"/>`;
+    (o.circ || []).forEach(k => { s += `<circle cx="${xk(k) + CW / 2}" cy="${Y0 + 79}" r="30" fill="none" stroke="${GOLD}" stroke-width="4"/>`; });
     s += `<circle cx="${xk(0) + CW}" cy="${Y0 + 79}" r="8" fill="${INK}"/>`;   // the decimal point, on top of the ring
     return svg(W, Y0 + 130, s);
   }
-  // place value counters on the chart: cnt {k: n}; up to 9 in a column 3 to a row, more in rows of 10 (each row a group of 10);
-  // o.ringRows {k: r}: the first r rows of 10 ringed (dashed gold) with an arrow to the next column; o.gone {k: m}: the last m crossed out
+  // place value counters on the chart: cnt {k: n}; up to 9 in a column 3 to a row; more in groups of 10 (two rows of 5, a gap between
+  // groups), so the counters stay big; the cards' colors; labels 11 px or more; the decimal point on the bottom line between the ones and
+  // the tenths, as the cards draw it. o.ringRows {k: r}: the first r groups of 10 ringed (dashed gold) with an arrow to the next column;
+  // o.gone {k: m}: the last m crossed out
   function dpvCounters(hi, lo, cnt, o) {
     o = o || {}; hi = Math.max(hi, 0); lo = Math.min(lo, -1);
-    const ks = dpvPlaces(hi, lo), many = k => (cnt[k] || 0) > 9, nc = ks.length;
-    const per = k => many(k) ? 10 : 3, R = k => many(k) ? 12 : nc >= 5 ? 15 : 17, G = k => 2 * R(k) + (many(k) ? 4 : 6);
-    const cw = {}; ks.forEach(k => { cw[k] = Math.max(nc >= 5 ? 106 : 124, per(k) * G(k) + 18); });
+    const ks = dpvPlaces(hi, lo), many = k => (cnt[k] || 0) > 9, nc = ks.length, GG = 12;
+    const per = k => many(k) ? 5 : 3, R = k => nc >= 5 && !many(k) ? 16 : 17, G = k => 2 * R(k) + (many(k) ? 4 : 6);
+    const rowW = k => per(k) * G(k);
+    const pos = (k, j) => many(k) ? { row: Math.floor(j / 10) * 2 + Math.floor(j % 10 / 5), col: j % 5, grp: Math.floor(j / 10) } : { row: Math.floor(j / 3), col: j % 3, grp: 0 };
+    const cyOf = (k, p) => 8 + R(k) + p.row * G(k) + p.grp * GG;   // from the top of the body
+    const cw = {}; ks.forEach(k => { cw[k] = Math.max(nc >= 5 ? 106 : 124, rowW(k) + 22); });
     const xs = {}; { let x = 20; ks.forEach(k => { xs[k] = x; x += cw[k]; }); }
-    const bodyH = Math.max(70, ...ks.map(k => Math.ceil((cnt[k] || 0) / per(k)) * G(k) + 16)), head = 38, Y0 = 10, W = xs[lo] + cw[lo] + 20, H = Y0 + head + bodyH + 12;
+    const bodyH = Math.max(70, ...ks.map(k => (cnt[k] || 0) ? cyOf(k, pos(k, cnt[k] - 1)) + R(k) + 10 : 0)), head = 38, Y0 = 10, W = xs[lo] + cw[lo] + 20, H = Y0 + head + bodyH + 12;
     let s = '';
     ks.forEach(k => { const x = xs[k], CW = cw[k], n = cnt[k] || 0, nm = DPV_FULL[k];
-      s += `<rect x="${x}" y="${Y0}" width="${CW}" height="${head}" fill="${DPV_BG[k]}" stroke="${INK}" stroke-width="2"/>` + txt(x + CW / 2, Y0 + 20, nm, { size: nm.length > 9 && CW < 130 ? 15 : nm.length > 9 ? 17 : 19, fill: P10_COL[k] });
+      s += `<rect x="${x}" y="${Y0}" width="${CW}" height="${head}" fill="${DPV_BG[k]}" stroke="${INK}" stroke-width="2"/>` + txt(x + CW / 2, Y0 + 20, nm, { size: nm.length > 9 && CW < 130 ? 15 : nm.length > 9 ? 17 : 19, fill: DPV_HC[k] });
       s += `<rect x="${x}" y="${Y0 + head}" width="${CW}" height="${bodyH}" fill="#fff" stroke="${INK}" stroke-width="2"/>`;
-      const lab = P10_V(k), r = R(k), g = G(k), pr = per(k), fs = Math.min(lab.length <= 2 ? 14 : lab.length <= 3 ? 12 : lab.length <= 4 ? 10.5 : 9, Math.floor((2 * r - 2) / (0.56 * lab.length)) + 1);
-      const gone = (o.gone && o.gone[k]) || 0;
-      for (let j = 0; j < n; j++) { const row = Math.floor(j / pr), col = j % pr, cx = x + CW / 2 + (col - (pr - 1) / 2) * g, cy = Y0 + head + 8 + r + row * g;
-        s += `<circle cx="${cx}" cy="${cy}" r="${r}" fill="${P10_COL[k]}" stroke="${INK}" stroke-width="1.2"/>` + txt(cx, cy + 1, lab, { size: fs, fill: '#fff' });
+      const lab = P10_V(k), r = R(k), g = G(k), pr = per(k), fs = lab.length <= 2 ? 14 : lab.length <= 3 ? 13 : lab.length <= 4 ? 12 : 11;
+      const gone = (o.gone && o.gone[k]) || 0, left = x + CW / 2 - rowW(k) / 2;
+      for (let j = 0; j < n; j++) { const p = pos(k, j), cx = left + g / 2 + p.col * g, cy = Y0 + head + cyOf(k, p);
+        s += `<circle cx="${cx}" cy="${cy}" r="${r}" fill="${DPV_COL[k]}" stroke="${INK}" stroke-width="1.2"/>` + txt(cx, cy + 1, lab, { size: fs, fill: DPV_LAB[k] });
         if (j >= n - gone) s += `<path d="M${cx - r} ${cy - r}L${cx + r} ${cy + r}M${cx + r} ${cy - r}L${cx - r} ${cy + r}" stroke="${GOLD}" stroke-width="4"/>`; }
       const rr = (o.ringRows && o.ringRows[k]) || 0;
-      for (let q = 0; q < rr; q++) { const cy = Y0 + head + 8 + r + q * g; s += `<rect x="${x + CW / 2 - 5 * g - 2}" y="${cy - r - 4}" width="${10 * g + 4}" height="${2 * r + 8}" rx="${r + 4}" fill="none" stroke="${GOLD}" stroke-width="3" stroke-dasharray="7 4"/>`; }
-      if (rr && xs[k + 1] != null) { const ax = x + CW / 2 - 5 * g - 4, ay = Y0 + head + 8 + r;
+      for (let q = 0; q < rr; q++) { const y1 = Y0 + head + cyOf(k, { row: 2 * q, grp: q }) - r - 4, y2 = Y0 + head + cyOf(k, { row: 2 * q + 1, grp: q }) + r + 4;
+        s += `<rect x="${left - 4}" y="${y1}" width="${rowW(k) + 8}" height="${y2 - y1}" rx="${r + 2}" fill="none" stroke="${GOLD}" stroke-width="3" stroke-dasharray="7 4"/>`; }
+      if (rr && xs[k + 1] != null) { const ax = left - 4, ay = Y0 + head + cyOf(k, { row: 0, grp: 0 });
         s += defs + `<path d="M${ax} ${ay}Q${(ax + xs[k + 1] + cw[k + 1] / 2) / 2} ${ay - 30} ${xs[k + 1] + cw[k + 1] / 2 + 20} ${ay}" fill="none" stroke="${GOLD}" stroke-width="3" marker-end="url(#cpaAh)"/>`; } });
-    s += `<circle cx="${xs[0] + cw[0]}" cy="${Y0 + head + bodyH / 2}" r="8" fill="${INK}"/>`;
+    s += `<circle cx="${xs[0] + cw[0]}" cy="${Y0 + head + bodyH}" r="8" fill="${INK}"/>`;
     return svg(W, H, s);
   }
   // a hundred square (1 whole): the first c columns shaded, then q small squares of the next column; o.gold: column 0 outlined gold
@@ -7196,6 +7208,9 @@
       s += `<rect x="${X0 + i * S}" y="${Y0 + j * S}" width="${S}" height="${S}" fill="${sh ? '#7FB2E5' : '#fff'}" stroke="#0D3C78" stroke-width="0.8"/>`; }
     s += `<rect x="${X0}" y="${Y0}" width="${10 * S}" height="${10 * S}" fill="none" stroke="${INK}" stroke-width="3"/>`;
     if (o.gold) s += `<rect x="${X0}" y="${Y0}" width="${S}" height="${10 * S}" fill="none" stroke="${GOLD}" stroke-width="4"/>`;
+    if (o.ring) { const rc = Math.floor(o.ring / 10), rq = o.ring % 10, x = i => X0 + i * S, y = j => Y0 + j * S;   // ring the first o.ring hundredths
+      const d = !rq ? `M${x(0)} ${y(0)}H${x(rc)}V${y(10)}H${x(0)}Z` : !rc ? `M${x(0)} ${y(0)}H${x(1)}V${y(rq)}H${x(0)}Z` : `M${x(0)} ${y(0)}H${x(rc + 1)}V${y(rq)}H${x(rc)}V${y(10)}H${x(0)}Z`;
+      s += `<path d="${d}" fill="none" stroke="${GOLD}" stroke-width="5" stroke-linejoin="round"/>`; }
     s += txt(X0 + 10 * S + 16, Y0 + 5 * S, '1 whole', { size: 18, w: 700, anchor: 'start', fill: '#5F6B7A' });
     return svg(X0 + 10 * S + 110, Y0 * 2 + 10 * S, s);
   }
@@ -7209,6 +7224,15 @@
       s += txt(X0 + 10 * PW + 14, y + BH / 2, '1 whole', { size: 17, w: 700, anchor: 'start', fill: '#5F6B7A' }); }
     return svg(X0 + 10 * PW + 104, 14 * 2 + n * (BH + gap) - gap, s);
   }
+  // take away in a chart: the whole and the known parts (cmdChart rows), a thick line under them, then an empty dashed row for what is left
+  function dpvTake(ns, hi, lo) {
+    const base = cmdChart(ns, hi, lo), nc = hi - lo + 1, X0 = 130, CW = Math.min(96, Math.floor(450 / nc)), head = 40, rh = ns.length > 3 ? 54 : 66, Y0 = 14;
+    const y = Y0 + head - 6 + ns.length * rh, W = X0 + nc * CW + 20, H0 = +/height="([\d.]+)"/.exec(base)[1], H = y + rh + 14, xk = k => X0 + (hi - k) * CW;
+    let add = `<line x1="14" y1="${y}" x2="${X0 + nc * CW}" y2="${y}" stroke="${INK}" stroke-width="5"/>` + txt(24, y - 2 - rh / 2, '−', { size: 30 });
+    for (let k = hi; k >= lo; k--) add += `<rect x="${xk(k) + CW / 2 - 24}" y="${y + 9}" width="48" height="${rh - 18}" rx="6" fill="#fff" stroke="${MUTE}" stroke-width="2.2" stroke-dasharray="6 4"/>`;
+    if (lo < 0) add += `<circle cx="${xk(0) + CW}" cy="${y + rh / 2 + 2}" r="8" fill="${INK}"/>`;
+    return base.replace(/viewBox="0 0 [\d.]+ [\d.]+" width="([\d.]+)" height="[\d.]+"/, `viewBox="0 0 ${W} ${Math.max(H, H0)}" width="${W}" height="${Math.max(H, H0)}"`).replace(/<\/svg>$/, add + '</svg>');
+  }
   // the card's own picture: place value counters (labeled 10, 1, 0.1, 0.01, 0.001; in a chart or loose), a digit chart (headings,
   // one digit or an empty column each), part-whole models, and equations with answer boxes. Positions are absolute (nested svgs).
   function dpvRead(el) {
@@ -7216,7 +7240,9 @@
     const svgs = [...el.querySelectorAll('svg')].filter(x => !(x.closest && x.closest('.cpa-pill, .cpa-chips, .ps-layer, .answer, button, .pm')) && !(x.parentElement && x.parentElement.closest && x.parentElement.closest('svg')));
     if (svgs.length !== 1) return null;
     const S = svgs[0], A = (e, k) => parseFloat(e.getAttribute(k)) || 0;
-    const off = e => { let x = 0, y = 0, p = e.parentElement; while (p && p !== S) { if (p.tagName.toLowerCase() === 'svg') { x += A(p, 'x'); y += A(p, 'y'); } p = p.parentElement; } return [x, y]; };
+    const off = e => { let x = 0, y = 0, p = e.parentElement; while (p && p !== S) { const tg = p.tagName.toLowerCase(); if (tg === 'svg') { x += A(p, 'x'); y += A(p, 'y'); }
+      else if (tg === 'g') { const tr = /^\s*translate\(\s*([-\d.]+)[\s,]+([-\d.]+)\s*\)\s*$/.exec(p.getAttribute('transform') || ''); if (tr) { x += +tr[1]; y += +tr[2]; } }   // side-by-side models
+      p = p.parentElement; } return [x, y]; };
     const white = e => /^(?:#fff|#ffffff|white)$/i.test(e.getAttribute('fill') || '');
     const texts = [...S.querySelectorAll('text')].map(e => { const [ox, oy] = off(e); return { s: e.textContent.replace(/\s+/g, ' ').trim(), x: A(e, 'x') + ox, y: A(e, 'y') + oy, w: white(e) }; }).filter(t => t.s);
     const circles = [...S.querySelectorAll('circle')].map(e => { const [ox, oy] = off(e); return { x: A(e, 'cx') + ox, y: A(e, 'cy') + oy, r: A(e, 'r'), dot: /^(?:#222|#222222|#000|black)$/i.test(e.getAttribute('fill') || '') }; }).filter(c => !(c.dot && c.r < 28));   // dark dots: the card's decimal point
@@ -7267,7 +7293,7 @@
   }
   // options of a choice: chips (.sch), "a) 63 b) 6.3", "0.6, 0.06, 6.00" or "x, y or z"; strings or null
   function dpvOpts(s, el) {
-    const ch = el ? [...el.querySelectorAll('.sch')].map(x => x.textContent.trim()).filter(Boolean) : [];
+    const ch = el ? [...el.querySelectorAll('.sch')].map(x => x.textContent.trim().replace(/^[a-d]\)\s*/, '')).filter(Boolean) : [];
     if (ch.length >= 2) return ch;
     if (/a\)/.test(s)) { const o = s.split(/\s*[a-d]\)\s*/).slice(1).map(x => x.trim()).filter(Boolean); return o.length >= 2 ? o : null; }
     const o = s.replace(/\.$/, '').split(/,\s*|\s+or\s+/).map(x => x.trim()).filter(Boolean); return o.length >= 2 ? o : null;
@@ -7282,6 +7308,11 @@
     if (tag && t.startsWith(tag)) t = t.slice(tag.length).trim();
     t = t.replace(/^[★\s]+/, '').replace(/[“”]/g, '"').replace(/’/g, "'").replace(/\s+/g, ' ').trim();
     const cardMk = (card.make || []).join(' ');
+    // two items whose words trip the reasoning filter but are plain place value: "Tiny counts 87 hundredths one by one. Exchange ...",
+    // "Write the number. Why do we write a 0?" (the 0 step answers the why)
+    let tinyU = null, why = false, m0;
+    if ((m0 = /^Tiny counts (\d{2}) (tenths|hundredths|thousandths) one by one\. Exchange 10 \2 for 1 (one|tenth|hundredth)\. (?:ones?|tenths?|hundredths?) and (\d) \2 \1 \2 =$/.exec(t)) && +m0[1] % 10 === +m0[4]) { tinyU = m0; t = 'UNITS-UP'; }
+    if (/^Write the number\. Why do we write a 0\? The number is ?\.?$/.test(t)) { why = true; t = 'Write the number. The number is .'; }
     if (/\b(?:true|false|tiny|says?|said|thinks?|writes|correct|right|wrong|explain|why|because|agree|disagree|compare|greater|greatest|less|least|smallest|largest|order|ascending|descending|round|rounds|nearest|between|riyals?|dh|dirhams?|QR|cm|kg|km|mm|mL|number line|arrow|interval|cards?|sequence|rule|term|percent|halfway|fraction|shaded|count (?:on|back|in)|circle all|all that|different|estimate|money|coins?|equal to)\b/i.test(t)) return null;
     if (/[<>÷−%]/.test(t)) return null;
     const PL = '(tenth|hundredth|thousandth|ten|one|whole)s?';
@@ -7297,12 +7328,15 @@
       const N = dpvN(m[1]); const terms = m[2].trim().split('+').map(x => x.trim()); const pl = terms.map(x => { const q = /^(\d?) ?× 1(?:\/(10{1,3}))?$/.exec(x); return q ? { d: q[1], k: q[2] ? -q[2].length + 1 : 0 } : null; });
       if (N && N.hi === 0 && pl.every(Boolean) && pl.every((p, i) => p.k === -i) && pl.length === 1 - N.lo && pl.every(p => p.d === '' || +p.d === N.d[p.k])) K = { k: 'expfrac', N, words: false, given: pl };
     }
-    if (!K && /[×/]/.test(t)) return null;
+    const fracQ = /^Write (?:the|each) sum as a decimal\. [\d/ +=]+$|^Write \d\/10{1,3} as a decimal\.$/.test(t);
+    if (!K && !fracQ && /[×/]/.test(t)) return null;
     // ---- number words
     if (!K) {
       if ((m = new RegExp(`^Write ${N0} in (?:words|word form)\\.(?: (?:tenths|hundredths|thousandths)| \\d{1,2} and (?:tenths|hundredths|thousandths))?$`).exec(t)) && dpvN(m[1]) && dpvN(m[1]).dec) K = { k: 'n2w', N: dpvN(m[1]) };
       else if ((m = new RegExp(`^Write ${N0} in word form and in expanded form\\. (?:\\d{1,2} and )?(?:tenths|hundredths|thousandths) \\1 = ([\\d.+ ]+)$`).exec(t)) && dpvN(m[1])) { K = { k: 'n2w', N: dpvN(m[1]), exp: m[2] }; }
       else if ((m = new RegExp(`^Circle the word form of ${N0}\\. ?(?:\\d+ (?:tenths|hundredths|thousandths) ?){2,4}$`).exec(t))) { const N = dpvN(m[1]); if (N && N.hi === 0 && !N.d[0] && Object.keys(N.d).filter(k => N.d[k]).length === 1) K = { k: 'n2w', N, choose: true }; }
+      else if ((m = /^Write (\d{1,2}) and (\d{1,3}) (tenths|hundredths|thousandths) as a decimal\.$/.exec(t))) {   // "Write 4 and 27 hundredths as a decimal."
+        const w = +m[1], f = +m[2], k = DPV_KN[m[3].replace(/s$/, '')]; if (w && f && f < 10 ** -k) K = { k: 'w2n', w, f, fw: m[2], ww: m[1], pk: k, N: dpvN(dpvS(w * 1000 + f * 10 ** (3 + k))), nums: true }; }
       else if ((m = /^Write the number: ([a-z -]+?)(?: and ([a-z -]+?))? (tenths?|hundredths?|thousandths?)\.$/.exec(t))) {
         const hasW = !!m[2], w = hasW ? dpvW(m[1]) : 0, f = dpvW(hasW ? m[2] : m[1]), k = DPV_KN[m[3].replace(/s$/, '')];
         if ((!hasW || (w && w < 100)) && f && f < 10 ** -k) { const mm = w * 1000 + f * 10 ** (3 + k); K = { k: 'w2n', w, f, fw: hasW ? m[2] : m[1], ww: hasW ? m[1] : '', pk: k, N: dpvN(dpvS(mm)) }; } }
@@ -7331,6 +7365,12 @@
       for (const p of ps) { const N = dpvN(p); if (!N) return null; const nz = Object.keys(N.d).map(Number).filter(k => N.d[k]); if (nz.length !== 1) return null; const k = nz[0]; if (c[k] != null) return null; c[k] = N.d[k]; ks.push(k); }
       if (!ks.some(k => k < 0)) return null;
       return { c, ps, m: Object.keys(c).reduce((a, k) => a + c[k] * 10 ** (+k + 3), 0), mixed: ks.some((k, i) => i && k > ks[i - 1]) }; };
+    // ---- fractions with 10, 100, 1000 as a decimal: "Write the sum as a decimal. 7/10 + 3/100 + 9/1000 =", "Write 7/10 as a decimal."
+    const fracDec = x => { const q = /^(\d)\/(10|100|1000)$/.exec(x); if (q) return q[1] === '0' ? null : `0.${'0'.repeat(q[2].length - 2)}${q[1]}`; return /^\d{1,2}$/.test(x) && +x ? x : null; };
+    if (!K && fracQ && (m = /^Write (?:the|each) sum as a decimal\. ((?:[\d/]+(?: \+ [\d/]+)+ = ?)+)$/.exec(t))) {
+      const its = m[1].split('=').map(x => x.trim()).filter(Boolean).map(e => { const ps = e.split('+').map(x => x.trim()), ds = ps.map(fracDec); if (ds.some(x => !x) || !ps.some(x => /\//.test(x))) return null; const it = partsOf(ds.join(' + ')); return it ? Object.assign(it, { ps, ds }) : null; });
+      if (its.length && its.every(Boolean)) K = { k: 'fromExp', items: its, frac: true }; }
+    else if (!K && fracQ && (m = /^Write (\d)\/(10|100|1000) as a decimal\.$/.exec(t)) && m[1] !== '0') { const k = -(m[2].length - 1); K = { k: 'compose', items: [{ c: { [k]: +m[1] }, order: [k], m: +m[1] * 10 ** (k + 3), mixed: false, big: [], lo: k, hi: k }], frac: `${m[1]}/${m[2]} is ${m[1]} ${dpvNm(k, +m[1])}.` }; }
     if (!K && (m = /^(?:Write the number\. |Complete\. )?((?:[\d.]+(?: \+ [\d.]+)+ = ?)+)$/.exec(t))) {
       const its = m[1].split('=').map(x => x.trim()).filter(Boolean).map(partsOf); if (its.length && its.every(Boolean)) K = { k: 'fromExp', items: its }; }
     // ---- the value of a digit, the digit in a place, a number with a digit in a place
@@ -7366,12 +7406,25 @@
         const tot = ks.filter(k => k >= b).reduce((a, k) => a + c[k] * 10 ** (k - b), 0); if (tot > 999) return null; return { k: 'units', dir: 'down', c, b, lab, below: ks.some(k => k < b) }; };
       const up = (n, a, two) => n >= 10 && n <= 99 && a < 1 ? { k: 'units', dir: 'up', n, a, two } : null;
       let q, U = null;
-      if ((q = new RegExp(`^(\\d{1,2}) ${PL} (?:=|make|makes) (?:how many )?(?:1 )?${PL}\\??(?: :.*)?$`).exec(t)) || (q = new RegExp(`^(\\d{1,2}) ${PL} = ${PL}$`).exec(t))) {
+      const PN = 'one|tenth|hundredth|thousandth|ten|whole';
+      if (tinyU) { const a = kb(tinyU[2]); if (kb(tinyU[3]) === a + 1) U = Object.assign(up(+tinyU[1], a, true) || {}, { num: true }); if (!U.k) U = null; }
+      else if ((q = /^Complete\. 10 counters make 1 counter to the left\. ((?:10 (?:tenths|hundredths|thousandths) = (?:one|tenth|hundredth) ?)+)$/.exec(t))) {   // three facts
+        const fs = [...q[1].matchAll(/10 (\w+) = (\w+)/g)].map(x => [kb(x[1]), kb(x[2])]);
+        if (fs.length >= 2 && fs.every(([a, b]) => b === a + 1)) U = Object.assign(up(10, fs[0][0]), { rest: fs.slice(1).map(x => x[0]) }); }
+      else if ((q = new RegExp(`^10 (tenths|hundredths|thousandths) = (?:1 (${PN})s?, 10 (?:tenths|hundredths|ones) or 1 (${PN})s?|1 : (${PN})s?, (${PN})s? or (${PN})s?)\\?$`).exec(t))) {   // pick the place
+        const a = kb(q[1]), want = P10_W[a + 1][0], op = [q[2], q[3], q[4], q[5], q[6]].filter(Boolean).map(x => x === 'whole' ? 'one' : x);
+        if (op.filter(x => x === want).length === 1) U = Object.assign(up(10, a), { choose: true }); }
+      else if ((q = /^10 (tenths|hundredths|thousandths): is it ([\d.]+) or ([\d.]+)\? Circle one\.(?: [\d.]+)?$/.exec(t))) {   // "10 tenths: is it 0.10 or 1?"
+        const a = kb(q[1]), v = a === -1 ? '1' : P10_V(a + 1); if ([q[2], q[3]].filter(x => x === v).length === 1) U = Object.assign(up(10, a), { choose: true }); }
+      else if ((q = new RegExp(`^${N0} = (\\d) ${PL} and ${PL}$`).exec(t))) {   // "0.34 = 3 tenths and hundredths"
+        const N = dpvN(q[1]), k1 = kb(q[3]), b = kb(q[4]); if (N && N.dec && N.hi === 0 && !N.d[0] && N.lo === b && k1 === b + 1 && N.d[k1] === +q[2] && N.d[b]) U = { k: 'units', dir: 'same', N, b, given: k1 }; }
+      else if ((q = new RegExp(`^(\\d{1,2}) ${PL} (?:=|make|makes) (?:how many )?(?:1 )?${PL}\\??(?: :.*)?$`).exec(t)) || (q = new RegExp(`^(\\d{1,2}) ${PL} = ${PL}$`).exec(t))) {
         const n = +q[1], a = kb(q[2]), b = kb(q[3]);
         if (a === b + 1 && n === 1) U = down({ [a]: 1 }, b, `1 ${dpvNm(a, 1)}`);
         else if (b === a + 1 && n === 10 && !/:/.test(t)) U = up(10, a); }
       else if ((q = new RegExp(`^How many ${PL} make (?:1|one) ${PL}\\?$`).exec(t))) { const b = kb(q[1]), a = kb(q[2]); if (a === b + 1) U = down({ [a]: 1 }, b, `1 ${dpvNm(a, 1)}`); }
-      else if ((q = new RegExp(`^${N0} = ${PL}$`).exec(t))) { const N = dpvN(q[1]), b = kb(q[2]); if (N && N.dec && b < 0 && N.lo >= b) U = down(Object.assign({}, N.d), b, N.s); }
+      else if ((q = new RegExp(`^${N0} = ${PL}$`).exec(t))) { const N = dpvN(q[1]), b = kb(q[2]); if (N && N.dec && b < 0 && N.lo >= b) U = down(Object.assign({}, N.d), b, N.s);
+        if (!U && N && N.dec && N.hi === 0 && !N.d[0] && N.lo === b && dpvPlaces(-1, b).filter(k => N.d[k]).length === 1 && N.d[b]) U = { k: 'units', dir: 'same', N, b }; }   // "0.5 = tenths"
       else if ((q = new RegExp(`^Write ${CNTS} as (tenths|hundredths|thousandths)\\.(?: (?:tenths|hundredths|thousandths))?$`).exec(t)) && counts(q[1])) { const it = counts(q[1]), b = kb(q[q.length - 1]); if (it.lo >= b && !it.big.length) U = down(it.c, b, q[1]); }
       else if ((q = new RegExp(`^(?:Write the number of (tenths|hundredths|thousandths) in ${N0}|How many (tenths|hundredths|thousandths) are (?:there )?in ${N0}\\?)(?:\\.)?(?: (?:tenths|hundredths|thousandths))?$`).exec(t))) {
         const b = kb(q[1] || q[3]), N = dpvN(q[2] || q[4]); if (N && N.dec) U = down(Object.assign({}, N.d), b, N.s); }
@@ -7435,10 +7488,13 @@
     if (!K) {
       if ((m = new RegExp(`^Draw (?:place value )?counters to show ${N0}\\.(?: (?:ones|tenths|hundredths|thousandths)(?: (?:ones|tenths|hundredths|thousandths))*)?$`).exec(t)) && dpvN(m[1]) && dpvN(m[1]).dec) K = { k: 'draw', N: dpvN(m[1]) };
       else if ((m = new RegExp(`^Write ${N0} in the (?:place value )?chart\\.(?: One digit in each column\\.)?$`).exec(t)) && dpvN(m[1]) && dpvN(m[1]).dec) K = { k: 'draw', N: dpvN(m[1]), chart: true };
+      else if ((m = new RegExp(`^Write ${N0} in ((?:ones, )?tenths(?:, hundredths)? and (?:hundredths|thousandths))\\.(?: (?:ones|tenths|hundredths|thousandths))*$`).exec(t))) {   // "Write 4.27 in ones, tenths and hundredths."
+        const N = dpvN(m[1]), pl = m[2].split(/, | and /).map(x => DPV_KN[x.replace(/s$/, '')]);
+        if (N && N.dec && N.hi === 0 && pl.join() === dpvPlaces(pl[0], N.lo).join() && (pl[0] === 0 || !N.d[0])) K = { k: 'counts', N }; }
     }
     // ---- read the card's own counters or digit chart
     if (!K) {
-      const PICQ = /^(?:The (?:tenths|hundredths|ones) (?:are|is) empty\. )?(?:Write the number(?: on the chart| shown on the place value chart)?\.?(?: (?:Look at the empty column|Use a (?:0|zero)(?: for the empty place)?)\.)?(?: (?:ones,? )?(?:tenths,? )?(?:and )?(?:hundredths)?)?(?: The (?:number|decimal) is)? ?\.?|What number is on the chart\?|Complete the sentences\. (?:There (?:are|is) (?:tens? and )?(?:ones? and )?tenths(?: and hundredths)?\. The number is ?\.?|Tens: Ones: Tenths: Hundredths:(?: Thousandths:)? The number is ?\.?)|Write the missing zero\. Then write the number\.|The chart shows digits\. Complete\. ones and tenths The number is ?\.?|Circle the decimal the counters show\. ?(.+))$/;
+      const PICQ = /^(?:The (?:tenths|hundredths|ones) (?:are|is) empty\. )?(?:Write the number(?: on the chart| shown on the place value chart)?\.?(?: (?:Look at the empty column|Use a (?:0|zero)(?: for the empty place)?)\.)?(?: (?:ones,? )?(?:tenths,? )?(?:and )?(?:hundredths)?)?(?: The (?:number|decimal) is)? ?\.?|What number is on the chart\?|Complete the sentences\. (?:There (?:are|is) (?:tens? and )?(?:ones? and )?tenths(?: and hundredths)?\. The number is ?\.?|(?:Tens: )?Ones: Tenths: Hundredths:(?: Thousandths:)? The number is ?\.?)|Write the missing zero\. Then write the number\.|The chart shows digits\. Complete\. ones and tenths The number is ?\.?|Circle the decimal the counters show\. ?(.+))$/;
       if ((m = PICQ.exec(t))) { const r = R();
         let cnt = null, digits = false;
         if (r.counters && !r.pws.length && !r.eqs.length) cnt = Object.assign({}, r.counters);
@@ -7449,6 +7505,7 @@
           if (heads.length && (Math.max(...ks) > Math.max(...heads) || Math.min(...ks) < Math.min(...heads))) return null;
           const mm = ks.reduce((a, k) => a + cnt[k] * 10 ** (k + 3), 0);
           let pick = false; if (m[1]) { const op = dpvOpts(m[1], el); if (!op || op.filter(x => dpvN(x) && dpvN(x).m === mm).length !== 1) return null; pick = true; }
+          if (why && !dpvPlaces(-1, Math.min(...ks.filter(k => cnt[k]))).some(k => !cnt[k])) return null;   // "Why a 0?" needs a 0 that holds a place after the point
           K = { k: 'pic', cnt, hi, lo, digits, loose: r.loose, sent: /^Complete the sentences/.test(t) || /ones and tenths The number/.test(t), pick, zero: /missing zero/.test(t) }; } }
     }
     if (!K) return null;
@@ -7467,19 +7524,20 @@
       const c = Object.assign({}, c0), ex = []; for (let k = lo; k <= 1; k++) { if ((c[k] || 0) > 9) { const g = Math.floor(c[k] / 10); ex.push({ k, n: c[k], g }); c[k] -= 10 * g; c[k + 1] = (c[k + 1] || 0) + g; } }
       if (Object.values(c).some(n => n > 9)) return null;
       const hi = Math.max(0, ...Object.keys(c).map(Number).filter(k => c[k]));
-      const cells = {}, gold = {}; dpvPlaces(hi, lo).forEach(k => { if (c[k]) cells[k] = c[k]; else { cells[k] = 0; gold[k] = true; } });
+      const cells = {}, gold = {}, dash = {}, zOnly = {}; dpvPlaces(hi, lo).forEach(k => { dash[k] = ''; if (c[k]) { cells[k] = c[k]; zOnly[k] = ''; } else { cells[k] = 0; gold[k] = true; zOnly[k] = 0; } });   // dashed boxes until the last step
       const zeros = dpvPlaces(hi, lo).filter(k => !c[k]), zIn = zeros.filter(k => k < 0 || k === 0);
       const zLine = zIn.length ? ` Write 0 for no ${dpvList(zIn.map(k => P10_W[k][1]))}.` : '';
       const pts = K.k === 'fromExp' ? it.ps : null;
       if (K.k === 'fromExp') {
-        make.push({ text: `Make each part with ${tool}: ${dpvList(pts.map(p => { const N = dpvN(p), k = Object.keys(N.d).map(Number).find(q => N.d[q]); return `${p} is ${N.d[k]} ${dpvNm(k, N.d[k])}`; }))}. Put them on a place value chart.`, pic: () => dpvCounters(hi, lo, c) });
+        make.push({ text: `Make each part with ${tool}: ${dpvList(pts.map((p, i) => { const N = dpvN(it.ds ? it.ds[i] : p), k = Object.keys(N.d).map(Number).find(q => N.d[q]); return `${p} is ${N.d[k]} ${dpvNm(k, N.d[k])}`; }))}. Put them on a place value chart.`, pic: () => dpvCounters(hi, lo, c) });
         const gapIn = zeros.filter(k => k < 0); if (gapIn.length) make.push({ text: `There are no ${dpvList(gapIn.map(k => P10_W[k][1]))}. That column stays empty.` });
         make.push({ text: 'Count each column, from the biggest place.' });
-        see.push({ text: `Write each part's digit in its column.${it.mixed ? ' Start with the biggest place.' : ''}`, pic: () => dpvChart(hi, lo, cells, { gold }) });
-        if (zIn.length) see.push({ text: `${zIn.includes(0) && !hi ? 'There are no whole ones. Write 0 in the ones.' : ''}${zIn.filter(k => k < 0).length ? `${zIn.includes(0) && !hi ? ' ' : ''}There are no ${dpvList(zIn.filter(k => k < 0).map(k => P10_W[k][1]))}. Write 0 there. The 0 holds the place.` : ''}`.trim(), pic: () => dpvChart(hi, lo, cells, { gold }) });
-        see.push({ text: `Read the digits: ${hi >= 1 ? 'the tens and ones' : 'the ones'}, the decimal point, then the digits after it.` });
+        see.push({ text: `Write each part's digit in its column.${it.mixed ? ' Start with the biggest place.' : ''}`, pic: () => dpvChart(hi, lo, dash) });
+        if (zIn.length) see.push({ text: `${zIn.includes(0) && !hi ? 'There are no whole ones. Write 0 in the ones.' : ''}${zIn.filter(k => k < 0).length ? `${zIn.includes(0) && !hi ? ' ' : ''}There are no ${dpvList(zIn.filter(k => k < 0).map(k => P10_W[k][1]))}. Write 0 there. The 0 holds the place.` : ''}`.trim(), pic: () => dpvChart(hi, lo, zOnly, { gold }) });
+        see.push({ text: `Read the digits: ${hi >= 1 ? 'the tens and ones' : 'the ones'}, the decimal point, then the digits after it.`, pic: () => dpvChart(hi, lo, cells, { gold }) });
         qk = { text: `Write each part's digit in its column.${zLine} Put the decimal point after the ones.`, pic: () => dpvChart(hi, lo, cells, { gold }) };
-        if (its.length > 1) { const rest = its.slice(1).map(x => x.ps.join(' + ')); make.push({ text: `Do the same for ${dpvList(rest)}.` }); see.push({ text: `Do the same for ${dpvList(rest)}.` }); }
+        if (its.length > 1) { const rest = its.slice(1).map(x => x.ps.join(' + ')), trap = its.slice(1).some(x => x.mixed || dpvPlaces(-1, Math.min(...Object.keys(x.c).map(Number))).some(k => !x.c[k])) ? ' Start with the biggest place. Write 0 in an empty column.' : '';
+          make.push({ text: `Do the same for ${dpvList(rest)}.` }); see.push({ text: `Do the same for ${dpvList(rest)}.${trap}` }); }
         if (K.pw) see[0].text = 'Write each part\'s digit in its column. The whole goes in the top circle.';
         return out();
       }
@@ -7493,16 +7551,18 @@
         make.push({ text: 'Each part is 1 tenth. The whole strip is 1.' });
       } else {
         make.push({ text: `Take ${sayC}. Put each kind in its own column.`, pic: () => dpvCounters(Math.max(0, ...ks0), lo, c0, { ringRows: ex.length ? { [ex[0].k]: ex[0].g } : null }) });
-        ex.forEach(e => make.push({ text: `There are ${e.n} ${P10_W[e.k][1]}. Exchange ${e.g === 1 ? '10' : 'each 10'} ${P10_W[e.k][1]} for 1 ${P10_W[e.k + 1][0]}.` }));
+        ex.forEach((e, i) => make.push({ text: `There are ${e.n} ${P10_W[e.k][1]}. Exchange ${e.g === 1 ? '10' : 'each 10'} ${P10_W[e.k][1]} for 1 ${P10_W[e.k + 1][0]}.`, pic: i === ex.length - 1 ? () => dpvCounters(hi, lo, c) : undefined }));   // after the exchange
         make.push({ text: 'Count each column, from the biggest place.' });
       }
       if (it.mixed) see.push({ text: 'Put each count in its own column. Start with the biggest place.' });
       ex.forEach(e => see.push({ text: `${e.n} ${P10_W[e.k][1]}: ring each 10 ${P10_W[e.k][1]}. Each ring is 1 ${P10_W[e.k + 1][0]}. Add the rings to the ${P10_W[e.k + 1][1]}.` }));
-      see.push({ text: `Write each count in its column.${zLine}${zLine ? ' The 0 holds the place.' : ''}`, pic: () => dpvChart(hi, lo, cells, { gold }) });
-      see.push({ text: `Read the digits: ${hi >= 1 ? 'the tens and ones' : 'the ones'}, the decimal point, then the digits after it.${K.pick ? ' Find that number. Circle it.' : ''}` });
-      qk = { text: `Write each count in its column.${zLine} Put the decimal point after the ones.`, pic: () => dpvChart(hi, lo, cells, { gold }) };
+      const exW = ex.length ? ex.map(e => `10 ${P10_W[e.k][1]} make 1 ${P10_W[e.k + 1][0]}. Write the ${P10_W[e.k + 1][1]}, then the ${P10_W[e.k][1]} left.`).join(' ') : '';
+      see.push({ text: `${ex.length ? 'Write each count after the exchange in its column.' : 'Write each count in its column.'}${zLine}${zLine ? ' The 0 holds the place.' : ''}`, pic: () => dpvChart(hi, lo, zLine ? zOnly : dash, { gold }) });
+      see.push({ text: `Read the digits: ${hi >= 1 ? 'the tens and ones' : 'the ones'}, the decimal point, then the digits after it.${K.pick ? ' Find that number. Circle it.' : ''}`, pic: () => dpvChart(hi, lo, cells, { gold }) });
+      qk = { text: `${ex.length ? exW : 'Write each count in its column.'}${zLine} Put the decimal point after the ones.${K.pick ? ' Circle that number.' : ''}`, pic: () => dpvChart(hi, lo, cells, { gold }) };
       if (its.length > 1) { const rest = its.slice(1).map(x => dpvList(x.order.map(k => `${x.c[k]} ${dpvNm(k, x.c[k])}`))), restMx = its.slice(1).some(x => x.mixed) && !it.mixed ? ' Start with the biggest place.' : ''; make.push({ text: `Do the same for ${dpvList(rest)}.` }); see.push({ text: `Do the same for ${dpvList(rest)}.${restMx}` }); qk.text += ` Do the same for ${dpvList(rest)}.`; }
       if (see[0].text.startsWith('Put each') && quick) qk.text = 'Put each count in its own column. ' + qk.text;
+      if (K.frac) { see[0].text = `${K.frac} ${see[0].text}`; qk.text = `${K.frac} ${qk.text}`; }
       return out();
     }
     if (K.k === 'value') {
@@ -7511,12 +7571,14 @@
       if (K.each) make.push({ text: 'Count each column. Each counter shows its value.' }); else make.push({ text: a.at >= 0 ? `Find the column with ${a.D} counters. Count them in ${P10_V(a.at)}s.` : `Find the column with ${a.D} counters. Each one is worth ${P10_V(a.at)}. Count them in ${P10_V(a.at)}s.` });
       see.push({ text: K.each ? `Write ${N.s} in a place value chart.` : `Write ${N.s} in a place value chart. Find the ${a.D}.`, pic: () => chartOf(N) });
       if (K.each) {
-        see.push({ text: 'Each digit is worth that many of its column. Circle each digit and read its column.', pic: () => chartOf(N) });
-        see.push({ text: 'Before the point: the digit, then a 0 for each place up to the ones. For a digit after the point, write 0, the decimal point, then a 0 for each empty place before the digit.' });
+        see.push({ text: 'Each digit is worth that many of its column. Circle each digit and read its column.', pic: () => chartOf(N, { circ: its.map(b => b.at) }) });
+        if (its.some(b => b.at >= 0)) see.push({ text: 'Before the point: write the digit, then a 0 for each place up to the ones.' });
+        see.push({ text: 'After the point: write 0 and the decimal point.' });
+        see.push({ text: 'Then write a 0 for each empty place, then the digit.' });
         qk = see[1];
         return out();
       }
-      see.push({ text: `The ${a.D} is in the ${nm} column. Circle it. A digit there is worth that many ${nm}.`, pic: () => chartOf(N, { ring: a.at }) });
+      see.push({ text: `Find the ${a.D}. Circle its column. Read the heading.`, pic: () => chartOf(N, { ring: a.at }) });
       see.push({ text: dpvHow(a.at) });
       its.slice(1).forEach(b => see.push({ text: `${b.N.s}: find the ${b.D}. Which column is it in?`, pic: () => chartOf(b.N, { ring: null }) }));
       if (its.length > 1) make.push({ text: `Do the same for ${dpvList(its.slice(1).map(b => b.N.s))}.` });
@@ -7542,40 +7604,53 @@
       qk = { text: `Line up the numbers in a place value chart. Look at the ${nm} column.`, pic: () => cmdChart(ns, hi, lo, { ring: K.at }) };
       return out();
     }
+    if (K.k === 'units' && K.dir === 'same') {   // "0.5 = tenths", "0.34 = 3 tenths and hundredths": read the digit in that column
+      const N = K.N, bn = P10_W[K.b][1], gv = K.given != null ? ` The ${N.d[K.given]} is in the ${P10_W[K.given][1]}.` : '';
+      make.push({ text: `Make ${N.s} with ${tool}.`, pic: () => dpvCounters(N.hi, N.lo, cntOf(N)) });
+      make.push({ text: `Count the ${bn} counters.` });
+      see.push({ text: `Write ${N.s} in a place value chart.${gv}`, pic: () => chartOf(N) });
+      see.push({ text: `Find the ${bn} column. Read the digit there.`, pic: () => chartOf(N, { ring: K.b }) });
+      qk = { text: `Write ${N.s} in a place value chart.${gv} Read the ${bn} digit.`, pic: () => chartOf(N) };
+      return out();
+    }
     if (K.k === 'units') {
       if (K.dir === 'down') {
         const c = K.c, b = K.b, ks = Object.keys(c).map(Number).filter(k => c[k]), hi = Math.max(0, ...ks), lo = Math.min(-1, b, ...ks), bn = P10_W[b][1];
         const tot = ks.filter(k => k >= b).reduce((a, k) => a + c[k] * 10 ** (k - b), 0), steps = []; for (let k = Math.max(...ks); k > b; k--) steps.push(k);
         const one = ks.length === 1 && c[ks[0]] === 1;
+        let sqQ = null;
         make.push({ text: one ? `Take 1 ${P10_W[ks[0]][0]} counter.` : `Make ${K.lab} with ${tool}.`, pic: () => dpvCounters(hi, lo, c) });
-        make.push({ text: steps.map((k, i) => `${i ? 'Then exchange' : 'Exchange'} each ${P10_W[k][0]} for 10 ${P10_W[k - 1][1]}.`).join(' ') });
-        make.push({ text: `Count the ${bn} counters${K.below ? ` (not the ${dpvList(ks.filter(k => k < b).map(k => P10_W[k][1]))})` : ''}${tot >= 20 ? ': in 10s, then 1s' : ''}.` });
+        make.push({ text: one ? `Exchange it for ${bn} counters with the same value.` : steps.map((k, i) => `${i ? 'Then exchange' : 'Exchange'} each ${P10_W[k][0]} for 10 ${P10_W[k - 1][1]}.`).join(' ') });
+        make.push({ text: `Count the ${bn} counters${K.below ? ` (not the ${dpvList(ks.filter(k => k < b).map(k => P10_W[k][1]))})` : ''}${tot >= 20 ? (tot % 10 ? ': in 10s, then 1s' : ': in 10s') : ''}.` });
         if (b === -2 && hi === 0 && !c[0] && lo >= -2) {
           if (one) { see.push({ text: 'Draw a hundred square. 1 column is 1 tenth.', pic: () => dpvSquare(1, 0, { gold: true }) }); see.push({ text: 'Count the small squares in 1 column. Each is 1 hundredth.' }); }
-          else { see.push({ text: `Shade ${K.lab} on a hundred square: a column for each tenth${c[-2] ? ', a small square for each hundredth' : ''}.`, pic: () => dpvSquare(c[-1] || 0, c[-2] || 0) }); see.push({ text: `Each column is 10 hundredths. Count the small squares: the columns in 10s${c[-2] ? ', then the squares' : ''}.` }); }
+          else { see.push({ text: `Shade ${K.lab} on a hundred square: a column for each tenth${c[-2] ? ', a small square for each hundredth' : ''}.`, pic: () => dpvSquare(c[-1] || 0, c[-2] || 0) }); see.push({ text: `Each column is 10 hundredths. Count the small squares: the columns in 10s${c[-2] ? ', then the squares' : ''}.` }); sqQ = `Count the small squares: the columns in 10s${c[-2] ? ', then the squares' : ''}.`; }
         } else if (b === -1 && !K.below && (c[0] || 0) <= 4 && !c[1]) {
           const w = c[0] || 0, p = c[-1] || 0, n = Math.max(1, w + (p ? 1 : 0));
-          if (one) { see.push({ text: 'Draw a bar for 1 whole. Split it into 10 equal parts.', pic: () => dpvBars(1, 0, 0, { gold: true }) }); see.push({ text: 'Each part is 1 tenth. Count the parts.' }); }
+          if (one) { see.push({ text: 'This bar is 1 whole. Each part is 1 tenth.', pic: () => dpvBars(1, 0, 0, { gold: true }) }); see.push({ text: 'Count the parts.' }); }
           else { see.push({ text: `Draw ${n === 1 ? 'a bar' : `${n} bars`} of 10 tenths. Shade ${K.lab}: ${w ? `${w} whole bar${w > 1 ? 's' : ''}` : ''}${w && p ? ' and ' : ''}${p ? `${p} part${p > 1 ? 's' : ''}` : ''}.`, pic: () => dpvBars(n, w, p) }); see.push({ text: `Count the tenths: 10 in each whole bar${p ? ', then the parts' : ''}.` }); }
         } else {
           const N = dpvN(dpvS(ks.reduce((a, k) => a + c[k] * 10 ** (k + 3), 0)));
           see.push({ text: `Write ${K.lab} in a place value chart.`, pic: () => N ? chartOf(N, { heads: Object.fromEntries(steps.map(k => [k, `×10 ${P10_W[k - 1][1]}`])) }) : dpvChart(hi, lo, {}) });
           see.push({ text: `Each ${P10_W[steps[steps.length - 1]][0]} is 10 ${bn}.${steps.length > 1 ? ' Each bigger place is 10 of the next place.' : ''} Count the ${bn} in 10s${K.below ? `. Leave out the ${dpvList(ks.filter(k => k < b).map(k => P10_W[k][1]))}` : ''}.` });
         }
-        qk = { text: see[0].text + ' ' + see[1].text, pic: see[0].pic };
-        if (one) qk = { text: b === -2 ? 'Think of a hundred square. Count the small squares in 1 column.' : b === -1 ? 'Split 1 whole into 10 equal parts. Count the parts.' : `Exchange 1 ${P10_W[b + 1][0]} for ${bn}. Count them.`, pic: see[0].pic };
+        qk = { text: see[0].text + ' ' + (sqQ || see[1].text), pic: see[0].pic };
+        if (one) qk = { text: b === -2 ? 'Think of a hundred square. Count the small squares in 1 column.' : b === -1 ? 'This strip is 1 whole. Each part is 1 tenth. Count the parts.' : `Exchange 1 ${P10_W[b + 1][0]} for ${bn}. Count them.`, pic: see[0].pic };
         return out();
       }
       // up: n of place a, rings of 10 into place a + 1
       const a = K.a, n = K.n, an = P10_W[a][1], bn1 = P10_W[a + 1][0], bnn = P10_W[a + 1][1], rr = Math.floor(n / 10);
       if (K.fromPic) make.push({ text: `Take ${an.replace(/s$/, '')} counters. Make the same as the card.`, pic: () => dpvCounters(Math.max(0, a + 1), Math.min(-1, a), { [a]: n }) });
       else make.push({ text: `Take ${n} ${P10_W[a][0]} counters.`, pic: () => dpvCounters(Math.max(0, a + 1), Math.min(-1, a), { [a]: n }) });
-      make.push({ text: `Ring each group of 10 ${an}. Exchange each ring for 1 ${bn1} counter.`, pic: () => dpvCounters(Math.max(0, a + 1), Math.min(-1, a), { [a]: n }, { ringRows: { [a]: rr } }) });
-      make.push({ text: n % 10 ? `Count the ${bnn}. Then count the ${an} that are left.` : `Count the ${bnn}.` });
-      see.push({ text: `Draw the ${an} in rows of 10. Ring each row of 10. Each ring is 1 ${bn1}.`, pic: () => dpvCounters(Math.max(0, a + 1), Math.min(-1, a), { [a]: n }, { ringRows: { [a]: rr } }) });
+      const ten = n === 10;   // "10 tenths = one": the steps say where the ring goes, not how many it makes
+      make.push({ text: ten ? `Ring the 10 ${an}. Exchange the ring for a counter in the ${bnn} column.` : `Ring each group of 10 ${an}. Exchange each ring for 1 ${bn1} counter.`, pic: () => dpvCounters(Math.max(0, a + 1), Math.min(-1, a), { [a]: n }, { ringRows: { [a]: rr } }) });
+      make.push({ text: n % 10 ? `Count the ${bnn}. Then count the ${an} that are left.` : `Count the ${bnn}.`, pic: () => dpvCounters(Math.max(0, a + 1), Math.min(-1, a), { [a + 1]: rr, [a]: n % 10 }) });
+      see.push({ text: ten ? `Draw the 10 ${an} as a group. Ring the group. The ring goes to the ${bnn} column.` : `Draw the ${an} in groups of 10. Ring each group of 10. Each ring is 1 ${bn1}.`, pic: () => dpvCounters(Math.max(0, a + 1), Math.min(-1, a), { [a]: n }, { ringRows: { [a]: rr } }) });
       see.push({ text: n % 10 ? `Count the rings. Then count the ${an} not in a ring.` : 'Count the rings.' });
+      if (K.choose) see[see.length - 1].text += ` That is how many ${bnn}. Circle the answer that matches.`;
+      if (K.rest) { const rs = `Do the same for ${dpvList(K.rest.map(q => `10 ${P10_W[q][1]}`))}.`; make.push({ text: rs }); see.push({ text: rs }); }
       if (K.num) see.push({ text: a === -1 ? 'Write the number: the ones before the decimal point, the tenths after it.' : `Write the number: 0 ones, the decimal point, then ${dpvList(dpvPlaces(-1, a).map(k => `the ${P10_W[k][1]}`))}. Write 0 in an empty place.` });
-      qk = { text: `Ring each group of 10 ${an}. Count the rings${n % 10 ? `, then the ${an} left` : ''}.`, pic: see[0].pic };
+      qk = { text: K.choose ? `Ring the 10 ${an}. The ring goes to the next column to the left. Circle that column's name.` : `Ring each group of 10 ${an}. Count the rings${n % 10 ? `, then the ${an} left` : ''}.`, pic: see[0].pic };
       return out();
     }
     if (K.k === 'part' || K.k === 'flex') {
@@ -7589,7 +7664,8 @@
         make.push({ text: `Find the value of each column. Count ${dpvList(nz.map(k => `the ${P10_W[k][1]} in ${P10_V(k)}s`))}.` });
         see.push({ text: `Write ${W.s} in a place value chart.`, pic: () => chartOf(W) });
         z0.forEach(k => see.push({ text: `The ${P10_W[k][1]} digit is 0. There is no ${P10_W[k][1]} part.`, pic: () => chartOf(W, { ring: k }) }));
-        see.push({ text: `Write the value of each digit${K.pw ? ' in a part' : ''}.${W.hi >= 1 ? ' For the tens digit, write the digit, then a 0.' : ''} For a digit after the point, write 0, the decimal point, then a 0 for each empty place before the digit.`, pic: () => formPic(f) });
+        see.push({ text: `Write the value of each digit${K.pw ? ' in a part' : ''}.${W.hi >= 1 ? ' For the tens digit, write the digit, then a 0.' : ''}`, pic: () => formPic(f) });
+        dpvAfter(W.lo).forEach(x => see.push({ text: x }));
         if (its.length > 1) { const rest = its.slice(1).map(eqStr); make.push({ text: `Do the same for ${dpvList(rest)}.` }); see.push({ text: `Do the same for ${dpvList(rest)}.` }); }
         qk = { text: `Write ${W.s} in a place value chart. Write the value of each digit.`, pic: () => chartOf(W) };
         return out();
@@ -7607,11 +7683,29 @@
       kn.forEach((p, i) => make.push({ text: `Take away ${p.s}: ${dpvSay(cntOf(p))}.${i === kn.length - 1 ? exLine : ''}`, pic: i === kn.length - 1 && !exs.length ? () => { const g = {}; Object.keys(kc).forEach(k => { g[k] = kc[k]; }); return dpvCounters(hi, loK, cntOf(W), { gone: g }); } : undefined }));
       make.push({ text: 'Count the counters that are left. Write their value in the box.' });
       see.push({ text: `${eqStr(f)}. Find the missing part.`, pic: () => formPic(f) });
-      const rows = [cmdNum(W.s)].concat(kn.map(p => cmdNum(p.s)));
-      see.push({ text: `Write ${W.s} in a place value chart. Write ${dpvList(kn.map(p => p.s))} under it. Take away, column by column.${exs.length ? ` Exchange 1 ${P10_W[exs[exs.length - 1]][0]} for 10 ${P10_W[exs[exs.length - 1] - 1][1]} when a column runs out.` : ''}`, pic: () => cmdChart(rows, hi, Math.min(-1, loK)) });
-      see.push({ text: 'Write what is left in each column. Write it as a decimal in the box.' });
+      const rows = [cmdNum(W.s)].concat(kn.map(p => cmdNum(p.s))), knS = dpvList(kn.map(p => p.s));
+      const sq100 = gn === 3 && W.m < 1000 && loK >= -2 && its.every(x => x.W.m < 1000);   // G3 wholes under 1: the card's hundred square
+      if (sq100) {
+        const wh = W.m / 10, kh = kn.reduce((a2, p) => a2 + p.m / 10, 0), wc = Math.floor(wh / 10), wq = wh % 10;
+        see.push({ text: `Shade ${W.s} on a hundred square: a column for each tenth, a small square for each hundredth.`, pic: () => dpvSquare(wc, wq) });
+        see.push({ text: `Ring ${knS}: the part you know.`, pic: () => dpvSquare(wc, wq, { ring: kh }) });
+        see.push({ text: 'Count the shaded squares not in the ring. Write their value as a decimal in the box.' });
+        qk = { text: `${eqStr(f)}. Shade ${W.s} on a hundred square. Ring ${knS}. Count the rest.`, pic: () => dpvSquare(wc, wq, { ring: kh }) };
+      } else {
+        see.push({ text: `Write ${W.s} in a place value chart. Write ${knS} under it. Take away, column by column.${exs.length ? ` Exchange 1 ${P10_W[exs[exs.length - 1]][0]} for 10 ${P10_W[exs[exs.length - 1] - 1][1]} when a column runs out.` : ''}`, pic: () => dpvTake(rows, hi, Math.min(-1, loK)) });
+        see.push({ text: 'Write what is left in each column. Write it as a decimal in the box.' });
+        qk = { text: `${eqStr(f)}. Take ${knS} away from ${W.s}, column by column.`, pic: () => dpvTake(rows, hi, Math.min(-1, loK)) };
+      }
       if (its.length > 1) { const rest = its.slice(1).map(eqStr); make.push({ text: `Do the same for ${dpvList(rest)}.` }); see.push({ text: `Do the same for ${dpvList(rest)}.` }); }
-      qk = { text: `${eqStr(f)}. Take ${dpvList(kn.map(p => p.s))} away from ${W.s}, column by column.`, pic: () => cmdChart(rows, hi, Math.min(-1, loK)) };
+      return out();
+    }
+    if (K.k === 'counts') {   // "Write 4.27 in ones, tenths and hundredths."
+      const N = K.N;
+      make.push({ text: `Make ${N.s} with ${tool}.`, pic: () => dpvCounters(N.hi, N.lo, cntOf(N)) });
+      make.push({ text: 'Count the counters in each column.' });
+      see.push({ text: `Write ${N.s} in a place value chart.`, pic: () => chartOf(N) });
+      see.push({ text: 'Each digit tells how many of its column. Write each digit with its column name.' });
+      qk = { text: `Write ${N.s} in a place value chart. Write each digit with its column name.`, pic: () => chartOf(N) };
       return out();
     }
     if (K.k === 'draw') {
@@ -7632,17 +7726,19 @@
     }
     if (K.k === 'pic') {
       const cnt = K.cnt, hi = K.hi, lo = K.lo, ks = dpvPlaces(hi, lo), mm = ks.reduce((a, k) => a + (cnt[k] || 0) * 10 ** (k + 3), 0);
-      const nzHi = Math.max(...ks.filter(k => cnt[k])), zeros = ks.filter(k => !cnt[k] && (k < nzHi || k === 0)), cells = {}, gold = {};
+      const nzHi = Math.max(...ks.filter(k => cnt[k])), zeros = ks.filter(k => !cnt[k] && k <= Math.max(0, nzHi)), cells = {}, gold = {};
       ks.forEach(k => { cells[k] = ''; }); const zc = {}; ks.forEach(k => { zc[k] = zeros.includes(k) ? 0 : ''; if (zeros.includes(k)) gold[k] = true; });
       const cols = dpvList(ks.filter(k => k <= Math.max(0, nzHi)).map(k => `the ${P10_W[k][1]}`));
+      const nzLo = Math.min(...ks.filter(k => cnt[k])), zIn = zeros.filter(k => k > nzLo && !(k === 0 && nzHi < 0)), zTr = zeros.filter(k => k < nzLo && k !== 0);
+      const zText = [zIn.length ? 'A column with nothing in it gets a 0. The 0 holds the place.' : '', zeros.includes(0) && nzHi < 0 ? 'No ones: write 0 in the ones.' : '', zTr.length ? `No ${dpvList(zTr.map(k => P10_W[k][1]))}. A 0 at the end changes nothing.` : ''].filter(Boolean).join(' ');
       if (K.digits) {
         make.push({ text: 'Make the number with place value counters: the digit in each column tells how many.', pic: () => dpvCounters(hi, lo, cnt) });
-        see.push({ text: `Read the digit in each column.${K.zero ? ' A column with no digit gets a 0. The 0 holds the place.' : ''}`, pic: () => dpvChart(hi, lo, zc, { gold }) });
+        see.push({ text: `Read the digit in each column.${K.zero ? ' ' + zText.replace('with nothing in it', 'with no digit') : ''}`, pic: () => dpvChart(hi, lo, zc, { gold }) });
       } else {
         make.push({ text: K.loose ? 'Take the same counters as the card. Put each one in its column on a place value chart.' : 'Take place value counters. Make the same as the card.', pic: K.loose ? () => dpvCounters(hi, lo, cnt) : undefined });
         make.push({ text: `Count each column: ${cols}.` });
         see.push({ text: 'Draw a place value chart. Count the counters in each column. Write the count in its box.', pic: () => dpvChart(hi, lo, cells) });
-        if (zeros.length) see.push({ text: `A column with nothing in it gets a 0. The 0 holds the place.${zeros.includes(0) && nzHi < 0 ? ' No ones: write 0 in the ones.' : ''}`, pic: () => dpvChart(hi, lo, zc, { gold }) });
+        if (zeros.length) see.push({ text: zText, pic: () => dpvChart(hi, lo, zc, { gold }) });
       }
       const w0 = nzHi >= 1 ? 'the tens and ones' : 'the ones';
       see.push({ text: K.sent ? `Write each count in the sentences. Then write the number: ${w0}, the decimal point, then the digits after it.` : `Write the number: ${w0}, the decimal point, then the digits after it.${K.pick ? ' Circle it.' : ''}` });
@@ -7662,13 +7758,13 @@
       } else {
         see.push({ text: `Write ${N.s} in a place value chart.`, pic: () => chartOf(N) });
         if (N.m >= 1000) see.push({ text: 'Say the whole number before the point. Then say "and".' });
-        see.push({ text: `Say the digits after the point as one number. The last digit is in the ${last} column: say "${last}".` });
-        qk = { text: `Write ${N.s} in a place value chart. Say the digits after the point as one number, then "${last}".`, pic: () => chartOf(N) };
+        see.push({ text: `Say the digits after the point as one number.${N.d[-1] === 0 ? ' Do not say a 0 at the front.' : ''} The last digit is in the ${last} column: say "${last}".` });
+        qk = { text: `Write ${N.s} in a place value chart. Say the digits after the point as one number, then "${last}".${N.d[-1] === 0 ? ' Do not say a 0 at the front.' : ''}`, pic: () => chartOf(N) };
         if (K.choose) see[see.length - 1].text += ' Circle the words that match.';
       }
-      if (K.words) { see.push({ text: `Then the words: ${N.m >= 1000 ? 'say the whole number, then "and". ' : ''}Say the digits after the point as one number, then "${last}".` }); }
+      if (K.words) { see.push({ text: `Then the words: ${N.m >= 1000 ? 'say the whole number, then "and". ' : ''}Say the digits after the point as one number, then "${last}".${N.d[-1] === 0 ? ' Do not say a 0 at the front.' : ''}` }); }
       if (K.exp) { const it = { W: N, ps: K.exp.split('+').map(x => x.trim()).map(x => x ? dpvN(x) : null) }; if (it.ps.some((p, i) => p === null && K.exp.split('+')[i].trim()) || it.ps.length !== dpvPlaces(N.hi, N.lo).filter(k => N.d[k]).length) return null;
-        see.push({ text: 'Then the expanded form: write the value of each digit. For a digit after the point, write 0, the decimal point, then a 0 for each empty place before the digit.', pic: () => pv3Sum([N.s, '='].concat(...it.ps.map((p, i) => (i ? ['+'] : []).concat([p ? p.s : ''])))) }); }
+        see.push({ text: 'Then the expanded form: write the value of each digit.', pic: () => pv3Sum([N.s, '='].concat(...it.ps.map((p, i) => (i ? ['+'] : []).concat([p ? p.s : ''])))) }); dpvAfter(N.lo).forEach(x => see.push({ text: x })); }
       return out();
     }
     if (K.k === 'w2n') {
@@ -7676,12 +7772,15 @@
       const wd = K.w ? p10Dig(String(K.w)) : { 0: 0 }; dpvPlaces(hi, lo).forEach(q => { cells[q] = q >= 0 ? (wd[q] != null ? wd[q] : null) : ''; });
       if (!K.w) gold[0] = true;
       make.push({ text: `Take ${K.w ? `${K.w} one counter${K.w > 1 ? 's' : ''} and ` : ''}${K.f} ${P10_W[k][K.f === 1 ? 0 : 1].replace(/s$/, '')} counter${K.f === 1 ? '' : 's'}.`, pic: () => dpvCounters(hi, lo, Object.assign(K.w ? cntOf(dpvN(String(K.w))) : {}, { [k]: K.f })) });
-      if (K.f >= 10) make.push({ text: `Exchange each 10 ${P10_W[k][1]} for 1 ${P10_W[k + 1][0]}.` });
-      make.push({ text: 'Count each column.' });
-      if (K.w) see.push({ text: `"${K.ww}" is the whole number. Write it before the decimal point.`, pic: () => dpvChart(hi, lo, cells) });
+      const wc = K.w ? cntOf(dpvN(String(K.w))) : {}, fr = Math.floor(K.f / 10);
+      if (K.f >= 10) { make.push({ text: `Ring each 10 ${P10_W[k][1]}. Exchange each ring for 1 ${P10_W[k + 1][0]}.`, pic: () => dpvCounters(hi, lo, Object.assign({}, wc, { [k]: K.f }), { ringRows: { [k]: fr } }) });
+        make.push({ text: 'Count each column.', pic: () => dpvCounters(hi, lo, Object.assign({}, wc, { [k + 1]: fr, [k]: K.f % 10 })) }); }
+      else make.push({ text: 'Count each column.' });
+      if (K.w) see.push({ text: `${K.nums ? K.ww : `"${K.ww}"`} is the whole number. Write it before the decimal point.`, pic: () => dpvChart(hi, lo, cells) });
       else see.push({ text: 'There is no whole number. Write 0 before the decimal point.', pic: () => dpvChart(hi, lo, cells, { gold }) });
-      see.push({ text: `"${K.fw} ${P10_W[k][1]}": the last digit goes in the ${P10_W[k][1]} column. Write 0 in any empty place after the point.` });
-      qk = { text: `Write the whole number before the point. The last digit goes in the ${P10_W[k][1]} column.`, pic: () => dpvChart(hi, lo, cells, { gold }) };
+      const gapW = dpvPlaces(-1, k + 1).some(q => !N.d[q]);
+      see.push({ text: `${K.nums ? `${K.fw} ${P10_W[k][1]}` : `"${K.fw} ${P10_W[k][1]}"`}: write ${K.f} so the last digit is in the ${P10_W[k][1]} column.${gapW ? ' Write 0 in the empty place after the point.' : ''}` });
+      qk = { text: `Write the whole number before the point. The last digit goes in the ${P10_W[k][1]} column.${gapW ? ' Write 0 in the empty place.' : ''}`, pic: () => dpvChart(hi, lo, cells, { gold }) };
       return out();
     }
     return null;
