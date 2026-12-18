@@ -552,3 +552,201 @@ ROUND5_RULES += [
     {"type": "fractions_scale", "grades": "G5", "note": "round 5: multiplication as scaling: greater or less, compare without multiplying", "pattern": SCALE_PATTERN},
     {"type": "fractions_grid", "grades": "G2", "note": "round 5: rows and columns of same-size squares: count, draw, same size", "pattern": GRID_PATTERN},
 ]
+
+
+# ---------------------------------------------------------------- round 6 (r3, 18 Dec): fraction and decimal word problems
+# fractions_story (fractions.js ROUND 6): the lesson's story gives the kind (params.kind) and its tier (Same), from its own
+# numbers, as the solver (strands/fractions6_test.js) ranks a story. One step only: two-step stories, two questions, three
+# amounts and "explain" stories are left out. Picture stories (G5 Multi-step problems: the story is in the picture) read the
+# picture's stacked numbers ("1 1 2" is 1 1/2). The area of a labeled rectangle is params.form 'pic'.
+ROUND6_RULES = []
+_FX = r"(\d+ \d+/\d+|\d+/\d+)"
+_DX = r"(\d[\d,]*\.\d+)"
+_NAME = r"[A-Z][a-z]+"
+
+
+def _q(s):
+    from fractions import Fraction
+    m = re.match(r"^(\d+) (\d+)/(\d+)$", s)
+    if m:
+        return Fraction(int(m.group(1)) * int(m.group(3)) + int(m.group(2)), int(m.group(3)))
+    return Fraction(s.replace(",", ""))
+
+
+def _parts(s):
+    m = re.match(r"^(?:(\d+) )?(\d+)/(\d+)$", s)
+    return int(m.group(1) or 0), int(m.group(2)), int(m.group(3))
+
+
+def _stacked(pt):
+    """the picture's stacked numbers as fractions: '1 1 2 km' -> '1 1/2 km', '3 4 km' -> '3/4 km'"""
+    pt = re.sub(r"(?<![\d/])(\d+) (\d+) (\d+)(?![\d/])", r"\1 \2/\3", pt)
+    return re.sub(r"(?<![\d/])(\d+) (\d+)(?![\d/])", r"\1/\2", pt)
+
+
+_ADDRANK = {"same0": 0, "same1": 1, "same2": 2, "related0": 3, "related1": 4, "any0": 5, "related2": 6, "any2": 7}
+
+
+def _rel(a, b):
+    return "same" if a == b else "related" if max(a, b) % min(a, b) == 0 else "any"
+
+
+def _two(fr):
+    (w1, n1, d1), (w2, n2, d2) = _parts(fr[0]), _parts(fr[1])
+    mix = (1 if w1 else 0) + (1 if w2 else 0)
+    return _ADDRANK.get(_rel(d1, d2) + str(mix), 5 if _rel(d1, d2) == "any" else 4)
+
+
+def _area_rank(x, y):
+    (w1, n1, d1), (w2, n2, d2) = _parts(x), _parts(y)
+    mx = (1 if w1 else 0) + (1 if w2 else 0)
+    if mx:
+        return 2 + mx
+    u = (1 if n1 == 1 else 0) + (1 if n2 == 1 else 0)
+    return 0 if u == 2 else 1 if u == 1 else 2
+
+
+def _dp(s):
+    return len(s.split(".")[1]) if "." in s else 0
+
+
+# (kind, grades, pattern on the words) ; the tier comes from story_params below
+STORY_PATTERNS = [
+    ("add", "G4 G5", r"^%s eats %s of a bar\. %s eats %s of a bar\. Find how much they eat in all\." % (_NAME, _FX, _NAME, _FX)),
+    ("add", "G4 G5", r"^A jug has %s (?:liter|l|L)\. %s adds %s (?:liter|l|L)\. Find the total\." % (_FX, _NAME, _FX)),
+    ("add", "G4 G5", r"^%s (?:walks|runs) %s km(?: to school)?\. Then (?:%s|he|she) (?:walks|runs) %s km(?: more| to the park)?\. Find (?:how far %s (?:walks|runs)|the total distance)\." % (_NAME, _FX, _NAME, _FX, _NAME)),
+    ("add", "G4 G5", r"^A red ribbon is %s m\. A blue ribbon is %s m\. Find the total length\." % (_FX, _FX)),
+    ("add", "G4 G5", r"^%s reads %s of a book on Monday\. %s reads %s on Tuesday\. Find how much %s reads in all\." % (_NAME, _FX, _NAME, _FX, _NAME)),
+    ("add", "G4 G5", r"^%s drinks %s l of milk and %s l of water\. Find how much she drinks in all\." % (_NAME, _FX, _FX)),
+    ("sub", "G4 G5", r"^%s has %s liters of juice\. %s pours out %s liters\. Find how much juice is left\." % (_NAME, _FX, _NAME, _FX)),
+    ("sub", "G4 G5", r"^A (?:bag|jug) has %s (?:kg|l|liter) of (?:rice|juice|dog food)\. (?:%s|The dog) (?:uses|pours out|eats|drinks) %s (?:kg|l|liter)\. Find how much is left\." % (_FX, _NAME, _FX)),
+    ("sub", "G4 G5", r"^%s has %s bags of sugar\. %s uses %s of a bag\. Find how much is left\." % (_NAME, _FX, _NAME, _FX)),
+    ("diff", "G4 G5", r"^%s walks %s km to school\. %s walks %s km\. How much further does %s walk\?" % (_NAME, _FX, _NAME, _FX, _NAME)),
+    ("diff", "G4 G5", r"^A plant is %s in tall\. Another plant is %s in tall\. Find how much taller the first plant is\." % (_FX, _FX)),
+    ("diff", "G4 G5", r"^%s has %s kg of potatoes and %s kg of carrots\. Find how much heavier the potatoes are\." % (_NAME, _FX, _FX)),
+    ("of", "G4 G5", r"^A class has (\d+) students\. (\d+/\d+) of them walk to school\. How many (?:students )?walk\?"),
+    ("of", "G4 G5", r"^A water bottle holds ([\d,]+) ml\. %s drinks (\d+/\d+) of it\. How much does she drink\?" % _NAME),
+    ("ofleft", "G4 G5", r"^%s has QR ([\d,]+)\. (?:%s|He|She) spends (\d+/\d+) of it(?: on books)?\. How much money does %s have left\?" % (_NAME, _NAME, r"(?:%s|he|she)" % _NAME)),
+    ("ofleft", "G4 G5", r"^([\d,]+) people go on a school trip\. (\d+/\d+) of the people are students\. The rest are adults\. How many adults go on the trip\?"),
+    ("whole", "G1 G4 G5", r"^%s has a ribbon\. (\d+/\d+) of the ribbon is (\d+) cm\. Find the length of the ribbon\." % _NAME),
+    ("whole", "G1 G4 G5", r"^%s runs (\d+) m\. That is (\d+/\d+) of the race\. Find the length of the race\." % _NAME),
+    ("whole", "G1 G4 G5", r"^%s has run (\d+/\d+) of a race\. She has run ([\d,]+) m\. How long is the race\?" % _NAME),
+    ("whole", "G1 G4 G5", r"^(1/\d+) of the people in a town voted\. ([\d,]+) people voted\. Find how many people are in the town\."),
+    ("times", "G4 G5", r"^%s drinks (\d+/\d+) of a jug each day\. He drinks for (\d+) days\. How much does he drink\?" % _NAME),
+    ("times", "G4 G5", r"^%s uses (\d+/\d+) of a cup of rice for 1 pot\. She makes (\d+) pots\. How many cups of rice does she use\? Write a mixed number\." % _NAME),
+    ("times", "G4 G5", r"^%s has (\d+) bottles of juice\. Each bottle has (1/\d+) liter\. How many liters altogether\? Write a mixed number\." % _NAME),
+    ("times", "G4 G5", r"^A ribbon is (\d+ \d+/\d+) m long\. %s needs (\d+) ribbons\. Find how many meters of ribbon %s needs\." % (_NAME, _NAME)),
+    ("divunit", "G5", r"^(?:There are|%s has) (\d+) (?:cups of rice|m|liters of juice|m of rope)(?: long)?\. Each (?:person eats|piece is|cup holds|bowl gets) (1/\d+) (?:cup|m|liter)(?: long)?\. Find the number of (?:people|pieces|cups|bowls)\." % _NAME),
+    ("divunit", "G5", r"^A ribbon is (\d+) m long\. Each piece is (1/\d+) m long\. Find the number of pieces\."),
+    ("fdiv", "G5", r"^%s has (\d+/\d+) of a (?:pizza|cake)\. (?:He|She) (?:cuts it into|shares it equally with) (\d+) (?:equal pieces|children)\. (?:What fraction|Find the fraction)" % _NAME),
+    ("fdiv", "G5", r"^(\d+/\d+) of a pizza is shared equally by (\d+) children\. Find the fraction of the pizza each child gets\."),
+    ("area", "G5", r"^A (?:tile|mat|card|rectangle) is %s m long and %s m wide\. Find (?:its area|the area)\." % (_FX, _FX)),
+    ("recipe", "G5", r"^(?:Rice: (\d+ \d+/\d+) cups\. %s makes (1/2) of the recipe\. How much rice does he need\?|A recipe needs (\d+ \d+/\d+) cups of flour\. %s makes (1/2) of the recipe\. How much flour does she need\?)" % (_NAME, _NAME)),
+    ("who", "G4 G5", r"^%s takes (\d+/\d+) of the marbles\. %s takes (\d+/\d+) of the marbles\. Who has more marbles\?" % (_NAME, _NAME)),
+    ("who", "G4 G5", r"^%s has (\d+ \d+/\d+) bottles of juice\. %s has (\d+ \d+/\d+) bottles\. Who has more juice\?" % (_NAME, _NAME)),
+    ("who", "G4 G5", r"^%s (?:eats|runs|drinks) (\d+/\d+) of (?:a cake|a km|a bottle of water)\. %s (?:eats|runs|drinks) (\d+/\d+) of (?:the same size cake|a km|the same size bottle)\. Who (?:eats more|runs farther|drinks more)\?" % (_NAME, _NAME)),
+    ("dadd", "G3 G4 G5", r"^%s runs (0\.\d) km\. Then she runs (0\.\d) km more\. How far does she run\?" % _NAME),
+    ("dadd", "G3 G4 G5", r"^A book costs QR (\d+\.\d\d)\. A game costs QR (\d+\.\d\d)\. Find the total cost\."),
+    ("dadd", "G3 G4 G5", r"^A bus drives (\d+\.\d+) km\. Then it drives (\d+\.\d+) km\. Find the total distance\."),
+    ("dsub", "G3 G4 G5", r"^%s has QR (1|\d+\.\d\d)\. (?:%s|She|He) (?:spends|buys a pen for) QR (\d+\.\d\d)\. How much (?:money )?is left\?" % (_NAME, _NAME)),
+    ("dsub", "G3 G4 G5", r"^A ribbon is (1) m long\. One piece is (0\.\d+) m\. How long is the rest\?"),
+    ("dsub", "G3 G4 G5", r"^A (?:plank|bottle) (?:is|holds) (\d+\.\d) (?:m long|L of water)\. (?:A worker|%s) (?:cuts off|drinks) (\d+\.\d+) (?:m|L)\. How (?:long is the plank now|much water is left)\?" % _NAME),
+    ("dmul", "G5", r"^%s runs (\d+\.\d+) km every day for (\d) days\. How far does %s run in all\?" % (_NAME, _NAME)),
+    ("dmul", "G5", r"^A (?:banana|cake) has a mass of (\d+\.\d+) kg\. What is the mass of (\d) (?:bananas|cakes)\?"),
+    ("dmul", "G5", r"^A bottle of milk costs QR (\d+\.\d\d)\. How much do (\d) bottles cost\?"),
+    ("ddiv", "G5", r"^%s helped wash the car (\d) times\. %s earned QR (\d+\.\d\d) and got the same amount each time\." % (_NAME, _NAME)),
+    ("ddiv", "G5", r"^%s saved the same amount each week for (\d) weeks\. %s saved QR (\d+\.\d\d) in all\." % (_NAME, _NAME)),
+    ("ddiv", "G5", r"^(\d) rods have a total length of (\d+\.\d+) m\. How long is one rod\?"),
+    ("ddiv", "G5", r"^A plank is (\d+\.\d+) m long\. It is cut into (\d) equal pieces\. How long is each piece\?"),
+    ("dround", "G3 G4", r"^A (?:pen|book|scarf) costs QR (\d+\.\d\d)\. Round it to the nearest riyal\."),
+    ("dround", "G3 G4", r"^%s's bag of rice weighs (\d+\.\d\d) kg\. Round it to 1 decimal place\." % _NAME),
+]
+# picture stories (G5 Multi-step problems): (kind, words, picture)
+STORY_PICS = [
+    ("add", r"^How (?:much does %s drink|far does %s walk) in all\? \|" % (_NAME, _NAME), r"^%s (?:drinks|walks) \d+ \d+(?: \d+)? (?:cup|km)[^.]*\. (?:Then )?%s (?:drinks|walks) \d+ \d+(?: \d+)? (?:cup|km)[^.]*\.$" % (_NAME, _NAME)),
+    ("diff", r"^How much taller is the (?:first plant|sunflower)\? \|", r"^(?:Plant A|A sunflower) is \d+ \d+ \d+ (?:inches|feet) tall\. (?:Plant B|A rose) is \d+ \d+ \d+ (?:inches|feet) tall\.$"),
+    ("diff", r"^How much more water than milk does %s drink\? \|" % _NAME, r"^Milk: \d+ \d+ cup\. Water: \d+ \d+ cup\.$"),
+    ("times", r"^How many tins does the dog eat in (\d+) weeks\? \|", r"^A dog eats \d+ \d+ \d+ tins of food a week\.$"),
+    ("area", r"^Find the area of the rectangle\. \| m²", r"^\d+ \d+ m \d+ \d+ m$"),
+]
+
+
+def story_params(text, answer, pic, P):
+    words = text.split(" | ")[0]
+    for kind, grades, pat in STORY_PATTERNS:
+        if re.match(pat, words):
+            return dict(_story_tier(kind, words), kind=kind, key=None)
+    pt = _pic_text(pic)
+    for kind, wpat, ppat in STORY_PICS:
+        if re.match(wpat, text) and re.match(ppat, pt):
+            Q = dict(_story_tier(kind, _stacked(pt) + " " + words), kind=kind, key=None)
+            if kind == "area":
+                Q["form"] = "pic"
+            return Q
+    return {}
+
+
+def _story_tier(kind, s):
+    fr = re.findall(r"\d+ \d+/\d+|\d+/\d+", s)
+    nums = [x for x in re.findall(r"\d[\d,]*\.\d+|\d[\d,]*", re.sub(r"\d+ \d+/\d+|\d+/\d+", " ", s))]
+    if kind in ("add", "sub", "diff"):
+        return {"tier": _two(fr[:2])}
+    if kind in ("of", "ofleft"):
+        w, n, d = _parts(fr[0])
+        N = int(nums[0].replace(",", ""))
+        return {"tier": (0 if N <= 20 else 1) if n == 1 else (2 if N <= 60 else 3 if N <= 200 else 4)}
+    if kind == "whole":
+        w, n, d = _parts(fr[0])
+        p = int(nums[0].replace(",", ""))
+        if n == 1:
+            return {"tier": 2 if p > 10 else 0 if d == 2 else 1}
+        return {"tier": 4 if p * d // n > 100 else 3}
+    if kind == "times":
+        w, n, d = _parts(fr[0])
+        k = int(nums[0])
+        return {"tier": 3 if w else 2 if n > 1 else 1 if k >= 6 else 0}
+    if kind == "divunit":
+        n, d = int(nums[0]), _parts(fr[0])[2]
+        return {"tier": 2 if n > 6 or d > 6 else 1 if n > 3 or d > 4 else 0}
+    if kind == "fdiv":
+        w, a, b = _parts(fr[0])
+        k = int(nums[0])
+        return {"tier": 0 if a % k == 0 else 1 if a == 1 else 3 if b >= 7 or k >= 5 else 2}
+    if kind == "area":
+        return {"tier": _area_rank(fr[0], fr[1])}
+    if kind == "recipe":
+        big, f = (fr[0], fr[1])
+        w, n, d = _parts(f)
+        return {"tier": (0 if (n, d) == (1, 2) else 2 if n == 1 else 3) + (1 if _parts(big)[0] and (n, d) == (1, 2) else 0)}
+    if kind == "who":
+        (w1, n1, d1), (w2, n2, d2) = _parts(fr[0]), _parts(fr[1])
+        return {"tier": 4 if w1 or w2 else 0 if d1 == d2 else 1 if n1 == n2 else 2 if _rel(d1, d2) == "related" else 3}
+    ds = re.findall(r"\d[\d,]*\.\d+|\d+", s)
+    if kind == "dadd":
+        a, b = _dp(ds[0]), _dp(ds[1])
+        return {"tier": 0 if a == b == 1 else 1 if a == b == 2 else 2}
+    if kind == "dsub":
+        x, y = ds[0], ds[1]
+        return {"tier": (0 if _dp(y) == 2 else 1) if x == "1" else 2 if _dp(x) == 2 else 3}
+    if kind == "dmul":
+        x = [v for v in ds if "." in v][0]
+        return {"tier": 0 if _dp(x) == 1 else 1 if float(x) < 1 else 2}
+    if kind == "ddiv":
+        from fractions import Fraction
+        x = [v for v in ds if "." in v][0]
+        k = [v for v in ds if "." not in v][0]
+        a = Fraction(x) / int(k)
+        return {"tier": 0 if (a * 10).denominator == 1 else 1 if a < 1 else 2}
+    if kind == "dround":
+        x = [v for v in ds if "." in v][0]
+        return {"tier": 2 if "decimal place" in s else 0 if x.endswith("0") else 1}
+    return {}
+
+
+ROUND5_PARAMS["fractions_story"] = story_params
+NO_CHOICES.add("fractions_story")
+for _k in dict.fromkeys(k for k, g, p in STORY_PATTERNS):
+    ROUND6_RULES.append({"type": "fractions_story", "grades": next(g for k, g, p in STORY_PATTERNS if k == _k), "note": "round 6: word problem (" + _k + ")",
+                         "pattern": "|".join("(?:" + p + ")" for k, g, p in STORY_PATTERNS if k == _k)})
+for _k, _w, _p in STORY_PICS:
+    ROUND6_RULES.append({"type": "fractions_story", "grades": "G5", "note": "round 6: picture word problem (" + _k + ")", "pattern": _w, "pic": _p})

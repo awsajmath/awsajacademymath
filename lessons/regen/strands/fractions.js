@@ -2923,6 +2923,376 @@
   demo('fractions_grid', [{ label: 'G2, 3 rows and 4 columns', params: { grade: 'G2', form: 'draw', tier: 1 }, values: { form: 'draw', rows: 3, cols: 4, wide: null, part: '' }, src: 'G2 Partition a rectangle into rows and columns · You Do 3 (exact)' }]);
   // ======================================================================== END ROUND 5
 
+  // ======================================================================== ROUND 6 (r3, 18 Dec): fraction and decimal
+  // word problems. One type, fractions_story; params.kind picks the story (one step each). The story has a checked Qatar
+  // name (K.NAMES, no pronouns: the name is said again), the question asks for one number (or circles a name), and the
+  // frame holds only the answer box and its unit. Easier and Harder stay in the same kind, so a word problem's ladder is
+  // word problems all the way. Every tier is a step (simple). The solver (strands/fractions6_test.js) reads the story.
+  //   add, sub, diff   fractions and mixed numbers: in all / left / how much farther (same, related, any denominators)
+  //   of, ofleft       a fraction of an amount: the part, or the rest
+  //   whole            the part is given: find the whole
+  //   times            a fraction (or mixed number) times a whole number
+  //   divunit          a whole number divided by a unit fraction (how many pieces)
+  //   fdiv             a fraction shared by a whole number (what fraction each)
+  //   area, recipe     a fraction times a fraction (rectangle area; part of a recipe); params.form 'pic': a labeled rectangle
+  //   who              who has more? (compare two fractions; circle the name)
+  //   dadd, dsub, dmul, ddiv, dround   decimals: in all, left, each times n, share, round a price or a mass
+  function nm6(r) { return pick(r, K.NAMES); }
+  function two6(r) { var a = pick(r, K.NAMES), b = a; while (b === a) b = pick(r, K.NAMES); return [a, b]; }
+  function fill6(s, o) { return s.replace(/\{(\w+)\}/g, function (m, k) { return o[k] != null ? o[k] : m; }); }
+  function qv6(w, n, d) { return q5(w * d + n, d); }
+  function ansQ6(a) { var w = Math.floor(a.n / a.d), n = a.n % a.d; return n === 0 ? ansNum(String(w)) : w ? ansMixed(w, n, a.d) : ansFrac(n, a.d); }
+  var ST6 = {
+    add: [{ rel: 'same', mix: 0 }, { rel: 'same', mix: 1 }, { rel: 'same', mix: 2 }, { rel: 'related', mix: 0 }, { rel: 'related', mix: 1 }, { rel: 'any', mix: 0 }, { rel: 'related', mix: 2 }, { rel: 'any', mix: 2 }],
+    of: [{ unit: 1, ds: [2, 3, 4, 5], lo: 4, hi: 20 }, { unit: 1, ds: [3, 4, 5, 6, 8, 10], lo: 21, hi: 100 }, { unit: 0, ds: [3, 4, 5, 6], lo: 6, hi: 60 }, { unit: 0, ds: [3, 4, 5, 6, 8, 10], lo: 61, hi: 200 }, { unit: 0, ds: [3, 4, 5, 6, 8, 9, 10], lo: 201, hi: 990 }],
+    whole: [{ ds: [2], unit: 1, lo: 2, hi: 10 }, { ds: [3, 4], unit: 1, lo: 2, hi: 10 }, { ds: [3, 4, 5, 6, 8, 10], unit: 1, lo: 11, hi: 200 }, { ds: [3, 4, 5, 6, 8], unit: 0, wlo: 12, whi: 100 }, { ds: [3, 4, 5, 6, 8, 10], unit: 0, wlo: 101, whi: 9000 }],
+    times: [{ k: 'unit', n: [2, 5] }, { k: 'unit', n: [6, 10] }, { k: 'non', n: [2, 6] }, { k: 'mixed', n: [2, 6] }],
+    divunit: [{ c: 0 }, { c: 1 }, { c: 2 }],
+    fdiv: [{ c: 0 }, { c: 1 }, { c: 2 }, { c: 3 }],
+    area: [{ a: 'unit', b: 'unit' }, { a: 'non', b: 'unit' }, { a: 'non', b: 'non' }, { a: 'mixed', b: 'frac' }, { a: 'mixed', b: 'mixed' }],
+    recipe: [{ f: 'half', x: 'non' }, { f: 'half', x: 'mixed' }, { f: 'unit', x: 'mixed' }, { f: 'non', x: 'mixed' }],
+    who: [{ k: 'den' }, { k: 'num' }, { k: 'rel' }, { k: 'any' }, { k: 'mixed' }],
+    dadd: [{ dp: [1, 1] }, { dp: [2, 2] }, { dp: [1, 2] }],
+    dsub: [{ c: 'one2' }, { c: 'one3' }, { c: 'money' }, { c: 'mixdp' }],
+    dmul: [{ dp: 1 }, { dp: 2, small: 1 }, { dp: 2 }],
+    ddiv: [{ c: 0 }, { c: 1 }, { c: 2 }],
+    dround: [{ c: 0 }, { c: 1 }, { c: 2 }]
+  };
+  ST6.sub = ST6.add; ST6.diff = ST6.add; ST6.ofleft = ST6.of;
+  Object.keys(ST6).forEach(function (k) { ST6[k].forEach(function (t) { t.simple = 1; }); });
+  var DEF6 = { add: { G4: 3, G5: 5 }, sub: { G4: 3, G5: 5 }, diff: { G4: 3, G5: 5 }, of: { G3: 1, G4: 2, G5: 3 }, ofleft: { G3: 1, G4: 2, G5: 3 },
+    whole: { G1: 1, G4: 3, G5: 2 }, times: { G4: 2, G5: 3 }, divunit: { G5: 1 }, fdiv: { G5: 2 }, area: { G5: 2 }, recipe: { G5: 1 }, who: { G4: 2, G5: 3 },
+    dadd: { G3: 1, G4: 1, G5: 2 }, dsub: { G3: 1, G4: 2, G5: 3 }, dmul: { G5: 1 }, ddiv: { G5: 1 }, dround: { G3: 1, G4: 1 } };
+
+  // the stories: {A} {B} names, {x} {y} the numbers as text, {n} {k} whole numbers, {u} the unit
+  var TX6 = {
+    add: [['{A} walks {x} km to school. Then {A} walks {y} km to the park.', 'How far does {A} walk in all?', '[] km'],
+      ['A jug has {x} L of juice. {A} adds {y} L of juice.', 'How much juice is in the jug now?', '[] L'],
+      ['{A} has a red ribbon {x} m long and a blue ribbon {y} m long.', 'Find the total length.', '[] m'],
+      ['{A} drinks {x} L of milk and {y} L of water.', 'How much does {A} drink in all?', '[] L']],
+    sub: [['A bag has {x} kg of rice. {A} uses {y} kg.', 'How much rice is left?', '[] kg'],
+      ['A jug has {x} L of juice. {A} drinks {y} L.', 'How much juice is left?', '[] L'],
+      ['{A} has {x} m of ribbon. {A} cuts off {y} m.', 'How much ribbon is left?', '[] m'],
+      ['{A} has {x} kg of flour. {A} uses {y} kg for a cake.', 'How much flour is left?', '[] kg']],
+    diff: [['{A} walks {x} km. {B} walks {y} km.', 'How much farther does {A} walk?', '[] km'],
+      ['{A} has a palm tree {x} m tall. {B} has a tree {y} m tall.', 'How much taller is the palm tree?', '[] m'],
+      ['{A} has {x} kg of dates. {B} has {y} kg of dates.', 'How many more kg does {A} have?', '[] kg'],
+      ['{A} has a rope {x} m long. {B} has a rope {y} m long.', "How much longer is {A}'s rope?", '[] m']],
+    of: [['{A} is in a class of {n} students. {x} of them walk to school.', 'How many students walk?', '[] students'],
+      ['{A} has QR {n}. {A} spends {x} of it on books.', 'How much money does {A} spend?', 'QR []'],
+      ['A bottle holds {n} ml of water. {A} drinks {x} of it.', 'How much water does {A} drink?', '[] ml'],
+      ['{A} has {n} date palms on a farm. {x} of them are tall.', 'How many palms are tall?', '[] palms']],
+    ofleft: [['{A} has QR {n}. {A} spends {x} of it.', 'How much money does {A} have left?', 'QR []'],
+      ['{n} people go on a trip with {A}. {x} of them are students. The rest are adults.', 'How many adults go on the trip?', '[] adults'],
+      ['{A} has {n} boxes of dates. {A} sells {x} of the boxes.', 'How many boxes are left?', '[] boxes'],
+      ['A bottle holds {n} ml of water. {A} drinks {x} of it.', 'How much water is left?', '[] ml']],
+    whole: [['{A} runs {p} m. That is {x} of the race.', 'How long is the race?', '[] m'],
+      ['{A} has a ribbon. {x} of the ribbon is {p} cm.', 'How long is the ribbon?', '[] cm'],
+      ['{A} has some stickers. {x} of them are red. {A} has {p} red stickers.', 'How many stickers does {A} have?', '[] stickers'],
+      ['{A} reads {p} pages. That is {x} of the book.', 'How many pages are in the book?', '[] pages']],
+    times: [['{A} drinks {x} L of juice each day. {A} drinks juice for {n} days.', 'How much juice does {A} drink in all?', '[] L'],
+      ['{A} uses {x} cups of rice for 1 pot. {A} makes {n} pots.', 'How many cups of rice does {A} use?', '[] cups'],
+      ['A ribbon is {x} m long. {A} needs {n} ribbons.', 'How many meters of ribbon does {A} need?', '[] m'],
+      ['{A} has {n} bottles of juice. Each bottle has {x} L.', 'How many liters does {A} have in all?', '[] L']],
+    divunit: [['{A} has a ribbon {n} m long. {A} cuts pieces {x} m long.', 'How many pieces does {A} get?', '[] pieces'],
+      ['{A} has {n} cups of rice. Each bowl gets {x} cup.', 'How many bowls does {A} fill?', '[] bowls'],
+      ['{A} has {n} liters of juice. Each cup holds {x} liter.', 'How many cups does {A} fill?', '[] cups'],
+      ['{A} has {n} m of rope. Each piece is {x} m long.', 'How many pieces does {A} get?', '[] pieces']],
+    fdiv: [['{A} has {x} of a pizza. {A} cuts it into {n} equal pieces.', 'What fraction of the whole pizza is each piece?', '[] of the pizza'],
+      ['{A} has {x} of a cake. {A} shares it equally with {n} children.', 'What fraction of the cake does each child get?', '[] of the cake'],
+      ['{A} has {x} of a bar of chocolate. {A} shares it equally with {n} friends.', 'What fraction of the bar does each friend get?', '[] of the bar']],
+    area: [['{A} has a tile. It is {x} m long and {y} m wide.', 'Find the area of the tile.', '[] m²'],
+      ['{A} has a mat. It is {x} m long and {y} m wide.', 'Find the area of the mat.', '[] m²'],
+      ['{A} has a card. It is {x} m long and {y} m wide.', 'Find the area of the card.', '[] m²']],
+    recipe: [['A recipe needs {y} cups of flour. {A} makes {x} of the recipe.', 'How much flour does {A} need?', '[] cups'],
+      ['A recipe needs {y} cups of rice. {A} makes {x} of the recipe.', 'How much rice does {A} need?', '[] cups']],
+    who: [['{A} eats {x} of a cake. {B} eats {y} of the same size cake.', 'Who eats more?'],
+      ['{A} runs {x} km. {B} runs {y} km.', 'Who runs farther?'],
+      ['{A} drinks {x} of a bottle of water. {B} drinks {y} of the same size bottle.', 'Who drinks more?']],
+    whomix: [['{A} has {x} bottles of juice. {B} has {y} bottles of juice.', 'Who has more juice?'],
+      ['{A} runs {x} km. {B} runs {y} km.', 'Who runs farther?']],
+    dadd: [['{A} runs {x} km. Then {A} runs {y} km more.', 'How far does {A} run in all?', '[] km'],
+      ['{A} rides a bus {x} km. Then {A} rides {y} km more.', 'Find the total distance.', '[] km']],
+    daddqr: [['{A} buys a book for QR {x} and a game for QR {y}.', 'Find the total cost.', 'QR []']],
+    dsub: [['A ribbon is {x} m long. {A} cuts off {y} m.', 'How long is the rest of the ribbon?', '[] m'],
+      ['A plank is {x} m long. {A} cuts off {y} m.', 'How long is the plank now?', '[] m'],
+      ['A bottle holds {x} L of water. {A} drinks {y} L.', 'How much water is left?', '[] L']],
+    dsubqr: [['{A} has QR {x}. {A} buys a pen for QR {y}.', 'How much money is left?', 'QR []'],
+      ['{A} has QR {x}. {A} spends QR {y}.', 'How much money is left?', 'QR []']],
+    dmul: [['{A} buys {n} bananas. Each banana has a mass of {x} kg.', 'What is the mass of the {n} bananas?', '[] kg'],
+      ['{A} runs {x} km every day for {n} days.', 'How far does {A} run in all?', '[] km']],
+    dmulqr: [['A bottle of milk costs QR {x}. {A} buys {n} bottles.', 'How much does {A} pay?', 'QR []']],
+    ddiv: [['{A} has {n} rods. Together they are {x} m long. The rods are all the same length.', 'How long is one rod?', '[] m'],
+      ['A plank is {x} m long. {A} cuts it into {n} equal pieces.', 'How long is each piece?', '[] m']],
+    ddivqr: [['{A} saves the same amount each week for {n} weeks. {A} saves QR {x} in all.', 'How much does {A} save each week?', 'QR []']],
+    dround: [['{A} sees a pen. It costs QR {x}.', 'Round the price to the nearest riyal.', 'QR []'],
+      ['{A} sees a book. It costs QR {x}.', 'Round the price to the nearest riyal.', 'QR []']],
+    dround1: [["{A}'s bag of rice weighs {x} kg.", 'Round the mass to 1 decimal place.', '[] kg'],
+      ["{A}'s bag of flour weighs {x} kg.", 'Round the mass to 1 decimal place.', '[] kg']]
+  };
+
+  function dec6(u, dp) { return dstr(u, dp); }                      // units -> '0.45'
+  function lastNZ6(u) { return u % 10 !== 0; }
+  function pickFr6(r, cls, dmax) {                                  // a fraction of a class: unit, non (non-unit proper), mixed
+    for (var t = 0; t < 200; t++) {
+      var d = ri(r, 2, dmax || 8), k = cls === 'unit' ? 1 : ri(r, cls === 'non' ? 2 : 1, d - 1), w = cls === 'mixed' ? ri(r, 1, 2) : 0;
+      if (cls === 'non' && d < 3) continue;
+      if (gcd(k, d) !== 1) continue;
+      return qv6(w, k, d);
+    }
+    return q5(3, 4);
+  }
+  function pick6(r, t, P) {
+    var kind = ST6[P.kind] ? P.kind : 'add';
+    var v = { kind: kind, ctx: ri(r, 1, 1e9) }, tries, a, b, d, k, n, x, y, R, L;
+    for (tries = 0; tries < 4000; tries++) {
+      if (kind === 'add' || kind === 'sub' || kind === 'diff') {
+        var ds = dens(r, t.rel), d1 = ds[0], d2 = ds[1];
+        if (t.rel === 'same' && d1 > 10) continue;
+        var n1 = ri(r, 1, d1 - 1), n2 = ri(r, 1, d2 - 1), w1 = 0, w2 = 0;
+        if (gcd(n1, d1) !== 1 || gcd(n2, d2) !== 1) continue;
+        if (t.mix === 1) w1 = ri(r, 1, 5);
+        if (t.mix === 2) { w1 = ri(r, kind === 'add' ? 1 : 2, 6); w2 = ri(r, 1, kind === 'add' ? 4 : w1 - 1); }
+        x = qv6(w1, n1, d1); y = qv6(w2, n2, d2); L = lcm(d1, d2);
+        R = kind === 'add' ? qa5(x, y) : qs5(x, y);
+        if (R.n <= 0 || R.d !== L) continue;
+        return Object.assign(v, { x: x, y: y, R: R });
+      }
+      if (kind === 'of' || kind === 'ofleft') {
+        d = pick(r, t.ds); n = ri(r, Math.ceil(t.lo / d), Math.floor(t.hi / d)) * d;
+        if (n < t.lo || n > t.hi || n < d) continue;
+        k = t.unit ? 1 : properK(r, d);
+        if (!t.unit && k === 1) continue;
+        return Object.assign(v, { x: q5(k, d), n: n, R: q5(kind === 'of' ? n / d * k : n - n / d * k) });
+      }
+      if (kind === 'whole') {
+        d = pick(r, t.ds); k = t.unit ? 1 : properK(r, d);
+        if (!t.unit && k === 1) continue;
+        if (t.unit) { var p = ri(r, t.lo, t.hi); n = p * d; if (n > 1000) continue; }
+        else { n = ri(r, Math.ceil(t.wlo / d), Math.floor(t.whi / d)) * d; if (n > 999) n = Math.round(n / (10 * d)) * 10 * d; if (n < t.wlo || n > t.whi) continue; }
+        return Object.assign(v, { x: q5(k, d), p: n / d * k, R: q5(n) });
+      }
+      if (kind === 'times') {
+        n = ri(r, t.n[0], t.n[1]); x = pickFr6(r, t.k, 8);
+        if (t.k === 'unit' && x.d > 6) continue;
+        R = qm5(x, q5(n));
+        if (R.d !== x.d || R.d === 1) continue;
+        return Object.assign(v, { x: x, n: n, R: R });
+      }
+      if (kind === 'divunit') {
+        n = ri(r, 2, [3, 6, 10][t.c]); d = ri(r, 2, [4, 6, 10][t.c]);
+        if (t.c === 1 && !(n > 3 || d > 4)) continue;
+        if (t.c === 2 && (!(n > 6 || d > 6) || n * d > 60)) continue;
+        return Object.assign(v, { x: q5(1, d), n: n, R: q5(n * d) });
+      }
+      if (kind === 'fdiv') {
+        var bb = ri(r, 2, t.c === 3 ? 12 : t.c === 0 ? 9 : 6), kk = ri(r, 2, t.c === 3 ? 6 : t.c === 0 ? 3 : 4), aa = t.c === 1 ? 1 : ri(r, 2, bb - 1);
+        if (gcd(aa, bb) !== 1) continue;
+        if (t.c === 0 && aa % kk) continue;
+        if (t.c >= 2 && (aa % kk === 0 || gcd(aa, kk) !== 1)) continue;
+        if (t.c === 2 && (bb >= 7 || kk >= 5)) continue;
+        if (t.c === 3 && !(bb >= 7 || kk >= 5)) continue;
+        R = qd5(q5(aa, bb), q5(kk));
+        if (t.c === 0 && R.d !== bb) continue;
+        return Object.assign(v, { x: q5(aa, bb), n: kk, R: R });
+      }
+      if (kind === 'area') {
+        x = pickFr6(r, t.a, t.a === 'mixed' ? 4 : 8);
+        y = pickFr6(r, t.b === 'frac' ? (r() < 0.5 ? 'unit' : 'non') : t.b, t.b === 'mixed' ? 4 : 8);
+        if (t.a === 'unit' && t.b === 'unit' && x.d === y.d) continue;
+        R = qm5(x, y);
+        if (R.d === 1 || qeq5(x, y) && t.a !== t.b) continue;
+        return Object.assign(v, { x: x, y: y, R: R });
+      }
+      if (kind === 'recipe') {
+        x = t.f === 'half' ? q5(1, 2) : t.f === 'unit' ? q5(1, pick(r, [3, 4])) : pick(r, [q5(2, 3), q5(3, 4)]);
+        y = pickFr6(r, t.x, t.x === 'mixed' ? 6 : 8);
+        R = qm5(x, y);
+        if (R.d === 1) continue;
+        return Object.assign(v, { x: x, y: y, R: R });
+      }
+      if (kind === 'who') {
+        var D1, D2, N1, N2, W = 0, W2 = 0;
+        if (t.k === 'den') { D1 = D2 = ri(r, 3, 12); N1 = ri(r, 1, D1 - 1); N2 = ri(r, 1, D1 - 1); }
+        else if (t.k === 'num') { N1 = N2 = ri(r, 1, 7); D1 = ri(r, N1 + 1, 12); D2 = ri(r, N1 + 1, 12); if (D1 === D2) continue; }
+        else if (t.k === 'rel') { var dd = dens(r, 'related'); D1 = dd[0]; D2 = dd[1]; N1 = ri(r, 1, D1 - 1); N2 = ri(r, 1, D2 - 1); if (N1 === N2) continue; }
+        else if (t.k === 'any') { var de = dens(r, 'any'); D1 = de[0]; D2 = de[1]; N1 = ri(r, 1, D1 - 1); N2 = ri(r, 1, D2 - 1); if (N1 === N2 || D1 > 12 || D2 > 12) continue; }
+        else { D1 = D2 = ri(r, 3, 10); N1 = ri(r, 1, D1 - 1); N2 = ri(r, 1, D1 - 1); W = ri(r, 1, 4); W2 = r() < 0.5 ? W : W + (r() < 0.5 ? 1 : -1); if (W2 < 1) continue; if (W2 !== W && (N1 > N2) === (W > W2)) continue; }
+        if (gcd(N1, D1) !== 1 || gcd(N2, D2) !== 1) continue;
+        x = qv6(W, N1, D1); y = qv6(W2, N2, D2);
+        if (qeq5(x, y)) continue;
+        if (t.k === 'any' && (D1 % D2 === 0 || D2 % D1 === 0)) continue;
+        return Object.assign(v, { x: x, y: y, mixed: t.k === 'mixed' });
+      }
+      if (kind === 'dadd') {
+        var dpa = t.dp[0], dpb = t.dp[1];
+        var ua = dpa === 1 ? ri(r, 2, dpb === 2 ? 1999 : 99) : ri(r, 101, 1999), ub = dpb === 1 ? ri(r, 2, 99) : ri(r, dpa === 1 ? 101 : 101, 1999);
+        if (!lastNZ6(ua) || !lastNZ6(ub)) continue;
+        var sc = Math.max(dpa, dpb), S = ua * Math.pow(10, sc - dpa) + ub * Math.pow(10, sc - dpb);
+        if (!lastNZ6(S)) continue;
+        v.qr = sc === 2 && dpa === 2 && dpb === 2 && r() < 0.5;
+        return Object.assign(v, { xs: dec6(ua, dpa), ys: dec6(ub, dpb), as: dec6(S, sc) });
+      }
+      if (kind === 'dsub') {
+        var X, Y, sx, sy;
+        if (t.c === 'one2') { X = 100; Y = ri(r, 11, 89); sx = 2; sy = 2; }
+        else if (t.c === 'one3') { X = 1000; Y = ri(r, 101, 899); sx = 3; sy = 3; }
+        else if (t.c === 'money') { X = ri(r, 2, 20) * 100 + pick(r, [0, 0, 50, 25, 75]); Y = ri(r, 101, X - 50); sx = 2; sy = 2; }
+        else { X = ri(r, 11, 99) * 10; Y = ri(r, 11, X - 5); sx = 2; sy = 2; }
+        if (!lastNZ6(Y) || Y >= X || !lastNZ6(X - Y)) continue;
+        v.qr = t.c === 'money' || t.c === 'one2' && r() < 0.5;
+        var xs = t.c === 'one2' || t.c === 'one3' ? '1' : t.c === 'mixdp' ? dec6(X / 10, 1) : dec6(X, 2);
+        return Object.assign(v, { xs: xs, ys: dec6(Y, sy), as: dec6(X - Y, sx), c: t.c });
+      }
+      if (kind === 'dmul') {
+        n = ri(r, 2, 9);
+        var ux = t.dp === 1 ? ri(r, 2, 99) : t.small ? ri(r, 11, 99) : ri(r, 101, 999), dpx = t.dp;
+        if (!lastNZ6(ux) || !lastNZ6(ux * n)) continue;
+        v.qr = t.dp === 2 && !t.small;
+        return Object.assign(v, { xs: dec6(ux, dpx), n: n, as: dec6(ux * n, dpx) });
+      }
+      if (kind === 'ddiv') {
+        n = ri(r, 2, 9);
+        var ua2 = t.c === 0 ? ri(r, 2, 29) : t.c === 1 ? ri(r, 11, 99) : ri(r, 101, 999), dpa2 = t.c === 0 ? 1 : 2;
+        if (!lastNZ6(ua2) || !lastNZ6(ua2 * n) && t.c !== 2) continue;
+        v.qr = t.c === 2;
+        return Object.assign(v, { xs: dec6(ua2 * n, dpa2), n: n, as: dec6(ua2, dpa2) });
+      }
+      if (kind === 'dround') {
+        var u3, ans3;
+        if (t.c === 0) { u3 = ri(r, 1, 49) * 100 + ri(r, 1, 9) * 10; ans3 = String(Math.floor(u3 / 100) + (u3 % 100 >= 50 ? 1 : 0)); v.xs = dec6(u3, 2); }
+        else if (t.c === 1) { u3 = ri(r, 101, 4999); if (!lastNZ6(u3) || u3 % 100 < 10) continue; ans3 = String(Math.floor(u3 / 100) + (u3 % 100 >= 50 ? 1 : 0)); v.xs = dec6(u3, 2); }
+        else { u3 = ri(r, 101, 999); if (!lastNZ6(u3)) continue; var t10 = Math.floor(u3 / 10) + (u3 % 10 >= 5 ? 1 : 0); if (t10 % 10 === 0) continue; ans3 = dec6(t10, 1); v.xs = dec6(u3, 2); }
+        return Object.assign(v, { as: ans3, c: t.c });
+      }
+    }
+    throw new Error('fractions_story: no numbers (' + kind + ')');
+  }
+  var QW6 = { add: 'add', sub: 'subtract', diff: 'subtract' };
+  function storySteps6(v, a, P) {
+    var x = v.x && mixOf5(v.x), y = v.y && mixOf5(v.y), s = [], kind = v.kind;
+    if (kind === 'add' || kind === 'sub' || kind === 'diff') {
+      var op = kind === 'add' ? '+' : '−', L = v.R.d;
+      s.push({ text: kind === 'add' ? 'Put the two amounts together: add.' : kind === 'sub' ? 'Some is used. Find what is left: subtract.' : 'Compare the two amounts: subtract.',
+        change: x + ' ' + op + ' ' + y, say: 'Read the story. We ' + QW6[kind] + '.' });
+      if (v.x.d !== v.y.d) s.push({ text: 'Make the denominators the same.', change: 'both in ' + denWord(L) + ' (' + L + ')', say: 'Find a common denominator: ' + L + '.' });
+      s.push({ text: (kind === 'add' ? 'Add' : 'Subtract') + ' the wholes and the parts.', change: x + ' ' + op + ' ' + y + ' = ' + a.text, say: 'Exchange a whole if you need to.' });
+    } else if (kind === 'of' || kind === 'ofleft') {
+      var q = v.n / v.x.d, part = q * v.x.n;
+      s.push({ text: 'Split ' + v.n + ' into ' + v.x.d + ' equal parts.', change: v.n + ' ÷ ' + v.x.d + ' = ' + q, say: 'The denominator is ' + v.x.d + '.' });
+      if (v.x.n > 1) s.push({ text: 'Take ' + v.x.n + ' parts.', change: q + ' × ' + v.x.n + ' = ' + part, say: 'The numerator is ' + v.x.n + '.' });
+      if (kind === 'ofleft') s.push({ text: 'Find the rest.', change: v.n + ' − ' + part + ' = ' + a.text, say: 'The rest is the whole take away the part.' });
+      else s.push({ text: 'Write the answer.', change: x + ' of ' + v.n + ' = ' + a.text, say: 'That is the answer.' });
+    } else if (kind === 'whole') {
+      var one = v.p / v.x.n;
+      if (v.x.n > 1) s.push({ text: 'Find one part.', change: v.p + ' ÷ ' + v.x.n + ' = ' + one, say: v.x.n + ' parts are ' + v.p + '.' });
+      else s.push({ text: 'One part is ' + v.p + '.', change: '1 part = ' + v.p, say: x + ' is one part.' });
+      s.push({ text: 'The whole has ' + v.x.d + ' equal parts.', change: v.x.d + ' parts', say: 'The denominator tells us.' });
+      s.push({ text: 'Multiply one part by ' + v.x.d + '.', change: one + ' × ' + v.x.d + ' = ' + a.text, say: 'That is the whole.' });
+    } else if (kind === 'times') {
+      var im = v.x.n + '/' + v.x.d;
+      s.push({ text: 'The same amount ' + v.n + ' times: multiply.', change: x + ' × ' + v.n, say: 'Equal amounts, so we multiply.' });
+      if (v.x.n > v.x.d) s.push({ text: 'Change to an improper fraction.', change: x + ' = ' + im, say: 'Make the mixed number improper.' });
+      s.push({ text: 'Multiply the numerator.', change: im + ' × ' + v.n + ' = ' + (v.x.n * v.n) + '/' + v.x.d, say: 'The denominator stays the same.' });
+      s.push({ text: 'Write the answer.', change: a.text, say: 'Change to a mixed number if you can.' });
+    } else if (kind === 'divunit') {
+      s.push({ text: 'How many ' + x + ' pieces in ' + v.n + '?', change: v.n + ' ÷ ' + x, say: 'We divide by a unit fraction.' });
+      s.push({ text: 'There are ' + v.x.d + ' in each whole.', change: v.x.d + ' in 1', say: 'One whole has ' + v.x.d + ' pieces.' });
+      s.push({ text: 'Multiply by ' + v.x.d + '.', change: v.n + ' × ' + v.x.d + ' = ' + a.text, say: 'That is the number.' });
+    } else if (kind === 'fdiv') {
+      s.push({ text: 'Share ' + x + ' into ' + v.n + ' equal parts.', change: x + ' ÷ ' + v.n, say: 'We divide the fraction.' });
+      if (v.x.n % v.n === 0) s.push({ text: 'Divide the numerator.', change: v.x.n + ' ÷ ' + v.n + ' = ' + (v.x.n / v.n), say: 'The numerator shares evenly.' });
+      else s.push({ text: 'Multiply the denominator.', change: v.x.d + ' × ' + v.n + ' = ' + (v.x.d * v.n), say: 'Each part is smaller.' });
+      s.push({ text: 'Write the answer.', change: x + ' ÷ ' + v.n + ' = ' + a.text, say: 'That is each share.' });
+    } else if (kind === 'area' || kind === 'recipe') {
+      var px = v.x.n + '/' + v.x.d, py = v.y.n + '/' + v.y.d, raw = (v.x.n * v.y.n) + '/' + (v.x.d * v.y.d);
+      s.push({ text: kind === 'area' ? 'Area = length × width.' : x + ' of the recipe: multiply.', change: x + ' × ' + y, say: kind === 'area' ? 'Multiply the sides.' : 'Of means multiply.' });
+      if (v.x.n > v.x.d || v.y.n > v.y.d) s.push({ text: 'Change mixed numbers to improper fractions.', change: px + ' × ' + py, say: 'Make them improper.' });
+      s.push({ text: 'Multiply the numerators and the denominators.', change: px + ' × ' + py + ' = ' + raw, say: 'Top times top, bottom times bottom.' });
+      s.push({ text: 'Simplify. Write the answer.', change: raw + ' = ' + a.text, say: 'Write it in its simplest form.' });
+    } else if (kind === 'who') {
+      if (v.mixed) s.push({ text: 'Compare the wholes first.', change: Math.floor(v.x.n / v.x.d) + ' and ' + Math.floor(v.y.n / v.y.d), say: 'More wholes means more.' });
+      else if (v.x.d === v.y.d) s.push({ text: 'Same denominator. Compare the numerators.', change: v.x.n + ' and ' + v.y.n, say: 'More parts of the same size is more.' });
+      else if (v.x.n === v.y.n) s.push({ text: 'Same numerator. Compare the denominators.', change: v.x.d + ' and ' + v.y.d, say: 'Fewer parts means bigger parts.' });
+      else { var Lw = lcm(v.x.d, v.y.d); s.push({ text: 'Make the denominators the same.', change: x + ' = ' + (v.x.n * Lw / v.x.d) + '/' + Lw + ', ' + y + ' = ' + (v.y.n * Lw / v.y.d) + '/' + Lw, say: 'Use ' + Lw + ' as the denominator.' }); }
+      s.push({ text: 'Find the greater fraction.', change: (qcmp5(v.x, v.y) > 0 ? x + ' > ' + y : x + ' < ' + y), say: 'Which one is greater?' });
+      s.push({ text: 'Circle the name.', change: a.text, say: a.text + ' has more.' });
+    } else if (kind === 'dadd' || kind === 'dsub') {
+      var o = kind === 'dadd' ? '+' : '−';
+      s.push({ text: kind === 'dadd' ? 'Put the two amounts together: add.' : 'Find what is left: subtract.', change: v.xs + ' ' + o + ' ' + v.ys, say: 'Read the story. We ' + (kind === 'dadd' ? 'add' : 'subtract') + '.' });
+      s.push({ text: 'Line up the decimal points.', change: 'ones under ones, tenths under tenths', say: 'Write zeros in empty places.' });
+      s.push({ text: (kind === 'dadd' ? 'Add' : 'Subtract') + ' from the right.', change: v.xs + ' ' + o + ' ' + v.ys + ' = ' + a.text, say: 'Exchange when you need to.' });
+    } else if (kind === 'dmul') {
+      s.push({ text: 'The same amount ' + v.n + ' times: multiply.', change: v.xs + ' × ' + v.n, say: 'Equal amounts, so we multiply.' });
+      s.push({ text: 'Multiply without the point.', change: units(v.xs, dpOf(v.xs)) + ' × ' + v.n + ' = ' + units(v.xs, dpOf(v.xs)) * v.n, say: 'Work with whole numbers first.' });
+      s.push({ text: 'Put the point back.', change: v.xs + ' × ' + v.n + ' = ' + a.text, say: 'The answer has ' + dpOf(v.xs) + ' decimal places.' });
+    } else if (kind === 'ddiv') {
+      s.push({ text: 'Share into ' + v.n + ' equal parts: divide.', change: v.xs + ' ÷ ' + v.n, say: 'Equal parts, so we divide.' });
+      s.push({ text: 'Use short division. Keep the point in line.', change: 'the point stays in place', say: 'Divide each digit from the left.' });
+      s.push({ text: 'Write the answer.', change: v.xs + ' ÷ ' + v.n + ' = ' + a.text, say: 'That is one part.' });
+    } else {
+      s.push({ text: v.c === 2 ? 'Look at the hundredths digit.' : 'Look at the tenths digit.', change: v.c === 2 ? v.xs.charAt(v.xs.length - 1) : v.xs.split('.')[1].charAt(0), say: '5 or more rounds up.' });
+      s.push({ text: 'Round.', change: v.xs + ' rounds to ' + a.text, say: 'That is the rounded number.' });
+    }
+    return s;
+  }
+  function rectPic6(x, y, unit) {
+    var W = 420, Hh = 200, s = '<rect data-part="rect" x="40" y="70" width="' + W + '" height="' + Hh + '" fill="#d6ecd0" stroke="' + INK + '" stroke-width="3"/>';
+    function lab(cx, cy, q, nm) {
+      var w = Math.floor(q.n / q.d), n = q.n % q.d, g = '<g data-part="' + nm + '" data-v="' + mixOf5(q) + '">';
+      if (w) g += txt(cx - 34, cy + 10, w, 30);
+      g += sfrac(cx + (w ? 4 : 0), cy, n, q.d, 26).replace('data-part="sfrac"', 'data-part="sf"') + txt(cx + (w ? 48 : 40), cy + 10, unit, 26);
+      return g + '</g>';
+    }
+    s += lab(40 + W / 2, 36, x, 'len') + lab(40 + W + 50, 70 + Hh / 2, y, 'wid');
+    return svgWrap(W + 140, Hh + 100, s, 'rectangle');
+  }
+  reg5('fractions_story', {
+    label: 'Fraction and decimal word problems', grades: ['G1', 'G3', 'G4', 'G5'],
+    tiers: function (P) { return ST6[P.kind] || ST6.add; },
+    defaultTier: function (P, list) { var g = (DEF6[P.kind] || DEF6.add)[P.grade]; return g != null ? Math.min(g, list.length - 1) : Math.min(1, list.length - 1); },
+    pick: function (r, t, P) { return pick6(r, t, P); },
+    build: function (v, P) {
+      var r = mulberry(v.ctx || 7), nm = two6(r), kind = v.kind, a, tpl, list, o = { A: nm[0], B: nm[1] };
+      if (kind === 'who') {
+        list = v.mixed ? TX6.whomix : TX6.who; tpl = list[ri(r, 0, list.length - 1)];
+        o.x = mixOf5(v.x); o.y = mixOf5(v.y);
+        var right = qcmp5(v.x, v.y) > 0 ? 0 : 1, it = nm[right];
+        a = { text: it };
+        var steps = storySteps6(v, a, P), wq = fill6(tpl[1], o);
+        return { story: fill6(tpl[0], o), prompt: wq + ' Circle the name.', frame: '', picture: '', ans: [it],
+          choices: { style: 'circle', items: nm.slice(), right: right, why: right ? [nm[0] + ' has less', ''] : ['', nm[1] + ' has less'] },
+          steps: steps, mistake: nm[1 - right] + '. Compared the numbers, not the fractions.', meta: { kind: kind } };
+      }
+      if (kind === 'area' && P.form === 'pic') {
+        a = ansQ6(v.R);
+        return out({ story: '', prompt: 'Find the area of the rectangle.', frame: '[] m²', picture: rectPic6(v.x, v.y, 'm'), steps: storySteps6(v, a, P),
+          mistake: 'Added the sides, not multiplied.' }, a, { kind: kind });
+      }
+      if (kind === 'dadd') list = v.qr ? TX6.daddqr : TX6.dadd;
+      else if (kind === 'dsub') list = v.qr ? TX6.dsubqr : v.c === 'one3' || v.c === 'one2' ? TX6.dsub.slice(0, 1) : TX6.dsub.slice(1);
+      else if (kind === 'dmul') list = v.qr ? TX6.dmulqr : TX6.dmul;
+      else if (kind === 'ddiv') list = v.qr ? TX6.ddivqr : TX6.ddiv;
+      else if (kind === 'dround') list = v.c === 2 ? TX6.dround1 : TX6.dround;
+      else list = TX6[kind];
+      if (kind === 'whole' && v.R.n >= 1000) list = list.slice(0, 1);
+      if ((kind === 'of' || kind === 'ofleft') && v.n < 100) list = list.filter(function (x) { return x[2] !== '[] ml'; });
+      tpl = list[ri(r, 0, list.length - 1)];
+      if (v.xs != null) { o.x = v.xs; o.y = v.ys; o.n = v.n; a = ansNum(v.as); }
+      else {
+        o.x = mixOf5(v.x); o.y = v.y ? mixOf5(v.y) : ''; o.n = v.n != null ? K.fmt(v.n) : ''; o.p = v.p != null ? K.fmt(v.p) : '';
+        a = (kind === 'of' || kind === 'ofleft' || kind === 'whole' || kind === 'divunit') ? ansNum(K.fmt(v.R.n)) : ansQ6(v.R);
+      }
+      var prompt = fill6(tpl[1], o);
+      if (kind === 'times' && v.R.n > v.R.d) prompt += ' Write a mixed number.';
+      var mk = { add: 'Added the denominators too.', sub: 'Subtracted the denominators too.', diff: 'Added, not subtracted.', of: 'Divided by the numerator.', ofleft: 'Found the part, not the rest.',
+        whole: 'Divided, not multiplied.', times: 'Multiplied the denominator too.', divunit: 'Divided by the denominator.', fdiv: 'Divided the denominator.', area: 'Added the sides.', recipe: 'Added, not multiplied.',
+        dadd: 'Did not line up the points.', dsub: 'Did not line up the points.', dmul: 'Put the point in the wrong place.', ddiv: 'Put the point in the wrong place.', dround: 'Rounded down, not up.' };
+      return out({ story: fill6(tpl[0], o), prompt: prompt, frame: tpl[2], picture: '', steps: storySteps6(v, a, P), mistake: mk[kind] || '' }, a, { kind: kind });
+    }
+  });
+  // ======================================================================== END ROUND 6
+
   Regen.fractions = { gcd: gcd, lcm: lcm, low: low, toMixed: toMixed, dstr: dstr, types: Object.keys(DEFS) };
   if (typeof module !== 'undefined' && module.exports) module.exports = { strand: 'fractions' };
 })(typeof window !== 'undefined' ? window : this);
