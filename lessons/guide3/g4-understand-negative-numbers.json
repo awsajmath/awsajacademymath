@@ -211,7 +211,7 @@
   {
    "n": 24,
    "say": "Find −10 and −1 on the number line.",
-   "ask": "Is Sam right?",
+   "ask": "Is Saad right?",
    "look_for": {
     "right": "False. −1 is greater.",
     "mistake": "Circles True: compares 10 and 1."

@@ -71,7 +71,7 @@ L = dict(
              a="0.2 + 0.4 and 0.25 + 0.35"),
         dict(stars=3, prompt="A bottle has 0.75 L of juice. Sara drinks 0.2 L. Then Ali drinks 0.15 L. How much juice is left?",
              work=fr("{B} L"), a="0.4 L (0.75 take away 0.2 is 0.55; 0.55 take away 0.15 is 0.4)", multistep=True),
-        dict(stars=3, prompt="Ron says: “I know 63 − 1 = 62, so 0.63 − 0.1 = 0.62.” Circle True or False. Explain.",
+        dict(stars=3, prompt="Rashid says: “I know 63 − 1 = 62, so 0.63 − 0.1 = 0.62.” Circle True or False. Explain.",
              work=TF + fr("0.63 − 0.1 = {B}"), a="0.53 · False: 0.1 is 1 tenth, 10 hundredths"),
     ],
     exit=[
@@ -175,7 +175,7 @@ attach(L, {
         N("In this problem we do 2 steps.", "0.75 − 0.2 = 0.55. 0.55 − 0.15 = 0.4.", ["1. 0.75 − 0.2 = 0.55.", "2. 0.55 − 0.15 = 0.40.", "3. 0.4 L."],
           "Frame: “First ___ is left. Then ___ is left.”", "Bar model on the grid.", "Writing 0.73 (took 0.02). Response: “0.2 is 2 tenths.”",
           tell="“Write each step on the grid.”", tools=[COL("-", "0.75", "0.2")], reveals="Solves a 2-step decimal problem."),
-        N("In this problem we fix Ron's mistake.", "0.1 is 1 tenth = 10 hundredths. Take it from the tenths: 0.63 − 0.1 = 0.53.",
+        N("In this problem we fix Rashid's mistake.", "0.1 is 1 tenth = 10 hundredths. Take it from the tenths: 0.63 − 0.1 = 0.53.",
           ["1. 0.1 = 1 tenth.", "2. Tenths: 6 − 1 = 5.", "3. 0.53: circle False."], "Frame: “0.1 is 1 tenth, so 0.63 − 0.1 = 0.53.”",
           "Place value counters: take away 1 tenth.", "Circling True. Response: “Is 0.1 a tenth or a hundredth?”", tell="“Check the place of each digit.”",
           reveals="Knows the value of each digit."),
@@ -253,7 +253,7 @@ _add_support(L, {
              ["Bar model: whole 0.75, parts 0.2, 0.15 and ?."], "“Take away one drink, then the other.”",
              [DG(75), {"k": "barmodel", "mode": "partwhole", "whole": 0.75, "parts": [0.2, 0.15, "?"], "unit": "L", "answer": 0.4}]),
         _sup(["Build 0.63.", "Take away 1 tenth counter: 5 tenths, 3 hundredths: 0.53."], ["Hundred grid: shade 63, cross out 1 column (10)."],
-             "“0.1 is 1 tenth, 10 hundredths. Ron took 1 hundredth.”", [PV("0.63"), DG(63)]),
+             "“0.1 is 1 tenth, 10 hundredths. Rashid took 1 hundredth.”", [PV("0.63"), DG(63)]),
     ],
     "exit": [
         _sup(["Cover 56 and 12 squares in 2 colors.", "Count: 68 hundredths."], ["Shade 56 and 12. Count: 68."], "“56 + 12 = 68, so 0.56 + 0.12 = 0.68.”", [DG(56, 12)]),

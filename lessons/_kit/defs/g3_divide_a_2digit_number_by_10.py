@@ -2,7 +2,7 @@
 Sources: WRM Y4 Spring Block 4 (Decimals A) Step 6 teaching slides, worksheet, TA pre-teach, answers, true or false
 and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn (defs/_yb21.py, defs/_yb08.py): a Tens | Ones |
 Tenths chart with arrows that move every digit one place to the right, and a part-whole model that divides each part
-by 10 (Dexter's method). Never "move the decimal point": the digits move, the point stays.
+by 10 (Dhiyab's method). Never "move the decimal point": the digits move, the point stays.
 CCSS test formats: true or false, circle all that apply, explain why."""
 from lessons import BOX, choices, coins_svg, yes_no  # noqa: F401
 import svg
@@ -57,14 +57,14 @@ L = dict(
              notes="SAY: 'Dividing by 10 makes the number 10 times smaller.' Move the 4 ones one place right: 4 tenths. 'There are no ones now: write 0 in the ones.' 4 ÷ 10 = 0.4."),
         dict(prompt="Find 32 ÷ 10.", svg=chart(32), work=fr(f'32 ÷ 10 = {BOX}'), a="3.2",
              notes="SAY: 'Every digit moves one place to the right.' 3 tens become 3 ones. 2 ones become 2 tenths. 'The decimal point does not move.' Read 3.2: 3 and 2 tenths."),
-        dict(prompt="Dexter finds 43 ÷ 10. He splits 43 into 40 and 3. Complete.", svg=pwd(43, [40, 3], 10),
+        dict(prompt="Dhiyab finds 43 ÷ 10. He splits 43 into 40 and 3. Complete.", svg=pwd(43, [40, 3], 10),
              a="40 ÷ 10 = 4 and 3 ÷ 10 = 0.3. 4 + 0.3 = 4.3",
-             notes="SAY: 'Dexter divides each part by 10.' 40 ÷ 10 = 4. 3 ÷ 10 = 0.3. 'Put them together: 4 and 3 tenths, 4.3.' Check on the chart: the same."),
+             notes="SAY: 'Dhiyab divides each part by 10.' 40 ÷ 10 = 4. 3 ÷ 10 = 0.3. 'Put them together: 4 and 3 tenths, 4.3.' Check on the chart: the same."),
     ],
     wedo=[
         dict(prompt="Find 35 ÷ 10.", svg=chart(35), work=fr(f'35 ÷ 10 = {BOX}'), a="3.5",
              notes="Partners: A moves the 3 (tens to ones), B moves the 5 (ones to tenths). Both say: '35 divided by 10 is 3.5.'"),
-        dict(prompt="Rosie says, “You cannot divide 13 by 10. 13 is not a multiple of 10.” Do you agree?",
+        dict(prompt="Reem says, “You cannot divide 13 by 10. 13 is not a multiple of 10.” Do you agree?",
              svg=chart(13, cw=88, rh=58), work=choices(["Agree", "Disagree"]) + fr(f'13 ÷ 10 = {BOX}'), a="Disagree. 13 ÷ 10 = 1.3",
              notes="ASK: 'Can the digits move?' Yes. 1 ten becomes 1 one, 3 ones become 3 tenths. SAY: 'We can divide any number by 10. The answer can be a decimal.'"),
         dict(prompt="Find 56 ÷ 10. Divide each part by 10.", svg=pwd(56, [50, 6], 10), a="5 + 0.6 = 5.6",
@@ -105,10 +105,10 @@ L["guide"] = guide(
     words=["“Dividing by 10 makes it 10 times smaller.”", "“Every digit moves one place to the right.”",
            "“The ones become tenths.”", "“The decimal point stays.”"],
     routine="Write it on the chart, move every digit one place right, write 0 in an empty ones place, read the decimal.",
-    route=["4 ÷ 10 = 0.4: ones become tenths, 0 in the ones.", "32 ÷ 10 = 3.2: every digit moves.", "Dexter: 43 = 40 + 3, 4 + 0.3 = 4.3."],
+    route=["4 ÷ 10 = 0.4: ones become tenths, 0 in the ones.", "32 ÷ 10 = 3.2: every digit moves.", "Dhiyab: 43 = 40 + 3, 4 + 0.3 = 4.3."],
     ido_watch=["<b>Moves left (370):</b> “Dividing makes it smaller: right.”", "<b>Writes .4 or 4:</b> “No ones: write 0 in the ones.”"],
     talk="Partner A moves the tens digit, partner B the ones digit; both read the answer as “3 and 5 tenths”.",
-    wedo_watch=["<b>Rosie's idea (only multiples of 10):</b> “Can the digits move? Then we can divide.”",
+    wedo_watch=["<b>Reem's idea (only multiples of 10):</b> “Can the digits move? Then we can divide.”",
                 "<b>Tiny's 370:</b> “Is 370 smaller than 37?”"],
     stuck="Use place value counters: slide each counter one column right and exchange 1 one for 10 tenths.",
     indep="Check every student's first ★ problem within 2 minutes. Place value charts (T, O, Tth) and counters on the tables.",
@@ -148,7 +148,7 @@ finish(L, {
           ["Point to the 3: tens.", "Move it to the ones.", "Move the 2 to the tenths.", "Read 3.2."],
           "Frame: “The ___ moves to the ___.”", "Slide counters on a real chart.", "Writing 3.02 or 32.0. Response: “Did every digit move one place?”",
           tools=[PV(32), NL(3, 4, 3.2)], student="“32 ÷ 10 = 3.2.”"),
-        N("In this problem we use Dexter's part-whole method for 43 ÷ 10.", "Split into tens and ones; divide each part by 10; put the parts together: 4 + 0.3 = 4.3.",
+        N("In this problem we use Dhiyab's part-whole method for 43 ÷ 10.", "Split into tens and ones; divide each part by 10; put the parts together: 4 + 0.3 = 4.3.",
           ["43 = 40 + 3.", "40 ÷ 10 = 4.", "3 ÷ 10 = 0.3.", "4 + 0.3 = 4.3."], "Frame: “40 ÷ 10 is ___. 3 ÷ 10 is ___.”",
           "Do the chart first, then the part-whole model.", "Writing 4.03. Response: “3 ÷ 10 is 3 tenths: 0.3.”", tools=[PW(43, [40, 3]), PV(43)]),
     ],
@@ -156,9 +156,9 @@ finish(L, {
         N("In this problem we find 35 ÷ 10.", "3 tens become 3 ones; 5 ones become 5 tenths: 3.5.",
           ["Move the 3 to the ones.", "Move the 5 to the tenths.", "Read 3.5."], "Partners say the stem together.", "Counters on a chart.",
           "Writing 350. Response: “Dividing makes it smaller.”", tools=[PV(35)]),
-        N("In this problem we check Rosie: can we divide 13 by 10?", "Yes. Any number can be divided by 10: the digits move. 13 ÷ 10 = 1.3.",
+        N("In this problem we check Reem: can we divide 13 by 10?", "Yes. Any number can be divided by 10: the digits move. 13 ÷ 10 = 1.3.",
           ["Write 13 on the chart.", "Move every digit one place right.", "Read 1.3.", "Circle Disagree."], "Frame: “I disagree because ___.”",
-          "Slide real counters.", "Agreeing with Rosie. Response: “Can the digits move? Try it.”", tools=[PV(13), NL(1, 2, 1.3)]),
+          "Slide real counters.", "Agreeing with Reem. Response: “Can the digits move? Try it.”", tools=[PV(13), NL(1, 2, 1.3)]),
         N("In this problem we divide 56 by 10 with a part-whole model.", "56 = 50 + 6. 50 ÷ 10 = 5 and 6 ÷ 10 = 0.6: 5.6.",
           ["50 ÷ 10 = 5.", "6 ÷ 10 = 0.6.", "5 + 0.6 = 5.6."], "Frame: “50 ÷ 10 is ___.”", "Chart first.",
           "Writing 5.06. Response: “6 ÷ 10 is 6 tenths.”", tools=[PW(56, [50, 6])]),

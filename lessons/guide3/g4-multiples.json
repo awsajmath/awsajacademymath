@@ -201,11 +201,11 @@
   },
   {
    "n": 23,
-   "say": "The number must work for Rosie and for Jack.",
+   "say": "The number must work for Reem and for Jassim.",
    "ask": "What number could they both think of?",
    "look_for": {
     "right": "Yes, 30 (or 60, 90...)",
-    "mistake": "Writes 15: it fits Rosie, but 15 is not a multiple of 2 or 10."
+    "mistake": "Writes 15: it fits Reem, but 15 is not a multiple of 2 or 10."
    }
   }
  ]

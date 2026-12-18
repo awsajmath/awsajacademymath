@@ -69,7 +69,7 @@ L = dict(
         dict(stars=3, prompt="Use the cards 0, 2 and 5 once each. Make numbers with 2 decimal places.",
              svg=svg.digit_cards(["0", "2", "5"], w=60, h=78), work=frs("The greatest number is {B}", "The smallest number is {B}"),
              a="5.20. 0.25."),
-        dict(stars=3, prompt="Huan says: “5.08 has 8 tenths.” Is Huan right? Explain.", work=yes_no() + lines(1),
+        dict(stars=3, prompt="Hamad says: “5.08 has 8 tenths.” Is Hamad right? Explain.", work=yes_no() + lines(1),
              a="No. The 8 is in the hundredths column: 8 hundredths. 5.08 has 0 tenths."),
     ],
     exit=[
@@ -98,7 +98,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>0.83 = 7 tenths and 3 hundredths:</b> “You took 1 tenth away. Where did it go? It is 10 hundredths: 0.13.”</li></ul>
 <h4>If stuck</h4><p>Exchange a real 0.1 counter for 10 counters of 0.01 on the chart.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Charts, counters and hundred squares on every desk.</p>
-<h4>Skip if overloaded</h4><p>Protect: read and write numbers from the chart and the number line. Leave the digit cards and Huan (★★★) until reading is secure.</p>""",
+<h4>Skip if overloaded</h4><p>Protect: read and write numbers from the chart and the number line. Leave the digit cards and Hamad (★★★) until reading is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>0 ones, 5 tenths, 6 hundredths = 0.56: reads a chart into a number.</li><li>The 7 in 3.07 is 0.07: value by column.</li></ul>
 <h4>Show call</h4><p>Show Tiny's “7 ones and 2 hundredths is 7.2.” “True or false? How do you know?” (False: 7.02.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
@@ -180,10 +180,10 @@ for p, g in zip(L["youdo"], [
         steps="1. Draw a chart: O . t h. 2. Greatest: 5, then 2, then 0. 3. Smallest: 0, then 2, then 5.",
         tell="“The ones column matters most.”", ell="Frame: “The greatest number is ___ because ___.”", tier2="Move real digit cards on a chart.",
         watch="Writing 5.02 as greatest. Response: “Compare the tenths: 2 tenths or 0 tenths?”", reveals="Uses place value to order. Skip if overloaded.", tools=[PV("5.20"), PV("0.25")]),
-    _gd(intro="In this problem we check Huan and explain.", point="★★★ The 8 in 5.08 is in the hundredths: 8 hundredths, 0 tenths.",
-        steps="1. Write 5.08 in a chart. 2. Find the 8. 3. Name its column. 4. Write why Huan is not right.",
-        tell="“Look at the column, not the order of the digits.”", ell="Frame: “Huan is not right because the 8 is in the ___.”",
-        tier2="Counters on a chart.", watch="Agreeing with Huan. Response: “What is in the tenths column?”", reveals="Values digits by column.", tools=[PV("5.08")]),
+    _gd(intro="In this problem we check Hamad and explain.", point="★★★ The 8 in 5.08 is in the hundredths: 8 hundredths, 0 tenths.",
+        steps="1. Write 5.08 in a chart. 2. Find the 8. 3. Name its column. 4. Write why Hamad is not right.",
+        tell="“Look at the column, not the order of the digits.”", ell="Frame: “Hamad is not right because the 8 is in the ___.”",
+        tier2="Counters on a chart.", watch="Agreeing with Hamad. Response: “What is in the tenths column?”", reveals="Values digits by column.", tools=[PV("5.08")]),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
     _gd(intro="In this problem we write a number from its parts.", point="0 ones, 5 tenths, 6 hundredths = 0.56.", reveals="Reads place value into a number.",

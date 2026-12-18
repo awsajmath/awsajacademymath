@@ -19,11 +19,11 @@
   "47478e142a": "I find each book, / then *compare*. / How many more means subtract. | 5 × 12 × 6 = [360]. / 9 × 16 × 8 = [1,152]. / 1,152 − 360 = [792] more.",
   "a96b5530c0": "I read the *unit*. / 9 candies, not 9 bags. | 12 × 16 = [192]. / 192 − 9 = [183] candies.",
   "221a964d35": "Only *full boxes* count. / The remainder is not a box. | 561 − 45 = [516]. / 516 ÷ 24 = 21 r 12. / [21] full boxes.",
-  "87c73d96d0": "I find each price, / then add for the *total*. | 6 × 2 = [12]. / 5 × 1 = [5]. / 12 + 5 = QR [17].",
+  "ca6f747a6d": "I find each price, / then add for the *total*. | 6 × 2 = [12]. / 5 × 1 = [5]. / 12 + 5 = QR [17].",
   "2b85d05ee2": "4 × 15 minutes / is *1 hour*. | 13 × 4 = [52] miles. / 52 × 3 = [156] miles.",
   "bffecffcfa": "I find the *total*, / then compare. | 21 + 6 = QR [27]. / QR 27 is greater than QR 20. / I circle [No].",
-  "443594905f": "I add the savings / for *1 week* first. | 3 + 4 = QR [7]. / 7 × 13 = QR [91].",
-  "9c081764df": "I add the savings / for *1 week* first. / Then I divide. | 3 + 4 = QR [7]. / 343 ÷ 7 = [49] weeks.",
+  "45349dab1c": "I add the savings / for *1 week* first. | 3 + 4 = QR [7]. / 7 × 13 = QR [91].",
+  "e791dd1de2": "I add the savings / for *1 week* first. / Then I divide. | 3 + 4 = QR [7]. / 343 ÷ 7 = [49] weeks.",
   "5e90737538": "The remainder needs / *1 more pack*. | Packs of [9] cost QR [150]. / That is QR [30] cheaper."
  }
 }

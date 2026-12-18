@@ -23,7 +23,7 @@
   "4c34538f21": "The *hundredths* digit / tells me which way. / Halfway is 3,086.15. | 3,086.157 is past halfway. / It rounds to [3,086.2].",
   "0413bbfcb8": "1.68 is between / 1.60 and 1.70. / *Halfway* is 1.65. | 1.68 is past halfway. / 1.68 L rounds to [1.7] L.",
   "930c840a48": "*Halfway* rounds up. / 4.25 rounds up to 4.3. / 4.35 rounds up to 4.4. | The smallest is [4.25]. / The largest is [4.34].",
-  "08fb529cc3": "9.96 is between / 9.90 and 10.00. / *Halfway* is 9.95. | 9.96 rounds to [10.0], / not 9.10. / I circle [False].",
+  "66336b0940": "9.96 is between / 9.90 and 10.00. / *Halfway* is 9.95. | 9.96 rounds to [10.0], / not 9.10. / I circle [False].",
   "442aa3efcf": "6.51 is between / 6.50 and 6.60. / *Halfway* is 6.55. | 6.51 is before halfway. / 6.51 rounds to [6.5].",
   "fae20d2967": "8.45 is *halfway* / between 8.40 and 8.50. / Halfway rounds up. | 8.45 rounds to [8.5]."
  }

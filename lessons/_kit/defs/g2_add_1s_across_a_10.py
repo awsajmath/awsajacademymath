@@ -52,7 +52,7 @@ L = dict(
         dict(prompt="36 + 8. Fill the ten first.", svg=rods(3, 6, add=8), work=frs("36 + 4 = {B}", "40 + 4 = {B}"), a="40; 44"),
         dict(prompt="Complete the jumps: 536 + 6.", svg=J(536, 6, lab=False, boxes=True), work=fr("536 + 6 = {B}"),
              a="+4 to 540, +2 to 542. 542."),
-        dict(prompt="Whitney says: “385 + 7. Only the ones digit changes.” Is Whitney correct? Explain.",
+        dict(prompt="Wafa says: “385 + 7. Only the ones digit changes.” Is Wafa correct? Explain.",
              work=yes_no() + fr("385 + 7 = {B}") + lines(1), a="No. 385 + 7 = 392. The tens digit changes too."),
     ],
     youdo=[
@@ -94,7 +94,7 @@ L["guide"] = guide(
            "Part-whole: split the ones under the number.", "Which digits change when we cross a ten?"],
     ido_watch=["<b>Counts on in 1s:</b> “Jump to the 10 in one go. How far is it?”", "<b>Splits 7 into 3 and 4 for 418:</b> “418 to 420 is 2. Start with 2.”"],
     talk="Partner A says: “I add 4 to get to 40.” Partner B says: “Then I add 4 more.” Swap.",
-    wedo_watch=["<b>Agrees with Whitney:</b> “385 + 7. Do the ones make a new ten?”", "<b>Writes 540 at the end:</b> “The first jump ends at 540. How far is the second jump?”"],
+    wedo_watch=["<b>Agrees with Wafa:</b> “385 + 7. Do the ones make a new ten?”", "<b>Writes 540 at the end:</b> “The first jump ends at 540. How far is the second jump?”"],
     stuck="Go back to base 10: fill the ten frame of ones first, then count the rest.",
     indep="Check every student's first ★ problem within 2 minutes. Number lines and base 10 on the tables.",
     skip="Protect: the 2-jump number lines (★ and ★★). Leave the Explain problem until the jumps are secure.",
@@ -139,7 +139,7 @@ attach(L, {
         N("In this problem we complete the jumps.", "536 is 4 from 540, so 6 splits into 4 and 2.", ["Next 10: 540. Write it.", "Jump 1: +4.", "Jump 2: +2.", "End: 542."],
           "Frame: “I add 4 to get to 540.”", "Label every tick together.", "Writing 546. Response: “Add 6 in all, not 6 after 540.”",
           tools=[NL_T(536, 542, 1, jumps=[[536, 540, "+4"], [540, 542, "+2"]])]),
-        N("In this problem we check Whitney.", "385 + 7 crosses 390, so the tens digit changes: 392.", ["385 + 5 = 390.", "390 + 2 = 392.", "The tens digit changed: No."],
+        N("In this problem we check Wafa.", "385 + 7 crosses 390, so the tens digit changes: 392.", ["385 + 5 = 390.", "390 + 2 = 392.", "The tens digit changed: No."],
           "Frame: “I disagree because ___.”", "Base 10: 5 ones and 5 more make a ten.", "Agreeing. Response: “Do the ones make a new ten?”",
           tools=[NL_T(385, 392, 1, jumps=[[385, 390, "+5"], [390, 392, "+2"]])]),
     ],
@@ -402,7 +402,7 @@ set_nopencil(L, {
     "wedo": [
         dict(mode='hold_up', card='number', prompt='Show the answer to 36 + 4 with your number cards.', choices=[30, 40, 50], answer=40, correct_when='Shows 40 (the number cards): 40; 44', tool={'k': 'numberline', 'from': 36, 'to': 44, 'step': 1, 'labels': [36, 44], 'jumps': [[36, 44, '+8']]}),
         dict(mode='hold_up', card='number', prompt='Show the answer to 536 + 6 with your number cards.', choices=[541, 542, 543], answer=542, correct_when='Shows 542 (number cards, arrow cards or base ten): +4 to 540, +2 to 542. 542.', tool={'k': 'numberline', 'from': 536, 'to': 542, 'step': 1, 'jumps': [[536, 540, '+4'], [540, 542, '+2']]}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Whitney correct?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. 385 + 7 = 392. The tens digit changes too.', tool={'k': 'numberline', 'from': 385, 'to': 392, 'step': 1, 'jumps': [[385, 390, '+5'], [390, 392, '+2']]}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Wafa correct?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. 385 + 7 = 392. The tens digit changes too.', tool={'k': 'numberline', 'from': 385, 'to': 392, 'step': 1, 'jumps': [[385, 390, '+5'], [390, 392, '+2']]}),
     ],
     "youdo": [
         dict(mode='hold_up', card='number', prompt='Show the answer to 47 + 6 with your number cards.', choices=[52, 53, 54], answer=53, correct_when='Shows 53 (the number cards): 50; 53. 47 + 6 = 53.', tool={'k': 'numberline', 'from': 47, 'to': 53, 'step': 1, 'jumps': [[47, 50, '+3'], [50, 53, '+3']]}),

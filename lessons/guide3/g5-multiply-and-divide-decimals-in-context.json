@@ -112,7 +112,7 @@
   {
    "n": 13,
    "say": "Find the cost, then subtract from QR 20.",
-   "ask": "How much change does Sam get?",
+   "ask": "How much change does Saad get?",
    "look_for": {
     "right": "QR 16.45. QR 20 − QR 16.45 = QR 3.55.",
     "mistake": "Stops at QR 16.45: forgets to find the change from QR 20."
@@ -175,7 +175,7 @@
   {
    "n": 20,
    "say": "Share QR 16.65 into 5 equal parts.",
-   "ask": "How much did Huan save each week?",
+   "ask": "How much did Hamad save each week?",
    "look_for": {
     "right": "QR 3.33",
     "mistake": "Multiplying: QR 83.25."
@@ -183,8 +183,8 @@
   },
   {
    "n": 21,
-   "say": "Eva jumped twice as far as Jack.",
-   "ask": "How far did Jack jump?",
+   "say": "Eman jumped twice as far as Jassim.",
+   "ask": "How far did Jassim jump?",
    "look_for": {
     "right": "2.3 m",
     "mistake": "Doubling: 9.2 m."

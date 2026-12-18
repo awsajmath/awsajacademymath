@@ -75,8 +75,8 @@
   },
   {
    "n": 9,
-   "say": "Ron divided, so to go back we multiply.",
-   "ask": "What was Ron's start number?",
+   "say": "Rashid divided, so to go back we multiply.",
+   "ask": "What was Rashid's start number?",
    "look_for": {
     "right": "43.2 (4.32 × 10)",
     "mistake": "Writes 0.432: divides again."

@@ -45,7 +45,7 @@ L = dict(
     ],
     wedo=[
         dict(prompt="Complete.", svg=b10_groups(4, 3, tens=True, s=14, per_row=2), work=frs("4 × 3 = {B}", "4 × 30 = {B}"), a="12. 120."),
-        dict(calc=False, prompt="Dora knows 5 × 7 = 35. Use it. Complete.", work=frs("5 × 70 = {B}", "350 ÷ 5 = {B}", "350 ÷ 7 = {B}"), a="350. 70. 50."),
+        dict(calc=False, prompt="Dana knows 5 × 7 = 35. Use it. Complete.", work=frs("5 × 70 = {B}", "350 ÷ 5 = {B}", "350 ÷ 7 = {B}"), a="350. 70. 50."),
         dict(prompt="Tiny says: “3 × 20 = 6 because 3 × 2 = 6.” Is Tiny right? Explain.", work=yes_no() + lines(1),
              a="No. 3 × 2 tens = 6 tens = 60."),
     ],

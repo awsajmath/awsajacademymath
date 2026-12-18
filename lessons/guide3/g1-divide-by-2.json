@@ -21,7 +21,7 @@
   {"n": 19, "say": "Count in 2s.", "ask": "How many 2s make 6?", "look_for": {"right": "3", "mistake": "Writes 4, taking away 2."}},
   {"n": 20, "say": "Each jump is 2.", "ask": "How many jumps of 2 make 18?", "look_for": {"right": "9 jumps. 18 ÷ 2 = 9.", "mistake": "Writes 18: reads the end number, not the jumps."}},
   {"n": 21, "say": "Check with a 2 times fact.", "ask": "What is 7 × 2?", "look_for": {"right": "True. False (14 ÷ 2 = 7). True.", "mistake": "Says True for 14 ÷ 2 = 6."}},
-  {"n": 22, "say": "Add first, then make pairs.", "ask": "What is 10 + 6?", "look_for": {"right": "10 + 6 = 16. 16 ÷ 2 = 8 pairs.", "mistake": "Makes pairs from only Jo's grapes."}},
+  {"n": 22, "say": "Add first, then make pairs.", "ask": "What is 10 + 6?", "look_for": {"right": "10 + 6 = 16. 16 ÷ 2 = 8 pairs.", "mistake": "Makes pairs from only Joud's grapes."}},
   {"n": 23, "say": "Let's put 10 counters into 2 equal groups.", "ask": "How many are in each group?", "look_for": {"right": "5 in each group. Sharing.", "mistake": "Circles grouping because it says groups."}},
   {"n": 24, "say": "Multiply and divide use the same numbers.", "ask": "What is 10 ÷ 2?", "look_for": {"right": "2 × 5 = 10. 10 ÷ 2 = 5.", "mistake": "Writes 10 ÷ 2 = 8, taking away 2."}}
  ]}

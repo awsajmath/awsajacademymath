@@ -46,7 +46,7 @@ L = dict(
     wedo=[
         dict(prompt="A multiple of 6 is a multiple of 3. Circle always, sometimes or never.", work=ASN, a="always (6 = 2 × 3, so every multiple of 6 is a multiple of 3)"),
         dict(prompt="A rectangle is a square. Circle always, sometimes or never.", work=ASN, a="sometimes (only when all 4 sides are equal)"),
-        dict(multistep=True, prompt="Kim says: “3.4 × 10 = 3.40.” Circle True or False. Explain.", work=TF, a="False. Each digit moves 1 place to the left: 3.4 × 10 = 34."),
+        dict(multistep=True, prompt="Khadija says: “3.4 × 10 = 3.40.” Circle True or False. Explain.", work=TF, a="False. Each digit moves 1 place to the left: 3.4 × 10 = 34."),
         dict(prompt="Use the digits 1, 2 and 3 once each. Circle how many 3-digit numbers you can make.", work=mc(["3", "6", "9", "12"]),
              a="b) 6 (123, 132, 213, 231, 312, 321)"),
     ],

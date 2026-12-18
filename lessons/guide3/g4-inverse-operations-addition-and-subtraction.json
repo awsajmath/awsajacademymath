@@ -115,13 +115,13 @@
    "ask": "What is the correct total?",
    "look_for": {
     "right": "1,350, not 2,350. Correct total: 4,253.",
-    "mistake": "Says Tommy is right: does not do the check."
+    "mistake": "Says Tamim is right: does not do the check."
    }
   },
   {
    "n": 14,
    "say": "Draw the bar and decide if the whole or a part is missing.",
-   "ask": "What is Dora's number?",
+   "ask": "What is Dana's number?",
    "look_for": {
     "right": "2,420",
     "mistake": "Writes 0: subtracts 1,210 − 1,210."
@@ -147,8 +147,8 @@
   },
   {
    "n": 17,
-   "say": "Alex's number plus 4,550 is 7,460, so subtract to find it.",
-   "ask": "What is Alex's number?",
+   "say": "Ahmed's number plus 4,550 is 7,460, so subtract to find it.",
+   "ask": "What is Ahmed's number?",
    "look_for": {
     "right": "2,910",
     "mistake": "Writes 12,010: adds 7,460 + 4,550 instead of subtracting."
@@ -175,7 +175,7 @@
   {
    "n": 20,
    "say": "Draw the bar and decide if the whole or a part is missing.",
-   "ask": "What is Dora's number?",
+   "ask": "What is Dana's number?",
    "look_for": {
     "right": "2,420",
     "mistake": "Writes 0: subtracts 1,210 − 1,210."

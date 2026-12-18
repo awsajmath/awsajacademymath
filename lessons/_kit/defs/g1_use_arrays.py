@@ -64,7 +64,7 @@ L = dict(
         dict(stars=2, prompt="Write 2 multiplications for the array.", svg=arr(2, 9, r=10, gap=26), work=mult2(), a="2 × 9 = 18 · 9 × 2 = 18"),
         dict(stars=2, prompt="Which matches the array? Circle it.", svg=arr(4, 3, r=12, gap=32, color=GRN), work=mc(["4 × 3 = 12", "4 + 3 = 7", "3 × 3 = 9"]), a="a) 4 × 3 = 12"),
         dict(stars=2, prompt="Draw an array to show 2 + 2 + 2 = 6.", svg=blankbox(300, 140), work=eq("{S} × 2 = 6"), a="3 rows of 2. 3 × 2 = 6."),
-        dict(stars=3, work=True, multistep=True, prompt="A box has 3 rows of 4 cakes. Sam eats 2 cakes. How many cakes are left?",
+        dict(stars=3, work=True, multistep=True, prompt="A box has 3 rows of 4 cakes. Saad eats 2 cakes. How many cakes are left?",
              a="10. 3 × 4 = 12, 12 − 2 = 10."),
         dict(stars=3, prompt="Can you see 5 × 4 and 4 × 5 in this array?", svg=arr(4, 5, r=11, gap=30), work=yes_no() + eqs("5 × 4 = {S}", "4 × 5 = {S}"),
              a="Yes. 4 rows of 5 and 5 columns of 4. Both 20."),
@@ -153,10 +153,10 @@ for p, g in zip(L["youdo"], [
     _gd(intro="In this problem we draw an array for 2 + 2 + 2.", steps=["Count the 2s: 3.", "Draw 3 rows of 2.", "3 × 2 = 6."], tools=[A(3, 2), {"k": "grid", "cols": 6, "rows": 4}],
         point="★★ Repeated addition to an array.", ell="Point to each 2: one row.", tier2="Counters first, then draw.", tell="“One row for each 2.”",
         watch="Drawing 2 rows of 2. Response: “How many 2s?”"),
-    _gd(intro="In this problem we solve a story in 2 steps.", steps=["Step 1: 3 rows of 4: 3 × 4 = 12.", "Step 2: Sam eats 2: 12 − 2 = 10.", "Write: 10 cakes are left."],
+    _gd(intro="In this problem we solve a story in 2 steps.", steps=["Step 1: 3 rows of 4: 3 × 4 = 12.", "Step 2: Saad eats 2: 12 − 2 = 10.", "Write: 10 cakes are left."],
         tools=[A(3, 4), {"k": "barmodel", "mode": "partwhole", "whole": 12, "parts": [2, "?"]}], point="★★★ Use the array, then take away.",
         ell="Teach “left”: what is still there.", tier2="Draw the box of cakes on the grid. Cross out 2.", tell="“2 steps. Draw the cakes on the grid.”",
-        watch="Stopping at 12. Response: “Then Sam eats 2.”", reveals="Two-step problem with an array. Skip if overloaded."),
+        watch="Stopping at 12. Response: “Then Saad eats 2.”", reveals="Two-step problem with an array. Skip if overloaded."),
     _gd(intro="In this problem we look for 5 × 4 and 4 × 5.", steps=["Rows: 4 rows of 5: 4 × 5 = 20.", "Columns: 5 columns of 4: 5 × 4 = 20.", "Circle Yes."], tools=[A(4, 5)],
         point="★★★ Both multiplications are in one array.", ell="Frame: “I can see ___ because ___.”", tier2="Loop rows in red, columns in blue.",
         tell="“Read it across and down.”", watch="Saying no. Response: “Read the columns.”", reveals="Sees both facts. Skip if overloaded."),
@@ -213,7 +213,7 @@ _add("wedo", [_arr(2, 6), _arr(3, 4, say="“Across: 3 rows of 4, 3 × 4. Down: 
               _arr(5, 3, draw=True, say="“Each 3 in the addition is 1 row of 3. 5 rows: 5 × 3 = 15.”"), _arr(7, 3, draw=True)])
 _add("youdo", [_arr(2, 5), _arr(2, 4, cols=True), _arr(2, 3), _arr(2, 9, say="“2 rows of 9 and 9 columns of 2: both 18.”"),
                _arr(4, 3, say="“4 rows of 3 is 4 × 3, not 4 + 3.”"), _arr(3, 2, draw=True, say="“Each 2 is a row. 3 rows of 2: 3 × 2 = 6.”"),
-               _s(["Build 3 rows of 4 counters: the cakes.", "Count: 12.", "Take 2 away: 10 left."], ["Draw 3 rows of 4 dots.", "Cross out 2. Count the rest."], "“First the array, then take away what Sam eats.”",
+               _s(["Build 3 rows of 4 counters: the cakes.", "Count: 12.", "Take 2 away: 10 left."], ["Draw 3 rows of 4 dots.", "Cross out 2. Count the rest."], "“First the array, then take away what Saad eats.”",
                   [A(3, 4), {"k": "barmodel", "mode": "partwhole", "whole": 12, "parts": [2, "?"], "answer": 10}]),
                _arr(4, 5, say="“4 rows of 5 is 4 × 5. 5 columns of 4 is 5 × 4. Both 20.”")])
 _add("exit", [_arr(3, 6), _s(["Build 4 rows of 2, then turn it: 2 rows of 4. Same counters.", "Build 2 rows of 5: 5 + 5.", "Build 3 rows of 3: 9, not 6."], ["Draw each array. Count the dots."], "“An array shows if a fact is true.”", [A(3, 3), A(4, 2)])])

@@ -112,7 +112,7 @@ L["guide"] = guide(
     skip="Protect: line up, start at the thousands, write the sign. Leave the ★★★ missing digit and digit card problems until 3 compares are correct.",
     exits=["3,867 &lt; 3,876. Shows: compares to the tens when thousands and hundreds are the same.",
            "7,050 &gt; 7,005, with a reason. Shows: explains with place value (5 tens &gt; 0 tens)."],
-    show="“Sam says 999 &gt; 1,000 because 9 is greater than 1. Is Sam right?” (No: 999 has 0 thousands.)",
+    show="“Saad says 999 &gt; 1,000 because 9 is greater than 1. Is Saad right?” (No: 999 has 0 thousands.)",
     stems="“___ is greater than ___ because ___.” “If the ___ digits are the same, I look at the ___.”",
     support="Place value counters, a Th | H | T | O chart, a number line 0 to 10,000.")
 L["warm_guide"] = warm_guide(["add", "place value", "rounding", "money"],

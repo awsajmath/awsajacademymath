@@ -8,7 +8,7 @@
   {"n": 6, "say": "Let's check each answer together.", "ask": "How many equal parts are in the bar?", "look_for": {"right": "5: 4 · 6: 3 · 7: the whole", "mistake": "5: writes 16, doubling."}},
   {"n": 7, "say": "Copy the part into every box, then count them all.", "ask": "If a third is 4, what is the whole?", "look_for": {"right": "12. 4 + 4 + 4 = 12.", "mistake": "Says 4 is the whole."}},
   {"n": 8, "say": "The whole is split into 4 equal parts.", "ask": "How many are in each part?", "look_for": {"right": "Each part is 2. 1/4 of 8 = 2.", "mistake": "Writes 4: counts the parts, not the dots in one part."}},
-  {"n": 9, "say": "Ron eats 1 of 3 equal parts.", "ask": "What is 4 + 4 + 4?", "look_for": {"right": "12 candies. 1/3 of 12 = 4.", "mistake": "Writes 4, giving the part."}},
+  {"n": 9, "say": "Rashid eats 1 of 3 equal parts.", "ask": "What is 4 + 4 + 4?", "look_for": {"right": "12 candies. 1/3 of 12 = 4.", "mistake": "Writes 4, giving the part."}},
   {"n": 10, "say": "Count in 5s for 4 parts.", "ask": "What is 5 + 5 + 5 + 5?", "look_for": {"right": "20. 5, 10, 15, 20.", "mistake": "Writes 5, giving the part."}},
   {"n": 11, "say": "Half is 1 of 2 equal parts.", "ask": "What is 3 + 3?", "look_for": {"right": "6", "mistake": "Writes 3, giving the part."}},
   {"n": 12, "say": "A fourth is 1 of 4 equal parts.", "ask": "What is 2 + 2 + 2 + 2?", "look_for": {"right": "8", "mistake": "Writes 4, using 2 parts."}},

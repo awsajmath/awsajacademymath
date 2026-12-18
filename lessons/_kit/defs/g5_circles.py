@@ -69,8 +69,8 @@ L = dict(
     prereq=[
         calc("154 × 2 =", "308", "Double", "check"),
         calc("74 ÷ 2 =", "37", "Halve", "check"),
-        dict(q=wq("Eva ran 2 times as far as Ali. Ali ran 5 km. How far did Eva run?", None, "{B} km"), a="10",
-             slide="Eva ran 2 times as far as Ali. Ali ran 5 km. How far did Eva run?"),
+        dict(q=wq("Eman ran 2 times as far as Ali. Ali ran 5 km. How far did Eman run?", None, "{B} km"), a="10",
+             slide="Eman ran 2 times as far as Ali. Ali ran 5 km. How far did Eman run?"),
     ],
     intro=dict(
         vocab=[("radius", "a line from the center to the edge of a circle"), ("diameter", "a line from edge to edge through the center"),
@@ -93,8 +93,8 @@ L = dict(
              work=fr(pick("A", "B", "C")), a="A and C", notes="A and C start at the center and stop at the edge. B does not start at the center."),
         dict(prompt="Complete the table.", work=TAB1, a="16 cm; 4.2 m; 32 km; 7 mm",
              notes="Radius to diameter: × 2. Diameter to radius: ÷ 2."),
-        dict(prompt="Max says: “The radius is 12 cm, so the diameter is 6 cm.” Circle True or False. Find the diameter.",
-             work=TF + fr("diameter = {B} cm"), a="False. 2 × 12 = 24 cm.", notes="Max halved. The diameter is 2 radii, so it is bigger: 24 cm."),
+        dict(prompt="Majid says: “The radius is 12 cm, so the diameter is 6 cm.” Circle True or False. Find the diameter.",
+             work=TF + fr("diameter = {B} cm"), a="False. 2 × 12 = 24 cm.", notes="Majid halved. The diameter is 2 radii, so it is bigger: 24 cm."),
     ],
     youdo=[
         dict(stars=1, prompt="The radius is 4 cm. Find the diameter.", svg=R4, work=fr("diameter = {B} cm"), a="8"),
@@ -142,7 +142,7 @@ L["guide"] = guide(
            "Edge to edge through the center: diameter; measure 10 cm.", "d = 2 × r and r = d ÷ 2.", "Examples and non-examples; the table."],
     ido_watch=["<b>Swaps radius and diameter:</b> “Does it go all the way across? Then it is the diameter.”", "<b>Halves to find the diameter:</b> “The diameter is bigger: 2 radii.”"],
     talk="Partner A points to a line on a paper circle. Partner B names it and says why: “It goes through the center.”",
-    wedo_watch=["<b>Circles B as a radius:</b> “Where does it start? A radius starts at the center.”", "<b>Agrees with Max:</b> “Is the diameter bigger or smaller than the radius?”"],
+    wedo_watch=["<b>Circles B as a radius:</b> “Where does it start? A radius starts at the center.”", "<b>Agrees with Majid:</b> “Is the diameter bigger or smaller than the radius?”"],
     stuck="Fold a paper circle in half: the fold is a diameter. Fold again: the 2 folds cross at the center. Each half of a fold is a radius.",
     indep="Check every student's first ★ problem within 2 minutes. Paper circles, rulers and the 2D shapes tool on the tables.",
     skip="Protect: name the parts and double or halve (★, ★★ table). Leave Dana and the 2 circles (★★★) until d = 2 × r is secure.",
@@ -165,8 +165,8 @@ attach(L, {
         N("In this problem we halve.", "Half of 74: half of 70 = 35, half of 4 = 2, so 37.", ["Half of 70 = 35.", "Half of 4 = 2.", "35 + 2 = 37."],
           "Frame: “Half of 74 is ___.”", "Share 74 counters into 2 groups.", "Writing 32. Response: “Half of 70 is 35.”",
           stuck="Gate: if double and half are not secure, practice them before d = 2 × r.", tools=[{"k": "column", "op": "÷", "a": "74", "b": "2"}]),
-        N("In this problem we find 2 times as far.", "2 times as far as 5 km is 2 × 5 = 10 km.", ["Ali: 5 km.", "Eva: 2 × 5 = 10 km."],
-          "Pre-teach “2 times as far”. Frame: “Eva ran ___ km.”", "Draw 2 bars of 5.", "Writing 7 (5 + 2). Response: “2 times, not 2 more.”", tools=[DBL(5, "km")]),
+        N("In this problem we find 2 times as far.", "2 times as far as 5 km is 2 × 5 = 10 km.", ["Ali: 5 km.", "Eman: 2 × 5 = 10 km."],
+          "Pre-teach “2 times as far”. Frame: “Eman ran ___ km.”", "Draw 2 bars of 5.", "Writing 7 (5 + 2). Response: “2 times, not 2 more.”", tools=[DBL(5, "km")]),
     ],
     "ido": [
         N("In this problem we name the parts.", "Each part has its own job: the center is the middle, a radius starts at the center, a diameter crosses through it, the circumference goes around.",
@@ -188,8 +188,8 @@ attach(L, {
           ["8 × 2 = 16 cm.", "8.4 ÷ 2 = 4.2 m.", "16 × 2 = 32 km.", "14 ÷ 2 = 7 mm."], "Frame: “The diameter is 2 times the radius.”",
           "Write × 2 and ÷ 2 arrows beside the table.", "Doubling 8.4. Response: “We know the diameter. Find the smaller one: ÷ 2.”",
           tools=[TAB_T(["1", "2", "3", "4"], [["8 cm", "16 cm"], ["4.2 m", "8.4 m"], ["16 km", "32 km"], ["7 mm", "14 mm"]])]),
-        N("In this problem we check Max.", "The diameter is 2 radii, so it must be bigger than 12 cm: 2 × 12 = 24 cm. Max halved.",
-          ["Radius: 12 cm.", "Diameter: 2 × 12 = 24 cm.", "Circle False."], "Frame: “Max is wrong because the diameter is 2 times the radius.”",
+        N("In this problem we check Majid.", "The diameter is 2 radii, so it must be bigger than 12 cm: 2 × 12 = 24 cm. Majid halved.",
+          ["Radius: 12 cm.", "Diameter: 2 × 12 = 24 cm.", "Circle False."], "Frame: “Majid is wrong because the diameter is 2 times the radius.”",
           "Draw 2 radii of 12 end to end.", "Circling True. Response: “Is the diameter bigger or smaller?”", tools=[DBL(12, "cm")]),
     ],
     "youdo": [
@@ -265,8 +265,8 @@ SUP = {
         _S(["Build 74 with 7 tens and 4 ones.", "Share into 2 groups: 3 tens each, 1 ten left. Exchange it for 10 ones.", "Share the 14 ones: 7 each. Each group: 37."],
            ["Draw a bar of 74 split into 2 equal parts.", "35 + 2 = 37 in each part."], "“Halving shares into 2 equal groups.”",
            [{"k": "barmodel", "mode": "share", "total": 74, "groups": 2, "each": "?", "answer": 37}, {"k": "pvchart", "cols": ["T", "O"], "digits": "74"}]),
-        _S(["Lay a strip of 5 cubes for Ali.", "Lay 2 strips of 5 cubes for Eva: 10."], ["Draw Ali's bar: 5. Draw Eva's bar: 2 bars of 5.", "Eva: 10 km."],
-           "“2 times as far means 2 of Ali's runs.”", [{"k": "barmodel", "mode": "compare", "bars": [{"label": "Ali", "value": 5}, {"label": "Eva", "value": 10}], "diff": "?"}]),
+        _S(["Lay a strip of 5 cubes for Ali.", "Lay 2 strips of 5 cubes for Eman: 10."], ["Draw Ali's bar: 5. Draw Eman's bar: 2 bars of 5.", "Eman: 10 km."],
+           "“2 times as far means 2 of Ali's runs.”", [{"k": "barmodel", "mode": "compare", "bars": [{"label": "Ali", "value": 5}, {"label": "Eman", "value": 10}], "diff": "?"}]),
     ],
     "ido": [
         _S(["Fold a paper circle in half, then in half again: the folds cross at the center.", "Trace the edge with a finger: circumference.", "Lay a red strip from the center to the edge (radius) and a green strip across through the center (diameter)."],

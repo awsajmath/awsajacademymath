@@ -22,5 +22,5 @@
   {"n": 20, "say": "Read both bars, then subtract.", "ask": "How many more books did Sara read than Mona?", "look_for": {"right": "10 − 4 = 6 more", "mistake": "Writes 14: adds 10 + 4, not subtracts."}},
   {"n": 21, "say": "Read each bar, then check each sentence.", "ask": "Did Mona read the most books?", "look_for": {"right": "True. False (Sara read the most). False (10 − 9 = 1 more).", "mistake": "Circles True for sentence 3: reads Omar as 8, not 9."}},
   {"n": 22, "say": "Add every bar to find the class.", "ask": "How many children are in the class?", "look_for": {"right": "8 + 6 + 4 + 3 = 21 children", "mistake": "Writes 18: misses the orange bar."}},
-  {"n": 23, "say": "How many more is the gap between 2 bars.", "ask": "How many more points did Sam get than Teddy?", "look_for": {"right": "70 − 40 = 30 more", "mistake": "Writing 110: adding."}}
+  {"n": 23, "say": "How many more is the gap between 2 bars.", "ask": "How many more points did Saad get than Talal?", "look_for": {"right": "70 − 40 = 30 more", "mistake": "Writing 110: adding."}}
  ]}

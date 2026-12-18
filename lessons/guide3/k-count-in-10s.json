@@ -19,8 +19,8 @@
   {"n": 17, "say": "Let's count full ten frames.", "ask": "How many counters?", "look_for": {"right": "2 frames. 20 in total.", "mistake": "Writes 2 in total: counts frames, not counters."}},
   {"n": 18, "say": "Let's count back in 10s.", "ask": "What numbers do you say?", "look_for": {"right": "50, 30, 10", "mistake": "Writes 30 first: does not see 50 comes before 40."}},
   {"n": 19, "say": "Let's choose what comes next.", "ask": "What comes next?", "look_for": {"right": "50", "mistake": "Circles 41 (counted on 1)."}},
-  {"n": 20, "say": "Let's check if Tom has enough balloons.", "ask": "Does Tom have enough?", "look_for": {"right": "Yes. 10, 20, 30, 40, 50. Tom has 50.", "mistake": "Says No: thinks 5 bags is 5 balloons."}},
-  {"n": 21, "say": "Let's count in 10s from 6.", "ask": "Will Sam say 26?", "look_for": {"right": "Yes. 6, 16, 26, 36, 46: the ones digit stays 6.", "mistake": "Says no because 26 is not a ten."}},
+  {"n": 20, "say": "Let's check if Tariq has enough balloons.", "ask": "Does Tariq have enough?", "look_for": {"right": "Yes. 10, 20, 30, 40, 50. Tariq has 50.", "mistake": "Says No: thinks 5 bags is 5 balloons."}},
+  {"n": 21, "say": "Let's count in 10s from 6.", "ask": "Will Saad say 26?", "look_for": {"right": "Yes. 6, 16, 26, 36, 46: the ones digit stays 6.", "mistake": "Says no because 26 is not a ten."}},
   {"n": 22, "say": "Let's circle the numbers Tiny says.", "ask": "Which numbers will Tiny say?", "look_for": {"right": "40, 30, 20, 10, 0", "mistake": "Circles 45 and 28: circles every number under 50."}},
   {"n": 23, "say": "Let's check Tiny's idea.", "ask": "Is Tiny right?", "look_for": {"right": "No. Each frame is 10: 30 counters.", "mistake": "Says Yes: counts frames, not counters."}}
  ]}

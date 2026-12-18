@@ -76,7 +76,7 @@ L = dict(
         dict(stars=2, prompt="Which angle is obtuse? Circle the answer.", work=choices(["85°", "90°", "105°", "190°"]), a="105°"),
         dict(stars=3, prompt="1. Draw a shape with 2 acute angles. 2. Draw a shape with at least 2 obtuse angles.", svg=sqpaper(12, 5, 36),
              a="1. For example a triangle with angles 45°, 45° and 90°. 2. For example a hexagon (all its angles are obtuse) or a parallelogram."),
-        dict(stars=3, prompt="Rosie says: “If my angle was 3° smaller, it would be a right angle.” Is her angle acute or obtuse? Explain why.",
+        dict(stars=3, prompt="Reem says: “If my angle was 3° smaller, it would be a right angle.” Is her angle acute or obtuse? Explain why.",
              work=fr(pick("acute", "obtuse")) + fr("because") + wlines(1), a="Obtuse. 90° + 3° = 93°, which is greater than 90°."),
     ],
     exit=[
@@ -197,7 +197,7 @@ attach(L, {
           ["Draw a triangle: check 2 corners are smaller than a right angle.", "Draw a shape with wide corners, like a hexagon.", "Check 2 corners are obtuse."],
           "Frame: “My shape has ___ acute angles.”", "Give shape cards (triangle, hexagon) to trace.", "Drawing a rectangle for obtuse. Response: “Are its corners bigger than a right angle?”",
           tell="“Draw first. Then check each corner.”", reveals="Uses angle names inside shapes. Skip if overloaded.", tools=[GR(), SH("hexagon", "right triangle")]),
-        N("In this problem we reason about Rosie's angle.", "3° smaller makes a right angle, so her angle is 3° bigger than a right angle: 93°, obtuse.",
+        N("In this problem we reason about Reem's angle.", "3° smaller makes a right angle, so her angle is 3° bigger than a right angle: 93°, obtuse.",
           ["A right angle is 90°.", "Her angle is 3° more: 90 + 3 = 93.", "93 is greater than 90 and less than 180.", "Obtuse."],
           "Frame: “It is obtuse because 93° is greater than 90°.”", "Show 90° with the angle maker, then open it 3° more.",
           "Answering acute (90 − 3 = 87). Response: “Smaller makes it 90. So is it bigger or smaller than 90 now?”",

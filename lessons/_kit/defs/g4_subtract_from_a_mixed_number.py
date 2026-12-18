@@ -1,5 +1,5 @@
 """G4 · Subtract from a mixed number. WRM Y5 Autumn Block 4 (Fractions A) Step 15.
-Sources: the step's Guide D teaching guide, teaching slides (2 1/3 − 1/12 and 2 1/3 − 1 on bar models, Ron's
+Sources: the step's Guide D teaching guide, teaching slides (2 1/3 − 1/12 and 2 1/3 − 1 on bar models, Rashid's
 1 3/4 − 5/8, the difference 8 − 7 5/8 by counting on, Tiny converting to an improper fraction) and worksheet.
 Partition the mixed number: subtract a whole (keep the fraction) or a fraction (keep the whole); no breaking a whole
 yet (next step). Pictures are our own: every whole is one bar cut into the common denominator; what we take away is
@@ -45,7 +45,7 @@ L = dict(
     ido=[
         psub(M(2, 1, 3), (1, 12)),
         psub(M(2, 1, 3), 1),
-        psub(M(1, 3, 4), (5, 8), prompt="Ron finds 1 3/4 − 5/8. Find the answer."),
+        psub(M(1, 3, 4), (5, 8), prompt="Rashid finds 1 3/4 − 5/8. Find the answer."),
     ],
     wedo=[
         psub(M(3, 4, 5), 2),
@@ -92,7 +92,7 @@ L["guide"] = guide(
            "“Are the denominators the same? What do we do first?”", "“What stays the same?”"],
     routine="Point, then say: point to the part we take from, say “whole” or “fraction”, then work. Choral, partner, alone.",
     route=["2 1/3 − 1/12: 1/3 = 4/12, take 1/12, keep the 2: 2 3/12.", "2 1/3 − 1: take 1 whole, keep 1/3: 1 1/3.",
-           "Ron: 1 3/4 − 5/8 = 1 6/8 − 5/8 = 1 1/8."],
+           "Rashid: 1 3/4 − 5/8 = 1 6/8 − 5/8 = 1 1/8."],
     ido_watch=["<b>Taking from the wrong part</b>: “Is 1 a whole or a fraction?”", "<b>Not changing to eighths</b>: “Are the parts the same size?”"],
     talk="Partner A says “whole” or “fraction”; partner B says what stays the same. Swap. Stem: “I subtract from the ___. The ___ stays the same.”",
     wedo_watch=["<b>2 5/14 − 4/14 = 1/14</b> (dropped the whole): “Where did the 2 go?”", "<b>Agreeing with Tiny</b>: “Is there an easier way?”"],

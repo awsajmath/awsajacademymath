@@ -76,7 +76,7 @@ L = dict(
         dict(stars=2, prompt="Color a quarter of the triangle.", svg=W(tri4(s=170)), a="color 1 of the 4 triangles"),
         dict(stars=3, prompt="Show a quarter in 2 different ways.", svg=two(blank("square", s=120), blank("square", s=120)),
              a="for example: 4 squares and 4 triangles, 1 part colored in each"),
-        dict(stars=3, prompt="Max says: “I colored a quarter.” Circle True or False. Then circle equal or not equal.", svg=circle_parts([60, 120, 90, 90], shaded=(0,), r=75),
+        dict(stars=3, prompt="Majid says: “I colored a quarter.” Circle True or False. Then circle equal or not equal.", svg=circle_parts([60, 120, 90, 90], shaded=(0,), r=75),
              work=TF + EQ, a="False. The parts are not equal."),
     ],
     exit=[
@@ -103,7 +103,7 @@ L["guide"] = {
     "We Do": """<h4>Partner talk</h4><p>A draws the lines; B checks: “Are the 4 parts equal?” Then B colors 1 part and says the stem. Swap.</p>
 <h4>Watch for</h4><ul><li><b>Agreeing with Tiny:</b> “How many parts is a quarter? 1.”</li><li><b>Saying yes to unequal parts:</b> “Is one part bigger?”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Paper shapes to fold and a ruler on the tables. Read each question aloud.</p>
-<h4>Skip if overloaded</h4><p>Protect: color 1 of 4 equal parts; split 1 food. Leave “2 different ways” and Max (★★★) until 1 clean quarter is secure.</p>""",
+<h4>Skip if overloaded</h4><p>Protect: color 1 of 4 equal parts; split 1 food. Leave “2 different ways” and Majid (★★★) until 1 clean quarter is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Split a rectangle into 4 equal parts and color 1. Shows: makes a quarter.</li><li>Is a quarter colored? Yes. Shows: knows 1 of 4 equal parts.</li></ul>
 <h4>Show call</h4><p>Show Tiny's square with all 4 parts colored: “Is this a quarter? How do you know?” (No: a quarter is 1 of the 4 parts. This is the whole.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
@@ -187,7 +187,7 @@ notes = {
           "★★★ A quarter can look different and still be 1 of 4 equal parts.", "Frame: “This is a quarter too.”", "Fold 2 paper squares 2 ways.",
           "The same way twice. Response: “Try corner to corner.”", [SHP("square")], you=True, tell="“Try a different way for square 2.”",
           reveals="Shows quarters in different ways. Skip if overloaded."),
-        N("In this problem Max says he colored a quarter.", ["Count the parts: 4.", "Are they equal? No.", "Circle False and not equal."],
+        N("In this problem Majid says he colored a quarter.", ["Count the parts: 4.", "Are they equal? No.", "Circle False and not equal."],
           "★★★ 4 parts, but not equal: it is not a quarter.", "Frame: “The parts are not equal.”", "Lay a paper quarter on each part.",
           "Circling True. Response: “Are the 4 parts the same size?”", [SHP("circle")], you=True, tell="“Check the parts are equal.”",
           reveals="Checks equal parts. Skip if overloaded."),
@@ -406,7 +406,7 @@ set_nopencil(L, {
         dict(mode='build', prompt='Use paper to split the chocolate bar into quarters.', correct_when='Builds it: 3 lines: 4 equal strips (or 2 lines: 4 equal parts)', tool={'k': 'partition', 'shape': 'rectangle', 'parts': 4, 'ways': 2}),
         dict(mode='build', prompt='Use paper to show a quarter of the triangle.', correct_when='Builds it: color 1 of the 4 triangles', tool={'k': 'partition', 'shape': 'triangle', 'parts': 4, 'shade': 1}),
         dict(mode='build', prompt='Use paper to show a quarter in 2 different ways.', correct_when='Builds it: for example: 4 squares and 4 triangles, 1 part colored in each', tool={'k': 'partition', 'shape': 'square', 'parts': 4, 'ways': 2, 'shade': 1}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Max right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): False. The parts are not equal.', tool={'k': 'partition', 'shape': 'circle', 'parts': 4, 'unequal': True, 'shade': 1}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Majid right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): False. The parts are not equal.', tool={'k': 'partition', 'shape': 'circle', 'parts': 4, 'unequal': True, 'shade': 1}),
     ],
     "exit": [
         dict(mode='build', prompt='Use paper to show a quarter.', correct_when='Builds it: 4 equal parts, 1 colored', tool={'k': 'partition', 'shape': 'rectangle', 'parts': 4, 'shade': 1}),

@@ -1,6 +1,6 @@
 """PK4 · Order and sequence time (Spring Block 4, Step 6).
 Sources: WRM Reception Spring Block 4 (Length, height and time) Step 6: the teaching slides (sing a days of the week song;
-a week timetable: on Thursday Jo bakes cakes, on Saturday Jo plays football, on Sunday Jo goes to the park; order key
+a week timetable: on Thursday Joud bakes cakes, on Saturday Joud plays football, on Sunday Joud goes to the park; order key
 events in a school week), the step page (key questions, sentence stems, adult-led ideas: Mr Wolf's Week and Jasper's
 Beanstalk, sequence pictures of making a sandwich, a class timetable, first / next / then / after / finally) and its
 Guide D teaching guide. Our week strip starts on Sunday, as the school week does in Qatar. All pictures are redrawn."""
@@ -43,15 +43,15 @@ L = dict(
              a="First the bread, then the cheese, finally the sandwich is ready.",
              notes="Show real bread and cheese (or picture cards). Hold up a finger for each step. SAY: 'First, I take the bread. "
                    "Then, I put on the cheese. Finally, I put the bread on top.' All say it with fingers: first, then, finally."),
-        dict(prompt="Find Thursday. Jo bakes cookies.", svg=week({4: "cookie"}, s=96),
-             a="Point to Thursday: “On Thursday Jo bakes cookies.”",
-             notes="Sing the days of the week, pointing to each day from Sunday. Stop at Thursday: 'On Thursday Jo bakes cookies.' "
+        dict(prompt="Find Thursday. Joud bakes cookies.", svg=week({4: "cookie"}, s=96),
+             a="Point to Thursday: “On Thursday Joud bakes cookies.”",
+             notes="Sing the days of the week, pointing to each day from Sunday. Stop at Thursday: 'On Thursday Joud bakes cookies.' "
                    "ASK: 'Which day comes before Thursday?' (Wednesday) 'Which day comes after Thursday?' (Friday)"),
     ],
     wedo=[
         dict(prompt="Find the day after Friday.", svg=week({4: "cookie", 5: "flower"}, s=96, qmark=6),
              a="Saturday",
-             notes="Point to Friday: 'On Friday Jo goes to the park.' Sing the days and stop: 'Friday, ...?' A child points to the next day. "
+             notes="Point to Friday: 'On Friday Joud goes to the park.' Sing the days and stop: 'Friday, ...?' A child points to the next day. "
                    "All say: 'Saturday comes after Friday.'"),
         dict(prompt="Order the plant pictures.", svg=cards(["plant", "seed", "sprout"], s=160, gap=30),
              a="First the seed, then the sprout, finally the flower.",
@@ -102,7 +102,7 @@ L["guide"] = {
 <h4>Teacher words</h4><ul><li>“What happens first?”</li><li>“What did we do yesterday? What will we do tomorrow?”</li><li>“Which day comes after ___?”</li></ul>
 <h4>Routine</h4><p>Look at all the pictures, find the first, then the next, then the last; say it with fingers.</p>
 <h4>Resources</h4><p>A class week strip (Sunday to Saturday) with movable pictures, sequence cards (sandwich, plant, chick), bread and cheese, Mr Wolf's Week or Jasper's Beanstalk.</p>""",
-    "I Do": """<h4>Teaching route</h4><ol><li>Make a sandwich: first, then, finally.</li><li>The week: on Thursday Jo bakes cookies.</li></ol>
+    "I Do": """<h4>Teaching route</h4><ol><li>Make a sandwich: first, then, finally.</li><li>The week: on Thursday Joud bakes cookies.</li></ol>
 <h4>Watch for</h4><ul><li><b>Says “and then, and then”:</b> “Use first, then, finally.”</li></ul>""",
     "We Do": """<h4>Whole-class activities</h4><p>The day after Friday, a plant in order, a chick in order, then P.E. on the class timetable.</p>
 <h4>Watch for</h4><ul><li><b>Orders left to right as shown:</b> “Is that what happens first? Think about it.”</li></ul>""",
@@ -140,14 +140,14 @@ for p, g in zip(L["ido"], [
         tools=[TRACK(3)],
         point="A task has steps in order. Bread comes first: no bread, no sandwich.", say="“What do I do first?”", student="“First the bread, then the cheese, finally the sandwich.”",
         ell="One finger for each step.", tier2="Use real bread and cheese.", watch="Starting with the sandwich. Response: “Can we eat it yet?”"),
-    _gd(intro="Look at Jo's week. On Thursday Jo bakes cookies.",
-        steps=["Sing the days and point.", "Stop at Thursday.", "Say: “On Thursday Jo bakes cookies.”", "Say the day before and the day after."],
+    _gd(intro="Look at Joud's week. On Thursday Joud bakes cookies.",
+        steps=["Sing the days and point.", "Stop at Thursday.", "Say: “On Thursday Joud bakes cookies.”", "Say the day before and the day after."],
         tools=[TRACK(7, 5)],
-        point="The days always come in the same order, so we can say which day comes next.", say="“Which day comes after Thursday?”", student="“On Thursday Jo bakes cookies.”",
-        ell="Frame: “On ___ Jo ___.”", tier2="Point along the week strip.", watch="Saying Monday comes after Thursday. Response: “Sing the days again.”"),
+        point="The days always come in the same order, so we can say which day comes next.", say="“Which day comes after Thursday?”", student="“On Thursday Joud bakes cookies.”",
+        ell="Frame: “On ___ Joud ___.”", tier2="Point along the week strip.", watch="Saying Monday comes after Thursday. Response: “Sing the days again.”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
-    _gd(intro="On Friday Jo goes to the park. What day is next?",
+    _gd(intro="On Friday Joud goes to the park. What day is next?",
         steps=["Find Friday.", "Step one day along.", "Say: “Saturday comes after Friday.”"],
         tools=[TRACK(7, 6, [7])],
         point="After means the next day. Sing the days and stop at the one after Friday.", say="“Which day comes after Friday?”", student="“Saturday comes after Friday.”",
@@ -234,7 +234,7 @@ _add26(L, {
         _S(["Make a real cheese sandwich.", "Say each step as you do it: first, then, finally."], ["Point to each card: 1, 2, 3.", "Say first, then, finally."],
            "“First the bread, then the cheese, finally the sandwich is ready.”", [TRACK(3)]),
         _S(["Lay 7 day cards on the floor, Sunday first.", "Say the days, stepping on each one.", "Stop on Thursday."], ["Point along the week strip.", "Find the cookie: Thursday."],
-           "“On Thursday Jo bakes cookies.”", [TRACK(7, 5)]),
+           "“On Thursday Joud bakes cookies.”", [TRACK(7, 5)]),
     ],
     "wedo": [
         _S(["Step along the 7 day cards to Friday.", "Step 1 more: Saturday."], ["Point to Friday on the week strip.", "Point to the next day."],
@@ -338,7 +338,7 @@ set_nopencil(L, {
     ],
     "ido": [
         dict(mode='build', prompt='Order the steps for a cheese sandwich.', correct_when='Builds it: First the bread, then the cheese, finally the sandwich is ready.', tool={'k': 'numbertrack', 'from': 1, 'to': 3}),
-        dict(mode='point', prompt='Point to Thursday.', correct_when='Points to Point to Thursday: “On Thursday Jo bakes cookies.”', tool={'k': 'calendar', 'month': 'November', 'weekStart': 'Sunday'}),
+        dict(mode='point', prompt='Point to Thursday.', correct_when='Points to Point to Thursday: “On Thursday Joud bakes cookies.”', tool={'k': 'calendar', 'month': 'November', 'weekStart': 'Sunday'}),
     ],
     "wedo": [
         dict(mode='point', prompt='Point to the day after Friday.', correct_when='Points to Saturday', tool={'k': 'numbertrack', 'from': 1, 'to': 7, 'marker': 6, 'hide': [7]}),

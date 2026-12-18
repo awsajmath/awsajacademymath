@@ -1,6 +1,6 @@
 """G2 · Compare lengths. WRM Y3 Spring Block 2 (Length and perimeter) Step 7.
 Sources: the step's teaching slides (circle the longer of two, 120 cm vs 2 m, sort shorter or longer than 1 m, order
-heights, Tommy 1 m 12 cm) and worksheet, plus its Guide D teaching guide. Pictures (defs/_yb32.py): lettered bars
+heights, Tamim 1 m 12 cm) and worksheet, plus its Guide D teaching guide. Pictures (defs/_yb32.py): lettered bars
 lined up at a start line, a double number line. Same unit first, then compare.
 CCSS test (MD Q5, 2.MD.A.4): measure the length and the width of a real book in cm and find the difference.
 Other test formats: true or false, circle all that apply, explain, ordering, a 2-step problem with a grid."""

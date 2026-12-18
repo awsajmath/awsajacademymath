@@ -71,7 +71,7 @@ L = dict(
         dict(stars=2, prompt="Complete the part-whole model.", svg=pw("1", [(3, 10), None, (2, 10)]), work="", a="5/10"),
         dict(stars=3, prompt="The bar has 6 equal parts. Paint covers 3 parts. What fractions could be shaded? Circle all.", svg=paint_bar(6, {0}, {1, 2, 3}, w=360),
              work=choices(["1/6", "2/6", "3/6", "4/6", "5/6"]), a="1/6, 2/6, 3/6 or 4/6"),
-        dict(stars=3, prompt="Eva says, “4/4 is less than 1 whole.” Explain why Eva is wrong.", svg=BAR(4, 4),
+        dict(stars=3, prompt="Eman says, “4/4 is less than 1 whole.” Explain why Eman is wrong.", svg=BAR(4, 4),
              work=choices(["4/4 is all 4 parts.", "4/4 has 4 on top."]), a="4/4 is all 4 parts: 1 whole."),
     ],
     exit=[
@@ -101,7 +101,7 @@ L["guide"] = {
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Fraction strips on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: count the parts in 1 whole, name the unit fraction, find what makes 1. Leave the ★★★ problems until that is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>5 equal parts: each is 1/5. Shows: the unit fraction of a whole.</li><li>6/10 + 4/10 = 1. Shows: parts that make the whole.</li></ul>
-<h4>Show call</h4><p>Kim shades 11 parts of a bar of 12 equal parts. Ben says, “Kim needs 1/11 more to make 1 whole.” “Is Ben right?” (No. 1/12 more: 11/12 and 1/12 make 1.)</p>""",
+<h4>Show call</h4><p>Khadija shades 11 parts of a bar of 12 equal parts. Bilal says, “Khadija needs 1/11 more to make 1 whole.” “Is Bilal right?” (No. 1/12 more: 11/12 and 1/12 make 1.)</p>""",
     "Sheet": sheet_guide("“There are ___ equal parts in 1 whole. Each part is 1/___.” “___ and ___ make 1 whole.”",
                          "Fraction strips, paper circles, part-whole mats, colored pencils."),
 }
@@ -190,9 +190,9 @@ finish(L, {
              tell="“What if none are shaded? What if all of them are?”", ell="Frame: “It could be ___.”",
              tier2="Cover a 6-part strip with paper and lift it to try each case.",
              watch="Circling one answer. Response: “Could it be another fraction?”", reveals="Reasons about all the parts of the whole.", tools=FB(6, 1)),
-        dict(intro="Explain why Eva is wrong.", point="4/4 is all 4 parts: 1 whole, not less.",
+        dict(intro="Explain why Eman is wrong.", point="4/4 is all 4 parts: 1 whole, not less.",
              steps=["1. Count the parts: 4.", "2. Count the shaded: 4.", "3. All the parts: 1 whole.", "4. Circle the reason."],
-             tell="“Are any parts missing?”", ell="Frame: “Eva is wrong because ___.”",
+             tell="“Are any parts missing?”", ell="Frame: “Eman is wrong because ___.”",
              tier2="Color all 4 parts of a strip.", watch="Agreeing (4/4 is a fraction, so less than 1). Response: “Is any of the bar white?”",
              reveals="Knows that all the equal parts make 1 whole.", tools=FB(4, 4)),
     ],

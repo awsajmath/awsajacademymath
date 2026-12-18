@@ -10,7 +10,7 @@
   {"n": 8, "say": "I exchange each hundred for 10 tens, then count the tens.", "ask": "How many tens are in 2 hundreds?", "look_for": {"right": "22 tens, so 220 ÷ 10 = 22.", "mistake": "Writes 2: counts only the hundreds."}},
   {"n": 9, "say": "Every digit of 350 moves one place to the right.", "ask": "What number do we get when the 3 and the 5 move one place right?", "look_for": {"right": "35", "mistake": "Writes 305: moves only one digit."}},
   {"n": 10, "say": "Count the rows of 10 in the array.", "ask": "How many groups of 10 make 70?", "look_for": {"right": "7 groups of 10, so 70 ÷ 10 = 7.", "mistake": "Writes 70: counts the dots, not the groups."}},
-  {"n": 11, "say": "Whitney exchanges the hundred for 10 tens.", "ask": "How many tens are in 150?", "look_for": {"right": "15 tens, so 150 ÷ 10 = 15.", "mistake": "Writes 5: forgets the hundred is 10 tens."}},
+  {"n": 11, "say": "Wafa exchanges the hundred for 10 tens.", "ask": "How many tens are in 150?", "look_for": {"right": "15 tens, so 150 ÷ 10 = 15.", "mistake": "Writes 5: forgets the hundred is 10 tens."}},
   {"n": 12, "say": "Tiny says 250 ÷ 10 = 205.", "ask": "Where did the 2 hundreds go?", "look_for": {"right": "No, every digit moves: 25.", "mistake": "Says yes: moves only the tens digit."}},
   {"n": 13, "say": "Sara has 130 balloons in bags of 10.", "ask": "How many tens are in 130?", "look_for": {"right": "13 bags", "mistake": "Says 3 bags: forgets the hundred makes 10 bags."}},
   {"n": 14, "say": "In this problem we divide 30 by 10.", "ask": "How many tens in 30?", "look_for": {"right": "3", "mistake": "Writes 30 or 300."}},

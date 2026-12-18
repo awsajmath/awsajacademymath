@@ -141,16 +141,16 @@
    "say": "Now try this one on your own.",
    "ask": "What is the answer?",
    "look_for": {
-    "right": "Dora. × 2 top and bottom: 36 hundredths = 36%.",
+    "right": "Dana. × 2 top and bottom: 36 hundredths = 36%.",
     "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 17,
    "say": "Check your answers and fix any mistakes.",
-   "ask": "Who is right, Juan or Dora?",
+   "ask": "Who is right, Juan or Dana?",
    "look_for": {
-    "right": "1: 70 hundredths = 70%. · 2: × 20: 80 hundredths = 80%. · 3: Dora. × 2 top and bottom: 36 hundredths = 36%.",
+    "right": "1: 70 hundredths = 70%. · 2: × 20: 80 hundredths = 80%. · 3: Dana. × 2 top and bottom: 36 hundredths = 36%.",
     "mistake": "Choosing Juan by using the numerator."
    }
   },

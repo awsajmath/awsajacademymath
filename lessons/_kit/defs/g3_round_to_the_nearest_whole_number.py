@@ -71,7 +71,7 @@ L = dict(
         dict(stars=2, prompt="A pen costs QR&nbsp;3.60. Round it to the nearest riyal.", work=fr("QR {B}"), a="QR 4"),
         dict(wide=True, stars=3, prompt="A number has 1 decimal place. It rounds to 32. Write 2 numbers it could be.", work=frs("{B}", "{B}"),
              a="Any 2 of 31.5, 31.6 … 32.4 (for example 31.8 and 32.3)"),
-        dict(wide=True, stars=3, prompt="Rosie says: “3.5 rounds to 3.” Circle True or False. Explain.", work=TF + fr("3.5 rounds to {B}"),
+        dict(wide=True, stars=3, prompt="Reem says: “3.5 rounds to 3.” Circle True or False. Explain.", work=TF + fr("3.5 rounds to {B}"),
              a="False. 3.5 is exactly halfway. Halfway rounds up: 4."),
     ],
     exit=[
@@ -181,7 +181,7 @@ attach(L, {
           "Frame: “___ rounds to 32.”", "Line from 31 to 33 in tenths; color the part that rounds to 32.", "Writing 32.5. Response: “32.5 is halfway: it rounds up to 33.”",
           tell="“Check your numbers on a line.”", tools=[{"k": "numberline", "from": 31, "to": 33, "step": 0.1, "decimals": 1, "labels": [31, 31.5, 32, 32.5, 33]}],
           reveals="Sees the range that rounds to a number."),
-        N("In this problem we check Rosie.", "3.5 is exactly halfway between 3 and 4. Halfway rounds up: 4.", ["3.5 is halfway.", "Halfway rounds up.", "Circle False."],
+        N("In this problem we check Reem.", "3.5 is exactly halfway between 3 and 4. Halfway rounds up: 4.", ["3.5 is halfway.", "Halfway rounds up.", "Circle False."],
           "Frame: “3.5 is halfway, so it rounds up to 4.”", "Count the steps: 5 to 3 and 5 to 4.", "Circling True. Response: “What do we do at halfway?”",
           tell="“Halfway always rounds up.”", tools=[NL(3, 3.5)], reveals="Knows the halfway rule."),
     ],

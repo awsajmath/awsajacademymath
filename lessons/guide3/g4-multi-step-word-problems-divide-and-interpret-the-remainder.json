@@ -112,7 +112,7 @@
   {
    "n": 13,
    "say": "Find c first, then divide by 6.",
-   "ask": "How many pages can Sam fill?",
+   "ask": "How many pages can Saad fill?",
    "look_for": {
     "right": "c = 45. 45 ÷ 6 = 7 r 3. Drop it: 7 full pages.",
     "mistake": "Writes 8: rounds up."
@@ -238,7 +238,7 @@
   {
    "n": 27,
    "say": "Find c first, then divide by 6.",
-   "ask": "How many pages can Sam fill?",
+   "ask": "How many pages can Saad fill?",
    "look_for": {
     "right": "c = 45. 45 ÷ 6 = 7 r 3. Drop it: 7 full pages.",
     "mistake": "Writes 8: rounds up."

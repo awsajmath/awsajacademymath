@@ -46,10 +46,10 @@ L = dict(
              svg=venn("factors of 12", "factors of 8", left=[3, 6, 12], both=[1, 2, 4], right=[8], write=True),
              work=S("Common factors of 12 and 8: □ □ □"), a="1, 2, 4",
              notes="SAY: “3: a factor of 12? Yes. Of 8? No. So it goes in the 12 side only.” “2 is a factor of both, so it goes in the middle.” Point to the overlap: “The overlap shows the common factors.”"),
-        dict(prompt="Whitney's number is 30. Tommy's number is between 20 and 50. The common factors of the two numbers are 1, 3, 5 and 15. What is Tommy's number?",
-             svg=venn("factors of 30", "Tommy's number", left=[2, 6, 10, 30], both=[1, 3, 5, 15], h=290),
-             work=S("Tommy's number is □."), a="45. Factors of 45: 1, 3, 5, 9, 15, 45. Common with 30: 1, 3, 5, 15.",
-             notes="THINK ALOUD: “15 is a factor of Tommy's number, so it is a multiple of 15: 30 or 45.” “30? Then 2, 6, 10 and 30 would be common too. No.” “45: factors 1, 3, 5, 9, 15, 45. In both: 1, 3, 5, 15. Yes!” Point to the overlap."),
+        dict(prompt="Wafa's number is 30. Tamim's number is between 20 and 50. The common factors of the two numbers are 1, 3, 5 and 15. What is Tamim's number?",
+             svg=venn("factors of 30", "Tamim's number", left=[2, 6, 10, 30], both=[1, 3, 5, 15], h=290),
+             work=S("Tamim's number is □."), a="45. Factors of 45: 1, 3, 5, 9, 15, 45. Common with 30: 1, 3, 5, 15.",
+             notes="THINK ALOUD: “15 is a factor of Tamim's number, so it is a multiple of 15: 30 or 45.” “30? Then 2, 6, 10 and 30 would be common too. No.” “45: factors 1, 3, 5, 9, 15, 45. In both: 1, 3, 5, 15. Yes!” Point to the overlap."),
     ],
     wedo=[
         dict(prompt="Sort into the Venn: <b>1, 2, 3, 4, 5, 6, 8, 12, 15, 24</b>",
@@ -60,7 +60,7 @@ L = dict(
              svg=num_rows([("12", [None] * 6), ("20", [None] * 6)]),
              work=S("Common factors: □ □ □"), a="12: 1, 2, 3, 4, 6, 12. 20: 1, 2, 4, 5, 10, 20. Common: 1, 2, 4.",
              notes="ASK: “Start at 1. What pairs with it?” Fill 12, then 20. “Ring the numbers in both rows.” 1, 2, 4."),
-        dict(prompt="Alex has 35 candies and 25 balloons. Alex shares them all into party bags. Every bag is the same. How many bags can Alex make? (More than 1 bag.)",
+        dict(prompt="Ahmed has 35 candies and 25 balloons. Ahmed shares them all into party bags. Every bag is the same. How many bags can Ahmed make? (More than 1 bag.)",
              work=S("Bags: □", "Each bag: □ candies", "and □ balloons"),
              a="Common factors: 1 and 5. 5 bags, each with 7 candies and 5 balloons.",
              notes="SAY: “The number of bags must divide 35 and 25 exactly: a common factor.” 5 bags: 35 ÷ 5 = 7 candies, 25 ÷ 5 = 5 balloons. “1 bag works too, but it is not much of a party!”"),
@@ -112,7 +112,7 @@ L["guide"] = {
 <div class="dnm"><b>Gate:</b> students must list all factors in order. If not, re-teach the factor rainbow (Factors lesson) first.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>factor</b> = divides exactly</li><li><b>common factor</b> = a factor of both numbers</li><li><b>overlap</b> = the middle of the Venn: in both</li></ul>
 <h4>Routine</h4><p>List the first number's factors → list the second → ring what is in both → say the stem.</p>""",
-    "I Do": """<h4>Teaching route</h4><ol><li>10 and 20: two lists, ring 1, 2, 5, 10.</li><li>12 and 8 in a Venn: the overlap is 1, 2, 4.</li><li>Tommy's number: the overlap is 1, 3, 5, 15, so 45.</li></ol>
+    "I Do": """<h4>Teaching route</h4><ol><li>10 and 20: two lists, ring 1, 2, 5, 10.</li><li>12 and 8 in a Venn: the overlap is 1, 2, 4.</li><li>Tamim's number: the overlap is 1, 3, 5, 15, so 45.</li></ol>
 <h4>Watch for</h4><ul><li><b>Lists multiples:</b> “A factor goes INTO the number.”</li><li><b>Misses 1 or the number:</b> “Start at 1, end at the number.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A asks “A factor of 15?” Partner B asks “A factor of 24?” Place it together.</p>
 <h4>Watch for</h4><ul><li><b>“Common” unclear:</b> point to the overlap: “Common means in both.”</li><li><b>Party bags:</b> the common factor is the number of bags.</li></ul>
@@ -154,7 +154,7 @@ for p, g in zip(L["ido"], [
         ell="Point to each part: “12 only”, “both”, “8 only”.", tier2="Hula hoops on the floor with number cards.",
         watch="Putting 8 in the middle. “Is 8 a factor of 12?”"),
     _gd(point="Reason from the overlap: 15 is a factor, so try multiples of 15.", say="“The overlap shows what both numbers share.”",
-        student="“Tommy's number is 45 because the common factors of 45 and 30 are 1, 3, 5 and 15.”",
+        student="“Tamim's number is 45 because the common factors of 45 and 30 are 1, 3, 5 and 15.”",
         steps="1. 15 is a factor: try 30 and 45. 2. 30 shares 2, 6, 10 too: no. 3. 45 shares only 1, 3, 5, 15: yes.",
         ell="Point to the overlap: “in both”. Point to the 30 side: “only 30”.", tier2="Forced choice: 30 or 45? List the factors of 45 together.",
         watch="Answering 15. “Is 15 between 20 and 50?”"),
@@ -269,9 +269,9 @@ upgrade28(L,
     intros=dict(
         prereq=["", "In this problem we decide if 7 is a factor of 21.", "In this problem we list the factors of 11."],
         ido=["In this problem we find the common factors of 10 and 20.", "In this problem we sort the factors of 12 and 8.",
-             "In this problem we find Tommy's number."],
+             "In this problem we find Tamim's number."],
         wedo=["In this problem we sort factors of 15 and 24.", "In this problem we find the common factors of 12 and 20.",
-              "In this problem we find how many party bags Alex can make.", "In this problem we explain if 1 is always a common factor."],
+              "In this problem we find how many party bags Ahmed can make.", "In this problem we explain if 1 is always a common factor."],
         youdo=["In this problem we ring the common factors of 6 and 9.", "In this problem we sort factors of 8 and 10.",
                "In this problem we check if 4 is a common factor of 32 and 44.", "In this problem we find the common factors of 20 and 50.",
                "", "", "In this problem we find the greatest common factor of 24 and 36.", "In this problem we find the greatest number of bags."],

@@ -220,10 +220,10 @@
   {
    "n": 25,
    "say": "Show it on a hundred square.",
-   "ask": "Is Sam right?",
+   "ask": "Is Saad right?",
    "look_for": {
     "right": "No. 4% = 4 hundredths = 0.04. 0.4 is 4 tenths = 40%.",
-    "mistake": "Agrees with Sam: mixes up tenths and hundredths."
+    "mistake": "Agrees with Saad: mixes up tenths and hundredths."
    }
   }
  ]

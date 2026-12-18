@@ -202,7 +202,7 @@
   {
    "n": 23,
    "say": "Round each number, then add.",
-   "ask": "Is Annie right?",
+   "ask": "Is Amna right?",
    "look_for": {
     "right": "8,000. No: 18,066 is much too big.",
     "mistake": "Says Yes: does not estimate."
@@ -222,8 +222,8 @@
    "say": "Find each estimate, then compare with 6,684.",
    "ask": "Whose estimate is closer?",
    "look_for": {
-    "right": "Dexter 6,000. Whitney 6,600. Whitney is closer.",
-    "mistake": "Picks Dexter because his numbers look rounder."
+    "right": "Dhiyab 6,000. Wafa 6,600. Wafa is closer.",
+    "mistake": "Picks Dhiyab because his numbers look rounder."
    }
   }
  ]

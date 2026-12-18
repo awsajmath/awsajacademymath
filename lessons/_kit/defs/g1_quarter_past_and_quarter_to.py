@@ -66,7 +66,7 @@ L = dict(
              work=choices(["A", "B", "C", "D"]), a="A and C"),
         dict(stars=3, wide=True, prompt="Order the times. Start with the earliest.", work=f'<p class="frame">{pick("quarter past 4", "quarter to 4", "4 o’clock")}</p>'
              + fr("{B} , {B} , {B}"), a="quarter to 4, 4 o’clock, quarter past 4"),
-        dict(stars=3, wide=True, prompt="Jo says: “It is quarter past 9.” Jo is wrong. Explain why.", svg=clk(3, 45),
+        dict(stars=3, wide=True, prompt="Joud says: “It is quarter past 9.” Joud is wrong. Explain why.", svg=clk(3, 45),
              work=fr("It is quarter to {B} because the minute hand points to {B}."), a="quarter to 4; the minute hand points to 9"),
     ],
     exit=[
@@ -102,9 +102,9 @@ L["guide"] = guide(
                 "<b>Reads the minute hand as 3 o’clock:</b> “The short hand tells the hour.”"],
     stuck="Turn a geared clock from 4 o’clock to quarter past 4, then on round to quarter to 5. Say each time.",
     indep="Check every student's first ★ problem within 2 minutes. Pupil clocks on the tables. Read each question aloud.",
-    skip="Protect: read and draw quarter past and quarter to. Leave ordering and Jo (★★★) until reading is secure.",
+    skip="Protect: read and draw quarter past and quarter to. Leave ordering and Joud (★★★) until reading is secure.",
     exits=["Draw quarter past 12: minute hand on 3, hour hand just past 12.", "Quarter to 2: reads “to” and the next hour."],
-    show="Show quarter to 4. Jo says “quarter past 9”. “What did Jo read wrong?” (Jo read the hands the wrong way round.)",
+    show="Show quarter to 4. Joud says “quarter past 9”. “What did Joud read wrong?” (Joud read the hands the wrong way round.)",
     stems="“The time shown is quarter past ___.” “The time shown is quarter to ___.” “The minute hand is on the past / to side.”",
     support="A geared demo clock, pupil clocks, a paper circle folded into 4.",
 )
@@ -169,7 +169,7 @@ attach(L, {
           ["Quarter to 4: before 4.", "Then 4 o’clock.", "Then quarter past 4.", "Write them in order."], "Frame: “Quarter to 4 is earlier than 4 o’clock.”",
           "Turn a geared clock from quarter to 4 on to quarter past 4.", "Putting quarter past 4 first. Response: “Is quarter to 4 before or after 4 o’clock?”",
           tell="“Quarter to 4 is before 4 o’clock.”", reveals="Orders past and to times. Skip if overloaded.", tools=[CLK(3, 45), CLK(4, 15)]),
-        N("In this problem Jo says quarter past 9. We explain why Jo is wrong.", "★★★ The minute hand points to 9 and the hour hand is nearly at 4: quarter to 4. Jo swapped the hands.",
+        N("In this problem Joud says quarter past 9. We explain why Joud is wrong.", "★★★ The minute hand points to 9 and the hour hand is nearly at 4: quarter to 4. Joud swapped the hands.",
           ["Minute hand: 9, quarter to.", "Hour hand: nearly at 4.", "Write 4 and 9."], "Frame: “It is quarter to 4 because the minute hand points to 9.”",
           "Set the time on a pupil clock.", "Writing 9. Response: “Which hand tells the hour?”", tell="“Use because in your answer.”",
           reveals="Explains with both hands. Skip if overloaded.", tools=[CLK(3, 45)]),
