@@ -1,6 +1,8 @@
 # count-money: the problems (L6 type 11)
 
-203 problems in 108 lessons, typed by their own text (and the card's picture for the money). Kinds: total ("How much money?", "Count the money: 10 dh, 10 dh, 5 dh", "Find the total. QR 50, QR 10, 50 dh", "Write the amount. 6 notes of QR 1 and 3 coins of 10 dh", "Count the 5 dh coins in 5s"; the money comes from the words, else from the card's own picture: notes are "QR 10" text, coins a number over "dh"), howmany ("How many 25 dh coins make QR 1?", "QR 10 is worth the same as how many QR 5 notes?", "A ticket costs 20 dirhams. How many 10 dh coins do you need?") and make ("Circle coins that make 35 dh", "Find 2 ways to make 40 dh", "Make QR 15 in 2 ways", "Draw coins to make QR 1. Use 3 coins.", "Draw notes and coins to show QR 6.46"). About 120 are one-line Warm-up or Check items ("MoneyCount the money: 25 dh, 10 dh, 1 dh": the strand tag is cut off first). Left out: naming or circling a coin or note, comparing amounts (<, >, who has more, order), true or false and "Tiny says" claims, choosing sets ("Circle all the sets that make 60 dh"), A and B pictures, conversions (QR 3 and 65 dh to dirhams, "How many dirhams make QR 1?", "QR 1 = dh"), decimals and hundred squares, how much more to make QR 1, missing notes, and stories that buy, pay, spend, give change or add two amounts (money-calculation). Slide numbers count from 1 (Title = 1). Mode: full = Make it + See it, line = See it first with Make it folded, quick = one See it step, pill = Exit. Made by the L6 thread on 18 Dec from the l6 branch.
+225 problems in 110 lessons, typed by their own text (and the card's picture for the money). Kinds: total ("How much money?", "Count the money: 10 dh, 10 dh, 5 dh", "Find the total. QR 50, QR 10, 50 dh", "Write the amount. 6 notes of QR 1 and 3 coins of 10 dh", "Count the 5 dh coins in 5s"; the money comes from the words, else from the card's own picture: notes are "QR 10" text, coins a number over "dh"), howmany ("How many 25 dh coins make QR 1?", "QR 10 is worth the same as how many QR 5 notes?", "A ticket costs 20 dirhams. How many 10 dh coins do you need?") and make ("Circle coins that make 35 dh", "Find 2 ways to make 40 dh", "Make QR 15 in 2 ways", "Draw coins to make QR 1. Use 3 coins.", "Draw notes and coins to show QR 6.46"). About 120 are one-line Warm-up or Check items ("MoneyCount the money: 25 dh, 10 dh, 1 dh": the strand tag is cut off first). Left out: naming or circling a coin or note, comparing amounts (<, >, who has more, order), true or false and "Tiny says" claims, choosing sets ("Circle all the sets that make 60 dh"), A and B pictures, conversions (QR 3 and 65 dh to dirhams, "How many dirhams make QR 1?", "QR 1 = dh"), decimals and hundred squares, how much more to make QR 1, missing notes, and stories that buy, pay, spend, give change or add two amounts (money-calculation). Slide numbers count from 1 (Title = 1). Mode: full = Make it + See it, line = See it first with Make it folded, quick = one See it step, pill = Exit. Made by the L6 thread on 18 Dec from the l6 branch.
+
+Added 18 Dec (approved by Tim's coordinator): conversions, 22 problems. "How many dirhams make QR 1?" (a QR 1 note beside 2 coins of 50 dh), "Convert QR 3 and 65 dh to dirhams" (QR 1 notes and the coins, count in 100s then on; See it a hundreds, tens and ones chart with the riyals in the hundreds and empty boxes), "Convert 645 dh to riyals and dirhams" (piles of 100 dh exchanged for QR 1 notes; See it the chart with the hundreds marked "QR 1 each").
 
 | lesson | slide | part | mode | problem |
 |---|---|---|---|---|
@@ -104,9 +106,16 @@
 | g2-compare-and-order-non-unit-fractions | 2 | Warm-up 2 | quick | MoneyCount the money: 25 dh, 25 dh, 10 dh, 1 dh. dirhams |
 | g2-compare-and-order-unit-fractions | 2 | Warm-up 2 | quick | MoneyCount the money: 50 dh, 10 dh, 10 dh, 5 dh. dirhams |
 | g2-convert-pounds-and-pence-us-dollars-cents | 5 | Check 6 | quick | How much money? 50 dh, 25 dh, 10 dh |
+| g2-convert-pounds-and-pence-us-dollars-cents | 9 | I Do 2 | full | Convert QR 1 and 65 dh to dirhams. QR 1 and 65 dh = dh |
 | g2-convert-pounds-and-pence-us-dollars-cents | 10 | We Do 1 | full | How much money? Write it 2 ways. QR 1, QR 1, 25 dh, 25 dh, 10 dh, 5 dh, 1 dh QR and dh That is dh. |
+| g2-convert-pounds-and-pence-us-dollars-cents | 11 | We Do 2 | line | Convert QR 3 and 7 dh to dirhams. QR 3 and 7 dh = dh |
+| g2-convert-pounds-and-pence-us-dollars-cents | 14 | You Do 1 ★ | line | ★ Convert to dirhams. QR 3 and 52 dh = dh |
+| g2-convert-pounds-and-pence-us-dollars-cents | 15 | You Do 2 ★ | line | ★ Convert to riyals and dirhams. 718 dh = QR and dh |
 | g2-convert-pounds-and-pence-us-dollars-cents | 16 | You Do 3 ★ | line | ★ How much money? Write it 2 ways. dh QR and dh |
 | g2-convert-pounds-and-pence-us-dollars-cents | 17 | You Do 4 ★★ | line | ★★ How much money? Write it 2 ways. QR 5, QR 1, 50 dh, 25 dh, 10 dh, 1 dh QR and dh That is dh. |
+| g2-convert-pounds-and-pence-us-dollars-cents | 18 | You Do 5 ★★ | line | ★★ Convert to riyals and dirhams. 409 dh = QR and dh |
+| g2-convert-pounds-and-pence-us-dollars-cents | 22 | Exit 1 | pill | Convert QR 2 and 24 dh to dirhams. QR 2 and 24 dh = dh |
+| g2-convert-pounds-and-pence-us-dollars-cents | 22 | Exit 2 | pill | Convert 645 dh to riyals and dirhams. 645 dh = QR and dh |
 | g2-convert-pounds-and-pence-us-dollars-cents | 24 | Extra Practice 2 ★★★ | line | ★★★ How many 50 dh coins make QR 3? Explain. coins I know because . |
 | g2-count-in-50s | 12 | Extra Practice 9 | line | How much money? dirhams |
 | g2-count-in-50s | 24 | Extra Practice 5 ★★★ | line | ★★★ How much money? dirhams |
@@ -151,6 +160,7 @@
 | g2-subtract-10s-across-a-100 | 2 | Warm-up 3 | quick | MoneyCount the money: 50, 25, 10 and 5 dirhams. |
 | g2-subtract-a-2-digit-number-from-a-3-digit-number | 2 | Warm-up 2 | quick | MoneyCount the money: 50 dh, 25 dh, 10 dh. dirhams |
 | g2-subtract-fractions | 2 | Warm-up 3 | quick | MoneyCount the money: 25 dh, 25 dh, 25 dh. dirhams |
+| g2-subtract-money-us-dollars-cents | 5 | Check 6 | quick | How many dirhams make 1 riyal? QR 1 = dh |
 | g2-subtract-two-numbers-no-exchange | 2 | Warm-up 3 | quick | MoneyCount the money: 25, 25, 10 and 1 dirham. |
 | g2-tell-the-time-to-5-minutes | 2 | Warm-up 2 | quick | MoneyHow much money? 50 dh, 25 dh, 10 dh |
 | g2-the-3-times-table | 2 | Warm-up 2 | quick | MoneyCount the money: 25 dh, 10 dh, 10 dh, 1 dh, 1 dh. dirhams |
@@ -159,10 +169,22 @@
 | g2-understand-the-whole | 2 | Warm-up 3 | quick | MoneyCount the money: 50 dh, 25 dh, 10 dh. |
 | g2-use-arrays | 2 | Warm-up 3 | quick | MoneyCount the money: 10 dh, 10 dh, 5 dh, 1 dh, 1 dh, 1 dh. dirhams |
 | g3-add-two-4-digit-numbers-one-exchange | 2 | Warm-up 2 | quick | MoneyCount the money: QR 1, 50 dh, 25 dh, 5 dh. QR and dh |
+| g3-compare-amounts-of-money | 5 | Check 7 | quick | How many dirhams make QR 1? |
 | g3-compare-and-order-mixed-numbers | 2 | Warm-up 3 | quick | MoneyCount the money: a QR 1 note, 25 dh, 25 dh. QR and dh |
 | g3-compare-and-order-non-unit-fractions | 2 | Warm-up 4 | quick | MoneyCount the money: 25 dh, 25 dh, 10 dh, 5 dh. dirhams |
 | g3-compare-numbers-to-10000 | 2 | Warm-up 4 | quick | MoneyFind the total: 25 dh, 25 dh and 10 dh. |
+| g3-convert-between-pounds-and-pence | 5 | Check 7 | quick | How many dirhams make QR 1? |
+| g3-convert-between-pounds-and-pence | 8 | I Do 1 | full | Convert to dirhams. QR 4 = dh |
+| g3-convert-between-pounds-and-pence | 9 | I Do 2 | full | Convert to dirhams. QR 2 and 15 dh = dh |
+| g3-convert-between-pounds-and-pence | 10 | I Do 3 | full | Convert 387 dh to riyals. 387 dh = dh + dh = QR and dh |
+| g3-convert-between-pounds-and-pence | 11 | We Do 1 | full | Convert QR 3 and 65 dh to dirhams. QR 3 and 65 dh = dh |
+| g3-convert-between-pounds-and-pence | 12 | We Do 2 | line | Convert 405 dh to riyals and dirhams. 405 dh = QR and dh |
 | g3-convert-between-pounds-and-pence | 14 | We Do 4 | line | Count the money. Write it 2 ways. dh QR and dh |
+| g3-convert-between-pounds-and-pence | 15 | You Do 1 ★ | line | ★ Convert to dirhams. QR 6 = dh |
+| g3-convert-between-pounds-and-pence | 19 | Exit 1 | pill | Convert QR 3 and 65 dh to dirhams. dh |
+| g3-convert-between-pounds-and-pence | 19 | Exit 2 | pill | Convert 458 dh to riyals and dirhams. QR and dh |
+| g3-convert-between-pounds-and-pence | 20 | Extra Practice 1 ★ | line | ★ Convert to dirhams. QR 5 and 40 dh = dh |
+| g3-convert-between-pounds-and-pence | 21 | Extra Practice 2 ★ | line | ★ Convert to riyals. 724 dh = QR and dh |
 | g3-correspondence-problems | 2 | Warm-up 3 | quick | MoneyA QR 1 note, a 50 dh coin and a 25 dh coin. How much money? |
 | g3-count-beyond-1 | 2 | Warm-up 3 | quick | MoneyCount the money: QR 1, QR 1 and 50 dh. |
 | g3-divide-a-1-digit-number-by-10 | 2 | Warm-up 4 | quick | MoneyFind the total: 25 dh, 25 dh, 10 dh and 5 dh. |
@@ -186,6 +208,7 @@
 | g3-partition-a-mixed-number | 2 | Warm-up 2 | quick | MoneyCount the money: QR 1, 50 dh, 25 dh, 10 dh. QR and dh |
 | g3-partition-decimals | 2 | Warm-up 4 | quick | MoneyFind the total: 50 dh + 25 dh + 10 dh |
 | g3-partition-shapes-into-equal-areas | 2 | Warm-up 3 | quick | MoneyCount the money: QR 1, 50 dh, 25 dh and 10 dh. |
+| g3-pounds-tens-ones-and-pence-us-dollars-cents | 5 | Check 5 | quick | How many dirhams make QR 1? |
 | g3-pounds-tens-ones-and-pence-us-dollars-cents | 9 | I Do 2 | full | Count the coins in dirhams. Then write the amount. dh QR and dh |
 | g3-pounds-tens-ones-and-pence-us-dollars-cents | 14 | You Do 2 ★ | line | ★ Write the amount. 6 notes of QR 1 and 3 coins of 10 dh. QR and dh |
 | g3-pounds-tens-ones-and-pence-us-dollars-cents | 15 | You Do 3 ★ | line | ★ Write the amount. QR and dh |
@@ -201,6 +224,7 @@
 | g3-the-3-6-and-9-times-tables | 2 | Warm-up 3 | quick | MoneyFind the total: QR 1, 25 dh and 10 dh. |
 | g3-understand-the-numerators-of-non-unit-fractions | 2 | Warm-up 4 | quick | MoneyCount the money: 50 dh, 10 dh, 10 dh, 5 dh. dirhams |
 | g3-understand-the-whole | 2 | Warm-up 3 | quick | MoneyCount the money: QR 1, 25 dh and 10 dh. QR and dh |
+| g3-write-money-using-decimals | 5 | Check 5 | quick | How many dirhams make QR 1? |
 | g3-write-money-using-decimals | 8 | I Do 1 | full | Count the money. Write the amount. QR and dh QR |
 | g3-write-money-using-decimals | 11 | We Do 1 | full | Count the money. Write the amount. QR |
 | g3-write-money-using-decimals | 15 | You Do 1 ★ | line | ★ Count the money. Write the amount. QR |
