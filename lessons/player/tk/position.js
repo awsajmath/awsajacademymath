@@ -25,8 +25,14 @@
     // Tim, 13 Dec: one tool. Position opens Position scene (tk/placescene.js) with the same thing and place
     redirect(c) {
       if (!(window.AwsajTK.defs || {}).placescene) return null;
-      const w = String(c.spot || c.at || '').toLowerCase().trim(), k = SPOTS[w] ? w : ORDER.find(x => SPOTS[x].w === w) || 'next', word = SPOTS[k].w;
-      return { k: 'placescene', scene: 'table', items: [[String(c.obj || 'teddy'), word, 'table']], ask: word, hide: !!c.hide };
+      // the word: spot / at, else the first position word in the label ("Position word: in front of"); with no word at all the
+      // thing starts next to the table with no answer asked (18 Dec audit: every set-up without a spot opened as "next to")
+      let w = String(c.spot || c.at || '').toLowerCase().trim();
+      if (!w && c.label) { const m = String(c.label).toLowerCase().replace(/^[^:]*:/, '').match(/\b(in front of|next to|behind|under|below|above|on|in)\b/); if (m) w = m[0]; }
+      if (w === 'below') w = 'under';
+      if (w === 'in') return { k: 'placescene', scene: 'table', items: [[String(c.obj || 'teddy'), 'in', 'box']], ask: 'in', hide: c.hide !== false };
+      const k = SPOTS[w] ? w : ORDER.find(x => SPOTS[x].w === w) || null, word = k ? SPOTS[k].w : 'next to';
+      return { k: 'placescene', scene: 'table', items: [[String(c.obj || 'teddy'), word, 'table']], ask: k ? word : '', hide: c.hide !== false };
     },
     init(cfg) {
       const I = (window.AwsajTools2 || {}).ICON || {}, obj = I[String(cfg.obj || 'teddy').toLowerCase()] ? String(cfg.obj || 'teddy').toLowerCase() : 'teddy';
