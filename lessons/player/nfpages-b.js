@@ -53,7 +53,7 @@
   const band = (L, name, hint, n, key) => `<div class="band"><span class="L">${L}</span>${esc(name)}<span class="hint">${esc(hint)}</span><span class="ps"><u>${key ? n : ''}</u> / ${n}</span></div>`;
 
   /* ================================================================ P17 four-box cut-out cards */
-  const CARDF = (f, w, n) => usable(f) && !(f.f && f.x) && w(f) <= (n === 8 ? 46 : 70);
+  const CARDF = (f, w, n) => usable(f) && !(f.f && f.x) && !/\d\/\d|□\/|\/□/.test(f.t + ' ' + f.a) && w(f) <= (n === 8 ? 46 : 70);   // stacked fractions are too tall for a small card
   NP.add({
     id: 'fourcards', name: 'Four-box cards', what: 'Small 2 by 2 cards to cut out: one problem for each sign. Do now or exit card.',
     sketch: '<i style="width:17px;height:24px;background:#fff;border:1px dashed #1F4E8C"></i><i style="width:17px;height:24px;background:#fff;border:1px dashed #1F4E8C"></i><i style="width:17px;height:24px;background:#fff;border:1px dashed #1F4E8C"></i><i style="width:17px;height:24px;background:#fff;border:1px dashed #1F4E8C"></i>',
@@ -167,7 +167,7 @@
     const dbl = S.double || (inv && S.halve), hlv = S.halve || (inv && S.double);
     const starts = [...S.starts].filter(v => v >= 1 && v <= S.max);
     if (!starts.length) return null;
-    for (let tries = 0; tries < 60; tries++) {
+    for (let tries = 0; tries < 400; tries++) {
       let v = pickOne(starts, r); const start = v, steps = [], cnt = {};
       for (let i = 0; i < len; i++) {
         const c = [], last = steps[steps.length - 1];
@@ -226,6 +226,7 @@
         const p = picks[k % picks.length];
         let c = picks.length > 1 ? chainFor(p.facts || [], len, r) : null, who = p;
         if (!c) { c = chainFor(all, len, r); who = null; }
+        for (let t = 1; !c && t < 25; t++) c = chainFor(all, len, K.rng(t * 7919 + k * 131 + len));   // a few more tries from fixed seeds, so the same code still makes the same page
         if (!c) return null;
         C.push(Object.assign(c, { lv: who ? lvTag(who) : picks.length === 1 ? lvTag(picks[0]) : '', L: 'ABC'[k] }));
       }

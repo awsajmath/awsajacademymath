@@ -210,7 +210,7 @@
  "youdo-5": {
   "goal": "We find: how much juice was in the full bottle.",
   "steps": [
-   "Draw a bar in 4 equal parts. Max drinks 3 parts.",
+   "Draw a bar in 4 equal parts. Majid drinks 3 parts.",
    "1 part is left: 100 ml.",
    "All 4 parts: 4 × 100 = 400.",
    "So the full bottle had 400 ml."

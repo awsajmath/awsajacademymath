@@ -257,7 +257,7 @@
   "answer": "Circle b) 360."
  },
  "youdo-6": {
-  "goal": "We decide: is Kim right that 14.3 × 200 = 28.600?",
+  "goal": "We decide: is Khadija right that 14.3 × 200 = 28.600?",
   "steps": [
    "× 200 is × 2, then × 100.",
    "14.3 × 2 = 28.6.",
@@ -271,7 +271,7 @@
    "× 100: 2 places left.",
    "The answer is 2,860."
   ],
-  "answer": "No. Kim is not correct. 14.3 × 200 = 2,860."
+  "answer": "No. Khadija is not correct. 14.3 × 200 = 2,860."
  },
  "youdo-7": {
   "goal": "We decide: true or false for each one.",

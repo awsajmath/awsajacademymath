@@ -312,22 +312,22 @@
   "answer": "4 × 9 = 36, so Sara has 30 pens now."
  },
  "youdo-7": {
-  "goal": "We decide: is Max right that 7 × 9 = 70 − 7?",
+  "goal": "We decide: is Majid right that 7 × 9 = 70 − 7?",
   "steps": [
    "7 × 10 = 70. That is 7 groups of 10.",
    "9 is 1 less than 10. Take 1 from each group.",
    "That takes away 7: 70 − 7 = 63.",
    "7 groups of 9 is 63. True.",
-   "So Max is right: True. 7 × 9 = 70 − 7 = 63."
+   "So Majid is right: True. 7 × 9 = 70 − 7 = 63."
   ],
   "why": "7 groups of 9 is 7 groups of 10 with 1 less in each: 70 − 7.",
   "say": [
    "7 × 10 = 70.",
    "Take 1 from each group.",
    "70 − 7 = 63.",
-   "Max is right."
+   "Majid is right."
   ],
-  "answer": "Max is right, so it is True: 7 × 9 = 70 − 7 = 63."
+  "answer": "Majid is right, so it is True: 7 × 9 = 70 − 7 = 63."
  },
  "exit-0": {
   "goal": "We find: how many edges do 8 prisms have?",

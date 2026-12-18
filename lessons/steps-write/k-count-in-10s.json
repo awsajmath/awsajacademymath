@@ -179,13 +179,13 @@
   "answer": "50 comes next."
  },
  "youdo-6": {
-  "goal": "We decide: does Tom have enough? How many balloons does Tom have?",
+  "goal": "We decide: does Tariq have enough? How many balloons does Tariq have?",
   "steps": [
    "Each bag has 10 balloons.",
    "Count the 5 bags in 10s: 10, 20, 30, 40, 50.",
-   "Tom has 50 balloons.",
-   "Tom needs 40. 50 is more than 40.",
-   "So yes, Tom has enough. Tom has 50 balloons."
+   "Tariq has 50 balloons.",
+   "Tariq needs 40. 50 is more than 40.",
+   "So yes, Tariq has enough. Tariq has 50 balloons."
   ],
   "why": "5 bags of 10 is 50, and 50 is more than 40.",
   "say": [
@@ -193,7 +193,7 @@
    "10, 20, 30, 40, 50.",
    "50 is more than 40."
   ],
-  "answer": "Yes, Tom has enough: Tom has 50 balloons."
+  "answer": "Yes, Tariq has enough: Tariq has 50 balloons."
  },
  "youdo-7": {
   "goal": "We decide: is Dawood right? How many counters are there?",
@@ -213,13 +213,13 @@
   "answer": "No: there are 30 counters, not 3."
  },
  "exit-1": {
-  "goal": "We decide: will Sam say 26?",
+  "goal": "We decide: will Saad say 26?",
   "steps": [
-   "Sam starts at 6. Jump +10 each time.",
+   "Saad starts at 6. Jump +10 each time.",
    "6 + 10 = 16.",
-   "16 + 10 = 26. Sam says 26.",
+   "16 + 10 = 26. Saad says 26.",
    "Keep going: 36, 46.",
-   "So Yes, Sam says 26."
+   "So Yes, Saad says 26."
   ],
   "why": "In 10s, the ones digit stays 6: 6, 16, 26.",
   "say": [
@@ -227,7 +227,7 @@
    "the ones digit stays the same.",
    "6, 16, 26, 36, 46."
   ],
-  "answer": "Yes, Sam says 26."
+  "answer": "Yes, Saad says 26."
  },
  "warm-1": {
   "goal": "We find: which shape is the circle.",

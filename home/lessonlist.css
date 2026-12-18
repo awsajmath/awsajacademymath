@@ -458,3 +458,10 @@
 
 /* Answer key button (Tim 17 Dec): red outline, after Extra Practice */
 .ll-b.ll-akey{color:#B3261E;border:2px solid #B3261E;font-weight:800}
+
+/* the daily Number Fluency chip (approved mockup number-fluency/phase3-mockups/ideas/5-daily-chip): dark with a gold ring,
+   right after Print; opens the lesson with the Number Fluency panel on This lesson's mix */
+.ll-b.ll-nf{background:#1A1614;color:#FBF7EF;border:1px solid #1A1614;box-shadow:0 0 0 3px #F6C96A;padding:0 14px;gap:6px;margin:0 3px;font-size:16px;font-weight:700}
+.ll-b.ll-nf svg{color:#F6C96A}
+.ll-b.ll-nf:hover{background:#2A2420;filter:none}
+.ll-b.ll-nf:focus-visible{outline:3px solid #1F4E8C;outline-offset:4px}

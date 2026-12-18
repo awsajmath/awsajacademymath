@@ -231,9 +231,9 @@
   "answer": "Circle 150 cm and 1,500 mm (0.15 km = 150 m)."
  },
  "youdo-7": {
-  "goal": "We decide: who is right, Dora or Amir?",
+  "goal": "We decide: who is right, Dana or Amir?",
   "steps": [
-   "Dora: 1.05 × 100 = 105. 105 × 10 = 1,050.",
+   "Dana: 1.05 × 100 = 105. 105 × 10 = 1,050.",
    "Amir: 1.05 × 1,000: digits move 3 places left. 1,050.",
    "× 100 then × 10 is the same as × 1,000.",
    "So circle Both. 1.05 m = 1,050 mm."
