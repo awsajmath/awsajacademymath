@@ -170,6 +170,10 @@ def size_class(t, text):
     if t == "multdiv_divfacts":
         g = nums(r"\d+ × \d+ = (\d+)\. Write")
         return {"c": _pcls(g[0])} if g else {}
+    if t == "multdiv_twofacts" and re.search(r"Write (?:one|a) × fact and (?:one|a) ÷ fact", text):
+        g = nums(r"(\d+) (?:rows|groups) of (\d+)")
+        mix = {"mix": 2 if text.startswith("Here is an array") else 1}  # round 5: one × fact and one ÷ fact
+        return dict(mix, c=min(2, _pcls(g[0] * g[1]))) if g else mix
     if t in ("multdiv_twofacts", "multdiv_fourfacts"):
         g = nums(r"(\d+) (?:rows|groups) of (\d+)")
         return {"c": min(2 if t == "multdiv_twofacts" else 2, _pcls(g[0] * g[1]))} if g else {}
@@ -1063,3 +1067,74 @@ def _divcheck(text):
 
 
 ROUND3["multdiv_divcheck"] = _divcheck
+
+
+# ---- round 5 (Dec 18, evening): circle the number sentence or operation, remainder stories, groups of 10, × and ÷ fact
+def _wocls(a, b):
+    return 0 if max(a, b) <= 5 else 2 if min(a, b) >= 6 else 1
+
+
+def _whichop(text):
+    t = text.lstrip("| ").strip()
+    m = re.match(r"Circle the number sentence for (\d+) groups of (\d+)\. ((?:\d+ [+×−] \d+ ?){2,3})$", t) or re.match(r"Circle (\d+) groups of (\d+)\. ((?:\d+ [+×−] \d+ ?){2,3})$", t)
+    if m:
+        a, b = int(m.group(1)), int(m.group(2))
+        P = {"kind": "groups", "ops": "".join(re.findall(r"[+×−]", m.group(3))), "c": _wocls(a, b)}
+        if t.startswith("Circle " + m.group(1)):
+            P["lead"] = "Circle {a} groups of {b}."
+        return P
+    m = re.match(r"Share (\d+) into (\d+) equal groups\. Circle the number sentence\. ((?:\d+ [+×−÷] \d+ ?){2,3})$", t)
+    if m:
+        n, b = int(m.group(1)), int(m.group(2))
+        return {"kind": "share", "ops": "".join(re.findall(r"[+×−÷]", m.group(3))), "c": _wocls(n // b, b)}
+    m = re.match(r"Circle what (\d+) × (\d+) means\.", t)
+    if m:
+        return {"kind": "means", "c": _wocls(int(m.group(1)), int(m.group(2)))}
+    m = re.match(r"(\d+) [a-z]+\. (\d+) [a-z]+ in each [a-z]+\. How many [a-z]+\? Circle × or ÷\.", t)
+    if m:
+        return {"kind": "op", "c": _wocls(int(m.group(1)), int(m.group(2)))}
+    m = re.match(r"(\d+) is (\d+) times as many as (\d+)\. Circle the equation\.", t)
+    if m:
+        return {"kind": "times", "c": _wocls(int(m.group(2)), int(m.group(3)))}
+    return {}
+
+
+RS_WORDS = [("triangle", "sticks"), ("pencil", "pencils"), ("bottle", "bottles"), ("egg", "eggs"), ("cupcake", "cupcakes"), ("cookie", "cookies"), ("visitor", "visitors"), ("table", "people")]
+
+
+def _remstory(text):
+    head, frame = [x.strip() for x in (text.split("|", 1) + [""])[:2]]
+    ns = [int(x.replace(",", "")) for x in re.findall(r"\d[\d,]*", re.sub(r"\b1 (?=box|pack|table|ride)", "", head))]
+    if len(ns) != 2:
+        return {}
+    n, k = max(ns), min(ns)
+    c = (5 if n >= 1000 else 4) if k >= 12 else 3 if n >= 1000 else 2 if n >= 100 else 1 if n >= 51 else 0
+    ctx = next((v for w, v in RS_WORDS if w in head.lower()), None)
+    if "empty seats" in head:
+        P = {"kind": "seats"}
+    elif "Circle it" in head:
+        P = {"kind": "upc"}
+    elif re.search(r"needed|so all go once", head):
+        P = {"kind": "up", "form": "eq" if " r" in frame else "unit"}
+    elif "can be filled" in head:
+        P = {"kind": "left", "form": "fill"}
+    elif "Full" in frame:
+        P = {"kind": "left", "form": "lab"}
+    elif re.match(r"^full ", frame):
+        P = {"kind": "left", "form": "words"}
+    else:
+        P = {"kind": "left", "form": "eq"}
+    if ctx:
+        P["ctx"] = ctx
+    P["c"] = c
+    return P
+
+
+def _tenframes(text):
+    work = text.split("|", 1)[-1]
+    return {"form": "trays" if "trays" in work else "groups" if "groups of 10" in work else "frames"}
+
+
+ROUND3["multdiv_whichop"] = _whichop
+ROUND3["multdiv_remstory"] = _remstory
+ROUND3["multdiv_tenframes"] = _tenframes

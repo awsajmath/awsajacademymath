@@ -61,6 +61,8 @@ const cls = (a) => (a <= 5 ? 0 : a <= 10 ? 1 : 2);
 function arrayFactsSolve(p, four) {
   const pts = circlesAt(p.picture, RED), rows = new Set(pts.map((q) => q[1])).size, cols = new Set(pts.map((q) => q[0])).size, w = pts.length;
   check(rows * cols === w && rows !== cols, 'multdiv_twofacts: a full array, not a square');
+  // round 5: one × fact and one ÷ fact (params.mix): rows x columns, then whole / rows
+  if (p.frame === '[] × [] = []\n[] ÷ [] = []') return { answer: [rows, cols, w, w, rows, cols].map(String), score: [pcls(w)] };
   check(p.frame === '[] × [] = []\n[] × [] = []' + (four ? '\n[] ÷ [] = []\n[] ÷ [] = []' : ''), 'multdiv_twofacts: one blank fact per line');
   const a = [rows, cols, w, cols, rows, w].concat(four ? [w, rows, w / rows, w, cols, w / cols] : []);
   return { answer: a.map(String), score: [pcls(w)] };
@@ -486,7 +488,7 @@ const PARAMS = {
   multdiv_fact: tables('×').concat(tables('÷')), multdiv_missing: tables(), multdiv_compare: [{}], multdiv_tens: [{ op: '×' }, { op: '÷' }],
   multdiv_column: [{}], multdiv_area: [{}], multdiv_divide: [{}], multdiv_remainder: [{}], multdiv_factors: [{}], multdiv_orderops: [{}], multdiv_machine: [{}], multdiv_three: [{}], multdiv_primefactors: [{}],
   multdiv_story: [{ kind: 'mul' }, { kind: 'share' }, { kind: 'group' }, { kind: 'needed' }, { kind: 'full' }],
-  multdiv_family: [{}], multdiv_divfacts: [{}], multdiv_twofacts: [{}], multdiv_fourfacts: [{}],
+  multdiv_family: [{}], multdiv_divfacts: [{}], multdiv_twofacts: [{}, { mix: 1 }, { mix: 2 }], multdiv_fourfacts: [{}],
   multdiv_doublefact: [{}, { h: 2 }, { h: 3 }, { h: 4 }, { h: 2, lead: 'Double, then double again: {a} × 4.' }, { h: 3, lead: 'Find {a} × {h}. Double it to find {a} × {h2}.' }, { h: 3, lead: 'Find {a} × {h2}. Use a {h}s fact.' }], multdiv_split: [{}, { factor: 7, parts: [5, 2] }, { factor: 11, parts: [10, 1] }, { factor: 12, parts: [10, 2] }, { factor: 9, parts: [6, 3] }, { factor: 6, parts: [5, 1] }],
   multdiv_adjust: [{}, { m: 9 }, { m: 11 }, { m: 99 }, { m: 101 }, { m: 999 }], multdiv_related: [{ op: '×' }, { op: '÷' }, { op: '×', tens: 1, side: 'b' }, { op: '×', side: 'b' }, { op: '×', tens: 1 }, { op: '÷', tens: 1 }], multdiv_timesas: [{}],
   multdiv_nextfact: [{ dir: '+' }, { dir: '−' }], multdiv_divfactors: [{}],
