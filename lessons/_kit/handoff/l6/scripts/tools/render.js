@@ -37,9 +37,11 @@ for (const id of ids) {
     L.forEach((s, i) => { wrap(`${i + 1}. ${s}`, 56).forEach(ln => { parts.push(`<text x="40" y="${yb}" font-size="20" fill="#333">${esc(ln)}</text>`); yb += 28; }); yb += 6; });
     yb += 10;
   }
+  // the card's own pictures (dump.js --pics keeps them)
+  (p.cardsvg || []).forEach(cs => { if (!/xmlns=/.test(cs)) cs = cs.replace('<svg', '<svg xmlns="http://www.w3.org/2000/svg"'); const n = nest(cs, 40, yb, col - 40); parts.push(n.s); yb += n.h + 12; });
   // after
   let ya = top; const X = 30 + col + 50;
-  parts.push(`<line x1="${X - 25}" y1="${top - 20}" x2="${X - 25}" y2="${top + 2000}" stroke="#ccc" stroke-width="2"/>`);
+  parts.push(`<line id="divider" x1="${X - 25}" y1="${top - 20}" x2="${X - 25}" y2="${top + 2000}" stroke="#ccc" stroke-width="2"/>`);
   parts.push(`<text x="${X}" y="${ya}" font-size="24" font-weight="700" fill="#1F4E8C">After</text>`); ya += 30;
   const pics = p.pics || []; let pi = 0;
   for (const k of ['make', 'see']) {
@@ -52,7 +54,7 @@ for (const id of ids) {
     ya += 10;
   }
   const H = Math.max(yb, ya) + 30;
-  const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" font-family="Lexend, Inter, sans-serif"><rect width="${W}" height="${H}" fill="#fff"/>${parts.join('')}</svg>`.replace(/<line x1[^>]*y2="\d+"/, m => m.replace(/y2="\d+"/, `y2="${H - 20}"`));
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" font-family="Lexend, Inter, sans-serif"><rect width="${W}" height="${H}" fill="#fff"/>${parts.join('')}</svg>`.replace(/<line id="divider"[^>]*y2="\d+"/, m => m.replace(/y2="\d+"/, `y2="${H - 20}"`));
   const png = new Resvg(svg, { font: { loadSystemFonts: true, defaultFontFamily: 'Inter' }, fitTo: { mode: 'width', value: W } }).render().asPng();
   const f = path.join(OUT, `${slug}__${q}.png`); fs.writeFileSync(f, png); console.log(f);
 }
