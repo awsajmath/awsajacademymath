@@ -190,6 +190,7 @@ def cpv_lessons():
 
 def rows():
     sys.path.insert(0, str(KIT))
+    import tiny_names as TN
     defs = {}
     for f in sorted((KIT / "defs").glob("*.py")):
         for m in re.finditer(r'id="([A-Za-z0-9_]+)"', f.read_text()):
@@ -211,6 +212,9 @@ def rows():
                 t = re.sub(r"<svg.*?</svg>", "[PIC]", t, flags=re.S)
                 t = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", t))).strip()
                 ans = p.get("a")
+                # a find-the-mistake problem's local name reads as "Tiny" (the rules and params know that one word)
+                t = TN.canon_problem(L, part, k, t)
+                ans = TN.canon_problem(L, part, k, ans) if isinstance(ans, str) else ans
                 out.append(dict(grade=grade, lesson=lid, part=part, n=k, text=t, answer="" if ans is None else html.unescape(str(ans)),
                                 pic=bool(p.get("svg")) or "[PIC]" in t))
     return out, skipped

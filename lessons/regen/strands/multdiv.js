@@ -1911,7 +1911,7 @@
     throw new Error('multdiv_claim: no claim for ' + kind);
   }
   D.multdiv_claim = {
-    label: 'Tiny check: True or False', grades: ['K', 'G1', 'G2', 'G3', 'G4', 'G5'],
+    label: 'Check the claim: True or False', grades: ['K', 'G1', 'G2', 'G3', 'G4', 'G5'],
     tiers: function (P) { return CL_TIERS[P.kind] || CL_TIERS.mul; },
     defaultTier: function (P) { return CL_DEF[P.kind] != null ? CL_DEF[P.kind] : 1; },
     pick: function (r, t, P) {

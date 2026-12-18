@@ -56,6 +56,7 @@ def _text(v):
 def strand_rows(strand_id):
     """Same reader as coverage.rows() (copied, so that a non-text prompt field is skipped instead of failing)."""
     sys.path.insert(0, str(cpv.KIT))
+    import tiny_names as TN
     defs = {}
     for f in sorted((cpv.KIT / "defs").glob("*.py")):
         for m in re.finditer(r'id="([A-Za-z0-9_]+)"', f.read_text()):
@@ -79,12 +80,15 @@ def strand_rows(strand_id):
                 if not isinstance(p, dict):
                     continue
                 t = _text(p.get("prompt")) + " | " + _text(p.get("work") or p.get("q"))
-                svg = _text(p.get("svg")) + " " + " ".join(re.findall(r"<svg.*?</svg>", t, flags=re.S))
+                # a find-the-mistake problem's local name reads as "Tiny" (the rules and params know that one word)
+                t = TN.canon_problem(L, part, k, t)
+                svg = TN.canon_problem(L, part, k, _text(p.get("svg"))) + " " + " ".join(re.findall(r"<svg.*?</svg>", t, flags=re.S))
                 pic = PicNums(pic_numbers(svg))
                 pic.svg = svg
                 t = re.sub(r"<svg.*?</svg>", "[PIC]", t, flags=re.S)
                 t = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", t))).strip()
                 ans = p.get("a")
+                ans = TN.canon_problem(L, part, k, ans) if isinstance(ans, str) else ans
                 out.append(dict(grade=grade, lesson=lid, part=part, n=k, text=t, answer="" if ans is None else html.unescape(_text(ans) if not isinstance(ans, (int, float)) else str(ans)),
                                 pic=pic, pictext=PicText(pic_text(svg), svg)))
     return out, skipped

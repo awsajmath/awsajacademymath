@@ -1967,7 +1967,7 @@
     return frames(cells, 44, 'story');
   }
   Regen.register('addsub_tiny', {
-    label: 'Tiny check: is it right?', grades: ['K', 'G1', 'G2', 'G3', 'G4'],
+    label: 'Check the claim: is it right?', grades: ['K', 'G1', 'G2', 'G3', 'G4'],
     defaults: {},
     tiers: function (P) { return TINY_TIERS[P.kind || 'wf']; },
     defaultTier: function (P, list) {
@@ -2031,9 +2031,9 @@
       };
     },
     demo: [
-      { label: 'K, Tiny writes 4 = 9 + 5', params: { grade: 'K', kind: 'wf', ask: 'yesno', who: 'tiny', verb: 'writes', tier: 1 },
+      { label: 'K, writes 4 = 9 + 5', params: { grade: 'K', kind: 'wf', ask: 'yesno', who: 'tiny', verb: 'writes', tier: 1 },
         values: { items: [{ text: '4 = 9 + 5', truth: false, fact: '9 = 4 + 5', why: 'A part is first. The whole goes first.', size: 9 }], ctx: 3 },
-        src: 'KG · Fact families, addition facts · We Do: "Tiny writes 4 = 9 + 5. Is Tiny right? Circle yes or no." (exact)' },
+        src: 'KG · Fact families, addition facts · We Do: "Bilal writes 4 = 9 + 5. Is Bilal right? Circle yes or no." (exact)' },
       { label: 'G1, 20 − 7 = 8 + 5', params: { grade: 'G1', kind: 'two', who: 'none', tier: 0 },
         values: { items: [{ text: '20 − 7 = 8 + 5', truth: true, fact: '20 − 7 = 13 and 8 + 5 = 13', why: '', size: 20 }], ctx: 3 },
         src: 'Grade 1 · Compare number sentences · Exit: "Circle True or False. 20 − 7 = 8 + 5" (exact)' }]
