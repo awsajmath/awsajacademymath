@@ -248,6 +248,16 @@ def tiny_params(text):
         m = re.search(r"(?:so|then) ([\d,]+) \+ ([\d,]+)", text)
         a, b = _n(m.group(1)), _n(m.group(2))
         P["k"] = "hund" if a % 100 == 0 and b % 100 == 0 else "tens" if a % 10 == 0 and b % 10 == 0 else "next"
+    elif re.search(r"is about [\d,]+ True False|is a good estimate for", text):
+        P["kind"] = "about"  # round 3: "4,821 + 3,109 is about 8,000." "So 2,000 is a good estimate for 7,151 − 5,957."
+        m = re.search(rf"({NUM}) ([+−]) ({NUM}) is about|good estimate for ({NUM}) ([+−]) ({NUM})", text)
+        A = m.group(1) or m.group(4)
+        P["op"] = m.group(2) or m.group(5)
+        if "good estimate" in text:
+            P["form"] = "good"
+        P["k"] = {2: "2d", 3: "3d", 4: "4d"}.get(len(A.replace(",", "")), "5d")
+        P["ask"], P["who"] = "tf", "none"
+        return P
     elif re.search(r"Check (?:it )?with (?:subtraction|addition)|Write an addition to check|[Ee]stimate(?: to check)?\.|Round to the nearest 10+ to check|says \d{1,3},\d{3} [+−] \d{1,3},\d{3} = [\d,]+\. Circle True or False", text) and re.search(rf"(?:{NUM}) [+−] (?:{NUM}) = (?:{NUM})", text):
         P["kind"] = "calc"  # round 3: check a whole calculation with the inverse or an estimate
         P["check"] = "inv" if re.search(r"Check (?:it )?with|addition to check", text) else "est" if re.search(r"[Ee]stimate|Round to the nearest", text) else None
@@ -479,6 +489,18 @@ def _wk(n):
 def fill_params(text):
     """addsub_fill (round 3, regen-80): the form (swap, diff, jumps, sides, more10, bridge, unit, has, regroup, seq), the
     lesson's own way of asking, and its own level (the tier field k), so Same is the lesson's level"""
+    m = re.search(r"(Find|What is) ([\d,]+) (more|less) than ([\d,]+)[.?]$", text)
+    if m:
+        A, B = _n(m.group(2)), _n(m.group(4))
+        P = {"form": "nmore", "k": {2: "2d", 3: "3d"}.get(len(str(B)), "4d")}
+        if m.group(1) == "What is":
+            P["ask"] = "what"
+        if m.group(3) == "less":
+            P["op"] = MINUS
+        P["u"] = 100 if A % 100 == 0 and B >= 100 else 50 if A % 50 == 0 and B >= 100 else 10
+        if B >= 100 and B % 100 == 0:
+            P["round"] = 1
+        return P
     P, first = {}, _first(text)
     m = re.match(r"(\d+) \+ (\d+) = (\d+)\. Swap the parts", text)
     if m:
@@ -607,6 +629,15 @@ def wp2_params(text, answer):
         P["form"] = {"subtract": "sub"}.get(m.group(1), m.group(1)) or m.group(3) or m.group(4)
         if m.group(2) and int(m.group(2).replace(",", "")) <= 2:
             P["small"] = 1
+    elif re.search(r"^(\w+) has (?:QR )?\d+[^.]*\. \w+ has (?:QR )?\d+ more (?:\w+ )?than \1\. \w+ has (?:QR )?\d+ (?:less|fewer \w+) than \1\.", s):
+        P["kind"] = "cmp2"
+        dd = re.findall(r"has (?:QR )?(\d+) (?:more|less|fewer)", s)
+        if len(set(dd)) == 1 and dd[0] in ("10", "100"):
+            P["d"] = int(dd[0])
+    elif re.search(r"has \d+ (?:less|more) than \w+\. \w+ has \d+ (?:more|less) than \w+\.", s):
+        P["kind"], P["ctx"] = "chain", "cmp"
+        w = re.findall(r"has \d+ (less|more) than", s)
+        P["ops"] = "".join("+" if x == "more" else MINUS for x in w[:2])
     elif re.search(r"\bneeds \d+", s):
         P["kind"] = "need"
     elif re.search(r"^(\w+) has \d+ \w+\. \1 has \d+ more than (\w+)\. How many", s):

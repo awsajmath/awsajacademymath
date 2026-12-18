@@ -629,6 +629,14 @@ function tinyStatement(x, prompt) {
     const k = D >= 4 ? 4 : D === 3 ? 3 : /= 10 \+ \d+$/.test(x) && n(m[1]) < 10 ? 1 : Math.max(n(m[1]), n(m[4])) <= 20 ? 0 : 2;
     return { truth: L === R2, score: [k] };
   }
+  if ((m = /^Round to the nearest ([\d,]+)\./.exec(prompt))) {
+    const U = n(m[1]), rnd = (x) => Math.round(x / U) * U;
+    let q = /^([\d,]+) (\+|−) ([\d,]+) is about ([\d,]+)\.$/.exec(x);
+    if (q) return { truth: calc(rnd(n(q[1])), q[2], rnd(n(q[3]))) === n(q[4]), score: [nd(n(q[1]))] };
+    q = /^([\d,]+) (\+|−) ([\d,]+) = ([\d,]+)\. So \4 is a good estimate for ([\d,]+) \2 ([\d,]+)\.$/.exec(x);
+    H0.ok(calc(n(q[1]), q[2], n(q[3])) === n(q[4]), 'addsub_tiny: the shown estimate is worked right');
+    return { truth: n(q[1]) === rnd(n(q[5])) && n(q[3]) === rnd(n(q[6])), score: [nd(n(q[5]))] };
+  }
   if (/^(?:Check with|Estimate to check)/.test(prompt)) {
     m = /^([\d,]+) (\+|−) ([\d,]+) = ([\d,]+)$/.exec(x); const c = calc(n(m[1]), m[2], n(m[3])), claim = n(m[4]);
     if (/^Check with/.test(prompt)) H0.ok(prompt.startsWith('Check with ' + (m[2] === '+' ? 'subtraction' : 'addition')), 'addsub_tiny: the check is the inverse');
@@ -674,7 +682,7 @@ Object.assign(module.exports.params, {
     { kind: 'parts', who: 'tiny', ask: 'yesno', grades: ['K'] }, { kind: 'parts', pform: 'other', who: 'none', grades: ['K'] },
     { kind: 'dbl', who: 'tiny', grades: ['K', 'G1'] }, { kind: 'ml10', who: 'name', ask: 'yesno', grades: ['G1', 'G2'] }, { kind: 'ml10', op: '−', who: 'tiny', ask: 'yesno', grades: ['G1'] },
     { kind: 'so', who: 'name', ask: 'yesno', grades: ['G1', 'G2'] }, { kind: 'calc', check: 'inv', who: 'name', ask: 'yesno', grades: ['G2', 'G3'] },
-    { kind: 'calc', check: 'inv', op: '−', who: 'none', ask: 'yesno', grades: ['G2'] }, { kind: 'calc', check: 'est', who: 'name', ask: 'yesno', grades: ['G2', 'G3', 'G4'] }, { kind: 'calc', who: 'name', op: '−', ask: 'tf', grades: ['G4'] }]
+    { kind: 'calc', check: 'inv', op: '−', who: 'none', ask: 'yesno', grades: ['G2'] }, { kind: 'calc', check: 'est', who: 'name', ask: 'yesno', grades: ['G2', 'G3', 'G4'] }, { kind: 'calc', who: 'name', op: '−', ask: 'tf', grades: ['G4'] }, { kind: 'about', who: 'none', grades: ['G4'] }, { kind: 'about', form: 'good', op: '−', who: 'none', grades: ['G3', 'G4'] }]
 });
 module.exports.pages.push([[{ type: 'addsub_tiny', params: { grade: 'G1', kind: 'two', who: 'none' } }], { count: 8, level: 'mixed' }]);
 
@@ -822,6 +830,11 @@ S.addsub_fill = function (p, H) {
   const P = p.prompt, F = p.frame, pic = p.picture || '';
   const T = (pic.match(/<text[^>]*>[^<]*<\/text>/g) || []).map((x) => />([^<]*)</.exec(x)[1]);
   let m;
+  if ((m = /^(?:Find|What is) ([\d,]+) (more|less) than ([\d,]+)[.?]$/.exec(P))) {
+    const A = n(m[1]), B = n(m[3]), c = m[2] === 'more' ? B + A : B - A;
+    H.ok(F === '[]' && c > 0, 'addsub_fill: one box, a positive answer');
+    return { answer: [c.toLocaleString('en-US')], score: [nd(Math.max(B, c))] };
+  }
   if (/^Swap the parts\. Complete\.$/.test(P)) {
     m = /^(\d+) \+ (\d+) = \[\]$/.exec(F); const b = +m[1], a = +m[2];
     H.ok(/data-tool="1"/.test(pic) && T.includes(a + ' + ' + b + ' = ' + (a + b)), 'addsub_fill swap: the picture gives the fact with the parts the other way');
@@ -961,6 +974,12 @@ S.addsub_wp2 = function (p, H) {
     kids = (f.match(/\[\]/g) || []).map(() => res);
   } else if ((m = /^(\w+) has (\d+) \w+\. \1 has (\d+) more \w+ than (\w+)\.$/.exec(st))) {
     first = res = +m[2] - +m[3]; kids = [res]; H.ok(f.startsWith(m[4] + ' has []'), 'addsub_wp2: the frame names the one asked about');
+  } else if ((m = /^(\w+) has (?:QR )?([\d,]+)(?: \w+)?\. (\w+) has (?:QR )?([\d,]+) more (?:\w+ )?than \1\. (\w+) has (?:QR )?([\d,]+) (?:less|fewer \w+) than \1\.$/.exec(st))) {
+    first = n(m[2]) + n(m[4]); res = n(m[2]) - n(m[6]); kids = [first, res];
+    H.ok(f.startsWith(m[3] + ' has ') && f.includes('\n' + m[5] + ' has '), 'addsub_wp2: one line for each');
+  } else if ((m = /^(\w+) has ([\d,]+)\. (\w+) has ([\d,]+) (more|less) than \1\. (\w+) has ([\d,]+) (more|less) than \3\.$/.exec(st))) {
+    first = n(m[2]) + (m[5] === 'more' ? 1 : -1) * n(m[4]); res = first + (m[8] === 'more' ? 1 : -1) * n(m[7]); kids = [first, first, res];
+    H.ok(q === 'Find ' + m[6] + "'s number.", 'addsub_wp2: asks for the last one');
   } else if ((m = /^(\w+) says, “I (add|subtract) ([\d,]+) (?:to|from) my number\. I get ([\d,]+)\.”$/.exec(st)) || (m = /^(\w+) says, “([\d,]+) (more|less) than my number is ([\d,]+)\.”$/.exec(st)) || (m = /^(\w+) (adds|subtracts) ([\d,]+) (?:to|from) a number\. \1 gets ([\d,]+)\.$/.exec(st))) {
     const up = /add|more/.test(m[2] + m[3]), A = n(/\d/.test(m[2]) ? m[2] : m[3]), B = n(m[4]);
     first = res = up ? B - A : B + A; kids = [res];
@@ -998,7 +1017,7 @@ S.addsub_wp2 = function (p, H) {
   return { answer: kids.map((x) => x.toLocaleString('en-US')), score: [mx <= 10 ? 0 : mx <= 20 ? 1 : nd(mx), mx] };
 };
 Object.assign(module.exports.params, {
-  addsub_wp2: [{ kind: 'think', form: 'add', grades: ['G4'] }, { kind: 'think', form: 'sub', frame: 'none', grades: ['G4'] }, { kind: 'think', form: 'less', small: 1, frame: 'eq', grades: ['K'] },
+  addsub_wp2: [{ kind: 'cmp2', d: 10, money: 1, grades: ['G1'] }, { kind: 'cmp2', grades: ['G2'] }, { kind: 'chain', ctx: 'cmp', ops: '−+', grades: ['G1'] }, { kind: 'think', form: 'add', grades: ['G4'] }, { kind: 'think', form: 'sub', frame: 'none', grades: ['G4'] }, { kind: 'think', form: 'less', small: 1, frame: 'eq', grades: ['K'] },
     { kind: 'think', form: 'more', frame: 'none', grades: ['G1'] }, { kind: 'think', form: 'subtracts', frame: 'labels', grades: ['G2'] }, { kind: 'cmp1', ask: 'res', small: 1, grades: ['K'] }, { kind: 'cmp1', ask: 'res', op: '−', small: 1, short: 1, frame: 'none', grades: ['K'] }, { kind: 'cmp1', ask: 'diff', frame: 'both', grades: ['K'] },
     { kind: 'cmp1', ask: 'diff', op: '−', grades: ['K'] }, { kind: 'cmp1', ask: 'diff', find: 1, frame: 'diff', grades: ['K', 'G1'] }, { kind: 'cmp1', ask: 'diff', frame: 'short', grades: ['K'] }, { kind: 'cmp1', ask: 'start', grades: ['K', 'G1'] },
     { kind: 'chain', grades: ['K', 'G1', 'G2'], frame: 'none' }, { kind: 'chain', grades: ['G1'], round: 10 }, { kind: 'chain', u: 1, place: 1, grades: ['G2'] },
@@ -1038,3 +1057,5 @@ Object.assign(module.exports.params, {
     { form: 'claim', claim: 'notens', who: 'none', grades: ['G2'] }, { form: 'need', op: '−', lower: 1, grades: ['G3'] }]
 });
 module.exports.pages.push([[{ type: 'addsub_xone', params: { grade: 'G3', form: 'which', cond: 'tens' } }, { type: 'addsub_xone', params: { grade: 'G3', form: 'count' } }], { count: 6, level: 'mixed' }]);
+
+module.exports.params.addsub_fill.push({ form: 'nmore', ask: 'what', grades: ['G2'] }, { form: 'nmore', grades: ['G3'] }, { form: 'nmore', op: '−', u: 50, round: 1, grades: ['G3'] });
