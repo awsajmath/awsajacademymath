@@ -1,247 +1,802 @@
-/* Kit tool: barbuilder (Bar model builder: students draw it; planned tool, batch A). Set-up keys (every shape the lessons use):
-     { k: 'barbuilder', story: "Ali has 386 marbles ...", target: { a barmodel set-up: mode partwhole | compare | equal | share |
-       group, whole, parts, labels, bars: [{ label, value }], diff, total, groups, each, unit, answer, label, k: 'barmodel' },
-       start: 'blank' | 'bars' | 'partial', scale, allowSplit, answer }
-   Every lesson set-up has story (or none) + target; start is never given, so it is 'blank' from G3 and 'bars' (the target's
-   bars drawn to size, no numbers) in G1-G2 (TOOL_SPECS 3.5 "Bars placed for younger students"). target values may be numbers,
-   "?", decimals, fractions ("2/5", written stacked) or money; target.k and target.label are ignored here. `parts` and `tiny`
-   are not used (the tray always offers bar, brace and "?").
-   On the shared touch frame (TOOLS_PLAN, 4 Dec): no pop-ups, no keypad. The story sits under the picture with its names and
-   numbers as buttons: tap a name = a bar with that name (a picked name: that bar's name); tap a part, then a number = the
-   number goes in the part. Taps on the picture: a part, the difference, the total or a bar's name = pick it (tap again to
-   let go); the tray: New bar = a new bar at the bottom, Total = a brace under the picked bar (again: take it away), ? = a
-   "?" on the picked part (again: take it away; nothing picked: the last blank part); Next step (in the problem's model).
-   Drags: a tray item onto the bars; a bar's right end = stretch it (equal parts stay equal).
-   Under the picture: for a picked part its number − / + (hold to go faster) and Parts − / + (split into equal parts or
-   join); for a picked name the names to choose; Check (ticks what matches the problem's model and asks one question about
-   the first difference). Behind the gear: Show the problem's model (built under the students' one, step by step), Add a
-   bar, Add a bar the same size, Add / take away the brace or the difference of the picked bar, Clear this part, Take this
-   bar away, Clear all bars. Show steps builds the problem's model one step at a time; Show answer shows it all, the
-   answer and the equation. */
+/* Kit tool: barbuilder (Bar model builder). Set-up keys (every shape the lessons use, 1,493 set-ups, 452 stories):
+     { k: 'barbuilder', story: "Mo scores 45 points, then 32 points. Find Mo's total.", target: { mode: partwhole | compare |
+       equal | share | group, whole, parts, labels, bars: [{ label, value }], diff, total, groups, each, unit, answer, label,
+       k: 'barmodel' }, answer }
+   target values may be numbers, "?", decimals, fractions ("6/10", "2/5"), money (unit QR / dh) or measures ("3 kg 700 g").
+   The target already says the model (the barmodel tool's own solver works out its "?" values: def.target).
+   Rebuild (tools audit 18 Dec, Tim: "Build it as shown", 19-barbuilder-rebuild-before-after.png, mockups #B-#F):
+   Show me (def.demo) builds the story's bar model step by step on its own picture (s.dm), the answer blue at the end:
+     parts and whole  45 + 32: two parts (orange, green), the brace on top with the whole ("?" until the end); 56 − 31: the
+                      whole on the brace over an empty bar, then the parts, the missing one "?"
+     compare          12 cm and 9 cm: the starts lined up, a dashed line, the gap a dashed box with the difference; or the
+                      "?" bar from the other bar and the difference (125 fewer)
+     equal parts      24 ÷ 6: the whole on a brace, parts of 6 with the running count 6, 12, 18, 24 under them, answer 4; the
+                      total of 5 parts of 3; one part of 15 cut into 5
+     fraction share   6/10 ÷ 3: a bar of tenths, 6 shaded in 3 groups (orange, green), a brace "2/10" over each group
+   The last step has a short Why line and a plain Class echo (TK.EQ.end). Never a plan whose answer is not the problem's
+   (P.ans); a wrong target (story "The whole is 8. It has 4 equal parts. Find 1 part." with total "?") is read from the
+   story when that is plain (the one value the words do not give, and it is the problem's answer), else no plan.
+   Try it (mockup E), 3 steps: 1 pick the bar that fits the story (3 big picture buttons: Parts and whole / Compare / Equal
+   parts; a wrong pick shows a hint, never a red cross), 2 drag the story's number chips (and a "?" chip) onto the bar's
+   boxes (or tap a chip, then a box; tap a placed chip to take it back), 3 tap the "?" to check: the answer in blue. */
 (function () {
   'use strict';
   const TK = window.AwsajTK, W1 = window.AwsajW1, PA = window.AwsajPA; if (!TK || !W1 || !PA) return;
-  const { esc, clamp, NS, P2S, R2S, elC, HELPBTN, size } = TK.util;
+  const { esc, clamp, NS, elC, HELPBTN, size } = TK.util;
   const { num, isQ, fin, round, nfmt } = PA;
-  const W = 900, LW = 160, BX = 172, AW = 698, BH = 84, MAXB = 5, MAXS = 12, Y0 = 16;
+  const RMQ = () => !!(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches);
   const clone = o => JSON.parse(JSON.stringify(o));
-  const STOP = new Set('The A An And Find How What Which Write Is Are Each There Use Draw Circle Then If It He She They We I Explain Show Complete Share Double Half Round Subtract Add Link Start Undo Who When Where Why Do Does Did In On At Of For To Some All One Two Three Four Five Six Seven Eight Nine Ten Total Altogether Mark Fill Work Look Say Tell Try Give Put Make Count Estimate Convert Compare Order Multiply Divide Step Part Whole Choose Copy Next Now Not No Yes Both This That These Those His Her Their Its Our Your My So But Or As By From With Into Than'.split(' '));
+  const near = (a, b) => fin(a) && fin(b) && Math.abs(a - b) < 1e-6 * Math.max(1, Math.abs(b));
   const decode = h => { const t = document.createElement('textarea'); t.innerHTML = String(h || '').replace(/<[^>]*>/g, ' '); return t.value.replace(/\s+/g, ' ').trim(); };
-  const vtxt = (s, v) => v === '' || v == null ? '' : isQ(v) ? '?' : typeof v === 'number' ? (s.unit === 'QR' || s.unit === '$' || s.unit === 'dh' ? W1.fmtU(v, s.unit) : nfmt(v)) : String(v);
-  const key = v => isQ(v) ? '?' : fin(num(v)) ? String(round(num(v), 6)) : String(v || '').trim().toLowerCase();
+  const key = v => isQ(v) ? '?' : fin(num(v)) ? String(round(num(v), 6)) : String(v == null ? '' : v).trim().toLowerCase();
+  // Tim's colours: parts orange and green, the answer only blue, a "?" dashed brown
+  const C = { o: '#F6B26B', oe: '#C77A1E', g: '#93C47D', ge: '#4E8A35', w: '#ffffff', we: '#C9C2B4', bl: '#1565C0', bk: '#0D47A1', q: '#B4530A', y: '#fde68a', ye: '#C9A227' };
+  if (!document.getElementById('tk-css-barbuilder')) {
+    const st = document.createElement('style'); st.id = 'tk-css-barbuilder';
+    st.textContent = `.wyt .bb-tk { fill: var(--ink, #1A1614); }
+.wyt .bb-tm { fill: var(--muted, #6B6158); font-weight: 600; }
+.wyt .bb-ta, .wyt .bb-ta text { fill: ${C.bk}; }
+.wyt .bb-tq, .wyt .bb-tq text { fill: ${C.q}; }
+.wyt .bb-br { fill: none; stroke: var(--ink, #1A1614); stroke-width: 3.5; stroke-linecap: round; stroke-linejoin: round; }
+.wyt .bb-dl { stroke: var(--muted, #6B6158); stroke-width: 2.5; stroke-dasharray: 7 7; }
+.wyt .bb-mat { fill: var(--paper, #F6F3EC); stroke: var(--line, #E5DED1); stroke-width: 2; }
+.wyt .bb-card { fill: var(--win, #fff); stroke: #D6CDBD; stroke-width: 3; cursor: pointer; }
+.wyt .bb-card.on { fill: #EEF4FF; stroke: ${C.bl}; stroke-width: 5; }
+.wyt .bb-card.no { stroke: #E0B98A; stroke-dasharray: 10 7; }
+.wyt .bb-chip { fill: ${C.y}; stroke: ${C.ye}; stroke-width: 3; cursor: grab; }
+.wyt .bb-chip.qc { fill: var(--win, #fff); stroke: ${C.q}; stroke-dasharray: 7 5; }
+.wyt .bb-chip.sel { stroke: ${C.bl}; stroke-width: 6; }
+.wyt .bb-chip.used { opacity: .28; cursor: default; }
+.wyt .bb-slot { fill: var(--win, #fff); fill-opacity: .9; stroke: #8A9BB5; stroke-width: 3; stroke-dasharray: 9 6; cursor: pointer; }
+.wyt .bb-slot.full { stroke: ${C.ye}; stroke-dasharray: none; fill: ${C.y}; fill-opacity: 1; }
+.wyt .bb-slot.qs { fill: var(--win, #fff); stroke: ${C.q}; stroke-dasharray: 7 5; }
+.wyt .bb-slot.ans { fill: var(--win, #fff); stroke: ${C.bl}; stroke-width: 4; stroke-dasharray: none; }
+.wyt .bb-slot.wait { stroke: ${C.bl}; stroke-width: 4; }
+.wyt .bb-hint { fill: #EEF4FF; stroke: none; }
+.wyt .bb-hintbar { fill: ${C.bl}; }
+.wyt [data-slot], .wyt [data-chip], .wyt [data-pick] { cursor: pointer; }`;
+    document.head.appendChild(st);
+  }
 
-  // the problem's model (from the barmodel tool's own solver): bars in this tool's shape, the "?" values and the answer
+  /* ---------------- the problem's model (from the barmodel tool's own solver): its items ({ k, v, q }), the bars of the
+     old builder are not kept */
   function target(cfg) {
     const t = cfg && cfg.target && typeof cfg.target === 'object' ? cfg.target : null, BM = TK.defs.barmodel;
     if (!t || !BM || !BM.solve) return null;
     const c = Object.assign({}, t); delete c.k; delete c.label;
-    if (c.answer == null && cfg.answer != null && fin(num(cfg.answer))) c.answer = num(cfg.answer);      // the one "?" (barmodel's compare solver assumes the first bar is the longer one)
-    const bs = BM.init(c, { key: 'barmodel' }), it = BM.solve(bs), get = k => it.find(x => x.k === k);
-    const vq = x => x ? (x.q ? '?' : x.v) : '';
-    const wOf = x => { const n = num(x && x.v); return fin(n) && n > 0 ? n : NaN; };
-    const bars = [];
-    let id = 0;
-    if (bs.mode === 'partwhole') {
-      const ps = it.filter(x => /^p\d/.test(x.k)), ws = ps.map(wOf), fill = ws.filter(fin).length ? ws.filter(fin).reduce((a, b) => a + b, 0) / ws.filter(fin).length : 1;
-      bars.push({ id: id++, label: '', segs: ps.map((p, i) => ({ v: vq(p), w: fin(ws[i]) ? ws[i] : fill })), gap: null, brace: { v: vq(get('w')) } });
-      if (Array.isArray(bs.m.labels)) bars[0].label = '';
-    } else if (bs.mode === 'compare') {
-      const B = it.filter(x => /^b\d/.test(x.k)), ws = B.map(wOf), mx = Math.max(1, ...ws.filter(fin));
-      B.forEach((b, j) => bars.push({ id: id++, label: b.label && !/^Bar \d/.test(b.label) ? b.label : String.fromCharCode(65 + j), segs: [{ v: vq(b), w: fin(ws[j]) ? ws[j] : mx * 0.6 }], gap: null, brace: null }));
-      const d = get('d');
-      if (d && bars.length >= 2) { const a = bars[0].segs[0].w, b = bars[1].segs[0].w, sh = a < b ? 0 : 1; if (Math.abs(a - b) > 1e-9) bars[sh].gap = { v: vq(d), w: Math.abs(a - b) }; }
-    } else {
-      const g = get('g'), e = get('e'), T = get('t');
-      let n = Math.round(num(g.v)); if (!fin(n) || n < 1) n = 4; n = Math.min(n, MAXS);
-      const ew = fin(num(e.v)) && num(e.v) > 0 ? num(e.v) : 1;
-      bars.push({ id: id++, label: g.q ? '?' : '', eq: true, segs: Array.from({ length: n }, (_, i) => ({ v: i === 0 || !e.q ? vq(e) : '', w: ew })), gap: null, brace: { v: vq(T) } });
-      if (e.q) bars[0].segs.forEach((sg, i) => { sg.v = i === 0 ? '?' : ''; });
+    if (c.answer == null && cfg.answer != null && fin(num(cfg.answer))) c.answer = num(cfg.answer);
+    const bs = BM.init(c, { key: 'barmodel' }), it = BM.solve(bs), q = it.find(x => x.q);
+    return { mode: bs.mode, items: it.map(x => ({ k: x.k, v: x.v, q: x.q, label: x.label })), labels: Array.isArray(t.labels) ? t.labels.slice() : null,
+      unit: bs.unit || '', ans: cfg.answer != null ? cfg.answer : t.answer != null ? t.answer : q ? q.v : null, step: /\bstep\b/i.test(String(t.label || '')),
+      hasD: t.diff !== undefined && t.diff !== null };
+  }
+  const kindOf = mode => mode === 'partwhole' ? 'pw' : mode === 'compare' ? 'cmp' : mode ? 'eq' : null;
+  function init(cfg) {
+    const c = cfg || {}, T = target(c);
+    return { story: decode(c.story), T, unit: T ? T.unit : '', tr: { st: 1, pick: null, put: {}, hint: '', done: false, no: null } };
+  }
+
+  /* ---------------- numbers and words */
+  const MEAS = /^(mm|cm|m|km|g|kg|ml|mL|l|L|inches|in|feet|ft|yards|yd|miles|oz|ounces|lb|pounds|°|m²|cm²)$/;
+  // a fraction value: { n, d } (improper), or null
+  const frOf = v => typeof v === 'string' && /\d\s*\/\s*\d/.test(v) ? PA.frac(v.replace(/\s*\/\s*/g, '/')) : null;
+  const NAMES = Object.assign({}, TK.FJ.NAMES, { 14: ['fourteenth', 'fourteenths'], 15: ['fifteenth', 'fifteenths'], 16: ['sixteenth', 'sixteenths'], 18: ['eighteenth', 'eighteenths'], 20: ['twentieth', 'twentieths'], 21: ['twenty-first', 'twenty-firsts'], 24: ['twenty-fourth', 'twenty-fourths'], 25: ['twenty-fifth', 'twenty-fifths'], 28: ['twenty-eighth', 'twenty-eighths'], 30: ['thirtieth', 'thirtieths'], 32: ['thirty-second', 'thirty-seconds'], 36: ['thirty-sixth', 'thirty-sixths'], 40: ['fortieth', 'fortieths'] });
+  const fname = (d, n) => { const w = NAMES[d] || [d + 'th', d + 'ths']; return n === 1 ? w[0] : w[1]; };
+  const ONES = ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve', 'thirteen', 'fourteen', 'fifteen', 'sixteen', 'seventeen', 'eighteen', 'nineteen'];
+  const TENS = { 20: 'twenty', 30: 'thirty', 40: 'forty', 50: 'fifty', 60: 'sixty', 70: 'seventy', 80: 'eighty', 90: 'ninety', 100: 'hundred' };
+  // "4 sixes", "3 twelves" (null: no word, then "4 groups of 125")
+  function plWord(n) {
+    if (!Number.isInteger(n) || n < 1) return null;
+    const w = n < 20 ? ONES[n] : TENS[n]; if (!w) return null;
+    return w === 'six' ? 'sixes' : /y$/.test(w) ? w.slice(0, -1) + 'ies' : w + 's';
+  }
+  // every number a text writes ("1,353", "0.5"); "4-digit" and a unit fraction's 1 are not numbers it gives
+  const numsOf = t => { const out = []; String(t || '').replace(/\d+-digit/gi, ' ').replace(/(?<![\d.,])1\s*\/\s*(?=\d)/g, ' ').replace(/\d+(?:,\d{3})*(?:\.\d+)?/g, m => { const v = +m.replace(/,/g, ''); if (isFinite(v)) out.push(v); return m; }); return out; };
+  const WN = { 2: /\b(half|halves|double|twice)\b/i, 3: /\b(thirds?|triangle)\b/i, 4: /\b(fourths?|quarters?|square)\b/i, 5: /\b(fifths?|pentagon)\b/i, 6: /\bhexagon\b/i, 8: /\boctagon\b/i, 10: /\btenths?\b/i };
+  // a value the problem's words give (a fraction drawn stacked in the problem's picture counts too)
+  function inText(v, text) {
+    if (frOf(v)) { const f = frOf(v); return new RegExp(`(?<!\\d)${f.n}\\s*\\/\\s*${f.d}(?!\\d)`).test(text) || !/\d\s*\/\s*\d/.test(text); }
+    const n = num(v); if (!fin(n)) return false;
+    if (WN[n] && WN[n].test(text)) return true;
+    const forms = [String(v).replace(/^[^\d]+|[^\d]+$/g, ''), String(n), nfmt(n), Number.isInteger(n) ? '' : n.toFixed(2)].filter(f => f && /\d/.test(f));
+    return forms.some(f => new RegExp('(?<![\\d.,])' + f.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '(?!\\d|[.,]\\d)').test(text));
+  }
+
+  /* ---------------- read the problem: the model M (null: no plan)
+     M: { kind: 'pw' | 'cmp' | 'eq' | 'fs', vals: { key: value }, ask: key, ans, unit, ... } keys: pw w, p0..; cmp b0, b1, d;
+     eq / fs t, g, e */
+  function modelOf(S0, P) {
+    const T = S0 && S0.T; if (!T || T.step) return null;
+    const story = S0.story || '', ptext = String((P && P.text) || ''), text = (ptext + ' ' + story).replace(/\s+/g, ' ');
+    const A = ((P && P.ans) || []).map(Number).filter(Number.isFinite);
+    const kind = kindOf(T.mode), V = {}, Q = {};
+    // a compare with no difference in the set-up (the solver adds one): "times as many", or no plan ("which is longer?")
+    const it = T.items.filter(x => !(kind === 'cmp' && x.k === 'd' && !T.hasD));
+    it.forEach(x => { V[x.k] = x.v; Q[x.k] = !!x.q; });
+    // the story's own words say what we find (the page around it can carry a lesson title or a picture's labels)
+    const st = /\d/.test(story) ? story.replace(/\s+/g, ' ') : text;
+    if (kind === 'cmp' && !T.hasD) return timesOf(T, it, text, A, st);
+    // a "?" bar with the difference known: the bar the problem's answer says (the solver takes the first bar as the longer)
+    if (kind === 'cmp' && !Q.d && Q.b0 !== Q.b1) {
+      const qk = Q.b0 ? 'b0' : 'b1', k = num(V[qk === 'b0' ? 'b1' : 'b0']), d = num(V.d), ta = num(T.ans);
+      const c = [round(k + d, 6), round(k - d, 6)].filter(x => x > 0), pick = A.length ? c.filter(x => A.some(a => near(a, x))) : fin(ta) ? c.filter(x => near(x, ta)) : [];
+      if (pick.length !== 1) return null;
+      V[qk] = pick[0];
     }
-    const q = it.find(x => x.q);
-    return { mode: bs.mode, bars, nid: id, items: it.map(x => ({ k: x.k, v: x.v, q: x.q, label: x.label })), unit: bs.unit || '', ans: cfg.answer != null ? cfg.answer : t.answer != null ? t.answer : q ? q.v : null, qk: q ? q.k : null };
+    const keys = it.map(x => x.k);
+    if (keys.some(k => isQ(V[k]) || V[k] === '' || V[k] == null)) return null;
+    // the values as numbers (fractions: one denominator for parts and bars)
+    const fr = keys.map(k => frOf(V[k])), anyF = fr.some(Boolean);
+    const N = {}; keys.forEach(k => { N[k] = num(V[k]); });
+    if (keys.some(k => !fin(N[k]) || N[k] < 0)) return null;
+    if (anyF && kind !== 'eq') { const ds = fr.filter(Boolean).map(f => f.d); if (new Set(ds).size > 1) return null; }
+    // the model holds together
+    if (kind === 'pw') { const ps = keys.filter(k => k[0] === 'p'); if (ps.length < 2 || ps.length > 6 || !near(ps.reduce((a, k) => a + N[k], 0), N.w)) return null; if (ps.some(k => !(N[k] > 0))) return null; }
+    else if (kind === 'cmp') { if (!(N.b0 > 0 && N.b1 > 0) || near(N.b0, N.b1) || !near(Math.abs(N.b0 - N.b1), N.d)) return null; }
+    else { if (!Number.isInteger(round(N.g, 6)) || N.g < 1 || N.g > 60 || !(N.e > 0) || !near(N.g * N.e, N.t)) return null; }
+    // what we find: the one "?" (several: the one that is the problem's answer), else the one value the words do not give
+    // words with no numbers at all (the numbers are in the problem's picture): the target's own "?" and answer
+    const bare = !/\d/.test(text), qs = keys.filter(k => Q[k]), notIn = bare ? [] : keys.filter(k => !inText(V[k], st));
+    const hit = k => A.some(a => near(a, N[k]));
+    let ask = null;
+    if (qs.length === 1) ask = qs[0];
+    else if (qs.length > 1) { const h = qs.filter(hit); ask = h.length === 1 ? h[0] : A.length ? null : (notIn.length === 1 && qs.includes(notIn[0]) ? notIn[0] : null); }
+    else ask = notIn.length === 1 ? notIn[0] : null;
+    // the problem's answer decides: a target whose "?" is not the answer is read from the story when that is plain
+    if (A.length && (!ask || !hit(ask))) { ask = notIn.length === 1 && hit(notIn[0]) ? notIn[0] : null; }
+    // the target's "?" is a number the story gives ("The whole is 8 ... find 1 part"): the story's reading
+    else if (A.length && notIn.length === 1 && notIn[0] !== ask && hit(notIn[0]) && inText(V[ask], st)) ask = notIn[0];
+    if (!ask) return null;
+    if (bare && (A.length || T.ans == null || !near(num(T.ans), N[ask]))) return null;
+    if (A.length) {
+      const z = A[A.length - 1], gv = keys.filter(k => k !== ask).map(k => N[k]);
+      if (!(z < 10 || near(z, N[ask]) || gv.some(g => near(g, z)) || [10, 100, 1000].some(m => near(z * m, N[ask])))) return null;
+    }
+    // every number the model starts from is one the problem gives
+    if (!bare && keys.some(k => k !== ask && !inText(V[k], text) && !inText(V[k], st))) return null;
+    // a story that writes its numbers gives the ones the model starts from ("Find 3/5 of 10" is not 3 groups of 2)
+    if (st !== text && keys.some(k => k !== ask && !inText(V[k], st))) return null;
+    // a story that writes its numbers uses them all ("13 packs of 5 ... 8 in each pot" is not 13 × 5); a part said
+    // n times ("2 books at QR 15") gives its n, and "1." list marks are not numbers
+    if (st !== text) {
+      const used = keys.map(k => N[k]), cnt = {}; keys.filter(k => k[0] === 'p').forEach(k => { cnt[N[k]] = (cnt[N[k]] || 0) + 1; });
+      const many = Object.values(cnt).filter(c => c > 1);
+      const sw = st.replace(/(^|\s)\d\.(?=\s)/g, ' ').replace(/(\d+)\s*\/\s*(\d+)/g, (m, x, y) => used.some(u => near(u, x / y)) ? ' ' : m)
+        .replace(/\d+\s+(halves|thirds|quarters|[a-z]+ths)\b/gi, m => anyF ? ' ' : m);
+      if (numsOf(sw).some(n => n > 1 && !used.some(u => near(u, n)) && !many.includes(n))) return null;
+    }
+    // no answer to check against: every number the words give is one the model uses
+    if (!A.length) {
+      const used = keys.map(k => N[k]);
+      // a picture's labels run together in the words ("20" and "12" read as 2012): numbers the model uses
+      const us = [...new Set(used.filter(u => Number.isInteger(u) && u >= 0).map(String))];
+      const glued = (t, d) => t === '' || (d < 6 && us.some(u => t.startsWith(u) && glued(t.slice(u.length), d + 1)));
+      if (numsOf(text).some(n => n !== 1 && !used.some(u => near(u, n)) && !(Number.isInteger(n) && glued(String(n), 0)))) return null;
+    }
+    const unit = unitOf(T, keys.filter(k => k !== ask && k !== 'g').map(k => V[k]), text);
+    const M = { kind, V, N, ask, unit, labels: T.labels, text, ex: P && P.ex };
+    if (kind === 'cmp') {
+      const nm = k => { const l = String((it.find(x => x.k === k) || {}).label || '').trim(); return l && !/^[\d.,]/.test(l) && !/^(Bar \d+|[AB])$/.test(l) ? l[0].toUpperCase() + l.slice(1) : null; };
+      const bi = N.b0 > N.b1 ? 'b0' : 'b1', si = bi === 'b0' ? 'b1' : 'b0';
+      Object.assign(M, { big: bi, small: si, Lb: nm(bi), Ls: nm(si) });
+      if (ask !== 'd' && (!M.Lb || !M.Ls)) return null;
+    }
+    if (kind === 'eq') {
+      M.G = Math.round(N.g);
+      const tf = frOf(V.t);
+      if (tf && ask === 'e' && Number.isInteger(N.g)) {
+        // a fraction shared: tenths, or (3/5 ÷ 4) every fifth split so the shares are equal
+        const n = M.G, k = n / PA.gcd(tf.n, n), D = tf.d * k, AA = tf.n * k;
+        if (D > 40 || n > 12 || tf.n >= tf.d * 3) return null;
+        Object.assign(M, { kind: 'fs', a: tf.n, b: tf.d, k, D, AA, m: AA / n });
+        M.ans = (typeof T.ans === 'string' && near(num(T.ans), M.m / D) ? T.ans : `${M.m}/${D}`);
+      } else if (tf || frOf(V.g)) return null;
+      // "Find 2/5 of 20": one part (4) is a step, not the story's answer
+      if (!tf && /(?<![\d.])(?:[2-9]|\d{2,})\s*\/\s*\d/.test(st)) return null;
+      if (ask === 'g' && !Number.isInteger(round(N.t / N.e, 6))) return null;
+    }
+    if (M.ans == null) {
+      const f = fr[keys.indexOf(ask)], d = (fr.find(Boolean) || {}).d;
+      M.ans = anyF && kind !== 'eq' ? PA.fracStr(Math.round(N[ask] * d), d) : f ? V[ask] : typeof V[ask] === 'number' ? V[ask] : N[ask];
+      if (kind === 'eq' && frOf(V.e) && ask === 't') M.ans = PA.fracStr(Math.round(N.t * frOf(V.e).d), frOf(V.e).d);
+    }
+    return M;
   }
-  function init(cfg, ctx) {
-    const c = cfg || {}, T = target(c), G = PA.gradeN();
-    const start = ['blank', 'bars', 'partial'].includes(c.start) ? c.start : (T && G && G <= 2 ? 'bars' : 'blank');
-    let bars = [];
-    if (T && start !== 'blank') bars = clone(T.bars).map(b => { b.segs.forEach(sg => { if (start === 'bars' || isQ(sg.v)) sg.v = ''; }); if (b.gap) b.gap.v = start === 'bars' || isQ(b.gap.v) ? '' : b.gap.v; if (b.brace) b.brace.v = start === 'bars' || isQ(b.brace.v) ? '' : b.brace.v; if (b.label === '?') b.label = ''; return b; });
-    return { story: decode(c.story), T, start, unit: T ? T.unit : '', bars, nid: T ? T.nid + 10 : 1, show: 0, chk: false, scale: fin(num(c.scale)) && num(c.scale) > 0 ? num(c.scale) : 0, split: c.allowSplit !== false };
+
+  // the unit the words say after the given numbers when the set-up has none: "QR 72" money, "12 pounds", "45 points"
+  const USTOP = /^(and|then|more|fewer|less|times|is|are|was|were|in|on|of|to|the|a|an|each|find|how|so|it|he|she|they|left|than|equal|parts?|groups?|shared|into|by|for|altogether|all|true|false|yes|no|or|not|what|which|who|write|circle)$/i;
+  function unitOf(T, vals, text) {
+    if (T.unit && (MEAS.test(T.unit) || /^(QR|\$|dh)$/.test(T.unit) || new RegExp(`\\b${T.unit.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\b`, 'i').test(text))) return T.unit;
+    const vs = vals.filter(v => fin(num(v)) && !frOf(v)).map(v => nfmt(num(v)).replace(/[.*+?^${}()|[\]\\]/g, '\\$&')); if (!vs.length) return '';
+    if (vs.every(v => new RegExp(`QR\\s*${v}(?![\\d])`).test(text))) return 'QR';
+    const ws = vs.map(v => (text.match(new RegExp(`(?<![\\d.,/])${v} ([a-z]+|[a-zA-Z]{1,2}(?=[\\s.,;:?!]|$))\\b`)) || [])[1]);
+    return ws.every(w => w && w.toLowerCase() === ws[0].toLowerCase()) && (/^[a-z]{2,}$/.test(ws[0]) || MEAS.test(ws[0])) && !USTOP.test(ws[0]) ? ws[0] : '';
   }
-  const total = b => b.segs.reduce((a, sg) => a + sg.w, 0);
-  // the drawing: every bar row, in drawing units; px per unit from the longest bar
-  function layout(bars, y0, bh = BH) {
-    const mx = Math.max(1e-9, ...bars.map(b => total(b) + (b.gap ? b.gap.w : 0))), u = AW / mx, rows = [];
-    let y = y0;
-    bars.forEach(b => {
-      const r = { b, y, bh, segs: [], gap: null, brace: null }; let x = BX;
-      b.segs.forEach(sg => { const w = Math.max(44, sg.w * u); r.segs.push([x, y, w, bh]); x += w; });
-      r.end = x; if (b.gap) { const w = Math.max(44, b.gap.w * u); r.gap = [x, y, w, bh]; }
-      y += bh;
-      if (b.brace) { r.brace = [BX, y + 6, r.end - BX, 104]; y += 112; } else y += 26;
-      r.h = y - r.y; rows.push(r);
+  /* "times as many" (a compare with no difference): Asma 12, Luay 4, how many times as many (3)? A bike QR 72 is 8 times
+     the ball (the ball is the ?). The bigger bar is n parts the size of the smaller one. */
+  function timesOf(T, it, text, A, st) {
+    if (!/\btimes\b/i.test(text)) return null;
+    const lab = k => { const l = String((it.find(x => x.k === k) || {}).label || '').trim(); return l && !/^[\d.,]/.test(l) && !/^(Bar \d+|[AB]|small|big)$/i.test(l) ? l[0].toUpperCase() + l.slice(1) : null; };
+    const V = { b0: it.find(x => x.k === 'b0').v, b1: it.find(x => x.k === 'b1').v }, Q = { b0: !!it.find(x => x.k === 'b0').q, b1: !!it.find(x => x.k === 'b1').q };
+    const nm = st.match(/(?<![\d.])(\d+)\s+times\b/i), nT = nm ? +nm[1] : null, askN = /how many times/i.test(st);
+    let a = num(V.b0), b = num(V.b1);
+    // one bar the "?": from the other bar and "n times" (bigger or smaller: the problem's answer says)
+    if ((Q.b0 || Q.b1 || !fin(a) || !fin(b)) && nT) {
+      const qk = Q.b0 || !fin(a) ? 'b0' : 'b1', k = qk === 'b0' ? b : a, c = [k * nT, k / nT].filter(x => fin(x) && x > 0 && Number.isInteger(round(x, 6)));
+      const ta = num(T.ans), pick = A.length ? c.filter(x => A.some(y => near(y, x))) : fin(ta) ? c.filter(x => near(x, ta)) : [];
+      if (pick.length !== 1) return null;
+      if (qk === 'b0') a = pick[0]; else b = pick[0]; Q[qk] = true;
+    }
+    if (!(a > 0 && b > 0) || near(a, b)) return null;
+    const bk = a > b ? 'b0' : 'b1', sk = bk === 'b0' ? 'b1' : 'b0', N = { b0: a, b1: b }, n = round(N[bk] / N[sk], 6);
+    if (!Number.isInteger(n) || n < 2 || n > 12 || (nT && nT !== n)) return null;
+    let ask = askN ? 'n' : Q.b0 ? 'b0' : Q.b1 ? 'b1' : null;
+    if (!ask) { const notIn = ['b0', 'b1'].filter(k => !inText(N[k], st)); ask = notIn.length === 1 ? notIn[0] : !nT ? 'n' : null; }
+    if (!ask) return null;
+    const ans = ask === 'n' ? n : N[ask];
+    if (A.length) { if (!A.some(y => near(y, ans))) return null; const z = A[A.length - 1]; if (!(near(z, ans) || z < 10)) return null; }
+    // the numbers it starts from are the problem's
+    if (['b0', 'b1'].some(k => k !== ask && !inText(N[k], text)) || (ask !== 'n' && !nT)) return null;
+    const Lb = lab(bk), Ls = lab(sk);
+    return { kind: 'tm', V: { b0: N.b0, b1: N.b1, n }, N: { b0: N.b0, b1: N.b1, n }, ask, ans, unit: unitOf(T, ['b0', 'b1'].filter(k => k !== ask).map(k => N[k]), text), text, big: bk, small: sk, n, Lb, Ls, G: n };
+  }
+  // "3 times as tall / long / much / many"
+  function asWord(M) {
+    const money = /^(QR|\$|dh)$/.test(M.unit) || /\bcosts?\b/i.test(M.text), isV = MEAS.test(M.unit) || /\b(tall|long|heavy|weighs?)\b/i.test(M.text);
+    return /\btall(er)?\b/i.test(M.text) ? 'tall' : /\blong(er)?\b/i.test(M.text) && !money ? 'long' : isV || money ? 'much' : 'many';
+  }
+  function tmPlan(M, X) {
+    const { T, Bt, e, te } = X, n = M.n, big = M.N[M.big], sm = M.N[M.small], Lb = M.Lb || 'The big bar', Ls = M.Ls || 'the small bar', Lsc = M.Ls || 'The small bar';
+    const money = /^(QR|\$|dh)$/.test(M.unit) || /\bcosts?\b/i.test(M.text), isV = MEAS.test(M.unit) || /\b(tall|long|heavy|weighs?)\b/i.test(M.text), vb = money ? 'costs' : /\bweighs?\b/i.test(M.text) ? 'weighs' : isV ? 'is' : 'has';
+    const asW = asWord(M);
+    const rowS = (t, st) => ({ id: 'rs', name: M.Ls || '', segs: [{ id: 'ss', u: sm, f: 'g', t, st: st || '' }] });
+    const cut = (txt, st) => ({ id: 'rb', name: M.Lb || '', segs: Array.from({ length: n }, (_, i) => ({ id: 's' + i, u: sm, f: i % 2 ? 'o' : 'g', t: txt(i), st: st ? st(i) : '' })) });
+    const one = (t, st) => ({ id: 'rb', name: M.Lb || '', segs: [{ id: 'sb', u: big, f: 'o', t, st: st || '' }] });
+    const cnt = i => nfmt(round((i + 1) * sm, 6));
+    if (M.ask === 'n') {
+      const D1 = { rows: [rowS(Bt(sm)), one(Bt(big))] };
+      const D2 = { rows: [rowS(Bt(sm)), cut(() => Bt(sm))], line: { r: 0, s: 0 }, unders: Array.from({ length: n }, (_, i) => ({ id: 'u' + i, r: 1, s: i, t: cnt(i), c: 'k' })) };
+      const D3 = Object.assign(clone(D2), { note: { id: 'note', t: [[String(n), 'a'], [` times ${T(sm)} is ${T(big)}`, '']] } });
+      return { steps: [
+        { say: `${M.Ls || 'One bar'} ${vb} ${Gg(e(sm))}. ${M.Lb || 'The other'} ${vb} ${Oo(e(big))}.`, D: D1 },
+        { say: `How many ${te(sm)}s make ${te(big)}? Cut ${M.Lb ? M.Lb + "'s" : 'the long'} bar into parts the size of ${M.Ls ? M.Ls + "'s" : 'the short one'}: ${Array.from({ length: n }, (_, i) => cnt(i)).join(', ')}.`, D: D2 },
+        { say: `${te(big)} ÷ ${te(sm)} = ${Ay(n)}. ${Lb} ${vb} ${Ay(n)} times as ${asW}.` + TK.EQ.end(`${n} × ${te(sm)} = ${te(big)}.`, `${B(te(big))} is ${B(n)} times ${B(te(sm))}.`), D: D3 },
+      ], eq: done => TK.EQ.g(T(big)) + TK.EQ.op('/') + TK.EQ.g(T(sm)) + '<span class="eq-op">=</span>' + TK.EQ.a(String(n), done) };
+    }
+    if (M.ask === M.small) {
+      const D1 = { rows: [one(Bt(big))], scale: big };
+      const D2 = { rows: [rowS('?', 'q'), cut(i => i ? '' : '?', i => i ? '' : '')], line: { r: 0, s: 0 }, braces: [{ id: 'brb', r: 1, a: 0, b: n - 1, t: Bt(big), st: '' }] };
+      D2.rows[1].segs.forEach(s2 => { s2.t = ''; });
+      const D3 = clone(D2); D3.rows[0] = rowS(Bt(sm), 'a'); D3.rows[1].segs.forEach(s2 => { s2.t = Bt(sm); });
+      return { steps: [
+        { say: `${Lb} ${vb} ${Oo(e(big))}.`, D: D1 },
+        { say: `That is ${Yy(n)} times ${M.Ls || 'the other'}. Cut the bar into ${n} equal parts: ${Ls} is one part, the ?`, D: D2 },
+        { say: `${te(big)} ÷ ${n} = ${Ay(te(sm))}. ${Lsc} ${vb} ${Ay(e(sm))}.` + TK.EQ.end(`${n} × ${te(sm)} = ${te(big)}.`, `${B(te(big))} is ${B(n)} times ${B(te(sm))}.`), D: D3 },
+      ], eq: done => TK.EQ.g(T(big)) + TK.EQ.op('/') + TK.EQ.g(String(n)) + '<span class="eq-op">=</span>' + TK.EQ.a(T(sm), done) };
+    }
+    const D1 = { rows: [rowS(Bt(sm))], scale: big };
+    const D2 = { rows: [rowS(Bt(sm)), cut(() => Bt(sm))], line: { r: 0, s: 0 }, braces: [{ id: 'brb', r: 1, a: 0, b: n - 1, t: '?', st: 'q' }] };
+    D2.braces[0].r = 1;
+    const D3 = clone(D2); D3.braces[0] = Object.assign({}, D3.braces[0], { t: Bt(big), st: 'a' });
+    return { steps: [
+      { say: `${Lsc} ${vb} ${Gg(e(sm))}.`, D: D1 },
+      { say: `${Lb} ${vb} ${Yy(n)} times as ${asW}: ${n} parts the size of ${Ls}'s bar.`, D: D2 },
+      { say: `${n} × ${te(sm)} = ${Ay(te(big))}. ${Lb} ${vb} ${Ay(e(big))}.` + TK.EQ.end(`${n} parts of ${te(sm)} make ${te(big)}.`, `${B(n)} times ${B(te(sm))} is ${B(e(big))}.`), D: D3 },
+    ], eq: done => TK.EQ.g(String(n)) + TK.EQ.op('*') + TK.EQ.g(T(sm)) + '<span class="eq-op">=</span>' + TK.EQ.a(T(big), done) };
+  }
+
+  /* ---------------- the picture: rows of parts, braces over them, words under them, a dashed line, a note
+     D = { rows: [{ id, name, segs: [{ id, u, f: 'o' | 'g' | 'w' | 'n', t, st: '' | 'q' | 'a' | 'k', dash, slot, sv }] }],
+           braces: [{ id, r, a, b, t, st, slot, sv }], unders: [{ id, r, s, t, c: 'm' | 'k' | 'a' }], line: { r, s },
+           note: { id, t: [[text, 'a' | '']], slot, sv }, scale } */
+  const DW = 1000;
+  function dLay(D, box) {
+    const rows = D.rows, names = rows.some(r => r.name), LW = names ? clamp(Math.max(...rows.map(r => String(r.name || '').length)) * 17 + 34, 110, 230) : 24;
+    const x0 = box.x + LW, BW = box.w - LW - 24, sc = D.scale || Math.max(...rows.map(r => r.segs.reduce((a, s) => a + s.u, 0)));
+    const br = D.braces || [], up = br.some(b => !b.r) ? 128 : 8, und = D.unders && D.unders.length ? 58 : 0, nt = D.note ? 74 : 0, n = rows.length;
+    // a brace over a lower row ("8 times the ball": over the long bar) gets its room between the rows
+    const xg = rows.map((r, i) => i && br.some(b => b.r === i) ? 112 : 0), xs = xg.reduce((a, v) => a + v, 0);
+    const bh = clamp((box.h - up - und - nt - xs - 16) / (n + (n - 1) * 0.32), 64, n > 1 ? 130 : 150);
+    const used = up + n * bh + (n - 1) * bh * 0.32 + xs + und + nt, top = box.y + Math.max(8, (box.h - used) / 2) + up;
+    const geo = {}, R = []; let yy = top;
+    rows.forEach((r, i) => {
+      if (i) yy += bh * 1.32 + xg[i];
+      const y = yy; let x = x0; const segs = [];
+      r.segs.forEach(s => { const w = s.u / sc * BW; segs.push([x, y, w, bh]); geo[s.id] = [x, y, w, bh]; x += w; });
+      R.push({ y, segs, end: x });
     });
-    return { rows, u, end: y };
+    return { R, geo, x0, BW, bh, top, und, LW, bot: yy + bh };
   }
-  // a taller row draws its numbers bigger (up to 1.5 times)
-  const fz = r => Math.min(1.5, Math.max(1, r.bh / BH));
-  // the students' bars: as tall as the room's shape allows (s._bh, kept out of the state's JSON)
-  const lay = s => layout(s.bars, Y0, s._bh || BH);
-  // one model's SVG (the students' one: interactive; the problem's: pre = 'm', non-interactive, `step` 1-4)
-  function bars2svg(s, L, o = {}) {
-    const sel = o.sel || {}, pre = o.pre || '', col = o.col || {}, lit = o.lit || null, step = o.step == null ? 9 : o.step;
-    let g = '';
-    // o.mv (Show steps): the problem's numbers written so far, one part a step (keys of the parts)
-    const mv = pre && o.mv ? o.mv : null, val = (v, k) => step < 2 && !isQ(v) ? '' : step < 3 && isQ(v) ? '' : mv && !isQ(v) && step < 4 && !mv.includes(k) ? '' : v;
-    const mp = k => pre ? ` data-mpart="${k}"` : '';
-    L.rows.forEach(r => {
-      const b = r.b, bid = pre + 'b' + b.id;
-      const lab = b.label || '', lq = lab === '?';
-      g += `<g ${pre ? '' : `data-blab="${b.id}"`}><rect class="pa-hit${sel.k === bid + 'l' ? ' hi' : ''}" x="8" y="${r.y}" width="${LW - 14}" height="${r.bh}" rx="12"/>` +
-        (lq ? `<rect class="qbox" x="${LW / 2 - 34}" y="${r.y + r.bh / 2 - 26}" width="68" height="52" rx="10"/>` + PA.label(LW / 2, r.y + r.bh / 2, '?', 34, 'qtxt')
-          : lab ? PA.label(LW / 2, r.y + r.bh / 2, lab, Math.round(30 * fz(r)), 'pa-unit', LW - 24) : PA.label(LW / 2, r.y + r.bh / 2, pre ? '' : 'name?', 22, 'pa-empty')) + '</g>';
-      r.segs.forEach((q, i) => {
-        const sg = b.segs[i], k = bid + 's' + i, v = val(sg.v, k), c = col[k], t = vtxt(s, v), hid = isQ(v);
-        g += `<g ${pre ? '' : `data-seg="${b.id}_${i}"`}${mp(k)}><rect class="pa-seg${b.segs.length > 1 && i % 2 ? ' alt' : ''}${hid ? ' q' : ''}${sel.k === k || (lit && lit.has(k)) ? ' hi' : ''}" x="${q[0]}" y="${q[1]}" width="${q[2]}" height="${q[3]}"${c && !hid ? ` style="fill:${c}"` : ''}/>` +
-          (t ? PA.label(q[0] + q[2] / 2, q[1] + q[3] / 2, t, Math.round((hid ? 38 : 32) * fz(r)), hid ? 'qtxt' : 'pa-pt', q[2] - 10) : '') + '</g>';
-      });
-      if (r.gap) {
-        const q = r.gap, k = bid + 'g', v = val(b.gap.v, k), t = vtxt(s, v), hid = isQ(v), c = col[k];
-        g += `<g ${pre ? '' : `data-gap="${b.id}"`}${mp(k)}><rect class="pa-seg gap${hid ? ' q' : ''}${sel.k === k || (lit && lit.has(k)) ? ' hi' : ''}" x="${q[0]}" y="${q[1]}" width="${q[2]}" height="${q[3]}"${c ? ` style="fill:${c};fill-opacity:.5"` : ''}/>` + (t ? PA.label(q[0] + q[2] / 2, q[1] + q[3] / 2, t, Math.round(32 * fz(r)), hid ? 'qtxt' : 'atxt', q[2] - 10) : '') + '</g>';
-      }
-      if (r.brace && (step >= 4 || !pre || (mv && (isQ(b.brace.v) ? step >= 3 : mv.includes(bid + 'r'))))) {
-        const [x, y, w] = r.brace, m = x + w / 2, k = bid + 'r', v = val(b.brace.v, k), t = vtxt(s, v), hid = isQ(v), c = col[k];
-        g += `<g ${pre ? '' : `data-brace="${b.id}"`}${mp(k)}><path class="pa-brace${sel.k === k ? ' hi' : ''}" d="M${x + 2} ${y} v10 Q${x + 2} ${y + 20} ${x + 14} ${y + 20} H${m - 14} Q${m} ${y + 20} ${m} ${y + 34} Q${m} ${y + 20} ${m + 14} ${y + 20} H${x + w - 14} Q${x + w - 2} ${y + 20} ${x + w - 2} ${y + 10} v-10"${c ? ` style="stroke:${c}"` : ''}/>`;
-        const bw = Math.max(90, (t || 'xx').length * 20 + 30);
-        g += `<rect class="${hid ? 'qbox' : 'pa-pv'}${sel.k === k ? ' hi' : ''}" x="${m - bw / 2}" y="${y + 42}" width="${bw}" height="56" rx="12"${c && !hid ? ` style="stroke:${c}"` : ''}/>` + (t ? PA.label(m, y + 71, t, hid ? 36 : 32, hid ? 'qtxt' : 'pa-pt', bw - 12) : PA.label(m, y + 71, pre ? '' : 'total?', 22, 'pa-empty')) + '</g>';
-      }
-      if (!pre) g += `<rect class="pa-end" data-end="${b.id}" x="${r.end - 18}" y="${r.y - 8}" width="36" height="${r.bh + 16}" rx="8"/><line class="bm-grip" x1="${r.end - 4}" x2="${r.end - 4}" y1="${r.y + 24}" y2="${r.y + r.bh - 24}"/><line class="bm-grip" x1="${r.end + 4}" x2="${r.end + 4}" y1="${r.y + 24}" y2="${r.y + r.bh - 24}"/>`;
-    });
-    return g;
+  // a box for a number (a slot, a "?", the answer)
+  function box(cx, cy, t, fs, cls, minW) {
+    const w = Math.max(minW || fs * 1.7, String(t).replace(/(\d+)\/(\d+)/, '00').length * fs * 0.6 + 30), h = fs * (/\d\/\d/.test(t) ? 2.1 : 1.5);
+    return { w, h, svg: `<rect class="${cls}" x="${(cx - w / 2).toFixed(1)}" y="${(cy - h / 2).toFixed(1)}" width="${w.toFixed(1)}" height="${h.toFixed(1)}" rx="11"/>` };
   }
-  // the number sentence from the problem's model: tokens ("?" replaced by the answer when `ans`)
-  function equation(s, ans) {
-    const T = s.T; if (!T) return null;
-    const it = T.items, get = k => it.find(x => x.k === k), tx = x => x.q ? (ans ? vtxt(s, x.v) : { t: '?', q: true }) : vtxt(s, x.v), n = x => num(x.v);
-    if (T.mode === 'partwhole') {
-      const w = get('w'), ps = it.filter(x => /^p\d/.test(x.k)), pq = ps.find(x => x.q);
-      if (pq) { const t = [tx(w)]; ps.filter(x => x !== pq).forEach(x => t.push('−', tx(x))); return t.concat(['=', tx(pq)]); }
-      const t = []; ps.forEach((x, i) => { if (i) t.push('+'); t.push(tx(x)); }); return t.concat(['=', tx(w)]);
-    }
-    if (T.mode === 'compare') {
-      const B = it.filter(x => /^b\d/.test(x.k)), d = get('d'); if (B.length < 2) return null;
-      const [a, b] = B, big = n(a) >= n(b) ? a : b, sm = big === a ? b : a;
-      if (!d) return [tx(big), '−', tx(sm)];
-      if (d.q) return [tx(big), '−', tx(sm), '=', tx(d)];
-      if (big.q) return [tx(sm), '+', tx(d), '=', tx(big)];
-      return [tx(big), '−', tx(d), '=', tx(sm)];
-    }
-    const t = get('t'), g = get('g'), e = get('e');
-    if (t.q || (!g.q && !e.q)) return [tx(g), '×', tx(e), '=', tx(t)];
-    if (e.q) return [tx(t), '÷', tx(g), '=', tx(e)];
-    return [tx(t), '÷', tx(e), '=', tx(g)];
+  const tcl = st => st === 'a' ? 'bb-ta' : st === 'q' ? 'bb-tq' : 'bb-tk';
+  // a number in its box: '' plain, 'q' a dashed "?", 'a' the answer (blue box), 'k' a known number in a dashed box
+  function valIn(cx, cy, t, st, fs, maxW) {
+    if (st === 'q') { const b = box(cx, cy, '?', fs * 1.05, 'qbox', fs * 1.9); return b.svg + W1.textSVG(cx, cy + 1, '?', fs * 1.05, 'bb-tq'); }
+    const f = Math.min(fs, W1.fitSize(t, maxW || 999, fs));
+    if (st === 'A') return W1.textSVG(cx, cy + 1, t, f, 'bb-ta');
+    if (st === 'a') { const b = box(cx, cy, t, f, 'bb-abox', f * 1.7); return b.svg.replace('class="bb-abox"', `fill="#fff" stroke="${C.bl}" stroke-width="4"`) + W1.textSVG(cx, cy + 1, t, f, 'bb-ta'); }
+    return W1.textSVG(cx, cy + 1, t, f, 'bb-tk');
   }
-  const eqHTML = toks => toks.map(t => typeof t === 'object' ? '<span class="pa-q">?</span>' : PA.fhtml(t)).join(' ');
-  /* Check: the students' model against the problem's. Returns { ok: [ticks], ask: one question or '', full } */
-  function check(s) {
-    const T = s.T; if (!T) return { ok: [], ask: 'There is no model to check against: compare with a partner.', full: false };
-    let bars = s.bars.filter(b => b.segs.length);
-    if (!bars.length) return { ok: [], ask: 'Drag a bar from the tray to start.', full: false };
-    const ok = [], tb = T.bars;
-    // a whole bar over a parts bar counts as a brace (part-whole, equal groups)
-    if (T.mode !== 'compare' && bars.length === 2) { const one = bars.find(b => b.segs.length === 1), many = bars.find(b => b.segs.length > 1); if (one && many && !many.brace) bars = [Object.assign({}, many, { brace: { v: one.segs[0].v } })]; }
-    if (bars.length !== tb.length) return { ok, ask: T.mode === 'compare' ? `How many things do we compare? Make ${tb.length} bars.` : 'Use one bar for this story: the whole, split into its parts.', full: false };
-    ok.push(tb.length === 1 ? 'one bar' : tb.length + ' bars');
-    // parts
-    if (T.mode === 'compare') { if (bars.some(b => b.segs.length !== 1)) return { ok, ask: 'In a compare model each bar is one piece. Why is one split?', full: false }; }
-    else {
-      const want = tb[0].segs.length, got = bars[0].segs.length, gq = tb[0].label === '?';
-      if (gq ? got < 2 : got !== want) return { ok, ask: T.mode === 'partwhole' ? `How many parts does the whole have? The story has ${want}.` : `How many equal parts? Look for the number of groups.`, full: false };
-      ok.push(gq ? 'equal parts' : got + ' parts');
-    }
-    // numbers (each known number of the problem somewhere)
-    const roles = (bs, isT) => {
-      const out = [];
-      bs.forEach((b, j) => {
-        b.segs.forEach(sg => out.push([T.mode === 'compare' ? 'bar' + j : T.mode === 'partwhole' ? 'part' : 'each', sg.v]));
-        if (b.gap) out.push(['diff', b.gap.v]); if (b.brace) out.push([T.mode === 'compare' ? 'diff' : 'whole', b.brace.v]);
-        if (b.label === '?') out.push(['groups', '?']);
-      });
-      if (isT && T.mode !== 'compare' && T.qk === 'g') out.push(['groups', '?']);
-      return out;
-    };
-    const tr = roles(tb, true), sr = roles(bars, false);
-    const tn = new Set(tr.filter(r => r[1] !== '' && !isQ(r[1])).map(r => key(r[1]))), sn = new Set(sr.filter(r => r[1] !== '' && !isQ(r[1])).map(r => key(r[1])));
-    const miss = [...tn].filter(x => !sn.has(x)), extra = [...sn].filter(x => !tn.has(x));
-    if (miss.length) return { ok, ask: `Where does ${vtxt(s, num(miss[0]))} go in the model?`, full: false };
-    if (extra.length) return { ok, ask: `Check ${vtxt(s, num(extra[0]))}: is it a number from the story?`, full: false };
-    ok.push('the numbers');
-    // the "?"
-    const tq = tr.filter(r => isQ(r[1])).map(r => r[0]), sq = sr.filter(r => isQ(r[1])).map(r => r[0]);
-    if (tq.length && !sq.length) return { ok, ask: 'What do we want to find? Put the ? there.', full: false };
-    if (tq.length && !tq.some(r => sq.includes(r))) {
-      const q = T.mode === 'partwhole' ? 'Is the ? on the whole or a part?' : T.mode === 'compare' ? 'Is the ? on a bar or on the difference?' : 'Is the ? the total, one part, or how many parts?';
-      return { ok, ask: q, full: false };
-    }
-    if (tq.length) ok.push('the ?');
-    // sizes: the bigger number has the longer bar
-    if (T.mode === 'compare') {
-      const tv = tb.map(b => total(b) + (b.gap ? b.gap.w : 0) * 0), sv = bars.map(total), bi = tv[0] >= tv[1] ? 0 : 1;
-      if (Math.abs(tv[0] - tv[1]) > 1e-9 && !(sv[bi] > sv[1 - bi])) return { ok, ask: 'Which bar should be longer? Drag its end.', full: false };
-      ok.push('the sizes');
-    }
-    return { ok, ask: '', full: true };
-  }
-  const nameList = s => {
-    const out = [], add = x => { x = String(x || '').trim(); if (x && x.length <= 16 && !out.includes(x)) out.push(x); };
-    if (s.T) s.T.bars.forEach(b => { if (b.label && b.label !== '?') add(b.label); });
-    (s.story.match(/[A-Z][a-z]+/g) || []).forEach(w => { if (!STOP.has(w) && new RegExp('[a-z,] ' + w + '\\b').test(s.story)) add(w); });
-    if (s.T && s.T.bars.length === 1) add('Whole');
-    return out.slice(0, 7);
+  // a brace over x1..x2 (its tip up at y - 26)
+  const brace = (x1, x2, y) => { const m = (x1 + x2) / 2, r = Math.min(14, (x2 - x1) / 4); return `<path class="bb-br" d="M${x1.toFixed(1)} ${y} q0 ${-r} ${r} ${-r} H${(m - r).toFixed(1)} q${r} 0 ${r} ${-r} q0 ${r} ${r} ${r} H${(x2 - r).toFixed(1)} q${r} 0 ${r} ${r}"/>`; };
+  const SLOT = (o, cx, cy, fs, maxW, ctxSel) => {
+    // a box to drop a number in (Try it): empty dashed, a chip's number (yellow), "?" (dashed brown), the answer (blue)
+    const t = o.sv == null ? '' : String(o.sv), st = o.sst || '', w = Math.max(fs * 2.6, Math.min(maxW || 999, String(t).length * fs * 0.62 + 34)), h = fs * (/\d\/\d/.test(t) ? 2.1 : 1.6);
+    const cls = 'bb-slot' + (st === 'a' ? ' ans' : t === '?' ? ' qs' : t ? ' full' : '') + (ctxSel ? ' wait' : '');
+    return `<g data-slot="${o.slot}"><rect class="${cls}" x="${(cx - w / 2).toFixed(1)}" y="${(cy - h / 2).toFixed(1)}" width="${w.toFixed(1)}" height="${h.toFixed(1)}" rx="12"/>` +
+      (t ? W1.textSVG(cx, cy + 1, t, t === '?' ? fs * 1.05 : Math.min(fs, W1.fitSize(t, w, fs)), st === 'a' ? 'bb-ta' : t === '?' ? 'bb-tq' : 'bb-tk') : '') + '</g>';
   };
-  // the story with its names and numbers as buttons
-  function storyHTML(s) {
-    if (!s.story) return '';
-    const names = new Set(nameList(s));
-    const parts = s.story.split(/(\d[\d,]*(?:\.\d+)?(?:\s*\d+\/\d+)?|\d+\/\d+|[A-Z][a-z]+)/);
-    return '<span class="pa-story">' + parts.map(p => {
-      if (/^\d/.test(p) && fin(num(p))) return `<button type="button" data-sn="${esc(p)}" title="Put ${esc(p)} in a part">${PA.fhtml(p)}</button>`;
-      if (names.has(p)) return `<button type="button" class="nm" data-name="${esc(p)}" title="A bar for ${esc(p)}">${esc(p)}</button>`;
-      return esc(p);
-    }).join('') + '</span>';
+  function renderD(D, bx, o = {}) {
+    const L = dLay(D, bx), fs = clamp(L.bh * 0.4, 26, 46); let g = '';
+    D.rows.forEach((r, i) => {
+      const RR = L.R[i];
+      if (r.name) g += `<g data-id="${r.id}n">${W1.textSVG(bx.x + L.LW / 2, RR.y + L.bh / 2, r.name, W1.fitSize(r.name, L.LW - 16, 30), 'bb-tk')}</g>`;
+      r.segs.forEach((s, j) => {
+        const [x, y, w, h] = RR.segs[j];
+        const fill = s.f === 'o' ? C.o : s.f === 'g' ? C.g : s.f === 'n' ? 'none' : C.w, edge = s.f === 'o' ? C.oe : s.f === 'g' ? C.ge : s.dash ? C.bl : C.we;
+        let inner = `<rect x="${x.toFixed(1)}" y="${y.toFixed(1)}" width="${w.toFixed(1)}" height="${h.toFixed(1)}" rx="4" fill="${fill}" stroke="${edge}" stroke-width="${s.dash ? 3 : 3}"${s.dash ? ' stroke-dasharray="10 7"' : ''}/>`;
+        if (s.slot) inner += SLOT(s, x + w / 2, y + h / 2, fs * 0.9, w - 10, o.wait);
+        else if (s.t != null && s.t !== '') inner += s.st === 'k' ? box(x + w / 2, y + h / 2, s.t, fs, 'bb-kbox').svg.replace('class="bb-kbox"', `fill="#fff" stroke="${C.bl}" stroke-width="3" stroke-dasharray="7 5"`) + W1.textSVG(x + w / 2, y + h / 2 + 1, s.t, Math.min(fs, W1.fitSize(s.t, w - 14, fs)), 'bb-tk') : valIn(x + w / 2, y + h / 2, s.t, s.st, s.tc === 'a' ? Math.min(fs, W1.fitSize(s.t, w - 8, fs)) : fs, w - 12);
+        g += `<g data-id="${s.id}" data-si="${j}">${inner}</g>`;
+      });
+    });
+    if (D.line) { const RR = L.R[D.line.r], x = RR.segs[D.line.s][0] + RR.segs[D.line.s][2]; g += `<g data-id="line"><line class="bb-dl" x1="${x.toFixed(1)}" x2="${x.toFixed(1)}" y1="${(L.top - 14).toFixed(1)}" y2="${(L.bot + 14).toFixed(1)}"/></g>`; }
+    (D.braces || []).forEach(b => {
+      const RR = L.R[b.r], x1 = RR.segs[b.a][0] + 3, x2 = RR.segs[b.b][0] + RR.segs[b.b][2] - 3, y = RR.y - 12;
+      const fr = /\d\/\d/.test(String(b.slot ? b.sv || '' : b.t || '')), fb = fr ? Math.min(fs, D.braces.length > 1 ? 28 : 34) : Math.min(fs, 42), cy = y - 36 - fb * (fr ? 1.05 : 0.78);
+      let inner = brace(x1, x2, y);
+      if (b.slot) inner += SLOT(b, (x1 + x2) / 2, cy, fb, x2 - x1, o.wait);
+      else if (b.t != null && b.t !== '') inner += valIn((x1 + x2) / 2, cy, b.t, b.st, fb, x2 - x1);
+      g += `<g data-id="${b.id}">${inner}</g>`;
+    });
+    (D.unders || []).forEach(u => {
+      const RR = L.R[u.r], q = RR.segs[u.s]; if (!q) return;
+      const fz = Math.min(30, W1.fitSize(u.t, q[2] + 20, 30));
+      g += `<g data-id="${u.id}" data-ui="${u.s}">${W1.textSVG(q[0] + q[2] / 2, L.bot + 34, u.t, fz, u.c === 'a' ? 'bb-ta' : u.c === 'm' ? 'bb-tm' : 'bb-tk')}</g>`;
+    });
+    if (D.note) {
+      const ny = L.bot + L.und + 44, parts = D.note.t || [], fz = 30;
+      if (D.note.slot) {
+        const txt = parts.map(p => p[0]).join('');
+        const tw = txt.length * fz * 0.52, sw = fz * 2.8, x0 = bx.x + bx.w / 2 - (sw + 14 + tw) / 2;
+        g += `<g data-id="${D.note.id}">${SLOT(D.note, x0 + sw / 2, ny, fz, sw, o.wait)}<text x="${(x0 + sw + 14).toFixed(1)}" y="${ny + 1}" font-size="${fz}" font-weight="700" dominant-baseline="middle" class="bb-tk" pointer-events="none">${esc(txt)}</text></g>`;
+      } else {
+        const spans = parts.map(p => `<tspan class="${p[1] === 'a' ? 'bb-ta' : 'bb-tk'}">${esc(p[0])}</tspan>`).join('');
+        g += `<g data-id="${D.note.id}"><text x="${bx.x + bx.w / 2}" y="${ny}" font-size="${fz}" font-weight="700" text-anchor="middle" dominant-baseline="middle" pointer-events="none" class="bb-tk">${spans}</text></g>`;
+      }
+    }
+    return { g, L, fs };
   }
-  const STEPS = 4;
-  // the picked thing (ctx.sel.k): 'b<id>s<i>' a part, 'b<id>g' the difference, 'b<id>r' the total (brace), 'b<id>l' the name
-  function picked(ctx) {
-    const k = ctx.sel && ctx.sel.k, m = k && String(k).match(/^b(\d+)([sgrl])(\d*)$/); if (!m) return null;
-    const b = ctx.s.bars.find(x => x.id === +m[1]); if (!b) return null;
-    const kind = { s: 'seg', g: 'gap', r: 'brace', l: 'lab' }[m[2]], i = +m[3] || 0;
-    const o = kind === 'seg' ? b.segs[i] : kind === 'gap' ? b.gap : kind === 'brace' ? b.brace : b;
-    return o ? { k, b, kind, i, o } : null;
+  function renderDemo(D, H) {
+    const r = renderD(D, { x: 14, y: 6, w: DW - 28, h: H - 12 });
+    return { svg: `<svg viewBox="0 0 ${DW} ${H}" xmlns="${NS}" role="img" aria-label="Bar model"><rect class="bb-mat" x="6" y="2" width="${DW - 12}" height="${H - 4}" rx="18"/>${r.g}</svg>`, fs: r.fs };
   }
-  // the problem's model as drawn: all of it (Show answer) has the answer in place of its "?"
-  function modelBars(s) {
-    if (!s.all) return s.T.bars;
-    const a = s.T.ans, fill = x => isQ(x) ? (a != null ? (fin(num(a)) ? num(a) : String(a)) : x) : x;
-    return s.T.bars.map(b => { const c = clone(b); c.segs.forEach(sg => { sg.v = fill(sg.v); }); if (c.gap) c.gap.v = fill(c.gap.v); if (c.brace) c.brace.v = fill(c.brace.v); return c; });
+  // one step to the next: a part that moved glides from where it was, a new part, brace or word fades in (left to right:
+  // the running count comes one part at a time), the answer last
+  function morph(ctx, D0, D1) {
+    const svg = ctx.svg(), H = ctx._dmH; if (!svg || !H || !Element.prototype.animate) return null;
+    const bx = { x: 14, y: 6, w: DW - 28, h: H - 12 }, G0 = dLay(D0, bx).geo, G1 = dLay(D1, bx).geo, an = [];
+    const ids0 = new Set(), sig0 = {};
+    const walk = (D, f) => { D.rows.forEach(r => { f(r.id + 'n', r.name || ''); r.segs.forEach(s => f(s.id, [s.t, s.st, s.f, s.u].join('|'))); }); (D.braces || []).forEach(b => f(b.id, [b.t, b.st].join('|'))); (D.unders || []).forEach(u => f(u.id, u.t + u.c)); if (D.line) f('line', ''); if (D.note) f(D.note.id, JSON.stringify(D.note.t)); };
+    walk(D0, (id, sg) => { ids0.add(id); sig0[id] = sg; });
+    const go = (el, kf, o) => { try { an.push(el.animate(kf, Object.assign({ duration: 520, easing: 'cubic-bezier(.3,.7,.25,1)', fill: 'backwards' }, o))); } catch (e) { /* no animation */ } };
+    let moved = 0;
+    svg.querySelectorAll('[data-id]').forEach(el => {
+      const id = el.dataset.id, a = G0[id], b = G1[id];
+      if (a && b && (Math.abs(a[0] - b[0]) > 0.5 || Math.abs(a[1] - b[1]) > 0.5 || Math.abs(a[2] - b[2]) > 0.5)) {
+        const sx = a[2] / b[2];
+        go(el, [{ transform: `translate(${a[0]}px,${a[1]}px) scale(${sx},1) translate(${-b[0]}px,${-b[1]}px)` }, { transform: 'none' }], { duration: 700 }); moved = 1;
+      }
+    });
+    const base = moved ? 450 : 0;
+    walk(D1, (id, sg) => {
+      const el = svg.querySelector(`[data-id="${id}"]`); if (!el) return;
+      if (ids0.has(id) && sig0[id] === sg) return;
+      const si = +(el.dataset.si || el.dataset.ui || 0), isU = el.dataset.ui != null, many = D1.rows[0].segs.length > 6;
+      const d = base + (/^s|^r\d/.test(id) || isU ? si * (many ? 90 : 300) : 0) + (/^br|^note|^line/.test(id) ? 250 : 0) + (isU ? 120 : 0);
+      go(el, [{ opacity: 0, transform: isU ? 'translate(0px,12px)' : 'none' }, { opacity: 1, transform: 'none' }], { delay: d, duration: 420 });
+    });
+    return { stop: () => an.forEach(x => { try { x.finish(); } catch (e) { /* */ } }) };
   }
+  const frameSteps = list => list.map((x, i) => {
+    const j = JSON.stringify(x.D), prev = i ? list[i - 1].D : null;
+    return { say: x.say, run: S => { S.dm = JSON.parse(j); }, anim: prev ? ctx => morph(ctx, prev, x.D) : null };
+  });
+
+  /* ---------------- the plans */
+  const andL = a => a.length < 3 ? a.join(' and ') : a.slice(0, -1).join(', ') + ' and ' + a[a.length - 1];
+  const B = x => `<b>${x}</b>`, Ay = x => `<span class="dm-a">${x}</span>`, Yy = x => `<span class="dm-y">${x}</span>`, Oo = x => `<span class="dm-o">${x}</span>`, Gg = x => `<span class="dm-g">${x}</span>`;
+  const alt = i => i % 2 ? 'g' : 'o';
+  function texts(M) {
+    const money = M.unit === 'QR' || M.unit === '$' || M.unit === 'dh', uw = W1.unitWord(M.unit);
+    const T = v => typeof v === 'number' ? (money ? W1.fmtU(v, M.unit) : nfmt(v)) : String(v);
+    const U = v => { const t = T(v); return !uw || /[a-z°]/i.test(t) || money ? t : uw === '°' ? t + '°' : t + ' ' + uw; };
+    // in the bar: a measure keeps its unit (12 cm), a count does not (45)
+    const Bt = v => MEAS.test(M.unit) ? U(v) : T(v);
+    return { T, U, Bt, e: v => esc(U(v)), te: v => esc(T(v)) };
+  }
+  // a long run of equal parts is drawn short: 3 parts, "…", the last part
+  function eqSegs(n, mk) {
+    if (n <= 12) return Array.from({ length: n }, (_, i) => mk(i, 1));
+    return [mk(0, 1), mk(1, 1), mk(2, 1), { id: 'sdots', u: 1.6, f: 'n', t: '…', st: '' }, mk(n - 1, 1)];
+  }
+  function pwPlan(M, X) {
+    const { T, Bt, e, te } = X, ps = Object.keys(M.V).filter(k => k[0] === 'p'), n = ps.length, lab = M.labels;
+    const un = (r) => lab ? ps.map((k, i) => lab[i] != null && String(lab[i]).trim() ? { id: 'u' + i, r, s: i, t: String(lab[i]), c: 'm' } : null).filter(Boolean) : [];
+    if (M.ask === 'w') {
+      const seg = (i, st, a) => ({ id: 's' + i, u: M.N[ps[i]], f: alt(i), t: Bt(M.V[ps[i]]), st: '' });
+      const row = { id: 'r0', segs: ps.map((k, i) => seg(i)) };
+      const W = M.ans, sum = ps.map(k => te(M.V[k])).join(' + ');
+      const D1 = { rows: [row], unders: un(0) }, D2 = Object.assign(clone(D1), { braces: [{ id: 'br0', r: 0, a: 0, b: n - 1, t: '?', st: 'q' }] }), D3 = clone(D2);
+      D3.braces[0] = { id: 'br0', r: 0, a: 0, b: n - 1, t: Bt(W), st: 'a' };
+      const first = n === 2 ? `One part is ${Oo(e(M.V[ps[0]]))}. The other part is ${Gg(e(M.V[ps[1]]))}.` : `The parts are ${andL(ps.map((k, i) => (i % 2 ? Gg : Oo)(e(M.V[k]))))}.`;
+      return { steps: [
+        { say: first, D: D1 },
+        { say: `The whole is ${n === 2 ? 'both parts' : 'all the parts'} together. It goes on top: ?`, D: D2 },
+        { say: `The parts join to make the whole: ${sum} = ${Ay(te(W))}.` + TK.EQ.end(`The whole is ${n === 2 ? 'both parts' : 'all the parts'} together.`, `${andL(ps.map(k => B(te(M.V[k]))))} make ${B(e(W))}.`), D: D3 },
+      ], eq: done => ps.map(k => TK.EQ.g(T(M.V[k]))).join(TK.EQ.op('+')) + '<span class="eq-op">=</span>' + TK.EQ.a(T(W), done) };
+    }
+    const qi = ps.indexOf(M.ask), kn = ps.filter(k => k !== M.ask), X0 = M.ans;
+    const D1 = { rows: [{ id: 'r0', segs: [{ id: 'blank', u: M.N.w, f: 'w', t: '', st: '' }] }], braces: [{ id: 'br0', r: 0, a: 0, b: 0, t: Bt(M.V.w), st: '' }] };
+    const segs = st => ps.map((k, i) => ({ id: 's' + i, u: M.N[k], f: alt(i), t: i === qi ? (st === 'a' ? Bt(X0) : '?') : Bt(M.V[k]), st: i === qi ? st : '' }));
+    const D2 = { rows: [{ id: 'r0', segs: segs('q') }], braces: [{ id: 'br0', r: 0, a: 0, b: n - 1, t: Bt(M.V.w), st: '' }], unders: un(0) }, D3 = clone(D2);
+    D3.rows[0].segs = segs('a');
+    const sub = [te(M.V.w)].concat(kn.map(k => te(M.V[k]))).join(' − '), ord = ps.map(k => k === M.ask ? te(X0) : te(M.V[k])).join(' + ');
+    const col = k => ps.indexOf(k) % 2 ? Gg : Oo;
+    return { steps: [
+      { say: `The whole is ${Yy(e(M.V.w))}.`, D: D1 },
+      { say: kn.length === 1 ? `One part is ${col(kn[0])(e(M.V[kn[0]]))}. The other part is the ?` : `The parts we know are ${andL(kn.map(k => col(k)(e(M.V[k]))))}. The last part is the ?`, D: D2 },
+      { say: `Take ${kn.length === 1 ? 'the part' : 'the parts'} away from the whole: ${sub} = ${Ay(te(X0))}.` + TK.EQ.end(`The parts make the whole: ${ord} = ${te(M.V.w)}.`, `${B(te(M.V.w))} take away ${andL(kn.map(k => B(te(M.V[k]))))} is ${B(e(X0))}.`), D: D3 },
+    ], eq: done => [T(M.V.w)].concat(kn.map(k => T(M.V[k]))).map(x => TK.EQ.g(x)).join(TK.EQ.op('-')) + '<span class="eq-op">=</span>' + TK.EQ.a(T(X0), done) };
+  }
+  function cmpPlan(M, X) {
+    const { T, Bt, e, te } = X, bk = M.big, sk = M.small, big = M.V[bk], sm = M.V[sk], d = M.V.d, Lb = M.Lb, Ls = M.Ls;
+    const cw = (M.text.match(/\b(longer|shorter|taller|heavier|lighter|older|younger|more|fewer|less|further|farther)\b/i) || [])[1];
+    const isV = cw && /^(longer|shorter|taller|heavier|lighter|older|younger|further|farther)$/i.test(cw) || MEAS.test(M.unit);
+    const names = !!(Lb && Ls);
+    const rowB = (st, t) => ({ id: 'rb', name: names ? Lb : '', segs: [{ id: 'sb', u: M.N[bk], f: 'o', t: t != null ? t : Bt(big), st: st || '' }] });
+    const rowS = (st, t) => ({ id: 'rs', name: names ? Ls : '', segs: [{ id: 'ss', u: M.N[sk], f: 'g', t: t != null ? t : Bt(sm), st: st || '' }] });
+    const gap = (t, st) => ({ id: 'sd', u: M.N.d, f: 'w', dash: true, t, st });
+    if (M.ask === 'd') {
+      const D1 = { rows: [rowB(), rowS()] };
+      const D2 = { rows: [rowB(), (() => { const r = rowS(); r.segs.push(gap('?', 'q')); return r; })()], line: { r: 1, s: 0 } };
+      const D3 = clone(D2); D3.rows[1].segs[1] = gap(Bt(M.ans), 'a');
+      // the story's own word: Omar has 5 more, the crayon is 7 cm shorter, Asma has 16 more stickers
+      const uw = W1.unitWord(M.unit), meas = MEAS.test(M.unit), w0 = (cw || '').toLowerCase(), low = /^(shorter|lighter|younger|fewer|less)$/.test(w0);
+      const hiW = w0 && !low && w0 !== 'more' ? w0 : meas ? (/^(kg|g|oz|lb|pounds|ounces)$/.test(M.unit) ? 'heavier' : /^(ml|mL|l|L)$/.test(M.unit) ? 'more' : 'longer') : 'more';
+      const w = low ? w0 : hiW, cost = /\bcosts?\b/i.test(M.text);
+      const who = names ? (cost ? `${low ? Ls : Lb} costs ${e(M.ans)} ${low ? 'less' : 'more'}.` : meas || isV ? `${low ? Ls : Lb} is ${e(M.ans)} ${w}.` : `${low ? Ls : Lb} has ${te(M.ans)} ${w}${uw ? ' ' + esc(uw) : ''}.`)
+        : `${e(low ? sm : big)} is ${e(M.ans)} ${w}.`;
+      return { steps: [
+        { say: names ? `Draw a bar for each: ${Lb} ${Oo(e(big))}, ${Ls} ${Gg(e(sm))}.` : `Draw a bar for each: ${Oo(e(big))} and ${Gg(e(sm))}.`, D: D1 },
+        { say: 'Line up the starts. The gap is the difference: ?', D: D2 },
+        { say: `${te(big)} − ${te(sm)} = ${Ay(te(M.ans))}. The gap is ${Ay(e(M.ans))}. ${who}` + TK.EQ.end(`${te(sm)} + ${te(M.ans)} = ${te(big)}.`, `${B(te(big))} is ${B(te(M.ans))} more than ${B(te(sm))}.`), D: D3 },
+      ], eq: done => TK.EQ.g(T(big)) + TK.EQ.op('-') + TK.EQ.g(T(sm)) + '<span class="eq-op">=</span>' + TK.EQ.a(T(M.ans), done) };
+    }
+    // a bar is the "?": the other bar and the difference
+    const askBig = M.ask === bk, kk = askBig ? sk : bk, k = M.V[kk], Lk = askBig ? Ls : Lb, Lq = askBig ? Lb : Ls, plus = askBig;
+    const word = cw ? cw.toLowerCase() : plus ? 'more' : 'fewer', op = plus ? '+' : '−';
+    // the known bar orange, the "?" bar green, the difference a dashed box
+    const known = askBig ? rowS : rowB;
+    const kRow = () => { const r = known(); r.segs[0].f = 'o'; return r; };
+    const qRow = (st, t) => { const r = (askBig ? rowB : rowS)(st, t); r.segs[0].f = 'g'; return r; };
+    const D1b = { rows: [kRow()], scale: M.N[bk] };
+    const mk = (st, t) => {
+      const rq = qRow(st, t), rk = kRow();
+      if (askBig) { rk.segs.push({ id: 'sd', u: M.N.d, f: 'w', dash: true, t: Bt(d), st: 'k' }); return { rows: [rq, rk], line: { r: 1, s: 0 } }; }
+      rq.segs.push({ id: 'sd', u: M.N.d, f: 'w', dash: true, t: Bt(d), st: 'k' }); return { rows: [rk, rq], line: { r: 1, s: 0 } };
+    };
+    const D2 = mk('q', '?'), D3 = mk('a', Bt(M.ans));
+    return { steps: [
+      { say: `${Lk} ${isV ? 'is' : 'has'} ${Oo(e(k))}.`, D: D1b },
+      { say: `${Lq} ${isV ? 'is' : 'has'} ${Yy(e(d))} ${word}. ${Lq}'s bar is the ?`, D: D2 },
+      { say: `${te(k)} ${op} ${te(d)} = ${Ay(te(M.ans))}. ${Lq} ${isV ? 'is' : 'has'} ${Ay(e(M.ans))}.` + TK.EQ.end(plus ? `${Lq} is the longer bar: ${te(k)} and ${te(d)} more.` : `${Lq} is the shorter bar: ${te(d)} less than ${te(k)}.`, `${B(te(M.ans))} is ${B(te(d))} ${plus ? 'more' : 'less'} than ${B(te(k))}.`), D: D3 },
+    ], eq: done => TK.EQ.g(T(k)) + TK.EQ.op(plus ? '+' : '-') + TK.EQ.g(T(d)) + '<span class="eq-op">=</span>' + TK.EQ.a(T(M.ans), done) };
+  }
+  function eqPlan(M, X) {
+    const { T, Bt, e, te } = X, n = M.G, t = M.V.t, ev = M.V.e, ef = frOf(ev);
+    const cnt = i => ef ? PA.fracStr((i + 1) * ef.n, ef.d) : nfmt(round((i + 1) * M.N.e, 6));
+    const pw = plWord(num(ev)), unitless = e(ev) === te(ev) && e(t) === te(t);
+    const many = pw && unitless && !ef ? `${n} ${pw}` : `${n} groups of ${e(ev)}`;
+    const line = (last) => { const xs = Array.from({ length: n }, (_, i) => cnt(i)); const L = last ? last(xs[n - 1]) : xs[n - 1]; return n <= 6 ? xs.slice(0, -1).concat([L]).join(', ') : `${xs[0]}, ${xs[1]}, … ${L}`; };
+    const parts = (txt, st, cut) => eqSegs(n, (i, u) => ({ id: 's' + i, u, f: alt(i), t: txt(i), st: st ? st(i) : '' })).slice(0, cut || 99);
+    const scale = n <= 12 ? n : 5.6;
+    if (M.ask === 't') {
+      const ex = M.ex, ord = ex && ex.op === '*' && near(ex.a, M.N.e) && near(ex.b, n) && !near(M.N.e, n) ? [T(ev), String(n)] : [String(n), T(ev)];
+      const D1 = { rows: [{ id: 'r0', segs: parts(() => Bt(ev)) }], braces: [{ id: 'br0', r: 0, a: 0, b: n <= 12 ? n - 1 : 4, t: '?', st: 'q' }], scale };
+      const D2 = Object.assign(clone(D1), { unders: n <= 12 ? Array.from({ length: n }, (_, i) => ({ id: 'u' + i, r: 0, s: i, t: cnt(i), c: 'k' })) : [] });
+      const D3 = clone(D2); D3.braces[0] = Object.assign({}, D3.braces[0], { t: Bt(M.ans), st: 'a' }); if (D3.unders.length) D3.unders[n - 1].c = 'a';
+      const why = n <= 5 ? `${Array(n).fill(te(ev)).join(' + ')} = ${te(M.ans)}.` : `${n} groups of ${te(ev)} make ${te(M.ans)}.`;
+      const steps = [{ say: `${Yy(n)} equal parts. Each part is ${Oo(e(ev))}. The whole is the ?`, D: D1 }];
+      if (n <= 12) steps.push({ say: `Count in ${ef ? te(ev) + 's' : nfmt(M.N.e) + 's'}: ${line()}.`, D: D2 });
+      steps.push({ say: `${esc(ord[0])} × ${esc(ord[1])} = ${Ay(te(M.ans))}.` + TK.EQ.end(why, `${many.charAt(0).toUpperCase() + many.slice(1)} ${n === 1 ? 'is' : 'are'} ${B(e(M.ans))}.`), D: n <= 12 ? D3 : Object.assign(clone(D1), { braces: [Object.assign({}, D1.braces[0], { t: Bt(M.ans), st: 'a' })] }) });
+      return { steps, eq: done => TK.EQ.g(ord[0]) + TK.EQ.op('*') + TK.EQ.g(ord[1]) + '<span class="eq-op">=</span>' + TK.EQ.a(T(M.ans), done) };
+    }
+    if (M.ask === 'e') {
+      const D1 = { rows: [{ id: 'r0', segs: [{ id: 'blank', u: scale, f: 'w', t: '', st: '' }] }], braces: [{ id: 'br0', r: 0, a: 0, b: 0, t: Bt(t), st: '' }], scale };
+      const D2 = { rows: [{ id: 'r0', segs: parts(i => i ? '' : '?', i => i ? '' : 'q') }], braces: [{ id: 'br0', r: 0, a: 0, b: n <= 12 ? n - 1 : 4, t: Bt(t), st: '' }], scale };
+      const D3 = clone(D2); D3.rows[0].segs = parts(() => Bt(M.ans), () => n <= 6 ? 'a' : 'A');
+      return { steps: [
+        { say: `The whole is ${Yy(e(t))}.`, D: D1 },
+        { say: `Cut it into ${Yy(n)} equal parts. Each part is the ?`, D: D2 },
+        { say: `${te(t)} ÷ ${n} = ${Ay(te(M.ans))}. Each part is ${Ay(e(M.ans))}.` + TK.EQ.end(`${n} parts of ${te(M.ans)} make the whole: ${n} × ${te(M.ans)} = ${te(t)}.`, `${B(e(t))} shared into ${B(n)} is ${B(e(M.ans))} each.`), D: D3 },
+      ], eq: done => TK.EQ.g(T(t)) + TK.EQ.op('/') + TK.EQ.g(String(n)) + '<span class="eq-op">=</span>' + TK.EQ.a(T(M.ans), done) };
+    }
+    // how many parts: count parts of e up to the whole
+    const D1 = { rows: [{ id: 'r0', segs: [{ id: 's0', u: 1, f: 'o', t: Bt(ev), st: '' }, { id: 'rest', u: scale - 1, f: 'w', dash: true, t: '', st: '' }] }], braces: [{ id: 'br0', r: 0, a: 0, b: 1, t: Bt(t), st: '' }], scale };
+    const D2 = { rows: [{ id: 'r0', segs: parts(() => Bt(ev)) }], braces: [{ id: 'br0', r: 0, a: 0, b: n <= 12 ? n - 1 : 4, t: Bt(t), st: '' }], scale, unders: n <= 12 ? Array.from({ length: n }, (_, i) => ({ id: 'u' + i, r: 0, s: i, t: cnt(i), c: 'k' })) : [] };
+    const D3 = Object.assign(clone(D2), { note: { id: 'note', t: [[String(n), 'a'], [` part${n === 1 ? '' : 's'} of ${T(ev)}`, '']] } });
+    const steps = [{ say: `The whole is ${Yy(e(t))}. Each part is ${Oo(e(ev))}.`, D: D1 }];
+    if (n <= 12) steps.push({ say: `Count in ${ef ? te(ev) : nfmt(M.N.e)}s up to ${te(t)}: ${line()}.`, D: D2 });
+    steps.push({ say: `${n <= 12 && n > 1 ? line() + '. ' : ''}That is ${Ay(n)} ${pw && unitless && !ef ? (n === 1 ? ONES[num(ev)] || 'part' : pw) : n === 1 ? 'part' : 'parts'}. ${te(t)} ÷ ${te(ev)} = ${Ay(n)}.` + TK.EQ.end(`${n} × ${te(ev)} = ${te(t)}.`, `${B(n)} ${pw && unitless && !ef ? pw : 'parts of ' + e(ev)} make ${B(e(t))}.`), D: D3 });
+    return { steps, eq: done => TK.EQ.g(T(t)) + TK.EQ.op('/') + TK.EQ.g(T(ev)) + '<span class="eq-op">=</span>' + TK.EQ.a(String(n), done) };
+  }
+  function fsPlan(M) {
+    const { a, b, k, D, AA, m } = M, n = M.G, tv = `${a}/${b}`;
+    const cells = (dd, shade, col) => Array.from({ length: dd }, (_, i) => ({ id: `c${dd}_${i}`, u: 1, f: i < shade ? (col ? col(i) : 'o') : 'w', t: '', st: '' }));
+    const steps = [];
+    const D1 = { rows: [{ id: 'r0', segs: cells(b, a) }], note: { id: 'note', t: [[`${a} ${fname(b, a)} shaded`, '']] } };
+    steps.push({ say: `${Yy(tv)} is ${a} ${fname(b, a)}.`, D: D1 });
+    if (k > 1) steps.push({ say: `${a} ${fname(b, a)} will not share into ${n}. Split every ${fname(b, 1)} into ${k}: ${Yy(`${AA}/${D}`)}, ${AA} ${fname(D, AA)}.`, D: { rows: [{ id: 'r0', segs: cells(D, AA) }], note: { id: 'note', t: [[`${AA} ${fname(D, AA)} shaded`, '']] } } });
+    const grp = i => alt(Math.floor(i / m));
+    const brs = st => Array.from({ length: n }, (_, j) => ({ id: 'br' + j, r: 0, a: j * m, b: j * m + m - 1, t: st === 'a' ? M.ans : '?', st }));
+    const D2 = { rows: [{ id: 'r0', segs: cells(D, AA, grp) }], braces: brs('q'), note: { id: 'note', t: [[`${AA} ${fname(D, AA)} shared into ${n} equal groups`, '']] } };
+    const D3 = Object.assign(clone(D2), { braces: brs('a') });
+    steps.push({ say: `Share the ${AA} ${fname(D, AA)} into ${Yy(n)} equal groups.`, D: D2 });
+    steps.push({ say: `Each group gets ${Ay(`${m} ${fname(D, m)}`)}: ${esc(tv)} ÷ ${n} = ${Ay(esc(M.ans))}.` + TK.EQ.end(`${n} groups of ${m} ${fname(D, m)} make ${AA} ${fname(D, AA)}.`, `${B(a)} ${fname(b, a)} shared by ${B(n)} is ${B(m)} ${fname(D, m)}.`), D: D3 });
+    return { steps, eq: done => TK.EQ.g(tv) + TK.EQ.op('/') + TK.EQ.g(String(n)) + '<span class="eq-op">=</span>' + TK.EQ.a(M.ans, done) };
+  }
+  function demo(ctx, P) {
+    if (!ctx.start) return null;
+    const S0 = JSON.parse(ctx.start);
+    try { ctx._P = P; } catch (e) { /* the problem as read (tests) */ }
+    const M = modelOf(S0, P); if (!M) return null;
+    const X = texts(M);
+    const r = M.kind === 'pw' ? pwPlan(M, X) : M.kind === 'cmp' ? cmpPlan(M, X) : M.kind === 'tm' ? tmPlan(M, X) : M.kind === 'fs' ? fsPlan(M) : eqPlan(M, X);
+    if (!r || r.steps.length < 2 || r.steps.length > 6 || r.steps.some(s => /NaN|undefined/.test(s.say))) return null;
+    const plan = { steps: frameSteps(r.steps), M };
+    // Try it: the story with its numbers yellow until the ? is found, then the equation with the answer blue
+    plan.eq = done => {
+      const s = ctx.s || {}, tr = s.tr || {};
+      if (ctx.mode === 'try' && !s.all && !tr.done) return storyEq(ctx);
+      return r.eq(done || (ctx.mode === 'try' && (s.all || tr.done)));
+    };
+    return plan;
+  }
+  // the story in the equation strip (Try it): its numbers yellow, smaller words
+  // a problem with no story of its own: the page's words without the slide's header ("We Do", the lesson's title, stars)
+  function pageStory(t) {
+    let x = String(t || '').replace(/\s+/g, ' ').trim().replace(/^(?:I|We|You) ?Do\s*/, '').replace(/^Extra Practice\s*/i, '').replace(/^(?:[A-Z][A-Z][a-z]* it\s*›?\s*)+/, '');
+    const ttl = String((typeof document !== 'undefined' && document.title) || '').split(' · ')[0].trim();
+    if (ttl && x.toLowerCase().startsWith(ttl.toLowerCase())) x = x.slice(ttl.length);
+    // the picture's labels after the last sentence are not the story
+    x = x.replace(/^[\s★☆:]+/, '').trim(); const m = x.match(/^.*[.?!]/);
+    return m ? m[0] : x;
+  }
+  function storyEq(ctx) {
+    const s = ctx.s, st = s.story || pageStory(ctx._P && ctx._P.text);
+    if (!st) return '';
+    const h = esc(st.length > 150 ? st.slice(0, 147).replace(/\s+\S*$/, '') + ' …' : st).replace(/(\d[\d,]*(?:\.\d+)?(?:\s*\/\s*\d+)?)/g, '<span class="eq-g" style="padding:0 7px">$1</span>');
+    return `<span style="font-size:.8em;line-height:1.4;font-weight:700;text-align:center;display:block">${h}</span>`;
+  }
+
+  /* ---------------- Try it: 1 pick the bar, 2 drop the numbers, 3 tap the ? */
+  const KINDS = [['pw', 'Parts and whole'], ['cmp', 'Compare'], ['eq', 'Equal parts']];
+  const rightKind = M => !M ? null : M.kind === 'fs' ? 'eq' : M.kind === 'tm' ? 'cmp' : M.kind;
+  // the chips: the story's numbers (the model's given values in the order the story says them) and a "?"
+  function chipsOf(ctx) {
+    const s = ctx.s, M = ctx.dplan && ctx.dplan.M, X = M ? texts(M) : null;
+    let vals = [];
+    if (M) {
+      const ks = Object.keys(M.V).filter(k => k !== M.ask && !(M.kind === 'fs' && false));
+      vals = ks.map(k => ({ v: M.V[k], t: k === 'g' ? String(M.G) : k === 'n' ? String(M.V.n) : X.Bt(M.V[k]), k }));
+      const pos = c => { const i = M.text.search(new RegExp('(?<![\\d.,])' + String(c.v).replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/\//, '\\s*\\/\\s*') + '(?![\\d])')); return i < 0 ? 1e6 : i; };
+      vals.sort((a, b) => pos(a) - pos(b));
+    } else if (s.T) {
+      const X2 = texts({ unit: s.unit });
+      vals = s.T.items.filter(x => !x.q && x.v !== '' && x.v != null).map(x => ({ v: x.v, t: X2.Bt(x.v), k: x.k }));
+    } else (s.story.match(/\d[\d,]*(?:\.\d+)?(?:\/\d+)?/g) || []).slice(0, 4).forEach(t => vals.push({ v: num(t), t, k: null }));
+    const seen = new Set(); vals = vals.filter(c => { const k2 = key(c.v) + c.k; if (seen.has(k2)) return false; seen.add(k2); return true; });
+    return vals.slice(0, 6).map((c, i) => Object.assign(c, { i })).concat([{ v: '?', t: '?', k: 'q', i: vals.length > 6 ? 6 : vals.length }]);
+  }
+  // the boxes of the picked bar: pw parts p0.. and the whole w; cmp the longer bar b0, the shorter b1, the gap d; eq the
+  // whole t, one part e, the number of parts g
+  function slotsOf(ctx, kind, chips) {
+    const M = ctx.dplan && ctx.dplan.M;
+    if (kind === 'pw') { const n = M && M.kind === 'pw' ? Object.keys(M.V).filter(k => k[0] === 'p').length : clamp(chips.length - 1, 2, 6); return Array.from({ length: n }, (_, i) => 'p' + i).concat(['w']); }
+    if (kind === 'cmp') return M && M.kind === 'tm' ? ['b0', 'b1', 'n'] : ['b0', 'b1', 'd'];
+    return ['t', 'e', 'g'];
+  }
+  // what goes in each box (the plan's model): '?' on what we find
+  function wantOf(M, kind) {
+    if (!M || rightKind(M) !== kind) return null;
+    const W = {}, kv = k => M.ask === k ? '?' : k === 'g' ? M.G : M.V[k];
+    if (M.kind === 'pw') Object.keys(M.V).forEach(k => { W[k] = kv(k); });
+    else if (M.kind === 'cmp') { W.b0 = kv(M.big); W.b1 = kv(M.small); W.d = kv('d'); }
+    else if (M.kind === 'tm') { W.b0 = kv(M.big); W.b1 = kv(M.small); W.n = M.ask === 'n' ? '?' : M.n; }
+    else { W.t = kv('t'); W.e = kv('e'); W.g = kv('g'); }
+    return W;
+  }
+  const ROLE = { w: 'the whole', p: 'a part', b0: 'the longer bar', b1: 'the shorter bar', d: 'the difference', t: 'the whole', e: 'one part', g: 'how many parts', n: 'how many times' };
+  const roleOf = k => ROLE[k] || ROLE[k[0]];
+  // the placed chips against the model: [] when right, else the boxes that are wrong
+  function wrongs(M, kind, put, chips) {
+    const W = wantOf(M, kind); if (!W) return [];
+    const val = k => { const c = chips[put[k]]; return c ? (c.v === '?' ? '?' : key(c.v)) : null; };
+    if (kind === 'pw') {
+      const out = []; if (val('w') !== key(W.w)) out.push('w');
+      const want = Object.keys(W).filter(k => k[0] === 'p').map(k => key(W[k])), got = Object.keys(W).filter(k => k[0] === 'p');
+      const left = want.slice(); got.forEach(k => { const i = left.indexOf(val(k)); if (i >= 0) left.splice(i, 1); else out.push(k); });
+      return out;
+    }
+    return Object.keys(W).filter(k => val(k) !== key(W[k]));
+  }
+  function hintFor(M, kind) {
+    const rk = rightKind(M), name = (KINDS.find(x => x[0] === rk) || [])[1];
+    const why = M.kind === 'pw' ? (M.ask === 'w' ? 'The numbers join together to make a total.' : 'A part is taken away from the whole.')
+      : M.kind === 'cmp' ? 'The story compares two amounts: how much more or less?' : M.kind === 'tm' ? 'The story compares two amounts: how many times as much?'
+        : M.ask === 't' ? 'The story has equal groups: find the total.' : M.ask === 'g' ? 'How many equal parts make the whole?' : 'The whole is shared into equal parts.';
+    return `${why} Tap ${name}.` + (kind ? '' : '');
+  }
+  const STEP = ['', 'Step 1 of 3: pick the bar that fits the story.', 'Step 2 of 3: drag the numbers onto the bar.', 'Step 3 of 3: work out the ?. Then tap the ? to check.'];
+  // the picked bar's picture with its boxes (Try it), from the placed chips
+  function tryD(ctx, kind, chips, put, show) {
+    const M = ctx.dplan && ctx.dplan.M, sl = slotsOf(ctx, kind, chips), tr = ctx.s.tr, X = M ? texts(M) : null;
+    const sv = k => { const c = chips[put[k]]; return c ? c.t : null; };
+    const done = show && M, ansT = done ? (X ? ((M.kind === 'eq' && M.ask === 'g') || (M.kind === 'tm' && M.ask === 'n') ? String(M.ans) : X.Bt(M.ans)) : '') : null;
+    const fill = (o, k) => { o.slot = k; const v = sv(k); o.sv = v; if (done && v === '?') { o.sv = ansT; o.sst = 'a'; } return o; };
+    const numOf = k => { const c = chips[put[k]]; return c && c.v !== '?' ? num(c.v) : NaN; };
+    if (kind === 'pw') {
+      const ps = sl.filter(k => k[0] === 'p'), ns = ps.map(numOf), wn = numOf('w'), kn = ns.filter(x => fin(x) && x > 0);
+      const miss = fin(wn) && kn.length === ps.length - 1 ? wn - kn.reduce((a, x) => a + x, 0) : NaN;
+      const us = ns.map(x => fin(x) && x > 0 ? x : fin(miss) && miss > 0 ? miss : kn.length ? kn.reduce((a, x) => a + x, 0) / kn.length : 1);
+      return { rows: [{ id: 'r0', segs: ps.map((k, i) => fill({ id: 's' + i, u: us[i], f: alt(i) }, k)) }], braces: [fill({ id: 'br0', r: 0, a: 0, b: ps.length - 1 }, 'w')] };
+    }
+    if (kind === 'cmp' && M && M.kind === 'tm') {
+      // times as many: the long bar (n parts the size of the short one, once n is in its box) under a brace, the short bar
+      const g = numOf('n'), nn = Number.isInteger(g) && g >= 2 && g <= 12 ? g : 0, nm = [M.Lb || '', M.Ls || ''];
+      const big = nn ? Array.from({ length: nn }, (_, i) => ({ id: 's' + i, u: 1, f: i % 2 ? 'o' : 'g', t: '', st: '' })) : [{ id: 'sb', u: 3, f: 'o', t: '', st: '' }];
+      return { rows: [{ id: 'rs', name: nm[1], segs: [fill({ id: 'ss', u: 1, f: 'g' }, 'b1')] }, { id: 'rb', name: nm[0], segs: big }], braces: [fill({ id: 'br0', r: 1, a: 0, b: big.length - 1 }, 'b0')],
+        line: { r: 0, s: 0 }, note: fill({ id: 'note', t: [[' times as ' + asWord(M), '']] }, 'n'), scale: nn || 3 };
+    }
+    if (kind === 'cmp') {
+      const a = numOf('b0'), b = numOf('b1'), d = numOf('d');
+      let A = fin(a) ? a : fin(b) && fin(d) ? b + d : 10, Bv = fin(b) ? b : fin(a) && fin(d) ? a - d : 6;
+      if (!(A > Bv)) { A = 10; Bv = 6; }
+      const nm = M && M.kind === 'cmp' && M.Lb && M.Ls ? [M.Lb, M.Ls] : ['', ''];
+      return { rows: [{ id: 'rb', name: nm[0], segs: [fill({ id: 'sb', u: A, f: 'o' }, 'b0')] }, { id: 'rs', name: nm[1], segs: [fill({ id: 'ss', u: Bv, f: 'g' }, 'b1'), fill({ id: 'sd', u: A - Bv, f: 'w', dash: true }, 'd')] }], line: { r: 1, s: 0 } };
+    }
+    const g = numOf('g'), n = fin(g) && Number.isInteger(g) && g >= 1 ? g : sv('g') === '?' ? 0 : 4, sc = n === 0 ? 4 : n <= 12 ? n : 5.6;
+    const segs = n === 0 ? [fill({ id: 's0', u: 1, f: 'o' }, 'e'), { id: 'rest', u: 3, f: 'w', dash: true, t: '…', st: '' }]
+      : eqSegs(n, (i, u) => i === 0 ? fill({ id: 's0', u, f: 'o' }, 'e') : { id: 's' + i, u, f: alt(i), t: sv('e') && sv('e') !== '?' ? sv('e') : done && sv('e') === '?' ? ansT : '', st: '', tc: done && sv('e') === '?' ? 'a' : '' });
+    if (done && sv('e') === '?') segs.forEach(s2 => { if (s2.id !== 's0' && s2.t && s2.t !== '…') s2.st = 'A'; });
+    void sc;
+    return { rows: [{ id: 'r0', segs }], braces: [fill({ id: 'br0', r: 0, a: 0, b: segs.length - 1 }, 't')], note: fill({ id: 'note', t: [[' equal parts', '']] }, 'g'), scale: segs.reduce((a2, x) => a2 + x.u, 0) };
+  }
+  // the three picture buttons' small pictures
+  function cardPic(k, x, y, w, h) {
+    const r = (xx, yy, ww, hh, c) => `<rect x="${xx.toFixed(1)}" y="${yy.toFixed(1)}" width="${ww.toFixed(1)}" height="${hh.toFixed(1)}" rx="4" fill="${c === 'o' ? C.o : C.g}" stroke="${c === 'o' ? C.oe : C.ge}" stroke-width="3"/>`;
+    const bw = w * 0.8, x0 = x + (w - bw) / 2, bh = h * 0.26;
+    if (k === 'pw') return brace(x0, x0 + bw, y + h * 0.36) + r(x0, y + h * 0.42, bw * 0.6, bh, 'o') + r(x0 + bw * 0.6, y + h * 0.42, bw * 0.4, bh, 'g');
+    if (k === 'cmp') return r(x0, y + h * 0.2, bw, bh * 0.85, 'o') + r(x0, y + h * 0.2 + bh * 1.1, bw * 0.62, bh * 0.85, 'g');
+    return [0, 1, 2, 3].map(i => r(x0 + i * bw / 4, y + h * 0.36, bw / 4, bh, alt(i))).join('');
+  }
+  // a hint's words in at most 3 lines (the box is wide)
+  function wrapLines(t, max) {
+    const ws = String(t).split(' '), out = []; let cur = '';
+    ws.forEach(w => { if ((cur + ' ' + w).trim().length > max && cur) { out.push(cur); cur = w; } else cur = (cur + ' ' + w).trim(); });
+    if (cur) out.push(cur); return out.slice(0, 3);
+  }
+  function drawTry(ctx) {
+    const s = ctx.s, tr = s.tr, M = ctx.dplan && ctx.dplan.M, rm = ctx.room ? ctx.room() : { w: 0, h: 0 };
+    const H = clamp(Math.round(DW * (rm.w > 40 && rm.h > 40 ? rm.h / rm.w : 0.62)), 520, 1300);
+    const chips = chipsOf(ctx), all = !!s.all && !!M;
+    // Show answer: the model built and solved
+    const st = all ? 3 : tr.st, kind = all ? rightKind(M) : tr.pick, put = all ? solvedPut(M, chips) : tr.put, show = all || tr.done;
+    let g = `<rect class="bb-mat" x="6" y="2" width="${DW - 12}" height="${H - 4}" rx="18"/>`;
+    g += `<text x="${DW / 2}" y="46" font-size="32" font-weight="700" text-anchor="middle" dominant-baseline="middle" class="bb-tk" pointer-events="none">${esc(show ? (M ? 'Well done! The answer is blue.' : 'The bar is built.') : STEP[st])}</text>`;
+    const hint = all ? whyLine(M) : tr.hint || (st === 1 ? 'Read the story. Do parts join? Do two amounts compare? Are there equal parts?' : '');
+    const hl = hint ? wrapLines(hint, 56) : [], hh = hl.length ? 30 + hl.length * 38 : 0, chipY = H - hh - (hh ? 28 : 16) - 50;
+    if (st === 1) {
+      const cw = 290, ch = clamp(chipY - 210, 200, 330), gap = (DW - 3 * cw) / 4, cy = 90 + Math.max(0, (chipY - 140 - 90 - ch) / 2);
+      KINDS.forEach(([k, lab], i) => {
+        const x = gap + i * (cw + gap), on = tr.no === k ? ' no' : '';
+        g += `<g data-pick="${k}"><rect class="bb-card${on}" x="${x}" y="${cy}" width="${cw}" height="${ch}" rx="18"/>${cardPic(k, x, cy, cw, ch * 0.8)}` +
+          `<text x="${x + cw / 2}" y="${cy + ch - 34}" font-size="30" font-weight="700" text-anchor="middle" dominant-baseline="middle" class="bb-tk" pointer-events="none">${esc(lab)}</text></g>`;
+      });
+    } else if (kind) {
+      const bot = st === 2 ? chipY - 108 : H - hh - (hh ? 40 : 20);
+      const D = tryD(ctx, kind, chips, put, show), r = renderD(D, { x: 20, y: 76, w: DW - 40, h: bot - 76 }, { wait: !show && ctx.sel && ctx.sel.chip != null });
+      g += r.g;
+    }
+    // the chips: under the picture ("Drag the numbers onto the bar:"); used ones faded
+    if (st < 3) {
+      const used = new Set(Object.values(put || {})), cw = 130, gp = 26, tot = chips.length * cw + (chips.length - 1) * gp, x0 = (DW - tot) / 2;
+      g += `<text x="${DW / 2}" y="${chipY - 62}" font-size="26" text-anchor="middle" dominant-baseline="middle" class="bb-tm" pointer-events="none">${st === 1 ? 'The numbers in the story:' : 'Drag the numbers onto the bar:'}</text>`;
+      chips.forEach((c, i) => {
+        const x = x0 + i * (cw + gp), u = used.has(i), sel = ctx.sel && ctx.sel.chip === i;
+        g += `<g${st === 2 && !u ? ` data-chip="${i}"` : ''}><rect class="bb-chip${c.v === '?' ? ' qc' : ''}${u ? ' used' : ''}${sel ? ' sel' : ''}" x="${x.toFixed(1)}" y="${chipY - 34}" width="${cw}" height="76" rx="14"/>` +
+          W1.textSVG(x + cw / 2, chipY + 4, c.t, c.v === '?' ? 40 : W1.fitSize(c.t, cw - 8, 36), c.v === '?' ? 'bb-tq' : 'bb-tk') + '</g>';
+      });
+    }
+    if (hl.length) {
+      const y0 = H - hh - 18;
+      g += `<rect class="bb-hint" x="30" y="${y0}" width="${DW - 60}" height="${hh}" rx="14"/><rect class="bb-hintbar" x="30" y="${y0}" width="8" height="${hh}" rx="4"/>` +
+        `<text x="${DW / 2 + 10}" y="${y0 + 15}" font-size="30" font-weight="700" text-anchor="middle" class="bb-tk" pointer-events="none">${hl.map((l, i) => `<tspan x="${DW / 2 + 10}" dy="${i ? 38 : 34}">${esc(l)}</tspan>`).join('')}</text>`;
+    }
+    ctx.v.box.innerHTML = `<svg viewBox="0 0 ${DW} ${H}" xmlns="${NS}" role="img" aria-label="Bar model builder">${g}</svg>`;
+    ctx.minFs = 24; size(ctx, DW, H);
+  }
+  const whyLine = M => {
+    if (!M) return '';
+    const X = texts(M), te = X.te;
+    if (M.kind === 'pw') { const ps = Object.keys(M.V).filter(k => k[0] === 'p'); return M.ask === 'w' ? `${ps.map(k => te(M.V[k])).join(' + ')} = ${te(M.ans)}. The parts join to make the whole.` : `${te(M.V.w)} − ${ps.filter(k => k !== M.ask).map(k => te(M.V[k])).join(' − ')} = ${te(M.ans)}. Take the part away from the whole.`; }
+    if (M.kind === 'cmp') return M.ask === 'd' ? `${te(M.V[M.big])} − ${te(M.V[M.small])} = ${te(M.ans)}. The gap is the difference.` : M.ask === M.big ? `${te(M.V[M.small])} + ${te(M.V.d)} = ${te(M.ans)}. The longer bar is the shorter one and the gap.` : `${te(M.V[M.big])} − ${te(M.V.d)} = ${te(M.ans)}. The shorter bar is the longer one take away the gap.`;
+    if (M.kind === 'fs') return `${M.a}/${M.b} ÷ ${M.G} = ${M.ans}. Each group gets ${M.m} ${fname(M.D, M.m)}.`;
+    if (M.kind === 'tm') { const bg = te(M.N[M.big]), sm = te(M.N[M.small]); return M.ask === 'n' ? `${bg} ÷ ${sm} = ${M.n}. ${bg} is ${M.n} times ${sm}.` : M.ask === M.big ? `${M.n} × ${sm} = ${bg}. The long bar is ${M.n} short bars.` : `${bg} ÷ ${M.n} = ${sm}. The short bar is one of ${M.n} equal parts.`; }
+    return M.ask === 't' ? `${M.G} × ${te(M.V.e)} = ${te(M.ans)}. ${M.G} equal parts make the whole.` : M.ask === 'e' ? `${te(M.V.t)} ÷ ${M.G} = ${te(M.ans)}. Each equal part is ${te(M.ans)}.` : `${te(M.V.t)} ÷ ${te(M.V.e)} = ${M.G}. ${M.G} parts of ${te(M.V.e)} make the whole.`;
+  };
+  // the chips in their right boxes (Show answer)
+  function solvedPut(M, chips) {
+    const W = wantOf(M, rightKind(M)) || {}, put = {}, left = chips.map((c, i) => i);
+    Object.keys(W).forEach(k => { const j = left.find(i => (chips[i].v === '?' ? '?' : key(chips[i].v)) === key(W[k])); if (j != null) { put[k] = j; left.splice(left.indexOf(j), 1); } });
+    return put;
+  }
+  // where the boxes are now (drops): from the drawing
+  function slotAt(ctx, p) {
+    const els = [...ctx.v.box.querySelectorAll('[data-slot] rect')];
+    for (const el of els) { const b = el.getBBox(); if (p[0] >= b.x - 14 && p[0] <= b.x + b.width + 14 && p[1] >= b.y - 14 && p[1] <= b.y + b.height + 14) return el.parentNode.dataset.slot; }
+    // a drop on a part of the bar: that part's box
+    const segEl = document.elementFromPoint ? null : null; void segEl;
+    return null;
+  }
+  // a chip into a box (the box's old chip goes back); all boxes full: check against the plan
+  function place(ctx, ci, k) {
+    const s = ctx.s, tr = s.tr, M = ctx.dplan && ctx.dplan.M, chips = chipsOf(ctx);
+    return ctx.act(() => {
+      Object.keys(tr.put).forEach(x => { if (tr.put[x] === ci) delete tr.put[x]; });
+      tr.put[k] = ci; ctx.sel = null; tr.hint = '';
+      const sl = slotsOf(ctx, tr.pick, chips);
+      if (!sl.every(x => tr.put[x] != null)) return;
+      const bad = M ? wrongs(M, tr.pick, tr.put, chips) : [];
+      if (!bad.length) { tr.st = 3; tr.hint = M ? 'Say the answer first. Then tap the ? to see if you are right.' : 'Work out the ? together.'; return; }
+      // gentle: the first wrong box's number goes back, with a hint
+      const W = wantOf(M, tr.pick), k0 = bad[0], c = chips[tr.put[k0]];
+      const where = Object.keys(W).find(x => (c.v === '?' ? '?' : key(c.v)) === key(W[x]));
+      const ak = M.kind === 'cmp' || M.kind === 'tm' ? (M.ask === 'd' || M.ask === 'n' ? M.ask : M.ask === M.big ? 'b0' : 'b1') : M.kind === 'pw' ? (M.ask === 'w' ? 'w' : 'p') : M.ask;
+      tr.hint = c.v === '?' ? `The ? is what we want to find: ${roleOf(ak)}. Try again.`
+        : `${c.t} is ${where ? roleOf(where) : 'a number from the story'}, not ${roleOf(k0)}. Try again.`;
+      bad.forEach(x => { delete tr.put[x]; });
+    });
+  }
+  function pick(ctx, k) {
+    const s = ctx.s, tr = s.tr, M = ctx.dplan && ctx.dplan.M, rk = rightKind(M) || (s.T ? null : null);
+    return ctx.act(() => {
+      if (rk && k !== rk) { tr.no = k; tr.hint = `Look again. ${hintFor(M, k)}`; return; }
+      Object.assign(tr, { st: 2, pick: k, put: {}, hint: '', no: null, done: false });
+    });
+  }
+
   const def = {
     key: 'barbuilder', title: 'Bar model builder', icon: '▭', place: 'tab', kit: 'Bar', ctrlAt: 'under', headH: 0, winId: 'p-barbuilder', fluid: 'both',
-    noSide: true,       // the story (under the picture) needs the full width: the controls never go in a column beside it
+    demo,
     winW: (ctx, AW) => Math.min(AW, 1280),
     init,
     col0: () => ({}),
-    fix(ctx) { const s = ctx.s; s.bars = Array.isArray(s.bars) ? s.bars : []; },
-    // no readings under the picture (the room is the picture's): the answer shows in the problem's model and its equation
+    fix(ctx) { const s = ctx.s; s.tr = s.tr && typeof s.tr === 'object' ? s.tr : { st: 1, pick: null, put: {}, hint: '', done: false, no: null }; s.tr.put = s.tr.put || {}; },
     hasAnswer: ctx => !!(ctx.s.T && ctx.s.T.ans != null),
-    ansTxt(s) { const T = s.T, u = W1.unitWord(s.unit); return (typeof T.ans === 'number' ? vtxt(s, T.ans) : String(T.ans)) + (u && typeof T.ans === 'number' ? ' ' + u : ''); },
-    // what the model shows (tools_touch_test): the story's numbers, the students' bars, the problem's model on show, the answer
+    ansTxt(s) { const T = s.T, u = W1.unitWord(s.unit); return (typeof T.ans === 'number' ? texts({ unit: s.unit }).T(T.ans) : String(T.ans)) + (u && typeof T.ans === 'number' ? ' ' + u : ''); },
+    // what the model shows (tools_touch_test): the story's numbers, the chips on the bar, the answer once found
     shows(ctx) {
       const s = ctx.s, out = (s.story.match(/\d[\d,]*(?:\.\d+)?(?:\s+\d+\/\d+)?|\d+\/\d+/g) || []).slice();
-      const add = bs => bs.forEach(b => { if (b.label && b.label !== '?') out.push(b.label); b.segs.forEach(sg => { if (sg.v !== '' && !isQ(sg.v)) out.push(vtxt(s, sg.v)); }); [b.gap, b.brace].forEach(x => { if (x && x.v !== '' && !isQ(x.v)) out.push(vtxt(s, x.v)); }); });
-      add(s.bars);
-      if (s.T && (s.all || s.show >= 2)) add(modelBars(s));
-      if (s.T && s.T.ans != null && s.all) out.push(def.ansTxt(s));
-      return out;
+      chipsOf(ctx).forEach(c => { if (c.v !== '?') out.push(c.t); });
+      const M = ctx.dplan && ctx.dplan.M;
+      if (s.all || (s.tr && s.tr.done)) out.push(M ? texts(M).Bt(M.kind === 'eq' && M.ask === 'g' ? M.G : M.ans) : '', s.T && s.T.ans != null ? def.ansTxt(s) : '');
+      return out.filter(Boolean);
     },
     // a target value that is the problem's answer (and not one it gives) becomes the "?" (when the target has none)
     hideAnswer(cfg, A) {
@@ -257,297 +812,77 @@
       return Object.assign({}, cfg, { target: c });
     },
     controls(ctx) {
-      const s = ctx.s, P = picked(ctx), keep = () => { if (P) ctx.sel = { k: P.k }; }, out = [];
-      if (P && P.kind !== 'lab') {
-        const v = P.o.v, n = num(v), has = v !== '' && !isQ(v) && fin(n);
-        out.push({ t: 'step', k: 'val', label: P.kind === 'gap' ? 'Difference' : P.kind === 'brace' ? 'Total' : P.b.segs.length > 1 ? 'Part ' + (P.i + 1) : P.b.label && P.b.label !== '?' && P.b.label.length <= 8 ? P.b.label : 'Bar', val: has ? n : 0, html: has ? PA.fhtml(vtxt(s, v)) : isQ(v) ? '?' : '–', min: 0, max: 99999999,
-          inc: () => { keep(); def.setVal(s, P.b, P.kind, P.i, has ? round(n + 1, 6) : 1); },
-          dec: () => { keep(); if (!has) return false; def.setVal(s, P.b, P.kind, P.i, n - 1 > 1e-9 ? round(n - 1, 6) : ''); } });
-      }
-      if (P && P.kind === 'seg' && s.split) out.push({ t: 'step', k: 'parts', label: 'Parts', val: P.b.segs.length, min: 1, max: MAXS,
-        inc: () => { const r = def.resplit(s, P.b, P.i, 1); ctx.sel = { k: 'b' + P.b.id + 's' + Math.min(P.i, P.b.segs.length - 1) }; if (r === false) ctx.toast('Up to 12 parts'); return r; },
-        dec: () => { const r = def.resplit(s, P.b, P.i, -1); ctx.sel = { k: 'b' + P.b.id + 's' + Math.min(P.i, P.b.segs.length - 1) }; return r; } });
-      if (P && P.kind === 'lab') {
-        const opts = nameList(s).concat(['A', 'B']).concat(s.T && s.T.mode !== 'compare' && s.T.mode !== 'partwhole' ? ['?'] : []).filter((x, i, a) => a.indexOf(x) === i).slice(0, 7);
-        if (P.b.label && !opts.includes(P.b.label)) opts.push(P.b.label);
-        out.push({ t: 'seg', k: 'name', label: 'Name', val: P.b.label, opts: opts.map(x => [x, x === '?' ? '? parts' : esc(x)]), pick: v => { keep(); P.b.label = v; } });
-      }
-      // behind the gear
-      const B = P ? P.b : null, mx = Math.max(0, ...s.bars.map(total));
-      if (s.T) out.push({ t: 'btn', k: 'show', label: "Show the problem's model", ic: 'eye', on: s.show > 0, opt: true, run: () => { keep(); s.show = s.show > 0 ? 0 : 1; delete s.mv; } });
-      out.push({ t: 'btn', k: 'add', label: 'Add a bar', ic: 'plus', opt: true, dis: s.bars.length >= MAXB, why: 'Up to 5 bars', run: () => { const b = def.newBar(s); ctx.sel = { k: 'b' + b.id + 'l' }; } });
-      out.push({ t: 'btn', k: 'same', label: 'Add a bar the same size', ic: 'plus', opt: true, dis: !s.bars.length || s.bars.length >= MAXB, why: s.bars.length ? 'Up to 5 bars' : 'Add a first bar', run: () => { const l = B || s.bars[s.bars.length - 1], b = def.newBar(s); b.segs[0].w = total(l); def.fitGaps(s); ctx.sel = { k: 'b' + b.id + 'l' }; } });
-      out.push({ t: 'btn', k: 'brace', label: B && B.brace ? 'Take the brace away' : 'Add a brace for the total', ic: B && B.brace ? 'trash' : 'plus', opt: true, dis: !B, why: 'Tap a bar first', run: () => { def.brace(s, B); ctx.sel = B.brace ? { k: 'b' + B.id + 'r' } : { k: 'b' + B.id + 'l' }; } });
-      out.push({ t: 'btn', k: 'gap', label: B && B.gap ? 'Take the difference away' : 'Add the difference', ic: B && B.gap ? 'trash' : 'plus', opt: true, dis: !B || (!B.gap && total(B) >= mx - 1e-9), why: B ? 'This bar is the longest' : 'Tap a bar first',
-        run: () => { if (B.gap) { B.gap = null; delete s.col['b' + B.id + 'g']; ctx.sel = { k: 'b' + B.id + 'l' }; } else { B.gap = { v: '', w: mx - total(B) }; ctx.sel = { k: 'b' + B.id + 'g' }; } } });
-      out.push({ t: 'btn', k: 'blank', label: 'Clear this part', ic: 'none', opt: true, dis: !P || P.kind === 'lab' || P.o.v === '', why: 'Tap a part with a number or ? first', run: () => { keep(); P.o.v = ''; } });
-      out.push({ t: 'btn', k: 'del', label: 'Take this bar away', ic: 'trash', opt: true, dis: !B, why: 'Tap a bar first', run: () => { def.delBar(s, B); ctx.sel = null; } });
-      out.push({ t: 'btn', k: 'clear', label: 'Clear all bars', ic: 'trash', opt: true, dis: !s.bars.length, why: 'There are no bars', run: () => { s.bars = []; s.col = {}; s.chk = false; ctx.sel = null; } });
-      return out;
+      const tr = ctx.s.tr;
+      return [{ t: 'btn', k: 'again', label: 'Pick the bar again', ic: 'reset', opt: true, dis: tr.st === 1, why: 'This is step 1', run: () => { Object.assign(tr, { st: 1, pick: null, put: {}, hint: '', done: false, no: null }); ctx.sel = null; } }];
     },
-    // Show steps: the problem's model, one step at a time (the bars, the numbers, the ?, the equation); the last is the answer
-    // Show steps (Tim, 4 Dec): the problem's model one part a step, lit: the bars, then each number the story gives in its
-    // part (what we know so far), the ? on what we want to find, then the equation with the answer
-    steps(ctx) {
-      const s = ctx.s, T = s.T; if (!T) return [];
-      const n = T.bars[0].segs.length, sel = k => [`[data-mpart="${k}"] rect`, `[data-mpart="${k}"] path`];
-      const say1 = T.mode === 'compare' ? `Draw ${T.bars.length} bars. The bigger number has the longer bar.` : T.mode === 'partwhole' ? `Draw one bar for the whole, in ${n} parts.` : T.bars[0].label === '?' ? 'Draw one bar in equal parts.' : `Draw one bar in ${n} equal parts.`;
-      const known = [], qs = [];
-      T.bars.forEach(b => { const bid = 'mb' + b.id, nm = b.label && b.label !== '?' ? b.label + ': ' : '';
-        b.segs.forEach((sg, i) => { if (sg.v === '') return; (isQ(sg.v) ? qs : known).push({ k: bid + 's' + i, t: isQ(sg.v) ? (nm ? `${b.label}'s bar` : 'this part') : `${nm}${vtxt(s, sg.v)}` + (b.segs.length > 1 ? ' in this part' : ''), sh: (nm ? b.label + ' ' : '') + vtxt(s, sg.v) }); });
-        if (b.gap && b.gap.v !== '') (isQ(b.gap.v) ? qs : known).push({ k: bid + 'g', t: isQ(b.gap.v) ? 'the difference' : `The difference: ${vtxt(s, b.gap.v)}`, sh: `difference ${vtxt(s, b.gap.v)}` });
-        if (b.brace && b.brace.v !== '') (isQ(b.brace.v) ? qs : known).push({ k: bid + 'r', t: isQ(b.brace.v) ? 'the total' : `The total: ${vtxt(s, b.brace.v)}`, sh: `total ${vtxt(s, b.brace.v)}` }); });
-      const out = [{ say: say1, run: S => { S.show = 1; S.mv = []; }, hi: T.bars.map(b => `[data-mpart^="mb${b.id}s"] rect`) }];
-      const ks = known.slice(0, 6);
-      ks.forEach((x, i) => { const so = ks.slice(0, i + 1);
-        out.push({ say: `${x.t}.` + (i ? ` So far: ${so.map(y => y.sh).join(', ')}.` : ''), run: S => { S.show = 2; S.mv = so.map(y => y.k); }, hi: sel(x.k) }); });
-      const all = known.map(y => y.k), q = qs[0];
-      out.push({ say: q ? `The ? goes on ${q.t}. That is what we want to find.` : 'Put the ? on what we want to find.', run: S => { S.show = 3; S.mv = all; }, hi: q ? sel(q.k) : null });
-      const e = equation(s, true);
-      out.push({ say: e ? 'Work it out: ' + e.map(t => typeof t === 'object' ? t.t : t).join(' ') + '.' : 'Work out the ?.', run: S => { S.show = 4; S.mv = all; }, hi: q ? sel(q.k) : null });
-      return out;
-    },
-    note(ctx) {
-      const s = ctx.s; let h = storyHTML(s);
-      if (s.chk && s.T) {
-        const c = check(s);
-        h += '<span class="pa-chk">' + c.ok.map(o => `<span class="y">✓ ${esc(o)}</span>`).join('') + (c.ask ? `<span class="ask">${esc(c.ask)}</span>` : '<span class="y">It matches the problem.</span>') + '</span>';
-        if (c.full) { const e = equation(s, s.all); if (e) h += `<span class="pa-eqs">Equation: <b>${eqHTML(e)}</b></span>`; }
-      } else if (s.all || s.show >= STEPS) { const e = equation(s, s.all); if (e) h += `<span class="pa-eqs">Equation: <b>${eqHTML(e)}</b></span>`; }
-      return h;
-    },
-    summary: ctx => { const s = ctx.s, c = s.T ? check(s) : null; return { bars: s.bars.map(b => ({ label: b.label, parts: b.segs.map(sg => sg.v), gap: b.gap ? b.gap.v : null, brace: b.brace ? b.brace.v : null })), check: c, show: s.show, coloured: Object.keys(s.col).length, ink: s.ink.length }; },
-    // the drawing's height with bars bh tall (and the empty workspace grown by `more`)
-    height(s, bh, more) {
-      let y = layout(s.bars, Y0, bh).end + (s.bars.length ? 4 : 0);
-      if (!s.bars.length) y += (s.story ? 180 : 280) + more + 4;
-      y += 6 + 88 + 10;
-      const step = s.all ? 9 : s.show;
-      if (s.T && step > 0) y = layout(s.T.bars, y + 50).end + 16;
-      return y;
-    },
+    steps: () => [],
+    summary: ctx => { const s = ctx.s, tr = s.tr; return { st: tr.st, pick: tr.pick, put: Object.assign({}, tr.put), done: tr.done, hint: tr.hint, demo: !!s.dm, coloured: Object.keys(s.col || {}).length, ink: (s.ink || []).length }; },
     draw(ctx) {
-      const { s, v } = ctx, sel = ctx.sel || {};
-      // laid out for the room's shape (Tim, 4 Dec: the picture fills the tool area): the bars grow taller (or the empty
-      // workspace fills) into the height the room has over the 900-wide drawing
-      const rm = ctx.room ? ctx.room() : { w: 0, h: 0 }, Ht = rm.w > 40 && rm.h > 40 ? W * rm.h / rm.w : 0;
-      Object.defineProperty(s, '_bh', { value: BH, writable: true, configurable: true, enumerable: false });
-      let spare = Ht ? Ht - this.height(s, BH, 0) : 0;
-      if (spare > 0 && s.bars.length) s._bh = Math.round(Math.min(200, BH + spare / s.bars.length));
-      const L = lay(s);
-      let g = bars2svg(s, L, { sel, col: s.col, lit: ctx.lit || null });
-      let y = L.end + (s.bars.length ? 4 : 0);
-      // no bars yet: the empty workspace (a tap = a new bar)
-      if (!s.bars.length) { const h0 = (s.story ? 180 : 280) + Math.max(0, Math.floor(spare) - 2); g += `<g data-tray="bar"><rect class="pa-ti" x="6" y="${y}" width="${W - 12}" height="${h0}" rx="18" style="stroke:var(--line)"/><text x="${W / 2}" y="${y + h0 / 2}" font-size="32" text-anchor="middle" dominant-baseline="middle" class="pa-empty" pointer-events="none">Tap New bar${s.story ? ', or a name in the story' : ''}</text></g>`; y += h0 + 4; }
-      // the tray: a tap acts (a new bar, a brace for the picked bar, a ? on the picked part); a drag puts it where it drops
-      const ty = y + 6, TH = 88;
-      g += `<rect class="pa-trayb" x="6" y="${ty}" width="${W - 12}" height="${TH}" rx="16"/>`;
-      const qx = 512, qw = s.T ? 120 : W - 532;
-      g += `<g data-tray="bar"><rect class="pa-ti" x="20" y="${ty + 10}" width="230" height="${TH - 20}" rx="12"/>` + PA.label(135, ty + TH / 2, '＋ New bar', 34, 'pa-tt', 210) + '</g>';
-      g += `<g data-tray="brace"><rect class="pa-ti" x="266" y="${ty + 10}" width="230" height="${TH - 20}" rx="12"/><path class="pa-brace" d="M284 ${ty + 32} v8 Q284 ${ty + 46} 294 ${ty + 46} H322 Q332 ${ty + 46} 332 ${ty + 58} Q332 ${ty + 46} 342 ${ty + 46} H370 Q380 ${ty + 46} 380 ${ty + 40} v-8"/>` + PA.label(436, ty + TH / 2, 'Total', 34, 'pa-tt') + '</g>';
-      g += `<g data-tray="q"><rect class="qbox" x="${qx}" y="${ty + 10}" width="${qw}" height="${TH - 20}" rx="12"/>` + PA.label(qx + qw / 2, ty + TH / 2, '?', 50, 'qtxt') + '</g>';
-      if (s.T) g += `<g data-tray="chk"><rect class="pa-ti${s.chk ? ' on' : ''}" x="648" y="${ty + 10}" width="${W - 668}" height="${TH - 20}" rx="12"/>` + PA.label(648 + (W - 668) / 2, ty + TH / 2, '✓ Check', 34, 'pa-tt', W - 690) + '</g>';
-      y = ty + TH + 10;
-      // the problem's model, step by step (or all of it with Show answer)
-      const step = s.all ? 9 : s.show;
-      if (s.T && step > 0) {
-        const M = layout(s.T.bars, y + 50);
-        g += `<rect class="pa-modelbox" x="6" y="${y}" width="${W - 12}" height="${M.end - y + 10}" rx="16"/><text x="26" y="${y + 34}" font-size="26" font-weight="700" class="t-muted">The problem's model${s.all ? '' : ` (step ${Math.min(step, STEPS)} of ${STEPS})`}</text>`;
-        const Tb = modelBars(s);
-        g += bars2svg(s, Object.assign({}, M, { rows: M.rows.map((r, i) => Object.assign({}, r, { b: Tb[i] })) }), { pre: 'm', step, mv: s.all ? null : s.mv });
-        if (!s.all && step < STEPS) g += `<g data-next="1"><rect class="pa-next" x="${W - 240}" y="${y + 6}" width="220" height="60" rx="14"/>` + PA.label(W - 130, y + 36, 'Next step ▸', 28, 'pa-nextt') + '</g>';
-        y = M.end + 16;
+      const s = ctx.s;
+      // a tap in Show me leaves the steps: Try it starts at step 1
+      if (s.dm && !(ctx.stp && ctx.stp.demo)) delete s.dm;
+      if (s.dm) {
+        const rm = ctx.room ? ctx.room() : { w: 0, h: 0 }, H = clamp(Math.round(DW * (rm.w > 40 && rm.h > 40 ? rm.h / rm.w : 0.5)), 330, 1000);
+        ctx._dmH = H; const out = renderDemo(s.dm, H);
+        // the same picture is not drawn again (a glide in flight keeps going)
+        if (ctx._dmSvg !== out.svg || !ctx.svg()) { ctx.v.box.innerHTML = out.svg; ctx._dmSvg = out.svg; }
+        ctx.minFs = 24; size(ctx, DW, H); return;
       }
-      v.box.innerHTML = `<svg viewBox="0 0 ${W} ${y}" xmlns="${NS}" role="img" aria-label="Bar model builder">${g}</svg>`;
-      size(ctx, W, y);
+      ctx._dmSvg = null;
+      drawTry(ctx);
     },
-    parts: '[data-seg], [data-gap], [data-brace], [data-blab], [data-tray], [data-next]',
-    part(ctx, el) {
-      const c = el.closest && el.closest('.wyt [data-seg], .wyt [data-gap], .wyt [data-brace]'); if (!c) return null;
-      if (c.dataset.seg) { const [b, i] = c.dataset.seg.split('_'); return 'b' + b + 's' + i; }
-      return 'b' + (c.dataset.gap || c.dataset.brace) + (c.dataset.gap ? 'g' : 'r');
-    },
+    parts: '[data-pick], [data-chip], [data-slot]',
     partLabel(ctx, el) {
-      const d = el.dataset, s = ctx.s;
-      if (d.tray) return { bar: 'New bar', brace: 'Brace for the total of the picked bar', q: 'Question mark for the picked part', chk: 'Check my model' }[d.tray];
-      if (d.next) return 'Next step of the model';
-      const b = s.bars.find(x => x.id === +(d.seg || d.gap || d.brace || d.blab || '').split('_')[0]);
-      const nm = b && b.label ? b.label : 'Bar';
-      if (d.seg) return nm + ': part ' + (+d.seg.split('_')[1] + 1); if (d.gap) return nm + ': the difference'; if (d.brace) return nm + ': the total'; return nm + ': its name';
+      const d = el.dataset;
+      if (d.pick) return (KINDS.find(x => x[0] === d.pick) || [])[1] || 'A bar';
+      if (d.chip != null) { const c = chipsOf(ctx)[+d.chip]; return c ? `The number ${c.t}` : 'A number'; }
+      return 'A box on the bar: ' + roleOf(d.slot);
     },
-    getCol: (ctx, id) => ctx.s.col[id] || null,
-    setCol: (ctx, id, c) => { if (c) ctx.s.col[id] = c; else delete ctx.s.col[id]; },
-    bar: (s, id) => s.bars.find(b => b.id === id),
-    // the size a number gives a part; with no number the part keeps its size
-    setVal(s, b, kind, i, v) {
-      const n = num(v);
-      if (kind === 'seg') {
-        const old = b.segs[i].w; b.segs[i].v = v;
-        if (fin(n) && n > 0) {
-          // bars with no numbers yet keep their size next to this one (the first number sets the scale)
-          const f = n / old, bare = x => x !== b && !x.segs.some(sg => fin(num(sg.v))) && !(x.gap && fin(num(x.gap.v)));
-          if (!s.bars.some(x => x !== b && !bare(x)) && !b.segs.some((sg, j) => j !== i && fin(num(sg.v)))) s.bars.forEach(x => { if (bare(x)) { x.segs.forEach(sg => { sg.w *= f; }); if (x.gap) x.gap.w *= f; } });
-          if (b.eq) b.segs.forEach(sg => { sg.w = n; }); else b.segs[i].w = n; def.fitGaps(s);
-        }
-      }
-      else if (kind === 'gap') { b.gap.v = v; if (fin(n) && n > 0) b.gap.w = n; }
-      else b.brace.v = v;
-    },
-    // a difference reaches to the longest bar
-    fitGaps(s) { const mx = Math.max(0, ...s.bars.map(total)); s.bars.forEach(b => { if (b.gap) { const d = mx - total(b); if (d > 1e-9 && !fin(num(b.gap.v))) b.gap.w = d; } }); },
-    newBar(s, label, at) {
-      if (s.bars.length >= MAXB) return false;
-      const mx = Math.max(0, ...s.bars.map(total)), w = mx ? mx * 0.6 : 10, b = { id: s.nid++, label: label || '', segs: [{ v: '', w }], gap: null, brace: null };
-      s.bars.splice(at == null ? s.bars.length : clamp(at, 0, s.bars.length), 0, b); return b;
-    },
-    delBar(s, b) { const bid = b.id; s.bars = s.bars.filter(x => x !== b); Object.keys(s.col).forEach(k => { if (k.startsWith('b' + bid + 's') || k === 'b' + bid + 'g' || k === 'b' + bid + 'r') delete s.col[k]; }); },
-    brace(s, b) { if (b.brace) { b.brace = null; delete s.col['b' + b.id + 'r']; } else b.brace = { v: '' }; },
-    split(s, b, i, n) {
-      n = Math.min(n, MAXS - b.segs.length + 1); if (n < 2) return false;
-      const sg = b.segs[i], each = sg.w / n, nv = fin(num(sg.v)) ? round(num(sg.v) / n, 6) : '';
-      const pre = 'b' + b.id + 's', c = s.col[pre + i], col = {};
-      Object.keys(s.col).forEach(k => { const m = k.startsWith(pre) && k.slice(pre.length).match(/^(\d+)$/); if (!m) { col[k] = s.col[k]; return; } const j = +m[1]; if (j < i) col[k] = s.col[k]; else if (j > i) col[pre + (j + n - 1)] = s.col[k]; });
-      if (c) for (let j = 0; j < n; j++) col[pre + (i + j)] = c; s.col = col;
-      b.segs.splice(i, 1, ...Array.from({ length: n }, () => ({ v: nv, w: each })));
-      if (b.segs.length === n) b.eq = true;
-    },
-    // Parts + / −: a bar in one piece or in equal parts gets one equal part more / less (equal numbers stay: 4 groups of 25
-    // -> 5 groups of 25); a bar in unequal parts splits the picked part in 2, or joins it with the next one
-    resplit(s, b, i, d) {
-      const n = b.segs.length, pre = 'b' + b.id + 's';
-      if (d > 0 && n >= MAXS) return false;
-      if (d < 0 && n <= 1) return false;
-      if (d > 0 && n === 1) return def.split(s, b, 0, 2);
-      if (d > 0 && !b.eq) return def.split(s, b, i, 2);
-      if (b.eq) {
-        // the numbers in it all the same (4 groups of 25): each part keeps its size and number, the bar grows or shrinks;
-        // else the bar keeps its length and its parts lose their numbers (a "?" stays)
-        const m = n + d, vs = b.segs.map(sg => sg.v), ns = vs.filter(x => x !== '' && !isQ(x) && fin(num(x))), same = ns.length && ns.every(x => key(x) === key(ns[0]));
-        const T = total(b), w0 = b.segs[0].w;
-        b.segs = Array.from({ length: m }, (_, k) => { const x = k < n ? vs[k] : ''; return same ? { v: x, w: w0 } : { v: isQ(x) ? '?' : '', w: T / m }; });
-        b.eq = m > 1; Object.keys(s.col).forEach(k => { if (k.startsWith(pre)) delete s.col[k]; }); def.fitGaps(s); return;
-      }
-      const j = i < n - 1 ? i : i - 1, a = b.segs[j], c = b.segs[j + 1], ok = x => x !== '' && !isQ(x) && fin(num(x));
-      b.segs.splice(j, 2, { v: ok(a.v) && ok(c.v) ? round(num(a.v) + num(c.v), 6) : '', w: a.w + c.w });
-      const col = {}; Object.keys(s.col).forEach(k => { const m = k.startsWith(pre) && k.slice(pre.length).match(/^(\d+)$/); if (!m) { col[k] = s.col[k]; return; } const x = +m[1]; if (x <= j) col[k] = s.col[k]; else if (x > j + 1) col[pre + (x - 1)] = s.col[k]; }); s.col = col;
-    },
-    blank(s) { for (let j = s.bars.length - 1; j >= 0; j--) { const b = s.bars[j]; if (b.brace && b.brace.v === '') return { o: b.brace }; if (b.gap && b.gap.v === '') return { o: b.gap }; for (let i = b.segs.length - 1; i >= 0; i--) if (b.segs[i].v === '') return { o: b.segs[i] }; } return null; },
-    // a tap on the tray acts at once
-    trayTap(ctx, kind) {
-      const s = ctx.s, P = picked(ctx);
-      if (kind === 'bar') {
-        if (s.bars.length >= MAXB) return ctx.toast('Up to 5 bars');
-        ctx.act(() => { const b = def.newBar(s); ctx.sel = { k: 'b' + b.id + 'l' }; });
-        return ctx.toast(s.story ? 'A new bar: tap a name for it' : 'A new bar');
-      }
-      if (kind === 'chk') return ctx.act(() => { s.chk = !s.chk; if (P) ctx.sel = { k: P.k }; });
-      if (kind === 'brace') {
-        let B = P ? P.b : null; if (!B) for (let j = s.bars.length - 1; j >= 0 && !B; j--) if (!s.bars[j].brace) B = s.bars[j];
-        if (!B) return ctx.toast(s.bars.length ? 'Tap a bar first' : 'Add a bar first');
-        return ctx.act(() => { def.brace(s, B); ctx.sel = { k: 'b' + B.id + (B.brace ? 'r' : 'l') }; });
-      }
-      if (P && P.kind !== 'lab') return ctx.act(() => { P.o.v = isQ(P.o.v) ? '' : '?'; ctx.sel = { k: P.k }; });
-      const x = def.blank(s); if (!x) return ctx.toast(s.bars.length ? 'Tap a part first' : 'Add a bar first');
-      ctx.act(() => { x.o.v = '?'; });
-    },
-    // a tap acts at once (no pop-up): the tray adds; a part, the difference, the total or a name is picked (its controls
-    // under the picture); a picked thing tapped again is let go
+    getCol: (ctx, id) => (ctx.s.col || {})[id] || null,
+    setCol: (ctx, id, c) => { ctx.s.col = ctx.s.col || {}; if (c) ctx.s.col[id] = c; else delete ctx.s.col[id]; },
+    // a tap: a picture button picks the bar; a chip is picked (then a box takes it); a box with a chip gives it back;
+    // step 3: the ? box shows the answer
     tap(ctx, el) {
       TK.closePops();
-      const s = ctx.s, d = el.closest && el.closest('[data-seg], [data-gap], [data-brace], [data-blab], [data-tray], [data-next]'); if (!d) return;
-      const ds = d.dataset;
-      if (ds.next) return ctx.act(() => { s.show = Math.min(STEPS, s.show + 1); delete s.mv; });
-      if (ds.tray) return def.trayTap(ctx, ds.tray);
-      const k = ds.seg ? 'b' + ds.seg.replace('_', 's') : ds.gap ? 'b' + ds.gap + 'g' : ds.brace ? 'b' + ds.brace + 'r' : 'b' + ds.blab + 'l';
-      ctx.sel = ctx.sel && ctx.sel.k === k ? null : { k }; ctx.draw();
-    },
-    // what is under a drawing point: { bar, kind, i } (a row: the bar)
-    hit(s, p) {
-      const L = lay(s), inR = (r, m = 0) => r && p[0] >= r[0] - m && p[0] <= r[0] + r[2] + m && p[1] >= r[1] - m && p[1] <= r[1] + r[3] + m;
-      for (const r of L.rows) {
-        for (let i = 0; i < r.segs.length; i++) if (inR(r.segs[i])) return { b: r.b, kind: 'seg', i };
-        if (inR(r.gap)) return { b: r.b, kind: 'gap', i: 0 };
-        if (r.brace && inR([r.brace[0], r.brace[1], r.brace[2], r.brace[3]])) return { b: r.b, kind: 'brace', i: 0 };
-        if (p[1] >= r.y - 10 && p[1] <= r.y + r.h) return { b: r.b, kind: 'row', i: 0, at: L.rows.indexOf(r) };
+      const s = ctx.s, tr = s.tr, d = el && el.closest && el.closest('[data-pick], [data-chip], [data-slot]'); if (!d) return;
+      if (s.all) return;
+      if (d.dataset.pick) return tr.st === 1 ? pick(ctx, d.dataset.pick) : null;
+      if (d.dataset.chip != null) { const i = +d.dataset.chip; ctx.sel = ctx.sel && ctx.sel.chip === i ? null : { chip: i }; return ctx.draw(); }
+      const k = d.dataset.slot, chips = chipsOf(ctx);
+      if (tr.st === 3) {
+        const c = chips[tr.put[k]];
+        if (c && c.v === '?' && !tr.done) return ctx.act(() => { tr.done = true; tr.hint = whyLine(ctx.dplan && ctx.dplan.M) || 'The bar is built.'; });
+        return;
       }
-      return { b: null, kind: 'space', at: p[1] < Y0 ? 0 : L.rows.length, inWork: p[1] < L.end + 20 };
+      if (tr.st !== 2) return;
+      if (ctx.sel && ctx.sel.chip != null) return place(ctx, ctx.sel.chip, k);
+      if (tr.put[k] != null) return ctx.act(() => { delete tr.put[k]; tr.hint = ''; });
+      ctx.toast('Drag a number here, or tap a number first');
     },
     mount(ctx) {
-      const s0 = () => ctx.s;
-      // the story: a name makes (or finds, or names the picked) bar; a number goes into the picked part
-      ctx.v.note.addEventListener('click', e => {
-        const s = s0(), b = e.target.closest('button'); if (!b) return;
-        const P = picked(ctx);
-        if (b.dataset.name) {
-          const nm = b.dataset.name;
-          if (P && P.kind === 'lab') { ctx.act(() => { P.b.label = nm; ctx.sel = { k: P.k }; }); return ctx.toast(`The bar is ${nm}`); }
-          const f = s.bars.find(x => x.label === nm);
-          if (f) { ctx.sel = { k: 'b' + f.id + 'l' }; ctx.draw(); return ctx.toast(`${nm} has a bar`); }
-          const free = s.bars.find(x => !x.label);
-          if (!free && s.bars.length >= MAXB) return ctx.toast('Up to 5 bars');
-          ctx.act(() => { const x = free || def.newBar(s, nm); x.label = nm; ctx.sel = null; });
-          return ctx.toast(free ? `The bar is ${nm}` : `A bar for ${nm}`);
-        }
-        if (b.dataset.sn) {
-          const v = round(num(b.dataset.sn), 6);
-          if (P && P.kind !== 'lab') { ctx.act(() => { def.setVal(s, P.b, P.kind, P.i, v); ctx.sel = { k: P.k }; }); return ctx.toast(`${b.dataset.sn} is in the model`); }
-          const lit = new Set(); s.bars.forEach(x => { x.segs.forEach((sg, i) => { if (key(sg.v) === key(v)) lit.add('b' + x.id + 's' + i); }); if (x.gap && key(x.gap.v) === key(v)) lit.add('b' + x.id + 'g'); });
-          ctx.lit = lit; ctx.draw(); setTimeout(() => { ctx.lit = null; ctx.draw(); }, 1600);
-          return ctx.toast(lit.size ? `${b.dataset.sn} is lit up in the model` : `Tap a part, then tap ${b.dataset.sn} to put it in`);
-        }
-      });
-      // stretch a bar by its right end (equal parts stay equal)
-      PA.drag(ctx, '[data-end]', {
-        start: el => { const s = s0(), b = def.bar(s, +el.dataset.end); if (!b) return null; const L = lay(s); return { b, u: L.u, x0: L.rows.find(r => r.b === b).end, t0: total(b), saved: false }; },
-        move: (st, p) => {
-          const s = s0(), b = def.bar(s, st.b.id); if (!b) return;
-          let t = Math.max(st.t0 * 0.08, st.t0 + (p[0] - st.x0) / st.u);
-          const unit = s.scale || 10 ** Math.floor(Math.log10(Math.max(st.t0, 1e-6)) - 1); t = Math.max(unit, Math.round(t / unit) * unit);
-          if (!st.saved) { ctx.save(); st.saved = true; }
-          if (b.eq || b.segs.length === 1) b.segs.forEach(sg => { sg.w = t / b.segs.length; });
-          else { const rest = total(b) - b.segs[b.segs.length - 1].w; b.segs[b.segs.length - 1].w = Math.max(unit, t - rest); }
-          def.fitGaps(s); ctx.draw();
-        },
-        end: () => ctx.draw(),
-      });
-      // drag from the tray: a new bar, a brace onto a bar, a "?" onto a part
       W1.gestures(ctx, {
         noRing: () => true,
-        grab: el => { const t = el.closest && el.closest('[data-tray]:not([data-tray="chk"])'); return t ? t.dataset.tray : null; },
-        over: (ref, p) => {
-          const h = def.hit(s0(), p);
-          if (ref === 'bar') return { text: s0().bars.length >= MAXB ? 'Up to 5 bars' : 'A new bar', go: s0().bars.length < MAXB && (h.kind !== 'space' || h.inWork) };
-          if (ref === 'brace') return { text: h.b ? 'Total of ' + (h.b.label || 'this bar') : 'Onto a bar', go: !!h.b && !h.b.brace };
-          return { text: h.kind === 'seg' || h.kind === 'gap' || h.kind === 'brace' ? '? here' : 'Onto a part', go: ['seg', 'gap', 'brace'].includes(h.kind) };
-        },
-        drop: (ref, p) => {
-          const s = s0(), h = def.hit(s, p);
-          if (ref === 'bar') return ctx.act(() => { if (h.kind === 'space' && !h.inWork) return false; if (!def.newBar(s, '', h.kind === 'space' ? h.at : h.at != null ? h.at + 1 : s.bars.indexOf(h.b) + 1)) return false; });
-          if (ref === 'brace') return ctx.act(() => { if (!h.b || h.b.brace) return false; h.b.brace = { v: '' }; });
-          return ctx.act(() => { if (h.kind === 'seg') h.b.segs[h.i].v = '?'; else if (h.kind === 'gap') h.b.gap.v = '?'; else if (h.kind === 'brace') h.b.brace.v = '?'; else return false; });
-        },
+        // the ref is 'c<i>' (chip 0 is a ref too)
+        grab: el => { const c = el.closest && el.closest('[data-chip]'); return c && ctx.s.tr.st === 2 && !ctx.s.all ? 'c' + c.dataset.chip : null; },
+        over: (ref, p) => { const c = chipsOf(ctx)[+ref.slice(1)], k = slotAt(ctx, p); return { text: c ? c.t + (k ? ' → ' + roleOf(k) : '') : '', go: !!k }; },
+        drop: (ref, p) => { const k = slotAt(ctx, p); if (k) return place(ctx, +ref.slice(1), k); ctx.draw(); },
       });
     },
-    trayC(ctx, k) { return elC(ctx, `[data-tray="${k}"]`); },
-    segC(ctx, j, i) { const s = ctx.s, L = lay(s), r = L.rows[clamp(j, 0, L.rows.length - 1)]; if (!r) return null; const q = r.segs[clamp(i, 0, r.segs.length - 1)]; return P2S(ctx, q[0] + q[2] / 2, q[1] + q[3] / 2); },
-    endC(ctx, j) { const s = ctx.s, L = lay(s), r = L.rows[clamp(j, 0, L.rows.length - 1)]; return r ? P2S(ctx, r.end, r.y + r.bh / 2) : null; },
+    chipC(ctx, i) { return elC(ctx, `[data-chip="${i}"] rect`); },
+    // where each chip goes in the plan's bar ({ box: chip }; tests and help)
+    tryWant: ctx => { const M = ctx.dplan && ctx.dplan.M; return M ? solvedPut(M, chipsOf(ctx)) : null; },
+    chips: ctx => chipsOf(ctx).map(c => c.t),
     help: [
-      { demo: 'tap', say: 'Tap New bar in the tray, or drag it up. Or tap a name in the story.', show: ctx => ({ tap: true, pts: [def.trayC(ctx, 'bar') || elC(ctx, '.wy-f button')] }) },
-      { demo: 'drag', say: 'Drag the right end of a bar to make it longer or shorter.', show: ctx => { const a = def.endC(ctx, 0) || def.trayC(ctx, 'bar'); return { pts: [a, [a[0] + 60, a[1]], [a[0] + 110, a[1]]] }; } },
-      { demo: 'tap', say: 'Tap a part, then tap a number in the story to put it in. Or use − and + under the picture.', show: ctx => ({ tap: true, pts: [def.segC(ctx, 0, 0) || def.trayC(ctx, 'bar')] }) },
-      { demo: 'split', say: 'Tap a part, then Parts + to split the bar into equal parts.', show: ctx => ({ tap: true, pts: [elC(ctx, '[data-cc="parts"][data-cd="1"]') || def.segC(ctx, 0, 0) || def.trayC(ctx, 'bar')] }) },
-      { demo: 'tap', say: 'Tap a part, then tap the ? in the tray to show what we want to find. Total puts a brace under the bar.', show: ctx => ({ tap: true, pts: [def.trayC(ctx, 'q')] }) },
-      { demo: 'tap', say: 'Tap Check in the tray. It ticks what matches and asks you one question.', show: ctx => ({ tap: true, pts: [def.trayC(ctx, 'chk') || def.trayC(ctx, 'bar')] }) },
+      { demo: 'tap', say: 'Step 1: tap the bar that fits the story.', show: ctx => ({ tap: true, pts: [elC(ctx, '[data-pick="pw"] rect') || elC(ctx, '.wy-f button')] }) },
+      { demo: 'drag', say: 'Step 2: drag each number onto a box on the bar. Or tap a number, then tap a box.', show: ctx => { const a = def.chipC(ctx, 0) || elC(ctx, '.wy-f button'); return { pts: [a, [a[0], a[1] - 60], [a[0], a[1] - 120]] }; } },
+      { demo: 'tap', say: 'Step 3: work out the ?. Then tap it to check: the answer shows in blue.', show: ctx => ({ tap: true, pts: [elC(ctx, '[data-slot] rect') || elC(ctx, '.wy-f button')] }) },
     ],
-    tips: ['Read the story twice: "Who is in it? Who has more?" Tap the names to make the bars, then size them before any numbers.',
+    tips: ['Read the story twice: "Do parts join? Do two amounts compare? Are there equal parts?" Then pick the bar.',
       'Keyword traps: "more" does not always mean add. The longer bar shows who has more.',
-      'Use Check, not a red cross: it asks one question about the first difference. The gear shows the problem\'s model under the class\'s one.',
-      'Two-step problems: build the first step, check it, then add a bar for the second step.'],
-    coach: [
-      { at: ctx => { const r = (ctx.win || ctx.root).querySelector('[data-tray="bar"] rect'); return r ? r.getBoundingClientRect() : null; }, say: 'Tap New bar, or tap a name in the story.', side: 'above' },
-      { at: ctx => { const r = (ctx.win || ctx.root).querySelector('[data-tray="q"] rect'); return r ? r.getBoundingClientRect() : null; }, say: 'Tap a part, then tap the ? to put it there.', side: 'above' },
-      HELPBTN],
-    check, equation, target, layout, init,
+      'A wrong box sends the number back with a hint: ask the class where it goes.',
+      'Show me builds the bar one step at a time; the answer is blue at the end.'],
+    coach: [HELPBTN],
+    target, modelOf, init,
   };
   TK.define(def);
 })();
