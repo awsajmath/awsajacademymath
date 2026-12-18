@@ -32,6 +32,18 @@ def wording(t, text, answer="", pic=(), P=None):
         if n == 3:
             Q["nch"] = 3
         Q["key"] = cs.size_key(text[:m.start()]) or (P or {}).get("key")
+    if t == "fractions_addsub" and "op" not in (P or {}):
+        # the sum is in the picture ("3 1 4 − 1 1 2 =" is 3 1/4 − 1 1/2): its sign, mixed numbers and denominators
+        f = re.match(r"^(?:(\d+) )?(\d+) (\d+) ([+−]) (?:(\d+) )?(\d+) (\d+) =", _pic_text(pic))
+        if f:
+            a, b = int(f.group(3)), int(f.group(7))
+            Q.update(op=f.group(4), mix=1 if (f.group(1) or f.group(5)) else 0,
+                     rel="same" if a == b else "tenhund" if {a, b} == {10, 100} else "related" if max(a, b) % min(a, b) == 0 else "any")
+    if t == "fractions_equiv":
+        # a unit fraction (1/4 = ?/16) or not (3/4 = ?/16): the tier field unit, so Same keeps the lesson's kind
+        f = re.search(r"(?<![\d/])(\d+)/(\d+) = (?:\?|\d+)/", text) or re.match(r"^(?:× × )?(\d+) (\d+) (?:= \d+|\d+ =)$", _pic_text(pic))
+        if f:
+            Q["unit"] = 1 if f.group(1) == "1" else 0
     if t == "fractions_times_whole":
         s = text + " " + _pic_text(pic)
         f = re.search(r"(\d+) × (\d+) (\d+)/(\d+)|(\d+) (\d+)/(\d+) × (\d+)|(\d+) × (\d+)/(\d+)|(\d+)/(\d+) × (\d+)", s)
