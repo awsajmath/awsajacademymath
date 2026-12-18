@@ -4539,7 +4539,7 @@
   function words(el) {
     const c = el.cloneNode(true); c.querySelectorAll('.ps-layer, .cpa-pill, .cpa-chips, .answer, .kd, .bar, .badge, button, svg, .pm, style, script').forEach(x => x.remove());
     c.querySelectorAll('.sfrac').forEach(f => { const n = f.querySelector('.fn'), d = f.querySelector('.fd'); if (n && d) f.textContent = ` ${n.textContent.trim()}/${d.textContent.trim()} `; });   // 3/8, not 38
-    c.querySelectorAll('div, p, br, li, .jbox').forEach(x => x.after(' '));
+    c.querySelectorAll('div, p, br, li, .jbox, .sch, .spick').forEach(x => x.after(' '));   // choice chips sit side by side with no space: "heavier lighter", not "heavierlighter"
     return c.textContent.replace(/\s+/g, ' ').trim();
   }
   const nb = t => t.replace(/(\d) (?=[a-z])/g, '$1\u00a0').replace(/([ \u00a0])(to|from|the|back) (?=\d)/g, '$1$2\u00a0').replace(/(\d)\s(?=\d+\.$)/, '$1\u00a0');
