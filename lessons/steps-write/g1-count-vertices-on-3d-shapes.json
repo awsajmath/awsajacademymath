@@ -45,5 +45,20 @@
   ],
   "answer": "5 tens and 2 ones is 52.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "warm-1": {
+  "goal": "We find: how many sides the hexagon has.",
+  "steps": [
+   "Put a finger on one side. Mark the start.",
+   "Number each side as you count it.",
+   "Count each side once: 1, 2, 3, 4, 5, 6.",
+   "So the hexagon has 6 sides."
+  ],
+  "why": "Each straight side is counted once, and the hexagon has 6.",
+  "say": [
+   "Count each side once.",
+   "The hexagon has 6 sides."
+  ],
+  "answer": "The hexagon has 6 sides."
  }
 }

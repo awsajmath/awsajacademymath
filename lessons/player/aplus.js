@@ -749,7 +749,7 @@
           s.innerHTML = card.innerHTML; card.replaceWith(s);
           s.querySelectorAll('.gstool').forEach(el => { try { P.bestFill(el); } catch (e) { } });
           s.querySelectorAll('.gtools').forEach(gt => { let list = []; try { list = JSON.parse(gt.dataset.tools || '[]'); } catch (e) { }
-            gt.innerHTML = '<span class="gtl">Tools:</span>'; list.forEach(cfg => { const t = TOOLS[cfg.k], b = h('button', 'gtb'); b.type = 'button'; b.textContent = cfg.label || (t ? t[0] : cfg.k);
+            gt.innerHTML = '<span class="gtl">Tools:</span>'; list.forEach(c0 => { const sw = window.AwsajPlayer && window.AwsajPlayer.toolSwap, cfg = sw ? sw(c0) : c0, t = TOOLS[cfg.k], b = h('button', 'gtb'); b.type = 'button'; b.textContent = cfg.label || (t ? t[0] : cfg.k);
               if (t) b.onclick = () => openTool(cfg); else { b.disabled = true; b.title = 'Coming soon'; } gt.appendChild(b); }); });
         }
         box.appendChild(c);

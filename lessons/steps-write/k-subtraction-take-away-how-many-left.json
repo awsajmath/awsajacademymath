@@ -28,5 +28,21 @@
    "There are 9 counters."
   ],
   "answer": "There are 9 counters."
+ },
+ "warm-3": {
+  "goal": "We find: the other part when the whole is 9 and one part is 5.",
+  "steps": [
+   "Point to the whole: 9. Point to the part: 5.",
+   "Start at 5. Count on to 9: 6, 7, 8, 9.",
+   "That is 4.",
+   "So the other part is 4."
+  ],
+  "why": "5 and 4 make 9.",
+  "say": [
+   "The whole is 9.",
+   "One part is 5.",
+   "The other part is 4."
+  ],
+  "answer": "The other part is 4."
  }
 }

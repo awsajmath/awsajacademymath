@@ -42,5 +42,21 @@
    "the greater number is longer."
   ],
   "answer": "12 cm is longer than 9 cm."
+ },
+ "pre-2": {
+  "goal": "We find: the whole is 20, one part is 12. What is the other part?",
+  "steps": [
+   "The whole is 20. One part is 12.",
+   "Count on from 12 to 20: 13, 14, 15, 16, 17, 18, 19, 20.",
+   "That is 8.",
+   "So the other part is 8."
+  ],
+  "why": "12 and 8 make 20. Check: 20 − 12 = 8.",
+  "say": [
+   "The whole is 20.",
+   "One part is 12.",
+   "12 and 8 make 20."
+  ],
+  "answer": "The other part is 8."
  }
 }

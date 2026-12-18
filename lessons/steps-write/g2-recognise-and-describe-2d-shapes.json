@@ -309,6 +309,21 @@
   "answer": "I drew a closed shape with 4 straight sides that are not all equal: a quadrilateral, not a square.",
   "note": "Key and guide say not a square means sides not all equal; a rhombus with no right angles (4 equal sides) is also a quadrilateral that is not a square, so accept it too."
  },
+ "warm-2": {
+  "goal": "We decide: is 1 half shaded?",
+  "steps": [
+   "Count all the equal parts: 2. They are halves.",
+   "Count the shaded parts: 1.",
+   "So yes, 1 half (1/2) is shaded. Circle Yes."
+  ],
+  "why": "1 of 2 equal parts is shaded, and that is 1 half.",
+  "say": [
+   "2 equal parts are halves.",
+   "1 part is shaded.",
+   "Yes, 1 half is shaded."
+  ],
+  "answer": "Yes, 1 half is shaded."
+ },
  "warm-0": {
   "goal": "We find: 6 × 2 = ?",
   "steps": [

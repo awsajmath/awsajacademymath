@@ -162,7 +162,7 @@
   "steps": [
    "4 + 6 = 10.",
    "14 is 10 more than 4.",
-   "So the whole is 10 more than 10: 20.",
+   "Then the whole is 10 more than 10: 20.",
    "So 14 + 6 = 20."
   ],
   "why": "4 and 6 make 10, so 14 and 6 make 20.",
@@ -212,7 +212,7 @@
   "steps": [
    "Count 16 red and 4 yellow.",
    "Both ten frames are full. That is 20.",
-   "Swap the parts. The whole stays 20.",
+   "Switch the parts. The whole stays 20.",
    "So 16 + 4 = 20 and 4 + 16 = 20."
   ],
   "why": "16 and 4 fill 2 ten frames. The order does not change the whole.",

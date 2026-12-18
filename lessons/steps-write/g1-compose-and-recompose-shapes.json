@@ -62,5 +62,70 @@
    "4 tens and 7 ones is 47."
   ],
   "answer": "4 tens and 7 ones is 47."
+ },
+ "ido-0": {
+  "goal": "We find: the shape the 2 half circles make.",
+  "steps": [
+   "Look at the 2 half circles. Each has 1 straight side.",
+   "Join the 2 straight sides. No gaps.",
+   "2 halves make 1 whole circle.",
+   "So circle the circle."
+  ],
+  "why": "The 2 straight sides are the same length, so the 2 half circles join with no gap to make a circle.",
+  "say": [
+   "Join the straight sides.",
+   "2 halves make 1 whole.",
+   "It is a circle."
+  ],
+  "answer": "The 2 half circles make a circle."
+ },
+ "youdo-3": {
+  "goal": "We find: the shape the 2 quarter circles make.",
+  "steps": [
+   "Join the 2 quarter circles on a straight side.",
+   "Trace round the outside: 1 straight side and 1 curve.",
+   "2 fourths (quarters) of a circle make 1 half.",
+   "So circle the half circle."
+  ],
+  "why": "The new shape has 1 straight side and 1 curve, so it is a half circle.",
+  "say": [
+   "Join the straight sides.",
+   "2 quarters make 1 half.",
+   "It is a half circle."
+  ],
+  "answer": "The 2 quarter circles make a half circle."
+ },
+ "youdo-4": {
+  "goal": "We find: lines that show 1 half circle and 2 quarter circles.",
+  "steps": [
+   "Draw 1 line across the middle. Check: 2 equal parts.",
+   "Leave the top half.",
+   "In the bottom half, draw 1 line from the center down to the edge.",
+   "The bottom half is now 2 fourths (quarters).",
+   "So the circle shows 1 half circle and 2 quarter circles."
+  ],
+  "why": "2 quarter circles make 1 half circle, so 1 half and 2 quarters fill the circle.",
+  "say": [
+   "1 line makes 2 halves.",
+   "Split 1 half again.",
+   "1 half and 2 quarters."
+  ],
+  "answer": "1 line across the middle, then 1 line from the center down to the edge: 1 half circle and 2 quarter circles."
+ },
+ "youdo-5": {
+  "goal": "We find: 1 line that shows 2 half circles.",
+  "steps": [
+   "Find a dashed line that goes all the way across.",
+   "Trace that 1 line through the center.",
+   "Check: 2 equal parts, the same size.",
+   "So 1 line across the middle makes 2 half circles."
+  ],
+  "why": "1 line through the center cuts the circle into 2 equal parts, and each part is a half circle.",
+  "say": [
+   "1 line through the center.",
+   "2 equal parts.",
+   "2 half circles."
+  ],
+  "answer": "1 line across the middle (or from top to bottom) makes 2 half circles."
  }
 }

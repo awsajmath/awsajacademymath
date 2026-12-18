@@ -45,5 +45,20 @@
    "10 and 3 is 13."
   ],
   "answer": "8 + 5 = 13."
+ },
+ "warm-1": {
+  "goal": "We decide: is this shape a triangle?",
+  "steps": [
+   "Number each side as you count it: 1, 2, 3.",
+   "Count the corners (vertices): 3.",
+   "So yes, it is a triangle."
+  ],
+  "why": "It has 3 straight sides and 3 corners, so it is a triangle.",
+  "say": [
+   "A triangle has 3 straight sides.",
+   "It has 3 corners.",
+   "Yes, it is a triangle."
+  ],
+  "answer": "Yes, it is a triangle."
  }
 }

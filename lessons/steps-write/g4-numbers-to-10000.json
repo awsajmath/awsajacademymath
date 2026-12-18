@@ -1,4 +1,19 @@
 {
+ "warm-3": {
+  "goal": "We find: what fraction is shaded.",
+  "steps": [
+   "Count all the equal parts: 4. That is the denominator.",
+   "Count the shaded parts: 3. That is the numerator.",
+   "So 3/4 is shaded."
+  ],
+  "why": "3 of the 4 equal parts are shaded, so it is 3/4.",
+  "say": [
+   "Denominator: all the equal parts.",
+   "Numerator: the shaded parts.",
+   "It is 3 fourths."
+  ],
+  "answer": "3/4 is shaded."
+ },
  "warm-0": {
   "goal": "We find: 7 × 3 = ?",
   "steps": [

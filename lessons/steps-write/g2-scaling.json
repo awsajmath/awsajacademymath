@@ -1,4 +1,19 @@
 {
+ "pre-2": {
+  "goal": "We find: how many equal parts the bar has.",
+  "steps": [
+   "Touch each part of the bar.",
+   "Write a number in each part as you count: 1, 2, 3.",
+   "So the bar has 3 equal parts."
+  ],
+  "why": "The bar is split into 3 parts of the same size.",
+  "say": [
+   "Touch each part.",
+   "Count: 1, 2, 3.",
+   "There are 3 equal parts."
+  ],
+  "answer": "The bar has 3 equal parts."
+ },
  "warm-0": {
   "goal": "We find: 5 × 3 = ?",
   "steps": [

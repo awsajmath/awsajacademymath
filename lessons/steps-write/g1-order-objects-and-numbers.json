@@ -13,5 +13,21 @@
    "2 tens and 6 ones is 26."
   ],
   "answer": "2 tens and 6 ones is 26."
+ },
+ "warm-1": {
+  "goal": "We find: how much is shaded.",
+  "steps": [
+   "Count the equal parts: 4.",
+   "Put a check on each shaded part. Count the checks: 1.",
+   "1 of 4 equal parts is 1 fourth.",
+   "So 1 fourth (quarter) is shaded."
+  ],
+  "why": "1 of the 4 equal parts is shaded, so it is 1 fourth.",
+  "say": [
+   "There are 4 equal parts.",
+   "1 part is shaded.",
+   "1 fourth is shaded."
+  ],
+  "answer": "1 fourth (quarter) is shaded."
  }
 }

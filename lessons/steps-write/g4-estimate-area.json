@@ -1,4 +1,20 @@
 {
+ "youdo-5": {
+  "goal": "We decide: True or False for each sentence.",
+  "steps": [
+   "2 half squares make 1 whole square: True.",
+   "Every square the shape touches counts as 1 whole: False. Part squares join to make wholes.",
+   "An estimate is close to the exact area: True.",
+   "So circle True, False, True."
+  ],
+  "why": "2 halves make 1 whole, a small part of a square is not a whole square, and an estimate is close to the exact area.",
+  "say": [
+   "2 halves make 1 whole.",
+   "Join part squares to make wholes.",
+   "True, False, True."
+  ],
+  "answer": "True. False (put part squares together). True."
+ },
  "warm-0": {
   "goal": "We find: 7 × 8 = ?",
   "steps": [

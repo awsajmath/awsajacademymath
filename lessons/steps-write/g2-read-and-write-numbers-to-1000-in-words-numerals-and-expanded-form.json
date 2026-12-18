@@ -13,5 +13,22 @@
    "3 tens and 6 ones is 36."
   ],
   "answer": "3 tens and 6 ones is 36."
+ },
+ "warm-1": {
+  "goal": "We decide: which shape is cut into 2 equal parts?",
+  "steps": [
+   "Number the parts of each shape.",
+   "Look at the 2 parts. Are they the same size?",
+   "The first shape: yes, the 2 parts are the same size.",
+   "The other shapes: the parts are not the same size.",
+   "So circle the first shape."
+  ],
+  "why": "Halves are 2 equal parts, and only the first shape has 2 parts the same size.",
+  "say": [
+   "Equal parts are the same size.",
+   "2 equal parts are halves.",
+   "Circle the first shape."
+  ],
+  "answer": "The first shape is cut into 2 equal parts."
  }
 }

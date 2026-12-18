@@ -14,6 +14,22 @@
   ],
   "answer": "The total is 75 dirhams."
  },
+ "warm-3": {
+  "goal": "We find: the shape cut into fourths (quarters).",
+  "steps": [
+   "Number the parts of each shape.",
+   "Check the parts are all the same size.",
+   "Fourths means 4 equal parts. The second shape has 4.",
+   "So circle the second shape."
+  ],
+  "why": "The second shape has 4 equal parts, and fourths are 4 equal parts of one whole.",
+  "say": [
+   "Fourths means 4 equal parts.",
+   "Count the parts.",
+   "Circle the second shape."
+  ],
+  "answer": "The second shape is cut into fourths (quarters): 4 equal parts."
+ },
  "warm-0": {
   "goal": "We find: 2 × 6 = ?",
   "steps": [

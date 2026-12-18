@@ -1,4 +1,20 @@
 {
+ "pre-1": {
+  "goal": "We find: 8 + 3 + 8 + 3 = ?",
+  "steps": [
+   "Add the 8s: 8 + 8 = 16.",
+   "Add the 3s: 3 + 3 = 6.",
+   "16 and 4 make 20. 6 is 4 and 2. 20 and 2 make 22.",
+   "So 8 + 3 + 8 + 3 = 22."
+  ],
+  "why": "8 + 8 = 16 and 3 + 3 = 6. We made 20 first, then 2 more.",
+  "say": [
+   "Add the 8s: 16.",
+   "Add the 3s: 6.",
+   "16 + 6 = 22."
+  ],
+  "answer": "8 + 3 + 8 + 3 = 22."
+ },
  "warm-0": {
   "goal": "We find: 6 × 9 = ?",
   "steps": [

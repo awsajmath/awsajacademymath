@@ -9,7 +9,9 @@ each fact tagged with its skill, plus the lesson -> level map) and writes small 
 No new math: every fact, answer and picture comes from the ladder files, which are checked by the warm-up audits.
 Run from the repo root:  python3 lessons/_kit/build_number_fluency.py
 """
-import json, os, re
+import json, os, re, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import nf_extra   # Phase 3 skills beside the ladders (time, money, measures; more strands later)
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 SRC = os.path.join(ROOT, 'lessons', 'papers', 'fluency')
@@ -17,7 +19,7 @@ OUT = os.path.join(ROOT, 'lessons', 'player', 'fluency')
 GRADES = ['PK', 'K', 'G1', 'G2', 'G3', 'G4', 'G5']
 STRANDS = [['count', 'Counting and number sense', '#0F766E'], ['addsub', 'Addition and subtraction', '#1F4E8C'],
            ['muldiv', 'Multiplication and division', '#6A3FA0'], ['pv', 'Place value, comparing, rounding', '#A8540F'],
-           ['fdp', 'Fractions and decimals', '#B42318']]
+           ['fdp', 'Fractions and decimals', '#B42318'], nf_extra.STRAND]
 # skills the name rules put in the wrong strand
 OVERRIDE = {'G4-10': 'addsub', 'G3-10': 'muldiv', 'K-7': 'addsub'}
 
@@ -92,11 +94,11 @@ def main():
                 if f['s'] not in lsk: lsk.append(f['s'])
             levels.append({'l': L['level'], 'name': nice(L['name'].split(';')[0]), 'skills': lsk, 'facts': facts})
         for s in skills.values(): s.pop('_seen')
-        out = {'grade': g, 'levels': levels, 'skills': [skills[s] for s in order], 'lessons': d['lessons']}
+        out = {'grade': g, 'levels': levels, 'skills': [skills[s] for s in order] + nf_extra.extra(g), 'lessons': d['lessons']}
         json.dump(out, open(os.path.join(OUT, g + '.json'), 'w'), ensure_ascii=False, separators=(',', ':'))
         index['grades'][g] = {'levels': [[L['l'], L['name'], L['skills']] for L in levels],
                               'skills': [[s['id'], s['name'], s['strand'], s['levels'], len(s['facts'])] for s in out['skills']]}
-        print(g, len(levels), 'levels', len(order), 'skills', sum(len(s['facts']) for s in out['skills']), 'facts')
+        print(g, len(levels), 'levels', len(out['skills']), 'skills', sum(len(s['facts']) for s in out['skills']), 'facts')
     json.dump(index, open(os.path.join(OUT, 'index.json'), 'w'), ensure_ascii=False, separators=(',', ':'))
 
 

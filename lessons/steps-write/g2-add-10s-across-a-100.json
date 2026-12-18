@@ -3,7 +3,7 @@
   "goal": "We find: 100 − 70.",
   "steps": [
    "I know 7 + 3 = 10.",
-   "So 70 + 30 = 100.",
+   "Then 70 + 30 = 100.",
    "So 100 − 70 = 30."
   ],
   "why": "70 and 30 make 100, so 100 take away 70 is 30.",
@@ -300,5 +300,20 @@
    "10 and 6 is 16."
   ],
   "answer": "7 + 9 = 16."
+ },
+ "warm-1": {
+  "goal": "We decide: is 1 half or 1 fourth (quarter) shaded?",
+  "steps": [
+   "Count all the equal parts: 2. They are halves.",
+   "Count the shaded parts: 1.",
+   "So 1 half (1/2) is shaded. Circle 1 half."
+  ],
+  "why": "There are 2 equal parts, not 4, and 1 is shaded: 1 half.",
+  "say": [
+   "2 equal parts are halves.",
+   "1 part is shaded.",
+   "It is 1 half."
+  ],
+  "answer": "1 half is shaded."
  }
 }

@@ -29,5 +29,21 @@
    "6 tens and 3 ones is 63."
   ],
   "answer": "6 tens and 3 ones is 63."
+ },
+ "warm-1": {
+  "goal": "We find: how many vertices the hexagon has.",
+  "steps": [
+   "A vertex is a corner, where 2 sides meet.",
+   "Draw a dot on each vertex.",
+   "Count the dots: 1, 2, 3, 4, 5, 6.",
+   "So the hexagon has 6 vertices."
+  ],
+  "why": "The hexagon has 6 corners, so it has 6 vertices.",
+  "say": [
+   "A vertex is a corner.",
+   "I dot each vertex.",
+   "A hexagon has 6 vertices."
+  ],
+  "answer": "The hexagon has 6 vertices."
  }
 }

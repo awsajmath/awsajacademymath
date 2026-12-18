@@ -31,5 +31,35 @@
    "70 + 20 = 90."
   ],
   "answer": "70 + 20 = 90."
+ },
+ "warm-1": {
+  "goal": "We find: what fraction is shaded?",
+  "steps": [
+   "Count all the equal parts: 4. That is the bottom number.",
+   "Count the shaded parts: 3. That is the top number.",
+   "So 3/4 is shaded: 3 fourths (quarters)."
+  ],
+  "why": "3 of the 4 equal parts are shaded, so it is 3/4.",
+  "say": [
+   "4 equal parts: bottom number.",
+   "3 shaded: top number.",
+   "It is 3 fourths."
+  ],
+  "answer": "3/4 is shaded, which is 3 fourths (quarters)."
+ },
+ "pre-0": {
+  "goal": "We find: 4 + ? = 10",
+  "steps": [
+   "The whole is 10. One part is 4.",
+   "Count on from 4: 5, 6, 7, 8, 9, 10. That is 6.",
+   "So 4 + 6 = 10."
+  ],
+  "why": "4 and 6 make 10. They fill the ten frame.",
+  "say": [
+   "The whole is 10.",
+   "One part is 4.",
+   "4 and 6 make 10."
+  ],
+  "answer": "4 + 6 = 10."
  }
 }

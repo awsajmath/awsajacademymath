@@ -307,6 +307,21 @@
   ],
   "answer": "They could be 2,300 and 2,500 (equal steps on each side of 2,400)."
  },
+ "pre-2": {
+  "goal": "We find: how many intervals (gaps) from 0 to 1,000?",
+  "steps": [
+   "Put a finger on 0.",
+   "Touch each gap, not each mark: 1, 2, 3, 4, 5.",
+   "So there are 5 intervals from 0 to 1,000."
+  ],
+  "why": "An interval is the gap between 2 marks. There are 5 gaps from 0 to 1,000.",
+  "say": [
+   "Count the gaps.",
+   "Not the marks.",
+   "There are 5 intervals."
+  ],
+  "answer": "There are 5 intervals from 0 to 1,000."
+ },
  "warm-0": {
   "goal": "We find: 7 × 6 = ?",
   "steps": [

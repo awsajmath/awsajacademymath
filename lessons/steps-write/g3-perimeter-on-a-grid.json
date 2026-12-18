@@ -1,4 +1,19 @@
 {
+ "warm-2": {
+  "goal": "We find: what fraction is shaded?",
+  "steps": [
+   "Count all the equal parts: 4. Write 4 at the bottom.",
+   "Count the shaded parts: 3. Write 3 at the top.",
+   "So 3/4 is shaded: 3 fourths (quarters)."
+  ],
+  "why": "3 of the 4 equal parts are shaded, so it is 3/4.",
+  "say": [
+   "4 equal parts: the denominator.",
+   "3 shaded: the numerator.",
+   "It is 3 fourths."
+  ],
+  "answer": "3/4 is shaded, which is 3 fourths (quarters)."
+ },
  "warm-0": {
   "goal": "We find: 3 × 7 = ?",
   "steps": [

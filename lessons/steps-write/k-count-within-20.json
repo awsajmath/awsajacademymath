@@ -276,5 +276,19 @@
    "There are 7 counters."
   ],
   "answer": "There are 7 counters."
+ },
+ "warm-3": {
+  "goal": "We find: 4 apples and 2 apples. How many in all?",
+  "steps": [
+   "Count the apples: 4.",
+   "Keep counting the 2 more: 5, 6.",
+   "So there are 6 apples in all."
+  ],
+  "why": "4 and 2 more make 6.",
+  "say": [
+   "In all means both parts.",
+   "4 and 2 make 6."
+  ],
+  "answer": "There are 6 apples in all."
  }
 }

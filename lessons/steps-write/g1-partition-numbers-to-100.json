@@ -290,7 +290,7 @@
   "goal": "We find: the tens and ones in 93, and the number for 8 tens and 5 ones.",
   "steps": [
    "93: the tens digit is 9, the ones digit is 3.",
-   "So 93 has 9 tens and 3 ones.",
+   "Then 93 has 9 tens and 3 ones.",
    "8 tens is 80. 80 + 5 = 85.",
    "So 93 has 9 tens and 3 ones. 8 tens and 5 ones is 85."
   ],

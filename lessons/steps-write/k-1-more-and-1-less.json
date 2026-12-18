@@ -155,7 +155,7 @@
   "goal": "We find: Noor's number.",
   "steps": [
    "1 more than Noor's number is 14.",
-   "So go back 1 from 14.",
+   "Then go back 1 from 14.",
    "Check: 1 more than that number is 14.",
    "So Noor's number is 13."
   ],
@@ -276,7 +276,7 @@
   "goal": "We find: Yousef's number.",
   "steps": [
    "1 less than the number is 15.",
-   "So the number is 1 more than 15.",
+   "Then the number is 1 more than 15.",
    "Step right 1 from 15.",
    "Check: 1 less than 16 is 15.",
    "So Yousef's number is 16."
@@ -361,5 +361,19 @@
    "There are 8 counters."
   ],
   "answer": "There are 8 counters."
+ },
+ "warm-3": {
+  "goal": "We find: 5 red and 3 yellow. How many in all?",
+  "steps": [
+   "Count the red: 5.",
+   "Keep counting the yellow: 6, 7, 8.",
+   "So there are 8 in all."
+  ],
+  "why": "5 and 3 make 8. The parts go together to make the whole.",
+  "say": [
+   "In all means both parts.",
+   "5 and 3 make 8."
+  ],
+  "answer": "There are 8 in all."
  }
 }

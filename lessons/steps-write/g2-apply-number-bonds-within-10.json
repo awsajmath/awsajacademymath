@@ -193,7 +193,7 @@
   "steps": [
    "The whole is 100. One part is 70.",
    "7 and 3 make 10.",
-   "So 7 tens and 3 tens make 10 tens.",
+   "Then 7 tens and 3 tens make 10 tens.",
    "So the missing part is 30."
   ],
   "why": "7 + 3 = 10, and 10 tens is 100, so 70 + 30 = 100.",
@@ -257,9 +257,9 @@
   "goal": "We find: the missing parts of 100 and of 90.",
   "steps": [
    "Whole 100, part 60. 6 and 4 make 10.",
-   "So 6 tens and 4 tens make 10 tens. Write 40.",
+   "Then 6 tens and 4 tens make 10 tens. Write 40.",
    "Whole 90, part 20. 2 and 7 make 9.",
-   "So 2 tens and 7 tens make 9 tens. Write 70.",
+   "Then 2 tens and 7 tens make 9 tens. Write 70.",
    "So 60 and 40 make 100. 20 and 70 make 90."
   ],
   "why": "6 + 4 = 10 gives 60 + 40 = 100. 2 + 7 = 9 gives 20 + 70 = 90.",
@@ -290,9 +290,9 @@
   "goal": "We find: ? + 300 = 700 and 900 − ? = 600",
   "steps": [
    "? + 3 = 7. I know 4 + 3 = 7.",
-   "So 400 + 300 = 700.",
+   "Then 400 + 300 = 700.",
    "9 − ? = 6. I know 9 − 3 = 6.",
-   "So 900 − 300 = 600.",
+   "Then 900 − 300 = 600.",
    "So the missing numbers are 400 and 300."
   ],
   "why": "4 + 3 = 7 and 9 − 3 = 6. Only the unit changes to hundreds.",

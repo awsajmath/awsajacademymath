@@ -62,5 +62,21 @@
    "4 green leaves and 3 orange leaves."
   ],
   "answer": "There are 4 green leaves and 3 orange leaves."
+ },
+ "youdo-7": {
+  "goal": "We decide: are the shapes sorted by color? True or False.",
+  "steps": [
+   "Look at the first hoop: all red.",
+   "Look at the second hoop: all blue.",
+   "Each hoop has 1 color.",
+   "So it is True. Circle True."
+  ],
+  "why": "Every shape in the first hoop is red and every shape in the second hoop is blue.",
+  "say": [
+   "Check every hoop.",
+   "Red in one, blue in one.",
+   "It is True."
+  ],
+  "answer": "True. The red shapes are in one hoop and the blue shapes in the other."
  }
 }

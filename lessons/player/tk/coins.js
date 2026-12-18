@@ -1,6 +1,6 @@
 /* Kit tool: coins (Money: Qatari dirham coins and riyal notes) and its alias money. Keys and set-up keys as before:
    { k: 'coins', coins: [50, 25, 10, 5, 1] (dh; "25 dh", 0.25, old p n d q h), bills | notes: [1, 5, 10, ...] (QR), price ("45 dh",
-   "QR 4.50"; a plain number is dirhams unless only notes are shown), total: true (the total shows at once), grade }.
+   "QR 4.50"; a plain number is dirhams unless only notes are shown), total: true (the total shows at once when it is given: with a price; else it is the answer, a "?" shown in blue), grade }.
    Money words by grade (TOOL_SPECS 1.5, as tools.js): up to Grade 2 in dirhams, Grade 3 "QR 1 and 25 dh", Grade 4+ "QR 1.25".
    Generic plain coins (circles with the amount) and notes (rectangles): never the real designs.
    On the shared touch frame (TOOLS_PLAN, 4 Dec): no pop-ups. Tap a coin or note in the bank (top) = put one on the mat; tap
@@ -53,6 +53,7 @@
     B.filter(isNote).forEach((v, i) => { out[v] = i < 2 ? [x - 4 + NW / 2 + i * (NW + 14), 74] : [24 + NW / 2 + (i - 2) * (NW + 16), 180]; });
     return out;
   }
+  const BL = x => `<span style="color:var(--dm-blue)">${TK.util.esc(x)}</span>`;          // an answer: blue
   const word = (v, ctx) => isNote(v) ? 'QR ' + (v / 100).toLocaleString('en-US') + ' note' : (G(ctx) >= 4 ? 'QR ' + (v / 100).toFixed(2) : v + ' dh') + ' coin';
   const def = {
     key: 'coins', aliases: ['money'], title: 'Money', icon: '🪙', place: 'split', kit: 'Counting', headH: 0, winId: 'p-coins',
@@ -66,15 +67,18 @@
       const it = []; let id = 0;
       W2.list(st.bills).forEach(v => { const n = Math.round(parseFloat(String(v).replace(/qr|\$|,/ig, ''))); if (n > 0) it.push({ id: id++, v: n * 100 }); });
       cs.forEach(c => { const o = W2.coinOf(c); if (o) it.push({ id: id++, v: o.v }); });
-      const s = { it, nid: id, price: st.price != null ? st.price : null, grade: st.grade != null ? st.grade : null, rev: Object.assign({ p: true }, st.total === true ? { t: true } : {}) };
+      // total: true shows the total at once only when it is given (a price, or the problem gives it); with no price the
+      // total is the answer: a "?", blue once shown (tool audit 18 Dec: "QR 6 and 50 dh" showed at once)
+      const tOn = st.total === true && (st.price != null || !!st.totalGiven);
+      const s = { it, nid: id, price: st.price != null ? st.price : null, grade: st.grade != null ? st.grade : null, tq: !tOn, rev: Object.assign({ p: true }, tOn ? { t: true } : {}) };
       layout(s); return s;
     },
     fix(ctx) { const s = ctx.s; s.it = s.it || []; s.nid = Math.max(s.nid || 0, ...s.it.map(x => x.id + 1), 0); },
     read(ctx) {
       const s = ctx.s, g = G(ctx), t = total(s), p = priceDh(s), out = [];
       if (p != null) out.push({ k: 'p', label: 'Price', val: W2.money(p, g) });
-      out.push({ k: 't', label: 'Total', val: W2.money(t, g), big: p == null });
-      if (p != null && t !== p) out.push({ k: 'd', label: t > p ? 'Change' : 'Still to pay', val: W2.money(Math.abs(t - p), g), small: true });
+      out.push({ k: 't', label: 'Total', val: W2.money(t, g), html: s.tq !== false ? BL(W2.money(t, g)) : undefined, big: p == null });
+      if (p != null && t !== p) out.push({ k: 'd', label: t > p ? 'Change' : 'Still to pay', val: W2.money(Math.abs(t - p), g), html: BL(W2.money(Math.abs(t - p), g)), small: true });
       return out;
     },
     controls(ctx) {
@@ -95,7 +99,8 @@
     },
     // the total that is the problem's answer stays a "?" (total: true would show it at once)
     hideAnswer(cfg, A) {
-      if (cfg.total === true) { try { const s = def.init(Object.assign({}, cfg, { total: false }), {}); if (A.hit(total(s)) || A.hit(total(s) / 100)) cfg.total = false; } catch (e) { /* an odd set-up */ } }
+      if (cfg.total === true) { try { const s = def.init(Object.assign({}, cfg, { total: false }), {}), T = total(s); if (A.hit(T) || A.hit(T / 100)) cfg.total = false;
+        else if ((A.gives || []).some(x => Math.abs(x - T) < 1e-9 || Math.abs(x - T / 100) < 1e-9)) cfg.totalGiven = true; } catch (e) { /* an odd set-up */ } }
       return cfg;
     },
     // Show steps (Tim, 4 Dec): line them up biggest first, then light each coin (or note) in turn with its amount and the

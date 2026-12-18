@@ -125,9 +125,9 @@
   "goal": "We find: the bonds to 10, starting at 10 + 0.",
   "steps": [
    "Start: 10 + 0 = 10.",
-   "Swap 1 red for 1 yellow: 9 + 1.",
-   "Swap 1 more: 8 + 2.",
-   "Swap 1 more: 7 + 3.",
+   "Change 1 red to 1 yellow: 9 + 1.",
+   "Change 1 more: 8 + 2.",
+   "Change 1 more: 7 + 3.",
    "So 9 + 1 = 10, 8 + 2 = 10, 7 + 3 = 10."
   ],
   "why": "One part goes down 1. The other goes up 1. The whole stays 10.",

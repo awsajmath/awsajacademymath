@@ -320,5 +320,21 @@
    "10 and 6 more is 16."
   ],
   "answer": "10 and 6 more is 16."
+ },
+ "pre-2": {
+  "goal": "We find: how many balls in all, 3 balls and 2 balls.",
+  "steps": [
+   "The parts are 3 balls and 2 balls.",
+   "Count 3 balls: 1, 2, 3.",
+   "Count on 2 more: 4, 5.",
+   "So there are 5 balls in all."
+  ],
+  "why": "3 and 2 make 5.",
+  "say": [
+   "Count the 3 balls.",
+   "Count on 2 more: 4, 5.",
+   "There are 5 in all."
+  ],
+  "answer": "There are 5 balls in all."
  }
 }

@@ -59,5 +59,39 @@
    "12 − 4 = 8."
   ],
   "answer": "12 − 4 = 8."
+ },
+ "pre-0": {
+  "goal": "We find: the other part when the whole is 9 and one part is 5.",
+  "steps": [
+   "The whole is 9. One part is 5.",
+   "Start at 5. Count on to 9: 6, 7, 8, 9.",
+   "That is 4.",
+   "So the other part is 4."
+  ],
+  "why": "5 + 4 = 9, so 9 − 5 = 4.",
+  "say": [
+   "The whole is 9.",
+   "One part is 5.",
+   "The other part is 4."
+  ],
+  "answer": "The other part is 4."
+ },
+ "wedo-2": {
+  "goal": "We find: how many books Huda got. 6 + ? = 11",
+  "steps": [
+   "Huda has 6 books first. Now Huda has 11.",
+   "The whole is 11. One part is 6.",
+   "Start at 6. Count on to 11: 7, 8, 9, 10, 11.",
+   "That is 5 jumps.",
+   "So 6 + 5 = 11. Huda got 5 books."
+  ],
+  "why": "6 and 5 make 11, so the missing part is 5 books.",
+  "say": [
+   "The whole is 11.",
+   "One part is 6.",
+   "6 + 5 = 11.",
+   "Huda got 5 books."
+  ],
+  "answer": "6 + 5 = 11. Huda got 5 books."
  }
 }

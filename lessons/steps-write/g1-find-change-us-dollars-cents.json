@@ -46,5 +46,21 @@
    "Half of 14 is 7."
   ],
   "answer": "Half of 14 = 7."
+ },
+ "pre-0": {
+  "goal": "We find: how many dirhams make QR 1.",
+  "steps": [
+   "QR 1 is worth the same as 2 coins of 50 dh.",
+   "Count the coins: 50, then 50 more.",
+   "50 + 50 = 100.",
+   "So QR 1 = 100 dh."
+  ],
+  "why": "2 coins of 50 dh make 100 dh, and that is the same value as QR 1.",
+  "say": [
+   "QR 1 is two 50 dh coins.",
+   "50 and 50 make 100.",
+   "QR 1 is 100 dh."
+  ],
+  "answer": "QR 1 = 100 dh."
  }
 }

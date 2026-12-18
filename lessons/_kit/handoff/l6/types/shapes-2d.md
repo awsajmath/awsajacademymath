@@ -1,5 +1,7 @@
 # shapes-2d: the problems (L6 type 5)
 
+Go-live fix wave (18 Dec): never makes a shape the words say NOT to make (declines "a shape that is not a triangle"; "a rectangle that is not a square" makes a rectangle); "Explain why this is not a triangle" declined; name lines give the defining facts (square: 4 equal sides and 4 square corners; rectangle: 4 sides and 4 square corners; rhombus: 4 equal sides; parallelogram: 2 pairs of parallel sides); the count is not said when it is the answer (Count the sides of ..., a blank before sides). 345 problems.
+
 421 problems in 190 lessons, typed by their own text: name, sort and describe 2D shapes (sides, vertices or corners, right angles, parallel and perpendicular sides, drawing on dots). Many are single shape warm-ups in other lessons. Angles in degrees, perimeter, area, symmetry, fractions of shapes, 3D shapes, shape patterns and composing shapes are left to their own types. Money, ratio, translation and counting cards that only use the words circle or square are left out too. Made by the L6 thread on 14 Dec.
 
 | lesson | slide | part | mode | problem |

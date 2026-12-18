@@ -29,5 +29,36 @@
    "4 tens and 3 ones is 43."
   ],
   "answer": "4 tens and 3 ones is 43."
+ },
+ "warm-1": {
+  "goal": "We decide: which shape has 2 equal parts?",
+  "steps": [
+   "Number the parts of each shape.",
+   "A: the parts are not the same size.",
+   "B: the 2 parts are the same size.",
+   "So B has 2 equal parts. Circle B."
+  ],
+  "why": "Equal parts are the same size, and only the parts of B are the same size.",
+  "say": [
+   "Equal parts are the same size.",
+   "B has 2 equal parts."
+  ],
+  "answer": "B has 2 equal parts."
+ },
+ "warm-3": {
+  "goal": "We decide: which shape has 3 of 4 equal parts shaded?",
+  "steps": [
+   "Each shape has 4 equal parts.",
+   "Count the shaded parts of A. It is not 3.",
+   "Count the shaded parts of B: 1, 2, 3.",
+   "So B has 3 of 4 equal parts shaded. Circle B."
+  ],
+  "why": "B has 4 equal parts and 3 are shaded. That is 3 fourths.",
+  "say": [
+   "4 equal parts are fourths.",
+   "3 shaded parts are 3 fourths.",
+   "B shows 3 fourths."
+  ],
+  "answer": "B has 3 of 4 equal parts shaded (3 fourths)."
  }
 }

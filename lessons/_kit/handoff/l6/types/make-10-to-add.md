@@ -1,5 +1,7 @@
 # make-10-to-add: the problems (L6 first type)
 
+Go-live fix wave (18 Dec): no longer claims a sum inside a longer expression (8 + 5 + 2, 8 + 3 + 8 + 3, 12 − 6 ÷ 2) or a decimal (12 − 3.6); cards about columns, base 10 or exchange are left out; subtract from 20+: "Make 45: 4 tens and 5. Put 1 ten in a ten frame."; "1 empty cell". 45 to 35 in the full dump.
+
 66 problems in the 3 G1 lessons that teach it (Learn, I Do, We Do, You Do, Exit; Warm-up and Check are typed by their own text, mostly as quick-fact or number-bonds). The catalog counts 74: the other 8 are single K, G2, G3, G4 problems typed by text, picked up in the hand pass. Slide numbers count from 1 (Title = 1). Script: made by the L6 thread from origin/main, 13 Dec.
 
 | lesson | slide | part | problem (guide Introduce line) |

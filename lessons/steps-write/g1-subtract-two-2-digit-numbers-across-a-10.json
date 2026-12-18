@@ -29,5 +29,21 @@
    "10 ones make 1 ten."
   ],
   "answer": "1 ten = 10 ones."
+ },
+ "pre-2": {
+  "goal": "We find: 15 − 6 = ? Circle 9, 11 or 21.",
+  "steps": [
+   "6 is 5 and 1.",
+   "15 − 5 = 10.",
+   "10 − 1 = 9.",
+   "So 15 − 6 = 9. Circle 9."
+  ],
+  "why": "We took 5 to get to 10. Then 1 more. Check: 9 + 6 = 15.",
+  "say": [
+   "6 is 5 and 1.",
+   "15 − 5 = 10.",
+   "10 − 1 = 9."
+  ],
+  "answer": "15 − 6 = 9."
  }
 }

@@ -1,5 +1,7 @@
 # add-sub-one-place: the problems (L6 type 6)
 
+Go-live fix wave (18 Dec): numbered two-step stories ("1. 295 + 400 = 2. − 100 =") get Step 2 (declined when step 2 is a missing number or needs an exchange); "1 + 2: start at 2, the bigger number" keeps the problem's order; 3 or 4 facts: the rest named ("Do 311 − 1 and 625 + 3 the same way."); one-number lists model the first fact written; "a train of 1 cube". 276 problems.
+
 277 problems in 40 lessons, typed by their own text: "N more/less than X" with N = 1, 10, 100 ... 100,000 (or 20, 300 ...) in any lesson; in the 17 core lessons also "X + Y" / "X − Y" with Y one digit in one place (342 + 20, 6,347 + 2,000, 8,039 − 30), "Start at X. Count on 4" and "26 counters. Add 1 more". Left out: missing-number forms (148 + [ ] = 648), tables and pictures with no numbers in the words, money and measures outside the core lessons, 2 to 9 ones that cross a ten (make 10), and facts under 10 after K. Slide numbers count from 1 (Title = 1). Mode: full = Make it + See it, line = See it first with Make it folded, quick = last See it step only, pill = Exit. Made by the L6 thread on 17 Dec (list redone 18 Dec after the Fable design check) from the l6 branch (main merged at 6eaae5d27).
 
 | lesson | slide | part | mode | problem |

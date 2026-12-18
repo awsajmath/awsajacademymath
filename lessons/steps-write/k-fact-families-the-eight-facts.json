@@ -182,7 +182,7 @@
   "steps": [
    "The parts are 2 and 1.",
    "Count on 1 from 2: 3. The whole is 3.",
-   "Swap the parts: 1 + 2. The whole stays 3.",
+   "Switch the parts: 1 + 2. The whole stays 3.",
    "So 2 + 1 = 3 and 1 + 2 = 3."
   ],
   "why": "2 and 1 make 3, in any order.",

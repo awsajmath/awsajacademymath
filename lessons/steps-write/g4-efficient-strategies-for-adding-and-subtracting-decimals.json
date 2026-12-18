@@ -1,4 +1,21 @@
 {
+ "youdo-3": {
+  "goal": "We find: 12 − 3.6 = ?",
+  "steps": [
+   "Subtract 3 first. Jump back 2 from 12 to 10.",
+   "3 is 2 and 1. Jump back 1 more: 9.",
+   "Now subtract 0.6 from 9.",
+   "9 is 8 and 1. 1 − 0.6 = 0.4.",
+   "So 12 − 3 = 9, then 9 − 0.6 = 8.4."
+  ],
+  "why": "3.6 is 3 and 0.6. Taking 3 gives 9, and taking 0.6 more gives 8.4.",
+  "say": [
+   "Subtract the 3 first.",
+   "12 − 3 = 9.",
+   "9 − 0.6 = 8.4."
+  ],
+  "answer": "12 − 3 = 9, then 9 − 0.6 = 8.4. 12 − 3.6 = 8.4."
+ },
  "warm-0": {
   "goal": "We find: 6 × 8 = ?",
   "steps": [
