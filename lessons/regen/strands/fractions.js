@@ -3293,6 +3293,228 @@
   });
   // ======================================================================== END ROUND 6
 
+  // ======================================================================== ROUND 7 (r3, 18 Dec): decimal and fraction
+  // frames. One type, fractions_frames; params.form picks the frame (each tier is a step):
+  //   fdec      n/d = []/10 (100, 1,000) = []              the equal tenths (hundredths, thousandths), then the decimal
+  //   part      143/1000 = []/10 + []/100 + []/1000        partition into tenths, hundredths (and thousandths)
+  //   partalt   245/1000 = 2/10 + 3/100 + []/1000          partition another way (one hundredth broken); dec: 0.137 = 0.1 + 0.02 + []
+  //   sumdec    7/10 + 3/100 + 9/1000 = []                 the sum as a decimal
+  //   expand    2.375 = 2 × 1 + [] × 1/10 + [] × 1/100 + [] × 1/1000
+  //   toword    Write 0.384 in word form. [] thousandths   fromword: Write the number: two and fifteen hundredths.
+  //   pvnum     Write the number: 5 tens, 0 ones, 3 tenths, 8 hundredths.
+  //   th        7/10 = []/100   80/100 = []/10             equal tenths, hundredths, thousandths (1 or 2 rows)
+  //   conv      3/10 = []  9/100 = []  (f2d), 0.7 = []  (d2f, a fraction), 3 hundredths = []  (w2d), 8 hundredths = []  (w2f)
+  //   digpick   Which number has a 5 worth 10 times (1/10 of) the 5 in 345.29? Circle it.
+  var FT7 = {
+    fdec: [{ ds: [2, 5], to: 10 }, { ds: [2, 4, 5], to: 100 }, { ds: [20, 25, 50], to: 100 }, { ds: [8], to: 1000 }],
+    part: [{ k: 2 }, { k: 3, zero: 0 }, { k: 3, zero: 1 }],
+    partalt: [{ k: 2 }, { k: 3 }],
+    sumdec: [{ p: 'th' }, { p: 'thth' }, { p: 'gap' }, { p: 'whole' }],
+    expand: [{ dp: 2 }, { dp: 3, zero: 0 }, { dp: 3, zero: 1 }],
+    toword: [{ dp: 1 }, { dp: 2 }, { dp: 3 }],
+    fromword: [{ dp: 1 }, { dp: 2 }, { dp: 3 }],
+    pvnum: [{ hi: 0, lo: -2, zero: 0 }, { hi: 0, lo: -2, zero: 1 }, { hi: 1, lo: -2, zero: 1 }, { hi: 1, lo: -3, zero: 1 }],
+    th: [{ a: 10, b: 100 }, { a: 100, b: 1000 }],
+    conv: [{ ks: [1] }, { ks: [1, 2] }, { ks: [1, 2, 3] }, { ks: [1, 2], mixed: 1 }],
+    digpick: [{ rel: 'ten', dec: 0 }, { rel: 'ten', dec: 1 }, { rel: 'tenth', dec: 1 }]
+  };
+  Object.keys(FT7).forEach(function (k) { FT7[k].forEach(function (t) { t.simple = 1; }); });
+  var DEF7 = { fdec: { G3: 1, G4: 1, G5: 3 }, part: { G3: 0, G4: 1 }, partalt: { G3: 0, G4: 1 }, sumdec: { G4: 1, G5: 1 }, expand: { G4: 1, G5: 1 }, toword: { G5: 2 }, fromword: { G5: 1 },
+    pvnum: { G3: 1, G4: 1, G5: 2 }, th: { G3: 0, G4: 1 }, conv: { G3: 1, G4: 1, G5: 1 }, digpick: { G5: 1 } };
+  var PLACE7 = { 1: 'tens', 0: 'ones', '-1': 'tenths', '-2': 'hundredths', '-3': 'thousandths' };
+  var PLACE1 = { 1: 'ten', 0: 'one', '-1': 'tenth', '-2': 'hundredth', '-3': 'thousandth' };
+  var ONES7 = ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve', 'thirteen', 'fourteen', 'fifteen', 'sixteen', 'seventeen', 'eighteen', 'nineteen'];
+  var TENS7 = ['', '', 'twenty', 'thirty', 'forty', 'fifty', 'sixty', 'seventy', 'eighty', 'ninety'];
+  function words7(n) {
+    if (n < 20) return ONES7[n];
+    if (n < 100) return TENS7[Math.floor(n / 10)] + (n % 10 ? '-' + ONES7[n % 10] : '');
+    return ONES7[Math.floor(n / 100)] + ' hundred' + (n % 100 ? ' ' + words7(n % 100) : '');
+  }
+  var DW7 = { 1: 'tenths', 2: 'hundredths', 3: 'thousandths' };
+  function digs7(r, n, zero, firstNZ) {             // n digits; zero: exactly one 0 (never the first or the last)
+    for (var t = 0; t < 200; t++) {
+      var a = []; for (var i = 0; i < n; i++) a.push(ri(r, 1, 9));
+      if (zero) { if (n < 3) return a; a[ri(r, 1, n - 2)] = 0; }
+      return a;
+    }
+    return [1, 2, 3];
+  }
+  function pick7(r, t, P) {
+    var f = FT7[P.form] ? P.form : 'fdec', v = { form: f }, i, a;
+    for (var tries = 0; tries < 2000; tries++) {
+      if (f === 'fdec') {
+        var d = pick(r, t.ds), n = d === 2 ? 1 : ri(r, 1, d - 1);
+        if (gcd(n, d) !== 1 || t.to % d) continue;
+        return Object.assign(v, { n: n, d: d, to: t.to, N: n * t.to / d });
+      }
+      if (f === 'part' || f === 'partalt') {
+        a = digs7(r, t.k, t.zero);
+        if (f === 'partalt' && (a[0] < 1 || a[1] < 1)) continue;
+        return Object.assign(v, { k: t.k, a: a, dec: !!P.dec && f === 'partalt' });
+      }
+      if (f === 'sumdec') {
+        var w = t.p === 'whole' ? ri(r, 1, 9) : 0, b = digs7(r, 3, 0);
+        if (t.p === 'th') b[2] = 0;
+        if (t.p === 'gap' || t.p === 'whole') b[ri(r, 0, 1)] = 0;
+        if (t.p === 'whole' && b[0] !== 0 && b[1] !== 0) b[0] = 0;
+        return Object.assign(v, { w: w, a: b });
+      }
+      if (f === 'expand') { a = digs7(r, t.dp, t.zero); if (a[a.length - 1] === 0) continue; return Object.assign(v, { w: ri(r, 1, 9), a: a }); }
+      if (f === 'toword' || f === 'fromword') {
+        a = digs7(r, t.dp, 0); if (t.dp > 1 && r() < 0.4) a[0] = 0;
+        return Object.assign(v, { w: f === 'fromword' ? ri(r, 1, 9) : 0, a: a });
+      }
+      if (f === 'pvnum') {
+        var pl = []; for (i = t.hi; i >= t.lo; i--) pl.push(i);
+        a = pl.map(function () { return ri(r, 1, 9); });
+        if (t.zero) a[ri(r, 1, a.length - 2)] = 0;
+        return Object.assign(v, { pl: pl, a: a });
+      }
+      if (f === 'th') {
+        var rows = [], nr = P.rows === 1 ? 1 : 2;
+        for (i = 0; i < nr; i++) {
+          var lo = t.a === 10 ? 10 : r() < 0.5 ? 10 : 100, hi = t.b, up = i === 0 || t.b === 1000, num = ri(r, 1, lo - 1);
+          if (t.b === 1000 && lo === 100 && num > 9) num = ri(r, 1, 9);
+          rows.push(up ? { n: num, d: lo, to: hi } : { n: num * (hi / lo), d: hi, to: lo });
+        }
+        if (nr === 2 && rows[0].n === rows[1].n) continue;
+        return Object.assign(v, { rows: rows });
+      }
+      if (f === 'conv') {
+        var kind = P.kind || 'f2d', items = [], nn = P.rows || (t.ks.length === 1 ? 2 : t.ks.length);
+        for (i = 0; i < nn; i++) {
+          var k = t.ks[i % t.ks.length], m = Math.pow(10, k), x = ri(r, 1, m - 1);
+          if (x % 10 === 0 && k > 1) x += 1;
+          items.push({ x: x, k: k, w: t.mixed ? ri(r, 1, 9) : 0 });
+        }
+        if (items.length > 1 && items[0].x === items[1].x) continue;
+        return Object.assign(v, { kind: kind, items: items });
+      }
+      if (f === 'digpick') {
+        var dg = ri(r, 1, 9), base = t.dec ? ri(r, 0, 1) - 1 : ri(r, 0, 1), tgt = t.rel === 'ten' ? base + 1 : base - 1;
+        if (!t.dec && tgt < 0) continue;
+        var nch = P.nch === 2 ? 2 : 4, places = [], mk = function (pos) {   // a number with digit dg at place pos, other digits not dg
+          var hi = Math.max(pos, t.dec ? 1 : 2), lo2 = t.dec ? Math.min(pos, -2) : Math.min(pos, 0), s = '';
+          for (var q = hi; q >= lo2; q--) { var x = q === pos ? dg : ri(r, q === hi || q === lo2 ? 1 : 0, 9); if (q !== pos && x === dg) x = (x + 1) % 10; if (q === hi && x === 0) x = dg === 1 ? 2 : 1; s += x; if (q === 0 && lo2 < 0) s += '.'; }
+          s = s.replace(/^0+(?=\d)/, ''); var sp = s.split('.'); sp[0] = K.fmt(Number(sp[0])); return sp.join('.');
+        };
+        var src = mk(base), opts = [mk(tgt)], cands = [base, base + (t.rel === 'ten' ? -1 : 1), base + (t.rel === 'ten' ? 2 : -2), base + (t.rel === 'ten' ? -2 : 2)];
+        cands.forEach(function (c) { if (opts.length < nch && c !== tgt && (t.dec ? c >= -2 && c <= 2 : c >= 0 && c <= (nch === 4 ? 3 : 2))) opts.push(mk(c)); });
+        if (opts.length < nch || new Set(opts).size < nch || opts.indexOf(src) >= 0) continue;
+        if (opts.some(function (o) { return o.split(String(dg)).length !== 2; }) || src.split(String(dg)).length !== 2) continue;
+        return Object.assign(v, { dg: dg, src: src, opts: opts, rel: t.rel, tgt: tgt, base: base });
+      }
+    }
+    throw new Error('fractions_frames: no numbers (' + f + ')');
+  }
+  function decStr7(w, a) { return (w ? K.fmt(w) : '0') + '.' + a.join(''); }
+  reg5('fractions_frames', {
+    label: 'Decimal and fraction frames: partition, expanded form, word form, equal fractions', grades: ['G3', 'G4', 'G5'],
+    tiers: function (P) { return FT7[P.form] || FT7.fdec; },
+    defaultTier: function (P, list) { var g = (DEF7[P.form] || {})[P.grade]; return g != null ? Math.min(g, list.length - 1) : Math.min(1, list.length - 1); },
+    pick: function (r, t, P) { return pick7(r, t, P); },
+    build: function (v, P) {
+      var f = v.form, s = [], i;
+      if (f === 'fdec') {
+        var dec = trim0(dstr(v.N, String(v.to).length - 1)), fr = v.n + '/' + v.d, tw = DW7[String(v.to).length - 1], mul = v.to / v.d;
+        s.push({ text: 'Multiply the top and the bottom by ' + mul + '.', change: fr + ' = ' + v.N + '/' + String(v.to), say: v.d + ' × ' + mul + ' = ' + String(v.to) + '.' });
+        s.push({ text: 'Write ' + v.N + ' ' + tw + ' as a decimal.', change: v.N + '/' + String(v.to) + ' = ' + dec, say: 'The last digit goes in the ' + tw + ' place.' });
+        var lead = P.ask === 'write' ? 'Write ' + fr + ' as ' + tw + ' and as a decimal.' : P.ask === 'make' ? 'Make the denominator ' + String(v.to) + '. Write the decimal.' : 'Complete.';
+        return { prompt: lead, frame: fr + ' = []/' + String(v.to) + ' = []', picture: '', ans: [String(v.N), dec], join: ', ', steps: s,
+          mistake: v.n + '/' + String(v.to) + ' = only the denominator changed.', meta: { format: 'number', answerText: v.N + '/' + String(v.to) + ', ' + dec } };
+      }
+      if (f === 'part' || f === 'partalt') {
+        var N = Number(v.a.join('')), den = Math.pow(10, v.k), dens7 = [10, 100, 1000].slice(0, v.k), fr2 = N + '/' + String(den);
+        if (f === 'part') {
+          s.push({ text: 'Read each digit and its place.', change: v.a.map(function (x, j) { return x + ' ' + DW7[j + 1]; }).join(', '), say: 'Each digit has a place.' });
+          s.push({ text: 'Write each part as a fraction.', change: fr2 + ' = ' + v.a.map(function (x, j) { return x + '/' + String(dens7[j]); }).join(' + '), say: 'Tenths, hundredths, thousandths.' });
+          return { prompt: 'Partition ' + fr2 + (v.k === 2 ? ' into tenths and hundredths.' : '.'), frame: fr2 + ' = ' + dens7.map(function (d) { return '[]/' + d; }).join(' + '), picture: '',
+            ans: v.a.map(String), join: ', ', leak: 'joined', steps: s, mistake: 'Put the digits in the wrong places.', meta: { format: 'number', answerText: v.a.join(', ') } };
+        }
+        var last = v.k === 2 ? 10 + v.a[1] : 10 + v.a[2], given = v.k === 2 ? [v.a[0] - 1] : [v.a[0], v.a[1] - 1];
+        if (v.dec) {
+          var gd = given.map(function (x, j) { return trim0(dstr(x, j + 1)); }), x0 = trim0(dstr(N, v.k)), ans = trim0(dstr(last, v.k));
+          s.push({ text: 'Add the parts you know.', change: gd.join(' + ') + ' = ' + trim0(dstr(N - last, v.k)), say: 'Find what is there.' });
+          s.push({ text: 'Find the missing part.', change: x0 + ' − ' + trim0(dstr(N - last, v.k)) + ' = ' + ans, say: 'The parts make the whole number.' });
+          return out({ prompt: 'Partition ' + x0 + ' another way. Complete.', frame: x0 + ' = ' + gd.join(' + ') + ' + []', picture: '', steps: s, mistake: trim0(dstr(v.a[v.k - 1], v.k)) + ' = forgot the broken part.' }, ansNum(ans));
+        }
+        var gtxt = given.map(function (x, j) { return x + '/' + String(dens7[j]); }).join(' + ');
+        s.push({ text: 'One ' + (v.k === 2 ? 'tenth' : 'hundredth') + ' less is given.', change: '1/' + (v.k === 2 ? 10 : 100) + ' = 10/' + String(den), say: 'Break it into 10 smaller parts.' });
+        s.push({ text: 'Add the 10 to the last digit.', change: '10 + ' + v.a[v.k - 1] + ' = ' + last, say: 'Write the missing numerator.' });
+        return out({ prompt: 'Partition ' + fr2 + ' another way. Complete.', frame: fr2 + ' = ' + gtxt + ' + []/' + String(den), picture: '', steps: s, mistake: v.a[v.k - 1] + ' = forgot the broken part.' }, ansNum(String(last)));
+      }
+      if (f === 'sumdec') {
+        var terms = v.w ? [String(v.w)] : [];
+        v.a.forEach(function (x, j) { if (x) terms.push(x + '/' + [10, 100, 1000][j]); });
+        var nd = v.a[2] ? 3 : 2, val = decStr7(v.w, v.a.slice(0, nd));
+        s.push({ text: 'Put each digit in its place.', change: v.a.slice(0, nd).map(function (x, j) { return x + ' ' + DW7[j + 1]; }).join(', '), say: 'Use 0 for an empty place.' });
+        s.push({ text: 'Write the decimal.', change: terms.join(' + ') + ' = ' + val, say: 'Read it back to check.' });
+        return out({ prompt: 'Write the sum as a decimal.', frame: terms.join(' + ') + ' = []', picture: '', steps: s, mistake: decStr7(v.w, v.a.filter(function (x) { return x; })) + ' = left out the 0.' }, ansNum(val));
+      }
+      if (f === 'expand') {
+        var xe = decStr7(v.w, v.a), fr3 = ['1/10', '1/100', '1/1000'].slice(0, v.a.length);
+        s.push({ text: 'Read each digit after the point.', change: v.a.map(function (x, j) { return x + ' ' + DW7[j + 1]; }).join(', '), say: 'Tenths, hundredths, thousandths.' });
+        s.push({ text: 'Write each digit before its fraction.', change: v.a.join(', '), say: 'A 0 digit is 0 × its place.' });
+        var fe = v.w + ' × 1 + ' + fr3.map(function (q) { return '[] × ' + q; }).join(' + ');
+        return { prompt: P.ask === 'write' ? 'Write ' + xe + ' in expanded form with fractions.' : 'Complete the expanded form of ' + xe + '.', frame: P.ask === 'write' ? fe : xe + ' = ' + fe, picture: '',
+          ans: v.a.map(String), join: ', ', leak: 'joined', steps: s, mistake: 'Put the digits in the wrong places.', meta: { format: 'number', answerText: v.a.join(', ') } };
+      }
+      if (f === 'toword') {
+        var xt = decStr7(0, v.a), cnt = Number(v.a.join('')), dw = DW7[v.a.length];
+        s.push({ text: 'Find the last place.', change: dw, say: 'The last digit is in the ' + dw + ' place.' });
+        s.push({ text: 'Read the digits after the point.', change: cnt + ' ' + dw, say: words7(cnt) + ' ' + dw + '.' });
+        return out({ prompt: 'Write ' + xt + ' in word form.', frame: '[] ' + dw, picture: '', steps: s, mistake: 'Used the wrong place name.' }, ansNum(String(cnt)));
+      }
+      if (f === 'fromword') {
+        var cnt2 = Number(v.a.join('')), dw2 = DW7[v.a.length], val2 = decStr7(v.w, v.a);
+        s.push({ text: 'Write the whole number.', change: v.w + '.', say: '"And" is the decimal point.' });
+        s.push({ text: 'The last digit goes in the ' + dw2 + ' place.', change: val2, say: 'Use 0 for an empty place.' });
+        return out({ prompt: 'Write the number: ' + words7(v.w) + ' and ' + words7(cnt2) + ' ' + (cnt2 === 1 ? dw2.replace(/s$/, '') : dw2) + '.', frame: '[]', picture: '', steps: s, mistake: v.w + '.' + cnt2 + ' = forgot the 0.' }, ansNum(val2));
+      }
+      if (f === 'pvnum') {
+        var list = v.pl.map(function (p, j) { return v.a[j] + ' ' + (v.a[j] === 1 ? PLACE1[p] : PLACE7[p]); });
+        var wv = 0, fd = [];
+        v.pl.forEach(function (p, j) { if (p >= 0) wv = wv * 10 + v.a[j]; else fd.push(v.a[j]); });
+        var val3 = decStr7(wv, fd);
+        s.push({ text: 'Put each digit in its column.', change: list.join(', '), say: 'Start with the biggest place.' });
+        s.push({ text: 'Write the number. Keep the 0.', change: val3, say: 'The point goes after the ones.' });
+        return out({ prompt: 'Write the number: ' + list.join(', ') + '.', frame: '[]', picture: '', steps: s, mistake: 'Left out the 0.' }, ansNum(val3));
+      }
+      if (f === 'th') {
+        var parts7 = v.rows.map(function (q) { return q.n + '/' + String(q.d) + ' = []/' + String(q.to); }), ans7 = v.rows.map(function (q) { return String(q.n * q.to / q.d); });
+        v.rows.forEach(function (q, j) { var m = q.to > q.d ? q.to / q.d : q.d / q.to; s.push({ text: (q.to > q.d ? 'Multiply' : 'Divide') + ' the top and the bottom by ' + m + '.', change: q.n + '/' + String(q.d) + ' = ' + ans7[j] + '/' + String(q.to), say: 'The same amount, a different number of parts.' }); });
+        if (s.length < 2) s.push({ text: 'Check: the same amount.', change: ans7[0] + '/' + String(v.rows[0].to), say: 'Both fractions show the same amount.' });
+        return { prompt: 'Complete.', frame: parts7.join('    '), picture: '', ans: ans7, join: ', ', leak: 'joined', steps: s, mistake: 'Changed only the denominator.', meta: { format: 'number', answerText: ans7.join(', ') } };
+      }
+      if (f === 'conv') {
+        var lefts = [], ansC = [], groups = [], txts = [];
+        v.items.forEach(function (it, j) {
+          var den = Math.pow(10, it.k), d7 = trim0(dstr(it.w * den + it.x, it.k));
+          if (v.kind === 'f2d') { lefts.push((it.w ? it.w + ' ' : '') + it.x + '/' + String(den)); ansC.push(d7); txts.push(d7); }
+          else if (v.kind === 'w2d') { lefts.push(it.x + ' ' + (it.x === 1 ? DW7[it.k].replace(/s$/, '') : DW7[it.k])); ansC.push(d7); txts.push(d7); }
+          else { lefts.push(v.kind === 'd2f' ? d7 : it.x + ' ' + (it.x === 1 ? DW7[it.k].replace(/s$/, '') : DW7[it.k])); ansC.push(String(it.x), String(den)); groups.push([2 * j, 2 * j + 1]); txts.push(it.x + '/' + den); }
+        });
+        s.push({ text: v.kind === 'd2f' ? 'The last digit tells the denominator.' : 'Find the place of the last digit.', change: v.items.map(function (it) { return DW7[it.k]; }).join(', '), say: 'Tenths, hundredths, thousandths.' });
+        s.push({ text: 'Write each one.', change: txts.join(', '), say: 'Read them back to check.' });
+        var frameC = lefts.map(function (l) { return l + ' = []'; }).join('    ');
+        var pr = { f2d: 'Write each fraction as a decimal.', d2f: 'Write each decimal as a fraction.', w2d: 'Write each number as a decimal.', w2f: 'Write each one as a fraction.' }[v.kind];
+        if (v.items.length === 1) pr = pr.replace('each fraction', 'the fraction').replace('each decimal', 'the decimal').replace('each number', 'the number').replace('each one', 'it');
+        if (v.kind === 'd2f' || v.kind === 'w2f') return { prompt: pr, frame: frameC, picture: '', ans: ansC, join: ', ', leak: 'joined', steps: s, mistake: 'Used the wrong denominator.', meta: { format: 'fractions', groups: groups, answerText: txts.join(', '), n: txts.length } };
+        return { prompt: pr, frame: frameC, picture: '', ans: ansC, join: ', ', steps: s, mistake: 'Put the digits in the wrong place.', meta: { format: 'number', answerText: txts.join(', ') } };
+      }
+      // digpick
+      var r7 = mulberry(K.fnv(v.src + v.opts.join(','))), items = shuffle(r7, v.opts.slice()), right = items.indexOf(v.opts[0]);
+      var val = function (p) { return trim0(dstr(v.dg * Math.pow(10, p + 3), 3)); };
+      s.push({ text: 'Find the value of the ' + v.dg + ' in ' + v.src + '.', change: val(v.base), say: 'Look at its place.' });
+      s.push({ text: v.rel === 'ten' ? 'Find 10 times that value.' : 'Find 1/10 of that value.', change: (v.rel === 'ten' ? val(v.base) + ' × 10 = ' : val(v.base) + ' ÷ 10 = ') + val(v.tgt), say: v.rel === 'ten' ? 'One place to the left.' : 'One place to the right.' });
+      s.push({ text: 'Find the number with that value.', change: items[right], say: 'Circle it.' });
+      return { prompt: 'Which number has ' + (v.dg === 8 ? 'an ' : 'a ') + v.dg + ' worth ' + (v.rel === 'ten' ? '10 times' : '1/10 of') + ' the ' + v.dg + ' in ' + v.src + '? Circle it.', frame: '', picture: '', ans: [items[right]],
+        choices: { style: 'circle', items: items, right: right, why: items.map(function (o, j) { return j === right ? '' : 'its ' + v.dg + ' is not worth ' + val(v.tgt); }) },
+        steps: s, mistake: 'Looked at the digit, not its place.', meta: { form: f } };
+    }
+  });
+  // ======================================================================== END ROUND 7
+
   Regen.fractions = { gcd: gcd, lcm: lcm, low: low, toMixed: toMixed, dstr: dstr, types: Object.keys(DEFS) };
   if (typeof module !== 'undefined' && module.exports) module.exports = { strand: 'fractions' };
 })(typeof window !== 'undefined' ? window : this);

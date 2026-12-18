@@ -750,3 +750,121 @@ for _k in dict.fromkeys(k for k, g, p in STORY_PATTERNS):
                          "pattern": "|".join("(?:" + p + ")" for k, g, p in STORY_PATTERNS if k == _k)})
 for _k, _w, _p in STORY_PICS:
     ROUND6_RULES.append({"type": "fractions_story", "grades": "G5", "note": "round 6: picture word problem (" + _k + ")", "pattern": _w, "pic": _p})
+
+
+# ---------------------------------------------------------------- round 7 (r3, 18 Dec): decimal and fraction frames
+# fractions_frames (fractions.js ROUND 7): params.form and its tier from the lesson's own numbers (fractions written 3/4 or
+# stacked "3 4" in the lesson text). Two-part problems ("Then write it in words") are left out.
+_ST = r"(\d+)(?:/| )(\d+)"
+FRAME_PATTERNS = [
+    ("fdec", "G4 G5", r"^Complete\. \| %s = (10|100) =$" % _ST),
+    ("fdec", "G4 G5", r"^Write (\d+)/(\d+) as (?:tenths|hundredths) and as a decimal\. \| \d+/\d+ = (10|100) =$"),
+    ("fdec", "G4 G5", r"^8 does not go into 100\. Make the denominator 1,000\. \| %s = (1,000) =$" % _ST),
+    ("part", "G3 G4", r"^(?:Partition(?: \d+/\d+(?: into tenths and hundredths)?)?\.|\d+ hundredths is \d tenths and \d hundredths\. Complete\.) \| %s = 10 \+ 100(?: \+ 1000)?$" % _ST),
+    ("partalt", "G3 G4", r"^Partition (\d+)/(\d+) another way\. Complete\. \| \d+/\d+ = \d/10 \+ \d/100 \+ 1000$"),
+    ("partalt", "G3 G4", r"^Partition (0\.\d+) another way\. Complete\. \| 0\.\d+ = 0\.\d \+ 0\.0\d \+$"),
+    ("sumdec", "G4 G5", r"^Write the sum as a decimal\. \| (\d+ \d+(?: \+ \d+ \d+)+) =$"),
+    ("expand", "G4 G5", r"^Complete the expanded form of (\d+\.\d+)\. \| \d+\.\d+ = \d+ × 1 \+ × 1/10 \+ × 1/100(?: \+ × 1/1000)?$"),
+    ("expand", "G4 G5", r"^Write (\d+\.\d+) in expanded form with fractions\. \| \d+ × 1 \+ × 1/10 \+ × 1/100(?: \+ × 1/1000)?$"),
+    ("toword", "G5", r"^Write (0\.\d+) in word form\. \| (?:tenths|hundredths|thousandths)$"),
+    ("fromword", "G5", r"^Write the number: [a-z]+ and [a-z -]+ (tenths|hundredths|thousandths)\. \|$"),
+    ("pvnum", "G3 G4 G5", r"^Write the number: (\d [a-z]+(?:, \d [a-z]+)+)\. \|$"),
+    ("pvnum", "G3 G4 G5", r"^\| (\d ones, \d tenths and \d hundredths)\. Write the number\.$"),
+    ("th", "G3 G4", r"^Complete\. \| %s = (10|100|1000) %s = (10|100|1000)$" % (_ST, _ST)),
+    ("th", "G3 G4", r"^\| Complete\. (1)/(10) = (100)$"),
+    ("conv", "G3 G4 G5", r"^Write each (fraction|decimal|number) as a (decimal|fraction)\. \| ((?:(?:\d+ \d+|0\.\d+|\d+ (?:tenths|hundredths)) = ?)+)$"),
+    ("conv", "G3 G4 G5", r"^Write as a fraction\. \| ((?:\d+ hundredths = ?)+)$"),
+    ("conv", "G3 G4 G5", r"^Write (?:the mixed number|\d+ \d+/100) as a decimal\. \| (\d+ \d+(?:/| )(?:10|100)) =$"),
+    ("digpick", "G5", r"^Which number has an? \d worth (10 times|1/10 of) the \d in \d+\.\d+\? Circle it\. \| (.+)$"),
+]
+
+
+def frames_params(text, answer, pic, P):
+    for form, grades, pat in FRAME_PATTERNS:
+        m = re.match(pat, text)
+        if m:
+            Q = dict(_frame_tier(form, text, m), form=form, key=None)
+            return Q
+    return {}
+
+
+def _frame_tier(form, text, m):
+    if form == "fdec":
+        d, to = int(m.group(2)), int(m.group(3).replace(",", ""))
+        Q = {"tier": 0 if to == 10 else 3 if to == 1000 else 1 if d <= 5 else 2}
+        if text.startswith("Write"):
+            Q["ask"] = "write"
+        if text.startswith("8 does"):
+            Q["ask"] = "make"
+        return Q
+    if form == "part":
+        n, den = m.group(1), int(m.group(2))
+        return {"tier": 0 if den == 100 else 2 if "0" in n else 1}
+    if form == "partalt":
+        if "." in m.group(1):
+            return {"tier": 1 if len(m.group(1)) == 5 else 0, "dec": 1}
+        return {"tier": 0 if m.group(2) == "100" else 1}
+    if form == "sumdec":
+        dens = [len(t.split()[1]) - 1 for t in m.group(1).split(" + ")]
+        return {"tier": 2 if any(d != i + 1 for i, d in enumerate(dens)) else 1 if len(dens) == 3 else 0}
+    if form == "expand":
+        dg = m.group(1).split(".")[1]
+        Q = {"tier": 0 if len(dg) == 2 else 2 if "0" in dg else 1}
+        if text.startswith("Write"):
+            Q["ask"] = "write"
+        return Q
+    if form == "toword":
+        return {"tier": len(m.group(1).split(".")[1]) - 1}
+    if form == "fromword":
+        return {"tier": {"tenths": 0, "hundredths": 1, "thousandths": 2}[m.group(1)]}
+    if form == "pvnum":
+        s = m.group(1)
+        return {"tier": (3 if "thousandth" in s else 2) if "tens" in s else 1 if re.search(r"\b0 ", s) else 0}
+    if form == "th":
+        if text.startswith("| "):
+            return {"tier": 0, "rows": 1}
+        return {"tier": 1 if "1000" in (m.group(3), m.group(6)) else 0}
+    if form == "conv":
+        g = m.groups()
+        if text.startswith("Write as a fraction"):
+            return {"kind": "w2f", "tier": 1, "rows": len(re.findall(r"=", g[0]))}
+        if text.startswith("Write the mixed") or re.match(r"^Write \d", text):
+            return {"kind": "f2d", "tier": 3, "rows": 1}
+        rows = re.findall(r"(\d+ \d+|0\.\d+|\d+ (?:tenths|hundredths)) =", g[2])
+        kind = {"fraction": "f2d", "decimal": "d2f", "number": "w2d"}[g[0]]
+        ks = []
+        for x in rows:
+            if x.startswith("0."):
+                ks.append(len(x) - 2)
+            elif x.endswith("ths"):
+                ks.append(1 if "tenth" in x else 2)
+            else:
+                ks.append(len(x.split()[1]) - 1)
+        return {"kind": kind, "tier": max(ks) - 1, "rows": len(rows)}
+    if form == "digpick":
+        n = len(re.findall(r"\d[\d,]*\.\d+", m.group(2)))
+        return {"tier": 1 if m.group(1) == "10 times" else 2, "nch": 4 if n >= 4 else 2}
+    return {}
+
+
+ROUND5_PARAMS["fractions_frames"] = frames_params
+NO_CHOICES.add("fractions_frames")
+for _k in dict.fromkeys(k for k, g, p in FRAME_PATTERNS):
+    ROUND6_RULES.append({"type": "fractions_frames", "grades": next(g for k, g, p in FRAME_PATTERNS if k == _k), "note": "round 6: frame (" + _k + ")",
+                         "pattern": "|".join("(?:" + p + ")" for k, g, p in FRAME_PATTERNS if k == _k)})
+
+
+# fractions_dec_shift with an exponent (G5 Powers of 10: "Draw the arrows. Find 380 ÷ 10².")
+SHIFT_EXP_PATTERN = r"^Draw the arrows\.(?: Find)? (\d+) (÷|×) 10([¹²³])(?:\.| = \?) \| \d+ [÷×] 10[¹²³] =$"
+
+
+def shift_exp_params(text, answer, pic, P):
+    m = re.match(SHIFT_EXP_PATTERN, text)
+    if not m:
+        return {}
+    a, p = m.group(1), "¹²³".index(m.group(3)) + 1
+    return {"exp": 1, "op": m.group(2), "power": p, "key": None, "tier": min(len(a), 3) - 1 if m.group(2) == "÷" else 0}
+
+
+ROUND5_PARAMS["fractions_dec_shift"] = shift_exp_params
+ROUND6_RULES.append({"type": "fractions_dec_shift", "grades": "G5", "note": "round 6: × or ÷ by a power of 10 with an exponent", "pattern": SHIFT_EXP_PATTERN})
