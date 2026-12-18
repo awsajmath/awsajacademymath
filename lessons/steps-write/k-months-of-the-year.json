@@ -45,5 +45,35 @@
    "3 + 2 = 5."
   ],
   "answer": "3 + 2 = 5."
+ },
+ "pre-0": {
+  "goal": "We find: how many days are in a week.",
+  "steps": [
+   "Say the days, Sunday to Saturday.",
+   "Count them: Sunday 1 ... Saturday 7.",
+   "So there are 7 days in a week."
+  ],
+  "why": "Sunday, Monday, Tuesday, Wednesday, Thursday, Friday, Saturday: 7 days.",
+  "say": [
+   "Say the days.",
+   "Count them.",
+   "A week has 7 days."
+  ],
+  "answer": "There are 7 days in a week."
+ },
+ "youdo-1": {
+  "goal": "We find: how many months are in a year.",
+  "steps": [
+   "Say the months, January to December.",
+   "Count them: January 1, February 2 ... December 12.",
+   "So there are 12 months in a year."
+  ],
+  "why": "January to December is 12 months.",
+  "say": [
+   "Say the months.",
+   "Count them.",
+   "1 year is 12 months."
+  ],
+  "answer": "There are 12 months in a year."
  }
 }

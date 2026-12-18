@@ -1,0 +1,304 @@
+{
+ "warm-1": {
+  "goal": "We find: the hours in 1 day.",
+  "steps": [
+   "The hour hand goes round 2 times in 1 day.",
+   "Each time round is 12 hours: 12 + 12 = 24.",
+   "So 1 day = 24 hours."
+  ],
+  "why": "The hour hand goes round once for 12 hours, and 2 times in a day: 12 + 12 = 24.",
+  "say": [
+   "The hour hand goes round 2 times.",
+   "12 + 12 = 24.",
+   "1 day is 24 hours."
+  ],
+  "answer": "1 day = 24 hours."
+ },
+ "pre-0": {
+  "goal": "We find: the minutes from 4:45 to 5:00.",
+  "steps": [
+   "Start at 4:45.",
+   "Count on in 5s to 5:00: 50, 55, 5:00.",
+   "That is 3 jumps of 5: 15 minutes.",
+   "So from 4:45 to 5:00 is 15 minutes."
+  ],
+  "why": "From 4:45 to 5:00 the long hand moves 15 minutes.",
+  "say": [
+   "Start at 4:45.",
+   "Count on in 5s.",
+   "It is 15 minutes."
+  ],
+  "answer": "From 4:45 to 5:00 is 15 minutes."
+ },
+ "ido-0": {
+  "goal": "We find: the end time.",
+  "steps": [
+   "Start at 4:10 p.m.",
+   "Jump on 25 minutes to 4:35 p.m.",
+   "So the end time is 4:35 p.m."
+  ],
+  "why": "From 4:10 p.m. to 4:35 p.m. is 25 minutes.",
+  "say": [
+   "Start at 4:10 p.m.",
+   "Count on 25 minutes.",
+   "It ends at 4:35 p.m."
+  ],
+  "answer": "The end time is 4:35 p.m."
+ },
+ "ido-1": {
+  "goal": "We find: the end time.",
+  "steps": [
+   "Start at 6:45 p.m.",
+   "Jump on 1 hour to 7:45 p.m.",
+   "Jump on 15 minutes to 8:00 p.m.",
+   "Jump on 8 more minutes to 8:08 p.m.",
+   "So the film ends at 8:08 p.m."
+  ],
+  "why": "From 6:45 p.m. to 8:08 p.m. is 1 hour and 23 minutes.",
+  "say": [
+   "Start at 6:45 p.m.",
+   "Jump the hours first.",
+   "It ends at 8:08 p.m."
+  ],
+  "answer": "The film ends at 8:08 p.m."
+ },
+ "ido-2": {
+  "goal": "We find: the start time.",
+  "steps": [
+   "Start at 8:45 p.m. Count back.",
+   "Jump back 1 hour to 7:45 p.m.",
+   "Jump back 30 minutes to 7:15 p.m.",
+   "So it starts at 7:15 p.m."
+  ],
+  "why": "From 7:15 p.m. to 8:45 p.m. is 1 hour and 30 minutes.",
+  "say": [
+   "Count back from 8:45 p.m.",
+   "Jump the hours first.",
+   "It starts at 7:15 p.m."
+  ],
+  "answer": "It starts at 7:15 p.m."
+ },
+ "wedo-0": {
+  "goal": "We find: the end time.",
+  "steps": [
+   "Start at 4:10 p.m.",
+   "Jump on 45 minutes to 4:55 p.m.",
+   "So football ends at 4:55 p.m."
+  ],
+  "why": "From 4:10 p.m. to 4:55 p.m. is 45 minutes.",
+  "say": [
+   "Start at 4:10 p.m.",
+   "Count on 45 minutes.",
+   "It ends at 4:55 p.m."
+  ],
+  "answer": "Football ends at 4:55 p.m."
+ },
+ "wedo-1": {
+  "goal": "We find: the time 52 minutes after 11:49.",
+  "steps": [
+   "Start at 11:49.",
+   "Jump on 11 minutes to 12:00.",
+   "Jump on 41 more minutes to 12:41.",
+   "So the time is 12:41. Draw the hands at 12:41."
+  ],
+  "why": "From 11:49 to 12:41 is 52 minutes.",
+  "say": [
+   "Start at 11:49.",
+   "Jump to the o’clock first.",
+   "It ends at 12:41."
+  ],
+  "answer": "The time is 12:41."
+ },
+ "wedo-2": {
+  "goal": "We find: 75 minutes in hours and minutes.",
+  "steps": [
+   "1 hour is 60 minutes.",
+   "Draw a bar of 75. Cut off 60 minutes: 1 hour.",
+   "75 − 60 = 15 minutes are left.",
+   "So 75 minutes = 1 hour and 15 minutes."
+  ],
+  "why": "1 hour is 60 minutes, and 60 + 15 = 75.",
+  "say": [
+   "1 hour is 60 minutes.",
+   "Cut off 60: 1 hour.",
+   "15 minutes are left."
+  ],
+  "answer": "75 minutes = 1 hour and 15 minutes."
+ },
+ "wedo-3": {
+  "goal": "We decide: does the show end at 5:75?",
+  "steps": [
+   "A clock has no 5:75. An hour has 60 minutes.",
+   "75 minutes is 60 + 15: 1 hour and 15 minutes.",
+   "Start at 5:00 p.m. Jump on 1 hour to 6:00.",
+   "Jump on 15 minutes to 6:15.",
+   "So circle False. It ends at 6:15 p.m."
+  ],
+  "why": "After 60 minutes a new hour starts, so 75 minutes after 5:00 is 6:15.",
+  "say": [
+   "An hour has 60 minutes.",
+   "75 minutes is 1 hour and 15.",
+   "It ends at 6:15 p.m."
+  ],
+  "answer": "False. It ends at 6:15 p.m."
+ },
+ "youdo-0": {
+  "goal": "We find: the end time.",
+  "steps": [
+   "Start at 9:15 a.m.",
+   "Jump on 30 minutes to 9:45 a.m.",
+   "So class ends at 9:45 a.m."
+  ],
+  "why": "From 9:15 a.m. to 9:45 a.m. is 30 minutes.",
+  "say": [
+   "Start at 9:15 a.m.",
+   "Count on 30 minutes.",
+   "It ends at 9:45 a.m."
+  ],
+  "answer": "Class ends at 9:45 a.m."
+ },
+ "youdo-3": {
+  "goal": "We find: the end time.",
+  "steps": [
+   "Start at 1:30 p.m.",
+   "Jump on 30 minutes to 2:00 p.m.",
+   "Jump on 15 more minutes to 2:15 p.m.",
+   "So science ends at 2:15 p.m."
+  ],
+  "why": "From 1:30 p.m. to 2:15 p.m. is 45 minutes.",
+  "say": [
+   "Start at 1:30 p.m.",
+   "Jump to the o’clock first.",
+   "It ends at 2:15 p.m."
+  ],
+  "answer": "Science ends at 2:15 p.m."
+ },
+ "youdo-6": {
+  "goal": "We find: the time Ali starts to drive.",
+  "steps": [
+   "Start at 7:10 a.m. Count back.",
+   "Jump back 1 hour to 6:10 a.m.",
+   "Jump back 10 minutes to 6:00 a.m.",
+   "So Ali starts at 6:00 a.m."
+  ],
+  "why": "From 6:00 a.m. to 7:10 a.m. is 1 hour and 10 minutes.",
+  "say": [
+   "Count back from 7:10 a.m.",
+   "Jump the hours first.",
+   "It starts at 6:00 a.m."
+  ],
+  "answer": "Ali starts at 6:00 a.m."
+ },
+ "exit-0": {
+  "goal": "We find: the end time.",
+  "steps": [
+   "Start at 3:40 p.m.",
+   "Jump on 20 minutes to 4:00 p.m.",
+   "Jump on 25 more minutes to 4:25 p.m.",
+   "So football ends at 4:25 p.m."
+  ],
+  "why": "From 3:40 p.m. to 4:25 p.m. is 45 minutes.",
+  "say": [
+   "Start at 3:40 p.m.",
+   "Jump to the o’clock first.",
+   "It ends at 4:25 p.m."
+  ],
+  "answer": "Football ends at 4:25 p.m.",
+  "note": "Exit answer key is empty; 4:25 p.m. is from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: the start time.",
+  "steps": [
+   "Start at 5:50 p.m. Count back.",
+   "Jump back 1 hour to 4:50 p.m.",
+   "Jump back 20 minutes to 4:30 p.m.",
+   "So the game starts at 4:30 p.m."
+  ],
+  "why": "From 4:30 p.m. to 5:50 p.m. is 1 hour and 20 minutes.",
+  "say": [
+   "Count back from 5:50 p.m.",
+   "Jump the hours first.",
+   "It starts at 4:30 p.m."
+  ],
+  "answer": "The game starts at 4:30 p.m.",
+  "note": "Exit answer key is empty; 4:30 p.m. is from the guide."
+ },
+ "youdo-1": {
+  "goal": "We find: the time 20 minutes after 3:10.",
+  "steps": [
+   "Start at 3:10.",
+   "Jump on 20 minutes to 3:30.",
+   "So the end time is 3:30. The long hand is on the 6."
+  ],
+  "why": "From 3:10 to 3:30 is 20 minutes.",
+  "say": [
+   "Start at 3:10.",
+   "Count on 20 minutes.",
+   "It ends at 3:30."
+  ],
+  "answer": "The end time is 3:30."
+ },
+ "youdo-2": {
+  "goal": "We decide: the end time of lunch.",
+  "steps": [
+   "Start at 12:00.",
+   "Count on 40 minutes in 10s: 12:10, 12:20, 12:30, 12:40.",
+   "a) 12:04 is 4 minutes. c) 1:40 is 1 hour 40. d) 4:00: no.",
+   "So circle b) 12:40."
+  ],
+  "why": "40 minutes after 12:00 is 12:40.",
+  "say": [
+   "Start at 12:00.",
+   "Count on 40 minutes.",
+   "Lunch ends at 12:40."
+  ],
+  "answer": "Lunch ends at b) 12:40."
+ },
+ "youdo-4": {
+  "goal": "We find: the time 35 minutes after 10:50.",
+  "steps": [
+   "Start at 10:50.",
+   "Jump on 10 minutes to 11:00.",
+   "Jump on 25 more minutes to 11:25.",
+   "So the time is 11:25. Draw the hands at 11:25."
+  ],
+  "why": "From 10:50 to 11:25 is 35 minutes.",
+  "say": [
+   "Start at 10:50.",
+   "Jump to the o’clock first.",
+   "It ends at 11:25."
+  ],
+  "answer": "The time is 11:25."
+ },
+ "youdo-5": {
+  "goal": "We find: the start time.",
+  "steps": [
+   "Start at 10:50 a.m. Count back.",
+   "Jump back 30 minutes to 10:20 a.m.",
+   "So math starts at 10:20 a.m."
+  ],
+  "why": "From 10:20 a.m. to 10:50 a.m. is 30 minutes.",
+  "say": [
+   "Count back from 10:50 a.m.",
+   "Count back 30 minutes.",
+   "It starts at 10:20 a.m."
+  ],
+  "answer": "Math starts at 10:20 a.m."
+ },
+ "youdo-7": {
+  "goal": "We decide: does the show end at 4:30?",
+  "steps": [
+   "90 minutes is 60 + 30: 1 hour and 30 minutes.",
+   "Start at 3:00 p.m. Jump on 1 hour to 4:00.",
+   "Jump on 30 minutes to 4:30.",
+   "So circle Yes. 90 minutes after 3:00 is 4:30."
+  ],
+  "why": "60 + 30 = 90, so 90 minutes after 3:00 is 4:30.",
+  "say": [
+   "90 minutes is 1 hour and 30.",
+   "3:00 + 1 hour is 4:00.",
+   "Omar is right."
+  ],
+  "answer": "Yes. 90 minutes after 3:00 is 4:30."
+ }
+}

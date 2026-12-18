@@ -1,0 +1,327 @@
+{
+ "pre-0": {
+  "goal": "We find: the seconds in 1 minute.",
+  "steps": [
+   "The second hand goes round once in 1 minute.",
+   "Count in 5s round the clock: 5, 10, 15 ... 60.",
+   "So 1 minute = 60 seconds."
+  ],
+  "why": "12 jumps of 5 seconds take the second hand all the way round: 60.",
+  "say": [
+   "The second hand goes round once.",
+   "Count in 5s.",
+   "1 minute is 60 seconds."
+  ],
+  "answer": "1 minute = 60 seconds."
+ },
+ "pre-1": {
+  "goal": "We find: the minutes in 1 hour.",
+  "steps": [
+   "The long hand goes round once in 1 hour.",
+   "Count in 5s round the clock: 5, 10, 15 ... 60.",
+   "So 1 hour = 60 minutes."
+  ],
+  "why": "12 jumps of 5 minutes take the long hand all the way round: 60.",
+  "say": [
+   "The long hand goes round once.",
+   "Count in 5s.",
+   "1 hour is 60 minutes."
+  ],
+  "answer": "1 hour = 60 minutes."
+ },
+ "pre-2": {
+  "goal": "We find: the days in 1 week.",
+  "steps": [
+   "Say the days of the week, Sunday to Saturday.",
+   "Count them: Sunday 1, Monday 2 ... Saturday 7.",
+   "So 1 week = 7 days."
+  ],
+  "why": "Sunday, Monday, Tuesday, Wednesday, Thursday, Friday and Saturday are 7 days.",
+  "say": [
+   "Say the days of the week.",
+   "Count them.",
+   "1 week is 7 days."
+  ],
+  "answer": "1 week = 7 days."
+ },
+ "ido-0": {
+  "goal": "We find: 4 time facts.",
+  "steps": [
+   "The hour hand goes round 2 times a day: 1 day = 24 hours.",
+   "January to December: 1 year = 12 months.",
+   "A year has 52 weeks: 1 year = 52 weeks.",
+   "A year has 365 days, 366 in a leap year.",
+   "So 1 day = 24 hours. 1 year = 12 months, 52 weeks, 365 days."
+  ],
+  "why": "Time does not count in tens: each unit has its own fact.",
+  "say": [
+   "1 day is 24 hours.",
+   "1 year is 12 months.",
+   "52 weeks, 365 days."
+  ],
+  "answer": "1 day = 24 hours. 1 year = 12 months = 52 weeks = 365 days (366 in a leap year)."
+ },
+ "ido-1": {
+  "goal": "We find: 3 weeks in days on the double number line.",
+  "steps": [
+   "1 week is 7 days.",
+   "Count on 7 for each week: 7, 14, 21.",
+   "3 groups of 7: 3 × 7 = 21.",
+   "So 3 weeks = 21 days."
+  ],
+  "why": "Each week adds 7 days: 3 × 7 = 21.",
+  "say": [
+   "1 week is 7 days.",
+   "7, 14, 21.",
+   "3 weeks is 21 days."
+  ],
+  "answer": "3 weeks = 21 days."
+ },
+ "ido-2": {
+  "goal": "We find: the weeks and days in 52 days.",
+  "steps": [
+   "1 week is 7 days.",
+   "Draw a bar of 52. Cut off 7 at a time.",
+   "Count in 7s: 7, 14, 21, 28, 35, 42, 49. That is 7 weeks.",
+   "52 − 49 = 3 days are left.",
+   "So 52 days = 7 weeks and 3 days."
+  ],
+  "why": "7 weeks is 7 × 7 = 49 days, and 3 more make 52.",
+  "say": [
+   "1 week is 7 days.",
+   "Count in 7s to 49.",
+   "3 days are left."
+  ],
+  "answer": "52 days = 7 weeks and 3 days."
+ },
+ "wedo-0": {
+  "goal": "We find: the months for 3 years and 4 years.",
+  "steps": [
+   "1 year is 12 months.",
+   "Count on 12 for each year: 12, 24, 36, 48.",
+   "3 years is the 3rd jump. 4 years is the 4th jump.",
+   "So 3 years = 36 months. 4 years = 48 months."
+  ],
+  "why": "Each year adds 12 months: 3 × 12 = 36 and 4 × 12 = 48.",
+  "say": [
+   "1 year is 12 months.",
+   "Count on 12.",
+   "36 and 48 months."
+  ],
+  "answer": "3 years = 36 months. 4 years = 48 months.",
+  "note": "Card text shows only 'Complete the double number line'; 3 and 4 years are from the guide."
+ },
+ "wedo-1": {
+  "goal": "We find: 5 minutes in seconds.",
+  "steps": [
+   "1 minute is 60 seconds.",
+   "Draw 5 bars of 60.",
+   "5 groups of 60: 5 × 60 = 300.",
+   "So 5 minutes = 300 seconds."
+  ],
+  "why": "Each minute is 60 seconds, so 5 minutes is 5 groups of 60.",
+  "say": [
+   "1 minute is 60 seconds.",
+   "5 × 60 = 300.",
+   "It is 300 seconds."
+  ],
+  "answer": "5 minutes = 300 seconds."
+ },
+ "wedo-2": {
+  "goal": "We find: 180 minutes in hours.",
+  "steps": [
+   "1 hour is 60 minutes.",
+   "Draw a bar of 180. Cut off 60 at a time.",
+   "How many 60s make 180? 180 ÷ 60 = 3.",
+   "So 180 minutes = 3 hours."
+  ],
+  "why": "3 hours is 3 × 60 = 180 minutes.",
+  "say": [
+   "1 hour is 60 minutes.",
+   "180 ÷ 60 = 3.",
+   "It is 3 hours."
+  ],
+  "answer": "180 minutes = 3 hours."
+ },
+ "wedo-3": {
+  "goal": "We decide: true or false for 3 time facts.",
+  "steps": [
+   "1 hour = 100 minutes: 1 hour is 60 minutes. False.",
+   "2 weeks = 14 days: 2 × 7 = 14. True.",
+   "2 days = 48 hours: 2 × 24 = 48. True.",
+   "So False, True, True."
+  ],
+  "why": "Time does not use 100: 1 hour is 60 minutes. The other 2 facts check out.",
+  "say": [
+   "1 hour = 100 minutes: false.",
+   "2 weeks = 14 days: true.",
+   "2 days = 48 hours: true."
+  ],
+  "answer": "1 hour = 100 minutes: False. 2 weeks = 14 days: True. 2 days = 48 hours: True."
+ },
+ "youdo-0": {
+  "goal": "We find: 2 days in hours.",
+  "steps": [
+   "1 day is 24 hours.",
+   "Draw 2 bars of 24.",
+   "2 groups of 24: 2 × 24 = 48.",
+   "So 2 days = 48 hours."
+  ],
+  "why": "Each day is 24 hours, so 2 days is 2 groups of 24.",
+  "say": [
+   "1 day is 24 hours.",
+   "2 × 24 = 48.",
+   "It is 48 hours."
+  ],
+  "answer": "2 days = 48 hours."
+ },
+ "youdo-1": {
+  "goal": "We find: 4 weeks in days.",
+  "steps": [
+   "1 week is 7 days.",
+   "Draw 4 bars of 7.",
+   "4 groups of 7: 4 × 7 = 28.",
+   "So 4 weeks = 28 days."
+  ],
+  "why": "Each week is 7 days, so 4 weeks is 4 groups of 7.",
+  "say": [
+   "1 week is 7 days.",
+   "4 × 7 = 28.",
+   "It is 28 days."
+  ],
+  "answer": "4 weeks = 28 days."
+ },
+ "youdo-2": {
+  "goal": "We find: 3 hours in minutes.",
+  "steps": [
+   "1 hour is 60 minutes.",
+   "Draw 3 bars of 60.",
+   "3 groups of 60: 3 × 60 = 180.",
+   "So 3 hours = 180 minutes."
+  ],
+  "why": "Each hour is 60 minutes, so 3 hours is 3 groups of 60.",
+  "say": [
+   "1 hour is 60 minutes.",
+   "3 × 60 = 180.",
+   "It is 180 minutes."
+  ],
+  "answer": "3 hours = 180 minutes."
+ },
+ "youdo-3": {
+  "goal": "We find: 240 seconds in minutes.",
+  "steps": [
+   "1 minute is 60 seconds.",
+   "Draw a bar of 240. Cut off 60 at a time.",
+   "How many 60s make 240? 240 ÷ 60 = 4.",
+   "So 240 seconds = 4 minutes."
+  ],
+  "why": "4 minutes is 4 × 60 = 240 seconds.",
+  "say": [
+   "1 minute is 60 seconds.",
+   "240 ÷ 60 = 4.",
+   "It is 4 minutes."
+  ],
+  "answer": "240 seconds = 4 minutes."
+ },
+ "youdo-6": {
+  "goal": "We decide: is Jo right about 52 days?",
+  "steps": [
+   "1 week is 7 days. Count in 7s: 7 × 7 = 49.",
+   "52 − 49 = 3 days are left over.",
+   "52 days is 7 weeks and 3 days.",
+   "So circle No. 52 days = 7 weeks and 3 days."
+  ],
+  "why": "Days left over are still days: 52 days is 7 weeks and 3 days.",
+  "say": [
+   "7 × 7 = 49.",
+   "3 days are left over.",
+   "Jo is not right."
+  ],
+  "answer": "No. 52 days = 7 weeks and 3 days."
+ },
+ "exit-0": {
+  "goal": "We find: 7 minutes in seconds.",
+  "steps": [
+   "1 minute is 60 seconds.",
+   "Draw 7 bars of 60.",
+   "7 groups of 60: 7 × 60 = 420.",
+   "So 7 minutes = 420 seconds."
+  ],
+  "why": "Each minute is 60 seconds, so 7 minutes is 7 groups of 60.",
+  "say": [
+   "1 minute is 60 seconds.",
+   "7 × 60 = 420.",
+   "It is 420 seconds."
+  ],
+  "answer": "7 minutes = 420 seconds.",
+  "note": "Exit answer key is empty; 420 is from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: 45 days in weeks and days.",
+  "steps": [
+   "1 week is 7 days.",
+   "Draw a bar of 45. Cut off 7 at a time.",
+   "Count in 7s: 7, 14, 21, 28, 35, 42. That is 6 weeks.",
+   "45 − 42 = 3 days are left.",
+   "So 45 days = 6 weeks and 3 days."
+  ],
+  "why": "6 weeks is 6 × 7 = 42 days, and 3 more make 45.",
+  "say": [
+   "1 week is 7 days.",
+   "Count in 7s to 42.",
+   "3 days are left."
+  ],
+  "answer": "45 days = 6 weeks and 3 days.",
+  "note": "Exit answer key is empty; 6 weeks and 3 days is from the guide."
+ },
+ "youdo-4": {
+  "goal": "We find: the weeks and days in 30 days.",
+  "steps": [
+   "1 week is 7 days.",
+   "Draw a bar of 30. Cut off 7 at a time.",
+   "Count in 7s: 7, 14, 21, 28. That is 4 weeks.",
+   "30 − 28 = 2 days are left.",
+   "So 30 days = 4 weeks and 2 days."
+  ],
+  "why": "4 weeks is 4 × 7 = 28 days, and 2 more make 30.",
+  "say": [
+   "1 week is 7 days.",
+   "Count in 7s to 28.",
+   "2 days are left."
+  ],
+  "answer": "30 days = 4 weeks and 2 days."
+ },
+ "youdo-5": {
+  "goal": "We decide: the best estimate for a school day.",
+  "steps": [
+   "6 seconds is too short. Cross it out.",
+   "6 minutes is too short. Cross it out.",
+   "6 weeks is too long. Cross it out.",
+   "So circle c) 6 hours."
+  ],
+  "why": "A school day lasts from morning to afternoon: about 6 hours.",
+  "say": [
+   "Seconds and minutes are too short.",
+   "Weeks are too long.",
+   "A school day is 6 hours."
+  ],
+  "answer": "A school day is about c) 6 hours."
+ },
+ "youdo-7": {
+  "goal": "We decide: who is faster.",
+  "steps": [
+   "Change Mo’s time to seconds: 5 × 60 = 300.",
+   "300 + 6 = 306 seconds.",
+   "Compare 306 and 298. 298 is less.",
+   "Fewer seconds is faster.",
+   "So Eva is faster."
+  ],
+  "why": "Mo takes 306 seconds and Eva takes 298, which is less time.",
+  "say": [
+   "Change to the same unit.",
+   "Mo is 306 seconds.",
+   "Eva is faster."
+  ],
+  "answer": "Eva is faster: 298 seconds is less than 306 seconds."
+ }
+}

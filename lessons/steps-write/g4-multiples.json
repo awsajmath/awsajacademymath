@@ -1,0 +1,18 @@
+{
+ "warm-3": {
+  "goal": "We find: how long from 8:10 to 8:45.",
+  "steps": [
+   "Start at 8:10.",
+   "Count on in 5s to 8:45: 15, 20, 25, 30, 35, 40, 45.",
+   "That is 7 jumps of 5: 35 minutes.",
+   "So from 8:10 to 8:45 is 35 minutes."
+  ],
+  "why": "From 8:10 to 8:45 the long hand moves 35 minutes.",
+  "say": [
+   "Start at 8:10.",
+   "Count on in 5s.",
+   "It is 35 minutes."
+  ],
+  "answer": "From 8:10 to 8:45 is 35 minutes."
+ }
+}

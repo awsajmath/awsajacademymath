@@ -1,0 +1,17 @@
+{
+ "youdo-0": {
+  "goal": "We find: the months in 1 year.",
+  "steps": [
+   "Say the months, January to December.",
+   "Count them: January 1, February 2 ... December 12.",
+   "So there are 12 months in 1 year."
+  ],
+  "why": "January to December is 12 months.",
+  "say": [
+   "Say the months.",
+   "Count them.",
+   "1 year is 12 months."
+  ],
+  "answer": "There are 12 months in 1 year."
+ }
+}

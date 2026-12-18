@@ -1,0 +1,292 @@
+{
+ "pre-0": {
+  "goal": "We find: the days in 1 week.",
+  "steps": [
+   "Say the days of the week, Sunday to Saturday.",
+   "Count them: Sunday 1, Monday 2 ... Saturday 7.",
+   "So 1 week = 7 days."
+  ],
+  "why": "Sunday, Monday, Tuesday, Wednesday, Thursday, Friday and Saturday are 7 days.",
+  "say": [
+   "Say the days of the week.",
+   "Count them.",
+   "1 week is 7 days."
+  ],
+  "answer": "1 week = 7 days."
+ },
+ "ido-0": {
+  "goal": "We find: the hours in 1 day.",
+  "steps": [
+   "Point to midnight on the day line.",
+   "Count the a.m. hours to 12 noon: 12.",
+   "Count the p.m. hours to midnight: 12.",
+   "Add: 12 + 12 = 24.",
+   "So there are 24 hours in 1 day."
+  ],
+  "why": "The hour hand goes round 2 times: 12 a.m. hours and 12 p.m. hours.",
+  "say": [
+   "12 a.m. hours.",
+   "12 p.m. hours.",
+   "12 + 12 = 24 hours."
+  ],
+  "answer": "There are 24 hours in 1 day."
+ },
+ "ido-1": {
+  "goal": "We find: the hours in 2 days.",
+  "steps": [
+   "1 day is 24 hours.",
+   "Draw 2 bars of 24.",
+   "Add: 24 + 24 = 48.",
+   "So there are 48 hours in 2 days."
+  ],
+  "why": "Each day is 24 hours, so 2 days is 24 + 24.",
+  "say": [
+   "Each day is 24 hours.",
+   "24 + 24 = 48.",
+   "2 days is 48 hours."
+  ],
+  "answer": "There are 48 hours in 2 days."
+ },
+ "ido-2": {
+  "goal": "We find: the days in 48 hours.",
+  "steps": [
+   "1 day is 24 hours.",
+   "Draw a bar of 48. Cut off 24 at a time.",
+   "Count in 24s: 24, 48. That is 2 groups.",
+   "So 48 hours = 2 days."
+  ],
+  "why": "2 groups of 24 hours make 48: 24 + 24 = 48.",
+  "say": [
+   "24 hours is 1 day.",
+   "Count in 24s: 24, 48.",
+   "48 hours is 2 days."
+  ],
+  "answer": "48 hours = 2 days."
+ },
+ "wedo-0": {
+  "goal": "We find: the hours in 3 days.",
+  "steps": [
+   "1 day is 24 hours.",
+   "2 days is 48 hours.",
+   "Add 24 more for day 3: 48 + 24 = 72.",
+   "So there are 72 hours in 3 days."
+  ],
+  "why": "Each day adds 24 hours: 24, 48, 72.",
+  "say": [
+   "Each day adds 24 hours.",
+   "48 + 24 = 72.",
+   "3 days is 72 hours."
+  ],
+  "answer": "There are 72 hours in 3 days."
+ },
+ "wedo-1": {
+  "goal": "We find: the order of the times of day.",
+  "steps": [
+   "A day starts in the morning: 1.",
+   "Midday is the middle of the day: 2.",
+   "Afternoon comes after midday: 3.",
+   "Evening comes last: 4.",
+   "So morning 1, midday 2, afternoon 3, evening 4."
+  ],
+  "why": "The sun goes up in the morning, is high at midday, and goes down in the evening.",
+  "say": [
+   "Morning, midday,",
+   "afternoon, evening."
+  ],
+  "answer": "Morning 1, midday 2, afternoon 3, evening 4."
+ },
+ "wedo-2": {
+  "goal": "We decide: is 1 day 12 hours?",
+  "steps": [
+   "1 day is 24 hours.",
+   "12 hours is only half a day.",
+   "12 is not 24.",
+   "So circle False. 1 day is 24 hours."
+  ],
+  "why": "The hour hand goes round 2 times in a day: 12 + 12 = 24.",
+  "say": [
+   "1 day is 24 hours.",
+   "12 hours is half a day.",
+   "It is false."
+  ],
+  "answer": "False. 1 day is 24 hours."
+ },
+ "wedo-3": {
+  "goal": "We decide: is Omar right that it is night?",
+  "steps": [
+   "11 o’clock comes 2 times a day.",
+   "It can be 11 a.m., in the morning.",
+   "It can be 11 p.m., at night.",
+   "The words do not say a.m. or p.m.",
+   "So circle We cannot tell."
+  ],
+  "why": "11 o’clock is 11 a.m. or 11 p.m., and we do not know which.",
+  "say": [
+   "11 o’clock comes 2 times a day.",
+   "11 a.m. or 11 p.m.",
+   "We cannot tell."
+  ],
+  "answer": "We cannot tell."
+ },
+ "youdo-0": {
+  "goal": "We find: the hours in 1 day.",
+  "steps": [
+   "The hour hand goes round 2 times in 1 day.",
+   "Each time round is 12 hours: 12 + 12 = 24.",
+   "So 1 day = 24 hours."
+  ],
+  "why": "The hour hand goes round once for 12 hours, and 2 times in a day: 12 + 12 = 24.",
+  "say": [
+   "The hour hand goes round 2 times.",
+   "12 + 12 = 24.",
+   "1 day is 24 hours."
+  ],
+  "answer": "1 day = 24 hours."
+ },
+ "youdo-3": {
+  "goal": "We find: the days in 72 hours.",
+  "steps": [
+   "1 day is 24 hours.",
+   "Draw a bar of 72. Cut off 24 at a time.",
+   "Count in 24s: 24, 48, 72. That is 3 groups.",
+   "So 72 hours = 3 days."
+  ],
+  "why": "3 groups of 24 hours make 72: 24 + 24 + 24 = 72.",
+  "say": [
+   "24 hours is 1 day.",
+   "24, 48, 72.",
+   "72 hours is 3 days."
+  ],
+  "answer": "72 hours = 3 days."
+ },
+ "youdo-6": {
+  "goal": "We find: the hours at school, and how many more in 4 whole days.",
+  "steps": [
+   "1. School: add 6 four times: 6 + 6 + 6 + 6 = 24 hours.",
+   "2. 4 whole days: 24 + 24 + 24 + 24 = 96 hours.",
+   "Find the difference: 96 − 24 = 72.",
+   "So Sara is at school 24 hours. 4 whole days have 72 more hours."
+  ],
+  "why": "4 days are 96 hours, and 96 − 24 = 72.",
+  "say": [
+   "School is 6 hours, 4 times.",
+   "That is 24 hours.",
+   "4 days is 96 hours.",
+   "96 − 24 = 72 more."
+  ],
+  "answer": "Sara is at school 24 hours. 4 whole days have 72 more hours."
+ },
+ "exit-0": {
+  "goal": "We find: the hours in 1 day and the days in 1 week.",
+  "steps": [
+   "The hour hand goes round 2 times a day: 12 + 12 = 24.",
+   "Say the days, Sunday to Saturday, and count: 7.",
+   "So 1 day = 24 hours. 1 week = 7 days."
+  ],
+  "why": "A day is 2 turns of 12 hours, and a week is Sunday to Saturday.",
+  "say": [
+   "1 day is 24 hours.",
+   "1 week is 7 days."
+  ],
+  "answer": "1 day = 24 hours. 1 week = 7 days.",
+  "note": "Exit answer key is empty; 24 and 7 are from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: the hours in 4 days.",
+  "steps": [
+   "Add 24 for each day.",
+   "24, 48, 72 for 3 days.",
+   "Add 24 for day 4: 72 + 24 = 96.",
+   "So 4 days = 96 hours."
+  ],
+  "why": "4 groups of 24 hours: 24 + 24 + 24 + 24 = 96.",
+  "say": [
+   "Each day adds 24 hours.",
+   "72 + 24 = 96.",
+   "4 days is 96 hours."
+  ],
+  "answer": "4 days = 96 hours.",
+  "note": "Exit answer key is empty; 96 is from the guide."
+ },
+ "youdo-1": {
+  "goal": "We decide: the hours in 1 day.",
+  "steps": [
+   "1 day is 2 turns of the hour hand: 12 + 12.",
+   "a) 7 is the days in a week. b) 12 is 1 turn. No.",
+   "d) 60 is the minutes in an hour. No.",
+   "So circle c) 24."
+  ],
+  "why": "The hour hand goes round 2 times a day: 12 + 12 = 24.",
+  "say": [
+   "1 day is 2 turns.",
+   "12 + 12 = 24.",
+   "1 day is 24 hours."
+  ],
+  "answer": "1 day has c) 24 hours."
+ },
+ "youdo-2": {
+  "goal": "We find: the hours in 2 days.",
+  "steps": [
+   "1 day is 24 hours. Draw 2 bars of 24.",
+   "Add the ones: 4 + 4 = 8. Add the tens: 20 + 20 = 40.",
+   "40 + 8 = 48.",
+   "So 2 days = 48 hours."
+  ],
+  "why": "Each day is 24 hours: 24 + 24 = 48.",
+  "say": [
+   "Each day is 24 hours.",
+   "24 + 24 = 48.",
+   "2 days is 48 hours."
+  ],
+  "answer": "2 days = 48 hours."
+ },
+ "youdo-4": {
+  "goal": "We decide: <, > or = for 30 hours and 1 day.",
+  "steps": [
+   "Change 1 day to hours: 24 hours.",
+   "Compare 30 and 24.",
+   "30 is greater than 24.",
+   "So 30 hours > 1 day."
+  ],
+  "why": "1 day is 24 hours, and 30 is more than 24.",
+  "say": [
+   "1 day is 24 hours.",
+   "30 is greater than 24.",
+   "30 hours > 1 day."
+  ],
+  "answer": "30 hours > 1 day."
+ },
+ "youdo-5": {
+  "goal": "We decide: which facts are true.",
+  "steps": [
+   "1 day = 24 hours: true.",
+   "1 week = 7 days: true.",
+   "1 day = 60 hours: false. A day is 24 hours.",
+   "1 hour = 60 minutes: true.",
+   "So circle the 3 true facts: 24 hours, 7 days, 60 minutes."
+  ],
+  "why": "A day is 24 hours, not 60. The other 3 facts are right.",
+  "say": [
+   "1 day = 24 hours.",
+   "1 week = 7 days.",
+   "1 hour = 60 minutes."
+  ],
+  "answer": "1 day = 24 hours, 1 week = 7 days, 1 hour = 60 minutes."
+ },
+ "youdo-7": {
+  "goal": "We decide: is 2 days 48 hours?",
+  "steps": [
+   "1 day is 24 hours.",
+   "2 days is 24 + 24.",
+   "24 + 24 = 48.",
+   "So circle Yes. 1 day = 24 hours, and 24 + 24 = 48."
+  ],
+  "why": "Each day is 24 hours, and 2 of them make 48.",
+  "say": [
+   "Each day is 24 hours.",
+   "24 + 24 = 48.",
+   "Tiny is right."
+  ],
+  "answer": "Yes. 1 day = 24 hours, and 24 + 24 = 48."
+ }
+}

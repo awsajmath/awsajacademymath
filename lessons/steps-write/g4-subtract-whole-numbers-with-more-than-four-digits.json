@@ -1,0 +1,18 @@
+{
+ "warm-3": {
+  "goal": "We find: 2 hours in minutes.",
+  "steps": [
+   "1 hour is 60 minutes.",
+   "Draw 2 bars of 60.",
+   "Add: 60 + 60 = 120.",
+   "So 2 hours = 120 minutes."
+  ],
+  "why": "Each hour is 60 minutes, so 2 hours is 2 groups of 60.",
+  "say": [
+   "1 hour is 60 minutes.",
+   "60 + 60 = 120.",
+   "It is 120 minutes."
+  ],
+  "answer": "2 hours = 120 minutes."
+ }
+}

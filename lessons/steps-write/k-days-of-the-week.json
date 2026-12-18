@@ -45,5 +45,20 @@
    "8 − 3 = 5."
   ],
   "answer": "8 − 3 = 5."
+ },
+ "wedo-3": {
+  "goal": "We find: how many days are in a week.",
+  "steps": [
+   "Touch the first day: Sunday. Say 1.",
+   "Touch each day once and count: Monday 2 ... Saturday 7.",
+   "So there are 7 days in a week."
+  ],
+  "why": "Sunday to Saturday is 7 days. We count each day once.",
+  "say": [
+   "I touch each day.",
+   "I count each day once.",
+   "A week has 7 days."
+  ],
+  "answer": "There are 7 days in a week."
  }
 }

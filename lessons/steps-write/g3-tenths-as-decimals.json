@@ -1,0 +1,17 @@
+{
+ "warm-3": {
+  "goal": "We find: how many minutes are in half an hour.",
+  "steps": [
+   "Draw a clock. Shade half of it: 12 round to the 6.",
+   "Count the 5s in the shaded part: 5, 10, 15, 20, 25, 30.",
+   "So there are 30 minutes in half an hour."
+  ],
+  "why": "The long hand moves 30 minutes from the 12 to the 6.",
+  "say": [
+   "Half an hour.",
+   "12 round to the 6.",
+   "It is 30 minutes."
+  ],
+  "answer": "There are 30 minutes in half an hour."
+ }
+}

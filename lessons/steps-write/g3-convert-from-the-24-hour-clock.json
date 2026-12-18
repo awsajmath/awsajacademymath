@@ -14,5 +14,299 @@
    "18 − 12 = 6."
   ],
   "answer": "18 − 12 = 6."
+ },
+ "pre-0": {
+  "goal": "We find: 3:00 p.m. on the 24-hour clock.",
+  "steps": [
+   "Find 3:00 p.m. on the day line. It is after 12 noon.",
+   "It is p.m. Count on 12 hours: 3 + 12 = 15.",
+   "The minutes stay 00.",
+   "So 3:00 p.m. is 15:00."
+  ],
+  "why": "p.m. hours come after the 12 morning hours: 3 + 12 = 15.",
+  "say": [
+   "It is p.m.",
+   "3 + 12 = 15.",
+   "It is 15:00."
+  ],
+  "answer": "3:00 p.m. is 15:00."
+ },
+ "ido-0": {
+  "goal": "We find: 09:00 as a 12-hour time.",
+  "steps": [
+   "Find 09 on the day line. It is before 12 noon.",
+   "09 is less than 13. The hour stays 9.",
+   "The minutes stay 00.",
+   "So 09:00 is 9:00 a.m."
+  ],
+  "why": "09 is before 12 noon, so it is a.m. and the hour stays.",
+  "say": [
+   "09 is less than 13.",
+   "The hour stays.",
+   "It is 9:00 a.m."
+  ],
+  "answer": "09:00 is 9:00 a.m."
+ },
+ "ido-1": {
+  "goal": "We find: 18:10 as a 12-hour time.",
+  "steps": [
+   "Find 18 on the day line. It is after 12 noon.",
+   "18 is 13 or more. Jump back 12 hours: 18 − 12 = 6.",
+   "The minutes stay 10.",
+   "So 18:10 is 6:10 p.m."
+  ],
+  "why": "18 − 12 = 6, and an hour after 12 noon is p.m.",
+  "say": [
+   "18 is 13 or more.",
+   "18 − 12 = 6.",
+   "It is 6:10 p.m."
+  ],
+  "answer": "18:10 is 6:10 p.m."
+ },
+ "ido-2": {
+  "goal": "We find: 00:45 as a 12-hour time.",
+  "steps": [
+   "Find 00 on the day line. It is midnight, the start of the day.",
+   "On a 12-hour clock, midnight is 12 a.m.",
+   "The minutes stay 45.",
+   "So 00:45 is 12:45 a.m."
+  ],
+  "why": "00 is midnight, and midnight is 12 a.m. on a 12-hour clock.",
+  "say": [
+   "00 is midnight.",
+   "Midnight is 12 a.m.",
+   "00:45 is 12:45 a.m."
+  ],
+  "answer": "00:45 is 12:45 a.m."
+ },
+ "wedo-0": {
+  "goal": "We find: 21:12 as a 12-hour time.",
+  "steps": [
+   "Find 21 on the day line. It is after 12 noon.",
+   "21 is 13 or more. Jump back 12 hours: 21 − 12 = 9.",
+   "The minutes stay 12.",
+   "So 21:12 is 9:12 p.m."
+  ],
+  "why": "21 − 12 = 9, and an hour after 12 noon is p.m.",
+  "say": [
+   "21 is 13 or more.",
+   "21 − 12 = 9.",
+   "It is 9:12 p.m."
+  ],
+  "answer": "21:12 is 9:12 p.m."
+ },
+ "wedo-1": {
+  "goal": "We decide: is 12:30 the same as 12:30 a.m.?",
+  "steps": [
+   "12:30 is 30 minutes after 12 noon.",
+   "12:00 noon and after is p.m.",
+   "12:30 a.m. is just after midnight. That is a different time.",
+   "So circle False. 12:30 is 12:30 p.m."
+  ],
+  "why": "On the 24-hour clock 12:30 is just after noon, and after noon is p.m.",
+  "say": [
+   "12:00 and after is p.m.",
+   "12:30 is 12:30 p.m.",
+   "Dani is not right."
+  ],
+  "answer": "False. 12:30 is 12:30 p.m."
+ },
+ "wedo-2": {
+  "goal": "We find: where the hands go for 19:50.",
+  "steps": [
+   "19 is 13 or more. Jump back 12 hours: 19 − 12 = 7.",
+   "19:50 is 7:50 p.m.",
+   "50 minutes: the long hand is on the 10.",
+   "The short hand is nearly at 8.",
+   "So draw the long hand on 10 and the short hand nearly at 8."
+  ],
+  "why": "19:50 is 7:50 p.m.: 50 minutes is the 10, and 7:50 is almost 8 o’clock.",
+  "say": [
+   "19 − 12 = 7.",
+   "19:50 is 7:50 p.m.",
+   "Long hand on 10."
+  ],
+  "answer": "19:50 is 7:50 p.m.: the long hand is on 10, the short hand nearly at 8."
+ },
+ "wedo-3": {
+  "goal": "We find: the arrival time as a 12-hour time.",
+  "steps": [
+   "Start at 16:45.",
+   "Jump on 15 minutes to 17:00.",
+   "Jump on 15 more minutes to 17:15.",
+   "17 is 13 or more: 17 − 12 = 5. 17:15 is 5:15 p.m.",
+   "So the train arrives at 5:15 p.m."
+  ],
+  "why": "From 16:45 to 17:15 is 30 minutes.",
+  "say": [
+   "Start at 16:45.",
+   "Jump to the o’clock first.",
+   "It ends at 17:15."
+  ],
+  "answer": "The train arrives at 5:15 p.m."
+ },
+ "youdo-0": {
+  "goal": "We find: 15:00 as a 12-hour time.",
+  "steps": [
+   "Find 15 on the day line. It is after 12 noon.",
+   "15 is 13 or more. Jump back 12 hours: 15 − 12 = 3.",
+   "The minutes stay 00.",
+   "So 15:00 is 3:00 p.m."
+  ],
+  "why": "15 − 12 = 3, and an hour after 12 noon is p.m.",
+  "say": [
+   "15 is 13 or more.",
+   "15 − 12 = 3.",
+   "It is 3:00 p.m."
+  ],
+  "answer": "15:00 is 3:00 p.m."
+ },
+ "youdo-1": {
+  "goal": "We find: 07:20 as a 12-hour time.",
+  "steps": [
+   "Find 07 on the day line. It is before 12 noon.",
+   "07 is less than 13. The hour stays 7.",
+   "The minutes stay 20.",
+   "So 07:20 is 7:20 a.m."
+  ],
+  "why": "07 is before 12 noon, so it is a.m. and the hour stays.",
+  "say": [
+   "07 is less than 13.",
+   "The hour stays.",
+   "It is 7:20 a.m."
+  ],
+  "answer": "07:20 is 7:20 a.m."
+ },
+ "youdo-2": {
+  "goal": "We find: 23:05 as a 12-hour time.",
+  "steps": [
+   "Find 23 on the day line. It is after 12 noon.",
+   "23 is 13 or more. Jump back 12 hours: 23 − 12 = 11.",
+   "The minutes stay 05.",
+   "So 23:05 is 11:05 p.m."
+  ],
+  "why": "23 − 12 = 11, and an hour after 12 noon is p.m.",
+  "say": [
+   "23 is 13 or more.",
+   "23 − 12 = 11.",
+   "It is 11:05 p.m."
+  ],
+  "answer": "23:05 is 11:05 p.m."
+ },
+ "youdo-3": {
+  "goal": "We decide: which time is the same as 20:40.",
+  "steps": [
+   "20 is 13 or more. Jump back 12 hours: 20 − 12 = 8.",
+   "The minutes stay 40. It is after noon: p.m.",
+   "a) 2:40 p.m. b) 8:40 a.m. d) 10:40 p.m. do not match.",
+   "So circle c) 8:40 p.m."
+  ],
+  "why": "20 − 12 = 8, and hours after 12 noon are p.m.",
+  "say": [
+   "20 is 13 or more.",
+   "20 − 12 = 8.",
+   "20:40 is 8:40 p.m."
+  ],
+  "answer": "20:40 is c) 8:40 p.m."
+ },
+ "youdo-4": {
+  "goal": "We decide: is 07:00 the same as 7:00 p.m.?",
+  "steps": [
+   "Find 07 on the day line. It is before 12 noon.",
+   "Before 12 noon is a.m.",
+   "07:00 is 7:00 a.m., not p.m.",
+   "So circle False. 07:00 is 7:00 a.m."
+  ],
+  "why": "07 is less than 12, so it is in the morning: a.m.",
+  "say": [
+   "07 is before 12.",
+   "So it is a.m.",
+   "Tiny is not right."
+  ],
+  "answer": "False. 07:00 is 7:00 a.m."
+ },
+ "youdo-5": {
+  "goal": "We find: where the hands go for 14:25.",
+  "steps": [
+   "14 is 13 or more. Jump back 12 hours: 14 − 12 = 2.",
+   "14:25 is 2:25 p.m.",
+   "25 minutes: the long hand is on the 5.",
+   "The short hand is just past 2.",
+   "So draw the long hand on 5 and the short hand just past 2."
+  ],
+  "why": "14:25 is 2:25 p.m.: 25 minutes is the 5, and 2:25 is just after 2 o’clock.",
+  "say": [
+   "14 − 12 = 2.",
+   "14:25 is 2:25 p.m.",
+   "Long hand on 5."
+  ],
+  "answer": "14:25 is 2:25 p.m.: the long hand is on 5, the short hand just past 2."
+ },
+ "youdo-6": {
+  "goal": "We find: the end time of lunch as a 12-hour time.",
+  "steps": [
+   "Start at 11:50.",
+   "Jump on 10 minutes to 12:00.",
+   "Jump on 30 more minutes to 12:30.",
+   "12:30 is after 12 noon: p.m.",
+   "So lunch ends at 12:30 p.m."
+  ],
+  "why": "From 11:50 to 12:30 is 40 minutes.",
+  "say": [
+   "Start at 11:50.",
+   "Jump to the o’clock first.",
+   "It ends at 12:30."
+  ],
+  "answer": "Lunch ends at 12:30 p.m."
+ },
+ "exit-0": {
+  "goal": "We find: 22:35 as a 12-hour time.",
+  "steps": [
+   "Find 22 on the day line. It is after 12 noon.",
+   "22 is 13 or more. Jump back 12 hours: 22 − 12 = 10.",
+   "The minutes stay 35.",
+   "So 22:35 is 10:35 p.m."
+  ],
+  "why": "22 − 12 = 10, and an hour after 12 noon is p.m.",
+  "say": [
+   "22 is 13 or more.",
+   "22 − 12 = 10.",
+   "It is 10:35 p.m."
+  ],
+  "answer": "22:35 is 10:35 p.m.",
+  "note": "Exit answer key is empty; 10:35 p.m. is from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: 00:20 as a 12-hour time.",
+  "steps": [
+   "Find 00 on the day line. It is midnight, the start of the day.",
+   "On a 12-hour clock, midnight is 12 a.m.",
+   "The minutes stay 20.",
+   "So 00:20 is 12:20 a.m."
+  ],
+  "why": "00 is midnight, and midnight is 12 a.m. on a 12-hour clock.",
+  "say": [
+   "00 is midnight.",
+   "Midnight is 12 a.m.",
+   "00:20 is 12:20 a.m."
+  ],
+  "answer": "00:20 is 12:20 a.m.",
+  "note": "Exit answer key is empty; 12:20 a.m. is from the guide."
+ },
+ "youdo-7": {
+  "goal": "We decide: why ‘always subtract 12’ is wrong.",
+  "steps": [
+   "Try 09:00. 9 − 12 does not work.",
+   "09 is before 12 noon. The hour stays: 9:00 a.m.",
+   "Subtract 12 only when the hour is 13 or more.",
+   "So 09:00 is 9:00 a.m. Subtract 12 only when the hour is 13 or more."
+  ],
+  "why": "Hours before 13 are already 12-hour times, so we keep them.",
+  "say": [
+   "Before 12, keep the hour.",
+   "09:00 is 9:00 a.m.",
+   "Subtract 12 only from 13."
+  ],
+  "answer": "09:00 is 9:00 a.m. Subtract 12 only when the hour is 13 or more."
  }
 }

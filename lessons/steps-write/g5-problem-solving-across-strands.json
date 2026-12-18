@@ -1,0 +1,19 @@
+{
+ "wedo-1": {
+  "goal": "We find: when the bus arrives.",
+  "steps": [
+   "Start at 8:45.",
+   "Jump on 1 hour to 9:45.",
+   "Jump on 15 minutes to 10:00.",
+   "Jump on 10 more minutes to 10:10.",
+   "So the bus arrives at 10:10."
+  ],
+  "why": "From 8:45 to 10:10 is 1 hour and 25 minutes.",
+  "say": [
+   "Start at 8:45.",
+   "Jump the hours first.",
+   "It ends at 10:10."
+  ],
+  "answer": "The bus arrives at 10:10."
+ }
+}

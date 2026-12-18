@@ -1,0 +1,18 @@
+{
+ "warm-1": {
+  "goal": "We find: how long from 3:15 to 3:45.",
+  "steps": [
+   "Jump to 3:20: 5 minutes.",
+   "Jump to 3:45: 25 minutes.",
+   "Add the jumps: 5 + 25 = 30 minutes.",
+   "So from 3:15 to 3:45 is 30 minutes."
+  ],
+  "why": "The jumps 5 minutes + 25 minutes make 30 minutes.",
+  "say": [
+   "Start at 3:15.",
+   "Jump to 3:20 first.",
+   "It is 30 minutes."
+  ],
+  "answer": "From 3:15 to 3:45 is 30 minutes."
+ }
+}

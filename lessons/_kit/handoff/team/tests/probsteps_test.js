@@ -373,9 +373,9 @@ const VIEW = () => {
     // compare two amounts: two bars to scale, one unit, a big sign
     ({ v, errs } = await runIn('g2-compare-mass', 'exit-0')); L = v[v.length - 1];
     ok(L && L.st.visual === 'cmp' && v.some(x => x.texts.some(t => /1,000 g/.test(t))) && L.verdict.join() === '<' && L.filled.join() === '<', `compare: 900 g and 1 kg in grams, a big < written (${L && L.verdict})`);
-    // a choice problem with no picture: the choices big, a wrong one crossed out, the right one ringed
+    // a choice problem with no picture: the choices big, a wrong one crossed out, the right one ringed (Write it data since the time-durations pass)
     ({ v, errs } = await runIn('g1-hours-in-a-day', 'wedo-0')); L = v[v.length - 1];
-    ok(L && L.st.visual === 'choice' && L.texts.includes('b) midnight') && /Circle b\) midnight/.test(L.st.steps[L.st.steps.length - 1]), `choice: the choices drawn, b) midnight circled`);
+    ok(L && L.st.visual === 'choice' && L.texts.includes('b) midnight') && L.st.steps[L.st.steps.length - 1] === 'So circle b) midnight.', `choice: the choices drawn, b) midnight circled (the Write it So line, ${L && L.st.visual})`);
     // the same amount: the same pieces fill both shaded parts exactly, = and True
     ({ v, errs } = await runIn('g2-understand-the-whole', 'wedo-2')); L = v[v.length - 1];
     ok(L && v.every(x => x.st.visual === 'amount' && !x.thumb) && L.verdict.join() === '=' && L.texts.includes('True'), `same amount: both wholes big, the same pieces fit both, = and True (${v.map(x => x.st.visual)})`);

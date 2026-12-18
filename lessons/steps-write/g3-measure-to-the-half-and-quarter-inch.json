@@ -1,0 +1,17 @@
+{
+ "warm-2": {
+  "goal": "We find: the time 2 hours after 7:30.",
+  "steps": [
+   "Start at 7:30.",
+   "Jump on 2 hours to 9:30.",
+   "So the break is at 9:30."
+  ],
+  "why": "From 7:30 to 9:30 is 2 hours.",
+  "say": [
+   "Start at 7:30.",
+   "Jump the hours first.",
+   "It ends at 9:30."
+  ],
+  "answer": "The break is at 9:30."
+ }
+}

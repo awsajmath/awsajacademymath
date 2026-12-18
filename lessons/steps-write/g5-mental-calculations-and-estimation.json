@@ -31,5 +31,21 @@
    "The estimate is 300."
   ],
   "answer": "680 − 410 ≈ 700 − 400 = 300."
+ },
+ "warm-2": {
+  "goal": "We find: 3 hours in minutes.",
+  "steps": [
+   "1 hour is 60 minutes.",
+   "Draw 3 bars of 60.",
+   "3 groups of 60: 3 × 60 = 180.",
+   "So 3 hours = 180 minutes."
+  ],
+  "why": "Each hour is 60 minutes, so 3 hours is 3 groups of 60.",
+  "say": [
+   "1 hour is 60 minutes.",
+   "3 × 60 = 180.",
+   "It is 180 minutes."
+  ],
+  "answer": "3 hours = 180 minutes."
  }
 }

@@ -15,5 +15,316 @@
    "60 + 30 = 90."
   ],
   "answer": "60 + 30 = 90."
+ },
+ "pre-0": {
+  "goal": "We find: the seconds in 1 minute.",
+  "steps": [
+   "The second hand goes round once in 1 minute.",
+   "Count in 5s round the clock: 5, 10, 15 ... 60.",
+   "So 1 minute = 60 seconds."
+  ],
+  "why": "12 jumps of 5 seconds take the second hand all the way round: 60.",
+  "say": [
+   "The second hand goes round once.",
+   "Count in 5s.",
+   "1 minute is 60 seconds."
+  ],
+  "answer": "1 minute = 60 seconds."
+ },
+ "pre-1": {
+  "goal": "We find: 2 minutes in seconds.",
+  "steps": [
+   "1 minute is 60 seconds.",
+   "Draw 2 bars of 60.",
+   "Add: 60 + 60 = 120.",
+   "So 2 minutes = 120 seconds."
+  ],
+  "why": "Each minute is 60 seconds, so 2 minutes is 2 groups of 60.",
+  "say": [
+   "1 minute is 60 seconds.",
+   "60 + 60 = 120.",
+   "It is 120 seconds."
+  ],
+  "answer": "2 minutes = 120 seconds."
+ },
+ "ido-0": {
+  "goal": "We decide: the unit for writing your name.",
+  "steps": [
+   "Writing your name is quick.",
+   "Minutes and hours are long for this. No.",
+   "Quick jobs take seconds. Yes.",
+   "So circle seconds. It takes 30 seconds."
+  ],
+  "why": "You can write your name in about 30 seconds.",
+  "say": [
+   "Quick or long?",
+   "A quick job takes seconds."
+  ],
+  "answer": "It takes 30 seconds to write your name."
+ },
+ "ido-1": {
+  "goal": "We decide: <, > or = for 1 hour and 24 minutes.",
+  "steps": [
+   "Change to the same unit: minutes.",
+   "1 hour is 60 minutes.",
+   "Compare 60 and 24. 60 is greater.",
+   "So 1 hour > 24 minutes."
+  ],
+  "why": "1 hour is 60 minutes, more than 24 minutes.",
+  "say": [
+   "Change to the same unit.",
+   "1 hour is 60 minutes.",
+   "60 is greater than 24."
+  ],
+  "answer": "1 hour > 24 minutes.",
+  "note": "Card text shows only 'Compare'; 1 hour and 24 minutes are from the guide."
+ },
+ "ido-2": {
+  "goal": "We find: the order, shortest first.",
+  "steps": [
+   "Change to the same unit: seconds.",
+   "A is 1 minute: 60 seconds. B is 90 seconds. C is 45 seconds.",
+   "45 is the least, then 60, then 90.",
+   "So the order is C, A, B."
+  ],
+  "why": "45 seconds < 60 seconds < 90 seconds.",
+  "say": [
+   "Change to the same unit.",
+   "45, 60, 90 seconds.",
+   "C, A, B."
+  ],
+  "answer": "C, A, B.",
+  "note": "Card text has no times; A 1 minute, B 90 seconds, C 45 seconds are from the guide."
+ },
+ "wedo-0": {
+  "goal": "We decide: the unit for a night of sleep.",
+  "steps": [
+   "Sleep at night is long.",
+   "Seconds and minutes are short. No.",
+   "Long times are in hours. Yes.",
+   "So circle hours. Sara sleeps 9 hours."
+  ],
+  "why": "A night of sleep lasts many hours.",
+  "say": [
+   "Quick or long?",
+   "A long time takes hours."
+  ],
+  "answer": "Sara sleeps for 9 hours."
+ },
+ "wedo-1": {
+  "goal": "We decide: <, > or = for 100 minutes and 1 hour.",
+  "steps": [
+   "Change to the same unit: minutes.",
+   "1 hour is 60 minutes.",
+   "Compare 100 and 60. 100 is greater.",
+   "So 100 minutes > 1 hour."
+  ],
+  "why": "1 hour is 60 minutes, less than 100 minutes.",
+  "say": [
+   "1 hour is 60 minutes.",
+   "100 is greater than 60.",
+   "100 minutes > 1 hour."
+  ],
+  "answer": "100 minutes > 1 hour.",
+  "note": "Card text shows only 'Compare'; 100 minutes and 1 hour are from the guide."
+ },
+ "wedo-2": {
+  "goal": "We decide: is Tiny correct?",
+  "steps": [
+   "Change to the same unit: seconds.",
+   "1 minute is 60 seconds.",
+   "Compare 59 and 60. 59 is shorter.",
+   "So circle False. 59 seconds is shorter than 1 minute."
+  ],
+  "why": "1 minute is 60 seconds, and 59 is less than 60.",
+  "say": [
+   "1 minute is 60 seconds.",
+   "59 is less than 60.",
+   "Tiny is not right."
+  ],
+  "answer": "False. 59 seconds is shorter than 1 minute.",
+  "note": "Card text does not show Tiny’s words; the claim (59 seconds against 1 minute) is from the guide."
+ },
+ "wedo-3": {
+  "goal": "We find: the order, shortest first.",
+  "steps": [
+   "Change to the same unit: seconds.",
+   "A is 2 minutes: 120 seconds. B is 100 seconds. C is 1 minute: 60 seconds.",
+   "60 is the least, then 100, then 120.",
+   "So the order is C, B, A."
+  ],
+  "why": "60 seconds < 100 seconds < 120 seconds.",
+  "say": [
+   "Change to the same unit.",
+   "60, 100, 120 seconds.",
+   "C, B, A."
+  ],
+  "answer": "C, B, A.",
+  "note": "Card text has no times; A 2 minutes, B 100 seconds, C 1 minute are from the guide."
+ },
+ "youdo-0": {
+  "goal": "We decide: the unit for a shower.",
+  "steps": [
+   "A shower is not very quick, and not very long.",
+   "Seconds are too short. Hours are too long.",
+   "A few minutes fits.",
+   "So circle minutes. It takes 5 minutes."
+  ],
+  "why": "A shower takes a few minutes.",
+  "say": [
+   "Quick or long?",
+   "A shower takes minutes."
+  ],
+  "answer": "It takes 5 minutes to have a shower."
+ },
+ "youdo-3": {
+  "goal": "We decide: <, > or = for 2 minutes and 120 seconds.",
+  "steps": [
+   "Change to the same unit: seconds.",
+   "1 minute is 60 seconds: 60 + 60 = 120.",
+   "120 and 120 are the same.",
+   "So 2 minutes = 120 seconds."
+  ],
+  "why": "2 minutes is 60 + 60 = 120 seconds.",
+  "say": [
+   "1 minute is 60 seconds.",
+   "60 + 60 = 120.",
+   "2 minutes = 120 seconds."
+  ],
+  "answer": "2 minutes = 120 seconds.",
+  "note": "Card text shows only 'Compare'; 2 minutes and 120 seconds are from the guide."
+ },
+ "youdo-6": {
+  "goal": "We find: who wins, and how many seconds faster.",
+  "steps": [
+   "Change Jo’s time to seconds: 60 + 10 = 70.",
+   "Omar takes 92 seconds. Jo takes 70 seconds.",
+   "The shortest time wins.",
+   "Find the difference: 92 − 70 = 22.",
+   "So Jo wins. Jo is 22 seconds faster."
+  ],
+  "why": "Jo takes 70 seconds, less than 92, and 92 − 70 = 22.",
+  "say": [
+   "Change to the same unit.",
+   "Jo is 70 seconds.",
+   "Jo wins by 22 seconds."
+  ],
+  "answer": "Jo wins. Jo is 22 seconds faster."
+ },
+ "exit-0": {
+  "goal": "We decide: the unit for 5 star jumps.",
+  "steps": [
+   "5 star jumps are quick.",
+   "Minutes and hours are too long. No.",
+   "Quick jobs take seconds. Yes.",
+   "So circle seconds. It takes 10 seconds."
+  ],
+  "why": "5 star jumps take about 10 seconds.",
+  "say": [
+   "Quick or long?",
+   "A quick job takes seconds."
+  ],
+  "answer": "It takes 10 seconds to do 5 star jumps.",
+  "note": "Exit answer key is empty; seconds is from the guide."
+ },
+ "youdo-1": {
+  "goal": "We decide: <, > or = for 1 day and 20 hours.",
+  "steps": [
+   "Change to the same unit: hours.",
+   "1 day is 24 hours.",
+   "Compare 24 and 20. 24 is greater.",
+   "So 1 day > 20 hours."
+  ],
+  "why": "1 day is 24 hours, more than 20 hours.",
+  "say": [
+   "1 day is 24 hours.",
+   "24 is greater than 20.",
+   "1 day > 20 hours."
+  ],
+  "answer": "1 day > 20 hours.",
+  "note": "Card text shows only 'Compare'; 1 day and 20 hours are from the guide."
+ },
+ "youdo-2": {
+  "goal": "We decide: which activity takes longer.",
+  "steps": [
+   "Eating a grape takes a few seconds.",
+   "Cooking dinner takes about an hour.",
+   "An hour is longer than a few seconds.",
+   "So circle cook dinner."
+  ],
+  "why": "Cooking dinner takes about an hour; a grape takes seconds.",
+  "say": [
+   "A grape takes seconds.",
+   "Dinner takes about an hour.",
+   "Cook dinner takes longer."
+  ],
+  "answer": "Cook dinner takes longer.",
+  "note": "Card text has no activities; eat a grape and cook dinner are from the guide."
+ },
+ "youdo-4": {
+  "goal": "We decide: the longest time.",
+  "steps": [
+   "Change to minutes. 1 hour is 60 minutes.",
+   "50 minutes is less than 60.",
+   "100 seconds is less than 2 minutes. 1 minute is short.",
+   "So circle 1 hour."
+  ],
+  "why": "1 hour is 60 minutes, more than 50 minutes, 100 seconds or 1 minute.",
+  "say": [
+   "Change to the same unit.",
+   "1 hour is 60 minutes.",
+   "1 hour is the longest."
+  ],
+  "answer": "The longest time is 1 hour."
+ },
+ "youdo-5": {
+  "goal": "We find: the order, shortest first.",
+  "steps": [
+   "Change to the same unit: minutes.",
+   "A is 60 minutes. B is 100 minutes. C is 60 seconds: 1 minute.",
+   "1 is the least, then 60, then 100.",
+   "So the order is C, A, B."
+  ],
+  "why": "1 minute < 60 minutes < 100 minutes.",
+  "say": [
+   "Change to minutes.",
+   "1, 60, 100 minutes.",
+   "C, A, B."
+  ],
+  "answer": "C, A, B.",
+  "note": "Card text has no times; A 1 hour, B 100 minutes, C 60 seconds are from the guide."
+ },
+ "youdo-7": {
+  "goal": "We decide: is 3 days longer than 70 hours?",
+  "steps": [
+   "Change to the same unit: hours.",
+   "1 day is 24 hours: 24 + 24 + 24 = 72.",
+   "Compare 72 and 70. 72 is greater.",
+   "So circle True. 3 days is 72 hours."
+  ],
+  "why": "3 days is 72 hours, and 72 > 70.",
+  "say": [
+   "1 day is 24 hours.",
+   "24 + 24 + 24 = 72.",
+   "72 is greater than 70."
+  ],
+  "answer": "True. 3 days = 72 hours, and 72 > 70."
+ },
+ "exit-1": {
+  "goal": "We find: the order, shortest first.",
+  "steps": [
+   "Change to the same unit: seconds.",
+   "A is 2 minutes: 120 seconds. B is 90 seconds. C is 100 seconds.",
+   "90 is the least, then 100, then 120.",
+   "So the order is B, C, A."
+  ],
+  "why": "90 seconds < 100 seconds < 120 seconds.",
+  "say": [
+   "Change to the same unit.",
+   "90, 100, 120 seconds.",
+   "B, C, A."
+  ],
+  "answer": "B, C, A.",
+  "note": "Card text has no times; they are from the guide (2 minutes = 120 seconds; 90, 100). A and C are read from the guide's order B, C, A."
  }
 }

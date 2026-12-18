@@ -1,0 +1,18 @@
+{
+ "warm-1": {
+  "goal": "We find: 3 weeks in days.",
+  "steps": [
+   "1 week is 7 days.",
+   "Draw 3 bars of 7.",
+   "3 groups of 7: 3 × 7 = 21.",
+   "So 3 weeks = 21 days."
+  ],
+  "why": "Each week is 7 days, so 3 weeks is 3 groups of 7.",
+  "say": [
+   "1 week is 7 days.",
+   "3 × 7 = 21.",
+   "It is 21 days."
+  ],
+  "answer": "3 weeks = 21 days."
+ }
+}

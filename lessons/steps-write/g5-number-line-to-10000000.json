@@ -1,0 +1,18 @@
+{
+ "warm-1": {
+  "goal": "We find: 5 hours in minutes.",
+  "steps": [
+   "1 hour is 60 minutes.",
+   "Draw 5 bars of 60.",
+   "5 groups of 60: 5 × 60 = 300.",
+   "So 5 hours = 300 minutes."
+  ],
+  "why": "Each hour is 60 minutes, so 5 hours is 5 groups of 60.",
+  "say": [
+   "1 hour is 60 minutes.",
+   "5 × 60 = 300.",
+   "It is 300 minutes."
+  ],
+  "answer": "5 hours = 300 minutes."
+ }
+}

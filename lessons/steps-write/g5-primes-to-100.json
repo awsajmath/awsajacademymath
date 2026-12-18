@@ -1,0 +1,18 @@
+{
+ "warm-1": {
+  "goal": "We find: the end time.",
+  "steps": [
+   "Start at 9:50.",
+   "Jump on 10 minutes to 10:00.",
+   "Jump on 15 more minutes to 10:15.",
+   "So the end time is 10:15."
+  ],
+  "why": "From 9:50 to 10:15 is 25 minutes.",
+  "say": [
+   "Start at 9:50.",
+   "Jump to the o’clock first.",
+   "It ends at 10:15."
+  ],
+  "answer": "The end time is 10:15."
+ }
+}
