@@ -1334,7 +1334,8 @@
     return p;
   }
   // a choice problem with no frame keeps its claim in the story (Tiny says: "..."), so the story counts there
-  function sig(p) { return p.type + '|' + p.prompt + '|' + p.frame + '|' + p.answer + (p.choices ? '|' + p.choices.items.join(';') + '|' + p.picture + (p.frame ? '' : '|' + p.story) : ''); }
+  // a rows card (True or False on each line) is told apart by its lines too: two cards with new sentences are new problems
+  function sig(p) { return p.type + '|' + p.prompt + '|' + p.frame + '|' + p.answer + (p.choices ? '|' + p.choices.items.join(';') + '|' + p.picture + (p.frame ? '' : '|' + p.story) + (p.choices.rows ? '|' + p.choices.rows.map(function (x) { return x.text; }).join(';') : '') : ''); }
 
   // items: [{type, params, level?}] ; opts: {count: 4..12, level: same|easier|harder|mixed, layout: mixed|sections}
   function practicePage(items, opts, seed) {

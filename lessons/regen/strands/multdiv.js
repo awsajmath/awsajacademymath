@@ -1721,6 +1721,1136 @@
     }
   };
 
+  // ======================================================================== ROUND 4 (Dec 18): the four new kinds
+  // Tiny checks (multdiv_claim, multdiv_fairpic), Draw it (multdiv_pkdraw), Circle the picture / the number
+  // (multdiv_fairpic pick, multdiv_pkgroup, multdiv_oddeven) and Circle all with a fixed count (multdiv_circleall).
+  // Solvers: lessons/regen/strands/multdiv4_test.js. Params from the lesson's words: multdiv_params.py ROUND4.
+  var TF4 = ['True', 'False'], YN4 = ['Yes', 'No'], yn4 = ['yes', 'no'], AG4 = ['Agree', 'Disagree'];
+  function cap4(s) { return s.charAt(0).toUpperCase() + s.slice(1); }
+  function isPrime4(n) { if (n < 2) return false; for (var d = 2; d * d <= n; d++) if (n % d === 0) return false; return true; }
+  function fill4(t, o) { return t.replace(/\{(\w+)\}/g, function (m, k) { return o[k] != null ? String(o[k]) : m; }); }
+  function digitsNoCarry4(a, b) { var s = String(a), out = 0; for (var i = 0; i < s.length; i++) out = out * 10 + (Number(s[i]) * b) % 10; return out; }
+  function carries4(a, b) { var x = a, c = 0; while (x > 0) { if ((x % 10) * b + c >= 10) return true; x = Math.floor(x / 10); } return false; }
+
+  // ---- things to draw: the lessons' own objects (regen.js drawObj, data-obj="kind") and a few PK extras
+  var EXTRA4 = {
+    button: { one: 'button', many: 'buttons', draw: function (x, y, s) { var R = s * 0.4, h = R * 0.32; return '<g data-obj="button"><circle cx="' + x + '" cy="' + y + '" r="' + R + '" fill="#2f86d6" stroke="#222" stroke-width="1.5"/>' + [[-1, -1], [1, -1], [-1, 1], [1, 1]].map(function (q) { return '<circle cx="' + (x + q[0] * h) + '" cy="' + (y + q[1] * h) + '" r="' + (R * 0.13) + '" fill="#fff"/>'; }).join('') + '</g>'; } },
+    raisin: { one: 'raisin', many: 'raisins', draw: function (x, y, s) { return '<g data-obj="raisin"><ellipse cx="' + x + '" cy="' + y + '" rx="' + s * 0.3 + '" ry="' + s * 0.22 + '" fill="#5b3a29" stroke="#222" stroke-width="1.3"/></g>'; } },
+    seed: { one: 'seed', many: 'seeds', draw: function (x, y, s) { return '<g data-obj="seed"><ellipse cx="' + x + '" cy="' + y + '" rx="' + s * 0.22 + '" ry="' + s * 0.32 + '" fill="#c99a3b" stroke="#222" stroke-width="1.3"/></g>'; } },
+    coin: { one: 'coin', many: 'coins', draw: function (x, y, s) { return '<g data-obj="coin"><circle cx="' + x + '" cy="' + y + '" r="' + s * 0.4 + '" fill="#f2c300" stroke="#8a6d00" stroke-width="2"/><circle cx="' + x + '" cy="' + y + '" r="' + s * 0.27 + '" fill="none" stroke="#8a6d00" stroke-width="1.3"/></g>'; } },
+    cake: { one: 'cake', many: 'cakes', draw: function (x, y, s) { var w = s * 0.74, h = s * 0.5; return '<g data-obj="cake"><rect x="' + (x - w / 2) + '" y="' + (y - h / 2) + '" width="' + w + '" height="' + h + '" rx="5" fill="#f6c6d8" stroke="#222" stroke-width="1.5"/><rect x="' + (x - w / 2) + '" y="' + (y - h / 2) + '" width="' + w + '" height="' + h * 0.35 + '" rx="5" fill="#fff" stroke="#222" stroke-width="1.2"/></g>'; } }
+  };
+  function thing4(kind, x, y, s) {
+    if (EXTRA4[kind]) return EXTRA4[kind].draw(x, y, s);
+    var o = Regen.drawObj(kind, x, y, s);
+    return /data-obj=/.test(o) ? o : '<g data-obj="' + kind + '">' + o + '</g>';
+  }
+  function noun4(kind, n) { return EXTRA4[kind] ? (n === 1 ? EXTRA4[kind].one : EXTRA4[kind].many) : Regen.objNoun(kind, n); }
+  // a row (or rows) of n things, s across, starting at (x0, y0); returns { body, w, h }
+  function thingRows4(kind, n, per, s, x0, y0) {
+    var body = '', rows = Math.ceil(n / per);
+    for (var i = 0; i < n; i++) body += thing4(kind, x0 + (i % per) * s + s / 2, y0 + Math.floor(i / per) * s + s / 2, s);
+    return { body: body, w: Math.min(n, per) * s, h: rows * s };
+  }
+  function plate4(cx, cy, R) {
+    return '<ellipse cx="' + cx + '" cy="' + cy + '" rx="' + R + '" ry="' + R * 0.72 + '" fill="#fff" stroke="#222" stroke-width="3"/>' +
+      '<ellipse cx="' + cx + '" cy="' + cy + '" rx="' + R * 0.7 + '" ry="' + R * 0.46 + '" fill="none" stroke="#999" stroke-width="1.6"/>';
+  }
+  function hoop4(cx, cy, R) { return '<ellipse cx="' + cx + '" cy="' + cy + '" rx="' + R + '" ry="' + R * 0.8 + '" fill="none" stroke="#2f86d6" stroke-width="3.5"/>'; }
+  // m things inside a plate or hoop centered at (cx, cy), radius R
+  function inside4(kind, m, cx, cy, R, s) {
+    var per = m <= 3 ? m : m <= 4 ? 2 : m <= 6 ? 3 : m <= 8 ? 4 : 5, rows = Math.ceil(m / per), body = '';
+    for (var i = 0; i < m; i++) {
+      var row = Math.floor(i / per), inRow = row === rows - 1 ? m - row * per : per, col = i % per;
+      body += thing4(kind, cx + (col - (inRow - 1) / 2) * s, cy + (row - (rows - 1) / 2) * s * 0.92, s);
+    }
+    return body;
+  }
+  function plateR4(m) { return m <= 2 ? 50 : m <= 4 ? 58 : m <= 6 ? 70 : m <= 8 ? 82 : 96; }
+  function sizeIn4(m) { return m <= 4 ? 36 : m <= 6 ? 32 : m <= 8 ? 30 : 28; }
+
+  // ---- 34. Tiny checks: one claim, True or False (Yes or No, Agree or Disagree), the right fact in the key.
+  // params.kind: zero (× 0 and × 1), mul, div, half, double, even, multiple, factor, factors3 (3 numbers are factors of n),
+  // prime, rem (a ÷ b = q r R), allmult (All multiples of a are multiples of b; params.phrase 'div': divisible by).
+  // params.ask: tf (Circle True or False.), yesno (Is Tiny right?), correct (Is Tiny correct?), agree. params.who: tiny | name.
+  // A false claim is a real mistake of its kind; true and false are about even by the seed.
+  var CL_TIERS = {
+    zero: [{ c: 0, lo: 2, hi: 12 }, { c: 1, lo: 13, hi: 99 }, { c: 2, lo: 100, hi: 9999 }],
+    mul: [{ c: 0, k: 'f25' }, { c: 1, k: 'fact' }, { c: 2, k: '2d1d' }, { c: 3, k: '3d1d' }, { c: 4, k: '4d1d' }, { c: 5, k: '2d2d' }],
+    div: [{ c: 0, k: 'fact' }, { c: 1, k: '2d1d' }, { c: 2, k: '3d1d' }, { c: 3, k: '4d1d' }, { c: 4, k: '3d2d' }, { c: 5, k: '4d2d' }],
+    half: [{ c: 0, lo: 2, hi: 5 }, { c: 1, lo: 6, hi: 10 }, { c: 2, lo: 11, hi: 24 }, { c: 3, lo: 25, hi: 49 }],
+    double: [{ c: 0, lo: 2, hi: 5 }, { c: 1, lo: 6, hi: 10 }, { c: 2, lo: 11, hi: 24 }, { c: 3, lo: 25, hi: 49 }],
+    even: [{ c: 0, lo: 3, hi: 20 }, { c: 1, lo: 21, hi: 99 }, { c: 2, lo: 100, hi: 999 }],
+    multiple: [{ c: 0, ms: [2, 5, 10] }, { c: 1, ms: [3, 4] }, { c: 2, ms: [6, 7, 8, 9] }, { c: 3, ms: [11, 12] }],
+    factor: [{ c: 0, lo: 6, hi: 20 }, { c: 1, lo: 21, hi: 50 }, { c: 2, lo: 51, hi: 100 }],
+    factors3: [{ c: 0, lo: 6, hi: 12 }, { c: 1, lo: 13, hi: 30 }, { c: 2, lo: 31, hi: 60 }],
+    prime: [{ c: 0, lo: 2, hi: 20 }, { c: 1, lo: 21, hi: 50 }, { c: 2, lo: 51, hi: 99 }],
+    rem: [{ c: 0, k: '2d1d' }, { c: 1, k: '3d1d' }, { c: 2, k: '4d1d' }, { c: 3, k: '3d2d' }],
+    allmult: [{ c: 0, pairs: [[10, 5], [10, 2], [4, 2], [5, 10], [2, 10], [2, 4]] }, { c: 1, pairs: [[6, 3], [9, 3], [8, 4], [6, 2], [3, 6], [3, 9], [4, 8], [2, 6]] },
+      { c: 2, pairs: [[12, 4], [12, 6], [15, 5], [18, 6], [4, 12], [6, 12], [5, 15], [6, 18]] }]
+  };
+  Object.keys(CL_TIERS).forEach(function (k) { CL_TIERS[k].forEach(function (t) { t.simple = 1; }); });
+  var CL_DEF = { zero: 0, mul: 1, div: 1, half: 1, double: 0, even: 0, multiple: 1, factor: 1, factors3: 0, prime: 1, rem: 1, allmult: 0 };
+  // one claim: { s: the sentence, right: the right fact, work: the first step, why: the mistake (false claims) }
+  function claimOf(kind, r, t, truth, P) {
+    var a, b, q, R, n, m, x, sent, right, work, why;
+    if (kind === 'zero') {
+      a = ri(r, t.lo, t.hi); var f = pick(r, ['a×0', '0×a', 'a×1', '1×a']), one = f.indexOf('1') >= 0;
+      var e = f === 'a×0' ? fmt(a) + ' × 0' : f === '0×a' ? '0 × ' + fmt(a) : f === 'a×1' ? fmt(a) + ' × 1' : '1 × ' + fmt(a), v = one ? a : 0, w = one ? a + 1 : a;
+      return { s: e + ' = ' + fmt(truth ? v : w), right: e + ' = ' + fmt(v), work: one ? 'Times 1 does not change the number.' : 'Times 0 always makes 0.',
+        why: one ? 'Added 1, not multiplied by 1.' : 'Thought times 0 leaves the number the same.' };
+    }
+    if (kind === 'mul') {
+      for (var i = 0; i < 300; i++) {
+        var wrong, wy;
+        if (t.k === 'f25') { a = pick(r, [2, 5, 10]); b = ri(r, 2, 10); if (a === b) continue; wrong = a * (b + (r() < 0.5 ? 1 : -1)); wy = 'Used the next fact.'; }
+        else if (t.k === 'fact') { a = ri(r, 3, 12); b = ri(r, 3, 12); if ([5, 10].indexOf(a) >= 0 || [5, 10].indexOf(b) >= 0) continue; wrong = a * (b + (r() < 0.5 ? 1 : -1)); wy = 'Used the next fact.'; }
+        else if (t.k === '2d2d') { a = ri(r, 13, 99); b = ri(r, 13, 99); if (a % 10 === 0 || b % 10 === 0) continue; wrong = a * (b % 10) + a * Math.floor(b / 10); wy = 'Forgot the 0 when multiplying by the tens.'; }
+        else {
+          var lo = t.k === '2d1d' ? 13 : t.k === '3d1d' ? 100 : 1000; a = ri(r, lo, lo * 10 - 1); b = ri(r, 3, 9);
+          if (a % 10 === 0 || !carries4(a, b)) continue; wrong = digitsNoCarry4(a, b); wy = 'Forgot to add the exchanged numbers.';
+        }
+        if (wrong === a * b || wrong <= 0) continue;
+        if (r() < 0.5 && t.k !== '2d2d') { var s0 = a; a = b; b = s0; }
+        var ex = fmt(a) + ' × ' + fmt(b);
+        return { s: ex + ' = ' + fmt(truth ? a * b : wrong), right: ex + ' = ' + fmt(a * b), work: 'Work out ' + ex + '.', why: wy };
+      }
+      throw new Error('multdiv_claim mul');
+    }
+    if (kind === 'div') {
+      for (var j = 0; j < 300; j++) {
+        var bad, by;
+        if (t.k === 'fact') { b = ri(r, 3, 11); q = ri(r, 2, 11); }
+        else if (t.k === '2d1d') { b = ri(r, 3, 7); q = ri(r, 13, 33); }
+        else if (t.k === '3d1d') { b = ri(r, 3, 9); q = ri(r, 12, 333); }
+        else if (t.k === '4d1d') { b = ri(r, 3, 9); q = ri(r, 112, 3333); }
+        else if (t.k === '3d2d') { b = ri(r, 12, 35); q = ri(r, 13, 60); }
+        else { b = ri(r, 12, 45); q = ri(r, 25, 400); }
+        a = b * q;
+        var digits = t.k === '2d1d' ? [10, 99] : t.k === '3d1d' || t.k === '3d2d' ? [100, 999] : t.k === '4d1d' || t.k === '4d2d' ? [1000, 9999] : [6, 121];
+        if (a < digits[0] || a > digits[1] || b === 10) continue;
+        if (/[1-9]0+[1-9]/.test(String(q)) && b < 10) { bad = Number(String(q).replace(/0/g, '')); by = 'Left out the 0 in the answer.'; }
+        else { bad = q + (r() < 0.5 ? 1 : -1); by = 'Counted one group too ' + (bad > q ? 'many.' : 'few.'); }
+        if (bad === q || bad <= 0) continue;
+        var dx = fmt(a) + ' ÷ ' + fmt(b);
+        return { s: dx + ' = ' + fmt(truth ? q : bad), right: dx + ' = ' + fmt(q), work: 'Work out ' + dx + '.', why: by };
+      }
+      throw new Error('multdiv_claim div');
+    }
+    if (kind === 'half') {
+      n = ri(r, t.lo, t.hi); m = 2 * n; x = m - 2 === n ? n + 1 : m - 2;
+      return { s: 'Half of ' + m + ' is ' + (truth ? n : x), right: 'Half of ' + m + ' is ' + n, work: 'Share ' + m + ' into 2 equal groups.', why: x === m - 2 ? 'Took away 2, not half.' : 'Counted one too many.' };
+    }
+    if (kind === 'double') {
+      n = ri(r, t.lo, t.hi); x = n + 1;
+      return { s: 'Double ' + n + ' is ' + (truth ? 2 * n : x), right: 'Double ' + n + ' is ' + 2 * n, work: 'Add ' + n + ' and ' + n + '.', why: 'Added 1, not ' + n + '.' };
+    }
+    if (kind === 'even') {
+      for (var k = 0; k < 200; k++) {
+        n = ri(r, t.lo, t.hi); var tens = Math.floor(n / 10) % 10;
+        if (n >= 10 && tens % 2 === n % 2) continue;      // the tens digit tells the other story (the real mistake)
+        var isE = n % 2 === 0, says = truth ? isE : !isE, d = n % 10;
+        return { s: fmt(n) + ' is ' + (says ? 'even' : 'odd'), right: fmt(n) + ' is ' + (isE ? 'even' : 'odd'), work: 'Look at the ones digit: ' + d + '.',
+          why: n >= 10 ? 'Looked at the tens digit, not the ones digit.' : 'Did not make pairs.' };
+      }
+    }
+    if (kind === 'multiple') {
+      m = pick(r, t.ms); q = ri(r, m <= 5 ? 3 : 2, m <= 5 ? 19 : 12); n = m * q;
+      var off = ri(r, 1, m - 1), nn = truth ? n : n + off;
+      return { s: fmt(nn) + ' is a multiple of ' + m, right: truth ? fmt(n) + ' = ' + q + ' × ' + m : fmt(nn) + ' = ' + q + ' × ' + m + ' + ' + off,
+        work: 'Is ' + fmt(nn) + ' in the ' + m + ' times table?', why: 'It is not in the ' + m + ' times table.' };
+    }
+    if (kind === 'factor') {
+      for (var g = 0; g < 300; g++) {
+        n = ri(r, t.lo, t.hi); var fs = factorsOf(n).filter(function (y) { return y > 1 && y < n; });
+        if (!fs.length) continue;
+        a = truth ? pick(r, fs) : ri(r, 2, Math.floor(n / 2)); if (!truth && n % a === 0) continue;
+        return { s: a + ' is a factor of ' + n, right: n % a === 0 ? a + ' × ' + n / a + ' = ' + n : n + ' ÷ ' + a + ' has a remainder', work: 'Does ' + a + ' divide ' + n + ' exactly?', why: a + ' does not divide ' + n + ' exactly.' };
+      }
+    }
+    if (kind === 'factors3') {
+      for (var h = 0; h < 300; h++) {
+        n = ri(r, t.lo, t.hi); var f3 = factorsOf(n);
+        if (f3.length < 4) continue;
+        var three = truth ? shuffle(r, f3.slice(1)).slice(0, 3).sort(function (u, w) { return u - w; }) : [2 * n, 3 * n, 4 * n];
+        return { s: three[0] + ', ' + three[1] + ' and ' + three[2] + ' are factors of ' + n, right: 'The factors of ' + n + ' are ' + f3.join(', '),
+          work: 'List the factors of ' + n + '.', why: 'Mixed up factors and multiples.' };
+      }
+    }
+    if (kind === 'prime') {
+      for (var p = 0; p < 300; p++) {
+        n = ri(r, t.lo, t.hi); var pr = isPrime4(n);
+        if (pr !== truth) continue;
+        if (!truth && n % 2 === 0) continue;            // the real mistake: an odd number that is not prime
+        var fd = 0; for (var d2 = 2; d2 < n; d2++) if (n % d2 === 0) { fd = d2; break; }
+        return { s: n + ' is prime', right: pr ? n + ' has only 2 factors: 1 and ' + n : n === 1 ? '1 has only 1 factor' : n + ' = ' + fd + ' × ' + n / fd,
+          work: 'Find the factors of ' + n + '.', why: 'Thought every odd number is prime.' };
+      }
+    }
+    if (kind === 'rem') {
+      for (var z = 0; z < 300; z++) {
+        b = t.k === '3d2d' ? ri(r, 12, 25) : ri(r, 3, 9); R = ri(r, 1, b - 1);
+        q = t.k === '2d1d' ? ri(r, 3, Math.floor((99 - R) / b)) : t.k === '3d2d' ? ri(r, 5, 60) : t.k === '3d1d' ? ri(r, 12, 300) : ri(r, 112, 3000);
+        a = b * q + R;
+        var lim = t.k === '2d1d' ? [10, 99] : t.k === '4d1d' ? [1000, 9999] : [100, 999];
+        if (a < lim[0] || a > lim[1] || q < 2) continue;
+        var dz = fmt(a) + ' ÷ ' + b;
+        return { s: dz + ' = ' + fmt(truth ? q : q - 1) + ' r ' + (truth ? R : R + b), right: dz + ' = ' + fmt(q) + ' r ' + R, work: 'Work out ' + dz + '.', why: 'The remainder is bigger than ' + b + '.' };
+      }
+    }
+    if (kind === 'allmult') {
+      for (var y2 = 0; y2 < 50; y2++) {
+        var pr2 = pick(r, t.pairs); a = pr2[0]; b = pr2[1];
+        if ((a % b === 0) !== truth) continue;
+        var dv = P.phrase === 'div';
+        return { s: dv ? 'Every number divisible by ' + a + ' is divisible by ' + b : 'All multiples of ' + a + ' are multiples of ' + b,
+          right: a % b === 0 ? a + ' = ' + a / b + ' × ' + b : a * (b % a === 0 ? 1 : 1) + ' is not a multiple of ' + b,
+          work: 'Is ' + a + ' a multiple of ' + b + '?', why: a + ' is not a multiple of ' + b + '.' };
+      }
+    }
+    throw new Error('multdiv_claim: no claim for ' + kind);
+  }
+  D.multdiv_claim = {
+    label: 'Tiny check: True or False', grades: ['K', 'G1', 'G2', 'G3', 'G4', 'G5'],
+    tiers: function (P) { return CL_TIERS[P.kind] || CL_TIERS.mul; },
+    defaultTier: function (P) { return CL_DEF[P.kind] != null ? CL_DEF[P.kind] : 1; },
+    pick: function (r, t, P) {
+      var truth = r() < 0.5, kind = CL_TIERS[P.kind] ? P.kind : 'mul';
+      if (P.rows) {
+        // True or False for each one: 3 claims of the kind, not all the same answer, no claim twice
+        for (var tr = 0; tr < 200; tr++) {
+          var ts = [r() < 0.5, r() < 0.5, r() < 0.5], cs = ts.map(function (x) { return claimOf(kind, r, t, x, P); });
+          if (ts[0] === ts[1] && ts[1] === ts[2]) continue;
+          if (cs[0].s === cs[1].s || cs[1].s === cs[2].s || cs[0].s === cs[2].s) continue;
+          return { kind: kind, rows: cs.map(function (c, i) { return { s: c.s, right: c.right, why: c.why, truth: ts[i] }; }) };
+        }
+        throw new Error('multdiv_claim rows');
+      }
+      var c = claimOf(kind, r, t, truth, P);
+      return { kind: kind, truth: truth, s: c.s, right: c.right, work: c.work, why: c.why, ctx: Math.floor(r() * 1e9) };
+    },
+    build: function (v, P) {
+      if (v.rows) {
+        return {
+          prompt: 'Circle True or False.', picture: '', ans: v.rows.map(function (x) { return x.truth ? 'True' : 'False'; }),
+          choices: { style: 'rows', items: TF4.slice(), rows: v.rows.map(function (x) { return { text: x.s + '.', right: x.truth ? 0 : 1, why: x.truth ? '' : x.why + ' ' + x.right + '.' }; }) },
+          steps: [{ text: 'Check each sentence.', change: v.rows.map(function (x) { return x.right; }).join('; '), say: 'Work out each one first.' },
+            { text: 'True if it matches. False if not.', change: v.rows.map(function (x) { return x.truth ? 'True' : 'False'; }).join(', '), say: 'Circle True or False each time.' }],
+          mistake: v.rows.filter(function (x) { return !x.truth; }).map(function (x) { return x.s + ': ' + x.why + ' ' + x.right + '.'; }).join(' '),
+          meta: { kind: v.kind }
+        };
+      }
+      var name = P.who === 'name' ? storyName(mulberry(v.ctx || 1)) : P.who === 'none' ? '' : 'Tiny', ask = P.ask || 'tf';
+      var items = ask === 'yesno' || ask === 'correct' ? YN4 : ask === 'agree' ? AG4 : TF4, right = v.truth ? 0 : 1, it = items[right];
+      var why = ['', '']; why[1 - right] = v.truth ? 'Checking too fast: ' + v.right + '.' : v.why;
+      var prompt = !name && ask !== 'tf' ? 'Is it right? Circle Yes or No.' : ask === 'yesno' ? 'Is ' + name + ' right? Circle Yes or No.' : ask === 'correct' ? 'Is ' + name + ' correct? Circle Yes or No.' : ask === 'agree' ? 'Circle Agree or Disagree.' : 'Circle True or False.';
+      var last = ask === 'tf' || !name ? (v.truth ? 'So it is true.' : 'So it is false.') : ask === 'agree' ? (v.truth ? 'So we agree.' : 'So we disagree.') : (v.truth ? 'So ' + name + ' is right.' : 'So ' + name + ' is not right.');
+      return {
+        story: name ? name + ' says:' : '', frame: v.s + '.', prompt: prompt, picture: '', ans: [it], choices: { style: 'circle', items: items.slice(), right: right, why: why },
+        steps: [{ text: v.work, change: v.right, say: 'Work it out first. Then compare.' },
+          { text: name ? 'Compare with what ' + name + ' says.' : 'Compare with the sentence.', change: v.truth ? 'the same' : 'not the same', say: v.truth ? 'It matches.' : 'It does not match.' },
+          { text: last, change: it, say: 'Circle ' + it + '.' }],
+        mistake: v.truth ? it + '. ' + v.right + '.' : it + '. ' + v.right + '. ' + (name ? name + ': ' : '') + v.why,
+        meta: { kind: v.kind, truth: v.truth }
+      };
+    }
+  };
+
+  // ---- 35. Fair or not (equal groups) in a picture: Yes or No, or circle the one fair picture (A, B, C).
+  // params.ask: fair (Is it fair?), fairyes (Compare the plates. Circle yes if it is fair.), equal (Are the groups equal?),
+  // double (Is it a double? Circle Yes or No.), same (The same? Circle yes or no.), parts (Are the 2 parts equal?),
+  // pickfair (Circle the plates that are fair.), pickeq (Circle the equal groups.). params.obj: the lesson's things.
+  // Tiers (c) by the most in one group: 2 or 3; 4 or 5 (2 apart when not fair); 6 to 8 (1 or 2 apart); 9 or 10 (1 apart).
+  var FP_TIERS = [{ c: 0, lo: 2, hi: 3, d: [1, 2], simple: 1 }, { c: 1, lo: 4, hi: 5, d: [2, 3], simple: 1 }, { c: 2, lo: 6, hi: 8, d: [1, 2], simple: 1 }, { c: 3, lo: 9, hi: 10, d: [1, 1], simple: 1 }];
+  var FP_ASK = {
+    fair: 'Is it fair?', fairyes: 'Compare the plates. Circle yes if it is fair.', equal: 'Are the groups equal?', double: 'Is it a double? Circle Yes or No.',
+    same: 'The same? Circle yes or no.', parts: 'Are the 2 parts equal?', pickfair: 'Circle the plates that are fair.', pickeq: 'Circle the equal groups.'
+  };
+  function fpPair(r, t, fair) {
+    var big = ri(r, t.lo, t.hi);
+    if (fair) return [big, big];
+    var d = ri(r, t.d[0], t.d[1]); if (big - d < 1) d = big - 1;
+    return r() < 0.5 ? [big, big - d] : [big - d, big];
+  }
+  // two plates (or hoops) side by side at (x0, y0); returns { body, w, h }
+  function fpTwo(pair, obj, hoop, x0, y0) {
+    var m = Math.max(pair[0], pair[1]), R = plateR4(m), s = sizeIn4(m), body = '', gap = 28;
+    pair.forEach(function (k, i) {
+      var cx = x0 + R + i * (2 * R + gap), cy = y0 + R * 0.8;
+      body += '<g data-part="g' + i + '">' + (hoop ? hoop4(cx, cy, R) : plate4(cx, cy, R)) + inside4(obj, k, cx, cy, R, s) + '</g>';
+    });
+    return { body: body, w: 4 * R + gap, h: 1.6 * R };
+  }
+  D.multdiv_fairpic = {
+    label: 'Fair or not: equal groups in a picture', grades: ['PK', 'K', 'G1', 'G2'],
+    defaults: { PK: 1, K: 1, G1: 2, G2: 2 },
+    tiers: function () { return FP_TIERS; },
+    pick: function (r, t, P) {
+      var pickForm = /^pick/.test(P.ask || ''), objs = P.obj ? [P.obj] : ['counter', 'cookie', 'apple', 'strawberry', 'shell'];
+      var obj = pick(r, objs);
+      if (!pickForm) { var fair = r() < 0.5; return { pairs: [fpPair(r, t, fair)], right: fair ? 0 : 1, obj: obj }; }
+      var right = ri(r, 0, 2), pairs = [];
+      for (var i = 0; i < 3; i++) pairs.push(fpPair(r, t, i === right));
+      return { pairs: pairs, right: right, obj: obj };
+    },
+    build: function (v, P) {
+      var ask = FP_ASK[P.ask] ? P.ask : 'fair', hoop = ['equal', 'parts', 'pickeq', 'double'].indexOf(ask) >= 0, nounG = hoop ? 'group' : 'plate';
+      if (!/^pick/.test(ask)) {
+        var p2 = v.pairs[0], two = fpTwo(p2, v.obj, hoop, 6, 6), lower = ask === 'fairyes' || ask === 'same', items = lower ? yn4 : YN4;
+        var fairT = p2[0] === p2[1], it = items[v.right], why = ['', ''];
+        why[1 - v.right] = fairT ? 'Did not count both ' + nounG + 's.' : 'One ' + nounG + ' has more.';
+        var word = ask === 'double' ? (fairT ? 'It is a double.' : 'It is not a double.') : hoop ? (fairT ? 'The groups are equal.' : 'The groups are not equal.') : (fairT ? 'It is fair.' : 'It is not fair.');
+        return {
+          prompt: FP_ASK[ask], picture: svgWrap(two.w + 12, two.h + 12, two.body, 'two ' + nounG + 's'), ans: [it],
+          choices: { style: 'circle', items: items.slice(), right: v.right, why: why },
+          steps: [{ text: 'Count the first ' + nounG + '.', change: String(p2[0]), say: 'There are ' + p2[0] + ' on the first ' + nounG + '.' },
+            { text: 'Count the other ' + nounG + '.', change: String(p2[1]), say: 'There are ' + p2[1] + ' on the other ' + nounG + '.' },
+            { text: word, change: it, say: (fairT ? 'They are the same. ' : 'They are not the same. ') + 'Circle ' + it + '.' }],
+          mistake: it + '. ' + p2[0] + ' and ' + p2[1] + (fairT ? ' are the same.' : ' are not the same.'), meta: { max: Math.max(p2[0], p2[1]) }
+        };
+      }
+      // pick: three pictures A, B, C, one above the other; the key loops the right one
+      var body = '', y = 4, W = 0, boxes = [];
+      v.pairs.forEach(function (pr, i) {
+        var tw = fpTwo(pr, v.obj, hoop, 64, y);
+        body += '<g data-part="opt' + i + '">' + tw.body + '</g>' + T(26, y + tw.h / 2 + 12, 'ABC'[i], 34, 'fill="#2f86d6"');
+        boxes.push([2, y - 2, tw.w + 70, tw.h + 4]); W = Math.max(W, tw.w + 72); y += tw.h + 18;
+      });
+      var pic = svgWrap(W, y, body, 'three pictures'), rb = boxes[v.right];
+      var key = svgWrap(W, y, body + '<rect data-key="1" x="' + rb[0] + '" y="' + rb[1] + '" width="' + rb[2] + '" height="' + rb[3] + '" rx="18" fill="none" stroke="#d62828" stroke-width="5"/>', 'three pictures');
+      var L = 'ABC'[v.right], whyP = v.pairs.map(function (pr, i) { return i === v.right ? '' : pr[0] + ' and ' + pr[1] + ' are not the same'; });
+      return {
+        prompt: FP_ASK[ask], picture: pic, ans: [L], choices: { style: 'picture', items: ['A', 'B', 'C'], right: v.right, why: whyP },
+        steps: [{ text: 'Count each ' + nounG + ' in A, B and C.', change: v.pairs.map(function (pr, i) { return 'ABC'[i] + ': ' + pr[0] + ' and ' + pr[1]; }).join(', '), say: 'Count carefully.' },
+          { text: 'Find the ' + nounG + 's that are the same.', change: v.pairs[v.right][0] + ' and ' + v.pairs[v.right][1], say: 'Equal means the same number.' },
+          { text: 'Circle it.', change: L, say: 'Circle ' + L + '.' }],
+        mistake: '', meta: { keyPicture: key, max: Math.max.apply(null, v.pairs.map(function (pr) { return Math.max(pr[0], pr[1]); })) }
+      };
+    }
+  };
+
+  // ---- 36. Draw it: share things between plates (teddies, groups). The engine draws the things and the EMPTY plates;
+  // the student draws. The key picture (meta.keyPicture) shows the things on the plates. params.form: between
+  // (Share 8 cookies between 2 teddies. Draw them.), onplates (Share the 6 apples. Draw them on the 3 plates.), counters
+  // (Draw the 4 counters on the 2 plates.), equal (G2: Share 12 counters into 3 equal groups. Draw them. There are 3 equal
+  // groups of [].), put (G2: Put the 6 coins into 3 equal groups. Draw them. There are [] coins in each group.);
+  // params.ask: draw (a drawing the teacher checks), circle (Circle how many each: 3 numbers), left (Circle the one left over).
+  // params.holder: plates | teddies; params.obj: the lesson's things.
+  // Tiers (c): 2 to 4 between 2; 6 to 10 between 2; 6 to 12 between 3 or 4; 14 to 20 between 2 to 5.
+  var PD_TIERS = [{ c: 0, lo: 2, hi: 4, g: [2], simple: 1 }, { c: 1, lo: 5, hi: 11, g: [2], simple: 1 }, { c: 2, lo: 6, hi: 12, g: [3, 4], simple: 1 }, { c: 3, lo: 14, hi: 20, g: [2, 3, 4, 5], simple: 1 }];
+  function teddy4(cx, y, R) {
+    return '<g data-teddy="1"><circle cx="' + (cx - R * 0.75) + '" cy="' + (y - R * 0.8) + '" r="' + R * 0.38 + '" fill="#c58b4a" stroke="#222" stroke-width="1.5"/>' +
+      '<circle cx="' + (cx + R * 0.75) + '" cy="' + (y - R * 0.8) + '" r="' + R * 0.38 + '" fill="#c58b4a" stroke="#222" stroke-width="1.5"/>' +
+      '<circle cx="' + cx + '" cy="' + y + '" r="' + R + '" fill="#c58b4a" stroke="#222" stroke-width="2"/>' +
+      '<circle cx="' + (cx - R * 0.35) + '" cy="' + (y - R * 0.2) + '" r="3" fill="#222"/><circle cx="' + (cx + R * 0.35) + '" cy="' + (y - R * 0.2) + '" r="3" fill="#222"/></g>';
+  }
+  // the things on top (or none, in the key) and g plates below (with each on every plate in the key; left over beside)
+  function sharePic4(obj, n, g, holder, key, hoop) {
+    var each = Math.floor(n / g), rem = n % g, s = n <= 10 ? 44 : 36, per = Math.min(n, 10), top = thingRows4(obj, n, per, s, 0, 0);
+    var R = Math.max(plateR4(each) * 0.9, 48), gap = 22, pw = g * 2 * R + (g - 1) * gap, W = Math.max(top.w, pw) + 16, body = '';
+    var ty = holder === 'teddies' ? 2.6 * R : 0, y0 = top.h + 30, cy = y0 + ty + R * 0.75;
+    if (!key) body += '<g data-part="things" transform="translate(' + ((W - top.w) / 2) + ',6)">' + top.body + '</g>';
+    var x0 = (W - pw) / 2;
+    for (var i = 0; i < g; i++) {
+      var cx = x0 + R + i * (2 * R + gap);
+      if (holder === 'teddies') body += teddy4(cx, y0 + R * 1.1, R * 0.8);
+      body += '<g data-part="h' + i + '">' + (hoop ? hoop4(cx, cy, R) : plate4(cx, cy, R)) + (key ? inside4(obj, each, cx, cy, R, Math.min(sizeIn4(each), R * 0.6)) : '') + '</g>';
+    }
+    var H = cy + R * 0.8 + 8;
+    if (key && rem) {
+      var lr = thingRows4(obj, rem, rem, s, 0, 0);
+      body += '<g data-part="left" transform="translate(' + ((W - lr.w) / 2) + ',' + (H + 6) + ')">' + lr.body + '</g>' +
+        '<ellipse data-key="1" cx="' + (W / 2) + '" cy="' + (H + 6 + s / 2) + '" rx="' + (lr.w / 2 + 14) + '" ry="' + (s / 2 + 10) + '" fill="none" stroke="#d62828" stroke-width="4"/>';
+      H += s + 24;
+    } else if (!key && rem) H += s + 24;
+    return svgWrap(W, H, body, 'things to share and ' + holder);
+  }
+  D.multdiv_pkdraw = {
+    label: 'Draw it: share between plates', grades: ['PK', 'K', 'G2'],
+    defaults: { PK: 1, K: 1, G2: 2 },
+    tiers: function () { return PD_TIERS; },
+    pick: function (r, t, P) {
+      var left = P.ask === 'left';
+      for (var i = 0; i < 400; i++) {
+        var g = pick(r, t.g), n = ri(r, t.lo, t.hi);
+        if (left ? n % g === 0 || n < g : n % g !== 0) continue;
+        if (P.ask === 'circle' && n / g === g) continue;
+        if ((P.form === 'equal' || P.form === 'put') && n / g === g) continue;   // the answer is not the number of groups
+        return { n: n, g: g, obj: P.obj || pick(r, ['cookie', 'apple', 'strawberry', 'date', 'shell']) };
+      }
+      throw new Error('multdiv_pkdraw');
+    },
+    build: function (v, P) {
+      var form = P.form || 'between', holder = P.holder === 'teddies' ? 'teddies' : 'plates', g2 = form === 'equal' || form === 'put';
+      var ask = g2 ? 'box' : (P.ask || 'draw'), n = v.n, g = v.g, each = Math.floor(n / g), rem = n % g, th = noun4(v.obj, n), hn = g2 ? 'groups' : holder;
+      var prompt = form === 'onplates' ? 'Share the ' + n + ' ' + th + '. Draw them on the ' + g + ' plates.'
+        : form === 'counters' ? 'Draw the ' + n + ' ' + th + ' on the ' + g + ' plates.'
+          : form === 'equal' ? 'Share ' + n + ' ' + th + ' into ' + g + ' equal groups. Draw them.'
+            : form === 'put' ? 'Put the ' + n + ' ' + th + ' into ' + g + ' equal groups. Draw them.'
+              : 'Share ' + n + ' ' + th + ' between ' + g + ' ' + holder + '. ' + (ask === 'circle' ? 'Circle how many each.' : ask === 'left' ? 'Circle the one left over.' : 'Draw them.');
+      if (ask === 'left' && rem > 1) prompt = prompt.replace('Circle the one left over.', 'Circle the ones left over.');
+      var pic = sharePic4(v.obj, n, g, holder, false, g2), key = sharePic4(v.obj, n, g, holder, true, g2), one = holder === 'teddies' ? 'teddy' : 'plate';
+      var steps = [{ text: 'Give one to each ' + (g2 ? 'group' : one) + '.', change: '1 each', say: 'One for you, one for you.' },
+        { text: 'Keep going round.', change: each + ' each', say: 'Stop when there are not enough for every ' + (g2 ? 'group' : one) + '.' }];
+      var core = { prompt: prompt, picture: pic, steps: steps, meta: { keyPicture: key, n: n, g: g, max: n } };
+      if (ask === 'box') {
+        core.frame = form === 'equal' ? 'There are ' + g + ' equal groups of [].' : 'There are [] ' + th + ' in each group.';
+        core.ans = [String(each)];
+        steps.push({ text: 'Count one group.', change: each + ' in each group', say: 'Each group has ' + each + '.' });
+        core.mistake = n + ' = counted all of them, not one group.';
+      } else if (ask === 'circle') {
+        var its = [each, each + 1, n].filter(function (x, i, a) { return a.indexOf(x) === i; });
+        if (its.length < 3) its = [Math.max(1, each - 1) === each ? each + 2 : each - 1, each, n].sort(function (a, b) { return a - b; });
+        its.sort(function (a, b) { return a - b; });
+        var whyC = its.map(function (x) { return x === each ? '' : x === n ? 'counted all of them, not one share' : x > each ? 'gave one too many' : 'gave one too few'; });
+        core.ans = [String(each)]; core.choices = { style: 'circle', items: its.map(String), right: its.indexOf(each), why: whyC };
+        steps.push({ text: 'Count one ' + one + '\'s share. Circle it.', change: String(each), say: 'Each ' + one + ' has ' + each + '. Circle ' + each + '.' });
+        core.mistake = '';
+      } else {
+        core.ans = []; core.meta.check = 'teacher';
+        core.meta.answerText = ask === 'left' ? rem + ' left over' : each + ' on each ' + one;
+        core.meta.checkNote = 'Teacher check: ' + core.meta.answerText + (ask === 'left' ? ' (' + each + ' on each ' + one + ').' : '.');
+        steps.push(ask === 'left' ? { text: 'Circle the left over.', change: core.meta.answerText, say: 'It is not fair to give it to one ' + one + '.' }
+          : { text: 'Draw them on the ' + holder + '.', change: core.meta.answerText, say: 'Each ' + one + ' has ' + each + '. It is fair.' });
+        core.mistake = ask === 'left' ? 'Giving the left over to one ' + one + ': then it is not fair.' : 'Unequal plates: one plate has more.';
+      }
+      return core;
+    }
+  };
+
+  // ---- 37. Grouping: make groups of k and count the groups (or the left over). The things are in the picture.
+  // params.lead: the lesson's own words ({k} the group size, {n} the things, {t} the things' name); params.ask: count | left;
+  // params.circ: the lesson circles the number (3 numbers to circle); params.unit: the box is "[] groups"; params.obj.
+  // Tiers (c) by the number of things: 4 to 8; 9 to 12; 13 to 16; 17 to 20 (groups of 2 to 5, at least 2 groups).
+  var PG_TIERS = [{ c: 0, lo: 4, hi: 8, ks: [2, 3], simple: 1 }, { c: 1, lo: 9, hi: 12, ks: [2, 3, 4], simple: 1 }, { c: 2, lo: 13, hi: 16, ks: [3, 4, 5], simple: 1 }, { c: 3, lo: 17, hi: 20, ks: [3, 4, 5], simple: 1 }];
+  D.multdiv_pkgroup = {
+    label: 'Make equal groups: how many groups?', grades: ['PK', 'K', 'G1', 'G2', 'G3'],
+    defaults: { PK: 0, K: 1, G1: 1, G2: 1, G3: 1 },
+    tiers: function () { return PG_TIERS; },
+    pick: function (r, t, P) {
+      var left = P.ask === 'left';
+      for (var i = 0; i < 400; i++) {
+        var k = pick(r, t.ks), n = ri(r, t.lo, t.hi), q = Math.floor(n / k);
+        if (q < 2 || (left ? n % k === 0 : n % k !== 0) || q === k || n % k === k) continue;
+        return { n: n, k: k, obj: P.obj || pick(r, ['counter', 'cube', 'sheep', 'cow', 'chick', 'shell']), per: n <= 10 ? n : Math.ceil(n / 2) };
+      }
+      throw new Error('multdiv_pkgroup');
+    },
+    build: function (v, P) {
+      var n = v.n, k = v.k, q = Math.floor(n / k), rem = n % k, left = P.ask === 'left', ans = left ? rem : q, th = noun4(v.obj, n);
+      var base = left ? 'Put the {t} in groups of {k}. How many are left over?' : 'Put the {t} in groups of {k}. How many groups?';
+      var prompt = fill4(P.lead || base, { k: k, n: n, t: th });
+      var s = n <= 10 ? 48 : 42, rows = thingRows4(v.obj, n, v.per, s, 6, 6);
+      var core = {
+        prompt: prompt, picture: svgWrap(rows.w + 12, rows.h + 12, rows.body, th), steps: [
+          { text: 'Count ' + k + '. Draw a loop around them.', change: '1 group of ' + k, say: k + ' in a group.' },
+          { text: 'Keep making groups of ' + k + '.', change: q + ' groups of ' + k + (rem ? ', ' + rem + ' left' : ''), say: rem ? 'There are not enough for one more group.' : 'None are left.' }],
+        meta: { n: n, k: k, max: n }
+      };
+      if (P.circ) {
+        var its = left ? [0, 1, 2, 3].filter(function (x) { return x < k; }).slice(0, 3) : [q - 1, q, q + 1];
+        if (left && its.indexOf(rem) < 0) its = [rem - 1, rem, rem + 1].filter(function (x) { return x >= 0; });
+        if (its.length < 2) its = [rem, rem + 1];
+        var whyG = its.map(function (x) { return x === ans ? '' : left ? (x > ans ? 'counted one too many left' : 'counted one too few left') : (x > ans ? 'counted one group too many' : 'missed a group'); });
+        core.ans = [String(ans)]; core.choices = { style: 'circle', items: its.map(String), right: its.indexOf(ans), why: whyG }; core.mistake = '';
+        core.steps.push({ text: left ? 'Count the left over. Circle it.' : 'Count the groups. Circle the number.', change: String(ans), say: 'Circle ' + ans + '.' });
+      } else {
+        core.frame = P.unit ? '[] groups' : left ? '[] left over' : '[]'; core.ans = [String(ans)];
+        core.steps.push({ text: left ? 'Count the ones left over.' : 'Count the groups.', change: left ? rem + ' left over' : q + ' groups', say: left ? rem + ' left over.' : 'There are ' + q + ' groups.' });
+        core.mistake = left ? q + ' = counted the groups, not the left over.' : n + ' = counted all the things, not the groups.';
+      }
+      return core;
+    }
+  };
+
+  // ---- 38. Odd or even: circle odd or even (in the lesson's order). params.form: pic (PK: the counters are in the
+  // picture), num (G2: Is 15 odd or even? with the pairs drawn up to 20), rows (Circle odd or even. 3 lines);
+  // params.lead: the lesson's own words ({n}); params.order: 'eo' (even first, "Circle even or odd.").
+  // Tiers (c): 2 to 5; 6 to 10; 11 to 20; 21 to 99; 100 to 999 (num and rows; PK stops at 20).
+  var OE_TIERS = [{ c: 0, lo: 2, hi: 5, simple: 1 }, { c: 1, lo: 6, hi: 10, simple: 1 }, { c: 2, lo: 11, hi: 20, simple: 1 }, { c: 3, lo: 21, hi: 99, simple: 1 }, { c: 4, lo: 100, hi: 999, simple: 1 }];
+  function pairsPic4(n) {
+    var s = 46, body = '', cols = Math.ceil(n / 2);
+    for (var i = 0; i < n; i++) body += thing4('counter', 8 + Math.floor(i / 2) * s + s / 2, 8 + (i % 2) * s + s / 2, s);
+    return svgWrap(cols * s + 16, 2 * s + 16, body, 'counters');
+  }
+  D.multdiv_oddeven = {
+    label: 'Odd or even', grades: ['PK', 'G2', 'G3'],
+    defaults: { PK: 1, G2: 2, G3: 3 },
+    tiers: function (P) { return P.form === 'pic' ? OE_TIERS.slice(0, 3) : OE_TIERS; },
+    pick: function (r, t, P) {
+      if (P.form === 'rows') {
+        for (var i = 0; i < 200; i++) {
+          var ns = [ri(r, t.lo, t.hi), ri(r, t.lo, t.hi), ri(r, t.lo, t.hi)];
+          if (ns[0] === ns[1] || ns[1] === ns[2] || ns[0] === ns[2]) continue;
+          var ev = ns.filter(function (x) { return x % 2 === 0; }).length;
+          if (ev === 0 || ev === 3) continue;
+          return { ns: ns };
+        }
+      }
+      return { ns: [ri(r, t.lo, t.hi)] };
+    },
+    build: function (v, P) {
+      var items = P.order === 'eo' ? ['even', 'odd'] : ['odd', 'even'], word = function (x) { return x % 2 ? 'odd' : 'even'; };
+      if (P.form === 'rows') {
+        return {
+          prompt: 'Circle odd or even.', picture: '', ans: v.ns.map(word),
+          choices: { style: 'rows', items: items, rows: v.ns.map(function (x) { var w = word(x), ri2 = items.indexOf(w); return { text: x + ' is', right: ri2, why: ri2 ? 'looked at the wrong digit' : '' }; }).map(function (row, i) { if (row.right > 0 && !row.why) row.why = 'mixed up odd and even'; return row; }) },
+          steps: [{ text: 'Look at the ones digit of each number.', change: v.ns.map(function (x) { return x % 10; }).join(', '), say: '0, 2, 4, 6 and 8 are even.' },
+            { text: 'Even numbers make pairs with none left.', change: v.ns.map(function (x) { return x + ' ' + word(x); }).join(', '), say: '1, 3, 5, 7 and 9 are odd.' },
+            { text: 'Circle odd or even each time.', change: v.ns.map(word).join(', '), say: 'Circle the word.' }],
+          mistake: 'Looking at the tens digit, not the ones digit.', meta: { max: Math.max.apply(null, v.ns) }
+        };
+      }
+      var n = v.ns[0], w = word(n), right = items.indexOf(w), why = ['', '']; why[1 - right] = n % 2 ? 'one is left over, so it is not even' : 'no one is left over, so it is not odd';
+      var pic = P.form === 'pic' || n <= 20 ? (P.form === 'pic' ? (function () { var rw = thingRows4('counter', n, Math.min(n, 10), 46, 6, 6); return svgWrap(rw.w + 12, rw.h + 12, rw.body, 'counters'); })() : pairsPic4(n)) : '';
+      var base = P.form === 'pic' ? 'Count all the counters. Circle ' + items[0] + ' or ' + items[1] + '.' : 'Is ' + fmt(n) + ' odd or even?';
+      var prompt = fill4(P.lead || base, { n: fmt(n) });
+      var pairs = Math.floor(n / 2);
+      return {
+        prompt: prompt, picture: pic, ans: [w], choices: { style: 'circle', items: items, right: right, why: why },
+        steps: [n <= 20 ? { text: 'Make pairs.', change: pairs + ' pairs', say: 'Put them 2 by 2.' } : { text: 'Look at the ones digit.', change: String(n % 10), say: 'The ones digit tells us.' },
+          { text: n % 2 ? 'There is 1 left over.' : 'There are none left over.', change: n % 2 ? '1 left over' : '0 left over', say: n % 2 ? 'Odd numbers have 1 left over.' : 'Even numbers make pairs.' },
+          { text: 'Circle ' + w + '.', change: w, say: fmt(n) + ' is ' + w + '.' }],
+        mistake: '', meta: { n: n, max: n }
+      };
+    }
+  };
+
+  // ---- 39. Circle all (a fixed number right): multiples of m, factors of n, primes, divisible by m, even numbers.
+  // Write-in, as the sorting family does (types/sort.js): the numbers big in the frame, and the student writes the right
+  // ones smallest first; the prompt says how many. params.kind: multiple (m), factor (n), prime, divisible (m), even.
+  var CA_TIERS = {
+    multiple: [{ c: 0, ms: [2, 5, 10], hi: 99 }, { c: 1, ms: [3, 4], hi: 60 }, { c: 2, ms: [6, 7, 8, 9], hi: 108 }, { c: 3, ms: [11, 12], hi: 144 }],
+    factor: [{ c: 0, lo: 8, hi: 20 }, { c: 1, lo: 21, hi: 50 }, { c: 2, lo: 51, hi: 100 }],
+    prime: [{ c: 0, lo: 1, hi: 20 }, { c: 1, lo: 21, hi: 50 }, { c: 2, lo: 51, hi: 99 }],
+    divisible: [{ c: 0, ms: [2, 5, 10], lo: 20, hi: 999 }, { c: 1, ms: [3, 9], lo: 30, hi: 999 }, { c: 2, ms: [4, 6], lo: 40, hi: 999 }],
+    even: [{ c: 0, lo: 1, hi: 20 }, { c: 1, lo: 21, hi: 99 }, { c: 2, lo: 100, hi: 999 }]
+  };
+  Object.keys(CA_TIERS).forEach(function (k) { CA_TIERS[k].forEach(function (t) { t.simple = 1; }); });
+  function uniq4(a) { return a.filter(function (x, i) { return a.indexOf(x) === i; }); }
+  D.multdiv_circleall = {
+    label: 'Circle all: multiples, factors, primes', grades: ['G2', 'G3', 'G4', 'G5'],
+    tiers: function (P) { return CA_TIERS[P.kind] || CA_TIERS.multiple; },
+    defaultTier: function (P) { return { multiple: 1, factor: 1, prime: 0, divisible: 1, even: 1 }[P.kind] || 1; },
+    pick: function (r, t, P) {
+      var kind = CA_TIERS[P.kind] ? P.kind : 'multiple';
+      for (var tries = 0; tries < 400; tries++) {
+        var m = t.ms ? (t.ms.indexOf(P.m) >= 0 ? P.m : pick(r, t.ms)) : 0, n = 0, good = [], bad = [], test, want = ri(r, 2, 3);
+        if (kind === 'multiple') { test = function (x) { return x % m === 0; }; while (good.length < want) good.push(m * ri(r, 2, Math.floor(t.hi / m))); for (var i = 0; i < 12; i++) { var g0 = m * ri(r, 2, Math.floor(t.hi / m)); bad.push(g0 + ri(r, 1, Math.min(m - 1, 2)) * (r() < 0.5 ? -1 : 1)); bad.push(g0 % 10 + 10 * ri(r, 1, 9)); } }
+        else if (kind === 'factor') { n = ri(r, t.lo, t.hi); var fs = factorsOf(n); if (fs.length < 4) continue; test = function (x) { return n % x === 0; }; want = Math.min(fs.length, ri(r, 3, 4)); good = shuffle(r, fs).slice(0, want); for (var j = 2; j <= n + 1; j++) if (n % j) bad.push(j); bad.push(2 * n); }
+        else if (kind === 'prime') { test = isPrime4; for (var p = t.lo; p <= t.hi; p++) (isPrime4(p) ? good : bad).push(p); good = shuffle(r, good).slice(0, want); bad = bad.filter(function (x) { return x === 1 || x % 2 === 1 || x === t.hi; }); }
+        else if (kind === 'divisible') { test = function (x) { return x % m === 0; }; while (good.length < want) good.push(m * ri(r, Math.ceil(t.lo / m), Math.floor(t.hi / m))); for (var d = 0; d < 12; d++) bad.push(ri(r, t.lo, t.hi)); }
+        else { test = function (x) { return x % 2 === 0; }; while (good.length < want + 1) good.push(2 * ri(r, Math.ceil(t.lo / 2), Math.floor(t.hi / 2))); want = good.length; for (var e = 0; e < 12; e++) bad.push(2 * ri(r, Math.ceil(t.lo / 2), Math.floor(t.hi / 2)) + 1); }
+        good = uniq4(good); bad = uniq4(bad.filter(function (x) { return x > 0 && !test(x) && good.indexOf(x) < 0 && (t.lo == null || (x >= t.lo && x <= t.hi) || kind === 'factor'); }));
+        if (good.length !== want || bad.length < 3) continue;
+        var shown = good.concat(shuffle(r, bad).slice(0, 6 - want));
+        if (shown.length !== 6) continue;
+        var ans = good.slice().sort(function (a, b) { return a - b; }), joined = ans.map(fmt).join(' ');
+        for (var s2 = 0; s2 < 40; s2++) { shown = shuffle(r, shown); if (shown.map(fmt).join(' ').indexOf(joined) < 0) break; }
+        if (shown.map(fmt).join(' ').indexOf(joined) >= 0) continue;
+        return { kind: kind, m: m, n: n, shown: shown, ans: ans };
+      }
+      throw new Error('multdiv_circleall');
+    },
+    build: function (v) {
+      var k = v.ans.length, what = v.kind === 'multiple' ? 'multiples of ' + v.m : v.kind === 'factor' ? 'factors of ' + v.n : v.kind === 'prime' ? 'prime numbers'
+        : v.kind === 'divisible' ? 'numbers divisible by ' + v.m : 'even numbers';
+      var rule = v.kind === 'multiple' || v.kind === 'divisible' ? 'Is it in the ' + v.m + ' times table?' : v.kind === 'factor' ? 'Does it divide ' + v.n + ' exactly?' : v.kind === 'prime' ? 'Does it have only 2 factors?' : 'Is the ones digit 0, 2, 4, 6 or 8?';
+      return {
+        prompt: 'Circle the ' + k + ' ' + what + '. Write them, smallest first.', frame: v.shown.map(fmt).join('     '), picture: '', ans: v.ans.map(fmt), join: ', ', leak: 'joined',
+        steps: [{ text: 'Check each number.', change: rule, say: rule },
+          { text: 'Circle the ' + k + ' that work.', change: v.ans.map(fmt).join(', '), say: 'These ' + k + ' work.' },
+          { text: 'Write them, smallest first.', change: v.ans.map(fmt).join(', '), say: 'Smallest first.' }],
+        mistake: 'Circling a number that looks close (same ones digit) but does not work.', meta: { kind: v.kind, max: Math.max.apply(null, v.shown) }
+      };
+    }
+  };
+  // ------------------------------------------------------------------------ multdiv_lines (round 4b)
+  // A frame of number lines with boxes. The lesson's frame is a template (P.tpl): letters are the lesson's numbers,
+  // B is a box, " / " splits lines. P.cls gives each letter's size (level:e, the number is m x 10^e), P.cons the
+  // lesson's own links between numbers (a*b=c, c*10=d, c+e=f), P.blk whether each box is whole (i) or a decimal (d).
+  // A line with no full side that starts with a box carries the line above; "B + B = B" adds the two lines above.
+  function gcd5(a, b) { a = Math.abs(a); b = Math.abs(b); while (b) { var t = a % b; a = b; b = t; } return a || 1; }
+  function Q5(n, d) { d = d == null ? 1 : d; if (d < 0) { n = -n; d = -d; } var g = gcd5(n, d); return { n: n / g, d: d / g }; }
+  function qadd5(a, b) { return Q5(a.n * b.d + b.n * a.d, a.d * b.d); }
+  function qsub5(a, b) { return Q5(a.n * b.d - b.n * a.d, a.d * b.d); }
+  function qmul5(a, b) { return Q5(a.n * b.n, a.d * b.d); }
+  function qdiv5(a, b) { return b.n === 0 ? null : Q5(a.n * b.d, a.d * b.n); }
+  function qeq5(a, b) { return !!a && !!b && a.n === b.n && a.d === b.d; }
+  function qterm5(a) { var d = a.d; while (d % 2 === 0) d /= 2; while (d % 5 === 0) d /= 5; return d === 1 && a.d <= 10000; }
+  function qnum5(s) { s = String(s).replace(/,/g, ''); var p = s.split('.'); var dp = p[1] ? p[1].length : 0; return Q5(Number(p[0] + (p[1] || '')), Math.pow(10, dp)); }
+  function qstr5(a) {
+    if (a.d === 1) return fmt(a.n);
+    var dp = 0, f = 1; while (f % a.d && dp < 6) { f *= 10; dp++; }
+    var s = (a.n / a.d).toFixed(dp).replace(/0+$/, '').replace(/\.$/, '');
+    return Regen.kit.fmtDec ? Regen.kit.fmtDec(s) : s;
+  }
+  function qev5(seg) { // × ÷ before + −
+    var terms = [], ops = [], cur = seg[0];
+    for (var j = 1; j < seg.length; j += 2) {
+      var o = seg[j], x = seg[j + 1];
+      if (o === '×') cur = qmul5(cur, x); else if (o === '÷') { cur = qdiv5(cur, x); if (!cur) return null; }
+      else { terms.push(cur); ops.push(o); cur = x; }
+    }
+    terms.push(cur);
+    var v = terms[0];
+    for (var k = 0; k < ops.length; k++) v = ops[k] === '+' ? qadd5(v, terms[k + 1]) : qsub5(v, terms[k + 1]);
+    return v;
+  }
+  function qsolve5(seg, V) {
+    function at(x) { return qev5(seg.map(function (t) { return t === 'B' ? x : t; })); }
+    var a = at(Q5(0)), b = at(Q5(1)), c = at(Q5(2));
+    if (a && b && c && qeq5(qsub5(b, a), qsub5(c, b)) && !qeq5(a, b)) return qdiv5(qsub5(V, a), qsub5(b, a));
+    if (b && c && qeq5(qmul5(c, Q5(2)), b) && V.n !== 0) return qdiv5(b, V);
+    return null;
+  }
+  // lines: [[seg, seg...], ...]; a seg is a list of Q / op / 'B'. Returns {boxes, vals, kinds} or null.
+  function qlines5(lines) {
+    var vals = [], boxes = [], kinds = [];
+    for (var i = 0; i < lines.length; i++) {
+      var segs = lines[i].map(function (s) { return s.slice(); });
+      if (segs.length < 2) return null;
+      if (segs.length === 2 && segs[0].length === 3 && segs[0][0] === 'B' && segs[0][2] === 'B' && (segs[0][1] === '+' || segs[0][1] === '−') && segs[1].length === 1 && segs[1][0] === 'B' && vals.length >= 2) {
+        var r = segs[0][1] === '+' ? qadd5(vals[vals.length - 2], vals[vals.length - 1]) : qsub5(vals[vals.length - 2], vals[vals.length - 1]);
+        if (r.n < 0) return null;
+        boxes.push(vals[vals.length - 2], vals[vals.length - 1], r); vals.push(r); kinds.push('sum'); continue;
+      }
+      var hasB = function (s) { return s.indexOf('B') >= 0; }, kind = 'line';
+      var full = segs.filter(function (s) { return !hasB(s); });
+      if (!full.length && segs[0][0] === 'B' && vals.length) { segs[0][0] = vals[vals.length - 1]; boxes.push(vals[vals.length - 1]); kind = 'carry'; full = segs.filter(function (s) { return !hasB(s); }); }
+      if (!full.length || segs.some(function (s) { return s.filter(function (t) { return t === 'B'; }).length > 1; })) return null;
+      var V = qev5(full[0]);
+      if (!V || V.n < 0 || full.some(function (s) { return !qeq5(qev5(s), V); })) return null;
+      for (var k = 0; k < segs.length; k++) if (hasB(segs[k])) {
+        var x = qsolve5(segs[k], V);
+        if (!x || x.n < 0 || !qterm5(x)) return null;
+        boxes.push(x);
+      }
+      vals.push(V); kinds.push(kind);
+    }
+    return { boxes: boxes, vals: vals, kinds: kinds };
+  }
+  function lvl5(q) { // the size level of m, where the number is m x 10^e and m does not end in 0
+    var f = 1; while (f % q.d && f < 1e7) f *= 10;
+    var m = q.n * f / q.d; while (m && m % 10 === 0) m /= 10;
+    return m <= 1 ? -1 : m <= 5 ? 0 : m <= 9 ? 1 : m <= 12 ? 2 : m <= 99 ? 3 : m <= 999 ? 4 : m <= 9999 ? 5 : 6;
+  }
+  function e5(q) { // the power of ten: 320 is 32 x 10^1, 0.75 is 75 x 10^-2
+    var e = 0, f = 1; while (f % q.d && e > -8) { f *= 10; e--; }
+    var m = q.n * f / q.d; while (m && m % 10 === 0) { m /= 10; e++; }
+    return e;
+  }
+  var LN_RANGE = [[2, 5], [6, 9], [11, 12], [13, 99], [100, 999], [1000, 9999], [10000, 99999]];
+  var LN_DEF = {
+    G1: { tpl: 'a × 2 = B / 2 × a = B', cls: 'a:1:0', cons: '', lead: 'Complete.', blk: 'ii' },
+    G2: { tpl: 'a × 2 = B / a × 5 = B / a × 10 = B', cls: 'a:1:0', cons: '', lead: 'Complete.', blk: 'iii' },
+    G3: { tpl: 'a × b = B / b × a = B / c ÷ a = B', cls: 'a:1:0,b:1:0,c:3:0', cons: 'a*b=c', lead: 'Complete.', blk: 'iii' },
+    G4: { tpl: 'a × 100 = B / b ÷ 10 = B', cls: 'a:3:0,b:3:1', cons: 'a*10=b', lead: 'Complete.', blk: 'ii' },
+    G5: { tpl: 'a ÷ 10 = B / a ÷ 100 = B / a ÷ 1000 = B', cls: 'a:4:0', cons: '', lead: 'Complete.', blk: 'ddd' }
+  };
+  function lnSpec5(P) {
+    var S = P.tpl ? P : (LN_DEF[P.grade] || LN_DEF.G3);
+    var key = JSON.stringify([S.tpl, S.cls, S.cons, S.blk, S.lead, S.dis, S.at, S.let, S.tf, S.off]);
+    if (lnSpec5.cache[key]) return lnSpec5.cache[key];
+    var vars = String(S.cls).split(',').filter(Boolean).map(function (c) { var p = c.split(':'); return { name: p[0], lv: +p[1], e: +p[2] }; });
+    var cons = String(S.cons || '').split(';').filter(Boolean).map(function (c) { var m = /^([a-j]|[\d.]+)([*+-])([a-j]|[\d.]+)=([a-j])$/.exec(c); return m ? { x: m[1], op: m[2], y: m[3], z: m[4] } : null; }).filter(Boolean);
+    var lines = String(S.tpl).split(' / ').map(function (l) { return l.split(' = ').map(function (s) { return s.split(' '); }); });
+    // blk: one entry a box, "i" (whole) or "d" (decimal), then the box's size level in the lesson ("i3"); old "iid" has no level
+    var blk = /,|\d/.test(String(S.blk || '')) ? String(S.blk).split(',') : String(S.blk || '').split('');
+    var spec = { S: S, vars: vars, cons: cons, lines: lines, blk: blk.map(function (b) { return b.charAt(0); }), blv: blk.map(function (b) { return b.length > 1 ? +b.slice(1) : null; }), lead: S.lead || '', top: 0 };
+    vars.forEach(function (v) { v.free = !cons.some(function (c) { return c.z === v.name; }); if (v.free) spec.top = Math.max(spec.top, v.lv); });
+    spec.max = Math.max.apply(null, vars.map(function (v) { return v.lv; }).concat([0]));
+    lnSpec5.cache[key] = spec;
+    return spec;
+  }
+  lnSpec5.cache = {};
+  function lnTry5(r, spec, shift, strict, noLines) {
+    strict = strict || 0;
+    var val = {};
+    function get(t) { return /^[a-j]$/.test(t) ? val[t] : qnum5(t); }
+    for (var i = 0; i < spec.vars.length; i++) {
+      var v = spec.vars[i], got = null;
+      for (var j = 0; j < spec.cons.length && !got; j++) {
+        var c = spec.cons[j];
+        if (c.z !== v.name) continue;
+        var x = get(c.x), y = get(c.y);
+        if (x && y) got = c.op === '*' ? qmul5(x, y) : c.op === '-' ? qsub5(x, y) : qadd5(x, y);
+      }
+      if (!got) {
+        var lv = Math.max(0, Math.min(6, v.lv + (v.lv === spec.top ? shift : 0))), rg = LN_RANGE[lv], m = 0;
+        for (var t = 0; t < 30; t++) { m = ri(r, rg[0], rg[1]); if (m % 10) break; }
+        if (m % 10 === 0) return null;
+        got = v.e >= 0 ? Q5(m * Math.pow(10, v.e)) : Q5(m, Math.pow(10, -v.e));
+      }
+      if (got.n <= 0 || got.n > 1e8 || (v.e >= 0 && got.d !== 1) || !qterm5(got)) return null;
+      if (!v.free && (e5(got) !== v.e || Math.abs(lvl5(got) - v.lv) > 1 + 2 * Math.abs(shift))) return null; // a linked number keeps its zeros and stays near its size (Easier, Harder: it may move with the numbers it comes from)
+      val[v.name] = got;
+    }
+    var ok = spec.cons.every(function (c) { var x = get(c.x), y = get(c.y); return qeq5(c.op === '*' ? qmul5(x, y) : c.op === '-' ? qsub5(x, y) : qadd5(x, y), val[c.z]); });
+    if (!ok) return null;
+    var seen = {}, mx = -1;
+    for (var k0 in val) mx = Math.max(mx, lvl5(val[k0]));
+    // Same: the lesson's largest size; Easier: smaller; Harder: the free numbers move up a size (a fixed 9 or 11 may stay the largest)
+    if (spec.vars.length && (shift < 0 ? mx >= spec.max : shift > 0 ? mx < spec.max : mx !== spec.max)) return null;
+    for (var k in val) { var s = val[k].n + '/' + val[k].d; if (seen[s] || (val[k].d === 1 && /^10*$/.test(String(val[k].n)))) return null; seen[s] = 1; }
+    if (noLines) return { val: val };
+    var lines = spec.lines.map(function (l) { return l.map(function (sg) { return sg.map(function (t) { return t === 'B' || /^[×÷+−]$/.test(t) ? t : get(t); }); }); });
+    var res = qlines5(lines);
+    if (!res || res.boxes.length !== spec.blk.length) return null;
+    for (var b = 0; b < res.boxes.length; b++) {
+      var bx = res.boxes[b];
+      if ((spec.blk[b] === 'i') !== (bx.d === 1) || bx.n > 1e8) return null;
+      if (!shift && strict < 2 && spec.blv[b] != null && Math.abs((bx.n === 0 ? -1 : lvl5(bx)) - spec.blv[b]) > strict) return null; // Same: each box the lesson's size (then near it)
+    }
+    return { val: val, res: res };
+  }
+  function lnOk5(spec, shift) {
+    var k = 'ok' + shift;
+    if (spec[k] == null) {
+      var r = mulberry(12345 + shift), n = 0, sig = {};
+      for (var i = 0; i < 300; i++) { var g = lnTry5(r, spec, shift); if (g) { n++; sig[JSON.stringify(g.val)] = 1; } }
+      spec[k] = n >= 3 ? Object.keys(sig).length : 0;
+    }
+    return spec[k];
+  }
+  D.multdiv_lines = {
+    label: 'Number lines with boxes: chains, facts, ×/÷ 10, 100, 1,000', grades: ['G1', 'G2', 'G3', 'G4', 'G5'],
+    tiers: function (P) {
+      var spec = lnSpec5(P), out = [];
+      // the steps beyond the next one (c -2, c 2, c 3) are for a practice page of 8 when the lesson's own size has few problems
+      if (spec.top > 1 && lnOk5(spec, -1) >= 2 && lnOk5(spec, -2) >= 2) out.push({ c: -2, simple: 1 });
+      if (spec.top > 0 && lnOk5(spec, -1) >= 2) out.push({ c: -1, simple: 1 });
+      out.push({ c: 0 });
+      for (var h = 1; h <= 3 && spec.top + h <= 6 && lnOk5(spec, h) >= 2; h++) out.push({ c: h });
+      return out;
+    },
+    defaultTier: function (P) { return this.tiers(P).findIndex(function (t) { return t.c === 0; }); },
+    pick: function (r, t, P) {
+      var spec = lnSpec5(P);
+      for (var s = 0; s < 4; s++) {
+        var shift = s < 3 ? (t.c || 0) : 0;
+        for (var tries = 0; tries < 300; tries++) { var g = lnTry5(r, spec, shift, s < 3 ? s : 2); if (g) return { val: g.val, res: g.res, shift: shift }; }
+      }
+      throw new Error('multdiv_lines: no numbers for ' + spec.S.tpl);
+    },
+    build: function (v, P) {
+      var spec = lnSpec5(P), val = v.val, res = v.res;
+      function show(t) { return t === 'B' ? '[]' : /^[×÷+−]$/.test(t) ? t : qstr5(/^[a-j]$/.test(t) ? val[t] : qnum5(t)); }
+      var rows = spec.lines.map(function (l) { return l.map(function (sg) { return sg.map(show).join(' '); }).join(' = '); });
+      var ans = res.boxes.map(qstr5), bi = 0;
+      var filled = rows.map(function (row) { return row.replace(/\[\]/g, function () { return ans[bi++]; }); });
+      var lead = String(spec.lead).replace(/\{([a-j])\}/g, function (m0, k) { return val[k] ? qstr5(val[k]) : m0; }).trim();
+      var steps = [], per = Math.ceil(filled.length / 4);
+      for (var i = 0; i < filled.length; i += per) {
+        var kind = res.kinds[i], part = filled.slice(i, i + per).join('; ');
+        steps.push({ text: kind === 'carry' ? 'Start with the answer above.' : kind === 'sum' ? 'Put the two answers together.' : (per > 1 ? 'Work out these lines.' : 'Work out line ' + (i + 1) + '.'), change: part, say: part + '.' });
+      }
+      steps.push({ text: 'Write the numbers in the boxes.', change: ans.join(', '), say: 'The boxes are ' + ans.join(', ') + '.' });
+      var tens = /[×÷] 1(,000|00|0)\b/.test(rows.join(' '));
+      var mistake = tens ? 'Moving the digits the wrong way, or the wrong number of places (' + filled[0] + ').'
+        : res.kinds.indexOf('carry') >= 0 ? 'Starting the next line again instead of using the answer above.'
+        : 'Multiplying when the line divides, or the other way round (' + filled[0] + ').';
+      var max = 0; Object.keys(val).forEach(function (k) { max = Math.max(max, val[k].n / val[k].d); });
+      return {
+        prompt: lead || 'Complete.', frame: (P.know ? 'I know: ' : '') + rows.join('\n'), picture: '', ans: ans, join: ', ', leak: 'joined',
+        steps: steps.slice(0, 6), mistake: mistake, meta: { max: max, lines: rows.length }
+      };
+    }
+  };
+  // ------------------------------------------------------------------------ multdiv_tfrows, multdiv_pick (round 4b)
+  // Both reuse the lines template (lnSpec5 / lnTry5). multdiv_tfrows: each line is "left = right" (no box); P.tf says
+  // which lines are true in the lesson (T or F) and P.off moves a false line's single number by the lesson's own gap
+  // ("6 × 6 = 32" is 4 less than 36). multdiv_pick: the last line is "E = B"; the choices are the answer and the lesson's
+  // kinds of wrong answer (P.dis: p:k the answer x 10^k, +x / -x the answer plus or minus a letter's number, +5 / -5,
+  // rev the digits swapped), the answer at the lesson's place (P.at), lettered or circled in place (P.let).
+  function sideVal5(side, get) { return qev5(side.map(function (t) { return /^[×÷+−]$/.test(t) ? t : get(t); })); }
+  function tfApply5(spec, val, r) {
+    function get(t) { return /^[a-j]$/.test(t) ? val[t] : qnum5(t); }
+    var offs = String(spec.S.off || '').split(',').filter(Boolean);
+    for (var i = 0; i < offs.length; i++) {
+      var p = offs[i].split(':'), row = spec.lines[+p[0]], k = qnum5(p[1].replace(/^-/, '')), neg = p[1].charAt(0) === '-';
+      if (!row) return false;
+      var one = row[1].length === 1 && /^[a-j]$/.test(row[1][0]) ? 1 : row[0].length === 1 && /^[a-j]$/.test(row[0][0]) ? 0 : -1;
+      if (one < 0) return false;
+      var v = sideVal5(row[1 - one], get); if (!v) return false;
+      if (r && r() < 0.5) { // the other answer: a true line gets a small gap, a false line gets none
+        if (k.n === 0) { var big = qnum5(v.d === 1 && v.n >= 20 ? 10 : 1).n, g0 = Math.max(1, Math.floor(r() * 3) + 1) * big; k = Q5(g0); neg = r() < 0.5 && v.n / v.d > g0; } else k = Q5(0);
+      }
+      var w = neg ? qsub5(v, k) : qadd5(v, k);
+      if (w.n <= 0 || !qterm5(w)) return false;
+      val[row[one][0]] = w;
+    }
+    return true;
+  }
+  function tfRows5(spec, val) {
+    function get(t) { return /^[a-j]$/.test(t) ? val[t] : qnum5(t); }
+    return spec.lines.map(function (row) { var l = sideVal5(row[0], get), r = sideVal5(row[1], get); return { l: l, r: r, truth: !!l && !!r && qeq5(l, r) }; });
+  }
+  var TF_DEF = {
+    G2: { tpl: 'a × 2 = c / a × 5 = d / a × 10 = e', cls: 'a:1:0,c:3:0,d:3:0,e:1:1', cons: '', tf: 'TTT', off: '0:0,1:0,2:0', lead: 'Circle True or False.' },
+    G3: { tpl: 'a × b = c / d ÷ a = e', cls: 'a:1:0,b:1:0,c:3:0,d:3:0,e:1:0', cons: 'a*b=d', tf: 'FT', off: '0:-4,1:0', lead: 'Circle True or False.' },
+    G4: { tpl: 'a × 10 = b / c ÷ 10 = d', cls: 'a:3:0,b:3:1,c:3:2,d:3:1', cons: 'a*100=c', tf: 'TT', off: '0:0,1:0', lead: 'Circle True or False.' },
+    G5: { tpl: 'a × 5 = b / a × 50 = c', cls: 'a:3:0,b:3:0,c:3:1', cons: '', tf: 'TT', off: '0:0,1:0', lead: 'Circle True or False.' }
+  };
+
+  function tfSpec5(P) {
+    var S = P.tpl ? P : (TF_DEF[P.grade] || TF_DEF.G3);
+    var spec = lnSpec5(S);
+    spec.tf = String(S.tf || '');
+    return spec;
+  }
+  function tfTry5(r, spec, shift) {
+    for (var t = 0; t < 400; t++) {
+      var g = lnTry5(r, spec, shift, 2, true);
+      if (!g) continue;
+      if (!tfApply5(spec, g.val, r)) continue;
+      var mx = -1; for (var k0 in g.val) mx = Math.max(mx, lvl5(g.val[k0]));
+      if (shift < 0 ? mx >= spec.max : shift > 0 ? mx <= spec.max : mx !== spec.max) continue;
+      var seen = {}, dup = false, setv = {};
+      String(spec.S.off || '').split(',').filter(Boolean).forEach(function (o) { var row = spec.lines[+o.split(':')[0]]; if (row) row.forEach(function (sd) { if (sd.length === 1) setv[sd[0]] = 1; }); });
+      for (var k in g.val) { if (setv[k]) continue; var s = g.val[k].n + '/' + g.val[k].d; if (seen[s]) dup = true; seen[s] = 1; }
+      if (dup) continue;
+      var rows = tfRows5(spec, g.val);
+      var offRows = String(spec.S.off || '').split(',').filter(Boolean).map(function (o) { return +o.split(':')[0]; });
+      if (rows.some(function (x, i) { return offRows.indexOf(i) < 0 && (x.truth ? 'T' : 'F') !== spec.tf.charAt(i); })) continue;
+      return { val: g.val, rows: rows };
+    }
+    return null;
+  }
+  function tfOk5(spec, shift) {
+    var k = 'tf' + shift;
+    if (spec[k] == null) { var r = mulberry(4242 + shift), sig = {}; for (var i = 0; i < 12; i++) { var g = tfTry5(r, spec, shift); if (g) sig[JSON.stringify(g.val)] = 1; } spec[k] = Object.keys(sig).length; }
+    return spec[k];
+  }
+  function lnShow5(t, val) { return /^[×÷+−]$/.test(t) ? t : qstr5(/^[a-j]$/.test(t) ? val[t] : qnum5(t)); }
+  D.multdiv_tfrows = {
+    label: 'True or False for each number sentence', grades: ['G2', 'G3', 'G4', 'G5'],
+    tiers: function (P) {
+      var spec = tfSpec5(P), out = [];
+      if (spec.top > 0 && tfOk5(spec, -1) >= 2) out.push({ c: -1, simple: 1 });
+      out.push({ c: 0 });
+      if (spec.top < 6 && tfOk5(spec, 1) >= 2) out.push({ c: 1 });
+      return out;
+    },
+    defaultTier: function (P) { return this.tiers(P).findIndex(function (t) { return t.c === 0; }); },
+    pick: function (r, t, P) {
+      var spec = tfSpec5(P), g = tfTry5(r, spec, t.c || 0) || tfTry5(r, spec, 0);
+      if (!g) throw new Error('multdiv_tfrows: no numbers for ' + spec.S.tpl);
+      return { val: g.val };
+    },
+    build: function (v, P) {
+      var spec = tfSpec5(P), val = v.val, rows = tfRows5(spec, val);
+      var texts = spec.lines.map(function (row) { return row.map(function (sd) { return sd.map(function (t) { return lnShow5(t, val); }).join(' '); }).join(' = '); });
+      var work = rows.map(function (x, i) { var sd = spec.lines[i][0].map(function (t) { return lnShow5(t, val); }).join(' '); return sd + ' = ' + qstr5(x.l); });
+      var ans = rows.map(function (x) { return x.truth ? 'True' : 'False'; });
+      var why = rows.map(function (x, i) { return x.truth ? '' : 'The two sides are not equal: ' + qstr5(x.l) + ' and ' + qstr5(x.r) + '.'; });
+      var lead = String(spec.lead).replace(/\{([a-j])\}/g, function (m0, k) { return val[k] ? qstr5(val[k]) : m0; }).trim();
+      var steps = [{ text: 'Work out both sides of each one.', change: work.join('; '), say: 'Work out each side first.' },
+        { text: 'True if the two sides are equal.', change: ans.join(', '), say: 'Circle True or False each time.' }];
+      var mistake = rows.map(function (x, i) { return x.truth ? '' : texts[i] + ': ' + why[i]; }).filter(Boolean).join(' ') || 'Circling False when the two sides are the same numbers in a new order.';
+      var max = 0; Object.keys(val).forEach(function (k) { max = Math.max(max, val[k].n / val[k].d); });
+      if (texts.length === 1) {
+        var right = rows[0].truth ? 0 : 1, w2 = ['', '']; w2[1 - right] = rows[0].truth ? 'Both sides are ' + qstr5(rows[0].l) + '.' : why[0];
+        return { prompt: lead || 'Circle True or False.', frame: texts[0], picture: '', ans: [ans[0]], choices: { style: 'circle', items: TF4.slice(), right: right, why: w2 },
+          steps: steps, mistake: mistake, meta: { max: max } };
+      }
+      return {
+        prompt: lead || 'Circle True or False.', picture: '', ans: ans,
+        choices: { style: 'rows', items: TF4.slice(), rows: texts.map(function (tx, i) { return { text: tx, right: rows[i].truth ? 0 : 1, why: why[i] }; }) },
+        steps: steps, mistake: mistake, meta: { max: max }
+      };
+    }
+  };
+  var PK_DEF = {
+    G2: { tpl: 'a × b = B', cls: 'a:0:0,b:1:0', cons: '', blk: 'i3', lead: 'What is {a} × {b}? Circle it.', dis: '-a,+a', at: 1, let: 0 },
+    G3: { tpl: 'a × b = B', cls: 'a:1:0,b:1:0', cons: '', blk: 'i3', lead: 'What is {a} × {b}? Circle it.', dis: '-a,+a,rev', at: 1, let: 1 },
+    G4: { tpl: 'a × 100 = B', cls: 'a:3:0', cons: '', blk: 'i', lead: 'What is {a} × 100? Circle it.', dis: 'p:1,p:-1', at: 1, let: 0 },
+    G5: { tpl: 'a ÷ 100 = B', cls: 'a:3:0', cons: '', blk: 'd2', lead: 'Which is equal to {a} ÷ 100? Circle it.', dis: 'p:1,p:-1,p:4', at: 1, let: 1 }
+  };
+  function pkSpec5(P) { var S = P.tpl ? P : (PK_DEF[P.grade] || PK_DEF.G3); var spec = lnSpec5(S); spec.dis = String(S.dis || '').split(',').filter(Boolean); spec.at = +S.at || 0; spec.let = +S.let || 0; return spec; }
+  function pkOpts5(r, spec, val, A) {
+    function get(t) { return /^[a-j]$/.test(t) ? val[t] : qnum5(t); }
+    var out = [];
+    for (var i = 0; i < spec.dis.length; i++) {
+      var c = spec.dis[i], d = null, m;
+      if ((m = /^p:(-?\d)$/.exec(c))) d = +m[1] >= 0 ? qmul5(A, Q5(Math.pow(10, +m[1]))) : qdiv5(A, Q5(Math.pow(10, -m[1])));
+      else if ((m = /^([+-])([a-j]|[\d.]+)$/.exec(c))) d = m[1] === '+' ? qadd5(A, get(m[2])) : qsub5(A, get(m[2]));
+      else if ((m = /^([xq]):(\d)$/.exec(c))) d = m[1] === 'x' ? qmul5(A, Q5(+m[2])) : qdiv5(A, Q5(+m[2]));
+      else if (c === 'rev' && A.d === 1 && A.n >= 10) d = Q5(+String(A.n).split('').reverse().join(''));
+      else if ((m = /^v:([a-j]):(-?\d)$/.exec(c))) d = +m[2] >= 0 ? qmul5(val[m[1]], Q5(Math.pow(10, +m[2]))) : qdiv5(val[m[1]], Q5(Math.pow(10, -m[2])));
+      else if (/^(sum|dif|op|cat)$/.test(c)) {
+        var q = spec.lines[spec.lines.length - 1][0], x = get(q[0]), y = get(q[2]), o = q[1];
+        if (q.length !== 3 || !x || !y) d = null;
+        else if (c === 'sum') d = qadd5(x, y); else if (c === 'dif') d = Q5(Math.abs(qsub5(x, y).n), qsub5(x, y).d);
+        else if (c === 'op') d = o === '÷' ? qmul5(x, y) : qdiv5(x, y);
+        else d = x.d === 1 && y.d === 1 ? Q5(+(String(x.n) + String(y.n))) : null;
+      }
+      out.push(d);
+    }
+    return out;
+  }
+  function pkTry5(r, spec, shift) {
+    for (var t = 0; t < 300; t++) {
+      var g = lnTry5(r, spec, shift, t < 150 ? 0 : 1);
+      if (!g) continue;
+      var A = g.res.boxes[g.res.boxes.length - 1], ds = pkOpts5(r, spec, g.val, A), all = [A].concat(ds), seen = {}, bad = false;
+      all.forEach(function (x) { if (!x || x.n < 0 || !qterm5(x) || x.n > 1e9) bad = true; else { var s = x.n + '/' + x.d; if (seen[s]) bad = true; seen[s] = 1; } });
+      if (bad) continue;
+      return { val: g.val, A: A, ds: ds };
+    }
+    return null;
+  }
+  function pkOk5(spec, shift) {
+    var k = 'pk' + shift;
+    if (spec[k] == null) { var r = mulberry(777 + shift), sig = {}; for (var i = 0; i < 12; i++) { var g = pkTry5(r, spec, shift); if (g) sig[JSON.stringify(g.val)] = 1; } spec[k] = Object.keys(sig).length; }
+    return spec[k];
+  }
+  D.multdiv_pick = {
+    label: 'Circle the answer (×, ÷, known facts, × 10, 100, 1,000)', grades: ['G2', 'G3', 'G4', 'G5'],
+    tiers: function (P) {
+      var spec = pkSpec5(P), out = [];
+      if (spec.top > 0 && pkOk5(spec, -1) >= 2) out.push({ c: -1, simple: 1 });
+      out.push({ c: 0 });
+      if (spec.top < 6 && pkOk5(spec, 1) >= 2) out.push({ c: 1 });
+      return out;
+    },
+    defaultTier: function (P) { return this.tiers(P).findIndex(function (t) { return t.c === 0; }); },
+    pick: function (r, t, P) {
+      var spec = pkSpec5(P), g = pkTry5(r, spec, t.c || 0) || pkTry5(r, spec, 0);
+      if (!g) throw new Error('multdiv_pick: no numbers for ' + spec.S.tpl);
+      return g;
+    },
+    build: function (v, P) {
+      var spec = pkSpec5(P), val = v.val, A = v.A;
+      var items = v.ds.map(qstr5), at = Math.min(spec.at, items.length);
+      items.splice(at, 0, qstr5(A));
+      var lines = spec.lines.map(function (l) { return l.map(function (sg) { return sg.map(function (t) { return t === 'B' ? '?' : lnShow5(t, val); }).join(' '); }).join(' = '); });
+      var q = lines[lines.length - 1].replace(/ = \?$/, '');
+      var lead = String(spec.lead).replace(/\{([a-j])\}/g, function (m0, k) { return val[k] ? qstr5(val[k]) : m0; }).trim();
+      var why = items.map(function (x, i) { return i === at ? '' : x + ' is not ' + q + '.'; });
+      var given = lines.slice(0, -1).join(' ');
+      return {
+        prompt: lead || ('What is ' + q + '? Circle it.'), frame: '', picture: '', ans: [qstr5(A)],
+        choices: spec.let ? { items: items, right: at, why: why } : { style: 'circle', items: items, right: at, why: why },
+        steps: [{ text: given ? 'Start from ' + given + '.' : 'Work out ' + q + '.', change: q + ' = ' + qstr5(A), say: q + ' = ' + qstr5(A) + '.' },
+          { text: 'Find it in the choices.', change: qstr5(A), say: 'Circle ' + qstr5(A) + '.' }],
+        mistake: 'Picking a number that looks close: ' + why.filter(Boolean)[0],
+        meta: { max: Math.max.apply(null, Object.keys(val).map(function (k) { return val[k].n / val[k].d; })) }
+      };
+    }
+  };
+  // ------------------------------------------------------------------------ multdiv_dbl (round 4b)
+  // Doubles in words and boxes (PK to G2). params.form: is (Double 3 is [].), back (Double [] is 8: find the number
+  // doubled), backc (circle the number doubled to make 10), same (the same number in both boxes: [] + [] = 8),
+  // miss (lines "Double [] = 14", "Half of [] = 5", "Halve [] = 10"; params.seq Db,Hb,Hv,D,H), half (Half of 14 = [] or
+  // Halve 6 = []; params.hv), dfact (doubles facts: 18 = [] + []; params.k lines). params.lead: the lesson's words
+  // ({n} the number, {m} its double). Tiers c by the number n: 1 to 5, 6 to 10, 11 to 20, 21 to 50.
+  var DB_TIERS = [{ c: 0, lo: 1, hi: 5, simple: 1 }, { c: 1, lo: 6, hi: 10, simple: 1 }, { c: 2, lo: 11, hi: 20, simple: 1 }, { c: 3, lo: 21, hi: 49, simple: 1 }];
+  D.multdiv_dbl = {
+    label: 'Doubles in words and boxes', grades: ['PK', 'K', 'G1', 'G2'],
+    tiers: function () { return DB_TIERS; },
+    defaultTier: function (P) { return { PK: 0, K: 1, G1: 1, G2: 2 }[P.grade] || 1; },
+    pick: function (r, t, P) {
+      var form = P.form || 'is', k = form === 'miss' ? String(P.seq || 'Db,Hb').split(',').length : form === 'dfact' ? (+P.k || 1) : 1, ns = [];
+      var lo = Math.max(t.lo, form === 'same' || form === 'dfact' || form === 'back' || form === 'backc' ? 2 : 1);
+      for (var tries = 0; tries < 200 && ns.length < k; tries++) { var n = ri(r, lo, t.hi); if (ns.indexOf(n) < 0 && (n % 10 <= 4 || t.c < 3)) ns.push(n); }
+      if (ns.length < k) throw new Error('multdiv_dbl');
+      return { ns: ns, ord: Math.floor(r() * 6) };
+    },
+    build: function (v, P) {
+      var form = P.form || 'is', n = v.ns[0], m = 2 * n, frame, ans, prompt, choices = null, steps, mistake;
+      var lead = P.lead ? fill4(P.lead, { n: n, m: m }) : '';
+      if (form === 'is' || form === 'back') {
+        frame = form === 'is' ? 'Double ' + n + ' is [].' : 'Double [] is ' + m + '.';
+        ans = [String(form === 'is' ? m : n)];
+        prompt = lead || (form === 'is' ? 'Complete.' : 'Find the number doubled to make ' + m + '.');
+      } else if (form === 'backc') {
+        var its = [n, m, n === 1 ? 3 : n - 1].sort(function (a, b) { return a - b; }), right = its.indexOf(n);
+        if (v.ord % 2) its.reverse(); right = its.indexOf(n);
+        prompt = lead || 'Circle the number doubled to make ' + m + '.'; frame = ''; ans = [String(n)];
+        choices = { style: 'circle', items: its.map(String), right: right, why: its.map(function (x) { return x === n ? '' : 'Double ' + x + ' is ' + 2 * x + ', not ' + m + '.'; }) };
+      } else if (form === 'same') {
+        prompt = lead || 'Write the same number in both boxes.'; frame = '[] + [] = ' + m; ans = [String(n), String(n)];
+      } else if (form === 'half') {
+        prompt = lead || 'Find half of ' + m + '.'; frame = (P.hv ? 'Halve ' : 'Half of ') + m + ' = []'; ans = [String(n)];
+      } else if (form === 'dfact') {
+        prompt = lead || 'Complete the doubles facts.';
+        frame = v.ns.map(function (x) { return 2 * x + ' = [] + []'; }).join('\n');
+        ans = []; v.ns.forEach(function (x) { ans.push(String(x), String(x)); });
+      } else { // miss
+        var seq = String(P.seq || 'Db,Hb').split(',');
+        prompt = lead || 'Find the missing numbers.'; ans = [];
+        frame = seq.map(function (c, i) {
+          var x = v.ns[i];
+          if (c === 'Db') { ans.push(String(x)); return 'Double [] = ' + 2 * x; }
+          if (c === 'Hb' || c === 'Hv') { ans.push(String(2 * x)); return (c === 'Hv' ? 'Halve' : 'Half of') + ' [] = ' + x; }
+          if (c === 'D') { ans.push(String(2 * x)); return 'Double ' + x + ' = []'; }
+          ans.push(String(x)); return 'Half of ' + 2 * x + ' = []';
+        }).join('\n');
+      }
+      steps = [{ text: 'Double means the same number again.', change: v.ns.map(function (x) { return x + ' + ' + x + ' = ' + 2 * x; }).join('; '), say: 'Double ' + n + ' is ' + n + ' and ' + n + ' more.' },
+        { text: form === 'is' || form === 'D' ? 'Write the double.' : 'Write the number.', change: ans.join(', '), say: 'The answer is ' + ans.join(', ') + '.' }];
+      mistake = form === 'is' ? (n + 1) + ': added 1, not ' + n + '.' : form === 'half' || form === 'miss' ? 'Halving when it doubles (or doubling when it halves).' : m + ': wrote the double, not the number that was doubled.';
+      var out = { prompt: prompt, frame: frame, picture: '', ans: ans, steps: steps, mistake: mistake, meta: { n: n, max: Math.max.apply(null, v.ns) } };
+      if (ans.length > 1) { out.join = ', '; out.leak = 'joined'; }
+      if (choices) out.choices = choices;
+      return out;
+    }
+  };
+  // ------------------------------------------------------------------------ multdiv_units (round 4b)
+  // Place-value units: 1 hundred = [] tens, 10 tens = [] hundred, How many hundreds are in 300?, How many hundreds make
+  // 1 thousand?  params.form eq | rev | in | make, params.u1 (the bigger unit) and params.u2 (the smaller): 0 ones, 1 tens,
+  // 2 hundreds, 3 thousands; params.pre 1: "Complete." first. Tiers c by the count: 1, 2 to 9, 10 to 99.
+  var UN_W = [['one', 'ones'], ['ten', 'tens'], ['hundred', 'hundreds'], ['thousand', 'thousands']];
+  function unw4(k, u) { return k + ' ' + UN_W[u][k === 1 ? 0 : 1]; }
+  D.multdiv_units = {
+    label: 'Ones, tens, hundreds, thousands', grades: ['G2', 'G3', 'G4', 'G5'],
+    tiers: function () { return [{ c: 0, lo: 1, hi: 1, simple: 1 }, { c: 1, lo: 2, hi: 9, simple: 1 }, { c: 2, lo: 11, hi: 99, simple: 1 }]; },
+    defaultTier: function () { return 0; },
+    pick: function (r, t, P) {
+      var k = ri(r, t.lo, t.hi); if (k % 10 === 0) k++;
+      return { k: k };
+    },
+    build: function (v, P) {
+      var form = P.form || 'eq', u1 = P.u1 != null ? +P.u1 : 2, u2 = P.u2 != null ? +P.u2 : u1 - 1, f = Math.pow(10, u1 - u2), k = v.k, frame, prompt, ans, work;
+      if (form === 'rev') { frame = unw4(k * f, u2) + ' = [] ' + UN_W[u1][k === 1 ? 0 : 1]; ans = k; work = fmt(k * f) + ' ÷ ' + fmt(f) + ' = ' + k; }
+      else if (form === 'in') { frame = 'How many ' + UN_W[u2][1] + ' are in ' + fmt(k * Math.pow(10, u1)) + '? [] ' + UN_W[u2][1]; ans = k * f; work = fmt(k * Math.pow(10, u1)) + ' ÷ ' + fmt(Math.pow(10, u2)) + ' = ' + fmt(k * f); }
+      else if (form === 'make') { frame = 'How many ' + UN_W[u2][1] + ' make ' + unw4(k, u1) + '? [] ' + UN_W[u2][1]; ans = k * f; work = unw4(k, u1) + ' = ' + fmt(k * f) + ' ' + UN_W[u2][1]; }
+      else { frame = unw4(k, u1) + ' = [] ' + UN_W[u2][1]; ans = k * f; work = k + ' × ' + fmt(f) + ' = ' + fmt(k * f); }
+      prompt = form === 'in' || form === 'make' ? 'Write the number.' : 'Complete.';
+      return {
+        prompt: prompt, frame: frame, picture: '', ans: [fmt(ans)],
+        steps: [f === 1 ? { text: 'Look at the ' + UN_W[u2][0] + 's digit and the zeros.', change: fmt(k * Math.pow(10, u1)) + ' = ' + unw4(k, u2), say: 'Read the number in ' + UN_W[u2][1] + '.' }
+          : { text: '1 ' + UN_W[u1][0] + ' is ' + fmt(f) + ' ' + UN_W[u2][1] + '.', change: '1 ' + UN_W[u1][0] + ' = ' + fmt(f) + ' ' + UN_W[u2][1], say: 'Ten of one unit make one of the next.' },
+          { text: form === 'rev' ? 'Divide by ' + fmt(f) + '.' : 'Multiply by ' + fmt(f) + '.', change: work, say: work + '.' }],
+        mistake: form === 'rev' ? fmt(k * f * f) + ': multiplied instead of dividing.' : fmt(k) + ': wrote the same number, but each ' + UN_W[u1][0] + ' is ' + fmt(f) + ' ' + UN_W[u2][1] + '.',
+        meta: { k: k }
+      };
+    }
+  };
+  // ------------------------------------------------------------------------ multdiv_circlex (round 4b)
+  // Circle all the calculations that equal a number (or that find a division, or that are true). The lines template:
+  // each option is a row "option = target" (params.eq 1: the rows are the lesson's own number sentences, shown whole);
+  // params.tf says which rows are right in the lesson; the answer is the letters of the right options. params.cxl is the
+  // lesson's instruction (not params.lead: the engine would put it in place of the prompt and drop 'Write the letters.').
+  var CX_DEF = {
+    G2: { tpl: 'a × 2 = c / 2 × a = c / d × 2 = c', cls: 'a:1:0,c:3:0,d:1:0', cons: 'a*2=c', tf: 'TTF', off: '', lead: 'Circle all that equal {c}.' },
+    G3: { tpl: 'a × b = c / b × a = c / d × b = c', cls: 'a:1:0,b:2:0,c:3:0,d:1:0', cons: 'a*b=c', tf: 'TTF', off: '', lead: 'Circle all the facts that equal {c}.' },
+    G4: { tpl: 'b ÷ 10 = a / c ÷ 100 = a / c ÷ 10 = a', cls: 'a:3:1,b:3:2,c:3:3', cons: 'a*10=b;a*100=c;b*10=c', tf: 'TTF', off: '', lead: 'Circle all that equal {a}.' },
+    G5: { tpl: 'h ÷ b ÷ b = h ÷ f / h ÷ d ÷ d = h ÷ f / h ÷ c ÷ a = h ÷ f / h ÷ e ÷ b = h ÷ f', cls: 'a:0:0,b:1:0,c:1:0,d:3:0,e:0:1,f:3:0,g:3:0,h:5:0', cons: '3*b=d;2*c=d;2*d=f;a*c=f;b*b=f;f*g=h', tf: 'TFTF', off: '', lead: 'Circle all the ways that find {h} ÷ {f}.' }
+  };
+  // the letters on a writing line: 'a, c' (the usual way) or 'a and c' / 'a, b and d'
+  function andList5(L) { var w = [L.join(', ')]; if (L.length > 1) w.push(L.slice(0, -1).join(', ') + ' and ' + L[L.length - 1]); return w; }
+  function cxSpec5(P) { var S = P.tpl ? Object.assign({}, P, { lead: P.cxl || '' }) : (CX_DEF[P.grade] || CX_DEF.G3); var spec = lnSpec5(S); spec.tf = String(S.tf || ''); return spec; }
+  D.multdiv_circlex = {
+    label: 'Circle all the calculations that match', grades: ['G2', 'G3', 'G4', 'G5'],
+    tiers: function (P) {
+      var spec = cxSpec5(P), out = [];
+      if (spec.top > 0 && tfOk5(spec, -1) >= 2) out.push({ c: -1, simple: 1 });
+      out.push({ c: 0 });
+      if (spec.top < 6 && tfOk5(spec, 1) >= 2) out.push({ c: 1 });
+      return out;
+    },
+    defaultTier: function (P) { return this.tiers(P).findIndex(function (t) { return t.c === 0; }); },
+    pick: function (r, t, P) {
+      var spec = cxSpec5(P);
+      for (var i = 0; i < 4; i++) {
+        var g = tfTry5(r, spec, i < 3 ? (t.c || 0) : 0);
+        if (g && g.rows.some(function (x) { return x.truth; }) && g.rows.some(function (x) { return !x.truth; })) return { val: g.val };
+      }
+      throw new Error('multdiv_circlex: no numbers for ' + spec.S.tpl);
+    },
+    build: function (v, P) {
+      var spec = cxSpec5(P), val = v.val, rows = tfRows5(spec, val), L = 'abcd';
+      var opts = spec.lines.map(function (row) { var sd = P.eq ? row : [row[0]]; return sd.map(function (x) { return x.map(function (t) { return lnShow5(t, val); }).join(' '); }).join(' = '); });
+      var right = []; rows.forEach(function (x, i) { if (x.truth) right.push(L[i]); });
+      var lead = String(spec.lead).replace(/\{([a-j])\}/g, function (m0, k) { return val[k] ? qstr5(val[k]) : m0; }).trim();
+      var work = rows.map(function (x, i) { return L[i] + ': ' + qstr5(x.l) + (P.eq ? (x.truth ? ' (true)' : ' (not ' + qstr5(x.r) + ')') : ''); });
+      return {
+        prompt: (lead || 'Circle all that match.') + ' Write the letters.', frame: opts.map(function (o, i) { return L[i] + ') ' + o; }).join('\n'), picture: '',
+        ans: right, join: ', ', leak: 'joined', line: andList5(right),
+        steps: [{ text: 'Work out each one.', change: work.join('; '), say: 'Work out each card first.' },
+          { text: 'Circle the ones that match.', change: right.join(', '), say: 'Write the letters: ' + right.join(', ') + '.' }],
+        mistake: 'Circling a card that looks close but does not match (' + opts[rows.findIndex(function (x) { return !x.truth; })] + ').',
+        meta: { max: Math.max.apply(null, Object.keys(val).map(function (k) { return val[k].n / val[k].d; })) }
+      };
+    }
+  };
+  // ------------------------------------------------------------------------ multdiv_divcheck (round 4b)
+  // Divisibility checks, a Yes or No on each line: "Check 702 for 3, 6 and 9. | ÷ 3? ÷ 6? ÷ 9?" (params.form 'check') or
+  // one divisor and two numbers, "Use the digit sum. Divisible by 9? | 63: ÷ 9? 57: ÷ 9?" (form 'list'). params.ds = the
+  // divisors; the tier is the number of digits (c 0: 2 digits ... c 3: 5 digits), the lesson's own number of digits is Same.
+  function dsum5(n) { return String(n).split('').reduce(function (a, d) { return a + +d; }, 0); }
+  function divWhy5(n, d) {
+    var r = n % d, q = Math.floor(n / d), base = fmt(n) + ' ÷ ' + d + (r ? ' = ' + fmt(q) + ' r ' + r + '.' : ' = ' + fmt(q) + '.');
+    if (d === 3 || d === 9) return 'Digit sum ' + dsum5(n) + (dsum5(n) % d ? ' is not' : ' is') + ' divisible by ' + d + '. ' + base;
+    if (d === 2 || d === 5 || d === 10) return 'The ones digit is ' + (n % 10) + '. ' + base;
+    if (d === 4) return 'The last two digits make ' + (n % 100) + '. ' + base;
+    if (d === 6) return (n % 2 ? 'It is odd. ' : 'It is even. ') + 'Digit sum ' + dsum5(n) + '. ' + base;
+    return base;
+  }
+  D.multdiv_divcheck = {
+    label: 'Divisible? Yes or No for each line', grades: ['G4', 'G5'],
+    tiers: function () { return [{ c: 0, simple: 1 }, { c: 1 }, { c: 2 }, { c: 3 }]; },
+    defaultTier: function (P) { var c = P.c == null ? 1 : P.c; return Math.max(0, Math.min(3, c)); },
+    pick: function (r, t, P) {
+      var ds = String(P.ds || '3,6,9').split(',').map(Number), lo = Math.pow(10, t.c + 1), hi = lo * 10 - 1, form = P.form || 'check';
+      var k = form === 'list' ? (P.k || 2) : 1, ns = [];
+      for (var tries = 0; tries < 200 && ns.length < k; tries++) {
+        var n = ri(r, lo, hi);
+        if (ri(r, 0, 1) && form === 'check') { var m = ds[0]; n = m * ri(r, Math.ceil(lo / m), Math.floor(hi / m)); }
+        if (form === 'list') { var want = ns.length % 2 === 0; if ((n % ds[0] === 0) !== want) continue; }
+        if (n % 10 === 0 && ds.indexOf(10) < 0 || ns.indexOf(n) >= 0) continue;
+        ns.push(n);
+      }
+      if (ns.length < k) throw new Error('multdiv_divcheck: no numbers');
+      if (form === 'list' && ri(r, 0, 1)) ns.reverse();
+      return { ns: ns, ds: ds, form: form };
+    },
+    build: function (v, P) {
+      var rows = [];
+      if (v.form === 'list') v.ns.forEach(function (n) { rows.push({ n: n, d: v.ds[0], text: fmt(n) + ': ÷ ' + v.ds[0] + '?' }); });
+      else v.ds.forEach(function (d) { rows.push({ n: v.ns[0], d: d, text: '÷ ' + d + '?' }); });
+      rows.forEach(function (x) { x.yes = x.n % x.d === 0; x.why = divWhy5(x.n, x.d); });
+      var dl = v.ds.length === 1 ? String(v.ds[0]) : v.ds.slice(0, -1).join(', ') + ' and ' + v.ds[v.ds.length - 1];
+      var nl = v.ns.map(fmt), nlist = nl.length === 1 ? nl[0] : nl.slice(0, -1).join(', ') + ' and ' + nl[nl.length - 1];
+      var prompt = v.form === 'list' ? (P.dl || 'Use the digit sum. Divisible by ' + v.ds[0] + '?') + ' Check ' + nlist + '.' : 'Check ' + fmt(v.ns[0]) + ' for ' + dl + '.' + (P.exp ? ' Explain.' : '');
+      var ans = rows.map(function (x) { return x.yes ? 'Yes' : 'No'; });
+      return {
+        prompt: prompt, picture: '', ans: ans,
+        choices: { style: 'rows', items: YN4.slice(), rows: rows.map(function (x) { return { text: x.text, right: x.yes ? 0 : 1, why: x.why }; }) },
+        steps: [{ text: 'Use the rule for each number.', change: rows.map(function (x) { return x.why; }).join(' '), say: 'Check each rule.' },
+          { text: 'Yes if it divides with none left over.', change: ans.join(', '), say: 'Circle Yes or No each time.' }],
+        mistake: 'Using the wrong rule, like the ones digit for 3 or 9 (the digit sum is the rule).',
+        meta: { digits: String(v.ns[0]).length }
+      };
+    }
+  };
+  // ------------------------------------------------------------------------ demo cards (demo_strands.html: the lesson's own problem)
+  // the demo's params carry the tier the lesson problem gets (coverage tier_for: the c 0 step), as the player's do
+  function at0(def, P) { return Object.assign({}, P, { tier: def.tiers(P).findIndex(function (t) { return t.c === 0; }) }); }
+  function qv5(m) { var v = {}; Object.keys(m).forEach(function (k) { v[k] = Q5(m[k]); }); return v; }
+  function lnDemo5(P, m) {
+    var spec = lnSpec5(P), val = qv5(m);
+    var lines = spec.lines.map(function (l) { return l.map(function (sg) { return sg.map(function (t) { return t === 'B' || /^[×÷+−]$/.test(t) ? t : (/^[a-j]$/.test(t) ? val[t] : qnum5(t)); }); }); });
+    return { val: val, res: qlines5(lines), shift: 0 };
+  }
+  var DEMO_LN = { grade: 'G5', tpl: 'a × b = c / e ÷ b = B / e ÷ a = B / d × b = B', cls: 'a:1:0,b:1:0,c:3:0,d:1:1,e:3:1', cons: 'a*b=c;a*10=d;b*d=e;c*10=e', lead: 'Use {a} × {b} = {c}.', blk: 'i1,i1,i3', c: 0, know: 1 };
+  D.multdiv_lines.demo = [{ label: 'G5 Reason from known facts: I know 6 × 8 = 48', params: at0(D.multdiv_lines, DEMO_LN), values: lnDemo5(DEMO_LN, { a: 6, b: 8, c: 48, d: 60, e: 480 }),
+    src: 'G5 Reason_from_known_facts wedo 1: "Use 6 × 8 = 48. | I know: 6 × 8 = 48  480 ÷ 8 =  480 ÷ 6 =  60 × 8 ="' }];
+  var DEMO_LN2 = { grade: 'G5', tpl: 'c × 10 = d / c × a = d − B = B / c × b = d + B = B', cls: 'a:1:0,b:2:0,c:3:0,d:3:1', cons: 'c*10=d;1+10=b;10-1=a', lead: 'Use {c} × 10 = {d}.', blk: 'i3,i4,i3,i4', c: 0, know: 1 };
+  D.multdiv_lines.demo.push({ label: 'G5 Reason from known facts: 48 × 9 and 48 × 11 from 48 × 10', params: at0(D.multdiv_lines, DEMO_LN2), values: lnDemo5(DEMO_LN2, { a: 9, b: 11, c: 48, d: 480 }),
+    src: 'G5 Reason_from_known_facts youdo 4: "Use 48 × 10 = 480. | I know: 48 × 10 = 480  48 × 9 = 480 − [] = []  48 × 11 = 480 + [] = []"' });
+  var DEMO_CX = { grade: 'G4', tpl: 'b ÷ 10 = a / c ÷ 100 = a / c ÷ 10 = a / d ÷ 1000 = a', cls: 'a:1:1,b:1:2,c:1:3,d:1:4', cons: 'a*10=b;a*100=c;a*1000=d;b*10=c;b*100=d;c*10=d', cxl: 'Circle all that equal {a}.', tf: 'TTFT', off: '', eq: 0, c: 0 };
+  D.multdiv_circlex.demo = [{ label: 'G4 Divide by 10, 100 and 1,000: circle all that equal 60', params: at0(D.multdiv_circlex, DEMO_CX), values: { val: qv5({ a: 60, b: 600, c: 6000, d: 60000 }) },
+    src: 'G4 Divide_by_10_100_and_1000 youdo 6: "Circle all that equal 60. | 600 ÷ 10  6,000 ÷ 100  6,000 ÷ 10  60,000 ÷ 1,000"' }];
+  D.multdiv_divcheck.demo = [{ label: 'G5 Rules of divisibility: check 702 for 3, 6 and 9', params: { grade: 'G5', form: 'check', ds: '3,6,9', c: 1, exp: 1 }, values: { ns: [702], ds: [3, 6, 9], form: 'check' },
+    src: 'G5 Rules_of_divisibility exit 1: "Check 702 for 3, 6 and 9. Explain. | ÷ 3? ÷ 6? ÷ 9?"' }];
+  var DEMO_TF = { grade: 'G3', tpl: 'b × i = c × g / e ÷ c = h ÷ c / a × j = d × f', cls: 'a:0:0,b:1:0,c:1:0,d:1:0,e:3:0,f:0:2,g:1:2,h:3:1,i:1:2,j:1:2', cons: '2*a=c;2*f=i;a*100=f;b*100=g;c*d=e;c*100=i;d*100=j;e*10=h', lead: 'Circle True or False for each one.', tf: 'TFT', off: '', c: 0 };
+  D.multdiv_tfrows.demo = [{ label: 'G3 Related facts: True or False for each one', params: at0(D.multdiv_tfrows, DEMO_TF), values: { val: qv5({ a: 4, b: 6, c: 8, d: 9, e: 72, f: 400, g: 600, h: 720, i: 800, j: 900 }) },
+    src: 'G3 Related_facts_multiplication_and_division youdo 5: "Circle True or False for each one. | 6 × 800 = 8 × 600  72 ÷ 8 = 720 ÷ 8  4 × 900 = 9 × 400"' }];
+  // ======================================================================== ROUND 4 END
+
   Object.keys(D).forEach(function (k) { Regen.register(k, D[k]); });
   var api = { strand: 'multdiv', strandId: 'multiplication-division-operations', types: Object.keys(D), defs: D };
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
