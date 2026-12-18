@@ -77,7 +77,7 @@
   "goal": "We find: the shaded part as a percent and as a decimal.",
   "steps": [
    "Count the full columns in 10s, then the squares in 1s.",
-   "That is 4 tenths and 5 hundredths.",
+   "Columns are tenths. Squares are hundredths.",
    "Percent means out of 100.",
    "So 45 out of 100 are shaded: 45% = 0.45."
   ],
@@ -170,7 +170,7 @@
   "goal": "We find: the shaded part as a percent and as a decimal.",
   "steps": [
    "Count the full columns in 10s, then the squares in 1s.",
-   "That is 23 out of 100 squares.",
+   "That is the number of squares out of 100.",
    "Percent means out of 100.",
    "So 23% = 0.23."
   ],
@@ -267,7 +267,7 @@
   "steps": [
    "Change each to a percent first.",
    "0.03 = 3%. 0.33 = 33%. 13% and 30% stay.",
-   "Order the percents: 3, 13, 30, 33.",
+   "Order the percents, smallest first.",
    "So the order is 0.03, 13%, 30%, 0.33."
   ],
   "why": "As percents they are 3%, 13%, 30% and 33%.",

@@ -47,7 +47,7 @@
   "goal": "We find: the shaded part 3 ways.",
   "steps": [
    "Count the full columns in 10s, then the squares in 1s.",
-   "That is 56 out of 100 small squares.",
+   "That is the number of squares out of 100.",
    "Percent means out of 100.",
    "So 56% = 56/100 = 0.56."
   ],
@@ -143,7 +143,7 @@
   "goal": "We find: the shaded part 3 ways.",
   "steps": [
    "Count the full columns in 10s, then the squares in 1s.",
-   "That is 31 out of 100 small squares.",
+   "That is the number of squares out of 100.",
    "Percent means out of 100.",
    "So 31% = 31/100 = 0.31."
   ],

@@ -218,5 +218,36 @@
    "After 0.9 comes 1."
   ],
   "answer": "No. 10 tenths make 1 whole, so after 0.9 comes 1. 0.10 is 1 tenth."
+ },
+ "pre-0": {
+  "goal": "We find: how many wholes 10 tenths make.",
+  "steps": [
+   "Each tenth is 1 of 10 equal parts of a bar.",
+   "Shade all 10 tenths. Count the bars you fill.",
+   "So 10 tenths = 1 whole."
+  ],
+  "why": "10 tenths fill the whole bar, and the bar is 1 whole.",
+  "say": [
+   "1 whole is 10 equal parts.",
+   "10 tenths is 1 whole."
+  ],
+  "answer": "10 tenths = 1 whole."
+ },
+ "pre-1": {
+  "goal": "We find: the fraction of the bar that is shaded.",
+  "steps": [
+   "The bar has 10 equal parts. Each part is 1 tenth.",
+   "Tenths are out of 10: the denominator is 10.",
+   "The shaded tenths give the top number.",
+   "So 4/10 of the bar is shaded."
+  ],
+  "why": "4 tenths is 4 of 10 equal parts, so the fraction is 4/10.",
+  "say": [
+   "10 equal parts.",
+   "Each part is 1 tenth.",
+   "4 tenths is 4/10."
+  ],
+  "answer": "4/10 of the bar is shaded.",
+  "note": "The card key reads \"410\" (lost slash): the answer is 4/10."
  }
 }

@@ -79,7 +79,7 @@
   "goal": "We decide: is Tiny right that 6 parts is 6%?",
   "steps": [
    "The bar is 100%. It has 10 equal parts.",
-   "Each part is 10%.",
+   "Share 100% into 10 equal parts.",
    "Count the 6 shaded parts in 10s.",
    "So circle No. Each part is 10%. The bar shows 60%."
   ],
@@ -237,7 +237,7 @@
   "goal": "We find: how to shade 85% of the bar.",
   "steps": [
    "Each part is 10%.",
-   "80% is 8 parts. 5% is half of a part.",
+   "Count parts in 10s up to 80%. 5% is half of a part.",
    "Shade 8 parts, then half of the next part.",
    "So 85% = 8 parts and a half part."
   ],
@@ -252,7 +252,7 @@
   "goal": "We decide: is 1% of this bar shaded?",
   "steps": [
    "Count the equal parts of the bar.",
-   "The bar has 10 equal parts, so 1 part is 10%.",
+   "Share 100% into that many equal parts.",
    "1% would be 1 part out of 100.",
    "So circle No. 1 part is 10% because the bar has 10 parts."
   ],

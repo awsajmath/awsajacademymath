@@ -34,8 +34,8 @@
   "goal": "We find: 1/2 as hundredths and as a decimal.",
   "steps": [
    "The square has 100 small squares.",
-   "Half of the square is 5 columns. Count in 10s.",
-   "50 hundredths fill 5 columns: 5 tenths.",
+   "Half of the square is 5 full columns. Count the squares in 10s.",
+   "Each full column is 1 tenth.",
    "So 1/2 = 50/100 = 0.5."
   ],
   "why": "Half of 100 squares is 50: 50 hundredths = 0.5.",
@@ -98,7 +98,7 @@
   "steps": [
    "The line from 0 to 1 has 5 equal intervals.",
    "Each interval is 1 fifth of 1 whole.",
-   "1/5 is 2 tenths: 5 × 2 = 10.",
+   "Make the denominator 10: 5 × 2 = 10. Multiply the top by 2 too.",
    "So the mark shows 1/5 and 0.2."
   ],
   "why": "5 equal intervals, so each is 1 fifth, which is 2 tenths.",
@@ -113,12 +113,12 @@
  "wedo-2": {
   "goal": "We decide: agree or disagree that 3/20 = 0.3?",
   "steps": [
-   "3/20 is 3 twentieths.",
+   "3/20 is 3 out of 20 equal parts.",
    "Make the denominator 100: 20 × 5 = 100.",
    "Multiply the top by 5 too.",
    "So circle Disagree. 3/20 = 15/100 = 0.15."
   ],
-  "why": "3 twentieths is 15 hundredths, not 3 tenths.",
+  "why": "3/20 is 15 hundredths, not 3 tenths.",
   "say": [
    "Make the denominator 100.",
    "3/20 is 15/100.",
@@ -179,12 +179,12 @@
  "youdo-3": {
   "goal": "We find: 9/20 = ?/100 = ?.",
   "steps": [
-   "9/20 is 9 twentieths.",
+   "9/20 is 9 out of 20 equal parts.",
    "Make the denominator 100: 20 × 5 = 100.",
    "Multiply the top by 5 too.",
    "So 9/20 = 45/100 = 0.45."
   ],
-  "why": "20 × 5 = 100, so 9 twentieths is 45 hundredths.",
+  "why": "20 × 5 = 100, so 9/20 is 45 hundredths.",
   "say": [
    "Make the denominator 100.",
    "9/20 is 45/100.",
@@ -292,7 +292,7 @@
   "steps": [
    "The line has 5 equal intervals.",
    "Each interval is 1 fifth of 1 whole.",
-   "1/5 is 2 tenths: 5 × 2 = 10.",
+   "Make the denominator 10: 5 × 2 = 10. Multiply the top by 2 too.",
    "So the first mark is 1/5 = 0.2."
   ],
   "why": "5 equal intervals, so each is 1 fifth, which is 2 tenths.",

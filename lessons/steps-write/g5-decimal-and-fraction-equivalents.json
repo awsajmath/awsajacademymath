@@ -109,12 +109,12 @@
  "wedo-0": {
   "goal": "We find: 7/20 as a decimal.",
   "steps": [
-   "7/20 is 7 twentieths.",
+   "7/20 is 7 out of 20 equal parts.",
    "Make the denominator 100: 20 × 5 = 100.",
    "Multiply the top by 5 too.",
    "So 7/20 = 35/100 = 0.35."
   ],
-  "why": "20 × 5 = 100, so 7 twentieths is 35 hundredths.",
+  "why": "20 × 5 = 100, so 7/20 is 35 hundredths.",
   "say": [
    "Make the denominator 100.",
    "7/20 is 35/100.",
@@ -127,7 +127,7 @@
   "steps": [
    "200 is more than 100. Divide to make it 100.",
    "200 ÷ 2 = 100.",
-   "Divide the top by 2 too: 146 ÷ 2 = 73.",
+   "Divide the top by 2 too.",
    "So 146/200 = 73/100 = 0.73."
   ],
   "why": "Dividing the top and the bottom by 2 keeps the value.",
@@ -237,12 +237,12 @@
  "exit-0": {
   "goal": "We find: 17/20 as a decimal.",
   "steps": [
-   "17/20 is 17 twentieths.",
+   "17/20 is 17 out of 20 equal parts.",
    "Make the denominator 100: 20 × 5 = 100.",
    "Multiply the top by 5 too.",
    "So 17/20 = 85/100 = 0.85."
   ],
-  "why": "20 × 5 = 100, so 17 twentieths is 85 hundredths.",
+  "why": "20 × 5 = 100, so 17/20 is 85 hundredths.",
   "say": [
    "Make the denominator 100.",
    "17/20 is 85/100.",

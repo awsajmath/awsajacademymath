@@ -60,8 +60,8 @@
   "goal": "We find: 1/2 and 1/4 as hundredths and decimals.",
   "steps": [
    "The hundred square is 1 whole: 100 small squares.",
-   "Half the square is 5 columns of 10. Count in 10s to 50.",
-   "A fourth of the square: 100 ÷ 4 = 25 squares.",
+   "Half the square is 5 columns of 10. Count in 10s.",
+   "A fourth of the square: share 100 squares into 4 equal parts.",
    "So 1/2 = 50/100 = 0.5, and 1/4 = 25/100 = 0.25."
   ],
   "why": "Half of 100 squares is 50, and a fourth is 25.",

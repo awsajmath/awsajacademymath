@@ -18,7 +18,7 @@
   "goal": "We find: the fraction of the flowers that are blue.",
   "steps": [
    "Count all the flowers: they are the whole.",
-   "Each flower is 1 of 10: 1 tenth.",
+   "Each flower is 1 equal part of the whole.",
    "Count the blue flowers.",
    "So there are 10 flowers, 3 are blue: 3/10."
   ],

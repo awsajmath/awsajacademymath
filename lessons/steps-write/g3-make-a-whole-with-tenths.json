@@ -283,5 +283,19 @@
    "10 tenths is 1 whole."
   ],
   "answer": "No. 10 tenths = 1 whole, so 0.9 + 0.1 = 1."
+ },
+ "pre-2": {
+  "goal": "We find: how many tenths make 1 whole.",
+  "steps": [
+   "The bar is 1 whole. Each equal part is 1 tenth.",
+   "Count the equal parts, not the bars.",
+   "So 10 tenths make 1 whole."
+  ],
+  "why": "1 whole cut into 10 equal parts gives 10 tenths.",
+  "say": [
+   "Count the equal parts.",
+   "10 tenths make 1 whole."
+  ],
+  "answer": "10 tenths make 1 whole."
  }
 }

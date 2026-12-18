@@ -80,7 +80,7 @@
   "goal": "We find: the percent that is shaded.",
   "steps": [
    "The whole bar is 100%.",
-   "It has 10 equal parts: each part is 100% ÷ 10 = 10%.",
+   "It has 10 equal parts: share 100% into 10 equal parts.",
    "Count the shaded parts. Count in 10s.",
    "So each part is 10%, and 6 parts are 60%."
   ],

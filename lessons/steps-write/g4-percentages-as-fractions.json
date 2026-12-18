@@ -77,7 +77,7 @@
  "ido-0": {
   "goal": "We find: the shaded part as a fraction and a percent, then simplified.",
   "steps": [
-   "Count the shaded squares: 5 full columns, 50 out of 100.",
+   "Count the shaded squares: full columns in 10s.",
    "Percent means out of 100.",
    "Half of the square is shaded.",
    "So 50/100 = 50%, and 50/100 = 1/2."
@@ -157,7 +157,7 @@
   "steps": [
    "Change each to a percent first.",
    "4/10 = 40%. 42/100 = 42%. 35% and 43% stay.",
-   "Order the percents: 35, 40, 42, 43.",
+   "Order the percents, smallest first.",
    "So the order is 35%, 4/10, 42/100, 43%."
   ],
   "why": "As percents they are 35%, 40%, 42% and 43%.",

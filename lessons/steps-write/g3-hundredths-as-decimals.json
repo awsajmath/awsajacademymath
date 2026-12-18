@@ -76,8 +76,8 @@
   "goal": "We decide: is Saad right that there are 6 hundreds?",
   "steps": [
    "Hundreds are big numbers, like 600.",
-   "The picture shows 6 small squares of a hundred square.",
-   "Each small square is 1 hundredth, a tiny part.",
+   "The picture shows 6 counters. Each counter says 0.01.",
+   "0.01 is 1 hundredth, a tiny part of 1.",
    "So circle No. It is 6 hundredths: 0.06."
   ],
   "why": "Hundredths are tiny parts of 1 whole; hundreds are big numbers.",
@@ -86,14 +86,14 @@
    "6 hundredths is 0.06."
   ],
   "answer": "No. There are 6 hundredths: 0.06.",
-  "note": "The shaded squares are only in the picture; the count is taken from the guide and key."
+  "note": "The counters are only in the picture; the count is taken from the guide and key."
  },
  "wedo-1": {
   "goal": "We find: the shaded part as a fraction and a decimal.",
   "steps": [
    "Count the full columns in 10s: 10, 20, 30.",
-   "Count on the small squares in 1s: 31 to 36.",
-   "That is 3 tenths and 6 hundredths.",
+   "Count on the small squares in 1s.",
+   "Columns are tenths. Squares are hundredths.",
    "So 36/100 = 0.36."
   ],
   "why": "A fraction and a decimal name the same amount.",
@@ -108,8 +108,8 @@
  "wedo-2": {
   "goal": "We decide: which decimal do the counters show?",
   "steps": [
-   "Read the place value chart: tenths, then hundredths.",
-   "There is 1 counter in the tenths and 4 in the hundredths.",
+   "Read each counter: 0.1 is 1 tenth, 0.01 is 1 hundredth.",
+   "Count the 0.1 counters, then the 0.01 counters.",
    "0.41 has the digits the wrong way round.",
    "So circle 0.14."
   ],
@@ -125,7 +125,7 @@
  "wedo-3": {
   "goal": "We find: 0.48 as tenths and hundredths.",
   "steps": [
-   "0.48 is in a place value chart: 0 ones.",
+   "0.48 has 0 ones.",
    "The 4 is in the tenths place: 0.4.",
    "Read the digit in the hundredths place.",
    "So 0.4 and 8 hundredths make 0.48."
@@ -142,7 +142,7 @@
   "goal": "We find: the shaded part as a decimal.",
   "steps": [
    "Count the full columns in 10s: 10, 20.",
-   "Count on the small squares in 1s: 21 to 24.",
+   "Count on the small squares in 1s.",
    "Columns are tenths. Squares are hundredths.",
    "So the shaded part is 0.24."
   ],
@@ -236,9 +236,9 @@
  "youdo-2": {
   "goal": "We find: the decimal the counters show.",
   "steps": [
-   "Read the place value chart: tenths, then hundredths.",
-   "Count the counters in the tenths.",
-   "Count the counters in the hundredths.",
+   "Read each counter: 0.1 is 1 tenth, 0.01 is 1 hundredth.",
+   "Count the 0.1 counters.",
+   "Count the 0.01 counters.",
    "So the counters show 0.25."
   ],
   "why": "2 counters in the tenths and 5 in the hundredths make 0.25.",
@@ -294,5 +294,19 @@
   ],
   "answer": "Any 12 squares show 0.12, for example 1 column and 2 squares.",
   "note": "Answers vary: any 12 shaded squares."
+ },
+ "pre-2": {
+  "goal": "We find: how many tenths make 1 whole.",
+  "steps": [
+   "The bar is 1 whole. Each equal part is 1 tenth.",
+   "Count the equal parts of the bar.",
+   "So 10 tenths make 1 whole."
+  ],
+  "why": "1 whole cut into 10 equal parts gives 10 tenths.",
+  "say": [
+   "Each part is 1 tenth.",
+   "10 tenths make 1 whole."
+  ],
+  "answer": "10 tenths make 1 whole."
  }
 }

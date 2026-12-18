@@ -297,5 +297,20 @@
    "It is 2.55."
   ],
   "answer": "2 55/100 = 2.55."
+ },
+ "pre-1": {
+  "goal": "We find: how many hundredths are in 1 whole.",
+  "steps": [
+   "The hundred square is 1 whole.",
+   "Each small square is 1 hundredth.",
+   "Count the columns in 10s.",
+   "So 1 whole = 100 hundredths."
+  ],
+  "why": "The square has 10 columns of 10 small squares, and each one is 1 hundredth.",
+  "say": [
+   "1 whole is 100 equal squares.",
+   "1 whole is 100 hundredths."
+  ],
+  "answer": "1 whole = 100 hundredths."
  }
 }

@@ -282,5 +282,21 @@
    "0.8 and 0.2 make 1."
   ],
   "answer": "No. 0.8 is 80 hundredths, so 0.8 + 0.2 = 1."
+ },
+ "pre-2": {
+  "goal": "We find: how many hundredths make 1 whole.",
+  "steps": [
+   "The hundred square is 1 whole.",
+   "Each small square is 1 hundredth.",
+   "Count the columns in 10s.",
+   "So 100 hundredths make 1 whole."
+  ],
+  "why": "The square has 10 columns of 10 small squares, and each one is 1 hundredth.",
+  "say": [
+   "Each small square is 1 hundredth.",
+   "Count the columns in 10s.",
+   "100 hundredths make 1 whole."
+  ],
+  "answer": "100 hundredths make 1 whole."
  }
 }
