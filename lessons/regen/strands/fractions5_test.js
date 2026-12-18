@@ -241,7 +241,12 @@ function caRule(lead) {
   return null;
 }
 solve.fractions_circleall = function (p, H) {
-  const one = !!p.choices, lead = one ? p.prompt : p.prompt.replace(/ Write the letters\.$/, '');
+  const one = !!p.choices;
+  let lead = one ? p.prompt : p.prompt.replace(/ Write the letters\.$/, '');
+  // "Which ..." asks the same as "Circle ..."
+  lead = lead.replace(/^Which (number|fraction) is (?:the )?(greater|smaller|greatest|smallest)\? Circle it\.$/, 'Circle the $2 $1.')
+    .replace(/^Which number is (greater|less) than (.+)\? Circle it\.$/, 'Circle the number $1 than $2.').replace(/^Which number has (.+)\? Circle it\.$/, 'Circle the number with $1.')
+    .replace(/^Which are equal to (.+)\? Circle all that apply\.$/, 'Circle all that are equal to $1.').replace(/^Which numbers round to (.+)\? Circle all that apply\.$/, 'Circle all the numbers that round to $1.');
   const items = one ? p.choices.items : p.frame.split(/ {6}/).map((x) => x.replace(/^[A-E]\) {2}/, ''));
   if (!one) H.ok(p.frame.split(/ {6}/).every((x, i) => x.startsWith('ABCDE'[i] + ')  ')), 'fractions_circleall: the items are lettered A, B, C in order');
   const R = caRule(lead);
@@ -343,7 +348,8 @@ const params = {
       { kind: 'max', vals: 'frac' }, { kind: 'min', vals: 'frac' }, { kind: 'roundto', one: 1 }, { kind: 'divten', one: 1 }, { kind: 'sum', bond: 1, one: 1 },
       { kind: 'same', lead: 'Circle all the ways to show {x}.', tform: 'words' }, { kind: 'whole', grades: ['G2'] },
       { kind: 'digit', lead: 'Circle all that have {x}.' }, { kind: 'sum', bond: 1, lead: 'Circle the 2 bonds that make {x}.' }, { kind: 'sum', lead: 'Circle all the additions that make {x}.' },
-      { kind: 'eqdec', one: 1, lead: 'Circle the one equal to {x}.' }]),
+      { kind: 'eqdec', one: 1, lead: 'Circle the one equal to {x}.' }, { kind: 'max', ask: 'which' }, { kind: 'greater', rel: 'less', one: 1, ask: 'which' }, { kind: 'digit', one: 1, ask: 'which' },
+      { kind: 'same', ask: 'which' }, { kind: 'roundto', ask: 'which' }]),
   fractions_scale: ['gl', 'cmp', 'one', 'prod'].map((f) => ({ form: f })),
   fractions_grid: ['count', 'all', 'draw', 'same'].map((f) => ({ form: f })).concat([{ form: 'draw', part: 'across' }, { form: 'draw', part: 'down' }])
 };

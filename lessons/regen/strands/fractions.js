@@ -2691,6 +2691,16 @@
     if (kind === 'whole') return !t.need || ss.some(function (s) { return t.need === 3 ? /third/.test(s) : /fifth|sixth|eighth/.test(s); });
     return true;
   }
+  // params.ask 'which': the lesson asks "Which number is greater? Circle it." / "Which are equal to 0.7? Circle all that apply."
+  function whichLead5(lead) {
+    var m;
+    if ((m = /^Circle the (greater|smaller|greatest|smallest) (number|fraction)\.$/.exec(lead))) return 'Which ' + m[2] + ' is ' + (/est$/.test(m[1]) ? 'the ' : '') + m[1] + '? Circle it.';
+    if ((m = /^Circle the number (greater|less) than (.+)\.$/.exec(lead))) return 'Which number is ' + m[1] + ' than ' + m[2] + '? Circle it.';
+    if ((m = /^Circle the number with (.+)\.$/.exec(lead))) return 'Which number has ' + m[1] + '? Circle it.';
+    if ((m = /^Circle all that are equal to (.+)\.$/.exec(lead))) return 'Which are equal to ' + m[1] + '? Circle all that apply.';
+    if ((m = /^Circle all the numbers that round to (.+)\.$/.exec(lead))) return 'Which numbers round to ' + m[1] + '? Circle all that apply.';
+    return lead;
+  }
   reg('fractions_circleall', {
     label: 'Circle all (or the one): numbers, fractions, sums', grades: ['G1', 'G2', 'G3', 'G4', 'G5'],
     tiers: function (P) { return CA5[P.kind] || CA5.between; },
@@ -2714,6 +2724,7 @@
     build: function (v, P) {
       var lead = P.lead && v.x && P.lead.indexOf('{x}') >= 0 ? P.lead.replace('{x}', v.x) : v.lead;
       if (v.one) lead = lead.replace(/^Circle all the numbers that round /, 'Circle the number that rounds ').replace(/^Circle all the numbers /, 'Circle the number ').replace(/^Circle all the calculations /, 'Circle the calculation ').replace(/^Circle the fractions /, 'Circle the fraction ').replace(/^Circle all that are /, 'Circle the one that is ').replace(/^Circle all that equal /, 'Circle the one that equals ').replace(/^Circle all the (sum|pair|calculation)s that (equal|make|are)/, function (m0, a, b) { return 'Circle the ' + a + ' that ' + { equal: 'equals', make: 'makes', are: 'is' }[b]; });
+      if (P.ask === 'which') lead = whichLead5(lead);
       var right = [], L = 'ABCDE';
       v.items.forEach(function (o, i) { if (o.ok) right.push(i); });
       var whys = v.items.map(function (o) { return o.ok ? '' : o.why.charAt(0).toUpperCase() + o.why.slice(1); });

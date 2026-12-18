@@ -359,7 +359,25 @@ CIRCLEALL_PATTERN = (r"^(?:\| )?(?:"
                      r"|Circle all the ones that are 1 whole\."
                      r"|Circle the (?:greater|smaller) (?:number|fraction)\. " + _N5 + r"(?:/\d+)? " + _N5 + r"(?:/\d+)?$"
                      r"|Circle the one equal to \d+\.\d+\."
+                     r"|Which (?:number|fraction) is (?:the )?(?:greater|smaller|greatest|smallest)\? Circle it\.(?= \| (?:a\) )?\d+\.\d+ )"
+                     r"|Which number is (?:greater|less) than \d+\.\d+\? Circle it\."
+                     r"|Which number has \d (?:in the )?(?:tenths|hundredths|thousandths)\? Circle (?:it|the answer)\."
+                     r"|Which are equal to \d\.\d+\? Circle all that apply\."
+                     r"|Which numbers round to \d+(?:\.\d)?\?(?: Round to the nearest whole number\.)? Circle all that apply\."
                      r")(?: ?\|.*| .*)?$")
+
+
+def _which_to_circle(t):
+    """a lesson's "Which ...? Circle it." as the "Circle ..." sentence it asks"""
+    for rx, rep in ((r"^Which (number|fraction) is (?:the )?(greater|smaller|greatest|smallest)\? Circle it\.", r"Circle the \2 \1."),
+                    (r"^Which number is (greater|less) than (\S+)\? Circle it\.", r"Circle the number \1 than \2."),
+                    (r"^Which number has (\d) (?:in the )?(tenths|hundredths|thousandths)\? Circle (?:it|the answer)\.", r"Circle the number with \1 \2."),
+                    (r"^Which are equal to (\S+)\? Circle all that apply\.", r"Circle all that are equal to \1."),
+                    (r"^Which numbers round to (\S+)\?(?: Round to the nearest whole number\.)? Circle all that apply\.", r"Circle all the numbers that round to \1.")):
+        u = re.sub(rx, rep, t)
+        if u != t:
+            return u
+    return None
 
 
 def _dps(s):
@@ -375,6 +393,29 @@ def circleall_params(text, answer, pic, P):
         m = re.match(r"^(.*?\.)\s*(.*)$", t)
         head, tail = m.group(1), m.group(2)
     head, mx, Q = head.strip(), _dps(tail), {"key": None}
+    w = _which_to_circle(head)
+    if w:
+        Q = {"key": None, "ask": "which"}
+        m = re.match(r"Circle the (greater|smaller|greatest|smallest) (number|fraction)\.", w)
+        if m:
+            n = len(re.findall(r"\d+\.\d+", tail))
+            return dict(Q, kind="max" if m.group(1).startswith("great") else "min", one=1,
+                        tier=2 if n > 2 else 1 if len({len(x) for x in re.findall(r"\.(\d+)", tail)}) > 1 else 0)
+        m = re.match(r"Circle the number (greater|less) than (\S+)\.", w)
+        if m:
+            Q.update(kind="greater", one=1, tier=2 if _dps(m.group(2)) >= 2 else 1 if mx >= 2 else 0)
+            if m.group(1) == "less":
+                Q["rel"] = "less"
+            return Q
+        m = re.match(r"Circle the number with \d (tenths|hundredths|thousandths)\.", w)
+        if m:
+            return dict(Q, kind="digit", one=1, tier=["tenths", "hundredths", "thousandths"].index(m.group(1)))
+        m = re.match(r"Circle all that are equal to (\S+)\.", w)
+        if m:
+            return dict(Q, kind="same", tform="dec", tier=1 if _dps(m.group(1)) >= 2 else 0)
+        m = re.match(r"Circle all the numbers that round to (\S+)\.", w)
+        if m:
+            return dict(Q, kind="roundto", tier=2 if "." in m.group(1) else 1 if mx >= 2 else 0)
     m = re.match(r"Circle all the numbers between (\S+) and (\S+)\.", head)
     if m:
         return dict(Q, kind="between", tier=2 if m.group(1).endswith(".5") else 1 if mx >= 2 else 0)
