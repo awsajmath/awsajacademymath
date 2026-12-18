@@ -45,6 +45,23 @@ def SWAPS():
     return _SW
 
 
+_AL = None
+
+
+def CANON(k):
+    """Keys that open the same tool window (tk/*.js aliases; position opens placescene)."""
+    global _AL
+    if _AL is None:
+        import glob
+        _AL = {'position': 'placescene'}
+        for f in glob.glob(os.path.join(KIT, '..', 'player', 'tk', '*.js')):
+            t = open(f, encoding='utf-8').read()
+            m = re.search(r"key:\s*'(\w+)'[^\n]*?aliases:\s*\[([^\]]*)\]", t) or re.search(r"key:\s*'(\w+)'[\s\S]{0,400}?aliases:\s*\[([^\]]*)\]", t)
+            if m:
+                for a in re.findall(r"'(\w+)'", m.group(2)): _AL.setdefault(a, m.group(1))
+    return _AL.get(k, k)
+
+
 def check(path):
     inp = path.replace('/out/', '/in/')
     rows = json.load(open(inp, encoding='utf-8'))
@@ -56,8 +73,8 @@ def check(path):
         tag = f"{r['slug']} {r['q']}"
         if o.get('slug') != r['slug'] or o.get('q') != r['q']: print(f'  row {i}: slug/q mismatch {o.get("slug")} {o.get("q")}'); err += 1; continue
         SW = SWAPS()
-        sk = lambda c: SW.get(json.dumps(c, sort_keys=True), c.get('k'))     # the tool it really opens (player.js SWAP)
-        have = {c['k'] for c in r['current']} | {sk(c) for c in r['current'] if isinstance(c, dict)}; add = o.get('add') or []
+        sk = lambda c: CANON(SW.get(json.dumps(c, sort_keys=True), c.get('k')))     # the tool it really opens (player.js SWAP + kit aliases)
+        have = {c['k'] for c in r['current']} | {sk(c) for c in r['current'] if isinstance(c, dict)} | {CANON(c['k']) for c in r['current']}; add = o.get('add') or []
         good = []
         BAD = {json.dumps(c, sort_keys=True) for c in json.load(open(os.path.join(KIT, 'best_topup_bad.json')))} if os.path.isfile(os.path.join(KIT, 'best_topup_bad.json')) else set()
         for c in add:
