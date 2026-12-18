@@ -3330,7 +3330,7 @@
       return { prompt: prompt, story: story, frame: '', picture: '', ans: [items[right]], choices: { style: 'circle', items: items, right: right, why: why }, steps: steps, mistake: mistake, meta: { form: v.form, max: size } };
     },
     demo: [
-      { label: 'G3, exchange in the tens', params: { grade: 'G3', form: 'which', cond: 'tens', tier: 1 }, values: { form: 'which', op: '+', cond: 'tens', cards: [{ a: 365, b: 273 }, { a: 315, b: 421 }, { a: 204, b: 152 }], ord: 2 }, src: 'Grade 3 · Add two numbers, one exchange · You Do: "Which sum needs an exchange in the tens? Circle one. 315 + 421 / 365 + 273 / 204 + 152" (exact)' },
+      { label: 'G3, exchange in the tens', params: { grade: 'G3', form: 'which', cond: 'tens', tier: 0 }, values: { form: 'which', op: '+', cond: 'tens', cards: [{ a: 365, b: 273 }, { a: 315, b: 421 }, { a: 204, b: 152 }], ord: 2 }, src: 'Grade 3 · Add two numbers, one exchange · You Do: "Which sum needs an exchange in the tens? Circle one. 315 + 421 / 365 + 273 / 204 + 152" (exact)' },
       { label: 'G3, how many exchanges', params: { grade: 'G3', form: 'count', tier: 1 }, values: { form: 'count', op: '+', a: 294, b: 528 }, src: 'Grade 3 · Add, more than one exchange · Exit: "How many exchanges are in 294 + 528? Circle one. 0 1 2" (exact)' }]
   });
 
