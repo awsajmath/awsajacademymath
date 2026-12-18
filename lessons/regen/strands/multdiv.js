@@ -2773,6 +2773,56 @@
       };
     }
   };
+  // ------------------------------------------------------------------------ multdiv_divcheck (round 4b)
+  // Divisibility checks, a Yes or No on each line: "Check 702 for 3, 6 and 9. | ÷ 3? ÷ 6? ÷ 9?" (params.form 'check') or
+  // one divisor and two numbers, "Use the digit sum. Divisible by 9? | 63: ÷ 9? 57: ÷ 9?" (form 'list'). params.ds = the
+  // divisors; the tier is the number of digits (c 0: 2 digits ... c 3: 5 digits), the lesson's own number of digits is Same.
+  function dsum5(n) { return String(n).split('').reduce(function (a, d) { return a + +d; }, 0); }
+  function divWhy5(n, d) {
+    var r = n % d, q = Math.floor(n / d), base = fmt(n) + ' ÷ ' + d + (r ? ' = ' + fmt(q) + ' r ' + r + '.' : ' = ' + fmt(q) + '.');
+    if (d === 3 || d === 9) return 'Digit sum ' + dsum5(n) + (dsum5(n) % d ? ' is not' : ' is') + ' divisible by ' + d + '. ' + base;
+    if (d === 2 || d === 5 || d === 10) return 'The ones digit is ' + (n % 10) + '. ' + base;
+    if (d === 4) return 'The last two digits make ' + (n % 100) + '. ' + base;
+    if (d === 6) return (n % 2 ? 'It is odd. ' : 'It is even. ') + 'Digit sum ' + dsum5(n) + '. ' + base;
+    return base;
+  }
+  D.multdiv_divcheck = {
+    label: 'Divisible? Yes or No for each line', grades: ['G4', 'G5'],
+    tiers: function () { return [{ c: 0, simple: 1 }, { c: 1 }, { c: 2 }, { c: 3 }]; },
+    defaultTier: function (P) { var c = P.c == null ? 1 : P.c; return Math.max(0, Math.min(3, c)); },
+    pick: function (r, t, P) {
+      var ds = String(P.ds || '3,6,9').split(',').map(Number), lo = Math.pow(10, t.c + 1), hi = lo * 10 - 1, form = P.form || 'check';
+      var k = form === 'list' ? (P.k || 2) : 1, ns = [];
+      for (var tries = 0; tries < 200 && ns.length < k; tries++) {
+        var n = ri(r, lo, hi);
+        if (ri(r, 0, 1) && form === 'check') { var m = ds[0]; n = m * ri(r, Math.ceil(lo / m), Math.floor(hi / m)); }
+        if (form === 'list') { var want = ns.length % 2 === 0; if ((n % ds[0] === 0) !== want) continue; }
+        if (n % 10 === 0 && ds.indexOf(10) < 0 || ns.indexOf(n) >= 0) continue;
+        ns.push(n);
+      }
+      if (ns.length < k) throw new Error('multdiv_divcheck: no numbers');
+      if (form === 'list' && ri(r, 0, 1)) ns.reverse();
+      return { ns: ns, ds: ds, form: form };
+    },
+    build: function (v, P) {
+      var rows = [];
+      if (v.form === 'list') v.ns.forEach(function (n) { rows.push({ n: n, d: v.ds[0], text: fmt(n) + ': ÷ ' + v.ds[0] + '?' }); });
+      else v.ds.forEach(function (d) { rows.push({ n: v.ns[0], d: d, text: '÷ ' + d + '?' }); });
+      rows.forEach(function (x) { x.yes = x.n % x.d === 0; x.why = divWhy5(x.n, x.d); });
+      var dl = v.ds.length === 1 ? String(v.ds[0]) : v.ds.slice(0, -1).join(', ') + ' and ' + v.ds[v.ds.length - 1];
+      var nl = v.ns.map(fmt), nlist = nl.length === 1 ? nl[0] : nl.slice(0, -1).join(', ') + ' and ' + nl[nl.length - 1];
+      var prompt = v.form === 'list' ? (P.dl || 'Use the digit sum. Divisible by ' + v.ds[0] + '?') + ' Check ' + nlist + '.' : 'Check ' + fmt(v.ns[0]) + ' for ' + dl + '.' + (P.exp ? ' Explain.' : '');
+      var ans = rows.map(function (x) { return x.yes ? 'Yes' : 'No'; });
+      return {
+        prompt: prompt, picture: '', ans: ans,
+        choices: { style: 'rows', items: YN4.slice(), rows: rows.map(function (x) { return { text: x.text, right: x.yes ? 0 : 1, why: x.why }; }) },
+        steps: [{ text: 'Use the rule for each number.', change: rows.map(function (x) { return x.why; }).join(' '), say: 'Check each rule.' },
+          { text: 'Yes if it divides with none left over.', change: ans.join(', '), say: 'Circle Yes or No each time.' }],
+        mistake: 'Using the wrong rule, like the ones digit for 3 or 9 (the digit sum is the rule).',
+        meta: { digits: String(v.ns[0]).length }
+      };
+    }
+  };
   // ======================================================================== ROUND 4 END
 
   Object.keys(D).forEach(function (k) { Regen.register(k, D[k]); });

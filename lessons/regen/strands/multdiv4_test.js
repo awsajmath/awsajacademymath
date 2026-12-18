@@ -279,6 +279,21 @@ module.exports = { strand: 'multdiv4', solve, params, pages, names: ['Tiny'] };
     { tpl: 'h ÷ b ÷ b = h ÷ f / h ÷ d ÷ d = h ÷ f / h ÷ c ÷ a = h ÷ f / h ÷ e ÷ b = h ÷ f', cls: 'a:0:0,b:1:0,c:1:0,d:3:0,e:0:1,f:3:0,g:3:0,h:5:0', cons: '3*b=d;2*c=d;2*d=f;a*c=f;b*b=f;f*g=h', cxl: 'Circle all the ways that find {h} ÷ {f}.', tf: 'TFTF', off: '', eq: 0, c: 0, grades: ['G5'] }];
 }
 
+// ---- round 4b: multdiv_divcheck (divisible? Yes or No on each line)
+module.exports.solve.multdiv_divcheck = function (p, H) {
+  const pr = String(p.prompt), rows = p.choices.rows;
+  let m = /^Check ([\d,]+) for ([\d, andfor]+)\./.exec(pr), pairs;
+  if (m) {
+    const n = N(m[1]);
+    pairs = rows.map((r) => { const d = /^÷ (\d+)\?$/.exec(r.text); H.ok(!!d, 'multdiv_divcheck: a line the solver knows'); return [n, +d[1]]; });
+  } else pairs = rows.map((r) => { const d = /^([\d,]+): ÷ (\d+)\?$/.exec(r.text); H.ok(!!d, 'multdiv_divcheck: a line the solver knows'); return [N(d[1]), +d[2]]; });
+  const ans = pairs.map(([n, d]) => (n % d === 0 ? 'Yes' : 'No'));
+  ans.forEach((a, i) => H.ok(rows[i].right === (a === 'Yes' ? 0 : 1), 'multdiv_divcheck: each line right'));
+  return { answer: ans, score: [Math.max(...pairs.map(([n]) => String(n).length))] };
+};
+module.exports.params.multdiv_divcheck = [{}, { form: 'check', ds: '3,9', c: 1 }, { form: 'check', ds: '3,6,9', c: 1, exp: 1 }, { form: 'check', ds: '3,9,5', c: 2 },
+  { form: 'list', ds: '9', k: 2, c: 0, dl: 'Use the digit sum. Divisible by 9?' }, { form: 'list', ds: '4', k: 3, c: 1, dl: 'Divisible by 4?' }];
+
 // ---- round 4b: multdiv_dbl (doubles in words and boxes)
 module.exports.solve.multdiv_dbl = function (p, H) {
   const f = String(p.frame), pr = String(p.prompt), ans = [], ns = [];

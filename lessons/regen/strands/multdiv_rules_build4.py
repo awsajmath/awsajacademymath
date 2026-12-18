@@ -80,6 +80,8 @@ LINES_RULES = [
  {"type": "multdiv_circlex", "grades": "G2 G3 G4 G5", "note": "round 4b: circle all the calculations that equal a number, that find a division, or that are true (letters)",
   "pattern": r"^(?=.*[×÷])(?:Circle all (?:the (?:facts|divisions|calculations) )?(?:that equal [\d,.]+|that are equal to [\d,.]+|with an answer of [\d,.]+|with a product of [\d,.]+)\.|Circle all the ways that find " + LN_EX + r"\.) \| (?:(?:[a-d]\) )?" + LN_EX + r" ?){3,4}$"
              r"|^(?:I know " + LN_SENT + r"\. Which facts are true\? Circle all that apply\.) \| (?:(?:[a-d]\) )?" + LN_SENT + r" ?){3,4}$"},
+ {"type": "multdiv_divcheck", "grades": "G4 G5", "note": "round 4b: divisibility checks, Yes or No on each line (Check 702 for 3, 6 and 9)",
+  "pattern": r"^Check [\d,]+ for \d+(?:(?:,|,? and) (?:for )?\d+)*\.(?: Explain\.)? \| (?:÷ \d+\? ?){2,4}$|^(?:Use the digit sum\. )?Divisible by \d+\? \| (?:[\d,]+: ÷ \d+\? ?){2,4}$"},
  {"type": "multdiv_lines", "grades": "G3 G4 G5", "note": "round 4b: one short prerequisite sentence (40 − 4 =, 26 = 20 +, 28 = 4 ×)",
   "pattern": r"^\| (?:[\d,]+ [+−] (?!0 )[\d,]+ =|[\d,]+ = [\d,]+ ×)$"},
  {"type": "multdiv_lines", "grades": "G1 G2 G3 G4 G5", "note": "round 4b: number lines with boxes (chains, fact families, known facts, × and ÷ by 10, 100, 1,000); last, after every other rule",

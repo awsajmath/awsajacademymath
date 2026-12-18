@@ -1037,3 +1037,26 @@ def _circlex(text):
 
 
 ROUND3["multdiv_circlex"] = _circlex
+
+
+def _divcheck(text):
+    """Check 702 for 3, 6 and 9. | ÷ 3? ÷ 6? ÷ 9?  /  Use the digit sum. Divisible by 9? | 63: ÷ 9? 57: ÷ 9?"""
+    head, frame = [x.strip() for x in (text.split("|", 1) + [""])[:2]]
+    m = re.match(r"^Check ([\d,]+) for (\d+(?:(?:,|,? and) (?:for )?\d+)*)\.( Explain\.)?$", head)
+    if m:
+        n = int(m.group(1).replace(",", ""))
+        ds = re.findall(r"\d+", m.group(2))
+        if frame != " ".join("÷ %s?" % d for d in ds) or not 10 <= n < 100000:
+            return {}
+        return {"form": "check", "ds": ",".join(ds), "c": len(str(n)) - 2, "exp": 1 if m.group(3) else 0}
+    m = re.match(r"^(Use the digit sum\. )?Divisible by (\d+)\?$", head)
+    rows = re.findall(r"([\d,]+): ÷ (\d+)\?", frame)
+    if m and len(rows) >= 2 and all(d == m.group(2) for _, d in rows) and re.sub(r"[\d,]+: ÷ \d+\?", "", frame).strip() == "":
+        ns = [int(x.replace(",", "")) for x, _ in rows]
+        if not all(10 <= x < 100000 for x in ns):
+            return {}
+        return {"form": "list", "ds": m.group(2), "k": len(ns), "c": len(str(max(ns))) - 2, "dl": head}
+    return {}
+
+
+ROUND3["multdiv_divcheck"] = _divcheck
