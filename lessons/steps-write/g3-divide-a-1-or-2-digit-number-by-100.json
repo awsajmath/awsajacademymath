@@ -263,5 +263,21 @@
    "1 m = 100 cm."
   ],
   "answer": "1 m = 100 cm."
+ },
+ "pre-2": {
+  "goal": "We find: 7 hundredths as a decimal.",
+  "steps": [
+   "7 hundredths: write 7 in the hundredths column.",
+   "No ones and no tenths: write 0 in each. The 0s hold the places.",
+   "Put the decimal point after the ones.",
+   "So 7 hundredths = 0.07."
+  ],
+  "why": "Hundredths are the second place after the decimal point.",
+  "say": [
+   "Hundredths: second place after the point.",
+   "Write 0 in the empty places.",
+   "7 hundredths is 0.07."
+  ],
+  "answer": "7 hundredths = 0.07."
  }
 }

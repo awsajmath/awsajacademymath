@@ -312,5 +312,22 @@
    "1 whole is 100 hundredths."
   ],
   "answer": "1 whole = 100 hundredths."
+ },
+ "pre-2": {
+  "goal": "We decide: which digit of 19.08 is in the hundredths place?",
+  "steps": [
+   "Write 19.08 in a place value chart. The hundredths is the second place after the point.",
+   "0: in the tenths. No.",
+   "8: in the hundredths. Yes.",
+   "9: in the ones. No.",
+   "So circle 8."
+  ],
+  "why": "The hundredths column is the second place after the decimal point.",
+  "say": [
+   "Find the hundredths column.",
+   "Second place after the point.",
+   "The digit is 8."
+  ],
+  "answer": "8"
  }
 }

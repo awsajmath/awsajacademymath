@@ -167,5 +167,52 @@
    "Then read the sign."
   ],
   "answer": "False; True; False."
+ },
+ "warm-1": {
+  "goal": "We find: the value of the 5 in 2.035.",
+  "steps": [
+   "Find the 5 in 2.035.",
+   "Its column is the thousandths.",
+   "Write its value: 0, the point, two 0s, then the digit.",
+   "So the 5 is worth 0.005."
+  ],
+  "why": "The 5 is in the thousandths column, so it is worth 5 thousandths.",
+  "say": [
+   "Find the 5.",
+   "It is in the thousandths.",
+   "It is worth 0.005."
+  ],
+  "answer": "The 5 in 2.035 is worth 0.005 (5 thousandths)."
+ },
+ "pre-1": {
+  "goal": "We find: the number of hundredths in 0.3.",
+  "steps": [
+   "Shade 0.3 on a hundred square: 3 columns.",
+   "Each column is 10 hundredths. Count the small squares in 10s, one column at a time.",
+   "So 0.3 = 30 hundredths."
+  ],
+  "why": "Each tenth is 10 hundredths, so 0.3 is 30 hundredths.",
+  "say": [
+   "Each column is 10 hundredths.",
+   "Count in 10s.",
+   "It is 30 hundredths."
+  ],
+  "answer": "0.3 = 30 hundredths."
+ },
+ "pre-2": {
+  "goal": "We find: the value of the 6 in 0.463.",
+  "steps": [
+   "Find the 6 in 0.463.",
+   "Its column is the hundredths.",
+   "Write its value: 0, the point, a 0 for the tenths, then the digit.",
+   "So the 6 is worth 0.06."
+  ],
+  "why": "The 6 is in the hundredths column, so it is worth 6 hundredths.",
+  "say": [
+   "Find the 6.",
+   "It is in the hundredths.",
+   "It is worth 0.06."
+  ],
+  "answer": "The 6 in 0.463 is worth 0.06 (6 hundredths)."
  }
 }

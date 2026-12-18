@@ -1,0 +1,18 @@
+{
+ "pre-2": {
+  "goal": "We find: how many tenths are in 2.4.",
+  "steps": [
+   "Draw bars of 10 tenths. Shade 2.4: 2 whole bars and 4 parts.",
+   "Each whole bar is 10 tenths. Count the whole bars in 10s: 10, 20.",
+   "Then count on the 4 parts.",
+   "So 2.4 = 24 tenths."
+  ],
+  "why": "Each one is 10 tenths, so 2 ones is 20 tenths. 4 more tenths make 24.",
+  "say": [
+   "Each bar is 10 tenths.",
+   "Count in 10s, then 1s.",
+   "2.4 is 24 tenths."
+  ],
+  "answer": "2.4 = 24 tenths."
+ }
+}

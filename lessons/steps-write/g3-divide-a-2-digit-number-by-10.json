@@ -316,5 +316,21 @@
    "7 tenths is 0.7."
   ],
   "answer": "7 tenths = 0.7."
+ },
+ "pre-2": {
+  "goal": "We find: how many tenths make 1 one.",
+  "steps": [
+   "The strip is 1 whole.",
+   "It is cut into equal parts. Each part is 1 tenth.",
+   "Count the parts.",
+   "So 1 one = 10 tenths."
+  ],
+  "why": "10 equal parts make 1 whole, so 10 tenths make 1 one.",
+  "say": [
+   "The strip is 1 whole.",
+   "Count the tenths.",
+   "1 one is 10 tenths."
+  ],
+  "answer": "1 one = 10 tenths."
  }
 }

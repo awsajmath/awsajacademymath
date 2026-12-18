@@ -14,5 +14,21 @@
    "The perimeter is 36 cm."
   ],
   "answer": "The perimeter is 36 cm."
+ },
+ "pre-2": {
+  "goal": "We find: how many ones 10 tenths make.",
+  "steps": [
+   "Take 10 tenth counters. Ring the 10.",
+   "Exchange the ring for a counter in the ones column.",
+   "Count the ones counters.",
+   "So 10 tenths = 1 one."
+  ],
+  "why": "10 counters in one column make 1 counter in the next column to the left.",
+  "say": [
+   "Ring 10 tenths.",
+   "The ring goes to the ones.",
+   "10 tenths is 1 one."
+  ],
+  "answer": "10 tenths = 1 one."
  }
 }

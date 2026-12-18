@@ -13,5 +13,37 @@
    "3 kg = 3,000 g."
   ],
   "answer": "3 kg = 3,000 g."
+ },
+ "pre-0": {
+  "goal": "We find: how many tenths make 1 one.",
+  "steps": [
+   "The strip is 1 whole.",
+   "It is cut into equal parts. Each part is 1 tenth.",
+   "Count the parts.",
+   "So 1 one = 10 tenths."
+  ],
+  "why": "10 equal parts make 1 whole, so 10 tenths make 1 one.",
+  "say": [
+   "The strip is 1 whole.",
+   "Count the tenths.",
+   "1 one is 10 tenths."
+  ],
+  "answer": "1 one = 10 tenths."
+ },
+ "pre-1": {
+  "goal": "We find: how many hundredths make 1 tenth.",
+  "steps": [
+   "Think of a hundred square. 1 column is 1 tenth.",
+   "Each small square is 1 hundredth.",
+   "Count the small squares in 1 column.",
+   "So 1 tenth = 10 hundredths."
+  ],
+  "why": "10 hundredths fill 1 column, and 1 column is 1 tenth.",
+  "say": [
+   "1 column is 1 tenth.",
+   "Count the small squares.",
+   "1 tenth is 10 hundredths."
+  ],
+  "answer": "1 tenth = 10 hundredths."
  }
 }

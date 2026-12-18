@@ -14,5 +14,22 @@
    "48 is a multiple of 6."
   ],
   "answer": "Yes, 48 is a multiple of 6. 6 × 8 = 48."
+ },
+ "pre-0": {
+  "goal": "We decide: 10 hundredths = 1 tenth, 10 tenths or 1 whole?",
+  "steps": [
+   "Ring the 10 hundredths. The ring goes to the next column to the left, the tenths.",
+   "1 tenth: one counter in the tenths. Yes.",
+   "10 tenths: that makes 1 whole. No.",
+   "1 whole: that is 100 hundredths. No.",
+   "So 10 hundredths = 1 tenth."
+  ],
+  "why": "10 counters in one column make 1 counter in the next column to the left.",
+  "say": [
+   "Ring 10 hundredths.",
+   "The ring goes to the tenths.",
+   "It is 1 tenth."
+  ],
+  "answer": "10 hundredths = 1 tenth."
  }
 }

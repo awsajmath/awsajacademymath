@@ -1,0 +1,17 @@
+{
+ "warm-3": {
+  "goal": "We find: 4 and 27 hundredths as a decimal.",
+  "steps": [
+   "\"4\" is the whole number: write 4 before the decimal point.",
+   "\"27 hundredths\": the last digit goes in the hundredths column.",
+   "So 4 and 27 hundredths = 4.27."
+  ],
+  "why": "The whole number goes before the point. The last digit after the point goes in the hundredths column.",
+  "say": [
+   "Whole number before the point.",
+   "Last digit in the hundredths.",
+   "It is 4.27."
+  ],
+  "answer": "4 and 27 hundredths = 4.27."
+ }
+}

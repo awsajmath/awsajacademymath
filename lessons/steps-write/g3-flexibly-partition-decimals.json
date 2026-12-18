@@ -14,5 +14,200 @@
    "The other part is 8."
   ],
   "answer": "68 = 60 + 8."
+ },
+ "warm-1": {
+  "goal": "We find: the number with 2 ones, 0 tenths and 6 hundredths.",
+  "steps": [
+   "2 ones: write 2 in the ones column.",
+   "0 tenths: write 0 in the tenths. The 0 holds the place.",
+   "6 hundredths: write 6 in the hundredths column.",
+   "Put the decimal point after the ones.",
+   "So 2 ones, 0 tenths, 6 hundredths = 2.06."
+  ],
+  "why": "The 0 keeps the 6 in the hundredths place.",
+  "say": [
+   "2 ones before the point.",
+   "0 holds the tenths place.",
+   "The number is 2.06."
+  ],
+  "answer": "2 ones, 0 tenths, 6 hundredths = 2.06."
+ },
+ "pre-2": {
+  "goal": "We find: how many hundredths are in 0.73.",
+  "steps": [
+   "0.73 is 7 tenths and 3 hundredths.",
+   "Shade 0.73 on a hundred square: 7 columns and 3 small squares.",
+   "Each column is 10 hundredths. Count the columns in 10s.",
+   "Then count on the 3 small squares.",
+   "So there are 73 hundredths in 0.73."
+  ],
+  "why": "Each tenth is 10 hundredths, so 7 tenths and 3 hundredths is 73 hundredths.",
+  "say": [
+   "Each column is 10 hundredths.",
+   "Count in 10s, then 1s.",
+   "0.73 is 73 hundredths."
+  ],
+  "answer": "There are 73 hundredths in 0.73."
+ },
+ "wedo-0": {
+  "goal": "We find: 0.35 split into 2 parts, in 2 ways.",
+  "steps": [
+   "Shade 0.35 on a hundred square: 3 columns and 5 small squares.",
+   "0.35 = 0.3 + ?: ring 0.3, the part you know (3 columns).",
+   "Count the shaded squares not in the ring. Write their value as a decimal.",
+   "Do the same for 0.35 = 0.2 + ?: ring 0.2 (2 columns).",
+   "Count the shaded squares not in the ring.",
+   "So 0.35 = 0.3 + 0.05 and 0.35 = 0.2 + 0.15."
+  ],
+  "why": "The parts together make the whole. What is not in the ring is the missing part.",
+  "say": [
+   "Shade the whole.",
+   "Ring the part you know.",
+   "Count what is left."
+  ],
+  "answer": "0.35 = 0.3 + 0.05; 0.35 = 0.2 + 0.15."
+ },
+ "wedo-1": {
+  "goal": "We find: 0.52 split into 2 parts, in 2 ways.",
+  "steps": [
+   "Shade 0.52 on a hundred square: 5 columns and 2 small squares.",
+   "0.52 = 0.5 + ?: ring 0.5, the part you know (5 columns).",
+   "Count the shaded squares not in the ring. Write their value as a decimal.",
+   "Do the same for 0.52 = 0.51 + ?: ring 0.51 (5 columns and 1 small square).",
+   "Count the shaded squares not in the ring.",
+   "So 0.52 = 0.5 + 0.02 and 0.52 = 0.51 + 0.01."
+  ],
+  "why": "The parts together make the whole. What is not in the ring is the missing part.",
+  "say": [
+   "Shade the whole.",
+   "Ring the part you know.",
+   "Count what is left."
+  ],
+  "answer": "0.52 = 0.5 + 0.02; 0.52 = 0.51 + 0.01."
+ },
+ "wedo-3": {
+  "goal": "We find: the missing part in each part-whole model.",
+  "steps": [
+   "Shade 0.68 on a hundred square: 6 columns and 8 small squares.",
+   "0.68 = 0.6 + ?: ring 0.6, the part you know (6 columns).",
+   "Count the shaded squares not in the ring. Write their value as a decimal.",
+   "Do the same for 0.68 = 0.15 + ?: ring 0.15 (1 column and 5 small squares).",
+   "Count the shaded squares not in the ring.",
+   "So 0.68 = 0.6 + 0.08 and 0.68 = 0.15 + 0.53."
+  ],
+  "why": "The parts together make the whole. What is not in the ring is the missing part.",
+  "say": [
+   "Shade the whole.",
+   "Ring the part you know.",
+   "Count what is left."
+  ],
+  "answer": "0.68 = 0.6 + 0.08; 0.68 = 0.15 + 0.53."
+ },
+ "youdo-3": {
+  "goal": "We find: the missing part in each part-whole model.",
+  "steps": [
+   "Shade 0.47 on a hundred square: 4 columns and 7 small squares.",
+   "0.47 = 0.4 + ?: ring 0.4, the part you know (4 columns).",
+   "Count the shaded squares not in the ring. Write their value as a decimal.",
+   "Do the same for 0.47 = 0.3 + ?: ring 0.3 (3 columns).",
+   "Count the shaded squares not in the ring.",
+   "So 0.47 = 0.4 + 0.07 and 0.47 = 0.3 + 0.17."
+  ],
+  "why": "The parts together make the whole. What is not in the ring is the missing part.",
+  "say": [
+   "Shade the whole.",
+   "Ring the part you know.",
+   "Count what is left."
+  ],
+  "answer": "0.47 = 0.4 + 0.07; 0.47 = 0.3 + 0.17."
+ },
+ "youdo-6": {
+  "goal": "We find: the missing numbers in 1.53 = 1.1 + ? + 0.03 and 2.78 = 1 + 0.08 + ?.",
+  "steps": [
+   "Write 1.53 in a place value chart. Write 1.1 and 0.03 under it.",
+   "Ones: 1 take away 1 leaves 0.",
+   "Tenths: 5 take away 1 leaves 4. Hundredths: 3 take away 3 leaves 0.",
+   "Write what is left as a decimal.",
+   "Do the same for 2.78: take away 1 and 0.08, column by column.",
+   "So 1.53 = 1.1 + 0.4 + 0.03 and 2.78 = 1 + 0.08 + 1.7."
+  ],
+  "why": "The parts together make the whole. What is left after we take away the parts we know is the missing part.",
+  "say": [
+   "Take away the parts you know.",
+   "Column by column.",
+   "Write what is left."
+  ],
+  "answer": "0.4 and 1.7."
+ },
+ "exit-1": {
+  "goal": "We find: the missing number in 0.91 = 0.7 + ?.",
+  "steps": [
+   "Shade 0.91 on a hundred square: 9 columns and 1 small square.",
+   "0.91 = 0.7 + ?: ring 0.7, the part you know (7 columns).",
+   "Count the shaded squares not in the ring. Write their value as a decimal.",
+   "So 0.91 = 0.7 + 0.21."
+  ],
+  "why": "The parts together make the whole. What is not in the ring is the missing part.",
+  "say": [
+   "Shade the whole.",
+   "Ring 0.7.",
+   "Count what is left."
+  ],
+  "answer": "0.91 = 0.7 + 0.21.",
+  "note": "Empty Exit key; the answer is worked out from the card."
+ },
+ "youdo-2": {
+  "goal": "We find: 0.74 split into 2 parts, in 2 ways.",
+  "steps": [
+   "Shade 0.74 on a hundred square: 7 columns and 4 small squares.",
+   "0.74 = 0.7 + ?: ring 0.7, the part you know (7 columns).",
+   "Count the shaded squares not in the ring. Write their value as a decimal.",
+   "Do the same for 0.74 = 0.6 + ?: ring 0.6 (6 columns).",
+   "Count the shaded squares not in the ring.",
+   "So 0.74 = 0.7 + 0.04 and 0.74 = 0.6 + 0.14."
+  ],
+  "why": "The parts together make the whole. What is not in the ring is the missing part.",
+  "say": [
+   "Shade the whole.",
+   "Ring the part you know.",
+   "Count what is left."
+  ],
+  "answer": "0.74 = 0.7 + 0.04; 0.74 = 0.6 + 0.14."
+ },
+ "youdo-4": {
+  "goal": "We find: the missing numbers.",
+  "steps": [
+   "Shade 0.25 on a hundred square: 2 columns and 5 small squares.",
+   "0.25 = 0.1 + ?: ring 0.1, the part you know (1 column).",
+   "Count the shaded squares not in the ring. Write their value as a decimal.",
+   "Do the same for 0.73 = 0.5 + ?: shade 0.73, ring 0.5.",
+   "Count the shaded squares not in the ring.",
+   "So 0.25 = 0.1 + 0.15 and 0.73 = 0.5 + 0.23."
+  ],
+  "why": "The parts together make the whole. What is not in the ring is the missing part.",
+  "say": [
+   "Shade the whole.",
+   "Ring the part you know.",
+   "Count what is left."
+  ],
+  "answer": "0.25 = 0.1 + 0.15; 0.73 = 0.5 + 0.23."
+ },
+ "youdo-5": {
+  "goal": "We find: the missing numbers.",
+  "steps": [
+   "Shade 0.86 on a hundred square: 8 columns and 6 small squares.",
+   "? + 0.16 = 0.86: ring 0.16, the part you know (1 column and 6 small squares).",
+   "Count the shaded squares not in the ring. Write their value as a decimal.",
+   "Do the same for 0.95 = ? + 0.7: shade 0.95, ring 0.7.",
+   "Count the shaded squares not in the ring.",
+   "So 0.7 + 0.16 = 0.86 and 0.95 = 0.25 + 0.7."
+  ],
+  "why": "The parts together make the whole. What is not in the ring is the missing part.",
+  "say": [
+   "Shade the whole.",
+   "Ring the part you know.",
+   "Count what is left."
+  ],
+  "answer": "0.7 + 0.16 = 0.86; 0.95 = 0.25 + 0.7."
  }
 }

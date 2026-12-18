@@ -226,5 +226,37 @@
    "0.565 is greater."
   ],
   "answer": "0.565 is the greater number."
+ },
+ "warm-1": {
+  "goal": "We find: 9 thousandths as a decimal.",
+  "steps": [
+   "9 thousandths: write 9 in the thousandths column.",
+   "No ones, tenths or hundredths: write 0 in each. The 0s hold the places.",
+   "Put the decimal point after the ones.",
+   "So 9 thousandths = 0.009."
+  ],
+  "why": "Thousandths are the third place after the decimal point.",
+  "say": [
+   "Thousandths: third place after the point.",
+   "Write 0 in the empty places.",
+   "9 thousandths is 0.009."
+  ],
+  "answer": "9 thousandths = 0.009."
+ },
+ "pre-1": {
+  "goal": "We find: the tenths digit in 8.63.",
+  "steps": [
+   "Write 8.63 in a place value chart.",
+   "Find the tenths column. It is the first place after the point.",
+   "Read the digit there.",
+   "So the tenths digit is 6."
+  ],
+  "why": "The tenths column is the first place after the decimal point.",
+  "say": [
+   "Find the tenths column.",
+   "Read its digit.",
+   "The tenths digit is 6."
+  ],
+  "answer": "The tenths digit in 8.63 is 6."
  }
 }

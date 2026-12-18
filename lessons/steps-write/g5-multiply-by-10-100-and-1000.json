@@ -303,5 +303,22 @@
    "The perimeter is 26 cm."
   ],
   "answer": "The perimeter is 26 cm."
+ },
+ "pre-1": {
+  "goal": "We decide: what is the 4 in 2.41 worth?",
+  "steps": [
+   "Find the 4 in 2.41. It is in the tenths column.",
+   "4 is 4 ones. No.",
+   "0.4 is 4 tenths. Yes.",
+   "0.04 is 4 hundredths. No.",
+   "So the 4 is worth 0.4."
+  ],
+  "why": "The 4 is in the tenths column, so it is worth 4 tenths.",
+  "say": [
+   "Find the 4.",
+   "It is in the tenths.",
+   "It is worth 0.4."
+  ],
+  "answer": "The 4 in 2.41 is worth 0.4 (4 tenths)."
  }
 }

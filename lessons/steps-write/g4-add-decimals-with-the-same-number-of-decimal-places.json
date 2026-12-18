@@ -29,5 +29,38 @@
    "The area is 48 cm²."
   ],
   "answer": "The area is 48 cm²."
+ },
+ "pre-1": {
+  "goal": "We decide: what is the 4 in 1.45 worth?",
+  "steps": [
+   "Find the 4 in 1.45. It is in the tenths column.",
+   "4 is 4 ones. No.",
+   "0.4 is 4 tenths. Yes.",
+   "0.04 is 4 hundredths. No.",
+   "So the 4 is worth 0.4."
+  ],
+  "why": "The 4 is in the tenths column, so it is worth 4 tenths.",
+  "say": [
+   "Find the 4.",
+   "It is in the tenths.",
+   "It is worth 0.4."
+  ],
+  "answer": "The 4 in 1.45 is worth 0.4 (4 tenths)."
+ },
+ "pre-2": {
+  "goal": "We find: what 10 hundredths make.",
+  "steps": [
+   "Take 10 hundredth counters. Ring the 10.",
+   "Exchange the ring for a counter in the tenths column.",
+   "Count the tenths counters.",
+   "So 10 hundredths = 1 tenth."
+  ],
+  "why": "10 counters in one column make 1 counter in the next column to the left.",
+  "say": [
+   "Ring 10 hundredths.",
+   "The ring goes to the tenths.",
+   "10 hundredths is 1 tenth."
+  ],
+  "answer": "10 hundredths = 1 tenth."
  }
 }

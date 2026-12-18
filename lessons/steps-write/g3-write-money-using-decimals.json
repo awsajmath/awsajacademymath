@@ -95,5 +95,37 @@
    "7 tenths is 0.7."
   ],
   "answer": "7 tenths = 0.7."
+ },
+ "pre-1": {
+  "goal": "We find: 45 hundredths as a decimal.",
+  "steps": [
+   "10 hundredths make 1 tenth. 45 hundredths is 4 tenths and 5 hundredths.",
+   "Write 4 in the tenths and 5 in the hundredths.",
+   "No ones: write 0 in the ones. Put the decimal point after the ones.",
+   "So 45 hundredths = 0.45."
+  ],
+  "why": "10 hundredths make 1 tenth, so 45 hundredths is 4 tenths and 5 hundredths.",
+  "say": [
+   "10 hundredths make 1 tenth.",
+   "4 tenths and 5 hundredths.",
+   "It is 0.45."
+  ],
+  "answer": "45 hundredths = 0.45."
+ },
+ "pre-2": {
+  "goal": "We find: 3 tenths and 2 hundredths as a decimal.",
+  "steps": [
+   "3 tenths: write 3 in the tenths column.",
+   "2 hundredths: write 2 in the hundredths column.",
+   "No ones: write 0 in the ones. Put the decimal point after the ones.",
+   "So 3 tenths and 2 hundredths = 0.32."
+  ],
+  "why": "Tenths come first after the point, then hundredths.",
+  "say": [
+   "Tenths first after the point.",
+   "Then hundredths.",
+   "It is 0.32."
+  ],
+  "answer": "3 tenths and 2 hundredths = 0.32."
  }
 }

@@ -1,0 +1,18 @@
+{
+ "warm-3": {
+  "goal": "We find: the value of the 6 in 3.164.",
+  "steps": [
+   "Find the 6 in 3.164.",
+   "Its column is the hundredths.",
+   "Write its value: 0, the point, a 0 for the tenths, then the digit.",
+   "So the 6 is worth 0.06."
+  ],
+  "why": "The 6 is in the hundredths column, so it is worth 6 hundredths.",
+  "say": [
+   "Find the 6.",
+   "It is in the hundredths.",
+   "It is worth 0.06."
+  ],
+  "answer": "The 6 in 3.164 is worth 0.06 (6 hundredths)."
+ }
+}

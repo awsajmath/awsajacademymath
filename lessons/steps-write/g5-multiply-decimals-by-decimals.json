@@ -14,5 +14,21 @@
    "The area is 48 m²."
   ],
   "answer": "The area is 48 m²."
+ },
+ "pre-1": {
+  "goal": "We find: 12 hundredths as a decimal.",
+  "steps": [
+   "10 hundredths make 1 tenth. 12 hundredths is 1 tenth and 2 hundredths.",
+   "Write 1 in the tenths and 2 in the hundredths.",
+   "No ones: write 0 in the ones. Put the decimal point after the ones.",
+   "So 12 hundredths = 0.12."
+  ],
+  "why": "10 hundredths make 1 tenth, so 12 hundredths is 1 tenth and 2 hundredths.",
+  "say": [
+   "10 hundredths make 1 tenth.",
+   "1 tenth and 2 hundredths.",
+   "It is 0.12."
+  ],
+  "answer": "12 hundredths = 0.12."
  }
 }
