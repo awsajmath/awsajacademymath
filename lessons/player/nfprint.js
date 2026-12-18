@@ -47,6 +47,7 @@
   const isCmp = f => /^[<>=]$/.test(f.a);
   function box(a, key) {
     const v = String(a), plain = v.replace(/,/g, '');
+    if (/^\d{1,2}:\d\d$/.test(v)) return `<span class="db">${v.split('').map(d => d === ':' ? '<b class="co">:</b>' : `<i>${key ? d : ''}</i>`).join('')}</span>`;
     if (/^\d+$/.test(plain)) return `<span class="db">${plain.split('').map(d => `<i>${key ? d : ''}</i>`).join('')}</span>`;
     return `<span class="db t" style="min-width:${Math.max(11, v.length * 3.4 + 4)}mm"><i>${key ? esc(v) : ''}</i></span>`;
   }
@@ -75,16 +76,25 @@
   function ldiv(dd, dv, a, key) { return `<div class="ld"><div class="q">${key ? esc(a) : ''}</div><div class="row"><span class="dv">${esc(dv)}</span><span class="dd">${esc(dd)}</span></div></div>`; }
   function vf(f, key) { const m = VERT.exec(f.t); return `<div class="vf"><div class="r1">${esc(m[1])}</div><div class="r2"><span class="op">${m[2]}</span>${esc(m[3])}</div><div class="ans">${key ? esc(f.a) : ''}</div></div>`; }
   // one cell's inside and its smallest height (mm)
+  // time and money pictures: the house clock at its 4.5 cm paper size, riyal notes from the Number Fluency panel
+  function gPic(g) {
+    if (g.k === 'clock' && window.AwsajClock) return window.AwsajClock.clockSVG(g.h, g.m, { size: '45mm' });
+    if (g.k === 'money' && window.AwsajNF && window.AwsajNF.notesSVG) return window.AwsajNF.notesSVG(g.v);
+    return '';
+  }
+  const gq = f => f.t.replace(/^[^?]*\?\s*/, '');
   function inner(f, key) {
+    if (f.g) return `<div class="pic gp ${f.g.k}"><div class="svg">${gPic(f.g)}</div><div class="h">${gq(f).split('□').map(esc).join(box(f.a, key))}</div></div>`;
     if (f.f === 'bracket' && f.x) return ldiv(f.x[0], f.x[1], f.a, key);
     if (f.p) return `<div class="pic"><div class="svg">${f.p}</div><div class="h">${box(f.a, key)}</div></div>`;
     if (f.d) return `<div class="pic">${dotsHTML(f.d)}<div class="h">${box(f.a, key)}</div></div>`;
     return `<div class="h">${across(f, key)}</div>`;
   }
-  const rowMin = f => f.f === 'bracket' ? 27 : (f.p || f.d) ? 36 : f.f === 'bar' ? 21 : 17;
+  const rowMin = f => f.g ? (f.g.k === 'clock' ? 62 : 22 + 11 * Math.ceil(f.g.v.length / 4)) : f.f === 'bracket' ? 27 : (f.p || f.d) ? 36 : f.f === 'bar' ? 21 : 17;
   // width (mm) of an across prompt at 13.5pt Andika (measured: digits and signs 2.79, space 1.28 + .3 word space)
   const CW = { ' ': 1.58, ',': 1.51, '.': 1.49, '½': 3.72 };
   function width(f) {
+    if (f.g) return f.g.k === 'clock' ? 52 : 20 + 19 * Math.min(4, f.g.v.length);
     if (f.p || f.d || f.f === 'bracket') return 30;
     if (f.f === 'bar') return 28;
     const t = promptOf(f).replace('□', ''), dig = isCmp(f) ? 0 : String(f.a).replace(/,/g, '').length;
@@ -480,6 +490,7 @@ h1{font:700 19pt/1.15 Lexend;margin:1mm 0 1.6mm;display:flex;align-items:center;
 .pic{display:flex;flex-direction:column;align-items:center;gap:1.6mm;padding-top:5mm}
 .pic .h{padding:0}
 .pic .svg svg{width:auto;height:17mm;max-width:38mm;display:block}
+.pic.gp.clock .svg svg{width:45mm;height:45mm;max-width:none}.pic.gp.money .svg svg{height:auto;width:100%;max-width:80mm}.pic.gp{padding-top:4mm}.db b.co{font:700 15pt/9.4mm Andika;padding:0 .6mm;border-left:1.2px dashed #888}.db b.co+i{border-left:1.2px dashed #888}.pic.gp .h{padding:0}
 .tfs{display:flex;flex-direction:column;gap:1.2mm}
 .tf{display:grid;grid-template-columns:repeat(5,6.2mm);border:1.6px solid var(--ink);background:var(--ink);gap:1px}
 .tf i{width:6.2mm;height:6.2mm;background:#fff;position:relative}
