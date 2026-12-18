@@ -37,6 +37,11 @@
  *   multdiv_timesas   p = a × b: p is [] times as many as b                   G4
  *   multdiv_nextfact  one or two more (fewer) groups from a known fact (dir) G2 to G5
  *   multdiv_divfactors divide by factors in two steps                         G4 to G5
+ * Round 3 (Dec 18):
+ *   multdiv_combos    combinations: 4 shirts. 3 caps. How many combinations?   G3
+ *   multdiv_timesword times as many stories: bigger, how many times, smaller, more and times   G4
+ *   multdiv_onezero   × and ÷ by 1 and 0 (the lesson's own 2 or 3 lines), "0 flowers in each vase"   G3
+ *   multdiv_twostep   multiply, then take away: 4 boxes of 9 pens, gives away 6   G3 to G4
  * × and ÷ by 10, 100, 1,000 use the CPV type times10 (hops); counting in steps uses sequence.
  *
  * Pictures follow the lessons' own models (lessons/_kit/defs/_g2_mult.py groups and plates,
@@ -1476,6 +1481,41 @@
         picture: '', ans: L.map(function (x) { return fmt(x[1]); }), join: ', ', leak: 'joined', steps: steps,
         mistake: div ? '0 = thought dividing a number by itself makes 0.' : 'the number itself for × 0 = thought times 0 keeps the number.',
         meta: { forms: v.forms, ns: v.ns, max: Math.max.apply(null, v.ns) }
+      };
+    }
+  };
+
+  // ---- 31. two steps: equal groups, then some go (G3 times-table lessons' You Do 7: "Sara has 4 boxes of 9 pens. She gives
+  // away 6 pens. How many pens does Sara have now? | 4 × 9 = [] − 6 = []"; G4 "8 boxes of 25 pens. 64 are sold."). Multiply,
+  // then subtract, on two lines. params.unit 1: the answer line ends with the things. Tiers (c): groups of 2, 5 or 10; of 3 to 9;
+  // of 11 or 12; of 15 to 30; of 35 to 75 (G4).
+  var TS_SET = [['boxes', 'box', 'pens'], ['boxes', 'box', 'eggs'], ['boxes', 'box', 'muffins'], ['packs', 'pack', 'pencils'], ['bags', 'bag', 'dates'],
+    ['trays', 'tray', 'cookies'], ['packs', 'pack', 'stickers'], ['boxes', 'box', 'crayons']];
+  var TS_TIERS = [{ c: 0, ks: [2, 5, 10], nlo: 2, nhi: 6, simple: 1 }, { c: 1, ks: [3, 4, 6, 7, 8, 9], nlo: 3, nhi: 9, simple: 1 },
+    { c: 2, ks: [11, 12], nlo: 3, nhi: 9, simple: 1 }, { c: 3, ks: [15, 16, 18, 20, 24, 25, 30], nlo: 3, nhi: 9, simple: 1 },
+    { c: 4, ks: [35, 36, 40, 45, 48, 50, 60, 75], nlo: 3, nhi: 9, simple: 1 }];
+  D.multdiv_twostep = {
+    label: 'Two steps: multiply, then take away', grades: ['G3', 'G4'],
+    defaults: { G3: 1, G4: 2 },
+    tiers: function () { return TS_TIERS; },
+    pick: function (r, t, P) {
+      var k = pick(r, t.ks), n = inRange(r, t.nlo, t.nhi, function (x) { return x !== k; }), p = n * k;
+      var c = inRange(r, 2, Math.min(p - 2, t.c >= 4 ? 99 : t.c >= 2 ? 30 : 20), function (x) { return x !== n && x !== k && x !== p - x; });
+      return { n: n, k: k, c: c, set: ri(r, 0, TS_SET.length - 1), fr: ri(r, 0, 2), name: storyName(r), unit: !!P.unit };
+    },
+    build: function (v) {
+      var s = TS_SET[v.set], N = v.name, n = v.n, k = v.k, c = v.c, p = n * k, th = s[2];
+      var story = v.fr === 0 ? N + ' has ' + n + ' ' + s[0] + ' of ' + k + ' ' + th + '. ' + N + ' gives away ' + c + ' ' + th + '.'
+        : v.fr === 1 ? N + ' has ' + n + ' ' + s[0] + '. Each ' + s[1] + ' has ' + k + ' ' + th + '. ' + N + ' uses ' + c + ' ' + th + '.'
+          : N + ' buys ' + n + ' ' + s[0] + ' of ' + k + ' ' + th + '. ' + N + ' gives ' + c + ' ' + th + ' to friends.';
+      var prompt = v.fr === 0 ? 'How many ' + th + ' does ' + N + ' have now?' : 'How many ' + th + ' are left?';
+      return {
+        story: story, prompt: prompt, frame: n + ' × ' + k + ' = []\n[] − ' + c + ' = []' + (v.unit ? ' ' + th : ''), picture: '',
+        ans: [fmt(p), fmt(p), fmt(p - c)], join: ', ', leak: 'joined',
+        steps: [{ text: 'Find how many in all first.', change: n + ' × ' + k + ' = ' + fmt(p), say: n + ' groups of ' + k + ' is ' + fmt(p) + '.' },
+          { text: 'Then take away ' + c + '.', change: fmt(p) + ' − ' + c + ' = ' + fmt(p - c), say: c + ' ' + th + ' are gone, so we subtract.' },
+          { text: 'Write the answer.', change: fmt(p - c) + ' ' + th, say: 'There are ' + fmt(p - c) + ' ' + th + ' left.' }],
+        mistake: fmt(p) + ' = stopped after the first step.', meta: { n: n, k: k, c: c, max: p }
       };
     }
   };

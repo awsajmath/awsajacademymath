@@ -10,6 +10,7 @@ the round 2 types (Dec 11), so that Easier / Same / Harder keep the lesson's own
 Round 3 (Dec 18):
     multdiv_combos      kind (two, three, back), blank (the frame is [] × [] = []), unit (the frame ends in the word), style (menu, cafe)
     multdiv_timesword   kind (bigger, times, smaller, moretimes), ctx (count, money, length, height, weight)
+    multdiv_twostep     unit (the answer line ends with the things)
     multdiv_onezero     kind (vase, k), forms (the lesson's own lines: 'a×1', '1×a', 'a×0', '0×a', 'a÷1', 'a÷a', '1×?', '?×1', 'a×?0', '?÷1', 'a÷?1')
 and the size class of the lesson's own numbers (c, k or big: a tier field, see size_class below).
 
@@ -125,7 +126,11 @@ def _onezero(text):
     return {"forms": f} if f else {}
 
 
-ROUND3 = {"multdiv_combos": _combos, "multdiv_timesword": _timesword, "multdiv_onezero": _onezero}
+def _twostep(text):
+    return {"unit": 1} if re.search(r"= [a-z]+$", text) else {}
+
+
+ROUND3 = {"multdiv_combos": _combos, "multdiv_timesword": _timesword, "multdiv_onezero": _onezero, "multdiv_twostep": _twostep}
 
 
 # ---------------------------------------------------------------- the size class of the lesson's own numbers
@@ -225,6 +230,12 @@ def size_class(t, text):
         else:
             a = min(ns)
         return {"c": 0 if a <= 5 else 1 if a <= 10 else 2 if a <= 25 else 3}
+    if t == "multdiv_twostep":
+        g = nums(r"(\d+) × (\d+) =") or nums(r"1 \w+ has (\d+) ")  # "1 pack has 12 pens. The teacher buys 6 packs."
+        if not g:
+            return {}
+        k = g[-1]  # the group size (the lessons write groups × size: 4 × 9 for 4 boxes of 9)
+        return {"c": 0 if k in (2, 5, 10) else 1 if k <= 9 else 2 if k <= 12 else 3 if k <= 30 else 4}
     if t == "multdiv_onezero":
         ns = [int(x) for x in re.findall(r"\d+", text)]
         big = max([x for x in ns if x > 1] or [2])
