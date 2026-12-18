@@ -51,8 +51,11 @@
     return f.t + ' = □';
   }
   const isCmp = f => /^[<>=]$/.test(f.a);
+  const FRT = /(\d+|□)\/(\d+|□)/g;   // "3/4", "□/8", "2/□" in a prompt: drawn stacked
+  const isFrA = v => /^\d+\/\d+$/.test(v);
   function box(a, key) {
     const v = String(a), plain = v.replace(/,/g, '');
+    if (isFrA(v)) { const [n, d] = v.split('/'); return `<span class="fr fb"><b>${box(n, key)}</b><b>${box(d, key)}</b></span>`; }   // a fraction answer: top box over bottom box
     if (/^\d{1,2}:\d\d$/.test(v)) return `<span class="db">${v.split('').map(d => d === ':' ? '<b class="co">:</b>' : `<i>${key ? d : ''}</i>`).join('')}</span>`;
     if (/^\d+$/.test(plain)) return `<span class="db">${plain.split('').map(d => `<i>${key ? d : ''}</i>`).join('')}</span>`;
     return `<span class="db t" style="min-width:${Math.max(11, v.length * 3.4 + 4)}mm"><i>${key ? esc(v) : ''}</i></span>`;
@@ -76,8 +79,8 @@
   // the answer spaces drawn into the prompt; key = answers in red
   function across(f, key) {
     if (f.f === 'bar' && f.x) return `<span class="bigfr">${frac(f.x[0], f.x[1])}</span> = ${box(f.a, key)}`;
-    const p = promptOf(f), parts = p.split('□');
-    return parts.map(esc).join(isCmp(f) ? cmp(f.a, key) : box(f.a, key)).replace(/½/g, frac(1, 2));
+    const p = promptOf(f);
+    return esc(p).replace(FRT, (m, n, d) => frac(n, d).replace('"fr"', '"fr fx"')).split('□').join(isCmp(f) ? cmp(f.a, key) : box(f.a, key)).replace(/½/g, frac(1, 2));
   }
   function ldiv(dd, dv, a, key) { return `<div class="ld"><div class="q">${key ? esc(a) : ''}</div><div class="row"><span class="dv">${esc(dv)}</span><span class="dd">${esc(dd)}</span></div></div>`; }
   function vf(f, key) { const m = VERT.exec(f.t); return `<div class="vf"><div class="r1">${esc(m[1])}</div><div class="r2"><span class="op">${m[2]}</span>${esc(m[3])}</div><div class="ans">${key ? esc(f.a) : ''}</div></div>`; }
@@ -86,6 +89,7 @@
   function gPic(g) {
     if (g.k === 'clock' && window.AwsajClock) return window.AwsajClock.clockSVG(g.h, g.m, { size: '45mm' });
     if (g.k === 'money' && window.AwsajNF && window.AwsajNF.notesSVG) return window.AwsajNF.notesSVG(g.v);
+    if (g.k === 'frac' && window.AwsajNF && window.AwsajNF.fracSVG) return window.AwsajNF.fracSVG(g);
     return '';
   }
   const gq = f => f.t.replace(/^[^?]*\?\s*/, '');
@@ -96,16 +100,16 @@
     if (f.d) return `<div class="pic">${dotsHTML(f.d)}<div class="h">${box(f.a, key)}</div></div>`;
     return `<div class="h">${across(f, key)}</div>`;
   }
-  const rowMin = f => f.g ? (f.g.k === 'clock' ? 62 : 22 + 11 * Math.ceil(f.g.v.length / 4)) : f.f === 'bracket' ? 27 : (f.p || f.d) ? 36 : f.f === 'bar' ? 21 : 17;
+  const rowMin = f => f.g ? (f.g.k === 'clock' ? 62 : f.g.k === 'frac' ? 64 : 22 + 11 * Math.ceil(f.g.v.length / 4)) : f.f === 'bracket' ? 27 : (f.p || f.d) ? 36 : f.f === 'bar' ? 21 : isFrA(String(f.a)) ? 32 : /\d\/\d|□\/|\/□/.test(f.t) ? 24 : 17;
   // width (mm) of an across prompt at 13.5pt Andika (measured: digits and signs 2.79, space 1.28 + .3 word space)
   const CW = { ' ': 1.58, ',': 1.51, '.': 1.49, '½': 3.72 };
   function width(f) {
-    if (f.g) return f.g.k === 'clock' ? 52 : 20 + 19 * Math.min(4, f.g.v.length);
+    if (f.g) return f.g.k === 'clock' ? 52 : f.g.k === 'frac' ? 46 : 20 + 19 * Math.min(4, f.g.v.length);
     if (f.p || f.d || f.f === 'bracket') return 30;
     if (f.f === 'bar') return 28;
-    const t = promptOf(f).replace('□', ''), dig = isCmp(f) ? 0 : String(f.a).replace(/,/g, '').length;
+    const t = promptOf(f).replace(FRT, (m, n, d) => n === '□' || d === '□' ? '□' : n.length >= d.length ? n : d).replace('□', ''), fa = isFrA(String(f.a)) ? String(f.a).split('/').sort((x, y) => y.length - x.length)[0] : String(f.a), dig = isCmp(f) ? 0 : fa.replace(/,/g, '').length;
     let w = 0; for (const ch of t) w += CW[ch] || (/[A-Z]/.test(ch) ? 3.0 : 2.75);
-    const v = String(f.a);
+    const v = fa;
     return w + (isCmp(f) ? 11.6 : /^[\d,]+$/.test(v) ? dig * 6.3 + 3.5 : Math.max(11, v.length * 3.4 + 4) + 2);
   }
   // columns from the 60th-percentile width; a longer fact takes 2 (or more) columns
@@ -504,7 +508,7 @@ h1{font:700 19pt/1.15 Lexend;margin:1mm 0 1.6mm;display:flex;align-items:center;
 .pic{display:flex;flex-direction:column;align-items:center;gap:1.6mm;padding-top:5mm}
 .pic .h{padding:0}
 .pic .svg svg{width:auto;height:17mm;max-width:38mm;display:block}
-.pic.gp.clock .svg svg{width:45mm;height:45mm;max-width:none}.pic.gp.money .svg svg{height:auto;width:100%;max-width:80mm}.pic.gp{padding-top:4mm}.db b.co{font:700 15pt/9.4mm Andika;padding:0 .6mm;border-left:1.2px dashed #888}.db b.co+i{border-left:1.2px dashed #888}.pic.gp .h{padding:0}
+.pic.gp.clock .svg svg{width:45mm;height:45mm;max-width:none}.pic.gp.frac .svg svg{height:22mm;width:auto;max-width:40mm}.pic.gp.frac .svg svg.bar{height:auto;width:40mm}.fr.fx{font-size:1em}.fr.fb{font-size:1em;margin:0 1mm}.fr.fb b{padding:.6mm .8mm}.fr.fb .db{margin:0}.pic.gp.money .svg svg{height:auto;width:100%;max-width:80mm}.pic.gp{padding-top:4mm}.db b.co{font:700 15pt/9.4mm Andika;padding:0 .6mm;border-left:1.2px dashed #888}.db b.co+i{border-left:1.2px dashed #888}.pic.gp .h{padding:0}
 .tfs{display:flex;flex-direction:column;gap:1.2mm}
 .tf{display:grid;grid-template-columns:repeat(5,6.2mm);border:1.6px solid var(--ink);background:var(--ink);gap:1px}
 .tf i{width:6.2mm;height:6.2mm;background:#fff;position:relative}
