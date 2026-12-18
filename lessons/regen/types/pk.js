@@ -513,8 +513,9 @@
     } else if (look === 'domino') {
       body += domino(0, 0, l, shownR, false, arr); W = 180; H = 90;
     } else {
-      body += '<g data-part="l">' + frame(l, 0, 0, s, 5) + '</g><g data-part="r">' + frame(shownR, 0, s, s, 5, col || RED) + '</g>';
-      W = 5 * s; H = 2 * s;
+      var per = Math.max(l, rr) > 5 ? 10 : 5, fh = per === 10 ? 2 * s + 14 : s;
+      body += '<g data-part="l">' + frame(l, 0, 0, s, per) + '</g><g data-part="r">' + frame(shownR, 0, fh, s, per, col || RED) + '</g>';
+      W = 5 * s; H = per === 10 ? 4 * s + 14 : 2 * s;
     }
     return svgWrap(r1(W + 8), r1(H + 8), '<g transform="translate(4,4)">' + body + '</g>', 'double');
   }
@@ -543,7 +544,8 @@
   }
   Regen.register('pk_double', {
     label: 'Doubles (PK)', grades: ['PK'], defaults: {},
-    tiers: function () { return DB_TIERS; },
+    // round 4: the doubling pot and the ten frame forms go on to double 6 to 9 (two ten frames), so a page of 8 never repeats
+    tiers: function (P) { return P.q === 'potobj' || (P.ask === 'draw' && (P.look || 'frame') === 'frame') ? DB_TIERS.concat([{ hlo: 6, hhi: 9 }]) : DB_TIERS; },
     defaultTier: function (P, list) { return tierOfD(list, P.d, 'h', 1); },
     pick: function (r, t, P) {
       var h = ri(r, t.hlo, t.hhi), v = { h: h };
@@ -602,7 +604,7 @@
         return core;
       }
       // draw
-      prompt = q === 'show' ? 'Show double ' + h + '.' : q === 'showis' ? 'Show double ' + h + '. Double ' + h + ' is ___.' : q === 'more' ? 'Make double ' + h + '. Draw ' + h + ' more.' : q === 'wing' ? 'Draw the same spots on the other wing.' : q === 'side' ? 'Draw the same dots on the other side.' : q === 'again' ? 'Draw the same again. Make double ' + h + '.' : 'Draw the same in the bottom row. Show double ' + h + '.';
+      prompt = q === 'show' ? 'Show double ' + h + '.' : q === 'showis' ? 'Show double ' + h + '. Double ' + h + ' is ___.' : q === 'more' ? 'Make double ' + h + '. Draw ' + h + ' more.' : q === 'wing' ? 'Draw the same spots on the other wing.' : q === 'side' ? 'Draw the same dots on the other side.' : q === 'again' ? 'Draw the same again. Make double ' + h + '.' : 'Draw the same in the bottom ' + (h > 5 ? 'frame' : 'row') + '. Show double ' + h + '.';
       var txt = h + (h === 1 ? ' drawn' : ' drawn') + ': double ' + h + ' is ' + 2 * h;
       steps = [{ text: 'Count the first side: ' + h + '.', change: String(h), say: 'There are ' + h + '.' }, { text: 'Draw the same: ' + h + ' more.', change: h + ' and ' + h, say: 'A double is the same again.' }, { text: 'Count all.', change: txt, say: 'Double ' + h + ' is ' + 2 * h + '.' }];
       if (q === 'showis') {   // round 4: draw it, then write the double in the box
