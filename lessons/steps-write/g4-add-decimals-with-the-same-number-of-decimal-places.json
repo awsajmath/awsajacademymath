@@ -1,0 +1,17 @@
+{
+ "youdo-6": {
+  "goal": "We find: the perimeter of the rectangle.",
+  "steps": [
+   "A rectangle has 2 long sides and 2 short sides: 9.3 cm and 4.5 cm.",
+   "Start at the dot. Add each side once: 9.3 + 4.5 = 13.8. 13.8 + 9.3 = 23.1.",
+   "So 23.1 + 4.5 = 27.6. The perimeter is 27.6 cm."
+  ],
+  "why": "The perimeter is the distance all the way around. We add every side once.",
+  "say": [
+   "Start at the dot.",
+   "Add each side once.",
+   "The perimeter is 27.6 cm."
+  ],
+  "answer": "The perimeter is 27.6 cm."
+ }
+}

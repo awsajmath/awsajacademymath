@@ -271,5 +271,20 @@
    "1 L is 1,000 mL."
   ],
   "answer": "2 L = 2,000 mL is true. 4 L < 400 mL is false, because 4 L = 4,000 mL."
+ },
+ "warm-2": {
+  "goal": "We find: the perimeter of the rectangle.",
+  "steps": [
+   "Label every side: 5, 3, 5 and 3 cm.",
+   "Add: 5 + 3 = 8. 8 + 5 = 13.",
+   "So 13 + 3 = 16. The perimeter is 16 cm."
+  ],
+  "why": "The perimeter is the distance all the way around. We add every side once.",
+  "say": [
+   "Label every side.",
+   "Add each side once.",
+   "The perimeter is 16 cm."
+  ],
+  "answer": "The perimeter is 16 cm."
  }
 }

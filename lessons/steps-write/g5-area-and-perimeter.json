@@ -13,5 +13,36 @@
    "3 feet = 36 inches."
   ],
   "answer": "3 feet = 36 inches."
+ },
+ "pre-1": {
+  "goal": "We find: the perimeter of the rectangle.",
+  "steps": [
+   "Label every side: 5, 4, 5 and 4 cm.",
+   "Add: 5 + 4 = 9. 9 + 5 = 14.",
+   "So 14 + 4 = 18. The perimeter is 18 cm."
+  ],
+  "why": "The perimeter is the distance all the way around. We add every side once.",
+  "say": [
+   "Label every side.",
+   "Add each side once.",
+   "The perimeter is 18 cm."
+  ],
+  "answer": "The perimeter is 18 cm."
+ },
+ "wedo-2": {
+  "goal": "We decide: which rectangle has the longer perimeter?",
+  "steps": [
+   "Rectangle A: 6 + 2 + 6 + 2 = 16 cm.",
+   "Rectangle B: 4 + 3 + 4 + 3 = 14 cm.",
+   "Compare: 16 cm and 14 cm.",
+   "So rectangle A has the longer perimeter. Circle a) A."
+  ],
+  "why": "We find each perimeter, then compare the two numbers.",
+  "say": [
+   "Find each perimeter.",
+   "Compare the two numbers.",
+   "Rectangle A is longer."
+  ],
+  "answer": "Rectangle A has the longer perimeter."
  }
 }

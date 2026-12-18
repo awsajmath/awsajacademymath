@@ -288,5 +288,20 @@
    "True, false, true."
   ],
   "answer": "True. False (0.4 × 100 = 40). True."
+ },
+ "warm-3": {
+  "goal": "We find: the perimeter of the rectangle.",
+  "steps": [
+   "Add the length and the width: 9 + 4 = 13.",
+   "That is half the way around. Double it: 2 × 13.",
+   "So 2 × 13 = 26. The perimeter is 26 cm."
+  ],
+  "why": "A rectangle has 2 lengths and 2 widths. One length and one width go half the way around.",
+  "say": [
+   "Add the length and the width.",
+   "Double it.",
+   "The perimeter is 26 cm."
+  ],
+  "answer": "The perimeter is 26 cm."
  }
 }

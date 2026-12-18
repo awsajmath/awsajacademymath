@@ -1,0 +1,17 @@
+{
+ "warm-2": {
+  "goal": "We find: the perimeter of the rectangle.",
+  "steps": [
+   "Label every side: 12, 5, 12 and 5 cm.",
+   "Add: 12 + 5 = 17. 17 + 12 = 29.",
+   "So 29 + 5 = 34. The perimeter is 34 cm."
+  ],
+  "why": "The perimeter is the distance all the way around. We add every side once.",
+  "say": [
+   "Label every side.",
+   "Add each side once.",
+   "The perimeter is 34 cm."
+  ],
+  "answer": "The perimeter is 34 cm."
+ }
+}

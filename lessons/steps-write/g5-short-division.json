@@ -48,7 +48,7 @@
  "ido-1": {
   "goal": "We find: 5,291 ÷ 4 = ? r ?",
   "steps": [
-   "Write 5,291 under the bar and 4 in front.",
+   "Write 5,291 under the division bar and 4 in front.",
    "Thousands: 5 ÷ 4 = 1 r 1. Write 1 above. Exchange: 1 small before the next digit.",
    "Hundreds: 12 ÷ 4 = 3. Write 3 above.",
    "Tens: 9 ÷ 4 = 2 r 1. Write 2 above. Exchange: 1 small before the next digit.",
@@ -66,7 +66,7 @@
  "ido-2": {
   "goal": "We find: 24,642 ÷ 6 = ?",
   "steps": [
-   "Write 24,642 under the bar, 6 in front. 2 is less than 6. Start with 24.",
+   "Write 24,642 under the division bar, 6 in front. 2 is less than 6. Start with 24.",
    "Thousands: 24 ÷ 6 = 4. Write 4 above.",
    "Hundreds: 6 ÷ 6 = 1. Write 1 above.",
    "Tens: 4 ÷ 6 = 0 r 4. Write 0 above. Exchange: 4 small before the next digit.",
@@ -84,7 +84,7 @@
  "wedo-0": {
   "goal": "We find: 9,369 ÷ 3 = ?",
   "steps": [
-   "Write 9,369 under the bar and 3 in front.",
+   "Write 9,369 under the division bar and 3 in front.",
    "Thousands: 9 ÷ 3 = 3. Write 3 above.",
    "Hundreds: 3 ÷ 3 = 1. Write 1 above.",
    "Tens: 6 ÷ 3 = 2. Write 2 above.",
@@ -102,7 +102,7 @@
  "wedo-1": {
   "goal": "We find: 262 ÷ 3 = ? r ?",
   "steps": [
-   "Write 262 under the bar and 3 in front.",
+   "Write 262 under the division bar and 3 in front.",
    "Hundreds: 2 is less than 3. Leave its box empty. Start with 26.",
    "Tens: 26 ÷ 3 = 8 r 2. Write 8 above. Exchange: 2 small before the next digit.",
    "Ones: 22 ÷ 3 = 7 r 1. Write 7 above. 1 is left: write r 1.",
@@ -119,7 +119,7 @@
  "youdo-0": {
   "goal": "We find: 8,564 ÷ 4 = ?",
   "steps": [
-   "Write 8,564 under the bar and 4 in front.",
+   "Write 8,564 under the division bar and 4 in front.",
    "Thousands: 8 ÷ 4 = 2. Write 2 above.",
    "Hundreds: 5 ÷ 4 = 1 r 1. Write 1 above. Exchange: 1 small before the next digit.",
    "Tens: 16 ÷ 4 = 4. Write 4 above.",
@@ -137,7 +137,7 @@
  "youdo-1": {
   "goal": "We find: 7,085 ÷ 5 = ?",
   "steps": [
-   "Write 7,085 under the bar and 5 in front.",
+   "Write 7,085 under the division bar and 5 in front.",
    "Thousands: 7 ÷ 5 = 1 r 2. Write 1 above. Exchange: 2 small before the next digit.",
    "Hundreds: 20 ÷ 5 = 4. Write 4 above.",
    "Tens: 8 ÷ 5 = 1 r 3. Write 1 above. Exchange: 3 small before the next digit.",
@@ -155,7 +155,7 @@
  "youdo-2": {
   "goal": "We find: 637 ÷ 5 = ? r ?",
   "steps": [
-   "Write 637 under the bar and 5 in front.",
+   "Write 637 under the division bar and 5 in front.",
    "Hundreds: 6 ÷ 5 = 1 r 1. Write 1 above. Exchange: 1 small before the next digit.",
    "Tens: 13 ÷ 5 = 2 r 3. Write 2 above. Exchange: 3 small before the next digit.",
    "Ones: 37 ÷ 5 = 7 r 2. Write 7 above. 2 is left: write r 2.",
@@ -226,7 +226,7 @@
  "exit-0": {
   "goal": "We find: 6,252 ÷ 4 = ?",
   "steps": [
-   "Write 6,252 under the bar and 4 in front.",
+   "Write 6,252 under the division bar and 4 in front.",
    "Thousands: 6 ÷ 4 = 1 r 2. Write 1 above. Exchange: 2 small before the next digit.",
    "Hundreds: 22 ÷ 4 = 5 r 2. Write 5 above. Exchange: 2 small before the next digit.",
    "Tens: 25 ÷ 4 = 6 r 1. Write 6 above. Exchange: 1 small before the next digit.",
@@ -260,5 +260,20 @@
   ],
   "answer": "349 ÷ 8 = 43 r 5. 44 tables are needed.",
   "note": "The Exit key is empty; the answer is worked out from the card's numbers."
+ },
+ "warm-3": {
+  "goal": "We find: the perimeter of the rectangle.",
+  "steps": [
+   "Label every side: 12, 7, 12 and 7 cm.",
+   "Add: 12 + 7 = 19. 19 + 12 = 31.",
+   "So 31 + 7 = 38. The perimeter is 38 cm."
+  ],
+  "why": "The perimeter is the distance all the way around. We add every side once.",
+  "say": [
+   "Label every side.",
+   "Add each side once.",
+   "The perimeter is 38 cm."
+  ],
+  "answer": "The perimeter is 38 cm."
  }
 }

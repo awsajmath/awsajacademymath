@@ -303,5 +303,20 @@
   ],
   "answer": "The first mark is 1/5 = 0.2.",
   "note": "The number line is only in the picture; the mark is taken from the guide and key."
+ },
+ "warm-2": {
+  "goal": "We find: the perimeter of the rectangle.",
+  "steps": [
+   "Label every side: 9, 4, 9 and 4 cm.",
+   "Add: 9 + 4 = 13. 13 + 9 = 22.",
+   "So 22 + 4 = 26. The perimeter is 26 cm."
+  ],
+  "why": "The perimeter is the distance all the way around. We add every side once.",
+  "say": [
+   "Label every side.",
+   "Add each side once.",
+   "The perimeter is 26 cm."
+  ],
+  "answer": "The perimeter is 26 cm."
  }
 }

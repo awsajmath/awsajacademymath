@@ -35,7 +35,7 @@
  "ido-1": {
   "goal": "We find: 6,253 ÷ 4 = ? r ?",
   "steps": [
-   "Write 6,253 under the bar and 4 in front.",
+   "Write 6,253 under the division bar and 4 in front.",
    "Thousands: 6 ÷ 4 = 1 r 2. Write 1 above. Exchange: 2 small before the next digit.",
    "Hundreds: 22 ÷ 4 = 5 r 2. Write 5 above. Exchange: 2 small before the next digit.",
    "Tens: 25 ÷ 4 = 6 r 1. Write 6 above. Exchange: 1 small before the next digit.",
@@ -53,7 +53,7 @@
  "wedo-0": {
   "goal": "We find: 2,357 ÷ 3 = ? r ?",
   "steps": [
-   "Write 2,357 under the bar and 3 in front.",
+   "Write 2,357 under the division bar and 3 in front.",
    "Thousands: 2 is less than 3. Leave its box empty. Start with 23.",
    "Hundreds: 23 ÷ 3 = 7 r 2. Write 7 above. Exchange: 2 small before the next digit.",
    "Tens: 25 ÷ 3 = 8 r 1. Write 8 above. Exchange: 1 small before the next digit.",
@@ -71,7 +71,7 @@
  "wedo-1": {
   "goal": "We find: 9,743 ÷ 6 = ? r ?",
   "steps": [
-   "Write 9,743 under the bar and 6 in front.",
+   "Write 9,743 under the division bar and 6 in front.",
    "Thousands: 9 ÷ 6 = 1 r 3. Write 1 above. Exchange: 3 small before the next digit.",
    "Hundreds: 37 ÷ 6 = 6 r 1. Write 6 above. Exchange: 1 small before the next digit.",
    "Tens: 14 ÷ 6 = 2 r 2. Write 2 above. Exchange: 2 small before the next digit.",
@@ -124,7 +124,7 @@
  "youdo-1": {
   "goal": "We find: 3,947 ÷ 3 = ? r ?",
   "steps": [
-   "Write 3,947 under the bar and 3 in front.",
+   "Write 3,947 under the division bar and 3 in front.",
    "Thousands: 3 ÷ 3 = 1. Write 1 above.",
    "Hundreds: 9 ÷ 3 = 3. Write 3 above.",
    "Tens: 4 ÷ 3 = 1 r 1. Write 1 above. Exchange: 1 small before the next digit.",
@@ -142,7 +142,7 @@
  "youdo-3": {
   "goal": "We find: 7,415 ÷ 8 = ? r ?",
   "steps": [
-   "Write 7,415 under the bar and 8 in front.",
+   "Write 7,415 under the division bar and 8 in front.",
    "Thousands: 7 is less than 8. Leave its box empty. Start with 74.",
    "Hundreds: 74 ÷ 8 = 9 r 2. Write 9 above. Exchange: 2 small before the next digit.",
    "Tens: 21 ÷ 8 = 2 r 5. Write 2 above. Exchange: 5 small before the next digit.",
@@ -178,7 +178,7 @@
  "exit-0": {
   "goal": "We find: 8,407 ÷ 4 = ? r ?",
   "steps": [
-   "Write 8,407 under the bar and 4 in front.",
+   "Write 8,407 under the division bar and 4 in front.",
    "Thousands: 8 ÷ 4 = 2. Write 2 above.",
    "Hundreds: 4 ÷ 4 = 1. Write 1 above.",
    "Tens: 0 ÷ 4 = 0. Write 0 above.",
@@ -197,7 +197,7 @@
  "youdo-2": {
   "goal": "We find: 5,862 ÷ 5 = ? r ?",
   "steps": [
-   "Write 5,862 under the bar and 5 in front.",
+   "Write 5,862 under the division bar and 5 in front.",
    "Thousands: 5 ÷ 5 = 1. Write 1 above.",
    "Hundreds: 8 ÷ 5 = 1 r 3. Write 1 above. Exchange: 3 small before the next digit.",
    "Tens: 36 ÷ 5 = 7 r 1. Write 7 above. Exchange: 1 small before the next digit.",

@@ -13,5 +13,20 @@
    "72 ÷ 3 = 24."
   ],
   "answer": "72 ÷ 3 = 24."
+ },
+ "warm-1": {
+  "goal": "We find: the perimeter of the rectangle.",
+  "steps": [
+   "Add the length and the width: 7 + 2 = 9.",
+   "That is half the way around. Double it: 2 × 9.",
+   "So 2 × 9 = 18. The perimeter is 18 cm."
+  ],
+  "why": "A rectangle has 2 lengths and 2 widths. One length and one width go half the way around.",
+  "say": [
+   "Add the length and the width.",
+   "Double it.",
+   "The perimeter is 18 cm."
+  ],
+  "answer": "The perimeter is 18 cm."
  }
 }

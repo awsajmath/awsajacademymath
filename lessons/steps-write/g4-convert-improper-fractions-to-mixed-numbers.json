@@ -14,5 +14,20 @@
    "51 is not prime."
   ],
   "answer": "No, 51 is not prime. 3 × 17 = 51."
+ },
+ "warm-1": {
+  "goal": "We find: the perimeter of the square.",
+  "steps": [
+   "Label every side: 9, 9, 9 and 9 cm.",
+   "Add: 9 + 9 = 18. 18 + 9 = 27.",
+   "So 27 + 9 = 36. The perimeter is 36 cm."
+  ],
+  "why": "The perimeter is the distance all the way around. We add every side once.",
+  "say": [
+   "Label every side.",
+   "Add each side once.",
+   "The perimeter is 36 cm."
+  ],
+  "answer": "The perimeter is 36 cm."
  }
 }

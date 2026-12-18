@@ -1,0 +1,18 @@
+{
+ "warm-3": {
+  "goal": "We find: the perimeter of the square.",
+  "steps": [
+   "A square has 4 equal sides. Each side is 9 cm.",
+   "4 sides of 9 cm: 4 × 9.",
+   "Count in 9s, 4 jumps: 9, 18, 27.",
+   "So 4 × 9 = 36. The perimeter is 36 cm."
+  ],
+  "why": "All 4 sides are the same length. 4 sides of 9 is 4 × 9.",
+  "say": [
+   "All the sides are equal.",
+   "Count in 9s, 4 jumps.",
+   "The perimeter is 36 cm."
+  ],
+  "answer": "The perimeter is 36 cm."
+ }
+}

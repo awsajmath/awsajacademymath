@@ -18,21 +18,21 @@
   "note": "The answer key is empty. The answer (octagon; equal) is taken from the guide."
  },
  "exit-1": {
-  "goal": "We find: the perimeter of a regular pentagon with sides of 5 cm.",
+  "goal": "We find: the perimeter of the regular pentagon.",
   "steps": [
-   "Regular means all the sides are equal.",
-   "A pentagon has 5 sides. Each side is 5 cm.",
-   "Multiply: 5 × 5 = 25.",
-   "So the perimeter is 25 cm."
+   "The pentagon is regular. All 5 sides are equal. Each side is 5 cm.",
+   "5 sides of 5 cm: 5 × 5.",
+   "Count in 5s, 5 jumps: 5, 10, 15, 20.",
+   "So 5 × 5 = 25. The perimeter is 25 cm."
   ],
-  "why": "A regular pentagon has 5 sides of 5 cm, and 5 × 5 = 25.",
+  "why": "All 5 sides are the same length. 5 sides of 5 is 5 × 5.",
   "say": [
-   "Regular: all sides are 5 cm.",
-   "5 sides of 5 cm.",
-   "5 × 5 = 25 cm."
+   "All the sides are equal.",
+   "Count in 5s, 5 jumps.",
+   "The perimeter is 25 cm."
   ],
   "answer": "The perimeter is 25 cm.",
-  "note": "The answer key is empty. The answer (25 cm) is taken from the guide."
+  "note": "The answer key is empty. The answer (25 cm) is worked out from the card's numbers."
  },
  "ido-0": {
   "goal": "We find: all the polygons.",
@@ -151,18 +151,18 @@
   "note": "The guide says the rectangle, rhombus and uneven pentagon fail but does not give their letters, so the steps test B, D and F together."
  },
  "wedo-3": {
-  "goal": "We find: the perimeter of a regular hexagon with sides of 4 cm.",
+  "goal": "We find: the perimeter of the regular hexagon.",
   "steps": [
-   "Regular means all the sides are equal.",
-   "A hexagon has 6 sides. Each side is 4 cm.",
-   "Multiply: 6 × 4 = 24.",
-   "So the perimeter is 24 cm."
+   "The hexagon is regular. All 6 sides are equal. Each side is 4 cm.",
+   "6 sides of 4 cm: 6 × 4.",
+   "Count in 4s, 6 jumps: 4, 8, 12, 16, 20.",
+   "So 6 × 4 = 24. The perimeter is 24 cm."
   ],
-  "why": "A regular hexagon has 6 sides of 4 cm, and 6 × 4 = 24.",
+  "why": "All 6 sides are the same length. 6 sides of 4 is 6 × 4.",
   "say": [
-   "Regular: all sides are 4 cm.",
-   "6 sides of 4 cm.",
-   "6 × 4 = 24 cm."
+   "All the sides are equal.",
+   "Count in 4s, 6 jumps.",
+   "The perimeter is 24 cm."
   ],
   "answer": "The perimeter is 24 cm."
  },
@@ -285,18 +285,34 @@
   "answer": "I drew 2 shapes that are not quadrilaterals, for example a triangle and a pentagon."
  },
  "youdo-7": {
-  "goal": "We find: the perimeter of an octagon with 8 equal sides of 4 inches.",
+  "goal": "We find: the perimeter of the octagon.",
   "steps": [
-   "An octagon has 8 sides.",
-   "Each side is 4 inches.",
-   "Multiply: 8 × 4 = 32.",
-   "So the perimeter is 32 inches."
+   "All 8 sides are equal. Each side is 4 inches.",
+   "8 sides of 4 inches: 8 × 4.",
+   "Count in 4s, 8 jumps: 4, 8, 12, 16, 20, 24, 28.",
+   "So 8 × 4 = 32. The perimeter is 32 inches."
   ],
-  "why": "There are 8 sides of 4 inches, and 8 × 4 = 32.",
+  "why": "All 8 sides are the same length. 8 sides of 4 is 8 × 4.",
   "say": [
-   "All 8 sides are 4 inches.",
-   "8 × 4 = 32 inches."
+   "All the sides are equal.",
+   "Count in 4s, 8 jumps.",
+   "The perimeter is 32 inches."
   ],
   "answer": "The perimeter is 32 inches."
+ },
+ "pre-1": {
+  "goal": "We find: the perimeter of the rectangle.",
+  "steps": [
+   "Label every side: 5, 2, 5 and 2 cm.",
+   "Add: 5 + 2 = 7. 7 + 5 = 12.",
+   "So 12 + 2 = 14. The perimeter is 14 cm."
+  ],
+  "why": "The perimeter is the distance all the way around. We add every side once.",
+  "say": [
+   "Label every side.",
+   "Add each side once.",
+   "The perimeter is 14 cm."
+  ],
+  "answer": "The perimeter is 14 cm."
  }
 }

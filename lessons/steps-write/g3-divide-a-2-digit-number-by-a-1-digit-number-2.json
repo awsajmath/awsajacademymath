@@ -169,7 +169,7 @@
  "youdo-6": {
   "goal": "We find: how many boxes Amna can fill and how many eggs are left over.",
   "steps": [
-   "75 has 7 tens. Count in 6s up to 7: 6. One part is 60.",
+   "The most tens that make full groups of 6: 6 tens. One part is 60.",
    "The last part is 75 − 60 = 15.",
    "60: count in 6s to 60: 6, 12, 18 ... 60.",
    "15 ÷ 6: count in 6s: 6, 12. The rest is left over.",

@@ -14,5 +14,20 @@
    "3 eighths are shaded."
   ],
   "answer": "3 eighths (3/8) are shaded."
+ },
+ "warm-2": {
+  "goal": "We find: the perimeter of the rectangle.",
+  "steps": [
+   "Label every side: 18, 12, 18 and 12 cm.",
+   "Add: 18 + 12 = 30. 30 + 18 = 48.",
+   "So 48 + 12 = 60. The perimeter is 60 cm."
+  ],
+  "why": "The perimeter is the distance all the way around. We add every side once.",
+  "say": [
+   "Label every side.",
+   "Add each side once.",
+   "The perimeter is 60 cm."
+  ],
+  "answer": "The perimeter is 60 cm."
  }
 }

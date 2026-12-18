@@ -19,7 +19,7 @@
  "youdo-3": {
   "goal": "We find: 864 ÷ 4 = ?",
   "steps": [
-   "Write 864 under the bar and 4 in front.",
+   "Write 864 under the division bar and 4 in front.",
    "Hundreds: 8 ÷ 4 = 2. Write 2 above.",
    "Tens: 6 ÷ 4 = 1 r 2. Write 1 above. Exchange: 2 small before the next digit.",
    "Ones: 24 ÷ 4 = 6. Write 6 above.",
@@ -36,7 +36,7 @@
  "youdo-7": {
   "goal": "We find: 1,296 ÷ 6 = ?",
   "steps": [
-   "Write 1,296 under the bar and 6 in front.",
+   "Write 1,296 under the division bar and 6 in front.",
    "Thousands: 1 is less than 6. Leave its box empty. Start with 12.",
    "Hundreds: 12 ÷ 6 = 2. Write 2 above.",
    "Tens: 9 ÷ 6 = 1 r 3. Write 1 above. Exchange: 3 small before the next digit.",

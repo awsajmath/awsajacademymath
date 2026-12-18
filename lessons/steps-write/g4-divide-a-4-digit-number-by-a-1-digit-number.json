@@ -31,7 +31,7 @@
  "ido-0": {
   "goal": "We find: how many pencils are in each box.",
   "steps": [
-   "Write 6,396 under the bar and 3 in front.",
+   "Write 6,396 under the division bar and 3 in front.",
    "Thousands: 6 ÷ 3 = 2. Write 2 above.",
    "Hundreds: 3 ÷ 3 = 1. Write 1 above.",
    "Tens: 9 ÷ 3 = 3. Write 3 above.",
@@ -49,7 +49,7 @@
  "ido-1": {
   "goal": "We find: 8,416 ÷ 4 = ?",
   "steps": [
-   "Write 8,416 under the bar and 4 in front.",
+   "Write 8,416 under the division bar and 4 in front.",
    "Thousands: 8 ÷ 4 = 2. Write 2 above.",
    "Hundreds: 4 ÷ 4 = 1. Write 1 above.",
    "Tens: 1 ÷ 4 = 0 r 1. Write 0 above. Exchange: 1 small before the next digit.",
@@ -67,7 +67,7 @@
  "ido-2": {
   "goal": "We find: 5,372 ÷ 4 = ?",
   "steps": [
-   "Write 5,372 under the bar and 4 in front.",
+   "Write 5,372 under the division bar and 4 in front.",
    "Thousands: 5 ÷ 4 = 1 r 1. Write 1 above. Exchange: 1 small before the next digit.",
    "Hundreds: 13 ÷ 4 = 3 r 1. Write 3 above. Exchange: 1 small before the next digit.",
    "Tens: 17 ÷ 4 = 4 r 1. Write 4 above. Exchange: 1 small before the next digit.",
@@ -85,7 +85,7 @@
  "wedo-0": {
   "goal": "We find: 4,862 ÷ 2 = ?",
   "steps": [
-   "Write 4,862 under the bar and 2 in front.",
+   "Write 4,862 under the division bar and 2 in front.",
    "Thousands: 4 ÷ 2 = 2. Write 2 above.",
    "Hundreds: 8 ÷ 2 = 4. Write 4 above.",
    "Tens: 6 ÷ 2 = 3. Write 3 above.",
@@ -103,7 +103,7 @@
  "wedo-1": {
   "goal": "We find: 6,318 ÷ 3 = ?",
   "steps": [
-   "Write 6,318 under the bar and 3 in front.",
+   "Write 6,318 under the division bar and 3 in front.",
    "Thousands: 6 ÷ 3 = 2. Write 2 above.",
    "Hundreds: 3 ÷ 3 = 1. Write 1 above.",
    "Tens: 1 ÷ 3 = 0 r 1. Write 0 above. Exchange: 1 small before the next digit.",
@@ -121,7 +121,7 @@
  "wedo-2": {
   "goal": "We find: 7,254 ÷ 6 = ?",
   "steps": [
-   "Write 7,254 under the bar and 6 in front.",
+   "Write 7,254 under the division bar and 6 in front.",
    "Thousands: 7 ÷ 6 = 1 r 1. Write 1 above. Exchange: 1 small before the next digit.",
    "Hundreds: 12 ÷ 6 = 2. Write 2 above.",
    "Tens: 5 ÷ 6 = 0 r 5. Write 0 above. Exchange: 5 small before the next digit.",
@@ -139,7 +139,7 @@
  "youdo-1": {
   "goal": "We find: 3,696 ÷ 3 = ?",
   "steps": [
-   "Write 3,696 under the bar and 3 in front.",
+   "Write 3,696 under the division bar and 3 in front.",
    "Thousands: 3 ÷ 3 = 1. Write 1 above.",
    "Hundreds: 6 ÷ 3 = 2. Write 2 above.",
    "Tens: 9 ÷ 3 = 3. Write 3 above.",
@@ -157,7 +157,7 @@
  "youdo-3": {
   "goal": "We find: 9,345 ÷ 5 = ?",
   "steps": [
-   "Write 9,345 under the bar and 5 in front.",
+   "Write 9,345 under the division bar and 5 in front.",
    "Thousands: 9 ÷ 5 = 1 r 4. Write 1 above. Exchange: 4 small before the next digit.",
    "Hundreds: 43 ÷ 5 = 8 r 3. Write 8 above. Exchange: 3 small before the next digit.",
    "Tens: 34 ÷ 5 = 6 r 4. Write 6 above. Exchange: 4 small before the next digit.",
@@ -175,7 +175,7 @@
  "exit-0": {
   "goal": "We find: 6,115 ÷ 5 = ?",
   "steps": [
-   "Write 6,115 under the bar and 5 in front.",
+   "Write 6,115 under the division bar and 5 in front.",
    "Thousands: 6 ÷ 5 = 1 r 1. Write 1 above. Exchange: 1 small before the next digit.",
    "Hundreds: 11 ÷ 5 = 2 r 1. Write 2 above. Exchange: 1 small before the next digit.",
    "Tens: 11 ÷ 5 = 2 r 1. Write 2 above. Exchange: 1 small before the next digit.",
@@ -194,7 +194,7 @@
  "youdo-4": {
   "goal": "We find: 4,914 ÷ 7 = ?",
   "steps": [
-   "Write 4,914 under the bar and 7 in front.",
+   "Write 4,914 under the division bar and 7 in front.",
    "Thousands: 4 is less than 7. Leave its box empty. Start with 49.",
    "Hundreds: 49 ÷ 7 = 7. Write 7 above.",
    "Tens: 1 ÷ 7 = 0 r 1. Write 0 above. Exchange: 1 small before the next digit.",

@@ -1,0 +1,18 @@
+{
+ "warm-3": {
+  "goal": "We find: the perimeter of the rectangle.",
+  "steps": [
+   "Label every side: 8, 3, 8 and 3 cm.",
+   "Add: 8 + 3 = 11. 11 + 8 = 19.",
+   "So 19 + 3 = 22. The perimeter is 22 cm."
+  ],
+  "why": "The perimeter is the distance all the way around. We add every side once.",
+  "say": [
+   "Label every side.",
+   "Add each side once.",
+   "The perimeter is 22 cm."
+  ],
+  "answer": "The perimeter is 22 cm.",
+  "note": "The side lengths are only in the card's picture."
+ }
+}

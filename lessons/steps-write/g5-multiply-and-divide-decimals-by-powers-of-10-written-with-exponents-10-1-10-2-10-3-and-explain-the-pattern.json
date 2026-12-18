@@ -14,5 +14,21 @@
    "2.5 is greater than 2.47."
   ],
   "answer": "2.47 < 2.5."
+ },
+ "warm-3": {
+  "goal": "We find: the length of one side.",
+  "steps": [
+   "The square has 4 equal sides. They make 28 cm.",
+   "Share 28 into 4 equal parts: 28 ÷ 4. Think: 4 × ? = 28.",
+   "Count in 4s to 28: 4, 8, 12, 16, 20, 24, 28.",
+   "So 28 ÷ 4 = 7. One side is 7 cm."
+  ],
+  "why": "The 4 sides are equal. Sharing the perimeter into 4 equal parts gives 1 side.",
+  "say": [
+   "4 equal sides make 28.",
+   "Share 28 into 4 parts.",
+   "One side is 7 cm."
+  ],
+  "answer": "One side is 7 cm."
  }
 }

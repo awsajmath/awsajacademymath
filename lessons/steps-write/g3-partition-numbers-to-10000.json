@@ -292,5 +292,20 @@
   ],
   "answer": "The number is 5,308. 5,308 = 5,000 + 300 + 8.",
   "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
+ },
+ "warm-3": {
+  "goal": "We find: the perimeter of the rectangle.",
+  "steps": [
+   "Label every side: 6, 3, 6 and 3 cm.",
+   "Add: 6 + 3 = 9. 9 + 6 = 15.",
+   "So 15 + 3 = 18. The perimeter is 18 cm."
+  ],
+  "why": "The perimeter is the distance all the way around. We add every side once.",
+  "say": [
+   "Label every side.",
+   "Add each side once.",
+   "The perimeter is 18 cm."
+  ],
+  "answer": "The perimeter is 18 cm."
  }
 }

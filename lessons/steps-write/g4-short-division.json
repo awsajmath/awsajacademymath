@@ -61,7 +61,7 @@
  "ido-1": {
   "goal": "We find: 742 ÷ 2 = ?",
   "steps": [
-   "Write 742 under the bar and 2 in front.",
+   "Write 742 under the division bar and 2 in front.",
    "Hundreds: 7 ÷ 2 = 3 r 1. Write 3 above. Exchange: 1 small before the next digit.",
    "Tens: 14 ÷ 2 = 7. Write 7 above.",
    "Ones: 2 ÷ 2 = 1. Write 1 above.",
@@ -162,7 +162,7 @@
  "youdo-2": {
   "goal": "We find: 484 ÷ 4 = ?",
   "steps": [
-   "Write 484 under the bar and 4 in front.",
+   "Write 484 under the division bar and 4 in front.",
    "Hundreds: 4 ÷ 4 = 1. Write 1 above.",
    "Tens: 8 ÷ 4 = 2. Write 2 above.",
    "Ones: 4 ÷ 4 = 1. Write 1 above.",
@@ -179,7 +179,7 @@
  "youdo-3": {
   "goal": "We find: 672 ÷ 4 = ?",
   "steps": [
-   "Write 672 under the bar and 4 in front.",
+   "Write 672 under the division bar and 4 in front.",
    "Hundreds: 6 ÷ 4 = 1 r 2. Write 1 above. Exchange: 2 small before the next digit.",
    "Tens: 27 ÷ 4 = 6 r 3. Write 6 above. Exchange: 3 small before the next digit.",
    "Ones: 32 ÷ 4 = 8. Write 8 above.",
@@ -197,7 +197,7 @@
   "goal": "We find: how many marbles each person gets.",
   "steps": [
    "Ali and 3 friends is 4 people.",
-   "Write 236 under the bar and 4 in front.",
+   "Write 236 under the division bar and 4 in front.",
    "Hundreds: 2 is less than 4. Leave its box empty. Start with 23.",
    "Tens: 23 ÷ 4 = 5 r 3. Write 5 above. Exchange: 3 small before the next digit.",
    "Ones: 36 ÷ 4 = 9. Write 9 above.",
@@ -215,7 +215,7 @@
  "youdo-4": {
   "goal": "We find: 927 ÷ 9 = ?",
   "steps": [
-   "Write 927 under the bar and 9 in front.",
+   "Write 927 under the division bar and 9 in front.",
    "Hundreds: 9 ÷ 9 = 1. Write 1 above.",
    "Tens: 2 ÷ 9 = 0 r 2. Write 0 above. Exchange: 2 small before the next digit.",
    "Ones: 27 ÷ 9 = 3. Write 3 above.",
@@ -233,7 +233,7 @@
   "goal": "We find: how many stickers each person gets.",
   "steps": [
    "Noor and 4 friends is 5 people.",
-   "Write 145 under the bar and 5 in front.",
+   "Write 145 under the division bar and 5 in front.",
    "Hundreds: 1 is less than 5. Leave its box empty. Start with 14.",
    "Tens: 14 ÷ 5 = 2 r 4. Write 2 above. Exchange: 4 small before the next digit.",
    "Ones: 45 ÷ 5 = 9. Write 9 above.",
