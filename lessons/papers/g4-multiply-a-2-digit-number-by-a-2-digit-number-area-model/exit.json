@@ -44,10 +44,10 @@
   {
    "id": "G4_Multiply_2digit_by_2digit_area_model-exit-2",
    "n": 2,
-   "prompt": "Tiny finds 34 × 26 with only 30 × 20 and 4 × 6. Circle what is missing.",
+   "prompt": "Fatima finds 34 × 26 with only 30 × 20 and 4 × 6. Circle what is missing.",
    "kind": "text",
    "answer_line": "a) 30 × 6 and 4 × 20 b) Nothing c) 34 + 26",
-   "read_aloud": "Say: \"Tiny finds 34 × 26 with only 30 × 20 and 4 × 6. Circle what is missing.\"",
+   "read_aloud": "Say: \"Fatima finds 34 × 26 with only 30 × 20 and 4 × 6. Circle what is missing.\"",
    "ccss": "4.NBT.B.5",
    "source_lesson": {
     "title": "Multiply a 2-digit number by a 2-digit number (area model)",

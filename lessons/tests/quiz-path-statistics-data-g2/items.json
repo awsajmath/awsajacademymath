@@ -318,8 +318,8 @@
        "ccss": [
         "2.MD.D.10"
        ],
-       "prompt": "Tiny drew the graph. Circle the wrong bar.",
-       "form_prompt": "Tiny drew the graph. Circle the wrong bar.",
+       "prompt": "Laith drew the graph. Circle the wrong bar.",
+       "form_prompt": "Laith drew the graph. Circle the wrong bar.",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
@@ -335,8 +335,8 @@
        "paper_answer": "Walk",
        "answer_full": "Walk (it shows 5, the table says 3)",
        "points": 1,
-       "help": "Tiny drew the graph. Circle the wrong bar. Is it Car, Walk or Bus?",
-       "read_aloud": "Tiny drew the graph. Circle the wrong bar. Is it Car, Walk or Bus?",
+       "help": "Laith drew the graph. Circle the wrong bar. Is it Car, Walk or Bus?",
+       "read_aloud": "Laith drew the graph. Circle the wrong bar. Is it Car, Walk or Bus?",
        "model_boxes": false,
        "answer_line": "Car Walk Bus",
        "scoring": "auto",

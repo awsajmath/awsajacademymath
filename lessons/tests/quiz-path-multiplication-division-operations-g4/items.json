@@ -538,8 +538,8 @@
        "ccss": [
         "4.NBT.B.5"
        ],
-       "prompt": "Tiny finds 34 × 26 with only 30 × 20 and 4 × 6. Circle what is missing.",
-       "form_prompt": "Tiny finds 34 × 26 with only 30 × 20 and 4 × 6. Circle what is missing.",
+       "prompt": "Fatima finds 34 × 26 with only 30 × 20 and 4 × 6. Circle what is missing.",
+       "form_prompt": "Fatima finds 34 × 26 with only 30 × 20 and 4 × 6. Circle what is missing.",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
@@ -556,8 +556,8 @@
        "paper_answer": "a) 30 × 6 and 4 × 20",
        "answer_full": "a) 30 × 6 and 4 × 20",
        "points": 1,
-       "help": "Tiny finds 34 × 26 with only 30 × 20 and 4 × 6. Circle what is missing.",
-       "read_aloud": "Tiny finds 34 × 26 with only 30 × 20 and 4 × 6. Circle what is missing.",
+       "help": "Fatima finds 34 × 26 with only 30 × 20 and 4 × 6. Circle what is missing.",
+       "read_aloud": "Fatima finds 34 × 26 with only 30 × 20 and 4 × 6. Circle what is missing.",
        "model_boxes": false,
        "answer_line": "a) 30 × 6 and 4 × 20 b) Nothing c) 34 + 26",
        "scoring": "auto",

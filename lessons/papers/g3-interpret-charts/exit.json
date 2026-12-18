@@ -45,10 +45,10 @@
   {
    "id": "G3_Interpret_charts-exit-2",
    "n": 2,
-   "prompt": "Tiny says: “1 circle stands for 4 children.” Circle True or False.",
+   "prompt": "Eman says: “1 circle stands for 4 children.” Circle True or False.",
    "kind": "text",
    "answer_line": "True False",
-   "read_aloud": "Say: \"Tiny says: “1 circle stands for 4 children.” Circle True or False.\" Point to the picture.",
+   "read_aloud": "Say: \"Eman says: “1 circle stands for 4 children.” Circle True or False.\" Point to the picture.",
    "ccss": "3.MD.B.3",
    "source_lesson": {
     "title": "Interpret charts",
