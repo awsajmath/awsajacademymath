@@ -14339,6 +14339,38 @@
     "Position scene has no left or right, and a question ask does nothing."
    ],
    "ctx": "\"></div><h5>Teacher words</h5><p>“The circle is on the left of the square.”</p></details>"
+  },
+  {
+   "q": "upgrade-18dec g1-describe-movement#0",
+   "old": [
+    {
+     "k": "position",
+     "obj": "ball"
+    }
+   ],
+   "new": [
+    {
+     "k": "placescene",
+     "scene": "classroom",
+     "items": [
+      [
+       "circle",
+       "left of",
+       "square"
+      ]
+     ],
+     "ask": "left",
+     "hide": true
+    },
+    {
+     "k": "position",
+     "obj": "ball"
+    }
+   ],
+   "why": [
+    "Position scene has left and right now: the circle is on the left of the square."
+   ],
+   "ctx": "\"></div><h5>Teacher words</h5><p>“The circle is on the left of the square.”</p></details>"
   }
  ],
  "g2-multiplication-equal-groups": [
@@ -24359,6 +24391,162 @@
     "Pour cannot show half, nearly empty, ordering, 4 glasses or these containers."
    ],
    "ctx": "></div><h5>Teacher words</h5><p>“Taller is not always more. Pour to check.”</p></details>"
+  },
+  {
+   "q": "upgrade-18dec g1-compare-volume-and-capacity#6",
+   "old": [
+    {
+     "k": "jug",
+     "scale": false,
+     "jugs": [
+      0.3,
+      0.7
+     ]
+    },
+    {
+     "k": "pour",
+     "containers": [
+      "glass",
+      "glass"
+     ],
+     "levels": [
+      0.3,
+      0.7
+     ],
+     "mode": "pour"
+    }
+   ],
+   "new": [
+    {
+     "k": "jug",
+     "scale": false,
+     "jugs": [
+      0.3,
+      0.7
+     ]
+    },
+    {
+     "k": "pour",
+     "containers": [
+      "glass",
+      "glass"
+     ],
+     "levels": [
+      0.3,
+      0.7
+     ],
+     "mode": "pour",
+     "ask": "less"
+    }
+   ],
+   "why": [
+    "A has less water: Show me asks which has less."
+   ],
+   "ctx": "anned&quot;: true}}\"></div><h5>Teacher words</h5><p>“A has less. A &lt; B.”</p></details>"
+  },
+  {
+   "q": "upgrade-18dec g1-compare-volume-and-capacity#12",
+   "old": [
+    {
+     "k": "jug",
+     "scale": false,
+     "jugs": [
+      0.3,
+      0.8
+     ]
+    },
+    {
+     "k": "pour",
+     "containers": [
+      "glass",
+      "glass"
+     ],
+     "levels": [
+      0.3,
+      0.8
+     ],
+     "mode": "pour"
+    }
+   ],
+   "new": [
+    {
+     "k": "jug",
+     "scale": false,
+     "jugs": [
+      0.3,
+      0.8
+     ]
+    },
+    {
+     "k": "pour",
+     "containers": [
+      "glass",
+      "glass"
+     ],
+     "levels": [
+      0.3,
+      0.8
+     ],
+     "mode": "pour",
+     "ask": "less"
+    }
+   ],
+   "why": [
+    "A has less water: Show me asks which has less."
+   ],
+   "ctx": "quot;: [0.3, 0.8]}]\"></div><h5>Teacher words</h5><p>“A has less. A &lt; B.”</p></details>"
+  },
+  {
+   "q": "upgrade-18dec g1-compare-volume-and-capacity#15",
+   "old": [
+    {
+     "k": "jug",
+     "scale": false,
+     "jugs": [
+      0.2,
+      0.6
+     ]
+    },
+    {
+     "k": "pour",
+     "containers": [
+      "glass",
+      "glass"
+     ],
+     "levels": [
+      0.2,
+      0.6
+     ],
+     "mode": "pour"
+    }
+   ],
+   "new": [
+    {
+     "k": "jug",
+     "scale": false,
+     "jugs": [
+      0.2,
+      0.6
+     ]
+    },
+    {
+     "k": "pour",
+     "containers": [
+      "glass",
+      "glass"
+     ],
+     "levels": [
+      0.2,
+      0.6
+     ],
+     "mode": "pour",
+     "ask": "less"
+    }
+   ],
+   "why": [
+    "A has less water: Show me asks which has less."
+   ],
+   "ctx": ": [0.2, 0.6]}]\"></div><h5>Teacher words</h5><p>“A is lower, so A has less.”</p></details>"
   }
  ],
  "g1-compose-and-recompose-shapes": [
@@ -25227,6 +25415,38 @@
     "Position scene has no left or right, and a question ask does nothing."
    ],
    "ctx": "quot;: &quot;turns&quot;}]\"></div><h5>Teacher words</h5><p>“B points left.”</p></details>"
+  },
+  {
+   "q": "upgrade-18dec g1-describe-movement-and-turns#0",
+   "old": [
+    {
+     "k": "position",
+     "obj": "ball"
+    }
+   ],
+   "new": [
+    {
+     "k": "placescene",
+     "scene": "classroom",
+     "items": [
+      [
+       "star",
+       "left of",
+       "tree"
+      ]
+     ],
+     "ask": "left",
+     "hide": true
+    },
+    {
+     "k": "position",
+     "obj": "ball"
+    }
+   ],
+   "why": [
+    "Position scene has left and right now: the star is left of the tree."
+   ],
+   "ctx": "ot;: true}}\"></div><h5>Teacher words</h5><p>“The star is left of the tree.”</p></details>"
   }
  ],
  "g1-describe-turns": [
@@ -25252,6 +25472,38 @@
    ],
    "why": [
     "Position scene has no left or right, and a question ask does nothing."
+   ],
+   "ctx": "rue}}\"></div><h5>Teacher words</h5><p>“The pencil is left of the lollipop.”</p></details>"
+  },
+  {
+   "q": "upgrade-18dec g1-describe-turns#0",
+   "old": [
+    {
+     "k": "position",
+     "obj": "cup"
+    }
+   ],
+   "new": [
+    {
+     "k": "placescene",
+     "scene": "classroom",
+     "items": [
+      [
+       "pencil",
+       "left of",
+       "lollipop"
+      ]
+     ],
+     "ask": "left",
+     "hide": true
+    },
+    {
+     "k": "position",
+     "obj": "cup"
+    }
+   ],
+   "why": [
+    "Position scene has left and right now: the pencil is left of the lollipop."
    ],
    "ctx": "rue}}\"></div><h5>Teacher words</h5><p>“The pencil is left of the lollipop.”</p></details>"
   }
@@ -30357,6 +30609,266 @@
     "A fills with 4 cups."
    ],
    "ctx": "><h5>Teacher words</h5><p>“The same capacity means the same number of cups.”</p></details>"
+  },
+  {
+   "q": "upgrade-18dec k-compare-capacity#5",
+   "old": [
+    {
+     "k": "pour",
+     "containers": [
+      "bottle",
+      "jug"
+     ],
+     "mode": "scoops",
+     "holds": [
+      4,
+      6
+     ],
+     "scoop": "cup"
+    },
+    {
+     "k": "compare",
+     "a": 4,
+     "b": 6
+    },
+    {
+     "k": "cube",
+     "towers": [
+      4,
+      6
+     ]
+    }
+   ],
+   "new": [
+    {
+     "k": "pour",
+     "containers": [
+      "bottle",
+      "jug"
+     ],
+     "mode": "scoops",
+     "holds": [
+      4,
+      6
+     ],
+     "scoop": "cup",
+     "ask": "less"
+    },
+    {
+     "k": "compare",
+     "a": 4,
+     "b": 6
+    },
+    {
+     "k": "cube",
+     "towers": [
+      4,
+      6
+     ]
+    }
+   ],
+   "why": [
+    "The problem says 4 is less than 6: Show me asks which holds less."
+   ],
+   "ctx": "div><h5>Teacher words</h5><p>“The mug holds less than the bucket: 4 &lt; 6.”</p></details>"
+  },
+  {
+   "q": "upgrade-18dec k-compare-capacity#6",
+   "old": [
+    {
+     "k": "pour",
+     "containers": [
+      "bottle",
+      "jug"
+     ],
+     "mode": "scoops",
+     "holds": [
+      2,
+      5
+     ],
+     "scoop": "cup"
+    },
+    {
+     "k": "jug",
+     "scale": false,
+     "jugs": [
+      0.3,
+      0.9
+     ]
+    },
+    {
+     "k": "cube",
+     "towers": [
+      3,
+      9
+     ]
+    }
+   ],
+   "new": [
+    {
+     "k": "pour",
+     "containers": [
+      "bottle",
+      "jug"
+     ],
+     "mode": "scoops",
+     "holds": [
+      2,
+      5
+     ],
+     "scoop": "cup",
+     "ask": "less"
+    },
+    {
+     "k": "jug",
+     "scale": false,
+     "jugs": [
+      0.3,
+      0.9
+     ]
+    },
+    {
+     "k": "cube",
+     "towers": [
+      3,
+      9
+     ]
+    }
+   ],
+   "why": [
+    "Circle the smaller capacity: Show me asks which holds less."
+   ],
+   "ctx": "0.9]}]\"></div><h5>Teacher words</h5><p>“Smaller capacity means fewer cups.”</p></details>"
+  },
+  {
+   "q": "upgrade-18dec k-compare-capacity#10",
+   "old": [
+    {
+     "k": "pour",
+     "containers": [
+      "tall",
+      "wide"
+     ],
+     "mode": "scoops",
+     "holds": [
+      4,
+      2
+     ],
+     "scoop": "cup"
+    },
+    {
+     "k": "jug",
+     "scale": false,
+     "jugs": [
+      0.8,
+      0.4
+     ]
+    },
+    {
+     "k": "cube",
+     "towers": [
+      8,
+      4
+     ]
+    }
+   ],
+   "new": [
+    {
+     "k": "pour",
+     "containers": [
+      "tall",
+      "wide"
+     ],
+     "mode": "scoops",
+     "holds": [
+      4,
+      2
+     ],
+     "scoop": "cup",
+     "ask": "less"
+    },
+    {
+     "k": "jug",
+     "scale": false,
+     "jugs": [
+      0.8,
+      0.4
+     ]
+    },
+    {
+     "k": "cube",
+     "towers": [
+      8,
+      4
+     ]
+    }
+   ],
+   "why": [
+    "Circle the smaller capacity: Show me asks which holds less."
+   ],
+   "ctx": "0.8, 0.4]}]\"></div><h5>Teacher words</h5><p>“Smaller capacity: fewer cups.”</p></details>"
+  },
+  {
+   "q": "upgrade-18dec k-compare-capacity#12",
+   "old": [
+    {
+     "k": "pour",
+     "containers": [
+      "bottle",
+      "jug"
+     ],
+     "mode": "scoops",
+     "holds": [
+      3,
+      6
+     ],
+     "scoop": "cup"
+    },
+    {
+     "k": "compare",
+     "a": 3,
+     "b": 6
+    },
+    {
+     "k": "cube",
+     "towers": [
+      3,
+      6
+     ]
+    }
+   ],
+   "new": [
+    {
+     "k": "pour",
+     "containers": [
+      "bottle",
+      "jug"
+     ],
+     "mode": "scoops",
+     "holds": [
+      3,
+      6
+     ],
+     "scoop": "cup",
+     "ask": "less"
+    },
+    {
+     "k": "compare",
+     "a": 3,
+     "b": 6
+    },
+    {
+     "k": "cube",
+     "towers": [
+      3,
+      6
+     ]
+    }
+   ],
+   "why": [
+    "The problem says 3 is less than 6: Show me asks which holds less."
+   ],
+   "ctx": " [0.8, 0.3]}]\"></div><h5>Teacher words</h5><p>“3 cups is less than 6 cups.”</p></details>"
   }
  ],
  "k-full-and-empty": [
@@ -31417,6 +31929,93 @@
    ],
    "why": [
     "The tool has no minus sign; the hidden whole balances the parts 2 + 5."
+   ],
+   "ctx": "]}]\"></div><h5>Teacher words</h5><p>“The box is the whole. 2 and 5 make 7.”</p></details>"
+  },
+  {
+   "q": "upgrade-18dec k-missing-number-problems#2",
+   "old": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 10,
+     "step": 1,
+     "labels": "all",
+     "marks": [
+      7
+     ],
+     "jumps": [
+      [
+       7,
+       6,
+       ""
+      ],
+      [
+       6,
+       5,
+       ""
+      ]
+     ]
+    },
+    {
+     "k": "partwhole",
+     "whole": "?",
+     "parts": [
+      2,
+      5
+     ],
+     "answer": 7
+    },
+    {
+     "k": "equationbalance",
+     "left": "?",
+     "right": "2 + 5",
+     "show": "cubes",
+     "answer": 7
+    }
+   ],
+   "new": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 10,
+     "step": 1,
+     "labels": "all",
+     "marks": [
+      7
+     ],
+     "jumps": [
+      [
+       7,
+       6,
+       ""
+      ],
+      [
+       6,
+       5,
+       ""
+      ]
+     ]
+    },
+    {
+     "k": "partwhole",
+     "whole": "?",
+     "parts": [
+      2,
+      5
+     ],
+     "answer": 7
+    },
+    {
+     "k": "equationbalance",
+     "left": "? − 2",
+     "right": "5",
+     "show": "cubes",
+     "answer": 7
+    }
+   ],
+   "why": [
+    "The balance can take away now (18 Dec upgrade): the problem's own subtraction."
    ],
    "ctx": "]}]\"></div><h5>Teacher words</h5><p>“The box is the whole. 2 and 5 make 7.”</p></details>"
   }
@@ -32771,6 +33370,112 @@
     "The balance has no minus sign, so this set-up breaks."
    ],
    "ctx": "5><p>“Tiny has the right numbers in the wrong order. The whole comes first.”</p></details>"
+  },
+  {
+   "q": "upgrade-18dec k-subtraction-find-a-part#0",
+   "old": [
+    {
+     "k": "partwhole",
+     "whole": 5,
+     "parts": [
+      2,
+      3
+     ]
+    },
+    {
+     "k": "barmodel",
+     "mode": "partwhole",
+     "whole": 5,
+     "parts": [
+      2,
+      "?"
+     ],
+     "answer": 3
+    }
+   ],
+   "new": [
+    {
+     "k": "partwhole",
+     "whole": 5,
+     "parts": [
+      2,
+      3
+     ]
+    },
+    {
+     "k": "barmodel",
+     "mode": "partwhole",
+     "whole": 5,
+     "parts": [
+      2,
+      "?"
+     ],
+     "answer": 3
+    },
+    {
+     "k": "equationbalance",
+     "left": "2 − 5",
+     "right": "3",
+     "show": "numbers"
+    }
+   ],
+   "why": [
+    "The balance shows 2 − 5 does not work: the whole goes first."
+   ],
+   "ctx": "v><h5>Teacher words</h5><p>“We start with the whole. The whole comes first.”</p></details>"
+  },
+  {
+   "q": "upgrade-18dec k-subtraction-find-a-part#1",
+   "old": [
+    {
+     "k": "partwhole",
+     "whole": 5,
+     "parts": [
+      2,
+      3
+     ]
+    },
+    {
+     "k": "barmodel",
+     "mode": "partwhole",
+     "whole": 5,
+     "parts": [
+      2,
+      "?"
+     ],
+     "answer": 3
+    }
+   ],
+   "new": [
+    {
+     "k": "partwhole",
+     "whole": 5,
+     "parts": [
+      2,
+      3
+     ]
+    },
+    {
+     "k": "barmodel",
+     "mode": "partwhole",
+     "whole": 5,
+     "parts": [
+      2,
+      "?"
+     ],
+     "answer": 3
+    },
+    {
+     "k": "equationbalance",
+     "left": "2 − 5",
+     "right": "3",
+     "show": "numbers"
+    }
+   ],
+   "why": [
+    "The balance shows 2 − 5 does not work: the whole goes first."
+   ],
+   "ctx": "5><p>“Tiny has the right numbers in the wrong order. The whole comes first.”</p></details>"
   }
  ],
  "k-subtraction-take-away-how-many-left": [
@@ -32859,6 +33564,92 @@
     "The balance has no minus sign, so this set-up breaks."
    ],
    "ctx": "/h5><p>“We start with the whole. Tiny started with 3, so Tiny is not right.”</p></details>"
+  },
+  {
+   "q": "upgrade-18dec k-subtraction-take-away-how-many-left#0",
+   "old": [
+    {
+     "k": "partwhole",
+     "whole": 7,
+     "parts": [
+      3,
+      "?"
+     ],
+     "answer": 4
+    },
+    {
+     "k": "tenframe",
+     "count": 7
+    }
+   ],
+   "new": [
+    {
+     "k": "partwhole",
+     "whole": 7,
+     "parts": [
+      3,
+      "?"
+     ],
+     "answer": 4
+    },
+    {
+     "k": "equationbalance",
+     "left": "3 − 7",
+     "right": "4",
+     "show": "numbers"
+    },
+    {
+     "k": "tenframe",
+     "count": 7
+    }
+   ],
+   "why": [
+    "The balance shows 3 − 7 does not work: the whole goes first."
+   ],
+   "ctx": "acher words</h5><p>“Rashid started with 3. The whole, 7, goes first. False.”</p></details>"
+  },
+  {
+   "q": "upgrade-18dec k-subtraction-take-away-how-many-left#1",
+   "old": [
+    {
+     "k": "partwhole",
+     "whole": 8,
+     "parts": [
+      3,
+      "?"
+     ],
+     "answer": 5
+    },
+    {
+     "k": "tenframe",
+     "count": 8
+    }
+   ],
+   "new": [
+    {
+     "k": "partwhole",
+     "whole": 8,
+     "parts": [
+      3,
+      "?"
+     ],
+     "answer": 5
+    },
+    {
+     "k": "equationbalance",
+     "left": "3 − 8",
+     "right": "5",
+     "show": "numbers"
+    },
+    {
+     "k": "tenframe",
+     "count": 8
+    }
+   ],
+   "why": [
+    "The balance shows 3 − 8 does not work: the whole goes first."
+   ],
+   "ctx": "/h5><p>“We start with the whole. Tiny started with 3, so Tiny is not right.”</p></details>"
   }
  ],
  "k-subtraction-take-away-cross-out-how-many-left": [
@@ -32914,6 +33705,61 @@
    ],
    "why": [
     "The balance has no minus sign, so this set-up breaks."
+   ],
+   "ctx": "></div><h5>Teacher words</h5><p>“Take away means fewer. 5 are left, not 9.”</p></details>"
+  },
+  {
+   "q": "upgrade-18dec k-subtraction-take-away-cross-out-how-many-left#0",
+   "old": [
+    {
+     "k": "objects",
+     "items": [
+      {
+       "kind": "car",
+       "n": 7
+      }
+     ]
+    },
+    {
+     "k": "storymat",
+     "scene": "park",
+     "item": "car",
+     "start": 7,
+     "change": 2,
+     "action": "leave",
+     "show": "sentence",
+     "answer": 5
+    }
+   ],
+   "new": [
+    {
+     "k": "objects",
+     "items": [
+      {
+       "kind": "car",
+       "n": 7
+      }
+     ]
+    },
+    {
+     "k": "storymat",
+     "scene": "park",
+     "item": "car",
+     "start": 7,
+     "change": 2,
+     "action": "leave",
+     "show": "sentence",
+     "answer": 5
+    },
+    {
+     "k": "equationbalance",
+     "left": "7 − 2",
+     "right": "9",
+     "show": "cubes"
+    }
+   ],
+   "why": [
+    "7 take away 2 is 5, not 9: the balance tips."
    ],
    "ctx": "></div><h5>Teacher words</h5><p>“Take away means fewer. 5 are left, not 9.”</p></details>"
   }
@@ -33043,6 +33889,133 @@
    ],
    "why": [
     "The tool has no minus sign; the hidden start balances 5 + 4."
+   ],
+   "ctx": "eacher words</h5><p>“We landed on 4 after 5 jumps back, so we started on 9.”</p></details>"
+  },
+  {
+   "q": "upgrade-18dec k-subtraction-on-a-number-line#0",
+   "old": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 10,
+     "step": 1,
+     "labels": "all",
+     "marks": [
+      4,
+      {
+       "at": 9,
+       "show": "?",
+       "answer": 9
+      }
+     ],
+     "jumps": [
+      [
+       4,
+       5,
+       ""
+      ],
+      [
+       5,
+       6,
+       ""
+      ],
+      [
+       6,
+       7,
+       ""
+      ],
+      [
+       7,
+       8,
+       ""
+      ],
+      [
+       8,
+       9,
+       ""
+      ]
+     ]
+    },
+    {
+     "k": "partwhole",
+     "whole": "?",
+     "parts": [
+      5,
+      4
+     ],
+     "answer": 9
+    },
+    {
+     "k": "equationbalance",
+     "left": "?",
+     "right": "5 + 4",
+     "show": "cubes",
+     "answer": 9
+    }
+   ],
+   "new": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 10,
+     "step": 1,
+     "labels": "all",
+     "marks": [
+      4,
+      {
+       "at": 9,
+       "show": "?",
+       "answer": 9
+      }
+     ],
+     "jumps": [
+      [
+       4,
+       5,
+       ""
+      ],
+      [
+       5,
+       6,
+       ""
+      ],
+      [
+       6,
+       7,
+       ""
+      ],
+      [
+       7,
+       8,
+       ""
+      ],
+      [
+       8,
+       9,
+       ""
+      ]
+     ]
+    },
+    {
+     "k": "partwhole",
+     "whole": "?",
+     "parts": [
+      5,
+      4
+     ],
+     "answer": 9
+    },
+    {
+     "k": "equationbalance",
+     "left": "? − 5",
+     "right": "4",
+     "show": "cubes",
+     "answer": 9
+    }
+   ],
+   "why": [
+    "The balance can take away now (18 Dec upgrade): the problem's own subtraction."
    ],
    "ctx": "eacher words</h5><p>“We landed on 4 after 5 jumps back, so we started on 9.”</p></details>"
   }
@@ -33415,6 +34388,46 @@
     "The car-in-box scene gives an example answer for a drawing task."
    ],
    "ctx": " true}}\"></div><h5>Teacher words</h5><p>“Smaller than the box fits inside.”</p></details>"
+  },
+  {
+   "q": "upgrade-18dec pk-compare-capacity#7",
+   "old": [
+    {
+     "k": "jug",
+     "scale": false,
+     "jugs": [
+      0.4,
+      1
+     ]
+    }
+   ],
+   "new": [
+    {
+     "k": "pour",
+     "containers": [
+      "big cup",
+      "small cup"
+     ],
+     "levels": [
+      1,
+      0
+     ],
+     "mode": "pour",
+     "ask": "more"
+    },
+    {
+     "k": "jug",
+     "scale": false,
+     "jugs": [
+      0.4,
+      1
+     ]
+    }
+   ],
+   "why": [
+    "Big and small cups now draw at two sizes: pour the big cup into the small cup."
+   ],
+   "ctx": "<h5>Teacher words</h5><p>“The big cup holds more. The small cup holds less.”</p></details>"
   }
  ],
  "pk-compare-capacity-spring": [
@@ -34270,6 +35283,69 @@
     "Kept the scoops set-up; dropped the cup and bowl pour, as the problem names no bowl."
    ],
    "ctx": "ds</h5><p>“The cup of stones did not fill the bowl, so the bowl holds more.”</p></details>"
+  },
+  {
+   "q": "upgrade-18dec pk-explore-capacity#9",
+   "old": [
+    {
+     "k": "pour",
+     "containers": [
+      "cup",
+      "jug"
+     ],
+     "mode": "scoops",
+     "scoop": "stone",
+     "holds": [
+      2,
+      6
+     ],
+     "ask": "more"
+    },
+    {
+     "k": "cube",
+     "towers": [
+      2,
+      6
+     ]
+    },
+    {
+     "k": "compare",
+     "a": 2,
+     "b": 6
+    }
+   ],
+   "new": [
+    {
+     "k": "pour",
+     "containers": [
+      "small jug",
+      "big jug"
+     ],
+     "mode": "scoops",
+     "scoop": "stone",
+     "holds": [
+      2,
+      6
+     ],
+     "ask": "more"
+    },
+    {
+     "k": "cube",
+     "towers": [
+      2,
+      6
+     ]
+    },
+    {
+     "k": "compare",
+     "a": 2,
+     "b": 6
+    }
+   ],
+   "why": [
+    "The problem has a small jug and a big jug; they now draw at two sizes."
+   ],
+   "ctx": "<h5>Teacher words</h5><p>“More stones fit in the big jug, so it holds more.”</p></details>"
   }
  ],
  "pk-explore-own-pattern-rules": [
