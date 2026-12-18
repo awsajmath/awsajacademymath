@@ -1104,6 +1104,12 @@
    "unknown": "result",
    "band": 1,
    "q": "Ali runs 351 m. Sara runs 263 m. How far do they run altogether?"
+  },
+  "G5_Solve_problems_with_multiplication|exit|1": {
+   "type": "wp_equalgroups",
+   "unknown": "product",
+   "band": 1,
+   "q": "A machine packs 1,010 boxes in 1 day. There are 32 machines. How many boxes in 1 day?"
   }
  }
 }
