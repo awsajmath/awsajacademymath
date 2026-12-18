@@ -2826,6 +2826,29 @@
       };
     }
   };
+  // ------------------------------------------------------------------------ demo cards (demo_strands.html: the lesson's own problem)
+  // the demo's params carry the tier the lesson problem gets (coverage tier_for: the c 0 step), as the player's do
+  function at0(def, P) { return Object.assign({}, P, { tier: def.tiers(P).findIndex(function (t) { return t.c === 0; }) }); }
+  function qv5(m) { var v = {}; Object.keys(m).forEach(function (k) { v[k] = Q5(m[k]); }); return v; }
+  function lnDemo5(P, m) {
+    var spec = lnSpec5(P), val = qv5(m);
+    var lines = spec.lines.map(function (l) { return l.map(function (sg) { return sg.map(function (t) { return t === 'B' || /^[×÷+−]$/.test(t) ? t : (/^[a-j]$/.test(t) ? val[t] : qnum5(t)); }); }); });
+    return { val: val, res: qlines5(lines), shift: 0 };
+  }
+  var DEMO_LN = { grade: 'G5', tpl: 'a × b = c / e ÷ b = B / e ÷ a = B / d × b = B', cls: 'a:1:0,b:1:0,c:3:0,d:1:1,e:3:1', cons: 'a*b=c;a*10=d;b*d=e;c*10=e', lead: 'Use {a} × {b} = {c}.', blk: 'i1,i1,i3', c: 0, know: 1 };
+  D.multdiv_lines.demo = [{ label: 'G5 Reason from known facts: I know 6 × 8 = 48', params: at0(D.multdiv_lines, DEMO_LN), values: lnDemo5(DEMO_LN, { a: 6, b: 8, c: 48, d: 60, e: 480 }),
+    src: 'G5 Reason_from_known_facts wedo 1: "Use 6 × 8 = 48. | I know: 6 × 8 = 48  480 ÷ 8 =  480 ÷ 6 =  60 × 8 ="' }];
+  var DEMO_LN2 = { grade: 'G5', tpl: 'c × 10 = d / c × a = d − B = B / c × b = d + B = B', cls: 'a:1:0,b:2:0,c:3:0,d:3:1', cons: 'c*10=d;1+10=b;10-1=a', lead: 'Use {c} × 10 = {d}.', blk: 'i3,i4,i3,i4', c: 0, know: 1 };
+  D.multdiv_lines.demo.push({ label: 'G5 Reason from known facts: 48 × 9 and 48 × 11 from 48 × 10', params: at0(D.multdiv_lines, DEMO_LN2), values: lnDemo5(DEMO_LN2, { a: 9, b: 11, c: 48, d: 480 }),
+    src: 'G5 Reason_from_known_facts youdo 4: "Use 48 × 10 = 480. | I know: 48 × 10 = 480  48 × 9 = 480 − [] = []  48 × 11 = 480 + [] = []"' });
+  var DEMO_CX = { grade: 'G4', tpl: 'b ÷ 10 = a / c ÷ 100 = a / c ÷ 10 = a / d ÷ 1000 = a', cls: 'a:1:1,b:1:2,c:1:3,d:1:4', cons: 'a*10=b;a*100=c;a*1000=d;b*10=c;b*100=d;c*10=d', cxl: 'Circle all that equal {a}.', tf: 'TTFT', off: '', eq: 0, c: 0 };
+  D.multdiv_circlex.demo = [{ label: 'G4 Divide by 10, 100 and 1,000: circle all that equal 60', params: at0(D.multdiv_circlex, DEMO_CX), values: { val: qv5({ a: 60, b: 600, c: 6000, d: 60000 }) },
+    src: 'G4 Divide_by_10_100_and_1000 youdo 6: "Circle all that equal 60. | 600 ÷ 10  6,000 ÷ 100  6,000 ÷ 10  60,000 ÷ 1,000"' }];
+  D.multdiv_divcheck.demo = [{ label: 'G5 Rules of divisibility: check 702 for 3, 6 and 9', params: { grade: 'G5', form: 'check', ds: '3,6,9', c: 1, exp: 1 }, values: { ns: [702], ds: [3, 6, 9], form: 'check' },
+    src: 'G5 Rules_of_divisibility exit 1: "Check 702 for 3, 6 and 9. Explain. | ÷ 3? ÷ 6? ÷ 9?"' }];
+  var DEMO_TF = { grade: 'G3', tpl: 'b × i = c × g / e ÷ c = h ÷ c / a × j = d × f', cls: 'a:0:0,b:1:0,c:1:0,d:1:0,e:3:0,f:0:2,g:1:2,h:3:1,i:1:2,j:1:2', cons: '2*a=c;2*f=i;a*100=f;b*100=g;c*d=e;c*100=i;d*100=j;e*10=h', lead: 'Circle True or False for each one.', tf: 'TFT', off: '', c: 0 };
+  D.multdiv_tfrows.demo = [{ label: 'G3 Related facts: True or False for each one', params: at0(D.multdiv_tfrows, DEMO_TF), values: { val: qv5({ a: 4, b: 6, c: 8, d: 9, e: 72, f: 400, g: 600, h: 720, i: 800, j: 900 }) },
+    src: 'G3 Related_facts_multiplication_and_division youdo 5: "Circle True or False for each one. | 6 × 800 = 8 × 600  72 ÷ 8 = 720 ÷ 8  4 × 900 = 9 × 400"' }];
   // ======================================================================== ROUND 4 END
 
   Object.keys(D).forEach(function (k) { Regen.register(k, D[k]); });
