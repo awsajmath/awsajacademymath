@@ -331,7 +331,9 @@
         else { v.n = d; v.draw = d; }
         if (a === 'teen' && P.box && d === 11) continue;
         if (a === 'teen' && P.box === 'is10' && d === 20) continue;
+        if (a === 'color' && P.holder === 'frame10' && d >= 10) continue;   // color some: at least 1 stays white
         if (a === 'color') v.m = P.holder === 'frame10' ? 10 : Math.min(12, d + ri(r, 2, 3));
+        if (a === 'n' && P.holder === 'frame5') v.dots = ri(r, 0, 1);   // only 5 numbers: dots or counters gives a full practice page
         return v;
       }
       throw new Error('pk_draw');
@@ -341,7 +343,7 @@
       var said = P.word ? NUMW(n) : String(n), steps;
       var thingWord = function (k) { return P.obj ? (k === 1 ? String(P.obj).replace(/s$/, '') : P.obj) : 'counters'; };
       if (a === 'n') {
-        var h = P.holder || 'box', what = h === 'plate' ? 'dots' : h === 'box' ? thingWord(n) : 'counters';
+        var h = P.holder || 'box', what = h === 'plate' || (h === 'frame5' && v.dots) ? 'dots' : h === 'box' ? thingWord(n) : 'counters';
         if (n === 1) what = what.replace(/s$/, '');
         prompt = 'Draw ' + said + ' ' + what + (h === 'plate' ? ' on the plate' : h === 'frame5' ? ' on the five frame' : h === 'frame10' ? ' on the ten frame' : '') + '.' + (P.top ? ' Fill the top row first.' : '');
         txt = n + ' ' + what + ' drawn' + (h === 'frame10' && n > 5 ? ': 5 on top and ' + (n - 5) + ' below' : '');
