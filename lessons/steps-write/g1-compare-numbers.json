@@ -30,5 +30,21 @@
    "10 and 3 is 13."
   ],
   "answer": "9 + 4 = 13."
+ },
+ "pre-1": {
+  "goal": "We find: the number the arrow points to.",
+  "steps": [
+   "There are 10 intervals from 30 to 40. Each interval is 1.",
+   "Start at 30. Count on in 1s: 31, 32, ...",
+   "Stop at the arrow: 3 jumps.",
+   "So the arrow points to 33."
+  ],
+  "why": "3 jumps of 1 from 30 land on 33.",
+  "say": [
+   "Each interval is 1.",
+   "Start at 30. Count on.",
+   "The arrow points to 33."
+  ],
+  "answer": "The arrow points to 33."
  }
 }

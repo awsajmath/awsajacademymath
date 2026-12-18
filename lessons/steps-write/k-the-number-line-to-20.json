@@ -142,5 +142,189 @@
    "1 less than 13 is 12."
   ],
   "answer": "1 less than 13 is 12."
+ },
+ "ido-0": {
+  "goal": "We find: the missing numbers, and the last number.",
+  "steps": [
+   "Each mark is 1 more.",
+   "Count on from 15: 16, 17, 18, 19, 20.",
+   "So the missing numbers are 16, 17, 18, 19 and 20. The last number is 20."
+  ],
+  "why": "Each mark is 1 more than the mark before it.",
+  "say": [
+   "Each mark is 1 more.",
+   "Count on from 15.",
+   "16, 17, 18, 19 and 20."
+  ],
+  "answer": "The missing numbers are 16, 17, 18, 19 and 20. The last number is 20."
+ },
+ "wedo-0": {
+  "goal": "We find: the missing numbers, and the last number.",
+  "steps": [
+   "Each mark is 1 more.",
+   "Count on from 15: 16, 17, 18.",
+   "So the missing numbers are 16, 17 and 18. The last number is 18."
+  ],
+  "why": "Each mark is 1 more than the mark before it.",
+  "say": [
+   "Each mark is 1 more.",
+   "Count on from 15.",
+   "16, 17 and 18."
+  ],
+  "answer": "The missing numbers are 16, 17 and 18. The last number is 18."
+ },
+ "wedo-1": {
+  "goal": "We find: the missing numbers.",
+  "steps": [
+   "Each mark is 1 more.",
+   "Count on from 12: 13, 14, 15, 16, 17.",
+   "So the missing numbers are 13 and 17."
+  ],
+  "why": "Each mark is 1 more than the mark before it.",
+  "say": [
+   "Each mark is 1 more.",
+   "Count on from 12.",
+   "13 and 17."
+  ],
+  "answer": "The missing numbers are 13 and 17."
+ },
+ "wedo-3": {
+  "goal": "We find: the missing numbers.",
+  "steps": [
+   "Each mark is 1 more.",
+   "Count on from 5: 6, 7, 8, 9, 10, 11, 12.",
+   "So the missing numbers are 6, 10, 11 and 12."
+  ],
+  "why": "Each mark is 1 more than the mark before it.",
+  "say": [
+   "Each mark is 1 more.",
+   "Count on from 5.",
+   "6, 10, 11 and 12."
+  ],
+  "answer": "The missing numbers are 6, 10, 11 and 12."
+ },
+ "wedo-4": {
+  "goal": "We decide: is the start 10?",
+  "steps": [
+   "Read 12 and 13. Each mark is 1 more.",
+   "Count back from 12: 11, 10, 9.",
+   "The first mark is 9.",
+   "So circle No. The start is 9."
+  ],
+  "why": "We count back to the first mark, not guess.",
+  "say": [
+   "Count back from 12.",
+   "The start is 9.",
+   "Circle No."
+  ],
+  "answer": "Circle No. The start is 9."
+ },
+ "youdo-0": {
+  "goal": "We find: the missing numbers.",
+  "steps": [
+   "Each mark is 1 more.",
+   "Count on from 2: 3, 4, 5, 6, 7, 8, 9.",
+   "So the missing numbers are 3, 6 and 9."
+  ],
+  "why": "Each mark is 1 more than the mark before it.",
+  "say": [
+   "Each mark is 1 more.",
+   "Count on from 2.",
+   "3, 6 and 9."
+  ],
+  "answer": "The missing numbers are 3, 6 and 9."
+ },
+ "youdo-1": {
+  "goal": "We find: the missing numbers.",
+  "steps": [
+   "Each mark is 1 more.",
+   "Count on from 11: 12, 13, 14, 15, 16, 17, 18.",
+   "So the missing numbers are 12, 15 and 18."
+  ],
+  "why": "Each mark is 1 more than the mark before it.",
+  "say": [
+   "Each mark is 1 more.",
+   "Count on from 11.",
+   "12, 15 and 18."
+  ],
+  "answer": "The missing numbers are 12, 15 and 18."
+ },
+ "youdo-2": {
+  "goal": "We find: the missing numbers.",
+  "steps": [
+   "Each mark is 1 more.",
+   "Count on from 16: 17, 18, 19, 20.",
+   "So the missing numbers are 17, 18, 19 and 20."
+  ],
+  "why": "Each mark is 1 more than the mark before it.",
+  "say": [
+   "Each mark is 1 more.",
+   "Count on from 16.",
+   "17, 18, 19 and 20."
+  ],
+  "answer": "The missing numbers are 17, 18, 19 and 20."
+ },
+ "exit-0": {
+  "goal": "We find: the missing numbers.",
+  "steps": [
+   "Each mark is 1 more.",
+   "Count on from 8: 9, 10, 11, 12.",
+   "So the missing numbers are 9, 10 and 12."
+  ],
+  "why": "Each mark is 1 more than the mark before it.",
+  "say": [
+   "Each mark is 1 more.",
+   "Count on from 8.",
+   "9, 10 and 12."
+  ],
+  "answer": "The missing numbers are 9, 10 and 12.",
+  "note": "The Exit key is empty; the answer is worked out from the card picture and the guide."
+ },
+ "youdo-4": {
+  "goal": "We find: the missing numbers.",
+  "steps": [
+   "Each mark is 1 more.",
+   "Count back from 12: 11, 10.",
+   "Count on from 13: 14, 15, 16.",
+   "So the missing numbers are 10, 11, 14, 15 and 16."
+  ],
+  "why": "Each mark is 1 more than the mark before it.",
+  "say": [
+   "Each mark is 1 more.",
+   "Count on from 13.",
+   "10, 11, 14, 15 and 16."
+  ],
+  "answer": "The missing numbers are 10, 11, 14, 15 and 16."
+ },
+ "youdo-5": {
+  "goal": "We find: the number the arrow points to.",
+  "steps": [
+   "Each mark is 1 more.",
+   "Start at 10. Count on 1 for each mark: 11, 12, 13, ...",
+   "Stop at the arrow.",
+   "So the arrow points to 14."
+  ],
+  "why": "14 is 4 marks after 10.",
+  "say": [
+   "Each mark is 1 more.",
+   "Start at 10. Count on.",
+   "The arrow points to 14."
+  ],
+  "answer": "The arrow points to 14."
+ },
+ "youdo-6": {
+  "goal": "We find: the start and the end.",
+  "steps": [
+   "Read 11 and 12. Each mark is 1 more.",
+   "Count back to the start: 10, 9, 8, 7.",
+   "Count on to the end: 13, 14, 15, 16, 17.",
+   "So the start is 7. The end is 17."
+  ],
+  "why": "Each mark is 1 more, so we count back and count on.",
+  "say": [
+   "Count back to the start.",
+   "Count on to the end."
+  ],
+  "answer": "The start is 7. The end is 17."
  }
 }

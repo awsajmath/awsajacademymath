@@ -164,5 +164,192 @@
    "4 + 2 = 6."
   ],
   "answer": "4 + 2 = 6."
+ },
+ "ido-0": {
+  "goal": "We find: the number 6 on the line.",
+  "steps": [
+   "Put your finger on 0.",
+   "Touch each mark: 0, 1, 2, 3, 4, 5, 6.",
+   "So circle 6."
+  ],
+  "why": "6 is 6 marks from 0.",
+  "say": [
+   "6 is 6 marks from 0.",
+   "Circle 6."
+  ],
+  "answer": "6"
+ },
+ "ido-2": {
+  "goal": "We find: how many jumps from 8 to 5.",
+  "steps": [
+   "Put your finger on 8.",
+   "Jump and count when you land: 7, 6, 5.",
+   "So from 8 to 5 is 3 jumps."
+  ],
+  "why": "We count each landing, not the start.",
+  "say": [
+   "I count when I land.",
+   "3 jumps."
+  ],
+  "answer": "From 8 to 5 is 3 jumps."
+ },
+ "wedo-0": {
+  "goal": "We find: the number 8 on the line.",
+  "steps": [
+   "0, 1, 2, 3, 4, 5 are counted.",
+   "Put your finger on 5.",
+   "Count on: 6, 7, 8.",
+   "So circle 8."
+  ],
+  "why": "We count on from 5 to 8.",
+  "say": [
+   "Count on from 5.",
+   "Circle 8."
+  ],
+  "answer": "8"
+ },
+ "wedo-3": {
+  "goal": "We decide: does the arrow point to 5?",
+  "steps": [
+   "Put your finger on 0.",
+   "Count the marks to the arrow: 1, 2, 3, 4, 5.",
+   "So circle True."
+  ],
+  "why": "The arrow is 5 marks from 0.",
+  "say": [
+   "I count the marks.",
+   "Circle True."
+  ],
+  "answer": "True. The arrow is 5 marks from 0."
+ },
+ "youdo-0": {
+  "goal": "We find: the number 2 on the line.",
+  "steps": [
+   "Put your finger on 0.",
+   "Touch each mark: 0, 1, 2.",
+   "So circle 2."
+  ],
+  "why": "2 is 2 marks from 0.",
+  "say": [
+   "2 is 2 marks from 0.",
+   "Circle 2."
+  ],
+  "answer": "2"
+ },
+ "exit-0": {
+  "goal": "We find: the number 7 on the line.",
+  "steps": [
+   "Put your finger on 0.",
+   "Touch each mark: 0, 1, 2, 3, 4, 5, 6, 7.",
+   "So circle 7."
+  ],
+  "why": "7 is 7 marks from 0.",
+  "say": [
+   "7 is 7 marks from 0.",
+   "Circle 7."
+  ],
+  "answer": "7",
+  "note": "The Exit key is empty; the answer is worked out from the card picture and the guide."
+ },
+ "youdo-1": {
+  "goal": "We find: the number 4 on the line.",
+  "steps": [
+   "Put your finger on 0.",
+   "Touch each mark: 0, 1, 2, 3, 4.",
+   "So circle 4."
+  ],
+  "why": "4 is 4 marks from 0.",
+  "say": [
+   "4 is 4 marks from 0.",
+   "Circle 4."
+  ],
+  "answer": "4"
+ },
+ "youdo-2": {
+  "goal": "We find: the number 9 on the line.",
+  "steps": [
+   "Put your finger on 0.",
+   "Touch each mark: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9.",
+   "So circle 9."
+  ],
+  "why": "9 is 9 marks from 0.",
+  "say": [
+   "9 is 9 marks from 0.",
+   "Circle 9."
+  ],
+  "answer": "9"
+ },
+ "youdo-3": {
+  "goal": "We find: a number greater than 8.",
+  "steps": [
+   "Find 8.",
+   "Greater numbers are further along.",
+   "After 8 come 9 and 10.",
+   "So circle 9 or 10."
+  ],
+  "why": "Numbers get bigger along the line.",
+  "say": [
+   "Greater is further along.",
+   "Circle 9 or 10."
+  ],
+  "answer": "9 or 10"
+ },
+ "youdo-6": {
+  "goal": "We find: how many jumps from 1 to 5.",
+  "steps": [
+   "Put your finger on 1.",
+   "Jump and count when you land: 2, 3, 4, 5.",
+   "So from 1 to 5 is 4 jumps."
+  ],
+  "why": "We count each landing, not the start.",
+  "say": [
+   "I count when I land.",
+   "4 jumps."
+  ],
+  "answer": "From 1 to 5 is 4 jumps."
+ },
+ "youdo-7": {
+  "goal": "We find: the greatest number of 4, 9 and 6.",
+  "steps": [
+   "Find 4, 9 and 6 on the line.",
+   "9 is furthest along.",
+   "So circle 9."
+  ],
+  "why": "The number furthest along is the greatest.",
+  "say": [
+   "Greatest is furthest along.",
+   "Circle 9."
+  ],
+  "answer": "9"
+ },
+ "youdo-8": {
+  "goal": "We decide: is it 6 jumps from 8 to 2?",
+  "steps": [
+   "Put your finger on 8.",
+   "Jump and count when you land: 7, 6, 5, 4, 3, 2.",
+   "That is 6 jumps.",
+   "So circle True."
+  ],
+  "why": "We count each landing, not the start.",
+  "say": [
+   "I count when I land.",
+   "6 jumps.",
+   "Circle True."
+  ],
+  "answer": "True. From 8 to 2 is 6 jumps."
+ },
+ "exit-1": {
+  "goal": "We find: how many jumps from 3 to 6.",
+  "steps": [
+   "Put your finger on 3.",
+   "Jump and count when you land: 4, 5, 6.",
+   "So from 3 to 6 is 3 jumps."
+  ],
+  "why": "We count each landing, not the start.",
+  "say": [
+   "I count when I land.",
+   "3 jumps."
+  ],
+  "answer": "From 3 to 6 is 3 jumps."
  }
 }

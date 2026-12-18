@@ -31,5 +31,20 @@
    "10 and 5 is 15."
   ],
   "answer": "9 + 6 = 15."
+ },
+ "youdo-3": {
+  "goal": "We find: the missing numbers.",
+  "steps": [
+   "The marks go up in 10s.",
+   "Count on in 10s from 10: 20, 30, 40, 50.",
+   "So the missing numbers are 20, 40 and 50."
+  ],
+  "why": "Each mark is 10 more than the mark before it.",
+  "say": [
+   "Each interval is 10.",
+   "Count on from 10.",
+   "20, 40 and 50."
+  ],
+  "answer": "The missing numbers are 20, 40 and 50."
  }
 }

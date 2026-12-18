@@ -113,5 +113,232 @@
    "4 + 3 = 7."
   ],
   "answer": "4 + 3 = 7."
+ },
+ "ido-0": {
+  "goal": "We find: the number the arrow points to.",
+  "steps": [
+   "Each mark is 1 more.",
+   "Start at 0. Count on 1 for each mark: 1, 2, 3, ...",
+   "Stop at the arrow.",
+   "So the arrow points to 8."
+  ],
+  "why": "8 is 8 marks after 0.",
+  "say": [
+   "Each mark is 1 more.",
+   "Start at 0. Count on.",
+   "The arrow points to 8."
+  ],
+  "answer": "The arrow points to 8."
+ },
+ "ido-2": {
+  "goal": "We find: the missing numbers.",
+  "steps": [
+   "Each mark is 1 more.",
+   "Count on from 14: 15, 16, 17.",
+   "So the missing numbers are 15, 16 and 17."
+  ],
+  "why": "Each mark is 1 more than the mark before it.",
+  "say": [
+   "Each mark is 1 more.",
+   "Count on from 14.",
+   "15, 16 and 17."
+  ],
+  "answer": "The missing numbers are 15, 16 and 17."
+ },
+ "wedo-0": {
+  "goal": "We find: the number the arrow points to.",
+  "steps": [
+   "Each mark is 1.",
+   "The jumps go 1, 2, 3, 4.",
+   "Put your finger on 4. Count on: 5, 6.",
+   "So the arrow points to 6."
+  ],
+  "why": "2 more marks after 4 is 6.",
+  "say": [
+   "Each mark is 1.",
+   "Count on from 4."
+  ],
+  "answer": "The arrow points to 6."
+ },
+ "wedo-2": {
+  "goal": "We find: the number the arrow points to.",
+  "steps": [
+   "Each mark is 1 more.",
+   "Start at 10. Count on 1 for each mark: 11, 12, 13, ...",
+   "Stop at the arrow.",
+   "So the arrow points to 18."
+  ],
+  "why": "18 is 8 marks after 10.",
+  "say": [
+   "Each mark is 1 more.",
+   "Start at 10. Count on.",
+   "The arrow points to 18."
+  ],
+  "answer": "The arrow points to 18."
+ },
+ "wedo-4": {
+  "goal": "We decide: does the arrow point to 7?",
+  "steps": [
+   "Each mark is 1.",
+   "The arrow is 1 mark before 10.",
+   "1 less than 10 is 9.",
+   "So circle False. It points to 9."
+  ],
+  "why": "The arrow is 1 back from 10, so it shows 9.",
+  "say": [
+   "Each mark is 1.",
+   "1 back from 10.",
+   "Circle False."
+  ],
+  "answer": "Circle False. It points to 9."
+ },
+ "youdo-0": {
+  "goal": "We find: the number the arrow points to.",
+  "steps": [
+   "Each mark is 1 more.",
+   "Start at 0. Count on 1 for each mark: 1, 2, ...",
+   "Stop at the arrow.",
+   "So the arrow points to 3."
+  ],
+  "why": "3 is 3 marks after 0.",
+  "say": [
+   "Each mark is 1 more.",
+   "Start at 0. Count on.",
+   "The arrow points to 3."
+  ],
+  "answer": "The arrow points to 3."
+ },
+ "exit-0": {
+  "goal": "We find: how many crayons.",
+  "steps": [
+   "Touch each crayon once.",
+   "Say the numbers as you touch.",
+   "So there are 9 crayons."
+  ],
+  "why": "The last number we say is how many.",
+  "say": [
+   "Touch each one once.",
+   "The last number is how many."
+  ],
+  "answer": "9 crayons",
+  "note": "The Exit key is empty; the answer is worked out from the card picture and the guide. Card note: this is a counting card, not a number line card."
+ },
+ "youdo-1": {
+  "goal": "We find: the number the arrow points to.",
+  "steps": [
+   "Each mark is 1 more.",
+   "Start at 10. The arrow is on the next mark.",
+   "So the arrow points to 11."
+  ],
+  "why": "11 is 1 mark after 10.",
+  "say": [
+   "Each mark is 1 more.",
+   "Start at 10. Count on.",
+   "The arrow points to 11."
+  ],
+  "answer": "The arrow points to 11."
+ },
+ "youdo-2": {
+  "goal": "We find: the number the arrow points to.",
+  "steps": [
+   "Each mark is 1 more.",
+   "Start at 10. Count on 1 for each mark: 11, 12, ...",
+   "Stop at the arrow.",
+   "So the arrow points to 13."
+  ],
+  "why": "13 is 3 marks after 10.",
+  "say": [
+   "Each mark is 1 more.",
+   "Start at 10. Count on.",
+   "The arrow points to 13."
+  ],
+  "answer": "The arrow points to 13."
+ },
+ "youdo-3": {
+  "goal": "We find: the missing numbers.",
+  "steps": [
+   "Each mark is 1 more.",
+   "Count on from 2: 3, 4, 5, 6, 7, 8.",
+   "So the missing numbers are 3, 6 and 8."
+  ],
+  "why": "Each mark is 1 more than the mark before it.",
+  "say": [
+   "Each mark is 1 more.",
+   "Count on from 2.",
+   "3, 6 and 8."
+  ],
+  "answer": "The missing numbers are 3, 6 and 8."
+ },
+ "youdo-5": {
+  "goal": "We find: how many crayons.",
+  "steps": [
+   "Touch each crayon once.",
+   "Say the numbers as you touch.",
+   "So there are 8 crayons."
+  ],
+  "why": "The last number we say is how many.",
+  "say": [
+   "Touch each one once.",
+   "The last number is how many."
+  ],
+  "answer": "8 crayons"
+ },
+ "youdo-6": {
+  "goal": "We find: how many crayons.",
+  "steps": [
+   "Count the first 2 rows: 5, 10.",
+   "Count on the rest: 11, 12, 13, 14.",
+   "So there are 14 crayons."
+  ],
+  "why": "2 rows of 5 make 10, then we count on.",
+  "say": [
+   "2 rows of 5 make 10.",
+   "Then count on."
+  ],
+  "answer": "14 crayons"
+ },
+ "youdo-8": {
+  "goal": "We decide: is 13 closer to 10 or 20?",
+  "steps": [
+   "Count jumps from 13 back to 10: 3.",
+   "Count jumps from 13 on to 20: 7.",
+   "3 is less than 7.",
+   "So 13 is closer to 10."
+  ],
+  "why": "Closer means fewer jumps.",
+  "say": [
+   "Closer means fewer jumps.",
+   "3 jumps to 10."
+  ],
+  "answer": "13 is closer to 10."
+ },
+ "youdo-9": {
+  "goal": "We decide: does the arrow point to 16?",
+  "steps": [
+   "15 is the middle mark.",
+   "Count on from 15 to the arrow: 16, 17.",
+   "So circle False. It points to 17."
+  ],
+  "why": "The arrow is 2 marks after 15, so it shows 17.",
+  "say": [
+   "15 is the middle.",
+   "Count on 2.",
+   "Circle False."
+  ],
+  "answer": "Circle False. It points to 17."
+ },
+ "exit-1": {
+  "goal": "We find: 1 more and 1 less than 14.",
+  "steps": [
+   "1 jump forward from 14 is 15.",
+   "1 jump back from 14 is 13.",
+   "So 1 more is 15. 1 less is 13."
+  ],
+  "why": "Forward is 1 more. Back is 1 less.",
+  "say": [
+   "Forward is 1 more.",
+   "Back is 1 less."
+  ],
+  "answer": "1 more is 15. 1 less is 13."
  }
 }

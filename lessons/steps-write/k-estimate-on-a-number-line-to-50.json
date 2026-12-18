@@ -15,5 +15,314 @@
    "The circle is the 3rd shape."
   ],
   "answer": "The circle is the 3rd shape."
+ },
+ "pre-1": {
+  "goal": "We find: the number halfway between 0 and 10.",
+  "steps": [
+   "There are 10 jumps from 0 to 10.",
+   "Half of 10 jumps is 5 jumps.",
+   "Start at 0. Count on 5 jumps.",
+   "So halfway is 5."
+  ],
+  "why": "5 is 5 jumps from 0 and 5 jumps from 10.",
+  "say": [
+   "10 jumps in all.",
+   "Half is 5 jumps.",
+   "Halfway is 5."
+  ],
+  "answer": "Halfway is 5."
+ },
+ "ido-0": {
+  "goal": "We decide: where 24 and 29 go.",
+  "steps": [
+   "The 2 lines are the same length.",
+   "24 is like 4. 4 is a little before 5.",
+   "29 is like 9. 9 is very close to 10.",
+   "So 24 goes just left of 25. 29 goes very close to 30."
+  ],
+  "why": "20 to 30 sits just like 0 to 10.",
+  "say": [
+   "24 sits under 4.",
+   "29 sits under 9."
+  ],
+  "answer": "24 goes just left of 25. 29 goes very close to 30."
+ },
+ "ido-1": {
+  "goal": "We decide: where 32 goes.",
+  "steps": [
+   "The line goes from 30 to 40.",
+   "Halfway is 35.",
+   "32 is less than 35.",
+   "So halfway is 35. 32 goes left of halfway, near 30."
+  ],
+  "why": "Less than halfway goes left, near the start.",
+  "say": [
+   "Halfway is 35.",
+   "32 is less than 35."
+  ],
+  "answer": "Halfway is 35. 32 goes left of halfway, near 30."
+ },
+ "wedo-0": {
+  "goal": "We decide: where 47 goes on the number line.",
+  "steps": [
+   "The line goes from 40 to 50. Halfway is 45.",
+   "47 is more than 45. It goes after halfway.",
+   "47 is between 45 and 50.",
+   "So draw the arrow between 45 and 50, close to 45."
+  ],
+  "why": "47 is more than 45, so it goes after halfway.",
+  "say": [
+   "Halfway is 45.",
+   "47 is more than 45.",
+   "It goes after halfway."
+  ],
+  "answer": "Draw the arrow between 45 and 50, close to 45."
+ },
+ "wedo-1": {
+  "goal": "We decide: which arrow shows 24.",
+  "steps": [
+   "Halfway is 25.",
+   "24 is 1 less than 25.",
+   "24 is just before halfway.",
+   "So circle C."
+  ],
+  "why": "Just before halfway is a little left of the middle.",
+  "say": [
+   "Halfway is 25.",
+   "24 is just before.",
+   "Circle C."
+  ],
+  "answer": "C"
+ },
+ "wedo-2": {
+  "goal": "We find: what Mariam's number could be.",
+  "steps": [
+   "The arrow is between 40 and 45.",
+   "The numbers between are 41, 42, 43 and 44.",
+   "So it could be 43."
+  ],
+  "why": "An estimate can be more than one number.",
+  "say": [
+   "Between 40 and 45.",
+   "Pick one number."
+  ],
+  "answer": "It could be 41, 42, 43 or 44."
+ },
+ "wedo-3": {
+  "goal": "We find: a number the arrow could show.",
+  "steps": [
+   "The arrow is near 40.",
+   "It is just before 40.",
+   "So it could be 39."
+  ],
+  "why": "Just before 40 is a little less than 40.",
+  "say": [
+   "The arrow is near 40.",
+   "A little less."
+  ],
+  "answer": "It could be about 39 (38 or 39)."
+ },
+ "wedo-4": {
+  "goal": "We decide: where 28 goes.",
+  "steps": [
+   "Halfway is 25.",
+   "28 is more than 25.",
+   "More goes right.",
+   "So 28 goes right of 25."
+  ],
+  "why": "Tiny put 28 on the left, but 28 is more than 25.",
+  "say": [
+   "Halfway is 25.",
+   "28 is more.",
+   "More goes right."
+  ],
+  "answer": "28 goes right of 25."
+ },
+ "youdo-0": {
+  "goal": "We decide: where 43 goes.",
+  "steps": [
+   "Halfway is 45.",
+   "43 is less than 45.",
+   "Less goes left.",
+   "So 43 goes left of 45."
+  ],
+  "why": "Less than halfway goes left.",
+  "say": [
+   "Halfway is 45.",
+   "Less goes left."
+  ],
+  "answer": "43 goes left of 45."
+ },
+ "exit-0": {
+  "goal": "We decide: where 38 goes.",
+  "steps": [
+   "Halfway is 35.",
+   "38 is more than 35.",
+   "More goes right.",
+   "So 38 goes right of 35."
+  ],
+  "why": "More than halfway goes right.",
+  "say": [
+   "Halfway is 35.",
+   "More goes right."
+  ],
+  "answer": "38 goes right of 35.",
+  "note": "The Exit key is empty; the answer is worked out from the card picture and the guide."
+ },
+ "youdo-1": {
+  "goal": "We decide: where 23 goes.",
+  "steps": [
+   "Halfway is 25.",
+   "23 is less than 25.",
+   "Less goes left.",
+   "So 23 goes left of 25."
+  ],
+  "why": "Less than halfway goes left.",
+  "say": [
+   "Halfway is 25.",
+   "Less goes left."
+  ],
+  "answer": "23 goes left of 25."
+ },
+ "youdo-2": {
+  "goal": "We decide: where 48 goes.",
+  "steps": [
+   "Halfway is 45.",
+   "48 is more than 45.",
+   "More goes right.",
+   "So 48 goes right of 45."
+  ],
+  "why": "More than halfway goes right.",
+  "say": [
+   "Halfway is 45.",
+   "More goes right."
+  ],
+  "answer": "48 goes right of 45."
+ },
+ "youdo-3": {
+  "goal": "We find: the number halfway between 20 and 40.",
+  "steps": [
+   "Count in 10s from 20 to 40: 2 jumps.",
+   "Half of 2 jumps is 1 jump.",
+   "Start at 20. Count on 1 jump.",
+   "So halfway is 30."
+  ],
+  "why": "30 is 1 jump from 20 and 1 jump from 40.",
+  "say": [
+   "2 jumps in all.",
+   "Half is 1 jump.",
+   "Halfway is 30."
+  ],
+  "answer": "Halfway is 30."
+ },
+ "youdo-4": {
+  "goal": "We find: a number between 30 and 35.",
+  "steps": [
+   "Find 30 and 35.",
+   "Count the marks between: 31, 32, 33, 34.",
+   "So write one of them, like 32."
+  ],
+  "why": "Between means after 30 and before 35.",
+  "say": [
+   "After 30, before 35.",
+   "Pick one."
+  ],
+  "answer": "31, 32, 33 or 34."
+ },
+ "youdo-5": {
+  "goal": "We decide: where 22 and 27 go on the number line.",
+  "steps": [
+   "The line goes from 20 to 30. Halfway is 25.",
+   "22 is less than 25. It goes before halfway.",
+   "27 is more than 25. It goes after halfway.",
+   "So draw 22 before 25, 27 after 25."
+  ],
+  "why": "Numbers less than halfway go before it. Numbers more go after it.",
+  "say": [
+   "Halfway is 25.",
+   "Less goes before.",
+   "More goes after."
+  ],
+  "answer": "Draw 22 before 25, 27 after 25."
+ },
+ "youdo-6": {
+  "goal": "We find: about what numbers the arrows point to.",
+  "steps": [
+   "The line goes from 30 to 40. Halfway is 35.",
+   "First arrow: before halfway, close to 30. About 31.",
+   "Second arrow: after halfway, close to 35. About 37.",
+   "So the arrows show about 31 and 37."
+  ],
+  "why": "Halfway helps. Before halfway is the smaller half.",
+  "say": [
+   "Halfway is 35.",
+   "Before or after halfway?",
+   "About 31 and 37."
+  ],
+  "answer": "The arrows show about 31 and 37."
+ },
+ "youdo-7": {
+  "goal": "We decide: which arrow shows 46.",
+  "steps": [
+   "Halfway is 45.",
+   "46 is 1 more than 45.",
+   "46 is just past halfway.",
+   "So circle B."
+  ],
+  "why": "Just past halfway is a little right of the middle.",
+  "say": [
+   "Halfway is 45.",
+   "46 is just past.",
+   "Circle B."
+  ],
+  "answer": "B"
+ },
+ "youdo-8": {
+  "goal": "We decide: where 31 goes.",
+  "steps": [
+   "The ends are 20 and 40.",
+   "Halfway is 30.",
+   "31 is 1 more than 30.",
+   "So 31 goes just past 30."
+  ],
+  "why": "Tiny read the line as 30 to 40, but it starts at 20.",
+  "say": [
+   "Read both ends.",
+   "Halfway is 30.",
+   "31 is just past."
+  ],
+  "answer": "31 goes just past 30."
+ },
+ "youdo-9": {
+  "goal": "We find: what number each arrow could show.",
+  "steps": [
+   "The ends are 30 and 50. Halfway is 40.",
+   "A is left of halfway: about 34.",
+   "B is on halfway: 40.",
+   "C is close to 50: about 47.",
+   "So A is about 34. B is 40. C is about 47."
+  ],
+  "why": "Halfway is 40, so we compare each arrow to 40 and the ends.",
+  "say": [
+   "Halfway is 40.",
+   "The ends are 30 and 50."
+  ],
+  "answer": "A is about 34 (33, 34 or 35). B is 40. C is about 47 (46, 47 or 48)."
+ },
+ "exit-1": {
+  "goal": "We find: about what number the arrow points to.",
+  "steps": [
+   "The line goes from 40 to 50. Halfway is 45.",
+   "The arrow is before halfway.",
+   "It is between 40 and 45, close to 40.",
+   "So it is about 41."
+  ],
+  "why": "The arrow is before halfway, 45, so the number is about 41.",
+  "say": [
+   "Halfway is 45.",
+   "It is before halfway.",
+   "It is about 41."
+  ],
+  "answer": "It is about 41."
  }
 }
