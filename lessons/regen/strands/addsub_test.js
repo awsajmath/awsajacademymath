@@ -587,3 +587,208 @@ module.exports.pages.push(
   [[{ type: 'addsub_pair', params: { grade: 'G1', form: 'pm' } }, { type: 'addsub_nextten', params: { grade: 'G1', form: 'make' } }], { count: 8, level: 'mixed' }],
   [[{ type: 'addsub_units', params: { grade: 'G2', u: 'tens', op: '−' } }], { count: 8, level: 'same' }],
   [[{ type: 'addsub_greater', params: { grade: 'G4', form: 'two' } }, { type: 'addsub_adjust', params: { grade: 'G4', op: '−' } }], { count: 8, level: 'mixed' }]);
+
+// ------------------------------------------------------------ round 4 (regen-80): Tiny checks, Draw it, Circle, frames
+module.exports.names = (module.exports.names || []).concat(['Tiny']);
+const num4 = (s) => n(s);
+// one statement: true or false, worked out from its own words; the kind and size for the score
+function tinyStatement(x, prompt) {
+  let m;
+  if (/exchange/.test(prompt)) {
+    m = /^([\d,]+) (\+|−) ([\d,]+)$/.exec(x); const a = n(m[1]), b = n(m[3]);
+    return { truth: m[2] === '+' ? a % 10 + b % 10 >= 10 : a % 10 < b % 10, score: [nd(a) - 2] };
+  }
+  if ((m = /^Do they make ([\d,]+)\?/.exec(prompt))) {
+    const N = n(m[1]), s = /^([\d,]+) \+ ([\d,]+)$/.exec(x), a = n(s[1]), b = n(s[2]);
+    return { truth: a + b === N, score: [N === 10 ? 0 : N === 100 ? (a % 10 === 0 ? 1 : 2) : 3] };
+  }
+  if ((m = /^(\d+) is a part\. (\d+) is a part\. The whole is (\d+)\.$/.exec(x)) || (m = /^The whole is (\d+)\. One part is (\d+)\. The other part is (\d+)\.$/.exec(x))) {
+    const other = /^The whole/.test(x), w = other ? +m[1] : +m[1] + +m[2];
+    const truth = other ? +m[2] + +m[3] === +m[1] : +m[3] === w;
+    return { truth, score: [w <= 5 ? 0 : w <= 10 ? 1 : 2] };
+  }
+  if ((m = /^([\d,]+) = ([\d,]+) \+ ([\d,]+)$/.exec(x))) {
+    const w = n(m[1]), a = n(m[2]), b = n(m[3]), whole = Math.abs(w - a - b) <= 1 ? a + b : Math.max(w, a, b);  // a part put first: the biggest is the whole
+    return { truth: w === a + b, score: [whole <= 5 ? 0 : whole <= 10 ? 1 : whole <= 20 ? 2 : 3] };
+  }
+  if ((m = /^([\d,]+) (\+|−) ([\d,]+) = ([\d,]+) (\+|−) ([\d,]+)$/.exec(x))) {
+    const L = calc(n(m[1]), m[2], n(m[3])), R2 = calc(n(m[4]), m[5], n(m[6])), D = nd(n(m[1]));
+    const k = D >= 4 ? 4 : D === 3 ? 3 : /= 10 \+ \d+$/.test(x) && n(m[1]) < 10 ? 1 : Math.max(n(m[1]), n(m[4])) <= 20 ? 0 : 2;
+    return { truth: L === R2, score: [k] };
+  }
+  m = /^([\d,]+) (\+|−) ([\d,]+) = ([\d,]+)$/.exec(x);
+  const a = n(m[1]), b = n(m[3]), c = calc(a, m[2], b), top = Math.max(a, c);
+  return { truth: c === n(m[4]), score: [b >= 10 && top > 20 ? 9 : top <= 10 ? 0 : top <= 20 && nd(a) <= 2 && a <= 20 ? 1 : nd(a)] };
+}
+S.addsub_tiny = function (p, H) {
+  const c = p.choices, items = c.items;
+  H.ok(JSON.stringify(items) === '["True","False"]' || JSON.stringify(items) === '["Yes","No"]', 'addsub_tiny: True / False or Yes / No');
+  H.ok(/Circle True or False\.|Circle Yes or No/.test(p.prompt), 'addsub_tiny: the prompt says what to circle');
+  if (c.style === 'rows') {
+    const lines = p.frame.split('\n'), res = lines.map((x) => tinyStatement(x, p.prompt));
+    H.ok(lines.length === c.rows.length && lines.every((x, i) => x === c.rows[i].text) && new Set(lines).size === lines.length, 'addsub_tiny: one row per line, all different');
+    H.ok(res.some((x) => x.truth) && res.some((x) => !x.truth), 'addsub_tiny: right and wrong lines both appear');
+    H.ok(c.rows.every((r, i) => r.right === (res[i].truth ? 0 : 1) && (res[i].truth || r.why)), 'addsub_tiny: each wrong line names its mistake');
+    return { answer: res.map((x) => items[x.truth ? 0 : 1]), score: res.map((x) => x.score[0]).sort((a, b) => b - a) };
+  }
+  let st;
+  const sm = /^(\d+) (\w+)\. (\d+) (?:more|[\w ]+?)\. (\w+) says (?:(\d+) (?:is|are) left|now there (?:is|are) (\d+))\.$/.exec(p.story);
+  if (sm) {
+    const a = +sm[1], b = +sm[3], claim = +(sm[5] || sm[6]), take = !/\d+ more\./.test(p.story);
+    const red = H.countFill(p.picture, RED), yel = H.countFill(p.picture, YEL), xs = H.countFill(p.picture, XS);
+    H.ok(red === a && (take ? xs === b && yel === 0 : yel === b && xs === 0), 'addsub_tiny: the picture shows the story');
+    const w = take ? a : a + b;
+    st = { truth: claim === (take ? a - b : a + b), score: [w <= 5 ? 0 : w <= 10 ? 1 : 2] };
+  } else st = tinyStatement(p.frame, p.prompt);
+  const right = st.truth ? 0 : 1;
+  H.ok(c.why[1 - right] && !c.why[right], 'addsub_tiny: the wrong choice names the mistake');
+  return { right, answer: ['AB'[right]], score: st.score };
+};
+Object.assign(module.exports.params, {
+  addsub_tiny: [{ kind: 'wf', ask: 'yesno', who: 'tiny', verb: 'writes', grades: ['K', 'G1'] }, { kind: 'wf', who: 'none', grades: ['K', 'G1'] },
+    { kind: 'two', who: 'none', grades: ['G1', 'G2', 'G4'] }, { kind: 'two', op: '−', who: 'tiny', grades: ['G4'] }, { kind: 'two', op: '+', ask: 'yesno', grades: ['G4'] },
+    { kind: 'eq', lines: 2, op: '+', grades: ['G2'] }, { kind: 'eq', lines: 2, op: '−', grades: ['G2'] }, { kind: 'eq', lines: 2, grades: ['G1'] },
+    { kind: 'exch', lines: 2, op: '+', grades: ['G1'] }, { kind: 'make', lines: 4, grades: ['G2'] },
+    { kind: 'story', op: '−', who: 'tiny', grades: ['K'] }, { kind: 'story', op: '−', who: 'name', grades: ['K'] }, { kind: 'story', op: '+', who: 'tiny', ask: 'yesno', grades: ['K'] },
+    { kind: 'parts', who: 'tiny', ask: 'yesno', grades: ['K'] }, { kind: 'parts', pform: 'other', who: 'none', grades: ['K'] }]
+});
+module.exports.pages.push([[{ type: 'addsub_tiny', params: { grade: 'G1', kind: 'two', who: 'none' } }], { count: 8, level: 'mixed' }]);
+
+// the column with gaps: each row's digits and gaps by column (data-col); every fill tried, exactly one must work
+S.addsub_digits = function (p, H) {
+  const pic = p.picture, op = texts(H.part(pic, 'op'))[0], rowsD = [], slotOrder = [];
+  for (const name of ['top', 'bottom', 'res']) {
+    const g = H.part(pic, name), cells = [];
+    for (const m of g.matchAll(/<text data-col="(\d+)"[^>]*>(\d)<\/text>/g)) cells.push([+m[1], +m[2]]);
+    for (const m of g.matchAll(/<foreignObject data-slot="(\d+)" data-row="\w+" data-col="(\d+)"/g)) { cells.push([+m[2], null]); slotOrder.push(+m[1]); }
+    cells.sort((x, y) => x[0] - y[0]);
+    rowsD.push(cells.map((c) => c[1]));
+  }
+  H.ok(slotOrder.every((s, i) => s === i) && slotOrder.length === p.meta.slots && p.frame === '', 'addsub_digits: one box in each gap, in reading order');
+  const gaps = []; rowsD.forEach((row, i) => row.forEach((d, j) => { if (d === null) gaps.push([i, j]); }));
+  const cols = new Set(gaps.map(([i, j]) => rowsD[i].length - j)); H.ok(cols.size === gaps.length, 'addsub_digits: at most one gap in a column');
+  const sols = [];
+  for (let code = 0; code < 10 ** gaps.length; code++) {
+    const f = rowsD.map((r) => r.slice()); let c = code;
+    gaps.forEach(([i, j]) => { f[i][j] = c % 10; c = Math.floor(c / 10); });
+    if (f.some((r) => r.length > 1 && r[0] === 0)) continue;
+    const v = f.map((r) => +r.join(''));
+    if (calc(v[0], op, v[1]) === v[2]) sols.push({ d: gaps.map(([i, j]) => f[i][j]), v });
+  }
+  H.ok(sols.length === 1, 'addsub_digits: exactly one way to fill the gaps');
+  H.ok(p.prompt === (gaps.length === 1 ? 'Find the missing digit.' : 'Find the missing digits.') || p.prompt === 'What are the missing digits?' && gaps.length > 1, 'addsub_digits: digit or digits');
+  const v = sols[0].v;
+  return { answer: sols[0].d.map(String), score: [nd(Math.max(v[0], v[2])), exchCount(v[0], v[1], op)] };
+};
+module.exports.leak = Object.assign(module.exports.leak || {}, { addsub_digits: () => false });  // the other digits are on the page by design: the gaps hold the answer
+Object.assign(module.exports.params, { addsub_digits: [{ op: '+', miss: 2 }, { op: '−', miss: 2 }, { op: '+', miss: 1 }, { op: '−', miss: 1 }, { op: '+', miss: 3 }, { op: '−', miss: 3, lead: 'What are the missing digits?' }] });
+module.exports.pages.push([[{ type: 'addsub_digits', params: { grade: 'G2', op: '+', miss: 2 } }], { count: 6, level: 'mixed' }]);
+
+// parts and the whole: count the objects in each part (lesson objects data-obj, or counters), read numbers if shown
+function kpCount(g, H) {
+  const t = texts(g).filter((x) => /^\d+$/.test(x));
+  if (t.length) return +t[0];
+  return countRe(g, /data-obj="/g) + H.countFill(g, RED) + H.countFill(g, YEL);
+}
+S.addsub_kparts = function (p, H) {
+  const pic = p.picture, a = kpCount(H.part(pic, 'part1'), H), b = kpCount(H.part(pic, 'part2'), H), w = a + b, model = /data-part="whole"/.test(pic);
+  if (model) H.ok(!/<circle[^>]*fill="#e63946"|data-obj/.test(H.part(pic, 'whole')) && texts(H.part(pic, 'whole')).length === 0, 'addsub_kparts: the whole is empty');
+  if (p.meta.keyPicture) H.ok(H.countFill(H.part(p.meta.keyPicture, 'keywhole'), RED) === w, 'addsub_kparts: the key draws the whole');
+  let ans;
+  if (p.frame === '[] and []\nThe whole is []') ans = [a, b, w];
+  else if (p.frame === '[] is the whole. [] is a part. [] is a part.') ans = [w, a, b];
+  else { H.ok(p.frame === 'The whole is []', 'addsub_kparts: a frame for the whole'); ans = [w]; }
+  return { answer: ans.map(String), score: [w <= 3 ? 0 : w <= 5 ? 1 : w <= 8 ? 2 : 3] };
+};
+Object.assign(module.exports.params, { addsub_kparts: [{ form: 'hoops', set: 'fruit' }, { form: 'hoops', set: 'hoop', zero: 1 }, { form: 'hoops', set: 'counters' }, { form: 'rows', set: 'log' }, { form: 'rows', set: 'sky' },
+  { form: 'model', orient: 'bottom', show: 'numbers', ask: 'whole' }, { form: 'model', orient: 'side', show: 'numbers', ask: 'whole' }, { form: 'model', set: 'animals', ask: 'whole' }, { form: 'model', draw: 1, ask: 'whole' }, { form: 'model', set: 'fruit', ask: 'all' }] });
+module.exports.pages.push([[{ type: 'addsub_kparts', params: { grade: 'K', form: 'hoops', set: 'fruit' } }], { count: 6, level: 'mixed' }]);
+
+// PK: count, draw and circle how many. Counts come from the picture; the numbers the prompt gives are checked against it.
+S.addsub_pk = function (p, H) {
+  const pic = p.picture, q = p.prompt, red = H.countFill(pic, RED), yel = H.countFill(pic, YEL), xs = H.countFill(pic, XS);
+  const objs = countRe(pic, /data-obj="/g), empty = countRe(pic, /data-empty="1"/g), lab = texts(H.part(pic, 'label')).filter((x) => /^\d+$/.test(x)).map(Number);
+  H.ok(xs === 0 && !/data-key=/.test(pic), 'addsub_pk: nothing is drawn yet');
+  let m, ans, w, key = p.meta.keyPicture;
+  if ((m = /^Draw an X on (\d+) \w+\. Circle how many are left\.$/.exec(q))) { w = objs; ans = w - +m[1]; if (key) H.ok(H.countFill(key, XS) === +m[1], 'addsub_pk: the key crosses out'); }
+  else if ((m = /^Draw (\d+) more counters\. Circle how many now\.$/.exec(q))) { H.ok(yel === 0, 'addsub_pk: only the first counters'); ans = w = red + +m[1]; }
+  else if ((m = /^Start with (\d+)\. Add (\d+) more\. Circle how many now\.$/.exec(q))) { H.ok(red === +m[1] && yel === 0, 'addsub_pk: the frame shows the start'); ans = w = red + +m[2]; }
+  else if (/^Count the yellow counters\. Circle how many were added\.$/.test(q)) { ans = yel; w = red + yel; }
+  else if (/^Count the empty circles\. Circle how many were taken away\.$/.test(q)) { ans = empty; w = red + empty; }
+  else if (/^Count all the counters\. Circle how many\.$/.test(q)) { ans = w = red + yel; }
+  else if ((m = /^There (?:is|are) (\d+) \w+\. Draw more \w+ to make (\d+)\. How many\?$/.exec(q))) {
+    H.ok(objs === +m[1] && lab[0] === +m[2], 'addsub_pk: the picture shows the ones there now'); w = +m[2]; ans = w - objs;
+    if (key) H.ok(countRe(key, /data-key="1"/g) === ans, 'addsub_pk: the key draws the new ones');
+  } else if ((m = /^There (?:is|are) (\d+) \w+\. Draw (\d+) more\. How many\?$/.exec(q))) {
+    H.ok(objs === +m[1], 'addsub_pk: the picture shows the ones there now'); ans = w = objs + +m[2];
+    if (key) H.ok(countRe(key, /data-key="1"/g) === +m[2], 'addsub_pk: the key draws the new ones');
+  } else if ((m = /^First (\d+)\. Now (\d+)\. Color yellow counters to make \2\. How many\?$/.exec(q))) {
+    H.ok(red === +m[1] && yel === 0 && lab[0] === +m[2], 'addsub_pk: the frame shows the first ones'); w = +m[2]; ans = w - red;
+  } else if ((m = /^First (\d+)\. Now there (?:is|are) (\d+)\. Draw an X on the ones taken away\. How many\?$/.exec(q))) {
+    H.ok(red === +m[1] && lab[0] === +m[1], 'addsub_pk: the frame shows the first ones'); w = red; ans = w - +m[2];
+    if (key) H.ok(H.countFill(key, XS) === ans, 'addsub_pk: the key crosses out');
+  } else H.ok(false, 'addsub_pk: a known prompt');
+  H.ok(ans > 0 && w <= 10, 'addsub_pk: within 10');
+  const out = { answer: [String(ans)], score: [w <= 5 ? 0 : w <= 8 ? 1 : 2] };
+  if (p.choices) {
+    const c = p.choices;
+    H.ok(c.style === 'circle' && c.items.length === 3 && new Set(c.items).size === 3 && p.frame === '', 'addsub_pk: three different number cards');
+    H.ok(c.items.every((x, i) => i === c.items.indexOf(String(ans)) || c.why[i]), 'addsub_pk: each wrong card names its mistake');
+    out.right = c.items.indexOf(String(ans));
+  } else H.ok(p.frame === '[]', 'addsub_pk: a box for how many');
+  return out;
+};
+Object.assign(module.exports.params, { addsub_pk: [{ form: 'xleft', obj: 'fish' }, { form: 'xleft', obj: 'cookie' }, { form: 'more' }, { form: 'start' }, { form: 'added' }, { form: 'taken' }, { form: 'all' },
+  { form: 'tomake', obj: 'duck' }, { form: 'tomake', obj: 'apple' }, { form: 'objmore', obj: 'apple' }, { form: 'color' }, { form: 'xtaken' }] });
+module.exports.pages.push([[{ type: 'addsub_pk', params: { grade: 'PK', form: 'xleft', obj: 'apple' } }, { type: 'addsub_pk', params: { grade: 'PK', form: 'taken' } }], { count: 6, level: 'mixed' }]);
+
+// columns: read each small column's digits (top, bottom) and its sign; the hardest kind is the level
+const COLS_K = ['w5', 'w10', 'w20', '2d1', '10s', '2d10', '2d2', '3d1', '3d10', '3d2', '3d3', '4d', '5d'];
+function colsKind(a, op, b) {
+  if (op === '+' ? a + b <= 5 : a <= 5) return 'w5';
+  const k = calcKind(a, op, b);
+  if ((k === '2d10' || k === '2d2') && (a % 10 === 0 || b % 10 === 0)) return a % 10 === 0 && b % 10 === 0 ? '10s' : '2d10';
+  return k;
+}
+S.addsub_cols = function (p, H) {
+  const pic = p.picture, out = [], kinds = [];
+  for (let i = 0; ; i++) {
+    const g = H.part(pic, 'col' + i);
+    if (!g) break;
+    const row = (name) => +[...g.matchAll(new RegExp('<text data-row="' + name + '"[^>]*>([^<]*)</text>', 'g'))].map((m) => m[1]).join('');
+    const a = row('top'), b = row('bottom'), op = [...g.matchAll(/<text data-row="op"[^>]*>([^<]*)<\/text>/g)][0][1];
+    H.ok(new RegExp('data-slot="' + i + '"').test(g), 'addsub_cols: an answer box under each line');
+    H.ok(op === '+' || calc(a, op, b) > 0, 'addsub_cols: a real subtraction');
+    out.push(H.fmt(calc(a, op, b))); kinds.push(COLS_K.indexOf(colsKind(a, op, b)));
+  }
+  H.ok(out.length >= 1 && out.length === p.meta.slots && p.frame === '', 'addsub_cols: one slot for each column');
+  const ops = texts(pic).filter((x) => x === '+' || x === '−');
+  H.ok(p.prompt.startsWith(ops.every((o) => o === '+') ? 'Add.' : ops.every((o) => o === '−') ? 'Subtract.' : 'Add or subtract.'), 'addsub_cols: the prompt names the signs');
+  return { answer: out, score: [Math.max(...kinds)] };
+};
+module.exports.leak = Object.assign(module.exports.leak || {}, { addsub_cols: () => false });  // digits are drawn one by one; an answer can match a number in another column
+Object.assign(module.exports.params, { addsub_cols: [{ op: 'mix', cols: 2 }, { op: 'mix', cols: 3 }, { op: '+', cols: 1 }, { op: '−', cols: 1, pv: 1 }, { op: '−', cols: 2 }, { op: '+', cols: 2, pv: 1 }] });
+module.exports.pages.push([[{ type: 'addsub_cols', params: { grade: 'G1', op: 'mix', cols: 2 } }], { count: 6, level: 'mixed' }]);
+
+// function machine: the IN number (or a box), each rule, the boxes after each step, the OUT number (or a box)
+S.addsub_machine = function (p, H) {
+  const pic = p.picture, num = (g) => { const t = texts(g).filter((x) => /^[\d,]+$/.test(x)); return t.length ? n(t[0]) : null; };
+  const inV = num(H.part(pic, 'in')), outV = num(H.part(pic, 'out')), rules = [];
+  for (let i = 0; H.part(pic, 'rule' + i); i++) { const m = /^(\+|−) ([\d,]+)$/.exec(texts(H.part(pic, 'rule' + i))[0]); rules.push([m[1], n(m[2])]); }
+  H.ok((inV === null) !== (outV === null), 'addsub_machine: IN or OUT is given, not both');
+  let ans, vals;
+  if (inV === null) {
+    H.ok(rules.length === 1 && /comes out of the machine\. What number went in\?$/.test(p.prompt) && p.prompt.startsWith(H.fmt(outV)), 'addsub_machine: work back from OUT');
+    const a = calc(outV, rules[0][0] === '+' ? '−' : '+', rules[0][1]); vals = [a, outV]; ans = [H.fmt(a)];
+  } else {
+    H.ok(p.prompt.startsWith(H.fmt(inV) + ' goes into the machine.'), 'addsub_machine: the prompt names IN');
+    vals = [inV]; rules.forEach(([op, k]) => vals.push(calc(vals[vals.length - 1], op, k))); ans = vals.slice(1).map(H.fmt);
+  }
+  H.ok(countRe(pic, /data-slot="/g) === ans.length && p.meta.slots === ans.length, 'addsub_machine: a box for each answer');
+  const cross = rules.some(([op, k], i) => { const pl = k >= 100 ? 100 : k >= 10 ? 10 : 1, d = Math.floor(vals[i] / pl) % 10, m = k / pl; return op === '+' ? d + m >= 10 : d < m; });
+  const big = Math.max(...rules.map(([, k]) => k)), score = cross ? 3 : rules.length > 1 ? rules.length - 1 : big >= 100 ? 2 : big >= 10 ? 1 : 0;
+  return { answer: ans, score: [score] };
+};
+module.exports.leak = Object.assign(module.exports.leak || {}, { addsub_machine: () => false });
+Object.assign(module.exports.params, { addsub_machine: [{ form: 'out' }, { form: 'in' }, { form: 'steps' }, { form: 'out', op: '−' }, { form: 'in', op: '−' }, { form: 'steps', op: '−' }] });
+module.exports.pages.push([[{ type: 'addsub_machine', params: { grade: 'G2', form: 'out' } }, { type: 'addsub_machine', params: { grade: 'G2', form: 'in' } }], { count: 6, level: 'mixed' }]);
