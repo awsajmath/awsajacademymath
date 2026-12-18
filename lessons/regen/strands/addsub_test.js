@@ -934,3 +934,54 @@ Object.assign(module.exports.params, {
     { kind: 'eq', right: 3, grades: ['G2'] }, { kind: 'gt', grades: ['G4'] }, { kind: 'gt', op: '−', dir: 'less', grades: ['G4'] }, { kind: 'cmp', grades: ['G4'] }, { kind: 'cmp', op: '−', right: 3, grades: ['G4'] }]
 });
 module.exports.pages.push([[{ type: 'addsub_circleall', params: { grade: 'G2', kind: 'cross10', op: '+', right: 3 } }], { count: 6, level: 'mixed' }]);
+
+// ---- addsub_wp2 (two-step word problems): reads the story and the question, works both steps, fills the frame's boxes
+S.addsub_wp2 = function (p, H) {
+  const st = p.story || p.prompt.replace(/ Find the difference between the numbers\.$/, ''), q = p.prompt, f = p.frame, nums = (st.match(/\d[\d,]*/g) || []).map(n);
+  H.ok(/\?$|\.$/.test(q), 'addsub_wp2: a question');
+  let m, first, res, kids = [];
+  if ((m = /^Two numbers have a total of ([\d,]+)\. One number is ([\d,]+)\.$/.exec(st)) || (m = /^There are ([\d,]+) [a-z]+ at \w+'s [a-z ]+\. ([\d,]+) are (\w+)\. The rest are (\w+)\.$/.exec(st))) {
+    const T = n(m[1]), p1 = n(m[2]), o = T - p1; first = o; res = Math.abs(o - p1);
+    if (m[3]) H.ok(q === 'How many more ' + (o > p1 ? m[4] + ' than ' + m[3] : m[3] + ' than ' + m[4]) + ' are there?', 'addsub_wp2: asks more of the greater part');
+    kids = [o, res];
+  } else if ((m = /^(\w+) needs (\d+) \w+\. \1 has (\d+), then gets (\d+)\.$/.exec(st))) {
+    first = +m[3] + +m[4]; res = +m[2] - first; kids = /\[\] \+ \[\]/.test(f) ? [first, first, res] : [res];
+  } else if ((m = /^(\w+) has (?:QR )?([\d,]+)(?: \w+)?\. (\w+) has (?:QR )?([\d,]+) (?:(more|fewer) \w+|(more|less)) than \1\.$/.exec(st)) || (m = /^(\w+) \w+ ([\d,]+) (\w+) on Monday\. On Tuesday \1 \w+ ([\d,]+) \3 (more|fewer)\.$/.exec(st))) {
+    const a = n(m[2]), d = n(m[4]), more = (m[5] || m[6]) === 'more'; first = more ? a + d : a - d; res = a + first;
+    const lines = f.split('\n').length, boxes = (f.match(/\[\]/g) || []).length;
+    kids = boxes === 1 ? [res] : boxes === 2 ? [first, res] : [first, first, res];
+    H.ok(lines <= 2, 'addsub_wp2: two lines at most');
+  } else if ((m = /^\w+ has (\d+) red, (\d+) blue and (\d+) green \w+\.$/.exec(st)) || /fans come to match 3\.$|eggs on Wednesday\.$/.test(st)) {
+    const v = m ? [+m[1], +m[2], +m[3]] : [...st.matchAll(/([\d,]+) (?:fans|eggs) /g)].map((x) => n(x[1]));
+    H.ok(v.length === 3, 'addsub_wp2: three numbers');
+    first = v[0] + v[1]; res = first + v[2]; kids = /\n/.test(f) ? [first, first, res] : [res];
+  } else {
+    // chain: start, then a change, then another change (or two days of selling at once)
+    const S0 = nums[0], sents = st.split(/\. /).slice(1).join('. ');
+    const sign = (s) => (/ (gets|collects|bakes) /.test(s) ? 1 : / (gives away|sells|lends|spends|uses) /.test(s) ? -1 : 0);
+    if ((m = / on Monday and ([\d,]+) \w+ on Tuesday\.$/.exec(st))) {
+      const A = nums[1], B = nums[2]; H.ok(sign(sents) === -1, 'addsub_wp2: two days taken away'); first = A + B; res = S0 - first;
+      kids = /\n/.test(f) ? [first, res] : [res];
+    } else {
+      const parts = sents.split(/ Then /); H.ok(parts.length === 2, 'addsub_wp2: then ... then');
+      const A = n(parts[0].match(/\d[\d,]*/)[0]), B = n(parts[1].match(/\d[\d,]*/)[0]), s1 = sign(parts[0]), s2 = sign(parts[1]);
+      H.ok(s1 && s2, 'addsub_wp2: each change adds or takes away');
+      first = S0 + s1 * A; res = first + s2 * B;
+      if (s1 < 0 && s2 < 0 && !/money/.test(q)) H.ok(/are left\?$/.test(q), 'addsub_wp2: two take aways ask how many are left');
+      kids = /\n/.test(f) ? [first, first, res] : [res];
+    }
+  }
+  H.ok(first > 0 && res > 0, 'addsub_wp2: both steps stay positive');
+  H.ok((f.match(/\[\]/g) || []).length === kids.length, 'addsub_wp2: one box for each step answer');
+  const mx = Math.max(...nums, first, res);
+  return { answer: kids.map((x) => x.toLocaleString('en-US')), score: [mx <= 10 ? 0 : mx <= 20 ? 1 : nd(mx), mx] };
+};
+Object.assign(module.exports.params, {
+  addsub_wp2: [{ kind: 'chain', grades: ['K', 'G1', 'G2'], frame: 'none' }, { kind: 'chain', grades: ['G1'], round: 10 }, { kind: 'chain', u: 1, place: 1, grades: ['G2'] },
+    { kind: 'chain', u: 10, money: 1, grades: ['G2'] }, { kind: 'chain', u: 100, place: 1, grades: ['G2'] }, { kind: 'chain', sold: 1, place: 1, grades: ['G3', 'G4'] }, { kind: 'chain', sold: 1, frame: 'none', grades: ['G3'] },
+    { kind: 'chain', ops: '−−', grades: ['K'] }, { kind: 'three', frame: 'none', grades: ['G1', 'G2', 'G4'] }, { kind: 'three', grades: ['K'] },
+    { kind: 'cmp', op: '+', grades: ['K', 'G1', 'G3'] }, { kind: 'cmp', op: '−', grades: ['G2'] }, { kind: 'cmp', op: '+', frame: 'none', grades: ['G3'] }, { kind: 'cmp', op: '−', money: 1, frame: 'labels', grades: ['G4'] },
+    { kind: 'cmp', op: '+', days: 1, frame: 'labels', grades: ['G4'] }, { kind: 'cmp', op: '−', days: 1, frame: 'labels', grades: ['G4'] },
+    { kind: 'diff', frame: 'labels', round: 100, grades: ['G4'] }, { kind: 'diff', ctx: 'people', grades: ['G4'] }, { kind: 'need', grades: ['K', 'G1'] }]
+});
+module.exports.pages.push([[{ type: 'addsub_wp2', params: { grade: 'G2', kind: 'chain' } }, { type: 'addsub_wp2', params: { grade: 'G4', kind: 'diff', frame: 'labels' } }], { count: 6, level: 'mixed' }]);

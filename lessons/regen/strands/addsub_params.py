@@ -215,6 +215,8 @@ def wording(t, text, answer="", svg=""):
         P.update(digits_params(text, answer, svg))
     elif t == "addsub_fill":
         P.update(fill_params(text))
+    elif t == "addsub_wp2":
+        P.update(wp2_params(text, answer))
     elif t == "addsub_circleall":
         P.update(circleall_params(text, answer))
     elif t == "addsub_kparts":
@@ -566,4 +568,94 @@ def circleall_params(text, answer):
             P["short"] = 1
     else:
         P["D"] = max(firsts)
+    return P
+
+
+def wp2_params(text, answer):
+    """addsub_wp2 (round 3, regen-80): two-step word problems. The kind from the story's shape, the operations in
+    order, the lesson's working lines (frame), steps of ones/tens/hundreds (u), round numbers, money, a place, and
+    the size (k) from the largest number in the story and the answer."""
+    P = {}
+    story, _, body = text.partition(" | ")
+    body = body.strip()
+    nums = [int(x.replace(",", "")) for x in re.findall(NUM, story)]
+    s = story
+    if re.search(r"\b(?:QR|dh|riyals)\b", s):
+        P["money"] = 1
+    if re.search(r"Two numbers have a total of|The rest are|\d+ are (?:girls|boys|adults|children)\. Find how many more", s):
+        P["kind"] = "diff"
+        if not s.startswith("Two numbers"):
+            P["ctx"] = "people"
+    elif re.search(r"\bneeds \d+", s):
+        P["kind"] = "need"
+    elif re.search(r"(?:more|fewer|less)(?: \w+)? than |visit the museum|\d+ (?:\w+ )?(?:more|fewer)\.|\d+ (?:\w+ )?less\.|more than that", s) and not re.search(r"\bThen\b", s):
+        P["kind"] = "cmp"
+        P["op"] = MINUS if re.search(r"\b(?:fewer|less)\b", s) else "+"
+        if re.search(r"on Monday\. On Tuesday|Tuesday \d+ fewer|visit the museum on Monday", s):
+            P["days"] = 1
+    elif re.search(r"\d+ \w+(?: \w+)?, \d+ \w+(?: \w+)? and \d+ \w+|\d+ red \w+ and \d+ blue \w+\. Then|\d+ red and \d+ yellow|3 matches|packs \d+\. B packs", s):
+        P["kind"] = "three"
+    else:
+        P["kind"] = "chain"
+        steps = re.findall(r"(gets|buys|bakes|gives? (?:her )?\d+ more|pours in|more|eats|gives|sells|spends|lent|lost|pop|uses|reads|buys a)", s)
+        signs = []
+        for sent in re.split(r"(?<=[.?]) ", s)[1:]:
+            if re.search(r"\?|^Find|^Write|^\d\.", sent):
+                continue
+            if re.search(r"\b(?:gets|bakes|pours in|more cakes|gives her \d+ more|buys \d+ books)\b", sent):
+                signs.append("+")
+            elif re.search(r"\b(?:eats|gives|sells|spends|lent|lost|pops?|uses|reads|buys a)\b|\bin the morning\b", sent):
+                signs.append(MINUS)
+        if re.search(r" on Monday and \d+ \w+ on Tuesday| \d+ on Monday and \d+ on Tuesday", s):
+            P["sold"] = 1
+        elif re.search(r"in the morning and \d+ in the afternoon", s):
+            P["ops"] = MINUS + MINUS
+        elif len(signs) == 2:
+            P["ops"] = "".join(signs)
+        elif re.search(r"reads \d+ pages, then \d+ pages", s):
+            P["ops"] = MINUS + MINUS
+        if re.search(r"fewer \w+ \w+ than \w+ and \w+ together", s):
+            P["ops"] = "+" + MINUS
+        if re.match(r"(?:A|The) (?:shop|school|farm|library|bakery)", s):
+            P["place"] = 1
+        give = [int(x.replace(",", "")) for x in re.findall(NUM, s)]
+        if len(give) >= 3 and not P.get("sold"):
+            a, b = give[1], give[2]
+            if a <= 2 and b <= 2 and max(nums) <= 20:
+                P["small"] = 1
+            for u in (100, 10, 1):
+                if a % u == 0 and b % u == 0 and a // u <= 9 and b // u <= 9 and give[0] >= (10 if u == 1 else u) and (u == 1 or give[0] % u) and max(nums) > 20:
+                    P["u"] = u
+                    break
+    vals = [int(x.replace(",", "")) for x in re.findall(NUM, story)]
+    if vals and "u" not in P:
+        for rd in (100, 10):
+            if all(v % rd == 0 for v in vals if v > 9) and len([v for v in vals if v > 9]) >= 2 and all(v > 9 for v in vals[:2]):
+                P["round"] = rd
+                break
+    # the size: the largest number in the story or found on the way (not the final total of a "more than" story)
+    big = max(nums) if nums else 0
+    if P["kind"] == "three" and len(nums) >= 3:
+        big = max(big, nums[-3] + nums[-2] + nums[-1])
+    elif P["kind"] == "cmp" and len(nums) >= 2:
+        a, d = nums[-2], nums[-1]
+        big = max(big, a + d if P.get("op") == "+" else a)
+    elif P["kind"] == "chain" and len(nums) >= 3 and P.get("ops"):
+        v = nums[0]
+        for o, x in zip(P["ops"], nums[1:3]):
+            v = v + x if o == "+" else v - x
+            big = max(big, v)
+    P["k"] = "w10" if big <= 10 else "w20" if big <= 20 else "2d" if big <= 99 else "3d" if big <= 999 else "4d" if big <= 9999 else "5d"
+    if not body or re.fullmatch(r"(?:[a-z ]+|QR|\w+ left|in all)", body):
+        P["frame"] = "none"
+    elif re.fullmatch(r"\d+ − =", body):
+        P["frame"] = "none"
+    elif re.search(r" = [A-Za-z]| =$|^\w+: Total:$", body) and not re.search(r"\d+ [+−] \d+ =", body):
+        P["frame"] = "labels"
+    elif re.fullmatch(r"\d+ − =", body):
+        P["frame"] = "none"
+    else:
+        P["frame"] = "steps"
+    if P["kind"] == "diff":
+        P["frame"] = "labels"
     return P

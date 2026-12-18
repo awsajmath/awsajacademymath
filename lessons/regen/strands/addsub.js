@@ -2950,5 +2950,167 @@
   });
   function andList(Lr) { var w = [Lr.join(', ')]; if (Lr.length > 1) w.push(Lr.slice(0, -1).join(', ') + ' and ' + Lr[Lr.length - 1]); return w; }
 
+  // ------------------------------------------------------------ 40. two-step word problems (regen-80 round 3)
+  // The bank (types/wp.js) holds one-step stories only; these are the lessons' two-step ones, built from the same parts:
+  // P.kind chain  : S, then + or − A, then + or − B ("then ... then"; P.ops '+−', '−−' ...; P.sold: "sells A on Monday and B on Tuesday")
+  //        three  : three addends ("a red, b blue and c green")
+  //        cmp    : A has a; B has d more (P.op '+') or fewer (P.op '−') than A; B and the total (P.days: Monday and Tuesday)
+  //        diff   : a total and one part; the other part and the difference (P.ctx 'people': "the rest are boys")
+  //        need   : needs T, has a, then gets b; how many more
+  // P.frame steps | labels | none (the lesson's own working lines); P.u 1|10|100: A and B are 1-digit numbers of ones, tens
+  // or hundreds (G2 "526 + 3, then − 2"); P.round 10|100: every number is a multiple of it. Tiers are the size (k).
+  var WP2_K = { w10: [1, 9, 10], w20: [1, 19, 20], '2d': [10, 99, 99], '3d': [100, 999, 999], '4d': [1000, 9999, 9999], '5d': [10000, 99999, 999999] };
+  var WP2_ORDER = ['w10', 'w20', '2d', '3d', '4d', '5d'];
+  function wp2Tiers(P) {
+    var u = P.u || 0, ks = WP2_ORDER.filter(function (k) { return !u || WP2_K[k][0] >= u * (u === 1 ? 10 : 1); });
+    if (P.kind === 'diff') ks = ks.filter(function (k) { return k !== 'w10'; });
+    return ks.map(function (k) { return { k: k, simple: 1 }; });
+  }
+  var WP2_DEF = { K: 'w10', G1: '2d', G2: '3d', G3: '3d', G4: '4d' };
+  var WP2_ITEMS = ['stickers', 'marbles', 'pencils', 'cards', 'stamps', 'shells', 'beads'];
+  var WP2_COLOR = ['marbles', 'pencils', 'beads', 'cards'];
+  var WP2_PLACE = [['{N}\'s shop', 'pens', 'gets', 'sells', 'Sold'], ['{N}\'s library', 'books', 'gets', 'lends', 'Lent'], ['{N}\'s farm', 'eggs', 'collects', 'sells', 'Sold'], ['{N}\'s bakery', 'cakes', 'bakes', 'sells', 'Sold']];
+  function wp2Num(r, t, P, small) {
+    var b = WP2_K[t.k], lo = b[0], hi = b[1], rd = P.round && P.round <= lo ? P.round : 1;
+    if (small && lo >= 10) lo = Math.max(1, Math.round(lo / 10));
+    if (rd > 1) return ri(r, Math.max(1, Math.ceil(lo / rd)), Math.floor(hi / rd)) * rd;
+    return ri(r, lo, hi);
+  }
+  function wp2Step(r, t, P) { return P.small ? ri(r, 1, 2) : P.u ? P.u * ri(r, 1, 9) : wp2Num(r, t, P, r() < 0.3); }
+  function wp2Pick(r, t, P) {
+    var kind = P.kind || 'chain', cap = WP2_K[t.k][2], lo = WP2_K[t.k][0];
+    for (var tries = 0; tries < 4000; tries++) {
+      var v = { kind: kind, k: t.k, ctx: Math.floor(r() * 1e9) }, given, out;
+      if (kind === 'chain') {
+        var ops = P.ops || (P.sold ? MINUS + MINUS : pick(r, ['++', '+' + MINUS, MINUS + '+', MINUS + MINUS]));
+        v.S = wp2Num(r, t, P); v.A = wp2Step(r, t, P); v.B = wp2Step(r, t, P); v.o1 = ops[0]; v.o2 = ops[1];
+        v.m = calc(v.S, v.o1, v.A); v.res = calc(v.m, v.o2, v.B);
+        if (v.m < 1 || v.res < 1 || v.m > cap || v.res > cap) continue;
+        if (t.k === 'w20' && Math.max(v.S, v.m, v.res) <= 10) continue;
+        given = [v.S, v.A, v.B]; out = [v.m, v.res, v.A + v.B];
+      } else if (kind === 'three') {
+        v.a = wp2Num(r, t, P); v.b = wp2Num(r, t, P); v.c = wp2Num(r, t, P); v.m = v.a + v.b; v.res = v.m + v.c;
+        if (v.res > cap || (t.k === 'w20' && v.res <= 10)) continue;
+        given = [v.a, v.b, v.c]; out = [v.m, v.res];
+      } else if (kind === 'cmp') {
+        v.a = wp2Num(r, t, P); v.d = wp2Num(r, t, P, r() < 0.5); v.op = P.op || '+'; v.b = calc(v.a, v.op, v.d); v.res = v.a + v.b;
+        if (v.b < 1 || v.b === v.d || v.res > cap || (t.k !== 'w10' && v.b < lo)) continue;
+        given = [v.a, v.d]; out = [v.b, v.res];
+      } else if (kind === 'diff') {
+        v.T = wp2Num(r, t, P); v.p = wp2Num(r, t, P, r() < 0.5); v.o = v.T - v.p; v.res = Math.abs(v.o - v.p);
+        if (v.o < 1 || v.res < 1 || v.p * 5 < v.T && r() < 0.5) continue;
+        given = [v.T, v.p]; out = [v.o, v.res];
+      } else {
+        v.a = wp2Num(r, t, P); v.b = wp2Num(r, t, P); v.m = v.a + v.b; v.T = wp2Num(r, t, P); v.res = v.T - v.m;
+        if (v.res < 1 || v.T > cap) continue;
+        given = [v.a, v.b, v.T]; out = [v.m, v.res];
+      }
+      if (given.some(function (x, i) { return x < 2 && !(P.small && kind === 'chain' && i > 0); })) continue;
+      var all = P.small && kind === 'chain' ? [v.S, v.m, v.res] : given.concat(out);
+      if (new Set(all).size !== all.length || (P.small && [v.m, v.res].some(function (x) { return x === v.A || x === v.B; }))) continue;
+      if (t.k === 'w20' && Math.max.apply(null, all) <= 10) continue;
+      if (P.round && P.round <= lo && all.some(function (x) { return x % P.round; })) continue;
+      return v;
+    }
+    throw new Error('addsub_wp2 ' + kind + ' ' + t.k);
+  }
+  function wp2Build(v, P) {
+    var r = mulberry(v.ctx || 1), N = K.storyName(r), N2 = N, F2 = P.frame || 'steps', f = fmt, story = '', q = '', frame, ans, steps, mistake;
+    while (N2 === N) N2 = K.storyName(r);
+    var it = pick(r, WP2_ITEMS), money = !!P.money, place = P.place ? pick(r, WP2_PLACE) : null;
+    if (place) it = place[1];
+    var unit = money ? 'QR []' : '[] ' + it;
+    function q2(o) { return money ? 'QR ' + f(o) : f(o) + ' ' + it; }
+    if (v.kind === 'chain') {
+      var who = place ? place[0].replace('{N}', N) : N, he = place ? 'It' : N;
+      var verb = function (op, x) {
+        if (money) return he + (op === '+' ? ' gets QR ' + f(x) + '.' : ' spends QR ' + f(x) + '.');
+        if (place) return he + ' ' + (op === '+' ? place[2] + ' ' + f(x) + ' more ' + it : place[3] + ' ' + f(x) + ' ' + it) + '.';
+        return he + (op === '+' ? ' gets ' + f(x) + ' more ' + it : ' gives away ' + f(x) + ' ' + it) + '.';
+      };
+      story = who + ' has ' + (money ? 'QR ' + f(v.S) : f(v.S) + ' ' + it) + '. ';
+      if (P.sold) story += he + ' ' + (place ? place[3] : 'uses') + ' ' + f(v.A) + ' ' + it + ' on Monday and ' + f(v.B) + ' ' + it + ' on Tuesday.';
+      else story += verb(v.o1, v.A) + ' Then ' + verb(v.o2, v.B).replace(/^It/, 'it');
+      q = money ? 'How much money does ' + (place ? 'it' : N) + ' have now?' : v.o1 === MINUS && v.o2 === MINUS ? 'How many ' + it + ' are left?' : 'How many ' + it + ' ' + (place ? 'does it' : 'does ' + N) + ' have now?';
+      if (P.sold && F2 !== 'none') { frame = (place ? place[4] : 'Used') + ' = []\nLeft = []'; ans = [v.A + v.B, v.res]; }
+      else if (F2 === 'none') { frame = unit; ans = [v.res]; }
+      else { frame = f(v.S) + ' ' + v.o1 + ' ' + f(v.A) + ' = []\n[] ' + v.o2 + ' ' + f(v.B) + ' = []'; ans = [v.m, v.m, v.res]; }
+      steps = P.sold ? [{ text: 'Add the two days.', change: f(v.A) + ' + ' + f(v.B) + ' = ' + f(v.A + v.B), say: 'Find how many go in all.' },
+        { text: 'Subtract from the start.', change: f(v.S) + ' ' + MINUS + ' ' + f(v.A + v.B) + ' = ' + f(v.res), say: q2(v.res) + ' are left.' }]
+        : [{ text: 'Do the first change.', change: f(v.S) + ' ' + v.o1 + ' ' + f(v.A) + ' = ' + f(v.m), say: 'First ' + (v.o1 === '+' ? 'add' : 'subtract') + '.' },
+          { text: 'Then do the next change.', change: f(v.m) + ' ' + v.o2 + ' ' + f(v.B) + ' = ' + f(v.res), say: 'Then ' + (v.o2 === '+' ? 'add' : 'subtract') + '.' },
+          { text: 'Write the answer.', change: q2(v.res), say: 'The answer is ' + f(v.res) + '.' }];
+      mistake = (P.sold ? f(v.S - v.A) : f(v.m)) + ' = stopped after the first step.';
+    } else if (v.kind === 'three') {
+      if (WP2_K[v.k][0] >= 1000) { it = 'fans'; story = N + '\'s team plays 3 matches. ' + f(v.a) + ' fans come to match 1. ' + f(v.b) + ' fans come to match 2. ' + f(v.c) + ' fans come to match 3.'; q = 'How many fans come in total?'; }
+      else if (WP2_K[v.k][0] >= 100 || place) { it = 'eggs'; story = N + '\'s farm collects ' + f(v.a) + ' eggs on Monday, ' + f(v.b) + ' eggs on Tuesday and ' + f(v.c) + ' eggs on Wednesday.'; q = 'How many eggs does it collect in all?'; }
+      else { it = pick(r, WP2_COLOR); story = N + ' has ' + v.a + ' red, ' + v.b + ' blue and ' + v.c + ' green ' + it + '.'; q = 'How many ' + it + ' does ' + N + ' have in all?'; }
+      if (F2 === 'none') { frame = '[] ' + it; ans = [v.res]; } else { frame = f(v.a) + ' + ' + f(v.b) + ' = []\n[] + ' + f(v.c) + ' = []'; ans = [v.m, v.m, v.res]; }
+      steps = [{ text: 'Add the first two numbers.', change: f(v.a) + ' + ' + f(v.b) + ' = ' + f(v.m), say: 'Start with two of them.' },
+        { text: 'Add the third number.', change: f(v.m) + ' + ' + f(v.c) + ' = ' + f(v.res), say: 'Then add the last one.' },
+        { text: 'Write the total.', change: f(v.res) + ' ' + it, say: 'The total is ' + f(v.res) + '.' }];
+      mistake = f(v.m) + ' = left out the third number.';
+    } else if (v.kind === 'cmp') {
+      var more = v.op === '+', B = P.days ? 'Tuesday' : N2;
+      if (P.days) {
+        it = WP2_K[v.k][0] >= 1000 ? 'points' : pick(r, ['pages', 'laps']); var vb = it === 'pages' ? 'reads' : it === 'laps' ? 'runs' : 'scores';
+        story = N + ' ' + vb + ' ' + f(v.a) + ' ' + it + ' on Monday. On Tuesday ' + N + ' ' + vb + ' ' + f(v.d) + ' ' + it + (more ? ' more.' : ' fewer.');
+        q = 'Find the ' + it + ' ' + N + ' ' + vb + ' altogether.';
+      } else {
+        story = N + ' has ' + (money ? 'QR ' + f(v.a) : f(v.a) + ' ' + it) + '. ' + N2 + ' has ' + (money ? 'QR ' + f(v.d) + (more ? ' more' : ' less') : f(v.d) + (more ? ' more ' : ' fewer ') + it) + ' than ' + N + '.';
+        q = F2 === 'none' ? (money ? 'How much money do they have altogether?' : 'How many ' + it + ' do they have altogether?')
+          : (money ? 'How much money does ' + N2 + ' have? How much do they have altogether?' : 'How many ' + it + ' does ' + N2 + ' have? How many ' + it + ' do they have altogether?');
+      }
+      if (F2 === 'none') { frame = P.days ? '[] ' + it : unit; ans = [v.res]; }
+      else if (F2 === 'labels') { frame = B + ' = []\nAltogether = []'; ans = [v.b, v.res]; }
+      else { frame = B + ': ' + f(v.a) + ' ' + sym(v.op) + ' ' + f(v.d) + ' = []\nAltogether: ' + f(v.a) + ' + [] = []'; ans = [v.b, v.b, v.res]; }
+      steps = [{ text: 'Find ' + B + (P.days ? '\'s number.' : '\'s amount.'), change: f(v.a) + ' ' + sym(v.op) + ' ' + f(v.d) + ' = ' + f(v.b), say: (more ? 'More' : 'Fewer') + ' means ' + (more ? 'add.' : 'subtract.') },
+        { text: 'Add both amounts.', change: f(v.a) + ' + ' + f(v.b) + ' = ' + f(v.res), say: 'Altogether means add them.' }];
+      mistake = f(v.a + v.d) === f(v.res) ? f(v.b) + ' = found one amount only.' : f(v.a + v.d) + ' = added the two numbers in the story.';
+    } else if (v.kind === 'diff') {
+      var big = v.o > v.p;
+      if (P.ctx === 'people') {
+        var pr = pick(r, [['students', 'girls', 'boys', 'school'], ['people', 'adults', 'children', 'school concert'], ['children', 'boys', 'girls', 'school sports day']]);
+        story = 'There are ' + f(v.T) + ' ' + pr[0] + ' at ' + N + '\'s ' + pr[3] + '. ' + f(v.p) + ' are ' + pr[1] + '. The rest are ' + pr[2] + '.';
+        q = 'How many more ' + (big ? pr[2] + ' than ' + pr[1] : pr[1] + ' than ' + pr[2]) + ' are there?';
+        frame = pr[2].charAt(0).toUpperCase() + pr[2].slice(1) + ' = []\nMore ' + (big ? pr[2] : pr[1]) + ' = []';
+      } else {
+        story = ''; q = 'Two numbers have a total of ' + f(v.T) + '. One number is ' + f(v.p) + '. Find the difference between the numbers.'; frame = 'Other number = []\nDifference = []';
+      }
+      ans = [v.o, v.res];
+      steps = [{ text: 'Find the other part.', change: f(v.T) + ' ' + MINUS + ' ' + f(v.p) + ' = ' + f(v.o), say: 'Whole take away the part.' },
+        { text: 'Find the difference.', change: f(Math.max(v.o, v.p)) + ' ' + MINUS + ' ' + f(Math.min(v.o, v.p)) + ' = ' + f(v.res), say: 'Greater minus smaller.' }];
+      mistake = f(v.o) + ' = found the other part, not the difference.';
+    } else {
+      story = N + ' needs ' + v.T + ' ' + it + '. ' + N + ' has ' + v.a + ', then gets ' + v.b + '.';
+      q = 'How many more ' + it + ' does ' + N + ' need?';
+      frame = F2 === 'none' ? '[] more' : v.a + ' + ' + v.b + ' = []\n[] + [] = ' + v.T; ans = F2 === 'none' ? [v.res] : [v.m, v.m, v.res];
+      steps = [{ text: 'Find how many now.', change: v.a + ' + ' + v.b + ' = ' + v.m, say: N + ' has ' + v.m + ' now.' },
+        { text: 'Count on to ' + v.T + '.', change: v.m + ' + ' + v.res + ' = ' + v.T, say: v.res + ' more.' }];
+      mistake = v.m + ' = said how many ' + N + ' has, not how many more.';
+    }
+    story = story.replace(/(^|[^\d,])1 (more )?([a-z]+)s\b/g, '$11 $2$3');
+    return {
+      prompt: q, story: story, frame: frame, picture: '', ans: ans.map(function (x) { return fmt(x); }), steps: steps, mistake: mistake,
+      meta: { kind: v.kind, max: Math.max.apply(null, (story.match(/[\d,]+/g) || ['0']).map(function (x) { return +x.replace(/,/g, '') || 0; })) }
+    };
+  }
+  Regen.register('addsub_wp2', {
+    label: 'Two-step word problems (then, three numbers, more than and altogether, total and difference)', grades: ['K', 'G1', 'G2', 'G3', 'G4'],
+    defaults: {},
+    tiers: wp2Tiers,
+    defaultTier: function (P, list) {
+      var want = WP2_DEF[P.grade];
+      for (var i = 0; i < list.length; i++) if (list[i].k === want) return i;
+      return Math.min(1, list.length - 1);
+    },
+    pick: wp2Pick,
+    build: wp2Build,
+    demo: [
+      { label: 'G2, then and then', params: { grade: 'G2', kind: 'chain', ops: '+' + MINUS, u: 1, place: 1, tier: 1 }, values: { kind: 'chain', k: '3d', S: 526, A: 3, B: 2, o1: '+', o2: MINUS, m: 529, res: 527, ctx: 7 }, src: 'Grade 2 · Add and subtract 1s · You Do: "A school has 526 books. It gets 3 more books. Then 2 books are lost." (numbers exact)' },
+      { label: 'G4, more and altogether', params: { grade: 'G4', kind: 'cmp', op: '+', frame: 'labels', days: 1, tier: 2 }, values: { kind: 'cmp', k: '2d', a: 45, d: 8, op: '+', b: 53, res: 98, ctx: 3 }, src: 'Grade 4 · Multi-step problems · Exit: "Huda runs 45 laps on Monday. On Tuesday Huda runs 8 laps more." (exact numbers)' },
+      { label: 'G4, total and difference', params: { grade: 'G4', kind: 'diff', frame: 'labels', round: 100, tier: 3 }, values: { kind: 'diff', k: '4d', T: 2900, p: 800, o: 2100, res: 1300 }, src: 'Grade 4 · Multi-step problems · We Do: "Two numbers have a total of 2,900. One number is 800. Find the difference." (exact)' }]
+  });
+
   if (typeof module !== 'undefined' && module.exports) module.exports = { strand: 'addsub' };
 })(typeof window !== 'undefined' ? window : this);
