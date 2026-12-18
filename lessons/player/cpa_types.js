@@ -3,7 +3,7 @@
    steps, each with its own picture. A problem no template reads keeps the lines from its Concrete/visual card.
    Look: Tim's approved /mnt/project-files/large/L6/q/steps-make-see-write.png (given numbers in colored boxes: the first
    red, the second blue; moves in gold; the answer is never shaded).
-   Types built: make-10-to-add, number-bonds, times-table-array, count-sequence, shapes-2d, fraction-of-shape, add-sub-one-place, rounding, quick-fact, time-durations, fraction-of-set, count-money, powers-of-10, number-line-position, count-objects, factors-multiples-primes, convert-units, compare-measures, tens-ones, fraction-decimal-percent, compare-multi-digit. */
+   Types built: make-10-to-add, number-bonds, times-table-array, count-sequence, shapes-2d, fraction-of-shape, add-sub-one-place, rounding, quick-fact, time-durations, fraction-of-set, count-money, powers-of-10, number-line-position, count-objects, factors-multiples-primes, convert-units, compare-measures, tens-ones, fraction-decimal-percent, compare-multi-digit, place-value-3-4-digit. */
 (function () {
   'use strict';
   if (window.AwsajCPATypes) return;
@@ -4751,6 +4751,117 @@
     if (askFirst) make[1] = { text: `Start at the biggest place. Compare the ${useRods ? 'ten rods, then the cubes' : 'counters one place at a time'}.`, pic: mk({}) };
     if (low && useRods) make[1].text = make[1].text.replace('Compare the ten rods first.', 'Count the ten rods first.');
     return { type: 'compare-multi-digit', kind, make, see };
+  } });
+
+  /* ---------------------------------------------------------------- place-value-3-4-digit: 3- to 7-digit place value (G1-G5)
+     Kinds: compose ("4 thousands, 3 hundreds, 1 ten and 5 ones. What is the number?", "Huda has 3 tens, 8 ones and 4
+     hundreds."), expanded ("Partition 343. 343 = + +", "Write 762 in expanded form.", "738 = 700 + + 8"), standard
+     ("8,000 + 200 + 60 + 3 =", "Write the numeral for 40 + 7 + 900.") and value ("What is the 8 in 384 worth?", "Circle the
+     value of the 6 in 462.", "In 45,302, what is the 5 worth?"). Numbers from 100 to 9,999,999, whole numbers only; counts of
+     10 or more (exchanges), words, pictures with no numbers in the text, digit cards, claims and stories are left out.
+     Make it (always open): place value counters on a place value mat (one counter for each 1 of the digit), "No hundreds
+     counters: that place is empty." See it: a place value chart; compose and standard: the given counts in their columns, an
+     empty place a dashed box to write 0 in; expanded: the digits with an empty box under each digit that is not 0 for its
+     value; value: the digit's column ringed. No step or picture gives the answer. */
+  const PV_PL = { 'millions?': 6, 'hundred thousands?': 5, 'ten thousands?': 4, 'thousands?': 3, 'hundreds?': 2, 'tens?': 1, 'ones?': 0 };
+  const pvPlace = w => { for (const [re, k] of Object.entries(PV_PL)) if (new RegExp(`^${re}$`, 'i').test(w)) return k; return null; };
+  // a one-row place value chart: cells {k: digit | '' (dashed box) | null (blank)}; o.under: a dashed box under these places; o.ring
+  function pvChart(hi, cells, o) {
+    o = o || {}; const cols = []; for (let k = hi; k >= 0; k--) cols.push(k);
+    const CW = Math.min(100, Math.floor(560 / cols.length)), X0 = 20, head = 34, rh = 70, Y0 = o.ring != null ? 14 : 8, W = X0 * 2 + cols.length * CW, xk = k => X0 + (hi - k) * CW;
+    const H = Y0 + head + rh + (o.under ? 80 : 12); let s = '';
+    cols.forEach(k => { const x = xk(k), v = cells[k];
+      s += `<rect x="${x}" y="${Y0}" width="${CW}" height="${head}" fill="#F1F4F8" stroke="${INK}" stroke-width="2"/>` + txt(x + CW / 2, Y0 + head / 2 + 1, P10_HD[k], { size: 18, fill: P10_COL[k] });
+      s += `<rect x="${x}" y="${Y0 + head}" width="${CW}" height="${rh}" fill="#fff" stroke="${INK}" stroke-width="2"/>`;
+      if (v === '') s += `<rect x="${x + CW / 2 - 22}" y="${Y0 + head + 9}" width="44" height="52" rx="6" fill="#fff" stroke="${GOLD}" stroke-width="2.6" stroke-dasharray="6 4"/>`;
+      else if (v != null) s += txt(x + CW / 2, Y0 + head + rh / 2 + 2, v, { size: 38, w: 800, fill: o.col || INK });
+      if (o.under && o.under.includes(k)) { const bw = Math.min(CW - 8, 84); s += `<rect x="${x + CW / 2 - bw / 2}" y="${Y0 + head + rh + 18}" width="${bw}" height="48" rx="6" fill="#fff" stroke="${MUTE}" stroke-width="2.4" stroke-dasharray="6 4"/>`; } });
+    if (o.ring != null) s += `<rect x="${xk(o.ring) + 3}" y="${Y0 - 8}" width="${CW - 6}" height="${head + rh + 16}" rx="12" fill="none" stroke="${GOLD}" stroke-width="4.5"/>`;
+    return svg(W, H, s);
+  }
+  T.push({ id: 'place-value-3-4-digit', match(t, ctx) {
+    ctx = ctx || {};
+    const G = String(ctx.grade || (window.LESSON || {}).grade || '').toUpperCase(), quick = ctx.mode === 'quick';
+    if (!/^G[1-5]$/.test(G)) return null;
+    let w = (ctx.el ? cmdWords(ctx.el) : t) || t;
+    w = w.replace(/^[^\w★]*/, '').replace(/^(Place value|Partition(?:ing)?|Numbers?(?: to [\d,]+)?|Expanded form|Value)(?=[A-Z★])/, '').replace(/^[^\w]*(\d{1,2}\.\s+)?★*\s*/, '').replace(/\s+/g, ' ').trim();
+    if (/\d\s*\/\s*\d|\d\.\d|−|[×÷]|True|False|Yes\s*No|right\?|correct\?|Agree|Explain|cards?\b|in words|words?\b|Gattegno|number line|round|Circle all|Circle the 2|more than|less than|greater|smaller|fewer|\bQR\b|\bdh\b|riyals?|\b(cm|m|km|kg|g|mL|L)\b|points|candies|beads|dates|crayons|stickers|has \d+ place value counters|hidden|mixed up|not in a chart|Count in|flexib|new ways?|another way|Exchange|Compare the|times\b|one tenth|Which number has/i.test(w) || /flexib/.test(String((window.LESSON || {}).id || '').toLowerCase())) return null;
+    const NUM = new RegExp(CMD_NUM, 'g'), nums = s => String(s).match(NUM) || [];
+    const ok = n => !/\./.test(n) && cmdV(n) >= 100 && cmdV(n) < 10000000;
+    const dig = n => p10Dig(String(n)), hiOf = n => Math.max(...Object.keys(dig(n)).map(Number));
+    const pwN = (k, n) => P10_W[k][n === 1 ? 0 : 1];
+    const tool = 'place value counters';
+    let kind = null, items = [], ord0 = null;
+    // value of a digit
+    const vM = new RegExp(`(?:value of the|What is the|the) (\\d) (?:in |digit in )(${CMD_NUM})|What is the (\\d) worth in (${CMD_NUM})|In (${CMD_NUM}), what is the (\\d) worth`, 'i').exec(w);
+    const vList = new RegExp(`value of the (\\d)\\.\\s*((?:${CMD_NUM}:\\s*)+)$`, 'i').exec(w);
+    // compose: counts of places
+    const cnts = [...w.matchAll(/\b(\d+) (millions?|hundred thousands?|ten thousands?|thousands?|hundreds?|tens?|ones?)\b/gi)];
+    const chains = [...w.matchAll(new RegExp(`(?:${CMD_NUM})(?:\\s*\\+\\s*(?:${CMD_NUM}))+`, 'g'))].map(m => nums(m[0]));
+    const exp = new RegExp(`(?:^|\\b(?:Partition|Write)\\s+)(${CMD_NUM})(?: in expanded form)?\\.|(${CMD_NUM}) =((?:\\s*(?:${CMD_NUM})?\\s*\\+)+\\s*(?:${CMD_NUM})?)\\s*$`).exec(w);
+    if (vM || vList) {
+      kind = 'value';
+      if (vList) { const d = vList[1]; nums(vList[2]).forEach(n => items.push([d, n])); }
+      else items.push(vM[1] ? [vM[1], vM[2]] : vM[3] ? [vM[3], vM[4]] : [vM[6], vM[5]]);
+      if (items.some(([d, n]) => !ok(n) && cmdV(n) < 10) || items.some(([d, n]) => String(n).replace(/,/g, '').split(d).length !== 2)) return null;   // the digit once only
+      if (items.some(([d, n]) => cmdV(n) < 100) && !items.some(([d, n]) => cmdV(n) >= 100)) return null;   // 2-digit: tens-ones
+    } else if (cnts.length >= 2 && !chains.length) {
+      // one or more numbers made of place counts, split at "=" ("4 thousands, 2 hundreds, 7 tens, 1 one = 6 thousands, ... =")
+      const segs = w.split(/\s=\s?/).map(sg => [...sg.matchAll(/\b(\d+) (millions?|hundred thousands?|ten thousands?|thousands?|hundreds?|tens?|ones?)\b/gi)]).filter(m => m.length >= 2);
+      if (!segs.length || nums(w.replace(/\b\d+ (millions?|hundred thousands?|ten thousands?|thousands?|hundreds?|tens?|ones?)\b/gi, '')).length) return null;   // another number in the problem
+      ord0 = segs[0].map(m => pvPlace(m[2]));
+      for (const sg of segs) { const c = {}; for (const m of sg) { const k = pvPlace(m[2]), v = +m[1]; if (k == null || v > 9 || c[k] != null) return null; c[k] = v; } items.push(c); }
+      if (items.some(c => Math.max(...Object.keys(c).map(Number)) < 2)) return null;   // tens and ones only: tens-ones
+      if (!/number|What|=|is\s*\.?$|Write/i.test(w)) return null;
+      kind = 'compose';
+    } else if (exp && !/standard form|numeral for/i.test(w)) {
+      const n = exp[1] || exp[2]; if (!ok(n)) return null;
+      const given = exp[3] ? nums(exp[3]) : []; const d = dig(n);
+      if (given.some(g => { const gd = dig(g), ks = Object.keys(gd).map(Number).filter(k => gd[k]); return ks.length !== 1 || d[ks[0]] !== gd[ks[0]]; })) return null;   // a given part that is not one digit's value
+      kind = 'expanded'; items.push(n);
+    } else if (chains.length) {
+      for (const ch of chains) { const ks = [];
+        for (const p of ch) { const pd = dig(p), nz = Object.keys(pd).map(Number).filter(k => pd[k]); if (nz.length !== 1 || ks.includes(nz[0])) return null; ks.push(nz[0]); }
+        if (Math.max(...ks) < 2) return null; items.push(ch); }
+      if (nums(w).length !== items.flat().length) return null;
+      kind = 'standard';
+    }
+    if (!kind) return null;
+    const first = items[0];
+    let make = [], see = [];
+    if (kind === 'compose' || kind === 'standard') {
+      const c = {}; if (kind === 'compose') Object.assign(c, first); else first.forEach(p => { const pd = dig(p), k = +Object.keys(pd).find(q => pd[q]); c[k] = pd[k]; });
+      const hi = Math.max(...Object.keys(c).map(Number)), miss = []; for (let k = hi; k >= 0; k--) if (c[k] == null) miss.push(k);
+      const zero = []; for (let k = hi; k >= 0; k--) if (c[k] === 0) zero.push(k);
+      const cells = {}; for (let k = hi; k >= 0; k--) cells[k] = c[k] == null || c[k] === 0 ? '' : c[k];
+      const cntN = {}; for (let k = hi; k >= 0; k--) cntN[k] = c[k] || 0;
+      const order = Object.keys(c).map(Number).sort((a, b) => b - a);
+      const say = kind === 'compose' ? order.map(k => `${c[k]} ${pwN(k, c[k])}`) : first.map(p => { const pd = dig(p), k = +Object.keys(pd).find(q => pd[q]); return `${p} is ${pd[k]} ${pwN(k, pd[k])}`; });
+      const empt = miss.concat(zero).sort((a, b) => b - a), emptTxt = empt.length ? ` No ${cmdList(empt.map(k => pwN(k, 2)))}: write 0 there.` : '';
+      const mk = o => () => cmdChart([Object.keys(cntN).sort((a, b) => b - a).map(k => cntN[k]).join('')], Object.assign({ mode: 'cnt' }, o));
+      make = [{ text: kind === 'compose' ? `Put ${cmdList(say)} on a place value mat with ${tool}.` : `Make each part with ${tool}: ${cmdList(say)}.`, pic: mk({}) },
+        { text: `Count the counters in each place, from the left.${empt.length ? ` The ${cmdList(empt.map(k => pwN(k, 2)))} place${empt.length > 1 ? 's are' : ' is'} empty.` : ''}`, pic: mk({}) }];
+      see = [{ text: `${kind === 'compose' ? 'Write each count' : 'Write each digit'} in its place in a place value chart, biggest place on the left.${emptTxt}`, pic: () => pvChart(hi, cells, {}) },
+        { text: `So read the digits from the left and write the number.${hi >= 3 ? ' Put a comma after the thousands.' : ''}${items.length > 1 ? ` Do the next one the same way.` : ''}` }];
+      if (kind === 'compose' && ord0.some((k, i) => i && k > ord0[i - 1])) see[0].text = `The places are not in order. ${see[0].text}`;
+    } else if (kind === 'expanded') {
+      const n = first, d = dig(n), hi = hiOf(n), nz = Object.keys(d).map(Number).filter(k => d[k]).sort((a, b) => b - a), z = Object.keys(d).map(Number).filter(k => !d[k] && k < hi).sort((a, b) => b - a);
+      const mk = o => () => cmdChart([n], Object.assign({ mode: 'cnt', labs: [n] }, o));
+      make = [{ text: `Make ${n} with ${tool}.`, pic: mk({}) },
+        { text: `Count the counters in each place. What is each group of counters worth?${z.length ? ` There are no ${cmdList(z.map(k => pwN(k, 2)))}.` : ''}`, pic: mk({}) }];
+      see = [{ text: `Write ${n} in a place value chart. Under each digit, write what it is worth.${z.length ? ` A 0 is worth nothing: leave it out.` : ''}`, pic: () => pvChart(hi, d, { under: nz }) },
+        { text: /part-whole/i.test(w) ? 'So write the parts in the part-whole model.' : `So write ${n} = ${nz.map(() => '☐').join(' + ')}.` }];
+    } else {   // value
+      const [dg, n] = first, d = dig(n), hi = hiOf(n), k = +Object.keys(d).find(q => String(d[q]) === dg);
+      const mk = o => () => cmdChart([n], Object.assign({ mode: 'cnt', labs: [n] }, o));
+      make = [{ text: `Make ${n} with ${tool}.`, pic: mk({}) },
+        { text: `Find the ${dg} counters. Which counters are they? What are they worth together?`, pic: mk({ ring: k }) }];
+      see = [{ text: `Write ${n} in a place value chart. Ring the ${dg}. Which place is it in?`, pic: () => pvChart(hi, d, { ring: k }) },
+        { text: '' }];
+      see[1].text = `So ${/Circle|\ba\)|\bor \d/.test(w) ? 'circle' : 'write'} the value of the ${dg}.` + (items.length > 1 ? ` Do ${cmdList(items.slice(1).map(x => x[1]))} the same way.` : '');
+    }
+    if (quick) return { type: 'place-value-3-4-digit', kind, make: [], see: [see[0]] };
+    return { type: 'place-value-3-4-digit', kind, make, see };
   } });
 
   function words(el) {
