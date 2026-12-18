@@ -127,7 +127,7 @@
         var cs = 30; w = cs + 40; h = Math.max(max, 3) * cs;
         g = tower(n, x + 20, top + h, cs);
       } else {
-        var s2 = 40, c = Math.min(5, Math.max(2, max > 5 ? 5 : max)), rows = Math.max(1, Math.ceil(max / c)), pad = 12;
+        var s2 = 40, c = max <= 2 ? 2 : max <= 6 ? 2 : max <= 9 ? 3 : max <= 16 ? 4 : 5  /* squarer sets: the picture fills a card, not a thin strip */, rows = Math.max(1, Math.ceil(max / c)), pad = 12;
         w = c * s2 + 2 * pad; h = rows * s2 + 2 * pad;
         var bg = P.hw === 'plate' || P.hw === 'bowl' ? '<ellipse cx="' + r1(x + w / 2) + '" cy="' + r1(top + h / 2) + '" rx="' + r1(w / 2 + 6) + '" ry="' + r1(h / 2 + 10) + '" fill="#fff" stroke="#8a8a8a" stroke-width="3"/>'
           : '<rect x="' + x + '" y="' + top + '" width="' + w + '" height="' + h + '" rx="14" fill="#f4f8ee" stroke="#4a7a2a" stroke-width="2.5"/>';
