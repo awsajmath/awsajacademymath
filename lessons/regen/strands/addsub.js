@@ -2463,8 +2463,8 @@
     return svgWrap(12 + list.length * colW + (list.length - 1) * gap, ly + 72, body, 'calculations in columns');
   }
   Regen.register('addsub_cols', {
-    label: 'Write the answer under the line (columns)', grades: ['K', 'G1', 'G2', 'G3', 'G4'],
-    defaults: { K: { k: 'w5' }, G1: { k: '2d1' }, G2: { k: '2d2' }, G3: { k: '3d3' }, G4: { k: '5d' } },
+    label: 'Write the answer under the line (columns)', grades: ['K', 'G1', 'G2', 'G3', 'G4', 'G5'],
+    defaults: { K: { k: 'w5' }, G1: { k: '2d1' }, G2: { k: '2d2' }, G3: { k: '3d3' }, G4: { k: '5d' }, G5: { k: '5d' } },
     tiers: function () { return COLS_K.map(function (k) { return { k: k, simple: 1 }; }); },
     pick: function (r, t, P) {
       var n = Math.max(1, Math.min(3, P.cols || 2)), first = r() < 0.5 ? '+' : MINUS, list = [], seen = {};

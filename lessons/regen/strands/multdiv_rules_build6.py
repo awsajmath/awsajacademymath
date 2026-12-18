@@ -1,0 +1,57 @@
+"""Round 6 (Dec 18, night) rules of the Multiplication and Division strand, written into multdiv_rules.json.
+
+Run AFTER multdiv_rules_build5.py (it wraps what build5 wrote). Each rule goes to the front of "rules" (first match
+wins), and all their patterns go to the front of "not_yet" as a negative lookahead between (?#round6) and (?#end6), so
+the problems they take are not not-yet. Rerun after changing a pattern here: it takes out its old lookahead and rules.
+To rerun build5 (or an earlier build), run this with --strip first, then the earlier builds, then this again.
+
+    python3 lessons/regen/strands/multdiv_rules_build6.py [--strip]
+"""
+import json, re, sys
+sys.dont_write_bytecode = True
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).parent))
+import multdiv_params as MP  # noqa: E402  (MS_RX: the two-step stories the params reader knows)
+
+RULES = [
+ # ---- two-step word problems in the lesson's own frame (multdiv_multistep: form, ctx, fr and c from multdiv_params._multistep)
+ {"type": "multdiv_multistep", "grades": "G2 G3 G4 G5", "note": "round 6: two-step word problems (× then ×, × then ÷, change, two products, price of 1, empty seats, who has more, enough, packs then cost)",
+  "pattern": "^(?:" + "|".join("(?:" + rx.lstrip("^") + ")" for _, _, rx in MP.MS_RX) + r")[^|]*\|"},
+ # ---- column pictures with no numbers in the words ("Multiply. |" and the column drawn): the picture's text sets the rule
+ {"type": "multdiv_tens", "grades": "G3", "note": "round 6: a tens number times a 1-digit number in a column picture (40 × 3, Use 4 × 3 = 12)",
+  "pattern": r"^Multiply\.(?: Use \d × \d = \d+\.)? \|$", "pic": r"^H T O \d 0 \d ×$"},
+ {"type": "multdiv_column", "grades": "G4", "note": "round 6: 4-digit × 1-digit in a column picture",
+  "pattern": r"^Multiply\. \|$", "pic": r"^Th H T O \d \d \d \d \d ×$"},
+ {"type": "addsub_cols", "grades": "G5", "note": "round 6: 5-digit column addition and subtraction (G5 Add and subtract integers)",
+  "pattern": r"^(?:Add|Subtract)\. (?:Line up the columns|Exchange when (?:a column has 10 or more|the top digit is too small))\. \|$", "pic": r"^TTh Th H T O [\d ]+ [+−] [\d ]+ =$"},
+]
+
+
+def strip(s):
+    if s.startswith("(?#round6)"):
+        s = s[s.index("(?#begin6)") + len("(?#begin6)"):s.rindex("(?#end6)")]
+    return s
+
+
+def main():
+    p = Path(__file__).with_name("multdiv_rules.json")
+    d = json.loads(p.read_text())
+    d["rules"] = [r for r in d["rules"] if "round 6" not in r.get("note", "")]
+    old = strip(d["not_yet"])
+    if "--strip" in sys.argv:
+        d["not_yet"] = old
+        p.write_text(json.dumps(d, ensure_ascii=False, indent=1) + "\n")
+        print("round 6 taken out")
+        return
+    d["rules"] = RULES + d["rules"]
+    d["not_yet"] = "(?#round6)^(?!(?:" + "|".join("(?:" + r["pattern"] + ")" for r in RULES if not r.get("pic")) + "))(?:(?#begin6)" + old + "(?#end6))"
+    for r in RULES:
+        re.compile(r["pattern"])
+    re.compile(d["not_yet"])
+    p.write_text(json.dumps(d, ensure_ascii=False, indent=1) + "\n")
+    print("round 6 rules:", len(RULES))
+
+
+if __name__ == "__main__":
+    main()

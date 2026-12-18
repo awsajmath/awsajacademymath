@@ -3226,6 +3226,215 @@
     src: 'K Count_in_10s youdo 1: "How many muffins? | [] trays of 10 muffins"' }];
   // ======================================================================== ROUND 5 END
 
+  // ======================================================================== ROUND 6 (Dec 18, night)
+  // multdiv_multistep: two-step stories in the lesson's own frame (G2 to G5). params.form: mulmul (a × b, then × c), muldiv
+  // (a × b, then ÷ d), change (buy, pay with a note, find the change), sum (a × p + b × q), divmul (the price of 1, then of k),
+  // empty (rows × seats, then the empty ones), compare (who has more: circle the name), enough (is it enough: circle Yes or
+  // No), upcost (packs needed for all, then the cost). params.ctx: the lesson's story; params.fr: its frame. The tier is the
+  // size (c): 0 small facts, 1 times-table facts, 2 one 2-digit number, 3 two 2-digit or a 3-digit number, 4 bigger.
+  var MS_CS = { mulmul: [0, 1, 2, 3, 4], muldiv: [0, 1, 2, 3, 4], change: [0, 1, 2, 3, 4], sum: [1, 2, 3, 4], divmul: [1, 2, 3, 4], empty: [2, 3, 4],
+    compare: [0, 1, 2, 3], enough: [0, 1, 2], upcost: [1, 2, 3, 4] };
+  var MS_CTX = {
+    packbox: ['bottles', 'cans', 'juice boxes', 'pens'], rows: ['eggs', 'chocolates', 'cupcakes'], shelves: [['library', 'bookcases', 'bookcase', 'shelves', 'shelf', 'books'], ['school', 'cupboards', 'cupboard', 'shelves', 'shelf', 'files']],
+    tiles: [['floor', 'tiles', 'tile'], ['wall', 'tiles', 'tile'], ['garden', 'stones', 'stone']], share: ['stickers', 'cards', 'pencils', 'beads'], machines: [['toys', 'machine'], ['cups', 'machine'], ['balls', 'machine']],
+    buy: [['notebook', 'notebooks'], ['pen', 'pens'], ['ruler', 'rulers'], ['book', 'books']], school: [['printer', 'printers'], ['laptop', 'laptops'], ['desk', 'desks'], ['camera', 'cameras']],
+    raise: [['children', 'raise', 'How much do they raise altogether?'], ['classes', 'collect', 'How much do they collect altogether?']],
+    buy2: [['tickets', 'drinks'], ['books', 'pens'], ['shirts', 'caps']], balls: [['football', 'footballs'], ['chair', 'chairs'], ['tablet', 'tablets']], laptops: [['laptop', 'laptops'], ['printer', 'printers'], ['table', 'tables']],
+    car: [['car park', 'spaces', 'cars are parked', 'Find the number of empty spaces.', 'Empty spaces']], cinema: [['cinema', 'seats', 'people sit down', 'Find the number of empty seats.', 'Empty seats']],
+    packets: [['packets', 'stickers'], ['boxes', 'pens'], ['bags', 'marbles']], combos: [['bands', 'clips'], ['shirts', 'caps'], ['cones', 'flavors']],
+    pencils: [['Pencils', 'sets', 'children', 'The teacher', 'Are there enough pencils?']], juice: [['juice', 'bottle', 'liters']],
+    cakes: [['cakes', 'box']], balloons: [['Balloons', 'packs', 'pack', 'balloons']]
+  };
+  function msPick(r, form, c) {
+    var R = function (lo, hi) { return ri(r, lo, hi); }, v = null;
+    for (var i = 0; i < 500 && !v; i++) {
+      if (form === 'mulmul') {
+        var a = c === 0 ? R(2, 5) : c === 1 ? R(2, 6) : c === 2 ? R(2, 9) : c === 3 ? R(11, 30) : R(31, 60);
+        var b = c === 0 ? R(2, 5) : c === 1 ? R(2, 6) : c === 2 ? R(2, 9) : c === 3 ? R(11, 30) : R(11, 40);
+        var cc = c === 0 ? R(2, 5) : c === 1 ? R(3, 9) : c === 2 ? R(11, 30) : c === 3 ? R(11, 30) : R(11, 40);
+        if (c === 1 && Math.max(a, b, cc) < 6) continue;
+        if (a === b && b === cc) continue;
+        v = { a: a, b: b, c: cc };
+      } else if (form === 'muldiv') {
+        a = c === 0 ? R(2, 5) : c <= 3 ? R(2, 9) : R(11, 40);
+        b = c === 0 ? R(2, 5) : c === 1 ? R(2, 9) : c === 2 ? R(11, 30) : c === 3 ? 100 * R(1, 9) : R(11, 60);
+        var d = c === 0 ? R(2, 5) : R(2, 9), p = a * b;
+        if (c === 1 && Math.max(a, b, d) < 6) continue;
+        if (p % d || p / d < 2 || d === a || d === b || a === b) continue;
+        v = { a: a, b: b, d: d };
+      } else if (form === 'change') {
+        a = c === 0 ? R(2, 5) : R(2, 9);
+        var pr = c === 0 ? R(2, 5) : c === 1 ? R(6, 12) : c === 2 ? R(13, 99) : c === 3 ? R(101, 999) : R(1001, 2499);
+        var Ys = c === 0 ? [20, 50] : c === 1 ? [20, 50, 100] : c === 2 ? [100, 200, 500, 1000] : c === 3 ? [1000, 2000, 5000, 10000] : [5000, 10000, 20000, 50000];
+        var Y = Ys.filter(function (y) { return y > a * pr; })[0];
+        if (!Y || pr % 10 === 0 || a === pr) continue;
+        v = { a: a, p: pr, Y: Y };
+      } else if (form === 'sum') {
+        a = c <= 2 ? R(2, 9) : c === 3 ? R(11, 20) : R(21, 60); b = c <= 2 ? R(2, 9) : c === 3 ? R(2, 20) : R(21, 60);
+        pr = c === 1 ? R(2, 9) : R(11, 99); var q = c === 1 ? R(2, 9) : R(11, 99);
+        if (a === b || pr === q) continue;
+        v = { a: a, b: b, p: pr, q: q };
+      } else if (form === 'divmul') {
+        var n = c <= 3 ? R(2, 9) : R(11, 30), u = c === 1 ? R(2, 12) : c === 2 ? R(13, 99) : R(10, 99) * 10, k = R(2, 9);
+        if (k === n || u === n) continue;
+        v = { n: n, u: u, k: k };
+      } else if (form === 'empty') {
+        a = c === 2 ? R(11, 30) : c === 3 ? R(11, 60) : R(100, 400); b = c === 2 ? R(3, 9) : R(11, 30);
+        var tot = a * b, P = R(Math.ceil(tot / 3), tot - 5);
+        if (a === b || P % 10 === 0 && c < 4) continue;
+        if (c === 4) P = 10 * Math.floor(P / 10);
+        v = { a: a, b: b, P: P };
+      } else if (form === 'compare') {
+        var f = function () { return c === 0 ? pick(r, [2, 3, 4, 5, 10]) : R(2, 9); };
+        a = f(); b = c >= 2 ? R(11, 30) : f(); cc = f(); d = c >= 2 ? R(11, 30) : f();
+        if (c === 3) { a = R(11, 30); cc = R(11, 30); }
+        var x = a * b, y = cc * d;
+        if (a === cc || b === d || a === b && cc === d || x === y || Math.abs(x - y) > 0.3 * Math.max(x, y)) continue;
+        if (a === d && b === cc) continue;
+        if (c === 1 && Math.max(a, b, cc, d) < 6) continue;
+        v = { a: a, b: b, c: cc, d: d };
+      } else if (form === 'enough') {
+        k = c === 0 ? pick(r, [2, 5, 10]) : R(3, 9); n = c <= 1 ? R(3, 9) : R(11, 15);
+        if (c === 1 && k === 5) continue;
+        var yes = r() < 0.5, dl = R(1, 5), need = yes ? n * k - dl : n * k + dl;
+        if (n === k || need < 3) continue;
+        v = { k: k, n: n, need: need };
+      } else if (form === 'upcost') {
+        k = c <= 2 ? R(3, 9) : R(11, 25); need = c === 1 ? R(11, 60) : c === 2 ? R(61, 99) : c === 3 ? R(100, 999) : R(1000, 2999);
+        pr = c <= 2 ? R(2, 9) : R(5, 20);
+        if (need % k === 0 || need < 2 * k || pr === k) continue;
+        v = { k: k, need: need, p: pr };
+      }
+    }
+    if (!v) throw new Error('multdiv_multistep: no numbers for ' + form);
+    return v;
+  }
+  D.multdiv_multistep = {
+    label: 'Two-step word problems', grades: ['G2', 'G3', 'G4', 'G5'],
+    tiers: function (P) { return (MS_CS[P.form] || MS_CS.mulmul).map(function (c) { return { c: c, simple: 1 }; }); },
+    defaultTier: function (P) { var cs = MS_CS[P.form] || MS_CS.mulmul, i = cs.indexOf(P.c); return i >= 0 ? i : Math.floor(cs.length / 2); },
+    pick: function (r, t, P) {
+      var form = MS_CS[P.form] ? P.form : 'mulmul', v = msPick(r, form, t.c);
+      v.set = ri(r, 0, 9); v.name = storyName(r);
+      var o = K.NAMES.filter(function (x) { return x !== v.name; }); v.name2 = pick(r, o);
+      return v;
+    },
+    build: function (v, P) {
+      var form = MS_CS[P.form] ? P.form : 'mulmul', N = v.name, fr = P.fr || '', ctx = P.ctx, out;
+      var L = function (list) { return list[v.set % list.length]; };
+      if (form === 'mulmul') {
+        var a = v.a, b = v.b, c = v.c, ab = a * b, abc = ab * c, story, prompt, th, unit = '';
+        ctx = ctx || 'packbox';
+        if (ctx === 'rows') { th = L(MS_CTX.rows); story = cap4(th) + ' come in boxes of ' + a + ' rows of ' + b + '.'; prompt = 'Find the ' + th + ' in ' + c + ' boxes.'; unit = th; }
+        else if (ctx === 'shelves') { var s = L(MS_CTX.shelves); story = 'The ' + s[0] + ' has ' + a + ' ' + s[1] + '. Each ' + s[2] + ' has ' + b + ' ' + s[3] + '. Each ' + s[4] + ' has ' + c + ' ' + s[5] + '.'; prompt = 'Find the ' + s[5] + '.'; unit = s[5]; }
+        else if (ctx === 'tiles') { s = L(MS_CTX.tiles); story = 'A ' + s[0] + ' has ' + a + ' rows of ' + b + ' ' + s[1] + '. Each ' + s[2] + ' costs QR ' + c + '.'; prompt = 'Find the cost of all the ' + s[1] + '.'; unit = s[1]; }
+        else { th = L(MS_CTX.packbox); story = 'A pack has ' + a + ' ' + th + '. A box holds ' + b + ' packs. A shop orders ' + c + ' boxes.'; prompt = 'How many ' + th + '?'; unit = th; }
+        var frame, ans;
+        if (fr === 'n') { frame = a + ' × ' + b + ' = n, n = []\nn × ' + c + ' = []'; ans = [ab, abc]; }
+        else if (fr === 'two') { frame = a + ' × ' + b + ' = []\n[] × ' + c + ' = [] ' + unit; ans = [ab, ab, abc]; }
+        else if (fr === 'three') { frame = a + ' × ' + b + ' × ' + c + ' = [] ' + unit; ans = [abc]; }
+        else if (fr === 'cost') { frame = a + ' × ' + b + ' = [] ' + unit + '\n[] × ' + c + ' = QR []'; ans = [ab, ab, abc]; }
+        else { frame = ctx === 'tiles' ? 'QR []' : '[] ' + unit; ans = [abc]; }
+        out = { story: story, prompt: prompt, frame: frame, ans: ans.map(fmt),
+          steps: [{ text: 'Multiply the first two numbers.', change: a + ' × ' + b + ' = ' + fmt(ab), say: a + ' groups of ' + b + ' is ' + fmt(ab) + '.' },
+            { text: 'Multiply by the last number.', change: fmt(ab) + ' × ' + c + ' = ' + fmt(abc), say: c + ' groups of ' + fmt(ab) + ' is ' + fmt(abc) + '.' }],
+          mistake: fmt(a + b + c) + ' = added the numbers, not multiplied.', meta: { max: Math.max(a, b, c) } };
+      } else if (form === 'muldiv') {
+        a = v.a; b = v.b; var d = v.d; ab = a * b; var q = ab / d;
+        ctx = ctx || 'share';
+        if (ctx === 'machines') { s = L(MS_CTX.machines); story = a + ' machines make ' + s[0] + '. Each machine makes ' + fmt(b) + ' ' + s[0] + '. The ' + s[0] + ' are packed into ' + d + ' boxes equally.'; prompt = 'How many ' + s[0] + ' are in each box?'; th = s[0]; }
+        else { th = L(MS_CTX.share); story = a + ' packs of ' + b + ' ' + th + ' are shared between ' + d + ' people.'; prompt = 'How many ' + th + ' does each person get?'; }
+        if (fr === 'n') { frame = a + ' × ' + fmt(b) + ' = n, n = []\nn ÷ ' + d + ' = [] ' + th; ans = [ab, q]; }
+        else { frame = '[] ' + th; ans = [q]; }
+        out = { story: story, prompt: prompt, frame: frame, ans: ans.map(fmt),
+          steps: [{ text: 'Find how many in all.', change: a + ' × ' + fmt(b) + ' = ' + fmt(ab), say: a + ' groups of ' + fmt(b) + ' is ' + fmt(ab) + '.' },
+            { text: 'Share them equally.', change: fmt(ab) + ' ÷ ' + d + ' = ' + fmt(q), say: fmt(ab) + ' shared into ' + d + ' groups is ' + fmt(q) + ' each.' }],
+          mistake: fmt(ab) + ' = stopped after the first step.', meta: { max: Math.max(a, b, d) } };
+      } else if (form === 'change') {
+        a = v.a; var p = v.p, Y = v.Y, cost = a * p;
+        if (ctx === 'school') { s = L(MS_CTX.school); story = 'A school buys ' + a + ' ' + s[1] + ' at QR ' + fmt(p) + ' each. It pays with QR ' + fmt(Y) + '.'; prompt = 'Find the change.'; }
+        else { s = L(MS_CTX.buy); story = '1 ' + s[0] + ' costs QR ' + fmt(p) + '. ' + N + ' buys ' + a + ' ' + s[1] + '. ' + N + ' pays with QR ' + fmt(Y) + '.'; prompt = 'How much change does ' + N + ' get?'; }
+        out = { story: story, prompt: prompt, frame: 'QR []', ans: [fmt(Y - cost)],
+          steps: [{ text: 'Find the cost.', change: a + ' × ' + fmt(p) + ' = ' + fmt(cost), say: a + ' things at QR ' + fmt(p) + ' cost QR ' + fmt(cost) + '.' },
+            { text: 'Take the cost from the money paid.', change: fmt(Y) + ' − ' + fmt(cost) + ' = ' + fmt(Y - cost), say: 'The change is QR ' + fmt(Y - cost) + '.' }],
+          mistake: fmt(cost) + ' = gave the cost, not the change.', meta: { max: Y } };
+      } else if (form === 'sum') {
+        a = v.a; b = v.b; p = v.p; q = v.q; var s1 = a * p, s2 = b * q;
+        if (ctx === 'buy2') { s = L(MS_CTX.buy2); story = 'A class buys ' + a + ' ' + s[0] + ' at QR ' + p + ' each. Then it buys ' + b + ' ' + s[1] + ' at QR ' + q + ' each.'; prompt = 'Find how much it pays.'; }
+        else { s = L(MS_CTX.raise); story = a + ' ' + s[0] + ' ' + s[1] + ' QR ' + p + ' each. ' + b + ' ' + s[0] + ' ' + s[1] + ' QR ' + q + ' each.'; prompt = s[2]; }
+        out = { story: story, prompt: prompt, frame: 'QR []', ans: [fmt(s1 + s2)],
+          steps: [{ text: 'Work out the first part.', change: a + ' × ' + p + ' = ' + fmt(s1), say: a + ' times QR ' + p + ' is QR ' + fmt(s1) + '.' },
+            { text: 'Work out the second part.', change: b + ' × ' + q + ' = ' + fmt(s2), say: b + ' times QR ' + q + ' is QR ' + fmt(s2) + '.' },
+            { text: 'Add the two parts.', change: fmt(s1) + ' + ' + fmt(s2) + ' = ' + fmt(s1 + s2), say: 'Altogether it is QR ' + fmt(s1 + s2) + '.' }],
+          mistake: fmt(s1) + ' = forgot the second part.', meta: { max: Math.max(a, b, p, q) } };
+      } else if (form === 'divmul') {
+        var n = v.n, u = v.u, k = v.k, T = n * u;
+        if (ctx === 'laptops') {
+          s = L(MS_CTX.laptops); story = 'A school pays QR ' + fmt(T) + ' for ' + n + ' ' + s[1] + '. Each ' + s[0] + ' costs the same.'; prompt = 'Find the cost of 1 ' + s[0] + '. Then find the cost of ' + k + ' ' + s[1] + '.';
+          frame = '1 ' + s[0] + ': QR []\n' + k + ' ' + s[1] + ': QR []'; ans = [u, u * k];
+        } else {
+          s = L(MS_CTX.balls); story = 'A school pays QR ' + fmt(T) + ' for ' + n + ' ' + s[1] + '. It buys ' + k + ' more ' + s[1] + ' at the same price.'; prompt = 'How much do the ' + k + ' ' + s[1] + ' cost?';
+          frame = 'QR ' + fmt(T) + ' ÷ ' + n + ' = QR []\nQR [] × ' + k + ' = QR []'; ans = [u, u, u * k];
+        }
+        out = { story: story, prompt: prompt, frame: frame, ans: ans.map(fmt),
+          steps: [{ text: 'Find the cost of 1.', change: fmt(T) + ' ÷ ' + n + ' = ' + fmt(u), say: 'Share QR ' + fmt(T) + ' into ' + n + ' equal parts.' },
+            { text: 'Multiply by ' + k + '.', change: fmt(u) + ' × ' + k + ' = ' + fmt(u * k), say: k + ' of them cost QR ' + fmt(u * k) + '.' }],
+          mistake: fmt(u) + ' = gave the cost of 1 only.', meta: { max: T } };
+      } else if (form === 'empty') {
+        a = v.a; b = v.b; var Pk = v.P, tt = a * b;
+        s = ctx === 'cinema' ? MS_CTX.cinema[0] : MS_CTX.car[0];
+        story = 'A ' + s[0] + ' has ' + a + ' rows of ' + b + ' ' + s[1] + '. ' + fmt(Pk) + ' ' + s[2] + '.';
+        out = { story: story, prompt: s[3], frame: a + ' × ' + b + ' = []\n' + s[4] + ': []', ans: [fmt(tt), fmt(tt - Pk)],
+          steps: [{ text: 'Find all the ' + s[1] + '.', change: a + ' × ' + b + ' = ' + fmt(tt), say: a + ' rows of ' + b + ' is ' + fmt(tt) + '.' },
+            { text: 'Take away the full ones.', change: fmt(tt) + ' − ' + fmt(Pk) + ' = ' + fmt(tt - Pk), say: fmt(tt - Pk) + ' ' + s[1] + ' are empty.' }],
+          mistake: fmt(tt) + ' = stopped after the first step.', meta: { max: tt } };
+      } else if (form === 'compare') {
+        a = v.a; b = v.b; c = v.c; d = v.d;
+        var X = N, Yn = v.name2, x = a * b, y = c * d, win = x > y ? 0 : 1;
+        if (ctx === 'combos') {
+          s = L(MS_CTX.combos); story = X + ': ' + a + ' ' + s[0] + ', ' + b + ' ' + s[1] + '. ' + Yn + ': ' + c + ' ' + s[0] + ', ' + d + ' ' + s[1] + '.'; prompt = 'Who has more combinations? Circle.';
+        } else {
+          s = L(MS_CTX.packets); story = X + ' has ' + a + ' ' + s[0] + ' of ' + b + ' ' + s[1] + '. ' + Yn + ' has ' + c + ' ' + s[0] + ' of ' + d + ' ' + s[1] + '.'; prompt = 'Who has more? Circle.';
+        }
+        var who = [X, Yn];
+        out = { story: story, prompt: prompt, frame: X + ': ' + a + ' × ' + b + '\n' + Yn + ': ' + c + ' × ' + d, ans: [who[win]],
+          choices: { style: 'circle', items: who.slice(), right: win, why: win ? [X + ' has ' + x + ', less than ' + y, ''] : ['', Yn + ' has ' + y + ', less than ' + x] },
+          steps: [{ text: 'Multiply for ' + X + '.', change: a + ' × ' + b + ' = ' + x, say: X + ' has ' + x + '.' },
+            { text: 'Multiply for ' + Yn + '.', change: c + ' × ' + d + ' = ' + y, say: Yn + ' has ' + y + '.' },
+            { text: 'Compare. Circle the name.', change: Math.max(x, y) + ' > ' + Math.min(x, y) + ', so ' + who[win], say: who[win] + ' has more.' }],
+          mistake: 'Looking at one number only, not the product.', meta: { max: Math.max(a, b, c, d) } };
+      } else if (form === 'enough') {
+        k = v.k; n = v.n; var need = v.need, have = n * k, ok = have >= need;
+        if (ctx === 'juice') {
+          story = 'A bottle holds ' + k + ' liters of juice. ' + N + ' needs ' + need + ' liters. ' + N + ' has ' + n + ' bottles.'; prompt = 'Is that enough? Circle Yes or No.';
+        } else {
+          story = 'Pencils come in sets of ' + k + '. There are ' + need + ' children. The teacher has ' + n + ' sets.'; prompt = 'Are there enough pencils? Circle Yes or No.';
+        }
+        out = { story: story, prompt: prompt, frame: n + ' × ' + k, ans: [ok ? 'Yes' : 'No'],
+          choices: { style: 'circle', items: YN4.slice(), right: ok ? 0 : 1, why: ok ? ['', fmt(have) + ' is more than ' + need] : [fmt(have) + ' is less than ' + need, ''] },
+          steps: [{ text: 'Find how many there are.', change: n + ' × ' + k + ' = ' + have, say: n + ' groups of ' + k + ' is ' + have + '.' },
+            { text: 'Compare with ' + need + '.', change: have + (ok ? ' > ' : ' < ') + need + ', so ' + (ok ? 'Yes' : 'No'), say: ok ? 'That is enough.' : 'That is not enough.' }],
+          mistake: 'Comparing ' + n + ' with ' + need + ', not ' + have + '.', meta: { max: need } };
+      } else {
+        k = v.k; need = v.need; p = v.p; q = Math.floor(need / k); var rem = need % k, bx = q + 1;
+        if (ctx === 'balloons') {
+          story = 'Balloons come in packs of ' + k + '. 1 pack costs QR ' + p + '. ' + N + ' needs ' + fmt(need) + ' balloons.'; frame = 'QR []'; ans = [bx * p];
+        } else {
+          story = 'A box of ' + k + ' cakes costs QR ' + p + '. ' + N + ' needs ' + fmt(need) + ' cakes.'; frame = fmt(need) + ' ÷ ' + k + ' = [] r []\nBoxes: []\nCost: QR []'; ans = [q, rem, bx, bx * p];
+        }
+        out = { story: story, prompt: 'How much does ' + N + ' pay?', frame: frame, ans: ans.map(fmt),
+          steps: [{ text: 'Divide to find the packs.', change: fmt(need) + ' ÷ ' + k + ' = ' + fmt(q) + ' r ' + rem, say: 'There are ' + rem + ' left over.' },
+            { text: 'The left over need one more.', change: fmt(q) + ' + 1 = ' + fmt(bx), say: N + ' needs ' + fmt(bx) + '.' },
+            { text: 'Multiply by the price.', change: fmt(bx) + ' × ' + p + ' = ' + fmt(bx * p), say: N + ' pays QR ' + fmt(bx * p) + '.' }],
+          mistake: fmt(q * p) + ' = forgot the ' + rem + ' left over.', meta: { max: need } };
+      }
+      out.picture = '';
+      if (!out.choices) { out.join = ', '; out.leak = 'joined'; }
+      return out;
+    }
+  };
+  // ======================================================================== ROUND 6 END
+
 
   Object.keys(D).forEach(function (k) { Regen.register(k, D[k]); });
   var api = { strand: 'multdiv', strandId: 'multiplication-division-operations', types: Object.keys(D), defs: D };
