@@ -320,5 +320,18 @@
    "420 ÷ 6 = 70."
   ],
   "answer": "420 ÷ 6 = 70."
+ },
+ "pre-1": {
+  "goal": "We find: how many hundreds are in 300.",
+  "steps": [
+   "Say 300. Find the hundreds digit.",
+   "So there are 3 hundreds in 300."
+  ],
+  "why": "The hundreds digit tells how many hundreds.",
+  "say": [
+   "Find the hundreds digit.",
+   "There are 3 hundreds in 300."
+  ],
+  "answer": "There are 3 hundreds in 300."
  }
 }

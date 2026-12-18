@@ -312,5 +312,19 @@
    "40 is 4 tens."
   ],
   "answer": "40 = 4 tens."
+ },
+ "pre-0": {
+  "goal": "We find: 100 = ? tens.",
+  "steps": [
+   "Split 1 hundred into tens. Each strip is 1 ten.",
+   "Count the strips.",
+   "So 100 = 10 tens."
+  ],
+  "why": "1 hundred is the same as 10 tens. We can exchange 1 hundred for 10 tens.",
+  "say": [
+   "Split 1 hundred into tens.",
+   "100 = 10 tens."
+  ],
+  "answer": "100 = 10 tens."
  }
 }

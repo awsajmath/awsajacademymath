@@ -17,17 +17,15 @@
   "answer": "36 + 20 = 56."
  },
  "warm-1": {
-  "goal": "We find: the number with 6 hundreds, 1 ten, 2 ones.",
+  "goal": "We find: the number for 6 hundreds, 1 ten, 2 ones.",
   "steps": [
-   "6 hundreds: 100, 200, 300, 400, 500, 600.",
-   "1 ten: count on 610.",
-   "2 ones: count on 611, 612.",
+   "Hundreds: 6. Tens: 1. Ones: 2.",
+   "Read the digits from the left.",
    "So the number is 612."
   ],
-  "why": "6 is in the hundreds, 1 in the tens, 2 in the ones.",
+  "why": "Each count is the digit in its column: 6 hundreds, 1 ten and 2 ones is 612.",
   "say": [
-   "6 hundreds is 600.",
-   "1 ten, 2 ones.",
+   "Each count in its column.",
    "The number is 612."
   ],
   "answer": "The number is 612."

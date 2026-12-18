@@ -245,5 +245,34 @@
    "4,521 is greater than 4,512."
   ],
   "answer": "False: 4,512 < 4,521."
+ },
+ "warm-1": {
+  "goal": "We find: the number for 3 thousands, 0 hundreds, 4 tens, 6 ones.",
+  "steps": [
+   "Thousands: 3. Hundreds: 0. Tens: 4. Ones: 6.",
+   "No hundreds: write 0. The 0 holds the place.",
+   "Read the digits from the left.",
+   "So the number is 3,046."
+  ],
+  "why": "Each count is the digit in its column: 3 thousands, 0 hundreds, 4 tens and 6 ones is 3,046.",
+  "say": [
+   "Each count in its column.",
+   "The 0 holds the place.",
+   "The number is 3,046."
+  ],
+  "answer": "The number is 3,046."
+ },
+ "pre-0": {
+  "goal": "We find: how many hundreds are in 509.",
+  "steps": [
+   "Say 509. Find the hundreds digit.",
+   "So there are 5 hundreds in 509."
+  ],
+  "why": "The hundreds digit tells how many hundreds.",
+  "say": [
+   "Find the hundreds digit.",
+   "There are 5 hundreds in 509."
+  ],
+  "answer": "There are 5 hundreds in 509."
  }
 }

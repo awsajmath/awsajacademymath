@@ -61,5 +61,34 @@
    "2 m is 200 cm."
   ],
   "answer": "2 m is longer than 150 cm."
+ },
+ "pre-1": {
+  "goal": "We find: how many tens make 100.",
+  "steps": [
+   "Split 1 hundred into tens. Each strip is 1 ten.",
+   "Count the strips.",
+   "So 10 tens make 100."
+  ],
+  "why": "1 hundred is the same as 10 tens. We can exchange 1 hundred for 10 tens.",
+  "say": [
+   "Split 1 hundred into tens.",
+   "10 tens make 100."
+  ],
+  "answer": "10 tens make 100."
+ },
+ "pre-2": {
+  "goal": "We find: the missing part in 120 = 100 + ?.",
+  "steps": [
+   "Write 120 in a place value chart. Hundreds: 1. Tens: 2. Ones: 0.",
+   "100 is given. The tens part is missing.",
+   "So 120 = 100 + 20."
+  ],
+  "why": "The 2 is in the tens column: 2 tens is 20.",
+  "say": [
+   "Find the missing column.",
+   "The digit gives its value.",
+   "The missing part is 20."
+  ],
+  "answer": "120 = 100 + 20."
  }
 }

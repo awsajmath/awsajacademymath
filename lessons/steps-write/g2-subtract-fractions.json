@@ -44,5 +44,21 @@
    "It is 75 dirhams."
   ],
   "answer": "The total is 75 dirhams."
+ },
+ "warm-1": {
+  "goal": "We find: the number for 3 hundreds, 2 tens, 0 ones.",
+  "steps": [
+   "Hundreds: 3. Tens: 2. Ones: 0.",
+   "No ones: write 0. The 0 holds the place.",
+   "Read the digits from the left.",
+   "So the number is 320."
+  ],
+  "why": "Each count is the digit in its column: 3 hundreds, 2 tens and 0 ones is 320.",
+  "say": [
+   "Each count in its column.",
+   "The 0 holds the place.",
+   "The number is 320."
+  ],
+  "answer": "The number is 320."
  }
 }

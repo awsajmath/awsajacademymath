@@ -56,5 +56,19 @@
    "2 feet = 24 inches."
   ],
   "answer": "2 feet = 24 inches."
+ },
+ "warm-2": {
+  "goal": "We find: 300 + 40 + 6 = ?",
+  "steps": [
+   "300 is 3 hundreds. 40 is 4 tens. 6 is 6 ones.",
+   "Read the digits from the left.",
+   "So 300 + 40 + 6 = 346."
+  ],
+  "why": "Each part is one column's value. Together they make 346.",
+  "say": [
+   "Each part in its column.",
+   "300 + 40 + 6 = 346."
+  ],
+  "answer": "300 + 40 + 6 = 346."
  }
 }

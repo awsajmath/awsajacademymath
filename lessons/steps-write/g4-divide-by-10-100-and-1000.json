@@ -276,5 +276,34 @@
    "It is 9 m."
   ],
   "answer": "The rope is 9 m long (900 ÷ 100)."
+ },
+ "pre-1": {
+  "goal": "We find: 1 hundred = ? tens.",
+  "steps": [
+   "Split 1 hundred into tens. Each strip is 1 ten.",
+   "Count the strips.",
+   "So 1 hundred = 10 tens."
+  ],
+  "why": "1 hundred is the same as 10 tens. We can exchange 1 hundred for 10 tens.",
+  "say": [
+   "Split 1 hundred into tens.",
+   "1 hundred = 10 tens."
+  ],
+  "answer": "1 hundred = 10 tens."
+ },
+ "pre-2": {
+  "goal": "We find: the value of the 5 in 2,050.",
+  "steps": [
+   "Find the 5 in 2,050.",
+   "The 5 is in the tens column.",
+   "So the 5 is worth 50."
+  ],
+  "why": "The 5 is in the tens column: 5 tens is 50.",
+  "say": [
+   "Find the digit.",
+   "Its column tells its value.",
+   "5 tens is 50."
+  ],
+  "answer": "The 5 is worth 50."
  }
 }

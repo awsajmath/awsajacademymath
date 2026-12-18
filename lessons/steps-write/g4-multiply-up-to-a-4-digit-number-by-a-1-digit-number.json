@@ -1,0 +1,16 @@
+{
+ "pre-1": {
+  "goal": "We find: 10 tens = ? hundred.",
+  "steps": [
+   "Ring a group of 10 tens.",
+   "Each ring is a hundred. Count the rings.",
+   "So 10 tens = 1 hundred."
+  ],
+  "why": "10 tens fill the next column: we can exchange 10 tens for 1 hundred.",
+  "say": [
+   "Ring 10 tens.",
+   "10 tens = 1 hundred."
+  ],
+  "answer": "10 tens = 1 hundred."
+ }
+}

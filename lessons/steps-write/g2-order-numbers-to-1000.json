@@ -206,5 +206,18 @@
    "Same digits? Go to the next column."
   ],
   "answer": "The order is 99, 900, 909, 990."
+ },
+ "pre-2": {
+  "goal": "We find: how many hundreds are in 538.",
+  "steps": [
+   "Say 538. Find the hundreds digit.",
+   "So there are 5 hundreds in 538."
+  ],
+  "why": "The hundreds digit tells how many hundreds.",
+  "say": [
+   "Find the hundreds digit.",
+   "There are 5 hundreds in 538."
+  ],
+  "answer": "There are 5 hundreds in 538."
  }
 }

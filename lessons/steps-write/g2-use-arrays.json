@@ -20,15 +20,13 @@
  "warm-1": {
   "goal": "We find: the number for 2 hundreds, 5 tens, 3 ones.",
   "steps": [
-   "Count the hundreds: 100, 200.",
-   "Count on the tens: 210, 220, 230, 240, 250.",
-   "Count on the ones: 251, 252, 253.",
+   "Hundreds: 2. Tens: 5. Ones: 3.",
+   "Read the digits from the left.",
    "So the number is 253."
   ],
-  "why": "2 hundreds, 5 tens and 3 ones make 253.",
+  "why": "Each count is the digit in its column: 2 hundreds, 5 tens and 3 ones is 253.",
   "say": [
-   "2 hundreds is 200.",
-   "5 tens, 3 ones.",
+   "Each count in its column.",
    "The number is 253."
   ],
   "answer": "The number is 253."

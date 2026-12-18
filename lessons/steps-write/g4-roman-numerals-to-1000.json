@@ -13,5 +13,20 @@
    "2 feet = 24 inches."
   ],
   "answer": "2 feet = 24 inches."
+ },
+ "pre-1": {
+  "goal": "We find: the parts of 346.",
+  "steps": [
+   "Write 346 in a place value chart. Hundreds: 3. Tens: 4. Ones: 6.",
+   "Write the value of each digit.",
+   "So 346 = 300 + 40 + 6."
+  ],
+  "why": "Each part is a digit's value: 3 hundreds, 4 tens and 6 ones.",
+  "say": [
+   "Each digit has a column.",
+   "The column gives its value.",
+   "346 = 300 + 40 + 6."
+  ],
+  "answer": "346 = 300 + 40 + 6."
  }
 }

@@ -330,5 +330,34 @@
    "It is 45 dirhams."
   ],
   "answer": "The total is 45 dirhams."
+ },
+ "pre-1": {
+  "goal": "We find: how many hundreds 461 has.",
+  "steps": [
+   "Say 461. Find the hundreds digit.",
+   "So 461 has 4 hundreds."
+  ],
+  "why": "The hundreds digit tells how many hundreds.",
+  "say": [
+   "Find the hundreds digit.",
+   "461 has 4 hundreds."
+  ],
+  "answer": "461 has 4 hundreds."
+ },
+ "pre-2": {
+  "goal": "We find: the number for 5 hundreds and 2 tens.",
+  "steps": [
+   "Hundreds: 5. Tens: 2. Ones: 0.",
+   "No ones: write 0. The 0 holds the place.",
+   "Read the digits from the left.",
+   "So the number is 520."
+  ],
+  "why": "Each count is the digit in its column: 5 hundreds, 2 tens and 0 ones is 520.",
+  "say": [
+   "Each count in its column.",
+   "The 0 holds the place.",
+   "The number is 520."
+  ],
+  "answer": "The number is 520."
  }
 }

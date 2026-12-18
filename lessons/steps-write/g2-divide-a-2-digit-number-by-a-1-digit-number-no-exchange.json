@@ -14,5 +14,19 @@
    "The ones part is 3."
   ],
   "answer": "63 = 60 + 3."
+ },
+ "warm-3": {
+  "goal": "We find: the number for 3 hundreds, 4 tens and 6 ones.",
+  "steps": [
+   "Hundreds: 3. Tens: 4. Ones: 6.",
+   "Read the digits from the left.",
+   "So the number is 346."
+  ],
+  "why": "Each count is the digit in its column: 3 hundreds, 4 tens and 6 ones is 346.",
+  "say": [
+   "Each count in its column.",
+   "The number is 346."
+  ],
+  "answer": "The number is 346."
  }
 }

@@ -13,5 +13,21 @@
    "It is 80 dirhams."
   ],
   "answer": "The total is 80 dirhams."
+ },
+ "warm-1": {
+  "goal": "We find: the number for 4 hundreds, 0 tens, 6 ones.",
+  "steps": [
+   "Hundreds: 4. Tens: 0. Ones: 6.",
+   "No tens: write 0. The 0 holds the place.",
+   "Read the digits from the left.",
+   "So the number is 406."
+  ],
+  "why": "Each count is the digit in its column: 4 hundreds, 0 tens and 6 ones is 406.",
+  "say": [
+   "Each count in its column.",
+   "The 0 holds the place.",
+   "The number is 406."
+  ],
+  "answer": "The number is 406."
  }
 }

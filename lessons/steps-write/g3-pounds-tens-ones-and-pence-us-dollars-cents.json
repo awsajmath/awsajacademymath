@@ -275,5 +275,20 @@
    "It is 3 eighths."
   ],
   "answer": "3 eighths (3/8) is shaded."
+ },
+ "pre-2": {
+  "goal": "We find: the value of the 7 in 376.",
+  "steps": [
+   "Find the 7 in 376.",
+   "The 7 is in the tens column.",
+   "So the 7 is worth 70."
+  ],
+  "why": "The 7 is in the tens column: 7 tens is 70.",
+  "say": [
+   "Find the digit.",
+   "Its column tells its value.",
+   "7 tens is 70."
+  ],
+  "answer": "The 7 is worth 70."
  }
 }

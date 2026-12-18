@@ -28,5 +28,20 @@
    "453 is greater than 435."
   ],
   "answer": "435 < 453."
+ },
+ "pre-2": {
+  "goal": "We find: the parts of 844.",
+  "steps": [
+   "Write 844 in a place value chart. Hundreds: 8. Tens: 4. Ones: 4.",
+   "Write the value of each digit.",
+   "So 844 = 800 + 40 + 4."
+  ],
+  "why": "Each part is a digit's value: 8 hundreds, 4 tens and 4 ones.",
+  "say": [
+   "Each digit has a column.",
+   "The column gives its value.",
+   "844 = 800 + 40 + 4."
+  ],
+  "answer": "844 = 800 + 40 + 4."
  }
 }

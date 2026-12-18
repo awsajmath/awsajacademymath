@@ -14,5 +14,19 @@
    "2 are shaded."
   ],
   "answer": "There are 6 equal parts, and 2 are shaded."
+ },
+ "warm-3": {
+  "goal": "We find: the number for 5 hundreds, 2 tens, 4 ones.",
+  "steps": [
+   "Hundreds: 5. Tens: 2. Ones: 4.",
+   "Read the digits from the left.",
+   "So 5 hundreds, 2 tens, 4 ones = 524."
+  ],
+  "why": "Each count is the digit in its column: 5 hundreds, 2 tens and 4 ones is 524.",
+  "say": [
+   "Each count in its column.",
+   "The number is 524."
+  ],
+  "answer": "5 hundreds, 2 tens, 4 ones = 524."
  }
 }

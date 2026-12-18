@@ -273,5 +273,21 @@
    "4,070 m."
   ],
   "answer": "4 km 70 m = 4,070 m. Tiny used 400 m for 4 km."
+ },
+ "pre-2": {
+  "goal": "We find: the number for 3 thousands and 4 hundreds.",
+  "steps": [
+   "Thousands: 3. Hundreds: 4. Tens: 0. Ones: 0.",
+   "No tens and ones: write a 0 in each. The 0s hold the places.",
+   "Read the digits from the left.",
+   "So 3 thousands and 4 hundreds = 3,400."
+  ],
+  "why": "Each count is the digit in its column: 3 thousands, 4 hundreds, 0 tens and 0 ones is 3,400.",
+  "say": [
+   "Each count in its column.",
+   "The 0 holds the place.",
+   "The number is 3,400."
+  ],
+  "answer": "3 thousands and 4 hundreds = 3,400."
  }
 }

@@ -347,5 +347,19 @@
    "10 and 4 is 14."
   ],
   "answer": "6 + 8 = 14."
+ },
+ "pre-2": {
+  "goal": "We find: the number for 2 hundreds, 4 tens and 1 one.",
+  "steps": [
+   "Hundreds: 2. Tens: 4. Ones: 1.",
+   "Read the digits from the left.",
+   "So the number is 241. Circle 241."
+  ],
+  "why": "Each count is the digit in its column: 2 hundreds, 4 tens and 1 one is 241.",
+  "say": [
+   "Each count in its column.",
+   "The number is 241."
+  ],
+  "answer": "Circle 241."
  }
 }

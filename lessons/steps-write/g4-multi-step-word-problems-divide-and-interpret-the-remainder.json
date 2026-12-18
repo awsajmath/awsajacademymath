@@ -13,5 +13,21 @@
    "7 is a factor of 42."
   ],
   "answer": "Yes, 7 is a factor of 42. 7 × 6 = 42."
+ },
+ "warm-2": {
+  "goal": "We find: the number for 3 thousands, 4 hundreds, 0 tens, 5 ones.",
+  "steps": [
+   "Thousands: 3. Hundreds: 4. Tens: 0. Ones: 5.",
+   "No tens: write 0. The 0 holds the place.",
+   "Read the digits from the left.",
+   "So the number is 3,405."
+  ],
+  "why": "Each count is the digit in its column: 3 thousands, 4 hundreds, 0 tens and 5 ones is 3,405.",
+  "say": [
+   "Each count in its column.",
+   "The 0 holds the place.",
+   "The number is 3,405."
+  ],
+  "answer": "The number is 3,405."
  }
 }

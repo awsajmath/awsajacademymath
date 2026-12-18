@@ -44,5 +44,19 @@
    "10 ones make 1 ten."
   ],
   "answer": "1 ten = 10 ones."
+ },
+ "warm-1": {
+  "goal": "We find: the number for 3 hundreds, 4 tens, 2 ones.",
+  "steps": [
+   "Hundreds: 3. Tens: 4. Ones: 2.",
+   "Read the digits from the left.",
+   "So the number is 342."
+  ],
+  "why": "Each count is the digit in its column: 3 hundreds, 4 tens and 2 ones is 342.",
+  "say": [
+   "Each count in its column.",
+   "The number is 342."
+  ],
+  "answer": "The number is 342."
  }
 }

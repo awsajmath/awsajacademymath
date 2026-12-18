@@ -14,5 +14,19 @@
    "It is 120 minutes."
   ],
   "answer": "2 hours = 120 minutes."
+ },
+ "pre-1": {
+  "goal": "We find: 1 thousand = ? hundreds.",
+  "steps": [
+   "Split 1 thousand into hundreds. Each strip is 1 hundred.",
+   "Count the strips.",
+   "So 1 thousand = 10 hundreds."
+  ],
+  "why": "1 thousand is the same as 10 hundreds. We can exchange 1 thousand for 10 hundreds.",
+  "say": [
+   "Split 1 thousand into hundreds.",
+   "1 thousand = 10 hundreds."
+  ],
+  "answer": "1 thousand = 10 hundreds."
  }
 }
