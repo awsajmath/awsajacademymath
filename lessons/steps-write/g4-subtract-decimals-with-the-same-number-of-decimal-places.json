@@ -13,5 +13,40 @@
    "3 kg = 3,000 g."
   ],
   "answer": "3 kg = 3,000 g."
+ },
+ "exit-1": {
+  "goal": "We find: how much money Ali has left.",
+  "steps": [
+   "The whole is QR 4.50. One part is QR 1.75. The other is left.",
+   "Start at QR 1.75. Jump 25 dh to QR 2.00.",
+   "Jump QR 2 to QR 4.00. Jump 50 dh to QR 4.50.",
+   "Add the jumps: QR 2 and 75 dh.",
+   "So QR 2.75 is left."
+  ],
+  "why": "Counting up from the smaller amount finds the gap, which is the difference.",
+  "say": [
+   "Start at QR 1.75.",
+   "Count up to QR 4.50.",
+   "QR 2.75 is left."
+  ],
+  "answer": "QR 2.75",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "wedo-2": {
+  "goal": "We find: how much money Mona has left.",
+  "steps": [
+   "The whole is QR 5.00. One part is QR 2.36. The other is left.",
+   "Start at QR 2.36. Jump 64 dh to QR 3.00.",
+   "Jump QR 2 to QR 5.00.",
+   "Add the jumps: QR 2 and 64 dh.",
+   "So QR 2.64 is left."
+  ],
+  "why": "Counting up from the smaller amount finds the gap, which is the difference.",
+  "say": [
+   "Start at QR 2.36.",
+   "Count up to QR 5.00.",
+   "QR 2.64 is left."
+  ],
+  "answer": "QR 2.64"
  }
 }

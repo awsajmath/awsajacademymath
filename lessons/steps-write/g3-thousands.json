@@ -293,5 +293,21 @@
   ],
   "answer": "7:40",
   "note": "The time is only in the card's picture; it is taken from the key and guide."
+ },
+ "warm-1": {
+  "goal": "We find: the total of 425 dh and 250 dh.",
+  "steps": [
+   "Draw a bar model. The parts are 425 dh and 250 dh.",
+   "The whole is the total.",
+   "Hundreds: 400 + 200 = 600. The rest: 25 + 50 = 75.",
+   "So the total is 675 dh."
+  ],
+  "why": "The parts together make the whole, so we add them.",
+  "say": [
+   "Add the hundreds.",
+   "Add the rest.",
+   "It is 675 dh."
+  ],
+  "answer": "675 dh"
  }
 }

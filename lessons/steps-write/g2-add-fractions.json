@@ -81,5 +81,124 @@
   ],
   "answer": "8:45 (quarter to 9)",
   "note": "The time is only in the card's picture; it is taken from the key and guide."
+ },
+ "exit-0": {
+  "goal": "We find: the total in eighths.",
+  "steps": [
+   "Draw a bar in 8 equal parts. Shade 5 eighths in red.",
+   "Shade 2 eighths more in blue, next to the red.",
+   "The parts are the same size: add the numerators. 5 + 2 = 7.",
+   "So the total is 7 eighths: 7/8. The denominator stays 8."
+  ],
+  "why": "The parts are all eighths, so we count them; the denominator stays 8.",
+  "say": [
+   "Eighths stay eighths.",
+   "I add the numerators.",
+   "The total is 7 eighths."
+  ],
+  "answer": "5/8 + 2/8 = 7/8 (7 eighths)",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: the total in sevenths.",
+  "steps": [
+   "Draw a bar in 7 equal parts. Shade 1 seventh in red.",
+   "Shade 2 sevenths more in blue, next to the red.",
+   "The parts are the same size: add the numerators. 1 + 2 = 3.",
+   "So the total is 3 sevenths: 3/7. The denominator stays 7."
+  ],
+  "why": "The parts are all sevenths, so we count them; the denominator stays 7.",
+  "say": [
+   "Sevenths stay sevenths.",
+   "I add the numerators.",
+   "The total is 3 sevenths."
+  ],
+  "answer": "1/7 + 2/7 = 3/7 (3 sevenths)",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-0": {
+  "goal": "We find: the total in ninths.",
+  "steps": [
+   "Draw a bar in 9 equal parts. Shade 2 ninths in red.",
+   "Shade 4 ninths more in blue, next to the red.",
+   "The parts are the same size: add the numerators. 2 + 4 = 6.",
+   "So the total is 6 ninths: 6/9. The denominator stays 9."
+  ],
+  "why": "The parts are all ninths, so we count them; the denominator stays 9.",
+  "say": [
+   "Ninths stay ninths.",
+   "I add the numerators.",
+   "The total is 6 ninths."
+  ],
+  "answer": "2/9 + 4/9 = 6/9 (6 ninths)",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-0": {
+  "goal": "We find: the total in thirds.",
+  "steps": [
+   "Draw a bar in 3 equal parts. Shade 1 third in red.",
+   "Shade 1 third more in blue, next to the red.",
+   "The parts are the same size: add the numerators. 1 + 1 = 2.",
+   "So the total is 2 thirds: 2/3. The denominator stays 3."
+  ],
+  "why": "The parts are all thirds, so we count them; the denominator stays 3.",
+  "say": [
+   "Thirds stay thirds.",
+   "I add the numerators.",
+   "The total is 2 thirds."
+  ],
+  "answer": "1/3 + 1/3 = 2/3 (2 thirds)",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-1": {
+  "goal": "We find: the total in fifths.",
+  "steps": [
+   "Draw a bar in 5 equal parts. Shade 1 fifth in red.",
+   "Shade 2 fifths more in blue, next to the red.",
+   "The parts are the same size: add the numerators. 1 + 2 = 3.",
+   "So the total is 3 fifths: 3/5. The denominator stays 5."
+  ],
+  "why": "The parts are all fifths, so we count them; the denominator stays 5.",
+  "say": [
+   "Fifths stay fifths.",
+   "I add the numerators.",
+   "The total is 3 fifths."
+  ],
+  "answer": "1/5 + 2/5 = 3/5 (3 fifths)",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-2": {
+  "goal": "We find: the total in sixths.",
+  "steps": [
+   "Draw a bar in 6 equal parts. Shade 1 sixth in red.",
+   "Shade 4 sixths more in blue, next to the red.",
+   "The parts are the same size: add the numerators. 1 + 4 = 5.",
+   "So the total is 5 sixths: 5/6. The denominator stays 6."
+  ],
+  "why": "The parts are all sixths, so we count them; the denominator stays 6.",
+  "say": [
+   "Sixths stay sixths.",
+   "I add the numerators.",
+   "The total is 5 sixths."
+  ],
+  "answer": "1/6 + 4/6 = 5/6 (5 sixths; 5 parts shaded)",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-7": {
+  "goal": "We find: the total of the 3 fractions in sevenths.",
+  "steps": [
+   "Draw a bar in 7 equal parts. Shade 2 sevenths in red.",
+   "Shade 3 sevenths more in blue and 1 seventh more in green.",
+   "Same size parts: add the numerators. 2 + 3 + 1 = 6.",
+   "So the total is 6 sevenths: 6/7. The denominator stays 7."
+  ],
+  "why": "The parts are all sevenths, so we count them; the denominator stays 7.",
+  "say": [
+   "Sevenths stay sevenths.",
+   "I add the numerators.",
+   "The total is 6 sevenths."
+  ],
+  "answer": "2/7 + 3/7 + 1/7 = 6/7 (6 sevenths)",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  }
 }

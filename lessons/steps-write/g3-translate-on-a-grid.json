@@ -14,5 +14,285 @@
    "The perimeter is 16 cm."
   ],
   "answer": "The perimeter is 16 cm."
+ },
+ "exit-0": {
+  "goal": "We find: the new coordinates after the move.",
+  "steps": [
+   "Find (2, 5): 2 along, 5 up. The move starts here.",
+   "Right changes the x-coordinate: 2 + 4 = 6.",
+   "Down changes the y-coordinate: 5 − 2 = 3.",
+   "So the new coordinates are (6, 3)."
+  ],
+  "why": "Right and left change only the first number; up and down change only the second.",
+  "say": [
+   "Right changes the first number.",
+   "Down changes the second number.",
+   "The new point is (6, 3)."
+  ],
+  "answer": "(6, 3)",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: how many squares right and up from A to B.",
+  "steps": [
+   "Right or left: count along the x-axis from 1 to 4. That is 3.",
+   "Up or down: count from 1 to 3. That is 2.",
+   "So the move is 3 squares right, then 2 squares up."
+  ],
+  "why": "The change in the first number is the move along; the change in the second is the move up.",
+  "say": [
+   "Compare the first numbers.",
+   "Then compare the second numbers.",
+   "3 right and 2 up."
+  ],
+  "answer": "3 squares right, 2 squares up",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: the new coordinates after the move.",
+  "steps": [
+   "Find (2, 4): 2 along, 4 up. The move starts here.",
+   "Right changes the x-coordinate: 2 + 4 = 6.",
+   "There is no move up or down, so the y-coordinate stays 4.",
+   "So the new coordinates are (6, 4)."
+  ],
+  "why": "A move right changes only the first number, so the second number stays the same.",
+  "say": [
+   "I move right.",
+   "The first number changes.",
+   "The new point is (6, 4)."
+  ],
+  "answer": "(6, 4)"
+ },
+ "ido-1": {
+  "goal": "We find: the new coordinates after the move.",
+  "steps": [
+   "Find (2, 4): 2 along, 4 up. The move starts here.",
+   "There is no move right or left, so the x-coordinate stays 2.",
+   "Down changes the y-coordinate: 4 − 3 = 1.",
+   "So the new coordinates are (2, 1)."
+  ],
+  "why": "A move down changes only the second number, and down makes it smaller.",
+  "say": [
+   "I move down.",
+   "The second number changes.",
+   "The new point is (2, 1)."
+  ],
+  "answer": "(2, 1)"
+ },
+ "ido-2": {
+  "goal": "We find: the new vertices of the rectangle.",
+  "steps": [
+   "Each vertex moves 2 right and 3 up.",
+   "(1, 1) → (3, 4). (4, 1) → (6, 4).",
+   "(4, 3) → (6, 6). (1, 3) → (3, 6).",
+   "Join the new vertices with a ruler.",
+   "So the new vertices are (3, 4), (6, 4), (6, 6), (3, 6)."
+  ],
+  "why": "Every vertex moves the same way, so the rectangle keeps its size and shape.",
+  "say": [
+   "Every vertex moves.",
+   "2 right and 3 up.",
+   "Same shape, same size."
+  ],
+  "answer": "New vertices (3, 4), (6, 4), (6, 6), (3, 6)",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "pre-0": {
+  "goal": "We find: the coordinates of A.",
+  "steps": [
+   "Start at 0. Go along the x-axis to 4, right under A.",
+   "Then go up to A. Count the squares: 3.",
+   "So A is (4, 3): along first, then up."
+  ],
+  "why": "Along first, then up: the first number is always the x-coordinate.",
+  "say": [
+   "Along first, then up.",
+   "Along 4, up 3.",
+   "A is at (4, 3)."
+  ],
+  "answer": "(4, 3)",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "pre-1": {
+  "goal": "We find: how many squares from A to B.",
+  "steps": [
+   "Start at A. Do not count A.",
+   "Count the squares right until you reach B: 1, 2, 3, 4, 5.",
+   "So B is 5 squares from A."
+  ],
+  "why": "Each jump is one square, so counting the jumps gives the distance.",
+  "say": [
+   "Count each jump.",
+   "Start after A.",
+   "5 squares."
+  ],
+  "answer": "5",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-0": {
+  "goal": "We find: where B moves and its new coordinates.",
+  "steps": [
+   "Find B: along 2, up 4. B is (2, 4).",
+   "Right changes the x-coordinate: 2 + 2 = 4.",
+   "Down changes the y-coordinate: 4 − 3 = 1.",
+   "So mark the new point at (4, 1)."
+  ],
+  "why": "Right and left change only the first number; up and down change only the second.",
+  "say": [
+   "Right changes the first number.",
+   "Down changes the second number.",
+   "B moves to (4, 1)."
+  ],
+  "answer": "(4, 1)",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-1": {
+  "goal": "We find: the new vertices of the triangle.",
+  "steps": [
+   "Each vertex moves 4 right.",
+   "(1, 1) → (5, 1). (3, 1) → (7, 1).",
+   "(1, 4) → (5, 4).",
+   "Join the new vertices with a ruler.",
+   "So the new vertices are (5, 1), (7, 1), (5, 4)."
+  ],
+  "why": "Every vertex moves the same way, so the triangle keeps its size and shape.",
+  "say": [
+   "Every vertex moves 4 right.",
+   "Same shape, same size."
+  ],
+  "answer": "New vertices (5, 1), (7, 1), (5, 4)",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-2": {
+  "goal": "We find: how many squares right and up from A to B.",
+  "steps": [
+   "Start at A. Count the squares right until you are under B: 5.",
+   "Then count the squares up to B: 3.",
+   "So from A to B: 5 squares right, 3 squares up."
+  ],
+  "why": "Every move on the grid is a move along and a move up or down.",
+  "say": [
+   "Count right first.",
+   "Then count up.",
+   "5 right, 3 up."
+  ],
+  "answer": "5 squares right; 3 squares up",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-0": {
+  "goal": "We find: the new coordinates after the move.",
+  "steps": [
+   "Find (1, 3): 1 along, 3 up. The move starts here.",
+   "Right changes the x-coordinate: 1 + 3 = 4.",
+   "There is no move up or down, so the y-coordinate stays 3.",
+   "So the new coordinates are (4, 3)."
+  ],
+  "why": "A move right changes only the first number, so the second number stays the same.",
+  "say": [
+   "I move right.",
+   "The first number changes.",
+   "The new point is (4, 3)."
+  ],
+  "answer": "(4, 3)"
+ },
+ "youdo-1": {
+  "goal": "We find: the new coordinates after the move.",
+  "steps": [
+   "Find (3, 1): 3 along, 1 up. The move starts here.",
+   "There is no move right or left, so the x-coordinate stays 3.",
+   "Up changes the y-coordinate: 1 + 2 = 3.",
+   "So the new coordinates are (3, 3)."
+  ],
+  "why": "A move up changes only the second number, so the first number stays the same.",
+  "say": [
+   "I move up.",
+   "The second number changes.",
+   "The new point is (3, 3)."
+  ],
+  "answer": "(3, 3)"
+ },
+ "youdo-3": {
+  "goal": "We find: the new coordinates after the move.",
+  "steps": [
+   "Find (1, 2): 1 along, 2 up. The move starts here.",
+   "Right changes the x-coordinate: 1 + 5 = 6.",
+   "Up changes the y-coordinate: 2 + 2 = 4.",
+   "So the new coordinates are (6, 4)."
+  ],
+  "why": "Right and left change only the first number; up and down change only the second.",
+  "say": [
+   "Right changes the first number.",
+   "Up changes the second number.",
+   "The new point is (6, 4)."
+  ],
+  "answer": "(6, 4)"
+ },
+ "youdo-4": {
+  "goal": "We find: the new vertices of the square.",
+  "steps": [
+   "Each vertex moves 3 right and 1 down.",
+   "(1, 3) → (4, 2). (3, 3) → (6, 2).",
+   "(3, 5) → (6, 4). (1, 5) → (4, 4).",
+   "Join the new vertices with a ruler.",
+   "So the new vertices are (4, 2), (6, 2), (6, 4), (4, 4)."
+  ],
+  "why": "Every vertex moves the same way, so the square keeps its size and shape.",
+  "say": [
+   "Every vertex moves.",
+   "3 right and 1 down.",
+   "Same shape, same size."
+  ],
+  "answer": "New vertices (4, 2), (6, 2), (6, 4), (4, 4)",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-5": {
+  "goal": "We find: how many squares left and down from A to B.",
+  "steps": [
+   "Start at A. Count the squares left until you are above B: 4.",
+   "Then count the squares down to B: 4.",
+   "So from A to B: 4 squares left, 4 squares down."
+  ],
+  "why": "Every move on the grid is a move along and a move up or down.",
+  "say": [
+   "Start at A.",
+   "Count left, then down.",
+   "4 left, 4 down."
+  ],
+  "answer": "4 squares left; 4 squares down",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-7": {
+  "goal": "We find: the 4 new vertices of the rectangle.",
+  "steps": [
+   "3 right: add 3 to each x-coordinate. 2 up: add 2 to each y-coordinate.",
+   "(1, 2) → (4, 4). (3, 2) → (6, 4).",
+   "(3, 4) → (6, 6). (1, 4) → (4, 6).",
+   "So the new vertices are (4, 4), (6, 4), (6, 6), (4, 6)."
+  ],
+  "why": "Every vertex moves the same way, so the rectangle keeps its size and shape.",
+  "say": [
+   "Add 3 to each first number.",
+   "Add 2 to each second number.",
+   "Every vertex moves."
+  ],
+  "answer": "(4, 4), (6, 4), (6, 6), (4, 6)"
+ },
+ "warm-3": {
+  "goal": "We find: the total of 35 dh and 50 dh.",
+  "steps": [
+   "Draw a bar model. The parts are 35 dh and 50 dh.",
+   "The whole is the total.",
+   "Add the tens: 30 + 50 = 80.",
+   "Add the ones: 80 + 5 = 85.",
+   "So the total is 85 dh."
+  ],
+  "why": "We add the tens, then the ones, like any 2-digit numbers.",
+  "say": [
+   "Add the tens.",
+   "Then add the ones.",
+   "35 and 50 is 85."
+  ],
+  "answer": "85 dh"
  }
 }

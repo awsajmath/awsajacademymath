@@ -28,5 +28,20 @@
    "Half of 2 is 1."
   ],
   "answer": "Half of 2 = 1."
+ },
+ "warm-3": {
+  "goal": "We find: the total.",
+  "steps": [
+   "The parts are 50 dh and 25 dh. The whole is the total.",
+   "Add the parts: 50 + 25 = 75.",
+   "So the total is 75 dh."
+  ],
+  "why": "The whole is the two parts put together.",
+  "say": [
+   "Put the parts together.",
+   "50 + 25 = 75.",
+   "The total is 75 dh."
+  ],
+  "answer": "75 dh"
  }
 }

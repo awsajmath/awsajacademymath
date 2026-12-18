@@ -14,5 +14,21 @@
    "Say the square units."
   ],
   "answer": "The area is 48 cm²."
+ },
+ "wedo-3": {
+  "goal": "We find: the total cost of the book and the game.",
+  "steps": [
+   "Write QR 5.75 and QR 11.20 in a chart: riyals, then dirhams.",
+   "Add the dirhams: 75 + 20 = 95 dh.",
+   "Add the riyals: 5 + 11 = 16.",
+   "So the total cost is QR 16.95."
+  ],
+  "why": "Riyals add to riyals and dirhams add to dirhams, so lining up the points keeps each place right.",
+  "say": [
+   "Points under points.",
+   "Dirhams, then riyals.",
+   "The total is QR 16.95."
+  ],
+  "answer": "QR 16.95"
  }
 }

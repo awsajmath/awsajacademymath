@@ -61,5 +61,22 @@
    "The perimeter is 16 cm."
   ],
   "answer": "The perimeter is 16 cm."
+ },
+ "youdo-0": {
+  "goal": "We find: how much money Ali has left.",
+  "steps": [
+   "The whole is QR 20. One part is QR 4.75.",
+   "Count up from QR 4.75. Jump QR 0.25 to QR 5.00.",
+   "Jump QR 15 from QR 5.00 to QR 20.",
+   "Add the jumps: QR 15 and QR 0.25 make QR 15.25.",
+   "So QR 15.25 is left."
+  ],
+  "why": "Counting up from the price to QR 20 gives what is left.",
+  "say": [
+   "Left means subtract.",
+   "I count up to QR 20.",
+   "QR 15.25 is left."
+  ],
+  "answer": "QR 15.25"
  }
 }

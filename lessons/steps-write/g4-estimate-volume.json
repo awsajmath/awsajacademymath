@@ -14,5 +14,21 @@
   ],
   "answer": "A has the greater volume: 18 cm³.",
   "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "warm-1": {
+  "goal": "We find: the new point when (4, 2) moves 3 up.",
+  "steps": [
+   "Find (4, 2): 4 along, 2 up. The move starts here.",
+   "Up changes only the second number. The 4 stays the same.",
+   "2 + 3 = 5.",
+   "So the new point is (4, 5)."
+  ],
+  "why": "Moving up does not change how far along the point is.",
+  "say": [
+   "Up changes the second number.",
+   "2 + 3 = 5.",
+   "The new point is (4, 5)."
+  ],
+  "answer": "(4, 5)"
  }
 }

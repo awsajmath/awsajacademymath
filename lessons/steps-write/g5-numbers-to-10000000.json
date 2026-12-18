@@ -338,5 +338,22 @@
    "Say the square units."
   ],
   "answer": "The area is 40 square m."
+ },
+ "warm-3": {
+  "goal": "We find: the total of QR 4.75 and QR 2.50.",
+  "steps": [
+   "Write the amounts in a chart: riyals and dirhams.",
+   "Add the dirhams: 75 + 50 = 125 dh.",
+   "125 dh is 1 riyal 25 dirhams. Make QR 1.",
+   "Add the riyals: 4 + 2 + 1 = 7 riyals.",
+   "So the total is QR 7.25."
+  ],
+  "why": "100 dirhams make 1 riyal, so we exchange 100 of the dirhams for QR 1.",
+  "say": [
+   "100 dirhams make QR 1.",
+   "75 and 50 is 125.",
+   "The total is QR 7.25."
+  ],
+  "answer": "QR 7.25"
  }
 }

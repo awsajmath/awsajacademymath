@@ -15,5 +15,22 @@
    "Write each answer on top."
   ],
   "answer": "2,436 ÷ 6 = 406."
+ },
+ "warm-3": {
+  "goal": "We find: QR 5.00 take away QR 1.75.",
+  "steps": [
+   "Draw a number line. Start at QR 1.75. Count up to QR 5.00.",
+   "Jump 25 dh to QR 2.00.",
+   "Jump QR 3 to QR 5.00.",
+   "Add the jumps: QR 3 and 25 dh.",
+   "So QR 5.00 − QR 1.75 = QR 3.25."
+  ],
+  "why": "Counting up from the smaller amount finds the gap, which is the difference.",
+  "say": [
+   "Start at QR 1.75.",
+   "Count up to QR 5.00.",
+   "It is QR 3.25."
+  ],
+  "answer": "QR 3.25"
  }
 }

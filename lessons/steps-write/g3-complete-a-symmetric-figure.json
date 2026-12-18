@@ -1,0 +1,19 @@
+{
+ "warm-1": {
+  "goal": "We find: the total of QR 250 and QR 125.",
+  "steps": [
+   "Draw a bar model. The parts are QR 250 and QR 125.",
+   "The whole is the total.",
+   "Add the hundreds: 200 + 100 = 300.",
+   "Add the rest: 50 + 25 = 75.",
+   "So the total is QR 375. 250 + 125 = 375."
+  ],
+  "why": "Adding the hundreds and then the rest gives the same total, in smaller steps.",
+  "say": [
+   "Add the hundreds.",
+   "Then add the rest.",
+   "The total is 375."
+  ],
+  "answer": "QR 375"
+ }
+}

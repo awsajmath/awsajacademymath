@@ -1,0 +1,19 @@
+{
+ "pre-0": {
+  "goal": "We find: the coordinates of P.",
+  "steps": [
+   "Start at 0. Go along the x-axis until you are right under P.",
+   "P is 3 left of 0. Left of 0 is negative: −3.",
+   "Then go up to P: 2.",
+   "So P is (−3, 2): along first, then up."
+  ],
+  "why": "Along first, then up; left of 0 gives a negative number.",
+  "say": [
+   "Left 3 is −3.",
+   "Then up 2.",
+   "P is (−3, 2)."
+  ],
+  "answer": "P = (−3, 2)",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ }
+}

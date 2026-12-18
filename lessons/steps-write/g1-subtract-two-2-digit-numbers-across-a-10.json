@@ -60,5 +60,21 @@
    "85 is the greatest."
   ],
   "answer": "85 is the greatest number."
+ },
+ "warm-2": {
+  "goal": "We find: the total of 25 dh and 10 dh.",
+  "steps": [
+   "Draw a bar model. The parts are 25 dh and 10 dh.",
+   "The whole is the total.",
+   "Start at 25. Count on 10: 25 + 10 = 35.",
+   "So the total is 35 dirhams."
+  ],
+  "why": "The parts together make the whole, so we add them.",
+  "say": [
+   "Start with the greater amount.",
+   "Count on 10.",
+   "It is 35 dirhams."
+  ],
+  "answer": "35 dirhams"
  }
 }

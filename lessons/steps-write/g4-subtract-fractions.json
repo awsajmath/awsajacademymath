@@ -1,0 +1,224 @@
+{
+ "exit-0": {
+  "goal": "We find: 4/6 − 1/3.",
+  "steps": [
+   "Draw a bar for 4/6 and a bar for 1/3, the same length.",
+   "The parts are not the same size.",
+   "Thirds and sixths: split each third into 2. 1/3 = 2/6.",
+   "Subtract the numerators: 4 − 2 = 2. The denominator stays 6.",
+   "So 4/6 − 1/3 = 4/6 − 2/6 = 2/6."
+  ],
+  "why": "We can only subtract parts of the same size, so we change to one size first.",
+  "say": [
+   "Make the parts the same size.",
+   "1 third = 2 sixths.",
+   "Subtract the numerators."
+  ],
+  "answer": "1/3 = 2/6; 4/6 − 2/6 = 2/6",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: 3/4 − 3/8.",
+  "steps": [
+   "Draw a bar for 3/4 and a bar for 3/8, the same length.",
+   "The parts are not the same size.",
+   "Fourths and eighths: split each fourth into 2. 3/4 = 6/8.",
+   "Subtract the numerators: 6 − 3 = 3. The denominator stays 8.",
+   "So 3/4 − 3/8 = 6/8 − 3/8 = 3/8."
+  ],
+  "why": "We can only subtract parts of the same size, so we change to one size first.",
+  "say": [
+   "Make the parts the same size.",
+   "3 fourths = 6 eighths.",
+   "Subtract the numerators."
+  ],
+  "answer": "3/4 = 6/8; 6/8 − 3/8 = 3/8"
+ },
+ "ido-1": {
+  "goal": "We find: 9/15 − 1/5.",
+  "steps": [
+   "Draw a bar for 9/15 and a bar for 1/5, the same length.",
+   "The parts are not the same size.",
+   "Fifths and fifteenths: split each fifth into 3. 1/5 = 3/15.",
+   "Subtract the numerators: 9 − 3 = 6. The denominator stays 15.",
+   "So 9/15 − 1/5 = 9/15 − 3/15 = 6/15."
+  ],
+  "why": "We can only subtract parts of the same size, so we change to one size first.",
+  "say": [
+   "Make the parts the same size.",
+   "1 fifth = 3 fifteenths.",
+   "Subtract the numerators."
+  ],
+  "answer": "1/5 = 3/15; 9/15 − 3/15 = 6/15"
+ },
+ "ido-2": {
+  "goal": "We find: the difference between 7/10 and 1/5.",
+  "steps": [
+   "Draw a bar for 7/10 and a bar for 1/5, the same length.",
+   "The parts are not the same size.",
+   "Fifths and tenths: split each fifth into 2. 1/5 = 2/10.",
+   "Subtract the numerators: 7 − 2 = 5. The denominator stays 10.",
+   "So 7/10 − 1/5 = 7/10 − 2/10 = 5/10."
+  ],
+  "why": "We can only subtract parts of the same size, so we change to one size first.",
+  "say": [
+   "Make the parts the same size.",
+   "1 fifth = 2 tenths.",
+   "Subtract the numerators."
+  ],
+  "answer": "1/5 = 2/10; 7/10 − 2/10 = 5/10"
+ },
+ "wedo-0": {
+  "goal": "We find: 5/6 − 1/3.",
+  "steps": [
+   "Draw a bar for 5/6 and a bar for 1/3, the same length.",
+   "The parts are not the same size.",
+   "Thirds and sixths: split each third into 2. 1/3 = 2/6.",
+   "Subtract the numerators: 5 − 2 = 3. The denominator stays 6.",
+   "So 5/6 − 1/3 = 5/6 − 2/6 = 3/6."
+  ],
+  "why": "We can only subtract parts of the same size, so we change to one size first.",
+  "say": [
+   "Make the parts the same size.",
+   "1 third = 2 sixths.",
+   "Subtract the numerators."
+  ],
+  "answer": "1/3 = 2/6; 5/6 − 2/6 = 3/6"
+ },
+ "wedo-1": {
+  "goal": "We find: 7/8 − 1/4.",
+  "steps": [
+   "Draw a bar for 7/8 and a bar for 1/4, the same length.",
+   "The parts are not the same size.",
+   "Fourths and eighths: split each fourth into 2. 1/4 = 2/8.",
+   "Subtract the numerators: 7 − 2 = 5. The denominator stays 8.",
+   "So 7/8 − 1/4 = 7/8 − 2/8 = 5/8."
+  ],
+  "why": "We can only subtract parts of the same size, so we change to one size first.",
+  "say": [
+   "Make the parts the same size.",
+   "1 fourth = 2 eighths.",
+   "Subtract the numerators."
+  ],
+  "answer": "1/4 = 2/8; 7/8 − 2/8 = 5/8"
+ },
+ "wedo-2": {
+  "goal": "We find: 11/12 − 2/3.",
+  "steps": [
+   "Draw a bar for 11/12 and a bar for 2/3, the same length.",
+   "The parts are not the same size.",
+   "Thirds and twelfths: split each third into 4. 2/3 = 8/12.",
+   "Subtract the numerators: 11 − 8 = 3. The denominator stays 12.",
+   "So 11/12 − 2/3 = 11/12 − 8/12 = 3/12."
+  ],
+  "why": "We can only subtract parts of the same size, so we change to one size first.",
+  "say": [
+   "Make the parts the same size.",
+   "2 thirds = 8 twelfths.",
+   "Subtract the numerators."
+  ],
+  "answer": "2/3 = 8/12; 11/12 − 8/12 = 3/12"
+ },
+ "youdo-0": {
+  "goal": "We find: 5/6 − 2/3.",
+  "steps": [
+   "Draw a bar for 5/6 and a bar for 2/3, the same length.",
+   "The parts are not the same size.",
+   "Thirds and sixths: split each third into 2. 2/3 = 4/6.",
+   "Subtract the numerators: 5 − 4 = 1. The denominator stays 6.",
+   "So 5/6 − 2/3 = 5/6 − 4/6 = 1/6."
+  ],
+  "why": "We can only subtract parts of the same size, so we change to one size first.",
+  "say": [
+   "Make the parts the same size.",
+   "2 thirds = 4 sixths.",
+   "Subtract the numerators."
+  ],
+  "answer": "2/3 = 4/6; 5/6 − 4/6 = 1/6"
+ },
+ "youdo-1": {
+  "goal": "We find: 7/8 − 3/4.",
+  "steps": [
+   "Draw a bar for 7/8 and a bar for 3/4, the same length.",
+   "The parts are not the same size.",
+   "Fourths and eighths: split each fourth into 2. 3/4 = 6/8.",
+   "Subtract the numerators: 7 − 6 = 1. The denominator stays 8.",
+   "So 7/8 − 3/4 = 7/8 − 6/8 = 1/8."
+  ],
+  "why": "We can only subtract parts of the same size, so we change to one size first.",
+  "say": [
+   "Make the parts the same size.",
+   "3 fourths = 6 eighths.",
+   "Subtract the numerators."
+  ],
+  "answer": "3/4 = 6/8; 7/8 − 6/8 = 1/8"
+ },
+ "youdo-2": {
+  "goal": "We find: 9/10 − 2/5.",
+  "steps": [
+   "Draw a bar for 9/10 and a bar for 2/5, the same length.",
+   "The parts are not the same size.",
+   "Fifths and tenths: split each fifth into 2. 2/5 = 4/10.",
+   "Subtract the numerators: 9 − 4 = 5. The denominator stays 10.",
+   "So 9/10 − 2/5 = 9/10 − 4/10 = 5/10."
+  ],
+  "why": "We can only subtract parts of the same size, so we change to one size first.",
+  "say": [
+   "Make the parts the same size.",
+   "2 fifths = 4 tenths.",
+   "Subtract the numerators."
+  ],
+  "answer": "2/5 = 4/10; 9/10 − 4/10 = 5/10"
+ },
+ "youdo-3": {
+  "goal": "We find: 4/5 − 3/20.",
+  "steps": [
+   "Draw a bar for 4/5 and a bar for 3/20, the same length.",
+   "The parts are not the same size.",
+   "Fifths and twentieths: split each fifth into 4. 4/5 = 16/20.",
+   "Subtract the numerators: 16 − 3 = 13. The denominator stays 20.",
+   "So 4/5 − 3/20 = 16/20 − 3/20 = 13/20."
+  ],
+  "why": "We can only subtract parts of the same size, so we change to one size first.",
+  "say": [
+   "Make the parts the same size.",
+   "4 fifths = 16 twentieths.",
+   "Subtract the numerators."
+  ],
+  "answer": "4/5 = 16/20; 16/20 − 3/20 = 13/20"
+ },
+ "youdo-6": {
+  "goal": "We find: how much further Jassim walks.",
+  "steps": [
+   "Further means find the difference: subtract.",
+   "Draw a bar for 7/9 and a bar for 2/3, the same length.",
+   "The parts are not the same size.",
+   "Thirds and ninths: split each third into 3. 2/3 = 6/9.",
+   "Subtract the numerators: 7 − 6 = 1. The denominator stays 9.",
+   "So Jassim walks 7/9 − 6/9 = 1/9 km further."
+  ],
+  "why": "We can only subtract parts of the same size, so we change to one size first.",
+  "say": [
+   "Make the parts the same size.",
+   "2 thirds = 6 ninths.",
+   "Subtract the numerators."
+  ],
+  "answer": "2/3 = 6/9; 7/9 − 6/9 = 1/9 km"
+ },
+ "pre-0": {
+  "goal": "We find: 7/10 − 3/10.",
+  "steps": [
+   "The parts are all tenths: the same size.",
+   "Shade 7 tenths. Cross out 3 of them: 4 tenths are left.",
+   "Subtract the numerators: 7 − 3 = 4. The denominator stays 10.",
+   "So 7/10 − 3/10 = 4/10."
+  ],
+  "why": "The parts are all the same size, so we take away parts and count what is left.",
+  "say": [
+   "Same size parts.",
+   "I subtract the numerators.",
+   "The denominator stays 10."
+  ],
+  "answer": "4/10"
+ }
+}

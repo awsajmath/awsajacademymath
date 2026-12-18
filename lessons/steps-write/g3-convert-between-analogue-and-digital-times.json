@@ -96,5 +96,21 @@
    "Short hand between 4 and 5."
   ],
   "answer": "Minute hand on 6. Hour hand halfway between 4 and 5."
+ },
+ "warm-2": {
+  "goal": "We find: the total.",
+  "steps": [
+   "The parts are QR 250 and QR 125. The whole is the total.",
+   "Line up ones under ones. Add the ones, then tens, then hundreds.",
+   "Add the parts: 250 + 125 = 375.",
+   "So the total is QR 375."
+  ],
+  "why": "The whole is the two parts put together.",
+  "say": [
+   "Put the parts together.",
+   "250 + 125 = 375.",
+   "The total is QR 375."
+  ],
+  "answer": "QR 375"
  }
 }

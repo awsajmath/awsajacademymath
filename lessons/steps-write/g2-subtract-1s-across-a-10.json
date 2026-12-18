@@ -78,5 +78,21 @@
    "Write what it is worth."
   ],
   "answer": "The missing part is 20."
+ },
+ "warm-3": {
+  "goal": "We find: what is left when 20 dh is taken from 50 dh.",
+  "steps": [
+   "Draw a number line. Start at 20 dh. Count up to 50 dh.",
+   "Jump 30 dh from 20 dh to 50 dh.",
+   "Check: 20 + 30 = 50.",
+   "So 50 dh − 20 dh = 30 dh."
+  ],
+  "why": "Counting up from the smaller amount finds the gap, which is the difference.",
+  "say": [
+   "5 tens take away 2 tens",
+   "is 3 tens.",
+   "It is 30 dirhams."
+  ],
+  "answer": "30 dh"
  }
 }

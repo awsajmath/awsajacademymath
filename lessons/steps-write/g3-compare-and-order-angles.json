@@ -1,0 +1,18 @@
+{
+ "warm-1": {
+  "goal": "We find: QR 3 + QR 2 and 50 dh.",
+  "steps": [
+   "Write the amounts in a chart: riyals and dirhams.",
+   "Add the dirhams: 0 + 50 = 50.",
+   "Add the riyals: 3 + 2 = 5.",
+   "So the total is QR 5 and 50 dh."
+  ],
+  "why": "We add riyals with riyals and dirhams with dirhams.",
+  "say": [
+   "Riyals with riyals.",
+   "Dirhams with dirhams.",
+   "QR 5 and 50 dh."
+  ],
+  "answer": "QR 5 and 50 dh"
+ }
+}

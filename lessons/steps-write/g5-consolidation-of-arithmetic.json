@@ -49,5 +49,21 @@
    "Write each answer on top."
   ],
   "answer": "1,296 ÷ 6 = 216."
+ },
+ "warm-3": {
+  "goal": "We find: 1 fourth + 2 fourths.",
+  "steps": [
+   "Shade 1 fourth on a bar of 4 equal parts.",
+   "Shade 2 fourths more.",
+   "The parts are the same size: add the numerators. 1 + 2 = 3.",
+   "So 1/4 + 2/4 = 3/4. The denominator stays 4."
+  ],
+  "why": "The parts are the same size, so we count them and the denominator stays the same.",
+  "say": [
+   "1 fourth plus 2 fourths",
+   "Add the numerators",
+   "The denominator stays 4"
+  ],
+  "answer": "3/4"
  }
 }

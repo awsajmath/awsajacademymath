@@ -30,5 +30,197 @@
    "It is 90 dh."
   ],
   "answer": "The total is 90 dh."
+ },
+ "exit-0": {
+  "goal": "We find: the change from QR 10.",
+  "steps": [
+   "Draw a number line from QR 6 to QR 10.",
+   "Jump QR 4 from QR 6 to QR 10. Check: 6 + 4 = 10.",
+   "So the change is QR 4."
+  ],
+  "why": "Counting up from the price to the money paid gives the change.",
+  "say": [
+   "I count up from the cost.",
+   "QR 6 to QR 10.",
+   "The change is QR 4."
+  ],
+  "answer": "QR 4",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: the change from QR 5.",
+  "steps": [
+   "Draw a number line from QR 1 and 30 dh to QR 5.",
+   "Jump 70 dh to QR 2.",
+   "Jump QR 3 from QR 2 to QR 5.",
+   "So the change is QR 3 and 70 dh."
+  ],
+  "why": "Counting up from the price to the money paid gives the change.",
+  "say": [
+   "I count up to QR 2.",
+   "Then I count to QR 5.",
+   "QR 3 and 70 dh."
+  ],
+  "answer": "QR 3 and 70 dh",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: the change from QR 10.",
+  "steps": [
+   "Draw a number line from QR 6 to QR 10.",
+   "Jump QR 4 from QR 6 to QR 10. Check: 6 + 4 = 10.",
+   "So the change is QR 4."
+  ],
+  "why": "Counting up from the price to the money paid gives the change.",
+  "say": [
+   "I count up from the cost.",
+   "QR 6 to QR 10.",
+   "The change is QR 4."
+  ],
+  "answer": "QR 4"
+ },
+ "ido-1": {
+  "goal": "We find: the change from QR 5.",
+  "steps": [
+   "Draw a number line from QR 2 and 60 dh to QR 5.",
+   "Jump 40 dh to QR 3.",
+   "Jump QR 2 from QR 3 to QR 5.",
+   "So the change is QR 2 and 40 dh."
+  ],
+  "why": "Counting up from the price to the money paid gives the change.",
+  "say": [
+   "I count up to QR 3.",
+   "Then I count to QR 5.",
+   "QR 2 and 40 dh."
+  ],
+  "answer": "Change: QR 2 and 40 dh."
+ },
+ "pre-1": {
+  "goal": "We find: QR 10 − QR 4.",
+  "steps": [
+   "Draw a number line from QR 4 to QR 10.",
+   "Jump QR 6 to QR 10. Check: 4 + 6 = 10.",
+   "So QR 10 − QR 4 = QR 6."
+  ],
+  "why": "Counting up from 4 to 10 finds the difference.",
+  "say": [
+   "I count up from 4.",
+   "4 and 6 make 10.",
+   "The answer is QR 6."
+  ],
+  "answer": "QR 6"
+ },
+ "wedo-0": {
+  "goal": "We find: the change from QR 10.",
+  "steps": [
+   "Draw a number line from QR 2 to QR 10.",
+   "Jump QR 8 from QR 2 to QR 10. Check: 2 + 8 = 10.",
+   "So the change is QR 8."
+  ],
+  "why": "Counting up from the price to the money paid gives the change.",
+  "say": [
+   "I count up from the cost.",
+   "QR 2 to QR 10.",
+   "The change is QR 8."
+  ],
+  "answer": "QR 8"
+ },
+ "wedo-1": {
+  "goal": "We find: the change from QR 10.",
+  "steps": [
+   "Draw a number line from QR 8 and 50 dh to QR 10.",
+   "Jump 50 dh to QR 9.",
+   "Jump QR 1 from QR 9 to QR 10.",
+   "So the change is QR 1 and 50 dh."
+  ],
+  "why": "Counting up from the price to the money paid gives the change.",
+  "say": [
+   "I count up to QR 9.",
+   "Then I count to QR 10.",
+   "QR 1 and 50 dh."
+  ],
+  "answer": "QR 1 and 50 dh"
+ },
+ "youdo-0": {
+  "goal": "We find: the change from QR 10.",
+  "steps": [
+   "Draw a number line from QR 4 to QR 10.",
+   "Jump QR 6 from QR 4 to QR 10. Check: 4 + 6 = 10.",
+   "So the change is QR 6."
+  ],
+  "why": "Counting up from the price to the money paid gives the change.",
+  "say": [
+   "I count up from the cost.",
+   "QR 4 to QR 10.",
+   "The change is QR 6."
+  ],
+  "answer": "QR 6"
+ },
+ "youdo-1": {
+  "goal": "We find: the change from QR 1.",
+  "steps": [
+   "QR 1 is 100 dh. Draw a number line from 70 dh to 100 dh.",
+   "Jump 30 dh to QR 1. Check: 70 + 30 = 100.",
+   "So the change is 30 dh."
+  ],
+  "why": "Counting up from the price to the money paid gives the change.",
+  "say": [
+   "QR 1 is 100 dh.",
+   "70 and 30 make 100.",
+   "The change is 30 dh."
+  ],
+  "answer": "30 dh"
+ },
+ "youdo-2": {
+  "goal": "We find: the change, by subtracting in columns.",
+  "steps": [
+   "Write 100 dh on top, 35 dh under it, ones under ones.",
+   "Ones: 0 is not enough. Exchange 1 hundred for 10 tens.",
+   "Then exchange 1 ten for 10 ones: 9 tens and 10 ones.",
+   "Ones: 10 − 5 = 5. Tens: 9 − 3 = 6.",
+   "So 100 − 35 = 65. The change is 65 dh."
+  ],
+  "why": "Each column is taken away, and an exchange gives enough to take away.",
+  "say": [
+   "I exchange 1 hundred,",
+   "then 1 ten.",
+   "The change is 65 dh."
+  ],
+  "answer": "65 dh"
+ },
+ "youdo-3": {
+  "goal": "We find: the change from QR 10.",
+  "steps": [
+   "Draw a number line from QR 8 and 75 dh to QR 10.",
+   "Jump 5 dh to QR 8 and 80 dh. Jump 20 dh to QR 9.",
+   "Add the dirham jumps: 5 + 20 = 25.",
+   "Jump QR 1 from QR 9 to QR 10.",
+   "So the change is QR 1 and 25 dh."
+  ],
+  "why": "Counting up from the price to the money paid gives the change.",
+  "say": [
+   "I count up to QR 9.",
+   "Then I count to QR 10.",
+   "QR 1 and 25 dh."
+  ],
+  "answer": "QR 1 and 25 dh"
+ },
+ "youdo-7": {
+  "goal": "We find: the total cost and the change from QR 10.",
+  "steps": [
+   "The whole is QR 10. The parts are the two tickets and the change.",
+   "Riyals: 3 + 2 = 5. Dirhams: 60 + 85 = 145.",
+   "145 dh is 1 riyal 45 dirhams. The total is QR 6 and 45 dh.",
+   "Count up from QR 6 and 45 dh. Jump 55 dh to QR 7.",
+   "Jump QR 3 from QR 7 to QR 10.",
+   "So the total is QR 6 and 45 dh. The change is QR 3 and 55 dh."
+  ],
+  "why": "The change is what is left of QR 10 after the total cost.",
+  "say": [
+   "First add the costs.",
+   "Then count up to QR 10.",
+   "Change: QR 3 and 55 dh."
+  ],
+  "answer": "Total QR 6 and 45 dh. Change QR 3 and 55 dh."
  }
 }

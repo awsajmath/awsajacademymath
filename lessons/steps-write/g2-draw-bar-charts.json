@@ -14,5 +14,20 @@
    "10 and 5 is 15."
   ],
   "answer": "9 + 6 = 15."
+ },
+ "warm-2": {
+  "goal": "We find: the total.",
+  "steps": [
+   "The parts are 25 dh and 5 dh. The whole is the total.",
+   "Add the parts: 25 + 5 = 30.",
+   "So the total is 30 dh."
+  ],
+  "why": "The whole is the two parts put together.",
+  "say": [
+   "Put the parts together.",
+   "25 + 5 = 30.",
+   "The total is 30 dh."
+  ],
+  "answer": "30 dh"
  }
 }

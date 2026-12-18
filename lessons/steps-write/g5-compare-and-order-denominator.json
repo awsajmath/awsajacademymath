@@ -1,0 +1,18 @@
+{
+ "warm-2": {
+  "goal": "We find: the coordinates of B.",
+  "steps": [
+   "Start at 0. Go along the x-axis to 5, right under B.",
+   "Then go up to B. Count the squares: 1.",
+   "So B is (5, 1): along first, then up."
+  ],
+  "why": "Along first, then up: the first number is always the x-coordinate.",
+  "say": [
+   "Along first, then up.",
+   "Along 5, up 1.",
+   "B is at (5, 1)."
+  ],
+  "answer": "(5, 1)",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ }
+}

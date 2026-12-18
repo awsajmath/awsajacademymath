@@ -13,5 +13,20 @@
    "3 km = 3,000 m."
   ],
   "answer": "3 km = 3,000 m."
+ },
+ "warm-3": {
+  "goal": "We find: 2 fifths + 1 fifth.",
+  "steps": [
+   "Shade 2 fifths, then 1 fifth more, on a bar of 5 equal parts.",
+   "The parts are the same size: add the numerators. 2 + 1 = 3.",
+   "So 2 fifths + 1 fifth = 3 fifths. The denominator stays 5."
+  ],
+  "why": "The parts are all fifths, so we count them; the denominator stays 5.",
+  "say": [
+   "Both are fifths.",
+   "2 + 1 = 3.",
+   "The total is 3 fifths."
+  ],
+  "answer": "3 fifths (2/5 + 1/5 = 3/5)"
  }
 }

@@ -13,5 +13,287 @@
    "3 m = 300 cm."
   ],
   "answer": "3 m = 300 cm."
+ },
+ "exit-0": {
+  "goal": "We find: the new coordinates after 2 right and 4 up.",
+  "steps": [
+   "Find (5, 3): 5 along, 3 up. The move starts here.",
+   "2 right changes the x-coordinate: 5 + 2 = 7.",
+   "4 up changes the y-coordinate: 3 + 4 = 7.",
+   "So the new coordinates are (7, 7)."
+  ],
+  "why": "Right and left change the x-coordinate; up and down change the y-coordinate.",
+  "say": [
+   "Right and up add.",
+   "Left and down subtract."
+  ],
+  "answer": "(7, 7)",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: the new coordinates after 3 left and 5 down.",
+  "steps": [
+   "Find (8, 6): 8 along, 6 up. The move starts here.",
+   "3 left changes the x-coordinate: 8 − 3 = 5.",
+   "5 down changes the y-coordinate: 6 − 5 = 1.",
+   "So the new coordinates are (5, 1)."
+  ],
+  "why": "Right and left change the x-coordinate; up and down change the y-coordinate.",
+  "say": [
+   "Right and up add.",
+   "Left and down subtract."
+  ],
+  "answer": "(5, 1)",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: the new coordinates after 4 squares right.",
+  "steps": [
+   "Find A: 1 along, 4 up. A is (1, 4).",
+   "4 right changes the x-coordinate: 1 + 4 = 5.",
+   "There is no move up or down, so y stays 4.",
+   "So the new coordinates are (5, 4)."
+  ],
+  "why": "Right and left change the x-coordinate; up and down change the y-coordinate.",
+  "say": [
+   "Right and up add.",
+   "Left and down subtract."
+  ],
+  "answer": "(5, 4)",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "ido-1": {
+  "goal": "We find: the new coordinates after 1 right and 2 up.",
+  "steps": [
+   "Find B: 9 along, 6 up. B is (9, 6).",
+   "1 right changes the x-coordinate: 9 + 1 = 10.",
+   "2 up changes the y-coordinate: 6 + 2 = 8.",
+   "So the new coordinates are (10, 8)."
+  ],
+  "why": "Right and left change the x-coordinate; up and down change the y-coordinate.",
+  "say": [
+   "Right and up add.",
+   "Left and down subtract."
+  ],
+  "answer": "(10, 8)",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-0": {
+  "goal": "We find: the new coordinates after 1 left and 2 down.",
+  "steps": [
+   "Find (9, 6): 9 along, 6 up. The move starts here.",
+   "1 left changes the x-coordinate: 9 − 1 = 8.",
+   "2 down changes the y-coordinate: 6 − 2 = 4.",
+   "So the new coordinates are (8, 4)."
+  ],
+  "why": "Right and left change the x-coordinate; up and down change the y-coordinate.",
+  "say": [
+   "Right and up add.",
+   "Left and down subtract."
+  ],
+  "answer": "(8, 4)"
+ },
+ "wedo-1": {
+  "goal": "We find: the new coordinates after 4 right and 3 down.",
+  "steps": [
+   "Find (2, 7): 2 along, 7 up. The move starts here.",
+   "4 right changes the x-coordinate: 2 + 4 = 6.",
+   "3 down changes the y-coordinate: 7 − 3 = 4.",
+   "So the new coordinates are (6, 4)."
+  ],
+  "why": "Right and left change the x-coordinate; up and down change the y-coordinate.",
+  "say": [
+   "Right and up add.",
+   "Left and down subtract."
+  ],
+  "answer": "(6, 4)"
+ },
+ "youdo-0": {
+  "goal": "We find: the new coordinates after 3 squares right.",
+  "steps": [
+   "Find (2, 3): 2 along, 3 up. The move starts here.",
+   "3 right changes the x-coordinate: 2 + 3 = 5.",
+   "There is no move up or down, so y stays 3.",
+   "So the new coordinates are (5, 3)."
+  ],
+  "why": "Right and left change the x-coordinate; up and down change the y-coordinate.",
+  "say": [
+   "Right and up add.",
+   "Left and down subtract."
+  ],
+  "answer": "(5, 3)"
+ },
+ "youdo-1": {
+  "goal": "We find: the new coordinates after 2 squares down.",
+  "steps": [
+   "Find (6, 7): 6 along, 7 up. The move starts here.",
+   "There is no move right or left, so x stays 6.",
+   "2 down changes the y-coordinate: 7 − 2 = 5.",
+   "So the new coordinates are (6, 5)."
+  ],
+  "why": "Right and left change the x-coordinate; up and down change the y-coordinate.",
+  "say": [
+   "Right and up add.",
+   "Left and down subtract."
+  ],
+  "answer": "(6, 5)"
+ },
+ "youdo-4": {
+  "goal": "We find: the new coordinates after 10 right and 5 down.",
+  "steps": [
+   "Find (15, 20): 15 along, 20 up. The move starts here.",
+   "10 right changes the x-coordinate: 15 + 10 = 25.",
+   "5 down changes the y-coordinate: 20 − 5 = 15.",
+   "So the new coordinates are (25, 15)."
+  ],
+  "why": "Right and left change the x-coordinate; up and down change the y-coordinate.",
+  "say": [
+   "Right and up add.",
+   "Left and down subtract."
+  ],
+  "answer": "(25, 15)"
+ },
+ "youdo-8": {
+  "goal": "We find: the new coordinates after 5 squares right.",
+  "steps": [
+   "Find (3, 4): 3 along, 4 up. The move starts here.",
+   "5 right changes the x-coordinate: 3 + 5 = 8.",
+   "There is no move up or down, so y stays 4.",
+   "So the new coordinates are (8, 4)."
+  ],
+  "why": "Right and left change the x-coordinate; up and down change the y-coordinate.",
+  "say": [
+   "Right and up add.",
+   "Left and down subtract."
+  ],
+  "answer": "(8, 4)"
+ },
+ "youdo-9": {
+  "goal": "We find: the new coordinates after 3 squares down.",
+  "steps": [
+   "Find (7, 9): 7 along, 9 up. The move starts here.",
+   "There is no move right or left, so x stays 7.",
+   "3 down changes the y-coordinate: 9 − 3 = 6.",
+   "So the new coordinates are (7, 6)."
+  ],
+  "why": "Right and left change the x-coordinate; up and down change the y-coordinate.",
+  "say": [
+   "Right and up add.",
+   "Left and down subtract."
+  ],
+  "answer": "(7, 6)"
+ },
+ "pre-0": {
+  "goal": "We find: the coordinates of A.",
+  "steps": [
+   "Start at 0. Go along the x-axis to 4, right under A.",
+   "Then go up to A: 3 up.",
+   "So A is (4, 3): along first, then up."
+  ],
+  "why": "The first number tells how far along; the second tells how far up.",
+  "say": [
+   "Along first,",
+   "then up.",
+   "A is (4, 3)."
+  ],
+  "answer": "(4, 3)",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "pre-2": {
+  "goal": "We find: how many squares from A to B.",
+  "steps": [
+   "Start at A, at x = 2. Count the squares right to B.",
+   "B is at x = 6. Count jumps, not dots: 6 − 2 = 4.",
+   "So A to B is 4 squares."
+  ],
+  "why": "Each jump is one square, so counting jumps gives the distance.",
+  "say": [
+   "Count the jumps,",
+   "not the dots.",
+   "4 squares."
+  ],
+  "answer": "4",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-5": {
+  "goal": "We find: the move from A to B.",
+  "steps": [
+   "A is (2, 3). B is (6, 5).",
+   "Count right from A until you are right under B: 4 squares.",
+   "Then count up to B: 2 squares.",
+   "So from A to B: 4 squares right, 2 squares up."
+  ],
+  "why": "Right or left changes x and up or down changes y, so we count each way.",
+  "say": [
+   "Across first,",
+   "then up.",
+   "4 right, 2 up."
+  ],
+  "answer": "4 right and 2 up",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "ido-2": {
+  "goal": "We find: the new vertices after 3 right and 5 up.",
+  "steps": [
+   "Each vertex moves 3 right and 5 up.",
+   "(1, 1) → (4, 6). (4, 1) → (7, 6).",
+   "(4, 3) → (7, 8). (1, 3) → (4, 8).",
+   "So the new vertices are (4, 6), (7, 6), (7, 8), (4, 8)."
+  ],
+  "why": "A translation moves every vertex the same way, so the shape stays the same.",
+  "say": [
+   "Every vertex moves",
+   "the same way."
+  ],
+  "answer": "Image vertices (4, 6), (7, 6), (7, 8), (4, 8).",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-10": {
+  "goal": "We find: the new vertices after 2 right and 3 up.",
+  "steps": [
+   "Each vertex moves 2 right and 3 up.",
+   "(2, 1) → (4, 4). (5, 1) → (7, 4).",
+   "(2, 4) → (4, 7).",
+   "So the new vertices are (4, 4), (7, 4), (4, 7)."
+  ],
+  "why": "A translation moves every vertex the same way, so the shape stays the same.",
+  "say": [
+   "Every vertex moves",
+   "the same way."
+  ],
+  "answer": "Image vertices (4, 4), (7, 4), (4, 7).",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-2": {
+  "goal": "We find: the new vertices after 4 right.",
+  "steps": [
+   "Each vertex moves 4 right.",
+   "(1, 2) → (5, 2). (3, 2) → (7, 2).",
+   "(1, 5) → (5, 5).",
+   "So the new vertices are (5, 2), (7, 2), (5, 5)."
+  ],
+  "why": "A translation moves every vertex the same way, so the shape stays the same.",
+  "say": [
+   "Every vertex moves",
+   "the same way."
+  ],
+  "answer": "Image vertices (5, 2), (7, 2), (5, 5).",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-6": {
+  "goal": "We find: the new vertices after 3 right and 4 up.",
+  "steps": [
+   "Each vertex moves 3 right and 4 up.",
+   "3 right: add 3 to each x. 4 up: add 4 to each y.",
+   "(2, 1) → (5, 5). (6, 1) → (9, 5).",
+   "(6, 4) → (9, 8). (2, 4) → (5, 8).",
+   "So the new vertices are (5, 5), (9, 5), (9, 8), (5, 8)."
+  ],
+  "why": "A translation moves every vertex the same way, so the shape stays the same.",
+  "say": [
+   "Every vertex moves",
+   "the same way."
+  ],
+  "answer": "(5, 5), (9, 5), (9, 8), (5, 8)"
  }
 }

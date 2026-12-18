@@ -63,5 +63,38 @@
    "Kilo means 1,000."
   ],
   "answer": "1 kg = 1,000 g. Circle 1,000."
+ },
+ "ido-2": {
+  "goal": "We find: the total cost of the notebook and the pen.",
+  "steps": [
+   "Write QR 4.50 and QR 2.25 in a chart: riyals, then dirhams.",
+   "Add the dirhams: 50 + 25 = 75 dh.",
+   "Add the riyals: 4 + 2 = 6 riyals.",
+   "So the total cost is QR 6.75."
+  ],
+  "why": "Total cost means both prices together, so we add riyals to riyals and dirhams to dirhams.",
+  "say": [
+   "Total means I add.",
+   "Dirhams: 50 and 25 is 75.",
+   "Riyals: 4 and 2 is 6."
+  ],
+  "answer": "QR 6.75"
+ },
+ "wedo-2": {
+  "goal": "We find: Ali's change from QR 10.",
+  "steps": [
+   "Draw a number line. Start at QR 3.75.",
+   "Jump 25 dh to QR 4.00.",
+   "Jump QR 6 to QR 10.",
+   "Add the jumps: QR 6 and 25 dh.",
+   "So the change is QR 6.25."
+  ],
+  "why": "Change is the money back, so we count up from the price to the money given.",
+  "say": [
+   "Change is money back.",
+   "Count up from QR 3.75.",
+   "The change is QR 6.25."
+  ],
+  "answer": "QR 6.25"
  }
 }

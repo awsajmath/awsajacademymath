@@ -1,0 +1,226 @@
+{
+ "exit-0": {
+  "goal": "We find: how A moves to B.",
+  "steps": [
+   "Start at A. Count the squares right until you reach B.",
+   "A to B: 2 squares right. No other move.",
+   "So the translation is 2 squares right."
+  ],
+  "why": "A translation slides a point: we count the squares it moves and say which way.",
+  "say": [
+   "Count the squares, not the dots.",
+   "2 squares right."
+  ],
+  "answer": "2 squares right",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: how X moves to Y.",
+  "steps": [
+   "Start at X. Count the squares right until you are right under Y.",
+   "That is 2 squares right.",
+   "Then count the squares up to Y: 5 squares up.",
+   "So the translation is 2 squares right and 5 squares up."
+  ],
+  "why": "A translation slides a point: we count the squares across first, then up or down.",
+  "say": [
+   "Across first, then up or down.",
+   "2 squares right.",
+   "5 squares up."
+  ],
+  "answer": "2 squares right and 5 squares up",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "ido-0": {
+  "goal": "We find: how A moves to B.",
+  "steps": [
+   "Start at A. Count the squares right until you reach B.",
+   "A to B: 3 squares right. No other move.",
+   "So the translation is 3 squares right."
+  ],
+  "why": "A translation slides a point: we count the squares it moves and say which way.",
+  "say": [
+   "Count the squares, not the dots.",
+   "3 squares right."
+  ],
+  "answer": "3 squares right",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "ido-1": {
+  "goal": "We find: how B moves to C.",
+  "steps": [
+   "Start at B. Count the squares left until you are right above C.",
+   "That is 3 squares left.",
+   "Then count the squares down to C: 2 squares down.",
+   "So the translation is 3 squares left and 2 squares down."
+  ],
+  "why": "A translation slides a point: we count the squares across first, then up or down.",
+  "say": [
+   "Across first, then up or down.",
+   "3 squares left.",
+   "2 squares down."
+  ],
+  "answer": "3 squares left and 2 squares down",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "pre-0": {
+  "goal": "We find: the coordinates of A.",
+  "steps": [
+   "Start at 0. Go along the x-axis to 3, right under A.",
+   "The x-coordinate is 3.",
+   "Then go up to A: 2. The y-coordinate is 2.",
+   "So A is (3, 2): along first, then up."
+  ],
+  "why": "The first number tells how far along, and the second tells how far up.",
+  "say": [
+   "Along first, then up.",
+   "A is at (3, 2)."
+  ],
+  "answer": "(3, 2)",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "pre-1": {
+  "goal": "We find: where A lands after 2 squares right.",
+  "steps": [
+   "Start at A (1, 3). Count 2 squares right, along the dashed line.",
+   "Moving right changes x: 1 + 2 = 3.",
+   "Moving right does not change y. y stays 3.",
+   "So the new point is (3, 3)."
+  ],
+  "why": "A move right changes only how far along, so only the first number changes.",
+  "say": [
+   "Right changes x.",
+   "y stays 3.",
+   "The new point is (3, 3)."
+  ],
+  "answer": "(3, 3)"
+ },
+ "pre-2": {
+  "goal": "We find: how many squares from A to B.",
+  "steps": [
+   "Start at A. Count the squares right or left until you reach B.",
+   "Count the jumps, not the lines: 1, 2, 3, 4.",
+   "So there are 4 squares from A to B."
+  ],
+  "why": "Each jump from one line to the next is one square.",
+  "say": [
+   "I count the jumps.",
+   "There are 4 squares."
+  ],
+  "answer": "4 squares",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-0": {
+  "goal": "We find: how P moves to Q.",
+  "steps": [
+   "Start at P. Any squares right or left? No.",
+   "Count the squares up or down to Q: 4 squares up.",
+   "So the translation is 4 squares up."
+  ],
+  "why": "A translation slides a point: we count the squares it moves and say which way.",
+  "say": [
+   "Count the squares, not the dots.",
+   "4 squares up."
+  ],
+  "answer": "4 squares up",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-1": {
+  "goal": "We find: how D moves to E.",
+  "steps": [
+   "Start at D. Count the squares right until you are right above E.",
+   "That is 3 squares right.",
+   "Then count the squares down to E: 3 squares down.",
+   "So the translation is 3 squares right and 3 squares down."
+  ],
+  "why": "A translation slides a point: we count the squares across first, then up or down.",
+  "say": [
+   "Across first, then up or down.",
+   "3 squares right.",
+   "3 squares down."
+  ],
+  "answer": "3 squares right and 3 squares down",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-0": {
+  "goal": "We find: how A moves to B.",
+  "steps": [
+   "Start at A. Count the squares right until you reach B.",
+   "A to B: 4 squares right. No other move.",
+   "So the translation is 4 squares right."
+  ],
+  "why": "A translation slides a point: we count the squares it moves and say which way.",
+  "say": [
+   "Count the squares, not the dots.",
+   "4 squares right."
+  ],
+  "answer": "4 squares right",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-1": {
+  "goal": "We find: how C moves to D.",
+  "steps": [
+   "Start at C. Any squares right or left? No.",
+   "Count the squares up or down to D: 3 squares down.",
+   "So the translation is 3 squares down."
+  ],
+  "why": "A translation slides a point: we count the squares it moves and say which way.",
+  "say": [
+   "D is lower than C.",
+   "3 squares down."
+  ],
+  "answer": "3 squares down",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-2": {
+  "goal": "We find: how E moves to F.",
+  "steps": [
+   "Start at E. Count the squares right until you are right under F.",
+   "That is 2 squares right.",
+   "Then count the squares up to F: 3 squares up.",
+   "So the translation is 2 squares right and 3 squares up."
+  ],
+  "why": "A translation slides a point: we count the squares across first, then up or down.",
+  "say": [
+   "Across first, then up or down.",
+   "2 squares right.",
+   "3 squares up."
+  ],
+  "answer": "2 squares right and 3 squares up",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-3": {
+  "goal": "We find: how G moves to H.",
+  "steps": [
+   "Start at G. Count the squares left until you are right above H.",
+   "That is 4 squares left.",
+   "Then count the squares down to H: 2 squares down.",
+   "So the translation is 4 squares left and 2 squares down."
+  ],
+  "why": "A translation slides a point: we count the squares across first, then up or down.",
+  "say": [
+   "Across first, then up or down.",
+   "4 squares left.",
+   "2 squares down."
+  ],
+  "answer": "4 squares left and 2 squares down",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "warm-2": {
+  "goal": "We find: the total of QR 250 and QR 125.",
+  "steps": [
+   "Draw a bar model. The parts are QR 250 and QR 125.",
+   "The whole is the total.",
+   "Ones: 0 + 5 = 5. Tens: 5 + 2 = 7.",
+   "Hundreds: 2 + 1 = 3. No exchange.",
+   "So the total is QR 375. 250 + 125 = 375."
+  ],
+  "why": "Ones add to ones, tens to tens and hundreds to hundreds, so each place is added on its own.",
+  "say": [
+   "Ones under ones.",
+   "Tens under tens.",
+   "It is QR 375."
+  ],
+  "answer": "QR 375"
+ }
+}

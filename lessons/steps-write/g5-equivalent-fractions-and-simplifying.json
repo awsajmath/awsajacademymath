@@ -35,5 +35,21 @@
    "29 is prime."
   ],
   "answer": "29 is prime."
+ },
+ "warm-1": {
+  "goal": "We find: the coordinates of A.",
+  "steps": [
+   "Start at 0. Go along the x-axis to 3, right under A.",
+   "Then go up to A. Count the squares: 2.",
+   "So A is (3, 2): along first, then up."
+  ],
+  "why": "Along first, then up: the first number is always the x-coordinate.",
+  "say": [
+   "Along first, then up.",
+   "Along 3, up 2.",
+   "A is at (3, 2)."
+  ],
+  "answer": "(3, 2)",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  }
 }
