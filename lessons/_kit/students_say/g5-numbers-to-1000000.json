@@ -12,7 +12,7 @@
   "1c060000bc": "I read the *thousands group*, / then the ones group. | Thousands group: 512. / Ones group: 407. / The number is [512,407].",
   "c3961892ea": "The digit's place / gives its *value*. / The 3 is in the thousands. | 503,962 = 500,000 + [3,000] / + 900 + 60 + 2.",
   "cec6885dac": "I read the *thousands group*, / then the ones group. / A comma goes between. | The number is [326,158].",
-  "00696c5167": "An empty place / still needs a *0*. | No ten thousands: / the number is [308,105]. / Tiny is [not right].",
+  "d716bdbf11": "An empty place / still needs a *0*. | No ten thousands: / the number is [308,105]. / Majid is [not right].",
   "d88b31b814": "I add *2 thousands*. / Only the thousands digit changes. | 5 thousands + 2 = 7 thousands. / The number is [247,130].",
   "c55952094a": "I put each part / in its *place*. / An empty place gets a 0. | The total is [762,508].",
   "314da2dfcc": "The digit's place / gives its *value*. / The 6 is in the ten thousands. | The 6 is worth [60,000]. / I circle [c].",

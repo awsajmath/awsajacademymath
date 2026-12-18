@@ -23,7 +23,7 @@
   "bd0486bfcc": "I compare columns I know: / 7 and 14. / *B = 2 × A*. | 2 × 35 = [70]. / The B term is [70].",
   "13df258cbb": "Both start at 0. / I use each *rule* / again and again. | Add 4: 0, [4], [8], [12]. / Add 8: 0, [8], [16], [24].",
   "13e6df0e7f": "I compare terms / in the *same column*. / 8 is 2 jumps of 4. | Each Add 8 term is / [2] times the Add 4 term.",
-  "5366492837": "*3 times*, not 3 more. | 9 is [3] times 3. / 18 is [3] times 6. / Tiny is [not right].",
+  "43fa9fe07c": "*3 times*, not 3 more. | 9 is [3] times 3. / 18 is [3] times 6. / Amal is [not right].",
   "f931c96762": "Each car / has *4 wheels*. | Cars: 0, 1, 2, [3], [4]. / Wheels: 0, 4, [8], [12], [16]. / Wheels = [4] × cars.",
   "5ca85f4638": "B must be *4 times* A. / 4 × 2 = 8. / The jump is 8. | The rule is [add 8]. / 0, [8], [16], [24], [32]."
  }

@@ -13,7 +13,7 @@
   {"n": 11, "say": "Let's find the pictures that show 30.", "ask": "Which pictures show 30?", "look_for": {"right": "A and C. B is 21. D is 29.", "mistake": "Circles D (29)."}},
   {"n": 12, "say": "Let's complete a tens table.", "ask": "What goes in the box?", "look_for": {"right": "2 tens · 30 · 50 and 5 tens", "mistake": "Writes 3 in the number box."}},
   {"n": 13, "say": "Mona gets 10 points for each bean bag.", "ask": "How many bean bags are in the hoop?", "look_for": {"right": "5 bean bags", "mistake": "Writes 50: gives the points, not the bean bags."}},
-  {"n": 14, "say": "Let's check Tiny's idea about 19 and 20.", "ask": "Is Tiny right?", "look_for": {"right": "No.", "mistake": "Says yes: looks at the ones, 9 is greater than 0."}},
+  {"n": 14, "say": "Let's check Hamad's idea about 19 and 20.", "ask": "Is Hamad right?", "look_for": {"right": "No.", "mistake": "Says yes: looks at the ones, 9 is greater than 0."}},
   {"n": 15, "say": "Now try this one on your own.", "ask": "How many tens, and what number?", "look_for": {"right": "There are 2 tens in 20.", "mistake": "Guesses without looking at the picture."}},
   {"n": 16, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: There are 2 tens in 20.", "mistake": "Writes 2 in both boxes."}},
   {"n": 17, "say": "Show me what you learned today.", "ask": "How many tens, and what number?", "look_for": {"right": "There are 4 tens in 40.", "mistake": "Writes 4 in both boxes."}},
@@ -26,7 +26,7 @@
   {"n": 24, "say": "Let's find the pictures that show 40.", "ask": "Which pictures show 40?", "look_for": {"right": "A and C. B is 4. D is 39.", "mistake": "Circles B (4 single cubes)."}},
   {"n": 25, "say": "Each bag has 10 dates.", "ask": "How many dates are there?", "look_for": {"right": "50 dates", "mistake": "Writes 5: counts bags, not dates."}},
   {"n": 26, "say": "Khalid has 1 more ten than Omar.", "ask": "What is Khalid's number?", "look_for": {"right": "50", "mistake": "Writes 41: adds 1 one, not 1 ten."}},
-  {"n": 27, "say": "Let's check Tiny's idea about 19 and 20.", "ask": "Is Tiny right?", "look_for": {"right": "No.", "mistake": "Says yes: looks at the ones, 9 is greater than 0."}},
+  {"n": 27, "say": "Let's check Hamad's idea about 19 and 20.", "ask": "Is Hamad right?", "look_for": {"right": "No.", "mistake": "Says yes: looks at the ones, 9 is greater than 0."}},
   {"n": 28, "say": "Now try this one on your own.", "ask": "How many bean bags are in the hoop?", "look_for": {"right": "5 bean bags", "mistake": "Guesses without looking at the picture."}},
-  {"n": 29, "say": "Let's check Tiny's idea about 5 tens.", "ask": "Is Tiny right?", "look_for": {"right": "No. 5 tens is equal to 50.", "mistake": "Thinks 5 tens is equal to 5."}}
+  {"n": 29, "say": "Let's check Rania's idea about 5 tens.", "ask": "Is Rania right?", "look_for": {"right": "No. 5 tens is equal to 50.", "mistake": "Thinks 5 tens is equal to 5."}}
  ]}

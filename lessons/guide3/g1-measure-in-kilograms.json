@@ -13,7 +13,7 @@
   {"n": 11, "say": "Add the weights.", "ask": "What is 5 + 2 + 1?", "look_for": {"right": "8 kg", "mistake": "Writes 3 kg, counting the weights."}},
   {"n": 12, "say": "Find the jump first.", "ask": "What comes after 30 in 10s?", "look_for": {"right": "40; 60", "mistake": "Writes 31, counting in 1s."}},
   {"n": 13, "say": "Read where the pointer points.", "ask": "What number is the pointer on?", "look_for": {"right": "30 kg", "mistake": "Reads the mark next to the pointer."}},
-  {"n": 14, "say": "Look at the units on the 2 weights.", "ask": "Which is heavier, 1 g or 1 kg?", "look_for": {"right": "False. 1 kg is heavier.", "mistake": "Agrees with Tiny: the 2 weights look the same size."}},
+  {"n": 14, "say": "Look at the units on the 2 weights.", "ask": "Which is heavier, 1 g or 1 kg?", "look_for": {"right": "False. 1 kg is heavier.", "mistake": "Agrees with Jassim: the 2 weights look the same size."}},
   {"n": 15, "say": "Start at 1 star and go as far as you can.", "ask": "What do the weights add up to?", "look_for": {"right": "12 kg", "mistake": "Shows 9 kg only one way."}},
   {"n": 16, "say": "Now the next problem, on your own.", "ask": "What is your answer to problem 2?", "look_for": {"right": "17 kg", "mistake": "Skips a step: Read, Circle, Draw, Write, Solve."}},
   {"n": 17, "say": "Now the next problem, on your own.", "ask": "What is your answer to problem 3?", "look_for": {"right": "5 + 2 + 2 = 9; 5 + 2 + 1 + 1 = 9", "mistake": "Skips a step: Read, Circle, Draw, Write, Solve."}},

@@ -64,7 +64,7 @@ L = dict(
              a="100; 20; 5; 125"),
         dict(stars=3, prompt="5 classes share 365 pencils equally. Each class gives 20 pencils to the office. How many pencils does each class have now?",
              work=frs("365 ÷ 5 = {B}", "{B} − 20 = {B} pencils"), a="73; 73 − 20 = 53 pencils", multistep=True),
-        dict(stars=3, prompt="Tiny says: “317 ÷ 5 = 63 r 2.” Circle True or False. Explain how you know.",
+        dict(stars=3, prompt="Jassim says: “317 ÷ 5 = 63 r 2.” Circle True or False. Explain how you know.",
              work=TF + fr("5 × 63 = {B}" + SP + "{B} + 2 = {B}"), a="True. 5 × 63 = 315; 315 + 2 = 317."),
     ],
     exit=[
@@ -153,7 +153,7 @@ _NOTES = {
         N("In this problem pencils are shared, then given away.", "365 ÷ 5 = 73 (350 + 15: 70 + 3); 73 − 20 = 53.", ["365 ÷ 5 = 73.", "73 − 20 = 53.", "Write 53 pencils."],
           "Pre-teach “share equally”, “office”. Frame: “Each class has ___ pencils.”", "A bar model with 5 parts.", "Stopping at 73. Response: “They gave some away.”",
           tell="“2 steps: divide, then subtract.”", reveals="Divides in a 2-step story. Skip if overloaded.", tools=[BAR_T(365, 5, 73)]),
-        N("In this problem we check with multiplication.", "5 × 63 = 315 and 315 + 2 = 317, so Tiny is right.", ["5 × 63 = 315.", "315 + 2 = 317.", "Circle True."],
+        N("In this problem we check with multiplication.", "5 × 63 = 315 and 315 + 2 = 317, so Jassim is right.", ["5 × 63 = 315.", "315 + 2 = 317.", "Circle True."],
           "Frame: “I know because 5 × 63 = ___.”", "Multiplication chart.", "Circling False without checking. Response: “Multiply to check.”",
           tell="“× is the inverse of ÷.”", reveals="Checks a remainder with ×. Skip if overloaded.", tools=[MC_T(5)]),
     ],
@@ -220,7 +220,7 @@ _SUP = {
           ["Draw a bar of 365 with 5 equal parts of 73.", "Draw 1 part and cross out 20."], "“Share first. Then each class gives 20 away: subtract.”",
           "Partition 365 = 350 + 15: 70 + 3.", [BAR_T(365, 5, 73), PW_T(365, [350, 15])]),
         S(["Make 5 groups of 63 with place value counters.", "Count: 315.", "Add 2 more: 317."], ["Draw a bar of 5 parts of 63 and a small part of 2.", "The whole is 317."],
-          "“Multiply to check: 5 × 63 + 2 = 317, so Tiny is right.”", "5 × 60 = 300 and 5 × 3 = 15.", [{"k": "column", "op": "x", "a": 63, "b": 5}]),
+          "“Multiply to check: 5 × 63 + 2 = 317, so Jassim is right.”", "5 × 60 = 300 and 5 × 3 = 15.", [{"k": "column", "op": "x", "a": 63, "b": 5}]),
     ],
     "exit": [
         S(["Make 636 with counters.", "Share into 6 groups: 1 hundred, 0 tens, 1 one each."], ["Draw a part-whole model: 600 + 36."],

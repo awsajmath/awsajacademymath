@@ -93,7 +93,7 @@ L = dict(
     wedo=[
         dict(wide=True, prompt="The arrow faces N. It makes a half turn clockwise. Circle where it faces now.", svg=BIG(compass(None, ghost="N", turn=2)), work=DIR, a="S"),
         dict(prompt="The minute hand turns from 12 to 3. Circle the turn.", svg=BIG(clock(12, 15)), work=QW(), a="a) quarter turn clockwise"),
-        dict(prompt="Tiny says a half turn clockwise ends in the same place as a half turn counterclockwise. Is Tiny right? Circle Yes or No. Explain.",
+        dict(prompt="Wafa says a half turn clockwise ends in the same place as a half turn counterclockwise. Is Wafa right? Circle. Explain.",
              svg=BIG(row(compass("S", ghost="N", turn=2, r=70), compass("S", ghost="N", turn=2, cw=False, r=70), gap=30)), work=yes_no() + lines(1),
              a="Yes. Both turns end facing the opposite way (N to S)."),
     ],
@@ -137,12 +137,12 @@ L["guide"] = guide(
            "Size: quarter, half, three-quarter, full.", "Compass and clock: describe each turn.", "Then: where do you face after a turn?"],
     ido_watch=["<b>Mixes up the directions:</b> “Point the way a clock hand turns: that is clockwise.”", "<b>Counts the wrong quarters:</b> “Count each quarter: N to E is 1.”"],
     talk="Partner A gives a turn (“quarter turn clockwise”). Partner B turns their body and says where they face. Swap.",
-    wedo_watch=["<b>Says Tiny is wrong:</b> “Turn both ways. Where do you face?”", "<b>Thinks the minute hand turns counterclockwise:</b> “Watch a clock. Which way do the hands go?”"],
+    wedo_watch=["<b>Says Wafa is wrong:</b> “Turn both ways. Where do you face?”", "<b>Thinks the minute hand turns counterclockwise:</b> “Watch a clock. Which way do the hands go?”"],
     stuck="Stand up and do the turn with your body, facing the N wall first.",
     indep="Check every student's first ★ problem within 2 minutes. N, E, S, W cards on the classroom walls. Read each question aloud. The ★★★ 2-step turn has grid paper.",
     skip="Protect: size and direction of a turn. Leave the 2-step turns and the ★★★ problems until single turns are secure.",
     exits=["Quarter turn clockwise from N: E. Describes a turn and finds the direction.", "12 to 9: a three-quarter turn clockwise. Counts the quarters."],
-    show="Show the Tiny picture. “Do a half turn clockwise. Now counterclockwise. Where do you face?” (The same way.)",
+    show="Show Wafa's picture. “Do a half turn clockwise. Now counterclockwise. Where do you face?” (The same way.)",
     stems="“The arrow makes a ___ turn ___.” “It faces ___ now.” “4 quarter turns make a full turn.”",
     support="N, E, S, W wall cards, a geared clock, the turns tool, paper arrows.",
 )
@@ -178,8 +178,8 @@ attach(L, {
           "Turn your body.", "Saying E. Response: “A half turn is 2 quarters.”", tools=[TU(2)]),
         N("In this problem the clock hand turns.", "12 to 3 is a quarter of the clock face, clockwise.", ["Start at 12.", "Move to 3: 1 quarter.", "Clockwise."],
           "Frame: “The minute hand makes a quarter turn clockwise.”", "Turn the geared clock hand.", "Saying half turn. Response: “Is 3 halfway round?”", tools=[CL("12:15")]),
-        N("In this problem we check what Tiny says.", "A half turn is 2 quarters either way: both end facing the opposite way, S. Tiny is right.",
-          ["Turn half clockwise: S.", "Turn half counterclockwise: S.", "The same place."], "Frame: “Tiny is right because ___.”",
+        N("In this problem we check what Wafa says.", "A half turn is 2 quarters either way: both end facing the opposite way, S. Wafa is right.",
+          ["Turn half clockwise: S.", "Turn half counterclockwise: S.", "The same place."], "Frame: “Wafa is right because ___.”",
           "Do both turns with your body.", "Saying no. Response: “Where do you face after each one?”", tools=[TU(2), TU(2, "counterclockwise")]),
     ],
     "youdo": [
@@ -379,7 +379,7 @@ set_nopencil(L, {
     "wedo": [
         dict(mode='point', prompt='Point to where it faces now.', correct_when='Points to S', tool={'k': 'turns', 'start': 'up', 'turn': 2, 'dir': 'clockwise'}),
         dict(mode='point', prompt='Point to the turn.', correct_when='Points to a) quarter turn clockwise', tool={'k': 'turns', 'start': 'up', 'turn': 'quarter', 'dir': 'clockwise'}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='yes', correct_when='Shows yes: Yes. Both turns end facing the opposite way (N to S).', tool={'k': 'turns', 'start': 'up', 'turn': 2, 'dir': 'clockwise'}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Wafa right?', choices=['yes', 'no'], answer='yes', correct_when='Shows yes: Yes. Both turns end facing the opposite way (N to S).', tool={'k': 'turns', 'start': 'up', 'turn': 2, 'dir': 'clockwise'}),
     ],
     "youdo": [
         dict(mode='point', prompt='Point to the turn.', correct_when='Points to a) quarter turn clockwise', tool={'k': 'turns', 'start': 'up', 'turn': 1, 'dir': 'clockwise'}),

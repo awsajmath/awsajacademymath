@@ -91,8 +91,8 @@ L = dict(
         dict(stars=3, prompt="Dhiyab says: “5,400 ÷ 100 = 54.00.” Is Dhiyab correct? Explain.",
              svg=svg.speech("Dhiyab", "5,400 ÷ 100 = 54.00", 230),
              work=yes_no() + lines(2), a="Yes. The 5 and the 4 move 2 places to the right: 54. 54.00 has the same value as 54."),
-        dict(stars=3, prompt="Tiny says: “3,006 ÷ 100 = 3.6.” Is Tiny correct? Explain.",
-             svg=svg.speech("Tiny", "3,006 ÷ 100 = 3.6", 230),
+        dict(stars=3, prompt="Dhiyab says: “3,006 ÷ 100 = 3.6.” Is Dhiyab correct? Explain.",
+             svg=svg.speech("Dhiyab", "3,006 ÷ 100 = 3.6", 230),
              work=yes_no() + f'<p class="frame">3,006 ÷ 100 = {SBOX}</p>' + lines(1),
              a="No. Every digit moves 2 places right, the 0s too: 3 thousands → 3 tens, 6 ones → 6 hundredths. 30.06."),
     ],
@@ -214,11 +214,11 @@ for p, g in zip(L["youdo"], [
         tell="“Is 54.00 a different number from 54?”",
         ell="Frame: “Dhiyab is correct because ___.”", tier2="Put 54 and 54.00 on one chart.",
         watch="Saying no because of the zeros. “0 tenths and 0 hundredths add nothing.”", reveals="Values versus written form. Skip if overloaded."),
-    _gd(point="★★★ Tiny moved one digit only: 30.06.",
+    _gd(point="★★★ Dhiyab moved one digit only: 30.06.",
         steps="1. 3,006: 3 thousands, 0, 0, 6 ones. 2. All move 2 places right. 3. 3 tens, 0 ones, 0 tenths, 6 hundredths. 4. 30.06.",
         tell="“Move every digit, the zeros too.”",
-        ell="Frame: “Tiny is not correct because ___.”", tier2="Put 3,006 on a chart and move each digit.",
-        watch="Agreeing with Tiny. “Estimate: 3,000 ÷ 100 = 30.”", reveals="Moves the whole number, not one digit. Skip if overloaded."),
+        ell="Frame: “Dhiyab is not correct because ___.”", tier2="Put 3,006 on a chart and move each digit.",
+        watch="Agreeing with Dhiyab. “Estimate: 3,000 ÷ 100 = 30.”", reveals="Moves the whole number, not one digit. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
     _gd(point="506 ÷ 100 = 5.06; 2.4 ÷ 100 = 0.024.", reveals="Divides a whole number and a decimal by 100.",
@@ -281,7 +281,7 @@ add_intros(L,
     youdo=["In this problem we follow the arrows for 64 ÷ 10.", "In this problem we choose the answer to 48 ÷ 100.",
            "In this problem we draw the arrows for 35 ÷ 100.", "In this problem we divide 3 numbers.",
            "In this problem we find the missing numbers.", "In this problem we divide by 10 three times.",
-           "In this problem we check if each equation is true.", "In this problem we check Tiny's answer and explain."],
+           "In this problem we check if each equation is true.", "In this problem we check Dhiyab's answer and explain."],
     exit=["In this problem we divide 506 and 2.4 by 100.", "In this problem we check Joud's answer and explain."])
 C = ["Th", "H", "T", "O", "t", "h", "th"]
 add_tools(L, "prereq", [[PV("3.2", C[1:5])], [PV("5.06", ["O", "t", "h"])], [PV("4200", C[:4])]])

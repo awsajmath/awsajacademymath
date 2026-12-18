@@ -78,7 +78,7 @@ L = dict(
     ],
     exit=[
         dict(wide=True, work="", prompt="Find all the factors of 54.", a="1, 2, 3, 6, 9, 18, 27, 54"),
-        dict(wide=True, work=yes_no() + lines(1), prompt="Tiny says 17 has no factors. Is Tiny right? Explain.", a="No. 1 × 17 = 17, so 1 and 17 are factors of 17. 17 has only these 2 factors"),
+        dict(wide=True, work=yes_no() + lines(1), prompt="Amal says 17 has no factors. Is Amal right? Explain.", a="No. 1 × 17 = 17, so 1 and 17 are factors of 17. 17 has only these 2 factors"),
     ],
 )
 
@@ -103,7 +103,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Counters: try to make equal rows.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Counters and multiplication charts (read down the column) on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: finding factor pairs in order. Leave the ★★★ reasoning until two ★★ problems are correct.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Factors of 54: 1, 2, 3, 6, 9, 18, 27, 54. Shows: finds all factor pairs.</li><li>Tiny says 17 has no factors: wrong, 17 has 1 and 17. Shows: 1 and the number itself are always factors.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Factors of 54: 1, 2, 3, 6, 9, 18, 27, 54. Shows: finds all factor pairs.</li><li>Amal says 17 has no factors: wrong, 17 has 1 and 17. Shows: 1 and the number itself are always factors.</li></ul>
 <h4>Show call</h4><p>“Is 7 a factor of 60? How do you know?” (No: 7 × 8 = 56 and 7 × 9 = 63.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“___ is a factor of ___ because ___ × ___ = ___.” “___ is not a factor of ___ because ___.”</p><h4>Support</h4><p>Counters, multiplication chart, factor bug template.</p>""",
@@ -197,8 +197,8 @@ for p, g in zip(L["exit"], [
     _gd(point="All factors in order.", ell="Read the prompt aloud. Frame: “The factors of 54 are ___.”",
         tier2="Allow a multiplication chart.", watch="Missing 3 and 18. Response: “Try 3.”",
         reveals="Finds all factors: 1, 2, 3, 6, 9, 18, 27, 54."),
-    _gd(point="1 and the number are always factors.", ell="Frame: “Tiny is wrong because 1 × 17 = ___.”",
-        tier2="Allow 17 counters: make 1 row of 17.", watch="Agreeing with Tiny. Response: “Can you make 1 row of 17?”",
+    _gd(point="1 and the number are always factors.", ell="Frame: “Amal is wrong because 1 × 17 = ___.”",
+        tier2="Allow 17 counters: make 1 row of 17.", watch="Agreeing with Amal. Response: “Can you make 1 row of 17?”",
         reveals="Every number has 1 and itself as factors: 1 and 17."),
 ]): p["guide"] = g
 
@@ -246,7 +246,7 @@ up(L,
           "In this problem we circle the factors of 35.", "In this problem we find all the factors of 50.",
           "In this problem we check if 7 is a factor of 56.", "In this problem we decide true or false.",
           "In this problem we find a number from its factors.", "In this problem we find a number with exactly 2 factors."],
-   exit=["In this problem we find all the factors of 54.", "In this problem we check what Tiny says about 17."])
+   exit=["In this problem we find all the factors of 54.", "In this problem we check what Amal says about 17."])
 L["guide"]["Check"] = L["guide"]["Check"].replace("A fact that makes 14: 2 × 7.", "Choose the factor pair of 14: 2 × 7.")
 L["youdo"][6]["work"] = True    # multi-step: grid paper beside it
 L["youdo"][7]["work"] = f'<p class="frame">{BOX} or {BOX}</p>'

@@ -184,10 +184,10 @@
   {
    "n": 21,
    "say": "Make it out of 100 first.",
-   "ask": "Is Tiny right that 1/4 = 0.4?",
+   "ask": "Is Nouf right that 1/4 = 0.4?",
    "look_for": {
     "right": "No. 1/4 = 25/100 = 0.25. 0.4 is 4 tenths, which is 2/5.",
-    "mistake": "Agrees with Tiny: writes 0.4."
+    "mistake": "Agrees with Nouf: writes 0.4."
    }
   },
   {

@@ -53,7 +53,7 @@ L = dict(
         dict(prompt="Find 72 ÷ 4. Complete the parts.", svg=pwd(72, [40, None], 4), a="32; 10 + 8 = 18"),
         dict(prompt="Which partition helps you find 54 ÷ 3? Circle it.", work=mc(["50 and 4", "30 and 24", "40 and 14"]),
              a="b) 30 and 24 (both multiples of 3: 10 + 8 = 18)"),
-        dict(prompt="Tiny says: “78 ÷ 3 = 25. I did 70 ÷ 3 and 8 ÷ 3.” Circle True or False. Explain.",
+        dict(prompt="Jaber says: “78 ÷ 3 = 25. I did 70 ÷ 3 and 8 ÷ 3.” Circle True or False. Explain.",
              work=TF + fr("78 ÷ 3 = {B}"), a="False. 70 and 8 are not multiples of 3. 60 and 18: 20 + 6 = 26."),
     ],
     youdo=[
@@ -100,7 +100,7 @@ L["guide"] = guide(
     ido_watch=["<b>Keeps 40 and 2:</b> “Does 40 share into 3 equal groups? Find a part in the 3 times table.”",
                "<b>Forgets to add:</b> “Put the 2 answers together.”"],
     talk="Partner A says the partition and why it works. Partner B divides each part and adds.",
-    wedo_watch=["<b>Agrees with Tiny:</b> “Is 70 a multiple of 3? Count in 3s: 69, 72.”", "<b>Circles 50 and 4:</b> “Test each part. Does 4 divide by 3?”"],
+    wedo_watch=["<b>Agrees with Jaber:</b> “Is 70 a multiple of 3? Count in 3s: 69, 72.”", "<b>Circles 50 and 4:</b> “Test each part. Does 4 divide by 3?”"],
     stuck="Give a multiplication chart. Read down the column for the divisor and find 2 numbers that add to the whole.",
     indep="Check every student's first ★ problem within 2 minutes. Read each problem aloud. Word problems have a grid to work on.",
     skip="Protect: partition into multiples, divide, add, on one model. Leave the Jassim problem (★★★) until the split is secure.",
@@ -149,8 +149,8 @@ attach(L, {
         N("In this problem we choose a partition.", "Both parts must be multiples of 3. 30 and 24 are; 50 and 4 are not; 40 and 14 are not.",
           ["Test each part.", "30 and 24 both divide by 3.", "Circle b)."], "Frame: “___ and ___ are both multiples of 3.”",
           "Multiplication chart: is the number in the 3 column?", "Circling a). Response: “Does 4 divide by 3?”", tools=[MC(3)]),
-        N("In this problem we test Tiny's way.", "70 and 8 are not multiples of 3, so they do not divide. 60 and 18 do: 20 + 6 = 26.",
-          ["Is 70 a multiple of 3? No.", "Use 60 and 18.", "26. Circle False."], "Frame: “Tiny is wrong because ___.”", "Count in 3s to 18.",
+        N("In this problem we test Jaber's way.", "70 and 8 are not multiples of 3, so they do not divide. 60 and 18 do: 20 + 6 = 26.",
+          ["Is 70 a multiple of 3? No.", "Use 60 and 18.", "26. Circle False."], "Frame: “Jaber is wrong because ___.”", "Count in 3s to 18.",
           "Circling True. Response: “Does 8 share into 3 groups?”", tools=[PW(78, [60, 18])]),
     ],
     "youdo": [

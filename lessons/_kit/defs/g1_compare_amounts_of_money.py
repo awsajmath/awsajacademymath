@@ -65,7 +65,7 @@ L = dict(
              a="d) QR 5 and 20 dh"),
         dict(stars=3, prompt="Ali has 25 dh, 25 dh and 10 dh. Sara has 50 dh and 5 dh. 1. Count each amount. 2. Circle who has more. 3. Find how much more.",
              multistep=True, work=True, a="Ali 60 dh, Sara 55 dh. Ali has 5 dh more."),
-        dict(stars=3, prompt="Tiny says: “A has more coins, so A has more money.” Circle Yes or No. Explain why.", svg=AB((5, 5, 5, 5), (25, 10), k=1.2),
+        dict(stars=3, prompt="Badr says: “A has more coins, so A has more money.” Circle Yes or No. Explain why.", svg=AB((5, 5, 5, 5), (25, 10), k=1.2),
              work=choices(["Yes", "No"]) + fr("I know because ___."), a="No: A is 20 dh, B is 35 dh"),
     ],
     exit=[
@@ -157,8 +157,8 @@ attach(L, {
         N("In this problem we do 3 steps.", "Ali: 25 + 25 + 10 = 60. Sara: 50 + 5 = 55. 60 − 55 = 5.", ["Count Ali: 60 dh.", "Count Sara: 55 dh.", "Compare and find the difference: 5 dh."],
           "Frame: “Ali has 5 dh more than Sara.”", "Use coins and a hundred square on the grid.", "Counting coins (3 and 2). Response: “Count the value.”",
           tell="“Do step 1, then step 2, then step 3.”", reveals="Counts and compares amounts. Skip if overloaded.", tools=[MO([25, 25, 10]), MO([50, 5]), GR]),
-        N("In this problem we check Tiny’s idea.", "A is 4 coins but only 20 dh; B is 2 coins and 35 dh.", ["Count A: 20.", "Count B: 35.", "Circle No."],
-          "Frame: “Tiny is wrong because B is 35 dh and A is 20 dh.”", "Use real coins.", "Circling Yes. Response: “Count the value.”",
+        N("In this problem we check Badr’s idea.", "A is 4 coins but only 20 dh; B is 2 coins and 35 dh.", ["Count A: 20.", "Count B: 35.", "Circle No."],
+          "Frame: “Badr is wrong because B is 35 dh and A is 20 dh.”", "Use real coins.", "Circling Yes. Response: “Count the value.”",
           tell="“Count the value, not the coins.”", tools=[MO([5, 5, 5, 5]), MO([25, 10])]),
     ],
     "exit": [
@@ -314,7 +314,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='word', prompt='Show the sign card: greater than, less than or equal to.', choices=['<', '=', '>'], answer='=', correct_when='Shows =: = (50 dh and 50 dh)', tool={'k': 'coins', 'coins': [25, 25], 'bills': []}),
         dict(mode='tap', card='word', prompt='Point to the right one.', choices=['QR 2 and 5 dh', 'QR 5 and 2 dh', 'QR 2 and 50 dh', 'QR 5 and 20 dh'], answer='QR 5 and 20 dh', correct_when='Points to or taps QR 5 and 20 dh: d) QR 5 and 20 dh', tool={'k': 'coins', 'coins': [], 'bills': [5]}),
         dict(mode='point', prompt='Point to how much more.', correct_when='Points to Ali 60 dh, Sara 55 dh. Ali has 5 dh more.', tool={'k': 'coins', 'coins': [25, 25, 10], 'bills': []}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No: A is 20 dh, B is 35 dh', tool={'k': 'coins', 'coins': [5, 5, 5, 5], 'bills': []}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Badr right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No: A is 20 dh, B is 35 dh', tool={'k': 'coins', 'coins': [5, 5, 5, 5], 'bills': []}),
     ],
     "exit": [
         dict(mode='say', prompt='Say greater than, less than or equal to: QR 4 and 15 dh, QR 7 and 15 dh; then QR 8 and 30 dh, QR 8 and 3 dh.', frame='QR 4 and 15 dh is ___ QR 7 and 15 dh.', correct_when='Says it (or shows the sign cards): <; >', tool={'k': 'coins', 'coins': [], 'bills': [4]}),

@@ -124,7 +124,7 @@
    "ask": "What comes after 4.9?",
    "look_for": {
     "right": "No. 4.9 + 0.1 = 5.0 (10 tenths = 1 one).",
-    "mistake": "Agrees with Tiny: writes 4.10."
+    "mistake": "Agrees with Rashid: writes 4.10."
    }
   },
   {
@@ -192,8 +192,8 @@
   },
   {
    "n": 22,
-   "say": "We check what Tiny says.",
-   "ask": "Is Tiny right?",
+   "say": "We check what Rashid says.",
+   "ask": "Is Rashid right?",
    "look_for": {
     "right": "No. 4.9 + 0.1 = 5.0 (10 tenths = 1 one).",
     "mistake": "Agreeing because 9 + 1 = 10."

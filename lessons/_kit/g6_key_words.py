@@ -13,6 +13,9 @@ PC = sys.modules['defs.g5_find_a_percent_of_a_number_with_a_percent_bar']
 RT = sys.modules['defs.g5_solve_ratio_problems_with_a_ratio_table']
 EQ = sys.modules['defs.g5_solve_one_step_equations_with_a_bar_model']
 from defs._g6_key import fmt
+import tiny_names as TN
+# the find-the-mistake problem of each lesson (You Do 9) has a local name (tiny_names.json)
+def who(L): return TN.lesson_name(L['slug'], 'youdo-8')
 
 
 # ---------------------------------------------------------------- percents
@@ -53,7 +56,7 @@ def pc_all():
              (90, 10), (50, 30), (120, 20), (60, 75), (120, 70), (350, 80), (60, 20), (40, 75), None, (90, 30), (60, 25)]
     for p in probs:
         if p is None:
-            say.append("*10% is ÷ 10*. / It is not always 10. | 50 ÷ 10 = [5]. / Tiny is [wrong].")
+            say.append(f"*10% is ÷ 10*. / It is not always 10. | 50 ÷ 10 = [5]. / {who(PC.L)} is [wrong].")
             tier.append("Pair it: student finds 10% of 100 and 10% of 50, then says which one is 10.")
         else:
             say.append(pc_say(*p)); tier.append(pc_tier(*p))
@@ -92,7 +95,7 @@ def rt_all():
     say = [a for a, _ in RT_LINES]; tier = [b for _, b in RT_LINES]
     for r in [RT.I1, RT.I2, RT.I3, RT.W1, RT.W2, RT.W3, RT.W4] + RT.Y[:6] + [RT.Y7, RT.Y8]:
         say.append(r_say(r)); tier.append(r_tier(r))
-    say.append("*Multiply*, do not add. / 2 × 2 = 4. | 3 × 2 = [6]. / 4 to 6. Tiny is [wrong].")
+    say.append(f"*Multiply*, do not add. / 2 × 2 = 4. | 3 × 2 = [6]. / 4 to 6. {who(RT.L)} is [wrong].")
     tier.append("Pair it: student builds 2 to 3 with cubes, then doubles it, and compares with 4 to 5.")
     for r in [RT.E1, RT.E2]:
         say.append(r_say(r)); tier.append(r_tier(r))
@@ -130,8 +133,8 @@ def eq_all():
     say = [a for a, _ in EQ_LINES]; tier = [b for _, b in EQ_LINES]
     for e in EQ.I + EQ.W + EQ.Y + [EQ.Y7, EQ.Y8]:
         say.append(e_say(e)); tier.append(e_tier(e))
-    say.append("*Put it back in*. / 16 + 6 is not 10. | 10 − 6 = [4]. / Tiny is [wrong].")
-    tier.append("Pair it: student checks Tiny's 16 and their own 4 by putting each back in.")
+    say.append(f"*Put it back in*. / 16 + 6 is not 10. | 10 − 6 = [4]. / {who(EQ.L)} is [wrong].")
+    tier.append(f"Pair it: student checks {who(EQ.L)}'s 16 and their own 4 by putting each back in.")
     for e in EQ.X:
         say.append(e_say(e)); tier.append(e_tier(e))
     return say, tier

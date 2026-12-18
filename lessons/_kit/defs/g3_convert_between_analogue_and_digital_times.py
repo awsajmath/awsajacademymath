@@ -50,7 +50,7 @@ L = dict(
     ],
     wedo=[
         dict(prompt="It is night. Write the digital time.", svg=clock(11, 40, r=110), work=fr("{B} p.m."), a="11:40 p.m."),
-        dict(prompt="Tiny says: “The clock shows 5:03.” Circle True or False.", svg=clock(5, 15, r=110), work=TF,
+        dict(prompt="Amal says: “The clock shows 5:03.” Circle True or False.", svg=clock(5, 15, r=110), work=TF,
              a="False. The minute hand on 3 is 15 minutes past: 5:15."),
         dict(wide=True, prompt="Draw the hands. Show 10:40.", svg=hstack(dclock("10:40"), clock(None, r=110, write=True), gap=30), work="",
              a="Minute hand on 8. Hour hand between 10 and 11, nearer 11."),
@@ -97,7 +97,7 @@ L["guide"] = guide(
     ido_watch=["<b>Writes 6:02:</b> “The minute hand on 2 is 2 fives: 10 minutes.”",
                "<b>Writes 8:55 for 5 to 8:</b> “The hour hand has not reached 8. It is still 7 o'clock and 55 minutes.”"],
     talk="Partner A points to the hour hand, partner B counts the minutes in 5s; together they say “That is ___:___ a.m.”",
-    wedo_watch=["<b>Agrees with Tiny (5:03):</b> “Count in 5s to the 3: 5, 10, 15.”",
+    wedo_watch=["<b>Agrees with Amal (5:03):</b> “Count in 5s to the 3: 5, 10, 15.”",
                 "<b>Writes 9:110 or 9:60s:</b> “60 minutes make the next hour. Jump to 10:00 first.”"],
     stuck="Give the a.m. or p.m. first; forced choice “past or to?”; count the minute hand in 5s with a finger on a geared clock.",
     indep="Check every student's first ★ problem within 2 minutes. Geared clocks on desks. Read each question aloud.",
@@ -136,7 +136,7 @@ attach(L, {
     "wedo": [
         N("In this problem it is night.", "The hour hand is past 11; the minute hand on 8 is 40 minutes; night before midnight is p.m.", ["Read the hour: 11.", "Count in 5s: 40.", "Write 11:40 p.m."],
           "Frame: “That is 11:40 p.m.”", "Forced choice: “Is it before or after 12 noon?”", "Writing 8:55. Response: “Which hand is the hour hand?”", tools=[CL("11:40")]),
-        N("In this problem we check Tiny.", "Tiny read the number the minute hand points to: the 3 means 15 minutes.", ["Count in 5s to the 3: 15.", "The time is 5:15.", "Circle False."],
+        N("In this problem we check Amal.", "Amal read the number the minute hand points to: the 3 means 15 minutes.", ["Count in 5s to the 3: 15.", "The time is 5:15.", "Circle False."],
           "Frame: “The minute hand on 3 is 15 minutes past.”", "Count the 5s with a finger.", "Circling True. Response: “Count in 5s, not 1s.”", tools=[CL("5:15")]),
         N("In this problem we draw the hands.", "40 minutes: the minute hand on 8; the hour hand has moved most of the way from 10 to 11.", ["Count in 5s to 40: the 8.", "Draw the long hand to 8.", "Draw the short hand between 10 and 11."],
           "Frame: “The minute hand is on 8. The hour hand is between 10 and 11.”", "Use a geared clock first, then draw.", "Hour hand on 10 exactly. Response: “40 minutes have passed, so it moved on.”",

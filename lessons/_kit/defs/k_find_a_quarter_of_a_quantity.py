@@ -50,7 +50,7 @@ L = dict(
         dict(prompt="Complete the sentence.", svg=plates4([4, 4, 4, 4]), work=QOF(16), a="4"),
         dict(prompt="Share 8 counters. Draw them on the plates.", svg=nc(svg.stack(loose(8, s=34, per=8), plates4([0] * 4, empty=True), gap=20)),
              work=QOF(8), a="2 on each plate. A quarter of 8 is 2."),
-        dict(prompt="Tiny says: “A quarter of 8 is 4.” Circle True or False.", svg=plates4([2, 2, 2, 2]),
+        dict(prompt="Amal says: “A quarter of 8 is 4.” Circle True or False.", svg=plates4([2, 2, 2, 2]),
              work=TF + QOF(8), a="False. A quarter of 8 is 2. 4 is half of 8."),
         dict(prompt="Complete the sentence.", svg=cbar(4, whole=20, num=["?", None, None, None]), work=QOF(20), a="5"),
     ],
@@ -93,7 +93,7 @@ L["guide"] = guide(
     ido_watch=["<b>Gives all 4 groups (12):</b> “A quarter is only 1 of the 4 groups. Point to one.”",
                "<b>Shares into 2:</b> “Quarter means 4 equal groups. Count the plates.”"],
     talk="Partner A shares the counters onto 4 plates. Partner B checks they are equal and says the stem. Swap.",
-    wedo_watch=["<b>Unequal groups when drawing:</b> “Give 1 to each plate, then go again.”", "<b>Agrees with Tiny (4):</b> “4 is 2 plates: a half. Point to 1 plate. How many?”"],
+    wedo_watch=["<b>Unequal groups when drawing:</b> “Give 1 to each plate, then go again.”", "<b>Agrees with Amal (4):</b> “4 is 2 plates: a half. Point to 1 plate. How many?”"],
     stuck="Use 4 small numbers first (4, then 8) with real counters and plates.",
     indep="Check every student's first ★ problem within 2 minutes. Counters and 4 paper plates on each table. Read each question aloud.",
     skip="Protect: share into 4 equal groups, take 1, say the stem. Leave the reverse (★★★) until sharing is secure.",
@@ -133,7 +133,7 @@ attach(L, {
           "Use real plates.", "Writing 16. Response: “Only 1 plate.”", tools=[EG(4)]),
         N("In this problem we share 8.", "8 shared into 4: 2 each.", ["Draw 1 on each plate.", "Go again.", "Count 1 plate: 2."],
           "Frame: “There are 2 in each group.”", "Cross out each counter as you share.", "Unequal plates. Response: “1 each, then again.”", tools=[EG(2)]),
-        N("In this problem we check Tiny's idea.", "8 is shared into 4 equal groups of 2. 4 is half of 8 (2 groups), so a quarter is 2, not 4.", ["Point to 1 plate.", "Count: 2.", "Circle False."],
+        N("In this problem we check Amal's idea.", "8 is shared into 4 equal groups of 2. 4 is half of 8 (2 groups), so a quarter is 2, not 4.", ["Point to 1 plate.", "Count: 2.", "Circle False."],
           "Frame: “False. A quarter of 8 is 2.”", "Cover 3 plates.", "Circling True. Response: “How many plates make a quarter? 1 plate or 2?”", tools=[EG(2)]),
         N("In this problem the bar is 20 in 4 equal parts.", "Each part is the same: 5.", ["The whole: 20.", "1 part is 5.", "Write 5."],
           "Frame: “A quarter of 20 is 5.”", "Put 20 cubes on the bar.", "Writing 20. Response: “1 part only.”", tools=[BM(20, 5)]),
@@ -209,7 +209,7 @@ add_support(L, {
     "wedo": [
         S(SH(16), SV(16), "“16 shared into 4 equal groups is 4 in each: a quarter of 16 is 4.”", [EG(4)]),
         S(SH(8), SV(8), "“1 to each plate, then again. 2 on each plate.”", [EG(2)]),
-        S(["Share 8 counters onto 4 plates: 2 each.", "Push 2 plates together: 4. That is half.", "1 plate is a quarter: 2."], ["Draw 4 circles with 2 dots.", "Ring 1 circle: 2. Ring 2 circles: 4, a half."], "“A quarter is 1 plate of 2. 4 is half, so Tiny is wrong.”", [EG(2), {"k": "fractionbar", "den": 4, "shaded": 1}]),
+        S(["Share 8 counters onto 4 plates: 2 each.", "Push 2 plates together: 4. That is half.", "1 plate is a quarter: 2."], ["Draw 4 circles with 2 dots.", "Ring 1 circle: 2. Ring 2 circles: 4, a half."], "“A quarter is 1 plate of 2. 4 is half, so Amal is wrong.”", [EG(2), {"k": "fractionbar", "den": 4, "shaded": 1}]),
         S(["Put 20 cubes on a strip folded into 4.", "Share them: 5 in each part."], ["Draw a bar of 20 in 4 equal parts.", "Write 5 in each part."], "“The 4 parts are equal. 1 part of 20 is 5.”", [BM(20, 5), EG(5)]),
     ],
     "youdo": [
@@ -351,7 +351,7 @@ set_nopencil(L, {
     "wedo": [
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[3, 4, 5], answer=4, correct_when='Shows 4 (fingers or the 4 card): 4', tool={'k': 'equalgroups', 'groups': 4, 'each': 4, 'total': 16, 'item': 'counters'}),
         dict(mode='build', prompt='Use counters in groups to show them on the plates.', correct_when='Builds it: 2 on each plate. A quarter of 8 is 2.', tool={'k': 'equalgroups', 'groups': 4, 'each': 2, 'total': 8, 'item': 'counters'}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): False. A quarter of 8 is 2. 4 is half of 8.', tool={'k': 'equalgroups', 'groups': 4, 'each': 2, 'total': 8, 'item': 'counters'}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Amal right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): False. A quarter of 8 is 2. 4 is half of 8.', tool={'k': 'equalgroups', 'groups': 4, 'each': 2, 'total': 8, 'item': 'counters'}),
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[4, 5, 6], answer=5, correct_when='Shows 5 (fingers or the 5 card): 5', tool={'k': 'barmodel', 'mode': 'partwhole', 'whole': 20, 'parts': [5, 5, 5, 5]}),
     ],
     "youdo": [

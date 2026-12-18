@@ -124,7 +124,7 @@
    "ask": "What is 3/10 + 4/100?",
    "look_for": {
     "right": "No. 3/10 + 4/100 = 34/100.",
-    "mistake": "Agrees with Tiny: writes 7/110."
+    "mistake": "Agrees with Reem: writes 7/110."
    }
   },
   {
@@ -178,7 +178,7 @@
    "ask": "What is 3/10 + 4/100?",
    "look_for": {
     "right": "No. 3/10 + 4/100 = 34/100.",
-    "mistake": "Agrees with Tiny: writes 7/110."
+    "mistake": "Agrees with Reem: writes 7/110."
    }
   },
   {

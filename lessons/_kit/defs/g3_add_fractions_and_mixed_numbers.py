@@ -381,8 +381,8 @@ L = dict(
         dict(stars=2, prompt="Find the total. Circle the answer.",
              svg=pic(EQ(M(4, 3, 6), "+", (5, 6), "=", "?"), MC([M(4, 8, 12), M(5, 2, 6), M(4, 2, 6), (12, 6)], per=2)), work="",
              a="b) 5 and 2 sixths (8 sixths = 1 and 2 sixths)"),
-        dict(stars=3, prompt="Tiny's answer is not finished. Explain why. Write a better answer.",
-             svg=side(SAYS("Tiny", [M(5, 7, 10), "+", (6, 10), "=", M(5, 13, 10)]), EQ(M(5, 13, 10), "=", M(None, None, 10), fs=40)),
+        dict(stars=3, prompt="Ahmed's answer is not finished. Explain why. Write a better answer.",
+             svg=side(SAYS("Ahmed", [M(5, 7, 10), "+", (6, 10), "=", M(5, 13, 10)]), EQ(M(5, 13, 10), "=", M(None, None, 10), fs=40)),
              work=fr("13 tenths is more than 1 whole because") + lines(1),
              a="6 and 3 tenths. 13 tenths is more than 1 whole: 10 tenths make 1 whole, so 13 tenths = 1 and 3 tenths, and 5 + 1 and 3 tenths = 6 and 3 tenths."),
         dict(stars=3, wide=True, work=True, multistep=True, prompt="Sara walks on 3 days. Find how far she walks in all.",
@@ -527,7 +527,7 @@ for p, g in zip(L["youdo"], [
     _gd(point="★★ Explain why: 13 tenths is more than 1 whole. 10 tenths make 1 whole, so 13 tenths = 1 and 3 tenths, and the answer is 6 and 3 tenths.",
         student="“13 tenths is more than 1 whole because 10 tenths make 1 whole.”",
         steps="1. Look at 13 tenths. 2. 10 tenths make 1 whole. 3. 13 tenths = 1 and 3 tenths. 4. 5 + 1 and 3 tenths = 6 and 3 tenths.",
-        tell="“Tiny's answer is not wrong, but the fraction is more than 1 whole. Make a whole from it.”",
+        tell="“Ahmed's answer is not wrong, but the fraction is more than 1 whole. Make a whole from it.”",
         ell="Pre-teach “finished”: nothing more to do. Frame: “13 tenths is more than 1 whole because ___.”",
         tier2="Give 13 tenth pieces; build a full strip of 10 and count what is left.",
         watch="Writing 5 and 3 tenths (dropping the new whole). Response: “Where did the whole from 13 tenths go?”",
@@ -561,7 +561,7 @@ add_intros(L,
     youdo=["In this problem we keep the whole and add the eighths.", "In this problem we add a whole number and a fraction.",
            "In this problem we check if each equation is true.", "In this problem we shade the bars and add.",
            "In this problem we jump to 2 on the number line.", "In this problem we choose the right total.",
-           "In this problem we explain why Tiny's answer is not finished.", "In this problem we find how far Sara walks in 3 days."],
+           "In this problem we explain why Ahmed's answer is not finished.", "In this problem we find how far Sara walks in 3 days."],
     exit=["In this problem we add a fraction to a mixed number.", "In this problem we add and make a whole."])
 add_tools(L, "prereq", [[fbar(5, 17, 4)], [fbar(5, 4)], [fbar(5, 7, 2)]])
 add_tools(L, "ido", [[fbar(5, 7, 2)], [fbar(7, 13, 2)], [ntool(8, 2, 4, 6, [(2.75, 3), (3, 3.375)]), fbar(8, 27, 4)]])
@@ -668,7 +668,7 @@ for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
 
 # You Do order: the first ★, ★★ (explain why) and ★★★ (word problem with a working grid) always stay on the sheet
 L["youdo"] = [L["youdo"][i] for i in (0, 2, 1, 6, 5, 3, 7, 4)]
-L["youdo"][3]["stars"] = 2      # explain why (Tiny): the first ★★ stays on the sheet
+L["youdo"][3]["stars"] = 2      # explain why (Ahmed): the first ★★ stays on the sheet
 L["youdo"][7]["stars"] = 3      # crossing a whole on the number line
 L["exit"] = L["exit"][::-1]     # crossing a whole first: only the first exit problem fits in half a page
 

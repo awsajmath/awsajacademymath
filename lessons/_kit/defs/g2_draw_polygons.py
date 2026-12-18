@@ -58,7 +58,7 @@ L = dict(
              work="", a="A bottom side 4 squares long, then a left side 2 squares long."),
         dict(prompt="Draw a square. Each side is 3 squares long.", svg=dotpaper(8, 6, grid=True), work="", a="A square 3 squares by 3 squares."),
         dict(prompt="Write the name of the shape.", svg=shape("pentagon", 150), work=fr("It is a {B}."), a="pentagon (5 sides)"),
-        dict(prompt="Tiny says: “If I join the 4 crosses, I make a square.” Circle True or False.",
+        dict(prompt="Maha says: “If I join the 4 crosses, I make a square.” Circle True or False.",
              svg=dotpaper(7, 5, grid=True, crosses=[(1, 1), (5, 1), (5, 3), (1, 3)]), work=TF,
              a="False. It makes a rectangle: 2 sides are 4 squares, 2 sides are 2 squares."),
     ],
@@ -147,7 +147,7 @@ attach(L, {
           "Frame: “All 4 sides are 3 squares long.”", "Give a 3-square paper strip to check each side.", "3 along but 2 down. Response: “Count each side.”", tools=[GRID]),
         N("In this problem we name a shape.", "It has 5 straight sides and 5 vertices: a pentagon.", ["Count the sides: 5.", "5 sides is a pentagon.", "Write pentagon."],
           "Frame: “It has 5 sides, so it is a pentagon.”", "Show word cards: hexagon, pentagon.", "Writing hexagon. Response: “Count the sides again.”", tools=[SH("pentagon", "hexagon")]),
-        N("In this problem we check Tiny's idea.", "The sides are 4 squares and 2 squares, not all equal, so it is a rectangle.", ["Count the top: 4.", "Count the side: 2.", "Circle False."],
+        N("In this problem we check Maha's idea.", "The sides are 4 squares and 2 squares, not all equal, so it is a rectangle.", ["Count the top: 4.", "Count the side: 2.", "Circle False."],
           "Frame: “The sides are not equal, so it is not a square.”", "Count squares with a finger.", "Circling True. Response: “Are all 4 sides the same?”", tools=[GRID]),
     ],
     "youdo": [

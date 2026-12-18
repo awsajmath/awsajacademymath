@@ -76,9 +76,9 @@ L = dict(
         dict(prompt="5 + [] = 9. Majid says the missing number is 14. Circle True or False.".replace("[]", "___"), svg=pwc(9, 5, 0),
              work=TF, a="False. A part cannot be bigger than the whole. 5 + 4 = 9",
              notes="Majid added 5 and 9. The box is a part: 4."),
-        dict(prompt="Tiny thinks of a number. Find the number.", svg=think("Tiny", "I add 3 to my number.|I get 8.", w=380),
+        dict(prompt="Esraa thinks of a number. Find the number.", svg=think("Esraa", "I add 3 to my number.|I get 8.", w=380),
              work=eq("[] + 3 = 8"), a="5. 5 + 3 = 8",
-             notes="The whole is 8. 3 is a part. Tiny's number is the other part: 5."),
+             notes="The whole is 8. 3 is a part. Esraa's number is the other part: 5."),
     ],
     youdo=[
         dict(stars=1, prompt="Complete the part-whole model and the sentence.", svg=pwc(5, 3, 0),
@@ -95,7 +95,7 @@ L = dict(
              work=eq("[] - 2 = 5"), a="7. 7 − 2 = 5"),
         dict(stars=3, prompt="Khadija thinks of a number. Find the number.", svg=think("Khadija", "8 more than|my number is 10."),
              work=eq("[] + 8 = 10"), a="2. 2 + 8 = 10"),
-        dict(stars=3, prompt="3 + ___ = 7. Tiny says the missing number is 10. Circle True or False.", svg=pwc(7, 3, 0),
+        dict(stars=3, prompt="3 + ___ = 7. Esraa says the missing number is 10. Circle True or False.", svg=pwc(7, 3, 0),
              work=TF + eq("3 + [] = 7"), a="False. 3 + 4 = 7. 10 is bigger than the whole."),
     ],
     exit=[
@@ -199,12 +199,12 @@ for p, g in zip(L["wedo"], [
         point="A part is never bigger than the whole: check the answer against the whole.", say="“Is 14 bigger than the whole?”",
         ell="Thumbs down for false. Frame: “Majid is wrong. The part is 4.”", tier2="9 counters: can you find 14 in them?",
         watch="Agreeing with Majid. Response: “Majid added the numbers. Is the box the whole?”"),
-    _gd(intro="In this problem we find Tiny's number.",
-        steps=["Tiny gets 8: the whole.", "3 is a part.", "3 and ___ make 8: 5.", "Tiny's number is 5."],
+    _gd(intro="In this problem we find Esraa's number.",
+        steps=["Esraa gets 8: the whole.", "3 is a part.", "3 and ___ make 8: 5.", "Esraa's number is 5."],
         tools=[PW(8, "?", 3, 5), CT(8)],
         point="“I get 8” tells us the whole.", say="“What is the whole? What part do we know?”",
-        ell="Read the cloud twice. Frame: “Tiny's number is 5.”", tier2="8 counters; take 3; count the rest.",
-        watch="Writing 11. Response: “Tiny gets 8. Is 11 the whole?”"),
+        ell="Read the cloud twice. Frame: “Esraa's number is 5.”", tier2="8 counters; take 3; count the rest.",
+        watch="Writing 11. Response: “Esraa gets 8. Is 11 the whole?”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
     _gd(intro="In this problem the whole is 5 and one part is 3.", point="Find the other part of 5.",
@@ -235,9 +235,9 @@ for p, g in zip(L["youdo"], [
         steps=["The whole is 10.", "8 is a part.", "8 and ___ make 10: 2.", "Khadija's number is 2."], tools=[PW(10, "?", 8, 2), {"k": "tenframe", "count": 8}],
         tell="“Find the whole first: the biggest number.”", ell="Read the cloud twice. Frame: “Khadija's number is 2.”", tier2="Ten frame: 8 red; how many empty?",
         watch="Writing 18. Response: “Is 18 bigger than the whole?”"),
-    _gd(intro="In this problem Tiny says 3 + ___ = 7 is 10.", point="★★★ Check against the whole: 10 is bigger than 7.", reveals="Checks a part against the whole. Skip if overloaded.",
+    _gd(intro="In this problem Esraa says 3 + ___ = 7 is 10.", point="★★★ Check against the whole: 10 is bigger than 7.", reveals="Checks a part against the whole. Skip if overloaded.",
         steps=["The whole is 7.", "10 is bigger than 7. Circle False.", "3 and ___ make 7: 4.", "Write 4."], tools=[PW(7, 3, "?", 4)],
-        tell="“A part is never bigger than the whole.”", ell="Frame: “Tiny is wrong. The part is 4.”", tier2="7 counters: take 3, count the rest.",
+        tell="“A part is never bigger than the whole.”", ell="Frame: “Esraa is wrong. The part is 4.”", tier2="7 counters: take 3, count the rest.",
         watch="Circling True. Response: “Is 10 a part of 7?”"),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
@@ -302,8 +302,8 @@ add_support(L, {
         PART(9, 5, 4),
         S(["Count 9 counters into the whole.", "Move 5 into one part. 4 are left.", "Try to find 14 counters in 9: you can not."], ["Draw 9 dots. Ring 5. Count the rest: 4."],
           "“A part is never bigger than the whole. The part is 4, not 14.”", [PW(9, 5, "?", 4), CT(9)]),
-        S(["Count 8 counters: Tiny gets 8.", "Take away the 3 Tiny added.", "Count the rest: 5."], ["Draw 8 dots.", "Cross out 3. Count the rest: 5."],
-          "“8 is the whole and 3 is a part, so Tiny's number is 5.”", [PW(8, "?", 3, 5), CT(8)]),
+        S(["Count 8 counters: Esraa gets 8.", "Take away the 3 Esraa added.", "Count the rest: 5."], ["Draw 8 dots.", "Cross out 3. Count the rest: 5."],
+          "“8 is the whole and 3 is a part, so Esraa's number is 5.”", [PW(8, "?", 3, 5), CT(8)]),
     ],
     "youdo": [
         PART(5, 3, 2),

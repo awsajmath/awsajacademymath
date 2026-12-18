@@ -118,7 +118,7 @@ L["guide"] = guide(
     indep="Check every student's first ★ problem within 2 minutes. Keep plain notes and number tracks on the tables. Read each question aloud.",
     skip="Protect: same notes and mixed notes, the most first. Leave the column sum and the 2-step problem until counting is secure.",
     exits=["QR 31: orders by value, counts on, writes QR.", "A: QR 12 is more than QR 11; value, not the type of note."],
-    show="Show QR 10, 5, 1, 1. “Tiny says 17 dh. Is Tiny right?” (The number is right, but notes are riyals: QR 17.)",
+    show="Show QR 10, 5, 1, 1. “Eman says 17 dh. Is Eman right?” (The number is right, but notes are riyals: QR 17.)",
     stems="“There are ___ notes of QR ___.” “The total is QR ___.” “I start with the note worth the most.”",
     support="Plain riyal notes, value cards, number tracks in 5s and 10s, a hundred square.",
 )

@@ -55,7 +55,7 @@ L = dict(
         dict(prompt="The bar model shows 3b + 10 = 46. Solve it.", svg=ebar([("b", 1), ("b", 1), ("b", 1), ("10", 1.2)], "46"),
              work=frs("3b = {B}", "b = {B}"), a="36; 12"),
         dict(prompt="Solve 5x + 1 = 31. Circle the value of x.", work=mc(["x = 6", "x = 7", "x = 30", "x = 150"]), a="a) x = 6 (5x = 30)"),
-        dict(prompt="Tiny solves 2x + 6 = 20: “20 ÷ 2 = 10. 10 − 6 = 4. So x = 4.” Circle True or False. Explain.",
+        dict(prompt="Ebtisam solves 2x + 6 = 20: “20 ÷ 2 = 10. 10 − 6 = 4. So x = 4.” Circle True or False. Explain.",
              work=TF + frs("2x = {B}", "x = {B}"), a="False. Subtract 6 first: 2x = 14, x = 7. Check: 2 × 4 + 6 = 14, not 20."),
     ],
     youdo=[
@@ -105,12 +105,12 @@ L["guide"] = guide(
     ido_watch=["<b>Divides first (10 ÷ 2 = 5, then 5 − 2 = 3):</b> “Which happened to s last? Undo that one first.”",
                "<b>Takes 2 off one side only:</b> “Is the scale still level? Do the same to both sides.”"],
     talk="Partner A says what happened to the letter. Partner B says the 2 undo steps with “both sides”. Swap.",
-    wedo_watch=["<b>Agrees with Tiny:</b> “Put x = 4 back in. Do you get 20?”", "<b>Circles 30 for 5x + 1 = 31:</b> “30 is 5x. What is 1 x?”"],
+    wedo_watch=["<b>Agrees with Ebtisam:</b> “Put x = 4 back in. Do you get 20?”", "<b>Circles 30 for 5x + 1 = 31:</b> “30 is 5x. What is 1 x?”"],
     stuck="Give cups and counters: hide the same number under each cup, then take counters off both sides.",
     indep="Check every student's first ★ problem within 2 minutes. Read each problem aloud. Multi-step problems have a grid to work on.",
     skip="Protect: subtract then divide on equations like 3x + 2 = 14, with a check. Leave the perimeter (★★★ 7) and the ages (★★★ 8) until the order is secure.",
     exits=["3b = 15, b = 5.", "4b = 24, b = 6, check 4 × 6 + 2 = 26."],
-    show="Show Tiny's “20 ÷ 2 = 10, 10 − 6 = 4”. “Do you agree? Put 4 back in. What went wrong?” Subtract 6 first: x = 7.",
+    show="Show Ebtisam's “20 ÷ 2 = 10, 10 − 6 = 4”. “Do you agree? Put 4 back in. What went wrong?” Subtract 6 first: x = 7.",
     stems="“First I subtract ___ from both sides.” “Then I divide both sides by ___.” “So x = ___.” “I checked by putting my answer back in.”",
     support="Cups and counters, letter cubes, a balance picture, bar model strips, a multiplication chart.",
 )
@@ -154,8 +154,8 @@ attach(L, {
           "Writing b + 10 = 46 (b = 36). Response: “Count the b parts. There are 3.”", tools=[BAR(46, ["b", "b", "b", 10])]),
         N("In this problem we choose the solution.", "5x + 1 = 31. Subtract 1: 5x = 30. Divide by 5: x = 6.", ["31 − 1 = 30.", "30 ÷ 5 = 6.", "Circle a)."],
           "Frame: “5x = ___, so x = ___.”", "Check each option by substituting.", "Circling 30. Response: “30 is 5x. What is 1 x?”"),
-        N("In this problem we check Tiny's working.", "Tiny divided first. 6 was added last, so subtract 6 first: 2x = 14, x = 7. Check: 2 × 7 + 6 = 20.",
-          ["Substitute 4: 2 × 4 + 6 = 14.", "14 is not 20: False.", "20 − 6 = 14, 14 ÷ 2 = 7."], "Frame: “Tiny is wrong because ___.”",
+        N("In this problem we check Ebtisam's working.", "Ebtisam divided first. 6 was added last, so subtract 6 first: 2x = 14, x = 7. Check: 2 × 7 + 6 = 20.",
+          ["Substitute 4: 2 × 4 + 6 = 14.", "14 is not 20: False.", "20 − 6 = 14, 14 ÷ 2 = 7."], "Frame: “Ebtisam is wrong because ___.”",
           "Balance picture: take the 6 off first.", "Circling True. Response: “Put 4 back in. Do you get 20?”"),
     ],
     "youdo": [
@@ -257,7 +257,7 @@ _cards("prereq", [
 _cards("ido", [EQ(2, "s", "+", 2, 10, 4, "On a balance: 2 cups and 2 counters on one side, 10 counters on the other. Take 2 off both sides."),
                EQ(3, "x", "+", 3, 21, 6), EQ(4, "t", "−", 4, 36, 10)])
 _cards("wedo", [EQ(2, "y", "+", 4, 16, 6), EQ(3, "b", "+", 10, 46, 12), EQ(5, "x", "+", 1, 31, 6),
-                EQ(2, "x", "+", 6, 20, 7, "Tiny divided first. Check Tiny's 4: 2 × 4 + 6 = 14, not 20.")])
+                EQ(2, "x", "+", 6, 20, 7, "Ebtisam divided first. Check Ebtisam's 4: 2 × 4 + 6 = 14, not 20.")])
 _cards("youdo", [EQ(3, "x", "+", 2, 14, 4), EQ(2, "a", "+", 9, 21, 6), EQ(3, "n", "+", 2, 17, 5), _sup(["Undo − 2: add 2 to both sides. 46 + 2 = 48, so 10g = 48.", "Put 48 on a place value chart with counters.", "÷ 10: slide every counter 1 place right: 4.8."],
                       ["Bar model: 10 boxes of g = 46 + 2 = 48.", "48 ÷ 10: each digit moves 1 place right: g = 4.8."], "“Undo the − first, then the ×. Check: 10 × 4.8 − 2 = 46.”",
                       [FMQ(["× 10", "− 2"], 46, 4.8), {"k": "pvchart", "cols": ["T", "O", "t"], "digits": 48}]),

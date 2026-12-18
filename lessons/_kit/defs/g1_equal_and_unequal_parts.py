@@ -75,7 +75,7 @@ L = dict(
              a="Unequal. The parts are not the same size."),
         dict(stars=3, prompt="Draw lines. Split the square into 2 parts that are <b>not</b> equal.", svg=blank("square", s=110),
              a="Any line that makes 2 parts of different sizes (not through the middle)."),
-        dict(stars=3, prompt="Tiny says: “The groups look different, so they are unequal.” Is Tiny right? Circle Yes or No.", svg=svg.side_by_side(plates([4], kind="sweet", per=2, s=40), plates([4], kind="sweet", per=4, s=40), gap=30),
+        dict(stars=3, prompt="Ahmed says: “The groups look different, so they are unequal.” Is Ahmed right? Circle Yes or No.", svg=svg.side_by_side(plates([4], kind="sweet", per=2, s=40), plates([4], kind="sweet", per=4, s=40), gap=30),
              work=yes_no() + fr("{S} in each"), a="No. Each group has 4. The groups are equal."),
     ],
     exit=[
@@ -204,10 +204,10 @@ attach(L, {
           ["Draw 1 line, not on the middle.", "Check: is one part bigger?", "Yes: the parts are unequal."], "Frame: “The parts are unequal.”",
           "Fold a paper square NOT in half and open it.", "Drawing a line on the middle (equal). Response: “Do the parts fit? Make one bigger.”",
           tell="“Make one part big and one part small.”", reveals="Can make unequal parts on purpose. Skip if overloaded.", tools=[T_SQ, {"k": "grid", "cols": 4, "rows": 4}]),
-        N("In this problem we check Tiny's idea.", "The candies are in different places, but each plate has 4: the groups are equal.",
+        N("In this problem we check Ahmed's idea.", "The candies are in different places, but each plate has 4: the groups are equal.",
           ["Count the first plate: 4.", "Count the second plate: 4.", "Same number: equal.", "Circle no."],
-          "Frame: “Tiny is wrong. Each group has 4.”", "Move the candies into the same shape to see they match.",
-          "Agreeing with Tiny. Response: “Count each plate. Is it the same number?”", tell="“Count. Do not judge by looks.”",
+          "Frame: “Ahmed is wrong. Each group has 4.”", "Move the candies into the same shape to see they match.",
+          "Agreeing with Ahmed. Response: “Count each plate. Is it the same number?”", tell="“Count. Do not judge by looks.”",
           reveals="Judges equal by amount, not looks. Skip if overloaded.", tools=[{"k": "equalgroups", "groups": 2, "each": 4, "item": "sweets"}]),
     ],
     "exit": [
@@ -434,7 +434,7 @@ set_nopencil(L, {
         dict(mode='point', prompt='Point to the shape with equal parts.', at=2, correct_when='Points to B', tool={'k': 'partition', 'shape': 'rectangle', 'parts': 4}),
         dict(mode='hold_up', card='word', prompt='Show the right word card.', choices=['equal', 'unequal'], answer='unequal', correct_when='Shows unequal: Unequal. The parts are not the same size.', tool={'k': 'shapes2d', 'shape': 'rectangle'}),
         dict(mode='build', prompt='Fold a paper square to split it into 2 parts that are not equal.', correct_when='Builds it: Any line that makes 2 parts of different sizes (not through the middle).', tool={'k': 'shapes2d', 'shape': 'square'}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. Each group has 4. The groups are equal.', tool={'k': 'equalgroups', 'groups': 2, 'each': 4, 'item': 'sweets'}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Ahmed right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. Each group has 4. The groups are equal.', tool={'k': 'equalgroups', 'groups': 2, 'each': 4, 'item': 'sweets'}),
     ],
     "exit": [
         dict(mode='build', prompt='Fold a paper square to split it into 2 equal parts.', correct_when='Builds it: A line down the middle, across the middle or corner to corner.', tool={'k': 'shapes2d', 'shape': 'square'}),

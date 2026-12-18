@@ -50,7 +50,7 @@ L = dict(
     ],
     wedo=[
         dict(prompt="Find 3³. Count 1 layer, then all the layers.", svg=solid(3, s=48), work=frs("3 × 3 = {B}", "{B} × 3 = {B}"), a="9; 27"),
-        dict(prompt="Tiny says: “5³ = 5 × 3 = 15.” Circle True or False. Explain.", work=TF + fr("5³ = {B}"),
+        dict(prompt="Maha says: “5³ = 5 × 3 = 15.” Circle True or False. Explain.", work=TF + fr("5³ = {B}"),
              a="False. The small 3 means 3 fives multiplied: 5 × 5 × 5 = 125."),
         dict(prompt="Which is the same as 2³? Circle it.", work=mc(["2 × 3", "2 × 2", "2 × 2 × 2", "3 × 3"]), a="c) 2 × 2 × 2"),
         dict(prompt="Compare. Write &lt;, &gt; or =.", work=big("3² {B} 2³"), a="> (9 > 8)"),
@@ -94,7 +94,7 @@ L["guide"] = guide(
            "Write 2³ = 8, then 4³ = 4 × 4 × 4 = 64.", "Show the flat square beside the solid cube.", "Expose “5³ = 15”, then 8³ = 64 × 8 = 512."],
     ido_watch=["<b>Multiplies by 3:</b> “Cubed means 3 of them: 5 × 5 × 5. Build it.”", "<b>Stops at 4 × 4:</b> “That is 1 layer. How many layers?”"],
     talk="Partner A says the layer (n × n). Partner B multiplies by the layers and says the stem.",
-    wedo_watch=["<b>Agrees with Tiny:</b> “5 × 3 is 3 fives added. 5³ is 5 × 5 × 5.”", "<b>Writes < for 3² and 2³:</b> “Work out both: 9 and 8.”"],
+    wedo_watch=["<b>Agrees with Maha:</b> “5 × 3 is 3 fives added. 5³ is 5 × 5 × 5.”", "<b>Writes < for 3² and 2³:</b> “Work out both: 9 and 8.”"],
     stuck="Give interlocking cubes. Build 1 layer, count it, then stack the same layer again.",
     indep="Check every student's first ★ problem within 2 minutes. Read each problem aloud. The box problem has a grid to work on.",
     skip="Protect: build, write n³, work out in 2 steps. Leave the missing number (★★★) until the 2 steps are secure.",
@@ -134,8 +134,8 @@ attach(L, {
     "wedo": [
         N("In this problem we find 3 cubed.", "1 layer: 3 × 3 = 9. 3 layers: 9 × 3 = 27.", ["3 × 3 = 9.", "9 × 3 = 27."], "Frame: “3 cubed is ___.”",
           "Point to each layer.", "Writing 9. Response: “That is 1 layer. How many layers?”", tools=[V(3)]),
-        N("In this problem we test Tiny's answer.", "5 × 3 adds 3 fives. 5³ multiplies 3 fives: 5 × 5 × 5 = 25 × 5 = 125.",
-          ["5 × 5 = 25.", "25 × 5 = 125.", "Circle False."], "Frame: “Tiny is wrong because ___.”", "Build 5 × 5 × 5 in the volume tool.",
+        N("In this problem we test Maha's answer.", "5 × 3 adds 3 fives. 5³ multiplies 3 fives: 5 × 5 × 5 = 25 × 5 = 125.",
+          ["5 × 5 = 25.", "25 × 5 = 125.", "Circle False."], "Frame: “Maha is wrong because ___.”", "Build 5 × 5 × 5 in the volume tool.",
           "Circling True. Response: “What does the small 3 tell us?”", tools=[V(5)]),
         N("In this problem we choose the same as 2 cubed.", "2³ means 3 twos multiplied: 2 × 2 × 2.", ["Count the 2s: 3.", "Circle c)."],
           "Frame: “2 cubed is 2 × 2 × 2.”", "Read each choice aloud.", "Circling a). Response: “2 × 3 is 6. 2³ is 8.”", tools=[V(2)]),

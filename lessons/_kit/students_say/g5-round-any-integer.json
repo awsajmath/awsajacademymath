@@ -11,7 +11,7 @@
   "e51eb0302f": "To *round*, I find / the nearest multiple. / The *midpoint* is halfway. | 427,241 is past 425,000: [yes]. / It rounds up / to [430,000].",
   "4cd682c54e": "The *midpoint* is 425,000. / 427,241 is past it. | 427,241 rounds / to [430,000].",
   "0ae7e2631d": "New place, / new *multiples*. / The midpoint is 450,000. | 427,241 is before it. / It rounds / to [400,000].",
-  "6ad4b58ecb": "For 1,000s, / I look at the *hundreds*. / A 5 or more rounds up. | The hundreds digit is 8. / 32,847 rounds / to [33,000].",
+  "6bfaa29a2c": "For 1,000s, / I look at the *hundreds*. / A 5 or more rounds up. | The hundreds digit is 8. / 32,847 rounds / to [33,000].",
   "2c495d200e": "The *midpoint* is 565,000. / 563,180 is before it. | Past the midpoint? [No]. / It rounds down / to [560,000].",
   "b69fa2e372": "For millions, / I look at the / *hundred thousands*. | The digit is 9. / 8,982,604 rounds / to [9,000,000].",
   "3ad9dceff6": "Each place has / its own *multiples*. / I look at the next digit. | [547,600], [548,000], / [550,000], / [500,000].",

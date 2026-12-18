@@ -2,7 +2,7 @@
 Sources: WRM Y4 Spring Block 1 (Multiplication and division B) Step 2 teaching slides, worksheet and its Guide D
 teaching guide (Curriculum Hub). Split one factor into a factor pair (6 = 3 × 2, so 7 × 6 = 7 × 3 × 2), show it on a
 split array, multiply in any order and do the easy part first. A factor pair multiplies (18 = 9 × 2); it never adds
-(18 = 10 + 8 is Tiny's mistake). Pictures are our own: arrays of counters split by a dashed line, and the factor
+(18 = 10 + 8 is Bilal's mistake). Pictures are our own: arrays of counters split by a dashed line, and the factor
 rainbow from G3_Factor_pairs (in place of the WRM factor bug). CCSS test items (3.OA.A.4, 3.OA.B.5): the unknown in
 any position (3 × ___ = 18, ___ ÷ 9 = 5, ___ ÷ 7 = 10) and "Do not work it out" property items
 ((3 × 6) × 8 = b × (6 × 8)). Test formats: True / False with "Explain", multiple choice. Year build yb72."""
@@ -56,7 +56,7 @@ L = dict(
              a="4 × 6 = 4 × 3 × 2 = 12 × 2 = 24"),
         dict(prompt="Use a factor pair of 6. Complete.", work=frs("13 × 6 = 13 × 3 × {B}", "= {B} × 2", "= {B}"),
              a="13 × 6 = 13 × 3 × 2 = 39 × 2 = 78"),
-        dict(prompt="Tiny says 18 × 7 = 10 × 8 × 7. Circle True or False. Explain.", work=TF + fr("18 = {B} × {B}"),
+        dict(prompt="Bilal says 18 × 7 = 10 × 8 × 7. Circle True or False. Explain.", work=TF + fr("18 = {B} × {B}"),
              a="False. 10 and 8 add to 18; they are not a factor pair. 18 = 9 × 2, so 18 × 7 = 9 × 2 × 7 = 9 × 14 = 126."),
         dict(prompt="Do not work it out. 6 × 4 × 2 = 48. What is 2 × 6 × 4? Circle it.", work=mc(["24", "48", "96"]),
              a="b) 48 (the same factors in a different order)"),
@@ -89,7 +89,7 @@ L["guide_src"] = "Guide D · WRM Y4 · Spring · Block 1 · Step 2 · Use factor
 L["guide_url"] = "https://drive.google.com/file/d/1Ryzmv7_YemkLUTvaxwokq5WI0MJXJcpi/view"
 L["guide"] = guide(
     one="We split one factor into a factor pair to make a multiplication easier, because we can multiply in any order: 7 × 6 = 7 × 3 × 2.",
-    dnm="a factor pair multiplies (18 = 9 × 2); it never adds (18 = 10 + 8 is Tiny's mistake). Do the easy part first.",
+    dnm="a factor pair multiplies (18 = 9 × 2); it never adds (18 = 10 + 8 is Bilal's mistake). Do the easy part first.",
     model="An array split by a dashed line (7 × 6 is 2 groups of 7 × 3), then a factor rainbow to pick the pair.",
     avoid="Partitioning (18 = 10 + 8) instead of a factor pair; a chain that is not easier; the formal column method (later in the block).",
     strands=["multiplication facts (fluency)", "factor pairs (last week)", "multiply 3 numbers (last month)", "add 2-digit numbers (last term)"],
@@ -106,7 +106,7 @@ L["guide"] = guide(
     ido_watch=["<b>Partitions:</b> “10 + 6 makes 16. Do they multiply to 16? Find a real pair.”",
                "<b>Thinks the total changes:</b> “Same counters, cut in 2. The total stays the same.”"],
     talk="Partner A picks the factor to split and says the pair. Partner B writes the chain and finds the easy part.",
-    wedo_watch=["<b>Agrees with Tiny:</b> “10 × 8 = 80, not 18. Is 10 and 8 a factor pair of 18?”",
+    wedo_watch=["<b>Agrees with Bilal:</b> “10 × 8 = 80, not 18. Is 10 and 8 a factor pair of 18?”",
                 "<b>Works out 2 × 6 × 4:</b> “Same factors, any order. It is 48.”"],
     stuck="Forced choice: “Split the 6 into 3 × 2 or 10 + 4?” Keep the split array in view.",
     indep="Check every student's first ★ problem within 2 minutes. Read each problem aloud.",
@@ -152,8 +152,8 @@ attach(L, {
           "Writing 4 × 3 × 3. Response: “3 × 3 = 9, not 6.”", tools=[AR(4, 6)]),
         N("In this problem we split the 6.", "6 = 3 × 2. 13 × 3 = 39, then double: 39 × 2 = 78.", ["13 × 3 = 39.", "39 × 2 = 78."],
           "Frame: “13 × 6 = 13 × 3 × 2.”", "Base 10 for 13 × 3, then double.", "Stopping at 39. Response: “There is still × 2.”", tools=[AR(13, 6)]),
-        N("In this problem we check Tiny.", "10 + 8 = 18, but 10 × 8 = 80. A factor pair must multiply to 18: 9 × 2 or 3 × 6.",
-          ["Check: 10 × 8 = 80.", "Circle False.", "Write a real pair: 9 × 2."], "Frame: “Tiny is wrong because 10 and 8 ___.”",
+        N("In this problem we check Bilal.", "10 + 8 = 18, but 10 × 8 = 80. A factor pair must multiply to 18: 9 × 2 or 3 × 6.",
+          ["Check: 10 × 8 = 80.", "Circle False.", "Write a real pair: 9 × 2."], "Frame: “Bilal is wrong because 10 and 8 ___.”",
           "Forced choice: “add or multiply?”", "Circling True. Response: “What is 10 × 8?”", tools=[FP(18)]),
         N("In this problem we do not work it out.", "2 × 6 × 4 has the same factors as 6 × 4 × 2, just in a different order, so it is 48.",
           ["Look at the factors.", "Same factors, any order.", "48."], "Frame: “Same factors, so the answer is ___.”",

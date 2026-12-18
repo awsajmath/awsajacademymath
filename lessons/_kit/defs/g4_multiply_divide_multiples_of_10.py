@@ -52,7 +52,7 @@ L = dict(
              work=CF("4 × 6 = {B}", "4 × 6 tens = {B} tens", "4 × 60 = {B}"), a="24; 24 tens; 240"),
         dict(prompt="Find 70 × 80.", work=CF("7 × 8 = {B}") + TT(7, 8) + CF("70 × 80 = {B}"), a="56; 56 hundreds; 5,600"),
         dict(prompt="Find 2,400 ÷ 6.", work=CF("24 ÷ 6 = {B}", "24 hundreds ÷ 6 = {B} hundreds", "2,400 ÷ 6 = {B}"), a="4; 4 hundreds; 400"),
-        dict(prompt="Tiny says 50 × 40 = 200. Circle Yes or No.",
+        dict(prompt="Ebtisam says 50 × 40 = 200. Circle Yes or No.",
              work=choices(["Yes", "No"]) + TT(5, 4) + CF("50 × 40 = {B}"), a="No. 20 hundreds = 2,000."),
     ],
     youdo=[
@@ -89,7 +89,7 @@ L["guide"] = {
     "I Do": """<h4>Teaching route</h4><ol><li>3 × 40 with counters: 12 tens.</li><li>90 × 50: 45 hundreds.</li><li>300 ÷ 30: 30 tens ÷ 3 tens = 10.</li></ol>
 <h4>Watch for</h4><ul><li><b>450 for 90 × 50</b> (only one place): “Tens times tens. What place is that?”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>A says the basic fact, B says the place; both write line 3.</p>
-<h4>Watch for</h4><ul><li><b>Tiny's 200</b>: “5 × 4 = 20. 20 hundreds is 2,000.”</li></ul>""",
+<h4>Watch for</h4><ul><li><b>Ebtisam's 200</b>: “5 × 4 = 20. 20 hundreds is 2,000.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Multiplication charts on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: one × and one ÷. Leave the ★★★ problems for later.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>70 × 60 = 4,200. Shows: tens × tens = hundreds.</li><li>5,400 ÷ 90 = 60. Shows: divides tens by tens.</li></ul>
@@ -145,7 +145,7 @@ NOTES = {
         dict(intro="We find 2,400 ÷ 6.", point="24 hundreds ÷ 6 = 4 hundreds = 400.", steps=["24 ÷ 6 = 4.", "24 hundreds ÷ 6 = 4 hundreds.", "400."],
              ell="Frame: “___ hundreds ÷ ___ = ___ hundreds.”", tier2="Share 24 hundred counters into 6 groups.",
              watch="Writing 40. Response: “24 hundreds ÷ 6 is 4 hundreds.”", tools=[CT(2400)]),
-        dict(intro="We check what Tiny says.", point="5 × 4 = 20; 20 hundreds = 2,000. Tiny is not right.",
+        dict(intro="We check what Ebtisam says.", point="5 × 4 = 20; 20 hundreds = 2,000. Ebtisam is not right.",
              steps=["5 × 4 = 20.", "Tens × tens = hundreds.", "20 hundreds = 2,000.", "Circle No."],
              say="“The fact ends in 0. Say the place.”", student="“No. 50 × 40 = 2,000.”",
              ell="Frame: “I do not agree because ___.”", tier2="Place value chart: 20 hundred counters exchange for 2 thousands.",

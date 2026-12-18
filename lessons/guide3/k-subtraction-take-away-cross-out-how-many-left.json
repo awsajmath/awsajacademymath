@@ -10,7 +10,7 @@
   {"n": 8, "say": "Here are 5 birds.", "ask": "What goes in the box?", "look_for": {"right": "Now there are 2.", "mistake": "Says 5: gives the whole, not how many are left."}},
   {"n": 9, "say": "Here are 7 apples.", "ask": "What goes in the box?", "look_for": {"right": "Cross out 5. First 7, then 5 taken away, now 2.", "mistake": "Crosses out 4 or 6: miscounts the ones that go."}},
   {"n": 10, "say": "6 children are on the bus.", "ask": "What goes in the box?", "look_for": {"right": "Now there are 4.", "mistake": "Writes 2: counts the children who got off."}},
-  {"n": 11, "say": "Here are 7 cars.", "ask": "Is Tiny right?", "look_for": {"right": "False. Now there are 5.", "mistake": "Agrees with Tiny: adds 7 and 2, does not take away."}},
+  {"n": 11, "say": "Here are 7 cars.", "ask": "Is Laith right?", "look_for": {"right": "False. Now there are 5.", "mistake": "Agrees with Laith: adds 7 and 2, does not take away."}},
   {"n": 12, "say": "A ten frame has 8 counters.", "ask": "What goes in the box?", "look_for": {"right": "Now there are 5.", "mistake": "Writes 2: counts the empty squares."}},
   {"n": 13, "say": "A full ten frame has 10 counters.", "ask": "What goes in the box?", "look_for": {"right": "Now there are 6.", "mistake": "Writes 4: counts the ones taken away."}},
   {"n": 14, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "Now there are 4", "mistake": "Guesses without looking at the picture."}},

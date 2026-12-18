@@ -111,8 +111,8 @@
   },
   {
    "n": 13,
-   "say": "Tiny thinks we cannot do it.",
-   "ask": "Is Tiny right?",
+   "say": "Amal thinks we cannot do it.",
+   "ask": "Is Amal right?",
    "look_for": {
     "right": "No. Break a whole: 3 2/10 = 2 12/10 . 2 12/10 − 1 5/10 = 1 7/10 .",
     "mistake": "Saying Yes: thinks we cannot take a bigger part away."

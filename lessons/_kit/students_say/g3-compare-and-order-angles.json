@@ -12,7 +12,7 @@
   "3f8d8bab82": "*Obtuse* is always greater / than acute. | A is [acute]. B is [obtuse]. / I circle [B].",
   "406add1a5b": "Same kind, / different *turns*. / I lay A on B. | B turns [less], / so I circle [B].",
   "878c36b79e": "*Acute < right < obtuse*. | B is [acute], C is [right], / A is [obtuse]. / The order is [B, C, A].",
-  "45693c4c41": "An angle is a *turn*, / not a long line. | A and B turn [the same]. / It is [False].",
+  "d0a1c55721": "An angle is a *turn*, / not a long line. | A and B turn [the same]. / It is [False].",
   "d3ca182c17": "I find the *greatest* turn. / I compare the obtuse ones. | [D] turns the most. / I circle [D].",
   "5eeb074695": "Start with the *greatest*: / obtuse, right, then acute. / A is wider than D. | The order is [B, C, A, D].",
   "72fae34a84": "Acute angles can be / *different sizes*. | A and B are acute. / B turns [more]. / It is [False].",
@@ -24,7 +24,7 @@
   "530170022d": "An angle is a *turn*. / Line length does not / change the angle. | It is [False].",
   "2e245ebc8b": "A turned *right angle* / is still a right angle. | A is [right]. B is [obtuse]. / So [B] is greater.",
   "95251102fb": "*Obtuse* turns more / than a right angle. | A and C are [obtuse]. / I circle [A and C].",
-  "1718780eb5": "An angle is a *turn*, / not a long line. | B turns more, / so B is [greater]. / It is [False].",
+  "3d0dfaed3d": "An angle is a *turn*, / not a long line. | B turns more, / so B is [greater]. / It is [False].",
   "0db7b54d6c": "The *right angle* / is in the middle. | Obtuse is [greater], / acute is [less]. / I circle [Yes]."
  }
 }

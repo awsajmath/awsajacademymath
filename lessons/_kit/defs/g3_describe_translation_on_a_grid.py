@@ -63,7 +63,7 @@ L = dict(
     wedo=[
         dict(prompt="Describe the translation from P to Q.", svg=g([(2, 1, "P"), (2, 5, "Q")]), work=ONE(UD), a="4 squares up"),
         dict(prompt="Describe the translation from D to E.", svg=g([(1, 5, "D"), (4, 2, "E")]), work=TWO, a="3 squares right and 3 squares down"),
-        dict(prompt="A to B is 3 squares right and 2 squares up. Tiny says: “B to A is 3 squares right and 2 squares up.” Circle True or False.",
+        dict(prompt="A to B is 3 squares right and 2 squares up. Esraa says: “B to A is 3 squares right and 2 squares up.” Circle True or False.",
              svg=g([(2, 1, "A"), (5, 3, "B")]), work=TF, a="False. B to A is 3 squares left and 2 squares down."),
         dict(prompt="Which describes the translation from X to Y? Circle it.", svg=g([(1, 1, "X"), (5, 3, "Y")]),
              work=mc(["4 right and 2 up", "2 right and 4 up", "4 left and 2 up", "5 right and 3 up"]), a="a) 4 squares right and 2 squares up"),
@@ -110,7 +110,7 @@ L["guide"] = guide(
            "Shapes: use matching corners.", "The way back: same numbers, opposite directions.", "Practice with points, then shapes."],
     ido_watch=["<b>Gives one direction only:</b> “Did it also move up or down? Count both.”", "<b>Counts the lines, not the jumps:</b> “Count the jumps between lines.”"],
     talk="Partner A traces the move with a finger; partner B says the sentence. Then B says the way back.",
-    wedo_watch=["<b>Agrees with Tiny:</b> “Start at B. Which way to A?”", "<b>Circles b):</b> “Across first. How many squares right?”"],
+    wedo_watch=["<b>Agrees with Esraa:</b> “Start at B. Which way to A?”", "<b>Circles b):</b> “Across first. How many squares right?”"],
     stuck="Forced choice: “Left or right?” then count the squares together. Use the grid map tool to step it.",
     indep="Check every student's first ★ problem within 2 minutes. Read each problem aloud.",
     skip="Protect: describe a point move in both directions. Leave the way back and drawing the new triangle until it is secure.",

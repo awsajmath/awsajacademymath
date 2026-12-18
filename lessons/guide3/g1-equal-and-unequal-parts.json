@@ -23,5 +23,5 @@
   {"n": 21, "say": "Start at the top part and go round.", "ask": "How many equal parts are there?", "look_for": {"right": "5", "mistake": "Counts a part twice and says 6."}},
   {"n": 22, "say": "Look at the size, not how many parts.", "ask": "Which shape has parts the same size?", "look_for": {"right": "B", "mistake": "Circles A: sees 3 parts and does not check their size."}},
   {"n": 23, "say": "Compare the size of each piece.", "ask": "Are the pieces the same size?", "look_for": {"right": "Unequal. The parts are not the same size.", "mistake": "Circles equal because there are 3 parts."}},
-  {"n": 24, "say": "Count the candies in each group.", "ask": "How many are in each group?", "look_for": {"right": "No. Each group has 4. The groups are equal.", "mistake": "Agrees with Tiny because the groups look different."}}
+  {"n": 24, "say": "Count the candies in each group.", "ask": "How many are in each group?", "look_for": {"right": "No. Each group has 4. The groups are equal.", "mistake": "Agrees with Ahmed because the groups look different."}}
  ]}

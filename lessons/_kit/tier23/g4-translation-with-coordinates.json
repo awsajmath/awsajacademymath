@@ -14,7 +14,7 @@
   "e50d510334": "Fewer: move 1 vertex only, (1, 1) to (4, 6). Then the others.",
   "a795d28097": "Fewer: move 1 left only, (8, 6). Then 2 down.",
   "78e17ae723": "Fewer: change x only, 2 + 4 = 6. Then y, 7 − 3.",
-  "c31333a07b": "Prerequisite first: ask, right changes x or y? Then 3 + 4.",
+  "eae54c03d8": "Prerequisite first: ask, right changes x or y? Then 3 + 4.",
   "35ca81e54c": "Prerequisite first: the opposite of right is left, of up is down. Then 8 − 5 and 9 − 2.",
   "86545db7c6": "Smaller: move (2, 3) 1 right first. Then 3 right.",
   "14967e10e3": "Smaller: move (6, 7) 1 down first. Then 2 down.",

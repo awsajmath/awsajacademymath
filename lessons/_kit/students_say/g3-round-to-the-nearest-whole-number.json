@@ -14,7 +14,7 @@
   "7973b37cb0": "9.5 is *halfway*. / Halfway rounds up. | 9.5 rounds to [10].",
   "39e62ed81e": "4.3 is between / 4 and 5. / It is *closer* to 4. | 4.3 rounds to [4].",
   "6e054522be": "After 7.9 / comes *8*. / 7.4 is before halfway. | The ends are [7] and [8]. / 7.4 rounds to [7].",
-  "3fdffc7342": "8.2 is between / 8 and 9. / It is *closer* to 8. | 8.2 rounds to [8]. / It is [false].",
+  "2dcd7cfb69": "8.2 is between / 8 and 9. / It is *closer* to 8. | 8.2 rounds to [8]. / It is [false].",
   "d7e4a95576": "21.8 is between / 21 and 22. / It is *after halfway*. | 21.8 rounds to [22]. / I circle [b].",
   "71b497f24b": "2.4 is between / 2 and 3. / It is *closer* to 2. | 2.4 rounds to [2].",
   "06a1f3b6f3": "4.5 to 5.4 / round to *5*. / 5.5 rounds up to 6. | I circle / [4.6] and [5.4].",

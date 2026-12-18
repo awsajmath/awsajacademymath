@@ -54,7 +54,7 @@ L = dict(
     wedo=[
         dict(prompt="Complete the addition.", svg=TF20(15), work=EQ("15 and {B} make 20."), a="5"),
         dict(prompt="Complete the bar model.", svg=B2(20, 18, None), work=EQ("18 and {B} make 20."), a="2"),
-        dict(prompt="Tiny says: “14 + 16 = 20.” Circle True or False.", svg=nc(tfn(14, cell=52, frames=2, per=2)), work=TF, a="False. 14 + 6 = 20."),
+        dict(prompt="Rania says: “14 + 16 = 20.” Circle True or False.", svg=nc(tfn(14, cell=52, frames=2, per=2)), work=TF, a="False. 14 + 6 = 20."),
         dict(prompt="Find the pattern. Complete.", svg=TF20(17), work=EQ("18 + 2 = 20") + EQ("17 and {B} make 20."), a="3"),
     ],
     youdo=[
@@ -138,7 +138,7 @@ fin(L, {
           "Partner talk: “15 and 5 make 20.”", "Fill 2 real frames.", "Writing 10. Response: “Count the empty boxes.”", tools=[TFT(15, 5)]),
         N("In this problem we complete a bar model.", "18 + 2 = 20 because 8 + 2 = 10.", ["Whole: 20.", "Part: 18.", "Think 8 + 2 = 10.", "Write 2."],
           "Frame: “18 and 2 make 20.”", "18 counters on 2 frames.", "Writing 12. Response: “Count on from 18.”", tools=[BM(20, [18, "?"])]),
-        N("In this problem we check Tiny's idea.", "14 + 16 fills 3 tens (30). Only 1 part gets the ten: 14 + 6 = 20.",
+        N("In this problem we check Rania's idea.", "14 + 16 fills 3 tens (30). Only 1 part gets the ten: 14 + 6 = 20.",
           ["Build 14 on the frames.", "Count the empty boxes: 6.", "16 is too many: circle False."], "Frame: “It is false. 14 + 6 = 20.”",
           "Build 14 + 16 with counters: 3 frames!", "Circling True. Response: “How many empty boxes?”", tools=[TFT(14, 6)]),
         N("In this problem we continue a pattern.", "1 less red, 1 more yellow: 18 + 2, then 17 + 3.",
@@ -355,7 +355,7 @@ set_nopencil(L, {
     "wedo": [
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[4, 5, 6], answer=5, correct_when='Shows 5 (fingers or the 5 card): 5', tool={'k': 'tenframe', 'count': 20, 'frames': 2}),
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[1, 2, 3], answer=2, correct_when='Shows 2 (fingers or the 2 card): 2', tool={'k': 'barmodel', 'mode': 'partwhole', 'whole': 20, 'parts': [18, '?']}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): False. 14 + 6 = 20.', tool={'k': 'tenframe', 'count': 20, 'frames': 2}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Rania right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): False. 14 + 6 = 20.', tool={'k': 'tenframe', 'count': 20, 'frames': 2}),
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[2, 3, 4], answer=3, correct_when='Shows 3 (fingers or the 3 card): 3', tool={'k': 'tenframe', 'count': 18, 'count2': 2, 'frames': 2}),
     ],
     "youdo": [

@@ -58,7 +58,7 @@ L = dict(
              notes="ASK: 'Which digit changes when we subtract 10?' (The tens.) 40, 30, 20."),
         dict(prompt="Find the rule. Then extend the pattern.", svg=T(["27", "25", "23", "21", None, None], rules=[None, None, None, "", ""], cw=66), a="Rule: subtract 2. 19, 17",
              notes="ASK: 'What happens from 27 to 25?' (− 2.) 'And 25 to 23?' (− 2.) 'Same every time: the rule is subtract 2.' 21 − 2 = 19, 19 − 2 = 17."),
-        dict(prompt="Tiny says, “The rule is add 5: 5, 10, 15, 21.” Circle the wrong jump. Complete.", svg=T(["5", "10", "15", "21"], rule="+ 5", cw=72),
+        dict(prompt="Wafa says, “The rule is add 5: 5, 10, 15, 21.” Circle the wrong jump. Complete.", svg=T(["5", "10", "15", "21"], rule="+ 5", cw=72),
              work=choices(["5 to 10", "10 to 15", "15 to 21"]) + f'<p class="frame">The 4th number should be {BOX}</p>', a="The jump from 15 to 21 is + 6. The 4th number should be 20.",
              notes="Check each jump aloud: 5 to 10 (+ 5), 10 to 15 (+ 5), 15 to 21 (+ 6!). Circle 15 to 21. SAY: 'Check every jump is the rule. 15 + 5 = 20, so the 4th number should be 20.'"),
     ],
@@ -110,7 +110,7 @@ L["guide"] = {
     "I Do": """<h4>Teaching route</h4><ol><li>Add 2 from 6 with hops, then a track.</li><li>Subtract 4 from 71: numbers get smaller.</li><li>Multiply by 2 from 3: the rule can be ×.</li></ol>
 <h4>Watch for</h4><ul><li><b>Adds the rule to the start every time (6 + 2, 6 + 2):</b> “Do the rule to the LAST number.”</li><li><b>Counts on in ones:</b> “The rule says jumps of 2.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A hops or says the calculation; partner B writes the term; both say the stem.</p>
-<h4>Watch for</h4><ul><li><b>Tiny (15 to 21):</b> “Check every jump.”</li><li><b>Rule not stated:</b> find the jump between two terms, then check another pair.</li></ul>
+<h4>Watch for</h4><ul><li><b>Wafa (15 to 21):</b> “Check every jump.”</li><li><b>Rule not stated:</b> find the jump between two terms, then check another pair.</li></ul>
 <h4>If stuck</h4><p>A number line under the track. A hundred square for + 10 / − 10.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Number lines and a hundred square on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: add and subtract rules on a track. Leave × 2 and the ★★★ problems until the routine is secure.</p>""",
@@ -164,7 +164,7 @@ for p, g in zip(L["wedo"], [
     _gd(point="Find the rule from two terms, then check.", say="“What happens each time?”", student="“The rule is subtract 2.”",
         ell="Frame: “From ___ to ___ is ___.”", tier2="Write the jump in each top box first.",
         watch="Writing + 2. Response: “Are the numbers getting bigger or smaller?”"),
-    _gd(point="Check every jump (Tiny).", say="“Check each jump against the rule.”", student="“The jump from 15 to 21 is + 6. The 4th number should be 20.”",
+    _gd(point="Check every jump (Wafa).", say="“Check each jump against the rule.”", student="“The jump from 15 to 21 is + 6. The 4th number should be 20.”",
         ell="Frame: “The 4th number should be ___.”", tier2="Write each jump above the arc.",
         watch="Missing the error. Response: “Check 15 to 21. Is it + 5?”"),
 ]): p["guide"] = g
@@ -274,7 +274,7 @@ upgrade28(L,
         prereq=["In this problem we count in 5s.", "In this problem we add 6 to 47.", "In this problem we subtract 8 from 60."],
         ido=["In this problem we add 2 each time from 6.", "In this problem we subtract 4 each time from 71.", "In this problem we multiply by 2 each time from 3."],
         wedo=["In this problem we add 8 each time from 18.", "In this problem we subtract 10 each time from 60.",
-              "In this problem we find the rule, then extend.", "In this problem we find Tiny's mistake."],
+              "In this problem we find the rule, then extend.", "In this problem we find Wafa's mistake."],
         youdo=["In this problem we add 5 each time.", "", "In this problem we add 2 each time from 12.", "In this problem we subtract 7 each time from 77.",
                "In this problem we find the rule, then extend.", "", "In this problem we find the missing numbers.", "In this problem we decide if 30 is in the pattern.",
                "In this problem we add 4 each time from 8.", "In this problem we subtract 10 each time from 90.",

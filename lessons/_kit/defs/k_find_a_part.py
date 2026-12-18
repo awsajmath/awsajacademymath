@@ -73,9 +73,9 @@ L = dict(
              work=miss(5, None, 9), a="4 green apples. 5 + 4 = 9",
              notes="ASK: 'How many apples in total? That is the whole: 9. The red apples are one part: 5. The green apples are the other part.' "
                    "Partners use 9 counters to check. 'The bond to 9 for 5 is 4.'"),
-        dict(prompt="Tiny thinks of a number. Find the number.", svg=think("Tiny", "4 more than|my number is 6"),
+        dict(prompt="Luay thinks of a number. Find the number.", svg=think("Luay", "4 more than|my number is 6"),
              work=miss(None, 4, 6), a="2. 2 + 4 = 6",
-             notes="READ the cloud twice. SAY: '6 is the whole. 4 is a part. Tiny's number is the other part.' "
+             notes="READ the cloud twice. SAY: '6 is the whole. 4 is a part. Luay's number is the other part.' "
                    "Draw a part-whole model: 6 on top, 4 in one part. 'The bond to 6 for 4 is 2.'"),
     ],
     youdo=[
@@ -185,9 +185,9 @@ for p, g in zip(L["wedo"], [
         point="Colors make the parts: red apples and green apples make the whole.", say="“How many apples in total? How many are red?”",
         student="“The bond to 9 for 5 is 4.”", ell="Point to the red apples, then the empty green box. Students say “red”, “green”.",
         tier2="Take 9 counters: put 5 on the red apples, the rest are green.", watch="Writing 5 (copying the red part). Say: “5 are red. How many are not red?”"),
-    _gd(intro="In this problem we find Tiny's number.", steps=['6 is the whole.', '4 is a part.', '4 and ___ make 6: 2.', "Tiny's number is 2."], tools=[{"k": "partwhole", "whole": 6, "parts": [4, "?"], "answer": 2}],
-        point="Find the number: the whole is 6, 4 is a part.", say="“What is the whole? Tiny's number is the other part.”",
-        student="“Tiny's number is 2. 2 and 4 make 6.”", ell="Read the cloud twice. Pre-teach “thinking”: point to your head.",
+    _gd(intro="In this problem we find Luay's number.", steps=['6 is the whole.', '4 is a part.', '4 and ___ make 6: 2.', "Luay's number is 2."], tools=[{"k": "partwhole", "whole": 6, "parts": [4, "?"], "answer": 2}],
+        point="Find the number: the whole is 6, 4 is a part.", say="“What is the whole? Luay's number is the other part.”",
+        student="“Luay's number is 2. 2 and 4 make 6.”", ell="Read the cloud twice. Pre-teach “thinking”: point to your head.",
         tier2="Draw the part-whole model for them: 6 on top, 4 in one part.", watch="Saying 10 (adding 4 and 6). Say: “6 is the whole. Find the part.”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
@@ -286,10 +286,10 @@ cards = {
                  "“4 and 4 make 8.”", [{"k": "partwhole", "whole": "?", "parts": [4, 4], "answer": 8}, {"k": "tenframe", "count": 8}])],
     "ido": [PART(5, 4, "coins", "Hide 1 real coin under a cup; lift it to check."), PART(10, 6)],
     "wedo": [PART(10, 3, ideas="Hide some counters in a closed hand; open it to check."), PART(7, 2, "cubes", "7 children stand up; 2 hold up glasses fingers."),
-             PART(6, 4, ideas="Tiny's number is the part that is hiding.")],
+             PART(6, 4, ideas="Luay's number is the part that is hiding.")],
     "youdo": [PART(8, 5, "marbles"), PART(8, 6, "crayons"), PART(5, 1, ideas="Turn the mat so the whole is on top."),
               PART(9, 2, ideas="The biggest number, 9, is the whole."),
-              PART(9, 3, ideas="Check Tiny's way: 3 and 5 make 8, not 9.")],
+              PART(9, 3, ideas="Check Amna's way: 3 and 5 make 8, not 9.")],
     "exit": [PART(5, 2), PART(7, 3)],
 }
 for sec, lst in cards.items():

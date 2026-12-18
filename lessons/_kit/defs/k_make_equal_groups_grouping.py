@@ -53,7 +53,7 @@ L = dict(
     wedo=[
         dict(prompt="6 children. Circle groups of 3.", svg=rows_of(6, 3, "child", s=66, gap=20, write=True), work=GOF(3), a="2"),
         dict(prompt="Circle groups of 4.", svg=rows_of(8, 4, "apple", s=58, gap=16, write=True), work=GOF(4), a="2"),
-        dict(prompt="12 counters. Tiny says: “6 groups of 2.” Circle True or False.", svg=ring_grid(12, 2, 3, s=44, sep=30), work=TF,
+        dict(prompt="12 counters. Hamad says: “6 groups of 2.” Circle True or False.", svg=ring_grid(12, 2, 3, s=44, sep=30), work=TF,
              a="True. Count the rings: 6 groups of 2."),
         dict(prompt="Circle groups of 5.", svg=rows_of(20, 5, "counter", s=44, gap=12, write=True), work=GOF(5), a="4"),
     ],
@@ -69,7 +69,7 @@ L = dict(
              work=mc(["2", "5", "10"]), a="b) 5"),
         dict(stars=3, prompt="Circle groups of 10.", svg=ring_rows([10, 10], "counter", s=40, ring=False, write=True),
              work=GOF(10), a="2"),
-        dict(stars=3, prompt="8 counters. Tiny says: “4 groups of 2.” Circle True or False.", svg=rows_of(8, 4, "counter", s=54, gap=16, write=True),
+        dict(stars=3, prompt="8 counters. Rania says: “4 groups of 2.” Circle True or False.", svg=rows_of(8, 4, "counter", s=54, gap=16, write=True),
              work=TF, a="True. Circle groups of 2: 4 groups."),
     ],
     exit=[
@@ -104,7 +104,7 @@ L["guide"] = guide(
                 "<b>Says False for 6 groups of 2</b>: “Count the rings: 1, 2, 3, 4, 5, 6.”"],
     stuck="Give real counters and hoops; put 2 in each hoop until none are left, then count the hoops.",
     indep="Check every student's first ★ problem within 2 minutes. Counters on the tables. Read each problem aloud.",
-    skip="Protect: count all, ring groups of 2 or 5, count the rings. Leave groups of 10 and Tiny's claim until groups of 2 are secure.",
+    skip="Protect: count all, ring groups of 2 or 5, count the rings. Leave groups of 10 and Rania's claim until groups of 2 are secure.",
     exits=["15 in groups of 5: 3 groups. Shows: rings equal groups and counts the groups.", "30 in groups of 10: 3 groups. Shows: groups a bigger total."],
     show="Show 12 counters in 6 rings of 2. “True or False: 6 groups of 2?” (True.) Then: “Show me another way to group 12.” (2 groups of 6, 4 groups of 3.)",
     stems="“There are ___ in all.” “There are ___ equal groups of ___.” “The groups are equal because each has ___.”",
@@ -148,7 +148,7 @@ fin(L, {
         N("In this problem we circle groups of 4.", "8 apples in groups of 4 make 2 groups: 4 and 4.", ["Count 4 apples. Ring them.", "Ring the next 4.", "Count the rings: 2."],
           "Count to 4 with fingers, then ring.", "Cover 4 apples with a hand, then the next 4.", "Writing 4. Response: “4 is in each group. How many groups?”",
           tools=[EQG(2, 4, "apples")]),
-        N("In this problem we check Tiny's idea.", "Each ring has 2 and there are 6 rings, so 12 counters make 6 groups of 2.",
+        N("In this problem we check Hamad's idea.", "Each ring has 2 and there are 6 rings, so 12 counters make 6 groups of 2.",
           ["Count each ring: 2.", "Count the rings: 6.", "Circle True."], "Frame: “It is true. There are 6 groups of 2.”",
           "Touch each ring and count aloud.", "Circling False. Response: “Count the rings together.”", tools=[EQG(6, 2)]),
         N("In this problem we circle groups of 5.", "20 counters in groups of 5 make 4 groups: 5, 10, 15, 20.",
@@ -180,7 +180,7 @@ fin(L, {
           ["Count 10 in the top row. Ring it.", "Ring the bottom row.", "Count the rings: 2."], "Frame: “There are 2 groups of 10.”",
           "2 ten frames to fill.", "Writing 20. Response: “How many groups of 10?”", tell="“Count to 10 in each row.”",
           reveals="Groups a bigger total. Skip if overloaded.", tools=[{"k": "tenframe", "count": 20}]),
-        N("In this problem we check Tiny's idea.", "★★★ 8 counters in groups of 2 make 4 groups, so Tiny is right.",
+        N("In this problem we check Rania's idea.", "★★★ 8 counters in groups of 2 make 4 groups, so Rania is right.",
           ["Ring groups of 2.", "Count the rings: 4.", "Circle True."], "Frame: “It is true. 8 makes 4 groups of 2.”",
           "8 real counters in pairs.", "Circling False without grouping. Response: “Ring the groups, then check.”",
           tell="“Ring the groups first.”", reveals="Checks a claim by grouping. Skip if overloaded.", tools=[EQG(4, 2)]),
@@ -243,7 +243,7 @@ add_support(L, {
     "wedo": [
         S(["6 children stand up.", "Make groups of 3 in 2 hoops on the floor.", "Count the hoops: 2."], RING(6, 3), "“There are 2 groups of 3.”", [EQG(2, 3, "children")]),
         S(HOOP(8, 4, "apples"), RING(8, 4), "“4 in each group. 2 groups.”", [EQG(2, 4, "apples")]),
-        S(HOOP(12, 2), RING(12, 2), "“6 rings of 2: Tiny is right.”", [EQG(6, 2)]),
+        S(HOOP(12, 2), RING(12, 2), "“6 rings of 2: Hamad is right.”", [EQG(6, 2)]),
         S(HOOP(20, 5), RING(20, 5), "“Count in 5s to check: 5, 10, 15, 20. 4 groups.”", [EQG(4, 5)]),
     ],
     "youdo": [
@@ -257,7 +257,7 @@ add_support(L, {
         S(HOOP(10, 2), RING(10, 2), "“10 in groups of 2 make 5 groups.”", [EQG(5, 2)]),
         S(["Fill 2 ten frames with counters.", "Each full frame is a group of 10.", "Count the frames: 2."], ["Draw 2 rows of 10 dots.", "Ring each row.", "Count the rings: 2."],
           "“Each row is 10: 2 groups of 10.”", [{"k": "tenframe", "count": 10, "frames": 2, "count2": 10}, EQG(2, 10)]),
-        S(HOOP(8, 2), RING(8, 2), "“4 rings of 2: Tiny is right.”", [EQG(4, 2)]),
+        S(HOOP(8, 2), RING(8, 2), "“4 rings of 2: Rania is right.”", [EQG(4, 2)]),
     ],
     "exit": [
         S(HOOP(15, 5) + ["(Reteach after the exit ticket.)"], RING(15, 5), "“15 in groups of 5: 3 groups.”", [EQG(3, 5)], ptools=[EQG(3, 5)]),
@@ -374,7 +374,7 @@ set_nopencil(L, {
     "wedo": [
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[1, 2, 3], answer=2, correct_when='Shows 2 (fingers or the 2 card): 2', tool={'k': 'equalgroups', 'groups': '?', 'each': 3, 'total': 6, 'answer': 2, 'item': 'children'}),
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[1, 2, 3], answer=2, correct_when='Shows 2 (fingers or the 2 card): 2', tool={'k': 'equalgroups', 'groups': '?', 'each': 4, 'total': 8, 'answer': 2, 'item': 'apples'}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='yes', correct_when='Shows yes (card or thumb up): True. Count the rings: 6 groups of 2.', tool={'k': 'equalgroups', 'groups': 6, 'each': 2, 'total': 12, 'item': 'counters'}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Hamad right?', choices=['yes', 'no'], answer='yes', correct_when='Shows yes (card or thumb up): True. Count the rings: 6 groups of 2.', tool={'k': 'equalgroups', 'groups': 6, 'each': 2, 'total': 12, 'item': 'counters'}),
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[3, 4, 5], answer=4, correct_when='Shows 4 (fingers or the 4 card): 4', tool={'k': 'equalgroups', 'groups': '?', 'each': 5, 'total': 20, 'answer': 4, 'item': 'counters'}),
     ],
     "youdo": [
@@ -385,7 +385,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[3, 4, 5], answer=4, correct_when='Shows 4 (fingers or the 4 card): 4', tool={'k': 'equalgroups', 'groups': '?', 'each': 3, 'total': 12, 'answer': 4, 'item': 'sweets'}),
         dict(mode='hold_up', card='fingers', prompt='Show how many groups with your fingers or a card.', choices=[4, 5, 6], answer=5, correct_when='Shows 5 (fingers or the 5 card): b) 5', tool={'k': 'equalgroups', 'groups': '?', 'each': 2, 'total': 10, 'answer': 5, 'item': 'counters'}),
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[1, 2, 3], answer=2, correct_when='Shows 2 (fingers or the 2 card): 2', tool={'k': 'tenframe', 'count': 10, 'count2': 10, 'frames': 2}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='yes', correct_when='Shows yes (card or thumb up): True. Circle groups of 2: 4 groups.', tool={'k': 'equalgroups', 'groups': 4, 'each': 2, 'total': 8, 'item': 'counters'}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Rania right?', choices=['yes', 'no'], answer='yes', correct_when='Shows yes (card or thumb up): True. Circle groups of 2: 4 groups.', tool={'k': 'equalgroups', 'groups': 4, 'each': 2, 'total': 8, 'item': 'counters'}),
     ],
     "exit": [
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[2, 3, 4], answer=3, correct_when='Shows 3 (fingers or the 3 card): 3', tool={'k': 'equalgroups', 'groups': '?', 'each': 5, 'total': 15, 'answer': 3, 'item': 'counters'}),

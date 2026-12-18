@@ -1,6 +1,6 @@
 """G5 · Multiply fractions by fractions. WRM Y6 Autumn Block 4 (Fractions B) Step 2.
 Sources: the step's teaching slides, worksheet (Dhiyab's grid for 1/2 × 1/3, shade grids for fraction × fraction,
-divide a square to show 2/3 × 3/4 = 6/12, Tiny's claim, multiply unit and non-unit fractions, missing numbers, areas
+divide a square to show 2/3 × 3/4 = 6/12, Nasser's claim, multiply unit and non-unit fractions, missing numbers, areas
 of rectangles with fractional sides), TA pre-teach, true or false and its Guide D teaching guide (Curriculum Hub).
 Core idea (Guide D): a fraction of a fraction: split a whole square into columns for one fraction and rows for the
 other; the overlap is the product. The model shows the rule: multiply the numerators, multiply the denominators, then
@@ -54,7 +54,7 @@ L = dict(
         dict(prompt="Use the grid. Find the product.", svg=AR(1, 1, 4, 3), work=V((1, 4), "×", (1, 3), "=", FB_), a="1/12"),
         dict(prompt="Use the grid. Find the product.", svg=AR(3, 1, 4, 2), work=V((3, 4), "×", (1, 2), "=", FB_), a="3/8"),
         dict(prompt="Write the answer 2 ways.", svg="", work=V((2, 5), "×", "6", "=", FB_, "=", MB), a="12/5 = 2 2/5"),
-        dict(prompt="Is Tiny right? Explain why.", svg=col(E((2, 3), "×", (3, 4), "=", (6, 12), fs=40), story(["Tiny says this is equal to", (1, 2)], fs=30), gap=4),
+        dict(prompt="Is Nasser right? Explain why.", svg=col(E((2, 3), "×", (3, 4), "=", (6, 12), fs=40), story(["Nasser says this is equal to", (1, 2)], fs=30), gap=4),
              work=choices(["Yes", "No"]) + '<p class="frame">Because ___</p>', a="Yes. 6/12 = 1/2 (divide by 6)."),
     ],
     youdo=[
@@ -92,7 +92,7 @@ L["guide"] = guide(
     route=["1/2 × 1/3: 2 columns, 3 rows, 6 small parts; overlap 1: 1/6.", "2/3 × 4/5: 3 columns, 5 rows, 15 parts; overlap 2 × 4 = 8: 8/15."],
     ido_watch=["<b>Says 1/2 × 1/3 = 2/6</b> (adds): “Count the small parts in the overlap.”", "<b>Thinks the answer must be bigger</b>: “Half of a third: is it more or less than a third?”"],
     talk="Partner A splits the square into columns, partner B into rows; both count the overlap and say “___ of ___ is ___.”",
-    wedo_watch=["<b>2/5 × 6 = 12/30</b>: “6 is 6 wholes: 6 lots of 2 fifths.”", "<b>Says Tiny is wrong</b>: “Simplify 6/12.”"],
+    wedo_watch=["<b>2/5 × 6 = 12/30</b>: “6 is 6 wholes: 6 lots of 2 fifths.”", "<b>Says Nasser is wrong</b>: “Simplify 6/12.”"],
     stuck="Fold a paper square: fold into columns, shade; fold into rows, shade again; count the double-shaded parts.",
     indep="Check every student's first ★ problem within 2 minutes. Squared paper and fraction strips ready.",
     skip="Protect: the grid for unit fractions and the rule for non-unit fractions. Leave the missing number and the garden until this is secure.",
@@ -138,8 +138,8 @@ fin(L, {
           "Frame: “3 quarters of 1 half is ___.”", "Shade with 2 colors.", "Writing 4/6. Response: “Multiply, do not add.”", tools=GT(4, 2)),
         N("We find 2/5 × 6.", "6 lots of 2 fifths: 12/5 = 2 2/5 (a CCSS assessment format).", ["2 × 6 = 12 fifths.", "10 fifths = 2 wholes.", "2 fifths left: 2 2/5."],
           "Frame: “12 fifths is ___ wholes and ___ fifths.”", "Mixed numbers tool: 12 fifths.", "Writing 12/30. Response: “6 is 6 wholes, not sixths.”", tools=[MIXT(12, 5)]),
-        N("We check Tiny's claim.", "6/12: divide top and bottom by 6: 1/2. Tiny is right.", ["2 × 3 = 6, 3 × 4 = 12.", "Simplify 6/12: 1/2.", "Circle Yes. Explain."],
-          "Frame: “Tiny is right because ___.”", "Shade 6 of 12 parts of a square.", "Saying No because 6/12 looks different. Response: “Is 6 half of 12?”", tools=GT(3, 4)),
+        N("We check Nasser's claim.", "6/12: divide top and bottom by 6: 1/2. Nasser is right.", ["2 × 3 = 6, 3 × 4 = 12.", "Simplify 6/12: 1/2.", "Circle Yes. Explain."],
+          "Frame: “Nasser is right because ___.”", "Shade 6 of 12 parts of a square.", "Saying No because 6/12 looks different. Response: “Is 6 half of 12?”", tools=GT(3, 4)),
     ],
     "youdo": [
         N("Use the grid for 1/2 × 1/4.", "8 parts; overlap 1: 1/8.", ["1. Count all the small parts: 8.", "2. Count the overlap: 1.", "3. Write 1/8."],
@@ -219,7 +219,7 @@ _add_support(L, {
         _S(_fold(4, 2, "3 columns", "1 row"), ["Draw a 4 by 2 grid.", "3 of 8 parts are shaded twice."], "“3 quarters of 1 half is 3 eighths.”", [AM(4, 2), FBR(8, 3)]),
         _S(["Take 6 groups of 2 fifth strips.", "Count the fifths: 12.", "5 fifths make 1 whole: 2 wholes and 2 fifths."], ["Draw 3 bars of 5 fifths.", "Shade 12 fifths: 2 full bars and 2 fifths."],
            "“6 lots of 2 fifths is 12 fifths = 2 2/5.”", [FBR(5, 12, 3), MIXT(12, 5)]),
-        _S(_fold(3, 4, "2 columns", "3 rows"), ["Draw a 3 by 4 grid: 6 of 12 shaded twice.", "6 of 12 is half the square."], "“6 twelfths covers half the square: Tiny is right.”",
+        _S(_fold(3, 4, "2 columns", "3 rows"), ["Draw a 3 by 4 grid: 6 of 12 shaded twice.", "6 of 12 is half the square."], "“6 twelfths covers half the square: Nasser is right.”",
            [AM(3, 4), {"k": "fractionlines", "dens": [2, 12], "marks": [{"den": 2, "num": 1}, {"den": 12, "num": 6}]}]),
     ],
     "youdo": [

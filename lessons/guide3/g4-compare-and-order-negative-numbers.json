@@ -106,7 +106,7 @@
    "ask": "Is −10 greater than 5?",
    "look_for": {
     "right": "False. −10 is left of 0, 5 is right of 0. −10 < 5.",
-    "mistake": "Agrees with Tiny: compares 10 and 5."
+    "mistake": "Agrees with Luay: compares 10 and 5."
    }
   },
   {

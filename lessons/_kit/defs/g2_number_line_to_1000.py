@@ -70,7 +70,7 @@ L = dict(
         dict(stars=2, wide=True, prompt="Write the missing numbers.", svg=nl(100, 200, 10, labels=[100, 200], arrows=[(130, None), (180, None)], W=760, fs=22), work="", a="130 and 180"),
         dict(stars=2, wide=True, prompt="Draw an arrow to 480.", svg=nl(400, 500, 10, labels="ends", draw=True, room=40, W=760, fs=22), work="", a="An arrow at the 8th mark"),
         dict(stars=2, prompt="1. Complete. 2. Write the number.", svg=nl(0, 200, 10, labels="ends", arrows=[(60, None)], **H), work=EACH, a="20 · 60"),
-        dict(stars=3, wide=True, prompt="Tiny says: “This number line counts in 100s.” Is Tiny right? Circle Yes or No.", svg=nl(0, 1000, 20, labels=[0, 1000], W=760, fs=22),
+        dict(stars=3, wide=True, prompt="Eman says: “This number line counts in 100s.” Is Eman right? Circle Yes or No.", svg=nl(0, 1000, 20, labels=[0, 1000], W=760, fs=22),
              work=yes_no() + EACH, a="No · each interval is 50"),
         dict(stars=3, wide=True, prompt="A is 450. B is 100 less. Write B.", svg=nl(0, 1000, 20, labels=[0, 500, 1000], arrows=[(450, "A"), (350, "B")], W=760, fs=22, abw=48),
              work=fr(f'B = {BOX}'), a="350"),
@@ -102,7 +102,7 @@ L["guide"] = {
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Students label marks in pencil before writing answers.</p>
 <h4>Skip if overloaded</h4><p>Protect: read the ends, count the intervals, find the value, label. Leave the ★★★ problems until lines in 100s are secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Each interval is 100. Shows: interval value from the ends and the count.</li><li>300. Shows: reads an exact value at the midpoint.</li></ul>
-<h4>Show call</h4><p>Show Tiny's line (0 to 1,000, 20 intervals): “It goes up in 100s.” “Is Tiny correct? How do you know?” (No: 50s.)</p>""",
+<h4>Show call</h4><p>Show Eman's line (0 to 1,000, 20 intervals): “It goes up in 100s.” “Is Eman correct? How do you know?” (No: 50s.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“The start is ___. The end is ___.” “There are ___ intervals.” “Each interval is ___.”</p><h4>Support</h4><p>A blank number line strip and a pencil to label marks.</p>""",
 }
@@ -161,8 +161,8 @@ for p, g in zip(L["youdo"], [
         point="★★ Place a number.", tell="“Touch each mark. Count in 10s.”", ell="Count aloud.", tier2="Label marks in pencil first.", watch="Arrow at 470 or 490. Response: “Count again from 400.”"),
     _gd(intro="In this problem the line is 0 to 200.", steps=["10 intervals.", "Each interval is 20.", "Count in 20s: 20, 40, 60."], tools=[NLT(0, 200, 20, labels="ends", marks=[{"at": 60, "show": "?"}], answer=60)],
         point="★★ Lines in 20s.", tell="“200 shared into 10 intervals.”", ell="Frame: “Each interval is ___.”", tier2="Count 2 tens for each jump.", watch="Writing 30 (counted in 10s). Response: “The end is 200, not 100.”"),
-    _gd(intro="In this problem Tiny says the line counts in 100s.", steps=["Count the intervals: 20.", "1,000 in 20 intervals: 50 each.", "Circle No. Write 50."], tools=[NLT(0, 1000, 50, labels=[0, 1000])],
-        point="★★★ Check the interval.", tell="“Count the gaps first.”", ell="Frame: “Tiny is wrong. Each interval is 50.”", tier2="Count in 50s along the line.",
+    _gd(intro="In this problem Eman says the line counts in 100s.", steps=["Count the intervals: 20.", "1,000 in 20 intervals: 50 each.", "Circle No. Write 50."], tools=[NLT(0, 1000, 50, labels=[0, 1000])],
+        point="★★★ Check the interval.", tell="“Count the gaps first.”", ell="Frame: “Eman is wrong. Each interval is 50.”", tier2="Count in 50s along the line.",
         watch="Circling Yes. Response: “Count in 100s along the marks. Do you reach 1,000 at the end?”", reveals="Finds the interval from the ends. Skip if overloaded."),
     _gd(intro="In this problem A is 450 and B is 100 less.", steps=["Each interval is 50.", "100 less is 2 intervals back.", "Write 350."], tools=[NLT(0, 1000, 50, labels=[0, 500, 1000], marks=[{"at": 350, "show": "?"}], answer=350)],
         point="★★★ Move 100 on a line in 50s.", tell="“100 is 2 intervals here.”", ell="Frame: “100 less than 450 is ___.”", tier2="Count back in 50s: 400, 350.",
@@ -363,7 +363,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='number', prompt='Show each answer with number cards, one at a time.', steps=[{'prompt': 'The missing numbers are ___.', 'choices': [129, 130, 131], 'answer': 130, 'card': 'number'}, {'prompt': 'Show the 2nd missing number.', 'choices': [179, 180, 181], 'answer': 180, 'card': 'number'}], correct_when='Says them (or points while the adult says them): 130 and 180', tool={'k': 'numberline', 'from': 100, 'to': 200, 'step': 10, 'labels': [100, 200], 'marks': [{'at': 130, 'show': '?'}, {'at': 180, 'show': '?'}]}),
         dict(mode='build', prompt='Use the number line to show an arrow to 480.', correct_when='Builds it: An arrow at the 8th mark', tool={'k': 'numberline', 'from': 400, 'to': 500, 'step': 10, 'labels': 'ends'}),
         dict(mode='hold_up', card='number', prompt='Show each answer with number cards, one at a time.', steps=[{'prompt': '___ and ....', 'choices': [19, 20, 21], 'answer': 20, 'card': 'number'}, {'prompt': '20 and ___.', 'choices': [59, 60, 61], 'answer': 60, 'card': 'number'}], correct_when='Says them (or holds up the number cards): 20 · 60', tool={'k': 'numberline', 'from': 0, 'to': 200, 'step': 20, 'labels': 'ends', 'marks': [{'at': 60, 'show': '?'}], 'answer': 60}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No · each interval is 50', tool={'k': 'numberline', 'from': 0, 'to': 1000, 'step': 50, 'labels': [0, 1000]}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Eman right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No · each interval is 50', tool={'k': 'numberline', 'from': 0, 'to': 1000, 'step': 50, 'labels': [0, 1000]}),
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[340, 350, 360], answer=350, correct_when='Shows 350 (number cards, arrow cards or base ten): 350', tool={'k': 'numberline', 'from': 0, 'to': 1000, 'step': 50, 'labels': [0, 500, 1000], 'marks': [{'at': 350, 'show': '?'}], 'answer': 350}),
     ],
     "exit": [

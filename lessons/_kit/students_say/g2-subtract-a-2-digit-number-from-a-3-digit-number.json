@@ -12,7 +12,7 @@
   "c7aacfd6af": "1 − 6: not enough. / I *exchange* 1 ten / for 10 ones. | 11 − 6 = [5]. / 4 − 2 = [2]. / 351 − 26 = [325].",
   "3d805fbb56": "There are *no tens*. / I exchange 1 hundred, / then 1 ten. | 11 − 7 = [4]. / 9 − 3 = [6]. / 201 − 37 = [164].",
   "4033e6a73a": "3 − 7: not enough. / I *exchange* 1 ten / for 10 ones. | 13 − 7 = [6]. / 4 − 2 = [2]. / 253 − 27 = [226].",
-  "02101bd0b8": "*Ones under ones*, / tens under tens. / Tiny did not line up. | 526 − 31 = [495]. / Tiny is wrong. / I circle [No].",
+  "b1c1637e8b": "*Ones under ones*, / tens under tens. / Lulwa did not line up. | 526 − 31 = [495]. / Lulwa is wrong. / I circle [No].",
   "693159a4ea": "I *exchange* two times: / for the ones, / then for the tens. | 11 − 2 = [9]. / 12 − 4 = [8]. / 531 − 42 = [489] is [true].",
   "51043ee0f6": "There are no tens / and *no ones*. / I exchange 1 hundred, then 1 ten. | 10 − 6 = [4]. / 9 − 2 = [7]. / 400 − 26 = [374].",
   "326b2f30f7": "2 − 8: not enough tens. / I *exchange* 1 hundred / for 10 tens. | 6 − 2 = [4]. / 12 − 8 = [4]. / 426 − 82 = [344].",

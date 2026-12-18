@@ -67,7 +67,7 @@ L = dict(
         dict(stars=2, prompt="Count. Write &lt;, &gt; or =.", svg=frames2(6, 0), work=big("6 {B} 0"), a="6 &gt; 0"),
         dict(stars=2, prompt="Write &lt;, &gt; or =.", work=big("1 {B} 2") + big("9 {B} 4"), a="1 &lt; 2 · 9 &gt; 4"),
         dict(stars=2, prompt="Circle the words that fit.", work=fr("7 is " + pick("equal to", "greater than") + " seven."), a="7 is equal to seven."),
-        dict(stars=3, wide=True, prompt="Tiny says: “5 is greater than my number.” Color all the numbers Tiny could have.", svg=track(0, 10, cell=56, fs=30),
+        dict(stars=3, wide=True, prompt="Nouf says: “5 is greater than my number.” Color all the numbers Nouf could have.", svg=track(0, 10, cell=56, fs=30),
              a="0, 1, 2, 3 and 4"),
         dict(stars=3, prompt="Write a number that makes each one true.", work=frs("{S} &lt; 2", "9 = {S}"), a="0 or 1 · 9"),
     ],

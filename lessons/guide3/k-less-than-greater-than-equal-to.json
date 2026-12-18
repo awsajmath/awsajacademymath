@@ -22,7 +22,7 @@
   {"n": 20, "say": "Let's compare 1 and 4.", "ask": "Which words fit for 1 and 4?", "look_for": {"right": "1 is less than 4.", "mistake": "Circles greater than."}},
   {"n": 21, "say": "Let's compare a word and numbers.", "ask": "Which sign: <, > or =?", "look_for": {"right": "five = 5 · 8 > 2", "mistake": "Writes < for five and 5."}},
   {"n": 22, "say": "Let's compare numbers.", "ask": "Which sign: <, > or =?", "look_for": {"right": "0 < 3 · 9 < 10", "mistake": "Writes 9 > 10: looks at the 1 in 10."}},
-  {"n": 23, "say": "Let's check what Tiny says: 7 > 4.", "ask": "Is Tiny right?", "look_for": {"right": "True. 7 is greater than 4.", "mistake": "Circles False: reads > as less than."}},
+  {"n": 23, "say": "Let's check what Asma says: 7 > 4.", "ask": "Is Asma right?", "look_for": {"right": "True. 7 is greater than 4.", "mistake": "Circles False: reads > as less than."}},
   {"n": 24, "say": "Let's find numbers greater than 6.", "ask": "Which numbers make it true?", "look_for": {"right": "7 and 9", "mistake": "Circles 6 or 3: misses that 6 must be less."}},
   {"n": 25, "say": "Let's draw equal towers.", "ask": "Which sign goes in the box?", "look_for": {"right": "2 = 2", "mistake": "Draws different heights."}},
   {"n": 26, "say": "Let's write the sign for 5 is greater than 2.", "ask": "What is the sign?", "look_for": {"right": "5 > 2", "mistake": "Writes <: points the open side at 2."}},

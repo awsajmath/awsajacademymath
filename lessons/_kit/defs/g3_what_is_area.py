@@ -63,7 +63,7 @@ L = dict(
     wedo=[
         dict(prompt="Find the area of the rectangle.", svg=gmap(S_W1, cell=38),
              work=fr("The area is {B} square units."), a="15 square units"),
-        dict(prompt="Tiny covers a rectangle with 20 counters. Is the area exactly 20? Explain.",
+        dict(prompt="Khadija covers a rectangle with 20 counters. Is the area exactly 20? Explain.",
              svg=circles_cover(5, 4, 22), work=yes_no() + lines(1),
              a="No. Circles leave gaps. The gaps are not counted. Use squares to measure area."),
         dict(prompt="Find each area. Then write &lt;, &gt; or =.", svg=shapes(["ppp", "ppp"], ["gggg", "gggg"], cell=40),
@@ -126,7 +126,7 @@ L["guide"] = {
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Squared paper and square tiles on every desk.</p>
 <h4>Skip if overloaded</h4><p>Protect: count squares to find an area and the shaded shape on the grid (★★). Leave Talal (★★★) until counting is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Area 8 square units: counts squares.</li><li>A (10) is greater than B (9): compares by counting, not by looks.</li></ul>
-<h4>Show call</h4><p>Show Tiny's counters. “Is 20 the exact area? How do you know?” (No: gaps.)</p>""",
+<h4>Show call</h4><p>Show Khadija's counters. “Is 20 the exact area? How do you know?” (No: gaps.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“The area of the shape is ___ square units.” “Shape ___ has the greater area because ___.”</p><h4>Support</h4><p>Square tiles, squared paper, a pencil to dot each square.</p>""",
 }

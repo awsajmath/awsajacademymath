@@ -1,5 +1,5 @@
 """G5 · Subtract mixed numbers. WRM Y6 Autumn Block 3 (Fractions A) Step 8.
-Sources: the step's Guide D teaching guide, teaching slides (5 3/4 − 1 3/8 with no break; Tiny thinks 2 1/4 − 5/12 is
+Sources: the step's Guide D teaching guide, teaching slides (5 3/4 − 1 3/8 with no break; Amal thinks 2 1/4 − 5/12 is
 impossible; 4 7/20 − 2 7/10 breaks a whole; Ahmed, Amir and Khadija's methods) and worksheet (bars, calculations, Faisal's
 potatoes). Denominators can be unrelated now. CCSS test items added: 4 1/3 − 1 5/9 (You Do and Exit type) and the word
 problem 4 1/8 in − 2 1/2 in. Pictures are our own: the first number as bars cut into the common denominator, the second
@@ -48,7 +48,7 @@ L = dict(
     wedo=[
         psub(M(4, 5, 6), M(2, 1, 4), bars_=False),
         psub(M(5, 1, 4), M(2, 2, 3), bars_=False),
-        dict(prompt="Tiny says 3 1/5 − 1 1/2 is impossible because 1/5 is less than 1/2. Is Tiny right?", svg=work_sub(M(3, 1, 5), M(1, 1, 2)),
+        dict(prompt="Amal says 3 1/5 − 1 1/2 is impossible because 1/5 is less than 1/2. Is Amal right?", svg=work_sub(M(3, 1, 5), M(1, 1, 2)),
              work=choices(["Yes", "No"]), a="No. Break a whole: 3 2/10 = 2 12/10. 2 12/10 − 1 5/10 = 1 7/10."),
         psub(M(6, 2, 3), M(3, 3, 4), bars_=False),
     ],
@@ -78,7 +78,7 @@ L["guide"] = guide(
     one="Change the fraction parts to a common denominator, compare them, break 1 whole if the first part is too small, then subtract the wholes and the parts: “The first part is too small, so I break 1 whole.”",
     dnm="compare the parts AFTER making the denominators the same (1/5 = 2/10 is less than 1/2 = 5/10). Never take the small part from the big one the wrong way round.",
     model="Bars of the first number cut into the common denominator; cross out whole bars, then the parts from the right (the broken whole shows).",
-    avoid="Saying it is impossible (Tiny). Taking the parts in the wrong order. Always changing to improper fractions. Subtracting unlike parts.",
+    avoid="Saying it is impossible (Amal). Taking the parts in the wrong order. Always changing to improper fractions. Subtracting unlike parts.",
     strands=["multiply facts (fluency)", "add mixed numbers (last week)", "add (last month)", "divide (last term)"],
     checks=["Break a whole: 3 1/4 = 2 5/4.", "5/6 − 1/4 = 7/12.", "Compare parts: 3/8 is less than 4/8."],
     gate="if breaking a whole is shaky, run the instructional assistant pre-teach (bar model, one whole broken into parts) before unlike denominators.",
@@ -90,7 +90,7 @@ L["guide"] = guide(
            "4 7/20 − 2 7/10: 7/20 is less than 14/20: break, 3 27/20 − 2 14/20 = 1 13/20."],
     ido_watch=["<b>Taking 2/6 from 3/6</b> the wrong way: “Can you take 3 from 2?”", "<b>Forgetting the broken whole</b>: “We used 1 whole. Count the wholes again.”"],
     talk="Partner A changes the parts, partner B says “break” or “no break” and why. Stem: “The first part is ___, so ___.”",
-    wedo_watch=["<b>Agreeing with Tiny</b>: “Can we break a whole?”", "<b>Not changing to twelfths</b> before comparing: “Same-size parts first.”"],
+    wedo_watch=["<b>Agreeing with Amal</b>: “Can we break a whole?”", "<b>Not changing to twelfths</b> before comparing: “Same-size parts first.”"],
     stuck="Forced choice: “Break a whole: yes or no?” Then shade the bar and cross out one part at a time.",
     indep="Check every student's first ★ problem within 2 minutes. Multiplication charts, fraction strips and the Mixed numbers tool ready.",
     skip="Protect: no-break subtraction, then one break on bars. Leave Faisal's 2-step problem and the true or false (★★★) for later.",
@@ -130,10 +130,10 @@ finish(L, {
     "wedo": [
         n_sub(M(4, 5, 6), M(2, 1, 4), you=False),
         n_sub(M(5, 1, 4), M(2, 2, 3), you=False),
-        n_gen("We check Tiny's idea.", "It is possible: break a whole. 3 2/10 = 2 12/10. 2 12/10 − 1 5/10 = 1 7/10.",
+        n_gen("We check Amal's idea.", "It is possible: break a whole. 3 2/10 = 2 12/10. 2 12/10 − 1 5/10 = 1 7/10.",
               ["1/5 = 2/10, 1/2 = 5/10.", "2/10 is not enough: break a whole.", "2 12/10 − 1 5/10 = 1 7/10.", "Circle No."],
-              "Frame: “Tiny is not right because we can ___.”", "Strips in tenths: swap a whole for 10 tenths.",
-              "Agreeing with Tiny. Response: “Can we break a whole into tenths?”", [tools_mx(3, 2, 10), tools_fb(10, 32, 4)], you=False),
+              "Frame: “Amal is not right because we can ___.”", "Strips in tenths: swap a whole for 10 tenths.",
+              "Agreeing with Amal. Response: “Can we break a whole into tenths?”", [tools_mx(3, 2, 10), tools_fb(10, 32, 4)], you=False),
         n_sub(M(6, 2, 3), M(3, 3, 4), you=False),
     ],
     "youdo": [

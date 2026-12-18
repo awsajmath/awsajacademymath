@@ -26,7 +26,7 @@
   {"n": 24, "say": "Share the gap by the number of intervals.", "ask": "What is each interval worth?", "look_for": {"right": "10", "mistake": "Writes 100: takes the jump from 400 to 500 as one interval."}},
   {"n": 25, "say": "Find what each interval is worth, then count on from 400.", "ask": "Where does 480 go?", "look_for": {"right": "An arrow at the 8th mark", "mistake": "Puts the arrow at 490: counts 400 as the first jump."}},
   {"n": 26, "say": "Find what each interval is worth first.", "ask": "What is each interval worth?", "look_for": {"right": "20 · 60", "mistake": "Writing 30: counting in 10s."}},
-  {"n": 27, "say": "Count the intervals from 0 to 1,000 first.", "ask": "Is Tiny right?", "look_for": {"right": "No · each interval is 50", "mistake": "Circles Yes: sees 1,000 at the end and does not count the marks."}},
+  {"n": 27, "say": "Count the intervals from 0 to 1,000 first.", "ask": "Is Eman right?", "look_for": {"right": "No · each interval is 50", "mistake": "Circles Yes: sees 1,000 at the end and does not count the marks."}},
   {"n": 28, "say": "Find what each interval is worth, then count back.", "ask": "What number is B?", "look_for": {"right": "350", "mistake": "Writes 400: counts back 1 jump of 50, not 2."}},
   {"n": 29, "say": "Find what each interval is worth, then count on.", "ask": "What number is it?", "look_for": {"right": "214", "mistake": "Writes 250: counts each small mark as 10, not 1."}}
  ]}

@@ -85,10 +85,10 @@
   {
    "n": 10,
    "say": "More digits does not mean greater.",
-   "ask": "Is Tiny right?",
+   "ask": "Is Rashid right?",
    "look_for": {
     "right": "No. 0.2 > 0.13 (2 tenths are more than 1 tenth).",
-    "mistake": "Agrees with Tiny: thinks 13 is more than 2."
+    "mistake": "Agrees with Rashid: thinks 13 is more than 2."
    }
   },
   {

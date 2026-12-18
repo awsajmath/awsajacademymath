@@ -192,7 +192,7 @@
   },
   {
    "n": 22,
-   "say": "Check Tiny's value for a against the problem.",
+   "say": "Check Dhiyab's value for a against the problem.",
    "ask": "What is 3 × 4 + 1?",
    "look_for": {
     "right": "13 · False: the value of a is given as 4",

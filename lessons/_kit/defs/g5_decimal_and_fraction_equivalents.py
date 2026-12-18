@@ -54,7 +54,7 @@ L = dict(
              a="÷ 2: 73/100 = 0.73"),
         dict(prompt="8 does not go into 100. Make the denominator 1,000.", work=fr(sf(1, 8) + " = " + fbx(d="1,000") + " = {B}"),
              a="× 125: 125/1000 = 0.125"),
-        dict(prompt="Tiny says: “3/100 = 0.3.” Circle Yes or No.",
+        dict(prompt="Talal says: “3/100 = 0.3.” Circle Yes or No.",
              work=yes_no() + fr(sf(3, 100) + " = {B}"), a="No. 3 hundredths is 0.03."),
     ],
     youdo=[
@@ -98,7 +98,7 @@ L["guide"] = {
     "I Do": """<h4>Teaching route</h4><ol><li>Tenths bar: 7/10 = 0.7.</li><li>Hundred square: 9/100 = 0.09 (the 9 is in the hundredths).</li><li>2/5: × 20 makes 40/100 = 0.4.</li></ol>
 <h4>Watch for</h4><ul><li><b>2/5 = 2/100:</b> “Did you do the same to the numerator?”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>A says the × number. B says the stem “I multiply the numerator and the denominator by ___ to make ___.” Swap.</p>
-<h4>Watch for</h4><ul><li><b>Stuck on 1/8:</b> “8 does not go into 100. Does it go into 1,000?”</li><li><b>Tiny's 0.3:</b> “3 hundredths: the second place after the point.”</li></ul>
+<h4>Watch for</h4><ul><li><b>Stuck on 1/8:</b> “8 does not go into 100. Does it go into 1,000?”</li><li><b>Talal's 0.3:</b> “3 hundredths: the second place after the point.”</li></ul>
 <h4>If stuck</h4><p>Forced choice: “100 or 1,000?”, then “How do you know?”</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Hundred squares and a known-facts card (1/2 = 0.5, 1/4 = 0.25, 1/10 = 0.1) on every desk.</p>
 <h4>Skip if overloaded</h4><p>Protect: the hundred square and the × loop to 100. Leave the 1,000 problems and the comparison (★★★) until 100 is secure.</p>""",
@@ -154,9 +154,9 @@ for p, g in zip(L["wedo"], [
         say="“8 does not go into 100. What about 1,000?”", student="“8 does not go into 100, so I use 1,000.”",
         ell="Teach “thousandths”: 3 places after the point.", tier2="Give 8 × 125 = 1,000 on a card.",
         watch="Writing 0.8 or 0.18. Response: “Make 1,000 first, then read 3 places.”", tools=[PV("0.125")]),
-    _gd(intro="In this problem we check Tiny's decimal.", point="3/100 is 3 hundredths: the 3 is in the second place. 0.03, not 0.3.",
-        say="“Which place is hundredths?”", student="“Tiny is not right. 3/100 = 0.03.”", ell="Frame: “Tiny is not right because ___.”",
-        tier2="Shade 3 squares and 3 columns on two hundred squares.", watch="Agreeing with Tiny. Response: “0.3 is 30 squares. 3/100 is 3 squares.”",
+    _gd(intro="In this problem we check Talal's decimal.", point="3/100 is 3 hundredths: the 3 is in the second place. 0.03, not 0.3.",
+        say="“Which place is hundredths?”", student="“Talal is not right. 3/100 = 0.03.”", ell="Frame: “Talal is not right because ___.”",
+        tier2="Shade 3 squares and 3 columns on two hundred squares.", watch="Agreeing with Talal. Response: “0.3 is 30 squares. 3/100 is 3 squares.”",
         tools=[DG(3)]),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [

@@ -61,7 +61,7 @@ L = dict(
     wedo=[
         dict(prompt="Count the tens and ones. Complete.", svg=TO(3, 12, s=44), work=big("42 = 30 + {B}"), a="12"),
         dict(prompt="Complete the part-whole model.", svg=PW(64, [50, None], r=50), work=big("64 = 50 + {B}"), a="14"),
-        dict(prompt="Tiny says: “56 = 40 + 6.” Circle True or False. Explain.", work=TF + big("56 = 40 + {B}"),
+        dict(prompt="Bilal says: “56 = 40 + 6.” Circle True or False. Explain.", work=TF + big("56 = 40 + {B}"),
              a="False. It is 16."),
     ],
     youdo=[
@@ -73,12 +73,12 @@ L = dict(
              a="40 + 12, 30 + 22 and 20 + 32"),
         dict(stars=2, prompt="2 tens and 15 ones. Which number is it? Circle it.", work=mc(["215", "35", "25"]), a="b) 35"),
         dict(stars=3, prompt="Find the missing number.", work=big("81 = {B} + 21"), a="60"),
-        dict(stars=3, prompt="Tiny says: “2 tens and 13 ones is 213.” Circle True or False. Explain.", svg=TO(2, 13),
+        dict(stars=3, prompt="Joud says: “2 tens and 13 ones is 213.” Circle True or False. Explain.", svg=TO(2, 13),
              work=TF + fr("2 tens and 13 ones is {B}."), a="False. It is 33."),
     ],
     exit=[
         dict(wide=True, prompt="Partition 53 in 2 ways.", work=big("53 = 50 + {B}") + big("53 = 40 + {B}"), a="3 · 13"),
-        dict(wide=True, prompt="Tiny says: “74 = 30 + 40.” Circle True or False.", work=TF, a="False. 30 + 40 = 70, not 74."),
+        dict(wide=True, prompt="Luay says: “74 = 30 + 40.” Circle True or False.", work=TF, a="False. 30 + 40 = 70, not 74."),
     ],
 )
 L["student_intro"] = "In this lesson we will split numbers into tens and ones in different ways. The number stays the same."
@@ -102,12 +102,12 @@ L["guide"] = guide(
            "Count again: same whole, new parts (30 + 5 to 20 + 15).", "Say the stem for each way.", "Then list more ways and spot the pattern."],
     ido_watch=["<b>Thinks ones must be 9 or fewer:</b> “1 ten and 17 ones is still 27. Count them all.”", "<b>Writes 6 for 46 = 30 + ?:</b> “Where did the other ten go?”"],
     talk="Partner A takes 1 ten and swaps it for 10 ones. Partner B says the new tens and ones and checks the total.",
-    wedo_watch=["<b>Agrees with Tiny:</b> “Build 40 and 6. Is it 56?”", "<b>Writes 4 for 64 = 50 + ?:</b> “64 has 6 tens. Where is the 6th ten?”"],
+    wedo_watch=["<b>Agrees with Bilal:</b> “Build 40 and 6. Is it 56?”", "<b>Writes 4 for 64 = 50 + ?:</b> “64 has 6 tens. Where is the 6th ten?”"],
     stuck="Give real tens rods and ones cubes. Swap 1 rod for 10 cubes and count everything again.",
     indep="Check every child's first ★ problem within 2 minutes. Base 10 on every table. Read each question aloud.",
-    skip="Protect: 2 ways to partition with base 10. Leave 81 = ___ + 21 and Tiny (★★★) until unbundling is secure.",
+    skip="Protect: 2 ways to partition with base 10. Leave 81 = ___ + 21 and Joud (★★★) until unbundling is secure.",
     exits=["53 = 50 + 3 and 53 = 40 + 13.", "False: 30 + 40 = 70."],
-    show="Show 2 tens and 15 ones. “Tiny says 215. What is it really? How do you know?” (35.)",
+    show="Show 2 tens and 15 ones. “Luay says 215. What is it really? How do you know?” (35.)",
     stems="“___ is ___ tens and ___ ones.” “___ = ___ + ___.” “It is still ___ because ___.”",
     support="Base 10, bundled straws, part-whole mats, a hundred square.",
 )
@@ -141,8 +141,8 @@ attach(L, {
           "Frame: “42 is 3 tens and 12 ones.”", "Base 10.", "Writing 2. Response: “Count every cube.”", tools=[BUN(3, 12)]),
         N("In this problem we use 5 tens for 64.", "64 is 6 tens and 4 ones. Use 5 tens; 1 ten joins the ones: 14.", ["64 = 60 + 4.", "Break 1 ten: 50 + 14."],
           "Frame: “64 = 50 + 14.”", "Build 64, break 1 rod.", "Writing 4. Response: “Where is the 6th ten?”", tools=[PWT(64, [50, 14])]),
-        N("In this problem we check Tiny.", "40 + 6 is 46, not 56. 56 = 40 + 16.", ["Build 40 + 6: 46.", "Circle False.", "56 = 40 + 16."],
-          "Frame: “40 + 6 is 46, not 56.”", "Build both with base 10.", "Circling True. Response: “Count Tiny's tens and ones.”", tools=[PWT(56, [40, 16])]),
+        N("In this problem we check Bilal.", "40 + 6 is 46, not 56. 56 = 40 + 16.", ["Build 40 + 6: 46.", "Circle False.", "56 = 40 + 16."],
+          "Frame: “40 + 6 is 46, not 56.”", "Build both with base 10.", "Circling True. Response: “Count Bilal's tens and ones.”", tools=[PWT(56, [40, 16])]),
     ],
     "youdo": [
         N("In this problem we count tens and ones.", "1 ten and 17 ones: 10 + 17 = 27.", ["Count the ten: 10.", "Count the ones: 17."], "Frame: “27 is 1 ten and 17 ones.”",
@@ -160,14 +160,14 @@ attach(L, {
         N("In this problem we find the tens part.", "81 = ___ + 21: 21 is 2 tens and 1 one, so the rest is 6 tens: 60.", ["81 is 8 tens and 1 one.", "21 uses 2 tens.", "6 tens left: 60."],
           "Frame: “81 = 60 + 21.”", "Build 81; take away 21.", "Writing 6. Response: “6 tens is 60.”", tell="“Count back in tens.”",
           reveals="Missing part with tens. Skip if overloaded.", tools=[PWT(81, [60, 21])]),
-        N("In this problem we check Tiny.", "2 tens and 13 ones: 20 + 13 = 33, not 213.", ["2 tens: 20.", "13 ones.", "20 + 13 = 33."],
+        N("In this problem we check Joud.", "2 tens and 13 ones: 20 + 13 = 33, not 213.", ["2 tens: 20.", "13 ones.", "20 + 13 = 33."],
           "Frame: “2 tens and 13 ones is 33.”", "Build it with base 10.", "Circling True. Response: “Count the cubes.”", tell="“Count it all.”",
           reveals="Knows digits are not just written side by side.", tools=[BUN(2, 13)]),
     ],
     "exit": [
         N("In this problem we partition 53 in 2 ways.", "50 + 3 and 40 + 13.", ["53 = 50 + 3.", "Break a ten: 40 + 13."], "Read the question aloud.",
           "Read aloud; no prompting.", "Writing 3 and 3. Note it.", reveals="Standard and unbundled partitions.", tools=[BUN(5, 3), BUN(4, 13)]),
-        N("In this problem we check Tiny.", "30 + 40 = 70, not 74.", ["Add 30 + 40.", "Circle False."], "Read the question aloud.", "Read aloud.",
+        N("In this problem we check Luay.", "30 + 40 = 70, not 74.", ["Add 30 + 40.", "Circle False."], "Read the question aloud.", "Read aloud.",
           "Circling True. Note it.", reveals="Keeps the whole the same.", tools=[BUN(7, 4), PWT(74, [70, 4])]),
     ],
 })

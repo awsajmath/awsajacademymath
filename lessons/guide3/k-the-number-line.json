@@ -23,7 +23,7 @@
   {"n": 21, "say": "Let's fill in the number line.", "ask": "What are the missing numbers?", "look_for": {"right": "3, 4, 5", "mistake": "Writes 2, 3, 4: starts again at the last number shown."}},
   {"n": 22, "say": "The line starts at 2.", "ask": "What are the missing numbers?", "look_for": {"right": "4, 5, 6", "mistake": "Writes 2, 3, 4: starts again at 2."}},
   {"n": 23, "say": "Let's count jumps from 1 to 5.", "ask": "How many jumps from 1 to 5?", "look_for": {"right": "4", "mistake": "Writes 5: counts 1 as a jump."}},
-  {"n": 24, "say": "Let's check Tiny.", "ask": "Is Tiny right?", "look_for": {"right": "True: 6 jumps.", "mistake": "Says false: counts 8 as a jump and gets 7."}},
+  {"n": 24, "say": "Let's check Nouf.", "ask": "Is Nouf right?", "look_for": {"right": "True: 6 jumps.", "mistake": "Says false: counts 8 as a jump and gets 7."}},
   {"n": 25, "say": "Let's count jumps from 3 to 6.", "ask": "How many jumps from 3 to 6?", "look_for": {"right": "3", "mistake": "Writes 4: counts 3 as a jump."}},
   {"n": 26, "say": "Let's check the arrow.", "ask": "Does the arrow point to 5?", "look_for": {"right": "True: 5 marks from 0.", "mistake": "Says false: counts 0 as 1."}},
   {"n": 27, "say": "Let's find 1 more than 9.", "ask": "What is 1 more than 9?", "look_for": {"right": "10", "mistake": "Circles 8: goes back 1, not forward."}},

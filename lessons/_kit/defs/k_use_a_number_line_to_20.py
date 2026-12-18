@@ -77,7 +77,7 @@ L = dict(
         dict(wide=True, prompt="What number is the arrow pointing to?", svg=NL(10, 20, arrows=[(18, "")], ends_only=True),
              work=fr("The arrow points to {B}."), a="18"),
         dict(wide=True, prompt="Write the missing numbers.", svg=NL(10, 20, boxes=(12, 15, 18)), a="12, 15, 18"),
-        dict(wide=True, prompt="Tiny says the arrow points to 7. Circle True or False.", svg=NL(0, 10, arrows=[(9, "")], ends_only=True),
+        dict(wide=True, prompt="Khadija says the arrow points to 7. Circle True or False.", svg=NL(0, 10, arrows=[(9, "")], ends_only=True),
              work=TF, a="False. It points to 9."),
     ],
     youdo=[
@@ -89,7 +89,7 @@ L = dict(
         dict(stars=2, prompt="Count the crayons. Write the number.", svg=crayons(14, per=5), work=fr("{B} crayons"), a="14"),
         dict(stars=2, wide=True, prompt="What is 1 less than 19?", svg=NL(10, 20, arrows=[(19, "")]), work=fr("1 less than 19 is {B}."), a="18"),
         dict(stars=3, wide=True, prompt="Is 13 closer to 10 or to 20? Circle.", svg=NL(10, 20, arrows=[(13, "")]), work=choices([10, 20]), a="10"),
-        dict(stars=3, wide=True, prompt="Tiny says the arrow points to 16. Circle True or False.",
+        dict(stars=3, wide=True, prompt="Majid says the arrow points to 16. Circle True or False.",
              svg=NL(10, 20, arrows=[(17, "")], label_list=[10, 15, 20]), work=TF, a="False. It points to 17."),
     ],
     exit=[
@@ -120,7 +120,7 @@ L["guide"] = guide(
     ido_watch=["<b>Counts the start mark as 1:</b> “Put your finger on 0. Jump, then say 1.”",
                "<b>1 less goes forward:</b> “Less is smaller. Jump back.”"],
     talk="Partner A points to the number. Partner B jumps 1 forward or 1 back and says the sentence.",
-    wedo_watch=["<b>Agrees with Tiny:</b> “Count the marks from 0 with me.”", "<b>Skips a missing number:</b> “Say every number. Touch every mark.”"],
+    wedo_watch=["<b>Agrees with Khadija:</b> “Count the marks from 0 with me.”", "<b>Skips a missing number:</b> “Say every number. Touch every mark.”"],
     stuck="Use a number track with the same numbers. Put a counter on the number and move it.",
     indep="Check every student's first ★ problem within 2 minutes. Read each problem aloud.",
     skip="Protect: 1 more, 1 less, reading an arrow, writing how many. Leave the ★★★ problems until these are secure.",
@@ -166,8 +166,8 @@ attach(L, {
           tools=[NT(10, 20, marks=[18])]),
         N("In this problem we write missing numbers.", "Count on along the line: 10, 11, 12 ... Write each number in its box.", ["Count on.", "Write 12, 15, 18."],
           "Frame: “After ___ comes ___.”", "Number track to copy from.", "Writing 21 for 12. Response: “1 ten 2 ones: 12.”", tools=[NT(10, 20)]),
-        N("In this problem we check Tiny's idea.", "Count from 0: the arrow is on 9, not 7. 9 is 1 less than 10.", ["Count from 0.", "Or 1 back from 10.", "Circle False."],
-          "Frame: “Tiny is wrong. It points to ___.”", "Touch each mark.", "Circling True. Response: “Count the marks with me.”",
+        N("In this problem we check Khadija's idea.", "Count from 0: the arrow is on 9, not 7. 9 is 1 less than 10.", ["Count from 0.", "Or 1 back from 10.", "Circle False."],
+          "Frame: “Khadija is wrong. It points to ___.”", "Touch each mark.", "Circling True. Response: “Count the marks with me.”",
           tools=[NT(0, 10, marks=[9])]),
     ],
     "youdo": [
@@ -190,8 +190,8 @@ attach(L, {
         N("In this problem we find which is closer.", "13 is 3 jumps from 10 and 7 jumps from 20, so 13 is closer to 10.", ["Count jumps to 10: 3.", "Count jumps to 20: 7.", "Circle 10."],
           "Frame: “13 is closer to ___.”", "Count the jumps with a finger.", "Circling 20. Response: “Count the jumps both ways.”",
           tell="“Fewer jumps is closer.”", tools=[NT(10, 20, marks=[13])]),
-        N("In this problem we check Tiny's idea.", "15 is the middle mark. The arrow is 2 marks after 15: 16, 17.", ["Find 15.", "Count on 2 marks.", "Circle False."],
-          "Frame: “Tiny is wrong. It points to ___.”", "Write the numbers on the marks.", "Circling True. Response: “Count on from 15.”",
+        N("In this problem we check Majid's idea.", "15 is the middle mark. The arrow is 2 marks after 15: 16, 17.", ["Find 15.", "Count on 2 marks.", "Circle False."],
+          "Frame: “Majid is wrong. It points to ___.”", "Write the numbers on the marks.", "Circling True. Response: “Count on from 15.”",
           tell="“Start at 15.”", tools=[NT(10, 20, marks=[17])]),
     ],
     "exit": [
@@ -354,7 +354,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='number', prompt='Hold up the number card for your answer.', choices=[10, 11, 12], answer=11, correct_when='Shows the 11 card: 11', tool={'k': 'numberline', 'from': 10, 'to': 20, 'step': 1, 'labels': 'all', 'marks': [12, {'at': 11, 'show': '?', 'answer': 11}], 'jumps': [[12, 11, '−1']]}),
         dict(mode='tap', card='number', prompt='Point to the right number.', choices=[17, 18, 19], answer=18, correct_when='Points to or taps 18: 18', tool={'k': 'numberline', 'from': 10, 'to': 20, 'step': 1, 'labels': [10, 20], 'marks': [{'at': 18, 'show': '?', 'answer': 18}]}),
         dict(mode='say', prompt='Say the numbers.', frame='12, 15, ___', correct_when='Says it (or points while the adult says it): 12, 15, 18', tool={'k': 'numberline', 'from': 10, 'to': 20, 'step': 1, 'labels': 'all', 'marks': [{'at': 12, 'show': '?', 'answer': 12}, {'at': 15, 'show': '?', 'answer': 15}, {'at': 18, 'show': '?', 'answer': 18}]}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): False. It points to 9.', tool={'k': 'numberline', 'from': 0, 'to': 10, 'step': 1, 'labels': [0, 10], 'marks': [{'at': 9, 'show': '?', 'answer': 9}]}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Khadija right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): False. It points to 9.', tool={'k': 'numberline', 'from': 0, 'to': 10, 'step': 1, 'labels': [0, 10], 'marks': [{'at': 9, 'show': '?', 'answer': 9}]}),
     ],
     "youdo": [
         dict(mode='say', prompt='Say the numbers.', frame='3, 6, ___', correct_when='Says it (or points while the adult says it): 3, 6, 8', tool={'k': 'numberline', 'from': 0, 'to': 10, 'step': 1, 'labels': 'all', 'marks': [{'at': 3, 'show': '?', 'answer': 3}, {'at': 6, 'show': '?', 'answer': 6}, {'at': 8, 'show': '?', 'answer': 8}]}),
@@ -364,7 +364,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='number', prompt='Hold up the number card for how many crayons.', choices=[13, 14, 15], answer=14, correct_when='Shows the 14 card: 14', tool={'k': 'countmat', 'n': 14, 'kind': 'counter', 'layout': 'line'}),
         dict(mode='hold_up', card='number', prompt='Hold up the number card for your answer.', choices=[17, 18, 19], answer=18, correct_when='Shows the 18 card: 18', tool={'k': 'numberline', 'from': 10, 'to': 20, 'step': 1, 'labels': 'all', 'marks': [19, {'at': 18, 'show': '?', 'answer': 18}], 'jumps': [[19, 18, '−1']]}),
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[9, 10, 11], answer=10, correct_when='Shows 10 (fingers or the 10 card): 10', tool={'k': 'numberline', 'from': 10, 'to': 20, 'step': 1, 'labels': 'all', 'marks': [10, 13, 20], 'jumps': [[13, 12, ''], [12, 11, ''], [11, 10, '']]}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): False. It points to 17.', tool={'k': 'numberline', 'from': 10, 'to': 20, 'step': 1, 'labels': [10, 15, 20], 'marks': [15, {'at': 17, 'show': '?', 'answer': 17}]}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Majid right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): False. It points to 17.', tool={'k': 'numberline', 'from': 10, 'to': 20, 'step': 1, 'labels': [10, 15, 20], 'marks': [15, {'at': 17, 'show': '?', 'answer': 17}]}),
     ],
     "exit": [
         dict(mode='hold_up', card='fingers', prompt='Show how many crayons with your fingers or a card.', choices=[8, 9, 10], answer=9, correct_when='Shows 9 (fingers or the 9 card): 9', tool={'k': 'countmat', 'n': 9, 'kind': 'counter', 'layout': 'line'}),

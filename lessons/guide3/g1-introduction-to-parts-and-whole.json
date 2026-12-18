@@ -11,7 +11,7 @@
   {"n": 9, "say": "The whole is on top.", "ask": "What is the whole?", "look_for": {"right": "The whole is 12. The parts are 4 and 8.", "mistake": "Says 4 is the whole: reads the first number in the bottom bar."}},
   {"n": 10, "say": "Ask if it is in the tree.", "ask": "Is the bird part of the tree?", "look_for": {"right": "leaf, trunk", "mistake": "Circles the bird and the cloud."}},
   {"n": 11, "say": "The parts join to make the whole.", "ask": "What is 9 + 6?", "look_for": {"right": "The whole is 15. The parts are 9 and 6.", "mistake": "Writes 9: picks a part, not the number on top."}},
-  {"n": 12, "say": "Look at the top bar, then the bottom bars.", "ask": "Is 4 the whole or a part?", "look_for": {"right": "No. 20 is the whole. 4 is a part.", "mistake": "Agrees with Tiny that 4 is the whole."}},
+  {"n": 12, "say": "Look at the top bar, then the bottom bars.", "ask": "Is 4 the whole or a part?", "look_for": {"right": "No. 20 is the whole. 4 is a part.", "mistake": "Agrees with Badr that 4 is the whole."}},
   {"n": 13, "say": "Start at 1 star and go as far as you can.", "ask": "Is the house part of the car?", "look_for": {"right": "wheel, door, window", "mistake": "Circles the house too: does not ask if it is in the car."}},
   {"n": 14, "say": "The whole is the biggest number.", "ask": "Which number is the whole?", "look_for": {"right": "9", "mistake": "Circles 5: picks a part, not the whole."}},
   {"n": 15, "say": "The whole is all of it.", "ask": "Is the whole all of it?", "look_for": {"right": "True", "mistake": "Circles False: mixes up the whole and a part."}},

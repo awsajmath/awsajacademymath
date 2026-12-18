@@ -108,9 +108,9 @@ L = dict(
         dict(wide=True, prompt="8 children in the pool. 3 get out. Write how many are left.", svg=rowx("child", 8, 3, col=BLU, s=40),
              work=sub(), a="8 − 3 = 5",
              notes="Act it out: 8 students stand in a hoop (the pool), 3 step out. ASK: 'How many are left in the pool?' 8 − 3 = 5."),
-        dict(wide=True, prompt="7 cookies. Tiny eats 3. Rashid eats 2. Write how many are left.", svg=rowx("cookie", 7, 5, s=40),
+        dict(wide=True, prompt="7 cookies. Ebtisam eats 3. Rashid eats 2. Write how many are left.", svg=rowx("cookie", 7, 5, s=40),
              work=sub(7), a="7 − 5 = 2. 2 cookies are left.",
-             notes="ASK: 'How many did Tiny eat? Rashid? How many were eaten in all?' 3 and 2 make 5. 'Take away 5.' 7 − 5 = 2."),
+             notes="ASK: 'How many did Ebtisam eat? Rashid? How many were eaten in all?' 3 and 2 make 5. 'Take away 5.' 7 − 5 = 2."),
     ],
     youdo=[
         dict(stars=1, wide=True, prompt="9 counters. 4 are taken away. Write the subtraction.", svg=tfx(9, 4), work=sub(), a="9 − 4 = 5"),
@@ -123,7 +123,7 @@ L = dict(
              work=sub(), a="9 − 2 = 7. 7 apples are left."),
         dict(stars=3, wide=True, prompt="9 balloons. 2 pop. Then 1 more pops. Write how many are left.", svg=rowx("balloon", 9, 0, s=40),
              work=sub(9), a="9 − 3 = 6. 6 balloons are left."),
-        dict(stars=3, wide=True, prompt="8 counters. 3 are taken away. Tiny writes 3 − 8 = 5. Is Tiny right? Circle Yes or No.", svg=tfx(8, 3),
+        dict(stars=3, wide=True, prompt="8 counters. 3 are taken away. Tariq writes 3 − 8 = 5. Is Tariq right? Circle Yes or No.", svg=tfx(8, 3),
              work=yes_no() + sub(), a="No. The whole goes first: 8 − 3 = 5."),
     ],
     exit=[
@@ -153,7 +153,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Box first (2 = 6 − 4) read as wrong:</b> “The = means the same as. 2 is the same as 6 take away 4.”</li><li><b>Two parts taken away (cookies):</b> “How many gone in all? 3 and 2 make 5.”</li></ul>
 <h4>If stuck</h4><p>Use smaller numbers (5 − 2) with cubes first, then come back.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep ten frames, counters and cubes on the tables. Read each question aloud.</p>
-<h4>Skip if overloaded</h4><p>Protect: story, cross out, count left, write whole − taken away = left. Leave the two-step story and Tiny's mistake (★★★, Extra Practice) until one take away is secure.</p>""",
+<h4>Skip if overloaded</h4><p>Protect: story, cross out, count left, write whole − taken away = left. Leave the two-step story and Tariq's mistake (★★★, Extra Practice) until one take away is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>8 counters, cross out 2: 8 − 2 = 6. Shows: crosses out, counts what is left, writes the whole first.</li><li>Rashid: 3 − 7 = 4 is false, 7 − 3 = 4. Shows: knows the whole goes first. (The WRM True or false answer slide prints 7 − 4 = 3; 7 − 3 = 4 matches “eats 3”.)</li></ul>
 <h4>Show call</h4><p>Show 7 counters and cross out 5: “Tell me the First, Then, Now story. What is the subtraction?” (7 − 5 = 2)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (4 boxes) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone. More We Do and You Do are on the Extra Practice sheet.</p>
@@ -225,11 +225,11 @@ for p, g in zip(L["wedo"], [
         point="A take away story: some leave, so the number gets smaller.", say="“Did the number get bigger or smaller? They got out, so we take away.”",
         ell="Act “get out”: step out of a hoop. Frame: “Now there are ___ in the pool.”", tier2="Act it out with 8 students in a hoop.",
         watch="Adding: 8 + 3 = 11. Response: “Did they get in or get out? Out means take away.”"),
-    _gd(intro="In this problem Tiny and Rashid eat some cookies.",
-        steps=["First there were 7 cookies.", "Tiny eats 3. Rashid eats 2.", "3 and 2 make 5: 5 were taken away.", "Count the cookies left: 2. Write 7 − 5 = 2."],
+    _gd(intro="In this problem Ebtisam and Rashid eat some cookies.",
+        steps=["First there were 7 cookies.", "Ebtisam eats 3. Rashid eats 2.", "3 and 2 make 5: 5 were taken away.", "Count the cookies left: 2. Write 7 − 5 = 2."],
         tools=[CTR(7), PWT(7, 5, 2)],
         point="Two parts can be taken away in one story: put them together first.", say="“How many were eaten in all? 3 and 2 make 5.”",
-        ell="Point to Tiny's 3, then Rashid's 2. Frame: “___ were eaten.”", tier2="Use 7 real cubes: Tiny takes 3, Rashid takes 2. Count what is left.",
+        ell="Point to Ebtisam's 3, then Rashid's 2. Frame: “___ were eaten.”", tier2="Use 7 real cubes: Ebtisam takes 3, Rashid takes 2. Count what is left.",
         watch="Writing 7 − 3 = 4 and stopping. Response: “Rashid ate some too. How many were eaten in all?”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
@@ -262,9 +262,9 @@ for p, g in zip(L["youdo"], [
         tell="“Cross out both parts before you count.”", ell="Read the story twice. Frame: “___ popped in all.”", tier2="Use 9 real counters; take 2, then 1.",
         reveals="Combines two parts taken away. Skip if overloaded.",
         watch="Writing 9 − 2 = 7. Response: “1 more popped. How many popped in all?”"),
-    _gd(intro="In this problem we check Tiny. Tiny writes 3 − 8 = 5.", tools=[TFR(8), PWT(8, 3, 5)],
+    _gd(intro="In this problem we check Tariq. Tariq writes 3 − 8 = 5.", tools=[TFR(8), PWT(8, 3, 5)],
         point="★★★ The whole goes first: 8 − 3 = 5, not 3 − 8.", steps=["First there were 8.", "3 were taken away.", "The whole, 8, goes first.", "Circle no. Write 8 − 3 = 5."],
-        tell="“Look at the first number. Is it the whole?”", ell="Thumbs down for wrong. Frame: “Tiny is wrong. The whole goes first.”", tier2="Forced choice: “Was 3 or 8 there first?”",
+        tell="“Look at the first number. Is it the whole?”", ell="Thumbs down for wrong. Frame: “Tariq is wrong. The whole goes first.”", tier2="Forced choice: “Was 3 or 8 there first?”",
         reveals="Knows the whole goes first. Skip if overloaded.",
         watch="Agreeing because 5 is right. Response: “Can you take 8 away from 3? Start with the whole.”"),
 ]): p["guide"] = g
@@ -341,7 +341,7 @@ add_support(L, {
         T(6, 4, "“2 are left. 2 = 6 \u2212 4: the same, written the other way.”"),
         S(["Put a hoop on the floor: the pool. 8 children stand in it.", "3 step out.", "Count who is still in: 5."], ["Draw 8 stick people in a ring.", "Cross out 3. Count the rest: 5."],
           "“8 in the pool, 3 get out, 5 are left: 8 \u2212 3 = 5.”", [CTR(8), PWT(8, 3, 5)]),
-        S(["Put 7 cookies (counters).", "Tiny takes 3. Rashid takes 2. That is 5 taken.", "Count what is left: 2."], ["Draw 7 circles.", "Cross out 3, then 2 more. Count the rest: 2."],
+        S(["Put 7 cookies (counters).", "Ebtisam takes 3. Rashid takes 2. That is 5 taken.", "Count what is left: 2."], ["Draw 7 circles.", "Cross out 3, then 2 more. Count the rest: 2."],
           "“3 and 2 is 5 eaten. 7 \u2212 5 = 2.”", [CTR(7), PWT(7, 5, 2), BAR(7, 5, 2)]),
     ],
     "youdo": [
@@ -355,7 +355,7 @@ add_support(L, {
         S(["Put out 9 balloons (counters).", "2 pop: move 2 away. 1 more pops: move 1 away.", "3 are gone. Count what is left: 6."], ["Draw 9 circles.", "Cross out 2, then 1 more. Count the rest: 6."],
           "“2 and 1 is 3 popped. 9 \u2212 3 = 6.”", [CTR(9), PWT(9, 3, 6)]),
         S(["Hold 3 counters. Try to take 8 away: you cannot.", "Hold 8 counters. Take 3 away: 5 are left."], ["Draw 8 circles. Cross out 3.", "Write the whole first: 8 \u2212 3 = 5."],
-          "“We start with the whole. Tiny started with 3, so Tiny is not right.”", [TFR(8), PWT(8, 3, 5)]),
+          "“We start with the whole. Tariq started with 3, so Tariq is not right.”", [TFR(8), PWT(8, 3, 5)]),
     ],
     "exit": [
         T(8, 2, "“8 take away 2 leaves 6.”"),
@@ -464,7 +464,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[2, 3, 4], answer=3, correct_when='Shows 3 (fingers or the 3 card): 3 = 7 − 4', tool={'k': 'tenframe', 'count': 7}),
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[6, 7, 8], answer=7, correct_when='Shows 7 (fingers or the 7 card): 9 − 2 = 7. 7 apples are left.', tool={'k': 'tenframe', 'count': 9}),
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[5, 6, 7], answer=6, correct_when='Shows 6 (fingers or the 6 card): 9 − 3 = 6. 6 balloons are left.', tool={'k': 'barmodel', 'mode': 'partwhole', 'whole': 9, 'parts': [2, 1, '?'], 'answer': 6}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): No. The whole goes first: 8 − 3 = 5.', tool={'k': 'partwhole', 'whole': 8, 'parts': [3, '?'], 'answer': 5}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tariq right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): No. The whole goes first: 8 − 3 = 5.', tool={'k': 'partwhole', 'whole': 8, 'parts': [3, '?'], 'answer': 5}),
     ],
     "exit": [
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[5, 6, 7], answer=6, correct_when='Shows 6 (fingers or the 6 card): 8 − 2 = 6', tool={'k': 'tenframe', 'count': 8}),

@@ -13,7 +13,7 @@
   "1d8529ed8c": "Find the two 10s. / Then *count on* in 1s. | It is between 40 and 50. / It is [47].",
   "8cce888627": "Each *interval* is worth 1. / Count on from 60. | 61, 62, 63, 64. / It is [64].",
   "cacc276afe": "Count on from 70 / or *count back* from 80. | The arrows show / [72] and [78].",
-  "fb90ec964f": "Each *interval* is worth 1, / not 10. | 29, 30, 31. / The arrow is on [31], / not 58.",
+  "51d02da3ac": "Each *interval* is worth 1, / not 10. | 29, 30, 31. / The arrow is on [31], / not 58.",
   "e6cd281429": "After 49 / comes *50*. | 47, [48], [49], 50, / [51], [52], [53], [54], 55.",
   "720b1a0c99": "Find the two 10s. / Then *count on* in 1s. | 61 is [1] after 60. / 68 is [2] before 70.",
   "027967f8eb": "Start 30, end 40. / Each *interval* is worth 1. | [33], [34], / [36], [37], [38], [39].",
@@ -24,7 +24,7 @@
   "bbc32404c6": "Near the end? / *Count back* from 20. | 19, 18, 17, 16. / It is [16].",
   "b949c18cd1": "Each *interval* is worth 1. / Count on from 35. | [36], [37], [38], 39, / [40], [41], [42], [43].",
   "74e5eef717": "Start at 24. / *Count on* in 1s. | 25 is [1] jump. / 29 is [5] jumps. / 30 is [6] jumps.",
-  "998600809f": "Each *interval* is worth 1, / not 10. | The arrow is on [18]. / Tiny is [not right].",
+  "c91ce0a5cb": "Each *interval* is worth 1, / not 10. | The arrow is on [18]. / Dhiyab is [not right].",
   "84d8272ba2": "Find the *two 10s*. / Then count on in 1s. | 59 is between [50] and [60]. / It is [1] before 60.",
   "7ff33ec530": "Start at 78. / *Count on* in 1s. | 80 is [2] jumps. / 83 is [5] jumps. / 87 is [1] before 88.",
   "7cccb38736": "Count on from 90 / or *count back* from 100. | The arrows show / [91] and [96]."

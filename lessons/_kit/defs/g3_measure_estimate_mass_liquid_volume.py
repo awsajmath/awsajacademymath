@@ -104,7 +104,7 @@ L["guide"] = {
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. A scale, a jug and a 1 L bottle at the front.</p>
 <h4>Skip if overloaded</h4><p>Protect: read a scale in 100s, read a jug, choose g or kg. Leave the ★★★ word problems until reading is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>450 g. Shows: reads a dial between the labels (small lines are 50 g).</li><li>2 kg. Shows: estimates mass with the right unit.</li></ul>
-<h4>Show call</h4><p>“Tiny says a school bag is 3 g.” (No: a paper clip is about 1 g. 3 kg makes sense.)</p>""",
+<h4>Show call</h4><p>“Dana says a school bag is 3 g.” (No: a paper clip is about 1 g. 3 kg makes sense.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“The mass is ___ g.” “The liquid volume is ___ mL.” “I chose kg because it is heavy.”</p><h4>Support</h4><p>Kitchen scale, measuring jug, 1 kg bag, 1 L bottle, paper clips.</p>""",
 }

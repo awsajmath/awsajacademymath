@@ -20,11 +20,11 @@
   "dd76a85a39": "07 is *before 12*. / I keep the hour. | 07:20 is [7:20 a.m.]",
   "e784c4b5ed": "Hour 13 or more: / I *subtract 12*. / The minutes stay. | 23 − 12 = [11]. / 23:05 is [11:05 p.m.]",
   "5d70359762": "Hour 13 or more: / I *subtract 12*. | 20 − 12 = [8]. / 20:40 is [8:40 p.m.] / I circle [c].",
-  "dd5a51403a": "07 is *before 12*, / so it is a.m. | 07:00 is [7:00 a.m.] / Tiny is [not right].",
+  "b243e6bb27": "07 is *before 12*, / so it is a.m. | 07:00 is [7:00 a.m.] / Joud is [not right].",
   "0804a4d9a7": "Hour 13 or more: / I *subtract 12*. / 14 − 12 = 2. | 14:25 is [2:25 p.m.] / Long hand on [5]. / Short hand just past [2].",
   "9f6c3fb962": "*Jump to* 12:00 first, / then the rest. / 12:00 and after is p.m. | 11:50 + 10 = [12:00]. / 12:00 + 30 = [12:30]. / It ends at [12:30 p.m.]",
   "111fd6fa87": "Hour 13 or more: / I *subtract 12*. / The minutes stay. | 22 − 12 = [10]. / 22:35 is [10:35 p.m.]",
   "ba751a9884": "00 is *midnight*. / Midnight is 12 a.m. | 00:20 is [12:20 a.m.]",
-  "bc0d9a6fac": "*Before 12*, / I keep the hour. | 09:00 is [9:00 a.m.] / I subtract 12 only / from hour [13]."
+  "89c248d02e": "*Before 12*, / I keep the hour. | 09:00 is [9:00 a.m.] / I subtract 12 only / from hour [13]."
  }
 }

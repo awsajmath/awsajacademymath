@@ -102,7 +102,7 @@
   },
   {
    "n": 12,
-   "say": "Multiply Tiny's numbers to check.",
+   "say": "Multiply Rashid's numbers to check.",
    "ask": "What is 2 × 2 × 2?",
    "look_for": {
     "right": "No. 2 × 2 × 2 = 8, so that divides by 8. Divide by 2, then by 3.",

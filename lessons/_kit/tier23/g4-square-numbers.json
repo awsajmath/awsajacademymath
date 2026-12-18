@@ -13,7 +13,7 @@
   "e3a25e63e5": "Choice of 2: 9 or 12. Ask, which one makes a square array?",
   "cb2d73e24f": "Say it first: squared means times itself. Then 2 squared (4), then 5 squared.",
   "f766188185": "Fewer: test 16 and 20 only. Ask, is it a number times itself?",
-  "c9a1844666": "Pair it: 4 × 2 and 4 × 4. Ask, which one is 4 squared?",
+  "efeb112174": "Pair it: 4 × 2 and 4 × 4. Ask, which one is 4 squared?",
   "f8d5ebbcff": "Smaller: 3 × 3 first (9). Then 5 × 5.",
   "3acdfb1c47": "Fewer: 2 squared only (4). Then 7 squared.",
   "8480adc573": "Pattern first: say 1 × 1, 2 × 2, 3 × 3 aloud. Then ask, what is next?",
@@ -22,7 +22,7 @@
   "62935bc373": "Give the fact: 5 × 5 = 25 and 6 × 6 = 36 are written. Ask, is 30 one of them?",
   "3aa3990224": "Fewer: find 9 × 9 only (81). Then take away 50.",
   "1f44997436": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
-  "bc9b6b61fc": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "4b4859d4d7": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "777e427891": "Act it out: build 4 rows of 4 counters. Ask, what shape is it?"
  }
 }

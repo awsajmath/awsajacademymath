@@ -124,7 +124,7 @@
    "ask": "What is 1/2 + 1/4?",
    "look_for": {
     "right": "No. 2/4 + 1/4 = 3/4.",
-    "mistake": "Agrees with Tiny: adds the tops and the bottoms."
+    "mistake": "Agrees with Jassim: adds the tops and the bottoms."
    }
   },
   {

@@ -57,7 +57,7 @@ L = dict(
              work=choices(["A", "B", "C", "D"]), a="A and C"),
         dict(prompt="Shade more parts to make 1 whole.", svg=BAR(7, 3, write=True), work=MAKE1(3, 7), a="Shade 4 more. 3/7 + 4/7 = 1"),
         dict(prompt="Complete the part-whole model.", svg=pw("1", [(5, 9), None]), work="", a="4/9"),
-        dict(prompt="Tiny says, “This shape shows quarters because it has 4 parts.” Is Tiny right?", svg=rparts([0.1, 0.4, 0.6], w=260, h=110),
+        dict(prompt="Wafa says, “This shape shows quarters because it has 4 parts.” Is Wafa right?", svg=rparts([0.1, 0.4, 0.6], w=260, h=110),
              work=choices(["Yes", "No"]), a="No. The parts are not equal, so they are not quarters."),
     ],
     youdo=[
@@ -154,11 +154,11 @@ finish(L, {
              steps=["The whole is 9 ninths.", "One part is 5 ninths.", "5 and 4 make 9: write 4/9."],
              ell="Frame: “5/9 and ___ make 1 whole.”", tier2="Draw a bar of 9. Shade 5.",
              watch="Writing 4/4. Response: “The parts are ninths.”", tools=PW(["5/9", "?"])),
-        dict(intro="In this problem we check Tiny's idea.", point="Quarters are 4 EQUAL parts. These 4 parts are not equal.",
+        dict(intro="In this problem we check Wafa's idea.", point="Quarters are 4 EQUAL parts. These 4 parts are not equal.",
              steps=["Count the parts: 4.", "Are they equal? No.", "Circle No."],
              say="“4 parts. Same size?”", student="“No. The parts are not equal.”",
              ell="Thumbs up or down, then the stem.", tier2="Trace one part and compare.",
-             watch="Agreeing with Tiny. Response: “Quarters are 4 EQUAL parts.”"),
+             watch="Agreeing with Wafa. Response: “Quarters are 4 EQUAL parts.”"),
     ],
     "youdo": [
         dict(intro="Count the parts in 1 whole.", point="6 equal parts in 1 whole: each is 1/6.",
@@ -254,7 +254,7 @@ done(L, warm=[
     "wedo": [
         EQ, more(7, 3),
         S(["Fold a strip into 9 parts. Shade 5.", "Count the white parts: 4. 5/9 + 4/9 = 9/9 = 1."], ["Draw the part-whole model with 1 at the top.", "Draw the bar under it."], "“The 2 parts make 1 whole.”", [PW(1, ["5/9", "?"]), FB(9, 5)]),
-        S(["Cut out Tiny's shape. Fold the 4 parts on top of each other.", "They do not match: they are not quarters."], ["Trace the shape. Compare the 4 parts.", "Quarters must be 4 EQUAL parts."], "“4 parts are not quarters unless they are equal.”", [FB(4, 0)]),
+        S(["Cut out Wafa's shape. Fold the 4 parts on top of each other.", "They do not match: they are not quarters."], ["Trace the shape. Compare the 4 parts.", "Quarters must be 4 EQUAL parts."], "“4 parts are not quarters unless they are equal.”", [FB(4, 0)]),
     ],
     "youdo": [
         parts(6), allp(9), EQ, more(8, 5),

@@ -50,7 +50,7 @@ L = dict(
         dict(wide=True, prompt="The tenths are empty. Write the number.", svg=dpv(3, 0, 3, cw=150, r=17),
              work=frame(f'The number is {BOX}'), a="3.03",
              notes="ASK: 'How many tenths?' (0.) SAY: 'An empty place needs a 0. It holds the place.' Write 3.03. ASK: 'Is it 3.3?' (No: 3.3 has 3 tenths.)"),
-        dict(wide=True, prompt="Tiny counts 87 hundredths one by one. Exchange 10 hundredths for 1 tenth.",
+        dict(wide=True, prompt="Dana counts 87 hundredths one by one. Exchange 10 hundredths for 1 tenth.",
              svg=row(hgrid(87, cell=18, c2=ORANGE), dpv(0, 8, 7, cw=140, r=14), gap=40),
              work=frame(f'{BOX} tenths and 7 hundredths') + frame(f'87 hundredths = {BOX}'), a="8 tenths and 7 hundredths = 0.87",
              notes="SAY: 'Stop! 10 hundredths make 1 tenth.' Each full column of the square is 1 tenth: 8 columns. 7 squares left. '87 hundredths is 8 tenths and 7 hundredths: 0.87.'"),

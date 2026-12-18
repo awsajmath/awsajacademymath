@@ -86,7 +86,7 @@ L = dict(
         dict(wide=True, prompt="Dawood has 7 pens. Khawla has 3 pens. How many pens in all?",
              svg=story(("Dawood", many("pen", 7)), ("Khawla", many("pen", 3, GRN)), s=40, per=7),
              work=st("pens"), a="7 + 3 = 10. 10 pens. 7 and 3 is a bond to 10",
-             notes="ASK: 'Do we need to count them all? Which number bond helps?' Tiny says: 'I used my number bonds.' "
+             notes="ASK: 'Do we need to count them all? Which number bond helps?' Faisal says: 'I used my number bonds.' "
                    "7 and 3 is a bond to 10, so 7 + 3 = 10. Students say: 'The bond to 10 for 7 is 3, so I did not count.'"),
         dict(wide=True, prompt="Khadija needs 9 stickers. Khadija has 5, then gets 2. How many more?",
              svg=nline(start=5, jumps=[(2, RED)], circles=(5, 9)),

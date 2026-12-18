@@ -1,7 +1,7 @@
 """G1 · Compare number sentences (support block).
 Sources: WRM Y2 Autumn Block 2 Step 20 teaching slides, worksheet, answers, TA pre-teach and its Guide D teaching
 guide (Curriculum Hub). Pictures are redrawn for SPED/ELL: two bar models on one scale (the longer bar is the
-greater side), rows of counters to cross out, and Tiny's speech bubble."""
+greater side), rows of counters to cross out, and Ahmed's speech bubble."""
 import svg
 from lessons import BOX, yes_no, _gd
 from defs._yb02 import say, eq, eqs, calc, picks, W, bars, guides, _w
@@ -64,8 +64,8 @@ L = dict(
         dict(prompt="1. Cross out 3 on the top row. 2. Cross out 4 on the bottom row. 3. Compare.", svg=cross_rows(9, 9, "9 − 3", "9 − 4"),
              work=cmp("9 − 3", "9 − 4"), a="9 − 3 > 9 − 4 (6 > 5)",
              notes="DO: Cross out together. ASK: 'Which row has more left?' SAY: 'We took away more on the bottom, so less is left.'"),
-        dict(prompt="Tiny compares 45 − 11 and 45 − 24. Is Tiny right? Circle Yes or No.",
-             svg=say("Tiny", "45 − 24 is greater.|24 is greater than 11."),
+        dict(prompt="Ahmed compares 45 − 11 and 45 − 24. Is Ahmed right? Circle Yes or No.",
+             svg=say("Ahmed", "45 − 24 is greater.|24 is greater than 11."),
              work=yes_no() + cmp("45 − 11", "45 − 24"), a="No. 45 − 11 > 45 − 24",
              notes="ASK: 'Which side takes away more?' (45 − 24.) 'Take away more, less is left.' So 45 − 11 is greater. Check: 34 and 21."),
         dict(prompt="Tamim says 14 − 5 = 14 + 5. Is Tamim right? Circle Yes or No.",
@@ -123,7 +123,7 @@ L["guide"] = {
     "I Do": """<h4>Teaching route</h4><ol><li>Bars: 3 + 6 and 7 + 1.</li><li>Same first part: look only at what is different.</li></ol>
 <h4>Watch for</h4><ul><li><b>Symbol the wrong way:</b> “The open side faces the greater side.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>A reads the left side, B reads the right side, both choose the symbol and say the stem.</p>
-<h4>Watch for</h4><ul><li><b>“24 > 11, so 45 − 24 is greater” (Tiny):</b> “You took away more. Is what is left more or less?”</li><li><b>Same numbers means = (Tamim):</b> “One adds, one subtracts.”</li></ul>""",
+<h4>Watch for</h4><ul><li><b>“24 > 11, so 45 − 24 is greater” (Ahmed):</b> “You took away more. Is what is left more or less?”</li><li><b>Same numbers means = (Tamim):</b> “One adds, one subtracts.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep counters and bar strips on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: build both sides, choose < > =, say the stem. Leave the ★★★ problems until the symbol is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>13 + 5 < 13 + 9. Shows: compares by the part that is different.</li><li>20 − 7 = 8 + 5: True. Shows: reads = as “the same value as”.</li></ul>
@@ -183,12 +183,12 @@ guides(L, "wedo", [
         point="Take away more, less is left.", say="“The bottom row lost more.”", student="“9 − 3 is greater than 9 − 4.”",
         ell="Teach “cross out” and “left”.", tier2="Use real counters and take them away.",
         watch="Writing < because 4 > 3. Response: “Count what is left.”"),
-    _gd(intro="In this problem we check what Tiny says.",
+    _gd(intro="In this problem we check what Ahmed says.",
         steps=["Both start at 45.", "45 − 24 takes away more.", "So less is left.", "45 − 11 is greater: No."],
         tools=[BARS(("45 − 11", 34), ("45 − 24", 21))],
         point="With subtraction, the side that takes away more is less.", say="“You took away MORE. Is what is left more or less?”",
-        student="“I take away more, so what is left is less.”", ell="Frame: “Tiny is wrong because ___.”", tier2="Check with smaller numbers: 10 − 2 and 10 − 7.",
-        watch="Agreeing with Tiny. Response: “Work it out to check: 34 and 21.”"),
+        student="“I take away more, so what is left is less.”", ell="Frame: “Ahmed is wrong because ___.”", tier2="Check with smaller numbers: 10 − 2 and 10 − 7.",
+        watch="Agreeing with Ahmed. Response: “Work it out to check: 34 and 21.”"),
     _gd(intro="In this problem we check what Tamim says.",
         steps=["Read each sign: − and +.", "14 − 5 = 9.", "14 + 5 = 19.", "Write <: No."],
         tools=[{"k": "compare", "a": 9, "b": 19}],
@@ -455,7 +455,7 @@ set_nopencil(L, {
     "wedo": [
         dict(mode='hold_up', card='word', prompt='Show the sign card: greater than, less than or equal to.', choices=['<', '=', '>'], answer='=', correct_when='Shows =: 5 + 4 = 6 + 3 (9 = 9)', tool={'k': 'barmodel', 'mode': 'compare', 'bars': [{'label': '5 + 4', 'value': 9}, {'label': '6 + 3', 'value': 9}]}),
         dict(mode='hold_up', card='word', prompt='Show the sign card: greater than, less than or equal to.', choices=['<', '=', '>'], answer='>', correct_when='Shows >: 9 − 3 > 9 − 4 (6 > 5)', tool={'k': 'compare', 'a': 6, 'b': 5}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. 45 − 11 > 45 − 24', tool={'k': 'barmodel', 'mode': 'compare', 'bars': [{'label': '45 − 11', 'value': 34}, {'label': '45 − 24', 'value': 21}]}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Ahmed right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. 45 − 11 > 45 − 24', tool={'k': 'barmodel', 'mode': 'compare', 'bars': [{'label': '45 − 11', 'value': 34}, {'label': '45 − 24', 'value': 21}]}),
         dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tamim right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. 14 − 5 < 14 + 5 (9 < 19)', tool={'k': 'compare', 'a': 9, 'b': 19}),
     ],
     "youdo": [

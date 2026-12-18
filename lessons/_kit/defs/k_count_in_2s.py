@@ -73,8 +73,8 @@ L = dict(
              notes="Point to each colored number: “2, 4, 6 ...” ASK: “What do you notice?” (skip 1 number each time). Color 16, 18, 20."),
         dict(prompt="Count back in 2s. Complete the track.", svg=T([20, 18, None, 14, None, 10]), a="16, 12",
              notes="ASK: “Forwards or back?” (back). SAY: “2 less each time: 20, 18, 16, 14, 12, 10.” Walk back on the number line."),
-        dict(prompt="Tiny counts back in 2s. Circle Tiny's mistake.", svg=T([20, 18, 16, 14, 13]), a="13. It should be 12.",
-             notes="Count back together: 20, 18, 16, 14 ... ASK: “2 less than 14?” (12). SAY: “Tiny took 1 away, not 2.”"),
+        dict(prompt="Esraa counts back in 2s. Circle Esraa's mistake.", svg=T([20, 18, 16, 14, 13]), a="13. It should be 12.",
+             notes="Count back together: 20, 18, 16, 14 ... ASK: “2 less than 14?” (12). SAY: “Esraa took 1 away, not 2.”"),
     ],
     youdo=[
         dict(stars=1, prompt="How many eyes?", svg=pairs(4, "eyes", s=66, per=2), work=fr("There are {B} eyes in all."), a="8 eyes"),
@@ -111,7 +111,7 @@ L["guide"] = {
     "I Do": """<h4>Teaching route</h4><ol><li>Fill ten frames 2 at a time: 2, 4, 6, 8, 10.</li><li>Gloves in pairs with jumps of 2 on the number line: 10.</li></ol>
 <h4>Watch for</h4><ul><li><b>Counts in 1s:</b> “Touch one pair. Say one number: 2, 4, 6.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>A touches each pair, B says the 2s. Swap and count back.</p>
-<h4>Watch for</h4><ul><li><b>Says 6 for 6 pairs of socks:</b> “Count every sock: 2, 4, 6 ...”</li><li><b>Says 13 after 14 (Tiny):</b> “2 less than 14 is 12.”</li></ul>""",
+<h4>Watch for</h4><ul><li><b>Says 6 for 6 pairs of socks:</b> “Count every sock: 2, 4, 6 ...”</li><li><b>Says 13 after 14 (Esraa):</b> “2 less than 14 is 12.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep a 0 to 20 number line and a hundred square with the 2s colored on the tables. Read each question aloud.</p>
 <h4>Skip if overloaded</h4><p>Protect: pairs and forwards tracks to 20. Leave counting back from 30 and Huda's mistake until forwards is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>8, 10, 12, 14, 16, 18. Shows: counts on in 2s from a given number.</li><li>20, 18, 16, 14, 12. Shows: counts back in 2s.</li></ul>
@@ -160,9 +160,9 @@ for p, g in zip(L["wedo"], [
     _gd(intro="In this problem we count back in 2s.", steps=["Start at 20.", "2 less: 18.", "2 less: 16. Write it.", "Keep going: 14, 12, 10."],
         tools=[NL(20, 10)], point="Count back: 2 less each time.", say="“What is 2 less?”", student="“20, 18, 16, 14, 12, 10.”",
         ell="Gesture: hand moves down for back.", tier2="Jump back on the number line.", watch="Writing 17 (1 less). Response: “2 less: jump back 2.”"),
-    _gd(intro="In this problem we find Tiny's mistake.", steps=["Count back with Tiny: 20, 18, 16, 14.", "2 less than 14 is 12.", "Tiny wrote 13.", "Circle 13."],
-        tools=[NL(20, 12)], point="Each step back is 2 less.", say="“2 less than 14?”", student="“Tiny's mistake is 13. It should be 12.”",
-        ell="Frame: “The mistake is ___.”", tier2="Use the number line.", watch="Agreeing with Tiny. Response: “Jump back 2 from 14. Where do you land?”"),
+    _gd(intro="In this problem we find Esraa's mistake.", steps=["Count back with Esraa: 20, 18, 16, 14.", "2 less than 14 is 12.", "Esraa wrote 13.", "Circle 13."],
+        tools=[NL(20, 12)], point="Each step back is 2 less.", say="“2 less than 14?”", student="“Esraa's mistake is 13. It should be 12.”",
+        ell="Frame: “The mistake is ___.”", tier2="Use the number line.", watch="Agreeing with Esraa. Response: “Jump back 2 from 14. Where do you land?”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
     _gd(intro="In this problem we count eyes.", steps=["Touch one face: 2 eyes.", "Count in 2s: 2, 4, 6, 8.", "Write 8."], tools=[NL(0, 8, 0, 10)],
@@ -247,7 +247,7 @@ for p, s in zip(L["wedo"], [
        ["On the hundred square, say the numbers in 1s: whisper the white ones, say the colored ones loud.", "The next loud numbers are 16, 18, 20."],
        "“The 2s skip 1 number each time. After 14 we skip 15 and color 16.”", [HS(20), {"k": "numcards", "from": 1, "to": 20}]),
     track_card([20, 18, 16, 14, 12, 10], "16 and 12", back=True),
-    _S(["Build a tower of 20 cubes in 2s.", "Take away 2 at a time: 18, 16, 14.", "Take 2 more: 12. Tiny wrote 13."],
+    _S(["Build a tower of 20 cubes in 2s.", "Take away 2 at a time: 18, 16, 14.", "Take 2 more: 12. Esraa wrote 13."],
        ["Number line: jump back 2 from 14. You land on 12, not 13."], "“Count back in 2s is 2 less. 13 is only 1 less than 14.”", [NL(20, 12)]),
 ]): _add(p, s)
 for p, s in zip(L["youdo"], [

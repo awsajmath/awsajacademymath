@@ -15,7 +15,7 @@
   "807d101422": "Give the fact: 7 and 3 make 10. Student says how many.",
   "0a581a9070": "Choice of 2: full or not full? Point to the empty space first.",
   "060de75aea": "Give the first step: top row is 5 is written. Student counts on to 10.",
-  "cbb2df374b": "Prerequisite first: say each counter is 1 one. Then ask, 10 ones or 10 tens?",
+  "a68902cafc": "Prerequisite first: say each counter is 1 one. Then ask, 10 ones or 10 tens?",
   "9ba19bcda2": "Prerequisite first: 9 and 1 make 10, 8 and 2 make 10. Then 6 and 4.",
   "6e2ed57025": "Choice of 2: full or not full? Point to the empty spaces first.",
   "afa92559b2": "Choice of 2: full or not full? Point to each row first.",
@@ -27,7 +27,7 @@
   "68da3e5925": "Prerequisite first: 9 and 1 make 10, 8 and 2 make 10. Then 7 and 3.",
   "f87c22c0cf": "Fewer: check A and C only (full or not). Then count B.",
   "5deadee284": "Give the fact: 1 and 9 make 10. Student draws 9.",
-  "34291bb3ec": "Smaller: 5 and 3 first (8). Then add 2.",
+  "a4740d4b4b": "Smaller: 5 and 3 first (8). Then add 2.",
   "72e0863281": "Smaller: count 5 cubes first, then all 10. Say 10 ones make 1 ten."
  }
 }

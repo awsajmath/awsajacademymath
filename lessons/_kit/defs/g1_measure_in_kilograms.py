@@ -56,7 +56,7 @@ L = dict(
         dict(prompt="Add the weights. Write the mass.", svg=wbal("chair", ["5 kg", "2 kg", "1 kg"]), work=MASS, a="8 kg", multistep=False),
         dict(prompt="Complete the number line.", svg=None, work=big("20, 30, {B}, 50, {B}"), a="40; 60"),
         dict(prompt="Read the scale.", svg=K50(30), work=MASS, a="30 kg"),
-        dict(prompt="Tiny says: “1 g is heavier than 1 kg.” Circle True or False.", svg=weights(["1 g", "1 kg"]), work=TF, a="False. 1 kg is heavier."),
+        dict(prompt="Jassim says: “1 g is heavier than 1 kg.” Circle True or False.", svg=weights(["1 g", "1 kg"]), work=TF, a="False. 1 kg is heavier."),
     ],
     youdo=[
         dict(stars=1, prompt="Add the weights. Write the mass.", svg=wbal("bucket", ["10 kg", "2 kg"]), work=MASS, a="12 kg", multistep=False),
@@ -98,7 +98,7 @@ L["guide"] = guide(
     ido_watch=["<b>Writes 14 for 15:</b> “The pointer is between 14 and 16. What is halfway?”",
                "<b>Writes g:</b> “Is this a heavy thing? Which unit?”"],
     talk="Partner A says the interval. Partner B reads the pointer: “The pointer points to ___, so the mass is ___ kg.” Swap.",
-    wedo_watch=["<b>Agrees with Tiny:</b> “Hold a clip and a bag of rice. Which is heavier?”", "<b>Counts in 1s on a 10s line:</b> “What is each jump?”"],
+    wedo_watch=["<b>Agrees with Jassim:</b> “Hold a clip and a bag of rice. Which is heavier?”", "<b>Counts in 1s on a 10s line:</b> “What is each jump?”"],
     stuck="Give a number line strip that matches the dial. Count the marks aloud first.",
     indep="Check every student's first ★ problem within 2 minutes. A balance and kg weights (or 1 kg bags of rice) at a station.",
     skip="Protect: add the weights and read a pointer on a mark. Leave 2 ways and Explain why until reading is secure.",
@@ -140,8 +140,8 @@ attach(L, {
           "Choral count in 10s.", "Use ten rods.", "Writing 31. Response: “Each jump is 10.”", tools=[{"k": "numberline", "from": 0, "to": 60}]),
         N("In this problem the scale counts in 10s.", "The pointer is on 30.", ["Find 0.", "Count 10, 20, 30.", "Write 30 kg."],
           "Frame: “The mass is 30 kg.”", "Trace the numbers.", "Writing 3. Response: “Read the number.”", tools=[DL(30, 50, 10)]),
-        N("In this problem we check Tiny.", "A kilogram is much heavier than a gram.", ["Think of a clip and a bag of rice.", "Circle False."],
-          "Frame: “False. 1 kg is heavier.”", "Hold a clip and a 1 kg bag.", "Agreeing with Tiny. Response: “Feel them both.”", tools=[{"k": "compare", "a": 1, "b": 1000}]),
+        N("In this problem we check Jassim.", "A kilogram is much heavier than a gram.", ["Think of a clip and a bag of rice.", "Circle False."],
+          "Frame: “False. 1 kg is heavier.”", "Hold a clip and a 1 kg bag.", "Agreeing with Jassim. Response: “Feel them both.”", tools=[{"k": "compare", "a": 1, "b": 1000}]),
     ],
     "youdo": [
         N("In this problem we add 2 weights.", "10 + 2 = 12.", ["Add the weights.", "Write 12 kg."], "Frame: “The bucket is 12 kg.”",

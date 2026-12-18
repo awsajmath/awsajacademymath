@@ -55,7 +55,7 @@ L = dict(
         dict(prompt="Circle the longer time.", svg=None, work=choices(["200 minutes", "3 hours"]), a="200 minutes (3 hours = 180 minutes)"),
         dict(prompt="It is 11:49. Draw the hands to show the time 52 minutes later.", svg=clock(None, r=120, write=True), work="", multistep=True,
              a="12:41: hour hand just past 12, minute hand just past 8 (41 minutes)."),
-        dict(prompt="Tiny says: “1 minute = 100 seconds.” Circle True or False.", svg=None, work=TF,
+        dict(prompt="Ebtisam says: “1 minute = 100 seconds.” Circle True or False.", svg=None, work=TF,
              a="False. 1 minute = 60 seconds."),
     ],
     youdo=[
@@ -144,7 +144,7 @@ _NOTES = {
         N("In this problem we draw the time 52 minutes later.", "11:49 + 11 minutes = 12:00, + 41 more = 12:41; the minute hand is 1 mark past the 8.", ["Jump to 12:00: 11 minutes.", "Add 41 more: 12:41.", "Draw the long hand just past 8, the short hand just past 12."],
           "Frame: “The time is 12:41.”", "Work on the grid with a time line first; use a geared clock.", "Hour hand on 11. Response: “It is after 12:00, so the hour hand is just past 12.”",
           tools=[CL("11:49", "12:41")]),
-        N("In this problem we check Tiny's idea.", "A minute is 60 seconds, not 100; time is not base 10.", ["Recall: 1 minute = 60 seconds.", "Circle False."],
+        N("In this problem we check Ebtisam's idea.", "A minute is 60 seconds, not 100; time is not base 10.", ["Recall: 1 minute = 60 seconds.", "Circle False."],
           "Frame: “False. 1 minute is 60 seconds.”", "Run a timer for 1 minute and count.", "Circling True. Response: “Watch the timer: how many seconds?”", tools=[CL("3:00", "3:01")]),
     ],
     "youdo": [

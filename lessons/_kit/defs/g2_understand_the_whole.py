@@ -75,7 +75,7 @@ L = dict(
         dict(stars=2, prompt="True or false? The shaded parts are the same amount.", svg=row(sq_split("quarters", 1, s=130), sq_split("thirds", 1, s=130), gap=40),
              work=choices(["True", "False"]), a="False. One is 1 quarter. One is 1 third."),
         dict(stars=3, prompt="A pizza is cut into thirds. 1 third has olives. How many thirds have no olives?", svg="", work=fr(f"{BOX} thirds"), a="2 thirds"),
-        dict(stars=3, prompt="Tiny says, “4 quarters is less than 1 whole.” Is Tiny right?", svg=BAR(4, 4),
+        dict(stars=3, prompt="Faisal says, “4 quarters is less than 1 whole.” Is he right?", svg=BAR(4, 4),
              work=choices(["Yes", "No"]) + fr(f'4 quarters = {BOX} whole'), a="No. 4 quarters = 1 whole."),
     ],
     exit=[
@@ -194,7 +194,7 @@ finish(L, {
              steps=["1. The whole is 3 thirds.", "2. 1 third has olives.", "3. 1 and 2 make 3: write 2."],
              tell="“Draw a circle in 3 parts if it helps.”", ell="Pre-teach “no olives”.",
              tier2="Fold a paper circle in 3.", watch="Writing 3. Response: “Does the olive third count?”", reveals="Finds the missing part of a whole in a story.", tools=FB(3, 1)),
-        dict(intro="Decide if Tiny is right.", point="4 quarters is all 4 parts: 1 whole, not less.",
+        dict(intro="Decide if Faisal is right.", point="4 quarters is all 4 parts: 1 whole, not less.",
              steps=["1. Count the parts: 4.", "2. Count the shaded: 4.", "3. All shaded: 1 whole. Circle No."],
              tell="“Is any of the bar white?”", ell="Frame: “No. 4 quarters is ___ whole.”",
              tier2="Color all 4 parts of a strip.", watch="Saying Yes (4 is small). Response: “Is any part missing?”", reveals="Knows 4 quarters is 1 whole.", tools=FB(4, 4)),
@@ -406,7 +406,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '___ and ....', 'choices': [3, 4, 5], 'answer': 4, 'card': 'fingers'}, {'prompt': '4 and ___.', 'choices': [2, 3, 4], 'answer': 3, 'card': 'fingers'}], correct_when='Says them (or holds up the number cards): 4 quarters; 3 thirds', tool={'k': 'fractionbar', 'den': 4, 'shaded': 4}),
         dict(mode='hold_up', card='word', prompt='Show true or false.', choices=['true', 'false'], answer='false', correct_when='Shows false: False. One is 1 quarter. One is 1 third.', tool={'k': 'fractionbar', 'den': 4, 'shaded': 1}),
         dict(mode='tap', card='picture', prompt='Point to the right fraction.', choices=['1 third', '2 thirds', '3 thirds'], answer='2 thirds', correct_when='Points to or taps 2 thirds: 2 thirds', tool={'k': 'fractionbar', 'den': 3, 'shaded': 1}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. 4 quarters = 1 whole.', tool={'k': 'fractionbar', 'den': 4, 'shaded': 4}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Faisal right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. 4 quarters = 1 whole.', tool={'k': 'fractionbar', 'den': 4, 'shaded': 4}),
     ],
     "exit": [
         dict(mode='tap', card='picture', prompt='Point to the right fraction.', choices=['1 third', '2 thirds', '3 thirds'], answer='3 thirds', correct_when='Points to or taps 3 thirds: 3 thirds = 1 whole', tool={'k': 'fractionbar', 'den': 3, 'shaded': 3}),

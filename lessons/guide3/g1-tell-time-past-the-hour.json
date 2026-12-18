@@ -12,7 +12,7 @@
   {"n": 10, "say": "Check both hands.", "ask": "Where is the minute hand at 25 past?", "look_for": {"right": "A", "mistake": "Circles a clock with the minute hand on 3."}},
   {"n": 11, "say": "Count in 5s to the minute hand.", "ask": "How many minutes past is the 2?", "look_for": {"right": "10 minutes past 7", "mistake": "Says 2 minutes past 7."}},
   {"n": 12, "say": "Count in 5s to find where the minute hand goes.", "ask": "Where does the minute hand go?", "look_for": {"right": "minute hand to 4; hour hand just past 6", "mistake": "Puts the minute hand on 6, mixing it up with the hour."}},
-  {"n": 13, "say": "Each number is 5 minutes.", "ask": "How many minutes past is the 1?", "look_for": {"right": "False. It is 5 minutes past 2.", "mistake": "Agrees with Tiny that it is 1 minute past."}},
+  {"n": 13, "say": "Each number is 5 minutes.", "ask": "How many minutes past is the 1?", "look_for": {"right": "False. It is 5 minutes past 2.", "mistake": "Agrees with Talal that it is 1 minute past."}},
   {"n": 14, "say": "Count in 5s from 12 to the minute hand.", "ask": "How many minutes past is the 2?", "look_for": {"right": "10 minutes past 4", "mistake": "Writes 2 minutes past 4: reads the number, not 5s."}},
   {"n": 15, "say": "Count in 5s from 12 to the minute hand.", "ask": "How many minutes past is the 4?", "look_for": {"right": "20 minutes past 11", "mistake": "Writes 20 minutes past 12, using the next hour."}},
   {"n": 16, "say": "Count 5, 10 to find the minute hand place.", "ask": "Which number shows 10 minutes past?", "look_for": {"right": "2; 10", "mistake": "Says the minute hand goes on 10, not on 2."}},

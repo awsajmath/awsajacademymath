@@ -2,7 +2,7 @@
 places; add decimals with different numbers of decimal places). Not a lesson (the leading underscore keeps it from
 auto-loading). Re-exports the yb67 note and sheet helpers, the hundred square, bar model and place value column chart
 (pv_calc: digits in place value columns with the decimal points lined up, placeholder zeros in orange, exchanged digits
-in red), and adds: a rectangle with its side lengths, and "Tiny's working" (a column addition with the digits lined up on
+in red), and adds: a rectangle with its side lengths, and "the child's working" (a column addition with the digits lined up on
 the right, the mistake to spot). Every picture uses svg._svg."""
 import svg
 from defs._yb67 import (N, attach, finish_warm, guide, gd, big, fr, frs, pick, TF, wq, Wm, calc, mc, choices, cq,  # noqa: F401
@@ -38,8 +38,8 @@ def rectangle(a, b, w=380, h=190, fs=32):
 
 
 def wrong_cols(rows, ans, cw=46, rh=54, fs=34, ncol=6):
-    """Tiny's working: each row written with its last digit in the right column (NOT lined up by the decimal point);
-    a + sign on row 2, a line, then Tiny's answer. Each character (digit or point) takes its own cell, so the points
+    """The child's working: each row written with its last digit in the right column (NOT lined up by the decimal point);
+    a + sign on row 2, a line, then the child's answer. Each character (digit or point) takes its own cell, so the points
     do not line up."""
     lw = 44
     Wd = lw + ncol * cw + 8

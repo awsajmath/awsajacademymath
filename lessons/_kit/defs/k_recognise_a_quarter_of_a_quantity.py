@@ -1,6 +1,6 @@
 """Kindergarten · Recognise a quarter of a quantity.
 Sources: WRM Y1 Summer Block 2 (Fractions) Step 7 teaching slides, worksheet (8 strawberries: tick the group that shows
-quarters; a quarter of 12 apples on 4 plates; a quarter of 16 on a bar model; Joud, Majid and Tiny on a quarter of 20),
+quarters; a quarter of 12 apples on 4 plates; a quarter of 16 on a bar model; Joud, Majid and Dawood on a quarter of 20),
 TA pre-teach, true or false and its Guide D teaching guide (Curriculum Hub). Kindergarten support-block lesson: 4
 EQUAL groups are quarters; each group is a quarter of the whole. Finding a quarter by sharing is the next step.
 Pictures are our own: rings, plates and a bar split into 4 equal parts. Year build yb35."""
@@ -70,7 +70,7 @@ L = dict(
              work=Q(12), a="A quarter of 12 is 3."),
         dict(stars=3, prompt="Are these quarters?", svg=plates([3, 3, 2, 4], "counter", s=22),
              work=YN + fr("The groups are not {B}."), a="No. The groups are not equal."),
-        dict(stars=3, prompt="Tiny says a quarter of 8 is 4. Circle True or False.", svg=ringed([2, 2, 2, 2], "counter", s=36),
+        dict(stars=3, prompt="Dawood says a quarter of 8 is 4. Circle True or False.", svg=ringed([2, 2, 2, 2], "counter", s=36),
              work=TF + Q(8), a="False. A quarter of 8 is 2. Half of 8 is 4."),
     ],
     exit=[
@@ -100,9 +100,9 @@ L["guide"] = guide(
     wedo_watch=["<b>Agrees with Joud</b>: “Count 1 part of the bar.”", "<b>Picks C (4 groups)</b>: “4 groups, but are they equal?”"],
     stuck="Line up the 4 groups one under the other: are they the same length?",
     indep="Check every student's first ★ problem within 2 minutes. Counters and 4 plates on the tables. Read each problem aloud.",
-    skip="Protect: 4 groups, equal or not, “A quarter of ___ is ___” to 12. Leave Tiny and the bar to 20 until this is secure.",
+    skip="Protect: 4 groups, equal or not, “A quarter of ___ is ___” to 12. Leave Dawood and the bar to 20 until this is secure.",
     exits=["A quarter of 20 is 5. Shows: recognizes 1 of 4 equal groups.", "No: 2, 2, 3, 1 are not quarters. Shows: checks equal, not just 4 groups."],
-    show="Show 8 counters in 2 groups of 4: “Tiny says each group is a quarter. Is Tiny right?” (No: 2 groups are halves.)",
+    show="Show 8 counters in 2 groups of 4: “Dawood says each group is a quarter. Is Dawood right?” (No: 2 groups are halves.)",
     stems="“There are 4 equal groups. Each group is a quarter of ___.” “A quarter of ___ is ___.” “They are not quarters because ___.”",
     support="Counters, 4 paper plates each, string rings, mini whiteboards.",
 )
@@ -162,8 +162,8 @@ fin(L, {
         N("In this problem 4 plates with 3, 3, 2 and 4.", "★★★ 4 groups but not equal: not quarters.", ["Count each plate.", "Not equal: circle No.", "Write “equal”."],
           "Frame: “They are not quarters. The groups are not equal.”", "Line the plates up.", "Circling Yes (4 groups). Response: “Equal?”",
           tell="“4 groups is not enough. Equal?”", reveals="Checks equal, not just 4 groups. Skip if overloaded.", tools=[CNT(12)]),
-        N("In this problem Tiny says a quarter of 8 is 4.", "★★★ 4 groups of 2: a quarter of 8 is 2. 4 is half of 8.",
-          ["Count 1 group: 2.", "Not 4: circle False.", "Write 8 and 2."], "Frame: “Tiny is wrong. A quarter of 8 is 2.”",
+        N("In this problem Dawood says a quarter of 8 is 4.", "★★★ 4 groups of 2: a quarter of 8 is 2. 4 is half of 8.",
+          ["Count 1 group: 2.", "Not 4: circle False.", "Write 8 and 2."], "Frame: “Dawood is wrong. A quarter of 8 is 2.”",
           "Counters on 4 plates.", "Circling True. Response: “Is 4 half or a quarter?”", tell="“A quarter is 1 of 4 groups.”",
           reveals="Tells a quarter from a half. Skip if overloaded.", tools=[EQG(4, 2)]),
     ],
@@ -349,7 +349,7 @@ set_nopencil(L, {
         dict(mode='point', prompt='Point to the shows that quarters.', at=1, correct_when='Points to A: 4 equal groups of 3.', tool={'k': 'equalgroups', 'groups': 4, 'each': 3, 'total': 12, 'item': 'counters'}),
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[2, 3, 4], answer=3, correct_when='Shows 3 (fingers or the 3 card): A quarter of 12 is 3.', tool={'k': 'barmodel', 'mode': 'partwhole', 'whole': 12, 'parts': [3, 3, 3, 3]}),
         dict(mode='hold_up', card='yesno', prompt='Show yes or no: are these quarters?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): No. The groups are not equal.', tool={'k': 'sharemat', 'mode': 'fair', 'start': [3, 3, 2, 4], 'total': 12, 'groups': 4, 'item': 'counter'}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): False. A quarter of 8 is 2. Half of 8 is 4.', tool={'k': 'equalgroups', 'groups': 4, 'each': 2, 'total': 8, 'item': 'counters'}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Dawood right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): False. A quarter of 8 is 2. Half of 8 is 4.', tool={'k': 'equalgroups', 'groups': 4, 'each': 2, 'total': 8, 'item': 'counters'}),
     ],
     "exit": [
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[4, 5, 6], answer=5, correct_when='Shows 5 (fingers or the 5 card): A quarter of 20 is 5.', tool={'k': 'equalgroups', 'groups': 4, 'each': 5, 'total': 20, 'item': 'counters'}),

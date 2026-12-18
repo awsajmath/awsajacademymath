@@ -1,7 +1,7 @@
 """Grade 5 · Numbers to 1,000,000 (G5 W01).
 Sources: WRM Year 6 Autumn Block 1 (Place value) Step 1 teaching slides, worksheet, answers and its Guide D teaching
 guide (Curriculum Hub). The places O, T, H, Th, TTh, HTh (each 10 times the place to its right); read a 6-digit number
-from a grouped chart; change one place and say what changes; the 0 placeholder (Tiny reads 308,105 as 38,105); the
+from a grouped chart; change one place and say what changes; the 0 placeholder (Majid reads 308,105 as 38,105); the
 value of a digit; partition in place order and out of order (2,000 + 8 + 60,000 + 500 + 700,000). Words come in Step 3.
 Simplified for Grade 5 (SPED / ELL). Test formats practised: 4-option multiple choice, circle all that apply,
 True / False, compare with &lt; &gt;, "Explain". Year build yb78."""
@@ -44,7 +44,7 @@ L = dict(
              a="3,000", notes="Each digit times its place. The ten thousands are empty, so there is no ten thousands part."),
     ],
     wedo=[
-        dict(prompt="Tiny says: “The number is 38,105.” Circle True or False.", svg=pvc(308105, C6), work=TF + fr(bx("308,105")),
+        dict(prompt="Majid says: “The number is 38,105.” Circle True or False.", svg=pvc(308105, C6), work=TF + fr(bx("308,105")),
              a="False: 308,105. The ten thousands place is empty, so write 0."),
         dict(prompt="Add 2 counters to the thousands. What is the number now?", svg=pvc(245130, C6, group=True, ring=2), work=fr(bx("247,130")),
              a="247,130"),
@@ -85,11 +85,11 @@ L["guide"] = guide(
     vocab=[("place value", "what a digit is worth in its place"), ("placeholder", "a 0 that holds an empty place"), ("partition", "split into parts")],
     words=["“Which place is this? What is each counter worth here?”", "“Read it from the biggest place.”", "“The place is empty: what do we write?”"],
     routine="Build it, read it in groups, say a digit's value, partition, check the 0s.",
-    route=["Read 512,407 from the grouped chart.", "Partition 503,962.", "We Do 1, partly worked: the 2 groups are read; students write 326,158.", "Tiny forgets the 0.", "Add 2 thousands.",
+    route=["Read 512,407 from the grouped chart.", "Partition 503,962.", "We Do 1, partly worked: the 2 groups are read; students write 326,158.", "Majid forgets the 0.", "Add 2 thousands.",
            "Parts out of order: 762,508.", "Value of the 6."],
     ido_watch=["<b>Reads 51,247:</b> “Count every place, even empty ones.”", "<b>Writes 40,000 for the 4:</b> “Which place is the 4 in?”"],
     talk="Partner A builds a number, partner B partitions it; then swap.",
-    wedo_watch=["<b>Agrees with Tiny:</b> “Is the 3 worth 300,000 or 30,000?”", "<b>Adds the parts in the order given and loses track:</b> “Put each part in the chart first.”"],
+    wedo_watch=["<b>Agrees with Majid:</b> “Is the 3 worth 300,000 or 30,000?”", "<b>Adds the parts in the order given and loses track:</b> “Put each part in the chart first.”"],
     stuck="Write each part in the grouped chart, one digit per place, then read the number.",
     indep="Check every student's first ★ problem within 2 minutes. Grouped charts and counters on the tables.",
     skip="Protect: read, value of a digit, standard partition. Leave the out-of-order True or False and the Explain until the chart is secure.",
@@ -124,8 +124,8 @@ attach(L, {
           "Values written under the digits.", "Writing 30,000. Response: “Which place is the 3 in?”", student="“We skip the empty place.”", tools=[PVT(503962, C6)]),
     ],
     "wedo": [
-        N("In this problem we check Tiny.", "3 hundred thousands, no ten thousands: 308,105. Tiny dropped the 0.", ["Count each place.", "The ten thousands is empty.", "Circle False."],
-          "Frame: “Tiny forgot the ___.”", "Point to the empty place.", "Circling True. Response: “Is the 3 worth 300,000?”", tools=[PVT(308105, C6)]),
+        N("In this problem we check Majid.", "3 hundred thousands, no ten thousands: 308,105. Majid dropped the 0.", ["Count each place.", "The ten thousands is empty.", "Circle False."],
+          "Frame: “Majid forgot the ___.”", "Point to the empty place.", "Circling True. Response: “Is the 3 worth 300,000?”", tools=[PVT(308105, C6)]),
         N("In this problem we add 2 thousands.", "5 thousands + 2 = 7 thousands: 247,130. Only that digit changes.", ["Read 245,130.", "Add 2 thousands.", "247,130."],
           "Frame: “The ___ place changed.”", "Move counters.", "Writing 245,330. Response: “Which place did we add to?”", tools=[PVT(245130, C6)]),
         N("In this problem the parts are out of order.", "Put each part in its place: 7 HTh, 6 TTh, 2 Th, 5 H, 0 T, 8 O: 762,508.",

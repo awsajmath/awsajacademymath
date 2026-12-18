@@ -46,7 +46,7 @@ L = dict(
     ],
     wedo=[
         dict(prompt="Share the shaded parts between 3.", svg=share_bar(10, 9, 3, w=440), work=fr("9/10 ÷ 3 = {F}"), a="3/10"),
-        dict(prompt="Tiny says: “8/16 ÷ 4 = 2/4.” Is Tiny right? Explain.",
+        dict(prompt="Asma says: “8/16 ÷ 4 = 2/4.” Is Asma right? Explain.",
              work=yes_no() + lines(1), a="No. The denominator stays the same: 8/16 ÷ 4 = 2/16."),
         dict(prompt="Split every part into 2.", svg=split_bar(4, 1, 2, pick=1, w=440), work=fr("1/4 ÷ 2 = {F}"), a="1/8"),
         dict(prompt="A ribbon is 6/8 m long. Sara cuts it into 3 equal pieces. How long is each piece?",
@@ -89,12 +89,12 @@ L["guide"] = {
     "I Do": """<h4>Teaching route</h4><ol><li>6/7 ÷ 2 = 3/7 with rings.</li><li>8/9 ÷ 4 = 2/9.</li><li>1/9 ÷ 3: 1 part will not share, so split every part into 3: 1/27.</li></ol>
 <h4>Watch for</h4><ul><li><b>Dividing the denominator:</b> “Did the parts get bigger? Count the parts in the whole.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>A shares the parts on the bar. B says the stem “___ ___ths shared between ___ is ___ ___ths each.” Swap.</p>
-<h4>Watch for</h4><ul><li><b>Tiny's 2/4:</b> “Draw 8/16. Share it into 4. Each ring has 2 sixteenths.”</li></ul>
+<h4>Watch for</h4><ul><li><b>Asma's 2/4:</b> “Draw 8/16. Share it into 4. Each ring has 2 sixteenths.”</li></ul>
 <h4>If stuck</h4><p>Share real fraction strips or counters labeled “1/7”.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Fraction strips on every desk. The juice problem has grid paper: write both steps.</p>
 <h4>Skip if overloaded</h4><p>Protect: share the numerator, keep the denominator. Leave Ali's pizza and the juice problem (★★★) until sharing is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>6/7 ÷ 3 = 2/7: divides the numerator, keeps the denominator.</li><li>1/9 ÷ 3 = 1/27: splits every part.</li></ul>
-<h4>Show call</h4><p>Show Tiny's 8/16 ÷ 4 = 2/4. “Do you agree? Use the bar to prove it.” (2/16.)</p>""",
+<h4>Show call</h4><p>Show Asma's 8/16 ÷ 4 = 2/4. “Do you agree? Use the bar to prove it.” (2/16.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“___ ___ths shared between ___ is ___ ___ths each.” “The denominator stays the same because the parts are the same size.”</p><h4>Support</h4><p>Fraction strips, a bar drawn on grid paper.</p>""",
 }
@@ -139,9 +139,9 @@ for p, g in zip(L["wedo"], [
     _gd(intro="In this problem we share 9 tenths between 3.", point="9 tenths ÷ 3 = 3 tenths.", say="“How many tenths in each ring?”",
         ell="Frame: “9 tenths shared between 3 is ___ tenths.”", tier2="Draw the 3 rings with a finger first.",
         watch="Writing 3/3. Response: “Each part is still a tenth.”", tools=[{"k": "fractionbar", "den": 10, "shaded": 9}]),
-    _gd(intro="In this problem we check Tiny's answer.", point="Tiny divided the denominator too. The parts stay sixteenths: 2/16.",
-        say="“Draw 8 sixteenths. Share into 4. What is in each ring?”", student="“Tiny is not right because the parts are still sixteenths.”",
-        ell="Frame: “Tiny is not right because ___.”", tier2="Fraction bar of 16; share 8 parts into 4 rings.",
+    _gd(intro="In this problem we check Asma's answer.", point="Asma divided the denominator too. The parts stay sixteenths: 2/16.",
+        say="“Draw 8 sixteenths. Share into 4. What is in each ring?”", student="“Asma is not right because the parts are still sixteenths.”",
+        ell="Frame: “Asma is not right because ___.”", tier2="Fraction bar of 16; share 8 parts into 4 rings.",
         watch="Agreeing because 2/4 looks neat. Response: “2/4 is a half. Is a quarter of 8/16 a half?”", tools=[{"k": "fractionbar", "den": 16, "shaded": 8}]),
     _gd(intro="In this problem we divide 1 quarter by 2.", point="Split every quarter into 2: the whole has 8 parts, so 1/4 ÷ 2 = 1/8.",
         say="“Split every part, not only the shaded one.”", ell="Gesture: cut each part in half.", tier2="Fold a paper strip into 4, then fold again.",

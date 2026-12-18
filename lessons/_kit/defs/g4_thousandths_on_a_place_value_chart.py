@@ -48,7 +48,7 @@ L = dict(
         dict(prompt="Count the thousandths. Complete.", svg=pvd([0, 0, 0, 10], cw=100, r=19, per=5),
              work=frs("10 thousandths = {B} hundredth", "The number is {B}"), a="1. 0.01 (or 0.010)."),
         dict(prompt="Partition 0.016. Complete.", work=frs("0.016 = 0.01 + {B}", "0.016 = {B} thousandths"), a="0.006. 16 thousandths."),
-        dict(prompt="Tiny writes 45 thousandths as 0.0045. Is Tiny right?", svg=svg.speech("Tiny", "45 thousandths|is 0.0045", 170),
+        dict(prompt="Ebtisam writes 45 thousandths as 0.0045. Is Ebtisam right?", svg=svg.speech("Ebtisam", "45 thousandths|is 0.0045", 170),
              work=yes_no() + fr("The number is {B}"), a="No. 0.045 (4 hundredths and 5 thousandths)."),
         dict(prompt="Draw counters to show 0.508.", svg=pvd(["", "", "", ""], mode="blank", cw=100), work="",
              a="5 counters of 0.1, 0 counters of 0.01, 8 counters of 0.001"),
@@ -98,7 +98,7 @@ L["guide"] = {
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Charts and counters on every desk.</p>
 <h4>Skip if overloaded</h4><p>Protect: read a chart, write numbers with an empty column. Leave the digit cards (★★★) until reading is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>6 tenths and 3 thousandths = 0.603: placeholder zero.</li><li>0.348 partitioned 2 ways: flexible partitioning.</li></ul>
-<h4>Show call</h4><p>Show Tiny's “45 thousandths is 0.0045.” “Do you agree? Explain.” (No: 0.045.)</p>""",
+<h4>Show call</h4><p>Show Ebtisam's “45 thousandths is 0.0045.” “Do you agree? Explain.” (No: 0.045.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“There are ___ ones, ___ tenths, ___ hundredths and ___ thousandths.” “The column is empty, so I write a 0.”</p><h4>Support</h4><p>Place value chart to thousandths, counters (1, 0.1, 0.01, 0.001).</p>""",
 }
@@ -139,10 +139,10 @@ for p, g in zip(L["wedo"], [
     _gd(intro="In this problem we partition 0.016.", point="0.016 = 0.01 + 0.006, and 1 hundredth = 10 thousandths, so 0.016 is 16 thousandths.",
         say="“How many thousandths is 1 hundredth?”", ell="Frame: “0.016 is ___ thousandths.”", tier2="Exchange the 0.01 counter and count all the thousandths.",
         watch="Writing 0.6. Response: “6 thousandths is 0.006.”", tools=[PV("0.016")]),
-    _gd(intro="In this problem we check Tiny's number.", point="45 thousandths = 4 hundredths and 5 thousandths = 0.045. The last digit is in the thousandths.",
-        say="“Put 45 thousandths on the chart. Which columns?”", student="“Tiny is not right. 45 thousandths is 0.045.”",
-        ell="Frame: “Tiny is not right because ___.”", tier2="Exchange 40 thousandths for 4 hundredths.",
-        watch="Agreeing with Tiny. Response: “Read 0.0045: the 5 is in the fourth place. Is that thousandths?”", tools=[PV("0.045")]),
+    _gd(intro="In this problem we check Ebtisam's number.", point="45 thousandths = 4 hundredths and 5 thousandths = 0.045. The last digit is in the thousandths.",
+        say="“Put 45 thousandths on the chart. Which columns?”", student="“Ebtisam is not right. 45 thousandths is 0.045.”",
+        ell="Frame: “Ebtisam is not right because ___.”", tier2="Exchange 40 thousandths for 4 hundredths.",
+        watch="Agreeing with Ebtisam. Response: “Read 0.0045: the 5 is in the fourth place. Is that thousandths?”", tools=[PV("0.045")]),
     _gd(intro="In this problem we draw counters for 0.508.", point="5 tenths, 0 hundredths, 8 thousandths: the hundredths column stays empty.",
         say="“What goes in the hundredths?”", ell="Frame: “I draw ___ counters in the ___ column.”", tier2="Place real counters, then draw them.",
         watch="Drawing 8 hundredths. Response: “Which column is the 8 in?”", tools=[PV("0.508")]),

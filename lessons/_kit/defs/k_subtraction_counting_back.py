@@ -89,8 +89,8 @@ L = dict(
     wedo=[
         P(7, 2, 4, 8, drawn=False),
         P(10, 3, 6, 10, drawn=False),
-        dict(prompt="Tiny finds 8 − 3. Tiny says: “8, 7, 6. I land on 6.” Circle True or False.", svg=line(4, 9, 8, 0),
-             work=TF + sub(8, 3), a="False. Tiny counted the start. Jump back 3: 7, 6, 5. 8 − 3 = 5."),
+        dict(prompt="Majid finds 8 − 3. Majid says: “8, 7, 6. I land on 6.” Circle True or False.", svg=line(4, 9, 8, 0),
+             work=TF + sub(8, 3), a="False. Majid counted the start. Jump back 3: 7, 6, 5. 8 − 3 = 5."),
         dict(prompt="Count the jumps from 9 to 5. Complete.", svg=nl10(lo=4, hi=10, start=9, back=4, rings=(9, 5), unit=64, fs=32),
              work=fr(f"9 {M} {{B}} = 5"), a="4 (4 jumps back from 9 to 5)"),
     ],
@@ -129,11 +129,11 @@ L["guide"] = {
     "I Do": """<h4>Teaching route</h4><ol><li>Story: 9 cookies, 4 are eaten.</li><li>Circle 9.</li><li>4 jumps back, counting “1, 2, 3, 4”.</li><li>Land on 5: “9 subtract 4 is equal to 5.”</li><li>Stars 8 − 5, then 10 − 6.</li></ol>
 <h4>Watch for</h4><ul><li><b>Counting the start:</b> “The jump moves you. Count the jumps.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>A says the start and the jumps; B draws the jumps and says where they land. Swap. Stem: “Start at ___. Count back ___. I land on ___.”</p>
-<h4>Watch for</h4><ul><li><b>Agreeing with Tiny:</b> “Is 8 a jump? Where is the first jump?”</li><li><b>Missing part:</b> count the jumps from 9 to 5, not the numbers.</li></ul>""",
+<h4>Watch for</h4><ul><li><b>Agreeing with Majid:</b> “Is 8 a jump? Where is the first jump?”</li><li><b>Missing part:</b> count the jumps from 9 to 5, not the numbers.</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Number tracks and counters on the tables. Read each question aloud.</p>
 <h4>Skip if overloaded</h4><p>Protect: jumps drawn, count the jumps, write the landing number. Leave the missing number and the birds (★★★) until counting back is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>10 − 7 = 3. Shows: counts back the right number of jumps.</li><li>8 − ___ = 4: 4. Shows: finds a missing part by counting the jumps.</li></ul>
-<h4>Show call</h4><p>Show Tiny's 8 − 3 = 6: “True or false? Where is the first jump?” (False: 7, 6, 5. 8 − 3 = 5.)</p>""",
+<h4>Show call</h4><p>Show Majid's 8 − 3 = 6: “True or false? Where is the first jump?” (False: 7, 6, 5. 8 − 3 = 5.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“Start at ___. Count back ___. I land on ___.” “___ subtract ___ is equal to ___.”</p><h4>Support</h4><p>A floor number line, number tracks, counters.</p>""",
 }
@@ -166,10 +166,10 @@ notes = {
             note(8, 5, 2, 9, you=False, say="“Start at 8. 5 jumps back.”"),
             note(10, 6, 3, 10, you=False, say="“Start at 10. 6 jumps back. Count each jump.”")],
     "wedo": [note(7, 2, 4, 8, you=False), note(10, 3, 6, 10, you=False),
-             _gd(intro="In this problem Tiny finds 8 − 3.", steps=["Circle 8.", "Jump back 3: 7, 6, 5.", "Tiny said 6: false.", "Write 5."],
-                 tools=[NL(3, 9, 8, 3)], point="Tiny counted 8 as the first jump. The first jump lands on 7, so 8 − 3 = 5.",
-                 ell="Thumbs down for false. Frame: “Tiny counted the start.”", tier2="Floor number line: stand on 8 and step back 3.",
-                 watch="Agreeing with Tiny. Response: “Is 8 a jump, or the start?”"),
+             _gd(intro="In this problem Majid finds 8 − 3.", steps=["Circle 8.", "Jump back 3: 7, 6, 5.", "Majid said 6: false.", "Write 5."],
+                 tools=[NL(3, 9, 8, 3)], point="Majid counted 8 as the first jump. The first jump lands on 7, so 8 − 3 = 5.",
+                 ell="Thumbs down for false. Frame: “Majid counted the start.”", tier2="Floor number line: stand on 8 and step back 3.",
+                 watch="Agreeing with Majid. Response: “Is 8 a jump, or the start?”"),
              _gd(intro="In this problem we find the missing number: 9 − ___ = 5.", steps=["Start at 9.", "Count the jumps to 5: 1, 2, 3, 4.", "Write 4."],
                  tools=[NL(4, 10, 9, 4)], point="The jumps from 9 to 5 are the part we took away: 4.",
                  ell="Frame: “From 9 to 5 is 4 jumps.”", tier2="Put a counter on each jump as you count.",
@@ -230,7 +230,7 @@ _cards = {
     "ido": [CB(9, 4, "Act it out: 9 cookie cards, 4 are eaten."), CB(8, 5, "Act it out: 8 star cards, 5 go away."), CB(10, 6)],
     "wedo": [CB(7, 2), CB(10, 3),
              S(["Stand on 8. Do not step yet: that is the start.", "Step back 3: 7, 6, 5.", "You stand on 5, not 6."],
-               ["Circle 8.", "Draw 3 jumps: land on 7, 6, 5.", "Tiny counted 8 as a jump: False."], "“The start is not a jump.”", [NL(4, 9, 8, 3)]),
+               ["Circle 8.", "Draw 3 jumps: land on 7, 6, 5.", "Majid counted 8 as a jump: False."], "“The start is not a jump.”", [NL(4, 9, 8, 3)]),
              GAP(9, 5)],
     "youdo": [CB(9, 3), CB(6, 2), CB(7, 4), CB(10, 5), CB(8, 5), CB(9, 5), GAP(10, 4), CB(8, 3, "Act it out: 8 counters are birds, 3 fly away.")],
     "exit": [CB(10, 7), GAP(8, 4)],
@@ -348,7 +348,7 @@ set_nopencil(L, {
     "wedo": [
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[4, 5, 6], answer=5, correct_when='Shows 5 (fingers or the 5 card): 7 − 2 = 5', tool={'k': 'numberline', 'from': 2, 'to': 8, 'step': 1, 'labels': 'all', 'marks': [7, {'at': 5, 'show': '?', 'answer': 5}], 'jumps': [[7, 6, ''], [6, 5, '']]}),
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[6, 7, 8], answer=7, correct_when='Shows 7 (fingers or the 7 card): 10 − 3 = 7', tool={'k': 'numberline', 'from': 4, 'to': 11, 'step': 1, 'labels': 'all', 'marks': [10, {'at': 7, 'show': '?', 'answer': 7}], 'jumps': [[10, 9, ''], [9, 8, ''], [8, 7, '']]}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): False. Tiny counted the start. Jump back 3: 7, 6, 5. 8 − 3 = 5.', tool={'k': 'numberline', 'from': 2, 'to': 9, 'step': 1, 'labels': 'all', 'marks': [8, {'at': 5, 'show': '?', 'answer': 5}], 'jumps': [[8, 7, ''], [7, 6, ''], [6, 5, '']]}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Majid right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): False. Majid counted the start. Jump back 3: 7, 6, 5. 8 − 3 = 5.', tool={'k': 'numberline', 'from': 2, 'to': 9, 'step': 1, 'labels': 'all', 'marks': [8, {'at': 5, 'show': '?', 'answer': 5}], 'jumps': [[8, 7, ''], [7, 6, ''], [6, 5, '']]}),
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[3, 4, 5], answer=4, correct_when='Shows 4 (fingers or the 4 card): 4 (4 jumps back from 9 to 5)', tool={'k': 'numberline', 'from': 2, 'to': 10, 'step': 1, 'labels': 'all', 'marks': [9, 5], 'jumps': [[9, 8, ''], [8, 7, ''], [7, 6, ''], [6, 5, '']]}),
     ],
     "youdo": [

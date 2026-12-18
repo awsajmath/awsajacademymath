@@ -23,7 +23,7 @@
   "42c51c013d": "I count *each jump*. / 8 jumps back from 10. | 10 − 8 = [2].",
   "5ef3d1df69": "Take away *all of it*: / none are left. | 7 − 7 = [0].",
   "63e2c32028": "3 *jumps back* from 9. | 9 − 3 = [6].",
-  "8e7c42380f": "The start is / *not a jump*. | 5, 4. / 6 − 2 = [4], not 5. / I circle [False].",
+  "4cbe81ce9b": "The start is / *not a jump*. | 5, 4. / 6 − 2 = [4], not 5. / I circle [False].",
   "c2627d50fa": "*Work back*: / start on 4, / count on 5. | 5, 6, 7, 8, 9. / [9] − 5 = 4.",
   "ae6c115f69": "The *landing number* / is the answer. | 8 − 3 = [5]. / I circle [5]."
  }

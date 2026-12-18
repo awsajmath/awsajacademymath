@@ -12,7 +12,7 @@
   {"n": 10, "say": "Let's find 10 − 6 by counting back.", "ask": "What is 10 − 6?", "look_for": {"right": "10 − 6 = 4", "mistake": "Counts the start as jump 1 (lands on 5)."}},
   {"n": 11, "say": "Let's find 7 − 2 by counting back.", "ask": "What is 7 − 2?", "look_for": {"right": "7 − 2 = 5", "mistake": "Counts the start as jump 1 (lands on 6)."}},
   {"n": 12, "say": "Let's find 10 − 3 by counting back.", "ask": "What is 10 − 3?", "look_for": {"right": "10 − 3 = 7", "mistake": "Counts the start as jump 1 (lands on 8)."}},
-  {"n": 13, "say": "Tiny finds 8 − 3.", "ask": "Is Tiny right?", "look_for": {"right": "False.", "mistake": "Says True: counts the start like Tiny."}},
+  {"n": 13, "say": "Majid finds 8 − 3.", "ask": "Is Majid right?", "look_for": {"right": "False.", "mistake": "Says True: counts the start like Majid."}},
   {"n": 14, "say": "Let's find the missing number: 9 − ___ = 5.", "ask": "What goes in the box?", "look_for": {"right": "4 (4 jumps back from 9 to 5)", "mistake": "Writes 5: copies the end number, not the jumps."}},
   {"n": 15, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "9 − 3 = 6", "mistake": "Guesses without looking at the picture."}},
   {"n": 16, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "6 − 2 = 4", "mistake": "Guesses without looking at the picture."}},

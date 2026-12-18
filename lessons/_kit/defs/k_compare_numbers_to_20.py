@@ -77,7 +77,7 @@ L = dict(
         dict(stars=2, prompt="Circle the <b>greatest</b> number.", work=choices(["fifteen", "9", "twenty", "10"]), a="twenty (20)"),
         dict(stars=3, prompt="Write a number that makes each one true.", work=frs("17 is greater than {B}.", "{B} is less than 13."),
              a="Any number less than 17, e.g. 15. Any number less than 13, e.g. 10."),
-        dict(stars=3, prompt="Tiny says: “8 is greater than 14, because 8 is greater than 4.” Is Tiny right?", svg=nc(named([("8", 8), ("14", 14)], cell=22)),
+        dict(stars=3, prompt="Nasser says: “8 is greater than 14, because 8 is greater than 4.” Is Nasser right?", svg=nc(named([("8", 8), ("14", 14)], cell=22)),
              work=yes_no() + fr(f"14 is {LR('greater', 'less')} than 8."), a="No. 14 has a ten and 8 has no ten. 14 is greater than 8."),
     ],
     exit=[
@@ -166,8 +166,8 @@ for p, g in zip(L["youdo"], [
         steps="1. Find 17. 2. Pick a number before 17. 3. Find 13. 4. Pick a number before 13.", tell="“Many answers can be right.”",
         watch="Writing 18 or 13. Response: “Is 18 less than 17? Check on the line.”", reveals="Reasons about numbers less than a given number. Skip if overloaded."),
     _gd(point="★★★ Spot the ones-only mistake.", ell="Frame: “14 is greater than 8.”", tier2="Build 8 and 14 on frames.",
-        steps="1. 14 has a ten. 2. 8 has no ten. 3. Tiny is wrong. 4. Circle No and greater.", tell="“Look at the tens first.”",
-        watch="Agreeing with Tiny. Response: “Which is further along the line?”", reveals="Compares tens before ones. Skip if overloaded."),
+        steps="1. 14 has a ten. 2. 8 has no ten. 3. Nasser is wrong. 4. Circle No and greater.", tell="“Look at the tens first.”",
+        watch="Agreeing with Nasser. Response: “Which is further along the line?”", reveals="Compares tens before ones. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
     _gd(point="Choose the right symbol.", reveals="15 &gt; 13. Students who write &lt; need the open-side reminder tomorrow.", ell="Read the question aloud.",
@@ -219,7 +219,7 @@ upgrade(L, {
         dict(intro="In this problem we write &lt; or &gt; for 9 and 11.", steps=["Say: “9 is less than 11.”", "Write &lt;."], tools=[CMP(9, 11)]),
         dict(intro="In this problem we find the greatest number.", tools=[{"k": "numberline", "from": 0, "to": 20, "marks": [15, 9, 20, 10]}]),
         dict(intro="In this problem we write numbers that make it true.", tools=[NL(17, 13)]),
-        dict(intro="In this problem we check Tiny's idea about 8 and 14.", tools=[TF20(8), TF20(14)]),
+        dict(intro="In this problem we check Nasser's idea about 8 and 14.", tools=[TF20(8), TF20(14)]),
     ],
     "exit": [
         dict(intro="In this problem we compare 15 and 13.", steps=["Say: “15 is greater than 13.”", "Write &gt;."]),
@@ -294,7 +294,7 @@ add_support(L, {
         S(["Put a counter on 17 on a line.", "Choose any number before it.", "Do the same for 13."], ["Draw a line 0 to 20. Ring 17 and 13.", "Color a number before each."],
           "“Any number before 17 is less than 17. There are many right answers.”", [NL(17, 13)]),
         S(["Build 8 on 1 ten frame: no full ten.", "Build 14: 1 full ten and 4."], ["Draw 8 dots and 14 dots on ten frames.", "Ring the full ten in 14."],
-          "“14 has a full ten. 8 has no ten. 14 is greater. Tiny looked only at the ones.”", [TF20(8), TF20(14), CMP(8, 14)]),
+          "“14 has a full ten. 8 has no ten. 14 is greater. Nasser looked only at the ones.”", [TF20(8), TF20(14), CMP(8, 14)]),
     ],
     "exit": [
         C20(15, 13, "greater than"),
@@ -442,7 +442,7 @@ set_nopencil(L, {
         dict(mode='say', prompt='Say greater than, less than or equal to.', frame='9 is ___ 11.', correct_when='Says it: 9 < 11 (9 is less than 11)', tool={'k': 'compare', 'a': 9, 'b': 11}),
         dict(mode='point', prompt='Point to the greatest number.', correct_when='Points to twenty (20)', tool={'k': 'numberline', 'from': 0, 'to': 20, 'marks': [15, 9, 20, 10]}),
         dict(mode='say', prompt='Say the numbers.', frame='Any number ___ than 17, e.g.', correct_when='Says it (or points while the adult says it): Any number less than 17, e.g. 15. Any number less than 13, e.g. 10.', tool={'k': 'numberline', 'from': 0, 'to': 20, 'marks': [17, 13]}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): No. 14 has a ten and 8 has no ten. 14 is greater than 8.', tool={'k': 'compare', 'a': 14, 'b': 8}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Nasser right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): No. 14 has a ten and 8 has no ten. 14 is greater than 8.', tool={'k': 'compare', 'a': 14, 'b': 8}),
     ],
     "exit": [
         dict(mode='say', prompt='Say greater than, less than or equal to.', frame='15 is ___ 13.', correct_when='Says it: 15 > 13 (15 is greater than 13)', tool={'k': 'compare', 'a': 15, 'b': 13}),

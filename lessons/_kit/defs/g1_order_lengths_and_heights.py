@@ -1,6 +1,6 @@
 """G1 · Order lengths and heights. WRM Y2 Spring Block 3 (Length and height) Step 4. Support block lesson.
 Sources: the step's teaching slides (measure 3 crayons then order, tallest and shortest trees, order on a line) and
-worksheet (crayons on rulers, Tiny's "last number" error, classroom objects, buildings half and double), plus its
+worksheet (crayons on rulers, Dawood's "last number" error, classroom objects, buildings half and double), plus its
 Guide D teaching guide. Pictures (defs/_yb32.py, defs/_yb16.py): lettered lines and bars lined up at one start line,
 cube towers on one base line, objects on a cm ruler.
 CCSS tests (MD Q1 to Q3, 1.MD.A.1): order 3 lines (dotted) and 3 bars by letter, shortest to longest, and longest to
@@ -57,7 +57,7 @@ L = dict(
         dict(prompt="Order the bars from shortest to longest. Write the letters.", wide=True,
              svg=lines_abc([7, 10, 3], bars=True, unit=44), work=LET(), a="C, A, B",
              notes="Partners point to the ends. C is shortest, B is longest. C, A, B."),
-        dict(prompt="Tiny says, “My crayon is longest. It goes to 9.” Is Tiny right? Circle.", wide=True,
+        dict(prompt="Dawood says, “My crayon is longest. It goes to 9.” Is Dawood right? Circle.", wide=True,
              svg=svg.stack(on_ruler(6, n=10, start=3, ppc=58, kind="crayon"), on_ruler(7, n=10, ppc=58, kind="pencil"), gap=8),
              work=choices(["Yes", "No"]), a="No. The crayon starts at 3: 9 − 3 = 6 cm. The pencil is 7 cm.",
              notes="ASK: “Where does the crayon start?” (3). Count the cm: 6. The pencil starts at 0 and is 7 cm. SAY: “Line up at 0.”"),
@@ -78,7 +78,7 @@ L = dict(
         dict(stars=3, work=True, multistep=True,
              prompt="Building A is 22 m tall. Building B is half as tall as A. Building C is 14 m tall. Order the buildings. Start with the tallest.",
              a="B is 11 m · A (22 m), C (14 m), B (11 m)"),
-        dict(stars=3, prompt="Tiny says 9 cm is longer than 1 m because 9 is more than 1. Explain why Tiny is wrong.",
+        dict(stars=3, prompt="Nouf says 9 cm is longer than 1 m because 9 is more than 1. Explain why Nouf is wrong.",
              work='<div class="wline"></div><div class="wline"></div>', a="1 m is 100 cm. 9 cm is less than 100 cm."),
     ],
     exit=[
@@ -93,7 +93,7 @@ L["guide_src"] = "Guide D · WRM Y2 · Spring · Block 3 · Step 4 · Order leng
 L["guide_url"] = "https://drive.google.com/file/d/1-jb38S7hYc78FwjOFxnMnZ-w_hbJ6BPt/view"
 L["guide"] = guide(
     one="To order 3 or more lengths or heights, line them up (or measure each from 0 in the same unit), then put them shortest to longest: “The ___ is the longest. The ___ is the shortest.”",
-    dnm="measure every object first, from 0. The object that reaches the last number on the ruler is not always the longest (Tiny). Order in the same unit only.",
+    dnm="measure every object first, from 0. The object that reaches the last number on the ruler is not always the longest (Nouf). Order in the same unit only.",
     model="Lettered lines and bars lined up at one start line; cube towers on one base line; objects on a cm ruler.",
     avoid="Ordering by look when the starts are not lined up. Mixing m and cm without thinking about the unit.",
     strands=["add facts (fluency)", "count in 2s (last term)", "shape (last term)", "fractions (last month)"],
@@ -106,10 +106,10 @@ L["guide"] = guide(
     route=["3 crayons: read 8, 5, 7 cm and order.", "Dotted lines A, B, C: shortest to longest.", "Towers: tallest first."],
     ido_watch=["<b>Orders by letter</b> (A, B, C): “Look at the lengths, not the letters.”", "<b>Mixes up the direction</b>: “Start with the shortest. Point to it.”"],
     talk="Partner A points to the shortest, partner B points to the longest; together they say the middle one and write the letters.",
-    wedo_watch=["<b>Tiny's last number</b>: “Where does it start? Count the cm.”", "<b>Circles 12 cm as longest</b>: “Look at the unit: 2 m.”"],
+    wedo_watch=["<b>Dawood's last number</b>: “Where does it start? Count the cm.”", "<b>Circles 12 cm as longest</b>: “Look at the unit: 2 m.”"],
     stuck="Give real strips of paper cut to the lengths. Line them up at one edge of the table.",
     indep="Check every student's first ★ problem within 2 minutes. Rulers and cubes on the tables.",
-    skip="Protect: line up, find the shortest and the longest, write the letters. Leave the buildings problem and Tiny's claim for later.",
+    skip="Protect: line up, find the shortest and the longest, write the letters. Leave the buildings problem and Nouf's claim for later.",
     exits=["Lines longest to shortest: B, A, C. Shows: orders in the reverse direction.", "4 cm, 6 cm, 9 cm. Shows: orders numbers with units."],
     show="Show 3 pencils, one starting at 2 on a ruler. “Which is longest?” Measure each from its start.",
     stems="“The ___ is the longest.” · “The ___ is the shortest.” · “___ is longer than ___.”",
@@ -146,9 +146,9 @@ finish(L, {
     "wedo": [
         N("In this problem we order 3 bars, shortest to longest.", "Lined up at the start: C ends first, B goes furthest.", ["Find the shortest: C.", "Find the longest: B.", "Write C, A, B."],
           "Partners say the stem.", "Paper strips.", "Writing B first. Response: “Start with the shortest.”", tools=[RU(3)]),
-        N("In this problem we check Tiny: the crayon goes to 9.", "The crayon starts at 3, so it is 6 cm. The pencil is 7 cm. Tiny is wrong.",
-          ["Where does the crayon start? 3.", "Count from 3 to 9: 6 cm.", "The pencil is 7 cm.", "Circle No."], "Frame: “Tiny is wrong because ___.”",
-          "Slide the crayon to 0 on a real ruler.", "Agreeing with Tiny. Response: “Where does it start?”", tools=[RU(6, 3)]),
+        N("In this problem we check Dawood: the crayon goes to 9.", "The crayon starts at 3, so it is 6 cm. The pencil is 7 cm. Dawood is wrong.",
+          ["Where does the crayon start? 3.", "Count from 3 to 9: 6 cm.", "The pencil is 7 cm.", "Circle No."], "Frame: “Dawood is wrong because ___.”",
+          "Slide the crayon to 0 on a real ruler.", "Agreeing with Dawood. Response: “Where does it start?”", tools=[RU(6, 3)]),
         N("In this problem we order 3 lengths in cm.", "Same unit, so order the numbers: 9, 12, 15.", ["All in cm.", "9 is the smallest.", "9, 12, 15."],
           "Frame: “___ is the shortest.”", "Number line to 20.", "Writing 12 first. Response: “Which number is the smallest?”", tools=[{"k": "numberline", "from": 0, "to": 20, "step": 1}]),
         N("In this problem we circle the longest: 9 cm, 12 cm or 2 m.", "A meter is much longer than a cm: 2 m is longer than 12 cm.", ["Look at the units.", "m is long.", "Circle 2 m."],
@@ -173,8 +173,8 @@ finish(L, {
           ["1. Half of 22 = 11.", "2. A 22 m, B 11 m, C 14 m.", "3. Write A, C, B."], "Pre-teach “half as tall”: fold a strip in half.",
           "Draw 3 bars on the grid.", "Leaving B out. Response: “Find B first: half of 22.”", tell="“2 steps: find B, then order.”",
           tools=[{"k": "numberline", "from": 0, "to": 25, "step": 1}], reveals="Uses half, then orders."),
-        N("In this problem we explain why Tiny is wrong.", "The units are not the same: 1 m is 100 cm, and 9 cm is less than 100 cm.",
-          ["1. 1 m = 100 cm.", "2. 9 cm is less than 100 cm.", "3. Write: 1 m is longer."], "Frame: “Tiny is wrong because ___.”",
+        N("In this problem we explain why Nouf is wrong.", "The units are not the same: 1 m is 100 cm, and 9 cm is less than 100 cm.",
+          ["1. 1 m = 100 cm.", "2. 9 cm is less than 100 cm.", "3. Write: 1 m is longer."], "Frame: “Nouf is wrong because ___.”",
           "Show a meter stick and 9 cm.", "Writing only “No”. Response: “Tell me why.”", tell="“Use the word cm.”", tools=[{"k": "ruler", "unit": "cm", "length": 30}],
           reveals="Explains why the unit matters."),
     ],
@@ -399,7 +399,7 @@ set_nopencil(L, {
     ],
     "wedo": [
         dict(mode='tap', card='word', prompt='Point to them in order.', steps=[{'prompt': 'Point to the first one.', 'choices': ['A', 'B', 'C'], 'answer': 'C', 'card': 'word'}, {'prompt': 'Point to the second one.', 'choices': ['A', 'B', 'C'], 'answer': 'A', 'card': 'word'}, {'prompt': 'Point to the third one.', 'choices': ['A', 'B', 'C'], 'answer': 'B', 'card': 'word'}], correct_when='Points to them in order: C, A, B', tool={'k': 'unitmeasure', 'mode': 'length', 'unit': 'cubes', 'units': True, 'items': [{'name': 'A', 'len': 7, 'color': 'red'}, {'name': 'B', 'len': 10, 'color': 'blue'}, {'name': 'C', 'len': 3, 'color': 'green'}]}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. The crayon starts at 3: 9 − 3 = 6 cm. The pencil is 7 cm.', tool={'k': 'unitmeasure', 'mode': 'length', 'items': [{'name': 'pencil', 'len': 6, 'color': 'blue'}], 'unit': 'cubes', 'units': True}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Dawood right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. The crayon starts at 3: 9 − 3 = 6 cm. The pencil is 7 cm.', tool={'k': 'unitmeasure', 'mode': 'length', 'items': [{'name': 'pencil', 'len': 6, 'color': 'blue'}], 'unit': 'cubes', 'units': True}),
         dict(mode='point', prompt='Point to them in order.', correct_when='Points to them in order: 9 cm, 12 cm, 15 cm', tool={'k': 'unitmeasure', 'mode': 'length', 'items': [{'name': 'pencil', 'len': 9, 'color': 'blue'}], 'unit': 'cubes', 'units': True}),
         dict(mode='tap', card='word', prompt='Point to the longest.', choices=['9 cm', '12 cm', '2 m'], answer='2 m', correct_when='Points to or taps 2 m: 2 m', tool={'k': 'unitmeasure', 'mode': 'length', 'items': [{'name': 'pencil', 'len': 12, 'color': 'blue'}], 'unit': 'cubes', 'units': True}),
     ],

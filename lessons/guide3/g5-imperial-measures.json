@@ -121,7 +121,7 @@
   {
    "n": 14,
    "say": "Let's check 1 inch against 2.5 cm on a ruler.",
-   "ask": "Is Tiny right?",
+   "ask": "Is Luay right?",
    "look_for": {
     "right": "False: 1 inch ≈ 2.5 cm (approximately)",
     "mistake": "Says true: misses that 1 inch is only about 2.5 cm, not exactly."

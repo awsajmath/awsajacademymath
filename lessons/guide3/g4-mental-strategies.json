@@ -211,10 +211,10 @@
   {
    "n": 24,
    "say": "Let's think about what subtracting 1,000 does.",
-   "ask": "Is Tiny right?",
+   "ask": "Is Luay right?",
    "look_for": {
     "right": "No. 1,000 takes away 1 too many, so add 1 back. 5,241 − 999 = 4,242.",
-    "mistake": "Agrees with Tiny: takes away 1 more."
+    "mistake": "Agrees with Luay: takes away 1 more."
    }
   }
  ]

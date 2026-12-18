@@ -60,9 +60,9 @@ L = dict(
              notes="Partners: A counts the rows (5), B counts the squares in a row (4). Both say: '5 × 4 = 20 square units.'"),
         dict(prompt="Find the area.", svg=area(2, 8, s=36, grid=False, top="8 cm", left="2 cm"), work=SQ("square cm"), a="2 × 8 = 16 square cm",
              notes="ASK: 'How many rows? How many squares in each row?' Multiply the side lengths: 2 × 8 = 16 square cm."),
-        dict(prompt="Tiny says, “The area is 9 square units.” Circle Yes or No.", svg=area(3, 6, s=36, top="6", left="3"),
-             work=choices(["Yes", "No"]) + FR(f"Area = {BOX} square units"), a="No. Tiny added 3 + 6. 3 × 6 = 18 square units.",
-             notes="ASK: 'How did Tiny get 9?' (3 + 6.) 'Count a row: 6. How many rows? 3.' SAY: 'Area: rows × squares in each row. 3 × 6 = 18.'"),
+        dict(prompt="Bilal says, “The area is 9 square units.” Circle Yes or No.", svg=area(3, 6, s=36, top="6", left="3"),
+             work=choices(["Yes", "No"]) + FR(f"Area = {BOX} square units"), a="No. Bilal added 3 + 6. 3 × 6 = 18 square units.",
+             notes="ASK: 'How did Bilal get 9?' (3 + 6.) 'Count a row: 6. How many rows? 3.' SAY: 'Area: rows × squares in each row. 3 × 6 = 18.'"),
         dict(prompt="A rug is 4 m wide and 5 m long. Find the area.", svg=area(4, 5, s=40, grid=False, top="5 m", left="4 m"), work=SQ("square m"),
              a="4 × 5 = 20 square m",
              notes="SAY: 'A real rug: no squares drawn.' Multiply the side lengths: 4 × 5 = 20 square meters."),
@@ -106,7 +106,7 @@ L["guide"] = {
     "I Do": """<h4>Teaching route</h4><ol><li>Count 15 squares, then 3 rows of 5: the same.</li><li>Side lengths give rows and squares: 4 × 6 = 24 square cm.</li><li>No squares drawn: 3 × 7 = 21 square m.</li></ol>
 <h4>Watch for</h4><ul><li><b>Adding the sides:</b> “Area is rows × squares in each row.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A finds the rows, partner B the squares in a row; both say the multiplication.</p>
-<h4>Watch for</h4><ul><li><b>Tiny's 3 + 6 = 9:</b> “Count a row. Count the rows. Multiply.”</li><li><b>Units “m” not “square m”:</b> “Area is in squares.”</li></ul>
+<h4>Watch for</h4><ul><li><b>Bilal's 3 + 6 = 9:</b> “Count a row. Count the rows. Multiply.”</li><li><b>Units “m” not “square m”:</b> “Area is in squares.”</li></ul>
 <h4>If stuck</h4><p>Cover the rectangle with square tiles; then draw the row lines on a plain rectangle.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Square tiles, grid paper and a multiplication chart on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: area with squares, then with side lengths. Leave the missing side and ★★★ problems until multiplying is secure.</p>""",
@@ -151,8 +151,8 @@ for p, g in zip(L["wedo"], [
         point="5 rows of 4 squares: 5 × 4 counts every square.", student="“5 rows of 4 squares. 20 square units.”", ell="Partners say the stem.", tier2="Tiles.", watch="Writing 9. Response: “Multiply, do not add.”"),
     _gd(intro="We multiply the side lengths.", steps=["2 rows.", "8 in each row.", "2 × 8 = 16 square cm."], tools=[AR(2, 8)],
         point="The sides tell us 2 rows of 8 squares, even with no grid.", student="“The area is 16 square cm.”", ell="Frame: “___ × ___ = ___ square cm.”", tier2="Draw the squares.", watch="Writing 10. Response: “Multiply the sides.”"),
-    _gd(intro="Tiny says the area is 9. Is Tiny right?", steps=["Tiny added 3 + 6.", "Count: 3 rows of 6.", "3 × 6 = 18. Circle No."], tools=[AR(3, 6)],
-        point="3 + 6 counts only the sides. The inside is 3 rows of 6 squares, so 3 × 6.", student="“No. 3 × 6 = 18 square units.”", ell="Thumbs up or down, then the frame.", tier2="Count the squares to check.", watch="Agreeing with Tiny. Response: “Count them.”"),
+    _gd(intro="Bilal says the area is 9. Is Bilal right?", steps=["Bilal added 3 + 6.", "Count: 3 rows of 6.", "3 × 6 = 18. Circle No."], tools=[AR(3, 6)],
+        point="3 + 6 counts only the sides. The inside is 3 rows of 6 squares, so 3 × 6.", student="“No. 3 × 6 = 18 square units.”", ell="Thumbs up or down, then the frame.", tier2="Count the squares to check.", watch="Agreeing with Bilal. Response: “Count them.”"),
     _gd(intro="We find the area of a rug.", steps=["4 m: 4 rows.", "5 m: 5 in each row.", "4 × 5 = 20 square m."], tools=[AR(4, 5)],
         point="The rug is covered by 4 rows of 5 square meters.", student="“The rug is 20 square m.”", ell="Gesture: a flat hand sweeps the rug.", tier2="Sketch 1 m squares.", watch="Writing 18 (perimeter). Response: “Inside, not around.”"),
 ]): p["guide"] = g

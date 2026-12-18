@@ -121,10 +121,10 @@
   {
    "n": 14,
    "say": "Find the longest and shortest first.",
-   "ask": "Is Tiny right?",
+   "ask": "Is Esraa right?",
    "look_for": {
     "right": "No. 7/8 − 3/8 = 4/8.",
-    "mistake": "Agrees with Tiny: uses the wrong shortest value."
+    "mistake": "Agrees with Esraa: uses the wrong shortest value."
    }
   },
   {

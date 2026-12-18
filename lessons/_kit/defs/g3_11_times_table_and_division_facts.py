@@ -49,7 +49,7 @@ L = dict(
         dict(prompt="Complete the table.", svg=SPLIT(5, "50", "5", "?"), work=fr("11 × 5 = {B}"), a="55"),
         dict(prompt="Find 11 × 12. Split 11 into 10 + 1.", work=frs("10 × 12 = {B}" + SP + "1 × 12 = {B}", "11 × 12 = {B}"), a="120; 12; 132"),
         dict(prompt="Divide by 11.", work=frs("88 ÷ 11 = {B}", "66 ÷ 11 = {B}"), a="8; 6"),
-        dict(prompt="Tiny says: “The 11s always have 2 digits the same.” Circle True or False.", svg=mtrack([99, 110, 121], cell=110), work=TF,
+        dict(prompt="Fatima says: “The 11s always have 2 digits the same.” Circle True or False.", svg=mtrack([99, 110, 121], cell=110), work=TF,
              a="False. 110 and 121 do not repeat the digits."),
     ],
     youdo=[
@@ -88,7 +88,7 @@ L["guide"] = guide(
            "Divide by grouping into 11s.", "Test the digit pattern: where does it break?"],
     ido_watch=["<b>Forgets the extra group (11 × 7 = 70):</b> “Point to the blue column. Add it.”", "<b>Writes 11 × 7 = 711:</b> “70 + 7.”"],
     talk="Partner A says 10 × ___. Partner B adds 1 group and says 11 × ___. Swap.",
-    wedo_watch=["<b>11 × 12 = 1212:</b> “120 + 12.”", "<b>Says True for Tiny:</b> “Look at 110.”"],
+    wedo_watch=["<b>11 × 12 = 1212:</b> “120 + 12.”", "<b>Says True for Fatima:</b> “Look at 110.”"],
     stuck="Give counters in rows of 10 + 1 and a multiplication chart.",
     indep="Check every student's first ★ problem within 2 minutes. Multiplication charts on the tables.",
     skip="Protect: × 10 + × 1 (★) and dividing by 11. Leave the word problem and Explain until secure.",

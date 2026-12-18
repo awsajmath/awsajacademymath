@@ -76,7 +76,7 @@
   {
    "n": 9,
    "say": "6 cm is a slanted side, not the height.",
-   "ask": "Is Tiny right?",
+   "ask": "Is Khadija right?",
    "look_for": {
     "right": "No. 6 cm is a slanted side. The height is 4 cm: 7 × 4 ÷ 2 = 14 square cm.",
     "mistake": "Agreeing with 21 square cm."

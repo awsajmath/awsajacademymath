@@ -111,8 +111,8 @@
   },
   {
    "n": 13,
-   "say": "Let's check Tiny's sum in hundredths.",
-   "ask": "Is Tiny right?",
+   "say": "Let's check Hamad's sum in hundredths.",
+   "ask": "Is Hamad right?",
    "look_for": {
     "right": "0.55",
     "mistake": "Circles True: adds the 4 to the hundredths."

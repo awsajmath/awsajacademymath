@@ -73,7 +73,7 @@ L = dict(
         dict(stars=2, prompt="Complete the pictogram. Use the tally chart.", wide=True,
              svg=blank(["pencil", "eraser", "ruler"], ("Item", "Pictogram"), key="1 item", given=[("t", 4), ("t", 7), ("t", 6)], ghead="Tally"),
              a="pencil 4, eraser 7, ruler 6 circles"),
-        dict(stars=2, prompt="Tiny drew this pictogram. What is missing? Circle.",
+        dict(stars=2, prompt="Tamim drew this pictogram. What is missing? Circle.",
              svg=pictogram(["rice", "fish", "salad"], [6, 3, 4], sym="triangle", head=("Lunch", "Number of children"), show_key=False),
              work=choices(["a key", "a row", "a symbol"]), a="a key"),
         dict(stars=2, prompt="7 children chose football. Saad drew this. Is Saad right? Explain why.", svg=symrow(6, s=44),

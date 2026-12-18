@@ -2,7 +2,7 @@
 Sources: WRM Y1 Spring Block 3 (Place value within 50) Step 3 teaching slides, worksheet and its Guide D teaching guide.
 Counting in ones is slow and easy to lose. Make groups of ten, count the tens (10, 20, 30), then the ones left over:
 “There are 3 tens and 4 ones. There are 34 in all.” Numbers within 50; no tens and ones digits yet (next
-step). Check that every group really is ten (Omar's group of 9, Tiny's ten frames with 8 and 9). Year build yb40 (24 Nov)."""
+step). Check that every group really is ten (Omar's group of 9, Reem's ten frames with 8 and 9). Year build yb40 (24 Nov)."""
 import svg
 from defs._k_w09 import trk
 from defs._yb40 import (N, attach, finish_warm, guide, gd, fr, frs, TF, wq, Wm, nc, calc, mc, tf1, frames, frames_grid,
@@ -73,7 +73,7 @@ L = dict(
     ],
     exit=[
         dict(wide=True, prompt="Circle groups of ten. Count.", svg=_pf.tenblocks("crayon", 34, s=40, gap=18, per_row=4, zoom=1.45), work=frs(GT, TOT), a="3; 4; 34"),
-        dict(wide=True, prompt="Tiny says: “2 tens and 4 more. That is 24.” Circle True or False.", svg=frames([8, 9, 4], cell=40),
+        dict(wide=True, prompt="Reem says: “2 tens and 4 more. That is 24.” Circle True or False.", svg=frames([8, 9, 4], cell=40),
              work=TF + fr(TOT), a="False. 21 in all."),
     ],
 )
@@ -189,8 +189,8 @@ attach(L, {
     "exit": [
         N("In this problem we circle groups of ten.", "3 groups of ten and 4 more: 34.", ["Circle 3 tens.", "Count on the ones."],
           "Read the question aloud.", "Read aloud; no prompting.", "Writing 304 or 7. Note it.", reveals="3, 4, 34: groups into tens.", tools=[BU(3, 4)]),
-        N("In this problem we check Tiny's frames.", "The frames hold 8 and 9: not full, so not tens. 8, 9 and 4 is 21.",
-          ["Check each frame.", "Count all: 21."], "Read the question aloud.", "Read aloud.", "Agreeing with Tiny. Note it.",
+        N("In this problem we check Reem's frames.", "The frames hold 8 and 9: not full, so not tens. 8, 9 and 4 is 21.",
+          ["Check each frame.", "Count all: 21."], "Read the question aloud.", "Read aloud.", "Agreeing with Reem. Note it.",
           reveals="Checks a group really is ten.", tools=[{"k": "tenframe", "count": 8, "count2": 9, "frames": 2}, {"k": "counters", "n": 21}]),
     ],
 })
@@ -396,7 +396,7 @@ set_nopencil(L, {
     ],
     "exit": [
         dict(mode='hold_up', card='number', prompt='Hold up the number card for your answer.', choices=[33, 34, 35], answer=34, correct_when='Shows the 34 card: 3; 4; 34', tool={'k': 'bundles', 'tens': 3, 'ones': 4}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): False. 21 in all.', tool={'k': 'numberline', 'from': 0, 'to': 30, 'labels': 'all', 'marks': [2, 4, 24]}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Reem right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): False. 21 in all.', tool={'k': 'numberline', 'from': 0, 'to': 30, 'labels': 'all', 'marks': [2, 4, 24]}),
     ],
 })
 

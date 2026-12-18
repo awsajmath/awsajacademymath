@@ -24,7 +24,7 @@
   "276b3c9701": "A machine does / the steps *in order*. | x × 3 is [3x]. / Then add 2. / The output is [3x + 2].",
   "3a03bb34e3": "*More than* means add. / Double means × 2. | 5 more than y / is [y + 5]. / Double y is [2y].",
   "7aa9ebb71e": "I *simplify*. / Cubes with cubes, / ones with ones. | 3a, a and a / make [5a]. / So it is [5a + 2].",
-  "e0c6613a7a": "*n + 3*: 1 cube, 3 ones. / 3n: 3 cubes. | n + 3 is [not] 3n. / I circle [No].",
+  "a846a65fb9": "*n + 3*: 1 cube, 3 ones. / 3n: 3 cubes. | n + 3 is [not] 3n. / I circle [No].",
   "ef59b0a9b3": "*Perimeter* adds / all 4 sides. / Then I simplify. | a + b + a + b / = [2a] + [2b]."
  }
 }

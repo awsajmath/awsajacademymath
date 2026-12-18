@@ -582,7 +582,7 @@ P('pourfill', 'Fill and count (capacity with cups)', 33, 120, 'PK-2', 'K.MD.A.1,
   'Pour full cups (scoops, spoons) one at a time into a jug, bucket or bottle until it is full, and count the pours: "4 cups fill the jug".',
   'A container with a fill line at the top and a cup beside it. Tap Pour: the cup fills to its top line, tips into the '
   'container and a cube drops into the tally pot, so each pour is counted once; the level rises in equal steps. Half mode '
-  '(Tiny\'s mistake): the cup is poured only half full, the container is not full after that many pours, and "Is each cup '
+  '(the find-the-mistake problem): the cup is poured only half full, the container is not full after that many pours, and "Is each cup '
   'full?" is asked. Compare mode: two containers side by side filled with the same cup; the pour counts become two cube '
   'towers to compare (more cups = greater capacity). Repeat mode: "4 cups fill 1 jug, 2 jugs?" shows the jugs with their '
   'cups in equal groups. Overflow is shown if one pour too many is made.',

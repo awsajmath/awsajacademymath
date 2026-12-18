@@ -50,7 +50,7 @@ L = dict(
              a="Sunday"),
         dict(prompt="The pink days are the weekend. Circle all the weekend days.", svg=wstrip(s=84), wide=True, work=WEEKEND,
              a="Friday and Saturday"),
-        dict(prompt="Tiny says: “After Saturday, the week stops.” Circle True or False.", svg=wstrip(start=4, n=5, s=96), wide=True, work=TF,
+        dict(prompt="Badr says: “After Saturday, the week stops.” Circle True or False.", svg=wstrip(start=4, n=5, s=96), wide=True, work=TF,
              a="False. After Saturday comes Sunday again."),
         dict(prompt="How many days are in a week? Count.", svg=wstrip(s=84), wide=True, work=fr("{B} days"), a="7"),
     ],
@@ -61,7 +61,7 @@ L = dict(
         dict(stars=1, prompt="The blue days are school days. Count them.", svg=wstrip(s=84), wide=True, work=fr("{B} school days"), a="5"),
         dict(stars=2, prompt="Which day is missing? Circle it.", svg=wstrip(blanks=(5,), s=84), wide=True, work=choices(["Thursday", "Friday", "Saturday"]),
              a="Friday"),
-        dict(stars=2, prompt="Tiny says: “Tuesday comes after Wednesday.” Circle True or False.", svg=wstrip(start=1, n=4, s=110), wide=True, work=TF,
+        dict(stars=2, prompt="Khadija says: “Tuesday comes after Wednesday.” Circle True or False.", svg=wstrip(start=1, n=4, s=110), wide=True, work=TF,
              a="False. Tuesday comes before Wednesday."),
         dict(stars=2, prompt="Circle all the school days.", wide=True,
              work='<p class="choices">' + "".join(f'<span class="ch">{d}</span>' for d in ["Sunday", "Friday", "Tuesday", "Saturday", "Thursday"]) + '</p>',
@@ -137,7 +137,7 @@ attach(L, {
         N("In this problem we find the weekend.", "In Qatar the weekend is Friday and Saturday: no school.", ["Find the pink days.", "Circle Friday and Saturday."],
           "Frame: “The weekend is Friday and Saturday.”", "Color the weekend on a strip.", "Circling Sunday. Response: “Do we come to school on Sunday?”",
           tools=[TRK]),
-        N("In this problem we check Tiny.", "The week repeats: after Saturday comes Sunday again.", ["Look at the strip.", "What comes after Saturday?", "Circle False."],
+        N("In this problem we check Badr.", "The week repeats: after Saturday comes Sunday again.", ["Look at the strip.", "What comes after Saturday?", "Circle False."],
           "Frame: “False. After Saturday comes Sunday.”", "Make the strip into a loop.", "Circling True. Response: “What day is it after Saturday?”", tools=[TRK]),
         N("In this problem we count the days.", "There are 7 days in a week.", ["Touch each day.", "Count to 7."], "Frame: “There are 7 days in a week.”",
           "Count with a finger.", "Writing 5. Response: “Count the pink days too.”", tools=[TRK]),
@@ -152,7 +152,7 @@ attach(L, {
         N("In this problem we find the missing day.", "★★ After Thursday comes Friday.", ["Read the day before the gap.", "Say the next day.", "Circle Friday."],
           "Frame: “Friday comes after Thursday.”", "Sing the days and point.", "Circling Saturday. Response: “What comes after Thursday?”",
           tell="“Say the days in order.”", tools=[TRK]),
-        N("In this problem we check Tiny.", "★★ Tuesday comes before Wednesday, not after.", ["Find both days.", "Which is first?", "Circle False."],
+        N("In this problem we check Khadija.", "★★ Tuesday comes before Wednesday, not after.", ["Find both days.", "Which is first?", "Circle False."],
           "Frame: “False. Tuesday comes before Wednesday.”", "Point on the strip.", "Circling True. Response: “Which day is first on the strip?”",
           tell="“Look at the strip.”", tools=[TRK]),
         N("In this problem we find all the school days.", "★★ Sunday, Tuesday and Thursday are school days. Friday and Saturday are the weekend.",
@@ -240,7 +240,7 @@ y7 = _S(["Lay the 7 day cards. Put a counter on Monday (tomorrow).", "Today is 1
         ["Write “tomorrow” under Monday on the strip.", "Draw an arrow back 1 day: Sunday is today."], "“Today comes just before tomorrow. 1 day before Monday is Sunday.”", [CAL("Sunday", "Monday")])
 for p, s in zip(L["youdo"], [step("Sunday", 1, "the day after"), step("Thursday", -1, "the day before"), SCH, missing("Friday"),
                             _S(["Lay day cards: Monday, Tuesday, Wednesday, Thursday.", "Point: Tuesday comes first, then Wednesday."],
-                               ["On the strip, draw an arrow from Tuesday to Wednesday."], "“Tuesday is before Wednesday, so Tiny is not right.”", [CAL("Tuesday", "Wednesday")]),
+                               ["On the strip, draw an arrow from Tuesday to Wednesday."], "“Tuesday is before Wednesday, so Khadija is not right.”", [CAL("Tuesday", "Wednesday")]),
                             SCH, y7, step("Saturday", 1, "tomorrow")]): _set(p, support=s, tools=s["tools"])
 _set(L["youdo"][7], tools=[CAL("Saturday", 8)]); L["youdo"][7]["guide"].kw["support"]["tools"] = [CAL("Saturday", 8)]; _set(L["youdo"][7])
 for p, s in zip(L["exit"], [step("Monday", 1, "tomorrow"), WK]): _set(p, support=s, tools=s["tools"])
@@ -370,7 +370,7 @@ set_nopencil(L, {
     "wedo": [
         dict(mode='point', prompt='Point to yesterday.', correct_when='Points to Sunday', tool={'k': 'calendar', 'month': 'November', 'start': 'Sunday', 'days': 30, 'highlight': [2, 1], 'weekStart': 'Sunday', 'label': 'Calendar: Monday, Sunday'}),
         dict(mode='tap', card='word', prompt='Point to all the weekend days.', choices=['Sunday', 'Friday', 'Monday', 'Saturday'], answers=['Friday', 'Saturday'], correct_when='Points to Friday and Saturday', tool={'k': 'calendar', 'month': 'November', 'start': 'Sunday', 'days': 30, 'highlight': [6, 7], 'weekStart': 'Sunday', 'label': 'Calendar: weekend'}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): False. After Saturday comes Sunday again.', tool={'k': 'calendar', 'month': 'November', 'start': 'Sunday', 'days': 30, 'highlight': [7, 8], 'weekStart': 'Sunday', 'label': 'Calendar: Saturday, Sunday'}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Badr right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): False. After Saturday comes Sunday again.', tool={'k': 'calendar', 'month': 'November', 'start': 'Sunday', 'days': 30, 'highlight': [7, 8], 'weekStart': 'Sunday', 'label': 'Calendar: Saturday, Sunday'}),
         dict(mode='hold_up', card='fingers', prompt='Show how many days with your fingers or a card.', choices=[6, 7, 8], answer=7, correct_when='Shows 7 (fingers or the 7 card): 7', tool={'k': 'calendar', 'month': 'November', 'start': 'Sunday', 'days': 30, 'highlight': [1, 2, 3, 4, 5, 6, 7], 'weekStart': 'Sunday', 'label': 'Calendar: 1 week'}),
     ],
     "youdo": [
@@ -378,7 +378,7 @@ set_nopencil(L, {
         dict(mode='point', prompt='Point to the day before Thursday.', correct_when='Points to Wednesday', tool={'k': 'calendar', 'month': 'November', 'start': 'Sunday', 'days': 30, 'highlight': [5, 4], 'weekStart': 'Sunday', 'label': 'Calendar: Thursday, Wednesday'}),
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[4, 5, 6], answer=5, correct_when='Shows 5 (fingers or the 5 card): 5', tool={'k': 'calendar', 'month': 'November', 'start': 'Sunday', 'days': 30, 'highlight': [1, 2, 3, 4, 5], 'weekStart': 'Sunday', 'label': 'Calendar: school days'}),
         dict(mode='point', prompt='Point to the day that is missing.', correct_when='Points to Friday', tool={'k': 'calendar', 'month': 'November', 'start': 'Sunday', 'days': 30, 'highlight': [6], 'weekStart': 'Sunday', 'label': 'Calendar: Friday'}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): False. Tuesday comes before Wednesday.', tool={'k': 'calendar', 'month': 'November', 'start': 'Sunday', 'days': 30, 'highlight': [3, 4], 'weekStart': 'Sunday', 'label': 'Calendar: Tuesday, Wednesday'}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Khadija right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): False. Tuesday comes before Wednesday.', tool={'k': 'calendar', 'month': 'November', 'start': 'Sunday', 'days': 30, 'highlight': [3, 4], 'weekStart': 'Sunday', 'label': 'Calendar: Tuesday, Wednesday'}),
         dict(mode='tap', card='word', prompt='Point to all the school days.', choices=['Sunday', 'Friday', 'Tuesday', 'Saturday', 'Thursday'], answers=['Sunday', 'Tuesday', 'Thursday'], correct_when='Points to Sunday, Tuesday, Thursday', tool={'k': 'calendar', 'month': 'November', 'start': 'Sunday', 'days': 30, 'highlight': [1, 2, 3, 4, 5], 'weekStart': 'Sunday', 'label': 'Calendar: school days'}),
         dict(mode='point', prompt='Point to today.', correct_when='Points to Sunday', tool={'k': 'calendar', 'month': 'November', 'start': 'Sunday', 'days': 30, 'highlight': [1, 2], 'weekStart': 'Sunday', 'label': 'Calendar: Sunday, Monday'}),
         dict(mode='point', prompt='Point to tomorrow.', correct_when='Points to Sunday (the week starts again)', tool={'k': 'calendar', 'month': 'November', 'start': 'Sunday', 'days': 30, 'highlight': [7, 8], 'weekStart': 'Sunday', 'label': 'Calendar: Saturday, Sunday'}),

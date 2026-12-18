@@ -210,8 +210,8 @@
   },
   {
    "n": 24,
-   "say": "Let's check Tiny's answer, digit by digit.",
-   "ask": "Is Tiny right?",
+   "say": "Let's check Dhiyab's answer, digit by digit.",
+   "ask": "Is Dhiyab right?",
    "look_for": {
     "right": "No. Every digit moves 2 places right, the 0s too: 3 thousands → 3 tens, 6 ones → 6 hundredths. 30.06.",
     "mistake": "Agreeing with 3.6 and dropping the zeros."
