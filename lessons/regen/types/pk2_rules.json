@@ -1,0 +1,541 @@
+{
+ "note": "regen-80 round 3 (18 Dec): more PK to G3 picture problems (types/pk2.js). nparam: the lesson's number goes into params.d.",
+ "rules": [
+  {
+   "type": "pk_plates",
+   "match": "^Find 2 plates that make (\\d+)\\. \\|$",
+   "grades": "PK",
+   "params": {
+    "q": "find"
+   },
+   "number": "make (\\d+)",
+   "nparam": "d"
+  },
+  {
+   "type": "pk_plates",
+   "match": "^Circle 2 plates that make (\\d+)\\. \\|$",
+   "grades": "PK",
+   "params": {
+    "q": "circle"
+   },
+   "number": "make (\\d+)",
+   "nparam": "d"
+  },
+  {
+   "type": "pk_plates",
+   "match": "^\\| Find 2 plates that make (\\d+)\\. Circle them\\.(?: \\[PIC\\])*$",
+   "grades": "PK",
+   "params": {
+    "q": "findc"
+   },
+   "number": "make (\\d+)",
+   "nparam": "d"
+  },
+  {
+   "type": "pk_side",
+   "match": "^Where does \\d+ go\\? Circle\\. \\| left of \\d+ right of \\d+$",
+   "grades": "K",
+   "params": {
+    "ask": "where"
+   },
+   "note": "43 vs 45 on a 40 to 50 line: Same is a decade line, 2 to 4 from halfway",
+   "nparam": "x"
+  },
+  {
+   "type": "pk_side",
+   "match": "^\\| Is \\d+ to the left or right of \\d+\\? (?:\\[PIC\\] )*left right$",
+   "grades": "K",
+   "params": {
+    "ask": "lr"
+   },
+   "nparam": "x"
+  },
+  {
+   "type": "pk_side",
+   "match": "^Halfway is 500\\. Circle left or right\\. \\| \\d+ is to the left / right \\d+ is to the left / right$",
+   "grades": "G2",
+   "params": {
+    "ask": "rows"
+   },
+   "nparam": "x"
+  },
+  {
+   "type": "pk_side",
+   "match": "^On a 0 to 100 line, is \\d+ before or after the middle\\? \\| before after$",
+   "grades": "K",
+   "params": {
+    "ask": "ba"
+   },
+   "nparam": "x"
+  },
+  {
+   "type": "pk_counton",
+   "match": "^Start at (\\d+)\\. Count on \\d+\\. Where do you end\\? \\| I end at \\.$",
+   "grades": "K",
+   "params": {
+    "q": "end"
+   },
+   "number": "Start at (\\d+)",
+   "nparam": "d"
+  },
+  {
+   "type": "pk_counton",
+   "match": "^Start at (\\d+)\\. Count on \\d+\\. Write where you land\\. \\| I land on \\.$",
+   "grades": "G1",
+   "params": {
+    "q": "land"
+   },
+   "number": "Start at (\\d+)",
+   "nparam": "d"
+  },
+  {
+   "type": "pk_counton",
+   "match": "^Start at (\\d+)\\. Count on \\d+\\. Circle where you land\\. \\| [\\d ]+$",
+   "grades": "G1",
+   "params": {
+    "q": "circle"
+   },
+   "number": "Start at (\\d+)",
+   "nparam": "d"
+  },
+  {
+   "type": "pk_groups",
+   "match": "^Count the groups of ten\\. Count the ones\\. \\| tens and ones in all$",
+   "grades": "K",
+   "params": {
+    "ask": "tensall"
+   },
+   "number": "(\\d+)$",
+   "nparam": "d"
+  },
+  {
+   "type": "pk_groups",
+   "match": "^Circle groups of ten\\. Count\\. \\| in all$",
+   "grades": "K",
+   "params": {
+    "q": "circle"
+   },
+   "number": "(\\d+)$",
+   "nparam": "d"
+  },
+  {
+   "type": "pk_groups",
+   "match": "^Each pack has 10 pencils\\. Count the pencils\\. \\| in all$",
+   "grades": "K",
+   "params": {
+    "q": "pack",
+    "obj": "pencils"
+   },
+   "number": "(\\d+)$",
+   "nparam": "d"
+  },
+  {
+   "type": "pk_groups",
+   "match": "^Each rod is 10 cubes\\. Count the cubes\\. \\| in all$",
+   "grades": "K",
+   "params": {
+    "q": "rod"
+   },
+   "number": "(\\d+)$",
+   "nparam": "d"
+  },
+  {
+   "type": "pk_groups",
+   "match": "^Count the counters\\. \\| in all$",
+   "grades": "K",
+   "params": {
+    "q": "counters"
+   },
+   "number": "(\\d+)$",
+   "nparam": "d"
+  },
+  {
+   "type": "pk_groups",
+   "match": "^Count the groups of ten\\. \\| tens$",
+   "grades": "K",
+   "params": {
+    "ask": "tens"
+   },
+   "number": "(\\d+)$",
+   "nparam": "d"
+  },
+  {
+   "type": "pk_groups",
+   "match": "^Count the groups of ten\\. Write the total\\. \\| in all$",
+   "grades": "K",
+   "params": {
+    "q": "total"
+   },
+   "number": "(\\d+)$",
+   "nparam": "d"
+  },
+  {
+   "type": "pk_groups",
+   "match": "^Count the (?:stars|straws)\\. \\| groups of 10 in all$",
+   "grades": "G1",
+   "params": {
+    "ask": "gall",
+    "obj": [
+     "Count the (\\w+)",
+     1,
+     "str"
+    ]
+   },
+   "number": "(\\d+)\\.$",
+   "nparam": "d",
+   "note": "straws are drawn as pencils (no straw picture)"
+  },
+  {
+   "type": "pk_groups",
+   "match": "^Circle groups of 10\\. Count\\. \\| groups of 10 in all$",
+   "grades": "G1",
+   "params": {
+    "ask": "gall",
+    "q": "circle"
+   },
+   "number": "(\\d+)\\.$",
+   "nparam": "d"
+  },
+  {
+   "type": "pk_groups",
+   "match": "^Each bag has 10 dates\\. How many dates are there\\? \\| dates$",
+   "grades": "K",
+   "params": {
+    "ask": "bags",
+    "obj": "dates"
+   },
+   "number": "\\| ([\\d,]+) \\w+$",
+   "nparam": "d"
+  },
+  {
+   "type": "pk_groups",
+   "match": "^Each bag has 10 candies\\. How many candies\\? \\| There are candies\\.$",
+   "grades": "K",
+   "params": {
+    "ask": "bags",
+    "obj": "candies",
+    "q": "there"
+   },
+   "number": "\\| ([\\d,]+) \\w+$",
+   "nparam": "d"
+  },
+  {
+   "type": "pk_groups",
+   "match": "^Each pack has 50 cards\\. How many cards\\? \\| cards$",
+   "grades": "G2",
+   "params": {
+    "ask": "bags",
+    "size": 50,
+    "obj": "cards",
+    "bag": "pack"
+   },
+   "number": "\\| ([\\d,]+) \\w+$",
+   "nparam": "d"
+  },
+  {
+   "type": "pk_groups",
+   "match": "^There are 100 (?:pencils|balloons) in each (?:box|bag)\\. How many \\w+\\? \\| \\w+$",
+   "grades": "G2",
+   "params": {
+    "ask": "bags",
+    "size": 100,
+    "q": "each",
+    "obj": [
+     "There are 100 (\\w+)",
+     1,
+     "str"
+    ],
+    "bag": [
+     "in each (\\w+)",
+     1,
+     "str"
+    ]
+   },
+   "number": "\\| ([\\d,]+) \\w+$",
+   "nparam": "d"
+  },
+  {
+   "type": "pk_groups",
+   "match": "^Count the (?:counters|rods) in (?:2|3|5|10)s\\. \\| \\[PIC\\]$",
+   "grades": "G1",
+   "params": {
+    "ask": "skip",
+    "size": [
+     "in (\\d+)s",
+     1,
+     "int"
+    ]
+   },
+   "number": "(\\d+)$",
+   "nparam": "d"
+  },
+  {
+   "type": "pk_groups",
+   "match": "^Count the cubes in (?:2|3|5)s\\. \\| \\[PIC\\]$",
+   "grades": "G1",
+   "params": {
+    "ask": "skip",
+    "obj": "cubes",
+    "size": [
+     "in (\\d+)s",
+     1,
+     "int"
+    ]
+   },
+   "number": "(\\d+)$",
+   "nparam": "d"
+  },
+  {
+   "type": "pk_groups",
+   "match": "^Count in (?:2|3|5)s\\. \\| \\[PIC\\]$",
+   "grades": "G1",
+   "params": {
+    "ask": "skip",
+    "size": [
+     "in (\\d+)s",
+     1,
+     "int"
+    ]
+   },
+   "number": "(\\d+)$",
+   "nparam": "d",
+   "note": "the counters on plates; the lesson says Count in 2s."
+  },
+  {
+   "type": "pk_groups",
+   "match": "^Count the cubes in (?:2|3|5)s\\. \\|$",
+   "grades": "G1",
+   "params": {
+    "ask": "skip",
+    "obj": "cubes",
+    "q": "total",
+    "size": [
+     "in (\\d+)s",
+     1,
+     "int"
+    ]
+   },
+   "number": "(\\d+)$",
+   "nparam": "d"
+  },
+  {
+   "type": "pk_groups",
+   "match": "^Who made the greater number\\? Circle the name\\. \\| (?:[A-Z][a-z]+:? ?(?:\\d+\\. )?){2}[A-Z][a-z]+ [A-Z][a-z]+$|^Who made the greater number\\? Circle the name\\. \\| [A-Z][a-z]+ [A-Z][a-z]+$",
+   "grades": "K",
+   "params": {
+    "ask": "who",
+    "q": "greater"
+   },
+   "nparam": "x"
+  },
+  {
+   "type": "pk_groups",
+   "match": "^[A-Z]\\w+ and [A-Z]\\w+ have \\w+\\. (?:Each bag has 10 \\w+\\. )?Who has (?:more|fewer)(?: \\w+)?\\? Circle the name\\.",
+   "grades": "G1",
+   "params": {
+    "ask": "who",
+    "q": [
+     "Who has (more|fewer)",
+     1,
+     "str"
+    ],
+    "obj": [
+     "have (\\w+)\\.",
+     1,
+     "str"
+    ]
+   },
+   "nparam": "x"
+  },
+  {
+   "type": "pk_sort",
+   "match": "^Circle all the big buttons\\. \\|$",
+   "grades": "PK",
+   "params": {
+    "attr": "size",
+    "val": "big"
+   },
+   "nparam": "x"
+  },
+  {
+   "type": "pk_sort",
+   "match": "^Circle all the round buttons\\. \\|$",
+   "grades": "PK",
+   "params": {
+    "attr": "shape",
+    "val": "round"
+   },
+   "nparam": "x"
+  },
+  {
+   "type": "pk_sort",
+   "match": "^Circle all the red buttons\\. \\|$",
+   "grades": "PK",
+   "params": {
+    "attr": "color",
+    "val": "red"
+   },
+   "nparam": "x"
+  },
+  {
+   "type": "pk_sort",
+   "match": "^Circle all the buttons with (\\d) holes\\. \\|$",
+   "grades": "PK",
+   "params": {
+    "attr": "holes",
+    "val": [
+     "with (\\d) holes",
+     1,
+     "str"
+    ]
+   },
+   "nparam": "x"
+  },
+  {
+   "type": "pk_sort",
+   "match": "^Circle the odd one out\\. \\|$",
+   "grades": "PK",
+   "params": {
+    "ask": "odd"
+   },
+   "nparam": "x"
+  },
+  {
+   "type": "pk_sort",
+   "match": "^Circle the one that does not belong\\. \\|$",
+   "grades": "PK",
+   "params": {
+    "ask": "odd",
+    "q": "not"
+   },
+   "nparam": "x"
+  },
+  {
+   "type": "pk_sort",
+   "match": "^My rule is: all red\\. Circle the one that does not belong\\. \\|$",
+   "grades": "PK",
+   "params": {
+    "ask": "rule",
+    "val": "red"
+   },
+   "nparam": "x"
+  },
+  {
+   "type": "pk_sort",
+   "match": "^My rule is: all round\\. Circle the one that belongs\\. \\|$",
+   "grades": "PK",
+   "params": {
+    "ask": "rule",
+    "attr": "shape",
+    "val": "round",
+    "q": "in"
+   },
+   "nparam": "x"
+  },
+  {
+   "type": "pk_sort",
+   "match": "^Circle the rule\\. \\|$",
+   "grades": "K",
+   "params": {
+    "ask": "hoops",
+    "attr": [
+     "\\| (color|shape|holes|size) \\(",
+     1,
+     "str",
+     "answer"
+    ]
+   },
+   "answer": "^(color|shape|holes|size)\\b",
+   "nparam": "x"
+  },
+  {
+   "type": "pk_sort",
+   "match": "^How have the buttons been sorted\\? \\|$",
+   "grades": "PK",
+   "params": {
+    "ask": "hoops",
+    "q": "how",
+    "attr": [
+     "\\| by (color|shape|holes|size)\\b",
+     1,
+     "str",
+     "answer"
+    ]
+   },
+   "answer": "^by (color|shape|holes|size)\\b",
+   "nparam": "x"
+  },
+  {
+   "type": "pk_sort",
+   "match": "^Count only the (?:red|yellow) (?:cubes|counters)\\. \\| (?:There are (?:red|yellow) cubes\\.|yellow)$",
+   "grades": "K",
+   "params": {
+    "ask": "count",
+    "val": [
+     "only the (red|yellow)",
+     1,
+     "str"
+    ],
+    "obj": [
+     "(cubes|counters)\\.",
+     1,
+     "str"
+    ]
+   },
+   "number": "\\| (\\d+)$",
+   "nparam": "d"
+  },
+  {
+   "type": "pk_drawpv",
+   "match": "^Draw base 10 to show (\\d+)\\. \\|$",
+   "grades": "G1 G2 G3",
+   "params": {
+    "how": "base10"
+   },
+   "number": "show (\\d+)",
+   "nparam": "d"
+  },
+  {
+   "type": "pk_drawpv",
+   "match": "^Draw counters to show (\\d{3})\\. \\|$",
+   "grades": "G2 G3",
+   "params": {
+    "how": "counters"
+   },
+   "number": "show (\\d+)",
+   "nparam": "d"
+  },
+  {
+   "type": "pk_drawpv",
+   "match": "^Draw (\\d+) with lines and dots\\. \\| tens and ones$",
+   "grades": "G2",
+   "params": {
+    "how": "lines",
+    "box": 1
+   },
+   "number": "Draw (\\d+)",
+   "nparam": "d"
+  },
+  {
+   "type": "pk_drawpv",
+   "match": "^Draw tens and ones to show (\\d+)\\. \\| tens and ones$",
+   "grades": "K",
+   "params": {
+    "how": "tens",
+    "box": 1
+   },
+   "number": "show (\\d+)",
+   "nparam": "d"
+  },
+  {
+   "type": "pk_drawpv",
+   "match": "^Draw tens and ones to show (\\d+)\\. \\|$",
+   "grades": "G1",
+   "params": {
+    "how": "tens"
+   },
+   "number": "show (\\d+)",
+   "nparam": "d"
+  }
+ ]
+}
