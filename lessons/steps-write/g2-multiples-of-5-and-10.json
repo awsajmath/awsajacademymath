@@ -128,5 +128,23 @@
    "It is 40 dirhams."
   ],
   "answer": "The total is 40 dirhams."
+ },
+ "exit-1": {
+  "goal": "We decide: which of 45, 52, 70, 63 are multiples of 5?",
+  "steps": [
+   "Count in 5s: 5, 10, 15 ... 45, 50, 55 ... 70.",
+   "45 is in the count. Yes.",
+   "52 is between 50 and 55. No.",
+   "63 is between 60 and 65. No.",
+   "70 is in the count. Yes.",
+   "So circle 45 and 70."
+  ],
+  "why": "Multiples of 5 end in 5 or 0. 45 ends in 5 and 70 ends in 0.",
+  "say": [
+   "Count in 5s.",
+   "They end in 5 or 0.",
+   "Circle 45 and 70."
+  ],
+  "answer": "45 and 70 are multiples of 5."
  }
 }

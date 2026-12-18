@@ -119,9 +119,9 @@
   "steps": [
    "A factor pair multiplies to make 18.",
    "10 + 8 = 18, but 10 × 8 = 80.",
-   "10 and 8 are not a factor pair of 18. False.",
+   "10 and 8 are not a factor pair of 18.",
    "A real pair: 18 = 9 × 2.",
-   "18 × 7 is 9 × 2 × 7, and 9 × 14 = 126.",
+   "18 × 7 is 9 × 2 × 7. That is 9 × 14.",
    "So circle False. 18 = 9 × 2, and 18 × 7 = 126."
   ],
   "why": "10 × 8 × 7 = 560, not 18 × 7. 9 × 2 × 7 = 126 is right.",
@@ -147,7 +147,7 @@
    "Same answer.",
    "2 × 6 × 4 = 48."
   ],
-  "answer": "b) 48"
+  "answer": "b) 48 is 2 × 6 × 4."
  },
  "youdo-0": {
   "goal": "We find: 7 × 9, using 9 = 3 × 3.",

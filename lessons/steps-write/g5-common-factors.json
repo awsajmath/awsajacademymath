@@ -42,7 +42,7 @@
   "why": "Only 1 × 11 makes 11. Every other number leaves a remainder.",
   "say": [
    "Go in order from 1.",
-   "Stop when the pairs repeat.",
+   "No other number works.",
    "11 has 2 factors."
   ],
   "answer": "The factors of 11 are 1 and 11."
@@ -279,7 +279,7 @@
   "steps": [
    "A common factor divides both numbers.",
    "32 ÷ 4: count in 4s to 32. That is 8 jumps.",
-   "44 ÷ 4: 40 ÷ 4 = 10, and 4 more is 1 more jump.",
+   "44 ÷ 4: count on in 4s to 44. That is 11 jumps.",
    "So yes. 32 ÷ 4 = 8 and 44 ÷ 4 = 11."
   ],
   "why": "4 divides 32 and 44 with no remainder.",

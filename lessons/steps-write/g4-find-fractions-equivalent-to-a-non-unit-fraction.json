@@ -1,0 +1,19 @@
+{
+ "warm-3": {
+  "goal": "We decide: which of 8, 12, 16 is a common multiple of 3 and 4?",
+  "steps": [
+   "Count in 3s: 3, 6, 9, 12, 15.",
+   "Count in 4s: 4, 8, 12, 16.",
+   "8 and 16 are only in the 4s.",
+   "So circle 12. It is in both counts."
+  ],
+  "why": "12 = 3 × 4, so it is a multiple of 3 and of 4.",
+  "say": [
+   "A common multiple is in both.",
+   "3, 6, 9, 12.",
+   "4, 8, 12.",
+   "Circle 12."
+  ],
+  "answer": "12 is a common multiple of 3 and 4."
+ }
+}

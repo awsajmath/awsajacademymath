@@ -25,7 +25,7 @@
   "why": "Only 1 × 17 makes 17. Every other number leaves a remainder.",
   "say": [
    "Go in order from 1.",
-   "Stop when the pairs repeat.",
+   "No other number works.",
    "17 has 2 factors."
   ],
   "answer": "The factors of 17 are 1 and 17."
@@ -318,7 +318,8 @@
    "2 is the only even prime.",
    "I circle 2."
   ],
-  "answer": "2 is the only even prime number."
+  "answer": "2 is the only even prime number.",
+  "note": "The card's choice list runs together in the lesson text (2410). The numbers 2, 4, 10 are read from the guide and key."
  },
  "warm-3": {
   "goal": "We find: 1 kg = ? g.",

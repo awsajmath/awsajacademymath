@@ -21,7 +21,7 @@
    "Build 1 row of 3: 3 × 1 = 3.",
    "Build 2 rows of 3: 3 × 2 = 6.",
    "Build 3 rows of 3: 3 × 3 = 9.",
-   "So the first 3 multiples are 3, 6 and 9. 6 is a multiple because 3 × 2 = 6."
+   "So the multiples are 3, 6 and 9, and 3 × 2 = 6."
   ],
   "why": "Each multiple of 3 is 3 × a whole number: 3 × 1, 3 × 2, 3 × 3.",
   "say": [
@@ -89,7 +89,7 @@
    "Keep jumping: 4, 6, 8, 10, 12.",
    "Then 14, 16, 18, 20.",
    "Stop at 20.",
-   "So the multiples of 2 up to 20 are 2, 4, 6, 8, 10, 12, 14, 16, 18 and 20."
+   "So the multiples are 2, 4, 6, 8, 10, 12, 14, 16, 18 and 20."
   ],
   "why": "Each multiple is 1 more group of 2: 2 × 1, 2 × 2, 2 × 3 ...",
   "say": [
@@ -147,7 +147,8 @@
    "end in 0 or 5.",
    "25, 40, 70 and 85."
   ],
-  "answer": "25, 40, 70 and 85 are multiples of 5."
+  "answer": "25, 40, 70 and 85 are multiples of 5.",
+  "note": "The card's choice list runs together in the lesson text (122540537085). The numbers 12, 25, 40, 53, 70, 85 are read from the guide and key."
  },
  "youdo-6": {
   "goal": "We find: all the multiples of 15 between 100 and 160.",
@@ -265,7 +266,8 @@
    "is whole groups of 8.",
    "6 is not a multiple of 8."
   ],
-  "answer": "6 is not a multiple of 8."
+  "answer": "6 is not a multiple of 8.",
+  "note": "The card's choice list runs together in the lesson text (856616). The numbers 8, 56, 6, 16 are read from the guide and key."
  },
  "youdo-7": {
   "goal": "We decide: could Rosie and Jack think of the same number?",

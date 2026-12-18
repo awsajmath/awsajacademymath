@@ -55,12 +55,12 @@
    "Try 3: 3 × 8 = 24.",
    "Try 4: 4 × 6 = 24.",
    "5 does not work. 6 is in a pair already. Stop.",
-   "So the pairs are 1 × 24, 2 × 12, 3 × 8 and 4 × 6."
+   "So the factors of 24 are 1, 2, 3, 4, 6, 8, 12 and 24."
   ],
-  "why": "1 × 24, 2 × 12, 3 × 8 and 4 × 6 each make 24. Every other number leaves a remainder.",
+  "why": "The pairs are 1 × 24, 2 × 12, 3 × 8 and 4 × 6. Each number in a pair is a factor.",
   "say": [
    "Go in order from 1.",
-   "Stop when the pairs repeat.",
+   "Stop when the pairs meet.",
    "24 has 8 factors."
   ],
   "answer": "The pairs are 2 × 12, 3 × 8 and 4 × 6. The factors are 1, 2, 3, 4, 6, 8, 12, 24."
@@ -248,7 +248,8 @@
    "Try each number with 30.",
    "Circle 5, 15, 3, 30 and 2."
   ],
-  "answer": "5, 15, 3, 30 and 2 are factors of 30."
+  "answer": "5, 15, 3, 30 and 2 are factors of 30.",
+  "note": "The card's choice list runs together in the lesson text (51525330421260). The numbers 5, 15, 25, 3, 30, 4, 2, 12, 60 are read from the guide and key."
  },
  "youdo-4": {
   "goal": "We decide: is Amir right that 11 has no factors?",
@@ -281,7 +282,8 @@
    "64 has 7 factors.",
    "48 has 10. 48 has more."
   ],
-  "answer": "64 has 7 factors and 48 has 10 factors, so 48 has more."
+  "answer": "64 has 7 factors and 48 has 10 factors, so 48 has more.",
+  "note": "The card's choice list runs together in the lesson text (6448). The numbers 64 and 48 are read from the guide and key."
  },
  "youdo-7": {
   "goal": "We find: Eva's number between 20 and 25 with only two factors.",
@@ -289,7 +291,8 @@
    "Only 2 factors means 1 and itself.",
    "21 = 3 × 7. More factors.",
    "22 = 2 × 11. More factors.",
-   "23: only 1 × 23. 24 = 2 × 12. More factors.",
+   "24 = 2 × 12. More factors.",
+   "23: only 1 × 23.",
    "So Eva's number is 23."
   ],
   "why": "23 has only 2 factors: 1 and 23.",

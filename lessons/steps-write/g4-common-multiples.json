@@ -196,7 +196,8 @@
    "in both times tables.",
    "Circle 10, 20 and 30."
   ],
-  "answer": "10, 20 and 30 are common multiples of 5 and 10."
+  "answer": "10, 20 and 30 are common multiples of 5 and 10.",
+  "note": "The card's choice list runs together in the lesson text (51015202530). The numbers 5, 10, 15, 20, 25, 30 are read from the guide and key."
  },
  "youdo-3": {
   "goal": "We find: the first three common multiples of 2 and 7.",
@@ -334,14 +335,14 @@
  "youdo-7": {
   "goal": "We find: a common multiple of 5 and 9 between 60 and 100.",
   "steps": [
-   "Count in 9s from 63: 63, 72, 81, 90, 99.",
+   "9 × 7 = 63. Count on in 9s: 72, 81, 90, 99.",
    "Multiples of 5 end in 0 or 5.",
    "Look for one that ends in 0 or 5.",
    "So the common multiple is 90."
   ],
   "why": "90 = 9 × 10 = 5 × 18, and it is between 60 and 100.",
   "say": [
-   "I count in 9s from 63.",
+   "Start at 9 × 7 = 63.",
    "Multiples of 5 end in 0, 5.",
    "The answer is 90."
   ],

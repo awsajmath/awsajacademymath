@@ -281,7 +281,8 @@
    "18, 36 and 54.",
    "27 and 45 are 9s only."
   ],
-  "answer": "18, 36 and 54 are common multiples of 6 and 9."
+  "answer": "18, 36 and 54 are common multiples of 6 and 9.",
+  "note": "The card's choice list runs together in the lesson text (1827364554). The numbers 18, 27, 36, 45, 54 are read from the guide and key."
  },
  "youdo-7": {
   "goal": "We find: the smallest number of hot dogs and buns to have the same number.",
@@ -298,6 +299,6 @@
    "It is 40.",
    "4 hot dog packs, 5 bun packs."
   ],
-  "answer": "40: 4 packs of hot dogs and 5 packs of buns."
+  "answer": "The same number is 40: 4 packs of hot dogs and 5 packs of buns."
  }
 }

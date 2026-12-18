@@ -16,5 +16,22 @@
    "12, 15, 18, 21, 24."
   ],
   "answer": "The missing numbers are 15, 21 and 24."
+ },
+ "exit-1": {
+  "goal": "We decide: is 27 a multiple of 3?",
+  "steps": [
+   "Count in 3s: 3, 6, 9, 12, 15, 18, 21, 24, 27.",
+   "We land on 27. None is left over.",
+   "Count the jumps of 3.",
+   "So yes, 27 is a multiple of 3. 27 = 9 × 3."
+  ],
+  "why": "27 is 9 equal groups of 3, none left over.",
+  "say": [
+   "Count in 3s to 27.",
+   "9 groups of 3.",
+   "27 = 9 × 3."
+  ],
+  "answer": "Yes, 27 is a multiple of 3, because 27 = 9 × 3.",
+  "note": "Empty Exit key; the answer (Yes, 9) is from the guide."
  }
 }

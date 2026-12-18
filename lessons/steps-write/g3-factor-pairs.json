@@ -135,11 +135,11 @@
  "youdo-1": {
   "goal": "We decide: which of 1, 2, 3, 4, 5, 8 are factors of 8?",
   "steps": [
-   "1: 1 × 8 = 8. Yes.",
+   "1 and 8: 1 × 8 = 8. Yes.",
    "2: 2 × 4 = 8. Yes.",
+   "3: 8 ÷ 3 leaves a remainder. No.",
    "4: 4 × 2 = 8. Yes.",
-   "8: 8 × 1 = 8. Yes.",
-   "3 and 5 leave a remainder. No.",
+   "5: 8 ÷ 5 leaves a remainder. No.",
    "So circle 1, 2, 4 and 8."
   ],
   "why": "1 × 8 = 8, 2 × 4 = 8, 4 × 2 = 8 and 8 × 1 = 8. The others leave a remainder.",
@@ -148,7 +148,8 @@
    "Try each number with 8.",
    "Circle 1, 2, 4 and 8."
   ],
-  "answer": "1, 2, 4 and 8 are factors of 8."
+  "answer": "1, 2, 4 and 8 are factors of 8.",
+  "note": "The card's choice list runs together in the lesson text (123458). The numbers 1, 2, 3, 4, 5, 8 are read from the guide and key."
  },
  "youdo-2": {
   "goal": "We find: the missing number in 3 × ☐ = 18.",
