@@ -191,6 +191,21 @@ def size_class(t, text):
         d = abs(k2 - k)
         c = 0 if gg <= 10 and k <= 10 and d == 1 and gg in (2, 5, 10) else 1 if gg <= 10 and k <= 10 and d == 1 else 2 if gg <= 12 else 3 if k <= 9 else 4
         return {"k": c}
+    if t == "multdiv_story":
+        # the tier field k (f25, fact, 2d1d, 3d1d, 2d2d) from the story's own two numbers: the size key cannot tell
+        # 28 buses of 52 from 49 baskets of 5, or 215 shared by 14 from 554 by 7
+        story = re.split(r" \|(?: |$)", text)[0]
+        ns = [int(x.replace(",", "")) for x in re.findall(r"\d[\d,]*", re.sub(r"\b1 (?=\w+ (?:holds|seats|takes|has)\b)", "", story))]
+        if len(ns) != 2 or min(ns) < 2:
+            return {}
+        div = not re.search(r"in all\?$|altogether\?$|can go\?$|are in \d+ \w+\?$|do \d+ \w+ have\?$|has \d+ (\w+)\. How many \1 are there\?$", story)
+        b = min(ns)
+        q = max(ns) // b if div else max(ns)
+        if b >= 13:
+            return {"k": "2d2d"}
+        if q <= 10 and b in (2, 5, 10):
+            return {"k": "f25"}
+        return {"k": "fact" if q <= 12 else "2d1d" if q <= 99 else "3d1d"}
     if t == "multdiv_combos":
         story = text.split(" | ", 1)[0]
         f = [int(x) for x in re.findall(r"(\d+) [a-z]", story)]
