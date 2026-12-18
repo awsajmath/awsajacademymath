@@ -453,6 +453,114 @@
     "form": "ot",
     "short": 1
    }
+  },
+  {
+   "type": "ml_now",
+   "match": "^(\\d+) ([a-z]+)\\. 1 more\\. How many now\\? \\|\\s*$",
+   "grades": "PK K",
+   "number": "^(\\d+) ",
+   "params": {
+    "q": "pk",
+    "dir": "more",
+    "obj": [
+     "^\\d+ ([a-z]+)\\.",
+     1,
+     "str"
+    ]
+   }
+  },
+  {
+   "type": "ml_now",
+   "match": "^(\\d+) ([a-z]+)\\. 1 more\\. How many now\\? Circle the number\\. \\|\\s*$",
+   "grades": "PK K",
+   "number": "^(\\d+) ",
+   "params": {
+    "q": "pk",
+    "dir": "more",
+    "form": "circle",
+    "obj": [
+     "^\\d+ ([a-z]+)\\.",
+     1,
+     "str"
+    ]
+   }
+  },
+  {
+   "type": "ml_now",
+   "match": "^(\\d+) ([a-z]+)\\. 1 is taken away\\. How many now\\?( Circle the number\\.)? \\|\\s*$",
+   "grades": "PK K",
+   "number": "^(\\d+) ",
+   "params": {
+    "q": "pk",
+    "dir": "less",
+    "obj": [
+     "^\\d+ ([a-z]+)\\.",
+     1,
+     "str"
+    ]
+   }
+  },
+  {
+   "type": "ml_now",
+   "match": "^There are (\\d+) ([a-z]+)\\. Add 1 more [a-z]+\\. How many now\\? \\| (?:Start at \\d+\\. Count on 1\\. )?1 more than \\1 is \\.\\s*$",
+   "grades": "K",
+   "number": "^There are (\\d+)",
+   "params": {
+    "q": "there",
+    "dir": "more",
+    "obj": [
+     "^There are \\d+ ([a-z]+)\\.",
+     1,
+     "str"
+    ]
+   }
+  },
+  {
+   "type": "ml_now",
+   "match": "^Take 1 ([a-z]+) away\\. How many now\\? \\| (?:\\d+ [a-z]+\\. 1 [a-z]+ is off\\. )?1 less than (\\d+) is \\.\\s*$",
+   "grades": "K",
+   "number": "than (\\d+) is",
+   "params": {
+    "q": "take",
+    "dir": "less",
+    "obj": [
+     "^Take 1 ([a-z]+) away",
+     1,
+     "str"
+    ]
+   }
+  },
+  {
+   "type": "ml_now",
+   "match": "^Add 1 more\\. How many now\\? \\| 1 more than (\\d+) is \\.\\s*$",
+   "grades": "K",
+   "number": "than (\\d+) is",
+   "params": {
+    "q": "take",
+    "dir": "more"
+   }
+  },
+  {
+   "type": "ml_now",
+   "match": "^(\\d+) counters\\. Add 1 more\\. How many now\\? \\| (?:\\d+ counters and 1 more\\. )?1 more:\\s*$",
+   "grades": "K",
+   "number": "^(\\d+) ",
+   "params": {
+    "q": "cnt",
+    "dir": "more",
+    "obj": "counters"
+   }
+  },
+  {
+   "type": "ml_now",
+   "match": "^(\\d+) counters\\. Take 1 away\\. How many now\\? \\| 1 less:\\s*$",
+   "grades": "K",
+   "number": "^(\\d+) ",
+   "params": {
+    "q": "cnt",
+    "dir": "less",
+    "obj": "counters"
+   }
   }
  ]
 }

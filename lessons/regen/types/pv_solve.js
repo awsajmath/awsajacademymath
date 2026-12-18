@@ -244,6 +244,22 @@ module.exports = {
       return { answer, score: [fact <= 10 ? 0 : fact <= 20 ? 1 : fact <= 99 ? 2 : 3] };
     },
 
+    ml_now(p, H) {
+      const objs = H.lessonObjs(p.picture), kinds = new Set(objs.map((o) => o.kind));
+      H.ok(objs.length >= 1 && objs.every((o) => o.real) && kinds.size === 1, 'ml_now: one kind of checked lesson object');
+      const kind = objs[0].kind, more = /data-more="1"/.test(p.picture), off = (p.picture.match(/data-off="1"/g) || []).length;
+      H.ok(more !== (off === 1) && off <= 1, 'ml_now: 1 more beside the frame, or 1 crossed out');
+      const n = more ? objs.length - 1 : objs.length, m = more ? n + 1 : n - 1;
+      const txt = p.prompt + ' ' + p.frame;
+      const said = /^(?:There (?:are|is) )?(\d+) /.exec(p.prompt) || /than (\d+) is/.exec(p.frame);
+      H.ok(!!said && H.num(said[1]) === n, 'ml_now: the number in the words is the number drawn');
+      H.ok(more ? /\b1 more\b|Add 1 more/.test(txt) && !/less|away/.test(txt) : /taken away|Take 1|1 less/.test(txt) && !/more/.test(txt), 'ml_now: the words say 1 more or 1 less, as drawn');
+      H.ok(p.prompt.indexOf(H.OBJ[kind][n === 1 ? 'one' : 'many']) >= 0 || /^(Add|Take) 1/.test(p.prompt), 'ml_now: the words name the things drawn');
+      const mx = Math.max(n, m), out = { answer: [String(m)], score: [mx <= 5 ? 0 : mx <= 9 ? 1 : mx === 10 ? 2 : mx <= 19 ? 3 : mx === 20 ? 4 : mx <= 29 ? 5 : 6] };
+      if (p.choices) out.correct = p.choices.items.map((x, i) => (H.num(x) === m ? i : -1)).filter((i) => i >= 0);
+      return out;
+    },
+
     pv_commas(p, H) {
       const m = /^(\d+) = \[\]$/.exec(p.frame);
       H.ok(!!m && p.prompt === 'Write the number with commas.', 'pv_commas: a number with no commas');
@@ -265,6 +281,7 @@ module.exports = {
     pv_times: [{}, { q: 'size' }],
     pv_commas: [{}],
     pv_multtens: [{ form: 'ot' }, { form: 'to' }, { form: 'tt' }, { form: 'td' }, { form: 'hd' }, { form: 'dt' }, { form: 'ot', fill: 1 }, { form: 'ot', short: 1 }, { form: 'tt', short: 1 }],
+    ml_now: [{ dir: 'more' }, { dir: 'less' }, { dir: 'more', form: 'circle' }, { dir: 'less', form: 'circle' }, { dir: 'more', q: 'there', obj: 'cubes', grades: 'K' }, { dir: 'less', q: 'take', obj: 'cube', grades: 'K' }, { dir: 'more', q: 'cnt', grades: 'K' }, { dir: 'less', q: 'cnt', grades: 'K' }, { dir: 'more', obj: 'strawberries' }],
     pv_inwords: [{}, { kind: 'dec' }, { kind: 'n' }]
   },
   // Yes and No (True and False) come up about evenly on the statement cards

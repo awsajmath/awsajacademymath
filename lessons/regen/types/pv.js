@@ -868,6 +868,85 @@
     }
   }, true);
 
+  // ======================================================================== ml_now: 1 more or 1 less, how many now?
+  // The PK and K picture problems: the things in ten frames (five frames in PK up to 5) and 1 more beside them in a dashed
+  // ring, or 1 crossed out (taken away). The words are the lesson's own (params.q):
+  //   'pk'    3 ducks. 1 more. How many now? / 5 apples. 1 is taken away. How many now?
+  //   'there' There are 4 cubes. Add 1 more cube. How many now? | 1 more than 4 is [].
+  //   'take'  Take 1 cube away. How many now? | 1 less than 7 is [].
+  //   'cnt'   17 counters. Add 1 more. How many now? | 1 more: [] / 22 counters. Take 1 away. How many now? | 1 less: []
+  // params.dir 'more' | 'less'; params.obj the lesson's things (a lesson picture kind, else counters); params.form 'circle'.
+  var NOW_OBJ = {};
+  ['apple', 'orange', 'banana', 'strawberry', 'date', 'cookie', 'sweet', 'fish', 'frog', 'duck', 'chick', 'bird', 'camel', 'sheep', 'cow', 'shell',
+    'car', 'ball', 'balloon', 'star', 'flower', 'beanbag', 'cube', 'counter'].forEach(function (k) { NOW_OBJ[k] = k; NOW_OBJ[Regen.objNoun(k, 2)] = k; });
+  function nowKind(P) { return NOW_OBJ[String(P.obj || '').toLowerCase()] || 'counter'; }
+  function nowPic(n, kind, less, five) {
+    var s = 46, per = five ? 5 : 10, frames = Math.max(1, Math.ceil(n / per)), fh = (per === 5 ? 1 : 2) * s, gap = 16, body = '';
+    for (var f = 0; f < frames; f++) {
+      var y0 = 2 + f * (fh + gap);
+      for (var i = 0; i < per; i++) {
+        var cx = 2 + (i % 5) * s, cy = y0 + Math.floor(i / 5) * s, k = f * per + i;
+        body += '<rect x="' + cx + '" y="' + cy + '" width="' + s + '" height="' + s + '" fill="#fff" stroke="#333" stroke-width="2"/>';
+        if (k < n) {
+          var o = Regen.drawObj(kind, cx + s / 2, cy + s / 2, s);
+          if (less && k === n - 1) body += '<g data-off="1">' + o + '<line x1="' + (cx + 6) + '" y1="' + (cy + 6) + '" x2="' + (cx + s - 6) + '" y2="' + (cy + s - 6) + '" stroke="#111" stroke-width="5" stroke-linecap="round"/>' +
+            '<line x1="' + (cx + s - 6) + '" y1="' + (cy + 6) + '" x2="' + (cx + 6) + '" y2="' + (cy + s - 6) + '" stroke="#111" stroke-width="5" stroke-linecap="round"/></g>';
+          else body += o;
+        }
+      }
+    }
+    var W = 5 * s + 4, H = frames * fh + (frames - 1) * gap + 4;
+    if (!less) {
+      var ex = W + 30, ey = Math.min(H, fh + 4) / 2;
+      body += '<circle cx="' + (ex + s / 2 + 6) + '" cy="' + ey + '" r="' + (s / 2 + 8) + '" fill="#fffbe6" stroke="#1F4E8C" stroke-width="2.5" stroke-dasharray="6 5"/>' +
+        '<g data-more="1">' + Regen.drawObj(kind, ex + s / 2 + 6, ey, s) + '</g>';
+      W = ex + s + 22;
+    }
+    return svgWrap(W, Math.max(H, s + 24), body, 'ten frame');
+  }
+  reg('ml_now', {
+    label: '1 more or 1 less: how many now?', grades: ['PK', 'K'], defaults: {},
+    tiers: function (P) {
+      // by the bigger number of the two (meta.max): to 5; 6 to 9; across 10 (9 and 1 more, 10 and 1 less); 12 to 19;
+      // across 20; 22 to 29; across 30
+      var all = [{ lo: 1, hi: 5, simple: 1 }, { lo: 6, hi: 9, simple: 1 }, { x: 10 }, { lo: 12, hi: 19, simple: 1 }, { x: 20 }, { lo: 22, hi: 29, simple: 1 }, { x: 30 }];
+      return makeable('ml_now', all, P);
+    },
+    defaultTier: function (P) { return P.grade === 'PK' ? 1 : 3; },
+    pick: function (r, t, P) {
+      var more = P.dir !== 'less', n;
+      if (t.x) n = more ? t.x - 1 : t.x;
+      else if (more) n = ri(r, Math.max(1, t.lo - 1), t.hi - 1);
+      else n = t.lo === 1 ? pick(r, [1, 3, 4, 5]) : ri(r, t.lo, t.hi);   // 1 is on the page (1 less): the answer may not be 1
+      var top = more ? n + 1 : n;
+      if (top > (P.grade === 'PK' ? 20 : 30)) throw new Error('ml_now: too big for the grade');
+      return { n: n, ctx: Math.floor(r() * 1e9) };
+    },
+    build: function (v, P) {
+      var more = P.dir !== 'less', n = v.n, m = more ? n + 1 : n - 1, kind = nowKind(P), q = P.q || 'pk';
+      var many = Regen.objNoun(kind, n), one = Regen.objNoun(kind, 1), five = P.grade === 'PK' && Math.max(n, m) <= 5;
+      var prompt, frame = '', word = more ? 'more' : 'less';
+      if (q === 'there') { prompt = (n === 1 ? 'There is 1 ' : 'There are ' + n + ' ') + many + '. ' + (more ? 'Add 1 more ' + one + '.' : 'Take 1 ' + one + ' away.') + ' How many now?'; frame = '1 ' + word + ' than ' + n + ' is [].'; }
+      else if (q === 'take') { prompt = more ? 'Add 1 more ' + one + '. How many now?' : 'Take 1 ' + one + ' away. How many now?'; frame = '1 ' + word + ' than ' + n + ' is [].'; }
+      else if (q === 'cnt') { prompt = n + ' ' + many + '. ' + (more ? 'Add 1 more.' : 'Take 1 away.') + ' How many now?'; frame = '1 ' + word + ': []'; }
+      else prompt = n + ' ' + many + '. ' + (more ? '1 more.' : '1 is taken away.') + ' How many now?';
+      var steps = [{ text: 'Count the ' + many + ': ' + n + '.', change: String(n), say: 'Touch and count. There are ' + n + '.' },
+        more ? { text: '1 more: count on 1.', change: n + ', ' + m, say: n + ', then ' + m + '.' } : { text: '1 is taken away: count back 1.', change: n + ', ' + m, say: n + ', then back to ' + m + '.' },
+        { text: '1 ' + word + ' than ' + n + ' is ' + m + '.', change: String(m), say: 'There are ' + m + ' now.' }];
+      var out = { prompt: prompt, frame: frame, picture: nowPic(n, kind, !more, five), ans: [String(m)], steps: steps,
+        mistake: String(more ? n - 1 : n + 1) + ' = counted the wrong way.', meta: { n: n, max: Math.max(n, m) } };
+      if (P.form === 'circle') {
+        var wrong = [[n, 'nothing added or taken away'], [more ? n + 2 : n - 2, 'counted on or back 2']].filter(function (x) { return x[0] >= 0 && x[0] !== m; });
+        if (wrong.length < 2) wrong.push([more ? n - 1 : n + 1, 'counted the wrong way']);
+        var it = shuffle(K.mulberry(v.ctx || 1), [[m, '']].concat(wrong));
+        out.prompt += ' Circle the number.'; out.frame = '';
+        out.choices = { style: 'circle', items: it.map(function (x) { return String(x[0]); }), right: it.findIndex(function (x) { return x[0] === m; }), why: it.map(function (x) { return x[1]; }) };
+        steps[2] = { text: '1 ' + word + ' than ' + n + ' is ' + m + '. Circle it.', change: 'circle ' + m, say: 'Circle ' + m + '.' };
+      }
+      return out;
+    }
+  }, true);
+
   // the player draws the boxed types the strand way (boxes inside the sentence)
   if (root && root.AwsajRegenView && root.AwsajRegenView.strand) BOXED.forEach(function (t) { root.AwsajRegenView.strand(t, true); });
   if (typeof module !== 'undefined' && module.exports) module.exports = { BOXED: BOXED };
