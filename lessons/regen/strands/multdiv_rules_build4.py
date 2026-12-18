@@ -1,0 +1,66 @@
+"""Round 4 (Dec 18) rules of the Multiplication and Division strand: Tiny checks, Draw it, Circle the picture, Circle all
+(lessons/regen/strands/multdiv.js, section ROUND 4), written into multdiv_rules.json.
+
+As multdiv_rules_build3.py: each rule goes to the front of "rules" (first match wins), and all their patterns go to the
+front of "not_yet" as a negative lookahead between (?#round4) and (?#end4), so the problems they take are not not-yet.
+Rerun after changing a pattern here: it replaces the old lookahead and the old round 4 rules.
+
+    python3 lessons/regen/strands/multdiv_rules_build4.py
+"""
+import json, re
+from pathlib import Path
+
+SENT = (r"(?:[\d,]+ [×÷] [\d,]+ = [\d,]+(?: r \d+)?|half of \d+ is \d+|double \d+ is \d+|\d+ is (?:even|odd)|\d+ is a multiple of \d+"
+        r"|\d+, \d+ and \d+ are factors of \d+|\d+ is prime|All multiples of \d+ are multiples of \d+|Every number divisible by \d+ is divisible by \d+)")
+ASKS = r"(?: (?:Circle True or False|Is \w+ (?:right|correct)\?|Circle Yes or No|Circle Agree or Disagree|Circle|Explain(?: why)?|Find the answer)\.?)+"
+THINGS = r"(cookies|apples|buttons|counters|coins|strawberries|dates|shells)"
+
+RULES = [
+ # ---- Tiny checks
+ {"type": "multdiv_claim", "grades": "K G1 G2 G3 G4 G5", "note": "round 4: one claim said by Tiny or a name, True or False / Yes or No",
+  "pattern": r"^(?:Tiny|[A-Z][a-z]+) says:? “?" + SENT + r"(?: because it is odd)?\.?”?(?: It ends in \d\.”)?" + ASKS + r" \|(?: (?:True False|Yes No|Agree Disagree)\b.*)?$"},
+ {"type": "multdiv_claim", "grades": "G3 G4", "note": "round 4: a claim with no speaker (15 × 0 = 15. Circle True or False.)",
+  "pattern": r"^[\d,]+ × [01] = [\d,]+\. Circle True or False\.(?: Explain\.)? \| True False [\d,]+ × [01] =$"},
+ {"type": "multdiv_claim", "grades": "G3 G4 G5", "note": "round 4: True or False for each one (factors, primes)",
+  "pattern": r"^Circle True or False\. \| (?:(?:\d+ is a factor of \d+|\d+ is a prime number)\. True False ?){3}$"},
+ # ---- fair or not, equal groups in a picture
+ {"type": "multdiv_fairpic", "grades": "PK K G1 G2", "note": "round 4: is it fair / are the groups equal (yes or no), circle the fair one",
+  "pattern": r"^(?:Is it fair\?(?: How do you know\?)? \|$|(?:\| )?Compare the plates\. Circle yes if it is fair\.|Are the groups equal\?(?: Why not\?)? \|$|\| Are the groups equal\? \[PIC\] Yes No$"
+             r"|Is it a double\? Circle Yes or No\.|\| The same\? Circle yes or no\.|\| Are the 2 (?:parts|groups) equal \?|Circle the plates that are fair\. \|$|(?:\| )?Circle the equal groups\.)"},
+ # ---- Draw it: share
+ {"type": "multdiv_pkdraw", "grades": "PK K G2", "note": "round 4: share and draw (PK, G2 equal groups)",
+  "pattern": r"^(?:Share \d+ " + THINGS + r" between \d+ (?:teddies|plates)\. (?:Draw them|Circle how many each|Circle the one left over)\. \|$|Share the \d+ " + THINGS + r"\. Draw them on the (?:\d+ )?plates\. \|$"
+             r"|Draw the \d+ counters on the \d+ plates\. \|$|Share \d+ counters into \d+ equal groups\. Draw them\. \| There are \d+ equal groups of \.$|Put the \d+ " + THINGS + r" into \d+ equal groups\. Draw them\. \| There are [a-z]+ in each group\.$)"},
+ # ---- grouping
+ {"type": "multdiv_pkgroup", "grades": "PK G3", "note": "round 4: make groups of k, count the groups or the left over",
+  "pattern": r"^(?:Put \d+ sheep in each field\. How many fields do we need\?|Put the \d+ sheep \d+ in a field\. How many fields do you use\? Circle\.|Put the cows in groups of \d+\. How many fields\?"
+             r"|Put the chicks in groups of \d+\. Any left over\?|Put \d+ cakes on each plate\. How many plates\?|Show \d+ raisins on each cookie\. (?:Count the cookies\.|How many cookies have \d+ raisins\?)"
+             r"|Show towers of \d+ cubes\. Count the towers\.|Show \d+ seeds in each pot\. Find what is left\.|Count the groups of \d+\. Circle the number\.|1\. Circle groups of \d+\. 2\. (?:Circle the number of groups|Color the one left over)\."
+             r"|Draw a loop around each group of \d+\.(?: Circle the one left over\.)?) \|$|^\| Put \d+ counters in groups of \d+\. How many groups\? \[PIC\] groups$"},
+ # ---- odd or even
+ {"type": "multdiv_oddeven", "grades": "PK G2", "note": "round 4: circle odd or even (PK counters, G2 pairs, 3 lines)",
+  "pattern": r"^(?:Show \d+ counters in 2 groups\. (?:Circle|Find:) (?:odd or even|even or odd)\. \|$|Count all the counters\. Circle even or odd\. \|$|(?:Circle the pairs|Make pairs)\. Is \d+ odd or even\? \| pairs\. left over\. \d+ is odd even$|Circle odd or even\. \| (?:\d+ is odd even ?){3}$)"},
+ # ---- circle all, a fixed number right
+ {"type": "multdiv_circleall", "grades": "G2 G3 G4 G5", "note": "round 4: circle all the multiples / factors / primes / divisible / even (write-in, the count given)",
+  "pattern": r"^(?:Circle (?:all )?the (?:multiples of (?:[2-9]|1[012])|factors of \d+|prime numbers(?: up to 20)?|numbers divisible by (?:[2-6]|9|10)|even numbers)(?:: [\d, ]+)?\.(?: \| (?:\[PIC\] and|(?:[a-d]\) )?\d+(?: (?:[a-d]\) )?\d+){3,}))?(?: \|)?$)"},
+]
+
+
+def main():
+    p = Path(__file__).with_name("multdiv_rules.json")
+    d = json.loads(p.read_text())
+    d["rules"] = [r for r in d["rules"] if "round 4" not in r.get("note", "")]
+    d["rules"] = RULES + d["rules"]
+    old = d["not_yet"]
+    if old.startswith("(?#round4)"):
+        old = old[old.index("(?#end4)") + len("(?#end4)"):]
+    d["not_yet"] = "(?#round4)^(?!(?:" + "|".join("(?:" + r["pattern"] + ")" for r in RULES) + "))(?#end4)" + old
+    for r in RULES:
+        re.compile(r["pattern"])
+    re.compile(d["not_yet"])
+    p.write_text(json.dumps(d, ensure_ascii=False, indent=1) + "\n")
+    print("round 4 rules:", len(RULES))
+
+
+if __name__ == "__main__":
+    main()

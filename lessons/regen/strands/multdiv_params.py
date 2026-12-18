@@ -261,3 +261,205 @@ def size_class(t, text):
         g = nums(r"÷ (\d+)")
         return {"big": 1 if g[0] > 9 else 0} if g else {}
     return {}
+
+
+# ---------------------------------------------------------------- round 4 (Dec 18): Tiny checks, Draw it, Circle the picture
+# Each returns the lesson's own params, and the tier field c read from the lesson's own numbers (the same classes the
+# solvers in multdiv4_test.js use), so Same is the lesson's own level.
+NOUN4 = {"cookies": "cookie", "apples": "apple", "buttons": "button", "counters": "counter", "coins": "coin", "strawberries": "strawberry",
+         "dates": "date", "shells": "shell", "sheep": "sheep", "cows": "cow", "chicks": "chick", "cakes": "cake", "raisins": "raisin",
+         "cubes": "cube", "seeds": "seed"}
+
+
+def _band(x, cuts):
+    i = 0
+    while i < len(cuts) and x > cuts[i]:
+        i += 1
+    return i
+
+
+def _isprime(n):
+    return n > 1 and all(n % d for d in range(2, int(n ** 0.5) + 1))
+
+
+def claim_class(s):
+    """the claim's kind and class (multdiv4_test.js claim()), or None"""
+    N = lambda x: int(x.replace(",", ""))
+    m = re.match(r"([\d,]+) × ([\d,]+) = [\d,]+$", s)
+    if m:
+        a, b = N(m[1]), N(m[2])
+        if a <= 1 or b <= 1:
+            return "zero", _band(b if a <= 1 else a, [12, 99])
+        big, small = max(a, b), min(a, b)
+        c = 5 if small >= 13 else 4 if big >= 1000 else 3 if big >= 100 else 2 if big >= 13 else 0 if (a in (2, 5, 10) or b in (2, 5, 10)) and big <= 10 else 1
+        return "mul", c
+    m = re.match(r"([\d,]+) ÷ (\d+) = ([\d,]+) r \d+$", s)
+    if m:
+        a, b = N(m[1]), int(m[2])
+        return "rem", 3 if b >= 12 else 2 if a >= 1000 else 1 if a >= 100 else 0
+    m = re.match(r"([\d,]+) ÷ ([\d,]+) = [\d,]+$", s)
+    if m:
+        a, b = N(m[1]), N(m[2])
+        q = a / b
+        return "div", (5 if a >= 1000 else 4) if b >= 12 else 3 if a >= 1000 else 2 if a >= 100 and q >= 12 else 1 if q >= 12 else 0
+    m = re.match(r"half of (\d+) is \d+$", s, re.I)
+    if m:
+        return "half", _band(int(m[1]) // 2, [5, 10, 24])
+    m = re.match(r"double (\d+) is \d+$", s, re.I)
+    if m:
+        return "double", _band(int(m[1]), [5, 10, 24])
+    m = re.match(r"([\d,]+) is (?:even|odd)$", s)
+    if m:
+        return "even", _band(N(m[1]), [20, 99])
+    m = re.match(r"[\d,]+ is a multiple of (\d+)$", s)
+    if m:
+        d = int(m[1])
+        return "multiple", 0 if d in (2, 5, 10) else 1 if d <= 4 else 2 if d <= 9 else 3
+    m = re.match(r"\d+ is a factor of (\d+)$", s)
+    if m:
+        return "factor", _band(int(m[1]), [20, 50])
+    m = re.match(r"\d+, \d+ and \d+ are factors of (\d+)$", s)
+    if m:
+        return "factors3", _band(int(m[1]), [12, 30])
+    m = re.match(r"(\d+) is (?:a )?prime(?: number)?$", s)
+    if m:
+        return "prime", _band(int(m[1]), [20, 50])
+    m = re.match(r"(?:All multiples of (\d+) are multiples of|Every number divisible by (\d+) is divisible by) (\d+)$", s)
+    if m:
+        a, b = int(m[1] or m[2]), int(m[3])
+        sm = (2, 4, 5, 10)
+        return "allmult", 0 if a in sm and b in sm else 2 if max(a, b) >= 12 else 1
+    return None
+
+
+SENT4 = (r"[\d,]+ [×÷] [\d,]+ = [\d,]+(?: r \d+)?|half of \d+ is \d+|double \d+ is \d+|\d+ is (?:even|odd)|\d+ is a multiple of \d+"
+         r"|\d+, \d+ and \d+ are factors of \d+|\d+ is prime|All multiples of \d+ are multiples of \d+|Every number divisible by \d+ is divisible by \d+")
+
+
+def _claim(text):
+    story, work = (text.split(" | ", 1) + [""])[:2]
+    P = {}
+    rows = re.findall(r"(\d+ is a factor of \d+|\d+ is a prime number)\. True False", work)
+    if story == "Circle True or False." and len(rows) == 3:
+        cs = [claim_class(x) for x in rows]
+        return {"kind": cs[0][0], "rows": 1, "c": max(c for k, c in cs)}
+    m = re.search(SENT4, story, re.I)
+    s = m.group(0) if m else ""
+    sp = re.match(r"(Tiny|[A-Z][a-z]+) says", story)
+    sp = sp.group(1) if sp else None
+    c = claim_class(s)
+    if not c:
+        return {}
+    P["kind"], P["c"] = c
+    P["who"] = "tiny" if sp == "Tiny" else "name" if sp else "none"
+    P["ask"] = "tf" if "True or False" in story else "correct" if "correct?" in story else "agree" if "Agree" in story else "yesno"
+    if s.startswith("Every number divisible"):
+        P["phrase"] = "div"
+    return P
+
+
+def _fairpic(text):
+    for k, rx in (("fairyes", r"Circle yes if it is fair"), ("pickfair", r"Circle the plates that are fair"), ("pickeq", r"Circle the equal groups"), ("double", r"Is it a double"),
+                  ("same", r"The same\?"), ("parts", r"Are the 2 parts equal"), ("equal", r"Are the (?:2 )?groups equal"), ("fair", r"Is it fair")):
+        if re.search(rx, text):
+            return {"ask": k}
+    return {}
+
+
+def _pkdraw(text):
+    P = {}
+    m = re.search(r"(\d+) ([a-z]+)", text)
+    nums = [int(x) for x in re.findall(r"\d+", text.split(" | ")[0])]
+    w = re.search(r"\b(" + "|".join(NOUN4) + r")\b", text)
+    if w:
+        P["obj"] = NOUN4[w.group(1)]
+    if text.startswith("Share the"):
+        P["form"] = "onplates"
+    elif text.startswith("Draw the"):
+        P["form"] = "counters"
+    elif "equal groups of" in text:
+        P["form"] = "equal"
+    elif text.startswith("Put the"):
+        P["form"] = "put"
+    if "teddies" in text:
+        P["holder"] = "teddies"
+    if "Circle how many each" in text:
+        P["ask"] = "circle"
+    elif "left over" in text:
+        P["ask"] = "left"
+    n = nums[0] if nums else 4
+    g = nums[1] if len(nums) > 1 else 2
+    P["c"] = 3 if n > 12 else (0 if n <= 4 else 1) if g == 2 else 2
+    return P
+
+
+PKGROUP_LEADS = [
+    (r"^Put (\d+) sheep in each field\. How many fields do we need\?", "Put {k} sheep in each field. How many fields do we need?", "sheep", {}),
+    (r"^Put the (\d+) sheep (\d+) in a field\.", "Put the {n} sheep {k} in a field. How many fields do you use? Circle.", "sheep", {"circ": 1, "nk": 1}),
+    (r"^Put the cows in groups of (\d+)\.", "Put the cows in groups of {k}. How many fields?", "cow", {}),
+    (r"^Put the chicks in groups of (\d+)\.", "Put the chicks in groups of {k}. How many are left over?", "chick", {"ask": "left"}),
+    (r"^Put (\d+) cakes on each plate\.", "Put {k} cakes on each plate. How many plates?", "cake", {}),
+    (r"^Show (\d+) raisins on each cookie\.", "Show {k} raisins on each cookie. Count the cookies.", "raisin", {}),
+    (r"^Show towers of (\d+) cubes\.", "Show towers of {k} cubes. Count the towers.", "cube", {}),
+    (r"^Show (\d+) seeds in each pot\.", "Show {k} seeds in each pot. Find what is left.", "seed", {"ask": "left"}),
+    (r"^Count the groups of (\d+)\. Circle the number\.", "Count the groups of {k}. Circle the number.", "counter", {"circ": 1}),
+    (r"^1\. Circle groups of (\d+)\. 2\. Circle the number of groups\.", "1. Circle groups of {k}. 2. Circle the number of groups.", "counter", {"circ": 1}),
+    (r"^1\. Circle groups of (\d+)\. 2\. Color the one left over\.", "1. Circle groups of {k}. 2. How many are left over?", "counter", {"ask": "left"}),
+    (r"^Draw a loop around each group of (\d+)\. Circle the one left over\.", "Draw a loop around each group of {k}. How many are left over?", "counter", {"ask": "left"}),
+    (r"^Draw a loop around each group of (\d+)\. \|", "Draw a loop around each group of {k}. How many groups?", "counter", {}),
+    (r"^\| Put (\d+) counters in groups of (\d+)\.", "Put {n} counters in groups of {k}. How many groups?", "counter", {"unit": 1, "nk": 1}),
+]
+
+
+def _pkgroup(text):
+    for rx, lead, obj, extra in PKGROUP_LEADS:
+        m = re.search(rx, text)
+        if m:
+            P = {"lead": lead, "obj": obj}
+            P.update({k: v for k, v in extra.items() if k != "nk"})
+            if extra.get("nk"):
+                n = int(m.group(1))
+                P["c"] = 0 if n <= 8 else 1 if n <= 12 else 2 if n <= 16 else 3
+            return P
+    return {}
+
+
+def _oddeven(text):
+    m = re.match(r"Show (\d+) counters in 2 groups\. (Circle|Find:) (odd or even|even or odd)\.", text)
+    if m:
+        n = int(m.group(1))
+        return {"form": "pic", "lead": "Show {n} counters in 2 groups. " + m.group(2) + " " + m.group(3) + ".", "order": "eo" if m.group(3).startswith("even") else "oe", "c": _band(n, [5, 10, 20])}
+    if text.startswith("Count all the counters"):
+        return {"form": "pic", "order": "eo"}
+    m = re.match(r"(Circle the pairs|Make pairs)\. Is (\d+) odd or even\?", text)
+    if m:
+        return {"form": "num", "lead": m.group(1) + ". Is {n} odd or even?", "c": _band(int(m.group(2)), [5, 10, 20, 99])}
+    if text.startswith("Circle odd or even."):
+        ns = [int(x) for x in re.findall(r"(\d+) is odd even", text)]
+        return {"form": "rows", "c": _band(max(ns), [5, 10, 20, 99])}
+    return {}
+
+
+def _circleall(text):
+    head, work = (text.split(" | ", 1) + [""])[:2]
+    m = re.search(r"multiples of (\d+)", head)
+    if m:
+        d = int(m.group(1))
+        return {"kind": "multiple", "m": d, "c": 0 if d in (2, 5, 10) else 1 if d <= 4 else 2 if d <= 9 else 3}
+    m = re.search(r"factors of (\d+)", head)
+    if m:
+        return {"kind": "factor", "c": _band(int(m.group(1)), [20, 50])}
+    nums = [int(x) for x in re.findall(r"\b\d+\b", re.sub(r"[a-d]\) ", "", work))] or [int(x) for x in re.findall(r"\d+", head)]
+    if "prime" in head:
+        return {"kind": "prime", "c": _band(max(nums or [20]), [20, 50])}
+    m = re.search(r"divisible by (\d+)", head)
+    if m:
+        d = int(m.group(1))
+        return {"kind": "divisible", "m": d, "c": 0 if d in (2, 5, 10) else 1 if d in (3, 9) else 2}
+    if "even" in head:
+        return {"kind": "even", "c": _band(max(nums or [20]), [20, 99])}
+    return {}
+
+
+ROUND4 = {"multdiv_claim": _claim, "multdiv_fairpic": _fairpic, "multdiv_pkdraw": _pkdraw, "multdiv_pkgroup": _pkgroup, "multdiv_oddeven": _oddeven, "multdiv_circleall": _circleall}
+ROUND3.update(ROUND4)
