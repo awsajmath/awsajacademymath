@@ -1,9 +1,21 @@
 # rounding: the problems (L6 type 7)
 
-187 problems in 17 lessons, typed by their own text: "Round N to the nearest 10 / 100 / ... / whole number / tenth / hundredth" or "to 1 decimal place" (one number, several numbers to one place, or one number to several places: "Round 2,755 to the nearest 10, 100 and 1,000", "Round 547,639. Nearest hundred: Nearest thousand:"), "Round each number to the nearest 10. 34 → 145 →", a story with one number ("36,482 people ... Round the number of people to the nearest 1,000"), money (QR 3.60 to the nearest riyal) and "Estimate 4,616 + 7,475. Round to the nearest 1,000." Left out: which numbers round to N, true or false and "Tiny says" claims, smallest and greatest numbers, missing digits, choices of the best estimate, estimates with no place named (g2-estimate-answers: Estimate 119 + 486), QR and dh amounts (QR 4 and 85 dh), estimating on a number line, angles, area, capacity and measuring to the nearest unit (other types). Slide numbers count from 1 (Title = 1). Mode: full = Make it + See it, line = See it first with Make it folded, quick = one See it step, pill = Exit. Made by the L6 thread on 18 Dec from the l6 branch.
+323 problems in 139 lessons, typed by their own text: "Round N to the nearest 10 / 100 / ... / whole number / tenth / hundredth" or "to 1 decimal place" (one number, several numbers to one place, or one number to several places: "Round 2,755 to the nearest 10, 100 and 1,000", "Round 547,639. Nearest hundred: Nearest thousand:", "Round 4,996 to the nearest 100 and 2,006 to the nearest 1,000"), "Round each number to the nearest 10. 34 → 145 →", a story with one number ("36,482 people ... Round the number of people to the nearest 1,000"), money (QR 3.60 to the nearest riyal; QR 5 and 20 dh to the nearest riyal; 146 dh to the nearest 10 dirhams), "Estimate 4,616 + 7,475. Round to the nearest 1,000.", "Round to the nearest 10. Estimate 49 + 32." and "1. Find 2,348 + 3,519. 2. Estimate to check. Round to the nearest 1,000." Warm-up items whose strand tag is glued on ("RoundingRound 467 to the nearest 10.", "Add and subtractEstimate 398 + 205.") are typed too (the tag is cut off first; before 18 Dec they were missed, which is why they were not on this list). Left out: which numbers round to N, true or false and "Tiny says" claims, smallest and greatest numbers, missing digits, choices of the best estimate, estimates with no place named (g2-estimate-answers: Estimate 119 + 486), sums of QR and dh amounts (QR 4 and 85 dh + QR 2 and 70 dh), estimating on a number line, angles, area, capacity and measuring to the nearest unit (other types). Slide numbers count from 1 (Title = 1). Mode: full = Make it + See it, line = See it first with Make it folded, quick = one See it step, pill = Exit. Made by the L6 thread on 18 Dec from the l6 branch.
 
 | lesson | slide | part | mode | problem |
 |---|---|---|---|---|
+| g3-11-times-table-and-division-facts | 2 | Warm-up 3 | quick | Place valueRound 67 to the nearest 10: |
+| g3-12-times-table-and-division-facts | 2 | Warm-up 4 | quick | RoundingRound 467 to the nearest 10. |
+| g3-add-and-subtract-1s-10s-100s-and-1000s | 2 | Warm-up 4 | quick | RoundingRound 462 to the nearest 100. |
+| g3-calculate-with-money-us-dollars-cents | 2 | Warm-up 2 | quick | Place valueRound 347 to the nearest 10. |
+| g3-checking-strategies | 2 | Warm-up 2 | quick | RoundingRound 462 to the nearest 100. |
+| g3-compare-amounts-of-money | 2 | Warm-up 4 | quick | Place valueRound 2,748 to the nearest 10. |
+| g3-compare-numbers-to-10000 | 2 | Warm-up 3 | quick | RoundingRound 47 to the nearest 10. |
+| g3-convert-between-pounds-and-pence | 2 | Warm-up 3 | quick | RoundingRound 68 to the nearest 10. |
+| g3-describe-translation-on-a-grid | 2 | Warm-up 4 | quick | RoundingRound 367 to the nearest 10. |
+| g3-distributive-and-additive-area | 2 | Warm-up 2 | quick | Place valueRound 347 to the nearest 100. |
+| g3-draw-2-d-shapes-on-a-grid | 2 | Warm-up 4 | quick | RoundingRound 260 to the nearest 100. |
+| g3-equivalent-fractions-on-a-number-line | 2 | Warm-up 3 | quick | RoundingRound 462 to the nearest 100. |
 | g3-estimate-answers | 5 | Check 5 | quick | Round 437 to the nearest 100. |
 | g3-estimate-answers | 5 | Check 6 | quick | Round 795 to the nearest 100. |
 | g3-estimate-answers | 9 | I Do 2 | full | Estimate 5,867 − 2,134. Round to the nearest 1,000. − = |
@@ -13,7 +25,30 @@
 | g3-estimate-answers | 20 | Extra Practice 1 ★ | line | ★ Round 682 to the nearest 100. Circle it. 600700 |
 | g3-estimate-answers | 21 | Extra Practice 2 ★ | line | ★ Estimate 791 − 312. Round to the nearest 100. − = |
 | g3-estimate-answers | 22 | Extra Practice 3 ★★ | line | ★★ Estimate 4,762 + 3,195. Round to the nearest 1,000. + = |
+| g3-estimate-with-money-us-dollars-cents | 2 | Warm-up 3 | quick | RoundingRound 352 to the nearest 100. |
 | g3-estimate-with-money-us-dollars-cents | 5 | Check 5 | quick | Round 46 to the nearest 10. |
+| g3-estimate-with-money-us-dollars-cents | 8 | I Do 1 | full | Round QR 6 and 55 dh to the nearest riyal. about QR |
+| g3-estimate-with-money-us-dollars-cents | 9 | I Do 2 | full | Round 234 dh to the nearest 10 dirhams. about dh |
+| g3-estimate-with-money-us-dollars-cents | 11 | We Do 1 | full | Round QR 8 and 49 dh to the nearest riyal. about QR |
+| g3-estimate-with-money-us-dollars-cents | 12 | We Do 2 | line | Round 395 dh to the nearest 10 dirhams. about dh |
+| g3-estimate-with-money-us-dollars-cents | 15 | You Do 1 ★ | line | ★ Round QR 5 and 20 dh to the nearest riyal. about QR |
+| g3-estimate-with-money-us-dollars-cents | 19 | Exit 1 | pill | Round QR 6 and 55 dh to the nearest riyal. about QR |
+| g3-estimate-with-money-us-dollars-cents | 20 | Extra Practice 1 ★ | line | ★ Round QR 7 and 80 dh to the nearest riyal. about QR |
+| g3-estimate-with-money-us-dollars-cents | 21 | Extra Practice 2 ★ | line | ★ Round 146 dh to the nearest 10 dirhams. about dh |
+| g3-interpret-line-graphs | 2 | Warm-up 2 | quick | RoundingRound 47 to the nearest 10. |
+| g3-multiply-a-2-digit-number-by-a-1-digit-number | 2 | Warm-up 2 | quick | Place valueRound 462 to the nearest 100. |
+| g3-multiply-by-1-and-0 | 2 | Warm-up 4 | quick | RoundingRound 238 to the nearest 100. |
+| g3-number-line-to-10000 | 2 | Warm-up 3 | quick | RoundingRound 460 to the nearest 100. |
+| g3-order-numbers-to-10000 | 2 | Warm-up 2 | quick | RoundingRound 46 to the nearest 10. |
+| g3-partition-decimals | 2 | Warm-up 3 | quick | Place valueRound 347 to the nearest 10. |
+| g3-perimeter-of-a-rectangle | 2 | Warm-up 4 | quick | RoundingRound 4,362 to the nearest 100. |
+| g3-perimeter-of-rectilinear-shapes | 2 | Warm-up 4 | quick | RoundingRound 750 to the nearest 100. |
+| g3-perimeter-of-regular-polygons | 2 | Warm-up 4 | quick | RoundingRound 846 to the nearest 10. |
+| g3-plot-coordinates | 2 | Warm-up 4 | quick | Place valueRound 682 to the nearest 100. |
+| g3-pounds-tens-ones-and-pence-us-dollars-cents | 2 | Warm-up 4 | quick | Place valueRound 4,362 to the nearest 100. |
+| g3-properties-of-multiplication-commutative-identity-and-distributive | 2 | Warm-up 1 | quick | Place valueRound 74 to the nearest 10: |
+| g3-quadrilaterals | 2 | Warm-up 4 | quick | RoundingRound 4,385 to the nearest 100. |
+| g3-related-facts-multiplication-and-division | 2 | Warm-up 2 | quick | EstimateRound to the nearest 10. Estimate 49 + 32. |
 | g3-round-to-the-nearest-10 | 8 | I Do 1 | full | Round 73 to the nearest 10. 73 rounds to |
 | g3-round-to-the-nearest-10 | 9 | I Do 2 | full | Round 75 to the nearest 10. 75 rounds to |
 | g3-round-to-the-nearest-10 | 10 | I Do 3 | full | Round 144 to the nearest 10. 144 rounds to |
@@ -82,7 +117,55 @@
 | g3-round-to-the-nearest-whole-number | 22 | Extra Practice 3 ★ | line | ★ Round to the nearest whole number. 1.8 rounds to 4.2 rounds to |
 | g3-round-to-the-nearest-whole-number | 23 | Extra Practice 4 ★★ | line | ★★ Round to the nearest whole number. 0.9 rounds to 99.8 rounds to |
 | g3-round-to-the-nearest-whole-number | 24 | Extra Practice 5 ★★ | line | ★★ A pen costs QR 3.60. Round it to the nearest riyal. QR |
+| g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models | 2 | Warm-up 1 | quick | Place valueRound 74 to the nearest 10. |
+| g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models | 2 | Warm-up 3 | quick | Add and subtractEstimate 398 + 205. Round to the nearest 100. |
+| g3-understand-angles-as-turns | 2 | Warm-up 4 | quick | RoundingRound 481 to the nearest 100. |
+| g3-write-money-using-decimals | 2 | Warm-up 4 | quick | Place valueRound 345 to the nearest 10. |
+| g4-10-100-1000-10000-100000-more-or-less | 2 | Warm-up 4 | quick | RoundingRound 46 to the nearest 10. |
+| g4-add-and-subtract-decimals-across-1 | 2 | Warm-up 3 | quick | RoundingRound 4.7 to the nearest whole number. |
+| g4-add-decimals-with-different-numbers-of-decimal-places | 2 | Warm-up 3 | quick | Rounding decimalsRound 12.5 to the nearest whole number. |
+| g4-add-decimals-with-the-same-number-of-decimal-places | 2 | Warm-up 3 | quick | RoundingRound 367 to the nearest 10. |
+| g4-add-fractions-with-total-greater-than-1 | 2 | Warm-up 2 | quick | Place valueRound 4,682 to the nearest 100. |
+| g4-add-whole-numbers-with-more-than-four-digits | 2 | Warm-up 3 | quick | RoundingRound 46,382 to the nearest 1,000. |
+| g4-calculate-a-fraction-of-a-quantity | 2 | Warm-up 2 | quick | RoundingRound 482 to the nearest 100. |
+| g4-classify-angles | 2 | Warm-up 2 | quick | RoundingRound 682 to the nearest hundred. |
+| g4-common-multiples | 2 | Warm-up 2 | quick | Place valueRound 638 to the nearest 10. |
+| g4-compare-calculations | 2 | Warm-up 3 | quick | RoundingRound 4,372 to the nearest hundred. |
+| g4-compare-fractions-less-than-1 | 2 | Warm-up 4 | quick | Place valueRound 7,481 to the nearest 100. |
+| g4-convert-units-of-time | 2 | Warm-up 2 | quick | RoundingRound 647 to the nearest ten. |
+| g4-count-through-zero-in-multiples | 2 | Warm-up 3 | quick | RoundingRound 347 to the nearest 10. |
+| g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds | 2 | Warm-up 3 | quick | Place valueRound 7,451 to the nearest hundred. |
+| g4-divide-a-4-digit-number-by-a-1-digit-number | 2 | Warm-up 3 | quick | Place valueRound 462 to the nearest 100. |
+| g4-divide-by-10-100-and-1000 | 2 | Warm-up 2 | quick | RoundingRound 46 to the nearest 10. |
+| g4-divide-with-remainders | 2 | Warm-up 3 | quick | Place valueRound 785 to the nearest 100. |
+| g4-draw-line-graphs | 2 | Warm-up 4 | quick | NumberRound 734 to the nearest 10. |
+| g4-efficient-strategies-for-adding-and-subtracting-decimals | 2 | Warm-up 3 | quick | RoundingRound 682 to the nearest 10. |
+| g4-estimate-angles | 2 | Warm-up 3 | quick | RoundingRound 682 to the nearest 100. |
+| g4-estimate-area | 2 | Warm-up 3 | quick | RoundingRound 347 to the nearest 10. |
+| g4-estimate-volume | 2 | Warm-up 3 | quick | RoundingRound 463 to the nearest 10. |
+| g4-find-emergent-features-e-g-units-digit-cycle | 2 | Warm-up 3 | quick | RoundingRound 3,749 to the nearest 10. |
+| g4-find-the-difference | 2 | Warm-up 3 | quick | RoundingRound 486 to the nearest 10. |
+| g4-follow-a-given-rule-to-extend-a-number-pattern | 2 | Warm-up 3 | quick | RoundingRound 4,682 to the nearest 1,000. |
 | g4-inverse-operations-addition-and-subtraction | 5 | Check 5 | quick | Round 6,212 to the nearest 100. |
+| g4-measurement-word-problems-distance-time-mass-money-and-capacity | 2 | Warm-up 2 | quick | RoundingRound 467 to the nearest 10. |
+| g4-multiples | 2 | Warm-up 1 | quick | Place valueRound 372 to the nearest 100. |
+| g4-multiples-of-10-100-and-1000 | 2 | Warm-up 3 | quick | RoundingRound 6,482 to the nearest 100. |
+| g4-multiplicative-comparison-word-problems-how-many-times-as-many-unknown-multiplier | 2 | Warm-up 2 | quick | RoundingRound 362 to the nearest 10. |
+| g4-multiply-a-2-digit-number-by-a-2-digit-number | 2 | Warm-up 3 | quick | Place valueRound 6,749 to the nearest 10. |
+| g4-multiply-a-2-digit-number-by-a-2-digit-number-area-model | 2 | Warm-up 3 | quick | RoundingRound 4,368 to the nearest 100. |
+| g4-multiply-a-4-digit-number-by-a-2-digit-number | 2 | Warm-up 3 | quick | RoundingRound 47,382 to the nearest 1,000. |
+| g4-multiply-a-mixed-number-by-an-integer | 2 | Warm-up 4 | quick | RoundingRound 34,567 to the nearest 1,000. |
+| g4-multiply-a-non-unit-fraction-by-an-integer | 2 | Warm-up 2 | quick | RoundingRound 4,628 to the nearest hundred. |
+| g4-multiply-a-unit-fraction-by-an-integer | 2 | Warm-up 4 | quick | Place valueRound 3,684 to the nearest hundred. |
+| g4-multiply-by-10-100-and-1000 | 2 | Warm-up 3 | quick | RoundingRound 4,562 to the nearest 1,000. |
+| g4-perimeter-of-rectilinear-shapes | 2 | Warm-up 2 | quick | RoundingRound 6,250 to the nearest 1,000. |
+| g4-place-value-10-times-and-one-tenth-of-a-digit-s-value | 2 | Warm-up 2 | quick | RoundingRound 46,382 to the nearest 1,000. |
+| g4-problem-solving-with-coordinates | 2 | Warm-up 2 | quick | RoundingRound 4,862 to the nearest hundred. |
+| g4-read-and-plot-coordinates | 2 | Warm-up 4 | quick | Place valueRound 567 to the nearest 100. |
+| g4-recognise-equivalent-fractions | 2 | Warm-up 3 | quick | RoundingRound 6,750 to the nearest 1,000. |
+| g4-reflection-in-horizontal-and-vertical-lines | 2 | Warm-up 4 | quick | Place valueRound 6,482 to the nearest 1,000. |
+| g4-regular-and-irregular-polygons | 2 | Warm-up 4 | quick | RoundingRound 4,672 to the nearest 100. |
+| g4-round-to-1-decimal-place | 2 | Warm-up 2 | quick | Rounding decimalsRound 8.3 to the nearest whole number. |
 | g4-round-to-1-decimal-place | 5 | Check 7 | quick | Round 4.7 to the nearest whole number. |
 | g4-round-to-1-decimal-place | 8 | I Do 1 | full | Round 3.72 to 1 decimal place. |
 | g4-round-to-1-decimal-place | 9 | I Do 2 | full | Round 3.48 to 1 decimal place. |
@@ -107,6 +190,7 @@
 | g4-round-to-check-answers | 15 | You Do 1 ★ | line | ★ Estimate 3,912 + 2,104. Round to the nearest 1,000. 3,912 → 2,104 → Estimate: |
 | g4-round-to-check-answers | 19 | Exit 1 | pill | Estimate 6,789 + 2,870. Round to the nearest 1,000. The actual answer is 9,659. Is it reasonable? + = Yes No |
 | g4-round-to-check-answers | 21 | Extra Practice 2 ★ | line | ★ Estimate 8,207 − 2,950. Round to the nearest 1,000. 8,207 → 2,950 → Estimate: |
+| g4-round-to-check-answers | 24 | Extra Practice 5 ★★ | line | ★★ 1. Find 2,348 + 3,519. 2. Estimate to check. Round to the nearest 1,000. |
 | g4-round-to-the-nearest-10-100-or-1000 | 5 | Check 5 | quick | Round 728 to the nearest 10. |
 | g4-round-to-the-nearest-10-100-or-1000 | 8 | I Do 1 | full | Round 62 to the nearest 10. Then to the nearest 100. to the nearest 10: to the nearest 100: |
 | g4-round-to-the-nearest-10-100-or-1000 | 9 | I Do 2 | full | Round 2,755 to the nearest 10, 100 and 1,000. to the nearest 10: to the nearest 100: to the nearest 1,000: |
@@ -122,6 +206,7 @@
 | g4-round-to-the-nearest-10-100-or-1000 | 26 | Extra Practice 6 ★★ | line | ★★ Round 21,075 to the nearest 1,000. Circle the answer. a) 20,000b) 21,000c) 21,100d) 22,000 |
 | g4-round-to-the-nearest-10-100-or-1000 | 27 | Extra Practice 7 ★★ | line | ★★ 36,482 people come to a match. Round the number of people to the nearest 1,000. about people |
 | g4-round-to-the-nearest-10-100-or-1000 | 30 | Extra Practice 10 | line | Round 8,500 to the nearest 1,000. Circle the answer. a) 8,000b) 8,500c) 9,000 |
+| g4-round-to-the-nearest-whole-number | 2 | Warm-up 4 | quick | RoundingRound 6,481 to the nearest 100. |
 | g4-round-to-the-nearest-whole-number | 5 | Check 5 | quick | Round 36 to the nearest 10. |
 | g4-round-to-the-nearest-whole-number | 8 | I Do 1 | full | Round 12.3 to the nearest whole number. |
 | g4-round-to-the-nearest-whole-number | 9 | I Do 2 | full | Round 7.9 to the nearest whole number. |
@@ -165,8 +250,49 @@
 | g4-round-within-1000000 | 20 | Extra Practice 1 ★ | line | ★ Round to the nearest 10,000. 64,500 → 185,000 → |
 | g4-round-within-1000000 | 21 | Extra Practice 2 ★ | line | ★ Round to the nearest 100,000. 612,000 → 450,000 → |
 | g4-round-within-1000000 | 22 | Extra Practice 3 ★★ | line | ★★ Round 432,442. Nearest hundred: Nearest thousand: Nearest ten thousand: Nearest hundred thousand: |
+| g4-solve-problems-with-multiplication-and-division | 2 | Warm-up 3 | quick | RoundingRound 3,482 to the nearest 100. |
+| g4-square-numbers | 2 | Warm-up 4 | quick | RoundingRound 4,637 to the nearest 100. |
+| g4-subtract-decimals-with-different-numbers-of-decimal-places | 2 | Warm-up 3 | quick | RoundingRound 367 to the nearest 10. |
+| g4-subtract-decimals-with-the-same-number-of-decimal-places | 2 | Warm-up 3 | quick | RoundingRound 3.47 to the nearest whole number. |
+| g4-subtract-fractions | 2 | Warm-up 2 | quick | RoundingRound 2,486 to the nearest 10. |
+| g4-subtract-from-a-mixed-number-breaking-the-whole | 2 | Warm-up 4 | quick | RoundingRound 6,482 to the nearest 1,000. |
+| g4-subtract-whole-numbers-with-more-than-four-digits | 2 | Warm-up 3 | quick | RoundingRound 67,450 to the nearest 10,000. |
+| g4-thousandths-as-fractions | 2 | Warm-up 2 | quick | Place valueRound 46,382 to the nearest 1,000. |
+| g4-understand-negative-numbers | 2 | Warm-up 2 | quick | Rounding decimalsRound 6.47 to the nearest whole number. |
+| g4-use-fractions-as-operators | 2 | Warm-up 2 | quick | RoundingRound 3,482 to the nearest 100. |
+| g4-use-known-facts-to-add-and-subtract-decimals-within-1 | 2 | Warm-up 2 | quick | RoundingRound 346 to the nearest 10. |
+| g5-add-and-subtract-any-two-fractions | 2 | Warm-up 3 | quick | RoundRound 4,672 to the nearest hundred. |
+| g5-add-and-subtract-integers | 2 | Warm-up 3 | quick | RoundingRound 4,682 to the nearest thousand. |
+| g5-add-or-multiply | 2 | Warm-up 4 | quick | Place valueRound 4,567,890 to the nearest million. |
+| g5-area-of-a-right-angled-triangle | 2 | Warm-up 2 | quick | Place valueRound 6,482 to the nearest hundred. |
+| g5-area-of-a-triangle-counting-squares | 2 | Warm-up 3 | quick | RoundingRound 3,650 to the nearest thousand. |
+| g5-circles | 2 | Warm-up 4 | quick | DecimalsRound 3.47 to the nearest tenth. |
+| g5-common-factors | 2 | Warm-up 2 | quick | DecimalsRound 7.46 to 1 decimal place. |
+| g5-compare-and-order-denominator | 2 | Warm-up 4 | quick | DecimalsRound 4.67 to the nearest tenth. |
+| g5-decimal-and-fraction-equivalents | 2 | Warm-up 4 | quick | Place valueRound 47,362 to the nearest thousand. |
+| g5-divide-a-whole-number-by-a-unit-fraction | 2 | Warm-up 2 | quick | Place valueRound 6,482 to the nearest hundred. |
+| g5-division-using-factors | 2 | Warm-up 4 | quick | RoundingRound 3,456,789 to the nearest 100,000. |
+| g5-draw-shapes-accurately | 2 | Warm-up 3 | quick | RoundingRound 6,482 to the nearest 100. |
+| g5-evaluate-expressions-with-parentheses-brackets-and-braces | 2 | Warm-up 4 | quick | RoundingRound 248,615 to the nearest 10,000. |
+| g5-find-pairs-of-values | 2 | Warm-up 2 | quick | Place valueRound 7,350 to the nearest thousand. |
+| g5-form-equations | 2 | Warm-up 2 | quick | Place valueRound 4,862 to the nearest hundred. |
+| g5-form-expressions | 2 | Warm-up 2 | quick | Place valueRound 4,678 to the nearest 100. |
+| g5-form-ordered-pairs-from-corresponding-terms | 2 | Warm-up 2 | quick | Place valueRound 3,452 to the nearest 100. |
+| g5-formulae | 2 | Warm-up 2 | quick | RoundingRound 6,482 to the nearest 100. |
+| g5-fraction-line-plots | 2 | Warm-up 4 | quick | Place valueRound 6,750 to the nearest thousand. |
+| g5-fraction-of-an-amount-find-the-whole | 2 | Warm-up 4 | quick | Place valueRound 6,749 to the nearest 10. |
+| g5-generate-two-sequences-using-two-different-rules | 2 | Warm-up 2 | quick | Place valueRound 5,349 to the nearest hundred. |
+| g5-introduction-to-long-division | 2 | Warm-up 3 | quick | RoundingRound 356,812 to the nearest 1,000. |
+| g5-measure-and-classify-angles | 2 | Warm-up 4 | quick | RoundingRound 7,350 to the nearest 1,000. |
 | g5-mental-calculations-and-estimation | 5 | Check 5 | quick | Round 39 to the nearest 10. |
 | g5-mental-calculations-and-estimation | 13 | We Do 3 | line | Estimate 680 − 410. Round to the nearest 100. 680 − 410 ≈ − = |
+| g5-multiply-decimals-by-integers | 2 | Warm-up 2 | quick | RoundingRound 3,762 to the nearest 100. |
+| g5-negative-numbers | 2 | Warm-up 2 | quick | RoundingRound 4,762 to the nearest 100. |
+| g5-percentages-missing-values | 2 | Warm-up 4 | quick | DecimalsRound 4.67 to 1 decimal place. |
+| g5-place-value-integers-and-decimals | 2 | Warm-up 3 | quick | RoundingRound 6,451,309 to the nearest 10,000. |
+| g5-place-value-within-1 | 2 | Warm-up 3 | quick | RoundingRound 3,748,215 to the nearest million. |
+| g5-reflections | 2 | Warm-up 2 | quick | RoundingRound 5,280 to the nearest 100. |
+| g5-round-any-integer | 2 | Warm-up 4 | quick | RoundingRound 46 to the nearest 10. |
 | g5-round-any-integer | 5 | Check 6 | quick | Round 3,404 to the nearest 100. |
 | g5-round-any-integer | 8 | I Do 1 | full | Round 427,241 to the nearest 10,000. Rounded to the nearest 10,000: |
 | g5-round-any-integer | 9 | I Do 2 | full | Round 427,241 to the nearest 100,000. Rounded to the nearest 100,000: |
@@ -191,3 +317,13 @@
 | g5-round-decimals | 20 | Exit 2 | pill | Round 22.745 to the nearest hundredth. 22.745 rounds to |
 | g5-round-decimals | 22 | Extra Practice 2 ★★ | line | ★★ Round 2.094 to the nearest hundredth. 2.094 rounds to |
 | g5-round-decimals | 23 | Extra Practice 3 ★★ | line | ★★ Round 12.209. nearest whole number: nearest tenth: nearest hundredth: |
+| g5-rules-of-divisibility | 2 | Warm-up 3 | quick | DecimalsRound 4.68 to the nearest tenth. |
+| g5-shapes-same-area | 2 | Warm-up 4 | quick | RoundingRound 3,462 to the nearest 1,000. |
+| g5-short-division | 2 | Warm-up 2 | quick | Place valueRound 4,562,318 to the nearest million. |
+| g5-similar-shapes | 2 | Warm-up 2 | quick | RoundingRound 4,650 to the nearest 100. |
+| g5-solve-problems-with-division | 2 | Warm-up 4 | quick | RoundingRound 4,567 to the nearest 100. |
+| g5-solve-problems-with-multiplication | 2 | Warm-up 3 | quick | Place valueRound 3,748,215 to the nearest 100,000. |
+| g5-solve-problems-with-two-unknowns | 2 | Warm-up 4 | quick | DecimalsRound 4.68 to 1 decimal place. |
+| g5-use-ratio-language | 2 | Warm-up 3 | quick | RoundingRound 6,750 to the nearest 1,000. |
+| g5-volume-of-a-cuboid | 2 | Warm-up 2 | quick | RoundingRound 3,462 to the nearest 100. |
+| g5-write-and-interpret-numerical-expressions-words-to-expressions-expressions-to-words | 2 | Warm-up 3 | quick | RoundingRound 4,850 to the nearest 100. |
