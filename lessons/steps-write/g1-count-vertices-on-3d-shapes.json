@@ -34,7 +34,7 @@
   "goal": "We find: how many? Count the tens and ones.",
   "steps": [
    "Count the tens in 10s: 10, 20, 30, 40, 50.",
-   "Count on 2 ones from 50.",
+   "Count on the cubes from 50.",
    "So 5 tens is 50. 2 more ones: 52."
   ],
   "why": "5 tens is 50. 2 more ones make 52.",

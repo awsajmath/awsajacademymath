@@ -139,5 +139,39 @@
   ],
   "answer": "10 + 1 = 11.",
   "note": "The numbers are only in the card's picture and the Exit key is empty; they are taken from the guide."
+ },
+ "wedo-1": {
+  "goal": "We find: 10 + ? = ?",
+  "steps": [
+   "The rod is 10. Write 10 first.",
+   "Count the cubes. Write that number after 10 +.",
+   "Count on the cubes from 10 for the total.",
+   "So 10 + 7 = 17."
+  ],
+  "why": "1 rod is 10. 7 more cubes make 17: 1 ten and 7 ones.",
+  "say": [
+   "The rod is 10.",
+   "Count on 7 cubes.",
+   "10 + 7 = 17."
+  ],
+  "answer": "10 + 7 = 17.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-5": {
+  "goal": "We find: 10 + ? = ?",
+  "steps": [
+   "The rod is 10. Write 10 first.",
+   "Count the cubes. Write that number after 10 +.",
+   "Count on the cubes from 10 for the total.",
+   "So 10 + 5 = 15."
+  ],
+  "why": "1 rod is 10. 5 more cubes make 15: 1 ten and 5 ones.",
+  "say": [
+   "The rod is 10.",
+   "Count on 5 cubes.",
+   "10 + 5 = 15."
+  ],
+  "answer": "10 + 5 = 15.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  }
 }

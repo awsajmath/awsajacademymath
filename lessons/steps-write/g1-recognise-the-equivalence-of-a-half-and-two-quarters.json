@@ -392,7 +392,7 @@
   "goal": "We find: the number the tens and ones show.",
   "steps": [
    "Count the tens in 10s: 10, 20, 30.",
-   "Count on 7 ones from 30.",
+   "Count on the cubes from 30.",
    "So 3 tens is 30. 7 more ones: 37."
   ],
   "why": "3 tens is 30. 7 more ones make 37.",

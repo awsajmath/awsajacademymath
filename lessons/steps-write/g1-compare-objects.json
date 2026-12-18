@@ -50,7 +50,7 @@
   "goal": "We find: how many counters on the ten frames?",
   "steps": [
    "Count the full frames in 10s: 10, 20.",
-   "Count on 8 ones from 20.",
+   "Count on the counters from 20.",
    "So 2 tens is 20. 8 more ones: 28."
   ],
   "why": "2 tens is 20. 8 more ones make 28.",

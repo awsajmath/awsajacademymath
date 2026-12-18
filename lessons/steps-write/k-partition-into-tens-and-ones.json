@@ -63,8 +63,8 @@
   "goal": "We find: the tens part and the ones part of 47.",
   "steps": [
    "47 is the whole.",
-   "One part is the tens: the tens digit, then a 0.",
-   "The other part is the ones digit.",
+   "Put the rods in one part. Count the rods in 10s.",
+   "Put the cubes in the other part. Count the cubes.",
    "So 40 is a part and 7 is a part."
   ],
   "why": "47 is 4 tens and 7 ones. 4 tens is 40.",
@@ -79,8 +79,8 @@
   "goal": "We find: the parts of 26. 20 is a part.",
   "steps": [
    "26 is the whole.",
-   "One part is the tens: the tens digit, then a 0.",
-   "The other part is the ones digit.",
+   "Put the rods in one part. Count the rods in 10s.",
+   "Put the cubes in the other part. Count the cubes.",
    "So 20 is a part and 6 is a part."
   ],
   "why": "26 is 2 tens and 6 ones. 2 tens is 20.",
@@ -96,7 +96,7 @@
   "steps": [
    "Each rod is 1 ten. Count the rods.",
    "Each cube is 1 one. Count the cubes.",
-   "Count the tens in 10s, then count on the ones.",
+   "1 rod is 10. Count on the cubes from 10.",
    "So there are 1 ten and 6 ones: 16."
   ],
   "why": "The rods are the tens. The cubes are the ones.",
@@ -112,8 +112,8 @@
   "goal": "We find: the parts of 35.",
   "steps": [
    "35 is the whole.",
-   "One part is the tens: the tens digit, then a 0.",
-   "The other part is the ones digit.",
+   "Put the rods in one part. Count the rods in 10s.",
+   "Put the cubes in the other part. Count the cubes.",
    "So the parts are 30 and 5."
   ],
   "why": "35 is 3 tens and 5 ones. 3 tens is 30.",
@@ -128,8 +128,8 @@
   "goal": "We find: the parts of 50.",
   "steps": [
    "50 is the whole.",
-   "One part is the tens: the tens digit, then a 0.",
-   "The ones digit is 0. There are no ones.",
+   "Put the rods in one part. Count the rods in 10s.",
+   "There are no cubes. The other part is 0.",
    "So the parts are 50 and 0."
   ],
   "why": "50 is 5 tens and 0 ones.",
@@ -144,8 +144,8 @@
   "goal": "We find: the parts of 28.",
   "steps": [
    "28 is the whole.",
-   "One part is the tens: the tens digit, then a 0.",
-   "The other part is the ones digit.",
+   "Put the rods in one part. Count the rods in 10s.",
+   "Put the cubes in the other part. Count the cubes.",
    "So the parts are 20 and 8."
   ],
   "why": "28 is 2 tens and 8 ones. 2 tens is 20.",
@@ -160,8 +160,8 @@
   "goal": "We find: the parts of 35, in tens and ones.",
   "steps": [
    "35 is the whole.",
-   "One part is the tens: the tens digit, then a 0.",
-   "The other part is the ones digit.",
+   "Put the rods in one part. Count the rods in 10s.",
+   "Put the cubes in the other part. Count the cubes.",
    "So the parts are 30 and 5: 3 tens and 5 ones."
   ],
   "why": "35 is 3 tens and 5 ones. 3 tens is 30.",
@@ -177,8 +177,8 @@
   "goal": "We find: the parts of 41.",
   "steps": [
    "41 is the whole.",
-   "One part is the tens: the tens digit, then a 0.",
-   "The other part is the ones digit.",
+   "Put the rods in one part. Count the rods in 10s.",
+   "Put the cubes in the other part. Count the cubes.",
    "So the parts are 40 and 1."
   ],
   "why": "41 is 4 tens and 1 one. 4 tens is 40.",
@@ -193,8 +193,8 @@
   "goal": "We find: the parts of 34.",
   "steps": [
    "34 is the whole.",
-   "One part is the tens: the tens digit, then a 0.",
-   "The other part is the ones digit.",
+   "Put the rods in one part. Count the rods in 10s.",
+   "Put the cubes in the other part. Count the cubes.",
    "So the parts are 30 and 4."
   ],
   "why": "34 is 3 tens and 4 ones. 3 tens is 30.",
@@ -210,7 +210,7 @@
   "steps": [
    "Each rod is 1 ten. Count the rods.",
    "Each cube is 1 one. Count the cubes.",
-   "Count the tens in 10s, then count on the ones.",
+   "1 rod is 10. Count on the cubes from 10.",
    "So there are 1 ten and 4 ones: 14."
   ],
   "why": "The rods are the tens. The cubes are the ones.",
@@ -255,11 +255,11 @@
   "answer": "31 is the whole."
  },
  "wedo-3": {
-  "goal": "We decide: are the parts of 32 3 and 2?",
+  "goal": "We decide: is Tiny right about the parts of 32?",
   "steps": [
    "3 and 2 make 5, not 32.",
    "32 is 3 tens and 2 ones.",
-   "The tens part is the tens digit, then a 0.",
+   "3 rods are 3 tens. Count them in 10s.",
    "So circle False. The parts are 30 and 2."
   ],
   "why": "The 3 in 32 is 3 tens, so it is worth 30.",
@@ -275,7 +275,7 @@
   "steps": [
    "The whole is 23. One part is 20.",
    "20 is the tens part: 2 tens.",
-   "The other part is the ones digit.",
+   "The other part is the ones. Count the ones.",
    "So the missing part is 3."
   ],
   "why": "23 is 2 tens and 3 ones. 20 and 3 make 23.",

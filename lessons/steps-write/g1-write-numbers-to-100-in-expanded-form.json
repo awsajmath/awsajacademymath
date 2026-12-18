@@ -175,7 +175,7 @@
   "answer": "44 = 40 + 4."
  },
  "wedo-3": {
-  "goal": "We decide: is the missing number in ? = 4 + 80 48?",
+  "goal": "We decide: is the missing number 48?",
   "steps": [
    "Read each part. 80 is 8 tens. 4 is 4 ones.",
    "Write the tens digit first, then the ones digit.",

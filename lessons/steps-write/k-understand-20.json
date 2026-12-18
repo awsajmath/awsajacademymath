@@ -112,8 +112,8 @@
  "ido-1": {
   "goal": "We find: 20 = ? tens and 20 = ? ones.",
   "steps": [
-   "Count the full frames: 1 ten, 2 tens.",
-   "Count every counter: 10, then 11 to 20.",
+   "Count the full frames. Each full frame is 1 ten.",
+   "Count every counter. The first frame is 10. Count on.",
    "Each full frame is 1 ten and also 10 ones.",
    "So 20 is 2 tens. 20 is 20 ones."
   ],
@@ -301,7 +301,7 @@
   "steps": [
    "Count the counters in each frame.",
    "Each frame has only 1 counter.",
-   "1 and 1 make 2.",
+   "The frames are not full. Count all the counters.",
    "So circle False. It shows 2."
   ],
   "why": "20 needs 2 full frames. These frames are not full.",

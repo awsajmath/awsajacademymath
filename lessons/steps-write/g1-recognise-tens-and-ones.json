@@ -47,7 +47,7 @@
   "goal": "We find: the number on the ten frames.",
   "steps": [
    "Count the full frames in 10s: 10, 20, 30.",
-   "Count on 2 ones from 30.",
+   "Count on the counters from 30.",
    "So 3 tens is 30. 2 more ones: 32."
   ],
   "why": "3 tens is 30. 2 more ones make 32.",
@@ -63,7 +63,7 @@
   "goal": "We find: the number the rods and cubes show.",
   "steps": [
    "Count the tens in 10s: 10, 20, 30, 40.",
-   "Count on 7 ones from 40.",
+   "Count on the cubes from 40.",
    "So 4 tens is 40. 7 more ones: 47."
   ],
   "why": "4 tens is 40. 7 more ones make 47.",
@@ -96,7 +96,7 @@
   "goal": "We find: the number on the ten frames.",
   "steps": [
    "Count the full frames in 10s: 10, 20, 30.",
-   "Count on 7 ones from 30.",
+   "Count on the counters from 30.",
    "So 3 tens is 30. 7 more ones: 37."
   ],
   "why": "3 tens is 30. 7 more ones make 37.",
@@ -112,7 +112,7 @@
   "goal": "We find: the number the rods and cubes show.",
   "steps": [
    "Count the tens in 10s: 10, 20, 30, 40.",
-   "Count on 8 ones from 40.",
+   "Count on the cubes from 40.",
    "So 4 tens is 40. 8 more ones: 48."
   ],
   "why": "4 tens is 40. 8 more ones make 48.",
@@ -162,7 +162,7 @@
   "goal": "We find: the number the rods and cubes show.",
   "steps": [
    "Count the tens in 10s: 10, 20, 30, 40, 50, 60, 70.",
-   "Count on 2 ones from 70.",
+   "Count on the cubes from 70.",
    "So 7 tens is 70. 2 more ones: 72."
   ],
   "why": "7 tens is 70. 2 more ones make 72.",
@@ -178,7 +178,7 @@
   "goal": "We find: the number the rods and cubes show.",
   "steps": [
    "Count the tens in 10s: 10, 20, 30.",
-   "Count on 4 ones from 30.",
+   "Count on the cubes from 30.",
    "So 3 tens is 30. 4 more ones: 34."
   ],
   "why": "3 tens is 30. 4 more ones make 34.",
@@ -194,7 +194,7 @@
   "goal": "We find: the number the rods and cubes show.",
   "steps": [
    "Count the tens in 10s: 10, 20, 30, 40, 50.",
-   "Count on 6 ones from 50.",
+   "Count on the cubes from 50.",
    "So 5 tens is 50. 6 more ones: 56."
   ],
   "why": "5 tens is 50. 6 more ones make 56.",
@@ -210,7 +210,7 @@
   "goal": "We find: the number the rods and cubes show.",
   "steps": [
    "Count the tens in 10s: 10, 20, 30, 40.",
-   "Count on 5 ones from 40.",
+   "Count on the cubes from 40.",
    "So 4 tens is 40. 5 more ones: 45."
   ],
   "why": "4 tens is 40. 5 more ones make 45.",
@@ -226,7 +226,7 @@
   "goal": "We find: how many straws?",
   "steps": [
    "Each bundle is 10 straws. Count the bundles in 10s.",
-   "Touch each bundle: 6 bundles.",
+   "Touch each bundle as you count.",
    "There are no loose straws.",
    "So there are 6 tens and 0 ones: 60 straws."
   ],
@@ -243,7 +243,7 @@
   "goal": "We find: the number the rods and cubes show.",
   "steps": [
    "Count the tens in 10s: 10, 20, 30, 40, 50, 60, 70, 80.",
-   "Count on 3 ones from 80.",
+   "Count on the cubes from 80.",
    "So 8 tens is 80. 3 more ones: 83."
   ],
   "why": "8 tens is 80. 3 more ones make 83.",

@@ -114,7 +114,6 @@
   "goal": "We find: the number on the ten frames.",
   "steps": [
    "A full frame is 10.",
-   "Count the empty spaces in the next frame: 2.",
    "Count the counters in the next frame.",
    "Count on those ones from 10.",
    "So 1 ten and 8 ones is 18."
@@ -122,7 +121,7 @@
   "why": "10 and 8 more is 18.",
   "say": [
    "A full frame is 10.",
-   "2 empty spaces: 8 ones.",
+   "Count on the ones.",
    "1 ten and 8 ones is 18."
   ],
   "answer": "1 ten and 8 ones is 18.",
@@ -265,7 +264,7 @@
   "goal": "We find: the number on the ten frames.",
   "steps": [
    "The full frame is 10.",
-   "Count on 7 ones from 10.",
+   "Count on the counters from 10.",
    "So 10 and 7 more is 17."
   ],
   "why": "1 ten is 10. 7 more ones make 17.",
@@ -332,16 +331,16 @@
   "goal": "We find: how to draw 18 on ten frames.",
   "steps": [
    "Fill the first ten frame: 10 counters.",
-   "18 is 1 ten and 8 ones.",
+   "18 is 1 ten and some ones.",
    "Draw the ones in the next frame.",
-   "Check: the next frame has 2 empty spaces.",
+   "Check: count on from 10 to 18.",
    "So draw 10 counters in the first frame and 8 in the second frame."
   ],
   "why": "10 and 8 more is 18.",
   "say": [
    "Fill the first frame.",
    "Draw 8 ones.",
-   "2 empty spaces."
+   "10 and 8 more is 18."
   ],
   "answer": "Draw 10 counters in the first frame and 8 in the second frame."
  },
@@ -383,7 +382,7 @@
   "goal": "We find: the number on the ten frames.",
   "steps": [
    "The full frame is 10.",
-   "Count on 8 ones from 10.",
+   "Count on the counters from 10.",
    "So 10 and 8 more is 18."
   ],
   "why": "1 ten is 10. 8 more ones make 18.",

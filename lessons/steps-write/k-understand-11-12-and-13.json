@@ -53,7 +53,7 @@
   ],
   "why": "1 ten is 10. 2 more ones make 12.",
   "say": [
-   "Count the tens in 10s.",
+   "1 ten is 10.",
    "Then count on the ones.",
    "1 ten and 2 ones is 12."
   ],
@@ -62,34 +62,34 @@
  "wedo-1": {
   "goal": "We find: 13 = ? ten and ? ones.",
   "steps": [
-   "Say 13.",
-   "The first digit tells the tens.",
-   "The last digit tells the ones.",
-   "So 13 = 1 ten and 3 ones."
+   "Draw 13 counters. Fill a ten frame first.",
+   "Count the full frames. Each full frame is 1 ten.",
+   "Count the counters in the next frame. That is the ones.",
+   "So 13 has 1 ten and 3 ones."
   ],
-  "why": "In 13, the 1 is in the tens place and the 3 is in the ones place.",
+  "why": "1 full frame is 1 ten. 3 more counters are 3 ones.",
   "say": [
-   "Say 13.",
-   "First digit: tens. Last digit: ones.",
-   "13 is 1 ten, 3 ones."
+   "Fill a ten frame first.",
+   "The full frame is 1 ten.",
+   "13 has 1 ten, 3 ones."
   ],
-  "answer": "13 = 1 ten and 3 ones."
+  "answer": "13 has 1 ten and 3 ones."
  },
  "youdo-0": {
   "goal": "We find: 12 = ? ten and ? ones.",
   "steps": [
-   "Say 12.",
-   "The first digit tells the tens.",
-   "The last digit tells the ones.",
-   "So 12 = 1 ten and 2 ones."
+   "Draw 12 counters. Fill a ten frame first.",
+   "Count the full frames. Each full frame is 1 ten.",
+   "Count the counters in the next frame. That is the ones.",
+   "So 12 has 1 ten and 2 ones."
   ],
-  "why": "In 12, the 1 is in the tens place and the 2 is in the ones place.",
+  "why": "1 full frame is 1 ten. 2 more counters are 2 ones.",
   "say": [
-   "Say 12.",
-   "First digit: tens. Last digit: ones.",
-   "12 is 1 ten, 2 ones."
+   "Fill a ten frame first.",
+   "The full frame is 1 ten.",
+   "12 has 1 ten, 2 ones."
   ],
-  "answer": "12 = 1 ten and 2 ones."
+  "answer": "12 has 1 ten and 2 ones."
  },
  "exit-1": {
   "goal": "We find: 1 ten and 3 ones = ?",
@@ -100,7 +100,7 @@
   ],
   "why": "1 ten is 10. 3 more ones make 13.",
   "say": [
-   "Count the tens in 10s.",
+   "1 ten is 10.",
    "Then count on the ones.",
    "1 ten and 3 ones is 13."
   ],
@@ -110,18 +110,18 @@
  "youdo-1": {
   "goal": "We find: 13 = ? ten and ? ones.",
   "steps": [
-   "Say 13.",
-   "The first digit tells the tens.",
-   "The last digit tells the ones.",
-   "So 13 = 1 ten and 3 ones."
+   "Draw 13 counters. Fill a ten frame first.",
+   "Count the full frames. Each full frame is 1 ten.",
+   "Count the counters in the next frame. That is the ones.",
+   "So 13 has 1 ten and 3 ones."
   ],
-  "why": "In 13, the 1 is in the tens place and the 3 is in the ones place.",
+  "why": "1 full frame is 1 ten. 3 more counters are 3 ones.",
   "say": [
-   "Say 13.",
-   "First digit: tens. Last digit: ones.",
-   "13 is 1 ten, 3 ones."
+   "Fill a ten frame first.",
+   "The full frame is 1 ten.",
+   "13 has 1 ten, 3 ones."
   ],
-  "answer": "13 = 1 ten and 3 ones."
+  "answer": "13 has 1 ten and 3 ones."
  },
  "youdo-4": {
   "goal": "We find: how many tens? How many ones?",
@@ -257,7 +257,7 @@
   "goal": "We find: the number on the ten frames.",
   "steps": [
    "The full frame is 10.",
-   "Count on 1 one from 10.",
+   "Count on the counters from 10.",
    "So 10 and 1 more is 11."
   ],
   "why": "1 ten is 10. 1 more one makes 11.",

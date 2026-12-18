@@ -131,7 +131,7 @@
   "steps": [
    "Each rod is 1 ten. Count the rods.",
    "Each cube is 1 one. Count the cubes.",
-   "Count the tens in 10s, then count on the ones.",
+   "1 rod is 10. Count on the cubes from 10.",
    "So there are 1 ten and 8 ones: 18."
   ],
   "why": "The rods are the tens. The cubes are the ones.",
@@ -216,7 +216,7 @@
   "steps": [
    "Each rod is 1 ten. Count the rods.",
    "Each cube is 1 one. Count the cubes.",
-   "Count the tens in 10s, then count on the ones.",
+   "1 rod is 10. Count on the cubes from 10.",
    "So there are 1 ten and 6 ones: 16."
   ],
   "why": "The rods are the tens. The cubes are the ones.",

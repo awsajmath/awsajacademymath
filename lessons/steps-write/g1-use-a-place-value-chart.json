@@ -364,5 +364,21 @@
    "6 in Tens, 0 in Ones."
   ],
   "answer": "6 in Tens, 0 in Ones."
+ },
+ "pre-1": {
+  "goal": "We find: 43 = ? tens and ? ones.",
+  "steps": [
+   "Say 43.",
+   "The first digit tells the tens.",
+   "The last digit tells the ones.",
+   "So 43 is 4 tens and 3 ones."
+  ],
+  "why": "In 43, the 4 is in the tens place and the 3 is in the ones place.",
+  "say": [
+   "Say 43.",
+   "First digit: tens. Last digit: ones.",
+   "43 is 4 tens, 3 ones."
+  ],
+  "answer": "43 is 4 tens and 3 ones."
  }
 }

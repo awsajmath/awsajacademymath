@@ -48,7 +48,7 @@
   "goal": "We find: the number the tens and ones show.",
   "steps": [
    "Count the tens in 10s: 10, 20, 30, 40, 50, 60.",
-   "Count on 8 ones from 60.",
+   "Count on the cubes from 60.",
    "So 6 tens is 60. 8 more ones: 68."
   ],
   "why": "6 tens is 60. 8 more ones make 68.",

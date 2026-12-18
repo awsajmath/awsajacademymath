@@ -69,7 +69,7 @@
   ],
   "why": "1 ten is 10. 3 more ones make 13.",
   "say": [
-   "Count the tens in 10s.",
+   "1 ten is 10.",
    "Then count on the ones.",
    "1 ten and 3 ones is 13."
   ],
@@ -179,7 +179,7 @@
   "steps": [
    "The whole is 16.",
    "One part is 10: 1 ten.",
-   "The other part is the ones digit.",
+   "The other part is the ones. Count the ones.",
    "So 16 is 10 and 6."
   ],
   "why": "16 is 1 ten and 6 ones.",
@@ -194,7 +194,7 @@
   "goal": "We find: the number on the ten frames.",
   "steps": [
    "The full frame is 10.",
-   "Count on 6 ones from 10.",
+   "Count on the counters from 10.",
    "So 10 and 6 more is 16."
   ],
   "why": "1 ten is 10. 6 more ones make 16.",
@@ -210,7 +210,7 @@
   "goal": "We find: the number on the ten frames.",
   "steps": [
    "The full frame is 10.",
-   "Count on 5 ones from 10.",
+   "Count on the counters from 10.",
    "So 10 and 5 more is 15."
   ],
   "why": "1 ten is 10. 5 more ones make 15.",
@@ -226,12 +226,12 @@
   "goal": "We find: the number the rod and cubes show.",
   "steps": [
    "1 ten is 10.",
-   "Count on 4 ones from 10.",
+   "Count on the cubes from 10.",
    "So 1 ten is 10. 4 more ones: 14."
   ],
   "why": "1 ten is 10. 4 more ones make 14.",
   "say": [
-   "Count the tens in 10s.",
+   "1 ten is 10.",
    "Then count on the ones.",
    "1 ten and 4 ones is 14."
   ],
@@ -242,7 +242,7 @@
   "goal": "We find: the number on the ten frames.",
   "steps": [
    "The full frame is 10.",
-   "Count on 4 ones from 10.",
+   "Count on the counters from 10.",
    "So 10 and 4 more is 14."
   ],
   "why": "1 ten is 10. 4 more ones make 14.",
@@ -292,7 +292,7 @@
   "steps": [
    "The whole is 15.",
    "One part is 10: 1 ten.",
-   "The other part is the ones digit.",
+   "The other part is the ones. Count the ones.",
    "So 15 is 10 and 5."
   ],
   "why": "15 is 1 ten and 5 ones.",

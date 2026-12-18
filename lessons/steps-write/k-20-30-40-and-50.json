@@ -139,13 +139,13 @@
  "youdo-2": {
   "goal": "We find: how many tens? What number?",
   "steps": [
-   "Each full rod is 1 ten. Count the rods.",
+   "Each rod is 1 ten. Count the rods.",
    "Count in 10s, 1 rod at a time.",
    "So there are 5 tens. 5 tens = 50."
   ],
   "why": "Each rod is 10. 10, 20, 30, 40, 50: 5 tens is 50.",
   "say": [
-   "A full rod is 1 ten.",
+   "A rod is 1 ten.",
    "Count in 10s.",
    "5 tens is 50."
   ],
@@ -275,7 +275,7 @@
  "youdo-4": {
   "goal": "We find: 2 full frames in ones and in tens.",
   "steps": [
-   "Count every counter in 10s: 10, then 20.",
+   "Each full frame has 10 counters. Count the counters in 10s.",
    "A full frame is 1 ten. Count the frames.",
    "Each frame is 10 ones and also 1 ten.",
    "So 2 full frames is 20 ones. It is also 2 tens."

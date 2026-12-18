@@ -278,8 +278,7 @@
  "youdo-5": {
   "goal": "We find: 6 tens = ? and ? tens = 80.",
   "steps": [
-   "6 tens: count in 10s, 6 tens.",
-   "That is 60.",
+   "6 tens: count in 10s. Say 6 tens.",
    "80: count in 10s to 80. Count the tens you say.",
    "So 6 tens = 60 and 8 tens = 80."
   ],

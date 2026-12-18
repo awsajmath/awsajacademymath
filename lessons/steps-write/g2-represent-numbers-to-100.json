@@ -63,7 +63,7 @@
   "goal": "We find: the number the tens and ones show.",
   "steps": [
    "Count the tens in 10s: 10, 20, 30, 40, 50.",
-   "Count on 6 ones from 50.",
+   "Count on the cubes from 50.",
    "So 5 tens is 50. 6 more ones: 56."
   ],
   "why": "5 tens is 50. 6 more ones make 56.",
@@ -73,6 +73,54 @@
    "5 tens and 6 ones is 56."
   ],
   "answer": "5 tens and 6 ones is 56.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "pre-1": {
+  "goal": "We find: 10 ones = ? ten.",
+  "steps": [
+   "Count 10 ones.",
+   "Ring the 10 ones.",
+   "Exchange them for a ten. Count the rings.",
+   "So 10 ones = 1 ten."
+  ],
+  "why": "10 ones make 1 ten. We exchange 10 ones for 1 ten.",
+  "say": [
+   "Count 10 ones.",
+   "Exchange them for a ten.",
+   "10 ones make 1 ten."
+  ],
+  "answer": "10 ones = 1 ten."
+ },
+ "pre-2": {
+  "goal": "We find: 1 ten and 4 ones = ? cubes.",
+  "steps": [
+   "1 ten is 10 cubes.",
+   "Count on 4 cubes from 10.",
+   "So there are 14 cubes."
+  ],
+  "why": "1 ten is 10 cubes. 4 more cubes make 14.",
+  "say": [
+   "1 ten is 10.",
+   "Count on 4 more.",
+   "There are 14 cubes."
+  ],
+  "answer": "There are 14 cubes."
+ },
+ "ido-1": {
+  "goal": "We find: ? tens and ? ones. The number is ?",
+  "steps": [
+   "Each rod is 1 ten. Count the rods.",
+   "Each cube is 1 one. Count the cubes.",
+   "Count the rods in 10s. Then count on the cubes.",
+   "So there are 4 tens and 2 ones. The number is 42."
+  ],
+  "why": "4 tens is 40. 2 more ones make 42.",
+  "say": [
+   "Count the rods in 10s.",
+   "Then count on the cubes.",
+   "4 tens and 2 ones is 42."
+  ],
+  "answer": "There are 4 tens and 2 ones. The number is 42.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  }
 }
