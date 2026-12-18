@@ -115,7 +115,7 @@ L = dict(
              work=frame(f'2 + 2 + 2 + 2 = {BOX}'), a="Circle each column of 2. 2 + 2 + 2 + 2 = 8"),
         dict(stars=3, prompt="5 plates. 0 on each plate. Circle how many altogether.", svg=NC(plates([0] * 5, r=10)),
              work=mc(["0", "1", "5", "50"]), a="a) 0 (5 groups of 0 is 0)"),
-        dict(stars=3, prompt="Filip has 5 equal groups of 3. Draw more counters to make 5 equal groups of 4.", svg=WR(arr(5, 3, r=11, gap=32)),
+        dict(stars=3, prompt="Faisal has 5 equal groups of 3. Draw more counters to make 5 equal groups of 4.", svg=WR(arr(5, 3, r=11, gap=32)),
              work=frame(f'I drew {BOX} more counters.'), a="1 more in each row: 5 more counters (15 to 20)"),
     ],
     exit=[
@@ -148,7 +148,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>“Looks different, so not equal”:</b> “Count each group. Same number? Then equal.”</li><li><b>Makes unequal groups when sharing:</b> “Deal them one by one.”</li></ul>
 <h4>If stuck</h4><p>Use 2 groups of 2 first, then return to the question.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep counters and paper plates on the tables.</p>
-<h4>Skip if overloaded</h4><p>Protect: recognize, make and describe equal groups. Leave the ★★★ zero and Filip problems until the stem is secure.</p>""",
+<h4>Skip if overloaded</h4><p>Protect: recognize, make and describe equal groups. Leave the ★★★ zero and Faisal problems until the stem is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Make 4 equal groups of 3: 12 altogether. Shows: makes equal groups and finds the total.</li><li>Equal or not equal, and why. Shows: recognizes and justifies.</li></ul>
 <h4>Show call</h4><p>Show one equal and one unequal set. “Which is equal? How do you know?”</p>""",
     "Sheet": sheet_guide("“There are ___ equal groups of ___.” “There are ___ altogether.” “They are equal because each group has the same number.”",

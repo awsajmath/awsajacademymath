@@ -10,7 +10,7 @@
   {"n": 8, "say": "Let's check if the orange is cut in half.", "ask": "Is the orange cut in half?", "look_for": {"right": "Yes. The whole is split into 2 equal parts.", "mistake": "Says No: does not see the 2 parts are equal."}},
   {"n": 9, "say": "Tiny says the cake is cut in half.", "ask": "Is Tiny right?", "look_for": {"right": "No. The parts are not equal.", "mistake": "Says Yes because there are 2 parts."}},
   {"n": 10, "say": "Let's find the orange that is cut in half.", "ask": "Which orange is cut in half?", "look_for": {"right": "B", "mistake": "Circles A: does not check the parts are equal."}},
-  {"n": 11, "say": "Kim and Max each shade a half.", "ask": "Who is right?", "look_for": {"right": "both", "mistake": "Says only Kim: thinks halves must look the same."}},
+  {"n": 11, "say": "Khadija and Majid each shade a half.", "ask": "Who is right?", "look_for": {"right": "both", "mistake": "Says only Khadija: thinks halves must look the same."}},
   {"n": 12, "say": "Let's find the shapes that show a half.", "ask": "Which shapes show a half?", "look_for": {"right": "A and C", "mistake": "Circles B: does not check the parts are equal."}},
   {"n": 13, "say": "Let's check if half of the square is shaded.", "ask": "Is half of the square shaded?", "look_for": {"right": "No", "mistake": "Circles Yes because a part is shaded."}},
   {"n": 14, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "A", "mistake": "Guesses without looking at the picture."}},

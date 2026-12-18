@@ -16,6 +16,21 @@ function plurals(list, vals, H, what) {
 function teenBand(n) { return n >= 11 && n <= 15 ? 0 : n >= 16 && n <= 19 ? 1 : 2; }
 function terms(side, H) { return side.split(' + ').map((x) => (x.trim() === '[]' ? null : H.num(x))); }
 
+// number words written here on their own (not regen.js words): 481,384 -> four hundred eighty-one thousand, three hundred eighty-four
+const ONE = 'zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen'.split(' ');
+const TEN = ',,twenty,thirty,forty,fifty,sixty,seventy,eighty,ninety'.split(',');
+function upTo999(n) {
+  const h = Math.floor(n / 100), r = n % 100, out = [];
+  if (h) out.push(ONE[h] + ' hundred');
+  if (r) out.push(r < 20 ? ONE[r] : TEN[Math.floor(r / 10)] + (r % 10 ? '-' + ONE[r % 10] : ''));
+  return out.join(' ');
+}
+function numberWords(n) {
+  const out = [];
+  [[1e6, ' million'], [1e3, ' thousand'], [1, '']].forEach(([u, name]) => { const q = Math.floor(n / u) % 1000; if (q) out.push(upTo999(q) + name); });
+  return out.join(', ');
+}
+
 module.exports = {
   solve: {
     pv_parts(p, H) {
@@ -191,6 +206,100 @@ module.exports = {
       return { answer: [H.fmt(f)], score: [Math.round(Math.log10(f)), D(big)] };
     },
 
+    pv_inwords(p, H) {
+      const m = /^Write ([\d,]+) in words\.$/.exec(p.prompt);
+      H.ok(!!m && !p.frame, 'pv_inwords: the prompt names the number');
+      const n = H.num(m[1]);
+      // the picture (when there is one) splits the number into parts that add up to it
+      if (p.picture) {
+        const t = H.svgTexts(p.picture).map(H.num);
+        H.ok(t[0] === n && t.length >= 3 && t.slice(1).reduce((a, b) => a + b, 0) === n, 'pv_inwords: the parts add up to the whole');
+      }
+      const w = numberWords(n);
+      return { answer: [w], value: (a) => H.parseWords(a) === n && /^[a-z ,-]+$/.test(a), score: [D(n), n < 100 ? (n < 20 ? 0 : n % 10 ? 2 : 1) : zeroInside(n) ? 1 : 0] };
+    },
+
+    pv_multtens(p, H) {
+      const pm = /^Find ([\d,]+) (×|÷) ([\d,]+)\.$/.exec(p.prompt);
+      H.ok(!!pm, 'pv_multtens: Find a × b. or a ÷ b.');
+      const A = H.num(pm[1]), B = H.num(pm[3]), op = pm[2], want = op === '×' ? A * B : A / B;
+      H.ok(Number.isInteger(want), 'pv_multtens: a whole-number answer');
+      const UNITV = { tens: 10, hundreds: 100 };
+      const term = (s) => { const m = /^([\d,]+)(?: (tens|hundreds))?$/.exec(s.trim()); H.ok(!!m, 'pv_multtens: a term reads ' + s); return H.num(m[1]) * (m[2] ? UNITV[m[2]] : 1); };
+      const answer = [];
+      const lines = p.frame.split('\n');
+      H.ok(lines.length >= 2 && lines.length <= 3, 'pv_multtens: 2 or 3 lines');
+      lines.forEach((ln, i) => {
+        const m = /^(.+?) (×|÷) (.+?) = (\[\]|[\d,]+)(?: (tens|hundreds))?$/.exec(ln);
+        H.ok(!!m, 'pv_multtens: the line reads as expected: ' + ln);
+        const x = term(m[1]), y = term(m[3]), val = m[2] === '×' ? x * y : x / y, u = m[5] ? UNITV[m[5]] : 1;
+        H.ok(m[2] === op, 'pv_multtens: every line uses the same operation');
+        const got = val / u;
+        H.ok(Number.isInteger(got) && got >= 2, 'pv_multtens: a whole count, never 1 (plural units)');
+        if (m[4] === '[]') answer.push(H.fmt(got)); else H.ok(H.num(m[4]) === got, 'pv_multtens: a filled line is right');
+        if (i === lines.length - 1) H.ok(val === want && !m[5], 'pv_multtens: the last line is the problem itself');
+      });
+      const strip = (n) => { while (n % 10 === 0) n /= 10; return n; };
+      const fact = op === '×' ? strip(A) * strip(B) : strip(want) * strip(B);
+      return { answer, score: [fact <= 10 ? 0 : fact <= 20 ? 1 : fact <= 99 ? 2 : 3] };
+    },
+
+    ml_now(p, H) {
+      const objs = H.lessonObjs(p.picture), kinds = new Set(objs.map((o) => o.kind));
+      H.ok(objs.length >= 1 && objs.every((o) => o.real) && kinds.size === 1, 'ml_now: one kind of checked lesson object');
+      const kind = objs[0].kind, more = /data-more="1"/.test(p.picture), off = (p.picture.match(/data-off="1"/g) || []).length;
+      H.ok(more !== (off === 1) && off <= 1, 'ml_now: 1 more beside the frame, or 1 crossed out');
+      const n = more ? objs.length - 1 : objs.length, m = more ? n + 1 : n - 1;
+      const txt = p.prompt + ' ' + p.frame;
+      const said = /^(?:There (?:are|is) )?(\d+) /.exec(p.prompt) || /than (\d+) is/.exec(p.frame);
+      H.ok(!!said && H.num(said[1]) === n, 'ml_now: the number in the words is the number drawn');
+      H.ok(more ? /\b1 more\b|Add 1 more/.test(txt) && !/less|away/.test(txt) : /taken away|Take 1|1 less/.test(txt) && !/more/.test(txt), 'ml_now: the words say 1 more or 1 less, as drawn');
+      H.ok(p.prompt.indexOf(H.OBJ[kind][n === 1 ? 'one' : 'many']) >= 0 || /^(Add|Take) 1/.test(p.prompt), 'ml_now: the words name the things drawn');
+      const mx = Math.max(n, m), out = { answer: [String(m)], score: [mx <= 5 ? 0 : mx <= 9 ? 1 : mx === 10 ? 2 : mx <= 19 ? 3 : mx === 20 ? 4 : mx <= 29 ? 5 : 6] };
+      if (p.choices) out.correct = p.choices.items.map((x, i) => (H.num(x) === m ? i : -1)).filter((i) => i >= 0);
+      return out;
+    },
+
+    nl_interval(p, H) {
+      const svg = p.picture;
+      H.ok(/aria-label="number line"/.test(svg), 'nl_interval: draws a number line');
+      const ticks = [...svg.matchAll(/<line x1="([\d.]+)" y1="([\d.]+)" x2="\1" y2="([\d.]+)"/g)].map((m) => +m[1]).sort((a, b) => a - b);
+      const labels = [...svg.matchAll(/<text x="([\d.]+)"[^>]*>([^<]*)<\/text>/g)].map((m) => ({ x: +m[1], v: H.num(m[2]) })).sort((a, b) => a.x - b.x);
+      H.ok(labels.length === 2, 'nl_interval: only the two ends are labelled');
+      const k = ticks.length - 1, gap = (ticks[k] - ticks[0]) / k;
+      H.ok(k >= 2 && ticks.every((x, i) => Math.abs(x - (ticks[0] + i * gap)) < 0.05), 'nl_interval: equal intervals');
+      H.ok(Math.abs(labels[0].x - ticks[0]) < 0.05 && Math.abs(labels[1].x - ticks[k]) < 0.05, 'nl_interval: the labels sit on the end marks');
+      const a = labels[0].v, b = labels[1].v, w = (b - a) / k;
+      H.ok(Number.isInteger(w) && w > 0, 'nl_interval: each interval is a whole number');
+      const m = /from ([\d,]+) to ([\d,]+) (?:with|has) (\d+) (?:intervals|equal parts)/.exec(p.prompt);
+      if (m) H.ok(H.num(m[1]) === a && H.num(m[2]) === b && +m[3] === k, 'nl_interval: the words match the line');
+      const count = /^Count the intervals\./.test(p.prompt);
+      const fe = /^([\d,]+) to ([\d,]+): (.*)$/.exec(p.frame), rest = fe ? fe[3] : p.frame;
+      if (fe) H.ok(H.num(fe[1]) === a && H.num(fe[2]) === b, 'nl_interval: the sentence names the ends of the line');
+      H.ok(count ? rest === '[] intervals' : /^[Ee]ach interval is (?:worth )?\[\]\.$/.test(rest), 'nl_interval: the sentence asks for the right thing');
+      const band = b <= 20 ? 0 : b <= 100 ? 1 : b <= 1000 ? 2 : b <= 1000000 ? 3 : 4;
+      return { answer: [H.fmt(count ? k : w)], score: [band, a > 0 ? 1 : 0] };
+    },
+
+    pw_all(p, H) {
+      const groups = p.picture.split('<g data-group="').slice(1).map((g) => H.lessonObjs('<g data-group="' + g));
+      H.ok(groups.length >= 2 && groups.every((g) => g.length >= 1 && g.every((o) => o.real)), 'pw_all: 2 or 3 groups of checked lesson objects');
+      const kinds = new Set([].concat(...groups).map((o) => o.kind));
+      H.ok(kinds.size === 1, 'pw_all: one kind of thing');
+      const parts = groups.map((g) => g.length), w = parts.reduce((a, b) => a + b, 0);
+      const here = /^(\d+) here and (\d+) here\./.exec(p.prompt);
+      if (here) H.ok(+here[1] === parts[0] && +here[2] === parts[1], 'pw_all: the numbers said are the groups drawn');
+      const named = /^Count the (\w+) in each place\./.exec(p.prompt);
+      if (named) H.ok(H.OBJ[[...kinds][0]].many === named[1] && parts.length === 3, 'pw_all: the words name the things, 3 places');
+      if (/^Count the spots\./.test(p.prompt)) H.ok([...kinds][0] === 'counter', 'pw_all: spots are counters');
+      const things = /^Count the (\w+)\. Circle how many in all\./.exec(p.prompt);
+      if (things) H.ok(H.OBJ[[...kinds][0]].many === things[1], 'pw_all: the words name the things');
+      H.ok(/Circle (how many|the whole|the number)/.test(p.prompt), 'pw_all: the prompt asks to circle');
+      const it = p.choices.items.map(Number);
+      H.ok(it.every((x, i) => i === 0 || it[i - 1] < x), 'pw_all: the numbers to circle are in order');
+      return { answer: [String(w)], correct: it.map((x, i) => (x === w ? i : -1)).filter((i) => i >= 0), score: [w <= 2 ? 0 : w <= 5 ? 1 : w <= 8 ? 2 : 3] };
+    },
+
     pv_commas(p, H) {
       const m = /^(\d+) = \[\]$/.exec(p.frame);
       H.ok(!!m && p.prompt === 'Write the number with commas.', 'pv_commas: a number with no commas');
@@ -210,7 +319,12 @@ module.exports = {
     tf_frame: [{}, { q: 'ten' }, { ask: 'shows' }, { ask: 'shows', yn: 1 }],
     round_range: [{ place: 10 }, { place: 100 }, { place: 1000 }, { place: 10000 }, { place: 100, ask: 'greatest' }],
     pv_times: [{}, { q: 'size' }],
-    pv_commas: [{}]
+    pv_commas: [{}],
+    pv_multtens: [{ form: 'ot' }, { form: 'to' }, { form: 'tt' }, { form: 'td' }, { form: 'hd' }, { form: 'dt' }, { form: 'ot', fill: 1 }, { form: 'ot', short: 1 }, { form: 'tt', short: 1 }],
+    ml_now: [{ dir: 'more' }, { dir: 'less' }, { dir: 'more', form: 'circle' }, { dir: 'less', form: 'circle' }, { dir: 'more', q: 'there', obj: 'cubes', grades: 'K' }, { dir: 'less', q: 'take', obj: 'cube', grades: 'K' }, { dir: 'more', q: 'cnt', grades: 'K' }, { dir: 'less', q: 'cnt', grades: 'K' }, { dir: 'more', obj: 'strawberries' }],
+    nl_interval: [{}, { q: 'complete' }, { q: 'words', grades: 'G2 G3 G4 G5' }, { q: 'parts', grades: 'G4 G5' }, { ask: 'count' }],
+    pw_all: [{}, { q: 'here' }, { q: 'all' }, { q: 'whole' }, { q: 'place', groups: 3, obj: 'ducks' }, { q: 'tray' }, { q: 'spots' }, { q: 'parts' }, { q: 'things', obj: 'flowers' }],
+    pv_inwords: [{}, { kind: 'dec' }, { kind: 'n' }]
   },
   // Yes and No (True and False) come up about evenly on the statement cards
   extra(H, R) {

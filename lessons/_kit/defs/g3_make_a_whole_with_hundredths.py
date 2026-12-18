@@ -67,7 +67,7 @@ L = dict(
              a="No. 0.6 is 60 hundredths. 60 + 40 = 100, so 0.6 + 0.4 = 1.",
              notes="ASK: 'How many hundredths is 0.6?' Count the columns: 6 tenths = 60 hundredths. "
                    "SAY: 'Tiny used 6 + 94 = 100. But 0.6 is 60 hundredths, not 6. 60 + 40 = 100, so 0.6 + 0.4 = 1.'"),
-        dict(prompt="Jo has 1 m of string (100 cm). Jo cuts 36 cm for Kim. Jo cuts 22 cm for Mo. How much string is left?",
+        dict(prompt="Joud has 1 m of string (100 cm). Joud cuts 36 cm for Khadija. Joud cuts 22 cm for Mo. How much string is left?",
              work=frame(f'{BOX} cm') + frame(f'{BOX} m'),
              a="42 cm = 0.42 m (36 + 22 = 58, 100 − 58 = 42)",
              notes="SAY: '1 m is 100 cm. So 1 cm is 1 hundredth of a meter.' Add the cuts: 36 + 22 = 58. "
@@ -83,7 +83,7 @@ L = dict(
              work=frame(f'{BOX} + {BOX} = 1'), a="0.52 + 0.48 = 1"),
         dict(stars=2, prompt="Circle the 2 bonds that make 1 whole.",
              work=choices(["0.4 + 0.6", "0.04 + 0.6", "0.37 + 0.63", "0.5 + 0.05"]), a="0.4 + 0.6 and 0.37 + 0.63"),
-        dict(stars=3, prompt="Jo has QR 1. Jo spends QR 0.45. How much money is left?",
+        dict(stars=3, prompt="Joud has QR 1. Joud spends QR 0.45. How much money is left?",
              svg=notes_svg([1], w=110, h=58), work=frame(f'QR {BOX}'), a="QR 0.55"),
         dict(stars=3, wide=True, prompt="Complete.", svg=pw("1", ["0.25", "0.25", "?"], r=40, gap=14, fs=22),
              work=frame(f'0.25 + 0.25 + {BOX} = 1'), a="0.5 (or 0.50)"),
@@ -240,7 +240,7 @@ for p, g in zip(L["youdo"], [
         steps=["QR 1 is 100 dirhams.", "45 + 55 = 100.", "Write QR 0.55."],
         tools=[{"k": "coins", "bills": [1], "price": "QR 0.45"}, {"k": "decimalgrid", "grid": 100, "shaded": 45}],
         point="★★★ QR 1 = 100 dirhams, so money bonds to QR 1 are bonds to 100.",
-        tell="“QR 1 is 100 dirhams.”", ell="Frame: “Jo has QR ___ left.”",
+        tell="“QR 1 is 100 dirhams.”", ell="Frame: “Joud has QR ___ left.”",
         tier2="Use play coins to count on from 0.45 to 1.", watch="Writing QR 0.65. Response: “Do 45 and 65 make 100?”",
         reveals="Uses bonds to 1 with money."),
     _gd(intro="In this problem we make 1 whole with 3 parts.",

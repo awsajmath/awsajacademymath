@@ -112,10 +112,10 @@
   {
    "n": 13,
    "say": "Draw the area model for 23 × 57 and check each part.",
-   "ask": "Is Eva right?",
+   "ask": "Is Eman right?",
    "look_for": {
-    "right": "False. Eva missed 20 × 7 and 3 × 50. 1,000 + 140 + 150 + 21 = 1,311.",
-    "mistake": "Agrees with Eva: uses only 2 parts."
+    "right": "False. Eman missed 20 × 7 and 3 × 50. 1,000 + 140 + 150 + 21 = 1,311.",
+    "mistake": "Agrees with Eman: uses only 2 parts."
    }
   },
   {

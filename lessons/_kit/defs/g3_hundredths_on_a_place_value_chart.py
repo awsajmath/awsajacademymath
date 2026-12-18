@@ -56,7 +56,7 @@ L = dict(
              notes="SAY: 'Stop! 10 hundredths make 1 tenth.' Each full column of the square is 1 tenth: 8 columns. 7 squares left. '87 hundredths is 8 tenths and 7 hundredths: 0.87.'"),
     ],
     wedo=[
-        dict(prompt="Ron says, “3.50 is not the same as 3.5.” Do you agree?", svg=dpv(3, 5, 0, cw=110, r=14),
+        dict(prompt="Rashid says, “3.50 is not the same as 3.5.” Do you agree?", svg=dpv(3, 5, 0, cw=110, r=14),
              work=choices(["Agree", "Disagree"]), a="Disagree. 0 hundredths adds nothing: 3.50 = 3.5.",
              notes="ASK: 'How many hundredths?' (0.) SAY: 'The 0 at the end adds nothing. 3.50 and 3.5 are the same number.' Compare with 3.05: there the 0 holds the tenths."),
         dict(prompt="Draw counters to show 0.24.", svg=dpv(0, 0, 0, mode="blank", cw=110),
@@ -101,7 +101,7 @@ L["guide"] = {
     "I Do": """<h4>Teaching route</h4><ol><li>3.25: count each column, write it.</li><li>3.03: an empty tenths place needs a 0.</li><li>87 hundredths: exchange 10 hundredths for 1 tenth: 0.87.</li></ol>
 <h4>Watch for</h4><ul><li><b>Reading 0.35 as “35”:</b> “Which column? 3 tenths and 5 hundredths.”</li><li><b>2.5 for 2.05:</b> “0 tenths: we still write the 0.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A names the column, partner B says how many; swap.</p>
-<h4>Watch for</h4><ul><li><b>Ron (3.50 ≠ 3.5):</b> “0 hundredths adds nothing.”</li><li><b>7 tenths = 7 hundredths:</b> “Each tenth is 10 hundredths.”</li></ul>
+<h4>Watch for</h4><ul><li><b>Rashid (3.50 ≠ 3.5):</b> “0 hundredths adds nothing.”</li><li><b>7 tenths = 7 hundredths:</b> “Each tenth is 10 hundredths.”</li></ul>
 <h4>If stuck</h4><p>Ones and tenths only first, then add hundredths.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Decimal counters and a blank chart on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: read and write numbers from the chart, the placeholder 0. Leave the ★★★ problems until reading the chart is secure.</p>""",
@@ -161,12 +161,12 @@ for p, gg in zip(L["ido"], [
         watch="Counting one by one and losing count. Response: “Count the full columns.”"),
 ]): p["guide"] = gg
 for p, gg in zip(L["wedo"], [
-    _gd(intro="In this problem we check Ron. Ron says 3.50 is not 3.5.",
+    _gd(intro="In this problem we check Rashid. Rashid says 3.50 is not 3.5.",
         steps=["Count: 3 ones, 5 tenths, 0 hundredths.", "0 hundredths adds nothing.", "3.50 = 3.5.", "Circle Disagree."],
         tools=[PVC("3.50"), PVC("3.5")],
         point="A 0 at the end adds no value; a 0 between digits holds a place.", say="“What does the 0 add?”", student="“I disagree. 3.50 = 3.5.”",
         ell="Thumbs up or down first. Frame: “I disagree because ___.”", tier2="Build both with counters: same counters.",
-        watch="Agreeing with Ron. Response: “Build both. Are the counters the same?”"),
+        watch="Agreeing with Rashid. Response: “Build both. Are the counters the same?”"),
     _gd(intro="In this problem we draw counters for 0.24.",
         steps=["0 ones: leave the ones empty.", "Draw 2 tenths counters.", "Draw 4 hundredths counters.", "Write 2 and 4."],
         tools=[PVC("0.24")],

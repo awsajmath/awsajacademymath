@@ -13,7 +13,7 @@
   "70758f916c": "5 + 7 = 12 ones. / I *exchange* 10 ones for 1 ten. / The new ten joins the tens. | 4 + 3 + 1 = [8]. / 45 + 37 = [82].",
   "5652b95e41": "8 + 4 = 12 ones. / I *exchange* 10 ones for 1 ten. / The new ten joins the tens. | 3 + 2 + 1 = [6]. / 38 + 24 = [62].",
   "ffab3d4320": "Only the *ones* / make a new ten. | 52 + 34: [6] ones, [no]. / 27 + 46: [13] ones, [yes].",
-  "17d25a4445": "8 + 9 = 17. / 10 or more, / so I *exchange*. | 2 + 1 + 1 = [4]. / 28 + 19 = [47].",
+  "8327e3b994": "8 + 9 = 17. / 10 or more, / so I *exchange*. | 2 + 1 + 1 = [4]. / 28 + 19 = [47].",
   "a9cab7524b": "*Ones under ones*, / tens under tens. / 13 ones: I exchange. | 6 + 7 = [13]. / 3 + 2 + 1 = [6]. / 36 + 27 = [63].",
   "a51223192f": "10 ones make 1 ten. / I *exchange* 10 ones / for 1 ten. | 12 ones = [1] ten / and [2] ones.",
   "273032f89c": "6 + 5 = 11 ones. / Tiny did not *exchange*. | 2 + 1 + 1 = [4]. / 26 + 15 = [41], / not 311.",

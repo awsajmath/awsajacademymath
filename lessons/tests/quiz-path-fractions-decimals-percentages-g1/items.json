@@ -458,7 +458,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 10,
+      "warn": 9,
       "findings": [
        {
         "level": "WARN",
@@ -477,12 +477,6 @@
         "where": "quiz-path-fractions-decimals-percentages-g1 W02 2",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-fractions-decimals-percentages-g1 W02 2",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
        },
        {
         "level": "WARN",
@@ -531,6 +525,54 @@
        "section": "week",
        "review_of": null,
        "ccss": [
+        "1.OA.C.6"
+       ],
+       "prompt": "Find half of 6.",
+       "form_prompt": "Find half of 6. 1/2 of 6 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "3",
+       "accept": [
+        "3"
+       ],
+       "paper_answer": "3",
+       "answer_full": "3",
+       "points": 1,
+       "help": "Find half of 6.",
+       "read_aloud": "Find half of 6.",
+       "model_boxes": false,
+       "answer_line": "1/2 of 6 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-fractions-decimals-percentages-g1/w02.html",
+        "cell": "youdo-0"
+       },
+       "source_lesson": {
+        "id": "G1_Find_a_half",
+        "title": "Find a half",
+        "url": "/lessons/g1-find-a-half/",
+        "slug": "g1-find-a-half",
+        "week": "Week 2",
+        "problem": "You Do 1",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-fractions-decimals-percentages-g1-w02-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
         "1.G.A.3"
        ],
        "prompt": "Circle all the shapes with half shaded.",
@@ -554,7 +596,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-path-fractions-decimals-percentages-g1/w02.html",
-        "cell": "youdo-0"
+        "cell": "youdo-1"
        },
        "source_lesson": {
         "id": "G1_Find_a_half",
@@ -567,54 +609,6 @@
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-fractions-decimals-percentages-g1-w02-2",
-       "n": 2,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "1.OA.C.6"
-       ],
-       "prompt": "Find half of 16. Draw or share if it helps.",
-       "form_prompt": "Find half of 16. Draw or share if it helps. 1/2 of 16 = ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "8",
-       "accept": [
-        "8"
-       ],
-       "paper_answer": "8",
-       "answer_full": "8",
-       "points": 1,
-       "help": "Find half of 16. Draw or share if it helps.",
-       "read_aloud": "Find half of 16. Draw or share if it helps.",
-       "model_boxes": false,
-       "answer_line": "1/2 of 16 = ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-fractions-decimals-percentages-g1/w02.html",
-        "cell": "youdo-1"
-       },
-       "source_lesson": {
-        "id": "G1_Find_a_half",
-        "title": "Find a half",
-        "url": "/lessons/g1-find-a-half/",
-        "slug": "g1-find-a-half",
-        "week": "Week 2",
-        "problem": "Exit ticket 1",
-        "helper": "plates"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "same question as another assessment",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",

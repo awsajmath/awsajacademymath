@@ -59,7 +59,7 @@
     {
      "id": "K_Describe_position_forwards_and_backwards",
      "title": "Describe position - forwards and backwards",
-     "week": "W17",
+     "week": "W18",
      "codes": [
       "K.G.A.1"
      ],
@@ -116,7 +116,7 @@
     {
      "id": "K_Recognise_and_name_2D_shapes",
      "title": "Recognize and name 2D shapes",
-     "week": "W18",
+     "week": "W19",
      "codes": [
       "K.G.A.2",
       "K.G.A.3"
@@ -167,6 +167,46 @@
      ]
     },
     {
+     "id": "K_Part_whole_model",
+     "title": "Part-whole model",
+     "week": "W19",
+     "codes": [
+      "K.OA.A.3"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "K_Introduce_parts_and_wholes",
+     "title": "Introduce parts and wholes",
+     "week": "W19",
+     "codes": [
+      "K.OA.A.1"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P"
+     ]
+    },
+    {
+     "id": "K_Write_number_sentences",
+     "title": "Write number sentences",
+     "week": "W19",
+     "codes": [
+      "K.OA.A.1"
+     ],
+     "tested": false,
+     "pacings": [
+      "P",
+      "E"
+     ]
+    },
+    {
      "id": "K_Patterns_with_2D_and_3D_shapes",
      "title": "Patterns with 2D and 3D shapes",
      "week": "W20",
@@ -203,46 +243,6 @@
      "pacings": [
       "S",
       "P",
-      "E"
-     ]
-    },
-    {
-     "id": "K_Introduce_parts_and_wholes",
-     "title": "Introduce parts and wholes",
-     "week": "W21",
-     "codes": [
-      "K.OA.A.1"
-     ],
-     "tested": false,
-     "pacings": [
-      "S",
-      "P"
-     ]
-    },
-    {
-     "id": "K_Part_whole_model",
-     "title": "Part-whole model",
-     "week": "W21",
-     "codes": [
-      "K.OA.A.3"
-     ],
-     "tested": false,
-     "pacings": [
-      "S",
-      "P",
-      "E"
-     ]
-    },
-    {
-     "id": "K_Write_number_sentences",
-     "title": "Write number sentences",
-     "week": "W21",
-     "codes": [
-      "K.OA.A.1"
-     ],
-     "tested": false,
-     "pacings": [
-      "S",
       "E"
      ]
     }
@@ -429,7 +429,7 @@
       "level": "WARN",
       "where": "DOMAIN.K.G Domain",
       "rule": "sampled",
-      "msg": "\"Recognize and name 2D shapes\" (K_Recognise_and_name_2D_shapes, W18) has no item: the exam samples the lessons"
+      "msg": "\"Recognize and name 2D shapes\" (K_Recognise_and_name_2D_shapes, W19) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",
@@ -447,31 +447,31 @@
       "level": "WARN",
       "where": "DOMAIN.K.G Domain",
       "rule": "sampled",
+      "msg": "\"Part-whole model\" (K_Part_whole_model, W19) has no problem that makes an assessment item"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.K.G Domain",
+      "rule": "sampled",
+      "msg": "\"Introduce parts and wholes\" (K_Introduce_parts_and_wholes, W19) has no problem that makes an assessment item"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.K.G Domain",
+      "rule": "sampled",
+      "msg": "\"Write number sentences\" (K_Write_number_sentences, W19) has no problem that makes an assessment item"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.K.G Domain",
+      "rule": "sampled",
       "msg": "\"Patterns with 2D and 3D shapes\" (K_Patterns_with_2D_and_3D_shapes, W20) has no item: the exam samples the lessons"
-     },
-     {
-      "level": "WARN",
-      "where": "DOMAIN.K.G Domain",
-      "rule": "sampled",
-      "msg": "\"Introduce parts and wholes\" (K_Introduce_parts_and_wholes, W21) has no problem that makes an assessment item"
-     },
-     {
-      "level": "WARN",
-      "where": "DOMAIN.K.G Domain",
-      "rule": "sampled",
-      "msg": "\"Part-whole model\" (K_Part_whole_model, W21) has no problem that makes an assessment item"
-     },
-     {
-      "level": "WARN",
-      "where": "DOMAIN.K.G Domain",
-      "rule": "sampled",
-      "msg": "\"Write number sentences\" (K_Write_number_sentences, W21) has no problem that makes an assessment item"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "domain-k-g/domain-pre.pdf",
      "key": "domain-k-g/domain-pre-key.pdf",
      "pages": 3,
@@ -508,7 +508,7 @@
         "id": "K_Describe_position_forwards_and_backwards",
         "title": "Describe position - forwards and backwards",
         "url": "/lessons/k-describe-position-forwards-and-backwards/",
-        "week": "W17",
+        "week": "W18",
         "problem": "Exit ticket 1",
         "helper": "track",
         "slug": "k-describe-position-forwards-and-backwards"
@@ -983,10 +983,10 @@
        ]
       }
      ],
-     "week": "W17"
+     "week": "W21"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "domain-k-g/domain-post.pdf",
      "key": "domain-k-g/domain-post-key.pdf",
      "pages": 3,
@@ -1023,7 +1023,7 @@
         "id": "K_Describe_position_forwards_and_backwards",
         "title": "Describe position - forwards and backwards",
         "url": "/lessons/k-describe-position-forwards-and-backwards/",
-        "week": "W17",
+        "week": "W18",
         "problem": "Exit ticket 2",
         "helper": "track",
         "slug": "k-describe-position-forwards-and-backwards"

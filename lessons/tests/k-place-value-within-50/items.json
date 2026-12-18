@@ -32,7 +32,7 @@
     {
      "id": "K_1_more_and_1_less",
      "title": "1 more and 1 less",
-     "week": "W05",
+     "week": "W06",
      "codes": [
       "K.CC.B.4"
      ],
@@ -51,7 +51,7 @@
     {
      "id": "K_20_30_40_and_50",
      "title": "20, 30, 40 and 50",
-     "week": "W07",
+     "week": "W08",
      "codes": [
       "K.CC.A.1",
       "1.NBT.B.2"
@@ -81,7 +81,7 @@
     {
      "id": "K_1_more_1_less",
      "title": "1 more, 1 less",
-     "week": "W08",
+     "week": "W09",
      "codes": [
       "K.CC.B.4"
      ],
@@ -204,7 +204,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "k-place-value-within-50/standard-pre.pdf",
      "key": "k-place-value-within-50/standard-pre-key.pdf",
      "pages": 5,
@@ -242,7 +242,7 @@
         "id": "K_1_more_and_1_less",
         "title": "1 more and 1 less",
         "url": "/lessons/k-1-more-and-1-less/",
-        "week": "W05",
+        "week": "W06",
         "problem": "Exit ticket 1",
         "helper": "T"
        },
@@ -326,7 +326,7 @@
         "id": "K_20_30_40_and_50",
         "title": "20, 30, 40 and 50",
         "url": "/lessons/k-20-30-40-and-50/",
-        "week": "W07",
+        "week": "W08",
         "problem": "Exit ticket 1",
         "helper": "tfn"
        },
@@ -402,7 +402,7 @@
         "id": "K_1_more_1_less",
         "title": "1 more, 1 less",
         "url": "/lessons/k-1-more-1-less/",
-        "week": "W08",
+        "week": "W09",
         "problem": "Exit ticket 1",
         "helper": "trk"
        },
@@ -535,7 +535,7 @@
      "paper_numbers": "Part 1: 1 to 3; Part 2 (these items): 4 to 11"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "k-place-value-within-50/standard-post.pdf",
      "key": "k-place-value-within-50/standard-post-key.pdf",
      "pages": 3,
@@ -572,7 +572,7 @@
         "id": "K_1_more_and_1_less",
         "title": "1 more and 1 less",
         "url": "/lessons/k-1-more-and-1-less/",
-        "week": "W05",
+        "week": "W06",
         "problem": "You Do 1",
         "helper": "objs"
        },
@@ -655,7 +655,7 @@
         "id": "K_20_30_40_and_50",
         "title": "20, 30, 40 and 50",
         "url": "/lessons/k-20-30-40-and-50/",
-        "week": "W07",
+        "week": "W08",
         "problem": "You Do 4",
         "helper": "bundles"
        },
@@ -734,7 +734,7 @@
         "id": "K_1_more_1_less",
         "title": "1 more, 1 less",
         "url": "/lessons/k-1-more-1-less/",
-        "week": "W08",
+        "week": "W09",
         "problem": "Exit ticket 1",
         "helper": "trk"
        },
@@ -898,7 +898,7 @@
     {
      "id": "K_20_30_40_and_50",
      "title": "20, 30, 40 and 50",
-     "week": "W08",
+     "week": "W09",
      "codes": [
       "K.CC.A.1",
       "1.NBT.B.2"
@@ -908,7 +908,7 @@
     {
      "id": "K_1_more_1_less",
      "title": "1 more, 1 less",
-     "week": "W08",
+     "week": "W10",
      "codes": [
       "K.CC.B.4"
      ],
@@ -927,7 +927,7 @@
     {
      "id": "K_Groups_of_tens_and_ones",
      "title": "Groups of tens and ones",
-     "week": "W13",
+     "week": "W12",
      "codes": [
       "K.NBT.A.1",
       "1.NBT.B.2"
@@ -1013,7 +1013,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "k-place-value-within-50/priority-pre.pdf",
      "key": "k-place-value-within-50/priority-pre-key.pdf",
      "pages": 5,
@@ -1135,7 +1135,7 @@
         "id": "K_20_30_40_and_50",
         "title": "20, 30, 40 and 50",
         "url": "/lessons/k-20-30-40-and-50/",
-        "week": "W08",
+        "week": "W09",
         "problem": "Exit ticket 1",
         "helper": "tfn"
        },
@@ -1173,7 +1173,7 @@
         "id": "K_1_more_1_less",
         "title": "1 more, 1 less",
         "url": "/lessons/k-1-more-1-less/",
-        "week": "W08",
+        "week": "W10",
         "problem": "Exit ticket 1",
         "helper": "trk"
        },
@@ -1255,7 +1255,7 @@
         "id": "K_Groups_of_tens_and_ones",
         "title": "Groups of tens and ones",
         "url": "/lessons/k-groups-of-tens-and-ones/",
-        "week": "W13",
+        "week": "W12",
         "problem": "You Do 3",
         "helper": "tens_ones"
        },
@@ -1306,7 +1306,7 @@
      "paper_numbers": "Part 1: 1 to 3; Part 2 (these items): 4 to 10"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "k-place-value-within-50/priority-post.pdf",
      "key": "k-place-value-within-50/priority-post-key.pdf",
      "pages": 3,
@@ -1426,7 +1426,7 @@
         "id": "K_20_30_40_and_50",
         "title": "20, 30, 40 and 50",
         "url": "/lessons/k-20-30-40-and-50/",
-        "week": "W08",
+        "week": "W09",
         "problem": "You Do 4",
         "helper": "bundles"
        },
@@ -1464,7 +1464,7 @@
         "id": "K_1_more_1_less",
         "title": "1 more, 1 less",
         "url": "/lessons/k-1-more-1-less/",
-        "week": "W08",
+        "week": "W10",
         "problem": "Exit ticket 1",
         "helper": "trk"
        },
@@ -1545,7 +1545,7 @@
         "id": "K_Groups_of_tens_and_ones",
         "title": "Groups of tens and ones",
         "url": "/lessons/k-groups-of-tens-and-ones/",
-        "week": "W13",
+        "week": "W12",
         "problem": "You Do 6",
         "helper": "tens_ones"
        },
@@ -1609,7 +1609,7 @@
     {
      "id": "K_1_more_and_1_less",
      "title": "1 more and 1 less",
-     "week": "W06",
+     "week": "W07",
      "codes": [
       "K.CC.B.4"
      ],
@@ -1618,7 +1618,7 @@
     {
      "id": "K_Count_from_20_to_50",
      "title": "Count from 20 to 50",
-     "week": "W08",
+     "week": "W09",
      "codes": [
       "K.CC.A.1",
       "1.NBT.A.1"
@@ -1628,7 +1628,7 @@
     {
      "id": "K_20_30_40_and_50",
      "title": "20, 30, 40 and 50",
-     "week": "W08",
+     "week": "W09",
      "codes": [
       "K.CC.A.1",
       "1.NBT.B.2"
@@ -1638,7 +1638,7 @@
     {
      "id": "K_1_more_1_less",
      "title": "1 more, 1 less",
-     "week": "W09",
+     "week": "W10",
      "codes": [
       "K.CC.B.4"
      ],
@@ -1721,7 +1721,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "k-place-value-within-50/essential-pre.pdf",
      "key": "k-place-value-within-50/essential-pre-key.pdf",
      "pages": 4,
@@ -1759,7 +1759,7 @@
         "id": "K_1_more_and_1_less",
         "title": "1 more and 1 less",
         "url": "/lessons/k-1-more-and-1-less/",
-        "week": "W06",
+        "week": "W07",
         "problem": "Exit ticket 1",
         "helper": "T"
        },
@@ -1798,7 +1798,7 @@
         "id": "K_Count_from_20_to_50",
         "title": "Count from 20 to 50",
         "url": "/lessons/k-count-from-20-to-50/",
-        "week": "W08",
+        "week": "W09",
         "problem": "Exit ticket 1",
         "helper": "trk"
        },
@@ -1843,7 +1843,7 @@
         "id": "K_20_30_40_and_50",
         "title": "20, 30, 40 and 50",
         "url": "/lessons/k-20-30-40-and-50/",
-        "week": "W08",
+        "week": "W09",
         "problem": "Exit ticket 1",
         "helper": "tfn"
        },
@@ -1881,7 +1881,7 @@
         "id": "K_1_more_1_less",
         "title": "1 more, 1 less",
         "url": "/lessons/k-1-more-1-less/",
-        "week": "W09",
+        "week": "W10",
         "problem": "Exit ticket 1",
         "helper": "trk"
        },
@@ -1975,7 +1975,7 @@
      "paper_numbers": "Part 1: 1 to 3; Part 2 (these items): 4 to 9"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "k-place-value-within-50/essential-post.pdf",
      "key": "k-place-value-within-50/essential-post-key.pdf",
      "pages": 3,
@@ -2012,7 +2012,7 @@
         "id": "K_1_more_and_1_less",
         "title": "1 more and 1 less",
         "url": "/lessons/k-1-more-and-1-less/",
-        "week": "W06",
+        "week": "W07",
         "problem": "You Do 1",
         "helper": "objs"
        },
@@ -2051,7 +2051,7 @@
         "id": "K_Count_from_20_to_50",
         "title": "Count from 20 to 50",
         "url": "/lessons/k-count-from-20-to-50/",
-        "week": "W08",
+        "week": "W09",
         "problem": "Exit ticket 1",
         "helper": "trk"
        },
@@ -2095,7 +2095,7 @@
         "id": "K_20_30_40_and_50",
         "title": "20, 30, 40 and 50",
         "url": "/lessons/k-20-30-40-and-50/",
-        "week": "W08",
+        "week": "W09",
         "problem": "You Do 4",
         "helper": "bundles"
        },
@@ -2133,7 +2133,7 @@
         "id": "K_1_more_1_less",
         "title": "1 more, 1 less",
         "url": "/lessons/k-1-more-1-less/",
-        "week": "W09",
+        "week": "W10",
         "problem": "Exit ticket 1",
         "helper": "trk"
        },

@@ -465,115 +465,12 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 2
+      "layout_warn": 0
      },
      "items": [
       {
        "id": "quiz-path-geometry-g1-w02-1",
        "n": 1,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "K.G.A.2"
-       ],
-       "prompt": "What is the next shape? Circle its name.",
-       "form_prompt": "What is the next shape? Circle its name.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "sphere",
-        "cube"
-       ],
-       "answer": "cube",
-       "accept": [
-        "cube"
-       ],
-       "paper_answer": "cube",
-       "answer_full": "cube",
-       "points": 1,
-       "help": "What is the next shape? Circle its name. Is it sphere or cube?",
-       "read_aloud": "What is the next shape? Circle its name. Is it sphere or cube?",
-       "model_boxes": false,
-       "answer_line": "sphere cube",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-geometry-g1/w02.html",
-        "cell": "youdo-0"
-       },
-       "source_lesson": {
-        "id": "G1_Make_patterns_with_2D_and_3D_shapes",
-        "title": "Make patterns with 2D and 3D shapes",
-        "url": "/lessons/g1-make-patterns-with-2d-and-3d-shapes/",
-        "slug": "g1-make-patterns-with-2d-and-3d-shapes",
-        "week": "Week 2",
-        "problem": "You Do 2",
-        "helper": "strip"
-       },
-       "how": "as in the lesson, no number to change, choices in a new order",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-geometry-g1-w02-2",
-       "n": 2,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "K.G.A.2"
-       ],
-       "prompt": "Find the missing shape. Circle its name.",
-       "form_prompt": "Find the missing shape. Circle its name.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "sphere",
-        "cylinder",
-        "cone"
-       ],
-       "answer": "sphere",
-       "accept": [
-        "sphere"
-       ],
-       "paper_answer": "sphere",
-       "answer_full": "sphere",
-       "points": 1,
-       "help": "Find the missing shape. Circle its name. Is it sphere, cylinder or cone?",
-       "read_aloud": "Find the missing shape. Circle its name. Is it sphere, cylinder or cone?",
-       "model_boxes": false,
-       "answer_line": "sphere cylinder cone",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-geometry-g1/w02.html",
-        "cell": "youdo-1"
-       },
-       "source_lesson": {
-        "id": "G1_Make_patterns_with_2D_and_3D_shapes",
-        "title": "Make patterns with 2D and 3D shapes",
-        "url": "/lessons/g1-make-patterns-with-2d-and-3d-shapes/",
-        "slug": "g1-make-patterns-with-2d-and-3d-shapes",
-        "week": "Week 2",
-        "problem": "You Do 4",
-        "helper": "strip"
-       },
-       "how": "as in the lesson, no number to change, choices in a new order",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-geometry-g1-w02-3",
-       "n": 3,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -604,7 +501,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-path-geometry-g1/w02.html",
-        "cell": "youdo-2"
+        "cell": "youdo-0"
        },
        "source_lesson": {
         "id": "G1_Make_patterns_with_2D_and_3D_shapes",
@@ -617,6 +514,109 @@
        },
        "how": "as in the lesson, no number to change, choices in a new order",
        "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-geometry-g1-w02-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.G.A.2"
+       ],
+       "prompt": "What is the next shape? Circle its name.",
+       "form_prompt": "What is the next shape? Circle its name.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "sphere",
+        "cube"
+       ],
+       "answer": "cube",
+       "accept": [
+        "cube"
+       ],
+       "paper_answer": "cube",
+       "answer_full": "cube",
+       "points": 1,
+       "help": "What is the next shape? Circle its name. Is it sphere or cube?",
+       "read_aloud": "What is the next shape? Circle its name. Is it sphere or cube?",
+       "model_boxes": false,
+       "answer_line": "sphere cube",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-geometry-g1/w02.html",
+        "cell": "youdo-1"
+       },
+       "source_lesson": {
+        "id": "G1_Make_patterns_with_2D_and_3D_shapes",
+        "title": "Make patterns with 2D and 3D shapes",
+        "url": "/lessons/g1-make-patterns-with-2d-and-3d-shapes/",
+        "slug": "g1-make-patterns-with-2d-and-3d-shapes",
+        "week": "Week 2",
+        "problem": "You Do 2",
+        "helper": "strip"
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "reuse": "same lesson problem as another assessment, as the lesson has it",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-geometry-g1-w02-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.G.A.2"
+       ],
+       "prompt": "Find the missing shape. Circle its name.",
+       "form_prompt": "Find the missing shape. Circle its name.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "sphere",
+        "cylinder",
+        "cone"
+       ],
+       "answer": "sphere",
+       "accept": [
+        "sphere"
+       ],
+       "paper_answer": "sphere",
+       "answer_full": "sphere",
+       "points": 1,
+       "help": "Find the missing shape. Circle its name. Is it sphere, cylinder or cone?",
+       "read_aloud": "Find the missing shape. Circle its name. Is it sphere, cylinder or cone?",
+       "model_boxes": false,
+       "answer_line": "sphere cylinder cone",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-geometry-g1/w02.html",
+        "cell": "youdo-2"
+       },
+       "source_lesson": {
+        "id": "G1_Make_patterns_with_2D_and_3D_shapes",
+        "title": "Make patterns with 2D and 3D shapes",
+        "url": "/lessons/g1-make-patterns-with-2d-and-3d-shapes/",
+        "slug": "g1-make-patterns-with-2d-and-3d-shapes",
+        "week": "Week 2",
+        "problem": "You Do 4",
+        "helper": "strip"
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "reuse": "same lesson problem as another assessment, as the lesson has it",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",

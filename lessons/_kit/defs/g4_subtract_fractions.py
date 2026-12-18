@@ -1,6 +1,6 @@
 """G4 · Subtract fractions. WRM Y5 Autumn Block 4 (Fractions A) Step 14.
 Sources: the step's Guide D teaching guide, teaching slides (3/4 − 3/8 on a bar, 9/15 − 1/5, difference on a number
-line) and worksheet (bars, match equivalent calculations, Jack and Aisha walk, missing fractions, perimeter).
+line) and worksheet (bars, match equivalent calculations, Jassim and Aisha walk, missing fractions, perimeter).
 One denominator is a multiple of the other. Pictures are our own (defs/_yb32.py): the first fraction shaded in the
 common denominator, the parts we take away crossed out. CCSS test formats: true or false, circle all that apply,
 explain, a 2-step word problem with a working grid."""
@@ -65,7 +65,7 @@ L = dict(
              a="False. 5/7 = 15/21; 15/21 − 4/21 = 11/21"),
         dict(stars=2, prompt="Circle all that equal 3/8.", work=choices(["3/4 − 3/8", "1/2 − 1/8", "7/8 − 1/2", "5/8 − 1/4"]),
              a="3/4 − 3/8, 7/8 − 1/2 and 5/8 − 1/4 (all = 3/8); 1/2 − 1/8 = 3/8 too", ),
-        dict(stars=3, work=True, multistep=True, prompt="Jack walks 7/9 km to school. Aisha walks 2/3 km. How much further does Jack walk?",
+        dict(stars=3, work=True, multistep=True, prompt="Jassim walks 7/9 km to school. Aisha walks 2/3 km. How much further does Jassim walk?",
              a="2/3 = 6/9; 7/9 − 6/9 = 1/9 km"),
         dict(stars=3, prompt="Find the missing fraction.", svg=E((3, 4), "−", (None, None), "=", (5, 12), fs=48),
              a="4/12 (3/4 = 9/12; 9/12 − 4/12 = 5/12)"),
@@ -164,7 +164,7 @@ finish(L, {
           ["1. Change each card to eighths.", "2. Subtract each.", "3. Circle every card that makes 3/8."], "Frame: “___ equals 3/8.”",
           "Check each card on a bar of 8.", "Circling only one card. Response: “More than one can be right.”", [tools_fb(8, 3)],
           tell="“More than one card is right.”", reveals="Checks each subtraction with a common denominator."),
-        N("In this problem we find how much further Jack walks.", "How much further means find the difference: 7/9 − 2/3. 2/3 = 6/9, so 1/9 km.",
+        N("In this problem we find how much further Jassim walks.", "How much further means find the difference: 7/9 − 2/3. 2/3 = 6/9, so 1/9 km.",
           ["1. Further means subtract.", "2. 2/3 = 6/9.", "3. 7/9 − 6/9 = 1/9.", "4. Write 1/9 km."], "Pre-teach “further” with two paper strips.",
           "Draw 2 bars in ninths and compare.", "Adding (13/9). Response: “How much more, not how much in total.”", [tools_fl([3, 9])],
           tell="“Use the grid. Change 2/3 first. Write km.”", reveals="Chooses subtraction and converts in context."),

@@ -86,7 +86,7 @@ L = dict(
              work=fr("{B} full boxes"), a="2,306 full boxes (18,451 ÷ 8 = 2,306 r 3)", multistep=True),
         dict(stars=3, prompt="1,136 visitors go on a ride. 7 people fit on the ride at a time. How many rides so all go once?",
              work=fr("{B} rides"), a="163 rides (1,136 ÷ 7 = 162 r 2, so 1 more ride)", multistep=True),
-        dict(stars=3, prompt="Sam says: “263 ÷ 3 = 86 r 5.” Explain why Sam is wrong.",
+        dict(stars=3, prompt="Saad says: “263 ÷ 3 = 86 r 5.” Explain why Saad is wrong.",
              work=frs("263 ÷ 3 = {B} r {B}", "The remainder must be less than {B}."),
              a="87 r 2. 5 is more than 3, so 1 more group of 3 fits. The remainder must be less than 3.", multistep=True),
     ],
@@ -200,7 +200,7 @@ attach(L, {
           tell="“Everyone must ride.”", reveals="Reads the remainder in context. Skip if overloaded.", tools=[SD_T(1136, 7)]),
         N("In this problem we explain the remainder.", "A remainder of 5 holds another group of 3, so 263 ÷ 3 = 87 r 2. The remainder is always less than the divisor.",
           ["Is 5 less than 3? No.", "1 more group: 87.", "5 − 3 = 2: r 2."], "Frame: “The remainder must be less than ___.”",
-          "Counters: 5 left, ring 1 more group of 3.", "Saying “86 × 3 + 5 = 263, so Sam is right.” Response: “Can another group of 3 fit in 5?”",
+          "Counters: 5 left, ring 1 more group of 3.", "Saying “86 × 3 + 5 = 263, so Saad is right.” Response: “Can another group of 3 fit in 5?”",
           tell="“Look at the remainder and the divisor.”", reveals="Knows the remainder is less than the divisor. Skip if overloaded.", tools=[SD_T(263, 3)]),
     ],
     "exit": [

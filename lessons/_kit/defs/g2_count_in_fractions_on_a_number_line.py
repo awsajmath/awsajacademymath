@@ -58,8 +58,8 @@ L = dict(
         dict(stars=2, prompt="Write the fraction the arrow points to.", svg=NL(9, w=420, labels="ends", arrow=5), work=FR(), a="5/9"),
         dict(stars=2, prompt="Draw a number line that counts in thirds to 1. Label it.", svg=NL(3, blank=True, guides=3), work="",
              a="2 lines at the dots, labeled 1/3 and 2/3"),
-        dict(stars=3, prompt="Kim says the arrow points to 8/9. Tom says 9/10. Circle who is right.", svg=NL(10, w=420, labels="ends", arrow=9),
-             work=choices(["Kim", "Tom"]), a="Tom. The line has 10 equal parts, so 9/10."),
+        dict(stars=3, prompt="Khadija says the arrow points to 8/9. Tariq says 9/10. Circle who is right.", svg=NL(10, w=420, labels="ends", arrow=9),
+             work=choices(["Khadija", "Tariq"]), a="Tariq. The line has 10 equal parts, so 9/10."),
         dict(stars=3, prompt="Count on in tenths. Write the next 2 fractions.", svg=track([(3, 10), (4, 10), (5, 10), None, None], fs=28, ch=96, minw=96),
              work="", a="6/10, 7/10"),
     ],
@@ -90,7 +90,7 @@ L["guide"] = {
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Fraction strips and rulers on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: start at 0, count the jumps, count on. Leave halfway and the ★★★ problems until this is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>3/5, 4/5 (5/5 = 1). Shows: counts forward; knows the end is 1.</li><li>4/6: counts 4 jumps of 1/6 from 0. Shows: names a point from the intervals.</li></ul>
-<h4>Show call</h4><p>A line in tenths with an arrow at 9/10. “Kim says 8/9. Who is right?” (9/10: count the jumps from 0.)</p>""",
+<h4>Show call</h4><p>A line in tenths with an arrow at 9/10. “Khadija says 8/9. Who is right?” (9/10: count the jumps from 0.)</p>""",
     "Sheet": sheet_guide("“The line is split into ___ equal parts, so it counts in ___.” “The next fraction is ___ because I count on one more part.”",
                          "Fraction strips, a big floor number line from 0 to 1, rulers, counters to jump."),
 }
@@ -173,9 +173,9 @@ finish(L, {
              tell="“Draw at the dots. Use a ruler.”", ell="Frame: “It counts in thirds.”",
              tier2="Fold a strip in 3 and copy the folds.", watch="Drawing 3 lines. Response: “Count the parts you made.”", tools=TL(3)),
         dict(intro="Decide who is right.", point="The line has 10 equal parts, so it counts in tenths: the arrow is at 9/10.",
-             steps=["1. Count the parts: 10.", "2. Count the jumps to the arrow: 9.", "3. Circle Tom."],
+             steps=["1. Count the parts: 10.", "2. Count the jumps to the arrow: 9.", "3. Circle Tariq."],
              tell="“Count the gaps from 0 to 1 first.”", ell="Frame: “___ is right because ___.”",
-             tier2="Jump a counter.", watch="Choosing Kim. Response: “How many jumps make 1? 9 or 10?”", reveals="Finds the denominator from the intervals.", tools=TL(10, [9])),
+             tier2="Jump a counter.", watch="Choosing Khadija. Response: “How many jumps make 1? 9 or 10?”", reveals="Finds the denominator from the intervals.", tools=TL(10, [9])),
         dict(intro="Count on in tenths.", point="Each step is 1/10: after 5/10 come 6/10 and 7/10.",
              steps=["1. Read the last fraction: 5/10.", "2. Count on 1 tenth.", "3. Write 6/10 and 7/10."],
              tell="“The bottom number stays 10.”", ell="Frame: “After 5/10 comes ___.”",
@@ -304,7 +304,7 @@ set_nopencil(L, {
         dict(mode='point', prompt='Point to where 5 sixths is: left or right of halfway.', at='right', correct_when='Points to Right', tool={'k': 'numberline', 'from': 0, 'to': 1, 'den': 6, 'labels': 'all', 'marks': [0.8333]}),
         dict(mode='tap', card='picture', prompt='Point to the right fraction.', choices=['4 ninths', '5 ninths', '6 ninths'], answer='5 ninths', correct_when='Points to or taps 5 ninths: 5 ninths', tool={'k': 'numberline', 'from': 0, 'to': 1, 'den': 9, 'labels': 'all', 'marks': [0.5556]}),
         dict(mode='say', prompt='Tell me your answer.', frame='My answer is ___.', correct_when='Says it (or points while the adult says it): 2 lines at the dots, labeled 1 third and 2 thirds', tool={'k': 'numberline', 'from': 0, 'to': 1, 'den': 3, 'labels': 'all', 'marks': []}),
-        dict(mode='point', prompt='Point to who is right.', correct_when='Points to Tom. The line has 10 equal parts, so 9 tenths.', tool={'k': 'numberline', 'from': 0, 'to': 1, 'den': 10, 'labels': 'all', 'marks': [0.9]}),
+        dict(mode='point', prompt='Point to who is right.', correct_when='Points to Tariq. The line has 10 equal parts, so 9 tenths.', tool={'k': 'numberline', 'from': 0, 'to': 1, 'den': 10, 'labels': 'all', 'marks': [0.9]}),
         dict(mode='say', prompt='Tell me the fractions.', frame='___, ___.', correct_when='Says them (or points to them on the line): 6 tenths, 7 tenths', tool={'k': 'numberline', 'from': 0, 'to': 1, 'den': 10, 'labels': 'all', 'marks': []}),
     ],
     "exit": [

@@ -164,8 +164,8 @@
 
   // Tim, 13 Dec: the rebuilt types. The strand assessment before every unit is gone: the placement check is given once per strand.
   const WHEN = {
-    grade: ['Day 1 of a domain: the CCSS domain assessment (pre). The unit pre-assessment on the unit\'s first day (day 2 when the domain assessment is on day 1), in the version that matches the pacing (Standard, Priority or Essential).',
-            'End of each week: the weekly quiz. Last day of the unit: the unit post-assessment, and at the end of the domain the CCSS domain assessment (post).'],
+    grade: ['Start of each strand\'s first unit in a domain: the strand placement test (Form A or Form B). The unit pre-assessment on the unit\'s first day (day 2 when the strand placement test is on day 1), in the version that matches the pacing (Standard, Priority or Essential).',
+            'End of each week: the weekly quiz. Last day of the unit: the unit post-assessment. End of the domain: the domain test, Version A for everyone and Version B to retake.'],
     intervention: ['Once per strand, at the start: the strand placement test (Form A or Form B). It shows the grade where each student starts.',
                    'Each grade: the step check Before on the first day, a weekly quiz on each review day, After A on the last day, and After B only for students who missed After A.']
   };

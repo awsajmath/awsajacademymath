@@ -156,7 +156,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g5-projects-taskmaster/standard-pre.pdf",
      "key": "g5-projects-taskmaster/standard-pre-key.pdf",
      "pages": 4,
@@ -469,7 +469,7 @@
      "paper_numbers": "Part 1: 1 to 6; Part 2 (these items): 7 to 13"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g5-projects-taskmaster/standard-post.pdf",
      "key": "g5-projects-taskmaster/standard-post-key.pdf",
      "pages": 2,

@@ -53,7 +53,7 @@ L = dict(
              notes="ASK: “What is each jump?” +3. Count together from 0: 3, 6, 9, 12, 15 ... Partners check each box with 1 more jump of 3."),
         dict(prompt="Color the multiples of 3.", svg=hsq(upto=30, cell=40, write=True), a="3, 6, 9, 12, 15, 18, 21, 24, 27, 30",
              notes="Count in 3s and color each one. ASK: “What pattern do you see?” The colored squares make diagonal lines."),
-        dict(prompt="Eva rolls a number. She multiplies it by 3. She gets 33. Find her number.",
+        dict(prompt="Eman rolls a number. She multiplies it by 3. She gets 33. Find her number.",
              work=fr(f"{BOX} × 3 = 33") + fr(f"33 ÷ 3 = {BOX}"), a="11. 33 ÷ 3 = 11, so 11 × 3 = 33.",
              notes="SAY: “The number is missing. Divide is the inverse of multiply.” 33 ÷ 3 = 11. CHECK: 11 × 3 = 33. ✓"),
         dict(prompt="Hamad gets QR 3 each week. Find the total for 5 weeks.", svg=bar("QR 3", 5, whole=None, w=430, h=52),
@@ -162,7 +162,7 @@ _NOTES = {
           ["Start at 3. Color it.", "Count on 3. Color 6.", "Keep going to 30.", "Look at the pattern."],
           "Frame: “___ is a multiple of 3.”", "Use a finger to hop 3 squares each time.",
           "Coloring numbers that end in 3, 6 or 9 (13, 16). Response: “Hop 3 squares from 12. Where do you land?”", tools=[HS()]),
-        N("In this problem we find Eva's number.", "The number is missing. Divide is the inverse of × 3: 33 ÷ 3 = 11.",
+        N("In this problem we find Eman's number.", "The number is missing. Divide is the inverse of × 3: 33 ÷ 3 = 11.",
           ["The number × 3 = 33.", "Use the inverse: 33 ÷ 3.", "33 ÷ 3 = 11.", "Check: 11 × 3 = 33."],
           "Frame: “___ × 3 = 33. 33 ÷ 3 = ___.”", "Share 33 counters into groups of 3; count the groups.",
           "Writing 30 (33 − 3) or 99. Response: “How many groups of 3 make 33?”", tools=[EG(11, 33), MC(11)]),
@@ -321,7 +321,7 @@ set_best(L, {
     "wedo": [
         [{"k": "countingstick", "step": 3}, {"k": "numberline", "from": 0, "to": 24, "step": 3, "labels": "all"}, {"k": "hundred", "end": 100, "multiples": 3}],
         [{"k": "countingstick", "step": 3}, {"k": "hundred", "multiples": 3, "window": [1, 30]}],
-        [{"k": "barmodel", "mode": "group", "total": 33, "each": 3, "groups": "?", "answer": 11}, {"k": "barbuilder", "story": "Eva rolls a number. She multiplies it by 3. She gets 33. Find her number.", "target": {"mode": "group", "total": 33, "each": 3, "groups": "?", "answer": 11}}, {"k": "array", "rows": 11, "cols": 3, "showTotal": True}],
+        [{"k": "barmodel", "mode": "group", "total": 33, "each": 3, "groups": "?", "answer": 11}, {"k": "barbuilder", "story": "Eman rolls a number. She multiplies it by 3. She gets 33. Find her number.", "target": {"mode": "group", "total": 33, "each": 3, "groups": "?", "answer": 11}}, {"k": "array", "rows": 11, "cols": 3, "showTotal": True}],
         [{"k": "barmodel", "mode": "equal", "groups": 5, "each": 3, "total": "?", "unit": "QR", "answer": 15}, {"k": "barbuilder", "story": "Hamad gets QR 3 each week. Find the total for 5 weeks.", "target": {"mode": "equal", "groups": 5, "each": 3, "total": "?", "unit": "QR", "answer": 15}}, {"k": "array", "rows": 5, "cols": 3, "showTotal": True}],
     ],
     "youdo": [

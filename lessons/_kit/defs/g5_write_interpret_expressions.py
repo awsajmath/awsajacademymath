@@ -77,7 +77,7 @@ L = dict(
         dict(stars=2, prompt="Circle the larger one. Do not work it out.",
              svg=vstack(expr("7 × (48 + 25)", fs=40), expr("5 × (48 + 25)", fs=40), gap=12),
              work=choices(["A: 7 × (48 + 25)", "B: 5 × (48 + 25)"]), a="A: 7 × (48 + 25): 7 of them is more than 5 of them."),
-        dict(stars=3, prompt="Sam has 12 stickers. Sam gets 8 more. Then Sam shares them equally among 4 friends. Write one expression.",
+        dict(stars=3, prompt="Saad has 12 stickers. Saad gets 8 more. Then Saad shares them equally among 4 friends. Write one expression.",
              work=EXPR + f'<p class="frame">Each friend gets {SBOX}.</p>', a="(12 + 8) ÷ 4 = 5"),
         dict(stars=3, prompt="Tiny says (1,250 + 375) + 3 is 3 times as large as 1,250 + 375. Is Tiny correct? Circle Yes or No. Fix the expression.",
              work=choices(["Yes", "No"]) + EXPR, a="No. + 3 only adds 3. 3 × (1,250 + 375) is 3 times as large."),
@@ -360,7 +360,7 @@ _sb(L, {
         [{"k": "barmodel", "mode": "partwhole", "whole": 15, "parts": [6, "?"], "answer": 9}, {"k": "barbuilder", "story": "Write it in words.", "target": {"mode": "partwhole", "whole": 15, "parts": [6, "?"], "answer": 9, "k": "barmodel"}}],
         [{"k": "barmodel", "mode": "equal", "groups": 4, "each": 1, "total": "?"}, {"k": "expression", "expr": "4 × (2,345 + 678)", "steps": True, "model": True}, {"k": "barbuilder", "story": "Do not work it out. Complete the sentence.", "target": {"mode": "equal", "groups": 4, "each": 1, "total": "?", "k": "barmodel"}}],
         [{"k": "barmodel", "mode": "equal", "groups": 7, "each": 73, "total": "?", "answer": 511}, {"k": "expression", "expr": "7 × (48 + 25)", "steps": True, "model": True}, {"k": "barbuilder", "story": "Circle the larger one. Do not work it out.", "target": {"mode": "equal", "groups": 7, "each": 73, "total": "?", "answer": 511, "k": "barmodel"}}],
-        [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [12, 8], "answer": 20}, {"k": "barbuilder", "story": "Sam has 12 stickers. Sam gets 8 more. Then Sam shares them equally among 4 friends. Write one expression.", "target": {"mode": "partwhole", "whole": "?", "parts": [12, 8], "answer": 20, "k": "barmodel"}}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [12, 8], "answer": 20}, {"k": "barbuilder", "story": "Saad has 12 stickers. Saad gets 8 more. Then Saad shares them equally among 4 friends. Write one expression.", "target": {"mode": "partwhole", "whole": "?", "parts": [12, 8], "answer": 20, "k": "barmodel"}}],
         [{"k": "barmodel", "mode": "equal", "groups": 3, "each": 1625, "total": "?", "answer": 4875}, {"k": "expression", "expr": "(1,250 + 375) + 3", "steps": True, "model": True}, {"k": "barbuilder", "story": "Tiny says (1,250 + 375) + 3 is 3 times as large as 1,250 + 375. Is Tiny correct? Circle Yes or No. Fix the expression.", "target": {"mode": "equal", "groups": 3, "each": 1625, "total": "?", "answer": 4875, "k": "barmodel"}}],
     ],
     "exit": [

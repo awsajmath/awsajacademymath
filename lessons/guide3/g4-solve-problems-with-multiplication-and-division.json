@@ -85,7 +85,7 @@
   {
    "n": 10,
    "say": "Only full bags count.",
-   "ask": "How many bags can Ron fill?",
+   "ask": "How many bags can Rashid fill?",
    "look_for": {
     "right": "153 bags",
     "mistake": "Writes 154 bags: counts the 3 left over as a full bag."

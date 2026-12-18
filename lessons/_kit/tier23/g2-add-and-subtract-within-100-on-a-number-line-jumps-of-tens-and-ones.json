@@ -18,7 +18,7 @@
   "00a4dc6d43": "Smaller: 32 + 10 first (42). Then 32 + 20.",
   "e109413ebd": "Smaller: 14 + 10 first (24). Then 14 + 20.",
   "e711ea2b41": "Fewer: count the big jumps only first (30). Then the small jumps.",
-  "3ed95878df": "Choice of 2: show jumps forwards and jumps back. Ask, which way does − go?",
+  "187e350c59": "Choice of 2: show jumps forwards and jumps back. Ask, which way does − go?",
   "ce823d2c9b": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "20d7291c05": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "3c433f2ad9": "Smaller: 56 − 10 first (46). Then 56 − 20.",
@@ -31,7 +31,7 @@
   "8c6dcf4f11": "Prerequisite first: 58 + 2 = 60, then 60 + 3. Then 38 + 25 with jumps.",
   "82f1142122": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "e17f6016f7": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
-  "75359c0280": "Smaller: 52 + 10 first (62). Then 52 + 20.",
+  "a353c60d0a": "Smaller: 52 + 10 first (62). Then 52 + 20.",
   "a8d357c24c": "Fewer: do the ten jump back only, 74 − 10. Then the 2 ones.",
   "387f0b9b9e": "Fewer: do the tens jumps back only, 49 − 20. Then the 1 one.",
   "dd5fc7701d": "Fewer: do the tens jumps back only, 49 − 20. Then the 1 one."

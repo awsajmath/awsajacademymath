@@ -64,7 +64,7 @@ L = dict(
              work=fr("{B} °C"), a="−2 °C (4 back to 0, then 2 more)"),
         dict(stars=3, prompt="Find the difference between −3 °C and 4 °C.", svg=nline(-5, 5, 1, w=600, fs=32), work=fr("{B} degrees"),
              a="7 degrees (3 up to 0, then 4 more)"),
-        dict(stars=3, prompt="Sam says: “−10 is greater than −1, because 10 is greater than 1.” Circle True or False. Explain.",
+        dict(stars=3, prompt="Saad says: “−10 is greater than −1, because 10 is greater than 1.” Circle True or False. Explain.",
              work=TF + fr("{B} is greater."), a="False. −1 is greater. −10 is further below 0."),
     ],
     exit=[
@@ -159,7 +159,7 @@ attach(L, {
           "Frame: “The difference is ___ degrees.”", "Draw 2 jumps on the line.", "Writing 1 (4 − 3). Response: “Count the steps from −3 to 4.”",
           tell="“Jump to 0 first.”", tools=[{"k": "numberline", "from": -5, "to": 5, "step": 1, "labels": "all", "jumps": [[-3, 0, "3"], [0, 4, "4"]]}],
           reveals="Bridges 0."),
-        N("In this problem we test Sam's idea.", "−1 is 1 below 0. −10 is 10 below 0. −10 is further down, so −1 is greater.", ["Mark both on a line.", "−1 is to the right.", "Circle False."],
+        N("In this problem we test Saad's idea.", "−1 is 1 below 0. −10 is 10 below 0. −10 is further down, so −1 is greater.", ["Mark both on a line.", "−1 is to the right.", "Circle False."],
           "Frame: “−1 is greater because ___.”", "Number line −10 to 0.", "Circling True. Response: “Which is further below 0?”", tell="“Further below 0 is smaller.”",
           tools=[NL(-10, 0, [-10, -1])], reveals="Orders negative numbers."),
     ],

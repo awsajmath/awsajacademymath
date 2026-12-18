@@ -2704,11 +2704,16 @@
     thermometer: c => Object.assign({ k: 'numberline', from: c.min, to: c.max, step: c.step, marks: [{ at: c.value, show: '?' }] }, c.value2 != null ? { jumps: [[c.value, c.value + c.value2]] } : {}),
     ratiotable: c => { const P = Array.isArray(c.pairs) ? c.pairs : [], R = Array.isArray(c.rows) ? c.rows : [];
       if (!P.length || R.length < 2 || !(+P[0][0])) return null; return { k: 'convert', from: R[0], to: R[1], factor: P[0][1] / P[0][0], rows: P.map(p => p[0]) }; },
-    perimeter: c => { const S = (c.sides || []).map(Number); if (S.length !== 4 || S[0] !== S[2] || S[1] !== S[3] || Math.max(...S) > 10 || !(Math.min(...S) > 0)) return null;
+    // a rectangle with sides up to 10: the geoboard; any other perimeter set-up: Walk the edge (tk/walkedge.js, Tim 18 Dec)
+    perimeter: c => { const S = (c.sides || []).map(Number); if (S.length < 3 || !S.every(x => x > 0)) return null;
+      if (S.length !== 4 || S[0] !== S[2] || S[1] !== S[3] || Math.max(...S) > 10 || c.unknown != null) return Object.assign({}, c, { k: 'walkedge' });
       const a = S[0], b = S[1]; return { k: 'geoboard', shapes: [[[0, 0], [a, 0], [a, b], [0, b]]], show: c.show === 'both' ? ['perimeter', 'area'] : ['perimeter'] }; },
-    venn: c => { const R = c.rules || []; if (R.length !== 1 || !Array.isArray(c.items)) return null; return { k: 'sorter', items: c.items, groups: [R[0], 'not ' + R[0]] }; },
+    // one rule: the Sorter (rule / not rule); 2 or 3 rules or a 2 × 2 grid: Sort circles (tk/sortcircles.js, Tim 17 Dec)
+    venn: c => { const R = c.rules || []; if (!Array.isArray(c.items) || !R.length) return null;
+      return R.length === 1 ? { k: 'sorter', items: c.items, groups: [R[0], 'not ' + R[0]] } : R.length <= 3 ? { k: 'sortcircles', rules: R, items: c.items, type: c.type } : null; },
     timeline: c => c.start && c.end ? { k: 'clock', time: c.start, to: c.end } : null,
-    fractionofset: c => +c.total > 0 && +c.total <= 100 && +c.den >= 2 ? { k: 'sharemat', total: +c.total, groups: +c.den, mode: 'share' } : null,
+    // a total up to 100: the counters share mat; bigger totals and "find the whole": Fraction of an amount (tk/fracamount.js, Tim 18 Dec)
+    fractionofset: c => !(+c.den >= 2) ? null : +c.total > 0 && +c.total <= 100 && c.unknown !== 'whole' ? { k: 'sharemat', total: +c.total, groups: +c.den, mode: 'share' } : Object.assign({}, c, { k: 'fracamount' }),
     nets: c => c.shape ? { k: 'shapes3d', shape: c.shape, show: ['net'] } : null,
     numrods: c => Array.isArray(c.rods) && !c.trains ? { k: 'cube', towers: c.rods } : null,
     symmetry: c => c.shape && !c.complete && !c.cells ? { k: 'shapes2d', shape: c.shape, show: ['symmetry'] } : null,

@@ -10,7 +10,7 @@
   "a61465e72c": "*Divide undoes* multiply. | [÷ 100] undoes × 100.",
   "3f63e41de4": "Left is *multiply*. / Right is *divide*. | I use the [inverse]. / Divide undoes [multiply], / multiply undoes [divide].",
   "14092cdf4d": "6 ones become *6 hundreds*. / That is 2 places left. | 6.2 × [100] = 620.",
-  "e1ae5b4e1d": "The start is missing, / so I use the *inverse*: / × 10 undoes ÷ 10. | 4.32 × 10 = [43.2]. / Check: 43.2 ÷ 10 = 4.32.",
+  "8b08752343": "The start is missing, / so I use the *inverse*: / × 10 undoes ÷ 10. | 4.32 × 10 = [43.2]. / Check: 43.2 ÷ 10 = 4.32.",
   "dcc799d154": "*Right* is divide. / 1 place is 10. | The digits moved / [1] place to the [right]. / It was [divided] by 10.",
   "e163a85c4c": "I *count the places*: / 1 place 10, 2 places 100, / 3 places 1,000. | 4.3 × [1,000] = 4,300. / 43 ÷ [100] = 0.43.",
   "d0c75fed07": "The start is missing, / so I use the *inverse*: / × 100 undoes ÷ 100. | 0.594 × 100 = [59.4].",

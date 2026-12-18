@@ -69,7 +69,7 @@ L = dict(
              a="True. True. False (it is still a right angle)."),
         dict(stars=3, prompt="Draw a shape with exactly 2 right angles.", svg=blank_grid(10, 6, cell=34, scale=None), a="Any, e.g. a house shape or a trapezoid with 2 square corners."),
         dict(stars=3, work=fr("{B} right angles"), multistep=True,
-             prompt="Sam makes a quarter turn. Then Sam makes a half turn. How many right angles did Sam turn?",
+             prompt="Saad makes a quarter turn. Then Saad makes a half turn. How many right angles did Saad turn?",
              a="A quarter turn is 1 right angle. A half turn is 2. 1 + 2 = 3 right angles."),
     ],
     exit=[
@@ -161,7 +161,7 @@ attach(L, {
           "Frame: “My shape has 2 right angles.”", "Use the grid lines for square corners.", "Drawing a rectangle (4). Response: “Exactly 2.”",
           tell="“Grid lines make square corners.”", reveals="Uses right angles. Skip if overloaded.", tools=[{"k": "grid", "cols": 10, "rows": 6}]),
         N("In this problem we solve a 2-step problem.", "★★★ Quarter turn 1 + half turn 2 = 3 right angles.", ["Quarter turn: 1.", "Half turn: 2.", "Add: 3."],
-          "Frame: “Sam turned ___ right angles.”", "Turn your body and count.", "Writing 2. Response: “A half turn is 2 right angles.”",
+          "Frame: “Saad turned ___ right angles.”", "Turn your body and count.", "Writing 2. Response: “A half turn is 2 right angles.”",
           tell="“Step 1: each turn. Step 2: add.”", reveals="Links turns and right angles. Skip if overloaded.", tools=[TU(3)]),
     ],
     "exit": [

@@ -12,7 +12,7 @@
   {"n": 10, "say": "All are ninths, so I order the numerators.", "ask": "Which fraction has the fewest parts?", "look_for": {"right": "1/9, 3/9, 5/9, 8/9", "mistake": "Writes 8/9 first: orders from greatest."}},
   {"n": 11, "say": "Let's use the bars to compare tenths.", "ask": "Which bar has more shaded?", "look_for": {"right": "3/10 < 7/10", "mistake": "Writes >: points the sign the wrong way."}},
   {"n": 12, "say": "Shade 4 parts on each bar.", "ask": "Which parts are bigger, fifths or sixths?", "look_for": {"right": "4/5 > 4/6", "mistake": "Shades 5 and 6 parts: shades the denominator."}},
-  {"n": 13, "say": "Dexter says 5/8 is greater than 5/6 because 8 is greater.", "ask": "Which parts are bigger?", "look_for": {"right": "False. 5/8 < 5/6.", "mistake": "Agrees with Dexter: thinks a bigger denominator means bigger."}},
+  {"n": 13, "say": "Dhiyab says 5/8 is greater than 5/6 because 8 is greater.", "ask": "Which parts are bigger?", "look_for": {"right": "False. 5/8 < 5/6.", "mistake": "Agrees with Dhiyab: thinks a bigger denominator means bigger."}},
   {"n": 14, "say": "All have 2 parts, so look at the size of the parts.", "ask": "Which parts are the smallest?", "look_for": {"right": "2/9, 2/7, 2/5, 2/3", "mistake": "Writes 2/3 first: thinks thirds are small."}},
   {"n": 15, "say": "In this problem we compare 5 eighths and 3 eighths.", "ask": "What do you do first?", "look_for": {"right": "5/8 > 3/8", "mistake": "Writes <."}},
   {"n": 16, "say": "In this problem we compare 2 sixths and 5 sixths.", "ask": "What do you do first?", "look_for": {"right": "2/6 < 5/6", "mistake": "Writes >."}},

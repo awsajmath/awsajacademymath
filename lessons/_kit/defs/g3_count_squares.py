@@ -90,7 +90,7 @@ L = dict(
              svg=labeled([area(3, 3, rect_cells(0, 0, 2, 3), s=36), area(3, 3, [(0, 0), (0, 1), (0, 2), (1, 2), (2, 2)], s=36),
                           area(3, 3, minus(rect_cells(0, 0, 3, 3), (2, 0), (2, 1)), s=36)], gap=40),
              work=choices(["A", "B", "C"]), a="A (6 squares). B is 5, C is 7.", notes="Count each shape: A 6, B 5, C 7."),
-        dict(prompt="Jack says: “The area is 5 × 3 = 15 squares.” Circle True or False. Explain.", svg=area(7, 5, minus(rect_cells(1, 1, 5, 3), (4, 1), (5, 1)), s=40),
+        dict(prompt="Jassim says: “The area is 5 × 3 = 15 squares.” Circle True or False. Explain.", svg=area(7, 5, minus(rect_cells(1, 1, 5, 3), (4, 1), (5, 1)), s=40),
              work=TF + fr("I know because ___.") + lines(1), a="False. It is not a whole rectangle: 2 squares are missing. The area is 13 squares.",
              notes="Rows only work for a whole rectangle. 2 squares are missing, so count: 3 + 5 + 5 = 13."),
     ],
@@ -144,7 +144,7 @@ L["guide"] = guide(
     indep="Check every student's first ★ problem within 2 minutes. Pencils to mark squares. Read each question aloud.",
     skip="Protect: count squares carefully and say the area. Leave half squares and different-sized squares until counting is secure.",
     exits=["11 squares: counts a shape square by square.", "12 squares: 3 rows of 4, no picture."],
-    show="Show the 13-square shape. “Jack says 5 × 3 = 15. Is he right? How do you know?”",
+    show="Show the 13-square shape. “Jassim says 5 × 3 = 15. Is he right? How do you know?”",
     stems="“There are ___ squares inside the shape.” “The area is ___ squares.” “___ rows of ___ squares.”",
     support="Squared paper, sticky notes, square tiles, colored pencils to mark counted squares.",
 )
@@ -184,8 +184,8 @@ attach(L, {
           "Put a counter on each square.", "Missing the 1 square at the bottom. Response: “Check every row.”", tools=[GR(6, 4)]),
         N("In this problem we choose the shape.", "Count each shape and match 6.", ["A: 6.", "B: 5.", "C: 7.", "Circle A."], "Read each letter aloud.",
           "Count with a pencil dot in each square.", "Circling C (looks biggest). Response: “Count, do not guess.”", tools=[GR(3, 3)]),
-        N("In this problem we check Jack.", "5 × 3 is for a whole rectangle; 2 squares are missing, so it is 13.", ["Is it a whole rectangle? No.", "Count: 3 + 5 + 5.", "13: False."],
-          "Frame: “False, because ___.”", "Cover the shape with tiles; count them.", "Agreeing with Jack. Response: “Are all 15 squares shaded?”",
+        N("In this problem we check Jassim.", "5 × 3 is for a whole rectangle; 2 squares are missing, so it is 13.", ["Is it a whole rectangle? No.", "Count: 3 + 5 + 5.", "13: False."],
+          "Frame: “False, because ___.”", "Cover the shape with tiles; count them.", "Agreeing with Jassim. Response: “Are all 15 squares shaded?”",
           reveals="Knows rows only work for rectangles.", tools=[GR(7, 5)]),
     ],
     "youdo": [

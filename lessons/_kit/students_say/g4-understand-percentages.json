@@ -24,6 +24,6 @@
   "a6831f8a7a": "10 equal parts, / so each part is *10%*. | 10, 20, 30. / 3 parts are [30]%.",
   "a529fdf80e": "The *whole* is 100%. / 50% is half. / 1 tenth is 10%. | 100% is the whole: [True]. / 50% is half: [True]. / 3 tenths is 3%: [False].",
   "16db5960f3": "25% is / *25 out of 100*. / 1 of 4 equal parts is 25%. | I circle [top] and [middle]. / 2 of 10 parts / is [20]%.",
-  "6c4ae1092c": "10 equal parts, / so each part is *10%*. | 7 parts are [70]%, not 7%. / Huan is not right: [No]."
+  "0677b7bb54": "10 equal parts, / so each part is *10%*. | 7 parts are [70]%, not 7%. / Hamad is not right: [No]."
  }
 }

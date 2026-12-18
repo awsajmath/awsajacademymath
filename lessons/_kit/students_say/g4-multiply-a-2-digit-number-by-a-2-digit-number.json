@@ -10,7 +10,7 @@
   "bc59b107b7": "Ones under ones. / I *add* / the partial products. | 84 + 560 = [644].",
   "8fffff1961": "I multiply by the *ones*. / Then a *placeholder* 0, / and I multiply by the tens. | 23 × 1 = [23]. / 23 × 30 = [690]. / 23 + 690 = [713].",
   "e45c88a036": "I multiply by the *ones*. / Then a *placeholder* 0, / and I multiply by the tens. | 32 × 1 = [32]. / 32 × 20 = [640]. / 32 + 640 = [672].",
-  "6412a316fa": "I *estimate*: 30 × 40 = 1,200. / Sam forgot / the *placeholder* 0. | 28 × 40 = [1,120]. / 28 + 1,120 = [1,148]. / Sam is [not right].",
+  "33de4df4f6": "I *estimate*: 30 × 40 = 1,200. / Saad forgot / the *placeholder* 0. | 28 × 40 = [1,120]. / 28 + 1,120 = [1,148]. / Saad is [not right].",
   "addc494e94": "I *estimate*: 40 × 20 = 800. / Ones, then tens. | 35 × 3 = [105]. / 35 × 20 = [700]. / 105 + 700 = [805].",
   "29f4e9d8cb": "Each row is / a *partial product*. / 52 × 6, then 52 × 10. | 52 × 6 = [312]. / 52 × 10 = [520]. / 312 + 520 = [832].",
   "76d8722888": "× 70 is *10 times* / × 7. | 8 × 7 = [56]. / So 8 × 70 = [560]. / Then [69] and [690].",
@@ -22,6 +22,6 @@
   "7e712dcf0b": "I *estimate*: 70 × 20 = 1,400. / I *exchange* in both rows. | 67 × 4 = [268]. / 67 × 20 = [1,340]. / 268 + 1,340 = [1,608].",
   "4d1fc6e56b": "I check each row. / Tiny did not *exchange*. / 6 × 4 = 24. | 36 × 4 = [144], not 124. / 144 + 720 = [864].",
   "f02a5ed258": "*Same method*: / ones, then a placeholder 0, / then the tens. | 356 × 7 = [2,492]. / 356 × 40 = [14,240]. / Total [16,732].",
-  "4afd3c07ac": "I *estimate*: / 50 × 60 = 3,000. / 423 is far too small. | Kim forgot the placeholder 0. / 141 + 2,820 = [2,961]. / 47 × 63 = [2,961]."
+  "ff1fddf53a": "I *estimate*: / 50 × 60 = 3,000. / 423 is far too small. | Khadija forgot the placeholder 0. / 141 + 2,820 = [2,961]. / 47 × 63 = [2,961]."
  }
 }

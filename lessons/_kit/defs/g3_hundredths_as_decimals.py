@@ -64,7 +64,7 @@ L = dict(
              notes="SAY: '1 full column is 1 tenth: 0.1. 3 more squares are 3 hundredths: 0.03.' Point to the tenths digit, then the hundredths digit. '1 tenth and 3 hundredths is 0.13. Thirteen hundredths.'"),
     ],
     wedo=[
-        dict(prompt="Sam says, “I can see 6 hundreds.” Is Sam correct?", svg=dcounters(0, 0, 6, r=24),
+        dict(prompt="Saad says, “I can see 6 hundreds.” Is Saad correct?", svg=dcounters(0, 0, 6, r=24),
              work=yes_no() + frame(f'It is {BOX}'), a="No. There are 6 hundredths: 0.06.",
              notes="ASK: 'What is on each counter?' (0.01.) SAY: 'Hundred-THS. Say the ths.' Choral: '6 hundredths is 0.06.'"),
         dict(prompt="Write the fraction and the decimal.", svg=g(36),
@@ -82,11 +82,11 @@ L = dict(
         dict(stars=1, prompt="Write 9 hundredths as a decimal.", svg=dcounters(0, 0, 9, r=22), work=frame(f'{BOX}'), a="0.09"),
         dict(stars=1, prompt="Write the decimal the counters show.", svg=dcounters(0, 2, 5, r=22), work=frame(f'{BOX}'), a="0.25"),
         dict(stars=2, prompt="Shade the hundred square to show 0.35.", svg=hgrid(0, cell=20, write=True), a="3 full columns and 5 more squares (35 squares)"),
-        dict(stars=2, prompt="Rosie says, “3 hundreds is the same as 0.03.” Is Rosie correct?", work=yes_no() + frame(f'3 hundreds = {BOX}'),
+        dict(stars=2, prompt="Reem says, “3 hundreds is the same as 0.03.” Is Reem correct?", work=yes_no() + frame(f'3 hundreds = {BOX}'),
              a="No. 3 hundreds = 300. 3 hundredths is 0.03."),
         dict(stars=2, prompt="Complete.", svg=g(40, False), work=frame(f'0.4 = {BOX} hundredths'), a="40", notes="0.4 = 4 tenths = 40 hundredths (0.40)"),
-        dict(stars=3, prompt="Dora says 0.6 is shaded. Jack says 60 hundredths. Who is correct?", svg=g(60, False),
-             work=choices(["Dora", "Jack", "Both"]), a="Both. 6 tenths = 60 hundredths = 0.6."),
+        dict(stars=3, prompt="Dana says 0.6 is shaded. Jassim says 60 hundredths. Who is correct?", svg=g(60, False),
+             work=choices(["Dana", "Jassim", "Both"]), a="Both. 6 tenths = 60 hundredths = 0.6."),
         dict(stars=3, prompt="Shade 0.12 in two different ways.", svg=row(hgrid(0, cell=18, write=True), hgrid(0, cell=18, write=True), gap=30),
              a="For example: 1 column and 2 squares; or 12 squares in other places"),
     ],
@@ -113,7 +113,7 @@ L["guide"] = {
     "I Do": """<h4>Teaching route</h4><ol><li>3/100 = 0.03 and 3/10 = 0.3: compare on two squares.</li><li>10 hundredths = 1 tenth = 0.1 (exchange counters).</li><li>13 hundredths = 1 tenth and 3 hundredths = 0.13.</li></ol>
 <h4>Watch for</h4><ul><li><b>3/100 written 0.3:</b> “3 tenths is 0.3. 3 hundredths is smaller: 0.03.”</li><li><b>“6 hundreds”:</b> “Hundred-THS. These are 0.01 counters.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A says the tenths, partner B says the hundredths; together they say the decimal.</p>
-<h4>Watch for</h4><ul><li><b>Sam (6 hundreds):</b> “Read the counter: 0.01. 6 hundredths.”</li><li><b>0.41 for 1 tenth and 4 hundredths:</b> “Tenths first, then hundredths.”</li></ul>
+<h4>Watch for</h4><ul><li><b>Saad (6 hundreds):</b> “Read the counter: 0.01. 6 hundredths.”</li><li><b>0.41 for 1 tenth and 4 hundredths:</b> “Tenths first, then hundredths.”</li></ul>
 <h4>If stuck</h4><p>Single amounts first (0.03, 0.3), then the exchange, then two-digit hundredths.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Hundred squares and 0.1 / 0.01 counters on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: 1 hundredth = 0.01, ___ hundredths = 0.___. Leave the ★★★ problems until single hundredths are secure.</p>""",
@@ -173,7 +173,7 @@ for p, gg in zip(L["ido"], [
         watch="Writing 0.103. Response: “1 tenth, then 3 hundredths: 2 digits after the point.”"),
 ]): p["guide"] = gg
 for p, gg in zip(L["wedo"], [
-    _gd(intro="In this problem we check Sam. Sam says 6 hundreds.",
+    _gd(intro="In this problem we check Saad. Saad says 6 hundreds.",
         steps=["Read a counter: 0.01.", "There are 6 of them.", "6 hundredths, not hundreds.", "Write 0.06. Circle No."],
         tools=[PVC("0.06"), DG(6)],
         point="Hundred-THS are tiny parts; hundreds are big numbers.", say="“Say the ths.”", student="“There are 6 hundredths. It is 0.06.”",
@@ -219,17 +219,17 @@ for p, gg in zip(L["youdo"], [
         tools=[DG(35), PVC("0.35")], point="★★ Build the decimal: tenths as columns, hundredths as squares.",
         tell="“Shade the columns first.”", ell="Frame: “I shaded ___ columns and ___ squares.”",
         tier2="Count aloud while shading.", watch="Shading 35 columns or 3 squares. Response: “Tenths are columns.”"),
-    _gd(intro="In this problem we check Rosie. Rosie says 3 hundreds is 0.03.",
+    _gd(intro="In this problem we check Reem. Reem says 3 hundreds is 0.03.",
         steps=["Read 0.03: 3 hundredths.", "3 hundreds is 300.", "Circle No.", "Write 300."],
         tools=[PVC("0.03"), {"k": "pvchart", "digits": 300}], point="★★ Hundreds and hundredths are different.",
-        tell="“Listen for the ths.”", ell="Frame: “Rosie is not correct because ___.”",
+        tell="“Listen for the ths.”", ell="Frame: “Reem is not correct because ___.”",
         tier2="Show 3 hundred flats and 3 small squares.", watch="Saying yes. Response: “Is 0.03 bigger or smaller than 1?”"),
     _gd(intro="In this problem we write 0.4 as hundredths.",
         steps=["0.4 is 4 tenths.", "Each tenth is 10 hundredths.", "4 tenths = 40 hundredths."],
         tools=[DG(40), PVC("0.40")], point="★★ 0.4 = 0.40: the same amount, named two ways.",
         tell="“Count the squares in the columns.”", ell="Frame: “4 tenths = ___ hundredths.”",
         tier2="Count columns in 10s: 10, 20, 30, 40.", watch="Writing 4. Response: “4 tenths. How many hundredths?”"),
-    _gd(intro="In this problem we check Dora and Jack.",
+    _gd(intro="In this problem we check Dana and Jassim.",
         steps=["Count the columns: 6 tenths, 0.6.", "Count the squares: 60 hundredths.", "Both name the same amount.", "Circle Both."],
         tools=[DG(60), PVC("0.60")], point="★★★ 0.6 = 60 hundredths = 0.60.", student="“Both. 6 tenths is 60 hundredths.”",
         tell="“Can one amount have two names?”", ell="Frame: “They are both correct because ___.”",

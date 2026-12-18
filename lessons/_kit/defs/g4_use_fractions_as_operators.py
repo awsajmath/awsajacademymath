@@ -60,9 +60,9 @@ L = dict(
              work=tf_rows("1/5 × 10 = 1/5 of 10", "3/4 of 8 = 8", "4 × 3/10 = 12/10"), a="True. False (6). True."),
         dict(stars=2, prompt="What is 3/10 of 5? Circle one.", work=mc(["15/10", "1 1/2", "both a) and b)", "15"]),
              a="c) both: 3/10 × 5 = 15/10 = 1 1/2"),
-        dict(stars=3, prompt="Teddy says: “To find 3/7 × 42, I multiply 42 by 3, then divide by 7.” Annie says: “I divide 42 by 7, then multiply by 3.” Who is right? Explain.",
-             work=f'<p class="frame">{pick("Teddy", "Annie", "both")}</p>' + lines(1),
-             a="Both: 126 ÷ 7 = 18 and 6 × 3 = 18. Annie's way uses smaller numbers."),
+        dict(stars=3, prompt="Talal says: “To find 3/7 × 42, I multiply 42 by 3, then divide by 7.” Amna says: “I divide 42 by 7, then multiply by 3.” Who is right? Explain.",
+             work=f'<p class="frame">{pick("Talal", "Amna", "both")}</p>' + lines(1),
+             a="Both: 126 ÷ 7 = 18 and 6 × 3 = 18. Amna's way uses smaller numbers."),
         dict(stars=3, wide=True, work=True, multistep=True,
              prompt="A shop has 120 boxes of dates. It sells 3/8 of the boxes on Monday and 1/4 of the boxes on Tuesday. How many boxes are left?",
              a="3/8 of 120 = 45. 1/4 of 120 = 30. Sold 75. Left: 120 − 75 = 45 boxes."),
@@ -94,7 +94,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>1/5 of 7 by dividing:</b> “Is 5 a factor of 7? Multiply instead: 7/5.”</li></ul>
 <h4>If stuck</h4><p>Draw the bar and count the unit fractions.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Fraction bars and multiplication charts on every desk. The word problem has grid paper.</p>
-<h4>Skip if overloaded</h4><p>Protect: × and “of” give the same answer. Leave Teddy and Annie and the dates problem (★★★) until both ways are secure.</p>""",
+<h4>Skip if overloaded</h4><p>Protect: × and “of” give the same answer. Leave Talal and Amna and the dates problem (★★★) until both ways are secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>3/5 of 10 and 10 × 3/5: same, 6.</li><li>4/5 of 25 = 20: chooses divide first.</li></ul>
 <h4>Show call</h4><p>Show 3/4 × 12 = 36/48. “What went wrong?” (Multiplied the denominator.) “What is it?” (36/4 = 9.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
@@ -168,8 +168,8 @@ for p, g in zip(L["youdo"], [
         steps=["Multiply: 3 × 5 = 15 tenths.", "15/10 = 1 and 5/10 = 1 1/2.", "Circle c."], tell="“10 is not a factor of 5: multiply.”",
         ell="Read the 4 choices aloud.", tier2="Fraction bars in tenths: 15 tenths.", watch="Circling 15. Response: “15 what? 15 tenths.”",
         tools=[{"k": "fractionbar", "den": 10, "shaded": 15, "bars": 2}]),
-    _gd(intro="In this problem we check Teddy's and Annie's ways.", point="★★★ Both ways give 18. Annie divides first: smaller numbers, easier.",
-        steps=["Teddy: 42 × 3 = 126, 126 ÷ 7 = 18.", "Annie: 42 ÷ 7 = 6, 6 × 3 = 18.", "Both are right."],
+    _gd(intro="In this problem we check Talal's and Amna's ways.", point="★★★ Both ways give 18. Amna divides first: smaller numbers, easier.",
+        steps=["Talal: 42 × 3 = 126, 126 ÷ 7 = 18.", "Amna: 42 ÷ 7 = 6, 6 × 3 = 18.", "Both are right."],
         tell="“Try both ways.”", ell="Frame: “Both are right because ___.”", tier2="Multiplication chart for 7s.",
         watch="Choosing only one. Response: “Work out both. Compare.”", reveals="Sees that the order does not change the answer."),
     _gd(intro="In this problem we find how many boxes are left.", point="★★★ 3/8 of 120 = 45; 1/4 of 120 = 30; sold 75; left 45.",
@@ -256,8 +256,8 @@ _SUP = {
                ["Draw 2 bars in tenths.", "Shade 15 tenths.", "1 whole and 5 tenths = 1 1/2 = 15/10."],
                "“15/10 and 1 1/2 are the same number.”"),
               ([{"k": "barmodel", "mode": "share", "total": 42, "groups": 7, "each": "?", "answer": 6}, {"k": "multchart", "col": 7, "hit": [6, 7]}],
-               ["Take 42 counters. Share into 7 groups: 6 each. Take 3 groups: 18.", "Teddy: make 3 lots of 42 (126), share into 7: 18.", "Both get 18."],
-               ["Draw a bar of 42 in 7 parts. Write 6 in each.", "Shade 3 parts: 18.", "Write Teddy's way below: 126 ÷ 7 = 18."],
+               ["Take 42 counters. Share into 7 groups: 6 each. Take 3 groups: 18.", "Talal: make 3 lots of 42 (126), share into 7: 18.", "Both get 18."],
+               ["Draw a bar of 42 in 7 parts. Write 6 in each.", "Shade 3 parts: 18.", "Write Talal's way below: 126 ÷ 7 = 18."],
                "“Both ways give 18. Dividing first keeps the numbers small.”"),
               ([{"k": "barmodel", "mode": "share", "total": 120, "groups": 8, "each": "?", "answer": 15}, {"k": "barmodel", "mode": "share", "total": 120, "groups": 4, "each": "?", "answer": 30}],
                ["Show 120 as 12 ten rods. Share into 8: 15 each. 3 parts: 45.", "Share 120 into 4: 30 each. 1 part: 30.", "Sold 45 + 30 = 75. Left: 120 − 75 = 45."],
@@ -339,7 +339,7 @@ _sb(L, {
         [{"k": "barmodel", "mode": "share", "total": 9, "groups": 3, "each": "?", "answer": 3}, {"k": "fractionbar", "den": 3, "shaded": 6, "bars": 2}, {"k": "barbuilder", "story": "Which is the same as 2/3 × 9? Circle all that apply.", "target": {"mode": "share", "total": 9, "groups": 3, "each": "?", "answer": 3}}],
         [{"k": "barmodel", "mode": "share", "total": 8, "groups": 4, "each": "?", "answer": 2}, {"k": "fractionbar", "den": 10, "shaded": 12, "bars": 2}, {"k": "barbuilder", "story": "Circle True or False for each one.", "target": {"mode": "share", "total": 8, "groups": 4, "each": "?", "answer": 2}}],
         [{"k": "fractionbar", "den": 10, "shaded": 15, "bars": 2}, {"k": "fractionofset", "total": 5, "num": 3, "den": 10}, {"k": "numberline", "from": 0, "to": 2, "den": 10, "labels": "ends", "marks": [{"at": "15/10"}]}],
-        [{"k": "barmodel", "mode": "share", "total": 42, "groups": 7, "each": "?", "answer": 6}, {"k": "barbuilder", "story": "Teddy says: “To find 3/7 × 42, I multiply 42 by 3, then divide by 7.” Annie says: “I divide 42 by 7, then multiply by 3.” Who is right? Explain.", "target": {"mode": "share", "total": 42, "groups": 7, "each": "?", "answer": 6}}, {"k": "multchart", "col": 7, "hit": [6, 7]}],
+        [{"k": "barmodel", "mode": "share", "total": 42, "groups": 7, "each": "?", "answer": 6}, {"k": "barbuilder", "story": "Talal says: “To find 3/7 × 42, I multiply 42 by 3, then divide by 7.” Amna says: “I divide 42 by 7, then multiply by 3.” Who is right? Explain.", "target": {"mode": "share", "total": 42, "groups": 7, "each": "?", "answer": 6}}, {"k": "multchart", "col": 7, "hit": [6, 7]}],
         [{"k": "barmodel", "mode": "share", "total": 120, "groups": 8, "each": "?", "answer": 15}, {"k": "barbuilder", "story": "A shop has 120 boxes of dates. It sells 3/8 of the boxes on Monday and 1/4 of the boxes on Tuesday. How many boxes are left?", "target": {"mode": "share", "total": 120, "groups": 8, "each": "?", "answer": 15}}],
     ],
     "exit": [

@@ -14,7 +14,7 @@
   "296d72a28c": "Partly done: the 2 short end sides are marked. Student marks the rest and counts.",
   "1438a1d660": "Smaller: mark and count a hexagon (6) first. Then the 12-sided shape.",
   "53bff8c820": "Point: point to the side with no mark. Then count all 6 sides together.",
-  "d7120267dd": "Prerequisite first: a square has 4 sides. Count this shape: 5. Ask, is it a square?",
+  "6eaf30b701": "Prerequisite first: a square has 4 sides. Count this shape: 5. Ask, is it a square?",
   "25b5c378a6": "Fewer: do the triangle (3) only first. Then the pentagon.",
   "56d49116c3": "Choice of 2: square or triangle? Count the 4 sides first.",
   "bcab828c46": "Prerequisite first: count a triangle: 3 sides. Then count the arrow and compare.",
@@ -24,6 +24,6 @@
   "5851746c5d": "Fewer: check 3 shapes only. Ask, 4 sides, yes or no?",
   "ca05b524e6": "Fewer: check 3 shapes only. Ask, 6 sides, yes or no?",
   "3238d46b1d": "Give the first step: 1 pentagon (5 sticks) is drawn. Student makes 2 more shapes with 10 sticks.",
-  "93181bfcd1": "Prerequisite first: a square has 4 sides. Count this shape: 6. Ask, is it a square?"
+  "f43d13c166": "Prerequisite first: a square has 4 sides. Count this shape: 6. Ask, is it a square?"
  }
 }

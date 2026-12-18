@@ -13,7 +13,7 @@
   {"n": 11, "say": "Let's find the circle in fourths.", "ask": "Which circle is split into fourths?", "look_for": {"right": "B", "mistake": "Circles A: sees 4 parts but they are not equal."}},
   {"n": 12, "say": "Let's check if one fourth is shaded.", "ask": "Is one fourth shaded?", "look_for": {"right": "Yes. 1 of 4 equal parts is shaded.", "mistake": "Circles No: thinks a fourth means 4 parts shaded."}},
   {"n": 13, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "A", "mistake": "Guesses without looking at the picture."}},
-  {"n": 14, "say": "Now try this one on your own.", "ask": "” Is Max right?", "look_for": {"right": "No. There are 4 parts, but they are not equal.", "mistake": "Guesses without looking at the picture."}},
+  {"n": 14, "say": "Now try this one on your own.", "ask": "” Is Majid right?", "look_for": {"right": "No. There are 4 parts, but they are not equal.", "mistake": "Guesses without looking at the picture."}},
   {"n": 15, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "B", "mistake": "Guesses without looking at the picture."}},
   {"n": 16, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "A", "mistake": "Guesses without looking at the picture."}},
   {"n": 17, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: A · 2: No. There are 4 parts, but they are not equal. · 3: B · 4: A", "mistake": "Circles cake B: sees 4 parts but they are not equal."}},

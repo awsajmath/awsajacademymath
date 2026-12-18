@@ -55,7 +55,7 @@ L = dict(
     wedo=[
         dict(wide=True, prompt="Subtract 2,154 − 1,021. Make only 2,154. Cross out 1,021.", svg=cstack(pvsub(2154, 1021, cw=130, r=11), S(2154, 1021, sq=46)),
              a="1,133"),
-        dict(prompt="Kim writes 2,815 − 514 like this. Is Kim correct? Explain why.", svg=S(2815, 514, shift_b=1, ans=None),
+        dict(prompt="Khadija writes 2,815 − 514 like this. Is Khadija correct? Explain why.", svg=S(2815, 514, shift_b=1, ans=None),
              work=choices(["Yes", "No"]) + fr(f"2,815 − 514 = {BOX}"),
              a="No. 514 has no thousands: the 4 goes under the ones. 2,815 − 514 = 2,301."),
         dict(prompt="True or false? Circle one.", work=big("6,293 − 190 = 6,103") + TF,
@@ -102,7 +102,7 @@ L["guide"] = {
     "I Do": """<h4>Teaching route</h4><ol><li>7,438 − 7,206: counters for 7,438 only, cross out 7,206, then the column method.</li><li>5,647 − 2,406: a 0 in the tens; 4 tens subtract 0 tens is 4 tens.</li><li>Ali and Huda: “how many more” is a difference, so we subtract.</li></ol>
 <h4>Watch for</h4><ul><li><b>Smaller from larger in a place:</b> “Always top take away bottom.”</li><li><b>Digits not lined up:</b> “Ones under ones.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A points to a place; partner B says “___ tens subtract ___ tens is equal to ___ tens.” Swap each place.</p>
-<h4>Watch for</h4><ul><li><b>Agreeing with Kim:</b> “Where should the 4 in 514 go?”</li><li><b>Adding for “how many away fans”:</b> “The whole is 3,658. We know one part.”</li></ul>
+<h4>Watch for</h4><ul><li><b>Agreeing with Khadija:</b> “Where should the 4 in 514 go?”</li><li><b>Adding for “how many away fans”:</b> “The whole is 3,658. We know one part.”</li></ul>
 <h4>If stuck</h4><p>Go back to a 3-digit subtraction (753 − 242), then return to 4 digits.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Place value counters and squared paper on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: line up, make only the greater number, subtract each place from the ones. Leave the two-step problem and Aisha until the method is secure.</p>""",
@@ -168,11 +168,11 @@ _NOTES = {
              steps=["Make 2,154.", "Ones: 4 − 1 = 3.", "Tens: 5 − 2 = 3.", "Hundreds: 1 − 0 = 1. Thousands: 2 − 1 = 1.", "Write 1,133."],
              ell="Partners: A points to a place, B says the stem.", tier2="Real counters on a printed chart.",
              watch="Making both numbers. Response: “We take away 1,021. We do not make it.”", tools=[PVT(2154), SUBT(2154, 1021)]),
-        dict(intro="In this problem we check how Kim lined up the digits.",
-             point="514 has no thousands, so its 4 goes under the ones. Kim lined it up on the left.",
+        dict(intro="In this problem we check how Khadija lined up the digits.",
+             point="514 has no thousands, so its 4 goes under the ones. Khadija lined it up on the left.",
              steps=["Look at the 4 in 514. Is it under the ones? No.", "Write 514 again: 4 under the ones.", "Subtract: 2,301.", "Circle No."],
-             say="“Where should the 4 go?”", student="“Kim is not correct because the digits are not lined up.”",
-             ell="Frame: “Kim is not correct because ___.”", tier2="Make 514: 5 hundreds, 1 ten, 4 ones. Where do they go?",
+             say="“Where should the 4 go?”", student="“Khadija is not correct because the digits are not lined up.”",
+             ell="Frame: “Khadija is not correct because ___.”", tier2="Make 514: 5 hundreds, 1 ten, 4 ones. Where do they go?",
              watch="Saying Yes. Response: “Is 514 more than 1,000? Then it has no thousands.”", tools=[SUBT(2815, 514)],
              reveals="Whether the student lines up by place value."),
         dict(intro="In this problem we check if 6,293 − 190 = 6,103 is true.",

@@ -11,7 +11,7 @@
   {"n": 9, "say": "The hour is 18, so I subtract 12.", "ask": "What is 18 − 12?", "look_for": {"right": "6:10 p.m.", "mistake": "Writes 6:22: subtracts 12 from the minutes too."}},
   {"n": 10, "say": "The hour is 00, which is 12 at midnight.", "ask": "Do we ever say 0 o'clock?", "look_for": {"right": "12:45 a.m.", "mistake": "Writes 0:45: keeps the 00."}},
   {"n": 11, "say": "The hour is 21, so we subtract 12.", "ask": "What is 21 − 12?", "look_for": {"right": "9:12 p.m.", "mistake": "Writes 9:00: drops the 12 minutes."}},
-  {"n": 12, "say": "Dani says 12:30 is 12:30 a.m.", "ask": "Is 12:30 before or after noon?", "look_for": {"right": "False. 12:30 p.m.", "mistake": "Circles True: thinks 12 is always a.m."}},
+  {"n": 12, "say": "Dalal says 12:30 is 12:30 a.m.", "ask": "Is 12:30 before or after noon?", "look_for": {"right": "False. 12:30 p.m.", "mistake": "Circles True: thinks 12 is always a.m."}},
   {"n": 13, "say": "Change 19:50 to a 12-hour time, then draw the hands.", "ask": "What is 19 − 12?", "look_for": {"right": "7:50 p.m.: minute hand on 10, hour hand nearly at 8.", "mistake": "Puts the hour hand right on 8: it is not 8 o'clock yet."}},
   {"n": 14, "say": "A train leaves at 16:45 and arrives 30 minutes later.", "ask": "What is 16:45 + 15 minutes?", "look_for": {"right": "5:15 p.m.", "mistake": "Writes 16:75: forgets 60 minutes make the next hour."}},
   {"n": 15, "say": "In this problem the hour is 15.", "ask": "Is the hour 13 or more?", "look_for": {"right": "3:00 p.m.", "mistake": "Writes 15:00 p.m."}},

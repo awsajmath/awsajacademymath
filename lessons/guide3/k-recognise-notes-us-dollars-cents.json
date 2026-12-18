@@ -11,7 +11,7 @@
   {"n": 9, "say": "Let's count one kind of note.", "ask": "How many QR 5 notes are there?", "look_for": {"right": "There are 3 QR 5 notes.", "mistake": "Counts all 5 notes."}},
   {"n": 10, "say": "Let's read the number on each note.", "ask": "Which note is worth more?", "look_for": {"right": "B. 50 is greater than 5.", "mistake": "Circles A: picks the bigger paper."}},
   {"n": 11, "say": "Let's order the notes.", "ask": "What order do the notes go in?", "look_for": {"right": "1, 5, 10, 50", "mistake": "Writes 10, 1, 50, 5: copies the order shown."}},
-  {"n": 12, "say": "Ron and Kim have notes.", "ask": "Who has more money?", "look_for": {"right": "the same. QR 10 is 5 and 5.", "mistake": "Circles Kim: counts notes, not riyals."}},
+  {"n": 12, "say": "Rashid and Khadija have notes.", "ask": "Who has more money?", "look_for": {"right": "the same. QR 10 is 5 and 5.", "mistake": "Circles Khadija: counts notes, not riyals."}},
   {"n": 13, "say": "Let's put 2 QR 5 notes together.", "ask": "What goes in the box?", "look_for": {"right": "10", "mistake": "Writes 5: copies the note it sees."}},
   {"n": 14, "say": "Let's count the QR 10 notes.", "ask": "How many QR 10 notes are there?", "look_for": {"right": "There are 4 QR 10 notes.", "mistake": "Writes 6 (all notes)."}},
   {"n": 15, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "the QR 50 note", "mistake": "Guesses without looking at the picture."}},

@@ -72,8 +72,8 @@ L = dict(
         dict(stars=2, prompt="The arrow makes a half turn. Draw the end arrow.", svg=before_after("up", "down", write=True, vertical=True),
              a="an arrow pointing down"),
         dict(stars=3, prompt="Mo says: “2 quarter turns make a half turn.” Circle True or False.", svg=T_("up", 0.5), work=TF, a="True"),
-        dict(stars=3, prompt="Kim makes a quarter turn. Mo makes a three-quarter turn. Do they end the same way? Circle.",
-             svg=named([turn("up", 0.25, s=150), turn("up", 0.75, cw=False, s=150)], ["Kim", "Mo"], gap=50),
+        dict(stars=3, prompt="Khadija makes a quarter turn. Mo makes a three-quarter turn. Do they end the same way? Circle.",
+             svg=named([turn("up", 0.25, s=150), turn("up", 0.75, cw=False, s=150)], ["Khadija", "Mo"], gap=50),
              work=fr(pick("Yes", "No")), a="Yes. Both arrows end pointing right; they turned different ways."),
     ],
     exit=[
@@ -184,10 +184,10 @@ attach(L, {
           ["Turn a quarter turn.", "Turn another quarter turn.", "It faces the other way.", "Circle True."], "Frame: “True. 2 quarter turns make a half turn.”",
           "Do 2 quarter turns with the body.", "Circling False. Response: “Do it. Where are you facing?”",
           tell="“Try it with your body.”", reveals="Links quarter and half turns. Skip if overloaded.", tools=[TU("up", 1, end=False)]),
-        N("In this problem the turns go different ways.", "Kim turns a quarter one way; Mo turns three quarters the other way. Both end pointing right.",
-          ["Look at Kim's red arrow: right.", "Look at Mo's red arrow: right.", "Circle Yes."], "Frame: “Yes. They end the same way.”",
+        N("In this problem the turns go different ways.", "Khadija turns a quarter one way; Mo turns three quarters the other way. Both end pointing right.",
+          ["Look at Khadija's red arrow: right.", "Look at Mo's red arrow: right.", "Circle Yes."], "Frame: “Yes. They end the same way.”",
           "Two students act it out.", "Circling No (different turns). Response: “Where does each red arrow point?”",
-          tell="“Look where each one ends.”", reveals="Same end, different turn and way. Skip if overloaded.", tools=[dict(TU("up", 1), label="Turns: Kim"), dict(TU("up", 3, cw=False), label="Turns: Mo")]),
+          tell="“Look where each one ends.”", reveals="Same end, different turn and way. Skip if overloaded.", tools=[dict(TU("up", 1), label="Turns: Khadija"), dict(TU("up", 3, cw=False), label="Turns: Mo")]),
     ],
     "exit": [
         N("In this problem we name a turn from start and end.", "Right to left: a half turn.", ["Start: right.", "End: left."],
@@ -244,9 +244,9 @@ _support(L, {
               S(["Stand up and face the front.", "Make a quarter turn. Then another quarter turn.", "You face the back: a half turn."],
                 ["Turn a pencil on the picture: 1 quarter, 2 quarters.", "It points down, the other way: a half turn."],
                 "“2 quarter turns make a half turn.”", [TU("up", 1, end=False), TU("up", 2)]),
-              S(["Two students stand up, both facing the front.", "Kim: 1 small turn clockwise. Mo: 3 small turns counterclockwise.", "Both face the same way: right."],
-                ["Follow Kim's blue arrow: ends right.", "Follow Mo's blue arrow: 1, 2, 3, ends right."], "“Different turns can end the same way.”",
-                [dict(TU("up", 1), label="Turns: Kim"), dict(TU("up", 3, cw=False), label="Turns: Mo")])],
+              S(["Two students stand up, both facing the front.", "Khadija: 1 small turn clockwise. Mo: 3 small turns counterclockwise.", "Both face the same way: right."],
+                ["Follow Khadija's blue arrow: ends right.", "Follow Mo's blue arrow: 1, 2, 3, ends right."], "“Different turns can end the same way.”",
+                [dict(TU("up", 1), label="Turns: Khadija"), dict(TU("up", 3, cw=False), label="Turns: Mo")])],
     "exit": [TC("right", 2), TC("left", 1)],
 })
 
@@ -309,7 +309,7 @@ set_best(L, {
         [{"k": "turns", "start": "left", "turn": 2, "dir": "clockwise", "end": True, "hide": True}, {"k": "clock", "time": "12:00", "to": "12:30"}, {"k": "fractioncircles", "den": 4, "shaded": 2}],
         [{"k": "turns", "start": "up", "turn": 2, "dir": "clockwise", "end": False, "hide": False}, {"k": "clock", "time": "12:00", "to": "12:30"}, {"k": "fractioncircles", "den": 4, "shaded": 2}],
         [{"k": "turns", "start": "up", "turn": 1, "dir": "clockwise", "end": False, "hide": False}, {"k": "clock", "time": "12:00", "to": "12:15"}, {"k": "fractioncircles", "den": 4, "shaded": 1}],
-        [{"k": "turns", "start": "up", "turn": 1, "dir": "clockwise", "end": True, "hide": True, "label": "Turns: Kim"}, {"k": "clock", "time": "12:00", "to": "12:15"}, {"k": "fractioncircles", "den": 4, "shaded": 1}],
+        [{"k": "turns", "start": "up", "turn": 1, "dir": "clockwise", "end": True, "hide": True, "label": "Turns: Khadija"}, {"k": "clock", "time": "12:00", "to": "12:15"}, {"k": "fractioncircles", "den": 4, "shaded": 1}],
     ],
     "exit": [
         [{"k": "turns", "start": "right", "turn": 2, "dir": "clockwise", "end": True, "hide": True}, {"k": "clock", "time": "12:00", "to": "12:30"}, {"k": "fractioncircles", "den": 4, "shaded": 2}],
@@ -347,7 +347,7 @@ set_support_tools(L, {
         ({"k": "clock", "time": "12:00", "to": "12:30"}, {"k": "turns", "start": "left", "turn": 2, "dir": "clockwise", "end": True, "hide": True}),
         ({"k": "clock", "time": "12:00", "to": "12:30"}, {"k": "turns", "start": "up", "turn": 2, "dir": "clockwise", "end": False, "hide": False}),
         ({"k": "turns", "start": "up", "turn": 1, "dir": "clockwise", "end": False, "hide": False}, {"k": "clock", "time": "12:00", "to": "12:15"}),
-        ({"k": "clock", "time": "12:00", "to": "12:15"}, {"k": "turns", "start": "up", "turn": 1, "dir": "clockwise", "end": True, "hide": True, "label": "Turns: Kim"}),
+        ({"k": "clock", "time": "12:00", "to": "12:15"}, {"k": "turns", "start": "up", "turn": 1, "dir": "clockwise", "end": True, "hide": True, "label": "Turns: Khadija"}),
     ],
     "exit": [
         ({"k": "clock", "time": "12:00", "to": "12:30"}, {"k": "turns", "start": "right", "turn": 2, "dir": "clockwise", "end": True, "hide": True}),
@@ -389,7 +389,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='word', prompt='Show the card for the turn.', choices=['quarter turn', 'half turn', 'three-quarter turn', 'full turn'], answer='half turn', correct_when='Shows half turn: b) half turn', tool={'k': 'turns', 'start': 'left', 'turn': 2, 'dir': 'clockwise', 'end': True, 'hide': True}),
         dict(mode='build', prompt='Use your body to show the end arrow.', correct_when='Builds it: an arrow pointing down', tool={'k': 'turns', 'start': 'up', 'turn': 2, 'dir': 'clockwise', 'end': False, 'hide': False}),
         dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Mo right?', choices=['yes', 'no'], answer='yes', correct_when='Shows yes (card or thumb up): True', tool={'k': 'turns', 'start': 'up', 'turn': 1, 'dir': 'clockwise', 'end': False, 'hide': False}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: do they end the same way?', choices=['yes', 'no'], answer='yes', correct_when='Shows yes (card or thumb up): Yes. Both arrows end pointing right; they turned different ways.', tool={'k': 'turns', 'start': 'up', 'turn': 1, 'dir': 'clockwise', 'end': True, 'hide': True, 'label': 'Turns: Kim'}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: do they end the same way?', choices=['yes', 'no'], answer='yes', correct_when='Shows yes (card or thumb up): Yes. Both arrows end pointing right; they turned different ways.', tool={'k': 'turns', 'start': 'up', 'turn': 1, 'dir': 'clockwise', 'end': True, 'hide': True, 'label': 'Turns: Khadija'}),
     ],
     "exit": [
         dict(mode='hold_up', card='word', prompt='Show the card for the turn.', choices=['quarter turn', 'half turn', 'three-quarter turn', 'full turn'], answer='half turn', correct_when='Shows half turn: b) half turn', tool={'k': 'turns', 'start': 'right', 'turn': 2, 'dir': 'clockwise', 'end': True, 'hide': True}),

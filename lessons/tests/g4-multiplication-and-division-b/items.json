@@ -27,12 +27,12 @@
   "standard": {
    "name": "Standard pacing",
    "lessons_per_week": 4,
-   "test_week": "W08",
+   "test_week": "W10",
    "lessons": [
     {
      "id": "G4_Multiply_up_to_4digit_by_1digit",
      "title": "Multiply up to a 4-digit number by a 1-digit number",
-     "week": "W06",
+     "week": "W08",
      "codes": [
       "4.NBT.B.5"
      ],
@@ -41,7 +41,7 @@
     {
      "id": "G4_Multiply_2digit_by_2digit_area_model",
      "title": "Multiply a 2-digit number by a 2-digit number (area model)",
-     "week": "W07",
+     "week": "W08",
      "codes": [
       "4.NBT.B.5"
      ],
@@ -50,7 +50,7 @@
     {
      "id": "G4_Multiply_2digit_by_2digit",
      "title": "Multiply a 2-digit number by a 2-digit number",
-     "week": "W07",
+     "week": "W08",
      "codes": [
       "4.NBT.B.5"
      ],
@@ -59,7 +59,7 @@
     {
      "id": "G4_Divide_with_an_area_model",
      "title": "Divide with an area model",
-     "week": "W07",
+     "week": "W09",
      "codes": [
       "4.NBT.B.6"
      ],
@@ -68,7 +68,7 @@
     {
      "id": "G4_Short_division",
      "title": "Short division",
-     "week": "W07",
+     "week": "W09",
      "codes": [
       "4.NBT.B.6"
      ],
@@ -77,7 +77,7 @@
     {
      "id": "G4_Divide_4digit_by_1digit",
      "title": "Divide a 4-digit number by a 1-digit number",
-     "week": "W08",
+     "week": "W09",
      "codes": [
       "4.NBT.B.6"
      ],
@@ -86,7 +86,7 @@
     {
      "id": "G4_Divide_with_remainders",
      "title": "Divide with remainders",
-     "week": "W08",
+     "week": "W10",
      "codes": [
       "4.NBT.B.6"
      ],
@@ -95,7 +95,7 @@
     {
      "id": "G4_Efficient_division",
      "title": "Efficient division",
-     "week": "W08",
+     "week": "W10",
      "codes": [
       "4.NBT.B.6"
      ],
@@ -206,7 +206,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g4-multiplication-and-division-b/standard-pre.pdf",
      "key": "g4-multiplication-and-division-b/standard-pre-key.pdf",
      "pages": 5,
@@ -244,7 +244,7 @@
         "id": "G4_Multiply_up_to_4digit_by_1digit",
         "title": "Multiply up to a 4-digit number by a 1-digit number",
         "url": "/lessons/g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number/",
-        "week": "W06",
+        "week": "W08",
         "problem": "Exit ticket 1",
         "helper": "shortmult"
        },
@@ -282,7 +282,7 @@
         "id": "G4_Multiply_2digit_by_2digit_area_model",
         "title": "Multiply a 2-digit number by a 2-digit number (area model)",
         "url": "/lessons/g4-multiply-a-2-digit-number-by-a-2-digit-number-area-model/",
-        "week": "W07",
+        "week": "W08",
         "problem": "Exit ticket 1",
         "helper": "agrid"
        },
@@ -320,7 +320,7 @@
         "id": "G4_Multiply_2digit_by_2digit",
         "title": "Multiply a 2-digit number by a 2-digit number",
         "url": "/lessons/g4-multiply-a-2-digit-number-by-a-2-digit-number/",
-        "week": "W07",
+        "week": "W08",
         "problem": "Exit ticket 1",
         "helper": "M"
        },
@@ -358,7 +358,7 @@
         "id": "G4_Divide_with_an_area_model",
         "title": "Divide with an area model",
         "url": "/lessons/g4-divide-with-an-area-model/",
-        "week": "W07",
+        "week": "W09",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -397,7 +397,7 @@
         "id": "G4_Short_division",
         "title": "Short division",
         "url": "/lessons/g4-short-division/",
-        "week": "W07",
+        "week": "W09",
         "problem": "Exit ticket 2",
         "helper": "bus"
        },
@@ -435,7 +435,7 @@
         "id": "G4_Divide_4digit_by_1digit",
         "title": "Divide a 4-digit number by a 1-digit number",
         "url": "/lessons/g4-divide-a-4-digit-number-by-a-1-digit-number/",
-        "week": "W08",
+        "week": "W09",
         "problem": "Exit ticket 1",
         "helper": "bus"
        },
@@ -473,7 +473,7 @@
         "id": "G4_Divide_with_remainders",
         "title": "Divide with remainders",
         "url": "/lessons/g4-divide-with-remainders/",
-        "week": "W08",
+        "week": "W10",
         "problem": "Exit ticket 1",
         "helper": "B"
        },
@@ -511,7 +511,7 @@
         "id": "G4_Efficient_division",
         "title": "Efficient division",
         "url": "/lessons/g4-efficient-division/",
-        "week": "W08",
+        "week": "W10",
         "problem": "Exit ticket 1",
         "helper": "C"
        },
@@ -523,7 +523,7 @@
      "paper_numbers": "Part 1: 1 to 6; Part 2 (these items): 7 to 14"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g4-multiplication-and-division-b/standard-post.pdf",
      "key": "g4-multiplication-and-division-b/standard-post-key.pdf",
      "pages": 3,
@@ -561,7 +561,7 @@
         "id": "G4_Multiply_up_to_4digit_by_1digit",
         "title": "Multiply up to a 4-digit number by a 1-digit number",
         "url": "/lessons/g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number/",
-        "week": "W06",
+        "week": "W08",
         "problem": "You Do 1",
         "helper": "shortmult"
        },
@@ -599,7 +599,7 @@
         "id": "G4_Multiply_2digit_by_2digit_area_model",
         "title": "Multiply a 2-digit number by a 2-digit number (area model)",
         "url": "/lessons/g4-multiply-a-2-digit-number-by-a-2-digit-number-area-model/",
-        "week": "W07",
+        "week": "W08",
         "problem": "You Do 1",
         "helper": "agrid"
        },
@@ -638,7 +638,7 @@
         "id": "G4_Multiply_2digit_by_2digit",
         "title": "Multiply a 2-digit number by a 2-digit number",
         "url": "/lessons/g4-multiply-a-2-digit-number-by-a-2-digit-number/",
-        "week": "W07",
+        "week": "W08",
         "problem": "You Do 2",
         "helper": "area"
        },
@@ -676,7 +676,7 @@
         "id": "G4_Divide_with_an_area_model",
         "title": "Divide with an area model",
         "url": "/lessons/g4-divide-with-an-area-model/",
-        "week": "W07",
+        "week": "W09",
         "problem": "Exit ticket 2",
         "helper": ""
        },
@@ -714,7 +714,7 @@
         "id": "G4_Short_division",
         "title": "Short division",
         "url": "/lessons/g4-short-division/",
-        "week": "W07",
+        "week": "W09",
         "problem": "You Do 2",
         "helper": "row"
        },
@@ -754,7 +754,7 @@
         "id": "G4_Divide_4digit_by_1digit",
         "title": "Divide a 4-digit number by a 1-digit number",
         "url": "/lessons/g4-divide-a-4-digit-number-by-a-1-digit-number/",
-        "week": "W08",
+        "week": "W09",
         "problem": "Exit ticket 2",
         "helper": "bus"
        },
@@ -793,7 +793,7 @@
         "id": "G4_Divide_with_remainders",
         "title": "Divide with remainders",
         "url": "/lessons/g4-divide-with-remainders/",
-        "week": "W08",
+        "week": "W10",
         "problem": "You Do 1",
         "helper": "dotset"
        },
@@ -832,7 +832,7 @@
         "id": "G4_Efficient_division",
         "title": "Efficient division",
         "url": "/lessons/g4-efficient-division/",
-        "week": "W08",
+        "week": "W10",
         "problem": "You Do 1",
         "helper": "split_array"
        },
@@ -846,12 +846,12 @@
   "priority": {
    "name": "Priority pacing",
    "lessons_per_week": 3,
-   "test_week": "W08",
+   "test_week": "W10",
    "lessons": [
     {
      "id": "G4_Divide_with_an_area_model",
      "title": "Divide with an area model",
-     "week": "W07",
+     "week": "W08",
      "codes": [
       "4.NBT.B.6"
      ],
@@ -890,7 +890,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g4-multiplication-and-division-b/priority-pre.pdf",
      "key": "g4-multiplication-and-division-b/priority-pre-key.pdf",
      "pages": 3,
@@ -927,7 +927,7 @@
         "id": "G4_Divide_with_an_area_model",
         "title": "Divide with an area model",
         "url": "/lessons/g4-divide-with-an-area-model/",
-        "week": "W07",
+        "week": "W08",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -965,7 +965,7 @@
         "id": "G4_Divide_with_an_area_model",
         "title": "Divide with an area model",
         "url": "/lessons/g4-divide-with-an-area-model/",
-        "week": "W07",
+        "week": "W08",
         "problem": "Exit ticket 2",
         "helper": ""
        },
@@ -977,7 +977,7 @@
      "paper_numbers": "Part 1: 1 to 6; Part 2 (these items): 7 to 8"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g4-multiplication-and-division-b/priority-post.pdf",
      "key": "g4-multiplication-and-division-b/priority-post-key.pdf",
      "pages": 1,
@@ -1014,7 +1014,7 @@
         "id": "G4_Divide_with_an_area_model",
         "title": "Divide with an area model",
         "url": "/lessons/g4-divide-with-an-area-model/",
-        "week": "W07",
+        "week": "W08",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -1052,7 +1052,7 @@
         "id": "G4_Divide_with_an_area_model",
         "title": "Divide with an area model",
         "url": "/lessons/g4-divide-with-an-area-model/",
-        "week": "W07",
+        "week": "W08",
         "problem": "Exit ticket 2",
         "helper": ""
        },
@@ -1066,12 +1066,12 @@
   "essential": {
    "name": "Essential pacing",
    "lessons_per_week": 2,
-   "test_week": "W08",
+   "test_week": "W10",
    "lessons": [
     {
      "id": "G4_Divide_with_an_area_model",
      "title": "Divide with an area model",
-     "week": "W07",
+     "week": "W08",
      "codes": [
       "4.NBT.B.6"
      ],
@@ -1110,7 +1110,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g4-multiplication-and-division-b/essential-pre.pdf",
      "key": "g4-multiplication-and-division-b/essential-pre-key.pdf",
      "pages": 3,
@@ -1147,7 +1147,7 @@
         "id": "G4_Divide_with_an_area_model",
         "title": "Divide with an area model",
         "url": "/lessons/g4-divide-with-an-area-model/",
-        "week": "W07",
+        "week": "W08",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -1185,7 +1185,7 @@
         "id": "G4_Divide_with_an_area_model",
         "title": "Divide with an area model",
         "url": "/lessons/g4-divide-with-an-area-model/",
-        "week": "W07",
+        "week": "W08",
         "problem": "Exit ticket 2",
         "helper": ""
        },
@@ -1197,7 +1197,7 @@
      "paper_numbers": "Part 1: 1 to 6; Part 2 (these items): 7 to 8"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g4-multiplication-and-division-b/essential-post.pdf",
      "key": "g4-multiplication-and-division-b/essential-post-key.pdf",
      "pages": 1,
@@ -1234,7 +1234,7 @@
         "id": "G4_Divide_with_an_area_model",
         "title": "Divide with an area model",
         "url": "/lessons/g4-divide-with-an-area-model/",
-        "week": "W07",
+        "week": "W08",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -1272,7 +1272,7 @@
         "id": "G4_Divide_with_an_area_model",
         "title": "Divide with an area model",
         "url": "/lessons/g4-divide-with-an-area-model/",
-        "week": "W07",
+        "week": "W08",
         "problem": "Exit ticket 2",
         "helper": ""
        },

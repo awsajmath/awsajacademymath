@@ -137,7 +137,7 @@ L["guide"] = {
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Squared paper and colored pencils on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: count parts, check equal, name 1/n. Leave the ★★★ problems (same area, different shapes) until equal parts are secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>3 equal parts: 1/3. Shows: names the unit fraction.</li><li>A strip of 3 squares and two L shapes of 3 squares: equal, 1/3 each. Shows: equal area with different shapes.</li></ul>
-<h4>Show call</h4><p>A 2 by 4 rectangle cut into two L shapes of 4 squares each. Ben says, “Not halves: halves must be rectangles.” “Is Ben right?” (No. 4 squares each: same area, so halves.)</p>""",
+<h4>Show call</h4><p>A 2 by 4 rectangle cut into two L shapes of 4 squares each. Bilal says, “Not halves: halves must be rectangles.” “Is Bilal right?” (No. 4 squares each: same area, so halves.)</p>""",
     "Sheet": sheet_guide(f"“The shape is split into ___ equal parts. Each part is {U1} of the area.” “Each part has ___ squares.”", "Squared paper, scissors, paper shapes to fold, pattern blocks, colored pencils."),
 }
 L["warm_guide"] = warm_guide(["multiply facts", "place value", "money in QR", "time to 5 minutes"],

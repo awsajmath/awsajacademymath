@@ -51,8 +51,8 @@ L = dict(
     wedo=[
         dict(prompt="Write &lt;, &gt; or =.", svg=AB((25, 10, 5), (10, 10, 10, 10), k=1.3), work=big("A {B} B"), a="= (40 dh and 40 dh)"),
         dict(prompt="Write &lt;, &gt; or =.", wide=True, svg=None, work=big("QR 10 and 9 dh {B} QR 10 and 20 dh"), a="<"),
-        dict(prompt="Ben has 23 dh. Ann has QR 23. Circle who has more. Explain why.", svg=None,
-             work=choices(["Ben", "Ann"]) + fr("I know because ___."), a="Ann: a riyal is worth more than a dirham"),
+        dict(prompt="Bilal has 23 dh. Amal has QR 23. Circle who has more. Explain why.", svg=None,
+             work=choices(["Bilal", "Amal"]) + fr("I know because ___."), a="Amal: a riyal is worth more than a dirham"),
         dict(prompt="Circle all the amounts that are more than 50 dh.", svg=None, work=choices(["25 dh", "60 dh", "QR 1", "45 dh"]), a="60 dh and QR 1"),
     ],
     youdo=[
@@ -96,7 +96,7 @@ L["guide"] = guide(
     ido_watch=["<b>Chooses the box with more coins:</b> “Count the value, not the coins.”",
                "<b>Compares the dirhams first:</b> “Riyals first. They are worth more.”"],
     talk="Partner A counts box A, partner B counts box B; together say “___ is more than ___.” Swap boxes.",
-    wedo_watch=["<b>Says Ben has more (same number 23):</b> “Is a riyal or a dirham worth more?”",
+    wedo_watch=["<b>Says Bilal has more (same number 23):</b> “Is a riyal or a dirham worth more?”",
                 "<b>Writes the symbol the wrong way:</b> “The open side faces the greater amount. Say it, then write it.”"],
     stuck="Use real plain coins and notes. Count each set onto a hundred square, then compare.",
     indep="Check every student's first ★ problem within 2 minutes. Coins and a hundred square on every desk. Read each question aloud.",
@@ -136,8 +136,8 @@ attach(L, {
           "Frame: “A is equal to B.”", "Use real coins.", "Writing &lt; (A has fewer coins). Response: “Count the value.”", tools=[MO([25, 10, 5]), MO([10, 10, 10, 10])]),
         N("In this problem the riyals are the same.", "QR 10 and QR 10 are equal, so compare the dirhams: 9 is less than 20.", ["Riyals: 10 and 10, the same.", "Dirhams: 9 and 20.", "Write &lt;."],
           "Frame: “The riyals are the same, so I compare the dirhams.”", "Cover the riyals.", "Writing &gt; (9 looks big). Response: “Is 9 more than 20?”"),
-        N("In this problem we look at the units.", "QR 23 is 23 riyal notes; 23 dh is only coins: Ann has more.", ["Read the units: dh and QR.", "A riyal is worth more.", "Circle Ann."],
-          "Frame: “Ann has more because a riyal is worth more than a dirham.”", "Show QR 1 note and 1 dh coin.", "Saying they are equal. Response: “Read the units.”"),
+        N("In this problem we look at the units.", "QR 23 is 23 riyal notes; 23 dh is only coins: Amal has more.", ["Read the units: dh and QR.", "A riyal is worth more.", "Circle Amal."],
+          "Frame: “Amal has more because a riyal is worth more than a dirham.”", "Show QR 1 note and 1 dh coin.", "Saying they are equal. Response: “Read the units.”"),
         N("In this problem we circle all that fit.", "60 dh and QR 1 (100 dh) are more than 50 dh.", ["Check each amount.", "Is it more than 50?", "Circle all that are."],
           "Frame: “60 dh is more than 50 dh.”", "Use a hundred square.", "Not circling QR 1. Response: “QR 1 is 100 dh.”", tell="“There can be more than 1 answer.”"),
     ],
@@ -303,7 +303,7 @@ set_nopencil(L, {
     "wedo": [
         dict(mode='hold_up', card='word', prompt='Show the sign card: greater than, less than or equal to.', choices=['<', '=', '>'], answer='=', correct_when='Shows =: = (40 dh and 40 dh)', tool={'k': 'coins', 'coins': [25, 10, 5], 'bills': []}),
         dict(mode='hold_up', card='word', prompt='Show the sign card: greater than, less than or equal to.', choices=['<', '=', '>'], answer='<', correct_when='Shows <: <', tool={'k': 'coins', 'coins': [], 'bills': [10]}),
-        dict(mode='tap', card='word', prompt='Point to the right name.', choices=['Ben', 'Ann'], answer='Ann', correct_when='Points to or taps Ann: Ann: a riyal is worth more than a dirham', tool={'k': 'coins', 'coins': [1], 'bills': [1]}),
+        dict(mode='tap', card='word', prompt='Point to the right name.', choices=['Bilal', 'Amal'], answer='Amal', correct_when='Points to or taps Amal: Amal: a riyal is worth more than a dirham', tool={'k': 'coins', 'coins': [1], 'bills': [1]}),
         dict(mode='point', prompt='Point to all the amounts that are more than 50 dh.', correct_when='Points to 60 dh and QR 1', tool={'k': 'numberline', 'from': 0, 'to': 100, 'step': 10, 'labels': 'all', 'marks': [25, 45, 50, 60, 100]}),
     ],
     "youdo": [

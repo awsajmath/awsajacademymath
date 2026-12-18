@@ -75,7 +75,7 @@ L = dict(
              a="15 + 12 = 27. 27 ÷ 3 = 9 teams."),
     ],
     exit=[
-        dict(prompt="Esther shares 21 balloons into 3 bags. How many in each bag?", work=fr("21 ÷ 3 = {B}"), a="7", calc=False),
+        dict(prompt="Ebtisam shares 21 balloons into 3 bags. How many in each bag?", work=fr("21 ÷ 3 = {B}"), a="7", calc=False),
         dict(prompt="How many groups of 3 can be made from 30?", work=fr("30 ÷ 3 = {B}"), a="10", calc=False),
     ],
 )

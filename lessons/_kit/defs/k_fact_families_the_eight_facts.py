@@ -92,7 +92,7 @@ L = dict(
              work=sb(7, 4) + sb(7, 3), a=f"7 {M} 4 = 3 and 7 {M} 3 = 4",
              notes="ASK: 'What is the whole? 7. The parts? 4 and 3.' Cover the red with your hand: 'Take away 4, 3 are left.' "
                    f"Write 7 {M} 4 = 3. Cover the yellow: 7 {M} 3 = 4."),
-        dict(prompt=f"Jo wrote 4 facts for 1, 8 and 9. Jo says there are 4 more. True or false?", svg=labels_only(pw(9, [1, 8])),
+        dict(prompt=f"Joud wrote 4 facts for 1, 8 and 9. Joud says there are 4 more. True or false?", svg=labels_only(pw(9, [1, 8])),
              work=TF, a=f"True. 9 = 1 + 8, 9 = 8 + 1, 8 = 9 {M} 1, 1 = 9 {M} 8",
              notes="COUNT the facts on the board: 4. 'A fact family has 8. Which are missing?' The whole-first ones: 9 = 1 + 8, 9 = 8 + 1, "
                    f"8 = 9 {M} 1, 1 = 9 {M} 8. True."),
@@ -200,7 +200,7 @@ for p, g in zip(L["wedo"], [
         student=f"“7 {M} 4 = 3.”", ell="Gesture: cover the red counters with your hand, say “take away 4”.",
         tier2="Real counters: 4 red, 3 yellow. Remove one color at a time.",
         watch=f"Writing 4 {M} 7. Say: “7 is all of them. Start with 7.”"),
-    _gd(point="A fact family has 8. Jo has 4, so there are 4 more: the whole-first facts.", say="“How many facts did Jo write? How many in a fact family?”",
+    _gd(point="A fact family has 8. Joud has 4, so there are 4 more: the whole-first facts.", say="“How many facts did Joud write? How many in a fact family?”",
         student="“There are 4 more: 9 = 1 + 8, 9 = 8 + 1, 8 = 9 − 1, 1 = 9 − 8.”", ell="Count the facts aloud together: 1, 2, 3, 4.",
         tier2="Give a card for each fact; students lay out 8.", watch="Saying false because they only know 4. Say: “Can you write each one the other way round?”"),
 ]): p["guide"] = g
@@ -249,7 +249,7 @@ add_intros(L,
     prereq=["In this problem we add 7 and 1.", "In this problem the whole comes first.", "In this problem we take away 1."],
     ido=["In this problem we write add and subtract facts for the balloons.", "In this problem we write all 8 facts for 9, 5 and 4."],
     wedo=["In this problem the whole is at the bottom.", "In this problem we fix Tiny's fact.",
-          "In this problem we write 2 subtract facts from counters.", "In this problem we check Jo. Are there 4 more facts?"],
+          "In this problem we write 2 subtract facts from counters.", "In this problem we check Joud. Are there 4 more facts?"],
     youdo=["In this problem we write 2 add facts.", "In this problem we write 2 subtract facts.",
            "In this problem we write facts for sheep and cows.", "In this problem the whole comes first.",
            "In this problem we write 4 subtract facts.", "In this problem we check Tiny's subtract fact.",
@@ -319,8 +319,8 @@ add_support(L, {
           "“The whole is 5. part + part = whole: 5 = 1 + 4.”", [PW(5, 4, 1), CT(5)]),
         S(["Put 4 red and 3 yellow counters in a row.", "Cover the red with your hand: 3 are left.", "Cover the yellow: 4 are left."],
           ["Draw 7 dots: 4 and 3.", "Cross out 4: 3 left. Cross out 3: 4 left."], "“7 take away 4 is 3. 7 take away 3 is 4.”", [PW(7, 4, 3), CT(7)]),
-        S(["Make 4 fact cards for Jo's facts.", "Turn each card the other way round: whole first.", "Now there are 8 cards."],
-          ["Draw the model: 9, 1 and 8.", "Write each fact the other way: 9 = 1 + 8.", "Count all the facts: 8."], "“A fact family has 8 facts. Jo has 4, so there are 4 more.”",
+        S(["Make 4 fact cards for Joud's facts.", "Turn each card the other way round: whole first.", "Now there are 8 cards."],
+          ["Draw the model: 9, 1 and 8.", "Write each fact the other way: 9 = 1 + 8.", "Count all the facts: 8."], "“A fact family has 8 facts. Joud has 4, so there are 4 more.”",
           [FF(9, 1, 8), PW(9, 1, 8)]),
     ],
     "youdo": [
@@ -477,7 +477,7 @@ set_nopencil(L, {
         dict(mode='say', prompt='Say the number sentence.', frame='3 + 7 = 10, 10 − 3 = ___', correct_when='Says it (or points while the adult says it): 3 + 7 = 10, 10 − 3 = 7', tool={'k': 'partwhole', 'whole': 10, 'parts': [3, 7]}),
         dict(mode='say', prompt='Tell me the right fact.', frame='___ = 1 + 4.', correct_when='Says it: 5 = 1 + 4 (the whole is 5)', tool={'k': 'partwhole', 'whole': 5, 'parts': [4, 1]}),
         dict(mode='say', prompt='Say the number sentence.', frame='7 − 4 = 3 and 7 − 3 = ___', correct_when='Says it (or points while the adult says it): 7 − 4 = 3 and 7 − 3 = 4', tool={'k': 'partwhole', 'whole': 7, 'parts': [4, 3]}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Jo right?', choices=['yes', 'no'], answer='yes', correct_when='Shows yes (card or thumb up): True. 9 = 1 + 8, 9 = 8 + 1, 8 = 9 − 1, 1 = 9 − 8', tool={'k': 'partwhole', 'whole': 9, 'parts': [1, 8]}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Joud right?', choices=['yes', 'no'], answer='yes', correct_when='Shows yes (card or thumb up): True. 9 = 1 + 8, 9 = 8 + 1, 8 = 9 − 1, 1 = 9 − 8', tool={'k': 'partwhole', 'whole': 9, 'parts': [1, 8]}),
     ],
     "youdo": [
         dict(mode='say', prompt='Say the number sentence.', frame='2 + 1 = 3, 1 + 2 = ___', correct_when='Says it (or points while the adult says it): 2 + 1 = 3, 1 + 2 = 3', tool={'k': 'partwhole', 'whole': 3, 'parts': [2, 1]}),

@@ -47,7 +47,7 @@ L = dict(
     ],
     wedo=[
         dict(prompt="Write 21:12 as a 12-hour time.", svg=dclock("21:12"), work=fr("{B} p.m."), a="9:12 p.m."),
-        dict(prompt="Dani says: “12:30 is 12:30 a.m.” Circle True or False.", svg=dclock("12:30"), work=TF,
+        dict(prompt="Dalal says: “12:30 is 12:30 a.m.” Circle True or False.", svg=dclock("12:30"), work=TF,
              a="False. 12:00 and after is p.m.: 12:30 p.m."),
         dict(wide=True, prompt="Draw the hands to show 19:50.", svg=hstack(dclock("19:50"), clock(None, r=110, write=True), gap=30), work="",
              a="7:50 p.m.: minute hand on 10, hour hand nearly at 8."),
@@ -95,7 +95,7 @@ L["guide"] = guide(
     ido_watch=["<b>Subtracts from 09:00:</b> “Is the hour 13 or more? No: keep it. 9:00 a.m.”",
                "<b>Writes 0:45:</b> “We never say 0 o'clock. 00 is midnight: 12:45 a.m.”"],
     talk="Partner A reads the 24-hour time; partner B asks “Is the hour 13 or more?” and writes the 12-hour time. Swap.",
-    wedo_watch=["<b>Agrees with Dani (12:30 a.m.):</b> “12:00 and after is p.m. Find 12:30 on the line.”",
+    wedo_watch=["<b>Agrees with Dalal (12:30 a.m.):</b> “12:00 and after is p.m. Find 12:30 on the line.”",
                 "<b>Draws the hour hand on 19:</b> “Change to a 12-hour time first: 7:50.”"],
     stuck="Forced choice “subtract 12 or keep it?”; whole hours before hours with minutes; day line on the desk.",
     indep="Check every student's first ★ problem within 2 minutes. Day line strip on every desk. Read each question aloud.",
@@ -133,7 +133,7 @@ _NOTES = {
     "wedo": [
         N("In this problem the hour is 21.", "21 is 13 or more: take away the 12 hours before noon, 21 − 12 = 9. The minutes stay 12: 9:12 p.m.", ["21 is 13 or more.", "21 − 12 = 9.", "Write 9:12 p.m."], "Frame: “The hour is 21, so 21 − 12 = 9.”",
           "Use the subtraction strip.", "Writing 9:00. Response: “Keep the minutes: 12.”", tools=[DL]),
-        N("In this problem we check Dani.", "12:00 and after is p.m., so 12:30 is 12:30 p.m.", ["12:30 is after noon.", "So p.m.", "Circle False."], "Frame: “12:00 and after is p.m.”",
+        N("In this problem we check Dalal.", "12:00 and after is p.m., so 12:30 is 12:30 p.m.", ["12:30 is after noon.", "So p.m.", "Circle False."], "Frame: “12:00 and after is p.m.”",
           "Point to noon on the day line.", "Circling True. Response: “Is 12:30 before or after noon?”", tools=[DL]),
         N("In this problem we draw the hands.", "19:50 is 7:50 p.m.: the minute hand on 10 (50 minutes), the hour hand nearly at 8.", ["19 − 12 = 7: 7:50 p.m.", "Draw the long hand on 10.", "Draw the short hand nearly at 8."],
           "Frame: “19:50 is ten to 8 in the evening.”", "Set a geared clock first, then draw.", "Hour hand on 8 exactly. Response: “It is not 8 o'clock yet.”", tools=[CL("7:50")]),
