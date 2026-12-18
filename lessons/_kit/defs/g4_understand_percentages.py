@@ -278,7 +278,7 @@ L["warm4_guides"] = [
        support=_sup(["Share 32 counters onto 4 plates.", "Count one plate: 8."], ["Bar of 32 cut into 4 equal parts. Write 8 in each."],
                     "“A fourth is 1 of 4 equal parts.”", [{"k": "equalgroups", "groups": 4, "each": 8, "total": 32}])),
     gd(intro="In this box we add 465 + 378.", steps=["Ones: 5 + 8 = 13. Write 3, regroup 1 ten.", "Tens: 6 + 7 + 1 = 14. Write 4, regroup 1 hundred.", "Hundreds: 4 + 3 + 1 = 8. Write 843."],
-       point="10 ones make 1 ten and 10 tens make 1 hundred, so we regroup twice.", ell="Frame: “10 ones make 1 ten.”",
+       point="10 ones make 1 ten and 10 tens make 1 hundred, so we exchange twice.", ell="Frame: “10 ones make 1 ten.”",
        tier2="Base 10 on a place value chart.", watch="Writing 7,313. Response: “Can a column hold 13?”",
        tools=[{"k": "column", "op": "+", "a": 465, "b": 378}],
        support=_sup(["Build 465 and 378 with base 10.", "Join the ones: 13, swap 10 for a ten. Join the tens: 14, swap 10 for a hundred.", "Count: 843."],

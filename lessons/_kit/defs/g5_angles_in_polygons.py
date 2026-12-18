@@ -308,7 +308,7 @@ L["warm4_guides"] = [
         support=dict(concrete=["Put 2 bags of 1 kg rice and a 500 g bag on a scale.", "Each 1 kg bag is 1,000 g.", "1,000 + 1,000 + 500 = 2,500 g."],
                      visual=["Number line 0 to 3,000 g in 500s. Mark 2,500."], say="“Each kilogram is 1,000 grams.”",
                      tools=[{"k": "numberline", "from": 0, "to": 3000, "step": 500, "labels": "all", "marks": [2500]}, {"k": "convert", "pair": "kg-g", "rows": [1, 2, 3]}])),
-    _gd(intro="In this box we add two 4-digit numbers.", steps=["Line up the columns.", "Ones: 6 + 9 = 15: write 5, carry 1 ten.", "Tens, hundreds, thousands the same way.", "Answer 4,245."],
+    _gd(intro="In this box we add two 4-digit numbers.", steps=["Line up the columns.", "Ones: 6 + 9 = 15: write 5, exchange 10 ones for 1 ten.", "Tens, hundreds, thousands the same way.", "Answer 4,245."],
         point="When a column makes 10 or more, 10 of them make 1 of the next place value.", ell="Frame: “___ ones and ___ ones make ___.”",
         tier2="Place value chart beside the column.", watch="Not adding the carried 1 (4,235).",
         tools=[COL("+", "1,456", "2,789")],

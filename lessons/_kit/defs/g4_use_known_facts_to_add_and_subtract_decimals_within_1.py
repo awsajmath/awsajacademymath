@@ -125,7 +125,7 @@ attach(L, {
           tools=[PV("0.34")]),
         N("In this problem we recall an exchange.", "10 hundredths make 1 tenth.", ["Count 10 hundredths.", "10."], "Frame: “1 tenth = 10 hundredths.”",
           "Hundred square: 1 column is 10 small squares.", "Writing 100. Response: “1 tenth is 1 column.”", tools=[DG(10)]),
-        N("In this problem we add whole numbers.", "34 + 15: 3 tens and 1 ten are 4 tens; 4 and 5 are 9: 49.", ["Tens: 30 + 10 = 40.", "Ones: 4 + 5 = 9.", "49."],
+        N("In this problem we add whole numbers.", "34 + 15: 3 tens and 1 ten are 4 tens; 4 and 5 are 9: 49.", ["Ones: 4 + 5 = 9.", "Tens: 30 + 10 = 40.", "40 + 9 = 49."],
           "Frame: “34 + 15 = ___.”", "Base ten.", "Writing 409. Response: “Tens with tens, ones with ones.”", tools=[COL("+", 34, 15)]),
     ],
     "ido": [
@@ -282,7 +282,7 @@ L["warm4_guides"] = [
        support=_sup(["Make the rectangle with straws: 2 of 8 cm, 2 of 5 cm.", "Lay them end to end on a ruler: 26 cm."], ["Draw it on cm squared paper. Label all 4 sides. Add them."],
                     "“Perimeter is all the way around.”", [{"k": "grid", "cols": 10, "rows": 7}, {"k": "ruler", "unit": "cm", "length": 30, "start": 0, "end": 26}])),
     gd(intro="In this box we add 456 + 378.", steps=["Ones: 6 + 8 = 14. Write 4, regroup 1 ten.", "Tens: 5 + 7 + 1 = 13. Write 3, regroup 1 hundred.", "Hundreds: 4 + 3 + 1 = 8. Write 834."],
-       point="10 ones make 1 ten and 10 tens make 1 hundred, so we regroup twice.", ell="Frame: “10 ones make 1 ten.”",
+       point="10 ones make 1 ten and 10 tens make 1 hundred, so we exchange twice.", ell="Frame: “10 ones make 1 ten.”",
        tier2="Base 10 on a place value chart.", watch="Writing 7,214. Response: “Can a column hold 14?”",
        tools=[{"k": "column", "op": "+", "a": 456, "b": 378}],
        support=_sup(["Build 456 and 378 with base 10.", "Join the ones: 14, swap 10 for a ten. Join the tens: 13, swap 10 for a hundred.", "Count: 834."],

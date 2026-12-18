@@ -294,7 +294,7 @@ L["warm4_guides"] = [
        point="Equal groups have a number of groups and the same number in each.", ell="Frame: “There are ___ groups. There are ___ in each.”", tier2="Touch each ring.",
        watch="Writing 12 for groups. Response: “Count the rings.”", tools=[EG(4, 3)],
        support=SC(["Make 4 rings with 3 counters in each.", "Count the rings, then 1 ring."], ["Draw 4 rings of 3 dots."], "“4 groups of 3.”", [EG(4, 3)])),
-    gd(intro="In this box we add 36 + 27.", steps=["Tens: 30 + 20 = 50.", "Ones: 6 + 7 = 13.", "50 + 13 = 63."],
+    gd(intro="In this box we add 36 + 27.", steps=["Ones: 6 + 7 = 13.", "Tens: 30 + 20 = 50.", "50 + 13 = 63."],
        point="13 ones is 1 ten and 3 ones, so 50 + 13 = 63.", ell="Frame: “36 plus 27 is ___.”", tier2="Use base 10.",
        watch="Writing 513. Response: “13 ones is 1 ten and 3 ones.”", tools=[{"k": "column", "op": "+", "a": 36, "b": 27, "mode": "steps"}],
        support=SC(["Build 36 and 27 with rods and cubes.", "Swap 10 cubes for 1 rod.", "Count: 6 rods and 3 cubes is 63."],
