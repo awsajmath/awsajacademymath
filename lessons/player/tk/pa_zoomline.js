@@ -49,10 +49,27 @@
       s.lines.push(zoomOf(L, partOf(L, s.n)));
     }
   }
+  /* the rounding place when the set-up gives none (tool audit 18 Dec: "round 9,515 to the nearest 1,000" on 9,000 to 10,000
+     with showHalf said Round to: none and drew no halfway): the problem's "nearest 1,000" / "nearest hundred", else, for a
+     rounding set-up (showHalf, or a problem that says round), a line from one multiple of a power of ten to the next
+     (9,000 to 10,000 -> 1,000) */
+  const PLACE = { ten: 10, tens: 10, hundred: 100, hundreds: 100, thousand: 1000, thousands: 1000, 'ten thousand': 10000, 'hundred thousand': 100000,
+    million: 1000000, one: 1, ones: 1, whole: 1, 'whole number': 1, tenth: 0.1, tenths: 0.1, hundredth: 0.01, hundredths: 0.01 };
+  function inferRound(c, a, b) {
+    let t = '';
+    try { const P = window.AwsajPlayer, pr = P && P.currentProblem ? P.currentProblem() : null; t = pr ? [pr.text, pr.label].filter(Boolean).join(' ') : ''; } catch (e) { t = ''; }
+    const m = /\bround/i.test(t) && t.match(/nearest\s+(\d[\d,]*(?:\.\d+)?|ten thousand|hundred thousand|whole number|[a-z]+)/i);
+    const pl = m ? (/^\d/.test(m[1]) ? num(m[1]) : PLACE[m[1].toLowerCase()]) : null;
+    if (fin(pl) && pl > 0 && ROUNDS.some(r => Math.abs(r - pl) < 1e-9)) return pl;
+    if (!(c.showHalf || /\bround/i.test(t)) || !(fin(a) && fin(b) && b > a)) return null;
+    const sp = round(b - a, 9), e = Math.log10(sp);
+    if (Math.abs(e - Math.round(e)) > 1e-9 || !ROUNDS.some(r => Math.abs(r - sp) < 1e-9)) return null;
+    return Math.abs(a / sp - Math.round(a / sp)) < 1e-6 ? sp : null;
+  }
   function init(cfg) {
     const c = cfg || {}, G = PA.gradeN();
-    let n = num(c.n); const r = c.round != null && fin(num(c.round)) && num(c.round) > 0 ? num(c.round) : null;
-    let a = num(c.from), b = num(c.to);
+    let n = num(c.n), a = num(c.from), b = num(c.to);
+    const r = c.round != null && fin(num(c.round)) && num(c.round) > 0 ? num(c.round) : inferRound(c, a, b);
     if (!fin(n)) n = fin(a) && fin(b) ? round((a + b) / 2, 6) : null;
     if (!(fin(a) && fin(b) && b > a)) {
       const v = fin(n) ? n : 0, R = r ? r * 10 : Number.isInteger(v) ? 10 : 1;
@@ -156,6 +173,9 @@
           g += `<rect class="pa-iv${sel.k === id ? ' hi' : ''}" data-iv="${k}_${i}" data-z="${zd ? 1 : 0}" x="${X(L, a) + 3}" y="${y - 44}" width="${px - 6}" height="88" rx="8"${c ? ` style="fill:${c};fill-opacity:.45"` : ''}/>`;
         }
         g += `<line class="nl-line" pointer-events="none" x1="${X0 - 18}" x2="${X1 + 18}" y1="${y}" y2="${y}"/>`;
+        // the two neighbors' green boxes: a number written under one (9,100 beside the 9,000 box) is left out, so none overlap
+        const boxes = R ? [R.lo, R.hi].filter(t => t >= L.a - 1e-9 && t <= L.b + 1e-9).map(t => { const lab = nfmt(t, dp), bw = Math.max(72, lab.length * 18 + 28), bx = clamp(X(L, t), bw / 2 + 4, W - bw / 2 - 4); return [bx - bw / 2, bx + bw / 2]; }) : [];
+        const under = (x, lab, fs) => { const hw = lab.length * fs * 0.3 + 4; return boxes.some(([l, r]) => x + hw > l && x - hw < r); };
         // tenths of each part as small ticks on the last line (a ruler's mm)
         for (let i = 0; i <= n; i++) {
           const t = round(L.a + i * L.st, 9), x = X(L, t), tk = 't' + nfmt(t), isLo = R && Math.abs(t - R.lo) < 1e-9, isHi = R && Math.abs(t - R.hi) < 1e-9, isMid = R && Math.abs(t - R.mid) < 1e-9;
@@ -164,7 +184,7 @@
           let lb = '';
           if (isLo || isHi) { const bw = Math.max(72, lab.length * 18 + 28), bx = clamp(x, bw / 2 + 4, W - bw / 2 - 4); lb = `<rect class="pa-nbox" x="${bx - bw / 2}" y="${y - 76}" width="${bw}" height="50" rx="12"/>` + PA.label(bx, y - 50, lab, Math.max(fs, 26), 'pa-near', bw - 8); }
           else if (isMid && ctx.shown('half')) lb = PA.label(x, y - 50, lab, Math.max(fs, 24), 'pa-halft') + `<text x="${x}" y="${y - 96}" font-size="22" text-anchor="middle" class="pa-halft" pointer-events="none">halfway</text>`;
-          else if (!hid) lb = PA.label(x, y - 50, lab, fs, 'pa-tl');
+          else if (!hid && !under(x, lab, fs)) lb = PA.label(x, y - 50, lab, fs, 'pa-tl');
           g += `<g data-tick="${k}_${i}"><rect class="pa-hit${sel.k === tk ? ' hi' : ''}" x="${x - Math.min(px, 90) / 2}" y="${y - 84}" width="${Math.min(px, 90)}" height="40" rx="8"/>${lb}</g>`;
         }
         // halfway between ticks (450 on a 0 to 1,000 line)
