@@ -508,7 +508,14 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:non
       <div style="display:flex;gap:10px;margin-top:16px"><button class="go" style="width:auto;flex:1" data-act="printrec"><span>${I('printer')} Print the recording paper</span><small>${(RECS.find(x => x[0] === SET.rec) || RECS[0]).slice(1).join(' answers × ')} rounds · A4 · opens a new tab</small></button></div>
       </div>${side()}</div>`;
   }
-  /* --- Print: practice sheets (nfprint.js, loaded the first time) */
+  /* --- Print: practice sheets (nfprint.js, then the page files that add more page types, loaded the first time) */
+  const NP_FILES = ['nfprint.js', 'nfpages-a.js', 'nfpages-b.js', 'nfpages-c.js'];
+  let npWait = null;
+  function NPload(cb) {
+    if (window.AwsajNFPrint && window.AwsajNFPrint.ready) return cb();
+    if (!npWait) { npWait = []; let i = 0; const next = () => { if (i >= NP_FILES.length) { window.AwsajNFPrint.ready = true; const w = npWait; npWait = null; w.forEach(f => f()); return; } const sc = document.createElement('script'); sc.src = DIR + NP_FILES[i++]; sc.onload = next; sc.onerror = next; document.body.appendChild(sc); }; next(); }
+    npWait.push(cb);
+  }
   const PNAME = p => { if (p.k === 'L') return 'Level ' + p.id; const D = cache[p.g] && cache[p.g].v, sk = D && skillOf(D, p.id); return sk ? sk.name : String(p.id); };
   const PLEVEL = p => p.k === 'L' ? p.id : 0;   // a skill spans levels: its pill names it, no level pill
   const printPicks = () => picks.map(p => ({ name: PNAME(p), level: PLEVEL(p), facts: pool(p) })).filter(p => p.facts.length);
@@ -523,12 +530,12 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:non
   function sheetsView() {
     SET.psets2 = SET.psets > 1;
     const NP = window.AwsajNFPrint;
-    if (!NP) { const sc = document.createElement('script'); sc.src = DIR + 'nfprint.js'; sc.onload = render; if (!document.querySelector('script[src$="nfprint.js"]')) document.body.appendChild(sc); return `<div class="body"><div class="card" style="flex:1">${psubTabs()}<div class="sub">Loading…</div></div>${side()}</div>`; }
+    if (!NP || !NP.ready) { NPload(render); return `<div class="body"><div class="card" style="flex:1">${psubTabs()}<div class="sub">Loading…</div></div>${side()}</div>`; }
     const need = picks.filter(p => !(cache[p.g] && cache[p.g].v));
     if (need.length) { Promise.all(need.map(p => loadV(p.g))).then(render); return `<div class="body"><div class="card" style="flex:1">${psubTabs()}<div class="sub">Loading…</div></div>${side()}</div>`; }
     const P = printPicks(), opt = pOpt();
     const tiles = NP.TYPES.map(t => { const pl = NP.plan(t.id, P, opt), on = SET.ptype === t.id;
-      return `<button class="ptile${on && !SET.pnod ? ' on' : ''}${pl.ok ? '' : ' off'}" data-set="ptype" data-v="${t.id}" ${pl.ok ? '' : 'disabled'}><span class="sk ${t.id}">${PSKETCH[t.id]}</span><span style="min-width:0"><b>${t.name}</b><small>${esc(pl.ok ? t.what : pl.why)}</small></span></button>`; }).join('')
+      return `<button class="ptile${on && !SET.pnod ? ' on' : ''}${pl.ok ? '' : ' off'}" data-set="ptype" data-v="${t.id}" ${pl.ok ? '' : 'disabled'}><span class="sk ${t.id}">${PSKETCH[t.id] || t.sketch || ''}</span><span style="min-width:0"><b>${t.name}</b><small>${esc(pl.ok ? t.what : pl.why)}</small></span></button>`; }).join('')
       + `<button class="ptile nod${SET.pnod ? ' on' : ''}" data-act="pnod"><span class="sk nod"><u>12</u><i></i><i></i><i></i><i></i></span><span style="min-width:0"><b>Number of the Day</b><small>One number, many jobs: trace it, build it, round it, compare it. A new number every print, Levels 1 to 7.</small></span></button>`;
     let pl = NP.plan(SET.ptype, P, opt);
     if (!pl.ok) { const first = NP.TYPES.find(t => NP.plan(t.id, P, opt).ok); if (first) { SET.ptype = first.id; pl = NP.plan(first.id, P, opt); } }
@@ -744,11 +751,12 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
      NF-<4-digit seed>-<letters>[-set]. The letters carry the page type, problems, timer, twin sets and the picks, so the
      same sheet can be rebuilt on any computer to mark it on the board. Nothing is stored anywhere. */
   const B32 = '0123456789ABCDEFGHJKMNPQRSTVWXYZ';
-  const C_TYPES = ['across', 'stacked', 'runs', 'sections', 'div3', 'pics'], C_COUNT = ['fit', 20, 30, 40], C_TIMER = [0, 30, 60, 120, 180, 300];
+  // v1 codes had 3 bits for the page type; v2 (18 Dec, more page types) has 4. Append new types at the end only.
+  const C_TYPES = ['across', 'stacked', 'runs', 'sections', 'div3', 'pics', 'sprint', 'eight', 'ladder20', 'hwhalf', 'fourcards', 'fourwork', 'chains', 'steppr'], C_COUNT = ['fit', 20, 30, 40], C_TIMER = [0, 30, 60, 120, 180, 300];
   const ck = (bits, seed) => (bits.reduce((s, b, i) => s + b * (i % 7 + 1), 0) + seed) % 32;
   function encCode(type, ps, opt, seed) {
     const bits = [], put = (v, n) => { for (let i = n - 1; i >= 0; i--) bits.push(v >> i & 1); };
-    put(1, 2); put(Math.max(0, C_TYPES.indexOf(type)), 3); put(Math.max(0, C_COUNT.indexOf(opt.count === 'fit' ? 'fit' : +opt.count)), 2);
+    const ti = Math.max(0, C_TYPES.indexOf(type)); if (ti < 6) { put(1, 2); put(ti, 3); } else { put(2, 2); put(ti, 4); } put(Math.max(0, C_COUNT.indexOf(opt.count === 'fit' ? 'fit' : +opt.count)), 2);
     put(Math.max(0, C_TIMER.indexOf(+opt.timer || 0)), 3); put(opt.sets > 1 ? 1 : 0, 1); put(ps.length - 1, 3);
     for (const p of ps) { const D = cache[p.g] && cache[p.g].v; put(GRADES.indexOf(p.g), 3); put(p.k === 'L' ? 0 : 1, 1); put(p.k === 'L' ? p.id - 1 : Math.max(0, (D.skills || []).findIndex(s => s.id === p.id)), 5); }
     while (bits.length % 5) bits.push(0); put(ck(bits, seed), 5);   // the last letter is the check
@@ -761,8 +769,8 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
     const seed = +m[1], bits = [];
     for (const c of m[2]) { const v = B32.indexOf(c); if (v < 0) return null; for (let i = 4; i >= 0; i--) bits.push(v >> i & 1); }
     let at = 0; const get = n => { let v = 0; for (let i = 0; i < n; i++) v = v * 2 + (bits[at++] || 0); return v; };
-    if (get(2) !== 1) return null;
-    const type = C_TYPES[get(3)], count = C_COUNT[get(2)], timer = C_TIMER[get(3)], sets = get(1) ? 2 : 1, np = get(3) + 1, ps = [];
+    const ver = get(2); if (ver !== 1 && ver !== 2) return null;
+    const type = C_TYPES[get(ver === 1 ? 3 : 4)], count = C_COUNT[get(2)], timer = C_TIMER[get(3)], sets = get(1) ? 2 : 1, np = get(3) + 1, ps = [];
     for (let i = 0; i < np; i++) { const g = GRADES[get(3)], k = get(1) ? 'S' : 'L', id = get(5); if (!g) return null; ps.push({ g, k, n: id }); }
     const body = bits.slice(0, bits.length - 5); if (at > body.length || body.slice(at).some(x => x)) return null;
     at = body.length; const c = get(5);
@@ -842,7 +850,7 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
       const secs_ = D.html.split('<section class="sheet').slice(1).map(x => '<section class="sheet' + x.replace(/<\/body>[\s\S]*$/, ''));
       MK.found = { page: { css: (/<style>([\s\S]*?)<\/style>/.exec(D.html) || [])[1] || '', sheet: secs_[2 * (c.set - 1)], key: secs_[2 * (c.set - 1) + 1] }, title: it.title, list: it.list, secs: it.secs, code: it.code, info: tname + ' · ' + it.list.length + ' problems · ' + pickList(ps) + (c.sets > 1 ? ' · Set ' + c.set : '') };
     });
-    return window.AwsajNFPrint ? NPgo() : new Promise(res => { const sc = document.createElement('script'); sc.src = DIR + 'nfprint.js'; sc.onload = () => NPgo().then(res); document.body.appendChild(sc); });
+    return new Promise(res => NPload(() => NPgo().then(res)));
   }
   // "Grade 3 · Levels 2, 5 and 9" rather than a long list
   function pickList(ps) {
@@ -1028,7 +1036,7 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
       const win = window.open('', '_blank');   // opened now, while it is still the click, so the browser lets it through
       if (win) win.document.write('<p style="font:18px system-ui;padding:20px">Making the sheet…</p>');
       const go = () => Promise.all(picks.map(p => loadV(p.g))).then(() => window.AwsajNFPrint.open(d.t, printPicks(), Object.assign(pOpt(), codeOpt(d.t), { key: true, win })));
-      if (window.AwsajNFPrint) go(); else { const sc = document.createElement('script'); sc.src = DIR + 'nfprint.js'; sc.onload = go; document.body.appendChild(sc); }
+      NPload(go);
       return;
     }
     if (a === 'pnew') { pcode = 1000 + Math.floor(Math.random() * 8990); return render(); }

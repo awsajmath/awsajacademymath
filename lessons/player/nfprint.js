@@ -26,6 +26,12 @@
     { id: 'div3', name: 'Division three ways', what: 'The ÷ sign, the bracket and the fraction bar.' },
     { id: 'pics', name: 'Picture facts', what: 'Ten frames, dots and arrays. Support, 12 facts.' },
   ];
+  /* more page types live in their own files (nfpages-*.js) and join through add(def):
+     def = { id, name, what, css?, plan(picks, opt, K) -> {ok, n, why?, ...}, build(ctx, K) -> {o, mk, used, secs?, shape?, sprint?, raw?} }
+     ctx = { picks, opt, pl, setNo, avoid, r, code, tags, time, space, sprint, go, names, one }
+     raw: mk(key) returns whole <section class="sheet"> pages (half pages, cards); otherwise mk(key) is the body inside sheet(). */
+  const EXT = {}, XCSS = [];
+  function add(def) { if (EXT[def.id]) return; EXT[def.id] = def; TYPES.push({ id: def.id, name: def.name, what: def.what, sketch: def.sketch || '' }); if (def.css) XCSS.push(def.css); }
 
   /* ---------------------------------------------------------------- reading a fact */
   const VERT = /^(\d[\d,]*) ([+−×]) (\d[\d,]*)$/;
@@ -238,6 +244,7 @@
   function want(opt, cap) { return opt.count === 'fit' || !opt.count ? cap : Math.min(+opt.count, cap); }
   function plan(type, picks, opt) {
     opt = opt || {};
+    if (EXT[type]) { if (!picks.some(p => (p.facts || []).length)) return { ok: false, why: 'Pick a skill first.' }; return EXT[type].plan(picks, opt, K); }
     if (type === 'each') { const ps = picks.map(p => plan('across', [p], opt)); return ps.some(x => x.ok) ? { ok: true } : ps[0] || { ok: false, why: 'Pick a skill first.' }; }
     const all = picks.flatMap(p => p.facts || []);
     const space = BODY - (opt.timer ? 14 : 0);
@@ -308,6 +315,12 @@
     const sprint = opt.timer ? '<div class="sprintbar"><span>I got to number <i class="ln"></i></span><span>Right: <i class="ln"></i></span><span>My best so far: <i class="ln"></i></span></div>' : '';
     const go = opt.timer ? ' Start at 1. Go across each row.' : '';
     const used = [];
+    if (EXT[type]) {
+      const B = EXT[type].build({ picks, opt, pl, setNo, avoid, r, code, tags, time, space, sprint, go, names, one }, K);
+      if (!B) return null;
+      Object.assign(B.o, { total: B.o.total || B.used.length, tags: B.o.tags || tags, time: B.o.time != null ? B.o.time : time, code });
+      return { o: B.o, mk: B.mk, sprint: B.sprint != null ? B.sprint : sprint, used: B.used, n: B.used.length, shape: B.shape || null, secs: B.secs || null, raw: !!B.raw };
+    }
     let o, mk, shape = null, secs = null;   // secs: [{L, name, from, to}] for marking on the board
     if (type === 'across') {
       const pools = picks.map(p => p.facts || []);
@@ -395,7 +408,8 @@
       if (!B) return null;
       // twin sets: set 2 takes the same skill at each place, new numbers
       order = B.used.map(f => f.k || 0); shape = B.shape; avoid = avoid.concat(B.used.map(keyOf)); if (s === 1) n = B.n;
-      B.o.pg = pg++; items.push({ code: B.o.code, title: B.o.title, list: B.used, secs: B.secs });
+      B.o.pg = pg; pg += B.o.npages || 1; items.push({ code: B.o.code, title: B.o.title, list: B.used, secs: B.secs });
+      if (B.raw) { out.push(B.mk(false)); if (opt.key) out.push(B.mk(true)); continue; }
       out.push(sheet(B.o, B.sprint + B.mk(false), false));
       if (opt.key) out.push(sheet(Object.assign({}, B.o, { pg: B.o.pg }), B.sprint.replace(/<i class="ln"><\/i>/g, '<i class="ln"></i>') + B.mk(true), true));
     }
@@ -502,8 +516,11 @@ h1{font:700 19pt/1.15 Lexend;margin:1mm 0 1.6mm;display:flex;align-items:center;
 .dd2{display:flex;gap:4mm}
 .dice{display:grid;grid-template-columns:repeat(3,4.2mm);gap:1mm;border:1.4px solid var(--line);border-radius:2mm;padding:1.6mm}
 .dice i{width:4.2mm;height:4.2mm;border-radius:50%;background:var(--blue)}.dice i.no{visibility:hidden}
-.arr2{display:flex;flex-direction:column;gap:1.2mm}.arr2 span{display:flex;gap:1.2mm}.arr2 i{width:5mm;height:5mm;border-radius:50%;background:#D62828;border:1.2px solid #7A1414}`;
+.arr2{display:flex;flex-direction:column;gap:1.2mm}.arr2 span{display:flex;gap:1.2mm}.arr2 i{width:5mm;height:5mm;border-radius:50%;background:#D62828;border:1.2px solid #7A1414}` + XCSS.join('\n');
   }
 
-  window.AwsajNFPrint = { TYPES, plan, doc, open, _internal: { promptOf, picKind, divOf, isVert, colsFor } };
+  // the kit the page files build with
+  const K = { esc, rng, shuffle, draw, keyOf, box, cmp, frac, across, inner, promptOf, isCmp, isVert, VERT, vf, divOf, ldiv, gPic, width, rowMin, colsFor, spanOf, pack, heights, rowH, units,
+    head, foot, sheet, cell, grid, sec, rowsH, levelTag, want, BODY, TIMES, BOLT, WATCH, tf, dotsHTML, picKind, picFact };
+  window.AwsajNFPrint = { TYPES, plan, doc, open, add, K, _internal: { promptOf, picKind, divOf, isVert, colsFor } };
 })();
