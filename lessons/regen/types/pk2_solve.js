@@ -126,7 +126,7 @@ module.exports = {
       if (/data-row="10"/.test(pic)) H.ok((p.meta.keyPicture.match(/data-key="1"/g) || []).length === g, 'pk_groups: the key loops each ten');
       const f = p.frame;
       let answer;
-      if (f === '[] tens and [] ones. [] in all.') answer = [g, o, tot];
+      if (/^\[\] tens? and \[\] ones?\. \[\] in all\.$/.test(f)) answer = [g, o, tot];
       else if (f === '[] tens') answer = [g];
       else if (f === '[] ten [] ones' || f === '[] ten and [] ones') { H.ok(g === 1 && o >= 1, 'pk_groups: a teen number'); answer = [g, o]; }
       else if (f === '[] groups of 10. [] in all.') answer = [g, tot];
@@ -213,7 +213,7 @@ module.exports = {
       const c = { 100: 0, 10: 0, 1: 0 };
       for (const m of key.matchAll(/data-pv="(\d+)"/g)) c[m[1]]++;
       H.ok(100 * c[100] + 10 * c[10] + c[1] === n && c[10] <= 9 && c[1] <= 9, 'pk_drawpv: the key draws the number');
-      if (p.frame) { H.ok(p.frame === '[] tens and [] ones', 'pk_drawpv: the frame'); return { answer: [String(c[10]), String(c[1])], score: [n] }; }
+      if (p.frame) { H.ok(p.frame === '[] ' + (c[10] === 1 ? 'ten' : 'tens') + ' and [] ' + (c[1] === 1 ? 'one' : 'ones'), 'pk_drawpv: the frame'); return { answer: [String(c[10]), String(c[1])], score: [n] }; }
       const how = /counters/.test(p.prompt) ? 'c' : /lines and dots/.test(p.prompt) ? 'l' : /base 10/.test(p.prompt) ? 'b' : 't';
       const W = how === 'b' ? ['flat', 'rod', 'cube'] : how === 'l' ? ['', 'line', 'dot'] : ['hundred', 'ten', 'one'];
       const say = (x, w) => x + ' ' + w + (x === 1 ? '' : 's');

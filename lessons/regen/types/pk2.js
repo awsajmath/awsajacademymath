@@ -23,6 +23,7 @@
  */
 (function (root) {
   'use strict';
+  function pvW(k, w) { return k + ' ' + (k === 1 ? w : w + 's'); }
   var Regen = (typeof module !== 'undefined' && module.exports) ? require('../regen.js') : root.Regen;
   var K = Regen.kit, ri = K.ri, pick = K.pick, shuffle = K.shuffle, svgWrap = K.svgWrap, fmt = K.fmt;
   var RED = '#e04a3a', BLUE = '#2f6fbd', INK = '#222', KEYC = '#d62828', NAVY = '#1F4E8C';
@@ -375,8 +376,8 @@
         var ow = P.obj || things;
         prompt = w === 'greater' ? 'Who made the greater number? Circle the name.' : v.names[0] + ' and ' + v.names[1] + ' have ' + ow + '. Each bag has 10 ' + ow + '. Who has ' + w + '? Circle the name.';
         var nm = v.names;
-        steps = [{ text: 'Count ' + nm[0] + '\'s tens and ones.', change: String(x), say: nm[0] + ' has ' + Math.floor(x / 10) + ' tens and ' + (x % 10) + ' ones: ' + x + '.' },
-          { text: 'Count ' + nm[1] + '\'s tens and ones.', change: String(y), say: nm[1] + ' has ' + Math.floor(y / 10) + ' tens and ' + (y % 10) + ' ones: ' + y + '.' },
+        steps = [{ text: 'Count ' + nm[0] + '\'s tens and ones.', change: String(x), say: nm[0] + ' has ' + pvW(Math.floor(x / 10), 'ten') + ' and ' + pvW(x % 10, 'one') + ': ' + x + '.' },
+          { text: 'Count ' + nm[1] + '\'s tens and ones.', change: String(y), say: nm[1] + ' has ' + pvW(Math.floor(y / 10), 'ten') + ' and ' + pvW(y % 10, 'one') + ': ' + y + '.' },
           { text: 'Compare. Circle the name.', change: 'circle ' + nm[win], say: (w === 'fewer' ? Math.min(x, y) + ' is less than ' + Math.max(x, y) : Math.max(x, y) + ' is greater than ' + Math.min(x, y)) + '. ' + nm[win] + '.' }];
         return { prompt: prompt, frame: '', picture: whoPic(v, P), ans: [nm[win]], steps: steps, mistake: '',
           choices: { style: 'circle', items: nm.slice(), right: win, why: nm.map(function (n2, i) { return i === win ? '' : n2 + ' has ' + v.nums[i]; }) }, meta: { max: Math.max(x, y) } };
@@ -410,7 +411,7 @@
       pic = grPic(v, P, false);
       if (v.look === 'rows') key = grPic(v, P, true);
       if (a === 'teen') { prompt = q === 'complete' ? 'Count the tens. Count the ones. Complete.' : 'How many tens? How many ones?'; frame = q === 'complete' ? '[] ten and [] ones' : '[] ten [] ones'; ans = [String(g), String(o)]; }
-      else if (a === 'tensall') { prompt = 'Count the groups of ten. Count the ones.'; frame = '[] tens and [] ones. [] in all.'; ans = [String(g), String(o), String(tot)]; }
+      else if (a === 'tensall') { prompt = 'Count the groups of ten. Count the ones.'; frame = '[] ' + tensW + ' and [] ' + onesW + '. [] in all.'; ans = [String(g), String(o), String(tot)]; }
       else if (a === 'tens') { prompt = 'Count the groups of ten.'; frame = '[] tens'; ans = [String(g)]; }
       else if (a === 'gall') { prompt = q === 'circle' ? 'Circle groups of 10. Count.' : 'Count the ' + things2 + '.'; frame = '[] groups of 10. [] in all.'; ans = [String(g), String(tot)]; }
       else {
@@ -669,12 +670,12 @@
       var how = P.how || 'base10', n = v.n, D = n >= 100 ? 3 : 2, t = Math.floor(n / 10) % 10, o = n % 10, h = Math.floor(n / 100), txt = dpText(n, how);
       var prompt = how === 'counters' ? 'Draw counters to show ' + n + '.' : how === 'lines' ? 'Draw ' + n + ' with lines and dots.' : how === 'tens' ? 'Draw tens and ones to show ' + n + '.' : 'Draw base 10 to show ' + n + '.';
       var pieces = how === 'lines' ? 'lines for tens, dots for ones' : how === 'counters' ? 'a counter for each' : 'rods for tens, cubes for ones';
-      var steps = [{ text: 'Find the digits of ' + n + '.', change: (D === 3 ? h + ' hundreds, ' : '') + t + ' tens, ' + o + ' ones', say: n + ' has ' + (D === 3 ? h + ' hundreds, ' : '') + t + ' tens and ' + o + ' ones.' },
+      var steps = [{ text: 'Find the digits of ' + n + '.', change: (D === 3 ? pvW(h, 'hundred') + ', ' : '') + pvW(t, 'ten') + ', ' + pvW(o, 'one'), say: n + ' has ' + (D === 3 ? pvW(h, 'hundred') + ', ' : '') + pvW(t, 'ten') + ' and ' + pvW(o, 'one') + '.' },
         { text: 'Draw ' + pieces + '.', change: txt, say: 'Draw each one in its column.' }];
       var keyPic = dpChart(n, D, how, true), pic = dpChart(n, D, how, false);
       if (P.box) {
-        steps.push({ text: 'Write the tens and the ones.', change: t + ', ' + o, say: t + ' tens and ' + o + ' ones.' });
-        return { prompt: prompt, frame: '[] tens and [] ones', picture: pic, ans: [String(t), String(o)], steps: steps, mistake: o + ' tens and ' + t + ' ones = the digits swapped', meta: { keyPicture: keyPic, max: n } };
+        steps.push({ text: 'Write the tens and the ones.', change: t + ', ' + o, say: pvW(t, 'ten') + ' and ' + pvW(o, 'one') + '.' });
+        return { prompt: prompt, frame: '[] ' + (t === 1 ? 'ten' : 'tens') + ' and [] ' + (o === 1 ? 'one' : 'ones'), picture: pic, ans: [String(t), String(o)], steps: steps, mistake: o + ' tens and ' + t + ' ones = the digits swapped', meta: { keyPicture: keyPic, max: n } };
       }
       steps.push({ text: 'Check: count them all.', change: txt, say: 'It makes ' + n + '.' });
       return { prompt: prompt, frame: '', picture: pic, ans: [], steps: steps, mistake: 'Draw the tens in the Tens column and the ones in the Ones column.',
