@@ -63,7 +63,8 @@
   "goal": "We find: the perimeter of the rectangle.",
   "steps": [
    "The area is 48 cm². The length is 8 cm.",
-   "8 × ☐ = 48. Count up in 8s to 48: 8, 16, 24, 32, 40, 48. That is 6 jumps. The width is 6 cm.",
+   "8 × ☐ = 48. Count up in 8s to 48: 8, 16, 24, 32, 40, 48.",
+   "That is 6 jumps. The width is 6 cm.",
    "Now the perimeter. Add each side once: 8 + 6 = 14. 14 + 8 = 22.",
    "So 22 + 6 = 28. The perimeter is 28 cm."
   ],

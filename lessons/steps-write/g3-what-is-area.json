@@ -111,7 +111,8 @@
   "goal": "We find: the area of the shape.",
   "steps": [
    "Count the squares in each row: 2, 4, 7, 6, 4, 3.",
-   "Add the rows: 2 + 4 = 6. 6 + 7 = 13. 13 + 6 = 19. 19 + 4 = 23.",
+   "Add the rows: 2 + 4 = 6. 6 + 7 = 13.",
+   "Keep going: 13 + 6 = 19. 19 + 4 = 23.",
    "So 23 + 3 = 26. The area is 26 square units."
   ],
   "why": "Area is how many squares cover the shape. We count each row, then add the rows.",
@@ -148,7 +149,7 @@
   "why": "Area is how many squares cover a shape. We count each shape, then compare the numbers.",
   "say": [
    "Count each shape.",
-   "Find the most squares.",
+   "More squares is greater.",
    "I circle B."
   ],
   "answer": "Shape B has the greater area (9)."
@@ -180,7 +181,7 @@
   "why": "Area is how many squares cover a shape. We count each shape, then compare the numbers.",
   "say": [
    "Count each shape.",
-   "Find the most squares.",
+   "More squares is greater.",
    "I circle A."
   ],
   "answer": "Shape A has the greater area (10)."

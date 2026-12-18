@@ -31,7 +31,7 @@
   "answer": "There are 6 squares."
  },
  "ido-0": {
-  "goal": "We find: how many squares.",
+  "goal": "We find: the area of the rectangle.",
   "steps": [
    "Count the rows: 3. Count the squares in one row: 5.",
    "3 rows of 5: 3 × 5.",

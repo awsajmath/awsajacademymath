@@ -84,7 +84,8 @@
   "goal": "We find: the width, then the perimeter.",
   "steps": [
    "The area is 32 square cm. The length is 8 cm.",
-   "8 × ☐ = 32. Count up in 8s to 32: 8, 16, 24, 32. That is 4 jumps. The width is 4 cm.",
+   "8 × ☐ = 32. Count up in 8s to 32: 8, 16, 24, 32.",
+   "That is 4 jumps. The width is 4 cm.",
    "Now the perimeter. Add each side once: 8 + 4 = 12. 12 + 8 = 20.",
    "So 20 + 4 = 24. The perimeter is 24 cm. The width is 4 cm."
   ],
@@ -178,7 +179,8 @@
   "goal": "We find: the width, then the perimeter.",
   "steps": [
    "The area is 36 square cm. The length is 9 cm.",
-   "9 × ☐ = 36. Count up in 9s to 36: 9, 18, 27, 36. That is 4 jumps. The width is 4 cm.",
+   "9 × ☐ = 36. Count up in 9s to 36: 9, 18, 27, 36.",
+   "That is 4 jumps. The width is 4 cm.",
    "Now the perimeter. Add each side once: 9 + 4 = 13. 13 + 9 = 22.",
    "So 22 + 4 = 26. The perimeter is 26 cm. The width is 4 cm."
   ],

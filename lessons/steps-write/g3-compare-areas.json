@@ -39,7 +39,7 @@
   "why": "Area is how many squares cover a shape. We count each shape, then compare the numbers.",
   "say": [
    "Count each shape.",
-   "Find the most squares.",
+   "More squares is greater.",
    "I circle B."
   ],
   "answer": "Shape B has the greater area (10)."
@@ -100,7 +100,7 @@
   "why": "Area is how many squares cover a shape. We count each shape, then compare the numbers.",
   "say": [
    "Count each shape.",
-   "Find the most squares.",
+   "More squares is greater.",
    "I circle B."
   ],
   "answer": "Shape B has the greater area (8)."
@@ -115,7 +115,7 @@
   "why": "Area is how many squares cover a shape. We count each shape, then compare the numbers.",
   "say": [
    "Count each shape.",
-   "Find the fewer squares.",
+   "Fewer squares is smaller.",
    "I circle B."
   ],
   "answer": "Shape B has the smaller area (5)."
@@ -124,7 +124,8 @@
   "goal": "We find: the area of the shape.",
   "steps": [
    "Count the squares in each row: 3, 5, 8, 7, 5, 2.",
-   "Add the rows: 3 + 5 = 8. 8 + 8 = 16. 16 + 7 = 23. 23 + 5 = 28.",
+   "Add the rows: 3 + 5 = 8. 8 + 8 = 16.",
+   "Keep going: 16 + 7 = 23. 23 + 5 = 28.",
    "So 28 + 2 = 30. The area is 30 square units."
   ],
   "why": "Area is how many squares cover the shape. We count each row, then add the rows.",
@@ -161,7 +162,7 @@
   "why": "Area is how many squares cover a shape. We count each shape, then compare the numbers.",
   "say": [
    "Count each shape.",
-   "Find the most squares.",
+   "More squares is greater.",
    "I circle B."
   ],
   "answer": "Shape B has the greater area (9).",
