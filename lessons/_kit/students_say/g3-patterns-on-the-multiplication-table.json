@@ -4,7 +4,6 @@
   "b9ce423e3b": "7 groups of *0* / is nothing. | 7 × 0 = [0].",
   "bb63858fb2": "3 *groups* of 6. / I count in 6s. | 6, 12, [18]. / 3 × 6 = [18].",
   "e48ad11f03": "1 of 4 *equal parts* / is shaded. | It is [1 fourth].",
-  "0ea8c01db4": "13 ones is 1 ten, 3 ones. / I *exchange* 10 ones for 1 ten. | 6 + 7 = [13]. / 40 + 30 + 10 = [80]. / 46 + 37 = [83].",
   "28b44aa8c2": "4 *more* than 12: / I count on 4. | 13, 14, 15, [16]. / 4 more than 12 is [16].",
   "e3a14179f7": "*Even* numbers end in / 0, 2, 4, 6 or 8. | 14 ends in 4. / 14 is [even].",
   "a1bc633be4": "3 *groups* of 5. | 5, 10, [15]. / 3 × 5 = [15].",
@@ -26,6 +25,7 @@
   "87c3a05c84": "*Turned-around* facts / are the same array. | [8 × 3], [6 × 4] / and [4 × 6]. / I found [3] twenty-fours.",
   "31db2bf188": "*Odd* × odd = odd. | 7 is [odd]. 9 is [odd]. / 7 × 9 = [63]. / The product is [odd].",
   "9c87caedff": "An even number of fives / makes *tens*. | 10, 20, 30, 40. / It ends in [0].",
-  "15d54f7c23": "Each step down / *adds 4*. | 12, [16], [20]."
+  "15d54f7c23": "Each step down / *adds 4*. | 12, [16], [20].",
+  "6abfbcdefa": "13 ones is 1 ten, 3 ones. / I *exchange* 10 ones for 1 ten. | 6 + 7 = [13]. / 40 + 30 + 10 = [80]. / 46 + 37 = [83]."
  }
 }

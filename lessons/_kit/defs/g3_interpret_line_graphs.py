@@ -140,7 +140,7 @@ _NOTES = {
           "Frame: “5, 10, 15, 20.”", "Jump on a number line.", "Writing 11. Response: “Each jump is 5.”", tools=[NL(0, 25, 5)]),
         N("In this problem we read a scale in 2s.", "Each line is 2 more: 4 + 2 = 6.", ["Find the jump: 2.", "4 + 2 = 6."], "Frame: “The scale goes up in 2s.”",
           "Count in 2s on a number line.", "Writing 5. Response: “What is the jump?”", tools=[NL(0, 10, 2)]),
-        N("In this problem we subtract.", "35 − 20: 3 tens − 2 tens = 1 ten, 5 ones: 15.", ["Tens: 3 − 2 = 1.", "Ones: 5 − 0 = 5."], "Frame: “35 − 20 = 15.”",
+        N("In this problem we subtract.", "35 − 20: 3 tens − 2 tens = 1 ten, 5 ones: 15.", ["Ones: 5 − 0 = 5.", "Tens: 3 − 2 = 1."], "Frame: “35 − 20 = 15.”",
           "Count back in 10s from 35.", "Writing 55. Response: “Subtract means take away.”",
           stuck="Gate: if students cannot name the axes, label a bar graph and a line graph first.", tools=[NL(10, 40, 5)]),
     ],

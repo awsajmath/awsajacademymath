@@ -448,3 +448,6 @@
 .std-eel .mr-c.std[aria-expanded="true"]{background:#6B5CA5;color:#fff}
 .std-eet{font-size:12px;color:var(--ink-2);max-width:520px}
 .std-cnt{font-size:9.5px;letter-spacing:.06em;color:#1565C0;border:1px solid #BBD3EA;background:#fff;border-radius:5px;padding:4px 7px;cursor:pointer}
+
+/* Answer key button (Tim 17 Dec): red outline, after Extra Practice */
+.ll-b.ll-akey{color:#B3261E;border:2px solid #B3261E;font-weight:800}

@@ -163,7 +163,7 @@ attach(L, {
         N("In this problem we choose the total.", "6 + 3 = 9. QR 63 joins the digits; QR 3 is a difference.", ["Add 6 and 3.", "9.", "Circle QR 9."],
           "Read each choice aloud.", "Count on 3 from 6 with fingers.", "Circling QR 63. Response: “Do we add or join the digits?”", tell="“Add the 2 prices first. Then look.”",
           tools=[M(bills=[5, 1, 2, 1])]),
-        N("In this problem we check a sum.", "25 and 25 more make 50, so the sum is true.", ["Add 25 + 25.", "20 + 20 = 40, 5 + 5 = 10.", "50. True."],
+        N("In this problem we check a sum.", "25 and 25 more make 50, so the sum is true.", ["Add 25 + 25.", "Ones: 5 + 5 = 10.", "Tens: 20 + 20 = 40.", "40 + 10 = 50. True."],
           "Frame: “It is true because 25 + 25 = 50.”", "Use 2 coins and count: 25, 50.", "Circling false. Response: “Count on 25 from 25.”", tell="“Work it out. Then decide.”",
           tools=[M(coins=[25, 25])]),
         N("In this problem Huda buys 2 things.", "Two steps: add the prices, then take the total from 50.", ["20 + 15 = 35.", "50 − 35.", "Count up 35 to 50: 15.", "15 dh left."],
