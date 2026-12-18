@@ -28,5 +28,312 @@
    "There are 6 apples."
   ],
   "answer": "There are 6 apples."
+ },
+ "pre-0": {
+  "goal": "We find: 2 tens and 4 ones = ?",
+  "steps": [
+   "Count the tens in 10s: 10, 20.",
+   "Count on 4 ones from 20.",
+   "So 2 tens is 20. 4 more ones: 24."
+  ],
+  "why": "2 tens is 20. 4 more ones make 24.",
+  "say": [
+   "Count the tens in 10s.",
+   "Then count on the ones.",
+   "2 tens and 4 ones is 24."
+  ],
+  "answer": "2 tens and 4 ones is 24."
+ },
+ "pre-2": {
+  "goal": "We find: how many ones make 1 ten?",
+  "steps": [
+   "Look at 1 ten rod.",
+   "Lay cubes along it, 1 at a time.",
+   "Count the cubes.",
+   "So 1 ten = 10 ones."
+  ],
+  "why": "10 ones fill 1 ten rod. We can exchange 10 ones for 1 ten.",
+  "say": [
+   "Count the cubes in 1 ten.",
+   "10 ones make 1 ten."
+  ],
+  "answer": "1 ten = 10 ones."
+ },
+ "ido-0": {
+  "goal": "We find: the tens part and the ones part of 47.",
+  "steps": [
+   "47 is the whole.",
+   "One part is the tens: the tens digit, then a 0.",
+   "The other part is the ones digit.",
+   "So 40 is a part and 7 is a part."
+  ],
+  "why": "47 is 4 tens and 7 ones. 4 tens is 40.",
+  "say": [
+   "The whole is 47.",
+   "The tens part is 40.",
+   "The ones part is 7."
+  ],
+  "answer": "40 is a part and 7 is a part."
+ },
+ "wedo-0": {
+  "goal": "We find: the parts of 26. 20 is a part.",
+  "steps": [
+   "26 is the whole.",
+   "One part is the tens: the tens digit, then a 0.",
+   "The other part is the ones digit.",
+   "So 20 is a part and 6 is a part."
+  ],
+  "why": "26 is 2 tens and 6 ones. 2 tens is 20.",
+  "say": [
+   "The whole is 26.",
+   "The tens part is 20.",
+   "The ones part is 6."
+  ],
+  "answer": "20 is a part and 6 is a part."
+ },
+ "wedo-1": {
+  "goal": "We find: how many tens? How many ones?",
+  "steps": [
+   "Each rod is 1 ten. Count the rods.",
+   "Each cube is 1 one. Count the cubes.",
+   "Count the tens in 10s, then count on the ones.",
+   "So there are 1 ten and 6 ones: 16."
+  ],
+  "why": "The rods are the tens. The cubes are the ones.",
+  "say": [
+   "Count the tens.",
+   "Then count the ones.",
+   "1 ten and 6 ones is 16."
+  ],
+  "answer": "There are 1 ten and 6 ones: 16.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-2": {
+  "goal": "We find: the parts of 35.",
+  "steps": [
+   "35 is the whole.",
+   "One part is the tens: the tens digit, then a 0.",
+   "The other part is the ones digit.",
+   "So the parts are 30 and 5."
+  ],
+  "why": "35 is 3 tens and 5 ones. 3 tens is 30.",
+  "say": [
+   "The whole is 35.",
+   "The tens part is 30.",
+   "The ones part is 5."
+  ],
+  "answer": "The parts are 30 and 5."
+ },
+ "wedo-4": {
+  "goal": "We find: the parts of 50.",
+  "steps": [
+   "50 is the whole.",
+   "One part is the tens: the tens digit, then a 0.",
+   "The ones digit is 0. There are no ones.",
+   "So the parts are 50 and 0."
+  ],
+  "why": "50 is 5 tens and 0 ones.",
+  "say": [
+   "The whole is 50.",
+   "The tens part is 50.",
+   "The ones part is 0."
+  ],
+  "answer": "The parts are 50 and 0."
+ },
+ "youdo-0": {
+  "goal": "We find: the parts of 28.",
+  "steps": [
+   "28 is the whole.",
+   "One part is the tens: the tens digit, then a 0.",
+   "The other part is the ones digit.",
+   "So the parts are 20 and 8."
+  ],
+  "why": "28 is 2 tens and 8 ones. 2 tens is 20.",
+  "say": [
+   "The whole is 28.",
+   "The tens part is 20.",
+   "The ones part is 8."
+  ],
+  "answer": "The parts are 20 and 8."
+ },
+ "exit-0": {
+  "goal": "We find: the parts of 35, in tens and ones.",
+  "steps": [
+   "35 is the whole.",
+   "One part is the tens: the tens digit, then a 0.",
+   "The other part is the ones digit.",
+   "So the parts are 30 and 5: 3 tens and 5 ones."
+  ],
+  "why": "35 is 3 tens and 5 ones. 3 tens is 30.",
+  "say": [
+   "The whole is 35.",
+   "The tens part is 30.",
+   "The ones part is 5."
+  ],
+  "answer": "The parts are 30 and 5: 3 tens and 5 ones.",
+  "note": "Exit answer key is empty; the answer is worked out from the guide."
+ },
+ "youdo-1": {
+  "goal": "We find: the parts of 41.",
+  "steps": [
+   "41 is the whole.",
+   "One part is the tens: the tens digit, then a 0.",
+   "The other part is the ones digit.",
+   "So the parts are 40 and 1."
+  ],
+  "why": "41 is 4 tens and 1 one. 4 tens is 40.",
+  "say": [
+   "The whole is 41.",
+   "The tens part is 40.",
+   "The ones part is 1."
+  ],
+  "answer": "The parts are 40 and 1."
+ },
+ "youdo-2": {
+  "goal": "We find: the parts of 34.",
+  "steps": [
+   "34 is the whole.",
+   "One part is the tens: the tens digit, then a 0.",
+   "The other part is the ones digit.",
+   "So the parts are 30 and 4."
+  ],
+  "why": "34 is 3 tens and 4 ones. 3 tens is 30.",
+  "say": [
+   "The whole is 34.",
+   "The tens part is 30.",
+   "The ones part is 4."
+  ],
+  "answer": "The parts are 30 and 4."
+ },
+ "youdo-3": {
+  "goal": "We find: how many tens? How many ones?",
+  "steps": [
+   "Each rod is 1 ten. Count the rods.",
+   "Each cube is 1 one. Count the cubes.",
+   "Count the tens in 10s, then count on the ones.",
+   "So there are 1 ten and 4 ones: 14."
+  ],
+  "why": "The rods are the tens. The cubes are the ones.",
+  "say": [
+   "Count the tens.",
+   "Then count the ones.",
+   "1 ten and 4 ones is 14."
+  ],
+  "answer": "There are 1 ten and 4 ones: 14.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-7": {
+  "goal": "We find: how to draw 26 and its parts.",
+  "steps": [
+   "Say 26. The first digit tells the tens.",
+   "Draw a rod for each ten. Draw a cube for each one.",
+   "The rods make the tens part. The cubes make the ones part.",
+   "So draw 2 rods and 6 cubes. The parts are 20 and 6."
+  ],
+  "why": "26 is 2 tens and 6 ones. 2 tens is 20.",
+  "say": [
+   "A rod for each ten.",
+   "A cube for each one.",
+   "The parts are 20 and 6."
+  ],
+  "answer": "Draw 2 rods and 6 cubes. The parts are 20 and 6."
+ },
+ "ido-1": {
+  "goal": "We find: the whole when the parts are 1 and 30.",
+  "steps": [
+   "Which part is the tens? 30 is 3 tens.",
+   "Which part is the ones? 1 one.",
+   "Write the tens digit, then the ones digit.",
+   "So 30 and 1 make 31. 31 is the whole."
+  ],
+  "why": "3 tens and 1 one is 31.",
+  "say": [
+   "30 is 3 tens.",
+   "1 is 1 one.",
+   "30 and 1 make 31."
+  ],
+  "answer": "31 is the whole."
+ },
+ "wedo-3": {
+  "goal": "We decide: are the parts of 32 3 and 2?",
+  "steps": [
+   "3 and 2 make 5, not 32.",
+   "32 is 3 tens and 2 ones.",
+   "The tens part is the tens digit, then a 0.",
+   "So circle False. The parts are 30 and 2."
+  ],
+  "why": "The 3 in 32 is 3 tens, so it is worth 30.",
+  "say": [
+   "32 is 3 tens, 2 ones.",
+   "3 tens is 30.",
+   "The parts are 30 and 2."
+  ],
+  "answer": "False. The parts are 30 and 2."
+ },
+ "youdo-4": {
+  "goal": "We find: the missing part.",
+  "steps": [
+   "The whole is 23. One part is 20.",
+   "20 is the tens part: 2 tens.",
+   "The other part is the ones digit.",
+   "So the missing part is 3."
+  ],
+  "why": "23 is 2 tens and 3 ones. 20 and 3 make 23.",
+  "say": [
+   "The whole is 23.",
+   "20 is the tens part.",
+   "The missing part is 3."
+  ],
+  "answer": "The missing part is 3.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-5": {
+  "goal": "We decide: which are the parts of 36?",
+  "steps": [
+   "36 is 3 tens and 6 ones.",
+   "3 tens is 30. 6 ones is 6.",
+   "3 and 6 make 9. 60 and 3 make 63.",
+   "So circle b) 30 and 6."
+  ],
+  "why": "The tens part of 36 is 30. The ones part is 6.",
+  "say": [
+   "36 is 3 tens, 6 ones.",
+   "3 tens is 30.",
+   "Circle 30 and 6."
+  ],
+  "answer": "Circle b) 30 and 6."
+ },
+ "youdo-6": {
+  "goal": "We decide: who is right about 28?",
+  "steps": [
+   "Build 28: 2 rods and 8 cubes.",
+   "2 rods are 2 tens: 20.",
+   "2 and 8 make only 10.",
+   "So circle b) Rami. 28 is 20 and 8."
+  ],
+  "why": "The 2 in 28 is 2 tens, so it is worth 20.",
+  "say": [
+   "28 is 2 tens, 8 ones.",
+   "2 tens is 20.",
+   "Rami is right."
+  ],
+  "answer": "Circle b) Rami."
+ },
+ "exit-1": {
+  "goal": "We find: the whole.",
+  "steps": [
+   "Find the tens part: 3 rods, 30.",
+   "Find the ones part: 4 cubes.",
+   "Write the tens digit, then the ones digit.",
+   "So 30 and 4 make 34. The whole is 34."
+  ],
+  "why": "3 tens and 4 ones is 34.",
+  "say": [
+   "The tens part is 30.",
+   "The ones part is 4.",
+   "30 and 4 make 34."
+  ],
+  "answer": "The whole is 34.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  }
 }

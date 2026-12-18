@@ -62,5 +62,322 @@
    "There are 9 dots."
   ],
   "answer": "There are 9 dots."
+ },
+ "pre-1": {
+  "goal": "We find: 1 full ten and 4 ones = ?",
+  "steps": [
+   "The full frame is 10.",
+   "Count on 4 ones from 10.",
+   "So 10 and 4 more is 14."
+  ],
+  "why": "1 ten is 10. 4 more ones make 14.",
+  "say": [
+   "The full frame is 10.",
+   "Then count on the ones.",
+   "10 and 4 more is 14."
+  ],
+  "answer": "10 and 4 more is 14."
+ },
+ "wedo-1": {
+  "goal": "We find: 2 tens = ?",
+  "steps": [
+   "Each ten is 10.",
+   "Count the 2 tens in 10s. Touch each one.",
+   "So 2 tens is 20."
+  ],
+  "why": "Each ten is 10. 10, 20: 2 tens is 20.",
+  "say": [
+   "Count in 10s.",
+   "10, 20.",
+   "2 tens is 20."
+  ],
+  "answer": "2 tens is 20."
+ },
+ "ido-0": {
+  "goal": "We find: 19 and 1 more.",
+  "steps": [
+   "Count: 19 is 1 ten and 9 ones.",
+   "Add 1 more counter.",
+   "Now both frames are full: 2 tens.",
+   "So 19 and 1 more is 20."
+  ],
+  "why": "9 ones and 1 more make a new ten. 2 tens is 20.",
+  "say": [
+   "19 and 1 more.",
+   "Both frames are full.",
+   "2 tens is 20."
+  ],
+  "answer": "19 and 1 more is 20."
+ },
+ "ido-1": {
+  "goal": "We find: 20 = ? tens and 20 = ? ones.",
+  "steps": [
+   "Count the full frames: 1 ten, 2 tens.",
+   "Count every counter: 10, then 11 to 20.",
+   "Each full frame is 1 ten and also 10 ones.",
+   "So 20 is 2 tens. 20 is 20 ones."
+  ],
+  "why": "10 ones make 1 ten. 20 ones make 2 tens.",
+  "say": [
+   "2 full frames.",
+   "2 tens.",
+   "20 ones."
+  ],
+  "answer": "20 is 2 tens. 20 is 20 ones.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-0": {
+  "goal": "We find: 20 = ? ones.",
+  "steps": [
+   "20 is 2 tens.",
+   "Count every counter: 10, then count on.",
+   "Each ten is 10 ones.",
+   "So 20 is 20 ones."
+  ],
+  "why": "2 tens is 10 ones and 10 ones: 20 ones.",
+  "say": [
+   "20 is 2 tens.",
+   "Each ten is 10 ones.",
+   "20 is 20 ones."
+  ],
+  "answer": "20 is 20 ones.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-2": {
+  "goal": "We decide: which ten frames show 20?",
+  "steps": [
+   "20 is 2 full ten frames.",
+   "A: are both frames full? Yes.",
+   "B: there are 2 empty spaces. That is 18.",
+   "So circle A."
+  ],
+  "why": "20 is 2 tens. Both frames must be full.",
+  "say": [
+   "20 is 2 full frames.",
+   "Look for empty spaces.",
+   "Circle A."
+  ],
+  "answer": "Circle A.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-4": {
+  "goal": "We decide: which number do the rods show?",
+  "steps": [
+   "2 rods: 2 tens.",
+   "There are no single cubes: 0 ones.",
+   "Write 2 for the tens, then 0 for the ones.",
+   "So circle c) 20."
+  ],
+  "why": "2 tens and 0 ones is 20. The 0 keeps the 2 in the tens place.",
+  "say": [
+   "2 rods: 2 tens.",
+   "No cubes: 0 ones.",
+   "Circle 20."
+  ],
+  "answer": "Circle c) 20.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-0": {
+  "goal": "We find: how many tens?",
+  "steps": [
+   "Each pack has 10 pencils: 1 ten.",
+   "Count the packs.",
+   "Each pack is 1 ten.",
+   "So there are 2 tens."
+  ],
+  "why": "2 packs of 10 is 2 tens: 20.",
+  "say": [
+   "Each pack is 1 ten.",
+   "Count the packs.",
+   "2 tens."
+  ],
+  "answer": "There are 2 tens.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-1": {
+  "goal": "We find: how many tens?",
+  "steps": [
+   "Each ten is 10.",
+   "Touch each ten. Count in 10s.",
+   "Count the tens you touched.",
+   "So there are 2 tens."
+  ],
+  "why": "10, 20: 2 tens is 20.",
+  "say": [
+   "Touch each ten.",
+   "Count in 10s.",
+   "2 tens."
+  ],
+  "answer": "There are 2 tens.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-2": {
+  "goal": "We find: how many tens?",
+  "steps": [
+   "Each ten is 10.",
+   "Touch each ten. Count in 10s.",
+   "Count the tens you touched.",
+   "So there are 2 tens."
+  ],
+  "why": "10, 20: 2 tens is 20.",
+  "say": [
+   "Touch each ten.",
+   "Count in 10s.",
+   "2 tens."
+  ],
+  "answer": "There are 2 tens.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "exit-0": {
+  "goal": "We find: 20 = ? tens and ? ones.",
+  "steps": [
+   "Count the full frames: each is 1 ten.",
+   "Look for extra counters. There are none.",
+   "No extra ones: 0 ones.",
+   "So 20 is 2 tens and 0 ones."
+  ],
+  "why": "2 full frames is 2 tens. 0 ones is left.",
+  "say": [
+   "Count the full frames.",
+   "No extra ones.",
+   "20 is 2 tens, 0 ones."
+  ],
+  "answer": "20 is 2 tens and 0 ones.",
+  "note": "Exit answer key is empty; the answer is worked out from the guide."
+ },
+ "youdo-3": {
+  "goal": "We find: the number on the ten frames.",
+  "steps": [
+   "Both frames are full.",
+   "Each full frame is 10. Count in 10s.",
+   "2 tens and 0 ones.",
+   "So the number is 20."
+  ],
+  "why": "2 full frames is 2 tens: 20.",
+  "say": [
+   "Both frames are full.",
+   "Count in 10s.",
+   "The number is 20."
+  ],
+  "answer": "The number is 20.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-4": {
+  "goal": "We find: how many beads?",
+  "steps": [
+   "The 10 red beads are 1 ten.",
+   "Count on the white beads from 10.",
+   "The white beads make 1 more ten.",
+   "So there are 20 beads."
+  ],
+  "why": "10 red and 10 white is 2 tens: 20.",
+  "say": [
+   "10 red beads: 1 ten.",
+   "Count on the white beads.",
+   "There are 20 beads."
+  ],
+  "answer": "There are 20 beads.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-5": {
+  "goal": "We find: how to make 20.",
+  "steps": [
+   "The first frame is full: 10.",
+   "Draw 1 counter in each empty space.",
+   "Stop when the second frame is full.",
+   "So draw 10 counters in the second frame. Now there are 20."
+  ],
+  "why": "2 full frames is 2 tens: 20.",
+  "say": [
+   "Fill each empty space.",
+   "Stop when it is full.",
+   "2 full frames is 20."
+  ],
+  "answer": "Draw 10 counters in the second frame.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-6": {
+  "goal": "We decide: does this show 20?",
+  "steps": [
+   "Count the counters in each frame.",
+   "Each frame has only 1 counter.",
+   "1 and 1 make 2.",
+   "So circle False. It shows 2."
+  ],
+  "why": "20 needs 2 full frames. These frames are not full.",
+  "say": [
+   "Each frame has 1 counter.",
+   "1 and 1 make 2.",
+   "It shows 2."
+  ],
+  "answer": "False. It shows 2.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-7": {
+  "goal": "We find: 10 + ? = 20",
+  "steps": [
+   "The first frame is full: 10.",
+   "20 is 2 full frames.",
+   "The second frame must be full too.",
+   "So 10 + 10 = 20."
+  ],
+  "why": "2 tens is 20: 10 and 10.",
+  "say": [
+   "First frame: 10.",
+   "Second frame: 10.",
+   "10 + 10 = 20."
+  ],
+  "answer": "10 + 10 = 20.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-8": {
+  "goal": "We decide: which pictures show 20?",
+  "steps": [
+   "A: 2 full frames. That is 20. Yes.",
+   "B: 2 tens. That is 20. Yes.",
+   "C has 1 empty space. That is 19. No.",
+   "So circle A and B."
+  ],
+  "why": "20 is 2 full tens. C is 1 short.",
+  "say": [
+   "20 is 2 full tens.",
+   "Check each picture.",
+   "Circle A and B."
+  ],
+  "answer": "A and B show 20.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-9": {
+  "goal": "We decide: who has 20?",
+  "steps": [
+   "Amir has 20 ones. Count the cubes: 20.",
+   "Noor has 2 tens. Count the rods: 10, 20.",
+   "20 ones is the same as 2 tens.",
+   "So circle c) both."
+  ],
+  "why": "10 ones make 1 ten, so 20 ones make 2 tens.",
+  "say": [
+   "20 ones is 20.",
+   "2 tens is 20.",
+   "Both have 20."
+  ],
+  "answer": "Circle c) both."
+ },
+ "exit-1": {
+  "goal": "We decide: which ten frames show 20?",
+  "steps": [
+   "20 is 2 full ten frames.",
+   "A has 1 empty space. That is 19.",
+   "B: are both frames full? Yes.",
+   "So circle B."
+  ],
+  "why": "20 is 2 tens. Both frames must be full.",
+  "say": [
+   "20 is 2 full frames.",
+   "Look for empty spaces.",
+   "Circle B."
+  ],
+  "answer": "Circle B.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  }
 }

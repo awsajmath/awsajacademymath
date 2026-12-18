@@ -26,5 +26,300 @@
    "The longer line goes further."
   ],
   "answer": "The top line is longer."
+ },
+ "youdo-6": {
+  "goal": "We find: how to draw 42 in tens and ones.",
+  "steps": [
+   "Say 42. The first digit tells the tens.",
+   "The last digit tells the ones.",
+   "Draw a rod for each ten. Draw a cube for each one.",
+   "So draw 4 rods and 2 cubes: 4 tens and 2 ones."
+  ],
+  "why": "42 is 4 tens and 2 ones.",
+  "say": [
+   "A rod for each ten.",
+   "A cube for each one.",
+   "4 rods and 2 cubes."
+  ],
+  "answer": "Draw 4 rods and 2 cubes: 4 tens and 2 ones."
+ },
+ "ido-0": {
+  "goal": "We find: the number on the ten frames.",
+  "steps": [
+   "Count the full frames in 10s: 10, 20, 30.",
+   "Count on 2 ones from 30.",
+   "So 3 tens is 30. 2 more ones: 32."
+  ],
+  "why": "3 tens is 30. 2 more ones make 32.",
+  "say": [
+   "Count the full frames in 10s.",
+   "Then count on the ones.",
+   "3 tens and 2 ones is 32."
+  ],
+  "answer": "3 tens and 2 ones is 32.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "ido-1": {
+  "goal": "We find: the number the rods and cubes show.",
+  "steps": [
+   "Count the tens in 10s: 10, 20, 30, 40.",
+   "Count on 7 ones from 40.",
+   "So 4 tens is 40. 7 more ones: 47."
+  ],
+  "why": "4 tens is 40. 7 more ones make 47.",
+  "say": [
+   "Count the tens in 10s.",
+   "Then count on the ones.",
+   "4 tens and 7 ones is 47."
+  ],
+  "answer": "4 tens and 7 ones is 47.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-0": {
+  "goal": "We find: the number on the ten frames.",
+  "steps": [
+   "2 full ten frames: 10, 20.",
+   "2 tens is 20.",
+   "Count on the ones in the last frame from 20.",
+   "So 2 tens and 6 ones is 26."
+  ],
+  "why": "2 tens is 20. 6 more ones make 26.",
+  "say": [
+   "Count the full frames in 10s.",
+   "Count on the ones.",
+   "2 tens and 6 ones is 26."
+  ],
+  "answer": "2 tens and 6 ones is 26.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-1": {
+  "goal": "We find: the number on the ten frames.",
+  "steps": [
+   "Count the full frames in 10s: 10, 20, 30.",
+   "Count on 7 ones from 30.",
+   "So 3 tens is 30. 7 more ones: 37."
+  ],
+  "why": "3 tens is 30. 7 more ones make 37.",
+  "say": [
+   "Count the full frames in 10s.",
+   "Then count on the ones.",
+   "3 tens and 7 ones is 37."
+  ],
+  "answer": "3 tens and 7 ones is 37.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-2": {
+  "goal": "We find: the number the rods and cubes show.",
+  "steps": [
+   "Count the tens in 10s: 10, 20, 30, 40.",
+   "Count on 8 ones from 40.",
+   "So 4 tens is 40. 8 more ones: 48."
+  ],
+  "why": "4 tens is 40. 8 more ones make 48.",
+  "say": [
+   "Count the tens in 10s.",
+   "Then count on the ones.",
+   "4 tens and 8 ones is 48."
+  ],
+  "answer": "4 tens and 8 ones is 48.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-3": {
+  "goal": "We find: how many straws?",
+  "steps": [
+   "Each bundle is 10 straws. Count the bundles in 10s.",
+   "3 tens is 30.",
+   "Count on the 6 loose straws from 30.",
+   "So 3 tens and 6 ones is 36 straws."
+  ],
+  "why": "3 tens is 30. 6 more make 36.",
+  "say": [
+   "Count the bundles in 10s.",
+   "Count on the loose ones.",
+   "3 tens and 6 ones is 36."
+  ],
+  "answer": "There are 36 straws: 3 tens and 6 ones.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-4": {
+  "goal": "We find: how many straws?",
+  "steps": [
+   "Each bundle is 10 straws. Count the bundles in 10s.",
+   "5 tens is 50.",
+   "Count on the 2 loose straws from 50.",
+   "So 5 tens and 2 ones is 52 straws."
+  ],
+  "why": "5 tens is 50. 2 more make 52.",
+  "say": [
+   "Count the bundles in 10s.",
+   "Count on the loose ones.",
+   "5 tens and 2 ones is 52."
+  ],
+  "answer": "There are 52 straws: 5 tens and 2 ones.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-0": {
+  "goal": "We find: the number the rods and cubes show.",
+  "steps": [
+   "Count the tens in 10s: 10, 20, 30, 40, 50, 60, 70.",
+   "Count on 2 ones from 70.",
+   "So 7 tens is 70. 2 more ones: 72."
+  ],
+  "why": "7 tens is 70. 2 more ones make 72.",
+  "say": [
+   "Count the tens in 10s.",
+   "Then count on the ones.",
+   "7 tens and 2 ones is 72."
+  ],
+  "answer": "7 tens and 2 ones is 72.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide. Card fault: the key text starts with the card text (for example \"1★Write the number.7 tens 2 ones · 72\")."
+ },
+ "youdo-1": {
+  "goal": "We find: the number the rods and cubes show.",
+  "steps": [
+   "Count the tens in 10s: 10, 20, 30.",
+   "Count on 4 ones from 30.",
+   "So 3 tens is 30. 4 more ones: 34."
+  ],
+  "why": "3 tens is 30. 4 more ones make 34.",
+  "say": [
+   "Count the tens in 10s.",
+   "Then count on the ones.",
+   "3 tens and 4 ones is 34."
+  ],
+  "answer": "3 tens and 4 ones is 34.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide. Card fault: the key text starts with the card text (for example \"1★Write the number.7 tens 2 ones · 72\")."
+ },
+ "youdo-2": {
+  "goal": "We find: the number the rods and cubes show.",
+  "steps": [
+   "Count the tens in 10s: 10, 20, 30, 40, 50.",
+   "Count on 6 ones from 50.",
+   "So 5 tens is 50. 6 more ones: 56."
+  ],
+  "why": "5 tens is 50. 6 more ones make 56.",
+  "say": [
+   "Count the tens in 10s.",
+   "Then count on the ones.",
+   "5 tens and 6 ones is 56."
+  ],
+  "answer": "5 tens and 6 ones is 56.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide. Card fault: the key text starts with the card text (for example \"1★Write the number.7 tens 2 ones · 72\")."
+ },
+ "exit-0": {
+  "goal": "We find: the number the rods and cubes show.",
+  "steps": [
+   "Count the tens in 10s: 10, 20, 30, 40.",
+   "Count on 5 ones from 40.",
+   "So 4 tens is 40. 5 more ones: 45."
+  ],
+  "why": "4 tens is 40. 5 more ones make 45.",
+  "say": [
+   "Count the tens in 10s.",
+   "Then count on the ones.",
+   "4 tens and 5 ones is 45."
+  ],
+  "answer": "4 tens and 5 ones is 45.",
+  "note": "The numbers are only in the card's picture and the Exit key is empty; they are taken from the guide."
+ },
+ "youdo-3": {
+  "goal": "We find: how many straws?",
+  "steps": [
+   "Each bundle is 10 straws. Count the bundles in 10s.",
+   "Touch each bundle: 6 bundles.",
+   "There are no loose straws.",
+   "So there are 6 tens and 0 ones: 60 straws."
+  ],
+  "why": "6 tens is 60. There are no ones.",
+  "say": [
+   "Count the bundles in 10s.",
+   "No loose ones.",
+   "6 tens is 60."
+  ],
+  "answer": "There are 60 straws: 6 tens and 0 ones.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-4": {
+  "goal": "We find: the number the rods and cubes show.",
+  "steps": [
+   "Count the tens in 10s: 10, 20, 30, 40, 50, 60, 70, 80.",
+   "Count on 3 ones from 80.",
+   "So 8 tens is 80. 3 more ones: 83."
+  ],
+  "why": "8 tens is 80. 3 more ones make 83.",
+  "say": [
+   "Count the tens in 10s.",
+   "Then count on the ones.",
+   "8 tens and 3 ones is 83."
+  ],
+  "answer": "8 tens and 3 ones is 83.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-5": {
+  "goal": "We find: how many straws?",
+  "steps": [
+   "Each bundle is 10 straws. Count the bundles in 10s.",
+   "9 tens is 90.",
+   "Count on the 4 loose straws from 90.",
+   "So 9 tens and 4 ones is 94 straws."
+  ],
+  "why": "9 tens is 90. 4 more make 94.",
+  "say": [
+   "Count the bundles in 10s.",
+   "Count on the loose ones.",
+   "9 tens and 4 ones is 94."
+  ],
+  "answer": "There are 94 straws: 9 tens and 4 ones.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-7": {
+  "goal": "We decide: are there 70 straws?",
+  "steps": [
+   "Each bundle is 10 straws. Count the bundles in 10s: 10, 20.",
+   "Count on the loose straws from 20.",
+   "So circle No. 2 tens and 5 ones is 25 straws, not 70."
+  ],
+  "why": "There are only 2 bundles, so 2 tens. 7 tens would be 70.",
+  "say": [
+   "Count the bundles in 10s.",
+   "Count on the loose straws.",
+   "25, not 70. Circle No."
+  ],
+  "answer": "No. 2 tens and 5 ones = 25 straws.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-8": {
+  "goal": "We find: how many more candles Yousef needs.",
+  "steps": [
+   "68 is 6 tens and 8 ones.",
+   "4 boxes of 10 is 4 tens.",
+   "6 tens − 4 tens = 2 tens. 2 tens is 20.",
+   "The boxes give no ones. Yousef needs all 8 ones.",
+   "So Yousef needs 2 tens and 8 ones: 28 more candles."
+  ],
+  "why": "Yousef has 40. 40 + 28 = 68.",
+  "say": [
+   "68 is 6 tens, 8 ones.",
+   "Yousef has 4 tens.",
+   "Yousef needs 28 more."
+  ],
+  "answer": "Yousef needs 28 more candles."
+ },
+ "exit-1": {
+  "goal": "We decide: is the number 14?",
+  "steps": [
+   "Each rod is 1 ten. Count the rods in 10s: 10 to 80.",
+   "8 tens is 80.",
+   "Count on the 6 cubes from 80.",
+   "So the number is 86, not 14: 8 tens and 6 ones."
+  ],
+  "why": "There are 8 rods, so 8 tens. 14 would be only 1 ten and 4 ones.",
+  "say": [
+   "Count the rods in 10s.",
+   "Count on the cubes.",
+   "The number is 86."
+  ],
+  "answer": "The number is 86 (8 tens and 6 ones), not 14.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  }
 }

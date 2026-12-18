@@ -14,5 +14,21 @@
    "10 and 3 is 13."
   ],
   "answer": "7 + 6 = 13."
+ },
+ "pre-0": {
+  "goal": "We find: 24 = 20 + ?",
+  "steps": [
+   "The whole is 24. One part is 20.",
+   "20 is the tens part.",
+   "The other part is the ones digit.",
+   "So 24 = 20 + 4."
+  ],
+  "why": "24 is 2 tens and 4 ones. 20 + 4 = 24.",
+  "say": [
+   "The whole is 24.",
+   "One part is 20.",
+   "The other part is 4."
+  ],
+  "answer": "24 = 20 + 4."
  }
 }

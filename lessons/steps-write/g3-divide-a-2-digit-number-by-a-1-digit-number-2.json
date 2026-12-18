@@ -1,0 +1,34 @@
+{
+ "pre-1": {
+  "goal": "We find: 1 ten = ? ones.",
+  "steps": [
+   "Look at 1 ten rod.",
+   "Lay cubes along it, 1 at a time.",
+   "Count the cubes.",
+   "So 1 ten = 10 ones."
+  ],
+  "why": "10 ones fill 1 ten rod. We can exchange 10 ones for 1 ten.",
+  "say": [
+   "Count the cubes in 1 ten.",
+   "10 ones make 1 ten."
+  ],
+  "answer": "1 ten = 10 ones."
+ },
+ "pre-2": {
+  "goal": "We find: 73 = 60 + ?",
+  "steps": [
+   "73 = 70 + 3.",
+   "60 is 1 ten less than 70.",
+   "Exchange 1 ten for 10 ones.",
+   "Now the ones are 10 and 3.",
+   "So 73 = 70 + 3 = 60 + 13."
+  ],
+  "why": "1 ten became 10 ones. 60 + 13 = 73.",
+  "say": [
+   "Exchange 1 ten for 10 ones.",
+   "10 and 3 make 13.",
+   "73 = 60 + 13."
+  ],
+  "answer": "73 = 60 + 13."
+ }
+}

@@ -29,5 +29,21 @@
    "It is 65 dh."
   ],
   "answer": "The total is 65 dh."
+ },
+ "pre-2": {
+  "goal": "We find: 72 = 70 + ?",
+  "steps": [
+   "The whole is 72. One part is 70.",
+   "70 is the tens part.",
+   "The other part is the ones digit.",
+   "So 72 = 70 + 2."
+  ],
+  "why": "72 is 7 tens and 2 ones. 70 + 2 = 72.",
+  "say": [
+   "The whole is 72.",
+   "One part is 70.",
+   "The other part is 2."
+  ],
+  "answer": "72 = 70 + 2."
  }
 }

@@ -61,5 +61,300 @@
    "There are 10 counters."
   ],
   "answer": "There are 10 counters. The frame is full."
+ },
+ "pre-2": {
+  "goal": "We find: 1 ten = ? ones.",
+  "steps": [
+   "Look at 1 ten rod.",
+   "Lay cubes along it, 1 at a time.",
+   "Count the cubes.",
+   "So 1 ten = 10 ones."
+  ],
+  "why": "10 ones fill 1 ten rod. We can exchange 10 ones for 1 ten.",
+  "say": [
+   "Count the cubes in 1 ten.",
+   "10 ones make 1 ten."
+  ],
+  "answer": "1 ten = 10 ones."
+ },
+ "youdo-0": {
+  "goal": "We find: how many tens? What number?",
+  "steps": [
+   "Each rod is 1 ten. Count the rods.",
+   "Count in 10s, 1 rod at a time.",
+   "So there are 5 tens. This is equal to 50."
+  ],
+  "why": "Each rod is 10. 10, 20, 30, 40, 50: 5 tens is 50.",
+  "say": [
+   "A rod is 1 ten.",
+   "Count in 10s.",
+   "5 tens is 50."
+  ],
+  "answer": "There are 5 tens. This is equal to 50.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-1": {
+  "goal": "We find: how many tens? What number?",
+  "steps": [
+   "Each full frame is 1 ten. Count the frames.",
+   "Count in 10s, 1 frame at a time.",
+   "So there are 4 tens. This is equal to 40."
+  ],
+  "why": "Each frame is 10. 10, 20, 30, 40: 4 tens is 40.",
+  "say": [
+   "A full frame is 1 ten.",
+   "Count in 10s.",
+   "4 tens is 40."
+  ],
+  "answer": "There are 4 tens. This is equal to 40.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-2": {
+  "goal": "We find: how many tens? What number?",
+  "steps": [
+   "Each rod is 1 ten. Count the rods.",
+   "Count in 10s, 1 rod at a time.",
+   "So there are 6 tens. This is equal to 60."
+  ],
+  "why": "Each rod is 10. 6 tens is 60.",
+  "say": [
+   "A rod is 1 ten.",
+   "Count in 10s.",
+   "6 tens is 60."
+  ],
+  "answer": "There are 6 tens. This is equal to 60.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "exit-0": {
+  "goal": "We find: 7 full ten frames. How many tens? What number?",
+  "steps": [
+   "A full ten frame is 1 ten.",
+   "Count the 7 frames in 10s. Touch each one.",
+   "So there are 7 tens. This is equal to 70."
+  ],
+  "why": "Each frame is 10. 7 tens is 70.",
+  "say": [
+   "A full frame is 1 ten.",
+   "Count in 10s.",
+   "7 tens is 70."
+  ],
+  "answer": "There are 7 tens. This is equal to 70.",
+  "note": "Exit answer key is empty; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: how many straws?",
+  "steps": [
+   "Loose straws are hard to count.",
+   "Each bundle is 10 straws. Count the bundles.",
+   "Count the bundles in 10s.",
+   "So there are 4 groups of 10: 40 straws."
+  ],
+  "why": "4 groups of 10 is 4 tens: 40.",
+  "say": [
+   "Each bundle is 10.",
+   "Count in 10s.",
+   "4 groups of 10 is 40."
+  ],
+  "answer": "There are 4 groups of 10: 40 straws.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "ido-1": {
+  "goal": "We decide: is 73 a multiple of 10?",
+  "steps": [
+   "A multiple of 10 has no extra ones.",
+   "73 is 7 tens and 3 ones.",
+   "73 has 3 extra ones.",
+   "So circle No. 73 is 7 tens and 3 ones."
+  ],
+  "why": "Multiples of 10 end in 0. 73 ends in 3.",
+  "say": [
+   "Multiples of 10 have no ones.",
+   "73 has 3 ones.",
+   "Circle No."
+  ],
+  "answer": "No. 73 is 7 tens and 3 ones."
+ },
+ "wedo-0": {
+  "goal": "We find: how many straws in 6 groups of 10?",
+  "steps": [
+   "6 groups of 10.",
+   "Touch each bundle. Count in 10s.",
+   "Each bundle is 1 ten.",
+   "So there are 60 straws."
+  ],
+  "why": "6 groups of 10 is 6 tens: 60.",
+  "say": [
+   "Each bundle is 10.",
+   "Count in 10s.",
+   "6 tens is 60."
+  ],
+  "answer": "There are 60 straws."
+ },
+ "wedo-1": {
+  "goal": "We find: how many? ? tens and 5 is ?",
+  "steps": [
+   "Each full frame is 1 ten. Count the frames in 10s.",
+   "5 frames is 5 tens: 50.",
+   "Count on the 5 more from 50.",
+   "So 5 tens and 5 more is 55."
+  ],
+  "why": "5 tens is 50. 5 more ones make 55.",
+  "say": [
+   "Count the full frames in 10s.",
+   "Count on the rest.",
+   "5 tens and 5 is 55."
+  ],
+  "answer": "5 tens and 5 more is 55.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-2": {
+  "goal": "We find: 10 tens = ?",
+  "steps": [
+   "Count in 10s, 1 ten at a time.",
+   "10, 20, 30, 40, 50.",
+   "Keep going: 60, 70, 80, 90.",
+   "So 10 tens = 100."
+  ],
+  "why": "10 tens is 1 hundred: 100.",
+  "say": [
+   "Count in 10s.",
+   "10 tens.",
+   "10 tens is 100."
+  ],
+  "answer": "10 tens = 100."
+ },
+ "wedo-3": {
+  "goal": "We find: the missing numbers and tens in the table.",
+  "steps": [
+   "Each rod is 1 ten. Count the rods in each row in 10s.",
+   "Row 1: 6 tens. Count in 10s to find the number.",
+   "Row 2: 8 tens. Count in 10s to find the number.",
+   "Row 3: 90. Count the tens to 90.",
+   "So the table shows 60, 80 and 9 tens."
+  ],
+  "why": "The tens and the number match: 6 tens is 60, 8 tens is 80, 9 tens is 90.",
+  "say": [
+   "Each rod is 1 ten.",
+   "Count in 10s.",
+   "9 tens is 90."
+  ],
+  "answer": "The missing parts are 60, 80 and 9 tens.",
+  "note": "Card text shows only 'Complete the table'; the rows (6 rods, 8 rods, 90) are taken from the guide and key."
+ },
+ "youdo-3": {
+  "goal": "We find: how many apples?",
+  "steps": [
+   "Each tray has 10 apples.",
+   "Touch each tray. Count in 10s.",
+   "Each tray is 1 ten.",
+   "So there are 30 apples."
+  ],
+  "why": "3 trays of 10 is 3 tens: 30.",
+  "say": [
+   "Each tray is 10.",
+   "Count in 10s.",
+   "There are 30 apples."
+  ],
+  "answer": "There are 30 apples.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-4": {
+  "goal": "We decide: which are multiples of 10?",
+  "steps": [
+   "A multiple of 10 has 0 ones. It ends in 0.",
+   "40 ends in 0. 73 ends in 3.",
+   "90 ends in 0. 55 ends in 5.",
+   "100 ends in 0. 19 ends in 9.",
+   "So circle 40, 90 and 100."
+  ],
+  "why": "40 is 4 tens, 90 is 9 tens and 100 is 10 tens. The others have ones.",
+  "say": [
+   "Multiples of 10 end in 0.",
+   "No extra ones.",
+   "40, 90 and 100."
+  ],
+  "answer": "40, 90 and 100 are multiples of 10."
+ },
+ "youdo-5": {
+  "goal": "We find: 6 tens = ? and ? tens = 80.",
+  "steps": [
+   "6 tens: count in 10s, 6 tens.",
+   "That is 60.",
+   "80: count in 10s to 80. Count the tens you say.",
+   "So 6 tens = 60 and 8 tens = 80."
+  ],
+  "why": "Each ten is 10. The tens digit tells how many tens.",
+  "say": [
+   "Count in 10s.",
+   "6 tens is 60.",
+   "8 tens is 80."
+  ],
+  "answer": "6 tens = 60 and 8 tens = 80."
+ },
+ "youdo-6": {
+  "goal": "We find: how many candies?",
+  "steps": [
+   "Each bag has 10 candies.",
+   "Touch each bag. Count in 10s.",
+   "Each bag is 1 ten.",
+   "So there are 80 candies."
+  ],
+  "why": "8 bags of 10 is 8 tens: 80.",
+  "say": [
+   "Each bag is 10.",
+   "Count in 10s.",
+   "There are 80 candies."
+  ],
+  "answer": "There are 80 candies.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-7": {
+  "goal": "We decide: are there 9 straws?",
+  "steps": [
+   "Each bundle is 10 straws. Count the bundles in 10s to 80.",
+   "8 bundles is 8 tens.",
+   "Count on the 1 loose straw from 80.",
+   "So circle No. 8 tens and 1 one: 81 straws."
+  ],
+  "why": "Tiny counted each bundle as 1. Each bundle is 10.",
+  "say": [
+   "Each bundle is 10.",
+   "Count on the loose straw.",
+   "81 straws. Circle No."
+  ],
+  "answer": "No. 8 tens and 1 one: 81 straws.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-8": {
+  "goal": "We find: Rami's score.",
+  "steps": [
+   "Each dart scores 10.",
+   "Count the 9 darts in 10s.",
+   "9 darts is 9 tens.",
+   "So Rami scores 90."
+  ],
+  "why": "9 tens is 90.",
+  "say": [
+   "Each dart is 10.",
+   "Count 9 tens.",
+   "Rami scores 90."
+  ],
+  "answer": "Rami scores 90."
+ },
+ "exit-1": {
+  "goal": "We decide: is 1 ten equal to 10 ones?",
+  "steps": [
+   "Look at 1 ten rod.",
+   "Count the cubes in it.",
+   "There are 10 cubes in 1 ten.",
+   "So circle True. 1 ten = 10 ones."
+  ],
+  "why": "10 ones fill 1 ten. We can exchange 10 ones for 1 ten.",
+  "say": [
+   "Count the cubes in 1 ten.",
+   "10 ones make 1 ten.",
+   "Circle True."
+  ],
+  "answer": "True. 1 ten = 10 ones."
  }
 }

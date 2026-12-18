@@ -13,5 +13,20 @@
    "4 + 3 = 7."
   ],
   "answer": "4 + 3 = 7."
+ },
+ "warm-3": {
+  "goal": "We find: 1 ten and 4 ones = ?",
+  "steps": [
+   "1 ten is 10.",
+   "Count on 4 ones from 10.",
+   "So 1 ten is 10. 4 more ones: 14."
+  ],
+  "why": "1 ten is 10. 4 more ones make 14.",
+  "say": [
+   "Count the tens in 10s.",
+   "Then count on the ones.",
+   "1 ten and 4 ones is 14."
+  ],
+  "answer": "1 ten and 4 ones is 14."
  }
 }

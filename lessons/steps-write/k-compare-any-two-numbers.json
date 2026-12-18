@@ -59,5 +59,20 @@
    "There are 7 apples."
   ],
   "answer": "There are 7 apples."
+ },
+ "pre-1": {
+  "goal": "We find: 5 tens = ?",
+  "steps": [
+   "Each ten is 10.",
+   "Count the 5 tens in 10s. Touch each one.",
+   "So 5 tens is 50."
+  ],
+  "why": "Each ten is 10. 10, 20, 30, 40, 50: 5 tens is 50.",
+  "say": [
+   "Count in 10s.",
+   "Count 5 tens.",
+   "5 tens is 50."
+  ],
+  "answer": "5 tens is 50."
  }
 }

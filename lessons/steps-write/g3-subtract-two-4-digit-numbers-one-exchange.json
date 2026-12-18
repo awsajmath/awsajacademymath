@@ -14,5 +14,20 @@
    "It is QR 2 and 60 dh."
   ],
   "answer": "The total is QR 2 and 60 dh."
+ },
+ "pre-1": {
+  "goal": "We find: how many ones make 1 ten?",
+  "steps": [
+   "Look at 1 ten rod.",
+   "Lay cubes along it, 1 at a time.",
+   "Count the cubes.",
+   "So 1 ten = 10 ones."
+  ],
+  "why": "10 ones fill 1 ten rod. We can exchange 10 ones for 1 ten.",
+  "say": [
+   "Count the cubes in 1 ten.",
+   "10 ones make 1 ten."
+  ],
+  "answer": "1 ten = 10 ones."
  }
 }

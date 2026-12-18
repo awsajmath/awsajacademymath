@@ -389,5 +389,22 @@
    "Circle 60."
   ],
   "answer": "Circle 60."
+ },
+ "warm-1": {
+  "goal": "We find: how many tens and ones?",
+  "steps": [
+   "Each rod is 1 ten. Count the rods.",
+   "Each cube is 1 one. Count the cubes.",
+   "Count the tens in 10s, then count on the ones.",
+   "So there are 5 tens and 2 ones: 52."
+  ],
+  "why": "The rods are the tens. The cubes are the ones.",
+  "say": [
+   "Count the tens.",
+   "Then count the ones.",
+   "5 tens and 2 ones is 52."
+  ],
+  "answer": "There are 5 tens and 2 ones: 52.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  }
 }

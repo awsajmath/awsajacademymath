@@ -47,5 +47,20 @@
   ],
   "answer": "B has more water: 75 mL.",
   "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "warm-1": {
+  "goal": "We find: 5 tens and 2 ones = ?",
+  "steps": [
+   "Count the tens in 10s: 10, 20, 30, 40, 50.",
+   "Count on 2 ones from 50.",
+   "So 5 tens is 50. 2 more ones: 52."
+  ],
+  "why": "5 tens is 50. 2 more ones make 52.",
+  "say": [
+   "Count the tens in 10s.",
+   "Then count on the ones.",
+   "5 tens and 2 ones is 52."
+  ],
+  "answer": "5 tens and 2 ones is 52."
  }
 }

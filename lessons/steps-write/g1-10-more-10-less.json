@@ -354,5 +354,21 @@
    "The one that goes further is longer."
   ],
   "answer": "B is longer."
+ },
+ "pre-1": {
+  "goal": "We find: 56 = ? tens and ? ones.",
+  "steps": [
+   "Say 56.",
+   "The first digit tells the tens.",
+   "The last digit tells the ones.",
+   "So 56 = 5 tens and 6 ones."
+  ],
+  "why": "In 56, the 5 is in the tens place and the 6 is in the ones place.",
+  "say": [
+   "Say 56.",
+   "First digit: tens. Last digit: ones.",
+   "56 is 5 tens, 6 ones."
+  ],
+  "answer": "56 = 5 tens and 6 ones."
  }
 }

@@ -14,5 +14,21 @@
    "It is QR 1 and 85 dh."
   ],
   "answer": "The total is QR 1 and 85 dh."
+ },
+ "pre-0": {
+  "goal": "We find: 52 = 50 + ?",
+  "steps": [
+   "The whole is 52. One part is 50.",
+   "50 is the tens part.",
+   "The other part is the ones digit.",
+   "So 52 = 50 + 2."
+  ],
+  "why": "52 is 5 tens and 2 ones. 50 + 2 = 52.",
+  "say": [
+   "The whole is 52.",
+   "One part is 50.",
+   "The other part is 2."
+  ],
+  "answer": "52 = 50 + 2."
  }
 }

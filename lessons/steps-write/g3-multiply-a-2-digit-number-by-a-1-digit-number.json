@@ -14,5 +14,21 @@
    "It is QR 1 and 10 dh."
   ],
   "answer": "The total is QR 1 and 10 dh."
+ },
+ "pre-1": {
+  "goal": "We find: 34 = ? tens and ? ones.",
+  "steps": [
+   "Say 34.",
+   "The first digit tells the tens.",
+   "The last digit tells the ones.",
+   "So 34 = 3 tens and 4 ones."
+  ],
+  "why": "In 34, the 3 is in the tens place and the 4 is in the ones place.",
+  "say": [
+   "Say 34.",
+   "First digit: tens. Last digit: ones.",
+   "34 is 3 tens, 4 ones."
+  ],
+  "answer": "34 = 3 tens and 4 ones."
  }
 }

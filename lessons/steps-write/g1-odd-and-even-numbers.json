@@ -29,5 +29,20 @@
    "4 + 4 = 8."
   ],
   "answer": "4 + 4 = 8."
+ },
+ "pre-2": {
+  "goal": "We find: the ones digit in 47.",
+  "steps": [
+   "Say 47.",
+   "The last digit tells the ones.",
+   "So the ones digit is 7."
+  ],
+  "why": "47 is 4 tens and 7 ones. The 7 is in the ones place.",
+  "say": [
+   "Say 47.",
+   "The last digit tells the ones.",
+   "The ones digit is 7."
+  ],
+  "answer": "The ones digit is 7."
  }
 }

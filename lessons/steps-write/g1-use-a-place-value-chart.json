@@ -14,5 +14,355 @@
    "10 and 3 is 13."
   ],
   "answer": "8 + 5 = 13."
+ },
+ "warm-1": {
+  "goal": "We find: how many tens? How many ones?",
+  "steps": [
+   "Each rod is 1 ten. Count the rods.",
+   "Each cube is 1 one. Count the cubes.",
+   "So there are 3 tens and 4 ones."
+  ],
+  "why": "The rods are the tens. The cubes are the ones.",
+  "say": [
+   "Count the tens.",
+   "Then count the ones.",
+   "3 tens and 4 ones."
+  ],
+  "answer": "There are 3 tens and 4 ones.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "pre-0": {
+  "goal": "We find: 2 tens and 6 ones = ?",
+  "steps": [
+   "Count the tens in 10s: 10, 20.",
+   "Count on 6 ones from 20.",
+   "So 2 tens is 20. 6 more ones: 26."
+  ],
+  "why": "2 tens is 20. 6 more ones make 26.",
+  "say": [
+   "Count the tens in 10s.",
+   "Then count on the ones.",
+   "2 tens and 6 ones is 26."
+  ],
+  "answer": "2 tens and 6 ones is 26."
+ },
+ "ido-0": {
+  "goal": "We find: the tens, the ones and the number in the chart.",
+  "steps": [
+   "Count the rods under Tens. Each rod is 1 ten.",
+   "Count the cubes under Ones. Each cube is 1 one.",
+   "Write the tens digit, then the ones digit.",
+   "So there are 5 tens and 3 ones. The number is 53."
+  ],
+  "why": "The Tens column shows 5. The Ones column shows 3. 5 then 3 is 53.",
+  "say": [
+   "Count the tens.",
+   "Count the ones.",
+   "5 tens and 3 ones is 53."
+  ],
+  "answer": "There are 5 tens and 3 ones. The number is 53.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "ido-1": {
+  "goal": "We find: how to draw 25 in a place value chart.",
+  "steps": [
+   "Say 25. The first digit tells the tens.",
+   "The last digit tells the ones.",
+   "Draw a rod under Tens for each ten.",
+   "Draw a cube under Ones for each one.",
+   "Check: 10, 20, then count on the cubes.",
+   "So draw 2 rods in Tens and 5 cubes in Ones."
+  ],
+  "why": "25 is 2 tens and 5 ones.",
+  "say": [
+   "25 is 2 tens, 5 ones.",
+   "Rods under Tens.",
+   "Cubes under Ones."
+  ],
+  "answer": "Draw 2 rods in Tens and 5 cubes in Ones."
+ },
+ "ido-2": {
+  "goal": "We find: the digits in the chart and the number.",
+  "steps": [
+   "Count the rods under Tens. Write that digit under Tens.",
+   "Count the cubes under Ones. There are none.",
+   "No ones: write 0 under Ones.",
+   "So 4 is in Tens and 0 is in Ones. The number is 40."
+  ],
+  "why": "4 tens and 0 ones is 40. The 0 keeps the 4 in the tens place.",
+  "say": [
+   "Count the rods: tens.",
+   "No cubes: write 0.",
+   "The number is 40."
+  ],
+  "answer": "4 in Tens, 0 in Ones. The number is 40.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-0": {
+  "goal": "We find: the number with 3 tens and 8 ones.",
+  "steps": [
+   "The chart shows 3 tens and 8 ones.",
+   "Write the tens digit under Tens.",
+   "Write the ones digit under Ones.",
+   "So 3 tens and 8 ones. The number is 38."
+  ],
+  "why": "The Tens column shows 3. The Ones column shows 8. That is 38.",
+  "say": [
+   "3 tens, 8 ones.",
+   "Tens digit first.",
+   "The number is 38."
+  ],
+  "answer": "3 tens and 8 ones. The number is 38."
+ },
+ "wedo-1": {
+  "goal": "We find: the tens, the ones and the number in the chart.",
+  "steps": [
+   "Count the rods under Tens. Each rod is 1 ten.",
+   "Count the cubes under Ones. Each cube is 1 one.",
+   "Write the tens digit, then the ones digit.",
+   "So there are 3 tens and 2 ones. The number is 32."
+  ],
+  "why": "The Tens column shows 3. The Ones column shows 2. 3 then 2 is 32.",
+  "say": [
+   "Count the tens.",
+   "Count the ones.",
+   "3 tens and 2 ones is 32."
+  ],
+  "answer": "There are 3 tens and 2 ones. The number is 32.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-2": {
+  "goal": "We find: how to draw 47 in a place value chart.",
+  "steps": [
+   "Say 47. The first digit tells the tens.",
+   "The last digit tells the ones.",
+   "Draw a rod under Tens for each ten.",
+   "Draw a cube under Ones for each one.",
+   "So draw 4 rods in Tens and 7 cubes in Ones."
+  ],
+  "why": "47 is 4 tens and 7 ones.",
+  "say": [
+   "47 is 4 tens, 7 ones.",
+   "Rods under Tens.",
+   "Cubes under Ones."
+  ],
+  "answer": "Draw 4 rods in Tens and 7 cubes in Ones."
+ },
+ "wedo-3": {
+  "goal": "We decide: is Hamad correct to write 70 in the Tens column?",
+  "steps": [
+   "Count the rods: 7 rods. That is 7 tens.",
+   "In the chart, the Tens column takes one digit.",
+   "The 7 under Tens means 7 tens.",
+   "Count the cubes: 5 ones.",
+   "So circle No. Write 7 in Tens, not 70. The number is 75."
+  ],
+  "why": "A digit in the Tens column already means tens. Write one digit in each column.",
+  "say": [
+   "7 under Tens means 7 tens.",
+   "One digit in each column.",
+   "The number is 75."
+  ],
+  "answer": "No. Write 7 in Tens, not 70. The number is 75.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-0": {
+  "goal": "We find: the tens, the ones and the number in the chart.",
+  "steps": [
+   "Count the rods under Tens. Each rod is 1 ten.",
+   "Count the cubes under Ones. Each cube is 1 one.",
+   "Write the tens digit, then the ones digit.",
+   "So there are 6 tens and 2 ones. The number is 62."
+  ],
+  "why": "The Tens column shows 6. The Ones column shows 2. 6 then 2 is 62.",
+  "say": [
+   "Count the tens.",
+   "Count the ones.",
+   "6 tens and 2 ones is 62."
+  ],
+  "answer": "There are 6 tens and 2 ones. The number is 62.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-1": {
+  "goal": "We find: the tens, the ones and the number in the chart.",
+  "steps": [
+   "Count the rods under Tens. Each rod is 1 ten.",
+   "Count the cubes under Ones. Each cube is 1 one.",
+   "Write the tens digit, then the ones digit.",
+   "So there are 7 tens and 1 one. The number is 71."
+  ],
+  "why": "The Tens column shows 7. The Ones column shows 1. 7 then 1 is 71.",
+  "say": [
+   "Count the tens.",
+   "Count the ones.",
+   "7 tens and 1 one is 71."
+  ],
+  "answer": "There are 7 tens and 1 one. The number is 71.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide. Card fault: the key and teaching point say \"1 ones\" and \"1 cubes\"; the entry says \"1 one\"."
+ },
+ "youdo-2": {
+  "goal": "We find: the tens, the ones and the number in the chart.",
+  "steps": [
+   "Count the rods under Tens. Each rod is 1 ten.",
+   "Count the cubes under Ones. Each cube is 1 one.",
+   "Write the tens digit, then the ones digit.",
+   "So there are 2 tens and 9 ones. The number is 29."
+  ],
+  "why": "The Tens column shows 2. The Ones column shows 9. 2 then 9 is 29.",
+  "say": [
+   "Count the tens.",
+   "Count the ones.",
+   "2 tens and 9 ones is 29."
+  ],
+  "answer": "There are 2 tens and 9 ones. The number is 29.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "exit-0": {
+  "goal": "We find: the tens, the ones and the number in the chart.",
+  "steps": [
+   "Count the rods under Tens. Each rod is 1 ten.",
+   "Count the cubes under Ones. Each cube is 1 one.",
+   "Write the tens digit, then the ones digit.",
+   "So there are 4 tens and 7 ones. The number is 47."
+  ],
+  "why": "The Tens column shows 4. The Ones column shows 7. 4 then 7 is 47.",
+  "say": [
+   "Count the tens.",
+   "Count the ones.",
+   "4 tens and 7 ones is 47."
+  ],
+  "answer": "There are 4 tens and 7 ones. The number is 47.",
+  "note": "The numbers are only in the card's picture and the Exit key is empty; they are taken from the guide."
+ },
+ "youdo-3": {
+  "goal": "We find: the number the chart shows.",
+  "steps": [
+   "Read the digit under Tens.",
+   "Read the digit under Ones.",
+   "Write the tens digit, then the ones digit.",
+   "So the number is 26."
+  ],
+  "why": "2 tens and 6 ones is 26.",
+  "say": [
+   "Read Tens.",
+   "Read Ones.",
+   "The number is 26."
+  ],
+  "answer": "The number is 26.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-4": {
+  "goal": "We find: the tens, the ones and the number in the chart.",
+  "steps": [
+   "Look under Tens. There are no rods: 0 tens.",
+   "Count the cubes under Ones.",
+   "0 tens means the number is only ones.",
+   "So there are 0 tens and 9 ones. The number is 9."
+  ],
+  "why": "With no tens, the number is just the ones: 9.",
+  "say": [
+   "No rods: 0 tens.",
+   "Count the ones.",
+   "The number is 9."
+  ],
+  "answer": "There are 0 tens and 9 ones. The number is 9.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-5": {
+  "goal": "We find: how to draw 36 in a place value chart.",
+  "steps": [
+   "Say 36. The first digit tells the tens.",
+   "The last digit tells the ones.",
+   "Draw a rod under Tens for each ten.",
+   "Draw a cube under Ones for each one.",
+   "So draw 3 rods in Tens and 6 cubes in Ones."
+  ],
+  "why": "36 is 3 tens and 6 ones.",
+  "say": [
+   "36 is 3 tens, 6 ones.",
+   "Rods under Tens.",
+   "Cubes under Ones."
+  ],
+  "answer": "Draw 3 rods in Tens and 6 cubes in Ones."
+ },
+ "youdo-6": {
+  "goal": "We find: the digits for 9 tens and 4 ones.",
+  "steps": [
+   "The tens digit goes under Tens.",
+   "The ones digit goes under Ones.",
+   "Read the two digits, tens first.",
+   "So write 9 in Tens and 4 in Ones. The number is 94."
+  ],
+  "why": "9 tens is 90. 4 more ones make 94.",
+  "say": [
+   "Tens digit under Tens.",
+   "Ones digit under Ones.",
+   "The number is 94."
+  ],
+  "answer": "9 in Tens, 4 in Ones. The number is 94."
+ },
+ "youdo-7": {
+  "goal": "We decide: which number has 8 tens and 1 one?",
+  "steps": [
+   "The tens digit tells the tens. It must be 8.",
+   "The ones digit tells the ones. It must be 1.",
+   "18 has 1 ten. 80 has 0 ones.",
+   "So circle b) 81."
+  ],
+  "why": "81 is 8 tens and 1 one. The tens digit comes first.",
+  "say": [
+   "Tens digit 8.",
+   "Ones digit 1.",
+   "Circle 81."
+  ],
+  "answer": "Circle b) 81."
+ },
+ "youdo-8": {
+  "goal": "We decide: True or False for each one.",
+  "steps": [
+   "In 64, the 6 is the first digit: 6 tens. True.",
+   "In 40, the 0 is in the ones place: no ones. True.",
+   "3 tens and 5 ones: tens digit 3, ones digit 5. That is 35. False.",
+   "So True, True, False. 3 tens and 5 ones is 35."
+  ],
+  "why": "The tens digit comes first, then the ones digit.",
+  "say": [
+   "Tens digit first.",
+   "Then the ones digit.",
+   "True, True, False."
+  ],
+  "answer": "True, True, False. 3 tens and 5 ones is 35."
+ },
+ "youdo-9": {
+  "goal": "We decide: is 3 ones and 6 tens 63?",
+  "steps": [
+   "Write 6 under Tens.",
+   "Write 3 under Ones.",
+   "Read the digits, tens first.",
+   "So circle Yes. 6 tens and 3 ones is 63."
+  ],
+  "why": "The tens digit comes first, even when the ones are said first.",
+  "say": [
+   "6 under Tens.",
+   "3 under Ones.",
+   "The number is 63."
+  ],
+  "answer": "Yes. 6 tens and 3 ones is 63."
+ },
+ "exit-1": {
+  "goal": "We find: how to write 60 in the chart.",
+  "steps": [
+   "Say 60. The first digit tells the tens.",
+   "The last digit tells the ones.",
+   "There are no ones, so the Ones digit is 0.",
+   "So write 6 in Tens and 0 in Ones."
+  ],
+  "why": "60 is 6 tens and 0 ones.",
+  "say": [
+   "60 is 6 tens.",
+   "No ones: 0.",
+   "6 in Tens, 0 in Ones."
+  ],
+  "answer": "6 in Tens, 0 in Ones."
  }
 }

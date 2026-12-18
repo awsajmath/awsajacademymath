@@ -315,5 +315,20 @@
    "Circle False. There are 8."
   ],
   "answer": "False. There are 8 cars."
+ },
+ "warm-3": {
+  "goal": "We find: 2 tens and 3 ones = ?",
+  "steps": [
+   "Count the tens in 10s: 10, 20.",
+   "Count on 3 ones from 20.",
+   "So 2 tens is 20. 3 more ones: 23."
+  ],
+  "why": "2 tens is 20. 3 more ones make 23.",
+  "say": [
+   "Count the tens in 10s.",
+   "Then count on the ones.",
+   "2 tens and 3 ones is 23."
+  ],
+  "answer": "2 tens and 3 ones is 23."
  }
 }

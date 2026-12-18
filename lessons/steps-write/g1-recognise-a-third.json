@@ -355,5 +355,20 @@
    "70 − 30 = 40."
   ],
   "answer": "70 − 30 = 40."
+ },
+ "warm-1": {
+  "goal": "We find: 4 tens and 7 ones = ?",
+  "steps": [
+   "Count the tens in 10s: 10, 20, 30, 40.",
+   "Count on 7 ones from 40.",
+   "So 4 tens is 40. 7 more ones: 47."
+  ],
+  "why": "4 tens is 40. 7 more ones make 47.",
+  "say": [
+   "Count the tens in 10s.",
+   "Then count on the ones.",
+   "4 tens and 7 ones is 47."
+  ],
+  "answer": "4 tens and 7 ones is 47."
  }
 }

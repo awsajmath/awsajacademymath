@@ -337,5 +337,21 @@
    "There are 6 cars."
   ],
   "answer": "There are 6 cars."
+ },
+ "pre-1": {
+  "goal": "We find: how many tens are in 34?",
+  "steps": [
+   "Say 34.",
+   "The first digit tells the tens.",
+   "The last digit tells the ones.",
+   "So 34 has 3 tens. The 4 is 4 ones."
+  ],
+  "why": "34 is 3 tens and 4 ones. The 3 is in the tens place.",
+  "say": [
+   "Say 34.",
+   "The first digit tells the tens.",
+   "34 has 3 tens."
+  ],
+  "answer": "34 has 3 tens (3 tens and 4 ones)."
  }
 }

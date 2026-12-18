@@ -362,5 +362,22 @@
    "13 − 5 = 8."
   ],
   "answer": "13 − 5 = 8."
+ },
+ "warm-1": {
+  "goal": "We find: how many tens and ones?",
+  "steps": [
+   "Each rod is 1 ten. Count the rods.",
+   "Each cube is 1 one. Count the cubes.",
+   "Count the tens in 10s, then count on the ones.",
+   "So there are 4 tens and 3 ones: 43."
+  ],
+  "why": "The rods are the tens. The cubes are the ones.",
+  "say": [
+   "Count the tens.",
+   "Then count the ones.",
+   "4 tens and 3 ones is 43."
+  ],
+  "answer": "There are 4 tens and 3 ones: 43.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  }
 }

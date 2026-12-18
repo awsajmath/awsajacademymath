@@ -60,5 +60,21 @@
    "It is 26 dirhams."
   ],
   "answer": "The total is 26 dirhams."
+ },
+ "warm-1": {
+  "goal": "We find: the number the tens and ones show.",
+  "steps": [
+   "Count the tens in 10s: 10, 20, 30, 40, 50.",
+   "Count on 6 ones from 50.",
+   "So 5 tens is 50. 6 more ones: 56."
+  ],
+  "why": "5 tens is 50. 6 more ones make 56.",
+  "say": [
+   "Count the tens in 10s.",
+   "Then count on the ones.",
+   "5 tens and 6 ones is 56."
+  ],
+  "answer": "5 tens and 6 ones is 56.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  }
 }

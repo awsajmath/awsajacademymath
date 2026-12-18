@@ -291,5 +291,50 @@
    "10 + 4 = 14."
   ],
   "answer": "10 + 4 = 14."
+ },
+ "warm-3": {
+  "goal": "We find: a full ten frame and 3 = ?",
+  "steps": [
+   "The full frame is 10.",
+   "Count on 3 ones from 10.",
+   "So 10 and 3 more is 13."
+  ],
+  "why": "1 ten is 10. 3 more ones make 13.",
+  "say": [
+   "The full frame is 10.",
+   "Then count on the ones.",
+   "10 and 3 more is 13."
+  ],
+  "answer": "10 and 3 more is 13."
+ },
+ "pre-1": {
+  "goal": "We find: a full ten frame and 4 = ?",
+  "steps": [
+   "The full frame is 10.",
+   "Count on 4 ones from 10.",
+   "So 10 and 4 more is 14."
+  ],
+  "why": "1 ten is 10. 4 more ones make 14.",
+  "say": [
+   "The full frame is 10.",
+   "Then count on the ones.",
+   "10 and 4 more is 14."
+  ],
+  "answer": "10 and 4 more is 14."
+ },
+ "pre-2": {
+  "goal": "We find: 3 tens = ?",
+  "steps": [
+   "Each ten is 10.",
+   "Count the 3 tens in 10s. Touch each one.",
+   "So 3 tens is 30."
+  ],
+  "why": "Each ten is 10. 10, 20, 30: 3 tens is 30.",
+  "say": [
+   "Count in 10s.",
+   "10, 20, 30.",
+   "3 tens is 30."
+  ],
+  "answer": "3 tens is 30."
  }
 }

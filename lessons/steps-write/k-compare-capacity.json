@@ -293,5 +293,20 @@
   ],
   "answer": "False. B is shorter but holds 5 cups.",
   "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "warm-3": {
+  "goal": "We find: 1 full ten frame and 6 = ?",
+  "steps": [
+   "The full frame is 10.",
+   "Count on 6 ones from 10.",
+   "So 10 and 6 more is 16."
+  ],
+  "why": "1 ten is 10. 6 more ones make 16.",
+  "say": [
+   "The full frame is 10.",
+   "Then count on the ones.",
+   "10 and 6 more is 16."
+  ],
+  "answer": "10 and 6 more is 16."
  }
 }

@@ -30,5 +30,36 @@
    "16 − 9 = 7."
   ],
   "answer": "16 − 9 = 7."
+ },
+ "warm-1": {
+  "goal": "We find: 5 tens and 3 ones = ?",
+  "steps": [
+   "Count the tens in 10s: 10, 20, 30, 40, 50.",
+   "Count on 3 ones from 50.",
+   "So 5 tens is 50. 3 more ones: 53."
+  ],
+  "why": "5 tens is 50. 3 more ones make 53.",
+  "say": [
+   "Count the tens in 10s.",
+   "Then count on the ones.",
+   "5 tens and 3 ones is 53."
+  ],
+  "answer": "5 tens and 3 ones is 53."
+ },
+ "pre-0": {
+  "goal": "We find: 42 = ? tens and ? ones.",
+  "steps": [
+   "Say 42.",
+   "The first digit tells the tens.",
+   "The last digit tells the ones.",
+   "So 42 = 4 tens and 2 ones."
+  ],
+  "why": "In 42, the 4 is in the tens place and the 2 is in the ones place.",
+  "say": [
+   "Say 42.",
+   "First digit: tens. Last digit: ones.",
+   "42 is 4 tens, 2 ones."
+  ],
+  "answer": "42 = 4 tens and 2 ones."
  }
 }

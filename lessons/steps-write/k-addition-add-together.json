@@ -28,5 +28,21 @@
    "The longer pencil goes further."
   ],
   "answer": "The top pencil is longer."
+ },
+ "warm-3": {
+  "goal": "We find: the number the tens and ones show.",
+  "steps": [
+   "Count the tens in 10s: 10, 20, 30, 40.",
+   "Count on 2 ones from 40.",
+   "So 4 tens is 40. 2 more ones: 42."
+  ],
+  "why": "4 tens is 40. 2 more ones make 42.",
+  "say": [
+   "Count the tens in 10s.",
+   "Then count on the ones.",
+   "4 tens and 2 ones is 42."
+  ],
+  "answer": "4 tens and 2 ones is 42.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  }
 }

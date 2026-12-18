@@ -29,5 +29,22 @@
    "10 and 5 is 15."
   ],
   "answer": "8 + 7 = 15."
+ },
+ "warm-1": {
+  "goal": "We find: how many tens and ones?",
+  "steps": [
+   "Each rod is 1 ten. Count the rods.",
+   "Each cube is 1 one. Count the cubes.",
+   "Count the tens in 10s, then count on the ones.",
+   "So there are 3 tens and 6 ones: 36."
+  ],
+  "why": "The rods are the tens. The cubes are the ones.",
+  "say": [
+   "Count the tens.",
+   "Then count the ones.",
+   "3 tens and 6 ones is 36."
+  ],
+  "answer": "There are 3 tens and 6 ones: 36.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  }
 }

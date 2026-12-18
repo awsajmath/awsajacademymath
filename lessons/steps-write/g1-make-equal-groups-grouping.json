@@ -31,5 +31,20 @@
    "40 − 20 = 20."
   ],
   "answer": "40 − 20 = 20."
+ },
+ "warm-2": {
+  "goal": "We find: 3 tens and 6 ones = ?",
+  "steps": [
+   "Count the tens in 10s: 10, 20, 30.",
+   "Count on 6 ones from 30.",
+   "So 3 tens is 30. 6 more ones: 36."
+  ],
+  "why": "3 tens is 30. 6 more ones make 36.",
+  "say": [
+   "Count the tens in 10s.",
+   "Then count on the ones.",
+   "3 tens and 6 ones is 36."
+  ],
+  "answer": "3 tens and 6 ones is 36."
  }
 }

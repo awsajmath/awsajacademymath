@@ -13,5 +13,20 @@
    "It is 65 dirhams."
   ],
   "answer": "The total is 65 dirhams."
+ },
+ "warm-0": {
+  "goal": "We find: 4 tens and 6 ones = ?",
+  "steps": [
+   "Count the tens in 10s: 10, 20, 30, 40.",
+   "Count on 6 ones from 40.",
+   "So 4 tens is 40. 6 more ones: 46."
+  ],
+  "why": "4 tens is 40. 6 more ones make 46.",
+  "say": [
+   "Count the tens in 10s.",
+   "Then count on the ones.",
+   "4 tens and 6 ones is 46."
+  ],
+  "answer": "4 tens and 6 ones is 46."
  }
 }

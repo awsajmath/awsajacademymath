@@ -367,5 +367,20 @@
    "10 − 7 = 3."
   ],
   "answer": "10 − 7 = 3."
+ },
+ "warm-3": {
+  "goal": "We find: 3 tens and 5 ones = ?",
+  "steps": [
+   "Count the tens in 10s: 10, 20, 30.",
+   "Count on 5 ones from 30.",
+   "So 3 tens is 30. 5 more ones: 35."
+  ],
+  "why": "3 tens is 30. 5 more ones make 35.",
+  "say": [
+   "Count the tens in 10s.",
+   "Then count on the ones.",
+   "3 tens and 5 ones is 35."
+  ],
+  "answer": "3 tens and 5 ones is 35."
  }
 }

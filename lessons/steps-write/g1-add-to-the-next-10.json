@@ -29,5 +29,35 @@
    "60 + 30 = 90."
   ],
   "answer": "60 + 30 = 90."
+ },
+ "warm-1": {
+  "goal": "We find: 4 tens = ?",
+  "steps": [
+   "Each ten is 10.",
+   "Count the 4 tens in 10s. Touch each one.",
+   "So 4 tens is 40."
+  ],
+  "why": "Each ten is 10. 10, 20, 30, 40: 4 tens is 40.",
+  "say": [
+   "Count in 10s.",
+   "10, 20, 30, 40.",
+   "4 tens is 40."
+  ],
+  "answer": "4 tens is 40."
+ },
+ "pre-1": {
+  "goal": "We find: how many ones are in 57?",
+  "steps": [
+   "Say 57.",
+   "The last digit tells the ones.",
+   "So 57 has 7 ones."
+  ],
+  "why": "57 is 5 tens and 7 ones. The 7 is in the ones place.",
+  "say": [
+   "Say 57.",
+   "The last digit tells the ones.",
+   "57 has 7 ones."
+  ],
+  "answer": "57 has 7 ones."
  }
 }

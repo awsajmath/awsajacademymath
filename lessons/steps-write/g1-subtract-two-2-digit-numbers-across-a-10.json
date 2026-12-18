@@ -14,5 +14,20 @@
    "11 − 5 = 6."
   ],
   "answer": "11 − 5 = 6."
+ },
+ "pre-1": {
+  "goal": "We find: 1 ten = ? ones.",
+  "steps": [
+   "Look at 1 ten rod.",
+   "Lay cubes along it, 1 at a time.",
+   "Count the cubes.",
+   "So 1 ten = 10 ones."
+  ],
+  "why": "10 ones fill 1 ten rod. We can exchange 10 ones for 1 ten.",
+  "say": [
+   "Count the cubes in 1 ten.",
+   "10 ones make 1 ten."
+  ],
+  "answer": "1 ten = 10 ones."
  }
 }

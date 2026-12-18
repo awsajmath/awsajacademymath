@@ -27,5 +27,21 @@
    "1 m = 100 cm."
   ],
   "answer": "1 m is longer than 45 cm."
+ },
+ "pre-1": {
+  "goal": "We find: 93 = 90 + ?",
+  "steps": [
+   "The whole is 93. One part is 90.",
+   "90 is the tens part.",
+   "The other part is the ones digit.",
+   "So 93 = 90 + 3."
+  ],
+  "why": "93 is 9 tens and 3 ones. 90 + 3 = 93.",
+  "say": [
+   "The whole is 93.",
+   "One part is 90.",
+   "The other part is 3."
+  ],
+  "answer": "93 = 90 + 3."
  }
 }

@@ -46,5 +46,36 @@
    "The arrow points to 33."
   ],
   "answer": "The arrow points to 33."
+ },
+ "warm-3": {
+  "goal": "We find: 2 tens and 5 ones = ?",
+  "steps": [
+   "Count the tens in 10s: 10, 20.",
+   "Count on 5 ones from 20.",
+   "So 2 tens is 20. 5 more ones: 25."
+  ],
+  "why": "2 tens is 20. 5 more ones make 25.",
+  "say": [
+   "Count the tens in 10s.",
+   "Then count on the ones.",
+   "2 tens and 5 ones is 25."
+  ],
+  "answer": "2 tens and 5 ones is 25."
+ },
+ "pre-0": {
+  "goal": "We find: 45 = ? tens and ? ones.",
+  "steps": [
+   "Say 45.",
+   "The first digit tells the tens.",
+   "The last digit tells the ones.",
+   "So 45 = 4 tens and 5 ones."
+  ],
+  "why": "In 45, the 4 is in the tens place and the 5 is in the ones place.",
+  "say": [
+   "Say 45.",
+   "First digit: tens. Last digit: ones.",
+   "45 is 4 tens, 5 ones."
+  ],
+  "answer": "45 = 4 tens and 5 ones."
  }
 }

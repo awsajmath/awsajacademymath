@@ -43,5 +43,36 @@
    "Half of 14 is 7."
   ],
   "answer": "Half of 14 = 7."
+ },
+ "warm-1": {
+  "goal": "We find: the number the tens and ones show.",
+  "steps": [
+   "Count the tens in 10s: 10, 20, 30, 40.",
+   "Count on 3 ones from 40.",
+   "So 4 tens is 40. 3 more ones: 43."
+  ],
+  "why": "4 tens is 40. 3 more ones make 43.",
+  "say": [
+   "Count the tens in 10s.",
+   "Then count on the ones.",
+   "4 tens and 3 ones is 43."
+  ],
+  "answer": "4 tens and 3 ones is 43.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "warm-2": {
+  "goal": "We find: 1 ten and 7 ones = ?",
+  "steps": [
+   "1 ten is 10.",
+   "Count on 7 ones from 10.",
+   "So 1 ten is 10. 7 more ones: 17."
+  ],
+  "why": "1 ten is 10. 7 more ones make 17.",
+  "say": [
+   "Count the tens in 10s.",
+   "Then count on the ones.",
+   "1 ten and 7 ones is 17."
+  ],
+  "answer": "1 ten and 7 ones is 17."
  }
 }

@@ -14,5 +14,20 @@
    "10 and 3 is 13."
   ],
   "answer": "8 + 5 = 13."
+ },
+ "warm-2": {
+  "goal": "We find: 6 tens and 3 ones = ?",
+  "steps": [
+   "Count the tens in 10s: 10, 20, 30, 40, 50, 60.",
+   "Count on 3 ones from 60.",
+   "So 6 tens is 60. 3 more ones: 63."
+  ],
+  "why": "6 tens is 60. 3 more ones make 63.",
+  "say": [
+   "Count the tens in 10s.",
+   "Then count on the ones.",
+   "6 tens and 3 ones is 63."
+  ],
+  "answer": "6 tens and 3 ones is 63."
  }
 }

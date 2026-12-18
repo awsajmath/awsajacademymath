@@ -28,5 +28,20 @@
    "The shorter line stops first."
   ],
   "answer": "The top line is shorter."
+ },
+ "warm-3": {
+  "goal": "We find: 1 full ten frame and 9 more = ?",
+  "steps": [
+   "The full frame is 10.",
+   "Count on 9 ones from 10.",
+   "So 10 and 9 more is 19."
+  ],
+  "why": "1 ten is 10. 9 more ones make 19.",
+  "say": [
+   "The full frame is 10.",
+   "Then count on the ones.",
+   "10 and 9 more is 19."
+  ],
+  "answer": "10 and 9 more is 19."
  }
 }

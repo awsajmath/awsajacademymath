@@ -31,5 +31,21 @@
   ],
   "answer": "The money is 85 dirhams.",
   "note": "The coins are only in the picture; the key adds tens 20 + 10 + 20 + 20 and ones 5 + 5 + 5."
+ },
+ "pre-2": {
+  "goal": "We find: how many tens and ones?",
+  "steps": [
+   "Each rod is 1 ten. Count the rods.",
+   "Each cube is 1 one. Count the cubes.",
+   "So there are 2 tens and 3 ones."
+  ],
+  "why": "The rods are the tens. The cubes are the ones.",
+  "say": [
+   "Count the tens.",
+   "Then count the ones.",
+   "2 tens and 3 ones."
+  ],
+  "answer": "There are 2 tens and 3 ones.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  }
 }

@@ -46,5 +46,20 @@
    "15 − 7 = 8."
   ],
   "answer": "15 − 7 = 8."
+ },
+ "warm-2": {
+  "goal": "We find: 5 tens and 7 ones = ?",
+  "steps": [
+   "Count the tens in 10s: 10, 20, 30, 40, 50.",
+   "Count on 7 ones from 50.",
+   "So 5 tens is 50. 7 more ones: 57."
+  ],
+  "why": "5 tens is 50. 7 more ones make 57.",
+  "say": [
+   "Count the tens in 10s.",
+   "Then count on the ones.",
+   "5 tens and 7 ones is 57."
+  ],
+  "answer": "5 tens and 7 ones is 57."
  }
 }

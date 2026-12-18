@@ -29,5 +29,21 @@
    "There are 6 dots."
   ],
   "answer": "There are 6 dots."
+ },
+ "pre-1": {
+  "goal": "We find: the number on the ten frames.",
+  "steps": [
+   "The full frame is 10.",
+   "Count on 9 ones from 10.",
+   "So 10 and 9 more is 19."
+  ],
+  "why": "1 ten is 10. 9 more ones make 19.",
+  "say": [
+   "The full frame is 10.",
+   "Then count on the ones.",
+   "10 and 9 more is 19."
+  ],
+  "answer": "10 and 9 more is 19.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  }
 }

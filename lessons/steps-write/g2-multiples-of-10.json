@@ -132,5 +132,35 @@
    "330, 350 and 370."
   ],
   "answer": "The missing numbers are 330, 350 and 370."
+ },
+ "pre-0": {
+  "goal": "We find: 7 tens = ?",
+  "steps": [
+   "Each ten is 10.",
+   "Count the 7 tens in 10s. Touch each one.",
+   "So 7 tens is 70."
+  ],
+  "why": "Each ten is 10. 10, 20, 30, 40, 50, 60, 70: 7 tens is 70.",
+  "say": [
+   "Count in 10s.",
+   "Count 7 tens.",
+   "7 tens is 70."
+  ],
+  "answer": "7 tens is 70."
+ },
+ "pre-2": {
+  "goal": "We find: 1 ten = ? ones.",
+  "steps": [
+   "Look at 1 ten rod.",
+   "Lay cubes along it, 1 at a time.",
+   "Count the cubes.",
+   "So 1 ten = 10 ones."
+  ],
+  "why": "10 ones fill 1 ten rod. We can exchange 10 ones for 1 ten.",
+  "say": [
+   "Count the cubes in 1 ten.",
+   "10 ones make 1 ten."
+  ],
+  "answer": "1 ten = 10 ones."
  }
 }

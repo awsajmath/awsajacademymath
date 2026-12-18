@@ -286,5 +286,21 @@
    "It is true."
   ],
   "answer": "True: 1 ten becomes 1 one, 1 one becomes 1 tenth."
+ },
+ "pre-1": {
+  "goal": "We find: 37 = 30 + ?",
+  "steps": [
+   "The whole is 37. One part is 30.",
+   "30 is the tens part.",
+   "The other part is the ones digit.",
+   "So 37 = 30 + 7."
+  ],
+  "why": "37 is 3 tens and 7 ones. 30 + 7 = 37.",
+  "say": [
+   "The whole is 37.",
+   "One part is 30.",
+   "The other part is 7."
+  ],
+  "answer": "37 = 30 + 7."
  }
 }

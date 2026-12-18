@@ -358,5 +358,20 @@
    "60 − 20 = 40."
   ],
   "answer": "60 − 20 = 40."
+ },
+ "warm-1": {
+  "goal": "We find: 5 tens and 3 ones = ?",
+  "steps": [
+   "Count the tens in 10s: 10, 20, 30, 40, 50.",
+   "Count on 3 ones from 50.",
+   "So 5 tens is 50. 3 more ones: 53."
+  ],
+  "why": "5 tens is 50. 3 more ones make 53.",
+  "say": [
+   "Count the tens in 10s.",
+   "Then count on the ones.",
+   "5 tens and 3 ones is 53."
+  ],
+  "answer": "5 tens and 3 ones is 53."
  }
 }

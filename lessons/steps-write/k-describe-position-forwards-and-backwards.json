@@ -43,5 +43,20 @@
    "Longer goes further."
   ],
   "answer": "The top ribbon is longer."
+ },
+ "warm-2": {
+  "goal": "We find: 1 full ten and 3 ones = ?",
+  "steps": [
+   "The full frame is 10.",
+   "Count on 3 ones from 10.",
+   "So 10 and 3 more is 13."
+  ],
+  "why": "1 ten is 10. 3 more ones make 13.",
+  "say": [
+   "The full frame is 10.",
+   "Then count on the ones.",
+   "10 and 3 more is 13."
+  ],
+  "answer": "10 and 3 more is 13."
  }
 }

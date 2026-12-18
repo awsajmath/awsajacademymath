@@ -362,5 +362,20 @@
    "Draw the arrow."
   ],
   "answer": "Draw the arrow on the 4th mark after 55. 59 is between 50 and 60."
+ },
+ "warm-3": {
+  "goal": "We find: 1 ten and 7 ones = ?",
+  "steps": [
+   "1 ten is 10.",
+   "Count on 7 ones from 10.",
+   "So 1 ten is 10. 7 more ones: 17."
+  ],
+  "why": "1 ten is 10. 7 more ones make 17.",
+  "say": [
+   "Count the tens in 10s.",
+   "Then count on the ones.",
+   "1 ten and 7 ones is 17."
+  ],
+  "answer": "1 ten and 7 ones is 17."
  }
 }

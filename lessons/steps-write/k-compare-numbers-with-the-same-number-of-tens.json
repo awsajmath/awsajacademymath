@@ -43,5 +43,21 @@
    "There are 8 stars."
   ],
   "answer": "There are 8 stars."
+ },
+ "pre-0": {
+  "goal": "We find: the number the tens and ones show.",
+  "steps": [
+   "Count the tens in 10s: 10, 20, 30, 40, 50, 60.",
+   "Count on 8 ones from 60.",
+   "So 6 tens is 60. 8 more ones: 68."
+  ],
+  "why": "6 tens is 60. 8 more ones make 68.",
+  "say": [
+   "Count the tens in 10s.",
+   "Then count on the ones.",
+   "6 tens and 8 ones is 68."
+  ],
+  "answer": "6 tens and 8 ones is 68.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  }
 }

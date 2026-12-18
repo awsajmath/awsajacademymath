@@ -325,5 +325,35 @@
    "Half of 8 is 4."
   ],
   "answer": "Half of 8 is 4."
+ },
+ "warm-1": {
+  "goal": "We find: 6 tens and 2 ones = ?",
+  "steps": [
+   "Count the tens in 10s: 10, 20, 30, 40, 50, 60.",
+   "Count on 2 ones from 60.",
+   "So 6 tens is 60. 2 more ones: 62."
+  ],
+  "why": "6 tens is 60. 2 more ones make 62.",
+  "say": [
+   "Count the tens in 10s.",
+   "Then count on the ones.",
+   "6 tens and 2 ones is 62."
+  ],
+  "answer": "6 tens and 2 ones is 62."
+ },
+ "warm-2": {
+  "goal": "We find: 1 ten and 6 ones = ?",
+  "steps": [
+   "1 ten is 10.",
+   "Count on 6 ones from 10.",
+   "So 1 ten is 10. 6 more ones: 16."
+  ],
+  "why": "1 ten is 10. 6 more ones make 16.",
+  "say": [
+   "Count the tens in 10s.",
+   "Then count on the ones.",
+   "1 ten and 6 ones is 16."
+  ],
+  "answer": "1 ten and 6 ones is 16."
  }
 }

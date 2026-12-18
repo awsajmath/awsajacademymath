@@ -43,5 +43,21 @@
    "There are 8 counters."
   ],
   "answer": "There are 8 counters."
+ },
+ "warm-3": {
+  "goal": "We find: the number the tens and ones show.",
+  "steps": [
+   "Count the tens in 10s: 10, 20.",
+   "Count on 7 ones from 20.",
+   "So 2 tens is 20. 7 more ones: 27."
+  ],
+  "why": "2 tens is 20. 7 more ones make 27.",
+  "say": [
+   "Count the tens in 10s.",
+   "Then count on the ones.",
+   "2 tens and 7 ones is 27."
+  ],
+  "answer": "2 tens and 7 ones is 27.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  }
 }

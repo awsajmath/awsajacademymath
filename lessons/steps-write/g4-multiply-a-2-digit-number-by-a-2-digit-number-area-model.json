@@ -1,0 +1,18 @@
+{
+ "pre-2": {
+  "goal": "We find: 26 = 20 + ?",
+  "steps": [
+   "The whole is 26. One part is 20.",
+   "20 is the tens part.",
+   "The other part is the ones digit.",
+   "So 26 = 20 + 6."
+  ],
+  "why": "26 is 2 tens and 6 ones. 20 + 6 = 26.",
+  "say": [
+   "The whole is 26.",
+   "One part is 20.",
+   "The other part is 6."
+  ],
+  "answer": "26 = 20 + 6."
+ }
+}
