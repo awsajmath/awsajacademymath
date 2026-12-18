@@ -881,3 +881,156 @@ def shift_exp_params(text, answer, pic, P):
 
 ROUND5_PARAMS["fractions_dec_shift"] = shift_exp_params
 ROUND6_RULES.append({"type": "fractions_dec_shift", "grades": "G5", "note": "round 6: × or ÷ by a power of 10 with an exponent", "pattern": SHIFT_EXP_PATTERN})
+
+
+# ---------------------------------------------------------------- round 8 (r4, 18 Dec): missing parts, three-term sums, two-step stories
+# fractions_missing, fractions_three, fractions_story2 (fractions.js ROUND 8). The sums are in the picture (stacked numbers:
+# "3 1 4 + 8 = 3 7 8" is 3 1/4 + []/8 = 3 7/8), so these are PicRules; the stories are read from the words. Each reader
+# gives the lesson's own tier from its own numbers, the way the solvers (strands/fractions8_test.js) rank a problem.
+ROUND8_RULES = []
+_ADD8 = ["sp", "si", "rp", "th", "rm", "ma", "ws", "wr", "nm", "nw"]
+_SUB8 = ["sp", "si", "rp", "rn"]
+
+
+def _terms8(s):
+    """'3 1 4' -> (3, 1, 4); '2 3' -> (0, 2, 3); '10' -> (10, 0, 1); '' -> None"""
+    t = s.split()
+    if len(t) == 3:
+        return int(t[0]), int(t[1]), int(t[2])
+    if len(t) == 2:
+        return 0, int(t[0]), int(t[1])
+    if len(t) == 1:
+        return int(t[0]), 0, 1
+    return None
+
+
+MISS8_WORDS = r"^Find the missing (numerator|fraction|mixed number|number|value)\. \|\s*$"
+MISS8_PIC = r"^((?:\d+ ){0,2}\d+) ([+−]) (\d*) ?= ((?:\d+ ){0,2}\d+)$"
+COLORS8_WORDS = r"^Look at the colors\. Complete the sum\. \|\s*$"
+COLORS8_PIC = r"^(\d+) (\d+) = \d+(?: \+ \d+)+$"
+
+
+def missing_params(text, answer, pic, P):
+    pt = _pic_text(pic)
+    m = re.match(COLORS8_WORDS, text)
+    if m:
+        c = re.match(COLORS8_PIC, pt)
+        if not c:
+            return {}
+        n, d, k = int(c.group(1)), int(c.group(2)), pt.count("+") + 1
+        return {"form": "colors", "tier": 2 if k == 3 else 1 if d >= 7 else 0, "key": None}
+    m, s = re.match(MISS8_WORDS, text), re.match(MISS8_PIC, pt)
+    if not m or not s:
+        return {}
+    a, c, L = _terms8(s.group(1)), _terms8(s.group(4)), s.group(3)
+    sub = s.group(2) == "−"
+    if sub:
+        if not L:
+            tid = "rn"
+        else:
+            L = int(L)
+            tid = ("si" if a[1] > a[2] else "sp") if a[2] == L == c[2] and not a[0] else "rp"
+        return {"op": "−", "tier": _SUB8.index(tid), "key": None}
+    if not L:
+        tid = "nw" if c[2] == 1 else "nm"
+    elif m.group(1) == "mixed number":
+        tid = "ws" if a[2] == int(L) == c[2] else "wr"
+    else:
+        L = int(L)
+        if a[2] == L == c[2] and not a[0] and not c[0]:
+            tid = "si" if c[1] > c[2] else "sp"
+        elif a[0]:
+            tid = "ma"
+        elif a[2] == 10 and L == 100:
+            tid = "th"
+        elif c[0]:
+            tid = "rm"
+        else:
+            tid = "rp"
+    return {"tier": _ADD8.index(tid), "key": None}
+
+
+THREE8_WORDS = r"^Find the (?:answer|missing part)\. \|\s*$"
+THREE8_PIC = r"^((?:\d+ ){1,2}\d+) ([+−]) ((?:\d+ ){1,2}\d+) ([+−]) ((?:\d+ ){1,2}\d+) =$"
+
+
+def three_params(text, answer, pic, P):
+    s = re.match(THREE8_PIC, _pic_text(pic))
+    if not re.match(THREE8_WORDS, text) or not s:
+        return {}
+    ds = [_terms8(s.group(i))[2] for i in (1, 3, 5)]
+    ops = s.group(2) + s.group(4)
+    if ops == "++":
+        tier = 0 if len(set(ds)) == 1 else 1 if all(max(ds) % d == 0 for d in ds) else 2
+    else:
+        tier = 4 if ops == "−−" else 3
+    return {"tier": tier, "key": None}
+
+
+# fractions_decompose: "Complete. Use the bars." with the mixed number in the picture ("1 1 4 = 4 + 1 4": 1 1/4 = []/4 + 1/4)
+DECOMP8_WORDS = r"^Complete\. Use the bars\. \|\s*$"
+DECOMP8_PIC = r"^(\d+) (\d+) (\d+) = \3 \+ \2 \3$"
+
+
+def decompose_params(text, answer, pic, P):
+    if re.match(DECOMP8_WORDS, text) and re.match(DECOMP8_PIC, _pic_text(pic)):
+        return {"tier": 3, "key": None}
+    return {}
+
+
+# fractions_story2: (pattern on the words, params); the tier from the story's own numbers
+_D8 = r"(\d+(?:\.\d+)?)"
+STORY8 = [
+    (r"^%s has 10 \w+\. The 10 \w+ are 1 whole\.((?: %s gives \d+(?: \w+)? to %s\.)+) What fraction does %s have left\? \|" % (_NAME, _NAME, _NAME, _NAME), "G3", {"kind": "take", "num": "tenths"}),
+    (r"^%s has 1 m of string \(100 cm\)\.((?: %s cuts \d+ cm for %s\.)+) How much string is left\? \| cm m$" % (_NAME, _NAME, _NAME), "G3", {"kind": "take", "num": "cm"}),
+    (r"^A (?:bottle has %s L of juice|ribbon is %s m long)\. %s (?:drinks|cuts off) %s (?:L|m)\. Then (?:%s|she|he) (?:drinks|cuts off) %s (?:L|m)\. How (?:much juice is left|long is the ribbon now)\? \| (?:L|m)$" % (_D8, _D8, _NAME, _D8, _NAME, _D8), "G4", {"kind": "take", "num": "dec"}),
+    (r"^(?:%s has %s (?:m|kg) of (?:ribbon|flour)|A ribbon is %s m long)\. %s (?:uses|cuts off) %s (?:m|kg)\. Then %s (?:uses|cuts off) %s (?:m|kg)\. Find how much is left\. \|\s*$" % (_NAME, _FX, _FX, _NAME, r"(\d+ \d+/\d+|\d+/\d+|\d+)", _NAME, _FX), "G4", {"kind": "take", "num": "frac"}),
+    (r"^A tank is %s full\. %s uses %s of the tank\. Then (?:he|she|%s) adds %s of the tank\. Find how full it is now\. \|" % (_FX, _NAME, _FX, _NAME, _FX), "G5", {"kind": "take", "num": "frac", "tier": 4}),
+    (r"^%s buys a book for QR \d+\.\d\d and a pen for QR \d+\.\d\d\. (?:She|He|%s) pays with QR \d+\. 1\. Find the total cost\. 2\. Find (?:her|his) change\. \|" % (_NAME, _NAME), "G4 G5", {"kind": "change", "tier": 0}),
+    (r"^Comics cost QR \d+\.\d\d each\. %s buys \d+ comics\. %s pays with a QR \d+ note\. How much change does %s get\? \|" % (_NAME, _NAME, _NAME), "G5", {"kind": "change", "tier": 1}),
+    (r"^Ribbon costs QR \d+\.\d\d for 1 m\. %s buys \d\.\d m\. (?:She|He|%s) pays with QR \d+\. How much change does (?:she|he|%s) get\? \| Cost: QR Change: QR$" % (_NAME, _NAME, _NAME), "G5", {"kind": "change", "tier": 2}),
+    (r"^1\. Add (\d) kg and (\d) kg of rice\. 2\. Share it into 10 equal bags\. How much rice is in each bag\? \|\s*$", "G3", {"kind": "addsplit"}),
+    (r"^%s has \d+ dh\. %s has \d+ dh\. 1\. Find the total in dirhams\. 2\. Divide by 100 to write it in riyals \(100 dh = QR 1\)\. \|" % (_NAME, _NAME), "G3", {"kind": "addsplit", "tier": 2}),
+]
+
+
+def story2_params(text, answer, pic, P):
+    from fractions import Fraction
+    for pat, grades, base in STORY8:
+        m = re.match(pat, text)
+        if not m:
+            continue
+        Q = dict(base, key=None)
+        if "tier" in Q:
+            return Q
+        if Q["kind"] == "addsplit":
+            Q["tier"] = 0 if int(m.group(1)) + int(m.group(2)) < 10 else 1
+        elif Q["num"] == "tenths":
+            Q["tier"] = min(2, len(re.findall(r" gives \d+", text)) - 1)
+        elif Q["num"] == "cm":
+            Q["tier"] = min(2, len(re.findall(r" cuts \d+ cm", text)) - 1)
+        elif Q["num"] == "dec":
+            S = m.group(1) or m.group(2)
+            Q["tier"] = (_dp(S) - 1) if Fraction(S) < 1 else (_dp(S) + 1)
+        else:
+            fr = [x for x in m.groups() if x]
+            (w0, n0, d0), y1, y2 = _parts(fr[0]), fr[1], _parts(fr[2])
+            p1 = _parts(y1) if "/" in y1 else (int(y1), 0, 1)
+            Q["tier"] = 3 if y2[2] != d0 else 1 if p1[2] == 1 else 2 if p1[0] else 0
+        return Q
+    return {}
+
+
+ROUND5_PARAMS["fractions_missing"] = missing_params
+ROUND5_PARAMS["fractions_three"] = three_params
+ROUND5_PARAMS["fractions_story2"] = story2_params
+ROUND5_PARAMS["fractions_decompose"] = decompose_params
+NO_CHOICES.update({"fractions_missing", "fractions_three", "fractions_story2"})
+ROUND8_RULES += [
+    {"type": "fractions_missing", "grades": "G4 G5", "note": "round 8: the missing part of a fraction sum (in the picture)", "pattern": MISS8_WORDS, "pic": MISS8_PIC},
+    {"type": "fractions_missing", "grades": "G4 G5", "note": "round 8: look at the colors, complete the sum", "pattern": COLORS8_WORDS, "pic": COLORS8_PIC},
+    {"type": "fractions_three", "grades": "G4 G5", "note": "round 8: three fractions added and subtracted (in the picture)", "pattern": THREE8_WORDS, "pic": THREE8_PIC},
+    {"type": "fractions_decompose", "grades": "G4", "note": "round 8: decompose a mixed number with the bars (in the picture)", "pattern": DECOMP8_WORDS, "pic": DECOMP8_PIC},
+]
+for _pat, _g, _b in STORY8:
+    ROUND8_RULES.append({"type": "fractions_story2", "grades": _g, "note": "round 8: two-step story (" + _b["kind"] + ")", "pattern": _pat})

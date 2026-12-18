@@ -3524,6 +3524,372 @@
     { label: 'G5, a digit worth 10 times', params: { grade: 'G5', form: 'digpick', tier: 1, nch: 4 }, values: { form: 'digpick', dg: 4, src: '86.43', opts: ['54.66', '77.48', '68.54', '43.89'], rel: 'ten', tgt: 0, base: -1 }, src: 'G5 Compare digit values · You Do 3 (close)' }]);
   // ======================================================================== END ROUND 7
 
+  // ======================================================================== ROUND 8 (r4, 18 Dec): missing parts of fraction
+  // sums, three-term sums and two-step stories. Every tier is a step (simple), so Easier and Harder move one rung.
+  //   fractions_missing  a + [] = c or a − [] = c (params.op) with fractions. The tier says what is shown: the missing
+  //                      numerator (its denominator is in the frame), the missing mixed number (whole and numerator boxes), or
+  //                      the whole missing fraction (lowest terms, so there is one answer). params.form 'colors': a bar in 2 or
+  //                      3 colors, n/d = []/d + []/d ("Look at the colors. Complete the sum.").
+  //   fractions_three    three fractions added and subtracted (a + b + c, a − b + c, a − b − c); the answer in lowest terms.
+  //   fractions_story2   two-step stories (params.kind): take (two or three amounts used or given away), change (buy, pay, find
+  //                      the change), addsplit (put two amounts together, then share into 10 or 100 equal parts).
+  // Solvers: strands/fractions8_test.js (they read the frame, the picture's colors and the story only).
+  function fr8(o) { return M(o.w, o.n, o.d); }
+  function val8(o) { return q5(o.w * o.d + o.n, o.d); }
+  var T8 = {
+    '+': [{ id: 'sp' }, { id: 'si' }, { id: 'rp' }, { id: 'th' }, { id: 'rm' }, { id: 'ma' }, { id: 'ws' }, { id: 'wr' }, { id: 'nm' }, { id: 'nw' }],
+    '−': [{ id: 'sp' }, { id: 'si' }, { id: 'rp' }, { id: 'rn' }],
+    colors: [{ id: 'c2' }, { id: 'c2b' }, { id: 'c3' }]
+  };
+  Object.keys(T8).forEach(function (k) { T8[k].forEach(function (t) { t.simple = 1; }); });
+  function relDen8(r) { for (var i = 0; i < 50; i++) { var b = ri(r, 2, 6), m = ri(r, 2, 4); if (b * m <= 24) return [b, m]; } return [3, 4]; }
+  function coprimeIn8(r, lo, hi, d) { for (var i = 0; i < 60; i++) { var n = ri(r, lo, hi); if (gcd(n, d) === 1) return n; } return null; }
+  function pickMiss8(r, t, P) {
+    var sub = P.op === '−';
+    for (var tries = 0; tries < 4000; tries++) {
+      var id = t.id, a, x, c, d, an, xn, cn, bm, b, mlt, L, A, C;
+      if (id === 'c2' || id === 'c2b' || id === 'c3') {
+        var np = id === 'c3' ? 3 : 2;
+        d = id === 'c2' ? ri(r, 4, 6) : ri(r, 6, 10);
+        var N = ri(r, np + 1, d - 1), parts = [], left = N;
+        for (var i = 0; i < np - 1; i++) { var k = ri(r, 1, left - (np - 1 - i)); parts.push(k); left -= k; }
+        parts.push(left);
+        if (parts.some(function (k) { return k < 1; })) continue;
+        if (id === 'c2b' && d < 7) continue;
+        return { form: 'colors', d: d, N: N, parts: parts };
+      }
+      if (id === 'sp') {
+        d = ri(r, 3, 12);
+        if (!sub) { an = ri(r, 1, d - 2); xn = ri(r, 1, d - 1 - an); if (xn < 1 || gcd(an, d) !== 1) continue; a = { w: 0, n: an, d: d }; x = { w: 0, n: xn, d: d }; c = { w: 0, n: an + xn, d: d }; }
+        else { cn = ri(r, 1, d - 2); xn = ri(r, 1, d - 1 - cn); if (xn < 1) continue; a = { w: 0, n: cn + xn, d: d }; x = { w: 0, n: xn, d: d }; c = { w: 0, n: cn, d: d }; }
+      } else if (id === 'si') {
+        d = ri(r, 3, 10);
+        if (!sub) { an = ri(r, 2, d - 1); cn = ri(r, d + 1, 2 * d - 1); xn = cn - an; if (xn < 1 || xn === d || gcd(an, d) !== 1) continue; a = { w: 0, n: an, d: d }; x = { w: 0, n: xn, d: d }; c = { w: 0, n: cn, d: d }; }
+        else { an = ri(r, d + 1, 2 * d - 1); if (an - d + 1 > d - 1) continue; cn = ri(r, Math.max(1, an - d + 1), d - 1); xn = an - cn; if (xn < 1 || xn >= d) continue; a = { w: 0, n: an, d: d }; x = { w: 0, n: xn, d: d }; c = { w: 0, n: cn, d: d }; }
+      } else if (id === 'rp' || id === 'rn' || id === 'rm' || id === 'nm' || id === 'ma') {
+        bm = relDen8(r); b = bm[0]; mlt = bm[1]; L = b * mlt;
+        an = coprimeIn8(r, 1, b - 1, b); if (an == null) continue;
+        A = an * mlt;
+        if (sub) {
+          cn = coprimeIn8(r, 1, A - 1, L); if (cn == null || cn >= A) continue;
+          xn = A - cn; if (id === 'rn' && gcd(xn, L) !== 1) continue;
+          a = { w: 0, n: an, d: b }; x = { w: 0, n: xn, d: L }; c = { w: 0, n: cn, d: L };
+        } else if (id === 'rp' || id === 'ma') {
+          cn = coprimeIn8(r, A + 1, L - 1, L); if (cn == null || cn <= A) continue;
+          xn = cn - A; var W8 = id === 'ma' ? ri(r, 1, 5) : 0;
+          a = { w: W8, n: an, d: b }; x = { w: 0, n: xn, d: L }; c = { w: W8, n: cn, d: L };
+        } else {
+          var cr = coprimeIn8(r, 1, L - 1, L); if (cr == null) continue;
+          xn = L + cr - A; if (xn < 1 || xn >= L) continue;
+          if (id === 'nm' && gcd(xn, L) !== 1) continue;
+          a = { w: 0, n: an, d: b }; x = { w: 0, n: xn, d: L }; c = { w: 1, n: cr, d: L };
+        }
+      } else if (id === 'th') {
+        an = pick(r, [1, 3, 7]); cn = ri(r, 10 * an + 1, 99); if (cn % 10 === 0) continue;
+        a = { w: 0, n: an, d: 10 }; x = { w: 0, n: cn - 10 * an, d: 100 }; c = { w: 0, n: cn, d: 100 };
+      } else if (id === 'ws') {
+        d = ri(r, 3, 10); var W1 = ri(r, 1, 4), W2 = ri(r, 1, 5); an = ri(r, 1, d - 2); xn = ri(r, 1, d - 1 - an); if (xn < 1) continue;
+        if (W1 === W2 && an === xn) continue;
+        a = { w: W1, n: an, d: d }; x = { w: W2, n: xn, d: d }; c = { w: W1 + W2, n: an + xn, d: d };
+      } else if (id === 'wr') {
+        var DS = [2, 3, 4, 5, 6, 8, 10]; b = pick(r, DS); var e = pick(r, DS); if (b === e) continue;
+        L = lcm(b, e); if (L > 24 || L === b) continue;
+        an = coprimeIn8(r, 1, b - 1, b); cn = coprimeIn8(r, 1, e - 1, e); if (an == null || cn == null) continue;
+        A = an * L / b; C = cn * L / e; if (C <= A) continue;
+        var V1 = ri(r, 1, 4), V2 = ri(r, 1, 5);
+        a = { w: V1, n: an, d: b }; x = { w: V2, n: C - A, d: L }; c = { w: V1 + V2, n: cn, d: e };
+      } else if (id === 'nw') {
+        b = ri(r, 2, 8); an = coprimeIn8(r, 1, b - 1, b); if (an == null) continue;
+        var Wn = ri(r, 1, 6), Nn = Wn + ri(r, 2, 7);
+        a = { w: Wn, n: an, d: b }; x = { w: Nn - Wn - 1, n: b - an, d: b }; c = { w: Nn, n: 0, d: 1 };
+      }
+      if (!a) continue;
+      var lhs = sub ? qs5(val8(a), val8(x)) : qa5(val8(a), val8(x));
+      if (!qeq5(lhs, val8(c))) continue;
+      return { form: 'sum', op: sub ? '−' : '+', id: id, a: a, x: x, c: c };
+    }
+    throw new Error('fractions_missing');
+  }
+  var SHOW8 = { sp: 'num', si: 'num', rp: 'num', th: 'num', rm: 'num', ma: 'num', ws: 'whole', wr: 'whole', nm: 'none', rn: 'none', nw: 'none' };
+  var COL8 = [BLUE, ORNG, GREEN];
+  reg5('fractions_missing', {
+    label: 'Find the missing part of a fraction sum', grades: ['G4', 'G5'],
+    tiers: function (P) { return P.form === 'colors' ? T8.colors : P.op === '−' ? T8['−'] : T8['+']; },
+    defaultTier: function (P, list) { return P.form === 'colors' ? 1 : P.op === '−' ? 2 : 2; },
+    pick: function (r, t, P) { return pickMiss8(r, t, P); },
+    build: function (v, P) {
+      var s = [];
+      if (v.form === 'colors') {
+        var d = v.d, fills = [], at = 0, g = '';
+        v.parts.forEach(function (k, j) { for (var i = 0; i < k; i++) fills[at++] = COL8[j]; });
+        var cw = 480 / d;
+        for (var i = 0; i < d; i++) g += '<rect data-col="' + (fills[i] ? COL8.indexOf(fills[i]) : -1) + '" x="' + f2(4 + i * cw) + '" y="4" width="' + f2(cw) + '" height="140" fill="' + (fills[i] || '#fff') + '" stroke="' + INK + '" stroke-width="2"/>';
+        var pic = svgWrap(488, 148, '<g data-part="bar0">' + g + '</g>', 'fraction bar in colors');
+        var full = v.parts.map(function (k) { return F(k, d); }).join(' + ');
+        s.push({ text: 'Count the parts of each color.', change: v.parts.join(', '), say: 'Each color is one part of the sum.' });
+        s.push({ text: 'The denominator stays ' + d + '.', change: 'all in ' + denWord(d), say: 'We add ' + denWord(d) + '. Only the numerators change.' });
+        s.push({ text: 'Write the sum.', change: F(v.N, d) + ' = ' + full, say: 'The colors add to ' + F(v.N, d) + '.' });
+        return { prompt: 'Look at the colors. Complete the sum.', frame: F(v.N, d) + ' = ' + v.parts.map(function () { return '[]/' + d; }).join(' + '), picture: pic,
+          ans: v.parts.map(String), join: ', ', leak: 'joined', steps: s, mistake: 'Counted the white parts too.', meta: { format: 'number', answerText: full, form: 'colors' } };
+      }
+      var a = v.a, x = v.x, c = v.c, op = v.op, sub = op === '−', show = SHOW8[v.id], L = x.d, ax = fr8(a), cx = fr8(c), xs = fr8(x);
+      var xf = show === 'num' ? '[]/' + L : show === 'whole' ? '[] []/' + L : '[]';
+      var frame = ax + ' ' + op + ' ' + xf + ' = ' + cx;
+      var A = (a.w * a.d + a.n) * (L / a.d), Cn = c.d === 1 ? c.w * L : (c.w * c.d + c.n) * (L / c.d), X = x.w * L + x.n;
+      if (show === 'whole') {
+        var Af = a.n * L / a.d, Cf = c.n * L / c.d;
+        if (a.d !== L || c.d !== L) s.push({ text: 'Make the denominators the same.', change: F(a.n, a.d) + ' = ' + F(Af, L) + ', ' + F(c.n, c.d) + ' = ' + F(Cf, L), say: 'Use ' + denWord(L) + '.' });
+        s.push({ text: 'Find the missing wholes.', change: c.w + ' − ' + a.w + ' = ' + x.w, say: c.w + ' wholes take away ' + a.w + '.' });
+        s.push({ text: 'Find the missing numerator.', change: Cf + ' − ' + Af + ' = ' + x.n, say: Cf + ' ' + denWord(L) + ' take away ' + Af + '.' });
+        s.push({ text: 'Write the sum.', change: ax + ' + ' + xs + ' = ' + cx, say: 'The missing number is ' + xs + '.' });
+        return out({ prompt: 'Find the missing mixed number.', frame: frame, picture: '', steps: s, mistake: (c.w + a.w) + ' ' + x.n + '/' + L + ' = added the wholes.' },
+          { ans: [String(x.w), String(x.n)], join: ' ', leak: 'joined', format: 'number', text: xs }, { id: v.id });
+      }
+      if (show === 'none' && v.id === 'nw') {
+        s.push({ text: 'Make the next whole number.', change: ax + ' + ' + F(x.n, x.d) + ' = ' + (a.w + 1), say: F(x.n, x.d) + ' more makes ' + (a.w + 1) + '.' });
+        s.push({ text: 'Count on to ' + c.w + '.', change: c.w + ' − ' + (a.w + 1) + ' = ' + x.w, say: x.w + ' more wholes.' });
+        s.push({ text: 'Put the parts together.', change: x.w + ' + ' + F(x.n, x.d) + ' = ' + xs, say: 'The missing number is ' + xs + '.' });
+        return out({ prompt: 'Find the missing number.', frame: frame, picture: '', steps: s, mistake: (c.w - a.w) + ' ' + F(a.n, a.d) + ' = took away the whole numbers only.' }, ansMixed(x.w, x.n, x.d), { id: v.id });
+      }
+      if (a.d !== L || a.w) s.push({ text: a.w && a.d === L ? 'Change ' + ax + ' to ' + denWord(L) + '.' : 'Make the denominators the same.', change: ax + ' = ' + F(A, L), say: 'Use ' + denWord(L) + ' for every part.' });
+      if (c.w || c.d !== L) s.push({ text: 'Change ' + cx + ' to ' + denWord(L) + '.', change: cx + ' = ' + F(Cn, L), say: 'Write it as an improper fraction.' });
+      if (!s.length) s.push({ text: 'The denominators are the same.', change: 'all in ' + denWord(L), say: 'Only the numerators change.' });
+      s.push({ text: 'Find the missing numerator.', change: sub ? A + ' − ' + Cn + ' = ' + X : Cn + ' − ' + A + ' = ' + X, say: sub ? 'Take away the answer from the start.' : 'Take away the part you know from the total.' });
+      s.push({ text: 'Write the ' + (sub ? 'subtraction.' : 'sum.'), change: ax + ' ' + op + ' ' + F(X, L) + ' = ' + cx, say: 'Check: it makes ' + cx + '.' });
+      if (show === 'num') {
+        var wrong = sub ? (A + Cn) : (Cn + A), wtxt = sub ? 'added, not subtracted.' : 'added, not found the missing part.';
+        if (a.d !== L && !a.w) { wrong = sub ? Math.abs(a.n - Cn) : Cn - a.n; wtxt = 'did not change ' + F(a.n, a.d) + ' to ' + denWord(L) + '.'; }
+        if (wrong === X || wrong < 1) { wrong = sub ? A + Cn : Cn + A; wtxt = 'added, not found the missing part.'; }
+        return out({ prompt: 'Find the missing numerator.', frame: frame, picture: '', steps: s, mistake: wrong + ' = ' + wtxt },
+          { ans: [String(X)], format: 'number', text: F(X, L) }, { id: v.id });
+      }
+      var res = toMixed(X, L);
+      s[s.length - 1] = { text: 'Write the missing fraction.', change: ax + ' ' + op + ' ' + xs + ' = ' + cx, say: 'The missing number is ' + xs + '.' };
+      return out({ prompt: res.w ? 'Find the missing number.' : 'Find the missing fraction.', frame: frame, picture: '', steps: s,
+        mistake: (sub ? 'Added' : 'Subtracted') + ' the denominators too.' }, res.w ? ansMixed(res.w, res.n, res.d) : ansFrac(res.n, res.d), { id: v.id });
+    }
+  });
+
+  // ---- fractions_three: three fractions with + and −
+  var T8THREE = [{ k: 'same', ops: '++' }, { k: 'rel', ops: '++' }, { k: 'unit', ops: '++' }, { k: 'relmix', ops: '−+' }, { k: 'anymix', ops: '−−' }].map(function (t) { t.simple = 1; return t; });
+  function pickThree8(r, t) {
+    for (var tries = 0; tries < 4000; tries++) {
+      var fs = [], i, L;
+      if (t.k === 'same') { var d = ri(r, 5, 12); for (i = 0; i < 3; i++) fs.push({ w: 0, n: coprimeIn8(r, 1, d - 1, d) || 1, d: d }); }
+      else if (t.k === 'rel' || t.k === 'relmix') {
+        L = pick(r, [6, 8, 10, 12, 16, 18, 20, 24]); var dv = []; for (i = 2; i < L; i++) if (L % i === 0) dv.push(i);
+        var ds = [L, pick(r, dv), pick(r, dv)];
+        ds = shuffle(r, ds);
+        for (i = 0; i < 3; i++) { var n = coprimeIn8(r, 1, ds[i] - 1, ds[i]); if (n == null) break; fs.push({ w: 0, n: n, d: ds[i] }); }
+        if (fs.length < 3) continue;
+        if (t.k === 'relmix') fs[0].w = ri(r, 1, 3);
+      } else if (t.k === 'unit') {
+        var u = [2, 3, 4, 5, 6, 8, 10, 12], a = pick(r, u), b = pick(r, u), c = pick(r, u);
+        if (a === b || b === c || a === c || lcm(lcm(a, b), c) > 24 || lcm(lcm(a, b), c) === Math.max(a, b, c)) continue;
+        fs = [{ w: 0, n: 1, d: a }, { w: 0, n: 1, d: b }, { w: 0, n: 1, d: c }];
+      } else {
+        var D = [2, 3, 4, 5, 6, 8, 10, 12], ds2 = [pick(r, D), pick(r, D), pick(r, D)];
+        if (ds2[0] === ds2[1] && ds2[1] === ds2[2]) continue;
+        if (lcm(lcm(ds2[0], ds2[1]), ds2[2]) > 30) continue;
+        if (ds2[0] % ds2[1] === 0 && ds2[0] % ds2[2] === 0 || ds2[1] % ds2[0] === 0 && ds2[2] % ds2[0] === 0) continue; // not all related
+        for (i = 0; i < 3; i++) { var n2 = coprimeIn8(r, 1, ds2[i] - 1, ds2[i]); if (n2 == null) break; fs.push({ w: i === 0 ? ri(r, 3, 6) : ri(r, 0, 2), n: n2, d: ds2[i] }); }
+        if (fs.length < 3) continue;
+        if (!fs[1].w && !fs[2].w) continue;
+      }
+      var ops = t.k === 'relmix' && r() < 0.5 ? ['+', '−'] : t.ops.split(''), tot = val8(fs[0]), ok = true;
+      for (i = 1; i < 3; i++) { tot = ops[i - 1] === '+' ? qa5(tot, val8(fs[i])) : qs5(tot, val8(fs[i])); if (tot.n <= 0) ok = false; }
+      if (!ok) continue;
+      if (t.k === 'unit' || t.k === 'rel') { if (tot.n > 2 * tot.d) continue; }
+      return { fs: fs, ops: ops, k: t.k };
+    }
+    throw new Error('fractions_three');
+  }
+  reg5('fractions_three', {
+    label: 'Add and subtract three fractions', grades: ['G4', 'G5'], defaults: { G4: 1, G5: 1 },
+    tiers: function () { return T8THREE; },
+    pick: function (r, t) { return pickThree8(r, t); },
+    build: function (v) {
+      var fs = v.fs, ops = v.ops, L = fs.reduce(function (m, f) { return lcm(m, f.d); }, 1), s = [];
+      var expr = fr8(fs[0]) + ' ' + ops[0] + ' ' + fr8(fs[1]) + ' ' + ops[1] + ' ' + fr8(fs[2]);
+      var nums = fs.map(function (f) { return (f.w * f.d + f.n) * (L / f.d); });
+      var T = nums[0] + (ops[0] === '+' ? nums[1] : -nums[1]) + (ops[1] === '+' ? nums[2] : -nums[2]);
+      var R = q5(T, L), w = Math.floor(R.n / R.d), n = R.n % R.d;
+      var a = n === 0 ? ansNum(String(w)) : w ? ansMixed(w, n, R.d) : ansFrac(n, R.d);
+      var lt8 = nums.map(function (k) { return F(k, L); });
+      if (fs.some(function (f) { return f.d !== L || f.w; })) s.push({ text: 'Make the denominators the same.', change: 'all in ' + denWord(L) + ' (' + L + ')', say: 'Find a common denominator: ' + L + '.' });
+      s.push({ text: 'Write each fraction in ' + denWord(L) + '.', change: lt8[0] + ' ' + ops[0] + ' ' + lt8[1] + ' ' + ops[1] + ' ' + lt8[2], say: 'Change mixed numbers to improper fractions.' });
+      s.push({ text: 'Work from left to right.', change: F(T, L), say: 'Add or subtract the numerators in order.' });
+      if (R.d !== L || T >= L) s.push({ text: 'Simplify.', change: F(T, L) + ' = ' + a.text, say: 'Write it in its simplest form.' });
+      s.push({ text: 'Write the answer.', change: expr + ' = ' + a.text, say: 'The answer is ' + a.text + '.' });
+      return out({ prompt: 'Find the answer. Write it in its simplest form.', frame: expr + ' = []', picture: '', steps: s.slice(-6),
+        mistake: ops[0] === '+' && ops[1] === '+' ? 'Added the denominators too.' : 'Subtracted in the wrong order.' }, a, { k: v.k });
+    }
+  });
+
+  // ---- fractions_story2: two-step stories
+  var T8S = {
+    tenths: [{ n: 1 }, { n: 2 }, { n: 3 }],
+    cm: [{ n: 1 }, { n: 2 }, { n: 3 }],
+    dec: [{ c: 'w1' }, { c: 'w2' }, { c: 'x1' }, { c: 'x2' }],
+    frac: [{ c: 'f0' }, { c: 'f1' }, { c: 'f2' }, { c: 'f3' }, { c: 'f4' }],
+    change: [{ c: 'two' }, { c: 'each' }, { c: 'per' }],
+    addsplit: [{ c: 's0' }, { c: 's1' }, { c: 's2' }]
+  };
+  Object.keys(T8S).forEach(function (k) { T8S[k].forEach(function (t) { t.simple = 1; }); });
+  function s8key(P) { return P.kind === 'take' ? (T8S[P.num] ? P.num : 'frac') : T8S[P.kind] ? P.kind : 'change'; }
+  var DEF8 = { tenths: 1, cm: 1, dec: 1, frac: 2, change: 1, addsplit: 1 };
+  var OBJ8 = ['straws', 'pencils', 'stickers', 'dates', 'cards', 'shells'];
+  function names8(r, k) { var out = []; while (out.length < k) { var n = pick(r, K.NAMES); if (out.indexOf(n) < 0) out.push(n); } return out; }
+  function pickStory8(r, t, P) {
+    var key = s8key(P), i;
+    for (var tries = 0; tries < 4000; tries++) {
+      var v = { key: key, ctx: ri(r, 1, 1e9) };
+      if (key === 'tenths' || key === 'cm') {
+        var tot = key === 'tenths' ? 10 : 100, takes = [], left = tot;
+        for (i = 0; i < t.n; i++) { var k = key === 'tenths' ? ri(r, 1, 4) : ri(r, 11, 39); takes.push(k); left -= k; }
+        if (left < 1 || (key === 'cm' && left % 10 === 0)) continue;
+        v.takes = takes; v.left = left; return v;
+      }
+      if (key === 'dec') {
+        var dp = t.c === 'w1' || t.c === 'x1' ? 1 : 2, S, ys = [];
+        if (t.c === 'w1') S = ri(r, 6, 9);
+        else if (t.c === 'w2') S = ri(r, 51, 99);
+        else if (t.c === 'x1') S = ri(r, 11, 19);
+        else S = ri(r, 101, 199);
+        var y1 = dp === 2 ? ri(r, 1, 9) * 10 : ri(r, 1, t.c === 'x1' ? 9 : 5), y2 = dp === 2 ? ri(r, 11, t.c === 'x2' ? 79 : 49) : ri(r, 1, t.c === 'x1' ? 9 : 5);
+        if (dp === 2 && (S % 10 === 0 || y2 % 10 === 0)) continue;
+        var L8 = S - y1 - y2; if (L8 < 1) continue;
+        if ((t.c === 'x1' || t.c === 'x2') && (L8 >= (dp === 2 ? 100 : 10) || S - y1 < (dp === 2 ? 100 : 10))) continue;   // across 1: from more than 1 to less than 1
+        if ((t.c === 'w2' || t.c === 'x2') && L8 % 10 === 0 && r() < 0.7) continue;
+        v.dp = dp; v.S = S; v.ys = [y1, y2]; v.left = L8; v.bottle = r() < 0.5; return v;
+      }
+      if (key === 'frac') {
+        var c = t.c, d, st, y = [];
+        if (c === 'f0') { d = ri(r, 5, 12); var n0 = ri(r, 4, d - 1); y = [{ w: 0, n: ri(r, 1, n0 - 2), d: d }]; y.push({ w: 0, n: ri(r, 1, n0 - y[0].n - 1), d: d }); st = { w: 0, n: n0, d: d }; }
+        else if (c === 'f1') { d = ri(r, 4, 10); var nn = ri(r, 2, d - 1); st = { w: ri(r, 3, 6), n: nn, d: d }; y = [{ w: ri(r, 1, 2), n: 0, d: 1 }, { w: 0, n: ri(r, 1, nn - 1), d: d }]; }
+        else if (c === 'f2') { d = ri(r, 3, 8); st = { w: ri(r, 5, 8), n: ri(r, 1, d - 2), d: d }; y = [{ w: ri(r, 1, 2), n: ri(r, st.n + 1, d - 1), d: d }, { w: 1, n: ri(r, 1, d - 1), d: d }]; }
+        else if (c === 'f3') { var bm = relDen8(r); d = bm[0] * bm[1]; st = { w: ri(r, 3, 5), n: coprimeIn8(r, 1, d - 1, d) || 1, d: d }; if (st.n >= d - 1) continue; var nb = coprimeIn8(r, 1, bm[0] - 1, bm[0]); if (nb == null) continue; y = [{ w: 0, n: ri(r, st.n + 1, d - 1), d: d }, { w: 0, n: nb, d: bm[0] }]; if (gcd(y[0].n, d) !== 1) continue; }
+        else { var D8 = [2, 3, 4, 5, 6, 8, 10, 12], a8 = pick(r, D8), b8 = pick(r, D8), c8 = pick(r, D8); if (a8 === b8 || b8 === c8 || lcm(lcm(a8, b8), c8) > 24) continue;
+          st = { w: 0, n: coprimeIn8(r, 1, a8 - 1, a8) || 1, d: a8 }; y = [{ w: 0, n: coprimeIn8(r, 1, b8 - 1, b8) || 1, d: b8 }, { w: 0, n: coprimeIn8(r, 1, c8 - 1, c8) || 1, d: c8 }]; }
+        if (y.some(function (q) { return q.w * q.d + q.n < 1; })) continue;
+        if (c !== 'f4' && c !== 'f3' && [st].concat(y).some(function (q) { return q.n > 0 && gcd(q.n, q.d) !== 1; })) continue;
+        var r1 = qs5(val8(st), val8(y[0])), r2 = c === 'f4' ? qa5(r1, val8(y[1])) : qs5(r1, val8(y[1]));
+        if (r1.n <= 0 || r2.n <= 0) continue;
+        if (c === 'f4' && r2.n >= r2.d) continue;
+        if (c !== 'f4' && c !== 'f3' && r2.d !== 1 && r2.d !== d) continue;      // same denominators: the answer is in lowest terms as it is
+        if (c === 'f2' && y[1].n === 0) continue;
+        v.st = st; v.y = y; v.r1 = r1; v.R = r2; v.c = c; return v;
+      }
+      if (key === 'change') {
+        var notes = [5, 10, 20, 50, 100], cost, items;
+        if (t.c === 'two') { var p1 = ri(r, 150, 1499), p2 = ri(r, 150, 999); if (p1 % 100 === 0 || p2 % 10 === 0) continue; cost = p1 + p2; items = [p1, p2]; }
+        else if (t.c === 'each') { var pe = ri(r, 105, 499), ne = ri(r, 3, 6); if (pe % 10 === 0) continue; cost = pe * ne; items = [pe, ne]; }
+        else { var pp = ri(r, 12, 48) * 10, ln = pick(r, [15, 25, 5, 35]); cost = pp * ln / 10; if (cost !== Math.round(cost) || pp % 100 === 0) continue; items = [pp, ln]; }
+        var note = notes.filter(function (q) { return q * 100 > cost; })[0]; if (!note || note * 100 - cost < 20 || note * 100 === 2 * cost) continue;
+        v.c = t.c; v.items = items; v.cost = cost; v.note = note; return v;
+      }
+      // addsplit
+      var a = t.c === 's0' ? ri(r, 1, 6) : t.c === 's1' ? ri(r, 11, 49) : ri(r, 11, 49), b = t.c === 's0' ? ri(r, 1, 9 - a) : ri(r, 11, 49);
+      if (t.c === 's0' && a + b > 9) continue;
+      if (t.c !== 's0' && (a + b) % 10 === 0) continue;
+      if (a === b) continue;
+      v.c = t.c; v.a = a; v.b = b; return v;
+    }
+    throw new Error('fractions_story2');
+  }
+  function d8(u, dp) { return dstr(u, dp); }
+  function qr8(u) { return dstr(u, 2); }
+  reg5('fractions_story2', {
+    label: 'Two-step fraction and decimal word problems', grades: ['G3', 'G4', 'G5'],
+    tiers: function (P) { return T8S[s8key(P)]; },
+    defaultTier: function (P, list) { return Math.min(DEF8[s8key(P)] || 1, list.length - 1); },
+    pick: function (r, t, P) { return pickStory8(r, t, P); },
+    build: function (v, P) {
+      var r = mulberry(v.ctx || 7), nm = names8(r, 4), A = nm[0], s = [], key = v.key, i;
+      if (key === 'tenths') {
+        var ob = pick(r, OBJ8), st = A + ' has 10 ' + ob + '. The 10 ' + ob + ' are 1 whole.';
+        v.takes.forEach(function (k, j) { st += ' ' + A + ' gives ' + k + ' ' + (k === 1 ? ob.replace(/s$/, '') : ob) + ' to ' + nm[1 + j] + '.'; });
+        var used = v.takes.reduce(function (p, q) { return p + q; }, 0);
+        s.push({ text: 'Find how many ' + ob + ' ' + A + ' gives away.', change: v.takes.join(' + ') + ' = ' + used, say: 'Add the ' + ob + ' that go.' });
+        s.push({ text: 'Find how many are left.', change: '10 − ' + used + ' = ' + v.left, say: v.left + ' of the 10 are left.' });
+        s.push({ text: 'Write it as tenths.', change: F(v.left, 10), say: 'Each ' + ob.replace(/s$/, '') + ' is 1 tenth.' });
+        return out({ story: st, prompt: 'What fraction of the ' + ob + ' does ' + A + ' have left?', frame: '[] of the ' + ob, picture: '', steps: s, mistake: F(used, 10) + ' = wrote the part given away.' },
+          ansFrac(v.left, 10), { key: key });
+      }
+      if (key === 'cm') {
+        var st2 = A + ' has 1 m of string (100 cm).';
+        v.takes.forEach(function (k, j) { st2 += ' ' + A + ' cuts ' + k + ' cm for ' + nm[1 + j] + '.'; });
+        var u2 = v.takes.reduce(function (p, q) { return p + q; }, 0), m2 = trim0(dstr(v.left, 2));
+        s.push({ text: 'Add the pieces ' + A + ' cuts.', change: v.takes.join(' + ') + ' = ' + u2 + ' cm', say: 'Find how much string goes.' });
+        s.push({ text: 'Take it away from 100 cm.', change: '100 − ' + u2 + ' = ' + v.left + ' cm', say: v.left + ' cm is left.' });
+        s.push({ text: '100 cm is 1 m. Write it in meters.', change: v.left + ' cm = ' + m2 + ' m', say: v.left + ' hundredths of a meter.' });
+        return { story: st2, prompt: 'How much string is left? Write it in cm and in m.', frame: '[] cm = [] m', picture: '', ans: [String(v.left), m2], join: ', ', leak: 'joined',
+          steps: s, mistake: (100 - v.left) + ' cm = wrote the string that is cut.', meta: { format: 'number', answerText: v.left + ' cm = ' + m2 + ' m', key: key } };
+      }
+      if (key === 'dec') {
+        var dS = v.dp, Ss = d8(v.S, dS), y1 = trim0(d8(v.ys[0], dS)), y2 = trim0(d8(v.ys[1], dS)), lf = trim0(d8(v.left, dS)), mid = trim0(d8(v.S - v.ys[0], dS));
+        var st3 = v.bottle ? 'A bottle has ' + Ss + ' L of juice. ' + A + ' drinks ' + y1 + ' L. Then ' + nm[1] + ' drinks ' + y2 + ' L.' : 'A ribbon is ' + Ss + ' m long. ' + A + ' cuts off ' + y1 + ' m. Then ' + A + ' cuts off ' + y2 + ' m.';
+        var u3 = v.bottle ? 'L' : 'm';
+        s.push({ text: 'Take away the first amount.', change: Ss + ' − ' + y1 + ' = ' + mid, say: 'Line up the decimal points.' });
+        s.push({ text: 'Take away the second amount.', change: mid + ' − ' + y2 + ' = ' + lf, say: 'Exchange if you need to.' });
+        s.push({ text: 'Write the answer with the unit.', change: lf + ' ' + u3, say: 'That is what is left.' });
+        return out({ story: st3, prompt: v.bottle ? 'How much juice is left?' : 'How long is the ribbon now?', frame: '[] ' + u3, picture: '', steps: s,
+          mistake: trim0(d8(v.ys[0] + v.ys[1], dS)) + ' ' + u3 + ' = found the part used, not the part left.' }, ansNum(lf), { key: key });
+      }
+      if (key === 'frac') {
+        var y = v.y, X = fr8(v.st), Y1 = v.y[0].n === 0 ? String(v.y[0].w) : fr8(y[0]), Y2 = fr8(y[1]), mids = mixOf5(v.r1), Rr = mixOf5(v.R), st4, q4, fr4;
+        var a4 = ansQ6(v.R);
+        if (v.c === 'f4') {
+          st4 = 'A tank is ' + X + ' full of water. ' + A + ' uses ' + Y1 + ' of the tank. Then ' + A + ' adds ' + Y2 + ' of the tank.';
+          q4 = 'How full is the tank now?'; fr4 = '[] full';
+          s.push({ text: 'Take away what ' + A + ' uses.', change: X + ' − ' + Y1 + ' = ' + mids, say: 'Make the denominators the same first.' });
+          s.push({ text: 'Add what ' + A + ' puts in.', change: mids + ' + ' + Y2 + ' = ' + Rr, say: 'Use a common denominator again.' });
+        } else {
+          var tp = pick(r, [['A bag has {x} kg of flour. {A} uses {y} kg. Then {A} uses {z} kg.', 'How much flour is left?', '[] kg'],
+            ['{A} has {x} m of ribbon. {A} uses {y} m. Then {A} uses {z} m.', 'How much ribbon is left?', '[] m'],
+            ['A ribbon is {x} m long. {A} cuts off {y} m. Then {A} cuts off {z} m.', 'How much ribbon is left?', '[] m']]);
+          st4 = tp[0].replace('{x}', X).replace('{y}', Y1).replace('{z}', Y2).replace(/\{A\}/g, A); q4 = tp[1]; fr4 = tp[2];
+          s.push({ text: 'Take away the first amount.', change: X + ' − ' + Y1 + ' = ' + mids, say: 'Break a whole if you need to.' });
+          s.push({ text: 'Take away the second amount.', change: mids + ' − ' + Y2 + ' = ' + Rr, say: y[1].d !== v.st.d ? 'Make the denominators the same.' : 'Break a whole if you need to.' });
+        }
+        s.push({ text: 'Write the answer.', change: Rr + ' ' + fr4.replace('[] ', ''), say: 'The answer is ' + Rr + '.' });
+        return out({ story: st4, prompt: q4, frame: fr4, picture: '', steps: s, mistake: v.c === 'f4' ? 'Subtracted both amounts.' : 'Took away only one amount.' }, a4, { key: key });
+      }
+      if (key === 'change') {
+        var cost = qr8(v.cost), chg = qr8(v.note * 100 - v.cost), st5;
+        if (v.c === 'two') {
+          st5 = A + ' buys a book for QR ' + qr8(v.items[0]) + ' and a pen for QR ' + qr8(v.items[1]) + '. ' + A + ' pays with QR ' + v.note + '.';
+          s.push({ text: 'Add the two prices.', change: qr8(v.items[0]) + ' + ' + qr8(v.items[1]) + ' = ' + cost, say: 'Line up the decimal points.' });
+        } else if (v.c === 'each') {
+          st5 = 'A comic costs QR ' + qr8(v.items[0]) + '. ' + A + ' buys ' + v.items[1] + ' comics. ' + A + ' pays with a QR ' + v.note + ' note.';
+          s.push({ text: 'Multiply the price by ' + v.items[1] + '.', change: qr8(v.items[0]) + ' × ' + v.items[1] + ' = ' + cost, say: 'Multiply, then place the point.' });
+        } else {
+          var lnS = trim0(dstr(v.items[1], 1));
+          st5 = 'Ribbon costs QR ' + qr8(v.items[0]) + ' for 1 m. ' + A + ' buys ' + lnS + ' m. ' + A + ' pays with QR ' + v.note + '.';
+          s.push({ text: 'Multiply the price by ' + lnS + '.', change: qr8(v.items[0]) + ' × ' + lnS + ' = ' + cost, say: 'Count the decimal places.' });
+        }
+        s.push({ text: 'Take the cost away from QR ' + v.note + '.', change: v.note + ' − ' + cost + ' = ' + chg, say: 'The change is what is left.' });
+        return { story: st5, prompt: '1. Find the cost. 2. Find the change.', frame: 'Cost: QR []   Change: QR []', picture: '', ans: [cost, chg], join: ', ',
+          steps: s, mistake: 'Added the money paid to the cost.', meta: { format: 'number', answerText: 'QR ' + cost + ', QR ' + chg, key: key } };
+      }
+      var tot8 = v.a + v.b;
+      if (v.c === 's2') {
+        var qr = dstr(tot8, 2);
+        s.push({ text: 'Add the two amounts.', change: v.a + ' + ' + v.b + ' = ' + tot8 + ' dh', say: 'Find the total in dirhams.' });
+        s.push({ text: 'Divide by 100.', change: tot8 + ' ÷ 100 = ' + qr, say: 'Every digit moves 2 places to the right.' });
+        return { story: A + ' has ' + v.a + ' dh. ' + nm[1] + ' has ' + v.b + ' dh. 100 dh = QR 1.', prompt: '1. Find the total in dirhams. 2. Divide by 100 to write it in riyals.',
+          frame: '[] dh = QR []', picture: '', ans: [String(tot8), qr], join: ', ', leak: 'joined', steps: s, mistake: 'Divided by 10, not 100.', meta: { format: 'number', answerText: tot8 + ' dh = QR ' + qr, key: key } };
+      }
+      var each = trim0(dstr(tot8, 1));
+      s.push({ text: 'Add the two amounts.', change: v.a + ' + ' + v.b + ' = ' + tot8 + ' kg', say: 'Put the rice together.' });
+      s.push({ text: 'Share into 10 equal bags: divide by 10.', change: tot8 + ' ÷ 10 = ' + each, say: 'Every digit moves 1 place to the right.' });
+      s.push({ text: 'Write the answer with the unit.', change: each + ' kg', say: 'Each bag has ' + each + ' kg.' });
+      return out({ story: A + ' has ' + v.a + ' kg of rice and ' + v.b + ' kg of rice. ' + A + ' shares all the rice into 10 equal bags.', prompt: 'How much rice is in each bag?', frame: '[] kg', picture: '', steps: s,
+        mistake: tot8 + ' = forgot to divide by 10.' }, ansNum(each), { key: key });
+    }
+  });
+  // ======================================================================== END ROUND 8
+
   Regen.fractions = { gcd: gcd, lcm: lcm, low: low, toMixed: toMixed, dstr: dstr, types: Object.keys(DEFS) };
   if (typeof module !== 'undefined' && module.exports) module.exports = { strand: 'fractions' };
 })(typeof window !== 'undefined' ? window : this);
