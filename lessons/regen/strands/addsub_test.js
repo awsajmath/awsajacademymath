@@ -769,3 +769,26 @@ S.addsub_cols = function (p, H) {
 module.exports.leak = Object.assign(module.exports.leak || {}, { addsub_cols: () => false });  // digits are drawn one by one; an answer can match a number in another column
 Object.assign(module.exports.params, { addsub_cols: [{ op: 'mix', cols: 2 }, { op: 'mix', cols: 3 }, { op: '+', cols: 1 }, { op: '−', cols: 1, pv: 1 }, { op: '−', cols: 2 }, { op: '+', cols: 2, pv: 1 }] });
 module.exports.pages.push([[{ type: 'addsub_cols', params: { grade: 'G1', op: 'mix', cols: 2 } }], { count: 6, level: 'mixed' }]);
+
+// function machine: the IN number (or a box), each rule, the boxes after each step, the OUT number (or a box)
+S.addsub_machine = function (p, H) {
+  const pic = p.picture, num = (g) => { const t = texts(g).filter((x) => /^[\d,]+$/.test(x)); return t.length ? n(t[0]) : null; };
+  const inV = num(H.part(pic, 'in')), outV = num(H.part(pic, 'out')), rules = [];
+  for (let i = 0; H.part(pic, 'rule' + i); i++) { const m = /^(\+|−) ([\d,]+)$/.exec(texts(H.part(pic, 'rule' + i))[0]); rules.push([m[1], n(m[2])]); }
+  H.ok((inV === null) !== (outV === null), 'addsub_machine: IN or OUT is given, not both');
+  let ans, vals;
+  if (inV === null) {
+    H.ok(rules.length === 1 && /comes out of the machine\. What number went in\?$/.test(p.prompt) && p.prompt.startsWith(H.fmt(outV)), 'addsub_machine: work back from OUT');
+    const a = calc(outV, rules[0][0] === '+' ? '−' : '+', rules[0][1]); vals = [a, outV]; ans = [H.fmt(a)];
+  } else {
+    H.ok(p.prompt.startsWith(H.fmt(inV) + ' goes into the machine.'), 'addsub_machine: the prompt names IN');
+    vals = [inV]; rules.forEach(([op, k]) => vals.push(calc(vals[vals.length - 1], op, k))); ans = vals.slice(1).map(H.fmt);
+  }
+  H.ok(countRe(pic, /data-slot="/g) === ans.length && p.meta.slots === ans.length, 'addsub_machine: a box for each answer');
+  const cross = rules.some(([op, k], i) => { const pl = k >= 100 ? 100 : k >= 10 ? 10 : 1, d = Math.floor(vals[i] / pl) % 10, m = k / pl; return op === '+' ? d + m >= 10 : d < m; });
+  const big = Math.max(...rules.map(([, k]) => k)), score = cross ? 3 : rules.length > 1 ? rules.length - 1 : big >= 100 ? 2 : big >= 10 ? 1 : 0;
+  return { answer: ans, score: [score] };
+};
+module.exports.leak = Object.assign(module.exports.leak || {}, { addsub_machine: () => false });
+Object.assign(module.exports.params, { addsub_machine: [{ form: 'out' }, { form: 'in' }, { form: 'steps' }, { form: 'out', op: '−' }, { form: 'in', op: '−' }, { form: 'steps', op: '−' }] });
+module.exports.pages.push([[{ type: 'addsub_machine', params: { grade: 'G2', form: 'out' } }, { type: 'addsub_machine', params: { grade: 'G2', form: 'in' } }], { count: 6, level: 'mixed' }]);

@@ -2428,5 +2428,87 @@
       { label: 'G1, subtract 10s', params: { grade: "G1", op: "−", cols: 2, tier: 4 }, values: { list: [{ a: 60, b: 40, op: '−' }, { a: 80, b: 30, op: '−' }] }, src: 'Grade 1 · Add and subtract 10s · "Subtract. Write the answer under the line." (exact)' }]
   });
 
+
+  // ------------------------------------------------------------ 36. function machine: IN, + 50, OUT (G1 to G3)
+  // "231 goes into the machine. What comes out?" (IN 231, + 50, OUT), "895 comes out of the machine. What number went
+  // in?" (work back: the inverse), "476 goes into the machine. Write the number after each step. What comes out?"
+  // (+ 200, + 20, + 2). The boxes to fill sit in the picture (data-slot). Tiers: add or take ones, tens, hundreds with
+  // no exchange, then tens across a hundred. P.form: out | in | steps; P.op: + | −.
+  var MACH_TIERS = [{ k: 1, simple: 1 }, { k: 10, simple: 1 }, { k: 100, simple: 1 }, { k: 'x', simple: 1 }];
+  function machPic(start, rules, slots, outVal, form) {
+    var bw = 104, bh = 62, mw = 108, gap = 30, x = 4, y = 28, body = '', slot = 0, W = 0;
+    function box(val, name, label) {
+      var g = '<g data-part="' + name + '">' + (label ? '<text x="' + (x + bw / 2) + '" y="18" text-anchor="middle" font-size="17" font-weight="700" fill="#555">' + label + '</text>' : '') +
+        '<rect x="' + x + '" y="' + y + '" width="' + bw + '" height="' + bh + '" rx="8" fill="#fff" stroke="#222" stroke-width="3"/>';
+      if (label) g = g.replace('y="18"', 'y="' + (y - 10) + '"');
+      if (val === null) g += '<foreignObject data-slot="' + (slot++) + '" x="' + (x + 8) + '" y="' + (y + 6) + '" width="' + (bw - 16) + '" height="' + (bh - 12) + '"></foreignObject>';
+      else g += '<text x="' + (x + bw / 2) + '" y="' + (y + 43) + '" text-anchor="middle" font-size="34" font-weight="700" ' + F + '>' + fmt(val) + '</text>';
+      body += g + '</g>'; x += bw;
+    }
+    function arrow() { body += '<line x1="' + (x + 4) + '" y1="' + (y + bh / 2) + '" x2="' + (x + gap - 6) + '" y2="' + (y + bh / 2) + '" stroke="#222" stroke-width="3"/><polygon points="' + (x + gap - 4) + ',' + (y + bh / 2) + ' ' + (x + gap - 14) + ',' + (y + bh / 2 - 7) + ' ' + (x + gap - 14) + ',' + (y + bh / 2 + 7) + '" fill="#222"/>'; x += gap; }
+    box(form === 'in' ? null : start, 'in', 'IN'); arrow();
+    rules.forEach(function (ru, i) {
+      body += '<g data-part="rule' + i + '"><rect x="' + x + '" y="' + (y - 8) + '" width="' + mw + '" height="' + (bh + 16) + '" rx="6" fill="#dbe9f6" stroke="#2f6fbd" stroke-width="3"/>' +
+        '<text x="' + (x + mw / 2) + '" y="' + (y + 44) + '" text-anchor="middle" font-size="32" font-weight="700" ' + F + '>' + sym(ru.op) + ' ' + fmt(ru.n) + '</text></g>';
+      x += mw; arrow();
+      if (i < rules.length - 1) {
+        box(null, 'mid' + i, '');
+        if (x > 250) { W = Math.max(W, x + 4); x = 4; y += bh + 58; } // a long machine goes on to a second row
+        arrow();
+      }
+    });
+    box(form === 'in' ? outVal : null, 'out', 'OUT');
+    return svgWrap(Math.max(W, x + 4), y + bh + 14, body, 'function machine');
+  }
+  function machCross(a, op, n) { var p = n >= 100 ? 100 : n >= 10 ? 10 : 1, d = Math.floor(a / p) % 10, m = n / p; return op === '+' ? d + m >= 10 : d < m; }
+  Regen.register('addsub_machine', {
+    label: 'Function machine: in, rule, out', grades: ['G1', 'G2', 'G3'],
+    defaults: { G1: { k: 10 }, G2: { k: 10 }, G3: { k: 'x' } },
+    tiers: function () { return MACH_TIERS; },
+    pick: function (r, t, P) {
+      var op = P.op || '+', form = P.form || 'out';
+      var places = form === 'steps' ? (t.k === 1 ? [1] : t.k === 10 ? [10, 1] : [100, 10, 1]) : [t.k === 'x' ? 10 : t.k];
+      for (var tries = 0; tries < 3000; tries++) {
+        var a = ri(r, 101, 899), rules = [], cur = a, ok = true;
+        places.forEach(function (pl) { rules.push({ op: op, n: pl * ri(r, 1, pl === 1 ? 8 : 6) }); });
+        rules.forEach(function (ru) {
+          var nx = calc(cur, ru.op, ru.n), want = t.k === 'x' && ru.n >= 10 && ru.n < 100;
+          if (nx < 100 || nx > 999 || machCross(cur, ru.op, ru.n) !== want) ok = false;
+          cur = nx;
+        });
+        if (ok) return { a: a, rules: rules };
+      }
+      throw new Error('addsub_machine');
+    },
+    build: function (v, P) {
+      var form = P.form || 'out', vals = [v.a];
+      v.rules.forEach(function (ru) { vals.push(calc(vals[vals.length - 1], ru.op, ru.n)); });
+      var out = vals[vals.length - 1], R0 = v.rules[0], inv = R0.op === '+' ? MINUS : '+', ans, prompt, steps;
+      if (form === 'in') {
+        ans = [fmt(v.a)];
+        prompt = fmt(out) + ' comes out of the machine. What number went in?';
+        steps = [{ text: 'Work backward from OUT.', change: 'start at ' + fmt(out), say: 'Undo the machine.' },
+          { text: 'Do the inverse: ' + sym(inv) + ' ' + fmt(R0.n) + '.', change: fmt(out) + ' ' + sym(inv) + ' ' + fmt(R0.n) + ' = ' + fmt(v.a), say: 'The inverse of ' + (R0.op === '+' ? 'add' : 'subtract') + ' is ' + (R0.op === '+' ? 'subtract.' : 'add.') },
+          { text: 'Write the number that went in.', change: fmt(v.a), say: fmt(v.a) + ' goes in.' }];
+      } else {
+        ans = vals.slice(1).map(fmt);
+        prompt = fmt(v.a) + ' goes into the machine. ' + (v.rules.length > 1 ? 'Write the number after each step. ' : '') + 'What comes out?';
+        steps = [{ text: 'Start with the IN number.', change: 'start at ' + fmt(v.a), say: 'Read the rule in the machine.' }];
+        v.rules.forEach(function (ru, i) { steps.push({ text: fmt(vals[i]) + ' ' + sym(ru.op) + ' ' + fmt(ru.n) + ' = ' + fmt(vals[i + 1]) + '.', change: fmt(vals[i + 1]), say: 'Watch the ' + (ru.n >= 100 ? 'hundreds' : ru.n >= 10 ? 'tens' : 'ones') + ' digit.' }); });
+        steps.push({ text: 'Write what comes out.', change: ans.join(', '), say: fmt(out) + ' comes out.' });
+      }
+      var lastAns = form === 'in' ? v.a : out, wrong = form === 'in' ? calc(out, R0.op, R0.n) : calc(vals[vals.length - 2], inv, v.rules[v.rules.length - 1].n);
+      return {
+        prompt: prompt, frame: '', picture: machPic(v.a, v.rules, null, out, form), ans: ans, join: ', ', leak: 'joined', steps: steps,
+        mistake: wrong > 0 && wrong !== lastAns ? fmt(wrong) + (form === 'in' ? ' = did the rule again, not the inverse.' : ' = used the wrong sign.')
+          : fmt(lastAns + (R0.n >= 100 ? 100 : R0.n >= 10 ? 10 : 1)) + ' = moved one step too many.',
+        meta: { slots: ans.length, max: Math.max.apply(null, vals), answerText: ans.join(', ') }
+      };
+    },
+    demo: [
+      { label: 'G2, 231 in, + 50', params: { grade: 'G2', form: 'out', tier: 1 }, values: { a: 231, rules: [{ op: '+', n: 50 }] }, src: 'Grade 2 · Spot the pattern · "231 goes into the machine. What comes out?" (exact)' },
+      { label: 'G2, 895 out, + 50', params: { grade: 'G2', form: 'in', tier: 1 }, values: { a: 845, rules: [{ op: '+', n: 50 }] }, src: 'Grade 2 · Spot the pattern · "895 comes out of the machine. What number went in?" (exact)' }]
+  });
+
   if (typeof module !== 'undefined' && module.exports) module.exports = { strand: 'addsub' };
 })(typeof window !== 'undefined' ? window : this);

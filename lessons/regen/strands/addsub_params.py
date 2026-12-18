@@ -92,6 +92,8 @@ def wording(t, text, answer="", svg=""):
             P["lead"] = first.replace("Count the green.", "Count the yellow.")  # the counters are red and yellow
     elif t == "addsub_cols":
         P.update(cols_params(text, answer, svg))
+    elif t == "addsub_machine":
+        P.update(machine_params(text, svg))
     elif t == "addsub_pk":
         P.update(pk_params(text, svg))
     elif t == "addsub_takenow":
@@ -389,4 +391,32 @@ def cols_params(text, answer, svg):
     P["op"] = "mix" if len(set(signs)) > 1 else (signs[0] if signs else "+")
     if kinds:
         P["k"] = COLS_K[max(kinds)]
+    return P
+
+
+def machine_params(text, svg):
+    """addsub_machine (round 4): out (what comes out), in (what went in) or steps; the rule's sign and size; across a
+    hundred when a tens rule changes the hundreds"""
+    P, first = {}, _first(text)
+    toks = [w for x in re.findall(r"<text[^>]*>([^<]*)</text>", svg or "") for w in x.split()]
+    rules = [(toks[i], int(toks[i + 1].replace(",", ""))) for i in range(len(toks) - 1) if toks[i] in ("+", MINUS) and re.fullmatch(r"[\d,]+", toks[i + 1])]
+    P["form"] = "in" if "went in" in first else "steps" if len(rules) > 1 else "out"
+    if rules:
+        P["op"] = rules[0][0]
+        m = re.match(r"([\d,]+)", first)
+        a = int(m.group(1).replace(",", "")) if m else 0
+        if P["form"] == "in":
+            a = a - rules[0][1] if rules[0][0] == "+" else a + rules[0][1]
+        cross, cur = False, a
+        for op, k in rules:
+            pl = 100 if k >= 100 else 10 if k >= 10 else 1
+            d, mm = cur // pl % 10, k // pl
+            cross = cross or (d + mm >= 10 if op == "+" else d < mm)
+            cur = cur + k if op == "+" else cur - k
+        if cross:
+            P["k"] = "x"
+        elif P["form"] == "steps":
+            P["k"] = [1, 10, 100][min(2, len(rules) - 1)]
+        else:
+            P["k"] = 100 if rules[0][1] >= 100 else 10 if rules[0][1] >= 10 else 1
     return P
