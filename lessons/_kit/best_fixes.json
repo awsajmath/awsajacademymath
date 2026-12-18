@@ -3584,6 +3584,96 @@
     "swap pvchart: 7.2 × 10 × 10 = 720 vs 7.2 × 1,000 = 7,200: <.",
     "swap numberline: Would duplicate compare. Line 0 to 8,000 with 720 and 7,200, as the def's visual step."
    ]
+  },
+  {
+   "q": "fit-18dec g5-multiply-by-10-100-and-1000#6",
+   "old": [
+    {
+     "k": "pvslide",
+     "n": "7.2",
+     "op": "×",
+     "by": 10,
+     "steps": true
+    },
+    {
+     "k": "compare",
+     "a": "720",
+     "b": "7,200"
+    }
+   ],
+   "new": [
+    {
+     "k": "pvslide",
+     "n": "7.2",
+     "op": "×",
+     "by": 100,
+     "steps": true
+    },
+    {
+     "k": "compare",
+     "a": "720",
+     "b": "7,200"
+    }
+   ],
+   "why": [
+    "The problem compares 7.2 × 10 × 10 with 7.2 × 1,000, so slide 7.2 × 100 (= × 10 × 10)."
+   ],
+   "ctx": "v><h5>Teacher words</h5><p>“× 10 × 10 is × 100. × 100 is less than × 1,000.”</p></details>"
+  },
+  {
+   "q": "fit-18dec g5-multiply-by-10-100-and-1000#15",
+   "old": [
+    {
+     "k": "pvslide",
+     "n": "2.5",
+     "op": "×",
+     "by": 10,
+     "steps": true
+    },
+    {
+     "k": "pvchart",
+     "digits": "0.4",
+     "cols": [
+      "H",
+      "T",
+      "O",
+      "t"
+     ]
+    },
+    {
+     "k": "decimalgrid",
+     "grid": 100,
+     "shaded": 40
+    }
+   ],
+   "new": [
+    {
+     "k": "pvslide",
+     "n": "0.4",
+     "op": "×",
+     "by": 100,
+     "steps": true
+    },
+    {
+     "k": "pvchart",
+     "digits": "0.4",
+     "cols": [
+      "H",
+      "T",
+      "O",
+      "t"
+     ]
+    },
+    {
+     "k": "decimalgrid",
+     "grid": 100,
+     "shaded": 40
+    }
+   ],
+   "why": [
+    "The equation to test is 0.4 × 100 (is it 4?), not 2.5 × 10."
+   ],
+   "ctx": "quot;: 40}]\"></div><h5>Teacher words</h5><p>“Count the places, then check.”</p></details>"
   }
  ],
  "g5-place-value-integers-and-decimals": [
@@ -14135,6 +14225,323 @@
    "why": [
     "fix numbers: Triangle, triangle, square twice (C=triangle, B=square). Unit reading says CCB, not AAB: tool limit."
    ]
+  },
+  {
+   "q": "fit-18dec g1-make-patterns-with-2d-and-3d-shapes#5",
+   "old": [
+    {
+     "k": "patternmaker",
+     "pattern": "ABC",
+     "items": "shapes"
+    },
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "cube",
+      "sphere",
+      "cylinder"
+     ]
+    },
+    {
+     "k": "actionpattern",
+     "pattern": "ABC",
+     "actions": [
+      "clap",
+      "stamp",
+      "tap"
+     ],
+     "repeats": 2
+    }
+   ],
+   "new": [
+    {
+     "k": "patternmaker",
+     "pattern": "ABC",
+     "items": "shapes"
+    },
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "cube",
+      "sphere",
+      "cylinder"
+     ]
+    },
+    {
+     "k": "actionpattern",
+     "pattern": "ABC",
+     "actions": [
+      "clap",
+      "stamp",
+      "tap"
+     ],
+     "repeats": 1,
+     "blanks": 1
+    }
+   ],
+   "why": [
+    "Find the 4th: one ABC repeat then a '?' 4th card."
+   ],
+   "ctx": "\"></div><h5>Teacher words</h5><p>“Count from the first. The 4th is a cube.”</p></details>"
+  },
+  {
+   "q": "fit-18dec g1-make-patterns-with-2d-and-3d-shapes#6",
+   "old": [
+    {
+     "k": "patternmaker",
+     "pattern": "ABC",
+     "items": "shapes",
+     "mistake": 5
+    },
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "cube",
+      "cone",
+      "sphere",
+      "square pyramid"
+     ]
+    },
+    {
+     "k": "actionpattern",
+     "pattern": "ABC",
+     "actions": [
+      "clap",
+      "stamp",
+      "tap"
+     ],
+     "repeats": 2
+    }
+   ],
+   "new": [
+    {
+     "k": "patternmaker",
+     "pattern": "ABC",
+     "items": "shapes",
+     "mistake": 5
+    },
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "cube",
+      "cone",
+      "sphere",
+      "square pyramid"
+     ]
+    },
+    {
+     "k": "actionpattern",
+     "pattern": "ABC",
+     "actions": [
+      "clap",
+      "stamp",
+      "tap"
+     ],
+     "repeats": 2,
+     "mistake": 5
+    }
+   ],
+   "why": [
+    "Check Tiny's pattern: card 5 is the wrong one, like shape E."
+   ],
+   "ctx": "></div><h5>Teacher words</h5><p>“Say the rule. Find the one that breaks it.”</p></details>"
+  },
+  {
+   "q": "fit-18dec g1-make-patterns-with-2d-and-3d-shapes#7",
+   "old": [
+    {
+     "k": "patternmaker",
+     "pattern": "ABB",
+     "items": "shape"
+    },
+    {
+     "k": "actionpattern",
+     "pattern": "ABB",
+     "actions": [
+      "clap",
+      "stamp"
+     ],
+     "repeats": 2
+    }
+   ],
+   "new": [
+    {
+     "k": "patternmaker",
+     "pattern": "ABB",
+     "items": "shape"
+    },
+    {
+     "k": "actionpattern",
+     "pattern": "ABB",
+     "actions": [
+      "big clap",
+      "small clap"
+     ],
+     "repeats": 2,
+     "blanks": 1
+    }
+   ],
+   "why": [
+    "Size pattern big, small, small: big clap, small clap, small clap, with the next card hidden."
+   ],
+   "ctx": "her words</h5><p>“The pattern goes big, small, small. Next is a big circle.”</p></details>"
+  },
+  {
+   "q": "fit-18dec g1-make-patterns-with-2d-and-3d-shapes#9",
+   "old": [
+    {
+     "k": "patternmaker",
+     "pattern": "ABC",
+     "items": "shapes"
+    },
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "cylinder",
+      "sphere",
+      "cone"
+     ]
+    },
+    {
+     "k": "actionpattern",
+     "pattern": "ABC",
+     "actions": [
+      "clap",
+      "stamp",
+      "tap"
+     ],
+     "repeats": 2
+    }
+   ],
+   "new": [
+    {
+     "k": "patternmaker",
+     "pattern": "ABC",
+     "items": "shapes"
+    },
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "cylinder",
+      "sphere",
+      "cone"
+     ]
+    }
+   ],
+   "why": [
+    "Missing shape is in the middle; action cards can only leave gaps at the end."
+   ],
+   "ctx": "div><h5>Teacher words</h5><p>“Use the next group to find the missing shape.”</p></details>"
+  },
+  {
+   "q": "fit-18dec g1-make-patterns-with-2d-and-3d-shapes#10",
+   "old": [
+    {
+     "k": "patternmaker",
+     "pattern": "AB",
+     "items": "shapes",
+     "repeats": 5,
+     "blanks": 0
+    },
+    {
+     "k": "actionpattern",
+     "pattern": "AB",
+     "actions": [
+      "clap",
+      "stamp"
+     ],
+     "repeats": 2
+    },
+    {
+     "k": "numbertrack",
+     "from": 1,
+     "to": 10
+    }
+   ],
+   "new": [
+    {
+     "k": "patternmaker",
+     "pattern": "AB",
+     "items": "shapes",
+     "repeats": 5,
+     "blanks": 0
+    },
+    {
+     "k": "actionpattern",
+     "pattern": "AB",
+     "actions": [
+      "clap",
+      "stamp"
+     ],
+     "repeats": 4,
+     "blanks": 2
+    },
+    {
+     "k": "numbertrack",
+     "from": 1,
+     "to": 10
+    }
+   ],
+   "why": [
+    "10th-place problem: 8 action cards plus 2 '?' cards so the class counts to the 10th."
+   ],
+   "ctx": " 10}]\"></div><h5>Teacher words</h5><p>“Keep the pattern going to the 10th.”</p></details>"
+  },
+  {
+   "q": "fit-18dec g1-make-patterns-with-2d-and-3d-shapes#13",
+   "old": [
+    {
+     "k": "patternmaker",
+     "pattern": "ABC",
+     "items": "shapes",
+     "repeats": 3,
+     "blanks": 1
+    },
+    {
+     "k": "actionpattern",
+     "pattern": "ABC",
+     "actions": [
+      "clap",
+      "stamp",
+      "tap"
+     ],
+     "repeats": 2
+    },
+    {
+     "k": "numbertrack",
+     "from": 1,
+     "to": 10
+    }
+   ],
+   "new": [
+    {
+     "k": "patternmaker",
+     "pattern": "ABC",
+     "items": "shapes",
+     "repeats": 3,
+     "blanks": 1
+    },
+    {
+     "k": "actionpattern",
+     "pattern": "ABC",
+     "actions": [
+      "clap",
+      "stamp",
+      "tap"
+     ],
+     "repeats": 3,
+     "blanks": 1
+    },
+    {
+     "k": "numbertrack",
+     "from": 1,
+     "to": 10
+    }
+   ],
+   "why": [
+    "10th-place problem with a 3-part repeat: 9 cards plus a '?' 10th card."
+   ],
+   "ctx": " 10}]\"></div><h5>Teacher words</h5><p>“Keep the pattern going to the 10th.”</p></details>"
   }
  ],
  "g5-percentage-of-an-amount-multi-step": [
@@ -15061,6 +15468,5666 @@
    ],
    "why": [
     "swap symmetry (not built) for cube towers: 2 towers the same = a double."
+   ]
+  }
+ ],
+ "k-recognise-numbers-as-words": [
+  {
+   "q": "fit-18dec k-recognise-numbers-as-words#4",
+   "old": [
+    {
+     "k": "tenframe",
+     "count": 3,
+     "frames": 1
+    },
+    {
+     "k": "numeralwrite",
+     "n": 1,
+     "show_amount": true
+    },
+    {
+     "k": "seqcards",
+     "set": "events",
+     "cards": [
+      "three",
+      "one",
+      "five"
+     ]
+    }
+   ],
+   "new": [
+    {
+     "k": "tenframe",
+     "count": 3,
+     "frames": 1
+    },
+    {
+     "k": "numeralwrite",
+     "n": 5,
+     "show_amount": true
+    }
+   ],
+   "why": [
+    "The problem is reading \"five\" and finding 5, so write 5; sequence cards opened day/night pictures, not number words."
+   ],
+   "ctx": "><h5>Teacher words</h5><p>“Dots, numeral and word all show the same number.”</p></details>"
+  },
+  {
+   "q": "fit-18dec k-recognise-numbers-as-words#6",
+   "old": [
+    {
+     "k": "tenframe",
+     "count": 7,
+     "frames": 1
+    },
+    {
+     "k": "numeralwrite",
+     "n": 4,
+     "show_amount": true
+    },
+    {
+     "k": "seqcards",
+     "set": "events",
+     "cards": [
+      "seven",
+      "four",
+      "nine"
+     ]
+    }
+   ],
+   "new": [
+    {
+     "k": "tenframe",
+     "count": 7,
+     "frames": 1
+    },
+    {
+     "k": "numeralwrite",
+     "n": 9,
+     "show_amount": true
+    }
+   ],
+   "why": [
+    "The pair left to join is 9 and nine, so write 9; sequence cards opened day/night pictures, not number words."
+   ],
+   "ctx": " true}}\"></div><h5>Teacher words</h5><p>“seven is 7, four is 4, nine is 9.”</p></details>"
+  },
+  {
+   "q": "fit-18dec k-recognise-numbers-as-words#7",
+   "old": [
+    {
+     "k": "tenframe",
+     "count": 2,
+     "frames": 1
+    },
+    {
+     "k": "numeralwrite",
+     "n": 8,
+     "show_amount": true
+    },
+    {
+     "k": "seqcards",
+     "set": "events",
+     "cards": [
+      "two",
+      "eight",
+      "six"
+     ]
+    }
+   ],
+   "new": [
+    {
+     "k": "tenframe",
+     "count": 2,
+     "frames": 1
+    },
+    {
+     "k": "numeralwrite",
+     "n": 8,
+     "show_amount": true
+    }
+   ],
+   "why": [
+    "Matching words to numerals is not putting cards in order, and the cards opened day/night pictures; dropped them."
+   ],
+   "ctx": ";: true}}\"></div><h5>Teacher words</h5><p>“two is 2, six is 6, eight is 8.”</p></details>"
+  },
+  {
+   "q": "fit-18dec k-recognise-numbers-as-words#10",
+   "old": [
+    {
+     "k": "numeralwrite",
+     "n": 5,
+     "show_amount": true
+    },
+    {
+     "k": "fingers",
+     "n": 5
+    },
+    {
+     "k": "numeralwrite",
+     "n": 4,
+     "show_amount": true
+    }
+   ],
+   "new": [
+    {
+     "k": "numeralwrite",
+     "n": 5,
+     "show_amount": true
+    },
+    {
+     "k": "fingers",
+     "n": 5
+    }
+   ],
+   "why": [
+    "The card says five, not four, so writing 4 is not the task; kept only the 5."
+   ],
+   "ctx": "</div><h5>Teacher words</h5><p>“The card says f-i-v-e: five. Tiny is wrong.”</p></details>"
+  },
+  {
+   "q": "fit-18dec k-recognise-numbers-as-words#18",
+   "old": [
+    {
+     "k": "tenframe",
+     "count": 4,
+     "frames": 1
+    },
+    {
+     "k": "numeralwrite",
+     "n": 9,
+     "show_amount": true
+    },
+    {
+     "k": "seqcards",
+     "set": "events",
+     "cards": [
+      "four",
+      "nine",
+      "zero"
+     ]
+    }
+   ],
+   "new": [
+    {
+     "k": "tenframe",
+     "count": 4,
+     "frames": 1
+    },
+    {
+     "k": "numeralwrite",
+     "n": 9,
+     "show_amount": true
+    }
+   ],
+   "why": [
+    "Matching words to numerals is not putting cards in order, and the cards opened day/night pictures; dropped them."
+   ],
+   "ctx": "planned&quot;: true}}\"></div><h5>Teacher words</h5><p>“zero means none: 0.”</p></details>"
+  }
+ ],
+ "g1-count-edges-on-3d-shapes": [
+  {
+   "q": "fit-18dec g1-count-edges-on-3d-shapes#0",
+   "old": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "cuboid"
+     ],
+     "show": [
+      "faces"
+     ]
+    },
+    {
+     "k": "nets",
+     "shape": "cuboid"
+    },
+    {
+     "k": "shapehunt",
+     "mode": "3d",
+     "shapes": [
+      "cuboid"
+     ],
+     "objects": [
+      "box"
+     ]
+    }
+   ],
+   "new": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "cuboid"
+     ],
+     "show": [
+      "faces"
+     ]
+    },
+    {
+     "k": "nets",
+     "shape": "cuboid"
+    }
+   ],
+   "why": [
+    "This problem counts edges (or faces); matching real things to shapes does not count them, and 3D shapes already does."
+   ],
+   "ctx": "></div><h5>Teacher words</h5><p>“A face is a flat surface. A cuboid has 6.”</p></details>"
+  },
+  {
+   "q": "fit-18dec g1-count-edges-on-3d-shapes#4",
+   "old": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "cuboid"
+     ],
+     "show": [
+      "edges"
+     ]
+    },
+    {
+     "k": "nets",
+     "shape": "cuboid"
+    },
+    {
+     "k": "shapehunt",
+     "mode": "3d",
+     "shapes": [
+      "cuboid"
+     ],
+     "objects": [
+      "box"
+     ]
+    }
+   ],
+   "new": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "cuboid"
+     ],
+     "show": [
+      "edges"
+     ]
+    },
+    {
+     "k": "nets",
+     "shape": "cuboid"
+    }
+   ],
+   "why": [
+    "This problem counts edges (or faces); matching real things to shapes does not count them, and 3D shapes already does."
+   ],
+   "ctx": "h5>Teacher words</h5><p>“An edge is where 2 faces meet. Top, bottom, sides.”</p></details>"
+  },
+  {
+   "q": "fit-18dec g1-count-edges-on-3d-shapes#5",
+   "old": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "square pyramid"
+     ],
+     "show": [
+      "edges"
+     ]
+    },
+    {
+     "k": "nets",
+     "shape": "square pyramid"
+    },
+    {
+     "k": "shapehunt",
+     "mode": "3d",
+     "shapes": [
+      "square pyramid"
+     ],
+     "objects": [
+      "box"
+     ]
+    }
+   ],
+   "new": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "square pyramid"
+     ],
+     "show": [
+      "edges"
+     ]
+    },
+    {
+     "k": "nets",
+     "shape": "square pyramid"
+    }
+   ],
+   "why": [
+    "This problem counts edges (or faces); matching real things to shapes does not count them, and 3D shapes already does."
+   ],
+   "ctx": "></div><h5>Teacher words</h5><p>“Count the bottom, then the edges going up.”</p></details>"
+  },
+  {
+   "q": "fit-18dec g1-count-edges-on-3d-shapes#6",
+   "old": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "cube"
+     ],
+     "show": [
+      "edges",
+      "vertices"
+     ]
+    },
+    {
+     "k": "nets",
+     "shape": "cube"
+    },
+    {
+     "k": "shapehunt",
+     "mode": "3d",
+     "shapes": [
+      "cube"
+     ],
+     "objects": [
+      "dice"
+     ]
+    }
+   ],
+   "new": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "cube"
+     ],
+     "show": [
+      "edges",
+      "vertices"
+     ]
+    },
+    {
+     "k": "nets",
+     "shape": "cube"
+    }
+   ],
+   "why": [
+    "This problem counts edges (or faces); matching real things to shapes does not count them, and 3D shapes already does."
+   ],
+   "ctx": "e}}\"></div><h5>Teacher words</h5><p>“Edges are the lines where faces meet.”</p></details>"
+  },
+  {
+   "q": "fit-18dec g1-count-edges-on-3d-shapes#7",
+   "old": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "cube"
+     ],
+     "show": [
+      "edges"
+     ]
+    },
+    {
+     "k": "nets",
+     "shape": "cube"
+    },
+    {
+     "k": "shapehunt",
+     "mode": "3d",
+     "shapes": [
+      "cube"
+     ],
+     "objects": [
+      "dice"
+     ]
+    }
+   ],
+   "new": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "cube"
+     ],
+     "show": [
+      "edges"
+     ]
+    },
+    {
+     "k": "nets",
+     "shape": "cube"
+    }
+   ],
+   "why": [
+    "This problem counts edges (or faces); matching real things to shapes does not count them, and 3D shapes already does."
+   ],
+   "ctx": "ue}}\"></div><h5>Teacher words</h5><p>“Turn it. Count the hidden edges too.”</p></details>"
+  },
+  {
+   "q": "fit-18dec g1-count-edges-on-3d-shapes#8",
+   "old": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "triangular pyramid"
+     ],
+     "show": [
+      "edges"
+     ]
+    },
+    {
+     "k": "shapehunt",
+     "mode": "3d",
+     "shapes": [
+      "triangular pyramid"
+     ],
+     "objects": [
+      "box"
+     ]
+    }
+   ],
+   "new": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "triangular pyramid"
+     ],
+     "show": [
+      "edges"
+     ]
+    }
+   ],
+   "why": [
+    "This problem counts edges (or faces); matching real things to shapes does not count them, and 3D shapes already does."
+   ],
+   "ctx": " true}}\"></div><h5>Teacher words</h5><p>“Bottom first, then up to the top.”</p></details>"
+  },
+  {
+   "q": "fit-18dec g1-count-edges-on-3d-shapes#9",
+   "old": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "cylinder"
+     ],
+     "show": [
+      "edges"
+     ]
+    },
+    {
+     "k": "shapehunt",
+     "mode": "3d",
+     "shapes": [
+      "cylinder"
+     ],
+     "objects": [
+      "tin"
+     ]
+    }
+   ],
+   "new": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "cylinder"
+     ],
+     "show": [
+      "edges"
+     ]
+    }
+   ],
+   "why": [
+    "This problem counts edges (or faces); matching real things to shapes does not count them, and 3D shapes already does."
+   ],
+   "ctx": "nned&quot;: true}}\"></div><h5>Teacher words</h5><p>“An edge can be curved.”</p></details>"
+  },
+  {
+   "q": "fit-18dec g1-count-edges-on-3d-shapes#10",
+   "old": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "cube"
+     ],
+     "show": [
+      "edges"
+     ]
+    },
+    {
+     "k": "nets",
+     "shape": "cube"
+    },
+    {
+     "k": "shapehunt",
+     "mode": "3d",
+     "shapes": [
+      "cube"
+     ],
+     "objects": [
+      "dice"
+     ]
+    }
+   ],
+   "new": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "cube"
+     ],
+     "show": [
+      "edges"
+     ]
+    },
+    {
+     "k": "nets",
+     "shape": "cube"
+    }
+   ],
+   "why": [
+    "This problem counts edges (or faces); matching real things to shapes does not count them, and 3D shapes already does."
+   ],
+   "ctx": "ned&quot;: true}}\"></div><h5>Teacher words</h5><p>“Top, bottom, sides: 12.”</p></details>"
+  },
+  {
+   "q": "fit-18dec g1-count-edges-on-3d-shapes#11",
+   "old": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "cuboid"
+     ],
+     "show": [
+      "edges"
+     ]
+    },
+    {
+     "k": "nets",
+     "shape": "cuboid"
+    },
+    {
+     "k": "shapehunt",
+     "mode": "3d",
+     "shapes": [
+      "cuboid"
+     ],
+     "objects": [
+      "box"
+     ]
+    }
+   ],
+   "new": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "cuboid"
+     ],
+     "show": [
+      "edges"
+     ]
+    },
+    {
+     "k": "nets",
+     "shape": "cuboid"
+    }
+   ],
+   "why": [
+    "This problem counts edges (or faces); matching real things to shapes does not count them, and 3D shapes already does."
+   ],
+   "ctx": "ned&quot;: true}}\"></div><h5>Teacher words</h5><p>“Top, bottom, sides: 12.”</p></details>"
+  },
+  {
+   "q": "fit-18dec g1-count-edges-on-3d-shapes#12",
+   "old": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "sphere"
+     ],
+     "show": [
+      "edges"
+     ]
+    },
+    {
+     "k": "shapehunt",
+     "mode": "3d",
+     "shapes": [
+      "sphere"
+     ],
+     "objects": [
+      "ball"
+     ]
+    }
+   ],
+   "new": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "sphere"
+     ],
+     "show": [
+      "edges"
+     ]
+    }
+   ],
+   "why": [
+    "This problem counts edges (or faces); matching real things to shapes does not count them, and 3D shapes already does."
+   ],
+   "ctx": "anned&quot;: true}}\"></div><h5>Teacher words</h5><p>“A sphere has 0 edges.”</p></details>"
+  },
+  {
+   "q": "fit-18dec g1-count-edges-on-3d-shapes#13",
+   "old": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "cube",
+      "cuboid"
+     ],
+     "show": [
+      "edges"
+     ]
+    },
+    {
+     "k": "nets",
+     "shape": "cube"
+    },
+    {
+     "k": "shapehunt",
+     "mode": "3d",
+     "shapes": [
+      "cube",
+      "cuboid"
+     ],
+     "objects": [
+      "box",
+      "dice"
+     ]
+    }
+   ],
+   "new": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "cube",
+      "cuboid"
+     ],
+     "show": [
+      "edges"
+     ]
+    },
+    {
+     "k": "nets",
+     "shape": "cube"
+    }
+   ],
+   "why": [
+    "This problem counts edges (or faces); matching real things to shapes does not count them, and 3D shapes already does."
+   ],
+   "ctx": "planned&quot;: true}}\"></div><h5>Teacher words</h5><p>“Both have 12 edges.”</p></details>"
+  },
+  {
+   "q": "fit-18dec g1-count-edges-on-3d-shapes#14",
+   "old": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "square pyramid"
+     ],
+     "show": [
+      "faces",
+      "edges"
+     ]
+    },
+    {
+     "k": "nets",
+     "shape": "square pyramid"
+    },
+    {
+     "k": "shapehunt",
+     "mode": "3d",
+     "shapes": [
+      "square pyramid"
+     ],
+     "objects": [
+      "box"
+     ]
+    }
+   ],
+   "new": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "square pyramid"
+     ],
+     "show": [
+      "faces",
+      "edges"
+     ]
+    },
+    {
+     "k": "nets",
+     "shape": "square pyramid"
+    }
+   ],
+   "why": [
+    "This problem counts edges (or faces); matching real things to shapes does not count them, and 3D shapes already does."
+   ],
+   "ctx": "h5>Teacher words</h5><p>“Faces and edges are not the same. Count the edges.”</p></details>"
+  },
+  {
+   "q": "fit-18dec g1-count-edges-on-3d-shapes#16",
+   "old": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "triangular prism"
+     ],
+     "show": [
+      "edges"
+     ]
+    },
+    {
+     "k": "nets",
+     "shape": "triangular prism"
+    },
+    {
+     "k": "shapehunt",
+     "mode": "3d",
+     "shapes": [
+      "triangular prism"
+     ],
+     "objects": [
+      "box"
+     ]
+    }
+   ],
+   "new": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "triangular prism"
+     ],
+     "show": [
+      "edges"
+     ]
+    },
+    {
+     "k": "nets",
+     "shape": "triangular prism"
+    }
+   ],
+   "why": [
+    "This problem counts edges (or faces); matching real things to shapes does not count them, and 3D shapes already does."
+   ],
+   "ctx": "quot;: true}}\"></div><h5>Teacher words</h5><p>“Front, back, long edges: 9.”</p></details>"
+  },
+  {
+   "q": "fit-18dec g1-count-edges-on-3d-shapes#18",
+   "old": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "square pyramid",
+      "cone",
+      "cylinder",
+      "cuboid"
+     ],
+     "show": [
+      "edges"
+     ]
+    },
+    {
+     "k": "nets",
+     "shape": "square pyramid"
+    },
+    {
+     "k": "shapehunt",
+     "mode": "3d",
+     "shapes": [
+      "square pyramid",
+      "cone",
+      "cylinder"
+     ],
+     "objects": [
+      "box",
+      "party hat",
+      "tin"
+     ]
+    }
+   ],
+   "new": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "square pyramid",
+      "cone",
+      "cylinder",
+      "cuboid"
+     ],
+     "show": [
+      "edges"
+     ]
+    },
+    {
+     "k": "nets",
+     "shape": "square pyramid"
+    }
+   ],
+   "why": [
+    "This problem counts edges (or faces); matching real things to shapes does not count them, and 3D shapes already does."
+   ],
+   "ctx": ": true}}\"></div><h5>Teacher words</h5><p>“Edges can be straight or curved.”</p></details>"
+  },
+  {
+   "q": "fit-18dec g1-count-edges-on-3d-shapes#19",
+   "old": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "cube",
+      "triangular pyramid"
+     ],
+     "show": [
+      "edges"
+     ]
+    },
+    {
+     "k": "nets",
+     "shape": "cube"
+    },
+    {
+     "k": "shapehunt",
+     "mode": "3d",
+     "shapes": [
+      "cube",
+      "triangular pyramid"
+     ],
+     "objects": [
+      "box",
+      "dice"
+     ]
+    }
+   ],
+   "new": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "cube",
+      "triangular pyramid"
+     ],
+     "show": [
+      "edges"
+     ]
+    },
+    {
+     "k": "nets",
+     "shape": "cube"
+    }
+   ],
+   "why": [
+    "This problem counts edges (or faces); matching real things to shapes does not count them, and 3D shapes already does."
+   ],
+   "ctx": ";planned&quot;: true}}\"></div><h5>Teacher words</h5><p>“12 is more than 6.”</p></details>"
+  },
+  {
+   "q": "fit-18dec g1-count-edges-on-3d-shapes#20",
+   "old": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "cube",
+      "sphere",
+      "square pyramid",
+      "cone"
+     ],
+     "show": [
+      "edges"
+     ]
+    },
+    {
+     "k": "nets",
+     "shape": "cube"
+    },
+    {
+     "k": "shapehunt",
+     "mode": "3d",
+     "shapes": [
+      "cube",
+      "sphere",
+      "square pyramid"
+     ],
+     "objects": [
+      "ball",
+      "box",
+      "dice",
+      "party hat"
+     ]
+    }
+   ],
+   "new": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "cube",
+      "sphere",
+      "square pyramid",
+      "cone"
+     ],
+     "show": [
+      "edges"
+     ]
+    },
+    {
+     "k": "nets",
+     "shape": "cube"
+    }
+   ],
+   "why": [
+    "This problem counts edges (or faces); matching real things to shapes does not count them, and 3D shapes already does."
+   ],
+   "ctx": ", 1, 8, 12]}]\"></div><h5>Teacher words</h5><p>“Smallest first: B, D, C, A.”</p></details>"
+  },
+  {
+   "q": "fit-18dec g1-count-edges-on-3d-shapes#21",
+   "old": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "cube",
+      "triangular prism"
+     ],
+     "show": [
+      "edges"
+     ]
+    },
+    {
+     "k": "nets",
+     "shape": "cube"
+    },
+    {
+     "k": "shapehunt",
+     "mode": "3d",
+     "shapes": [
+      "cube",
+      "triangular prism"
+     ],
+     "objects": [
+      "box",
+      "dice"
+     ]
+    }
+   ],
+   "new": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "cube",
+      "triangular prism"
+     ],
+     "show": [
+      "edges"
+     ]
+    },
+    {
+     "k": "nets",
+     "shape": "cube"
+    }
+   ],
+   "why": [
+    "This problem counts edges (or faces); matching real things to shapes does not count them, and 3D shapes already does."
+   ],
+   "ctx": "\"></div><h5>Teacher words</h5><p>“One shape with odd edges makes it False.”</p></details>"
+  }
+ ],
+ "k-compare-volume": [
+  {
+   "q": "fit-18dec k-compare-volume#0",
+   "old": [
+    {
+     "k": "jug",
+     "scale": false,
+     "jugs": [
+      1
+     ]
+    },
+    {
+     "k": "jug",
+     "value": 10,
+     "max": 10,
+     "step": 1,
+     "unit": "cups"
+    },
+    {
+     "k": "pour",
+     "containers": [
+      "cup"
+     ],
+     "levels": [
+      1
+     ],
+     "mode": "scoops",
+     "holds": [
+      10
+     ],
+     "scoop": "cup"
+    }
+   ],
+   "new": [
+    {
+     "k": "jug",
+     "scale": false,
+     "jugs": [
+      1
+     ]
+    },
+    {
+     "k": "jug",
+     "value": 10,
+     "max": 10,
+     "step": 1,
+     "unit": "cups"
+    },
+    {
+     "k": "pour",
+     "containers": [
+      "glass"
+     ],
+     "levels": [
+      1
+     ],
+     "mode": "pour"
+    }
+   ],
+   "why": [
+    "One full glass, as in the problem; scoops mode started empty."
+   ],
+   "ctx": "1]}]\"></div><h5>Teacher words</h5><p>“Water to the top: the glass is full.”</p></details>"
+  },
+  {
+   "q": "fit-18dec k-compare-volume#1",
+   "old": [
+    {
+     "k": "jug",
+     "scale": false,
+     "jugs": [
+      0.15
+     ]
+    },
+    {
+     "k": "jug",
+     "value": 2,
+     "max": 10,
+     "step": 1,
+     "unit": "cups"
+    },
+    {
+     "k": "pour",
+     "containers": [
+      "cup"
+     ],
+     "levels": [
+      0.15
+     ],
+     "mode": "scoops",
+     "holds": [
+      2
+     ],
+     "scoop": "cup"
+    }
+   ],
+   "new": [
+    {
+     "k": "jug",
+     "scale": false,
+     "jugs": [
+      0.15
+     ]
+    },
+    {
+     "k": "jug",
+     "value": 2,
+     "max": 10,
+     "step": 1,
+     "unit": "cups"
+    },
+    {
+     "k": "pour",
+     "containers": [
+      "glass"
+     ],
+     "levels": [
+      0.15
+     ],
+     "mode": "pour"
+    }
+   ],
+   "why": [
+    "One nearly empty glass, as in the problem; scoops mode started empty."
+   ],
+   "ctx": "</div><h5>Teacher words</h5><p>“A little water at the bottom: nearly empty.”</p></details>"
+  },
+  {
+   "q": "fit-18dec k-compare-volume#2",
+   "old": [
+    {
+     "k": "jug",
+     "scale": false,
+     "jugs": [
+      0.85,
+      0.3
+     ]
+    },
+    {
+     "k": "pour",
+     "containers": [
+      "jug",
+      "cup"
+     ],
+     "levels": [
+      0.85,
+      0.3
+     ],
+     "mode": "pour"
+    },
+    {
+     "k": "unitmeasure",
+     "mode": "height",
+     "items": [
+      {
+       "name": "A",
+       "len": 8,
+       "color": "blue"
+      },
+      {
+       "name": "B",
+       "len": 3,
+       "color": "blue"
+      }
+     ]
+    }
+   ],
+   "new": [
+    {
+     "k": "jug",
+     "scale": false,
+     "jugs": [
+      0.85,
+      0.3
+     ]
+    },
+    {
+     "k": "pour",
+     "containers": [
+      "glass",
+      "glass"
+     ],
+     "levels": [
+      0.85,
+      0.3
+     ],
+     "mode": "pour"
+    },
+    {
+     "k": "unitmeasure",
+     "mode": "height",
+     "items": [
+      {
+       "name": "A",
+       "len": 8,
+       "color": "blue"
+      },
+      {
+       "name": "B",
+       "len": 3,
+       "color": "blue"
+      }
+     ]
+    }
+   ],
+   "why": [
+    "Same glasses with the problem's levels; a jug, cup and bucket are different sizes, so the higher water was not always more."
+   ],
+   "ctx": "he same, so higher water is more water. glass A has more. glass B has less.”</p></details>"
+  },
+  {
+   "q": "fit-18dec k-compare-volume#3",
+   "old": [
+    {
+     "k": "jug",
+     "scale": false,
+     "jugs": [
+      0.2,
+      0.7
+     ]
+    },
+    {
+     "k": "pour",
+     "containers": [
+      "jug",
+      "cup"
+     ],
+     "levels": [
+      0.2,
+      0.7
+     ],
+     "mode": "pour"
+    },
+    {
+     "k": "unitmeasure",
+     "mode": "height",
+     "items": [
+      {
+       "name": "A",
+       "len": 2,
+       "color": "blue"
+      },
+      {
+       "name": "B",
+       "len": 7,
+       "color": "blue"
+      }
+     ]
+    }
+   ],
+   "new": [
+    {
+     "k": "jug",
+     "scale": false,
+     "jugs": [
+      0.2,
+      0.7
+     ]
+    },
+    {
+     "k": "pour",
+     "containers": [
+      "glass",
+      "glass"
+     ],
+     "levels": [
+      0.2,
+      0.7
+     ],
+     "mode": "pour"
+    },
+    {
+     "k": "unitmeasure",
+     "mode": "height",
+     "items": [
+      {
+       "name": "A",
+       "len": 2,
+       "color": "blue"
+      },
+      {
+       "name": "B",
+       "len": 7,
+       "color": "blue"
+      }
+     ]
+    }
+   ],
+   "why": [
+    "Same glasses with the problem's levels; a jug, cup and bucket are different sizes, so the higher water was not always more."
+   ],
+   "ctx": "he same, so higher water is more water. glass B has more. glass A has less.”</p></details>"
+  },
+  {
+   "q": "fit-18dec k-compare-volume#4",
+   "old": [
+    {
+     "k": "jug",
+     "scale": false,
+     "jugs": [
+      0.15,
+      0.5,
+      1
+     ]
+    },
+    {
+     "k": "pour",
+     "containers": [
+      "cup",
+      "jug",
+      "bucket"
+     ],
+     "levels": [
+      0.15,
+      0.5,
+      1
+     ],
+     "mode": "pour"
+    },
+    {
+     "k": "jug",
+     "value": 5,
+     "max": 10,
+     "step": 1,
+     "unit": "cups"
+    }
+   ],
+   "new": [
+    {
+     "k": "jug",
+     "scale": false,
+     "jugs": [
+      0.15,
+      0.5,
+      1
+     ]
+    },
+    {
+     "k": "jug",
+     "value": 5,
+     "max": 10,
+     "step": 1,
+     "unit": "cups"
+    }
+   ],
+   "why": [
+    "This problem is about half full; pour cannot ask for half and the set-up did not show it (the jug tool does)."
+   ],
+   "ctx": "/h5><p>“Half full: the water stops halfway up. Not the top, not the bottom.”</p></details>"
+  },
+  {
+   "q": "fit-18dec k-compare-volume#5",
+   "old": [
+    {
+     "k": "jug",
+     "scale": false,
+     "jugs": [
+      0.3,
+      0.9
+     ]
+    },
+    {
+     "k": "pour",
+     "containers": [
+      "jug",
+      "cup"
+     ],
+     "levels": [
+      0.3,
+      0.9
+     ],
+     "mode": "pour"
+    },
+    {
+     "k": "unitmeasure",
+     "mode": "height",
+     "items": [
+      {
+       "name": "A",
+       "len": 3,
+       "color": "blue"
+      },
+      {
+       "name": "B",
+       "len": 9,
+       "color": "blue"
+      }
+     ]
+    }
+   ],
+   "new": [
+    {
+     "k": "jug",
+     "scale": false,
+     "jugs": [
+      0.3,
+      0.9
+     ]
+    },
+    {
+     "k": "pour",
+     "containers": [
+      "bottle",
+      "bottle"
+     ],
+     "levels": [
+      0.3,
+      0.9
+     ],
+     "mode": "pour"
+    },
+    {
+     "k": "unitmeasure",
+     "mode": "height",
+     "items": [
+      {
+       "name": "A",
+       "len": 3,
+       "color": "blue"
+      },
+      {
+       "name": "B",
+       "len": 9,
+       "color": "blue"
+      }
+     ]
+    }
+   ],
+   "why": [
+    "Two same bottles with the problem's levels; a jug and a cup are different sizes, so the level did not show which has more."
+   ],
+   "ctx": " same, so higher water is more water. bottle B has more. bottle A has less.”</p></details>"
+  },
+  {
+   "q": "fit-18dec k-compare-volume#6",
+   "old": [
+    {
+     "k": "jug",
+     "scale": false,
+     "jugs": [
+      0.5,
+      0.9,
+      0.2
+     ]
+    },
+    {
+     "k": "pour",
+     "containers": [
+      "cup",
+      "jug",
+      "bucket"
+     ],
+     "levels": [
+      0.5,
+      0.9,
+      0.2
+     ],
+     "mode": "pour"
+    },
+    {
+     "k": "unitmeasure",
+     "mode": "height",
+     "items": [
+      {
+       "name": "A",
+       "len": 5,
+       "color": "blue"
+      },
+      {
+       "name": "B",
+       "len": 9,
+       "color": "blue"
+      },
+      {
+       "name": "C",
+       "len": 2,
+       "color": "blue"
+      }
+     ]
+    }
+   ],
+   "new": [
+    {
+     "k": "jug",
+     "scale": false,
+     "jugs": [
+      0.5,
+      0.9,
+      0.2
+     ]
+    },
+    {
+     "k": "pour",
+     "containers": [
+      "glass",
+      "glass",
+      "glass"
+     ],
+     "levels": [
+      0.5,
+      0.9,
+      0.2
+     ],
+     "mode": "pour"
+    },
+    {
+     "k": "unitmeasure",
+     "mode": "height",
+     "items": [
+      {
+       "name": "A",
+       "len": 5,
+       "color": "blue"
+      },
+      {
+       "name": "B",
+       "len": 9,
+       "color": "blue"
+      },
+      {
+       "name": "C",
+       "len": 2,
+       "color": "blue"
+      }
+     ]
+    }
+   ],
+   "why": [
+    "Same glasses with the problem's levels; a jug, cup and bucket are different sizes, so the higher water was not always more."
+   ],
+   "ctx": "h5>Teacher words</h5><p>“Same glasses: the highest water is the most water.”</p></details>"
+  },
+  {
+   "q": "fit-18dec k-compare-volume#7",
+   "old": [
+    {
+     "k": "jug",
+     "scale": false,
+     "jugs": [
+      0.5,
+      0.5
+     ]
+    },
+    {
+     "k": "pour",
+     "containers": [
+      "jug",
+      "cup"
+     ],
+     "levels": [
+      0.5,
+      0.5
+     ],
+     "mode": "pour"
+    },
+    {
+     "k": "jug",
+     "value": 5,
+     "max": 10,
+     "step": 1,
+     "unit": "cups"
+    }
+   ],
+   "new": [
+    {
+     "k": "jug",
+     "scale": false,
+     "jugs": [
+      0.5,
+      0.5
+     ]
+    },
+    {
+     "k": "pour",
+     "containers": [
+      "glass",
+      "wide glass"
+     ],
+     "levels": [
+      0.5,
+      0.5
+     ],
+     "mode": "pour"
+    },
+    {
+     "k": "jug",
+     "value": 5,
+     "max": 10,
+     "step": 1,
+     "unit": "cups"
+    }
+   ],
+   "why": [
+    "Same height but B is wider, as the problem says; a jug and a cup did not show that."
+   ],
+   "ctx": ">Teacher words</h5><p>“Same height, but B is wider. Wider holds more water.”</p></details>"
+  },
+  {
+   "q": "fit-18dec k-compare-volume#8",
+   "old": [
+    {
+     "k": "jug",
+     "scale": false,
+     "jugs": [
+      0.8,
+      0.3
+     ]
+    },
+    {
+     "k": "pour",
+     "containers": [
+      "jug",
+      "cup"
+     ],
+     "levels": [
+      0.8,
+      0.3
+     ],
+     "mode": "pour"
+    },
+    {
+     "k": "unitmeasure",
+     "mode": "height",
+     "items": [
+      {
+       "name": "A",
+       "len": 8,
+       "color": "blue"
+      },
+      {
+       "name": "B",
+       "len": 3,
+       "color": "blue"
+      }
+     ]
+    }
+   ],
+   "new": [
+    {
+     "k": "jug",
+     "scale": false,
+     "jugs": [
+      0.8,
+      0.3
+     ]
+    },
+    {
+     "k": "pour",
+     "containers": [
+      "glass",
+      "glass"
+     ],
+     "levels": [
+      0.8,
+      0.3
+     ],
+     "mode": "pour"
+    },
+    {
+     "k": "unitmeasure",
+     "mode": "height",
+     "items": [
+      {
+       "name": "A",
+       "len": 8,
+       "color": "blue"
+      },
+      {
+       "name": "B",
+       "len": 3,
+       "color": "blue"
+      }
+     ]
+    }
+   ],
+   "why": [
+    "Same glasses with the problem's levels; a jug, cup and bucket are different sizes, so the higher water was not always more."
+   ],
+   "ctx": "</div><h5>Teacher words</h5><p>“B has less, so its water is lower than A's.”</p></details>"
+  },
+  {
+   "q": "fit-18dec k-compare-volume#9",
+   "old": [
+    {
+     "k": "jug",
+     "scale": false,
+     "jugs": [
+      0.9,
+      0.2
+     ]
+    },
+    {
+     "k": "pour",
+     "containers": [
+      "jug",
+      "cup"
+     ],
+     "levels": [
+      0.9,
+      0.2
+     ],
+     "mode": "pour"
+    },
+    {
+     "k": "unitmeasure",
+     "mode": "height",
+     "items": [
+      {
+       "name": "A",
+       "len": 9,
+       "color": "blue"
+      },
+      {
+       "name": "B",
+       "len": 2,
+       "color": "blue"
+      }
+     ]
+    }
+   ],
+   "new": [
+    {
+     "k": "jug",
+     "scale": false,
+     "jugs": [
+      0.9,
+      0.2
+     ]
+    },
+    {
+     "k": "pour",
+     "containers": [
+      "glass",
+      "glass"
+     ],
+     "levels": [
+      0.9,
+      0.2
+     ],
+     "mode": "pour"
+    },
+    {
+     "k": "unitmeasure",
+     "mode": "height",
+     "items": [
+      {
+       "name": "A",
+       "len": 9,
+       "color": "blue"
+      },
+      {
+       "name": "B",
+       "len": 2,
+       "color": "blue"
+      }
+     ]
+    }
+   ],
+   "why": [
+    "Same glasses with the problem's levels; a jug, cup and bucket are different sizes, so the higher water was not always more."
+   ],
+   "ctx": "he same, so higher water is more water. glass A has more. glass B has less.”</p></details>"
+  },
+  {
+   "q": "fit-18dec k-compare-volume#10",
+   "old": [
+    {
+     "k": "jug",
+     "scale": false,
+     "jugs": [
+      0.1,
+      0.6
+     ]
+    },
+    {
+     "k": "pour",
+     "containers": [
+      "jug",
+      "cup"
+     ],
+     "levels": [
+      0.1,
+      0.6
+     ],
+     "mode": "pour"
+    },
+    {
+     "k": "unitmeasure",
+     "mode": "height",
+     "items": [
+      {
+       "name": "A",
+       "len": 1,
+       "color": "blue"
+      },
+      {
+       "name": "B",
+       "len": 6,
+       "color": "blue"
+      }
+     ]
+    }
+   ],
+   "new": [
+    {
+     "k": "jug",
+     "scale": false,
+     "jugs": [
+      0.1,
+      0.6
+     ]
+    },
+    {
+     "k": "pour",
+     "containers": [
+      "glass",
+      "glass"
+     ],
+     "levels": [
+      0.1,
+      0.6
+     ],
+     "mode": "pour"
+    },
+    {
+     "k": "unitmeasure",
+     "mode": "height",
+     "items": [
+      {
+       "name": "A",
+       "len": 1,
+       "color": "blue"
+      },
+      {
+       "name": "B",
+       "len": 6,
+       "color": "blue"
+      }
+     ]
+    }
+   ],
+   "why": [
+    "Same glasses with the problem's levels; a jug, cup and bucket are different sizes, so the higher water was not always more."
+   ],
+   "ctx": "he same, so higher water is more water. glass B has more. glass A has less.”</p></details>"
+  },
+  {
+   "q": "fit-18dec k-compare-volume#11",
+   "old": [
+    {
+     "k": "jug",
+     "scale": false,
+     "jugs": [
+      1,
+      0.5,
+      0.1
+     ]
+    },
+    {
+     "k": "pour",
+     "containers": [
+      "cup",
+      "jug",
+      "bucket"
+     ],
+     "levels": [
+      1,
+      0.5,
+      0.1
+     ],
+     "mode": "pour"
+    },
+    {
+     "k": "jug",
+     "value": 5,
+     "max": 10,
+     "step": 1,
+     "unit": "cups"
+    }
+   ],
+   "new": [
+    {
+     "k": "jug",
+     "scale": false,
+     "jugs": [
+      1,
+      0.5,
+      0.1
+     ]
+    },
+    {
+     "k": "jug",
+     "value": 5,
+     "max": 10,
+     "step": 1,
+     "unit": "cups"
+    }
+   ],
+   "why": [
+    "This problem is about half full; pour cannot ask for half and the set-up did not show it (the jug tool does)."
+   ],
+   "ctx": "/h5><p>“Half full: the water stops halfway up. Not the top, not the bottom.”</p></details>"
+  },
+  {
+   "q": "fit-18dec k-compare-volume#12",
+   "old": [
+    {
+     "k": "jug",
+     "scale": false,
+     "jugs": [
+      0.6,
+      0.15,
+      0.9
+     ]
+    },
+    {
+     "k": "pour",
+     "containers": [
+      "cup",
+      "jug",
+      "bucket"
+     ],
+     "levels": [
+      0.6,
+      0.15,
+      0.9
+     ],
+     "mode": "pour"
+    },
+    {
+     "k": "unitmeasure",
+     "mode": "height",
+     "items": [
+      {
+       "name": "A",
+       "len": 6,
+       "color": "blue"
+      },
+      {
+       "name": "B",
+       "len": 2,
+       "color": "blue"
+      },
+      {
+       "name": "C",
+       "len": 9,
+       "color": "blue"
+      }
+     ]
+    }
+   ],
+   "new": [
+    {
+     "k": "jug",
+     "scale": false,
+     "jugs": [
+      0.6,
+      0.15,
+      0.9
+     ]
+    },
+    {
+     "k": "pour",
+     "containers": [
+      "glass",
+      "glass",
+      "glass"
+     ],
+     "levels": [
+      0.6,
+      0.15,
+      0.9
+     ],
+     "mode": "pour"
+    },
+    {
+     "k": "unitmeasure",
+     "mode": "height",
+     "items": [
+      {
+       "name": "A",
+       "len": 6,
+       "color": "blue"
+      },
+      {
+       "name": "B",
+       "len": 2,
+       "color": "blue"
+      },
+      {
+       "name": "C",
+       "len": 9,
+       "color": "blue"
+      }
+     ]
+    }
+   ],
+   "why": [
+    "Same glasses with the problem's levels; a jug, cup and bucket are different sizes, so the higher water was not always more."
+   ],
+   "ctx": "h5>Teacher words</h5><p>“Same glasses: the lowest water is the least water.”</p></details>"
+  },
+  {
+   "q": "fit-18dec k-compare-volume#14",
+   "old": [
+    {
+     "k": "jug",
+     "scale": false,
+     "jugs": [
+      0.88,
+      0.12
+     ]
+    },
+    {
+     "k": "pour",
+     "containers": [
+      "jug",
+      "cup"
+     ],
+     "levels": [
+      0.88,
+      0.12
+     ],
+     "mode": "pour"
+    },
+    {
+     "k": "unitmeasure",
+     "mode": "height",
+     "items": [
+      {
+       "name": "A",
+       "len": 9,
+       "color": "blue"
+      },
+      {
+       "name": "B",
+       "len": 1,
+       "color": "blue"
+      }
+     ]
+    }
+   ],
+   "new": [
+    {
+     "k": "jug",
+     "scale": false,
+     "jugs": [
+      0.88,
+      0.12
+     ]
+    },
+    {
+     "k": "pour",
+     "containers": [
+      "glass",
+      "glass"
+     ],
+     "levels": [
+      0.88,
+      0.12
+     ],
+     "mode": "pour"
+    },
+    {
+     "k": "unitmeasure",
+     "mode": "height",
+     "items": [
+      {
+       "name": "A",
+       "len": 9,
+       "color": "blue"
+      },
+      {
+       "name": "B",
+       "len": 1,
+       "color": "blue"
+      }
+     ]
+    }
+   ],
+   "why": [
+    "Same glasses with the problem's levels; a jug, cup and bucket are different sizes, so the higher water was not always more."
+   ],
+   "ctx": "he same, so higher water is more water. glass A has more. glass B has less.”</p></details>"
+  },
+  {
+   "q": "fit-18dec k-compare-volume#16",
+   "old": [
+    {
+     "k": "jug",
+     "scale": false,
+     "jugs": [
+      0.75,
+      0.35
+     ]
+    },
+    {
+     "k": "pour",
+     "containers": [
+      "jug",
+      "cup"
+     ],
+     "levels": [
+      0.75,
+      0.35
+     ],
+     "mode": "pour"
+    },
+    {
+     "k": "unitmeasure",
+     "mode": "height",
+     "items": [
+      {
+       "name": "A",
+       "len": 8,
+       "color": "blue"
+      },
+      {
+       "name": "B",
+       "len": 4,
+       "color": "blue"
+      }
+     ]
+    }
+   ],
+   "new": [
+    {
+     "k": "jug",
+     "scale": false,
+     "jugs": [
+      0.75,
+      0.35
+     ]
+    },
+    {
+     "k": "pour",
+     "containers": [
+      "jug",
+      "jug"
+     ],
+     "levels": [
+      0.75,
+      0.35
+     ],
+     "mode": "pour"
+    },
+    {
+     "k": "unitmeasure",
+     "mode": "height",
+     "items": [
+      {
+       "name": "A",
+       "len": 8,
+       "color": "blue"
+      },
+      {
+       "name": "B",
+       "len": 4,
+       "color": "blue"
+      }
+     ]
+    }
+   ],
+   "why": [
+    "Two same jugs with the problem's levels; a jug and a cup are different sizes, so the level did not show which has more."
+   ],
+   "ctx": "re the same, so higher water is more water. jug A has more. jug B has less.”</p></details>"
+  },
+  {
+   "q": "fit-18dec k-compare-volume#17",
+   "old": [
+    {
+     "k": "jug",
+     "scale": false,
+     "jugs": [
+      0.6,
+      0.2,
+      0.9
+     ]
+    },
+    {
+     "k": "pour",
+     "containers": [
+      "cup",
+      "jug",
+      "bucket"
+     ],
+     "levels": [
+      0.6,
+      0.2,
+      0.9
+     ],
+     "mode": "pour"
+    },
+    {
+     "k": "unitmeasure",
+     "mode": "height",
+     "items": [
+      {
+       "name": "A",
+       "len": 6,
+       "color": "blue"
+      },
+      {
+       "name": "B",
+       "len": 2,
+       "color": "blue"
+      },
+      {
+       "name": "C",
+       "len": 9,
+       "color": "blue"
+      }
+     ]
+    }
+   ],
+   "new": [
+    {
+     "k": "jug",
+     "scale": false,
+     "jugs": [
+      0.6,
+      0.2,
+      0.9
+     ]
+    },
+    {
+     "k": "pour",
+     "containers": [
+      "glass",
+      "glass",
+      "glass"
+     ],
+     "levels": [
+      0.6,
+      0.2,
+      0.9
+     ],
+     "mode": "pour"
+    },
+    {
+     "k": "unitmeasure",
+     "mode": "height",
+     "items": [
+      {
+       "name": "A",
+       "len": 6,
+       "color": "blue"
+      },
+      {
+       "name": "B",
+       "len": 2,
+       "color": "blue"
+      },
+      {
+       "name": "C",
+       "len": 9,
+       "color": "blue"
+      }
+     ]
+    }
+   ],
+   "why": [
+    "Same glasses with the problem's levels; a jug, cup and bucket are different sizes, so the higher water was not always more."
+   ],
+   "ctx": "2, 0.9]}]\"></div><h5>Teacher words</h5><p>“Least first: B, then A, then C.”</p></details>"
+  },
+  {
+   "q": "fit-18dec k-compare-volume#18",
+   "old": [
+    {
+     "k": "jug",
+     "scale": false,
+     "jugs": [
+      0.6,
+      0.6
+     ]
+    },
+    {
+     "k": "pour",
+     "containers": [
+      "jug",
+      "cup"
+     ],
+     "levels": [
+      0.6,
+      0.6
+     ],
+     "mode": "pour"
+    },
+    {
+     "k": "jug",
+     "value": 6,
+     "max": 10,
+     "step": 1,
+     "unit": "cups"
+    }
+   ],
+   "new": [
+    {
+     "k": "jug",
+     "scale": false,
+     "jugs": [
+      0.6,
+      0.6
+     ]
+    },
+    {
+     "k": "pour",
+     "containers": [
+      "wide glass",
+      "glass"
+     ],
+     "levels": [
+      0.6,
+      0.6
+     ],
+     "mode": "pour"
+    },
+    {
+     "k": "jug",
+     "value": 6,
+     "max": 10,
+     "step": 1,
+     "unit": "cups"
+    }
+   ],
+   "why": [
+    "Same height but A is wider, as the problem says; a jug and a cup did not show that."
+   ],
+   "ctx": ">Teacher words</h5><p>“Same height, but A is wider. Wider holds more water.”</p></details>"
+  },
+  {
+   "q": "fit-18dec k-compare-volume#19",
+   "old": [
+    {
+     "k": "jug",
+     "scale": false,
+     "jugs": [
+      0.3,
+      0.7
+     ]
+    },
+    {
+     "k": "pour",
+     "containers": [
+      "jug",
+      "cup"
+     ],
+     "levels": [
+      0.3,
+      0.7
+     ],
+     "mode": "pour"
+    },
+    {
+     "k": "unitmeasure",
+     "mode": "height",
+     "items": [
+      {
+       "name": "A",
+       "len": 3,
+       "color": "blue"
+      },
+      {
+       "name": "B",
+       "len": 7,
+       "color": "blue"
+      }
+     ]
+    }
+   ],
+   "new": [
+    {
+     "k": "jug",
+     "scale": false,
+     "jugs": [
+      0.3,
+      0.7
+     ]
+    },
+    {
+     "k": "pour",
+     "containers": [
+      "glass",
+      "glass"
+     ],
+     "levels": [
+      0.3,
+      0.7
+     ],
+     "mode": "pour"
+    },
+    {
+     "k": "unitmeasure",
+     "mode": "height",
+     "items": [
+      {
+       "name": "A",
+       "len": 3,
+       "color": "blue"
+      },
+      {
+       "name": "B",
+       "len": 7,
+       "color": "blue"
+      }
+     ]
+    }
+   ],
+   "why": [
+    "Same glasses with the problem's levels; a jug, cup and bucket are different sizes, so the higher water was not always more."
+   ],
+   "ctx": "</div><h5>Teacher words</h5><p>“A has less, so its water is lower than B's.”</p></details>"
+  },
+  {
+   "q": "fit-18dec k-compare-volume#20",
+   "old": [
+    {
+     "k": "jug",
+     "scale": false,
+     "jugs": [
+      0.5
+     ]
+    },
+    {
+     "k": "jug",
+     "value": 5,
+     "max": 10,
+     "step": 1,
+     "unit": "cups"
+    },
+    {
+     "k": "pour",
+     "containers": [
+      "cup"
+     ],
+     "levels": [
+      0.5
+     ],
+     "mode": "scoops",
+     "holds": [
+      5
+     ],
+     "scoop": "cup"
+    }
+   ],
+   "new": [
+    {
+     "k": "jug",
+     "scale": false,
+     "jugs": [
+      0.5
+     ]
+    },
+    {
+     "k": "jug",
+     "value": 5,
+     "max": 10,
+     "step": 1,
+     "unit": "cups"
+    }
+   ],
+   "why": [
+    "This problem is about half full; pour cannot ask for half and the set-up did not show it (the jug tool does)."
+   ],
+   "ctx": "0.5]}]\"></div><h5>Teacher words</h5><p>“Half full: water up to the middle.”</p></details>"
+  }
+ ],
+ "pk-visualise-from-different-positions": [
+  {
+   "q": "fit-18dec pk-visualise-from-different-positions#0",
+   "old": [
+    {
+     "k": "position",
+     "obj": "ball",
+     "hide": true
+    },
+    {
+     "k": "topview",
+     "items": [
+      [
+       1,
+       1,
+       "box"
+      ],
+      [
+       1,
+       0,
+       "ball"
+      ]
+     ],
+     "cols": 3,
+     "rows": 3,
+     "view": "side",
+     "from": "front",
+     "words": true
+    }
+   ],
+   "new": [
+    {
+     "k": "position",
+     "obj": "ball",
+     "hide": true
+    },
+    {
+     "k": "topview",
+     "items": [
+      [
+       1,
+       1,
+       "box"
+      ],
+      [
+       2,
+       1,
+       "ball"
+      ]
+     ],
+     "cols": 3,
+     "rows": 3,
+     "view": "side",
+     "from": "front",
+     "words": true
+    }
+   ],
+   "why": [
+    "Ball is next to the box, so it sits beside the box, not in front."
+   ],
+   "ctx": "}}\"></div><h5>Teacher words</h5><p>“Next to means at the side, not on top.”</p></details>"
+  },
+  {
+   "q": "fit-18dec pk-visualise-from-different-positions#6",
+   "old": [
+    {
+     "k": "topview",
+     "items": [
+      [
+       1,
+       1,
+       "box"
+      ],
+      [
+       1,
+       0,
+       "cat"
+      ]
+     ],
+     "cols": 3,
+     "rows": 3,
+     "view": "side",
+     "from": "front",
+     "words": true
+    },
+    {
+     "k": "topview",
+     "items": [
+      [
+       1,
+       1,
+       "box"
+      ],
+      [
+       1,
+       0,
+       "cat"
+      ]
+     ],
+     "cols": 3,
+     "rows": 3,
+     "view": "side",
+     "from": "back",
+     "words": true
+    },
+    {
+     "k": "position",
+     "obj": "teddy",
+     "hide": true
+    }
+   ],
+   "new": [
+    {
+     "k": "topview",
+     "items": [
+      [
+       1,
+       1,
+       "box"
+      ],
+      [
+       1,
+       2,
+       "cat"
+      ]
+     ],
+     "cols": 3,
+     "rows": 3,
+     "view": "side",
+     "from": "front",
+     "words": true
+    },
+    {
+     "k": "topview",
+     "items": [
+      [
+       1,
+       1,
+       "box"
+      ],
+      [
+       1,
+       2,
+       "cat"
+      ]
+     ],
+     "cols": 3,
+     "rows": 3,
+     "view": "side",
+     "from": "back",
+     "words": true
+    },
+    {
+     "k": "position",
+     "obj": "teddy",
+     "hide": true
+    }
+   ],
+   "why": [
+    "Cat is behind the box: hidden from the front, seen from the back."
+   ],
+   "ctx": " true}}\"></div><h5>Teacher words</h5><p>“If I move, now I can see the cat.”</p></details>"
+  }
+ ],
+ "g1-language-of-position": [
+  {
+   "q": "fit-18dec g1-language-of-position#0",
+   "old": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "circle",
+      "triangle",
+      "square"
+     ]
+    },
+    {
+     "k": "placescene",
+     "scene": "table",
+     "ask": "Which one is the triangle?",
+     "hide": true
+    },
+    {
+     "k": "geoboard",
+     "size": 5,
+     "shapes": [
+      [
+       [
+        0,
+        4
+       ],
+       [
+        4,
+        4
+       ],
+       [
+        2,
+        0
+       ]
+      ],
+      [
+       [
+        0,
+        0
+       ],
+       [
+        3,
+        0
+       ],
+       [
+        3,
+        3
+       ],
+       [
+        0,
+        3
+       ]
+      ]
+     ],
+     "show": [
+      "sides"
+     ]
+    }
+   ],
+   "new": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "circle",
+      "triangle",
+      "square"
+     ]
+    },
+    {
+     "k": "geoboard",
+     "size": 5,
+     "shapes": [
+      [
+       [
+        0,
+        4
+       ],
+       [
+        4,
+        4
+       ],
+       [
+        2,
+        0
+       ]
+      ],
+      [
+       [
+        0,
+        0
+       ],
+       [
+        3,
+        0
+       ],
+       [
+        3,
+        3
+       ],
+       [
+        0,
+        3
+       ]
+      ]
+     ],
+     "show": [
+      "sides"
+     ]
+    }
+   ],
+   "why": [
+    "Find the triangle (3 sides): a shape problem, not a position scene."
+   ],
+   "ctx": "quot;]}]\"></div><h5>Teacher words</h5><p>“A triangle has 3 straight sides.”</p></details>"
+  },
+  {
+   "q": "fit-18dec g1-language-of-position#1",
+   "old": [
+    {
+     "k": "position",
+     "obj": "teddy"
+    },
+    {
+     "k": "placescene",
+     "scene": "table",
+     "ask": "Is the cat on or under the table?",
+     "hide": true
+    }
+   ],
+   "new": [
+    {
+     "k": "position",
+     "obj": "teddy"
+    },
+    {
+     "k": "placescene",
+     "scene": "table",
+     "items": [
+      [
+       "cat",
+       "under",
+       "table"
+      ]
+     ],
+     "ask": "under",
+     "hide": true
+    }
+   ],
+   "why": [
+    "The cat is under the table: on or under, as in the problem."
+   ],
+   "ctx": "e}}\"></div><h5>Teacher words</h5><p>“Under means lower than the table top.”</p></details>"
+  },
+  {
+   "q": "fit-18dec g1-language-of-position#2",
+   "old": [
+    {
+     "k": "position",
+     "obj": "ball"
+    },
+    {
+     "k": "placescene",
+     "scene": "table",
+     "ask": "Which one is in the middle?",
+     "hide": true
+    },
+    {
+     "k": "gridmap",
+     "cols": 3,
+     "rows": 1,
+     "items": [
+      [
+       0,
+       0,
+       "ball"
+      ],
+      [
+       1,
+       0,
+       "car"
+      ],
+      [
+       2,
+       0,
+       "cat"
+      ]
+     ],
+     "char": "none"
+    }
+   ],
+   "new": [
+    {
+     "k": "position",
+     "obj": "ball"
+    },
+    {
+     "k": "gridmap",
+     "cols": 3,
+     "rows": 1,
+     "items": [
+      [
+       0,
+       0,
+       "ball"
+      ],
+      [
+       1,
+       0,
+       "car"
+      ],
+      [
+       2,
+       0,
+       "cat"
+      ]
+     ],
+     "char": "none"
+    }
+   ],
+   "why": [
+    "Left, right, middle, between, shelves or a grid: the Position scene has no left/right or row words and this set-up had no things; the other tools show it."
+   ],
+   "ctx": "ds</h5><p>“Between needs 2 things. The car is between the ball and the cat.”</p></details>"
+  },
+  {
+   "q": "fit-18dec g1-language-of-position#4",
+   "old": [
+    {
+     "k": "gridmap",
+     "cols": 4,
+     "rows": 1,
+     "items": [
+      [
+       0,
+       0,
+       "circle"
+      ],
+      [
+       1,
+       0,
+       "triangle"
+      ],
+      [
+       2,
+       0,
+       "square"
+      ],
+      [
+       3,
+       0,
+       "star"
+      ]
+     ],
+     "char": "none"
+    },
+    {
+     "k": "placescene",
+     "scene": "table",
+     "ask": "Circle the shape to the left of the square.",
+     "hide": true
+    },
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "circle",
+      "triangle",
+      "square",
+      "star"
+     ]
+    }
+   ],
+   "new": [
+    {
+     "k": "gridmap",
+     "cols": 4,
+     "rows": 1,
+     "items": [
+      [
+       0,
+       0,
+       "circle"
+      ],
+      [
+       1,
+       0,
+       "triangle"
+      ],
+      [
+       2,
+       0,
+       "square"
+      ],
+      [
+       3,
+       0,
+       "star"
+      ]
+     ],
+     "char": "none"
+    },
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "circle",
+      "triangle",
+      "square",
+      "star"
+     ]
+    }
+   ],
+   "why": [
+    "Left, right, middle, between, shelves or a grid: the Position scene has no left/right or row words and this set-up had no things; the other tools show it."
+   ],
+   "ctx": "ft and right are from our hands. The triangle is to the left of the square.”</p></details>"
+  },
+  {
+   "q": "fit-18dec g1-language-of-position#5",
+   "old": [
+    {
+     "k": "position",
+     "obj": "cup"
+    },
+    {
+     "k": "placescene",
+     "scene": "table",
+     "ask": "Circle the word.",
+     "hide": true
+    },
+    {
+     "k": "gridmap",
+     "cols": 1,
+     "rows": 2,
+     "items": [
+      [
+       0,
+       1,
+       "triangle"
+      ],
+      [
+       0,
+       0,
+       "square"
+      ]
+     ],
+     "char": "none"
+    }
+   ],
+   "new": [
+    {
+     "k": "position",
+     "obj": "cup"
+    },
+    {
+     "k": "gridmap",
+     "cols": 1,
+     "rows": 2,
+     "items": [
+      [
+       0,
+       1,
+       "triangle"
+      ],
+      [
+       0,
+       0,
+       "square"
+      ]
+     ],
+     "char": "none"
+    }
+   ],
+   "why": [
+    "One thing above another (shapes or shelves); the empty table scene does not show it; the grid map does."
+   ],
+   "ctx": "“Higher up is above. Lower down is below. The triangle is above the square.”</p></details>"
+  },
+  {
+   "q": "fit-18dec g1-language-of-position#6",
+   "old": [
+    {
+     "k": "position",
+     "obj": "car"
+    },
+    {
+     "k": "placescene",
+     "scene": "table",
+     "ask": "Circle 2 words.",
+     "hide": true
+    },
+    {
+     "k": "gridmap",
+     "cols": 3,
+     "rows": 1,
+     "items": [
+      [
+       0,
+       0,
+       "cup"
+      ],
+      [
+       1,
+       0,
+       "car"
+      ],
+      [
+       2,
+       0,
+       "bucket"
+      ]
+     ],
+     "char": "none"
+    }
+   ],
+   "new": [
+    {
+     "k": "position",
+     "obj": "car"
+    },
+    {
+     "k": "gridmap",
+     "cols": 3,
+     "rows": 1,
+     "items": [
+      [
+       0,
+       0,
+       "cup"
+      ],
+      [
+       1,
+       0,
+       "car"
+      ],
+      [
+       2,
+       0,
+       "bucket"
+      ]
+     ],
+     "char": "none"
+    }
+   ],
+   "why": [
+    "Left, right, middle, between, shelves or a grid: the Position scene has no left/right or row words and this set-up had no things; the other tools show it."
+   ],
+   "ctx": "</h5><p>“Between needs 2 things. The car is between the cup and the bucket.”</p></details>"
+  },
+  {
+   "q": "fit-18dec g1-language-of-position#7",
+   "old": [
+    {
+     "k": "position",
+     "obj": "ball"
+    },
+    {
+     "k": "placescene",
+     "scene": "table",
+     "ask": "Circle the animal to the right of the frog.",
+     "hide": true
+    },
+    {
+     "k": "gridmap",
+     "cols": 3,
+     "rows": 1,
+     "items": [
+      [
+       0,
+       0,
+       "dog"
+      ],
+      [
+       1,
+       0,
+       "frog"
+      ],
+      [
+       2,
+       0,
+       "cat"
+      ]
+     ],
+     "char": "none"
+    }
+   ],
+   "new": [
+    {
+     "k": "position",
+     "obj": "ball"
+    },
+    {
+     "k": "gridmap",
+     "cols": 3,
+     "rows": 1,
+     "items": [
+      [
+       0,
+       0,
+       "dog"
+      ],
+      [
+       1,
+       0,
+       "frog"
+      ],
+      [
+       2,
+       0,
+       "cat"
+      ]
+     ],
+     "char": "none"
+    }
+   ],
+   "why": [
+    "Left, right, middle, between, shelves or a grid: the Position scene has no left/right or row words and this set-up had no things; the other tools show it."
+   ],
+   "ctx": "<p>“Left and right are from our hands. The cat is to the right of the frog.”</p></details>"
+  },
+  {
+   "q": "fit-18dec g1-language-of-position#8",
+   "old": [
+    {
+     "k": "position",
+     "obj": "ball"
+    },
+    {
+     "k": "placescene",
+     "scene": "table",
+     "ask": "Circle the word.",
+     "hide": true
+    },
+    {
+     "k": "gridmap",
+     "cols": 1,
+     "rows": 2,
+     "items": [
+      [
+       0,
+       1,
+       "book"
+      ],
+      [
+       0,
+       0,
+       "ball"
+      ]
+     ],
+     "char": "none"
+    }
+   ],
+   "new": [
+    {
+     "k": "position",
+     "obj": "ball"
+    },
+    {
+     "k": "gridmap",
+     "cols": 1,
+     "rows": 2,
+     "items": [
+      [
+       0,
+       1,
+       "book"
+      ],
+      [
+       0,
+       0,
+       "ball"
+      ]
+     ],
+     "char": "none"
+    }
+   ],
+   "why": [
+    "One thing above another (shapes or shelves); the empty table scene does not show it; the grid map does."
+   ],
+   "ctx": "h5><p>“Higher up is above. Lower down is below. The book is above the ball.”</p></details>"
+  },
+  {
+   "q": "fit-18dec g1-language-of-position#9",
+   "old": [
+    {
+     "k": "position",
+     "obj": "apple"
+    },
+    {
+     "k": "placescene",
+     "scene": "table",
+     "ask": "Tiny says: “The pear is to the right of the ball.” Circle True or False.",
+     "hide": true
+    },
+    {
+     "k": "gridmap",
+     "cols": 2,
+     "rows": 1,
+     "items": [
+      [
+       0,
+       0,
+       "pear"
+      ],
+      [
+       1,
+       0,
+       "ball"
+      ]
+     ],
+     "char": "none"
+    }
+   ],
+   "new": [
+    {
+     "k": "position",
+     "obj": "apple"
+    },
+    {
+     "k": "gridmap",
+     "cols": 2,
+     "rows": 1,
+     "items": [
+      [
+       0,
+       0,
+       "pear"
+      ],
+      [
+       1,
+       0,
+       "ball"
+      ]
+     ],
+     "char": "none"
+    }
+   ],
+   "why": [
+    "Left, right, middle, between, shelves or a grid: the Position scene has no left/right or row words and this set-up had no things; the other tools show it."
+   ],
+   "ctx": "<p>“Left and right are from our hands. The pear is to the left of the ball.”</p></details>"
+  },
+  {
+   "q": "fit-18dec g1-language-of-position#10",
+   "old": [
+    {
+     "k": "gridmap",
+     "size": 3,
+     "items": [
+      [
+       1,
+       1,
+       "ball"
+      ],
+      [
+       0,
+       0,
+       "car"
+      ]
+     ],
+     "char": "star",
+     "start": [
+      0,
+      2
+     ],
+     "mode": "arrows"
+    },
+    {
+     "k": "placescene",
+     "scene": "table",
+     "ask": "Draw a star above the ball.",
+     "hide": true
+    }
+   ],
+   "new": [
+    {
+     "k": "gridmap",
+     "size": 3,
+     "items": [
+      [
+       1,
+       1,
+       "ball"
+      ],
+      [
+       0,
+       0,
+       "car"
+      ]
+     ],
+     "char": "star",
+     "start": [
+      0,
+      2
+     ],
+     "mode": "arrows"
+    }
+   ],
+   "why": [
+    "Draw on a grid; the grid map fits, the table scene does not."
+   ],
+   "ctx": "v><h5>Teacher words</h5><p>“Above is the box higher up, in the same column.”</p></details>"
+  },
+  {
+   "q": "fit-18dec g1-language-of-position#11",
+   "old": [
+    {
+     "k": "position",
+     "obj": "apple"
+    },
+    {
+     "k": "placescene",
+     "scene": "table",
+     "ask": "Circle the thing to the left of the ball.",
+     "hide": true
+    },
+    {
+     "k": "gridmap",
+     "cols": 3,
+     "rows": 1,
+     "items": [
+      [
+       0,
+       0,
+       "apple"
+      ],
+      [
+       1,
+       0,
+       "ball"
+      ],
+      [
+       2,
+       0,
+       "car"
+      ]
+     ],
+     "char": "none"
+    }
+   ],
+   "new": [
+    {
+     "k": "position",
+     "obj": "apple"
+    },
+    {
+     "k": "gridmap",
+     "cols": 3,
+     "rows": 1,
+     "items": [
+      [
+       0,
+       0,
+       "apple"
+      ],
+      [
+       1,
+       0,
+       "ball"
+      ],
+      [
+       2,
+       0,
+       "car"
+      ]
+     ],
+     "char": "none"
+    }
+   ],
+   "why": [
+    "Left, right, middle, between, shelves or a grid: the Position scene has no left/right or row words and this set-up had no things; the other tools show it."
+   ],
+   "ctx": "p>“Left and right are from our hands. The apple is to the left of the ball.”</p></details>"
+  },
+  {
+   "q": "fit-18dec g1-language-of-position#12",
+   "old": [
+    {
+     "k": "position",
+     "obj": "ball"
+    },
+    {
+     "k": "placescene",
+     "scene": "table",
+     "ask": "Circle the word.",
+     "hide": true
+    },
+    {
+     "k": "gridmap",
+     "cols": 1,
+     "rows": 2,
+     "items": [
+      [
+       0,
+       1,
+       "cat"
+      ],
+      [
+       0,
+       0,
+       "dog"
+      ]
+     ],
+     "char": "none"
+    }
+   ],
+   "new": [
+    {
+     "k": "position",
+     "obj": "ball"
+    },
+    {
+     "k": "gridmap",
+     "cols": 1,
+     "rows": 2,
+     "items": [
+      [
+       0,
+       1,
+       "cat"
+      ],
+      [
+       0,
+       0,
+       "dog"
+      ]
+     ],
+     "char": "none"
+    }
+   ],
+   "why": [
+    "One thing above another (shapes or shelves); the empty table scene does not show it; the grid map does."
+   ],
+   "ctx": "</h5><p>“Higher up is above. Lower down is below. The cat is above the dog.”</p></details>"
+  },
+  {
+   "q": "fit-18dec g1-language-of-position#13",
+   "old": [
+    {
+     "k": "gridmap",
+     "cols": 2,
+     "rows": 1,
+     "items": [
+      [
+       0,
+       0,
+       "square"
+      ],
+      [
+       1,
+       0,
+       "circle"
+      ]
+     ],
+     "char": "none"
+    },
+    {
+     "k": "placescene",
+     "scene": "table",
+     "ask": "Tiny says: “The circle is to the left of the square.” Circle True or False.",
+     "hide": true
+    },
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "square",
+      "circle"
+     ]
+    }
+   ],
+   "new": [
+    {
+     "k": "gridmap",
+     "cols": 2,
+     "rows": 1,
+     "items": [
+      [
+       0,
+       0,
+       "square"
+      ],
+      [
+       1,
+       0,
+       "circle"
+      ]
+     ],
+     "char": "none"
+    },
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "square",
+      "circle"
+     ]
+    }
+   ],
+   "why": [
+    "Left, right, middle, between, shelves or a grid: the Position scene has no left/right or row words and this set-up had no things; the other tools show it."
+   ],
+   "ctx": "eft and right are from our hands. The circle is to the right of the square.”</p></details>"
+  },
+  {
+   "q": "fit-18dec g1-language-of-position#14",
+   "old": [
+    {
+     "k": "gridmap",
+     "cols": 1,
+     "rows": 4,
+     "items": [
+      [
+       0,
+       3,
+       "yellow"
+      ],
+      [
+       0,
+       2,
+       "red"
+      ],
+      [
+       0,
+       1,
+       "blue"
+      ],
+      [
+       0,
+       0,
+       "green"
+      ]
+     ],
+     "char": "none"
+    },
+    {
+     "k": "placescene",
+     "scene": "table",
+     "ask": "Color the tower. 1. Green is at the bottom. 2. Yellow is on top. 3. Red is below yellow. 4. Blue is between green and red.",
+     "hide": true
+    },
+    {
+     "k": "cube"
+    }
+   ],
+   "new": [
+    {
+     "k": "gridmap",
+     "cols": 1,
+     "rows": 4,
+     "items": [
+      [
+       0,
+       3,
+       "yellow"
+      ],
+      [
+       0,
+       2,
+       "red"
+      ],
+      [
+       0,
+       1,
+       "blue"
+      ],
+      [
+       0,
+       0,
+       "green"
+      ]
+     ],
+     "char": "none"
+    },
+    {
+     "k": "cube"
+    }
+   ],
+   "why": [
+    "Color a 4-block tower from clues; a table scene does not fit; the grid map shows the tower."
+   ],
+   "ctx": "5><p>“Do the clues we know first. Blue fills the gap between green and red.”</p></details>"
+  },
+  {
+   "q": "fit-18dec g1-language-of-position#16",
+   "old": [
+    {
+     "k": "gridmap",
+     "cols": 2,
+     "rows": 1,
+     "items": [
+      [
+       0,
+       0,
+       "apple"
+      ],
+      [
+       1,
+       0,
+       "banana"
+      ]
+     ],
+     "char": "none"
+    },
+    {
+     "k": "placescene",
+     "scene": "table",
+     "ask": "Tiny says: “The apple is to the right of the banana.” Circle True or False.",
+     "hide": true
+    }
+   ],
+   "new": [
+    {
+     "k": "gridmap",
+     "cols": 2,
+     "rows": 1,
+     "items": [
+      [
+       0,
+       0,
+       "apple"
+      ],
+      [
+       1,
+       0,
+       "banana"
+      ]
+     ],
+     "char": "none"
+    }
+   ],
+   "why": [
+    "Left, right, middle, between, shelves or a grid: the Position scene has no left/right or row words and this set-up had no things; the other tools show it."
+   ],
+   "ctx": "“Left and right are from our hands. The apple is to the left of the banana.”</p></details>"
+  },
+  {
+   "q": "fit-18dec g1-language-of-position#17",
+   "old": [
+    {
+     "k": "position",
+     "obj": "ball"
+    },
+    {
+     "k": "placescene",
+     "scene": "table",
+     "ask": "Circle the animal between the cat and the frog.",
+     "hide": true
+    },
+    {
+     "k": "gridmap",
+     "cols": 3,
+     "rows": 1,
+     "items": [
+      [
+       0,
+       0,
+       "cat"
+      ],
+      [
+       1,
+       0,
+       "bird"
+      ],
+      [
+       2,
+       0,
+       "frog"
+      ]
+     ],
+     "char": "none"
+    }
+   ],
+   "new": [
+    {
+     "k": "position",
+     "obj": "ball"
+    },
+    {
+     "k": "gridmap",
+     "cols": 3,
+     "rows": 1,
+     "items": [
+      [
+       0,
+       0,
+       "cat"
+      ],
+      [
+       1,
+       0,
+       "bird"
+      ],
+      [
+       2,
+       0,
+       "frog"
+      ]
+     ],
+     "char": "none"
+    }
+   ],
+   "why": [
+    "Left, right, middle, between, shelves or a grid: the Position scene has no left/right or row words and this set-up had no things; the other tools show it."
+   ],
+   "ctx": "s</h5><p>“Between needs 2 things. The bird is between the cat and the frog.”</p></details>"
+  },
+  {
+   "q": "fit-18dec g1-language-of-position#18",
+   "old": [
+    {
+     "k": "position",
+     "obj": "teddy"
+    },
+    {
+     "k": "placescene",
+     "scene": "table",
+     "ask": "Look at the cat. Circle the word.",
+     "hide": true
+    }
+   ],
+   "new": [
+    {
+     "k": "position",
+     "obj": "teddy"
+    },
+    {
+     "k": "placescene",
+     "scene": "table",
+     "items": [
+      [
+       "cat",
+       "below",
+       "table"
+      ]
+     ],
+     "ask": "below",
+     "hide": true
+    }
+   ],
+   "why": [
+    "The cat is below (under) the table: circle below, as in the problem."
+   ],
+   "ctx": "<h5>Teacher words</h5><p>“Below means lower down. Behind means at the back.”</p></details>"
+  },
+  {
+   "q": "fit-18dec g1-language-of-position#19",
+   "old": [
+    {
+     "k": "gridmap",
+     "size": 3,
+     "items": [
+      [
+       1,
+       1,
+       "car"
+      ],
+      [
+       0,
+       2,
+       "star"
+      ]
+     ],
+     "char": "ball",
+     "start": [
+      0,
+      0
+     ],
+     "mode": "arrows"
+    },
+    {
+     "k": "placescene",
+     "scene": "table",
+     "ask": "Draw a circle to the right of the car.",
+     "hide": true
+    }
+   ],
+   "new": [
+    {
+     "k": "gridmap",
+     "size": 3,
+     "items": [
+      [
+       1,
+       1,
+       "car"
+      ],
+      [
+       0,
+       2,
+       "star"
+      ]
+     ],
+     "char": "ball",
+     "start": [
+      0,
+      0
+     ],
+     "mode": "arrows"
+    }
+   ],
+   "why": [
+    "Draw on a grid; the grid map fits, the table scene does not."
+   ],
+   "ctx": "></div><h5>Teacher words</h5><p>“Right is the side that is not the L-hand.”</p></details>"
+  },
+  {
+   "q": "fit-18dec g1-language-of-position#20",
+   "old": [
+    {
+     "k": "gridmap",
+     "cols": 5,
+     "rows": 1,
+     "items": [
+      [
+       0,
+       0,
+       "triangle"
+      ],
+      [
+       1,
+       0,
+       "circle"
+      ],
+      [
+       2,
+       0,
+       "square"
+      ],
+      [
+       3,
+       0,
+       "star"
+      ],
+      [
+       4,
+       0,
+       "heart"
+      ]
+     ],
+     "char": "none"
+    },
+    {
+     "k": "placescene",
+     "scene": "table",
+     "ask": "Find the shape. It is to the right of the circle. It is to the left of the star.",
+     "hide": true
+    },
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "triangle",
+      "circle",
+      "square",
+      "star"
+     ]
+    }
+   ],
+   "new": [
+    {
+     "k": "gridmap",
+     "cols": 5,
+     "rows": 1,
+     "items": [
+      [
+       0,
+       0,
+       "triangle"
+      ],
+      [
+       1,
+       0,
+       "circle"
+      ],
+      [
+       2,
+       0,
+       "square"
+      ],
+      [
+       3,
+       0,
+       "star"
+      ],
+      [
+       4,
+       0,
+       "heart"
+      ]
+     ],
+     "char": "none"
+    },
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "triangle",
+      "circle",
+      "square",
+      "star"
+     ]
+    }
+   ],
+   "why": [
+    "Left, right, middle, between, shelves or a grid: the Position scene has no left/right or row words and this set-up had no things; the other tools show it."
+   ],
+   "ctx": "it both clues. Only the square is right of the circle AND left of the star.”</p></details>"
+  },
+  {
+   "q": "fit-18dec g1-language-of-position#21",
+   "old": [
+    {
+     "k": "gridmap",
+     "cols": 3,
+     "rows": 1,
+     "items": [
+      [
+       0,
+       0,
+       "book"
+      ],
+      [
+       1,
+       0,
+       "ball"
+      ],
+      [
+       2,
+       0,
+       "can"
+      ]
+     ],
+     "char": "none"
+    },
+    {
+     "k": "placescene",
+     "scene": "table",
+     "ask": "Circle 2 words.",
+     "hide": true
+    }
+   ],
+   "new": [
+    {
+     "k": "gridmap",
+     "cols": 3,
+     "rows": 1,
+     "items": [
+      [
+       0,
+       0,
+       "book"
+      ],
+      [
+       1,
+       0,
+       "ball"
+      ],
+      [
+       2,
+       0,
+       "can"
+      ]
+     ],
+     "char": "none"
+    }
+   ],
+   "why": [
+    "Left, right, middle, between, shelves or a grid: the Position scene has no left/right or row words and this set-up had no things; the other tools show it."
+   ],
+   "ctx": "s</h5><p>“Between needs 2 things. The ball is between the book and the can.”</p></details>"
+  }
+ ],
+ "pk-explain-shape-arrangements": [
+  {
+   "q": "fit-18dec pk-explain-shape-arrangements#3",
+   "old": [
+    {
+     "k": "shapepicture",
+     "picture": [
+      {
+       "name": "triangle",
+       "x": 0,
+       "y": 0
+      },
+      {
+       "name": "square",
+       "x": 1,
+       "y": 0
+      },
+      {
+       "name": "circle",
+       "x": 2,
+       "y": 0
+      }
+     ],
+     "mode": "describe",
+     "ask": "between"
+    },
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "triangle",
+      "square",
+      "circle"
+     ]
+    },
+    {
+     "k": "placescene",
+     "scene": "table",
+     "items": [
+      [
+       "square",
+       "between",
+       "triangle",
+       "circle"
+      ]
+     ],
+     "ask": "between",
+     "hide": true
+    }
+   ],
+   "new": [
+    {
+     "k": "shapepicture",
+     "picture": [
+      {
+       "name": "triangle",
+       "x": 0,
+       "y": 0
+      },
+      {
+       "name": "square",
+       "x": 1,
+       "y": 0
+      },
+      {
+       "name": "circle",
+       "x": 2,
+       "y": 0
+      }
+     ],
+     "mode": "describe",
+     "ask": "between"
+    },
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "triangle",
+      "square",
+      "circle"
+     ]
+    }
+   ],
+   "why": [
+    "Between: the scene reads only 1 place (the square lands on the triangle, no circle). The shape picture already shows the square between the red triangle and the yellow circle."
+   ],
+   "ctx": "cher words</h5><p>“One shape on each side: the blue square is between them.”</p></details>"
+  },
+  {
+   "q": "fit-18dec pk-explain-shape-arrangements#4",
+   "old": [
+    {
+     "k": "shapepicture",
+     "picture": [
+      {
+       "name": "square",
+       "x": 0,
+       "y": 0
+      },
+      {
+       "name": "circle",
+       "x": 0,
+       "y": 1
+      }
+     ],
+     "mode": "describe",
+     "ask": "below"
+    },
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "square",
+      "circle"
+     ]
+    },
+    {
+     "k": "placescene",
+     "scene": "table",
+     "items": [
+      [
+       "circle",
+       "below",
+       "square"
+      ]
+     ],
+     "ask": "below",
+     "hide": true
+    }
+   ],
+   "new": [
+    {
+     "k": "shapepicture",
+     "picture": [
+      {
+       "name": "square",
+       "x": 0,
+       "y": 0
+      },
+      {
+       "name": "circle",
+       "x": 0,
+       "y": 1
+      }
+     ],
+     "mode": "describe",
+     "ask": "purple circle"
+    },
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "square",
+      "circle"
+     ]
+    },
+    {
+     "k": "placescene",
+     "scene": "table",
+     "items": [
+      [
+       "circle",
+       "below",
+       "square"
+      ]
+     ],
+     "ask": "below",
+     "hide": true
+    }
+   ],
+   "why": [
+    "Ask \"purple circle\" so the picture shows the purple circle below the blue square, as the problem says (ask \"below\" gave a yellow circle). Below scene kept."
+   ],
+   "ctx": "5>Teacher words</h5><p>“The square is higher up, so the circle is below it.”</p></details>"
+  },
+  {
+   "q": "fit-18dec pk-explain-shape-arrangements#6",
+   "old": [
+    {
+     "k": "shapepicture",
+     "picture": [
+      {
+       "name": "square",
+       "x": 0,
+       "y": 0
+      },
+      {
+       "name": "triangle",
+       "x": 1,
+       "y": 0
+      },
+      {
+       "name": "circle",
+       "x": 0,
+       "y": 1
+      },
+      {
+       "name": "rectangle",
+       "x": 1,
+       "y": 1
+      }
+     ],
+     "mode": "describe",
+     "ask": "a square"
+    },
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "square",
+      "triangle",
+      "circle",
+      "rectangle"
+     ]
+    },
+    {
+     "k": "patternblocks",
+     "pieces": [
+      "square",
+      "triangle"
+     ]
+    }
+   ],
+   "new": [
+    {
+     "k": "shapepicture",
+     "picture": [
+      {
+       "name": "triangle",
+       "x": 0,
+       "y": 1
+      },
+      {
+       "name": "square",
+       "x": 0,
+       "y": 0
+      },
+      {
+       "name": "triangle",
+       "x": 1,
+       "y": 0
+      },
+      {
+       "name": "circle",
+       "x": 1,
+       "y": 1
+      }
+     ],
+     "mode": "describe",
+     "ask": "orange square"
+    },
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "square",
+      "triangle",
+      "circle",
+      "rectangle"
+     ]
+    },
+    {
+     "k": "patternblocks",
+     "pieces": [
+      "square",
+      "triangle"
+     ]
+    }
+   ],
+   "why": [
+    "The orange square next to the purple triangle, as in the problem (old ask gave a blue square next to a red triangle)."
+   ],
+   "ctx": "]\"></div><h5>Teacher words</h5><p>“Next to what? Say the shape that helps.”</p></details>"
+  },
+  {
+   "q": "fit-18dec pk-explain-shape-arrangements#11",
+   "old": [
+    {
+     "k": "shapepicture",
+     "picture": [
+      {
+       "name": "triangle",
+       "x": 0,
+       "y": 0
+      },
+      {
+       "name": "square",
+       "x": 0,
+       "y": 1
+      },
+      {
+       "name": "rectangle",
+       "x": 1,
+       "y": 1
+      },
+      {
+       "name": "circle",
+       "x": 2,
+       "y": 1
+      }
+     ],
+     "mode": "describe",
+     "ask": "the square"
+    },
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "triangle",
+      "circle",
+      "square",
+      "rectangle"
+     ]
+    },
+    {
+     "k": "placescene",
+     "scene": "table",
+     "items": [
+      [
+       "square",
+       "below",
+       "triangle"
+      ],
+      [
+       "square",
+       "next to",
+       "rectangle"
+      ]
+     ],
+     "ask": "where",
+     "hide": true
+    }
+   ],
+   "new": [
+    {
+     "k": "shapepicture",
+     "picture": [
+      {
+       "name": "triangle",
+       "x": 0,
+       "y": 0
+      },
+      {
+       "name": "square",
+       "x": 0,
+       "y": 1
+      },
+      {
+       "name": "rectangle",
+       "x": 1,
+       "y": 1
+      },
+      {
+       "name": "circle",
+       "x": 2,
+       "y": 1
+      }
+     ],
+     "mode": "describe",
+     "ask": "the square"
+    },
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "triangle",
+      "circle",
+      "square",
+      "rectangle"
+     ]
+    },
+    {
+     "k": "placescene",
+     "scene": "table",
+     "items": [
+      [
+       "square",
+       "below",
+       "triangle"
+      ],
+      [
+       "square",
+       "next to",
+       "rectangle"
+      ]
+     ],
+     "ask": "below, next to",
+     "hide": true
+    }
+   ],
+   "why": [
+    "Square below the triangle and next to the rectangle (2 ways); ask \"where\" found no answer, now asks both words. Shape picture kept."
+   ],
+   "ctx": "ords</h5><p>“The square is below the triangle. It is next to the rectangle.”</p></details>"
+  }
+ ],
+ "g5-line-graphs": [
+  {
+   "q": "fit-18dec g5-line-graphs#0",
+   "old": [
+    {
+     "k": "linegraph",
+     "xs": [
+      2,
+      3
+     ],
+     "ys": [
+      8,
+      8
+     ]
+    },
+    {
+     "k": "coordgrid",
+     "xmax": 6,
+     "ymax": 20,
+     "points": [
+      [
+       2,
+       8,
+       ""
+      ],
+      [
+       3,
+       8,
+       ""
+      ]
+     ]
+    },
+    {
+     "k": "datatable",
+     "cols": [
+      "1",
+      "2"
+     ],
+     "rows": [
+      "x",
+      "y"
+     ],
+     "data": [
+      [
+       2,
+       3
+      ],
+      [
+       8,
+       8
+      ]
+     ]
+    }
+   ],
+   "new": [
+    {
+     "k": "coordgrid",
+     "xmax": 6,
+     "ymax": 20,
+     "points": [
+      [
+       2,
+       8,
+       ""
+      ],
+      [
+       3,
+       8,
+       ""
+      ]
+     ]
+    },
+    {
+     "k": "datatable",
+     "cols": [
+      "1",
+      "2"
+     ],
+     "rows": [
+      "x",
+      "y"
+     ],
+     "data": [
+      [
+       2,
+       3
+      ],
+      [
+       8,
+       8
+      ]
+     ]
+    }
+   ],
+   "why": [
+    "Read a flat part of a given graph; the plot tool shows the point values (same y) at load, giving the answer."
+   ],
+   "ctx": "cher words</h5><p>“Flat line: the distance does not change. The bike stops.”</p></details>"
+  },
+  {
+   "q": "fit-18dec g5-line-graphs#2",
+   "old": [
+    {
+     "k": "linegraph",
+     "xs": [
+      1,
+      4
+     ],
+     "ys": [
+      4,
+      9
+     ]
+    },
+    {
+     "k": "coordgrid",
+     "xmax": 6,
+     "ymax": 16,
+     "points": [
+      [
+       1,
+       4,
+       ""
+      ],
+      [
+       4,
+       9,
+       ""
+      ]
+     ]
+    },
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 10,
+     "jumps": [
+      [
+       4,
+       9,
+       "+ 5"
+      ]
+     ]
+    }
+   ],
+   "new": [
+    {
+     "k": "coordgrid",
+     "xmax": 6,
+     "ymax": 16,
+     "points": [
+      [
+       1,
+       4,
+       ""
+      ],
+      [
+       4,
+       9,
+       ""
+      ]
+     ]
+    },
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 10,
+     "jumps": [
+      [
+       4,
+       9,
+       "+ 5"
+      ]
+     ]
+    }
+   ],
+   "why": [
+    "Read 2 points and subtract (9 - 4 = 5); the plot tool shows 4 and 9 at load."
+   ],
+   "ctx": "\"></div><h5>Teacher words</h5><p>“Read 2 points, then find the difference.”</p></details>"
+  },
+  {
+   "q": "fit-18dec g5-line-graphs#3",
+   "old": [
+    {
+     "k": "linegraph",
+     "xs": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "ys": [
+      20,
+      24,
+      30,
+      32,
+      28
+     ]
+    },
+    {
+     "k": "coordgrid",
+     "xmax": 5,
+     "ymax": 35,
+     "points": [
+      [
+       1,
+       20,
+       ""
+      ],
+      [
+       2,
+       24,
+       ""
+      ],
+      [
+       3,
+       30,
+       ""
+      ],
+      [
+       4,
+       32,
+       ""
+      ],
+      [
+       5,
+       28,
+       ""
+      ]
+     ],
+     "plot": true
+    },
+    {
+     "k": "datatable",
+     "cols": [
+      "Time",
+      "Temp (°C)"
+     ],
+     "data": [
+      [
+       "8:00",
+       20
+      ],
+      [
+       "10:00",
+       24
+      ],
+      [
+       "12:00",
+       30
+      ],
+      [
+       "14:00",
+       32
+      ],
+      [
+       "16:00",
+       28
+      ]
+     ]
+    }
+   ],
+   "new": [
+    {
+     "k": "linegraph",
+     "xs": [
+      8,
+      10,
+      12,
+      14,
+      16
+     ],
+     "ys": [
+      20,
+      24,
+      30,
+      32,
+      28
+     ]
+    },
+    {
+     "k": "coordgrid",
+     "xmax": 5,
+     "ymax": 35,
+     "points": [
+      [
+       1,
+       20,
+       ""
+      ],
+      [
+       2,
+       24,
+       ""
+      ],
+      [
+       3,
+       30,
+       ""
+      ],
+      [
+       4,
+       32,
+       ""
+      ],
+      [
+       5,
+       28,
+       ""
+      ]
+     ],
+     "plot": true
+    },
+    {
+     "k": "datatable",
+     "cols": [
+      "Time",
+      "Temp (°C)"
+     ],
+     "data": [
+      [
+       "8:00",
+       20
+      ],
+      [
+       "10:00",
+       24
+      ],
+      [
+       "12:00",
+       30
+      ],
+      [
+       "14:00",
+       32
+      ],
+      [
+       "16:00",
+       28
+      ]
+     ]
+    }
+   ],
+   "why": [
+    "Draw the temperature graph; x now the hours 8, 10, 12, 14, 16 (8:00 to 16:00), not 1 to 5."
+   ],
+   "ctx": "]\"></div><h5>Teacher words</h5><p>“Each time and temperature is one point.”</p></details>"
+  },
+  {
+   "q": "fit-18dec g5-line-graphs#5",
+   "old": [
+    {
+     "k": "linegraph",
+     "xs": [
+      2,
+      3
+     ],
+     "ys": [
+      30,
+      30
+     ]
+    },
+    {
+     "k": "coordgrid",
+     "xmax": 6,
+     "ymax": 50,
+     "points": [
+      [
+       2,
+       30,
+       ""
+      ],
+      [
+       3,
+       30,
+       ""
+      ]
+     ]
+    },
+    {
+     "k": "datatable",
+     "cols": [
+      "1",
+      "2"
+     ],
+     "rows": [
+      "x",
+      "y"
+     ],
+     "data": [
+      [
+       2,
+       3
+      ],
+      [
+       30,
+       30
+      ]
+     ]
+    }
+   ],
+   "new": [
+    {
+     "k": "coordgrid",
+     "xmax": 6,
+     "ymax": 50,
+     "points": [
+      [
+       2,
+       30,
+       ""
+      ],
+      [
+       3,
+       30,
+       ""
+      ]
+     ]
+    },
+    {
+     "k": "datatable",
+     "cols": [
+      "1",
+      "2"
+     ],
+     "rows": [
+      "x",
+      "y"
+     ],
+     "data": [
+      [
+       2,
+       3
+      ],
+      [
+       30,
+       30
+      ]
+     ]
+    }
+   ],
+   "why": [
+    "Read a flat part of a given graph; the plot tool shows the point values (same y) at load, giving the answer."
+   ],
+   "ctx": "]]}]\"></div><h5>Teacher words</h5><p>“Flat line: the water stays the same.”</p></details>"
+  },
+  {
+   "q": "fit-18dec g5-line-graphs#6",
+   "old": [
+    {
+     "k": "linegraph",
+     "xs": [
+      3,
+      3
+     ],
+     "ys": [
+      10,
+      25
+     ]
+    },
+    {
+     "k": "coordgrid",
+     "xmax": 6,
+     "ymax": 40,
+     "points": [
+      [
+       3,
+       25,
+       ""
+      ],
+      [
+       3,
+       10,
+       ""
+      ]
+     ]
+    },
+    {
+     "k": "numberline",
+     "from": 5,
+     "to": 30,
+     "jumps": [
+      [
+       10,
+       20,
+       "+ 10"
+      ],
+      [
+       20,
+       25,
+       "+ 5"
+      ]
+     ]
+    }
+   ],
+   "new": [
+    {
+     "k": "coordgrid",
+     "xmax": 6,
+     "ymax": 40,
+     "points": [
+      [
+       3,
+       25,
+       ""
+      ],
+      [
+       3,
+       10,
+       ""
+      ]
+     ]
+    },
+    {
+     "k": "numberline",
+     "from": 5,
+     "to": 30,
+     "jumps": [
+      [
+       10,
+       20,
+       "+ 10"
+      ],
+      [
+       20,
+       25,
+       "+ 5"
+      ]
+     ]
+    }
+   ],
+   "why": [
+    "Compare 2 lines in March (25 - 10); joining (3,10) to (3,25) is not a line graph; the tool shows the values."
+   ],
+   "ctx": "\"></div><h5>Teacher words</h5><p>“Read both lines at March, then subtract.”</p></details>"
+  }
+ ],
+ "k-write-number-sentences": [
+  {
+   "q": "fit-18dec k-write-number-sentences#4",
+   "old": [
+    {
+     "k": "partwhole",
+     "whole": "?",
+     "parts": [
+      2,
+      3
+     ],
+     "answer": 5
+    },
+    {
+     "k": "tenframe",
+     "count": 2,
+     "count2": 3
+    },
+    {
+     "k": "equationbalance",
+     "left": "2 + 3",
+     "right": "5",
+     "show": "cubes"
+    }
+   ],
+   "new": [
+    {
+     "k": "partwhole",
+     "whole": "?",
+     "parts": [
+      2,
+      3
+     ],
+     "answer": 5
+    },
+    {
+     "k": "tenframe",
+     "count": 2,
+     "count2": 3
+    },
+    {
+     "k": "equationbalance",
+     "left": "2 + 3",
+     "right": "?",
+     "show": "cubes",
+     "answer": 5
+    }
+   ],
+   "why": [
+    "The class finds the whole, so the 5 is now a ? (2 + 3 = ?)."
+   ],
+   "ctx": " ideas</h5><p>Use + and = cards: the student lays number cards between them.</p></details>"
+  },
+  {
+   "q": "fit-18dec k-write-number-sentences#6",
+   "old": [
+    {
+     "k": "partwhole",
+     "whole": "?",
+     "parts": [
+      4,
+      1
+     ],
+     "answer": 5
+    },
+    {
+     "k": "tenframe",
+     "count": 4,
+     "count2": 1
+    },
+    {
+     "k": "equationbalance",
+     "left": "4 + 1",
+     "right": "5",
+     "show": "cubes"
+    }
+   ],
+   "new": [
+    {
+     "k": "partwhole",
+     "whole": "?",
+     "parts": [
+      4,
+      1
+     ],
+     "answer": 5
+    },
+    {
+     "k": "tenframe",
+     "count": 4,
+     "count2": 1
+    },
+    {
+     "k": "equationbalance",
+     "left": "4 + 1",
+     "right": "?",
+     "show": "cubes",
+     "answer": 5
+    }
+   ],
+   "why": [
+    "The class finds the whole, so the 5 is now a ? (4 + 1 = ?)."
+   ],
+   "ctx": " ideas</h5><p>Use + and = cards: the student lays number cards between them.</p></details>"
+  },
+  {
+   "q": "fit-18dec k-write-number-sentences#7",
+   "old": [
+    {
+     "k": "partwhole",
+     "whole": "?",
+     "parts": [
+      6,
+      3
+     ],
+     "answer": 9
+    },
+    {
+     "k": "tenframe",
+     "count": 6,
+     "count2": 3
+    },
+    {
+     "k": "equationbalance",
+     "left": "9",
+     "right": "6 + 3",
+     "show": "cubes"
+    }
+   ],
+   "new": [
+    {
+     "k": "partwhole",
+     "whole": "?",
+     "parts": [
+      6,
+      3
+     ],
+     "answer": 9
+    },
+    {
+     "k": "tenframe",
+     "count": 6,
+     "count2": 3
+    },
+    {
+     "k": "equationbalance",
+     "left": "?",
+     "right": "6 + 3",
+     "show": "cubes",
+     "answer": 9
+    }
+   ],
+   "why": [
+    "The class finds the whole and writes it first, so 9 is now a ? (? = 6 + 3)."
+   ],
+   "ctx": " ideas</h5><p>Use + and = cards: the student lays number cards between them.</p></details>"
+  },
+  {
+   "q": "fit-18dec k-write-number-sentences#9",
+   "old": [
+    {
+     "k": "partwhole",
+     "whole": "?",
+     "parts": [
+      3,
+      4
+     ],
+     "answer": 7
+    },
+    {
+     "k": "tenframe",
+     "count": 3,
+     "count2": 4
+    },
+    {
+     "k": "equationbalance",
+     "left": "3 + 4",
+     "right": "7",
+     "show": "cubes"
+    }
+   ],
+   "new": [
+    {
+     "k": "partwhole",
+     "whole": "?",
+     "parts": [
+      3,
+      4
+     ],
+     "answer": 7
+    },
+    {
+     "k": "tenframe",
+     "count": 3,
+     "count2": 4
+    },
+    {
+     "k": "equationbalance",
+     "left": "3 + 4",
+     "right": "?",
+     "show": "cubes",
+     "answer": 7
+    }
+   ],
+   "why": [
+    "The class finds the whole, so the 7 is now a ? (3 + 4 = ?)."
+   ],
+   "ctx": " ideas</h5><p>Use + and = cards: the student lays number cards between them.</p></details>"
+  },
+  {
+   "q": "fit-18dec k-write-number-sentences#10",
+   "old": [
+    {
+     "k": "partwhole",
+     "whole": "?",
+     "parts": [
+      2,
+      4
+     ],
+     "answer": 6
+    },
+    {
+     "k": "tenframe",
+     "count": 2,
+     "count2": 4
+    },
+    {
+     "k": "equationbalance",
+     "left": "2 + 4",
+     "right": "6",
+     "show": "cubes"
+    }
+   ],
+   "new": [
+    {
+     "k": "partwhole",
+     "whole": "?",
+     "parts": [
+      2,
+      4
+     ],
+     "answer": 6
+    },
+    {
+     "k": "tenframe",
+     "count": 2,
+     "count2": 4
+    },
+    {
+     "k": "equationbalance",
+     "left": "2 + 4",
+     "right": "?",
+     "show": "cubes",
+     "answer": 6
+    }
+   ],
+   "why": [
+    "The class finds the whole, so the 6 is now a ? (2 + 4 = ?)."
+   ],
+   "ctx": " ideas</h5><p>Use + and = cards: the student lays number cards between them.</p></details>"
+  },
+  {
+   "q": "fit-18dec k-write-number-sentences#11",
+   "old": [
+    {
+     "k": "partwhole",
+     "whole": "?",
+     "parts": [
+      9,
+      0
+     ],
+     "answer": 9
+    },
+    {
+     "k": "tenframe",
+     "count": 9
+    },
+    {
+     "k": "equationbalance",
+     "left": "9 + 0",
+     "right": "9",
+     "show": "cubes"
+    }
+   ],
+   "new": [
+    {
+     "k": "partwhole",
+     "whole": "?",
+     "parts": [
+      9,
+      0
+     ],
+     "answer": 9
+    },
+    {
+     "k": "tenframe",
+     "count": 9
+    },
+    {
+     "k": "equationbalance",
+     "left": "9 + 0",
+     "right": "?",
+     "show": "cubes",
+     "answer": 9
+    }
+   ],
+   "why": [
+    "The class finds the whole, so the 9 is now a ? (9 + 0 = ?)."
+   ],
+   "ctx": " ideas</h5><p>Use + and = cards: the student lays number cards between them.</p></details>"
+  }
+ ],
+ "g5-write-and-interpret-numerical-expressions-words-to-expressions-expressions-to-words": [
+  {
+   "q": "fit-18dec g5-write-and-interpret-numerical-expressions-words-to-expressions-expressions-to-words#1",
+   "old": [
+    {
+     "k": "barmodel",
+     "mode": "partwhole",
+     "whole": "?",
+     "parts": [
+      4,
+      5
+     ],
+     "answer": 9
+    },
+    {
+     "k": "expression",
+     "expr": "4 × 5 4 + 5 5 − 4",
+     "steps": true,
+     "model": true
+    },
+    {
+     "k": "multchart",
+     "col": 5,
+     "hit": [
+      4,
+      5
+     ]
+    }
+   ],
+   "new": [
+    {
+     "k": "barmodel",
+     "mode": "partwhole",
+     "whole": "?",
+     "parts": [
+      4,
+      5
+     ],
+     "answer": 9
+    },
+    {
+     "k": "expression",
+     "expr": "4 + 5",
+     "steps": true,
+     "model": true
+    },
+    {
+     "k": "multchart",
+     "col": 5,
+     "hit": [
+      4,
+      5
+     ]
+    }
+   ],
+   "why": [
+    "The old expression was 3 expressions run together; the problem is the sum of 4 and 5."
+   ],
+   "ctx": "], &quot;answer&quot;: 9}]\"></div><h5>Teacher words</h5><p>“Sum means add.”</p></details>"
+  },
+  {
+   "q": "fit-18dec g5-write-and-interpret-numerical-expressions-words-to-expressions-expressions-to-words#3",
+   "old": [
+    {
+     "k": "barmodel",
+     "mode": "equal",
+     "groups": 3,
+     "each": 1,
+     "total": "?"
+    },
+    {
+     "k": "expression",
+     "expr": "3 × (18,932 + 921)",
+     "steps": true,
+     "model": true
+    },
+    {
+     "k": "barbuilder",
+     "story": "How does 3 × (18,932 + 921) compare with 18,932 + 921? Do not work it out.",
+     "target": {
+      "mode": "equal",
+      "groups": 3,
+      "each": 1,
+      "total": "?",
+      "k": "barmodel"
+     }
+    }
+   ],
+   "new": [
+    {
+     "k": "barmodel",
+     "mode": "equal",
+     "groups": 3,
+     "each": 1,
+     "total": "?"
+    },
+    {
+     "k": "barbuilder",
+     "story": "How does 3 × (18,932 + 921) compare with 18,932 + 921? Do not work it out.",
+     "target": {
+      "mode": "equal",
+      "groups": 3,
+      "each": 1,
+      "total": "?",
+      "k": "barmodel"
+     }
+    }
+   ],
+   "why": [
+    "The problem says do not work it out, and this tool works out every step with big numbers."
+   ],
+   "ctx": "ords</h5><p>“We do not need to work it out. Count how many of the same bar.”</p></details>"
+  },
+  {
+   "q": "fit-18dec g5-write-and-interpret-numerical-expressions-words-to-expressions-expressions-to-words#5",
+   "old": [
+    {
+     "k": "barmodel",
+     "mode": "share",
+     "total": 1,
+     "groups": 2,
+     "each": "?"
+    },
+    {
+     "k": "expression",
+     "expr": "(562 + 438) ÷ 2",
+     "steps": true,
+     "model": true
+    },
+    {
+     "k": "barbuilder",
+     "story": "Compare (562 + 438) ÷ 2 with 562 + 438. Do not work it out.",
+     "target": {
+      "mode": "share",
+      "total": 1,
+      "groups": 2,
+      "each": "?",
+      "k": "barmodel"
+     }
+    }
+   ],
+   "new": [
+    {
+     "k": "barmodel",
+     "mode": "share",
+     "total": 1,
+     "groups": 2,
+     "each": "?"
+    },
+    {
+     "k": "barbuilder",
+     "story": "Compare (562 + 438) ÷ 2 with 562 + 438. Do not work it out.",
+     "target": {
+      "mode": "share",
+      "total": 1,
+      "groups": 2,
+      "each": "?",
+      "k": "barmodel"
+     }
+    }
+   ],
+   "why": [
+    "The problem says do not work it out, and this tool works out every step with big numbers."
+   ],
+   "ctx": "ords</h5><p>“We do not need to work it out. Count how many of the same bar.”</p></details>"
+  },
+  {
+   "q": "fit-18dec g5-write-and-interpret-numerical-expressions-words-to-expressions-expressions-to-words#7",
+   "old": [
+    {
+     "k": "barmodel",
+     "mode": "equal",
+     "groups": 4,
+     "each": 1,
+     "total": "?"
+    },
+    {
+     "k": "expression",
+     "expr": "4 × (2,345 + 678)",
+     "steps": true,
+     "model": true
+    },
+    {
+     "k": "barbuilder",
+     "story": "Do not work it out. Complete the sentence.",
+     "target": {
+      "mode": "equal",
+      "groups": 4,
+      "each": 1,
+      "total": "?",
+      "k": "barmodel"
+     }
+    }
+   ],
+   "new": [
+    {
+     "k": "barmodel",
+     "mode": "equal",
+     "groups": 4,
+     "each": 1,
+     "total": "?"
+    },
+    {
+     "k": "barbuilder",
+     "story": "Do not work it out. Complete the sentence.",
+     "target": {
+      "mode": "equal",
+      "groups": 4,
+      "each": 1,
+      "total": "?",
+      "k": "barmodel"
+     }
+    }
+   ],
+   "why": [
+    "The problem says do not work it out, and this tool works out every step with big numbers."
+   ],
+   "ctx": "ords</h5><p>“We do not need to work it out. Count how many of the same bar.”</p></details>"
+  },
+  {
+   "q": "fit-18dec g5-write-and-interpret-numerical-expressions-words-to-expressions-expressions-to-words#8",
+   "old": [
+    {
+     "k": "barmodel",
+     "mode": "equal",
+     "groups": 2,
+     "each": 1,
+     "total": "?"
+    },
+    {
+     "k": "expression",
+     "expr": "2 × (3,456 + 128)",
+     "steps": true,
+     "model": true
+    },
+    {
+     "k": "barbuilder",
+     "story": "Do not work it out. How does 2 × (3,456 + 128) compare with 3,456 + 128?",
+     "target": {
+      "mode": "equal",
+      "groups": 2,
+      "each": 1,
+      "total": "?",
+      "k": "barmodel"
+     }
+    }
+   ],
+   "new": [
+    {
+     "k": "barmodel",
+     "mode": "equal",
+     "groups": 2,
+     "each": 1,
+     "total": "?"
+    },
+    {
+     "k": "barbuilder",
+     "story": "Do not work it out. How does 2 × (3,456 + 128) compare with 3,456 + 128?",
+     "target": {
+      "mode": "equal",
+      "groups": 2,
+      "each": 1,
+      "total": "?",
+      "k": "barmodel"
+     }
+    }
+   ],
+   "why": [
+    "The problem says do not work it out, and this tool works out every step with big numbers."
+   ],
+   "ctx": "ords</h5><p>“We do not need to work it out. Count how many of the same bar.”</p></details>"
+  },
+  {
+   "q": "fit-18dec g5-write-and-interpret-numerical-expressions-words-to-expressions-expressions-to-words#9",
+   "old": [
+    {
+     "k": "barmodel",
+     "mode": "equal",
+     "groups": 7,
+     "each": 73,
+     "total": "?",
+     "answer": 511
+    },
+    {
+     "k": "expression",
+     "expr": "7 × (48 + 25)",
+     "steps": true,
+     "model": true
+    },
+    {
+     "k": "barbuilder",
+     "story": "Circle the larger one. Do not work it out.",
+     "target": {
+      "mode": "equal",
+      "groups": 7,
+      "each": 73,
+      "total": "?",
+      "answer": 511,
+      "k": "barmodel"
+     }
+    }
+   ],
+   "new": [
+    {
+     "k": "barmodel",
+     "mode": "equal",
+     "groups": 7,
+     "each": 73,
+     "total": "?",
+     "answer": 511
+    },
+    {
+     "k": "barbuilder",
+     "story": "Circle the larger one. Do not work it out.",
+     "target": {
+      "mode": "equal",
+      "groups": 7,
+      "each": 73,
+      "total": "?",
+      "answer": 511,
+      "k": "barmodel"
+     }
+    }
+   ],
+   "why": [
+    "The problem says do not work it out, and this tool works out every step with big numbers."
+   ],
+   "ctx": "ot;: 511}]\"></div><h5>Teacher words</h5><p>“Same inside. Compare how many.”</p></details>"
+  },
+  {
+   "q": "fit-18dec g5-write-and-interpret-numerical-expressions-words-to-expressions-expressions-to-words#10",
+   "old": [
+    {
+     "k": "barmodel",
+     "mode": "equal",
+     "groups": 3,
+     "each": 1625,
+     "total": "?",
+     "answer": 4875
+    },
+    {
+     "k": "expression",
+     "expr": "(1,250 + 375) + 3",
+     "steps": true,
+     "model": true
+    },
+    {
+     "k": "barbuilder",
+     "story": "Tiny says (1,250 + 375) + 3 is 3 times as large as 1,250 + 375. Is Tiny correct? Circle Yes or No. Fix the expression.",
+     "target": {
+      "mode": "equal",
+      "groups": 3,
+      "each": 1625,
+      "total": "?",
+      "answer": 4875,
+      "k": "barmodel"
+     }
+    }
+   ],
+   "new": [
+    {
+     "k": "barmodel",
+     "mode": "equal",
+     "groups": 3,
+     "each": 1625,
+     "total": "?",
+     "answer": 4875
+    },
+    {
+     "k": "barbuilder",
+     "story": "Tiny says (1,250 + 375) + 3 is 3 times as large as 1,250 + 375. Is Tiny correct? Circle Yes or No. Fix the expression.",
+     "target": {
+      "mode": "equal",
+      "groups": 3,
+      "each": 1625,
+      "total": "?",
+      "answer": 4875,
+      "k": "barmodel"
+     }
+    }
+   ],
+   "why": [
+    "The problem says do not work it out; the tool would add the big numbers and does not show 3 times as large."
+   ],
+   "ctx": ": 4875}]\"></div><h5>Teacher words</h5><p>“+ 3 adds 3. × 3 makes 3 of them.”</p></details>"
+  }
+ ],
+ "g4-compare-and-order-fractions-greater-than-1": [
+  {
+   "q": "timeline-18dec",
+   "old": [
+    {
+     "k": "clock",
+     "time": "2:15",
+     "to": "2:50"
+    },
+    {
+     "k": "timeline"
+    }
+   ],
+   "new": [
+    {
+     "k": "clock",
+     "time": "2:15",
+     "to": "2:50"
+    }
+   ],
+   "why": [
+    "drop the empty time line: the clock in the row already draws the time line from 2:15 to 2:50."
    ]
   }
  ]
