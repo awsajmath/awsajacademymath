@@ -26,5 +26,118 @@
    "0.6 is 60 hundredths."
   ],
   "answer": "0.6 = 60 hundredths."
+ },
+ "pre-0": {
+  "goal": "We find: how many squares.",
+  "steps": [
+   "2 rows of 3: 3 × 2.",
+   "Count in 3s, 2 jumps. The first jump lands on 3.",
+   "So 3 × 2 = 6. There are 6 squares."
+  ],
+  "why": "2 rows of 3 squares is 3 × 2. Area counts every square inside.",
+  "say": [
+   "2 rows of 3.",
+   "Count in 3s, 2 jumps.",
+   "There are 6 squares."
+  ],
+  "answer": "There are 6 squares."
+ },
+ "wedo-1": {
+  "goal": "We find: the shapes with an area of 8 cm².",
+  "steps": [
+   "Shape A: 2 rows of 4. Count in 4s: 4, 8 cm². Yes.",
+   "Shape B: 3 rows of 3. Count in 3s: 3, 6, 9 cm². No.",
+   "Shape C: count each row: 2 + 2 + 4 = 8 cm². Yes.",
+   "Shape D: count the squares: 8 cm². Yes.",
+   "So circle A, C and D."
+  ],
+  "why": "We count the squares in each shape and check if it is 8.",
+  "say": [
+   "Count each shape.",
+   "Is it 8?",
+   "I circle A, C and D."
+  ],
+  "answer": "Shape A, Shape C and Shape D have an area of 8 cm²."
+ },
+ "youdo-0": {
+  "goal": "We find: the area of the rectangle.",
+  "steps": [
+   "The sides are 4 cm and 3 cm. That makes 3 rows of 4 squares.",
+   "3 rows of 4: 4 × 3.",
+   "Count in 4s on the number line, 3 jumps: 4, 8.",
+   "So 4 × 3 = 12. The area is 12 cm²."
+  ],
+  "why": "3 rows of 4 squares is 4 × 3. Area counts every square inside.",
+  "say": [
+   "3 rows of 4.",
+   "Count in 4s, 3 jumps.",
+   "The area is 12 cm²."
+  ],
+  "answer": "The area is 12 cm²."
+ },
+ "youdo-1": {
+  "goal": "We find: the area of the rectangle.",
+  "steps": [
+   "The sides are 6 cm and 2 cm. That makes 2 rows of 6 squares.",
+   "2 rows of 6: 6 × 2.",
+   "Count in 6s on the number line, 2 jumps. The first jump lands on 6.",
+   "So 6 × 2 = 12. The area is 12 cm²."
+  ],
+  "why": "2 rows of 6 squares is 6 × 2. Area counts every square inside.",
+  "say": [
+   "2 rows of 6.",
+   "Count in 6s, 2 jumps.",
+   "The area is 12 cm²."
+  ],
+  "answer": "The area is 12 cm²."
+ },
+ "youdo-3": {
+  "goal": "We find: the shapes with an area of 10 cm².",
+  "steps": [
+   "Shape A: 2 rows of 5. Count in 5s: 5, 10 cm². Yes.",
+   "Shape B: count each row: 3 + 3 + 3 + 1 = 10 cm². Yes.",
+   "Shape C: 2 rows of 4. Count in 4s: 4, 8 cm². No.",
+   "Shape D: count each row: 5 + 4 = 9 cm². No.",
+   "So circle A and B."
+  ],
+  "why": "We count the squares in each shape and check if it is 10.",
+  "say": [
+   "Count each shape.",
+   "Is it 10?",
+   "I circle A and B."
+  ],
+  "answer": "Shape A and Shape B have an area of 10 cm²."
+ },
+ "exit-0": {
+  "goal": "We find: the area of the rectangle.",
+  "steps": [
+   "The sides are 7 cm and 3 cm. That makes 3 rows of 7 squares.",
+   "3 rows of 7: 7 × 3.",
+   "Count in 7s on the number line, 3 jumps: 7, 14.",
+   "So 7 × 3 = 21. The area is 21 cm²."
+  ],
+  "why": "3 rows of 7 squares is 7 × 3. Area counts every square inside.",
+  "say": [
+   "3 rows of 7.",
+   "Count in 7s, 3 jumps.",
+   "The area is 21 cm²."
+  ],
+  "answer": "The area is 21 cm².",
+  "note": "The answer key is empty. The answer (21 cm²) is worked out from the card's numbers."
+ },
+ "youdo-4": {
+  "goal": "We find: the area of the shape.",
+  "steps": [
+   "Count the squares in each row: 3, 6, 6.",
+   "Add the rows: 3 + 6 = 9.",
+   "So 9 + 6 = 15. The area is 15 cm²."
+  ],
+  "why": "Area is how many squares cover the shape. We count each row, then add the rows.",
+  "say": [
+   "Count each row.",
+   "Add the rows.",
+   "The area is 15 cm²."
+  ],
+  "answer": "The area is 15 cm²."
  }
 }

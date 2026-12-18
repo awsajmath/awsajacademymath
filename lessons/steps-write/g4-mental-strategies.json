@@ -45,5 +45,20 @@
    "1 km = 1,000 m."
   ],
   "answer": "1 km = 1,000 m."
+ },
+ "warm-3": {
+  "goal": "We find: the area of the rectangle.",
+  "steps": [
+   "3 rows of 6: 3 × 6.",
+   "Count in 6s, 3 jumps: 6, 12.",
+   "So 3 × 6 = 18. The area is 18 squares."
+  ],
+  "why": "3 rows of 6 squares is 3 × 6. Area counts every square inside.",
+  "say": [
+   "3 rows of 6.",
+   "Count in 6s, 3 jumps.",
+   "The area is 18 squares."
+  ],
+  "answer": "The area is 18 squares."
  }
 }

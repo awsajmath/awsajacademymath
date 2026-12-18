@@ -32,17 +32,16 @@
   "answer": "49 + 32 is about 80."
  },
  "warm-2": {
-  "goal": "We find: the area of 4 rows of 6 squares.",
+  "goal": "We find: the area of the rectangle.",
   "steps": [
-   "Count the rows: 4.",
-   "Count the squares in a row: 6.",
-   "Count in 6s, 4 times: 6, 12, 18, 24.",
-   "So the area is 24 square units."
+   "4 rows of 6: 4 × 6.",
+   "Count in 6s, 4 jumps: 6, 12, 18.",
+   "So 4 × 6 = 24. The area is 24 square units."
   ],
-  "why": "4 rows of 6 squares cover 24 squares.",
+  "why": "4 rows of 6 squares is 4 × 6. Area counts every square inside.",
   "say": [
-   "4 rows of 6 squares.",
-   "6, 12, 18, 24.",
+   "4 rows of 6.",
+   "Count in 6s, 4 jumps.",
    "The area is 24 square units."
   ],
   "answer": "The area is 24 square units."

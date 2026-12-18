@@ -27,5 +27,21 @@
    "846 ÷ 3 = 282."
   ],
   "answer": "846 ÷ 3 = 282."
+ },
+ "warm-3": {
+  "goal": "We find: the area of the rectangle.",
+  "steps": [
+   "The sides are 9 cm and 6 cm. That makes 6 rows of 9 squares.",
+   "6 rows of 9: 9 × 6.",
+   "Count in 9s, 6 jumps: 9, 18, 27, 36, 45.",
+   "So 9 × 6 = 54. The area is 54 cm²."
+  ],
+  "why": "6 rows of 9 squares is 9 × 6. Area counts every square inside.",
+  "say": [
+   "6 rows of 9.",
+   "Count in 9s, 6 jumps.",
+   "The area is 54 cm²."
+  ],
+  "answer": "The area is 54 cm²."
  }
 }

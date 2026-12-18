@@ -28,5 +28,36 @@
    "1,248 ÷ 4 = 312."
   ],
   "answer": "1,248 ÷ 4 = 312."
+ },
+ "warm-1": {
+  "goal": "We find: the area of the rectangle.",
+  "steps": [
+   "The sides are 6 cm and 3 cm. That makes 3 rows of 6 squares.",
+   "3 rows of 6: 6 × 3.",
+   "Count in 6s, 3 jumps: 6, 12.",
+   "So 6 × 3 = 18. The area is 18 square cm."
+  ],
+  "why": "3 rows of 6 squares is 6 × 3. Area counts every square inside.",
+  "say": [
+   "3 rows of 6.",
+   "Count in 6s, 3 jumps.",
+   "The area is 18 square cm."
+  ],
+  "answer": "The area is 18 square cm."
+ },
+ "pre-0": {
+  "goal": "We find: how many squares.",
+  "steps": [
+   "3 rows of 4: 4 × 3.",
+   "Count in 4s, 3 jumps: 4, 8.",
+   "So 4 × 3 = 12. There are 12 squares."
+  ],
+  "why": "3 rows of 4 squares is 4 × 3. Area counts every square inside.",
+  "say": [
+   "3 rows of 4.",
+   "Count in 4s, 3 jumps.",
+   "There are 12 squares."
+  ],
+  "answer": "There are 12 squares."
  }
 }

@@ -43,5 +43,21 @@
    "53 is the greatest."
   ],
   "answer": "53 is the greatest number."
+ },
+ "warm-2": {
+  "goal": "We find: the area of the rectangle.",
+  "steps": [
+   "The sides are 5 cm and 3 cm. That makes 3 rows of 5 squares.",
+   "3 rows of 5: 3 × 5.",
+   "Count in 5s, 3 jumps: 5, 10.",
+   "So 3 × 5 = 15. The area is 15 square cm."
+  ],
+  "why": "3 rows of 5 squares is 3 × 5. Area counts every square inside.",
+  "say": [
+   "3 rows of 5.",
+   "Count in 5s, 3 jumps.",
+   "The area is 15 square cm."
+  ],
+  "answer": "The area is 15 square cm."
  }
 }

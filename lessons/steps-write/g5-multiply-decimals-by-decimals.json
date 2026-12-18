@@ -1,0 +1,18 @@
+{
+ "warm-3": {
+  "goal": "We find: the area of the rectangle.",
+  "steps": [
+   "The sides are 8 m and 6 m. That makes 6 rows of 8 squares.",
+   "6 rows of 8: 8 × 6.",
+   "Count in 8s, 6 jumps: 8, 16, 24, 32, 40.",
+   "So 8 × 6 = 48. The area is 48 m²."
+  ],
+  "why": "6 rows of 8 squares is 8 × 6. Area counts every square inside.",
+  "say": [
+   "6 rows of 8.",
+   "Count in 8s, 6 jumps.",
+   "The area is 48 m²."
+  ],
+  "answer": "The area is 48 m²."
+ }
+}

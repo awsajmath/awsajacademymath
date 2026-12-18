@@ -14,5 +14,21 @@
    "0.5 is greater."
   ],
   "answer": "0.5 is the greater number."
+ },
+ "warm-3": {
+  "goal": "We find: the area of the rectangle.",
+  "steps": [
+   "The sides are 9 m and 7 m. That makes 7 rows of 9 squares.",
+   "7 rows of 9: 9 × 7.",
+   "Count in 9s, 7 jumps: 9, 18, 27, 36, 45, 54.",
+   "So 9 × 7 = 63. The area is 63 m²."
+  ],
+  "why": "7 rows of 9 squares is 9 × 7. Area counts every square inside.",
+  "say": [
+   "7 rows of 9.",
+   "Count in 9s, 7 jumps.",
+   "The area is 63 m²."
+  ],
+  "answer": "The area is 63 m²."
  }
 }

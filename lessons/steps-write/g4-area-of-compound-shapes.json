@@ -13,5 +13,233 @@
    "The perimeter is 20 cm."
   ],
   "answer": "The perimeter is 20 cm."
+ },
+ "pre-0": {
+  "goal": "We find: the area of the rectangle.",
+  "steps": [
+   "The sides are 5 and 3. That makes 3 rows of 5 squares.",
+   "3 rows of 5: 5 × 3.",
+   "Count in 5s, 3 jumps: 5, 10.",
+   "So 5 × 3 = 15. The area is 15 cm²."
+  ],
+  "why": "3 rows of 5 squares is 5 × 3. Area counts every square inside.",
+  "say": [
+   "3 rows of 5.",
+   "Count in 5s, 3 jumps.",
+   "The area is 15 cm²."
+  ],
+  "answer": "The area is 15 cm²."
+ },
+ "pre-2": {
+  "goal": "We find: the area of the rectangle.",
+  "steps": [
+   "The sides are 9 m and 4 m. That makes 4 rows of 9 squares.",
+   "4 rows of 9: 9 × 4.",
+   "Count in 9s, 4 jumps: 9, 18, 27.",
+   "So 9 × 4 = 36. The area is 36 m²."
+  ],
+  "why": "4 rows of 9 squares is 9 × 4. Area counts every square inside.",
+  "say": [
+   "4 rows of 9.",
+   "Count in 9s, 4 jumps.",
+   "The area is 36 m²."
+  ],
+  "answer": "The area is 36 m²."
+ },
+ "ido-0": {
+  "goal": "We find: the area of the shape.",
+  "steps": [
+   "The red line splits the shape into 2 rectangles, A and B.",
+   "A is 8 rows of 2. Count in 2s: 2, 4, 6, 8, 10, 12, 14, 16. 2 × 8 = 16.",
+   "B is 5 rows of 6. Count in 6s: 6, 12, 18, 24, 30. 6 × 5 = 30.",
+   "So 16 + 30 = 46. The area is 46 cm²."
+  ],
+  "why": "The 2 rectangles cover the whole shape. Add the 2 areas.",
+  "say": [
+   "Split it into A and B.",
+   "Find each area.",
+   "Add the 2 areas."
+  ],
+  "answer": "The area is 46 cm²."
+ },
+ "ido-2": {
+  "goal": "We find: the area of the shape.",
+  "steps": [
+   "The whole rectangle is 8 m by 6 m. The cut-out is inside it.",
+   "The whole rectangle: 6 rows of 8: 8 × 6 = 48 m².",
+   "Cut-out: 4 rows of 3: 3 × 4 = 12 m².",
+   "So 48 − 12 = 36. The area is 36 m²."
+  ],
+  "why": "Find the whole area. Take away the part that is cut out.",
+  "say": [
+   "Find the whole area.",
+   "Take away the cut-out.",
+   "The area is 36 m²."
+  ],
+  "answer": "The area is 36 m²."
+ },
+ "wedo-0": {
+  "goal": "We find: the area of the shape.",
+  "steps": [
+   "Draw a line to split the shape into 2 rectangles, A and B.",
+   "A is 2 rows of 6. Count in 6s: 6, 12. 6 × 2 = 12.",
+   "B is 3 rows of 2. Count in 2s: 2, 4, 6. 2 × 3 = 6.",
+   "So 12 + 6 = 18. The area is 18 cm²."
+  ],
+  "why": "The 2 rectangles cover the whole shape. Add the 2 areas.",
+  "say": [
+   "Split it into A and B.",
+   "Find each area.",
+   "Add the 2 areas."
+  ],
+  "answer": "The area is 18 cm²."
+ },
+ "wedo-1": {
+  "goal": "We find: the area of the shape.",
+  "steps": [
+   "Draw a line to split the shape into 2 rectangles, A and B.",
+   "A is 9 rows of 4. Count in 4s: 4, 8, 12, 16, 20, 24, 28, 32, 36. 4 × 9 = 36.",
+   "B is 3 rows of 6. Count in 6s: 6, 12, 18. 6 × 3 = 18.",
+   "So 36 + 18 = 54. The area is 54 m²."
+  ],
+  "why": "The 2 rectangles cover the whole shape. Add the 2 areas.",
+  "say": [
+   "Split it into A and B.",
+   "Find each area.",
+   "Add the 2 areas."
+  ],
+  "answer": "The area is 54 m²."
+ },
+ "wedo-2": {
+  "goal": "We find: the missing length and the area.",
+  "steps": [
+   "Draw a line to split the shape into 2 rectangles, A and B.",
+   "Find the missing length: 7 − 3 = 4 cm.",
+   "A is 7 rows of 3. Count in 3s: 3, 6, 9, 12, 15, 18, 21. 3 × 7 = 21.",
+   "B is 3 rows of 4. Count in 4s: 4, 8, 12. 4 × 3 = 12.",
+   "So 21 + 12 = 33. The missing length is 4 cm. The area is 33 cm²."
+  ],
+  "why": "The 2 rectangles cover the whole shape. Add the 2 areas.",
+  "say": [
+   "Split it into A and B.",
+   "Find each area.",
+   "Add the 2 areas."
+  ],
+  "answer": "The missing length is 4 cm. The area is 33 cm²."
+ },
+ "youdo-0": {
+  "goal": "We find: the area of the shape.",
+  "steps": [
+   "The red line splits the shape into 2 rectangles, A and B.",
+   "A is 8 rows of 3. Count in 3s: 3, 6, 9, 12, 15, 18, 21, 24. 3 × 8 = 24.",
+   "B is 3 rows of 4. Count in 4s: 4, 8, 12. 4 × 3 = 12.",
+   "So 24 + 12 = 36. The area is 36 cm²."
+  ],
+  "why": "The 2 rectangles cover the whole shape. Add the 2 areas.",
+  "say": [
+   "Split it into A and B.",
+   "Find each area.",
+   "Add the 2 areas."
+  ],
+  "answer": "The area is 36 cm²."
+ },
+ "youdo-6": {
+  "goal": "We find: the area of the shape.",
+  "steps": [
+   "The whole rectangle is 12 m by 8 m. The pond is inside it.",
+   "The whole rectangle: 8 rows of 12: 12 × 8 = 96 m².",
+   "Pond: 3 rows of 4: 4 × 3 = 12 m².",
+   "So 96 − 12 = 84. The area is 84 m²."
+  ],
+  "why": "Find the whole area. Take away the part that is cut out.",
+  "say": [
+   "Find the whole area.",
+   "Take away the pond.",
+   "The area is 84 m²."
+  ],
+  "answer": "The area is 84 m²."
+ },
+ "exit-0": {
+  "goal": "We find: the area of the shape.",
+  "steps": [
+   "Draw a line to split the shape into 2 rectangles, A and B.",
+   "A is 8 rows of 2. Count in 2s: 2, 4, 6, 8, 10, 12, 14, 16. 2 × 8 = 16.",
+   "B is 5 rows of 6. Count in 6s: 6, 12, 18, 24, 30. 6 × 5 = 30.",
+   "So 16 + 30 = 46. The area is 46 cm²."
+  ],
+  "why": "The 2 rectangles cover the whole shape. Add the 2 areas.",
+  "say": [
+   "Split it into A and B.",
+   "Find each area.",
+   "Add the 2 areas."
+  ],
+  "answer": "The area is 46 cm².",
+  "note": "The answer key is empty. The answer (46 cm²) is worked out from the card's numbers."
+ },
+ "exit-1": {
+  "goal": "We find: the area of the shape.",
+  "steps": [
+   "The whole rectangle is 8 m by 6 m. The cut-out corner is inside it.",
+   "The whole rectangle: 6 rows of 8: 8 × 6 = 48 m².",
+   "Cut-out corner: 4 rows of 3: 3 × 4 = 12 m².",
+   "So 48 − 12 = 36. The area is 36 m²."
+  ],
+  "why": "Find the whole area. Take away the part that is cut out.",
+  "say": [
+   "Find the whole area.",
+   "Take away the cut-out corner.",
+   "The area is 36 m²."
+  ],
+  "answer": "The area is 36 m².",
+  "note": "The answer key is empty. The answer (36 m²) is worked out from the card's numbers."
+ },
+ "youdo-1": {
+  "goal": "We find: the area of the shape.",
+  "steps": [
+   "Draw a line to split the shape into 2 rectangles, A and B.",
+   "A is 5 rows of 2. Count in 2s: 2, 4, 6, 8, 10. 2 × 5 = 10.",
+   "B is 2 rows of 3. Count in 3s: 3, 6. 3 × 2 = 6.",
+   "So 10 + 6 = 16. The area is 16 cm²."
+  ],
+  "why": "The 2 rectangles cover the whole shape. Add the 2 areas.",
+  "say": [
+   "Split it into A and B.",
+   "Find each area.",
+   "Add the 2 areas."
+  ],
+  "answer": "The area is 16 cm²."
+ },
+ "youdo-2": {
+  "goal": "We find: the area of the shape.",
+  "steps": [
+   "The whole rectangle is 10 m by 7 m. The cut-out is inside it.",
+   "The whole rectangle: 7 rows of 10: 10 × 7 = 70 m².",
+   "Cut-out: 3 rows of 4: 4 × 3 = 12 m².",
+   "So 70 − 12 = 58. The area is 58 m²."
+  ],
+  "why": "Find the whole area. Take away the part that is cut out.",
+  "say": [
+   "Find the whole area.",
+   "Take away the cut-out.",
+   "The area is 58 m²."
+  ],
+  "answer": "The area is 58 m²."
+ },
+ "youdo-4": {
+  "goal": "We find: the missing length and the area.",
+  "steps": [
+   "Draw a line to split the shape into 2 rectangles, A and B.",
+   "Find the missing length: 9 − 5 = 4 cm.",
+   "A is 7 rows of 5. Count in 5s: 5, 10, 15, 20, 25, 30, 35. 5 × 7 = 35.",
+   "B is 4 rows of 4. Count in 4s: 4, 8, 12, 16. 4 × 4 = 16.",
+   "So 35 + 16 = 51. The missing length is 4 cm. The area is 51 cm²."
+  ],
+  "why": "The 2 rectangles cover the whole shape. Add the 2 areas.",
+  "say": [
+   "Split it into A and B.",
+   "Find each area.",
+   "Add the 2 areas."
+  ],
+  "answer": "The missing length is 4 cm. The area is 51 cm²."
  }
 }

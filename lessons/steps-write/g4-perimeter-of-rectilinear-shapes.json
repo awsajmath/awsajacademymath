@@ -225,5 +225,24 @@
    "a is 7 cm."
   ],
   "answer": "a = 7 cm."
+ },
+ "youdo-6": {
+  "goal": "We find: the area and the perimeter.",
+  "steps": [
+   "The sides are 9 cm and 3 cm. That makes 3 rows of 9 squares.",
+   "3 rows of 9: 9 × 3.",
+   "Count in 9s on the number line, 3 jumps: 9, 18.",
+   "9 × 3 = 27. The area is 27 square cm.",
+   "Now the perimeter. Start at the dot. Add each side once: 9 + 3 = 12. 12 + 9 = 21.",
+   "So 21 + 3 = 24. The perimeter is 24 cm. The area is 27 square cm."
+  ],
+  "why": "Area counts the squares inside: 9 × 3. Perimeter adds every side once.",
+  "say": [
+   "3 rows of 9.",
+   "Area is 27 square cm.",
+   "Add each side once.",
+   "Perimeter is 24 cm."
+  ],
+  "answer": "The area is 27 square cm. The perimeter is 24 cm."
  }
 }

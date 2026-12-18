@@ -43,5 +43,21 @@
    "100,000 is greater than 99,999."
   ],
   "answer": "99,999 < 100,000."
+ },
+ "warm-2": {
+  "goal": "We find: the area of the rectangle.",
+  "steps": [
+   "The sides are 4 and 3. That makes 3 rows of 4 squares.",
+   "3 rows of 4: 3 × 4.",
+   "Count in 4s, 3 jumps: 4, 8.",
+   "So 3 × 4 = 12. The area is 12 squares."
+  ],
+  "why": "3 rows of 4 squares is 3 × 4. Area counts every square inside.",
+  "say": [
+   "3 rows of 4.",
+   "Count in 4s, 3 jumps.",
+   "The area is 12 squares."
+  ],
+  "answer": "The area is 12 squares."
  }
 }

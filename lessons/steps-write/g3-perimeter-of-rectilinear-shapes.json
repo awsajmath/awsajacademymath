@@ -210,5 +210,20 @@
    "The perimeter is 18 m."
   ],
   "answer": "The perimeter is 18 m."
+ },
+ "warm-1": {
+  "goal": "We find: how many squares.",
+  "steps": [
+   "2 rows of 5 squares.",
+   "Count in 5s, one row at a time. Row 1 ends on 5.",
+   "So the last row ends on 10. The area is 10 square cm."
+  ],
+  "why": "2 rows of 5 squares. Counting in 5s, one row at a time, counts every square.",
+  "say": [
+   "2 rows of 5.",
+   "Count in 5s.",
+   "The area is 10 square cm."
+  ],
+  "answer": "The area is 10 square cm."
  }
 }

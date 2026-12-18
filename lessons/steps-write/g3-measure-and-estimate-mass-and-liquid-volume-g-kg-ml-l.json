@@ -27,5 +27,21 @@
    "The perimeter is 16 cm."
   ],
   "answer": "The perimeter is 16 cm."
+ },
+ "warm-1": {
+  "goal": "We find: the area of the rectangle.",
+  "steps": [
+   "The sides are 5 cm and 4 cm. That makes 4 rows of 5 squares.",
+   "4 rows of 5: 4 × 5.",
+   "Count in 5s, 4 jumps: 5, 10, 15.",
+   "So 4 × 5 = 20. The area is 20 square cm."
+  ],
+  "why": "4 rows of 5 squares is 4 × 5. Area counts every square inside.",
+  "say": [
+   "4 rows of 5.",
+   "Count in 5s, 4 jumps.",
+   "The area is 20 square cm."
+  ],
+  "answer": "The area is 20 square cm."
  }
 }
