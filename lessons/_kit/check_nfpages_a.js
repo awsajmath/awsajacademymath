@@ -70,7 +70,7 @@ function measure(arg) {
     sh.querySelectorAll('*').forEach(el => { const b = el.getBoundingClientRect(); if (!b.width && !b.height) return; if (b.bottom > R.bottom + 0.5 || b.right > R.right + 0.5) out.over.push(si + ':' + el.tagName + '.' + el.className + ' ' + (el.textContent || '').slice(0, 30)); });
     sh.querySelectorAll('.h').forEach(h => { const box = h.closest('.c,.rung,.ctop'); if (!box) return; const b = box.getBoundingClientRect(); let right = 0, left = 1e9; h.querySelectorAll('*').forEach(x => { const q = x.getBoundingClientRect(); if (q.width) { right = Math.max(right, q.right); left = Math.min(left, q.left); } }); const rg = document.createRange(); rg.selectNodeContents(h); const q = rg.getBoundingClientRect(); right = Math.max(right, q.right); left = Math.min(left, q.left); if (right > b.right + 0.5 || left < b.left - 0.5) out.wide.push(si + ': ' + h.textContent.slice(0, 40)); });
     out.nums.push([...sh.querySelectorAll('b.n')].map(b => +b.textContent));
-    if (sh.classList.contains('key')) out.keys.push([...sh.querySelectorAll('.db,.cmp')].map(d => d.textContent.trim()));
+    if (sh.classList.contains('key')) out.keys.push([...sh.querySelectorAll('.fr.fb,.db,.cmp')].filter(d => !d.closest('.fr.fb') || d.matches('.fr.fb')).map(d => d.matches('.fr.fb') ? [...d.querySelectorAll('.db')].map(x => x.textContent.trim()).join('/') : d.textContent.trim()));   // a stacked fraction answer reads n/d
   });
   return out;
 }
