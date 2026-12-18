@@ -3,7 +3,7 @@
    steps, each with its own picture. A problem no template reads keeps the lines from its Concrete/visual card.
    Look: Tim's approved /mnt/project-files/large/L6/q/steps-make-see-write.png (given numbers in colored boxes: the first
    red, the second blue; moves in gold; the answer is never shaded).
-   Types built: make-10-to-add, number-bonds, times-table-array, count-sequence, shapes-2d, fraction-of-shape, add-sub-one-place, rounding, quick-fact, time-durations, fraction-of-set, count-money, powers-of-10, number-line-position, count-objects, factors-multiples-primes, convert-units, compare-measures, tens-ones, fraction-decimal-percent, compare-multi-digit, place-value-3-4-digit, divide-by-1-digit, perimeter, area-rectangles. */
+   Types built: make-10-to-add, number-bonds, times-table-array, count-sequence, shapes-2d, fraction-of-shape, add-sub-one-place, rounding, quick-fact, time-durations, fraction-of-set, count-money, powers-of-10, number-line-position, count-objects, factors-multiples-primes, convert-units, compare-measures, tens-ones, fraction-decimal-percent, compare-multi-digit, place-value-3-4-digit, divide-by-1-digit, perimeter, area-rectangles, decimal-place-value. */
 (function () {
   'use strict';
   if (window.AwsajCPATypes) return;
@@ -5291,6 +5291,133 @@
       if (quick) return { type: 'area-rectangles', kind, make: [], see: [see[0]] };
     } else return null;
     return { type: 'area-rectangles', kind, make, see };
+  } });
+
+  /* ---------------------------------------------------------------- decimal-place-value: tenths, hundredths and thousandths on a place value chart (G3-G5)
+     "Write the number" from the card's own chart of place value counters (1, 0.1, 0.01, 0.001) or digits, "Write the
+     number: 3 ones, 0 tenths, 4 hundredths", "Write 7 tenths as a decimal", sums of place values ("5 + 0.3 + 0.008 =",
+     "6/10 + 2/100 + 5/1000 ="), "Partition 3.45 into ones, tenths and hundredths" / "0.137 = 0.1 + __ + __" and "What is
+     the value of the 7 in 3.07?". Exchanges (13 tenths, 26 hundredths), renaming (7 tenths as hundredths), number lines,
+     claims, choices, cards, compare and order, rounding, money, number words and calculations are left out.
+     Make it (always open): place value counters on a place value mat with a decimal point, one column for each place.
+     See it: a place value chart with a dashed box in each place the child fills (0 for an empty place) or the number's
+     digits with the asked digit ringed or a dashed box under each digit for its value. One So line. The number, a value
+     or a part is never shown. */
+  const DP_PL = { 'tens?': 1, 'ones?': 0, 'tenths?': -1, 'hundredths?': -2, 'thousandths?': -3 };
+  const dpPlace = w => { for (const [re, k] of Object.entries(DP_PL)) if (new RegExp(`^${re}$`, 'i').test(w)) return k; return null; };
+  // a one-row chart hi..lo with the decimal point: cells {k: digit | '' (dashed box) | null}; o.under: dashed boxes under these places; o.ring
+  function dpChart(hi, lo, cells, o) {
+    o = o || {}; const cols = []; for (let k = hi; k >= lo; k--) cols.push(k);
+    const CW = Math.min(100, Math.floor(560 / cols.length)), X0 = 20, head = 34, rh = 70, Y0 = o.ring != null ? 14 : 8, W = X0 * 2 + cols.length * CW, xk = k => X0 + (hi - k) * CW;
+    const H = Y0 + head + rh + (o.under ? 80 : 12); let s = '';
+    cols.forEach(k => { const x = xk(k), v = cells[k];
+      s += `<rect x="${x}" y="${Y0}" width="${CW}" height="${head}" fill="#F1F4F8" stroke="${INK}" stroke-width="2"/>` + txt(x + CW / 2, Y0 + head / 2 + 1, P10_HD[k], { size: 18, fill: P10_COL[k] });
+      s += `<rect x="${x}" y="${Y0 + head}" width="${CW}" height="${rh}" fill="#fff" stroke="${INK}" stroke-width="2"/>`;
+      if (v === '') s += `<rect x="${x + CW / 2 - 22}" y="${Y0 + head + 9}" width="44" height="52" rx="6" fill="#fff" stroke="${GOLD}" stroke-width="2.6" stroke-dasharray="6 4"/>`;
+      else if (v != null) s += txt(x + CW / 2, Y0 + head + rh / 2 + 2, v, { size: 38, w: 800 });
+      if (o.under && o.under.includes(k)) { const bw = Math.min(CW - 8, 84); s += `<rect x="${x + CW / 2 - bw / 2}" y="${Y0 + head + rh + 18}" width="${bw}" height="48" rx="6" fill="#fff" stroke="${MUTE}" stroke-width="2.4" stroke-dasharray="6 4"/>`; } });
+    if (lo < 0 && hi >= 0) s += `<circle cx="${xk(0) + CW}" cy="${Y0 + head + rh - 12}" r="6.5" fill="${INK}"/>`;   // the decimal point
+    if (o.ring != null) s += `<rect x="${xk(o.ring) + 3}" y="${Y0 - 8}" width="${CW - 6}" height="${head + rh + 16}" rx="12" fill="none" stroke="${GOLD}" stroke-width="4.5"/>`;
+    return svg(W, H, s);
+  }
+  // the card's chart of place value counters: {k: count}, or null
+  function dpCntRead(el) {
+    if (!el || !el.querySelectorAll) return null;
+    const HD = { Tens: 1, Ones: 0, Tenths: -1, Hundredths: -2, Thousandths: -3, T: 1, O: 0, t: -1, h: -2, th: -3 }, CV = { 10: 1, 1: 0, '0.1': -1, '0.01': -2, '0.001': -3 };
+    const svgs = [...el.querySelectorAll('svg')].filter(x => !(x.parentElement && x.parentElement.closest && x.parentElement.closest('svg')) && !(x.closest && x.closest('.answer, .cpa-pill, .ps-layer')));
+    if (svgs.length !== 1) return null;
+    const S = svgs[0], T = [...S.querySelectorAll('text')].map(x => ({ s: x.textContent.trim(), x: +x.getAttribute('x') || 0, y: +x.getAttribute('y') || 0 })).filter(x => x.s);
+    const hs = T.filter(x => x.s in HD), cs = T.filter(x => x.s in CV && !(x.s in HD));
+    if (hs.length < 2 || !cs.length || [...S.querySelectorAll('circle')].filter(x => +x.getAttribute('r') >= 8).length !== cs.length) return null;   // the decimal point is a small dot
+    if (T.some(x => !(x.s in HD) && !(x.s in CV) && !/^(tens|ones|tenths|hundredths|thousandths|and|The number is|The decimal is)[,.]?$/i.test(x.s))) return null;
+    if (new Set(hs.map(h => h.s)).size !== hs.length) return null;
+    const cnt = {}; hs.forEach(h => { cnt[HD[h.s]] = 0; });
+    for (const c of cs) { const h = hs.slice().sort((a, b) => Math.abs(a.x - c.x) - Math.abs(b.x - c.x))[0]; if (HD[h.s] !== CV[c.s] || c.y < h.y) return null; cnt[HD[h.s]]++; }
+    const ks = Object.keys(cnt).map(Number), hi = Math.max(...ks), lo = Math.min(...ks);
+    if (lo >= 0 || hi < 0 || ks.length !== hi - lo + 1 || Object.values(cnt).some(n => n > 9)) return null;
+    return cnt;
+  }
+  T.push({ id: 'decimal-place-value', match(t, ctx) {
+    ctx = ctx || {};
+    const G = String(ctx.grade || (window.LESSON || {}).grade || '').toUpperCase(), L = String((window.LESSON || {}).id || '').toLowerCase().replace(/_/g, '-'), quick = ctx.mode === 'quick';
+    if (!/^G[3-5]$/.test(G)) return null;
+    if (/add|subtract|multiply|divide|round|order|compare|money|percent|sequence|number-line|flexib|equivalent|halves|make-a-whole/.test(L)) return null;
+    let w = (ctx.el ? cmdWords(ctx.el) : t) || t;
+    w = w.replace(/^[^\w★]*/, '').replace(/^(Place value|Decimals?|Partition(?:ing)?|Value)(?=[A-Z★])/, '').replace(/^[^\w]*(\d{1,2}\.\s+)?★*\s*/, '').replace(/\s+/g, ' ').trim();
+    if (/True|False|Yes\s*No|\bsays?\b|right\?|correct\?|Agree|Explain|Circle|Which|Draw|cards?\b|in words|words?\b|number line|arrow|round|greater|smallest|greatest|smaller|order|compare|more than|less than|Exchange|another way|in 2 ways|part-whole|as hundredths|as tenths|as thousandths|tenths? =|hundredths? =|thousandths? =|−|[×÷]|\bQR\b|\bdh\b|riyals?|\$|\b(cm|m|km|kg|g|mL|L)\b|Count in|Complete the expanded|shaded|square|missing/i.test(w)) return null;
+    if (/\b(two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|fifteen|twenty|forty|fifty)\b/i.test(w)) return null;
+    const NUM = /(?<![\d.])\d+(?:\.\d+)?(?![\d.]*\d)/g, nums = s => String(s).match(NUM) || [];
+    const dig = n => p10Dig(String(n)), pwN = (k, n) => P10_W[k][n === 1 ? 0 : 1];
+    const fracV = s => { const m = /^(\d)\/(10|100|1000)$/.exec(s); return m ? (+m[1] / +m[2]).toFixed(String(m[2]).length - 1) : s; };
+    let kind = null, c = null, n = '', dg = '', parts = [];
+    const vM = /(?:value of the|What is the) (\d) (?:in |digit in )(\d+\.\d+)|What is the (\d) worth in (\d+\.\d+)|In (\d+\.\d+), what is the (\d) worth/i.exec(w);
+    const cnts = [...w.matchAll(/\b(\d+) (tens?|ones?|tenths?|hundredths?|thousandths?)\b/gi)];
+    const asDec = /^Write (\d) (tenths?|hundredths?|thousandths?) as a decimal\.?$/i.exec(w);
+    const sumM = /((?:\d+(?:\.\d+)?|\d\/(?:10|100|1000))(?:\s*\+\s*(?:\d+(?:\.\d+)?|\d\/(?:10|100|1000))){1,4})\s*=\s*$/.exec(w);
+    const partM = /^Partition (\d+\.\d+)(?: into (?:ones|tens), tenths(?:,)? and (?:hundredths|thousandths)| into ones, tenths, hundredths and thousandths)?\.?$/i.exec(w) || /^(?:Partition (\d+\.\d+)\. Complete\. )?(\d+\.\d+) =((?:\s*(?:\d+(?:\.\d+)?)?\s*\+)+\s*(?:\d+(?:\.\d+)?)?)\s*$/.exec(w);
+    if (vM) {
+      dg = vM[1] || vM[3] || vM[6]; n = vM[2] || vM[4] || vM[5];
+      if (n.split(dg).length !== 2) return null; kind = 'value';
+    } else if (asDec) { c = { 0: 0 }; const k = dpPlace(asDec[2]); for (let q = -1; q > k; q--) c[q] = 0; c[k] = +asDec[1]; kind = 'compose';
+    } else if (cnts.length >= 2 && cnts.some(m => dpPlace(m[2]) < 0)) {
+      if (nums(w.replace(/\b\d+ (tens?|ones?|tenths?|hundredths?|thousandths?)\b/gi, '')).length || /=/.test(w)) return null;
+      c = {}; for (const m of cnts) { const k = dpPlace(m[2]), v = +m[1]; if (k == null || v > 9 || c[k] != null) return null; c[k] = v; }
+      if (!/number|decimal|Write/i.test(w)) return null;
+      kind = 'compose';
+    } else if (sumM && !partM) {
+      const ps = sumM[1].split('+').map(x => fracV(x.trim())); if (ps.some(p => /\//.test(p))) return null;
+      c = {}; for (const p of ps) { const pd = dig(p), nz = Object.keys(pd).map(Number).filter(k => pd[k]); if (nz.length !== 1 || c[nz[0]] != null) return null; c[nz[0]] = pd[nz[0]]; }
+      if (Math.min(...Object.keys(c).map(Number)) >= 0 || nums(w.replace(sumM[1], '')).length) return null;
+      kind = 'standard'; parts = ps;
+    } else if (partM) {
+      n = partM[1] || partM[2]; const given = partM[3] ? nums(partM[3]) : [], d = dig(n);
+      if (partM[1] && partM[2] && partM[1] !== partM[2]) return null;
+      if (given.some(g => { const gd = dig(g), ks = Object.keys(gd).map(Number).filter(k => gd[k]); return ks.length !== 1 || d[ks[0]] !== gd[ks[0]]; })) return null;   // a given part that is not one digit's value
+      kind = 'expanded';
+    } else if (ctx.el && /^(Write the number|What number is on the chart|Look at the 2 charts)/i.test(w) && !/:/.test(w)) {
+      const cc = dpCntRead(ctx.el);
+      if (cc) { c = cc; kind = 'read'; }
+      else { const rd = cmdPVRead(ctx.el); if (rd.length !== 1 || !/\./.test(rd[0])) return null; c = dig(rd[0]); kind = 'readd'; n = rd[0]; }
+    }
+    if (!kind) return null;
+    const tool = 'place value counters (1, 0.1, 0.01, 0.001)';
+    let make = [], see = [];
+    if (kind === 'compose' || kind === 'standard' || kind === 'read') {
+      const ks = Object.keys(c).map(Number), hi = Math.max(0, ...ks), lo = Math.min(...ks);
+      if (lo < -3 || hi > 1) return null;
+      const miss = [], cells = {}, cnt = {}; for (let k = hi; k >= lo; k--) { if (!c[k]) miss.push(k); cells[k] = ''; cnt[k] = c[k] || 0; }
+      const order = ks.filter(k => c[k] != null).sort((a, b) => b - a);
+      const say = kind === 'standard' ? parts.map(p => { const pd = dig(p), k = +Object.keys(pd).find(q => pd[q]); return `${p} is ${pd[k]} ${pwN(k, pd[k])}`; }) : order.map(k => `${c[k]} ${pwN(k, c[k])}`);
+      const str = () => { let s = ''; for (let k = hi; k >= lo; k--) { if (k === -1) s += '.'; s += cnt[k]; } return s.replace(/^0+(?=\d)/, ''); };
+      const mk = o => () => cmdChart([str()], Object.assign({ mode: 'cnt' }, o));
+      const emptTxt = miss.length ? ` No ${miss.map(k => pwN(k, 2)).join(' or ')}: write 0 there.` : '';
+      make = [{ text: kind === 'read' ? `Put ${tool} on a place value mat, the same as the chart.` : kind === 'compose' ? `Put ${cmdList(say)} on a place value mat with ${tool}.` : `Make each part with ${tool}: ${cmdList(say)}.`, pic: mk({}) },
+        { text: `Count the counters in each place, from the left.${miss.length ? ` The ${cmdList(miss.map(k => pwN(k, 2)))} place${miss.length > 1 ? 's are' : ' is'} empty.` : ''}`, pic: mk({}) }];
+      see = [{ text: `${kind === 'standard' ? 'Write each digit' : 'Write each count'} in its place in a place value chart.${emptTxt}`, pic: () => dpChart(hi, lo, cells, {}) },
+        { text: 'So read the digits from the left and write the number. Put the decimal point after the ones.' }];
+    } else if (kind === 'readd') {
+      const d = c, ks = Object.keys(d).map(Number), hi = Math.max(0, ...ks), lo = Math.min(...ks), cells = {}; for (let k = hi; k >= lo; k--) cells[k] = d[k] != null ? d[k] : 0;
+      make = [{ text: `Show each digit with ${tool}: the digit tells how many counters go in that column.`, pic: () => cmdChart([n], { mode: 'cnt' }) },
+        { text: 'Count the counters in each place, from the left.', pic: () => cmdChart([n], { mode: 'cnt' }) }];
+      see = [{ text: 'Read the digits from the left. The decimal point goes between the ones and the tenths.', pic: () => dpChart(hi, lo, cells, {}) },
+        { text: 'So write the number.' }];
+    } else if (kind === 'expanded') {
+      const d = dig(n), ks = Object.keys(d).map(Number), hi = Math.max(0, ...ks), lo = Math.min(...ks), nz = ks.filter(k => d[k]).sort((a, b) => b - a), z = ks.filter(k => !d[k] && k < hi);
+      const mk = o => () => cmdChart([n], Object.assign({ mode: 'cnt', labs: [n] }, o));
+      make = [{ text: `Make ${n} with ${tool}.`, pic: mk({}) },
+        { text: `Count the counters in each place. What is each group of counters worth?${z.length ? ` There are no ${cmdList(z.map(k => pwN(k, 2)))}.` : ''}`, pic: mk({}) }];
+      see = [{ text: `Write ${n} in a place value chart. Under each digit, write what it is worth.${z.length ? ' A 0 is worth nothing: leave it out.' : ''}`, pic: () => dpChart(hi, lo, d, { under: nz }) },
+        { text: `So write ${n} = ${nz.map(k => { const g = (partM[3] ? nums(partM[3]) : []).find(x => { const gd = dig(x); return gd[k] && Object.keys(gd).filter(q => gd[q]).length === 1; }); return g || '☐'; }).join(' + ')}.` }];
+    } else {   // value
+      const d = dig(n), ks = Object.keys(d).map(Number), hi = Math.max(0, ...ks), lo = Math.min(...ks), k = +Object.keys(d).find(q => String(d[q]) === dg);
+      const mk = o => () => cmdChart([n], Object.assign({ mode: 'cnt', labs: [n] }, o));
+      make = [{ text: `Make ${n} with ${tool}.`, pic: mk({}) },
+        { text: `Find the ${dg} counters. Which counters are they? What are they worth together?`, pic: mk({ ring: k }) }];
+      see = [{ text: `Write ${n} in a place value chart. Ring the ${dg}. Which place is it in?`, pic: () => dpChart(hi, lo, d, { ring: k }) },
+        { text: `So write the value of the ${dg}.` }];
+    }
+    if (quick) return { type: 'decimal-place-value', kind, make: [], see: [see[0]] };
+    return { type: 'decimal-place-value', kind, make, see };
   } });
 
   function words(el) {
