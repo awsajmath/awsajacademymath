@@ -1,6 +1,6 @@
 # compare-measures: the problems (L6 type 17)
 
-244 problems in 81 lessons (K 98, G1 68, G2 62, G3 5, G4 10, G5 1), typed by their own text and the card's choice boxes and picture labels. Modes: line 108, quick 76, full 45, pill 15. The catalog estimate 359 counted measuring with a ruler or scale ("How long is the pencil? cm", "How heavy is the bag?"), stories with lengths (cut off, how long now, scale factors), customary and inch line plots, tables, units of time, number comparison ("4 is greater than 2") and word puzzles ("Ali is taller than Omar ... who is the shortest?"): left out or other types. The template is last in T, so no problem changed type.
+246 problems in 80 lessons (K 98, G1 70, G2 63, G3 5, G4 9, G5 1; after the Fable fixes, 18 Dec), typed by their own text and the card's choice boxes and picture labels. Modes: line 110, quick 75, full 45, pill 16. The catalog estimate 359 counted measuring with a ruler or scale ("How long is the pencil? cm", "How heavy is the bag?"), stories with lengths (cut off, how long now, scale factors), customary and inch line plots, tables, units of time, number comparison ("4 is greater than 2") and word puzzles ("Ali is taller than Omar ... who is the shortest?"): left out or other types. The template is last in T, so no problem changed type.
 
 Kinds: line-up 50 (two or more things from the same start line, or stood on the same floor), balance 28 (a balance scale on the card), symbol 32 (two amounts: write <, > or =), pick-amount 32 (circle the longer / heavier / greater amount), capacity 22 (count the small cups, or fill one and pour into the other), water 16 (water lines in glasses, jugs, bottles), line-up-order 11 and order 11 (order 3 or more), balance-cubes 8 (each thing balanced by cubes), line-up-word 6 and balance-word 5 (circle the word: longer/shorter, heavier/lighter, the same mass), read-and-compare 6 (read each scale or jug, then compare), symbol-cubes 5 (G4 shapes made of cubes), lift 3 (no scale on the card: harder to lift is heavier), all-than 3 ("Circle all the lengths longer than 10 cm"), pick-cubes 3 (G4 shape with the greater volume), meter 2 (the chair and 1 m), water-than 1 ("Circle all the glasses with more water than A").
 
@@ -8,6 +8,9 @@ Make it (K-G3 always; G4-G5 only when the card's own Make it is filled): lay the
 See it: the card's own picture read in order (put your finger on each end or top, count the cubes, is each side down or up, where is each water line, read each scale), then one So line. Amounts: "Use the same unit. 1 kg = 1,000 g." and "Write 3 kg in g: ☐ g." for each amount not already in the smallest unit, a bar for each from the same start (the ends left as ? for the child, no answer drawn), a kg | g chart when the big parts are the same, then "Compare 300 g and 3 kg in g. Which is heavier? Or are they the same?", "Is 9 cm the longest one?" per item, or "Find the shortest. Write it first." No verdict, letter or symbol is given before the last step. Quick: one step (for example "They start at the same line. Look at the ends. Which one goes further?").
 
 Left out: "How long / tall / heavy is ...?" (measuring), between 2 marks, stories (cuts off, now, left, rest, blocks, in m?), times as long and scale factors, tables and "the name with", units of time, decimals, inches/feet/customary, fractions, spelled-out units (meter, kilometer, liter), "cm or m?", number comparison ("less than greater than"), "Who is the ...?" puzzles, "taller than X and shorter than Y", "the picture that shows this", true/false, "says", draw, could, how much / how many / difference, full / empty / level, three or more <, > or = boxes on one card, G3-G5 picture line-ups (tables of distances and mountains).
+
+## Fable fixes (18 Dec)
+After the design check (14 faults): See it starts with the card's own picture where the card shows scales, dials, weights, a balance, cubes or a line-up (Tim: keep the scales picture, e.g. g2-compare-mass wedo-2 scales A and B), then a neutral balance key (down heavier, up lighter, level the same). Cubes are counted only when the card's picture has them; the cups kind only when the card counts cups; capacity otherwise pours the smaller into the other one. Unit size (not conversion) for the same number in 2 units, G1 mixed units and "any kg" cards; the card's own blank sets the unit ("100 mm = ☐ cm"); 2 mixed amounts with different big parts compare the big unit first in a chart; same-unit big numbers use place value (counters, a place value chart) and km uses a number line. 3 or more amounts get one compare line; masses are shown with 1 kg bags and 100 g weights. Ordering reads the card's answer boxes ("3 m 2 cm 98 cm , ," is 3 amounts). Customary gallon/cup unit size and "A: ☐ mL. B: ☐ L ☐ mL" reading cards are left out; "Explain." cards are typed (the circle is the task). Kinds now: balance-cubes 10 (k-measure-mass wedo-3 and youdo-5 moved from balance), balance 27, meter 3, capacity 21, pick-amount 33.
 
 | lesson | slide | part | mode | kind | problem |
 |---|---|---|---|---|---|
@@ -36,6 +39,7 @@ Left out: "How long / tall / heavy is ...?" (measuring), between 2 marks, storie
 | g1-compare-mass | 20 | Extra Practice 1 ★ | line | balance | ★ Circle the lighter object. bookpencil |
 | g1-compare-mass | 22 | Extra Practice 3 ★★ | line | pick-amount | ★★ The bag balances 6 cubes. The cup balances 2 cubes. Circle the lighter. bagcup |
 | g1-compare-mass | 25 | Extra Practice 6 | line | pick-amount | The apple balances 3 cubes. The melon balances 5 cubes. Circle the heavier. applemelon |
+| g1-compare-mass | 19 | Exit 1 | pill | balance | Circle the heavier object. Explain why. ballapple I know because . |
 | g1-compare-volume-and-capacity | 5 | Check 6 | quick | water | Which glass has more? |
 | g1-compare-volume-and-capacity | 9 | I Do 2 | full | water | Circle the word. The volume in A is more less than the volume in B. |
 | g1-compare-volume-and-capacity | 10 | I Do 3 | full | capacity | Circle the one with the greater capacity. A B |
@@ -61,6 +65,7 @@ Left out: "How long / tall / heavy is ...?" (measuring), between 2 marks, storie
 | g1-measure-in-metres | 5 | Check 7 | quick | line-up | Circle the longer one: A or B. |
 | g1-measure-in-metres | 9 | I Do 2 | full | meter | Compare the chair and 1 m. Circle taller or shorter. tallershorter |
 | g1-measure-in-metres | 10 | We Do 1 | full | meter | Compare the bookcase and 1 m. Circle taller or shorter. tallershorter |
+| g1-measure-in-metres | 14 | You Do 2 ★ | line | meter | ★Compare the school bag and 1 m. Circle taller or shorter. |
 | g1-measure-in-millilitres | 19 | You Do 5 ★★★ | line | read-and-compare | ★★★ Circle the beaker with more water. |
 | g1-order-lengths-and-heights | 5 | Check 6 | quick | line-up | Which tower is taller? |
 | g1-order-lengths-and-heights | 8 | I Do 1 | full | line-up-order | Order the bars. Start with the shortest. ___, , |
@@ -128,6 +133,7 @@ Left out: "How long / tall / heavy is ...?" (measuring), between 2 marks, storie
 | g2-measure-in-millimetres | 23 | Extra Practice 3 ★ | line | pick-amount | ★ Circle the longer length. 1 mm1 cm |
 | g2-measure-in-millimetres | 26 | Extra Practice 6 ★★★ | line | pick-amount | ★★★ Line A is 40 mm. Line B is 4 cm. Circle. A is longerB is longerThey are the same |
 | g2-measure-mass-in-kilograms-and-grams | 14 | Extra Practice 1 | line | pick-amount | Circle the heavier mass. 900 g1 kg 1 kg = g |
+| g2-measure-mass-in-kilograms-and-grams | 26 | Extra Practice 6 | line | pick-amount | Circle the heavier mass. Explain. 900 g1 kg 1 kg = g |
 | g2-metres-centimetres-and-millimetres | 5 | Check 7 | quick | pick-amount | Which is longer? Circle. 1 m1 mm |
 | g2-metres-centimetres-and-millimetres | 9 | I Do 2 | full | symbol | Write <, > or =. 1 m 1 cm |
 | g2-metres-centimetres-and-millimetres | 10 | I Do 3 | full | pick-amount | 1. Write 7 cm in mm. 2. Circle the longer length. 7 cm = mm 7 cm65 mm |
@@ -154,7 +160,6 @@ Left out: "How long / tall / heavy is ...?" (measuring), between 2 marks, storie
 | g4-compare-volume | 21 | Exit 1 | pill | symbol-cubes | Write <, > or = to compare the volumes. A B |
 | g4-compare-volume | 25 | Extra Practice 4 ★★ | line | symbol-cubes | ★★ Write <, > or = to compare the volumes. A B |
 | g4-convert-units-of-length | 23 | Extra Practice 2 ★★ | line | order | ★★ Order from shortest to longest. 2 m · 150 cm · 1,800 mm , , |
-| g4-customary-capacity-cups-pints-quarts-and-gallons | 5 | Check 7 | quick | capacity | Which holds more? Circle. |
 | g4-estimate-volume | 23 | Extra Practice 2 ★★ | line | pick-cubes | ★★ Circle the solid with the greater volume. |
 | g5-convert-metric-measures | 5 | Check 7 | quick | pick-amount | Which is longest? Circle. 1 cm1 m1 mm |
 | k-20-30-40-and-50 | 2 | Warm-up 2 | quick | line-up | LengthCircle the longer ribbon. |
@@ -242,8 +247,8 @@ Left out: "How long / tall / heavy is ...?" (measuring), between 2 marks, storie
 | k-measure-length-using-objects | 21 | Extra Practice 2 ★★ | line | line-up | ★★ Circle the longer one. crayonstraw |
 | k-measure-mass | 2 | Warm-up 3 | quick | balance | Heavier and lighterWhich is heavier? Circle. |
 | k-measure-mass | 5 | Check 5 | quick | balance | Which is heavier? Circle. |
-| k-measure-mass | 13 | Extra Practice 5 | line | balance | Circle the heavier one. pencilbook |
-| k-measure-mass | 21 | Extra Practice 1 ★★ | line | balance | ★★ Circle the heavier one. applecan |
+| k-measure-mass | 13 | Extra Practice 5 | line | balance-cubes | Circle the heavier one. pencilbook |
+| k-measure-mass | 21 | Extra Practice 1 ★★ | line | balance-cubes | ★★ Circle the heavier one. applecan |
 | k-missing-number-problems | 2 | Warm-up 2 | quick | line-up | LengthCircle the longer line. |
 | k-number-bonds-within-10 | 2 | Warm-up 2 | quick | line-up | LengthCircle the longer line. |
 | k-order-objects-and-numbers | 5 | Check 6 | quick | line-up | Which tower is shorter? Circle. |
