@@ -12,5 +12,304 @@
    "0.7 is 7 tenths."
   ],
   "answer": "0.7 = 7 tenths."
+ },
+ "ido-0": {
+  "goal": "We find: the numbers in descending order.",
+  "steps": [
+   "Line up the decimal points. Ones: all 1.",
+   "Tenths: 3, 6, 1 and 3.",
+   "1.35 and 1.32: hundredths 5 and 2.",
+   "So greatest first: 1.68, 1.35, 1.32, 1.18."
+  ],
+  "why": "The greatest place decides first. Same digit? The next place decides.",
+  "say": [
+   "Start at the greatest place.",
+   "Same digit? Move to the next place.",
+   "Greatest first."
+  ],
+  "answer": "From greatest to smallest: 1.68, 1.35, 1.32, 1.18.",
+  "note": "The numbers are only in the card's picture; taken from the key and guide."
+ },
+ "ido-1": {
+  "goal": "We find: the numbers in ascending order.",
+  "steps": [
+   "Line up the decimal points.",
+   "Ones: 4, 3, 5 and 3.",
+   "3.53 and 3.36: tenths 5 and 3.",
+   "So smallest first: 3.36, 3.53, 4.23, 5.21."
+  ],
+  "why": "The greatest place decides first. Same digit? The next place decides.",
+  "say": [
+   "Start at the greatest place.",
+   "Same digit? Move to the next place.",
+   "Smallest first."
+  ],
+  "answer": "From smallest to greatest: 3.36, 3.53, 4.23, 5.21.",
+  "note": "The numbers are only in the card's picture; taken from the key and guide."
+ },
+ "wedo-0": {
+  "goal": "We find: the numbers A, B, C and D in ascending order.",
+  "steps": [
+   "Read each letter: A 0.3, B 1.4, C 0.8, D 1.1.",
+   "Smaller numbers are further left.",
+   "Read the numbers from left to right.",
+   "So smallest first: 0.3, 0.8, 1.1, 1.4."
+  ],
+  "why": "On a number line, numbers further right are greater.",
+  "say": [
+   "Start at the greatest place.",
+   "Same digit? Move to the next place.",
+   "Smallest first."
+  ],
+  "answer": "From smallest to greatest: 0.3, 0.8, 1.1, 1.4.",
+  "note": "The numbers are only in the card's picture; taken from the key and guide."
+ },
+ "wedo-1": {
+  "goal": "We decide: is Nouf's ascending order right?",
+  "steps": [
+   "Compare the ones first: only 1.56 has 1 one.",
+   "1.56 is the greatest, so it goes last.",
+   "Tenths of the rest: 0, 3 and 9.",
+   "So No. The order is 0.07, 0.36, 0.98, 1.56."
+  ],
+  "why": "Nouf forgot the ones. 1.56 has 1 one, so it is the greatest.",
+  "say": [
+   "Compare the ones first.",
+   "1.56 goes last.",
+   "Nouf is not right."
+  ],
+  "answer": "No. The correct order is 0.07, 0.36, 0.98, 1.56.",
+  "note": "The numbers are only in the card's picture; taken from the key and guide."
+ },
+ "wedo-2": {
+  "goal": "We find: the numbers in descending order.",
+  "steps": [
+   "Line up the decimal points.",
+   "Ones: 1, 4, 2 and 1.",
+   "1.24 and 1.42: tenths 2 and 4.",
+   "So greatest first: 4.12, 2.41, 1.42, 1.24."
+  ],
+  "why": "The greatest place decides first. Same digit? The next place decides.",
+  "say": [
+   "Start at the greatest place.",
+   "Same digit? Move to the next place.",
+   "Greatest first."
+  ],
+  "answer": "From greatest to smallest: 4.12, 2.41, 1.42, 1.24.",
+  "note": "The numbers are only in the card's picture; taken from the key and guide."
+ },
+ "youdo-0": {
+  "goal": "We find: the numbers in ascending order.",
+  "steps": [
+   "Line up the decimal points.",
+   "Ones: 1, 0, 2 and 1.",
+   "1.81 and 1.45: tenths 8 and 4.",
+   "So smallest first: 0.97, 1.45, 1.81, 2.38."
+  ],
+  "why": "The greatest place decides first. Same digit? The next place decides.",
+  "say": [
+   "Start at the greatest place.",
+   "Same digit? Move to the next place.",
+   "Smallest first."
+  ],
+  "answer": "From smallest to greatest: 0.97, 1.45, 1.81, 2.38.",
+  "note": "The numbers are only in the card's picture; taken from the key and guide."
+ },
+ "youdo-1": {
+  "goal": "We find: < or > between 3.2, 3.8 and 3.9, and the order.",
+  "steps": [
+   "3.2 and 3.8: 2 tenths is less than 8 tenths.",
+   "3.8 and 3.9: 8 tenths is less than 9 tenths.",
+   "The numbers get greater.",
+   "So 3.2 < 3.8 < 3.9. Circle ascending."
+  ],
+  "why": "Each number is greater than the one before, so the order is ascending.",
+  "say": [
+   "Compare the tenths.",
+   "They get greater.",
+   "It is ascending."
+  ],
+  "answer": "3.2 < 3.8 < 3.9. The order is ascending."
+ },
+ "youdo-2": {
+  "goal": "We find: the numbers in descending order.",
+  "steps": [
+   "Line up the decimal points. All have 0 ones.",
+   "Tenths: 4, 7, 0 and 6.",
+   "So greatest first: 0.71, 0.64, 0.46, 0.09."
+  ],
+  "why": "The greatest place decides first. Same digit? The next place decides.",
+  "say": [
+   "Start at the greatest place.",
+   "Same digit? Move to the next place.",
+   "Greatest first."
+  ],
+  "answer": "From greatest to smallest: 0.71, 0.64, 0.46, 0.09.",
+  "note": "The numbers are only in the card's picture; taken from the key and guide."
+ },
+ "youdo-3": {
+  "goal": "We find: the list in ascending order.",
+  "steps": [
+   "Ascending means smallest first.",
+   "Ones: all 4.",
+   "Tenths: 4.08 has 0, 4.17 has 1, 4.2 has 2.",
+   "So circle b) 4.08, 4.17, 4.2."
+  ],
+  "why": "In b) the tenths go 0, 1, 2: smallest first.",
+  "say": [
+   "Ascending is smallest first.",
+   "Compare the tenths.",
+   "Circle b)."
+  ],
+  "answer": "b) 4.08, 4.17, 4.2 is in ascending order.",
+  "note": "The card's number list runs together in the lesson text; read with the key and guide."
+ },
+ "youdo-4": {
+  "goal": "We find: all the numbers between 1.5 and 2.",
+  "steps": [
+   "Between 1.5 and 2: 1 one and more than 5 tenths.",
+   "1.05: 0 tenths. No. 1.48: 4 tenths. No.",
+   "2.1: 2 ones. No.",
+   "1.62: 6 tenths. Yes. 1.9: 9 tenths. Yes.",
+   "So circle 1.62 and 1.9."
+  ],
+  "why": "1.62 and 1.9 have 1 one and more than 5 tenths.",
+  "say": [
+   "The ones must be 1.",
+   "More than 5 tenths.",
+   "Circle 1.62 and 1.9."
+  ],
+  "answer": "1.62 and 1.9 are between 1.5 and 2.",
+  "note": "The card's number list runs together in the lesson text; read with the key and guide."
+ },
+ "youdo-6": {
+  "goal": "We find: the names in order from fastest to slowest.",
+  "steps": [
+   "The smallest time is the fastest.",
+   "Ones: all 12. Tenths: 0, 7, 1 and 7.",
+   "Huda 12.70 and Sara 12.71: hundredths 0 and 1.",
+   "So Amir, Omar, Huda, Sara."
+  ],
+  "why": "Amir has 0 tenths, Omar 1 tenth. Huda beats Sara by 1 hundredth.",
+  "say": [
+   "The smallest time is fastest.",
+   "Tenths, then hundredths.",
+   "Amir, Omar, Huda, Sara."
+  ],
+  "answer": "Fastest to slowest: Amir, Omar, Huda, Sara."
+ },
+ "exit-0": {
+  "goal": "We find: 3.65, 6.53, 3.56 and 5.63 in ascending order.",
+  "steps": [
+   "Line up the decimal points.",
+   "Ones: 3, 6, 3 and 5.",
+   "3.65 and 3.56: tenths 6 and 5.",
+   "So smallest first: 3.56, 3.65, 5.63, 6.53."
+  ],
+  "why": "The greatest place decides first. Same digit? The next place decides.",
+  "say": [
+   "Start at the greatest place.",
+   "Same digit? Move to the next place.",
+   "Smallest first."
+  ],
+  "answer": "From smallest to greatest: 3.56, 3.65, 5.63, 6.53.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: 0.82, 0.28 and 0.8 in descending order.",
+  "steps": [
+   "Line up the decimal points. Write 0.8 as 0.80.",
+   "Tenths: 8, 2 and 8.",
+   "0.82 and 0.80: hundredths 2 and 0.",
+   "So greatest first: 0.82, 0.8, 0.28."
+  ],
+  "why": "The greatest place decides first. Same digit? The next place decides.",
+  "say": [
+   "Start at the greatest place.",
+   "Same digit? Move to the next place.",
+   "Greatest first."
+  ],
+  "answer": "From greatest to smallest: 0.82, 0.8, 0.28.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "youdo-5": {
+  "goal": "We decide: is 0.9, 0.45, 0.3 in descending order?",
+  "steps": [
+   "0.9 has 9 tenths. 0.45 has 4 tenths. 0.3 has 3 tenths.",
+   "9, 4, 3: the numbers get smaller.",
+   "So circle True. It is greatest first."
+  ],
+  "why": "Descending means greatest first, and the tenths go 9, 4, 3.",
+  "say": [
+   "Compare the tenths.",
+   "They get smaller.",
+   "It is True."
+  ],
+  "answer": "True. 9 tenths, then 4 tenths, then 3 tenths: greatest first."
+ },
+ "youdo-7": {
+  "goal": "We find: a number for 1.25, ?, 1.4, 1.62 in ascending order.",
+  "steps": [
+   "The number must be greater than 1.25.",
+   "It must be less than 1.4.",
+   "Try 1.3: 3 tenths is more than 2 and less than 4.",
+   "So write 1.3. Any number from 1.26 to 1.39 works."
+  ],
+  "why": "1.3 is greater than 1.25 and less than 1.4.",
+  "say": [
+   "Look before and after the box.",
+   "Pick a number in between.",
+   "Check both."
+  ],
+  "answer": "Any number from 1.26 to 1.39, for example 1.3."
+ },
+ "pre-0": {
+  "goal": "We find: < or > for 6.19 and 4.76.",
+  "steps": [
+   "Line up the decimal points.",
+   "Ones: 6 and 4. 6 ones is more than 4 ones.",
+   "So 6.19 > 4.76."
+  ],
+  "why": "The ones decide: 6 ones is more than 4 ones, so 6.19 is greater.",
+  "say": [
+   "Line up the decimal points.",
+   "6 ones is more.",
+   "6.19 > 4.76."
+  ],
+  "answer": "6.19 > 4.76: 6.19 is greater than 4.76."
+ },
+ "pre-1": {
+  "goal": "We find: the greater number, 2.31 or 2.38.",
+  "steps": [
+   "Line up the decimal points.",
+   "Ones and tenths: the same.",
+   "Hundredths: 1 and 8. 1 hundredth is less than 8 hundredths.",
+   "So circle 2.38."
+  ],
+  "why": "The hundredths decide: 8 hundredths is more than 1 hundredth, so 2.38 is greater.",
+  "say": [
+   "Start at the greatest place.",
+   "The first different place decides.",
+   "2.38 is the greater."
+  ],
+  "answer": "2.38 is the greater number.",
+  "note": "The card's number list runs together in the lesson text; read with the key and guide."
+ },
+ "pre-2": {
+  "goal": "We find: the smallest of 257, 252, 207 and 527.",
+  "steps": [
+   "Hundreds: 2, 2, 2 and 5.",
+   "257, 252 and 207: tens 5, 5 and 0.",
+   "257 and 252: ones 7 and 2.",
+   "So circle 207."
+  ],
+  "why": "The greatest place decides first. Same digit? The next place decides.",
+  "say": [
+   "Start at the greatest place.",
+   "The first different place decides.",
+   "207 is the smallest."
+  ],
+  "answer": "207 is the smallest number.",
+  "note": "The card's number list runs together in the lesson text; read with the key and guide."
  }
 }

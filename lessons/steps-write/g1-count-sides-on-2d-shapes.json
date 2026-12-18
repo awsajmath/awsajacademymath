@@ -343,5 +343,21 @@
    "There are 9 sticks."
   ],
   "answer": "There are 9 sticks."
+ },
+ "warm-2": {
+  "goal": "We find: the greater number, 35 or 53.",
+  "steps": [
+   "Compare the tens first: 3 and 5.",
+   "3 tens is less than 5 tens.",
+   "So circle 53."
+  ],
+  "why": "The tens decide: 5 tens is more than 3 tens, so 53 is greater.",
+  "say": [
+   "Compare the tens first.",
+   "The first different place decides.",
+   "53 is the greater."
+  ],
+  "answer": "53 is the greater number.",
+  "note": "The card's number list runs together in the lesson text; read with the key and guide."
  }
 }

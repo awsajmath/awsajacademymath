@@ -33,5 +33,37 @@
    "a square."
   ],
   "answer": "A rectangle is sometimes a square, only when all 4 sides are equal."
+ },
+ "exit-1": {
+  "goal": "We decide: is 0.6 greater than 0.58?",
+  "steps": [
+   "Write 0.6 as 0.60. A 0 at the end keeps the value.",
+   "Tenths: 6 and 5. 6 tenths is more than 5 tenths.",
+   "So circle True. 0.6 > 0.58."
+  ],
+  "why": "0.6 = 0.60, and 6 tenths is more than 5 tenths.",
+  "say": [
+   "Write 0.6 as 0.60.",
+   "6 tenths is more.",
+   "It is True."
+  ],
+  "answer": "True. 0.6 = 0.60, and 0.60 > 0.58.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "youdo-4": {
+  "goal": "We decide: is Eman right that 0.25 is greater than 0.3?",
+  "steps": [
+   "Write 0.3 as 0.30.",
+   "Tenths: 2 and 3. 2 tenths is less than 3 tenths.",
+   "25 and 3 are not the right things to compare.",
+   "So circle False. 0.3 > 0.25."
+  ],
+  "why": "0.3 = 0.30, and 30 hundredths is more than 25 hundredths.",
+  "say": [
+   "Write 0.3 as 0.30.",
+   "3 tenths is more.",
+   "It is False."
+  ],
+  "answer": "False. 0.3 = 0.30, and 30 hundredths is more than 25 hundredths."
  }
 }

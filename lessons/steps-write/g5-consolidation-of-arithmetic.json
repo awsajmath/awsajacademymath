@@ -1,0 +1,20 @@
+{
+ "warm-2": {
+  "goal": "We find: the greater number, 0.45 or 0.405.",
+  "steps": [
+   "Line up the decimal points.",
+   "Write 0.45 as 0.450. A 0 at the end keeps the value.",
+   "Ones and tenths: the same.",
+   "Hundredths: 5 and 0. 5 hundredths is more than 0 hundredths.",
+   "So circle 0.45."
+  ],
+  "why": "The hundredths decide: 5 hundredths is more than 0 hundredths, so 0.45 is greater.",
+  "say": [
+   "Start at the greatest place.",
+   "The first different place decides.",
+   "0.45 is the greater."
+  ],
+  "answer": "0.45 is the greater number.",
+  "note": "The card's number list runs together in the lesson text; read with the key and guide. The guide's teaching point talks about 0.45 and 45%, not this card; the Write it follows the card and key."
+ }
+}

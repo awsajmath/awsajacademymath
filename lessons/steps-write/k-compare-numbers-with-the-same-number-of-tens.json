@@ -59,5 +59,277 @@
   ],
   "answer": "6 tens and 8 ones is 68.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "ido-0": {
+  "goal": "We find: the greater number, 52 or 55.",
+  "steps": [
+   "Count the tens: 5 tens and 5 tens. The same.",
+   "Ones: 2 and 5. 5 ones is more than 2 ones.",
+   "So 55 is greater than 52."
+  ],
+  "why": "The tens are the same, so the ones decide: 5 ones is more.",
+  "say": [
+   "The tens are the same.",
+   "Compare the ones.",
+   "55 is greater than 52."
+  ],
+  "answer": "55 is greater than 52.",
+  "note": "The numbers are only in the card's picture; taken from the key and guide."
+ },
+ "ido-1": {
+  "goal": "We find: <, > or = for 68 and 66.",
+  "steps": [
+   "Count the bundles of 10. They are the tens.",
+   "Count the tens: 6 tens and 6 tens. The same.",
+   "Ones: 8 and 6. 8 ones is more than 6 ones.",
+   "So 68 > 66."
+  ],
+  "why": "The ones decide: 8 ones is more than 6 ones, so 68 is greater.",
+  "say": [
+   "Compare the tens first.",
+   "8 ones is more.",
+   "68 > 66."
+  ],
+  "answer": "68 > 66: 68 is greater than 66."
+ },
+ "ido-2": {
+  "goal": "We find: <, > or = for 55 and 55.",
+  "steps": [
+   "Count the tens: 5 tens and 5 tens. The same.",
+   "Ones: 5 and 5. The same.",
+   "So 55 = 55."
+  ],
+  "why": "Every place is the same, so the numbers are equal.",
+  "say": [
+   "Compare the tens first.",
+   "Every place is the same.",
+   "55 = 55."
+  ],
+  "answer": "55 = 55: 55 is equal to 55."
+ },
+ "wedo-0": {
+  "goal": "We find: <, > or = for 43 and 47.",
+  "steps": [
+   "Count the tens: 4 tens and 4 tens. The same.",
+   "Ones: 3 and 7. 3 ones is less than 7 ones.",
+   "So 43 < 47."
+  ],
+  "why": "The ones decide: 7 ones is more than 3 ones, so 47 is greater.",
+  "say": [
+   "Compare the tens first.",
+   "7 ones is more.",
+   "43 < 47."
+  ],
+  "answer": "43 < 47: 43 is less than 47."
+ },
+ "wedo-1": {
+  "goal": "We find: <, > or = for each pair.",
+  "steps": [
+   "The tens are the same. Compare the ones.",
+   "26 and 29: 6 ones is less than 9 ones.",
+   "93 and 92: 3 ones is more than 2 ones.",
+   "So 26 < 29 and 93 > 92."
+  ],
+  "why": "In each pair, the first place that is different decides.",
+  "say": [
+   "Compare the tens first.",
+   "The first different place decides.",
+   "Then write the sign."
+  ],
+  "answer": "26 < 29 and 93 > 92."
+ },
+ "wedo-2": {
+  "goal": "We decide: is Amna right? Same tens, compare the ones.",
+  "steps": [
+   "34 and 36 both have 3 tens.",
+   "The tens are the same, so they do not decide.",
+   "Ones: 4 and 6. 4 ones is less than 6 ones.",
+   "So circle True. Same tens: the ones decide."
+  ],
+  "why": "With the same tens, only the ones are different, so they decide: 34 < 36.",
+  "say": [
+   "The tens are the same.",
+   "I compare the ones.",
+   "It is True."
+  ],
+  "answer": "True. 34 and 36 both have 3 tens, and 4 ones < 6 ones.",
+  "note": "The numbers are only in the card's picture; taken from the key and guide."
+ },
+ "wedo-3": {
+  "goal": "We find: the number that is less, 74, 79 or 77.",
+  "steps": [
+   "All have 7 tens.",
+   "Ones: 4, 9 and 7.",
+   "4 ones is the fewest.",
+   "So circle a) 74."
+  ],
+  "why": "The tens are the same, so the fewest ones is the least: 74.",
+  "say": [
+   "All have 7 tens.",
+   "Compare the ones.",
+   "74 is less."
+  ],
+  "answer": "a) 74 is the number that is less.",
+  "note": "The card's number list runs together in the lesson text; read with the key and guide."
+ },
+ "youdo-0": {
+  "goal": "We find: <, > or = for 32 and 35.",
+  "steps": [
+   "Count the tens: 3 tens and 3 tens. The same.",
+   "Ones: 2 and 5. 2 ones is less than 5 ones.",
+   "So 32 < 35."
+  ],
+  "why": "The ones decide: 5 ones is more than 2 ones, so 35 is greater.",
+  "say": [
+   "Compare the tens first.",
+   "5 ones is more.",
+   "32 < 35."
+  ],
+  "answer": "32 < 35: 32 is less than 35."
+ },
+ "youdo-1": {
+  "goal": "We find: <, > or = for 46 and 43.",
+  "steps": [
+   "Count the bundles of 10. They are the tens.",
+   "Count the tens: 4 tens and 4 tens. The same.",
+   "Ones: 6 and 3. 6 ones is more than 3 ones.",
+   "So 46 > 43."
+  ],
+  "why": "The ones decide: 6 ones is more than 3 ones, so 46 is greater.",
+  "say": [
+   "Compare the tens first.",
+   "6 ones is more.",
+   "46 > 43."
+  ],
+  "answer": "46 > 43: 46 is greater than 43."
+ },
+ "youdo-2": {
+  "goal": "We find: the greater number, 27 or 24.",
+  "steps": [
+   "Count the tens: 2 tens and 2 tens. The same.",
+   "Ones: 7 and 4. 7 ones is more than 4 ones.",
+   "So circle 27."
+  ],
+  "why": "Same tens, so the ones decide: 7 ones is more than 4 ones.",
+  "say": [
+   "The tens are the same.",
+   "7 ones is more.",
+   "27 is greater."
+  ],
+  "answer": "27 is the greater number.",
+  "note": "The card's number list runs together in the lesson text; read with the key and guide."
+ },
+ "youdo-3": {
+  "goal": "We find: <, > or = for each pair.",
+  "steps": [
+   "The tens are the same. Compare the ones.",
+   "54 and 58: 4 ones is less than 8 ones.",
+   "71 and 71: same tens, same ones.",
+   "So 54 < 58 and 71 = 71."
+  ],
+  "why": "In each pair, the first place that is different decides.",
+  "say": [
+   "Compare the tens first.",
+   "The first different place decides.",
+   "Then write the sign."
+  ],
+  "answer": "54 < 58 and 71 = 71."
+ },
+ "youdo-4": {
+  "goal": "We find: <, > or = for 72 and 7 tens 5 ones.",
+  "steps": [
+   "7 tens 5 ones is 75.",
+   "Tens: 7 and 7. The same.",
+   "Ones: 2 and 5. 2 ones is less than 5 ones.",
+   "So 72 < 7 tens 5 ones."
+  ],
+  "why": "7 tens 5 ones is 75, and 2 ones is less than 5 ones, so 72 < 75.",
+  "say": [
+   "7 tens 5 ones is 75.",
+   "2 ones is less.",
+   "72 < 75."
+  ],
+  "answer": "72 < 75 (7 tens 5 ones)."
+ },
+ "youdo-5": {
+  "goal": "We decide: is Majid right that 38 > 39?",
+  "steps": [
+   "38 and 39 both have 3 tens.",
+   "Ones: 8 and 9. 8 ones is less than 9 ones.",
+   "So circle False. 38 < 39."
+  ],
+  "why": "Same tens, so the ones decide: 8 ones is less than 9 ones.",
+  "say": [
+   "The tens are the same.",
+   "8 ones is less.",
+   "It is False."
+  ],
+  "answer": "False. 8 ones is less than 9 ones, so 38 < 39."
+ },
+ "exit-0": {
+  "goal": "We find: <, > or = for each pair.",
+  "steps": [
+   "The tens are the same. Compare the ones.",
+   "85 and 87: 5 ones is less than 7 ones.",
+   "99 and 91: 9 ones is more than 1 one.",
+   "So 85 < 87 and 99 > 91."
+  ],
+  "why": "In each pair, the first place that is different decides.",
+  "say": [
+   "Compare the tens first.",
+   "The first different place decides.",
+   "Then write the sign."
+  ],
+  "answer": "85 < 87 and 99 > 91.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "youdo-6": {
+  "goal": "We find: all the numbers that make 63 < ? true.",
+  "steps": [
+   "63 has 6 tens and 3 ones.",
+   "65: same tens, 5 ones. More than 3. Yes.",
+   "61: 1 one. No.",
+   "68: 8 ones. Yes.",
+   "62: 2 ones. No.",
+   "So circle 65 and 68."
+  ],
+  "why": "65 and 68 have the same tens as 63 and more ones.",
+  "say": [
+   "The tens are the same.",
+   "More ones than 3?",
+   "Circle 65 and 68."
+  ],
+  "answer": "63 < 65 and 63 < 68 are true.",
+  "note": "The card's number list runs together in the lesson text; read with the key and guide."
+ },
+ "youdo-7": {
+  "goal": "We find: a number between 54 and 58.",
+  "steps": [
+   "Keep 5 tens.",
+   "The ones must be more than 4 and less than 8.",
+   "So write 55, 56 or 57."
+  ],
+  "why": "55, 56 and 57 have 5 tens and 5, 6 or 7 ones.",
+  "say": [
+   "Keep 5 tens.",
+   "Ones between 4 and 8.",
+   "55, 56 or 57."
+  ],
+  "answer": "Any of 55, 56 or 57: for example 54 < 56 < 58."
+ },
+ "exit-1": {
+  "goal": "We find: <, > or = for 64 and 4 ones and 6 tens.",
+  "steps": [
+   "4 ones and 6 tens is 64.",
+   "Tens: 6 and 6. Ones: 4 and 4.",
+   "So 64 = 4 ones and 6 tens."
+  ],
+  "why": "Same tens and same ones, so the numbers are equal.",
+  "say": [
+   "4 ones and 6 tens is 64.",
+   "Same tens, same ones.",
+   "64 = 64."
+  ],
+  "answer": "64 = 64 (4 ones and 6 tens is 64)."
  }
 }

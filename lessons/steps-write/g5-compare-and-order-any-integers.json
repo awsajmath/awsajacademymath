@@ -29,5 +29,298 @@
    "3 m = 300 cm."
   ],
   "answer": "3 m = 300 cm."
+ },
+ "ido-0": {
+  "goal": "We find: <, > or = for 73,421 and 132,812.",
+  "steps": [
+   "Laith compared the first digits. Line up the ones instead.",
+   "Hundred thousands: 0 and 1.",
+   "0 hundred thousands is less than 1 hundred thousand.",
+   "So 73,421 < 132,812."
+  ],
+  "why": "73,421 has no hundred thousands, so it is less than 132,812.",
+  "say": [
+   "Line up the ones.",
+   "73,421 has no hundred thousands.",
+   "73,421 < 132,812."
+  ],
+  "answer": "73,421 < 132,812: Laith is not right."
+ },
+ "ido-1": {
+  "goal": "We find: <, > or = for 247,612 and 247,162.",
+  "steps": [
+   "Line up the places. Start at the greatest place.",
+   "Hundred thousands, ten thousands and thousands: the same.",
+   "Hundreds: 6 and 1. 6 hundreds is more than 1 hundred.",
+   "So 247,612 > 247,162."
+  ],
+  "why": "The hundreds decide: 6 hundreds is more than 1 hundred, so 247,612 is greater.",
+  "say": [
+   "Start at the greatest place.",
+   "6 hundreds is more.",
+   "247,612 > 247,162."
+  ],
+  "answer": "247,612 > 247,162: 247,612 is greater than 247,162."
+ },
+ "ido-2": {
+  "goal": "We find: the letters in order from greatest to smallest.",
+  "steps": [
+   "B is 987,654. It has 6 digits: the smallest.",
+   "Hundred thousands: C has 3. A and D have 2.",
+   "A 1,287,394 and D 1,287,943: hundreds 3 and 9.",
+   "So greatest first: C, D, A, B."
+  ],
+  "why": "Count the digits first, then compare from the left.",
+  "say": [
+   "Count the digits first.",
+   "Then compare from the left.",
+   "C, D, A, B."
+  ],
+  "answer": "C, D, A, B (1,345,000, 1,287,943, 1,287,394, 987,654).",
+  "note": "The numbers are only in the card's picture; taken from the key and guide."
+ },
+ "wedo-0": {
+  "goal": "We find: <, > or = for 4,682,150 and 4,627,903.",
+  "steps": [
+   "Read the line: millions and hundred thousands are the same.",
+   "Ten thousands: 8 and 2. 8 ten thousands is more.",
+   "So 4,682,150 > 4,627,903."
+  ],
+  "why": "The ten thousands decide: 8 ten thousands is more than 2 ten thousands, so 4,682,150 is greater.",
+  "say": [
+   "Start at the greatest place.",
+   "8 ten thousands is more.",
+   "4,682,150 > 4,627,903."
+  ],
+  "answer": "4,682,150 > 4,627,903: 4,682,150 is greater than 4,627,903."
+ },
+ "wedo-1": {
+  "goal": "We find: <, > or = for 3,218,000 and 399,875.",
+  "steps": [
+   "Count the digits: 3,218,000 has 7. 399,875 has 6.",
+   "More digits means a greater whole number.",
+   "So 3,218,000 > 399,875."
+  ],
+  "why": "3,218,000 has more digits, so 3,218,000 is greater.",
+  "say": [
+   "Count the digits first.",
+   "More digits is greater.",
+   "3,218,000 > 399,875."
+  ],
+  "answer": "3,218,000 > 399,875: 3,218,000 is greater than 399,875."
+ },
+ "wedo-2": {
+  "goal": "We find: a digit that makes 127,345 > 12?,345 true.",
+  "steps": [
+   "Hundred thousands and ten thousands: the same.",
+   "The thousands decide.",
+   "7 must be more than the missing digit.",
+   "So write 0, 1, 2, 3, 4, 5 or 6."
+  ],
+  "why": "With 0 to 6 thousands, 12?,345 is less than 127,345.",
+  "say": [
+   "The thousands decide.",
+   "7 must be more.",
+   "0 to 6."
+  ],
+  "answer": "The digit can be 0, 1, 2, 3, 4, 5 or 6."
+ },
+ "wedo-3": {
+  "goal": "We find: the mountains in order from tallest to shortest.",
+  "steps": [
+   "Tallest means the greatest number.",
+   "Thousands: A 8, B 6, C 8, D 5.",
+   "A and C: hundreds 8 and 6.",
+   "So tallest first: A, C, B, D."
+  ],
+  "why": "A and C have the most thousands, and A has more hundreds.",
+  "say": [
+   "Thousands first.",
+   "Then the hundreds.",
+   "A, C, B, D."
+  ],
+  "answer": "A, C, B, D (8,849 m, 8,611 m, 6,190 m, 5,895 m).",
+  "note": "The numbers are only in the card's picture; taken from the key and guide."
+ },
+ "wedo-4": {
+  "goal": "We decide: is 9,999,999 < 10,000,000 true or false?",
+  "steps": [
+   "Count the digits: 9,999,999 has 7. 10,000,000 has 8.",
+   "More digits means a greater whole number.",
+   "9,999,999 + 1 = 10,000,000.",
+   "So circle True."
+  ],
+  "why": "10,000,000 has 8 digits and 9,999,999 has 7, so 10,000,000 is greater.",
+  "say": [
+   "Count the digits.",
+   "8 digits is more than 7.",
+   "It is True."
+  ],
+  "answer": "True. 9,999,999 has 7 digits and 10,000,000 has 8."
+ },
+ "youdo-0": {
+  "goal": "We find: <, > or = for 726,189 and 725,189.",
+  "steps": [
+   "Line up the places. Start at the greatest place.",
+   "Hundred thousands and ten thousands: the same.",
+   "Thousands: 6 and 5. 6 thousands is more than 5 thousands.",
+   "So 726,189 > 725,189."
+  ],
+  "why": "The thousands decide: 6 thousands is more than 5 thousands, so 726,189 is greater.",
+  "say": [
+   "Start at the greatest place.",
+   "6 thousands is more.",
+   "726,189 > 725,189."
+  ],
+  "answer": "726,189 > 725,189: 726,189 is greater than 725,189."
+ },
+ "youdo-1": {
+  "goal": "We find: <, > or = for 96,121 and 96,211.",
+  "steps": [
+   "Line up the places. Start at the greatest place.",
+   "Ten thousands and thousands: the same.",
+   "Hundreds: 1 and 2. 1 hundred is less than 2 hundreds.",
+   "So 96,121 < 96,211."
+  ],
+  "why": "The hundreds decide: 2 hundreds is more than 1 hundred, so 96,211 is greater.",
+  "say": [
+   "Start at the greatest place.",
+   "2 hundreds is more.",
+   "96,121 < 96,211."
+  ],
+  "answer": "96,121 < 96,211: 96,121 is less than 96,211."
+ },
+ "youdo-2": {
+  "goal": "We find: <, > or = for 4,597,093 and 4,597,093.",
+  "steps": [
+   "Line up the places. Start at the greatest place.",
+   "Every place is the same.",
+   "So 4,597,093 = 4,597,093."
+  ],
+  "why": "Every place is the same, so the numbers are equal.",
+  "say": [
+   "Start at the greatest place.",
+   "Every place is the same.",
+   "4,597,093 = 4,597,093."
+  ],
+  "answer": "4,597,093 = 4,597,093: 4,597,093 is equal to 4,597,093."
+ },
+ "exit-0": {
+  "goal": "We find: <, > or = for 3,218,000 and 3,281,000.",
+  "steps": [
+   "Line up the places. Start at the greatest place.",
+   "Millions and hundred thousands: the same.",
+   "Ten thousands: 1 and 8. 1 ten thousand is less than 8 ten thousands.",
+   "So 3,218,000 < 3,281,000."
+  ],
+  "why": "The ten thousands decide: 8 ten thousands is more than 1 ten thousand, so 3,281,000 is greater.",
+  "say": [
+   "Start at the greatest place.",
+   "8 ten thousands is more.",
+   "3,218,000 < 3,281,000."
+  ],
+  "answer": "3,218,000 < 3,281,000: 3,218,000 is less than 3,281,000.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: the letters in order from smallest to greatest.",
+  "steps": [
+   "Count the digits: 2 numbers have 6, 2 have 7.",
+   "342,110 and 432,110: hundred thousands 3 and 4.",
+   "3,402,110 and 3,420,011: ten thousands 0 and 2.",
+   "So smallest first: 342,110, 432,110, 3,402,110, 3,420,011."
+  ],
+  "why": "Fewer digits is smaller. Then the first different place decides.",
+  "say": [
+   "Count the digits first.",
+   "Then compare from the left.",
+   "Smallest first."
+  ],
+  "answer": "Smallest first: 342,110, 432,110, 3,402,110, 3,420,011 (write their letters in this order).",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide. The guide gives the numbers but not their letters, which are only in the picture."
+ },
+ "youdo-3": {
+  "goal": "We find: the letters in order from smallest to greatest.",
+  "steps": [
+   "Count the digits: B and D have 6. A and C have 7.",
+   "B 651,300 and D 690,210: ten thousands 5 and 9.",
+   "A 6,503,102 and C 6,550,021: ten thousands 0 and 5.",
+   "So smallest first: B, D, A, C."
+  ],
+  "why": "The 6-digit numbers come first. Then the ten thousands decide each pair.",
+  "say": [
+   "Count the digits first.",
+   "Then compare from the left.",
+   "B, D, A, C."
+  ],
+  "answer": "B, D, A, C (651,300, 690,210, 6,503,102, 6,550,021).",
+  "note": "The numbers are only in the card's picture; taken from the key and guide."
+ },
+ "youdo-4": {
+  "goal": "We find: all the numbers greater than 2,500,000.",
+  "steps": [
+   "2,500,000 has 2 millions and 5 hundred thousands.",
+   "999,999 has 6 digits. No.",
+   "2,050,000: 0 hundred thousands. No.",
+   "2,500,001: 1 one more. Yes. 3,000,000: 3 millions. Yes.",
+   "So circle 2,500,001 and 3,000,000."
+  ],
+  "why": "3,000,000 has more millions. 2,500,001 is the same until the ones, and 1 is more than 0.",
+  "say": [
+   "Count the digits first.",
+   "Then compare from the left.",
+   "Circle 2 numbers."
+  ],
+  "answer": "2,500,001 and 3,000,000 are greater than 2,500,000.",
+  "note": "The card's number list runs together in the lesson text; read with the key and guide."
+ },
+ "youdo-5": {
+  "goal": "We find: the smallest of 1,010,101, 1,001,110 and 1,100,011.",
+  "steps": [
+   "Millions: all 1.",
+   "Hundred thousands: 0, 0 and 1.",
+   "1,010,101 and 1,001,110: ten thousands 1 and 0.",
+   "So circle b) 1,001,110."
+  ],
+  "why": "Same millions and hundred thousands, then 0 ten thousands is the fewest.",
+  "say": [
+   "Start at the millions.",
+   "Move right while the same.",
+   "1,001,110 is the smallest."
+  ],
+  "answer": "b) 1,001,110 is the smallest.",
+  "note": "The card's number list runs together in the lesson text; read with the key and guide."
+ },
+ "youdo-6": {
+  "goal": "We decide: is Mona right that 45,000, 405,000, 450,000, 4,500,000 is descending?",
+  "steps": [
+   "45,000 has 5 digits. It is the smallest.",
+   "405,000 and 450,000: ten thousands 0 and 5.",
+   "4,500,000 has 7 digits. It is the greatest.",
+   "So circle False. The numbers get greater: it is ascending."
+  ],
+  "why": "Each number is greater than the one before, so the list is ascending.",
+  "say": [
+   "Check each pair.",
+   "They get greater.",
+   "It is ascending, so False."
+  ],
+  "answer": "False. It is ascending: smallest to greatest."
+ },
+ "youdo-7": {
+  "goal": "We find: all the digits that make 5,?48,000 > 5,648,000 true.",
+  "steps": [
+   "Millions: 5 and 5. The same.",
+   "The hundred thousands decide.",
+   "The digit must be more than 6.",
+   "So write 7, 8 or 9."
+  ],
+  "why": "With 7, 8 or 9 hundred thousands, 5,?48,000 is greater than 5,648,000.",
+  "say": [
+   "Same millions.",
+   "The digit must be more than 6.",
+   "7, 8 or 9."
+  ],
+  "answer": "The digit can be 7, 8 or 9."
  }
 }

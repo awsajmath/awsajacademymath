@@ -347,5 +347,22 @@
    "3 kg = 3,000 g."
   ],
   "answer": "3 kg = 3,000 g."
+ },
+ "warm-2": {
+  "goal": "We find: the greater number, 407,980 or 470,980.",
+  "steps": [
+   "Line up the places. Start at the greatest place.",
+   "Hundred thousands: 4 and 4. The same.",
+   "Ten thousands: 0 and 7. 0 ten thousands is less than 7 ten thousands.",
+   "So circle 470,980."
+  ],
+  "why": "The ten thousands decide: 7 ten thousands is more than 0 ten thousands, so 470,980 is greater.",
+  "say": [
+   "Start at the greatest place.",
+   "The first different place decides.",
+   "470,980 is the greater."
+  ],
+  "answer": "470,980 is the greater number.",
+  "note": "The card's number list runs together in the lesson text; read with the key and guide."
  }
 }

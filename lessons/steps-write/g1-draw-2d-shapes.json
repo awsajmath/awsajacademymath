@@ -338,5 +338,20 @@
    "10 − 3 = 7."
   ],
   "answer": "10 − 3 = 7."
+ },
+ "warm-3": {
+  "goal": "We find: 41, 14 and 40 in order from smallest to greatest.",
+  "steps": [
+   "Tens: 4, 1 and 4.",
+   "41 and 40: ones 1 and 0.",
+   "So smallest first: 14, 40, 41."
+  ],
+  "why": "The greatest place decides first. Same digit? The next place decides.",
+  "say": [
+   "Start at the greatest place.",
+   "Same digit? Move to the next place.",
+   "Smallest first."
+  ],
+  "answer": "From smallest to greatest: 14, 40, 41."
  }
 }

@@ -33,5 +33,22 @@
   ],
   "answer": "Yes, 27 is a multiple of 3, because 27 = 9 × 3.",
   "note": "Empty Exit key; the answer (Yes, 9) is from the guide."
+ },
+ "warm-2": {
+  "goal": "We find: the greater number, 468 or 486.",
+  "steps": [
+   "Line up the places. Start at the greatest place.",
+   "Hundreds: 4 and 4. The same.",
+   "Tens: 6 and 8. 6 tens is less than 8 tens.",
+   "So circle 486."
+  ],
+  "why": "The tens decide: 8 tens is more than 6 tens, so 486 is greater.",
+  "say": [
+   "Start at the greatest place.",
+   "The first different place decides.",
+   "486 is the greater."
+  ],
+  "answer": "486 is the greater number.",
+  "note": "The card's number list runs together in the lesson text; read with the key and guide."
  }
 }

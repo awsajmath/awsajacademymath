@@ -316,5 +316,22 @@
    "7 tenths is 0.7."
   ],
   "answer": "7 tenths = 0.7."
+ },
+ "warm-2": {
+  "goal": "We find: the greater number, 3,405 or 3,450.",
+  "steps": [
+   "Line up the places. Start at the greatest place.",
+   "Thousands and hundreds: the same.",
+   "Tens: 0 and 5. 0 tens is less than 5 tens.",
+   "So circle 3,450."
+  ],
+  "why": "The tens decide: 5 tens is more than 0 tens, so 3,450 is greater.",
+  "say": [
+   "Start at the greatest place.",
+   "The first different place decides.",
+   "3,450 is the greater."
+  ],
+  "answer": "3,450 is the greater number.",
+  "note": "The card's number list runs together in the lesson text; read with the key and guide."
  }
 }

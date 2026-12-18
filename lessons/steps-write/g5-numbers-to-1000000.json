@@ -12,5 +12,21 @@
    "0.7 is 7 tenths."
   ],
   "answer": "0.7 = 7 tenths."
+ },
+ "youdo-6": {
+  "goal": "We find: < or > for 409,999 and 410,000.",
+  "steps": [
+   "Line up the places. Start at the greatest place.",
+   "Hundred thousands: 4 and 4. The same.",
+   "Ten thousands: 0 and 1. 0 ten thousands is less than 1 ten thousand.",
+   "So 409,999 < 410,000."
+  ],
+  "why": "The ten thousands decide: 1 ten thousand is more than 0 ten thousands, so 410,000 is greater.",
+  "say": [
+   "Start at the greatest place.",
+   "1 ten thousand is more.",
+   "409,999 < 410,000."
+  ],
+  "answer": "409,999 < 410,000: 409,999 is less than 410,000."
  }
 }

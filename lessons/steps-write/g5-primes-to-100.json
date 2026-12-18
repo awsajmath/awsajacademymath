@@ -332,5 +332,22 @@
    "30 = 2 × 3 × 5."
   ],
   "answer": "30 = 2 × 3 × 5."
+ },
+ "warm-2": {
+  "goal": "We find: the smallest of 0.5, 0.45 and 0.54.",
+  "steps": [
+   "Line up the decimal points.",
+   "Tenths: 5, 4 and 5.",
+   "0.5 and 0.54: hundredths 0 and 4.",
+   "So circle 0.45."
+  ],
+  "why": "The greatest place decides first. Same digit? The next place decides.",
+  "say": [
+   "Start at the greatest place.",
+   "The first different place decides.",
+   "0.45 is the smallest."
+  ],
+  "answer": "0.45 is the smallest number.",
+  "note": "The card's number list runs together in the lesson text; read with the key and guide."
  }
 }

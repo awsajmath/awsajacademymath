@@ -74,5 +74,21 @@
    "7 and 3 make 10."
   ],
   "answer": "7 + 3 = 10."
+ },
+ "warm-2": {
+  "goal": "We find: the greater number, 58 or 85.",
+  "steps": [
+   "Compare the tens first: 5 and 8.",
+   "5 tens is less than 8 tens.",
+   "So circle 85."
+  ],
+  "why": "The tens decide: 8 tens is more than 5 tens, so 85 is greater.",
+  "say": [
+   "Compare the tens first.",
+   "The first different place decides.",
+   "85 is the greater."
+  ],
+  "answer": "85 is the greater number.",
+  "note": "The card's number list runs together in the lesson text; read with the key and guide."
  }
 }

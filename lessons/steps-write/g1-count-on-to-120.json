@@ -379,5 +379,20 @@
   ],
   "answer": "There are 4 tens and 3 ones: 43.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "warm-2": {
+  "goal": "We find: the greatest of 46, 64 and 40.",
+  "steps": [
+   "Tens: 4, 6 and 4.",
+   "46 and 40: ones 6 and 0.",
+   "So circle 64."
+  ],
+  "why": "The greatest place decides first. Same digit? The next place decides.",
+  "say": [
+   "Compare the tens first.",
+   "The first different place decides.",
+   "64 is the greatest."
+  ],
+  "answer": "64 is the greatest number."
  }
 }

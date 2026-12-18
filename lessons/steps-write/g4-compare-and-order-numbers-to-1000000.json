@@ -12,5 +12,280 @@
    "A hexagon has 6 sides."
   ],
   "answer": "A hexagon has 6 sides."
+ },
+ "ido-0": {
+  "goal": "We find: <, > or = for 110,010 and 102,320.",
+  "steps": [
+   "Line up the places. Start at the greatest place.",
+   "Hundred thousands: 1 and 1. The same.",
+   "Ten thousands: 1 and 0. 1 ten thousand is more than 0 ten thousands.",
+   "So 110,010 > 102,320."
+  ],
+  "why": "The ten thousands decide: 1 ten thousand is more than 0 ten thousands, so 110,010 is greater.",
+  "say": [
+   "Start at the greatest place.",
+   "1 ten thousand is more.",
+   "110,010 > 102,320."
+  ],
+  "answer": "110,010 > 102,320: 110,010 is greater than 102,320."
+ },
+ "ido-1": {
+  "goal": "We find: <, > or = for 100,001 and 64,032.",
+  "steps": [
+   "Count the digits: 100,001 has 6. 64,032 has 5.",
+   "More digits means a greater whole number.",
+   "So 100,001 > 64,032."
+  ],
+  "why": "100,001 has more digits, so 100,001 is greater.",
+  "say": [
+   "Count the digits first.",
+   "More digits is greater.",
+   "100,001 > 64,032."
+  ],
+  "answer": "100,001 > 64,032: 100,001 is greater than 64,032."
+ },
+ "wedo-0": {
+  "goal": "We find: <, > or = for 382,145 and 386,145.",
+  "steps": [
+   "Read the line: hundred thousands and ten thousands are the same.",
+   "Thousands: 2 and 6. 2 thousands is less than 6 thousands.",
+   "So 382,145 < 386,145."
+  ],
+  "why": "The thousands decide: 6 thousands is more than 2 thousands, so 386,145 is greater.",
+  "say": [
+   "Start at the greatest place.",
+   "6 thousands is more.",
+   "382,145 < 386,145."
+  ],
+  "answer": "382,145 < 386,145: 382,145 is less than 386,145."
+ },
+ "wedo-1": {
+  "goal": "We find: <, > or = for 477,380 and 477,308.",
+  "steps": [
+   "Line up the places. Start at the greatest place.",
+   "Hundred thousands, ten thousands, thousands and hundreds: the same.",
+   "Tens: 8 and 0. 8 tens is more than 0 tens.",
+   "So 477,380 > 477,308."
+  ],
+  "why": "The tens decide: 8 tens is more than 0 tens, so 477,380 is greater.",
+  "say": [
+   "Start at the greatest place.",
+   "8 tens is more.",
+   "477,380 > 477,308."
+  ],
+  "answer": "477,380 > 477,308: 477,380 is greater than 477,308."
+ },
+ "wedo-2": {
+  "goal": "We find: <, > or = for each pair.",
+  "steps": [
+   "Line up the places. Find the first place that is different.",
+   "726,189 and 725,189: 6 thousands is more than 5 thousands.",
+   "96,121 and 96,211: 1 hundred is less than 2 hundreds.",
+   "So 726,189 > 725,189 and 96,121 < 96,211."
+  ],
+  "why": "In each pair, the first place that is different decides.",
+  "say": [
+   "Line up the places.",
+   "The first different place decides.",
+   "Then write the sign."
+  ],
+  "answer": "726,189 > 725,189 and 96,121 < 96,211."
+ },
+ "wedo-3": {
+  "goal": "We find: the 4 numbers in order from greatest to smallest.",
+  "steps": [
+   "Count the digits. More digits means a greater number.",
+   "45,006, 45,985 and 45,590: hundreds 0, 9 and 5.",
+   "So greatest first: 45,985, 45,590, 45,006, 4,923."
+  ],
+  "why": "The greatest place decides first. Same digit? The next place decides.",
+  "say": [
+   "Start at the greatest place.",
+   "Same digit? Move to the next place.",
+   "Greatest first."
+  ],
+  "answer": "From greatest to smallest: 45,985, 45,590, 45,006, 4,923.",
+  "note": "The numbers are only in the card's picture; taken from the key and guide."
+ },
+ "wedo-4": {
+  "goal": "We decide: is Dana right that 7,489 > 74,890?",
+  "steps": [
+   "Dana compared the first digits. Count the digits first.",
+   "7,489 has 4 digits. 74,890 has 5 digits.",
+   "More digits means a greater whole number.",
+   "So circle False. 7,489 < 74,890."
+  ],
+  "why": "74,890 has more digits, so it is greater.",
+  "say": [
+   "Count the digits first.",
+   "74,890 has 5 digits.",
+   "It is False."
+  ],
+  "answer": "False. 74,890 has 5 digits and 7,489 has 4, so 7,489 < 74,890."
+ },
+ "youdo-0": {
+  "goal": "We find: <, > or = for 365,008 and 356,008.",
+  "steps": [
+   "Line up the places. Start at the greatest place.",
+   "Hundred thousands: 3 and 3. The same.",
+   "Ten thousands: 6 and 5. 6 ten thousands is more than 5 ten thousands.",
+   "So 365,008 > 356,008."
+  ],
+  "why": "The ten thousands decide: 6 ten thousands is more than 5 ten thousands, so 365,008 is greater.",
+  "say": [
+   "Start at the greatest place.",
+   "6 ten thousands is more.",
+   "365,008 > 356,008."
+  ],
+  "answer": "365,008 > 356,008: 365,008 is greater than 356,008."
+ },
+ "youdo-1": {
+  "goal": "We find: <, > or = for each pair.",
+  "steps": [
+   "Line up the places. Find the first place that is different.",
+   "52,400 and 52,040: 4 hundreds is more than 0 hundreds.",
+   "8,999 and 10,000: 4 digits and 5 digits.",
+   "So 52,400 > 52,040 and 8,999 < 10,000."
+  ],
+  "why": "In each pair, the first place that is different decides.",
+  "say": [
+   "Line up the places.",
+   "The first different place decides.",
+   "Then write the sign."
+  ],
+  "answer": "52,400 > 52,040 and 8,999 < 10,000."
+ },
+ "youdo-2": {
+  "goal": "We find: <, > or = for each pair.",
+  "steps": [
+   "Line up the places. Find the first place that is different.",
+   "600,000 and 599,999: 6 hundred thousands is more than 5.",
+   "40,000 + 6 = 40,006.",
+   "40,006 and 40,006: every place is the same.",
+   "So 600,000 > 599,999 and 40,000 + 6 = 40,006."
+  ],
+  "why": "The hundred thousands decide the first pair. The second pair is the same number.",
+  "say": [
+   "Start at the greatest place.",
+   "Work out 40,000 + 6.",
+   "Then write the signs."
+  ],
+  "answer": "600,000 > 599,999 and 40,000 + 6 = 40,006."
+ },
+ "exit-0": {
+  "goal": "We find: <, > or = for each pair.",
+  "steps": [
+   "Line up the places. Find the first place that is different.",
+   "538,204 and 538,402: 2 hundreds is less than 4 hundreds.",
+   "87,650 and 87,560: 6 hundreds is more than 5 hundreds.",
+   "So 538,204 < 538,402 and 87,650 > 87,560."
+  ],
+  "why": "In each pair, the first place that is different decides.",
+  "say": [
+   "Line up the places.",
+   "The first different place decides.",
+   "Then write the sign."
+  ],
+  "answer": "538,204 < 538,402 and 87,650 > 87,560.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: 50,500, 5,550 and 55,000 in order from smallest to greatest.",
+  "steps": [
+   "Count the digits. More digits means a greater number.",
+   "50,500 and 55,000: thousands 0 and 5.",
+   "So smallest first: 5,550, 50,500, 55,000."
+  ],
+  "why": "The greatest place decides first. Same digit? The next place decides.",
+  "say": [
+   "Start at the greatest place.",
+   "Same digit? Move to the next place.",
+   "Smallest first."
+  ],
+  "answer": "From smallest to greatest: 5,550, 50,500, 55,000.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "youdo-3": {
+  "goal": "We find: the 4 numbers in order from smallest to greatest.",
+  "steps": [
+   "Hundreds: 9, 0, 9 and 0.",
+   "7,069 and 7,096: tens 6 and 9.",
+   "7,906 and 7,960: tens 0 and 6.",
+   "So smallest first: 7,069, 7,096, 7,906, 7,960."
+  ],
+  "why": "The greatest place decides first. Same digit? The next place decides.",
+  "say": [
+   "Start at the greatest place.",
+   "Same digit? Move to the next place.",
+   "Smallest first."
+  ],
+  "answer": "From smallest to greatest: 7,069, 7,096, 7,906, 7,960.",
+  "note": "The numbers are only in the card's picture; taken from the key and guide."
+ },
+ "youdo-4": {
+  "goal": "We find: the greatest of 99,999, 100,010, 100,001 and 10,100.",
+  "steps": [
+   "Count the digits: 100,010 and 100,001 have 6.",
+   "Hundred thousands to hundreds: the same.",
+   "Tens: 1 and 0. 1 ten is more than 0 tens.",
+   "So circle b) 100,010."
+  ],
+  "why": "100,010 has 6 digits and more tens than 100,001.",
+  "say": [
+   "Count the digits first.",
+   "Then compare from the left.",
+   "100,010 is the greatest."
+  ],
+  "answer": "b) 100,010 is the greatest.",
+  "note": "The card's number list runs together in the lesson text; read with the key and guide."
+ },
+ "youdo-5": {
+  "goal": "We decide: is each one true or false?",
+  "steps": [
+   "206,000 and 260,000: 0 ten thousands is less than 6.",
+   "54,321 has 5 digits. 543,210 has 6 digits.",
+   "1,000,000 has 7 digits. 999,999 has 6 digits.",
+   "So True, False, True."
+  ],
+  "why": "Count the digits first; with the same digits, the first different place decides.",
+  "say": [
+   "Count the digits.",
+   "Then compare from the left.",
+   "True, False, True."
+  ],
+  "answer": "206,000 < 260,000 is True. 54,321 > 543,210 is False. 1,000,000 > 999,999 is True."
+ },
+ "youdo-6": {
+  "goal": "We find: a digit for 43?,500 > 438,500 and for 9?5,000 < 915,000.",
+  "steps": [
+   "43?,500 > 438,500: the thousands decide.",
+   "The digit must be more than 8: 9.",
+   "9?5,000 < 915,000: the ten thousands decide.",
+   "The digit must be less than 1: 0.",
+   "So write 9 in the first box and 0 in the second."
+  ],
+  "why": "439,500 > 438,500 and 905,000 < 915,000.",
+  "say": [
+   "Find the deciding column.",
+   "Choose a digit that works.",
+   "9, then 0."
+  ],
+  "answer": "9 (439,500 > 438,500) and 0 (905,000 < 915,000)."
+ },
+ "youdo-7": {
+  "goal": "We decide: is Mariam right that 318,240 is less than 318,420?",
+  "steps": [
+   "Line up the places.",
+   "Hundred thousands, ten thousands and thousands: the same.",
+   "Hundreds: 2 and 4. 2 hundreds is less than 4 hundreds.",
+   "So the first different column is hundreds. Mariam is right."
+  ],
+  "why": "The hundreds decide: 2 is less than 4, so 318,240 < 318,420.",
+  "say": [
+   "Line up the places.",
+   "The hundreds are different.",
+   "Mariam is right."
+  ],
+  "answer": "The first different column is the hundreds (2 < 4). Mariam is right."
  }
 }

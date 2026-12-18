@@ -1,0 +1,288 @@
+{
+ "ido-0": {
+  "goal": "We find: < or > for 0.441 and 0.463.",
+  "steps": [
+   "Line up the decimal points.",
+   "Ones and tenths: the same.",
+   "Hundredths: 4 and 6. 4 hundredths is less than 6 hundredths.",
+   "So 0.441 < 0.463."
+  ],
+  "why": "The hundredths decide: 6 hundredths is more than 4 hundredths, so 0.463 is greater.",
+  "say": [
+   "Line up the decimal points.",
+   "6 hundredths is more.",
+   "0.441 < 0.463."
+  ],
+  "answer": "0.441 < 0.463: 0.441 is less than 0.463."
+ },
+ "ido-1": {
+  "goal": "We find: < or > for 3.41 and 3.063.",
+  "steps": [
+   "Line up the decimal points.",
+   "Write 3.41 as 3.410. A 0 at the end keeps the value.",
+   "Ones: 3 and 3. The same.",
+   "Tenths: 4 and 0. 4 tenths is more than 0 tenths.",
+   "So 3.41 > 3.063."
+  ],
+  "why": "The tenths decide: 4 tenths is more than 0 tenths, so 3.41 is greater.",
+  "say": [
+   "Line up the decimal points.",
+   "4 tenths is more.",
+   "3.41 > 3.063."
+  ],
+  "answer": "3.41 > 3.063: 3.41 is greater than 3.063."
+ },
+ "wedo-0": {
+  "goal": "We decide: is Rashid right that 0.13 is greater than 0.2?",
+  "steps": [
+   "Write 0.2 as 0.20. A 0 at the end keeps the value.",
+   "Tenths: 1 and 2. 1 tenth is less than 2 tenths.",
+   "More digits does not mean greater.",
+   "So No. 0.2 > 0.13."
+  ],
+  "why": "2 tenths are more than 1 tenth, so 0.2 is greater.",
+  "say": [
+   "More digits is not greater.",
+   "2 tenths is more.",
+   "Rashid is not right."
+  ],
+  "answer": "No. 0.2 > 0.13: 2 tenths are more than 1 tenth."
+ },
+ "wedo-1": {
+  "goal": "We find: 0.32 with 3 decimal places, then < or > for 0.32 and 0.302.",
+  "steps": [
+   "Write a 0 at the end of 0.32. The value stays the same.",
+   "Line up 0.320 and 0.302.",
+   "Tenths: 3 and 3. The same.",
+   "Hundredths: 2 and 0. 2 hundredths is more than 0 hundredths.",
+   "So 0.32 = 0.320, and 0.32 > 0.302."
+  ],
+  "why": "With 3 places each, the hundredths decide: 2 is more than 0.",
+  "say": [
+   "Add a 0 at the end.",
+   "2 hundredths is more.",
+   "0.32 > 0.302."
+  ],
+  "answer": "0.32 = 0.320, and 0.32 > 0.302."
+ },
+ "wedo-2": {
+  "goal": "We find: the heights in order, smallest first.",
+  "steps": [
+   "Give every number 3 places: 1.500, 1.450, 1.405, 1.540.",
+   "Ones: all 1. Tenths: 5, 4, 4 and 5.",
+   "1.450 and 1.405: hundredths 5 and 0.",
+   "1.500 and 1.540: hundredths 0 and 4.",
+   "So smallest first: 1.405 m, 1.45 m, 1.5 m, 1.54 m."
+  ],
+  "why": "The greatest place decides first. Same digit? The next place decides.",
+  "say": [
+   "Start at the greatest place.",
+   "Same digit? Move to the next place.",
+   "Smallest first."
+  ],
+  "answer": "Smallest first: 1.405 m, 1.45 m, 1.5 m, 1.54 m.",
+  "note": "The numbers are only in the card's picture; taken from the key and guide."
+ },
+ "wedo-3": {
+  "goal": "We find: all the numbers equal to 2.5.",
+  "steps": [
+   "2.5 is 2 ones and 5 tenths.",
+   "Zeros at the end keep the value: 2.50 and 2.500. Yes.",
+   "2.05 and 2.005 have 0 tenths. No.",
+   "2 and 5 tenths is 2.5. Yes.",
+   "So circle 2.50, 2.500 and 2 and 5 tenths."
+  ],
+  "why": "They all have 2 ones and 5 tenths. Zeros at the end add nothing.",
+  "say": [
+   "2.5 is 2 ones and 5 tenths.",
+   "Zeros at the end keep the value.",
+   "2.05 is not equal."
+  ],
+  "answer": "2.50, 2.500 and 2 and 5 tenths are equal to 2.5.",
+  "note": "The card's number list runs together in the lesson text; read with the key and guide."
+ },
+ "youdo-0": {
+  "goal": "We find: >, < or = for each pair.",
+  "steps": [
+   "Line up the decimal points each time.",
+   "4.8 and 4.75: 8 tenths is more than 7 tenths.",
+   "0.6 and 0.600: a 0 at the end keeps the value.",
+   "So 4.8 > 4.75 and 0.6 = 0.600."
+  ],
+  "why": "In each pair, the first place that is different decides.",
+  "say": [
+   "Line up the places.",
+   "The first different place decides.",
+   "Then write the sign."
+  ],
+  "answer": "4.8 > 4.75 and 0.6 = 0.600."
+ },
+ "youdo-1": {
+  "goal": "We find: the greater number, 0.5 or 0.48.",
+  "steps": [
+   "Line up the decimal points.",
+   "Write 0.5 as 0.50. A 0 at the end keeps the value.",
+   "Ones: 0 and 0. The same.",
+   "Tenths: 5 and 4. 5 tenths is more than 4 tenths.",
+   "So circle 0.5."
+  ],
+  "why": "The tenths decide: 5 tenths is more than 4 tenths, so 0.5 is greater.",
+  "say": [
+   "Line up the decimal points.",
+   "5 tenths is more.",
+   "0.5 > 0.48."
+  ],
+  "answer": "0.5 is greater: 5 tenths are more than 4 tenths.",
+  "note": "The card's number list runs together in the lesson text; read with the key and guide."
+ },
+ "youdo-2": {
+  "goal": "We find: >, < or = for each pair.",
+  "steps": [
+   "Line up the decimal points each time.",
+   "135.40 and 135.4: a 0 at the end keeps the value.",
+   "289.68 and 289.7: 6 tenths is less than 7 tenths.",
+   "So 135.40 = 135.4 and 289.68 < 289.7."
+  ],
+  "why": "In each pair, the first place that is different decides.",
+  "say": [
+   "Line up the places.",
+   "The first different place decides.",
+   "Then write the sign."
+  ],
+  "answer": "135.40 = 135.4 and 289.68 < 289.7."
+ },
+ "youdo-3": {
+  "goal": "We find: the masses in order, smallest first.",
+  "steps": [
+   "Give every number 3 places: 3.200, 3.020, 3.202, 3.022.",
+   "Ones: all 3. Tenths: 2, 0, 2 and 0.",
+   "3.020 and 3.022: thousandths 0 and 2.",
+   "3.200 and 3.202: thousandths 0 and 2.",
+   "So smallest first: 3.02 kg, 3.022 kg, 3.2 kg, 3.202 kg."
+  ],
+  "why": "The greatest place decides first. Same digit? The next place decides.",
+  "say": [
+   "Start at the greatest place.",
+   "Same digit? Move to the next place.",
+   "Smallest first."
+  ],
+  "answer": "Smallest first: 3.02 kg, 3.022 kg, 3.2 kg, 3.202 kg.",
+  "note": "The numbers are only in the card's picture; taken from the key and guide."
+ },
+ "youdo-6": {
+  "goal": "We find: a number greater than 0.4 and less than 0.41.",
+  "steps": [
+   "Write both with 3 places: 0.400 and 0.410.",
+   "Count on from 0.400 in thousandths.",
+   "Stop before 0.410.",
+   "So write any number from 0.401 to 0.409, like 0.405."
+  ],
+  "why": "0.405 is more than 0.400 and less than 0.410.",
+  "say": [
+   "Write both with 3 places.",
+   "Count on in thousandths.",
+   "Pick one."
+  ],
+  "answer": "Any number from 0.401 to 0.409, for example 0.4 < 0.405 < 0.41."
+ },
+ "exit-0": {
+  "goal": "We find: >, < or = for each pair.",
+  "steps": [
+   "Line up the decimal points each time.",
+   "2.7 and 2.55: 7 tenths is more than 5 tenths.",
+   "46.30 and 46.3: a 0 at the end keeps the value.",
+   "So 2.7 > 2.55 and 46.30 = 46.3."
+  ],
+  "why": "In each pair, the first place that is different decides.",
+  "say": [
+   "Line up the places.",
+   "The first different place decides.",
+   "Then write the sign."
+  ],
+  "answer": "2.7 > 2.55 and 46.30 = 46.3.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: 0.45, 0.654, 0.546 and 0.405 in order from smallest to greatest.",
+  "steps": [
+   "Give every number 3 places: 0.450, 0.654, 0.546, 0.405.",
+   "Tenths: 4, 6, 5 and 4.",
+   "0.450 and 0.405: hundredths 5 and 0.",
+   "So smallest first: 0.405, 0.45, 0.546, 0.654."
+  ],
+  "why": "The greatest place decides first. Same digit? The next place decides.",
+  "say": [
+   "Start at the greatest place.",
+   "Same digit? Move to the next place.",
+   "Smallest first."
+  ],
+  "answer": "From smallest to greatest: 0.405, 0.45, 0.546, 0.654.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "youdo-4": {
+  "goal": "We find: the number less than 0.7.",
+  "steps": [
+   "Write 0.7 as 0.700.",
+   "0.71: 7 tenths and 1 hundredth. More. 0.8: 8 tenths. More.",
+   "0.70 = 0.7. Not less.",
+   "0.698: 6 tenths. Less.",
+   "So circle b) 0.698."
+  ],
+  "why": "0.698 has 6 tenths, and 6 tenths is less than 7 tenths.",
+  "say": [
+   "Write 0.7 as 0.700.",
+   "Compare from the tenths.",
+   "0.698 is less."
+  ],
+  "answer": "b) 0.698 is less than 0.7.",
+  "note": "The card's number list runs together in the lesson text; read with the key and guide."
+ },
+ "youdo-5": {
+  "goal": "We decide: is each one true or false?",
+  "steps": [
+   "0.09 and 0.10: 0 tenths is less than 1 tenth.",
+   "4.3 and 4.30: a 0 at the end keeps the value.",
+   "0.250 and 0.205: 5 hundredths is more than 0 hundredths.",
+   "So False, True, False."
+  ],
+  "why": "Add zeros so both sides have the same places, then compare from the left.",
+  "say": [
+   "Add zeros to match.",
+   "Compare from the left.",
+   "False, True, False."
+  ],
+  "answer": "0.09 > 0.1 is False. 4.3 = 4.30 is True. 0.25 < 0.205 is False."
+ },
+ "youdo-7": {
+  "goal": "We decide: is Noor right that 0.8 is less than 0.75?",
+  "steps": [
+   "Write 0.8 as 0.80.",
+   "Tenths: 8 and 7. 8 tenths is more than 7 tenths.",
+   "8 and 75 are not the right things to compare.",
+   "So No. 0.8 > 0.75."
+  ],
+  "why": "0.8 = 0.80, and 8 tenths are more than 7 tenths.",
+  "say": [
+   "Write 0.8 as 0.80.",
+   "8 tenths is more.",
+   "Noor is not right."
+  ],
+  "answer": "No. 0.8 = 0.80. 8 tenths are more than 7 tenths, so 0.8 > 0.75."
+ },
+ "pre-0": {
+  "goal": "We find: < or > for 965 and 987.",
+  "steps": [
+   "Line up the places. Start at the greatest place.",
+   "Hundreds: 9 and 9. The same.",
+   "Tens: 6 and 8. 6 tens is less than 8 tens.",
+   "So 965 < 987."
+  ],
+  "why": "The tens decide: 8 tens is more than 6 tens, so 987 is greater.",
+  "say": [
+   "Start at the greatest place.",
+   "8 tens is more.",
+   "965 < 987."
+  ],
+  "answer": "965 < 987: 965 is less than 987."
+ }
+}

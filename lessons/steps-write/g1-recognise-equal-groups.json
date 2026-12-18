@@ -28,5 +28,21 @@
    "7 + 3 = 10."
   ],
   "answer": "7 + 3 = 10."
+ },
+ "warm-1": {
+  "goal": "We find: the greater number, 46 or 64.",
+  "steps": [
+   "Compare the tens first: 4 and 6.",
+   "4 tens is less than 6 tens.",
+   "So circle 64."
+  ],
+  "why": "The tens decide: 6 tens is more than 4 tens, so 64 is greater.",
+  "say": [
+   "Compare the tens first.",
+   "The first different place decides.",
+   "64 is the greater."
+  ],
+  "answer": "64 is the greater number.",
+  "note": "The card's number list runs together in the lesson text; read with the key and guide."
  }
 }

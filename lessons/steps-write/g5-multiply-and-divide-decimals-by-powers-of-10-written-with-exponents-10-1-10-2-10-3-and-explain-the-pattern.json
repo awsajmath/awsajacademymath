@@ -1,0 +1,19 @@
+{
+ "warm-1": {
+  "goal": "We find: < or > for 2.47 and 2.5.",
+  "steps": [
+   "Line up the decimal points.",
+   "Write 2.5 as 2.50. A 0 at the end keeps the value.",
+   "Ones: 2 and 2. The same.",
+   "Tenths: 4 and 5. 4 tenths is less than 5 tenths.",
+   "So 2.47 < 2.5."
+  ],
+  "why": "The tenths decide: 5 tenths is more than 4 tenths, so 2.5 is greater.",
+  "say": [
+   "Line up the decimal points.",
+   "5 tenths is more.",
+   "2.47 < 2.5."
+  ],
+  "answer": "2.47 < 2.5: 2.47 is less than 2.5."
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "pre-2": {
+  "goal": "We find: the greater number, 0.5 or 0.45.",
+  "steps": [
+   "Line up the decimal points.",
+   "Write 0.5 as 0.50. A 0 at the end keeps the value.",
+   "Ones: 0 and 0. The same.",
+   "Tenths: 5 and 4. 5 tenths is more than 4 tenths.",
+   "So circle 0.5."
+  ],
+  "why": "The tenths decide: 5 tenths is more than 4 tenths, so 0.5 is greater.",
+  "say": [
+   "Start at the greatest place.",
+   "The first different place decides.",
+   "0.5 is the greater."
+  ],
+  "answer": "0.5 is the greater number.",
+  "note": "The card's number list runs together in the lesson text; read with the key and guide."
+ }
+}

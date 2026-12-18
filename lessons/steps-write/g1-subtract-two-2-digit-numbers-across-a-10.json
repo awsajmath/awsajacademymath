@@ -45,5 +45,20 @@
    "10 − 1 = 9."
   ],
   "answer": "15 − 6 = 9."
+ },
+ "warm-1": {
+  "goal": "We find: the greatest of 58, 85 and 80.",
+  "steps": [
+   "Tens: 5, 8 and 8.",
+   "85 and 80: ones 5 and 0.",
+   "So circle 85."
+  ],
+  "why": "The greatest place decides first. Same digit? The next place decides.",
+  "say": [
+   "Compare the tens first.",
+   "The first different place decides.",
+   "85 is the greatest."
+  ],
+  "answer": "85 is the greatest number."
  }
 }

@@ -76,5 +76,73 @@
    "50 is 5 tens."
   ],
   "answer": "50 = 5 tens."
+ },
+ "ido-1": {
+  "goal": "We find: <, > or = for 17 and 21.",
+  "steps": [
+   "Count A and count B: 17 and 21.",
+   "Compare the tens first: 1 and 2.",
+   "1 ten is less than 2 tens.",
+   "So 17 < 21."
+  ],
+  "why": "The tens decide: 2 tens is more than 1 ten, so 21 is greater.",
+  "say": [
+   "Compare the tens first.",
+   "2 tens is more.",
+   "17 < 21."
+  ],
+  "answer": "17 < 21: 17 is less than 21.",
+  "note": "The numbers are in the card's picture (A and B); the card text and key give them."
+ },
+ "ido-2": {
+  "goal": "We find: <, > or = for 32 and 32.",
+  "steps": [
+   "Count A and count B: 32 and 32.",
+   "Tens: 3 and 3. The same.",
+   "Ones: 2 and 2. The same.",
+   "So 32 = 32."
+  ],
+  "why": "Every place is the same, so the numbers are equal.",
+  "say": [
+   "Compare the tens first.",
+   "Every place is the same.",
+   "32 = 32."
+  ],
+  "answer": "32 = 32: 32 is equal to 32.",
+  "note": "The numbers are in the card's picture (A and B); the card text and key give them."
+ },
+ "wedo-2": {
+  "goal": "We find: <, > or = for 45 and 54.",
+  "steps": [
+   "Count A and count B: 45 and 54.",
+   "Compare the tens first: 4 and 5.",
+   "4 tens is less than 5 tens.",
+   "So 45 < 54."
+  ],
+  "why": "The tens decide: 5 tens is more than 4 tens, so 54 is greater.",
+  "say": [
+   "Compare the tens first.",
+   "5 tens is more.",
+   "45 < 54."
+  ],
+  "answer": "45 < 54: 45 is less than 54.",
+  "note": "The numbers are in the card's picture (A and B); the card text and key give them."
+ },
+ "youdo-1": {
+  "goal": "We find: <, > or = for 26 and 31.",
+  "steps": [
+   "Count A and count B: 26 and 31.",
+   "Compare the tens first: 2 and 3.",
+   "2 tens is less than 3 tens.",
+   "So 26 < 31."
+  ],
+  "why": "The tens decide: 3 tens is more than 2 tens, so 31 is greater.",
+  "say": [
+   "Compare the tens first.",
+   "3 tens is more.",
+   "26 < 31."
+  ],
+  "answer": "26 < 31: 26 is less than 31.",
+  "note": "The numbers are in the card's picture (A and B); the card text and key give them."
  }
 }

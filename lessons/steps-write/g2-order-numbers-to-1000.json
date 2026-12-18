@@ -45,5 +45,317 @@
    "I compare the hundreds, then the tens."
   ],
   "answer": "The order is 540 g, 450 g, 405 g."
+ },
+ "ido-0": {
+  "goal": "We find: the 3 numbers in order from smallest to greatest.",
+  "steps": [
+   "Hundreds: 3, 2 and 2.",
+   "241 and 216: tens 4 and 1.",
+   "So smallest first: 216, 241, 315."
+  ],
+  "why": "The greatest place decides first. Same digit? The next place decides.",
+  "say": [
+   "Start at the greatest place.",
+   "Same digit? Move to the next place.",
+   "Smallest first."
+  ],
+  "answer": "From smallest to greatest: 216, 241, 315.",
+  "note": "The numbers are only in the card's picture; taken from the key and guide."
+ },
+ "ido-1": {
+  "goal": "We find: 435, 348, 438 and 84 in order from smallest to greatest.",
+  "steps": [
+   "84 has no hundreds, so it is the smallest.",
+   "435, 348 and 438: hundreds 4, 3 and 4.",
+   "435 and 438: ones 5 and 8.",
+   "So smallest first: 84, 348, 435, 438."
+  ],
+  "why": "The greatest place decides first. Same digit? The next place decides.",
+  "say": [
+   "Start at the greatest place.",
+   "Same digit? Move to the next place.",
+   "Smallest first."
+  ],
+  "answer": "From smallest to greatest: 84, 348, 435, 438.",
+  "note": "The card's number list runs together in the lesson text; read with the key and guide."
+ },
+ "ido-2": {
+  "goal": "We find: the 3 numbers in order from greatest to smallest.",
+  "steps": [
+   "Hundreds: 7, 6 and 7.",
+   "726 and 762: tens 2 and 6.",
+   "So greatest first: 762, 726, 627."
+  ],
+  "why": "The greatest place decides first. Same digit? The next place decides.",
+  "say": [
+   "Start at the greatest place.",
+   "Same digit? Move to the next place.",
+   "Greatest first."
+  ],
+  "answer": "From greatest to smallest: 762, 726, 627.",
+  "note": "The numbers are only in the card's picture; taken from the key and guide."
+ },
+ "wedo-0": {
+  "goal": "We find: 341, 431 and 413 in order from smallest to greatest.",
+  "steps": [
+   "341 has 3 hundreds: the fewest.",
+   "431 and 413: hundreds the same. Tens: 3 and 1.",
+   "So smallest first: 341, 413, 431."
+  ],
+  "why": "The greatest place decides first. Same digit? The next place decides.",
+  "say": [
+   "Start at the greatest place.",
+   "Same digit? Move to the next place.",
+   "Smallest first."
+  ],
+  "answer": "From smallest to greatest: 341, 413, 431.",
+  "note": "The numbers are only in the card's picture; taken from the key and guide."
+ },
+ "wedo-1": {
+  "goal": "We find: 509, 590 and 95 in order from smallest to greatest.",
+  "steps": [
+   "95 has no hundreds, so it is the smallest.",
+   "509 and 590: tens 0 and 9.",
+   "So smallest first: 95, 509, 590."
+  ],
+  "why": "The greatest place decides first. Same digit? The next place decides.",
+  "say": [
+   "Start at the greatest place.",
+   "Same digit? Move to the next place.",
+   "Smallest first."
+  ],
+  "answer": "From smallest to greatest: 95, 509, 590.",
+  "note": "The card's number list runs together in the lesson text; read with the key and guide."
+ },
+ "wedo-3": {
+  "goal": "We decide: is Badr right that 84 is the greatest?",
+  "steps": [
+   "Line up the ones.",
+   "84 has no hundreds. 435 and 348 have hundreds.",
+   "84 is the smallest, not the greatest.",
+   "So circle No. 435 is the greatest."
+  ],
+  "why": "A big first digit does not help 84: it has no hundreds.",
+  "say": [
+   "Line up the ones.",
+   "84 has no hundreds.",
+   "Badr is not right."
+  ],
+  "answer": "No. 84 has no hundreds. 435 is the greatest.",
+  "note": "The card's number list runs together in the lesson text; read with the key and guide."
+ },
+ "wedo-4": {
+  "goal": "We find: the list in ascending order.",
+  "steps": [
+   "Ascending means smallest first.",
+   "a) 123 < 132 < 213. Yes.",
+   "b) 312 > 231. No.",
+   "c) 132 > 123. No.",
+   "So circle a) 123, 132, 213."
+  ],
+  "why": "In a) each number is greater than the one before.",
+  "say": [
+   "Ascending is smallest first.",
+   "Check each list.",
+   "Circle a)."
+  ],
+  "answer": "a) 123, 132, 213 is in ascending order.",
+  "note": "The card's number list runs together in the lesson text; read with the key and guide."
+ },
+ "youdo-0": {
+  "goal": "We find: the 3 numbers in order from smallest to greatest.",
+  "steps": [
+   "Hundreds: 2, 1 and 1.",
+   "152 and 125: tens 5 and 2.",
+   "So smallest first: 125, 152, 215."
+  ],
+  "why": "The greatest place decides first. Same digit? The next place decides.",
+  "say": [
+   "Start at the greatest place.",
+   "Same digit? Move to the next place.",
+   "Smallest first."
+  ],
+  "answer": "From smallest to greatest: 125, 152, 215.",
+  "note": "The numbers are only in the card's picture; taken from the key and guide."
+ },
+ "exit-0": {
+  "goal": "We find: 412, 718, 429 and 405 in order from smallest to greatest.",
+  "steps": [
+   "Hundreds: 4, 7, 4 and 4.",
+   "412, 429 and 405: tens 1, 2 and 0.",
+   "So smallest first: 405, 412, 429, 718."
+  ],
+  "why": "The greatest place decides first. Same digit? The next place decides.",
+  "say": [
+   "Start at the greatest place.",
+   "Same digit? Move to the next place.",
+   "Smallest first."
+  ],
+  "answer": "From smallest to greatest: 405, 412, 429, 718.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide. The card's number list runs together in the lesson text; read with the key and guide."
+ },
+ "youdo-1": {
+  "goal": "We find: 670, 760 and 607 in order from smallest to greatest.",
+  "steps": [
+   "Hundreds: 6, 7 and 6.",
+   "670 and 607: tens 7 and 0.",
+   "So smallest first: 607, 670, 760."
+  ],
+  "why": "The greatest place decides first. Same digit? The next place decides.",
+  "say": [
+   "Start at the greatest place.",
+   "Same digit? Move to the next place.",
+   "Smallest first."
+  ],
+  "answer": "From smallest to greatest: 607, 670, 760.",
+  "note": "The card's number list runs together in the lesson text; read with the key and guide."
+ },
+ "youdo-2": {
+  "goal": "We find: 516, 165, 561 and 156 in order from smallest to greatest.",
+  "steps": [
+   "Hundreds: 5, 1, 5 and 1.",
+   "165 and 156: tens 6 and 5.",
+   "516 and 561: tens 1 and 6.",
+   "So smallest first: 156, 165, 516, 561."
+  ],
+  "why": "The greatest place decides first. Same digit? The next place decides.",
+  "say": [
+   "Start at the greatest place.",
+   "Same digit? Move to the next place.",
+   "Smallest first."
+  ],
+  "answer": "From smallest to greatest: 156, 165, 516, 561.",
+  "note": "The card's number list runs together in the lesson text; read with the key and guide."
+ },
+ "youdo-3": {
+  "goal": "We find: 384, 438 and 348 in order from greatest to smallest.",
+  "steps": [
+   "Hundreds: 3, 4 and 3.",
+   "384 and 348: tens 8 and 4.",
+   "So greatest first: 438, 384, 348."
+  ],
+  "why": "The greatest place decides first. Same digit? The next place decides.",
+  "say": [
+   "Start at the greatest place.",
+   "Same digit? Move to the next place.",
+   "Greatest first."
+  ],
+  "answer": "From greatest to smallest: 438, 384, 348.",
+  "note": "The card's number list runs together in the lesson text; read with the key and guide."
+ },
+ "youdo-4": {
+  "goal": "We find: the prices in order from most to least.",
+  "steps": [
+   "Hundreds: 2, 2 and 5.",
+   "250 and 205: tens 5 and 0.",
+   "So most to least: 520, 250, 205 riyals."
+  ],
+  "why": "The greatest place decides first. Same digit? The next place decides.",
+  "say": [
+   "Start at the greatest place.",
+   "Same digit? Move to the next place.",
+   "Greatest first."
+  ],
+  "answer": "Most to least: 520, 250, 205 riyals.",
+  "note": "The card's number list runs together in the lesson text; read with the key and guide."
+ },
+ "youdo-5": {
+  "goal": "We find: all the numbers greater than 450.",
+  "steps": [
+   "450 has 4 hundreds and 5 tens.",
+   "405: 0 tens. No. 450: the same. No.",
+   "504 and 540: 5 hundreds. Yes.",
+   "499: 4 hundreds and 9 tens. Yes.",
+   "So circle 504, 499 and 540."
+  ],
+  "why": "504 and 540 have more hundreds. 499 has the same hundreds and more tens.",
+  "say": [
+   "Compare each with 450.",
+   "Hundreds first, then tens.",
+   "Circle 504, 499 and 540."
+  ],
+  "answer": "504, 499 and 540 are greater than 450.",
+  "note": "The card's number list runs together in the lesson text; read with the key and guide."
+ },
+ "youdo-6": {
+  "goal": "We find: the missing digit in 325, 3?5, 345.",
+  "steps": [
+   "Hundreds: all 3.",
+   "The number is between 325 and 345.",
+   "The tens must be between 2 and 4.",
+   "So the digit is 3: 335."
+  ],
+  "why": "335 is greater than 325 and less than 345.",
+  "say": [
+   "Same hundreds.",
+   "Tens between 2 and 4.",
+   "The digit is 3."
+  ],
+  "answer": "The missing digit is 3: 325, 335, 345."
+ },
+ "youdo-7": {
+  "goal": "We find: 909, 99, 990 and 900 in order from smallest to greatest.",
+  "steps": [
+   "99 has no hundreds, so it is the smallest.",
+   "909, 990 and 900: tens 0, 9 and 0.",
+   "909 and 900: ones 9 and 0.",
+   "So smallest first: 99, 900, 909, 990."
+  ],
+  "why": "99 has no hundreds. Then the tens and the ones decide.",
+  "say": [
+   "Start at the greatest place.",
+   "Same digit? Move to the next place.",
+   "Smallest first."
+  ],
+  "answer": "From smallest to greatest: 99, 900, 909, 990.",
+  "note": "The card's number list runs together in the lesson text; read with the key and guide."
+ },
+ "exit-1": {
+  "goal": "We find: the prices in order from most to least.",
+  "steps": [
+   "Hundreds: 1, 1, 2 and 1.",
+   "195, 179 and 199: tens 9, 7 and 9.",
+   "195 and 199: ones 5 and 9.",
+   "So most to least: 279, 199, 195, 179 riyals."
+  ],
+  "why": "The greatest place decides first. Same digit? The next place decides.",
+  "say": [
+   "Start at the greatest place.",
+   "Same digit? Move to the next place.",
+   "Greatest first."
+  ],
+  "answer": "Most to least: 279, 199, 195, 179 riyals.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide. The card's number list runs together in the lesson text; read with the key and guide."
+ },
+ "pre-0": {
+  "goal": "We find: <, > or = for 476 and 467.",
+  "steps": [
+   "Line up the places. Start at the greatest place.",
+   "Hundreds: 4 and 4. The same.",
+   "Tens: 7 and 6. 7 tens is more than 6 tens.",
+   "So 476 > 467."
+  ],
+  "why": "The tens decide: 7 tens is more than 6 tens, so 476 is greater.",
+  "say": [
+   "Start at the greatest place.",
+   "7 tens is more.",
+   "476 > 467."
+  ],
+  "answer": "476 > 467: 476 is greater than 467."
+ },
+ "pre-1": {
+  "goal": "We find: the greatest of 234, 432 and 324.",
+  "steps": [
+   "Hundreds: 2, 4 and 3.",
+   "So circle 432."
+  ],
+  "why": "The greatest place decides first. Same digit? The next place decides.",
+  "say": [
+   "Start at the greatest place.",
+   "The first different place decides.",
+   "432 is the greatest."
+  ],
+  "answer": "432 is the greatest number.",
+  "note": "The card's number list runs together in the lesson text; read with the key and guide."
  }
 }

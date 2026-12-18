@@ -62,5 +62,21 @@
    "1 ten and 6 ones is 16."
   ],
   "answer": "1 ten and 6 ones is 16."
+ },
+ "warm-1": {
+  "goal": "We find: the smaller number, 53 or 35.",
+  "steps": [
+   "Compare the tens first: 5 and 3.",
+   "5 tens is more than 3 tens.",
+   "So circle 35."
+  ],
+  "why": "The tens decide: 5 tens is more than 3 tens, so 53 is greater.",
+  "say": [
+   "Compare the tens first.",
+   "The first different place decides.",
+   "35 is the smaller."
+  ],
+  "answer": "35 is the smaller number.",
+  "note": "The card's number list runs together in the lesson text; read with the key and guide."
  }
 }

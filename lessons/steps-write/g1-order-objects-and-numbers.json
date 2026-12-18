@@ -29,5 +29,362 @@
    "1 fourth is shaded."
   ],
   "answer": "1 fourth (quarter) is shaded."
+ },
+ "ido-0": {
+  "goal": "We find: who has the most balloons and who has the fewest.",
+  "steps": [
+   "Count the bags of 10 for each child.",
+   "Omar has 4 tens: 40. Mona and Rami have 3 tens.",
+   "Mona has 35. Rami has 32. 2 ones is less than 5 ones.",
+   "So Omar has the most. Rami has the fewest."
+  ],
+  "why": "Omar has the most tens. Rami has 3 tens and the fewest ones.",
+  "say": [
+   "Count the tens first.",
+   "Same tens? Compare the ones.",
+   "Omar most. Rami fewest."
+  ],
+  "answer": "Omar has the most (40). Rami has the fewest (32).",
+  "note": "The numbers are only in the card's picture; taken from the key and guide."
+ },
+ "ido-1": {
+  "goal": "We find: 64, 58 and 68 in order from smallest to greatest.",
+  "steps": [
+   "Find 64, 58 and 68 on the number line.",
+   "Less is to the left. Read from left to right.",
+   "So smallest first: 58, 64, 68."
+  ],
+  "why": "On a number line, smaller numbers are further left.",
+  "say": [
+   "Less is to the left.",
+   "Read left to right.",
+   "58, 64, 68."
+  ],
+  "answer": "From smallest to greatest: 58, 64, 68."
+ },
+ "ido-2": {
+  "goal": "We find: 49, 45 and 47 in order from smallest to greatest.",
+  "steps": [
+   "All have 4 tens.",
+   "Ones: 9, 5 and 7.",
+   "So smallest first: 45 < 47 < 49."
+  ],
+  "why": "Same tens, so the ones decide: 5 ones, then 7, then 9.",
+  "say": [
+   "Same tens.",
+   "The ones decide.",
+   "45 < 47 < 49."
+  ],
+  "answer": "From smallest to greatest: 45 < 47 < 49."
+ },
+ "wedo-0": {
+  "goal": "We find: who has the fewest balloons.",
+  "steps": [
+   "Noor has 4 tens: the most.",
+   "Aisha and Hamad have 3 tens each.",
+   "Ones: 4 and 8. 4 ones is less than 8 ones.",
+   "So Aisha has the fewest. Noor has the most."
+  ],
+  "why": "Aisha and Hamad have the same tens, and Aisha has fewer ones.",
+  "say": [
+   "Same tens? The ones decide.",
+   "4 is less than 8.",
+   "Aisha has the fewest."
+  ],
+  "answer": "Aisha has the fewest (34). Noor has the most (41).",
+  "note": "The numbers are only in the card's picture; taken from the key and guide."
+ },
+ "wedo-1": {
+  "goal": "We find: the greatest and the smallest picture.",
+  "steps": [
+   "Count each picture: A is 54, B is 19, C is 56.",
+   "B has the fewest tens: 1 ten.",
+   "A and C have 5 tens. Ones: 4 and 6.",
+   "So C is the greatest. B is the smallest."
+  ],
+  "why": "B has the fewest tens. C has 5 tens and more ones than A.",
+  "say": [
+   "Fewer tens is less.",
+   "Same tens? Compare the ones.",
+   "C greatest. B smallest."
+  ],
+  "answer": "C is the greatest (56). B is the smallest (19). A is 54.",
+  "note": "The numbers are only in the card's picture; taken from the key and guide."
+ },
+ "wedo-2": {
+  "goal": "We find: the 3 number cards in order from smallest to greatest.",
+  "steps": [
+   "Tens: 8, 7 and 8.",
+   "83 and 87: ones 3 and 7.",
+   "So smallest first: 78, 83, 87."
+  ],
+  "why": "The greatest place decides first. Same digit? The next place decides.",
+  "say": [
+   "Start at the greatest place.",
+   "Same digit? Move to the next place.",
+   "Smallest first."
+  ],
+  "answer": "From smallest to greatest: 78, 83, 87.",
+  "note": "The numbers are only in the card's picture; taken from the key and guide."
+ },
+ "wedo-3": {
+  "goal": "We find: forty-eight, fourteen and eighty-four in order from smallest to greatest.",
+  "steps": [
+   "Write each word as a number: 48, 14, 84.",
+   "Tens: 4, 1 and 8.",
+   "So smallest first: 14, 48, 84."
+  ],
+  "why": "The greatest place decides first. Same digit? The next place decides.",
+  "say": [
+   "Write the digits first.",
+   "Then compare the tens.",
+   "14, 48, 84."
+  ],
+  "answer": "From smallest to greatest: 14, 48, 84."
+ },
+ "wedo-4": {
+  "goal": "We find: the 5 numbers in order from smallest to greatest.",
+  "steps": [
+   "Find the fewest tens: 12. Cross it out.",
+   "Next is 4 tens: 49.",
+   "57 and 59 have 5 tens. Ones: 7 and 9.",
+   "7 tens is the most.",
+   "So smallest first: 12, 49, 57, 59, 75."
+  ],
+  "why": "The greatest place decides first. Same digit? The next place decides.",
+  "say": [
+   "Find the smallest.",
+   "Cross it out.",
+   "Then find the next."
+  ],
+  "answer": "From smallest to greatest: 12, 49, 57, 59, 75.",
+  "note": "The numbers are only in the card's picture; taken from the key and guide."
+ },
+ "youdo-0": {
+  "goal": "We find: the 3 groups in order from smallest to greatest.",
+  "steps": [
+   "Count each group: A is 22, B is 17, C is 26.",
+   "Tens: 2, 1 and 2.",
+   "22 and 26: ones 2 and 6.",
+   "So smallest first: 17, 22, 26."
+  ],
+  "why": "The greatest place decides first. Same digit? The next place decides.",
+  "say": [
+   "Count each group.",
+   "Fewer tens is smaller.",
+   "Same tens? Compare the ones."
+  ],
+  "answer": "From smallest to greatest: 17, 22, 26.",
+  "note": "The numbers are only in the card's picture; taken from the key and guide."
+ },
+ "youdo-1": {
+  "goal": "We find: the 3 groups in order from smallest to greatest.",
+  "steps": [
+   "Count each group: A is 36, B is 29, C is 43.",
+   "Tens: 3, 2 and 4.",
+   "So smallest first: 29, 36, 43."
+  ],
+  "why": "The greatest place decides first. Same digit? The next place decides.",
+  "say": [
+   "Count each group.",
+   "Fewer tens is smaller.",
+   "Same tens? Compare the ones."
+  ],
+  "answer": "From smallest to greatest: 29, 36, 43.",
+  "note": "The numbers are only in the card's picture; taken from the key and guide."
+ },
+ "youdo-2": {
+  "goal": "We find: the 3 groups in order from smallest to greatest.",
+  "steps": [
+   "Count each group: A is 51, B is 47, C is 55.",
+   "Tens: 5, 4 and 5.",
+   "51 and 55: ones 1 and 5.",
+   "So smallest first: 47, 51, 55."
+  ],
+  "why": "The greatest place decides first. Same digit? The next place decides.",
+  "say": [
+   "Count each group.",
+   "Fewer tens is smaller.",
+   "Same tens? Compare the ones."
+  ],
+  "answer": "From smallest to greatest: 47, 51, 55.",
+  "note": "The numbers are only in the card's picture; taken from the key and guide."
+ },
+ "exit-0": {
+  "goal": "We find: 73, 37 and 70 in order from greatest to smallest.",
+  "steps": [
+   "Tens: 7, 3 and 7.",
+   "73 and 70: ones 3 and 0.",
+   "So greatest first: 73, 70, 37."
+  ],
+  "why": "The greatest place decides first. Same digit? The next place decides.",
+  "say": [
+   "Start at the greatest place.",
+   "Same digit? Move to the next place.",
+   "Greatest first."
+  ],
+  "answer": "From greatest to smallest: 73, 70, 37.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: 58, 85 and 8 in order from smallest to greatest.",
+  "steps": [
+   "8 has no tens, so it is the smallest.",
+   "58 and 85: tens 5 and 8.",
+   "So smallest first: 8, 58, 85."
+  ],
+  "why": "The greatest place decides first. Same digit? The next place decides.",
+  "say": [
+   "Start at the greatest place.",
+   "Same digit? Move to the next place.",
+   "Smallest first."
+  ],
+  "answer": "From smallest to greatest: 8, 58, 85.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "youdo-3": {
+  "goal": "We find: 27, 22 and 30 in order from smallest to greatest.",
+  "steps": [
+   "Find 27, 22 and 30 on the number line.",
+   "Less is to the left. Read from left to right.",
+   "So smallest first: 22, 27, 30."
+  ],
+  "why": "On a number line, smaller numbers are further left.",
+  "say": [
+   "Less is to the left.",
+   "Read left to right.",
+   "22, 27, 30."
+  ],
+  "answer": "From smallest to greatest: 22, 27, 30."
+ },
+ "youdo-4": {
+  "goal": "We find: the numbers in order, greatest first.",
+  "steps": [
+   "Tens: 3, 5 and 1.",
+   "So greatest first: 50, 35, 15."
+  ],
+  "why": "The greatest place decides first. Same digit? The next place decides.",
+  "say": [
+   "Start at the greatest place.",
+   "Same digit? Move to the next place.",
+   "Greatest first."
+  ],
+  "answer": "From greatest to smallest: 50, 35, 15.",
+  "note": "The numbers are only in the card's picture; taken from the key and guide."
+ },
+ "youdo-5": {
+  "goal": "We find: the numbers in order from greatest to smallest.",
+  "steps": [
+   "All have 6 tens.",
+   "Ones: 4, 1 and 8.",
+   "So greatest first: 68, 64, 61."
+  ],
+  "why": "The greatest place decides first. Same digit? The next place decides.",
+  "say": [
+   "Start at the greatest place.",
+   "Same digit? Move to the next place.",
+   "Greatest first."
+  ],
+  "answer": "From greatest to smallest: 68, 64, 61.",
+  "note": "The numbers are only in the card's picture; taken from the key and guide."
+ },
+ "youdo-6": {
+  "goal": "We find: the smallest number and the greatest number.",
+  "steps": [
+   "Count each picture: A 23, B 45, C 55, D 18.",
+   "D has the fewest tens: 1 ten.",
+   "C has the most tens: 5 tens.",
+   "So the smallest is 18 (D). The greatest is 55 (C)."
+  ],
+  "why": "18 has the fewest tens and 55 has the most tens.",
+  "say": [
+   "Count each picture.",
+   "Fewest tens is smallest.",
+   "Most tens is greatest."
+  ],
+  "answer": "The pictures show 23, 45, 55 and 18. Smallest: 18 (D). Greatest: 55 (C).",
+  "note": "The numbers are only in the card's picture; taken from the key and guide. The letters follow the key order."
+ },
+ "youdo-7": {
+  "goal": "We find: the 5 numbers in order from smallest to greatest.",
+  "steps": [
+   "9 has no tens, so it is the smallest.",
+   "31, 42, 29 and 36: tens 3, 4, 2 and 3.",
+   "31 and 36: ones 1 and 6.",
+   "So smallest first: 9, 29, 31, 36, 42."
+  ],
+  "why": "The greatest place decides first. Same digit? The next place decides.",
+  "say": [
+   "Start at the greatest place.",
+   "Same digit? Move to the next place.",
+   "Smallest first."
+  ],
+  "answer": "From smallest to greatest: 9, 29, 31, 36, 42.",
+  "note": "The numbers are only in the card's picture; taken from the key and guide."
+ },
+ "youdo-8": {
+  "goal": "We decide: is the number with more ones always the greatest?",
+  "steps": [
+   "Try 24 and 21. Same tens. 24 has more ones and is greater.",
+   "Try 19 and 31. 19 has more ones but fewer tens.",
+   "19 is less than 31.",
+   "So circle Sometimes."
+  ],
+  "why": "More ones wins only when the tens are the same. The tens decide first.",
+  "say": [
+   "The tens decide first.",
+   "More ones is not always greater.",
+   "It is sometimes."
+  ],
+  "answer": "Sometimes. 24 > 21, but 19 < 31."
+ },
+ "youdo-9": {
+  "goal": "We find: 3 numbers made from the cards, smallest to greatest.",
+  "steps": [
+   "Make a number from 2 cards, like 24.",
+   "Make 2 more numbers, like 49 and 92.",
+   "Compare the tens: 2, 4 and 9.",
+   "So smallest first: 24, 49, 92."
+  ],
+  "why": "The number with the fewest tens is the smallest.",
+  "say": [
+   "Make 3 numbers.",
+   "Compare the tens.",
+   "Write them smallest first."
+  ],
+  "answer": "For example 24, 49, 92 (any 3 numbers from the cards, in order).",
+  "note": "The cards are only in the card's picture; the key gives 24, 49, 92 as one answer of many."
+ },
+ "pre-0": {
+  "goal": "We find: the smaller number, 45 or 54.",
+  "steps": [
+   "Compare the tens first: 4 and 5.",
+   "4 tens is less than 5 tens.",
+   "So circle 45."
+  ],
+  "why": "The tens decide: 5 tens is more than 4 tens, so 54 is greater.",
+  "say": [
+   "Compare the tens first.",
+   "The first different place decides.",
+   "45 is the smaller."
+  ],
+  "answer": "45 is the smaller number.",
+  "note": "The card's number list runs together in the lesson text; read with the key and guide."
+ },
+ "pre-1": {
+  "goal": "We find: the greater number, 38 or 83.",
+  "steps": [
+   "Compare the tens first: 3 and 8.",
+   "3 tens is less than 8 tens.",
+   "So circle 83."
+  ],
+  "why": "The tens decide: 8 tens is more than 3 tens, so 83 is greater.",
+  "say": [
+   "Compare the tens first.",
+   "The first different place decides.",
+   "83 is the greater."
+  ],
+  "answer": "83 is the greater number.",
+  "note": "The card's number list runs together in the lesson text; read with the key and guide."
  }
 }

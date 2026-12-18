@@ -28,5 +28,20 @@
   ],
   "answer": "4 tens and 6 ones is 46.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "warm-3": {
+  "goal": "We find: <, > or = for 67 and 76.",
+  "steps": [
+   "Compare the tens first: 6 and 7.",
+   "6 tens is less than 7 tens.",
+   "So 67 < 76."
+  ],
+  "why": "The tens decide: 7 tens is more than 6 tens, so 76 is greater.",
+  "say": [
+   "Compare the tens first.",
+   "7 tens is more.",
+   "67 < 76."
+  ],
+  "answer": "67 < 76: 67 is less than 76."
  }
 }

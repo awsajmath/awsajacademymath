@@ -77,5 +77,312 @@
    "45 is 4 tens, 5 ones."
   ],
   "answer": "45 = 4 tens and 5 ones."
+ },
+ "ido-0": {
+  "goal": "We find: <, > or = for 65 and 25.",
+  "steps": [
+   "Compare the tens first: 6 and 2.",
+   "6 tens is more than 2 tens.",
+   "So 65 > 25."
+  ],
+  "why": "The tens decide: 6 tens is more than 2 tens, so 65 is greater.",
+  "say": [
+   "Compare the tens first.",
+   "6 tens is more.",
+   "65 > 25."
+  ],
+  "answer": "65 > 25: 65 is greater than 25."
+ },
+ "ido-1": {
+  "goal": "We decide: is Wafa right that 18 is greater than 81?",
+  "steps": [
+   "Wafa compared the ones. Compare the tens first.",
+   "Tens: 1 and 8.",
+   "1 ten is less than 8 tens.",
+   "So circle False. 81 > 18."
+  ],
+  "why": "81 has 8 tens and 18 has 1 ten, so 81 is greater.",
+  "say": [
+   "Compare the tens first.",
+   "8 tens is more.",
+   "It is False."
+  ],
+  "answer": "False. 81 has 8 tens, 18 has 1 ten, so 81 > 18."
+ },
+ "wedo-0": {
+  "goal": "We find: <, > or = for 73 and 37.",
+  "steps": [
+   "Read the line: tens 7 and 3.",
+   "7 tens is more than 3 tens.",
+   "So 73 > 37."
+  ],
+  "why": "The tens decide: 7 tens is more than 3 tens, so 73 is greater.",
+  "say": [
+   "Compare the tens first.",
+   "7 tens is more.",
+   "73 > 37."
+  ],
+  "answer": "73 > 37: 73 is greater than 37."
+ },
+ "wedo-1": {
+  "goal": "We find: is 41 less than, greater than or equal to 38?",
+  "steps": [
+   "Find 38 on the number line.",
+   "Find 41. It is further right.",
+   "Further along the line is greater.",
+   "So 41 is greater than 38."
+  ],
+  "why": "41 comes after 38 on the line, so 41 > 38.",
+  "say": [
+   "Further along is greater.",
+   "41 is after 38.",
+   "41 is greater than 38."
+  ],
+  "answer": "41 is greater than 38: 41 > 38."
+ },
+ "wedo-2": {
+  "goal": "We find: <, > or = for each pair.",
+  "steps": [
+   "Compare the tens first. Same tens? Compare the ones.",
+   "47 and 91: 4 tens is less than 9 tens.",
+   "47 and 39: 4 tens is more than 3 tens.",
+   "47 and 45: 7 ones is more than 5 ones.",
+   "So 47 < 91, 47 > 39 and 47 > 45."
+  ],
+  "why": "In each pair, the first place that is different decides.",
+  "say": [
+   "Compare the tens first.",
+   "The first different place decides.",
+   "Then write the sign."
+  ],
+  "answer": "47 < 91, 47 > 39 and 47 > 45."
+ },
+ "wedo-3": {
+  "goal": "We find: <, > or = for 54 and 52.",
+  "steps": [
+   "Tens: 5 and 5. The same.",
+   "Ones: 4 and 2. 4 ones is more than 2 ones.",
+   "So 54 > 52."
+  ],
+  "why": "The ones decide: 4 ones is more than 2 ones, so 54 is greater.",
+  "say": [
+   "Compare the tens first.",
+   "4 ones is more.",
+   "54 > 52."
+  ],
+  "answer": "54 > 52: 54 is greater than 52."
+ },
+ "wedo-4": {
+  "goal": "We find: <, > or = for each pair.",
+  "steps": [
+   "Work out each number first.",
+   "60 + 7 = 67. 67 and 87: 6 tens is less than 8 tens.",
+   "5 tens 1 one is 51. 2 tens 8 ones is 28.",
+   "51 and 28: 5 tens is more than 2 tens.",
+   "So 67 < 87 and 51 > 28."
+  ],
+  "why": "After working out each number, the tens decide each pair.",
+  "say": [
+   "Work out each number.",
+   "Then compare the tens.",
+   "67 < 87. 51 > 28."
+  ],
+  "answer": "60 + 7 < 87 (67 < 87) and 5 tens 1 one > 2 tens 8 ones (51 > 28)."
+ },
+ "youdo-0": {
+  "goal": "We find: <, > or = for 42 and 24.",
+  "steps": [
+   "Compare the tens first: 4 and 2.",
+   "4 tens is more than 2 tens.",
+   "So 42 > 24."
+  ],
+  "why": "The tens decide: 4 tens is more than 2 tens, so 42 is greater.",
+  "say": [
+   "Compare the tens first.",
+   "4 tens is more.",
+   "42 > 24."
+  ],
+  "answer": "42 > 24: 42 is greater than 24."
+ },
+ "youdo-1": {
+  "goal": "We find: <, > or = for 36 and 39.",
+  "steps": [
+   "Tens: 3 and 3. The same.",
+   "Ones: 6 and 9. 6 ones is less than 9 ones.",
+   "So 36 < 39."
+  ],
+  "why": "The ones decide: 9 ones is more than 6 ones, so 39 is greater.",
+  "say": [
+   "Compare the tens first.",
+   "9 ones is more.",
+   "36 < 39."
+  ],
+  "answer": "36 < 39: 36 is less than 39."
+ },
+ "youdo-2": {
+  "goal": "We find: <, > or = for each pair.",
+  "steps": [
+   "Compare the tens first. Same tens? Compare the ones.",
+   "56 and 65: 5 tens is less than 6 tens.",
+   "71 and 70: 1 one is more than 0 ones.",
+   "40 and 40: every place is the same.",
+   "So 56 < 65, 71 > 70 and 40 = 40."
+  ],
+  "why": "In each pair, the first place that is different decides.",
+  "say": [
+   "Compare the tens first.",
+   "The first different place decides.",
+   "Then write the sign."
+  ],
+  "answer": "56 < 65, 71 > 70 and 40 = 40."
+ },
+ "exit-0": {
+  "goal": "We find: <, > or = for each pair.",
+  "steps": [
+   "Compare the tens first. Same tens? Compare the ones.",
+   "93 and 39: 9 tens is more than 3 tens.",
+   "62 and 69: 2 ones is less than 9 ones.",
+   "So 93 > 39 and 62 < 69."
+  ],
+  "why": "In each pair, the first place that is different decides.",
+  "say": [
+   "Compare the tens first.",
+   "The first different place decides.",
+   "Then write the sign."
+  ],
+  "answer": "93 > 39 and 62 < 69.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "youdo-3": {
+  "goal": "We find: is 27 less than, greater than or equal to 23?",
+  "steps": [
+   "Find 23 on the number line.",
+   "Find 27. It is further right.",
+   "Further along the line is greater.",
+   "So 27 is greater than 23."
+  ],
+  "why": "27 comes after 23 on the line, so 27 > 23.",
+  "say": [
+   "Further along is greater.",
+   "27 is after 23.",
+   "27 is greater than 23."
+  ],
+  "answer": "27 is greater than 23."
+ },
+ "youdo-4": {
+  "goal": "We find: the words that make each one true.",
+  "steps": [
+   "Compare the tens first. Same tens? Compare the ones.",
+   "31 and 34: same tens. 1 one is less than 4 ones.",
+   "16 and 6: 1 ten is more than 0 tens.",
+   "70 and 17: 7 tens is more than 1 ten.",
+   "So 31 is less than 34, 16 is greater than 6, 70 is greater than 17."
+  ],
+  "why": "In each pair, the tens decide first, then the ones.",
+  "say": [
+   "Compare the tens first.",
+   "Same tens? Compare the ones.",
+   "Circle the words."
+  ],
+  "answer": "31 is less than 34. 16 is greater than 6. 70 is greater than 17."
+ },
+ "youdo-5": {
+  "goal": "We find: <, > or = for each pair.",
+  "steps": [
+   "19 and 90: 1 ten is less than 9 tens.",
+   "8 tens is 80. 9 ones is 9.",
+   "80 and 9: 8 tens is more than 0 tens.",
+   "30 ones is 3 tens. 3 tens and 3 tens are the same.",
+   "So 19 < 90, 8 tens > 9 ones and 30 ones = 3 tens."
+  ],
+  "why": "Write each part as a number, then the tens decide.",
+  "say": [
+   "Write each part as a number.",
+   "Then compare the tens.",
+   "Write the signs."
+  ],
+  "answer": "19 < 90, 80 > 9 and 30 = 30."
+ },
+ "youdo-6": {
+  "goal": "We find: a number that makes each one true.",
+  "steps": [
+   "forty-eight is 48. Any number less than 48 fits.",
+   "Any number less than 15 fits the second one.",
+   "6 tens is 60.",
+   "So for example 48 > 20, 10 < 15 and 6 tens = 60."
+  ],
+  "why": "20 is less than 48, 10 is less than 15, and 6 tens is 60.",
+  "say": [
+   "forty-eight is 48.",
+   "Pick numbers that are less.",
+   "6 tens is 60."
+  ],
+  "answer": "Any number less than 48, any number less than 15, and 60."
+ },
+ "youdo-7": {
+  "goal": "We find: <, > or = for each pair.",
+  "steps": [
+   "Work out each side first.",
+   "50 + 7 = 57. 50 and 57: 0 ones is less than 7 ones.",
+   "40 + 5 = 45. 45 and 45 are the same.",
+   "10 + 20 = 30. 10 + 16 = 26.",
+   "30 and 26: 3 tens is more than 2 tens.",
+   "So 50 < 57, 45 = 45 and 30 > 26."
+  ],
+  "why": "Work out each side, then compare the 2 totals.",
+  "say": [
+   "Work out each side.",
+   "Then compare the totals.",
+   "Write the signs."
+  ],
+  "answer": "50 < 57, 45 = 45 and 30 > 26."
+ },
+ "youdo-8": {
+  "goal": "We find: the numbers greater than 32 and less than 35.",
+  "steps": [
+   "Find 32 on the number line.",
+   "Count on from 32. Stop before 35.",
+   "So I could be 33 or 34."
+  ],
+  "why": "33 and 34 come after 32 and before 35.",
+  "say": [
+   "Start after 32.",
+   "Stop before 35.",
+   "33 or 34."
+  ],
+  "answer": "I could be 33 or 34."
+ },
+ "youdo-9": {
+  "goal": "We decide: is 2 tens and 13 ones less than 3 tens?",
+  "steps": [
+   "13 ones is 1 ten and 3 ones.",
+   "2 tens and 1 ten make 3 tens. With 3 ones it is 33.",
+   "3 tens is 30. 33 and 30: 3 ones is more than 0 ones.",
+   "So circle False. 33 > 30."
+  ],
+  "why": "2 tens and 13 ones is 33, and 33 is greater than 30.",
+  "say": [
+   "13 ones is 1 ten, 3 ones.",
+   "That makes 33.",
+   "33 is greater than 30."
+  ],
+  "answer": "False. 2 tens and 13 ones is 33, and 33 > 30."
+ },
+ "exit-1": {
+  "goal": "We find: the greater amount, 9 tens or 9 ones.",
+  "steps": [
+   "9 tens is 90.",
+   "9 ones is 9.",
+   "90 has 9 tens. 9 has 0 tens.",
+   "So circle 9 tens. 90 > 9."
+  ],
+  "why": "9 tens is 90, and 90 is greater than 9.",
+  "say": [
+   "9 tens is 90.",
+   "9 ones is 9.",
+   "90 > 9."
+  ],
+  "answer": "9 tens is the greater amount: 90 > 9.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
  }
 }

@@ -15,5 +15,23 @@
    "15: 1, 3, 5, 15."
   ],
   "answer": "A common factor of 10 and 15 is 5."
+ },
+ "warm-3": {
+  "goal": "We find: the greater number, 0.8 or 0.75.",
+  "steps": [
+   "Line up the decimal points.",
+   "Write 0.8 as 0.80. A 0 at the end keeps the value.",
+   "Ones: 0 and 0. The same.",
+   "Tenths: 8 and 7. 8 tenths is more than 7 tenths.",
+   "So circle 0.8."
+  ],
+  "why": "The tenths decide: 8 tenths is more than 7 tenths, so 0.8 is greater.",
+  "say": [
+   "Start at the greatest place.",
+   "The first different place decides.",
+   "0.8 is the greater."
+  ],
+  "answer": "0.8 is the greater number.",
+  "note": "The card's number list runs together in the lesson text; read with the key and guide."
  }
 }

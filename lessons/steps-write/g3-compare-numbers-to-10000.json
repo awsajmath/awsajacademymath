@@ -27,5 +27,298 @@
    "Same thousands, so the hundreds decide."
   ],
   "answer": "2,500 m > 2,060 m."
+ },
+ "ido-0": {
+  "goal": "We find: the greater number, 2,500 or 3,400.",
+  "steps": [
+   "Line up the places. Start at the thousands.",
+   "Thousands: 2 and 3.",
+   "3 thousands is more than 2 thousands.",
+   "So 3,400 is greater."
+  ],
+  "why": "The thousands decide first: 3 thousands is more than 2 thousands.",
+  "say": [
+   "The thousands decide first.",
+   "3 thousands is more.",
+   "3,400 is greater."
+  ],
+  "answer": "3,400 is greater than 2,500."
+ },
+ "ido-1": {
+  "goal": "We find: <, > or = for 4,751 and 4,758.",
+  "steps": [
+   "Line up the places. Start at the greatest place.",
+   "Thousands, hundreds and tens: the same.",
+   "Ones: 1 and 8. 1 one is less than 8 ones.",
+   "So 4,751 < 4,758."
+  ],
+  "why": "The ones decide: 8 ones is more than 1 one, so 4,758 is greater.",
+  "say": [
+   "Start at the greatest place.",
+   "8 ones is more.",
+   "4,751 < 4,758."
+  ],
+  "answer": "4,751 < 4,758: 4,751 is less than 4,758."
+ },
+ "ido-2": {
+  "goal": "We decide: is Laith right that 902 > 1,650?",
+  "steps": [
+   "Line up the ones, not the first digits.",
+   "Thousands: 0 and 1.",
+   "0 thousands is less than 1 thousand.",
+   "So circle Disagree. 902 < 1,650."
+  ],
+  "why": "902 has no thousands, so it is less than 1,650.",
+  "say": [
+   "Line up the ones first.",
+   "902 has 0 thousands.",
+   "I disagree. 902 < 1,650."
+  ],
+  "answer": "Disagree. 902 has 0 thousands, so 902 < 1,650."
+ },
+ "wedo-0": {
+  "goal": "We find: <, > or = for 5,718 and 5,518.",
+  "steps": [
+   "Line up the places. Start at the greatest place.",
+   "Thousands: 5 and 5. The same.",
+   "Hundreds: 7 and 5. 7 hundreds is more than 5 hundreds.",
+   "So 5,718 > 5,518."
+  ],
+  "why": "The hundreds decide: 7 hundreds is more than 5 hundreds, so 5,718 is greater.",
+  "say": [
+   "Start at the greatest place.",
+   "7 hundreds is more.",
+   "5,718 > 5,518."
+  ],
+  "answer": "5,718 > 5,518: 5,718 is greater than 5,518."
+ },
+ "wedo-1": {
+  "goal": "We find: all the numbers greater than 4,500.",
+  "steps": [
+   "4,500 has 4 thousands and 5 hundreds.",
+   "7,000: 7 thousands. Yes. 3,960 and 985: fewer thousands. No.",
+   "4,499: 4 hundreds. No.",
+   "4,526: 5 hundreds and 2 tens. Yes.",
+   "So circle 7,000 and 4,526."
+  ],
+  "why": "7,000 has more thousands. 4,526 has the same thousands and hundreds, and more tens.",
+  "say": [
+   "Start at the thousands.",
+   "Same? Move to the next place.",
+   "Circle 7,000 and 4,526."
+  ],
+  "answer": "7,000 and 4,526 are greater than 4,500.",
+  "note": "The card's number list runs together in the lesson text; read with the key and guide."
+ },
+ "wedo-2": {
+  "goal": "We find: is 4,720 less than or greater than 4,635?",
+  "steps": [
+   "Line up the places. Start at the greatest place.",
+   "Thousands: 4 and 4. The same.",
+   "Hundreds: 7 and 6. 7 hundreds is more than 6 hundreds.",
+   "So 4,720 is greater than 4,635."
+  ],
+  "why": "The hundreds decide: 7 hundreds is more than 6 hundreds, so 4,720 is greater.",
+  "say": [
+   "Start at the greatest place.",
+   "7 hundreds is more.",
+   "4,720 > 4,635."
+  ],
+  "answer": "4,720 is greater than 4,635."
+ },
+ "wedo-3": {
+  "goal": "We find: which car costs more.",
+  "steps": [
+   "Car A: QR 4,789. Car B: QR 4,795.",
+   "Thousands and hundreds: the same.",
+   "Tens: 8 and 9. 8 tens is less than 9 tens.",
+   "So Car B costs more."
+  ],
+  "why": "The tens decide: 9 tens is more than 8 tens, so 4,795 is greater.",
+  "say": [
+   "Start at the greatest place.",
+   "9 tens is more.",
+   "4,789 < 4,795."
+  ],
+  "answer": "Car B costs more: QR 4,795 > QR 4,789."
+ },
+ "youdo-0": {
+  "goal": "We find: <, > or = for 3,195 and 3,591.",
+  "steps": [
+   "Line up the places. Start at the greatest place.",
+   "Thousands: 3 and 3. The same.",
+   "Hundreds: 1 and 5. 1 hundred is less than 5 hundreds.",
+   "So 3,195 < 3,591."
+  ],
+  "why": "The hundreds decide: 5 hundreds is more than 1 hundred, so 3,591 is greater.",
+  "say": [
+   "Start at the greatest place.",
+   "5 hundreds is more.",
+   "3,195 < 3,591."
+  ],
+  "answer": "3,195 < 3,591: 3,195 is less than 3,591."
+ },
+ "youdo-3": {
+  "goal": "We find: <, > or = for 5,100 and 800.",
+  "steps": [
+   "Line up the ones.",
+   "Thousands: 5 and 0. 5 thousands is more than 0 thousands.",
+   "So 5,100 > 800."
+  ],
+  "why": "The thousands decide: 5 thousands is more than 0 thousands, so 5,100 is greater.",
+  "say": [
+   "Start at the greatest place.",
+   "5 thousands is more.",
+   "5,100 > 800."
+  ],
+  "answer": "5,100 > 800: 5,100 is greater than 800."
+ },
+ "youdo-6": {
+  "goal": "We find: all the digits that make 4,632 < 4,?38 true.",
+  "steps": [
+   "Thousands: 4 and 4. The same.",
+   "The hundreds decide.",
+   "Try 6: 4,638 > 4,632. Yes.",
+   "Try 5: 4,538 < 4,632. No.",
+   "So write 6, 7, 8 or 9."
+  ],
+  "why": "With 6 or more hundreds, 4,?38 is greater than 4,632.",
+  "say": [
+   "Same thousands.",
+   "The hundreds decide.",
+   "6, 7, 8 or 9."
+  ],
+  "answer": "The digit can be 6, 7, 8 or 9 (4,638, 4,738, 4,838 or 4,938)."
+ },
+ "exit-0": {
+  "goal": "We find: <, > or = for 3,867 and 3,876.",
+  "steps": [
+   "Line up the places. Start at the greatest place.",
+   "Thousands and hundreds: the same.",
+   "Tens: 6 and 7. 6 tens is less than 7 tens.",
+   "So 3,867 < 3,876."
+  ],
+  "why": "The tens decide: 7 tens is more than 6 tens, so 3,876 is greater.",
+  "say": [
+   "Start at the greatest place.",
+   "7 tens is more.",
+   "3,867 < 3,876."
+  ],
+  "answer": "3,867 < 3,876: 3,867 is less than 3,876.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: which is greater, 7,050 or 7,005, and why.",
+  "steps": [
+   "Line up the places. Start at the greatest place.",
+   "Thousands and hundreds: the same.",
+   "Tens: 5 and 0. 5 tens is more than 0 tens.",
+   "So 7,050 is greater because 5 tens is more than 0 tens."
+  ],
+  "why": "The tens decide: 5 tens is more than 0 tens, so 7,050 is greater.",
+  "say": [
+   "Start at the greatest place.",
+   "5 tens is more.",
+   "7,050 > 7,005."
+  ],
+  "answer": "7,050 is greater because the thousands and hundreds are the same and 5 tens is more than 0 tens.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "youdo-1": {
+  "goal": "We find: <, > or = for 1,490 and 2,075.",
+  "steps": [
+   "Line up the places. Start at the greatest place.",
+   "Thousands: 1 and 2. 1 thousand is less than 2 thousands.",
+   "So 1,490 < 2,075."
+  ],
+  "why": "The thousands decide: 2 thousands is more than 1 thousand, so 2,075 is greater.",
+  "say": [
+   "Start at the greatest place.",
+   "2 thousands is more.",
+   "1,490 < 2,075."
+  ],
+  "answer": "1,490 < 2,075: 1,490 is less than 2,075."
+ },
+ "youdo-2": {
+  "goal": "We find: the greater number, 6,201 or 6,235.",
+  "steps": [
+   "Line up the places. Start at the greatest place.",
+   "Thousands and hundreds: the same.",
+   "Tens: 0 and 3. 0 tens is less than 3 tens.",
+   "So circle 6,235."
+  ],
+  "why": "The tens decide: 3 tens is more than 0 tens, so 6,235 is greater.",
+  "say": [
+   "Start at the greatest place.",
+   "3 tens is more.",
+   "6,201 < 6,235."
+  ],
+  "answer": "6,235 is the greater number.",
+  "note": "The card's number list runs together in the lesson text; read with the key and guide."
+ },
+ "youdo-4": {
+  "goal": "We decide: is 4,512 > 4,521 true or false?",
+  "steps": [
+   "Line up the places. Start at the greatest place.",
+   "Thousands and hundreds: the same.",
+   "Tens: 1 and 2. 1 ten is less than 2 tens.",
+   "So circle False. 4,512 < 4,521."
+  ],
+  "why": "The tens decide: 1 ten is less than 2 tens.",
+  "say": [
+   "Start at the greatest place.",
+   "1 ten is less.",
+   "It is False."
+  ],
+  "answer": "False: 4,512 < 4,521."
+ },
+ "youdo-7": {
+  "goal": "We find: the greatest number with the cards 1, 4, 5 and 7.",
+  "steps": [
+   "Put the greatest digit, 7, in the thousands.",
+   "Put the next greatest, 5, in the hundreds.",
+   "Then 4 in the tens and 1 in the ones.",
+   "So the greatest number is 7,541."
+  ],
+  "why": "The greatest digit goes in the greatest place.",
+  "say": [
+   "Greatest digit first.",
+   "Then the next greatest.",
+   "The number is 7,541."
+  ],
+  "answer": "The greatest number is 7,541.",
+  "note": "The cards are only in the card's picture; taken from the guide."
+ },
+ "pre-1": {
+  "goal": "We find: the greater number, 352 or 523.",
+  "steps": [
+   "Line up the places. Start at the greatest place.",
+   "Hundreds: 3 and 5. 3 hundreds is less than 5 hundreds.",
+   "So circle 523."
+  ],
+  "why": "The hundreds decide: 5 hundreds is more than 3 hundreds, so 523 is greater.",
+  "say": [
+   "Start at the greatest place.",
+   "The first different place decides.",
+   "523 is the greater."
+  ],
+  "answer": "523 is the greater number.",
+  "note": "The card's number list runs together in the lesson text; read with the key and guide."
+ },
+ "pre-2": {
+  "goal": "We find: the sign for 145 and 129.",
+  "steps": [
+   "Line up the places. Start at the greatest place.",
+   "Hundreds: 1 and 1. The same.",
+   "Tens: 4 and 2. 4 tens is more than 2 tens.",
+   "So circle >. 145 > 129."
+  ],
+  "why": "The tens decide: 4 tens is more than 2 tens, so 145 is greater.",
+  "say": [
+   "Start at the greatest place.",
+   "4 tens is more.",
+   "145 > 129."
+  ],
+  "answer": "145 > 129: 145 is greater than 129."
  }
 }

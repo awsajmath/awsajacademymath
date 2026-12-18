@@ -27,5 +27,21 @@
    "3 hundredths is 0.03."
   ],
   "answer": "3 hundredths = 0.03."
+ },
+ "youdo-7": {
+  "goal": "We decide: is each one true or false, and why?",
+  "steps": [
+   "Write each number in a place value chart.",
+   "0.4 and 0.400: 4 tenths. Zeros at the end keep the value.",
+   "0.004 has 0 tenths and 4 thousandths.",
+   "So 0.4 = 0.400 is True. 0.4 = 0.004 is False."
+  ],
+  "why": "0.4 is 4 tenths, which is 400 thousandths. 0.004 is only 4 thousandths.",
+  "say": [
+   "0.4 is 4 tenths.",
+   "0.004 is 4 thousandths.",
+   "True, then False."
+  ],
+  "answer": "True. False. 0.4 is 4 tenths = 400 thousandths; 0.004 is only 4 thousandths."
  }
 }

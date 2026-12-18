@@ -322,5 +322,21 @@
    "14 − 6 = 8."
   ],
   "answer": "14 − 6 = 8."
+ },
+ "warm-2": {
+  "goal": "We find: the greater number, 43 or 34.",
+  "steps": [
+   "Compare the tens first: 4 and 3.",
+   "4 tens is more than 3 tens.",
+   "So circle 43."
+  ],
+  "why": "The tens decide: 4 tens is more than 3 tens, so 43 is greater.",
+  "say": [
+   "Compare the tens first.",
+   "The first different place decides.",
+   "43 is the greater."
+  ],
+  "answer": "43 is the greater number.",
+  "note": "The card's number list runs together in the lesson text; read with the key and guide."
  }
 }

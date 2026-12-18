@@ -58,5 +58,20 @@
    "There are 8 counters."
   ],
   "answer": "There are 8 counters."
+ },
+ "warm-3": {
+  "goal": "We find: the bigger number, 15 or 51.",
+  "steps": [
+   "Count the tens: 1 ten and 5 tens.",
+   "1 ten is less than 5 tens.",
+   "So circle 51."
+  ],
+  "why": "The tens decide: 5 tens is more than 1 ten, so 51 is greater.",
+  "say": [
+   "Compare the tens first.",
+   "The first different place decides.",
+   "51 is the bigger."
+  ],
+  "answer": "51 is the bigger number."
  }
 }

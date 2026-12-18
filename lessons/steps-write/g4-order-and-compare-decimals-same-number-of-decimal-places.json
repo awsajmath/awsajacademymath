@@ -13,5 +13,303 @@
    "1 third of 18 is 6."
   ],
   "answer": "1 third of 18 is 6."
+ },
+ "ido-0": {
+  "goal": "We find: < or > for 0.712 and 0.199.",
+  "steps": [
+   "Line up the decimal points.",
+   "Ones: 0 and 0. The same.",
+   "Tenths: 7 and 1. 7 tenths is more than 1 tenth.",
+   "So 0.712 > 0.199."
+  ],
+  "why": "The tenths decide: 7 tenths is more than 1 tenth, so 0.712 is greater.",
+  "say": [
+   "Line up the decimal points.",
+   "7 tenths is more.",
+   "0.712 > 0.199."
+  ],
+  "answer": "0.712 > 0.199: 0.712 is greater than 0.199."
+ },
+ "ido-1": {
+  "goal": "We find: < or > for 0.814 and 0.816.",
+  "steps": [
+   "Line up the decimal points.",
+   "Ones, tenths and hundredths: the same.",
+   "Thousandths: 4 and 6. 4 thousandths is less than 6 thousandths.",
+   "So 0.814 < 0.816."
+  ],
+  "why": "The thousandths decide: 6 thousandths is more than 4 thousandths, so 0.816 is greater.",
+  "say": [
+   "Line up the decimal points.",
+   "6 thousandths is more.",
+   "0.814 < 0.816."
+  ],
+  "answer": "0.814 < 0.816: 0.814 is less than 0.816."
+ },
+ "wedo-0": {
+  "goal": "We find: which bag has a smaller mass.",
+  "steps": [
+   "Flour: 0.542 kg. Sugar: 0.508 kg.",
+   "Line up the decimal points.",
+   "Ones and tenths: the same.",
+   "Hundredths: 4 and 0. 0 hundredths is less than 4.",
+   "So sugar has the smaller mass."
+  ],
+  "why": "The hundredths decide: 0 hundredths is less than 4 hundredths.",
+  "say": [
+   "Line up the decimal points.",
+   "4 hundredths is more.",
+   "0.542 > 0.508."
+  ],
+  "answer": "Sugar has the smaller mass: 0.508 kg < 0.542 kg."
+ },
+ "wedo-1": {
+  "goal": "We find: the 4 numbers in ascending order.",
+  "steps": [
+   "Line up the decimal points.",
+   "Tenths: 8, 3, 5 and 3.",
+   "0.358 and 0.385: hundredths 5 and 8.",
+   "So smallest first: 0.358, 0.385, 0.538, 0.853."
+  ],
+  "why": "The greatest place decides first. Same digit? The next place decides.",
+  "say": [
+   "Start at the greatest place.",
+   "Same digit? Move to the next place.",
+   "Smallest first."
+  ],
+  "answer": "From smallest to greatest: 0.358, 0.385, 0.538, 0.853.",
+  "note": "The numbers are only in the card's picture; taken from the key and guide."
+ },
+ "wedo-2": {
+  "goal": "We decide: is Joud right that 0.299 is greater than 0.312?",
+  "steps": [
+   "Line up the decimal points.",
+   "Tenths: 2 and 3. 2 tenths is less than 3 tenths.",
+   "The tenths decide. The 9s do not matter.",
+   "So No. 3 tenths are more than 2 tenths, so 0.312 is greater."
+  ],
+  "why": "The first different place is the tenths, and 3 tenths is more than 2 tenths.",
+  "say": [
+   "The tenths decide.",
+   "3 tenths is more.",
+   "Joud is not right."
+  ],
+  "answer": "No. 3 tenths are more than 2 tenths, so 0.312 is greater."
+ },
+ "wedo-3": {
+  "goal": "We find: A, B, C and D in descending order.",
+  "steps": [
+   "A = 3.628, B = 3.631, C = 3.639, D = 3.624.",
+   "Line up the decimal points.",
+   "Hundredths: 2, 3, 3 and 2.",
+   "3.628 and 3.624: thousandths 8 and 4.",
+   "3.631 and 3.639: thousandths 1 and 9.",
+   "So greatest first: 3.639, 3.631, 3.628, 3.624."
+  ],
+  "why": "Numbers further right on the line are greater.",
+  "say": [
+   "Start at the greatest place.",
+   "Same digit? Move to the next place.",
+   "Greatest first."
+  ],
+  "answer": "From greatest to smallest: 3.639, 3.631, 3.628, 3.624."
+ },
+ "youdo-0": {
+  "goal": "We find: < or > for each pair.",
+  "steps": [
+   "Line up the decimal points each time.",
+   "0.932 and 0.798: 9 tenths is more than 7 tenths.",
+   "0.423 and 0.413: 2 hundredths is more than 1 hundredth.",
+   "So 0.932 > 0.798 and 0.423 > 0.413."
+  ],
+  "why": "In each pair, the first place that is different decides.",
+  "say": [
+   "Line up the places.",
+   "The first different place decides.",
+   "Then write the sign."
+  ],
+  "answer": "0.932 > 0.798 and 0.423 > 0.413."
+ },
+ "youdo-3": {
+  "goal": "We find: < or > for each pair.",
+  "steps": [
+   "Line up the decimal points each time.",
+   "0.026 and 0.206: 0 tenths is less than 2 tenths.",
+   "1.208 and 1.198: 2 tenths is more than 1 tenth.",
+   "3.087 and 3.102: 0 tenths is less than 1 tenth.",
+   "So 0.026 < 0.206, 1.208 > 1.198 and 3.087 < 3.102."
+  ],
+  "why": "In each pair, the first place that is different decides.",
+  "say": [
+   "Line up the places.",
+   "The first different place decides.",
+   "Then write the sign."
+  ],
+  "answer": "0.026 < 0.206, 1.208 > 1.198 and 3.087 < 3.102."
+ },
+ "youdo-6": {
+  "goal": "We find: a number greater than 1.236 and less than 1.241.",
+  "steps": [
+   "Start at 1.236.",
+   "Count on from 1.236 in thousandths.",
+   "Stop before 1.241.",
+   "So write 1.237, 1.238, 1.239 or 1.240."
+  ],
+  "why": "Counting on in thousandths from 1.236 gives the numbers before 1.241.",
+  "say": [
+   "Count on in thousandths.",
+   "Stop before 1.241.",
+   "Pick one."
+  ],
+  "answer": "Any of 1.237, 1.238, 1.239 or 1.240, for example 1.236 < 1.238 < 1.241."
+ },
+ "exit-0": {
+  "goal": "We find: >, < or = for each pair.",
+  "steps": [
+   "Line up the decimal points each time.",
+   "0.756 and 0.719: 5 hundredths is more than 1 hundredth.",
+   "0.4 and 0.40: a 0 at the end keeps the value.",
+   "So 0.756 > 0.719 and 0.4 = 0.40."
+  ],
+  "why": "In each pair, the first place that is different decides.",
+  "say": [
+   "Line up the places.",
+   "The first different place decides.",
+   "Then write the sign."
+  ],
+  "answer": "0.756 > 0.719 and 0.4 = 0.40.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: 0.379, 0.209, 0.693 and 0.172 in ascending order.",
+  "steps": [
+   "Line up the decimal points.",
+   "Tenths: 3, 2, 6 and 1.",
+   "So smallest first: 0.172, 0.209, 0.379, 0.693."
+  ],
+  "why": "The greatest place decides first. Same digit? The next place decides.",
+  "say": [
+   "Start at the greatest place.",
+   "Same digit? Move to the next place.",
+   "Smallest first."
+  ],
+  "answer": "From smallest to greatest: 0.172, 0.209, 0.379, 0.693.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "youdo-1": {
+  "goal": "We find: the greater number, 0.458 or 0.406.",
+  "steps": [
+   "Line up the decimal points.",
+   "Ones and tenths: the same.",
+   "Hundredths: 5 and 0. 5 hundredths is more than 0 hundredths.",
+   "So circle 0.458."
+  ],
+  "why": "The hundredths decide: 5 hundredths is more than 0 hundredths, so 0.458 is greater.",
+  "say": [
+   "Line up the decimal points.",
+   "5 hundredths is more.",
+   "0.458 > 0.406."
+  ],
+  "answer": "0.458 is greater: 5 hundredths are more than 0 hundredths.",
+  "note": "The card's number list runs together in the lesson text; read with the key and guide."
+ },
+ "youdo-2": {
+  "goal": "We find: >, < or = for each pair.",
+  "steps": [
+   "Line up the decimal points each time.",
+   "0.63 and 0.7: 6 tenths is less than 7 tenths.",
+   "0.4 and 0.40: a 0 at the end keeps the value.",
+   "0.5 and 0.29: 5 tenths is more than 2 tenths.",
+   "So 0.63 < 0.7, 0.4 = 0.40 and 0.5 > 0.29."
+  ],
+  "why": "In each pair, the first place that is different decides.",
+  "say": [
+   "Line up the places.",
+   "The first different place decides.",
+   "Then write the sign."
+  ],
+  "answer": "0.63 < 0.7, 0.4 = 0.40 and 0.5 > 0.29."
+ },
+ "youdo-4": {
+  "goal": "We find: the distances in order, shortest first.",
+  "steps": [
+   "Line up the decimal points.",
+   "Ones: 2, 1, 2 and 2.",
+   "2.212, 2.214 and 2.002: tenths 2, 2 and 0.",
+   "2.212 and 2.214: thousandths 2 and 4.",
+   "So shortest first: 1.985 km, 2.002 km, 2.212 km, 2.214 km."
+  ],
+  "why": "The greatest place decides first. Same digit? The next place decides.",
+  "say": [
+   "Start at the greatest place.",
+   "Same digit? Move to the next place.",
+   "Smallest first."
+  ],
+  "answer": "Shortest first: 1.985 km, 2.002 km, 2.212 km, 2.214 km.",
+  "note": "The numbers are only in the card's picture; taken from the key and guide."
+ },
+ "youdo-5": {
+  "goal": "We find: the greatest of 0.719, 0.791, 0.917 and 0.197.",
+  "steps": [
+   "Line up the decimal points.",
+   "Tenths: 7, 7, 9 and 1.",
+   "9 tenths is the most.",
+   "So circle c) 0.917."
+  ],
+  "why": "The ones are the same, so the tenths decide: 9 tenths is the most.",
+  "say": [
+   "Look at the tenths.",
+   "9 tenths is the most.",
+   "0.917 is the greatest."
+  ],
+  "answer": "c) 0.917 is the greatest.",
+  "note": "The card's number list runs together in the lesson text; read with the key and guide."
+ },
+ "youdo-7": {
+  "goal": "We find: which is greater, 0.565 or 0.556, and why.",
+  "steps": [
+   "Line up the decimal points.",
+   "Tenths: 5 and 5. The same.",
+   "Hundredths: 6 and 5. 6 hundredths is more than 5 hundredths.",
+   "So 0.565 is greater: 6 hundredths are more than 5 hundredths."
+  ],
+  "why": "The tenths are the same, so the hundredths decide.",
+  "say": [
+   "The tenths are the same.",
+   "6 hundredths is more.",
+   "0.565 is greater."
+  ],
+  "answer": "0.565 is greater. The tenths are the same, and 6 hundredths are more than 5 hundredths.",
+  "note": "The card's number list runs together in the lesson text; read with the key and guide."
+ },
+ "pre-0": {
+  "goal": "We find: < or > for 26 and 41.",
+  "steps": [
+   "Compare the tens first: 2 and 4.",
+   "2 tens is less than 4 tens.",
+   "So 26 < 41."
+  ],
+  "why": "The tens decide: 4 tens is more than 2 tens, so 41 is greater.",
+  "say": [
+   "Compare the tens first.",
+   "4 tens is more.",
+   "26 < 41."
+  ],
+  "answer": "26 < 41: 26 is less than 41."
+ },
+ "pre-2": {
+  "goal": "We find: 52, 25 and 205 in order from smallest to greatest.",
+  "steps": [
+   "52 and 25 have no hundreds, so they are the smallest.",
+   "52 and 25: tens 5 and 2.",
+   "So smallest first: 25, 52, 205."
+  ],
+  "why": "The greatest place decides first. Same digit? The next place decides.",
+  "say": [
+   "Start at the greatest place.",
+   "Same digit? Move to the next place.",
+   "Smallest first."
+  ],
+  "answer": "From smallest to greatest: 25, 52, 205."
  }
 }

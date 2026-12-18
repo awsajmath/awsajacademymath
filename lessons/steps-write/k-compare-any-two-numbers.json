@@ -74,5 +74,297 @@
    "5 tens is 50."
   ],
   "answer": "5 tens is 50."
+ },
+ "ido-0": {
+  "goal": "We find: <, > or = for 40 and 70.",
+  "steps": [
+   "Count the tens: 4 tens and 7 tens.",
+   "4 tens is less than 7 tens.",
+   "So 40 < 70."
+  ],
+  "why": "The tens decide: 7 tens is more than 4 tens, so 70 is greater.",
+  "say": [
+   "Compare the tens first.",
+   "7 tens is more.",
+   "40 < 70."
+  ],
+  "answer": "40 < 70: 40 is less than 70."
+ },
+ "ido-1": {
+  "goal": "We find: <, > or = for 55 and 44.",
+  "steps": [
+   "Count the bundles of 10. They are the tens.",
+   "Count the tens: 5 tens and 4 tens.",
+   "5 tens is more than 4 tens.",
+   "So 55 > 44."
+  ],
+  "why": "The tens decide: 5 tens is more than 4 tens, so 55 is greater.",
+  "say": [
+   "Compare the tens first.",
+   "5 tens is more.",
+   "55 > 44."
+  ],
+  "answer": "55 > 44: 55 is greater than 44."
+ },
+ "ido-2": {
+  "goal": "We find: <, > or = for each pair.",
+  "steps": [
+   "Compare the tens first.",
+   "79 and 80: 7 tens is less than 8 tens.",
+   "100 is 10 tens. 93 is 9 tens.",
+   "10 tens is more than 9 tens.",
+   "So 79 < 80 and 100 > 93."
+  ],
+  "why": "In each pair, the first place that is different decides.",
+  "say": [
+   "Compare the tens first.",
+   "The first different place decides.",
+   "Then write the sign."
+  ],
+  "answer": "79 < 80 and 100 > 93."
+ },
+ "wedo-0": {
+  "goal": "We find: <, > or = for 19 and 41.",
+  "steps": [
+   "Count the tens: 1 ten and 4 tens.",
+   "1 ten is less than 4 tens.",
+   "So 19 < 41."
+  ],
+  "why": "The tens decide: 4 tens is more than 1 ten, so 41 is greater.",
+  "say": [
+   "Compare the tens first.",
+   "4 tens is more.",
+   "19 < 41."
+  ],
+  "answer": "19 < 41: 19 is less than 41."
+ },
+ "wedo-1": {
+  "goal": "We find: <, > or = for each pair.",
+  "steps": [
+   "Compare the tens first. Same tens? Compare the ones.",
+   "75 and 86: 7 tens is less than 8 tens.",
+   "75 and 68: 7 tens is more than 6 tens.",
+   "So 75 < 86 and 75 > 68."
+  ],
+  "why": "In each pair, the first place that is different decides.",
+  "say": [
+   "Compare the tens first.",
+   "The first different place decides.",
+   "Then write the sign."
+  ],
+  "answer": "75 < 86 and 75 > 68."
+ },
+ "wedo-2": {
+  "goal": "We decide: is Tamim right that 19 > 41?",
+  "steps": [
+   "Tamim compared the ones. Compare the tens first.",
+   "Count the tens: 1 ten and 4 tens.",
+   "1 ten is less than 4 tens.",
+   "So circle False. 19 < 41."
+  ],
+  "why": "The tens decide, not the ones: 4 tens is more than 1 ten.",
+  "say": [
+   "Compare the tens first.",
+   "1 ten is less than 4 tens.",
+   "It is False."
+  ],
+  "answer": "False. 1 ten is less than 4 tens, so 19 < 41."
+ },
+ "wedo-3": {
+  "goal": "We find: the true sentence about 51 and 24.",
+  "steps": [
+   "Count the tens: 5 tens and 2 tens.",
+   "5 tens is more than 2 tens.",
+   "a) 51 < 24: No.",
+   "b) 51 > 24: Yes.",
+   "c) 51 = 24: No.",
+   "So circle b) 51 > 24."
+  ],
+  "why": "51 has more tens than 24, so 51 is greater.",
+  "say": [
+   "Compare the tens first.",
+   "5 tens is more.",
+   "51 > 24."
+  ],
+  "answer": "b) is true: 51 > 24.",
+  "note": "The card's number list runs together in the lesson text; read with the key and guide."
+ },
+ "youdo-0": {
+  "goal": "We find: <, > or = for 30 and 60.",
+  "steps": [
+   "Count the tens: 3 tens and 6 tens.",
+   "3 tens is less than 6 tens.",
+   "So 30 < 60."
+  ],
+  "why": "The tens decide: 6 tens is more than 3 tens, so 60 is greater.",
+  "say": [
+   "Compare the tens first.",
+   "6 tens is more.",
+   "30 < 60."
+  ],
+  "answer": "30 < 60: 30 is less than 60."
+ },
+ "youdo-1": {
+  "goal": "We find: <, > or = for 37 and 52.",
+  "steps": [
+   "Count the bundles of 10. They are the tens.",
+   "Count the tens: 3 tens and 5 tens.",
+   "3 tens is less than 5 tens.",
+   "So 37 < 52."
+  ],
+  "why": "The tens decide: 5 tens is more than 3 tens, so 52 is greater.",
+  "say": [
+   "Compare the tens first.",
+   "5 tens is more.",
+   "37 < 52."
+  ],
+  "answer": "37 < 52: 37 is less than 52."
+ },
+ "youdo-2": {
+  "goal": "We find: the greater number, 26 or 62.",
+  "steps": [
+   "Count the tens: 2 tens and 6 tens.",
+   "6 tens is more than 2 tens.",
+   "So circle 62."
+  ],
+  "why": "62 has 6 tens. 26 has only 2 tens.",
+  "say": [
+   "Compare the tens first.",
+   "6 tens is more.",
+   "62 is greater."
+  ],
+  "answer": "62 is the greater number.",
+  "note": "The card's number list runs together in the lesson text; read with the key and guide."
+ },
+ "youdo-3": {
+  "goal": "We find: <, > or = for each pair.",
+  "steps": [
+   "Compare the tens first. Same tens? Compare the ones.",
+   "48 and 84: 4 tens is less than 8 tens.",
+   "90 and 89: 9 tens is more than 8 tens.",
+   "So 48 < 84 and 90 > 89."
+  ],
+  "why": "In each pair, the first place that is different decides.",
+  "say": [
+   "Compare the tens first.",
+   "The first different place decides.",
+   "Then write the sign."
+  ],
+  "answer": "48 < 84 and 90 > 89."
+ },
+ "youdo-4": {
+  "goal": "We find: <, > or = for each pair.",
+  "steps": [
+   "Compare the tens first.",
+   "100 is 10 tens. 99 is 9 tens.",
+   "10 tens is more than 9 tens.",
+   "43 and 34: 4 tens is more than 3 tens.",
+   "So 100 > 99 and 43 > 34."
+  ],
+  "why": "In each pair, the first place that is different decides.",
+  "say": [
+   "Compare the tens first.",
+   "The first different place decides.",
+   "Then write the sign."
+  ],
+  "answer": "100 > 99 and 43 > 34."
+ },
+ "exit-0": {
+  "goal": "We find: <, > or = for each pair.",
+  "steps": [
+   "Compare the tens.",
+   "9 tens and 2 tens: 9 tens is more.",
+   "70 and 80: 7 tens is less than 8 tens.",
+   "So 9 tens > 2 tens and 70 < 80."
+  ],
+  "why": "In each pair, more tens is greater.",
+  "say": [
+   "Compare the tens.",
+   "More tens is greater.",
+   "Then write the sign."
+  ],
+  "answer": "9 tens > 2 tens and 70 < 80.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "youdo-5": {
+  "goal": "We find: all the numbers greater than 45.",
+  "steps": [
+   "45 has 4 tens and 5 ones.",
+   "54: 5 tens. More tens. Yes.",
+   "39: 3 tens. Fewer tens. No.",
+   "47: 4 tens and 7 ones. 7 ones is more than 5. Yes.",
+   "40: 4 tens and 0 ones. No.",
+   "So circle 54 and 47."
+  ],
+  "why": "54 has more tens than 45. 47 has the same tens and more ones.",
+  "say": [
+   "Compare the tens first.",
+   "Same tens? Check the ones.",
+   "Circle 54 and 47."
+  ],
+  "answer": "54 and 47 are greater than 45.",
+  "note": "The card's number list runs together in the lesson text; read with the key and guide."
+ },
+ "youdo-6": {
+  "goal": "We find: a number greater than 50 made with the cards 2 and 6.",
+  "steps": [
+   "With 2 and 6 we can make 26 or 62.",
+   "26 has 2 tens. 2 tens is less than 5 tens.",
+   "62 has 6 tens. 6 tens is more than 5 tens.",
+   "So the number is 62."
+  ],
+  "why": "62 has 6 tens, and 6 tens is more than 5 tens.",
+  "say": [
+   "Make 26 and 62.",
+   "6 tens is more than 5 tens.",
+   "62 is greater than 50."
+  ],
+  "answer": "62 is greater than 50."
+ },
+ "youdo-7": {
+  "goal": "We find: a number greater than 48 and less than 61.",
+  "steps": [
+   "Find 48 and 61 on a hundred square.",
+   "The numbers after 48 and before 61 fit.",
+   "So any number from 49 to 60 works, for example 55."
+  ],
+  "why": "55 is after 48 and before 61, so 48 < 55 < 61.",
+  "say": [
+   "Start after 48.",
+   "Stop before 61.",
+   "Pick a number between."
+  ],
+  "answer": "Any number from 49 to 60 works, for example 48 < 55 < 61."
+ },
+ "exit-1": {
+  "goal": "We find: <, > or = for 61 and 59.",
+  "steps": [
+   "Count the tens: 6 tens and 5 tens.",
+   "6 tens is more than 5 tens.",
+   "So 61 > 59."
+  ],
+  "why": "The tens decide: 6 tens is more than 5 tens, so 61 is greater.",
+  "say": [
+   "Compare the tens first.",
+   "6 tens is more.",
+   "61 > 59."
+  ],
+  "answer": "61 > 59: 61 is greater than 59."
+ },
+ "pre-0": {
+  "goal": "We find: the greater number, 34 or 36.",
+  "steps": [
+   "Count the tens: 3 tens and 3 tens. The same.",
+   "Ones: 4 and 6. 4 ones is less than 6 ones.",
+   "So circle 36."
+  ],
+  "why": "The ones decide: 6 ones is more than 4 ones, so 36 is greater.",
+  "say": [
+   "Compare the tens first.",
+   "The first different place decides.",
+   "36 is the greater."
+  ],
+  "answer": "36 is the greater number.",
+  "note": "The card's number list runs together in the lesson text; read with the key and guide."
  }
 }

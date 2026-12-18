@@ -1,0 +1,18 @@
+{
+ "warm-2": {
+  "goal": "We find: the greatest of 0.6, 0.06 and 0.66.",
+  "steps": [
+   "Line up the decimal points.",
+   "Tenths: 6, 0 and 6.",
+   "0.6 and 0.66: hundredths 0 and 6.",
+   "So circle 0.66."
+  ],
+  "why": "The greatest place decides first. Same digit? The next place decides.",
+  "say": [
+   "Start at the greatest place.",
+   "The first different place decides.",
+   "0.66 is the greatest."
+  ],
+  "answer": "0.66 is the greatest number."
+ }
+}

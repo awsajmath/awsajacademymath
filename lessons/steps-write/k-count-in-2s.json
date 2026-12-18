@@ -304,5 +304,21 @@
    "There are 10 counters."
   ],
   "answer": "There are 10 counters. The frame is full."
+ },
+ "warm-2": {
+  "goal": "We find: the smaller number, 31 or 13.",
+  "steps": [
+   "Count the tens: 3 tens and 1 ten.",
+   "3 tens is more than 1 ten.",
+   "So circle 13."
+  ],
+  "why": "The tens decide: 3 tens is more than 1 ten, so 31 is greater.",
+  "say": [
+   "Compare the tens first.",
+   "The first different place decides.",
+   "13 is the smaller."
+  ],
+  "answer": "13 is the smaller number.",
+  "note": "The card's number list runs together in the lesson text; read with the key and guide."
  }
 }
