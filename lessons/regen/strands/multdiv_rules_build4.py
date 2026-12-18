@@ -68,7 +68,10 @@ DBL_PAT = (r"^(?:Count \d+ and \d+\. Complete: double \d+ is ___\.|Count the spo
            r"|(?:Find|Circle) the number (?:that was )?doubled to make \d+\.) \|$|^Write the same number in both boxes\. \| \+ = \d+$"
            r"|^Draw counters to show half of \d+\. \| (?:Half of|Halve) \d+ =$|^(?:\d+ is even\. Write it as a doubles fact\.|Complete the doubles facts\.|Share \d+ counters into 2 equal groups\. Draw them\. Write the doubles fact\.) \| (?:\d+ = \+ ?){1,3}$"
            r"|^Find the missing numbers\. \| (?:(?:Double|Half of|Halve) (?:\d+ = |= \d+ ?)){2,3}$")
+UN_W = r"(?:ones?|tens?|hundreds?|thousands?)"
 LINES_RULES = [
+ {"type": "multdiv_units", "grades": "G2 G3 G4 G5", "note": "round 4b: ones, tens, hundreds, thousands (1 hundred = tens; How many hundreds are in 300?)",
+  "pattern": r"^\| (?:Complete\. )?(?:\d+ " + UN_W + r" = " + UN_W + r"|How many (?:ones|tens|hundreds) (?:are in [\d,]+|make \d+ (?:ten|hundred|thousand)s?)\? (?:ones|tens|hundreds))$"},
  {"type": "multdiv_dbl", "grades": "PK K G1 G2", "note": "round 4b: doubles in words and boxes (double 3 is, the number doubled to make 8, doubles facts)", "pattern": DBL_PAT},
  {"type": "multdiv_tfrows", "grades": "G2 G3 G4 G5", "note": "round 4b: True or False for each number sentence (rows), or one sentence",
   "pattern": r"^(?=.*[×÷])(?:" + TF_LEADS + r" \| (?:" + LN_SENT + r" True False ?){1,4}|Is " + LN_SENT + r"\? Circle True or False\. \| True False|True or false\? " + LN_SENT + r" \| True False)$"},

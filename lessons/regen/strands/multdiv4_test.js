@@ -258,3 +258,17 @@ module.exports.solve.multdiv_dbl = function (p, H) {
 };
 module.exports.params.multdiv_dbl = [{}, { form: 'back', lead: 'Find the number that was doubled to make {m}.' }, { form: 'backc' }, { form: 'same', grades: ['K', 'G1'] }, { form: 'half', hv: 1 },
   { form: 'dfact', k: 3 }, { form: 'miss', seq: 'Db,Hv,Db' }, { form: 'miss', seq: 'Db,Hb' }, { form: 'is', lead: 'Count {n} and {n}. Complete: double {n} is ___.' }];
+
+// ---- round 4b: multdiv_units
+{
+  const U = { one: 0, ones: 0, ten: 1, tens: 1, hundred: 2, hundreds: 2, thousand: 3, thousands: 3 };
+  module.exports.solve.multdiv_units = function (p, H) {
+    const f = String(p.frame); let m, a, k;
+    if ((m = /^([\d,]+) (\w+) = \[\] (\w+)$/.exec(f))) { k = N(m[1]); const u = U[m[2]], v = U[m[3]]; a = u > v ? k * 10 ** (u - v) : k / 10 ** (v - u); k = u > v ? k : a; }
+    else if ((m = /^How many (\w+) are in ([\d,]+)\? \[\] \w+$/.exec(f))) { const n = N(m[2]); a = n / 10 ** U[m[1]]; k = a; }
+    else if ((m = /^How many (\w+) make (\d+) (\w+)\? \[\] \w+$/.exec(f))) { k = +m[2]; a = k * 10 ** (U[m[3]] - U[m[1]]); }
+    H.ok(a != null && Number.isInteger(a), 'multdiv_units: a frame the solver knows');
+    return { answer: [H.fmt(a)], score: [k === 1 ? 0 : k <= 9 ? 1 : 2] };
+  };
+  module.exports.params.multdiv_units = [{}, { form: 'rev', u1: 2, u2: 1 }, { form: 'in', u1: 2, u2: 2 }, { form: 'in', u1: 1, u2: 1 }, { form: 'make', u1: 3, u2: 2 }, { form: 'eq', u1: 1, u2: 0, pre: 1 }];
+}

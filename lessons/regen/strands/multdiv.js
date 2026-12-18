@@ -2694,6 +2694,37 @@
       return out;
     }
   };
+  // ------------------------------------------------------------------------ multdiv_units (round 4b)
+  // Place-value units: 1 hundred = [] tens, 10 tens = [] hundred, How many hundreds are in 300?, How many hundreds make
+  // 1 thousand?  params.form eq | rev | in | make, params.u1 (the bigger unit) and params.u2 (the smaller): 0 ones, 1 tens,
+  // 2 hundreds, 3 thousands; params.pre 1: "Complete." first. Tiers c by the count: 1, 2 to 9, 10 to 99.
+  var UN_W = [['one', 'ones'], ['ten', 'tens'], ['hundred', 'hundreds'], ['thousand', 'thousands']];
+  function unw4(k, u) { return k + ' ' + UN_W[u][k === 1 ? 0 : 1]; }
+  D.multdiv_units = {
+    label: 'Ones, tens, hundreds, thousands', grades: ['G2', 'G3', 'G4', 'G5'],
+    tiers: function () { return [{ c: 0, lo: 1, hi: 1, simple: 1 }, { c: 1, lo: 2, hi: 9, simple: 1 }, { c: 2, lo: 11, hi: 99, simple: 1 }]; },
+    defaultTier: function () { return 0; },
+    pick: function (r, t, P) {
+      var k = ri(r, t.lo, t.hi); if (k % 10 === 0) k++;
+      return { k: k };
+    },
+    build: function (v, P) {
+      var form = P.form || 'eq', u1 = P.u1 != null ? +P.u1 : 2, u2 = P.u2 != null ? +P.u2 : u1 - 1, f = Math.pow(10, u1 - u2), k = v.k, frame, prompt, ans, work;
+      if (form === 'rev') { frame = unw4(k * f, u2) + ' = [] ' + UN_W[u1][k === 1 ? 0 : 1]; ans = k; work = fmt(k * f) + ' ÷ ' + fmt(f) + ' = ' + k; }
+      else if (form === 'in') { frame = 'How many ' + UN_W[u2][1] + ' are in ' + fmt(k * Math.pow(10, u1)) + '? [] ' + UN_W[u2][1]; ans = k * f; work = fmt(k * Math.pow(10, u1)) + ' ÷ ' + fmt(Math.pow(10, u2)) + ' = ' + fmt(k * f); }
+      else if (form === 'make') { frame = 'How many ' + UN_W[u2][1] + ' make ' + unw4(k, u1) + '? [] ' + UN_W[u2][1]; ans = k * f; work = unw4(k, u1) + ' = ' + fmt(k * f) + ' ' + UN_W[u2][1]; }
+      else { frame = unw4(k, u1) + ' = [] ' + UN_W[u2][1]; ans = k * f; work = k + ' × ' + fmt(f) + ' = ' + fmt(k * f); }
+      prompt = form === 'in' || form === 'make' ? 'Write the number.' : 'Complete.';
+      return {
+        prompt: prompt, frame: frame, picture: '', ans: [fmt(ans)],
+        steps: [f === 1 ? { text: 'Look at the ' + UN_W[u2][0] + 's digit and the zeros.', change: fmt(k * Math.pow(10, u1)) + ' = ' + unw4(k, u2), say: 'Read the number in ' + UN_W[u2][1] + '.' }
+          : { text: '1 ' + UN_W[u1][0] + ' is ' + fmt(f) + ' ' + UN_W[u2][1] + '.', change: '1 ' + UN_W[u1][0] + ' = ' + fmt(f) + ' ' + UN_W[u2][1], say: 'Ten of one unit make one of the next.' },
+          { text: form === 'rev' ? 'Divide by ' + fmt(f) + '.' : 'Multiply by ' + fmt(f) + '.', change: work, say: work + '.' }],
+        mistake: form === 'rev' ? fmt(k * f * f) + ': multiplied instead of dividing.' : fmt(k) + ': wrote the same number, but each ' + UN_W[u1][0] + ' is ' + fmt(f) + ' ' + UN_W[u2][1] + '.',
+        meta: { k: k }
+      };
+    }
+  };
   // ======================================================================== ROUND 4 END
 
   Object.keys(D).forEach(function (k) { Regen.register(k, D[k]); });

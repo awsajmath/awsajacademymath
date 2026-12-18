@@ -944,3 +944,32 @@ def _dbl(text):
 
 
 ROUND3["multdiv_dbl"] = _dbl
+
+
+_UN5 = {"one": 0, "ones": 0, "ten": 1, "tens": 1, "hundred": 2, "hundreds": 2, "thousand": 3, "thousands": 3}
+
+
+def _units(text):
+    head, frame = [x.strip() for x in (text.split("|", 1) + [""])[:2]]
+    band = lambda k: 0 if k == 1 else 1 if k <= 9 else 2
+    pre = 1 if frame.startswith("Complete. ") else 0
+    f = frame[10:] if pre else frame
+    m = re.match(r"^(\d+) (ones?|tens?|hundreds?|thousands?) = (ones?|tens?|hundreds?|thousands?)$", f)
+    if m:
+        k, a, b = int(m.group(1)), _UN5[m.group(2)], _UN5[m.group(3)]
+        if a > b:
+            return {"form": "eq", "u1": a, "u2": b, "pre": pre, "c": band(k)}
+        if b > a and k % 10 ** (b - a) == 0:
+            return {"form": "rev", "u1": b, "u2": a, "pre": pre, "c": band(k // 10 ** (b - a))}
+        return {}
+    m = re.match(r"^How many (ones|tens|hundreds) (?:are in ([\d,]+)|make (\d+) (ten|hundred|thousand)s?)\? (?:ones|tens|hundreds)$", f)
+    if m:
+        b = _UN5[m.group(1)]
+        if m.group(2):
+            n = int(m.group(2).replace(",", ""))
+            return {"form": "in", "u1": b, "u2": b, "c": band(n // 10 ** b)} if n % 10 ** b == 0 else {}
+        return {"form": "make", "u1": _UN5[m.group(4)], "u2": b, "c": band(int(m.group(3)))}
+    return {}
+
+
+ROUND3["multdiv_units"] = _units
