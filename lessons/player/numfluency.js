@@ -192,11 +192,19 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:non
 .nf .rec{border:2px solid #c9d6ea;border-radius:14px;background:#f3f6fb;padding:12px;text-align:left;display:flex;flex-direction:column;gap:4px;min-height:96px}
 .nf .rec b{font:700 20px Lexend}.nf .rec small{font:400 14px Lexend;color:var(--mute)}
 .nf .rec.on{border-color:var(--acc);background:var(--soft)}
+.nf .ptiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.nf .ptile{border:2px solid #c9d6ea;border-radius:14px;background:#f3f6fb;padding:10px 12px;text-align:left;display:flex;gap:12px;align-items:center;min-height:80px;cursor:pointer}
+.nf .ptile b{font:700 18px Lexend;display:block}.nf .ptile small{font:400 14px/1.3 Lexend;color:var(--mute);display:block}
+.nf .ptile.on{border-color:var(--acc);background:var(--soft);box-shadow:0 0 0 2px var(--acc) inset}
+.nf .ptile.off{opacity:.55;cursor:default;background:#F4F2EE}
+.nf .sk{flex:none;width:46px;height:60px;overflow:hidden;background:#fff;border:1.5px solid #9DB4D6;border-radius:4px;padding:4px;display:flex;flex-wrap:wrap;gap:3px;align-content:flex-start}
+.nf .sk i{width:15px;height:6px;background:#c9d6ea;border-radius:2px}.nf .sk i.v{width:7px;height:11px}.nf .sk i.p{width:15px;height:15px;background:#F3C1C1;border-radius:3px}
+.nf .sk b{width:100%;height:4px;background:#1F4E8C;border-radius:2px}
 @media (max-width:1100px){.nf .side{width:330px}.nf .t{min-width:0;padding:0 12px}.nf .t small{display:none}}
 `;
 
   /* ---------------------------------------------------------------- settings (no student data, settings only) */
-  const DEF = { sec: 7, count: 10, answer: 'paper', sound: 'loud', beeps3: true, beepEach: true, rw: true, end: 'boxes', who: 'class', seats: 10, rec: '10x4' };
+  const DEF = { sec: 7, count: 10, answer: 'paper', sound: 'loud', beeps3: true, beepEach: true, rw: true, end: 'boxes', who: 'class', seats: 10, rec: '10x4', ptype: 'across', pcount: 'fit', ptimer: 0, pkey: true, psets: 1 };
   let SET = Object.assign({}, DEF);
   try { Object.assign(SET, JSON.parse(localStorage.getItem('awsajNF:set') || '{}')); } catch (e) { }
   const save = () => { try { localStorage.setItem('awsajNF:set', JSON.stringify(SET)); } catch (e) { } };
@@ -303,6 +311,9 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:non
     sr.innerHTML = '<style>' + CSS_IN + '</style><div class="nf" role="dialog" aria-label="Number Fluency" style="display:none"></div>';
     root = sr.querySelector('.nf');
     root.addEventListener('click', onClick);
+    // the set code box: typing stays in the box (the lesson player must not take the keys); 4 digits = that set
+    root.addEventListener('keydown', e => { if (e.target.classList && e.target.classList.contains('pcode')) { e.stopPropagation(); if (e.key === 'Enter') e.target.blur(); } });
+    root.addEventListener('change', e => { const t = e.target; if (t.classList && t.classList.contains('pcode') && /^\d{4}$/.test(t.value.trim())) { pcode = +t.value.trim(); render(); } });
     return root;
   }
   function headerBottom() { const h = $('aphdr') || $('navbar'); return h ? Math.round(h.getBoundingClientRect().bottom) : 64; }
@@ -327,7 +338,7 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:non
   function nav() {
     const T = (k, ic, b, s) => `<button class="t${tab === k ? ' on' : ''}" data-tab="${k}"><b>${I(ic)}${b}</b><small>${s}</small></button>`;
     const nsk = INDEX ? Object.values(INDEX.grades).reduce((s, g) => s + g.skills.length, 0) : '';
-    return `<div class="fnav"><div class="strip"><div class="tagv">${I('zap')}</div>${T('mix', 'star', 'This lesson’s mix', 'Recommended')}${T('pick', 'list', 'Pick skills', nsk ? nsk + ' skills, 7 grades' : 'Ladders, strands, grades')}${T('print', 'printer', 'Print', 'Recording paper')}</div>
+    return `<div class="fnav"><div class="strip"><div class="tagv">${I('zap')}</div>${T('mix', 'star', 'This lesson’s mix', 'Recommended')}${T('pick', 'list', 'Pick skills', nsk ? nsk + ' skills, 7 grades' : 'Ladders, strands, grades')}${T('print', 'printer', 'Print', 'Sheets and recording paper')}</div>
       <span class="sp"></span><button class="b" data-act="close">${I('x')} Close</button></div>`;
   }
   function render() {
@@ -362,7 +373,8 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:non
       <button class="big w" data-act="play" data-who="one">${I('user')}<span><b>One student</b><small>${n} problems · says the answer · you tap Right or Wrong</small></span></button>
       <button class="big w" data-tab="set">${I('timer')}<span><b>Settings</b><small>Time, problems, how students answer, sounds</small></span></button></div>
       <div class="printbox"><div class="gh">${I('printer')} Print</div>
-      <button class="big w" style="margin-top:0" data-tab="print">${I('file')}<span><b>Recording paper</b><small>Students write their answers, then tick or cross. Works with any skill.</small></span></button>
+      <button class="big w" style="margin-top:0" data-tab="print" data-psub="sheets">${I('file')}<span><b>Practice sheets</b><small>${esc(title())} · 6 kinds of page, with answer keys</small></span></button>
+      <button class="big w" data-tab="print" data-psub="rec">${I('file')}<span><b>Recording paper</b><small>Students write their answers, then tick or cross. Works with any skill.</small></span></button>
       ${GID && cache[GID].v ? `<button class="big w" data-act="flupage">${I('file')}<span><b>Fluency page and answer card</b><small>${GNAME(GID)} · Level ${lessonLevel} · 40 facts on paper</small></span></button>` : ''}</div>
       <div class="card" style="display:flex;gap:12px;align-items:center">${TILE(44)}<div class="sub" style="color:#1C2733"><b>Nothing about students is saved.</b> Scores stay on the recording paper. Only your settings are kept on this device.</div></div></div>`;
   }
@@ -432,13 +444,53 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:non
 
   /* --- Print: recording paper */
   const RECS = [['10x4', 10, 4], ['10x5', 10, 5], ['15x3', 15, 3], ['20x2', 20, 2], ['30x1', 30, 1]];
+  let psub = 'sheets', pcode = 1000 + Math.floor(Math.random() * 9000);
+  const psubTabs = () => `<div class="tabs" style="margin-bottom:12px"><button class="tb${psub === 'sheets' ? ' on' : ''}" data-psub="sheets">Practice sheets <small>problems on paper</small></button><button class="tb${psub === 'rec' ? ' on' : ''}" data-psub="rec">Recording paper <small>for the board rounds</small></button></div>`;
   function printView() {
+    if (psub === 'sheets') return sheetsView();
     const cards = RECS.map(([k, n, r]) => `<button class="rec${SET.rec === k ? ' on' : ''}" data-set="rec" data-v="${k}"><b>${n} answers a round</b><small>${r} ${r > 1 ? 'rounds' : 'round'} on one sheet</small>${recMini(n, r)}</button>`).join('');
-    return `<div class="body"><div class="card" style="flex:1;overflow:auto"><div style="display:flex;align-items:center;gap:12px">${I('printer')}<span class="h1">Recording paper</span></div>
+    return `<div class="body"><div class="card" style="flex:1;overflow:auto">${psubTabs()}<div style="display:flex;align-items:center;gap:12px">${I('printer')}<span class="h1">Recording paper</span></div>
       <div class="sub" style="margin-top:6px">For the whole class round. Each number has an answer box and a circle to tick or cross. Every round has its own Date, Skill and Score. The sheet works with any skill, so print a stack once.</div>
       <div class="recs">${cards}</div>
       <div style="display:flex;gap:10px;margin-top:16px"><button class="go" style="width:auto;flex:1" data-act="printrec"><span>${I('printer')} Print the recording paper</span><small>${(RECS.find(x => x[0] === SET.rec) || RECS[0]).slice(1).join(' answers × ')} rounds · A4 · opens a new tab</small></button></div>
       </div>${side()}</div>`;
+  }
+  /* --- Print: practice sheets (nfprint.js, loaded the first time) */
+  const PNAME = p => { if (p.k === 'L') return 'Level ' + p.id; const D = cache[p.g] && cache[p.g].v, sk = D && skillOf(D, p.id); return sk ? sk.name : String(p.id); };
+  const PLEVEL = p => p.k === 'L' ? p.id : 0;   // a skill spans levels: its pill names it, no level pill
+  const printPicks = () => picks.map(p => ({ name: PNAME(p), level: PLEVEL(p), facts: pool(p) })).filter(p => p.facts.length);
+  const pOpt = () => ({ count: SET.pcount, timer: +SET.ptimer || 0, key: !!SET.pkey, sets: +SET.psets || 1, code: pcode, fonts: new URL(DIR + 'fonts/', location.href).href });
+  const PSKETCH = {   // a tiny drawing of each page
+    across: '<i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>', stacked: '<i class="v"></i><i class="v"></i><i class="v"></i><i class="v"></i><i class="v"></i><i class="v"></i><i class="v"></i><i class="v"></i>',
+    runs: '<i class="v"></i><i class="v"></i><i class="v"></i><i class="v"></i><b></b><i class="v"></i><i class="v"></i><i class="v"></i><i class="v"></i>',
+    sections: '<b></b><i></i><i></i><i></i><i></i><b></b><i></i><i></i><i></i><i></i>', div3: '<b></b><i></i><i></i><i></i><i></i><b></b><i class="v"></i><i class="v"></i><i class="v"></i><i class="v"></i>',
+    pics: '<b></b><i class="p"></i><i class="p"></i><i class="p"></i><i class="p"></i>' };
+  function sheetsView() {
+    SET.psets2 = SET.psets > 1;
+    const NP = window.AwsajNFPrint;
+    if (!NP) { const sc = document.createElement('script'); sc.src = DIR + 'nfprint.js'; sc.onload = render; if (!document.querySelector('script[src$="nfprint.js"]')) document.body.appendChild(sc); return `<div class="body"><div class="card" style="flex:1">${psubTabs()}<div class="sub">Loading…</div></div>${side()}</div>`; }
+    const need = picks.filter(p => !(cache[p.g] && cache[p.g].v));
+    if (need.length) { Promise.all(need.map(p => loadV(p.g))).then(render); return `<div class="body"><div class="card" style="flex:1">${psubTabs()}<div class="sub">Loading…</div></div>${side()}</div>`; }
+    const P = printPicks(), opt = pOpt();
+    const tiles = NP.TYPES.map(t => { const pl = NP.plan(t.id, P, opt), on = SET.ptype === t.id;
+      return `<button class="ptile${on ? ' on' : ''}${pl.ok ? '' : ' off'}" data-set="ptype" data-v="${t.id}" ${pl.ok ? '' : 'disabled'}><span class="sk ${t.id}">${PSKETCH[t.id]}</span><span style="min-width:0"><b>${t.name}</b><small>${esc(pl.ok ? t.what : pl.why)}</small></span></button>`; }).join('');
+    let pl = NP.plan(SET.ptype, P, opt);
+    if (!pl.ok) { const first = NP.TYPES.find(t => NP.plan(t.id, P, opt).ok); if (first) { SET.ptype = first.id; pl = NP.plan(first.id, P, opt); } }
+    const D = pl.ok ? NP.doc(SET.ptype, P, opt) : null;
+    const fixed = SET.ptype === 'div3' || SET.ptype === 'pics';
+    const asked = SET.pcount === 'fit' ? 0 : +SET.pcount, short = D && asked && D.n < asked;
+    const note = !D ? '' : short ? `${asked} problems do not fit on one page with these facts. This page holds ${D.n}.` : (pl.note || '');
+    return `<div class="body"><div class="card" style="flex:1.35;overflow:auto;display:flex;flex-direction:column">${psubTabs()}
+      <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">${chips()}<span class="sp"></span><button class="b sm" data-tab="pick">${I('list')} Change the skills</button></div>
+      <div class="lab">Page <small style="font-weight:400">· each sheet has its answer key · students see the level, never a grade</small></div><div class="ptiles">${tiles}</div></div>
+      <div class="card" style="flex:1;overflow:auto;display:flex;flex-direction:column;min-width:360px">
+       <div class="lab">Problems${fixed ? ' <small style="font-weight:400">· this page always has ' + (D ? D.n : '') + '</small>' : ''}</div>${fixed ? '' : seg('pcount', [[20, '20'], [30, '30'], [40, '40'], ['fit', 'Fill the page']])}
+       <div class="lab">Timer</div>${seg('ptimer', [[0, 'None'], [30, '30 s'], [60, '1 min'], [120, '2 min'], [180, '3 min'], [300, '5 min']])}
+       <div style="margin-top:6px">${sw('pkey', 'Answer key', 'The answers in red, after each sheet.')}${sw('psets2', 'Twin sets', 'Set 1 and Set 2: same skills, new numbers.')}</div>
+       <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:8px"><span class="sub" style="color:#1C2733"><b>Set code</b></span><span class="chip pcodechip" style="font:700 17px Lexend;background:#FFF4DC;border:1.5px solid #E8D2A8">NF-${pcode}</span><button class="b sm" data-act="pnew">${I('redo')} New problems</button><input class="pcode" inputmode="numeric" maxlength="4" placeholder="Type a code" aria-label="Print a set code again" style="width:118px;font:700 15px Lexend;padding:7px 8px;border:2px solid #c9d6ea;border-radius:10px"></div>
+       ${note ? `<div class="sub" style="margin-top:8px;color:#7A4A00">${esc(note)}</div>` : ''}<span class="sp"></span>
+       <button class="go" style="margin-top:12px" data-act="printsheet" ${D ? '' : 'disabled'}><span>${I('printer')} Print the practice sheet</span><small>${D ? D.n + ' problems · ' + D.pages + ' A4 ' + (D.pages > 1 ? 'pages' : 'page') + ' · same code, same problems' : 'Pick a skill first'}</small></button>
+      </div></div>`;
   }
   function recMini(n, r) {
     let h = '<span style="display:block;margin-top:6px;background:#fff;border:1px solid #c9d6ea;padding:4px;width:110px">';
@@ -611,10 +663,13 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
   function onClick(e) {
     const b = e.target.closest('button'); if (!b || !root.contains(b)) return;
     const d = b.dataset;
+    if (d.psub) psub = d.psub;
     if (d.tab) { tab = d.tab; if (tab === 'pick' && !INDEX) loadIndex().then(render); return render(); }
     if (d.ptab) { ptab = d.ptab; return render(); }
     if (d.set) { SET[d.set] = /^\d+$/.test(d.v) ? +d.v : d.v; save(); return render(); }
+    if (d.tg === 'psets2') { SET.psets = SET.psets > 1 ? 1 : 2; save(); return render(); }
     if (d.tg) { SET[d.tg] = !SET[d.tg]; save(); return render(); }
+    if (d.psub) { psub = d.psub; if (d.tab) tab = d.tab; return render(); }
     const a = d.act;
     if (a === 'close') return close();
     if (a === 'lvl') { const D = cache[GID].v, cur = picks.length === 1 && picks[0].k === 'L' && picks[0].g === GID ? picks[0].id : lessonLevel; picks = [{ g: GID, k: 'L', id: Math.max(1, Math.min(D.levels.length, cur + +d.d)) }]; return render(); }
@@ -629,6 +684,8 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
     if (a === 'unpick') { picks.splice(+d.i, 1); return render(); }
     if (a === 'play') { SET.who = d.who; save(); return startPlay(d.who); }
     if (a === 'printrec') return printRec();
+    if (a === 'printsheet') { const NP = window.AwsajNFPrint; if (NP) NP.open(SET.ptype, printPicks(), pOpt()); return; }
+    if (a === 'pnew') { pcode = 1000 + Math.floor(Math.random() * 9000); return render(); }
     if (a === 'flupage') { const go = () => window.AwsajFluencyPage.open(GID, slug, L.title || '', '../../'); if (window.AwsajFluencyPage) go(); else { const s = document.createElement('script'); s.src = DIR + 'fluencypage.js'; s.onload = go; document.body.appendChild(s); } return; }
     // in play
     if (a === 'stop') return stopToPanel();
