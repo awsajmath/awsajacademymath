@@ -177,8 +177,8 @@
    "say": "Divide 43 by 4 to find the wholes.",
    "ask": "How many wholes are in 43/4?",
    "look_for": {
-    "right": "43 ÷ 4 = 10 r 3, so 43/4 = 10 3/4. Dexter moved the digits across. 4 3/4 is only 19/4.",
-    "mistake": "Agrees with Dexter: splits the digits 4 and 3 instead of dividing 43 by 4."
+    "right": "43 ÷ 4 = 10 r 3, so 43/4 = 10 3/4. Dhiyab moved the digits across. 4 3/4 is only 19/4.",
+    "mistake": "Agrees with Dhiyab: splits the digits 4 and 3 instead of dividing 43 by 4."
    }
   },
   {
@@ -186,7 +186,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 1 3/4 · 2: 12/5 = 2 2/5 · 3: Shade 8 thirds: 2 full bars and 2 thirds. 8/3 = 2 2/3 · 4: 10 ÷ 3 = 3 r 1, so 10/3 = 3 1/3 · 5: 27 ÷ 4 = 6 r 3, so 27/4 = 6 3/4 · 6: 43 ÷ 4 = 10 r 3, so 43/4 = 10 3/4 . Dexter moved the digits across. 4 3/4 is only 19/4 .",
+    "right": "1: 1 3/4 · 2: 12/5 = 2 2/5 · 3: Shade 8 thirds: 2 full bars and 2 thirds. 8/3 = 2 2/3 · 4: 10 ÷ 3 = 3 r 1, so 10/3 = 3 1/3 · 5: 27 ÷ 4 = 6 r 3, so 27/4 = 6 3/4 · 6: 43 ÷ 4 = 10 r 3, so 43/4 = 10 3/4 . Dhiyab moved the digits across. 4 3/4 is only 19/4 .",
     "mistake": "Writes 7/4 = 1 3/7: changes the denominator."
    }
   },

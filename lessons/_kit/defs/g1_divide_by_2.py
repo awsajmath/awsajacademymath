@@ -72,7 +72,7 @@ L = dict(
              a="True. False (14 ÷ 2 = 7). True."),
         dict(stars=3, prompt="Tiny says: “I know 9 × 2 = 18. So 18 ÷ 2 = 9.” Is Tiny right? Explain why.",
              work=fr(pick("Yes", "No")) + lines(2), a="Yes. 9 groups of 2 make 18, so 18 in groups of 2 is 9 groups."),
-        dict(stars=3, work=True, multistep=True, prompt="Jo has 10 grapes. Mo has 6 grapes. They put all the grapes in pairs. How many pairs?",
+        dict(stars=3, work=True, multistep=True, prompt="Joud has 10 grapes. Mo has 6 grapes. They put all the grapes in pairs. How many pairs?",
              a="10 + 6 = 16. 16 ÷ 2 = 8 pairs."),
     ],
     exit=[

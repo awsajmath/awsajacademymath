@@ -23,7 +23,7 @@
   "653d95da85": "3,086.157 is between / 3,086 and 3,087. / I check the *tenths*: 1. | 1 tenth is before halfway. / It rounds to [3,086].",
   "b67015778b": "12.75 is between 12 and 13. / I check the *tenths*: 7. | 7 tenths is after halfway. / It rounds to QR [13].",
   "e6e0693b2f": "5.5 is *halfway*: / it rounds up to 6. / 6.5 rounds up to 7. | The least is [5.5]. / The greatest is [6.4].",
-  "6da1887ce0": "9.5 is *exactly halfway*. / Halfway rounds up. | 9.5 rounds to [10]. / Rosie is [not right].",
+  "a7c3d0b30b": "9.5 is *exactly halfway*. / Halfway rounds up. | 9.5 rounds to [10]. / Reem is [not right].",
   "cd5c6667a3": "I check the *tenths*. / 4 tenths: before halfway. / 8 tenths: after halfway. | 6.4 rounds to [6]. / 6.85 rounds to [7].",
   "8fe07c0084": "5.38 is between 5 and 6. / *Halfway* is 5.5. | 5.38 rounds to [5]. / It is less than [5.5]."
  }

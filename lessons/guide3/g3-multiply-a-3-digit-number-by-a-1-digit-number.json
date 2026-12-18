@@ -22,6 +22,6 @@
   {"n": 20, "say": "Multiply every place by 4.", "ask": "What is 100 × 4?", "look_for": {"right": "488", "mistake": "Writes 128: multiplies only the ones."}},
   {"n": 21, "say": "6 × 5 = 30, so write 0 and exchange 3 tens.", "ask": "How many tens in all?", "look_for": {"right": "530", "mistake": "Writes 500: loses the 3 exchanged tens."}},
   {"n": 22, "say": "Tiny says 301 × 3 = 933.", "ask": "What is 0 tens × 3?", "look_for": {"right": "No: 0 tens × 3 = 0 tens, so 903.", "mistake": "Says yes: thinks 0 × 3 = 3."}},
-  {"n": 23, "say": "Ron says 245 × 5 is greater than 1,000, and Teddy says it ends in 5.", "ask": "Who is correct?", "look_for": {"right": "Both: 245 × 5 = 1,225.", "mistake": "Circles only one name: does not check both."}},
+  {"n": 23, "say": "Rashid says 245 × 5 is greater than 1,000, and Talal says it ends in 5.", "ask": "Who is correct?", "look_for": {"right": "Both: 245 × 5 = 1,225.", "mistake": "Circles only one name: does not check both."}},
   {"n": 24, "say": "7 grades each have 112 students.", "ask": "What is 112 × 7?", "look_for": {"right": "784 students", "mistake": "Writes 119: adds 112 + 7."}}
  ]}

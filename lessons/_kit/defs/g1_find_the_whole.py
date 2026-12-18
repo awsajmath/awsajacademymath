@@ -39,7 +39,7 @@ L = dict(
         dict(multistep=False, prompt="The whole is 8. It has 4 equal parts. Find 1 part.", svg=svg.stack(svg.dots(8, per_row=8, r=11, gap=30), cbar(4, whole=8), gap=14),
              work=fr("1/4 of 8 = {S}"), a="Each part is 2. 1/4 of 8 = 2.",
              notes="Point to the whole: 8. Count the boxes: 4 equal parts. Each box has 2. So 1/4 of 8 is 2."),
-        dict(prompt="Ron eats 1/3 of the candies. He eats 4. Find how many candies there were.", svg=cbar(3, fill=[4, None, None], whole="?"),
+        dict(prompt="Rashid eats 1/3 of the candies. He eats 4. Find how many candies there were.", svg=cbar(3, fill=[4, None, None], whole="?"),
              work=fr("1/3 of {S} = 4"), a="12 candies. 1/3 of 12 = 4.",
              notes="We know a PART: 4. 1/3 means 3 equal parts. Copy 4 into each box: 4, 8, 12. The whole is 12."),
         dict(prompt="Find the whole.", svg=cbar(4, num=[5, None, None, None], whole="?"),
@@ -64,13 +64,13 @@ L = dict(
         dict(stars=2, prompt="Find the whole.", svg=cbar(2, num=[5, None], whole="?"), work=fr("1/2 of {S} = 5"), a="10"),
         dict(stars=2, prompt="Find the whole.", svg=cbar(3, num=[6, None, None], whole="?"), work=fr("1/3 of {S} = 6"), a="18"),
         dict(stars=2, prompt="Find the whole.", svg=cbar(4, num=[3, None, None, None], whole="?"), work=fr("1/4 of {S} = 3"), a="12"),
-        dict(stars=3, prompt="Max has a ribbon. 1/3 of the ribbon is 3 cm. Find the length of the ribbon.", svg=cbar(3, num=["3 cm", None, None], whole="?", bw=96),
+        dict(stars=3, prompt="Majid has a ribbon. 1/3 of the ribbon is 3 cm. Find the length of the ribbon.", svg=cbar(3, num=["3 cm", None, None], whole="?", bw=96),
              work=fr("The ribbon is {S} cm."), a="9 cm"),
         dict(stars=3, multistep=True, prompt="1. Find each whole. 2. Circle the greater whole.", work=frs("1/2 of {S} = 7", "1/4 of {S} = 3"), a="14 and 12. 14 is greater (1/2 of 14 = 7)."),
     ],
     exit=[
         dict(wide=True, prompt="Find the whole.", svg=cbar(3, num=[5, None, None], whole="?"), work=fr("1/3 of {S} = 5"), a="15"),
-        dict(wide=True, prompt="Kay runs 10 m. That is 1/2 of the race. Find the length of the race.", svg=cbar(2, num=["10 m", None], whole="?", bw=96),
+        dict(wide=True, prompt="Khawla runs 10 m. That is 1/2 of the race. Find the length of the race.", svg=cbar(2, num=["10 m", None], whole="?", bw=96),
              work=fr("The race is {S} m."), a="20 m"),
     ],
 )
@@ -283,7 +283,7 @@ _sb(L, {
     ],
     "ido": [
         [{"k": "barmodel", "mode": "equal", "groups": 4, "each": 2, "total": "?", "answer": 8}, {"k": "barbuilder", "story": "The whole is 8. It has 4 equal parts. Find 1 part.", "target": {"mode": "equal", "groups": 4, "each": 2, "total": "?", "answer": 8}}, {"k": "fractionbar", "den": 4, "shaded": 1}],
-        [{"k": "barmodel", "mode": "equal", "groups": 3, "each": 4, "total": "?", "answer": 12}, {"k": "barbuilder", "story": "Ron eats 1/3 of the candies. He eats 4. Find how many candies there were.", "target": {"mode": "equal", "groups": 3, "each": 4, "total": "?", "answer": 12}}, {"k": "equalgroups", "groups": 3, "each": 4, "total": 12}],
+        [{"k": "barmodel", "mode": "equal", "groups": 3, "each": 4, "total": "?", "answer": 12}, {"k": "barbuilder", "story": "Rashid eats 1/3 of the candies. He eats 4. Find how many candies there were.", "target": {"mode": "equal", "groups": 3, "each": 4, "total": "?", "answer": 12}}, {"k": "equalgroups", "groups": 3, "each": 4, "total": 12}],
         [{"k": "barmodel", "mode": "equal", "groups": 4, "each": 5, "total": "?", "answer": 20}, {"k": "equalgroups", "groups": 4, "each": 5, "total": 20}, {"k": "sharemat", "total": "?", "groups": 4, "mode": "share"}],
     ],
     "wedo": [
@@ -299,12 +299,12 @@ _sb(L, {
         [{"k": "barmodel", "mode": "equal", "groups": 2, "each": 5, "total": "?", "answer": 10}, {"k": "equalgroups", "groups": 2, "each": 5, "total": 10}, {"k": "sharemat", "total": "?", "groups": 2, "mode": "share"}],
         [{"k": "barmodel", "mode": "equal", "groups": 3, "each": 6, "total": "?", "answer": 18}, {"k": "equalgroups", "groups": 3, "each": 6, "total": 18}, {"k": "sharemat", "total": "?", "groups": 3, "mode": "share"}],
         [{"k": "barmodel", "mode": "equal", "groups": 4, "each": 3, "total": "?", "answer": 12}, {"k": "equalgroups", "groups": 4, "each": 3, "total": 12}, {"k": "sharemat", "total": "?", "groups": 4, "mode": "share"}],
-        [{"k": "barmodel", "mode": "equal", "groups": 3, "each": 3, "total": "?", "answer": 9}, {"k": "barbuilder", "story": "Max has a ribbon. 1/3 of the ribbon is 3 cm. Find the length of the ribbon.", "target": {"mode": "equal", "groups": 3, "each": 3, "total": "?", "answer": 9}}, {"k": "equalgroups", "groups": 3, "each": 3, "total": "?"}],
+        [{"k": "barmodel", "mode": "equal", "groups": 3, "each": 3, "total": "?", "answer": 9}, {"k": "barbuilder", "story": "Majid has a ribbon. 1/3 of the ribbon is 3 cm. Find the length of the ribbon.", "target": {"mode": "equal", "groups": 3, "each": 3, "total": "?", "answer": 9}}, {"k": "equalgroups", "groups": 3, "each": 3, "total": "?"}],
         [{"k": "barmodel", "mode": "equal", "groups": 2, "each": 7, "total": "?", "answer": 14}, {"k": "barbuilder", "story": "1. Find each whole. 2. Circle the greater whole.", "target": {"mode": "equal", "groups": 2, "each": 7, "total": "?", "answer": 14}}, {"k": "equalgroups", "groups": 2, "each": 7, "total": "?"}],
     ],
     "exit": [
         [{"k": "barmodel", "mode": "equal", "groups": 3, "each": 5, "total": "?", "answer": 15}, {"k": "equalgroups", "groups": 3, "each": 5, "total": 15}, {"k": "sharemat", "total": "?", "groups": 3, "mode": "share"}],
-        [{"k": "barmodel", "mode": "equal", "groups": 2, "each": 10, "total": "?", "answer": 20}, {"k": "barbuilder", "story": "Kay runs 10 m. That is 1/2 of the race. Find the length of the race.", "target": {"mode": "equal", "groups": 2, "each": 10, "total": "?", "answer": 20}}, {"k": "equalgroups", "groups": 2, "each": 10, "total": "?"}],
+        [{"k": "barmodel", "mode": "equal", "groups": 2, "each": 10, "total": "?", "answer": 20}, {"k": "barbuilder", "story": "Khawla runs 10 m. That is 1/2 of the race. Find the length of the race.", "target": {"mode": "equal", "groups": 2, "each": 10, "total": "?", "answer": 20}}, {"k": "equalgroups", "groups": 2, "each": 10, "total": "?"}],
     ],
 })
 _sst(L, {

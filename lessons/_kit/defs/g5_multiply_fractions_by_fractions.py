@@ -1,5 +1,5 @@
 """G5 · Multiply fractions by fractions. WRM Y6 Autumn Block 4 (Fractions B) Step 2.
-Sources: the step's teaching slides, worksheet (Dexter's grid for 1/2 × 1/3, shade grids for fraction × fraction,
+Sources: the step's teaching slides, worksheet (Dhiyab's grid for 1/2 × 1/3, shade grids for fraction × fraction,
 divide a square to show 2/3 × 3/4 = 6/12, Tiny's claim, multiply unit and non-unit fractions, missing numbers, areas
 of rectangles with fractional sides), TA pre-teach, true or false and its Guide D teaching guide (Curriculum Hub).
 Core idea (Guide D): a fraction of a fraction: split a whole square into columns for one fraction and rows for the

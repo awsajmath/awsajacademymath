@@ -18,7 +18,7 @@
   "b0a0639275": "Smaller: 1 row of 5 first. Then 2 rows: 5, 10.",
   "404f577669": "Smaller: 2 jumps first, 5, 10. Then 4 jumps.",
   "c7abfe8d7b": "Fewer: do 10 = 5 × ? and 5 × 0 only. Ask, how many 5s make 10?",
-  "b1a41c675f": "Give the first step: 4 × 5 = 20 is written. Student does 50 − 20.",
+  "d4ce5a8a80": "Give the first step: 4 × 5 = 20 is written. Student does 50 − 20.",
   "cbb67abb3b": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "42641d7a3d": "Say it first: 5, 10, 15 together. Then say the next two.",
   "1a6c7bf214": "Choice of 2: show only b) and c). Ask, how big is each jump?",

@@ -102,8 +102,8 @@
   },
   {
    "n": 12,
-   "say": "Alex runs 3.3 km each day for 3 days.",
-   "ask": "How far does Alex run in all?",
+   "say": "Ahmed runs 3.3 km each day for 3 days.",
+   "ask": "How far does Ahmed run in all?",
    "look_for": {
     "right": "9.9 km",
     "mistake": "Writes 99 km: forgets the decimal point."

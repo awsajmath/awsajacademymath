@@ -372,6 +372,100 @@ const raw = {
     }
     check(Number.isInteger(ans) && ans > 0, 'multdiv_machine: a whole-number answer');
     return { answer: [fmt(ans)], score: [out === '?' ? 0 : 1, rules.length] };
+  }  ,
+  multdiv_combos(p) {
+    const c4 = (x) => (x <= 3 ? 0 : x <= 5 ? 1 : x <= 8 ? 2 : 3);
+    const back = /^There are (\d+) ([a-z ]+)\. There are (\d+) ([a-z ]+)\. How many ([a-z ]+)\?$/.exec(p.prompt);
+    if (back) {
+      const P = +back[1], a = +back[3];
+      check(p.frame === a + ' × [] = ' + P && P % a === 0, 'multdiv_combos: the missing number of choices');
+      return { answer: [String(P / a)], score: [c4(Math.max(a, P / a))] };
+    }
+    const q = /^(?:A (menu|cafe) has )?(.*)\. How many ([a-z ]+)\?$/.exec(p.prompt);
+    check(!!q, 'multdiv_combos: the prompt reads as expected');
+    const f = [...q[2].matchAll(/(\d+) [a-z]/g)].map((m) => +m[1]), prod = f.reduce((a, b) => a * b, 1);
+    check(f.length === 2 || f.length === 3, 'multdiv_combos: 2 or 3 kinds of things');
+    const fr = p.frame.replace(/ [a-z ]+$/, '');
+    if (fr.startsWith('[]')) {
+      check(fr === f.map(() => '[]').join(' × ') + ' = []', 'multdiv_combos: the student writes the multiplication');
+      return { answer: f.map(String).concat([fmt(prod)]), score: [c4(Math.max(...f))] };
+    }
+    check(fr === f.join(' × ') + ' = []', 'multdiv_combos: the frame multiplies the choices');
+    return { answer: [fmt(prod)], score: [c4(Math.max(...f))] };
+  },
+  multdiv_timesword(p) {
+    const cB = (b) => (b <= 25 ? 0 : b <= 90 ? 1 : b <= 225 ? 2 : 3), L = p.frame.split('\n'), ns = (p.prompt.match(/\d[\d,]*/g) || []).map(num);
+    let m;
+    if ((m = /^([\d,]+) = n × ([\d,]+)$/.exec(L[0]))) {
+      const B = num(m[1]), A = num(m[2]);
+      check(L[1] === 'n = []' && /How many times as/.test(p.prompt) && ns.length === 2 && ns.includes(A) && ns.includes(B) && B % A === 0, 'multdiv_timesword: times: b = n × a');
+      return { answer: [String(B / A)], score: [cB(B)] };
+    }
+    if ((m = /^([\d,]+) = (\d+) × ([a-z])$/.exec(L[0]))) {
+      const B = num(m[1]), M = +m[2];
+      check(new RegExp('^' + m[3] + ' = ' + m[1] + ' ÷ ' + m[2] + ' = (QR \\[\\]|\\[\\]( [a-z]+)?)$').test(L[1]) && new RegExp('\\b' + M + ' times as').test(p.prompt) && ns[0] === B && B % M === 0, 'multdiv_timesword: smaller: b ÷ t');
+      return { answer: [fmt(B / M)], score: [cB(B)] };
+    }
+    if ((m = /^More: (?:QR )?([\d,]+) − (?:QR )?([\d,]+) = (?:QR )?\[\]$/.exec(L[0]))) {
+      const B = num(m[1]), A = num(m[2]);
+      check(L[1] === 'Times: ' + m[1] + ' ÷ ' + m[2] + ' = []' && ns[0] === B && ns[1] === A && B % A === 0, 'multdiv_timesword: more and times');
+      return { answer: [fmt(B - A), String(B / A)], score: [cB(B)] };
+    }
+    m = /^([a-z]) = \[\] × \[\]$/.exec(L[0]);
+    const t = /\b(\d+) times as (?:many|much|long|tall)\b/.exec(p.prompt);
+    check(m && t && ns.length === 2 && /\[\]/.test(L[1]), 'multdiv_timesword: bigger: t × a');
+    if (!t) return { answer: [], score: [0] };
+    const M = +t[1], A = ns[0] === M ? ns[1] : ns[0];
+    return { answer: [String(M), fmt(A), fmt(M * A)], score: [cB(M * A)] };
+  },
+  multdiv_twostep(p) {
+    const L = p.frame.split('\n'), x = /^(\d+) × (\d+) = \[\]$/.exec(L[0]), y = /^\[\] − (\d+) = \[\]( [a-z]+)?$/.exec(L[1]);
+    const ns = (p.story.match(/\d+/g) || []).map(Number);
+    check(x && y && ns.length === 3 && ns[0] === +x[1] && ns[1] === +x[2] && ns[2] === +y[1], 'multdiv_twostep: the story numbers in the frame, in order');
+    check(/gives away|uses|gives \d+ [a-z]+ to/.test(p.story) && /now\?$|left\?$/.test(p.prompt), 'multdiv_twostep: some go, how many now');
+    const P = +x[1] * +x[2], k = +x[2];
+    check(P - +y[1] > 0, 'multdiv_twostep: some are left');
+    return { answer: [fmt(P), fmt(P), fmt(P - +y[1])], score: [[2, 5, 10].includes(k) ? 0 : k <= 9 ? 1 : k <= 12 ? 2 : k <= 30 ? 3 : 4] };
+  },
+  multdiv_pkshare(p) {
+    const q = /^Share (\d+) ([a-z]+) between (\d+) teddies\. Find (how many each|the left over)\.$/.exec(p.prompt);
+    check(!!q, 'multdiv_pkshare: the prompt reads as expected');
+    const tot = +q[1], g = +q[3], left = q[4] !== 'how many each';
+    check(counters(p.picture, RED) === tot && count(p.picture, /data-teddy="1"/g) === g, 'multdiv_pkshare: the picture shows the things and the teddies');
+    check(p.frame === (left ? '[] left over' : '[] each') && (left ? tot % g > 0 : tot % g === 0), 'multdiv_pkshare: fair share, or some left over');
+    return { answer: [String(left ? tot % g : tot / g)], score: [tot <= 5 ? 0 : tot <= 7 ? 1 : tot <= 10 ? 2 : 3] };
+  },
+  multdiv_x5(p) {
+    const q = /^(?:Find|Work out) ([\d,]+) × 5\. Multiply by 10, then halve\.$/.exec(p.prompt), L = p.frame.split('\n');
+    check(q && L[0] === q[1] + ' × 10 = []' && (L[1] === '[] ÷ 2 = []' || L[1] === 'Half of [] = []'), 'multdiv_x5: times 10, then half');
+    const a = num(q[1]);
+    return { answer: [fmt(a * 10), fmt(a * 10), fmt(a * 10 / 2)], score: [a <= 9 ? 0 : a <= 30 ? 1 : a <= 99 ? 2 : a <= 999 ? 3 : 4] };
+  },
+  multdiv_onezero(p) {
+    const cZ = (x) => (x <= 5 ? 0 : x <= 10 ? 1 : x <= 20 ? 2 : x <= 99 ? 3 : 4);
+    const v = /^There are (\d+) [a-z]+\. There (are 0|is 1) [a-z]+ (?:in|on) each [a-z]+\. Write a multiplication\.$/.exec(p.prompt);
+    if (v) {
+      const n = +v[1], k = v[2] === 'is 1' ? 1 : 0;
+      check(p.frame === '[] × [] = []', 'multdiv_onezero: the student writes the multiplication');
+      return { answer: [String(n), String(k), String(n * k)], score: [cZ(n)] };
+    }
+    let big = 0;
+    const ans = p.frame.split('\n').map((x) => {
+      const q = /^(\d+|\[\]) (×|÷) (\d+|\[\]) = (\d+|\[\])$/.exec(x);
+      check(!!q && (x.match(/\[\]/g) || []).length === 1, 'multdiv_onezero: one blank in each line');
+      const [a, op, b, c] = [q[1], q[2], q[3], q[4]];
+      [a, b, c].forEach((s) => { if (s !== '[]') big = Math.max(big, +s); });
+      check([a, b].includes('1') || [a, b].includes('0') || c === '0' || c === '1' || (op === '÷' && a === b), 'multdiv_onezero: each line uses 1 or 0');
+      let r;
+      if (c === '[]') r = op === '×' ? +a * +b : +a / +b;
+      else if (a === '[]') r = op === '×' ? +c / +b : +c * +b;
+      else r = op === '×' ? (+c === 0 ? 0 : +c / +a) : +a / +c;
+      check(Number.isInteger(r), 'multdiv_onezero: a whole-number answer');
+      big = Math.max(big, r);
+      return String(r);
+    });
+    check(p.prompt === 'Complete.' || /^Find the missing numbers?\.$/.test(p.prompt), 'multdiv_onezero: the prompt');
+    return { answer: ans, score: [cZ(big)] };
   }
 };
 
@@ -395,7 +489,11 @@ const PARAMS = {
   multdiv_family: [{}], multdiv_divfacts: [{}], multdiv_twofacts: [{}], multdiv_fourfacts: [{}],
   multdiv_doublefact: [{}, { h: 2 }, { h: 3 }, { h: 4 }, { h: 2, lead: 'Double, then double again: {a} × 4.' }, { h: 3, lead: 'Find {a} × {h}. Double it to find {a} × {h2}.' }, { h: 3, lead: 'Find {a} × {h2}. Use a {h}s fact.' }], multdiv_split: [{}, { factor: 7, parts: [5, 2] }, { factor: 11, parts: [10, 1] }, { factor: 12, parts: [10, 2] }, { factor: 9, parts: [6, 3] }, { factor: 6, parts: [5, 1] }],
   multdiv_adjust: [{}, { m: 9 }, { m: 11 }, { m: 99 }, { m: 101 }, { m: 999 }], multdiv_related: [{ op: '×' }, { op: '÷' }, { op: '×', tens: 1, side: 'b' }, { op: '×', side: 'b' }, { op: '×', tens: 1 }, { op: '÷', tens: 1 }], multdiv_timesas: [{}],
-  multdiv_nextfact: [{ dir: '+' }, { dir: '−' }], multdiv_divfactors: [{}]
+  multdiv_nextfact: [{ dir: '+' }, { dir: '−' }], multdiv_divfactors: [{}],
+  multdiv_combos: [{}, { unit: 1 }, { blank: 1 }, { blank: 1, style: 'menu' }, { kind: 'three' }, { kind: 'three', style: 'cafe' }, { kind: 'back' }],
+  multdiv_timesword: ['bigger', 'times', 'smaller', 'moretimes'].flatMap((kind) => ['count', 'money', 'length', 'height', 'weight'].map((ctx) => ({ kind, ctx }))),
+  multdiv_twostep: [{}, { unit: 1 }], multdiv_pkshare: [{}, { kind: 'left' }], multdiv_x5: [{}, { half: 'sign', verb: 'Find' }],
+  multdiv_onezero: [{}, { forms: ['a×1', 'a×0'] }, { forms: ['a×1', '1×a', '0×a'] }, { forms: ['a÷1', 'a÷a'] }, { forms: ['1×?', 'a×?0'] }, { forms: ['?÷1', 'a÷?1'] }, { kind: 'vase' }, { kind: 'vase', k: 1 }]
 };
 // practice pages to check (also run by the shared runner)
 const pages = [
@@ -403,12 +501,22 @@ const pages = [
   [[{ type: 'multdiv_groups', params: { grade: 'G2' } }, { type: 'multdiv_array', params: { grade: 'G2' } }, { type: 'multdiv_share', params: { grade: 'G2' } }], { count: 9, layout: 'sections' }],
   [[{ type: 'multdiv_column', params: { grade: 'G4' } }, { type: 'multdiv_divide', params: { grade: 'G4' } }, { type: 'multdiv_remainder', params: { grade: 'G4' } }], { count: 12, layout: 'mixed' }],
   [[{ type: 'multdiv_double', params: { grade: 'G1', op: 'half' } }], { count: 4, level: 'easier' }],
-  [[{ type: 'multdiv_orderops', params: { grade: 'G5' } }, { type: 'multdiv_machine', params: { grade: 'G5' } }], { count: 10, level: 'harder' }]
+  [[{ type: 'multdiv_orderops', params: { grade: 'G5' } }, { type: 'multdiv_machine', params: { grade: 'G5' } }], { count: 10, level: 'harder' }],
+  // round 3 (Dec 18): a page of 8 at the lesson's own lowest levels (the fewest different problems)
+  [[{ type: 'multdiv_combos', params: { grade: 'G3', kind: 'three', style: 'cafe', tier: 0 } }], { count: 8, level: 'same' }],
+  [[{ type: 'multdiv_combos', params: { grade: 'G3', kind: 'back', tier: 0 } }], { count: 8, level: 'same' }],
+  [[{ type: 'multdiv_timesword', params: { grade: 'G4', kind: 'moretimes', ctx: 'money', tier: 0 } }], { count: 8, level: 'same' }],
+  [[{ type: 'multdiv_timesword', params: { grade: 'G4', kind: 'times', ctx: 'height', tier: 1 } }], { count: 8, level: 'mixed' }],
+  [[{ type: 'multdiv_onezero', params: { grade: 'G3', forms: ['a÷1', 'a÷a'], tier: 0 } }], { count: 8, level: 'same' }],
+  [[{ type: 'multdiv_onezero', params: { grade: 'G3', kind: 'vase', tier: 0 } }], { count: 8, level: 'same' }],
+  [[{ type: 'multdiv_twostep', params: { grade: 'G3', tier: 0, unit: 1 } }], { count: 8, level: 'mixed' }],
+  [[{ type: 'multdiv_pkshare', params: { grade: 'PK', kind: 'left', tier: 0 } }], { count: 8, level: 'same' }],
+  [[{ type: 'multdiv_pkshare', params: { grade: 'PK', tier: 1 } }], { count: 8, level: 'same' }]
 ];
 const BOX_CM = { PK: 2.0, K: 2.0, G1: 1.5, G2: 1.5, G3: 1.2, G4: 1.2, G5: 1.2 };
 const BANNED = /\btest\b|\bTA\b|—|colour|favourite|centre|metre|litre|grey|behaviour|neighbour/i;
 const NAMES = /^(Omar|Noor|Mariam|Ali|Fatima|Hamad|Aisha|Yousef|Sara|Khalid|Maha|Saad) /;
-const PICTURE = { multdiv_groups: 'always', multdiv_array: 'always', multdiv_share: 'always', multdiv_column: 'always', multdiv_area: 'always', multdiv_divide: 'always', multdiv_machine: 'always', multdiv_tens: 'never', multdiv_story: 'never', multdiv_missing: 'never', multdiv_compare: 'never', multdiv_factors: 'never', multdiv_orderops: 'never', multdiv_primefactors: 'never', multdiv_twofacts: 'always', multdiv_fourfacts: 'always', multdiv_divfacts: 'never', multdiv_doublefact: 'never', multdiv_adjust: 'never', multdiv_split: 'never', multdiv_related: 'never', multdiv_timesas: 'never', multdiv_nextfact: 'never', multdiv_divfactors: 'never' };
+const PICTURE = { multdiv_groups: 'always', multdiv_array: 'always', multdiv_share: 'always', multdiv_column: 'always', multdiv_area: 'always', multdiv_divide: 'always', multdiv_machine: 'always', multdiv_tens: 'never', multdiv_story: 'never', multdiv_missing: 'never', multdiv_compare: 'never', multdiv_factors: 'never', multdiv_orderops: 'never', multdiv_primefactors: 'never', multdiv_twofacts: 'always', multdiv_fourfacts: 'always', multdiv_divfacts: 'never', multdiv_doublefact: 'never', multdiv_adjust: 'never', multdiv_split: 'never', multdiv_related: 'never', multdiv_timesas: 'never', multdiv_nextfact: 'never', multdiv_divfactors: 'never', multdiv_combos: 'never', multdiv_timesword: 'never', multdiv_onezero: 'never', multdiv_twostep: 'never', multdiv_pkshare: 'always', multdiv_x5: 'never' };
 
 function lt(a, b) { for (let i = 0; i < Math.max(a.length, b.length); i++) { if ((a[i] || 0) < (b[i] || 0)) return true; if ((a[i] || 0) > (b[i] || 0)) return false; } return false; }
 

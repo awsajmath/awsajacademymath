@@ -339,6 +339,21 @@ function checkProblem(p, what) {
     ok(!/<svg/.test(p.prompt + p.frame), what + ': text has no markup');
     return s;
   }
+  if (p.line) {
+    // a writing line (regen.js lineAnswer, as strands_test.js): no boxes; the key lists every right way, the solver reads each back
+    ok(s.answer.length === 1 && s.answer[0] === p.answer, what + ': answer is correct');
+    ok(p.boxes.length === 0 && p.line.accept[0] === p.answer && new Set(p.line.accept).size === p.line.accept.length && p.key.answer === p.line.accept.join(' or '), what + ': a line answer has no boxes; the key lists every right way once');
+    ok(typeof s.value === 'function' && p.line.accept.every((a) => s.value(a)), what + ': every way the key lists is right');
+    ok(p.boxSize === BOX_CM[p.grade], what + ': box size for the grade');
+    ok(!p.line.accept.some((a) => R.studentText(p).replace(/\s+/g, ' ').toLowerCase().indexOf(a.toLowerCase()) >= 0), what + ': answer not on the student page');
+    ok(p.steps.length >= 2 && p.steps.length <= 6, what + ': 2 to 6 steps');
+    ok(p.steps.every((st) => st.text && st.text.split(' ').length <= 12 && st.say), what + ': each step is short, with teacher words');
+    ok(p.steps[p.steps.length - 1].change.indexOf(p.answer) >= 0, what + ': the last step gives the answer');
+    const visible = [p.prompt, p.story, p.frame, p.key.mistake, ...p.steps.map((x) => x.text + ' ' + x.say + ' ' + x.change)].join(' ');
+    ok(!BANNED.test(visible), what + ': US spelling, no em dashes, no banned words');
+    ok(!/<svg/.test(p.prompt + p.frame), what + ': text has no markup');
+    return s;
+  }
   ok(JSON.stringify(s.answer) === JSON.stringify(p.answer.split(p.answerParts.length > 1 ? (p.type === 'partition' ? ' + ' : ', ') : '\u0000')),
     what + ': answer is correct');
   // joined boxes: one space per digit, commas between spaces, decimal circles for a point

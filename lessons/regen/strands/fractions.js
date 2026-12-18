@@ -133,12 +133,64 @@
     return core;
   }
   function bandD(d) { return d <= 2 ? 0 : d <= 4 ? 1 : d <= 6 ? 2 : d <= 8 ? 3 : d <= 10 ? 4 : 5; }
-  var NAMES_DEN = { 2: 'halves', 3: 'thirds', 4: 'quarters', 5: 'fifths', 6: 'sixths', 7: 'sevenths', 8: 'eighths', 9: 'ninths', 10: 'tenths', 11: 'elevenths', 12: 'twelfths' };
+  var NAMES_DEN = { 2: 'halves', 3: 'thirds', 4: 'fourths', 5: 'fifths', 6: 'sixths', 7: 'sevenths', 8: 'eighths', 9: 'ninths', 10: 'tenths', 11: 'elevenths', 12: 'twelfths' };
   function denWord(d) { return NAMES_DEN[d] || 'parts'; }
   function properK(r, d, unit) { if (unit) return 1; for (var t = 0; t < 50; t++) { var k = ri(r, 2, d - 1); if (gcd(k, d) === 1 || t > 30) return k; } return d - 1; }
 
   var DEFS = {};
-  function reg(name, def) { DEFS[name] = def; Regen.register(name, def); }
+  function reg(name, def) {
+    // params.form 'choices' (the lesson's "Circle the answer. | a) ... b) ... c) ..."): the same problem, answered by
+    // lettered choices (regen.js choiceAnswer) instead of boxes. Only for one number, fraction or mixed number answers.
+    var b0 = def.build;
+    def.build = function (v, P) { var core = b0(v, P); return P && P.form === 'choices' ? toChoices(core, P) : core; };
+    DEFS[name] = def; Regen.register(name, def);
+  }
+  // ------------------------------------------------------------ lettered choices (params.form 'choices')
+  // a choice's value as a rational [num, den]: '6', '0.75', '1,250', '3/4', '2 3/4'
+  function ratOf(s) {
+    s = String(s).replace(/,/g, '');
+    var m = /^(\d+) (\d+)\/(\d+)$/.exec(s); if (m) return [+m[1] * +m[3] + +m[2], +m[3]];
+    m = /^(\d+)\/(\d+)$/.exec(s); if (m) return [+m[1], +m[2]];
+    m = /^(\d+)(?:\.(\d+))?$/.exec(s); if (m) return [Number(m[1] + (m[2] || '')), Math.pow(10, (m[2] || '').length)];
+    return null;
+  }
+  function sameVal(a, b) { var x = ratOf(a), y = ratOf(b); return !!x && !!y && x[0] * y[1] === y[0] * x[1]; }
+  function choiceText(ans) { return ans.length === 3 ? ans[0] + ' ' + ans[1] + '/' + ans[2] : ans.length === 2 ? ans[0] + '/' + ans[1] : String(ans[0]); }
+  function wrongOnes(ans, fmtName) {
+    // the usual mistakes for each answer form: the place value slip, one off, upside down, the whole one off
+    var c = [];
+    if (fmtName === 'fraction') {
+      var n = +ans[0], d = +ans[1];
+      c.push(d + '/' + n, (n + 1) + '/' + d, n + '/' + (d + n), (n > 1 ? n - 1 : n + 2) + '/' + d, n + '/' + (2 * d));
+    } else if (fmtName === 'mixed') {
+      var w = +ans[0], n2 = +ans[1], d2 = +ans[2];
+      c.push((w + 1) + ' ' + n2 + '/' + d2, w + ' ' + (n2 + 1 < d2 ? n2 + 1 : n2 - 1) + '/' + d2, (w > 1 ? w - 1 : w + 2) + ' ' + n2 + '/' + d2, w + ' ' + n2 + '/' + (d2 + 1));
+    } else {
+      var s = String(ans[0]).replace(/,/g, ''), dp = dpOf(s), u = units(s, dp);
+      if (dp) c.push(trim0(dstr(u, dp + 1)), trim0(dstr(u, dp - 1)), trim0(dstr(u + 1, dp)), trim0(dstr(Math.max(0, u - 1), dp)), trim0(dstr(u, dp + 2)));
+      else c.push(K.fmt(u * 10), K.fmt(u + 1), K.fmt(Math.max(0, u - 1)), K.fmt(u + 10), K.fmt(u * 100));
+    }
+    return c;
+  }
+  function toChoices(core, P) {
+    var f = core.meta && core.meta.format;
+    if (['number', 'fraction', 'mixed'].indexOf(f) < 0 || core.ans.some(function (a) { return !/^[\d,.]+$/.test(String(a)); })) throw new Error('choices: not a single number answer');
+    var right = choiceText(core.ans), cand = [], m = /^(\d+ \d+\/\d+|\d+\/\d+|[\d,]*\.?\d+) = /.exec(core.mistake || '');
+    if (m) cand.push(m[1]);
+    cand = cand.concat(wrongOnes(core.ans, f));
+    var items = [right], n = P.nch === 3 ? 3 : 4;
+    cand.forEach(function (x) { if (items.length < n && ratOf(x) && ratOf(x)[1] > 0 && items.indexOf(x) < 0 && !items.some(function (y) { return sameVal(x, y); })) items.push(x); });
+    if (items.length < n) throw new Error('choices: not enough wrong ones');
+    var r = mulberry(K.fnv(right + '|' + (core.mistake || '') + '|' + core.prompt));
+    items = shuffle(r, items);
+    var steps = core.steps.slice(), last = steps[steps.length - 1], L = 'ABCD'.charAt(items.indexOf(right));
+    steps[steps.length - 1] = Object.assign({}, last, { text: last.text.split(' ').length <= 9 ? last.text.replace(/\.$/, '') + '. Circle it.' : last.text,
+      change: String(last.change).indexOf(right) >= 0 ? last.change + ' (' + L + ')' : right + ' (' + L + ')' });
+    return Object.assign({}, core, {
+      prompt: core.prompt + ' Circle the answer.', frame: (core.frame || '').replace(/\[\]/g, '?'),
+      choices: { items: items, right: items.indexOf(right) }, meta: Object.assign({}, core.meta, { form: 'choices', answerText: null, value: right })
+    });
+  }
 
   // ================================================================ 1. equal parts
   reg('fractions_parts', {
@@ -162,6 +214,176 @@
           { text: 'Write how many equal parts.', change: String(d), say: 'There are ' + d + ' equal parts.' }],
         mistake: (d + 1) + ' = counted the lines, not the parts.'
       }, ansNum(d), { d: d, shape: v.shape });
+    }
+  });
+
+  // ================================================================ 1b. equal parts, one half / one fourth shaded? (K to G3)
+  // One shape (a bar, a square, a square cut in 4, a circle) cut into parts: equal (exactly) or not equal (clearly, or
+  // a little at the top tiers). params.ask (the lesson's question):
+  //   'equal'   Are the parts equal? (params.yn: 'unequal' equal / unequal, 'notequal' equal / not equal, 'yesno' Yes / No)
+  //   'is'      Is one half shaded? / Does this show one fourth (quarter)? (params.verb 'does'): Yes / No
+  //   'howmuch' How much is shaded? lettered choices (one half, one fourth (quarter), two fourths, three fourths, one whole)
+  //   'groups'  {name} and {name} share 8 dates. Are the groups equal? (two plates of dates)
+  // "fourths" leads, quarter in brackets (Tim, 17 Dec).
+  var FR_WORD = { half: ['one half', 1, 2], quarter: ['one fourth (quarter)', 1, 4], threeq: ['three fourths (quarters)', 3, 4] };
+  var HOW = [['one half', 1, 2], ['one fourth (quarter)', 1, 4], ['two fourths', 2, 4], ['three fourths (quarters)', 3, 4], ['one whole', 1, 1]];
+  function unequalW(r, n, lo, hi) {
+    // n part sizes (sum 1) whose smallest / biggest ratio is between lo and hi: clearly different (lo .3, hi .55) or a little (.65, .8)
+    for (var t = 0; t < 500; t++) {
+      var w = [], i; for (i = 0; i < n; i++) w.push(0.5 + r());
+      var mn = Math.min.apply(null, w), mx = Math.max.apply(null, w), q = mn / mx;
+      if (q >= lo && q <= hi) { var S = w.reduce(function (a, b) { return a + b; }, 0); return w.map(function (x) { return x / S; }); }
+    }
+    var out = []; for (var j = 0; j < n; j++) out.push(j === 0 ? 2 : 1); var T = n + 1; return out.map(function (x) { return x / T; });
+  }
+  function eqShape(shape, sizes, shaded) {
+    // sizes: part sizes (sum 1); shaded: list of part indexes. Every part is its own rect or path in <g data-part="shape0">.
+    var s = '<g data-part="shape0" data-shape="' + shape + '">', n = sizes.length, i, W, H;
+    var fill = function (i) { return shaded.indexOf(i) >= 0 ? BLUE : '#fff'; };
+    if (shape === 'pie') {
+      var cx = 124, cy = 124, R = 118, a = -Math.PI / 2;
+      for (i = 0; i < n; i++) {
+        var a1 = a + 2 * Math.PI * sizes[i], x0 = cx + R * Math.cos(a), y0 = cy + R * Math.sin(a), x1 = cx + R * Math.cos(a1), y1 = cy + R * Math.sin(a1);
+        s += '<path d="M ' + cx + ' ' + cy + ' L ' + x0.toFixed(3) + ' ' + y0.toFixed(3) + ' A ' + R + ' ' + R + ' 0 ' + (sizes[i] > 0.5 ? 1 : 0) + ' 1 ' + x1.toFixed(3) + ' ' + y1.toFixed(3) + ' Z" fill="' + fill(i) + '" stroke="' + INK + '" stroke-width="2.5"/>';
+        a = a1;
+      }
+      return svgWrap(248, 248, s + '<circle cx="' + cx + '" cy="' + cy + '" r="' + R + '" fill="none" stroke="' + INK + '" stroke-width="3"/></g>', 'a circle cut into parts');
+    }
+    if (shape === 'grid2') {
+      // a square cut in 4 by one line down and one line across: sizes are [cx share, cy share] packed as 4 areas
+      W = 260; var fx = sizes.fx, fy = sizes.fy, xs = [0, fx * W, W], ys = [0, fy * W, W], k = 0;
+      for (var row = 0; row < 2; row++) for (var col = 0; col < 2; col++) {
+        s += '<rect x="' + f2(4 + xs[col]) + '" y="' + f2(4 + ys[row]) + '" width="' + f2(xs[col + 1] - xs[col]) + '" height="' + f2(ys[row + 1] - ys[row]) + '" fill="' + fill(k) + '" stroke="' + INK + '" stroke-width="2.5"/>';
+        k++;
+      }
+      return svgWrap(268, 268, s + '</g>', 'a square cut into 4 parts');
+    }
+    W = shape === 'square' ? 260 : 460; H = shape === 'square' ? 260 : 150;
+    var x = 4;
+    for (i = 0; i < n; i++) {
+      var w = W * sizes[i];
+      s += '<rect x="' + f2(x) + '" y="4" width="' + f2(w) + '" height="' + H + '" fill="' + fill(i) + '" stroke="' + INK + '" stroke-width="2.5"/>';
+      x += w;
+    }
+    return svgWrap(W + 8, H + 8, s + '</g>', shape === 'square' ? 'a square cut into parts' : 'a bar cut into parts');
+  }
+  function grid2Sizes(eq, r, lo, hi) {
+    var o = { fx: 0.5, fy: 0.5 };
+    if (!eq) for (var t = 0; t < 200; t++) {
+      o.fx = 0.5 + (r() < 0.5 ? -1 : 1) * (0.08 + 0.2 * r()); o.fy = r() < 0.5 ? 0.5 : 0.5 + (r() < 0.5 ? -1 : 1) * (0.08 + 0.2 * r());
+      var A = [o.fx * o.fy, (1 - o.fx) * o.fy, o.fx * (1 - o.fy), (1 - o.fx) * (1 - o.fy)], q = Math.min.apply(null, A) / Math.max.apply(null, A);
+      if (q >= lo && q <= hi) break;
+    }
+    var out = [o.fx * o.fy, (1 - o.fx) * o.fy, o.fx * (1 - o.fy), (1 - o.fx) * (1 - o.fy)]; out.fx = o.fx; out.fy = o.fy; return out;
+  }
+  function eqSizes(shape, n, eq, r, lo, hi) {
+    if (shape === 'grid2') return grid2Sizes(eq, r, lo, hi);
+    if (eq) { var a = []; for (var i = 0; i < n; i++) a.push(1 / n); return a; }
+    return unequalW(r, n, lo, hi);
+  }
+  function platesPic(a, b, nameA, nameB) {
+    var s = '', per = 4, cell = 40;
+    [[a, nameA], [b, nameB]].forEach(function (g, j) {
+      var x0 = 10 + j * 250, rows = Math.max(1, Math.ceil(g[0] / per));
+      s += '<g data-part="plate' + j + '"><ellipse cx="' + (x0 + 110) + '" cy="110" rx="112" ry="92" fill="#f4f4f4" stroke="' + INK + '" stroke-width="2.5"/>';
+      for (var i = 0; i < g[0]; i++) {
+        var cx = x0 + 110 - (Math.min(per, g[0]) - 1) * cell / 2 + (i % per) * cell, cy = 110 - (rows - 1) * cell / 2 + Math.floor(i / per) * cell;
+        s += '<circle data-date="1" cx="' + f2(cx) + '" cy="' + f2(cy) + '" r="15" fill="#8b5a2b" stroke="' + INK + '" stroke-width="1.5"/>';
+      }
+      s += '</g>' + (g[1] ? txt(x0 + 110, 232, g[1], 26) : '');
+    });
+    return svgWrap(500, 244, s, 'two plates of dates');
+  }
+  reg('fractions_equal_shape', {
+    label: 'Equal parts: one half, one fourth', grades: ['K', 'G1', 'G2', 'G3'], defaults: { K: 1, G1: 2, G2: 3, G3: 3 },
+    tiers: function (P) {
+      var ask = P.ask || 'equal';
+      // every tier looks different on the card (the solver's score): the fraction asked, then a circle or not
+      if (ask === 'is') return [{ fr: 'half', shapes: ['bar', 'square'], lo: 0.3, hi: 0.55, simple: 1 }, { fr: 'half', shapes: ['pie'], lo: 0.35, hi: 0.6, simple: 1 },
+        { fr: 'quarter', shapes: ['bar', 'grid2'], lo: 0.3, hi: 0.55, simple: 1 }, { fr: 'quarter', shapes: ['pie'], lo: 0.45, hi: 0.7 },
+        { fr: 'threeq', shapes: ['grid2', 'bar'], lo: 0.45, hi: 0.7 }, { fr: 'threeq', shapes: ['pie'], lo: 0.62, hi: 0.8 }];
+      if (ask === 'howmuch') return [{ ns: [2], shapes: ['bar', 'square'], simple: 1 }, { ns: [2], shapes: ['pie'], simple: 1 },
+        { ns: [4], shapes: ['bar', 'grid2'], simple: 1 }, { ns: [4], shapes: ['pie'] }];
+      if (ask === 'groups') return [{ lo: 2, hi: 6, simple: 1 }, { lo: 8, hi: 10, simple: 1 }, { lo: 12, hi: 16 }];
+      return [{ ns: [2], shapes: ['bar', 'square'], lo: 0.3, hi: 0.5, simple: 1 }, { ns: [3, 4], shapes: ['bar', 'square'], lo: 0.3, hi: 0.55, simple: 1 },
+        { ns: [2, 3, 4], shapes: ['pie'], lo: 0.35, hi: 0.6 }, { ns: [4], shapes: ['grid2'], lo: 0.6, hi: 0.78 }, { ns: [5, 6], shapes: ['bar', 'pie'], lo: 0.65, hi: 0.8 }];
+    },
+    pick: function (r, t, P) {
+      var ask = P.ask || 'equal', eq = r() < 0.5, shape, n;
+      if (ask === 'groups') {
+        for (var g = 0; g < 200; g++) { var tot = 2 * ri(r, Math.ceil(t.lo / 2), Math.floor(t.hi / 2)), a = tot / 2, b = a; if (!eq) { var d = ri(r, 1, Math.min(3, a - 1 > 0 ? a - 1 : 1)); a += d; b -= d; } if (b >= 1 && a <= 8) return { ask: ask, eq: a === b, a: a, b: b, ctx: ri(r, 1, 1e9) }; }
+        return { ask: ask, eq: true, a: 3, b: 3, ctx: 1 };
+      }
+      if (ask === 'howmuch') {
+        n = pick(r, t.ns); shape = n === 2 ? pick(r, t.shapes.filter(function (x) { return x !== 'grid2'; })) : pick(r, t.shapes);
+        var k = ri(r, 1, n);
+        return { ask: ask, shape: shape, n: n, k: k, sizes: eqSizes(shape, n, true, r), ctx: ri(r, 1, 1e9) };
+      }
+      if (ask === 'is') {
+        var fw = FR_WORD[t.fr], den = fw[2], num = fw[1], why = eq ? '' : pick(r, ['unequal', 'unequal', 'count', 'shaded']);
+        shape = pick(r, t.shapes); n = den; var kk = num;
+        if (why === 'count') { n = den === 2 ? 3 : pick(r, [3, 5, 6].filter(function (x) { return !(x === 6 && num === 3); })); kk = num; }
+        if (why === 'shaded') { kk = num === 1 ? 2 : 2; if (den === 2) { n = 2; kk = 2; } }
+        if (shape === 'grid2' && n !== 4) shape = 'bar';
+        var sz = eqSizes(shape, n, why !== 'unequal', r, t.lo, t.hi);
+        var sh = []; for (var i = 0; i < kk; i++) sh.push(i);
+        if (why === 'unequal' && r() < 0.5) sh = sh.map(function (x) { return n - 1 - x; });
+        return { ask: ask, fr: t.fr, shape: shape, n: n, sizes: sz, shaded: sh, eq: !why, why: why, ctx: ri(r, 1, 1e9) };
+      }
+      n = pick(r, t.ns); shape = n === 4 ? pick(r, t.shapes) : pick(r, t.shapes.filter(function (x) { return x !== 'grid2'; }));
+      return { ask: 'equal', shape: shape, n: n, sizes: eqSizes(shape, n, eq, r, t.lo, t.hi), eq: eq, ctx: ri(r, 1, 1e9) };
+    },
+    build: function (v, P) {
+      var r = mulberry(v.ctx || 1), yn = P.yn || (P.grade === 'K' ? 'notequal' : 'unequal');
+      var no = yn === 'yesno' ? 'No' : yn === 'notequal' ? 'not equal' : 'unequal', yes = yn === 'yesno' ? 'Yes' : 'equal';
+      if (v.ask === 'groups') {
+        var nm = shuffle(r, K.NAMES.slice()).slice(0, 2), tot = v.a + v.b, gy = v.eq ? yes : no;
+        return {
+          prompt: 'Are the groups equal? Circle.', story: nm[0] + ' and ' + nm[1] + ' share ' + tot + ' dates.', picture: platesPic(v.a, v.b, nm[0], nm[1]),
+          steps: [{ text: 'Count the dates on each plate.', change: v.a + ' and ' + v.b, say: nm[0] + ' has ' + v.a + '. ' + nm[1] + ' has ' + v.b + '.' },
+            { text: v.eq ? 'The numbers are the same.' : 'The numbers are not the same.', change: v.a + (v.eq ? ' = ' : ' ≠ ') + v.b, say: v.eq ? 'Equal groups have the same number.' : v.a + ' and ' + v.b + ' are not the same number.' },
+            { text: 'Circle the answer.', change: 'circle ' + gy, say: 'The groups are ' + (v.eq ? 'equal' : 'not equal') + '.' }],
+          ans: [], choices: { style: 'circle', items: [yes, no], right: v.eq ? 0 : 1, why: v.eq ? ['', 'the groups have the same number.'] : ['the numbers are different.', ''] },
+          meta: { format: 'choice', ask: 'groups' }
+        };
+      }
+      if (v.ask === 'howmuch') {
+        var sh = []; for (var i = 0; i < v.k; i++) sh.push(i);
+        var val = [v.k, v.n], right = HOW.filter(function (h) { return h[1] * val[1] === val[0] * h[2] && (v.n === 2 ? h[2] !== 4 : h[2] !== 2); })[0];
+        // the other choices never have the same value (one half and two fourths are never both there)
+        var others = HOW.filter(function (h) { return h !== right && h[1] * val[1] !== val[0] * h[2]; });
+        others = shuffle(r, others).slice(0, P.nch === 3 ? 2 : 3);
+        var items = shuffle(r, [right].concat(others)), names = items.map(function (h) { return h[0]; });
+        return {
+          prompt: 'How much is shaded? Circle it.', picture: eqShape(v.shape, v.sizes, sh),
+          steps: [{ text: 'Count the equal parts.', change: v.n + ' equal parts', say: 'The whole has ' + v.n + ' equal parts.' },
+            { text: 'Count the shaded parts.', change: v.k + ' shaded', say: v.k + (v.k === 1 ? ' part is' : ' parts are') + ' shaded.' },
+            { text: 'Circle the words.', change: right[0], say: right[0] + ' is shaded.' }],
+          ans: [], choices: { items: names, right: items.indexOf(right) }, meta: { format: 'choice', ask: 'howmuch' }
+        };
+      }
+      var pic = eqShape(v.shape, v.sizes, v.shaded || []), m;
+      if (v.ask === 'is') {
+        var fw = FR_WORD[v.fr], q = P.verb === 'does' ? 'Does this show ' + fw[0] + '?' : 'Is ' + fw[0] + ' shaded?', a = v.eq ? 'Yes' : 'No';
+        var reason = v.eq ? fw[2] + ' equal parts. ' + fw[1] + ' shaded.' : v.why === 'unequal' ? 'The parts are not equal.' : v.why === 'count' ? 'There are ' + v.n + ' parts, not ' + fw[2] + '.' : v.shaded.length + ' parts are shaded, not ' + fw[1] + '.';
+        return {
+          prompt: q + ' Circle Yes or No.', picture: pic,
+          steps: [{ text: 'Are the parts equal?', change: v.why === 'unequal' ? 'not equal' : 'equal', say: v.why === 'unequal' ? 'The parts are not the same size.' : 'The parts are the same size.' },
+            { text: 'Count the parts and the shaded parts.', change: v.n + ' parts, ' + v.shaded.length + ' shaded', say: 'There are ' + v.n + ' parts. ' + v.shaded.length + ' shaded.' },
+            { text: reason.split(' ').length <= 12 ? reason : 'Decide.', change: 'circle ' + a, say: reason + ' Circle ' + a + '.' }],
+          ans: [], choices: { style: 'circle', items: ['Yes', 'No'], right: v.eq ? 0 : 1, why: v.eq ? ['', 'it has ' + fw[2] + ' equal parts and ' + fw[1] + ' shaded.'] : [reason.toLowerCase().replace(/\.$/, '') + '.', ''] },
+          meta: { format: 'choice', ask: 'is' }
+        };
+      }
+      m = v.eq ? yes : no;
+      return {
+        prompt: yn === 'unequal' ? 'Are the parts equal? Circle equal or unequal.' : yn === 'notequal' ? 'Are the parts equal? Circle equal or not equal.' : 'Are the parts equal? Circle Yes or No.', picture: pic,
+        steps: [{ text: 'Count the parts.', change: v.n + ' parts', say: 'This shape has ' + v.n + ' parts.' },
+          { text: 'Compare the sizes of the parts.', change: v.eq ? 'all the same size' : 'not the same size', say: v.eq ? 'Every part is the same size.' : 'Some parts are bigger than others.' },
+          { text: 'Circle the answer.', change: 'circle ' + m, say: 'The parts are ' + (v.eq ? 'equal' : 'not equal') + '.' }],
+        ans: [], choices: { style: 'circle', items: [yes, no], right: v.eq ? 0 : 1, why: v.eq ? ['', 'all the parts are the same size.'] : ['the parts are not the same size.', ''] },
+        meta: { format: 'choice', ask: 'equal' }
+      };
     }
   });
 
@@ -578,7 +800,7 @@
   reg('fractions_times_whole', {
     label: 'Multiply a fraction by a whole number', grades: ['G4', 'G5'], defaults: { G4: 1, G5: 3 },
     tiers: function () { return [{ kind: 'unit', big: 0, pic: 1, simple: 1 }, { kind: 'unit', big: 0, pic: 0, simple: 1 }, { kind: 'non', big: 0, pic: 0 }, { kind: 'non', big: 1, pic: 0 }, { kind: 'mixed', big: 1, pic: 0 }]; },
-    pick: function (r, t) {
+    pick: function (r, t, P) {
       for (var tries = 0; tries < 1000; tries++) {
         var d = ri(r, 3, 12), n = t.kind === 'unit' ? 1 : ri(r, 2, d - 1), k = ri(r, 2, t.big ? 9 : 6), w = t.kind === 'mixed' ? ri(r, 1, 4) : 0;
         if (gcd(n, d) !== 1) continue;
@@ -586,7 +808,8 @@
         if (N % d === 0 || gcd(N % d, d) !== 1) continue;
         if (t.big ? N <= d : N >= d) continue;
         if (t.pic && k > 4) continue;
-        return { w: w, n: n, d: d, k: k, pic: t.pic, first: r() < 0.5 };
+        var first = r() < 0.5;  // the lesson's own order when it has one (params.order: kx = 3 × 2/5, xk = 2/5 × 3)
+        return { w: w, n: n, d: d, k: k, pic: t.pic, first: P && P.order ? P.order === 'kx' : first };
       }
       throw new Error('times_whole');
     },
@@ -1477,7 +1700,7 @@
   });
 
   // ================================================================ 34. make 1 whole with fractions
-  function unitWords(k, d) { var w = denWord(d); return k === 1 ? { 2: 'half', 3: 'third', 4: 'quarter' }[d] || w.replace(/s$/, '') : w; }
+  function unitWords(k, d) { var w = denWord(d); return k === 1 ? { 2: 'half', 3: 'third', 4: 'fourth' }[d] || w.replace(/s$/, '') : w; }
   reg('fractions_make_whole', {
     label: 'Make 1 whole with fractions', grades: ['G2', 'G3', 'G4'], defaults: { G2: 1, G3: 2, G4: 3 },
     tiers: function () {
@@ -1699,6 +1922,69 @@
     });
     return svgWrap(W, y0 + gap + 62, s, 'two number lines');
   }
+  // ================================================================ complete the number line (missing labels)
+  // A number line counting in tenths (or hundredths), or in fractions (fifths, tenths ...): some labels are missing and
+  // carry a letter in a box (A, B, C, left to right). The student writes A, B, C. params.kind 'dec' or 'frac'.
+  function fillLine(n, labelOf, missing) {
+    var L = 44, W = n > 10 ? 680 : 600, u = (W - 2 * L) / n, y = 70, bw = Math.min(42, Math.floor(u - 6)), s = '<g data-part="line"><line x1="' + (L - 14) + '" y1="' + y + '" x2="' + f2(W - L + 14) + '" y2="' + y + '" stroke="' + INK + '" stroke-width="3"/>';
+    for (var i = 0; i <= n; i++) {
+      var x = L + i * u, mi = missing.indexOf(i);
+      s += '<line data-tick="1" x1="' + f2(x) + '" y1="' + (y - 13) + '" x2="' + f2(x) + '" y2="' + (y + 13) + '" stroke="' + INK + '" stroke-width="2.6"/>';
+      if (mi >= 0) s += '<g data-part="blank"><rect x="' + f2(x - bw / 2) + '" y="' + (y + 22) + '" width="' + bw + '" height="42" fill="#fff" stroke="#1F4E8C" stroke-width="2.5" stroke-dasharray="5 4"/>' + txt(x, y + 52, 'ABCD'.charAt(mi), 24, ' fill="#1F4E8C" data-letter="1"') + '</g>';
+      else s += labelOf(i, x, y);
+    }
+    return svgWrap(W, 150, s + '</g>', 'number line');
+  }
+  reg('fractions_line_fill', {
+    label: 'Complete the number line', grades: ['G3', 'G4', 'G5'], defaults: { G3: 1, G4: 2, G5: 2 },
+    tiers: function (P) {
+      if (P.kind === 'frac') return [{ ds: [4, 5], w: 1, m: 2, simple: 1 }, { ds: [6, 8, 10], w: 1, m: 3, simple: 1 }, { ds: [3, 4, 5], w: 2, m: 2 }, { ds: [6], w: 2, m: 3 }];
+      return [{ dp: 1, from: 'zero', m: 2, simple: 1 }, { dp: 1, from: 'zero', m: 3, simple: 1 }, { dp: 1, from: 'whole', m: 3 }, { dp: 1, from: 'half', m: 3 }, { dp: 2, from: 'tenth', m: 3 }];
+    },
+    pick: function (r, t, P) {
+      var n, miss = [], i, cand = [];
+      if (P.kind === 'frac') {
+        var d = pick(r, t.ds); if (P.d && t.ds.indexOf(P.d) >= 0) d = P.d;  // the lesson's own denominator when the tier has it
+        n = d * t.w;
+        for (i = 1; i < n; i++) if (i % d) cand.push(i);
+        miss = shuffle(r, cand).slice(0, Math.min(t.m, cand.length - 1)).sort(function (a, b) { return a - b; });
+        return { kind: 'frac', d: d, n: n, miss: miss };
+      }
+      var start = t.from === 'zero' ? 0 : t.from === 'whole' ? ri(r, 1, 9) * 10 : t.from === 'half' ? ri(r, 0, 8) * 10 + 5 : ri(r, 1, 89) * 10;
+      if (t.dp === 2 && start % 100 === 0) start += 10;
+      for (i = 1; i < 10; i++) cand.push(i);
+      miss = shuffle(r, cand).slice(0, t.m);
+      if (t.from === 'half' && miss.indexOf(5) < 0) miss[0] = 5;  // the whole number in the middle is one of them
+      miss.sort(function (a, b) { return a - b; });
+      return { kind: 'dec', a: start, dp: t.dp, n: 10, miss: miss };
+    },
+    build: function (v) {
+      var letters = v.miss.map(function (x, i) { return 'ABCD'.charAt(i); }), ans = [], groups = [], vals, pic, step, steps;
+      if (v.kind === 'frac') {
+        vals = v.miss.map(function (i) { return F(i, v.d); });
+        v.miss.forEach(function (i, j) { ans.push(String(i), String(v.d)); groups.push([2 * j, 2 * j + 1]); });
+        pic = fillLine(v.n, function (i, x, y) { return i % v.d === 0 ? txt(x, y + 50, String(i / v.d), 30, ' data-whole="1"') : sfrac(x, y + 40, i, v.d, 22); }, v.miss);
+        step = F(1, v.d);
+        var dw = v.d === 4 ? 'fourths (quarters)' : denWord(v.d), d1 = v.d === 4 ? 'fourth (quarter)' : denWord(v.d).replace(/s$/, '').replace(/ve$/, 'f');
+        steps = [{ text: 'Count the equal jumps from 0 to 1.', change: v.d + ' jumps', say: 'From 0 to 1 there are ' + v.d + ' equal jumps. Each jump is ' + step + '.' },
+          { text: 'Count on in ' + dw + '.', change: '+ ' + step + ' each jump', say: 'Count on one ' + d1 + ' at a time.' },
+          { text: 'Write the missing fractions.', change: letters.map(function (l, i) { return l + ' = ' + vals[i]; }).join(', '), say: letters.map(function (l, i) { return l + ' is ' + vals[i]; }).join('. ') + '.' }];
+        return { prompt: 'Complete the number line. Write ' + (letters.length === 1 ? 'A.' : letters.length === 2 ? 'A and B.' : 'A, B and C.'), frame: letters.join(', ') + ' = []', picture: pic,
+          ans: ans, join: ', ', leak: 'joined', steps: steps, mistake: F(v.miss[0], v.n + 1) + ' = counted the marks, not the jumps.',
+          meta: { format: 'fractions', groups: groups, answerText: vals.join(', '), n: vals.length, d: v.d } };
+      }
+      vals = v.miss.map(function (i) { return trim0(dstr(v.a + i, v.dp)); });
+      pic = fillLine(10, function (i, x, y) { return decTxt(x, y + 50, trim0(dstr(v.a + i, v.dp)), v.dp === 2 ? 22 : 26); }, v.miss);
+      step = trim0(dstr(1, v.dp));
+      steps = [{ text: 'Find what each jump is worth.', change: 'each jump is ' + step, say: 'The numbers go up by ' + step + ' each time.' },
+        { text: 'Count on from the number before.', change: '+ ' + step, say: 'Look at the number before each box. Add ' + step + '.' },
+        { text: 'Write the missing numbers.', change: letters.map(function (l, i) { return l + ' = ' + vals[i]; }).join(', '), say: letters.map(function (l, i) { return l + ' is ' + vals[i]; }).join('. ') + '.' }];
+      return { prompt: 'Complete the number line. Write ' + (letters.length === 1 ? 'A.' : letters.length === 2 ? 'A and B.' : 'A, B and C.'), frame: letters.join(', ') + ' = []', picture: pic,
+        ans: vals, join: ', ', leak: 'joined', steps: steps, mistake: trim0(dstr(v.a + v.miss[0] * 10, v.dp)) + ' = counted each jump as ' + trim0(dstr(10, v.dp)) + '.',
+        meta: { format: 'number', answerText: vals.join(', '), dp: v.dp } };
+    }
+  });
+
   reg('fractions_numline_two', {
     label: 'Write the point two ways', grades: ['G5'], defaults: { G5: 1 },
     // one step each: halves, thirds and twice as many parts; quarters and fifths, twice; three times as many parts

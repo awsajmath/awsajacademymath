@@ -3,7 +3,7 @@
    steps, each with its own picture. A problem no template reads keeps the lines from its Concrete/visual card.
    Look: Tim's approved /mnt/project-files/large/L6/q/steps-make-see-write.png (given numbers in colored boxes: the first
    red, the second blue; moves in gold; the answer is never shaded).
-   Types built: make-10-to-add, number-bonds, times-table-array, count-sequence, shapes-2d, fraction-of-shape, add-sub-one-place, rounding, quick-fact, time-durations, fraction-of-set, count-money, powers-of-10, number-line-position, count-objects, factors-multiples-primes, convert-units. */
+   Types built: make-10-to-add, number-bonds, times-table-array, count-sequence, shapes-2d, fraction-of-shape, add-sub-one-place, rounding, quick-fact, time-durations, fraction-of-set, count-money, powers-of-10, number-line-position, count-objects, factors-multiples-primes, convert-units, compare-measures. */
 (function () {
   'use strict';
   if (window.AwsajCPATypes) return;
@@ -216,6 +216,7 @@
   const FACT = /(\d{1,3})\s*([×÷])\s*(\d{1,2})(?!\d)\s*=?/g;
   T.push({ id: 'times-table-array', match(t, ctx) {
     if (/\d\s*\/\s*\d/.test(t)) return null;   // a fraction (3/8 × 4) is not a times table fact
+    if (/\b(?<!scale )factors?\b|common multiple/i.test(t)) return null;   // factor and common multiple problems are factors-multiples-primes
     const facts = [...t.matchAll(FACT)].map(m => ({ a: +m[1], op: m[2], b: +m[3], i: m.index, end: m.index + m[0].length }));
     if (!facts.length) return null;
     const find = /Find\s+(\d{1,3})\s*([×÷])\s*(\d{1,2})/.exec(t);
@@ -2697,22 +2698,26 @@
     if (o.lab) s += txt(30, 24, o.lab, { anchor: 'start', size: 20, w: 700, fill: col });
     s += `<path d="M70 ${y - 26}Q${W / 2} ${y - 120} ${W - 70} ${y - 26}" fill="none" stroke="${col}" stroke-width="4"/>`;
     s += box(70, y, 1, col, 26) + box(W - 70, y, fmt(n), col, 26);
-    for (let i = 0; i < 3; i++) s += `<rect x="${170 + i * 80}" y="${y - 20}" width="56" height="40" rx="6" fill="#fff" stroke="#8893A0" stroke-width="2.2" stroke-dasharray="6 4"/>`;
+    s += `<line x1="110" x2="${W - 110}" y1="${y}" y2="${y}" stroke="#8893A0" stroke-width="2.2" stroke-dasharray="6 6"/>`;   // no boxes: no count of the other factors is implied
     s += txt(W / 2, y + 48, 'the other factors, in order', { size: 17, w: 500, fill: '#5F6B7A' });
     return svg(W, y + 66, s);
   }
   // a number line from 0 in jumps of d: o.end (label the end, only the first jump drawn) or o.k jumps with an empty box at each landing
   function fmLine(d, o) {
-    o = o || {}; const W = 600, x0 = 40, Y = 120, end = o.end != null ? o.end : d * o.k, X = v => x0 + v * (W - 2 * x0) / end;
-    let s = defs + `<line x1="${x0 - 16}" x2="${W - x0 + 16}" y1="${Y}" y2="${Y}" stroke="${INK}" stroke-width="3"/>` + txt(X(0), Y + 34, '0', { size: 20 });
-    if (o.end != null) { [0, d, end].forEach(v => { s += `<line x1="${X(v)}" x2="${X(v)}" y1="${Y - 12}" y2="${Y + 12}" stroke="${INK}" stroke-width="${v === d ? 2.2 : 3.5}"/>`; });
-      s += txt(X(end), Y + 34, fmt(end), { size: 20 }) + `<path d="M${X(0)} ${Y - 8}Q${(X(0) + X(d)) / 2} ${Y - 64} ${X(d)} ${Y - 8}" fill="none" stroke="${GOLD}" stroke-width="4" marker-end="url(#cpaAh)"/>` + txt((X(0) + X(d)) / 2, Y - 54, '+' + d, { size: 20, fill: '#6E4300' });
+    o = o || {}; const W = o.k > 8 ? 760 : 600, x0 = 40, Y = 120, end = o.end != null ? o.end : d * o.k, from = o.from || 0, X = v => x0 + (v - from) * (W - 2 * x0) / (end - from);
+    let s = defs + `<line x1="${x0 - 16}" x2="${W - x0 + 16}" y1="${Y}" y2="${Y}" stroke="${INK}" stroke-width="3"/>` + txt(X(from), Y + 34, fmt(from), { size: 20 });
+    if (o.end != null) { [from, from + d, end].forEach(v => { s += `<line x1="${X(v)}" x2="${X(v)}" y1="${Y - 12}" y2="${Y + 12}" stroke="${INK}" stroke-width="${v === from + d ? 2.2 : 3.5}"/>`; });
+      s += txt(X(end), Y + 34, fmt(end), { size: 20 }) + `<path d="M${X(from)} ${Y - 8}Q${(X(from) + X(from + d)) / 2} ${Y - 64} ${X(from + d)} ${Y - 8}" fill="none" stroke="${GOLD}" stroke-width="4" marker-end="url(#cpaAh)"/>` + txt((X(from) + X(from + d)) / 2, Y - 54, '+' + d, { size: 20, fill: '#6E4300' });
       return svg(W, 180, s); }
     for (let i = 0; i <= o.k; i++) { const x = X(i * d); s += `<line x1="${x}" x2="${x}" y1="${Y - 12}" y2="${Y + 12}" stroke="${INK}" stroke-width="2.6"/>`;
-      if (i) { const a = X((i - 1) * d), mx = (a + x) / 2; s += `<path d="M${a} ${Y - 8}Q${mx} ${Y - 56} ${x - 3} ${Y - 10}" fill="none" stroke="${GOLD}" stroke-width="3.5" marker-end="url(#cpaAh)"/>` + txt(mx, Y - 50, '+' + d, { size: o.k > 6 ? 15 : 18, fill: '#6E4300' });
-        s += `<rect x="${x - 24}" y="${Y + 18}" width="48" height="36" rx="6" fill="#fff" stroke="#8893A0" stroke-width="2.2" stroke-dasharray="6 4"/>`; } }
+      if (i) { const a = X((i - 1) * d), mx = (a + x) / 2; s += `<path d="M${a} ${Y - 8}Q${mx} ${Y - 56} ${x - 3} ${Y - 10}" fill="none" stroke="${GOLD}" stroke-width="3.5" marker-end="url(#cpaAh)"/>` + txt(mx, Y - 50, '+' + d, { size: o.k > 6 ? 16 : 18, fill: '#6E4300' });
+        const bw = Math.min(48, (W - 2 * x0) / o.k - 8); s += `<rect x="${x - bw / 2}" y="${Y + 18}" width="${bw}" height="36" rx="6" fill="#fff" stroke="#8893A0" stroke-width="2.2" stroke-dasharray="6 4"/>`; } }
     return svg(W, 190, s);
   }
+  // the count in ds to N: from 0, or from the tens fact 10 × d when that is more than 12 jumps
+  const fmLineStep = (d, N) => { let f = Math.floor(N / (10 * d)) * 10 * d; if (f >= N) f -= 10 * d;   // the last tens fact below N: 96 in 4s starts at 20 × 4 = 80
+    return N / d > 12 ? { text: `${f / d} × ${d} = ${fmt(f)}. Count on in ${d}s from ${fmt(f)} to ${fmt(N)}.`, pic: () => fmLine(d, { end: N, from: f }) }
+      : { text: `Count in ${d}s on a number line to ${fmt(N)}.`, pic: () => fmLine(d, { end: N }) }; };
   // towers of d cubes (k of them), each its own color pair; the totals are not written
   function fmTowers(d, k) {
     const c = d > 12 ? 14 : 22, tw = c + 30, W = Math.max(260, 60 + k * (tw + 20)), H = 40 + d * c + 40; let s = '';
@@ -2720,6 +2725,13 @@
       for (let i = 0; i < d; i++) s += `<rect x="${x + 15}" y="${H - 40 - (i + 1) * c}" width="${c}" height="${c}" fill="${t % 2 ? BLUE : RED}" stroke="${INK}" stroke-width="1.4"/>`;
       s += txt(x + 15 + c / 2, H - 18, `${d}`, { size: 18, fill: t % 2 ? BLUE : RED }); }
     return svg(W, H, s);
+  }
+  // 1 tower of a cubes (red) and 1 of b cubes (blue) side by side, the totals under them
+  function fmTowers2(a, b) {
+    const c = Math.max(a, b) > 12 ? 14 : 22, H = 40 + Math.max(a, b) * c + 40; let s = '';
+    [[a, RED, 70], [b, BLUE, 170]].forEach(([d, col, x]) => { for (let i = 0; i < d; i++) s += `<rect x="${x}" y="${H - 40 - (i + 1) * c}" width="${c}" height="${c}" fill="${col}" stroke="${INK}" stroke-width="1.4"/>`;
+      s += txt(x + c / 2, H - 18, `${d}`, { size: 18, fill: col }); });
+    return svg(300, H, s);
   }
   // two lists of multiples in rows of empty boxes: the greater number on top, only the first box filled
   function fmTwoRows(a, b, n) {
@@ -2755,16 +2767,18 @@
     ctx = ctx || {};
     const tagEl = ctx.el && ctx.el.querySelector ? ctx.el.querySelector('.wtag') : null, tag = tagEl ? tagEl.textContent.trim() : '';
     if (tag && t.startsWith(tag)) t = t.slice(tag.length).trim();
-    t = t.replace(/^[★\s]+/, '').replace(/\s*\b(?:Circle(?: one| Yes or No)?\.|Yes No|Explain(?: why| how you know)?\.)\s*/g, ' ').replace(/\s+/g, ' ').trim();
+    t = t.replace(/^[★\s]+/, '').replace(/\s*\b(?:Circle(?: one| Yes or No)?\.|Yes ?No|Explain(?: why| how you know)?\.)\s*/g, ' ').replace(/\s+/g, ' ').trim();
     const G = String(ctx.grade || (window.LESSON || {}).grade || '').toUpperCase(); if (!/^G[2-5]$/.test(G)) return null;
-    const quick = ctx.mode === 'quick', out = (make, see, kind, q1) => ({ type: 'factors-multiples-primes', kind, make: quick ? [] : make, see: quick ? [see[q1 || 0]] : see });
+    let m0;
+    const quick = ctx.mode === 'quick', out = (make, see, kind, q1) => ({ type: 'factors-multiples-primes', kind, make: quick ? [] : make, see: quick ? [q1 && typeof q1 === 'object' ? q1 : see[q1 || 0]] : see });
     // ---- circle from a list: "Circle all the multiples of 3: 12, 18, 20, 30.", "Circle all the multiples of 8. a) 16b) 20c) 32d) 36", "Circle the factors of 18: 4, 6, 9, 5.", "Circle the prime number: 9, 15, 17, 21"
     {
-      const cm = /^(?:Circle|Ring) (?:all )?the (multiples?|factors?|prime numbers?) ?(?:of (\d{1,3}))?[.:]?\s*(.+?)(?:\s+and)?\.?$/i.exec(t);
+      const cm = /^(?:Circle|Ring) (?:all )?the (multiples?|factors?|prime numbers?) ?(?:of (\d{1,3}))?[.:]?\s*(.+?)\.?(?:\s+and)?\.?$/i.exec(t);
       if (cm && (!!cm[2] === !/prime/i.test(cm[1]))) {
         const lt = cm[3].trim(); let L = null;
         if (/^(?:[a-d]\)\s*\d{1,3}\s*){3,}$/.test(lt)) L = [...lt.matchAll(/[a-d]\)\s*(\d{1,3})/g)].map(x => +x[1]);
         else if (/^\d{1,3}(?:,\s*\d{1,3}){2,}$/.test(lt)) L = lt.split(/,\s*/).map(Number);
+        else if (/^\d{1,3}(?:\s+\d{1,3}){2,}$/.test(lt)) L = lt.split(/\s+/).map(Number);   // "23 6 13 18 21 32" 
         if (L && L.length <= 6) {
           const ls = L.join(', ');
           if (/prime/i.test(cm[1])) {
@@ -2773,25 +2787,50 @@
               { text: `A prime only makes 1 row of all its counters (or 1 in each row). Circle it.` }];
             const see = [{ text: `A prime number has exactly 2 factors: 1 and itself.` }, { text: `Check each number: ${ls}. Can you find a factor pair other than 1 and the number?` },
               { text: `No other factor pair? Then it is prime. Circle it.` }];
-            return out(make, see, 'circle-prime', 1);
+            const pl = /s$/i.test(cm[1]), q6 = L.every(v => v >= 8 && v <= 100) ? { text: `Check each number: ${ls}. Is it in the 2, 3, 5 or 7 times table? The prime ${pl ? 'numbers are' : 'number is'} in none.` } : 1;
+            return out(make, see, 'circle-prime', q6);
           }
           const d = +cm[2];
           if (/multiple/i.test(cm[1])) {
             if (d < 2 || d > 15 || Math.max(...L) > 15 * d) return null;
             const top = Math.max(...L), k = Math.ceil(top / d);
-            const make = [{ text: `Build towers of ${d} cubes. Put them in a line.`, pic: () => fmTowers(d, Math.min(4, k)) }, { text: `Count in ${d}s as you add each tower: ${d}, ${2 * d}, ${3 * d} ...` },
+            const make = [{ text: `Build towers of ${d} cubes. Put them in a line.`, pic: () => fmTowers(d, Math.min(4, k)) }, { text: `Count in ${d}s as you add each tower. Stop when you pass ${top}.` }, ...(top / d > 6 ? [{ text: `After 5 towers, keep counting in ${d}s on the number line.` }] : []),
               { text: `Check each number: ${ls}. Do you say it when you count in ${d}s? Circle it.` }];
             const see = [{ text: `Count in ${d}s on a number line.`, pic: k <= 12 ? () => fmLine(d, { k }) : undefined }, { text: `Check each number: ${ls}. Do you land on it?` },
               { text: `Circle the numbers you land on. They are multiples of ${d}.` }];
-            return out(make, see, 'circle-multiples', 1);
+            return out(make, see, 'circle-multiples', { text: `Count in ${d}s on a number line. Which of ${ls} do you land on?`, pic: k <= 12 ? () => fmLine(d, { k }) : undefined });
           }
           if (d > 100 || L.some(v => v > d)) return null;
           const make = [{ text: `Take ${d} counters.`, pic: () => fmPile(d) }, { text: `Try each number: ${ls}. Make rows of that many counters.` },
             { text: `None left over? Then it is a factor of ${d}. Circle it.` }];
-          const see = [{ text: `Try each number: ${ls}. For ${L[0]}: is there a number for ☐ in ${L[0]} × ☐ = ${d}?`, pic: () => fmTrials(d, L) }, { text: `It works? Then it is a factor of ${d}. Circle it.` }];
+          const see = [{ text: `Try each number: ${ls}. Does a whole number fit in ${L[0]} × ☐ = ${d}?`, pic: () => fmTrials(d, L) }, { text: `It works? Then it is a factor of ${d}. Circle it.` }];
           return out(make, see, 'circle-factors', 0);
         }
       }
+    }
+    // ---- "Circle a common multiple of 3 and 4: 8, 12, 16."
+    if ((m0 = /^(?:Circle|Ring) (?:a|the) common multiples? of (\d{1,2}) and (\d{1,2})[.:]?\s*(\d{1,3}(?:,\s*\d{1,3}){2,5})\.?$/i.exec(t))) {
+      const a = +m0[1], b = +m0[2], ls = m0[3].split(/,\s*/).join(', '); if (a < 2 || b < 2 || a === b || a > 12 || b > 12) return null;
+      const big = Math.max(a, b), sm = Math.min(a, b);
+      const make = [{ text: `Make towers of ${big} cubes in one color and towers of ${sm} cubes in another color.`, pic: () => fmTowers2(big, sm) },
+        { text: `Lay each color end to end in its own row. Count on in ${big}s along one row and in ${sm}s along the other.` }, { text: `Check each number: ${ls}. Do both rows reach it? Circle it.` }];
+      const see = [{ text: `Check each number: ${ls}. Is it in the ${big} times table? Is it in the ${sm} times table?` }, { text: `Circle the number that is in both.` }];
+      return out(make, see, 'circle-common-multiple', { text: `Check each number: ${ls}. Is it in the ${big} times table and the ${sm} times table? Circle it.` });
+    }
+    // ---- "Is 4 a common factor of 32 and 44? 32 ÷ 4 = 44 ÷ 4 ="
+    if ((m0 = /^Is (\d{1,2}) a common factor of (\d{1,3}) and (\d{1,3})\??\s*(?:\2 ÷ \1 = \3 ÷ \1 =)?$/i.exec(t))) {
+      const d = +m0[1], A = +m0[2], B = +m0[3]; if (d < 2 || A > 144 || B > 144 || d >= Math.min(A, B)) return null;
+      const make = Math.max(A, B) > 60 ? [] : [{ text: `Make towers of ${d} cubes.`, pic: () => fmTowers(d, 2) }, { text: `Add 1 tower at a time. Count on in ${d}s. Do you get to ${A} exactly?` }, { text: `Do the same for ${B}.` }];
+      const see = [Object.assign({}, fmLineStep(d, A), { text: fmLineStep(d, A).text + ` Do you land on ${A}?` }), Object.assign({}, fmLineStep(d, B), { text: fmLineStep(d, B).text + ` Do you land on ${B}?` }),
+        { text: `Yes for both: ${d} is a common factor of ${A} and ${B}. No for one: it is not.` }];
+      return out(make, see, 'iscommon', { text: `Count in ${d}s. Do you land on ${A}? Do you land on ${B}? Yes for both: ${d} is a common factor.` });
+    }
+    // ---- one array on the card: "Use the array. Complete the sentence. and are both factors of 16.", "Write the factor pair. × = 12", "Look at the array. Complete. × = 15, so and are factors of 15."
+    if ((m0 = /^(?:Use the array\.(?: Complete the sentence\.)? and are both factors of (\d{1,2})|Write the factor pair\. × = (\d{1,2})|Look at the array\. Complete\. × = (\d{1,2}), so and are factors of \3)\.?$/i.exec(t))) {
+      const N = +(m0[1] || m0[2] || m0[3]); if (N < 4 || N > 60) return null;
+      const make = [{ text: `Make the array on the card with ${N} counters.` }, { text: `Count the rows. Count the counters in 1 row.` }];
+      const see = [{ text: `Count the rows. Write the number.` }, { text: `Count the counters in 1 row. Write the number.` }, { text: `Rows × counters in each row = ${N}. Both numbers are factors of ${N}.` }];
+      return out(make, see, 'array', { text: `Count the rows and the counters in 1 row. Rows × counters in each row = ${N}.` });
     }
     if (/true|false|\bsays?\b|\bthinks?\b|venn|\bsort\b|circle|which|odd one|always|sometimes|never|agree|mistake|wrong|right\?|correct\?|\bmost\b|more factors|between|could|\bbags?\b|towers?|plays?\b|swims?|\bbus\b|days?\b|\bcm\b|tiles|garden|children|scale|layers?|divisib|digit|tree|sieve|partition|\bsplit\b|÷|remainder|[<>]|number track|shaded|ringed|look at/i.test(t)) return null;
     const nums = (t.match(/\d[\d,]*/g) || []).map(x => +x.replace(/,/g, '')), only = allowed => nums.every(v => allowed.includes(v));
@@ -2801,7 +2840,7 @@
     const sq = [...t.matchAll(/(?<![\d,])(\d{1,2})(?:²| squared)/g)].map(x => +x[1]), cu = [...t.matchAll(/(?<![\d,])(\d{1,2})(?:³| cubed)/g)].map(x => +x[1]);
     if ((sq.length || cu.length) && !(sq.length && cu.length)) {
       const isCube = !!cu.length, ns = [...new Set(isCube ? cu : sq)];
-      if (ns.length <= 2 && ns.every(n => n >= 2 && n <= (isCube ? 10 : 12)) && only(ns) && !/=\s*\d/.test(t)) {   // "9² = 81" (a given answer) stays out
+      if (ns.length <= 2 && ns.every(n => n >= 2 && n <= (isCube ? 10 : 12)) && only(ns) && !/=\s*\d+(?!\d*(?:[²³]| squared| cubed))/.test(t)) {   // "9² = 81" (a given answer) stays out
         const n = ns[0], sym = isCube ? '³' : '²', make = [], see = [];
         if (isCube) {
           make.push({ text: `Take interlocking cubes. Make 1 layer: ${n} rows of ${n} cubes.`, pic: () => fmLayers(n, { one: true }) },
@@ -2820,11 +2859,11 @@
     if ((m = /^Is (\d{1,3}) a square number\??\s*(?:Complete\.\s*\1 = × = ²)?$/i.exec(t))) {
       const N = +m[1], r = Math.floor(Math.sqrt(N)); if (N < 4 || N > 144) return null;
       const make = [{ text: `Take ${N} square tiles.`, pic: () => fmPile(N, 'tiles') }, { text: `Try to make a square: 2 rows of 2, 3 rows of 3, 4 rows of 4 ...` }, { text: `Does one square use all ${N} tiles, with none left over?` }];
-      const see = [{ text: `A square number is a number times itself: 1 × 1, 2 × 2, 3 × 3 ...` }, { text: `Draw squares: 2 by 2, 3 by 3 ... Count the tiles in each.`, pic: () => fmSquares(Math.max(2, Math.min(5, r - 1))) }, { text: `Does one square make ${N}? Then ${N} is a square number.` }];
+      const see = [{ text: `A square number is a number times itself: 1 × 1, 2 × 2, 3 × 3 ...` }, { text: `Draw squares: 2 by 2, 3 by 3 ... Count the tiles in each.`, pic: r - 1 >= 2 ? () => fmSquares(Math.min(5, r - 1)) : undefined }, { text: `Does one square make ${N}? Yes: ${N} is a square number. No: it is not.` }];
       return out(make, see, 'square', 2);
     }
     // ---- primes: "Is 5 a prime number?", "Is 51 a prime number?", "Write the factors of 25. Is 25 prime?", "Is 9 prime? 9 = ×"
-    if ((m = /^(?:(?:Write|List|Find) (?:all )?the factors of (\d{1,3})\.\s*)?Is (\d{1,3}) (?:a )?prime(?: number)?\??\s*(?:Factors:|\2 = ×|1 has factors?\.)?\s*$/i.exec(t)) && (!m[1] || m[1] === m[2])) {
+    if ((m = /^(?:(?:Write|List|Find) (?:all )?the factors of (\d{1,3})\.\s*)?Is (\d{1,3}) (?:a )?prime(?: number)?\??\s*(?:Factors:|\2 = ×|1 has factors?\.|\2 has factors: and \.)?\s*$/i.exec(t)) && (!m[1] || m[1] === m[2])) {
       const N = +m[2]; if (N > 100) return null;
       if (N === 1) {
         const make = [{ text: 'Take 1 counter.' }, { text: 'How many ways can you make equal rows? Count them.' }, { text: 'A prime has exactly 2 factors: 1 and itself. Count the factors of 1.' }];
@@ -2833,59 +2872,61 @@
       }
       const ds = []; for (let d = 1; d * d <= N; d++) ds.push(d);
       const make = [{ text: `Take ${N} counters.`, pic: () => fmPile(N) }, { text: `Make 1 row of all ${N}. That is 1 × ${N}.` },
-        { text: `Try 2 equal rows, then 3 rows, 4 rows ... Are any left over?`, pic: N >= 4 ? () => fmDeal(N, 2, Math.min(2, Math.floor(N / 2) - 1) || 1) : undefined },
-        { text: `Keep each way with none left over. Write its 2 numbers as factors.` },
+        { text: N < 4 ? `Try 2 equal rows. Are any left over?` : `Try 2 equal rows, then 3 rows, 4 rows ... Are any left over?`, pic: N >= 4 ? () => fmDeal(N, 2, Math.min(2, Math.floor(N / 2) - 1) || 1) : undefined },
+        { text: `Keep each way with none left over. Write the 2 numbers: they are factors.` },
         { text: `Count the factors. Exactly 2: prime. More than 2: composite.` }];
-      const see = [{ text: `A prime number has exactly 2 factors: 1 and itself.` }, { text: `Go in order: 1 × ☐ = ${N}, 2 × ☐ = ${N}, 3 × ☐ = ${N} ... Which ones work?`, pic: () => fmTrials(N, ds) },
+      const see = [{ text: `A prime number has exactly 2 factors: 1 and itself.` }, { text: ds.length >= 3 ? `Go in order: 1 × ☐ = ${N}, 2 × ☐ = ${N}, 3 × ☐ = ${N} ... Which ones work?` : `Go in order: ${ds.map(d => `${d} × ☐ = ${N}`).join(', ')}. Which ones work?`, pic: () => fmTrials(N, ds) },
         { text: `Write every factor of ${N} once. Count them. Is it exactly 2?` }];
       return out(make, see, 'prime', 1);
     }
     // ---- is d a factor of N?  "Is 4 a factor of 30?", "Is 6 a factor of 42? 6 × = 42"
     if ((m = /^Is (\d{1,2}) a factor of (\d{1,3})\??\s*(?:Complete\.\s*)?(?:\1 × = \2)?\s*$/i.exec(t))) {
-      const d = +m[1], N = +m[2]; if (d < 2 || N > 144 || d >= N) return null;
-      const make = [{ text: `Take ${N} counters.`, pic: () => fmPile(N) }, { text: `Make rows of ${d}.` }, { text: `Can you use all ${N} counters, with none left over?` }];
-      const see = [{ text: `Count in ${d}s on a number line to ${N}.`, pic: () => fmLine(d, { end: N }) }, { text: `Do you land on ${N}? Then ${d} is a factor of ${N}.` }];
+      const d = +m[1], N = +m[2]; if (d < 1 || N > 144 || d >= N) return null;
+      if (d === 1) return out(N > 60 ? [] : [{ text: `Take ${N} counters.`, pic: () => fmPile(N) }, { text: `Make rows of 1.` }, { text: `Can you use all ${N} counters, with none left over?` }],
+        [{ text: `Is there a whole number for ☐ in 1 × ☐ = ${N}? Yes: 1 is a factor of ${N}. No: it is not.` }], 'isfactor', 0);
+      const make = N > 60 ? [] : [{ text: `Take ${N} counters.`, pic: () => fmPile(N) }, { text: `Make rows of ${d}.` }, { text: `Can you use all ${N} counters, with none left over?` }];
+      const see = [fmLineStep(d, N), { text: `Do you land on ${N}? Yes: ${d} is a factor of ${N}. No: it is not.` }];
       return out(make, see, 'isfactor', 0);
     }
     // ---- is N a multiple of d?  "Is 24 a multiple of 6?", "Is 57 a multiple of 6?"
-    if ((m = /^Is (\d{1,3}) a multiple of (\d{1,2})\??\s*(?:I know because \.*)?$/i.exec(t))) {
+    if ((m = /^Is (\d{1,3}) a multiple of (\d{1,2})\??\s*(?:I know because \.*|\1 = × \2)?$/i.exec(t))) {
       const N = +m[1], d = +m[2]; if (d < 2 || N > 144 || d >= N) return null;
-      const make = [{ text: `Make towers of ${d} cubes.`, pic: () => fmTowers(d, 2) }, { text: `Add 1 tower at a time. Count on in ${d}s.` }, { text: `Do you get to ${N} exactly?` }];
-      const see = [{ text: `Count in ${d}s on a number line to ${N}.`, pic: () => fmLine(d, { end: N }) }, { text: `Do you land on ${N}? Then ${N} is a multiple of ${d}.` }];
+      const make = N > 60 ? [] : [{ text: `Make towers of ${d} cubes.`, pic: () => fmTowers(d, 2) }, { text: `Add 1 tower at a time. Count on in ${d}s.` }, { text: `Do you get to ${N} exactly?` }];
+      const see = [fmLineStep(d, N), { text: `Do you land on ${N}? Yes: ${N} is a multiple of ${d}. No: it is not.` }];
       return out(make, see, 'ismultiple', 0);
     }
     // ---- multiples: "Write the first 5 multiples of 6.", "Write the multiples of 4 up to 20.", "Write the first 3 multiples of 3. 6 is a multiple of 3 because 3 × = 6"
-    if ((m = /^(?:Write|List) the (?:first (\d|three|four|five|six) multiples of (\d{1,2})|multiples of (\d{1,2}) up to (\d{1,3}))\.?\s*(?:,\s*)*(?:(\d+) is a multiple of \2 because \2 × = \6)?$/i.exec(t))) {
+    if ((m = /^(?:Write|List) the (?:first (\d|three|four|five|six) multiples of (\d{1,2})|multiples of (\d{1,2}) up to (\d{1,3}))\.?\s*(?:,\s*)*(?:(\d+) is a multiple of \2 because \2 × = \5)?$/i.exec(t))) {
       const d = +(m[2] || m[3]), k = m[1] ? W(m[1]) : Math.floor(+m[4] / d); if (!k || k < 2 || k > 10 || d < 2 || (m[4] && +m[4] % d)) return null;
       const make = [{ text: `Make 1 tower of ${d} cubes.`, pic: () => fmTowers(d, 1) }, { text: `Add 1 more tower of ${d}. Count on in ${d}s.`, pic: () => fmTowers(d, 2) },
         { text: m[1] ? `Keep adding 1 tower at a time. Stop at ${k} towers.` : `Keep adding 1 tower at a time. Stop at ${m[4]}.` }];
       const see = [{ text: `Draw a number line. Draw ${k} jumps of ${d} from 0.`, pic: () => fmLine(d, { k }) }, { text: `Write where each jump lands.` }];
-      if (m[6]) see.push({ text: `How many jumps of ${d} make ${m[6]}? That is ${d} × ☐ = ${m[6]}.` });
+      if (m[5]) see.push({ text: `How many jumps of ${d} make ${m[5]}? That is ${d} × ☐ = ${m[5]}.` });
       return out(make, see, 'multiples', 0);
     }
     // ---- common multiples: "Find the first common multiple of 8 and 12.", "Write the first three common multiples of 3 and 6.", "Find a common multiple of 4 and 6."
-    if ((m = /^(?:Find|Write|List) (?:the )?(?:(first) (?:(\w+) )?common multiples? of|common multiples of|a common multiple of) (\d{1,2}) and (\d{1,2})\.?(?: List the greater number first\.)?(?: \d+: \d+: Common:| \d+s: \d+s: ?(?:, )*| Common multiples: First common multiple:)?$/i.exec(t))) {
-      let a = +m[3], b = +m[4]; const k = m[2] ? W(m[2]) : 1; if (!k || k > 5 || a < 2 || b < 2 || a === b) return null;
+    if ((m = /^(?:Find|Write|List) (?:the )?(?:(first) (?:(\w+) )?common multiples? of|common multiples of|a common multiple of|(multiples) of) (\d{1,2}) and (\d{1,2})\.?(?: List the greater number first\.)?(?: Ring the common multiples\.)?(?: \d+: \d+: Common:| \d+s: \d+s:\s*(?:,\s*)*| Common multiples: First common multiple:| First common multiple:)?$/i.exec(t)) && (!m[3] || / Ring the common multiples\.$/.test(t))) {
+      let a = +m[4], b = +m[5]; const k = m[2] ? W(m[2]) : 1; if (!k || k > 5 || a < 2 || b < 2 || a === b) return null;
       if (!only([a, b])) return null;
       const big = Math.max(a, b), sm = Math.min(a, b), lcm = a * b / fmGcd(a, b), nb = Math.max(6, Math.min(10, lcm / sm + 1)); if (lcm / sm > 9) return null;
-      const make = [{ text: `Make towers of ${big} cubes in one color and towers of ${sm} cubes in another color.`, pic: () => fmTowers(big, 1) + '' },
-        { text: `Lay each color end to end in its own row. Count on: ${big}, ${2 * big} ... and ${sm}, ${2 * sm} ...` },
-        { text: k > 1 ? `Where do both rows reach the same number? Find the first ${k} times.` : `Where do both rows first reach the same number?` }];
-      const see = [{ text: `Write the multiples of ${big} in a row. Start with the greater number.`, pic: () => fmTwoRows(big, sm, nb) },
-        { text: `Under it, write the multiples of ${sm}.` }, { text: k > 1 ? `Ring the numbers in both rows. Write the first ${k}.` : m[1] ? `Ring the first number that is in both rows.` : `Ring a number that is in both rows.` }];
-      return out(make, see, 'common-multiples', 0);
+      const make = [{ text: `Make towers of ${big} cubes in one color and towers of ${sm} cubes in another color.`, pic: () => fmTowers2(big, sm) },
+        { text: `Lay each color end to end in its own row. Count on in ${big}s along one row and in ${sm}s along the other.` },
+        { text: k > 1 ? `Where do both rows reach the same number? Find the first ${k} times.` : m[3] ? `Where do both rows reach the same number? Find each one.` : `Where do both rows first reach the same number?` }];
+      const see = [{ text: `${big} is the greater number. Write its multiples in a row first.`, pic: () => fmTwoRows(big, sm, nb) },
+        { text: `Under it, write the multiples of ${sm}.` }, { text: k > 1 ? `Ring the numbers in both rows. Write the first ${k}.` : m[3] ? `Ring the numbers that are in both rows.` : m[1] ? `Ring the first number that is in both rows.` : `Ring a number that is in both rows.` }];
+      return out(make, see, 'common-multiples', { text: `Write the multiples of ${big} in a row and the multiples of ${sm} under them. Ring a number in both rows.`, pic: () => fmTwoRows(big, sm, nb) });
     }
     // ---- common factors: "Find the common factors of 14 and 21.", "What is the greatest common factor of 27 and 36?"
-    if ((m = /^(?:(?:Find|Write|List|What are|Ring) the (greatest (?:\(biggest\) )?)?common factors? of|What is the (greatest (?:\(biggest\) )?)common factor of) (\d{1,2}) and (\d{1,2})\??\.?(?: Common(?: factors)?:)?(?: Factors of \3: Factors of \4: Common factors:)?(?: \3: \4: Greatest common factor:)?(?: \4: Common:)?$/i.exec(t))) {
-      const a = +m[3], b = +m[4], gr = !!(m[1] || m[2]); if (a < 2 || b < 2 || a === b || !only([a, b])) return null;
+    if ((m = /^(?:List the factors\. )?(?:(?:Find|Write|List|What are|Ring) the (greatest (?:\(biggest\) )?)?common factors? of|What is the (greatest (?:\(biggest\) )?)common factor of|(A) common factor of) (\d{1,2}) and (\d{1,2})(?: is)?\??\.?(?: Common(?: factors)?:(?: and)?)?(?: Factors of \4: Factors of \5: Common factors:)?(?: \4: \5: Greatest common factor:)?(?: \5: Common:)?$/i.exec(t))) {
+      const a = +m[4], b = +m[5], gr = !!(m[1] || m[2]), one = !!m[3]; if (a < 2 || b < 2 || a === b || !only([a, b])) return null;
       const make = [{ text: `Take ${a} counters. Make every array you can: 1 row, 2 rows, 3 rows ...`, pic: () => fmDeal(a, 2, Math.min(2, Math.floor(a / 2) - 1) || 1) },
         { text: `Each number of rows that works is a factor of ${a}. Write them.` }, { text: `Do the same with ${b} counters.` },
         { text: gr ? `Put a cube on each number that worked for both. Which is the greatest?` : `Put a cube on each number that worked for both.` }];
       const see = [{ text: `List the factors of ${a} in order. Join each pair with an arc.`, pic: () => fmRainbow(a, { lab: `factors of ${a}`, col: RED }) },
         { text: `List the factors of ${b} the same way, in another color.`, pic: () => fmRainbow(b, { lab: `factors of ${b}`, col: BLUE }) },
-        { text: `Ring each number that is in both lists.` }];
+        { text: one ? `Ring a number that is in both lists.` : `Ring each number that is in both lists.` }];
       if (gr) see.push({ text: 'Which ringed number is the greatest?' });
-      return out(make, see, 'common-factors', 0);
+      return out(make, see, 'common-factors', { text: `List the factors of ${a}. List the factors of ${b}. Ring ${one ? 'a number' : 'the numbers'} in both lists.`, pic: () => fmRainbow(a, { lab: `factors of ${a}`, col: RED }) });
     }
     // ---- one factor pair: "Write a factor pair of 18: 18 = ×", "Give a factor pair of 12: × = 12", "Write the factor pair. × = 12"
     if ((m = /^(?:Write|Give) (?:a|the) factor pair(?: of (\d{1,3}))?[.:]?\s*(?:(\d{1,3}) = ×|× = (\d{1,3}))?\.?$/i.exec(t))) {
@@ -2905,7 +2946,7 @@
         { text: `Try 3 rows, then 4 rows ... in order. Keep each way with none left over.` },
         { text: `Stop when you get a pair you already have, the other way round.` }];
       const see = [{ text: `Go in order: 1 × ☐ = ${fmt(N)}, 2 × ☐ = ${fmt(N)}, 3 × ☐ = ${fmt(N)} ... Which ones work?`, pic: () => fmTrials(N, small) },
-        { text: `Stop when a pair repeats.` }];
+        { text: `The table stops at ${small[small.length - 1]}. After ${small[small.length - 1]}, each pair is one you already have, the other way round.` }];
       if (bug) see.push({ text: `Write each pair on the factor bug: one number on each side.` });
       else see.push({ text: `Write the factors in order on a line. Join each pair with an arc${rainbow ? ': the factor rainbow' : ''}.`, pic: () => fmRainbow(N) });
       if (!pairs && !bug) see.push({ text: `Write each factor once.` });
@@ -3229,6 +3270,341 @@
     // conversions always get Make it, open (K-3 always; G4-G5 conversions, DECIDED)
     return { type: 'convert-units', make: quick ? [] : make, see: quick ? [tasks.length > 1 ? Object.assign({}, s0.qk, { text: `${s0.qk.text} Do the same for the others.` }) : s0.qk] : see, full: true };
   }
+
+
+  /* ---------------------------------------------------------------- compare-measures: compare and order lengths, heights, masses, capacities and volumes (K-G5)
+     Follows the cards: two things lined up from the same start line (lengths), stood on the same floor (heights), put on a
+     balance (mass: down is heavier, up is lighter), filled with cups or poured into the same size cups (capacity and
+     volume); amounts with units are made with cube trains, meter sticks, 1 kg bags, 100 g weights, 1 L bottles or a jug,
+     changed to the same unit first when the units differ (1 m = 100 cm, reusing convert-units' facts), drawn as bars from
+     one start line, then compared: one verdict for each thing, then "So ...". The words (heavier, longer, holds more ...)
+     and the symbols <, > and = are the card's own. No step or picture says which one it is: the card's picture is read by
+     the student (the scale's tilt, the water line, where each one ends). Claims, true or false, draw, describe words,
+     full / empty words, reading a scale for its own sake, differences and stories stay out. */
+  const CM_BASE = { mm: ['length', 1], cm: ['length', 10], m: ['length', 1000], km: ['length', 1e6], g: ['mass', 1], kg: ['mass', 1000], mL: ['cap', 1], L: ['cap', 1000], cup: ['cap', 0], cube: ['cube', 1] };
+  const CM_QRX = /(\d{1,3}(?:,\d{3})+|\d+)\s?(mm|cm|km|m|kg|g|mL|ml|L|cups?|cubes?)(?![\w²³])/g;
+  const cmU = u => u === 'ml' ? 'mL' : /^cups?$/.test(u) ? 'cup' : /^cubes?$/.test(u) ? 'cube' : u;
+  // the amounts in a piece of text: [{lab, v (in mm, g or mL), u, big, small}]; mixed: "12 kg 750 g" is one amount
+  function cmQty(s, mixed) {
+    const tk = [...String(s).matchAll(CM_QRX)].map(m => ({ n: +m[1].replace(/,/g, ''), u: cmU(m[2]), i: m.index, e: m.index + m[0].length, raw: m[0] }));
+    const out = [];
+    for (let k = 0; k < tk.length; k++) { const a = tk[k], b = tk[k + 1];
+      const rel = b && mixed && /^\s+$/.test(s.slice(a.e, b.i)) && CU_F[`${a.u}>${b.u}`] && b.n < CU_F[`${a.u}>${b.u}`];
+      if (rel) { out.push({ lab: `${a.raw} ${b.raw}`, v: a.n * CM_BASE[a.u][1] + b.n * CM_BASE[b.u][1], u: b.u, big: a, small: b, mixed: true }); k++; }
+      else out.push({ lab: a.raw, v: CM_BASE[a.u] ? a.n * (CM_BASE[a.u][1] || 1) : a.n, u: a.u, n: a.n }); }
+    return out;
+  }
+  const cmNb = s => String(s).replace(/(\d) (?=[a-zA-Z])/g, '$1\u00a0');
+  // a balance scale: o.tilt -1 left down, 0 level; o.l / o.r labels on the pans; o.rule: "down: heavier" / "up: lighter" under the pans
+  function cmBalance(o) {
+    o = o || {}; const W = 520, cx = W / 2, py = 120, dy = (o.tilt || 0) * 26, xl = cx - 160, xr = cx + 160, yl = py - dy, yr = py + dy;
+    let s = `<polygon points="${cx - 34},230 ${cx + 34},230 ${cx + 9},${py} ${cx - 9},${py}" fill="#9AA3AD" stroke="${INK}" stroke-width="2"/>`;
+    s += `<line x1="${xl}" y1="${yl}" x2="${xr}" y2="${yr}" stroke="${INK}" stroke-width="7" stroke-linecap="round"/><circle cx="${cx}" cy="${py}" r="9" fill="${INK}"/>`;
+    [[xl, yl, o.l, o.rule ? (o.tilt < 0 ? 'down: heavier' : 'up: lighter') : null], [xr, yr, o.r, o.rule ? (o.tilt < 0 ? 'up: lighter' : 'down: heavier') : null]].forEach(([x, y, lab, rl]) => {
+      s += `<line x1="${x}" y1="${y}" x2="${x}" y2="${y + 14}" stroke="${INK}" stroke-width="3"/><path d="M${x - 70},${y + 14} L${x + 70},${y + 14} Q${x},${y + 40} ${x - 70},${y + 14} Z" fill="#C9CCD1" stroke="${INK}" stroke-width="2"/>`;
+      if (lab) s += txt(x, y - 22, cmNb(lab), { size: Math.min(22, Math.floor(260 / Math.max(6, String(lab).length))), fill: BLUE });
+      if (rl) s += txt(x, y + 66, rl, { size: 20, fill: /heavier/.test(rl) ? RED : BLUE }); });
+    return svg(W, 250, s);
+  }
+  // things lined up from one start line (red, dashed); rows [{lab, f}] (f: share of the width, or null = the end not shown: "?")
+  function cmStrips(rows, o) {
+    o = o || {}; const W = 600, x0 = 150, BW = W - x0 - 40, rh = 62, H = 40 + rows.length * rh + (o.foot ? 40 : 6); let s = '';
+    s += `<line x1="${x0}" x2="${x0}" y1="18" y2="${30 + rows.length * rh}" stroke="${RED}" stroke-width="3" stroke-dasharray="7 5"/>` + txt(x0, H - 18, o.foot || '', { size: 16, w: 600, fill: RED });
+    const cols = [BLUE, '#2E7D32', '#EF6C00', '#6A1B9A'];
+    rows.forEach((r, i) => { const y = 30 + i * rh, col = cols[i % 4];
+      s += txt(x0 - 14, y + 20, cmNb(r.lab), { size: Math.min(20, Math.floor(230 / Math.max(5, String(r.lab).length))), anchor: 'end', fill: col });
+      if (r.f == null) { s += `<rect x="${x0}" y="${y}" width="${BW * .55}" height="40" rx="5" fill="${col}" fill-opacity=".85" stroke="${INK}" stroke-width="2"/>`;
+        s += `<rect x="${x0 + BW * .55}" y="${y}" width="${BW * .38}" height="40" rx="5" fill="#fff" stroke="${MUTE}" stroke-width="2" stroke-dasharray="6 5"/>` + txt(x0 + BW * .74, y + 21, '?', { size: 24, fill: '#6E4300' }); }
+      else s += `<rect x="${x0}" y="${y}" width="${Math.max(6, BW * r.f)}" height="40" rx="5" fill="${col}" fill-opacity=".85" stroke="${INK}" stroke-width="2"/>`; });
+    return svg(W, H, s);
+  }
+  // a 2-column chart (big unit | small unit) for 2 mixed amounts, one under the other
+  function cmChart(qs, labs) {
+    const W = 460, rh = 56, H = 70 + qs.length * rh; let s = '';
+    s += `<rect x="150" y="14" width="280" height="${H - 24}" rx="6" fill="#fff" stroke="${INK}" stroke-width="2"/><line x1="290" x2="290" y1="14" y2="${H - 10}" stroke="${INK}" stroke-width="2"/><line x1="150" x2="430" y1="56" y2="56" stroke="${INK}" stroke-width="2"/>`;
+    s += txt(220, 36, qs[0].big.u, { size: 20 }) + txt(360, 36, qs[0].small.u, { size: 20 });
+    qs.forEach((q, i) => { const y = 56 + rh / 2 + i * rh, col = i ? BLUE : RED;
+      s += txt(136, y, String(labs[i]).includes(':') ? String(labs[i]).split(':')[0] : '', { size: 18, anchor: 'end', fill: col }) + txt(220, y, fmt(q.big.n), { size: 24, fill: col }) + txt(360, y, fmt(q.small.n), { size: 24, fill: col }); });
+    return svg(W, H, s);
+  }
+  // things stood on one floor line: cols [{lab, f}] (f null: the top not shown)
+  function cmTall(cols, o) {
+    o = o || {}; const W = Math.max(360, 80 + cols.length * 130), Hb = 200, fy = 230; let s = `<line x1="20" x2="${W - 20}" y1="${fy}" y2="${fy}" stroke="${RED}" stroke-width="3" stroke-dasharray="7 5"/>` + txt(W - 24, fy + 50, 'the same floor', { size: 15, w: 600, fill: RED, anchor: 'end' });
+    const cl = [BLUE, '#2E7D32', '#EF6C00', '#6A1B9A'];
+    cols.forEach((c, i) => { const x = 60 + i * 130, col = cl[i % 4];
+      if (c.f == null) { s += `<rect x="${x}" y="${fy - Hb * .5}" width="60" height="${Hb * .5}" fill="${col}" fill-opacity=".85" stroke="${INK}" stroke-width="2"/>`;
+        s += `<rect x="${x}" y="${fy - Hb * .9}" width="60" height="${Hb * .4}" fill="#fff" stroke="${MUTE}" stroke-width="2" stroke-dasharray="6 5"/>` + txt(x + 30, fy - Hb * .7, '?', { size: 24, fill: '#6E4300' }); }
+      else s += `<rect x="${x}" y="${fy - Hb * c.f}" width="60" height="${Hb * c.f}" fill="${col}" fill-opacity=".85" stroke="${INK}" stroke-width="2"/>`;
+      s += txt(x + 30, fy + 22, cmNb(c.lab), { size: 18, fill: col }); });
+    return svg(W, fy + 66, s);
+  }
+  // cups the same size, side by side: the water line in each still to read ("?")
+  function cmCups(labs) {
+    const W = Math.max(360, 60 + labs.length * 150); let s = '';
+    labs.forEach((l, i) => { const x = 50 + i * 150, y = 40, w = 100, h = 150;
+      s += `<path d="M${x} ${y}L${x + 10} ${y + h}H${x + w - 10}L${x + w} ${y}" fill="none" stroke="${INK}" stroke-width="3"/>`;
+      s += `<line x1="${x + 4}" x2="${x + w - 4}" y1="${y + h * .45}" y2="${y + h * .45}" stroke="${BLUE}" stroke-width="2.4" stroke-dasharray="6 5"/>` + txt(x + w / 2, y + h * .45 - 16, '?', { size: 22, fill: '#6E4300' });
+      s += txt(x + w / 2, y + h + 26, cmNb(l), { size: 18, fill: BLUE }); });
+    return svg(W, 246, s);
+  }
+  const CM_WORDS = /^(heav(y|ier|iest)|light(er|est)?|long(er|est)?|short(er|est)?|tall(er|est)?|more|less|most|least|the same( mass)?|yes|no|true|false|[<>=]|bigger|smaller|greater|full|empty)$/i;
+  T.push({ id: 'compare-measures', match(t, ctx) {
+    ctx = ctx || {};
+    const tagEl = ctx.el && ctx.el.querySelector ? ctx.el.querySelector('.wtag') : null, tag = tagEl ? tagEl.textContent.trim() : '';
+    if (tag && t.startsWith(tag)) t = t.slice(tag.length).trim();
+    t = t.replace(/^[★\s]+/, '').replace(/\s+/g, ' ').trim();
+    const G = String(ctx.grade || (window.LESSON || {}).grade || '').toUpperCase(), gn = G === 'K' ? 0 : +G.replace(/^G/, '');
+    if (!(gn >= 0 && gn <= 5)) return null;
+    const lid = String((window.LESSON || {}).id || '').toLowerCase().replace(/_/g, '-');
+    if (/true|false|\bsays?\b|\bthinks?\b|explain|\bdraw\b|words? for|\bcould\b|how much|how many|difference|\bfind\b|read the|\bmeasure (?!both)|minutes?|hours?|seconds?|\bhands?\b|clock|\btime\b|riyals?|\bdh\b|\bQR\b|money|coins?|fraction|\d\/\d|can we|half|nearly|empty|\bfull\b|level|do not start|not the same|altogether|total|[+−×÷]|price|cost|number line|unit|inch|feet|foot|yards?|perimeter|area|angle|degree|°|\bcheck\b|bigger or smaller|\bstory\b|\bwhy\b|which word|how (?:long|tall|heavy)\b|\bwho is the|between 2 marks|than .+ and (?:shorter|taller|longer|heavier|lighter) than|picture that shows|\bname with\b|\d\.\d|cuts? off|\bnow\b|\brest\b|\bleft\b|in (?:mm|cm|m|km|g|kg|mL|L)\?|blocks?\b|cm³|times\b|scale factor|table|activity|takes|distance|\w+ is \d+ more than|\bbar in\b|(?:cm|m|g|kg|mL|L) or (?:cm|m|g|kg|mL|L)\b|\b(?:centi|milli|kilo)?(?:meters?|grams?|liters?)\b|less than ?greater than|greater than ?less than/i.test(t)) return null;
+    if (/^count the (?:cubes|cups)\.?$|balances cubes\.?$/i.test(t)) return null;
+    const quick = ctx.mode === 'quick', el = ctx.el && ctx.el.querySelectorAll ? ctx.el : null;
+    const choices = el ? [...el.querySelectorAll('.sch, .spick')].map(x => x.textContent.replace(/\s+/g, ' ').trim()).filter(Boolean) : [];
+    if (/inch|\d\/\d|[¼½¾⅓⅔⅛]|\d\.\d/i.test(choices.join(' '))) return null;
+    const svgt = el ? [...el.querySelectorAll('svg text')].map(x => x.textContent.trim()).filter(Boolean) : [];
+    const nsvg = el ? el.querySelectorAll('svg').length : 0;
+    const card = ctx.card || {}, cardTxt = [card.tp || ''].concat(card.make || [], card.see || []).join(' ');
+    const sym = /<, > or =|greater than or less than/.test(t);
+    const ordM = /^Order(?: the)?(?: (?!from\b|by\b)(\w+))?(?: by (\w+))?(?: from (?:the )?(\w+) to (?:the )?(\w+)(?: water)?)?\.?(?: Write the letters\.)?(?: (?:Start with(?: the)? (\w+)))?/i.exec(t);
+    const ordSt = ordM ? ((ordM[5] || ordM[3] || (/Least first/i.test(t) ? 'least' : '')) || '').toLowerCase() : '';
+    // ---- the question: which attribute and which way
+    const ASK = [[/heaviest/i, 'mass', 1, 'heaviest'], [/heavier|\bheavy\b/i, 'mass', 1, 'heavier'], [/lightest/i, 'mass', -1, 'lightest'], [/lighter|\blight\b/i, 'mass', -1, 'lighter'],
+      [/tallest/i, 'height', 1, 'tallest'], [/taller|\btall\b/i, 'height', 1, 'taller'], [/longest/i, 'length', 1, 'longest'], [/longer|\blong\b/i, 'length', 1, 'longer'],
+      [/shortest/i, 'len?', -1, 'shortest'], [/shorter|\bshort\b/i, 'len?', -1, 'shorter'],
+      [/greatest capacity|hold the most/i, 'cap', 1, 'greatest capacity'], [/greater capacity|holds? more|can hold more/i, 'cap', 1, 'greater capacity'], [/smallest capacity/i, 'cap', -1, 'smallest capacity'], [/smaller capacity|holds? less/i, 'cap', -1, 'smaller capacity'],
+      [/most (?:water|juice)/i, 'vol', 1, 'most water'], [/more (?:water|juice)|glass has more/i, 'vol', 1, 'more water'], [/least (?:water|juice)/i, 'vol', -1, 'least water'], [/less (?:water|juice)/i, 'vol', -1, 'less water'],
+      [/greatest volume/i, 'vol', 1, 'greatest volume'], [/greater volume/i, 'vol', 1, 'greater volume']];
+    const pairQ = /(heavier|longer|taller|more)\W*(?:or\W*)?(lighter|shorter|less)/i.test(t);
+    const ask = pairQ ? null : ASK.find(a => a[0].test(t));
+    const heightish = !/length|\blong|lines?\b|bars?\b|ribbons?|pencils?|trains?/i.test(t) && (/\btall|height|towers?\b|\btrees?\b|flowers?|plants?|buildings?|bookcase|chair|door/i.test(t) || /height/.test(lid) && !/length/.test(lid));
+    let attr = ask ? (ask[1] === 'len?' ? (heightish ? 'height' : 'length') : ask[1]) : null;
+    const wordCh = choices.filter(c => CM_WORDS.test(c) || /^(the same mass|taller|shorter)$/i.test(c));
+    if (!attr && wordCh.length >= 2) { const w = wordCh.join(' '); attr = /heav|light|same mass/i.test(w) ? 'mass' : /tall/i.test(w) ? 'height' : /long|short/i.test(w) ? 'length' : /more|less/i.test(w) && /volume|water|juice|glass|jug|bottle/i.test(t) ? 'vol' : null; }
+    if (!attr && /volume|water|juice|glass/i.test(t + ' ' + lid) && (sym || ordM)) attr = /g4|g5|cm³|cubes/i.test(G + t + cardTxt) && /volume/.test(lid) && gn >= 3 ? 'cubes' : 'vol';
+    if (!attr && /capacity/i.test(t + ' ' + lid) && (sym || ordM)) attr = 'cap';
+    if (!attr && /mass|heav/i.test(lid + t) && (sym || ordM)) attr = 'mass';
+    if (!attr && /length|height|long|tall/i.test(lid + t) && (sym || ordM)) attr = /height|tall/i.test(lid + t) ? 'height' : 'length';
+    if (ordM && !attr) { const w = (ordM[1] || '') + ' ' + (ordM[2] || '') + ' ' + t; attr = /mass/i.test(w) ? 'mass' : /height|tower|tall/i.test(w) ? 'height' : /length|line|bar|ribbon/i.test(w) ? 'length' : /volume|glass|water/i.test(w) ? 'vol' : /capacity/i.test(w) ? 'cap' : null; }
+    // amounts written in the words (not a helper fact "1 L = mL" or "100 mm = cm")
+    const tq = t.replace(/([a-zA-Z])([a-d]\))/g, '$1 $2').replace(/^Compare the .+? and 1 m\b/, '').replace(/\b\d[\d,]*\s?(?:mm|cm|km|m|kg|g|mL|ml|L) = (?:mm|cm|km|m|kg|g|mL|ml|L)\b/g, ' ').replace(/^.*?\?\s*(?=\d)/, m => /or \d/.test(m) ? ' ' : m);
+    let qs = sym ? (cmQty(tq, true).length === 2 ? cmQty(tq, true) : cmQty(tq, false)) : cmQty(tq, true);
+    if (choices.length >= 2 && choices.every(c => cmQty(c, true).length === 1 && cmQty(c, true)[0].lab.length >= c.length - 1)) qs = choices.map(c => cmQty(c, true)[0]);   // the card's own choice boxes
+    { const seen = new Set(); qs = qs.filter(q => { const k = q.lab; if (seen.has(k) && !sym) return false; seen.add(k); return true; }); }
+    if (sym && qs.length > 2) return null;
+    const helper = /\d\s?(?:mm|cm|km|m|kg|g|mL|ml|L) = (mm|cm|km|m|kg|g|mL|ml|L)\b/.exec(t);
+    // the things compared (names or letters)
+    let names = choices.filter(c => !CM_WORDS.test(c) && !wordCh.includes(c) && !cmQty(c).length && c.length <= 20 && !/^(A|B|C|D)$/.test(c) || /^(A|B|C|D)$/.test(c));
+    const letters = [...new Set(svgt.filter(x => /^[A-D]$/.test(x)))].sort();
+    if (!names.length) { let m;
+      const thanS = (t.replace(/\b(heavier lighter|longer shorter|taller shorter|more less)\b/g, ' ').replace(/\s+/g, ' ').split(/(?<=\.) /).find(x => / than /.test(x)) || '');
+      if ((m = /^(?:The )?(.+?) (?:is|has) (?:water )?(?:than|water than) (?:the )?(.+?)\.?$/i.exec(thanS.replace(/^(?:Complete|Circle the words?)\. /, '')))) names = [m[1].replace(/^(?:volume in|Circle the word\. )/i, '').trim(), m[2].replace(/\. .*$/, '').trim()];
+      else if ((m = /^(?:The )?([A-Z]?\w+(?: [A-D])?) and (?:the )?(\w+(?: [A-D])?) (?:start|stand)/.exec(t))) names = [m[1], m[2]];
+      else if ((m = /^Compare the (.+?) and (1 m)\b/i.exec(t))) names = [m[1], m[2]];
+      else if (letters.length >= 2) names = letters; }
+    names = names.map(n => n.replace(/^[a-d]\)\s*/, '').replace(/\s*\([^)]*\)\s*/g, ' ').trim().replace(/^(the|a)\s+/i, '').replace(/^volume in /i, '').replace(/^(Glass|Jug|Bottle|Tower) ([A-D])$/, (m0, a, b) => a.toLowerCase() + ' ' + b)).filter(n => n && n.length <= 24);
+    if (names.length === 1 || names.length > 4) names = [];
+    const the = n => /^[A-D]$/.test(n) ? n : /^(glass|jug|bottle|tower|bar|line) [A-D]$/i.test(n) ? n : /^[A-Z][a-z]+$/.test(n) && !/^(The)$/.test(n) ? n : /^\d/.test(n) ? n : `the ${n}`;
+    const cardMake = (card.make || []).filter(x => String(x).trim()).length > 0;
+    const out = (kind, make, see, qk) => ({ type: 'compare-measures', kind, make: quick || gn >= 4 && !cardMake ? [] : make, see: quick ? [qk || see[see.length - 1]] : see, full: gn <= 3 });
+    const glue = arr => arr.length <= 2 ? arr.join(' and ') : arr.slice(0, -1).join(', ') + ' and ' + arr[arr.length - 1];
+    const sameCh = choices.find(c => /\bthe same\b/i.test(c) && !/mass/i.test(c));
+    const orSame = sameCh ? ` If they are the same, circle "${sameCh.replace(/^the/, 'the')}".` : '';
+    const oneW = a => /^(more|less) /.test(a) ? `the one with ${a}` : /capacity|water|volume/.test(a) ? `the one with the ${a}` : `the ${a} one`;
+    // ---- amounts with units: write <, > or =, circle one, order, all longer than ...
+    const qAttr = qs.length && qs.every(q => CM_BASE[q.u]) ? CM_BASE[qs[0].u][0] : null;
+    const allThan = /^Circle all (?:the )?(\w+) (longer|shorter|heavier|lighter|taller) than (.+?)\.\s*(.+)$/i.exec(t);
+    if (allThan) {
+      const ref = cmQty(allThan[3], true)[0]; let list = choices.length >= 3 ? choices.map(c => cmQty(c, true)[0]).filter(Boolean) : cmQty(allThan[4], true);
+      if (!ref || list.length < 3 || list.some(q => CM_BASE[q.u][0] !== CM_BASE[ref.u][0])) return null;
+      const w = allThan[2].toLowerCase(), all = [ref].concat(list), us = [...new Set(all.flatMap(q => q.mixed ? [q.big.u, q.small.u] : [q.u]))];
+      const unit = us.reduce((a, u) => (CM_BASE[u][1] || 1) < (CM_BASE[a][1] || 1) ? u : a, us[0]);
+      const conv = [...new Set(all.filter(q => q.u !== unit || q.mixed).map(q => q.mixed ? (q.small.u === unit && CU_F[`${q.big.u}>${unit}`] ? `${q.big.u}>${unit}` : null) : CU_F[`${q.u}>${unit}`] ? `${q.u}>${unit}` : null))];
+      if (conv.includes(null)) return null;
+      const facts = conv.map(k => { const [a, b] = k.split('>'); return `1 ${a} = ${fmt(CU_F[k])} ${b}`; });
+      const inU = q => q.u === unit && !q.mixed ? cmNb(q.lab) : `${cmNb(q.lab)} (☐ ${unit})`;
+      const make = gn <= 3 ? [{ text: attr === 'mass' || qAttr === 'mass' ? `Put ${cmNb(ref.lab)} of weights on one side of a balance.` : `Cut a strip ${cmNb(ref.lab)} long. Lay it on the table.` },
+        { text: attr === 'mass' || qAttr === 'mass' ? `Put each mass on the other side, 1 at a time. Does that side go down?` : `Lay each length next to it from the same start. Does it go further?` }] : [];
+      const see = [];
+      if (facts.length) see.push({ text: `Use the same unit. ${facts.join('. ')}.${ref.u !== unit || ref.mixed ? ` Write ${cmNb(ref.lab)} in ${unit}: ☐ ${unit}.` : ''}` });
+      list.forEach(q => see.push({ text: `Is ${inU(q)} ${w} than ${cmNb(ref.lab)}?` }));
+      see.push({ text: `So circle each one that is ${w} than ${cmNb(ref.lab)}.` });
+      return out('all-than', make, see, { text: `${facts.length ? facts.join('. ') + '. ' : ''}Check each one: is it ${w} than ${cmNb(ref.lab)}? Circle it.` });
+    }
+    if (qs.length >= 2 && qs.length <= 4 && qAttr && qs.every(q => CM_BASE[q.u][0] === qAttr) && (sym ? qs.length === 2 : true) && (sym || ask || ordM)) {
+      const base = qAttr === 'cube' || qAttr === 'cap' && qs.every(q => q.u === 'cup') ? null : qAttr;
+      // the smallest unit among them is the one to compare in
+      const units = [...new Set(qs.flatMap(q => q.mixed ? [q.big.u, q.small.u] : [q.u]))];
+      let unit = units.reduce((a, u) => (CM_BASE[u][1] || 1) < (CM_BASE[a][1] || 1) ? u : a, units[0]);
+      const sameBig0 = qs.length === 2 && qs.every(q => q.mixed) && qs[0].big.n === qs[1].big.n && qs[0].big.u === qs[1].big.u;
+      const need = sameBig0 ? [] : qs.filter(q => q.mixed || q.u !== unit);
+      if (need.some(q => !(q.mixed ? CU_F[`${q.big.u}>${q.small.u}`] && q.small.u === unit : CU_F[`${q.u}>${unit}`]))) return null;
+      const facts = [...new Set(need.map(q => q.mixed ? `1 ${q.big.u} = ${fmt(CU_F[`${q.big.u}>${q.small.u}`])} ${q.small.u}` : `1 ${q.u} = ${fmt(CU_F[`${q.u}>${unit}`])} ${unit}`))];
+      const inU = q => q.u === unit && !q.mixed ? cmNb(q.lab) : `${cmNb(q.lab)} = ☐ ${unit}`;
+      const vals = qs.map(q => q.v), mx = Math.max(...vals);
+      const who = q => { const i = qs.indexOf(q); return names.length === qs.length && !/^[A-D]$/.test(names[i] || 'A') ? `${the(names[i])} (${cmNb(q.lab)})` : cmNb(q.lab); };
+      const labs = qs.map((q, i) => names.length === qs.length && /^[A-D]$/.test(names[i]) ? `${names[i]}: ${q.lab}` : names.length === qs.length ? `${names[i]}: ${q.lab}` : q.lab);
+      const bars = () => attr === 'height' && /tall|height/i.test(t) ? cmTall(qs.map((q, i) => ({ lab: labs[i], f: null }))) : cmStrips(qs.map((q, i) => ({ lab: labs[i], f: null })), { foot: 'start' });   // the ends are left for the child: no answer shown
+      const sameBig = qs.length === 2 && qs.every(q => q.mixed) && qs[0].big.n === qs[1].big.n && qs[0].big.u === qs[1].big.u;
+      // Make it (K-3 always)
+      const make = [];
+      const ex = qs.map(q => cmNb(q.lab));
+      if (facts.length) make.push({ text: qAttr === 'length' ? `${facts.join('. ')}. ${(need[0].mixed ? need[0].big.u : need[0].u) === 'km' ? '1 km is as long as 1,000 meter sticks end to end.' : `Lay a ${need[0].mixed ? need[0].big.u === 'm' ? 'meter stick' : 'ruler' : need[0].u === 'm' ? 'meter stick' : need[0].u === 'cm' ? '1 cm cube' : 'ruler'} next to a tape measure to see it.`}` : qAttr === 'mass' ? `${facts.join('. ')}. A 1 kg bag balances ten 100 g weights.` : `${facts.join('. ')}. A 1 L bottle fills a jug to 1,000 mL.` });
+      if (qAttr === 'cube' || qs.every(q => q.u === 'cube')) make.push({ text: names.length === qs.length ? `Put ${the(names[0])} on a balance. Add cubes to the other side until it is level.` : `Make a tower of cubes for each: ${glue(ex)}.` }, { text: names.length === qs.length ? `Do the same for ${glue(names.slice(1).map(the))}. Count the cubes each time.` : `Stand the towers side by side.` });
+      else if (qs.every(q => q.u === 'cup')) make.push({ text: `Put out the cups in 2 rows: ${glue(ex)}.` }, { text: `Match the cups 1 to 1. Does one row have cups left over?` });
+      else if (qAttr === 'length' && units.length === 1 && unit === 'cm' && mx <= 300) make.push({ text: `Make a cube train for each: ${glue(ex)}. 1 cube is 1 cm.` }, { text: `Line the trains up at the same start line.` }, { text: `Look at the other ends. Which goes further?` });
+      else if (qAttr === 'length' && units.length === 1 && unit === 'm' && Math.max(...qs.map(q => q.n)) <= 10) make.push({ text: `Lay meter sticks end to end for each: ${glue(ex)}.` }, { text: `Start both rows at the same line. Which row goes further?` });
+      else if (qAttr === 'length') make.push({ text: `Find each length on a tape measure: ${glue(ex)}.` }, { text: `Which one is further along the tape?` });
+      else if (qAttr === 'mass' && sameBig) make.push({ text: `Make 2 bags: ${cmNb(qs[0].big.raw)} and ${cmNb(qs[0].small.raw)} in one, ${cmNb(qs[1].big.raw)} and ${cmNb(qs[1].small.raw)} in the other. The ${qs[0].big.u} part is the same.` }, { text: `Put ${cmNb(qs[0].small.raw)} of weights on one side of a balance and ${cmNb(qs[1].small.raw)} on the other. Which side goes down?` });
+      else if (qAttr === 'mass' && units.length === 1 && unit === 'kg' && Math.max(...qs.map(q => q.n)) <= 10) make.push({ text: `Put 1 kg bags on a balance: ${glue(ex)}${qs.length === 2 ? ', one on each side' : ''}.` }, { text: `Which side goes down? Down is heavier.` });
+      else if (qAttr === 'mass' && qs.length === 2 && Math.max(...qs.map(q => q.v)) <= 5 * (CM_BASE.kg[1] || 1000) / (CM_BASE.g[1] || 1)) make.push({ text: `Put ${ex[0]} of weights on one side of a balance and ${ex[1]} on the other.` }, { text: `Which side goes down? Down is heavier.` });
+      else if (qAttr === 'mass') make.push({ text: `Find each mass on a scale: ${glue(ex)}.` }, { text: `Which one turns the pointer further?` });
+      else if (qAttr === 'cap' && units.length === 1 && unit === 'L' && Math.max(...qs.map(q => q.n)) <= 10) make.push({ text: `Fill 1 L bottles for each: ${glue(ex)}.` }, { text: `Pour each into a bucket the same size. Which water is higher?` });
+      else if (qAttr === 'cap') make.push({ text: `Fill a measuring jug to each amount: ${glue(ex)}. Use a jug for each.` }, { text: `Stand the jugs side by side. Which water is higher?` });
+      // See it
+      const see = facts.length ? [{ text: `Use the same unit. ${facts.join('. ')}.` }].concat(need.map(q => ({ text: `Write ${inU(q).replace(/ = ☐/, ' in ' + unit + ': ☐')}.`.replace(/ in (\w+): ☐ \1\./, ` in $1: ☐ $1.`) }))) : [];
+      const W2 = { mass: ['heavier', 'lighter'], length: ['longer', 'shorter'], height: ['taller', 'shorter'], cap: ['more', 'less'], vol: ['more', 'less'], cube: ['more', 'fewer'] }[attr === 'height' && /tall|height/i.test(t) ? 'height' : qAttr] || ['more', 'less'];
+      if (sym) {
+        if (sameBig) see.push({ text: `Write both in a ${qs[0].big.u} | ${qs[0].small.u} chart, one under the other.`, pic: () => cmChart(qs, labs) });
+        else see.push({ text: `Draw a bar for each from the same start.`, pic: base ? bars : undefined });
+        if (sameBig) see.push({ text: `The ${qs[0].big.u} are the same: ${cmNb(qs[0].big.raw)}. Compare the ${qs[0].small.u}: ${cmNb(qs[0].small.raw)} and ${cmNb(qs[1].small.raw)}.` });
+        else see.push({ text: `Compare ${who(qs[0])} and ${who(qs[1])}${facts.length ? ' in ' + unit : ''}. Which is ${W2[0]}? Or are they the same?` });
+        see.push({ text: `So write <, > or =. The open side faces the ${{ mass: 'heavier', length: 'longer', height: 'taller' }[qAttr] || 'greater'} one.` });
+        return out('symbol', make, see, { text: `${facts.length ? facts.join('. ') + '. ' : ''}Compare ${glue(qs.map(who))}. Write <, > or =.`, pic: base ? bars : undefined });
+      }
+      if (ordM) {
+        const st = ordSt, first = st || (ask ? ask[3] : '');
+        if (!first) return null;
+        const opp = { shortest: attr === 'height' ? 'tallest' : 'longest', longest: 'shortest', tallest: 'shortest', lightest: 'heaviest', heaviest: 'lightest', least: 'most', most: 'least', smallest: 'greatest', greatest: 'smallest' }[first] || 'last';
+        see.push({ text: `Draw a bar for each from the same start.`, pic: base ? bars : undefined },
+          { text: `Find the ${first}. Write it first.` }, { text: qs.length > 3 ? `Find the ${first} of the rest. Write it next. Keep going.` : `Find the ${first} of the other 2. Write it next.` },
+          { text: `So the one left is the ${opp}. Write it last.` });
+        return out('order', make, see, { text: `${facts.length ? facts.join('. ') + '. ' : ''}Compare ${glue(ex)}. Start with the ${first}.`, pic: base ? bars : undefined });
+      }
+      if (ask) {
+        see.push({ text: `Draw a bar for each from the same start.`, pic: base ? bars : undefined });
+        qs.forEach(q => see.push({ text: `Is ${who(q)} the ${ask[3].replace(/ capacity$/, '').replace(/ (water|volume)$/, '')} one?` }));
+        see.push({ text: `So circle ${oneW(ask[3])}.${orSame}` });
+        return out('pick-amount', make, see, { text: `${facts.length ? facts.join('. ') + '. ' : ''}Compare ${glue(qs.map(who))}. Which is ${ask[3].replace(/^greatest capacity/, 'the greatest')}?`, pic: base ? bars : undefined });
+      }
+      return null;
+    }
+    // ---- pictures: the card shows the things (no amounts in the words)
+    if (qs.length) return null;
+    if (!attr) return null;
+    if (sym && attr === 'cubes') {   // G4: shapes made of cubes
+      if (letters.length !== 2) return null;
+      const make = [{ text: 'Build shape A and shape B with cubes, like the card.' }, { text: 'Take each cube off as you count it. Put the 2 piles side by side.' }];
+      const see = [{ text: 'Count the cubes in A. Write the number under it.' }, { text: 'Count the cubes in B. Write the number under it.' }, { text: 'Compare the 2 numbers. Which volume is greater? Or are they the same?' }, { text: 'So write <, > or =. The open side faces the greater volume.' }];
+      return out('symbol-cubes', make, see, { text: 'Count the cubes in A and in B. Write <, > or =.' });
+    }
+    const two = names.length >= 2 ? names : null;
+    if (sym && !two) return null;
+    if (/\bmeans?\b/i.test(t)) return null;
+    let m1;
+    if ((m1 = /^Compare the (.+?) and 1 m\. Circle taller or shorter\.?/i.exec(t))) {
+      const n = the(m1[1]);
+      return out('meter', [{ text: `Stand a meter stick next to ${n} on the same floor.`, pic: () => cmTall([{ lab: m1[1], f: null }, { lab: '1 m stick', f: null }]) }, { text: `Look at the tops. Which one reaches higher?` }],
+        [{ text: `Look at the card. ${n.replace(/^the/, 'The')} and the 1 m stick stand on the same floor.`, pic: () => cmTall([{ lab: m1[1], f: null }, { lab: '1 m stick', f: null }]) }, { text: `Is the top of ${n} above or below the top of the meter stick?` },
+          { text: `So circle taller if it is above, shorter if it is below.` }], { text: `Is the top of ${n} above or below the top of the meter stick?` });
+    }
+    if ((m1 = /^Circle all the (\w+) with (more|less) (water|juice) than ([A-D])\.?\s*((?:[A-D]\s*){2,4})$/i.exec(t))) {
+      const ref = m1[4], others = m1[5].trim().split(/\s+/), hi = m1[2].toLowerCase() === 'more' ? 'higher' : 'lower';
+      return out('water-than', [{ text: `Pour the water from each glass into cups the same size.` }, { text: `Stand cup ${ref} next to each of the others. Is its water line ${hi}?` }],
+        [{ text: `Look at the water in glass ${ref}. Draw a line across at its water line.`, pic: () => cmCups([ref].concat(others)) }].concat(others.map(o => ({ text: `Is the water line in ${o} ${hi} than in ${ref}?` })), [{ text: `So circle each glass with ${m1[2].toLowerCase()} ${m1[3]} than ${ref}.` }]),
+        { text: `Compare each water line with ${ref}. Is it ${hi}?` });
+    }
+    if (!two && !(quick || ask || /match (?:the )?\w+/i.test(t) && (wordCh.length >= 2 || pairQ))) return null;
+    const wordQ = !ask && (wordCh.length >= 2 || pairQ);
+    let N = two ? two.map(the) : ['the 2 things'];
+    let matchTgt = false;
+    if (wordQ && !two) { const mt = /match (?:the )?(\w+)/i.exec(t); if (!mt) return null; N = [the(mt[1])]; matchTgt = true; }
+    const cubeLabs = svgt.filter(x => /^\d+ cubes?$/.test(x)), scaleU = svgt.filter(x => /^(g|mL|kg|L)$/.test(x)), cmLabs = svgt.filter(x => /^\d+ (cm|m)$/.test(x));
+    if (scaleU.length && svgt.length > 6) {   // a scale or a jug on the card for each one: read it first
+      if (!two || two.length < 2) return null;
+      const u = scaleU[0], make = [];
+      if (gn <= 3) make.push({ text: attr === 'mass' ? `Put ${N[0]} on a scale. Read the pointer.` : `Pour ${N[0]} into a measuring jug. Read the water line.` }, { text: `Do the same for ${glue(N.slice(1))}.` });
+      const see = N.map(n => ({ text: attr === 'mass' ? `Read the scale for ${n}: ☐ ${u}.` : `Read the water line in ${n}: ☐ ${u}.` }));
+      if (sym) see.push({ text: 'So write <, > or =. The open side faces the greater amount.' });
+      else if (ask) see.push({ text: `So circle ${oneW(ask[3])}: the ${ask[2] > 0 ? 'greater' : 'smaller'} number.` });
+      else return null;
+      return out('read-and-compare', make, see, { text: `Read each one in ${u}. Compare the numbers.` });
+    }
+    const sayAsk = ask ? ask[3] : '';
+    if (!sym && !ask && !wordQ && !ordM) return null;
+    const make = [], see = [];
+    const pair = two && two.length === 2;
+    if (attr === 'mass') {
+      if (cubeLabs.length && two && cubeLabs.length === two.length) {
+        make.push({ text: `Put ${N[0]} on a balance. Add cubes to the other side until it is level.` }, { text: `Do the same for ${glue(N.slice(1))}. Count the cubes each time.` });
+        N.forEach(n => see.push({ text: `How many cubes balance ${n}? Read the card.` }));
+        see.push({ text: ordM ? `So more cubes is heavier. Write the letters in order.` : wordQ ? `So more cubes is heavier, fewer cubes is lighter. Circle the word for ${N[0]}.` : `So more cubes is heavier. Circle the ${sayAsk} one.` });
+        return out('balance-cubes', make, see, { text: `Count the cubes for each one. More cubes is heavier.` });
+      }
+      const beam = el && el.querySelector('svg line[stroke-width="7"]');
+      if (!beam) {   // no scale on the card: think about lifting them
+        if (!quick && two && two.every(n => /^[A-D]$/.test(n))) return null;
+        make.push({ text: pair ? `Hold ${N[0]} in one hand and ${N[1]} in the other.` : 'Hold one in each hand.' }, { text: 'Which one pulls your hand down more? That one is heavier.' }, { text: 'Check: put them on a balance scale. Down is heavier.', pic: () => cmBalance({ l: pair ? two[0] : '', r: pair ? two[1] : '' }) });
+        if (two) N.forEach(n => see.push({ text: `Think about ${n}. Is it hard or easy to lift?` })); else see.push({ text: 'Think: which one is harder to lift? Harder to lift is heavier.' });
+        if (ordM || wordQ) return null;
+        see.push({ text: `So circle the ${sayAsk} one: it is ${ask && ask[2] > 0 ? 'harder' : 'easier'} to lift.` });
+        return out('lift', make, see, { text: ask && ask[2] > 0 ? 'Think: which one is harder to lift? Harder to lift is heavier.' : 'Think: which one is easier to lift? Easier to lift is lighter.' });
+      }
+      make.push({ text: pair ? `Put ${N[0]} on one side of a balance scale and ${N[1]} on the other.` : two ? `Put 2 of them on a balance scale. Then try another 2.` : `Put the 2 things on a balance scale, one on each side.`, pic: () => cmBalance({ l: pair ? two[0] : '', r: pair ? two[1] : '' }) },
+        { text: 'Let go. Which side goes down? Which side goes up?' }, { text: 'Down is heavier. Up is lighter.' });
+      see.push({ text: 'Look at the scale on the card. Down is heavier. Up is lighter.', pic: () => cmBalance({ tilt: -1, rule: true }) });
+      if (two) N.forEach(n => see.push({ text: `Is the side with ${n} down or up?` })); else if (matchTgt) see.push({ text: `Find the side with ${N[0]}. Is it down, up or level?` }); else see.push({ text: 'Which side is down? Which side is up?' });
+      see.push({ text: wordQ ? `So circle the ${matchTgt ? 'words' : 'word'} for ${N[0]}: down is heavier, up is lighter${wordCh.some(w => /same/i.test(w)) ? ', level is the same mass' : ''}.` : ordM ? 'So write the letters in order.' : `So circle the ${sayAsk} one: its side is ${ask && ask[2] > 0 ? 'down' : 'up'}.` });
+      return out(wordQ ? 'balance-word' : 'balance', make, see, { text: `Look at the scale. Down is heavier. Up is lighter. Which side is ${ask && ask[2] < 0 ? 'up' : 'down'}?`, pic: () => cmBalance({ tilt: -1, rule: true }) });
+    }
+    if ((attr === 'length' || attr === 'height') && gn >= 3) return null;
+    if (attr === 'length' || attr === 'height') {
+      const H = attr === 'height', end = H ? 'top' : 'end', fur = H ? 'reaches higher' : 'goes further';
+      const trains = /cube|train|tower/i.test(t + ' ' + cardTxt) && !/\bcm\b/.test(t);
+      const many = two && two.length > 2 || !two && !!ordM;
+      if (H) make.push({ text: pair ? `Stand ${N[0]} and ${N[1]} side by side on the same floor.` : many ? `Stand them side by side on the same floor.` : `Stand the 2 things side by side on the same floor.`, pic: () => cmTall((two || ['', '']).map(l => ({ lab: l, f: null }))) });
+      else make.push({ text: pair ? `Lay ${N[0]} and ${N[1]} side by side${trains ? '' : ' (or paper strips cut to the same lengths)'}.` : many ? `Lay them side by side.` : `Lay the 2 things side by side.` },
+        { text: 'Line up one end of each at the same start line.', pic: () => cmStrips((two || ['', '']).map(l => ({ lab: l, f: null })), { foot: 'start line' }) });
+      make.push({ text: `Look at the ${H ? 'tops' : 'other ends'}. Which one ${fur}?` });
+      const rule = () => H ? cmTall((two || ['', '']).map(l => ({ lab: l, f: null }))) : cmStrips((two || ['', '']).map(l => ({ lab: l, f: null })), { foot: 'start line' });
+      see.push({ text: H ? 'Look at the card. They stand on the same floor.' : 'Look at the card. They start at the same line.', pic: rule });
+      if (trains && two && !cmLabs.length) N.forEach(n => see.push({ text: `Count the cubes in ${n}.` }));
+      else if (cmLabs.length && two && cmLabs.length === two.length) N.forEach(n => see.push({ text: `Read the length of ${n} on the card.` }));
+      else if (two) N.forEach(n => see.push({ text: `Put your finger on the ${end} of ${n}.` }));
+      else see.push({ text: `Put your finger on the ${end} of each one.` });
+      if (ordM) { const st = ordSt; if (!st) return null;
+        see.push({ text: `Find the ${st}. Write its letter first.` }, { text: `So write the other letters in order after it.` });
+        return out('line-up-order', make, see, { text: `Look at where each one ends. Start with the ${st}.`, pic: rule }); }
+      see.push({ text: wordQ ? `So the one that ${fur} is ${H ? 'taller' : 'longer'}. Circle the word for ${N[0]}.` : `So circle the ${sayAsk} one: it ${ask && ask[2] > 0 ? fur : H ? 'has the lower top' : 'ends nearer the start'}.` });
+      return out(wordQ ? 'line-up-word' : 'line-up', make, see, { text: `They start at the same ${H ? 'floor' : 'line'}. Look at the ${H ? 'tops' : 'ends'}. Which one ${ask && ask[2] < 0 ? (H ? 'is lower' : 'ends first') : fur}?`, pic: rule });
+    }
+    if (attr === 'cap') {
+      const cups = /cups?/i.test(cardTxt + ' ' + t);
+      if (cups) { make.push({ text: `Fill ${pair ? N[0] : 'each one'} with small cups of water. Count each cup.` }, { text: pair ? `Do the same for ${N[1]}.` : 'Count the cups for each one.' }, { text: 'More cups means it holds more.' });
+        (two ? N : ['each one']).forEach(n => see.push({ text: `Count the cups that fill ${n}.` })); }
+      else { make.push({ text: pair ? `Fill ${N[0]} with water. Pour it into ${N[1]}.` : `Fill one with water. Pour it into the other.` }, { text: `Does it spill over? Then the first one holds more. Is there room left? Then the second one holds more.` });
+        see.push({ text: 'Look at the containers on the card. Which one is bigger inside?', pic: () => cmCups(two || ['', '']) }); if (pair) see.push({ text: `Think: fill ${N[0]} and pour it into ${N[1]}. Does it spill?` }); }
+      if (ordM) { const st = ordSt; if (!st) return null; see.push({ text: `So start with the ${st}. Write the letters in order.` }); }
+      else see.push({ text: sym ? 'So write <, > or =. The open side faces the one that holds more.' : `So circle the one with the ${sayAsk.replace(/^the /, '') || 'greater capacity'}.` });
+      return out('capacity', make, see, { text: cups ? 'Count the cups for each one. More cups holds more.' : 'Which one is bigger inside? Which one holds more?' });
+    }
+    if (attr === 'vol' && gn >= 3 && !/water|juice|glass|jug/i.test(t)) {   // G3-G5: solids made of cubes
+      if (!two || !two.every(n => /^[A-D]$/.test(n)) || !ask) return null;
+      const make = [{ text: `Build ${glue(two.map(n => 'shape ' + n))} with cubes, like the card.` }, { text: 'Count the cubes in each shape. More cubes is a greater volume.' }];
+      const see = two.map(n => ({ text: `Count the cubes in ${n}. Write ☐ cm³ under it.` }));
+      see.push({ text: `So circle the shape with the ${sayAsk}: it has ${two.length === 2 ? (ask[2] > 0 ? 'more' : 'fewer') : (ask[2] > 0 ? 'the most' : 'the fewest')} cubes.` });
+      return out('pick-cubes', make, see, { text: 'Count the cubes in each shape. More cubes is a greater volume.' });
+    }
+    if (attr === 'vol') {
+      const liq = /juice/i.test(t) ? 'juice' : 'water';
+      make.push({ text: pair ? `Pour the ${liq} from ${N[0]} into a cup. Pour the ${liq} from ${N[1]} into a cup the same size.` : `Pour the ${liq} from each one into cups the same size.` }, { text: 'Stand the cups side by side. Which water line is higher?' });
+      see.push({ text: 'Look at the water in each one on the card.', pic: () => cmCups(two || ['', '']) });
+      if (two) N.forEach(n => see.push({ text: `Where is the water line in ${n}?` }));
+      if (ordM) { const st = ordSt; if (!st) return null; see.push({ text: `So start with the ${st} water. Write the letters in order.` }); }
+      else see.push({ text: sym ? 'So write <, > or =. The open side faces the one with more water.' : wordQ ? `So the higher water line has more water. Circle the word for ${N[0]}.` : `So circle ${oneW(liq === 'juice' ? sayAsk.replace('water', 'juice') : sayAsk)}: its line is ${ask && ask[2] > 0 ? 'higher' : 'lower'}.${orSame}` });
+      return out('water', make, see, { text: 'Look at the water lines. The higher line has more water.', pic: () => cmCups(two || ['', '']) });
+    }
+    return null;
+  } });
 
   /* ---------------------------------------------------------------- API */
   // the problem's own words (no answers, no buttons), as text

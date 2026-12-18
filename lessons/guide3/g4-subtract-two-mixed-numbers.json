@@ -112,10 +112,10 @@
   {
    "n": 13,
    "say": "Check if 6/14 is enough to take 11/14.",
-   "ask": "Is Kim right?",
+   "ask": "Is Khadija right?",
    "look_for": {
     "right": "No. 1 9/14",
-    "mistake": "Agrees with Kim: takes 6 from 11."
+    "mistake": "Agrees with Khadija: takes 6 from 11."
    }
   },
   {
@@ -184,10 +184,10 @@
   {
    "n": 21,
    "say": "Check if 6/14 is enough to take 11/14.",
-   "ask": "Is Kim right?",
+   "ask": "Is Khadija right?",
    "look_for": {
     "right": "No. 1 9/14",
-    "mistake": "Agrees with Kim: takes 6 from 11."
+    "mistake": "Agrees with Khadija: takes 6 from 11."
    }
   },
   {

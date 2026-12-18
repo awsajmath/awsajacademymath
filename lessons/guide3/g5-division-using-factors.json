@@ -213,14 +213,14 @@
    "say": "Check that each pair of numbers multiplies to 16.",
    "ask": "Who is correct?",
    "look_for": {
-    "right": "Dora. 4 × 4 = 16, but 10 × 6 = 60. 2,560 ÷ 4 = 640, 640 ÷ 4 = 160.",
+    "right": "Dana. 4 × 4 = 16, but 10 × 6 = 60. 2,560 ÷ 4 = 640, 640 ÷ 4 = 160.",
     "mistake": "Choosing Mo because 10 + 6 = 16."
    }
   },
   {
    "n": 25,
-   "say": "Check if Tommy's numbers multiply to 15.",
-   "ask": "Is Tommy correct?",
+   "say": "Check if Tamim's numbers multiply to 15.",
+   "ask": "Is Tamim correct?",
    "look_for": {
     "right": "b) 15 = 3 × 5 (5 × 10 = 50). 4,320 ÷ 15 = 288",
     "mistake": "Choosing a) because 5 + 10 = 15."

@@ -81,7 +81,7 @@ L = dict(
              a="True. False (volume is cm³). True."),
         dict(stars=3, prompt="Draw a solid with a volume of 8 cubes.", svg=iso_dots(12, 7, s=34), a="Any solid of 8 cubes, e.g. a 2 by 2 by 2 cube."),
         dict(stars=3, work=True, multistep=True,
-             prompt="Sam builds a tower of 6 cubes. Ali builds a tower of 9 cubes. They join the towers. Find the volume. Each cube is 1 cm³.",
+             prompt="Saad builds a tower of 6 cubes. Ali builds a tower of 9 cubes. They join the towers. Find the volume. Each cube is 1 cm³.",
              a="6 + 9 = 15. The volume is 15 cm³."),
     ],
     exit=[
@@ -180,7 +180,7 @@ attach(L, {
         N("In this problem we draw a solid.", "★★★ Join the dots to draw cubes: 8 cubes, e.g. 2 by 2 by 2.", ["Build it with 8 cubes first.", "Draw 1 cube on the dots.", "Add cubes next to it.", "Count: 8."],
           "Frame: “My solid has a volume of 8 cubes.”", "Build first, then draw the front row only.", "Drawing 8 faces, not 8 cubes. Response: “Count cubes.”",
           tell="“Build it first. Then draw it.”", reveals="Links building and drawing. Skip if overloaded.", tools=[V(2, 2, 2), {"k": "dots"}]),
-        N("In this problem we solve a 2-step problem.", "★★★ The towers join, so the cubes add: 6 + 9 = 15 cm³.", ["Sam: 6 cubes.", "Ali: 9 cubes.", "Add: 15.", "Write 15 cm³."],
+        N("In this problem we solve a 2-step problem.", "★★★ The towers join, so the cubes add: 6 + 9 = 15 cm³.", ["Saad: 6 cubes.", "Ali: 9 cubes.", "Add: 15.", "Write 15 cm³."],
           "Frame: “The volume is ___ cm³.”", "Build 2 towers and join them.", "Writing 3 (subtracting). Response: “Join means put together.”",
           tell="“Join the towers. Add the cubes.”", reveals="Volume is additive. Skip if overloaded.", tools=[V(1, 1, 6), V(1, 1, 9)]),
     ],

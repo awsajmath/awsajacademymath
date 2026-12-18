@@ -23,7 +23,7 @@
   {"n": 21, "say": "Count the squares in A and B.", "ask": "Which shape has the greater area?", "look_for": {"right": "B, 9 squares", "mistake": "Picks A because it is longer."}},
   {"n": 22, "say": "There can be more than 1 answer.", "ask": "Which shapes have an area of 6?", "look_for": {"right": "a and c", "mistake": "Circles only a: stops at the first shape with 6 squares."}},
   {"n": 23, "say": "Count A and B first, then read each line.", "ask": "What is the area of B?", "look_for": {"right": "True, False, True", "mistake": "Circles True for line 2: does not count B."}},
-  {"n": 24, "say": "Teddy says a longer shape always has a greater area.", "ask": "Is Teddy right?", "look_for": {"right": "No: A covers 7 squares and B covers 9.", "mistake": "Agrees with Teddy and does not count the squares."}},
+  {"n": 24, "say": "Talal says a longer shape always has a greater area.", "ask": "Is Talal right?", "look_for": {"right": "No: A covers 7 squares and B covers 9.", "mistake": "Agrees with Talal and does not count the squares."}},
   {"n": 25, "say": "Count the squares in A and B.", "ask": "Which has the greater area?", "look_for": {"right": "A (10 squares)", "mistake": "Circles B because it looks taller."}},
   {"n": 26, "say": "Count shape A, then shape B.", "ask": "Which shape has the greater area?", "look_for": {"right": "6 and 8, so A < B", "mistake": "Writes A > B: the sign faces the wrong way."}}
  ]}

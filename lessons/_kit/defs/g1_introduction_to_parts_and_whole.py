@@ -98,7 +98,7 @@ L = dict(
         dict(stars=3, prompt="Is the sun a part of the house? Circle Yes or No. Explain why.", work=choices(["Yes", "No"]) + '<div class="wline"></div>',
              a="No. The sun is not in the house. It is in the sky."),
         dict(stars=3, work=True, multistep=True,
-             prompt="Sam builds a tower. It has 4 red cubes and 3 blue cubes. Then Sam adds 2 green cubes. How many cubes are in the whole tower?",
+             prompt="Saad builds a tower. It has 4 red cubes and 3 blue cubes. Then Saad adds 2 green cubes. How many cubes are in the whole tower?",
              a="4 + 3 = 7 · 7 + 2 = 9 cubes"),
     ],
     exit=[
@@ -187,7 +187,7 @@ finish(L, {
           "Frame: “The sun is not a part because ___.”", "Look at the house picture.", "Circling Yes (it is in the picture). Response: “Is it in the house?”",
           tell="“Use the word whole.”", tools=[PW("house", ["door", "roof"])], reveals="Explains what makes a part."),
         N("In this problem we find the whole tower.", "The parts are 4, 3 and 2 cubes. Join them: 4 + 3 = 7, 7 + 2 = 9.", ["1. 4 + 3 = 7.", "2. 7 + 2 = 9.", "3. Write 9 cubes."],
-          "Frame: “The whole tower has ___ cubes.”", "Build it with cubes on the grid.", "Writing 7 (forgets the green). Response: “What did Sam add?”",
+          "Frame: “The whole tower has ___ cubes.”", "Build it with cubes on the grid.", "Writing 7 (forgets the green). Response: “What did Saad add?”",
           tell="“2 steps. Use the grid.”", tools=[PW("?", [4, 3, 2]), CU(9)], reveals="Joins 3 parts."),
     ],
     "exit": [

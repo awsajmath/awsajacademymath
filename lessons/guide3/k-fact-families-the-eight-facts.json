@@ -12,7 +12,7 @@
   {"n": 10, "say": "The whole is at the bottom.", "ask": "What goes in the boxes?", "look_for": {"right": "3 + 7 = 10, 10 − 3 = 7", "mistake": "Takes 3 as the whole (it is on top)."}},
   {"n": 11, "say": "Let's fix Tiny's fact.", "ask": "What goes in the box?", "look_for": {"right": "5 = 1 + 4", "mistake": "Leaves 4 as the whole: does not see 5 is the whole."}},
   {"n": 12, "say": "Let's write 2 subtract facts from counters.", "ask": "What are the 2 subtract facts?", "look_for": {"right": "7 − 4 = 3 and 7 − 3 = 4", "mistake": "Writes 4 − 7: puts the part first, not the whole."}},
-  {"n": 13, "say": "Let's check Jo.", "ask": "True or false?", "look_for": {"right": "True.", "mistake": "Says false: thinks a fact family has only 4 facts."}},
+  {"n": 13, "say": "Let's check Joud.", "ask": "True or false?", "look_for": {"right": "True.", "mistake": "Says false: thinks a fact family has only 4 facts."}},
   {"n": 14, "say": "Turn to page 3 and start at 1 star.", "ask": "What goes in the boxes?", "look_for": {"right": "2 + 1 = 3, 1 + 2 = 3", "mistake": "1: writes 1 for 2 + 1: takes away, not adds."}},
   {"n": 15, "say": "Start with the whole.", "ask": "What is your answer?", "look_for": {"right": "8 − 6 = 2, 8 − 2 = 6", "mistake": "Writing 14 (adding 8 and 6)."}},
   {"n": 16, "say": "Count each animal row.", "ask": "What is your answer?", "look_for": {"right": "3 + 5 = 8, 8 − 3 = 5", "mistake": "Writing 8 − 8."}},

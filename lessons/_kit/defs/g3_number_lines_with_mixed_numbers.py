@@ -50,7 +50,7 @@ L = dict(
              notes="ASK: 'Each interval?' (1/6.) 'First arrow: which whole number is before it?' (6.) Hop 4: 6 4/6. 'Second arrow?' (After 7.) Hop 1: 7 1/6."),
         dict(prompt="Draw arrows to 5 3/4 and 6 1/4.", svg=mline(4, 5, 7, w=480, fs=24, write=True), a="Arrows at the 3rd mark after 5 and the 1st mark after 6.",
              notes="ASK: 'What is each interval worth?' (1/4.) 'Where do we start for 5 3/4?' (At 5: hop 3.) 'For 6 1/4?' (At 6: hop 1.) Partners check each other's arrows."),
-        dict(prompt="Dexter says the line is split into thirds because there are 3 marks between 4 and 5. Is Dexter right?", svg=mline(4, 4, 5, w=480, fs=26),
+        dict(prompt="Dhiyab says the line is split into thirds because there are 3 marks between 4 and 5. Is Dhiyab right?", svg=mline(4, 4, 5, w=480, fs=26),
              work=choices(["Yes", "No"]) + f'<p class="frame">There are {BOX} intervals, so it shows {BOX}.</p>', a="No. 4 intervals: quarters.",
              notes="ASK: 'Count the marks or the intervals?' (Intervals.) Hop: 4. SAY: '3 marks make 4 intervals: quarters.'"),
     ],
@@ -98,7 +98,7 @@ L["guide"] = {
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Number lines and strips on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: read and write mixed numbers on a line. Leave the midpoint and estimating (★★★) until that is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>2 4/6. Shows: counts intervals from the whole number.</li><li>3 1/3 is to the left of the midpoint. Shows: position within a whole.</li></ul>
-<h4>Show call</h4><p>A line from 2 to 4 in quarters, arrow on the 2nd mark after 3. Sam says it is 3 3/4. “True or false?” (False. It is 3 2/4.)</p>""",
+<h4>Show call</h4><p>A line from 2 to 4 in quarters, arrow on the 2nd mark after 3. Saad says it is 3 3/4. “True or false?” (False. It is 3 2/4.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“It is between ___ and ___.” “It is ___ intervals after ___, so it is ___.”</p><h4>Support</h4><p>Number lines, fraction strips, a ruler.</p>""",
 }
@@ -139,7 +139,7 @@ for p, g in zip(L["wedo"], [
         watch="Arrow 3 hops after 6. Response: “5 3/4 starts at 5.”"),
     _gd(point="Count intervals, not marks.", say="“3 marks make how many spaces?”", student="“4 intervals: quarters.”",
         ell="Thumbs up or down, then the stem.", tier2="Hop and count.",
-        watch="Agreeing with Dexter. Response: “Hop the spaces.”"),
+        watch="Agreeing with Dhiyab. Response: “Hop the spaces.”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
     _gd(point="Fill missing fifths from 5.",
@@ -213,7 +213,7 @@ upgrade(L, {
         dict(intro="In this problem we fill in thirds from 1 to 3.", steps=["Each interval is 1 third.", "Count from 1: 1 and 1 third, 1 and 2 thirds, 2.", "Keep going: 2 and 1 third, 2 and 2 thirds."], tools=[NL(1, 3, 3)]),
         dict(intro="In this problem we read two arrows in sixths.", steps=["Each interval is 1 sixth.", "First arrow: 4 hops after 6.", "Second arrow: 1 hop after 7."], tools=[NL(6, 8, 6, marks=["6 4/6", "7 1/6"])]),
         dict(intro="In this problem we draw two arrows.", steps=["Each interval is 1 quarter.", "5 and 3 quarters: start at 5, hop 3.", "6 and 1 quarter: start at 6, hop 1."], tools=[NL(5, 7, 4)]),
-        dict(intro="In this problem we check Dexter's idea.", steps=["Count the marks between 4 and 5: 3.", "Hop the intervals: 4.", "4 intervals make quarters. Circle No."], tools=[NL(4, 5, 4)]),
+        dict(intro="In this problem we check Dhiyab's idea.", steps=["Count the marks between 4 and 5: 3.", "Hop the intervals: 4.", "4 intervals make quarters. Circle No."], tools=[NL(4, 5, 4)]),
     ],
     "youdo": [
         dict(intro="In this problem we fill in fifths after 5.", tools=[NL(5, 6, 5)]),

@@ -22,7 +22,7 @@
   "9eda6e0b06": "I count each side / on the *edge* once. | 2 + 2 + 2 + 2 / = [8]. / The perimeter is [8] cm.",
   "b82c8e24db": "A *closed* shape / has no gap. | [B] is closed. / I circle [B].",
   "3dc95301af": "I count each side / on the *edge* once. | 4 + 2 + 4 + 2 / = [12]. / The perimeter is [12] cm.",
-  "e843236640": "*Perimeter* is the edge, / not the squares inside. | Max counted [inside]. / The edge is [10] cm. / I circle [No].",
+  "d1dc99c95f": "*Perimeter* is the edge, / not the squares inside. | Majid counted [inside]. / The edge is [10] cm. / I circle [No].",
   "d92ea30ba6": "*Many shapes* / have a perimeter of 8. | A 2 by 2 square: / 2 + 2 + 2 + 2 / = [8] cm.",
   "2f92a7c50c": "Only a *closed* shape / has a perimeter. | An open shape has a [gap]. / I cannot go all the way [around]."
  }

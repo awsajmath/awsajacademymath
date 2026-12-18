@@ -163,7 +163,7 @@ L = dict(
         dict(prompt="Tiny says: “The line is 4 cubes long.” Is Tiny right? Circle Yes or No.", svg=meas("line", 5, units=["c", "gap", "c", "gap", "c", "gap", "c"], h=24),
              work=TFP, a="No. There are gaps. With no gaps, the line is 5 cubes long.",
              notes="ASK: 'Do the cubes touch?' (No, there are gaps.) Push them together with real cubes and count again."),
-        dict(prompt="Jo says: “The pen is 7 cubes long.” Is Jo right? Circle Yes or No.", svg=meas("pen", 5, n=7, start=2), work=TFP,
+        dict(prompt="Joud says: “The pen is 7 cubes long.” Is Joud right? Circle Yes or No.", svg=meas("pen", 5, n=7, start=2), work=TFP,
              a="No. The pen does not start level with the cubes. It is 5 cubes long.",
              notes="ASK: 'Where does the pen start? Where do the cubes start?' Move a finger down the start line. Count only the cubes under the pen: 5."),
     ],
@@ -176,14 +176,14 @@ L = dict(
              work=choices(["crayon", "straw"]), a="the straw (6 cubes is longer than 3 cubes)"),
         dict(stars=2, prompt="Tiny says: “The ribbon is 5 cubes long.” Is Tiny right? Circle Yes or No.", svg=meas("ribbon", 6, units=["c", "gap", "c", "gap", "c", "c", "gap", "c"]),
              work=TFP, a="No. There are gaps. With no gaps, the ribbon is 6 cubes long."),
-        dict(stars=3, wide=True, prompt="Ron says: “The car and the crayon are the same length.” Is Ron right? Circle Yes or No.",
+        dict(stars=3, wide=True, prompt="Rashid says: “The car and the crayon are the same length.” Is Rashid right? Circle Yes or No.",
              svg=svg.side_by_side(meas("car", 6, units=["clip"] * 3, h=48, label="car"), meas("crayon", 3, n=3, label="crayon"), gap=40), work=TFP,
              a="No. Both are 3 long, but a paper clip is longer than a cube. The car is longer."),
         dict(stars=3, prompt="Draw a ribbon 5 cubes long. Start at the line.", svg=draw_on(8), a="a ribbon from the start line to the end of cube 5"),
     ],
     exit=[
         dict(wide=True, prompt="Count the cubes. How long is the pencil?", svg=meas("pencil", 5, n=5), work=fr(CUBES.format("pencil")), a="5"),
-        dict(wide=True, prompt="Jo says: “The pen is 6 cubes long.” Is Jo right? Circle Yes or No.", svg=meas("pen", 4, n=6, start=2), work=TFP,
+        dict(wide=True, prompt="Joud says: “The pen is 6 cubes long.” Is Joud right? Circle Yes or No.", svg=meas("pen", 4, n=6, start=2), work=TFP,
              a="No. The pen does not start level. It is 4 cubes long."),
     ],
 )
@@ -207,8 +207,8 @@ L["guide"] = {
     "We Do": """<h4>Partner talk</h4><p>A lays real cubes under a classroom object, B checks: start level? no gaps? Then both count and say the sentence.</p>
 <h4>Watch for</h4><ul><li><b>Mixed objects:</b> “Use the same object every time.”</li><li><b>Gaps:</b> “Push them together, then count.”</li><li><b>Not level:</b> “Where does the pen begin?”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep real cubes on the tables. Read each question aloud.</p>
-<h4>Skip if overloaded</h4><p>Protect: measure in cubes and say “___ cubes long.” Leave the paper clips and Ron (different units) until cube measuring is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>The pencil is 5 cubes long. Shows: measures and uses the unit.</li><li>Jo is wrong: the pen does not start level, it is 4 cubes long. Shows: checks the start.</li></ul>
+<h4>Skip if overloaded</h4><p>Protect: measure in cubes and say “___ cubes long.” Leave the paper clips and Rashid (different units) until cube measuring is secure.</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>The pencil is 5 cubes long. Shows: measures and uses the unit.</li><li>Joud is wrong: the pen does not start level, it is 4 cubes long. Shows: checks the start.</li></ul>
 <h4>Show call</h4><p>Lay cubes with a gap under an object. “Is this right? What must we fix before we count?” (Close the gaps, start level.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“The ___ is ___ cubes long.”</p><h4>Support</h4><p>Real interlocking cubes and paper clips on the tables.</p>""",
@@ -262,11 +262,11 @@ for p, g in zip(L["wedo"], [
         point="Gaps leave parts of the length not counted, so the number is too small.", say="“Push them together. Any gaps?”", student="“No. There are gaps.”",
         ell="Teach “gap” with a hand space.", tier2="Lay real cubes with gaps, then close them and count.",
         watch="Saying yes because there are 4 cubes. Response: “Do they cover the whole line?”"),
-    _gd(intro="In this problem we check Jo. Look at the start.",
+    _gd(intro="In this problem we check Joud. Look at the start.",
         steps=["Find the start of the pen.", "Find the start of the cubes.", "Not level: circle No.", "Count only the cubes under the pen: 5."],
         point="Measure from the start of the object, or extra cubes get counted.", say="“Where does the pen begin?”", student="“No. The pen does not start level.”",
         ell="Teach “start level” with two hands lined up.", tier2="Run a finger down the dashed start line.",
-        watch="Agreeing with Jo. Response: “Is the first cube under the pen?”"),
+        watch="Agreeing with Joud. Response: “Is the first cube under the pen?”"),
 ]): p["guide"] = g
 _yd = [
     dict(intro="In this problem we measure a crayon.", n=4, what="crayon"),
@@ -290,7 +290,7 @@ for p, g in zip(L["youdo"][3:], [
     _gd(intro="In this problem we check Tiny. Look at the gaps.", steps=["Do the cubes touch? No.", "Circle No.", "With no gaps it is 6 cubes."],
         point="★★ Gaps make the count too small.", ell="Frame: “No. There are gaps.”", tier2="Lay real cubes with gaps, then push them together.",
         tell="“Look for gaps.”", watch="Circling Yes. Response: “Do the cubes cover the whole ribbon?”"),
-    _gd(intro="In this problem we check Ron. Look at the units.",
+    _gd(intro="In this problem we check Rashid. Look at the units.",
         steps=["Car: 3 paper clips.", "Crayon: 3 cubes.", "A paper clip is longer than a cube.", "Circle No: the car is longer."],
         point="★★★ To compare, use the same unit.", ell="Frame: “No. The units are different.”", tier2="Hold a paper clip next to a cube.",
         tell="“Are the units the same?”", watch="Saying yes because 3 = 3. Response: “3 what? 3 paper clips and 3 cubes.”", reveals="Knows the unit matters. Skip if overloaded."),
@@ -302,7 +302,7 @@ for p, g in zip(L["exit"], [
     _gd(intro="In this problem we measure a pencil.", steps=["Check: start level.", "Count the cubes.", "Write 5."],
         point="Measure and say the unit.", reveals="5. Measures with cubes.", ell="Read the question aloud.", tier2="Read aloud; no prompting.",
         watch="Writing 6. Note it; do not correct during the exit ticket."),
-    _gd(intro="In this problem we check Jo. Look at the start.", steps=["Find the start of the pen.", "Is it level with the cubes? No.", "Circle No."],
+    _gd(intro="In this problem we check Joud. Look at the start.", steps=["Find the start of the pen.", "Is it level with the cubes? No.", "Circle No."],
         point="Measure from the start.", reveals="No: not level, it is 4 cubes long.", ell="Read the question aloud.", tier2="Read aloud; no prompting.",
         watch="Circling Yes. Note it for tomorrow."),
 ]): p["guide"] = g
@@ -536,7 +536,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='fingers', prompt='Show how many cubes with your fingers or a card.', choices=[3, 4, 5], answer=4, correct_when='Shows 4 (fingers or the 4 card): 4. The ribbon is 4 cubes long.', tool={'k': 'unitmeasure', 'mode': 'length', 'unit': 'cubes', 'units': True, 'items': [{'name': 'ribbon', 'len': 4, 'color': 'red'}]}),
         dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): No. Tiny used different objects. Use the same object every time.', tool={'k': 'unitmeasure', 'mode': 'length', 'unit': 'cubes', 'units': True, 'items': [{'name': 'line', 'len': 5, 'color': 'blue'}]}),
         dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): No. There are gaps. With no gaps, the line is 5 cubes long.', tool={'k': 'unitmeasure', 'mode': 'length', 'unit': 'cubes', 'units': True, 'items': [{'name': 'line', 'len': 5, 'color': 'blue'}]}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Jo right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): No. The pen does not start level with the cubes. It is 5 cubes long.', tool={'k': 'unitmeasure', 'mode': 'length', 'unit': 'cubes', 'units': True, 'items': [{'name': 'pen', 'len': 5, 'color': 'blue'}], 'aligned': False}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Joud right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): No. The pen does not start level with the cubes. It is 5 cubes long.', tool={'k': 'unitmeasure', 'mode': 'length', 'unit': 'cubes', 'units': True, 'items': [{'name': 'pen', 'len': 5, 'color': 'blue'}], 'aligned': False}),
     ],
     "youdo": [
         dict(mode='hold_up', card='fingers', prompt='Show how many cubes with your fingers or a card.', choices=[3, 4, 5], answer=4, correct_when='Shows 4 (fingers or the 4 card): 4', tool={'k': 'unitmeasure', 'mode': 'length', 'unit': 'cubes', 'units': True, 'items': [{'name': 'crayon', 'len': 4, 'color': 'purple'}]}),
@@ -545,11 +545,11 @@ set_nopencil(L, {
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[1, 2, 3], answer=2, correct_when='Shows 2 (fingers or the 2 card): 2', tool={'k': 'unitmeasure', 'mode': 'length', 'unit': 'clips', 'units': True, 'items': [{'name': 'pen', 'len': 2, 'color': 'blue'}]}),
         dict(mode='point', prompt='Point to the longer one.', correct_when='Points to the straw (6 cubes is longer than 3 cubes)', tool={'k': 'unitmeasure', 'mode': 'length', 'unit': 'cubes', 'units': True, 'items': [{'name': 'crayon', 'len': 3, 'color': 'purple'}, {'name': 'straw', 'len': 6, 'color': 'pink'}]}),
         dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): No. There are gaps. With no gaps, the ribbon is 6 cubes long.', tool={'k': 'unitmeasure', 'mode': 'length', 'unit': 'cubes', 'units': True, 'items': [{'name': 'ribbon', 'len': 6, 'color': 'red'}]}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Ron right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): No. Both are 3 long, but a paper clip is longer than a cube. The car is longer.', tool={'k': 'unitmeasure', 'mode': 'length', 'unit': 'cubes', 'units': True, 'items': [{'name': 'car', 'len': 6, 'color': 'green'}, {'name': 'crayon', 'len': 3, 'color': 'purple'}]}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Rashid right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): No. Both are 3 long, but a paper clip is longer than a cube. The car is longer.', tool={'k': 'unitmeasure', 'mode': 'length', 'unit': 'cubes', 'units': True, 'items': [{'name': 'car', 'len': 6, 'color': 'green'}, {'name': 'crayon', 'len': 3, 'color': 'purple'}]}),
         dict(mode='build', prompt='Use cubes to show a ribbon 5 cubes long.', correct_when='Builds it: a ribbon from the start line to the end of cube 5', tool={'k': 'unitmeasure', 'mode': 'length', 'unit': 'cubes', 'units': False, 'items': [{'name': 'ribbon', 'len': 5, 'color': 'red'}]}),
     ],
     "exit": [
         dict(mode='hold_up', card='fingers', prompt='Show how many cubes with your fingers or a card.', choices=[4, 5, 6], answer=5, correct_when='Shows 5 (fingers or the 5 card): 5', tool={'k': 'unitmeasure', 'mode': 'length', 'unit': 'cubes', 'units': True, 'items': [{'name': 'pencil', 'len': 5, 'color': 'green'}]}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Jo right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): No. The pen does not start level. It is 4 cubes long.', tool={'k': 'unitmeasure', 'mode': 'length', 'unit': 'cubes', 'units': True, 'items': [{'name': 'pen', 'len': 4, 'color': 'blue'}], 'aligned': False}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Joud right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): No. The pen does not start level. It is 4 cubes long.', tool={'k': 'unitmeasure', 'mode': 'length', 'unit': 'cubes', 'units': True, 'items': [{'name': 'pen', 'len': 4, 'color': 'blue'}], 'aligned': False}),
     ],
 })

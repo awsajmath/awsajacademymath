@@ -196,7 +196,7 @@ def answer_line(label, fs=24, w=230, box=True, bw=180):
 # ------------------------------------------------------------------ sequence tables
 def seq_table(rows, cw=56, ch=56, hw=124, jumps=True, link=None, term_head=True, fs=30, head="Term", first=1,
               letters=("A", "B")):
-    """Two-row (or one-row) sequence table. rows = [(rule, terms)], rule like 'Add 3' or 'Sam: add $2'
+    """Two-row (or one-row) sequence table. rows = [(rule, terms)], rule like 'Add 3' or 'Saad: add $2'
     (None = blank rule box). terms: values, None = blank cell. Row 1 is blue (pattern A), row 2 red (pattern B),
     each with a letter badge. jumps: '+ n' arcs over row 1 and under row 2 (read from the rule).
     link: a label on an orange arrow from row 1 down to row 2 at the right ('× 2'), '' = blank box, None = no arrow."""

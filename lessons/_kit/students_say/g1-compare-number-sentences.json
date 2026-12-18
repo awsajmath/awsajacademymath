@@ -14,7 +14,7 @@
   "63e1e2f206": "Different parts / can make / the *same whole*. | 5 + 4 = [9]. / 6 + 3 = [9]. / 5 + 4 [=] 6 + 3.",
   "329e81a6c3": "I *take away* more, / so less is left. | 9 − 3 = [6]. / 9 − 4 = [5]. / 9 − 3 [>] 9 − 4.",
   "32a477ed20": "Both start at 45. / I *take away* more, / so less is left. | 45 − 24 is less. / 45 − 11 [>] 45 − 24. / I circle [No].",
-  "d562ca6b2f": "*Add* makes it more. / *Take away* makes it less. | 14 − 5 = [9]. / 14 + 5 = [19]. / They are not equal: [No].",
+  "06d3290bf1": "*Add* makes it more. / *Take away* makes it less. | 14 − 5 = [9]. / 14 + 5 = [19]. / They are not equal: [No].",
   "15f9435bca": "The bar shows / the *whole side*. / The longer bar is greater. | 4 + 3 = [7]. / 4 + 5 = [9]. / 4 + 3 [<] 4 + 5.",
   "a46ade39f6": "22 is the same. / So the *other part* / decides. | 7 is greater than 4. / 7 + 22 [>] 4 + 22.",
   "1d43487442": "*Equal* means / both sides / are the same amount. | 12 + 6 = [18]. / 17 is not 18. / It is [False].",
@@ -26,6 +26,6 @@
   "b774a42148": "Both start at 20. / I *take away* less, / so more is left. | 20 − 5 [>] 20 − 6.",
   "a6ba984ceb": "*Equal* means / both sides / are the same amount. | 10 + 5 = [15]. / 16 is not 15. / It is [False].",
   "394e8bf168": "*Equal* means / both sides / are the same amount. | 20 − 7 = [13]. / 8 + 5 = [13]. / It is [True].",
-  "33da7da2e6": "65 is the same. / So the *other part* / decides. | 17 is greater than 16. / 65 + 17 [>] 65 + 16. / [Sam] has more."
+  "695ecee12f": "65 is the same. / So the *other part* / decides. | 17 is greater than 16. / 65 + 17 [>] 65 + 16. / [Saad] has more."
  }
 }

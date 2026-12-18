@@ -1,5 +1,5 @@
 """G5 · Add and subtract any two fractions. WRM Y6 Autumn Block 3 (Fractions A) Step 6.
-Sources: the step's Guide D teaching guide, teaching slides (1/3 + 1/4 on strips; Ron uses 12 and Eva uses 24 for
+Sources: the step's Guide D teaching guide, teaching slides (1/3 + 1/4 on strips; Rashid uses 12 and Eman uses 24 for
 1/4 + 5/6; subtracting unlike fractions; answers over 1 as mixed numbers) and worksheet. The denominators are NOT
 multiples of each other now: find a common multiple (lists of multiples), change both fractions, then add or
 subtract. CCSS test item added: 1/4 + 5/6 = 1 1/12 (We Do, You Do, Exit-type). Pictures are our own: both fractions
@@ -53,7 +53,7 @@ L = dict(
         pfrac((5, 6), (1, 4), "−"),
         dict(prompt="Tiny says 1/4 + 1/3 = 2/7. Is Tiny right?", svg=work_frac((1, 4), (1, 3)), work=choices(["Yes", "No"]),
              a="No. 3/12 + 4/12 = 7/12. Tiny added the denominators."),
-        dict(prompt="Ron uses 12 for 1/4 + 5/6. Eva uses 24. Find both answers. Are they equal?",
+        dict(prompt="Rashid uses 12 for 1/4 + 5/6. Eman uses 24. Find both answers. Are they equal?",
              svg=col(E((3, 12), "+", (10, 12), "=", (None, 12), "=", ("m", None, None, 12), fs=34),
                      E((6, 24), "+", (20, 24), "=", (None, 24), "=", ("m", None, None, 24), fs=34), gap=10),
              work=choices(["Yes", "No"]), wide=True, a="13/12 = 1 1/12 and 26/24 = 1 2/24 = 1 1/12. Yes, equal. 12 is the smallest common multiple."),
@@ -67,7 +67,7 @@ L = dict(
         pfrac((7, 8), (2, 3), "−", stars=2),
         pfrac((1, 5), (3, 4), stars=2, prompt="Noor drinks 1/5 l of milk and 3/4 l of water. Find how much she drinks in all."),
         pfrac((4, 5), (5, 4), stars=3, prompt="Find 4/5 + 5/4. Write the answer as a mixed number."),
-        dict(stars=3, prompt="A tank is 5/6 full. Sam uses 1/4 of the tank. Then he adds 1/3 of the tank. Find how full it is now.", **WORK,
+        dict(stars=3, prompt="A tank is 5/6 full. Saad uses 1/4 of the tank. Then he adds 1/3 of the tank. Find how full it is now.", **WORK,
              svg=E((None, None), "full", fs=34), a="5/6 − 1/4 = 10/12 − 3/12 = 7/12; 7/12 + 1/3 = 7/12 + 4/12 = 11/12 full"),
     ],
     exit=[
@@ -94,13 +94,13 @@ L["guide"] = guide(
     route=["1/3 + 1/4: 3s and 4s meet at 12: 4/12 + 3/12 = 7/12.", "1/4 + 5/6: 3/12 + 10/12 = 13/12 = 1 1/12.", "3/4 − 2/5: 15/20 − 8/20 = 7/20."],
     ido_watch=["<b>Adding the denominators</b>: “Are the parts the same size? Split the strips.”", "<b>Changing only 1 fraction</b>: “Both must be twelfths.”"],
     talk="Partner A lists the multiples, partner B changes the fractions. Swap for the next one. Stem: “___ and ___ both go into ___.”",
-    wedo_watch=["<b>Agreeing with Tiny</b>: “Is 2/7 bigger than 1/3? It should be.”", "<b>Thinking Eva is wrong</b>: “Simplify 26/24. What do you get?”"],
+    wedo_watch=["<b>Agreeing with Tiny</b>: “Is 2/7 bigger than 1/3? It should be.”", "<b>Thinking Eman is wrong</b>: “Simplify 26/24. What do you get?”"],
     stuck="Give a multiplication chart: find the 2 rows and the first number in both. Then strips for the change.",
     indep="Check every student's first ★ problem within 2 minutes. Multiplication charts and fraction strips ready.",
     skip="Protect: add 2 unit fractions with the lists. Leave 4/5 + 5/4 and the tank (★★★) for later.",
     exits=["1/5 + 3/4 = 4/20 + 15/20 = 19/20. Shows: common denominator, changes both, adds.",
            "2/3 + 3/4 = 8/12 + 9/12 = 17/12 = 1 5/12. Shows: adds and writes an answer over 1 as a mixed number."],
-    show="Show Ron (12) and Eva (24) for 1/4 + 5/6: “What is the same? What is different? Which do you prefer?” (Both 1 1/12; 12 is the smallest.)",
+    show="Show Rashid (12) and Eman (24) for 1/4 + 5/6: “What is the same? What is different? Which do you prefer?” (Both 1 1/12; 12 is the smallest.)",
     stems="“___ and ___ both go into ___.” · “I change ___ to ___.” · “The answer is more than 1, so ___.”",
     support="Multiplication chart, fraction strips, the Compare fraction lines tool, mini whiteboards.",
 )
@@ -137,10 +137,10 @@ finish(L, {
               ["4 and 3 both go into 12.", "1/4 = 3/12, 1/3 = 4/12.", "3/12 + 4/12 = 7/12.", "Circle No."], "Frame: “Tiny is not right because ___.”",
               "Strips: is 2/7 even as big as 1/3?", "Agreeing with Tiny. Response: “Is the total smaller than 1/3? It cannot be.”",
               [tools_fl([3, 4, 12])], you=False),
-        n_gen("We compare Ron's and Eva's methods.", "Any common multiple works. 13/12 = 1 1/12 and 26/24 = 1 2/24 = 1 1/12: the same. 12 is the smallest, so the numbers are smaller.",
-              ["Ron: 3/12 + 10/12 = 13/12 = 1 1/12.", "Eva: 6/24 + 20/24 = 26/24 = 1 2/24.", "Simplify 2/24 = 1/12.", "Circle Yes."],
+        n_gen("We compare Rashid's and Eman's methods.", "Any common multiple works. 13/12 = 1 1/12 and 26/24 = 1 2/24 = 1 1/12: the same. 12 is the smallest, so the numbers are smaller.",
+              ["Rashid: 3/12 + 10/12 = 13/12 = 1 1/12.", "Eman: 6/24 + 20/24 = 26/24 = 1 2/24.", "Simplify 2/24 = 1/12.", "Circle Yes."],
               "Frame: “Both are right because ___.”", "Strips in twelfths and twenty-fourths side by side.",
-              "Thinking only one is right. Response: “Simplify Eva's answer.”", [tools_fl([4, 6, 12])], you=False),
+              "Thinking only one is right. Response: “Simplify Eman's answer.”", [tools_fl([4, 6, 12])], you=False),
     ],
     "youdo": [
         n_frac((1, 2), (1, 3)),

@@ -76,8 +76,8 @@ L = dict(
         dict(stars=2, wide=True, prompt="Mo eats lunch at school. Circle the clock with the better time.", svg=clocks([(3, 0), (12, 0)]),
              work=choices(["A", "B"]), a="B (12 o’clock)"),
         dict(stars=3, wide=True, prompt="Tiny says: “It is 12 o’clock.” Circle True or False.", svg=clk(4, 0), work=TF + OC, a="False. It is 4 o’clock."),
-        dict(stars=3, wide=True, prompt="Kay goes to bed at 6 o’clock. Ben goes to bed at 8 o’clock. Who goes to bed first?",
-             svg=named([clk(6, 0, r=64), clk(8, 0, r=64)], ["Kay", "Ben"], gap=60), work=mc(["Kay", "Ben"]), a="a) Kay"),
+        dict(stars=3, wide=True, prompt="Khawla goes to bed at 6 o’clock. Bilal goes to bed at 8 o’clock. Who goes to bed first?",
+             svg=named([clk(6, 0, r=64), clk(8, 0, r=64)], ["Khawla", "Bilal"], gap=60), work=mc(["Khawla", "Bilal"]), a="a) Khawla"),
     ],
     exit=[
         dict(wide=True, prompt="What time is it?", svg=clk(2, 0), work=OC, a="2"),
@@ -179,8 +179,8 @@ attach(L, {
           ["Short hand: 4.", "Circle False.", "Write 4."], "Frame: “Tiny is wrong. It is 4 o’clock.”", "Cover the long hand.",
           "Circling True. Response: “Which hand tells the hour?”", tell="“Check the short hand.”", reveals="Reads the hour hand, not the minute hand. Skip if overloaded.",
           tools=[CLK(4)]),
-        N("In this problem we compare bedtimes.", "★★★ 6 o’clock comes before 8 o’clock, so Kay goes to bed first.", ["Kay: 6 o’clock.", "Ben: 8 o’clock.", "6 comes before 8.", "Circle Kay."],
-          "Frame: “6 o’clock is earlier than 8 o’clock.”", "Point to 6 and 8 on a number line.", "Circling Ben. Response: “Which comes first, 6 or 8?”",
+        N("In this problem we compare bedtimes.", "★★★ 6 o’clock comes before 8 o’clock, so Khawla goes to bed first.", ["Khawla: 6 o’clock.", "Bilal: 8 o’clock.", "6 comes before 8.", "Circle Khawla."],
+          "Frame: “6 o’clock is earlier than 8 o’clock.”", "Point to 6 and 8 on a number line.", "Circling Bilal. Response: “Which comes first, 6 or 8?”",
           tell="“The smaller hour comes first.”", reveals="Compares o’clock times. Skip if overloaded.", tools=[CLK(6)]),
     ],
     "exit": [
@@ -238,8 +238,8 @@ pat = _S(["Set a teaching clock to 1 o’clock. Turn the long hand once all the 
 lunch = _S(["Set one clock to 3 o’clock and one to 12 o’clock.", "Act out the school day: morning lessons, then lunch in the middle of the day."],
            ["Draw the sun high in the sky at 12 o’clock."], "“Lunch is in the middle of the day, at about 12 o’clock.”", [CLK(12), CLK(3)])
 t4 = read(4); t4["say"] = "“The long hand points to 12, but the short hand tells the hour. It points to 4, so it is 4 o’clock, not 12 o’clock.”"
-kb = _S(["Set one clock to 6 o’clock (Kay) and one to 8 o’clock (Ben).", "Turn the hands on from 6 o’clock: 7, then 8. 6 comes first."],
-        ["Number track 1 to 12: ring 6 and 8. 6 comes before 8."], "“6 o’clock is earlier than 8 o’clock, so Kay goes to bed first.”",
+kb = _S(["Set one clock to 6 o’clock (Khawla) and one to 8 o’clock (Bilal).", "Turn the hands on from 6 o’clock: 7, then 8. 6 comes first."],
+        ["Number track 1 to 12: ring 6 and 8. 6 comes before 8."], "“6 o’clock is earlier than 8 o’clock, so Khawla goes to bed first.”",
         [{"k": "clock", "time": "6:00", "to": "8:00"}])
 y = [read(2), read(6), read(11), draw(1), pat, lunch, t4, kb]
 for p, s in zip(L["youdo"], y): _set(p, support=s)
@@ -354,7 +354,7 @@ set_nopencil(L, {
         dict(mode='tap', card='number', prompt='Point to the number that comes next.', choices=[3, 4, 5], answer=4, correct_when='Points to or taps 4: 4', tool={'k': 'clock', 'time': '4:00'}),
         dict(mode='point', prompt='Point to the clock with the better time.', at=2, correct_when='Points to B (12 o’clock)', tool={'k': 'clock', 'time': '12:00'}),
         dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): False. It is 4 o’clock.', tool={'k': 'clock', 'time': '4:00'}),
-        dict(mode='point', prompt='Point to the answer.', correct_when='Points to a) Kay', tool={'k': 'clock', 'time': '6:00', 'to': '8:00'}),
+        dict(mode='point', prompt='Point to the answer.', correct_when='Points to a) Khawla', tool={'k': 'clock', 'time': '6:00', 'to': '8:00'}),
     ],
     "exit": [
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[1, 2, 3], answer=2, correct_when='Shows 2 (fingers or the 2 card): 2', tool={'k': 'clock', 'time': '2:00'}),

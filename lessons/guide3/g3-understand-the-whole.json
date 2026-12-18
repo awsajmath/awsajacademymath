@@ -21,7 +21,7 @@
   {"n": 19, "say": "Do the exit ticket on your own.", "ask": "What is each part worth?", "look_for": {"right": "1 fifth", "mistake": "Writes 5: gives the number of parts."}},
   {"n": 20, "say": "All 9 parts are shaded.", "ask": "What fraction is all 9 parts?", "look_for": {"right": "9/9 = 1 whole", "mistake": "Writes 1/9: thinks the whole is 1 part."}},
   {"n": 21, "say": "Find what goes with each fraction to make 1.", "ask": "What goes with 7/12 to make 12/12?", "look_for": {"right": "5/7 and 5/12", "mistake": "Writes 5/14: adds the denominators."}},
-  {"n": 22, "say": "Eva says 4/4 is less than 1 whole.", "ask": "How many parts is 4/4?", "look_for": {"right": "4/4 is all 4 parts: 1 whole.", "mistake": "Agrees: thinks 4/4 is a small fraction."}},
+  {"n": 22, "say": "Eman says 4/4 is less than 1 whole.", "ask": "How many parts is 4/4?", "look_for": {"right": "4/4 is all 4 parts: 1 whole.", "mistake": "Agrees: thinks 4/4 is a small fraction."}},
   {"n": 23, "say": "6/10 is shaded.", "ask": "What goes with 6/10 to make 1?", "look_for": {"right": "4 tenths", "mistake": "Writes 6 tenths: copies the shaded part."}},
   {"n": 24, "say": "The parts make 10 tenths in all.", "ask": "What is 10 − 3 − 2?", "look_for": {"right": "5/10", "mistake": "Writes 5/20: adds the denominators."}},
   {"n": 25, "say": "Check each new shape for equal parts.", "ask": "Which shapes have parts the same size?", "look_for": {"right": "A and C", "mistake": "Circles B: it has 3 parts, but they are not the same size."}}

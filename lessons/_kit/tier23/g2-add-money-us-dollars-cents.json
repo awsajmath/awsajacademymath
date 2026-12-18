@@ -17,7 +17,7 @@
   "25dcb45cd1": "Prerequisite first: 100 dh is QR 1, so 125 dh is QR 1 and 25 dh. Then add the riyals.",
   "152a37318f": "Fewer: count the notes only first (QR 2). Then count the coins.",
   "1d9713c421": "Fewer: add the riyals only, QR 2 + QR 3. Then add the dirhams.",
-  "b820324746": "Choice of 2: show only 2 pairs, 99 dh with QR 1 and 35 dh, and the ball with the cap. Ask, which is QR 6 or less?",
+  "afd5af3d02": "Choice of 2: show only 2 pairs, 99 dh with QR 1 and 35 dh, and the ball with the cap. Ask, which is QR 6 or less?",
   "498721bb33": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "48b2e66d71": "Fewer: add the riyals only, QR 3 + QR 2. Then add the dirhams.",
   "d74385a9eb": "Fewer: add the riyals only, QR 5 + QR 3. Then add the dirhams.",

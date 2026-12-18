@@ -100,7 +100,7 @@ L = dict(
         dict(stars=2, prompt="Tiny says the pair from the 3rd column is (6, 3). Circle Yes or No.",
              svg=big(tab([("Add 3", [0, 3, 6]), ("Add 6", [0, 6, 12])]), 30),
              work=f'{choices(["Yes", "No"])}<p class="frame">The pair is ( {SBOX} , {SBOX} )</p>', a="No. The 3rd column is x = 6, y = 12: (6, 12). Tiny swapped the terms."),
-        dict(stars=2, prompt="Ana saves QR 5 each week. Write the pairs (week, riyals).",
+        dict(stars=2, prompt="Asma saves QR 5 each week. Write the pairs (week, riyals).",
              svg=TP([("Week: add 1", [0, 1, 2, 3, 4]), ("QR: add 5", [0, 5, 10, 15, 20])], [(None, None)] * 5, hw=150, head="Column"),
              work=f'<p class="frame">Each y is {SBOX} times x.</p>', a="(0, 0), (1, 5), (2, 10), (3, 15), (4, 20). Each y is 5 times x."),
         dict(stars=3, prompt="x: Add 2 from 0. y: Add 4 from 0. Plot (0, 0), (2, 4), (4, 8), (6, 12), (8, 16). Then write the next pair.",

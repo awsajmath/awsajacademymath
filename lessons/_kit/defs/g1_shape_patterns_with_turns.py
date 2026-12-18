@@ -48,8 +48,8 @@ L = dict(
         dict(wide=True, prompt="Draw the next shape. Complete the sentence.", svg=tpat("arrow", [0, 90, 180], blanks=1),
              work=fr("The arrow makes a {B} turn clockwise each time."), a="quarter; the next arrow points left",
              notes="Up, right, down: a quarter turn clockwise each time. Turn again: left."),
-        dict(wide=True, prompt="Kim says: “A quarter turn counterclockwise each time.” Mo says: “A three-quarter turn clockwise each time.” Circle who is right.",
-             svg=tpat("house", [0, 270, 180]), work=mc(["Kim", "Mo", "both"]), a="c) both",
+        dict(wide=True, prompt="Khadija says: “A quarter turn counterclockwise each time.” Mo says: “A three-quarter turn clockwise each time.” Circle who is right.",
+             svg=tpat("house", [0, 270, 180]), work=mc(["Khadija", "Mo", "both"]), a="c) both",
              notes="Turn it a quarter counterclockwise: it lands in the same place as a three-quarter turn clockwise. Both are right."),
     ],
     wedo=[
@@ -143,9 +143,9 @@ attach(L, {
           "Turn a cut-out arrow as you say it. Frame: “The arrow makes a quarter turn clockwise each time.”", "Put a cut-out arrow on each picture in turn.",
           "Drawing a new shape. Response: “It is the same arrow. Turn it.”", say="“Is it a new shape, or the same shape turned? How far? Which way?”",
           student="“The arrow makes a quarter turn clockwise each time.”", tools=[{"k": "turns", "start": "up", "turn": "quarter", "dir": "clockwise"}, S2("triangle", 90)]),
-        N("In this problem Kim and Mo describe the same pattern.", "A quarter turn counterclockwise and a three-quarter turn clockwise end in the same place, so both are right.",
+        N("In this problem Khadija and Mo describe the same pattern.", "A quarter turn counterclockwise and a three-quarter turn clockwise end in the same place, so both are right.",
           ["Turn the house a quarter counterclockwise: it matches.", "Turn it three quarters clockwise: it matches too.", "Circle c, both."],
-          "Frame: “Both are right. A turn can have 2 names.”", "Turn a cut-out both ways and compare.", "Circling only Kim. Response: “Try Mo's turn. Where does it land?”", tools=[{"k": "turns", "start": "up", "turn": "quarter", "dir": "counterclockwise", "end": True}]),
+          "Frame: “Both are right. A turn can have 2 names.”", "Turn a cut-out both ways and compare.", "Circling only Khadija. Response: “Try Mo's turn. Where does it land?”", tools=[{"k": "turns", "start": "up", "turn": "quarter", "dir": "counterclockwise", "end": True}]),
     ],
     "wedo": [
         N("In this problem the triangle turns upside down each time.", "Each triangle faces the opposite way: a half turn. Clockwise or counterclockwise, a half turn lands in the same place.",
@@ -372,7 +372,7 @@ set_nopencil(L, {
     ],
     "ido": [
         dict(mode='hold_up', card='word', prompt='Show the turn card: quarter, half or full.', choices=['quarter turn', 'half turn', 'full turn'], answer='quarter turn', correct_when='Shows quarter turn: quarter; the next arrow points left', tool={'k': 'turns', 'start': 'up', 'turn': 'quarter', 'dir': 'clockwise'}),
-        dict(mode='tap', card='word', prompt='Point to the right one.', choices=['Kim', 'Mo', 'both'], answer='both', correct_when='Points to or taps both: c) both', tool={'k': 'turns', 'start': 'up', 'turn': 'quarter', 'dir': 'counterclockwise', 'end': True}),
+        dict(mode='tap', card='word', prompt='Point to the right one.', choices=['Khadija', 'Mo', 'both'], answer='both', correct_when='Points to or taps both: c) both', tool={'k': 'turns', 'start': 'up', 'turn': 'quarter', 'dir': 'counterclockwise', 'end': True}),
     ],
     "wedo": [
         dict(mode='tap', card='word', prompt='Point to the right one.', choices=['quarter', 'half', 'three-quarter'], answer='half', correct_when='Points to or taps half: half; the next triangle is upside down (like the 2nd)', tool={'k': 'turns', 'start': 'down', 'turn': 'half'}),

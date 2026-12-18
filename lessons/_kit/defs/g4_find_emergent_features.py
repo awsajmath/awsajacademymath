@@ -72,7 +72,7 @@ L = dict(
         dict(prompt="Start at 7. Add 5. What do you notice?", svg=two(["7", "12", "17", None, None, None], "+ 5", lab="units"),
              work=f'<p class="frame">The units digits go {BOX}, {BOX}, {BOX}, {BOX}</p>', a="22, 27, 32. Units 7, 2, 7, 2: odd and even alternate.",
              notes="SAY: 'Add 5: units 7, then 2, then 7.' ASK: 'Odd or even?' (Odd, even, odd: they alternate.)"),
-        dict(prompt="Ann says, “Start at 1, add 3. The 8th number will be even.” Is Ann right?", svg=two(["1", "4", "7", "10", "13", "16", "19", None], "+ 3", cw=54, gap=8, fs=26),
+        dict(prompt="Amal says, “Start at 1, add 3. The 8th number will be even.” Is Amal right?", svg=two(["1", "4", "7", "10", "13", "16", "19", None], "+ 3", cw=54, gap=8, fs=26),
              work=yes_no() + f'<p class="frame">The 8th number is {BOX}</p>', a="Yes. 22 is even: the 2nd, 4th, 6th, 8th numbers are even.",
              notes="ASK: 'Which numbers are even: the 1st, 2nd, 3rd…?' (2nd, 4th, 6th.) 'So the 8th?' (Even.) Check: 19 + 3 = 22."),
     ],
@@ -115,7 +115,7 @@ L["guide"] = {
     "I Do": """<h4>Teaching route</h4><ol><li>Add 3 from 1: odd and even alternate.</li><li>Add 4 from 2: units digits cycle 2, 6, 0, 4, 8.</li><li>Add 5 from 5: units 5, 0, 5, 0.</li></ol>
 <h4>Watch for</h4><ul><li><b>Looks at the whole number, not the units digit:</b> “Only the ones digit tells odd or even.”</li><li><b>Repeats the rule as the feature:</b> “The rule says add 3. What else do you notice?”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A extends; partner B writes O / E or units digits; both say the stem.</p>
-<h4>Watch for</h4><ul><li><b>“All odd because it started odd”:</b> test with add 3.</li><li><b>Ann's 8th number:</b> use the alternating pattern, then check.</li></ul>
+<h4>Watch for</h4><ul><li><b>“All odd because it started odd”:</b> test with add 3.</li><li><b>Amal's 8th number:</b> use the alternating pattern, then check.</li></ul>
 <h4>If stuck</h4><p>A hundred square: color the pattern and look down the columns.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Hundred squares on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: odd / even features. Leave units digit cycles and the ★★★ predictions until O / E is secure.</p>""",
@@ -169,7 +169,7 @@ for p, g in zip(L["wedo"], [
     _gd(point="Add 5 from 7: units 7, 2, 7, 2.", say="“Odd or even each time?”", student="“The units digits go 7, 2, 7, 2. Odd and even alternate.”",
         ell="Frame: “I notice ___.”", tier2="Hop on a number line.",
         watch="Writing 22 + 5 = 28. Response: “2 + 5 = 7: 27.”"),
-    _gd(point="Use a feature to predict (Ann).", say="“Which numbers are even: 1st, 2nd, 3rd…?”", student="“Yes. Every 2nd number is even, so the 8th is even.”",
+    _gd(point="Use a feature to predict (Amal).", say="“Which numbers are even: 1st, 2nd, 3rd…?”", student="“Yes. Every 2nd number is even, so the 8th is even.”",
         ell="Frame: “The 8th number is ___ because ___.”", tier2="Point and count the positions.",
         watch="Guessing without the pattern. Response: “Use the pattern: 2nd, 4th, 6th, 8th.”"),
 ]): p["guide"] = g
@@ -256,7 +256,7 @@ upgrade28(L,
         prereq=["In this problem we say if 36 is odd or even.", "In this problem we find the units digit of 274.", "In this problem we add 3 to continue."],
         ido=["In this problem we write O or E for each number.", "In this problem we write the units digits for + 4.", "In this problem we write the units digits for + 5."],
         wedo=["In this problem we continue + 2 and say odd or even.", "In this problem we write the units digits for + 6.",
-              "In this problem we find what repeats for + 5 from 7.", "In this problem we check Ann's idea about the 8th number."],
+              "In this problem we find what repeats for + 5 from 7.", "In this problem we check Amal's idea about the 8th number."],
         youdo=["In this problem we continue + 2 and say odd or even.", "", "", "In this problem we continue + 4 from 1.",
                "In this problem we continue + 3 from 3.", "In this problem we find the next units digit.",
                "In this problem we decide if 47 is in the pattern.", "In this problem we decide if we get an even number."],

@@ -92,7 +92,7 @@ L = dict(
              svg=tick_table([84, 156, 448], [3, 4, 12]), work="", a="84: ✓ ✓ ✓. 156: ✓ ✓ ✓. 448: ✗ ✓ ✗."),
         dict(stars=2, prompt="Circle the numbers divisible by 6.",
              work=choices([78, 94, 111, 126]), a="78 and 126 (even, and the digit sum is divisible by 3)."),
-        dict(stars=3, prompt="Dora says: “Every number divisible by 5 is divisible by 10.” Circle Yes or No. Explain.",
+        dict(stars=3, prompt="Dana says: “Every number divisible by 5 is divisible by 10.” Circle Yes or No. Explain.",
              work=yes_no() + lines(2), a="No. 15 is divisible by 5 but not by 10."),
         dict(stars=3, prompt="315 books are packed in boxes of 2, 3, 5, 9 or 10. Circle the box sizes that leave no books over.",
              work=choices([2, 3, 5, 9, 10]) + lines(1), a="3, 5 and 9. Digit sum 9 (÷3, ÷9); ends in 5 (÷5); odd (not ÷2); not 0 (not ÷10)."),
@@ -288,7 +288,7 @@ upgrade(L, {
         dict(intro="In this problem we test 7,425 with three rules.", tools=[MC(9)]),
         dict(intro="In this problem we tick a table for 3, 4 and 12.", tools=[MC(12)]),
         dict(intro="In this problem we find numbers divisible by 6.", tools=[MC(6)]),
-        dict(intro="In this problem we check Dora's idea.", tools=[HUN(multiples=5)]),
+        dict(intro="In this problem we check Dana's idea.", tools=[HUN(multiples=5)]),
         dict(intro="In this problem we pack 315 books in boxes.", tools=[MC(9)]),
     ],
     "exit": [
