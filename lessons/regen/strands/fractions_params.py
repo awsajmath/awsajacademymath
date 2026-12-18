@@ -4,6 +4,9 @@ coverage_strands.params_for reads the shared wording (op, dir ...) and the size 
     form 'choices', nch   the lesson answers by lettered choices ("Circle the answer. | a) 3.8 b) 4.2 c) 3.2 d) 4.8"):
                           the same problem with 3 or 4 lettered choices (fractions.js toChoices); the size key is read from
                           the problem without its choices
+    ask, yn, verb, nch,   fractions_equal_shape: the lesson's question (equal parts, is one half shaded, how much is shaded,
+    tier                  equal groups), its answer words (equal / unequal, equal / not equal, Yes / No) and its tier (the
+                          fraction asked, the number of dates); no numbers to size it by (key None)
     kind, order           fractions_times_whole: a unit, non-unit or mixed number fraction, the whole number first (kx)
                           or the fraction first (xk), as the lesson writes it (also from the picture: "6 × 1 7 =")
 
@@ -32,6 +35,30 @@ def wording(t, text, answer="", pic=(), P=None):
         if n == 3:
             Q["nch"] = 3
         Q["key"] = cs.size_key(text[:m.start()]) or (P or {}).get("key")
+    if t == "fractions_equal_shape":
+        frame = text.split(" | ", 1)[1] if " | " in text else text
+        Q["yn"] = "notequal" if re.search(r"\bnot equal\b", frame) else "unequal" if re.search(r"\bunequal\b", frame) else "yesno"
+        if re.search(r"groups", text):
+            Q["ask"] = "groups"
+            m = re.search(r"share (\d+)", text)
+            tot = int(m.group(1)) if m else 6
+            Q["tier"] = 0 if tot <= 6 else 1 if tot <= 10 else 2
+        elif re.search(r"How much is shaded", text):
+            Q["ask"] = "howmuch"
+            if not re.search(r"\b(?:D\.|d\)) ", text):
+                Q["nch"] = 3
+            Q["tier"] = 1 if re.search(r"half", answer or "") else 2
+        elif re.search(r"\bIs (?:one half|1 2|1 quarter|1 4) shaded|Does this show", text):
+            Q["ask"] = "is"
+            if re.search(r"Does this show", text):
+                Q["verb"] = "does"
+            Q["tier"] = 4 if re.search(r"three quarters", text) else 2 if re.search(r"quarter|1 4", text) else 1
+        else:
+            Q["ask"] = "equal"
+            Q["tier"] = {"K": 0, "G1": 1}.get((P or {}).get("grade"), 2)
+        if Q["ask"] != "groups" and Q["yn"] != "yesno" and Q["ask"] != "equal":
+            Q.pop("yn")
+        Q["key"] = None
     if t == "fractions_addsub" and "op" not in (P or {}):
         # the sum is in the picture ("3 1 4 − 1 1 2 =" is 3 1/4 − 1 1/2): its sign, mixed numbers and denominators
         f = re.match(r"^(?:(\d+) )?(\d+) (\d+) ([+−]) (?:(\d+) )?(\d+) (\d+) =", _pic_text(pic))

@@ -217,6 +217,176 @@
     }
   });
 
+  // ================================================================ 1b. equal parts, one half / one fourth shaded? (K to G3)
+  // One shape (a bar, a square, a square cut in 4, a circle) cut into parts: equal (exactly) or not equal (clearly, or
+  // a little at the top tiers). params.ask (the lesson's question):
+  //   'equal'   Are the parts equal? (params.yn: 'unequal' equal / unequal, 'notequal' equal / not equal, 'yesno' Yes / No)
+  //   'is'      Is one half shaded? / Does this show one fourth (quarter)? (params.verb 'does'): Yes / No
+  //   'howmuch' How much is shaded? lettered choices (one half, one fourth (quarter), two fourths, three fourths, one whole)
+  //   'groups'  {name} and {name} share 8 dates. Are the groups equal? (two plates of dates)
+  // "fourths" leads, quarter in brackets (Tim, 17 Dec).
+  var FR_WORD = { half: ['one half', 1, 2], quarter: ['one fourth (quarter)', 1, 4], threeq: ['three fourths (quarters)', 3, 4] };
+  var HOW = [['one half', 1, 2], ['one fourth (quarter)', 1, 4], ['two fourths', 2, 4], ['three fourths (quarters)', 3, 4], ['one whole', 1, 1]];
+  function unequalW(r, n, lo, hi) {
+    // n part sizes (sum 1) whose smallest / biggest ratio is between lo and hi: clearly different (lo .3, hi .55) or a little (.65, .8)
+    for (var t = 0; t < 500; t++) {
+      var w = [], i; for (i = 0; i < n; i++) w.push(0.5 + r());
+      var mn = Math.min.apply(null, w), mx = Math.max.apply(null, w), q = mn / mx;
+      if (q >= lo && q <= hi) { var S = w.reduce(function (a, b) { return a + b; }, 0); return w.map(function (x) { return x / S; }); }
+    }
+    var out = []; for (var j = 0; j < n; j++) out.push(j === 0 ? 2 : 1); var T = n + 1; return out.map(function (x) { return x / T; });
+  }
+  function eqShape(shape, sizes, shaded) {
+    // sizes: part sizes (sum 1); shaded: list of part indexes. Every part is its own rect or path in <g data-part="shape0">.
+    var s = '<g data-part="shape0" data-shape="' + shape + '">', n = sizes.length, i, W, H;
+    var fill = function (i) { return shaded.indexOf(i) >= 0 ? BLUE : '#fff'; };
+    if (shape === 'pie') {
+      var cx = 124, cy = 124, R = 118, a = -Math.PI / 2;
+      for (i = 0; i < n; i++) {
+        var a1 = a + 2 * Math.PI * sizes[i], x0 = cx + R * Math.cos(a), y0 = cy + R * Math.sin(a), x1 = cx + R * Math.cos(a1), y1 = cy + R * Math.sin(a1);
+        s += '<path d="M ' + cx + ' ' + cy + ' L ' + x0.toFixed(3) + ' ' + y0.toFixed(3) + ' A ' + R + ' ' + R + ' 0 ' + (sizes[i] > 0.5 ? 1 : 0) + ' 1 ' + x1.toFixed(3) + ' ' + y1.toFixed(3) + ' Z" fill="' + fill(i) + '" stroke="' + INK + '" stroke-width="2.5"/>';
+        a = a1;
+      }
+      return svgWrap(248, 248, s + '<circle cx="' + cx + '" cy="' + cy + '" r="' + R + '" fill="none" stroke="' + INK + '" stroke-width="3"/></g>', 'a circle cut into parts');
+    }
+    if (shape === 'grid2') {
+      // a square cut in 4 by one line down and one line across: sizes are [cx share, cy share] packed as 4 areas
+      W = 260; var fx = sizes.fx, fy = sizes.fy, xs = [0, fx * W, W], ys = [0, fy * W, W], k = 0;
+      for (var row = 0; row < 2; row++) for (var col = 0; col < 2; col++) {
+        s += '<rect x="' + f2(4 + xs[col]) + '" y="' + f2(4 + ys[row]) + '" width="' + f2(xs[col + 1] - xs[col]) + '" height="' + f2(ys[row + 1] - ys[row]) + '" fill="' + fill(k) + '" stroke="' + INK + '" stroke-width="2.5"/>';
+        k++;
+      }
+      return svgWrap(268, 268, s + '</g>', 'a square cut into 4 parts');
+    }
+    W = shape === 'square' ? 260 : 460; H = shape === 'square' ? 260 : 150;
+    var x = 4;
+    for (i = 0; i < n; i++) {
+      var w = W * sizes[i];
+      s += '<rect x="' + f2(x) + '" y="4" width="' + f2(w) + '" height="' + H + '" fill="' + fill(i) + '" stroke="' + INK + '" stroke-width="2.5"/>';
+      x += w;
+    }
+    return svgWrap(W + 8, H + 8, s + '</g>', shape === 'square' ? 'a square cut into parts' : 'a bar cut into parts');
+  }
+  function grid2Sizes(eq, r, lo, hi) {
+    var o = { fx: 0.5, fy: 0.5 };
+    if (!eq) for (var t = 0; t < 200; t++) {
+      o.fx = 0.5 + (r() < 0.5 ? -1 : 1) * (0.08 + 0.2 * r()); o.fy = r() < 0.5 ? 0.5 : 0.5 + (r() < 0.5 ? -1 : 1) * (0.08 + 0.2 * r());
+      var A = [o.fx * o.fy, (1 - o.fx) * o.fy, o.fx * (1 - o.fy), (1 - o.fx) * (1 - o.fy)], q = Math.min.apply(null, A) / Math.max.apply(null, A);
+      if (q >= lo && q <= hi) break;
+    }
+    var out = [o.fx * o.fy, (1 - o.fx) * o.fy, o.fx * (1 - o.fy), (1 - o.fx) * (1 - o.fy)]; out.fx = o.fx; out.fy = o.fy; return out;
+  }
+  function eqSizes(shape, n, eq, r, lo, hi) {
+    if (shape === 'grid2') return grid2Sizes(eq, r, lo, hi);
+    if (eq) { var a = []; for (var i = 0; i < n; i++) a.push(1 / n); return a; }
+    return unequalW(r, n, lo, hi);
+  }
+  function platesPic(a, b, nameA, nameB) {
+    var s = '', per = 4, cell = 40;
+    [[a, nameA], [b, nameB]].forEach(function (g, j) {
+      var x0 = 10 + j * 250, rows = Math.max(1, Math.ceil(g[0] / per));
+      s += '<g data-part="plate' + j + '"><ellipse cx="' + (x0 + 110) + '" cy="110" rx="112" ry="92" fill="#f4f4f4" stroke="' + INK + '" stroke-width="2.5"/>';
+      for (var i = 0; i < g[0]; i++) {
+        var cx = x0 + 110 - (Math.min(per, g[0]) - 1) * cell / 2 + (i % per) * cell, cy = 110 - (rows - 1) * cell / 2 + Math.floor(i / per) * cell;
+        s += '<circle data-date="1" cx="' + f2(cx) + '" cy="' + f2(cy) + '" r="15" fill="#8b5a2b" stroke="' + INK + '" stroke-width="1.5"/>';
+      }
+      s += '</g>' + (g[1] ? txt(x0 + 110, 232, g[1], 26) : '');
+    });
+    return svgWrap(500, 244, s, 'two plates of dates');
+  }
+  reg('fractions_equal_shape', {
+    label: 'Equal parts: one half, one fourth', grades: ['K', 'G1', 'G2', 'G3'], defaults: { K: 1, G1: 2, G2: 3, G3: 3 },
+    tiers: function (P) {
+      var ask = P.ask || 'equal';
+      // every tier looks different on the card (the solver's score): the fraction asked, then a circle or not
+      if (ask === 'is') return [{ fr: 'half', shapes: ['bar', 'square'], lo: 0.3, hi: 0.55, simple: 1 }, { fr: 'half', shapes: ['pie'], lo: 0.35, hi: 0.6, simple: 1 },
+        { fr: 'quarter', shapes: ['bar', 'grid2'], lo: 0.3, hi: 0.55, simple: 1 }, { fr: 'quarter', shapes: ['pie'], lo: 0.45, hi: 0.7 },
+        { fr: 'threeq', shapes: ['grid2', 'bar'], lo: 0.45, hi: 0.7 }, { fr: 'threeq', shapes: ['pie'], lo: 0.62, hi: 0.8 }];
+      if (ask === 'howmuch') return [{ ns: [2], shapes: ['bar', 'square'], simple: 1 }, { ns: [2], shapes: ['pie'], simple: 1 },
+        { ns: [4], shapes: ['bar', 'grid2'], simple: 1 }, { ns: [4], shapes: ['pie'] }];
+      if (ask === 'groups') return [{ lo: 2, hi: 6, simple: 1 }, { lo: 8, hi: 10, simple: 1 }, { lo: 12, hi: 16 }];
+      return [{ ns: [2], shapes: ['bar', 'square'], lo: 0.3, hi: 0.5, simple: 1 }, { ns: [3, 4], shapes: ['bar', 'square'], lo: 0.3, hi: 0.55, simple: 1 },
+        { ns: [2, 3, 4], shapes: ['pie'], lo: 0.35, hi: 0.6 }, { ns: [4], shapes: ['grid2'], lo: 0.6, hi: 0.78 }, { ns: [5, 6], shapes: ['bar', 'pie'], lo: 0.65, hi: 0.8 }];
+    },
+    pick: function (r, t, P) {
+      var ask = P.ask || 'equal', eq = r() < 0.5, shape, n;
+      if (ask === 'groups') {
+        for (var g = 0; g < 200; g++) { var tot = 2 * ri(r, Math.ceil(t.lo / 2), Math.floor(t.hi / 2)), a = tot / 2, b = a; if (!eq) { var d = ri(r, 1, Math.min(3, a - 1 > 0 ? a - 1 : 1)); a += d; b -= d; } if (b >= 1 && a <= 8) return { ask: ask, eq: a === b, a: a, b: b, ctx: ri(r, 1, 1e9) }; }
+        return { ask: ask, eq: true, a: 3, b: 3, ctx: 1 };
+      }
+      if (ask === 'howmuch') {
+        n = pick(r, t.ns); shape = n === 2 ? pick(r, t.shapes.filter(function (x) { return x !== 'grid2'; })) : pick(r, t.shapes);
+        var k = ri(r, 1, n);
+        return { ask: ask, shape: shape, n: n, k: k, sizes: eqSizes(shape, n, true, r), ctx: ri(r, 1, 1e9) };
+      }
+      if (ask === 'is') {
+        var fw = FR_WORD[t.fr], den = fw[2], num = fw[1], why = eq ? '' : pick(r, ['unequal', 'unequal', 'count', 'shaded']);
+        shape = pick(r, t.shapes); n = den; var kk = num;
+        if (why === 'count') { n = den === 2 ? 3 : pick(r, [3, 5, 6].filter(function (x) { return !(x === 6 && num === 3); })); kk = num; }
+        if (why === 'shaded') { kk = num === 1 ? 2 : 2; if (den === 2) { n = 2; kk = 2; } }
+        if (shape === 'grid2' && n !== 4) shape = 'bar';
+        var sz = eqSizes(shape, n, why !== 'unequal', r, t.lo, t.hi);
+        var sh = []; for (var i = 0; i < kk; i++) sh.push(i);
+        if (why === 'unequal' && r() < 0.5) sh = sh.map(function (x) { return n - 1 - x; });
+        return { ask: ask, fr: t.fr, shape: shape, n: n, sizes: sz, shaded: sh, eq: !why, why: why, ctx: ri(r, 1, 1e9) };
+      }
+      n = pick(r, t.ns); shape = n === 4 ? pick(r, t.shapes) : pick(r, t.shapes.filter(function (x) { return x !== 'grid2'; }));
+      return { ask: 'equal', shape: shape, n: n, sizes: eqSizes(shape, n, eq, r, t.lo, t.hi), eq: eq, ctx: ri(r, 1, 1e9) };
+    },
+    build: function (v, P) {
+      var r = mulberry(v.ctx || 1), yn = P.yn || (P.grade === 'K' ? 'notequal' : 'unequal');
+      var no = yn === 'yesno' ? 'No' : yn === 'notequal' ? 'not equal' : 'unequal', yes = yn === 'yesno' ? 'Yes' : 'equal';
+      if (v.ask === 'groups') {
+        var nm = shuffle(r, K.NAMES.slice()).slice(0, 2), tot = v.a + v.b, gy = v.eq ? yes : no;
+        return {
+          prompt: 'Are the groups equal? Circle.', story: nm[0] + ' and ' + nm[1] + ' share ' + tot + ' dates.', picture: platesPic(v.a, v.b, nm[0], nm[1]),
+          steps: [{ text: 'Count the dates on each plate.', change: v.a + ' and ' + v.b, say: nm[0] + ' has ' + v.a + '. ' + nm[1] + ' has ' + v.b + '.' },
+            { text: v.eq ? 'The numbers are the same.' : 'The numbers are not the same.', change: v.a + (v.eq ? ' = ' : ' ≠ ') + v.b, say: v.eq ? 'Equal groups have the same number.' : v.a + ' and ' + v.b + ' are not the same number.' },
+            { text: 'Circle the answer.', change: 'circle ' + gy, say: 'The groups are ' + (v.eq ? 'equal' : 'not equal') + '.' }],
+          ans: [], choices: { style: 'circle', items: [yes, no], right: v.eq ? 0 : 1, why: v.eq ? ['', 'the groups have the same number.'] : ['the numbers are different.', ''] },
+          meta: { format: 'choice', ask: 'groups' }
+        };
+      }
+      if (v.ask === 'howmuch') {
+        var sh = []; for (var i = 0; i < v.k; i++) sh.push(i);
+        var val = [v.k, v.n], right = HOW.filter(function (h) { return h[1] * val[1] === val[0] * h[2] && (v.n === 2 ? h[2] !== 4 : h[2] !== 2); })[0];
+        // the other choices never have the same value (one half and two fourths are never both there)
+        var others = HOW.filter(function (h) { return h !== right && h[1] * val[1] !== val[0] * h[2]; });
+        others = shuffle(r, others).slice(0, P.nch === 3 ? 2 : 3);
+        var items = shuffle(r, [right].concat(others)), names = items.map(function (h) { return h[0]; });
+        return {
+          prompt: 'How much is shaded? Circle it.', picture: eqShape(v.shape, v.sizes, sh),
+          steps: [{ text: 'Count the equal parts.', change: v.n + ' equal parts', say: 'The whole has ' + v.n + ' equal parts.' },
+            { text: 'Count the shaded parts.', change: v.k + ' shaded', say: v.k + (v.k === 1 ? ' part is' : ' parts are') + ' shaded.' },
+            { text: 'Circle the words.', change: right[0], say: right[0] + ' is shaded.' }],
+          ans: [], choices: { items: names, right: items.indexOf(right) }, meta: { format: 'choice', ask: 'howmuch' }
+        };
+      }
+      var pic = eqShape(v.shape, v.sizes, v.shaded || []), m;
+      if (v.ask === 'is') {
+        var fw = FR_WORD[v.fr], q = P.verb === 'does' ? 'Does this show ' + fw[0] + '?' : 'Is ' + fw[0] + ' shaded?', a = v.eq ? 'Yes' : 'No';
+        var reason = v.eq ? fw[2] + ' equal parts. ' + fw[1] + ' shaded.' : v.why === 'unequal' ? 'The parts are not equal.' : v.why === 'count' ? 'There are ' + v.n + ' parts, not ' + fw[2] + '.' : v.shaded.length + ' parts are shaded, not ' + fw[1] + '.';
+        return {
+          prompt: q + ' Circle Yes or No.', picture: pic,
+          steps: [{ text: 'Are the parts equal?', change: v.why === 'unequal' ? 'not equal' : 'equal', say: v.why === 'unequal' ? 'The parts are not the same size.' : 'The parts are the same size.' },
+            { text: 'Count the parts and the shaded parts.', change: v.n + ' parts, ' + v.shaded.length + ' shaded', say: 'There are ' + v.n + ' parts. ' + v.shaded.length + ' shaded.' },
+            { text: reason.split(' ').length <= 12 ? reason : 'Decide.', change: 'circle ' + a, say: reason + ' Circle ' + a + '.' }],
+          ans: [], choices: { style: 'circle', items: ['Yes', 'No'], right: v.eq ? 0 : 1, why: v.eq ? ['', 'it has ' + fw[2] + ' equal parts and ' + fw[1] + ' shaded.'] : [reason.toLowerCase().replace(/\.$/, '') + '.', ''] },
+          meta: { format: 'choice', ask: 'is' }
+        };
+      }
+      m = v.eq ? yes : no;
+      return {
+        prompt: yn === 'unequal' ? 'Are the parts equal? Circle equal or unequal.' : yn === 'notequal' ? 'Are the parts equal? Circle equal or not equal.' : 'Are the parts equal? Circle Yes or No.', picture: pic,
+        steps: [{ text: 'Count the parts.', change: v.n + ' parts', say: 'This shape has ' + v.n + ' parts.' },
+          { text: 'Compare the sizes of the parts.', change: v.eq ? 'all the same size' : 'not the same size', say: v.eq ? 'Every part is the same size.' : 'Some parts are bigger than others.' },
+          { text: 'Circle the answer.', change: 'circle ' + m, say: 'The parts are ' + (v.eq ? 'equal' : 'not equal') + '.' }],
+        ans: [], choices: { style: 'circle', items: [yes, no], right: v.eq ? 0 : 1, why: v.eq ? ['', 'all the parts are the same size.'] : ['the parts are not the same size.', ''] },
+        meta: { format: 'choice', ask: 'equal' }
+      };
+    }
+  });
+
   // ================================================================ 2. what fraction is shaded?
   reg('fractions_shaded', {
     label: 'What fraction is shaded?', grades: ['G1', 'G2', 'G3', 'G4'], defaults: { G1: 5, G2: 6, G3: 7, G4: 9 },

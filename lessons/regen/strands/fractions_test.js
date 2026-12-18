@@ -73,7 +73,55 @@ const dBand = (d) => (d <= 2 ? 0 : d <= 4 ? 1 : d <= 6 ? 2 : d <= 8 ? 3 : d <= 1
 const totBand = (t) => (t <= 10 ? 0 : t <= 20 ? 1 : t <= 100 ? 2 : 3);
 const FR = String.raw`(\d+ \d+\/\d+|\d+\/\d+)`;
 
+// one shape cut into parts (fractions_equal_shape): each part's size from its own rect or circle sector
+function readShape(H, svg) {
+  const g = H.part(svg, 'shape0');
+  if (!g) return null;
+  const shape = (/data-shape="(\w+)"/.exec(g) || [])[1];
+  let parts = rects(g).map((r) => ({ a: r.w * r.h, fill: r.fill }));
+  if (!parts.length) {
+    parts = [...g.matchAll(/<path d="M ([\d.]+) ([\d.]+) L ([\d.-]+) ([\d.-]+) A [\d.]+ [\d.]+ 0 [01] 1 ([\d.-]+) ([\d.-]+) Z" fill="([^"]+)"/g)].map((m) => {
+      const cx = +m[1], cy = +m[2]; let da = Math.atan2(+m[6] - cy, +m[5] - cx) - Math.atan2(+m[4] - cy, +m[3] - cx);
+      while (da <= 1e-9) da += 2 * Math.PI;
+      return { a: da, fill: m[7] };
+    });
+    H.ok(Math.abs(parts.reduce((s, x) => s + x.a, 0) - 2 * Math.PI) < 1e-3, 'fractions_equal_shape: the sectors make a whole circle');
+  }
+  const mn = Math.min(...parts.map((x) => x.a)), mx = Math.max(...parts.map((x) => x.a)), eq = mx / mn < 1.005;
+  // not equal parts are never nearly equal: the smallest is at most 4 fifths of the biggest
+  H.ok(eq || mn / mx <= 0.81, 'fractions_equal_shape: unequal parts look unequal');
+  return { shape, n: parts.length, k: parts.filter((x) => x.fill === BLUE).length, eq, pie: shape === 'pie' ? 1 : 0, grid: shape === 'grid2' ? 1 : 0 };
+}
+const HOW_VAL = { 'one half': [1, 2], 'one fourth (quarter)': [1, 4], 'two fourths': [2, 4], 'three fourths (quarters)': [3, 4], 'one whole': [1, 1] };
+
 const solve = {
+  fractions_equal_shape(p, H) {
+    const items = p.choices.items, pick1 = (want) => { const i = items.indexOf(want); H.ok(i >= 0, 'fractions_equal_shape: the answer is a choice'); return i; };
+    const yes = items[0], no = items[1];
+    if (/^Are the groups equal\?/.test(p.prompt)) {
+      const a = (H.part(p.picture, 'plate0').match(/data-date="1"/g) || []).length, b = (H.part(p.picture, 'plate1').match(/data-date="1"/g) || []).length;
+      const m = /share (\d+) dates\./.exec(p.story);
+      H.ok(!!m && +m[1] === a + b, 'fractions_equal_shape: the story has all the dates');
+      const i = a === b ? 0 : 1, t = a + b;
+      return { answer: [items[i]], right: i, score: [t <= 6 ? 0 : t <= 10 ? 1 : 2] };
+    }
+    const s = readShape(H, p.picture);
+    if (/^How much is shaded\?/.test(p.prompt)) {
+      H.ok(s.eq, 'fractions_equal_shape: how much: the parts are equal');
+      const hits = items.map((x, i) => [x, i]).filter(([x]) => HOW_VAL[x] && HOW_VAL[x][0] * s.n === s.k * HOW_VAL[x][1]);
+      H.ok(hits.length === 1 && items.every((x) => HOW_VAL[x]), 'fractions_equal_shape: exactly one choice is the shaded amount');
+      return { answer: ['ABCD'[hits[0][1]]], right: hits[0][1], score: [s.n === 4 ? 1 : 0, s.pie] };
+    }
+    const q = /^(?:Is|Does this show) (one half|one fourth \(quarter\)|three fourths \(quarters\))(?: shaded)?\?/.exec(p.prompt);
+    if (q) {
+      const f = HOW_VAL[q[1]], ok = s.eq && s.k * f[1] === f[0] * s.n, i = pick1(ok ? 'Yes' : 'No');
+      return { answer: [items[i]], right: i, score: [f[1] === 2 ? 0 : f[0] === 1 ? 1 : 2, s.pie] };
+    }
+    H.ok(/^Are the parts equal\?/.test(p.prompt), 'fractions_equal_shape: a known question');
+    const i = s.eq ? 0 : 1;
+    H.ok(yes === 'Yes' || yes === 'equal', 'fractions_equal_shape: the choices');
+    return { answer: [items[i]], right: i, score: [s.n >= 5 ? 4 : s.grid ? 3 : s.pie ? 2 : s.n >= 3 ? 1 : 0] };
+  },
   fractions_parts(p, H) {
     const b = readBar(H, p.picture, 'bar0'), c = readPie(H, p.picture, 'pie0'), g = readGrid(H, p.picture, 'grid0');
     const d = (b || c || g).d, shape = b ? 0 : c ? 1 : 2;
@@ -523,8 +571,7 @@ function ratOf(s) {
 Object.keys(solve).forEach((t) => {
   const base = solve[t];
   solve[t] = (p, H) => {
-    if (!p.choices || p.choices.style !== 'list') return base(p, H);
-    H.ok(/ Circle the answer\.$/.test(p.prompt), t + ': choices ask to circle the answer');
+    if (!p.choices || p.choices.style !== 'list' || !/ Circle the answer\.$/.test(p.prompt)) return base(p, H);
     const q = Object.assign({}, p, { prompt: p.prompt.replace(/ Circle the answer\.$/, ''), frame: (p.frame || '').replace(/\?/g, '[]'), choices: null });
     const s = base(q, H), a = s.answer, txt = a.length === 3 ? a[0] + ' ' + a[1] + '/' + a[2] : a.length === 2 ? a[0] + '/' + a[1] : a[0];
     const v = ratOf(txt), same = p.choices.items.map((x) => { const y = ratOf(x); return !!y && y[0] * v[1] === v[0] * y[1]; });
@@ -553,6 +600,8 @@ leak.fractions_order = (p, text) => { const a = solve.fractions_order(p).answer,
 
 const G = ['G3', 'G4', 'G5'];
 const params = {
+  fractions_equal_shape: [{}, { yn: 'notequal' }, { yn: 'yesno' }, { ask: 'is' }, { ask: 'is', verb: 'does' }, { ask: 'howmuch' }, { ask: 'howmuch', nch: 3 },
+    { ask: 'groups' }, { ask: 'groups', yn: 'yesno' }],
   fractions_order: [{ dir: 'up' }, { dir: 'down' }, { dir: 'up', word: 'order' }, { dir: 'down', word: 'order' }],
   fractions_dec_order: [{ dir: 'up' }, { dir: 'down' }],
   fractions_addsub: [{ op: '+' }, { op: '−' }],
@@ -584,6 +633,7 @@ function extra(H) {
     const g = R.TYPES[t].grades[R.TYPES[t].grades.length - 1];
     for (let seed = 1; seed <= 10; seed++) {
       const p = R.generate(t, Object.assign({ grade: g }, (params[t] || [{}])[0]), 'same', seed), f = p.meta.format;
+      if (p.choices) continue; // a choice card: the key is the circled item (regen.js choiceAnswer)
       if (f === 'fraction') H.ok(p.answerParts.length === 2 && !p.boxes.some((b) => b.point || b.symbol), t + ': fraction answer has numerator and denominator boxes');
       if (f === 'mixed') H.ok(p.answerParts.length === 3, t + ': mixed answer has whole, numerator and denominator boxes');
       if (f === 'fractions') H.ok(p.answerParts.length === 2 * p.meta.groups.length, t + ': each fraction has two boxes');
