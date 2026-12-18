@@ -215,7 +215,7 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:non
 .nf .stx{display:flex;flex-direction:column;gap:6px;min-width:0}.nf .sst{font:400 26px Lexend;color:#1C2733}.nf .secho{font:400 24px Lexend;color:#0D47A1;display:flex;align-items:center;gap:8px;flex-wrap:wrap}.nf .secho b{font-weight:700}
 .nf .stf{display:inline-grid;grid-template-columns:repeat(5,26px);border:3px solid #1C2733;background:#1C2733;gap:2px}.nf .stf i{width:26px;height:26px;background:#fff;display:flex;align-items:center;justify-content:center;position:relative}
 .nf .stf b{width:19px;height:19px;border-radius:50%;display:block}.nf .stf b.r{background:#D62828}.nf .stf b.u{background:#1F4E8C}.nf .stf b.x:after{content:'';position:absolute;left:50%;top:1px;bottom:1px;width:3px;background:#1C2733;transform:rotate(45deg)}
-.nf .supbar{flex:none;display:flex;align-items:center;gap:14px}.nf .supbar>.n{width:44px;height:44px;font-size:20px}.nf .supbar .sup{flex:1;padding:8px 20px}.nf .supbar .sst{font-size:22px}.nf .supbar .secho{font-size:20px}
+.nf .supbar{flex:none;display:flex;align-items:center;gap:14px}.nf .supbar>.n{width:44px;height:44px;font-size:20px}.nf .supbar .sup{flex:1;padding:8px 20px}.nf .supbar .spic{zoom:.6}.nf .supbar .spw small{font-size:14px}.nf .supbar .sst{font-size:22px}.nf .supbar .secho{font-size:20px}
 .nf .grid.dense{gap:8px}.nf .grid.dense .box{padding:4px 6px 4px 36px;border-radius:10px}.nf .grid.dense .box>.n{left:6px;top:50%;transform:translateY(-50%);width:28px;height:28px;font-size:14px}.nf .grid.dense .box small{display:none}
 .nf .box.sel{outline:4px solid #F6C96A;outline-offset:-2px}
 .nf .mk1 .bigf{line-height:1.1;white-space:nowrap}
@@ -666,7 +666,7 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
     const n = G.list.length, cols = 5, rows = Math.ceil(n / cols);
     G.shown = G.shown || G.list.map(() => all);
     const cells = G.list.map((f, i) => `<button class="box${G.shown[i] ? ' on' : ''}${G.last === i ? ' sel' : ''}" data-act="flip" data-i="${i}"><span class="n">${i + 1}</span><span class="bf fact">${factHTML(f, G.shown[i])}</span><small>${G.shown[i] ? '' : 'Tap to show the answer'}</small></button>`).join('');
-    root.innerHTML = top('Time is up · mark your paper') + `<div class="stage"><div style="display:flex;align-items:center;gap:14px;flex:none"><span class="h1">Mark your recording paper</span><span class="sub">Tap a box to show its answer. Tick it if you got it right, cross it if not.</span><span class="sp"></span><button class="b" data-act="showall">${I('eye')} Show all</button></div>
+    root.innerHTML = top('Time is up · mark your paper') + `<div class="stage"><div style="display:flex;align-items:center;gap:14px;flex:none"><span class="h1">Mark your recording paper</span><span class="sub">Tick it if you got it right, cross it if not.</span><span class="sp"></span><button class="b pri" data-act="shownext" ${G.shown.every(x => x) ? 'disabled' : ''}>${I('eye')} Show next answer</button><button class="b" data-act="showall">${I('eye')} Show all</button><button class="b" data-act="hideall" ${G.shown.some(x => x) ? '' : 'disabled'}>Hide all</button></div>
       <div class="grid" style="grid-template-columns:repeat(${cols},1fr);grid-template-rows:repeat(${rows},1fr)">${cells}</div>
       ${G.last != null && G.shown[G.last] && supHTML(G.list[G.last]) ? `<div class="supbar"><span class="n">${G.last + 1}</span>${supHTML(G.list[G.last])}</div>` : ''}
       <div style="display:flex;gap:12px;flex:none"><button class="b" style="flex:1;min-height:68px" data-act="again">${I('redo')} Same skills, new problems</button><button class="b" style="flex:1;min-height:68px" data-act="score">Score: count hands for ${n}, ${n - 1}, ${n - 2}…</button><button class="go" style="flex:1" data-act="done">Done</button></div></div>`;
@@ -674,7 +674,7 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
     const fs = rows > 3 ? 34 : rows > 2 ? 40 : 46; root.querySelectorAll('.bf').forEach(e => { e.style.fontSize = fs + 'px'; let s = fs; const w = () => e.scrollWidth > e.parentNode.clientWidth - 16;
       const hasBox = !!e.querySelector('.ab');   // a long counting list (with its box) wraps after a comma instead of getting tiny
       while (w() && s > (hasBox ? 28 : 30)) { s -= 2; e.style.fontSize = s + 'px'; }
-      if (w()) { e.style.whiteSpace = 'normal'; e.style.textAlign = 'center'; while ((w() || e.scrollHeight > e.parentNode.clientHeight - 60) && s > 16) { s -= 2; e.style.fontSize = s + 'px'; } } });
+      if (w()) { e.style.whiteSpace = 'normal'; e.style.textAlign = 'center'; while ((w() || e.scrollHeight > e.parentNode.clientHeight - 96) && s > 16) { s -= 2; e.style.fontSize = s + 'px'; } } });
     keyFn = e => { if (e.key === 'Escape') stopToPanel(); };
   }
   function result() {
@@ -807,7 +807,7 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
       <div style="display:flex;gap:14px;align-items:stretch;margin-top:16px;flex-wrap:wrap"><input class="mcode" value="${esc(MK.txt)}" placeholder="NF-4821-3K7Q" aria-label="Sheet code" autocomplete="off" spellcheck="false">
       <div class="mfound ${F ? 'ok' : MK.err ? 'bad' : ''}">${F ? `<b>${I('check')} Sheet found</b><span>${esc(F.info)}</span>` : MK.err ? `<b>Not found</b><span>${esc(MK.err)}</span>` : '<b>Type or paste the code</b><span>It is at the top of every practice sheet, next to Number Fluency.</span>'}</div></div>
       <div class="lab" style="margin-top:18px">How do you want to mark it?</div>
-      <div class="pq3">${mb('one', 'Problem by problem', 'One answer at a time, with its picture', 1)}${mb('sec', 'Section by section', F && F.secs ? F.secs.map(s => s.L).join(', ') + ' · tap a box to show it' : 'Groups of 10 · tap a box to show it')}${mb('all', 'All answers', 'Every box at once · tap to show')}</div>
+      <div class="pq3">${mb('one', 'One at a time', 'One problem big · Show answer · its picture', 1)}${mb('sec', 'Section by section', F && F.secs ? F.secs.map(s => s.L).join(', ') + ' · show one or all' : 'Groups of 10 · show one or all')}${mb('all', 'Whole page', 'Every problem at once · show one or all')}</div>
       </div>${side()}</div>`;
   }
   let M = null;   // marking: {list, secs, code, mode, i, sec, shown[], last}
@@ -824,12 +824,14 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
   function drawMark() {
     if (!M) return;
     if (M.mode === 'one') {
-      const f = M.list[M.i], last = M.i >= M.list.length - 1;
-      root.innerHTML = mtop() + `<div class="stage"><div class="pc mk1" style="flex-direction:column;gap:18px"><div class="mrow"><span class="n s84">${M.i + 1}</span><div class="bigf fact">${factHTML(f, true)}</div></div>${supHTML(f)}</div>
-        <div style="display:flex;gap:12px;flex:none;justify-content:center"><button class="b" style="min-height:68px;padding:0 30px" data-act="mprev" ${M.i ? '' : 'disabled'}>${I('left')} Back</button><button class="go" style="width:auto;padding:0 50px" data-act="${last ? 'mstop' : 'mnext'}"><span>${last ? 'Done' : 'Next problem'}</span><small>${last ? 'All ' + M.list.length + ' marked' : 'Problem ' + (M.i + 2) + ' of ' + M.list.length}</small></button></div></div>`;
+      const f = M.list[M.i], last = M.i >= M.list.length - 1, on = M.shown[M.i];
+      root.innerHTML = mtop() + `<div class="stage"><div class="pc mk1" style="flex-direction:column;gap:18px"><div class="mrow"><span class="n s84">${M.i + 1}</span><div class="bigf fact">${factHTML(f, on)}</div></div>${on ? supHTML(f) : '<div class="sub" style="font-size:22px">Students check their answer. Then show it.</div>'}</div>
+        <div style="display:flex;gap:12px;flex:none;justify-content:center"><button class="b" style="min-height:68px;padding:0 30px" data-act="mprev" ${M.i ? '' : 'disabled'}>${I('left')} Back</button>
+        ${on ? `<button class="b" style="min-height:68px;padding:0 26px" data-act="mhide1">Hide answer</button><button class="go" style="width:auto;padding:0 50px" data-act="${last ? 'mstop' : 'mnext'}"><span>${last ? 'Done' : 'Next problem'}</span><small>${last ? 'All ' + M.list.length + ' marked' : 'Problem ' + (M.i + 2) + ' of ' + M.list.length}</small></button>`
+          : `<button class="go" style="width:auto;padding:0 50px" data-act="mshow1"><span>${I('eye')} Show answer</span><small>Problem ${M.i + 1} of ${M.list.length}</small></button>`}</div></div>`;
       const el = root.querySelector('.bigf'), box = root.querySelector('.mrow');
       if (el && box) { let fs = root.querySelector('.sup') ? 120 : 190; el.style.fontSize = fs + 'px'; for (let k = 0; k < 40 && el.scrollWidth > box.clientWidth - 130; k++) { fs *= 0.92; el.style.fontSize = fs + 'px'; } }
-      keyFn = e => { const k = e.key; if (k === 'Escape') return markStop(); if (k === 'ArrowRight' || k === 'Enter' || k === ' ') return last ? markStop() : (M.i++, drawMark()); if (k === 'ArrowLeft' && M.i) { M.i--; drawMark(); } };
+      keyFn = e => { const k = e.key; if (k === 'Escape') return markStop(); if (k === 'ArrowRight' || k === 'Enter' || k === ' ') { if (!M.shown[M.i]) { M.shown[M.i] = true; return drawMark(); } return last ? markStop() : (M.i++, drawMark()); } if (k === 'ArrowLeft' && M.i) { M.i--; drawMark(); } };
       return;
     }
     const S = M.mode === 'sec' && M.secs ? M.secs[M.sec] : { from: 0, to: M.list.length }, idx = []; for (let i = S.from; i < S.to; i++) idx.push(i);
@@ -838,12 +840,12 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
     const tabs = M.mode === 'sec' && M.secs ? M.secs.map((s, j) => `<button class="b${j === M.sec ? ' pri' : ''}" data-act="msec" data-j="${j}">Section ${esc(s.L)}</button>`).join('') : '';
     const nextSec = M.mode === 'sec' && M.secs && M.sec < M.secs.length - 1 ? M.secs[M.sec + 1] : null;
     const lastF = M.last != null && M.shown[M.last] ? M.list[M.last] : null;
-    root.innerHTML = mtop() + `<div class="stage"><div style="display:flex;align-items:center;gap:12px;flex:none;flex-wrap:wrap"><span class="h1">${M.mode === 'sec' && M.secs ? 'Section ' + esc(S.L) + ' · ' + esc(S.name) : 'All the answers'}</span><span class="sub">Tap a box to show its answer.</span><span class="sp"></span>${tabs}</div>
+    root.innerHTML = mtop() + `<div class="stage"><div style="display:flex;align-items:center;gap:12px;flex:none;flex-wrap:wrap"><span class="h1">${M.mode === 'sec' && M.secs ? 'Section ' + esc(S.L) + ' · ' + esc(S.name) : 'All the answers'}</span><span class="sub">Tap a box, or Show next answer, to show answers one at a time.</span><span class="sp"></span>${tabs}</div>
       <div class="grid${dense ? ' dense' : ''}" style="grid-template-columns:repeat(${cols},1fr);grid-template-rows:repeat(${rows},minmax(0,1fr))">${cells}</div>
       ${lastF ? `<div class="supbar"><span class="n">${M.last + 1}</span>${supHTML(lastF) || `<div class="sup"><div class="stx"><div class="sst">${esc(plain(lastF))}</div></div></div>`}</div>` : ''}
-      <div style="display:flex;gap:12px;flex:none"><button class="b" style="flex:1;min-height:64px" data-act="mall">${I('eye')} Show all${M.mode === 'sec' && M.secs ? ' in ' + esc(S.L) : ''}</button>${nextSec ? `<button class="go" style="flex:1" data-act="msec" data-j="${M.sec + 1}"><span>Section ${esc(nextSec.L)}</span><small>${esc(nextSec.name)} · problems ${nextSec.from + 1} to ${nextSec.to}</small></button>` : `<button class="go" style="flex:1" data-act="mstop"><span>Done</span><small>Back to Number Fluency</small></button>`}</div></div>`;
+      <div style="display:flex;gap:12px;flex:none"><button class="b pri" style="flex:1;min-height:64px" data-act="mnexta" ${idx.every(i => M.shown[i]) ? 'disabled' : ''}>${I('eye')} Show next answer</button><button class="b" style="flex:1;min-height:64px" data-act="mall">${I('eye')} Show all${M.mode === 'sec' && M.secs ? ' in ' + esc(S.L) : ''}</button><button class="b" style="flex:none;min-height:64px;padding:0 22px" data-act="mnone" ${idx.some(i => M.shown[i]) ? '' : 'disabled'}>Hide all</button>${nextSec ? `<button class="go" style="flex:1" data-act="msec" data-j="${M.sec + 1}"><span>Section ${esc(nextSec.L)}</span><small>${esc(nextSec.name)} · problems ${nextSec.from + 1} to ${nextSec.to}</small></button>` : `<button class="go" style="flex:1" data-act="mstop"><span>Done</span><small>Back to Number Fluency</small></button>`}</div></div>`;
     const fs = rows > 5 ? 26 : rows > 3 ? 32 : rows > 2 ? 38 : 46; root.querySelectorAll('.bf').forEach(e => { e.style.fontSize = fs + 'px'; let s = fs; const w = () => e.scrollWidth > e.parentNode.clientWidth - 16 - (dense ? 36 : 0);
-      while (w() && s > (dense ? 16 : 24)) { s -= 2; e.style.fontSize = s + 'px'; } if (w()) { e.style.whiteSpace = 'normal'; e.style.textAlign = 'center'; while ((w() || e.scrollHeight > e.parentNode.clientHeight - (dense ? 8 : 56)) && s > 14) { s -= 2; e.style.fontSize = s + 'px'; } } });
+      while (w() && s > (dense ? 16 : 24)) { s -= 2; e.style.fontSize = s + 'px'; } if (w()) { e.style.whiteSpace = 'normal'; e.style.textAlign = 'center'; while ((w() || e.scrollHeight > e.parentNode.clientHeight - (dense ? 8 : 70)) && s > (dense ? 14 : 22)) { s -= 2; e.style.fontSize = s + 'px'; } } });
     keyFn = e => { if (e.key === 'Escape') markStop(); };
   }
   function markStop() { M = null; keyFn = null; root.classList.remove('full'); root.style.top = headerBottom() + 'px'; render(); }
@@ -881,6 +883,11 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
     if (a === 'mnext') { M.i = Math.min(M.list.length - 1, M.i + 1); return drawMark(); }
     if (a === 'mprev') { M.i = Math.max(0, M.i - 1); return drawMark(); }
     if (a === 'mflip') { const i = +d.i; M.shown[i] = !M.shown[i]; M.last = M.shown[i] ? i : null; return drawMark(); }
+    if (a === 'mshow1') { M.shown[M.i] = true; return drawMark(); }
+    if (a === 'mhide1') { M.shown[M.i] = false; return drawMark(); }
+    if (a === 'mnexta' || a === 'mnone') { const S = M.mode === 'sec' && M.secs ? M.secs[M.sec] : { from: 0, to: M.list.length };
+      if (a === 'mnone') { for (let i = S.from; i < S.to; i++) M.shown[i] = false; M.last = null; return drawMark(); }
+      for (let i = S.from; i < S.to; i++) if (!M.shown[i]) { M.shown[i] = true; M.last = i; break; } return drawMark(); }
     if (a === 'mall') { const S = M.mode === 'sec' && M.secs ? M.secs[M.sec] : { from: 0, to: M.list.length }; for (let i = S.from; i < S.to; i++) M.shown[i] = true; return drawMark(); }
     if (a === 'msec') { M.sec = +d.j; M.last = null; return drawMark(); }
     if (a === 'pquick') {   // Pick skills: print the selected skills (Tim 18 Dec)
@@ -901,6 +908,8 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
     if (a === 'hideans') { G.showAns = !G.showAns; const f = G.list[G.i]; b.innerHTML = `Answer <b>${G.showAns ? esc(f.a) : '•••'}</b> · tap to ${G.showAns ? 'hide' : 'show'}`; return; }
     if (a === 'flip') { G.shown[+d.i] = !G.shown[+d.i]; G.last = G.shown[+d.i] ? +d.i : null; return boxes(); }
     if (a === 'showall') { G.shown = G.list.map(() => true); return boxes(); }
+    if (a === 'hideall') { G.shown = G.list.map(() => false); G.last = null; return boxes(); }
+    if (a === 'shownext') { const i = G.shown.indexOf(false); if (i >= 0) { G.shown[i] = true; G.last = i; } return boxes(); }
     if (a === 'score') { b.textContent = 'Hands up: ' + G.list.length + ' right? ' + (G.list.length - 1) + '? ' + (G.list.length - 2) + '?…'; return; }
     if (a === 'again') { const who = G.who; return startPlay(who); }
     if (a === 'levelup') { const p = picks[0]; picks = [{ g: p.g, k: 'L', id: p.id + 1 }]; return stopToPanel(); }
