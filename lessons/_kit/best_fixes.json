@@ -11188,6 +11188,144 @@
    "why": [
     "drop numbertrack: Thermometer and number line (step 2) already show 16 °C."
    ]
+  },
+  {
+   "q": "audit-18dec thermometer",
+   "old": [
+    {
+     "k": "thermometer",
+     "min": 0,
+     "max": 40,
+     "step": 2,
+     "unit": "°C",
+     "value": 32,
+     "value2": 14
+    },
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 40,
+     "step": 2,
+     "labels": "all"
+    },
+    {
+     "k": "barmodel",
+     "mode": "compare",
+     "bars": [
+      {
+       "label": "Doha",
+       "value": 32
+      },
+      {
+       "label": "London",
+       "value": 14
+      }
+     ],
+     "diff": "?",
+     "answer": 18
+    }
+   ],
+   "new": [
+    {
+     "k": "thermometer",
+     "min": 0,
+     "max": 40,
+     "step": 2,
+     "unit": "°C",
+     "value": 14,
+     "value2": 18
+    },
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 40,
+     "step": 2,
+     "labels": "all"
+    },
+    {
+     "k": "barmodel",
+     "mode": "compare",
+     "bars": [
+      {
+       "label": "Doha",
+       "value": 32
+      },
+      {
+       "label": "London",
+       "value": 14
+      }
+     ],
+     "diff": "?",
+     "answer": 18
+    }
+   ],
+   "why": [
+    "Colder is a jump down; the difference counts up from 14 to 32."
+   ],
+   "ctx": "div><h5>Teacher words</h5><p>“How much warmer is the gap between 14 and 32.”</p></details>"
+  },
+  {
+   "q": "audit-18dec thermometer",
+   "old": [
+    {
+     "k": "thermometer",
+     "min": 10,
+     "max": 20,
+     "step": 1,
+     "unit": "°C",
+     "value": 17,
+     "value2": 3
+    },
+    {
+     "k": "numberline",
+     "from": 10,
+     "to": 20,
+     "jumps": [
+      [
+       17,
+       14,
+       "−3"
+      ]
+     ]
+    },
+    {
+     "k": "numbertrack",
+     "from": 10,
+     "to": 20
+    }
+   ],
+   "new": [
+    {
+     "k": "thermometer",
+     "min": 10,
+     "max": 20,
+     "step": 1,
+     "unit": "°C",
+     "value": 17,
+     "value2": -3
+    },
+    {
+     "k": "numberline",
+     "from": 10,
+     "to": 20,
+     "jumps": [
+      [
+       17,
+       14,
+       "−3"
+      ]
+     ]
+    },
+    {
+     "k": "numbertrack",
+     "from": 10,
+     "to": 20
+    }
+   ],
+   "why": [
+    "Colder is a jump down; the difference counts up from 14 to 32."
+   ],
+   "ctx": "<h5>Teacher words</h5><p>“Colder means the red line goes down. We subtract.”</p></details>"
   }
  ],
  "g2-represent-numbers-to-1000": [
