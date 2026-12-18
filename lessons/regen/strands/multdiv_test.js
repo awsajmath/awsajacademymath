@@ -427,6 +427,14 @@ const raw = {
     check(P - +y[1] > 0, 'multdiv_twostep: some are left');
     return { answer: [fmt(P), fmt(P), fmt(P - +y[1])], score: [[2, 5, 10].includes(k) ? 0 : k <= 9 ? 1 : k <= 12 ? 2 : k <= 30 ? 3 : 4] };
   },
+  multdiv_pkshare(p) {
+    const q = /^Share (\d+) ([a-z]+) between (\d+) teddies\. Find (how many each|the left over)\.$/.exec(p.prompt);
+    check(!!q, 'multdiv_pkshare: the prompt reads as expected');
+    const tot = +q[1], g = +q[3], left = q[4] !== 'how many each';
+    check(counters(p.picture, RED) === tot && count(p.picture, /data-teddy="1"/g) === g, 'multdiv_pkshare: the picture shows the things and the teddies');
+    check(p.frame === (left ? '[] left over' : '[] each') && (left ? tot % g > 0 : tot % g === 0), 'multdiv_pkshare: fair share, or some left over');
+    return { answer: [String(left ? tot % g : tot / g)], score: [tot <= 5 ? 0 : tot <= 7 ? 1 : tot <= 10 ? 2 : 3] };
+  },
   multdiv_onezero(p) {
     const cZ = (x) => (x <= 5 ? 0 : x <= 10 ? 1 : x <= 20 ? 2 : x <= 99 ? 3 : 4);
     const v = /^There are (\d+) [a-z]+\. There (are 0|is 1) [a-z]+ (?:in|on) each [a-z]+\. Write a multiplication\.$/.exec(p.prompt);
@@ -478,7 +486,7 @@ const PARAMS = {
   multdiv_nextfact: [{ dir: '+' }, { dir: '−' }], multdiv_divfactors: [{}],
   multdiv_combos: [{}, { unit: 1 }, { blank: 1 }, { blank: 1, style: 'menu' }, { kind: 'three' }, { kind: 'three', style: 'cafe' }, { kind: 'back' }],
   multdiv_timesword: ['bigger', 'times', 'smaller', 'moretimes'].flatMap((kind) => ['count', 'money', 'length', 'height', 'weight'].map((ctx) => ({ kind, ctx }))),
-  multdiv_twostep: [{}, { unit: 1 }],
+  multdiv_twostep: [{}, { unit: 1 }], multdiv_pkshare: [{}, { kind: 'left' }],
   multdiv_onezero: [{}, { forms: ['a×1', 'a×0'] }, { forms: ['a×1', '1×a', '0×a'] }, { forms: ['a÷1', 'a÷a'] }, { forms: ['1×?', 'a×?0'] }, { forms: ['?÷1', 'a÷?1'] }, { kind: 'vase' }, { kind: 'vase', k: 1 }]
 };
 // practice pages to check (also run by the shared runner)
@@ -495,12 +503,14 @@ const pages = [
   [[{ type: 'multdiv_timesword', params: { grade: 'G4', kind: 'times', ctx: 'height', tier: 1 } }], { count: 8, level: 'mixed' }],
   [[{ type: 'multdiv_onezero', params: { grade: 'G3', forms: ['a÷1', 'a÷a'], tier: 0 } }], { count: 8, level: 'same' }],
   [[{ type: 'multdiv_onezero', params: { grade: 'G3', kind: 'vase', tier: 0 } }], { count: 8, level: 'same' }],
-  [[{ type: 'multdiv_twostep', params: { grade: 'G3', tier: 0, unit: 1 } }], { count: 8, level: 'mixed' }]
+  [[{ type: 'multdiv_twostep', params: { grade: 'G3', tier: 0, unit: 1 } }], { count: 8, level: 'mixed' }],
+  [[{ type: 'multdiv_pkshare', params: { grade: 'PK', kind: 'left', tier: 0 } }], { count: 8, level: 'same' }],
+  [[{ type: 'multdiv_pkshare', params: { grade: 'PK', tier: 1 } }], { count: 8, level: 'same' }]
 ];
 const BOX_CM = { PK: 2.0, K: 2.0, G1: 1.5, G2: 1.5, G3: 1.2, G4: 1.2, G5: 1.2 };
 const BANNED = /\btest\b|\bTA\b|—|colour|favourite|centre|metre|litre|grey|behaviour|neighbour/i;
 const NAMES = /^(Omar|Noor|Mariam|Ali|Fatima|Hamad|Aisha|Yousef|Sara|Khalid|Maha|Saad) /;
-const PICTURE = { multdiv_groups: 'always', multdiv_array: 'always', multdiv_share: 'always', multdiv_column: 'always', multdiv_area: 'always', multdiv_divide: 'always', multdiv_machine: 'always', multdiv_tens: 'never', multdiv_story: 'never', multdiv_missing: 'never', multdiv_compare: 'never', multdiv_factors: 'never', multdiv_orderops: 'never', multdiv_primefactors: 'never', multdiv_twofacts: 'always', multdiv_fourfacts: 'always', multdiv_divfacts: 'never', multdiv_doublefact: 'never', multdiv_adjust: 'never', multdiv_split: 'never', multdiv_related: 'never', multdiv_timesas: 'never', multdiv_nextfact: 'never', multdiv_divfactors: 'never', multdiv_combos: 'never', multdiv_timesword: 'never', multdiv_onezero: 'never', multdiv_twostep: 'never' };
+const PICTURE = { multdiv_groups: 'always', multdiv_array: 'always', multdiv_share: 'always', multdiv_column: 'always', multdiv_area: 'always', multdiv_divide: 'always', multdiv_machine: 'always', multdiv_tens: 'never', multdiv_story: 'never', multdiv_missing: 'never', multdiv_compare: 'never', multdiv_factors: 'never', multdiv_orderops: 'never', multdiv_primefactors: 'never', multdiv_twofacts: 'always', multdiv_fourfacts: 'always', multdiv_divfacts: 'never', multdiv_doublefact: 'never', multdiv_adjust: 'never', multdiv_split: 'never', multdiv_related: 'never', multdiv_timesas: 'never', multdiv_nextfact: 'never', multdiv_divfactors: 'never', multdiv_combos: 'never', multdiv_timesword: 'never', multdiv_onezero: 'never', multdiv_twostep: 'never', multdiv_pkshare: 'always' };
 
 function lt(a, b) { for (let i = 0; i < Math.max(a.length, b.length); i++) { if ((a[i] || 0) < (b[i] || 0)) return true; if ((a[i] || 0) > (b[i] || 0)) return false; } return false; }
 

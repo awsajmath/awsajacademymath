@@ -42,6 +42,7 @@
  *   multdiv_timesword times as many stories: bigger, how many times, smaller, more and times   G4
  *   multdiv_onezero   × and ÷ by 1 and 0 (the lesson's own 2 or 3 lines), "0 flowers in each vase"   G3
  *   multdiv_twostep   multiply, then take away: 4 boxes of 9 pens, gives away 6   G3 to G4
+ *   multdiv_pkshare   share between teddies: how many each, or the left over   PK
  * × and ÷ by 10, 100, 1,000 use the CPV type times10 (hops); counting in steps uses sequence.
  *
  * Pictures follow the lessons' own models (lessons/_kit/defs/_g2_mult.py groups and plates,
@@ -1516,6 +1517,52 @@
           { text: 'Then take away ' + c + '.', change: fmt(p) + ' − ' + c + ' = ' + fmt(p - c), say: c + ' ' + th + ' are gone, so we subtract.' },
           { text: 'Write the answer.', change: fmt(p - c) + ' ' + th, say: 'There are ' + fmt(p - c) + ' ' + th + ' left.' }],
         mistake: fmt(p) + ' = stopped after the first step.', meta: { n: n, k: k, c: c, max: p }
+      };
+    }
+  };
+
+  // ---- 32. PK sharing between teddies ("Share 6 shells between 2 teddies. Find how many each." / "Share 7 strawberries
+  // between 2 teddies. Find the left over."). params.kind: each (default) or left. Picture: the things to share as red
+  // counters on top, the teddies below (head and two ears, data-teddy). Tiers (c): 2 to 5 things between 2 teddies; 6 or 7
+  // between 2 to 4; 8 to 10 between 2 to 4; 11 or 12 (Harder, past 10).
+  var PK_THINGS = ['shells', 'buttons', 'dates', 'strawberries', 'cookies', 'apples'];
+  var PKS_TIERS = [{ c: 0, lo: 2, hi: 5, g: [2], simple: 1 }, { c: 1, lo: 6, hi: 7, g: [2, 3, 4], simple: 1 }, { c: 2, lo: 8, hi: 10, g: [2, 3, 4], simple: 1 }, { c: 3, lo: 11, hi: 12, g: [2, 3, 4], simple: 1 }];
+  function teddiesPic(total, n) {
+    var b = rowsBlock(total, C.red, 4), R = 26, gap = 30, y = b.h + 34 + R, body = b.body;
+    var pw = n * 2 * (R + 8) + (n - 1) * gap, W = Math.max(b.w, pw + 8), x0 = (W - pw) / 2;
+    for (var i = 0; i < n; i++) {
+      var cx = x0 + R + 8 + i * (2 * (R + 8) + gap);
+      body += '<g data-teddy="1"><circle cx="' + (cx - R * 0.75) + '" cy="' + (y - R * 0.8) + '" r="10" fill="#c58b4a" stroke="#222" stroke-width="1.5"/>' +
+        '<circle cx="' + (cx + R * 0.75) + '" cy="' + (y - R * 0.8) + '" r="10" fill="#c58b4a" stroke="#222" stroke-width="1.5"/>' +
+        '<circle cx="' + cx + '" cy="' + y + '" r="' + R + '" fill="#c58b4a" stroke="#222" stroke-width="2"/>' +
+        '<circle cx="' + (cx - 9) + '" cy="' + (y - 6) + '" r="3" fill="#222"/><circle cx="' + (cx + 9) + '" cy="' + (y - 6) + '" r="3" fill="#222"/></g>';
+    }
+    return svgWrap(W, y + R + 6, body, 'things to share and teddies');
+  }
+  D.multdiv_pkshare = {
+    label: 'Share between teddies', grades: ['PK'],
+    defaults: { PK: 1 },
+    tiers: function () { return PKS_TIERS; },
+    pick: function (r, t, P) {
+      var kind = P.kind === 'left' ? 'left' : 'each';
+      for (var tries = 0; tries < 400; tries++) {
+        var g = pick(r, t.g), tot = ri(r, t.lo, t.hi), rem = tot % g;
+        if (kind === 'each' ? rem !== 0 : rem === 0 || tot < g) continue;
+        return { kind: kind, g: g, tot: tot, th: ri(r, 0, PK_THINGS.length - 1) };
+      }
+      throw new Error('multdiv_pkshare');
+    },
+    build: function (v) {
+      var th = PK_THINGS[v.th], each = Math.floor(v.tot / v.g), rem = v.tot % v.g, left = v.kind === 'left';
+      return {
+        prompt: 'Share ' + v.tot + ' ' + th + ' between ' + v.g + ' teddies. ' + (left ? 'Find the left over.' : 'Find how many each.'),
+        frame: left ? '[] left over' : '[] each', picture: teddiesPic(v.tot, v.g), ans: [String(left ? rem : each)],
+        steps: [{ text: 'Give one to each teddy.', change: '1 each', say: 'One for you, one for you.' },
+          { text: 'Keep going round the teddies.', change: each + ' each', say: 'Stop when there are not enough for every teddy.' },
+          left ? { text: 'Count what is left.', change: rem + ' left over', say: rem + ' left over. It is not fair to give it to one teddy.' }
+            : { text: 'Count one teddy\'s share.', change: each + ' each', say: 'Each teddy has ' + each + '. It is fair.' }],
+        mistake: left ? each + ' = counted one teddy\'s share, not the left over.' : v.tot + ' = counted all of them, not one share.',
+        meta: { tot: v.tot, g: v.g, kind: v.kind, max: v.tot }
       };
     }
   };
