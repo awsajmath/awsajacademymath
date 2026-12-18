@@ -53,7 +53,7 @@
    "20 ÷ 10 = 2. Each interval is worth 2.",
    "Count on in 2s from 0: 2, 4, 6, 8, 10.",
    "Keep going: 12, 14, 16, 18.",
-   "So the missing numbers are 2, 4, 6, 8, 10, 12, 14, 16 and 18. Each interval is worth 2."
+   "So each interval is worth 2. The numbers are 2, 4, 6, 8, 10, 12, 14, 16, 18."
   ],
   "why": "Each mark is 2 more than the mark before it.",
   "say": [
@@ -167,7 +167,7 @@
    "The arrow is between 20 and 30.",
    "Halfway is 25.",
    "The arrow is after halfway, closer to 30.",
-   "So it is between 20 and 30. It is about 28."
+   "So it is between 20 and 30, closer to 30. It is about 28."
   ],
   "why": "The arrow is after halfway, 25, so it is a little less than 30.",
   "say": [
@@ -175,7 +175,7 @@
    "It is after halfway.",
    "It is about 28."
   ],
-  "answer": "It is between 20 and 30. It is about 28."
+  "answer": "It is between 20 and 30, closer to 30. It is about 28."
  },
  "youdo-0": {
   "goal": "We find: the missing numbers.",
@@ -230,6 +230,7 @@
    "The line starts at 0. It ends at 50.",
    "Count the intervals: 5.",
    "50 ÷ 5 = 10.",
+   "Count up in 10s: 10, 20, 30, 40.",
    "So each interval is worth 10. It counts up in 10s."
   ],
   "why": "5 intervals share 50, so each one is 10.",

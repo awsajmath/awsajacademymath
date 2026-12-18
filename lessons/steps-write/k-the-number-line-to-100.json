@@ -159,7 +159,7 @@
    "94 is close to 100.",
    "Circle C."
   ],
-  "answer": "C"
+  "answer": "Arrow C shows 94."
  },
  "youdo-0": {
   "goal": "We find: the missing numbers.",
@@ -182,7 +182,7 @@
   "steps": [
    "Each mark is 1 more.",
    "Start at 70. Count on 1 for each mark: 71, 72, 73, ...",
-   "Stop at the arrow.",
+   "Stop at the arrow: 5 jumps.",
    "So the arrow is at 75."
   ],
   "why": "75 is 5 marks after 70.",

@@ -102,8 +102,8 @@
    "The marks are 225, 250 and 275.",
    "220 is 5 less than 225.",
    "251 is 1 more than 250.",
-   "289 is after 275. It is 11 less than 300.",
-   "So 220 goes just before 225, 251 just after 250, 289 near 300."
+   "289 is 14 from 275. It is 11 from 300.",
+   "So 220 goes just before 225, 251 just after 250. 289 is closer to 300."
   ],
   "why": "The marks are close to each number, so we place each one next to a mark.",
   "say": [
@@ -111,7 +111,7 @@
    "225, 250, 275.",
    "Place each number."
   ],
-  "answer": "220 goes just before 225. 251 goes just after 250. 289 goes past 275, close to 300."
+  "answer": "220 goes just before 225. 251 goes just after 250. 289 is closer to 300 than to 275."
  },
  "wedo-3": {
   "goal": "We find: about what numbers the arrows point to.",

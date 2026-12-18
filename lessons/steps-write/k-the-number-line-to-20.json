@@ -301,7 +301,7 @@
   "steps": [
    "Each mark is 1 more.",
    "Start at 10. Count on 1 for each mark: 11, 12, 13, ...",
-   "Stop at the arrow.",
+   "Stop at the arrow: 4 jumps.",
    "So the arrow points to 14."
   ],
   "why": "14 is 4 marks after 10.",

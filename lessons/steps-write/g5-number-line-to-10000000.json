@@ -63,12 +63,12 @@
   "answer": "Each interval is worth 2,000,000. The arrow points to 6,000,000."
  },
  "wedo-0": {
-  "goal": "We find: what each interval is worth, and the number the arrow points to.",
+  "goal": "We find: the number the arrow points to.",
   "steps": [
    "There are 5 intervals from 0 to 1,000,000.",
    "1,000,000 ÷ 5 = 200,000. Each interval is worth 200,000.",
    "The arrow is 3 intervals after 0.",
-   "So each interval is worth 200,000. The arrow points to 600,000."
+   "So the arrow points to 3 × 200,000 = 600,000."
   ],
   "why": "3 × 200,000 = 600,000, so the arrow points to 600,000.",
   "say": [
@@ -76,7 +76,7 @@
    "Count on 3 intervals.",
    "The arrow points to 600,000."
   ],
-  "answer": "Each interval is worth 200,000. The arrow points to 600,000."
+  "answer": "The arrow points to 600,000."
  },
  "wedo-1": {
   "goal": "We find: each interval and the missing labels.",

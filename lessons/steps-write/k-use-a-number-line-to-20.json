@@ -119,7 +119,7 @@
   "steps": [
    "Each mark is 1 more.",
    "Start at 0. Count on 1 for each mark: 1, 2, 3, ...",
-   "Stop at the arrow.",
+   "Stop at the arrow: 8 jumps.",
    "So the arrow points to 8."
   ],
   "why": "8 is 8 marks after 0.",
@@ -165,7 +165,7 @@
   "steps": [
    "Each mark is 1 more.",
    "Start at 10. Count on 1 for each mark: 11, 12, 13, ...",
-   "Stop at the arrow.",
+   "Stop at the arrow: 8 jumps.",
    "So the arrow points to 18."
   ],
   "why": "18 is 8 marks after 10.",
@@ -197,7 +197,7 @@
   "steps": [
    "Each mark is 1 more.",
    "Start at 0. Count on 1 for each mark: 1, 2, ...",
-   "Stop at the arrow.",
+   "Stop at the arrow: 3 jumps.",
    "So the arrow points to 3."
   ],
   "why": "3 is 3 marks after 0.",
@@ -220,7 +220,7 @@
    "Touch each one once.",
    "The last number is how many."
   ],
-  "answer": "9 crayons",
+  "answer": "There are 9 crayons.",
   "note": "The Exit key is empty; the answer is worked out from the card picture and the guide. Card note: this is a counting card, not a number line card."
  },
  "youdo-1": {
@@ -243,7 +243,7 @@
   "steps": [
    "Each mark is 1 more.",
    "Start at 10. Count on 1 for each mark: 11, 12, ...",
-   "Stop at the arrow.",
+   "Stop at the arrow: 3 jumps.",
    "So the arrow points to 13."
   ],
   "why": "13 is 3 marks after 10.",
@@ -281,7 +281,7 @@
    "Touch each one once.",
    "The last number is how many."
   ],
-  "answer": "8 crayons"
+  "answer": "There are 8 crayons."
  },
  "youdo-6": {
   "goal": "We find: how many crayons.",
@@ -295,7 +295,7 @@
    "2 rows of 5 make 10.",
    "Then count on."
   ],
-  "answer": "14 crayons"
+  "answer": "There are 14 crayons."
  },
  "youdo-8": {
   "goal": "We decide: is 13 closer to 10 or 20?",

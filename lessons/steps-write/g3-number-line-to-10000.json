@@ -103,7 +103,7 @@
    "There are 6 marks, but 5 intervals.",
    "500 ÷ 5 = 100. Each interval is 100.",
    "Count on in 100s: 5,100, 5,200, 5,300, 5,400.",
-   "So Kim is not right. The missing numbers are 5,100, 5,200, 5,300 and 5,400."
+   "So circle No. The missing numbers are 5,100, 5,200, 5,300 and 5,400."
   ],
   "why": "We divide by the intervals, not the marks.",
   "say": [
@@ -184,7 +184,7 @@
    "The line goes from 0 to 10,000.",
    "Count the intervals: 20.",
    "10,000 ÷ 20 = 500.",
-   "So Annie is not correct. It goes up in 500s."
+   "So circle No. It goes up in 500s."
   ],
   "why": "20 intervals share 10,000, so each one is 500.",
   "say": [

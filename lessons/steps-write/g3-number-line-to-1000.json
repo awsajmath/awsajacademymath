@@ -266,7 +266,7 @@
    "The difference is 200 − 0 = 200.",
    "Count the intervals: 10.",
    "200 ÷ 10 = 20.",
-   "So Tiny is not correct. Each interval is 20."
+   "So circle No. Each interval is 20."
   ],
   "why": "10 intervals share 200, so each one is 20, not 10.",
   "say": [

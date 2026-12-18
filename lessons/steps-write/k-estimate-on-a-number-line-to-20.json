@@ -137,7 +137,7 @@
    "12 is before halfway.",
    "Circle B."
   ],
-  "answer": "B"
+  "answer": "Arrow B shows 12."
  },
  "wedo-2": {
   "goal": "We find: 2 numbers between 10 and 15.",
@@ -210,7 +210,7 @@
    "14 is less than 15.",
    "Just before halfway."
   ],
-  "answer": "A",
+  "answer": "Arrow A shows 14.",
   "note": "The Exit key is empty; the answer is worked out from the card picture and the guide."
  },
  "youdo-1": {
@@ -285,7 +285,7 @@
    "Close to 20.",
    "Circle C."
   ],
-  "answer": "C"
+  "answer": "Arrow C shows 18."
  },
  "youdo-6": {
   "goal": "We find: about what number the arrow points to.",

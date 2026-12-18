@@ -177,7 +177,7 @@
    "6 is 6 marks from 0.",
    "Circle 6."
   ],
-  "answer": "6"
+  "answer": "Circle 6."
  },
  "ido-2": {
   "goal": "We find: how many jumps from 8 to 5.",
@@ -206,7 +206,7 @@
    "Count on from 5.",
    "Circle 8."
   ],
-  "answer": "8"
+  "answer": "Circle 8."
  },
  "wedo-3": {
   "goal": "We decide: does the arrow point to 5?",
@@ -234,7 +234,7 @@
    "2 is 2 marks from 0.",
    "Circle 2."
   ],
-  "answer": "2"
+  "answer": "Circle 2."
  },
  "exit-0": {
   "goal": "We find: the number 7 on the line.",
@@ -248,7 +248,7 @@
    "7 is 7 marks from 0.",
    "Circle 7."
   ],
-  "answer": "7",
+  "answer": "Circle 7.",
   "note": "The Exit key is empty; the answer is worked out from the card picture and the guide."
  },
  "youdo-1": {
@@ -263,7 +263,7 @@
    "4 is 4 marks from 0.",
    "Circle 4."
   ],
-  "answer": "4"
+  "answer": "Circle 4."
  },
  "youdo-2": {
   "goal": "We find: the number 9 on the line.",
@@ -277,7 +277,7 @@
    "9 is 9 marks from 0.",
    "Circle 9."
   ],
-  "answer": "9"
+  "answer": "Circle 9."
  },
  "youdo-3": {
   "goal": "We find: a number greater than 8.",
@@ -292,7 +292,7 @@
    "Greater is further along.",
    "Circle 9 or 10."
   ],
-  "answer": "9 or 10"
+  "answer": "Circle 9 or 10."
  },
  "youdo-6": {
   "goal": "We find: how many jumps from 1 to 5.",
@@ -320,7 +320,7 @@
    "Greatest is furthest along.",
    "Circle 9."
   ],
-  "answer": "9"
+  "answer": "9 is the greatest."
  },
  "youdo-8": {
   "goal": "We decide: is it 6 jumps from 8 to 2?",

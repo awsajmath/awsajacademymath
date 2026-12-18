@@ -109,8 +109,7 @@
    "Each mark is 1 more.",
    "After 42 comes 43."
   ],
-  "answer": "The numbers are 37, 40 and 43.",
-  "note": "Card note: 37 and 40 are already filled in on the card; only 43 is left to write."
+  "answer": "The numbers are 37, 40 and 43."
  },
  "wedo-1": {
   "goal": "We find: all the numbers less than 23.",
@@ -125,7 +124,7 @@
    "Less than is left.",
    "Circle 20, 21, 22."
   ],
-  "answer": "20, 21 and 22"
+  "answer": "20, 21 and 22 are less than 23."
  },
  "wedo-2": {
   "goal": "We find: all the numbers greater than 45.",
@@ -140,7 +139,7 @@
    "Greater than is right.",
    "Circle 46 to 50."
   ],
-  "answer": "46, 47, 48, 49 and 50"
+  "answer": "46, 47, 48, 49 and 50 are greater than 45."
  },
  "wedo-3": {
   "goal": "We find: Omar's number.",
@@ -225,7 +224,7 @@
   "steps": [
    "Each mark is 1 more.",
    "Start at 20. Count on 1 for each mark: 21, 22, 23, ...",
-   "Stop at the arrow.",
+   "Stop at the arrow: 6 jumps.",
    "So the arrow points to 26."
   ],
   "why": "26 is 6 marks after 20.",

@@ -83,7 +83,7 @@
    "There are 10 intervals from 40 to 50. Each interval is 1.",
    "Start at 40. Count on in 1s: 41, 42, 43, ...",
    "Stop at the arrow: 7 jumps.",
-   "So the arrow points to 47."
+   "So it is between 40 and 50. It is 47."
   ],
   "why": "7 jumps of 1 from 40 land on 47.",
   "say": [
@@ -91,7 +91,7 @@
    "Start at 40. Count on.",
    "The arrow points to 47."
   ],
-  "answer": "The arrow points to 47."
+  "answer": "It is between 40 and 50. It is 47."
  },
  "wedo-0": {
   "goal": "We find: the number the arrow points to.",
@@ -240,7 +240,7 @@
    "There are 10 intervals from 80 to 90. Each interval is 1.",
    "Start at 80. Count on in 1s: 81, 82, ...",
    "Stop at the arrow: 3 jumps.",
-   "So the arrow points to 83."
+   "So it is between 80 and 90. It is 83."
   ],
   "why": "3 jumps of 1 from 80 land on 83.",
   "say": [
@@ -248,7 +248,7 @@
    "Start at 80. Count on.",
    "The arrow points to 83."
   ],
-  "answer": "The arrow points to 83."
+  "answer": "It is between 80 and 90. It is 83."
  },
  "youdo-4": {
   "goal": "We find: the number the arrow points to.",
@@ -256,7 +256,7 @@
    "There are 10 intervals from 10 to 20. Each interval is 1.",
    "Start at 10. Count on in 1s: 11, 12, 13, ...",
    "Stop at the arrow: 6 jumps.",
-   "So the arrow points to 16."
+   "So it is between 10 and 20. It is 16."
   ],
   "why": "6 jumps of 1 from 10 land on 16.",
   "say": [
@@ -264,7 +264,7 @@
    "Start at 10. Count on.",
    "The arrow points to 16."
   ],
-  "answer": "The arrow points to 16."
+  "answer": "It is between 10 and 20. It is 16."
  },
  "youdo-5": {
   "goal": "We find: the missing numbers.",
@@ -348,11 +348,12 @@
   "answer": "Draw arrows on the 2nd, 5th and 9th marks after 78."
  },
  "exit-1": {
-  "goal": "We decide: where 59 goes on the number line.",
+  "goal": "We decide: where 59 goes on the number line, and which two 10s it is between.",
   "steps": [
    "There are 10 intervals from 55 to 65. Each interval is 1.",
    "Count on in 1s from 55 to 59: 4 intervals.",
-   "So draw the arrow on the 4th mark after 55."
+   "59 has 5 tens. It is between 50 and 60.",
+   "So draw the arrow on the 4th mark after 55. 59 is between 50 and 60."
   ],
   "why": "Each interval is 1, so 59 is 4 intervals after 55.",
   "say": [
@@ -360,6 +361,6 @@
    "Count on from 55.",
    "Draw the arrow."
   ],
-  "answer": "Draw the arrow on the 4th mark after 55."
+  "answer": "Draw the arrow on the 4th mark after 55. 59 is between 50 and 60."
  }
 }
