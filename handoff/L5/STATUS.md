@@ -153,3 +153,9 @@ steps_write_test on the 258 quick-fact lessons: 9548 passed, 0 failed. cpa_test 
 
 ## Tests (18 Dec 2026, add-sub-one-place pass, Chromium + Playwright available)
 steps_write_test on the 38 add-sub-one-place lessons: 2740 passed, 0 failed. cpa_test 32/0, probsteps_fractions 9/0, probsteps_guidefit 140/0. probsteps 276/3, probsteps2 72/2, probsteps3 65/1: the same failures as before this pass (k-1-less warm-1 card picture, a fraction-of-shape "main idea" line, g2-compare-numbers-to-1000 Back/Next, g2-add-and-subtract-10s small targets). probsteps_test's "house style" check now accepts any Why pill, since k-1-less ido-0 has Write it data. publish.py --check: bundles and styles were already out of date on main (835 bundles, 21 styles); steps-write is not bundled, so not rewritten here.
+
+## Go-live browser tests (18 Dec)
+Tim chose to merge the first group after a local browser test run (Chromium can't run in the cloud session). On his computer, once:
+`npm install --prefix ~/awsaj-test-tools playwright` then `npx --prefix ~/awsaj-test-tools playwright install chromium`.
+Then from the repo root on branch claude/project-thread-ut1dxd (it holds all of L6 too): `node handoff/L6-L5/run_browser_tests.js`.
+Last known results (17-18 Dec runs): cpa 32/0, probsteps about 277/3, probsteps2 72/2, probsteps3 63-65/1, probsteps_fractions 9/0, probsteps_guidefit 140/0, rounding_steps 301/10 (the same 10 known), steps_write 0 failed. Known failures: k-1-less warm-1 card picture, a fraction-of-shape "main idea" line, g2-compare-numbers-to-1000 Back/Next, g2-add-and-subtract-10s small targets; rounding: G4 one number to 10/100/1,000 steps 7, 8, 10, the G3 paper, the G4 assessment key. Any other FAIL is new.
