@@ -3,7 +3,7 @@
    steps, each with its own picture. A problem no template reads keeps the lines from its Concrete/visual card.
    Look: Tim's approved /mnt/project-files/large/L6/q/steps-make-see-write.png (given numbers in colored boxes: the first
    red, the second blue; moves in gold; the answer is never shaded).
-   Types built: make-10-to-add, number-bonds, times-table-array, count-sequence, shapes-2d, fraction-of-shape, add-sub-one-place, rounding, quick-fact. */
+   Types built: make-10-to-add, number-bonds, times-table-array, count-sequence, shapes-2d, fraction-of-shape, add-sub-one-place, rounding, quick-fact, time-durations, fraction-of-set. */
 (function () {
   'use strict';
   if (window.AwsajCPATypes) return;
@@ -1050,16 +1050,29 @@
   function qfFrames(n, col, labs) {
     const fr = n > 10 ? 2 : 1, x0 = labs ? qfLW(labs) + 44 : 20; let s = labs ? qfLabs(labs, 20 + C / 2, C) : '';
     for (let f = 0; f < fr; f++) s += frame(x0 + f * (5 * C + 30), 20, i => { const k = f * 10 + i; return k < n ? col(k) : null; });
-    return svg(x0 + 20 + fr * 5 * C + (fr - 1) * 30, 2 * C + 40, s);
+    return qfBig(svg(x0 + 20 + fr * 5 * C + (fr - 1) * 30, 2 * C + 40, s));
   }
+  // a short picture (one ten frame, a short row of counters) drawn about 1.4x bigger, so it fills its half (to 640 wide)
+  const qfBig = p => { const m = /viewBox="0 0 ([\d.]+) ([\d.]+)"/.exec(p), w = +m[1], h = +m[2]; if (w > 460) return p;
+    const k = Math.min(1.4, 640 / w); return p.replace(/ width="[\d.]+" height="[\d.]+"/, ` width="${Math.round(w * k)}" height="${Math.round(h * k)}"`); };
   // m place value counters of P (rows of 10); o.add n more in blue (gold ring) or o.gone the last n crossed out; labs as above
   function qfCounters(P, m, o, labs) {
-    o = o || {}; const tot = m + (o.add || 0), r = 29, g = 68, per = 10, rows = Math.ceil(tot / per), x0 = labs ? qfLW(labs) + 36 : 20, W = x0 + 20 + Math.min(tot, per) * g, H = Math.max(30 + rows * g, labs ? 40 + labs.length * 60 : 0);
-    const lab = fmt(P), fs = lab.length <= 2 ? 22 : lab.length <= 3 ? 19 : lab.length <= 5 ? 14 : 11; let s = labs ? qfLabs(labs, 15 + g / 2, 60) : '';
+    o = o || {}; const lab = fmt(P), wide = lab.length >= 5, tot = m + (o.add || 0), r = wide ? 34 : 29, g = wide ? 78 : 68, per = 10, rows = Math.ceil(tot / per), x0 = labs ? qfLW(labs) + 36 : 20, W = x0 + 20 + Math.min(tot, per) * g, H = Math.max(30 + rows * g, labs ? 40 + labs.length * 60 : 0);
+    const fs = lab.length <= 2 ? 22 : lab.length <= 3 ? 19 : 14, xd = Math.round(r * .59); let s = labs ? qfLabs(labs, 15 + g / 2, 60) : '';
     for (let i = 0; i < tot; i++) { const cx = x0 + g / 2 + (i % per) * g, cy = 15 + g / 2 + Math.floor(i / per) * g, nw = i >= m, gone = o.gone && i >= m - o.gone;
       s += `<circle cx="${cx}" cy="${cy}" r="${r}" fill="${gone ? '#fff' : nw ? BLUE : RED}" stroke="${gone ? MUTE : nw ? GOLD : INK}" stroke-width="${nw ? 4 : 1.6}" ${gone ? 'stroke-dasharray="4 3"' : ''}/>`;
-      s += gone ? `<path d="M${cx - 17} ${cy - 17}L${cx + 17} ${cy + 17}M${cx + 17} ${cy - 17}L${cx - 17} ${cy + 17}" stroke="${GOLD}" stroke-width="4.5" stroke-linecap="round"/>` : txt(cx, cy + 1, lab, { size: fs, fill: '#fff' }); }
-    return svg(Math.max(W, 200), H, s);
+      s += gone ? `<path d="M${cx - xd} ${cy - xd}L${cx + xd} ${cy + xd}M${cx + xd} ${cy - xd}L${cx - xd} ${cy + xd}" stroke="${GOLD}" stroke-width="4.5" stroke-linecap="round"/>` : txt(cx, cy + 1, lab, { size: fs, fill: '#fff' }); }
+    return qfBig(svg(Math.max(W, 200), H, s));
+  }
+  // the start number the card's guide lines name for a + b, or null
+  function qfStart(card, a, b) {
+    card = card || {}; const c = [card.tp || ''].concat(card.make || [], card.see || []).join(' '), ok = v => (v === a || v === b) && a !== b ? v : null;
+    let m = /\bStart at (\d+)\b/i.exec(c); if (m && ok(+m[1]) != null) return +m[1];
+    m = /\bMake 10:\s*(\d+)\s*(?:\+|and)\s*\d/i.exec(c); if (m && ok(+m[1]) != null) return +m[1];
+    m = /\bMove (\d+)(?: counters?)? (?:over )?to fill the first\b/i.exec(c); if (m && ok(10 - m[1]) != null) return 10 - m[1];
+    m = /\b(\d+) needs (\d+) to make 10\b/i.exec(c); if (m && ok(+m[1]) != null) return +m[1];
+    m = /\b(?:Show|Put) (\d+)(?: red)?(?: counters)? (?:in|on) (?:a|one|the first) ten frame\b/i.exec(c); if (m && ok(+m[1]) != null) return +m[1];
+    return null;
   }
   T.push({ id: 'quick-fact', match(t, ctx) {
     ctx = ctx || {}; if (ctx.mode !== 'quick') return null;
@@ -1079,7 +1092,8 @@
       if (a % P || b % P || !a || !b) return null;
       const ma = a / P, mb = b / P; if (Math.max(ma, mb, res / P) > 20) return null;
       const u = { 10: ['ten', 'tens'], 100: ['hundred', 'hundreds'], 1000: ['thousand', 'thousands'], 10000: ['ten thousand', 'ten thousands'] }[P], un = v => `${v} ${v === 1 ? u[0] : u[1]}`;
-      const tx = `${fmt(a)} is ${un(ma)}. ${fmt(b)} is ${un(mb)}. Think ${ma}\u00a0${op}\u00a0${mb}.`;
+      const tx = /\bcount on\b/i.test(pre) && op === '+' ? `${fmt(a)} is ${un(ma)}. Count on ${un(mb)}.` : /\bcount back\b/i.test(pre) && op === '−' ? `${fmt(a)} is ${un(ma)}. Count back ${un(mb)}.`
+        : `${fmt(a)} is ${un(ma)}. ${fmt(b)} is ${un(mb)}. Think ${ma}\u00a0${op}\u00a0${mb}.`;   // "Count on 1,000: 3,000 + 1,000 =": the card counts on
       return see(tx, () => op === '+' ? qfCounters(P, ma, { add: mb }, [[fmt(a), RED], ['+' + fmt(b), BLUE]]) : qfCounters(P, ma, { gone: mb }, [[fmt(a), RED], ['−' + fmt(b), GOLD]]));
     }
     // facts within 20
@@ -1087,8 +1101,11 @@
       if (!a || !b) { const v = a || b; return see(`0 means none. ${K ? 'Point to the' : 'Look at the'} ${v}. Nothing joins.`, () => qfFrames(v, () => ({ c: RED }), [[v, RED], ['+0', BLUE]])); }
       const both = () => qfFrames(a + b, i => ({ c: i < a ? RED : BLUE }), [[a, RED], ['+' + b, BLUE]]), bigFirst = () => qfFrames(a + b, i => ({ c: i < Math.max(a, b) ? RED : BLUE }), [[Math.max(a, b), RED], ['+' + Math.min(a, b), BLUE]]);   // G1+: the start number (the bigger) in red
       if (K) return see(`Point to the ${a} red ${a === 1 ? 'counter' : 'counters'}. Point to the ${b} blue ${b === 1 ? 'counter' : 'counters'}. Count them all.`, both);
-      const big = Math.max(a, b), sm = Math.min(a, b), first = a >= b ? '' : `, the bigger number`;
-      if (a + b <= 10) return see(`Look at the ten frame. Start at ${big}${first}. Count on ${sm}.`, bigFirst);
+      // the start: the bigger number (Tim, 6 Dec), unless the card's own lines start somewhere else ("Start at 3",
+      // "Make 10: 7 + 3", "Move 5 to fill the first frame", "8 needs 2 to make 10", "Show 3 in a ten frame")
+      const cs = qfStart(ctx.card, a, b), big = cs != null ? cs : Math.max(a, b), sm = a + b - big, first = big === Math.max(a, b) && a < b ? `, the bigger number` : '';
+      const startFirst = cs == null ? bigFirst : () => qfFrames(a + b, i => ({ c: i < big ? RED : BLUE }), [[big, RED], ['+' + sm, BLUE]]);
+      if (a + b <= 10) return see(`Look at the ten frame. Start at ${big}${first}. Count on ${sm}.`, startFirst);
       if (big < 10) { const n = 10 - big, r = sm - n;   // make 10
         return see(`Start at ${big}${first}. Jump ${n} to make 10. Then jump ${r} more.`, () => jumpLinePic(big, [[n, r]], { mid: [10] })); }
       if (big === 10) return see(`One full ten and ${sm} more.`, bigFirst);
@@ -1099,11 +1116,336 @@
     if (K) return see(`Point to the ${a} ${a === 1 ? 'counter' : 'counters'}. ${b} ${b === 1 ? 'goes' : 'go'} away. Count the ones left.`, gone);
     if (a <= 10) return see(`Look at the ten frame. Take away ${b}. Count what is left.`, gone);
     const u = a - 10;
-    if (b > 10) return see(`Start at ${a}. Jump back 10. Then jump back ${b - 10} more.`, () => jumpLinePic(a, [[-10, -(b - 10)].filter(Boolean)], { mid: [a - 10] }));
+    if (b > 10) return see(`Start at ${a}. Jump back 10 to ${a - 10}. Then jump back ${b - 10} more.`, () => jumpLinePic(a, [[-10, -(b - 10)].filter(Boolean)], { mid: [a - 10] }));
     if (b === 10) return see(`Take away the full ten.`, () => qfFrames(a, i => i < 10 ? { gone: true } : { c: RED }, [[a, RED], ['−10', GOLD]]));
     if (b <= u) return see(`${a} is 10 and ${u}. Think ${u}\u00a0−\u00a0${b}.`, gone);
     if (!u) return see(`Start at ${a}. Jump back ${b}.`, () => jumpLinePic(a, [[-b]]));
     return see(`Start at ${a}. Jump back ${u} to 10. Then jump back ${b - u} more.`, () => jumpLinePic(a, [[-u, -(b - u)]], { mid: [10] }));
+  } });
+  /* ---------------------------------------------------------------- time-durations: durations, start and end times, units of time, the 24-hour clock (K-G5)
+     Kinds: dur (from A to B: how long), end (A and a duration: the end time), start (the end and a duration: the start
+     time), conv (change units: 3 minutes to seconds, 75 seconds to minutes and seconds, 1 week = days, half an hour),
+     h24 (to and from the 24-hour clock). Make it: a geared clock turned in jumps (to the o'clock first, as the cards
+     teach), cups of 60 / towers of 24 / calendar rows of 7, the day line strip 0 to 24. See it: a time line with the
+     jumps (the unknown end is an empty box, the jumps to find are empty boxes), a bar model of the units, the day line.
+     No step or picture gives the answer. Tell the time, a.m. or p.m., calendars, compare and order stay with other types. */
+  const TD_T = /\b([01]?\d|2[0-3]):([0-5]\d)(?:\s*([ap])\.?m\.?)?/gi;
+  const TD_U = { second: 's', seconds: 's', minute: 'min', minutes: 'min', min: 'min', hour: 'h', hours: 'h', h: 'h', day: 'd', days: 'd', week: 'w', weeks: 'w', month: 'mo', months: 'mo', year: 'y', years: 'y' };
+  const TD_NAME = { s: ['second', 'seconds'], min: ['minute', 'minutes'], h: ['hour', 'hours'], d: ['day', 'days'], w: ['week', 'weeks'], mo: ['month', 'months'], y: ['year', 'years'] };
+  const TD_PAIR = { 'min>s': 60, 'h>min': 60, 'd>h': 24, 'w>d': 7, 'y>mo': 12 };
+  const tdUn = (v, u) => `${v} ${v === 1 ? TD_NAME[u][0] : TD_NAME[u][1]}`;
+  // a time in the words: {t: minutes after midnight, h, m, ap, z (24-hour style)}
+  function tdTimes(t) { return [...t.matchAll(TD_T)].map(x => { const h = +x[1], m = +x[2], ap = x[3] ? x[3].toLowerCase() : '', z = /^0\d/.test(x[1]) || h >= 13 || h === 0;
+    return { h, m, ap, z, raw: x[0], at: x.index, t: (ap === 'p' && h < 12 ? h + 12 : ap === 'a' && h === 12 ? 0 : h) * 60 + m }; }); }
+  // a duration in the words, in minutes (1 hour and 23 minutes, 45 minutes, 6 hours 30 minutes, three-quarters of an hour)
+  function tdDur(t) {
+    let m = /\b(\d+)\s*(?:hours?|h)\b,?\s*(?:and\s*)?(\d+)\s*(?:minutes?|min)\b/i.exec(t); if (m) return { v: +m[1] * 60 + +m[2], h: +m[1], m: +m[2] };
+    m = /\b(\d+)\s*(?:hours?)\b/i.exec(t); const mm = /\b(\d+)\s*(?:minutes?|min)\b/i.exec(t);
+    if (m && !mm) return { v: +m[1] * 60, h: +m[1], m: 0 };
+    if (mm && !m) return { v: +mm[1], h: 0, m: +mm[1] };
+    if (m || mm) return null;
+    if (/three[- ]quarters of an hour/i.test(t)) return { v: 45, h: 0, m: 45 }; if (/half an hour/i.test(t)) return { v: 30, h: 0, m: 30 }; if (/quarter of an hour/i.test(t)) return { v: 15, h: 0, m: 15 };
+    return null;
+  }
+  // print a time the way the problem prints it (24-hour 09:54 or 12-hour 4:10)
+  const tdF = (v, z) => { v = ((v % 1440) + 1440) % 1440; const h = Math.floor(v / 60), m = v % 60, mm = String(m).padStart(2, '0');
+    return z ? `${String(h).padStart(2, '0')}:${mm}` : `${h % 12 || 12}:${mm}`; };
+  const tdJ = v => v >= 60 ? (v % 60 ? `${Math.floor(v / 60)} h ${v % 60} min` : `${v / 60} h`) : `${v} min`;
+  // the stops from a to b (minutes), as the cards jump: to the next o'clock, whole hours, then the minutes left
+  function tdStops(a, b) {
+    const s = [a]; let v = a;
+    if (Math.floor(a / 60) === Math.floor(b / 60) || (b % 60 === 0 && b - a < 60)) { const nt = a + 10 - a % 10; if (a % 10 && b % 60 && b - nt >= 5) s.push(nt); s.push(b); return s; }
+    if (v % 60) { v += 60 - v % 60; s.push(v); }
+    const hrs = Math.floor((b - v) / 60); if (hrs) { v += hrs * 60; if (v !== b) s.push(v); }
+    if (s[s.length - 1] !== b) s.push(b);
+    return s;
+  }
+  // a time line through the stops (minutes); o.known: [i] stops shown, others an empty box; o.lab(i) the jump label or '' (empty box); o.z
+  function tdLine(stops, o) {
+    o = o || {}; const n = stops.length - 1, W = 640, x0 = 70, x1 = W - 70, tot = stops[n] - stops[0], seg = [];
+    for (let i = 0; i < n; i++) seg.push(stops[i + 1] - stops[i]);
+    const minW = 120, free = (x1 - x0) - minW * n, X = [x0]; seg.forEach((d, i) => X.push(X[i] + minW + Math.max(0, free) * d / (tot || 1)));
+    const Y = 150; let s = defs + `<line x1="${x0 - 40}" x2="${x1 + 40}" y1="${Y}" y2="${Y}" stroke="${INK}" stroke-width="3"/>`;
+    stops.forEach((v, i) => { s += `<line x1="${X[i]}" x2="${X[i]}" y1="${Y - 12}" y2="${Y + 12}" stroke="${INK}" stroke-width="3"/>`;
+      const lab = tdF(v, o.z), w = lab.length * 15 + 22, show = !o.hide || !o.hide.includes(i);
+      if (!show) s += `<rect x="${X[i] - w / 2}" y="${Y + 18}" width="${w}" height="40" rx="6" fill="#fff" stroke="${INK}" stroke-width="2.6"/>`;
+      else if (i === o.red) s += box(X[i], Y + 40, lab, RED, 22);
+      else s += txt(X[i], Y + 38, lab, { size: 22, w: i === 0 || i === n ? 800 : 600, fill: i === 0 || i === n ? INK : '#5F6B7A' }); });
+    if (!o.noJ) seg.forEach((d, i) => { const back = o.back, a = back ? X[i + 1] : X[i], b = back ? X[i] : X[i + 1], mx = (a + b) / 2, h = 34 + Math.min(40, Math.abs(b - a) * .15), L = o.lab ? o.lab(i, d) : '';
+      s += `<path d="M${a} ${Y - 8}Q${mx} ${Y - 8 - h * 2} ${b} ${Y - 8}" fill="none" stroke="${GOLD}" stroke-width="3.5" marker-end="url(#cpaAh)"/>`;
+      const lw = L ? L.length * 12 + 20 : 56; s += `<rect x="${mx - lw / 2}" y="${Y - 8 - h - 30}" width="${lw}" height="30" rx="7" fill="${L ? '#FFE08A' : '#fff'}" stroke="${GOLD}" stroke-width="2"/>` + (L ? txt(mx, Y - 8 - h - 15, L, { size: 19, fill: '#6E4300' }) : ''); });
+    return svg(W, 220, s);
+  }
+  // a clock face at h:m; o.arc [from, to] minutes of the long hand (gold, along the rim); o.shade [from, to]; o.noHands; o.turn (a small arrow by the long hand)
+  function tdClock(h, m, o) {
+    o = o || {}; const cx = 170, cy = 160, R = 120, P = (mn, r) => [cx + r * Math.sin(mn / 60 * 2 * Math.PI), cy - r * Math.cos(mn / 60 * 2 * Math.PI)];
+    let s = defs;
+    if (o.shade) { const [a, b] = o.shade, [ax, ay] = P(a, R), [bx, by] = P(b, R); s += `<path d="M${cx} ${cy}L${ax} ${ay}A${R} ${R} 0 ${b - a > 30 ? 1 : 0} 1 ${bx} ${by}Z" fill="#FFE08A" opacity=".8"/>`; }
+    s += `<circle cx="${cx}" cy="${cy}" r="${R}" fill="${o.shade ? 'none' : '#fff'}" stroke="${INK}" stroke-width="5"/>`;
+    for (let i = 0; i < 60; i++) { const [ax, ay] = P(i, R - 3), [bx, by] = P(i, R - (i % 5 ? 10 : 18)); s += `<line x1="${ax}" y1="${ay}" x2="${bx}" y2="${by}" stroke="${INK}" stroke-width="${i % 5 ? 1.5 : 3}"/>`; }
+    for (let k = 1; k <= 12; k++) { const [x, y] = P(k * 5, R - 32); s += txt(x, y + 1, k, { size: 24 }); }
+    if (o.arc) { const [a, b] = o.arc; if (b - a >= 60) s += `<circle cx="${cx}" cy="${cy}" r="${R + 14}" fill="none" stroke="${GOLD}" stroke-width="5"/>`;
+      const a2 = a % 60, b2 = a2 + ((b - a) % 60 || (b > a ? 0 : 0)); if ((b - a) % 60) { const [ax, ay] = P(a2, R + 14), [bx, by] = P(b2, R + 14); s += `<path d="M${ax} ${ay}A${R + 14} ${R + 14} 0 ${b2 - a2 > 30 ? 1 : 0} 1 ${bx} ${by}" fill="none" stroke="${GOLD}" stroke-width="5" marker-end="url(#cpaAh)"/>`; } }
+    if (o.turn) { const [ax, ay] = P(m + 2, R + 14), [bx, by] = P(m + 7, R + 14); s += `<path d="M${ax} ${ay}A${R + 14} ${R + 14} 0 0 ${o.turn < 0 ? 0 : 1} ${bx} ${by}" fill="none" stroke="${GOLD}" stroke-width="5" marker-end="url(#cpaAh)"/>`;
+      if (o.turn < 0) s = s.replace(/<path d="M([\d.]+) ([\d.]+)A([\d.]+) ([\d.]+) 0 0 0 ([\d.]+) ([\d.]+)"/, (q, a1, a2, r1, r2, b1, b2) => `<path d="M${b1} ${b2}A${r1} ${r2} 0 0 0 ${a1} ${a2}"`); }
+    if (!o.noHands) { const [hx, hy] = P(((h % 12) + m / 60) * 5, R * .5), [mx, my] = P(m, R * .64);
+      s += `<line x1="${cx}" y1="${cy}" x2="${hx}" y2="${hy}" stroke="${BLUE}" stroke-width="10" stroke-linecap="round"/><line x1="${cx}" y1="${cy}" x2="${mx}" y2="${my}" stroke="${RED}" stroke-width="6" stroke-linecap="round"/>`; }
+    if (o.sec) { const [sx, sy] = P(0, R * .85); s += `<line x1="${cx}" y1="${cy}" x2="${sx}" y2="${sy}" stroke="${RED}" stroke-width="3"/>`; }
+    s += `<circle cx="${cx}" cy="${cy}" r="8" fill="${INK}"/>`;
+    if (o.cap) s += txt(cx, 312, o.cap, { size: 22, fill: '#6E4300' });
+    return qfBig(svg(340, o.cap ? 330 : 310, s));
+  }
+  // a bar model: parts [{v, lab, dash}], the total over a brace (lab or '?')
+  function tdBar(parts, top) {
+    const W = 640, x0 = 20, x1 = W - 20, tot = parts.reduce((p, q) => p + q.w, 0); let x = x0, s = '';
+    s += `<path d="M${x0} 70V56H${x1}V70" fill="none" stroke="${INK}" stroke-width="2.5"/>` + txt(W / 2, 34, top, { size: 24, fill: top === '?' ? INK : INK });
+    parts.forEach(p => { const w = (x1 - x0) * p.w / tot; s += `<rect x="${x}" y="80" width="${w}" height="64" fill="${p.dash ? '#fff' : '#E3F2E1'}" stroke="${INK}" stroke-width="2.5" ${p.dash ? 'stroke-dasharray="8 6"' : ''}/>`;
+      if (p.lab) s += txt(x + w / 2, 113, p.lab, { size: w < 60 ? 15 : w < 90 ? 18 : 22 }); x += w; });
+    return svg(W, 160, s);
+  }
+  // cups (one per group) with the amount in each; n cups, or 1 cup and "..." (o.more)
+  function tdCups(n, lab, o) {
+    o = o || {}; const k = Math.min(n, 8), g = 74, W = Math.max(240, 30 + k * g + (o.more ? 70 : 0)); let s = '';
+    for (let i = 0; i < k; i++) { const x = 20 + i * g; s += `<path d="M${x} 30H${x + 64}L${x + 56} 110H${x + 8}Z" fill="#FFF8E1" stroke="#B08900" stroke-width="2.6"/>` + txt(x + 32, 72, lab, { size: lab.length > 2 ? 18 : 22 }); }
+    if (o.more) s += txt(20 + k * g + 26, 72, '...', { size: 30 });
+    return qfBig(svg(W, 130, s));
+  }
+  // the day line strip 0 to 24 (noon at 12), the a.m. half and the p.m. half; o.at, o.jump (+12 or −12), the end an empty box
+  function tdDay(o) {
+    const W = 640, x0 = 40, x1 = W - 40, X = v => x0 + v / 24 * (x1 - x0), Y = 130; let s = defs;
+    s += `<rect x="${x0}" y="${Y - 26}" width="${(x1 - x0) / 2}" height="52" fill="#FFF8E1"/><rect x="${X(12)}" y="${Y - 26}" width="${(x1 - x0) / 2}" height="52" fill="#E8F0FB"/>`;
+    s += txt(X(6), Y + 82, 'a.m.', { size: 22, fill: '#8A6D00' }) + txt(X(18), Y + 82, 'p.m.', { size: 22, fill: BLUE });
+    s += `<line x1="${x0}" x2="${x1}" y1="${Y}" y2="${Y}" stroke="${INK}" stroke-width="3"/>`;
+    for (let v = 0; v <= 24; v++) { const big = v % 6 === 0; s += `<line x1="${X(v)}" x2="${X(v)}" y1="${Y - (big ? 14 : 8)}" y2="${Y + (big ? 14 : 8)}" stroke="${INK}" stroke-width="${big ? 3 : 1.8}"/>`;
+      if (big && v !== o.at && v !== o.at + (o.jump || 0)) s += txt(X(v), Y + 34, v === 12 ? '12 noon' : v, { size: 17, w: 600, fill: '#5F6B7A' }); }
+    if (o.at != null) { s += box(X(o.at), Y + 36, o.atLab || o.at, RED, 20);
+      if (o.jump) { const b = o.at + o.jump, a = X(o.at), bb = X(b), mx = (a + bb) / 2; s += `<path d="M${a} ${Y - 10}Q${mx} ${Y - 110} ${bb} ${Y - 10}" fill="none" stroke="${GOLD}" stroke-width="3.5" marker-end="url(#cpaAh)"/>`;
+        s += `<rect x="${mx - 34}" y="${Y - 90}" width="68" height="30" rx="7" fill="#FFE08A" stroke="${GOLD}" stroke-width="2"/>` + txt(mx, Y - 75, (o.jump > 0 ? '+' : '−') + '12 h', { size: 19, fill: '#6E4300' });
+        s += `<rect x="${bb - 26}" y="${Y + 18}" width="52" height="38" rx="6" fill="#fff" stroke="${INK}" stroke-width="2.6"/>`; } }
+    return svg(W, 230, s);
+  }
+  T.push({ id: 'time-durations', match(t, ctx) {
+    ctx = ctx || {}; const quick = ctx.mode === 'quick', G = String(ctx.grade || (window.LESSON || {}).grade || '').toUpperCase(), lowG = /^(K|G?[123])$/.test(G);
+    if (/true or false|\bcircle\b|explain|<, >|\bcompare\b|\border\b|\bsays?\b|\bright\?|\bcorrect\?|which (is|one|train|bus)|timetable|\bnext bus\b|from the [A-Z][a-z]+ to|\bfastest|\bfaster\b|\blonger\b|\bshorter\b|\bwho\b|\bcosts?\b|QR|\$/i.test(t)) return null;
+    const tm = tdTimes(t), D = tdDur(t), out = (make, see) => ({ type: 'time-durations', make: quick ? [] : make, see: quick ? see.slice(0, 1) : see });
+    // ---- the 24-hour clock: "Write 18:10 as a 12-hour time", "Write 8:45 p.m. on the 24-hour clock", "3:15 p.m. on the 24-hour clock?", "15:40 = p.m."
+    if (tm.length === 1 && !D) {
+      const x = tm[0], mm = String(x.m).padStart(2, '0');
+      if (/12-hour time|=\s*(a\.m\.|p\.m\.)\s*$|\bp\.m\.\s*$/i.test(t) && x.z && !x.ap) {   // 24 to 12
+        const pm = x.h >= 12, big = x.h >= 13;
+        const hs = x.raw.split(':')[0], see = [{ text: x.h === 0 ? `Find 00 on the day line. It is midnight, the start of the day.` : `Find ${hs} on the day line. Is it before or after 12 noon?`, pic: () => tdDay({ at: x.h, atLab: hs }) }];
+        if (big) see.push({ text: `${x.h} is 13 or more. Jump back 12 hours. The minutes stay ${mm}.`, pic: () => tdDay({ at: x.h, atLab: x.h, jump: -12 }) });
+        else see.push({ text: x.h === 0 ? `On a 12-hour clock, midnight is 12. The minutes stay ${mm}.` : `${hs} is less than 13. The hour stays. The minutes stay ${mm}.` });
+        const make = [{ text: `Put a finger on ${hs} on the day line strip.`, pic: () => tdDay({ at: x.h, atLab: hs }) }];
+        if (big) make.push({ text: `Count back 12 hours. Where do you land?` });
+        return out(make, see.filter(y => y));
+      }
+      if (/24-hour clock/i.test(t) && x.ap) {   // 12 to 24
+        const pm = x.ap === 'p', h = x.h % 12;
+        const see = [{ text: `Find ${x.h}:${mm} ${pm ? 'p.m.' : 'a.m.'} on the day line. It is ${pm ? 'after 12 noon' : x.h === 12 ? 'just after midnight: the hour is 00' : 'before 12 noon'}.`, pic: () => tdDay({ at: pm ? 12 + h : h, atLab: pm ? `${x.h} p.m.` : `${x.h} a.m.` }) }];
+        if (pm && x.h !== 12) see.push({ text: `It is p.m. Count on 12 hours from ${x.h}. The minutes stay ${mm}.`, pic: () => tdDay({ at: h, atLab: `${x.h}`, jump: 12 }) });
+        else see.push({ text: pm ? `12 noon is 12 on the 24-hour clock. The minutes stay ${mm}.` : x.h === 12 ? `Write 00 for the hour. The minutes stay ${mm}. Use 2 digits for the hour.` : `It is a.m. The hour stays ${x.h}. Use 2 digits for the hour.` });
+        const make = [{ text: `Put a finger on ${x.h} ${pm ? 'p.m.' : 'a.m.'} on the day line strip.`, pic: () => tdDay({ at: pm ? 12 + h : h, atLab: `${x.h} ${pm ? 'p.m.' : 'a.m.'}` }) }];
+        if (pm && x.h !== 12) make.push({ text: `Add 12 cubes to ${x.h} cubes. Count them.` });
+        return out(make, see);
+      }
+    }
+    const z = tm.some(x => x.z);
+    // ---- duration: from A to B
+    if (tm.length === 2 && !D && /how long|duration|\bis\s*(h(our)?|minutes?|min)\b|minutes from|\bminutes\.?\s*$|\blasts\b/i.test(t) && !/later|end time|start time/i.test(t)) {
+      let [A, B] = tm; let a = A.t, b = B.t; if (!A.ap && !B.ap && !z && b <= a) b += 720; if (b <= a) b += 1440; if (b - a > 12 * 60) return null;
+      const st = tdStops(a, b), lab = st.map(v => tdF(v, z)), mid = lab.slice(1, -1);
+      const make = [{ text: `Set a geared clock to ${lab[0]}.`, pic: () => tdClock(Math.floor(a / 60), a % 60) }];
+      for (let i = 1; i < st.length; i++) make.push({ text: `${i === 1 ? 'Turn' : 'Keep turning'} the long hand to ${lab[i]}. Count the ${st[i] - st[i - 1] >= 60 ? 'hours' : 'minutes'}.`, pic: () => tdClock(Math.floor(st[i] / 60), st[i] % 60, { arc: [st[i - 1] % 60, st[i - 1] % 60 + st[i] - st[i - 1]] }) });
+      const see = [{ text: `Draw a time line: ${lab.join(', ')}.`, pic: () => tdLine(st, { z, red: 0, noJ: true }) },
+        { text: st.length > 2 ? `How long is each jump? Write it on the jump. Then add the jumps.` : `How long is the jump? Count on from ${lab[0]} to ${lab[1]}.`, pic: () => tdLine(st, { z, red: 0 }) }];
+      if (quick) return out([], [{ text: `Draw a time line: ${lab.join(', ')}. How long is each jump?`, pic: () => tdLine(st, { z, red: 0 }) }]);
+      return out(make, see);
+    }
+    // ---- end time (A and a duration) or start time (the end and a duration)
+    if (tm.length === 1 && D && D.v > 0 && D.v < 12 * 60) {
+      const x = tm[0], isStart = /\bearly\b|\bbefore\b|start time|\bstarts? at\s*(a\.m\.|p\.m\.)?\s*\.?$|find (when|the time) .*(start|left|leave)/i.test(t) || /\b(ends|gets there|arrives) at\b/i.test(t.slice(0, x.at + 20)) && /\bstart/i.test(t);
+      const isEnd = !isStart && /end time|\bends?\b|later|arriv|=\s*$|comes out|\bit is\s*\.?$|find the time/i.test(t);
+      if (!isStart && !isEnd) return null;
+      const a = x.t, sg = isStart ? -1 : 1, st = [a]; let v = a;
+      if (D.h) { v += sg * D.h * 60; st.push(v); }
+      let mleft = D.m;
+      if (mleft) { const toO = sg > 0 ? (60 - v % 60) % 60 : v % 60; if (toO && toO < mleft) { v += sg * toO; st.push(v); mleft -= toO; } v += sg * mleft; st.push(v); }
+      const lab = st.map(q => tdF(q, z)), jl = [], legs = []; for (let i = 1; i < st.length; i++) { const d = Math.abs(st[i] - st[i - 1]); legs.push(d); jl.push((sg > 0 ? '+' : '−') + tdJ(d)); }
+      const words = legs.map((d, i) => d >= 60 ? tdUn(d / 60, 'h') : `${d} ${i ? 'more ' : ''}minutes`).join(', then ');
+      const make = [{ text: `Set a geared clock to ${lab[0]}.`, pic: () => tdClock(Math.floor(a / 60), a % 60, { turn: sg }) },
+        { text: `Turn the long hand ${isStart ? 'back' : 'on'} ${words}. Read the clock.` }];
+      // the line drawn left to right: for a start time, the end is on the right and the start (the answer) on the left
+      const order = isStart ? st.slice().reverse() : st, hide = isStart ? [0] : [st.length - 1], red = isStart ? st.length - 1 : 0;
+      const L = i => jl[isStart ? st.length - 2 - i : i];
+      const see = [{ text: `Draw a time line. Mark ${lab[0]}${st.length > 2 && st.slice(1, -1).some(q => q % 60 === 0) ? ' and the o’clock' : ''}.`, pic: () => tdLine(order, { z, red, hide, noJ: true }) },
+        { text: `${jl.length > 1 ? `Draw the jumps ${isStart ? 'back' : 'on'} from ${lab[0]}: ${jl.join(', ')}` : `Draw a jump of ${jl[0]} from ${lab[0]}`}. Where do you land?`, pic: () => tdLine(order, { z, red, hide, lab: L, back: isStart }) }];
+      if (/12-hour time/i.test(t)) see.push({ text: 'Then write that time as a 12-hour time.' }); else if (/24-hour clock/i.test(t)) see.push({ text: 'Then write that time on the 24-hour clock.' });
+      if (quick) return out([], [see[1]]);
+      return out(make, see);
+    }
+    // ---- units of time
+    if (tm.length) return null;
+    const N = '(\\d+|one|a|an)', U = '(seconds?|minutes?|hours?|days?|weeks?|months?|years?)', nv = s => /^(one|a|an)$/i.test(s) ? 1 : +s;
+    let m, from, to, n, extra = 0, mixed = false;
+    // half an hour, a quarter of an hour, three quarters of an hour (in minutes)
+    if ((m = /minutes (?:are )?in (half an hour|a quarter of an hour|three[- ]quarters of an hour)/i.exec(t)) || (m = /^(?:Time)?(half an hour|a quarter of an hour|three[- ]quarters of an hour) = minutes\.?$/i.exec(t))) {
+      const f = /three/i.test(m[1]) ? 45 : /quarter/i.test(m[1]) ? 15 : 30, nm = m[1].replace(/^a /i, '').toLowerCase();
+      const make = [{ text: `Set a clock to 12 o’clock.`, pic: () => tdClock(12, 0) }, { text: `Turn the long hand ${f === 30 ? 'half way round' : f === 15 ? 'a quarter of the way round' : 'three quarters of the way round'}. Count in 5s as it moves.`, pic: () => tdClock(12, 0, { shade: [0, f], noHands: true }) }];
+      const see = [{ text: `Draw a clock. Shade ${nm}. Count the 5s in the shaded part.`, pic: () => tdClock(12, 0, { shade: [0, f], noHands: true }) }];
+      return out(make, see);
+    }
+    // "Convert 3 minutes to seconds", "Change 2 minutes and 17 seconds to seconds", "Change 75 seconds to minutes and seconds"
+    if ((m = new RegExp(`\\b(?:Convert|Change) ${N} ${U}(?: and (\\d+) ${U})? (?:in)?to ${U}(?: and ${U})?`, 'i').exec(t))) { n = nv(m[1]); from = TD_U[m[2].toLowerCase()]; if (m[3]) { extra = +m[3]; if (TD_U[m[4].toLowerCase()] !== TD_U[m[5].toLowerCase()]) return null; } to = TD_U[m[5].toLowerCase()]; mixed = !!m[6]; }
+    // "3 weeks = days", "1 week = days", "48 hours = days", "52 days = weeks and days", "2 days = hours"
+    else if ((m = new RegExp(`(?:^|[^\\d])${N} ${U} = (?:_+ |\\? )?${U}(?: and (?:_+ )?${U})?\\s*\\.?$`, 'i').exec(t.replace(/^.*?(?:Complete\.|Time|[?.])\s*(?=\d)/, ''))) || (m = new RegExp(`^(?:Time)?${N} ${U} = ${U}$`, 'i').exec(t))) { n = nv(m[1]); from = TD_U[m[2].toLowerCase()]; to = TD_U[m[3].toLowerCase()]; mixed = !!m[4]; }
+    // "How many minutes in 1 hour?", "How many weeks and days are in 52 days?", "Find the hours in 2 days.", "Write the seconds in 1 minute."
+    else if ((m = new RegExp(`\\b(?:How many|Find the|Write the) ${U}(?: and ${U})? (?:are )?in ${N} ${U}\\b`, 'i').exec(t))) { to = TD_U[m[1].toLowerCase()]; mixed = !!m[2]; n = nv(m[3]); from = TD_U[m[4].toLowerCase()]; }
+    // "1 hour and 20 minutes. How many minutes?"
+    else if ((m = new RegExp(`^(?:★+ )?(\\d+) (hours?|minutes?) and (\\d+) (minutes?|seconds?)\\. How many \\4\\?`, 'i').exec(t))) { n = +m[1]; from = TD_U[m[2].toLowerCase()]; extra = +m[3]; to = TD_U[m[4].toLowerCase()]; }
+    else return null;
+    if (!from || !to || from === to || (t.match(/\d+/g) || []).length > 3) return null;
+    const up = TD_PAIR[`${from}>${to}`], down = TD_PAIR[`${to}>${from}`];
+    if (up) {   // big unit to small: n groups of f (and the extra)
+      if (mixed || n > 12) return null;
+      const f = up, cup = f === 60 ? `Make ${n} ${n === 1 ? 'cup' : 'cups'} with 6 ten rods in ${n === 1 ? 'it' : 'each'} (60 in ${n === 1 ? 'it' : 'each cup'}).` : f === 24 ? `Make ${n} ${n === 1 ? 'tower' : 'towers'} of 24 cubes (2 ten rods and 4 cubes${n === 1 ? '' : ' in each'}).` : f === 7 ? `Use a calendar. Each row is 1 week: 7 days. Count ${n} ${n === 1 ? 'row' : 'rows'}.` : `Make ${n} ${n === 1 ? 'group' : 'groups'} of 12 counters: 12 months in each.`;
+      const facts = { 'min>s': 'The second hand goes round once in 1 minute. Count in 5s round the clock.', 'h>min': 'The long hand goes round once in 1 hour. Count in 5s round the clock.', 'd>h': 'The hour hand goes round 2 times in 1 day. Think 12 + 12.' };
+      const key = `${from}>${to}`;
+      if (n === 1 && !extra) {   // a fact: 1 hour = 60 minutes
+        if (facts[key]) { const cap = key === 'd>h' ? '12 + 12' : 'count in 5s';
+          return out([{ text: key === 'min>s' ? 'Watch the second hand of a clock go round once.' : key === 'h>min' ? 'Set a clock to 12 o’clock. Turn the long hand round once.' : 'Set a clock to 12 o’clock. Turn the hour hand round 2 times.', pic: () => tdClock(12, 0, { arc: key === 'd>h' ? null : [0, 60], noHands: key === 'min>s', sec: key === 'min>s' }) }],
+            [{ text: facts[key], pic: () => tdClock(12, 0, { arc: key === 'd>h' ? null : [0, 60], noHands: key === 'min>s', sec: key === 'min>s' }) }]); }
+        if (f === 7) return out([{ text: 'Use a calendar. Point to one row: 1 week. Count the days.' }], [{ text: 'Say the days of the week: Sunday, Monday ... Saturday. Count them.' }]);
+        if (f === 12) return out([{ text: 'Use a calendar. Turn the pages from January to December. Count the months.' }], [{ text: 'Say the months: January, February ... December. Count them.' }]);
+      }
+      const parts = []; for (let i = 0; i < n; i++) parts.push({ w: f, lab: `${f}` }); if (extra) parts.push({ w: extra, lab: `${extra}` });
+      const rodT = v => v % 10 ? (v > 10 ? `${Math.floor(v / 10)} ten ${v >= 20 ? 'rods' : 'rod'} and ${v % 10} ${v % 10 === 1 ? 'cube' : 'cubes'}` : `${v} cubes`) : `${v / 10} ten ${v === 10 ? 'rod' : 'rods'}`;
+      const nm = TD_NAME[to][1], mk = [{ text: cup + (extra ? ` Put ${rodT(extra)} (${extra}) next to ${n === 1 ? 'it' : 'them'}.` : ''), pic: f === 60 || f === 24 ? () => tdCups(n, `${f}`, {}) : null }, { text: `Count in ${f}s${extra ? `, then add ${extra}` : ''}.` }];
+      const see = [{ text: `1 ${TD_NAME[from][0]} is ${f} ${nm}. Draw ${n} ${n === 1 ? 'bar' : 'bars'} of ${f}${extra ? ` and a part of ${extra}` : ''}.`, pic: () => tdBar(parts, `? ${nm}`) },
+        { text: `Find the total: ${n === 1 ? f : `${n} groups of ${f}`}${extra ? ` and ${extra} more` : ''}.` }];
+      if (!mk[0].pic) mk[0].pic = null;
+      return out(mk.map(y => y.pic ? y : { text: y.text }), see);
+    }
+    if (down) {   // small unit to big: how many groups of f (and what is left)
+      const f = down; if (n <= f || n > f * 60) return null;
+      const left = n % f; if (left && !mixed) return null;
+      const big = TD_NAME[to], small = TD_NAME[from], k = Math.floor(n / f);
+      const parts = [{ w: f, lab: `${f}` }]; parts.push({ w: n - f, lab: '', dash: true });
+      const counters = n >= 100 && n % 10 === 0 && f % 10 === 0 ? `Take ${n / 10} ten rods (${n}). Make groups of ${f / 10} rods (${f}): each group is 1 ${big[0]}.` : `Count out ${n} cubes (${small[1]}). Make strips of ${f}: each strip is 1 ${big[0]}.`;
+      const gw = /strips/.test(counters) ? 'strips' : 'groups', mk = [{ text: counters }, { text: left ? `Count the ${gw}. Count the ${small[1]} left over.` : `Count the ${gw}.` }];
+      const see = [{ text: `Draw a bar of ${n}. 1 ${big[0]} is ${f} ${small[1]}: cut off ${f}.`, pic: () => tdBar(parts, `${n} ${small[1]}`) },
+        { text: left ? `How many ${f}s fit in ${n}? How many ${small[1]} are left?` : `How many ${f}s make ${n}? That is the number of ${big[1]}.` }];
+      return out(mk, see);
+    }
+    return null;
+  } });
+  /* ---------------------------------------------------------------- fraction-of-set: a fraction or percent of an amount, and the whole from a part (K-G5)
+     Kinds: part ("Find 3/4 of 12", "A fourth of 16 is", "1/2 of 84", "25% of 80", "24 dates ... eats 3/8 of the dates")
+     and whole ("2/5 of a number is 6", "Half of a number is 5", "A fourth is 2. How many in all?", "1/3 of = 6",
+     "50% of a number is 250"). Make it: counters shared onto plates one at a time (one plate per part), the parts asked
+     ringed; big amounts in place value counters (the tens first, then the ones); 10 cups for 10% steps. See it: a bar for
+     the amount in equal parts, the parts asked shaded, "?" where the answer goes. The sharing is shown in progress
+     (1 on each plate and the rest still to share), so no picture gives the answer. */
+  const FS_W = { half: 2, halves: 2, third: 3, thirds: 3, fourth: 4, fourths: 4, quarter: 4, quarters: 4, fifth: 5, fifths: 5, sixth: 6, sixths: 6, seventh: 7, sevenths: 7, eighth: 8, eighths: 8, ninth: 9, ninths: 9, tenth: 10, tenths: 10, twelfth: 12, twelfths: 12 };
+  const FS_NUM = { a: 1, an: 1, one: 1, two: 2, three: 3, four: 4, five: 5 };
+  const FS_NAME = { 2: ['half', 'halves'], 3: ['third', 'thirds'], 4: ['fourth', 'fourths'], 5: ['fifth', 'fifths'], 6: ['sixth', 'sixths'], 7: ['seventh', 'sevenths'], 8: ['eighth', 'eighths'], 9: ['ninth', 'ninths'], 10: ['tenth', 'tenths'], 12: ['twelfth', 'twelfths'] };
+  const FS_F = '(?:(\\d+)\\s*/\\s*(\\d+)|(\\d+)\\s*%|(?:(a|an|one|two|three|four|five|\\d)\\s+)?(half|halves|thirds?|fourths?|quarters?|fifths?|sixths?|sevenths?|eighths?|ninths?|tenths?|twelfths?))';
+  // the fraction in a match from FS_F at index i: {a, b, pct, s (as printed)}
+  function fsFrac(m, i) {
+    if (m[i]) return { a: +m[i], b: +m[i + 1], s: `${m[i]}/${m[i + 1]}` };
+    if (m[i + 2]) { const p = +m[i + 2]; let a, b; if (100 % p === 0) { a = 1; b = 100 / p; } else if (p % 10 === 0) { a = p / 10; b = 10; } else if (p % 25 === 0) { a = p / 25; b = 4; } else return null; return { a, b, pct: p, s: `${p}%` }; }
+    const w = m[i + 4].toLowerCase(), b = FS_W[w], a = m[i + 3] ? (FS_NUM[m[i + 3].toLowerCase()] || +m[i + 3]) : 1; if (!b) return null;
+    return { a, b, s: `${m[i + 3] ? m[i + 3] + ' ' : ''}${w}`.replace(/^(a|an) /i, 'a ') };
+  }
+  const fsNm = f => f.pct ? `${f.pct}%` : f.a === 1 ? `1 ${FS_NAME[f.b][0]}` : `${f.a} ${FS_NAME[f.b][1]}`;
+  // b plates (2 rows past 5); o.n counters on each plate, o.pile counters still to share, o.ring the first k plates ringed, o.lab text on each plate
+  function fsPlates(b, o) {
+    o = o || {}; const per = Math.min(b, 5), rows = Math.ceil(b / 5), pw = 112, ph = 70, gx = 122, pileW = o.pile ? Math.min(o.pile, 8) * 26 + 30 : 0;
+    const W = Math.max(260, pileW + 20 + per * gx), y0 = 20; let s = '';
+    if (o.pile) { for (let i = 0; i < o.pile; i++) s += `<circle cx="${24 + (i % 8) * 26}" cy="${y0 + 20 + Math.floor(i / 8) * 26}" r="11" fill="${RED}" stroke="${INK}" stroke-width="1.4"/>`; }
+    const H = Math.max(y0 + rows * (ph + 26) + 10, o.pile ? y0 + 40 + Math.ceil(o.pile / 8) * 26 : 0);
+    for (let k = 0; k < b; k++) { const cx = pileW + 20 + (k % 5) * gx + pw / 2, cy = y0 + Math.floor(k / 5) * (ph + 26) + ph / 2, rg = o.ring && k < o.ring;
+      s += `<ellipse cx="${cx}" cy="${cy}" rx="${pw / 2}" ry="${ph / 2}" fill="#F3F5F8" stroke="${rg ? GOLD : '#9AA4B2'}" stroke-width="${rg ? 5 : 2.5}"/><ellipse cx="${cx}" cy="${cy}" rx="${pw / 2 - 12}" ry="${ph / 2 - 10}" fill="none" stroke="#C9D1DB" stroke-width="1.5"/>`;
+      const n = o.n || 0; for (let i = 0; i < n; i++) s += `<circle cx="${cx - (Math.min(n, 4) - 1) * 12 + (i % 4) * 24}" cy="${cy - (Math.ceil(n / 4) - 1) * 11 + Math.floor(i / 4) * 22}" r="10" fill="${RED}" stroke="${INK}" stroke-width="1.4"/>`;
+      if (o.lab) s += txt(cx, cy + 1, typeof o.lab === 'function' ? o.lab(k) : o.lab, { size: 24, fill: o.lab === '?' ? '#5F6B7A' : INK }); }
+    return qfBig(svg(W, H, s));
+  }
+  // a bar in b equal parts: o.shade the first k parts, o.top the label over the whole, o.over the label over the shaded parts, o.under(k) under each part, o.in(k) in each part
+  function fsBar(b, o) {
+    o = o || {}; const W = 640, x0 = 20, x1 = W - 20, pw = (x1 - x0) / b, top = o.over ? 96 : 60; let s = '';
+    s += `<path d="M${x0} ${top - 8}V${top - 20}H${x1}V${top - 8}" fill="none" stroke="${INK}" stroke-width="2.5"/>` + txt(W / 2, top - 38, o.top, { size: 24 });
+    if (o.over) { const xe = x0 + pw * o.shade; s += `<path d="M${x0} ${top + 4}V${top - 4}H${xe}V${top + 4}" fill="none" stroke="${GOLD}" stroke-width="3"/>`; }
+    const by = top + 12; if (o.over) { s = s.replace(/<path d="M20 (\d+)V(\d+)H620V\1"/, () => `<path d="M${x0} ${top - 56}V${top - 68}H${x1}V${top - 56}"`).replace(txt(W / 2, top - 38, o.top, { size: 24 }), txt(W / 2, top - 84, o.top, { size: 24 }));
+      s += txt(x0 + pw * o.shade / 2, top - 20, o.over, { size: 22, fill: '#6E4300' }); }
+    for (let k = 0; k < b; k++) { const x = x0 + k * pw, sh = o.shade && k < o.shade;
+      s += `<rect x="${x}" y="${by}" width="${pw}" height="64" fill="${sh ? '#FFE08A' : '#fff'}" stroke="${INK}" stroke-width="2.5"/>`;
+      const it = o.in ? o.in(k) : ''; if (it) s += txt(x + pw / 2, by + 33, it, { size: pw < 60 ? 16 : 22, fill: it === '?' ? '#5F6B7A' : INK });
+      const u = o.under ? o.under(k) : ''; if (u) s += txt(x + pw / 2, by + 88, u, { size: pw < 60 ? 13 : 18, w: 600, fill: '#5F6B7A' }); }
+    return svg(W, by + (o.under ? 104 : 80), s);
+  }
+  T.push({ id: 'fraction-of-set', match(t, ctx) {
+    ctx = ctx || {}; const quick = ctx.mode === 'quick', G = String(ctx.grade || (window.LESSON || {}).grade || '').toUpperCase(), low = /^(K|G?1)$/.test(G), cap = x => x.charAt(0).toUpperCase() + x.slice(1);
+    const lid = String((window.LESSON || {}).id || '').toLowerCase().replace(/_/g, '-');
+    if (/digit|place-value|powers-of-10|tenths|hundredths/.test(lid) && /\b(1\/10|one[- ]tenth|1 tenth)\b/i.test(t)) return null;   // 1 tenth of 600 in a place value lesson: powers of 10
+    if (/size of|halfway|arrow|of an? (liter|litre|meter|metre|kilogram|kilometer|mile|hour|day|week|year|pizza|cake)\b|\+|\d\s*\/\s*\d+\s*×|×\s*\d+\s*\/\s*\d|\bnot\b|true or false|\bcircle\b|explain|agree|\bsays?\b|which is (more|greater|less)|\bgreater\b|\bmore than\b|\bleft\b|\brest\b|\bremain|\bdecimal|\bshaded\b|\bshape\b|\bline\b|\bpie\b|\bchart\b|\btable\b|\d\.\d|\bratio\b|\bdiscount|\bincrease|\bdecrease|\bsale\b/i.test(t)) return null;
+    const fm = [...t.matchAll(new RegExp(FS_F + '\\s+(?:of|is)\\b', 'gi'))]; if (!fm.length) return null;
+    // one fraction; "Find 3/4 of 28. 1/4 of 28 = 3/4 of 28 =" (1 part first, same denominator) uses the biggest
+    const fr = fm.map(m => fsFrac(m, 1)); if (fr.some(g => !g || g.b !== fr[0].b || !g.pct !== !fr[0].pct)) return null;
+    const f0 = fr.reduce((p, q) => q.a > p.a ? q : p); if (f0.b < 2 || f0.a >= f0.b || f0.b > 10) return null;
+    if (fr.some(g => g.a !== f0.a && g.a !== 1)) return null;
+    const num = s => +String(s).replace(/,/g, ''), N_ = '(\\d{1,3}(?:,\\d{3})+|\\d+)', f = f0, fs = fsNm(f), fp = f.pct ? `${f.pct}%` : f.a === 1 && !/\//.test(f.s) ? f.s : `${f.a}/${f.b}`;
+    const nums = [...t.replace(/\bbase 10\b/gi, ' ').replace(new RegExp(FS_F, 'gi'), ' ').matchAll(/\d{1,3}(?:,\d{3})+|\d+/g)].map(x => num(x[0])).filter(v => v > 0);
+    const out = (make, see) => ({ type: 'fraction-of-set', make: quick ? [] : make, see: quick ? see.slice(0, 1) : see });
+    const partW = f.pct ? k => `${f.pct / f.a}%` : low ? () => '' : () => `1/${f.b}`;
+    function fsWhole(P) {
+      if (P % f.a) return null;
+      const make = [], see = [], big = P > 30 || f.b > 10 || !!f.pct;
+      if (f.a === 1) make.push({ text: big ? `Get ${f.b} ${f.pct ? 'cups' : 'plates'}. Make ${fmt(P)} on 1 ${f.pct ? 'cup' : 'plate'} with place value counters: that is ${fs}.` : `Get ${f.b} plates. Put ${P} ${P === 1 ? 'counter' : 'counters'} on 1 plate: that is ${fs}.`, pic: () => fsPlates(f.b, { ring: 1, lab: k => k ? '?' : fmt(P) }) });
+      else make.push({ text: big ? `Get ${f.b} ${f.pct ? 'cups' : 'plates'}. Share ${fmt(P)} onto ${f.a} of them with place value counters: that is ${fs}.` : `Get ${f.b} plates. Share ${P} counters onto ${f.a} plates: that is ${fs}.`, pic: () => fsPlates(f.b, { ring: f.a, lab: k => k < f.a ? '' : '?' }) });
+      const pl = f.pct ? ['cup', 'cups'] : ['plate', 'plates'], ot = f.b - f.a; make.push({ text: `Each ${pl[0]} holds the same. Fill the other ${ot === 1 ? pl[0] : `${ot} ${pl[1]}`} the same way.` }, { text: 'Count all of them. That is the whole.' });
+      see.push({ text: `Draw a bar in ${f.b} equal parts. ${f.a === 1 ? '1 part' : `${f.a} parts`} ${f.a === 1 ? 'is' : 'are'} ${fmt(P)}.`, pic: () => fsBar(f.b, { shade: f.a, over: fmt(P), top: '? the whole', under: partW, in: k => f.a === 1 && k === 0 ? fmt(P) : '' }) });
+      see.push({ text: f.a === 1 ? `Each part is ${fmt(P)}. How much ${f.b === 2 ? 'are both parts' : `are all ${f.b} parts`}?` : `Find 1 part: ${fmt(P)} ÷ ${f.a}. Then find all ${f.b} parts.` });
+      return out(make, see);
+    }
+    // ---- the whole from a part: "2/5 of a number is 6", "Half of a number is 5", "A fourth is 2. How many in all?", "1/3 of = 6", "50% of a number is 250"
+    let m = new RegExp(`${FS_F}\\s+(?:of (?:a number|the (?:number|whole|race|bottle|money)|=)\\s*(?:is|=)?|is)\\s*${N_}\\b`, 'i').exec(t);
+    if (m && (/\b(a number|whole|in all|how many in all|find the number|what is the number|of\s*=)/i.test(t) || /\bof\s*=\s*\d/.test(t))) {
+      if (new RegExp(`${FS_F}\\s+of\\s+${N_}(?![\\d,])`, 'i').test(t)) return null;   // a part and then a whole: two tasks
+      const P = num(m[6]); if (nums.some(v => ![P, 1, f.a, f.b, P / f.a, f.pct].includes(v))) return null;   // other numbers: only the steps (1 part: 6 ÷ 2, × 5)
+      return fsWhole(P);
+    }
+    // ---- a part of an amount: "Find 3/4 of 12", "A fourth of 16 is", "25% of 80", "eats 3/8 of the dates"
+    m = new RegExp(`${FS_F}\\s+of\\s+${N_}(?![\\d,])`, 'i').exec(t);
+    let N = m ? num(m[6]) : null;
+    if (!m) { if (!/\bof (the|them|it|her|his|their|a)\b/i.test(t)) return null; const u = [...new Set(nums)]; if (u.length !== 1) return null; N = u[0]; if (!/how many|how much|how long|how far|find|what is/i.test(t)) return null;
+      // "Sara has run 2/3 of a race. She has run 3,000 m. How long is the race?": the number is the part; find the whole
+      if (/how long is the|how much .* (full|whole)|how many .* there were|find the (whole|length)|in all|altogether/i.test(t) && !new RegExp(`\\b(?:has|have|had|is|are|holds?)\\s+${N_}\\b[^.]*\\.[^.]*${FS_F}\\s+of`, 'i').test(t)) return fsWhole(N); }
+    else if (new Set(nums.filter(v => v !== N)).size && !(new RegExp(`=\\s*${N_}?\\s*$`).test(t) && nums.filter(v => v !== N).every(v => v === N / f.b || v === N / f.b * f.a))) {
+      // "1/5 of 20 = 2/5 of 20 =" is fine; other numbers (12 ÷ 4 =, Each part holds tens) are fine when they come from N and b
+      if (nums.filter(v => v !== N).some(v => v !== f.b && v !== f.a && v !== N / f.b)) return null; }
+    if (!N || N % f.b || N > 100000) return null;
+    const each = N / f.b, small = N <= 30 && !f.pct, unit = f.a === 1, NN = fmt(N);
+    const make = [];
+    if (small) {
+      make.push({ text: `Take ${N} counters. Get ${f.b} plates: 1 plate for each ${f.pct ? 'part' : FS_NAME[f.b][0]}.`, pic: () => fsPlates(f.b, { pile: N }) });
+      make.push({ text: `Share the counters onto the plates, 1 at a time, until none are left.`, pic: () => fsPlates(f.b, { n: 1, pile: N - f.b }) });
+      make.push({ text: unit ? `Count the counters on 1 plate.` : `Ring ${f.a} plates. Count the counters on them.`, pic: unit ? null : () => fsPlates(f.b, { ring: f.a, lab: '' }) });
+    } else if (f.pct) {
+      make.push({ text: `Get ${f.b} cups: each cup is ${f.pct / f.a}%.`, pic: () => fsPlates(f.b, { lab: `${f.pct / f.a}%` }) });
+      make.push({ text: `Share ${NN} into the ${f.b} cups with place value counters. Exchange when you need to.` });
+      make.push({ text: unit ? `Count what is in 1 cup.` : `Ring ${f.a} cups. Count what is in them.` });
+    } else {
+      const b10 = /base 10/i.test(t) && N < 100;   // the card says base 10: ten rods and cubes
+      make.push({ text: b10 ? `Make ${NN} with ten rods and cubes. Get ${f.b} plates.` : `Make ${NN} with place value counters. Get ${f.b} plates.`, pic: () => fsPlates(f.b, {}) });
+      make.push({ text: b10 ? `Share the ten rods onto the plates first, then the cubes. Exchange 1 ten rod for 10 cubes when the rods do not share equally.` : `Share the counters onto the plates: the biggest place first. Exchange 1 for 10 of the next place when they do not share equally.` });
+      make.push({ text: unit ? `Count what is on 1 plate.` : `Ring ${f.a} plates. Count what is on them.` });
+    }
+    const see = [{ text: `Draw a bar for ${NN}. Split it into ${f.b} equal parts.`, pic: () => fsBar(f.b, { top: NN, under: partW }) }];
+    const dv = low ? `Share ${NN} into ${f.b} equal parts. How many in 1 part?` : `Find ${NN} ÷ ${f.b}.`;
+    if (unit) see.push({ text: `${cap(fp)} is 1 part. ${dv} Write it in each part.`, pic: () => fsBar(f.b, { top: NN, under: partW, shade: 1, in: k => k ? '' : '?' }) });
+    else see.push({ text: `${low ? `Find 1 part: share ${NN} into ${f.b} equal parts.` : `Find 1 part: ${NN} ÷ ${f.b}.`} ${cap(fp)} is ${f.a} parts: add ${f.a} parts.`, pic: () => fsBar(f.b, { top: NN, under: partW, shade: f.a, over: '?', in: k => k ? '' : '?' }) });
+    if (quick) return out([], [{ text: `Draw a bar for ${NN} in ${f.b} equal parts. ${cap(fp)} is ${unit ? '1 part' : `${f.a} parts`}. ${low ? 'How many in 1 part?' : `Find ${NN} ÷ ${f.b}${unit ? '' : ' first'}.`}`, pic: see[1].pic }]);
+    return out(make, see);
   } });
   /* ---------------------------------------------------------------- API */
   // the problem's own words (no answers, no buttons), as text
