@@ -226,7 +226,7 @@
   "answer": "65 and 30."
  },
  "youdo-6": {
-  "goal": "We find: Kim's number.",
+  "goal": "We find: Khadija's number.",
   "steps": [
    "Try 34: 34 × 100 = 3,400. Too small.",
    "35 is odd. No.",
@@ -295,17 +295,17 @@
  "youdo-7": {
   "goal": "We find: who has the bigger number, and how much bigger.",
   "steps": [
-   "Eva: 17 hundreds = 17 × 100 = 1,700.",
-   "Ron: 15 hundreds and 8 tens = 1,500 + 80 = 1,580.",
+   "Eman: 17 hundreds = 17 × 100 = 1,700.",
+   "Rashid: 15 hundreds and 8 tens = 1,500 + 80 = 1,580.",
    "1,700 is bigger. 1,700 − 1,580 = 120.",
-   "So Eva has the bigger number, by 120."
+   "So Eman has the bigger number, by 120."
   ],
   "why": "1,700 − 1,580 = 120.",
   "say": [
-   "Eva: 1,700.",
-   "Ron: 1,580.",
-   "Eva, by 120."
+   "Eman: 1,700.",
+   "Rashid: 1,580.",
+   "Eman, by 120."
   ],
-  "answer": "Eva: 1,700. Ron: 1,580. Eva by 120."
+  "answer": "Eman: 1,700. Rashid: 1,580. Eman by 120."
  }
 }

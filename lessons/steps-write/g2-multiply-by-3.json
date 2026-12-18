@@ -161,9 +161,9 @@
   "answer": "The missing numbers are 15, 18, 21, 24, 27, and 9 × 3 = 27."
  },
  "wedo-3": {
-  "goal": "We find: Jack knows 5 × 3 = 15. Use it to find 6 × 3.",
+  "goal": "We find: Jassim knows 5 × 3 = 15. Use it to find 6 × 3.",
   "steps": [
-   "Jack knows 5 × 3 = 15.",
+   "Jassim knows 5 × 3 = 15.",
    "6 × 3 is 1 more group of 3.",
    "Add 3: 15 + 3 = 18.",
    "So 6 × 3 = 15 + 3 = 18."

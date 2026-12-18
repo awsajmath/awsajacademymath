@@ -49,7 +49,7 @@
  "ido-1": {
   "goal": "We find: how many candies there were.",
   "steps": [
-   "Ron eats 4. That is 1 part, not the whole.",
+   "Rashid eats 4. That is 1 part, not the whole.",
    "Draw a bar in 3 equal parts. 1 part is 4.",
    "Each part is 4. Write 4 in every part.",
    "Count all 3 parts: 4, 8, 12.",
@@ -275,7 +275,7 @@
  "exit-1": {
   "goal": "We find: the length of the race.",
   "steps": [
-   "Kay runs 10 m. That is 1 part.",
+   "Khawla runs 10 m. That is 1 part.",
    "Draw a bar in 2 equal parts. 1 part is 10 m.",
    "Each part is 10. Write 10 in every part.",
    "Both parts: 10 + 10 = 20.",

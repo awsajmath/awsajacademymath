@@ -281,17 +281,17 @@
   "answer": "4 more cubes make 10."
  },
  "youdo-5": {
-  "goal": "We find: 10 candies. Sam has 4. How many does Mo have?",
+  "goal": "We find: 10 candies. Saad has 4. How many does Mo have?",
   "steps": [
    "There are 10 candies. That is the whole.",
-   "Sam has 4. Cross out 4.",
+   "Saad has 4. Cross out 4.",
    "Count the rest: 1, 2, 3, 4, 5, 6.",
    "So Mo has 6 candies."
   ],
   "why": "4 and 6 make 10.",
   "say": [
    "10 is the whole.",
-   "Sam has 4.",
+   "Saad has 4.",
    "Mo has 6 candies."
   ],
   "answer": "Mo has 6 candies."

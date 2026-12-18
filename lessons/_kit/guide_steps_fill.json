@@ -1255,9 +1255,9 @@
    "intro": "In this problem we find who is right.",
    "steps": [
     "Label all 4 sides: 6, 4, 6, 4.",
-    "Rosie added 2 sides only: 6 + 4 = 10.",
+    "Reem added 2 sides only: 6 + 4 = 10.",
     "Add all 4 sides: 6 + 4 + 6 + 4 = 20.",
-    "Eva is right: 20 cm."
+    "Eman is right: 20 cm."
    ],
    "from": "written"
   },
@@ -9700,7 +9700,7 @@
    "steps": [
     "Start at 6. Count in 10s: 6, 16, 26.",
     "The ones digit stays 6.",
-    "Sam says 26.",
+    "Saad says 26.",
     "Yes."
    ],
    "from": "written"

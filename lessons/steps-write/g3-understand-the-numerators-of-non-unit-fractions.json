@@ -292,23 +292,23 @@
   "answer": "The unit fraction is 1/6, and a non-unit fraction is 2/6, 3/6, 4/6, 5/6 or 6/6."
  },
  "youdo-6": {
-  "goal": "We decide: who is right, Reem, Whitney or Dexter?",
+  "goal": "We decide: who is right, Reem, Wafa or Dhiyab?",
   "steps": [
    "Count all the equal parts: 8. Count the shaded parts: 3.",
    "The shaded fraction is 3/8.",
    "Reem, 3/5: used the 5 white parts on the bottom. Not right.",
-   "Whitney, 3/8: 3 shaded of 8 equal parts. Right.",
-   "Dexter, 5/8: counted the 5 white parts on top. Not right.",
-   "So circle Whitney: Whitney is right, 3/8 is shaded."
+   "Wafa, 3/8: 3 shaded of 8 equal parts. Right.",
+   "Dhiyab, 5/8: counted the 5 white parts on top. Not right.",
+   "So circle Wafa: Wafa is right, 3/8 is shaded."
   ],
-  "why": "The bar has 8 equal parts and 3 are shaded, so it is 3/8, and only Whitney said 3/8.",
+  "why": "The bar has 8 equal parts and 3 are shaded, so it is 3/8, and only Wafa said 3/8.",
   "say": [
    "The denominator counts all the parts.",
    "8 equal parts, 3 shaded.",
    "It is 3 eighths.",
-   "Whitney is right."
+   "Wafa is right."
   ],
-  "answer": "Whitney is right: 3/8 is shaded."
+  "answer": "Wafa is right: 3/8 is shaded."
  },
  "youdo-7": {
   "goal": "We find: the fraction shaded in each circle, and what is the same and different.",

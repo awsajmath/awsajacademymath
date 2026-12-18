@@ -241,12 +241,12 @@
   "answer": "The rule is squares and circles."
  },
  "youdo-3": {
-  "goal": "We decide: is Kay right?",
+  "goal": "We decide: is Khawla right?",
   "steps": [
    "Read the label: 3 sides.",
    "Count the sides of every shape in the group.",
    "The kite has 4 sides. It does not fit.",
-   "So Kay is not right. Circle No. One shape has 4 sides."
+   "So Khawla is not right. Circle No. One shape has 4 sides."
   ],
   "why": "The kite has 4 sides, so it does not belong in the 3 sides group.",
   "say": [
@@ -255,7 +255,7 @@
    "The kite has 4 sides.",
    "I circle No."
   ],
-  "answer": "No, Kay is not right: one shape, the kite, has 4 sides.",
+  "answer": "No, Khawla is not right: one shape, the kite, has 4 sides.",
   "note": "Key text is garbled: it fills the blank as 'One shape has 3 sides.' but then says the kite has 4 sides; the guide's echo gives 4. Entry uses 4 (the kite)."
  },
  "youdo-4": {
