@@ -43,6 +43,7 @@
  *   multdiv_onezero   × and ÷ by 1 and 0 (the lesson's own 2 or 3 lines), "0 flowers in each vase"   G3
  *   multdiv_twostep   multiply, then take away: 4 boxes of 9 pens, gives away 6   G3 to G4
  *   multdiv_pkshare   share between teddies: how many each, or the left over   PK
+ *   multdiv_x5        × 5: multiply by 10, then halve                          G3 to G5
  * × and ÷ by 10, 100, 1,000 use the CPV type times10 (hops); counting in steps uses sequence.
  *
  * Pictures follow the lessons' own models (lessons/_kit/defs/_g2_mult.py groups and plates,
@@ -1563,6 +1564,31 @@
             : { text: 'Count one teddy\'s share.', change: each + ' each', say: 'Each teddy has ' + each + '. It is fair.' }],
         mistake: left ? each + ' = counted one teddy\'s share, not the left over.' : v.tot + ' = counted all of them, not one share.',
         meta: { tot: v.tot, g: v.g, kind: v.kind, max: v.tot }
+      };
+    }
+  };
+
+  // ---- 33. × 5: multiply by 10, then halve (G3 Efficient multiplication, G5 Solve problems with multiplication:
+  // "Work out 18 × 5. Multiply by 10, then halve. | 18 × 10 = [] Half of [] = []"; G5 "[] ÷ 2 = []").
+  // params.half: 'sign' (the second line is [] ÷ 2 = []), else the words "Half of"; params.verb: 'Find' or 'Work out'.
+  // Tiers (c): 3 to 9 (Easier: a times-table fact), 11 to 30, 31 to 99, 100 to 999, 1,000 to 9,999 (never a multiple of 10).
+  var X5_TIERS = [{ c: 0, lo: 3, hi: 9, simple: 1 }, { c: 1, lo: 11, hi: 30, simple: 1 }, { c: 2, lo: 31, hi: 99, simple: 1 }, { c: 3, lo: 100, hi: 999, simple: 1 }, { c: 4, lo: 1000, hi: 9999, simple: 1 }];
+  D.multdiv_x5 = {
+    label: '× 5: multiply by 10, then halve', grades: ['G3', 'G4', 'G5'],
+    defaults: { G3: 1, G4: 2, G5: 3 },
+    tiers: function () { return X5_TIERS; },
+    pick: function (r, t, P) {
+      return { a: inRange(r, t.lo, t.hi, function (x) { return x % 10 !== 0; }), sign: P.half === 'sign', verb: P.verb === 'Find' ? 'Find' : 'Work out' };
+    },
+    build: function (v) {
+      var a = v.a, A = fmt(a), t = a * 10, h = a * 5;
+      return {
+        prompt: v.verb + ' ' + A + ' × 5. Multiply by 10, then halve.', frame: A + ' × 10 = []\n' + (v.sign ? '[] ÷ 2 = []' : 'Half of [] = []'),
+        picture: '', ans: [fmt(t), fmt(t), fmt(h)], join: ', ', leak: 'joined',
+        steps: [{ text: 'Multiply by 10.', change: A + ' × 10 = ' + fmt(t), say: 'Each digit moves one place to the left.' },
+          { text: '5 is half of 10. Halve it.', change: fmt(t) + ' ÷ 2 = ' + fmt(h), say: 'Half of ' + fmt(t) + ' is ' + fmt(h) + '.' },
+          { text: 'Write the answer.', change: A + ' × 5 = ' + fmt(h), say: A + ' times 5 is ' + fmt(h) + '.' }],
+        mistake: fmt(t) + ' = multiplied by 10 and did not halve.', meta: { a: a, max: t }
       };
     }
   };

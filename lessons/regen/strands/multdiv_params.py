@@ -12,6 +12,7 @@ Round 3 (Dec 18):
     multdiv_timesword   kind (bigger, times, smaller, moretimes), ctx (count, money, length, height, weight)
     multdiv_twostep     unit (the answer line ends with the things)
     multdiv_pkshare     kind (each, left)
+    multdiv_x5          half ('sign': [] ÷ 2 = []), verb ('Find')
     multdiv_onezero     kind (vase, k), forms (the lesson's own lines: 'a×1', '1×a', 'a×0', '0×a', 'a÷1', 'a÷a', '1×?', '?×1', 'a×?0', '?÷1', 'a÷?1')
 and the size class of the lesson's own numbers (c, k or big: a tier field, see size_class below).
 
@@ -135,7 +136,14 @@ def _pkshare(text):
     return {"kind": "left"} if "left over" in text else {}
 
 
-ROUND3 = {"multdiv_pkshare": _pkshare, "multdiv_combos": _combos, "multdiv_timesword": _timesword, "multdiv_onezero": _onezero, "multdiv_twostep": _twostep}
+def _x5(text):
+    P = {"verb": "Find"} if text.startswith("Find") else {}
+    if re.search(r"÷ 2 =", text):
+        P["half"] = "sign"
+    return P
+
+
+ROUND3 = {"multdiv_x5": _x5, "multdiv_pkshare": _pkshare, "multdiv_combos": _combos, "multdiv_timesword": _timesword, "multdiv_onezero": _onezero, "multdiv_twostep": _twostep}
 
 
 # ---------------------------------------------------------------- the size class of the lesson's own numbers
@@ -235,6 +243,9 @@ def size_class(t, text):
         else:
             a = min(ns)
         return {"c": 0 if a <= 5 else 1 if a <= 10 else 2 if a <= 25 else 3}
+    if t == "multdiv_x5":
+        g = nums(r"([\d,]+) × 5\b")
+        return {"c": 0 if g[0] <= 9 else 1 if g[0] <= 30 else 2 if g[0] <= 99 else 3 if g[0] <= 999 else 4} if g else {}
     if t == "multdiv_pkshare":
         g = nums(r"Share (\d+) ")
         return {"c": 0 if g[0] <= 5 else 1 if g[0] <= 7 else 2} if g else {}

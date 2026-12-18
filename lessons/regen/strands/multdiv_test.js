@@ -435,6 +435,12 @@ const raw = {
     check(p.frame === (left ? '[] left over' : '[] each') && (left ? tot % g > 0 : tot % g === 0), 'multdiv_pkshare: fair share, or some left over');
     return { answer: [String(left ? tot % g : tot / g)], score: [tot <= 5 ? 0 : tot <= 7 ? 1 : tot <= 10 ? 2 : 3] };
   },
+  multdiv_x5(p) {
+    const q = /^(?:Find|Work out) ([\d,]+) × 5\. Multiply by 10, then halve\.$/.exec(p.prompt), L = p.frame.split('\n');
+    check(q && L[0] === q[1] + ' × 10 = []' && (L[1] === '[] ÷ 2 = []' || L[1] === 'Half of [] = []'), 'multdiv_x5: times 10, then half');
+    const a = num(q[1]);
+    return { answer: [fmt(a * 10), fmt(a * 10), fmt(a * 10 / 2)], score: [a <= 9 ? 0 : a <= 30 ? 1 : a <= 99 ? 2 : a <= 999 ? 3 : 4] };
+  },
   multdiv_onezero(p) {
     const cZ = (x) => (x <= 5 ? 0 : x <= 10 ? 1 : x <= 20 ? 2 : x <= 99 ? 3 : 4);
     const v = /^There are (\d+) [a-z]+\. There (are 0|is 1) [a-z]+ (?:in|on) each [a-z]+\. Write a multiplication\.$/.exec(p.prompt);
@@ -486,7 +492,7 @@ const PARAMS = {
   multdiv_nextfact: [{ dir: '+' }, { dir: '−' }], multdiv_divfactors: [{}],
   multdiv_combos: [{}, { unit: 1 }, { blank: 1 }, { blank: 1, style: 'menu' }, { kind: 'three' }, { kind: 'three', style: 'cafe' }, { kind: 'back' }],
   multdiv_timesword: ['bigger', 'times', 'smaller', 'moretimes'].flatMap((kind) => ['count', 'money', 'length', 'height', 'weight'].map((ctx) => ({ kind, ctx }))),
-  multdiv_twostep: [{}, { unit: 1 }], multdiv_pkshare: [{}, { kind: 'left' }],
+  multdiv_twostep: [{}, { unit: 1 }], multdiv_pkshare: [{}, { kind: 'left' }], multdiv_x5: [{}, { half: 'sign', verb: 'Find' }],
   multdiv_onezero: [{}, { forms: ['a×1', 'a×0'] }, { forms: ['a×1', '1×a', '0×a'] }, { forms: ['a÷1', 'a÷a'] }, { forms: ['1×?', 'a×?0'] }, { forms: ['?÷1', 'a÷?1'] }, { kind: 'vase' }, { kind: 'vase', k: 1 }]
 };
 // practice pages to check (also run by the shared runner)
@@ -510,7 +516,7 @@ const pages = [
 const BOX_CM = { PK: 2.0, K: 2.0, G1: 1.5, G2: 1.5, G3: 1.2, G4: 1.2, G5: 1.2 };
 const BANNED = /\btest\b|\bTA\b|—|colour|favourite|centre|metre|litre|grey|behaviour|neighbour/i;
 const NAMES = /^(Omar|Noor|Mariam|Ali|Fatima|Hamad|Aisha|Yousef|Sara|Khalid|Maha|Saad) /;
-const PICTURE = { multdiv_groups: 'always', multdiv_array: 'always', multdiv_share: 'always', multdiv_column: 'always', multdiv_area: 'always', multdiv_divide: 'always', multdiv_machine: 'always', multdiv_tens: 'never', multdiv_story: 'never', multdiv_missing: 'never', multdiv_compare: 'never', multdiv_factors: 'never', multdiv_orderops: 'never', multdiv_primefactors: 'never', multdiv_twofacts: 'always', multdiv_fourfacts: 'always', multdiv_divfacts: 'never', multdiv_doublefact: 'never', multdiv_adjust: 'never', multdiv_split: 'never', multdiv_related: 'never', multdiv_timesas: 'never', multdiv_nextfact: 'never', multdiv_divfactors: 'never', multdiv_combos: 'never', multdiv_timesword: 'never', multdiv_onezero: 'never', multdiv_twostep: 'never', multdiv_pkshare: 'always' };
+const PICTURE = { multdiv_groups: 'always', multdiv_array: 'always', multdiv_share: 'always', multdiv_column: 'always', multdiv_area: 'always', multdiv_divide: 'always', multdiv_machine: 'always', multdiv_tens: 'never', multdiv_story: 'never', multdiv_missing: 'never', multdiv_compare: 'never', multdiv_factors: 'never', multdiv_orderops: 'never', multdiv_primefactors: 'never', multdiv_twofacts: 'always', multdiv_fourfacts: 'always', multdiv_divfacts: 'never', multdiv_doublefact: 'never', multdiv_adjust: 'never', multdiv_split: 'never', multdiv_related: 'never', multdiv_timesas: 'never', multdiv_nextfact: 'never', multdiv_divfactors: 'never', multdiv_combos: 'never', multdiv_timesword: 'never', multdiv_onezero: 'never', multdiv_twostep: 'never', multdiv_pkshare: 'always', multdiv_x5: 'never' };
 
 function lt(a, b) { for (let i = 0; i < Math.max(a.length, b.length); i++) { if ((a[i] || 0) < (b[i] || 0)) return true; if ((a[i] || 0) > (b[i] || 0)) return false; } return false; }
 
