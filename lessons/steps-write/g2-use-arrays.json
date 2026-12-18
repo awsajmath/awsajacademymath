@@ -302,5 +302,21 @@
    "10 × 4 = 40."
   ],
   "answer": "4 × 10 = 40 and 10 × 4 = 40."
+ },
+ "wedo-3": {
+  "goal": "We decide: what mistake did Tiny make with 5 × 5 = 24?",
+  "steps": [
+   "An array needs equal rows.",
+   "Look at the rows: the last row has only 4.",
+   "The rows are not equal, so it is not 5 × 5.",
+   "So the mistake is: the rows are not equal. 5 × 5 = 25."
+  ],
+  "why": "5 equal rows of 5 make 25.",
+  "say": [
+   "An array needs equal rows.",
+   "The rows are not equal.",
+   "5 × 5 = 25."
+  ],
+  "answer": "The rows are not equal. 5 × 5 = 25."
  }
 }

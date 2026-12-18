@@ -29,5 +29,19 @@
    "1 cm = 10 mm."
   ],
   "answer": "1 cm = 10 mm."
+ },
+ "warm-0": {
+  "goal": "We find: 10 × 6 = ?",
+  "steps": [
+   "Count in 6s, 10 times: 6, 12, 18, 24, 30, 36, 42, 48, 54, 60.",
+   "That is 10 jumps.",
+   "So 10 × 6 = 60."
+  ],
+  "why": "10 jumps of 6 land on 60.",
+  "say": [
+   "Count in 6s, 10 times.",
+   "10 × 6 = 60."
+  ],
+  "answer": "10 × 6 = 60."
  }
 }

@@ -310,5 +310,20 @@
    "Omar is not right."
   ],
   "answer": "No. The winner has the fewest seconds."
+ },
+ "warm-0": {
+  "goal": "We find: 6 × 10 = ?",
+  "steps": [
+   "Count in 10s, 6 times: 10, 20, 30, 40, 50, 60.",
+   "That is 6 jumps.",
+   "So 6 × 10 = 60."
+  ],
+  "why": "6 jumps of 10 land on 60.",
+  "say": [
+   "Count in 10s, 6 times.",
+   "10, 20, 30, 40, 50, 60.",
+   "6 × 10 = 60."
+  ],
+  "answer": "6 × 10 = 60."
  }
 }

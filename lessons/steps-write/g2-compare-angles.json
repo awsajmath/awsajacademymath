@@ -13,5 +13,19 @@
    "Half of 12 is 6."
   ],
   "answer": "Half of 12 = 6."
+ },
+ "warm-0": {
+  "goal": "We find: 7 × 2 = ?",
+  "steps": [
+   "Count in 2s, 7 times: 2, 4, 6, 8, 10, 12, 14.",
+   "That is 7 jumps.",
+   "So 7 × 2 = 14."
+  ],
+  "why": "7 jumps of 2 land on 14.",
+  "say": [
+   "Count in 2s, 7 times.",
+   "7 × 2 = 14."
+  ],
+  "answer": "7 × 2 = 14."
  }
 }

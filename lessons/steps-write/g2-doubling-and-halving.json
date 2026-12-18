@@ -76,5 +76,129 @@
   ],
   "answer": "5 tens and 6 ones is 56.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "pre-0": {
+  "goal": "We find: 16 ÷ 2 = ?",
+  "steps": [
+   "Count up in 2s to 16: 2, 4, 6, 8, 10, 12, 14, 16.",
+   "Count the jumps: 8.",
+   "So 16 ÷ 2 = 8."
+  ],
+  "why": "8 × 2 = 16.",
+  "say": [
+   "How many 2s in 16?",
+   "16 ÷ 2 = 8."
+  ],
+  "answer": "16 ÷ 2 = 8."
+ },
+ "exit-0": {
+  "goal": "We find: double 8.",
+  "steps": [
+   "Double means the same amount again.",
+   "8 and 8 more: 8 + 8 = 16.",
+   "2 groups of 8: 8 × 2 = 16.",
+   "So double 8 is 16. 8 + 8 = 16 and 8 × 2 = 16."
+  ],
+  "why": "8 and 8 more make 16.",
+  "say": [
+   "8 + 8 = 16.",
+   "8 × 2 = 16.",
+   "Double 8 is 16."
+  ],
+  "answer": "8 + 8 = 16, 8 × 2 = 16, double 8 = 16.",
+  "note": "Empty Exit answer key; the answer is from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: half of 10.",
+  "steps": [
+   "Half means 2 equal parts.",
+   "Deal 10 into 2 cups, 1 at a time.",
+   "Count 1 cup: 5.",
+   "So 10 ÷ 2 = 5. Half of 10 is 5."
+  ],
+  "why": "5 and 5 make 10.",
+  "say": [
+   "10 ÷ 2 = 5.",
+   "Half of 10 is 5."
+  ],
+  "answer": "10 ÷ 2 = 5. Half of 10 = 5."
+ },
+ "ido-0": {
+  "goal": "We find: double 4.",
+  "steps": [
+   "Double means the same amount again.",
+   "4 and 4 more: 4 + 4 = 8.",
+   "2 groups of 4: 4 × 2 = 8.",
+   "So double 4 is 8. 4 + 4 = 8 and 4 × 2 = 8."
+  ],
+  "why": "4 and 4 more make 8.",
+  "say": [
+   "Double is the same again.",
+   "4 + 4 = 8.",
+   "Double 4 is 8."
+  ],
+  "answer": "4 + 4 = 8, 4 × 2 = 8, double 4 = 8."
+ },
+ "ido-1": {
+  "goal": "We find: half of 8.",
+  "steps": [
+   "Half means 2 equal parts.",
+   "Deal 8 into 2 parts, 1 at a time.",
+   "Count 1 part: 4.",
+   "So 8 ÷ 2 = 4. Half of 8 is 4."
+  ],
+  "why": "4 and 4 make 8.",
+  "say": [
+   "Half is 2 equal parts.",
+   "8 ÷ 2 = 4.",
+   "Half of 8 is 4."
+  ],
+  "answer": "8 ÷ 2 = 4. Half of 8 = 4."
+ },
+ "wedo-0": {
+  "goal": "We find: double 6.",
+  "steps": [
+   "Double means the same amount again.",
+   "6 and 6 more: 6 + 6 = 12.",
+   "2 groups of 6: 6 × 2 = 12.",
+   "So double 6 is 12. 6 + 6 = 12 and 6 × 2 = 12."
+  ],
+  "why": "6 and 6 more make 12.",
+  "say": [
+   "6 + 6 = 12.",
+   "6 × 2 = 12.",
+   "Double 6 is 12."
+  ],
+  "answer": "6 + 6 = 12, 6 × 2 = 12, double 6 = 12."
+ },
+ "wedo-1": {
+  "goal": "We find: half of 12. Then the missing number: double ? = 12.",
+  "steps": [
+   "Half means 2 equal parts. Deal 12 into 2 parts.",
+   "Count 1 part: 6. 12 ÷ 2 = 6.",
+   "Halving undoes doubling.",
+   "So 12 ÷ 2 = 6, and double 6 = 12."
+  ],
+  "why": "6 + 6 = 12.",
+  "say": [
+   "12 ÷ 2 = 6.",
+   "So double 6 = 12."
+  ],
+  "answer": "12 ÷ 2 = 6. Double 6 = 12."
+ },
+ "youdo-4": {
+  "goal": "We find: 14 ÷ 2 and half of 4.",
+  "steps": [
+   "Half means ÷ 2: 2 equal parts.",
+   "14 in 2 equal parts: 7 and 7. 14 ÷ 2 = 7.",
+   "4 in 2 equal parts: 2 and 2.",
+   "So 14 ÷ 2 = 7 and half of 4 = 2."
+  ],
+  "why": "Check by doubling: 7 + 7 = 14 and 2 + 2 = 4.",
+  "say": [
+   "14 ÷ 2 = 7.",
+   "Half of 4 is 2."
+  ],
+  "answer": "14 ÷ 2 = 7. Half of 4 = 2."
  }
 }

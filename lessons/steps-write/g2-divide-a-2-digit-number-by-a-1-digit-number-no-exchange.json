@@ -14,5 +14,98 @@
    "The ones part is 3."
   ],
   "answer": "63 = 60 + 3."
+ },
+ "warm-0": {
+  "goal": "We find: 5 × 3 = ?",
+  "steps": [
+   "Turn it: 5 × 3 = 3 × 5.",
+   "Count in 5s, 3 times: 5, 10, 15.",
+   "That is 3 jumps.",
+   "So 5 × 3 = 15."
+  ],
+  "why": "3 jumps of 5 land on 15.",
+  "say": [
+   "Count in 5s, 3 times.",
+   "5, 10, 15.",
+   "5 × 3 = 15."
+  ],
+  "answer": "5 × 3 = 15."
+ },
+ "pre-1": {
+  "goal": "We find: 6 ÷ 3 = ?",
+  "steps": [
+   "Count up in 3s to 6: 3, 6.",
+   "Count the jumps: 2.",
+   "So 6 ÷ 3 = 2."
+  ],
+  "why": "2 × 3 = 6.",
+  "say": [
+   "How many 3s in 6?",
+   "3, 6.",
+   "6 ÷ 3 = 2."
+  ],
+  "answer": "6 ÷ 3 = 2."
+ },
+ "warm-1": {
+  "goal": "We find: 10 × 4 = ?",
+  "steps": [
+   "Count in 4s, 10 times: 4, 8, 12, 16, 20, 24, 28, 32, 36, 40.",
+   "That is 10 jumps.",
+   "So 10 × 4 = 40."
+  ],
+  "why": "10 jumps of 4 land on 40.",
+  "say": [
+   "Count in 4s, 10 times.",
+   "10 × 4 = 40."
+  ],
+  "answer": "10 × 4 = 40."
+ },
+ "wedo-0": {
+  "goal": "We find: 48 shared into 4 equal rows.",
+  "steps": [
+   "48 is 4 tens and 8 ones.",
+   "Share the tens: 1 ten in each of the 4 rows.",
+   "Share the ones: 8 ones into 4 rows is 2 in each row.",
+   "Read 1 row: 1 ten and 2 ones is 12.",
+   "So 48 ÷ 4 = 12. Each row has 12."
+  ],
+  "why": "4 × 12 = 48: 4 tens and 8 ones.",
+  "say": [
+   "1 ten, 2 ones in each row.",
+   "48 ÷ 4 = 12."
+  ],
+  "answer": "48 ÷ 4 = 12. Each row has 1 ten and 2 ones."
+ },
+ "wedo-2": {
+  "goal": "We decide: is Tiny right that 44 ÷ 4 = 22?",
+  "steps": [
+   "44 is 4 tens and 4 ones.",
+   "Share the tens into 4 rows: 40 ÷ 4 = 10.",
+   "Share the ones into 4 rows: 4 ÷ 4 = 1.",
+   "Each row is 10 and 1: 11. It is not 22.",
+   "So circle False. 44 ÷ 4 = 11."
+  ],
+  "why": "4 × 11 = 44. Tiny counted counters, not their value.",
+  "say": [
+   "44 ÷ 4 = 11.",
+   "Tiny is not right."
+  ],
+  "answer": "False. 44 ÷ 4 = 11."
+ },
+ "youdo-4": {
+  "goal": "We decide: which answers are 11? We circle them.",
+  "steps": [
+   "a) 22 ÷ 2: 2 tens ÷ 2 = 1 ten, 2 ones ÷ 2 = 1 one. 11.",
+   "b) 55 ÷ 5: 1 ten and 1 one. 11.",
+   "c) 64 ÷ 4: 60 ÷ 4 is not 1 ten. 64 ÷ 4 = 16, not 11.",
+   "d) 88 ÷ 8: 1 ten and 1 one. 11.",
+   "So circle a) 22 ÷ 2, b) 55 ÷ 5 and d) 88 ÷ 8."
+  ],
+  "why": "11 is 1 ten and 1 one in each group. 4 × 16 = 64.",
+  "say": [
+   "Check every choice.",
+   "Three of them are 11."
+  ],
+  "answer": "a) 22 ÷ 2, b) 55 ÷ 5 and d) 88 ÷ 8 are 11."
  }
 }

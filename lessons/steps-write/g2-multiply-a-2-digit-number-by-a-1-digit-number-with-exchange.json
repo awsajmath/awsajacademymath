@@ -13,5 +13,37 @@
    "It is 80 dirhams."
   ],
   "answer": "The total is 80 dirhams."
+ },
+ "pre-0": {
+  "goal": "We find: 4 × 3 = ?",
+  "steps": [
+   "Count in 3s, 4 times: 3, 6, 9, 12.",
+   "That is 4 jumps.",
+   "So 4 × 3 = 12."
+  ],
+  "why": "4 jumps of 3 land on 12.",
+  "say": [
+   "Count in 3s, 4 times.",
+   "3, 6, 9, 12.",
+   "4 × 3 = 12."
+  ],
+  "answer": "4 × 3 = 12."
+ },
+ "wedo-0": {
+  "goal": "We find: 4 × 15.",
+  "steps": [
+   "15 is 10 and 5.",
+   "Ones: 4 × 5 = 20. 20 ones exchange for 2 tens.",
+   "Tens: 4 × 10 = 40.",
+   "Add: 40 + 20 = 60.",
+   "So 4 × 15 = 60."
+  ],
+  "why": "4 × 5 = 20 and 4 × 10 = 40 make 60.",
+  "say": [
+   "4 × 5 = 20.",
+   "4 × 10 = 40.",
+   "40 + 20 = 60."
+  ],
+  "answer": "4 × 5 = 20, 4 × 10 = 40, 40 + 20 = 60."
  }
 }

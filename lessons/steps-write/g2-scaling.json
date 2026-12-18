@@ -1,0 +1,95 @@
+{
+ "warm-0": {
+  "goal": "We find: 5 × 3 = ?",
+  "steps": [
+   "Turn it: 5 × 3 = 3 × 5.",
+   "Count in 5s, 3 times: 5, 10, 15.",
+   "That is 3 jumps.",
+   "So 5 × 3 = 15."
+  ],
+  "why": "3 jumps of 5 land on 15.",
+  "say": [
+   "Count in 5s, 3 times.",
+   "5, 10, 15.",
+   "5 × 3 = 15."
+  ],
+  "answer": "5 × 3 = 15."
+ },
+ "exit-1": {
+  "goal": "We decide: is Tiny right that 3 times as many as 4 is 7?",
+  "steps": [
+   "3 times as many as 4 means 3 groups of 4.",
+   "Count in 4s, 3 times: 4, 8, 12. 3 × 4 = 12.",
+   "7 is 4 + 3. That is 3 more, not 3 times.",
+   "So circle No. 3 times as many as 4 is 12."
+  ],
+  "why": "3 × 4 = 12. Tiny added 3 instead of multiplying.",
+  "say": [
+   "3 × 4 = 12.",
+   "7 is 3 more.",
+   "Tiny is not right."
+  ],
+  "answer": "No. 3 × 4 = 12. 7 is 3 more, not 3 times."
+ },
+ "ido-0": {
+  "goal": "We find: how many snowballs Ahmed has. Talal has 3. Ahmed has twice as many.",
+  "steps": [
+   "Talal: 1 part of 3.",
+   "Twice as many: Ahmed has 2 parts of 3.",
+   "Count in 3s, 2 times: 3, 6.",
+   "So 2 × 3 = 6. Ahmed has 6 snowballs."
+  ],
+  "why": "2 equal parts of 3 make 6.",
+  "say": [
+   "Twice is 2 equal parts.",
+   "2 × 3 = 6.",
+   "Ahmed has 6."
+  ],
+  "answer": "2 × 3 = 6. Ahmed has 6 snowballs."
+ },
+ "ido-1": {
+  "goal": "We find: how many stickers Rashid has. Amna has 10. Rashid has 3 times as many.",
+  "steps": [
+   "Amna: 1 part of 10.",
+   "3 times as many: Rashid has 3 parts of 10.",
+   "Count in 10s, 3 times: 10, 20, 30.",
+   "So 3 × 10 = 30. Rashid has 30 stickers."
+  ],
+  "why": "3 equal parts of 10 make 30.",
+  "say": [
+   "3 × 10 = 30.",
+   "Rashid has 30 stickers."
+  ],
+  "answer": "3 × 10 = 30. Rashid has 30 stickers."
+ },
+ "wedo-1": {
+  "goal": "We find: how many pink balloons. 3 purple. 4 times as many pink.",
+  "steps": [
+   "Purple: 1 part of 3.",
+   "4 times as many: pink is 4 parts of 3.",
+   "Count in 3s, 4 times: 3, 6, 9, 12.",
+   "So 4 × 3 = 12. There are 12 pink balloons."
+  ],
+  "why": "4 equal parts of 3 make 12.",
+  "say": [
+   "4 × 3 = 12.",
+   "There are 12 pink balloons."
+  ],
+  "answer": "There are 12 pink balloons."
+ },
+ "youdo-2": {
+  "goal": "We find: how many cards Laith has. Saad has 4. Laith has 3 times as many.",
+  "steps": [
+   "Saad: 1 part of 4.",
+   "3 times as many: Laith has 3 parts of 4.",
+   "Count in 4s, 3 times: 4, 8, 12.",
+   "So 3 × 4 = 12. Laith has 12 cards."
+  ],
+  "why": "3 equal parts of 4 make 12.",
+  "say": [
+   "3 × 4 = 12.",
+   "Laith has 12 cards."
+  ],
+  "answer": "Laith has 12 cards."
+ }
+}

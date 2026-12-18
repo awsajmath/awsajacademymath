@@ -308,5 +308,20 @@
   ],
   "answer": "I drew a closed shape with 4 straight sides that are not all equal: a quadrilateral, not a square.",
   "note": "Key and guide say not a square means sides not all equal; a rhombus with no right angles (4 equal sides) is also a quadrilateral that is not a square, so accept it too."
+ },
+ "warm-0": {
+  "goal": "We find: 6 × 2 = ?",
+  "steps": [
+   "Count in 2s, 6 times: 2, 4, 6, 8, 10, 12.",
+   "That is 6 jumps.",
+   "So 6 × 2 = 12."
+  ],
+  "why": "6 jumps of 2 land on 12.",
+  "say": [
+   "Count in 2s, 6 times.",
+   "2, 4, 6, 8, 10, 12.",
+   "6 × 2 = 12."
+  ],
+  "answer": "6 × 2 = 12."
  }
 }

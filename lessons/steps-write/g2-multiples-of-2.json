@@ -118,5 +118,51 @@
    "Circle 30 and 70."
   ],
   "answer": "30 and 70 are multiples of 10."
+ },
+ "ido-1": {
+  "goal": "We find: how many groups of 2 in 16 counters.",
+  "steps": [
+   "Make groups of 2: 2, 4, 6, 8, 10, 12, 14, 16.",
+   "Count the groups: 8. None are left over.",
+   "8 × 2 = 16.",
+   "So there are 8 groups of 2. 16 is a multiple of 2."
+  ],
+  "why": "16 makes groups of 2 with none left over.",
+  "say": [
+   "8 × 2 = 16.",
+   "16 is a multiple of 2."
+  ],
+  "answer": "8 groups of 2. 8 × 2 = 16. 16 is a multiple of 2."
+ },
+ "youdo-5": {
+  "goal": "We find: 2 × 6 and 2 × 15 from facts we know.",
+  "steps": [
+   "6 is 1 more than 5. 2 × 5 = 10, then add one more 2.",
+   "2 × 6 = 10 + 2 = 12.",
+   "15 is 10 and 5. 2 × 10 = 20 and 2 × 5 = 10.",
+   "So 2 × 6 = 10 + 2 = 12 and 2 × 15 = 20 + 10 = 30."
+  ],
+  "why": "6 twos are 5 twos and 1 more. 15 twos are 10 twos and 5 twos.",
+  "say": [
+   "10 + 2 = 12.",
+   "20 + 10 = 30."
+  ],
+  "answer": "2 × 6 = 10 + 2 = 12. 2 × 15 = 20 + 10 = 30."
+ },
+ "youdo-7": {
+  "goal": "We decide: true or false. Then we finish the sentence about 19.",
+  "steps": [
+   "2 × 8: count in 2s, 8 times: 2, 4, 6, 8, 10, 12, 14, 16. True.",
+   "2 × 9: count in 2s, 9 times: 18. It is 18, not 19. False.",
+   "19 ends in 9. 9 is odd, so 19 is odd.",
+   "So 2 × 8 = 16: True. 2 × 9 is 18: False. 19 is odd."
+  ],
+  "why": "A multiple of 2 is always even. 19 is odd.",
+  "say": [
+   "2 × 8 = 16 is true.",
+   "2 × 9 = 18, not 19.",
+   "19 is odd."
+  ],
+  "answer": "True. False (2 × 9 = 18). 19 is odd, so it is not a multiple of 2."
  }
 }

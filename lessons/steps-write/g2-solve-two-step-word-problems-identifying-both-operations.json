@@ -13,5 +13,21 @@
    "It is 75 dirhams."
   ],
   "answer": "The total is 75 dirhams."
+ },
+ "warm-0": {
+  "goal": "We find: 2 × 6 = ?",
+  "steps": [
+   "Turn it: 2 × 6 = 6 × 2.",
+   "Count in 2s, 6 times: 2, 4, 6, 8, 10, 12.",
+   "That is 6 jumps.",
+   "So 2 × 6 = 12."
+  ],
+  "why": "6 jumps of 2 land on 12.",
+  "say": [
+   "Count in 2s, 6 times.",
+   "2, 4, 6, 8, 10, 12.",
+   "2 × 6 = 12."
+  ],
+  "answer": "2 × 6 = 12."
  }
 }
