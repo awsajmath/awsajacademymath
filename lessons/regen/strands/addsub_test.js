@@ -703,3 +703,41 @@ S.addsub_kparts = function (p, H) {
 Object.assign(module.exports.params, { addsub_kparts: [{ form: 'hoops', set: 'fruit' }, { form: 'hoops', set: 'hoop', zero: 1 }, { form: 'hoops', set: 'counters' }, { form: 'rows', set: 'log' }, { form: 'rows', set: 'sky' },
   { form: 'model', orient: 'bottom', show: 'numbers', ask: 'whole' }, { form: 'model', orient: 'side', show: 'numbers', ask: 'whole' }, { form: 'model', set: 'animals', ask: 'whole' }, { form: 'model', draw: 1, ask: 'whole' }, { form: 'model', set: 'fruit', ask: 'all' }] });
 module.exports.pages.push([[{ type: 'addsub_kparts', params: { grade: 'K', form: 'hoops', set: 'fruit' } }], { count: 6, level: 'mixed' }]);
+
+// PK: count, draw and circle how many. Counts come from the picture; the numbers the prompt gives are checked against it.
+S.addsub_pk = function (p, H) {
+  const pic = p.picture, q = p.prompt, red = H.countFill(pic, RED), yel = H.countFill(pic, YEL), xs = H.countFill(pic, XS);
+  const objs = countRe(pic, /data-obj="/g), empty = countRe(pic, /data-empty="1"/g), lab = texts(H.part(pic, 'label')).filter((x) => /^\d+$/.test(x)).map(Number);
+  H.ok(xs === 0 && !/data-key=/.test(pic), 'addsub_pk: nothing is drawn yet');
+  let m, ans, w, key = p.meta.keyPicture;
+  if ((m = /^Draw an X on (\d+) \w+\. Circle how many are left\.$/.exec(q))) { w = objs; ans = w - +m[1]; if (key) H.ok(H.countFill(key, XS) === +m[1], 'addsub_pk: the key crosses out'); }
+  else if ((m = /^Draw (\d+) more counters\. Circle how many now\.$/.exec(q))) { H.ok(yel === 0, 'addsub_pk: only the first counters'); ans = w = red + +m[1]; }
+  else if ((m = /^Start with (\d+)\. Add (\d+) more\. Circle how many now\.$/.exec(q))) { H.ok(red === +m[1] && yel === 0, 'addsub_pk: the frame shows the start'); ans = w = red + +m[2]; }
+  else if (/^Count the yellow counters\. Circle how many were added\.$/.test(q)) { ans = yel; w = red + yel; }
+  else if (/^Count the empty circles\. Circle how many were taken away\.$/.test(q)) { ans = empty; w = red + empty; }
+  else if (/^Count all the counters\. Circle how many\.$/.test(q)) { ans = w = red + yel; }
+  else if ((m = /^There (?:is|are) (\d+) \w+\. Draw more \w+ to make (\d+)\. How many\?$/.exec(q))) {
+    H.ok(objs === +m[1] && lab[0] === +m[2], 'addsub_pk: the picture shows the ones there now'); w = +m[2]; ans = w - objs;
+    if (key) H.ok(countRe(key, /data-key="1"/g) === ans, 'addsub_pk: the key draws the new ones');
+  } else if ((m = /^There (?:is|are) (\d+) \w+\. Draw (\d+) more\. How many\?$/.exec(q))) {
+    H.ok(objs === +m[1], 'addsub_pk: the picture shows the ones there now'); ans = w = objs + +m[2];
+    if (key) H.ok(countRe(key, /data-key="1"/g) === +m[2], 'addsub_pk: the key draws the new ones');
+  } else if ((m = /^First (\d+)\. Now (\d+)\. Color yellow counters to make \2\. How many\?$/.exec(q))) {
+    H.ok(red === +m[1] && yel === 0 && lab[0] === +m[2], 'addsub_pk: the frame shows the first ones'); w = +m[2]; ans = w - red;
+  } else if ((m = /^First (\d+)\. Now there (?:is|are) (\d+)\. Draw an X on the ones taken away\. How many\?$/.exec(q))) {
+    H.ok(red === +m[1] && lab[0] === +m[1], 'addsub_pk: the frame shows the first ones'); w = red; ans = w - +m[2];
+    if (key) H.ok(H.countFill(key, XS) === ans, 'addsub_pk: the key crosses out');
+  } else H.ok(false, 'addsub_pk: a known prompt');
+  H.ok(ans > 0 && w <= 10, 'addsub_pk: within 10');
+  const out = { answer: [String(ans)], score: [w <= 5 ? 0 : w <= 8 ? 1 : 2] };
+  if (p.choices) {
+    const c = p.choices;
+    H.ok(c.style === 'circle' && c.items.length === 3 && new Set(c.items).size === 3 && p.frame === '', 'addsub_pk: three different number cards');
+    H.ok(c.items.every((x, i) => i === c.items.indexOf(String(ans)) || c.why[i]), 'addsub_pk: each wrong card names its mistake');
+    out.right = c.items.indexOf(String(ans));
+  } else H.ok(p.frame === '[]', 'addsub_pk: a box for how many');
+  return out;
+};
+Object.assign(module.exports.params, { addsub_pk: [{ form: 'xleft', obj: 'fish' }, { form: 'xleft', obj: 'cookie' }, { form: 'more' }, { form: 'start' }, { form: 'added' }, { form: 'taken' }, { form: 'all' },
+  { form: 'tomake', obj: 'duck' }, { form: 'tomake', obj: 'apple' }, { form: 'objmore', obj: 'apple' }, { form: 'color' }, { form: 'xtaken' }] });
+module.exports.pages.push([[{ type: 'addsub_pk', params: { grade: 'PK', form: 'xleft', obj: 'apple' } }, { type: 'addsub_pk', params: { grade: 'PK', form: 'taken' } }], { count: 6, level: 'mixed' }]);

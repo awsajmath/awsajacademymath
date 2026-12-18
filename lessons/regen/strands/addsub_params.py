@@ -90,6 +90,8 @@ def wording(t, text, answer="", svg=""):
             P["lead"] = _tmpl(first, ["a", "b"])
         elif not re.search(r"\d", first):
             P["lead"] = first.replace("Count the green.", "Count the yellow.")  # the counters are red and yellow
+    elif t == "addsub_pk":
+        P.update(pk_params(text, svg))
     elif t == "addsub_takenow":
         m = re.match(r"\d+ (" + TAKE_OBJ + r")\.", first)
         if m:
@@ -298,4 +300,33 @@ def kparts_params(text, svg):
         P["lead"] = first if "Find the parts" in first else first + " Find the parts and the whole."
     elif re.fullmatch(r"The children sort the fruit\.", first):
         P["lead"] = "The children sort the fruit. Find the parts and the whole."
+    return P
+
+
+PK_OBJ = {"apple": "apple", "bun": "cookie", "fish": "fish", "duck": "duck", "cookie": "cookie", "frog": "frog"}
+
+
+def pk_params(text, svg):
+    """addsub_pk (round 4): the PK form from its own words, the object, and the level from the whole (3 to 5, 6 to 8,
+    9 or 10). The whole is the biggest number in the words and the cards, or the start and the more added together."""
+    P, first = {}, _first(text)
+    forms = [(r"^Draw an X on \d+", "xleft"), (r"^Draw \d+ more counters", "more"), (r"^Start with \d+\. Add", "start"),
+             (r"yellow counters\. Circle how many were added", "added"), (r"empty circles", "taken"), (r"^Count all the counters", "all"),
+             (r"Draw more \w+ to make", "tomake"), (r"^There (?:are|is) \d+ \w+\. Draw \d+ more", "objmore"),
+             (r"[Cc]olor yellow counters to make|^Add yellow counters to make", "color"), (r"Draw an X on the ones taken away", "xtaken")]
+    for rx, f in forms:
+        if re.search(rx, first):
+            P["form"] = f
+            break
+    m = re.search(r"\b(apple|bun|fish|duck|cookie|frog)s?\b", first)
+    if m and P.get("form") in ("xleft", "tomake", "objmore"):
+        P["obj"] = PK_OBJ[m.group(1)]
+    nums = [int(x) for x in re.findall(r"\d+", first)]
+    cards = [int(x) for x in re.findall(r"<text[^>]*>\s*(\d+)\s*</text>", svg or "")]
+    if P.get("form") in ("start", "objmore") and len(nums) >= 2:
+        w = nums[0] + nums[1]
+    else:
+        w = max(nums + [x for x in cards if x <= 10] + [0])
+    if w:
+        P["lo"] = 3 if w <= 5 else 6 if w <= 8 else 9
     return P

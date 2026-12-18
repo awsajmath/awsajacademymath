@@ -2226,5 +2226,128 @@
       { label: 'K, the whole is at the bottom', params: { grade: 'K', form: 'model', orient: 'bottom', show: 'numbers', ask: 'whole', tier: 2 }, values: { a: 5, b: 4 }, src: 'KG · Part-whole model · You Do: "The whole is at the bottom. Complete it." (exact)' }]
   });
 
+
+  // ------------------------------------------------------------ 34. PK: count, draw and circle how many (number cards)
+  // "Draw an X on 2 apples. Circle how many are left." "Draw 4 more counters. Circle how many now." "Count the yellow
+  // counters. Circle how many were added." "Count the empty circles. Circle how many were taken away." "Count all the
+  // counters. Circle how many." "Start with 4. Add 3 more. Circle how many now." Three number cards: the answer and two
+  // real mistakes (the other part, the whole). Draw it without cards: "There are 4 ducks. Draw more ducks to make 7.",
+  // "First 6. Now 8. Color yellow counters to make 8.", "First 8. Now there are 6. Draw an X on the ones taken away."
+  // (a box for how many; meta.keyPicture draws the finished picture). P.form: xleft | more | added | taken | all | start |
+  // tomake | objmore ("There are 4 apples. Draw 2 more.") | color | xtaken; P.obj: apple | cookie | fish | duck (xleft, tomake). Tiers by the whole: 2 to 5, 6 to 8, 9, 10.
+  var PK_TIERS = [{ lo: 3, hi: 5, simple: 1 }, { lo: 6, hi: 8, simple: 1 }, { lo: 9, hi: 10, simple: 1 }];
+  var PK_CARD = '#fff3c4';
+  function pkFrame(cells, s, label) {
+    // one ten frame; cells: 'r' red, 'y' yellow, 'd' an empty dashed circle, 'x' red crossed out, '' empty
+    var body = '', x0 = label ? 120 : 2;
+    if (label) body += '<g data-part="label"><text x="56" y="' + (s * 0.95) + '" text-anchor="middle" font-size="64" font-weight="700" ' + F + '>' + label[0] + '</text><text x="56" y="' + (s * 1.85) + '" text-anchor="middle" font-size="28" font-weight="700" ' + F + '>' + label[1] + '</text></g>';
+    body += '<g data-part="frame">';
+    for (var i = 0; i < 10; i++) {
+      var cx = x0 + (i % 5) * s, cy = 2 + Math.floor(i / 5) * s, c = cells[i] || '';
+      body += '<rect x="' + cx + '" y="' + cy + '" width="' + s + '" height="' + s + '" fill="#fffdf5" stroke="#222" stroke-width="2.5"/>';
+      if (c === 'r' || c === 'x') body += counter(cx + s / 2, cy + s / 2, s, RED) + (c === 'x' ? cross(cx + s / 2, cy + s / 2, s) : '');
+      else if (c === 'y') body += counter(cx + s / 2, cy + s / 2, s, YEL);
+      else if (c === 'd') body += '<circle data-empty="1" cx="' + (cx + s / 2) + '" cy="' + (cy + s / 2) + '" r="' + (s * 0.36) + '" fill="none" stroke="#999" stroke-width="3" stroke-dasharray="6 5"/>';
+    }
+    return { svg: body + '</g>', w: x0 + 5 * s + 4, h: 2 * s + 4 };
+  }
+  function pkObjects(kind, n, marks, s, label) {
+    // n objects in rows of 5; marks[i]: 'x' crossed out, 'k' added in the key (drawn by the student)
+    var body = '', x0 = label ? 130 : 4;
+    if (label) body += '<g data-part="label"><text x="60" y="' + (s * 1.0) + '" text-anchor="middle" font-size="64" font-weight="700" ' + F + '>' + label[0] + '</text><text x="60" y="' + (s * 1.8) + '" text-anchor="middle" font-size="28" font-weight="700" ' + F + '>' + label[1] + '</text></g>';
+    body += '<g data-part="objs">';
+    for (var i = 0; i < n; i++) {
+      var x = x0 + (i % 5) * s * 1.12 + s / 2, y = 4 + Math.floor(i / 5) * s * 1.1 + s / 2, m = marks[i] || '';
+      body += (m === 'k' ? '<g data-key="1">' : '') + Regen.drawObj(kind, x, y, s) + (m === 'k' ? '</g>' : '') + (m === 'x' ? cross(x, y, s) : '');
+    }
+    return { svg: body + '</g>', w: x0 + 5 * s * 1.12 + 6, h: Math.ceil(n / 5) * s * 1.1 + 8 };
+  }
+  function pkCards(nums, y, s) {
+    var body = '<g data-part="cards">';
+    nums.forEach(function (v, i) {
+      var x = 10 + i * (s + 34);
+      body += '<rect x="' + x + '" y="' + y + '" width="' + s + '" height="' + (s * 1.15) + '" rx="10" fill="' + PK_CARD + '" stroke="#222" stroke-width="3"/>' +
+        '<text x="' + (x + s / 2) + '" y="' + (y + s * 0.82) + '" text-anchor="middle" font-size="' + (s * 0.66) + '" font-weight="700" ' + F + '>' + v + '</text>';
+    });
+    return body + '</g>';
+  }
+  function pkScene(v, P, key) {
+    var f = P.form || 'xleft', s = 62, top, cells = [], i, marks = [];
+    if (f === 'xleft' || f === 'tomake' || f === 'objmore') {
+      if (f === 'xleft') for (i = 0; i < v.w; i++) marks.push(key && i >= v.w - v.k ? 'x' : '');
+      var n = f === 'xleft' ? v.w : (key ? v.w : v.w - v.k);
+      if (f !== 'xleft') for (i = 0; i < n; i++) marks.push(i >= v.w - v.k ? 'k' : '');
+      top = pkObjects(P.obj || 'apple', n, marks, 58, f === 'tomake' ? [v.w, 'now'] : null);
+    } else {
+      for (i = 0; i < 10; i++) {
+        var c = '';
+        if (f === 'all' || f === 'added') c = i < v.w - v.k ? 'r' : i < v.w ? 'y' : '';
+        else if (f === 'taken') c = i < v.w - v.k ? 'r' : i < v.w ? 'd' : '';
+        else if (f === 'more' || f === 'start') c = i < v.w - v.k ? 'r' : i < v.w && key ? 'y' : '';
+        else if (f === 'color') c = i < v.w - v.k ? 'r' : i < v.w && key ? 'y' : '';
+        else if (f === 'xtaken') c = i < v.w ? (key && i >= v.w - v.k ? 'x' : 'r') : '';
+        cells.push(c);
+      }
+      top = pkFrame(cells, s, f === 'color' ? [v.w, 'now'] : f === 'xtaken' ? [v.w, 'first'] : null);
+    }
+    var body = top.svg, W = top.w, H = top.h;
+    if (v.cards) { body += pkCards(v.cards, H + 18, 78); W = Math.max(W, 10 + 3 * 112); H += 18 + 78 * 1.15 + 4; }
+    return svgWrap(Math.ceil(W), Math.ceil(H), body, 'count and circle');
+  }
+  Regen.register('addsub_pk', {
+    label: 'PK: count, draw and circle how many', grades: ['PK'],
+    defaults: { PK: 1 },
+    tiers: function () { return PK_TIERS; },
+    pick: function (r, t, P) {
+      var f = P.form || 'xleft';
+      for (var tries = 0; tries < 300; tries++) {
+        var w = ri(r, t.lo, t.hi), k = ri(r, 1, w - 1), rest = w - k;
+        if (k === rest && r() < 0.8) continue;
+        var v = { w: w, k: k };
+        if (['tomake', 'color', 'xtaken', 'objmore'].indexOf(f) < 0) {
+          var right = f === 'xleft' ? rest : f === 'added' || f === 'taken' ? k : w, other = f === 'xleft' ? [k, w] : f === 'added' || f === 'taken' ? [rest, w] : [rest, k];
+          if (other[0] === right || other[1] === right || other[0] === other[1]) continue;
+          v.cards = K.shuffle(r, [right].concat(other));
+        }
+        return v;
+      }
+      throw new Error('addsub_pk');
+    },
+    build: function (v, P) {
+      var f = P.form || 'xleft', obj = P.obj || 'apple', w = v.w, k = v.k, rest = w - k, noun = function (n) { return Regen.objNoun(obj, n); };
+      var Q = {
+        xleft: ['Draw an X on ' + k + ' ' + noun(k) + '. Circle how many are left.', rest, 'Draw ' + k + ' X.', 'Count the ones with no X.'],
+        more: ['Draw ' + k + ' more counters. Circle how many now.', w, 'Draw ' + k + ' more.', 'Count them all.'],
+        start: ['Start with ' + rest + '. Add ' + k + ' more. Circle how many now.', w, 'Add ' + k + ' more.', 'Count them all.'],
+        added: ['Count the yellow counters. Circle how many were added.', k, 'Find the yellow ones.', 'Count only the yellow.'],
+        taken: ['Count the empty circles. Circle how many were taken away.', k, 'Find the empty circles.', 'Count only the empty circles.'],
+        all: ['Count all the counters. Circle how many.', w, 'Count the red.', 'Count on the yellow.'],
+        tomake: ['There ' + (rest === 1 ? 'is 1 ' : 'are ' + rest + ' ') + noun(rest) + '. Draw more ' + noun(2) + ' to make ' + w + '.', k, 'Count on from ' + rest + ' to ' + w + '.', 'Count what you drew.'],
+        objmore: ['There ' + (rest === 1 ? 'is 1 ' : 'are ' + rest + ' ') + noun(rest) + '. Draw ' + k + ' more.', w, 'Draw ' + k + ' more.', 'Count them all.'],
+        color: ['First ' + rest + '. Now ' + w + '. Color yellow counters to make ' + w + '.', k, 'Count on from ' + rest + ' to ' + w + '.', 'Count the yellow ones.'],
+        xtaken: ['First ' + w + '. Now there are ' + rest + '. Draw an X on the ones taken away.', k, 'Count back from ' + w + ' to ' + rest + '.', 'Count the X.']
+      }[f];
+      var ansN = Q[1], cards = !!v.cards, meta = { w: w, k: k, max: w };
+      var why = {}; why[w] = 'counted them all'; why[k] = f === 'xleft' ? 'counted the ones with an X' : 'counted the ones added or taken'; why[rest] = f === 'xleft' ? '' : 'counted the first ones only';
+      var core = {
+        prompt: Q[0] + (cards ? '' : ' How many?'), frame: cards ? '' : '[]', picture: pkScene(v, P, false),
+        steps: [{ text: Q[2], change: f === 'xleft' || f === 'xtaken' ? k + ' X' : f === 'tomake' || f === 'objmore' || f === 'more' || f === 'start' || f === 'color' ? k + ' more' : 'count', say: 'Touch each one as you count.' },
+          { text: Q[3], change: String(ansN), say: 'Say the numbers with me.' },
+          { text: cards ? 'Circle the number.' : 'Write how many.', change: String(ansN), say: 'The answer is ' + ansN + '.' }],
+        mistake: (ansN === w ? k : w) + ' = ' + (ansN === w ? 'counted only one part.' : 'counted them all.'), meta: meta
+      };
+      if (cards) {
+        core.ans = [String(ansN)];
+        core.choices = { style: 'circle', items: v.cards.map(String), right: v.cards.indexOf(ansN), why: v.cards.map(function (x) { return x === ansN ? '' : String(x) + ' = ' + (why[x] || 'counted wrong') + '.'; }) };
+        core.picture = pkScene(Object.assign({}, v, { cards: null }), P, false);
+      } else core.ans = [String(ansN)];
+      if (['more', 'start', 'xleft', 'tomake', 'objmore', 'color', 'xtaken'].indexOf(f) >= 0) meta.keyPicture = pkScene(Object.assign({}, v, { cards: null }), P, true);
+      return core;
+    },
+    demo: [
+      { label: 'PK, Draw an X on 4 fish', params: { grade: 'PK', form: 'xleft', obj: 'fish', tier: 2 }, values: { w: 10, k: 4, cards: [4, 6, 10] }, src: 'PK4 · Take away · You Do: "Draw an X on 4 fish. Circle how many are left." (exact)' },
+      { label: 'PK, Draw more ducks to make 7', params: { grade: 'PK', form: 'tomake', obj: 'duck', tier: 1 }, values: { w: 7, k: 3 }, src: 'PK4 · How many did I add? · You Do: "There are 4 ducks. Draw more ducks to make 7." (exact)' }]
+  });
+
   if (typeof module !== 'undefined' && module.exports) module.exports = { strand: 'addsub' };
 })(typeof window !== 'undefined' ? window : this);
