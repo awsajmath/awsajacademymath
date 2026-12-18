@@ -1,0 +1,65 @@
+{
+ "warm-0": {
+  "goal": "We find: 40 + 30 = ?",
+  "steps": [
+   "40 is 4 tens. 30 is 3 tens.",
+   "Think 4 + 3 = 7.",
+   "7 tens is 70.",
+   "So 40 + 30 = 70."
+  ],
+  "why": "4 + 3 = 7, so 4 tens + 3 tens = 7 tens.",
+  "say": [
+   "40 is 4 tens.",
+   "30 is 3 tens.",
+   "4 + 3 = 7.",
+   "40 + 30 = 70."
+  ],
+  "answer": "40 + 30 = 70."
+ },
+ "pre-0": {
+  "goal": "We find: 100 + 900 = ?",
+  "steps": [
+   "100 is 1 hundred. 900 is 9 hundreds.",
+   "Think 1 + 9 = 10.",
+   "10 hundreds is 1,000.",
+   "So 100 + 900 = 1,000."
+  ],
+  "why": "1 + 9 = 10, so 1 hundred + 9 hundreds = 10 hundreds.",
+  "say": [
+   "100 is 1 hundred.",
+   "900 is 9 hundreds.",
+   "1 + 9 = 10.",
+   "100 + 900 = 1,000."
+  ],
+  "answer": "100 + 900 = 1,000."
+ },
+ "warm-2": {
+  "goal": "We find: the minutes in 1 hour.",
+  "steps": [
+   "The long hand goes round once in 1 hour.",
+   "Count in 5s round the clock: 5, 10, 15 ... 60.",
+   "So 1 hour = 60 minutes."
+  ],
+  "why": "12 jumps of 5 minutes take the long hand all the way round: 60.",
+  "say": [
+   "The long hand goes round once.",
+   "Count in 5s.",
+   "1 hour is 60 minutes."
+  ],
+  "answer": "1 hour = 60 minutes."
+ },
+ "pre-2": {
+  "goal": "We find: 1 kg = ? g.",
+  "steps": [
+   "Think of 1 kg as 10 equal parts of 100 g.",
+   "Count the parts in 100s.",
+   "So 1 kg = 1,000 g."
+  ],
+  "why": "Kilo means 1,000, so 1 kg = 1,000 g.",
+  "say": [
+   "1 kg = 1,000 g.",
+   "Kilo means 1,000."
+  ],
+  "answer": "1 kg = 1,000 g."
+ }
+}

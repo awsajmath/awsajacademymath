@@ -1,0 +1,65 @@
+{
+ "warm-2": {
+  "goal": "We find: the next number in 5s: 10, 15, ?",
+  "steps": [
+   "Read 10, 15.",
+   "Each jump is +5.",
+   "Jump +5 from 15: 20.",
+   "So 10, 15, 20."
+  ],
+  "why": "15 and 5 more is 20.",
+  "say": [
+   "Count in 5s: 5 more each time.",
+   "10, 15, 20."
+  ],
+  "answer": "The next number is 20."
+ },
+ "warm-0": {
+  "goal": "We find: 10 + 7 = ?",
+  "steps": [
+   "10 is one full ten.",
+   "Add 7 more ones.",
+   "1 ten and 7 ones is 17.",
+   "So 10 + 7 = 17."
+  ],
+  "why": "17 is 1 ten and 7 ones.",
+  "say": [
+   "10 is one full ten.",
+   "7 more is 17.",
+   "10 + 7 = 17."
+  ],
+  "answer": "10 + 7 = 17."
+ },
+ "warm-3": {
+  "goal": "We find: 18 − 6 = ?",
+  "steps": [
+   "18 is 10 and 8.",
+   "Think 8 − 6 = 2.",
+   "10 and 2 make 12.",
+   "So 18 − 6 = 12."
+  ],
+  "why": "The 10 stays. 8 − 6 = 2. Check: 12 + 6 = 18.",
+  "say": [
+   "18 is 10 and 8.",
+   "8 − 6 = 2.",
+   "18 − 6 = 12."
+  ],
+  "answer": "18 − 6 = 12."
+ },
+ "pre-1": {
+  "goal": "We find: how many counters?",
+  "steps": [
+   "Touch each counter once.",
+   "Say 1 number for each: 1, 2, 3, 4, 5, 6.",
+   "Keep going: 7, 8, 9, 10.",
+   "So there are 10 counters."
+  ],
+  "why": "One touch, one number. The last number we said was 10.",
+  "say": [
+   "Touch each counter once.",
+   "Say 1 number for each.",
+   "There are 10 counters."
+  ],
+  "answer": "There are 10 counters."
+ }
+}

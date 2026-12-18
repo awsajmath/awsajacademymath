@@ -1,0 +1,49 @@
+{
+ "warm-0": {
+  "goal": "We find: 7 + 7 = ?",
+  "steps": [
+   "Start at 7.",
+   "7 and 3 make 10. 7 is 3 and 4.",
+   "10 and 4 more is 14.",
+   "So 7 + 7 = 14."
+  ],
+  "why": "7 + 7 is a double. We made 10 first. 10 and 4 make 14.",
+  "say": [
+   "7 and 3 make 10.",
+   "7 is 3 and 4.",
+   "10 and 4 is 14."
+  ],
+  "answer": "7 + 7 = 14."
+ },
+ "warm-3": {
+  "goal": "We find: 15 − 5 = ?",
+  "steps": [
+   "15 is 10 and 5.",
+   "Think 5 − 5 = 0.",
+   "Only the 10 is left.",
+   "So 15 − 5 = 10."
+  ],
+  "why": "The 10 stays. 5 − 5 = 0. Check: 10 + 5 = 15.",
+  "say": [
+   "15 is 10 and 5.",
+   "5 − 5 = 0.",
+   "15 − 5 = 10."
+  ],
+  "answer": "15 − 5 = 10."
+ },
+ "warm-1": {
+  "goal": "We find: 60 = ? tens.",
+  "steps": [
+   "Count in 10s to 60: 10, 20, 30, 40, 50, 60.",
+   "Count the 10s you said.",
+   "So 60 = 6 tens."
+  ],
+  "why": "Each 10 is 1 ten. 10, 20, 30, 40, 50, 60 is 6 tens.",
+  "say": [
+   "Count in 10s.",
+   "Count the 10s to 60.",
+   "60 is 6 tens."
+  ],
+  "answer": "60 = 6 tens."
+ }
+}

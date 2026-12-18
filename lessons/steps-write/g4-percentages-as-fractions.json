@@ -1,0 +1,328 @@
+{
+ "warm-2": {
+  "goal": "We find: 1 fourth of 20.",
+  "steps": [
+   "Draw a bar for 20 in 4 equal parts.",
+   "1 fourth is 1 part. Find 20 ÷ 4 = 5.",
+   "So 1 fourth of 20 is 5."
+  ],
+  "why": "4 equal parts of 5 make 20.",
+  "say": [
+   "1 fourth is 1 part.",
+   "20 ÷ 4 = 5.",
+   "1 fourth of 20 is 5."
+  ],
+  "answer": "1 fourth of 20 is 5."
+ },
+ "warm-1": {
+  "goal": "We find: 37 out of 100 as a percent.",
+  "steps": [
+   "Percent means out of 100.",
+   "37 out of 100 is 37 hundredths.",
+   "So 37 out of 100 = 37%."
+  ],
+  "why": "Percent means out of 100.",
+  "say": [
+   "Percent means out of 100.",
+   "37 out of 100 is 37%."
+  ],
+  "answer": "37 out of 100 = 37%."
+ },
+ "pre-0": {
+  "goal": "We find: the shaded hundredths.",
+  "steps": [
+   "Each small square is 1 hundredth.",
+   "Count the full columns in 10s.",
+   "Count on the small squares in 1s.",
+   "So 21 hundredths are shaded."
+  ],
+  "why": "21 of 100 equal parts are shaded.",
+  "say": [
+   "Columns in 10s.",
+   "Squares in 1s.",
+   "21 hundredths."
+  ],
+  "answer": "21 hundredths are shaded.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "pre-1": {
+  "goal": "We find: 3 tenths = ? hundredths.",
+  "steps": [
+   "Each tenth is a column of 10 hundredths.",
+   "3 tenths is 3 columns.",
+   "Count the columns in 10s.",
+   "So 3 tenths = 30 hundredths."
+  ],
+  "why": "Each tenth is 10 hundredths.",
+  "say": [
+   "1 tenth is 10 hundredths.",
+   "3 tenths is 30 hundredths."
+  ],
+  "answer": "3 tenths = 30 hundredths."
+ },
+ "pre-2": {
+  "goal": "We find: 56 shaded squares as a percent.",
+  "steps": [
+   "Percent means out of 100.",
+   "There are 100 small squares. 56 are shaded.",
+   "So 56 out of 100 = 56%."
+  ],
+  "why": "56 out of 100 is 56 percent.",
+  "say": [
+   "Percent means out of 100.",
+   "56 out of 100 is 56%."
+  ],
+  "answer": "56 out of 100 = 56%."
+ },
+ "ido-0": {
+  "goal": "We find: the shaded part as a fraction and a percent, then simplified.",
+  "steps": [
+   "Count the shaded squares: full columns in 10s.",
+   "Percent means out of 100.",
+   "Half of the square is shaded.",
+   "So 50/100 = 50%, and 50/100 = 1/2."
+  ],
+  "why": "50 out of 100 is 50%, and it is half the square.",
+  "say": [
+   "50 out of 100.",
+   "That is 50%.",
+   "It is 1 half."
+  ],
+  "answer": "50/100 = 50%, and 50/100 = 1/2.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "ido-1": {
+  "goal": "We find: 3 tenths as a percent.",
+  "steps": [
+   "Each part of the bar is 1 tenth: 1 column of 10 hundredths.",
+   "3 tenths is 3 columns. Count them in 10s.",
+   "Percent means out of 100.",
+   "So 3/10 = 30/100 = 30%."
+  ],
+  "why": "3 tenths is 3 columns of a hundred square: 30 hundredths.",
+  "say": [
+   "1 tenth is 10 hundredths.",
+   "3 tenths is 30 hundredths.",
+   "That is 30%."
+  ],
+  "answer": "3/10 = 30/100 = 30%."
+ },
+ "wedo-0": {
+  "goal": "We find: 41% as a fraction, then compare 41% and 41/100.",
+  "steps": [
+   "Percent means out of 100.",
+   "41% is 41 out of 100: 41 hundredths.",
+   "41/100 is 41 hundredths too.",
+   "So 41% = 41/100. Write =."
+  ],
+  "why": "41% and 41/100 are both 41 hundredths.",
+  "say": [
+   "Percent means out of 100.",
+   "41% is 41/100."
+  ],
+  "answer": "41% = 41/100."
+ },
+ "wedo-1": {
+  "goal": "We decide: is Tiny right that 3 tenths is 3%?",
+  "steps": [
+   "3 tenths is 3 columns: 30 hundredths.",
+   "Percent means out of 100. 3% is only 3 small squares.",
+   "30 hundredths is 30 out of 100.",
+   "So circle No. 3/10 = 30/100 = 30%."
+  ],
+  "why": "3 tenths is 30 hundredths, which is 30%.",
+  "say": [
+   "3 tenths is 30 hundredths.",
+   "That is 30%, not 3%."
+  ],
+  "answer": "No. 3/10 = 30/100 = 30%."
+ },
+ "wedo-2": {
+  "goal": "We find: 1 fifth as a percent.",
+  "steps": [
+   "5 equal parts make the whole bar: 100%.",
+   "Each part is 100 ÷ 5.",
+   "Make the denominator 100: 5 × 20 = 100.",
+   "So 1/5 = 20/100 = 20%."
+  ],
+  "why": "5 equal parts make 100%, so each part is 20%.",
+  "say": [
+   "5 parts make 100%.",
+   "1 part is 20%."
+  ],
+  "answer": "1/5 = 20/100 = 20%."
+ },
+ "wedo-3": {
+  "goal": "We find: the numbers in order, smallest first.",
+  "steps": [
+   "Change each to a percent first.",
+   "4/10 = 40%. 42/100 = 42%. 35% and 43% stay.",
+   "Order the percents, smallest first.",
+   "So the order is 35%, 4/10, 42/100, 43%."
+  ],
+  "why": "As percents they are 35%, 40%, 42% and 43%.",
+  "say": [
+   "Change to percents.",
+   "Then order them."
+  ],
+  "answer": "The order is 35%, 4/10, 42/100, 43%.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key (42/100, 35%, 4/10, 43%)."
+ },
+ "youdo-0": {
+  "goal": "We find: 24% as a fraction.",
+  "steps": [
+   "Percent means out of 100.",
+   "24% is 24 out of 100.",
+   "The bottom number is 100.",
+   "So 24% = 24/100."
+  ],
+  "why": "24% is 24 hundredths.",
+  "say": [
+   "Percent means out of 100.",
+   "24% is 24/100."
+  ],
+  "answer": "24% = 24/100."
+ },
+ "youdo-3": {
+  "goal": "We find: <, > or = for each pair.",
+  "steps": [
+   "Change both to hundredths. 50% = 50/100. 50 > 5.",
+   "25% = 25/100. 25 < 50.",
+   "40/100 = 40%. They are the same.",
+   "So 50% > 5/100, 25% < 50/100 and 40/100 = 40%."
+  ],
+  "why": "In hundredths, compare the top numbers.",
+  "say": [
+   "Change to hundredths.",
+   "Then compare."
+  ],
+  "answer": "50% > 5/100, 25% < 50/100 and 40/100 = 40%."
+ },
+ "youdo-6": {
+  "goal": "We decide: who spends more, Jassim or Dana?",
+  "steps": [
+   "Change 1 fifth to a percent.",
+   "Make the denominator 100: 5 × 20 = 100. 1/5 = 20/100 = 20%.",
+   "Jassim spends 20%. Dana spends 30%. 30% > 20%.",
+   "So Dana spends more."
+  ],
+  "why": "1 fifth is 20%, and 30% is more than 20%.",
+  "say": [
+   "1/5 is 20%.",
+   "30% is more.",
+   "Dana spends more."
+  ],
+  "answer": "Dana spends more: 1/5 = 20%, and 30% > 20%."
+ },
+ "exit-0": {
+  "goal": "We find: 24% as a fraction.",
+  "steps": [
+   "Percent means out of 100.",
+   "24% is 24 out of 100.",
+   "Write 24 over 100.",
+   "So 24% = 24/100."
+  ],
+  "why": "24% is 24 hundredths.",
+  "say": [
+   "Percent means out of 100.",
+   "24% is 24/100."
+  ],
+  "answer": "24% = 24/100.",
+  "note": "Empty Exit key; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We decide: is 3 tenths equal to 30%?",
+  "steps": [
+   "Make hundredths: 1 tenth is 10 hundredths.",
+   "3 tenths is 3 columns: 30 hundredths.",
+   "Percent means out of 100: 30 hundredths is 30%.",
+   "So circle Yes. 3/10 = 30/100 = 30%."
+  ],
+  "why": "3 tenths is 30 hundredths, which is 30%.",
+  "say": [
+   "3 tenths is 30 hundredths.",
+   "That is 30%."
+  ],
+  "answer": "Yes. 3/10 = 30/100 = 30%.",
+  "note": "Empty Exit key; the answer is worked out from the guide."
+ },
+ "youdo-1": {
+  "goal": "We find: the shaded part as a fraction and a percent.",
+  "steps": [
+   "Count the shaded columns in 10s.",
+   "There are no extra squares.",
+   "Percent means out of 100.",
+   "So 70/100 = 70%."
+  ],
+  "why": "7 columns are 70 out of 100.",
+  "say": [
+   "Columns in 10s.",
+   "70 out of 100.",
+   "That is 70%."
+  ],
+  "answer": "70/100 = 70%.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "youdo-2": {
+  "goal": "We find: 9 tenths as hundredths and as a percent.",
+  "steps": [
+   "Each tenth is 10 hundredths.",
+   "9 tenths is 9 columns. Count them in 10s.",
+   "Percent means out of 100.",
+   "So 9/10 = 90/100 = 90%."
+  ],
+  "why": "9 tenths is 90 hundredths, which is 90%.",
+  "say": [
+   "1 tenth is 10 hundredths.",
+   "9 tenths is 90 hundredths.",
+   "That is 90%."
+  ],
+  "answer": "9/10 = 90/100 = 90%."
+ },
+ "youdo-4": {
+  "goal": "We decide: which percent is equal to 1 fourth?",
+  "steps": [
+   "4 equal parts make 100%.",
+   "Each part is 100 ÷ 4.",
+   "4%, 14% and 40% read the digits. No.",
+   "So circle c) 25%. 1/4 = 25/100."
+  ],
+  "why": "4 equal parts make 100%, so 1 part is 25%.",
+  "say": [
+   "4 parts make 100%.",
+   "1 part is 25%."
+  ],
+  "answer": "c) 25% is equal to 1 fourth."
+ },
+ "youdo-5": {
+  "goal": "We decide: which fractions are equal to 50%?",
+  "steps": [
+   "50% is half: 50 hundredths.",
+   "A: 50/100. Yes. B: 5/100 is 5%. No.",
+   "C: 1/2. Yes. D: 5/10 is 50 hundredths. Yes.",
+   "So circle A, C and D."
+  ],
+  "why": "50/100, 1/2 and 5/10 are all half.",
+  "say": [
+   "50% is half.",
+   "5/100 is only 5%."
+  ],
+  "answer": "A, C and D (50/100, 1/2 and 5/10) are equal to 50%.",
+  "note": "The fraction cards are only in the picture; they are taken from the guide and key (A 50/100, B 5/100, C 1/2, D 5/10)."
+ },
+ "youdo-7": {
+  "goal": "We decide: is Hamad always right?",
+  "steps": [
+   "Try 37/100: write % after 37. 37/100 = 37%. It works.",
+   "Try 3/10: 3/10 = 30/100 = 30%, not 3%.",
+   "The rule works only when the denominator is 100.",
+   "So circle No. 3/10 is 30%, not 3%."
+  ],
+  "why": "Percent means out of 100, so the top number is the percent only when the bottom is 100.",
+  "say": [
+   "Make the denominator 100 first.",
+   "3/10 is 30%."
+  ],
+  "answer": "No. It works only when the denominator is 100: 3/10 is 30%, not 3%."
+ }
+}

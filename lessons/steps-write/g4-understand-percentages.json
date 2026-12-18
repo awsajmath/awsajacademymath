@@ -1,0 +1,316 @@
+{
+ "warm-2": {
+  "goal": "We find: 1 fourth of 32.",
+  "steps": [
+   "Draw a bar for 32 in 4 equal parts.",
+   "1 fourth is 1 part. Find 32 ÷ 4 = 8.",
+   "So 1 fourth of 32 is 8."
+  ],
+  "why": "4 equal parts of 8 make 32.",
+  "say": [
+   "1 fourth is 1 part.",
+   "32 ÷ 4 = 8.",
+   "1 fourth of 32 is 8."
+  ],
+  "answer": "1 fourth of 32 is 8."
+ },
+ "warm-1": {
+  "goal": "We find: 7 tenths as a decimal.",
+  "steps": [
+   "Tenths go in the first place after the decimal point.",
+   "There are no ones, so write 0 in the ones place.",
+   "So 7 tenths = 0.7."
+  ],
+  "why": "7 tenths is 7 of 10 equal parts, less than 1 whole.",
+  "say": [
+   "Tenths come first after the point.",
+   "7 tenths is 0.7."
+  ],
+  "answer": "7 tenths = 0.7."
+ },
+ "pre-0": {
+  "goal": "We find: how many small squares out of 100 are shaded.",
+  "steps": [
+   "Count the full columns in 10s.",
+   "Count on the small squares in 1s.",
+   "So 23 out of 100 are shaded."
+  ],
+  "why": "2 columns and 3 squares are 23 out of 100.",
+  "say": [
+   "Columns in 10s.",
+   "Squares in 1s.",
+   "23 out of 100."
+  ],
+  "answer": "23 out of 100 are shaded.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "pre-2": {
+  "goal": "We find: 3 full columns as a fraction.",
+  "steps": [
+   "Each column is 10 small squares out of 100.",
+   "3 columns: count in 10s.",
+   "Each column is also 1 tenth.",
+   "So 30/100 is shaded: that is 3/10."
+  ],
+  "why": "3 columns are 30 hundredths, which is 3 tenths.",
+  "say": [
+   "Each column is 10 hundredths.",
+   "3 columns is 30/100."
+  ],
+  "answer": "30/100 (or 3/10) is shaded."
+ },
+ "ido-0": {
+  "goal": "We find: the percent that is shaded.",
+  "steps": [
+   "Count the full columns in 10s.",
+   "Count on the small squares in 1s.",
+   "Percent means out of 100.",
+   "So 49 parts out of 100 are shaded: 49%."
+  ],
+  "why": "4 columns are 40% and 9 squares are 9%.",
+  "say": [
+   "Columns in 10s.",
+   "Squares in 1s.",
+   "49 out of 100 is 49%."
+  ],
+  "answer": "49 parts out of 100 are shaded: 49%.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "ido-1": {
+  "goal": "We find: the percent that is shaded.",
+  "steps": [
+   "The whole bar is 100%.",
+   "It has 10 equal parts: share 100% into 10 equal parts.",
+   "Count the shaded parts. Count in 10s.",
+   "So each part is 10%, and 6 parts are 60%."
+  ],
+  "why": "10 equal parts of 100% are 10% each, so 6 parts are 60%, not 6%.",
+  "say": [
+   "The bar is 100%.",
+   "Each part is 10%.",
+   "6 parts are 60%."
+  ],
+  "answer": "Each part is 10%. 6 parts are 60%, not 6%."
+ },
+ "wedo-0": {
+  "goal": "We find: how to shade 74% of the hundred square.",
+  "steps": [
+   "Percent means out of 100: 74% is 74 squares.",
+   "Shade full columns first: count in 10s.",
+   "Then shade small squares in 1s.",
+   "So shade 7 full columns and 4 more squares."
+  ],
+  "why": "74% = 70% + 4%: 7 columns and 4 squares.",
+  "say": [
+   "74 out of 100.",
+   "Columns first, then squares."
+  ],
+  "answer": "74% = 7 full columns and 4 more squares."
+ },
+ "wedo-1": {
+  "goal": "We decide: is Tiny right that 6 out of 10 parts is 6%?",
+  "steps": [
+   "The bar is 100%. It has 10 equal parts.",
+   "Each part is 10%.",
+   "Count the 6 shaded parts in 10s.",
+   "So circle No. The bar shows 60%."
+  ],
+  "why": "Each part of a 10-part bar is 10%, so 6 parts are 60%.",
+  "say": [
+   "Each part is 10%.",
+   "6 parts are 60%."
+  ],
+  "answer": "No. Each part is 10%, so the bar shows 60%."
+ },
+ "wedo-2": {
+  "goal": "We find: the percent shaded and the percent not shaded.",
+  "steps": [
+   "Count the shaded squares: columns in 10s, then 1s.",
+   "That is 65 out of 100: 65%.",
+   "The whole is 100%.",
+   "So shaded 65%. Not shaded: 100% − 65% = 35%."
+  ],
+  "why": "65% and 35% make 100%, the whole.",
+  "say": [
+   "The whole is 100%.",
+   "65% and 35% make 100%."
+  ],
+  "answer": "Shaded 65%. Not shaded 35%.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "wedo-3": {
+  "goal": "We decide: which bar shows 50%?",
+  "steps": [
+   "50% is half of the bar.",
+   "Top: 5 of 10 parts shaded. Half. Yes.",
+   "Middle: 4 of 4 parts shaded. All of it. No.",
+   "Bottom: 1 of 2 parts shaded. Half. Yes.",
+   "So circle d) the top and bottom bars."
+  ],
+  "why": "5 of 10 parts and 1 of 2 parts are both half.",
+  "say": [
+   "50% is half.",
+   "Check each bar."
+  ],
+  "answer": "d) The top and bottom bars show 50%.",
+  "note": "The bars are only in the picture; they are taken from the guide and key."
+ },
+ "youdo-0": {
+  "goal": "We find: the percent that is shaded.",
+  "steps": [
+   "Count the full columns in 10s.",
+   "Count on the small squares in 1s.",
+   "Percent means out of 100.",
+   "So 28 parts out of 100 are shaded: 28%."
+  ],
+  "why": "2 columns and 8 squares are 28 out of 100.",
+  "say": [
+   "Columns in 10s.",
+   "Squares in 1s.",
+   "28 out of 100 is 28%."
+  ],
+  "answer": "28 parts out of 100 are shaded: 28%.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "youdo-3": {
+  "goal": "We find: how to shade 45% of the hundred square.",
+  "steps": [
+   "Percent means out of 100: 45% is 45 squares.",
+   "Shade full columns first: count in 10s.",
+   "Then shade small squares in 1s.",
+   "So shade 4 columns and 5 squares."
+  ],
+  "why": "45% = 40% + 5%: 4 columns and 5 squares.",
+  "say": [
+   "45 out of 100.",
+   "Columns first, then squares."
+  ],
+  "answer": "45% = 4 columns and 5 squares."
+ },
+ "youdo-6": {
+  "goal": "We find: how many seats are full.",
+  "steps": [
+   "The plane has 100 seats: the whole is 100%.",
+   "15% are empty: 15 seats.",
+   "Take the empty seats from 100: 100 − 15.",
+   "So 85 seats are full."
+  ],
+  "why": "100 − 15 = 85, so 85% of the seats are full.",
+  "say": [
+   "100 seats is 100%.",
+   "15 are empty.",
+   "85 are full."
+  ],
+  "answer": "85 seats are full (85%)."
+ },
+ "exit-0": {
+  "goal": "We find: the percent shaded when 24 squares are shaded.",
+  "steps": [
+   "Percent means out of 100.",
+   "24 of 100 squares are shaded.",
+   "So 24% is shaded."
+  ],
+  "why": "24 out of 100 is 24%.",
+  "say": [
+   "Percent means out of 100.",
+   "24 out of 100 is 24%."
+  ],
+  "answer": "24% is shaded.",
+  "note": "Empty Exit key; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: the percent shaded when 3 of 10 parts are shaded.",
+  "steps": [
+   "The bar is 100%. It has 10 equal parts.",
+   "Each part is 10%.",
+   "Count the 3 shaded parts in 10s.",
+   "So 30% is shaded."
+  ],
+  "why": "Each part is 10%, so 3 parts are 30%.",
+  "say": [
+   "Each part is 10%.",
+   "3 parts are 30%."
+  ],
+  "answer": "30% is shaded.",
+  "note": "Empty Exit key; the answer is worked out from the guide."
+ },
+ "youdo-1": {
+  "goal": "We find: the percent that is shaded.",
+  "steps": [
+   "Count the full columns in 10s.",
+   "There are no extra squares.",
+   "Percent means out of 100.",
+   "So 90% is shaded."
+  ],
+  "why": "9 full columns are 90 out of 100.",
+  "say": [
+   "Columns in 10s.",
+   "90 out of 100 is 90%."
+  ],
+  "answer": "90% is shaded.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "youdo-2": {
+  "goal": "We find: the percent that is shaded.",
+  "steps": [
+   "Each part is 10%.",
+   "Count the shaded parts.",
+   "Count them in 10s.",
+   "So 30% is shaded."
+  ],
+  "why": "3 parts of 10% each make 30%.",
+  "say": [
+   "Each part is 10%.",
+   "3 parts are 30%."
+  ],
+  "answer": "30% is shaded.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "youdo-4": {
+  "goal": "We decide: is each one true or false?",
+  "steps": [
+   "100% is all of it, the whole. True.",
+   "50% is 50 out of 100, half. True.",
+   "3 tenths is 30 hundredths: 30%, not 3%. False.",
+   "So circle True, True, False."
+  ],
+  "why": "100% is the whole, 50% is half and 3 tenths is 30%.",
+  "say": [
+   "100% is the whole.",
+   "50% is half.",
+   "3 tenths is 30%."
+  ],
+  "answer": "100% is the whole is true; 50% is half is true; 3 tenths is 3% is false (3 tenths = 30%)."
+ },
+ "youdo-5": {
+  "goal": "We decide: which pictures show 25%?",
+  "steps": [
+   "Top: 1 of 4 equal parts. 100 ÷ 4 = 25. Yes.",
+   "Middle: 25 of 100 parts. Yes.",
+   "Bottom: 2 of 10 parts: 20%. No.",
+   "So circle the top and the middle."
+  ],
+  "why": "1 of 4 parts and 25 of 100 parts are both 25%.",
+  "say": [
+   "Is it 25 out of 100?",
+   "1 of 4 parts is 25%."
+  ],
+  "answer": "The top and the middle show 25%.",
+  "note": "The pictures are only in the picture; they are taken from the guide and key."
+ },
+ "youdo-7": {
+  "goal": "We decide: is Hamad right that 7 parts of a 10-part bar is 7%?",
+  "steps": [
+   "The bar is 100%. It has 10 equal parts.",
+   "Each part is 10%.",
+   "Count the 7 parts in 10s.",
+   "So circle No. 7 parts are 70%."
+  ],
+  "why": "Each part is 10%, so 7 parts are 70%.",
+  "say": [
+   "Each part is 10%.",
+   "7 parts are 70%."
+  ],
+  "answer": "No. Each part is 10%, so 7 parts are 70%."
+ }
+}

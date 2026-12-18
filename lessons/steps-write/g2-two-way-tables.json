@@ -1,0 +1,65 @@
+{
+ "warm-1": {
+  "goal": "We find: how many sides a hexagon has.",
+  "steps": [
+   "Put a finger on one side. Mark it.",
+   "Count each side once: 1, 2, 3, 4, 5, 6.",
+   "Stop when you get back to the mark.",
+   "So a hexagon has 6 sides."
+  ],
+  "why": "A hexagon is a flat shape with 6 straight sides.",
+  "say": [
+   "A hexagon has",
+   "6 straight sides."
+  ],
+  "answer": "A hexagon has 6 sides."
+ },
+ "warm-0": {
+  "goal": "We find: 7 + 8 = ?",
+  "steps": [
+   "Start at 8, the bigger number.",
+   "8 and 2 make 10. 7 is 2 and 5.",
+   "10 and 5 more is 15.",
+   "So 7 + 8 = 15."
+  ],
+  "why": "We made 10 first. 10 and 5 make 15.",
+  "say": [
+   "8 and 2 make 10.",
+   "7 is 2 and 5.",
+   "10 and 5 is 15."
+  ],
+  "answer": "7 + 8 = 15."
+ },
+ "pre-1": {
+  "goal": "We find: 12 + 7 = ?",
+  "steps": [
+   "12 is 10 and 2.",
+   "Think 2 + 7 = 9.",
+   "10 and 9 make 19.",
+   "So 12 + 7 = 19."
+  ],
+  "why": "The 10 stays. 2 + 7 = 9.",
+  "say": [
+   "12 is 10 and 2.",
+   "2 + 7 = 9.",
+   "12 + 7 = 19."
+  ],
+  "answer": "12 + 7 = 19."
+ },
+ "pre-2": {
+  "goal": "We find: 10 − 5 = ?",
+  "steps": [
+   "Show 10 on the ten frame.",
+   "Take away 5.",
+   "Count what is left: 1, 2, 3, 4, 5.",
+   "So 10 − 5 = 5."
+  ],
+  "why": "10 take away 5 leaves 5. Check: 5 + 5 = 10.",
+  "say": [
+   "10 take away 5.",
+   "Count what is left.",
+   "10 − 5 = 5."
+  ],
+  "answer": "10 − 5 = 5."
+ }
+}

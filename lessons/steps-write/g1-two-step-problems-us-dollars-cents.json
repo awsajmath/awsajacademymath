@@ -1,0 +1,52 @@
+{
+ "warm-0": {
+  "goal": "We find: 14 − 6 = ?",
+  "steps": [
+   "Start at 14.",
+   "Jump back 4 to 10. 6 is 4 and 2.",
+   "10 − 2 = 8.",
+   "So 14 − 6 = 8."
+  ],
+  "why": "We jumped back to 10 first. Check: 8 + 6 = 14.",
+  "say": [
+   "Jump back 4 to 10.",
+   "2 more back is 8.",
+   "14 − 6 = 8."
+  ],
+  "answer": "14 − 6 = 8."
+ },
+ "warm-3": {
+  "goal": "We find: 40 + 30 = ?",
+  "steps": [
+   "40 is 4 tens. 30 is 3 tens.",
+   "Think 4 + 3 = 7.",
+   "7 tens is 70.",
+   "So 40 + 30 = 70."
+  ],
+  "why": "4 + 3 = 7, so 4 tens + 3 tens = 7 tens.",
+  "say": [
+   "40 is 4 tens.",
+   "30 is 3 tens.",
+   "4 + 3 = 7.",
+   "40 + 30 = 70."
+  ],
+  "answer": "40 + 30 = 70."
+ },
+ "warm-1": {
+  "goal": "We find: the total of QR 5, 50 dh and 50 dh.",
+  "steps": [
+   "Start with the note: QR 5.",
+   "Then count on the coins in dirhams: 50, 100 dh.",
+   "That is 100 dh. Exchange 100 dh for QR 1.",
+   "So the total is QR 6."
+  ],
+  "why": "The note is QR 5 and the coins make 100 dh, and 100 dh is QR 1.",
+  "say": [
+   "Notes first.",
+   "The note is QR 5.",
+   "The coins make 100 dh.",
+   "It is QR 6."
+  ],
+  "answer": "The total is QR 6."
+ }
+}

@@ -1,0 +1,352 @@
+{
+ "warm-1": {
+  "goal": "We find: the next 2 numbers in 10s: 40, 50, 60, ?, ?",
+  "steps": [
+   "Read 40, 50, 60.",
+   "Each jump is +10.",
+   "Jump +10 from 60: 70.",
+   "Jump +10 from 70: 80.",
+   "So 40, 50, 60, 70, 80."
+  ],
+  "why": "Each jump adds 10: 60, 70, 80.",
+  "say": [
+   "Each step adds 1 ten.",
+   "40, 50, 60, 70, 80."
+  ],
+  "answer": "The next numbers are 70 and 80."
+ },
+ "warm-0": {
+  "goal": "We find: 7 + 3 = ?",
+  "steps": [
+   "Start at 7.",
+   "Count on 3: 8, 9, 10.",
+   "So 7 + 3 = 10."
+  ],
+  "why": "7 and 3 make 10. They fill the ten frame.",
+  "say": [
+   "7 and 3 make 10.",
+   "7 + 3 = 10."
+  ],
+  "answer": "7 + 3 = 10."
+ },
+ "warm-2": {
+  "goal": "We find: the total of 10 dh, 10 dh, 5 dh and 1 dh.",
+  "steps": [
+   "Start with the biggest coin: 10 dh.",
+   "Count on: 20, 25, 26 dh.",
+   "So the total is 26 dh."
+  ],
+  "why": "10 + 10 + 5 + 1 = 26 dh.",
+  "say": [
+   "Biggest first.",
+   "Count on: 10, 20, 25, 26.",
+   "It is 26 dh."
+  ],
+  "answer": "The total is 26 dh."
+ },
+ "pre-2": {
+  "goal": "We find: the total of 25 dh, 10 dh and 10 dh.",
+  "steps": [
+   "Start with the biggest coin: 25 dh.",
+   "Count on: 35, 45 dh.",
+   "So the total is 45 dh."
+  ],
+  "why": "25 + 10 + 10 = 45 dh.",
+  "say": [
+   "Biggest first.",
+   "Count on: 25, 35, 45.",
+   "It is 45 dh."
+  ],
+  "answer": "The total is 45 dh."
+ },
+ "ido-0": {
+  "goal": "We decide: do the coins make QR 1?",
+  "steps": [
+   "Each coin is 10 dh. Count in 10s.",
+   "10, 20, 30, 40, 50, 60, 70, 80, 90, 100.",
+   "The coins make 100 dh. 100 dh is QR 1.",
+   "So the coins make 100 dh. Yes, it makes QR 1."
+  ],
+  "why": "10 coins of 10 dh make 100 dh, and 100 dh is QR 1.",
+  "say": [
+   "Count in 10s.",
+   "10 coins make 100 dh.",
+   "That is QR 1."
+  ],
+  "answer": "100 dh. Yes, it makes QR 1.",
+  "note": "The coins are only in the picture; the guide counts ten 10 dh coins."
+ },
+ "ido-1": {
+  "goal": "We find: how much more Lina needs to make QR 1.",
+  "steps": [
+   "QR 1 is 100 dh.",
+   "Start at 32 dh.",
+   "Jump 8 to the next ten: 40.",
+   "Jump in tens from 40 to 100: 60.",
+   "Add the jumps: 8 + 60 = 68.",
+   "So Lina needs 68 dh more: 32 dh + 68 dh = 100 dh."
+  ],
+  "why": "32 + 68 = 100, and 100 dh is QR 1.",
+  "say": [
+   "Start at 32.",
+   "Jump to 40.",
+   "Then to 100.",
+   "68 dh more."
+  ],
+  "answer": "Lina needs 68 dh more: 32 dh + 68 dh = 100 dh."
+ },
+ "wedo-0": {
+  "goal": "We find: how many 25 dh coins make QR 1.",
+  "steps": [
+   "QR 1 is 100 dh.",
+   "Count in 25s to 100: 25, 50, 75, 100.",
+   "That is 4 jumps of 25.",
+   "So 4 coins of 25 dh make QR 1."
+  ],
+  "why": "4 × 25 = 100 dh.",
+  "say": [
+   "Count in 25s.",
+   "4 jumps make 100.",
+   "It is 4 coins."
+  ],
+  "answer": "4 coins of 25 dh make QR 1."
+ },
+ "wedo-1": {
+  "goal": "We find: how much more makes QR 1 from 70 dh.",
+  "steps": [
+   "Start at 70 dh.",
+   "Jump in tens from 70 to 100: 30.",
+   "So 70 dh + 30 dh = 100 dh."
+  ],
+  "why": "70 + 30 = 100, and 100 dh is QR 1.",
+  "say": [
+   "Start at 70.",
+   "Count in tens.",
+   "Then to 100.",
+   "30 dh more."
+  ],
+  "answer": "70 dh + 30 dh = 100 dh."
+ },
+ "wedo-2": {
+  "goal": "We find: how much more makes QR 1 from 56 dh.",
+  "steps": [
+   "Start at 56 dh.",
+   "Jump 4 to the next ten: 60.",
+   "Jump in tens from 60 to 100: 40.",
+   "Add the jumps: 4 + 40 = 44.",
+   "So 56 dh + 44 dh = 100 dh."
+  ],
+  "why": "56 + 44 = 100, and 100 dh is QR 1.",
+  "say": [
+   "Start at 56.",
+   "Jump to 60.",
+   "Then to 100.",
+   "44 dh more."
+  ],
+  "answer": "56 dh + 44 dh = 100 dh."
+ },
+ "wedo-3": {
+  "goal": "We decide: is 50 dh + 25 dh + 25 dh equal to QR 1?",
+  "steps": [
+   "Start with the biggest: 50 dh.",
+   "Count on 25: 75. Count on 25: 100.",
+   "100 dh is QR 1.",
+   "So circle True. 50 + 25 + 25 = 100 dh = QR 1."
+  ],
+  "why": "The coins add to 100 dh, and 100 dh is 1 riyal.",
+  "say": [
+   "50, 75, 100.",
+   "100 dh is QR 1.",
+   "It is true."
+  ],
+  "answer": "True. 50 + 25 + 25 = 100 dh = QR 1."
+ },
+ "youdo-0": {
+  "goal": "We find: how many 50 dh coins make QR 1.",
+  "steps": [
+   "QR 1 is 100 dh.",
+   "Count in 50s to 100: 50, 100.",
+   "That is 2 jumps of 50.",
+   "So 2 coins of 50 dh make QR 1."
+  ],
+  "why": "2 × 50 = 100 dh.",
+  "say": [
+   "Count in 50s.",
+   "2 jumps make 100.",
+   "It is 2 coins."
+  ],
+  "answer": "2 coins of 50 dh make QR 1."
+ },
+ "youdo-1": {
+  "goal": "We find: the missing part of the number bond.",
+  "steps": [
+   "The whole is 100 dh. One part is 20 dh.",
+   "Think 2 + 8 = 10, so 20 + 80 = 100.",
+   "So the missing part is 80 dh."
+  ],
+  "why": "20 + 80 = 100, so the parts make QR 1.",
+  "say": [
+   "The whole is 100.",
+   "20 and 80 make 100.",
+   "The part is 80 dh."
+  ],
+  "answer": "The missing part is 80 dh.",
+  "note": "The number bond is only in the picture; the guide gives 20 dh and 100 dh."
+ },
+ "youdo-3": {
+  "goal": "We find: how much more makes QR 1.",
+  "steps": [
+   "Start at 45 dh.",
+   "Jump 5 to the next ten: 50.",
+   "Jump in tens from 50 to 100: 50.",
+   "Add the jumps: 5 + 50 = 55.",
+   "So 45 dh + 55 dh = 100 dh."
+  ],
+  "why": "45 + 55 = 100, and 100 dh is QR 1.",
+  "say": [
+   "Start at 45.",
+   "Jump to 50.",
+   "Then to 100.",
+   "55 dh more."
+  ],
+  "answer": "45 dh + 55 dh = 100 dh.",
+  "note": "The coins are only in the picture; the guide counts on from 45 dh (to 50: 5, to 100: 50)."
+ },
+ "exit-0": {
+  "goal": "We find: how many 10 dh coins make QR 1.",
+  "steps": [
+   "QR 1 is 100 dh.",
+   "Count in 10s to 100: 10, 20, 30, 40, 50, 60, 70, 80, 90, 100.",
+   "That is 10 jumps of 10.",
+   "So 10 coins of 10 dh make QR 1."
+  ],
+  "why": "10 × 10 = 100 dh.",
+  "say": [
+   "Count in 10s.",
+   "10 jumps make 100.",
+   "It is 10 coins."
+  ],
+  "answer": "10 coins of 10 dh make QR 1.",
+  "note": "Exit answer key is empty; 10 coins is worked out (count in 10s to 100)."
+ },
+ "exit-1": {
+  "goal": "We find: how much more Ben needs to make QR 1.",
+  "steps": [
+   "Start at 58 dh.",
+   "Jump 2 to the next ten: 60.",
+   "Jump in tens from 60 to 100: 40.",
+   "Add the jumps: 2 + 40 = 42.",
+   "So Ben needs 42 dh more: 58 dh + 42 dh = 100 dh."
+  ],
+  "why": "58 + 42 = 100, and 100 dh is QR 1.",
+  "say": [
+   "Start at 58.",
+   "Jump to 60.",
+   "Then to 100.",
+   "42 dh more."
+  ],
+  "answer": "Ben needs 42 dh more: 58 dh + 42 dh = 100 dh.",
+  "note": "Exit answer key is empty; 42 dh is worked out (to 60: 2, to 100: 40)."
+ },
+ "youdo-2": {
+  "goal": "We find: the total of the coins, and circle it.",
+  "steps": [
+   "Start with the 25 dh coins, then the 10s, then the 5.",
+   "Count on to the last coin: 100 dh.",
+   "So circle 100 dh."
+  ],
+  "why": "The coins count on to exactly 100 dh.",
+  "say": [
+   "Biggest first.",
+   "Count on.",
+   "It is 100 dh."
+  ],
+  "answer": "Circle 100 dh.",
+  "note": "The coins are only in the picture; the guide counts the 25s, then the 10s, then 5, to 100."
+ },
+ "youdo-4": {
+  "goal": "We find: the coins that make QR 1.",
+  "steps": [
+   "QR 1 is 100 dh.",
+   "a) 50 + 25 + 10 = 85. Not 100.",
+   "b) 50 + 25 + 25 = 100. Yes.",
+   "c) 25 + 25 + 10 = 60. Not 100.",
+   "So circle b) 50 dh, 25 dh, 25 dh."
+  ],
+  "why": "Only b) adds to 100 dh, which is QR 1.",
+  "say": [
+   "QR 1 is 100 dh.",
+   "a is 85. c is 60.",
+   "b makes 100."
+  ],
+  "answer": "Circle b) 50 dh, 25 dh, 25 dh."
+ },
+ "youdo-5": {
+  "goal": "We find: how much more Sami needs to make QR 1.",
+  "steps": [
+   "Start at 64 dh.",
+   "Jump 6 to the next ten: 70.",
+   "Jump in tens from 70 to 100: 30.",
+   "Add the jumps: 6 + 30 = 36.",
+   "So Sami needs 36 dh more: 64 dh + 36 dh = 100 dh."
+  ],
+  "why": "64 + 36 = 100, and 100 dh is QR 1.",
+  "say": [
+   "Start at 64.",
+   "Jump to 70.",
+   "Then to 100.",
+   "36 dh more."
+  ],
+  "answer": "Sami needs 36 dh more: 64 dh + 36 dh = 100 dh."
+ },
+ "youdo-6": {
+  "goal": "We find: 3 coins that make QR 1.",
+  "steps": [
+   "QR 1 is 100 dh.",
+   "Start with the biggest coin: 50 dh. 50 dh more is needed.",
+   "Two 25 dh coins make 50 dh.",
+   "Check: 50, 75, 100. That is 3 coins.",
+   "So draw 50 dh, 25 dh and 25 dh."
+  ],
+  "why": "50 + 25 + 25 = 100 dh, with 3 coins.",
+  "say": [
+   "Start with 50.",
+   "Then 25 and 25.",
+   "That makes 100."
+  ],
+  "answer": "Draw 50 dh, 25 dh and 25 dh."
+ },
+ "youdo-7": {
+  "goal": "We find: how much more money Omar needs.",
+  "steps": [
+   "2 balls cost QR 1 each: QR 2, which is 200 dh.",
+   "From 57 to 60 is 3. From 60 to 100 is 40.",
+   "3 + 40 = 43. From 100 to 200 is 100 more.",
+   "43 + 100 = 143.",
+   "So Omar needs 143 dh more."
+  ],
+  "why": "57 + 143 = 200 dh, which is QR 2.",
+  "say": [
+   "2 balls cost 200 dh.",
+   "57 to 100 is 43.",
+   "He needs 143 dh."
+  ],
+  "answer": "Omar needs 143 dh more."
+ },
+ "pre-0": {
+  "goal": "We find: 6 + ? = 10",
+  "steps": [
+   "The whole is 10. One part is 6.",
+   "Start at 6. Count on to 10: 7, 8, 9, 10.",
+   "That is 4 more.",
+   "So 6 + 4 = 10."
+  ],
+  "why": "6 and 4 are a bond to 10.",
+  "say": [
+   "The whole is 10.",
+   "One part is 6.",
+   "6 + 4 = 10."
+  ],
+  "answer": "6 + 4 = 10."
+ }
+}

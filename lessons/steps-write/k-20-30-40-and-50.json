@@ -1,0 +1,392 @@
+{
+ "warm-2": {
+  "goal": "We find: 10, 9, 8, ?",
+  "steps": [
+   "Count back. Each number is 1 less.",
+   "Start at 8. Jump −1.",
+   "8 − 1 = 7.",
+   "So 10, 9, 8, 7."
+  ],
+  "why": "7 is 1 less than 8.",
+  "say": [
+   "Counting back, each number is 1 less.",
+   "10, 9, 8, 7."
+  ],
+  "answer": "The next number is 7."
+ },
+ "warm-0": {
+  "goal": "We find: how many dots?",
+  "steps": [
+   "Touch each dot once.",
+   "Say 1 number for each: 1, 2, 3, 4, 5.",
+   "So there are 5 dots."
+  ],
+  "why": "One touch, one number. The last number we said was 5.",
+  "say": [
+   "Touch each dot once.",
+   "Say 1 number for each.",
+   "There are 5 dots."
+  ],
+  "answer": "There are 5 dots."
+ },
+ "pre-0": {
+  "goal": "We find: how many counters?",
+  "steps": [
+   "The top row is full: 5.",
+   "Count on along the bottom row: 6, 7, 8, 9, 10.",
+   "So there are 10 counters. The frame is full."
+  ],
+  "why": "A full frame is 10.",
+  "say": [
+   "The top row is 5.",
+   "Count on along the bottom.",
+   "There are 10 counters."
+  ],
+  "answer": "There are 10 counters. The frame is full."
+ },
+ "warm-1": {
+  "goal": "We decide: which ribbon is longer?",
+  "steps": [
+   "They start at the same line.",
+   "The bottom ribbon goes further.",
+   "So circle the bottom ribbon. It is longer."
+  ],
+  "why": "From the same start, the one that goes further is longer.",
+  "say": [
+   "The ends line up.",
+   "The longer one goes further."
+  ],
+  "answer": "The bottom ribbon is longer."
+ },
+ "pre-2": {
+  "goal": "We find: 2 tens = ?",
+  "steps": [
+   "Each ten is 10.",
+   "Count the 2 tens in 10s. Touch each one.",
+   "So 2 tens is 20."
+  ],
+  "why": "Each ten is 10. 10, 20: 2 tens is 20.",
+  "say": [
+   "Count in 10s.",
+   "10, 20.",
+   "2 tens is 20."
+  ],
+  "answer": "2 tens is 20."
+ },
+ "wedo-0": {
+  "goal": "We find: 5 full ten frames. 5 tens = ?",
+  "steps": [
+   "Each full frame is 10.",
+   "Count the 5 frames in 10s. Touch each one.",
+   "So 5 tens is 50."
+  ],
+  "why": "Each ten is 10. 10, 20, 30, 40, 50: 5 tens is 50.",
+  "say": [
+   "Count in 10s.",
+   "Count 5 tens.",
+   "5 tens is 50."
+  ],
+  "answer": "5 tens is 50."
+ },
+ "youdo-0": {
+  "goal": "We find: how many tens? What number?",
+  "steps": [
+   "Each full frame is 1 ten. Count the frames.",
+   "Count in 10s, 1 frame at a time.",
+   "So there are 2 tens. 2 tens = 20."
+  ],
+  "why": "Each frame is 10. 10, 20: 2 tens is 20.",
+  "say": [
+   "A full frame is 1 ten.",
+   "Count in 10s.",
+   "2 tens is 20."
+  ],
+  "answer": "There are 2 tens. 2 tens = 20.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "exit-0": {
+  "goal": "We find: how many tens? What number?",
+  "steps": [
+   "Each full frame is 1 ten. Count the frames.",
+   "Count in 10s, 1 frame at a time.",
+   "So there are 4 tens. 4 tens = 40."
+  ],
+  "why": "Each frame is 10. 10, 20, 30, 40: 4 tens is 40.",
+  "say": [
+   "A full frame is 1 ten.",
+   "Count in 10s.",
+   "4 tens is 40."
+  ],
+  "answer": "There are 4 tens. 4 tens = 40.",
+  "note": "The numbers are only in the card's picture and the Exit key is empty; they are taken from the guide."
+ },
+ "youdo-1": {
+  "goal": "We find: how many tens? What number?",
+  "steps": [
+   "Each full frame is 1 ten. Count the frames.",
+   "Count in 10s, 1 frame at a time.",
+   "So there are 3 tens. 3 tens = 30."
+  ],
+  "why": "Each frame is 10. 10, 20, 30: 3 tens is 30.",
+  "say": [
+   "A full frame is 1 ten.",
+   "Count in 10s.",
+   "3 tens is 30."
+  ],
+  "answer": "There are 3 tens. 3 tens = 30.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-2": {
+  "goal": "We find: how many tens? What number?",
+  "steps": [
+   "Each rod is 1 ten. Count the rods.",
+   "Count in 10s, 1 rod at a time.",
+   "So there are 5 tens. 5 tens = 50."
+  ],
+  "why": "Each rod is 10. 10, 20, 30, 40, 50: 5 tens is 50.",
+  "say": [
+   "A rod is 1 ten.",
+   "Count in 10s.",
+   "5 tens is 50."
+  ],
+  "answer": "There are 5 tens. 5 tens = 50.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "ido-0": {
+  "goal": "We find: how many tens? What number?",
+  "steps": [
+   "Loose counters are hard to count.",
+   "Fill one ten frame at a time.",
+   "Count the full frames in 10s.",
+   "So 3 ten frames are full. 3 tens = 30."
+  ],
+  "why": "Groups of 10 are quicker to count. 10, 20, 30.",
+  "say": [
+   "Fill one frame at a time.",
+   "Count the full frames in 10s.",
+   "3 tens is 30."
+  ],
+  "answer": "3 ten frames are full. 3 tens = 30.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "ido-1": {
+  "goal": "We find: how many straws and how many tens?",
+  "steps": [
+   "Each bundle is 10 straws.",
+   "Touch each bundle. Count in 10s.",
+   "Each bundle is 1 ten.",
+   "So there are 50 straws. That is 5 tens."
+  ],
+  "why": "10, 20, 30, 40, 50: 5 bundles of 10 is 50.",
+  "say": [
+   "Each bundle is 10.",
+   "Count in 10s.",
+   "50 straws is 5 tens."
+  ],
+  "answer": "There are 50 straws: 5 tens.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-1": {
+  "goal": "We decide: which pictures show 30?",
+  "steps": [
+   "30 is exactly 3 full tens.",
+   "A: 3 full tens, no ones left over. Yes.",
+   "B: not 3 full tens. No.",
+   "C: 3 full tens, no ones left over. Yes.",
+   "D: not 3 full tens. No.",
+   "So circle A and C. B is 21. D is 29."
+  ],
+  "why": "30 has 3 full tens and 0 ones. B and D do not.",
+  "say": [
+   "30 is 3 full tens.",
+   "No ones left over.",
+   "Circle A and C."
+  ],
+  "answer": "A and C show 30. B is 21. D is 29.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-2": {
+  "goal": "We find: the missing tens and numbers in the table.",
+  "steps": [
+   "Each rod is 1 ten. Count the rods in each row.",
+   "Row 1: count the rods. Write the tens.",
+   "Row 2: count the rods in 10s. Write the number.",
+   "Row 3: count the rods in 10s. Write the number and the tens.",
+   "So the table shows 2 tens, 30, and 50 and 5 tens."
+  ],
+  "why": "Each rod is 10. The tens and the number match: 5 tens is 50.",
+  "say": [
+   "Each rod is 1 ten.",
+   "Count in 10s.",
+   "5 tens is 50."
+  ],
+  "answer": "The missing parts are 2 tens, 30, and 50 and 5 tens.",
+  "note": "Card text shows only 'Complete the table'; the rows (2, 3 and 5 rods) are taken from the guide and key."
+ },
+ "wedo-3": {
+  "goal": "We find: how many bean bags make 50 points?",
+  "steps": [
+   "Each bean bag is 10 points.",
+   "Count in 10s to 50: 10, 20, 30, 40, 50.",
+   "Draw 1 bean bag for each 10. Count the bean bags.",
+   "So Mona has 5 bean bags."
+  ],
+  "why": "5 bean bags of 10 points is 50 points: 5 tens.",
+  "say": [
+   "Each bean bag is 10.",
+   "Count in 10s to 50.",
+   "5 bean bags."
+  ],
+  "answer": "Mona has 5 bean bags."
+ },
+ "wedo-4": {
+  "goal": "We decide: is 19 greater than 20?",
+  "steps": [
+   "20 is 2 full tens.",
+   "19 is 1 ten and 9 ones.",
+   "2 tens is more than 1 ten.",
+   "So circle No and greater. 20 is greater than 19."
+  ],
+  "why": "Compare the tens first. More tens is greater.",
+  "say": [
+   "20 is 2 tens.",
+   "19 is 1 ten, 9 ones.",
+   "20 is greater."
+  ],
+  "answer": "No. 20 is 2 full tens. 19 is 1 ten and 9 ones. 20 is greater."
+ },
+ "youdo-3": {
+  "goal": "We find: how many straws?",
+  "steps": [
+   "Each bundle is 10 straws. Count the bundles in 10s.",
+   "Touch each bundle: 3 bundles.",
+   "There are no loose straws.",
+   "So there are 3 tens and 0 ones: 30 straws."
+  ],
+  "why": "3 tens is 30. There are no ones.",
+  "say": [
+   "Count the bundles in 10s.",
+   "No loose ones.",
+   "3 tens is 30."
+  ],
+  "answer": "There are 30 straws: 3 tens and 0 ones.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-4": {
+  "goal": "We find: 2 full frames in ones and in tens.",
+  "steps": [
+   "Each full frame has 10 counters. Count the counters in 10s.",
+   "A full frame is 1 ten. Count the frames.",
+   "Each frame is 10 ones and also 1 ten.",
+   "So 2 full frames is 20 ones. It is also 2 tens."
+  ],
+  "why": "10 ones make 1 ten. 20 ones make 2 tens.",
+  "say": [
+   "10 ones make 1 ten.",
+   "20 ones make 2 tens.",
+   "20 ones is 2 tens."
+  ],
+  "answer": "20 ones and 2 tens.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-5": {
+  "goal": "We find: Noor's number.",
+  "steps": [
+   "Ali has 2 tens.",
+   "Noor has 1 more ten: 2 tens and 1 more.",
+   "Count Noor's tens in 10s.",
+   "So Noor has 3 tens. 3 tens is 30."
+  ],
+  "why": "1 more ten is 10 more. 20 + 10 = 30.",
+  "say": [
+   "Ali has 2 tens.",
+   "1 more ten.",
+   "Noor has 3 tens: 30."
+  ],
+  "answer": "Noor has 3 tens: 30."
+ },
+ "youdo-6": {
+  "goal": "We find: the missing numbers on the track.",
+  "steps": [
+   "Each box is 10 more. Jump +10.",
+   "10, then +10.",
+   "30, then +10.",
+   "So the track is 10, 20, 30, 40, 50."
+  ],
+  "why": "Counting in tens adds 1 ten each time.",
+  "say": [
+   "Count in 10s.",
+   "Each jump is 10 more.",
+   "10, 20, 30, 40, 50."
+  ],
+  "answer": "The missing numbers are 20 and 40.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-7": {
+  "goal": "We decide: which pictures show 40?",
+  "steps": [
+   "40 is exactly 4 full tens.",
+   "A: 4 full tens, no ones left over. Yes.",
+   "B: only loose cubes. No.",
+   "C: 4 full tens, no ones left over. Yes.",
+   "D: not 4 full tens. No.",
+   "So circle A and C. B is 4. D is 39."
+  ],
+  "why": "40 has 4 full tens and 0 ones. B and D do not.",
+  "say": [
+   "40 is 4 full tens.",
+   "No ones left over.",
+   "Circle A and C."
+  ],
+  "answer": "A and C show 40. B is 4. D is 39.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-8": {
+  "goal": "We find: how many dates?",
+  "steps": [
+   "Each bag has 10 dates.",
+   "Touch each bag. Count in 10s.",
+   "Each bag is 1 ten.",
+   "So there are 50 dates."
+  ],
+  "why": "5 bags of 10 is 5 tens: 50.",
+  "say": [
+   "Each bag is 10.",
+   "Count in 10s.",
+   "There are 50 dates."
+  ],
+  "answer": "There are 50 dates.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-9": {
+  "goal": "We decide: is 5 tens equal to 5?",
+  "steps": [
+   "Each full frame is 1 ten.",
+   "Count the 5 frames in 10s. Touch each one.",
+   "So circle No. 5 tens = 50."
+  ],
+  "why": "Each ten is 10, not 1. 5 tens is 50.",
+  "say": [
+   "Each ten is 10.",
+   "Count 5 tens in 10s.",
+   "5 tens is 50."
+  ],
+  "answer": "No. 5 tens is equal to 50."
+ },
+ "exit-1": {
+  "goal": "We find: Khalid's number.",
+  "steps": [
+   "Omar has 4 tens.",
+   "Khalid has 1 more ten: 4 tens and 1 more.",
+   "Count Khalid's tens in 10s.",
+   "So Khalid has 5 tens. 5 tens is 50."
+  ],
+  "why": "1 more ten is 10 more. 40 + 10 = 50.",
+  "say": [
+   "Omar has 4 tens.",
+   "1 more ten.",
+   "Khalid has 5 tens: 50."
+  ],
+  "answer": "Khalid has 5 tens: 50."
+ }
+}

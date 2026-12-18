@@ -1,0 +1,32 @@
+{
+ "warm-1": {
+  "goal": "We find: 1 m = ? cm.",
+  "steps": [
+   "Look at a meter stick.",
+   "Count the cm marks in 10s to the end.",
+   "So 1 m = 100 cm."
+  ],
+  "why": "Centi means one hundredth: 100 cm make 1 m.",
+  "say": [
+   "How many cm in 1 m?",
+   "1 m = 100 cm."
+  ],
+  "answer": "1 m = 100 cm."
+ },
+ "pre-0": {
+  "goal": "We find: 6 + 7 + 4 = ?",
+  "steps": [
+   "Find 2 numbers that make 10: 6 and 4.",
+   "6 + 4 = 10.",
+   "10 + 7 = 17.",
+   "So 6 + 7 + 4 = 17."
+  ],
+  "why": "We added in an easy order. 6 and 4 make 10, and 10 and 7 make 17.",
+  "say": [
+   "6 and 4 make 10.",
+   "10 + 7 = 17.",
+   "6 + 7 + 4 = 17."
+  ],
+  "answer": "6 + 7 + 4 = 17."
+ }
+}

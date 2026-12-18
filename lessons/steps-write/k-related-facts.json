@@ -1,0 +1,50 @@
+{
+ "warm-3": {
+  "goal": "We find: 30, 40, ?, 60",
+  "steps": [
+   "Each number is 10 more.",
+   "Start at 40. Jump +10.",
+   "40 + 10 = 50.",
+   "Check: 50 + 10 = 60.",
+   "So the missing number is 50."
+  ],
+  "why": "50 is 10 more than 40 and 10 less than 60.",
+  "say": [
+   "Count in 10s: add 10 each time.",
+   "30, 40, 50, 60."
+  ],
+  "answer": "The missing number is 50."
+ },
+ "warm-1": {
+  "goal": "We find: the circle.",
+  "steps": [
+   "Look at each shape.",
+   "Run your finger around each shape.",
+   "Find the round shape with no corners.",
+   "So the circle is the 3rd shape. Circle it."
+  ],
+  "why": "The 3rd shape is round, with no straight sides and no corners, so it is a circle.",
+  "say": [
+   "A circle is round.",
+   "It has no corners.",
+   "The circle is",
+   "the 3rd shape."
+  ],
+  "answer": "The circle is the 3rd shape."
+ },
+ "warm-0": {
+  "goal": "We find: how many counters?",
+  "steps": [
+   "The top row is full: 5.",
+   "Count on along the bottom row: 6, 7, 8, 9.",
+   "So there are 9 counters."
+  ],
+  "why": "5 on top and 4 more on the bottom make 9.",
+  "say": [
+   "The top row is 5.",
+   "Count on along the bottom.",
+   "There are 9 counters."
+  ],
+  "answer": "There are 9 counters."
+ }
+}

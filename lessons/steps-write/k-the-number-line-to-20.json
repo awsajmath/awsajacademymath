@@ -1,0 +1,346 @@
+{
+ "warm-3": {
+  "goal": "We find: 30, 40, 50, ?",
+  "steps": [
+   "Each number is 10 more.",
+   "Start at 50. Jump +10.",
+   "50 + 10 = 60.",
+   "So the next number is 60."
+  ],
+  "why": "60 is 10 more than 50.",
+  "say": [
+   "Count in 10s: add 10 each time.",
+   "30, 40, 50, 60."
+  ],
+  "answer": "The next number is 60."
+ },
+ "ido-1": {
+  "goal": "We find: the missing numbers. Then the first number. Count back from 14.",
+  "steps": [
+   "Going back, each mark is 1 less.",
+   "Start at 14. Jump −1: 13.",
+   "Count back: 12, 11, 10.",
+   "10 is on the first mark.",
+   "So the missing numbers are 13, 12, 11 and 10. The first number is 10."
+  ],
+  "why": "14 back 1 is 13, then 12, 11, 10. The line starts at 10.",
+  "say": [
+   "I count back 1 for each mark.",
+   "13, 12, 11, 10.",
+   "The first number is 10."
+  ],
+  "answer": "The missing numbers are 13, 12, 11 and 10. The first number is 10."
+ },
+ "ido-2": {
+  "goal": "We find: the missing numbers. Count on and back from 11, 12, 13.",
+  "steps": [
+   "Going on, each mark is 1 more.",
+   "Count on from 13: 14, 15, 16.",
+   "Going back, each mark is 1 less.",
+   "Count back from 11: 10, 9, 8.",
+   "So the missing numbers are 8, 9, 10 and 14, 15, 16."
+  ],
+  "why": "The line goes 8, 9, 10, 11, 12, 13, 14, 15, 16.",
+  "say": [
+   "I count on and count back.",
+   "8, 9, 10.",
+   "14, 15, 16."
+  ],
+  "answer": "The missing numbers are 8, 9, 10 and 14, 15, 16."
+ },
+ "wedo-2": {
+  "goal": "We find: a number Rami can have. It is after 13. Is it 9, 12 or 16?",
+  "steps": [
+   "Find 13 on the line.",
+   "After 13 means to the right.",
+   "9 and 12 are to the left of 13.",
+   "16 is to the right of 13.",
+   "So Rami can have 16. Circle 16."
+  ],
+  "why": "16 comes after 13 on the line. 9 and 12 come before 13.",
+  "say": [
+   "After 13 means to the right.",
+   "16 is after 13.",
+   "I circle 16."
+  ],
+  "answer": "Rami can have 16."
+ },
+ "exit-1": {
+  "goal": "We find: the 2 numbers before 20. 17, ?, ?, 20",
+  "steps": [
+   "Find 20 on the line.",
+   "Count back from 20: 19.",
+   "Jump −1 again: 18.",
+   "Check: 17, 18, 19, 20.",
+   "So the 2 numbers before 20 are 18 and 19."
+  ],
+  "why": "18 and 19 come between 17 and 20.",
+  "say": [
+   "I count back from 20.",
+   "20, 19, 18.",
+   "The 2 numbers are 18 and 19."
+  ],
+  "answer": "The 2 numbers before 20 are 18 and 19."
+ },
+ "youdo-3": {
+  "goal": "We find: the missing numbers. Count back from 17. ?, ?, ?, ?, 17, 18",
+  "steps": [
+   "Going back, each mark is 1 less.",
+   "Start at 17. Jump −1: 16.",
+   "Count back: 15, 14, 13.",
+   "So the missing numbers are 16, 15, 14 and 13."
+  ],
+  "why": "17 back 1 is 16, then 15, 14, 13. Each mark is 1 less.",
+  "say": [
+   "I count back 1 for each mark.",
+   "17, 16, 15, 14, 13."
+  ],
+  "answer": "The missing numbers are 16, 15, 14 and 13."
+ },
+ "youdo-7": {
+  "goal": "We find: the missing numbers. Count back from 20.",
+  "steps": [
+   "Going back, each mark is 1 less.",
+   "Start at 20. Jump −1: 19.",
+   "Count back: 18, 17, 16.",
+   "So the missing numbers are 19, 18, 17 and 16."
+  ],
+  "why": "20 back 1 is 19, then 18, 17, 16. Each mark is 1 less.",
+  "say": [
+   "I count back from 20.",
+   "20, 19, 18, 17, 16."
+  ],
+  "answer": "The missing numbers are 19, 18, 17 and 16."
+ },
+ "warm-1": {
+  "goal": "We find: the circle.",
+  "steps": [
+   "Look at each shape.",
+   "Run your finger around each shape.",
+   "Find the round shape with no corners.",
+   "So the circle is in the middle. Circle it."
+  ],
+  "why": "The middle shape is round, with no straight sides and no corners, so it is a circle.",
+  "say": [
+   "A circle is round.",
+   "It has no corners.",
+   "The circle is",
+   "in the middle."
+  ],
+  "answer": "The circle is in the middle."
+ },
+ "pre-1": {
+  "goal": "We find: 1 less than 13.",
+  "steps": [
+   "Find 13.",
+   "Step back 1.",
+   "So 1 less than 13 is 12."
+  ],
+  "why": "12 comes just before 13.",
+  "say": [
+   "1 less is the number before.",
+   "1 less than 13 is 12."
+  ],
+  "answer": "1 less than 13 is 12."
+ },
+ "ido-0": {
+  "goal": "We find: the missing numbers, and the last number.",
+  "steps": [
+   "Each mark is 1 more.",
+   "Count on from 15: 16, 17, 18, 19, 20.",
+   "So the missing numbers are 16, 17, 18, 19 and 20. The last number is 20."
+  ],
+  "why": "Each mark is 1 more than the mark before it.",
+  "say": [
+   "Each mark is 1 more.",
+   "Count on from 15.",
+   "16, 17, 18, 19 and 20."
+  ],
+  "answer": "The missing numbers are 16, 17, 18, 19 and 20. The last number is 20."
+ },
+ "wedo-0": {
+  "goal": "We find: the missing numbers, and the last number.",
+  "steps": [
+   "Each mark is 1 more.",
+   "Count on from 15: 16, 17, 18.",
+   "So the missing numbers are 16, 17 and 18. The last number is 18."
+  ],
+  "why": "Each mark is 1 more than the mark before it.",
+  "say": [
+   "Each mark is 1 more.",
+   "Count on from 15.",
+   "16, 17 and 18."
+  ],
+  "answer": "The missing numbers are 16, 17 and 18. The last number is 18."
+ },
+ "wedo-1": {
+  "goal": "We find: the missing numbers.",
+  "steps": [
+   "Each mark is 1 more.",
+   "Count on from 12: 13, 14, 15, 16, 17.",
+   "So the missing numbers are 13 and 17."
+  ],
+  "why": "Each mark is 1 more than the mark before it.",
+  "say": [
+   "Each mark is 1 more.",
+   "Count on from 12.",
+   "13 and 17."
+  ],
+  "answer": "The missing numbers are 13 and 17."
+ },
+ "wedo-3": {
+  "goal": "We find: the missing numbers.",
+  "steps": [
+   "Each mark is 1 more.",
+   "Count on from 5: 6, 7, 8, 9, 10, 11, 12.",
+   "So the missing numbers are 6, 10, 11 and 12."
+  ],
+  "why": "Each mark is 1 more than the mark before it.",
+  "say": [
+   "Each mark is 1 more.",
+   "Count on from 5.",
+   "6, 10, 11 and 12."
+  ],
+  "answer": "The missing numbers are 6, 10, 11 and 12."
+ },
+ "wedo-4": {
+  "goal": "We decide: is the start 10?",
+  "steps": [
+   "Read 12 and 13. Each mark is 1 more.",
+   "Count back from 12: 11, 10, 9.",
+   "The first mark is 9.",
+   "So circle No. The start is 9."
+  ],
+  "why": "We count back to the first mark, not guess.",
+  "say": [
+   "Count back from 12.",
+   "The start is 9.",
+   "Circle No."
+  ],
+  "answer": "Circle No. The start is 9."
+ },
+ "youdo-0": {
+  "goal": "We find: the missing numbers.",
+  "steps": [
+   "Each mark is 1 more.",
+   "Count on from 2: 3, 4, 5, 6, 7, 8, 9.",
+   "So the missing numbers are 3, 6 and 9."
+  ],
+  "why": "Each mark is 1 more than the mark before it.",
+  "say": [
+   "Each mark is 1 more.",
+   "Count on from 2.",
+   "3, 6 and 9."
+  ],
+  "answer": "The missing numbers are 3, 6 and 9."
+ },
+ "youdo-1": {
+  "goal": "We find: the missing numbers.",
+  "steps": [
+   "Each mark is 1 more.",
+   "Count on from 11: 12, 13, 14, 15, 16, 17, 18.",
+   "So the missing numbers are 12, 15 and 18."
+  ],
+  "why": "Each mark is 1 more than the mark before it.",
+  "say": [
+   "Each mark is 1 more.",
+   "Count on from 11.",
+   "12, 15 and 18."
+  ],
+  "answer": "The missing numbers are 12, 15 and 18."
+ },
+ "youdo-2": {
+  "goal": "We find: the missing numbers.",
+  "steps": [
+   "Each mark is 1 more.",
+   "Count on from 16: 17, 18, 19, 20.",
+   "So the missing numbers are 17, 18, 19 and 20."
+  ],
+  "why": "Each mark is 1 more than the mark before it.",
+  "say": [
+   "Each mark is 1 more.",
+   "Count on from 16.",
+   "17, 18, 19 and 20."
+  ],
+  "answer": "The missing numbers are 17, 18, 19 and 20."
+ },
+ "exit-0": {
+  "goal": "We find: the missing numbers.",
+  "steps": [
+   "Each mark is 1 more.",
+   "Count on from 8: 9, 10, 11, 12.",
+   "So the missing numbers are 9, 10 and 12."
+  ],
+  "why": "Each mark is 1 more than the mark before it.",
+  "say": [
+   "Each mark is 1 more.",
+   "Count on from 8.",
+   "9, 10 and 12."
+  ],
+  "answer": "The missing numbers are 9, 10 and 12.",
+  "note": "The Exit key is empty; the answer is worked out from the card picture and the guide."
+ },
+ "youdo-4": {
+  "goal": "We find: the missing numbers.",
+  "steps": [
+   "Each mark is 1 more.",
+   "Count back from 12: 11, 10.",
+   "Count on from 13: 14, 15, 16.",
+   "So the missing numbers are 10, 11, 14, 15 and 16."
+  ],
+  "why": "Each mark is 1 more than the mark before it.",
+  "say": [
+   "Each mark is 1 more.",
+   "Count on from 13.",
+   "10, 11, 14, 15 and 16."
+  ],
+  "answer": "The missing numbers are 10, 11, 14, 15 and 16."
+ },
+ "youdo-5": {
+  "goal": "We find: the number the arrow points to.",
+  "steps": [
+   "Each mark is 1 more.",
+   "Start at 10. Count on 1 for each mark: 11, 12, 13, ...",
+   "Stop at the arrow: 4 jumps.",
+   "So the arrow points to 14."
+  ],
+  "why": "14 is 4 marks after 10.",
+  "say": [
+   "Each mark is 1 more.",
+   "Start at 10. Count on.",
+   "The arrow points to 14."
+  ],
+  "answer": "The arrow points to 14."
+ },
+ "youdo-6": {
+  "goal": "We find: the start and the end.",
+  "steps": [
+   "Read 11 and 12. Each mark is 1 more.",
+   "Count back to the start: 10, 9, 8, 7.",
+   "Count on to the end: 13, 14, 15, 16, 17.",
+   "So the start is 7. The end is 17."
+  ],
+  "why": "Each mark is 1 more, so we count back and count on.",
+  "say": [
+   "Count back to the start.",
+   "Count on to the end."
+  ],
+  "answer": "The start is 7. The end is 17."
+ },
+ "warm-0": {
+  "goal": "We find: how many stars?",
+  "steps": [
+   "Touch each star once.",
+   "Say 1 number for each: 1, 2, 3, 4, 5, 6.",
+   "Keep going: 7, 8.",
+   "So there are 8 stars."
+  ],
+  "why": "One touch, one number. The last number we said was 8.",
+  "say": [
+   "Touch each star once.",
+   "Say 1 number for each.",
+   "There are 8 stars."
+  ],
+  "answer": "There are 8 stars."
+ }
+}

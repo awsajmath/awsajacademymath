@@ -1,0 +1,48 @@
+{
+ "pre-2": {
+  "goal": "We find: what fraction is shaded.",
+  "steps": [
+   "Count all the equal parts: 6.",
+   "Write 6 as the denominator (bottom number).",
+   "Count the shaded parts: 4.",
+   "Write 4 as the numerator (top number).",
+   "So 4/6 (4 sixths) is shaded."
+  ],
+  "why": "4 of the 6 equal parts are shaded, so it is 4/6.",
+  "say": [
+   "The numerator counts the shaded parts.",
+   "The denominator counts all parts.",
+   "4 of 6 equal parts.",
+   "It is 4/6."
+  ],
+  "answer": "4/6 (4 sixths) is shaded."
+ },
+ "warm-3": {
+  "goal": "We find: the minutes in 1 hour.",
+  "steps": [
+   "The long hand goes round once in 1 hour.",
+   "Count in 5s round the clock: 5, 10, 15 ... 60.",
+   "So 1 hour = 60 minutes."
+  ],
+  "why": "12 jumps of 5 minutes take the long hand all the way round: 60.",
+  "say": [
+   "The long hand goes round once.",
+   "Count in 5s.",
+   "1 hour is 60 minutes."
+  ],
+  "answer": "1 hour = 60 minutes."
+ },
+ "warm-2": {
+  "goal": "We find: the total of 25 dh, 25 dh and 25 dh.",
+  "steps": [
+   "Count the 25 dh coins in 25s: 25, 50, 75 dh.",
+   "So the total is 75 dirhams."
+  ],
+  "why": "25 + 25 + 25 = 75 dirhams.",
+  "say": [
+   "Count in 25s: 25, 50, 75.",
+   "It is 75 dirhams."
+  ],
+  "answer": "The total is 75 dirhams."
+ }
+}

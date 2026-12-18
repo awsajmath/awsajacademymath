@@ -1,0 +1,31 @@
+{
+ "warm-2": {
+  "goal": "We find: 1 fifth of 30.",
+  "steps": [
+   "Draw a bar for 30 in 5 equal parts.",
+   "1 fifth is 1 part. Find 30 ÷ 5 = 6.",
+   "So 1 fifth of 30 is 6."
+  ],
+  "why": "5 equal parts of 6 make 30.",
+  "say": [
+   "1 fifth is 1 part.",
+   "30 ÷ 5 = 6.",
+   "1 fifth of 30 is 6."
+  ],
+  "answer": "1 fifth of 30 is 6."
+ },
+ "warm-1": {
+  "goal": "We find: 3 hundredths as a decimal.",
+  "steps": [
+   "3 hundredths has no tenths.",
+   "Write 0 in the ones place and 0 in the tenths place.",
+   "So 3 hundredths = 0.03."
+  ],
+  "why": "Hundredths are the second place after the decimal point.",
+  "say": [
+   "Tenths first, then hundredths.",
+   "3 hundredths is 0.03."
+  ],
+  "answer": "3 hundredths = 0.03."
+ }
+}

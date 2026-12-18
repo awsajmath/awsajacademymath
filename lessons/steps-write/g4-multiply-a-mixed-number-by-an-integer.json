@@ -1,0 +1,18 @@
+{
+ "warm-2": {
+  "goal": "We find: how long from 9:35 to 10:10.",
+  "steps": [
+   "Jump to 10:00: 25 minutes.",
+   "Jump to 10:10: 10 minutes.",
+   "Add the jumps: 25 + 10 = 35 minutes.",
+   "So from 9:35 to 10:10 is 35 minutes."
+  ],
+  "why": "The jumps 25 minutes + 10 minutes make 35 minutes.",
+  "say": [
+   "Start at 9:35.",
+   "Jump to the o’clock first.",
+   "It is 35 minutes."
+  ],
+  "answer": "From 9:35 to 10:10 is 35 minutes."
+ }
+}

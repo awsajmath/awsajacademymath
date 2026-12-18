@@ -1,0 +1,388 @@
+{
+ "warm-0": {
+  "goal": "We find: 7 + 3 = ?",
+  "steps": [
+   "Start at 7.",
+   "Count on 3: 8, 9, 10.",
+   "So 7 + 3 = 10."
+  ],
+  "why": "7 and 3 are a bond to 10.",
+  "say": [
+   "Start at 7.",
+   "Count on 3: 8, 9, 10.",
+   "7 + 3 = 10."
+  ],
+  "answer": "7 + 3 = 10."
+ },
+ "warm-1": {
+  "goal": "We find: how much money is 3 coins of 10 dh?",
+  "steps": [
+   "Each coin is 10 dh.",
+   "Count in 10s: 10, 20, 30.",
+   "So the 3 coins make 30 dh."
+  ],
+  "why": "3 coins of 10 dh is 10, 20, 30.",
+  "say": [
+   "Each coin is 10 dirhams.",
+   "Count in 10s: 10, 20, 30.",
+   "That is 30 dirhams."
+  ],
+  "answer": "The 3 coins make 30 dirhams."
+ },
+ "warm-2": {
+  "goal": "We find: the smaller number, 68 or 86.",
+  "steps": [
+   "Look at the tens.",
+   "68 has 6 tens. 86 has 8 tens.",
+   "6 tens is less than 8 tens.",
+   "So 68 is the smaller number. Circle 68."
+  ],
+  "why": "68 has fewer tens than 86.",
+  "say": [
+   "68 has 6 tens.",
+   "86 has 8 tens.",
+   "Fewer tens is less.",
+   "68 is smaller."
+  ],
+  "answer": "68 is the smaller number."
+ },
+ "warm-3": {
+  "goal": "We find: 30 + 40 = ?",
+  "steps": [
+   "3 + 4 = 7.",
+   "3 tens + 4 tens = 7 tens.",
+   "So 30 + 40 = 70."
+  ],
+  "why": "3 + 4 = 7, so 3 tens and 4 tens make 7 tens.",
+  "say": [
+   "3 + 4 = 7.",
+   "3 tens + 4 tens.",
+   "That is 7 tens.",
+   "30 + 40 = 70."
+  ],
+  "answer": "30 + 40 = 70."
+ },
+ "pre-0": {
+  "goal": "We find: 5 + 5 + 5 = ?",
+  "steps": [
+   "5 + 5 = 10.",
+   "10 + 5 = 15.",
+   "So 5 + 5 + 5 = 15."
+  ],
+  "why": "3 fives make 15.",
+  "say": [
+   "Add 5 three times.",
+   "5 + 5 = 10.",
+   "10 + 5 = 15."
+  ],
+  "answer": "5 + 5 + 5 = 15."
+ },
+ "pre-1": {
+  "goal": "We find: 3 groups of 2 = ?",
+  "steps": [
+   "Each plate has 2.",
+   "Count in 2s, 3 times: 2, 4, 6.",
+   "So 3 groups of 2 = 6."
+  ],
+  "why": "3 plates of 2 make 6.",
+  "say": [
+   "Each plate has 2.",
+   "Count in 2s: 2, 4, 6.",
+   "3 groups of 2 is 6."
+  ],
+  "answer": "3 groups of 2 = 6."
+ },
+ "pre-2": {
+  "goal": "We decide: is it a row or a column?",
+  "steps": [
+   "Look at the line of objects.",
+   "It goes across.",
+   "Across is a row. Down is a column.",
+   "So it is a row."
+  ],
+  "why": "It goes across, and a row goes across.",
+  "say": [
+   "A row goes across.",
+   "A column goes down.",
+   "It goes across.",
+   "It is a row."
+  ],
+  "answer": "It is a row."
+ },
+ "ido-0": {
+  "goal": "We find: how many apples? We read the rows.",
+  "steps": [
+   "Loop each row: 3 rows.",
+   "Each row has 5.",
+   "Add the rows: 5 + 5 + 5 = 15.",
+   "3 rows of 5 is 3 × 5.",
+   "So there are 15 apples. 5 + 5 + 5 = 15. 3 × 5 = 15."
+  ],
+  "why": "3 rows of 5 is 5, 10, 15.",
+  "say": [
+   "3 rows of 5.",
+   "5 + 5 + 5 = 15.",
+   "3 × 5 = 15."
+  ],
+  "answer": "There are 15 apples. 3 × 5 = 15."
+ },
+ "ido-1": {
+  "goal": "We find: how many apples? We read the columns.",
+  "steps": [
+   "Loop each column: 5 columns.",
+   "Each column has 3.",
+   "Add: 3 + 3 + 3 + 3 + 3 = 15.",
+   "5 columns of 3 is 5 × 3.",
+   "So 3 + 3 + 3 + 3 + 3 = 15. 5 × 3 = 15."
+  ],
+  "why": "It is the same apples read down, so it is still 15.",
+  "say": [
+   "Same array, read the columns.",
+   "5 columns of 3.",
+   "Add the 3s: 15.",
+   "5 × 3 = 15."
+  ],
+  "answer": "3 + 3 + 3 + 3 + 3 = 15. 5 × 3 = 15."
+ },
+ "wedo-0": {
+  "goal": "We find: how many stars?",
+  "steps": [
+   "There are 2 rows of 6.",
+   "Add the rows: 6 + 6 = 12.",
+   "2 rows of 6 is 2 × 6.",
+   "So there are 12 stars. 6 + 6 = 12. 2 × 6 = 12."
+  ],
+  "why": "2 rows of 6 make 12.",
+  "say": [
+   "2 rows of 6.",
+   "6 + 6 = 12.",
+   "2 × 6 = 12."
+  ],
+  "answer": "There are 12 stars. 2 × 6 = 12."
+ },
+ "wedo-1": {
+  "goal": "We find: 2 multiplications for the array.",
+  "steps": [
+   "Rows: 3 rows of 4.",
+   "Count in 4s, 3 times: 4, 8, 12.",
+   "Columns: 4 columns of 3.",
+   "Count in 3s, 4 times: 3, 6, 9, 12.",
+   "So 3 × 4 = 12 and 4 × 3 = 12."
+  ],
+  "why": "One array read two ways. Both are 12.",
+  "say": [
+   "One array, two multiplications.",
+   "3 rows of 4.",
+   "3 × 4 = 12.",
+   "4 × 3 = 12."
+  ],
+  "answer": "3 × 4 = 12 and 4 × 3 = 12."
+ },
+ "wedo-2": {
+  "goal": "We find: an array for 3 + 3 + 3 + 3 + 3 = 15.",
+  "steps": [
+   "Count the 3s: 5.",
+   "Draw 5 rows of 3 dots.",
+   "Count in 3s, 5 times: 3, 6, 9, 12, 15.",
+   "So the array is 5 rows of 3. 5 × 3 = 15."
+  ],
+  "why": "Each 3 is one row. 5 rows of 3 make 15.",
+  "say": [
+   "Each 3 is one row.",
+   "Draw 5 rows of 3.",
+   "Count in 3s to 15.",
+   "5 × 3 = 15."
+  ],
+  "answer": "The array is 5 rows of 3. 5 × 3 = 15."
+ },
+ "wedo-3": {
+  "goal": "We find: an array for 7 × 3, and the answer.",
+  "steps": [
+   "7 × 3 means 7 rows of 3.",
+   "Draw 7 rows of 3 dots.",
+   "Count in 3s, 7 times: 3, 6, 9, 12, 15, 18, 21.",
+   "So the array is 7 rows of 3. 7 × 3 = 21."
+  ],
+  "why": "7 rows of 3 make 21.",
+  "say": [
+   "7 rows of 3.",
+   "Draw 7 rows of 3.",
+   "Count in 3s to 21.",
+   "7 × 3 = 21."
+  ],
+  "answer": "The array is 7 rows of 3. 7 × 3 = 21."
+ },
+ "youdo-0": {
+  "goal": "We find: how many counters?",
+  "steps": [
+   "Count the rows: 2. Each row has 5.",
+   "Add the rows: 5 + 5 = 10.",
+   "2 rows of 5 is 2 × 5.",
+   "So there are 10 counters. 5 + 5 = 10. 2 × 5 = 10."
+  ],
+  "why": "2 rows of 5 make 10.",
+  "say": [
+   "2 rows of 5.",
+   "5 + 5 = 10.",
+   "2 × 5 = 10."
+  ],
+  "answer": "There are 10 counters. 2 × 5 = 10."
+ },
+ "youdo-1": {
+  "goal": "We find: 2 + 2 + 2 + 2 = ? and 4 × 2 = ?",
+  "steps": [
+   "Loop each column: 4 columns.",
+   "Each column has 2.",
+   "Add: 2 + 2 + 2 + 2 = 8.",
+   "4 columns of 2 is 4 × 2.",
+   "So 2 + 2 + 2 + 2 = 8. 4 × 2 = 8."
+  ],
+  "why": "4 columns of 2 make 8.",
+  "say": [
+   "Columns go down.",
+   "4 columns of 2.",
+   "Add the 2s: 8.",
+   "4 × 2 = 8."
+  ],
+  "answer": "2 + 2 + 2 + 2 = 8. 4 × 2 = 8."
+ },
+ "youdo-2": {
+  "goal": "We find: how many eggs?",
+  "steps": [
+   "Count the rows: 2.",
+   "Each row has 3.",
+   "Count in 3s, 2 times: 3, 6.",
+   "So there are 2 rows of 3. There are 6 eggs. 2 × 3 = 6."
+  ],
+  "why": "2 rows of 3 make 6.",
+  "say": [
+   "2 rows of 3.",
+   "Count in 3s: 3, 6.",
+   "2 × 3 = 6.",
+   "There are 6 eggs."
+  ],
+  "answer": "There are 6 eggs. 2 × 3 = 6."
+ },
+ "youdo-3": {
+  "goal": "We find: 2 multiplications for the array.",
+  "steps": [
+   "Rows: 2 rows of 9.",
+   "9 + 9 = 18.",
+   "Columns: 9 columns of 2.",
+   "Count in 2s, 9 times: 2, 4, 6, 8, 10, 12, 14, 16, 18.",
+   "So 2 × 9 = 18 and 9 × 2 = 18."
+  ],
+  "why": "One array read two ways. Both are 18.",
+  "say": [
+   "One array, two multiplications.",
+   "2 rows of 9.",
+   "2 × 9 = 18.",
+   "9 × 2 = 18."
+  ],
+  "answer": "2 × 9 = 18 and 9 × 2 = 18."
+ },
+ "youdo-4": {
+  "goal": "We find: which matches the array?",
+  "steps": [
+   "Count the rows: 4. Each row has 3.",
+   "Count in 3s, 4 times: 3, 6, 9, 12.",
+   "a) 4 × 3 = 12 is 4 rows of 3. Yes.",
+   "b) 4 + 3 = 7 adds. No.",
+   "c) 3 × 3 = 9 is only 3 rows. No.",
+   "So a) 4 × 3 = 12 matches. Circle a)."
+  ],
+  "why": "The array has 4 rows of 3, and 4 × 3 = 12.",
+  "say": [
+   "4 rows of 3.",
+   "Count in 3s: 3, 6, 9, 12.",
+   "4 × 3 = 12.",
+   "I circle a)."
+  ],
+  "answer": "a) 4 × 3 = 12 matches the array."
+ },
+ "youdo-5": {
+  "goal": "We find: an array for 2 + 2 + 2 = 6.",
+  "steps": [
+   "Count the 2s: 3.",
+   "Draw 3 rows of 2 dots.",
+   "Count in 2s, 3 times: 2, 4, 6.",
+   "So the array is 3 rows of 2. 3 × 2 = 6."
+  ],
+  "why": "Each 2 is one row. 3 rows of 2 make 6.",
+  "say": [
+   "Each 2 is one row.",
+   "Draw 3 rows of 2.",
+   "Count in 2s: 2, 4, 6.",
+   "3 × 2 = 6."
+  ],
+  "answer": "The array is 3 rows of 2. 3 × 2 = 6."
+ },
+ "youdo-6": {
+  "goal": "We find: how many cakes are left?",
+  "steps": [
+   "We know: 3 rows of 4 cakes. Sam eats 2.",
+   "First find all the cakes: 3 × 4.",
+   "Count in 4s, 3 times: 4, 8, 12.",
+   "Sam eats 2. Take away: 12 − 2 = 10.",
+   "So 10 cakes are left."
+  ],
+  "why": "3 rows of 4 is 12 cakes, and 12 − 2 = 10.",
+  "say": [
+   "Multiply, then take away.",
+   "3 × 4 = 12.",
+   "12 − 2 = 10.",
+   "10 cakes are left."
+  ],
+  "answer": "10 cakes are left."
+ },
+ "youdo-7": {
+  "goal": "We decide: can you see 5 × 4 and 4 × 5 in this array?",
+  "steps": [
+   "Rows: 4 rows of 5. 4 × 5 = 20.",
+   "Columns: 5 columns of 4. 5 × 4 = 20.",
+   "Both are in the same array.",
+   "So yes, we can see both. Circle Yes."
+  ],
+  "why": "4 rows of 5 and 5 columns of 4 are the same 20 dots.",
+  "say": [
+   "4 rows of 5.",
+   "4 × 5 = 20.",
+   "5 × 4 = 20.",
+   "We see both. Yes."
+  ],
+  "answer": "Yes, we can see both 4 × 5 and 5 × 4."
+ },
+ "exit-0": {
+  "goal": "We find: how many counters?",
+  "steps": [
+   "Count the rows: 3. Each row has 6.",
+   "Add the rows: 6 + 6 + 6 = 18.",
+   "3 rows of 6 is 3 × 6.",
+   "So there are 18 counters. 6 + 6 + 6 = 18. 3 × 6 = 18."
+  ],
+  "why": "3 rows of 6 make 18.",
+  "say": [
+   "3 rows of 6.",
+   "6 + 6 + 6 = 18.",
+   "3 × 6 = 18."
+  ],
+  "answer": "There are 18 counters. 3 × 6 = 18."
+ },
+ "exit-1": {
+  "goal": "We decide: true or false, for each one.",
+  "steps": [
+   "Check 4 × 2 = 2 × 4. Both are 8. True.",
+   "Check 2 × 5 = 5 + 5. Both are 10. True.",
+   "Check 3 × 3 = 6. 3 × 3 is 3, 6, 9. False.",
+   "So 4 × 2 = 2 × 4 is true. 2 × 5 = 5 + 5 is true. 3 × 3 = 6 is false."
+  ],
+  "why": "4 × 2 and 2 × 4 are 8. 2 × 5 is 10. 3 × 3 is 9, not 6.",
+  "say": [
+   "Both sides are 8: true.",
+   "Both sides are 10: true.",
+   "3 × 3 = 9, not 6.",
+   "True, true, false."
+  ],
+  "answer": "4 × 2 = 2 × 4 is true, 2 × 5 = 5 + 5 is true, and 3 × 3 = 6 is false."
+ }
+}

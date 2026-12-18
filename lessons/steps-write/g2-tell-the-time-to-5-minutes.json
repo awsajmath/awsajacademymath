@@ -1,0 +1,32 @@
+{
+ "pre-0": {
+  "goal": "We find: the minutes in 1 hour.",
+  "steps": [
+   "The long hand goes round once in 1 hour.",
+   "Count in 5s round the clock: 5, 10, 15 ... 60.",
+   "So 1 hour = 60 minutes."
+  ],
+  "why": "12 jumps of 5 minutes take the long hand all the way round: 60.",
+  "say": [
+   "The long hand goes round once.",
+   "Count in 5s.",
+   "1 hour is 60 minutes."
+  ],
+  "answer": "1 hour = 60 minutes."
+ },
+ "warm-1": {
+  "goal": "We find: the total of 50 dh, 25 dh and 10 dh.",
+  "steps": [
+   "Start with the biggest coin: 50 dh.",
+   "Count on: 75, 85 dh.",
+   "So the total is 85 dh."
+  ],
+  "why": "50 + 25 + 10 = 85 dh.",
+  "say": [
+   "Biggest first.",
+   "Count on: 50, 75, 85.",
+   "It is 85 dh."
+  ],
+  "answer": "The total is 85 dh."
+ }
+}

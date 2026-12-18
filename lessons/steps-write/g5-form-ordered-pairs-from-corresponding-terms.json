@@ -1,0 +1,33 @@
+{
+ "warm-2": {
+  "goal": "We find: 3/4 of 24.",
+  "steps": [
+   "Draw a bar for 24 in 4 equal parts.",
+   "Find 1 part: 24 ÷ 4 = 6.",
+   "3/4 is 3 parts: 3 × 6 = 18.",
+   "So 3/4 of 24 = 18."
+  ],
+  "why": "1 part is 6, and 3/4 is 3 parts: 3 × 6 = 18.",
+  "say": [
+   "1 part: 24 ÷ 4 = 6.",
+   "3 parts: 3 × 6 = 18.",
+   "3/4 of 24 is 18."
+  ],
+  "answer": "3/4 of 24 = 18."
+ },
+ "warm-3": {
+  "goal": "We find: 2 L 400 mL = ? mL.",
+  "steps": [
+   "Split it: 2 L and 400 mL.",
+   "1 L = 1,000 mL, so 2 L = 2,000 mL.",
+   "So 2 L 400 mL = 2,000 + 400 = 2,400 mL."
+  ],
+  "why": "2 L is 2,000 mL, and 400 mL more makes 2,400 mL.",
+  "say": [
+   "Split it.",
+   "2 L = 2,000 mL.",
+   "Join: 2,400 mL."
+  ],
+  "answer": "2 L 400 mL = 2,400 mL."
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "pre-2": {
+  "goal": "We find: which bar has 4 equal parts.",
+  "steps": [
+   "Top bar: count the parts: 4.",
+   "Are the top bar's parts the same size? No.",
+   "Bottom bar: count the parts: 4.",
+   "Are the bottom bar's parts the same size? Yes.",
+   "So top bar: not equal parts. Bottom bar: 4 equal parts, circle it."
+  ],
+  "why": "Both bars have 4 parts, but only the bottom bar's parts are all the same size.",
+  "say": [
+   "Equal parts are the same size.",
+   "The bottom bar has 4 equal parts."
+  ],
+  "answer": "The bottom bar has 4 equal parts."
+ }
+}

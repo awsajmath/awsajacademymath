@@ -1,0 +1,34 @@
+{
+ "warm-1": {
+  "goal": "We find: 3 weeks in days.",
+  "steps": [
+   "1 week is 7 days.",
+   "Draw 3 bars of 7.",
+   "3 groups of 7: 3 × 7 = 21.",
+   "So 3 weeks = 21 days."
+  ],
+  "why": "Each week is 7 days, so 3 weeks is 3 groups of 7.",
+  "say": [
+   "1 week is 7 days.",
+   "3 × 7 = 21.",
+   "It is 21 days."
+  ],
+  "answer": "3 weeks = 21 days."
+ },
+ "pre-0": {
+  "goal": "We decide: is 96 a multiple of 4?",
+  "steps": [
+   "Use a fact: 4 × 20 = 80.",
+   "Count on in 4s: 84, 88, 92, 96.",
+   "That is 4 more jumps of 4.",
+   "So yes, 4 × 24 = 96. 96 is a multiple of 4."
+  ],
+  "why": "24 jumps of 4 land on 96.",
+  "say": [
+   "Count in 4s.",
+   "4 × 24 = 96.",
+   "96 is a multiple of 4."
+  ],
+  "answer": "Yes, 96 is a multiple of 4. 4 × 24 = 96."
+ }
+}

@@ -1,0 +1,60 @@
+{
+ "warm-0": {
+  "goal": "We find: how many sides the hexagon has.",
+  "steps": [
+   "Put a dot on one side. It is the start.",
+   "Count each side once: 1, 2, 3, 4, 5, 6.",
+   "Stop when you get back to the start.",
+   "So the hexagon has 6 sides."
+  ],
+  "why": "Each side of the hexagon counted once makes 6 sides.",
+  "say": [
+   "I count each side once.",
+   "A hexagon has 6 sides."
+  ],
+  "answer": "The hexagon has 6 sides."
+ },
+ "wedo-2": {
+  "goal": "We find: 1 yard = ? feet.",
+  "steps": [
+   "Lay foot rulers along a yardstick.",
+   "Count the rulers that fit.",
+   "So 1 yard = 3 feet."
+  ],
+  "why": "3 feet make 1 yard.",
+  "say": [
+   "How many feet in 1 yard?",
+   "1 yard = 3 feet."
+  ],
+  "answer": "1 yard = 3 feet."
+ },
+ "youdo-2": {
+  "goal": "We find: 1 foot = ? inches.",
+  "steps": [
+   "Look at a foot ruler.",
+   "Count the inch marks from 0 to the end.",
+   "So 1 foot = 12 inches."
+  ],
+  "why": "12 inches make 1 foot.",
+  "say": [
+   "How many inches in 1 foot?",
+   "1 foot = 12 inches."
+  ],
+  "answer": "1 foot = 12 inches."
+ },
+ "youdo-4": {
+  "goal": "We find: 2 feet = ? inches.",
+  "steps": [
+   "1 foot = 12 inches.",
+   "2 feet is 2 groups of 12 inches.",
+   "So 2 feet = 2 × 12 = 24 inches."
+  ],
+  "why": "Each foot is 12 inches, so 2 groups of 12 make 24.",
+  "say": [
+   "1 foot = 12 inches.",
+   "2 groups of 12.",
+   "2 feet = 24 inches."
+  ],
+  "answer": "2 feet = 24 inches."
+ }
+}

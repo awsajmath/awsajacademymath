@@ -1,0 +1,17 @@
+{
+ "warm-1": {
+  "goal": "We find: 1/4 of 80.",
+  "steps": [
+   "Draw a bar for 80 in 4 equal parts.",
+   "1/4 is 1 part. Find 80 ÷ 4 = 20.",
+   "So 1/4 of 80 is 20."
+  ],
+  "why": "4 equal parts of 20 make 80.",
+  "say": [
+   "1/4 is 1 part.",
+   "80 ÷ 4 = 20.",
+   "1/4 of 80 is 20."
+  ],
+  "answer": "1/4 of 80 is 20."
+ }
+}

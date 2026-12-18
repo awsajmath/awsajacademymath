@@ -1,0 +1,19 @@
+{
+ "warm-2": {
+  "goal": "We find: the square.",
+  "steps": [
+   "Look at each shape.",
+   "Count the sides of each shape.",
+   "Find 4 straight sides, all the same length.",
+   "So the square is on the left. Circle it."
+  ],
+  "why": "The shape on the left has 4 straight sides, all the same length, so it is a square.",
+  "say": [
+   "A square has 4 sides,",
+   "all the same.",
+   "The square is",
+   "on the left."
+  ],
+  "answer": "The square is on the left."
+ }
+}

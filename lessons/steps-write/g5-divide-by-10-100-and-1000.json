@@ -1,0 +1,295 @@
+{
+ "warm-1": {
+  "goal": "We find: 34 × 100.",
+  "steps": [
+   "Write 34 in a place value chart: 3 tens and 4 ones.",
+   "× 100: every digit moves 2 places to the left.",
+   "3 tens become 3 thousands. 4 ones become 4 hundreds.",
+   "Write 0 in each empty place up to the ones.",
+   "So 34 × 100 = 3,400."
+  ],
+  "why": "Every digit moves 2 places left, so the number is 100 times bigger. Check: 3,400 ÷ 100 = 34.",
+  "say": [
+   "× 100: 2 places left.",
+   "Write 0 in the ones.",
+   "34 × 100 = 3,400."
+  ],
+  "answer": "34 × 100 = 3,400."
+ },
+ "ido-0": {
+  "goal": "We find: 3 ÷ 10 and 80 ÷ 100.",
+  "steps": [
+   "3 ÷ 10: digits move 1 place right. 3 ÷ 10 = 0.3.",
+   "80 ÷ 100: digits move 2 places right. 80 ÷ 100 = 0.8.",
+   "So 3 ÷ 10 = 0.3 and 80 ÷ 100 = 0.8."
+  ],
+  "why": "× moves the digits left and ÷ moves them right: 1, 2 or 3 places for 10, 100 or 1,000.",
+  "say": [
+   "× moves left. ÷ moves right.",
+   "10: 1 place. 100: 2 places.",
+   "0.3, 0.8."
+  ],
+  "answer": "3 ÷ 10 = 0.3 and 80 ÷ 100 = 0.8."
+ },
+ "ido-1": {
+  "goal": "We find: 210 ÷ 10.",
+  "steps": [
+   "Write 210 in a place value chart: 2 hundreds and 1 ten.",
+   "÷ 10: every digit moves 1 place to the right.",
+   "2 hundreds become 2 tens. 1 ten becomes 1 one.",
+   "So 210 ÷ 10 = 21."
+  ],
+  "why": "Every digit moves 1 place right, so the number is 10 times smaller. Check: 21 × 10 = 210.",
+  "say": [
+   "÷ 10: 1 place right.",
+   "The digits move.",
+   "210 ÷ 10 = 21."
+  ],
+  "answer": "210 ÷ 10 = 21."
+ },
+ "ido-2": {
+  "goal": "We find: 210 ÷ 1,000.",
+  "steps": [
+   "Write 210 in a place value chart: 2 hundreds and 1 ten.",
+   "÷ 1,000: every digit moves 3 places to the right.",
+   "2 hundreds become 2 tenths. 1 ten becomes 1 hundredth.",
+   "Write 0 in the ones.",
+   "So 210 ÷ 1,000 = 0.21."
+  ],
+  "why": "Every digit moves 3 places right, so the number is 1,000 times smaller. Check: 0.21 × 1,000 = 210.",
+  "say": [
+   "÷ 1,000: 3 places right.",
+   "Write 0 in the ones.",
+   "210 ÷ 1,000 = 0.21."
+  ],
+  "answer": "210 ÷ 1,000 = 0.21."
+ },
+ "wedo-0": {
+  "goal": "We find: 43.4 ÷ 100.",
+  "steps": [
+   "Write 43.4 in a place value chart: 4 tens and 3 ones and 4 tenths.",
+   "÷ 100: every digit moves 2 places to the right.",
+   "Write 0 in the ones.",
+   "So 43.4 ÷ 100 = 0.434."
+  ],
+  "why": "Every digit moves 2 places right, so the number is 100 times smaller. Check: 0.434 × 100 = 43.4.",
+  "say": [
+   "÷ 100: 2 places right.",
+   "Write 0 in the ones.",
+   "43.4 ÷ 100 = 0.434."
+  ],
+  "answer": "43.4 ÷ 100 = 0.434."
+ },
+ "wedo-1": {
+  "goal": "We find: 123 ÷ 10, 123 ÷ 100 and 123 ÷ 1,000.",
+  "steps": [
+   "Write 123 in a place value chart.",
+   "123 ÷ 10: digits move 1 place right. 123 ÷ 10 = 12.3.",
+   "123 ÷ 100: digits move 2 places right. 123 ÷ 100 = 1.23.",
+   "123 ÷ 1,000: digits move 3 places right. 123 ÷ 1,000 = 0.123.",
+   "So the answers are 12.3, 1.23 and 0.123."
+  ],
+  "why": "× moves the digits left and ÷ moves them right: 1, 2 or 3 places for 10, 100 or 1,000.",
+  "say": [
+   "× moves left. ÷ moves right.",
+   "10: 1 place. 100: 2 places.",
+   "1,000: 3 places.",
+   "12.3, 1.23, 0.123."
+  ],
+  "answer": "123 ÷ 10 = 12.3. 123 ÷ 100 = 1.23. 123 ÷ 1,000 = 0.123."
+ },
+ "youdo-0": {
+  "goal": "We find: 64 ÷ 10.",
+  "steps": [
+   "Write 64 in a place value chart: 6 tens and 4 ones.",
+   "÷ 10: every digit moves 1 place to the right.",
+   "6 tens become 6 ones. 4 ones become 4 tenths.",
+   "So 64 ÷ 10 = 6.4."
+  ],
+  "why": "Every digit moves 1 place right, so the number is 10 times smaller. Check: 6.4 × 10 = 64.",
+  "say": [
+   "÷ 10: 1 place right.",
+   "The digits move.",
+   "64 ÷ 10 = 6.4."
+  ],
+  "answer": "64 ÷ 10 = 6.4."
+ },
+ "youdo-3": {
+  "goal": "We find: 29 ÷ 10, 614 ÷ 1,000 and 7.5 ÷ 100.",
+  "steps": [
+   "29 ÷ 10: digits move 1 place right. 29 ÷ 10 = 2.9.",
+   "614 ÷ 1,000: digits move 3 places right. 614 ÷ 1,000 = 0.614.",
+   "7.5 ÷ 100: digits move 2 places right. 7.5 ÷ 100 = 0.075.",
+   "So the answers are 2.9, 0.614 and 0.075."
+  ],
+  "why": "× moves the digits left and ÷ moves them right: 1, 2 or 3 places for 10, 100 or 1,000.",
+  "say": [
+   "× moves left. ÷ moves right.",
+   "10: 1 place. 100: 2 places.",
+   "1,000: 3 places.",
+   "2.9, 0.614, 0.075."
+  ],
+  "answer": "29 ÷ 10 = 2.9. 614 ÷ 1,000 = 0.614. 7.5 ÷ 100 = 0.075."
+ },
+ "exit-0": {
+  "goal": "We find: 506 ÷ 100 and 2.4 ÷ 100.",
+  "steps": [
+   "506 ÷ 100: digits move 2 places right. 506 ÷ 100 = 5.06.",
+   "2.4 ÷ 100: digits move 2 places right. 2.4 ÷ 100 = 0.024.",
+   "So 506 ÷ 100 = 5.06 and 2.4 ÷ 100 = 0.024."
+  ],
+  "why": "÷ 100 moves every digit 2 places to the right, each time.",
+  "say": [
+   "÷ 100: 2 places right.",
+   "Do each one.",
+   "5.06, 0.024."
+  ],
+  "answer": "506 ÷ 100 = 5.06 and 2.4 ÷ 100 = 0.024."
+ },
+ "exit-1": {
+  "goal": "We find: 63 ÷ 100.",
+  "steps": [
+   "Write 63 in a place value chart: 6 tens and 3 ones.",
+   "÷ 100: every digit moves 2 places to the right.",
+   "6 tens become 6 tenths. 3 ones become 3 hundredths.",
+   "Write 0 in the ones.",
+   "So 63 ÷ 100 = 0.63."
+  ],
+  "why": "Every digit moves 2 places right, so the number is 100 times smaller. Check: 0.63 × 100 = 63.",
+  "say": [
+   "÷ 100: 2 places right.",
+   "Write 0 in the ones.",
+   "63 ÷ 100 = 0.63."
+  ],
+  "answer": "63 ÷ 100 = 0.63."
+ },
+ "youdo-2": {
+  "goal": "We find: 35 ÷ 100.",
+  "steps": [
+   "Write 35 in a place value chart: 3 tens and 5 ones.",
+   "÷ 100: every digit moves 2 places to the right.",
+   "3 tens become 3 tenths. 5 ones become 5 hundredths.",
+   "Write 0 in the ones.",
+   "So 35 ÷ 100 = 0.35."
+  ],
+  "why": "Every digit moves 2 places right, so the number is 100 times smaller. Check: 0.35 × 100 = 35.",
+  "say": [
+   "÷ 100: 2 places right.",
+   "Write 0 in the ones.",
+   "35 ÷ 100 = 0.35."
+  ],
+  "answer": "35 ÷ 100 = 0.35."
+ },
+ "youdo-5": {
+  "goal": "We find: 586 ÷ 1,000.",
+  "steps": [
+   "Write 586 in a place value chart: 5 hundreds and 8 tens and 6 ones.",
+   "÷ 1,000: every digit moves 3 places to the right.",
+   "Write 0 in the ones.",
+   "So 586 ÷ 1,000 = 0.586."
+  ],
+  "why": "Every digit moves 3 places right, so the number is 1,000 times smaller. Check: 0.586 × 1,000 = 586.",
+  "say": [
+   "÷ 1,000: 3 places right.",
+   "Write 0 in the ones.",
+   "586 ÷ 1,000 = 0.586."
+  ],
+  "answer": "586 ÷ 1,000 = 0.586."
+ },
+ "youdo-7": {
+  "goal": "We find: 3,006 ÷ 100.",
+  "steps": [
+   "Write 3,006 in a place value chart: 3 thousands and 6 ones.",
+   "÷ 100: every digit moves 2 places to the right.",
+   "3 thousands become 3 tens. 6 ones become 6 hundredths.",
+   "So 3,006 ÷ 100 = 30.06."
+  ],
+  "why": "Every digit moves 2 places right, so the number is 100 times smaller. Check: 30.06 × 100 = 3,006.",
+  "say": [
+   "÷ 100: 2 places right.",
+   "The digits move.",
+   "3,006 ÷ 100 = 30.06."
+  ],
+  "answer": "3,006 ÷ 100 = 30.06."
+ },
+ "wedo-2": {
+  "goal": "We find: 40.8 ÷ 20.",
+  "steps": [
+   "÷ 20 is ÷ 2, then ÷ 10.",
+   "40.8 ÷ 2 = 20.4.",
+   "20.4 ÷ 10: digits move 1 place right. 2.04.",
+   "So 40.8 ÷ 20 = 2.04."
+  ],
+  "why": "Check: 2.04 × 20 = 40.8.",
+  "say": [
+   "÷ 2, then ÷ 10.",
+   "40.8 ÷ 2 = 20.4.",
+   "20.4 ÷ 10 = 2.04."
+  ],
+  "answer": "20.4, then 2.04."
+ },
+ "wedo-3": {
+  "goal": "We decide: <, > or = for 5.7 ÷ 10 and 57 ÷ 100.",
+  "steps": [
+   "5.7 ÷ 10: digits move 1 place right. 0.57.",
+   "57 ÷ 100: digits move 2 places right. 0.57.",
+   "Both are 0.57.",
+   "So circle =."
+  ],
+  "why": "Both sides are 0.57.",
+  "say": [
+   "5.7 ÷ 10 = 0.57.",
+   "57 ÷ 100 = 0.57.",
+   "Circle =."
+  ],
+  "answer": "= (both are 0.57)."
+ },
+ "youdo-6": {
+  "goal": "We decide: true or false for each one.",
+  "steps": [
+   "64 ÷ 10: 1 place right. 6.4. True.",
+   "5,400 ÷ 100 = 54, not 540. False.",
+   "7 ÷ 1,000: 3 places right. 0.007. True.",
+   "So True, False, True."
+  ],
+  "why": "÷ 10, ÷ 100, ÷ 1,000 move the digits 1, 2, 3 places right.",
+  "say": [
+   "Count the places.",
+   "5,400 ÷ 100 = 54.",
+   "True, false, true."
+  ],
+  "answer": "True. False (5,400 ÷ 100 = 54). True."
+ },
+ "youdo-1": {
+  "goal": "We find: the one equal to 48 ÷ 100.",
+  "steps": [
+   "÷ 100: every digit moves 2 places right.",
+   "4 tens become 4 tenths. 8 ones become 8 hundredths.",
+   "Write 0 in the ones: 0.48.",
+   "So circle b) 0.48."
+  ],
+  "why": "Check: 0.48 × 100 = 48.",
+  "say": [
+   "÷ 100: 2 places right.",
+   "48 becomes 0.48.",
+   "Circle b."
+  ],
+  "answer": "Circle b) 0.48."
+ },
+ "youdo-4": {
+  "goal": "We find: the missing numbers.",
+  "steps": [
+   "332 ÷ ? = 0.332: the digits moved 3 places right. ÷ 1,000.",
+   "? ÷ 10 = 5.09: use the inverse. 5.09 × 10 = 50.9.",
+   "20.7 ÷ 100: 2 places right. 0.207.",
+   "So 1,000, 50.9 and 0.207."
+  ],
+  "why": "Check: 332 ÷ 1,000 = 0.332 and 50.9 ÷ 10 = 5.09.",
+  "say": [
+   "Count the places.",
+   "3 places: 1,000.",
+   "50.9 and 0.207."
+  ],
+  "answer": "1,000. 50.9. 0.207."
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "warm-1": {
+  "goal": "We find: 2 km = ? m.",
+  "steps": [
+   "1 km = 1,000 m.",
+   "km to m is big to small, so multiply.",
+   "So 2 km = 2 × 1,000 = 2,000 m."
+  ],
+  "why": "Each km is 1,000 m. Check: 2,000 ÷ 1,000 = 2.",
+  "say": [
+   "1 km = 1,000 m.",
+   "Big to small: multiply.",
+   "2 km = 2,000 m."
+  ],
+  "answer": "2 km = 2,000 m."
+ }
+}

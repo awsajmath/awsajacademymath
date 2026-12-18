@@ -1,0 +1,17 @@
+{
+ "warm-3": {
+  "goal": "We find: the time 15 minutes before 9:00.",
+  "steps": [
+   "Start at 9:00. Count back.",
+   "Jump back 15 minutes to 8:45.",
+   "So 15 minutes before 9:00 is 8:45."
+  ],
+  "why": "From 8:45 to 9:00 is 15 minutes.",
+  "say": [
+   "Count back from 9:00.",
+   "Count back 15 minutes.",
+   "It starts at 8:45."
+  ],
+  "answer": "15 minutes before 9:00 is 8:45."
+ }
+}

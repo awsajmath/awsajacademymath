@@ -1,0 +1,33 @@
+{
+ "warm-1": {
+  "goal": "We find: the total of QR 1, QR 1, 50 dh and 10 dh.",
+  "steps": [
+   "Count the QR 1 notes: QR 1, QR 2.",
+   "Then count on the coins in dirhams: 50, 60 dh.",
+   "So the total is QR 2 and 60 dh."
+  ],
+  "why": "The notes make QR 2 and the coins make 60 dh.",
+  "say": [
+   "Notes first.",
+   "The notes make QR 2.",
+   "The coins make 60 dh.",
+   "It is QR 2 and 60 dh."
+  ],
+  "answer": "The total is QR 2 and 60 dh."
+ },
+ "pre-1": {
+  "goal": "We find: how many ones make 1 ten?",
+  "steps": [
+   "Look at 1 ten rod.",
+   "Lay cubes along it, 1 at a time.",
+   "Count the cubes.",
+   "So 1 ten = 10 ones."
+  ],
+  "why": "10 ones fill 1 ten rod. We can exchange 10 ones for 1 ten.",
+  "say": [
+   "Count the cubes in 1 ten.",
+   "10 ones make 1 ten."
+  ],
+  "answer": "1 ten = 10 ones."
+ }
+}

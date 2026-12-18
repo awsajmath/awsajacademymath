@@ -1,0 +1,63 @@
+{
+ "warm-3": {
+  "goal": "We find: 6 − 4 = ?",
+  "steps": [
+   "Count the counters: 6.",
+   "Take away 4.",
+   "Count the counters left: 1, 2.",
+   "So 6 − 4 = 2."
+  ],
+  "why": "6 take away 4 leaves 2.",
+  "say": [
+   "6 take away 4.",
+   "Count the counters left.",
+   "6 − 4 = 2."
+  ],
+  "answer": "6 − 4 = 2."
+ },
+ "warm-0": {
+  "goal": "We find: how many apples?",
+  "steps": [
+   "Touch each apple once.",
+   "Say 1 number for each: 1, 2, 3, 4, 5, 6.",
+   "Keep going: 7, 8, 9.",
+   "So there are 9 apples."
+  ],
+  "why": "One touch, one number. The last number we said was 9.",
+  "say": [
+   "Touch each apple once.",
+   "Say 1 number for each.",
+   "There are 9 apples."
+  ],
+  "answer": "There are 9 apples."
+ },
+ "warm-1": {
+  "goal": "We decide: which ribbon is shorter?",
+  "steps": [
+   "They start at the same line.",
+   "The top ribbon stops first.",
+   "So circle the top ribbon. It is shorter."
+  ],
+  "why": "From the same start, the one that stops first is shorter.",
+  "say": [
+   "Line up the ends.",
+   "Shorter stops first."
+  ],
+  "answer": "The top ribbon is shorter."
+ },
+ "warm-2": {
+  "goal": "We find: 1 full ten and 4 ones = ?",
+  "steps": [
+   "The full frame is 10.",
+   "Count on 4 ones from 10.",
+   "So 10 and 4 more is 14."
+  ],
+  "why": "1 ten is 10. 4 more ones make 14.",
+  "say": [
+   "The full frame is 10.",
+   "Then count on the ones.",
+   "10 and 4 more is 14."
+  ],
+  "answer": "10 and 4 more is 14."
+ }
+}

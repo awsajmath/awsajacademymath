@@ -1,0 +1,64 @@
+{
+ "warm-0": {
+  "goal": "We find: 9 + 6 = ?",
+  "steps": [
+   "Start at 9.",
+   "9 and 1 make 10. 6 is 1 and 5.",
+   "10 and 5 more is 15.",
+   "So 9 + 6 = 15."
+  ],
+  "why": "We made 10 first. 10 and 5 make 15.",
+  "say": [
+   "9 and 1 make 10.",
+   "6 is 1 and 5.",
+   "10 and 5 is 15."
+  ],
+  "answer": "9 + 6 = 15."
+ },
+ "warm-2": {
+  "goal": "We find: 4 tens and 3 ones = ?",
+  "steps": [
+   "Count the tens in 10s: 10, 20, 30, 40.",
+   "Count on 3 ones from 40.",
+   "So 4 tens is 40. 3 more ones: 43."
+  ],
+  "why": "4 tens is 40. 3 more ones make 43.",
+  "say": [
+   "Count the tens in 10s.",
+   "Then count on the ones.",
+   "4 tens and 3 ones is 43."
+  ],
+  "answer": "4 tens and 3 ones is 43."
+ },
+ "warm-1": {
+  "goal": "We decide: which shape has 2 equal parts?",
+  "steps": [
+   "Number the parts of each shape.",
+   "A: the parts are not the same size.",
+   "B: the 2 parts are the same size.",
+   "So B has 2 equal parts. Circle B."
+  ],
+  "why": "Equal parts are the same size, and only the parts of B are the same size.",
+  "say": [
+   "Equal parts are the same size.",
+   "B has 2 equal parts."
+  ],
+  "answer": "B has 2 equal parts."
+ },
+ "warm-3": {
+  "goal": "We decide: which shape has 3 of 4 equal parts shaded?",
+  "steps": [
+   "Each shape has 4 equal parts.",
+   "Count the shaded parts of A. It is not 3.",
+   "Count the shaded parts of B: 1, 2, 3.",
+   "So B has 3 of 4 equal parts shaded. Circle B."
+  ],
+  "why": "B has 4 equal parts and 3 are shaded. That is 3 fourths.",
+  "say": [
+   "4 equal parts are fourths.",
+   "3 shaded parts are 3 fourths.",
+   "B shows 3 fourths."
+  ],
+  "answer": "B has 3 of 4 equal parts shaded (3 fourths)."
+ }
+}

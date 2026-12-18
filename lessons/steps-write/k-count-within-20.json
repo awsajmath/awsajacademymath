@@ -1,0 +1,294 @@
+{
+ "pre-1": {
+  "goal": "We find: the number after 9. Is it 8 or 10?",
+  "steps": [
+   "After means the next number.",
+   "Count: 7, 8, 9, then 10.",
+   "8 comes before 9, not after.",
+   "So the number after 9 is 10."
+  ],
+  "why": "When we count, 10 comes right after 9.",
+  "say": [
+   "After means the next number.",
+   "After 9 comes 10."
+  ],
+  "answer": "The number after 9 is 10."
+ },
+ "ido-0": {
+  "goal": "We find: 10 and 4 more is ?",
+  "steps": [
+   "The full frame is 10.",
+   "Do not count from 1. Start at 10.",
+   "Count on 4: 11, 12, 13, 14.",
+   "So 10 and 4 more is 14."
+  ],
+  "why": "10 counters and 4 more counters make 14.",
+  "say": [
+   "The full frame is 10.",
+   "I count on: 11, 12, 13, 14.",
+   "10 and 4 more is 14."
+  ],
+  "answer": "10 and 4 more is 14."
+ },
+ "wedo-0": {
+  "goal": "We find: 10 and 6 more is ?",
+  "steps": [
+   "The full frame is 10.",
+   "Do not count from 1. Start at 10.",
+   "Count on 6: 11, 12, 13, 14, 15, 16.",
+   "Write the 1 first, then the 6.",
+   "So 10 and 6 more is 16."
+  ],
+  "why": "10 counters and 6 more counters make 16.",
+  "say": [
+   "The full frame is 10.",
+   "I count on: 11 to 16.",
+   "10 and 6 more is 16."
+  ],
+  "answer": "10 and 6 more is 16."
+ },
+ "wedo-1": {
+  "goal": "We find: the missing numbers. Count back: 18, 17, ?, ?, 14",
+  "steps": [
+   "Each box is 1 less.",
+   "Start at 17. Jump −1: 16.",
+   "Jump −1 again: 15.",
+   "Check: 15, then 14.",
+   "So the missing numbers are 16 and 15."
+  ],
+  "why": "18, 17, 16, 15, 14: each number is 1 less.",
+  "say": [
+   "Count back: 1 less each time.",
+   "18, 17, 16, 15, 14."
+  ],
+  "answer": "The missing numbers are 16 and 15."
+ },
+ "wedo-2": {
+  "goal": "We find: the number Amir misses. 13, 14, 15, 16, 18, 19",
+  "steps": [
+   "Count from 13. Every number comes once.",
+   "Count: 13, 14, 15, 16, then 17.",
+   "Amir says 18 after 16.",
+   "17 is not there.",
+   "So the missing number is 17. Circle 17."
+  ],
+  "why": "17 comes between 16 and 18.",
+  "say": [
+   "Every number comes once.",
+   "16, 17, 18.",
+   "Amir misses 17."
+  ],
+  "answer": "The missing number is 17."
+ },
+ "youdo-0": {
+  "goal": "We find: how many counters?",
+  "steps": [
+   "The full frame is 10.",
+   "Start at 10. Count on: 11, 12.",
+   "Write the 1 first, then the 2.",
+   "So there are 12 counters."
+  ],
+  "why": "10 and 2 more is 12.",
+  "say": [
+   "The full frame is 10.",
+   "I count on: 11, 12.",
+   "10 and 2 more is 12."
+  ],
+  "answer": "There are 12 counters."
+ },
+ "youdo-1": {
+  "goal": "We find: how many counters?",
+  "steps": [
+   "The full frame is 10.",
+   "Start at 10. Count on: 11, 12, 13.",
+   "Write the 1 first, then the 3.",
+   "So there are 13 counters."
+  ],
+  "why": "10 and 3 more is 13.",
+  "say": [
+   "The full frame is 10.",
+   "I count on: 11, 12, 13.",
+   "10 and 3 more is 13."
+  ],
+  "answer": "There are 13 counters."
+ },
+ "youdo-2": {
+  "goal": "We find: how many counters?",
+  "steps": [
+   "The full frame is 10.",
+   "Start at 10. Count on: 11, 12, 13, 14, 15, 16, 17, 18.",
+   "Write the 1 first: 18, not 81.",
+   "So there are 18 counters."
+  ],
+  "why": "10 and 8 more is 18.",
+  "say": [
+   "The full frame is 10.",
+   "I count on to 18.",
+   "10 and 8 more is 18."
+  ],
+  "answer": "There are 18 counters."
+ },
+ "exit-0": {
+  "goal": "We find: the missing numbers. 16, 17, ?, ?, 20",
+  "steps": [
+   "Each box is 1 more.",
+   "Start at 17. Jump +1: 18.",
+   "Jump +1 again: 19.",
+   "Check: 19, then 20.",
+   "So the missing numbers are 18 and 19."
+  ],
+  "why": "16, 17, 18, 19, 20: each number is 1 more.",
+  "say": [
+   "I count on to 20.",
+   "16, 17, 18, 19, 20."
+  ],
+  "answer": "The missing numbers are 18 and 19."
+ },
+ "youdo-3": {
+  "goal": "We find: the missing numbers. Count on: 10, 11, 12, ?, ? Count back: 20, 19, ?, ?, ?",
+  "steps": [
+   "Track 1 goes up. Each box is 1 more.",
+   "Count on from 12: 13, 14.",
+   "Track 2 goes down. Each box is 1 less.",
+   "Count back from 19: 18, 17, 16.",
+   "So track 1 is 13, 14. Track 2 is 18, 17, 16."
+  ],
+  "why": "On is 1 more each box. Back is 1 less each box.",
+  "say": [
+   "On is 1 more.",
+   "Back is 1 less.",
+   "10, 11, 12, 13, 14.",
+   "20, 19, 18, 17, 16."
+  ],
+  "answer": "The missing numbers are 13, 14 and 18, 17, 16."
+ },
+ "youdo-4": {
+  "goal": "We find: how many frogs?",
+  "steps": [
+   "The frogs are not in rows.",
+   "Start at the top.",
+   "Cross off each frog as you count.",
+   "Check: every frog has a cross.",
+   "So there are 11 frogs."
+  ],
+  "why": "Each frog got one number. The last number is 11.",
+  "say": [
+   "I cross off each one.",
+   "I count each frog once.",
+   "There are 11 frogs."
+  ],
+  "answer": "There are 11 frogs."
+ },
+ "youdo-5": {
+  "goal": "We find: the number after 15. Then the number before 20.",
+  "steps": [
+   "After is the next number. 15, then 16.",
+   "14 is before 15. 51 is not next to 15.",
+   "Before is just behind. Count: 18, 19, 20.",
+   "21 is after 20. 2 is not next to 20.",
+   "So after 15 is 16. Before 20 is 19."
+  ],
+  "why": "16 comes right after 15. 19 comes right before 20.",
+  "say": [
+   "After is the next number.",
+   "Before is just behind.",
+   "After 15 is 16.",
+   "Before 20 is 19."
+  ],
+  "answer": "After 15 is 16. Before 20 is 19."
+ },
+ "youdo-6": {
+  "goal": "We find: all the numbers Noor says. Noor counts back from 16 to 10.",
+  "steps": [
+   "Count back from 16 to 10.",
+   "16, 15, 14, 13, 12, 11, 10.",
+   "15, 13 and 12 are in the count.",
+   "Noor starts at 16. Noor does not say 17 or 19.",
+   "So Noor says 15, 13 and 12. Circle them."
+  ],
+  "why": "15, 13 and 12 are between 16 and 10. 17 and 19 are more than 16.",
+  "say": [
+   "Noor counts back from 16.",
+   "16, 15, 14, 13, 12, 11, 10.",
+   "I circle 15, 13, 12."
+  ],
+  "answer": "Noor says 15, 13 and 12."
+ },
+ "exit-1": {
+  "goal": "We find: how many counters?",
+  "steps": [
+   "The full frame is 10.",
+   "Start at 10. Count on: 11, 12, 13, 14, 15.",
+   "Write the 1 first, then the 5.",
+   "So there are 15 counters."
+  ],
+  "why": "10 and 5 more is 15.",
+  "say": [
+   "The full frame is 10.",
+   "I count on to 15.",
+   "10 and 5 more is 15."
+  ],
+  "answer": "There are 15 counters."
+ },
+ "warm-2": {
+  "goal": "We find: which shape is the triangle.",
+  "steps": [
+   "Look at each shape.",
+   "Run your finger along each side. Count the sides.",
+   "The 2nd shape has 3 straight sides.",
+   "So the triangle is the 2nd shape. Circle it."
+  ],
+  "why": "It has 3 straight sides and 3 corners, so it is a triangle.",
+  "say": [
+   "A triangle has 3 sides.",
+   "It has 3 corners.",
+   "The triangle is the 2nd shape."
+  ],
+  "answer": "The triangle is the 2nd shape."
+ },
+ "pre-0": {
+  "goal": "We find: how many stars?",
+  "steps": [
+   "Touch each star once.",
+   "Say 1 number for each: 1, 2, 3, 4, 5, 6.",
+   "Keep going: 7, 8.",
+   "So there are 8 stars."
+  ],
+  "why": "One touch, one number. The last number we said was 8.",
+  "say": [
+   "Touch each star once.",
+   "Say 1 number for each.",
+   "There are 8 stars."
+  ],
+  "answer": "There are 8 stars."
+ },
+ "warm-0": {
+  "goal": "We find: how many counters?",
+  "steps": [
+   "The top row is full: 5.",
+   "Count on along the bottom row: 6, 7.",
+   "So there are 7 counters."
+  ],
+  "why": "5 on top and 2 more on the bottom make 7.",
+  "say": [
+   "The top row is 5.",
+   "Count on along the bottom.",
+   "There are 7 counters."
+  ],
+  "answer": "There are 7 counters."
+ },
+ "warm-3": {
+  "goal": "We find: 4 apples and 2 apples. How many in all?",
+  "steps": [
+   "Count the apples: 4.",
+   "Keep counting the 2 more: 5, 6.",
+   "So there are 6 apples in all."
+  ],
+  "why": "4 and 2 more make 6.",
+  "say": [
+   "In all means both parts.",
+   "4 and 2 make 6."
+  ],
+  "answer": "There are 6 apples in all."
+ }
+}

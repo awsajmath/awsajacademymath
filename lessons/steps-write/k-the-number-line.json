@@ -1,0 +1,370 @@
+{
+ "warm-2": {
+  "goal": "We find: 5, 4, 3, ?",
+  "steps": [
+   "Count back. Each number is 1 less.",
+   "Start at 3. Jump −1.",
+   "3 − 1 = 2.",
+   "So the next number is 2."
+  ],
+  "why": "2 is 1 less than 3.",
+  "say": [
+   "Counting back, each is 1 less.",
+   "5, 4, 3, 2."
+  ],
+  "answer": "The next number is 2."
+ },
+ "wedo-1": {
+  "goal": "We find: the missing numbers. 0, 1, 2, 3, 4, 5, 6, ?, ?, ?, ?",
+  "steps": [
+   "The numbers go up 1 each mark.",
+   "Start at 6. Jump +1: 7.",
+   "Count on: 8, 9, 10.",
+   "So the missing numbers are 7, 8, 9 and 10."
+  ],
+  "why": "After 6 comes 7, 8, 9, 10. Each mark is 1 more.",
+  "say": [
+   "The numbers go up 1 each mark.",
+   "After 6 comes 7, 8, 9, 10."
+  ],
+  "answer": "The missing numbers are 7, 8, 9 and 10."
+ },
+ "youdo-4": {
+  "goal": "We find: the missing numbers. 0, 1, 2, ?, ?, ?, 6",
+  "steps": [
+   "Each mark is 1 more.",
+   "Start at 2. Jump +1: 3.",
+   "Count on: 4, 5.",
+   "Check: 5, then 6.",
+   "So the missing numbers are 3, 4 and 5."
+  ],
+  "why": "0, 1, 2, 3, 4, 5, 6: each mark is 1 more.",
+  "say": [
+   "Each mark is 1 more.",
+   "0, 1, 2, 3, 4, 5."
+  ],
+  "answer": "The missing numbers are 3, 4 and 5."
+ },
+ "youdo-5": {
+  "goal": "We find: the missing numbers. 2, 3, ?, ?, ?, 7, 8",
+  "steps": [
+   "The line starts at 2, not 0.",
+   "Each mark is 1 more.",
+   "Start at 3. Count on: 4, 5, 6.",
+   "Check: 6, then 7.",
+   "So the missing numbers are 4, 5 and 6."
+  ],
+  "why": "2, 3, 4, 5, 6, 7, 8: each mark is 1 more.",
+  "say": [
+   "The line starts at 2.",
+   "Each mark is 1 more.",
+   "2, 3, 4, 5, 6."
+  ],
+  "answer": "The missing numbers are 4, 5 and 6."
+ },
+ "warm-1": {
+  "goal": "We find: the circle.",
+  "steps": [
+   "Look at each shape.",
+   "Run your finger around each shape.",
+   "Find the round shape with no corners.",
+   "So the circle is in the middle. Circle it."
+  ],
+  "why": "The middle shape is round, with no straight sides and no corners, so it is a circle.",
+  "say": [
+   "A circle is round.",
+   "It has no corners.",
+   "The circle is",
+   "in the middle."
+  ],
+  "answer": "The circle is in the middle."
+ },
+ "pre-1": {
+  "goal": "We find: 1 more than 8.",
+  "steps": [
+   "Say 8.",
+   "Count on 1.",
+   "So 1 more than 8 is 9."
+  ],
+  "why": "9 comes just after 8.",
+  "say": [
+   "1 more is the next number.",
+   "1 more than 8 is 9."
+  ],
+  "answer": "1 more than 8 is 9."
+ },
+ "pre-2": {
+  "goal": "We find: 1 less than 3.",
+  "steps": [
+   "Say 3.",
+   "Count back 1.",
+   "So 1 less than 3 is 2."
+  ],
+  "why": "2 comes just before 3.",
+  "say": [
+   "1 less is the number before.",
+   "1 less than 3 is 2."
+  ],
+  "answer": "1 less than 3 is 2."
+ },
+ "ido-1": {
+  "goal": "We find: 1 more than 6 on the number line.",
+  "steps": [
+   "Find 6.",
+   "Make 1 jump to the right.",
+   "So 1 more than 6 is 7."
+  ],
+  "why": "1 jump right from 6 lands on 7.",
+  "say": [
+   "1 more is 1 jump right.",
+   "1 more than 6 is 7."
+  ],
+  "answer": "1 more than 6 is 7."
+ },
+ "wedo-2": {
+  "goal": "We find: 1 less than 5. Circle it.",
+  "steps": [
+   "Find 5.",
+   "Make 1 jump back.",
+   "So circle 4."
+  ],
+  "why": "1 jump back from 5 lands on 4.",
+  "say": [
+   "1 less is 1 jump back.",
+   "1 less than 5 is 4."
+  ],
+  "answer": "1 less than 5 is 4."
+ },
+ "youdo-9": {
+  "goal": "We find: 1 more than 9. Circle 1 answer.",
+  "steps": [
+   "Find 9.",
+   "Make 1 jump to the right.",
+   "Look at 8, 10 and 1.",
+   "So circle 10."
+  ],
+  "why": "1 jump right from 9 lands on 10.",
+  "say": [
+   "1 more is 1 jump right.",
+   "1 more than 9 is 10."
+  ],
+  "answer": "1 more than 9 is 10."
+ },
+ "warm-3": {
+  "goal": "We find: 4 + 2 = ?",
+  "steps": [
+   "Count the red counters: 4.",
+   "Keep counting the blue: 5, 6.",
+   "So 4 + 2 = 6."
+  ],
+  "why": "4 and 2 more make 6.",
+  "say": [
+   "4 and 2 more.",
+   "I count them all.",
+   "4 + 2 = 6."
+  ],
+  "answer": "4 + 2 = 6."
+ },
+ "ido-0": {
+  "goal": "We find: the number 6 on the line.",
+  "steps": [
+   "Put your finger on 0.",
+   "Touch each mark: 0, 1, 2, 3, 4, 5, 6.",
+   "So circle 6."
+  ],
+  "why": "6 is 6 marks from 0.",
+  "say": [
+   "6 is 6 marks from 0.",
+   "Circle 6."
+  ],
+  "answer": "Circle 6."
+ },
+ "ido-2": {
+  "goal": "We find: how many jumps from 8 to 5.",
+  "steps": [
+   "Put your finger on 8.",
+   "Jump and count when you land: 7, 6, 5.",
+   "So from 8 to 5 is 3 jumps."
+  ],
+  "why": "We count each landing, not the start.",
+  "say": [
+   "I count when I land.",
+   "3 jumps."
+  ],
+  "answer": "From 8 to 5 is 3 jumps."
+ },
+ "wedo-0": {
+  "goal": "We find: the number 8 on the line.",
+  "steps": [
+   "0, 1, 2, 3, 4, 5 are counted.",
+   "Put your finger on 5.",
+   "Count on: 6, 7, 8.",
+   "So circle 8."
+  ],
+  "why": "We count on from 5 to 8.",
+  "say": [
+   "Count on from 5.",
+   "Circle 8."
+  ],
+  "answer": "Circle 8."
+ },
+ "wedo-3": {
+  "goal": "We decide: does the arrow point to 5?",
+  "steps": [
+   "Put your finger on 0.",
+   "Count the marks to the arrow: 1, 2, 3, 4, 5.",
+   "So circle True."
+  ],
+  "why": "The arrow is 5 marks from 0.",
+  "say": [
+   "I count the marks.",
+   "Circle True."
+  ],
+  "answer": "True. The arrow is 5 marks from 0."
+ },
+ "youdo-0": {
+  "goal": "We find: the number 2 on the line.",
+  "steps": [
+   "Put your finger on 0.",
+   "Touch each mark: 0, 1, 2.",
+   "So circle 2."
+  ],
+  "why": "2 is 2 marks from 0.",
+  "say": [
+   "2 is 2 marks from 0.",
+   "Circle 2."
+  ],
+  "answer": "Circle 2."
+ },
+ "exit-0": {
+  "goal": "We find: the number 7 on the line.",
+  "steps": [
+   "Put your finger on 0.",
+   "Touch each mark: 0, 1, 2, 3, 4, 5, 6, 7.",
+   "So circle 7."
+  ],
+  "why": "7 is 7 marks from 0.",
+  "say": [
+   "7 is 7 marks from 0.",
+   "Circle 7."
+  ],
+  "answer": "Circle 7.",
+  "note": "The Exit key is empty; the answer is worked out from the card picture and the guide."
+ },
+ "youdo-1": {
+  "goal": "We find: the number 4 on the line.",
+  "steps": [
+   "Put your finger on 0.",
+   "Touch each mark: 0, 1, 2, 3, 4.",
+   "So circle 4."
+  ],
+  "why": "4 is 4 marks from 0.",
+  "say": [
+   "4 is 4 marks from 0.",
+   "Circle 4."
+  ],
+  "answer": "Circle 4."
+ },
+ "youdo-2": {
+  "goal": "We find: the number 9 on the line.",
+  "steps": [
+   "Put your finger on 0.",
+   "Touch each mark: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9.",
+   "So circle 9."
+  ],
+  "why": "9 is 9 marks from 0.",
+  "say": [
+   "9 is 9 marks from 0.",
+   "Circle 9."
+  ],
+  "answer": "Circle 9."
+ },
+ "youdo-3": {
+  "goal": "We find: a number greater than 8.",
+  "steps": [
+   "Find 8.",
+   "Greater numbers are further along.",
+   "After 8 come 9 and 10.",
+   "So circle 9 or 10."
+  ],
+  "why": "Numbers get bigger along the line.",
+  "say": [
+   "Greater is further along.",
+   "Circle 9 or 10."
+  ],
+  "answer": "Circle 9 or 10."
+ },
+ "youdo-6": {
+  "goal": "We find: how many jumps from 1 to 5.",
+  "steps": [
+   "Put your finger on 1.",
+   "Jump and count when you land: 2, 3, 4, 5.",
+   "So from 1 to 5 is 4 jumps."
+  ],
+  "why": "We count each landing, not the start.",
+  "say": [
+   "I count when I land.",
+   "4 jumps."
+  ],
+  "answer": "From 1 to 5 is 4 jumps."
+ },
+ "youdo-7": {
+  "goal": "We find: the greatest number of 4, 9 and 6.",
+  "steps": [
+   "Find 4, 9 and 6 on the line.",
+   "9 is furthest along.",
+   "So circle 9."
+  ],
+  "why": "The number furthest along is the greatest.",
+  "say": [
+   "Greatest is furthest along.",
+   "Circle 9."
+  ],
+  "answer": "9 is the greatest."
+ },
+ "youdo-8": {
+  "goal": "We decide: is it 6 jumps from 8 to 2?",
+  "steps": [
+   "Put your finger on 8.",
+   "Jump and count when you land: 7, 6, 5, 4, 3, 2.",
+   "That is 6 jumps.",
+   "So circle True."
+  ],
+  "why": "We count each landing, not the start.",
+  "say": [
+   "I count when I land.",
+   "6 jumps.",
+   "Circle True."
+  ],
+  "answer": "True. From 8 to 2 is 6 jumps."
+ },
+ "exit-1": {
+  "goal": "We find: how many jumps from 3 to 6.",
+  "steps": [
+   "Put your finger on 3.",
+   "Jump and count when you land: 4, 5, 6.",
+   "So from 3 to 6 is 3 jumps."
+  ],
+  "why": "We count each landing, not the start.",
+  "say": [
+   "I count when I land.",
+   "3 jumps."
+  ],
+  "answer": "From 3 to 6 is 3 jumps."
+ },
+ "warm-0": {
+  "goal": "We find: how many counters?",
+  "steps": [
+   "The top row is full: 5.",
+   "Count on along the bottom row: 6, 7, 8, 9.",
+   "So there are 9 counters."
+  ],
+  "why": "5 on top and 4 more on the bottom make 9.",
+  "say": [
+   "The top row is 5.",
+   "Count on along the bottom.",
+   "There are 9 counters."
+  ],
+  "answer": "There are 9 counters."
+ }
+}

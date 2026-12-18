@@ -1,0 +1,375 @@
+{
+ "warm-0": {
+  "goal": "We find: 8 + 9 = ?",
+  "steps": [
+   "Start at 9, the bigger number.",
+   "9 and 1 make 10. 8 is 1 and 7.",
+   "10 and 7 more is 17.",
+   "So 8 + 9 = 17."
+  ],
+  "why": "We made 10 first. 10 and 7 make 17.",
+  "say": [
+   "9 and 1 make 10.",
+   "8 is 1 and 7.",
+   "10 and 7 is 17."
+  ],
+  "answer": "8 + 9 = 17."
+ },
+ "warm-1": {
+  "goal": "We find: how many sides does this shape have?",
+  "steps": [
+   "Put a finger on one side.",
+   "Count each side once: 1, 2, 3, 4, 5.",
+   "So this shape has 5 sides."
+  ],
+  "why": "We counted 5 straight sides, so it is a pentagon.",
+  "say": [
+   "Count each side once.",
+   "1, 2, 3, 4, 5.",
+   "The shape has 5 sides."
+  ],
+  "answer": "This shape has 5 sides."
+ },
+ "warm-2": {
+  "goal": "We find: how many dirhams in 25 dh, 10 dh, 10 dh and 5 dh?",
+  "steps": [
+   "Start with the biggest coin: 25.",
+   "Count on 10, 10: 35, 45.",
+   "Count on 5: 50.",
+   "So there are 50 dirhams."
+  ],
+  "why": "25 + 10 + 10 + 5 = 50.",
+  "say": [
+   "Start with the greatest coin.",
+   "25, 35, 45, 50.",
+   "There are 50 dirhams."
+  ],
+  "answer": "There are 50 dirhams."
+ },
+ "warm-3": {
+  "goal": "We find: 92 − 45 = ?",
+  "steps": [
+   "Take away 40: 92 − 40 = 52.",
+   "Take away 5 in 2 jumps: 52 − 2 = 50.",
+   "50 − 3 = 47.",
+   "So 92 − 45 = 47."
+  ],
+  "why": "Check: 47 + 45 = 92.",
+  "say": [
+   "92 − 40 = 52.",
+   "52 − 2 = 50.",
+   "50 − 3 = 47."
+  ],
+  "answer": "92 − 45 = 47."
+ },
+ "pre-0": {
+  "goal": "We find: the next number when we count in 4s: 4, 8, 12, ?",
+  "steps": [
+   "Each number is 4 more.",
+   "12 + 4 = 16.",
+   "So the numbers are 4, 8, 12, 16."
+  ],
+  "why": "16 is 4 more than 12.",
+  "say": [
+   "Add 4 each time.",
+   "12 + 4 = 16.",
+   "4, 8, 12, 16."
+  ],
+  "answer": "The numbers are 4, 8, 12, 16."
+ },
+ "pre-1": {
+  "goal": "We find: 6 × 2 = ?",
+  "steps": [
+   "Count in 2s, 6 times: 2, 4, 6, 8, 10, 12.",
+   "That is 6 jumps.",
+   "So 6 × 2 = 12."
+  ],
+  "why": "6 jumps of 2 land on 12.",
+  "say": [
+   "6 groups of 2.",
+   "2, 4, 6, 8, 10, 12.",
+   "6 × 2 = 12."
+  ],
+  "answer": "6 × 2 = 12."
+ },
+ "pre-2": {
+  "goal": "We find: how many counters in 3 rows of 4?",
+  "steps": [
+   "There are 3 rows. Each row has 4.",
+   "Count in 4s, 3 times: 4, 8, 12.",
+   "So there are 12 counters. 3 × 4 = 12."
+  ],
+  "why": "3 rows of 4 make 12.",
+  "say": [
+   "3 rows of 4.",
+   "4, 8, 12.",
+   "3 × 4 = 12."
+  ],
+  "answer": "There are 12 counters."
+ },
+ "ido-0": {
+  "goal": "We find: 4 facts for the array.",
+  "steps": [
+   "The array has 4 rows of 8.",
+   "Count in 8s, 4 times: 8, 16, 24, 32. 4 × 8 = 32.",
+   "Read the columns: 8 columns of 4. 8 × 4 = 32.",
+   "32 in groups of 4 makes 8 groups. 32 ÷ 4 = 8.",
+   "32 in groups of 8 makes 4 groups. 32 ÷ 8 = 4.",
+   "So 4 × 8 = 32, 8 × 4 = 32, 32 ÷ 4 = 8, 32 ÷ 8 = 4."
+  ],
+  "why": "All 4 facts use the same 32 counters: 4 rows of 8.",
+  "say": [
+   "4 × 8 = 32.",
+   "8 × 4 = 32.",
+   "32 ÷ 4 = 8.",
+   "32 ÷ 8 = 4."
+  ],
+  "answer": "4 × 8 = 32, 8 × 4 = 32, 32 ÷ 4 = 8, and 32 ÷ 8 = 4."
+ },
+ "ido-1": {
+  "goal": "We find: 6 × 4, using the 2s.",
+  "steps": [
+   "Find 6 × 2 on the 2s track: 12.",
+   "The 4s track is double the 2s track.",
+   "Double 12 is 24.",
+   "So 6 × 2 = 12 and 6 × 4 = 24."
+  ],
+  "why": "6 × 4 is double 6 × 2: 12 doubled is 24.",
+  "say": [
+   "× 4 is double × 2.",
+   "6 × 2 = 12.",
+   "Double 12 is 24.",
+   "6 × 4 = 24."
+  ],
+  "answer": "6 × 2 = 12 and 6 × 4 = 24."
+ },
+ "wedo-0": {
+  "goal": "We find: the missing numbers when we count in 4s.",
+  "steps": [
+   "Start at 4. Each number is 4 more.",
+   "12 + 4 = 16. 16 + 4 = 20.",
+   "Check: 20 + 4 = 24. It fits.",
+   "24 + 4 = 28. 32 + 4 = 36.",
+   "40 + 4 = 44. Check: 44 + 4 = 48.",
+   "So the missing numbers are 16, 20, 28, 36, 44."
+  ],
+  "why": "Each number is 4 more than the one before, up to 48.",
+  "say": [
+   "Add 4 each time.",
+   "16, 20, 28.",
+   "36, 44."
+  ],
+  "answer": "The missing numbers are 16, 20, 28, 36, 44."
+ },
+ "wedo-1": {
+  "goal": "We find: how many apples on 7 plates with 4 on each.",
+  "steps": [
+   "There are 7 plates. Each plate has 4 apples.",
+   "7 groups of 4 means multiply: 7 × 4.",
+   "Count in 4s, 7 times: 4, 8, 12, 16, 20, 24, 28.",
+   "So there are 28 apples. 7 × 4 = 28."
+  ],
+  "why": "7 plates of 4 apples make 28.",
+  "say": [
+   "7 plates, 4 on each.",
+   "Count in 4s.",
+   "7 × 4 = 28."
+  ],
+  "answer": "There are 28 apples."
+ },
+ "wedo-2": {
+  "goal": "We find: 4 facts for the array.",
+  "steps": [
+   "The array has 4 rows of 6.",
+   "Count in 6s, 4 times: 6, 12, 18, 24. 4 × 6 = 24.",
+   "Read the columns: 6 columns of 4. 6 × 4 = 24.",
+   "24 in groups of 4 makes 6 groups. 24 ÷ 4 = 6.",
+   "24 in groups of 6 makes 4 groups. 24 ÷ 6 = 4.",
+   "So 4 × 6 = 24, 6 × 4 = 24, 24 ÷ 4 = 6, 24 ÷ 6 = 4."
+  ],
+  "why": "All 4 facts use the same 24 counters: 4 rows of 6.",
+  "say": [
+   "4 × 6 = 24.",
+   "6 × 4 = 24.",
+   "24 ÷ 4 = 6.",
+   "24 ÷ 6 = 4."
+  ],
+  "answer": "4 × 6 = 24, 6 × 4 = 24, 24 ÷ 4 = 6, and 24 ÷ 6 = 4."
+ },
+ "wedo-3": {
+  "goal": "We find: 11 × 4 by doubling.",
+  "steps": [
+   "Find 11 × 2: 11 + 11 = 22.",
+   "The 4s are double the 2s.",
+   "Double 22 is 44.",
+   "So 11 × 2 = 22 and 11 × 4 = 44."
+  ],
+  "why": "11 × 4 is double 11 × 2: 22 doubled is 44.",
+  "say": [
+   "× 4 is double × 2.",
+   "11 × 2 = 22.",
+   "Double 22 is 44.",
+   "11 × 4 = 44."
+  ],
+  "answer": "11 × 2 = 22 and 11 × 4 = 44."
+ },
+ "youdo-0": {
+  "goal": "We find: how many in the groups of 4? We write the × fact.",
+  "steps": [
+   "Count the groups: 5.",
+   "Each group has 4.",
+   "Count in 4s, 5 times: 4, 8, 12, 16, 20.",
+   "So 5 groups of 4 = 20. 5 × 4 = 20."
+  ],
+  "why": "5 jumps of 4 land on 20.",
+  "say": [
+   "5 groups, 4 in each.",
+   "4, 8, 12, 16, 20.",
+   "5 × 4 = 20."
+  ],
+  "answer": "5 groups of 4 = 20, so 5 × 4 = 20."
+ },
+ "youdo-1": {
+  "goal": "We find: the missing numbers when we count in 4s from 0.",
+  "steps": [
+   "Start at 0. Each number is 4 more.",
+   "8 + 4 = 12. Check: 12 + 4 = 16.",
+   "16 + 4 = 20. Check: 20 + 4 = 24.",
+   "24 + 4 = 28.",
+   "So the missing numbers are 12, 20, 28."
+  ],
+  "why": "Each number is 4 more: 0, 4, 8, 12, 16, 20, 24, 28.",
+  "say": [
+   "Add 4 each time.",
+   "0, 4, 8, 12, 16.",
+   "20, 24, 28."
+  ],
+  "answer": "The missing numbers are 12, 20, 28."
+ },
+ "youdo-2": {
+  "goal": "We find: 2 × 4 = ?, 5 × 4 = ?, 10 × 4 = ?",
+  "steps": [
+   "Count in 4s, 2 times: 4, 8. 2 × 4 = 8.",
+   "Keep counting to 5 jumps: 12, 16, 20.",
+   "5 jumps land on 20. 5 × 4 = 20.",
+   "Keep counting to 10 jumps: 24, 28, 32, 36, 40.",
+   "10 jumps land on 40. 10 × 4 = 40.",
+   "So 2 × 4 = 8, 5 × 4 = 20, 10 × 4 = 40."
+  ],
+  "why": "2, 5 and 10 jumps of 4 land on 8, 20 and 40.",
+  "say": [
+   "Count in 4s.",
+   "2 × 4 = 8.",
+   "5 × 4 = 20.",
+   "10 × 4 = 40."
+  ],
+  "answer": "2 × 4 = 8, 5 × 4 = 20, and 10 × 4 = 40."
+ },
+ "youdo-3": {
+  "goal": "We find: 4 facts for the array.",
+  "steps": [
+   "The array has 4 rows of 5.",
+   "Count in 5s, 4 times: 5, 10, 15, 20. 4 × 5 = 20.",
+   "Read the columns: 5 columns of 4. 5 × 4 = 20.",
+   "20 in groups of 4 makes 5 groups. 20 ÷ 4 = 5.",
+   "20 in groups of 5 makes 4 groups. 20 ÷ 5 = 4.",
+   "So 4 × 5 = 20, 5 × 4 = 20, 20 ÷ 4 = 5, 20 ÷ 5 = 4."
+  ],
+  "why": "All 4 facts use the same 20 counters: 4 rows of 5.",
+  "say": [
+   "4 × 5 = 20.",
+   "5 × 4 = 20.",
+   "20 ÷ 4 = 5.",
+   "20 ÷ 5 = 4."
+  ],
+  "answer": "4 × 5 = 20, 5 × 4 = 20, 20 ÷ 4 = 5, and 20 ÷ 5 = 4."
+ },
+ "youdo-4": {
+  "goal": "We find: 9 × 4 by doubling.",
+  "steps": [
+   "Find 9 × 2: 9 + 9 = 18.",
+   "The 4s are double the 2s.",
+   "Double 18 is 36.",
+   "So 9 × 2 = 18 and 9 × 4 = 36."
+  ],
+  "why": "9 × 4 is double 9 × 2: 18 doubled is 36.",
+  "say": [
+   "× 4 is double × 2.",
+   "9 × 2 = 18.",
+   "Double 18 is 36.",
+   "9 × 4 = 36."
+  ],
+  "answer": "9 × 2 = 18 and 9 × 4 = 36."
+ },
+ "youdo-5": {
+  "goal": "We find: ? × 4 = 28, 4 × ? = 48, 24 ÷ 4 = ?",
+  "steps": [
+   "Count in 4s to 28: 4, 8, 12, 16, 20, 24, 28.",
+   "That is 7 jumps. 7 × 4 = 28.",
+   "Keep counting to 48: 32, 36, 40, 44, 48.",
+   "That is 12 jumps. 4 × 12 = 48.",
+   "24 ÷ 4: we passed 24 at 6 jumps of 4.",
+   "So 7 × 4 = 28, 4 × 12 = 48, 24 ÷ 4 = 6."
+  ],
+  "why": "7 × 4 = 28, 12 × 4 = 48, and 6 × 4 = 24.",
+  "say": [
+   "Count in 4s.",
+   "7 × 4 = 28.",
+   "4 × 12 = 48.",
+   "24 ÷ 4 = 6."
+  ],
+  "answer": "7 × 4 = 28, 4 × 12 = 48, and 24 ÷ 4 = 6."
+ },
+ "youdo-6": {
+  "goal": "We decide: <, > or = for each one.",
+  "steps": [
+   "4 × 5 and 5 × 4: same numbers turned round. Write =.",
+   "15 × 4 and 17 × 4: 15 groups of 4 is fewer. Write <.",
+   "3 × 4: count in 4s, 3 times: 4, 8, 12.",
+   "12 is more than 10. Write >.",
+   "So 4 × 5 = 5 × 4, 15 × 4 < 17 × 4, 3 × 4 > 10."
+  ],
+  "why": "Turned-round facts are equal, fewer 4s is less, and 12 is more than 10.",
+  "say": [
+   "4 × 5 = 5 × 4.",
+   "15 × 4 < 17 × 4.",
+   "3 × 4 = 12.",
+   "12 > 10."
+  ],
+  "answer": "4 × 5 = 5 × 4, 15 × 4 < 17 × 4, and 3 × 4 > 10."
+ },
+ "youdo-7": {
+  "goal": "We decide: is Teddy correct that 3 × 4 = 6? We circle Yes or No.",
+  "steps": [
+   "Teddy says 3 × 2 = 6. That part is right.",
+   "3 × 4 is double 3 × 2.",
+   "Double 6 is 12. Teddy did not double.",
+   "So No, Teddy is not correct. 3 × 4 = 12."
+  ],
+  "why": "× 4 is double × 2, so 3 × 4 is double 6, which is 12.",
+  "say": [
+   "× 4 is double × 2.",
+   "Double 6 is 12.",
+   "3 × 4 = 12, not 6.",
+   "Teddy is not correct."
+  ],
+  "answer": "No, Teddy is not correct, because 3 × 4 = 12."
+ },
+ "exit-1": {
+  "goal": "We find: 8 × 4 by doubling 8 × 2.",
+  "steps": [
+   "Find 8 × 2: 8 + 8 = 16.",
+   "The 4s are double the 2s.",
+   "Double 16 is 32.",
+   "So 8 × 2 = 16 and 8 × 4 = 32."
+  ],
+  "why": "8 × 4 is double 8 × 2: 16 doubled is 32.",
+  "say": [
+   "× 4 is double × 2.",
+   "8 × 2 = 16.",
+   "Double 16 is 32.",
+   "8 × 4 = 32."
+  ],
+  "answer": "8 × 2 = 16 and 8 × 4 = 32."
+ }
+}

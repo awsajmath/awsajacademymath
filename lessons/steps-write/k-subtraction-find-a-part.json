@@ -1,0 +1,370 @@
+{
+ "warm-0": {
+  "goal": "We find: the triangle.",
+  "steps": [
+   "Look at the 3 shapes.",
+   "Count the sides of each shape.",
+   "The 2nd shape has 3 sides.",
+   "So the triangle is the 2nd shape."
+  ],
+  "why": "It has 3 straight sides and 3 corners.",
+  "say": [
+   "A triangle has 3 sides.",
+   "It has 3 corners.",
+   "The triangle is the 2nd shape."
+  ],
+  "answer": "The triangle is the 2nd shape."
+ },
+ "warm-1": {
+  "goal": "We find: the longer pencil.",
+  "steps": [
+   "Look at the 2 pencils.",
+   "Line up the ends.",
+   "The bottom pencil goes further.",
+   "So the bottom pencil is longer. Circle it."
+  ],
+  "why": "The ends line up, and the bottom pencil goes further.",
+  "say": [
+   "Line up the ends.",
+   "The longer one goes further.",
+   "The bottom pencil is longer."
+  ],
+  "answer": "The bottom pencil is longer."
+ },
+ "warm-2": {
+  "goal": "We find: the smaller number, 14 or 11.",
+  "steps": [
+   "14 and 11 both have 1 ten.",
+   "Look at the ones: 4 and 1.",
+   "1 one is less than 4 ones.",
+   "So 11 is smaller. Circle 11."
+  ],
+  "why": "The tens are the same, and 1 one is less than 4 ones.",
+  "say": [
+   "Both have 1 ten.",
+   "I compare the ones.",
+   "11 is less than 14."
+  ],
+  "answer": "11 is smaller."
+ },
+ "warm-3": {
+  "goal": "We find: 12, 11, ?",
+  "steps": [
+   "Read 12, 11.",
+   "Each number is 1 less.",
+   "1 less than 11 is 10.",
+   "So the numbers are 12, 11, 10."
+  ],
+  "why": "Counting back, 10 is 1 less than 11.",
+  "say": [
+   "Counting back, 1 less each time.",
+   "12, 11, 10."
+  ],
+  "answer": "The next number is 10."
+ },
+ "pre-0": {
+  "goal": "We find: the whole is 6. One part is 4. What is the other part?",
+  "steps": [
+   "The whole is 6. One part is 4.",
+   "Count on from 4 to 6: 5, 6.",
+   "That is 2.",
+   "So the other part is 2."
+  ],
+  "why": "4 and 2 make 6.",
+  "say": [
+   "The whole is 6.",
+   "One part is 4.",
+   "4 and 2 make 6."
+  ],
+  "answer": "The other part is 2."
+ },
+ "pre-1": {
+  "goal": "We find: which number is the whole?",
+  "steps": [
+   "Look at 9, 5 and 4.",
+   "The top circle joins to both parts.",
+   "5 and 4 make 9.",
+   "So 9 is the whole. Circle 9."
+  ],
+  "why": "9 joins both parts, and 5 and 4 make 9.",
+  "say": [
+   "The whole is all of it.",
+   "It joins both parts.",
+   "The whole is 9."
+  ],
+  "answer": "The whole is 9."
+ },
+ "pre-2": {
+  "goal": "We find: how many green cubes?",
+  "steps": [
+   "Find the green cubes.",
+   "Touch and count: 1, 2, 3.",
+   "So there are 3 green cubes."
+  ],
+  "why": "We said 3 for the last green cube.",
+  "say": [
+   "A tower of 5 has 2 parts.",
+   "There are 3 green cubes."
+  ],
+  "answer": "There are 3 green cubes."
+ },
+ "ido-0": {
+  "goal": "We find: 6 balloons. 2 are red. How many are not red?",
+  "steps": [
+   "6 balloons is the whole.",
+   "2 red is one part.",
+   "Take away the red: 6 − 2.",
+   "Count back 2 from 6: 5, 4.",
+   "So 4 balloons are not red. 6 − 2 = 4."
+  ],
+  "why": "2 and 4 make 6, so 6 − 2 = 4.",
+  "say": [
+   "Same picture, 2 sentences.",
+   "2 + 4 = 6.",
+   "6 − 2 = 4."
+  ],
+  "answer": "4 balloons are not red."
+ },
+ "ido-1": {
+  "goal": "We find: the subtraction. Start with the whole.",
+  "steps": [
+   "The whole is 8. Write it first.",
+   "One part is 5. Take it away: 8 − 5.",
+   "Count on from 5 to 8: 6, 7, 8. That is 3.",
+   "So 8 − 5 = 3."
+  ],
+  "why": "5 and 3 make 8, so 8 take away 5 is 3.",
+  "say": [
+   "Whole − part = part.",
+   "The whole goes first.",
+   "8 − 5 = 3."
+  ],
+  "answer": "8 − 5 = 3."
+ },
+ "wedo-0": {
+  "goal": "We find: 5 tanks. 3 have fish. How many do not have fish?",
+  "steps": [
+   "5 tanks is the whole.",
+   "3 with fish is one part.",
+   "Take away 3 from 5: 5 − 3.",
+   "Count on from 3 to 5: 4, 5. That is 2.",
+   "So 2 tanks do not have fish. 5 − 3 = 2."
+  ],
+  "why": "3 and 2 make 5, so 5 − 3 = 2.",
+  "say": [
+   "The whole is all the tanks.",
+   "5 is 3 and 2.",
+   "5 − 3 = 2."
+  ],
+  "answer": "2 tanks do not have fish."
+ },
+ "wedo-1": {
+  "goal": "We decide: which subtraction is right?",
+  "steps": [
+   "The whole is 5. The parts are 2 and 3.",
+   "In take away, the whole comes first.",
+   "5 − 2 = 3 starts with the whole. Right.",
+   "2 − 5 = 3 starts with a part. Not right.",
+   "So 5 − 2 = 3 is right. Circle it."
+  ],
+  "why": "We take a part away from the whole, so 5 goes first.",
+  "say": [
+   "The whole comes first.",
+   "I circle 5 − 2 = 3."
+  ],
+  "answer": "5 − 2 = 3 is right."
+ },
+ "wedo-2": {
+  "goal": "We find: the other part. The whole is 8. One part is 4.",
+  "steps": [
+   "Find the whole: the circle with 2 lines. 8.",
+   "One part is 4.",
+   "8 is 4 and 4.",
+   "So the other part is 4. 8 − 4 = 4."
+  ],
+  "why": "4 and 4 make 8.",
+  "say": [
+   "The whole is still first.",
+   "8 is 4 and 4.",
+   "8 − 4 = 4."
+  ],
+  "answer": "The other part is 4."
+ },
+ "wedo-3": {
+  "goal": "We find: 6 shirts. 4 are blue. How many are not blue?",
+  "steps": [
+   "6 shirts is the whole.",
+   "4 blue is one part.",
+   "Take away 4 from 6: 6 − 4.",
+   "Count on from 4 to 6: 5, 6. That is 2.",
+   "So 2 shirts are not blue. 6 − 4 = 2."
+  ],
+  "why": "4 and 2 make 6, so 6 − 4 = 2.",
+  "say": [
+   "Not blue is the other part.",
+   "6 is 4 and 2.",
+   "6 − 4 = 2."
+  ],
+  "answer": "2 shirts are not blue."
+ },
+ "youdo-0": {
+  "goal": "We find: 5 children. 2 have hats. How many do not have hats?",
+  "steps": [
+   "5 children is the whole.",
+   "2 with hats is one part.",
+   "Take away 2 from 5: 5 − 2.",
+   "Count back 2 from 5: 4, 3.",
+   "So 3 children do not have hats. 5 − 2 = 3."
+  ],
+  "why": "2 and 3 make 5, so 5 − 2 = 3.",
+  "say": [
+   "The whole is all the children.",
+   "5 is 2 and 3.",
+   "5 − 2 = 3."
+  ],
+  "answer": "3 children do not have hats."
+ },
+ "youdo-1": {
+  "goal": "We find: 7 ice creams. 4 have sprinkles. How many do not have sprinkles?",
+  "steps": [
+   "7 ice creams is the whole.",
+   "4 with sprinkles is one part.",
+   "Take away 4 from 7: 7 − 4.",
+   "Count on from 4 to 7: 5, 6, 7. That is 3.",
+   "So 3 ice creams do not have sprinkles. 7 − 4 = 3."
+  ],
+  "why": "4 and 3 make 7, so 7 − 4 = 3.",
+  "say": [
+   "The whole is 7.",
+   "7 is 4 and 3.",
+   "7 − 4 = 3."
+  ],
+  "answer": "3 ice creams do not have sprinkles."
+ },
+ "youdo-2": {
+  "goal": "We find: the other part. The whole is 6.",
+  "steps": [
+   "The whole is 6.",
+   "Count the counters in the part: 4.",
+   "Draw counters on to make 6: 5, 6. That is 2.",
+   "So the other part is 2. 6 − 4 = 2."
+  ],
+  "why": "4 and 2 make 6.",
+  "say": [
+   "The whole is 6.",
+   "4 and 2 make 6.",
+   "6 − 4 = 2."
+  ],
+  "answer": "The other part is 2."
+ },
+ "youdo-3": {
+  "goal": "We find: the missing part. The whole is 8. One part is 7.",
+  "steps": [
+   "The whole is 8. One part is 7.",
+   "Count on from 7 to 8: 1.",
+   "So the missing part is 1. 8 − 7 = 1."
+  ],
+  "why": "7 and 1 make 8.",
+  "say": [
+   "I use the bond.",
+   "8 is 7 and 1.",
+   "8 − 7 = 1."
+  ],
+  "answer": "The missing part is 1."
+ },
+ "youdo-4": {
+  "goal": "We find: the missing part. The whole is at the bottom.",
+  "steps": [
+   "Find the whole: at the bottom, 10.",
+   "One part is 3.",
+   "Count on from 3 to 10: that is 7.",
+   "So the missing part is 7. 10 − 3 = 7."
+  ],
+  "why": "3 and 7 make 10.",
+  "say": [
+   "The whole can be at the bottom.",
+   "10 is 3 and 7.",
+   "10 − 3 = 7."
+  ],
+  "answer": "The missing part is 7."
+ },
+ "youdo-5": {
+  "goal": "We find: a subtraction for the shapes.",
+  "steps": [
+   "Count all the shapes: 8. That is the whole.",
+   "Count the triangles: 5. That is one part.",
+   "The squares are the other part: 3.",
+   "So 8 − 5 = 3."
+  ],
+  "why": "5 triangles and 3 squares make 8 shapes. 8 − 3 = 5 is also right.",
+  "say": [
+   "The whole is 8.",
+   "Take away 1 part.",
+   "8 − 5 = 3."
+  ],
+  "answer": "8 − 5 = 3 (or 8 − 3 = 5)."
+ },
+ "youdo-6": {
+  "goal": "We find: 2 subtractions. The whole is 9. The parts are 6 and 3.",
+  "steps": [
+   "The whole is 9.",
+   "Take away 6: 3 are left. 9 − 6 = 3.",
+   "Take away 3: 6 are left. 9 − 3 = 6.",
+   "So 9 − 6 = 3 and 9 − 3 = 6."
+  ],
+  "why": "6 and 3 make 9, so taking away one part leaves the other.",
+  "say": [
+   "One model, 2 subtractions.",
+   "9 − 6 = 3.",
+   "9 − 3 = 6."
+  ],
+  "answer": "9 − 6 = 3 and 9 − 3 = 6."
+ },
+ "youdo-7": {
+  "goal": "We decide: Tiny writes 2 − 5 = 3. True or False?",
+  "steps": [
+   "The whole is 5. The parts are 2 and 3.",
+   "In take away, the whole comes first.",
+   "Tiny starts with 2, a part.",
+   "So 2 − 5 = 3 is False. The right one is 5 − 2 = 3."
+  ],
+  "why": "We take a part from the whole, so 5 must go first.",
+  "say": [
+   "The whole comes first.",
+   "I circle False.",
+   "5 − 2 = 3."
+  ],
+  "answer": "It is False. The right one is 5 − 2 = 3."
+ },
+ "exit-0": {
+  "goal": "We find: the other part. The whole is 6. One part is 2.",
+  "steps": [
+   "The whole is 6. One part is 2.",
+   "Take away 2: count back 5, 4.",
+   "So the other part is 4. 6 − 2 = 4."
+  ],
+  "why": "2 and 4 make 6.",
+  "say": [
+   "The whole is 6.",
+   "Take away 2.",
+   "6 − 2 = 4."
+  ],
+  "answer": "The other part is 4."
+ },
+ "exit-1": {
+  "goal": "We find: the subtraction. The whole is 5. One part is 3.",
+  "steps": [
+   "Write the whole first: 5.",
+   "Take away the part: 3.",
+   "Count on from 3 to 5: 4, 5. That is 2.",
+   "So 5 − 3 = 2."
+  ],
+  "why": "3 and 2 make 5, so 5 take away 3 is 2.",
+  "say": [
+   "Whole − part = part.",
+   "The whole goes first.",
+   "5 − 3 = 2."
+  ],
+  "answer": "5 − 3 = 2."
+ }
+}

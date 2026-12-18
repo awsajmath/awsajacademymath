@@ -1,0 +1,64 @@
+{
+ "warm-1": {
+  "goal": "We find: 6 + 4 = ?",
+  "steps": [
+   "Count the red counters: 6.",
+   "Keep counting the blue: 7, 8, 9, 10.",
+   "So 6 + 4 = 10."
+  ],
+  "why": "6 and 4 more make 10.",
+  "say": [
+   "6 and 4 more.",
+   "I count them all.",
+   "6 + 4 = 10."
+  ],
+  "answer": "6 + 4 = 10."
+ },
+ "warm-3": {
+  "goal": "We find: 10 − 3 = ?",
+  "steps": [
+   "Count the counters: 10.",
+   "Take away 3.",
+   "Count the counters left: 1, 2, 3, 4, 5, 6, 7.",
+   "So 10 − 3 = 7."
+  ],
+  "why": "10 take away 3 leaves 7.",
+  "say": [
+   "10 take away 3.",
+   "Count the counters left.",
+   "10 − 3 = 7."
+  ],
+  "answer": "10 − 3 = 7."
+ },
+ "warm-0": {
+  "goal": "We find: how many dots?",
+  "steps": [
+   "Touch each dot once.",
+   "Say 1 number for each: 1, 2, 3, 4, 5, 6.",
+   "Keep going: 7, 8.",
+   "So there are 8 dots."
+  ],
+  "why": "One touch, one number. The last number we said was 8.",
+  "say": [
+   "Touch each dot once.",
+   "Say 1 number for each.",
+   "There are 8 dots."
+  ],
+  "answer": "There are 8 dots."
+ },
+ "warm-2": {
+  "goal": "We find: 1 full ten and 2 ones = ?",
+  "steps": [
+   "The full frame is 10.",
+   "Count on 2 ones from 10.",
+   "So 10 and 2 more is 12."
+  ],
+  "why": "1 ten is 10. 2 more ones make 12.",
+  "say": [
+   "The full frame is 10.",
+   "Then count on the ones.",
+   "10 and 2 more is 12."
+  ],
+  "answer": "10 and 2 more is 12."
+ }
+}

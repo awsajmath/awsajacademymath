@@ -1,0 +1,47 @@
+{
+ "pre-0": {
+  "goal": "We find: 50 − 30 = ?",
+  "steps": [
+   "50 is 5 tens. 30 is 3 tens.",
+   "Think 5 − 3 = 2.",
+   "2 tens is 20.",
+   "So 50 − 30 = 20."
+  ],
+  "why": "5 − 3 = 2, so 5 tens − 3 tens = 2 tens.",
+  "say": [
+   "50 is 5 tens.",
+   "30 is 3 tens.",
+   "5 − 3 = 2.",
+   "50 − 30 = 20."
+  ],
+  "answer": "50 − 30 = 20."
+ },
+ "warm-0": {
+  "goal": "We find: the total of 50 dh and 25 dh.",
+  "steps": [
+   "Start with the biggest coin: 50 dh.",
+   "Count on: 75 dh.",
+   "So the total is 75 dirhams."
+  ],
+  "why": "50 + 25 = 75 dirhams.",
+  "say": [
+   "Biggest first.",
+   "Count on: 50, 75.",
+   "It is 75 dirhams."
+  ],
+  "answer": "The total is 75 dirhams."
+ },
+ "pre-1": {
+  "goal": "We decide: which is shorter: 14 cm or 19 cm?",
+  "steps": [
+   "14 is less than 19.",
+   "So circle 14 cm. It is shorter."
+  ],
+  "why": "Same unit: compare the numbers.",
+  "say": [
+   "Same unit:",
+   "the number that is less is shorter."
+  ],
+  "answer": "14 cm is shorter than 19 cm."
+ }
+}

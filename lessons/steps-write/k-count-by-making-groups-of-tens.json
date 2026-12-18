@@ -1,0 +1,407 @@
+{
+ "pre-1": {
+  "goal": "We find: 10, 20, 30, ?",
+  "steps": [
+   "Each number is 10 more.",
+   "Start at 30. Jump +10.",
+   "30 + 10 = 40.",
+   "So 10, 20, 30, 40."
+  ],
+  "why": "40 is 10 more than 30.",
+  "say": [
+   "In 10s, each number is 10 more.",
+   "10, 20, 30, 40."
+  ],
+  "answer": "The next number is 40."
+ },
+ "ido-0": {
+  "goal": "We find: how many tens, how many ones, and how many in all?",
+  "steps": [
+   "Each loop is 1 ten. Count the loops: 4 tens.",
+   "Count the ones outside the loops: 2 ones.",
+   "Count the tens: 10, 20, 30, 40.",
+   "Count on the ones: 41, 42.",
+   "So 4 tens and 2 ones is 42 in all."
+  ],
+  "why": "4 tens is 40. 2 more ones make 42.",
+  "say": [
+   "I count tens, then the ones.",
+   "10, 20, 30, 40.",
+   "41, 42.",
+   "4 tens and 2 ones is 42."
+  ],
+  "answer": "4 tens and 2 ones is 42 in all."
+ },
+ "ido-1": {
+  "goal": "We find: how many frogs in all?",
+  "steps": [
+   "Count 10 frogs. Circle them: 1 ten.",
+   "Count 10 more frogs. Circle them: 2 tens.",
+   "3 frogs are left: 3 ones.",
+   "Count: 10, 20, then 21, 22, 23.",
+   "So there are 23 frogs in all."
+  ],
+  "why": "2 tens is 20. 3 more ones make 23.",
+  "say": [
+   "10 ones make 1 ten.",
+   "I circle each ten.",
+   "10, 20, 21, 22, 23.",
+   "23 in all."
+  ],
+  "answer": "There are 23 frogs in all."
+ },
+ "wedo-0": {
+  "goal": "We find: 2 tens and 6 ones, how many in all?",
+  "steps": [
+   "Touch each loop and count in tens: 10, 20.",
+   "Count on the 6 ones: 21, 22, 23, 24, 25, 26.",
+   "So 2 tens and 6 ones is 26 in all."
+  ],
+  "why": "2 tens is 20. 6 more ones make 26.",
+  "say": [
+   "I count tens, then the ones.",
+   "10, 20.",
+   "21 to 26.",
+   "26 in all."
+  ],
+  "answer": "2 tens and 6 ones is 26 in all."
+ },
+ "wedo-1": {
+  "goal": "We find: how many pencils in all?",
+  "steps": [
+   "Each pack has 10 pencils: 1 ten.",
+   "Count the 3 packs in 10s: 10, 20, 30.",
+   "Count on the 4 loose pencils: 31, 32, 33, 34.",
+   "So there are 34 pencils in all."
+  ],
+  "why": "3 packs is 30. 4 more pencils make 34.",
+  "say": [
+   "Each pack is 1 ten.",
+   "10, 20, 30.",
+   "31, 32, 33, 34.",
+   "34 in all."
+  ],
+  "answer": "There are 34 pencils in all."
+ },
+ "wedo-2": {
+  "goal": "We find: how many balls in all?",
+  "steps": [
+   "Count 10 balls. Circle them: 1 ten.",
+   "Do it again until 4 groups of ten are circled.",
+   "1 ball is left: 1 one.",
+   "Count: 10, 20, 30, 40, then 41.",
+   "So there are 41 balls in all."
+  ],
+  "why": "4 tens is 40. 1 more makes 41.",
+  "say": [
+   "10 ones make 1 ten.",
+   "4 tens and 1 one is 41."
+  ],
+  "answer": "There are 41 balls in all."
+ },
+ "wedo-3": {
+  "goal": "We decide: who has more, Fatima or Hamad?",
+  "steps": [
+   "Count Fatima's packs in 10s: 10, 20.",
+   "Count on Fatima's 4 loose pencils: 21, 22, 23, 24.",
+   "Circle Hamad's pencils in groups of 10: 2 tens and 4.",
+   "Hamad has 24 too.",
+   "So they have the same. Circle c) the same."
+  ],
+  "why": "Both have 2 tens and 4 ones, and that is 24.",
+  "say": [
+   "Fatima has 2 tens and 4 ones.",
+   "Hamad has 24 loose.",
+   "They have the same."
+  ],
+  "answer": "They have the same: both have 24 pencils."
+ },
+ "wedo-4": {
+  "goal": "We decide: is Omar right? How many in all?",
+  "steps": [
+   "Count the first group: 10. It is a ten.",
+   "Count the second group: 9. It is not a ten.",
+   "Count all: start at 10, count on 9 to 19.",
+   "Count on the 4 more: 20, 21, 22, 23.",
+   "So Omar is not right. There are 23 in all."
+  ],
+  "why": "One group has only 9, so it is not a ten. 10, 9 and 4 make 23.",
+  "say": [
+   "A ten must have 10.",
+   "9 is not a ten.",
+   "Omar is not right.",
+   "23 in all."
+  ],
+  "answer": "False: there are 23 in all, not 24."
+ },
+ "youdo-0": {
+  "goal": "We find: how many tens, how many ones, and how many in all?",
+  "steps": [
+   "Check each loop has 10. Count the loops: 3 tens.",
+   "Count the balls outside the loops: 3 ones.",
+   "Count: 10, 20, 30, then 31, 32, 33.",
+   "So 3 tens and 3 ones is 33 in all."
+  ],
+  "why": "3 tens is 30. 3 more ones make 33.",
+  "say": [
+   "Each loop is 1 ten.",
+   "The rest are ones.",
+   "3 tens and 3 ones is 33."
+  ],
+  "answer": "3 tens and 3 ones is 33 in all."
+ },
+ "exit-0": {
+  "goal": "We find: how many tens, how many ones, and how many in all?",
+  "steps": [
+   "Count 10. Circle them: 1 ten.",
+   "Do it again until 3 groups of ten are circled.",
+   "4 are left: 4 ones.",
+   "Count: 10, 20, 30, then 31, 32, 33, 34.",
+   "So 3 tens and 4 ones is 34 in all."
+  ],
+  "why": "3 tens is 30. 4 more ones make 34.",
+  "say": [
+   "10 ones make 1 ten.",
+   "3 tens and 4 ones is 34."
+  ],
+  "answer": "3 tens and 4 ones is 34 in all."
+ },
+ "youdo-1": {
+  "goal": "We find: how many groups of ten?",
+  "steps": [
+   "Check each loop has 10 stars.",
+   "Count the loops: 1, 2.",
+   "The 5 stars outside are ones, not tens.",
+   "So there are 2 tens."
+  ],
+  "why": "Each loop is 1 ten, and there are 2 loops.",
+  "say": [
+   "Each loop is 1 ten.",
+   "The rest are ones.",
+   "There are 2 tens."
+  ],
+  "answer": "There are 2 tens."
+ },
+ "youdo-2": {
+  "goal": "We find: how many in all?",
+  "steps": [
+   "Each group is 1 ten.",
+   "Count the 3 groups in 10s: 10, 20, 30.",
+   "No ones are left.",
+   "So there are 30 in all."
+  ],
+  "why": "3 tens is 30, and there are no ones.",
+  "say": [
+   "Each group is 1 ten.",
+   "No ones left.",
+   "3 tens is 30."
+  ],
+  "answer": "There are 30 in all."
+ },
+ "youdo-3": {
+  "goal": "We find: how many pencils in all?",
+  "steps": [
+   "Each pack has 10 pencils: 1 ten.",
+   "Count the 4 packs in 10s: 10, 20, 30, 40.",
+   "Count on the 3 loose pencils: 41, 42, 43.",
+   "So there are 43 pencils in all."
+  ],
+  "why": "4 packs is 40. 3 more pencils make 43.",
+  "say": [
+   "Each pack is 1 ten.",
+   "4 tens and 3 ones is 43."
+  ],
+  "answer": "There are 43 pencils in all."
+ },
+ "youdo-4": {
+  "goal": "We find: how many in all?",
+  "steps": [
+   "Count 10. Circle them: 1 ten.",
+   "Do it again until 3 groups of ten are circled.",
+   "2 are left: 2 ones.",
+   "Count: 10, 20, 30, then 31, 32.",
+   "So there are 32 in all."
+  ],
+  "why": "3 tens is 30. 2 more ones make 32.",
+  "say": [
+   "10 ones make 1 ten.",
+   "3 tens and 2 ones is 32."
+  ],
+  "answer": "There are 32 in all."
+ },
+ "youdo-5": {
+  "goal": "We decide: which number shows the groups of ten and the ones?",
+  "steps": [
+   "Count 10. Circle them. Do it again: 2 tens.",
+   "7 are left: 7 ones.",
+   "Count: 10, 20, then 21, 22, 23, 24, 25, 26, 27.",
+   "2 tens and 7 ones is 27, not 207 or 72.",
+   "So circle b) 27."
+  ],
+  "why": "2 tens is 20. 7 more ones make 27.",
+  "say": [
+   "10 ones make 1 ten.",
+   "2 tens and 7 ones is 27.",
+   "I circle b."
+  ],
+  "answer": "The number is b) 27."
+ },
+ "youdo-6": {
+  "goal": "We find: how many cubes in all?",
+  "steps": [
+   "Each rod is 10 cubes: 1 ten.",
+   "Count the 3 rods in 10s: 10, 20, 30.",
+   "Count on the 5 cubes: 31, 32, 33, 34, 35.",
+   "So there are 35 cubes in all."
+  ],
+  "why": "3 rods is 30. 5 more cubes make 35.",
+  "say": [
+   "A rod is 1 ten.",
+   "3 tens and 5 ones is 35."
+  ],
+  "answer": "There are 35 cubes in all."
+ },
+ "youdo-7": {
+  "goal": "We find: how many counters in all?",
+  "steps": [
+   "Check each frame. A full frame is 10.",
+   "3 frames are full. Count in 10s: 10, 20, 30.",
+   "The last frame has 6. It is not full.",
+   "Count on 6: 31, 32, 33, 34, 35, 36.",
+   "So there are 36 counters in all."
+  ],
+  "why": "3 full frames are 30. 6 more make 36.",
+  "say": [
+   "A full ten frame is 1 ten.",
+   "3 tens and 6 ones is 36."
+  ],
+  "answer": "There are 36 counters in all."
+ },
+ "youdo-8": {
+  "goal": "We decide: which number is 4 groups of ten and 5 more?",
+  "steps": [
+   "Count the tens: 10, 20, 30, 40.",
+   "Count on 5 more: 41, 42, 43, 44, 45.",
+   "4 tens and 5 ones is 45, not 405 or 54.",
+   "So circle b) 45."
+  ],
+  "why": "4 groups of ten is 40. 5 more makes 45.",
+  "say": [
+   "I count tens, then the ones.",
+   "4 tens and 5 ones is 45.",
+   "I circle b."
+  ],
+  "answer": "The number is b) 45."
+ },
+ "exit-1": {
+  "goal": "We decide: is Tiny right? How many in all?",
+  "steps": [
+   "The first frame has 8. It is not full.",
+   "The second frame has 9. It is not full.",
+   "No frame is a ten. Tiny is wrong.",
+   "Start at 8. Count on 9: 17.",
+   "Count on the last 4: 18, 19, 20, 21.",
+   "So Tiny is not right. There are 21 in all."
+  ],
+  "why": "A frame is a ten only when it is full. 8, 9 and 4 make 21.",
+  "say": [
+   "A ten must have 10.",
+   "8 and 9 are not tens.",
+   "Tiny is not right.",
+   "21 in all."
+  ],
+  "answer": "False: there are 21 in all, not 24."
+ },
+ "warm-1": {
+  "goal": "We find: which shape is the triangle.",
+  "steps": [
+   "Look at each shape.",
+   "Run your finger along each side. Count the sides.",
+   "Find the shape with 3 straight sides.",
+   "So the shape with 3 straight sides is the triangle. Circle it."
+  ],
+  "why": "It has 3 straight sides and 3 corners, so it is a triangle.",
+  "say": [
+   "A triangle has 3 sides.",
+   "It has 3 corners.",
+   "I circle the triangle."
+  ],
+  "answer": "The shape with 3 straight sides is the triangle."
+ },
+ "warm-3": {
+  "goal": "We find: 5 − 2 = ?",
+  "steps": [
+   "Count the counters: 5.",
+   "Take away 2.",
+   "Count the counters left: 1, 2, 3.",
+   "So 5 − 2 = 3."
+  ],
+  "why": "5 take away 2 leaves 3.",
+  "say": [
+   "5 take away 2.",
+   "Count the counters left.",
+   "5 − 2 = 3."
+  ],
+  "answer": "5 − 2 = 3."
+ },
+ "warm-0": {
+  "goal": "We find: how many stars?",
+  "steps": [
+   "Touch each star once.",
+   "Say 1 number for each: 1, 2, 3, 4, 5, 6, 7.",
+   "So there are 7 stars."
+  ],
+  "why": "One touch, one number. The last number we said was 7.",
+  "say": [
+   "Touch each star once.",
+   "Say 1 number for each.",
+   "There are 7 stars."
+  ],
+  "answer": "There are 7 stars."
+ },
+ "pre-0": {
+  "goal": "We find: how many counters?",
+  "steps": [
+   "The top row is full: 5.",
+   "Count on along the bottom row: 6, 7, 8, 9, 10.",
+   "So there are 10 counters. The frame is full."
+  ],
+  "why": "A full frame is 10.",
+  "say": [
+   "The top row is 5.",
+   "Count on along the bottom.",
+   "There are 10 counters."
+  ],
+  "answer": "There are 10 counters. The frame is full."
+ },
+ "pre-2": {
+  "goal": "We find: how many balls?",
+  "steps": [
+   "Touch each ball once.",
+   "Say 1 number for each: 1, 2, 3, 4, 5, 6.",
+   "Keep going: 7, 8, 9, 10.",
+   "So there are 10 balls."
+  ],
+  "why": "One touch, one number. The last number we said was 10.",
+  "say": [
+   "Touch each ball once.",
+   "Say 1 number for each.",
+   "There are 10 balls."
+  ],
+  "answer": "There are 10 balls."
+ },
+ "warm-2": {
+  "goal": "We decide: which is heavier?",
+  "steps": [
+   "Look at the scale. Down is heavier. Up is lighter.",
+   "The book side is down.",
+   "So circle the book. It is heavier."
+  ],
+  "why": "The heavier side goes down.",
+  "say": [
+   "The heavier side goes down.",
+   "The book is heavier."
+  ],
+  "answer": "The book is heavier."
+ }
+}

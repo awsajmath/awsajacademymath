@@ -1,0 +1,331 @@
+{
+ "exit-0": {
+  "goal": "We decide: the word for each pair of lines.",
+  "steps": [
+   "A: check the gap at both ends.",
+   "A: the gap stays the same. Parallel.",
+   "B: fit a paper corner where the lines meet.",
+   "B: it fits, a right angle. Perpendicular.",
+   "So A is parallel and B is perpendicular."
+  ],
+  "why": "The lines in A keep the same gap, and the lines in B meet at a right angle.",
+  "say": [
+   "Same gap: parallel.",
+   "Square corner: perpendicular.",
+   "A is parallel.",
+   "B is perpendicular."
+  ],
+  "answer": "A is parallel, and B is perpendicular.",
+  "note": "Answer key is empty; entry follows the guide (A parallel, B perpendicular)."
+ },
+ "exit-1": {
+  "goal": "We find: 2 parallel lines and 2 perpendicular lines.",
+  "steps": [
+   "Use a ruler and the grid lines.",
+   "1. Draw 2 lines across, 2 squares apart.",
+   "Check: the gap is the same at both ends.",
+   "2. Draw 1 line across and 1 line up and down.",
+   "Make them meet. Check with a paper corner.",
+   "So 1 shows parallel lines and 2 shows perpendicular lines."
+  ],
+  "why": "The first pair keeps the same gap and never meets; the second pair meets at a right angle.",
+  "say": [
+   "Parallel: the same gap,",
+   "never meet.",
+   "Perpendicular: a right angle."
+  ],
+  "answer": "I drew 2 parallel lines that never meet and 2 perpendicular lines that meet at a right angle."
+ },
+ "ido-0": {
+  "goal": "We decide: if these lines are parallel.",
+  "steps": [
+   "Look at the gap at the top.",
+   "Look at the gap at the bottom.",
+   "The gaps are the same.",
+   "The lines will never meet.",
+   "So the lines are parallel."
+  ],
+  "why": "The gap is the same all the way along, so the lines never meet.",
+  "say": [
+   "Parallel lines are",
+   "the same distance apart.",
+   "They never meet.",
+   "The lines are parallel."
+  ],
+  "answer": "The lines are parallel."
+ },
+ "ido-1": {
+  "goal": "We decide: if these lines are parallel.",
+  "steps": [
+   "Look at the gap at the top.",
+   "Look at the gap at the bottom. It is smaller.",
+   "Make the lines longer with a ruler.",
+   "The lines meet.",
+   "So the lines are not parallel."
+  ],
+  "why": "The gap gets smaller, so the lines meet when they are longer; parallel lines never meet.",
+  "say": [
+   "The gap gets smaller.",
+   "Longer lines would meet.",
+   "They are not parallel."
+  ],
+  "answer": "The lines are not parallel."
+ },
+ "ido-2": {
+  "goal": "We decide: if these lines are perpendicular.",
+  "steps": [
+   "Find where the 2 lines meet.",
+   "Put a paper corner there.",
+   "Turn the paper to match the lines.",
+   "The paper corner fits: a right angle.",
+   "So the lines are perpendicular."
+  ],
+  "why": "The lines meet at a right angle; tilting the lines does not change that.",
+  "say": [
+   "The lines meet",
+   "at a square corner.",
+   "Tilting does not change it.",
+   "They are perpendicular."
+  ],
+  "answer": "The lines are perpendicular."
+ },
+ "pre-1": {
+  "goal": "We find: how many right angles a rectangle has.",
+  "steps": [
+   "Put a paper corner at one vertex.",
+   "It fits: a right angle.",
+   "Check the other 3 vertices the same way.",
+   "Count the right angles: 1, 2, 3, 4.",
+   "So a rectangle has 4 right angles."
+  ],
+  "why": "Every angle of a rectangle is a square corner, and it has 4 angles.",
+  "say": [
+   "Every angle is",
+   "a square corner.",
+   "A rectangle has 4 right angles."
+  ],
+  "answer": "A rectangle has 4 right angles."
+ },
+ "warm-1": {
+  "goal": "We find: how many sides a pentagon has.",
+  "steps": [
+   "Look at the pentagon.",
+   "Put a dot on one side. It is the start.",
+   "Count each side once: 1, 2, 3, 4, 5.",
+   "Stop when you get back to the dot.",
+   "So a pentagon has 5 sides."
+  ],
+  "why": "A pentagon is a shape with 5 straight sides.",
+  "say": [
+   "I count each side once.",
+   "A pentagon has 5 sides."
+  ],
+  "answer": "A pentagon has 5 sides."
+ },
+ "wedo-0": {
+  "goal": "We find: all the pairs of parallel lines.",
+  "steps": [
+   "Check the gap at both ends of each pair.",
+   "A: same gap. Length does not matter. Parallel.",
+   "B: the gap is not the same. Not parallel.",
+   "C: same gap. Parallel.",
+   "D: the gap is not the same. Not parallel.",
+   "So circle A and C. Not B or D."
+  ],
+  "why": "A and C keep the same gap all the way; the short line in A does not matter.",
+  "say": [
+   "I check the gap.",
+   "Length does not matter.",
+   "A and C are parallel."
+  ],
+  "answer": "A and C are pairs of parallel lines."
+ },
+ "wedo-1": {
+  "goal": "We find: a line parallel to this line.",
+  "steps": [
+   "Count how the line moves: 2 squares across, 3 up.",
+   "Pick a new start dot, away from the line.",
+   "From there, go 2 squares across and 3 up.",
+   "Join the 2 dots with a ruler.",
+   "Check: the gap is the same at both ends.",
+   "So my line is parallel: it goes 2 across, 3 up."
+  ],
+  "why": "My line moves the same way as the first line, 2 across and 3 up, so the gap stays the same.",
+  "say": [
+   "Parallel lines keep",
+   "the same gap.",
+   "2 across, 3 up."
+  ],
+  "answer": "I drew a line that goes 2 squares across and 3 squares up, parallel to the first line.",
+  "note": "Key example (5, 4) to (7, 1) goes 2 right and 3 down in usual grid numbering, not 3 up; check it against the drawn line. Grid points are also beyond G2, so the steps leave them out."
+ },
+ "wedo-2": {
+  "goal": "We decide: if Tiny is right that the lines are not perpendicular.",
+  "steps": [
+   "Make the short line longer with a ruler.",
+   "Find where the 2 lines meet.",
+   "Put a paper corner there. It fits: a right angle.",
+   "The lines are perpendicular.",
+   "So circle No. Tiny is not right."
+  ],
+  "why": "Made longer, the lines meet at a right angle, so they are perpendicular.",
+  "say": [
+   "I make the lines longer.",
+   "They meet at a right angle.",
+   "They are perpendicular.",
+   "Tiny is not right."
+  ],
+  "answer": "No: made longer, the lines meet at a right angle, so they are perpendicular."
+ },
+ "youdo-0": {
+  "goal": "We find: the parallel lines.",
+  "steps": [
+   "Check the gap at both ends of each pair.",
+   "A: the lines cross. Not parallel.",
+   "B: same gap at both ends. Parallel.",
+   "So circle B."
+  ],
+  "why": "The lines in B keep the same gap all the way, so they never meet.",
+  "say": [
+   "Parallel means",
+   "the same gap all the way.",
+   "B is parallel."
+  ],
+  "answer": "B is the pair of parallel lines."
+ },
+ "youdo-1": {
+  "goal": "We find: the perpendicular lines.",
+  "steps": [
+   "Find where each pair of lines meets.",
+   "A: the lines cross, but a paper corner does not fit.",
+   "B: a paper corner fits. A right angle.",
+   "So circle B."
+  ],
+  "why": "The lines in B meet at a right angle.",
+  "say": [
+   "Perpendicular lines meet",
+   "at a right angle.",
+   "B is perpendicular."
+  ],
+  "answer": "B is the pair of perpendicular lines."
+ },
+ "youdo-2": {
+  "goal": "We find: a line parallel to this line.",
+  "steps": [
+   "The line goes straight across.",
+   "Pick a different grid line, above or below it.",
+   "Use a ruler. Draw straight across on that grid line.",
+   "Check: the gap is the same at both ends.",
+   "So my line is parallel: it goes straight across too."
+  ],
+  "why": "Both lines go straight across, so the gap between them stays the same.",
+  "say": [
+   "The line goes straight across.",
+   "A parallel line does too."
+  ],
+  "answer": "I drew a line straight across on another grid line, parallel to the first line."
+ },
+ "youdo-3": {
+  "goal": "We find: 2 parallel lines and 2 perpendicular lines.",
+  "steps": [
+   "Use a ruler and the grid lines.",
+   "1. Draw 2 lines across, 2 squares apart.",
+   "Check: the gap is the same at both ends.",
+   "2. Draw 1 line across and 1 line up and down.",
+   "Make them meet. Check with a paper corner.",
+   "So 1 shows parallel lines and 2 shows perpendicular lines."
+  ],
+  "why": "The first pair keeps the same gap; the second pair meets at a right angle.",
+  "say": [
+   "Parallel: the same gap.",
+   "Perpendicular:",
+   "meet at a right angle."
+  ],
+  "answer": "I drew 2 parallel lines the same distance apart and 2 perpendicular lines that meet at a right angle."
+ },
+ "youdo-4": {
+  "goal": "We find: the shapes with a right angle and the shapes with perpendicular sides.",
+  "steps": [
+   "Fit a paper corner at every vertex of each shape.",
+   "A yes, B no, C yes, D no, E yes.",
+   "A right angle is where 2 perpendicular sides meet.",
+   "The same shapes have perpendicular sides.",
+   "So circle A, C and E. Box A, C and E too."
+  ],
+  "why": "A, C and E each have a right angle, and a right angle means 2 perpendicular sides.",
+  "say": [
+   "2 perpendicular sides",
+   "make a right angle.",
+   "I circle A, C and E.",
+   "I box the same shapes."
+  ],
+  "answer": "A, C and E have a right angle, so A, C and E also have perpendicular sides."
+ },
+ "youdo-5": {
+  "goal": "We find: a line perpendicular to this line.",
+  "steps": [
+   "The line goes straight up and down.",
+   "Use a ruler. Draw straight across on a grid line.",
+   "Make your line meet or cross the first line.",
+   "Check where they meet with a paper corner. It fits.",
+   "So my line is perpendicular: it meets at a right angle."
+  ],
+  "why": "A line straight across meets an up and down line at a right angle.",
+  "say": [
+   "The line goes up and down.",
+   "A line straight across",
+   "meets it at a right angle."
+  ],
+  "answer": "I drew a line straight across that meets the up and down line at a right angle."
+ },
+ "youdo-6": {
+  "goal": "We decide: if Amir is right that the lines are not parallel.",
+  "steps": [
+   "Look at the gap at one end of the short line.",
+   "Look at the gap at the other end.",
+   "The gaps are the same. The lines never meet.",
+   "Length does not matter. The lines are parallel.",
+   "So circle False."
+  ],
+  "why": "The lines are always the same distance apart, so they are parallel; length does not matter.",
+  "say": [
+   "Parallel is about the gap,",
+   "not the length.",
+   "Same gap all the way.",
+   "Amir is not right."
+  ],
+  "answer": "False: the lines are always the same distance apart, so they are parallel."
+ },
+ "youdo-7": {
+  "goal": "We find: the shape with 2 pairs of parallel sides.",
+  "steps": [
+   "Look at the opposite sides of each shape.",
+   "Mark sides that keep the same gap with arrows.",
+   "C: only 1 pair of parallel sides.",
+   "B: top and bottom, left and right. 2 pairs.",
+   "So circle B, the rectangle."
+  ],
+  "why": "In the rectangle, top and bottom keep the same gap, and so do left and right: 2 pairs.",
+  "say": [
+   "Parallel sides keep the same gap.",
+   "Top and bottom, left and right.",
+   "B has 2 pairs."
+  ],
+  "answer": "B, the rectangle, has 2 pairs of parallel sides."
+ },
+ "warm-3": {
+  "goal": "We find: the seconds in 1 minute.",
+  "steps": [
+   "The second hand goes round once in 1 minute.",
+   "Count in 5s round the clock: 5, 10, 15 ... 60.",
+   "So 1 minute = 60 seconds."
+  ],
+  "why": "12 jumps of 5 seconds take the second hand all the way round: 60.",
+  "say": [
+   "The second hand goes round once.",
+   "Count in 5s.",
+   "1 minute is 60 seconds."
+  ],
+  "answer": "1 minute = 60 seconds."
+ }
+}

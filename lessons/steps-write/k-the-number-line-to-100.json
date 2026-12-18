@@ -1,0 +1,307 @@
+{
+ "warm-3": {
+  "goal": "We find: 40, 50, 60, ?",
+  "steps": [
+   "Each number is 10 more.",
+   "Start at 60. Jump +10.",
+   "60 + 10 = 70.",
+   "So the next number is 70."
+  ],
+  "why": "70 is 10 more than 60.",
+  "say": [
+   "Count in 10s: add 10 each time.",
+   "40, 50, 60, 70."
+  ],
+  "answer": "The next number is 70."
+ },
+ "ido-0": {
+  "goal": "We find: the missing numbers from 80 to 90. Then the number after 85.",
+  "steps": [
+   "The marks go up by 1.",
+   "Start at 83. Count on: 84.",
+   "Start at 85. Count on: 86, 87.",
+   "Check: 87, then 88.",
+   "So the missing numbers are 84, 86 and 87. After 85 is 86."
+  ],
+  "why": "Each mark is 1 more: 83, 84, 85, 86, 87, 88.",
+  "say": [
+   "The marks go up by 1.",
+   "83, 84, 85, 86, 87.",
+   "After 85 is 86."
+  ],
+  "answer": "The missing numbers are 84, 86 and 87. After 85 is 86."
+ },
+ "wedo-0": {
+  "goal": "We find: the missing numbers from 60 to 70. Then the number after 67.",
+  "steps": [
+   "The marks go up by 1.",
+   "63 and 65 are done.",
+   "Finger on 67. The next mark is 1 more.",
+   "Count on: 68. Check: 68, then 69.",
+   "So the missing numbers are 63, 65 and 68. After 67 is 68."
+  ],
+  "why": "67 and 1 more is 68. 68 comes before 69.",
+  "say": [
+   "The marks go up by 1.",
+   "63, 65, 68.",
+   "After 67 is 68."
+  ],
+  "answer": "The missing numbers are 63, 65 and 68. After 67 is 68."
+ },
+ "wedo-2": {
+  "goal": "We find: the missing numbers. Count in 10s from 0 to 100.",
+  "steps": [
+   "Each mark is 10 more.",
+   "Count in 10s from 0: 10, 20.",
+   "Keep going: 30, 40, 50.",
+   "Keep going: 60, 70, 80, 90, 100.",
+   "So the missing numbers are 20, 40, 60 and 80."
+  ],
+  "why": "Each number is 10 more than the one before. 50 is the middle.",
+  "say": [
+   "It goes up in 10s.",
+   "50 is the middle.",
+   "20, 40, 60, 80."
+  ],
+  "answer": "The missing numbers are 20, 40, 60 and 80."
+ },
+ "youdo-4": {
+  "goal": "We find: the missing numbers. Count in 10s from 0 to 100.",
+  "steps": [
+   "Each mark is 10 more.",
+   "Count in 10s from 0: 10, 20, 30.",
+   "Keep going: 40, 50, 60.",
+   "Keep going: 70, 80, 90, 100.",
+   "So the missing numbers are 30, 50, 70 and 90."
+  ],
+  "why": "Each number is 10 more than the one before.",
+  "say": [
+   "It goes up in 10s.",
+   "30, 50, 70, 90."
+  ],
+  "answer": "The missing numbers are 30, 50, 70 and 90."
+ },
+ "ido-1": {
+  "goal": "We find: the missing numbers.",
+  "steps": [
+   "Each mark is 1 more.",
+   "Count on from 53: 54, 55, 56, 57, 58.",
+   "Keep going: 59, 60, 61, 62, 63.",
+   "So the missing numbers are 54, 55, 62 and 63."
+  ],
+  "why": "Each mark is 1 more than the mark before it.",
+  "say": [
+   "Each mark is 1 more.",
+   "Count on from 53.",
+   "54, 55, 62 and 63."
+  ],
+  "answer": "The missing numbers are 54, 55, 62 and 63."
+ },
+ "ido-2": {
+  "goal": "We find: the missing numbers. And what the line goes up in.",
+  "steps": [
+   "Count in 10s from 0 to 50: 5 jumps.",
+   "Each jump is 10.",
+   "Count on in 10s from 0: 10, 20, 30, 40.",
+   "So the missing numbers are 10, 20, 30 and 40. It goes up in 10s."
+  ],
+  "why": "Each mark is 10 more than the mark before it.",
+  "say": [
+   "Each jump is 10.",
+   "Count on from 0.",
+   "10, 20, 30 and 40."
+  ],
+  "answer": "The missing numbers are 10, 20, 30 and 40. It goes up in 10s."
+ },
+ "wedo-1": {
+  "goal": "We find: the numbers the arrows point to.",
+  "steps": [
+   "Each mark is 1 more.",
+   "First arrow: count on from 72: 73.",
+   "Second arrow: 6 marks after 73 is 79.",
+   "Third arrow: count on from 79: 80, 81.",
+   "So the arrows point to 73, 79 and 81."
+  ],
+  "why": "Each mark is 1 more, so count on to each arrow.",
+  "say": [
+   "Each mark is 1 more.",
+   "Count on to each arrow.",
+   "73, 79 and 81."
+  ],
+  "answer": "The arrows point to 73, 79 and 81."
+ },
+ "wedo-3": {
+  "goal": "We decide: is 21 left of the midpoint?",
+  "steps": [
+   "The midpoint is 50.",
+   "21 is less than 50.",
+   "Less goes left.",
+   "So circle Yes."
+  ],
+  "why": "Numbers less than 50 sit left of the middle.",
+  "say": [
+   "Less goes left.",
+   "21 is less than 50.",
+   "Circle Yes."
+  ],
+  "answer": "Yes. 21 is less than 50, so it is left of the middle."
+ },
+ "wedo-4": {
+  "goal": "We decide: which arrow shows 94.",
+  "steps": [
+   "The middle is 50.",
+   "94 is more than 50.",
+   "94 is very close to 100.",
+   "So circle C."
+  ],
+  "why": "94 is only 6 less than 100.",
+  "say": [
+   "94 is close to 100.",
+   "Circle C."
+  ],
+  "answer": "Arrow C shows 94."
+ },
+ "youdo-0": {
+  "goal": "We find: the missing numbers.",
+  "steps": [
+   "Each mark is 1 more.",
+   "Count on from 1: 2, 3, 4, 5.",
+   "Keep going: 6, 7, 8, 9.",
+   "So the missing numbers are 2, 5 and 9."
+  ],
+  "why": "Each mark is 1 more than the mark before it.",
+  "say": [
+   "Each mark is 1 more.",
+   "Count on from 1.",
+   "2, 5 and 9."
+  ],
+  "answer": "The missing numbers are 2, 5 and 9."
+ },
+ "exit-0": {
+  "goal": "We find: the number the arrow points to.",
+  "steps": [
+   "Each mark is 1 more.",
+   "Start at 70. Count on 1 for each mark: 71, 72, 73, ...",
+   "Stop at the arrow: 5 jumps.",
+   "So the arrow is at 75."
+  ],
+  "why": "75 is 5 marks after 70.",
+  "say": [
+   "Each mark is 1 more.",
+   "Start at 70. Count on.",
+   "The arrow is at 75."
+  ],
+  "answer": "The arrow is at 75.",
+  "note": "The Exit key is empty; the answer is worked out from the card picture and the guide."
+ },
+ "youdo-1": {
+  "goal": "We find: the missing numbers.",
+  "steps": [
+   "Each mark is 1 more.",
+   "Count on from 51: 52, 53, 54, 55.",
+   "Keep going: 56, 57, 58, 59.",
+   "So the missing numbers are 52, 55 and 59."
+  ],
+  "why": "Each mark is 1 more than the mark before it.",
+  "say": [
+   "Each mark is 1 more.",
+   "Count on from 51.",
+   "52, 55 and 59."
+  ],
+  "answer": "The missing numbers are 52, 55 and 59."
+ },
+ "youdo-2": {
+  "goal": "We find: the missing numbers.",
+  "steps": [
+   "Each mark is 1 more.",
+   "Count on from 91: 92, 93, 94, 95.",
+   "Keep going: 96, 97, 98, 99.",
+   "So the missing numbers are 92, 93, 95 and 99."
+  ],
+  "why": "Each mark is 1 more than the mark before it.",
+  "say": [
+   "Each mark is 1 more.",
+   "Count on from 91.",
+   "92, 93, 95 and 99."
+  ],
+  "answer": "The missing numbers are 92, 93, 95 and 99."
+ },
+ "youdo-3": {
+  "goal": "We find: the missing numbers.",
+  "steps": [
+   "Each mark is 1 more.",
+   "Count on from 66: 67, 68, 69, 70, 71, 72.",
+   "So the missing numbers are 67, 70 and 72."
+  ],
+  "why": "Each mark is 1 more than the mark before it.",
+  "say": [
+   "Each mark is 1 more.",
+   "Count on from 66.",
+   "67, 70 and 72."
+  ],
+  "answer": "The missing numbers are 67, 70 and 72."
+ },
+ "youdo-5": {
+  "goal": "We find: the numbers the arrows point to.",
+  "steps": [
+   "Each mark is 1 more.",
+   "First arrow: count on from 70: 71, 72.",
+   "Second arrow: count on from 72: 73, 74, 75, 76, 77.",
+   "So the arrows point to 72 and 77."
+  ],
+  "why": "Each mark is 1 more, so count on to each arrow.",
+  "say": [
+   "Each mark is 1 more.",
+   "Count on to each arrow.",
+   "72 and 77."
+  ],
+  "answer": "The arrows point to 72 and 77."
+ },
+ "youdo-6": {
+  "goal": "We decide: which arrow shows each number.",
+  "steps": [
+   "28 is less than 50. It is left: C.",
+   "65 is a bit more than 50: A.",
+   "92 is close to 100: B.",
+   "So 28 is at C, 65 at A, 92 at B."
+  ],
+  "why": "50 is the middle, so less goes left and more goes right.",
+  "say": [
+   "50 is the middle.",
+   "Less left, more right."
+  ],
+  "answer": "28 is at C, 65 at A, 92 at B."
+ },
+ "youdo-7": {
+  "goal": "We decide: is 59 left of 50?",
+  "steps": [
+   "Find 50.",
+   "59 is more than 50.",
+   "More goes right.",
+   "So circle No."
+  ],
+  "why": "Numbers more than 50 sit right of the middle.",
+  "say": [
+   "More goes right.",
+   "59 is more than 50.",
+   "Circle No."
+  ],
+  "answer": "No. 59 is more than 50, so it is to the right."
+ },
+ "exit-1": {
+  "goal": "We decide: is 39 before or after the middle?",
+  "steps": [
+   "The middle is 50.",
+   "39 is less than 50.",
+   "Less goes left, before the middle.",
+   "So circle before."
+  ],
+  "why": "Numbers less than 50 come before the middle.",
+  "say": [
+   "Less goes left.",
+   "39 is less than 50.",
+   "Circle before."
+  ],
+  "answer": "Before. 39 is less than 50."
+ }
+}

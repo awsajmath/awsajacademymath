@@ -1,0 +1,50 @@
+{
+ "warm-1": {
+  "goal": "We find: 0.35 as a percent.",
+  "steps": [
+   "0.35 is 3 tenths and 5 hundredths.",
+   "3 tenths = 30 hundredths. Add 5 more.",
+   "Percent means out of 100.",
+   "So 0.35 = 35 hundredths = 35%."
+  ],
+  "why": "0.35 is 35 hundredths, and percent means out of 100.",
+  "say": [
+   "Percent means out of 100.",
+   "0.35 is 35 hundredths.",
+   "That is 35%."
+  ],
+  "answer": "0.35 = 35%."
+ },
+ "pre-0": {
+  "goal": "We find: 3 fifths as a percent.",
+  "steps": [
+   "3/5 is 3 fifths.",
+   "Make the denominator 100: 5 × 20 = 100.",
+   "Multiply the top by 20 too.",
+   "Percent means out of 100.",
+   "So 3/5 = 60/100 = 60%."
+  ],
+  "why": "5 × 20 = 100, so 3 fifths is 60 hundredths.",
+  "say": [
+   "Make the denominator 100.",
+   "3/5 is 60/100.",
+   "That is 60%."
+  ],
+  "answer": "3/5 = 60%."
+ },
+ "pre-2": {
+  "goal": "We find: 1 half as a decimal and a percent.",
+  "steps": [
+   "Half of 10 tenths is 5 tenths.",
+   "5 tenths is 50 hundredths.",
+   "Percent means out of 100.",
+   "So 1 half = 0.5 = 50%."
+  ],
+  "why": "1 half is 5 tenths and 50 hundredths.",
+  "say": [
+   "1 half is 5 tenths.",
+   "That is 0.5 and 50%."
+  ],
+  "answer": "1 half = 0.5 = 50%."
+ }
+}

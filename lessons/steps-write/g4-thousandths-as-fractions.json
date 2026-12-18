@@ -1,0 +1,18 @@
+{
+ "warm-3": {
+  "goal": "We decide: is 48 a multiple of 6?",
+  "steps": [
+   "Count in 6s: 6, 12, 18, 24, 30, 36.",
+   "Keep going: 42, 48.",
+   "48 is in the count: 8 jumps of 6.",
+   "So circle Yes. 6 × 8 = 48. 48 is a multiple of 6."
+  ],
+  "why": "8 jumps of 6 land on 48.",
+  "say": [
+   "Count in 6s.",
+   "6 × 8 = 48.",
+   "48 is a multiple of 6."
+  ],
+  "answer": "Yes, 48 is a multiple of 6. 6 × 8 = 48."
+ }
+}

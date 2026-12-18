@@ -1,0 +1,65 @@
+{
+ "warm-3": {
+  "goal": "We find: the next number in 2s: 2, 4, 6, ?",
+  "steps": [
+   "Read 2, 4, 6.",
+   "Each jump is +2.",
+   "Jump +2 from 6: 8.",
+   "So 2, 4, 6, 8."
+  ],
+  "why": "6 and 2 more is 8.",
+  "say": [
+   "Count in 2s: 2 more each time.",
+   "2, 4, 6, 8."
+  ],
+  "answer": "The next number is 8."
+ },
+ "warm-0": {
+  "goal": "We find: 7 + 6 = ?",
+  "steps": [
+   "Start at 7.",
+   "7 and 3 make 10. 6 is 3 and 3.",
+   "10 and 3 more is 13.",
+   "So 7 + 6 = 13."
+  ],
+  "why": "We made 10 first. 10 and 3 make 13.",
+  "say": [
+   "7 and 3 make 10.",
+   "6 is 3 and 3.",
+   "10 and 3 is 13."
+  ],
+  "answer": "7 + 6 = 13."
+ },
+ "warm-2": {
+  "goal": "We find: 50 − 20 = ?",
+  "steps": [
+   "50 is 5 tens. 20 is 2 tens.",
+   "Think 5 − 2 = 3.",
+   "3 tens is 30.",
+   "So 50 − 20 = 30."
+  ],
+  "why": "5 − 2 = 3, so 5 tens − 2 tens = 3 tens.",
+  "say": [
+   "50 is 5 tens.",
+   "20 is 2 tens.",
+   "5 − 2 = 3.",
+   "50 − 20 = 30."
+  ],
+  "answer": "50 − 20 = 30."
+ },
+ "warm-1": {
+  "goal": "We find: how many sides the shape has.",
+  "steps": [
+   "Put a finger on one side. Mark the start.",
+   "Number each side as you count it.",
+   "Count each side once: 1, 2, 3, 4, 5, 6.",
+   "So the shape has 6 sides."
+  ],
+  "why": "It has 6 straight sides, so it is a hexagon.",
+  "say": [
+   "Count each side once.",
+   "The shape has 6 sides."
+  ],
+  "answer": "The shape has 6 sides."
+ }
+}

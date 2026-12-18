@@ -1,0 +1,307 @@
+{
+ "warm-3": {
+  "goal": "We find: 10, 20, 30, ?",
+  "steps": [
+   "Each number is 10 more.",
+   "Start at 30. Jump +10.",
+   "30 + 10 = 40.",
+   "So the next number is 40."
+  ],
+  "why": "40 is 10 more than 30.",
+  "say": [
+   "Count in 10s: add 10 each time.",
+   "10, 20, 30, 40."
+  ],
+  "answer": "The next number is 40."
+ },
+ "exit-0": {
+  "goal": "We find: the shape split into fourths.",
+  "steps": [
+   "Count the parts in each shape.",
+   "Check A: are the parts the same size? No.",
+   "Check B: 4 parts. Are they the same size? Yes.",
+   "So B is split into fourths. Circle B."
+  ],
+  "why": "B has 4 equal parts, and the parts in A are not equal.",
+  "say": [
+   "Fourths are 4 equal parts.",
+   "B is split into fourths."
+  ],
+  "answer": "B is the shape split into fourths.",
+  "note": "Answer key is empty; answer B taken from the teacher guide."
+ },
+ "exit-1": {
+  "goal": "We find: how many equal parts are in fourths.",
+  "steps": [
+   "Think: one fourth is 1 of how many equal parts?",
+   "Fold a square in half, then in half again: 4 parts.",
+   "So fourths have 4 equal parts. Circle 4."
+  ],
+  "why": "A whole cut into fourths has 4 equal parts, and 2 parts make halves.",
+  "say": [
+   "A fourth: 1 of 4 equal parts.",
+   "Fourths have 4 equal parts."
+  ],
+  "answer": "Fourths have 4 equal parts.",
+  "note": "Answer key is empty; answer 4 taken from the teacher guide."
+ },
+ "ido-0": {
+  "goal": "We decide: is the orange split into fourths?",
+  "steps": [
+   "Look at the whole orange.",
+   "Count the parts: 1, 2, 3, 4.",
+   "Check: are the parts the same size? Yes.",
+   "So yes, the orange is split into fourths. Circle Yes."
+  ],
+  "why": "The orange has 4 parts and they are all the same size, so they are fourths.",
+  "say": [
+   "4 equal parts.",
+   "Each part is one fourth.",
+   "Yes, the orange is in fourths."
+  ],
+  "answer": "Yes, the orange is split into fourths."
+ },
+ "ido-1": {
+  "goal": "We decide: is Tiny right that the cake is cut into fourths? Are the parts equal?",
+  "steps": [
+   "Count the parts of the cake: 4.",
+   "Check: are the parts the same size?",
+   "No. One part is bigger, so the parts are not equal.",
+   "Not equal parts are not fourths.",
+   "So Tiny is not right: circle No. Circle not equal."
+  ],
+  "why": "The cake has 4 parts, but one is bigger, so the parts are not fourths.",
+  "say": [
+   "Fourths must be equal parts.",
+   "4 parts, but not equal.",
+   "Tiny is not right."
+  ],
+  "answer": "Tiny is not right, because the 4 parts are not equal."
+ },
+ "pre-2": {
+  "goal": "We decide: is the circle cut in half?",
+  "steps": [
+   "Count the parts of the circle: 2.",
+   "Check: are the 2 parts the same size? Yes.",
+   "So yes, the circle is cut in half. Circle Yes."
+  ],
+  "why": "The circle has 2 equal parts, so each part is one half.",
+  "say": [
+   "A half: 1 of 2 equal parts.",
+   "2 equal parts.",
+   "I circle Yes."
+  ],
+  "answer": "Yes, the circle is cut in half.",
+  "note": "Guide's Visual line says 'Not 4 equal parts: not fourths', which does not fit this half problem; draft follows the key (Yes)."
+ },
+ "wedo-0": {
+  "goal": "We find: the squares split into fourths.",
+  "steps": [
+   "Count the parts in each square.",
+   "Check A: 4 parts, all the same size. Fourths.",
+   "Check B: only 2 parts. That is halves, not fourths.",
+   "Check C: 4 parts, all the same size. Fourths.",
+   "So A: fourths, B: not, C: fourths. Circle A and C."
+  ],
+  "why": "A and C each have 4 equal parts; B has only 2 parts.",
+  "say": [
+   "Fourths are 4 equal parts.",
+   "A and C show fourths."
+  ],
+  "answer": "A and C are split into fourths."
+ },
+ "wedo-1": {
+  "goal": "We find: the circles split into fourths.",
+  "steps": [
+   "Count the parts in each circle.",
+   "Check A: 4 parts, but one is bigger. Not fourths.",
+   "Check B: 4 parts, all the same size. Fourths.",
+   "Check C: only 2 parts. Not fourths.",
+   "So A: not, B: fourths, C: not. Circle B."
+  ],
+  "why": "Only B has 4 equal parts; A's parts are not equal and C has 2 parts.",
+  "say": [
+   "Look for 4 equal parts.",
+   "The parts are equal.",
+   "B shows fourths."
+  ],
+  "answer": "Circle B is split into fourths."
+ },
+ "wedo-2": {
+  "goal": "We decide: is one fourth shaded?",
+  "steps": [
+   "Count the parts: 4.",
+   "Check: are the parts the same size? Yes.",
+   "Count the shaded parts: 1.",
+   "1 of 4 equal parts is one fourth.",
+   "So yes, one fourth is shaded. Circle Yes."
+  ],
+  "why": "1 of the 4 equal parts is shaded, so one fourth is shaded.",
+  "say": [
+   "1 of 4 equal parts",
+   "is one fourth.",
+   "I circle Yes."
+  ],
+  "answer": "Yes, one fourth is shaded."
+ },
+ "youdo-0": {
+  "goal": "We find: the cake cut into 4 equal parts.",
+  "steps": [
+   "Count the parts in each cake.",
+   "Check A: 4 parts, all the same size.",
+   "Check B: the parts are not the same size.",
+   "So cake A is cut into 4 equal parts. Circle A."
+  ],
+  "why": "Cake A has 4 parts that are all the same size; B's parts are not equal.",
+  "say": [
+   "Fourths are 4 equal parts.",
+   "Cake A has 4 equal parts."
+  ],
+  "answer": "Cake A is cut into 4 equal parts."
+ },
+ "youdo-1": {
+  "goal": "We decide: is Max right that 4 parts show fourths?",
+  "steps": [
+   "Count the parts: 4.",
+   "Check: are the parts the same size?",
+   "No. A thin part and a wide part are not equal.",
+   "Not equal parts are not fourths.",
+   "So Max is not right: circle No."
+  ],
+  "why": "The shape has 4 parts, but they are not equal, so they are not fourths.",
+  "say": [
+   "Fourths must be 4 equal parts.",
+   "4 parts, but not equal.",
+   "Max is not right."
+  ],
+  "answer": "Max is not right, because the 4 parts are not equal."
+ },
+ "youdo-2": {
+  "goal": "We find: the bar split into fourths.",
+  "steps": [
+   "Count the parts in each bar: 4.",
+   "Check A: the strips are not the same size.",
+   "Check B: the 4 strips are the same size.",
+   "So bar B is split into fourths. Circle B."
+  ],
+  "why": "Both bars have 4 strips, but only B's strips are all the same size.",
+  "say": [
+   "Strips can be fourths if equal.",
+   "Bar B has 4 equal parts."
+  ],
+  "answer": "Bar B is split into fourths."
+ },
+ "youdo-3": {
+  "goal": "We find: the shapes with one fourth shaded.",
+  "steps": [
+   "For each shape, count the equal parts and the shaded parts.",
+   "Check A: 4 equal parts, 1 shaded. One fourth.",
+   "Check B: 2 parts shaded. Not one fourth.",
+   "Check C: it shows a half. Not one fourth.",
+   "So A: yes, B: no, C: no. Circle A."
+  ],
+  "why": "A has 1 of 4 equal parts shaded; B has 2 shaded and C shows a half.",
+  "say": [
+   "One fourth: 1 of 4 equal parts.",
+   "2 of 4 is a half.",
+   "A shows one fourth shaded."
+  ],
+  "answer": "Shape A has one fourth shaded."
+ },
+ "youdo-4": {
+  "goal": "We find: the shapes with one fourth shaded.",
+  "steps": [
+   "For each square, count the parts and check they are equal.",
+   "Check A: 4 equal parts, 1 shaded. One fourth.",
+   "Check B: 4 equal parts, 1 shaded. One fourth.",
+   "Check C: the strips are not equal. Not one fourth.",
+   "So A: yes, B: yes, C: no. Circle A and B."
+  ],
+  "why": "A and B each have 1 of 4 equal parts shaded; C's strips are not equal.",
+  "say": [
+   "Fourths can be triangles or strips.",
+   "The parts must be equal.",
+   "A and B show one fourth."
+  ],
+  "answer": "Shapes A and B have one fourth shaded."
+ },
+ "youdo-5": {
+  "goal": "We find: how many fourths are in the whole.",
+  "steps": [
+   "Touch each part once.",
+   "Count: 1, 2, 3, 4.",
+   "So there are 4 fourths. Write 4."
+  ],
+  "why": "The whole has 4 equal parts, and each part is one fourth.",
+  "say": [
+   "There are 4 fourths in a whole.",
+   "4 fourths make 1 whole."
+  ],
+  "answer": "There are 4 fourths."
+ },
+ "youdo-6": {
+  "goal": "We decide: is Tiny right that the triangle is not cut into fourths?",
+  "steps": [
+   "Count the small triangles: 4.",
+   "Turn the middle one in your mind. Is it the same?",
+   "Yes. All 4 small triangles are the same size.",
+   "4 equal parts are fourths.",
+   "So Tiny is not right: circle No."
+  ],
+  "why": "The 4 small triangles are all equal, even the upside-down one, so they are fourths.",
+  "say": [
+   "4 equal small triangles are fourths.",
+   "Tiny is not right.",
+   "I circle No."
+  ],
+  "answer": "Tiny is not right, because the triangle is cut into 4 equal parts."
+ },
+ "youdo-7": {
+  "goal": "We decide: true or false, the triangle is cut into fourths.",
+  "steps": [
+   "Count the parts: 4.",
+   "Compare the top parts and the bottom parts.",
+   "The bottom parts are bigger. The parts are not equal.",
+   "Not equal parts are not fourths.",
+   "So it is false. Circle False."
+  ],
+  "why": "The triangle has 4 parts, but the bottom parts are bigger, so they are not fourths.",
+  "say": [
+   "Fourths must be 4 equal parts.",
+   "The bottom parts are bigger.",
+   "It is false."
+  ],
+  "answer": "False, the triangle is not cut into fourths."
+ },
+ "warm-0": {
+  "goal": "We find: how many counters?",
+  "steps": [
+   "The top row is full: 5.",
+   "Count on along the bottom row: 6, 7.",
+   "So there are 7 counters."
+  ],
+  "why": "5 on top and 2 more on the bottom make 7.",
+  "say": [
+   "The top row is 5.",
+   "Count on along the bottom.",
+   "There are 7 counters."
+  ],
+  "answer": "There are 7 counters."
+ },
+ "warm-1": {
+  "goal": "We find: which shape is the circle.",
+  "steps": [
+   "Look at each shape.",
+   "Look for straight sides and corners.",
+   "The 3rd shape is round. It has no corners.",
+   "So the circle is the 3rd shape. Circle it."
+  ],
+  "why": "A circle has no straight sides and no corners, and the 3rd shape is round.",
+  "say": [
+   "A circle is round.",
+   "It has no corners.",
+   "The circle is the 3rd shape."
+  ],
+  "answer": "The circle is the 3rd shape."
+ }
+}

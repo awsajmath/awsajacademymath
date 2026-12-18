@@ -1,0 +1,81 @@
+{
+ "pre-1": {
+  "goal": "We find: how many counters?",
+  "steps": [
+   "The top row is full: 5.",
+   "Count on along the bottom row: 6, 7, 8, 9.",
+   "1 space is empty.",
+   "So there are 9 counters."
+  ],
+  "why": "A full frame is 10. 1 space is empty, so it is 1 less.",
+  "say": [
+   "The top row is 5.",
+   "Count on along the bottom.",
+   "There are 9 counters."
+  ],
+  "answer": "There are 9 counters."
+ },
+ "warm-1": {
+  "goal": "We decide: which pencil is longer?",
+  "steps": [
+   "They start at the same line.",
+   "The top pencil goes further.",
+   "So circle the top pencil. It is longer."
+  ],
+  "why": "From the same start, the one that goes further is longer.",
+  "say": [
+   "The ends line up.",
+   "The longer pencil goes further."
+  ],
+  "answer": "The top pencil is longer."
+ },
+ "warm-3": {
+  "goal": "We find: the number the tens and ones show.",
+  "steps": [
+   "Count the tens in 10s: 10, 20, 30, 40.",
+   "Count on the cubes from 40.",
+   "So 4 tens is 40. 2 more ones: 42."
+  ],
+  "why": "4 tens is 40. 2 more ones make 42.",
+  "say": [
+   "Count the tens in 10s.",
+   "Then count on the ones.",
+   "4 tens and 2 ones is 42."
+  ],
+  "answer": "4 tens and 2 ones is 42.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "pre-2": {
+  "goal": "We find: the other part when the whole is 7 and one part is 5.",
+  "steps": [
+   "Point to the whole: 7. Point to the part: 5.",
+   "Start at 5. Count on to 7: 6, 7.",
+   "That is 2.",
+   "So the other part is 2."
+  ],
+  "why": "5 and 2 make 7.",
+  "say": [
+   "The whole is 7.",
+   "One part is 5.",
+   "The other part is 2."
+  ],
+  "answer": "The other part is 2."
+ },
+ "exit-1": {
+  "goal": "We find: the whole when the parts are 4 and 5.",
+  "steps": [
+   "Point to the parts: 4 and 5.",
+   "The whole is both parts together.",
+   "Start at 5. Count on 4: 6, 7, 8, 9.",
+   "So the whole is 9. Write 9 in the top circle."
+  ],
+  "why": "4 and 5 make 9, so the whole is 9.",
+  "say": [
+   "The parts are 4 and 5.",
+   "Put them together.",
+   "The whole is 9."
+  ],
+  "answer": "The whole is 9.",
+  "note": "The Exit key is empty in the lesson data; the answer (9) is worked out and agrees with the card's teaching point."
+ }
+}

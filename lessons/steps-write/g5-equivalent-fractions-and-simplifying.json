@@ -1,0 +1,39 @@
+{
+ "exit-1": {
+  "goal": "We decide: can 7/10 be simplified?",
+  "steps": [
+   "List the factors of 7: 1, 7.",
+   "List the factors of 10: 1, 2, 5, 10.",
+   "Look for a common factor greater than 1: there is none.",
+   "Only 1 is common, so 7/10 is in simplest form.",
+   "So circle No."
+  ],
+  "why": "7 and 10 have no common factor except 1, so 7/10 is already in simplest form.",
+  "say": [
+   "7: 1, 7.",
+   "10: 1, 2, 5, 10.",
+   "Only 1 is common.",
+   "I circle No."
+  ],
+  "answer": "No, 7/10 cannot be simplified.",
+  "note": "Answer key is empty; the answer (No, only 1 is a common factor) is taken from the guide."
+ },
+ "warm-2": {
+  "goal": "We decide: which number is prime?",
+  "steps": [
+   "A prime has exactly 2 factors: 1 and itself.",
+   "21 = 3 × 7. Not prime.",
+   "27 = 3 × 9. Not prime.",
+   "29: only 1 × 29. Prime.",
+   "33 = 3 × 11. Not prime.",
+   "So circle 29."
+  ],
+  "why": "29 has only 2 factors. 21, 27 and 33 have more.",
+  "say": [
+   "A prime has exactly 2 factors.",
+   "1 and itself.",
+   "29 is prime."
+  ],
+  "answer": "29 is prime."
+ }
+}

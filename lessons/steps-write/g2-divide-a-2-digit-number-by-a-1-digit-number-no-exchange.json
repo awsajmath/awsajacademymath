@@ -1,0 +1,18 @@
+{
+ "pre-0": {
+  "goal": "We find: 63 split into tens and ones.",
+  "steps": [
+   "63 is the whole.",
+   "One part is the tens: the tens digit, then a 0.",
+   "The other part is the ones digit.",
+   "So 63 = 60 + 3."
+  ],
+  "why": "63 is 6 tens and 3 ones. 6 tens is 60.",
+  "say": [
+   "The whole is 63.",
+   "The tens part is 60.",
+   "The ones part is 3."
+  ],
+  "answer": "63 = 60 + 3."
+ }
+}

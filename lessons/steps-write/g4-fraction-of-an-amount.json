@@ -1,0 +1,259 @@
+{
+ "ido-0": {
+  "goal": "We find: 1/5 of 35.",
+  "steps": [
+   "Draw a bar for 35 in 5 equal parts.",
+   "1/5 is 1 part. Find 35 ÷ 5 = 7.",
+   "So 35 ÷ 5 = 7. 1/5 of 35 = 7."
+  ],
+  "why": "5 equal parts of 7 make 35.",
+  "say": [
+   "1/5 is 1 part.",
+   "35 ÷ 5 = 7.",
+   "1/5 of 35 is 7."
+  ],
+  "answer": "35 ÷ 5 = 7. 1/5 of 35 = 7."
+ },
+ "ido-1": {
+  "goal": "We find: 3/5 of 35.",
+  "steps": [
+   "Draw a bar for 35 in 5 equal parts.",
+   "Find 1 part: 35 ÷ 5 = 7.",
+   "3/5 is 3 parts: 3 × 7 = 21.",
+   "So 7 × 3 = 21. 3/5 of 35 = 21."
+  ],
+  "why": "1 part is 7, and 3/5 is 3 parts: 3 × 7 = 21.",
+  "say": [
+   "1 part: 35 ÷ 5 = 7.",
+   "3 parts: 3 × 7 = 21.",
+   "3/5 of 35 is 21."
+  ],
+  "answer": "7 × 3 = 21. 3/5 of 35 = 21."
+ },
+ "wedo-0": {
+  "goal": "We find: 2/3 of 27.",
+  "steps": [
+   "Draw a bar for 27 in 3 equal parts.",
+   "Find 1 part: 27 ÷ 3 = 9.",
+   "2/3 is 2 parts: 2 × 9 = 18.",
+   "So 27 ÷ 3 = 9. 2/3 of 27 = 18."
+  ],
+  "why": "1 part is 9, and 2/3 is 2 parts: 2 × 9 = 18.",
+  "say": [
+   "1 part: 27 ÷ 3 = 9.",
+   "2 parts: 2 × 9 = 18.",
+   "2/3 of 27 is 18."
+  ],
+  "answer": "27 ÷ 3 = 9. 2/3 of 27 = 18."
+ },
+ "wedo-1": {
+  "goal": "We find: 3/4 of 48.",
+  "steps": [
+   "Draw a bar for 48 in 4 equal parts.",
+   "Find 1 part: 48 ÷ 4 = 12.",
+   "3/4 is 3 parts: 3 × 12 = 36.",
+   "So 48 ÷ 4 = 12. 3/4 of 48 = 36."
+  ],
+  "why": "1 part is 12, and 3/4 is 3 parts: 3 × 12 = 36.",
+  "say": [
+   "1 part: 48 ÷ 4 = 12.",
+   "3 parts: 3 × 12 = 36.",
+   "3/4 of 48 is 36."
+  ],
+  "answer": "48 ÷ 4 = 12. 3/4 of 48 = 36."
+ },
+ "wedo-2": {
+  "goal": "We decide: does Huda find 2/5 of 20 by dividing by 2?",
+  "steps": [
+   "The bottom number, 5, tells the equal parts. Divide by 5.",
+   "1 part: 20 ÷ 5 = 4.",
+   "2/5 is 2 parts: 2 × 4 = 8.",
+   "So circle No. Divide by 5, then multiply by 2: 8."
+  ],
+  "why": "2/5 means 2 of 5 equal parts, so we divide by 5, not 2.",
+  "say": [
+   "Divide by the bottom number.",
+   "20 ÷ 5 = 4.",
+   "2 × 4 = 8."
+  ],
+  "answer": "No. Divide by 5, then multiply by 2: 2/5 of 20 = 8."
+ },
+ "wedo-3": {
+  "goal": "We find: how many students walk.",
+  "steps": [
+   "Draw a bar for 24 in 6 equal parts.",
+   "Find 1 part: 24 ÷ 6 = 4.",
+   "5/6 is 5 parts: 5 × 4 = 20.",
+   "So 20 students walk."
+  ],
+  "why": "1 part is 4, and 5/6 is 5 parts: 5 × 4 = 20.",
+  "say": [
+   "1 part: 24 ÷ 6 = 4.",
+   "5 parts: 5 × 4 = 20.",
+   "5/6 of 24 is 20."
+  ],
+  "answer": "20 students walk."
+ },
+ "youdo-0": {
+  "goal": "We find: 1/4 of 28.",
+  "steps": [
+   "Draw a bar for 28 in 4 equal parts.",
+   "1/4 is 1 part. Find 28 ÷ 4 = 7.",
+   "So 1/4 of 28 = 7."
+  ],
+  "why": "4 equal parts of 7 make 28.",
+  "say": [
+   "1/4 is 1 part.",
+   "28 ÷ 4 = 7.",
+   "1/4 of 28 is 7."
+  ],
+  "answer": "1/4 of 28 = 7."
+ },
+ "youdo-3": {
+  "goal": "We find: 5/6 of 48, and circle it.",
+  "steps": [
+   "Draw a bar for 48 in 6 equal parts.",
+   "Find 1 part: 48 ÷ 6 = 8.",
+   "5/6 is 5 parts: 5 × 8 = 40.",
+   "So circle b) 40."
+  ],
+  "why": "1 part is 8, and 5 parts are 40.",
+  "say": [
+   "1 part: 48 ÷ 6 = 8.",
+   "5 parts: 5 × 8 = 40.",
+   "5/6 of 48 is 40."
+  ],
+  "answer": "5/6 of 48 is b) 40."
+ },
+ "youdo-6": {
+  "goal": "We decide: which is greater, 2/3 of 30 or 4/5 of 20.",
+  "steps": [
+   "2/3 of 30: 30 ÷ 3 = 10. 2 × 10 = 20.",
+   "4/5 of 20: 20 ÷ 5 = 4. 4 × 4 = 16.",
+   "20 is more than 16.",
+   "So circle 2/3 of 30: 20 is more than 16."
+  ],
+  "why": "20 > 16, so 2/3 of 30 is greater.",
+  "say": [
+   "2/3 of 30 is 20.",
+   "4/5 of 20 is 16.",
+   "2/3 of 30 is greater."
+  ],
+  "answer": "2/3 of 30 = 20 and 4/5 of 20 = 16, so 2/3 of 30 is greater."
+ },
+ "exit-0": {
+  "goal": "We find: 4/5 of 40.",
+  "steps": [
+   "Draw a bar for 40 in 5 equal parts.",
+   "Find 1 part: 40 ÷ 5 = 8.",
+   "4/5 is 4 parts: 4 × 8 = 32.",
+   "So 40 ÷ 5 = 8. 4/5 of 40 = 32."
+  ],
+  "why": "1 part is 8, and 4/5 is 4 parts: 4 × 8 = 32.",
+  "say": [
+   "1 part: 40 ÷ 5 = 8.",
+   "4 parts: 4 × 8 = 32.",
+   "4/5 of 40 is 32."
+  ],
+  "answer": "40 ÷ 5 = 8. 4/5 of 40 = 32.",
+  "note": "Exit answer key is empty; 8 and 32 are worked out."
+ },
+ "exit-1": {
+  "goal": "We decide: is 2/3 of 60 the same as 1/3 of 120?",
+  "steps": [
+   "2/3 of 60: 60 ÷ 3 = 20. 2 × 20 = 40.",
+   "1/3 of 120: 120 ÷ 3 = 40.",
+   "Both are 40.",
+   "So circle True. Both are 40."
+  ],
+  "why": "2/3 of 60 is 40 and 1/3 of 120 is 40.",
+  "say": [
+   "2/3 of 60 is 40.",
+   "1/3 of 120 is 40.",
+   "It is true."
+  ],
+  "answer": "True. Both are 40.",
+  "note": "Exit answer key and guide are empty; True is worked out (both are 40)."
+ },
+ "youdo-1": {
+  "goal": "We find: 2/3 of 18.",
+  "steps": [
+   "Draw a bar for 18 in 3 equal parts.",
+   "Find 1 part: 18 ÷ 3 = 6.",
+   "2/3 is 2 parts: 2 × 6 = 12.",
+   "So 2/3 of 18 = 12."
+  ],
+  "why": "1 part is 6, and 2/3 is 2 parts: 2 × 6 = 12.",
+  "say": [
+   "1 part: 18 ÷ 3 = 6.",
+   "2 parts: 2 × 6 = 12.",
+   "2/3 of 18 is 12."
+  ],
+  "answer": "2/3 of 18 = 12."
+ },
+ "youdo-2": {
+  "goal": "We find: 3/8 of 40.",
+  "steps": [
+   "Draw a bar for 40 in 8 equal parts.",
+   "Find 1 part: 40 ÷ 8 = 5.",
+   "3/8 is 3 parts: 3 × 5 = 15.",
+   "So 3/8 of 40 = 15."
+  ],
+  "why": "1 part is 5, and 3/8 is 3 parts: 3 × 5 = 15.",
+  "say": [
+   "1 part: 40 ÷ 8 = 5.",
+   "3 parts: 3 × 5 = 15.",
+   "3/8 of 40 is 15."
+  ],
+  "answer": "3/8 of 40 = 15."
+ },
+ "youdo-4": {
+  "goal": "We decide: true or false for each one.",
+  "steps": [
+   "1/3 of 33: 33 ÷ 3 = 11. Same: true.",
+   "2/5 of 25: 25 ÷ 5 = 5. 2 × 5 = 10, not 5: false.",
+   "3/4 of 76: 76 ÷ 4 = 19. 3 × 19 = 57. Same: true.",
+   "So True, False, True."
+  ],
+  "why": "1 part times the top number gives 11, 10 and 57.",
+  "say": [
+   "1/3 of 33 is 11: true.",
+   "2/5 of 25 is 10: false.",
+   "3/4 of 76 is 57: true."
+  ],
+  "answer": "True. False (2/5 of 25 = 10). True."
+ },
+ "youdo-5": {
+  "goal": "We find: how many adults go on the trip.",
+  "steps": [
+   "Draw a bar for 165 in 3 equal parts.",
+   "Find 1 part: 165 ÷ 3 = 55.",
+   "2 parts are students. 1 part is adults.",
+   "So 55 adults go on the trip."
+  ],
+  "why": "Students are 2 × 55 = 110, and 165 − 110 = 55 adults.",
+  "say": [
+   "1 part: 165 ÷ 3 = 55.",
+   "1 part is adults.",
+   "55 adults go."
+  ],
+  "answer": "55 adults go on the trip."
+ },
+ "youdo-7": {
+  "goal": "We find: how much money Omar has left.",
+  "steps": [
+   "Draw a bar for QR 240 in 8 equal parts.",
+   "Find 1 part: 240 ÷ 8 = 30.",
+   "Books are 3 parts. 5 parts are left.",
+   "5 parts: 5 × 30 = 150.",
+   "So Omar has QR 150 left."
+  ],
+  "why": "Books cost 3 × 30 = 90 riyals, and 240 − 90 = 150.",
+  "say": [
+   "1 part: 240 ÷ 8 = 30.",
+   "5 parts are left.",
+   "Omar has QR 150 left."
+  ],
+  "answer": "Omar has QR 150 left."
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "warm-0": {
+  "goal": "We find: how many sides a hexagon has.",
+  "steps": [
+   "Put a finger on one side of the hexagon. Mark it.",
+   "Count each side once: 1, 2, 3, 4, 5, 6.",
+   "So a hexagon has 6 sides."
+  ],
+  "why": "We counted 6 straight sides, and hex means 6.",
+  "say": [
+   "Hex means 6.",
+   "A hexagon has 6 sides."
+  ],
+  "answer": "A hexagon has 6 sides."
+ }
+}

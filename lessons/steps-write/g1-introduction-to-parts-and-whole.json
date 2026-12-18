@@ -1,0 +1,52 @@
+{
+ "warm-3": {
+  "goal": "We find: how many vertices the shape has.",
+  "steps": [
+   "A vertex is a corner where 2 sides meet.",
+   "Put a dot on one vertex. Mark the start.",
+   "Count each vertex once: 1, 2, 3, 4, 5.",
+   "Stop at your start dot.",
+   "So the shape has 5 vertices."
+  ],
+  "why": "2 sides meet at 5 corners, so the shape has 5 vertices.",
+  "say": [
+   "A vertex is a corner.",
+   "I count each corner once.",
+   "The shape has 5 vertices."
+  ],
+  "answer": "The shape has 5 vertices."
+ },
+ "youdo-6": {
+  "goal": "We decide: is the sun a part of the house?",
+  "steps": [
+   "The house is the whole.",
+   "A part is inside the whole.",
+   "Is the sun in the house? No, it is in the sky.",
+   "So the sun is not a part of the house. Circle No."
+  ],
+  "why": "The sun is in the sky, not in the house, so it is not a part of the house.",
+  "say": [
+   "The house is the whole.",
+   "A part is in the whole.",
+   "The sun is not in the house.",
+   "It is not a part."
+  ],
+  "answer": "No, the sun is not a part of the house, because it is in the sky, not in the house."
+ },
+ "warm-0": {
+  "goal": "We find: 9 + 5 = ?",
+  "steps": [
+   "Start at 9.",
+   "9 and 1 make 10. 5 is 1 and 4.",
+   "10 and 4 more is 14.",
+   "So 9 + 5 = 14."
+  ],
+  "why": "We made 10 first. 10 and 4 make 14.",
+  "say": [
+   "9 and 1 make 10.",
+   "5 is 1 and 4.",
+   "10 and 4 is 14."
+  ],
+  "answer": "9 + 5 = 14."
+ }
+}

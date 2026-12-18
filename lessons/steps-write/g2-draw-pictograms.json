@@ -1,0 +1,32 @@
+{
+ "pre-2": {
+  "goal": "We find: the next number in 10s: 50, 60, ?",
+  "steps": [
+   "Read 50, 60.",
+   "Each jump is +10.",
+   "Jump +10 from 60: 70.",
+   "So 50, 60, 70."
+  ],
+  "why": "60 and 10 more is 70.",
+  "say": [
+   "Each step adds 1 ten.",
+   "50, 60, 70."
+  ],
+  "answer": "The next number is 70."
+ },
+ "pre-1": {
+  "goal": "We find: half of 2.",
+  "steps": [
+   "Draw a bar for 2 in 2 equal parts.",
+   "Share 2 into 2 equal parts. 1 in each part.",
+   "So half of 2 = 1."
+  ],
+  "why": "2 equal parts of 1 make 2.",
+  "say": [
+   "Share 2 into 2 parts.",
+   "1 in each part.",
+   "Half of 2 is 1."
+  ],
+  "answer": "Half of 2 = 1."
+ }
+}

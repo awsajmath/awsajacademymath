@@ -1,0 +1,177 @@
+{
+ "pre-1": {
+  "goal": "We find: what number comes after 14?",
+  "steps": [
+   "Find 14 on the track.",
+   "The number after is 1 more.",
+   "Jump +1 from 14: 15.",
+   "So 15 comes after 14."
+  ],
+  "why": "14 and 1 more is 15.",
+  "say": [
+   "The number after is 1 more.",
+   "After 14 comes 15."
+  ],
+  "answer": "15 comes after 14."
+ },
+ "youdo-3": {
+  "goal": "We find: the missing numbers on the number track.",
+  "steps": [
+   "Read 10, 11 and 14.",
+   "The first box is 1 less than 10: 9.",
+   "Jump +1 from 11: 12. Jump +1: 13.",
+   "Read 14. Jump +1: 15.",
+   "So the missing numbers are 9, 12, 13 and 15."
+  ],
+  "why": "Each box is 1 more: 9, 10, 11, 12, 13, 14, 15.",
+  "say": [
+   "Each number is 1 more.",
+   "9, 10, 11, 12,",
+   "13, 14, 15."
+  ],
+  "answer": "The missing numbers are 9, 12, 13 and 15."
+ },
+ "warm-0": {
+  "goal": "We find: 4 + 3 = ?",
+  "steps": [
+   "Start at 4.",
+   "Count on 3: 5, 6, 7.",
+   "So 4 + 3 = 7."
+  ],
+  "why": "4 and 3 more make 7.",
+  "say": [
+   "Start at 4.",
+   "Count on 3.",
+   "4 + 3 = 7."
+  ],
+  "answer": "4 + 3 = 7."
+ },
+ "warm-1": {
+  "goal": "We find: how many counters?",
+  "steps": [
+   "The top row is full: 5.",
+   "Count on along the bottom row: 6, 7, 8.",
+   "So there are 8 counters."
+  ],
+  "why": "5 on top and 3 more on the bottom make 8.",
+  "say": [
+   "The top row is 5.",
+   "Count on along the bottom.",
+   "There are 8 counters."
+  ],
+  "answer": "There are 8 counters."
+ },
+ "youdo-0": {
+  "goal": "We find: what number is shown?",
+  "steps": [
+   "The first frame is full: 10.",
+   "Count on along the second frame: 11, 12, 13.",
+   "So there are 13 counters."
+  ],
+  "why": "A full frame is 10. 10 and 3 more make 13.",
+  "say": [
+   "A full frame is 10.",
+   "Count on from 10.",
+   "There are 13 counters."
+  ],
+  "answer": "There are 13 counters."
+ },
+ "youdo-1": {
+  "goal": "We find: what number is shown?",
+  "steps": [
+   "The first frame is full: 10.",
+   "Count on along the second frame: 11, 12, 13, 14, 15, 16.",
+   "So there are 16 counters."
+  ],
+  "why": "A full frame is 10. 10 and 6 more make 16.",
+  "say": [
+   "A full frame is 10.",
+   "Count on from 10.",
+   "There are 16 counters."
+  ],
+  "answer": "There are 16 counters."
+ },
+ "youdo-2": {
+  "goal": "We find: what number is shown?",
+  "steps": [
+   "The first frame is full: 10.",
+   "Count on along the second frame: 11, 12, 13, 14, 15, 16, 17, 18, 19.",
+   "So there are 19 counters."
+  ],
+  "why": "A full frame is 10. 10 and 9 more make 19.",
+  "say": [
+   "A full frame is 10.",
+   "Count on from 10.",
+   "There are 19 counters."
+  ],
+  "answer": "There are 19 counters."
+ },
+ "ido-2": {
+  "goal": "We find: 10 + ? = ? on the ten frames.",
+  "steps": [
+   "The full frame is 10. Write 10 first.",
+   "Count the counters in the next frame. Write that number.",
+   "Count on from 10 to find the total.",
+   "So 10 + 8 = 18."
+  ],
+  "why": "1 full frame is 10. 8 more make 18: 1 ten and 8 ones.",
+  "say": [
+   "The full frame is 10.",
+   "Count on 8 more.",
+   "10 + 8 = 18."
+  ],
+  "answer": "10 + 8 = 18.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "exit-0": {
+  "goal": "We find: 10 + ? = ? on the ten frames.",
+  "steps": [
+   "The full frame is 10. Write 10 first.",
+   "Count the counters in the next frame. Write that number.",
+   "Count on from 10 to find the total.",
+   "So 10 + 1 = 11."
+  ],
+  "why": "1 full frame is 10. 1 more makes 11: 1 ten and 1 one.",
+  "say": [
+   "The full frame is 10.",
+   "Count on 1 more.",
+   "10 + 1 = 11."
+  ],
+  "answer": "10 + 1 = 11.",
+  "note": "The numbers are only in the card's picture and the Exit key is empty; they are taken from the guide."
+ },
+ "wedo-1": {
+  "goal": "We find: 10 + ? = ?",
+  "steps": [
+   "The rod is 10. Write 10 first.",
+   "Count the cubes. Write that number after 10 +.",
+   "Count on the cubes from 10 for the total.",
+   "So 10 + 7 = 17."
+  ],
+  "why": "1 rod is 10. 7 more cubes make 17: 1 ten and 7 ones.",
+  "say": [
+   "The rod is 10.",
+   "Count on 7 cubes.",
+   "10 + 7 = 17."
+  ],
+  "answer": "10 + 7 = 17.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-5": {
+  "goal": "We find: 10 + ? = ?",
+  "steps": [
+   "The rod is 10. Write 10 first.",
+   "Count the cubes. Write that number after 10 +.",
+   "Count on the cubes from 10 for the total.",
+   "So 10 + 5 = 15."
+  ],
+  "why": "1 rod is 10. 5 more cubes make 15: 1 ten and 5 ones.",
+  "say": [
+   "The rod is 10.",
+   "Count on 5 cubes.",
+   "10 + 5 = 15."
+  ],
+  "answer": "10 + 5 = 15.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ }
+}

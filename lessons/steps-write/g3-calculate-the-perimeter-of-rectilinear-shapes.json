@@ -1,0 +1,20 @@
+{
+ "pre-0": {
+  "goal": "We find: 8 + 5 + 8 + 5 = ?",
+  "steps": [
+   "Add in pairs. Start with 8 + 5.",
+   "8 needs 2 to make 10. 5 is 2 and 3.",
+   "10 + 3 = 13, so 8 + 5 = 13.",
+   "The other 8 + 5 is 13 too.",
+   "13 + 13 = 26.",
+   "So 8 + 5 + 8 + 5 = 26."
+  ],
+  "why": "Each pair 8 + 5 makes 13, and 13 + 13 = 26.",
+  "say": [
+   "Add in pairs.",
+   "8 + 5 = 13.",
+   "13 + 13 = 26."
+  ],
+  "answer": "8 + 5 + 8 + 5 = 26."
+ }
+}

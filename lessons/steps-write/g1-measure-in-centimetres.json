@@ -1,0 +1,65 @@
+{
+ "warm-1": {
+  "goal": "We find: how many sides the hexagon has.",
+  "steps": [
+   "Put a finger on one side. Mark the start.",
+   "Count each side once: 1, 2, 3, 4, 5, 6.",
+   "Stop at your start mark.",
+   "So the hexagon has 6 sides."
+  ],
+  "why": "The hexagon has 6 straight sides, and we counted each one once.",
+  "say": [
+   "A side is a straight edge.",
+   "I count each side once.",
+   "A hexagon has 6 sides."
+  ],
+  "answer": "The hexagon has 6 sides."
+ },
+ "warm-0": {
+  "goal": "We find: 8 + 5 = ?",
+  "steps": [
+   "Start at 8.",
+   "8 and 2 make 10. 5 is 2 and 3.",
+   "10 and 3 more is 13.",
+   "So 8 + 5 = 13."
+  ],
+  "why": "We made 10 first. 10 and 3 make 13.",
+  "say": [
+   "8 and 2 make 10.",
+   "5 is 2 and 3.",
+   "10 and 3 is 13."
+  ],
+  "answer": "8 + 5 = 13."
+ },
+ "warm-3": {
+  "goal": "We find: 15 − 7 = ?",
+  "steps": [
+   "Start at 15.",
+   "Jump back 5 to 10. 7 is 5 and 2.",
+   "10 − 2 = 8.",
+   "So 15 − 7 = 8."
+  ],
+  "why": "We jumped back to 10 first. Check: 8 + 7 = 15.",
+  "say": [
+   "Jump back 5 to 10.",
+   "2 more back is 8.",
+   "15 − 7 = 8."
+  ],
+  "answer": "15 − 7 = 8."
+ },
+ "warm-2": {
+  "goal": "We find: 5 tens and 7 ones = ?",
+  "steps": [
+   "Count the tens in 10s: 10, 20, 30, 40, 50.",
+   "Count on 7 ones from 50.",
+   "So 5 tens is 50. 7 more ones: 57."
+  ],
+  "why": "5 tens is 50. 7 more ones make 57.",
+  "say": [
+   "Count the tens in 10s.",
+   "Then count on the ones.",
+   "5 tens and 7 ones is 57."
+  ],
+  "answer": "5 tens and 7 ones is 57."
+ }
+}

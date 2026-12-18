@@ -1,0 +1,63 @@
+{
+ "warm-0": {
+  "goal": "We find: 2 + 2 = ?",
+  "steps": [
+   "Count the red counters: 2.",
+   "Keep counting the blue: 3, 4.",
+   "So 2 + 2 = 4."
+  ],
+  "why": "2 + 2 is a double. 2 and 2 more make 4.",
+  "say": [
+   "2 and 2 is a double.",
+   "I count them all.",
+   "2 + 2 = 4."
+  ],
+  "answer": "2 + 2 = 4."
+ },
+ "warm-3": {
+  "goal": "We find: 8 − 2 = ?",
+  "steps": [
+   "Count the counters: 8.",
+   "Take away 2.",
+   "Count the counters left: 1, 2, 3, 4, 5, 6.",
+   "So 8 − 2 = 6."
+  ],
+  "why": "8 take away 2 leaves 6.",
+  "say": [
+   "8 take away 2.",
+   "Count the counters left.",
+   "8 − 2 = 6."
+  ],
+  "answer": "8 − 2 = 6."
+ },
+ "warm-2": {
+  "goal": "We find: 1 full ten and 5 ones = ?",
+  "steps": [
+   "The full frame is 10.",
+   "Count on 5 ones from 10.",
+   "So 10 and 5 more is 15."
+  ],
+  "why": "1 ten is 10. 5 more ones make 15.",
+  "say": [
+   "The full frame is 10.",
+   "Then count on the ones.",
+   "10 and 5 more is 15."
+  ],
+  "answer": "10 and 5 more is 15."
+ },
+ "warm-1": {
+  "goal": "We find: how many corners a triangle has.",
+  "steps": [
+   "A corner is where 2 sides meet.",
+   "Draw a dot on each corner.",
+   "Count the dots: 1, 2, 3.",
+   "So a triangle has 3 corners."
+  ],
+  "why": "A triangle has 3 sides, and they meet at 3 corners.",
+  "say": [
+   "A corner is where sides meet.",
+   "A triangle has 3 corners."
+  ],
+  "answer": "A triangle has 3 corners."
+ }
+}

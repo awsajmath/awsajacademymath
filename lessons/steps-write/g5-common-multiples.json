@@ -1,0 +1,304 @@
+{
+ "pre-1": {
+  "goal": "We decide: is 24 a multiple of 6?",
+  "steps": [
+   "Count in 6s: 6, 12, 18, 24.",
+   "24 is in the count: 4 jumps of 6.",
+   "So yes, 6 × 4 = 24. 24 is a multiple of 6."
+  ],
+  "why": "4 jumps of 6 land on 24.",
+  "say": [
+   "Count in 6s.",
+   "6 × 4 = 24.",
+   "24 is a multiple of 6."
+  ],
+  "answer": "Yes, 24 is a multiple of 6. 6 × 4 = 24."
+ },
+ "ido-0": {
+  "goal": "We find: the common multiples of 5 and 6 on the hundred square.",
+  "steps": [
+   "The multiples of 5 are shaded: 5, 10, 15, 20, 25, 30 ...",
+   "The multiples of 6 are ringed: 6, 12, 18, 24, 30 ...",
+   "Look for squares that are shaded and ringed.",
+   "36 is ringed, but not shaded.",
+   "So the common multiples of 5 and 6 are 30 and 60."
+  ],
+  "why": "30 = 5 × 6 = 6 × 5 and 60 = 5 × 12 = 6 × 10.",
+  "say": [
+   "Shaded and ringed",
+   "is a common multiple.",
+   "30 and 60."
+  ],
+  "answer": "The common multiples of 5 and 6 are 30 and 60."
+ },
+ "ido-1": {
+  "goal": "We find: the common multiples of 4 and 6, and the first one.",
+  "steps": [
+   "Count in 4s: 4, 8, 12, 16, 20, 24.",
+   "Count in 6s under them: 6, 12, 18, 24.",
+   "Ring the numbers in both lists.",
+   "Find the first ringed number.",
+   "So the common multiples are 12 and 24. The first is 12."
+  ],
+  "why": "12 and 24 are in the 4s and the 6s. 12 comes first.",
+  "say": [
+   "The first common multiple",
+   "is the least in both lists.",
+   "The first is 12."
+  ],
+  "answer": "The common multiples are 12 and 24. The first common multiple is 12."
+ },
+ "ido-2": {
+  "goal": "We find: how tall the two towers could be.",
+  "steps": [
+   "The same height is a common multiple of 5 and 8.",
+   "5 cm tower: count in 5s: 5, 10, 15 ... 40.",
+   "8 cm tower: count in 8s: 8, 16, 24, 32, 40.",
+   "Both towers reach 40.",
+   "So the towers could be 40 cm tall."
+  ],
+  "why": "40 = 5 × 8 = 8 × 5. 80 cm and 120 cm work too.",
+  "say": [
+   "The same height is",
+   "a common multiple of 5 and 8.",
+   "The towers could be 40 cm."
+  ],
+  "answer": "The towers could be 40 cm tall."
+ },
+ "wedo-0": {
+  "goal": "We find: where 12, 35, 28, 70, 56, 20 go in the Venn diagram.",
+  "steps": [
+   "Ask 2 questions: in the 4s? In the 7s?",
+   "28 = 4 × 7 and 56 = 4 × 14 = 7 × 8. Middle.",
+   "12 and 20 are in the 4s, not the 7s. 4 only.",
+   "35 and 70 are in the 7s, not the 4s. 7 only.",
+   "So the common multiples are 28 and 56."
+  ],
+  "why": "28 and 56 are in both the 4 and 7 times tables.",
+  "say": [
+   "The middle holds multiples of both.",
+   "Both: 28 and 56.",
+   "4 only: 12, 20.",
+   "7 only: 35, 70."
+  ],
+  "answer": "4 only: 12, 20; both: 28, 56; 7 only: 35, 70."
+ },
+ "wedo-1": {
+  "goal": "We find: a common multiple of 5 and 7 by continuing the lists.",
+  "steps": [
+   "Continue the 5s: 20, 25, 30, 35.",
+   "Continue the 7s: 28, 35.",
+   "Ring the number in both lists.",
+   "So the common multiple is 35."
+  ],
+  "why": "35 = 5 × 7 = 7 × 5. The next one is 70.",
+  "say": [
+   "A common multiple is",
+   "in both times tables.",
+   "5 × 7 = 35."
+  ],
+  "answer": "The common multiple of 5 and 7 is 35."
+ },
+ "wedo-2": {
+  "goal": "We decide: who is right, Jack or Reem?",
+  "steps": [
+   "Count in 6s: 6, 12, 18, 24, 30, 36.",
+   "Count in 4s: 4, 8, 12 ... 24 ... 36.",
+   "12 and 36 are in both lists too.",
+   "Adding on 24 skips 12 and 36.",
+   "So circle Reem."
+  ],
+  "why": "12 and 36 are common multiples of 4 and 6 that Jack misses.",
+  "say": [
+   "Adding on the product",
+   "can miss common multiples.",
+   "Reem is right."
+  ],
+  "answer": "Reem is right. 12 and 36 are common multiples too."
+ },
+ "wedo-3": {
+  "goal": "We find: the first common multiple of 6 and 8.",
+  "steps": [
+   "Count in 8s: 8, 16, 24.",
+   "Check each in the 6s: 6, 12, 18, 24.",
+   "Ring the first number in both lists.",
+   "So the first common multiple of 6 and 8 is 24."
+  ],
+  "why": "24 = 8 × 3 = 6 × 4. 48 is a common multiple, but 24 comes first.",
+  "say": [
+   "The first common multiple",
+   "is the least in both lists.",
+   "The first is 24, not 48."
+  ],
+  "answer": "The first common multiple of 6 and 8 is 24."
+ },
+ "youdo-0": {
+  "goal": "We find: the common multiples of 2 and 3 from the two rows.",
+  "steps": [
+   "The 2 row: 2, 4, 6, 8, 10, 12, 14, 16.",
+   "The 3 row: 3, 6, 9, 12, 15, 18, 21, 24.",
+   "Ring each number that is in both rows.",
+   "So the common multiples are 6 and 12."
+  ],
+  "why": "6 and 12 are in the 2s and the 3s.",
+  "say": [
+   "A common multiple is",
+   "in both times tables.",
+   "6 and 12."
+  ],
+  "answer": "The common multiples of 2 and 3 are 6 and 12."
+ },
+ "youdo-1": {
+  "goal": "We decide: is 36 a common multiple of 4 and 9?",
+  "steps": [
+   "A common multiple is in both times tables.",
+   "4 × ☐ = 36: 4 × 9 = 36.",
+   "9 × ☐ = 36: 9 × 4 = 36.",
+   "So yes. 4 × 9 = 36 and 9 × 4 = 36."
+  ],
+  "why": "36 is in the 4s and in the 9s.",
+  "say": [
+   "A common multiple is in both.",
+   "4 × 9 = 36.",
+   "9 × 4 = 36."
+  ],
+  "answer": "Yes. 4 × 9 = 36 and 9 × 4 = 36."
+ },
+ "youdo-3": {
+  "goal": "We find: the first five common multiples of 3 and 12.",
+  "steps": [
+   "Write the multiples of 12 in a row: 12, 24, 36, 48, 60.",
+   "Under them, the multiples of 3: 3, 6, 9, 12, 15 ... 60.",
+   "Ring each number in both rows.",
+   "So the first 5 common multiples of 3 and 12 are 12, 24, 36, 48 and 60."
+  ],
+  "why": "Each one is in the 12s and in the 3s.",
+  "say": [
+   "Count in 12s.",
+   "Check each in the 3s.",
+   "12, 24, 36, 48 and 60."
+  ],
+  "answer": "The first 5 common multiples of 3 and 12 are 12, 24, 36, 48 and 60."
+ },
+ "youdo-6": {
+  "goal": "We find: how tall the towers of 3 cm and 8 cm blocks could be.",
+  "steps": [
+   "The same height is a common multiple of 3 and 8.",
+   "Count in 8s: 8, 16, 24 ... Check each in the 3s.",
+   "Common multiples: 24, 48, 72, 96.",
+   "Keep the ones over 50 and under 100.",
+   "So the towers are 72 cm or 96 cm tall."
+  ],
+  "why": "72 and 96 are common multiples of 3 and 8 between 50 and 100.",
+  "say": [
+   "A common multiple is in both.",
+   "24, 48, 72, 96.",
+   "The towers are 72 or 96 cm."
+  ],
+  "answer": "The towers are 72 cm or 96 cm tall."
+ },
+ "exit-0": {
+  "goal": "We find: the first 3 common multiples of 4 and 8.",
+  "steps": [
+   "Write the multiples of 8 in a row: 8, 16, 24.",
+   "Under them, the multiples of 4: 4, 8, 12, 16, 20, 24.",
+   "Ring each number in both rows.",
+   "So the first 3 common multiples of 4 and 8 are 8, 16 and 24."
+  ],
+  "why": "Each one is in the 8s and in the 4s.",
+  "say": [
+   "Count in 8s.",
+   "Check each in the 4s.",
+   "8, 16 and 24."
+  ],
+  "answer": "The first 3 common multiples of 4 and 8 are 8, 16 and 24.",
+  "note": "Exit key is empty in the lesson data; the answer follows the guide."
+ },
+ "exit-1": {
+  "goal": "We find: in how many days Nia and Kim next play on the same day.",
+  "steps": [
+   "Same day means the first common multiple of 4 and 6.",
+   "Count in 6s: 6, 12.",
+   "Check each in the 4s: 4, 8, 12.",
+   "12 is the first number in both lists.",
+   "So they next play on the same day in 12 days."
+  ],
+  "why": "12 = 4 × 3 = 6 × 2.",
+  "say": [
+   "I find the first common multiple.",
+   "Of 4 and 6.",
+   "They play again in 12 days."
+  ],
+  "answer": "They next play on the same day in 12 days.",
+  "note": "Exit key is empty in the lesson data; the answer follows the guide."
+ },
+ "youdo-2": {
+  "goal": "We decide: which is the first common multiple of 3 and 4?",
+  "steps": [
+   "Continue the 4s: 4, 8, 12.",
+   "Continue the 3s: 3, 6, 9, 12.",
+   "Find the first number in both lists.",
+   "So circle b) 12."
+  ],
+  "why": "12 = 3 × 4 = 4 × 3. 24 is a common multiple too, but 12 comes first.",
+  "say": [
+   "The first common multiple",
+   "is the least in both lists.",
+   "3 × 4 = 12."
+  ],
+  "answer": "b) 12 is the first common multiple of 3 and 4."
+ },
+ "youdo-4": {
+  "goal": "We find: where the numbers go in the Venn diagram for multiples of 5 and 4.",
+  "steps": [
+   "Ask 2 questions: in the 5s? In the 4s?",
+   "20, 40 and 60 are in the 5s and the 4s. Middle.",
+   "25, 30 and 75 are in the 5s, not the 4s. 5 only.",
+   "16 and 24 are in the 4s, not the 5s. 4 only.",
+   "So both: 20, 40, 60. 5 only: 25, 30, 75. 4 only: 16, 24."
+  ],
+  "why": "30 is not in the 4s: 4 × 7 = 28 and 4 × 8 = 32.",
+  "say": [
+   "The middle holds multiples of both.",
+   "Both: 20, 40 and 60.",
+   "5 only: 25, 30, 75.",
+   "4 only: 16 and 24."
+  ],
+  "answer": "Both: 20, 40 and 60. 5 only: 25, 30 and 75. 4 only: 16 and 24."
+ },
+ "youdo-5": {
+  "goal": "We decide: which numbers are common multiples of 6 and 9?",
+  "steps": [
+   "A common multiple is in the 6s and the 9s.",
+   "All five numbers are in the 9s.",
+   "18 = 6 × 3, 36 = 6 × 6, 54 = 6 × 9. Yes.",
+   "27 and 45 are odd. They are not in the 6s. No.",
+   "So circle 18, 36 and 54."
+  ],
+  "why": "18, 36 and 54 are in both tables. 27 and 45 are in the 9s only.",
+  "say": [
+   "A common multiple is in both.",
+   "18, 36 and 54.",
+   "27 and 45 are 9s only."
+  ],
+  "answer": "18, 36 and 54 are common multiples of 6 and 9.",
+  "note": "The card's choice list runs together in the lesson text (1827364554). The numbers 18, 27, 36, 45, 54 are read from the guide and key."
+ },
+ "youdo-7": {
+  "goal": "We find: the smallest number of hot dogs and buns to have the same number.",
+  "steps": [
+   "The same number is the first common multiple of 10 and 8.",
+   "Count in 10s: 10, 20, 30, 40.",
+   "Check each in the 8s: 8, 16, 24, 32, 40.",
+   "Packs: 40 ÷ 10 = 4. 40 ÷ 8 = 5.",
+   "So the same number is 40: 4 packs of hot dogs and 5 packs of buns."
+  ],
+  "why": "40 is the first common multiple of 10 and 8.",
+  "say": [
+   "I find the first common multiple.",
+   "It is 40.",
+   "4 hot dog packs, 5 bun packs."
+  ],
+  "answer": "The same number is 40: 4 packs of hot dogs and 5 packs of buns."
+ }
+}
