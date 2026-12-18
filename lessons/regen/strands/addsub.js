@@ -2260,7 +2260,7 @@
       var x = x0 + (i % 5) * s * 1.12 + s / 2, y = 4 + Math.floor(i / 5) * s * 1.1 + s / 2, m = marks[i] || '';
       body += (m === 'k' ? '<g data-key="1">' : '') + Regen.drawObj(kind, x, y, s) + (m === 'k' ? '</g>' : '') + (m === 'x' ? cross(x, y, s) : '');
     }
-    return { svg: body + '</g>', w: x0 + 5 * s * 1.12 + 6, h: Math.ceil(n / 5) * s * 1.1 + 8 };
+    return { svg: body + '</g>', w: x0 + 5 * s * 1.12 + 6, h: Math.max(Math.ceil(n / 5) * s * 1.1 + 8, label ? s * 2 + 4 : 0) };
   }
   function pkCards(nums, y, s) {
     var body = '<g data-part="cards">';
@@ -2328,7 +2328,7 @@
         xtaken: ['First ' + w + '. Now there are ' + rest + '. Draw an X on the ones taken away.', k, 'Count back from ' + w + ' to ' + rest + '.', 'Count the X.']
       }[f];
       var ansN = Q[1], cards = !!v.cards, meta = { w: w, k: k, max: w };
-      var why = {}; why[w] = 'counted them all'; why[k] = f === 'xleft' ? 'counted the ones with an X' : 'counted the ones added or taken'; why[rest] = f === 'xleft' ? '' : 'counted the first ones only';
+      var why = {}; why[w] = 'counted them all'; why[k] = f === 'xleft' ? 'counted the ones with an X' : 'counted the ones added or taken'; why[rest] = 'counted the first ones only';
       var core = {
         prompt: Q[0] + (cards ? '' : ' How many?'), frame: cards ? '' : '[]', picture: pkScene(v, P, false),
         steps: [{ text: Q[2], change: f === 'xleft' || f === 'xtaken' ? k + ' X' : f === 'tomake' || f === 'objmore' || f === 'more' || f === 'start' || f === 'color' ? k + ' more' : 'count', say: 'Touch each one as you count.' },
@@ -2338,7 +2338,7 @@
       };
       if (cards) {
         core.ans = [String(ansN)];
-        core.choices = { style: 'circle', items: v.cards.map(String), right: v.cards.indexOf(ansN), why: v.cards.map(function (x) { return x === ansN ? '' : String(x) + ' = ' + (why[x] || 'counted wrong') + '.'; }) };
+        core.choices = { style: 'circle', items: v.cards.map(String), right: v.cards.indexOf(ansN), why: v.cards.map(function (x) { return x === ansN ? '' : (why[x] || 'counted wrong') + '.'; }) };
         core.picture = pkScene(Object.assign({}, v, { cards: null }), P, false);
       } else core.ans = [String(ansN)];
       if (['more', 'start', 'xleft', 'tomake', 'objmore', 'color', 'xtaken'].indexOf(f) >= 0) meta.keyPicture = pkScene(Object.assign({}, v, { cards: null }), P, true);
@@ -2371,9 +2371,9 @@
   function colsPic(list, P) {
     var maxD = 0;
     list.forEach(function (c) { maxD = Math.max(maxD, nd(c.a), nd(c.b), nd(calc(c.a, c.op, c.b))); });
-    var cw = maxD > 3 ? 44 : 52, colW = 40 + maxD * cw, gap = 50, hy = P.pv ? 30 : 0, r1 = hy + 4, r2 = r1 + 56, ly = r2 + 64, body = '';
+    var cw = maxD > 3 ? 42 : 46, colW = 34 + maxD * cw, gap = 34, hy = P.pv ? 30 : 0, r1 = hy + 4, r2 = r1 + 56, ly = r2 + 64, body = '';
     list.forEach(function (c, i) {
-      var x0 = 6 + i * (colW + gap) + 36, g = '<g data-part="col' + i + '">';
+      var x0 = 6 + i * (colW + gap) + 30, g = '<g data-part="col' + i + '">';
       if (P.pv) for (var k = maxD - 1; k >= 0; k--) {
         var hx = x0 + (maxD - 1 - k) * cw;
         g += '<rect x="' + hx + '" y="0" width="' + cw + '" height="28" fill="' + K.PV_COLOR[k] + '" stroke="#555" stroke-width="1.5"/>' +
@@ -2383,8 +2383,8 @@
         var str = String(row[0]);
         for (var j = 0; j < str.length; j++) g += '<text data-row="' + row[2] + '" x="' + (x0 + (maxD - str.length + j) * cw + cw / 2) + '" y="' + (row[1] + 42) + '" text-anchor="middle" font-size="40" font-weight="700" ' + F + '>' + str[j] + '</text>';
       });
-      g += '<text data-row="op" x="' + (x0 - 18) + '" y="' + (r2 + 42) + '" text-anchor="middle" font-size="40" font-weight="700" ' + F + '>' + sym(c.op) + '</text>';
-      g += '<line x1="' + (x0 - 34) + '" y1="' + ly + '" x2="' + (x0 + maxD * cw) + '" y2="' + ly + '" stroke="#222" stroke-width="3"/>';
+      g += '<text data-row="op" x="' + (x0 - 15) + '" y="' + (r2 + 42) + '" text-anchor="middle" font-size="40" font-weight="700" ' + F + '>' + sym(c.op) + '</text>';
+      g += '<line x1="' + (x0 - 28) + '" y1="' + ly + '" x2="' + (x0 + maxD * cw) + '" y2="' + ly + '" stroke="#222" stroke-width="3"/>';
       g += '<foreignObject data-slot="' + i + '" x="' + (x0 - 4) + '" y="' + (ly + 8) + '" width="' + (maxD * cw + 8) + '" height="58"></foreignObject>';
       body += g + '</g>';
     });
@@ -2410,12 +2410,12 @@
       var prompt = word + (P.under === 0 ? '' : L.length > 1 ? ' Write each answer under the line.' : ' Write the answer under the line.');
       var steps = [{ text: 'Look at the sign in each column.', change: ops.join(' '), say: 'Plus means add. Minus means take away.' }];
       L.forEach(function (c, i) {
-        var e = exchanges(c.a, c.b, c.op);
+        var e = Math.max(c.a, c.b) > 20 ? exchanges(c.a, c.b, c.op) : 0;
         steps.push({ text: (c.a < 10 && c.b < 10 ? '' : 'Start with the ones. ') + fmt(c.a) + ' ' + sym(c.op) + ' ' + fmt(c.b) + ' = ' + fmt(res[i]) + '.', change: fmt(res[i]),
           say: e ? 'Remember the exchange.' : c.a < 10 && c.b < 10 ? 'Count ' + (c.op === '+' ? 'on' : 'back') + '.' : 'No exchange this time.' });
       });
       steps.push({ text: 'Write each answer under the line.', change: res.map(fmt).join(', '), say: 'Check each answer.' });
-      var last = L[L.length - 1], lr = res[res.length - 1], e = exchanges(last.a, last.b, last.op), wrong = e ? noExchange(last.a, last.b, last.op) : calc(last.a, last.op === '+' ? MINUS : '+', last.b);
+      var last = L[L.length - 1], lr = res[res.length - 1], e = Math.max(last.a, last.b) > 20 ? exchanges(last.a, last.b, last.op) : 0, wrong = e ? noExchange(last.a, last.b, last.op) : calc(last.a, last.op === '+' ? MINUS : '+', last.b);
       if (wrong === lr || wrong < 0) wrong = lr + 1;
       return {
         prompt: prompt, frame: '', picture: colsPic(L, P), ans: res.map(fmt), join: ', ', leak: 'joined', steps: steps,
