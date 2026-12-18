@@ -1,0 +1,33 @@
+{
+ "pre-2": {
+  "goal": "We find: 2 tens and 6 ones = ?",
+  "steps": [
+   "Count the tens in 10s: 10, 20.",
+   "Count on 6 ones from 20.",
+   "So 2 tens is 20. 6 more ones: 26."
+  ],
+  "why": "2 tens is 20. 6 more ones make 26.",
+  "say": [
+   "Count the tens in 10s.",
+   "Then count on the ones.",
+   "2 tens and 6 ones is 26."
+  ],
+  "answer": "2 tens and 6 ones is 26."
+ },
+ "warm-1": {
+  "goal": "We find: how much is shaded.",
+  "steps": [
+   "Count the equal parts: 4.",
+   "Put a check on each shaded part. Count the checks: 1.",
+   "1 of 4 equal parts is 1 fourth.",
+   "So 1 fourth (quarter) is shaded."
+  ],
+  "why": "1 of the 4 equal parts is shaded, so it is 1 fourth.",
+  "say": [
+   "There are 4 equal parts.",
+   "1 part is shaded.",
+   "1 fourth is shaded."
+  ],
+  "answer": "1 fourth (quarter) is shaded."
+ }
+}

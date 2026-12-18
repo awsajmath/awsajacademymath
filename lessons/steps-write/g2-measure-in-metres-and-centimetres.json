@@ -1,0 +1,30 @@
+{
+ "pre-2": {
+  "goal": "We find: 1 m = ? cm.",
+  "steps": [
+   "Look at a meter stick.",
+   "Count the cm marks in 10s to the end.",
+   "So 1 m = 100 cm."
+  ],
+  "why": "Centi means one hundredth: 100 cm make 1 m.",
+  "say": [
+   "How many cm in 1 m?",
+   "1 m = 100 cm."
+  ],
+  "answer": "1 m = 100 cm."
+ },
+ "pre-1": {
+  "goal": "We decide: which is longer: 1 m or 1 cm?",
+  "steps": [
+   "1 m = 100 cm.",
+   "100 has more digits than 1, so 100 is greater.",
+   "So circle 1 m. It is longer."
+  ],
+  "why": "Use the same unit first. Then compare the numbers.",
+  "say": [
+   "100 cm fit in 1 meter.",
+   "1 m is longer than 1 cm."
+  ],
+  "answer": "1 m is longer than 1 cm."
+ }
+}

@@ -1,0 +1,377 @@
+{
+ "warm-3": {
+  "goal": "We find: 10, 20, 30, ?",
+  "steps": [
+   "Each number is 1 more ten.",
+   "Start at 30. Jump +10.",
+   "30 + 10 = 40.",
+   "So 10, 20, 30, 40."
+  ],
+  "why": "40 is 1 more ten than 30: 4 tens.",
+  "say": [
+   "Each number is 1 more ten.",
+   "10, 20, 30, 40."
+  ],
+  "answer": "The next number is 40."
+ },
+ "pre-0": {
+  "goal": "We find: 43, 44, 45, ?",
+  "steps": [
+   "Each number is 1 more.",
+   "Start at 45. Jump +1.",
+   "45 + 1 = 46.",
+   "So 43, 44, 45, 46."
+  ],
+  "why": "46 is 1 more than 45.",
+  "say": [
+   "After is 1 more.",
+   "43, 44, 45, 46."
+  ],
+  "answer": "The next number is 46."
+ },
+ "pre-1": {
+  "goal": "We find: the number before 40.",
+  "steps": [
+   "Before means 1 less.",
+   "Start at 40. Jump −1.",
+   "40 − 1 = 39.",
+   "So 39, 40, 41."
+  ],
+  "why": "39 is 1 less than 40: 3 tens and 9 ones.",
+  "say": [
+   "Before is 1 less.",
+   "The number before 40 is 39."
+  ],
+  "answer": "The number before 40 is 39."
+ },
+ "ido-0": {
+  "goal": "We find: the missing numbers on the track, and the number after 49.",
+  "steps": [
+   "Read the track: 48, 49.",
+   "Each box is 1 more. Jump +1.",
+   "1 more than 49 makes 5 tens: 50.",
+   "Keep going: 51, 52, 53, 54.",
+   "So: 50, 51, 52, 53, 54. After 49 is 50."
+  ],
+  "why": "1 more than 49 makes a new ten: 5 tens is 50.",
+  "say": [
+   "After 49, 5 tens.",
+   "A new ten: 50.",
+   "The number after 49 is 50."
+  ],
+  "answer": "The missing numbers are 50, 51, 52, 53 and 54, and after 49 is 50."
+ },
+ "ido-1": {
+  "goal": "We find: the missing numbers on the track, and the number after 99.",
+  "steps": [
+   "Read the track: 94, 95.",
+   "Each box is 1 more. Jump +1.",
+   "Count on: 96, 97, 98, 99.",
+   "1 more than 99 makes 10 tens: 100.",
+   "So: 96, 97, 98, 99, 100. After 99 is 100."
+  ],
+  "why": "1 more than 99 makes 10 tens, and 10 tens is 100.",
+  "say": [
+   "1 more than 99 is 10 tens.",
+   "10 tens is 100.",
+   "The number after 99 is 100."
+  ],
+  "answer": "The missing numbers are 96, 97, 98, 99 and 100, and after 99 is 100."
+ },
+ "ido-2": {
+  "goal": "We find: the missing numbers on the track, and the number before 70.",
+  "steps": [
+   "Read the track: 70, 71.",
+   "Before is 1 less. Count back from 70: 69, 68.",
+   "After is 1 more. Count on from 71: 72, 73, 74.",
+   "Read it all: 68, 69, 70, 71, 72, 73, 74.",
+   "So the gaps are 68, 69, 72, 73, 74. 69 is before 70."
+  ],
+  "why": "69 is 1 less than 70, so it comes just before 70.",
+  "say": [
+   "Before is 1 less.",
+   "After is 1 more.",
+   "The number before 70 is 69."
+  ],
+  "answer": "The track is 68, 69, 70, 71, 72, 73, 74, and before 70 is 69."
+ },
+ "wedo-0": {
+  "goal": "We find: the missing numbers on the track.",
+  "steps": [
+   "Read the track: 58, 59, 60, 61.",
+   "After 59 comes a new ten: 60.",
+   "Each box is 1 more. Jump +1 from 61.",
+   "Count on: 62, 63, 64.",
+   "So the boxes are 62, 63, 64. After 59 is 60."
+  ],
+  "why": "Each box is 1 more: 61, then 62, 63, 64.",
+  "say": [
+   "1 more each time.",
+   "After 59 is 60.",
+   "61, 62, 63, 64."
+  ],
+  "answer": "The missing numbers are 62, 63 and 64, and after 59 is 60."
+ },
+ "wedo-1": {
+  "goal": "We decide: what should Tiny say after sixty-nine?",
+  "steps": [
+   "Count on: 68, 69.",
+   "1 more than 69 makes 7 tens.",
+   "7 tens is 70: seventy.",
+   "Seventeen is 17: 1 ten and 7 ones. It is too small.",
+   "So Tiny should say seventy, 70. Circle 70."
+  ],
+  "why": "70 is 1 more than 69. Seventeen is 17, not 70.",
+  "say": [
+   "After 69, a new ten.",
+   "Seventy, not seventeen.",
+   "After 69 comes 70."
+  ],
+  "answer": "Tiny should say seventy, 70."
+ },
+ "wedo-2": {
+  "goal": "We decide: which numbers does Aisha say?",
+  "steps": [
+   "Aisha starts at 71 and counts on. Aisha says bigger numbers only.",
+   "58 is before 71: no. 99 is after 71: circle.",
+   "17 is before 71: no. 80 is after 71: circle.",
+   "70 is before 71: no. 85 is after 71: circle.",
+   "76 is after 71: circle. 64 is before 71: no.",
+   "So Aisha says 99, 80, 85 and 76."
+  ],
+  "why": "99, 80, 85 and 76 are all after 71.",
+  "say": [
+   "After 71 means bigger than 71.",
+   "Aisha says 99, 80, 85, 76."
+  ],
+  "answer": "Aisha says 99, 80, 85 and 76."
+ },
+ "wedo-3": {
+  "goal": "We find: what number is missing?",
+  "steps": [
+   "Count on: 87, 88, 89.",
+   "1 more than 89 makes a new ten: 90.",
+   "Tiny says 91 after 89. Tiny jumps over 90.",
+   "So the missing number is 90."
+  ],
+  "why": "90 comes after 89 and before 91.",
+  "say": [
+   "89, then a new ten: 90.",
+   "87, 88, 89, 90, 91, 92."
+  ],
+  "answer": "The missing number is 90."
+ },
+ "wedo-4": {
+  "goal": "We find: the missing numbers when we count back from 75.",
+  "steps": [
+   "Read the track: 75, 74, 73.",
+   "Each box is 1 less. Jump −1.",
+   "Count back: 72, 71, 70.",
+   "So the boxes are 72, 71, 70."
+  ],
+  "why": "Each box is 1 less: 73, then 72, 71, 70.",
+  "say": [
+   "Backwards is 1 less each time.",
+   "75, 74, 73, 72, 71, 70."
+  ],
+  "answer": "The missing numbers are 72, 71 and 70."
+ },
+ "youdo-0": {
+  "goal": "We find: the 3 empty boxes when Amir counts forwards from 50.",
+  "steps": [
+   "Read the track: 50, 51, 52.",
+   "Each box is 1 more. Jump +1.",
+   "1 more than 52 is 53.",
+   "Keep going: 54, 55.",
+   "So the boxes are 53, 54, 55."
+  ],
+  "why": "Each box is 1 more: 52, then 53, 54, 55.",
+  "say": [
+   "After is 1 more.",
+   "50, 51, 52, 53, 54, 55."
+  ],
+  "answer": "The empty boxes are 53, 54 and 55."
+ },
+ "exit-0": {
+  "goal": "We find: the missing numbers on the track.",
+  "steps": [
+   "Read the track: 57, 58.",
+   "Each box is 1 more. Jump +1.",
+   "Count on: 59, then a new ten: 60.",
+   "Keep going: 61, 62, 63.",
+   "So the boxes are 59, 60, 61, 62, 63."
+  ],
+  "why": "Each box is 1 more. 1 more than 59 is 60.",
+  "say": [
+   "1 more each time.",
+   "A new ten starts.",
+   "57, 58, 59, 60, 61, 62, 63."
+  ],
+  "answer": "The missing numbers are 59, 60, 61, 62 and 63."
+ },
+ "youdo-1": {
+  "goal": "We find: the 3 empty boxes when Aisha counts backwards from 85.",
+  "steps": [
+   "Read the track: 85, 84, 83.",
+   "Each box is 1 less. Jump −1.",
+   "1 less than 83 is 82.",
+   "Keep going: 81, 80.",
+   "So the boxes are 82, 81, 80."
+  ],
+  "why": "Each box is 1 less: 83, then 82, 81, 80.",
+  "say": [
+   "Backwards is 1 less each time.",
+   "85, 84, 83, 82, 81, 80."
+  ],
+  "answer": "The empty boxes are 82, 81 and 80."
+ },
+ "youdo-2": {
+  "goal": "We find: the missing numbers on the track.",
+  "steps": [
+   "Read the track: 65, 66.",
+   "Each box is 1 more. Jump +1.",
+   "Count on: 67, 68.",
+   "Check: 1 more than 68 is 69.",
+   "So the boxes are 67 and 68."
+  ],
+  "why": "67 and 68 come between 66 and 69.",
+  "say": [
+   "After is 1 more.",
+   "65, 66, 67, 68, 69, 70."
+  ],
+  "answer": "The missing numbers are 67 and 68."
+ },
+ "youdo-3": {
+  "goal": "We find: the missing numbers on the track.",
+  "steps": [
+   "Start at 80. Each box is 1 more.",
+   "Count on: 81, 82, 83.",
+   "Read 84. 1 more than 84 is 85.",
+   "Check: 1 more than 85 is 86.",
+   "So the boxes are 81, 82, 83 and 85."
+  ],
+  "why": "Each box is 1 more: 80, 81, 82, 83, 84, 85, 86.",
+  "say": [
+   "After is 1 more.",
+   "Eighty-one is 8 tens and 1.",
+   "80, 81, 82, 83, 84, 85, 86."
+  ],
+  "answer": "The missing numbers are 81, 82, 83 and 85."
+ },
+ "youdo-4": {
+  "goal": "We find: the missing numbers when we count backwards.",
+  "steps": [
+   "Read the track: 95, 94, 93.",
+   "Each box is 1 less. Jump −1.",
+   "1 less than 93 is 92.",
+   "Keep going: 91, then 9 tens: 90.",
+   "So the boxes are 92, 91, 90."
+  ],
+  "why": "Each box is 1 less: 93, then 92, 91, 90.",
+  "say": [
+   "Backwards is 1 less each time.",
+   "95, 94, 93, 92, 91, 90."
+  ],
+  "answer": "The missing numbers are 92, 91 and 90."
+ },
+ "youdo-5": {
+  "goal": "We decide: which numbers does Tiny say?",
+  "steps": [
+   "Tiny starts at 57 and counts on. Tiny says bigger numbers only.",
+   "50 is before 57: no. 59 is after 57: circle.",
+   "16 is before 57: no. 84 is after 57: circle.",
+   "48 is before 57: no. 60 is after 57: circle.",
+   "56 is before 57: no. 100 is after 57: circle.",
+   "So Tiny says 59, 84, 60 and 100."
+  ],
+  "why": "59, 84, 60 and 100 are all after 57.",
+  "say": [
+   "After 57 means bigger than 57.",
+   "Tiny says 59, 84, 60, 100."
+  ],
+  "answer": "Tiny says 59, 84, 60 and 100."
+ },
+ "youdo-6": {
+  "goal": "We find: the missing numbers in the hundred square.",
+  "steps": [
+   "Along a row, each box is 1 more.",
+   "First row: 66, 67, 68, 69, 70. Gaps: 67, 70.",
+   "Next row: 76, 77, 78, 79, 80. Gaps: 76, 79.",
+   "Last row: 86, 87, 88, 89, 90. Gap: 88.",
+   "So the gaps are 67, 70, 76, 79 and 88."
+  ],
+  "why": "Along each row, each box is 1 more than the box on its left.",
+  "say": [
+   "Along a row,",
+   "each box is 1 more.",
+   "Then the next row."
+  ],
+  "answer": "The missing numbers are 67, 70, 76, 79 and 88."
+ },
+ "youdo-7": {
+  "goal": "We find: the numbers in order, starting at 78.",
+  "steps": [
+   "Start at 78.",
+   "1 more than 78 is 79. Find 79.",
+   "1 more each time: 80, 81, 82, 83.",
+   "Cross off each card you use.",
+   "So the order is 78, 79, 80, 81, 82, 83."
+  ],
+  "why": "Each number is 1 more than the one before it.",
+  "say": [
+   "After is 1 more.",
+   "I start at 78.",
+   "78, 79, 80, 81, 82, 83."
+  ],
+  "answer": "The order is 78, 79, 80, 81, 82, 83."
+ },
+ "exit-1": {
+  "goal": "We decide: is Noor right? What comes after 79?",
+  "steps": [
+   "Find 79 on the track.",
+   "After means 1 more. Jump +1.",
+   "1 more than 79 makes 8 tens: 80.",
+   "90 is 10 more, not 1 more. Noor is wrong.",
+   "So it is False. After 79 comes 80."
+  ],
+  "why": "1 more than 79 is 80, not 90.",
+  "say": [
+   "1 more than 79",
+   "makes a new ten.",
+   "After 79 comes 80."
+  ],
+  "answer": "False: after 79 comes 80."
+ },
+ "warm-1": {
+  "goal": "We find: which shape is the square.",
+  "steps": [
+   "Look at each shape.",
+   "Run your finger along each side. Count the sides.",
+   "The shape in the middle has 4 straight sides.",
+   "Check: the 4 sides are all the same length.",
+   "So the square is in the middle. Circle it."
+  ],
+  "why": "It has 4 straight sides, all the same length, so it is a square.",
+  "say": [
+   "A square has 4 sides.",
+   "The sides are all the same.",
+   "The square is in the middle."
+  ],
+  "answer": "The square is in the middle."
+ },
+ "warm-0": {
+  "goal": "We find: how many counters?",
+  "steps": [
+   "The top row is full: 5.",
+   "Count on along the bottom row: 6, 7.",
+   "So there are 7 counters."
+  ],
+  "why": "5 on top and 2 more on the bottom make 7.",
+  "say": [
+   "The top row is 5.",
+   "Count on along the bottom.",
+   "There are 7 counters."
+  ],
+  "answer": "There are 7 counters."
+ }
+}

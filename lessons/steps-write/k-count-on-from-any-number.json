@@ -1,0 +1,353 @@
+{
+ "ido-0": {
+  "goal": "We find: the numbers after 5.",
+  "steps": [
+   "5 red counters are counted. Say 5.",
+   "Touch the first yellow counter. Say 6.",
+   "Touch the next yellow counter. Say 7.",
+   "So we write 6 and 7."
+  ],
+  "why": "Each new counter is 1 more: 5, 6, 7.",
+  "say": [
+   "5 are counted.",
+   "I count on.",
+   "5, then 6, 7."
+  ],
+  "answer": "We write 6 and 7."
+ },
+ "ido-1": {
+  "goal": "We find: the numbers from 5 to 10.",
+  "steps": [
+   "Put your finger on 5.",
+   "Jump 1 box. Say 6.",
+   "Keep jumping: 7, 8, 9, 10.",
+   "Stop at 10.",
+   "So we write 6, 7, 8, 9, 10."
+  ],
+  "why": "Each jump is 1 more, from 5 up to 10.",
+  "say": [
+   "I start at 5.",
+   "I count on.",
+   "5, 6, 7, 8, 9, 10."
+  ],
+  "answer": "We write 6, 7, 8, 9, 10."
+ },
+ "ido-2": {
+  "goal": "We find: where we end. Start at 3. Count on 4.",
+  "steps": [
+   "Put your finger on 3.",
+   "Jump 4 times. Count the jumps.",
+   "4, 5, 6, 7.",
+   "So I end at 7."
+  ],
+  "why": "The first jump lands on 4. 4 jumps from 3 land on 7.",
+  "say": [
+   "Count on 4.",
+   "Each jump is 1 more.",
+   "3, then 4, 5, 6, 7.",
+   "I end at 7."
+  ],
+  "answer": "I end at 7."
+ },
+ "wedo-0": {
+  "goal": "We find: the numbers after 4, 5.",
+  "steps": [
+   "4 red counters. Say 4.",
+   "The first yellow counter is 5.",
+   "Touch the next yellow counters: 6, 7.",
+   "So we write 6 and 7."
+  ],
+  "why": "Each new counter is 1 more: 5, 6, 7.",
+  "say": [
+   "I start at 4.",
+   "5 is the number after.",
+   "4, 5, then 6, 7."
+  ],
+  "answer": "We write 6 and 7."
+ },
+ "wedo-1": {
+  "goal": "We find: the missing numbers on the track.",
+  "steps": [
+   "Read 3, 4, 5.",
+   "Count on 1 each box.",
+   "After 5 comes 6. Then 7, 8.",
+   "So the missing numbers are 6, 7, 8."
+  ],
+  "why": "Each box is 1 more: 5, 6, 7, 8.",
+  "say": [
+   "I count on from 5.",
+   "3, 4, 5, 6, 7, 8."
+  ],
+  "answer": "The missing numbers are 6, 7, 8."
+ },
+ "wedo-2": {
+  "goal": "We find: the missing numbers on the track.",
+  "steps": [
+   "Read 2, 3.",
+   "Say and write 4, 5, 6.",
+   "Read 7.",
+   "Say and write 8, 9.",
+   "So the missing numbers are 4, 5, 6, 8, 9."
+  ],
+  "why": "We say every number: 2, 3, 4, 5, 6, 7, 8, 9.",
+  "say": [
+   "I say every number.",
+   "2, 3, 4, 5, 6.",
+   "7, 8, 9."
+  ],
+  "answer": "The missing numbers are 4, 5, 6, 8, 9."
+ },
+ "wedo-3": {
+  "goal": "We find: where we end. Start at 6. Count on 3.",
+  "steps": [
+   "Put your finger on 6.",
+   "Jump 3 times. Count the jumps.",
+   "7, 8, 9.",
+   "So I end at 9."
+  ],
+  "why": "The first jump lands on 7. 3 jumps from 6 land on 9.",
+  "say": [
+   "I start at 6.",
+   "I count on 3.",
+   "7, 8, 9.",
+   "I end at 9."
+  ],
+  "answer": "I end at 9."
+ },
+ "wedo-4": {
+  "goal": "We decide: is Khalid right? True or False.",
+  "steps": [
+   "Count on from 3: 3, 4, 5.",
+   "After 4 comes 5.",
+   "Khalid says 6 after 4. Khalid skips 5.",
+   "So it is False. Circle False."
+  ],
+  "why": "5 comes after 4, and Khalid did not say 5.",
+  "say": [
+   "After 4 comes 5.",
+   "Khalid skips 5.",
+   "It is False."
+  ],
+  "answer": "False. Khalid skips 5."
+ },
+ "youdo-0": {
+  "goal": "We find: the missing numbers on the track.",
+  "steps": [
+   "Start at 6.",
+   "Jump 1 box each time. Say each number.",
+   "7, 8, 9, 10.",
+   "So the missing numbers are 7, 8, 9, 10."
+  ],
+  "why": "Each number is 1 more than the one before: 6, 7, 8, 9, 10.",
+  "say": [
+   "I start at 6.",
+   "I count on.",
+   "6, 7, 8, 9, 10."
+  ],
+  "answer": "The missing numbers are 7, 8, 9, 10."
+ },
+ "exit-0": {
+  "goal": "We find: the missing numbers on the track.",
+  "steps": [
+   "Start at 2.",
+   "Jump 1 box each time. Say each number.",
+   "3, 4, 5, 6.",
+   "So the missing numbers are 3, 4, 5, 6."
+  ],
+  "why": "Each number is 1 more than the one before: 2, 3, 4, 5, 6.",
+  "say": [
+   "I start at 2.",
+   "I count on.",
+   "2, 3, 4, 5, 6."
+  ],
+  "answer": "The missing numbers are 3, 4, 5, 6."
+ },
+ "youdo-1": {
+  "goal": "We find: the missing numbers on the track.",
+  "steps": [
+   "Start at 7.",
+   "Jump 1 box each time. Say each number.",
+   "8, 9, 10.",
+   "So the missing numbers are 8, 9, 10."
+  ],
+  "why": "Each number is 1 more than the one before: 7, 8, 9, 10.",
+  "say": [
+   "I start at 7.",
+   "I count on.",
+   "7, 8, 9, 10."
+  ],
+  "answer": "The missing numbers are 8, 9, 10."
+ },
+ "youdo-2": {
+  "goal": "We find: the missing numbers on the track.",
+  "steps": [
+   "Start at 3.",
+   "Jump 1 box each time. Say each number.",
+   "4, 5, 6, 7.",
+   "So the missing numbers are 4, 5, 6, 7."
+  ],
+  "why": "Each number is 1 more than the one before: 3, 4, 5, 6, 7.",
+  "say": [
+   "I start at 3.",
+   "I count on.",
+   "3, 4, 5, 6, 7."
+  ],
+  "answer": "The missing numbers are 4, 5, 6, 7."
+ },
+ "youdo-3": {
+  "goal": "We find: the number after 4.",
+  "steps": [
+   "Say 4. Do not count from 1.",
+   "Add 1 counter. Say the next number: 5.",
+   "So the number after 4 is 5."
+  ],
+  "why": "4 and 1 more is 5.",
+  "say": [
+   "1 more is the number after.",
+   "4 and 1 more is 5."
+  ],
+  "answer": "The number after 4 is 5."
+ },
+ "youdo-4": {
+  "goal": "We find: the missing numbers on the track.",
+  "steps": [
+   "Start at 4.",
+   "Jump 1 box each time. Say each number.",
+   "5, 6, 7, 8, 9, 10.",
+   "So the missing numbers are 5, 6, 7, 8, 9, 10."
+  ],
+  "why": "Each number is 1 more than the one before: 4, 5, 6, 7, 8, 9, 10.",
+  "say": [
+   "I start at 4.",
+   "I count on.",
+   "4, 5, 6, 7, 8, 9, 10."
+  ],
+  "answer": "The missing numbers are 5, 6, 7, 8, 9, 10."
+ },
+ "youdo-5": {
+  "goal": "We find: where we end. Start at 2. Count on 5.",
+  "steps": [
+   "Put your finger on 2.",
+   "Jump 5 times. Count the jumps.",
+   "3, 4, 5, 6, 7.",
+   "So I end at 7."
+  ],
+  "why": "The first jump lands on 3. 5 jumps from 2 land on 7.",
+  "say": [
+   "Count on 5.",
+   "Each jump is 1 more.",
+   "2, then 3, 4, 5, 6, 7.",
+   "I end at 7."
+  ],
+  "answer": "I end at 7."
+ },
+ "youdo-6": {
+  "goal": "We find: what comes after 8?",
+  "steps": [
+   "Read 5, 6, 7, 8.",
+   "Say the next number: 9.",
+   "7 comes before 8. 10 comes after 9.",
+   "So 9 comes after 8. Circle 9."
+  ],
+  "why": "9 is the next number after 8.",
+  "say": [
+   "Numbers go in order.",
+   "After 8 comes 9."
+  ],
+  "answer": "9 comes after 8."
+ },
+ "youdo-7": {
+  "goal": "We find: the numbers after three.",
+  "steps": [
+   "three is the same as 3.",
+   "Start at 3. Count on.",
+   "4, 5, 6.",
+   "So we write 4, 5, 6."
+  ],
+  "why": "three means 3, and 4, 5, 6 come next.",
+  "say": [
+   "three is the same as 3.",
+   "3, 4, 5, 6."
+  ],
+  "answer": "We write 4, 5, 6."
+ },
+ "youdo-8": {
+  "goal": "We find: where we end. Start at 7. Count on 3.",
+  "steps": [
+   "Say 7.",
+   "Put up 3 fingers, 1 at a time.",
+   "Say a number for each finger: 8, 9, 10.",
+   "So I end at 10."
+  ],
+  "why": "The first jump lands on 8. 3 jumps from 7 land on 10.",
+  "say": [
+   "Count on 3 from 7.",
+   "7, then 8, 9, 10.",
+   "I end at 10."
+  ],
+  "answer": "I end at 10."
+ },
+ "exit-1": {
+  "goal": "We find: where we end. Start at 4. Count on 3.",
+  "steps": [
+   "Put your finger on 4.",
+   "Jump 3 times. Count the jumps.",
+   "5, 6, 7.",
+   "So I end at 7."
+  ],
+  "why": "The first jump lands on 5. 3 jumps from 4 land on 7.",
+  "say": [
+   "Count on 3 from 4.",
+   "4, then 5, 6, 7.",
+   "I end at 7."
+  ],
+  "answer": "I end at 7."
+ },
+ "warm-1": {
+  "goal": "We find: which shape is the circle.",
+  "steps": [
+   "Look at each shape.",
+   "Run your finger around the edge of each shape.",
+   "Look for corners and straight sides.",
+   "The shape on the right is round. It has no corners.",
+   "So the circle is on the right. Circle it."
+  ],
+  "why": "It is round, with no straight sides and no corners, so it is a circle.",
+  "say": [
+   "A circle is round.",
+   "It has no corners.",
+   "The circle is on the right."
+  ],
+  "answer": "The circle is on the right."
+ },
+ "warm-0": {
+  "goal": "We find: how many counters?",
+  "steps": [
+   "Touch each counter once.",
+   "Say 1 number for each: 1, 2, 3, 4, 5.",
+   "So there are 5 counters."
+  ],
+  "why": "One touch, one number. The last number we said was 5.",
+  "say": [
+   "Touch each counter once.",
+   "Say 1 number for each.",
+   "There are 5 counters."
+  ],
+  "answer": "There are 5 counters."
+ },
+ "pre-0": {
+  "goal": "We find: how many counters?",
+  "steps": [
+   "Touch each counter once.",
+   "Say 1 number for each: 1, 2, 3.",
+   "So there are 3 counters."
+  ],
+  "why": "One touch, one number. The last number we said was 3.",
+  "say": [
+   "Touch each counter once.",
+   "Say 1 number for each.",
+   "There are 3 counters."
+  ],
+  "answer": "There are 3 counters."
+ }
+}

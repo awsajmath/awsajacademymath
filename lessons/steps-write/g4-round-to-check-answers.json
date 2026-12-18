@@ -1,0 +1,338 @@
+{
+ "pre-0": {
+  "goal": "We find: 3,845 rounded to the nearest 1,000.",
+  "steps": [
+   "3,845 is between 3,000 and 4,000.",
+   "Mark halfway: 3,500.",
+   "3,845 is after halfway.",
+   "3,845 is nearer 4,000 than 3,000.",
+   "So 3,845 rounds to 4,000."
+  ],
+  "why": "3,845 is after halfway, 3,500, so it is nearer 4,000.",
+  "say": [
+   "3,845 is between 3,000 and 4,000.",
+   "It is after halfway.",
+   "3,845 rounds to 4,000."
+  ],
+  "answer": "3,845 rounds to 4,000."
+ },
+ "pre-1": {
+  "goal": "We find: 3,845 rounded to the nearest 100.",
+  "steps": [
+   "3,845 is between 3,800 and 3,900.",
+   "Mark halfway: 3,850.",
+   "3,845 is before halfway.",
+   "3,845 is nearer 3,800 than 3,900.",
+   "So 3,845 rounds to 3,800."
+  ],
+  "why": "3,845 is before halfway, 3,850, so it is nearer 3,800.",
+  "say": [
+   "3,845 is between 3,800 and 3,900.",
+   "It is before halfway.",
+   "3,845 rounds to 3,800."
+  ],
+  "answer": "3,845 rounds to 3,800."
+ },
+ "ido-0": {
+  "goal": "We find: an estimate of 4,616 + 7,475.",
+  "steps": [
+   "4,616 is between 4,000 and 5,000. It rounds to 5,000.",
+   "7,475 is between 7,000 and 8,000. It rounds to 7,000.",
+   "5,000 + 7,000 = 12,000.",
+   "So 4,616 + 7,475 is about 12,000."
+  ],
+  "why": "4,616 rounds to 5,000 and 7,475 rounds to 7,000. 5,000 + 7,000 = 12,000.",
+  "say": [
+   "Round each number first.",
+   "5,000 + 7,000 = 12,000.",
+   "The estimate is 12,000."
+  ],
+  "answer": "4,616 + 7,475 is about 12,000."
+ },
+ "ido-1": {
+  "goal": "We decide: is the actual answer 12,091 reasonable?",
+  "steps": [
+   "Our estimate was 5,000 + 7,000 = 12,000.",
+   "The actual answer is 12,091.",
+   "12,091 is only 91 more than 12,000.",
+   "So circle Yes. 12,091 is close to 12,000."
+  ],
+  "why": "12,091 is very close to the estimate 12,000, so it is reasonable.",
+  "say": [
+   "The estimate is 12,000.",
+   "12,091 is close.",
+   "It is reasonable."
+  ],
+  "answer": "Yes. 12,091 is close to 12,000."
+ },
+ "ido-2": {
+  "goal": "We decide: which estimate is closer to 12,091?",
+  "steps": [
+   "To the nearest 100: 4,616 → 4,600. 7,475 → 7,500.",
+   "4,600 + 7,500 = 12,100.",
+   "12,100 is 9 away from 12,091. 12,000 is 91 away.",
+   "So circle b) 12,100. It is closer."
+  ],
+  "why": "Rounding to the nearest 100 changes the numbers less, so the estimate is closer.",
+  "say": [
+   "4,600 + 7,500 = 12,100.",
+   "12,100 is closer."
+  ],
+  "answer": "b) 12,100 is closer to 12,091."
+ },
+ "wedo-0": {
+  "goal": "We find: an estimate of 2,937 + 1,870.",
+  "steps": [
+   "2,937 is between 2,000 and 3,000. It rounds to 3,000.",
+   "1,870 is between 1,000 and 2,000. It rounds to 2,000.",
+   "3,000 + 2,000 = 5,000.",
+   "Actual: 2,937 + 1,870 = 4,807.",
+   "So the estimate is 5,000 and the actual answer is 4,807. They are close."
+  ],
+  "why": "4,807 is close to 5,000, so the actual answer is reasonable.",
+  "say": [
+   "Round each number first.",
+   "3,000 + 2,000 = 5,000.",
+   "The estimate is 5,000."
+  ],
+  "answer": "the estimate is 5,000 and the actual answer is 4,807. They are close."
+ },
+ "wedo-1": {
+  "goal": "We decide: is Mo right that 31,207 + 6,529 = 96,497?",
+  "steps": [
+   "Round both to the nearest 1,000.",
+   "31,207 rounds to 31,000. 6,529 rounds to 7,000.",
+   "31,000 + 7,000 = 38,000.",
+   "Check the problem: 96,497 is far from 38,000.",
+   "So the answer is about 38,000. Circle No: Mo is wrong."
+  ],
+  "why": "The answer must be about 38,000, and 96,497 is far from it. The actual answer is 37,736.",
+  "say": [
+   "Round both numbers.",
+   "The estimate is 38,000.",
+   "96,497 is far too big.",
+   "Mo is wrong."
+  ],
+  "answer": "31,000 + 7,000 = 38,000. No, Mo's answer is wrong.",
+  "note": "Card frame and key round to different places (30,000 + 7,000 = 37,000). Review 18 Dec: round both to the nearest 1,000 (31,000 + 7,000 = 38,000); the verdict No is the same."
+ },
+ "wedo-2": {
+  "goal": "We decide: is 2,000 a good estimate for 7,151 − 5,957?",
+  "steps": [
+   "7,151 rounds to 7,000.",
+   "5,957 rounds to 6,000, not 5,000.",
+   "7,000 − 6,000 = 1,000.",
+   "So 7,000 − 6,000 = 1,000. Circle False."
+  ],
+  "why": "5,957 is nearer 6,000, so the estimate is 1,000. The actual answer is 1,194.",
+  "say": [
+   "5,957 rounds to 6,000.",
+   "7,000 − 6,000 = 1,000.",
+   "It is False."
+  ],
+  "answer": "False. 7,000 − 6,000 = 1,000."
+ },
+ "wedo-3": {
+  "goal": "We decide: which shop made the most money?",
+  "steps": [
+   "Round each amount to the nearest 1,000.",
+   "Shop A: 4,000 + 12,000 = 16,000.",
+   "Shop B: 6,000 + 9,000 = 15,000.",
+   "Shop C: 2,000 + 15,000 = 17,000.",
+   "So Shop C made the most money."
+  ],
+  "why": "17,000 is more than 16,000 and 15,000.",
+  "say": [
+   "Round each amount.",
+   "Add for each shop.",
+   "Shop C made the most."
+  ],
+  "answer": "Shop C made the most money (about 17,000).",
+  "note": "The shop amounts are only in the table picture; the rounded amounts come from the key and guide."
+ },
+ "youdo-0": {
+  "goal": "We find: an estimate of 3,912 + 2,104.",
+  "steps": [
+   "3,912 is between 3,000 and 4,000. It rounds to 4,000.",
+   "2,104 is between 2,000 and 3,000. It rounds to 2,000.",
+   "4,000 + 2,000 = 6,000.",
+   "So 3,912 + 2,104 is about 6,000."
+  ],
+  "why": "3,912 rounds to 4,000 and 2,104 rounds to 2,000. 4,000 + 2,000 = 6,000.",
+  "say": [
+   "Round each number first.",
+   "4,000 + 2,000 = 6,000.",
+   "The estimate is 6,000."
+  ],
+  "answer": "3,912 + 2,104 is about 6,000."
+ },
+ "youdo-3": {
+  "goal": "We decide: is 4,821 + 3,109 about 8,000?",
+  "steps": [
+   "4,821 rounds to 5,000.",
+   "3,109 rounds to 3,000.",
+   "5,000 + 3,000 = 8,000.",
+   "So circle True."
+  ],
+  "why": "5,000 + 3,000 = 8,000, and the actual answer 7,930 is close to it.",
+  "say": [
+   "Round each number.",
+   "5,000 + 3,000 = 8,000.",
+   "It is True."
+  ],
+  "answer": "True. 5,000 + 3,000 = 8,000."
+ },
+ "youdo-6": {
+  "goal": "We decide: can all the children fit on the bus for sure?",
+  "steps": [
+   "About 30 can mean 25 up to 34.",
+   "About 40 can mean 35 up to 44.",
+   "The most is 34 + 44 = 78.",
+   "78 is more than 75 seats.",
+   "So circle No. There could be 78 children."
+  ],
+  "why": "Rounded numbers hide the real ones: 34 and 44 children would need 78 seats.",
+  "say": [
+   "30 could be 34.",
+   "40 could be 44.",
+   "34 + 44 = 78.",
+   "They may not fit."
+  ],
+  "answer": "No. Class A could have 34 and class B 44: 78 is more than 75."
+ },
+ "exit-0": {
+  "goal": "We find: an estimate of 6,789 + 2,870.",
+  "steps": [
+   "6,789 is between 6,000 and 7,000. It rounds to 7,000.",
+   "2,870 is between 2,000 and 3,000. It rounds to 3,000.",
+   "7,000 + 3,000 = 10,000.",
+   "9,659 is close to 10,000.",
+   "So 7,000 + 3,000 = 10,000. Circle Yes: 9,659 is reasonable."
+  ],
+  "why": "The estimate is 10,000, and 9,659 is close to it.",
+  "say": [
+   "Round each number first.",
+   "7,000 + 3,000 = 10,000.",
+   "The estimate is 10,000."
+  ],
+  "answer": "7,000 + 3,000 = 10,000. Circle Yes: 9,659 is reasonable.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out and agrees with the guide."
+ },
+ "exit-1": {
+  "goal": "We decide: is Mo's answer 4,187 right?",
+  "steps": [
+   "5,312 is between 5,000 and 6,000. It rounds to 5,000.",
+   "3,875 is between 3,000 and 4,000. It rounds to 4,000.",
+   "5,000 + 4,000 = 9,000.",
+   "4,187 is far from 9,000.",
+   "So 5,000 + 4,000 = 9,000. Circle No: Mo's answer is wrong."
+  ],
+  "why": "The estimate is 9,000, and 4,187 is far from it.",
+  "say": [
+   "Round each number first.",
+   "5,000 + 4,000 = 9,000.",
+   "The estimate is 9,000."
+  ],
+  "answer": "5,000 + 4,000 = 9,000. Circle No: Mo's answer is wrong.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out and agrees with the guide."
+ },
+ "youdo-1": {
+  "goal": "We find: an estimate of 8,207 − 2,950.",
+  "steps": [
+   "8,207 is between 8,000 and 9,000. It rounds to 8,000.",
+   "2,950 is between 2,000 and 3,000. It rounds to 3,000.",
+   "8,000 − 3,000 = 5,000.",
+   "So 8,207 − 2,950 is about 5,000."
+  ],
+  "why": "8,207 rounds to 8,000 and 2,950 rounds to 3,000. 8,000 − 3,000 = 5,000.",
+  "say": [
+   "Round each number first.",
+   "8,000 − 3,000 = 5,000.",
+   "The estimate is 5,000."
+  ],
+  "answer": "8,207 − 2,950 is about 5,000."
+ },
+ "youdo-2": {
+  "goal": "We find: the best estimate for 6,489 + 3,320.",
+  "steps": [
+   "6,489 rounds to 6,000.",
+   "3,320 rounds to 3,000.",
+   "6,000 + 3,000 = 9,000.",
+   "So circle b) 9,000."
+  ],
+  "why": "6,489 is before halfway 6,500, so it rounds to 6,000, and 6,000 + 3,000 = 9,000.",
+  "say": [
+   "Round each number.",
+   "6,000 + 3,000 = 9,000.",
+   "Circle 9,000."
+  ],
+  "answer": "The best estimate is b) 9,000."
+ },
+ "youdo-4": {
+  "goal": "We decide: is Annie right that 6,821 + 1,245 = 18,066?",
+  "steps": [
+   "6,821 rounds to 7,000. 1,245 rounds to 1,000.",
+   "7,000 + 1,000 = 8,000.",
+   "18,066 is much too big.",
+   "So 7,000 + 1,000 = 8,000. Circle No: Annie's answer is wrong."
+  ],
+  "why": "The answer must be about 8,000, and 18,066 is far from it. The actual answer is 8,066.",
+  "say": [
+   "The estimate is 8,000.",
+   "18,066 is much too big.",
+   "Annie is wrong."
+  ],
+  "answer": "7,000 + 1,000 = 8,000. No, Annie's answer is wrong."
+ },
+ "youdo-5": {
+  "goal": "We find: 2,348 + 3,519, then an estimate to check it.",
+  "steps": [
+   "Add: 2,348 + 3,519 = 5,867.",
+   "2,348 is between 2,000 and 3,000. It rounds to 2,000.",
+   "3,519 is between 3,000 and 4,000. It rounds to 4,000.",
+   "2,000 + 4,000 = 6,000.",
+   "So 2,348 + 3,519 = 5,867, and the estimate is 6,000. They are close."
+  ],
+  "why": "5,867 is close to the estimate 6,000, so the answer is reasonable.",
+  "say": [
+   "Round each number first.",
+   "2,000 + 4,000 = 6,000.",
+   "The estimate is 6,000."
+  ],
+  "answer": "2,348 + 3,519 = 5,867, and the estimate is 6,000. They are close."
+ },
+ "youdo-7": {
+  "goal": "We decide: whose estimate is closer to 6,684?",
+  "steps": [
+   "Dexter: 2,000 + 4,000 = 6,000.",
+   "Whitney: 2,300 + 4,300 = 6,600.",
+   "6,600 is 84 away from 6,684. 6,000 is 684 away.",
+   "So Dexter: 6,000. Whitney: 6,600. Circle Whitney."
+  ],
+  "why": "Rounding to the nearest 100 changes the numbers less, so 6,600 is closer.",
+  "say": [
+   "Dexter gets 6,000.",
+   "Whitney gets 6,600.",
+   "Whitney is closer."
+  ],
+  "answer": "Dexter: 6,000. Whitney: 6,600. Whitney's estimate is closer."
+ },
+ "warm-1": {
+  "goal": "We decide: which numbers are multiples of 3?",
+  "steps": [
+   "Count in 3s: 3, 6, 9, 12, 15, 18.",
+   "Keep going: 21, 24, 27.",
+   "12 and 21 are in the count. Yes.",
+   "14 is between 12 and 15. No.",
+   "25 is between 24 and 27. No.",
+   "So circle 12 and 21."
+  ],
+  "why": "12 = 3 × 4 and 21 = 3 × 7. 14 and 25 are not in the 3s count.",
+  "say": [
+   "Count in 3s.",
+   "12 and 21 are in the count.",
+   "Circle 12 and 21."
+  ],
+  "answer": "12 and 21 are multiples of 3."
+ }
+}

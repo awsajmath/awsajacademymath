@@ -1,0 +1,308 @@
+{
+ "warm-3": {
+  "goal": "We find: 10, 20, 30, ?",
+  "steps": [
+   "Each number is 10 more.",
+   "Start at 30. Jump +10.",
+   "30 + 10 = 40.",
+   "So 10, 20, 30, 40."
+  ],
+  "why": "40 is 10 more than 30.",
+  "say": [
+   "In 10s, each number is 10 more.",
+   "10, 20, 30, 40."
+  ],
+  "answer": "The next number is 40."
+ },
+ "ido-0": {
+  "goal": "We find: how many, counting in 2s?",
+  "steps": [
+   "Put 2 counters in the frame. Say 2.",
+   "Add 2 more. Say 4.",
+   "Keep adding 2: 6, 8, 10.",
+   "So we write 2, 4, 6, 8, 10."
+  ],
+  "why": "We add 2 each time, so we say 2, 4, 6, 8, 10.",
+  "say": [
+   "In 2s, each number is 2 more.",
+   "2, 4, 6, 8, 10."
+  ],
+  "answer": "We write 2, 4, 6, 8, 10."
+ },
+ "ido-1": {
+  "goal": "We find: how many gloves?",
+  "steps": [
+   "Each pair is 2 gloves.",
+   "There are 5 pairs.",
+   "Jump 2 for each pair: 2, 4, 6, 8, 10.",
+   "So there are 10 gloves."
+  ],
+  "why": "5 jumps of 2 land on 10.",
+  "say": [
+   "1 pair is 1 jump of 2.",
+   "2, 4, 6, 8, 10.",
+   "There are 10 gloves."
+  ],
+  "answer": "There are 10 gloves in all."
+ },
+ "wedo-0": {
+  "goal": "We find: how many socks?",
+  "steps": [
+   "Each pair is 2 socks.",
+   "Count the pairs: 6 pairs.",
+   "Count the socks in 2s: 2, 4, 6, 8, 10, 12.",
+   "So there are 12 socks."
+  ],
+  "why": "6 jumps of 2 land on 12.",
+  "say": [
+   "There are 6 pairs.",
+   "I count every sock in 2s.",
+   "2, 4, 6, 8, 10, 12.",
+   "There are 12 socks."
+  ],
+  "answer": "There are 12 socks in all."
+ },
+ "wedo-1": {
+  "goal": "We find: the next 3 numbers in the 2s.",
+  "steps": [
+   "Read the colored numbers: 2, 4, 6 ... 14.",
+   "The 2s skip 1 number each time.",
+   "After 14, skip 15. Color 16.",
+   "Skip 17. Color 18. Skip 19. Color 20.",
+   "So we color 16, 18 and 20."
+  ],
+  "why": "16, 18 and 20 are each 2 more than the one before.",
+  "say": [
+   "The 2s are every 2nd number.",
+   "I skip 15.",
+   "I color 16, 18, 20."
+  ],
+  "answer": "The next 3 are 16, 18 and 20."
+ },
+ "wedo-2": {
+  "goal": "We find: the missing numbers, counting back in 2s.",
+  "steps": [
+   "Start at 20. Jump back 2 each time.",
+   "2 less than 18 is 16.",
+   "2 less than 14 is 12.",
+   "Check: 2 less than 12 is 10.",
+   "So the missing numbers are 16 and 12."
+  ],
+  "why": "Each jump back is 2 less: 18, 16, 14, 12, 10.",
+  "say": [
+   "Back in 2s: 2 less each time.",
+   "20, 18, 16, 14, 12, 10."
+  ],
+  "answer": "The missing numbers are 16 and 12."
+ },
+ "wedo-3": {
+  "goal": "We find: Tiny's mistake.",
+  "steps": [
+   "Count back in 2s: 20, 18, 16, 14.",
+   "Jump back 2 from 14. We land on 12.",
+   "Tiny wrote 13, not 12.",
+   "So the mistake is 13. Circle 13. It should be 12."
+  ],
+  "why": "13 is only 1 less than 14. 2 less than 14 is 12.",
+  "say": [
+   "Back in 2s: 2 less each time.",
+   "2 less than 14 is 12.",
+   "I circle 13."
+  ],
+  "answer": "Tiny's mistake is 13. It should be 12."
+ },
+ "youdo-0": {
+  "goal": "We find: how many eyes?",
+  "steps": [
+   "Each face has 2 eyes.",
+   "There are 4 faces.",
+   "Count in 2s, 1 number each face: 2, 4, 6, 8.",
+   "So there are 8 eyes."
+  ],
+  "why": "4 jumps of 2 land on 8.",
+  "say": [
+   "Each face is a pair.",
+   "2, 4, 6, 8.",
+   "There are 8 eyes."
+  ],
+  "answer": "There are 8 eyes in all."
+ },
+ "youdo-1": {
+  "goal": "We find: how many wheels?",
+  "steps": [
+   "Each bike has 2 wheels.",
+   "There are 5 bikes.",
+   "Count in 2s, 1 number each bike: 2, 4, 6, 8, 10.",
+   "So there are 10 wheels."
+  ],
+  "why": "5 jumps of 2 land on 10.",
+  "say": [
+   "Each bike has 2 wheels.",
+   "2, 4, 6, 8, 10.",
+   "There are 10 wheels."
+  ],
+  "answer": "There are 10 wheels in all."
+ },
+ "youdo-3": {
+  "goal": "We find: the missing numbers on the track.",
+  "steps": [
+   "Start at 10. Jump +2 each time.",
+   "2 more than 12 is 14.",
+   "2 more than 14 is 16. It is there.",
+   "2 more than 16 is 18.",
+   "So the missing numbers are 14 and 18."
+  ],
+  "why": "Each jump is 2 more: 12, 14, 16, 18.",
+  "say": [
+   "In 2s, each number is 2 more.",
+   "10, 12, 14, 16, 18."
+  ],
+  "answer": "The missing numbers are 14 and 18."
+ },
+ "exit-0": {
+  "goal": "We find: the missing numbers on the track.",
+  "steps": [
+   "Start at 8. Jump +2 each time.",
+   "2 more than 10 is 12.",
+   "2 more than 12 is 14.",
+   "2 more than 14 is 16. It is there.",
+   "2 more than 16 is 18.",
+   "So the missing numbers are 12, 14 and 18."
+  ],
+  "why": "Each jump is 2 more: 10, 12, 14, 16, 18.",
+  "say": [
+   "In 2s, each number is 2 more.",
+   "8, 10, 12, 14, 16, 18."
+  ],
+  "answer": "The missing numbers are 12, 14 and 18."
+ },
+ "exit-1": {
+  "goal": "We find: the missing numbers, counting back in 2s.",
+  "steps": [
+   "Start at 20. Jump back 2 each time.",
+   "2 less than 18 is 16.",
+   "2 less than 16 is 14.",
+   "Check: 2 less than 14 is 12.",
+   "So the missing numbers are 16 and 14."
+  ],
+  "why": "Each jump back is 2 less: 18, 16, 14, 12.",
+  "say": [
+   "Back in 2s: 2 less each time.",
+   "20, 18, 16, 14, 12."
+  ],
+  "answer": "The missing numbers are 16 and 14."
+ },
+ "youdo-2": {
+  "goal": "We find: the missing numbers on the track.",
+  "steps": [
+   "Start at 2. Jump +2 each time.",
+   "2 more than 4 is 6.",
+   "2 more than 6 is 8. It is there.",
+   "2 more than 8 is 10.",
+   "So the missing numbers are 6 and 10."
+  ],
+  "why": "Each jump is 2 more: 4, 6, 8, 10.",
+  "say": [
+   "In 2s, each number is 2 more.",
+   "2, 4, 6, 8, 10."
+  ],
+  "answer": "The missing numbers are 6 and 10."
+ },
+ "youdo-4": {
+  "goal": "We find: how many shoes?",
+  "steps": [
+   "Each pair is 2 shoes.",
+   "Count the pairs: 8 pairs.",
+   "Count the shoes in 2s.",
+   "2, 4, 6, 8, 10, 12, 14, 16.",
+   "So there are 16 shoes."
+  ],
+  "why": "8 jumps of 2 land on 16.",
+  "say": [
+   "There are 8 pairs.",
+   "I count every shoe in 2s.",
+   "2, 4, 6 ... 16.",
+   "There are 16 shoes."
+  ],
+  "answer": "There are 16 shoes in all."
+ },
+ "youdo-5": {
+  "goal": "We find: the missing numbers on the number line.",
+  "steps": [
+   "Each jump is +2.",
+   "Follow the jumps: 0, 2, 4, 6.",
+   "The next jump lands on 8.",
+   "Then 10, 12. The next jump lands on 14.",
+   "So the missing numbers are 8 and 14."
+  ],
+  "why": "8 is 2 more than 6. 14 is 2 more than 12.",
+  "say": [
+   "Each jump is 2.",
+   "2, 4, 6, 8.",
+   "10, 12, 14."
+  ],
+  "answer": "The missing numbers are 8 and 14."
+ },
+ "youdo-6": {
+  "goal": "We find: the missing numbers, counting back in 2s.",
+  "steps": [
+   "Start at 30. Jump back 2 each time.",
+   "2 less than 28 is 26.",
+   "2 less than 26 is 24.",
+   "Check: 2 less than 24 is 22.",
+   "So the missing numbers are 26 and 24."
+  ],
+  "why": "Each jump back is 2 less: 28, 26, 24, 22.",
+  "say": [
+   "Back in 2s: 2 less each time.",
+   "30, 28, 26, 24, 22."
+  ],
+  "answer": "The missing numbers are 26 and 24."
+ },
+ "youdo-7": {
+  "goal": "We find: Huda's mistake.",
+  "steps": [
+   "Read the colored numbers: 12, 14, 15.",
+   "The 2s skip 1 number each time.",
+   "After 14, skip 15. The next 2 is 16.",
+   "So the mistake is 15. Circle 15. Huda should color 16."
+  ],
+  "why": "15 is only 1 more than 14. 2 more than 14 is 16.",
+  "say": [
+   "The 2s skip 1 number.",
+   "After 14 comes 16, not 15.",
+   "I circle 15."
+  ],
+  "answer": "Huda's mistake is 15. Huda should color 16."
+ },
+ "warm-0": {
+  "goal": "We find: 5 + 5 = ?",
+  "steps": [
+   "Count the red counters: 5.",
+   "Keep counting the blue: 6, 7, 8, 9, 10.",
+   "So 5 + 5 = 10."
+  ],
+  "why": "5 + 5 is a double. 5 and 5 more make 10.",
+  "say": [
+   "5 and 5 is a double.",
+   "I count them all.",
+   "5 + 5 = 10."
+  ],
+  "answer": "5 + 5 = 10."
+ },
+ "warm-1": {
+  "goal": "We find: how many counters?",
+  "steps": [
+   "The top row is full: 5.",
+   "Count on along the bottom row: 6, 7, 8, 9, 10.",
+   "So there are 10 counters. The frame is full."
+  ],
+  "why": "A full frame is 10.",
+  "say": [
+   "The top row is 5.",
+   "Count on along the bottom.",
+   "There are 10 counters."
+  ],
+  "answer": "There are 10 counters. The frame is full."
+ }
+}

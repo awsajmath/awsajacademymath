@@ -1,0 +1,373 @@
+{
+ "pre-2": {
+  "goal": "We find: which number comes after 3?",
+  "steps": [
+   "Count 1, 2, 3.",
+   "The next number is 4.",
+   "So 4 comes after 3. Circle 4."
+  ],
+  "why": "We say 4 right after 3.",
+  "say": [
+   "Next is the number after.",
+   "After 3 comes 4."
+  ],
+  "answer": "4 comes after 3."
+ },
+ "warm-1": {
+  "goal": "We find: which shape is the square.",
+  "steps": [
+   "Look at each shape.",
+   "Run your finger along each side. Count the sides.",
+   "The shape in the middle has 4 straight sides.",
+   "Check: the 4 sides are all the same length.",
+   "So the square is in the middle. Circle it."
+  ],
+  "why": "It has 4 straight sides, all the same length, so it is a square.",
+  "say": [
+   "A square has 4 sides.",
+   "The sides are all the same.",
+   "The square is in the middle."
+  ],
+  "answer": "The square is in the middle."
+ },
+ "ido-0": {
+  "goal": "We find: 1 more than 4.",
+  "steps": [
+   "Count the tower: 4 cubes.",
+   "Add 1 cube.",
+   "Count on: 4, 5.",
+   "So 1 more than 4 is 5."
+  ],
+  "why": "4 cubes and 1 more cube make 5.",
+  "say": [
+   "I add 1 cube.",
+   "It is 1 more.",
+   "1 more than 4 is 5."
+  ],
+  "answer": "1 more than 4 is 5."
+ },
+ "ido-1": {
+  "goal": "We find: how many frogs now.",
+  "steps": [
+   "First there are 2 frogs.",
+   "Then 1 more frog jumps in.",
+   "Count on 1: 2, 3.",
+   "So 1 more than 2 is 3."
+  ],
+  "why": "2 frogs and 1 more frog make 3 frogs.",
+  "say": [
+   "2 frogs and 1 more.",
+   "1 more than 2 is 3."
+  ],
+  "answer": "There are 3 frogs. 1 more than 2 is 3."
+ },
+ "ido-2": {
+  "goal": "We find: 1 more than 8 on the track.",
+  "steps": [
+   "Put your finger on 8.",
+   "Step 1 to the right.",
+   "So 1 more than 8 is 9."
+  ],
+  "why": "9 comes just after 8.",
+  "say": [
+   "1 more is 1 step right.",
+   "1 more than 8 is 9."
+  ],
+  "answer": "1 more than 8 is 9."
+ },
+ "wedo-0": {
+  "goal": "We find: 1 more than 6.",
+  "steps": [
+   "There are 6 cubes. Add 1 cube.",
+   "Start at 6. Count on 1: 6, 7.",
+   "So 1 more than 6 is 7."
+  ],
+  "why": "6 cubes and 1 more cube make 7.",
+  "say": [
+   "I add 1 cube.",
+   "It is 1 more.",
+   "1 more than 6 is 7."
+  ],
+  "answer": "1 more than 6 is 7."
+ },
+ "wedo-1": {
+  "goal": "We find: 1 more than 7.",
+  "steps": [
+   "Count the counters: 7.",
+   "Draw 1 more counter.",
+   "Count on: 7, 8.",
+   "So 1 more than 7 is 8."
+  ],
+  "why": "7 counters and 1 more make 8.",
+  "say": [
+   "I draw 1 more.",
+   "1 more than 7 is 8."
+  ],
+  "answer": "1 more than 7 is 8."
+ },
+ "wedo-2": {
+  "goal": "We find: 1 more than 6. Circle it.",
+  "steps": [
+   "Find 6.",
+   "Step 1 to the right.",
+   "So circle 7."
+  ],
+  "why": "7 comes just after 6.",
+  "say": [
+   "1 more is the next number.",
+   "1 more than 6 is 7."
+  ],
+  "answer": "1 more than 6 is 7."
+ },
+ "wedo-3": {
+  "goal": "We decide: is 1 more than 5 equal to 4?",
+  "steps": [
+   "Count 5.",
+   "Add 1: 6.",
+   "1 more than 5 is 6, not 4.",
+   "So circle False."
+  ],
+  "why": "1 more than 5 is 6. 4 is 1 less.",
+  "say": [
+   "1 more than 5 is 6.",
+   "Tiny is not right."
+  ],
+  "answer": "False. 1 more than 5 is 6."
+ },
+ "wedo-4": {
+  "goal": "We find: the number that 1 more makes 5.",
+  "steps": [
+   "Find 5 on the track.",
+   "Look at the number just before 5.",
+   "Check: 1 more than 4 is 5.",
+   "So 1 more than 4 is 5. Write 4."
+  ],
+  "why": "4 comes just before 5, so 1 more than 4 is 5.",
+  "say": [
+   "Go back 1 from 5.",
+   "1 more than 4 is 5."
+  ],
+  "answer": "1 more than 4 is 5."
+ },
+ "youdo-0": {
+  "goal": "We find: 1 more than 3.",
+  "steps": [
+   "Count the tower: 3 cubes.",
+   "Add 1 cube.",
+   "Count on: 3, 4.",
+   "So 1 more than 3 is 4."
+  ],
+  "why": "3 cubes and 1 more make 4.",
+  "say": [
+   "I add 1 cube.",
+   "1 more than 3 is 4."
+  ],
+  "answer": "1 more than 3 is 4."
+ },
+ "exit-0": {
+  "goal": "We find: 1 more than 6.",
+  "steps": [
+   "Count the counters: 6.",
+   "Draw 1 more counter.",
+   "Count on: 6, 7.",
+   "So 1 more than 6 is 7."
+  ],
+  "why": "6 counters and 1 more make 7.",
+  "say": [
+   "I draw 1 more.",
+   "1 more than 6 is 7."
+  ],
+  "answer": "1 more than 6 is 7.",
+  "note": "Exit answer key is empty; 7 is from the guide."
+ },
+ "youdo-1": {
+  "goal": "We find: 1 more than 7.",
+  "steps": [
+   "Count the tower: 7 cubes.",
+   "Add 1 cube.",
+   "Count on: 7, 8.",
+   "So 1 more than 7 is 8."
+  ],
+  "why": "7 cubes and 1 more make 8.",
+  "say": [
+   "I add 1 cube.",
+   "1 more than 7 is 8."
+  ],
+  "answer": "1 more than 7 is 8."
+ },
+ "youdo-2": {
+  "goal": "We find: 1 more than 5.",
+  "steps": [
+   "Count the tower: 5 cubes.",
+   "Add 1 cube.",
+   "Count on: 5, 6.",
+   "So 1 more than 5 is 6."
+  ],
+  "why": "5 cubes and 1 more make 6.",
+  "say": [
+   "I add 1 cube.",
+   "1 more than 5 is 6."
+  ],
+  "answer": "1 more than 5 is 6."
+ },
+ "youdo-3": {
+  "goal": "We find: 1 more than 3.",
+  "steps": [
+   "Count the counters: 3.",
+   "Draw 1 more counter.",
+   "Count on: 3, 4.",
+   "So 1 more than 3 is 4."
+  ],
+  "why": "3 counters and 1 more make 4.",
+  "say": [
+   "I draw 1 more.",
+   "1 more than 3 is 4."
+  ],
+  "answer": "1 more than 3 is 4."
+ },
+ "youdo-4": {
+  "goal": "We find: 1 more than 1. Circle it.",
+  "steps": [
+   "Find 1.",
+   "Step 1 to the right.",
+   "So circle 2."
+  ],
+  "why": "2 comes just after 1.",
+  "say": [
+   "1 more is the next number.",
+   "1 more than 1 is 2."
+  ],
+  "answer": "1 more than 1 is 2."
+ },
+ "youdo-5": {
+  "goal": "We find: how many balls now.",
+  "steps": [
+   "Count the balls: 5.",
+   "1 more ball comes.",
+   "Count on: 5, 6.",
+   "So 1 more than 5 is 6."
+  ],
+  "why": "5 balls and 1 more ball make 6.",
+  "say": [
+   "5 balls and 1 more.",
+   "1 more than 5 is 6."
+  ],
+  "answer": "There are 6 balls. 1 more than 5 is 6."
+ },
+ "youdo-6": {
+  "goal": "We find: 1 more than 7. Circle it.",
+  "steps": [
+   "Start at 7.",
+   "Say the next number.",
+   "Look for it: 6, 8, 9.",
+   "So circle 8."
+  ],
+  "why": "8 comes just after 7.",
+  "say": [
+   "1 more is the next number.",
+   "1 more than 7 is 8."
+  ],
+  "answer": "1 more than 7 is 8."
+ },
+ "youdo-7": {
+  "goal": "We find: 1 more than 9 on the track.",
+  "steps": [
+   "Put your finger on 9.",
+   "Step 1 to the right.",
+   "So 1 more than 9 is 10."
+  ],
+  "why": "10 comes just after 9.",
+  "say": [
+   "1 more is 1 step right.",
+   "1 more than 9 is 10."
+  ],
+  "answer": "1 more than 9 is 10."
+ },
+ "youdo-9": {
+  "goal": "We find: the number that 1 more makes 9.",
+  "steps": [
+   "Find 9 on the track.",
+   "Step back 1.",
+   "Check: count on 1 from that number to 9.",
+   "So 1 more than 8 is 9. Write 8."
+  ],
+  "why": "8 comes just before 9, so 1 more than 8 is 9.",
+  "say": [
+   "Go back 1 from 9.",
+   "1 more than 8 is 9."
+  ],
+  "answer": "1 more than 8 is 9."
+ },
+ "exit-1": {
+  "goal": "We find: the number that 1 more makes 4.",
+  "steps": [
+   "Think: which number comes before 4?",
+   "Count: 1, 2, 3, 4.",
+   "So 1 more than 3 is 4. Write 3."
+  ],
+  "why": "3 comes just before 4, so 1 more than 3 is 4.",
+  "say": [
+   "Go back 1 from 4.",
+   "1 more than 3 is 4."
+  ],
+  "answer": "1 more than 3 is 4."
+ },
+ "youdo-10": {
+  "goal": "We find: 1 more than 8. Color it.",
+  "steps": [
+   "Find 8 on the track.",
+   "The track goes backwards. Look for the next number after 8.",
+   "So color 9."
+  ],
+  "why": "9 comes just after 8.",
+  "say": [
+   "1 more is the next number.",
+   "1 more than 8 is 9."
+  ],
+  "answer": "1 more than 8 is 9."
+ },
+ "youdo-8": {
+  "goal": "We find: 1 more than 0 on the track.",
+  "steps": [
+   "Put your finger on 0.",
+   "Step 1 to the right.",
+   "So 1 more than 0 is 1."
+  ],
+  "why": "0 and 1 more is 1.",
+  "say": [
+   "1 more is 1 step right.",
+   "1 more than 0 is 1."
+  ],
+  "answer": "1 more than 0 is 1."
+ },
+ "warm-0": {
+  "goal": "We find: how many apples?",
+  "steps": [
+   "Touch each apple once.",
+   "Say 1 number for each: 1, 2, 3, 4.",
+   "So there are 4 apples."
+  ],
+  "why": "One touch, one number. The last number we said was 4.",
+  "say": [
+   "Touch each apple once.",
+   "Say 1 number for each.",
+   "There are 4 apples."
+  ],
+  "answer": "There are 4 apples."
+ },
+ "pre-1": {
+  "goal": "We find: how many counters?",
+  "steps": [
+   "The top row is full: 5.",
+   "Count on along the bottom row: 6.",
+   "So there are 6 counters."
+  ],
+  "why": "5 on top and 1 more on the bottom make 6.",
+  "say": [
+   "The top row is 5.",
+   "Count on along the bottom.",
+   "There are 6 counters."
+  ],
+  "answer": "There are 6 counters."
+ }
+}

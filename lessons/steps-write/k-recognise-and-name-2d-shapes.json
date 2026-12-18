@@ -1,0 +1,393 @@
+{
+ "warm-3": {
+  "goal": "We find: 10, 20, 30, ?",
+  "steps": [
+   "Each number is 10 more.",
+   "Start at 30. Jump +10.",
+   "30 + 10 = 40.",
+   "So the next number is 40."
+  ],
+  "why": "40 is 10 more than 30.",
+  "say": [
+   "Count in 10s: add 10 each time.",
+   "10, 20, 30, 40."
+  ],
+  "answer": "The next number is 40."
+ },
+ "exit-0": {
+  "goal": "We find: how many sides the turned shape has, and its name.",
+  "steps": [
+   "The shape is turned. Turning does not change it.",
+   "Put a finger on one side. Count each side once.",
+   "1, 2, 3, 4. Write 4.",
+   "Check: the 4 sides are all the same length.",
+   "So it has 4 sides. It is a square. Circle square."
+  ],
+  "why": "It has 4 sides, all the same length, so it is a square, even when turned.",
+  "say": [
+   "4 sides, all the same:",
+   "a square.",
+   "It is a square."
+  ],
+  "answer": "It has 4 sides. It is a square.",
+  "note": "Answer key is empty; used the guide's 'This shows 4 sides, square'."
+ },
+ "exit-1": {
+  "goal": "We find: which shapes are triangles.",
+  "steps": [
+   "Put a finger on one side. Count each side once.",
+   "A does not have 3 sides. A is not a triangle.",
+   "B has 3 sides. B is a triangle.",
+   "C has 3 sides. C is a triangle.",
+   "So B: triangle, C: triangle, A: not. Circle B and C."
+  ],
+  "why": "B and C each have 3 straight sides; A does not have 3 sides.",
+  "say": [
+   "Count the sides.",
+   "3 sides make a triangle.",
+   "B and C have 3 sides."
+  ],
+  "answer": "B and C are the triangles.",
+  "note": "Input does not show the shapes; the guide names a house shape as the near-shape but does not give its letter. Any other shapes on the card are not described."
+ },
+ "ido-0": {
+  "goal": "We find: how many sides the upside-down shape has, and its name.",
+  "steps": [
+   "The shape is upside down. Count the sides.",
+   "Trace each side once: 1, 2, 3.",
+   "Write 3.",
+   "3 straight sides make a triangle.",
+   "So it has 3 sides. It is a triangle. Circle triangle."
+  ],
+  "why": "It still has 3 straight sides upside down, so it is a triangle.",
+  "say": [
+   "Upside down is still a triangle.",
+   "It has 3 sides.",
+   "It is a triangle."
+  ],
+  "answer": "It has 3 sides. It is a triangle."
+ },
+ "ido-1": {
+  "goal": "We find: which shapes are squares.",
+  "steps": [
+   "Count the sides of each shape. Are they all the same?",
+   "A has 4 sides, all the same. A is a square.",
+   "B has 2 long and 2 short sides. Not a square.",
+   "C is turned. 4 sides, all the same: a square.",
+   "D does not have 4 same sides. Not a square.",
+   "So A: square, B: not, C: square, D: not. Circle A and C."
+  ],
+  "why": "A and C each have 4 sides, all the same; turning C does not change that.",
+  "say": [
+   "A turned square is still a square.",
+   "4 sides, all the same.",
+   "A and C are squares."
+  ],
+  "answer": "A and C are the squares.",
+  "note": "Input does not describe shape D; the key (A and C) shows only that D is not a square."
+ },
+ "pre-0": {
+  "goal": "We find: which shape is flat.",
+  "steps": [
+   "Look at the cube and the square.",
+   "The cube is solid. You can pick it up and hold it.",
+   "The square is flat. You can only draw it.",
+   "So the square, on the right, is the flat shape. Circle it."
+  ],
+  "why": "A square is a flat 2D shape; the cube is a solid shape.",
+  "say": [
+   "A 2D shape is flat.",
+   "The cube is solid.",
+   "The square is flat."
+  ],
+  "answer": "The square is the flat shape."
+ },
+ "pre-1": {
+  "goal": "We find: how many sides this shape has.",
+  "steps": [
+   "Put a finger on the top side. Mark it.",
+   "Trace each straight side once: 1, 2, 3.",
+   "Stop where you started.",
+   "Write 3.",
+   "So this shape has 3 sides."
+  ],
+  "why": "I traced 3 straight sides and counted each side once.",
+  "say": [
+   "I count the straight sides.",
+   "1, 2, 3.",
+   "It has 3 sides."
+  ],
+  "answer": "This shape has 3 sides."
+ },
+ "pre-2": {
+  "goal": "We find: how many sides this shape has.",
+  "steps": [
+   "Put a finger on the top side. Mark it.",
+   "Go around once: 1, 2, 3, 4.",
+   "Stop where you started. Do not count the top side again.",
+   "Write 4.",
+   "So this shape has 4 sides."
+  ],
+  "why": "I traced 4 straight sides and counted each side once.",
+  "say": [
+   "I count the straight sides.",
+   "1, 2, 3, 4.",
+   "It has 4 sides."
+  ],
+  "answer": "This shape has 4 sides."
+ },
+ "wedo-0": {
+  "goal": "We find: which shapes are circles.",
+  "steps": [
+   "Run your finger around the edge of each shape.",
+   "A is round all the way. A is a circle.",
+   "B is stretched or not round. B is not a circle.",
+   "C is stretched or not round. C is not a circle.",
+   "D is round all the way. D is a circle.",
+   "So A: circle, B: not, C: not, D: circle. Circle A and D."
+  ],
+  "why": "A and D are round all the way, not stretched, with no straight sides.",
+  "say": [
+   "A circle is round all the way.",
+   "It is not stretched.",
+   "A and D are circles."
+  ],
+  "answer": "A and D are the circles.",
+  "note": "Input does not describe shapes B and C; the guide says one shape is a stretched oval."
+ },
+ "wedo-1": {
+  "goal": "We find: which shapes are triangles.",
+  "steps": [
+   "Count the sides of each shape. Count each side once.",
+   "A has 3 sides. A is a triangle.",
+   "C has 3 sides. C is a triangle.",
+   "The house has 5 sides. It is not a triangle.",
+   "The arrow has 4 sides. It is not a triangle.",
+   "So A: triangle, C: triangle, house: not, arrow: not."
+  ],
+  "why": "A and C each have 3 sides; the house has 5 and the arrow has 4.",
+  "say": [
+   "3 sides make a triangle.",
+   "A and C have 3 sides."
+  ],
+  "answer": "A and C are the triangles.",
+  "note": "Input does not give the letters of the house and the arrow; side counts (5 and 4) come from the guide."
+ },
+ "wedo-2": {
+  "goal": "We decide: is Tiny right that this is a triangle? Circle True or False.",
+  "steps": [
+   "Put a finger on one side. Mark it.",
+   "Count each side once: 1, 2, 3, 4, 5. Write 5.",
+   "A triangle has 3 sides. 5 is not 3.",
+   "It is not a triangle. Tiny is not right.",
+   "So circle False."
+  ],
+  "why": "It has 5 sides, and a triangle has only 3 sides.",
+  "say": [
+   "A triangle has 3 sides.",
+   "It has 5 sides.",
+   "I circle False."
+  ],
+  "answer": "False: it has 5 sides, so it is not a triangle."
+ },
+ "wedo-3": {
+  "goal": "We find: the flat shape on the end of the can.",
+  "steps": [
+   "Look at the end of the can.",
+   "It is flat and round.",
+   "Run your finger around it. No corners, no straight sides.",
+   "So the end of the can is a circle. Circle circle."
+  ],
+  "why": "The end of the can is flat and round with no corners, so it is a circle.",
+  "say": [
+   "A face is flat.",
+   "The end of the can is round.",
+   "I see a circle."
+  ],
+  "answer": "The flat shape on the end of the can is a circle."
+ },
+ "youdo-0": {
+  "goal": "We find: the name of the shape.",
+  "steps": [
+   "Run your finger around the edge.",
+   "Look for straight sides and corners.",
+   "It has no straight sides and no corners.",
+   "It is round all the way.",
+   "So it is a circle. Circle the word circle."
+  ],
+  "why": "It is round all the way, with no corners, so it is a circle, not a square.",
+  "say": [
+   "A circle is round all the way.",
+   "It is a circle."
+  ],
+  "answer": "It is a circle."
+ },
+ "youdo-1": {
+  "goal": "We find: the name of the shape.",
+  "steps": [
+   "Put a finger on one side. Count each side once.",
+   "1, 2, 3, 4. It has 4 sides.",
+   "4 sides is not a triangle.",
+   "Look: 2 sides are long and 2 sides are short.",
+   "So it is a rectangle. Circle the word rectangle."
+  ],
+  "why": "It has 4 sides, 2 long and 2 short, so it is a rectangle.",
+  "say": [
+   "A rectangle has 4 sides:",
+   "2 long, 2 short.",
+   "It is a rectangle."
+  ],
+  "answer": "It is a rectangle."
+ },
+ "youdo-2": {
+  "goal": "We find: which shapes are triangles.",
+  "steps": [
+   "Count the sides of each shape. Count each side once.",
+   "A has 3 sides. A is a triangle.",
+   "B does not have 3 sides. B is not a triangle.",
+   "C is turned. C has 3 sides. C is a triangle.",
+   "So A is a triangle, B is not, C is a triangle."
+  ],
+  "why": "A and C each have 3 straight sides; turning C does not change its name.",
+  "say": [
+   "3 sides make a triangle.",
+   "A and C are triangles."
+  ],
+  "answer": "A and C are the triangles.",
+  "note": "Input does not describe shape B or any other shapes on the card; the key shows they are not triangles."
+ },
+ "youdo-3": {
+  "goal": "We decide: what color each shape gets, using the key.",
+  "steps": [
+   "Read the key. Count the sides of each shape first.",
+   "3 sides: a triangle. Color the 3 triangles red.",
+   "4 sides, all the same: a square. Color the 3 squares blue.",
+   "2 long, 2 short sides: a rectangle. Color the 2 rectangles green.",
+   "Round, no corners: a circle. Color the 2 circles yellow.",
+   "So triangles are red, squares blue, rectangles green, circles yellow."
+  ],
+  "why": "The sides give each shape its name, so the turned square is still blue.",
+  "say": [
+   "A shape keeps its name",
+   "when it turns.",
+   "Count the sides, then color."
+  ],
+  "answer": "The 3 triangles are red, the 3 squares blue, the 2 rectangles green and the 2 circles yellow."
+ },
+ "youdo-4": {
+  "goal": "We find: which shapes are squares.",
+  "steps": [
+   "Count the sides of each shape. Are they all the same?",
+   "B has 4 sides, all the same. B is a square.",
+   "C has 4 sides, all the same. C is a square.",
+   "The long thin shape: 2 long, 2 short sides. Not a square.",
+   "So B and C are squares. The other shapes are not."
+  ],
+  "why": "B and C each have 4 sides, all the same, even when turned.",
+  "say": [
+   "A square has 4 sides,",
+   "all the same.",
+   "B and C are squares."
+  ],
+  "answer": "B and C are the squares.",
+  "note": "Input does not describe shape A or the letter of the long thin rectangle; the key shows they are not squares."
+ },
+ "youdo-5": {
+  "goal": "We decide: what color each shape gets.",
+  "steps": [
+   "Count the sides of each shape first.",
+   "3 sides: a triangle. Color the 2 triangles red.",
+   "4 sides, all the same: a square. Color the 2 squares blue.",
+   "2 long, 2 short sides: a rectangle. Color the 2 rectangles green.",
+   "Round, no corners: a circle. Color the 2 circles yellow.",
+   "So triangles are red, squares blue, rectangles green, circles yellow."
+  ],
+  "why": "The sides give each shape its name, so the turned square is still blue.",
+  "say": [
+   "Sides give the name.",
+   "Turning does not change it.",
+   "Count the sides, then color."
+  ],
+  "answer": "The 2 triangles are red, the 2 squares blue, the 2 rectangles green and the 2 circles yellow."
+ },
+ "youdo-6": {
+  "goal": "We find: how many sides the long thin shape has, and its name.",
+  "steps": [
+   "The shape is long and on its side. Count the sides.",
+   "Trace each side once: 1, 2, 3.",
+   "Write 3.",
+   "3 sides is not a rectangle. A rectangle has 4 sides.",
+   "So it has 3 sides. It is a triangle. Circle triangle."
+  ],
+  "why": "It has 3 straight sides, so it is a triangle, even when long and thin.",
+  "say": [
+   "A long thin triangle",
+   "is still a triangle.",
+   "It has 3 sides."
+  ],
+  "answer": "It has 3 sides. It is a triangle."
+ },
+ "youdo-7": {
+  "goal": "We decide: is Tiny right that the turned shape is not a square? Circle True or False.",
+  "steps": [
+   "Count the sides: 1, 2, 3, 4. Write 4.",
+   "Check: all 4 sides are the same length.",
+   "Turning does not change the shape. It is a square.",
+   "Tiny is not right.",
+   "So circle False."
+  ],
+  "why": "It has 4 sides, all the same length, so it is a square in any turn.",
+  "say": [
+   "Turning does not change the name.",
+   "4 sides, all the same.",
+   "It is a square."
+  ],
+  "answer": "False: it is a square, with 4 sides all the same."
+ },
+ "youdo-8": {
+  "goal": "We find: the flat shape on the cube.",
+  "steps": [
+   "Look at one flat face of the cube.",
+   "Trace its edges. Count the sides: 1, 2, 3, 4.",
+   "Check: the 4 sides are all the same length.",
+   "So the face is a square. Circle the word square."
+  ],
+  "why": "A face of the cube has 4 sides, all the same, so it is a square.",
+  "say": [
+   "The faces of a cube",
+   "are squares.",
+   "I see a square."
+  ],
+  "answer": "The flat shape on the cube is a square."
+ },
+ "warm-0": {
+  "goal": "We find: 3 + 2 = ?",
+  "steps": [
+   "Count the red counters: 3.",
+   "Keep counting the blue: 4, 5.",
+   "So 3 + 2 = 5."
+  ],
+  "why": "3 and 2 more make 5.",
+  "say": [
+   "3 and 2 more.",
+   "I count them all.",
+   "3 + 2 = 5."
+  ],
+  "answer": "3 + 2 = 5."
+ },
+ "warm-1": {
+  "goal": "We find: how many counters?",
+  "steps": [
+   "The top row is full: 5.",
+   "Count on along the bottom row: 6, 7, 8.",
+   "So there are 8 counters."
+  ],
+  "why": "5 on top and 3 more on the bottom make 8.",
+  "say": [
+   "The top row is 5.",
+   "Count on along the bottom.",
+   "There are 8 counters."
+  ],
+  "answer": "There are 8 counters."
+ }
+}

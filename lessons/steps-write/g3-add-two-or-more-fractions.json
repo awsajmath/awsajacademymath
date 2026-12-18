@@ -1,0 +1,18 @@
+{
+ "pre-1": {
+  "goal": "We find: how many equal parts, and how many are shaded.",
+  "steps": [
+   "Count all the equal parts: 7.",
+   "Count the shaded parts: 2.",
+   "So there are 7 equal parts, and 2 are shaded (2/7)."
+  ],
+  "why": "The whole has 7 equal parts and 2 of them are shaded, so it shows 2/7.",
+  "say": [
+   "The denominator is",
+   "the number of equal parts.",
+   "7 equal parts.",
+   "2 are shaded."
+  ],
+  "answer": "There are 7 equal parts, and 2 are shaded."
+ }
+}

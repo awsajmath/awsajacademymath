@@ -1,0 +1,31 @@
+{
+ "warm-3": {
+  "goal": "We find: the total of 50 dh, 25 dh and 10 dh.",
+  "steps": [
+   "Start with the biggest coin: 50 dh.",
+   "Count on: 75, 85 dh.",
+   "So the total is 85 dh."
+  ],
+  "why": "50 + 25 + 10 = 85 dh.",
+  "say": [
+   "Biggest first.",
+   "Count on: 50, 75, 85.",
+   "It is 85 dh."
+  ],
+  "answer": "The total is 85 dh."
+ },
+ "warm-1": {
+  "goal": "We find: 7 tenths as a decimal.",
+  "steps": [
+   "Tenths go in the first place after the decimal point.",
+   "There are no ones, so write 0 in the ones place.",
+   "So 7 tenths = 0.7."
+  ],
+  "why": "7 tenths is 7 of 10 equal parts, less than 1 whole.",
+  "say": [
+   "Tenths come first after the point.",
+   "7 tenths is 0.7."
+  ],
+  "answer": "7 tenths = 0.7."
+ }
+}

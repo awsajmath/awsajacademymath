@@ -1,0 +1,196 @@
+{
+ "exit-0": {
+  "goal": "We find: the 2 missing shapes in the house.",
+  "steps": [
+   "Look at the model house.",
+   "Find the roof: a triangle on top.",
+   "Find the window: a circle.",
+   "Draw the triangle on top of the square.",
+   "Draw the circle window on the square.",
+   "So I drew a triangle roof on top and a circle window."
+  ],
+  "why": "The model has a triangle on top of the square and a circle window, so the copy needs them there.",
+  "say": [
+   "Same shape,",
+   "same place.",
+   "A triangle roof on top.",
+   "A circle window."
+  ],
+  "answer": "The missing shapes are a triangle roof on top and a circle window.",
+  "note": "The answer key is empty; the answer here is taken from the guide (a triangle roof on top and a circle window)."
+ },
+ "ido-0": {
+  "goal": "We find: what shapes we can see, and how they are arranged.",
+  "steps": [
+   "Point to the body. It has 4 sides: a rectangle.",
+   "Point to the head, next to the body: a circle.",
+   "Point to the ears and tail: 3 sides, triangles.",
+   "Point to the legs under the body: thin rectangles.",
+   "So: rectangle body, circle head, triangle ears and tail, thin rectangle legs."
+  ],
+  "why": "The body has 4 sides, the head is round, the ears and tail have 3 sides, and the legs are thin with 4 sides.",
+  "say": [
+   "A picture is made of shapes.",
+   "The body is a rectangle.",
+   "The head is a circle.",
+   "The ears are triangles."
+  ],
+  "answer": "The dog has a rectangle body, a circle head next to it, triangle ears and tail, and thin rectangle legs under the body."
+ },
+ "ido-1": {
+  "goal": "We find: how to copy the dog with the same shapes in the same places.",
+  "steps": [
+   "Put the rectangle body down first.",
+   "Put the circle head next to the body.",
+   "Put the thin rectangle legs under the body.",
+   "Add the triangle ears and tail. Turn them to match.",
+   "Check each shape: same shape, same place, same turn.",
+   "So my dog is the same as the model."
+  ],
+  "why": "Each shape is the same, in the same place and turned the same way as the model.",
+  "say": [
+   "Same shape, same place,",
+   "same turn.",
+   "I made a dog",
+   "with a rectangle, a circle, triangles."
+  ],
+  "answer": "My copy uses the same shapes in the same places, turned the same way."
+ },
+ "wedo-0": {
+  "goal": "We find: the shapes we can see in the flower.",
+  "steps": [
+   "Find the shape in the middle. It is round: a circle.",
+   "Dot each triangle around it. Count: 1, 2, 3, 4, 5, 6.",
+   "Look down at the stem. It is a long rectangle.",
+   "So I see 1 circle, 6 triangles and a long rectangle."
+  ],
+  "why": "The middle is round, each petal has 3 sides, and the stem has 4 sides, long and thin.",
+  "say": [
+   "I name and count the shapes.",
+   "A circle, 6 triangles,",
+   "a long rectangle."
+  ],
+  "answer": "The flower has a circle in the middle, 6 triangles around it and a long thin rectangle stem."
+ },
+ "wedo-1": {
+  "goal": "We find: how to copy the flower on top of the outline.",
+  "steps": [
+   "Put the circle on its outline first.",
+   "Put each triangle on its outline.",
+   "Turn each triangle until its sides fit.",
+   "Put the long rectangle on the stem outline.",
+   "So every shape fits its outline: circle, then triangles, then stem."
+  ],
+  "why": "A shape fits when its sides match the outline, so each piece sits in its own place.",
+  "say": [
+   "I turn each shape",
+   "to fit the outline.",
+   "The circle first,",
+   "then the triangles, then the stem."
+  ],
+  "answer": "Each shape sits on its outline: the circle first, then the triangles, then the stem."
+ },
+ "wedo-2": {
+  "goal": "We find: where the triangle goes in the boat.",
+  "steps": [
+   "Look at the model. Find the sail: a triangle.",
+   "Put the red shape down first, then the mast.",
+   "Is the sail above or below the red shape? Above.",
+   "Turn the triangle so its long side faces the mast.",
+   "So the triangle goes above the red shape, next to the mast."
+  ],
+  "why": "In the model the sail is above the red shape, next to the mast, so the copy must match.",
+  "say": [
+   "Same place, same turn.",
+   "The triangle goes",
+   "above the red shape."
+  ],
+  "answer": "The triangle goes above the red shape, next to the mast, with its long side facing the mast."
+ },
+ "wedo-3": {
+  "goal": "We decide: is my copy the same? What is different?",
+  "steps": [
+   "Look at the model. Look at the copy.",
+   "Check each shape: same shape, same place?",
+   "Check the top triangle. Model: points up. Copy: points down.",
+   "So it is not the same. The top triangle is turned."
+  ],
+  "why": "Every shape matches except the top triangle, which points down instead of up.",
+  "say": [
+   "I check the turn.",
+   "It is not the same.",
+   "The top triangle points down."
+  ],
+  "answer": "It is not the same: the top triangle points down, but on the model it points up."
+ },
+ "youdo-0": {
+  "goal": "We find: the copy that is the same as the model house.",
+  "steps": [
+   "Look at the model: square, triangle roof, circle window.",
+   "Check each copy: same shapes, same places?",
+   "The copy with a square window is not the same.",
+   "The copy on the right has a circle window, like the model.",
+   "So the house on the right is the same. Circle it."
+  ],
+  "why": "The house on the right has the same shapes in the same places, with a circle window like the model.",
+  "say": [
+   "Same shapes, same places.",
+   "The same house",
+   "is on the right."
+  ],
+  "answer": "The house on the right is the same as the model."
+ },
+ "youdo-1": {
+  "goal": "We find: the colors for the shapes in the copy.",
+  "steps": [
+   "Look at the model. Find the bottom: red.",
+   "Color the bottom of the copy red.",
+   "Find the mast: brown. Color it brown.",
+   "Find the sail: yellow. Color it yellow.",
+   "So: red bottom, brown mast, yellow sail."
+  ],
+  "why": "Each shape in the copy gets the same color as that shape in the model.",
+  "say": [
+   "Same shape, same color.",
+   "The bottom is red.",
+   "The mast is brown.",
+   "The sail is yellow."
+  ],
+  "answer": "The bottom is red, the mast is brown and the sail is yellow, like the model."
+ },
+ "youdo-2": {
+  "goal": "We find: the copy that is the same as the model rocket.",
+  "steps": [
+   "Look at the model rocket. The top triangle points up.",
+   "Check each copy: the top, the sides, the window.",
+   "One copy has the top triangle turned. Not the same.",
+   "One copy has a shape missing. Not the same.",
+   "The middle rocket has every shape, turned the same way.",
+   "So the middle rocket is the same. Circle it."
+  ],
+  "why": "The middle rocket has every shape in the same place, with the tip pointing up like the model.",
+  "say": [
+   "I check the turn.",
+   "The tip points the same way.",
+   "The same rocket is in the middle."
+  ],
+  "answer": "The middle rocket is the same as the model."
+ },
+ "youdo-3": {
+  "goal": "We find: the missing shape, and draw it.",
+  "steps": [
+   "Look at the model dog.",
+   "Find the part that is missing: the head.",
+   "The head on the model is a circle.",
+   "Draw a circle at the top, next to the body.",
+   "So the missing shape is a circle for the head."
+  ],
+  "why": "On the model the head is a circle at the top next to the body, so the copy needs it there.",
+  "say": [
+   "Same shape, same place.",
+   "The head is a circle",
+   "at the top."
+  ],
+  "answer": "The missing shape is a circle for the head, at the top next to the body."
+ }
+}

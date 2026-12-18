@@ -1,0 +1,49 @@
+{
+ "warm-1": {
+  "goal": "We find: how many vertices the shape has.",
+  "steps": [
+   "A vertex is where 2 sides meet.",
+   "Put a dot on each vertex.",
+   "Count the dots once: 1, 2, 3, 4, 5, 6.",
+   "So the shape has 6 vertices. It is a hexagon."
+  ],
+  "why": "It has 6 vertices where its 6 sides meet, so it is a hexagon.",
+  "say": [
+   "A vertex is where",
+   "2 sides meet.",
+   "It has 6 vertices."
+  ],
+  "answer": "The shape has 6 vertices, so it is a hexagon."
+ },
+ "warm-2": {
+  "goal": "We find: the total of 50 dh, 10 dh and 5 dh.",
+  "steps": [
+   "Start with the biggest coin: 50 dh.",
+   "Count on: 60, 65 dh.",
+   "So the total is 65 dh."
+  ],
+  "why": "50 + 10 + 5 = 65 dh.",
+  "say": [
+   "Biggest first.",
+   "Count on: 50, 60, 65.",
+   "It is 65 dh."
+  ],
+  "answer": "The total is 65 dh."
+ },
+ "pre-2": {
+  "goal": "We find: 72 = 70 + ?",
+  "steps": [
+   "The whole is 72. One part is 70.",
+   "70 is the tens part.",
+   "The other part is the ones digit.",
+   "So 72 = 70 + 2."
+  ],
+  "why": "72 is 7 tens and 2 ones. 70 + 2 = 72.",
+  "say": [
+   "The whole is 72.",
+   "One part is 70.",
+   "The other part is 2."
+  ],
+  "answer": "72 = 70 + 2."
+ }
+}

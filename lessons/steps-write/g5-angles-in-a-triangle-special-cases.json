@@ -1,0 +1,34 @@
+{
+ "pre-1": {
+  "goal": "We find: 180 − 40 = ?",
+  "steps": [
+   "180 is 18 tens. 40 is 4 tens.",
+   "Think 18 − 4 = 14.",
+   "14 tens is 140.",
+   "So 180 − 40 = 140."
+  ],
+  "why": "18 − 4 = 14, so 18 tens − 4 tens = 14 tens.",
+  "say": [
+   "180 is 18 tens.",
+   "40 is 4 tens.",
+   "18 − 4 = 14.",
+   "180 − 40 = 140."
+  ],
+  "answer": "180 − 40 = 140."
+ },
+ "warm-1": {
+  "goal": "We find: 4 kg = ? g.",
+  "steps": [
+   "1 kg = 1,000 g.",
+   "kg to g is big to small, so multiply.",
+   "So 4 kg = 4 × 1,000 = 4,000 g."
+  ],
+  "why": "Each kg is 1,000 g. Check: 4,000 ÷ 1,000 = 4.",
+  "say": [
+   "1 kg = 1,000 g.",
+   "Big to small: multiply.",
+   "4 kg = 4,000 g."
+  ],
+  "answer": "4 kg = 4,000 g."
+ }
+}

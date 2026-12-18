@@ -1,0 +1,79 @@
+{
+ "warm-2": {
+  "goal": "We find: 5, 10, 15, ?",
+  "steps": [
+   "Each number is 5 more.",
+   "Start at 15. Jump +5.",
+   "15 + 5 = 20.",
+   "So the next number is 20."
+  ],
+  "why": "20 is 5 more than 15.",
+  "say": [
+   "Count in 5s: add 5 each time.",
+   "5, 10, 15, 20."
+  ],
+  "answer": "The next number is 20."
+ },
+ "warm-3": {
+  "goal": "We find: 6, 5, 4, ?",
+  "steps": [
+   "Count back. Each number is 1 less.",
+   "Start at 4. Jump −1.",
+   "4 − 1 = 3.",
+   "So the next number is 3."
+  ],
+  "why": "3 is 1 less than 4.",
+  "say": [
+   "Counting back, each is 1 less.",
+   "6, 5, 4, 3."
+  ],
+  "answer": "The next number is 3."
+ },
+ "warm-1": {
+  "goal": "We find: which shape is the square.",
+  "steps": [
+   "Look at each shape.",
+   "Run your finger along each side. Count the sides.",
+   "The shape in the middle has 4 straight sides.",
+   "Check: the 4 sides are all the same length.",
+   "So the square is in the middle. Circle it."
+  ],
+  "why": "It has 4 straight sides, all the same length, so it is a square.",
+  "say": [
+   "A square has 4 sides.",
+   "The sides are all the same.",
+   "The square is in the middle."
+  ],
+  "answer": "The square is in the middle."
+ },
+ "warm-0": {
+  "goal": "We find: how many stars?",
+  "steps": [
+   "Touch each star once.",
+   "Say 1 number for each: 1, 2, 3, 4, 5, 6, 7.",
+   "So there are 7 stars."
+  ],
+  "why": "One touch, one number. The last number we said was 7.",
+  "say": [
+   "Touch each star once.",
+   "Say 1 number for each.",
+   "There are 7 stars."
+  ],
+  "answer": "There are 7 stars."
+ },
+ "pre-1": {
+  "goal": "We find: how many counters?",
+  "steps": [
+   "The top row is full: 5.",
+   "Count on along the bottom row: 6.",
+   "So there are 6 counters."
+  ],
+  "why": "5 on top and 1 more on the bottom make 6.",
+  "say": [
+   "The top row is 5.",
+   "Count on along the bottom.",
+   "There are 6 counters."
+  ],
+  "answer": "There are 6 counters."
+ }
+}

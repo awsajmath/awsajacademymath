@@ -1,0 +1,34 @@
+{
+ "pre-2": {
+  "goal": "We find: 8 − 3 = ?",
+  "steps": [
+   "Show 8 on the ten frame.",
+   "Take away 3.",
+   "Count what is left: 1, 2, 3, 4, 5.",
+   "So 8 − 3 = 5."
+  ],
+  "why": "8 take away 3 leaves 5. Check: 5 + 3 = 8.",
+  "say": [
+   "8 take away 3.",
+   "Count what is left.",
+   "8 − 3 = 5."
+  ],
+  "answer": "8 − 3 = 5."
+ },
+ "warm-2": {
+  "goal": "We find: the total of QR 10, QR 5, 50 dh and 25 dh.",
+  "steps": [
+   "Count on the notes: QR 10, QR 15.",
+   "Then count on the coins in dirhams: 50, 75 dh.",
+   "So the total is QR 15 and 75 dh."
+  ],
+  "why": "The notes make QR 15 and the coins make 75 dh.",
+  "say": [
+   "Notes first.",
+   "The notes make QR 15.",
+   "The coins make 75 dh.",
+   "It is QR 15 and 75 dh."
+  ],
+  "answer": "The total is QR 15 and 75 dh."
+ }
+}

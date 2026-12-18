@@ -1,0 +1,326 @@
+{
+ "exit-0": {
+  "goal": "We find: the fraction when we split the square in half and shade 1 part.",
+  "steps": [
+   "Draw 1 line through the middle of the square.",
+   "Check: 2 equal parts.",
+   "Shade 1 part.",
+   "Write 2 on the bottom and 1 on top.",
+   "So 1/2 (one half) is shaded."
+  ],
+  "why": "1 of the 2 equal parts is shaded, so it is 1/2.",
+  "say": [
+   "2 equal parts.",
+   "I shade 1 part.",
+   "It is one half: 1/2."
+  ],
+  "answer": "The fraction is 1/2 (one half).",
+  "note": "The answer key is empty; the answer 1/2 is from the guide."
+ },
+ "exit-1": {
+  "goal": "We decide: is one half shaded? We explain why.",
+  "steps": [
+   "Look at the 2 parts.",
+   "Are they the same size? No.",
+   "Halves must be equal parts.",
+   "So circle No. The parts are not equal."
+  ],
+  "why": "The 2 parts are not the same size, so they are not halves.",
+  "say": [
+   "Halves must be equal parts.",
+   "The parts are not equal.",
+   "I circle No."
+  ],
+  "answer": "No, one half is not shaded, because the parts are not equal."
+ },
+ "ido-0": {
+  "goal": "We decide: is one half shaded?",
+  "steps": [
+   "Count the parts: 2.",
+   "Are they the same size? Yes, they are equal.",
+   "Count the shaded parts: 1.",
+   "So circle Yes. One half is shaded."
+  ],
+  "why": "1 of 2 equal parts is shaded, so it is one half.",
+  "say": [
+   "2 equal parts.",
+   "1 part is shaded.",
+   "I circle Yes."
+  ],
+  "answer": "Yes, one half is shaded: 1 of 2 equal parts."
+ },
+ "ido-1": {
+  "goal": "We find: the fraction that is shaded.",
+  "steps": [
+   "Count the equal parts: 2.",
+   "Write 2 on the bottom.",
+   "Count the shaded parts: 1.",
+   "Write 1 on top.",
+   "So 1/2 (one half) is shaded."
+  ],
+  "why": "1 of the 2 equal parts is shaded, so it is 1/2.",
+  "say": [
+   "The bottom number is equal parts.",
+   "The top is shaded parts.",
+   "It is one half: 1/2."
+  ],
+  "answer": "1/2 (one half) is shaded."
+ },
+ "ido-2": {
+  "goal": "We decide: is one half shaded?",
+  "steps": [
+   "Count the parts: 2.",
+   "Are they the same size? No.",
+   "2 parts that are not equal are not halves.",
+   "So circle No. The 2 parts are not equal."
+  ],
+  "why": "The 2 parts are not the same size, so they are not halves.",
+  "say": [
+   "Halves must be equal parts.",
+   "The 2 parts are not equal.",
+   "I circle No."
+  ],
+  "answer": "No, one half is not shaded, because the 2 parts are not equal."
+ },
+ "pre-0": {
+  "goal": "We decide: are the 2 parts equal?",
+  "steps": [
+   "Look at the 2 parts.",
+   "Fold in your head: do they match?",
+   "Yes, they are the same size.",
+   "So the 2 parts are equal. Circle equal."
+  ],
+  "why": "The 2 parts are the same size, so they are equal.",
+  "say": [
+   "Equal parts are the same size.",
+   "The 2 parts are equal."
+  ],
+  "answer": "Yes, the 2 parts are equal."
+ },
+ "warm-1": {
+  "goal": "We find: how many equal parts.",
+  "steps": [
+   "Look at the square.",
+   "Count the parts, not the lines: 1, 2, 3.",
+   "Check: the parts are the same size.",
+   "So there are 3 equal parts."
+  ],
+  "why": "The square has 3 parts that are the same size.",
+  "say": [
+   "Equal parts are the same size.",
+   "There are 3 equal parts."
+  ],
+  "answer": "There are 3 equal parts."
+ },
+ "wedo-0": {
+  "goal": "We find: all the shapes that show one half.",
+  "steps": [
+   "One half is 1 of 2 equal parts.",
+   "A: 2 equal parts, 1 shaded. Yes.",
+   "B: 2 equal parts, 1 shaded. Yes.",
+   "C: 3 parts. No.",
+   "So circle A and B. Do not circle C."
+  ],
+  "why": "A and B each have 1 of 2 equal parts shaded; C has 3 parts.",
+  "say": [
+   "Half: 1 of 2 equal parts.",
+   "I circle A and B.",
+   "C has 3 parts."
+  ],
+  "answer": "A and B show one half."
+ },
+ "wedo-1": {
+  "goal": "We find: how to color one half of the square.",
+  "steps": [
+   "Count the equal parts of the square: 2.",
+   "Color 1 part.",
+   "So 1 of the 2 equal parts is colored: one half."
+  ],
+  "why": "One half is 1 of 2 equal parts, so we color just 1 part.",
+  "say": [
+   "Half: 1 of 2 equal parts.",
+   "I color 1 of the 2 parts."
+  ],
+  "answer": "Color 1 of the 2 equal parts."
+ },
+ "wedo-2": {
+  "goal": "We find: the other half of the house.",
+  "steps": [
+   "Find the red line. It is the fold line.",
+   "Count the squares from the line to each corner.",
+   "Draw the same on the other side of the line.",
+   "Check: both halves match.",
+   "So the matching half goes on the right of the red line."
+  ],
+  "why": "Halves match in size and shape, so the new half is the first half flipped on the red line.",
+  "say": [
+   "The other half is the same.",
+   "It is flipped on the line.",
+   "I draw a matching half."
+  ],
+  "answer": "Draw a matching half on the right of the red line."
+ },
+ "wedo-3": {
+  "goal": "We decide: is Tiny's idea, “I shaded the bigger half,” true or false?",
+  "steps": [
+   "Look at the 2 parts. One part is bigger.",
+   "Halves are always equal.",
+   "Unequal parts are not halves.",
+   "So circle False. There is no bigger half."
+  ],
+  "why": "Halves are always the same size, so one half cannot be bigger.",
+  "say": [
+   "Halves are always equal.",
+   "There is no bigger half.",
+   "I circle False."
+  ],
+  "answer": "False: halves are equal, so there is no bigger half."
+ },
+ "youdo-0": {
+  "goal": "We decide: is one half of the kite shaded?",
+  "steps": [
+   "Count the parts: 2.",
+   "Are they equal? Yes, the line splits the kite equally.",
+   "Count the shaded parts: 1.",
+   "So circle Yes. One half is shaded."
+  ],
+  "why": "The kite has 2 equal parts and 1 is shaded, so it is one half.",
+  "say": [
+   "Half: 1 of 2 equal parts.",
+   "1 of 2 equal parts is shaded.",
+   "I circle Yes."
+  ],
+  "answer": "Yes, one half is shaded."
+ },
+ "youdo-1": {
+  "goal": "We find: how to color one half of the circle.",
+  "steps": [
+   "Count the equal parts of the circle: 2.",
+   "Color just 1 part.",
+   "So 1 of the 2 equal parts is colored: one half."
+  ],
+  "why": "One half is 1 of 2 equal parts, so we color just 1 part of the circle.",
+  "say": [
+   "Half: 1 of 2 equal parts.",
+   "I color 1 of the 2 parts."
+  ],
+  "answer": "Color 1 of the 2 equal parts."
+ },
+ "youdo-2": {
+  "goal": "We find: the fraction that is shaded.",
+  "steps": [
+   "Count the equal parts: 2.",
+   "Write 2 on the bottom.",
+   "Count the shaded parts: 1.",
+   "Write 1 on top.",
+   "So 1/2 (one half) is shaded."
+  ],
+  "why": "1 of the 2 equal parts is shaded, so it is 1/2.",
+  "say": [
+   "Bottom: the equal parts.",
+   "Top: the shaded parts.",
+   "It is one half: 1/2."
+  ],
+  "answer": "1/2 (one half) is shaded."
+ },
+ "youdo-3": {
+  "goal": "We find: how much is shaded.",
+  "steps": [
+   "Count the equal parts: 2.",
+   "Count the shaded parts: 1.",
+   "1 of 2 equal parts is one half.",
+   "Read every choice. Find one half.",
+   "So circle one half."
+  ],
+  "why": "1 of the 2 equal parts is shaded, so it is one half, not one whole.",
+  "say": [
+   "2 equal parts.",
+   "1 part is shaded.",
+   "It is one half."
+  ],
+  "answer": "One half is shaded."
+ },
+ "youdo-4": {
+  "goal": "We decide: is one half shaded?",
+  "steps": [
+   "Count the parts: 3.",
+   "Halves need 2 equal parts.",
+   "3 parts are not halves.",
+   "So circle No. There are 3 parts, not 2."
+  ],
+  "why": "There are 3 parts, and a half is 1 of 2 equal parts.",
+  "say": [
+   "Half: 1 of 2 equal parts.",
+   "There are 3 parts, not 2.",
+   "I circle No."
+  ],
+  "answer": "No, one half is not shaded, because there are 3 parts, not 2 equal parts.",
+  "note": "The guide's concrete/visual access says to fold on the line and find 2 parts that do not match, but the key and teaching point say the shape has 3 parts; the steps follow the key."
+ },
+ "youdo-5": {
+  "goal": "We find: where to draw 1 line to split the rectangle in half.",
+  "steps": [
+   "Find the middle of the rectangle.",
+   "Use a ruler. Draw 1 line through the middle.",
+   "Check: the 2 parts are the same size.",
+   "So 1 line through the middle splits the rectangle in half."
+  ],
+  "why": "A line through the middle makes 2 equal parts, and 2 equal parts are halves.",
+  "say": [
+   "1 line through the middle",
+   "makes 2 equal parts.",
+   "I draw 1 line."
+  ],
+  "answer": "Draw 1 line through the middle of the rectangle."
+ },
+ "youdo-6": {
+  "goal": "We find: the other half of the triangle.",
+  "steps": [
+   "Find the red line.",
+   "Count the squares from the line to the corner.",
+   "Draw the same on the right of the line.",
+   "Check: both halves match.",
+   "So the matching half goes on the right of the red line."
+  ],
+  "why": "Halves match in size and shape, so the new half is the first half flipped on the red line.",
+  "say": [
+   "The other half is the same.",
+   "It is flipped on the line.",
+   "I draw a matching half."
+  ],
+  "answer": "Draw a matching half on the right of the red line."
+ },
+ "youdo-7": {
+  "goal": "We find: how many is one half of 8 cubes.",
+  "steps": [
+   "Count the cubes: 8.",
+   "Share them onto 2 plates, 1 at a time.",
+   "Keep going until all 8 are on the plates.",
+   "Count the cubes on 1 plate: 4.",
+   "So one half of 8 is 4."
+  ],
+  "why": "8 cubes shared onto 2 plates makes 4 on each plate, so one half of 8 is 4.",
+  "say": [
+   "Half: share into 2 equal groups.",
+   "8 onto 2 plates is 4 each.",
+   "One half of 8 is 4."
+  ],
+  "answer": "One half of 8 is 4."
+ },
+ "warm-0": {
+  "goal": "We find: 14 − 6 = ?",
+  "steps": [
+   "Start at 14.",
+   "Jump back 4 to 10. 6 is 4 and 2.",
+   "10 − 2 = 8.",
+   "So 14 − 6 = 8."
+  ],
+  "why": "We jumped back to 10 first. Check: 8 + 6 = 14.",
+  "say": [
+   "Jump back 4 to 10.",
+   "2 more back is 8.",
+   "14 − 6 = 8."
+  ],
+  "answer": "14 − 6 = 8."
+ }
+}

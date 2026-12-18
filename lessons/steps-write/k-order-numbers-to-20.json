@@ -1,0 +1,49 @@
+{
+ "warm-1": {
+  "goal": "We find: which shape is the triangle.",
+  "steps": [
+   "Look at each shape.",
+   "Run your finger along each side. Count the sides.",
+   "The shape in the middle has 3 straight sides.",
+   "So the triangle is in the middle. Circle it."
+  ],
+  "why": "It has 3 straight sides and 3 corners, so it is a triangle.",
+  "say": [
+   "A triangle has 3 sides.",
+   "It has 3 corners.",
+   "The triangle is in the middle."
+  ],
+  "answer": "The triangle is in the middle."
+ },
+ "warm-0": {
+  "goal": "We find: how many dots?",
+  "steps": [
+   "Touch each dot once.",
+   "Say 1 number for each: 1, 2, 3, 4, 5, 6.",
+   "So there are 6 dots."
+  ],
+  "why": "One touch, one number. The last number we said was 6.",
+  "say": [
+   "Touch each dot once.",
+   "Say 1 number for each.",
+   "There are 6 dots."
+  ],
+  "answer": "There are 6 dots."
+ },
+ "pre-1": {
+  "goal": "We find: the number on the ten frames.",
+  "steps": [
+   "The full frame is 10.",
+   "Count on the counters from 10.",
+   "So 10 and 9 more is 19."
+  ],
+  "why": "1 ten is 10. 9 more ones make 19.",
+  "say": [
+   "The full frame is 10.",
+   "Then count on the ones.",
+   "10 and 9 more is 19."
+  ],
+  "answer": "10 and 9 more is 19.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ }
+}

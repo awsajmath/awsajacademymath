@@ -1,0 +1,48 @@
+{
+ "pre-0": {
+  "goal": "We find: 2, 4, 6, ?",
+  "steps": [
+   "Count in 2s. Each step adds 2.",
+   "Start at 6. Jump +2.",
+   "6 + 2 = 8.",
+   "So 2, 4, 6, 8."
+  ],
+  "why": "8 is 2 more than 6.",
+  "say": [
+   "Each step adds 2.",
+   "2, 4, 6, 8."
+  ],
+  "answer": "The next number is 8."
+ },
+ "warm-2": {
+  "goal": "We find: how many vertices a quadrilateral has.",
+  "steps": [
+   "A vertex is a corner, where 2 sides meet.",
+   "Put a dot on one vertex to start.",
+   "Touch each vertex once: 1, 2, 3, 4.",
+   "Count only the vertices, not the sides.",
+   "So a quadrilateral has 4 vertices."
+  ],
+  "why": "A quadrilateral has 4 sides, and they meet at 4 vertices.",
+  "say": [
+   "A vertex is a corner.",
+   "I touch each vertex once.",
+   "A quadrilateral has 4 vertices."
+  ],
+  "answer": "A quadrilateral has 4 vertices."
+ },
+ "pre-1": {
+  "goal": "We find: 5 + 5 = ?",
+  "steps": [
+   "Start at 5.",
+   "Count on 5: 6, 7, 8, 9, 10.",
+   "So 5 + 5 = 10."
+  ],
+  "why": "5 and 5 make 10. They fill the ten frame.",
+  "say": [
+   "5 and 5 make 10.",
+   "5 + 5 = 10."
+  ],
+  "answer": "5 + 5 = 10."
+ }
+}

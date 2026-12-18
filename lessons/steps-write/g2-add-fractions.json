@@ -1,0 +1,53 @@
+{
+ "pre-1": {
+  "goal": "We find: what fraction of the bar is shaded.",
+  "steps": [
+   "Count all the equal parts in the bar: 5.",
+   "5 is the denominator (bottom number).",
+   "Count the shaded parts: 4.",
+   "4 is the numerator (top number).",
+   "So 4/5 (4 fifths) of the bar is shaded."
+  ],
+  "why": "4 of the 5 equal parts are shaded, so it is 4/5.",
+  "say": [
+   "The denominator is all the parts.",
+   "The numerator is the shaded parts.",
+   "4 of 5 parts.",
+   "It is 4/5."
+  ],
+  "answer": "4/5 (4 fifths) of the bar is shaded."
+ },
+ "pre-2": {
+  "goal": "We find: how to shade 3 sevenths of the bar.",
+  "steps": [
+   "Count the equal parts in the bar: 7.",
+   "3/7: the denominator (bottom number) 7 is all the parts.",
+   "The numerator (top number) 3 says shade 3 parts.",
+   "Shade any 3 of the 7 parts.",
+   "Count the shaded parts to check: 3.",
+   "So 3 of the 7 parts are shaded: that is 3/7."
+  ],
+  "why": "3/7 means 3 of 7 equal parts, so we shade 3 of the 7 parts.",
+  "say": [
+   "The numerator says how many to shade.",
+   "The bar has 7 parts.",
+   "I shade 3 of the 7 parts."
+  ],
+  "answer": "Any 3 of the 7 parts are shaded."
+ },
+ "warm-2": {
+  "goal": "We find: the total of 50 dh, 10 dh, 10 dh, 5 dh and 1 dh.",
+  "steps": [
+   "Start with the biggest coin: 50 dh.",
+   "Count on: 60, 70, 75, 76 dh.",
+   "So the total is 76 dirhams."
+  ],
+  "why": "50 + 10 + 10 + 5 + 1 = 76 dirhams.",
+  "say": [
+   "Biggest first.",
+   "Count on: 50, 60, 70, 75, 76.",
+   "It is 76 dirhams."
+  ],
+  "answer": "The total is 76 dirhams."
+ }
+}

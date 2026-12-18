@@ -1,0 +1,18 @@
+{
+ "pre-0": {
+  "goal": "We find: how many eighths are shaded.",
+  "steps": [
+   "Count all the equal parts: 8. Each part is 1 eighth.",
+   "Count the shaded parts: 1 eighth, 2 eighths, 3 eighths.",
+   "The numerator is 3. The denominator is 8.",
+   "So 3 eighths (3/8) are shaded."
+  ],
+  "why": "3 of the 8 equal parts are shaded, so it is 3 eighths.",
+  "say": [
+   "I count the unit fractions.",
+   "1 eighth, 2 eighths, 3 eighths.",
+   "3 eighths are shaded."
+  ],
+  "answer": "3 eighths (3/8) are shaded."
+ }
+}

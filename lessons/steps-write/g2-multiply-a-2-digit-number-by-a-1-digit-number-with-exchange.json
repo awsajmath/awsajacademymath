@@ -1,0 +1,17 @@
+{
+ "warm-2": {
+  "goal": "We find: the total of 50 dh, 25 dh and 5 dh.",
+  "steps": [
+   "Start with the biggest coin: 50 dh.",
+   "Count on: 75, 80 dh.",
+   "So the total is 80 dirhams."
+  ],
+  "why": "50 + 25 + 5 = 80 dirhams.",
+  "say": [
+   "Biggest first.",
+   "Count on: 50, 75, 80.",
+   "It is 80 dirhams."
+  ],
+  "answer": "The total is 80 dirhams."
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "warm-3": {
+  "goal": "We find: 1 kg = ? g.",
+  "steps": [
+   "Think of 1 kg as 10 equal parts of 100 g.",
+   "Count the parts in 100s.",
+   "So 1 kg = 1,000 g."
+  ],
+  "why": "Kilo means 1,000, so 1 kg = 1,000 g.",
+  "say": [
+   "1 kg = 1,000 g.",
+   "Kilo means 1,000."
+  ],
+  "answer": "1 kg = 1,000 g."
+ },
+ "pre-0": {
+  "goal": "We find: 1 liter = ? milliliters.",
+  "steps": [
+   "Think of 1 L as 10 equal parts of 100 mL.",
+   "Count the parts in 100s.",
+   "So 1 liter = 1,000 milliliters."
+  ],
+  "why": "Milli means one thousandth: 1,000 mL fill 1 L.",
+  "say": [
+   "How many milliliters in 1 liter?",
+   "1 liter = 1,000 milliliters."
+  ],
+  "answer": "1 liter = 1,000 milliliters."
+ }
+}

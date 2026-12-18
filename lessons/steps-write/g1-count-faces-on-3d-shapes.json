@@ -1,0 +1,32 @@
+{
+ "warm-0": {
+  "goal": "We find: 8 + 2 = ?",
+  "steps": [
+   "Start at 8.",
+   "Count on 2: 9, 10.",
+   "So 8 + 2 = 10."
+  ],
+  "why": "8 and 2 make 10. They fill the ten frame.",
+  "say": [
+   "8 and 2 make 10.",
+   "8 + 2 = 10."
+  ],
+  "answer": "8 + 2 = 10."
+ },
+ "warm-1": {
+  "goal": "We find: the number the tens and ones show.",
+  "steps": [
+   "Count the tens in 10s: 10, 20, 30, 40.",
+   "Count on the cubes from 40.",
+   "So 4 tens is 40. 6 more ones: 46."
+  ],
+  "why": "4 tens is 40. 6 more ones make 46.",
+  "say": [
+   "Count the tens in 10s.",
+   "Then count on the ones.",
+   "4 tens and 6 ones is 46."
+  ],
+  "answer": "4 tens and 6 ones is 46.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ }
+}

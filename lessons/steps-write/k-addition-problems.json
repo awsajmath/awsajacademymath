@@ -1,0 +1,65 @@
+{
+ "warm-1": {
+  "goal": "We find: which shape is the triangle.",
+  "steps": [
+   "Look at each shape.",
+   "Run your finger along each side. Count the sides.",
+   "The shape in the middle has 3 straight sides.",
+   "So the triangle is in the middle. Circle it."
+  ],
+  "why": "It has 3 straight sides and 3 corners, so it is a triangle.",
+  "say": [
+   "A triangle has 3 sides.",
+   "It has 3 corners.",
+   "The triangle is in the middle."
+  ],
+  "answer": "The triangle is in the middle."
+ },
+ "pre-2": {
+  "goal": "We find: 7 + 2 = ?",
+  "steps": [
+   "Count the red counters: 7.",
+   "Keep counting the blue: 8, 9.",
+   "So 7 + 2 = 9."
+  ],
+  "why": "7 and 2 more make 9.",
+  "say": [
+   "7 and 2 more.",
+   "I count them all.",
+   "7 + 2 = 9."
+  ],
+  "answer": "7 + 2 = 9."
+ },
+ "warm-0": {
+  "goal": "We find: how many balls?",
+  "steps": [
+   "Touch each ball once.",
+   "Say 1 number for each: 1, 2, 3, 4, 5, 6.",
+   "Keep going: 7, 8, 9.",
+   "So there are 9 balls."
+  ],
+  "why": "One touch, one number. The last number we said was 9.",
+  "say": [
+   "Touch each ball once.",
+   "Say 1 number for each.",
+   "There are 9 balls."
+  ],
+  "answer": "There are 9 balls."
+ },
+ "pre-1": {
+  "goal": "We find: how many in all, 4 red and 3 yellow.",
+  "steps": [
+   "The parts are 4 red and 3 yellow.",
+   "Count the red: 1, 2, 3, 4.",
+   "Count on the yellow: 5, 6, 7.",
+   "So there are 7 in all."
+  ],
+  "why": "4 and 3 make 7. The whole is both colors.",
+  "say": [
+   "Count the red: 4.",
+   "Count on the yellow.",
+   "There are 7 in all."
+  ],
+  "answer": "There are 7 in all."
+ }
+}

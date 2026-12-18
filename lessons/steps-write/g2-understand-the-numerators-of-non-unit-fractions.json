@@ -1,0 +1,356 @@
+{
+ "exit-0": {
+  "goal": "We find: the fraction that is shaded.",
+  "steps": [
+   "The shape has 7 equal parts. The denominator (bottom number) is 7.",
+   "5 parts are shaded. The numerator (top number) is 5.",
+   "So 5/7 is shaded."
+  ],
+  "why": "5 of the 7 equal parts are shaded, so it is 5/7.",
+  "say": [
+   "The numerator counts the shaded parts.",
+   "7 equal parts, 5 shaded.",
+   "It is 5/7."
+  ],
+  "answer": "5/7 (5 sevenths) is shaded.",
+  "note": "Answer key is empty; the answer comes from the guide (5 sevenths)."
+ },
+ "exit-1": {
+  "goal": "We find: how many groups of 1/6 make 5/6.",
+  "steps": [
+   "Each sixth part is 1/6.",
+   "The numerator (top number) of 5/6 is 5.",
+   "The numerator says how many groups of 1/6.",
+   "So 5/6 is 5 groups of 1/6."
+  ],
+  "why": "5/6 has numerator 5, so it is 5 parts of 1/6.",
+  "say": [
+   "The numerator says how many groups.",
+   "5/6 is 5 groups of 1/6."
+  ],
+  "answer": "5/6 is 5 groups of 1/6.",
+  "note": "Answer key is empty; the answer comes from the guide (5 groups)."
+ },
+ "ido-0": {
+  "goal": "We find: the fraction of the circle that is shaded.",
+  "steps": [
+   "Count all the equal parts: 3.",
+   "Write 3 as the denominator (bottom number).",
+   "Count the shaded parts: 2.",
+   "Write 2 as the numerator (top number).",
+   "So 3 equal parts, 2 are shaded: 2/3."
+  ],
+  "why": "2 of the 3 equal parts are shaded, so it is 2/3.",
+  "say": [
+   "The numerator counts the shaded parts.",
+   "3 equal parts.",
+   "2 are shaded.",
+   "It is 2/3."
+  ],
+  "answer": "3 equal parts, 2 are shaded: 2/3 (2 thirds) is shaded."
+ },
+ "ido-1": {
+  "goal": "We find: the fraction of the bar that is shaded.",
+  "steps": [
+   "Count all the equal parts: 5.",
+   "Write 5 as the denominator (bottom number).",
+   "Count the shaded parts: 2.",
+   "Write 2 as the numerator (top number).",
+   "So 5 equal parts, 2 are shaded: 2/5."
+  ],
+  "why": "2 of the 5 equal parts are shaded, so it is 2/5, 2 groups of 1/5.",
+  "say": [
+   "2/5 is 2 groups of 1/5.",
+   "5 equal parts.",
+   "2 are shaded.",
+   "It is 2/5."
+  ],
+  "answer": "5 equal parts, 2 are shaded: 2/5 (2 fifths) is shaded."
+ },
+ "ido-2": {
+  "goal": "We find: the non-unit fractions.",
+  "steps": [
+   "Look at the numerator (top number) of each fraction.",
+   "Numerator 1: a unit fraction. Do not circle it.",
+   "4/6: numerator 4, more than 1. Non-unit.",
+   "5/8: numerator 5, more than 1. Non-unit.",
+   "So 4/6: circle. 5/8: circle. Numerator 1: do not circle."
+  ],
+  "why": "4/6 and 5/8 have numerators more than 1, so they are non-unit fractions.",
+  "say": [
+   "A non-unit fraction has",
+   "a numerator more than 1.",
+   "I circle 4/6 and 5/8."
+  ],
+  "answer": "4/6 and 5/8 are the non-unit fractions.",
+  "note": "The card text does not list the fractions; only the two answers (4/6 and 5/8) are known from the key, so the steps treat the rest as numerator 1."
+ },
+ "pre-0": {
+  "goal": "We find: the fraction that is shaded.",
+  "steps": [
+   "Count all the equal parts: 4.",
+   "Write 4 as the denominator (bottom number).",
+   "1 part is shaded. Write 1 as the numerator (top number).",
+   "So 1/4 is shaded."
+  ],
+  "why": "1 of the 4 equal parts is shaded, so it is 1/4.",
+  "say": [
+   "1 of 4 equal parts",
+   "is 1/4.",
+   "1/4 is shaded."
+  ],
+  "answer": "1/4 (one fourth) is shaded."
+ },
+ "pre-1": {
+  "goal": "We find: how many equal parts are in the bar.",
+  "steps": [
+   "Touch each part. Count the spaces, not the lines.",
+   "Count: 1, 2, 3, 4, 5, 6.",
+   "So the bar has 6 equal parts."
+  ],
+  "why": "We counted the spaces, not the lines, and there are 6 of them.",
+  "say": [
+   "I count the parts,",
+   "not the lines.",
+   "The bar has 6 equal parts."
+  ],
+  "answer": "The bar has 6 equal parts."
+ },
+ "pre-2": {
+  "goal": "We decide: are the parts equal?",
+  "steps": [
+   "Count the parts: 3.",
+   "Look at the size of each part.",
+   "The parts are not the same size.",
+   "So the answer is No. The parts are not equal."
+  ],
+  "why": "The parts are not the same size, so they are not equal parts.",
+  "say": [
+   "Fractions need equal parts.",
+   "The parts are not equal.",
+   "I say No."
+  ],
+  "answer": "No, the parts are not equal."
+ },
+ "wedo-0": {
+  "goal": "We find: the fraction of the square that is shaded.",
+  "steps": [
+   "Count all the equal parts: 4.",
+   "Write 4 as the denominator (bottom number).",
+   "Count the shaded parts: 3.",
+   "Write 3 as the numerator (top number).",
+   "So 4 equal parts, 3 are shaded: 3/4."
+  ],
+  "why": "3 of the 4 equal parts are shaded, so it is 3/4.",
+  "say": [
+   "The numerator counts the shaded parts.",
+   "4 equal parts.",
+   "3 are shaded.",
+   "It is 3/4."
+  ],
+  "answer": "4 equal parts, 3 are shaded: 3/4 (3 fourths) is shaded."
+ },
+ "wedo-1": {
+  "goal": "We find: how to shade 3/8 of the bar.",
+  "steps": [
+   "The denominator (bottom number) 8: the bar has 8 equal parts.",
+   "The numerator (top number) 3: shade 3 parts.",
+   "Shade any 3 of the 8 parts.",
+   "Count the shaded parts to check: 1, 2, 3.",
+   "So 3 of the 8 parts are shaded: 3/8."
+  ],
+  "why": "3/8 means 3 of 8 equal parts, so we shade 3 of the 8 parts.",
+  "say": [
+   "3/8 is 3 of 8 equal parts.",
+   "I shade 3 parts."
+  ],
+  "answer": "Any 3 of the 8 parts are shaded."
+ },
+ "wedo-2": {
+  "goal": "We find: how many groups of 1/4 make 3/4.",
+  "steps": [
+   "Each shaded part is 1/4.",
+   "Touch each shaded part and count: 1/4, 2/4, 3/4.",
+   "So 3/4 is 3 groups of 1/4."
+  ],
+  "why": "3 shaded parts are each 1/4, so 3/4 is 3 groups of 1/4.",
+  "say": [
+   "Each part is 1/4.",
+   "3 of them make 3/4.",
+   "3/4 is 3 groups of 1/4."
+  ],
+  "answer": "3/4 is 3 groups of 1/4."
+ },
+ "wedo-3": {
+  "goal": "We decide: True or False: a fraction can only have 1 part shaded.",
+  "steps": [
+   "Look at the bar. Count the equal parts: 3.",
+   "Count the shaded parts: 2.",
+   "The bar shows 2/3. The numerator (top number) is 2.",
+   "A fraction can have more than 1 part shaded.",
+   "So circle False."
+  ],
+  "why": "The bar shows 2/3 with 2 parts shaded, so a fraction can have more than 1 part shaded.",
+  "say": [
+   "A numerator can be more than 1.",
+   "2/3 has 2 parts shaded.",
+   "It is false."
+  ],
+  "answer": "False: 2/3 has 2 parts shaded."
+ },
+ "youdo-0": {
+  "goal": "We find: how many parts are shaded out of all the parts.",
+  "steps": [
+   "Count all the equal parts: 8.",
+   "Count the shaded parts: 5.",
+   "So 5 out of 8 parts are shaded."
+  ],
+  "why": "5 of the 8 equal parts are shaded, so it is 5 out of 8, or 5/8.",
+  "say": [
+   "The numerator counts the shaded parts.",
+   "8 equal parts.",
+   "5 are shaded.",
+   "It is 5/8."
+  ],
+  "answer": "5 out of 8 parts are shaded."
+ },
+ "youdo-1": {
+  "goal": "We find: the fraction of the circle that is shaded.",
+  "steps": [
+   "Dot each part as you count all the parts: 5.",
+   "Write 5 as the denominator (bottom number).",
+   "Count the shaded parts: 2.",
+   "Write 2 as the numerator (top number).",
+   "So 2/5 is shaded."
+  ],
+  "why": "2 of the 5 equal parts are shaded, so it is 2/5.",
+  "say": [
+   "The numerator counts the shaded parts.",
+   "5 equal parts.",
+   "2 are shaded.",
+   "It is 2/5."
+  ],
+  "answer": "2/5 (2 fifths) is shaded."
+ },
+ "youdo-2": {
+  "goal": "We find: the fraction of the grid that is shaded.",
+  "steps": [
+   "Count all the squares, row by row: 3, 6, 9.",
+   "Write 9 as the denominator (bottom number).",
+   "Count the shaded squares: 4.",
+   "Write 4 as the numerator (top number).",
+   "So 4/9 is shaded."
+  ],
+  "why": "4 of the 9 equal squares are shaded, so it is 4/9.",
+  "say": [
+   "The numerator counts the shaded parts.",
+   "9 equal parts.",
+   "4 are shaded.",
+   "It is 4/9."
+  ],
+  "answer": "4/9 (4 ninths) is shaded."
+ },
+ "youdo-3": {
+  "goal": "We find: how to shade 2/5 of each shape.",
+  "steps": [
+   "Count the parts in the first shape: 5.",
+   "The numerator (top number) 2 says shade 2 parts.",
+   "Shade any 2 of the 5 parts.",
+   "Do the next shape: count 5 parts, shade 2.",
+   "So each shape has 2 of its 5 parts shaded: 2/5."
+  ],
+  "why": "Each shape has 5 equal parts, and 2/5 means 2 of them, so we shade 2 in each.",
+  "say": [
+   "2/5 is 2 of 5 equal parts.",
+   "I shade 2 parts",
+   "in each shape."
+  ],
+  "answer": "Any 2 of the 5 parts are shaded in each shape."
+ },
+ "youdo-4": {
+  "goal": "We find: all the non-unit fractions.",
+  "steps": [
+   "Look at the numerator (top number) on each card.",
+   "Numerator 1: a unit fraction. Do not circle it.",
+   "4/7: numerator 4, more than 1. Non-unit.",
+   "3/10: numerator 3, more than 1. Non-unit.",
+   "6/9: numerator 6, more than 1. Non-unit.",
+   "So 4/7, 3/10, 6/9: circle. Numerator 1: do not circle."
+  ],
+  "why": "4/7, 3/10 and 6/9 have numerators more than 1, so they are non-unit fractions.",
+  "say": [
+   "A non-unit fraction has",
+   "a numerator more than 1.",
+   "I circle 4/7, 3/10 and 6/9."
+  ],
+  "answer": "4/7, 3/10 and 6/9 are the non-unit fractions.",
+  "note": "The card text does not list the 6 fractions; only the three answers are known from the key (the guide names 1/9 as one of the others), so the steps treat the rest as numerator 1."
+ },
+ "youdo-5": {
+  "goal": "We find: how many groups of the unit fraction make each fraction.",
+  "steps": [
+   "The numerator (top number) says how many groups.",
+   "4/5: the numerator is 4. That is 4 groups of 1/5.",
+   "3/8: the numerator is 3. That is 3 groups of 1/8.",
+   "So 4/5: 4 groups of 1/5. 3/8: 3 groups of 1/8."
+  ],
+  "why": "The numerator counts the unit fractions: 4 fifths and 3 eighths.",
+  "say": [
+   "The numerator says how many groups.",
+   "4/5 is 4 groups of 1/5.",
+   "3/8 is 3 groups of 1/8."
+  ],
+  "answer": "4/5 is 4 groups of 1/5, and 3/8 is 3 groups of 1/8.",
+  "note": "The card text shows only \"Complete.\"; the fractions 4/5 and 3/8 come from the guide, and the key gives 4 and 3."
+ },
+ "youdo-6": {
+  "goal": "We find: the fraction that is shaded.",
+  "steps": [
+   "Count all the equal parts: 8. Count the shaded parts: 3.",
+   "3/5: the bottom number 5 is not all the parts. No.",
+   "3/8: 3 shaded out of 8 parts. Yes.",
+   "5/8: the top number 5 counts the white parts. No.",
+   "So 3/5: no. 3/8: circle. 5/8: no."
+  ],
+  "why": "The bar has 8 equal parts and 3 are shaded, so it is 3/8.",
+  "say": [
+   "The denominator counts all the parts.",
+   "8 equal parts.",
+   "3 are shaded.",
+   "It is 3/8."
+  ],
+  "answer": "3/8 is shaded."
+ },
+ "youdo-7": {
+  "goal": "We find: Reem's mistake when Reem says 3/5 is shaded.",
+  "steps": [
+   "Count all the parts: 8.",
+   "Count the shaded parts: 3. Count the white parts: 5.",
+   "Reem wrote 5, the white parts, as the denominator.",
+   "The denominator is all 8 parts. It is 3/8. Reem is not right.",
+   "So Reem counted the parts not shaded. Circle that sentence."
+  ],
+  "why": "The bar has 8 parts, but Reem used the 5 white parts as the denominator instead of all 8.",
+  "say": [
+   "The denominator counts all the parts.",
+   "Reem counted the parts not shaded.",
+   "It is 3/8."
+  ],
+  "answer": "Reem counted the parts not shaded; the denominator is all 8 parts, so it is 3/8."
+ },
+ "warm-2": {
+  "goal": "We find: the total of 25 dh, 10 dh, 10 dh and 5 dh.",
+  "steps": [
+   "Start with the biggest coin: 25 dh.",
+   "Count on: 35, 45, 50 dh.",
+   "So the total is 50 dirhams."
+  ],
+  "why": "25 + 10 + 10 + 5 = 50 dirhams.",
+  "say": [
+   "Biggest first.",
+   "Count on: 25, 35, 45, 50.",
+   "It is 50 dirhams."
+  ],
+  "answer": "The total is 50 dirhams."
+ }
+}

@@ -1,0 +1,351 @@
+{
+ "pre-0": {
+  "goal": "We find: 9, 18, ?, ?, ?",
+  "steps": [
+   "Count in 9s. Jump +9 each time.",
+   "18 + 9 = 27.",
+   "27 + 9 = 36.",
+   "36 + 9 = 45.",
+   "So 9, 18, 27, 36, 45."
+  ],
+  "why": "Each number is 9 more: 3 × 9 = 27, 4 × 9 = 36, 5 × 9 = 45.",
+  "say": [
+   "I count in 9s.",
+   "Each step is 9.",
+   "9, 18, 27, 36, 45."
+  ],
+  "answer": "The missing numbers are 27, 36 and 45."
+ },
+ "warm-3": {
+  "goal": "We find: how many right angles a rectangle has.",
+  "steps": [
+   "Find the 4 vertices of the rectangle.",
+   "Fit a paper corner at each vertex.",
+   "It fits every time. Count: 1, 2, 3, 4.",
+   "So a rectangle has 4 right angles."
+  ],
+  "why": "Every angle of a rectangle is a square corner, so it has 4 right angles.",
+  "say": [
+   "Every angle of a rectangle",
+   "is a right angle.",
+   "A rectangle has 4 right angles."
+  ],
+  "answer": "A rectangle has 4 right angles."
+ },
+ "pre-1": {
+  "goal": "We decide: which numbers are multiples of 6?",
+  "steps": [
+   "Count in 6s: 6, 12, 18, 24, 30, 36.",
+   "12, 24 and 36 are in the count. Yes.",
+   "16 is between 12 and 18. No.",
+   "32 is between 30 and 36. No.",
+   "So circle 12, 24 and 36."
+  ],
+  "why": "12 = 6 × 2, 24 = 6 × 4 and 36 = 6 × 6. 16 and 32 are not in the 6s count.",
+  "say": [
+   "Count in 6s.",
+   "Check each number.",
+   "Circle 12, 24 and 36."
+  ],
+  "answer": "12, 24 and 36 are multiples of 6."
+ },
+ "pre-2": {
+  "goal": "We find: the first 5 multiples of 4.",
+  "steps": [
+   "Draw a number line from 0. Jump in 4s.",
+   "The first jump lands on 4 × 1 = 4.",
+   "Keep jumping: 8, 12, 16, 20.",
+   "Stop after 5 jumps.",
+   "So the first 5 multiples of 4 are 4, 8, 12, 16 and 20."
+  ],
+  "why": "Each multiple is 1 more group of 4: 4 × 1, 4 × 2, 4 × 3 ...",
+  "say": [
+   "Count in 4s from 4.",
+   "Each jump is 1 more 4.",
+   "Stop at 20."
+  ],
+  "answer": "The first 5 multiples of 4 are 4, 8, 12, 16 and 20."
+ },
+ "ido-0": {
+  "goal": "We find: the common multiples of 4 and 10 on the hundred square.",
+  "steps": [
+   "The multiples of 4 are shaded: 4, 8, 12, 16, 20 ...",
+   "The multiples of 10 are ringed: 10, 20, 30 ...",
+   "Look for squares that are shaded and ringed.",
+   "30 is ringed, but not shaded. 4 × 7 = 28, 4 × 8 = 32.",
+   "So the common multiples are 20, 40, 60, 80 and 100."
+  ],
+  "why": "Each of these is in the 4s and in the 10s. 10, 30, 50, 70 and 90 are not in the 4s.",
+  "say": [
+   "Shaded and ringed",
+   "is a common multiple.",
+   "20, 40, 60, 80 and 100."
+  ],
+  "answer": "The common multiples of 4 and 10 are 20, 40, 60, 80 and 100."
+ },
+ "ido-1": {
+  "goal": "We find: the common multiples of 3 and 5 in the lists.",
+  "steps": [
+   "List the 3s: 3, 6, 9, 12, 15, 18, 21, 24, 27, 30.",
+   "List the 5s: 5, 10, 15, 20, 25, 30 ...",
+   "Ring each number in both lists.",
+   "So the common multiples of 3 and 5 are 15 and 30."
+  ],
+  "why": "15 = 3 × 5 = 5 × 3 and 30 = 3 × 10 = 5 × 6.",
+  "say": [
+   "A common multiple is",
+   "in both times tables.",
+   "15 and 30."
+  ],
+  "answer": "The common multiples of 3 and 5 are 15 and 30."
+ },
+ "ido-2": {
+  "goal": "We find: the first common multiple of 8 and 12, listing the greater number first.",
+  "steps": [
+   "List the greater number first: 12, 24.",
+   "Check each in the 8s: 8, 16, 24.",
+   "Ring the first number in both rows.",
+   "So the first common multiple of 8 and 12 is 24."
+  ],
+  "why": "24 = 12 × 2 and 24 = 8 × 3. No smaller number is in both.",
+  "say": [
+   "Count in 12s.",
+   "Check each in the 8s.",
+   "The first is 24."
+  ],
+  "answer": "The first common multiple of 8 and 12 is 24."
+ },
+ "wedo-0": {
+  "goal": "We find: the common multiples of 3 and 7 in the lists.",
+  "steps": [
+   "List the 7s: 7, 14, 21, 28, 35, 42.",
+   "List the 3s: 3, 6, 9 ... 21 ... 42.",
+   "Ring each number in both lists.",
+   "So the common multiples of 3 and 7 are 21 and 42."
+  ],
+  "why": "21 = 3 × 7 = 7 × 3 and 42 = 3 × 14 = 7 × 6.",
+  "say": [
+   "A common multiple is",
+   "in both times tables.",
+   "21 and 42."
+  ],
+  "answer": "The common multiples of 3 and 7 are 21 and 42."
+ },
+ "wedo-1": {
+  "goal": "We find: where the numbers go in the Venn diagram for multiples of 2 and 9.",
+  "steps": [
+   "Ask 2 questions: multiple of 2? Multiple of 9?",
+   "18 and 36 are even and in the 9s. Middle.",
+   "4, 14 and 40 are even, not in the 9s. 2 only.",
+   "9, 27 and 45 are odd and in the 9s. 9 only.",
+   "So both: 18, 36. 2 only: 4, 14, 40. 9 only: 9, 27, 45."
+  ],
+  "why": "The middle holds numbers in both the 2s and the 9s: 18 and 36.",
+  "say": [
+   "The middle holds multiples of both.",
+   "Both: 18 and 36.",
+   "2 only: 4, 14, 40.",
+   "9 only: 9, 27, 45."
+  ],
+  "answer": "Both: 18 and 36. Multiples of 2 only: 4, 14 and 40. Multiples of 9 only: 9, 27 and 45."
+ },
+ "wedo-2": {
+  "goal": "We decide: is Tiny right that the first common multiple of 6 and 10 is 60?",
+  "steps": [
+   "Write the 10s: 10, 20, 30, 40, 50, 60.",
+   "Check each in the 6s: 6, 12, 18, 24, 30.",
+   "30 is in both rows, and it comes before 60.",
+   "So circle No. The first common multiple is 30."
+  ],
+  "why": "30 = 6 × 5 = 10 × 3. 60 is a common multiple, but 30 comes first.",
+  "say": [
+   "The first common multiple is 30.",
+   "6 × 5 = 30.",
+   "10 × 3 = 30."
+  ],
+  "answer": "No. 60 is a common multiple, but 30 comes first."
+ },
+ "wedo-3": {
+  "goal": "We find: when Bus A and Bus B next leave together.",
+  "steps": [
+   "Together means a common multiple of 10 and 15.",
+   "Bus B: 8:00, 8:15, 8:30.",
+   "Bus A: 8:00, 8:10, 8:20, 8:30.",
+   "30 minutes is the first time in both lists.",
+   "So they next leave together at 8:30."
+  ],
+  "why": "30 is the first common multiple of 10 and 15.",
+  "say": [
+   "Together means a common multiple.",
+   "30 is the first.",
+   "They leave together at 8:30."
+  ],
+  "answer": "They next leave together at 8:30."
+ },
+ "youdo-0": {
+  "goal": "We decide: which numbers are common multiples of 5 and 10?",
+  "steps": [
+   "A common multiple is in the 5s and the 10s.",
+   "5, 15 and 25 are in the 5s, not the 10s. No.",
+   "10, 20 and 30 are in the 5s and the 10s. Yes.",
+   "So circle 10, 20 and 30."
+  ],
+  "why": "Every multiple of 10 is also a multiple of 5.",
+  "say": [
+   "A common multiple is",
+   "in both times tables.",
+   "Circle 10, 20 and 30."
+  ],
+  "answer": "10, 20 and 30 are common multiples of 5 and 10.",
+  "note": "The card's choice list runs together in the lesson text (51015202530). The numbers 5, 10, 15, 20, 25, 30 are read from the guide and key."
+ },
+ "youdo-3": {
+  "goal": "We find: the first three common multiples of 2 and 7.",
+  "steps": [
+   "Count in 7s: 7, 14, 21, 28, 35, 42.",
+   "Multiples of 2 are even.",
+   "Ring the even numbers in the 7s.",
+   "So the first 3 common multiples are 14, 28 and 42."
+  ],
+  "why": "14, 28 and 42 are in the 7s and are even. 7, 21 and 35 are odd.",
+  "say": [
+   "I count in 7s.",
+   "Multiples of 2 are even.",
+   "14, 28 and 42."
+  ],
+  "answer": "The first three common multiples of 2 and 7 are 14, 28 and 42."
+ },
+ "youdo-6": {
+  "goal": "We find: when Noor and Ali next swim on the same day.",
+  "steps": [
+   "Same day means a common multiple of 3 and 10.",
+   "Count in 10s: 10, 20, 30.",
+   "Check each in the 3s: 30 = 3 × 10.",
+   "30 days after 1 March: 1 + 30 = 31.",
+   "So they next swim on the same day on 31 March."
+  ],
+  "why": "30 is the first common multiple of 3 and 10, and 1 + 30 = 31.",
+  "say": [
+   "Same day means a common multiple.",
+   "30 is the first.",
+   "They swim on 31 March."
+  ],
+  "answer": "They next swim on the same day on 31 March."
+ },
+ "exit-0": {
+  "goal": "We find: the first 3 common multiples of 3 and 6.",
+  "steps": [
+   "Write the multiples of 6 in a row: 6, 12, 18.",
+   "Under them, the multiples of 3: 3, 6, 9, 12, 15, 18.",
+   "Ring each number in both rows.",
+   "So the first 3 common multiples of 3 and 6 are 6, 12 and 18."
+  ],
+  "why": "Each one is in the 6s and in the 3s.",
+  "say": [
+   "Count in 6s.",
+   "Check each in the 3s.",
+   "6, 12 and 18."
+  ],
+  "answer": "The first 3 common multiples of 3 and 6 are 6, 12 and 18.",
+  "note": "Exit key is empty in the lesson data; the answer follows the guide."
+ },
+ "exit-1": {
+  "goal": "We decide: is Yusuf right that the first common multiple of 8 and 10 is 80?",
+  "steps": [
+   "Write the 10s: 10, 20, 30, 40.",
+   "Check each in the 8s: 8, 16, 24, 32, 40.",
+   "40 is in both rows, and it comes before 80.",
+   "So circle No. The first common multiple is 40."
+  ],
+  "why": "40 = 8 × 5 = 10 × 4. 80 is a common multiple, but 40 comes first.",
+  "say": [
+   "The first common multiple is 40.",
+   "8 × 5 = 40.",
+   "10 × 4 = 40."
+  ],
+  "answer": "No. The first common multiple of 8 and 10 is 40.",
+  "note": "Exit key is empty in the lesson data; the answer follows the guide."
+ },
+ "youdo-1": {
+  "goal": "We find: the lists of 3s and 9s, and ring the common multiples.",
+  "steps": [
+   "Count on in 3s: 3, 6, 9, 12, 15, 18, 21, 24, 27, 30.",
+   "Count on in 9s: 9, 18, 27, 36 ... 90.",
+   "Ring each number in both lists.",
+   "So the common multiples are 9, 18 and 27."
+  ],
+  "why": "9, 18 and 27 are in the 3s list and the 9s list. Every multiple of 9 is a multiple of 3.",
+  "say": [
+   "A common multiple is",
+   "in both times tables.",
+   "9, 18 and 27."
+  ],
+  "answer": "The common multiples of 3 and 9 in the lists are 9, 18 and 27."
+ },
+ "youdo-2": {
+  "goal": "We decide: true or false for each common multiple claim.",
+  "steps": [
+   "A common multiple is in both times tables.",
+   "36: 4 × 9 = 36 and 9 × 4 = 36. True.",
+   "20: 4 × 5 = 20, but 20 is not in the 6s. False.",
+   "30: 3 × 10 = 30 and 5 × 6 = 30. True.",
+   "So the answers are True, False, True."
+  ],
+  "why": "36 and 30 are in both tables. 20 is not in the 6 times table.",
+  "say": [
+   "A common multiple is in both.",
+   "36 for 4 and 9: true.",
+   "20 for 4 and 6: false.",
+   "30 for 3 and 5: true."
+  ],
+  "answer": "True, False, True."
+ },
+ "youdo-4": {
+  "goal": "We find: the common multiples of 6 and 9 on the hundred square.",
+  "steps": [
+   "Shade the multiples of 6: 6, 12, 18, 24, 30, 36 ...",
+   "Ring the multiples of 9: 9, 18, 27, 36, 45, 54 ...",
+   "Look for squares that are shaded and ringed.",
+   "So the common multiples are 18, 36 and 54."
+  ],
+  "why": "18, 36 and 54 are in the 6s and the 9s.",
+  "say": [
+   "Shaded and ringed",
+   "is a common multiple.",
+   "18, 36 and 54."
+  ],
+  "answer": "The common multiples of 6 and 9 are 18, 36 and 54."
+ },
+ "youdo-5": {
+  "goal": "We decide: which is the first common multiple of 9 and 12?",
+  "steps": [
+   "Count in 12s: 12, 24, 36.",
+   "Is 12 in the 9s? No. Is 24? No.",
+   "Is 36 in the 9s? Yes: 9 × 4 = 36.",
+   "So circle b) 36."
+  ],
+  "why": "36 = 12 × 3 = 9 × 4. 108 is a common multiple too, but 36 comes first.",
+  "say": [
+   "I count in 12s.",
+   "Stop at the first 9s number.",
+   "9 × 4 = 36."
+  ],
+  "answer": "b) 36 is the first common multiple of 9 and 12."
+ },
+ "youdo-7": {
+  "goal": "We find: a common multiple of 5 and 9 between 60 and 100.",
+  "steps": [
+   "9 × 7 = 63. Count on in 9s: 72, 81, 90, 99.",
+   "Multiples of 5 end in 0 or 5.",
+   "Look for one that ends in 0 or 5.",
+   "So the common multiple is 90."
+  ],
+  "why": "90 = 9 × 10 = 5 × 18, and it is between 60 and 100.",
+  "say": [
+   "Start at 9 × 7 = 63.",
+   "Multiples of 5 end in 0, 5.",
+   "The answer is 90."
+  ],
+  "answer": "90 is a common multiple of 5 and 9 between 60 and 100."
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "warm-0": {
+  "goal": "We find: 15 − 6 = ?",
+  "steps": [
+   "Start at 15.",
+   "Jump back 5 to 10. 6 is 5 and 1.",
+   "10 − 1 = 9.",
+   "So 15 − 6 = 9."
+  ],
+  "why": "We jumped back to 10 first. Check: 9 + 6 = 15.",
+  "say": [
+   "Jump back 5 to 10.",
+   "1 more back is 9.",
+   "15 − 6 = 9."
+  ],
+  "answer": "15 − 6 = 9."
+ },
+ "pre-2": {
+  "goal": "We find: 9 − 6 = ?",
+  "steps": [
+   "Show 9 on the ten frame.",
+   "Take away 6.",
+   "Count what is left: 1, 2, 3.",
+   "So 9 − 6 = 3."
+  ],
+  "why": "9 take away 6 leaves 3. Check: 3 + 6 = 9.",
+  "say": [
+   "9 take away 6.",
+   "Count what is left.",
+   "9 − 6 = 3."
+  ],
+  "answer": "9 − 6 = 3."
+ },
+ "pre-0": {
+  "goal": "We find: how many circles?",
+  "steps": [
+   "Touch each circle once.",
+   "Say 1 number for each: 1, 2, 3, 4, 5, 6, 7.",
+   "So there are 7 circles."
+  ],
+  "why": "One touch, one number. The last number we said was 7.",
+  "say": [
+   "Touch each circle once.",
+   "Say 1 number for each.",
+   "There are 7 circles."
+  ],
+  "answer": "There are 7 circles."
+ },
+ "warm-1": {
+  "goal": "We decide: which is heavier?",
+  "steps": [
+   "Look at the scale. Down is heavier. Up is lighter.",
+   "The book side is down.",
+   "So circle the book. It is heavier."
+  ],
+  "why": "The heavier side goes down.",
+  "say": [
+   "The heavier side goes down.",
+   "The book is heavier."
+  ],
+  "answer": "The book is heavier."
+ },
+ "warm-2": {
+  "goal": "We find: 4 tens and 3 ones = ?",
+  "steps": [
+   "Count the tens in 10s: 10, 20, 30, 40.",
+   "Count on 3 ones from 40.",
+   "So 4 tens is 40. 3 more ones: 43."
+  ],
+  "why": "4 tens is 40. 3 more ones make 43.",
+  "say": [
+   "Count the tens in 10s.",
+   "Then count on the ones.",
+   "4 tens and 3 ones is 43."
+  ],
+  "answer": "4 tens and 3 ones is 43."
+ }
+}

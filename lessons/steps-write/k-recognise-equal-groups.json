@@ -1,0 +1,49 @@
+{
+ "warm-0": {
+  "goal": "We find: 5, 10, 15, ?",
+  "steps": [
+   "Each number is 5 more.",
+   "Start at 15. Jump +5.",
+   "15 + 5 = 20.",
+   "So the next number is 20."
+  ],
+  "why": "20 is 5 more than 15.",
+  "say": [
+   "Count in 5s: add 5 each time.",
+   "5, 10, 15, 20."
+  ],
+  "answer": "The next number is 20."
+ },
+ "warm-2": {
+  "goal": "We find: the circle.",
+  "steps": [
+   "Look at each shape.",
+   "Run your finger around each shape.",
+   "Find the round shape with no corners.",
+   "So the circle is in the middle. Circle it."
+  ],
+  "why": "The middle shape is round, with no straight sides and no corners, so it is a circle.",
+  "say": [
+   "A circle is round.",
+   "It has no corners.",
+   "The circle is",
+   "in the middle."
+  ],
+  "answer": "The circle is in the middle."
+ },
+ "warm-1": {
+  "goal": "We find: 4 + 4 = ?",
+  "steps": [
+   "Count the red counters: 4.",
+   "Keep counting the blue: 5, 6, 7, 8.",
+   "So 4 + 4 = 8."
+  ],
+  "why": "4 + 4 is a double. 4 and 4 more make 8.",
+  "say": [
+   "4 and 4 is a double.",
+   "I count them all.",
+   "4 + 4 = 8."
+  ],
+  "answer": "4 + 4 = 8."
+ }
+}

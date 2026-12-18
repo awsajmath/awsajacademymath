@@ -1,0 +1,33 @@
+{
+ "warm-2": {
+  "goal": "We find: the time 2 hours after 7:30.",
+  "steps": [
+   "Start at 7:30.",
+   "Jump on 2 hours to 9:30.",
+   "So the break is at 9:30."
+  ],
+  "why": "From 7:30 to 9:30 is 2 hours.",
+  "say": [
+   "Start at 7:30.",
+   "Jump the hours first.",
+   "It ends at 9:30."
+  ],
+  "answer": "The break is at 9:30."
+ },
+ "warm-1": {
+  "goal": "We find: the total of QR 5, QR 1 and 50 dh.",
+  "steps": [
+   "Count on the notes: QR 5, QR 6.",
+   "Then the coin: 50 dh.",
+   "So the total is QR 6 and 50 dh."
+  ],
+  "why": "The notes make QR 6 and the coins make 50 dh.",
+  "say": [
+   "Notes first.",
+   "The notes make QR 6.",
+   "The coins make 50 dh.",
+   "It is QR 6 and 50 dh."
+  ],
+  "answer": "The total is QR 6 and 50 dh."
+ }
+}

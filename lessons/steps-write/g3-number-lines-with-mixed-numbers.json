@@ -1,0 +1,18 @@
+{
+ "warm-1": {
+  "goal": "We find: the total of QR 1, QR 1, 50 dh and 25 dh.",
+  "steps": [
+   "Count the QR 1 notes: QR 1, QR 2.",
+   "Then count on the coins in dirhams: 50, 75 dh.",
+   "So the total is QR 2 and 75 dh."
+  ],
+  "why": "The notes make QR 2 and the coins make 75 dh.",
+  "say": [
+   "Notes first.",
+   "The notes make QR 2.",
+   "The coins make 75 dh.",
+   "It is QR 2 and 75 dh."
+  ],
+  "answer": "The total is QR 2 and 75 dh."
+ }
+}

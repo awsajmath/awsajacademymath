@@ -1,0 +1,32 @@
+{
+ "youdo-0": {
+  "goal": "We find: the months in 1 year.",
+  "steps": [
+   "Say the months, January to December.",
+   "Count them: January 1, February 2 ... December 12.",
+   "So there are 12 months in 1 year."
+  ],
+  "why": "January to December is 12 months.",
+  "say": [
+   "Say the months.",
+   "Count them.",
+   "1 year is 12 months."
+  ],
+  "answer": "There are 12 months in 1 year."
+ },
+ "warm-3": {
+  "goal": "We find: half of 8.",
+  "steps": [
+   "Draw a bar for 8 in 2 equal parts.",
+   "Share 8 into 2 equal parts. 4 in each part.",
+   "So half of 8 = 4."
+  ],
+  "why": "2 equal parts of 4 make 8.",
+  "say": [
+   "Share 8 into 2 parts.",
+   "4 in each part.",
+   "Half of 8 is 4."
+  ],
+  "answer": "Half of 8 = 4."
+ }
+}

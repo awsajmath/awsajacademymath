@@ -1,0 +1,333 @@
+{
+ "exit-0": {
+  "goal": "We find: how to split a circle into 4 equal parts (fourths).",
+  "steps": [
+   "Draw a circle.",
+   "Draw a line from top to bottom, through the middle.",
+   "Draw a line from side to side, through the middle.",
+   "Check: 4 parts, all the same size.",
+   "So the circle is split into 4 equal parts: fourths."
+  ],
+  "why": "One line up and one line across, both through the middle, make 4 parts of the same size.",
+  "say": [
+   "Fourths are 4 equal parts.",
+   "I draw 2 lines through the middle.",
+   "4 equal parts."
+  ],
+  "answer": "The circle is split into 4 equal parts (fourths).",
+  "note": "Answer key is empty; the answer comes from the guide (2 lines through the middle make 4 equal parts)."
+ },
+ "exit-1": {
+  "goal": "We find: the denominator and the fraction that is shaded.",
+  "steps": [
+   "Check: the parts are all the same size.",
+   "Count all the equal parts, shaded and white: 6.",
+   "The denominator (bottom number) is 6.",
+   "1 part is shaded: 1 of 6 equal parts.",
+   "So the denominator is 6, and 1/6 is shaded."
+  ],
+  "why": "The hexagon has 6 equal parts and 1 is shaded, so the denominator is 6 and 1/6 is shaded.",
+  "say": [
+   "I count all the equal parts.",
+   "That is the denominator.",
+   "The denominator is 6.",
+   "1/6 is shaded."
+  ],
+  "answer": "The denominator is 6, and 1/6 (one sixth) is shaded."
+ },
+ "ido-0": {
+  "goal": "We find: the denominator and the fraction that is shaded.",
+  "steps": [
+   "The whole is the circle.",
+   "Check: the parts are all the same size.",
+   "Count all the equal parts, shaded and white: 3.",
+   "The denominator (bottom number) is 3.",
+   "1 part is shaded: 1 of 3 equal parts.",
+   "So the denominator is 3, and 1/3 is shaded."
+  ],
+  "why": "The circle is split into 3 equal parts and 1 is shaded, so the denominator is 3 and 1/3 is shaded.",
+  "say": [
+   "I count all the equal parts.",
+   "That is the denominator.",
+   "The denominator is 3.",
+   "1 part is 1/3."
+  ],
+  "answer": "There are 3 equal parts, the denominator is 3, and 1/3 (one third) is shaded."
+ },
+ "ido-1": {
+  "goal": "We find: the denominator and the fraction that is shaded.",
+  "steps": [
+   "The whole is the hexagon.",
+   "Check: the 6 triangles are the same size.",
+   "Count all the equal parts: 6.",
+   "The denominator (bottom number) is 6.",
+   "1 part is shaded: 1 of 6 equal parts.",
+   "So the denominator is 6, and 1/6 is shaded."
+  ],
+  "why": "6 equal triangles make the whole hexagon and 1 is shaded, so the denominator is 6 and 1/6 is shaded.",
+  "say": [
+   "6 equal triangles",
+   "make the whole hexagon.",
+   "The denominator is 6.",
+   "1 part is 1/6."
+  ],
+  "answer": "There are 6 equal parts, the denominator is 6, and 1/6 (one sixth) is shaded."
+ },
+ "pre-0": {
+  "goal": "We find: which shape has 1/2 shaded.",
+  "steps": [
+   "1/2 means 2 equal parts, with 1 part shaded.",
+   "Shape A: 2 equal parts, 1 shaded. It matches.",
+   "Shape C: 2 parts, but not the same size. Not halves.",
+   "So shape A has 1/2 shaded. Circle A."
+  ],
+  "why": "Shape A is split into 2 equal parts with 1 part shaded, so 1/2 is shaded.",
+  "say": [
+   "1/2 is 1 of 2 equal parts.",
+   "Shape A has 1/2 shaded."
+  ],
+  "answer": "Shape A has 1/2 (one half) shaded."
+ },
+ "pre-1": {
+  "goal": "We decide: are the parts equal?",
+  "steps": [
+   "Count the parts: 3.",
+   "Look at each part. Look at the middle part.",
+   "The parts are not the same size.",
+   "So the answer is No. The parts are not equal."
+  ],
+  "why": "The 3 parts are not the same size, so they are not equal parts.",
+  "say": [
+   "Fractions need equal parts.",
+   "The parts are not equal.",
+   "I say No."
+  ],
+  "answer": "No, the parts are not equal."
+ },
+ "pre-2": {
+  "goal": "We find: how many equal parts are in the bar.",
+  "steps": [
+   "Touch each part. Count the spaces, not the lines.",
+   "Count: 1, 2, 3, 4.",
+   "So the bar has 4 equal parts."
+  ],
+  "why": "We counted the spaces, not the lines, and there are 4 of them.",
+  "say": [
+   "I count the parts,",
+   "not the lines.",
+   "The bar has 4 equal parts."
+  ],
+  "answer": "The bar has 4 equal parts."
+ },
+ "wedo-0": {
+  "goal": "We find: the denominator and the fraction that is shaded.",
+  "steps": [
+   "The square is cut corner to corner into 4 triangles.",
+   "Check: the 4 triangles are the same size. Equal parts.",
+   "Count all the equal parts: 4.",
+   "The denominator (bottom number) is 4.",
+   "1 part is shaded: 1 of 4 equal parts.",
+   "So the denominator is 4, and 1/4 is shaded."
+  ],
+  "why": "The 4 triangles are the same size and 1 is shaded, so the denominator is 4 and 1/4 is shaded.",
+  "say": [
+   "The 4 triangles are",
+   "the same size.",
+   "The denominator is 4.",
+   "1 part is 1/4."
+  ],
+  "answer": "There are 4 equal parts, the denominator is 4, and 1/4 (one fourth) is shaded."
+ },
+ "wedo-1": {
+  "goal": "We decide: is the shape split into halves, thirds or fourths?",
+  "steps": [
+   "Check: the parts are all the same size.",
+   "Count the parts, not the lines: 3.",
+   "3 equal parts are thirds.",
+   "So the shape is split into thirds. Circle thirds."
+  ],
+  "why": "The shape has 3 equal parts, and 3 equal parts are thirds.",
+  "say": [
+   "3 equal parts are thirds.",
+   "The parts are thirds."
+  ],
+  "answer": "The shape is split into thirds."
+ },
+ "wedo-2": {
+  "goal": "We find: all the shapes split into 4 equal parts.",
+  "steps": [
+   "Shape A: 4 parts, all the same size. Yes.",
+   "Shape B: 4 parts, not the same size. No.",
+   "Shape C: 4 parts, all the same size. Yes.",
+   "Shape D: 4 parts, all the same size. Yes.",
+   "So A: circle. B: no. C: circle. D: circle."
+  ],
+  "why": "A, C and D have 4 parts of the same size; B has 4 parts, but they are not equal.",
+  "say": [
+   "Fourths need 4 equal parts.",
+   "I circle A, C and D.",
+   "B is not equal."
+  ],
+  "answer": "Shapes A, C and D are split into 4 equal parts."
+ },
+ "wedo-3": {
+  "goal": "We decide: is Tiny right that the denominator is 3?",
+  "steps": [
+   "Count the parts: 3.",
+   "Check the size of each part.",
+   "The parts are not the same size. They are not equal.",
+   "A fraction needs equal parts. Tiny is not right.",
+   "So circle No, and write: The parts are not equal."
+  ],
+  "why": "The 3 parts are not the same size, so they are not thirds and the denominator cannot be 3.",
+  "say": [
+   "A fraction needs equal parts.",
+   "The parts are not equal.",
+   "I circle No."
+  ],
+  "answer": "No: the parts are not equal, so the denominator is not 3."
+ },
+ "youdo-0": {
+  "goal": "We decide: is the circle split into halves, thirds or fourths?",
+  "steps": [
+   "Check: the parts are all the same size.",
+   "Count the parts, not the lines: 4.",
+   "4 equal parts are fourths.",
+   "So the circle is split into fourths. Circle fourths."
+  ],
+  "why": "The circle has 4 equal parts, and 4 equal parts are fourths.",
+  "say": [
+   "4 equal parts are fourths.",
+   "The parts are fourths."
+  ],
+  "answer": "The circle is split into fourths."
+ },
+ "youdo-1": {
+  "goal": "We find: the denominator of the bar.",
+  "steps": [
+   "Check: the parts are all the same size.",
+   "Touch and count all the equal parts, shaded and white: 5.",
+   "So the denominator (bottom number) is 5."
+  ],
+  "why": "The bar has 5 equal parts in all, so the denominator is 5.",
+  "say": [
+   "I count all the equal parts.",
+   "That is the denominator.",
+   "The denominator is 5."
+  ],
+  "answer": "The denominator is 5."
+ },
+ "youdo-2": {
+  "goal": "We find: the fraction that is shaded.",
+  "steps": [
+   "Check: the 2 parts are the same size.",
+   "Count all the parts: 2. The denominator (bottom number) is 2.",
+   "1 part is shaded. The numerator (top number) is 1.",
+   "So 1/2 is shaded."
+  ],
+  "why": "The bar has 2 equal parts and 1 is shaded, so 1/2 is shaded.",
+  "say": [
+   "1/2 is 1 of 2 equal parts.",
+   "The denominator is 2.",
+   "It is 1/2."
+  ],
+  "answer": "1/2 (one half) is shaded."
+ },
+ "youdo-3": {
+  "goal": "We find: all the shapes with 1/3 shaded.",
+  "steps": [
+   "1/3 means 3 equal parts, with 1 part shaded.",
+   "Shape A: 3 equal parts, 1 shaded. Yes.",
+   "Shape B: 3 parts, but not equal. No.",
+   "Shape C: 3 equal parts, 1 shaded. Yes.",
+   "Shape D: 4 parts, 1 shaded. That is 1/4. No.",
+   "So A: circle. B: no. C: circle. D: no."
+  ],
+  "why": "A and C have 3 equal parts with 1 shaded; B's parts are not equal and D has 4 parts.",
+  "say": [
+   "1/3 is 1 of 3 equal parts.",
+   "I circle A and C."
+  ],
+  "answer": "Shapes A and C have 1/3 shaded."
+ },
+ "youdo-4": {
+  "goal": "We find: the denominator of a whole split into 6 equal parts.",
+  "steps": [
+   "Read: the whole has 6 equal parts.",
+   "The denominator (bottom number) is the number of equal parts.",
+   "So the denominator is 6. Circle c) 6."
+  ],
+  "why": "The whole is split into 6 equal parts, and the denominator counts all the equal parts.",
+  "say": [
+   "The denominator is",
+   "the number of equal parts.",
+   "I circle c, 6."
+  ],
+  "answer": "The denominator is 6, choice c)."
+ },
+ "youdo-5": {
+  "goal": "We decide: is the square split into halves, thirds or fourths?",
+  "steps": [
+   "Check: the parts are the same size.",
+   "Count the parts: 1, 2.",
+   "2 equal parts are halves.",
+   "So the square is split into halves. Circle halves."
+  ],
+  "why": "The square has 2 equal parts, and 2 equal parts are halves.",
+  "say": [
+   "2 equal parts are halves.",
+   "The parts are halves."
+  ],
+  "answer": "The square is split into halves."
+ },
+ "youdo-6": {
+  "goal": "We decide: is Tiny right that 1/3 is shaded?",
+  "steps": [
+   "Count every small triangle, the middle one too: 4.",
+   "Check: the 4 triangles are the same size.",
+   "4 equal parts, so the denominator (bottom number) is 4.",
+   "1 part is shaded: 1/4, not 1/3. Tiny is not right.",
+   "So circle No, and write 4: there are 4 equal parts."
+  ],
+  "why": "The triangle is split into 4 equal triangles with 1 shaded, so 1/4 is shaded, not 1/3.",
+  "say": [
+   "I count all the parts.",
+   "4 equal triangles.",
+   "1 part is 1/4, not 1/3.",
+   "I circle No."
+  ],
+  "answer": "No: the whole is split into 4 equal parts, so 1/4 is shaded."
+ },
+ "youdo-7": {
+  "goal": "We find: 2 different ways to split a rectangle into 4 equal parts.",
+  "steps": [
+   "Rectangle 1: use a ruler. Draw 3 lines for 4 equal strips.",
+   "Rectangle 2: draw 1 line down and 1 line across the middle.",
+   "Check: in each rectangle, the 4 parts are the same size.",
+   "Shade 1 part in each rectangle.",
+   "So each rectangle has 4 equal parts, and 1 part is 1/4."
+  ],
+  "why": "Both ways make 4 parts of the same size, so each part is 1/4, even though they look different.",
+  "say": [
+   "Fourths can look different.",
+   "Each part is the same size.",
+   "1 part is 1/4."
+  ],
+  "answer": "Each rectangle is split into 4 equal parts a different way, and 1 part is 1/4."
+ },
+ "warm-2": {
+  "goal": "We find: the total of 50 dh, 25 dh and 10 dh.",
+  "steps": [
+   "Start with the biggest coin: 50 dh.",
+   "Count on: 75, 85 dh.",
+   "So the total is 85 dirhams."
+  ],
+  "why": "50 + 25 + 10 = 85 dirhams.",
+  "say": [
+   "Biggest first.",
+   "Count on: 50, 75, 85.",
+   "It is 85 dirhams."
+  ],
+  "answer": "The total is 85 dirhams."
+ }
+}

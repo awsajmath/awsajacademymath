@@ -1,0 +1,321 @@
+{
+ "warm-3": {
+  "goal": "We find: 10, 20, 30, ?",
+  "steps": [
+   "Each number is 10 more.",
+   "Start at 30. Jump +10.",
+   "30 + 10 = 40.",
+   "So the next number is 40."
+  ],
+  "why": "40 is 10 more than 30.",
+  "say": [
+   "Count in 10s: add 10 each time.",
+   "10, 20, 30, 40."
+  ],
+  "answer": "The next number is 40."
+ },
+ "exit-0": {
+  "goal": "We decide: which circle shows a half?",
+  "steps": [
+   "Look at circle A: are the 2 parts equal? No.",
+   "Look at circle B: are the 2 parts equal? Yes.",
+   "So A no, B yes. Circle B."
+  ],
+  "why": "Circle B has 2 equal parts, so it shows a half; circle A does not.",
+  "say": [
+   "Halves are 2 equal parts.",
+   "Circle B shows a half."
+  ],
+  "answer": "Circle B shows a half."
+ },
+ "exit-1": {
+  "goal": "We decide: is half of the square shaded? Are the parts equal?",
+  "steps": [
+   "Look at the line: it goes corner to corner.",
+   "Fold on the line in your head.",
+   "The shaded part and the white part match.",
+   "So circle Yes and equal."
+  ],
+  "why": "The corner to corner line cuts the square into 2 equal parts, so half is shaded.",
+  "say": [
+   "Corner to corner",
+   "makes 2 equal parts.",
+   "I circle Yes and equal."
+  ],
+  "answer": "Yes, half of the square is shaded, because the 2 parts are equal."
+ },
+ "ido-0": {
+  "goal": "We decide: is the orange cut in half?",
+  "steps": [
+   "Look at the whole orange.",
+   "Count the parts: 1, 2.",
+   "Check: the parts are the same size.",
+   "So circle Yes. The orange is cut in half."
+  ],
+  "why": "The orange is split into 2 equal parts, so each part is one half.",
+  "say": [
+   "2 equal parts.",
+   "Each part is a half.",
+   "The parts match.",
+   "The orange is cut in half."
+  ],
+  "answer": "Yes, the orange is cut in half."
+ },
+ "ido-1": {
+  "goal": "We decide: is Tiny right that the cake is cut in half?",
+  "steps": [
+   "Count the parts: 2.",
+   "Check the size: one part is bigger.",
+   "Parts that are not equal are not halves.",
+   "So Tiny is not right. Circle No and not equal."
+  ],
+  "why": "One part of the cake is bigger, so the 2 parts are not halves.",
+  "say": [
+   "Halves are 2 equal parts.",
+   "The parts are not equal.",
+   "It is not a half."
+  ],
+  "answer": "Tiny is not right, because the parts are not equal."
+ },
+ "wedo-0": {
+  "goal": "We decide: which orange is cut in half?",
+  "steps": [
+   "Look at orange A: one part is bigger. No.",
+   "Look at orange B: the parts are the same size. Yes.",
+   "So A no, B yes. Circle B."
+  ],
+  "why": "Orange B has 2 equal parts; one part of orange A is bigger.",
+  "say": [
+   "Equal parts make halves.",
+   "B has equal parts.",
+   "B is cut in half."
+  ],
+  "answer": "Orange B is cut in half, so circle B."
+ },
+ "wedo-1": {
+  "goal": "We decide: who shaded a half, Kim, Max or both?",
+  "steps": [
+   "Look at Kim's circle: it is cut across.",
+   "Fold it: the parts match. Kim is right.",
+   "Look at Max's circle: it is cut on a slant.",
+   "Fold it: the parts match. Max is right.",
+   "So Kim is right and Max is right. Circle both."
+  ],
+  "why": "Kim and Max each cut through the middle, so both circles have 2 equal parts.",
+  "say": [
+   "A half can be cut",
+   "in different ways.",
+   "Both have equal parts.",
+   "Both show a half."
+  ],
+  "answer": "Kim and Max are both right, so circle both."
+ },
+ "wedo-2": {
+  "goal": "We decide: which shapes show a half?",
+  "steps": [
+   "Fold A on the line: the parts match. Yes.",
+   "Look at B: one part is bigger. No.",
+   "Fold C on the line: the parts match. Yes.",
+   "So A yes, B no, C yes. Circle A and C."
+  ],
+  "why": "A and C each have 2 equal parts that match when folded; B does not.",
+  "say": [
+   "I fold on the line.",
+   "If the parts match,",
+   "they are halves.",
+   "A and C show a half."
+  ],
+  "answer": "A and C show a half, so circle A and C."
+ },
+ "wedo-3": {
+  "goal": "We decide: is half of the square shaded?",
+  "steps": [
+   "Look at the shaded part.",
+   "Look at the white part.",
+   "Compare: they are not the same size.",
+   "So circle No. Half is not shaded."
+  ],
+  "why": "The shaded part and the white part are not the same size, so they are not halves.",
+  "say": [
+   "Halves are 2 equal parts.",
+   "The parts are not equal.",
+   "I circle No."
+  ],
+  "answer": "No, half of the square is not shaded."
+ },
+ "youdo-0": {
+  "goal": "We decide: which cake is cut in half?",
+  "steps": [
+   "Look at cake A: the 2 parts are the same size. Yes.",
+   "Look at cake B: one part is bigger. No.",
+   "So A yes, B no. Circle A."
+  ],
+  "why": "Cake A has 2 equal parts; one part of cake B is bigger.",
+  "say": [
+   "Halves are 2 equal parts.",
+   "Cake A has 2 equal parts."
+  ],
+  "answer": "Cake A is cut in half, so circle A."
+ },
+ "youdo-1": {
+  "goal": "We decide: which chocolate bar is cut in half?",
+  "steps": [
+   "Look at bar A: the line is not in the middle. No.",
+   "Look at bar B: the line is in the middle. Yes.",
+   "So A no, B yes. Circle B."
+  ],
+  "why": "The line in bar B makes 2 equal parts; bar A has a small piece and a big piece.",
+  "say": [
+   "The line makes 2 equal parts.",
+   "Bar B is cut in half."
+  ],
+  "answer": "Bar B is cut in half, so circle B."
+ },
+ "youdo-2": {
+  "goal": "We decide: is the sandwich cut in half?",
+  "steps": [
+   "Count the parts: 2.",
+   "Fold corner to corner in your head.",
+   "Check: the parts match.",
+   "So circle Yes. The sandwich is cut in half."
+  ],
+  "why": "The corner to corner cut makes 2 equal parts, so the sandwich is cut in half.",
+  "say": [
+   "Corner to corner",
+   "makes 2 equal parts.",
+   "The parts match.",
+   "I circle Yes."
+  ],
+  "answer": "Yes, the sandwich is cut in half."
+ },
+ "youdo-3": {
+  "goal": "We decide: which shapes show a half?",
+  "steps": [
+   "Look at A: the shaded and white parts are not equal. No.",
+   "Look at B: the shaded and white parts are equal. Yes.",
+   "Fold C on its line: the parts match. Yes.",
+   "So A no, B yes, C yes. Circle B and C."
+  ],
+  "why": "B and C each have a shaded part the same size as the white part; A does not.",
+  "say": [
+   "A half can be cut",
+   "in different ways.",
+   "B and C show a half."
+  ],
+  "answer": "B and C show a half, so circle B and C."
+ },
+ "youdo-4": {
+  "goal": "We decide: which shapes show a half?",
+  "steps": [
+   "Look at A: the shaded and white parts are equal. Yes.",
+   "Look at B: only a small corner is shaded. No.",
+   "Look at C: the shaded and white parts are equal. Yes.",
+   "So A yes, B no, C yes. Circle A and C."
+  ],
+  "why": "In A and C the shaded part is the same size as the white part; B shades only a small corner.",
+  "say": [
+   "A half can be cut",
+   "in different ways.",
+   "A and C show a half."
+  ],
+  "answer": "A and C show a half, so circle A and C."
+ },
+ "youdo-5": {
+  "goal": "We decide: which triangle shows a half?",
+  "steps": [
+   "Look at triangle A: the top part is small. No.",
+   "Look at B: the line ends at the middle of the bottom.",
+   "Fold B in your head: the parts match. Yes.",
+   "So A no, B yes. Circle B."
+  ],
+  "why": "The line in triangle B goes from the top to the middle of the bottom, so it makes 2 equal parts.",
+  "say": [
+   "Top to the middle",
+   "makes 2 equal parts.",
+   "Triangle B shows a half."
+  ],
+  "answer": "Triangle B shows a half, so circle B."
+ },
+ "youdo-6": {
+  "goal": "We decide: is half of the shape shaded?",
+  "steps": [
+   "Count the equal parts: 4.",
+   "Count the shaded parts: 2.",
+   "Count the white parts: 2.",
+   "Move the shaded parts together in your head.",
+   "So circle Yes. Half of the shape is shaded."
+  ],
+  "why": "2 of the 4 equal parts are shaded and 2 are white, so the shaded part is the same size as the white part.",
+  "say": [
+   "The shaded parts together",
+   "are the same size",
+   "as the white parts.",
+   "I circle Yes."
+  ],
+  "answer": "Yes, half of the shape is shaded."
+ },
+ "youdo-7": {
+  "goal": "We decide: is Tiny right that 2 parts is always a half?",
+  "steps": [
+   "Count the parts in the picture: 2.",
+   "Check the size: the parts are not equal.",
+   "2 parts are halves only if they are equal.",
+   "So circle False."
+  ],
+  "why": "The picture has 2 parts that are not equal, so 2 parts is not always a half.",
+  "say": [
+   "2 parts are halves",
+   "only if they are equal.",
+   "These parts are not equal.",
+   "I circle False."
+  ],
+  "answer": "Circle False, because 2 parts are a half only when they are equal."
+ },
+ "warm-0": {
+  "goal": "We find: 5 + 3 = ?",
+  "steps": [
+   "Count the red counters: 5.",
+   "Keep counting the blue: 6, 7, 8.",
+   "So 5 + 3 = 8."
+  ],
+  "why": "5 and 3 more make 8.",
+  "say": [
+   "5 and 3 more.",
+   "I count them all.",
+   "5 + 3 = 8."
+  ],
+  "answer": "5 + 3 = 8."
+ },
+ "warm-1": {
+  "goal": "We find: how many counters?",
+  "steps": [
+   "The top row is full: 5.",
+   "Count on along the bottom row: 6, 7, 8, 9.",
+   "So there are 9 counters."
+  ],
+  "why": "5 on top and 4 more on the bottom make 9.",
+  "say": [
+   "The top row is 5.",
+   "Count on along the bottom.",
+   "There are 9 counters."
+  ],
+  "answer": "There are 9 counters."
+ },
+ "warm-2": {
+  "goal": "We find: the triangle.",
+  "steps": [
+   "Look at each shape.",
+   "Count the sides of each shape.",
+   "Find the shape with 3 straight sides.",
+   "So the triangle is the 3rd shape. Circle it."
+  ],
+  "why": "The 3rd shape has 3 straight sides and 3 corners, so it is a triangle.",
+  "say": [
+   "A triangle has",
+   "3 straight sides.",
+   "The triangle is",
+   "the 3rd shape."
+  ],
+  "answer": "The triangle is the 3rd shape."
+ }
+}

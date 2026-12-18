@@ -1,0 +1,33 @@
+{
+ "warm-2": {
+  "goal": "We find: 100 − 30 = ?",
+  "steps": [
+   "100 is 10 tens. 30 is 3 tens.",
+   "Think 10 − 3 = 7.",
+   "7 tens is 70.",
+   "So 100 − 30 = 70."
+  ],
+  "why": "10 − 3 = 7, so 10 tens − 3 tens = 7 tens.",
+  "say": [
+   "100 is 10 tens.",
+   "30 is 3 tens.",
+   "10 − 3 = 7.",
+   "100 − 30 = 70."
+  ],
+  "answer": "100 − 30 = 70."
+ },
+ "pre-1": {
+  "goal": "We find: 1 cm = ? mm.",
+  "steps": [
+   "Look at 1 cm on a ruler.",
+   "Count the small spaces in 1 cm.",
+   "So 1 cm = 10 mm."
+  ],
+  "why": "Each cm is split into 10 equal mm.",
+  "say": [
+   "How many mm in 1 cm?",
+   "1 cm = 10 mm."
+  ],
+  "answer": "1 cm = 10 mm."
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "warm-2": {
+  "goal": "We find: 2 kilograms = ? grams.",
+  "steps": [
+   "1 kilogram = 1,000 grams.",
+   "Kilograms to grams is big to small, so multiply.",
+   "So 2 kilograms = 2 × 1,000 = 2,000 grams."
+  ],
+  "why": "Each kilogram is 1,000 grams. Check: 2,000 ÷ 1,000 = 2.",
+  "say": [
+   "1 kilogram = 1,000 grams.",
+   "Big to small: multiply.",
+   "2 kilograms = 2,000 grams."
+  ],
+  "answer": "2 kilograms = 2,000 grams."
+ },
+ "youdo-9": {
+  "goal": "We decide: why 1,505,000 says “five hundred five thousand”.",
+  "steps": [
+   "Split 1,505,000 at the commas: 1 | 505 | 000.",
+   "The 1 is the millions part: one million.",
+   "The 3 digits between the commas are the thousands part: 505.",
+   "Read 505 as one number: five hundred five.",
+   "Then say its label once: thousand.",
+   "So 505 is one part, the thousands: five hundred five thousand."
+  ],
+  "why": "The 3 digits between the commas make one number, 505, so we read it once and then say thousand.",
+  "say": [
+   "3 digits between commas: one part.",
+   "Read the part, then its label.",
+   "Five hundred five thousand."
+  ],
+  "answer": "Thousands. The three digits between the commas make one number: five hundred five thousand."
+ }
+}

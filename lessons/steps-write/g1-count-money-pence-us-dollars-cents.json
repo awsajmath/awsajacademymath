@@ -1,0 +1,305 @@
+{
+ "pre-0": {
+  "goal": "We find: 5, 10, 15, ?",
+  "steps": [
+   "Count in 5s. Each jump is +5.",
+   "The last number is 15.",
+   "Jump +5: 15 + 5 = 20.",
+   "So 5, 10, 15, 20."
+  ],
+  "why": "20 is 5 more than 15.",
+  "say": [
+   "Count in 5s: add 5.",
+   "5, 10, 15, 20."
+  ],
+  "answer": "The next number is 20."
+ },
+ "pre-2": {
+  "goal": "We find: 2, 4, 6, ?",
+  "steps": [
+   "Count in 2s. Each jump is +2.",
+   "The last number is 6.",
+   "Jump +2: 6 + 2 = 8.",
+   "So 2, 4, 6, 8."
+  ],
+  "why": "8 is 2 more than 6.",
+  "say": [
+   "Count in 2s: add 2.",
+   "2, 4, 6, 8."
+  ],
+  "answer": "The next number is 8."
+ },
+ "warm-0": {
+  "goal": "We find: 7 + 8 = ?",
+  "steps": [
+   "Start at 8, the bigger number.",
+   "8 and 2 make 10. 7 is 2 and 5.",
+   "10 and 5 more is 15.",
+   "So 7 + 8 = 15."
+  ],
+  "why": "We made 10 first. 10 and 5 make 15.",
+  "say": [
+   "8 and 2 make 10.",
+   "7 is 2 and 5.",
+   "10 and 5 is 15."
+  ],
+  "answer": "7 + 8 = 15."
+ },
+ "warm-3": {
+  "goal": "We find: 20 + 10 = ?",
+  "steps": [
+   "20 is 2 tens. 10 is 1 ten.",
+   "Think 2 + 1 = 3.",
+   "3 tens is 30.",
+   "So 20 + 10 = 30."
+  ],
+  "why": "2 + 1 = 3, so 2 tens + 1 ten = 3 tens.",
+  "say": [
+   "20 is 2 tens.",
+   "10 is 1 ten.",
+   "2 + 1 = 3.",
+   "20 + 10 = 30."
+  ],
+  "answer": "20 + 10 = 30."
+ },
+ "ido-0": {
+  "goal": "We find: how much money in all.",
+  "steps": [
+   "Count the 10 dh coins in 10s: 10, 20, 30, 40 dh.",
+   "So the total is 40 dh."
+  ],
+  "why": "10 + 10 + 10 + 10 = 40 dh.",
+  "say": [
+   "Count in 10s: 10, 20, 30, 40.",
+   "It is 40 dh."
+  ],
+  "answer": "The total is 40 dh."
+ },
+ "ido-1": {
+  "goal": "We find: how much money in all.",
+  "steps": [
+   "Start with the biggest coin: 10 dh.",
+   "Count on: 20, 30, 35, 36 dh.",
+   "So the total is 36 dh."
+  ],
+  "why": "10 + 10 + 10 + 5 + 1 = 36 dh.",
+  "say": [
+   "Biggest first.",
+   "Count on: 10, 20, 30, 35, 36.",
+   "It is 36 dh."
+  ],
+  "answer": "The total is 36 dh."
+ },
+ "wedo-0": {
+  "goal": "We find: how much money in all.",
+  "steps": [
+   "Count the 5 dh coins in 5s: 5, 10, 15, 20, 25, 30 dh.",
+   "So the total is 30 dh."
+  ],
+  "why": "6 × 5 = 30: 30 in all.",
+  "say": [
+   "Count in 5s to 30.",
+   "It is 30 dh."
+  ],
+  "answer": "The total is 30 dh."
+ },
+ "wedo-1": {
+  "goal": "We find: how much money in all.",
+  "steps": [
+   "Start with the biggest coin: 50 dh.",
+   "Count on: 75, 85, 86 dh.",
+   "So the total is 86 dh."
+  ],
+  "why": "50 + 25 + 10 + 1 = 86 dh.",
+  "say": [
+   "Biggest first.",
+   "Count on: 50, 75, 85, 86.",
+   "It is 86 dh."
+  ],
+  "answer": "The total is 86 dh."
+ },
+ "wedo-2": {
+  "goal": "We find: how much money in all.",
+  "steps": [
+   "Start with the biggest coin: 25 dh.",
+   "Count on: 50, 60, 65, 66 dh.",
+   "So the total is 66 dh."
+  ],
+  "why": "25 + 25 + 10 + 5 + 1 = 66 dh.",
+  "say": [
+   "Biggest first.",
+   "Count on: 25, 50, 60, 65, 66.",
+   "It is 66 dh."
+  ],
+  "answer": "The total is 66 dh."
+ },
+ "youdo-0": {
+  "goal": "We find: how much money in all.",
+  "steps": [
+   "Count the 10 dh coins in 10s: 10, 20, 30, 40, 50 dh.",
+   "So the total is 50 dh."
+  ],
+  "why": "10 + 10 + 10 + 10 + 10 = 50 dh.",
+  "say": [
+   "Count in 10s to 50.",
+   "It is 50 dh."
+  ],
+  "answer": "The total is 50 dh."
+ },
+ "youdo-1": {
+  "goal": "We find: how much money in all.",
+  "steps": [
+   "Count the 5 dh coins in 5s: 5, 10, 15, 20 dh.",
+   "So the total is 20 dh."
+  ],
+  "why": "5 + 5 + 5 + 5 = 20 dh.",
+  "say": [
+   "Count in 5s: 5, 10, 15, 20.",
+   "It is 20 dh."
+  ],
+  "answer": "The total is 20 dh."
+ },
+ "youdo-3": {
+  "goal": "We find: how much money in all.",
+  "steps": [
+   "Start with the biggest coin: 25 dh.",
+   "Count on: 35, 45, 46 dh.",
+   "So the total is 46 dh."
+  ],
+  "why": "25 + 10 + 10 + 1 = 46 dh.",
+  "say": [
+   "Biggest first.",
+   "Count on: 25, 35, 45, 46.",
+   "It is 46 dh."
+  ],
+  "answer": "The total is 46 dh."
+ },
+ "youdo-4": {
+  "goal": "We find: how much money in all.",
+  "steps": [
+   "Start with the biggest coin: 50 dh.",
+   "Count on: 75, 85, 90, 95, 96 dh.",
+   "So the total is 96 dh."
+  ],
+  "why": "1 × 50 = 50 and 1 × 25 = 25 and 1 × 10 = 10 and 2 × 5 = 10 and 1 × 1 = 1: 96 in all.",
+  "say": [
+   "Biggest first.",
+   "Count on to 96.",
+   "It is 96 dh."
+  ],
+  "answer": "The total is 96 dh."
+ },
+ "wedo-3": {
+  "goal": "We decide: does Box A have more money?",
+  "steps": [
+   "Count Box A: 10, 20, 30. A has 30 dh.",
+   "Count Box B: 25, 35. B has 35 dh.",
+   "35 is more than 30.",
+   "So circle False. B has more money."
+  ],
+  "why": "A has 30 dh and B has 35 dh: fewer coins can be worth more.",
+  "say": [
+   "A has 30 dh.",
+   "B has 35 dh.",
+   "It is false."
+  ],
+  "answer": "False. A has 30 dh. B has 35 dh.",
+  "note": "The coins are only in the picture; the guide counts A: 10, 20, 30 and B: 25, 35."
+ },
+ "youdo-2": {
+  "goal": "We find: the coin worth the most.",
+  "steps": [
+   "Read each value: 5, 1, 25, 10.",
+   "25 is the biggest number.",
+   "So circle 25 dh."
+  ],
+  "why": "25 dh is worth more than 10 dh, 5 dh and 1 dh.",
+  "say": [
+   "Read each value.",
+   "25 is the most.",
+   "Circle 25 dh."
+  ],
+  "answer": "Circle 25 dh."
+ },
+ "youdo-5": {
+  "goal": "We find: how much money Ali and Huda have in all.",
+  "steps": [
+   "Write 25 + 36 in columns.",
+   "Ones: 5 + 6 = 11. Write 1. Exchange 10 ones for 1 ten.",
+   "Tens: 2 + 3 + 1 = 6.",
+   "So they have 61 dh in all."
+  ],
+  "why": "25 + 36 = 61; check: 61 − 25 = 36.",
+  "say": [
+   "Ones: 11. Exchange.",
+   "Tens: 6.",
+   "They have 61 dh."
+  ],
+  "answer": "They have 61 dh in all."
+ },
+ "youdo-6": {
+  "goal": "We find: who has more money.",
+  "steps": [
+   "Count Sara's coins: 10, 20, 30, 40. Sara has 40 dh.",
+   "Count Omar's coins: 25, 35, 40, 41. Omar has 41 dh.",
+   "41 is more than 40.",
+   "So Omar has more money: 41 dh."
+  ],
+  "why": "41 dh is 1 dh more than 40 dh.",
+  "say": [
+   "Sara has 40 dh.",
+   "Omar has 41 dh.",
+   "Omar has more."
+  ],
+  "answer": "Omar has more money: 41 dh.",
+  "note": "The coins are only in the picture; the guide gives the counts."
+ },
+ "exit-0": {
+  "goal": "We find: how much money in all.",
+  "steps": [
+   "Start with the biggest coin: 25 dh.",
+   "Count on: 35, 45, 50, 51 dh.",
+   "So the total is 51 dh."
+  ],
+  "why": "25 + 10 + 10 + 5 + 1 = 51 dh.",
+  "say": [
+   "Biggest first.",
+   "Count on: 25, 35, 45, 50, 51.",
+   "It is 51 dh."
+  ],
+  "answer": "The total is 51 dh.",
+  "note": "Exit answer key is empty; the guide counts on 25, 35, 45, 50, 51."
+ },
+ "youdo-7": {
+  "goal": "We find: how much money Noor has now.",
+  "steps": [
+   "3 coins of 10 dh: 10, 20, 30 dh.",
+   "Add the 25 dh coin: 30 + 25 = 55 dh.",
+   "Add the 5 dh coin she finds: 55 + 5 = 60 dh.",
+   "So Noor has 60 dh now."
+  ],
+  "why": "30 + 25 + 5 = 60.",
+  "say": [
+   "30 dh in 10s.",
+   "Add 25: 55.",
+   "Add 5: 60 dh."
+  ],
+  "answer": "Noor has 60 dh now."
+ },
+ "exit-1": {
+  "goal": "We find: the coin worth more.",
+  "steps": [
+   "Read the values: 5 dh and 25 dh.",
+   "25 is more than 5.",
+   "The size of a coin does not tell its value.",
+   "So circle 25 dh: its value is more."
+  ],
+  "why": "We read the number on the coin, not its size: 25 is more than 5.",
+  "say": [
+   "Read the values.",
+   "25 is more than 5.",
+   "Circle 25 dh."
+  ],
+  "answer": "Circle 25 dh: its value is more."
+ }
+}

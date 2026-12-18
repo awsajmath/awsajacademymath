@@ -1,0 +1,19 @@
+{
+ "warm-1": {
+  "goal": "We find: the missing factors of 20.",
+  "steps": [
+   "Factors come in pairs that multiply to 20.",
+   "1 × 20 = 20.",
+   "Try 2: 2 × 10 = 20.",
+   "3 does not work. Try 4: 4 × 5 = 20.",
+   "So the missing factors are 4 and 10."
+  ],
+  "why": "2 × 10 = 20 and 4 × 5 = 20, so 4 and 10 are factors.",
+  "say": [
+   "Factors come in pairs.",
+   "2 × 10 = 20.",
+   "4 × 5 = 20."
+  ],
+  "answer": "The missing factors are 4 and 10."
+ }
+}

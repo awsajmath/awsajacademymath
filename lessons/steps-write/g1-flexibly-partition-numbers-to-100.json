@@ -1,0 +1,388 @@
+{
+ "warm-0": {
+  "goal": "We find: 6 + 7 = ?",
+  "steps": [
+   "Start at 7, the bigger number.",
+   "7 and 3 make 10. 6 is 3 and 3.",
+   "10 and 3 more is 13.",
+   "So 6 + 7 = 13."
+  ],
+  "why": "We made 10 first. 10 and 3 make 13.",
+  "say": [
+   "7 and 3 make 10.",
+   "6 is 3 and 3.",
+   "10 and 3 is 13."
+  ],
+  "answer": "6 + 7 = 13."
+ },
+ "warm-2": {
+  "goal": "We find: 2 tens and 5 ones = ?",
+  "steps": [
+   "Count the tens in 10s: 10, 20.",
+   "Count on 5 ones from 20.",
+   "So 2 tens is 20. 5 more ones: 25."
+  ],
+  "why": "2 tens is 20. 5 more ones make 25.",
+  "say": [
+   "Count the tens in 10s.",
+   "Then count on the ones.",
+   "2 tens and 5 ones is 25."
+  ],
+  "answer": "2 tens and 5 ones is 25."
+ },
+ "pre-0": {
+  "goal": "We find: how many tens? How many ones?",
+  "steps": [
+   "Each rod is 1 ten. Count the rods.",
+   "Each cube is 1 one. Count the cubes.",
+   "So there are 4 tens and 5 ones."
+  ],
+  "why": "The rods are the tens. The cubes are the ones.",
+  "say": [
+   "Count the tens.",
+   "Then count the ones.",
+   "4 tens and 5 ones."
+  ],
+  "answer": "There are 4 tens and 5 ones.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "pre-1": {
+  "goal": "We find: 45 = 40 + ?",
+  "steps": [
+   "The whole is 45. One part is 40.",
+   "40 is the tens part.",
+   "The other part is the ones digit.",
+   "So 45 = 40 + 5."
+  ],
+  "why": "45 is 4 tens and 5 ones. 40 + 5 = 45.",
+  "say": [
+   "The whole is 45.",
+   "One part is 40.",
+   "The other part is 5."
+  ],
+  "answer": "45 = 40 + 5."
+ },
+ "pre-2": {
+  "goal": "We find: 3 tens and 2 ones = ?",
+  "steps": [
+   "Count the tens in 10s: 10, 20, 30.",
+   "Count on 2 ones from 30.",
+   "So 3 tens is 30. 2 more ones: 32."
+  ],
+  "why": "3 tens is 30. 2 more ones make 32.",
+  "say": [
+   "Count the tens in 10s.",
+   "Then count on the ones.",
+   "3 tens and 2 ones is 32."
+  ],
+  "answer": "3 tens and 2 ones is 32."
+ },
+ "ido-0": {
+  "goal": "We find: 35 = 30 + ?",
+  "steps": [
+   "The whole is 35. One part is 30.",
+   "30 is the tens part.",
+   "The other part is the ones digit.",
+   "So 35 = 30 + 5."
+  ],
+  "why": "35 is 3 tens and 5 ones. 30 + 5 = 35.",
+  "say": [
+   "The whole is 35.",
+   "One part is 30.",
+   "The other part is 5."
+  ],
+  "answer": "35 = 30 + 5."
+ },
+ "ido-1": {
+  "goal": "We find: 35 = 20 + ?",
+  "steps": [
+   "35 = 30 + 5.",
+   "20 is 1 ten less than 30.",
+   "Exchange 1 ten for 10 ones.",
+   "Now the ones are 10 and 5.",
+   "So 35 = 30 + 5 = 20 + 15."
+  ],
+  "why": "1 ten became 10 ones. 20 + 15 = 35.",
+  "say": [
+   "Exchange 1 ten for 10 ones.",
+   "10 and 5 make 15.",
+   "35 = 20 + 15."
+  ],
+  "answer": "35 = 20 + 15."
+ },
+ "ido-2": {
+  "goal": "We find: 46 = 30 + ?",
+  "steps": [
+   "46 = 40 + 6.",
+   "30 is 1 ten less than 40.",
+   "Exchange 1 ten for 10 ones.",
+   "Now the ones are 10 and 6.",
+   "So 46 = 40 + 6 = 30 + 16."
+  ],
+  "why": "1 ten became 10 ones. 30 + 16 = 46.",
+  "say": [
+   "Exchange 1 ten for 10 ones.",
+   "10 and 6 make 16.",
+   "46 = 30 + 16."
+  ],
+  "answer": "46 = 30 + 16."
+ },
+ "wedo-0": {
+  "goal": "We find: 47 = 30 + ?",
+  "steps": [
+   "47 = 40 + 7.",
+   "30 is 1 ten less than 40.",
+   "Exchange 1 ten for 10 ones.",
+   "Now the ones are 10 and 7.",
+   "So 47 = 40 + 7 = 30 + 17."
+  ],
+  "why": "1 ten became 10 ones. 30 + 17 = 47.",
+  "say": [
+   "Exchange 1 ten for 10 ones.",
+   "10 and 7 make 17.",
+   "47 = 30 + 17."
+  ],
+  "answer": "47 = 30 + 17."
+ },
+ "wedo-1": {
+  "goal": "We find: 42 = 30 + ?",
+  "steps": [
+   "42 = 40 + 2.",
+   "30 is 1 ten less than 40.",
+   "Exchange 1 ten for 10 ones.",
+   "Now the ones are 10 and 2.",
+   "So 42 = 40 + 2 = 30 + 12."
+  ],
+  "why": "1 ten became 10 ones. 30 + 12 = 42.",
+  "say": [
+   "Exchange 1 ten for 10 ones.",
+   "10 and 2 make 12.",
+   "42 = 30 + 12."
+  ],
+  "answer": "42 = 30 + 12.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-2": {
+  "goal": "We find: 64 = 50 + ?",
+  "steps": [
+   "64 = 60 + 4.",
+   "50 is 1 ten less than 60.",
+   "Exchange 1 ten for 10 ones.",
+   "Now the ones are 10 and 4.",
+   "So 64 = 60 + 4 = 50 + 14."
+  ],
+  "why": "1 ten became 10 ones. 50 + 14 = 64.",
+  "say": [
+   "Exchange 1 ten for 10 ones.",
+   "10 and 4 make 14.",
+   "64 = 50 + 14."
+  ],
+  "answer": "64 = 50 + 14."
+ },
+ "exit-0": {
+  "goal": "We find: 53 = 50 + ? and 53 = 40 + ?",
+  "steps": [
+   "53 is 5 tens and 3 ones.",
+   "53 = 50 + 3. 50 is the tens part.",
+   "For 40: exchange 1 ten for 10 ones.",
+   "Now the ones are 10 and 3.",
+   "So 53 = 50 + 3 and 53 = 40 + 13."
+  ],
+  "why": "40 has 1 ten less than 50, so the ones part has 10 more: 13.",
+  "say": [
+   "53 = 50 + 3.",
+   "Exchange 1 ten for 10 ones.",
+   "53 = 40 + 13."
+  ],
+  "answer": "53 = 50 + 3 and 53 = 40 + 13.",
+  "note": "Exit answer key is empty; the answer is worked out from the guide."
+ },
+ "youdo-2": {
+  "goal": "We find: 38 = 20 + ?",
+  "steps": [
+   "38 = 30 + 8.",
+   "20 is 1 ten less than 30.",
+   "Exchange 1 ten for 10 ones.",
+   "Now the ones are 10 and 8.",
+   "So 38 = 30 + 8 = 20 + 18."
+  ],
+  "why": "1 ten became 10 ones. 20 + 18 = 38.",
+  "say": [
+   "Exchange 1 ten for 10 ones.",
+   "10 and 8 make 18.",
+   "38 = 20 + 18."
+  ],
+  "answer": "38 = 20 + 18."
+ },
+ "youdo-3": {
+  "goal": "We find: 45 = 40 + ? and 45 = 30 + ?",
+  "steps": [
+   "45 is 4 tens and 5 ones.",
+   "45 = 40 + 5. 40 is the tens part.",
+   "For 30: exchange 1 ten for 10 ones.",
+   "Now the ones are 10 and 5.",
+   "So 45 = 40 + 5 and 45 = 30 + 15."
+  ],
+  "why": "30 has 1 ten less than 40, so the ones part has 10 more: 15.",
+  "say": [
+   "45 = 40 + 5.",
+   "Exchange 1 ten for 10 ones.",
+   "45 = 30 + 15."
+  ],
+  "answer": "45 = 40 + 5 and 45 = 30 + 15."
+ },
+ "youdo-4": {
+  "goal": "We find: 63 = 50 + ? and 63 = 40 + ?",
+  "steps": [
+   "63 is 6 tens and 3 ones.",
+   "50 is 1 ten less than 60. Exchange 1 ten for 10 ones.",
+   "The ones are 10 and 3.",
+   "40 is 2 tens less than 60. Exchange 2 tens for 20 ones.",
+   "The ones are 20 and 3.",
+   "So 63 = 50 + 13 and 63 = 40 + 23."
+  ],
+  "why": "Each ten we take from the tens part goes to the ones part as 10 ones.",
+  "say": [
+   "1 ten less: 10 more ones.",
+   "63 = 50 + 13.",
+   "63 = 40 + 23."
+  ],
+  "answer": "63 = 50 + 13 and 63 = 40 + 23."
+ },
+ "wedo-3": {
+  "goal": "We decide: is 56 = 40 + 6 right?",
+  "steps": [
+   "Build 40 + 6: 4 tens and 6 ones.",
+   "Count the tens in 10s. Count on the ones.",
+   "Check: is it 56?",
+   "40 + 6 is 46, not 56.",
+   "So circle False. 56 = 40 + 16."
+  ],
+  "why": "56 is 5 tens and 6 ones. 40 has 1 ten less, so the ones part is 10 more: 16.",
+  "say": [
+   "40 + 6 is 46.",
+   "Exchange 1 ten for 10 ones.",
+   "56 = 40 + 16."
+  ],
+  "answer": "False. 56 = 40 + 16."
+ },
+ "youdo-0": {
+  "goal": "We find: 27 = 10 + ?",
+  "steps": [
+   "27 = 20 + 7.",
+   "10 is 1 ten less than 20.",
+   "Exchange 1 ten for 10 ones.",
+   "Now the ones are 10 and 7.",
+   "So 27 = 20 + 7 = 10 + 17."
+  ],
+  "why": "1 ten became 10 ones. 10 + 17 = 27.",
+  "say": [
+   "Exchange 1 ten for 10 ones.",
+   "10 and 7 make 17.",
+   "27 = 10 + 17."
+  ],
+  "answer": "27 = 10 + 17.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-1": {
+  "goal": "We find: 36 = 20 + ?",
+  "steps": [
+   "36 = 30 + 6.",
+   "20 is 1 ten less than 30.",
+   "Exchange 1 ten for 10 ones.",
+   "Now the ones are 10 and 6.",
+   "So 36 = 30 + 6 = 20 + 16."
+  ],
+  "why": "1 ten became 10 ones. 20 + 16 = 36.",
+  "say": [
+   "Exchange 1 ten for 10 ones.",
+   "10 and 6 make 16.",
+   "36 = 20 + 16."
+  ],
+  "answer": "36 = 20 + 16.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "exit-1": {
+  "goal": "We decide: is 74 = 30 + 40 right?",
+  "steps": [
+   "Find 30 + 40: 3 tens + 4 tens.",
+   "3 tens + 4 tens = 7 tens.",
+   "7 tens is 70, not 74.",
+   "So circle False. 30 + 40 = 70."
+  ],
+  "why": "74 has 4 ones. 30 + 40 has 0 ones.",
+  "say": [
+   "Add the tens: 7 tens.",
+   "7 tens is 70.",
+   "Circle False."
+  ],
+  "answer": "False. 30 + 40 = 70, not 74.",
+  "note": "Exit answer key is empty; the answer is worked out from the guide."
+ },
+ "youdo-5": {
+  "goal": "We decide: which cards make 52?",
+  "steps": [
+   "40 + 12: 4 tens, then 1 ten and 2 ones. Yes.",
+   "30 + 22: 3 tens, then 2 tens and 2 ones. Yes.",
+   "50 + 20: 7 tens and 0 ones. No.",
+   "20 + 32: 2 tens, then 3 tens and 2 ones. Yes.",
+   "So circle 40 + 12, 30 + 22 and 20 + 32."
+  ],
+  "why": "Each one we circle has 5 tens and 2 ones in all. 50 + 20 is 70.",
+  "say": [
+   "Add the tens. Add the ones.",
+   "5 tens and 2 ones is 52.",
+   "50 + 20 is 70."
+  ],
+  "answer": "40 + 12, 30 + 22 and 20 + 32 make 52."
+ },
+ "youdo-6": {
+  "goal": "We find: 2 tens and 15 ones. Which number is it?",
+  "steps": [
+   "2 tens is 20.",
+   "15 ones is 1 ten and 5 ones.",
+   "Now there are 3 tens and 5 ones.",
+   "So 20 + 15 = 35. Circle b) 35."
+  ],
+  "why": "15 ones hold 1 more ten. 3 tens and 5 ones is 35.",
+  "say": [
+   "15 ones is 1 ten, 5 ones.",
+   "3 tens and 5 ones.",
+   "Circle 35."
+  ],
+  "answer": "Circle b) 35."
+ },
+ "youdo-7": {
+  "goal": "We find: 81 = ? + 21",
+  "steps": [
+   "81 is 8 tens and 1 one.",
+   "21 is 2 tens and 1 one.",
+   "The ones match: 1 and 1.",
+   "Take 2 tens from 8 tens.",
+   "So 81 = 60 + 21."
+  ],
+  "why": "8 tens − 2 tens = 6 tens. 6 tens is 60. Check: 60 + 21 = 81.",
+  "say": [
+   "81 is 8 tens, 1 one.",
+   "21 uses 2 tens.",
+   "6 tens left: 60."
+  ],
+  "answer": "81 = 60 + 21."
+ },
+ "youdo-8": {
+  "goal": "We decide: is 2 tens and 13 ones 213?",
+  "steps": [
+   "2 tens is 20.",
+   "13 ones is 1 ten and 3 ones.",
+   "Now there are 3 tens and 3 ones.",
+   "So circle False. 2 tens and 13 ones is 33."
+  ],
+  "why": "13 ones hold 1 more ten. 20 + 13 = 33, not 213.",
+  "say": [
+   "2 tens is 20.",
+   "13 ones is 1 ten, 3 ones.",
+   "It is 33."
+  ],
+  "answer": "False. 2 tens and 13 ones is 33."
+ }
+}

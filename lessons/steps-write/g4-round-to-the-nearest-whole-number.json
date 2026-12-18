@@ -1,0 +1,387 @@
+{
+ "pre-0": {
+  "goal": "We find: 36 rounded to the nearest 10.",
+  "steps": [
+   "36 is between 30 and 40.",
+   "Mark halfway: 35.",
+   "36 is after halfway.",
+   "36 is nearer 40 than 30.",
+   "So 36 rounds to 40."
+  ],
+  "why": "36 is after halfway, 35, so it is nearer 40.",
+  "say": [
+   "36 is between 30 and 40.",
+   "It is after halfway.",
+   "36 rounds to 40."
+  ],
+  "answer": "36 rounds to 40."
+ },
+ "ido-0": {
+  "goal": "We find: 12.3 rounded to the nearest whole number.",
+  "steps": [
+   "12.3 is between 12 and 13.",
+   "Mark halfway: 12.5.",
+   "12.3 is before halfway.",
+   "12.3 is nearer 12 than 13.",
+   "So 12.3 rounds to 12."
+  ],
+  "why": "12.3 is before halfway, 12.5, so it is nearer 12.",
+  "say": [
+   "12.3 is between 12 and 13.",
+   "It is before halfway.",
+   "12.3 rounds to 12."
+  ],
+  "answer": "12.3 rounds to 12."
+ },
+ "ido-1": {
+  "goal": "We find: 7.9 rounded to the nearest whole number.",
+  "steps": [
+   "7.9 is between 7 and 8.",
+   "Mark halfway: 7.5.",
+   "7.9 is after halfway.",
+   "7.9 is nearer 8 than 7.",
+   "So 7.9 rounds to 8."
+  ],
+  "why": "7.9 is after halfway, 7.5, so it is nearer 8.",
+  "say": [
+   "7.9 is between 7 and 8.",
+   "It is after halfway.",
+   "7.9 rounds to 8."
+  ],
+  "answer": "7.9 rounds to 8."
+ },
+ "ido-2": {
+  "goal": "We find: 8.5 rounded to the nearest whole number.",
+  "steps": [
+   "8.5 is between 8 and 9.",
+   "Mark halfway: 8.5.",
+   "8.5 is exactly halfway.",
+   "Halfway rounds up to 9.",
+   "So 8.5 rounds to 9."
+  ],
+  "why": "8.5 is exactly halfway between 8 and 9, and halfway rounds up.",
+  "say": [
+   "8.5 is between 8 and 9.",
+   "It is exactly halfway.",
+   "Halfway rounds up.",
+   "8.5 rounds to 9."
+  ],
+  "answer": "8.5 rounds to 9."
+ },
+ "wedo-0": {
+  "goal": "We find: 4.6 rounded to the nearest whole number.",
+  "steps": [
+   "4.6 is between 4 and 5.",
+   "Mark halfway: 4.5.",
+   "4.6 is after halfway.",
+   "4.6 is nearer 5 than 4.",
+   "So 4.6 rounds to 5."
+  ],
+  "why": "4.6 is after halfway, 4.5, so it is nearer 5.",
+  "say": [
+   "4.6 is between 4 and 5.",
+   "It is after halfway.",
+   "4.6 rounds to 5."
+  ],
+  "answer": "4.6 rounds to 5."
+ },
+ "wedo-1": {
+  "goal": "We find: 6.97 rounded to the nearest whole number.",
+  "steps": [
+   "6.97 is between 6 and 7.",
+   "Mark halfway: 6.5.",
+   "6.97 is after halfway.",
+   "6.97 is nearer 7 than 6.",
+   "So 6.97 rounds to 7."
+  ],
+  "why": "6.97 is after halfway, 6.5, so it is nearer 7.",
+  "say": [
+   "6.97 is between 6 and 7.",
+   "It is after halfway.",
+   "6.97 rounds to 7."
+  ],
+  "answer": "6.97 rounds to 7."
+ },
+ "wedo-2": {
+  "goal": "We decide: is Tiny right that 5.2 rounds down to 4?",
+  "steps": [
+   "5.2 is between 5 and 6.",
+   "Mark halfway: 5.5. 5.2 is before halfway.",
+   "5.2 is nearer 5. Rounding down keeps the 5.",
+   "So circle False. 5.2 rounds to 5."
+  ],
+  "why": "Rounding down goes to the whole number just below, 5, not to 4.",
+  "say": [
+   "5.2 is between 5 and 6.",
+   "It is before halfway.",
+   "5.2 rounds to 5."
+  ],
+  "answer": "False. 5.2 rounds to 5."
+ },
+ "wedo-3": {
+  "goal": "We find: 3.28 rounded to the nearest whole number.",
+  "steps": [
+   "3.28 is between 3 and 4.",
+   "Mark halfway: 3.5.",
+   "3.28 is before halfway.",
+   "3.28 is nearer 3 than 4.",
+   "So 3.28 rounds to 3. Circle a) 3."
+  ],
+  "why": "3.28 is before halfway, 3.5, so it is nearer 3.",
+  "say": [
+   "3.28 is between 3 and 4.",
+   "It is before halfway.",
+   "3.28 rounds to 3."
+  ],
+  "answer": "3.28 rounds to 3. Circle a) 3."
+ },
+ "youdo-0": {
+  "goal": "We find: 2.4 rounded to the nearest whole number.",
+  "steps": [
+   "2.4 is between 2 and 3.",
+   "Mark halfway: 2.5.",
+   "2.4 is before halfway.",
+   "2.4 is nearer 2 than 3.",
+   "So 2.4 rounds to 2."
+  ],
+  "why": "2.4 is before halfway, 2.5, so it is nearer 2.",
+  "say": [
+   "2.4 is between 2 and 3.",
+   "It is before halfway.",
+   "2.4 rounds to 2."
+  ],
+  "answer": "2.4 rounds to 2."
+ },
+ "youdo-1": {
+  "goal": "We find: 15.8 rounded to the nearest whole number.",
+  "steps": [
+   "15.8 is between 15 and 16.",
+   "Mark halfway: 15.5.",
+   "15.8 is after halfway.",
+   "15.8 is nearer 16 than 15.",
+   "So 15.8 rounds to 16."
+  ],
+  "why": "15.8 is after halfway, 15.5, so it is nearer 16.",
+  "say": [
+   "15.8 is between 15 and 16.",
+   "It is after halfway.",
+   "15.8 rounds to 16."
+  ],
+  "answer": "15.8 rounds to 16."
+ },
+ "youdo-2": {
+  "goal": "We find: each number rounded to the nearest whole number.",
+  "steps": [
+   "3.6 is between 3 and 4, after 3.5. It is nearer 4.",
+   "10.2 is between 10 and 11, before 10.5. It is nearer 10.",
+   "So 3.6 rounds to 4, 10.2 rounds to 10."
+  ],
+  "why": "Each number goes to the nearer whole number.",
+  "say": [
+   "Find the two whole numbers.",
+   "Mark halfway.",
+   "Go to the nearer one."
+  ],
+  "answer": "3.6 rounds to 4, 10.2 rounds to 10."
+ },
+ "youdo-3": {
+  "goal": "We find: the numbers that round to 8.",
+  "steps": [
+   "Round each number to the nearest whole number.",
+   "7.5 rounds to 8. Yes.",
+   "8.4 rounds to 8. Yes.",
+   "8.5 rounds to 9. No.",
+   "7.49 rounds to 7. No.",
+   "So circle a) 7.5 and b) 8.4."
+  ],
+  "why": "Only the numbers whose nearer whole number is 8 round to it.",
+  "say": [
+   "Round each number.",
+   "Is it 8?",
+   "Circle the ones that are."
+  ],
+  "answer": "The numbers that round to 8: a) 7.5, b) 8.4."
+ },
+ "youdo-4": {
+  "goal": "We find: 3,086.157 rounded to the nearest whole number.",
+  "steps": [
+   "3,086.157 is between 3,086 and 3,087.",
+   "Mark halfway: 3,086.5.",
+   "3,086.157 is before halfway.",
+   "3,086.157 is nearer 3,086 than 3,087.",
+   "So 3,086.157 rounds to 3,086."
+  ],
+  "why": "3,086.157 is before halfway, 3,086.5, so it is nearer 3,086.",
+  "say": [
+   "3,086.157 is between 3,086 and 3,087.",
+   "It is before halfway.",
+   "3,086.157 rounds to 3,086."
+  ],
+  "answer": "3,086.157 rounds to 3,086."
+ },
+ "youdo-5": {
+  "goal": "We find: QR 12.75 rounded to the nearest riyal.",
+  "steps": [
+   "QR 12.75 is between QR 12 and QR 13.",
+   "Mark halfway: QR 12.50.",
+   "QR 12.75 is after halfway. It is nearer QR 13.",
+   "So the book costs about QR 13."
+  ],
+  "why": "12.75 is after halfway 12.50, so it is nearer QR 13.",
+  "say": [
+   "QR 12.75 is between 12 and 13.",
+   "It is after halfway.",
+   "It rounds to QR 13."
+  ],
+  "answer": "The book costs about QR 13."
+ },
+ "youdo-6": {
+  "goal": "We find: the smallest and largest numbers with 1 decimal place that round to 6.",
+  "steps": [
+   "Halfway between 5 and 6 is 5.5. It rounds up to 6.",
+   "Halfway between 6 and 7 is 6.5. It rounds up to 7.",
+   "6.4 is the last one before 6.5.",
+   "So the smallest is 5.5 and the largest is 6.4."
+  ],
+  "why": "5.5 is halfway and rounds up to 6; 6.5 rounds up to 7, so 6.4 is the largest.",
+  "say": [
+   "The smallest is 5.5.",
+   "The largest is 6.4."
+  ],
+  "answer": "The smallest is 5.5. The largest is 6.4."
+ },
+ "youdo-7": {
+  "goal": "We decide: is Reem right that 9.5 rounds to 9?",
+  "steps": [
+   "9.5 is between 9 and 10.",
+   "Mark halfway: 9.5.",
+   "9.5 is exactly halfway. Halfway rounds up.",
+   "So circle False. 9.5 rounds to 10."
+  ],
+  "why": "9.5 is in the middle, and halfway rounds up to 10.",
+  "say": [
+   "9.5 is exactly halfway.",
+   "Halfway rounds up.",
+   "9.5 rounds to 10."
+  ],
+  "answer": "False. 9.5 rounds to 10."
+ },
+ "exit-0": {
+  "goal": "We find: each number rounded to the nearest whole number.",
+  "steps": [
+   "6.4 is between 6 and 7, before 6.5. It is nearer 6.",
+   "6.85 is between 6 and 7, after 6.5. It is nearer 7.",
+   "So 6.4 rounds to 6, 6.85 rounds to 7."
+  ],
+  "why": "Each number goes to the nearer whole number.",
+  "say": [
+   "Find the two whole numbers.",
+   "Mark halfway.",
+   "Go to the nearer one."
+  ],
+  "answer": "6.4 rounds to 6, 6.85 rounds to 7.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out and agrees with the guide."
+ },
+ "exit-1": {
+  "goal": "We find: 5.38 rounded to the nearest whole number.",
+  "steps": [
+   "5.38 is between 5 and 6.",
+   "Mark halfway: 5.5.",
+   "5.38 is before halfway.",
+   "5.38 is nearer 5 than 6.",
+   "So 5.38 rounds to 5. It is less than 5.5."
+  ],
+  "why": "5.38 is before halfway, 5.5, so it is nearer 5.",
+  "say": [
+   "5.38 is between 5 and 6.",
+   "It is before halfway.",
+   "5.38 rounds to 5."
+  ],
+  "answer": "5.38 rounds to 5. It is less than 5.5.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out and agrees with the guide."
+ },
+ "youdo-8": {
+  "goal": "We find: 6.3 rounded to the nearest whole number.",
+  "steps": [
+   "6.3 is between 6 and 7.",
+   "Mark halfway: 6.5.",
+   "6.3 is before halfway.",
+   "6.3 is nearer 6 than 7.",
+   "So 6.3 rounds to 6."
+  ],
+  "why": "6.3 is before halfway, 6.5, so it is nearer 6.",
+  "say": [
+   "6.3 is between 6 and 7.",
+   "It is before halfway.",
+   "6.3 rounds to 6."
+  ],
+  "answer": "6.3 rounds to 6."
+ },
+ "youdo-9": {
+  "goal": "We find: 21.7 rounded to the nearest whole number.",
+  "steps": [
+   "21.7 is between 21 and 22.",
+   "Mark halfway: 21.5.",
+   "21.7 is after halfway.",
+   "21.7 is nearer 22 than 21.",
+   "So 21.7 rounds to 22."
+  ],
+  "why": "21.7 is after halfway, 21.5, so it is nearer 22.",
+  "say": [
+   "21.7 is between 21 and 22.",
+   "It is after halfway.",
+   "21.7 rounds to 22."
+  ],
+  "answer": "21.7 rounds to 22."
+ },
+ "youdo-10": {
+  "goal": "We find: the numbers that round to 5.",
+  "steps": [
+   "Round each number to the nearest whole number.",
+   "4.5 rounds to 5. Yes.",
+   "5.5 rounds to 6. No.",
+   "4.9 rounds to 5. Yes.",
+   "5.09 rounds to 5. Yes.",
+   "So circle a) 4.5, c) 4.9 and d) 5.09."
+  ],
+  "why": "Only the numbers whose nearer whole number is 5 round to it.",
+  "say": [
+   "Round each number.",
+   "Is it 5?",
+   "Circle the ones that are."
+  ],
+  "answer": "The numbers that round to 5: a) 4.5, c) 4.9, d) 5.09."
+ },
+ "youdo-11": {
+  "goal": "We find: QR 24.50 rounded to the nearest riyal.",
+  "steps": [
+   "QR 24.50 is between QR 24 and QR 25.",
+   "Mark halfway: QR 24.50.",
+   "QR 24.50 is exactly halfway. Halfway rounds up.",
+   "So the scarf costs about QR 25."
+  ],
+  "why": "24.50 is exactly halfway between QR 24 and QR 25, and halfway rounds up.",
+  "say": [
+   "QR 24.50 is exactly halfway.",
+   "Halfway rounds up.",
+   "It rounds to QR 25."
+  ],
+  "answer": "The scarf costs about QR 25."
+ },
+ "youdo-12": {
+  "goal": "We decide: is Sara right that 7.48 rounds to 8?",
+  "steps": [
+   "7.48 is between 7 and 8.",
+   "Mark halfway: 7.5. 7.48 is less than 7.5.",
+   "7.48 is before halfway, so it is nearer 7.",
+   "So circle False. 7.48 rounds to 7."
+  ],
+  "why": "7.48 is less than 7.5, so it is closer to 7.",
+  "say": [
+   "7.48 is before halfway.",
+   "It is nearer 7.",
+   "7.48 rounds to 7."
+  ],
+  "answer": "False. 7.48 rounds to 7."
+ }
+}

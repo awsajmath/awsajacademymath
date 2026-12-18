@@ -1,0 +1,18 @@
+{
+ "warm-1": {
+  "goal": "We find: 3/4 of 60.",
+  "steps": [
+   "Draw a bar for 60 in 4 equal parts.",
+   "Find 1 part: 60 ÷ 4 = 15.",
+   "3/4 is 3 parts: 3 × 15 = 45.",
+   "So 3/4 of 60 = 45."
+  ],
+  "why": "1 part is 15, and 3/4 is 3 parts: 3 × 15 = 45.",
+  "say": [
+   "1 part: 60 ÷ 4 = 15.",
+   "3 parts: 3 × 15 = 45.",
+   "3/4 of 60 is 45."
+  ],
+  "answer": "3/4 of 60 = 45."
+ }
+}

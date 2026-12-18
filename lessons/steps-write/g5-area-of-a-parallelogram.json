@@ -1,0 +1,17 @@
+{
+ "warm-1": {
+  "goal": "We find: 3 feet = ? inches.",
+  "steps": [
+   "1 foot = 12 inches.",
+   "Feet to inches is big to small, so multiply.",
+   "So 3 feet = 3 × 12 = 36 inches."
+  ],
+  "why": "Each foot is 12 inches. Check: 36 ÷ 12 = 3.",
+  "say": [
+   "1 foot = 12 inches.",
+   "Big to small: multiply.",
+   "3 feet = 36 inches."
+  ],
+  "answer": "3 feet = 36 inches."
+ }
+}

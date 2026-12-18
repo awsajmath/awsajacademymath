@@ -1,0 +1,48 @@
+{
+ "warm-3": {
+  "goal": "We find: the total of 50 dh, 25 dh, 10 dh and 10 dh.",
+  "steps": [
+   "Start with the biggest coin: 50 dh.",
+   "Count on: 75, 85, 95 dh.",
+   "So the total is 95 dh."
+  ],
+  "why": "50 + 25 + 10 + 10 = 95 dh.",
+  "say": [
+   "Biggest first.",
+   "Count on: 50, 75, 85, 95.",
+   "It is 95 dh."
+  ],
+  "answer": "The total is 95 dh."
+ },
+ "pre-0": {
+  "goal": "We find: 84 = 80 + ?",
+  "steps": [
+   "The whole is 84. One part is 80.",
+   "80 is the tens part.",
+   "The other part is the ones digit.",
+   "So 84 = 80 + 4."
+  ],
+  "why": "84 is 8 tens and 4 ones. 80 + 4 = 84.",
+  "say": [
+   "The whole is 84.",
+   "One part is 80.",
+   "The other part is 4."
+  ],
+  "answer": "84 = 80 + 4."
+ },
+ "pre-2": {
+  "goal": "We find: 1 ten = ? ones.",
+  "steps": [
+   "Look at 1 ten rod.",
+   "Lay cubes along it, 1 at a time.",
+   "Count the cubes.",
+   "So 1 ten = 10 ones."
+  ],
+  "why": "10 ones fill 1 ten rod. We can exchange 10 ones for 1 ten.",
+  "say": [
+   "Count the cubes in 1 ten.",
+   "10 ones make 1 ten."
+  ],
+  "answer": "1 ten = 10 ones."
+ }
+}

@@ -1,0 +1,95 @@
+{
+ "pre-0": {
+  "goal": "We find: the number after 4. Is it 3 or 5?",
+  "steps": [
+   "After means the next number.",
+   "Count: 3, 4, then 5.",
+   "3 comes before 4, not after.",
+   "So the number after 4 is 5."
+  ],
+  "why": "When we count, 5 comes right after 4.",
+  "say": [
+   "After means the next number.",
+   "After 4 comes 5."
+  ],
+  "answer": "The number after 4 is 5."
+ },
+ "pre-1": {
+  "goal": "We find: the number before 7. Is it 6 or 8?",
+  "steps": [
+   "Before means just behind.",
+   "Count: 5, 6, 7.",
+   "We say 6 just before 7.",
+   "8 comes after 7, not before.",
+   "So the number before 7 is 6."
+  ],
+  "why": "When we count, 6 comes right before 7.",
+  "say": [
+   "Before means just behind.",
+   "Before 7 is 6."
+  ],
+  "answer": "The number before 7 is 6."
+ },
+ "warm-3": {
+  "goal": "We find: 8 − 3 = ?",
+  "steps": [
+   "Count the counters: 8.",
+   "Take away 3.",
+   "Count the counters left: 1, 2, 3, 4, 5.",
+   "So 8 − 3 = 5."
+  ],
+  "why": "8 take away 3 leaves 5.",
+  "say": [
+   "8 take away 3.",
+   "Count the counters left.",
+   "8 − 3 = 5."
+  ],
+  "answer": "8 − 3 = 5."
+ },
+ "wedo-3": {
+  "goal": "We find: how many days are in a week.",
+  "steps": [
+   "Touch the first day: Sunday. Say 1.",
+   "Touch each day once and count: Monday 2 ... Saturday 7.",
+   "So there are 7 days in a week."
+  ],
+  "why": "Sunday to Saturday is 7 days. We count each day once.",
+  "say": [
+   "I touch each day.",
+   "I count each day once.",
+   "A week has 7 days."
+  ],
+  "answer": "There are 7 days in a week."
+ },
+ "warm-0": {
+  "goal": "We find: how many apples?",
+  "steps": [
+   "Touch each apple once.",
+   "Say 1 number for each: 1, 2, 3, 4, 5, 6.",
+   "Keep going: 7, 8, 9.",
+   "So there are 9 apples."
+  ],
+  "why": "One touch, one number. The last number we said was 9.",
+  "say": [
+   "Touch each apple once.",
+   "Say 1 number for each.",
+   "There are 9 apples."
+  ],
+  "answer": "There are 9 apples."
+ },
+ "pre-2": {
+  "goal": "We find: how many stars?",
+  "steps": [
+   "Touch each star once.",
+   "Say 1 number for each: 1, 2, 3, 4, 5, 6, 7.",
+   "So there are 7 stars."
+  ],
+  "why": "One touch, one number. The last number we said was 7.",
+  "say": [
+   "Touch each star once.",
+   "Say 1 number for each.",
+   "There are 7 stars."
+  ],
+  "answer": "There are 7 stars."
+ }
+}

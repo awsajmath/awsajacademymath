@@ -1,0 +1,343 @@
+{
+ "exit-0": {
+  "goal": "We find: how many vertices a pentagon and a hexagon have.",
+  "steps": [
+   "A vertex is where 2 sides meet.",
+   "Circle each vertex of the pentagon. Count: 5.",
+   "Circle each vertex of the hexagon. Count: 6.",
+   "So a pentagon has 5 vertices. A hexagon has 6 vertices."
+  ],
+  "why": "2 sides meet at 5 places on the pentagon and at 6 places on the hexagon.",
+  "say": [
+   "I circle each vertex and count.",
+   "A pentagon has 5 vertices.",
+   "A hexagon has 6 vertices."
+  ],
+  "answer": "A pentagon has 5 vertices and a hexagon has 6 vertices.",
+  "note": "Answer key is blank; answer (pentagon 5, hexagon 6) taken from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: how many vertices this shape has.",
+  "steps": [
+   "Circle one vertex to start.",
+   "Circle each place where 2 sides meet.",
+   "Check where the head meets the stick: 2 vertices.",
+   "Count the circles: 7.",
+   "So this shape has 7 vertices."
+  ],
+  "why": "2 sides meet at 7 places, and 2 of them are where the head meets the stick.",
+  "say": [
+   "A vertex is where",
+   "2 sides meet.",
+   "The arrow has 7 vertices."
+  ],
+  "answer": "This shape has 7 vertices."
+ },
+ "ido-0": {
+  "goal": "We find: the number of vertices of each shape.",
+  "steps": [
+   "Find where 2 sides meet. Circle it. That is a vertex.",
+   "Square: 4 vertices.",
+   "Pentagon: 5 vertices.",
+   "Triangle: 3 vertices.",
+   "Octagon: 8 vertices.",
+   "So square 4, pentagon 5, triangle 3, octagon 8 vertices."
+  ],
+  "why": "We circled each place where 2 sides meet, and the octagon has 8 of them.",
+  "say": [
+   "A vertex is",
+   "where 2 sides meet.",
+   "Square 4, pentagon 5,",
+   "triangle 3, octagon 8."
+  ],
+  "answer": "Square 4, pentagon 5, triangle 3 and octagon 8: an octagon has 8 vertices."
+ },
+ "ido-1": {
+  "goal": "We find: how many vertices the shape has.",
+  "steps": [
+   "Look at Mo's dots.",
+   "Check: is there a dot on every vertex?",
+   "Count the dots. Stop at your first dot: 5.",
+   "So it has 5 vertices."
+  ],
+  "why": "Mo has one dot on each vertex, and there are 5 dots.",
+  "say": [
+   "A dot on each vertex",
+   "so I count it once.",
+   "It has 5 vertices."
+  ],
+  "answer": "It has 5 vertices."
+ },
+ "pre-0": {
+  "goal": "We find: how many sides the rectangle has.",
+  "steps": [
+   "Put a dot at one corner.",
+   "Mark each side as you count: 1, 2, 3, 4.",
+   "So the rectangle has 4 sides."
+  ],
+  "why": "The rectangle has 4 straight sides: 2 long and 2 short.",
+  "say": [
+   "I mark each side as I count.",
+   "A rectangle has 4 sides."
+  ],
+  "answer": "The rectangle has 4 sides."
+ },
+ "pre-1": {
+  "goal": "We decide: is this shape a hexagon or a pentagon?",
+  "steps": [
+   "Count the sides: 1, 2, 3, 4, 5, 6.",
+   "6 sides is a hexagon. 5 sides is a pentagon.",
+   "So circle hexagon."
+  ],
+  "why": "The shape has 6 sides, and 6 sides is a hexagon.",
+  "say": [
+   "The number of sides",
+   "names the shape.",
+   "6 sides is a hexagon."
+  ],
+  "answer": "The shape is a hexagon."
+ },
+ "wedo-0": {
+  "goal": "We find: how many vertices the shape has.",
+  "steps": [
+   "Circle one vertex to start.",
+   "Circle each place where 2 sides meet.",
+   "Check the dents at each end. They are vertices too.",
+   "Count the circles: 6.",
+   "So it has 6 vertices."
+  ],
+  "why": "2 sides meet at 6 places, and the dents at the ends count too.",
+  "say": [
+   "A dent is a vertex too.",
+   "2 sides meet there.",
+   "It has 6 vertices."
+  ],
+  "answer": "It has 6 vertices."
+ },
+ "wedo-1": {
+  "goal": "We find: the sides and the vertices of each shape, and what we notice.",
+  "steps": [
+   "Triangle: count the sides: 3.",
+   "Triangle: count the vertices: 3.",
+   "Square: count the sides: 4.",
+   "Square: count the vertices: 4.",
+   "So the numbers are the same: 3 and 3, 4 and 4."
+  ],
+  "why": "Each side ends at a vertex, so sides and vertices match: 3 and 3, 4 and 4.",
+  "say": [
+   "Each side ends at a vertex.",
+   "Triangle: 3 sides, 3 vertices.",
+   "Square: 4 sides, 4 vertices.",
+   "They are the same."
+  ],
+  "answer": "The numbers are the same: the triangle has 3 sides and 3 vertices, and the square has 4 and 4."
+ },
+ "wedo-2": {
+  "goal": "We decide: is Tiny right that it has 5 vertices?",
+  "steps": [
+   "Look at Tiny's red rings on the 5 points.",
+   "Find the inside vertices with no ring.",
+   "Count them: 5 more.",
+   "5 outside and 5 inside is 10.",
+   "So Tiny is not right. Circle No. It has 10 vertices."
+  ],
+  "why": "2 sides meet at the 5 points and at 5 inside corners, so the star has 10 vertices.",
+  "say": [
+   "A star has inside",
+   "and outside vertices.",
+   "5 and 5 is 10.",
+   "I circle No."
+  ],
+  "answer": "No, Tiny is not right: the star has 10 vertices."
+ },
+ "wedo-3": {
+  "goal": "We find: what a shape with 4 vertices could be.",
+  "steps": [
+   "Count the vertices of each shape.",
+   "A, the square: 4. Circle A.",
+   "C, the rectangle: 4. Circle C.",
+   "F, the kite: 4. Circle F.",
+   "The other shapes do not have 4. The circle has 0.",
+   "So circle A, C and F."
+  ],
+  "why": "The square, the rectangle and the kite each have 4 vertices; the others do not.",
+  "say": [
+   "4 vertices can be many shapes.",
+   "A, C and F have 4 vertices."
+  ],
+  "answer": "It could be A, C or F: the square, the rectangle or the kite."
+ },
+ "youdo-0": {
+  "goal": "We find: how many vertices a pentagon and a triangle have.",
+  "steps": [
+   "Find where 2 sides meet. Circle it.",
+   "Circle each vertex of the pentagon. Count: 5.",
+   "Circle each vertex of the triangle. Count: 3.",
+   "So a pentagon has 5 vertices. A triangle has 3 vertices."
+  ],
+  "why": "2 sides meet at 5 places on the pentagon and at 3 places on the triangle.",
+  "say": [
+   "A vertex is",
+   "where 2 sides meet.",
+   "A pentagon has 5 vertices.",
+   "A triangle has 3 vertices."
+  ],
+  "answer": "A pentagon has 5 vertices and a triangle has 3 vertices."
+ },
+ "youdo-1": {
+  "goal": "We find: the number of vertices and the name.",
+  "steps": [
+   "Find where 2 sides meet. Circle it.",
+   "Circle each vertex. Count: 4.",
+   "It has 4 equal sides. Turned, it is still a square.",
+   "So a square has 4 vertices."
+  ],
+  "why": "It is a turned square, and 2 sides meet at 4 places.",
+  "say": [
+   "Turned, a square",
+   "is still a square.",
+   "A square has 4 vertices."
+  ],
+  "answer": "A square has 4 vertices."
+ },
+ "youdo-2": {
+  "goal": "We find: the number of vertices and the name.",
+  "steps": [
+   "Find where 2 sides meet. Circle it.",
+   "Circle each vertex. Count: 6.",
+   "6 vertices means 6 sides: a hexagon.",
+   "So a hexagon has 6 vertices."
+  ],
+  "why": "It has 6 vertices and 6 sides, so it is a hexagon.",
+  "say": [
+   "A vertex is",
+   "where 2 sides meet.",
+   "A hexagon has 6 vertices."
+  ],
+  "answer": "A hexagon has 6 vertices."
+ },
+ "youdo-3": {
+  "goal": "We find: how many vertices the star has.",
+  "steps": [
+   "Circle the 4 outside points.",
+   "Look inside the star. 2 sides meet there too.",
+   "Circle the 4 inside vertices.",
+   "Add: 4 + 4 = 8.",
+   "So it has 8 vertices."
+  ],
+  "why": "The star has 4 outside and 4 inside vertices: 4 + 4 = 8.",
+  "say": [
+   "A star has inside",
+   "and outside vertices.",
+   "4 + 4 = 8."
+  ],
+  "answer": "It has 8 vertices."
+ },
+ "youdo-4": {
+  "goal": "We find: the shapes with 4 vertices.",
+  "steps": [
+   "Circle the vertices of each shape. Count.",
+   "B: 4 vertices. Circle B.",
+   "C, the arrow: 4 vertices. Circle C.",
+   "E, the thin rectangle: 4 vertices. Circle E.",
+   "The other shapes do not have 4 vertices.",
+   "So circle B, C and E."
+  ],
+  "why": "B, C and E each have 4 vertices, even the arrow that looks like a triangle.",
+  "say": [
+   "I count every shape,",
+   "whatever it looks like.",
+   "B, C and E have 4 vertices."
+  ],
+  "answer": "B, C and E have 4 vertices."
+ },
+ "youdo-5": {
+  "goal": "We find: the shapes with 6 vertices.",
+  "steps": [
+   "Circle the vertices of each shape. Check inside ones too.",
+   "A: 6 vertices. Circle A.",
+   "C: 6 vertices. Circle C.",
+   "D: 6 vertices. Circle D.",
+   "The other shapes do not have 6 vertices.",
+   "So circle A, C and D."
+  ],
+  "why": "A, C and D each have 6 vertices, even the wonky ones.",
+  "say": [
+   "6 vertices counts,",
+   "even a wonky shape.",
+   "A, C and D have 6 vertices."
+  ],
+  "answer": "A, C and D have 6 vertices."
+ },
+ "youdo-6": {
+  "goal": "We find: a shape with more vertices than a triangle and fewer than a hexagon.",
+  "steps": [
+   "A triangle has 3 vertices.",
+   "A hexagon has 6 vertices.",
+   "The numbers between 3 and 6 are 4 and 5.",
+   "4 vertices: a square. 5 vertices: a pentagon.",
+   "So 4 or 5 vertices: a square or a pentagon."
+  ],
+  "why": "4 and 5 are more than 3 and fewer than 6.",
+  "say": [
+   "More than 3,",
+   "fewer than 6.",
+   "4 or 5 vertices.",
+   "A square or a pentagon."
+  ],
+  "answer": "It has 4 or 5 vertices, so it could be a square, a rectangle or a kite (4) or a pentagon (5).",
+  "note": "Answer key text is garbled ('It has 5 vertices. It could be a 4 or 5.'); entry follows the guide: 4 or 5 vertices, e.g. a square (4) or a pentagon (5)."
+ },
+ "youdo-7": {
+  "goal": "We find: how many vertices term 4 will have.",
+  "steps": [
+   "A square has 4 vertices. A triangle has 3.",
+   "Term 1, a square: 4.",
+   "Term 2: 4 + 3 = 7.",
+   "Term 3: 7 + 4 = 11.",
+   "Term 4 adds a triangle: 11 + 3 = 14.",
+   "So term 4 will have 14 vertices."
+  ],
+  "why": "Term 4 is square, triangle, square, triangle: 4 + 3 + 4 + 3 = 14.",
+  "say": [
+   "Add the vertices",
+   "of each shape.",
+   "4, 7, 11.",
+   "11 + 3 = 14."
+  ],
+  "answer": "The terms have 4, 7 and 11 vertices, so term 4 will have 14 vertices."
+ },
+ "warm-0": {
+  "goal": "We find: 7 + 8 = ?",
+  "steps": [
+   "Start at 8, the bigger number.",
+   "8 and 2 make 10. 7 is 2 and 5.",
+   "10 and 5 more is 15.",
+   "So 7 + 8 = 15."
+  ],
+  "why": "We made 10 first. 10 and 5 make 15.",
+  "say": [
+   "8 and 2 make 10.",
+   "7 is 2 and 5.",
+   "10 and 5 is 15."
+  ],
+  "answer": "7 + 8 = 15."
+ },
+ "warm-3": {
+  "goal": "We find: 70 − 30 = ?",
+  "steps": [
+   "70 is 7 tens. 30 is 3 tens.",
+   "Think 7 − 3 = 4.",
+   "4 tens is 40.",
+   "So 70 − 30 = 40."
+  ],
+  "why": "7 − 3 = 4, so 7 tens − 3 tens = 4 tens.",
+  "say": [
+   "70 is 7 tens.",
+   "30 is 3 tens.",
+   "7 − 3 = 4.",
+   "70 − 30 = 40."
+  ],
+  "answer": "70 − 30 = 40."
+ }
+}

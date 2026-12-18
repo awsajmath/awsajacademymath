@@ -1,0 +1,33 @@
+{
+ "warm-3": {
+  "goal": "We find: how many right angles a rectangle has.",
+  "steps": [
+   "Find the 4 vertices of the rectangle.",
+   "Fit a paper corner at each vertex.",
+   "It fits every time. Count: 1, 2, 3, 4.",
+   "So a rectangle has 4 right angles."
+  ],
+  "why": "A paper corner fits at all 4 vertices of a rectangle, so it has 4 right angles.",
+  "say": [
+   "A right angle",
+   "is a square corner.",
+   "A rectangle has 4 right angles."
+  ],
+  "answer": "A rectangle has 4 right angles."
+ },
+ "warm-1": {
+  "goal": "We find: 3 m = ? cm.",
+  "steps": [
+   "1 m = 100 cm.",
+   "m to cm is big to small, so multiply.",
+   "So 3 m = 3 × 100 = 300 cm."
+  ],
+  "why": "Each m is 100 cm. Check: 300 ÷ 100 = 3.",
+  "say": [
+   "1 m = 100 cm.",
+   "Big to small: multiply.",
+   "3 m = 300 cm."
+  ],
+  "answer": "3 m = 300 cm."
+ }
+}

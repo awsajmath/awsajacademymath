@@ -1,0 +1,77 @@
+{
+ "warm-3": {
+  "goal": "We find: half an hour in minutes.",
+  "steps": [
+   "Draw a clock. Shade half of it: 12 round to the 6.",
+   "Count the 5s in the shaded part: 5, 10, 15, 20, 25, 30.",
+   "So half an hour = 30 minutes."
+  ],
+  "why": "The long hand moves 30 minutes from the 12 to the 6.",
+  "say": [
+   "Half an hour.",
+   "12 round to the 6.",
+   "It is 30 minutes."
+  ],
+  "answer": "Half an hour = 30 minutes."
+ },
+ "warm-1": {
+  "goal": "We find: the total of 25 dh, 10 dh, 5 dh, 1 dh and 1 dh.",
+  "steps": [
+   "Start with the biggest coin: 25 dh.",
+   "Count on: 35, 40, 41, 42 dh.",
+   "So the total is 42 dirhams."
+  ],
+  "why": "25 + 10 + 5 + 1 + 1 = 42 dirhams.",
+  "say": [
+   "Biggest first.",
+   "Count on: 25, 35, 40, 41, 42.",
+   "It is 42 dirhams."
+  ],
+  "answer": "The total is 42 dirhams."
+ },
+ "pre-1": {
+  "goal": "We find: 1 cm = ? mm.",
+  "steps": [
+   "Look at 1 cm on a ruler.",
+   "Count the small spaces in 1 cm.",
+   "So 1 cm = 10 mm."
+  ],
+  "why": "Each cm is split into 10 equal mm.",
+  "say": [
+   "How many mm in 1 cm?",
+   "1 cm = 10 mm."
+  ],
+  "answer": "1 cm = 10 mm."
+ },
+ "youdo-5": {
+  "goal": "We find: 63 mm = ? cm ? mm.",
+  "steps": [
+   "Split 63: 60 and 3.",
+   "60 mm = 6 cm. 3 mm are left.",
+   "So 63 mm = 6 cm and 3 mm."
+  ],
+  "why": "6 cm is 60 mm, and 60 + 3 = 63.",
+  "say": [
+   "Split 63.",
+   "60 mm = 6 cm.",
+   "6 cm and 3 mm."
+  ],
+  "answer": "63 mm = 6 cm and 3 mm."
+ },
+ "pre-2": {
+  "goal": "We decide: which is longer: 5 cm or 5 mm?",
+  "steps": [
+   "1 cm = 10 mm.",
+   "5 cm is 5 groups of 10 mm: 50 mm.",
+   "50 has more digits than 5, so 50 is greater.",
+   "So circle 5 cm. It is longer."
+  ],
+  "why": "Use the same unit first. Then compare the numbers.",
+  "say": [
+   "Both say 5.",
+   "cm is the longer unit.",
+   "1 cm is 10 mm."
+  ],
+  "answer": "5 cm is longer than 5 mm."
+ }
+}

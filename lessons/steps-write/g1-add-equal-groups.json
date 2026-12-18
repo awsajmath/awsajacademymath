@@ -1,0 +1,18 @@
+{
+ "warm-0": {
+  "goal": "We find: 6 + 6 = ?",
+  "steps": [
+   "Start at 6.",
+   "6 and 4 make 10. 6 is 4 and 2.",
+   "10 and 2 more is 12.",
+   "So 6 + 6 = 12."
+  ],
+  "why": "6 + 6 is a double. We made 10 first. 10 and 2 make 12.",
+  "say": [
+   "6 and 4 make 10.",
+   "6 is 4 and 2.",
+   "10 and 2 is 12."
+  ],
+  "answer": "6 + 6 = 12."
+ }
+}

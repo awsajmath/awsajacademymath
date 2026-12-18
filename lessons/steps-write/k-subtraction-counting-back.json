@@ -1,0 +1,79 @@
+{
+ "pre-0": {
+  "goal": "We find: 9, 8, 7, ?",
+  "steps": [
+   "Count back. Each number is 1 less.",
+   "Start at 7. Jump −1.",
+   "7 − 1 = 6.",
+   "So the next number is 6."
+  ],
+  "why": "6 is 1 less than 7.",
+  "say": [
+   "Counting back, each is 1 less.",
+   "9, 8, 7, 6."
+  ],
+  "answer": "The next number is 6."
+ },
+ "warm-2": {
+  "goal": "We find: the triangle.",
+  "steps": [
+   "Look at each shape.",
+   "Count the sides of each shape.",
+   "Find the shape with 3 straight sides.",
+   "So the triangle is the 2nd shape. Circle it."
+  ],
+  "why": "The 2nd shape has 3 straight sides and 3 corners, so it is a triangle.",
+  "say": [
+   "A triangle has",
+   "3 straight sides.",
+   "The triangle is",
+   "the 2nd shape."
+  ],
+  "answer": "The triangle is the 2nd shape."
+ },
+ "pre-1": {
+  "goal": "We find: 1 less than 5.",
+  "steps": [
+   "Find 5.",
+   "Go back 1.",
+   "So 1 less than 5 is 4."
+  ],
+  "why": "4 comes just before 5.",
+  "say": [
+   "1 less is 1 step back.",
+   "1 less than 5 is 4."
+  ],
+  "answer": "1 less than 5 is 4."
+ },
+ "warm-1": {
+  "goal": "We find: 5 + 5 = ?",
+  "steps": [
+   "Count the red counters: 5.",
+   "Keep counting the blue: 6, 7, 8, 9, 10.",
+   "So 5 + 5 = 10."
+  ],
+  "why": "5 + 5 is a double. 5 and 5 more make 10.",
+  "say": [
+   "5 and 5 is a double.",
+   "I count them all.",
+   "5 + 5 = 10."
+  ],
+  "answer": "5 + 5 = 10."
+ },
+ "warm-0": {
+  "goal": "We find: how many dots?",
+  "steps": [
+   "Touch each dot once.",
+   "Say 1 number for each: 1, 2, 3, 4, 5, 6.",
+   "Keep going: 7, 8, 9.",
+   "So there are 9 dots."
+  ],
+  "why": "One touch, one number. The last number we said was 9.",
+  "say": [
+   "Touch each dot once.",
+   "Say 1 number for each.",
+   "There are 9 dots."
+  ],
+  "answer": "There are 9 dots."
+ }
+}

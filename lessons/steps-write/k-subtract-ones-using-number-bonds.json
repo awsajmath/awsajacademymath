@@ -1,0 +1,82 @@
+{
+ "warm-3": {
+  "goal": "We find: the circle.",
+  "steps": [
+   "Look at each shape.",
+   "Run your finger around each shape.",
+   "Find the round shape with no corners.",
+   "So the circle is the 2nd shape. Circle it."
+  ],
+  "why": "The 2nd shape is round, with no straight sides and no corners, so it is a circle.",
+  "say": [
+   "A circle is round.",
+   "It has no corners.",
+   "The circle is",
+   "the 2nd shape."
+  ],
+  "answer": "The circle is the 2nd shape."
+ },
+ "pre-0": {
+  "goal": "We find: 6 − 2 = ?",
+  "steps": [
+   "Count the counters: 6.",
+   "Take away 2.",
+   "Count the counters left: 1, 2, 3, 4.",
+   "So 6 − 2 = 4."
+  ],
+  "why": "6 take away 2 leaves 4.",
+  "say": [
+   "6 take away 2.",
+   "Count the counters left.",
+   "6 − 2 = 4."
+  ],
+  "answer": "6 − 2 = 4."
+ },
+ "pre-1": {
+  "goal": "We find: 9 − 1 = ?",
+  "steps": [
+   "Count the counters: 9.",
+   "Take away 1.",
+   "Count the counters left: 1, 2, 3, 4, 5, 6, 7, 8.",
+   "So 9 − 1 = 8."
+  ],
+  "why": "9 take away 1 leaves 8.",
+  "say": [
+   "9 take away 1.",
+   "Count the counters left.",
+   "9 − 1 = 8."
+  ],
+  "answer": "9 − 1 = 8."
+ },
+ "pre-2": {
+  "goal": "We find: 5 − 3 = ?",
+  "steps": [
+   "Count the counters: 5.",
+   "Take away 3.",
+   "Count the counters left: 1, 2.",
+   "So 5 − 3 = 2."
+  ],
+  "why": "5 take away 3 leaves 2.",
+  "say": [
+   "5 take away 3.",
+   "Count the counters left.",
+   "5 − 3 = 2."
+  ],
+  "answer": "5 − 3 = 2."
+ },
+ "warm-0": {
+  "goal": "We find: how many counters?",
+  "steps": [
+   "The top row is full: 5.",
+   "Count on along the bottom row: 6, 7.",
+   "So there are 7 counters."
+  ],
+  "why": "5 on top and 2 more on the bottom make 7.",
+  "say": [
+   "The top row is 5.",
+   "Count on along the bottom.",
+   "There are 7 counters."
+  ],
+  "answer": "There are 7 counters."
+ }
+}

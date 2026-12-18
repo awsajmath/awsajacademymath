@@ -1,0 +1,78 @@
+{
+ "warm-0": {
+  "goal": "We find: 9 + 5 = ?",
+  "steps": [
+   "Start at 9.",
+   "9 and 1 make 10. 5 is 1 and 4.",
+   "10 and 4 more is 14.",
+   "So 9 + 5 = 14."
+  ],
+  "why": "We made 10 first. 10 and 4 make 14.",
+  "say": [
+   "9 and 1 make 10.",
+   "5 is 1 and 4.",
+   "10 and 4 is 14."
+  ],
+  "answer": "9 + 5 = 14."
+ },
+ "pre-0": {
+  "goal": "We find: 5 + 5 = ?",
+  "steps": [
+   "Start at 5.",
+   "Count on 5: 6, 7, 8, 9, 10.",
+   "So 5 + 5 = 10."
+  ],
+  "why": "5 and 5 make 10. They fill the ten frame.",
+  "say": [
+   "5 and 5 make 10.",
+   "5 + 5 = 10."
+  ],
+  "answer": "5 + 5 = 10."
+ },
+ "exit-1": {
+  "goal": "We find: half of 14.",
+  "steps": [
+   "Draw a bar for 14 in 2 equal parts.",
+   "Share 14 into 2 equal parts. 7 in each part.",
+   "So half of 14 = 7. Draw 7 counters in each box."
+  ],
+  "why": "2 equal parts of 7 make 14.",
+  "say": [
+   "Share 14 into 2 parts.",
+   "7 in each part.",
+   "Half of 14 is 7."
+  ],
+  "answer": "Half of 14 = 7."
+ },
+ "warm-1": {
+  "goal": "We find: the number the tens and ones show.",
+  "steps": [
+   "Count the tens in 10s: 10, 20, 30, 40.",
+   "Count on the cubes from 40.",
+   "So 4 tens is 40. 3 more ones: 43."
+  ],
+  "why": "4 tens is 40. 3 more ones make 43.",
+  "say": [
+   "Count the tens in 10s.",
+   "Then count on the ones.",
+   "4 tens and 3 ones is 43."
+  ],
+  "answer": "4 tens and 3 ones is 43.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "warm-2": {
+  "goal": "We find: 1 ten and 7 ones = ?",
+  "steps": [
+   "1 ten is 10.",
+   "Count on 7 ones from 10.",
+   "So 1 ten is 10. 7 more ones: 17."
+  ],
+  "why": "1 ten is 10. 7 more ones make 17.",
+  "say": [
+   "1 ten is 10.",
+   "Then count on the ones.",
+   "1 ten and 7 ones is 17."
+  ],
+  "answer": "1 ten and 7 ones is 17."
+ }
+}

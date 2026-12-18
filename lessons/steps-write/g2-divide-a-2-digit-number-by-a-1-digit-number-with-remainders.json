@@ -1,0 +1,17 @@
+{
+ "warm-1": {
+  "goal": "We find: half of 16.",
+  "steps": [
+   "Draw a bar for 16 in 2 equal parts.",
+   "Share 16 into 2 equal parts. 8 in each part.",
+   "So half of 16 = 8."
+  ],
+  "why": "2 equal parts of 8 make 16.",
+  "say": [
+   "Share 16 into 2 parts.",
+   "8 in each part.",
+   "Half of 16 is 8."
+  ],
+  "answer": "Half of 16 = 8."
+ }
+}

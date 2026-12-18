@@ -1,0 +1,78 @@
+{
+ "warm-2": {
+  "goal": "We find: which shape is the triangle.",
+  "steps": [
+   "Look at each shape.",
+   "Run your finger along each side. Count the sides.",
+   "The shape on the right has 3 straight sides.",
+   "So the triangle is on the right. Circle it."
+  ],
+  "why": "It has 3 straight sides and 3 corners, so it is a triangle.",
+  "say": [
+   "A triangle has 3 sides.",
+   "It has 3 corners.",
+   "The triangle is on the right."
+  ],
+  "answer": "The triangle is on the right."
+ },
+ "warm-1": {
+  "goal": "We find: 1 less than 60.",
+  "steps": [
+   "Find 60 on the track.",
+   "Step 1 to the left.",
+   "We go back past a ten.",
+   "So 1 less than 60 is 59."
+  ],
+  "why": "59 comes just before 60.",
+  "say": [
+   "1 less is 1 step left.",
+   "1 less than 60 is 59."
+  ],
+  "answer": "1 less than 60 is 59."
+ },
+ "warm-3": {
+  "goal": "We find: 4 + 3 = ?",
+  "steps": [
+   "Count the red counters: 4.",
+   "Keep counting the blue: 5, 6, 7.",
+   "So 4 + 3 = 7."
+  ],
+  "why": "4 and 3 more make 7.",
+  "say": [
+   "4 and 3 more.",
+   "I count them all.",
+   "4 + 3 = 7."
+  ],
+  "answer": "4 + 3 = 7."
+ },
+ "warm-0": {
+  "goal": "We find: how many apples?",
+  "steps": [
+   "Touch each apple once.",
+   "Say 1 number for each: 1, 2, 3, 4, 5, 6, 7.",
+   "So there are 7 apples."
+  ],
+  "why": "One touch, one number. The last number we said was 7.",
+  "say": [
+   "Touch each apple once.",
+   "Say 1 number for each.",
+   "There are 7 apples."
+  ],
+  "answer": "There are 7 apples."
+ },
+ "pre-1": {
+  "goal": "We find: 5 tens = ?",
+  "steps": [
+   "Each ten is 10.",
+   "Count the 5 tens in 10s. Touch each one.",
+   "So 5 tens is 50."
+  ],
+  "why": "Each ten is 10. 10, 20, 30, 40, 50: 5 tens is 50.",
+  "say": [
+   "Count in 10s.",
+   "Count 5 tens.",
+   "5 tens is 50."
+  ],
+  "answer": "5 tens is 50."
+ }
+}

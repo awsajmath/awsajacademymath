@@ -1,0 +1,294 @@
+{
+ "warm-2": {
+  "goal": "We find: how many sides a pentagon has.",
+  "steps": [
+   "Put a finger on one side. Mark it.",
+   "Count each side once: 1, 2, 3, 4, 5.",
+   "Stop when you get back to the mark.",
+   "So a pentagon has 5 sides."
+  ],
+  "why": "A pentagon is a shape with 5 straight sides.",
+  "say": [
+   "A pentagon has",
+   "5 straight sides.",
+   "I count 5 sides."
+  ],
+  "answer": "A pentagon has 5 sides."
+ },
+ "pre-1": {
+  "goal": "We find: 1,000 − 300 = ?",
+  "steps": [
+   "1,000 is 10 hundreds. 300 is 3 hundreds.",
+   "Think 10 − 3 = 7.",
+   "7 hundreds is 700.",
+   "So 1,000 − 300 = 700."
+  ],
+  "why": "10 − 3 = 7, so 10 hundreds − 3 hundreds = 7 hundreds.",
+  "say": [
+   "1,000 is 10 hundreds.",
+   "300 is 3 hundreds.",
+   "10 − 3 = 7.",
+   "1,000 − 300 = 700."
+  ],
+  "answer": "1,000 − 300 = 700."
+ },
+ "warm-1": {
+  "goal": "We find: 460 ÷ 10.",
+  "steps": [
+   "Write 460 in a place value chart: 4 hundreds and 6 tens.",
+   "÷ 10: every digit moves 1 place to the right.",
+   "4 hundreds become 4 tens. 6 tens become 6 ones.",
+   "So 460 ÷ 10 = 46."
+  ],
+  "why": "Every digit moves 1 place right, so the number is 10 times smaller. Check: 46 × 10 = 460.",
+  "say": [
+   "÷ 10: 1 place right.",
+   "The digits move.",
+   "460 ÷ 10 = 46."
+  ],
+  "answer": "460 ÷ 10 = 46."
+ },
+ "pre-0": {
+  "goal": "We find: 1 m = ? cm.",
+  "steps": [
+   "Look at a meter stick.",
+   "Count the cm marks in 10s to the end.",
+   "So 1 m = 100 cm. Circle b) 100."
+  ],
+  "why": "Centi means one hundredth: 100 cm make 1 m.",
+  "say": [
+   "How many cm in 1 m?",
+   "1 m = 100 cm."
+  ],
+  "answer": "1 m = 100 cm. Circle b) 100."
+ },
+ "ido-0": {
+  "goal": "We find: 3 km = ? m.",
+  "steps": [
+   "1 km = 1,000 m.",
+   "3 km is 3 groups of 1,000 m.",
+   "So 3 km = 3 × 1,000 = 3,000 m."
+  ],
+  "why": "Each km is 1,000 m. Check: 3,000 ÷ 1,000 = 3.",
+  "say": [
+   "1 km = 1,000 m.",
+   "3 groups of 1,000.",
+   "3 km = 3,000 m."
+  ],
+  "answer": "3 km = 3,000 m."
+ },
+ "ido-1": {
+  "goal": "We find: 4 km 800 m = ? m.",
+  "steps": [
+   "Split it: 4 km and 800 m.",
+   "1 km = 1,000 m, so 4 km = 4,000 m.",
+   "So 4 km 800 m = 4,000 + 800 = 4,800 m."
+  ],
+  "why": "4 km is 4,000 m, and 800 m more makes 4,800 m.",
+  "say": [
+   "Split it.",
+   "4 km = 4,000 m.",
+   "Join: 4,800 m."
+  ],
+  "answer": "4 km 800 m = 4,800 m."
+ },
+ "wedo-1": {
+  "goal": "We find: 7 km 350 m = ? m and 2,500 m = ? km ? m.",
+  "steps": [
+   "7 km 350 m: 7,000 + 350 = 7,350.",
+   "2,500 m: 2,000 m is 2 km, 500 m left.",
+   "So the answers are 7,350 m and 2 km 500 m."
+  ],
+  "why": "7 km is 7,000 m, and 350 m more makes 7,350 m. 2 km is 2,000 m, and 2,000 + 500 = 2,500.",
+  "say": [
+   "Split it.",
+   "Join: 7,350 m."
+  ],
+  "answer": "7 km 350 m = 7,350 m and 2,500 m = 2 km 500 m."
+ },
+ "youdo-0": {
+  "goal": "We find: 5 km = ? m and 6,000 m = ? km.",
+  "steps": [
+   "Big to small: multiply. Small to big: divide.",
+   "5 km: 1 km = 1,000 m. 5 × 1,000 = 5,000.",
+   "6,000 m: 1,000 m = 1 km. 6,000 ÷ 1,000 = 6.",
+   "So 5 km = 5,000 m and 6,000 m = 6 km."
+  ],
+  "why": "A big unit holds many small units. Multiply to get small units. Divide to get big units.",
+  "say": [
+   "Big to small: multiply.",
+   "Small to big: divide."
+  ],
+  "answer": "5 km = 5,000 m and 6,000 m = 6 km."
+ },
+ "youdo-1": {
+  "goal": "We find: 2 km 400 m = ? m.",
+  "steps": [
+   "Split it: 2 km and 400 m.",
+   "1 km = 1,000 m, so 2 km = 2,000 m.",
+   "So 2 km 400 m = 2,000 + 400 = 2,400 m."
+  ],
+  "why": "2 km is 2,000 m, and 400 m more makes 2,400 m.",
+  "say": [
+   "Split it.",
+   "2 km = 2,000 m.",
+   "Join: 2,400 m."
+  ],
+  "answer": "2 km 400 m = 2,400 m."
+ },
+ "exit-0": {
+  "goal": "We find: 1 kilometer = ? meters.",
+  "steps": [
+   "Think of 1 km as 10 equal parts of 100 m.",
+   "Count the parts in 100s.",
+   "So 1 kilometer = 1,000 meters."
+  ],
+  "why": "Kilo means 1,000, so 1 km = 1,000 m.",
+  "say": [
+   "1 kilometer = 1,000 meters.",
+   "Kilo means 1,000."
+  ],
+  "answer": "1 kilometer = 1,000 meters.",
+  "note": "The Exit key is empty; the answer is worked out from the guide."
+ },
+ "wedo-0": {
+  "goal": "We decide: the best unit from Doha to Al Khor.",
+  "steps": [
+   "Doha to Al Khor is a long road.",
+   "cm and m are too small for a long road.",
+   "So circle c) km."
+  ],
+  "why": "Long distances on a road are measured in km.",
+  "say": [
+   "It is a long road.",
+   "Use km.",
+   "Circle km."
+  ],
+  "answer": "Circle c) km."
+ },
+ "wedo-2": {
+  "goal": "We decide: is 2 km 50 m shorter than 1 km 750 m?",
+  "steps": [
+   "2 km 50 m = 2,000 + 50 = 2,050 m.",
+   "1 km 750 m = 1,000 + 750 = 1,750 m.",
+   "Compare 2,050 m and 1,750 m.",
+   "So circle False. 2,050 m is longer than 1,750 m."
+  ],
+  "why": "2 km is more than 1 km, so 2 km 50 m is longer.",
+  "say": [
+   "Change both to m.",
+   "2,050 is more.",
+   "Circle False."
+  ],
+  "answer": "Circle False. 2,050 m is longer than 1,750 m."
+ },
+ "youdo-3": {
+  "goal": "We decide: >, < or = for each pair.",
+  "steps": [
+   "3 km = 3,000 m. Compare 3,000 m and 3,100 m: <.",
+   "4 km 300 m = 4,000 + 300 = 4,300 m. Equal: =.",
+   "So 3 km < 3,100 m and 4 km 300 m = 4,300 m."
+  ],
+  "why": "Change km to m first, then compare the numbers.",
+  "say": [
+   "Change to meters.",
+   "Compare.",
+   "<, then =."
+  ],
+  "answer": "3 km < 3,100 m and 4 km 300 m = 4,300 m."
+ },
+ "youdo-6": {
+  "goal": "We find: how far Noor runs in total.",
+  "steps": [
+   "1 km 500 m = 1,500 m. 2 km 800 m = 2,800 m.",
+   "Add: 1,500 + 2,800.",
+   "Split 4,300 m: 4,000 m is 4 km. 300 m are left.",
+   "So 1,500 m + 2,800 m = 4,300 m = 4 km 300 m."
+  ],
+  "why": "1,500 + 2,800 = 4,300, and 4,300 m is 4 km and 300 m.",
+  "say": [
+   "Change to meters.",
+   "Add the meters.",
+   "4 km 300 m."
+  ],
+  "answer": "Noor runs 4,300 m in total. That is 4 km 300 m."
+ },
+ "exit-1": {
+  "goal": "We decide: which is greater.",
+  "steps": [
+   "1 km = 1,000 m, so 5 km 600 m = 5,600 m.",
+   "Compare 5,600 m and 5,060 m.",
+   "So circle a) 5 km 600 m. It is greater."
+  ],
+  "why": "5,600 is more than 5,060.",
+  "say": [
+   "Change to meters.",
+   "5,600 is more.",
+   "Circle a)."
+  ],
+  "answer": "Circle a) 5 km 600 m. It is greater.",
+  "note": "The Exit key is empty; the answer is worked out from the guide."
+ },
+ "youdo-2": {
+  "goal": "We decide: the best unit for a football field.",
+  "steps": [
+   "A football field is about 100 m long.",
+   "mm and cm are too small. km is too big.",
+   "So circle c) m."
+  ],
+  "why": "Meters fit the length of a field.",
+  "say": [
+   "A field is long.",
+   "Use meters.",
+   "Circle m."
+  ],
+  "answer": "Circle c) m."
+ },
+ "youdo-4": {
+  "goal": "We decide: True or False for each.",
+  "steps": [
+   "1 km = 1,000 m, not 100 m. False.",
+   "2 km = 2 × 1,000 = 2,000 m. True.",
+   "1,500 m: 1,000 m is 1 km, 500 m left. True.",
+   "So circle False, True, True."
+  ],
+  "why": "1 km = 1,000 m in each one.",
+  "say": [
+   "1 km = 1,000 m.",
+   "Check each one.",
+   "False, True, True."
+  ],
+  "answer": "Circle False, True, True."
+ },
+ "youdo-5": {
+  "goal": "We find: the lengths in order, shortest first.",
+  "steps": [
+   "Change to m: 1 km 200 m = 1,200 m.",
+   "2 km = 2,000 m. Compare 1,200 m, 900 m and 2,000 m.",
+   "So the order is 900 m, 1 km 200 m, 2 km."
+  ],
+  "why": "900 is less than 1,200, and 1,200 is less than 2,000.",
+  "say": [
+   "Change all to m.",
+   "Order the numbers.",
+   "900 m first, 2 km last."
+  ],
+  "answer": "The order is 900 m, 1 km 200 m, 2 km."
+ },
+ "youdo-7": {
+  "goal": "We find: how many more meters make 1 km.",
+  "steps": [
+   "1 km = 1,000 m.",
+   "Count on from 650: jump 50 to 700.",
+   "Jump 300 from 700 to 1,000.",
+   "So 350 m more make 1 km. I know because 1 km = 1,000 m."
+  ],
+  "why": "50 + 300 = 350, and 650 + 350 = 1,000.",
+  "say": [
+   "1 km = 1,000 m.",
+   "Count on from 650.",
+   "350 m more."
+  ],
+  "answer": "350 m more make 1 km, because 1 km = 1,000 m."
+ }
+}

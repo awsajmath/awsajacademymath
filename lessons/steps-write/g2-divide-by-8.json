@@ -1,0 +1,402 @@
+{
+ "warm-0": {
+  "goal": "We find: 4 × 10 = ?",
+  "steps": [
+   "4 × 10 is 4 groups of 10.",
+   "Count in 10s, 4 times: 10, 20, 30, 40.",
+   "That is 4 jumps.",
+   "So 4 × 10 = 40."
+  ],
+  "why": "4 jumps of 10 land on 40.",
+  "say": [
+   "4 groups of 10.",
+   "10, 20, 30, 40.",
+   "4 × 10 = 40."
+  ],
+  "answer": "4 × 10 = 40."
+ },
+ "warm-1": {
+  "goal": "We find: 20 ÷ 5 = ?",
+  "steps": [
+   "Count up in 5s to 20: 5, 10, 15, 20.",
+   "Count the jumps: 4.",
+   "So 20 ÷ 5 = 4."
+  ],
+  "why": "4 jumps of 5 land on 20. 4 × 5 = 20.",
+  "say": [
+   "Count in 5s to 20.",
+   "5, 10, 15, 20.",
+   "20 ÷ 5 = 4."
+  ],
+  "answer": "20 ÷ 5 = 4."
+ },
+ "warm-2": {
+  "goal": "We find: how many groups of 2?",
+  "steps": [
+   "Each ring has 2.",
+   "Count the rings, not the dots: 1, 2, 3, 4.",
+   "So there are 4 groups of 2."
+  ],
+  "why": "Each ring is one group of 2, and there are 4 rings.",
+  "say": [
+   "Each ring is a group of 2.",
+   "Count the rings.",
+   "There are 4 groups of 2."
+  ],
+  "answer": "There are 4 groups of 2."
+ },
+ "warm-3": {
+  "goal": "We find: 65 + 27 = ?",
+  "steps": [
+   "Add the ones: 5 + 7 = 12.",
+   "12 ones is 1 ten and 2 ones. Write 2.",
+   "Add the tens: 6 + 2 + 1 = 9.",
+   "So 65 + 27 = 92."
+  ],
+  "why": "12 ones made 1 more ten: 9 tens and 2 ones.",
+  "say": [
+   "Ones with ones.",
+   "5 + 7 = 12.",
+   "Tens with tens.",
+   "65 + 27 = 92."
+  ],
+  "answer": "65 + 27 = 92."
+ },
+ "pre-0": {
+  "goal": "We find: 3 × 8 = ?",
+  "steps": [
+   "3 × 8 is 3 groups of 8.",
+   "Count in 8s, 3 times: 8, 16, 24.",
+   "That is 3 jumps.",
+   "So 3 × 8 = 24."
+  ],
+  "why": "3 jumps of 8 land on 24.",
+  "say": [
+   "3 groups of 8.",
+   "8, 16, 24.",
+   "3 × 8 = 24."
+  ],
+  "answer": "3 × 8 = 24."
+ },
+ "pre-1": {
+  "goal": "We find: 12 ÷ 4 = ?",
+  "steps": [
+   "Count up in 4s to 12: 4, 8, 12.",
+   "Count the jumps: 3.",
+   "So 12 ÷ 4 = 3."
+  ],
+  "why": "3 jumps of 4 land on 12. 3 × 4 = 12.",
+  "say": [
+   "Count in 4s to 12.",
+   "4, 8, 12.",
+   "12 ÷ 4 = 3."
+  ],
+  "answer": "12 ÷ 4 = 3."
+ },
+ "pre-2": {
+  "goal": "We find: 8 + 8 = ?",
+  "steps": [
+   "8 + 8 is double 8.",
+   "Split the second 8 into 2 and 6.",
+   "8 + 2 = 10.",
+   "10 + 6 = 16.",
+   "So 8 + 8 = 16."
+  ],
+  "why": "2 groups of 8 make 16. Double 8 is 16.",
+  "say": [
+   "8 + 8 is double 8.",
+   "8 + 2 = 10.",
+   "10 + 6 = 16."
+  ],
+  "answer": "8 + 8 = 16."
+ },
+ "ido-0": {
+  "goal": "We find: 16 flowers, 8 in each vase. How many vases?",
+  "steps": [
+   "16 flowers. 8 flowers in each vase.",
+   "Ring 8 flowers. Then ring 8 more.",
+   "Count the rings: 2.",
+   "So there are 2 vases. 16 ÷ 8 = 2."
+  ],
+  "why": "2 vases of 8 make 16. 2 × 8 = 16.",
+  "say": [
+   "Ring groups of 8.",
+   "Count the rings.",
+   "2 groups of 8.",
+   "16 ÷ 8 = 2."
+  ],
+  "answer": "There are 2 vases."
+ },
+ "ido-1": {
+  "goal": "We find: share 16 cups onto 8 trays. How many on each tray?",
+  "steps": [
+   "16 cups. 8 trays.",
+   "Deal 1 cup to each tray.",
+   "Deal 1 more to each tray. All 16 are dealt.",
+   "Count 1 tray: 2.",
+   "So each tray has 2 cups. 16 ÷ 8 = 2."
+  ],
+  "why": "8 trays of 2 make 16. 8 × 2 = 16.",
+  "say": [
+   "Share 1 to each tray.",
+   "2 on each tray.",
+   "16 ÷ 8 = 2."
+  ],
+  "answer": "Each tray has 2 cups."
+ },
+ "ido-2": {
+  "goal": "We find: use the array to find 40 ÷ 8 and 40 ÷ 5.",
+  "steps": [
+   "The array has 5 rows of 8.",
+   "Count in 8s, 5 times: 8, 16, 24, 32, 40.",
+   "40 ÷ 8: how many rows of 8? 5.",
+   "40 ÷ 5: how many in each of 5 rows? 8.",
+   "So 40 ÷ 8 = 5 and 40 ÷ 5 = 8."
+  ],
+  "why": "5 rows of 8 make 40. 5 × 8 = 40.",
+  "say": [
+   "5 rows of 8 make 40.",
+   "40 ÷ 8 = 5.",
+   "40 ÷ 5 = 8."
+  ],
+  "answer": "40 ÷ 8 = 5 and 40 ÷ 5 = 8."
+ },
+ "wedo-0": {
+  "goal": "We find: 32 coins shared between 8 people. How many does each get?",
+  "steps": [
+   "32 coins. 8 people.",
+   "Deal 1 coin to each person, round and round.",
+   "Stop when all 32 are dealt.",
+   "Count 1 person's coins: 4.",
+   "So each person gets 4 coins. 32 ÷ 8 = 4."
+  ],
+  "why": "8 people with 4 each make 32. 4 × 8 = 32.",
+  "say": [
+   "Share 1 to each person.",
+   "4 coins each.",
+   "32 ÷ 8 = 4."
+  ],
+  "answer": "Each person gets 4 coins."
+ },
+ "wedo-1": {
+  "goal": "We find: 24 in 8 equal parts. How much is each part?",
+  "steps": [
+   "The whole bar is 24.",
+   "It has 8 equal parts.",
+   "Deal 1 to each part, round and round.",
+   "Stop when all 24 are dealt. Count 1 part: 3.",
+   "So each part is 3. 24 ÷ 8 = 3."
+  ],
+  "why": "8 parts of 3 make 24. 3 × 8 = 24.",
+  "say": [
+   "24 in 8 equal parts.",
+   "Share 1 to each part.",
+   "Each part is 3.",
+   "24 ÷ 8 = 3."
+  ],
+  "answer": "Each part is 3."
+ },
+ "wedo-2": {
+  "goal": "We find: 40 kg of potatoes go into 8 kg bags. How many bags?",
+  "steps": [
+   "40 kg of potatoes. 8 kg in each bag.",
+   "Count up in 8s to 40: 8, 16, 24, 32, 40.",
+   "Count the jumps: 5.",
+   "So there are 5 bags. 40 ÷ 8 = 5."
+  ],
+  "why": "5 bags of 8 kg make 40 kg. 5 × 8 = 40.",
+  "say": [
+   "Count in 8s to 40.",
+   "5 jumps.",
+   "40 ÷ 8 = 5.",
+   "5 bags."
+  ],
+  "answer": "There are 5 bags."
+ },
+ "wedo-3": {
+  "goal": "We decide: which of 23, 28, 32, 64, 65 divide by 8 exactly?",
+  "steps": [
+   "Count in 8s: 8, 16, 24, 32, 40, 48, 56, 64, 72.",
+   "23? No. 28? No. We do not say them.",
+   "32? Yes. 4 × 8 = 32.",
+   "64? Yes. 8 × 8 = 64.",
+   "65? No. It is 1 more than 64.",
+   "So circle 32 and 64. 23, 28 and 65 do not divide by 8."
+  ],
+  "why": "32 and 64 are in the 8s count. 23, 28 and 65 are not.",
+  "say": [
+   "Count in 8s.",
+   "8, 16, 24, 32.",
+   "Circle 32 and 64."
+  ],
+  "answer": "32 and 64 divide by 8 exactly."
+ },
+ "youdo-0": {
+  "goal": "We find: how many groups of 8?",
+  "steps": [
+   "Each ring has 8.",
+   "Count the rings: 1, 2, 3.",
+   "So there are 3 groups of 8. 24 ÷ 8 = 3."
+  ],
+  "why": "3 groups of 8 make 24. 3 × 8 = 24.",
+  "say": [
+   "Each ring is a group of 8.",
+   "3 groups of 8.",
+   "24 ÷ 8 = 3."
+  ],
+  "answer": "There are 3 groups of 8."
+ },
+ "youdo-1": {
+  "goal": "We find: share 8 onto 8 plates. How many on each plate?",
+  "steps": [
+   "8 things. 8 plates.",
+   "Deal 1 to each plate.",
+   "All 8 are dealt. Count 1 plate: 1.",
+   "So there is 1 on each plate. 8 ÷ 8 = 1."
+  ],
+  "why": "8 plates of 1 make 8. 1 × 8 = 8.",
+  "say": [
+   "Share 1 to each plate.",
+   "1 on each plate.",
+   "8 ÷ 8 = 1."
+  ],
+  "answer": "There is 1 on each plate."
+ },
+ "youdo-2": {
+  "goal": "We find: use 6 × 8 = 48 to find 48 ÷ 8.",
+  "steps": [
+   "Read the fact: 6 × 8 = 48.",
+   "6 groups of 8 make 48.",
+   "48 ÷ 8 asks: how many 8s make 48?",
+   "So 48 ÷ 8 = 6."
+  ],
+  "why": "6 × 8 = 48, so 48 has 6 groups of 8.",
+  "say": [
+   "Divide undoes multiply.",
+   "6 × 8 = 48.",
+   "48 ÷ 8 = 6."
+  ],
+  "answer": "48 ÷ 8 = 6."
+ },
+ "youdo-3": {
+  "goal": "We find: use the bar to find 32 ÷ 8 and 32 ÷ 4.",
+  "steps": [
+   "The whole bar is 32. Each part is 8.",
+   "Count the parts: 1, 2, 3, 4.",
+   "32 has 4 groups of 8: 32 ÷ 8 = 4.",
+   "32 in 4 equal parts is 8 each: 32 ÷ 4 = 8.",
+   "So 32 ÷ 8 = 4 and 32 ÷ 4 = 8."
+  ],
+  "why": "4 parts of 8 make 32. 4 × 8 = 32.",
+  "say": [
+   "32 is 4 parts of 8.",
+   "32 ÷ 8 = 4.",
+   "32 ÷ 4 = 8."
+  ],
+  "answer": "32 ÷ 8 = 4 and 32 ÷ 4 = 8."
+ },
+ "youdo-4": {
+  "goal": "We decide: how many groups of 8 can you make from 56? Circle a, b or c.",
+  "steps": [
+   "Count up in 8s to 56: 8, 16, 24, 32, 40, 48, 56.",
+   "a) 6? No. 6 × 8 = 48.",
+   "b) 7? Yes. 7 jumps land on 56.",
+   "c) 8? No. 8 × 8 = 64.",
+   "So you can make 7 groups of 8. Circle b) 7."
+  ],
+  "why": "7 jumps of 8 land on 56. 7 × 8 = 56.",
+  "say": [
+   "Count in 8s to 56.",
+   "7 groups of 8.",
+   "Circle b."
+  ],
+  "answer": "You can make 7 groups of 8, so the answer is b) 7."
+ },
+ "youdo-5": {
+  "goal": "We find: 72 pencils go into boxes of 8. How many boxes?",
+  "steps": [
+   "72 pencils. 8 pencils in each box.",
+   "Count up in 8s to 72: 8, 16, 24, 32, 40, 48, 56, 64, 72.",
+   "Count the jumps: 9.",
+   "So there are 9 boxes. 72 ÷ 8 = 9."
+  ],
+  "why": "9 boxes of 8 make 72. 9 × 8 = 72.",
+  "say": [
+   "Count in 8s to 72.",
+   "9 jumps.",
+   "72 ÷ 8 = 9.",
+   "9 boxes."
+  ],
+  "answer": "There are 9 boxes."
+ },
+ "youdo-6": {
+  "goal": "We decide: true or false: 80 ÷ 8 = 10, 36 ÷ 8 = 4, 8 ÷ 8 = 0.",
+  "steps": [
+   "Check 80 ÷ 8. 10 × 8 = 80. True.",
+   "Check 36 ÷ 8. 4 × 8 = 32, not 36. False.",
+   "Check 8 ÷ 8. 8 is 1 group of 8, not 0. False.",
+   "So 80 ÷ 8 = 10 is true. 36 ÷ 8 = 4 is false. 8 ÷ 8 = 0 is false."
+  ],
+  "why": "10 × 8 = 80. 36 does not divide by 8 exactly. 8 ÷ 8 = 1, not 0.",
+  "say": [
+   "Check with 8 times facts.",
+   "True, false, false.",
+   "4 × 8 = 32, not 36.",
+   "8 ÷ 8 = 1."
+  ],
+  "answer": "80 ÷ 8 = 10 is true, 36 ÷ 8 = 4 is false, and 8 ÷ 8 = 0 is false."
+ },
+ "youdo-7": {
+  "goal": "We find: 50 eggs, 2 break, the rest go in boxes of 8. How many boxes?",
+  "steps": [
+   "50 eggs. 2 eggs break.",
+   "First find the eggs left: 50 − 2 = 48.",
+   "Boxes of 8 means groups of 8: divide.",
+   "Count up in 8s to 48: 8, 16, 24, 32, 40, 48.",
+   "That is 6 jumps. 48 ÷ 8 = 6.",
+   "So there are 6 boxes."
+  ],
+  "why": "48 eggs in groups of 8 make 6 boxes. 6 × 8 = 48.",
+  "say": [
+   "First take away the broken eggs.",
+   "50 − 2 = 48.",
+   "48 ÷ 8 = 6.",
+   "6 boxes."
+  ],
+  "answer": "There are 6 boxes."
+ },
+ "exit-0": {
+  "goal": "We find: 32 coins shared between 8 people. How many each?",
+  "steps": [
+   "32 coins. 8 people.",
+   "Deal 1 coin to each person, round and round.",
+   "Stop when all 32 are dealt.",
+   "Count 1 person's coins: 4.",
+   "So each person gets 4 coins. 32 ÷ 8 = 4."
+  ],
+  "why": "8 people with 4 each make 32. 4 × 8 = 32.",
+  "say": [
+   "Share 1 to each person.",
+   "4 coins each.",
+   "32 ÷ 8 = 4."
+  ],
+  "answer": "Each person gets 4 coins."
+ },
+ "exit-1": {
+  "goal": "We find: 5 × 8 = 40. Use it to find 40 ÷ 8 and explain.",
+  "steps": [
+   "Read the fact: 5 × 8 = 40.",
+   "5 groups of 8 make 40.",
+   "40 ÷ 8 asks: how many 8s make 40?",
+   "So 40 ÷ 8 = 5, because 5 groups of 8 make 40."
+  ],
+  "why": "Division undoes multiplication: 5 × 8 = 40, so 40 ÷ 8 = 5.",
+  "say": [
+   "Divide undoes multiply.",
+   "5 × 8 = 40.",
+   "40 ÷ 8 = 5.",
+   "5 groups of 8 make 40."
+  ],
+  "answer": "40 ÷ 8 = 5, because 5 groups of 8 make 40."
+ }
+}

@@ -1,0 +1,144 @@
+{
+ "exit-0": {
+  "goal": "We find: a triangle and a circle in the picture.",
+  "steps": [
+   "Look at the picture.",
+   "Find a flag. Count its corners: 3. A triangle.",
+   "Circle a triangle flag.",
+   "Find the sign. Trace it: round, no corners. A circle.",
+   "Circle the round sign.",
+   "So a flag is a triangle. The sign is a circle."
+  ],
+  "why": "The flag has 3 straight sides and 3 corners; the sign is round with no corners.",
+  "say": [
+   "I can see a triangle",
+   "and a circle.",
+   "A flag is a triangle.",
+   "The sign is a circle."
+  ],
+  "answer": "I circle a triangle flag and the round sign, which is a circle.",
+  "note": "Answer key is empty; answer taken from the guide (a triangle flag and the round sign)."
+ },
+ "pre-0": {
+  "goal": "We find: the circle. We color it.",
+  "steps": [
+   "Look at the 2 shapes.",
+   "Trace each one with a finger.",
+   "Find the one that is round all the way.",
+   "So the circle is on the right. Color it."
+  ],
+  "why": "It is round all the way with no corners, so it is a circle.",
+  "say": [
+   "A circle is",
+   "round all the way.",
+   "I color the circle."
+  ],
+  "answer": "I color the circle on the right."
+ },
+ "pre-1": {
+  "goal": "We find: the triangle. We circle it.",
+  "steps": [
+   "Look at the 3 shapes.",
+   "Touch each corner once. Count the corners.",
+   "Find the shape with 3 corners.",
+   "So the triangle is on the right. Circle it."
+  ],
+  "why": "It has 3 straight sides and 3 corners, so it is a triangle.",
+  "say": [
+   "A triangle has",
+   "3 sides, 3 corners.",
+   "I circle the triangle."
+  ],
+  "answer": "I circle the triangle on the right."
+ },
+ "wedo-1": {
+  "goal": "We decide: is each one a circle?",
+  "steps": [
+   "Trace the plate: round all the way.",
+   "Plate: a circle.",
+   "Trace the tree slice: its edge is bumpy.",
+   "Tree slice: not round all the way. Almost a circle.",
+   "So the plate is a circle. The tree slice is almost a circle."
+  ],
+  "why": "The plate is round all the way, but the tree slice has a bumpy edge.",
+  "say": [
+   "Bumpy is almost a circle.",
+   "The plate is a circle.",
+   "The slice is almost a circle."
+  ],
+  "answer": "The plate is a circle, and the tree slice is almost a circle because its edge is bumpy."
+ },
+ "wedo-2": {
+  "goal": "We decide: is each thing a circle or a triangle?",
+  "steps": [
+   "Sort by shape, not by what it is.",
+   "Trace the jar lid: round. Circle hoop.",
+   "Trace the wheel: round. Circle hoop.",
+   "Sandwich: 3 straight sides, 3 corners. Triangle hoop.",
+   "Flag: 3 straight sides, 3 corners. Triangle hoop.",
+   "So circles: lid, wheel. Triangles: sandwich, flag."
+  ],
+  "why": "The lid and the wheel are round; the sandwich and the flag have 3 corners.",
+  "say": [
+   "Sort by shape,",
+   "not by what it is.",
+   "Circles: lid, wheel.",
+   "Triangles: sandwich, flag."
+  ],
+  "answer": "The jar lid and the wheel go in the circle hoop, and the sandwich and the flag go in the triangle hoop."
+ },
+ "youdo-0": {
+  "goal": "We find: the things that are circles. We circle them.",
+  "steps": [
+   "Trace the outside of each thing.",
+   "Wheel: round all the way. A circle.",
+   "Button: round all the way. A circle.",
+   "Cheese: it has corners. Not a circle.",
+   "Other things: not round all the way. Not circles.",
+   "So circle the wheel and the button."
+  ],
+  "why": "The wheel and the button are round all the way with no corners.",
+  "say": [
+   "Round all the way",
+   "is a circle.",
+   "The wheel and the button."
+  ],
+  "answer": "I circle the wheel and the button."
+ },
+ "youdo-1": {
+  "goal": "We find: the triangles to trace.",
+  "steps": [
+   "Put your pencil on a corner dot of the hat.",
+   "Follow the dots to the next corner. Do 3 sides.",
+   "Stop where you started.",
+   "Do the same for the sail: 3 sides.",
+   "So the hat and the sail are traced. Each is a triangle."
+  ],
+  "why": "The hat and the sail each have 3 straight sides and 3 corners.",
+  "say": [
+   "3 straight sides",
+   "meet at 3 corners.",
+   "I trace the hat",
+   "and the sail."
+  ],
+  "answer": "I trace the hat and the sail along the dots."
+ },
+ "youdo-3": {
+  "goal": "We find: the one that is not a triangle. We circle it.",
+  "steps": [
+   "Trace each shape.",
+   "Check: are all 3 sides straight?",
+   "The upside-down one: 3 straight sides. Still a triangle.",
+   "Cake slice: one side is curved. Not a triangle.",
+   "Other shapes: 3 straight sides. Triangles.",
+   "So circle the cake slice."
+  ],
+  "why": "One side of the cake slice is curved, so it is not a triangle.",
+  "say": [
+   "A triangle has 3 straight sides.",
+   "The cake slice.",
+   "One side is curved."
+  ],
+  "answer": "I circle the cake slice because one side is curved."
+ }
+}

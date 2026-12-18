@@ -1,0 +1,33 @@
+{
+ "warm-0": {
+  "goal": "We find: 16 − 8 = ?",
+  "steps": [
+   "Start at 16.",
+   "Jump back 6 to 10. 8 is 6 and 2.",
+   "10 − 2 = 8.",
+   "So 16 − 8 = 8."
+  ],
+  "why": "We jumped back to 10 first. Check: 8 + 8 = 16.",
+  "say": [
+   "Jump back 6 to 10.",
+   "2 more back is 8.",
+   "16 − 8 = 8."
+  ],
+  "answer": "16 − 8 = 8."
+ },
+ "warm-1": {
+  "goal": "We find: 300 cm = ? m.",
+  "steps": [
+   "100 cm = 1 m.",
+   "Count in 100s to 300. Count the jumps.",
+   "So 300 cm = 3 m. That is 3 jumps of 100."
+  ],
+  "why": "3 groups of 100 cm make 300 cm.",
+  "say": [
+   "100 cm = 1 m.",
+   "Count in 100s.",
+   "300 cm = 3 m."
+  ],
+  "answer": "300 cm = 3 m."
+ }
+}

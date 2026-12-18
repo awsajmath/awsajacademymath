@@ -1,0 +1,409 @@
+{
+ "warm-0": {
+  "goal": "We find: 4 × 7 = ?",
+  "steps": [
+   "Count in 7s, 4 times: 7, 14, 21, 28.",
+   "That is 4 jumps.",
+   "So 4 × 7 = 28."
+  ],
+  "why": "4 jumps of 7 land on 28. Double 7 is 14, double 14 is 28.",
+  "say": [
+   "Count in 7s, 4 times.",
+   "7, 14, 21, 28.",
+   "4 × 7 = 28."
+  ],
+  "answer": "4 × 7 = 28."
+ },
+ "warm-1": {
+  "goal": "We find: 10 more than 485 = ?",
+  "steps": [
+   "The tens digit is 8.",
+   "Add 1 ten: 8 tens become 9 tens.",
+   "The hundreds and ones stay the same.",
+   "So 10 more than 485 is 495."
+  ],
+  "why": "10 more adds 1 ten: 48 tens become 49 tens.",
+  "say": [
+   "Add 1 ten.",
+   "8 tens become 9 tens.",
+   "10 more than 485 is 495."
+  ],
+  "answer": "10 more than 485 is 495."
+ },
+ "warm-2": {
+  "goal": "We find: 356 + 247 = ?",
+  "steps": [
+   "Line up the digits. Ones under ones.",
+   "Ones: 6 + 7 = 13. Write 3, exchange 1 ten.",
+   "Tens: 5 + 4 + 1 = 10. Write 0, exchange 1 hundred.",
+   "Hundreds: 3 + 2 + 1 = 6.",
+   "So 356 + 247 = 603."
+  ],
+  "why": "We exchanged twice. Check: 603 − 247 = 356.",
+  "say": [
+   "Ones make 13. Exchange 1 ten.",
+   "Tens make 10. Exchange 1 hundred.",
+   "Hundreds make 6.",
+   "356 + 247 = 603."
+  ],
+  "answer": "356 + 247 = 603."
+ },
+ "warm-3": {
+  "goal": "We find: 467 rounded to the nearest 10.",
+  "steps": [
+   "467 is between 460 and 470.",
+   "Look at the ones digit: 7.",
+   "7 is 5 or more, so round up.",
+   "So 467 rounds to 470."
+  ],
+  "why": "467 is 3 away from 470 and 7 away from 460.",
+  "say": [
+   "467 is between 460 and 470.",
+   "7 ones. Round up.",
+   "467 rounds to 470."
+  ],
+  "answer": "467 rounds to 470."
+ },
+ "pre-0": {
+  "goal": "We find: 7 × 10 = ?",
+  "steps": [
+   "Count in 10s, 7 times: 10, 20, 30, 40, 50, 60, 70.",
+   "That is 7 jumps.",
+   "So 7 × 10 = 70."
+  ],
+  "why": "7 jumps of 10 land on 70. 7 tens is 70.",
+  "say": [
+   "Count in 10s, 7 times.",
+   "That is 7 jumps.",
+   "7 × 10 = 70."
+  ],
+  "answer": "7 × 10 = 70."
+ },
+ "pre-1": {
+  "goal": "We find: 7 × 2 = ?",
+  "steps": [
+   "Count in 2s, 7 times: 2, 4, 6, 8, 10, 12, 14.",
+   "That is 7 jumps.",
+   "So 7 × 2 = 14."
+  ],
+  "why": "7 jumps of 2 land on 14. It is double 7.",
+  "say": [
+   "Count in 2s, 7 times.",
+   "That is 7 jumps.",
+   "7 × 2 = 14."
+  ],
+  "answer": "7 × 2 = 14."
+ },
+ "pre-2": {
+  "goal": "We find: double 18 = ?",
+  "steps": [
+   "Double the tens: 10 + 10 = 20.",
+   "Double the ones: 8 + 8 = 16.",
+   "20 + 16 = 36.",
+   "So double 18 = 36."
+  ],
+  "why": "18 + 18 = 36.",
+  "say": [
+   "Double 10 is 20.",
+   "Double 8 is 16.",
+   "20 + 16 = 36."
+  ],
+  "answer": "Double 18 = 36."
+ },
+ "ido-0": {
+  "goal": "We find: 3 × 12 = ?",
+  "steps": [
+   "Each 12 is 1 ten and 2 ones.",
+   "Count the tens: 3 tens = 30.",
+   "Count the ones: 3 groups of 2 = 6.",
+   "30 + 6 = 36.",
+   "So 3 × 12 = 36."
+  ],
+  "why": "3 twelves is 3 tens and 6 ones: 36.",
+  "say": [
+   "Each 12 is 1 ten, 2 ones.",
+   "3 tens is 30.",
+   "3 groups of 2 is 6.",
+   "30 + 6 = 36."
+  ],
+  "answer": "3 × 12 = 36."
+ },
+ "ido-1": {
+  "goal": "We find: 6 × 12 = ? (partition 12 into 10 and 2)",
+  "steps": [
+   "Partition 12 into 10 and 2.",
+   "6 × 10 = 60.",
+   "6 × 2 = 12.",
+   "60 + 12 = 72.",
+   "So 6 × 10 = 60, 6 × 2 = 12, 60 + 12 = 72."
+  ],
+  "why": "6 groups of 12 is 6 tens and 6 twos: 60 + 12 = 72.",
+  "say": [
+   "Split 12 into 10 and 2.",
+   "6 × 10 = 60.",
+   "6 × 2 = 12.",
+   "60 + 12 = 72."
+  ],
+  "answer": "6 × 10 = 60, 6 × 2 = 12, 60 + 12 = 72."
+ },
+ "ido-2": {
+  "goal": "We find: how many boxes for 24 eggs?",
+  "steps": [
+   "We know: 24 eggs. 12 eggs in each box.",
+   "Make groups of 12: 24 ÷ 12.",
+   "Count in 12s: 12, 24. That is 2 groups.",
+   "So we need 2 boxes."
+  ],
+  "why": "2 boxes of 12 make 24: 2 × 12 = 24.",
+  "say": [
+   "24 eggs. 12 in each box.",
+   "Count in 12s: 12, 24.",
+   "We need 2 boxes."
+  ],
+  "answer": "We need 2 boxes."
+ },
+ "wedo-0": {
+  "goal": "We find: 3 × 12 = ? (use 3 × 6)",
+  "steps": [
+   "Count in 6s, 3 times: 6, 12, 18.",
+   "3 × 6 = 18.",
+   "12 is double 6, so double 18.",
+   "18 + 18 = 36.",
+   "So 3 × 6 = 18 and 3 × 12 = 36."
+  ],
+  "why": "12 is double 6, so 3 × 12 is double 18.",
+  "say": [
+   "3 × 6 = 18.",
+   "12 is double 6.",
+   "Double 18 is 36.",
+   "3 × 12 = 36."
+  ],
+  "answer": "3 × 6 = 18 and 3 × 12 = 36."
+ },
+ "wedo-1": {
+  "goal": "We find: which bar model shows 84 ÷ 12 as groups of 12?",
+  "steps": [
+   "We need groups of 12 that make 84.",
+   "A has 12 groups of 12: 144. Too many.",
+   "B has 7 groups of 12: 84. It fits.",
+   "C has 6 groups of 12: 72. Too few.",
+   "So bar B shows 84 ÷ 12. Circle B."
+  ],
+  "why": "7 groups of 12 make 84, so 84 ÷ 12 = 7.",
+  "say": [
+   "We need 84.",
+   "B has 7 groups of 12.",
+   "7 × 12 = 84. Circle B."
+  ],
+  "answer": "Bar B shows 84 ÷ 12, so we circle B."
+ },
+ "wedo-2": {
+  "goal": "We find: 48 ÷ 12 = ? (circle groups of 12)",
+  "steps": [
+   "48 is 4 tens and 8 ones.",
+   "Circle 1 ten and 2 ones. That is 1 group.",
+   "Keep circling until none are left.",
+   "Count the groups: 4.",
+   "So 48 ÷ 12 = 4."
+  ],
+  "why": "4 groups of 12 make 48: 4 × 12 = 48.",
+  "say": [
+   "Circle 1 ten and 2 ones.",
+   "That is 1 group.",
+   "Count the groups: 4.",
+   "48 ÷ 12 = 4."
+  ],
+  "answer": "48 ÷ 12 = 4."
+ },
+ "wedo-3": {
+  "goal": "We decide: is it true that 7 × 12 = 7 × 10 + 2?",
+  "steps": [
+   "Split 12 into 10 and 2. Both parts get 7.",
+   "7 × 10 = 70.",
+   "7 × 2 = 14.",
+   "70 + 14 = 84. Tiny's way gives 72. False.",
+   "So Tiny is wrong: 7 × 12 = 70 + 14 = 84."
+  ],
+  "why": "7 × 12 is 7 tens and 7 twos. Tiny added only 2, not 14.",
+  "say": [
+   "7 × 10 = 70.",
+   "7 × 2 = 14.",
+   "70 + 14 = 84.",
+   "Not 72. Tiny is wrong."
+  ],
+  "answer": "Tiny is wrong: 7 × 12 = 70 + 14 = 84."
+ },
+ "youdo-0": {
+  "goal": "We find: 5 × 12 = ?",
+  "steps": [
+   "Split 12 into 10 and 2.",
+   "5 × 10 = 50.",
+   "5 × 2 = 10.",
+   "50 + 10 = 60.",
+   "So 5 × 12 = 60."
+  ],
+  "why": "5 groups of 12 is 5 tens and 5 twos: 50 + 10 = 60.",
+  "say": [
+   "Split 12 into 10 and 2.",
+   "5 × 10 = 50.",
+   "5 × 2 = 10.",
+   "50 + 10 = 60."
+  ],
+  "answer": "5 × 12 = 60."
+ },
+ "youdo-1": {
+  "goal": "We find: 4 × 12 = ? (use the counters)",
+  "steps": [
+   "Count the tens: 4 × 10 = 40.",
+   "Count the ones: 4 × 2 = 8.",
+   "40 + 8 = 48.",
+   "So 4 × 10 = 40, 4 × 2 = 8, 4 × 12 = 48."
+  ],
+  "why": "4 twelves is 4 tens and 4 twos: 40 + 8 = 48.",
+  "say": [
+   "4 × 10 = 40.",
+   "4 × 2 = 8.",
+   "40 + 8 = 48."
+  ],
+  "answer": "4 × 10 = 40, 4 × 2 = 8, 4 × 12 = 48."
+ },
+ "youdo-2": {
+  "goal": "We find: how many boxes for 36 eggs?",
+  "steps": [
+   "We know: 36 eggs. 12 eggs in each box.",
+   "Make groups of 12: 36 ÷ 12.",
+   "Count in 12s: 12, 24, 36. That is 3 groups.",
+   "So we need 3 boxes."
+  ],
+  "why": "3 boxes of 12 make 36: 3 × 12 = 36.",
+  "say": [
+   "36 eggs. 12 in each box.",
+   "Count in 12s: 12, 24, 36.",
+   "We need 3 boxes."
+  ],
+  "answer": "We need 3 boxes."
+ },
+ "youdo-3": {
+  "goal": "We find: all the facts that equal 96.",
+  "steps": [
+   "8 × 12 = 80 + 16 = 96. Circle it.",
+   "12 × 8 is the same as 8 × 12: 96. Circle it.",
+   "9 × 12 = 90 + 18 = 108. Not 96.",
+   "10 × 12 = 120. Not 96.",
+   "So we circle a) 8 × 12 and b) 12 × 8."
+  ],
+  "why": "8 × 12 and 12 × 8 both make 96. 9 × 12 is 108 and 10 × 12 is 120.",
+  "say": [
+   "8 × 12 = 96.",
+   "12 × 8 is the same.",
+   "Circle a and b."
+  ],
+  "answer": "We circle a) 8 × 12 and b) 12 × 8."
+ },
+ "youdo-4": {
+  "goal": "We find: 9 × 12 = 9 × 10 + 9 × 2 = ?",
+  "steps": [
+   "Partition 12 into 10 and 2.",
+   "9 × 10 = 90.",
+   "9 × 2 = 18.",
+   "90 + 18 = 108.",
+   "So 9 × 12 = 90 + 18 = 108."
+  ],
+  "why": "9 groups of 12 is 9 tens and 9 twos: 90 + 18 = 108.",
+  "say": [
+   "Split 12 into 10 and 2.",
+   "9 × 10 = 90.",
+   "9 × 2 = 18.",
+   "90 + 18 = 108."
+  ],
+  "answer": "9 × 12 = 90 + 18 = 108."
+ },
+ "youdo-5": {
+  "goal": "We find: how many pens are left?",
+  "steps": [
+   "We know: 6 packs, 12 pens in each. 20 go to Class A.",
+   "Find all the pens: 6 × 12.",
+   "6 × 10 = 60. 6 × 2 = 12. 60 + 12 = 72.",
+   "Take away the pens given: 72 − 20 = 52.",
+   "So there are 52 pens left."
+  ],
+  "why": "6 packs of 12 is 72 pens, and 72 − 20 = 52.",
+  "say": [
+   "6 packs of 12.",
+   "6 × 12 = 72.",
+   "72 − 20 = 52."
+  ],
+  "answer": "There are 52 pens left."
+ },
+ "youdo-6": {
+  "goal": "We find: 13 × 12 = 13 × 10 + 13 × 2 = ?",
+  "steps": [
+   "Use Tiny's method: split 12 into 10 and 2.",
+   "13 × 10 = 130.",
+   "13 × 2 = 26.",
+   "130 + 26 = 156.",
+   "So 13 × 12 = 130 + 26 = 156."
+  ],
+  "why": "13 groups of 12 is 13 tens and 13 twos: 130 + 26 = 156.",
+  "say": [
+   "Split 12 into 10 and 2.",
+   "13 × 10 = 130.",
+   "13 × 2 = 26.",
+   "130 + 26 = 156."
+  ],
+  "answer": "13 × 12 = 130 + 26 = 156."
+ },
+ "youdo-7": {
+  "goal": "We find: how much change does Ali get?",
+  "steps": [
+   "We know: 3 notebooks, QR 12 each. Ali pays QR 50.",
+   "Find the cost: 3 × 12.",
+   "Count in 12s, 3 times: 12, 24, 36. QR 36.",
+   "Find the change: 50 − 36 = 14.",
+   "So Ali gets QR 14 change."
+  ],
+  "why": "3 notebooks cost QR 36, and 50 − 36 = 14.",
+  "say": [
+   "3 notebooks at QR 12.",
+   "3 × 12 = 36.",
+   "50 − 36 = 14."
+  ],
+  "answer": "Ali gets QR 14 change."
+ },
+ "exit-0": {
+  "goal": "We find: 5 × 7, 24 ÷ 8, 12 × 10 and 90 ÷ 9.",
+  "steps": [
+   "5 × 7: count in 7s: 7, 14, 21, 28, 35.",
+   "24 ÷ 8: count up in 8s: 8, 16, 24. 3 jumps.",
+   "12 × 10: 12 tens is 120.",
+   "90 ÷ 9: 9 × 10 = 90, so 10.",
+   "So 5 × 7 = 35, 24 ÷ 8 = 3, 12 × 10 = 120, 90 ÷ 9 = 10."
+  ],
+  "why": "5 jumps of 7 make 35. 8 × 3 = 24. 12 tens is 120. 9 × 10 = 90.",
+  "say": [
+   "5 × 7 = 35.",
+   "24 ÷ 8 = 3.",
+   "12 × 10 = 120.",
+   "90 ÷ 9 = 10."
+  ],
+  "answer": "5 × 7 = 35, 24 ÷ 8 = 3, 12 × 10 = 120, 90 ÷ 9 = 10."
+ },
+ "exit-1": {
+  "goal": "We find: 11 × 12 = 11 × 10 + 11 × 2 = ?",
+  "steps": [
+   "Partition 12 into 10 and 2.",
+   "11 × 10 = 110.",
+   "11 × 2 = 22.",
+   "110 + 22 = 132.",
+   "So 11 × 12 = 110 + 22 = 132."
+  ],
+  "why": "11 groups of 12 is 11 tens and 11 twos: 110 + 22 = 132.",
+  "say": [
+   "Split 12 into 10 and 2.",
+   "11 × 10 = 110.",
+   "11 × 2 = 22.",
+   "110 + 22 = 132."
+  ],
+  "answer": "11 × 12 = 110 + 22 = 132."
+ }
+}

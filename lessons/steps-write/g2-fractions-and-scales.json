@@ -1,0 +1,18 @@
+{
+ "warm-1": {
+  "goal": "We find: 5, 10, 15, ?",
+  "steps": [
+   "Count in 5s. Each number is 5 more.",
+   "Start at 15. Jump +5.",
+   "15 + 5 = 20.",
+   "So 5, 10, 15, 20."
+  ],
+  "why": "20 is 5 more than 15.",
+  "say": [
+   "I count in 5s.",
+   "Each time is 5 more.",
+   "5, 10, 15, 20."
+  ],
+  "answer": "The next number is 20."
+ }
+}

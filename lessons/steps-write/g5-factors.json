@@ -1,0 +1,306 @@
+{
+ "pre-1": {
+  "goal": "We find: a factor pair of 12.",
+  "steps": [
+   "Factors come in pairs that multiply to 12.",
+   "Think of the times tables: 3 × 4 = 12.",
+   "So 3 × 4 = 12."
+  ],
+  "why": "3 × 4 = 12. 1 × 12 and 2 × 6 are right too.",
+  "say": [
+   "Factors come in pairs.",
+   "They multiply to 12.",
+   "3 × 4 = 12."
+  ],
+  "answer": "3 × 4 = 12."
+ },
+ "ido-0": {
+  "goal": "We find: the factors of 6, using the arrays of 6 counters.",
+  "steps": [
+   "The first array: 1 row of 6. 1 × 6 = 6.",
+   "The next array: 2 rows of 3. 2 × 3 = 6.",
+   "Write each number once, in order.",
+   "So the factors of 6 are 1, 2, 3 and 6."
+  ],
+  "why": "The sides of each array are a factor pair: 1 and 6, 2 and 3.",
+  "say": [
+   "The sides of an array",
+   "are a factor pair.",
+   "The factors are 1, 2, 3, 6."
+  ],
+  "answer": "The factors of 6 are 1, 2, 3 and 6."
+ },
+ "ido-1": {
+  "goal": "We find: all the factor pairs and factors of 18.",
+  "steps": [
+   "Go in order. Start at 1: 1 × 18 = 18.",
+   "Try 2: 2 × 9 = 18.",
+   "Try 3: 3 × 6 = 18.",
+   "4 and 5 do not work. 6 is in a pair already. Stop.",
+   "So the factors of 18 are 1, 2, 3, 6, 9 and 18."
+  ],
+  "why": "1 × 18, 2 × 9 and 3 × 6 each make 18. Every other number leaves a remainder.",
+  "say": [
+   "Go in order from 1.",
+   "Stop when the pairs repeat.",
+   "18 has 6 factors."
+  ],
+  "answer": "The factors of 18 are 1, 2, 3, 6, 9 and 18."
+ },
+ "ido-2": {
+  "goal": "We find: all the factors of 24, working in order.",
+  "steps": [
+   "Go in order. Start at 1: 1 × 24 = 24.",
+   "Try 2: 2 × 12 = 24.",
+   "Try 3: 3 × 8 = 24.",
+   "Try 4: 4 × 6 = 24.",
+   "5 does not work. 6 is in a pair already. Stop.",
+   "So the factors of 24 are 1, 2, 3, 4, 6, 8, 12 and 24."
+  ],
+  "why": "The pairs are 1 × 24, 2 × 12, 3 × 8 and 4 × 6. Each number in a pair is a factor.",
+  "say": [
+   "Go in order from 1.",
+   "Stop when the pairs meet.",
+   "24 has 8 factors."
+  ],
+  "answer": "The pairs are 2 × 12, 3 × 8 and 4 × 6. The factors are 1, 2, 3, 4, 6, 8, 12, 24."
+ },
+ "wedo-0": {
+  "goal": "We find: the factor pairs and factors of 20.",
+  "steps": [
+   "Go in order. Start at 1: 1 × 20 = 20.",
+   "Try 2: 2 × 10 = 20.",
+   "3 does not work. Try 4: 4 × 5 = 20.",
+   "5 is in a pair already. Stop.",
+   "So the factors of 20 are 1, 2, 4, 5, 10 and 20."
+  ],
+  "why": "1 × 20, 2 × 10 and 4 × 5 each make 20. Every other number leaves a remainder.",
+  "say": [
+   "Go in order from 1.",
+   "Stop when the pairs repeat.",
+   "20 has 6 factors."
+  ],
+  "answer": "The factors of 20 are 1, 2, 4, 5, 10 and 20."
+ },
+ "wedo-1": {
+  "goal": "We find: all the factors of 25.",
+  "steps": [
+   "Go in order. Start at 1: 1 × 25 = 25.",
+   "2 to 4 do not work. Try 5: 5 × 5 = 25.",
+   "5 pairs with itself. Write 5 once.",
+   "So the factors of 25 are 1, 5 and 25."
+  ],
+  "why": "1 × 25 and 5 × 5 each make 25. Every other number leaves a remainder.",
+  "say": [
+   "Go in order from 1.",
+   "Stop when the pairs repeat.",
+   "25 has 3 factors."
+  ],
+  "answer": "The factors of 25 are 1, 5 and 25."
+ },
+ "wedo-2": {
+  "goal": "We decide: is 4 a factor of 12?",
+  "steps": [
+   "A factor divides with no remainder.",
+   "Count in 4s: 4, 8, 12.",
+   "We land on 12 after 3 jumps.",
+   "So circle Yes. 4 is a factor of 12 because 4 × 3 = 12."
+  ],
+  "why": "12 ÷ 4 = 3 with no remainder.",
+  "say": [
+   "A factor divides exactly.",
+   "4 × 3 = 12.",
+   "4 is a factor of 12."
+  ],
+  "answer": "Yes. 4 is a factor of 12 because 4 × 3 = 12."
+ },
+ "wedo-3": {
+  "goal": "We decide: is Tiny right that 2.5 is a factor of 15?",
+  "steps": [
+   "Factors are whole numbers.",
+   "2.5 is not a whole number.",
+   "The factors of 15: 1 × 15 and 3 × 5.",
+   "So circle No. The factors of 15 are 1, 3, 5 and 15."
+  ],
+  "why": "2.5 × 6 = 15 is true, but factors must be whole numbers.",
+  "say": [
+   "Factors are whole numbers.",
+   "2.5 is not a factor.",
+   "The factors are 1, 3, 5, 15."
+  ],
+  "answer": "No. Factors are whole numbers. The factors of 15 are 1, 3, 5 and 15."
+ },
+ "youdo-0": {
+  "goal": "We find: two factors of 16 from the array.",
+  "steps": [
+   "Count the rows: 2.",
+   "Count in a row: 8.",
+   "2 rows of 8 make 16.",
+   "So 2 and 8 are both factors of 16."
+  ],
+  "why": "2 × 8 = 16, so 2 and 8 are a factor pair of 16.",
+  "say": [
+   "The sides of an array",
+   "are a factor pair.",
+   "2 and 8 are factors of 16."
+  ],
+  "answer": "2 and 8 are both factors of 16."
+ },
+ "youdo-3": {
+  "goal": "We find: the factor pairs of 40, and list all the factors.",
+  "steps": [
+   "Go in order. Start at 1: 1 × 40 = 40.",
+   "Try 2: 2 × 20 = 40.",
+   "3 does not work. Try 4: 4 × 10 = 40.",
+   "Try 5: 5 × 8 = 40.",
+   "6 and 7 do not work. 8 is in a pair already. Stop.",
+   "So the factors of 40 are 1, 2, 4, 5, 8, 10, 20 and 40."
+  ],
+  "why": "1 × 40, 2 × 20, 4 × 10 and 5 × 8 each make 40. Every other number leaves a remainder.",
+  "say": [
+   "Go in order from 1.",
+   "Stop when the pairs repeat.",
+   "40 has 8 factors."
+  ],
+  "answer": "The factors of 40 are 1, 2, 4, 5, 8, 10, 20 and 40."
+ },
+ "youdo-6": {
+  "goal": "We find: Tiny's mistake about the factors of 10.",
+  "steps": [
+   "A factor divides 10 exactly. It is not bigger than 10.",
+   "20, 30 and 40 are bigger than 10.",
+   "They are in the 10 times table: they are multiples.",
+   "The factors of 10: 1 × 10 and 2 × 5.",
+   "So 20, 30 and 40 are multiples, not factors. The factors are 1, 2, 5 and 10."
+  ],
+  "why": "10 × 2 = 20, 10 × 3 = 30 and 10 × 4 = 40, so they are multiples of 10.",
+  "say": [
+   "A factor divides exactly.",
+   "20, 30, 40 are multiples.",
+   "The factors are 1, 2, 5, 10."
+  ],
+  "answer": "20, 30 and 40 are multiples of 10, not factors. The factors of 10 are 1, 2, 5 and 10."
+ },
+ "exit-0": {
+  "goal": "We find: all the factors of 32.",
+  "steps": [
+   "Go in order. Start at 1: 1 × 32 = 32.",
+   "Try 2: 2 × 16 = 32.",
+   "3 does not work. Try 4: 4 × 8 = 32.",
+   "5 to 7 do not work. 8 is in a pair already. Stop.",
+   "So the factors of 32 are 1, 2, 4, 8, 16 and 32."
+  ],
+  "why": "1 × 32, 2 × 16 and 4 × 8 each make 32. Every other number leaves a remainder.",
+  "say": [
+   "Go in order from 1.",
+   "Stop when the pairs repeat.",
+   "32 has 6 factors."
+  ],
+  "answer": "The factors of 32 are 1, 2, 4, 8, 16 and 32.",
+  "note": "Exit key is empty in the lesson data; the answer follows the guide."
+ },
+ "exit-1": {
+  "goal": "We decide: is 0.5 a factor of 11?",
+  "steps": [
+   "Factors are whole numbers.",
+   "0.5 is not a whole number.",
+   "The factors of 11: only 1 × 11.",
+   "So circle No. 11 has only 1 and 11 as factors."
+  ],
+  "why": "0.5 × 22 = 11, but factors must be whole numbers.",
+  "say": [
+   "Factors are whole numbers.",
+   "0.5 is not a factor.",
+   "11 has only 1 and 11."
+  ],
+  "answer": "No. 0.5 is not a whole number. The factors of 11 are 1 and 11.",
+  "note": "Exit key is empty in the lesson data; the answer follows the guide."
+ },
+ "youdo-1": {
+  "goal": "We find: the factor pairs of 12, and list the factors.",
+  "steps": [
+   "Go in order. Start at 1: 1 × 12 = 12.",
+   "Try 2: 2 × 6 = 12.",
+   "Try 3: 3 × 4 = 12.",
+   "4 is in a pair already. Stop.",
+   "So the factors of 12 are 1, 2, 3, 4, 6 and 12."
+  ],
+  "why": "1 × 12, 2 × 6 and 3 × 4 each make 12. Every other number leaves a remainder.",
+  "say": [
+   "Go in order from 1.",
+   "Stop when the pairs repeat.",
+   "12 has 6 factors."
+  ],
+  "answer": "The factors of 12 are 1, 2, 3, 4, 6 and 12."
+ },
+ "youdo-2": {
+  "goal": "We decide: which numbers are factors of 30?",
+  "steps": [
+   "A factor divides 30 with no remainder.",
+   "5 × 6 = 30 and 15 × 2 = 30. Yes.",
+   "3 × 10, 30 × 1 and 2 × 15 make 30. Yes.",
+   "25, 4 and 12 leave a remainder. 60 is bigger than 30. No.",
+   "So circle 5, 15, 3, 30 and 2."
+  ],
+  "why": "5 × 6 = 30, 15 × 2 = 30, 3 × 10 = 30, 30 × 1 = 30 and 2 × 15 = 30. The others leave a remainder.",
+  "say": [
+   "A factor leaves no remainder.",
+   "Try each number with 30.",
+   "Circle 5, 15, 3, 30 and 2."
+  ],
+  "answer": "5, 15, 3, 30 and 2 are factors of 30.",
+  "note": "The card's choice list runs together in the lesson text (51525330421260). The numbers 5, 15, 25, 3, 30, 4, 2, 12, 60 are read from the guide and key."
+ },
+ "youdo-4": {
+  "goal": "We decide: is Amir right that 11 has no factors?",
+  "steps": [
+   "Every number has 1 and itself as factors.",
+   "1 × 11 = 11.",
+   "That makes 1 and 11 factors of 11.",
+   "So circle No. 11 has two factors: 1 and 11."
+  ],
+  "why": "1 × 11 = 11. 11 has no other factors, but it has these two.",
+  "say": [
+   "Every number has 1 and itself.",
+   "11 has factors 1 and 11.",
+   "Amir is not right."
+  ],
+  "answer": "No. 11 has two factors: 1 and 11."
+ },
+ "youdo-5": {
+  "goal": "We decide: which has more factors, 64 or 48?",
+  "steps": [
+   "64: 1 × 64, 2 × 32, 4 × 16, 8 × 8.",
+   "Factors of 64: 1, 2, 4, 8, 16, 32, 64. That is 7.",
+   "48: 1 × 48, 2 × 24, 3 × 16, 4 × 12, 6 × 8.",
+   "Factors of 48: 1, 2, 3, 4, 6, 8, 12, 16, 24, 48. That is 10.",
+   "So 64 has 7 factors, 48 has 10, and we circle 48."
+  ],
+  "why": "48 is smaller, but it has more factors: 10 is more than 7.",
+  "say": [
+   "I list factors in pairs.",
+   "64 has 7 factors.",
+   "48 has 10. 48 has more."
+  ],
+  "answer": "64 has 7 factors and 48 has 10 factors, so 48 has more.",
+  "note": "The card's choice list runs together in the lesson text (6448). The numbers 64 and 48 are read from the guide and key."
+ },
+ "youdo-7": {
+  "goal": "We find: Eva's number between 20 and 25 with only two factors.",
+  "steps": [
+   "Only 2 factors means 1 and itself.",
+   "21 = 3 × 7. More factors.",
+   "22 = 2 × 11. More factors.",
+   "24 = 2 × 12. More factors.",
+   "23: only 1 × 23.",
+   "So Eva's number is 23."
+  ],
+  "why": "23 has only 2 factors: 1 and 23.",
+  "say": [
+   "Only 2 factors means prime.",
+   "21, 22 and 24 have more.",
+   "Eva's number is 23."
+  ],
+  "answer": "Eva's number is 23."
+ }
+}

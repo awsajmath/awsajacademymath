@@ -1,0 +1,47 @@
+{
+ "warm-1": {
+  "goal": "We find: half of 16.",
+  "steps": [
+   "Draw a bar for 16 in 2 equal parts.",
+   "Half is 1 part. Find 16 ÷ 2 = 8.",
+   "So half of 16 = 8."
+  ],
+  "why": "2 equal parts of 8 make 16.",
+  "say": [
+   "Half is 1 part.",
+   "16 ÷ 2 = 8.",
+   "Half of 16 is 8."
+  ],
+  "answer": "Half of 16 = 8."
+ },
+ "warm-3": {
+  "goal": "We decide: which is longer: 45 cm or 1 m?",
+  "steps": [
+   "1 m = 100 cm.",
+   "100 has more digits than 45, so 100 is greater.",
+   "So circle 1 m. It is longer."
+  ],
+  "why": "Use the same unit first. Then compare the numbers.",
+  "say": [
+   "Use the same unit.",
+   "1 m = 100 cm."
+  ],
+  "answer": "1 m is longer than 45 cm."
+ },
+ "pre-1": {
+  "goal": "We find: 93 = 90 + ?",
+  "steps": [
+   "The whole is 93. One part is 90.",
+   "90 is the tens part.",
+   "The other part is the ones digit.",
+   "So 93 = 90 + 3."
+  ],
+  "why": "93 is 9 tens and 3 ones. 90 + 3 = 93.",
+  "say": [
+   "The whole is 93.",
+   "One part is 90.",
+   "The other part is 3."
+  ],
+  "answer": "93 = 90 + 3."
+ }
+}

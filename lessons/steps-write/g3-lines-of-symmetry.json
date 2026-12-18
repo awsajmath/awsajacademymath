@@ -1,0 +1,19 @@
+{
+ "warm-2": {
+  "goal": "We find: QR 2 and 5 dh in dirhams.",
+  "steps": [
+   "QR 1 is 100 dh, so QR 2 is 200 dh.",
+   "Write 2 in the hundreds.",
+   "5 dh is 0 tens and 5 ones. Write 0, then 5.",
+   "200 + 5 = 205.",
+   "So QR 2 and 5 dh = 205 dh."
+  ],
+  "why": "5 dh goes in the ones, so it is 205 dh, not 250 dh.",
+  "say": [
+   "QR 1 is 100 dh.",
+   "QR 2 is 200 dh.",
+   "It is 205 dh."
+  ],
+  "answer": "QR 2 and 5 dh = 205 dh."
+ }
+}

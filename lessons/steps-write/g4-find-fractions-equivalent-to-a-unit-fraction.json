@@ -1,0 +1,18 @@
+{
+ "warm-3": {
+  "goal": "We decide: is 29 a prime number?",
+  "steps": [
+   "Start at 1: 1 × 29 = 29.",
+   "Try 2, 3, 4 and 5. None divides 29 exactly.",
+   "Count the factors: only 1 and 29.",
+   "So yes, 29 is a prime number."
+  ],
+  "why": "29 has exactly 2 factors: 1 and 29.",
+  "say": [
+   "A prime has exactly 2 factors.",
+   "29 has 1 and 29.",
+   "29 is prime."
+  ],
+  "answer": "Yes, 29 is prime. Its only factors are 1 and 29."
+ }
+}
