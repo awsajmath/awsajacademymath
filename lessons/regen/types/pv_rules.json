@@ -561,6 +561,48 @@
     "dir": "less",
     "obj": "counters"
    }
+  },
+  {
+   "type": "sequence",
+   "match": "^Count in (\\d+)s\\. (?:Fill in|Complete) the track\\. \\|(?: \\[PIC\\])?\\s*$",
+   "grades": "G1 G2 G3",
+   "number": "^Count in (\\d+)s",
+   "params": {
+    "step": [
+     "^Count in (\\d+)s",
+     1,
+     "int"
+    ],
+    "dir": "on"
+   }
+  },
+  {
+   "type": "sequence",
+   "match": "^\\| Count in (\\d+)s\\. (\\d{1,3}(?:,\\d{3})*), (\\d{1,3}(?:,\\d{3})*),(?: (\\d{1,3}(?:,\\d{3})*),)?\\s*$",
+   "grades": "K G1 G2 G3 G4 G5",
+   "number": "(\\d{1,3}(?:,\\d{3})*),\\s*$",
+   "params": {
+    "step": [
+     "Count in (\\d+)s",
+     1,
+     "int"
+    ],
+    "dir": "on"
+   }
+  },
+  {
+   "type": "sequence",
+   "match": "^Count in (\\d+)s\\. \\| ([\\d,]+), ([\\d,]+), ([\\d,]+), , ,\\s*$",
+   "grades": "G1 G2 G3",
+   "number": "([\\d,]+), , ,",
+   "params": {
+    "step": [
+     "Count in (\\d+)s",
+     1,
+     "int"
+    ],
+    "dir": "on"
+   }
   }
  ]
 }

@@ -988,7 +988,9 @@
       // crossing needs room under the grade's top number), so Harder never asks for an impossible problem
       var key = P.grade + '|' + (P.step || 1);
       if (!SEQ_OK[key]) SEQ_OK[key] = all.map(function (t) { try { T.sequence.pick(mulberry(7), t, P); return true; } catch (e) { return false; } });
-      return all.filter(function (t, i) { return SEQ_OK[key][i]; });
+      // params.dir 'on' (the lesson counts on): keep only the tiers that count on
+      var ok = all.filter(function (t, i) { return SEQ_OK[key][i]; }), way = ok.filter(function (t) { return !!t.back === (P.dir === 'back'); });
+      return P.dir === 'on' && way.length >= 2 ? way : ok;
     },
     pick: function (r, t, P) {
       var s = P.step || 1, cap = Math.max(s * 12, [10, 20, 120, 1000, 1000, 100000, 1000000][gi(P.grade)]), len = t.len || 6;
