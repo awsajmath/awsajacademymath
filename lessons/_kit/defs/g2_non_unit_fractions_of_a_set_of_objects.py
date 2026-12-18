@@ -38,7 +38,7 @@ L = dict(
         stem="The whole is divided into ___ equal parts. One part is ___. ___ parts are ___.",
     ),
     ido=[
-        dict(prompt="Eva has 12 counters. Find 3/4 of 12.", svg=F(4, 12, 3, 3, w=460), work=fr(f"3/4 of 12 = {BOX}"),
+        dict(prompt="Eman has 12 counters. Find 3/4 of 12.", svg=F(4, 12, 3, 3, w=460), work=fr(f"3/4 of 12 = {BOX}"),
              a="12 ÷ 4 = 3, so 1/4 is 3. 3 × 3 = 9. 3/4 of 12 = 9.",
              notes="SAY: “The denominator is 4. Divide the bar into 4 equal parts.” Deal 12 counters, one to each part, round and round: 3 in each. “One part is 3.” “The numerator is 3. Take 3 parts: 3, 6, 9.” 3/4 of 12 = 9."),
         dict(prompt="Find 2/3 of 15.", svg=fbar(3, 15, parts=["5", "5", "5"], shade=2, w=420), work=fr(f"2/3 of 15 = {BOX}"),

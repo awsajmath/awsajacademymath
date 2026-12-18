@@ -12,7 +12,7 @@
   {"n": 10, "say": "The dirhams match, so compare the riyals.", "ask": "Which has more riyals?", "look_for": {"right": ">", "mistake": "Writes = because both have 67 dh."}},
   {"n": 11, "say": "Count both amounts.", "ask": "How much is in A?", "look_for": {"right": "= (40 dh and 40 dh)", "mistake": "Writes < because B has more coins."}},
   {"n": 12, "say": "The riyals match, so compare the dirhams.", "ask": "Which is more, 9 dh or 20 dh?", "look_for": {"right": "<", "mistake": "Writes > because 9 is a bigger digit than 2."}},
-  {"n": 13, "say": "Both have 23, so look at riyals and dirhams.", "ask": "Which is worth more, 1 riyal or 1 dirham?", "look_for": {"right": "Ann: a riyal is worth more than a dirham", "mistake": "Says they have the same: sees 23 and 23, not QR and dh."}},
+  {"n": 13, "say": "Both have 23, so look at riyals and dirhams.", "ask": "Which is worth more, 1 riyal or 1 dirham?", "look_for": {"right": "Amal: a riyal is worth more than a dirham", "mistake": "Says they have the same: sees 23 and 23, not QR and dh."}},
   {"n": 14, "say": "More than 1 answer can be right.", "ask": "Is QR 1 more than 50 dh?", "look_for": {"right": "60 dh and QR 1", "mistake": "Misses QR 1 because 1 looks small."}},
   {"n": 15, "say": "Start at the star on page 4 and go as far as you can.", "ask": "Which amount is greater, A or B?", "look_for": {"right": "A (20 dh)", "mistake": "Circles B because 5 dh coins look the same as 10 dh coins."}},
   {"n": 16, "say": "Less means the smaller amount.", "ask": "Which is less, QR 5 or QR 10?", "look_for": {"right": "A (QR 5)", "mistake": "Circles B, mixing up less and more."}},

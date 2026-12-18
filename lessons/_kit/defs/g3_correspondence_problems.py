@@ -92,8 +92,8 @@ L = dict(
     ],
     exit=[
         dict(prompt="A menu has 4 breads and 5 fillings. How many sandwiches?", work=fr(f'{BOX} × {BOX} = {BOX}'), a="4 × 5 = 20"),
-        dict(prompt="Aisha: 3 bands, 5 clips. Kim: 2 bands, 6 clips. Who has more combinations?",
-             work=choices(["Aisha: 3 × 5", "Kim: 2 × 6"]), a="Aisha (3 × 5 = 15; 2 × 6 = 12)"),
+        dict(prompt="Aisha: 3 bands, 5 clips. Khadija: 2 bands, 6 clips. Who has more combinations?",
+             work=choices(["Aisha: 3 × 5", "Khadija: 2 × 6"]), a="Aisha (3 × 5 = 15; 2 × 6 = 12)"),
     ],
 )
 # Extra Practice (Tim, 16 Dec): new problems that always go on the Extra Practice sheet
@@ -131,7 +131,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Misses combinations when listing:</b> “Keep one the same. Change the other. Then swap.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep cubes in two colors for pairing.</p>
 <h4>Skip if overloaded</h4><p>Protect: list in order, multiply two set sizes. Leave three sets (★★★) until two sets are secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 5 minutes)</h4><ul><li>4 × 5 = 20. Shows: multiplies set sizes with the stem.</li><li>Aisha 15, Kim 12: Aisha. Shows: multiplies, then compares.</li></ul>
+    "Exit": """<h4>Exit ticket (about 5 minutes)</h4><ul><li>4 × 5 = 20. Shows: multiplies set sizes with the stem.</li><li>Aisha 15, Khadija 12: Aisha. Shows: multiplies, then compares.</li></ul>
 <h4>Show call</h4><p>Show Mo: “8 choices from 3 rides and 5 games.” “Is Mo correct? Add or multiply? Why?” (No: 3 × 5 = 15.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“For each ___, there are ___ choices of ___.” “There are ___ × ___ = ___ combinations.” “I multiply because each choice goes with every other.”</p><h4>Support</h4><p>Cubes in two colors, a blank table and a multiplication chart.</p>""",
@@ -211,7 +211,7 @@ for p, g in zip(L["youdo"], [
 for p, g in zip(L["exit"], [
     _K(intro="In this problem a menu has 4 breads and 5 fillings.", steps=["For each bread: 5 fillings.", "4 × 5 = 20."], tools=[AR(4, 5), MC(4, 5)],
         point="Multiplies set sizes.", reveals="4 × 5 = 20.", ell="Read the prompt aloud.", tier2="Allow a table.", watch="9 (adds). Note it for tomorrow."),
-    _K(intro="In this problem we compare Aisha and Kim.", steps=["Aisha: 3 × 5 = 15.", "Kim: 2 × 6 = 12.", "15 is more: Aisha."], tools=[AR(3, 5), AR(2, 6)],
+    _K(intro="In this problem we compare Aisha and Khadija.", steps=["Aisha: 3 × 5 = 15.", "Khadija: 2 × 6 = 12.", "15 is more: Aisha."], tools=[AR(3, 5), AR(2, 6)],
         point="Multiplies, then compares.", reveals="15 · 12 · Aisha.", ell="Read the prompt aloud.", tier2="Allow the multiplication chart.", watch="Adding (8 and 8). Note it for tomorrow."),
 ]): p["guide"] = g
 

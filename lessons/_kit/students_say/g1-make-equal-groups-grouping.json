@@ -14,7 +14,7 @@
   "783bd0a36b": "I circle *3* at a time / until none are left. | 3, 6, 9, 12, 15. / There are [5] groups. / 15 ÷ 3 = [5].",
   "0c9fb033f4": "I circle *5* at a time / until none are left. | 5, 10, 15, 20. / There are [4] groups. / 20 ÷ 5 = [4].",
   "6a4c0f80d5": "Each *jump of 5* / is 1 group of 5. | [6] jumps reach 30. / 30 ÷ 5 = [6].",
-  "2bb6bf7c44": "40 makes *equal groups* / of many sizes. | [No]. 40 makes groups / of [2], [5], [8] / and [20] too.",
+  "3f6371e551": "40 makes *equal groups* / of many sizes. | [No]. 40 makes groups / of [2], [5], [8] / and [20] too.",
   "78c7ea687b": "I circle *2* at a time / until none are left. | 12 in groups of 2 / is [6] groups.",
   "9c3888d8fb": "I count / the *groups* of 4. | 4, 8, 12. / 12 ÷ 4 = [3].",
   "dc51159559": "Each *jump of 2* / is 1 group of 2. | [10] jumps reach 20. / 20 ÷ 2 = [10].",

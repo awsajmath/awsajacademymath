@@ -121,10 +121,10 @@
   {
    "n": 14,
    "say": "Both start at QR 0.",
-   "ask": "How many times as much does Kim have?",
+   "ask": "How many times as much does Khadija have?",
    "look_for": {
-    "right": "Sam: QR 0, 2, 4, 6, 8 · Kim: QR 0, 6, 12, 18, 24 · 3 times",
-    "mistake": "Says Kim has QR 4 more: checks only week 1, not every week."
+    "right": "Saad: QR 0, 2, 4, 6, 8 · Khadija: QR 0, 6, 12, 18, 24 · 3 times",
+    "mistake": "Says Khadija has QR 4 more: checks only week 1, not every week."
    }
   },
   {

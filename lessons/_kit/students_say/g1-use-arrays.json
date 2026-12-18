@@ -18,7 +18,7 @@
   "d9031bbb9d": "Each *row* / is a group of 5. | 5 + 5 = [10]. / 2 × 5 = [10].",
   "2bcd9bf22a": "*Columns* go down. / 4 columns of 2. | 2, 4, 6, [8]. / 4 × 2 = [8].",
   "99647c59f8": "One array, / *two* multiplications. | 2 × 9 = [18]. / 9 × 2 = [18].",
-  "fa42a473b3": "*Multiply*, / then take away. | 3 × 4 = [12]. / 12 − 2 = [10]. / [10] cakes are left.",
+  "d5a449e532": "*Multiply*, / then take away. | 3 × 4 = [12]. / 12 − 2 = [10]. / [10] cakes are left.",
   "82c6d03d69": "Each *row* / is a group of 6. | 6 + 6 + 6 = [18]. / 3 × 6 = [18].",
   "5524bb7921": "Each *row* / is a group of 3. | 2 rows of 3. / 2 × 3 = [6].",
   "4e8a56ccec": "Each *row* / is a group of 3. / 4 rows of 3. | 4 × 3 = [12]. / I circle [a)].",

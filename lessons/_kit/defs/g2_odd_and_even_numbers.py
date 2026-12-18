@@ -230,7 +230,7 @@ L = dict(
              a="12, 20, 8, 14"),
         dict(stars=2, prompt="10 children stand in 2 equal lines. How many in each line?", svg=two_boxes(0, 0, label=("Line 1", "Line 2"), hold=6),
              work=dbl(10), a="5 in each line. 10 = 5 + 5"),
-        dict(stars=3, prompt="Sam says 13 is even. Is Sam correct?", svg=speech_big("Sam", ["13 is even.", "13 = 6 + 7"]),
+        dict(stars=3, prompt="Saad says 13 is even. Is Saad correct?", svg=speech_big("Saad", ["13 is even.", "13 = 6 + 7"]),
              work='<p class="frame"><span class="pick">Yes</span> <span class="pick">No</span></p>'
                   f'<p class="frame">13 is {oe()}</p>',
              a="No. 6 and 7 are not equal. 13 is odd: 6 pairs and 1 left over."),
@@ -264,7 +264,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Circles groups of 3 or loops one object twice:</b> touch 2, ring, move on.</li><li><b>Unequal groups when sharing</b> (6 and 8): deal one at a time, one for you, one for me.</li></ul>
 <h4>If stuck</h4><p>Use real cubes and a smaller number (6 or 7), then come back.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep cubes and counters on the tables.</p>
-<h4>Skip if overloaded</h4><p>Protect: make pairs to decide odd or even, and the doubles fact. Leave the ★★★ Sam and riddle problems until pairing is secure.</p>""",
+<h4>Skip if overloaded</h4><p>Protect: make pairs to decide odd or even, and the doubles fact. Leave the ★★★ Saad and riddle problems until pairing is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>15 objects: 7 pairs, 1 left over, odd. Shows: pairing to decide odd or even.</li><li>18 = 9 + 9. Shows: an even number as a sum of two equal addends.</li></ul>
 <h4>Show call</h4><p>Show 17 = 8 + 9: “Is this a doubles fact? Is 17 even?” (no: 8 and 9 are not equal, 1 is left over).</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
@@ -367,12 +367,12 @@ for p, g in zip(L["youdo"], [
         ell="Pre-teach “line” (children standing one behind another). Frame: “There are ___ in each line.”",
         tier2="EE.2.OA.3: draw dots in the 2 lines one at a time.",
         watch="Writing 10 = 2 + 8. Response: “Is each line the same? Count them.”"),
-    _gd(point="★★★ Two parts are not enough: they must be equal.", student="“Sam is wrong. 6 and 7 are not equal. 13 is odd.”",
-        steps="1. Look at Sam's fact: 6 + 7. 2. Are the parts equal? 3. Make pairs with 13. 4. One left over? Then odd.",
+    _gd(point="★★★ Two parts are not enough: they must be equal.", student="“Saad is wrong. 6 and 7 are not equal. 13 is odd.”",
+        steps="1. Look at Saad's fact: 6 + 7. 2. Are the parts equal? 3. Make pairs with 13. 4. One left over? Then odd.",
         tell="“Even means 2 equal groups. Check if 6 and 7 are the same.”",
-        ell="Pre-teach “correct” = right. Frame: “Sam is not correct because ___.”",
+        ell="Pre-teach “correct” = right. Frame: “Saad is not correct because ___.”",
         tier2="Build 13 cubes in 2 rows. Point to the one that sticks out.",
-        watch="Agreeing with Sam because 13 = 6 + 7 is true. Response: “It adds up, but are the groups equal?”",
+        watch="Agreeing with Saad because 13 = 6 + 7 is true. Response: “It adds up, but are the groups equal?”",
         reveals="Whether the student knows even means 2 EQUAL groups. Skip if overloaded."),
     _gd(point="★★★ Reason with clues: even, between 11 and 15, not 12.",
         steps="1. Write 12, 13, 14. 2. Cross out the odd ones. 3. Cross out 12. 4. Write the doubles fact.",
@@ -415,7 +415,7 @@ _add_intros(L, {
              "In this problem we share 14 into 2 equal groups.", "In this problem we decide if 16 is odd or even."],
     "youdo": ["In this problem we circle pairs in 7.", "In this problem we look at 8 cubes and write a double.", "In this problem we circle odd or even for 3 numbers.",
               "In this problem we complete doubles facts.", "In this problem we find the even numbers.", "In this problem 10 children make 2 equal lines.",
-              "In this problem we check if Sam is correct about 13.", "In this problem we solve a number riddle."],
+              "In this problem we check if Saad is correct about 13.", "In this problem we solve a number riddle."],
     "exit": ["In this problem we circle pairs in 15.", "In this problem we write 18 as a double."],
 }, learn="In this part we learn 3 words: pair, even and odd.")
 _upgrade_notes(L)
@@ -605,7 +605,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='fingers', prompt='Show the answer on your fingers or a card.', choices=[3, 4, 5], answer=4, correct_when='Shows 4 (fingers or the 4 card): 4 = 2 + 2 · 6 = 3 + 3 · 20 = 10 + 10', tool={'k': 'cubes', 'towers': [3, 3]}),
         dict(mode='hold_up', card='number', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': 'They are ___.', 'choices': [11, 12, 13], 'answer': 12, 'card': 'number'}, {'prompt': 'Show the 2nd missing number.', 'choices': [19, 20, 21], 'answer': 20, 'card': 'number'}, {'prompt': 'Show the 3rd missing number.', 'choices': [7, 8, 9], 'answer': 8, 'card': 'fingers'}, {'prompt': 'Show the 4th missing number.', 'choices': [13, 14, 15], 'answer': 14, 'card': 'number'}], correct_when='Says them (or points to them): 12, 20, 8, 14', tool={'k': 'cube', 'towers': [8, 7]}),
         dict(mode='say', prompt='Tell me your answer.', frame='___ in each line.', correct_when='Says it (or points while the adult says it): 5 in each line. 10 = 5 + 5', tool={'k': 'cubes', 'towers': [5, 5]}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Sam correct?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. 6 and 7 are not equal. 13 is odd: 6 pairs and 1 left over.', tool={'k': 'cubes', 'towers': [7, 6]}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Saad correct?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. 6 and 7 are not equal. 13 is odd: 6 pairs and 1 left over.', tool={'k': 'cubes', 'towers': [7, 6]}),
         dict(mode='tap', card='number', prompt='Point to the right number.', choices=[13, 14, 15], answer=14, correct_when='Points to or taps 14: 14. 14 = 7 + 7', tool={'k': 'cubes', 'towers': [7, 7]}),
     ],
     "exit": [

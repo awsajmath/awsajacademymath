@@ -211,7 +211,7 @@
   {
    "n": 24,
    "say": "List numbers 1 more than 11, 22, 33, then check.",
-   "ask": "What is Kim's number?",
+   "ask": "What is Khadija's number?",
    "look_for": {
     "right": "23",
     "mistake": "Picks 12: it is 1 more than 11, but 12 is not prime."

@@ -13,7 +13,7 @@ F2 = (["Mon", "Tue", "Wed", "Thu"], [40, 30, 50, 45])
 F3 = (["soccer", "basketball", "swimming", "running"], [8, 4, 6, 7])
 F4 = (["cat", "dog", "fish", "bird"], [5, 7, 3, 2])
 F5 = (["Ali", "Sara", "Omar", "Mona"], [6, 10, 9, 4])
-F6 = (["Sam", "Ali", "Teddy"], [70, 45, 40])
+F6 = (["Saad", "Ali", "Talal"], [70, 45, 40])
 
 _k = [0]
 
@@ -99,7 +99,7 @@ L = dict(
     ],
     exit=[
         dict(wide=True, prompt="Find how many points Ali got.", svg=C6(), work=fr("{B} points"), a="45 (halfway between 40 and 50)"),
-        dict(wide=True, prompt="Find how many more points Sam got than Teddy.", svg=C6(), work=fr("{B} − {B} = {B}"), a="70 − 40 = 30 more"),
+        dict(wide=True, prompt="Find how many more points Saad got than Talal.", svg=C6(), work=fr("{B} − {B} = {B}"), a="70 − 40 = 30 more"),
     ],
 )
 L["student_intro"] = "In this lesson we will read bar charts. We check the scale first. Then we answer questions."
@@ -127,7 +127,7 @@ L["guide"] = guide(
     stuck="Lay a ruler across from the top of the bar. Count up the scale with a finger.",
     indep="Check every student's first ★ problem within 2 minutes. Rulers and number lines on the tables. Read each question aloud. The ★★★ total problem has grid paper.",
     skip="Protect: read the scale, read a bar, how many more. Leave halfway bars and the ★★★ problems until reading bars in 1s is secure.",
-    exits=["Ali 45: reads a bar halfway between 40 and 50.", "Sam − Teddy = 30: finds a difference from the chart."],
+    exits=["Ali 45: reads a bar halfway between 40 and 50.", "Saad − Talal = 30: finds a difference from the chart."],
     show="Show Tiny's 25 for Tuesday. “Do you agree? What does the scale go up in?” (10s: the bar reaches 30.)",
     stems="“The scale goes up in ___.” “This bar reaches ___.” “___ is the most.” “___ more children chose ___ than ___.”",
     support="Rulers, number lines, a hundred square, a bar chart made from real cube towers.",
@@ -193,9 +193,9 @@ attach(L, {
     ],
     "exit": [
         N("In this problem we read a halfway bar.", "45.", ["Scale in 10s.", "Halfway."], "Read the question aloud.", "Read aloud.",
-          "Writing 40 or 50. Note it; reteach halfway.", reveals="Reads between the marks.", tools=[{"k": "barchart", "cats": ["Sam", "Ali", "Teddy"], "vals": [70, 45, 40], "step": 10, "max": 80, "title": "Points in a game", "axis": "points"}]),
+          "Writing 40 or 50. Note it; reteach halfway.", reveals="Reads between the marks.", tools=[{"k": "barchart", "cats": ["Saad", "Ali", "Talal"], "vals": [70, 45, 40], "step": 10, "max": 80, "title": "Points in a game", "axis": "points"}]),
         N("In this problem we find how many more.", "30.", ["70 − 40."], "Read the question aloud.", "Read aloud.",
-          "Writing 110. Note it for tomorrow.", reveals="Finds a difference from a chart.", tools=[{"k": "barchart", "cats": ["Sam", "Ali", "Teddy"], "vals": [70, 45, 40], "step": 10, "max": 80, "title": "Points in a game", "axis": "points"}]),
+          "Writing 110. Note it for tomorrow.", reveals="Finds a difference from a chart.", tools=[{"k": "barchart", "cats": ["Saad", "Ali", "Talal"], "vals": [70, 45, 40], "step": 10, "max": 80, "title": "Points in a game", "axis": "points"}]),
     ],
 })
 big_boxes(L)
@@ -250,7 +250,7 @@ _add_support(L, {
                  "“Each mark is 10.”", [B2, NL(0, 60, 10)]),
               _S(["Build cube towers: 8, 6, 4, 3.", "Join them into one tower.", "Count: 21."], ["Write each bar's number.", "Add 2 at a time: 8 + 6 = 14, 14 + 4 = 18, 18 + 3 = 21."],
                  "“Read every bar. Then add.”", [B1, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [8, 6, 4, 3], "unit": "children", "answer": 21}])],
-    "exit": [READ(B6, "Ali", 45, 10), MORE(B6, "Sam", 70, "Teddy", 40, "points")],
+    "exit": [READ(B6, "Ali", 45, 10), MORE(B6, "Saad", 70, "Talal", 40, "points")],
 })
 
 L["warm4_guides"] = [
@@ -309,8 +309,8 @@ set_best(L, {
         [{"k": "barchart", "cats": ["apple", "banana", "grapes", "orange"], "vals": [8, 6, 4, 3], "step": 1, "max": 10, "title": "Our favorite fruit", "axis": "children"}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [8, 6, 4, 3], "unit": "children", "answer": 21}, {"k": "numberline", "from": 0, "to": 25, "step": 1, "labels": "all"}],
     ],
     "exit": [
-        [{"k": "barchart", "cats": ["Sam", "Ali", "Teddy"], "vals": [70, 45, 40], "step": 10, "max": 80, "title": "Points in a game", "axis": "points"}, {"k": "numberline", "from": 0, "to": 55, "step": 10, "labels": "all"}, {"k": "tally", "cats": ["Sam", "Ali", "Teddy"], "counts": [70, 45, 40]}],
-        [{"k": "barchart", "cats": ["Sam", "Ali", "Teddy"], "vals": [70, 45, 40], "step": 10, "max": 80, "title": "Points in a game", "axis": "points"}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "Sam", "value": 70}, {"label": "Teddy", "value": 40}], "diff": "?", "unit": "points"}, {"k": "tally", "cats": ["Sam", "Ali", "Teddy"], "counts": [70, 45, 40]}],
+        [{"k": "barchart", "cats": ["Saad", "Ali", "Talal"], "vals": [70, 45, 40], "step": 10, "max": 80, "title": "Points in a game", "axis": "points"}, {"k": "numberline", "from": 0, "to": 55, "step": 10, "labels": "all"}, {"k": "tally", "cats": ["Saad", "Ali", "Talal"], "counts": [70, 45, 40]}],
+        [{"k": "barchart", "cats": ["Saad", "Ali", "Talal"], "vals": [70, 45, 40], "step": 10, "max": 80, "title": "Points in a game", "axis": "points"}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "Saad", "value": 70}, {"label": "Talal", "value": 40}], "diff": "?", "unit": "points"}, {"k": "tally", "cats": ["Saad", "Ali", "Talal"], "counts": [70, 45, 40]}],
     ],
 })
 # the Visual / concrete support card's own tools: (concrete_tool, visual_tool) per problem
@@ -346,8 +346,8 @@ set_support_tools(L, {
         ({"k": "barchart", "cats": ["apple", "banana", "grapes", "orange"], "vals": [8, 6, 4, 3], "step": 1, "max": 10, "title": "Our favorite fruit", "axis": "children"}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [8, 6, 4, 3], "unit": "children", "answer": 21}),
     ],
     "exit": [
-        ({"k": "barchart", "cats": ["Sam", "Ali", "Teddy"], "vals": [70, 45, 40], "step": 10, "max": 80, "title": "Points in a game", "axis": "points"}, {"k": "numberline", "from": 0, "to": 55, "step": 10, "labels": "all"}),
-        ({"k": "barchart", "cats": ["Sam", "Ali", "Teddy"], "vals": [70, 45, 40], "step": 10, "max": 80, "title": "Points in a game", "axis": "points"}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "Sam", "value": 70}, {"label": "Teddy", "value": 40}], "diff": "?", "unit": "points"}),
+        ({"k": "barchart", "cats": ["Saad", "Ali", "Talal"], "vals": [70, 45, 40], "step": 10, "max": 80, "title": "Points in a game", "axis": "points"}, {"k": "numberline", "from": 0, "to": 55, "step": 10, "labels": "all"}),
+        ({"k": "barchart", "cats": ["Saad", "Ali", "Talal"], "vals": [70, 45, 40], "step": 10, "max": 80, "title": "Points in a game", "axis": "points"}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "Saad", "value": 70}, {"label": "Talal", "value": 40}], "diff": "?", "unit": "points"}),
     ],
 })
 
@@ -387,7 +387,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[20, 21, 22], answer=21, correct_when='Shows 21 children (the number cards): 8 + 6 + 4 + 3 = 21 children', tool={'k': 'barchart', 'cats': ['apple', 'banana', 'grapes', 'orange'], 'vals': [8, 6, 4, 3], 'step': 1, 'max': 10, 'title': 'Our favorite fruit', 'axis': 'children'}),
     ],
     "exit": [
-        dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[44, 45, 46], answer=45, correct_when='Shows 45 (the number cards): 45 (halfway between 40 and 50)', tool={'k': 'barchart', 'cats': ['Sam', 'Ali', 'Teddy'], 'vals': [70, 45, 40], 'step': 10, 'max': 80, 'title': 'Points in a game', 'axis': 'points'}),
-        dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[20, 30, 40], answer=30, correct_when='Shows 30 more (the number cards): 70 − 40 = 30 more', tool={'k': 'barchart', 'cats': ['Sam', 'Ali', 'Teddy'], 'vals': [70, 45, 40], 'step': 10, 'max': 80, 'title': 'Points in a game', 'axis': 'points'}),
+        dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[44, 45, 46], answer=45, correct_when='Shows 45 (the number cards): 45 (halfway between 40 and 50)', tool={'k': 'barchart', 'cats': ['Saad', 'Ali', 'Talal'], 'vals': [70, 45, 40], 'step': 10, 'max': 80, 'title': 'Points in a game', 'axis': 'points'}),
+        dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[20, 30, 40], answer=30, correct_when='Shows 30 more (the number cards): 70 − 40 = 30 more', tool={'k': 'barchart', 'cats': ['Saad', 'Ali', 'Talal'], 'vals': [70, 45, 40], 'step': 10, 'max': 80, 'title': 'Points in a game', 'axis': 'points'}),
     ],
 })

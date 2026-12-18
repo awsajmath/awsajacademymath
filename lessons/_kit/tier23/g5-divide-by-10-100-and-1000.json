@@ -22,7 +22,7 @@
   "176e89b6d9": "Fewer: do 29 ÷ 10 only, then 614 ÷ 1,000.",
   "830eee3259": "Fewer: check 64 ÷ 10 = 6.4 only. Say the number of places first.",
   "0e1d7ba579": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
-  "777434e607": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "801bbf6837": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "93a6ee2040": "Fewer: do 20.7 ÷ 100 only. Say the number of places first.",
   "eeb94f487d": "Fewer: do the first 2 steps only: 586 ÷ 10, then ÷ 10.",
   "1f719884a4": "Smaller: 306 ÷ 100 first (3.06). Then 3,006 ÷ 100."

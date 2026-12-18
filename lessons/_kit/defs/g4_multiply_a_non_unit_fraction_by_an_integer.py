@@ -29,7 +29,7 @@ L = dict(
         stem="___ lots of ___ is ___. The denominator stays the same.",
     ),
     ido=[
-        dict(prompt="Ron drinks 2/9 of a jug each day. He drinks for 3 days. How much does he drink?", svg=frac_lots(2, 9, 3),
+        dict(prompt="Rashid drinks 2/9 of a jug each day. He drinks for 3 days. How much does he drink?", svg=frac_lots(2, 9, 3),
              work=ffrs("2/9 + 2/9 + 2/9 = {F}", "2/9 × 3 = {F}"), a="6/9. 6/9.",
              notes="SAY: “3 lots of 2 ninths. Count the shaded ninths: 2, 4, 6. 6 ninths.” “Only the top changes: the parts are still ninths.”"),
         dict(wide=True, prompt="Jump 4 times. Each jump is 2/7.", svg=frac_jumps(2, 7, 4, land="?"),

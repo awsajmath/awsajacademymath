@@ -72,7 +72,7 @@ L = dict(
         MS(stars=3, prompt="The whole is 1. One part is 32%. One part is 0.6. Find the missing part as a decimal.",
            svg=svg.part_whole("1", ["32%", "0.6", None], r=40), work=fr("The missing part is {B}."),
            a="0.08 (8%). 0.32 + 0.6 = 0.92. 1 − 0.92 = 0.08."),
-        dict(stars=3, prompt="Sam says: “4% is 0.4.” Is Sam right? Explain why.", work=yes_no() + lines(1),
+        dict(stars=3, prompt="Saad says: “4% is 0.4.” Is Saad right? Explain why.", work=yes_no() + lines(1),
              a="No. 4% = 4 hundredths = 0.04. 0.4 is 4 tenths = 40%."),
     ],
     exit=[
@@ -178,9 +178,9 @@ attach(L, {
           "1. Change 32% to 0.32. 2. Add the parts. 3. Take the sum from 1.", "Frame: “The missing part is ___ because ___.”",
           "Shade the parts on a hundred square: 32 and 60.", "Writing 0.62 or 62%. Response: “Add 32 and 60 first. What is left of 100?”",
           tell="“Change everything to one form first.”", tools=[DG(92)]),
-        N("In this problem we check Sam and explain why.", "★★★ 4% = 4 hundredths = 0.04. 0.4 is 40%.",
-          "1. 4% = 4 out of 100. 2. Write it in a chart. 3. Write why Sam is not right.", "Frame: “Sam is not right because ___.”",
-          "Shade 4% and 0.4 on two hundred squares.", "Agreeing with Sam. Response: “0.4 is 4 columns. 4% is 4 squares.”",
+        N("In this problem we check Saad and explain why.", "★★★ 4% = 4 hundredths = 0.04. 0.4 is 40%.",
+          "1. 4% = 4 out of 100. 2. Write it in a chart. 3. Write why Saad is not right.", "Frame: “Saad is not right because ___.”",
+          "Shade 4% and 0.4 on two hundred squares.", "Agreeing with Saad. Response: “0.4 is 4 columns. 4% is 4 squares.”",
           tell="“Show it on a hundred square.”", tools=[DG(4)]),
     ],
     "exit": [

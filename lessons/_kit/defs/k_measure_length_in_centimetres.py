@@ -124,10 +124,10 @@ L = dict(
         dict(stars=2, prompt="How tall is the tower?", svg=tower(7, n=9, col="#2e9e4f"), work=fr("{B} cm tall"), a="7 cm"),
         dict(stars=2, prompt="Which ribbon is longer? Circle.", svg=two(6, 11, n=12), work=choices(["A (green)", "B (red)"]), a="B (11 cm is longer than 6 cm)"),
         dict(stars=2, prompt="How long is the glue stick to the nearest cm?", svg=cm("glue", 7.2, n=9), work=fr("about {B} cm"), a="about 7 cm"),
-        dict(stars=3, prompt="Jo says the strip is 10 cm long. True or false? Circle.", svg=cm("ribbon", 9, start=1, n=11, color="#9a6bd1"),
+        dict(stars=3, prompt="Joud says the strip is 10 cm long. True or false? Circle.", svg=cm("ribbon", 9, start=1, n=11, color="#9a6bd1"),
              work=choices(["True", "False"]), a="False. It does not start at 0. It is 9 cm long."),
-        dict(stars=3, prompt="Mo's tower is 9 cm. Ron's tower is 5 cm. Sam's is taller than Ron's and shorter than Mo's. Circle Sam's.",
-             svg=named_towers([("Mo", 9, "#e04a3a"), ("Ron", 5, "#d63aa0")]),
+        dict(stars=3, prompt="Mo's tower is 9 cm. Rashid's tower is 5 cm. Saad's is taller than Rashid's and shorter than Mo's. Circle Saad's.",
+             svg=named_towers([("Mo", 9, "#e04a3a"), ("Rashid", 5, "#d63aa0")]),
              work=choices([4, 7, 10]), a="7 cm (6, 7 or 8 cm are all right)"),
     ],
     exit=[
@@ -218,8 +218,8 @@ for p, g in zip(L["youdo"], [
     _gd(point="★★★ A length must start at 0: the strip is 9 cm, not 10 cm.", steps=["Check the start: 1, not 0.", "Circle False.", "Slide to 0: 9 cm."],
         tell="“Look at the start before you read the end.”", ell="Forced choice: “Is the start on 0?”", tier2="Move a strip on a real ruler.",
         watch="Circling True. Response: “Where does the strip start?”", reveals="Checks 0 before reading. Skip if overloaded."),
-    _gd(point="★★★ Taller than 5 and shorter than 9: 6, 7 or 8.", steps=["Ron: 5 cm. Mo: 9 cm.", "Sam is between.", "Test 4, 7, 10.", "Circle 7."],
-        tell="“Taller than Ron, shorter than Mo.”", ell="Point to each tower as you read.", tier2="Build 3 cube towers.",
+    _gd(point="★★★ Taller than 5 and shorter than 9: 6, 7 or 8.", steps=["Rashid: 5 cm. Mo: 9 cm.", "Saad is between.", "Test 4, 7, 10.", "Circle 7."],
+        tell="“Taller than Rashid, shorter than Mo.”", ell="Point to each tower as you read.", tier2="Build 3 cube towers.",
         watch="Circling 10. Response: “Is 10 shorter than 9?”", reveals="Compares heights in cm. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
@@ -237,7 +237,7 @@ add_intros(L,
           "In this problem we find how long Tiny's line could be."],
     youdo=["In this problem we measure a marker.", "In this problem we measure an eraser.", "In this problem we measure a ribbon.",
            "In this problem we measure a tower.", "In this problem we compare 2 ribbons.", "In this problem we find the nearest cm.",
-           "In this problem we check Jo. Does the strip start at 0?", "In this problem we find how tall Sam's tower could be."],
+           "In this problem we check Joud. Does the strip start at 0?", "In this problem we find how tall Saad's tower could be."],
     exit=["In this problem we measure a straw.", "In this problem we compare 2 lines."])
 add_tools(L, "prereq", [[{"k": "unitmeasure", "mode": "length", "items": [{"name": "top pencil", "len": 10, "color": "yellow"}, {"name": "bottom pencil", "len": 6, "color": "yellow"}]}],
                         [{"k": "unitmeasure", "mode": "length", "items": [{"name": "cube train", "len": 6, "color": "blue"}], "unit": "cubes", "units": True}], [{"k": "numberline", "from": 0, "to": 15, "marks": [{"at": 8, "show": "?"}]}]])
@@ -298,10 +298,10 @@ _SUP = {
                   tools=[{"k": "numberline", "from": 0, "to": 12, "marks": [7, 10]}, CMT(8, 0, "ribbon")])],
     "youdo": [_m("marker", 4), _m("eraser", 3), _m("ribbon", 9), _m("tower", 7, tall=True), _two(6, 11), _m("glue stick", 7.2, near=7),
               dict(_m("ribbon", 9, start=1), concrete=["Put a paper strip on a ruler from 1 to 10.", "Slide it so its start touches 0.", "The end is now on 9: 9 cm, not 10. False."],
-                   say="“The strip starts on 1, not 0. It is 9 cm long. Jo is wrong.”"),
+                   say="“The strip starts on 1, not 0. It is 9 cm long. Joud is wrong.”"),
               dict(concrete=["Build towers of 9 and 5 cubes.", "Build a tower between them: taller than 5, shorter than 9.", "6, 7 or 8 cubes. Circle 7."],
                    visual=["Ring 5 and 9 on a number line.", "Test 4, 7, 10: only 7 is between."], say="“7 cm is taller than 5 cm and shorter than 9 cm.”",
-                   tools=[{"k": "numberline", "from": 0, "to": 10, "marks": [5, 9]}, {"k": "unitmeasure", "mode": "height", "items": [{"name": "Mo", "len": 9}, {"name": "Ron", "len": 5}], "unit": "cubes", "units": True}])],
+                   tools=[{"k": "numberline", "from": 0, "to": 10, "marks": [5, 9]}, {"k": "unitmeasure", "mode": "height", "items": [{"name": "Mo", "len": 9}, {"name": "Rashid", "len": 5}], "unit": "cubes", "units": True}])],
     "exit": [_m("straw", 11), _two(5, 8)],
 }
 for _sec, _lst in _SUP.items():
@@ -370,7 +370,7 @@ set_best(L, {
         [CMP(6, 11), RU(11), {"k": "compare", "a": 6, "b": 11, "towers": False}],
         [RU(7.2, "stick"), {"k": "numberline", "from": 6, "to": 9, "step": "1/10", "labels": [6, 7, 8, 9], "marks": [7.2]}, UM(7, "glue stick")],
         [RU(10, "ribbon", 1), UM(9, "ribbon"), NL(10, 1)],
-        [{"k": "unitmeasure", "mode": "height", "items": [{"name": "Mo", "len": 9}, {"name": "Ron", "len": 5}, {"name": "Sam", "len": 7}], "unit": "cubes", "units": True}, {"k": "numberline", "from": 0, "to": 10, "marks": [5, 9, {"at": 7, "show": "?", "answer": 7}]}, {"k": "cube", "towers": [9, 7, 5]}],
+        [{"k": "unitmeasure", "mode": "height", "items": [{"name": "Mo", "len": 9}, {"name": "Rashid", "len": 5}, {"name": "Saad", "len": 7}], "unit": "cubes", "units": True}, {"k": "numberline", "from": 0, "to": 10, "marks": [5, 9, {"at": 7, "show": "?", "answer": 7}]}, {"k": "cube", "towers": [9, 7, 5]}],
     ],
     "exit": [[RU(11, "stick"), UM(11, "straw"), NL(11)], [CMP(5, 8), RU(8), {"k": "compare", "a": 5, "b": 8, "towers": False}]],
 })
@@ -427,8 +427,8 @@ set_nopencil(L, {
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[6, 7, 8], answer=7, correct_when='Shows 7 (fingers or the 7 card): 7 cm', tool={'k': 'ruler', 'unit': 'cm', 'length': 15, 'start': 0, 'end': 7, 'object': 'stick'}),
         dict(mode='point', prompt='Point to the ribbon that is longer.', at=2, correct_when='Points to B (11 cm is longer than 6 cm)', tool={'k': 'unitmeasure', 'mode': 'length', 'items': [{'name': 'A', 'len': 6, 'color': 'green'}, {'name': 'B', 'len': 11, 'color': 'red'}], 'units': True}),
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[6, 7, 8], answer=7, correct_when='Shows 7 (fingers or the 7 card): about 7 cm', tool={'k': 'ruler', 'unit': 'cm', 'length': 15, 'start': 0, 'end': 7.2, 'object': 'stick'}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Jo right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): False. It does not start at 0. It is 9 cm long.', tool={'k': 'ruler', 'unit': 'cm', 'length': 15, 'start': 1, 'end': 10, 'object': 'ribbon'}),
-        dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[6, 7, 8], answer=7, correct_when='Shows 7 (fingers or the 7 card): 7 cm (6, 7 or 8 cm are all right)', tool={'k': 'unitmeasure', 'mode': 'height', 'items': [{'name': 'Mo', 'len': 9}, {'name': 'Ron', 'len': 5}, {'name': 'Sam', 'len': 7}], 'unit': 'cubes', 'units': True}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Joud right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): False. It does not start at 0. It is 9 cm long.', tool={'k': 'ruler', 'unit': 'cm', 'length': 15, 'start': 1, 'end': 10, 'object': 'ribbon'}),
+        dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[6, 7, 8], answer=7, correct_when='Shows 7 (fingers or the 7 card): 7 cm (6, 7 or 8 cm are all right)', tool={'k': 'unitmeasure', 'mode': 'height', 'items': [{'name': 'Mo', 'len': 9}, {'name': 'Rashid', 'len': 5}, {'name': 'Saad', 'len': 7}], 'unit': 'cubes', 'units': True}),
     ],
     "exit": [
         dict(mode='hold_up', card='number', prompt='Hold up the number card for your answer.', choices=[10, 11, 12], answer=11, correct_when='Shows the 11 card: 11 cm', tool={'k': 'ruler', 'unit': 'cm', 'length': 15, 'start': 0, 'end': 11, 'object': 'stick'}),

@@ -1,6 +1,6 @@
 """G4 · Subtract two mixed numbers. WRM Y5 Autumn Block 4 (Fractions A) Step 17.
 Sources: the step's Guide D teaching guide, teaching slides (3 3/5 − 1 8/15 by partition: wholes, then parts;
-5 9/14 − 3 2/7 and 2 1/2 − 1 1/6; Kim's wrong-order error 4 3/7 − 2 11/14; 2 1/4 − 1 5/8 breaking a whole) and
+5 9/14 − 3 2/7 and 2 1/2 − 1 1/6; Khadija's wrong-order error 4 3/7 − 2 11/14; 2 1/4 − 1 5/8 breaking a whole) and
 worksheet (methods, dog food, ribbon). CCSS test item added: 3 1/4 − 2 3/4 (mixed minus mixed with a break), and a
 "circle all that apply" item. Pictures are our own: bars of the first number cut into the common denominator; the
 second number crossed out (whole bars with an X, parts from the right). Year build yb33."""
@@ -49,7 +49,7 @@ L = dict(
     wedo=[
         psub(M(4, 5, 6), M(2, 1, 6)),
         psub(M(2, 1, 2), M(1, 1, 6), bars_=False),
-        dict(prompt="Kim says 4 3/7 − 2 11/14 = 2 5/14. Is Kim right?", svg=work_sub(M(4, 3, 7), M(2, 11, 14)), work=choices(["Yes", "No"]),
+        dict(prompt="Khadija says 4 3/7 − 2 11/14 = 2 5/14. Is Khadija right?", svg=work_sub(M(4, 3, 7), M(2, 11, 14)), work=choices(["Yes", "No"]),
              a="No. 6/14 is not enough to take 11/14. 4 6/14 = 3 20/14; 3 20/14 − 2 11/14 = 1 9/14."),
         psub(M(3, 1, 3), M(1, 2, 3)),
     ],
@@ -62,7 +62,7 @@ L = dict(
         psub(M(2, 1, 4), M(1, 5, 8), stars=2, bars_=False),
         psub(M(4, 1, 3), M(1, 2, 3), stars=2, bars_=False, prompt="A bag has 4 1/3 kg of dog food. The dog eats 1 2/3 kg. Find how much is left."),
         psub(M(6, 1, 4), M(2, 3, 4), stars=3, bars_=False, **WORK,
-             prompt="A ribbon is 6 1/4 m long. Sam cuts off 2 3/4 m. Then Sam cuts off 1 2/4 m. Find how much is left.",
+             prompt="A ribbon is 6 1/4 m long. Saad cuts off 2 3/4 m. Then Saad cuts off 1 2/4 m. Find how much is left.",
              svg=E("box", "m", fs=34), a="6 1/4 − 2 3/4 = 3 2/4; 3 2/4 − 1 2/4 = 2 m"),
         dict(stars=3, prompt="Circle all that apply. Which subtractions break a whole?",
              svg=col(svg.side_by_side(E("A", " ", M(3, 1, 5), "−", M(1, 3, 5), fs=44), E("B", " ", M(4, 7, 8), "−", M(2, 3, 8), fs=44), gap=50),
@@ -80,7 +80,7 @@ L["guide_src"] = "Guide D · WRM Y5 · Autumn · Block 4 · Step 17 · Subtract 
 L["guide_url"] = gurl("G4", 4, 17)
 L["guide"] = guide(
     one="Partition both mixed numbers: subtract the wholes, then the parts in the same denominator, and break a whole only if the parts are not enough: “Wholes, then parts.”",
-    dnm="check before subtracting the parts: is the first fraction big enough? If not, break 1 whole of the first number (2 2/8 = 1 10/8). Never take the parts in the wrong order (Kim).",
+    dnm="check before subtracting the parts: is the first fraction big enough? If not, break 1 whole of the first number (2 2/8 = 1 10/8). Never take the parts in the wrong order (Khadija).",
     model="Bars of the first number cut into the common denominator; cross out the second number: whole bars with an X, then the parts from the right.",
     avoid="Always changing to improper fractions (big numbers, more mistakes). Subtracting the denominators.",
     strands=["multiply facts (fluency)", "subtract facts (fluency)", "area (earlier grade)", "multiply 2 digits by 1 digit (last term)"],
@@ -94,13 +94,13 @@ L["guide"] = guide(
            "3 1/4 − 1 5/8: 3 2/8, not enough eighths: 2 10/8 − 1 5/8 = 1 5/8."],
     ido_watch=["<b>Taking the parts the wrong way</b> (2/8 from 5/8): “Can you take 5/8 from 2/8?”", "<b>Forgetting the broken whole</b>: “We used 1 whole. Count the wholes again.”"],
     talk="Partner A subtracts the wholes, partner B the parts; together decide “break” or “no break”. Stem: “I subtract the wholes: ___.”",
-    wedo_watch=["<b>Agreeing with Kim</b>: “Is 6/14 enough to take 11/14?”", "<b>2 1/2 − 1 1/6 = 1 0/6</b>: “Change halves to sixths first.”"],
+    wedo_watch=["<b>Agreeing with Khadija</b>: “Is 6/14 enough to take 11/14?”", "<b>2 1/2 − 1 1/6 = 1 0/6</b>: “Change halves to sixths first.”"],
     stuck="Forced choice: “Break a whole: yes or no?” Then cross out on the bar one part at a time.",
     indep="Check every student's first ★ problem within 2 minutes. Fraction strips and the Mixed numbers tool ready.",
     skip="Protect: no-break subtraction with the same denominator, then one break on bars. Leave the ribbon and “circle all” (★★★) for later.",
     exits=["3 3/5 − 1 8/15 = 2 1/15. Shows: partitions and makes the same denominator, no break.",
            "3 1/4 − 2 3/4 = 2/4. Shows: breaks a whole (assessment format: mixed minus mixed with a break)."],
-    show="Show Kim's work: 4 3/7 − 2 11/14 = 2 5/14. “What mistake has Kim made?” (She took the parts the wrong way. Break a whole: 1 9/14.)",
+    show="Show Khadija's work: 4 3/7 − 2 11/14 = 2 5/14. “What mistake has Khadija made?” (She took the parts the wrong way. Break a whole: 1 9/14.)",
     stems="“I subtract the wholes: ___. I subtract the parts: ___.” · “There are not enough ___, so I break 1 whole.”",
     support="Fraction strips (several wholes), the Mixed numbers tool, mini whiteboards, a multiplication chart.",
 )
@@ -134,10 +134,10 @@ finish(L, {
     "wedo": [
         n_sub(M(4, 5, 6), M(2, 1, 6), you=False),
         n_sub(M(2, 1, 2), M(1, 1, 6), you=False),
-        n_gen("We check Kim's answer.", "Kim took 6/14 from 11/14 (the wrong way). 6/14 is not enough: 4 6/14 = 3 20/14. 3 20/14 − 2 11/14 = 1 9/14.",
+        n_gen("We check Khadija's answer.", "Khadija took 6/14 from 11/14 (the wrong way). 6/14 is not enough: 4 6/14 = 3 20/14. 3 20/14 − 2 11/14 = 1 9/14.",
               ["3/7 = 6/14.", "Is 6/14 enough to take 11/14? No.", "Break a whole: 3 20/14.", "Wholes 3 − 2 = 1. Parts 20 − 11 = 9: 1 9/14. Circle No."],
-              "Frame: “Kim is not right because ___.”", "Bars cut in 14: cross out 2 wholes, then 11 parts one at a time.",
-              "Agreeing with Kim. Response: “Which fraction is first? Can you take 11 from 6?”", [tools_fb(14, 62, 5)], you=False),
+              "Frame: “Khadija is not right because ___.”", "Bars cut in 14: cross out 2 wholes, then 11 parts one at a time.",
+              "Agreeing with Khadija. Response: “Which fraction is first? Can you take 11 from 6?”", [tools_fb(14, 62, 5)], you=False),
         n_sub(M(3, 1, 3), M(1, 2, 3), you=False),
     ],
     "youdo": [
@@ -248,7 +248,7 @@ _add_support(L, {
     ],
     "ido": [sup_sub(M(4, 2, 3), M(1, 4, 9)), sup_sub(M(5, 9, 14), M(3, 2, 7)), sup_sub(M(3, 1, 4), M(1, 5, 8))],
     "wedo": [sup_sub(M(4, 5, 6), M(2, 1, 6)), sup_sub(M(2, 1, 2), M(1, 1, 6)),
-             sup_sub(M(4, 3, 7), M(2, 11, 14), ctx="Kim took 6/14 from 11/14. Build it to see why that is wrong."), sup_sub(M(3, 1, 3), M(1, 2, 3))],
+             sup_sub(M(4, 3, 7), M(2, 11, 14), ctx="Khadija took 6/14 from 11/14. Build it to see why that is wrong."), sup_sub(M(3, 1, 3), M(1, 2, 3))],
     "youdo": [sup_sub(M(5, 7, 8), M(2, 3, 8)), sup_sub(M(4, 4, 5), M(1, 1, 5)), sup_sub(M(3, 5, 6), M(1, 1, 6)), sup_sub(M(6, 3, 4), M(2, 1, 8)),
               sup_sub(M(2, 1, 4), M(1, 5, 8)), sup_sub(M(4, 1, 3), M(1, 2, 3), ctx="Use bag drawings: each whole is 1 kg."),
               _sup(["Lay 6 whole strips and 1 quarter for 6 1/4 m.", "Cut 1: not enough quarters to take 3. Swap 1 whole for 4 quarters: 5 5/4. Take 2 3/4: 3 2/4.",

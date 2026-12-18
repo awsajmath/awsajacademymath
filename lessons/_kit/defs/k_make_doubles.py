@@ -96,7 +96,7 @@ L = dict(
              work=fr("{B} + {B} = 8"), a="4 + 4 = 8"),
         dict(stars=3, prompt="Make the same again. Complete.", svg=arrow_pair(tens_ones(1, 0, s=15), tens_ones(2, 0, s=15)),
              work=DS(10), a="Double 10 is 20."),
-        dict(stars=3, prompt="Jo doubles some cookies. Now there are 10. How many were there first?", svg=ringed([5, 5], "cookie", s=44),
+        dict(stars=3, prompt="Joud doubles some cookies. Now there are 10. How many were there first?", svg=ringed([5, 5], "cookie", s=44),
              work=fr("Double {B} is 10."), a="5. Double 5 is 10."),
     ],
     exit=[
@@ -127,7 +127,7 @@ L["guide"] = guide(
     wedo_watch=["<b>Calls 4 and 3 a double</b>: match the cookies one to one: 1 is left over.", "<b>Agrees with Tiny</b>: “Count all the stars. Is it 4?”"],
     stuck="Use fingers: show the number on one hand, match it on the other hand, then count all.",
     indep="Check every student's first ★ problem within 2 minutes. Counters, ten frames and dominoes on the tables. Read each problem aloud.",
-    skip="Protect: copy the group, count all, “Double ___ is ___” for doubles to 5. Leave double 7, double 10 and Jo's cookies until doubles to 5 are secure.",
+    skip="Protect: copy the group, count all, “Double ___ is ___” for doubles to 5. Leave double 7, double 10 and Joud's cookies until doubles to 5 are secure.",
     exits=["Double 2 is 4. Shows: copies a group and counts all.", "5 + 5 = 10, double 5 is 10. Shows: builds a double on ten frames and links it to adding."],
     show="Show 6 apples, then 7 apples: “The apples have doubled. True or false?” (False: double 6 is 12.)",
     stems="“Double ___ is ___.” “___ + ___ = ___.” “It is a double because the groups are the same.”",
@@ -210,7 +210,7 @@ fin(L, {
           ["Count the ten: 10.", "The same again: 10.", "Count in tens: 10, 20. Write 20."], "Frame: “Double 10 is 20.”",
           "Two ten frames full: count 10, 20.", "Writing 11. Response: “The same again is another ten.”",
           tell="“Count in tens.”", reveals="Doubles past 10 with tens. Skip if overloaded.", tools=[{"k": "bundles", "tens": 2, "ones": 0}]),
-        N("In this problem Jo doubles some cookies.", "★★★ 10 now is double 5: 5 and 5 make 10.",
+        N("In this problem Joud doubles some cookies.", "★★★ 10 now is double 5: 5 and 5 make 10.",
           ["Look at the 2 rings: they are the same.", "Count 1 ring: 5.", "Write 5."], "Frame: “Double 5 is 10.”",
           "Share 10 real counters into 2 rows the same.", "Writing 10 or 20. Response: “How many in 1 ring?”",
           tell="“Count 1 ring.”", reveals="Works back from a double. Skip if overloaded.", tools=[CNT(10, 5)]),
@@ -269,8 +269,8 @@ _SUP = {
                    tools=[{"k": "equalgroups", "groups": 2, "each": 4, "total": 8, "item": "counters"}, TF10(8)]),
               dict(concrete=["Show 1 rod of 10.", "Show the same again: another rod.", "Count in tens: 10, 20."], visual=["Draw 2 sticks.", "Write 10, 20 under them."],
                    say="“Double 10 is 10 and 10 more: 20.”", tools=[{"k": "bundles", "tens": 2, "ones": 0}]),
-              dict(concrete=["Take 10 counters.", "Share them into 2 rings, the same in each.", "Count 1 ring: 5."], visual=["Draw 10 dots in 2 rings of 5.", "1 ring is what Jo had first: 5."],
-                   say="“10 is double 5. So Jo had 5 first.”", tools=[{"k": "equalgroups", "groups": 2, "each": 5, "total": 10, "item": "cookies"}])],
+              dict(concrete=["Take 10 counters.", "Share them into 2 rings, the same in each.", "Count 1 ring: 5."], visual=["Draw 10 dots in 2 rings of 5.", "1 ring is what Joud had first: 5."],
+                   say="“10 is double 5. So Joud had 5 first.”", tools=[{"k": "equalgroups", "groups": 2, "each": 5, "total": 10, "item": "cookies"}])],
     "exit": [_dbl(2, {"k": "equalgroups", "groups": 2, "each": 2, "total": 4, "item": "stars"}), _dbl(5, TF10(10), draw=True)],
 }
 for _k, _lst in _SUP.items():

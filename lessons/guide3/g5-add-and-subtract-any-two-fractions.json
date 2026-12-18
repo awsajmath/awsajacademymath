@@ -120,7 +120,7 @@
   },
   {
    "n": 14,
-   "say": "Ron and Eva use different common multiples.",
+   "say": "Rashid and Eman use different common multiples.",
    "ask": "Are their answers equal?",
    "look_for": {
     "right": "Yes. 13/12 = 1 1/12 and 26/24 = 1 2/24 = 1 1/12.",
@@ -183,7 +183,7 @@
   },
   {
    "n": 21,
-   "say": "Ron and Eva use different common multiples.",
+   "say": "Rashid and Eman use different common multiples.",
    "ask": "Are their answers equal?",
    "look_for": {
     "right": "Yes. 13/12 = 1 1/12 and 26/24 = 1 2/24 = 1 1/12.",

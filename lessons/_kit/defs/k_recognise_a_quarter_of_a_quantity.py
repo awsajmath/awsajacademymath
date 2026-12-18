@@ -1,6 +1,6 @@
 """Kindergarten · Recognise a quarter of a quantity.
 Sources: WRM Y1 Summer Block 2 (Fractions) Step 7 teaching slides, worksheet (8 strawberries: tick the group that shows
-quarters; a quarter of 12 apples on 4 plates; a quarter of 16 on a bar model; Jo, Max and Tiny on a quarter of 20),
+quarters; a quarter of 12 apples on 4 plates; a quarter of 16 on a bar model; Joud, Majid and Tiny on a quarter of 20),
 TA pre-teach, true or false and its Guide D teaching guide (Curriculum Hub). Kindergarten support-block lesson: 4
 EQUAL groups are quarters; each group is a quarter of the whole. Finding a quarter by sharing is the next step.
 Pictures are our own: rings, plates and a bar split into 4 equal parts. Year build yb35."""
@@ -52,7 +52,7 @@ L = dict(
              work=choices(["A", "B", "C"]), a="B: 4 equal groups of 2."),
         dict(prompt="Complete.", svg=bar_split(16, 4, s=26),
              work=Q(16), a="A quarter of 16 is 4."),
-        dict(prompt="Jo says a quarter of 20 is 4. Circle True or False.", svg=bar_split(20, 4, s=24),
+        dict(prompt="Joud says a quarter of 20 is 4. Circle True or False.", svg=bar_split(20, 4, s=24),
              work=TF + Q(20), a="False. A quarter of 20 is 5."),
     ],
     youdo=[
@@ -97,7 +97,7 @@ L["guide"] = guide(
     route=["12 apples on 4 plates: 4 groups.", "Each plate has 3: equal.", "“A quarter of 12 is 3.”"],
     ido_watch=["<b>Says quarter for 2 groups</b>: “Quarters need 4 equal groups.”", "<b>Writes 4</b> (the groups): “How many on ONE plate?”"],
     talk="Partner A puts counters on 4 plates; partner B says quarters or not and why. Swap.",
-    wedo_watch=["<b>Agrees with Jo</b>: “Count 1 part of the bar.”", "<b>Picks C (4 groups)</b>: “4 groups, but are they equal?”"],
+    wedo_watch=["<b>Agrees with Joud</b>: “Count 1 part of the bar.”", "<b>Picks C (4 groups)</b>: “4 groups, but are they equal?”"],
     stuck="Line up the 4 groups one under the other: are they the same length?",
     indep="Check every student's first ★ problem within 2 minutes. Counters and 4 plates on the tables. Read each problem aloud.",
     skip="Protect: 4 groups, equal or not, “A quarter of ___ is ___” to 12. Leave Tiny and the bar to 20 until this is secure.",
@@ -140,8 +140,8 @@ fin(L, {
           "Cover the other rows.", "Circling C. Response: “Are 3, 1, 2, 2 equal?”", tools=[EQG(4, 2)]),
         N("In this problem a bar of 16 in 4 parts.", "4 equal parts with 4 in each: a quarter of 16 is 4.", ["Count the parts: 4.", "Count 1 part: 4.", "Write 16 and 4."],
           "Frame: “A quarter of 16 is 4.”", "Cover 3 parts with paper.", "Writing 16. Response: “1 part only.”", tools=[EQG(4, 4)]),
-        N("In this problem Jo says a quarter of 20 is 4.", "Each part has 5, so a quarter of 20 is 5. Jo is wrong.",
-          ["Count 1 part: 5.", "Not 4: circle False.", "Write 20 and 5."], "Frame: “Jo is wrong. A quarter of 20 is 5.”",
+        N("In this problem Joud says a quarter of 20 is 4.", "Each part has 5, so a quarter of 20 is 5. Joud is wrong.",
+          ["Count 1 part: 5.", "Not 4: circle False.", "Write 20 and 5."], "Frame: “Joud is wrong. A quarter of 20 is 5.”",
           "Count each part on the bar.", "Circling True. Response: “Count 1 part.”", tools=[EQG(4, 5)]),
     ],
     "youdo": [
@@ -223,7 +223,7 @@ add_support(L, {
         S(QC(8), QV(8), "“4 groups, all 2: equal, so they are quarters.”", [EQG(4, 2)]),
         S(["Build A, B and C with counters on plates.", "Count the plates. Line them up.", "Only B has 4 plates that match."], ["Under each row write the group sizes.", "Ring the row with 4 numbers the same."], "“Quarters need 4 groups and equal groups.”", [EQG(4, 2), EQG(2, 4)]),
         S(["Put 16 cubes on a strip folded into 4.", "4 in each part."], ["Draw the bar in 4 parts.", "Write 4 in each part."], "“4 equal parts of 4: a quarter of 16 is 4.”", [EQG(4, 4), {"k": "barmodel", "mode": "partwhole", "whole": 16, "parts": [4, 4, 4, 4]}]),
-        S(["Put 20 cubes on a strip folded into 4.", "Count 1 part: 5."], ["Draw the bar in 4 parts.", "Write 5 in each part."], "“Each part is 5, not 4: Jo is wrong.”", [EQG(4, 5), {"k": "barmodel", "mode": "partwhole", "whole": 20, "parts": [5, 5, 5, 5]}]),
+        S(["Put 20 cubes on a strip folded into 4.", "Count 1 part: 5."], ["Draw the bar in 4 parts.", "Write 5 in each part."], "“Each part is 5, not 4: Joud is wrong.”", [EQG(4, 5), {"k": "barmodel", "mode": "partwhole", "whole": 20, "parts": [5, 5, 5, 5]}]),
     ],
     "youdo": [
         S(QC(4), QV(4), "“4 groups of 1: a quarter of 4 is 1.”", [EQG(4, 1, "oranges")]),
@@ -339,7 +339,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='yesno', prompt='Show yes or no: do the groups show quarters?', choices=['yes', 'no'], answer='yes', correct_when='Shows yes (card or thumb up): Yes. 4 equal groups of 2.', tool={'k': 'equalgroups', 'groups': 4, 'each': 2, 'total': 8, 'item': 'counters'}),
         dict(mode='point', prompt='Point to the shows that quarters.', at=2, correct_when='Points to B: 4 equal groups of 2.', tool={'k': 'equalgroups', 'groups': 4, 'each': 2, 'total': 8, 'item': 'counters'}),
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[3, 4, 5], answer=4, correct_when='Shows 4 (fingers or the 4 card): A quarter of 16 is 4.', tool={'k': 'barmodel', 'mode': 'partwhole', 'whole': 16, 'parts': [4, 4, 4, 4]}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Jo right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): False. A quarter of 20 is 5.', tool={'k': 'barmodel', 'mode': 'partwhole', 'whole': 20, 'parts': [5, 5, 5, 5]}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Joud right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): False. A quarter of 20 is 5.', tool={'k': 'barmodel', 'mode': 'partwhole', 'whole': 20, 'parts': [5, 5, 5, 5]}),
     ],
     "youdo": [
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[0, 1, 2], answer=1, correct_when='Shows 1 (fingers or the 1 card): A quarter of 4 is 1.', tool={'k': 'equalgroups', 'groups': 4, 'each': 1, 'total': 4, 'item': 'oranges'}),

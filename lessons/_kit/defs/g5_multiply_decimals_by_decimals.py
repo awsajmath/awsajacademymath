@@ -63,7 +63,7 @@ L = dict(
         dict(prompt="Work out 2.4 × 0.2. Estimate first.",
              work=S("Estimate: 2 × 0.2 = □", "24 × 2 = □", "2.4 × 0.2 = □"), a="0.4. 48. 0.48.",
              notes="ASK: “24 tenths × 2 tenths = ?” 48 hundredths = 0.48. “Is 0.48 close to our estimate 0.4? Yes.”"),
-        dict(prompt="Apples cost $1.20 a pound. Max buys 2.5 pounds. How much does Max pay?",
+        dict(prompt="Apples cost $1.20 a pound. Majid buys 2.5 pounds. How much does Majid pay?",
              work=S("12 × 25 = □", "$1.20 × 2.5 = $□"), a="300. $3.00.",
              notes="SAY: “1.2 × 2.5: 12 × 25 = 300 hundredths = 3.00.” Estimate: “about $1 × 2.5 = $2.50, a bit more.” Write money with 2 places: $3.00."),
     ],
@@ -82,9 +82,9 @@ L = dict(
              work=S("13 × 2 = □", "1.3 × 0.2 = □"), a="26. 0.26."),
         dict(stars=2, prompt="Work out 3.5 × 0.4.",
              work=S("35 × 4 = □", "3.5 × 0.4 = □"), a="140. 1.40 = 1.4."),
-        dict(stars=3, prompt="Kim says: “0.3 × 0.2 = 0.6.” Is Kim correct? Explain.",
+        dict(stars=3, prompt="Khadija says: “0.3 × 0.2 = 0.6.” Is Khadija correct? Explain.",
              work=yes_no() + lines(2), a="No. 3 tenths × 2 tenths = 6 hundredths = 0.06. The answer must be smaller than 0.2."),
-        dict(stars=3, prompt="Ribbon costs $2.40 a yard. Ella buys 1.5 yards. How much does Ella pay?",
+        dict(stars=3, prompt="Ribbon costs $2.40 a yard. Esraa buys 1.5 yards. How much does Esraa pay?",
              work=S("24 × 15 = □", "$2.40 × 1.5 = $□"), a="360. $3.60."),
     ],
     exit=[
@@ -200,11 +200,11 @@ for p, g in zip(L["youdo"], [
         tell="“140 hundredths is 1 whole and 40 hundredths.”",
         ell="Frame: “35 tenths × 4 tenths = 140 hundredths.”", tier2="Give 35 × 4 = 140; students place the point.",
         watch="Writing 14 or 0.14. “Check the estimate: between 1 and 2.”"),
-    _gd(point="★★★ Kim forgot that tenths × tenths = hundredths.",
+    _gd(point="★★★ Khadija forgot that tenths × tenths = hundredths.",
         steps="1. Shade 0.3 × 0.2. 2. Count: 6 squares. 3. 0.06, not 0.6.",
         tell="“The product must be smaller than both 0.3 and 0.2.”",
-        ell="Frame: “Kim is not correct because ___.”", tier2="Use a grid to show it.",
-        watch="Agreeing with Kim. “Is 0.6 smaller than 0.2?”", reveals="Understands the size of a decimal product. Skip if overloaded."),
+        ell="Frame: “Khadija is not correct because ___.”", tier2="Use a grid to show it.",
+        watch="Agreeing with Khadija. “Is 0.6 smaller than 0.2?”", reveals="Understands the size of a decimal product. Skip if overloaded."),
     _gd(point="★★★ Money: 24 × 15 = 360, so $3.60.",
         steps="1. Estimate: about $2.40 + $1.20 = $3.60. 2. 24 × 15 = 360. 3. $3.60.",
         tell="“1.5 yards is 1 yard and half a yard.”",
@@ -226,11 +226,11 @@ for p, g in zip(L["exit"], [
 from defs._yb25 import up, mc, tf_rows, split_frames
 FR = lambda t: f'<p class="frame">{t}</p>'
 NW = lambda t: f'<span style="white-space:nowrap">{t}</span>'
-L["wedo"][3] = dict(prompt="Dates cost QR 1.20 for 1 kg. Max buys 2.5 kg. How much does Max pay?",
+L["wedo"][3] = dict(prompt="Dates cost QR 1.20 for 1 kg. Majid buys 2.5 kg. How much does Majid pay?",
                     work=FR(f"12 × 25 = {BOX}") + FR(f"1.20 × 2.5 = {NW('QR ' + BOX)}"), a="300. QR 3.00",
                     notes="ASK: “Estimate: about QR 1 × 2.5 = QR 2.50, a bit more.” Whole-number fact: 12 × 25 = 300. “1.2 is 12 tenths and 2.5 is 25 tenths. Tenths × tenths = hundredths: 300 hundredths = 3.00, so QR 3.00.” Write money with 2 places.",
                     guide=_gd(point="Money: 12 × 25 = 300, so 1.20 × 2.5 = 3.00: QR 3.00.",
-                              say="“About QR 1 × 2.5. A bit more.”", ell="Teach “for 1 kg” = the price of 1 kilogram. Frame: “Max pays QR ___.”",
+                              say="“About QR 1 × 2.5. A bit more.”", ell="Teach “for 1 kg” = the price of 1 kilogram. Frame: “Majid pays QR ___.”",
                               tier2="Add: QR 1.20 + QR 1.20 + QR 0.60 (half of 1.20).",
                               watch="Writing QR 30.00 or QR 0.30. Response: “Check: about QR 2.50.”"))
 L["youdo"][2] = dict(stars=1, wide=True, prompt="Circle True or False.",
@@ -247,13 +247,13 @@ L["youdo"][5] = dict(stars=2, prompt="Find 3.5 × 0.4. Circle the answer.", work
                                tell="“Estimate first. Which choice is close?”", ell="Read the choices aloud. Frame: “3.5 × 0.4 = ___.”",
                                tier2="Allow a multiplication chart for 35 × 4.",
                                watch="Circling 0.14. Response: “140 hundredths is more than 1. Check the estimate: about 1.6.”"))
-L["youdo"][7] = dict(stars=3, prompt="Ribbon costs QR 2.40 for 1 m. Ella buys 1.5 m. She pays with QR 5. How much change does she get?",
+L["youdo"][7] = dict(stars=3, prompt="Ribbon costs QR 2.40 for 1 m. Esraa buys 1.5 m. She pays with QR 5. How much change does she get?",
                      work=FR(f"Cost: {NW('QR ' + BOX)}") + FR(f"Change: {NW('QR ' + BOX)}"), multistep=True,
                      a="2.40 × 1.5 = QR 3.60. 5 − 3.60 = QR 1.40 change",
                      guide=_gd(point="★★★ Two steps: multiply to find the cost (24 × 15 = 360, so QR 3.60), then subtract for the change: QR 1.40.",
                                steps="1. 24 × 15 = 360. 2. Tenths × tenths = hundredths: 360 hundredths = 3.60. 3. 5 − 3.60 = 1.40. 4. QR 1.40.",
                                tell="“2 steps: find the cost first. Then the change.”",
-                               ell="Teach “change” = money back. Frame: “Ella gets QR ___ back.”",
+                               ell="Teach “change” = money back. Frame: “Esraa gets QR ___ back.”",
                                tier2="Step 1 with the fact 24 × 15. Step 2 with play coins.",
                                watch="Stopping at QR 3.60. Response: “That is the cost. What does she get back?”",
                                reveals="Multi-step money problem with decimal × decimal."))
@@ -275,11 +275,11 @@ up(L,
    ido=["In this problem we find 0.3 × 0.4 on a grid.", "In this problem we find 0.5 × 0.7 on a grid.",
         "In this problem we use a whole-number fact for 1.2 × 0.3."],
    wedo=["In this problem we shade a grid for 0.6 × 0.4.", "In this problem we use 2 × 9 to find 0.2 × 0.9.",
-         "In this problem we estimate, then find 2.4 × 0.2.", "In this problem we find how much Max pays for dates."],
+         "In this problem we estimate, then find 2.4 × 0.2.", "In this problem we find how much Majid pays for dates."],
    youdo=["In this problem we find 0.2 × 0.3 on a grid.", "In this problem we find 0.4 × 0.7 on a grid.",
           "In this problem we decide true or false.", "In this problem we shade a grid for 0.8 × 0.5.",
           "In this problem we use 13 × 2 to find 1.3 × 0.2.", "In this problem we choose the answer to 3.5 × 0.4.",
-          "In this problem we check what Kim says.", "In this problem we find Ella's change."],
+          "In this problem we check what Khadija says.", "In this problem we find Esraa's change."],
    exit=["In this problem we find 0.6 × 0.3.", "In this problem we find 1.4 × 0.2."])
 split_frames(L)
 # page cap (G5: 5): each hundredths grid fills half a page, so one grid problem per part is kept;
@@ -429,7 +429,7 @@ _sb(L, {
     ],
     "wedo": [
         [{"k": "decimalgrid", "grid": 100, "shaded": 48}, {"k": "areamodel", "a": 24, "b": 2, "split": "place"}, {"k": "array", "rows": 2, "cols": 24, "showTotal": True}],
-        [{"k": "barbuilder", "story": "Dates cost QR 1.20 for 1 kg. Max buys 2.5 kg. How much does Max pay?", "target": {"mode": "partwhole", "whole": "?", "parts": [1.2, 1.2, 0.6], "unit": "QR", "answer": 3, "k": "barmodel"}}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [1.2, 1.2, 0.6], "unit": "QR", "answer": 3}, {"k": "areamodel", "a": 12, "b": 25, "split": "place"}],
+        [{"k": "barbuilder", "story": "Dates cost QR 1.20 for 1 kg. Majid buys 2.5 kg. How much does Majid pay?", "target": {"mode": "partwhole", "whole": "?", "parts": [1.2, 1.2, 0.6], "unit": "QR", "answer": 3, "k": "barmodel"}}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [1.2, 1.2, 0.6], "unit": "QR", "answer": 3}, {"k": "areamodel", "a": 12, "b": 25, "split": "place"}],
     ],
     "youdo": [
         [{"k": "decimalgrid", "shaded": 30, "shaded2": 30}, {"k": "pvchart", "digits": "0.30", "cols": ["O", "t", "h"]}, {"k": "thousandgrid", "shaded": 300, "shaded2": 300}],
@@ -437,7 +437,7 @@ _sb(L, {
         [{"k": "decimalgrid", "grid": 100, "shaded": 26}, {"k": "areamodel", "a": 13, "b": 2, "split": "place"}, {"k": "array", "rows": 2, "cols": 13, "showTotal": True}],
         [{"k": "areamodel", "a": 35, "b": 4, "split": "place"}, {"k": "array", "rows": 4, "cols": 35, "showTotal": True}, {"k": "pvchart", "cols": ["O", "t", "h"], "digits": "1.40"}],
         [{"k": "decimalgrid", "shaded": 30, "shaded2": 20}, {"k": "pvchart", "digits": "0.30", "cols": ["O", "t", "h"]}, {"k": "thousandgrid", "shaded": 300, "shaded2": 200}],
-        [{"k": "barbuilder", "story": "Ribbon costs QR 2.40 for 1 m. Ella buys 1.5 m. She pays with QR 5. How much change does she get?", "target": {"mode": "partwhole", "whole": 5, "parts": [3.6, "?"], "unit": "QR", "answer": 1.4, "k": "barmodel"}}, {"k": "barmodel", "mode": "partwhole", "whole": 5, "parts": [3.6, "?"], "unit": "QR", "answer": 1.4}, {"k": "areamodel", "a": 24, "b": 15, "split": "place"}],
+        [{"k": "barbuilder", "story": "Ribbon costs QR 2.40 for 1 m. Esraa buys 1.5 m. She pays with QR 5. How much change does she get?", "target": {"mode": "partwhole", "whole": 5, "parts": [3.6, "?"], "unit": "QR", "answer": 1.4, "k": "barmodel"}}, {"k": "barmodel", "mode": "partwhole", "whole": 5, "parts": [3.6, "?"], "unit": "QR", "answer": 1.4}, {"k": "areamodel", "a": 24, "b": 15, "split": "place"}],
     ],
     "exit": [
         [{"k": "decimalgrid", "shaded": 60, "shaded2": 30}, {"k": "areamodel", "a": 3, "b": 6, "split": [[3], [5, 1]]}, {"k": "array", "rows": 3, "cols": 6, "showTotal": True}],

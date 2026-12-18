@@ -93,10 +93,10 @@ L = dict(
         dict(stars=2, wide=True, prompt="Match. Write the letter.", svg=solids(["cylinder", "sphere", "cone"], 110, ["orange", "red", "purple"], gap=70),
              work=frame(f'1 circle face, 1 curved surface: {BOX}') + frame(f'2 circle faces, 1 curved surface: {BOX}') + frame(f'no faces, 1 curved surface: {BOX}'),
              a="1 circle face: C (cone) · 2 circle faces: A (cylinder) · no faces: B (sphere)"),
-        dict(stars=3, prompt="Jo has 5 of the same shape. They have 10 circle faces in all. Which shape?", svg=solids(["cylinder", "cone", "sphere"], 80, ["teal", "green", "red"]),
-             work=frame(f'Jo has 5 {GAP}'), a="cylinders (2 circle faces each: 2, 4, 6, 8, 10)"),
-        dict(stars=3, prompt="Dan has 18 stickers. Dan puts 1 on each face of some cubes. How many cubes?", svg=solid("cube", 110, "orange"),
-             work=frame(f'Dan can cover {BOX} cubes.'), a="3 cubes (6 + 6 + 6 = 18)"),
+        dict(stars=3, prompt="Joud has 5 of the same shape. They have 10 circle faces in all. Which shape?", svg=solids(["cylinder", "cone", "sphere"], 80, ["teal", "green", "red"]),
+             work=frame(f'Joud has 5 {GAP}'), a="cylinders (2 circle faces each: 2, 4, 6, 8, 10)"),
+        dict(stars=3, prompt="Dawood has 18 stickers. Dawood puts 1 on each face of some cubes. How many cubes?", svg=solid("cube", 110, "orange"),
+             work=frame(f'Dawood can cover {BOX} cubes.'), a="3 cubes (6 + 6 + 6 = 18)"),
     ],
     exit=[
         dict(wide=True, prompt="How many faces on each?", svg=solids(["cuboid", "cylinder"], 190, ["blue", "orange"], label_text=["rectangular prism", "cylinder"], gap=90),
@@ -124,7 +124,7 @@ L["guide"] = {
     "We Do": """<h4>Partner talk</h4><p>Partner A touches each face, partner B counts aloud and says the stem; swap.</p>
 <h4>Watch for</h4><ul><li><b>Only the faces in the picture (Tiny: 3):</b> hand them a real cube, count all 6.</li><li><b>A curved surface counted as a face:</b> “Is it flat? A face must be flat.”</li><li><b>A 3D shape named by a face (“a square”):</b> “The face is a square; the whole shape is a cube.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Real solids on every table: cube, rectangular prism, pyramid, prism, cylinder, cone, sphere. Sticky dots to mark counted faces.</p>
-<h4>Skip if overloaded</h4><p>Protect: count the faces of a cube and a rectangular prism with a solid, and Tiny's “only shape with 6 faces”. Leave Jo's 10 circle faces and Dan's stickers until face counting is secure.</p>""",
+<h4>Skip if overloaded</h4><p>Protect: count the faces of a cube and a rectangular prism with a solid, and Tiny's “only shape with 6 faces”. Leave Joud's 10 circle faces and Dawood's stickers until face counting is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Rectangular prism 6 faces, cylinder 2 faces and 1 curved surface. Shows: separates a face from a curved surface.</li><li>A square-based pyramid has 4 faces: false, 5. Shows: the base face is not forgotten.</li></ul>
 <h4>Show call</h4><p>Hold up a real cube with a sticky dot on the 3 faces you can see: “How many faces have no dot? Prove it by touching each one.” (3: the back, the bottom and one side. 3 + 3 = 6.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (4 boxes) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
@@ -190,10 +190,10 @@ for p, g in zip(L["youdo"], [
     _gd(intro="In this problem we match each shape to its faces.", point="★★ Match descriptions: cone, cylinder, sphere.", steps="1. Count the circle faces on each solid. 2. Is there a curved surface? 3. Write the letter.", tell="“A face must be flat. The curved part is not a face.”",
         ell="Read each label aloud together first.", tier2="Feel each real solid: flat or curved?",
         watch="Calling the curved surface a face. Response: “Is it flat? Then it is not a face.”"),
-    _gd(intro="In this problem we find Jo's shape.", point="★★★ 10 circle faces from 5 shapes: 2 each, so cylinders.", steps="1. Which shape has circle faces? 2. How many each? 3. Count in 2s five times: 10.", tell="“Each shape has the same number of circle faces.”",
+    _gd(intro="In this problem we find Joud's shape.", point="★★★ 10 circle faces from 5 shapes: 2 each, so cylinders.", steps="1. Which shape has circle faces? 2. How many each? 3. Count in 2s five times: 10.", tell="“Each shape has the same number of circle faces.”",
         ell="Frame: “A cylinder has 2 circle faces.”", tier2="Use 5 real cylinders or cubes for counting: 2, 4, 6, 8, 10.",
         watch="Choosing cones (1 face each, only 5). Response: “Count in 1s for cones. Do you get 10?”", reveals="Skip if overloaded."),
-    _gd(intro="In this problem we find how many cubes Dan can cover.", point="★★★ 6 stickers per cube: 6, 12, 18, so 3 cubes.", steps="1. A cube has 6 faces. 2. Count on in 6s: 6, 12, 18. 3. Count how many 6s.", tell="“One cube uses 6 stickers.”",
+    _gd(intro="In this problem we find how many cubes Dawood can cover.", point="★★★ 6 stickers per cube: 6, 12, 18, so 3 cubes.", steps="1. A cube has 6 faces. 2. Count on in 6s: 6, 12, 18. 3. Count how many 6s.", tell="“One cube uses 6 stickers.”",
         ell="Frame: “1 cube needs ___ stickers.”", tier2="Use 18 counters; put them in groups of 6.",
         watch="Answering 18 or 6. Response: “How many cubes? Count the groups.”", reveals="Skip if overloaded."),
 ]): p["guide"] = g

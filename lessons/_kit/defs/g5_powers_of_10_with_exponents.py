@@ -96,8 +96,8 @@ L = dict(
         dict(stars=2, prompt="Work out A, B and C. Then order them from smallest to greatest.",
              svg=ex_lines(["A: 6.5 × 10", P("2"), "=", None], ["B: 6,500 ÷ 10", P("2"), "=", None], ["C: 0.65 × 10", P("1"), "=", None]),
              work=S("Order: □ &nbsp; □ &nbsp; □"), a="Order: C, B, A. C = 6.5, B = 65, A = 650."),
-        dict(stars=3, prompt="Jo says: “5.6 × 10² = 5.600. 10² has 2 zeros, so I write 2 zeros.” Is Jo correct? Explain.",
-             svg=svg.speech("Jo", "5.6 × 10² = 5.600", 230),
+        dict(stars=3, prompt="Joud says: “5.6 × 10² = 5.600. 10² has 2 zeros, so I write 2 zeros.” Is Joud correct? Explain.",
+             svg=svg.speech("Joud", "5.6 × 10² = 5.600", 230),
              work=yes_no() + f'<p class="frame">5.6 × 10² = {SBOX}</p>' + lines(1),
              a="No. 10² = 100, so the digits move 2 places left: 560. 5.600 has the same value as 5.6."),
         dict(stars=3, prompt="A box holds 10³ paper clips. The paper clips have a mass of 640 g in all. What is the mass of 1 paper clip?",
@@ -134,7 +134,7 @@ L["guide"] = {
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Place value charts and counters on every desk; the powers table stays on the board.</p>
 <h4>Skip if overloaded</h4><p>Protect: 10², 10³ as numbers and × / ÷ on the chart. Leave the ordering and ★★★ until the shift is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>6.3 × 10² = 630. Shows: reads the exponent, digits 2 places left.</li><li>45 ÷ 10³ = 0.045, 3 places right. Shows: divides and explains the shift.</li></ul>
-<h4>Show call</h4><p>Ben writes 0.7 × 10³ = 0.7000. “Did the 7 move? Where should it go?” (700)</p>""",
+<h4>Show call</h4><p>Bilal writes 0.7 × 10³ = 0.7000. “Did the 7 move? Where should it go?” (700)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“10³ means 10 × 10 × 10 = 1,000.” “× 10³ means × 1,000, so the digits move 3 places to the left.”</p><h4>Support</h4><p>Powers of 10 table, place value chart (thousands to thousandths), counters.</p>""",
 }
@@ -218,11 +218,11 @@ for p, g in zip(L["youdo"], [
         tell="“Work out each one first. Then compare.”",
         ell="Teach “smallest” and “greatest” with hand heights.", tier2="Write each answer on a card and order the cards.",
         watch="Ordering by the starting numbers. “Compare the answers.”"),
-    _gd(point="★★★ Jo wrote zeros instead of moving digits: 560.",
+    _gd(point="★★★ Joud wrote zeros instead of moving digits: 560.",
         steps="1. 10² = 100. 2. Move the digits 2 places left. 3. 560. 4. 5.600 = 5.6: same value.",
         tell="“Does 5.600 have a different value from 5.6?”",
-        ell="Frame: “Jo is not correct because ___.”", tier2="Put 5.6 on a chart and move it.",
-        watch="Agreeing with Jo. “Estimate: 5 × 100 = 500.”", reveals="Understands the digits move. Skip if overloaded."),
+        ell="Frame: “Joud is not correct because ___.”", tier2="Put 5.6 on a chart and move it.",
+        watch="Agreeing with Joud. “Estimate: 5 × 100 = 500.”", reveals="Understands the digits move. Skip if overloaded."),
     _gd(point="★★★ Share 640 g among 10³: 0.64 g.",
         steps="1. 10³ = 1,000 clips. 2. Divide: 640 ÷ 1,000. 3. 3 places right: 0.64 g.",
         tell="“The whole box is 640 g. One clip is a tiny part: divide.”",

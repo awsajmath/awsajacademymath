@@ -1,6 +1,6 @@
 """G1 · Measure in metres (WRM Year 2 · Spring Block 3 · Step 2; CCSS 1.MD.A.2, 2.MD.A.1).
 Sources: the WRM teaching slides (Tiny's table, 1 cm or 1 m, longer or shorter than 1 m, desk 2 m, door, cow and giraffe to
-the nearest metre), the worksheet (sort objects, Tiny's shed with one metre stick, lion, door, choose the unit, Ron and Jo)
+the nearest metre), the worksheet (sort objects, Tiny's shed with one metre stick, lion, door, choose the unit, Rashid and Joud)
 and the Guide D (gate: measure in cm from 0; protect 1 m stick, longer or shorter than 1 m, whole meters).
 Site title keeps WRM spelling; every other word uses US spelling (meter, centimeter).
 Pictures are our own: meter sticks drawn end to end (red and yellow, then blue and white, so each stick shows), a meter

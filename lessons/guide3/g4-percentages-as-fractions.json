@@ -141,8 +141,8 @@
    "say": "Change the fraction to a percent first.",
    "ask": "Who spends more?",
    "look_for": {
-    "right": "Dora. 1/5 = 20/100 = 20%, and 30% > 20%.",
-    "mistake": "Picks Jack: thinks 1 fifth is more because 5 > 3."
+    "right": "Dana. 1/5 = 20/100 = 20%, and 30% > 20%.",
+    "mistake": "Picks Jassim: thinks 1 fifth is more because 5 > 3."
    }
   },
   {
@@ -150,7 +150,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 24/100 · 2: 50% > 5/100 . 25% < 50/100 . 40/100 = 40%. · 3: Dora. 1/5 = 20/100 = 20%, and 30% > 20%.",
+    "right": "1: 24/100 · 2: 50% > 5/100 . 25% < 50/100 . 40/100 = 40%. · 3: Dana. 1/5 = 20/100 = 20%, and 30% > 20%.",
     "mistake": "Writes % after the top number when the denominator is not 100."
    }
   },
@@ -211,10 +211,10 @@
   {
    "n": 24,
    "say": "Check the rule with tenths.",
-   "ask": "Is Huan always right?",
+   "ask": "Is Hamad always right?",
    "look_for": {
     "right": "No. It works only when the denominator is 100 (37/100 = 37%). 3/10 is 30%, not 3%.",
-    "mistake": "Agrees with Huan: thinks 3/10 is 3%."
+    "mistake": "Agrees with Hamad: thinks 3/10 is 3%."
    }
   }
  ]

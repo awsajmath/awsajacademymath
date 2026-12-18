@@ -41,7 +41,7 @@ L = dict(
         stem="If the input is ___, then the output is ___.",
     ),
     ido=[
-        dict(prompt="Dora's dogs. Each dog has 4 legs. Complete the table. Write the rule.",
+        dict(prompt="Dana's dogs. Each dog has 4 legs. Complete the table. Write the rule.",
              svg=io_table([1, 2, 3, 5, 10], [4, 8, None, None, None], ("Dogs", "Legs")),
              work=f'<p class="frame">The rule is {SBOX} 4.</p>', a="12, 20, 40. The rule is × 4.",
              notes="SAY: 'Every dog has 4 legs. 1 dog, 4 legs. 2 dogs, 8 legs.' ASK: 'What do we do to the dogs to get the legs?' (× 4). SAY: 'The rule is the same for every number. That is a function.' Fill 3 → 12, 5 → 20, 10 → 40."),
@@ -84,9 +84,9 @@ L = dict(
              work="", a="18; 4; 35; 30"),
         dict(stars=3, prompt="Find the missing function.", svg=tall_machine([(2, 10), (5, 25), (10, 50)], [None]),
              work=f'<p class="frame">The rule is {W}</p>', a="× 5"),
-        dict(stars=3, prompt="Dora says the rule is + 9. Dexter says the rule is × 2.5. Circle who is correct.",
+        dict(stars=3, prompt="Dana says the rule is + 9. Dhiyab says the rule is × 2.5. Circle who is correct.",
              svg=machine(6, [None], 15),
-             work=choices(["Dora", "Dexter", "Both"]), a="Both: 6 + 9 = 15 and 6 × 2.5 = 15."),
+             work=choices(["Dana", "Dhiyab", "Both"]), a="Both: 6 + 9 = 15 and 6 × 2.5 = 15."),
     ],
     exit=[
         dict(wide=True, prompt="Find the output. Input 50, rule × 2.", svg=machine(50, ["× 2"], None),
@@ -116,7 +116,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>32 + 15 to find the input:</b> “+ 15 got us there. What undoes + 15?”</li><li><b>Guessing a rule from one pair:</b> “Does it work for the next pair too?”</li><li><b>Only trying + and −:</b> 5 → 15 can be + 10 or × 3. Check them all.</li></ul>
 <h4>If stuck</h4><p>Forced choice: “Add or subtract to undo it?” Then ask the student to explain.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep the machine drawing visible while they write the calculation.</p>
-<h4>Skip if overloaded</h4><p>Protect: name the parts and run machines forwards. Reduce or skip: inputs by inverse, missing functions and the Dora / Dexter reasoning until forward machines are secure.</p>""",
+<h4>Skip if overloaded</h4><p>Protect: name the parts and run machines forwards. Reduce or skip: inputs by inverse, missing functions and the Dana / Dhiyab reasoning until forward machines are secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>50 → × 2 → 100. Shows: does the operation to the input.</li><li>□ → + 9 → 45, the input is 36 (45 − 9). Shows: uses the inverse to find the input.</li></ul>
 <h4>Show call</h4><p>True or false: “If the function changes and the input stays the same, the output will change.” False: 2 + 2 = 4 and 2 × 2 = 4. It depends on the new function.</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
@@ -216,10 +216,10 @@ for p, g in zip(L["youdo"], [
         tier2="Forced choice: “Is it + 8 or × 5?” Test both on 5 with a times table square.",
         student="“The rule is × 5 because 2 → 10 and 5 → 25.”", watch="+ 8 (it works for 2 → 10 only). Test it on 5 → 25.", reveals="Checks the rule on more than one pair."),
     _gd(point="★★★ Both rules give 15: 6 + 9 and 6 × 2.5.",
-        steps="1. Test Dora: 6 + 9 = ? 2. Test Dexter: 6 × 2.5 = ? (6 × 2 = 12, half of 6 = 3). 3. If both make 15, both are correct.",
+        steps="1. Test Dana: 6 + 9 = ? 2. Test Dhiyab: 6 × 2.5 = ? (6 × 2 = 12, half of 6 = 3). 3. If both make 15, both are correct.",
         tell="“Test each rule on 6. Look out: two rules can both be right.”",
         ell="Frame: “Both are correct because ___ and ___.” Pre-teach “correct” = right.",
-        watch="Choosing only Dora because × 2.5 looks hard. Say: “6 × 2 is 12, plus half of 6. What is that?”",
+        watch="Choosing only Dana because × 2.5 looks hard. Say: “6 × 2 is 12, plus half of 6. What is that?”",
         student="“Both are correct because 6 + 9 = 15 and 6 × 2.5 = 15.”", reveals="With one input and output, more than one function can fit.", tier2="Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
@@ -248,7 +248,7 @@ add_intros(L,
     youdo=["In this problem we find the output. The rule is − 7.", "In this problem we find the output. The rule is ÷ 10.",
            "In this problem we complete a table for bicycles and wheels.", "In this problem we find the input. We undo − 2.",
            "In this problem we find the input. We undo × 10.", "In this problem we complete a machine with 4 rows.",
-           "In this problem we find the missing rule from 3 pairs.", "In this problem we test 2 rules: Dora's and Dexter's."],
+           "In this problem we find the missing rule from 3 pairs.", "In this problem we test 2 rules: Dana's and Dhiyab's."],
     exit=["In this problem we find the output.", "In this problem we find the input."])
 add_tools(L, "prereq", [[{"k": "numberline", "from": 30, "to": 50, "jumps": [[45, 35, "− 10"], [35, 36, "+ 1"]]}], [{"k": "numberline", "from": 0, "to": 20, "jumps": [[5, 14, "+ 9"], [14, 5, "− 9"]]}], [{"k": "multchart", "col": 12}]])
 add_tools(L, "ido", [[{"k": "ruletable", "inputs": [1, 2, 3, 5, 10], "rule": "× 4"}, {"k": "multchart", "col": 4}],
@@ -433,7 +433,7 @@ _sb(L, {
         [{"k": "functionmachine", "input": "?", "rules": ["× 10"], "output": "?"}, {"k": "ruletable", "rule": "× 10", "inputs": ["?"], "outputs": [350], "answer": 35}, {"k": "numberline", "from": 300, "to": 400, "step": 10, "labels": "ends", "marks": [350]}],
         [{"k": "functionmachine", "input": 8, "rules": ["+ 10"], "output": "?"}, {"k": "ruletable", "inputs": [8, "?", 25, "?"], "outputs": ["?", 14, "?", 40], "rule": "+ 10"}, {"k": "numberline", "from": 0, "to": 40, "step": 2, "jumps": [[8, 18, "+ 10"], [14, 4, "− 10"], [25, 35, "+ 10"], [40, 30, "− 10"]]}],
         [{"k": "ruletable", "inputs": [2, 5, 10], "outputs": [10, 25, 50], "rule": "?"}, {"k": "multchart", "col": 5}],
-        [{"k": "barbuilder", "story": "Dora says the rule is + 9. Dexter says the rule is × 2.5. Circle who is correct.", "target": {"mode": "equal", "groups": 6, "each": 2.5, "total": "?", "answer": 15, "k": "barmodel"}}, {"k": "barmodel", "mode": "equal", "groups": 6, "each": 2.5, "total": "?", "answer": 15}, {"k": "functionmachine", "input": 6, "rules": ["+ 9"], "output": "?"}],
+        [{"k": "barbuilder", "story": "Dana says the rule is + 9. Dhiyab says the rule is × 2.5. Circle who is correct.", "target": {"mode": "equal", "groups": 6, "each": 2.5, "total": "?", "answer": 15, "k": "barmodel"}}, {"k": "barmodel", "mode": "equal", "groups": 6, "each": 2.5, "total": "?", "answer": 15}, {"k": "functionmachine", "input": 6, "rules": ["+ 9"], "output": "?"}],
     ],
     "exit": [
         [{"k": "functionmachine", "input": 50, "rules": ["× 2"], "output": "?"}, {"k": "ruletable", "rule": "× 2", "inputs": [50], "outputs": ["?"], "answer": 100}, {"k": "barmodel", "mode": "equal", "groups": 2, "each": 50, "total": "?", "answer": 100}],

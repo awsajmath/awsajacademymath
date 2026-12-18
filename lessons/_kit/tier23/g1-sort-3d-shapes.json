@@ -21,7 +21,7 @@
   "a99afc35e9": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "bd5827bb5c": "Choice of 2: flat faces or curved? Ask it for each shape.",
   "0c33cdf88d": "Fewer: check A and B only. Ask, flat faces only or curved?",
-  "a0beeb030b": "Fewer: check the rolls group only. Ask of each, is it curved?",
+  "cca3ae1b4f": "Fewer: check the rolls group only. Ask of each, is it curved?",
   "777f97556d": "Fewer: count the faces only (6 and 6). Then the vertices.",
   "cab368fdb0": "Choice of 2: show only B and one box shape. Ask, which is curved?",
   "97d08fa671": "Give the first step: 3 vertices at the front is written. Student counts the back, then adds."

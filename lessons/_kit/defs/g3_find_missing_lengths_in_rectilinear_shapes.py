@@ -107,7 +107,7 @@ L["guide"] = guide(
     indep="Check every student's first ★ problem within 2 minutes. A bar model card on every desk. Read each question aloud.",
     skip="Protect: whole = part + part; add for a whole, subtract for a part. Leave the 2-missing-side shapes and the Explain item until single sides are secure.",
     exits=["2 cm: subtracts a part from the whole (6 − 4).", "7 cm: adds 2 parts to find the whole (4 + 3)."],
-    show="Show a shape where Alex wrote 10 + 2 = 12 and Amir wrote 10 − 2 = 8. “Who is right? How do you know it is a part?”",
+    show="Show a shape where Ahmed wrote 10 + 2 = 12 and Amir wrote 10 − 2 = 8. “Who is right? How do you know it is a part?”",
     stems="“___ + ___ = ___.” “The missing side is ___ cm because ___.” “The 2 parts make the whole length.”",
     support="Paper strips, a bar model card, colored pencils to match sides, base ten rods.",
 )

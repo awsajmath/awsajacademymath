@@ -1,6 +1,6 @@
 """G5 · Subtract mixed numbers. WRM Y6 Autumn Block 3 (Fractions A) Step 8.
 Sources: the step's Guide D teaching guide, teaching slides (5 3/4 − 1 3/8 with no break; Tiny thinks 2 1/4 − 5/12 is
-impossible; 4 7/20 − 2 7/10 breaks a whole; Alex, Amir and Kim's methods) and worksheet (bars, calculations, Filip's
+impossible; 4 7/20 − 2 7/10 breaks a whole; Ahmed, Amir and Khadija's methods) and worksheet (bars, calculations, Faisal's
 potatoes). Denominators can be unrelated now. CCSS test items added: 4 1/3 − 1 5/9 (You Do and Exit type) and the word
 problem 4 1/8 in − 2 1/2 in. Pictures are our own: the first number as bars cut into the common denominator, the second
 crossed out. Year build yb33."""
@@ -60,13 +60,13 @@ L = dict(
         psub(M(4, 1, 3), M(1, 5, 9), stars=2, bars_=False),
         psub(M(6, 1, 5), M(1, 3, 4), stars=2, bars_=False),
         psub(M(4, 1, 8), M(2, 1, 2), stars=2, bars_=False, prompt="A plant is 4 1/8 in tall. Another plant is 2 1/2 in tall. Find how much taller the first plant is."),
-        dict(stars=3, prompt="Filip has 4 2/5 kg of potatoes. He uses 1 1/2 kg. He has 2 3/4 kg of carrots. Find how many more kg of potatoes than carrots he has now.", **WORK,
+        dict(stars=3, prompt="Faisal has 4 2/5 kg of potatoes. He uses 1 1/2 kg. He has 2 3/4 kg of carrots. Find how many more kg of potatoes than carrots he has now.", **WORK,
              svg=E((None, None), "kg", fs=34), a="4 2/5 − 1 1/2 = 4 4/10 − 1 5/10 = 2 9/10; 2 9/10 − 2 3/4 = 2 18/20 − 2 15/20 = 3/20 kg"),
         dict(stars=3, prompt="True or false? 7 1/6 − 2 2/3 is more than 5. Explain why.", svg=E(M(7, 1, 6), "−", M(2, 2, 3), fs=44),
              work=choices(["True", "False"]) + explain("It is not, because"), a="False. 1/6 is less than 4/6, so we break a whole: 6 7/6 − 2 4/6 = 4 3/6."),
     ],
     exit=[
-        psub(M(4, 2, 5), M(2, 3, 4), bars_=False, prompt="Filip has 4 2/5 kg of potatoes and 2 3/4 kg of carrots. Find how much heavier the potatoes are."),
+        psub(M(4, 2, 5), M(2, 3, 4), bars_=False, prompt="Faisal has 4 2/5 kg of potatoes and 2 3/4 kg of carrots. Find how much heavier the potatoes are."),
         psub(M(5, 2, 3), M(1, 8, 9), bars_=False),
     ],
 )
@@ -93,8 +93,8 @@ L["guide"] = guide(
     wedo_watch=["<b>Agreeing with Tiny</b>: “Can we break a whole?”", "<b>Not changing to twelfths</b> before comparing: “Same-size parts first.”"],
     stuck="Forced choice: “Break a whole: yes or no?” Then shade the bar and cross out one part at a time.",
     indep="Check every student's first ★ problem within 2 minutes. Multiplication charts, fraction strips and the Mixed numbers tool ready.",
-    skip="Protect: no-break subtraction, then one break on bars. Leave Filip's 2-step problem and the true or false (★★★) for later.",
-    exits=["Filip: 4 2/5 − 2 3/4 = 4 8/20 − 2 15/20 = 3 28/20 − 2 15/20 = 1 13/20 kg. Shows: breaks a whole in a word problem.",
+    skip="Protect: no-break subtraction, then one break on bars. Leave Faisal's 2-step problem and the true or false (★★★) for later.",
+    exits=["Faisal: 4 2/5 − 2 3/4 = 4 8/20 − 2 15/20 = 3 28/20 − 2 15/20 = 1 13/20 kg. Shows: breaks a whole in a word problem.",
            "5 2/3 − 1 8/9 = 5 6/9 − 1 8/9 = 4 15/9 − 1 8/9 = 3 7/9. Shows: CCSS assessment type (like 4 1/3 − 1 5/9)."],
     show="Show 5 3/4 − 1 3/8 and 4 7/20 − 2 7/10: “Which needs breaking a whole? How do you know?” (The second: 7/20 is less than 14/20.)",
     stems="“The parts are ___ and ___.” · “The first part is too small, so I break 1 whole.” · “The difference is ___.”",
@@ -146,7 +146,7 @@ finish(L, {
         n_sub(M(6, 1, 5), M(1, 3, 4)),
         n_sub(M(4, 1, 8), M(2, 1, 2), intro="We find how much taller the first plant is.", ell="Frame: “The first plant is ___ in taller.” Point to “taller”: find the difference.",
               reveals="CCSS assessment item: word problem, 1 5/8 in."),
-        n_gen("We find how many more kg of potatoes than carrots after Filip uses some.", "Step 1: 4 2/5 − 1 1/2 = 4 4/10 − 1 5/10: break, 3 14/10 − 1 5/10 = 2 9/10. Step 2: 2 9/10 − 2 3/4 = 2 18/20 − 2 15/20 = 3/20 kg.",
+        n_gen("We find how many more kg of potatoes than carrots after Faisal uses some.", "Step 1: 4 2/5 − 1 1/2 = 4 4/10 − 1 5/10: break, 3 14/10 − 1 5/10 = 2 9/10. Step 2: 2 9/10 − 2 3/4 = 2 18/20 − 2 15/20 = 3/20 kg.",
               ["4 2/5 − 1 1/2 = 2 9/10.", "2 9/10 = 2 18/20, 2 3/4 = 2 15/20.", "2 − 2 = 0. 18/20 − 15/20 = 3/20.", "Write 3/20 kg."],
               "Frame: “First ___. Then ___. ___ kg more.”", "Bars: first the potatoes, then compare with the carrots.",
               "Comparing before using 1 1/2 kg. Response: “What happens first?”", [tools_fl([2, 4, 5, 10])],
@@ -236,7 +236,7 @@ _add_support(L, {
     "youdo": [_subS((3, 3, 4), (1, 1, 2)), _subS((4, 5, 6), (1, 1, 3)), _subS((5, 1, 2), (2, 1, 4)), _subS((4, 1, 3), (1, 5, 9)),
               _subS((6, 1, 5), (1, 3, 4)), _subS((4, 1, 8), (2, 1, 2), "in"),
               _S(["Build 4 2/5 kg with strips in tenths: 4 4/10.", "Break a whole and take away 1 5/10: 2 9/10 kg left.", "Change to 20ths: 2 18/20 and 2 15/20. The difference: 3/20 kg."],
-                 ["Bar model step 1: 4 2/5 − 1 1/2 = 2 9/10.", "Bar model step 2: compare 2 9/10 and 2 3/4."], "“First what Filip uses. Then compare with the carrots.”",
+                 ["Bar model step 1: 4 2/5 − 1 1/2 = 2 9/10.", "Bar model step 2: compare 2 9/10 and 2 3/4."], "“First what Faisal uses. Then compare with the carrots.”",
                  [{"k": "fractionlines", "dens": [2, 4, 5, 10], "marks": ["2/5", "1/2", "9/10", "3/4"]}, {"k": "numberline", "from": 2, "to": 3, "den": 20, "marks": ["2 15/20", "2 18/20"]}]),
               _subS((7, 1, 6), (2, 2, 3))],
     "exit": [_subS((4, 2, 5), (2, 3, 4), "kg"), _subS((5, 2, 3), (1, 8, 9))],

@@ -406,3 +406,184 @@ module.exports.extra = function (H, runs) {
     H.ok(sigs.size >= 3, what + ': codes give new problems');
   }
 };
+
+// ------------------------------------------------------------ round 3 (job 5b, 18 Dec)
+function calcKind(a, op, b) {
+  const big = Math.max(a, b), small = Math.min(a, b);
+  if (op === '+' ? a + b <= 10 : a <= 10) return 'w10';
+  if (op === '+' ? a + b <= 20 : a <= 20) return 'w20';
+  if (big <= 99) return small < 10 ? '2d1' : small % 10 === 0 ? '2d10' : '2d2';
+  const D = String(big).length;
+  if (D >= 5) return '5d';
+  if (D === 4) return '4d';
+  if (small < 10) return '3d1';
+  if (small % 10 === 0 && small < 100) return '3d10';
+  return small < 100 ? '3d2' : '3d3';
+}
+const PICK_K = ['w10', 'w20', '2d1', '2d10', '3d1', '3d10', '2d2', '3d2', '3d3', '4d', '5d'];
+function exchCount(a, b, op) {
+  let n = 0, c = 0;
+  for (let k = 0; k < Math.max(nd(a), nd(b)); k++) {
+    const x = Math.floor(a / 10 ** k) % 10, y = Math.floor(b / 10 ** k) % 10;
+    if (op === '+') { c = x + y + c >= 10 ? 1 : 0; } else { c = x - c < y ? 1 : 0; }
+    n += c;
+  }
+  return n;
+}
+Object.assign(S, {
+  addsub_sentence(p, H) {
+    const pic = p.picture;
+    let a, b, take;
+    if (/number line/.test(pic)) {
+      const labels = [...pic.matchAll(/<text x="([\d.]+)"[^>]*>([\d,]+)<\/text>/g)].map((x) => ({ x: +x[1], v: n(x[2]) }));
+      const l0 = labels[0], l1 = labels[labels.length - 1], val = (x) => l0.v + (x - l0.x) * (l1.v - l0.v) / (l1.x - l0.x);
+      a = Math.round(val(+/<g data-part="start"><circle cx="([\d.]+)"/.exec(pic)[1]));
+      b = (pic.match(/<g data-part="hop">/g) || []).length; take = true;
+      H.ok(/jumps/.test(p.prompt), 'addsub_sentence: a number line goes with the jumps');
+    } else {
+      const red = H.countFill(pic, RED), yel = H.countFill(pic, YEL), xs = H.countFill(pic, XS);
+      take = xs > 0;
+      if (take) { a = red; b = xs; H.ok(yel === 0, 'addsub_sentence: take away has one color'); } else { a = red; b = yel; }
+    }
+    const f = p.frame, w = take ? a : a + b;
+    H.ok(take ? f === '[] − [] = []' : /^(\[\] \+ \[\] = (\[\]|\d+)|\[\] = \[\] \+ \[\])$/.test(f), 'addsub_sentence: the frame fits the picture');
+    let ans;
+    if (take) ans = [a, b, a - b];
+    else if (f === '[] = [] + []') ans = [w, a, b];
+    else if (/= \d+$/.test(f)) { H.ok(+f.split('= ')[1] === w, 'addsub_sentence: the bond whole matches the counters'); ans = [a, b]; }
+    else ans = [a, b, w];
+    const pn = (p.prompt.match(/\d+/g) || []).map(Number);
+    H.ok(!pn.length || (pn[0] === a && pn[1] === b), 'addsub_sentence: the words name the picture numbers');
+    return { answer: ans.map(String), score: [w <= 5 ? 0 : w <= 10 ? 1 : 2] };
+  },
+  addsub_takenow(p, H) {
+    const red = H.countFill(p.picture, RED), xs = H.countFill(p.picture, XS), pn = p.prompt.match(/\d+/g).map(Number);
+    H.ok(pn[0] === red && pn[1] === xs, 'addsub_takenow: the words and the picture show the same numbers');
+    H.ok(p.frame === 'Now there are [].', 'addsub_takenow: the lesson sentence');
+    const one = pn[1] === 1;
+    H.ok(!/\b1 (?:apples|cookies|balls|counters|frogs|birds|cars)\b|\b1 were\b|\b1 (?:are|fly|jump|get|drive)\b/.test(p.prompt) && (one || !/\b(?:is|flies|jumps|gets|drives|was)\b/.test(p.prompt.replace(/^First there were \d+\. /, ''))), 'addsub_takenow: one or many: the verb agrees');
+    return { answer: [String(red - xs)], score: [red <= 5 ? 0 : red <= 10 ? 1 : 2] };
+  },
+  addsub_exch(p, H) {
+    const m = /^([\d,]+) (\+|−) ([\d,]+) = \[\]\nHow many exchanges\? \[\]$/.exec(p.frame), a = n(m[1]), op = m[2], b = n(m[3]);
+    const pm = /([\d,]+) (\+|−) ([\d,]+)/.exec(p.prompt);
+    H.ok(pm && n(pm[1]) === a && pm[2] === op && n(pm[3]) === b, 'addsub_exch: the words name this calculation');
+    H.ok(op === '+' || a > b, 'addsub_exch: a positive answer');
+    const k = nd(a) === 2 ? 0 : nd(a) === 3 && nd(b) === 2 ? 1 : nd(a) === 3 ? 2 : 3;
+    return { answer: [H.fmt(calc(a, op, b)), String(exchCount(a, b, op))], score: [k] };
+  },
+  addsub_pick(p, H) {
+    let res, k, m;
+    if ((m = /([\d,]+) \+ \[\] = ([\d,]+)/.exec(p.prompt))) { res = n(m[2]) - n(m[1]); k = 10 + String(n(m[2])).length; }
+    else if ((m = /difference between ([\d,]+) and ([\d,]+)/.exec(p.prompt))) { const a = n(m[1]), b = n(m[2]); res = Math.abs(a - b); k = PICK_K.indexOf(calcKind(Math.max(a, b), '−', Math.min(a, b))); }
+    else { m = /([\d,]+) (\+|−) ([\d,]+)/.exec(p.prompt); const a = n(m[1]), b = n(m[3]); res = calc(a, m[2], b); k = /^100+$/.test(String(a)) && m[2] === '−' ? 10 + String(a).length : PICK_K.indexOf(calcKind(a, m[2], b)); }
+    const its = p.choices.items, right = its.indexOf(H.fmt(res));
+    H.ok(right >= 0 && its.filter((x) => x === H.fmt(res)).length === 1 && new Set(its).size === its.length, 'addsub_pick: exactly one choice is the answer');
+    H.ok(its.every((x) => n(x) > 0), 'addsub_pick: every choice is a whole number');
+    return { right, answer: [p.choices.style === 'circle' ? H.fmt(res) : 'ABCD'[right]], score: [k] };
+  }
+});
+module.exports.leak = Object.assign(module.exports.leak || {}, {
+  // the words may say the numbers of the picture (7 counters, 2 taken away): only the number worked out must not show
+  addsub_sentence(p, text) {
+    // (a number line's labels are its scale, data-scale="1": the start or the landing may sit on a label)
+    const toks = (text.replace(/<[^>]+>/g, ' ') && [p.story, p.prompt, p.frame.replace(/\[\]/g, ' '), p.picture.replace(/<text[^>]*data-scale="1"[^>]*>[^<]*<\/text>/g, '').replace(/<[^>]+>/g, ' ')].join(' ')).match(/\d+/g) || [];
+    return p.meta.res == null ? p.answerParts.some((x) => toks.filter((t) => t === x).length > (p.frame.endsWith(' ' + x) ? 1 : 0)) : toks.includes(String(p.meta.res));
+  }
+});
+Object.assign(module.exports.params, {
+  addsub_sentence: [{ form: 'add' }, { form: 'take' }, { form: 'jumps' }, { form: 'wf' }, { form: 'ten' }, { form: 'take', lead: '{a} counters. {b} {are} taken away. Write the subtraction.' }, { form: 'add', lead: 'The parts are {a} and {b}. Write the number sentence.' }],
+  addsub_takenow: [{}, { obj: 'frogs' }, { obj: 'apples', form: 'cross' }, { obj: 'cookies', form: 'cross2' }, { form: 'first' }, { obj: 'children on the bus' }],
+  addsub_exch: [{ op: '+' }, { op: '−' }, { op: '+', lead: 'Work out {a} + {b}. How many exchanges?' }],
+  addsub_pick: [{ op: '−', style: 'circle', nc: 4 }, { op: '−', nc: 4 }, { op: '+', nc: 3 }, { form: 'comp', nc: 4, grades: ['G4'] }, { form: 'from', nc: 4, grades: ['G4'] }, { form: 'diff', nc: 3, grades: ['K', 'G1'] }, { op: '−', lead: 'Find {a} − {b}. Circle the correct answer.' }]
+});
+module.exports.pages.push(
+  [[{ type: 'addsub_sentence', params: { grade: 'K', form: 'add' } }], { count: 8, level: 'same' }],
+  [[{ type: 'addsub_takenow', params: { grade: 'K', obj: 'frogs' } }], { count: 8, level: 'same' }],
+  [[{ type: 'addsub_exch', params: { grade: 'G2', op: '+' } }], { count: 8, level: 'same' }],
+  [[{ type: 'addsub_pick', params: { grade: 'G3', op: '−', nc: 4 } }], { count: 8, level: 'same' }]);
+
+// ------------------------------------------------------------ round 3, part 2
+Object.assign(S, {
+  addsub_same10(p, H) {
+    const ls = p.frame.split('\n').map((l) => /^(\d+) \+ (\d+) is the same as (10|20) \+ \[\]$/.exec(l));
+    H.ok(ls.every((m) => m && +m[1] < +m[3] && +m[1] + +m[2] > +m[3]), 'addsub_same10: a number that crosses the 10 (or 20)');
+    const a = +ls[0][1], k = a > 10 ? 3 : a === 9 && +ls[0][2] <= 4 ? 0 : a >= 8 ? 1 : 2;
+    return { answer: ls.map((m) => String(+m[1] + +m[2] - +m[3])), score: [k] };
+  },
+  addsub_units(p, H) {
+    const m = /^(\d+) (ones|tens|hundreds) (\+|−) (\d+) \2 = \[\] \2$/.exec(p.frame), a = +m[1], op = m[3], b = +m[4], res = calc(a, op, b);
+    H.ok(res > 0 && b >= 2, 'addsub_units: a positive answer, numbers of 2 or more (tens, not ten)');
+    const top = op === '+' ? res : a;
+    return { answer: [String(res)], score: [top <= 9 ? 0 : top <= 19 ? 1 : 2] };
+  },
+  addsub_nextten(p, H) {
+    let m = /([\d,]+)(?: \+ \[\] = ([\d,]+)| is \[\]\.|\.$)/.exec(p.frame + ' ' + p.prompt), a;
+    m = /(?:after|^) ?([\d,]+)/.exec(p.frame.indexOf('after') >= 0 ? p.frame : p.frame.indexOf('+') >= 0 ? p.frame : p.prompt.replace('Write the next 10 after ', ''));
+    a = n(m[1]);
+    const T = (Math.floor(a / 10) + 1) * 10, d = T - a, k = a < 20 ? 0 : a < 100 ? 1 : 2;
+    let ans;
+    if (p.choices) { const right = p.choices.items.indexOf(String(d)); H.ok(right >= 0 && p.choices.items.filter((x) => x === String(d)).length === 1, 'addsub_nextten: one right choice'); return { right, answer: ['ABC'[right]], score: [k] }; }
+    if (p.frame === '[]') ans = [H.fmt(T)];
+    else if (/^The next 10 after/.test(p.frame)) ans = [H.fmt(T), String(d), H.fmt(T)];
+    else { H.ok(n(/= ([\d,]+)$/.exec(p.frame)[1]) === T, 'addsub_nextten: the frame ends on the next 10'); ans = [String(d)]; }
+    return { answer: ans, score: [k] };
+  },
+  addsub_pair(p, H) {
+    const ls = p.frame.split('\n').map((l) => /^([\d,]+) (\+|−) ([\d,]+) = \[\]$/.exec(l)), v = ls.map((m) => [n(m[1]), m[2], n(m[3])]);
+    const pm = v[1][1] === '−', swap = !pm && v[0][0] === v[1][2] && v[0][2] === v[1][0];
+    if (pm) H.ok(v[0][0] === v[1][0] && v[0][2] === v[1][2], 'addsub_pair: the same numbers, add then subtract');
+    const big = Math.max(v[0][0], v[0][2]), small = Math.min(v[0][0], v[0][2]);
+    const ex = exchCount(big, small, '+') + (pm ? exchCount(big, small, '−') : 0) + (!pm && !swap ? exchCount(v[1][0], v[1][2], '+') : 0);
+    const k = big < 100 ? (small % 10 === 0 ? 0 : ex ? 2 : 1) : ex ? 4 : 3;
+    return { answer: v.map((x) => H.fmt(calc(x[0], x[1], x[2]))), score: [k] };
+  },
+  addsub_greater(p, H) {
+    const vals = p.choices.items.map((x) => { const m = /^([\d,]+) (\+|−) ([\d,]+)$/.exec(x); return calc(n(m[1]), m[2], n(m[3])); });
+    const mx = Math.max(...vals), right = vals.indexOf(mx);
+    H.ok(vals.filter((x) => x === mx).length === 1, 'addsub_greater: one greatest answer');
+    return { right, answer: [p.choices.style === 'circle' ? p.choices.items[right] : 'ABC'[right]], score: [nd(n(p.choices.items[0].split(' ')[0]))] };
+  },
+  addsub_adjust(p, H) {
+    const m = /^Find ([\d,]+) (\+|−) ([\d,]+)\. Round and adjust\.$/.exec(p.prompt), a = n(m[1]), op = m[2], b = n(m[3]);
+    const f = /^([\d,]+) (\+|−) ([\d,]+) = \[\]\nSo ([\d,]+) (\+|−) ([\d,]+) = \[\]$/.exec(p.frame);
+    H.ok(f && n(f[1]) === a && f[2] === op && n(f[3]) === b + 1 && /^9+$/.test(String(b)), 'addsub_adjust: round the 9s to the next power of 10');
+    return { answer: [H.fmt(calc(a, op, b + 1)), H.fmt(calc(a, op, b))], score: [String(b).length] };
+  },
+  addsub_invpick(p, H) {
+    const m = /^([\d,]+) − ([\d,]+) = ([\d,]+)\. Circle the addition/.exec(p.prompt), a = n(m[1]), b = n(m[2]), c = n(m[3]);
+    H.ok(a - b === c, 'addsub_invpick: the subtraction is true');
+    const sums = p.choices.items.map((x) => x.split(' + ').map(n)), right = sums.findIndex((s) => s[0] + s[1] === a && (s[0] === b || s[0] === c));
+    H.ok(sums.filter((s) => s[0] + s[1] === a).length === 1, 'addsub_invpick: one addition makes the whole');
+    return { right, answer: [p.choices.items[right]], score: [nd(a)] };
+  },
+  addsub_pattern3(p, H) {
+    const ls = p.frame.split('\n').map((l) => /^([\d,]+) (\+|−) ([\d,]+) = \[\]$/.exec(l));
+    H.ok(ls.every((m, i) => n(m[1]) === n(ls[0][1]) && n(m[3]) === n(ls[0][3]) * 10 ** i), 'addsub_pattern3: ones, tens, hundreds of the same digit');
+    return { answer: ls.map((m) => H.fmt(calc(n(m[1]), m[2], n(m[3])))), score: [ls.length] };
+  }
+});
+const dbl0 = S.addsub_double;
+S.addsub_doubleinv = function (p, H) {
+  const m = /^Double \[\] is (\d+)\.$/.exec(p.frame), d = +m[1];
+  H.ok(d % 2 === 0, 'addsub_doubleinv: an even double');
+  if (p.picture) H.ok(H.countFill(p.picture, RED) === d / 2 && H.countFill(p.picture, YEL) === d / 2, 'addsub_doubleinv: two equal groups in the picture');
+  const h = d / 2;
+  return { answer: [String(h)], score: [[3, 6, 10, 20, 99].findIndex((x) => h <= x)] };
+};
+void dbl0;
+Object.assign(module.exports.params, {
+  addsub_doubleinv: [{}, { lead: 'I double a number. I get {d}. Find the number.' }],
+  addsub_same10: [{}, { two: 1 }],
+  addsub_units: [{ u: 'tens', op: '+' }, { u: 'ones', op: '−' }, { u: 'hundreds', op: '−' }, { u: 'tens', op: '+', lead: 'Add the tens.' }],
+  addsub_nextten: [{ form: 'make' }, { form: 'after' }, { form: 'both' }, { form: 'pick' }],
+  addsub_pair: [{ form: 'pm' }, { form: 'swap' }, { form: 'two' }, { form: 'pm', lead: 'Use base 10. Read the symbol first.' }],
+  addsub_greater: [{ form: 'two', op: '+' }, { form: 'two', op: '−' }, { form: 'three', op: '+' }],
+  addsub_adjust: [{ op: '+' }, { op: '−' }],
+  addsub_invpick: [{}, { ask: 'checks' }],
+  addsub_pattern3: [{ op: '+' }, { op: '−' }]
+});
+module.exports.pages.push(
+  [[{ type: 'addsub_pair', params: { grade: 'G1', form: 'pm' } }, { type: 'addsub_nextten', params: { grade: 'G1', form: 'make' } }], { count: 8, level: 'mixed' }],
+  [[{ type: 'addsub_units', params: { grade: 'G2', u: 'tens', op: '−' } }], { count: 8, level: 'same' }],
+  [[{ type: 'addsub_greater', params: { grade: 'G4', form: 'two' } }, { type: 'addsub_adjust', params: { grade: 'G4', op: '−' } }], { count: 8, level: 'mixed' }]);

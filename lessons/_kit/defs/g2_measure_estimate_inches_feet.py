@@ -116,7 +116,7 @@ L["guide"] = {
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep rulers and paper clips on the tables. Read each question aloud.</p>
 <h4>Skip if overloaded</h4><p>Protect: measuring from 0 and choosing the unit. Leave Tiny and 2 feet until secure.</p>""",
     "Exit": """<h4>Exit ticket (about 3 minutes)</h4><ul><li>4 inches. Shows: measures from 0.</li><li>3 feet (from 3 cm, 3 inches, 3 feet, 3 meters). Shows: estimates with the right unit.</li></ul>
-<h4>Show call</h4><p>Show a crayon lined up from 1 to 4. “Kim says 4 inches. Is that right?” (No: 1 to 4 is 3 inches.)</p>""",
+<h4>Show call</h4><p>Show a crayon lined up from 1 to 4. “Khadija says 4 inches. Is that right?” (No: 1 to 4 is 3 inches.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“The ___ is about ___ inches long.” “A ___ is big, so I use feet.”</p><h4>Support</h4><p>A real ruler, paper clips, a 1-foot strip. EE access: order 3 objects by length with paper clips first.</p>""",
 }

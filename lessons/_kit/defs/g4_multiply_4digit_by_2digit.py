@@ -65,8 +65,8 @@ L = dict(
              work=fr("QR {B}"), a="QR 30,000 (1,250 × 24)", multistep=True),
         dict(stars=3, prompt="Plane A flies 2,345 km a day for 14 days. Plane B flies 1,860 km a day for 16 days. Find which plane flies farther, and how much farther.",
              work=frs("Plane {B}", "{B} km farther"), a="Plane A: 32,830 km; B: 29,760 km; 3,070 km farther", multistep=True),
-        dict(stars=3, prompt="Kim works out 5,402 × 24. Kim's tens line is 10,804. Circle True or False. Explain.",
-             work=TF + fr("5,402 × 20 = {B}"), a="False. Kim forgot the 0 placeholder: 5,402 × 20 = 108,040."),
+        dict(stars=3, prompt="Khadija works out 5,402 × 24. Khadija's tens line is 10,804. Circle True or False. Explain.",
+             work=TF + fr("5,402 × 20 = {B}"), a="False. Khadija forgot the 0 placeholder: 5,402 × 20 = 108,040."),
     ],
     exit=[
         cq("", "1,234 × 21 =", "25,914 (1,234 + 24,680)", wide=True),
@@ -168,8 +168,8 @@ attach(L, {
           ["2,345 × 14 = 32,830.", "1,860 × 16 = 29,760.", "Subtract: 3,070."], "Frame: “Plane ___ flies ___ km farther.”",
           "Grid: 1 multiplication on each side.", "Stopping after 1 step. Response: “How much farther means subtract.”", tell="“3 steps: ×, ×, then −.”",
           tools=[COL(2345, 14)], reveals="Plans a multi-step problem."),
-        N("In this problem we check Kim's tens line.", "The 2 in 24 is 2 tens: 5,402 × 20 = 108,040. Kim wrote 5,402 × 2 = 10,804.",
-          ["The 2 is 2 tens.", "5,402 × 20 = 108,040.", "Circle False."], "Frame: “Kim forgot the ___.”", "Place value chart.",
+        N("In this problem we check Khadija's tens line.", "The 2 in 24 is 2 tens: 5,402 × 20 = 108,040. Khadija wrote 5,402 × 2 = 10,804.",
+          ["The 2 is 2 tens.", "5,402 × 20 = 108,040.", "Circle False."], "Frame: “Khadija forgot the ___.”", "Place value chart.",
           "Circling True. Response: “Is that line × 2 or × 20?”", tell="“What is the tens digit worth?”", reveals="Spots a missing placeholder."),
     ],
     "exit": [

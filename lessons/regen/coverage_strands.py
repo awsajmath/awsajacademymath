@@ -33,6 +33,8 @@ import charts_params  # noqa: E402  (the chart types' params, read from the less
 import balance_params  # noqa: E402  (the balance types: the lesson's own balance, read from its picture; heavier / lighter, cubes)
 import timetable_params  # noqa: E402  (the timetable types: the lesson's own timetable or time line, its question and answer form)
 import heavy_params  # noqa: E402  (heavier / lighter without a balance: two pictures or a child's hands; the lesson's look and words)
+import addsub_params  # noqa: E402  (the Addition and Subtraction round 3 types: the lesson's operation, form, kind and its own instruction)
+import fractions_params  # noqa: E402  (the Fractions types: the lesson's lettered choices, its order and kind)
 
 GRADE_ORDER = ["PK", "K", "G1", "G2", "G3", "G4", "G5"]
 
@@ -232,21 +234,23 @@ STORY_KINDS = [  # (kind, the story must say, the question)
     ("full", r"", r"How many full \w+"),
     ("share", r"\b(?:shares?|equally|equal)\b", r"(?:in|on|at) each \w+\?$|does each \w+ get\?$|How many each\?$"),
     ("group", r"\b(?:(?:in|on|at) each|holds|takes|seats)\b", r"^How many \w+(?: can \w+ fill| does \w+ fill| are there)?\?$"),
-    ("mul", r"\beach\b|\b(?:has|holds|seats) \d|\d \w+ in a \w+", r"in all\?$|altogether\?$|can go\?$|are in \d+ \w+\?$|do \d+ \w+ have\?$"),
+    ("mul", r"\beach\b|\b(?:has|holds|seats) \d|\d \w+ in a \w+", r"in all\?$|altogether\?$|can go\?$|are in \d+ \w+\?$|do \d+ \w+ have\?$|^How many \w+ are there\?$"),
 ]
 
 
 def story_kind(text, grade):
-    story = text.split(" | ")[0].strip()
+    story = re.split(r" \|(?: |$)", text)[0].strip()  # "... needed? |" (no answer frame) is a story too
     if grade not in ("G3", "G4", "G5") or STORY_NOT.search(story) or not story.endswith("?") or re.search(r"himself|herself", story):
         return None
-    ns = [int(x.replace(",", "")) for x in re.findall(r"\d[\d,]*", story)]
+    ns = [int(x.replace(",", "")) for x in re.findall(r"\d[\d,]*", re.sub(r"\b1 (?=\w+ (?:holds|seats|takes|has)\b)", "", story))]  # "1 box holds 18": each box
     if len(ns) != 2 or min(ns) < 2:
         return None
     big, small = max(ns), min(ns)
     q = re.split(r"(?<=[.!?])\s+", story)[-1]
     for kind, need, qrx in STORY_KINDS:
         if re.search(need, story) and re.search(qrx, q):
+            if kind == "mul" and q.endswith("are there?") and not re.search(r"has \d+ (\w+)\. How many \1 are there\?$", story):
+                return None  # "Each box has 8 pencils. How many pencils are there?" multiplies; "How many boxes are there?" does not
             if kind == "group" and big % small:
                 kind = "full" if re.search(r"fill\?$", q) else None  # How many bags can Ron fill? (615 candies, 4 in each)
             if kind == "share" and big % small or kind in ("needed", "full") and not big % small:
@@ -497,6 +501,8 @@ def params_for(t, text, grade, answer="", pic=()):
     if t in ("cmp_length", "cmp_height", "cmp_capacity"):
         P.update(compare_params.wording(t, text, answer, pic, grade))  # the lesson's words, objects, K letters, Harder kind (tier)
     P.update(cpv.strand_words(t, text, P))  # a yesno rule's own params, the lesson's own instruction (L2 round 2)
+    if t.startswith("addsub_") or t == "check_addsub":
+        P.update(addsub_params.wording(t, text, answer))  # op, form, kind (tier field k) and the lesson's own instruction
     if t in ("fractions_compare", "fractions_order"):
         k = frac_kind(t, _fracs(text) if len(_fracs(text)) >= 2 else _fracs(answer or ""))
         if k:
@@ -510,6 +516,8 @@ def params_for(t, text, grade, answer="", pic=()):
         frac = [x for x in re.findall(r"\d+/\d+", answer)]
         k = size_key(" ".join(frac)) if P.get("as") == "fraction" and frac else size_key(" ".join(dec)) if dec else None
         P["key"] = k or P["key"]
+    if t.startswith("fractions_"):
+        P.update(fractions_params.wording(t, text, answer, pic, P))  # lettered choices (form, nch, key), times_whole order / kind
     return P
 
 

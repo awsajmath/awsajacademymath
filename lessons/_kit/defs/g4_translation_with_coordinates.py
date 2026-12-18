@@ -72,7 +72,7 @@ L = dict(
              a="4 right and 2 up"),
         dict(stars=3, prompt="A rectangle has vertices (2, 1), (6, 1), (6, 4) and (2, 4). It is translated 3 right and 4 up. Write the new vertices.", svg=None,
              work=True, multistep=True, a="(5, 5), (9, 5), (9, 8), (5, 8)"),
-        dict(stars=3, prompt="Alex says: “(3, 8) translated 5 right is (3, 13).” Explain why Alex is wrong.", svg=None,
+        dict(stars=3, prompt="Ahmed says: “(3, 8) translated 5 right is (3, 13).” Explain why Ahmed is wrong.", svg=None,
              work=fr("Right changes the {B}-coordinate.") + fr("The new point is ({B}, {B})."), a="x; (8, 8)"),
     ],
     exit=[
@@ -177,7 +177,7 @@ attach(L, {
         N("In this problem we translate 4 vertices.", "Add 3 to each x and 4 to each y.", ["(2, 1) → (5, 5).", "(6, 1) → (9, 5), (6, 4) → (9, 8).", "(2, 4) → (5, 8)."],
           "Frame: “Add 3 to x. Add 4 to y.”", "Use a table: old x, new x, old y, new y.", "Adding 4 to x. Response: “Right goes with x.”",
           tell="“Make a table on the grid.”", reveals="Translates a shape without a grid. Skip if overloaded.", tools=[CG([(2, 1), (6, 1), (6, 4), (2, 4)], 10, 10)]),
-        N("In this problem Alex is wrong.", "Right changes x, so (3, 8) becomes (8, 8), not (3, 13).", ["Right: x changes.", "3 + 5 = 8.", "Write (8, 8)."], "Frame: “Right changes the x-coordinate.”",
+        N("In this problem Ahmed is wrong.", "Right changes x, so (3, 8) becomes (8, 8), not (3, 13).", ["Right: x changes.", "3 + 5 = 8.", "Write (8, 8)."], "Frame: “Right changes the x-coordinate.”",
           "Hop it on a grid.", "Writing y. Response: “Is right across or up?”", tell="“Check which number changes.”", reveals="Explains the x and y rule. Skip if overloaded.",
           tools=[GM((3, 8), "5 right")]),
         N("In this problem we slide right.", "Right 5: 3 + 5 = 8; y stays 4.", ["x: 3 + 5 = 8.", "Write (8, 4)."], "Frame: “It moved right, so x changed.”", "Hop on a grid.",

@@ -21,7 +21,7 @@
   "66c8ba1329": "I do the first box, / then the *next box*. | 13 − 3 = [10]. / 10 ÷ 2 = [5]. / The output is [5].",
   "b49b9b1d69": "The *same machine* / works on every row. / The last row goes backwards. | The outputs are [9], [29] and [44]. / 39 − 4 = 35. / 35 ÷ 5 = [7].",
   "1ef0419a74": "To find the *input*, / I *undo the last box* first. | 40 ÷ 4 = [10]. / 10 + 3 = [13]. / The input is [13].",
-  "b08da886bf": "The same steps / in a different *order* / can change the output. | 1 × 5 + 2 = [7]. / (1 + 2) × 5 = [15]. / Teddy is [not correct].",
+  "da7209ce5c": "The same steps / in a different *order* / can change the output. | 1 × 5 + 2 = [7]. / (1 + 2) × 5 = [15]. / Talal is [not correct].",
   "ccff2501f1": "Each ticket is QR 3. / I *multiply*, then add / the QR 2 delivery. | 4 × 3 = [12]. / 12 + 2 = [14]. / Ali pays QR [14].",
   "408d545b9a": "To find the *input*, / I *undo the last box* first. | 51 + 4 = [55]. / 55 ÷ 5 = [11]. / The input is [11].",
   "eb15e6e1ab": "I multiply / *each place* by 4. | 1,236 × 4 = [4,944]."
