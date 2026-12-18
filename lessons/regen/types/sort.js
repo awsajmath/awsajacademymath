@@ -7,7 +7,7 @@
  * gives anything away. The answer is joined digit boxes (like `order`: ans [...], join ', ', leak 'joined').
  *
  *   sort_compare  greater than / less than a number      K G1 G2 G3 G4 G5   params { dir: 'greater' | 'less' }
- *   sort_round    round to a number (nearest 10, 100 ...) G4 G5             params { place: 10 | 100 | 1000 | 10000 | 100000 }
+ *   sort_round    round to a number (nearest 10, 100 ...) G3 G4 G5            params { place: 10 | 100 | 1000 | 10000 | 100000 }
  *   sort_place    a digit in a place ("a 2 in the hundreds place", "a 4 worth 40,000")   G1 G2 G3 G4 G5
  *
  * Tiers go by size (digits), then near-miss numbers (49, 50, 51 against 50; the halfway numbers when
@@ -128,9 +128,9 @@
   // (T - p/2 is in, T + p/2 is out) or its neighbor is there.
   function roundTo(n, p) { return Math.floor((n + p / 2) / p) * p; }
   Regen.register('sort_round', {
-    label: 'Sort: the numbers that round to a number', grades: ['G4', 'G5'],
+    label: 'Sort: the numbers that round to a number', grades: ['G3', 'G4', 'G5'],
     defaultTier: function (P, list) {
-      var want = P.grade === 'G4' ? 4 : 5;
+      var want = P.grade === 'G3' ? 3 : P.grade === 'G4' ? 4 : 5;
       for (var i = 0; i < list.length; i++) if (list[i].D >= want && list[i].kind === 'edge') return i;
       return 1;
     },

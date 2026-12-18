@@ -751,29 +751,29 @@
   },
   {
    "type": "tensones",
-   "match": "^\\|? ?Write the number\\.(?: \\|)?(?: \\[PIC\\])*\\s*$",
+   "match": "^\\|? ?(?:Write the number\\.|What number\\?)(?: \\|)?(?: ?\\[PIC\\])*\\s*$",
    "grades": "K G1",
    "answer": "^\\s*(1[0-5])\\s*$",
    "params": {
     "tier": 0
    },
-   "nparam": "n",
+   "nparam": "num",
    "note": "regen-80 (CPV): K and G1 picture wordings"
   },
   {
    "type": "tensones",
-   "match": "^\\|? ?Write the number\\.(?: \\|)?(?: \\[PIC\\])*\\s*$",
+   "match": "^\\|? ?(?:Write the number\\.|What number\\?)(?: \\|)?(?: ?\\[PIC\\])*\\s*$",
    "grades": "K G1",
    "answer": "^\\s*(1[6-9]|20)\\s*$",
    "params": {
     "tier": 1
    },
-   "nparam": "n",
+   "nparam": "num",
    "note": "regen-80 (CPV): K and G1 picture wordings"
   },
   {
    "type": "tensones",
-   "match": "^\\|? ?Write the number\\.(?: \\|)?(?: \\[PIC\\])*\\s*$",
+   "match": "^\\|? ?(?:Write the number\\.|What number\\?)(?: \\|)?(?: ?\\[PIC\\])*\\s*$",
    "grades": "K G1",
    "answer": "^\\s*[2-9]\\d\\s*$",
    "number": "\\|\\s*(\\d+)\\s*$",
@@ -829,8 +829,16 @@
     "ask": "in",
     "u": 10
    },
-   "nparam": "n",
+   "nparam": "num",
    "note": "regen-80 (CPV): K and G1 picture wordings"
+  },
+  {
+   "type": "tensones",
+   "match": "^(?:\\| Write the number\\. ?(?:\\[PIC\\])+|Write the numeral\\. \\|)\\s*$",
+   "grades": "G2",
+   "answer": "^\\s*[1-9]\\d\\d\\s*$",
+   "number": "\\|\\s*(\\d+)\\s*$",
+   "note": "regen-80 round 5 (CPV): G2 Write the number / the numeral from a place value picture"
   }
  ]
 }

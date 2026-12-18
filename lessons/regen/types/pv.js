@@ -1082,7 +1082,12 @@
       var all = [{ lo: 2, hi: 2, k: 'e', simple: 1 }, { lo: 3, hi: 5, k: 'n', simple: 1 }, { lo: 6, hi: 8, k: 'n', simple: 1 }, { lo: 9, hi: 10, k: 'n', simple: 1 }, { lo: 11, hi: 12, k: 'n', simple: 1 }];
       return makeable('pw_all', all, P);
     },
-    defaultTier: function () { return 1; },
+    // round 5: a rule with nparam "d" (the lesson's whole) picks the tier that holds it
+    defaultTier: function (P, list) {
+      if (P.d == null) return 1;
+      for (var i = 0; i < list.length; i++) if (list[i].lo <= P.d && P.d <= list[i].hi) return i;
+      return 1;
+    },
     pick: function (r, t, P) {
       var g = P.groups === 3 ? 3 : 2;
       for (var tries = 0; tries < 200; tries++) {
@@ -1099,7 +1104,7 @@
       var parts = v.parts, w = parts.reduce(function (a, b) { return a + b; }, 0), r = K.mulberry(v.ctx || 1), q = P.q || 'each';
       var kind = NOW_OBJ[String(P.obj || '').toLowerCase()];
       if (!kind || PW_KINDS.indexOf(kind) < 0 && kind !== 'counter') kind = pick(r, PW_KINDS);
-      if (q === 'spots') kind = 'counter';
+      if (q === 'spots' || ((q === 'see' || q === 'pw') && !P.obj)) kind = 'counter';
       var many = Regen.objNoun(kind, 2), prompt;
       if (q === 'here') prompt = parts[0] + ' here and ' + parts[1] + ' here. Circle how many in all.';
       else if (q === 'all') prompt = 'Circle how many in all.';
@@ -1114,6 +1119,19 @@
       // round 4: the boxed forms (no circling): How many in each group? How many in all? / How many on each mat? ... / Count
       // each part. Count all of them. / Find the parts. The whole is 5.
       var BOX = { eachall: 1, mat: 1, ten: 1, findparts: 1 };
+      // round 5: the subitising forms (the lesson asks to say what you see; the paper form writes it): 'see' Find the small
+      // groups. | I see [] and []. There are [] in all. / 'pw' What are the parts? What is the whole? | [] is a part and [] is a
+      // part. The whole is []. / 'three' (params.groups 3) Count each part. | [] here, [] there and [] there. [] in all.
+      if ((q === 'see' || q === 'pw') && parts.length === 2 || q === 'three' && parts.length === 3) {
+        var fs, ps;
+        if (q === 'see') { ps = 'Find the small groups.'; fs = 'I see [] and []. There are [] in all.'; }
+        else if (q === 'pw') { ps = 'What are the parts? What is the whole?'; fs = '[] is a part and [] is a part. The whole is [].'; }
+        else { ps = 'Count each part.'; fs = '[] here, [] there and [] there. [] in all.'; }
+        var sts = parts.map(function (x, i) { return { text: 'Count ' + (i ? 'the next' : 'one') + ' group: ' + x + '.', change: String(x), say: x + (i ? ' there.' : ' here.') }; });
+        sts.push({ text: 'Count them all: ' + w + '.', change: parts.join(', ') + ', ' + w, say: q === 'pw' ? 'The parts make the whole: ' + w + '.' : 'There are ' + w + ' in all.' });
+        return { prompt: ps, frame: fs, picture: pwPic(parts, kind), ans: parts.map(String).concat([String(w)]), join: ', ', steps: sts,
+          mistake: 'Counting one thing twice, or missing one.', meta: { parts: parts, max: w } };
+      }
       if (BOX[q] && parts.length === 2) {
         var fr, an;
         if (q === 'eachall' || q === 'mat') {

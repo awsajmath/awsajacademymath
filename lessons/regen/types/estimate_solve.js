@@ -78,7 +78,8 @@ const solve = {
     return { answer: [H.fmt(want)], correct, score: [sizeOf(b), a > 0 ? 1 : 0, p.picture ? 0 : 1, Math.abs(n - h) <= 0.2 * (b - a) ? 1 : 0] };
   },
   est_half(p, H) {
-    const what = 'est_half ' + p.grade, m = /^What number is halfway between ([\d,]+) and ([\d,]+)\?$/.exec(p.prompt);
+    const what = 'est_half ' + p.grade, m = /^What number is halfway between ([\d,]+) and ([\d,]+)\?$/.exec(p.prompt) || /^Find the midpoint of ([\d,]+) and ([\d,]+)\.$/.exec(p.prompt);
+    if (/^Find the midpoint/.test(p.prompt)) H.ok(p.frame === 'The midpoint is [].', what + ': the midpoint sentence');
     const a = H.num(m[1]), b = H.num(m[2]);
     if (p.picture) {
       const Lr = readLine(p, H, what), q = texts(p.picture).filter((t) => t.k === 'ask');
@@ -103,4 +104,4 @@ function extra(H, R) {
   }
 }
 
-module.exports = { solve, PARAMS: { est_arrow: [{}], est_which: [{}], est_closer: [{}], est_half: [{}] }, extra };
+module.exports = { solve, PARAMS: { est_arrow: [{}], est_which: [{}], est_closer: [{}], est_half: [{}, { word: 'midpoint', grades: 'G3 G4 G5' }] }, extra };

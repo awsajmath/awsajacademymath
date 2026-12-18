@@ -274,15 +274,17 @@
       var L = pickLine(r, t, true);
       return { a: L.a, b: L.b, pic: t.kind === 'pic' };
     },
-    build: function (v) {
-      var d = v.b - v.a, h = d / 2, m = v.a + h;
+    build: function (v, P) {
+      var d = v.b - v.a, h = d / 2, m = v.a + h, mid = P && P.word === 'midpoint';
       var steps = [{ text: 'Read the two ends.', change: fmt(v.a) + ' and ' + fmt(v.b), say: 'The numbers are ' + fmt(v.a) + ' and ' + fmt(v.b) + '.' },
         { text: 'Find the gap between them.', change: fmt(v.b) + ' − ' + fmt(v.a) + ' = ' + fmt(d), say: 'From ' + fmt(v.a) + ' to ' + fmt(v.b) + ' is ' + fmt(d) + '.' },
         { text: 'Halve the gap.', change: 'half of ' + fmt(d) + ' is ' + fmt(h), say: 'Half of ' + fmt(d) + ' is ' + fmt(h) + '.' },
         { text: 'Count on from ' + fmt(v.a) + '.', change: fmt(v.a) + ' + ' + fmt(h) + ' = ' + fmt(m), say: 'Halfway is ' + fmt(m) + '.' }];
       if (v.a === 0) steps.splice(1, 1, { text: 'The gap is the end number.', change: 'gap ' + fmt(d), say: 'The line starts at 0, so the gap is ' + fmt(d) + '.' });
       return {
-        prompt: 'What number is halfway between ' + fmt(v.a) + ' and ' + fmt(v.b) + '?',
+        // params.word 'midpoint' (round 5): "Find the midpoint of 800 and 900. | The midpoint is []." (G3 to G5 lessons)
+        prompt: mid ? 'Find the midpoint of ' + fmt(v.a) + ' and ' + fmt(v.b) + '.' : 'What number is halfway between ' + fmt(v.a) + ' and ' + fmt(v.b) + '?',
+        frame: mid ? 'The midpoint is [].' : '',
         picture: v.pic ? estLine(v.a, v.b, { ask: true }) : '', ans: [fmt(m)], steps: steps,
         mistake: v.a === 0 ? fmt(d) + ' = the whole line, not half of it.' : fmt(h) + ' = half of the gap, not counted on from ' + fmt(v.a) + '.',
         meta: { a: v.a, b: v.b, max: v.b }

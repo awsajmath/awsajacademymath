@@ -58,7 +58,7 @@ module.exports = {
   },
   PARAMS: {
     sort_compare: [{ dir: 'greater' }, { dir: 'less' }],
-    sort_round: [{ place: 10 }, { place: 100 }, { place: 1000 }, { place: 10000 }],
+    sort_round: [{ place: 10 }, { place: 100 }, { place: 1000, grades: 'G4 G5' }, { place: 10000, grades: 'G4 G5' }],
     sort_place: [{}]
   },
   // the demo entries are real lesson problems: Original (Regen.build) must give the lesson's own answer
