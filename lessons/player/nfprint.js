@@ -228,6 +228,7 @@
   function want(opt, cap) { return opt.count === 'fit' || !opt.count ? cap : Math.min(+opt.count, cap); }
   function plan(type, picks, opt) {
     opt = opt || {};
+    if (type === 'each') { const ps = picks.map(p => plan('across', [p], opt)); return ps.some(x => x.ok) ? { ok: true } : ps[0] || { ok: false, why: 'Pick a skill first.' }; }
     const all = picks.flatMap(p => p.facts || []);
     const space = BODY - (opt.timer ? 14 : 0);
     if (!all.length) return { ok: false, why: 'Pick a skill first.' };
@@ -363,6 +364,17 @@
 
   function doc(type, picks, opt) {
     opt = Object.assign({ count: 'fit', timer: 0, key: true, sets: 1, code: 1000 }, opt || {});
+    // a page for each pick (Tim 18 Dec): each skill on its own across page, each with its key; pages numbered on
+    if (type === 'each') {
+      const parts = picks.map((p, i) => doc('across', [p], Object.assign({}, opt, { code: (opt.code || 1000) + i }))).filter(Boolean);
+      if (!parts.length) return null;
+      let pg = 0;
+      const pages = parts.map(d => d.html.match(/<\/div>(<section[\s\S]*)<\/body>/)[1]).join('').replace(/<div class="pg">\d+<\/div>/g, m => { return m; });
+      // number the student sheets 1, 2, 3 and give each key the number of its sheet
+      const out = pages.split('<section class="sheet').slice(1).map(sec => { const key = /^ key/.test(sec); if (!key) pg++; return '<section class="sheet' + sec.replace(/<div class="pg">\d+<\/div>/, '<div class="pg">' + pg + '</div>'); }).join('');
+      const n = parts.reduce((t, d) => t + d.n, 0), np = parts.reduce((t, d) => t + d.pages, 0);
+      return { n, pages: np, html: parts[0].html.replace(/<div class="tools">[\s\S]*<\/body>/, `<div class="tools"><button onclick="print()">Print or save as PDF</button> &nbsp; ${np} A4 pages: a page for each skill${opt.key ? ', each followed by its answer key' : ''}.</div>${out}</body>`) };
+    }
     const out = []; let avoid = [], pg = 1, order = null, shape = null, n = 0;
     for (let s = 1; s <= (opt.sets || 1); s++) {
       const B = build(type, picks, Object.assign({}, opt, { order, shape }), s, avoid);
@@ -377,8 +389,8 @@
     return { n, pages: out.length, html: `<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Number Fluency practice sheet</title><style>${css(opt.fonts || '')}</style></head><body><div class="tools"><button onclick="print()">Print or save as PDF</button> &nbsp; ${out.length} A4 ${out.length > 1 ? 'pages' : 'page'}${opt.key ? ': each sheet, then its answer key' : ''}.</div>${pages}</body></html>` };
   }
   function open(type, picks, opt) {
-    const D = doc(type, picks, opt); if (!D) return null;
-    const w = window.open('', '_blank'); if (!w) return D;
+    const D = doc(type, picks, opt); if (!D) { if (opt && opt.win) opt.win.close(); return null; }
+    const w = (opt && opt.win) || window.open('', '_blank'); if (!w) return D;
     w.document.write(D.html); w.document.close();
     return D;
   }
