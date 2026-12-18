@@ -909,8 +909,15 @@
       }
       throw new Error('div_unit');
     },
-    build: function (v) {
-      var a = v.w * v.d, x = v.w + ' ÷ ' + F(1, v.d);
+    build: function (v, P) {
+      var a = v.w * v.d, x = v.w + ' ÷ ' + F(1, v.d), chk = P && P.form === 'check';
+      if (chk) return out({   // params.form 'check' (round 9): "Then check." a second row [] × 1/d = w
+        prompt: 'How many ' + denWord(v.d) + ' are in ' + v.w + '? Then check.', frame: x + ' = []\n[] × ' + F(1, v.d) + ' = ' + v.w, picture: v.pic ? bars(v.d, 0, v.w, 480) : '',
+        steps: [{ text: 'There are ' + v.d + ' ' + denWord(v.d) + ' in 1 whole.', change: '1 = ' + F(v.d, v.d), say: 'Count the ' + denWord(v.d) + ' in one whole.' },
+          { text: 'Multiply by the number of wholes.', change: v.w + ' × ' + v.d + ' = ' + a, say: v.w + ' wholes, ' + v.d + ' ' + denWord(v.d) + ' in each.' },
+          { text: 'Check: multiply back.', change: a + ' × ' + F(1, v.d) + ' = ' + v.w, say: a + ' ' + denWord(v.d) + ' make ' + v.w + '.' }],
+        mistake: F(v.w, v.d) + ' = divided, but we need how many fit.'
+      }, { ans: [String(a), String(a)], join: ', ', leak: 'joined', format: 'number', text: a + '; ' + a + ' × ' + F(1, v.d) + ' = ' + v.w }, {});
       return out({
         prompt: 'How many ' + denWord(v.d) + ' are in ' + v.w + '?', frame: x + ' = []', picture: v.pic ? bars(v.d, 0, v.w, 480) : '',
         steps: [{ text: 'There are ' + v.d + ' ' + denWord(v.d) + ' in 1 whole.', change: '1 = ' + F(v.d, v.d), say: 'Count the ' + denWord(v.d) + ' in one whole.' },
@@ -4335,6 +4342,87 @@
         mistake: 'Ordered by the number of digits, not by value.', meta: { format: 'number', join: ',', answerText: sorted.map(function (x) { return x + ' ' + unit; }).join(', ') } };
     }
   });
+
+  //   fractions_intervals  a number line from 0 to 1 cut into d equal intervals (only 0 and 1 labeled). params.ask: count
+  //                        (How many equal intervals? What is each interval?), howmany (How many equal intervals?), which
+  //                        (What fraction is each interval?), over (Write the fraction over each interval.), marks (Count the
+  //                        marks between 0 and 1. Then count the intervals.), need (You want 5 equal intervals: how many marks
+  //                        between 0 and 1? params.rows 2: two lines), claim (Tiny says the point is 3/6: counted the marks).
+  var T9IV = [{ ds: [2, 3, 4] }, { ds: [5, 6, 7] }, { ds: [8, 9, 10] }, { ds: [12, 15, 16] }].map(function (t) { t.simple = 1; return t; });
+  function ivLine9(d, k) {
+    var x0 = 40, W = 520, y = 60, s = '<line x1="' + x0 + '" y1="' + y + '" x2="' + (x0 + W) + '" y2="' + y + '" stroke="' + INK + '" stroke-width="4"/>';
+    for (var i = 0; i <= d; i++) { var x = x0 + W * i / d; s += '<line data-t="1" x1="' + f2(x) + '" y1="' + (y - 18) + '" x2="' + f2(x) + '" y2="' + (y + 18) + '" stroke="' + INK + '" stroke-width="' + (i === 0 || i === d ? 4 : 3) + '"/>'; }
+    s += txt(x0, y + 52, '0', 30) + txt(x0 + W, y + 52, '1', 30);
+    if (k != null) s += '<g data-part="dot"><circle cx="' + f2(x0 + W * k / d) + '" cy="' + y + '" r="11" fill="#c0392b"/></g>';
+    return svgWrap(x0 * 2 + W, 100, s, 'number line');
+  }
+  reg5('fractions_intervals', {
+    label: 'Equal intervals on a number line from 0 to 1', grades: ['G3', 'G4', 'G5'], defaults: { G3: 1, G4: 1, G5: 1 },
+    tiers: function () { return T9IV; },
+    pick: function (r, t, P) {
+      var d = pick(r, t.ds), d2 = pick(r, t.ds.filter(function (x) { return x !== d; }).concat(t.ds.length === 1 ? [] : []));
+      if (P.ask === 'need' && P.rows === 2 && d2 === undefined) d2 = d + 2;
+      return { d: d, d2: d2, k: ri(r, 1, d - 1), truth: r() < 0.4, ctx: ri(r, 1, 1e9) };
+    },
+    build: function (v, P) {
+      var ask = P.ask || 'count', d = v.d, pic = ask === 'need' ? '' : ivLine9(d, ask === 'claim' ? v.k : null), pl = denWord(d);
+      var s1 = { text: 'Count the spaces between the marks.', change: d + ' equal intervals', say: 'An interval is the space between two marks.' };
+      var s2 = { text: 'Each interval is 1 part of ' + d + '.', change: '1/' + d, say: 'The line from 0 to 1 is 1 whole, cut into ' + d + ' equal parts.' };
+      if (ask === 'count') return { prompt: 'How many equal intervals from 0 to 1? What is each interval?', frame: 'There are [] equal intervals. Each interval is 1/[].', picture: pic, ans: [String(d), String(d)], join: ', ', leak: 'joined',
+        steps: [s1, s2, { text: 'Write both numbers.', change: d + ', 1/' + d, say: 'Each interval is 1/' + d + '.' }], mistake: (d + 1) + ' = counted the marks, not the intervals.', meta: { format: 'number', answerText: d + ' equal intervals. Each interval is 1/' + d + '.' } };
+      if (ask === 'howmany') return { prompt: 'How many equal intervals?', frame: '[] intervals', picture: pic, ans: [String(d)],
+        steps: [s1, { text: 'Do not count the marks.', change: (d + 1) + ' marks, ' + d + ' intervals', say: 'There is one more mark than intervals.' }, { text: 'Write the number of intervals.', change: String(d), say: 'There are ' + d + ' intervals.' }], mistake: (d + 1) + ' = counted the marks, not the intervals.', meta: { format: 'number', answerText: String(d) } };
+      if (ask === 'which' || ask === 'over') return { prompt: ask === 'which' ? 'What fraction is each interval?' : 'Write the fraction over each interval.', frame: '[]/[]', picture: pic, ans: ['1', String(d)], join: '/', leak: 'joined',
+        steps: [s1, s2, { text: 'Write the fraction.', change: '1/' + d, say: 'Each interval is one ' + pl.replace(/s$/, '') + '.' }], mistake: '1/' + (d + 1) + ' = counted the marks, not the intervals.', meta: { format: 'fraction', answerText: '1/' + d } };
+      if (ask === 'marks') return { prompt: 'Count the marks between 0 and 1. Then count the intervals.', frame: 'Marks: []  Intervals: []', picture: pic, ans: [String(d - 1), String(d)], join: ', ', leak: 'joined',
+        steps: [{ text: 'Count the marks between 0 and 1.', change: (d - 1) + ' marks', say: 'Do not count the marks at 0 and 1.' }, s1, { text: 'Write both numbers.', change: (d - 1) + ', ' + d, say: 'There is one more interval than marks between.' }], mistake: (d + 1) + ' = counted the marks at 0 and 1 too.', meta: { format: 'number', answerText: (d - 1) + ' marks. ' + d + ' intervals.' } };
+      if (ask === 'need') {
+        var two = P.rows === 2, ds = two ? [d, v.d2] : [d];
+        return { prompt: two ? 'How many marks do you draw between 0 and 1?' : 'You want ' + d + ' equal intervals from 0 to 1. How many marks do you draw between 0 and 1?',
+          frame: two ? ds.map(function (x) { return x + ' equal intervals: [] marks'; }).join('\n') : '[] marks', picture: '', ans: ds.map(function (x) { return String(x - 1); }), join: ' and ', leak: 'joined',
+          steps: [{ text: 'The marks at 0 and 1 are there.', change: '0 and 1', say: 'We draw only the marks between.' }, { text: 'One fewer mark than intervals.', change: ds.map(function (x) { return x + ' − 1 = ' + (x - 1); }).join(', '), say: 'Take 1 from the number of intervals.' },
+            { text: 'Write the number of marks.', change: ds.map(function (x) { return String(x - 1); }).join(' and '), say: 'That many marks.' }], mistake: ds.map(function (x) { return String(x + 1); }).join(' and ') + ' = counted the marks at 0 and 1 too.', meta: { format: 'number', answerText: ds.map(function (x) { return String(x - 1); }).join(' and ') } };
+      }
+      // claim: the point is at k/d; Tiny counts all the marks (d + 1)
+      var said = v.truth ? v.k + '/' + d : v.k + '/' + (d + 1), it = v.truth ? 'Yes' : 'No', ys = ['', ''];
+      ys[v.truth ? 1 : 0] = v.truth ? 'the point is at ' + v.k + '/' + d : 'there are ' + d + ' intervals, not ' + (d + 1) + '. The point is at ' + v.k + '/' + d;
+      return { story: 'Tiny says the point is at ' + said + '.', prompt: 'Is Tiny right? Circle Yes or No.', frame: '', picture: pic, ans: [it], choices: { style: 'circle', items: YN5.slice(), right: v.truth ? 0 : 1, why: ys },
+        steps: [s1, { text: 'Count the intervals from 0 to the point.', change: v.k + '/' + d, say: 'The point is ' + v.k + ' intervals from 0.' }, { text: v.truth ? 'So Tiny is right.' : 'Tiny is not right.', change: it, say: 'Circle ' + it + '.' }],
+        mistake: v.truth ? 'No = the point is at ' + v.k + '/' + d + '.' : 'Yes = Tiny counted the marks, not the intervals.', meta: { format: 'number' } };
+    }
+  });
+
+  //   fractions_circled    a row of n equal things (balls; params.kind 'groups': n plates of m, not used by a rule yet), one ringed:
+  //                        "Write the fraction that is circled." frame [] parts (or groups), 1/[].
+  var T9CI = [{ ns: [2, 3, 4] }, { ns: [5, 6, 7] }, { ns: [8, 9, 10] }].map(function (t) { t.simple = 1; return t; });
+  reg5('fractions_circled', {
+    label: 'Write the unit fraction that is circled', grades: ['G1', 'G2'], defaults: { G1: 1, G2: 1 },
+    tiers: function () { return T9CI; },
+    pick: function (r, t, P) {
+      var n = pick(r, t.ns);
+      return { n: n, m: P.kind === 'groups' ? (n <= 4 ? ri(r, 2, 3) : 2) : 1, ring: ri(r, 0, n - 1) };
+    },
+    build: function (v, P) {
+      var groups = P.kind === 'groups', n = v.n, cs = 0, s = '', RED = '#e63946', NAVY = '#1F4E8C';
+      var cell = groups ? 40 * v.m + 34 : (n > 6 ? 62 : 82), gap = 14, W = n * cell + (n - 1) * gap + 16, H = groups ? 110 : cell + 24;
+      for (var i = 0; i < n; i++) {
+        var x = 8 + i * (cell + gap), g = '<g data-part="thing' + i + '">';
+        if (groups) {
+          g += '<ellipse cx="' + f2(x + cell / 2) + '" cy="55" rx="' + f2(cell / 2) + '" ry="38" fill="#fff8e1" stroke="' + INK + '" stroke-width="2"/>';
+          for (var j = 0; j < v.m; j++) g += '<circle data-c="1" cx="' + f2(x + 17 + 20 + j * 40) + '" cy="55" r="15" fill="' + RED + '" stroke="' + INK + '" stroke-width="1.5"/>';
+        } else g += '<circle data-c="1" cx="' + f2(x + cell / 2) + '" cy="' + f2(12 + cell / 2) + '" r="' + f2(cell / 2 - 12) + '" fill="' + RED + '" stroke="' + INK + '" stroke-width="2"/>';
+        g += '</g>';
+        s += g;
+        if (i === v.ring) s += '<g data-part="ring"><rect x="' + f2(x - 6) + '" y="2" width="' + f2(cell + 12) + '" height="' + (H - 4) + '" rx="' + f2(Math.min(cell, H) / 2) + '" fill="none" stroke="' + NAVY + '" stroke-width="5"/></g>';
+      }
+      var word = groups ? 'groups' : 'parts';
+      return { prompt: (groups ? '1 group is circled. ' : '') + 'Write the fraction that is circled.', frame: '[] ' + (groups ? 'equal groups' : 'equal parts') + '\n1/[]', picture: svgWrap(W, H, s, groups ? 'plates' : 'balls'),
+        ans: [String(n), String(n)], join: ', ', leak: 'joined',
+        steps: [{ text: 'Count all the ' + (groups ? 'groups.' : 'things.'), change: n + ' equal ' + word, say: 'There are ' + n + ' equal ' + word + '.' },
+          { text: '1 ' + (groups ? 'group' : 'part') + ' is circled.', change: '1 of ' + n, say: 'The top number is 1.' }, { text: 'Write the fraction.', change: '1/' + n, say: '1/' + n + ' is circled.' }],
+        mistake: '1/' + (n - 1) + ' = counted only the parts not circled.', meta: { format: 'number', answerText: n + ' equal ' + word + '. 1/' + n + ' is circled.' } };
+    }
+  });
   // ---- round 9 demos (the lesson's own problems)
   demo('fractions_partwhole', [
     { label: 'G1, which number is the whole?', params: { grade: 'G1', ask: 'which', tier: 2 }, values: { w: 15, a: 9, b: 6, truth: true, said: 9, ctx: 1 }, src: 'G1 Introduction to parts and whole · We Do 2 (exact)' },
@@ -4345,6 +4433,10 @@
   demo('fractions_exprows', [{ label: 'G5, 7.25 × 10¹, 10², 10³', params: { grade: 'G5', form: 'pattern', op: '×', exp: 1, tier: 3 }, values: { rows: [{ u: 7250, op: '×', e: 1 }, { u: 7250, op: '×', e: 2 }, { u: 7250, op: '×', e: 3 }] }, src: 'G5 Powers of 10 with exponents · We Do 2 (exact)' }]);
   demo('fractions_bounds', [{ label: 'G4, it rounds to 4.3', params: { grade: 'G4', tier: 2 }, values: { T: 430, dp: 2 }, src: 'G4 Round to 1 decimal place · You Do 7 (exact)' }]);
   demo('fractions_measorder', [{ label: 'G4, order the heights', params: { grade: 'G4', unit: 'm', word: 'heights', tier: 4 }, values: { strs: ['1.5', '1.45', '1.405', '1.54'], order: [2, 1, 0, 3] }, src: 'G4 Order and compare any decimals · We Do 3 (exact)' }]);
+  demo('fractions_intervals', [
+    { label: 'G3, how many equal intervals? what is each?', params: { grade: 'G3', ask: 'count', tier: 1 }, values: { d: 6, d2: 5, k: 1, truth: false, ctx: 1 }, src: 'G3 Fractions on a number line · You Do 1 (exact)' },
+    { label: 'G3, Tiny says the dot is at 1/6', params: { grade: 'G3', ask: 'claim', tier: 1 }, values: { d: 5, d2: 6, k: 1, truth: false, ctx: 1 }, src: 'G3 Fractions on a number line · You Do 6 (exact)' }]);
+  demo('fractions_circled', [{ label: 'G1, write the fraction that is circled', params: { grade: 'G1', tier: 0 }, values: { n: 3, m: 1, ring: 0 }, src: 'G1 Unit fractions · We Do 1 (exact)' }]);
   // ======================================================================== END ROUND 9
 
   Regen.fractions = { gcd: gcd, lcm: lcm, low: low, toMixed: toMixed, dstr: dstr, types: Object.keys(DEFS) };

@@ -18,6 +18,35 @@ function thStr(u) {
 }
 
 const solve = {
+  fractions_intervals(p, H) {
+    const svg = String(p.picture), ticks = (svg.match(/data-t="1"/g) || []).length, d = ticks - 1, score = [d <= 4 ? 0 : d <= 7 ? 1 : d <= 10 ? 2 : 3];
+    if (!svg) {
+      const rows = [...(p.prompt + '\n' + p.frame).matchAll(/(\d+) equal intervals/g)].map((m) => +m[1]);
+      H.ok(rows.length >= 1 && /How many marks do you draw between 0 and 1\?$/.test(p.prompt), 'fractions_intervals: need wording');
+      const ds = rows.length > 1 ? rows : rows;
+      return { answer: ds.map((x) => String(x - 1)), score: [Math.max(...ds) <= 4 ? 0 : Math.max(...ds) <= 7 ? 1 : Math.max(...ds) <= 10 ? 2 : 3] };
+    }
+    H.ok(d >= 2 && labels(svg).join(' ') === '0 1', 'fractions_intervals: a line from 0 to 1 with ' + d + ' intervals');
+    if (/^How many equal intervals from 0 to 1\?/.test(p.prompt)) return { answer: [String(d), String(d)], score };
+    if (/^How many equal intervals\?$/.test(p.prompt)) return { answer: [String(d)], score };
+    if (/^(What fraction is each interval\?|Write the fraction over each interval\.)$/.test(p.prompt)) return { answer: ['1', String(d)], score };
+    if (/^Count the marks between 0 and 1\./.test(p.prompt)) return { answer: [String(d - 1), String(d)], score };
+    const m = /^\S+ says the point is at (\d+)\/(\d+)\.$/.exec(p.story);
+    H.ok(!!m, 'fractions_intervals: claim wording');
+    const cx = +/<g data-part="dot"><circle cx="([\d.]+)"/.exec(svg)[1], k = Math.round((cx - 40) / 520 * d);
+    H.ok(Math.abs(40 + 520 * k / d - cx) < 0.5 && k > 0 && k < d, 'fractions_intervals: the point sits on a mark');
+    const yes = +m[1] * d === k * +m[2];
+    H.ok(yes || (+m[1] === k && +m[2] === d + 1), 'fractions_intervals: a wrong claim counts the marks');
+    return { answer: [yes ? 'Yes' : 'No'], right: yes ? 0 : 1, score };
+  },
+  fractions_circled(p, H) {
+    const svg = String(p.picture), n = (svg.match(/data-part="thing\d+"/g) || []).length, rings = (svg.match(/data-part="ring"/g) || []).length;
+    H.ok(rings === 1 && n >= 2, 'fractions_circled: one ring');
+    const per = [...Array(n).keys()].map((i) => (H.part(svg, 'thing' + i).match(/data-c="1"/g) || []).length);
+    H.ok(per.every((x) => x === per[0]), 'fractions_circled: equal parts (or equal groups)');
+    H.ok(/groups/.test(p.frame) === (per[0] > 1), 'fractions_circled: groups when each plate has more than 1');
+    return { answer: [String(n), String(n)], score: [n <= 4 ? 0 : n <= 7 ? 1 : 2] };
+  },
   fractions_partwhole(p, H) {
     const W = labels(H.part(p.picture, 'whole'))[0], A = labels(H.part(p.picture, 'part1'))[0], B = labels(H.part(p.picture, 'part2'))[0];
     H.ok(+A + +B === +W && +A !== +B, 'fractions_partwhole: the 2 parts make the whole');
@@ -104,6 +133,9 @@ const params = {
   fractions_exprows: [{}, { op: '÷' }, { form: 'mixed' }, { exp: 1, op: '÷' }]
     .concat(range(4).map((i) => ({ tier: i, grades: ['G5'] })), range(4).map((i) => ({ tier: i, op: '÷', grades: ['G5'] })), range(4).map((i) => ({ tier: i, op: '÷', exp: 1, grades: ['G5'] })), range(3).map((i) => ({ tier: i, form: 'mixed', grades: ['G5'] }))),
   fractions_bounds: [{}].concat(range(4).map((i) => ({ tier: i, grades: ['G4'] }))),
+  fractions_intervals: [{}, { ask: 'howmany' }, { ask: 'which' }, { ask: 'over' }, { ask: 'marks' }, { ask: 'need' }, { ask: 'need', rows: 2 }, { ask: 'claim' }]
+    .concat(range(4).map((i) => ({ tier: i, ask: 'need', rows: 2, grades: ['G3'] })), range(4).map((i) => ({ tier: i, ask: 'claim', grades: ['G5'] }))),
+  fractions_circled: [{}].concat(range(3).map((i) => ({ tier: i, grades: ['G1'] }))),
   fractions_measorder: [{}, { unit: 'm', word: 'heights' }, { unit: 'km', word: 'distances', start: 'shortest' }].concat(range(5).map((i) => ({ tier: i, unit: 'kg', grades: ['G4'] })))
 };
 const pages = [

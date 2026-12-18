@@ -154,10 +154,10 @@ CLAIM_SENTS = [
 ]
 CLAIM_SENT_RX = "(?:" + "|".join("(?:" + rx + ")" for k, rx in CLAIM_SENTS) + ")"
 CLAIM_LEAD = r"(?:(?:Tiny|[A-Z][a-z]+) (?:says|counts|writes)(?::|,)? “?|True or false\? )"
-CLAIM_TAIL = r"(?:,? because [^|]*?|\. [A-Z][^|]*?)?\.?”?\.?"
+CLAIM_TAIL = r"(?:,? because [^|]*?|\. [A-Z0-9][^|]*?)?\.?”?\.?"
 CLAIM_ASK = (r"(?: (?:Is \w+ (?:right|correct|finished)\?|Is the answer finished\?|Circle (?:True or False|Yes or No|yes or no|Agree or Disagree)\.|"
-             r"Do you agree\?|True or false\?|Explain(?: why)?\.|Write the next number\.))+")
-CLAIM_PATTERN = "^" + CLAIM_LEAD + "(" + CLAIM_SENT_RX + ")" + CLAIM_TAIL + CLAIM_ASK + r" \| (?:True False|Yes No|Agree Disagree)\b(?!.*(?:True False|Yes No).*(?:True False|Yes No))"
+             r"Do you agree\?|True or false\?|Explain(?: why)?\.|Write the next number\.|Circle\.|Then find [^|.]*\.))+")
+CLAIM_PATTERN = "^" + CLAIM_LEAD + "(" + CLAIM_SENT_RX + ")" + CLAIM_TAIL + CLAIM_ASK + r" \| (?:[\d./<>]+ [<>] [\d./<>]+ )?(?:True False|Yes No|Agree Disagree)\b(?!.*(?:True False|Yes No).*(?:True False|Yes No))"
 
 
 def _q(s):
@@ -1389,4 +1389,126 @@ ROUND9_RULES += [
     {"type": "fractions_exprows", "grades": "G5", "note": "round 9: 6 × 10¹, 6 × 10², 6 × 10³", "pattern": r"^Find (\d+) × 10¹, \1 × 10² and \1 × 10³\. Count the zeros\. What is the pattern\? \| The exponent is the number of \.$"},
     {"type": "fractions_bounds", "grades": "G4 G5", "note": "round 9: rounding, the smallest and the largest number", "pattern": BD9},
     {"type": "fractions_measorder", "grades": "G4 G5", "note": "round 9: order measures with units (in the picture)", "pattern": MO9, "pic": MO9_PIC},
+]
+
+
+# ---- fractions_times_whole: the tier from the lesson's own fraction (round 9). Before this the tier came from the size key
+# only, so "Multiply 1 2/7 × 3." regenerated as 1/5 × 2 (a unit fraction) at Same. unit (picture: tier 0), non-unit under 1,
+# more than 1 (tier 3), a mixed number of small numbers (2 1/5 × 3: tier 4), any mixed number (tier 5).
+TW9_RX = r"(?<![\d/])(?:(\d+) )?(\d+)/(\d+) × (\d+)(?![\d/])|(?<![\d/])(\d+) × (?:(\d+) )?(\d+)/(\d+)(?![\d/])"
+TW9_PIC = r"^(?:(\d+) )?(\d+) (\d+) × (\d+) =|^(\d+) × (?:(\d+) )?(\d+) (\d+) ="
+
+
+def times9_params(text, answer, pic, P):
+    m = re.search(TW9_RX, text)
+    if m:
+        g = m.groups()
+        w, n, d, k = (g[0], g[1], g[2], g[3]) if g[2] else (g[5], g[6], g[7], g[4])
+    else:
+        s = re.match(TW9_PIC, _pic_text(pic))
+        if not s:
+            return {}
+        g = s.groups()
+        w, n, d, k = (g[0], g[1], g[2], g[3]) if g[2] else (g[5], g[6], g[7], g[4])
+    w, n, d, k = int(w or 0), int(n), int(d), int(k)
+    if n >= d or d < 2:
+        return {}
+    N = (w * d + n) * k
+    if w:
+        tier = 4 if d <= 5 and k <= 5 and w <= 3 else 5
+    elif N > d:
+        tier = 3
+    elif n == 1:
+        tier = 0 if "[PIC]" in text and k <= 4 else 1
+    else:
+        tier = 2
+    return {"tier": tier, "key": None}
+
+
+ROUND9_PARAMS["fractions_times_whole"] = times9_params
+TW9_WORDS = (r"^(?:Use the bars\. \d+ \d+/\d+ × \d+\. Each color is \d+ \d+/\d+\. \| \d+ \d+/\d+ × \d+ =|"
+             r"Multiply \d+ × \d+ \d+/\d+\. Write a mixed number\. \| \d+ × \d+ \d+/\d+ =)$")
+ROUND9_RULES.append({"type": "fractions_times_whole", "grades": "G4 G5", "note": "round 9: a mixed number × a whole number (use the bars, write a mixed number)", "pattern": TW9_WORDS})
+# fractions_twoways: "Find 2/5 × 4. Use the bars. Write the answer 2 ways." (the fraction stacked in the words, the sum in the picture)
+TW9B_WORDS = r"^Find \d+ \d+ × \d+\. Use the bars\. Write the answer 2 ways\. \| \[PIC\]$"
+ROUND9_RULES.append({"type": "fractions_twoways", "grades": "G4 G5", "note": "round 9: a fraction × a whole number, the answer 2 ways (find ... use the bars)", "pattern": TW9B_WORDS, "pic": TW8_PIC})
+
+
+def twoways9_params(text, answer, pic, P):
+    if not re.match(TW9B_WORDS, text):
+        return {}
+    return twoways_params("Write the answer 2 ways. |", answer, pic, P)
+
+
+ROUND9_PARAMS["fractions_twoways"] = twoways9_params
+
+
+# ---- round 9, part 2: equal intervals on a 0 to 1 number line (G3 to G5), the unit fraction circled (G1), "Then check." (G5)
+def _iv_tier(d):
+    return 0 if d <= 4 else 1 if d <= 7 else 2 if d <= 10 else 3
+
+
+IV9 = [  # (words, ask)
+    (r"^How many equal intervals from 0 to 1\? What is each interval\? \| There are equal intervals\. \[PIC\]$", "count"),
+    (r"^\| How many equal intervals\? \[PIC\] intervals$", "howmany"),
+    (r"^\| What fraction is each interval\? \[PIC\](?: \[PIC\])?$", "which"),
+    (r"^Write the fraction over each interval\. \|\s*$", "over"),
+    (r"^Count the marks between 0 and 1\. Then count the intervals\. \| Marks: Intervals:$", "marks"),
+    (r"^You want \d+ equal intervals from 0 to 1\. How many marks do you draw between 0 and 1\? \| marks$", "need"),
+    (r"^How many marks do you draw between 0 and 1\? \| \d+ equal intervals: marks \d+ equal intervals: marks$", "need2"),
+    (r"^[A-Z][a-z]+ says the (?:dot|point) is (?:at )?\d+/\d+(?: because there are \d+ marks)?\. Is [A-Z][a-z]+ right\?(?: Circle Yes or No\.)? \| Yes No(?: \[PIC\])?$", "claim"),
+]
+
+
+def intervals_params(text, answer, pic, P):
+    ask = next((a for rx, a in IV9 if re.match(rx, text)), None)
+    if not ask:
+        return {}
+    if ask in ("need", "need2"):
+        ds = [int(x) for x in re.findall(r"(\d+) equal intervals", text)]
+        Q = {"ask": "need", "tier": _iv_tier(max(ds)), "key": None}
+        if ask == "need2":
+            if len(ds) != 2 or _iv_tier(ds[0]) != _iv_tier(ds[1]) and False:
+                return {}
+            Q["rows"] = 2
+        return Q
+    a = answer or ""
+    m = re.search(r"(\d+) (?:equal )?intervals|1/(\d+)|^(\d+)$", a)
+    if not m:
+        return {}
+    d = int(m.group(1) or m.group(2) or m.group(3))
+    if ask == "claim":
+        s = re.search(r"is (?:at )?(\d+)/(\d+)", text)
+        if not s or int(s.group(2)) != d + 1:
+            return {}  # only the "counted the marks" mistake
+    return {"ask": ask, "tier": _iv_tier(d), "key": None}
+
+
+CI9 = r"^Write the fraction that is circled\. \| parts 1$"
+
+
+def circled_params(text, answer, pic, P):
+    m = re.match(r"^(\d+) equal parts\. 1/\1 is circled\.$", answer or "")
+    if not re.match(CI9, text) or not m:
+        return {}
+    n = int(m.group(1))
+    return {"tier": 0 if n <= 4 else 1 if n <= 7 else 2, "key": None}
+
+
+DU9 = r"^(?:Find how many (?:halves|thirds|quarters|fifths|sixths|eighths) are in \d+\. Then check\.|Complete\. Then check\.) \| \d+ ÷ 1/\d+ = × 1/\d+ = \d+$"
+
+
+def divunit9_params(text, answer, pic, P):
+    m = re.match(DU9, text)
+    if not m:
+        return {}
+    return {"form": "check", "tier": 0 if "[PIC]" in text or getattr(pic, "svg", "").strip() else 1, "key": None}
+
+
+ROUND9_PARAMS.update(fractions_intervals=intervals_params, fractions_circled=circled_params, fractions_div_unit=divunit9_params)
+NO_CHOICES.update({"fractions_intervals", "fractions_circled"})
+ROUND9_RULES += [
+    {"type": "fractions_intervals", "grades": "G3 G4 G5", "note": "round 9: equal intervals on a number line from 0 to 1", "pattern": "|".join("(?:" + rx + ")" for rx, a in IV9)},
+    {"type": "fractions_circled", "grades": "G1", "note": "round 9: write the unit fraction that is circled", "pattern": CI9},
+    {"type": "fractions_div_unit", "grades": "G5", "note": "round 9: how many unit fractions in a whole number, then check", "pattern": DU9},
 ]
