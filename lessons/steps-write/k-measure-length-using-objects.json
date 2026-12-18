@@ -1,0 +1,93 @@
+{
+ "warm-1": {
+  "goal": "We find: which shape is the triangle.",
+  "steps": [
+   "Look at each shape.",
+   "Run your finger along each side. Count the sides.",
+   "The shape in the middle has 3 straight sides.",
+   "So the triangle is in the middle. Circle it."
+  ],
+  "why": "It has 3 straight sides and 3 corners, so it is a triangle.",
+  "say": [
+   "A triangle has 3 sides.",
+   "It has 3 corners.",
+   "The triangle is in the middle."
+  ],
+  "answer": "The triangle is in the middle."
+ },
+ "warm-3": {
+  "goal": "We find: 4 + 2 = ?",
+  "steps": [
+   "Count the red counters: 4.",
+   "Keep counting the blue: 5, 6.",
+   "So 4 + 2 = 6."
+  ],
+  "why": "4 and 2 more make 6.",
+  "say": [
+   "4 and 2 more.",
+   "I count them all.",
+   "4 + 2 = 6."
+  ],
+  "answer": "4 + 2 = 6."
+ },
+ "warm-0": {
+  "goal": "We find: how many counters?",
+  "steps": [
+   "The top row is full: 5.",
+   "Count on along the bottom row: 6, 7, 8.",
+   "So there are 8 counters."
+  ],
+  "why": "5 on top and 3 more on the bottom make 8.",
+  "say": [
+   "The top row is 5.",
+   "Count on along the bottom.",
+   "There are 8 counters."
+  ],
+  "answer": "There are 8 counters."
+ },
+ "pre-1": {
+  "goal": "We decide: which ribbon is longer?",
+  "steps": [
+   "They start at the same line.",
+   "The top ribbon goes further.",
+   "So circle the top ribbon. It is longer."
+  ],
+  "why": "From the same start, the one that goes further is longer.",
+  "say": [
+   "Both start at the same place.",
+   "I look at the ends."
+  ],
+  "answer": "The top ribbon is longer."
+ },
+ "pre-2": {
+  "goal": "We decide: which tower is taller?",
+  "steps": [
+   "They stand on the same floor.",
+   "The tower of 6 reaches higher.",
+   "So circle the tower of 6. It is taller."
+  ],
+  "why": "On the same floor, the one that reaches higher is taller.",
+  "say": [
+   "Both start on the floor.",
+   "I look at the tops."
+  ],
+  "answer": "The tower of 6 is taller."
+ },
+ "youdo-4": {
+  "goal": "We decide: which is longer, the crayon or the straw?",
+  "steps": [
+   "They start at the same line.",
+   "Count the cubes under the crayon: 3.",
+   "Count the cubes under the straw: 6.",
+   "6 cubes is more than 3.",
+   "So circle the straw. It is longer."
+  ],
+  "why": "Same unit: more cubes is longer.",
+  "say": [
+   "Same unit:",
+   "the greater number is longer."
+  ],
+  "answer": "The straw is longer.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ }
+}

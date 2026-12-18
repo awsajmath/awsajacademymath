@@ -1,0 +1,373 @@
+{
+ "warm-3": {
+  "goal": "We find: the next number in 10s: 30, 40, 50, ?",
+  "steps": [
+   "Read 30, 40, 50.",
+   "Each jump is +10.",
+   "Jump +10 from 50: 60.",
+   "So 30, 40, 50, 60."
+  ],
+  "why": "50 and 10 more is 60.",
+  "say": [
+   "Each step adds 1 ten.",
+   "30, 40, 50, 60."
+  ],
+  "answer": "The next number is 60."
+ },
+ "exit-0": {
+  "goal": "We find: the fraction when 4 of 5 equal parts are shaded.",
+  "steps": [
+   "Count all the equal parts: 5.",
+   "5 is the bottom number.",
+   "Count the shaded parts: 4.",
+   "4 is the top number.",
+   "So 4/5 (four fifths) is shaded."
+  ],
+  "why": "4 of the 5 equal parts are shaded, so it is 4/5.",
+  "say": [
+   "5 equal parts.",
+   "4 are shaded.",
+   "Four fifths is shaded."
+  ],
+  "answer": "The fraction is 4/5 (four fifths).",
+  "note": "The answer key is empty; the answer 4/5 is from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: the non-unit fraction.",
+  "steps": [
+   "A non-unit fraction has a top number greater than 1.",
+   "1/3: the top number is 1. Unit fraction.",
+   "2/3: the top number is 2. Non-unit fraction.",
+   "1/2: the top number is 1. Unit fraction.",
+   "So circle 2/3."
+  ],
+  "why": "2/3 has a top number of 2, more than 1, so it is the non-unit fraction.",
+  "say": [
+   "A non-unit fraction",
+   "has a top number",
+   "greater than 1.",
+   "I circle 2/3."
+  ],
+  "answer": "The non-unit fraction is 2/3 (two thirds).",
+  "note": "The card text does not list the choices; 1/3, 2/3 and 1/2 are taken from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: the shaded fraction of the triangle.",
+  "steps": [
+   "Check the parts are equal.",
+   "Count all the parts: 4 equal parts.",
+   "Count the shaded parts: 3.",
+   "Write 4 on the bottom and 3 on top.",
+   "So 3/4 (three fourths) is shaded."
+  ],
+  "why": "3 of the 4 equal parts are shaded, so it is 3/4.",
+  "say": [
+   "4 equal parts.",
+   "3 are shaded.",
+   "Three fourths is shaded."
+  ],
+  "answer": "4 equal parts, 3 parts shaded: 3/4 is shaded."
+ },
+ "ido-1": {
+  "goal": "We find: the shaded fraction.",
+  "steps": [
+   "Count all the equal parts: 3.",
+   "Count the shaded parts one by one: 2.",
+   "Shaded parts do not need to touch.",
+   "Write 3 on the bottom and 2 on top.",
+   "So 2/3 (two thirds) is shaded."
+  ],
+  "why": "2 of the 3 equal parts are shaded, even though they do not touch, so it is 2/3.",
+  "say": [
+   "Shaded parts do not need to touch.",
+   "3 equal parts. 2 shaded.",
+   "Two thirds is shaded."
+  ],
+  "answer": "3 equal parts, 2 parts shaded: 2/3 is shaded."
+ },
+ "ido-2": {
+  "goal": "We decide: which is a non-unit fraction, A or B?",
+  "steps": [
+   "A: 3 equal parts, 1 shaded. That is 1/3.",
+   "1/3 has top number 1: a unit fraction.",
+   "B: 3 equal parts, 2 shaded. That is 2/3.",
+   "2/3 has top number 2: a non-unit fraction.",
+   "So circle B (2/3). A (1/3) is a unit fraction."
+  ],
+  "why": "B has 2 shaded parts, so its top number is more than 1; A has only 1.",
+  "say": [
+   "One third is a unit fraction.",
+   "Two thirds is not.",
+   "B is a non-unit fraction."
+  ],
+  "answer": "B (2/3) is the non-unit fraction, and A (1/3) is a unit fraction."
+ },
+ "pre-0": {
+  "goal": "We find: how many equal parts.",
+  "steps": [
+   "Check the parts are the same size.",
+   "Count the parts, not the lines: 1, 2, 3.",
+   "So there are 3 equal parts."
+  ],
+  "why": "The bar is split into 3 parts that are the same size.",
+  "say": [
+   "Equal parts are the same size.",
+   "There are 3 equal parts."
+  ],
+  "answer": "There are 3 equal parts."
+ },
+ "pre-1": {
+  "goal": "We find: how many parts are shaded.",
+  "steps": [
+   "Touch each shaded part.",
+   "Count only the shaded parts: 1, 2, 3.",
+   "So 3 parts are shaded."
+  ],
+  "why": "We count only the shaded parts, and there are 3.",
+  "say": [
+   "I count the shaded parts.",
+   "3 parts are shaded."
+  ],
+  "answer": "3 parts are shaded."
+ },
+ "pre-2": {
+  "goal": "We decide: are the parts equal?",
+  "steps": [
+   "Look at the 2 parts.",
+   "Are they the same size? No, one part is bigger.",
+   "So no, the parts are not equal. Circle no."
+  ],
+  "why": "One part is bigger than the other, so the parts are not equal.",
+  "say": [
+   "Equal parts are the same size.",
+   "One part is bigger.",
+   "The parts are not equal."
+  ],
+  "answer": "No, the parts are not equal."
+ },
+ "wedo-0": {
+  "goal": "We find: the circled fraction.",
+  "steps": [
+   "Count all the balls: 3. That is 3 equal parts.",
+   "Write 3 on the bottom.",
+   "Count the circled balls: 2.",
+   "Write 2 on top.",
+   "So 2/3 (two thirds) is circled."
+  ],
+  "why": "2 of the 3 balls are circled, so it is 2/3.",
+  "say": [
+   "3 balls are 3 equal parts.",
+   "2 are circled.",
+   "Two thirds is circled."
+  ],
+  "answer": "3 equal parts, 2 circled: 2/3 is circled."
+ },
+ "wedo-1": {
+  "goal": "We find: the shaded fraction.",
+  "steps": [
+   "Count all the cubes: 4 equal parts.",
+   "Write 4 on the bottom.",
+   "Count the shaded cubes: 2.",
+   "Write 2 on top.",
+   "So 2/4 (two fourths) is shaded."
+  ],
+  "why": "2 of the 4 equal cubes are shaded, so it is 2/4.",
+  "say": [
+   "4 cubes are 4 equal parts.",
+   "2 are shaded.",
+   "Two fourths is shaded."
+  ],
+  "answer": "2/4 (two fourths) is shaded."
+ },
+ "wedo-2": {
+  "goal": "We find: the non-unit fractions.",
+  "steps": [
+   "A non-unit fraction has more than 1 part shaded.",
+   "A: 2 of 4 parts shaded, 2/4. Non-unit.",
+   "B: 1 of 4 parts shaded, 1/4. Unit.",
+   "C: 3 of 5 parts shaded, 3/5. Non-unit.",
+   "So circle A (2/4) and C (3/5). Do not circle B (1/4)."
+  ],
+  "why": "A and C each have more than 1 part shaded; B has only 1.",
+  "say": [
+   "Non-unit: more than 1 shaded.",
+   "A is two fourths.",
+   "C is three fifths.",
+   "B is one fourth."
+  ],
+  "answer": "A (2/4) and C (3/5) are non-unit fractions; B is 1/4."
+ },
+ "wedo-3": {
+  "goal": "We find: how to shade 3/4 of the square.",
+  "steps": [
+   "The bottom number 4 is the equal parts.",
+   "Count the equal parts of the square: 4.",
+   "The top number 3 is how many to shade.",
+   "Shade 3 parts: 1, 2, 3.",
+   "So 3 of the 4 equal parts are shaded: 3/4."
+  ],
+  "why": "3/4 means 3 of 4 equal parts, so 3 parts are shaded and 1 is not.",
+  "say": [
+   "The bottom 4 is the equal parts.",
+   "The top 3 is to shade.",
+   "Three fourths is shaded."
+  ],
+  "answer": "Any 3 of the 4 equal parts are shaded."
+ },
+ "youdo-0": {
+  "goal": "We find: the shaded fraction of the bar.",
+  "steps": [
+   "Count all the equal parts: 5.",
+   "Write 5 on the bottom.",
+   "Count the shaded parts: 3.",
+   "Write 3 on top.",
+   "So 3/5 (three fifths) is shaded."
+  ],
+  "why": "3 of the 5 equal parts are shaded, so it is 3/5.",
+  "say": [
+   "5 equal parts.",
+   "3 are shaded.",
+   "Three fifths is shaded."
+  ],
+  "answer": "5 equal parts, 3 shaded: 3/5 is shaded."
+ },
+ "youdo-1": {
+  "goal": "We find: the shaded fraction of the circle.",
+  "steps": [
+   "Count all the equal parts: 3.",
+   "Write 3 on the bottom.",
+   "Count every shaded part: 2.",
+   "Write 2 on top.",
+   "So 2/3 (two thirds) is shaded."
+  ],
+  "why": "2 of the 3 equal parts are shaded, so it is 2/3.",
+  "say": [
+   "3 equal parts.",
+   "2 are shaded.",
+   "Two thirds is shaded."
+  ],
+  "answer": "2/3 (two thirds) is shaded."
+ },
+ "youdo-2": {
+  "goal": "We find: the shaded fraction of the tower.",
+  "steps": [
+   "Count all the cubes: 4 equal parts.",
+   "Write 4 on the bottom.",
+   "Count the shaded cubes: 3.",
+   "Write 3 on top.",
+   "So 3/4 (three fourths) is shaded."
+  ],
+  "why": "3 of the 4 equal cubes are shaded, so it is 3/4.",
+  "say": [
+   "4 cubes are 4 equal parts.",
+   "3 are shaded.",
+   "Three fourths is shaded."
+  ],
+  "answer": "3/4 (three fourths) is shaded."
+ },
+ "youdo-3": {
+  "goal": "We find: the non-unit fractions.",
+  "steps": [
+   "Look at the top number only. Is it more than 1?",
+   "3/4: top number 3. Non-unit.",
+   "2/3: top number 2. Non-unit.",
+   "4/5: top number 4. Non-unit.",
+   "1/2 and 1/5: top number 1. Unit.",
+   "So circle 3/4, 2/3 and 4/5. Do not circle 1/2 or 1/5."
+  ],
+  "why": "3/4, 2/3 and 4/5 have a top number greater than 1; 1/2 and 1/5 have 1.",
+  "say": [
+   "A non-unit fraction",
+   "has a top number",
+   "greater than 1."
+  ],
+  "answer": "The non-unit fractions are 3/4, 2/3 and 4/5.",
+  "note": "The card text does not list the fraction cards; 1/2 and 1/5 as the unit fractions are taken from the guide's watch-for line."
+ },
+ "youdo-4": {
+  "goal": "We find: the circled fraction.",
+  "steps": [
+   "Count all the apples: 4. That is 4 equal parts.",
+   "Write 4 on the bottom.",
+   "Count the circled apples: 3.",
+   "Write 3 on top.",
+   "So 3/4 (three fourths) is circled."
+  ],
+  "why": "3 of the 4 apples are circled, so it is 3/4.",
+  "say": [
+   "4 apples are 4 equal parts.",
+   "3 are circled.",
+   "Three fourths is circled."
+  ],
+  "answer": "3/4 (three fourths) is circled."
+ },
+ "youdo-5": {
+  "goal": "We find: how to shade 2/5 of the bar.",
+  "steps": [
+   "The bottom number 5 is the equal parts.",
+   "Count the equal parts of the bar: 5.",
+   "The top number 2 is how many to shade.",
+   "Shade 2 parts: 1, 2.",
+   "So 2 of the 5 equal parts are shaded: 2/5."
+  ],
+  "why": "2/5 means 2 of 5 equal parts, so 2 parts are shaded and 3 are not.",
+  "say": [
+   "5 equal parts.",
+   "I shade 2.",
+   "Two fifths is shaded."
+  ],
+  "answer": "Any 2 of the 5 equal parts are shaded."
+ },
+ "youdo-6": {
+  "goal": "We decide: is Tiny's idea that 3/3 is not a fraction true or false?",
+  "steps": [
+   "3/3 means 3 of 3 equal parts.",
+   "Count all the parts: 3. Count the shaded parts: 3.",
+   "All 3 equal parts make the whole.",
+   "The whole is still a fraction: 3/3.",
+   "So circle False."
+  ],
+  "why": "3/3 is 3 of 3 equal parts, the whole, and it is still a fraction.",
+  "say": [
+   "Three thirds is the whole.",
+   "It is a fraction.",
+   "3 of 3 equal parts.",
+   "I circle False."
+  ],
+  "answer": "False: 3/3 is a fraction, 3 of 3 equal parts, the whole."
+ },
+ "youdo-7": {
+  "goal": "We find: the shape that shows 2/4.",
+  "steps": [
+   "Check equal parts first, then count.",
+   "A: 4 equal parts, 2 shaded. That is 2/4.",
+   "B: the parts are not equal. Not fourths.",
+   "C: 4 equal parts, 1 shaded. That is 1/4.",
+   "So circle A. B has unequal parts. C shows 1/4."
+  ],
+  "why": "Only A has 4 equal parts with 2 shaded; B's parts are not equal and C has 1 shaded.",
+  "say": [
+   "Equal parts first.",
+   "Then count all and shaded.",
+   "A is two fourths.",
+   "C is one fourth."
+  ],
+  "answer": "A shows 2/4."
+ },
+ "warm-0": {
+  "goal": "We find: 10 − 4 = ?",
+  "steps": [
+   "Show 10 on the ten frame.",
+   "Take away 4.",
+   "Count what is left: 1, 2, 3, 4, 5, 6.",
+   "So 10 − 4 = 6."
+  ],
+  "why": "10 take away 4 leaves 6. Check: 6 + 4 = 10.",
+  "say": [
+   "10 take away 4.",
+   "Count what is left.",
+   "10 − 4 = 6."
+  ],
+  "answer": "10 − 4 = 6."
+ }
+}

@@ -1,0 +1,133 @@
+{
+ "ido-0": {
+  "goal": "We find: the missing number in 6.2 × ? = 620.",
+  "steps": [
+   "Write 6.2 in a place value chart, and 620 under it.",
+   "How many places did each digit move? 2 places to the left.",
+   "2 places is × 100.",
+   "So 6.2 × 100 = 620."
+  ],
+  "why": "Check: 6.2 × 100 moves every digit 2 places left: 620.",
+  "say": [
+   "Count the places moved.",
+   "2 places: 100.",
+   "6.2 × 100 = 620."
+  ],
+  "answer": "6.2 × 100 = 620."
+ },
+ "wedo-1": {
+  "goal": "We find: the missing numbers.",
+  "steps": [
+   "4.3 and 4,300: each digit moved 3 places left. × 1,000.",
+   "43 and 0.43: each digit moved 2 places right. ÷ 100.",
+   "So 4.3 × 1,000 = 4,300 and 43 ÷ 100 = 0.43."
+  ],
+  "why": "1 place is 10, 2 places is 100, 3 places is 1,000.",
+  "say": [
+   "Count the places moved.",
+   "3 places: 1,000.",
+   "2 places: 100."
+  ],
+  "answer": "1,000. 100."
+ },
+ "wedo-2": {
+  "goal": "We find: the start number in ? ÷ 100 = 0.594.",
+  "steps": [
+   "Write 0.594 in a place value chart.",
+   "Undo ÷ 100 with × 100: each digit moves 2 places left.",
+   "5 tenths become 5 tens. The start number is 59.4.",
+   "Check: 59.4 ÷ 100 = 0.594.",
+   "So 59.4 ÷ 100 = 0.594."
+  ],
+  "why": "0.594 × 100 = 59.4, and 59.4 ÷ 100 takes it back.",
+  "say": [
+   "Undo with × 100.",
+   "2 places left.",
+   "The start is 59.4."
+  ],
+  "answer": "59.4 ÷ 100 = 0.594."
+ },
+ "youdo-0": {
+  "goal": "We find: how the digits moved, and the missing number.",
+  "steps": [
+   "Look at 8.1 and 81 in the chart.",
+   "8 ones became 8 tens. Each digit moved 1 place left.",
+   "1 place left is × 10.",
+   "So the digits moved 1 place to the left. 8.1 × 10 = 81."
+  ],
+  "why": "Check: 8.1 × 10 = 81.",
+  "say": [
+   "1 place left.",
+   "That is × 10.",
+   "8.1 × 10 = 81."
+  ],
+  "answer": "1 place to the left. 8.1 × 10 = 81."
+ },
+ "youdo-1": {
+  "goal": "We find: the missing number in 5.6 × ? = 560.",
+  "steps": [
+   "Write 5.6 in a place value chart, and 560 under it.",
+   "How many places did each digit move? 2 places to the left.",
+   "2 places is × 100.",
+   "So 5.6 × 100 = 560."
+  ],
+  "why": "Check: 5.6 × 100 moves every digit 2 places left: 560.",
+  "say": [
+   "Count the places moved.",
+   "2 places: 100.",
+   "5.6 × 100 = 560."
+  ],
+  "answer": "5.6 × 100 = 560."
+ },
+ "exit-0": {
+  "goal": "We find: the missing number in 7.7 × ? = 770.",
+  "steps": [
+   "Write 7.7 in a place value chart, and 770 under it.",
+   "How many places did each digit move? 2 places to the left.",
+   "2 places is × 100.",
+   "So 7.7 × 100 = 770."
+  ],
+  "why": "Check: 7.7 × 100 moves every digit 2 places left: 770.",
+  "say": [
+   "Count the places moved.",
+   "2 places: 100.",
+   "7.7 × 100 = 770."
+  ],
+  "answer": "7.7 × 100 = 770.",
+  "note": "Exit answer key is empty; 100 is worked out (the digits move 2 places left)."
+ },
+ "exit-1": {
+  "goal": "We find: the start number in ? ÷ 10 = 0.95.",
+  "steps": [
+   "Write 0.95 in a place value chart.",
+   "Undo ÷ 10 with × 10: each digit moves 1 place left.",
+   "9 tenths become 9 ones. The start number is 9.5.",
+   "Check: 9.5 ÷ 10 = 0.95.",
+   "So 9.5 ÷ 10 = 0.95."
+  ],
+  "why": "0.95 × 10 = 9.5, and 9.5 ÷ 10 takes it back.",
+  "say": [
+   "Undo with × 10.",
+   "1 place left.",
+   "The start is 9.5."
+  ],
+  "answer": "9.5 ÷ 10 = 0.95.",
+  "note": "Exit answer key is empty; 9.5 is worked out (0.95 × 10)."
+ },
+ "youdo-2": {
+  "goal": "We find: the missing number in 72 ÷ ? = 7.2.",
+  "steps": [
+   "Write 72 in a place value chart, and 7.2 under it.",
+   "How many places did each digit move? 1 place to the right.",
+   "1 place is ÷ 10.",
+   "So 72 ÷ 10 = 7.2."
+  ],
+  "why": "Check: 72 ÷ 10 moves every digit 1 place right: 7.2.",
+  "say": [
+   "Count the places moved.",
+   "1 place: 10.",
+   "72 ÷ 10 = 7.2."
+  ],
+  "answer": "72 ÷ 10 = 7.2."
+ }
+}

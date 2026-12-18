@@ -14,15 +14,23 @@
   const n = s => Math.round((s.z - s.a) * s.D);
   const gap = s => LW / Math.max(1, n(s));
   const xOf = (s, k) => X0 + k * gap(s);
-  // the X size: as big as its column allows, and (fluid) as big as the room's height allows (s._xs, set in draw)
-  const xs = s => Math.min(gap(s) * 0.85, s._xs || 46);
-  // its height: up to 1.4 times its width when the room is tall (the column is as wide as it can be already)
+  // the X size: at most 0.6 of its column (so columns never touch), and (fluid) as big as the room's height allows (s._xs, set in draw)
+  const xs = s => Math.min(gap(s) * 0.6, s._xs || 46);
+  // its height: up to 1.15 times its width when the room is tall (still reads as an X, not a diamond lattice)
   const xv = s => s._xv || xs(s);
+  // stacked X marks are one X height plus a clear gap (30% of an X's height) apart, so each X can be counted (audit 18 Dec)
+  const XGAP = 0.3, stepY = s => xv(s) * (1 + XGAP);
   const per = () => MAXC;
   // the line's height: room for the tallest column and a little more (at least 3 X marks)
   const rowsOf = s => Math.max(3, Math.max(0, ...Object.values(s.cnt)) + 0.15);
-  const base = s => 10 + rowsOf(s) * (xv(s) + 4) + 22;
+  const base = s => 10 + rowsOf(s) * stepY(s) + 22;
   const LAB = 64;
+  // the title / unit line under the numbers: the set-up's title (or label), with its unit added when the title does not name it
+  const titleOf = cfg => {
+    let t = String(cfg.title || cfg.label || '').trim(); const u = String(cfg.unit || cfg.units || '').trim();
+    if (u && t.toLowerCase().indexOf(u.toLowerCase()) < 0) t = t ? `${t} (${u})` : `Length (${u})`;
+    return t;
+  };
   const gcd = (a, b) => b ? gcd(b, a % b) : a;
   // the value at tick k as text: whole, a/b or w a/b (simplest form)
   function valTxt(s, k) {
@@ -36,7 +44,7 @@
     key: 'lineplot', title: 'Line plot', icon: '✕', place: 'band', kit: 'Line', headH: 0, winId: 'p-lineplot', ctrlAt: 'under', fluid: 'both',
     winW: (ctx, AW) => Math.min(AW * 0.62, 900),
     init(cfg) {
-      const g45 = /^G[45]/.test(grade()), s = { a: num(cfg.from, 0), z: num(cfg.to, NaN), D: clamp(int(cfg.den, g45 ? 8 : 2), 1, 16), cnt: {}, cn: {}, title: cfg.title ? String(cfg.title) : '', rev: {} };
+      const g45 = /^G[45]/.test(grade()), s = { a: num(cfg.from, 0), z: num(cfg.to, NaN), D: clamp(int(cfg.den, g45 ? 8 : 2), 1, 16), cnt: {}, cn: {}, title: titleOf(cfg), rev: {} };
       if (cfg.to == null) s.z = g45 ? 1 : 3;
       if (!Number.isFinite(s.z) || s.z <= s.a) s.z = s.a + 3;
       if ((s.z - s.a) * s.D > 40) s.D = Math.max(1, Math.floor(40 / (s.z - s.a)));
@@ -100,17 +108,17 @@
     draw(ctx) {
       const { s, v } = ctx, N = n(s), G = gap(s), sel = ctx.sel || {}, rm = ctx.room();
       const Ht = rm.w > 40 && rm.h > 40 ? W * rm.h / rm.w : 0;
-      const fitV = Ht ? (Ht - 32 - (s.title ? LAB + 38 : LAB)) / rowsOf(s) - 4 : 46;
+      const fitV = Ht ? (Ht - 32 - (s.title ? LAB + 38 : LAB)) / rowsOf(s) / (1 + XGAP) : 46;
       Object.defineProperty(s, '_xs', { value: clamp(fitV, 46, 90), writable: true, configurable: true, enumerable: false });
       Object.defineProperty(s, '_xv', { value: 0, writable: true, configurable: true, enumerable: false });
-      s._xv = clamp(fitV, xs(s), xs(s) * 1.4);
+      s._xv = clamp(fitV, xs(s), xs(s) * 1.15);
       const x1 = xs(s), x2 = xv(s), B = base(s);
       let g = '';
       for (let k = 0; k <= N; k++) {
         const x = xOf(s, k), c = s.cnt[k] || 0, col = s.col['c' + k];
         g += `<g data-col="${k}"><rect class="w4-colhit${sel.col === k ? ' hi' : ''}" x="${x - G / 2}" y="4" width="${G}" height="${B - 8}"/>`;
-        for (let j = 0; j < c; j++) { const y = B - 14 - x2 / 2 - j * (x2 + 4), h = x1 / 2, hv = x2 / 2; g += `<g class="w4-x" data-x="${k}"${col ? ` style="stroke:${col}"` : ''}><line x1="${x - h}" y1="${y - hv}" x2="${x + h}" y2="${y + hv}"/><line x1="${x - h}" y1="${y + hv}" x2="${x + h}" y2="${y - hv}"/></g>`; }
-        if (s.cn[k] && c) g += W2.qbox(x, B - 14 - c * (x2 + 4) - 20, Math.min(64, G - 4), 44, 'c' + k, true, String(c), 30);
+        for (let j = 0; j < c; j++) { const y = B - 14 - x2 / 2 - j * stepY(s), h = x1 / 2, hv = x2 / 2; g += `<g class="w4-x" data-x="${k}"${col ? ` style="stroke:${col}"` : ''}><line x1="${x - h}" y1="${y - hv}" x2="${x + h}" y2="${y + hv}"/><line x1="${x - h}" y1="${y + hv}" x2="${x + h}" y2="${y - hv}"/></g>`; }
+        if (s.cn[k] && c) g += W2.qbox(x, B - 14 - (c - 1) * stepY(s) - x2 - 26, Math.min(64, G - 4), 44, 'c' + k, true, String(c), 30);
         g += '</g>';
       }
       g += W2.arrow(X0 + LW / 2, B, X0 + LW + 46, B, { w: 4, head: 20, cls: 'w4-axis' }) + W2.arrow(X0 + LW / 2, B, X0 - 46, B, { w: 4, head: 20, cls: 'w4-axis' });

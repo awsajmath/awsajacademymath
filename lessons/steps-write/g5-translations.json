@@ -1,0 +1,17 @@
+{
+ "warm-1": {
+  "goal": "We find: 7 m = ? cm.",
+  "steps": [
+   "1 m = 100 cm.",
+   "m to cm is big to small, so multiply.",
+   "So 7 m = 7 × 100 = 700 cm."
+  ],
+  "why": "Each m is 100 cm. Check: 700 ÷ 100 = 7.",
+  "say": [
+   "1 m = 100 cm.",
+   "Big to small: multiply.",
+   "7 m = 700 cm."
+  ],
+  "answer": "7 m = 700 cm."
+ }
+}

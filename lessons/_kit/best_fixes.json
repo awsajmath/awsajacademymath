@@ -9734,6 +9734,224 @@
     "A \"next to\" ask is not supported on a path; path kept without it."
    ],
    "ctx": "t;: true}]\"></div><h5>Teacher words</h5><p>“The park is next to the trees.”</p></details>"
+  },
+  {
+   "q": "audit-18dec position",
+   "old": [
+    {
+     "k": "gridmap",
+     "cols": 4,
+     "rows": 3,
+     "items": [
+      [
+       1,
+       1,
+       "tree"
+      ],
+      [
+       2,
+       1,
+       "pond"
+      ]
+     ],
+     "start": [
+      0,
+      0
+     ],
+     "mode": "arrows",
+     "label": "Grid map: the map"
+    },
+    {
+     "k": "placescene",
+     "scene": "park",
+     "items": [
+      [
+       "tree",
+       "next to",
+       "pond"
+      ]
+     ],
+     "ask": "next to",
+     "hide": true,
+     "above": true
+    },
+    {
+     "k": "position",
+     "obj": "teddy",
+     "hide": true
+    }
+   ],
+   "new": [
+    {
+     "k": "gridmap",
+     "cols": 4,
+     "rows": 3,
+     "items": [
+      [
+       1,
+       1,
+       "tree"
+      ],
+      [
+       2,
+       1,
+       "pond"
+      ]
+     ],
+     "start": [
+      0,
+      0
+     ],
+     "mode": "arrows",
+     "label": "Grid map: the map"
+    },
+    {
+     "k": "placescene",
+     "scene": "park",
+     "items": [
+      [
+       "tree",
+       "next to",
+       "pond"
+      ]
+     ],
+     "ask": "next to",
+     "hide": true,
+     "above": true
+    },
+    {
+     "k": "position",
+     "obj": "teddy",
+     "hide": true,
+     "spot": "next to"
+    }
+   ],
+   "why": [
+    "Position word from the problem: next to."
+   ],
+   "ctx": "v><h5>Teacher words</h5><p>“Same place on the map, same place on the model.”</p></details>"
+  },
+  {
+   "q": "audit-18dec position",
+   "old": [
+    {
+     "k": "gridmap",
+     "cols": 6,
+     "rows": 4,
+     "items": [
+      [
+       1,
+       2,
+       "palm"
+      ],
+      [
+       4,
+       2,
+       "bush"
+      ],
+      [
+       1,
+       0,
+       "park"
+      ],
+      [
+       4,
+       0,
+       "house"
+      ]
+     ],
+     "start": [
+      0,
+      0
+     ],
+     "mode": "arrows",
+     "goal": [
+      2,
+      2
+     ]
+    },
+    {
+     "k": "placescene",
+     "scene": "park",
+     "items": [
+      [
+       "treasure",
+       "next to",
+       "palm"
+      ]
+     ],
+     "ask": "next to",
+     "hide": true,
+     "above": true
+    },
+    {
+     "k": "position",
+     "obj": "teddy",
+     "hide": true
+    }
+   ],
+   "new": [
+    {
+     "k": "gridmap",
+     "cols": 6,
+     "rows": 4,
+     "items": [
+      [
+       1,
+       2,
+       "palm"
+      ],
+      [
+       4,
+       2,
+       "bush"
+      ],
+      [
+       1,
+       0,
+       "park"
+      ],
+      [
+       4,
+       0,
+       "house"
+      ]
+     ],
+     "start": [
+      0,
+      0
+     ],
+     "mode": "arrows",
+     "goal": [
+      2,
+      2
+     ]
+    },
+    {
+     "k": "placescene",
+     "scene": "park",
+     "items": [
+      [
+       "treasure",
+       "next to",
+       "palm"
+      ]
+     ],
+     "ask": "next to",
+     "hide": true,
+     "above": true
+    },
+    {
+     "k": "position",
+     "obj": "teddy",
+     "hide": true,
+     "spot": "next to"
+    }
+   ],
+   "why": [
+    "Position word from the problem: next to."
+   ],
+   "ctx": "h5><p>“The X is next to the palm tree, so the treasure is next to the tree.”</p></details>"
   }
  ],
  "pk-make-pairs-odd-and-even": [
@@ -10970,6 +11188,144 @@
    "why": [
     "drop numbertrack: Thermometer and number line (step 2) already show 16 °C."
    ]
+  },
+  {
+   "q": "audit-18dec thermometer",
+   "old": [
+    {
+     "k": "thermometer",
+     "min": 0,
+     "max": 40,
+     "step": 2,
+     "unit": "°C",
+     "value": 32,
+     "value2": 14
+    },
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 40,
+     "step": 2,
+     "labels": "all"
+    },
+    {
+     "k": "barmodel",
+     "mode": "compare",
+     "bars": [
+      {
+       "label": "Doha",
+       "value": 32
+      },
+      {
+       "label": "London",
+       "value": 14
+      }
+     ],
+     "diff": "?",
+     "answer": 18
+    }
+   ],
+   "new": [
+    {
+     "k": "thermometer",
+     "min": 0,
+     "max": 40,
+     "step": 2,
+     "unit": "°C",
+     "value": 14,
+     "value2": 18
+    },
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 40,
+     "step": 2,
+     "labels": "all"
+    },
+    {
+     "k": "barmodel",
+     "mode": "compare",
+     "bars": [
+      {
+       "label": "Doha",
+       "value": 32
+      },
+      {
+       "label": "London",
+       "value": 14
+      }
+     ],
+     "diff": "?",
+     "answer": 18
+    }
+   ],
+   "why": [
+    "Colder is a jump down; the difference counts up from 14 to 32."
+   ],
+   "ctx": "div><h5>Teacher words</h5><p>“How much warmer is the gap between 14 and 32.”</p></details>"
+  },
+  {
+   "q": "audit-18dec thermometer",
+   "old": [
+    {
+     "k": "thermometer",
+     "min": 10,
+     "max": 20,
+     "step": 1,
+     "unit": "°C",
+     "value": 17,
+     "value2": 3
+    },
+    {
+     "k": "numberline",
+     "from": 10,
+     "to": 20,
+     "jumps": [
+      [
+       17,
+       14,
+       "−3"
+      ]
+     ]
+    },
+    {
+     "k": "numbertrack",
+     "from": 10,
+     "to": 20
+    }
+   ],
+   "new": [
+    {
+     "k": "thermometer",
+     "min": 10,
+     "max": 20,
+     "step": 1,
+     "unit": "°C",
+     "value": 17,
+     "value2": -3
+    },
+    {
+     "k": "numberline",
+     "from": 10,
+     "to": 20,
+     "jumps": [
+      [
+       17,
+       14,
+       "−3"
+      ]
+     ]
+    },
+    {
+     "k": "numbertrack",
+     "from": 10,
+     "to": 20
+    }
+   ],
+   "why": [
+    "Colder is a jump down; the difference counts up from 14 to 32."
+   ],
+   "ctx": "<h5>Teacher words</h5><p>“Colder means the red line goes down. We subtract.”</p></details>"
   }
  ],
  "g2-represent-numbers-to-1000": [
@@ -14154,6 +14510,54 @@
    "why": [
     "drop numbertrack: Cube towers 3, 7, 5 are already ★; unit measure plus cubes are enough."
    ]
+  },
+  {
+   "q": "audit-18dec position",
+   "old": [
+    {
+     "k": "position",
+     "obj": "ball",
+     "hide": true
+    },
+    {
+     "k": "placescene",
+     "scene": "table",
+     "items": [
+      [
+       "ball",
+       "under",
+       "table"
+      ]
+     ],
+     "ask": "under",
+     "hide": true
+    }
+   ],
+   "new": [
+    {
+     "k": "position",
+     "obj": "ball",
+     "hide": true,
+     "spot": "under"
+    },
+    {
+     "k": "placescene",
+     "scene": "table",
+     "items": [
+      [
+       "ball",
+       "under",
+       "table"
+      ]
+     ],
+     "ask": "under",
+     "hide": true
+    }
+   ],
+   "why": [
+    "Position word from the problem: under."
+   ],
+   "ctx": "uot;hide&quot;: true}]\"></div><h5>Teacher words</h5><p>“Under means below.”</p></details>"
   }
  ],
  "pk-talk-about-time": [
@@ -14337,6 +14741,84 @@
    ],
    "why": [
     "Position scene has no left or right, and a question ask does nothing."
+   ],
+   "ctx": "\"></div><h5>Teacher words</h5><p>“The circle is on the left of the square.”</p></details>"
+  },
+  {
+   "q": "upgrade-18dec g1-describe-movement#0",
+   "old": [
+    {
+     "k": "position",
+     "obj": "ball"
+    }
+   ],
+   "new": [
+    {
+     "k": "placescene",
+     "scene": "classroom",
+     "items": [
+      [
+       "circle",
+       "left of",
+       "square"
+      ]
+     ],
+     "ask": "left",
+     "hide": true
+    },
+    {
+     "k": "position",
+     "obj": "ball"
+    }
+   ],
+   "why": [
+    "Position scene has left and right now: the circle is on the left of the square."
+   ],
+   "ctx": "\"></div><h5>Teacher words</h5><p>“The circle is on the left of the square.”</p></details>"
+  },
+  {
+   "q": "audit-18dec position",
+   "old": [
+    {
+     "k": "placescene",
+     "scene": "classroom",
+     "items": [
+      [
+       "circle",
+       "left of",
+       "square"
+      ]
+     ],
+     "ask": "left",
+     "hide": true
+    },
+    {
+     "k": "position",
+     "obj": "ball"
+    }
+   ],
+   "new": [
+    {
+     "k": "placescene",
+     "scene": "classroom",
+     "items": [
+      [
+       "circle",
+       "left of",
+       "square"
+      ]
+     ],
+     "ask": "left",
+     "hide": true
+    },
+    {
+     "k": "position",
+     "obj": "ball",
+     "spot": "on"
+    }
+   ],
+   "why": [
+    "Position word from the problem: on."
    ],
    "ctx": "\"></div><h5>Teacher words</h5><p>“The circle is on the left of the square.”</p></details>"
   }
@@ -16909,6 +17391,54 @@
     "fix numbers: Drop: no tool draws stones or sticks; patternmaker always ends on a full repeat. Other ★ tools stay.",
     "drop patternmaker: its first ? is the A shape; this answer is the B item."
    ]
+  },
+  {
+   "q": "audit-18dec position",
+   "old": [
+    {
+     "k": "position",
+     "obj": "ball",
+     "hide": true
+    },
+    {
+     "k": "placescene",
+     "scene": "table",
+     "items": [
+      [
+       "ball",
+       "under",
+       "table"
+      ]
+     ],
+     "ask": "under",
+     "hide": true
+    }
+   ],
+   "new": [
+    {
+     "k": "position",
+     "obj": "ball",
+     "hide": true,
+     "spot": "under"
+    },
+    {
+     "k": "placescene",
+     "scene": "table",
+     "items": [
+      [
+       "ball",
+       "under",
+       "table"
+      ]
+     ],
+     "ask": "under",
+     "hide": true
+    }
+   ],
+   "why": [
+    "Position word from the problem: under."
+   ],
+   "ctx": "uot;hide&quot;: true}]\"></div><h5>Teacher words</h5><p>“Under means below.”</p></details>"
   }
  ],
  "g1-make-patterns-with-2d-and-3d-shapes": [
@@ -20838,6 +21368,498 @@
     "Cat is behind the box: hidden from the front, seen from the back."
    ],
    "ctx": " true}}\"></div><h5>Teacher words</h5><p>“If I move, now I can see the cat.”</p></details>"
+  },
+  {
+   "q": "audit-18dec position",
+   "old": [
+    {
+     "k": "position",
+     "obj": "ball",
+     "hide": true
+    },
+    {
+     "k": "topview",
+     "items": [
+      [
+       1,
+       1,
+       "box"
+      ],
+      [
+       2,
+       1,
+       "ball"
+      ]
+     ],
+     "cols": 3,
+     "rows": 3,
+     "view": "side",
+     "from": "front",
+     "words": true
+    }
+   ],
+   "new": [
+    {
+     "k": "position",
+     "obj": "ball",
+     "hide": true,
+     "spot": "next to"
+    },
+    {
+     "k": "topview",
+     "items": [
+      [
+       1,
+       1,
+       "box"
+      ],
+      [
+       2,
+       1,
+       "ball"
+      ]
+     ],
+     "cols": 3,
+     "rows": 3,
+     "view": "side",
+     "from": "front",
+     "words": true
+    }
+   ],
+   "why": [
+    "Position word from the problem: next to."
+   ],
+   "ctx": "}}\"></div><h5>Teacher words</h5><p>“Next to means at the side, not on top.”</p></details>"
+  },
+  {
+   "q": "audit-18dec position",
+   "old": [
+    {
+     "k": "topview",
+     "items": [
+      [
+       1,
+       1,
+       "tree"
+      ],
+      [
+       1,
+       0,
+       "bird"
+      ]
+     ],
+     "cols": 3,
+     "rows": 3,
+     "view": "side",
+     "from": "front",
+     "words": true
+    },
+    {
+     "k": "topview",
+     "items": [
+      [
+       1,
+       1,
+       "tree"
+      ],
+      [
+       1,
+       0,
+       "bird"
+      ]
+     ],
+     "cols": 3,
+     "rows": 3,
+     "view": "side",
+     "from": "back",
+     "words": true
+    },
+    {
+     "k": "position",
+     "obj": "teddy",
+     "hide": true
+    }
+   ],
+   "new": [
+    {
+     "k": "topview",
+     "items": [
+      [
+       1,
+       1,
+       "tree"
+      ],
+      [
+       1,
+       0,
+       "bird"
+      ]
+     ],
+     "cols": 3,
+     "rows": 3,
+     "view": "side",
+     "from": "front",
+     "words": true
+    },
+    {
+     "k": "topview",
+     "items": [
+      [
+       1,
+       1,
+       "tree"
+      ],
+      [
+       1,
+       0,
+       "bird"
+      ]
+     ],
+     "cols": 3,
+     "rows": 3,
+     "view": "side",
+     "from": "back",
+     "words": true
+    },
+    {
+     "k": "position",
+     "obj": "teddy",
+     "hide": true,
+     "spot": "in"
+    }
+   ],
+   "why": [
+    "Position word from the problem: in."
+   ],
+   "ctx": "</div><h5>Teacher words</h5><p>“The bird is still there. The tree hides it.”</p></details>"
+  },
+  {
+   "q": "audit-18dec position",
+   "old": [
+    {
+     "k": "topview",
+     "items": [
+      [
+       1,
+       1,
+       "log"
+      ],
+      [
+       1,
+       0,
+       "cow"
+      ]
+     ],
+     "cols": 3,
+     "rows": 3,
+     "view": "side",
+     "from": "front",
+     "words": true
+    },
+    {
+     "k": "topview",
+     "items": [
+      [
+       1,
+       1,
+       "log"
+      ],
+      [
+       1,
+       0,
+       "cow"
+      ]
+     ],
+     "cols": 3,
+     "rows": 3,
+     "view": "side",
+     "from": "back",
+     "words": true
+    },
+    {
+     "k": "position",
+     "obj": "teddy",
+     "hide": true
+    }
+   ],
+   "new": [
+    {
+     "k": "topview",
+     "items": [
+      [
+       1,
+       1,
+       "log"
+      ],
+      [
+       1,
+       0,
+       "cow"
+      ]
+     ],
+     "cols": 3,
+     "rows": 3,
+     "view": "side",
+     "from": "front",
+     "words": true
+    },
+    {
+     "k": "topview",
+     "items": [
+      [
+       1,
+       1,
+       "log"
+      ],
+      [
+       1,
+       0,
+       "cow"
+      ]
+     ],
+     "cols": 3,
+     "rows": 3,
+     "view": "side",
+     "from": "back",
+     "words": true
+    },
+    {
+     "k": "position",
+     "obj": "teddy",
+     "hide": true,
+     "spot": "behind"
+    }
+   ],
+   "why": [
+    "Position word from the problem: behind."
+   ],
+   "ctx": "5>Teacher words</h5><p>“You are both right. You look from different places.”</p></details>"
+  },
+  {
+   "q": "audit-18dec position",
+   "old": [
+    {
+     "k": "topview",
+     "items": [
+      [
+       1,
+       1,
+       "box"
+      ],
+      [
+       1,
+       2,
+       "cat"
+      ]
+     ],
+     "cols": 3,
+     "rows": 3,
+     "view": "side",
+     "from": "front",
+     "words": true
+    },
+    {
+     "k": "topview",
+     "items": [
+      [
+       1,
+       1,
+       "box"
+      ],
+      [
+       1,
+       2,
+       "cat"
+      ]
+     ],
+     "cols": 3,
+     "rows": 3,
+     "view": "side",
+     "from": "back",
+     "words": true
+    },
+    {
+     "k": "position",
+     "obj": "teddy",
+     "hide": true
+    }
+   ],
+   "new": [
+    {
+     "k": "topview",
+     "items": [
+      [
+       1,
+       1,
+       "box"
+      ],
+      [
+       1,
+       2,
+       "cat"
+      ]
+     ],
+     "cols": 3,
+     "rows": 3,
+     "view": "side",
+     "from": "front",
+     "words": true
+    },
+    {
+     "k": "topview",
+     "items": [
+      [
+       1,
+       1,
+       "box"
+      ],
+      [
+       1,
+       2,
+       "cat"
+      ]
+     ],
+     "cols": 3,
+     "rows": 3,
+     "view": "side",
+     "from": "back",
+     "words": true
+    },
+    {
+     "k": "position",
+     "obj": "teddy",
+     "hide": true,
+     "spot": "in"
+    }
+   ],
+   "why": [
+    "Position word from the problem: in."
+   ],
+   "ctx": " true}}\"></div><h5>Teacher words</h5><p>“If I move, now I can see the cat.”</p></details>"
+  },
+  {
+   "q": "audit-18dec position",
+   "old": [
+    {
+     "k": "position",
+     "obj": "teddy",
+     "hide": true
+    },
+    {
+     "k": "topview",
+     "items": [
+      [
+       1,
+       1,
+       "log"
+      ],
+      [
+       1,
+       0,
+       "teddy"
+      ]
+     ],
+     "cols": 3,
+     "rows": 3,
+     "view": "side",
+     "from": "front",
+     "words": true
+    }
+   ],
+   "new": [
+    {
+     "k": "position",
+     "obj": "teddy",
+     "hide": true,
+     "spot": "in front of"
+    },
+    {
+     "k": "topview",
+     "items": [
+      [
+       1,
+       1,
+       "log"
+      ],
+      [
+       1,
+       0,
+       "teddy"
+      ]
+     ],
+     "cols": 3,
+     "rows": 3,
+     "view": "side",
+     "from": "front",
+     "words": true
+    }
+   ],
+   "why": [
+    "Position word from the problem: in front of."
+   ],
+   "ctx": "ords</h5><p>“In front of: nothing is in the way, so I see all of the teddy.”</p></details>"
+  },
+  {
+   "q": "audit-18dec position",
+   "old": [
+    {
+     "k": "topview",
+     "items": [
+      [
+       1,
+       1,
+       "box"
+      ],
+      [
+       1,
+       0,
+       "ball"
+      ]
+     ],
+     "cols": 3,
+     "rows": 3,
+     "view": "side",
+     "from": "back",
+     "words": true
+    },
+    {
+     "k": "position",
+     "obj": "ball",
+     "hide": true
+    }
+   ],
+   "new": [
+    {
+     "k": "topview",
+     "items": [
+      [
+       1,
+       1,
+       "box"
+      ],
+      [
+       1,
+       0,
+       "ball"
+      ]
+     ],
+     "cols": 3,
+     "rows": 3,
+     "view": "side",
+     "from": "back",
+     "words": true
+    },
+    {
+     "k": "position",
+     "obj": "ball",
+     "hide": true,
+     "spot": "in"
+    }
+   ],
+   "why": [
+    "Position word from the problem: in."
+   ],
+   "ctx": "h5><p>“The box is in the way on one side. From the back I can see the ball.”</p></details>"
   }
  ],
  "g1-language-of-position": [
@@ -22206,6 +23228,286 @@
     "Left, right, middle, between, shelves or a grid: the Position scene has no left/right or row words and this set-up had no things; the other tools show it."
    ],
    "ctx": "s</h5><p>“Between needs 2 things. The ball is between the book and the can.”</p></details>"
+  },
+  {
+   "q": "audit-18dec position",
+   "old": [
+    {
+     "k": "position",
+     "obj": "teddy"
+    },
+    {
+     "k": "placescene",
+     "scene": "table",
+     "items": [
+      [
+       "cat",
+       "under",
+       "table"
+      ]
+     ],
+     "ask": "under",
+     "hide": true
+    }
+   ],
+   "new": [
+    {
+     "k": "position",
+     "obj": "teddy",
+     "spot": "under"
+    },
+    {
+     "k": "placescene",
+     "scene": "table",
+     "items": [
+      [
+       "cat",
+       "under",
+       "table"
+      ]
+     ],
+     "ask": "under",
+     "hide": true
+    }
+   ],
+   "why": [
+    "Position word from the problem: under."
+   ],
+   "ctx": "e}}\"></div><h5>Teacher words</h5><p>“Under means lower than the table top.”</p></details>"
+  },
+  {
+   "q": "audit-18dec position",
+   "old": [
+    {
+     "k": "position",
+     "obj": "ball"
+    },
+    {
+     "k": "gridmap",
+     "cols": 1,
+     "rows": 2,
+     "items": [
+      [
+       0,
+       1,
+       "book"
+      ],
+      [
+       0,
+       0,
+       "ball"
+      ]
+     ],
+     "char": "none"
+    }
+   ],
+   "new": [
+    {
+     "k": "position",
+     "obj": "ball",
+     "spot": "above"
+    },
+    {
+     "k": "gridmap",
+     "cols": 1,
+     "rows": 2,
+     "items": [
+      [
+       0,
+       1,
+       "book"
+      ],
+      [
+       0,
+       0,
+       "ball"
+      ]
+     ],
+     "char": "none"
+    }
+   ],
+   "why": [
+    "Position word from the problem: above."
+   ],
+   "ctx": "h5><p>“Higher up is above. Lower down is below. The book is above the ball.”</p></details>"
+  },
+  {
+   "q": "audit-18dec position",
+   "old": [
+    {
+     "k": "position",
+     "obj": "apple"
+    },
+    {
+     "k": "gridmap",
+     "cols": 2,
+     "rows": 1,
+     "items": [
+      [
+       0,
+       0,
+       "pear"
+      ],
+      [
+       1,
+       0,
+       "ball"
+      ]
+     ],
+     "char": "none"
+    }
+   ],
+   "new": [
+    {
+     "k": "position",
+     "obj": "apple",
+     "spot": "on"
+    },
+    {
+     "k": "gridmap",
+     "cols": 2,
+     "rows": 1,
+     "items": [
+      [
+       0,
+       0,
+       "pear"
+      ],
+      [
+       1,
+       0,
+       "ball"
+      ]
+     ],
+     "char": "none"
+    }
+   ],
+   "why": [
+    "Position word from the problem: on."
+   ],
+   "ctx": "<p>“Left and right are from our hands. The pear is to the left of the ball.”</p></details>"
+  },
+  {
+   "q": "audit-18dec position",
+   "old": [
+    {
+     "k": "position",
+     "obj": "apple"
+    },
+    {
+     "k": "gridmap",
+     "cols": 3,
+     "rows": 1,
+     "items": [
+      [
+       0,
+       0,
+       "apple"
+      ],
+      [
+       1,
+       0,
+       "ball"
+      ],
+      [
+       2,
+       0,
+       "car"
+      ]
+     ],
+     "char": "none"
+    }
+   ],
+   "new": [
+    {
+     "k": "position",
+     "obj": "apple",
+     "spot": "on"
+    },
+    {
+     "k": "gridmap",
+     "cols": 3,
+     "rows": 1,
+     "items": [
+      [
+       0,
+       0,
+       "apple"
+      ],
+      [
+       1,
+       0,
+       "ball"
+      ],
+      [
+       2,
+       0,
+       "car"
+      ]
+     ],
+     "char": "none"
+    }
+   ],
+   "why": [
+    "Position word from the problem: on."
+   ],
+   "ctx": "p>“Left and right are from our hands. The apple is to the left of the ball.”</p></details>"
+  },
+  {
+   "q": "audit-18dec position",
+   "old": [
+    {
+     "k": "position",
+     "obj": "ball"
+    },
+    {
+     "k": "gridmap",
+     "cols": 1,
+     "rows": 2,
+     "items": [
+      [
+       0,
+       1,
+       "cat"
+      ],
+      [
+       0,
+       0,
+       "dog"
+      ]
+     ],
+     "char": "none"
+    }
+   ],
+   "new": [
+    {
+     "k": "position",
+     "obj": "ball",
+     "spot": "above"
+    },
+    {
+     "k": "gridmap",
+     "cols": 1,
+     "rows": 2,
+     "items": [
+      [
+       0,
+       1,
+       "cat"
+      ],
+      [
+       0,
+       0,
+       "dog"
+      ]
+     ],
+     "char": "none"
+    }
+   ],
+   "why": [
+    "Position word from the problem: above."
+   ],
+   "ctx": "</h5><p>“Higher up is above. Lower down is below. The cat is above the dog.”</p></details>"
   }
  ],
  "pk-explain-shape-arrangements": [
@@ -22594,6 +23896,64 @@
     "Square below the triangle and next to the rectangle (2 ways); ask \"where\" found no answer, now asks both words. Shape picture kept."
    ],
    "ctx": "ords</h5><p>“The square is below the triangle. It is next to the rectangle.”</p></details>"
+  },
+  {
+   "q": "audit-18dec position",
+   "old": [
+    {
+     "k": "position",
+     "obj": "ball",
+     "hide": true
+    },
+    {
+     "k": "placescene",
+     "scene": "table",
+     "items": [
+      [
+       "ball",
+       "on",
+       "box"
+      ],
+      [
+       "ball",
+       "in front of",
+       "box"
+      ]
+     ],
+     "ask": "on",
+     "hide": true
+    }
+   ],
+   "new": [
+    {
+     "k": "position",
+     "obj": "ball",
+     "hide": true,
+     "spot": "on"
+    },
+    {
+     "k": "placescene",
+     "scene": "table",
+     "items": [
+      [
+       "ball",
+       "on",
+       "box"
+      ],
+      [
+       "ball",
+       "in front of",
+       "box"
+      ]
+     ],
+     "ask": "on",
+     "hide": true
+    }
+   ],
+   "why": [
+    "Position word from the problem: on."
+   ],
+   "ctx": "</div><h5>Teacher words</h5><p>“The ball is on top of the box, so it is on.”</p></details>"
   }
  ],
  "g5-line-graphs": [
@@ -24359,6 +25719,162 @@
     "Pour cannot show half, nearly empty, ordering, 4 glasses or these containers."
    ],
    "ctx": "></div><h5>Teacher words</h5><p>“Taller is not always more. Pour to check.”</p></details>"
+  },
+  {
+   "q": "upgrade-18dec g1-compare-volume-and-capacity#6",
+   "old": [
+    {
+     "k": "jug",
+     "scale": false,
+     "jugs": [
+      0.3,
+      0.7
+     ]
+    },
+    {
+     "k": "pour",
+     "containers": [
+      "glass",
+      "glass"
+     ],
+     "levels": [
+      0.3,
+      0.7
+     ],
+     "mode": "pour"
+    }
+   ],
+   "new": [
+    {
+     "k": "jug",
+     "scale": false,
+     "jugs": [
+      0.3,
+      0.7
+     ]
+    },
+    {
+     "k": "pour",
+     "containers": [
+      "glass",
+      "glass"
+     ],
+     "levels": [
+      0.3,
+      0.7
+     ],
+     "mode": "pour",
+     "ask": "less"
+    }
+   ],
+   "why": [
+    "A has less water: Show me asks which has less."
+   ],
+   "ctx": "anned&quot;: true}}\"></div><h5>Teacher words</h5><p>“A has less. A &lt; B.”</p></details>"
+  },
+  {
+   "q": "upgrade-18dec g1-compare-volume-and-capacity#12",
+   "old": [
+    {
+     "k": "jug",
+     "scale": false,
+     "jugs": [
+      0.3,
+      0.8
+     ]
+    },
+    {
+     "k": "pour",
+     "containers": [
+      "glass",
+      "glass"
+     ],
+     "levels": [
+      0.3,
+      0.8
+     ],
+     "mode": "pour"
+    }
+   ],
+   "new": [
+    {
+     "k": "jug",
+     "scale": false,
+     "jugs": [
+      0.3,
+      0.8
+     ]
+    },
+    {
+     "k": "pour",
+     "containers": [
+      "glass",
+      "glass"
+     ],
+     "levels": [
+      0.3,
+      0.8
+     ],
+     "mode": "pour",
+     "ask": "less"
+    }
+   ],
+   "why": [
+    "A has less water: Show me asks which has less."
+   ],
+   "ctx": "quot;: [0.3, 0.8]}]\"></div><h5>Teacher words</h5><p>“A has less. A &lt; B.”</p></details>"
+  },
+  {
+   "q": "upgrade-18dec g1-compare-volume-and-capacity#15",
+   "old": [
+    {
+     "k": "jug",
+     "scale": false,
+     "jugs": [
+      0.2,
+      0.6
+     ]
+    },
+    {
+     "k": "pour",
+     "containers": [
+      "glass",
+      "glass"
+     ],
+     "levels": [
+      0.2,
+      0.6
+     ],
+     "mode": "pour"
+    }
+   ],
+   "new": [
+    {
+     "k": "jug",
+     "scale": false,
+     "jugs": [
+      0.2,
+      0.6
+     ]
+    },
+    {
+     "k": "pour",
+     "containers": [
+      "glass",
+      "glass"
+     ],
+     "levels": [
+      0.2,
+      0.6
+     ],
+     "mode": "pour",
+     "ask": "less"
+    }
+   ],
+   "why": [
+    "A has less water: Show me asks which has less."
+   ],
+   "ctx": ": [0.2, 0.6]}]\"></div><h5>Teacher words</h5><p>“A is lower, so A has less.”</p></details>"
   }
  ],
  "g1-compose-and-recompose-shapes": [
@@ -25227,6 +26743,38 @@
     "Position scene has no left or right, and a question ask does nothing."
    ],
    "ctx": "quot;: &quot;turns&quot;}]\"></div><h5>Teacher words</h5><p>“B points left.”</p></details>"
+  },
+  {
+   "q": "upgrade-18dec g1-describe-movement-and-turns#0",
+   "old": [
+    {
+     "k": "position",
+     "obj": "ball"
+    }
+   ],
+   "new": [
+    {
+     "k": "placescene",
+     "scene": "classroom",
+     "items": [
+      [
+       "star",
+       "left of",
+       "tree"
+      ]
+     ],
+     "ask": "left",
+     "hide": true
+    },
+    {
+     "k": "position",
+     "obj": "ball"
+    }
+   ],
+   "why": [
+    "Position scene has left and right now: the star is left of the tree."
+   ],
+   "ctx": "ot;: true}}\"></div><h5>Teacher words</h5><p>“The star is left of the tree.”</p></details>"
   }
  ],
  "g1-describe-turns": [
@@ -25252,6 +26800,38 @@
    ],
    "why": [
     "Position scene has no left or right, and a question ask does nothing."
+   ],
+   "ctx": "rue}}\"></div><h5>Teacher words</h5><p>“The pencil is left of the lollipop.”</p></details>"
+  },
+  {
+   "q": "upgrade-18dec g1-describe-turns#0",
+   "old": [
+    {
+     "k": "position",
+     "obj": "cup"
+    }
+   ],
+   "new": [
+    {
+     "k": "placescene",
+     "scene": "classroom",
+     "items": [
+      [
+       "pencil",
+       "left of",
+       "lollipop"
+      ]
+     ],
+     "ask": "left",
+     "hide": true
+    },
+    {
+     "k": "position",
+     "obj": "cup"
+    }
+   ],
+   "why": [
+    "Position scene has left and right now: the pencil is left of the lollipop."
    ],
    "ctx": "rue}}\"></div><h5>Teacher words</h5><p>“The pencil is left of the lollipop.”</p></details>"
   }
@@ -30357,6 +31937,266 @@
     "A fills with 4 cups."
    ],
    "ctx": "><h5>Teacher words</h5><p>“The same capacity means the same number of cups.”</p></details>"
+  },
+  {
+   "q": "upgrade-18dec k-compare-capacity#5",
+   "old": [
+    {
+     "k": "pour",
+     "containers": [
+      "bottle",
+      "jug"
+     ],
+     "mode": "scoops",
+     "holds": [
+      4,
+      6
+     ],
+     "scoop": "cup"
+    },
+    {
+     "k": "compare",
+     "a": 4,
+     "b": 6
+    },
+    {
+     "k": "cube",
+     "towers": [
+      4,
+      6
+     ]
+    }
+   ],
+   "new": [
+    {
+     "k": "pour",
+     "containers": [
+      "bottle",
+      "jug"
+     ],
+     "mode": "scoops",
+     "holds": [
+      4,
+      6
+     ],
+     "scoop": "cup",
+     "ask": "less"
+    },
+    {
+     "k": "compare",
+     "a": 4,
+     "b": 6
+    },
+    {
+     "k": "cube",
+     "towers": [
+      4,
+      6
+     ]
+    }
+   ],
+   "why": [
+    "The problem says 4 is less than 6: Show me asks which holds less."
+   ],
+   "ctx": "div><h5>Teacher words</h5><p>“The mug holds less than the bucket: 4 &lt; 6.”</p></details>"
+  },
+  {
+   "q": "upgrade-18dec k-compare-capacity#6",
+   "old": [
+    {
+     "k": "pour",
+     "containers": [
+      "bottle",
+      "jug"
+     ],
+     "mode": "scoops",
+     "holds": [
+      2,
+      5
+     ],
+     "scoop": "cup"
+    },
+    {
+     "k": "jug",
+     "scale": false,
+     "jugs": [
+      0.3,
+      0.9
+     ]
+    },
+    {
+     "k": "cube",
+     "towers": [
+      3,
+      9
+     ]
+    }
+   ],
+   "new": [
+    {
+     "k": "pour",
+     "containers": [
+      "bottle",
+      "jug"
+     ],
+     "mode": "scoops",
+     "holds": [
+      2,
+      5
+     ],
+     "scoop": "cup",
+     "ask": "less"
+    },
+    {
+     "k": "jug",
+     "scale": false,
+     "jugs": [
+      0.3,
+      0.9
+     ]
+    },
+    {
+     "k": "cube",
+     "towers": [
+      3,
+      9
+     ]
+    }
+   ],
+   "why": [
+    "Circle the smaller capacity: Show me asks which holds less."
+   ],
+   "ctx": "0.9]}]\"></div><h5>Teacher words</h5><p>“Smaller capacity means fewer cups.”</p></details>"
+  },
+  {
+   "q": "upgrade-18dec k-compare-capacity#10",
+   "old": [
+    {
+     "k": "pour",
+     "containers": [
+      "tall",
+      "wide"
+     ],
+     "mode": "scoops",
+     "holds": [
+      4,
+      2
+     ],
+     "scoop": "cup"
+    },
+    {
+     "k": "jug",
+     "scale": false,
+     "jugs": [
+      0.8,
+      0.4
+     ]
+    },
+    {
+     "k": "cube",
+     "towers": [
+      8,
+      4
+     ]
+    }
+   ],
+   "new": [
+    {
+     "k": "pour",
+     "containers": [
+      "tall",
+      "wide"
+     ],
+     "mode": "scoops",
+     "holds": [
+      4,
+      2
+     ],
+     "scoop": "cup",
+     "ask": "less"
+    },
+    {
+     "k": "jug",
+     "scale": false,
+     "jugs": [
+      0.8,
+      0.4
+     ]
+    },
+    {
+     "k": "cube",
+     "towers": [
+      8,
+      4
+     ]
+    }
+   ],
+   "why": [
+    "Circle the smaller capacity: Show me asks which holds less."
+   ],
+   "ctx": "0.8, 0.4]}]\"></div><h5>Teacher words</h5><p>“Smaller capacity: fewer cups.”</p></details>"
+  },
+  {
+   "q": "upgrade-18dec k-compare-capacity#12",
+   "old": [
+    {
+     "k": "pour",
+     "containers": [
+      "bottle",
+      "jug"
+     ],
+     "mode": "scoops",
+     "holds": [
+      3,
+      6
+     ],
+     "scoop": "cup"
+    },
+    {
+     "k": "compare",
+     "a": 3,
+     "b": 6
+    },
+    {
+     "k": "cube",
+     "towers": [
+      3,
+      6
+     ]
+    }
+   ],
+   "new": [
+    {
+     "k": "pour",
+     "containers": [
+      "bottle",
+      "jug"
+     ],
+     "mode": "scoops",
+     "holds": [
+      3,
+      6
+     ],
+     "scoop": "cup",
+     "ask": "less"
+    },
+    {
+     "k": "compare",
+     "a": 3,
+     "b": 6
+    },
+    {
+     "k": "cube",
+     "towers": [
+      3,
+      6
+     ]
+    }
+   ],
+   "why": [
+    "The problem says 3 is less than 6: Show me asks which holds less."
+   ],
+   "ctx": " [0.8, 0.3]}]\"></div><h5>Teacher words</h5><p>“3 cups is less than 6 cups.”</p></details>"
   }
  ],
  "k-full-and-empty": [
@@ -31417,6 +33257,93 @@
    ],
    "why": [
     "The tool has no minus sign; the hidden whole balances the parts 2 + 5."
+   ],
+   "ctx": "]}]\"></div><h5>Teacher words</h5><p>“The box is the whole. 2 and 5 make 7.”</p></details>"
+  },
+  {
+   "q": "upgrade-18dec k-missing-number-problems#2",
+   "old": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 10,
+     "step": 1,
+     "labels": "all",
+     "marks": [
+      7
+     ],
+     "jumps": [
+      [
+       7,
+       6,
+       ""
+      ],
+      [
+       6,
+       5,
+       ""
+      ]
+     ]
+    },
+    {
+     "k": "partwhole",
+     "whole": "?",
+     "parts": [
+      2,
+      5
+     ],
+     "answer": 7
+    },
+    {
+     "k": "equationbalance",
+     "left": "?",
+     "right": "2 + 5",
+     "show": "cubes",
+     "answer": 7
+    }
+   ],
+   "new": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 10,
+     "step": 1,
+     "labels": "all",
+     "marks": [
+      7
+     ],
+     "jumps": [
+      [
+       7,
+       6,
+       ""
+      ],
+      [
+       6,
+       5,
+       ""
+      ]
+     ]
+    },
+    {
+     "k": "partwhole",
+     "whole": "?",
+     "parts": [
+      2,
+      5
+     ],
+     "answer": 7
+    },
+    {
+     "k": "equationbalance",
+     "left": "? − 2",
+     "right": "5",
+     "show": "cubes",
+     "answer": 7
+    }
+   ],
+   "why": [
+    "The balance can take away now (18 Dec upgrade): the problem's own subtraction."
    ],
    "ctx": "]}]\"></div><h5>Teacher words</h5><p>“The box is the whole. 2 and 5 make 7.”</p></details>"
   }
@@ -32771,6 +34698,112 @@
     "The balance has no minus sign, so this set-up breaks."
    ],
    "ctx": "5><p>“Wafa has the right numbers in the wrong order. The whole comes first.”</p></details>"
+  },
+  {
+   "q": "upgrade-18dec k-subtraction-find-a-part#0",
+   "old": [
+    {
+     "k": "partwhole",
+     "whole": 5,
+     "parts": [
+      2,
+      3
+     ]
+    },
+    {
+     "k": "barmodel",
+     "mode": "partwhole",
+     "whole": 5,
+     "parts": [
+      2,
+      "?"
+     ],
+     "answer": 3
+    }
+   ],
+   "new": [
+    {
+     "k": "partwhole",
+     "whole": 5,
+     "parts": [
+      2,
+      3
+     ]
+    },
+    {
+     "k": "barmodel",
+     "mode": "partwhole",
+     "whole": 5,
+     "parts": [
+      2,
+      "?"
+     ],
+     "answer": 3
+    },
+    {
+     "k": "equationbalance",
+     "left": "2 − 5",
+     "right": "3",
+     "show": "numbers"
+    }
+   ],
+   "why": [
+    "The balance shows 2 − 5 does not work: the whole goes first."
+   ],
+   "ctx": "v><h5>Teacher words</h5><p>“We start with the whole. The whole comes first.”</p></details>"
+  },
+  {
+   "q": "upgrade-18dec k-subtraction-find-a-part#1",
+   "old": [
+    {
+     "k": "partwhole",
+     "whole": 5,
+     "parts": [
+      2,
+      3
+     ]
+    },
+    {
+     "k": "barmodel",
+     "mode": "partwhole",
+     "whole": 5,
+     "parts": [
+      2,
+      "?"
+     ],
+     "answer": 3
+    }
+   ],
+   "new": [
+    {
+     "k": "partwhole",
+     "whole": 5,
+     "parts": [
+      2,
+      3
+     ]
+    },
+    {
+     "k": "barmodel",
+     "mode": "partwhole",
+     "whole": 5,
+     "parts": [
+      2,
+      "?"
+     ],
+     "answer": 3
+    },
+    {
+     "k": "equationbalance",
+     "left": "2 − 5",
+     "right": "3",
+     "show": "numbers"
+    }
+   ],
+   "why": [
+    "The balance shows 2 − 5 does not work: the whole goes first."
+   ],
+   "ctx": "5><p>“Wafa has the right numbers in the wrong order. The whole comes first.”</p></details>"
   }
  ],
  "k-subtraction-take-away-how-many-left": [
@@ -32859,6 +34892,92 @@
     "The balance has no minus sign, so this set-up breaks."
    ],
    "ctx": "/h5><p>“We start with the whole. Tariq started with 3, so Tariq is not right.”</p></details>"
+  },
+  {
+   "q": "upgrade-18dec k-subtraction-take-away-how-many-left#0",
+   "old": [
+    {
+     "k": "partwhole",
+     "whole": 7,
+     "parts": [
+      3,
+      "?"
+     ],
+     "answer": 4
+    },
+    {
+     "k": "tenframe",
+     "count": 7
+    }
+   ],
+   "new": [
+    {
+     "k": "partwhole",
+     "whole": 7,
+     "parts": [
+      3,
+      "?"
+     ],
+     "answer": 4
+    },
+    {
+     "k": "equationbalance",
+     "left": "3 − 7",
+     "right": "4",
+     "show": "numbers"
+    },
+    {
+     "k": "tenframe",
+     "count": 7
+    }
+   ],
+   "why": [
+    "The balance shows 3 − 7 does not work: the whole goes first."
+   ],
+   "ctx": "acher words</h5><p>“Rashid started with 3. The whole, 7, goes first. False.”</p></details>"
+  },
+  {
+   "q": "upgrade-18dec k-subtraction-take-away-how-many-left#1",
+   "old": [
+    {
+     "k": "partwhole",
+     "whole": 8,
+     "parts": [
+      3,
+      "?"
+     ],
+     "answer": 5
+    },
+    {
+     "k": "tenframe",
+     "count": 8
+    }
+   ],
+   "new": [
+    {
+     "k": "partwhole",
+     "whole": 8,
+     "parts": [
+      3,
+      "?"
+     ],
+     "answer": 5
+    },
+    {
+     "k": "equationbalance",
+     "left": "3 − 8",
+     "right": "5",
+     "show": "numbers"
+    },
+    {
+     "k": "tenframe",
+     "count": 8
+    }
+   ],
+   "why": [
+    "The balance shows 3 − 8 does not work: the whole goes first."
+   ],
+   "ctx": "/h5><p>“We start with the whole. Tariq started with 3, so Tariq is not right.”</p></details>"
   }
  ],
  "k-subtraction-take-away-cross-out-how-many-left": [
@@ -32914,6 +35033,61 @@
    ],
    "why": [
     "The balance has no minus sign, so this set-up breaks."
+   ],
+   "ctx": "></div><h5>Teacher words</h5><p>“Take away means fewer. 5 are left, not 9.”</p></details>"
+  },
+  {
+   "q": "upgrade-18dec k-subtraction-take-away-cross-out-how-many-left#0",
+   "old": [
+    {
+     "k": "objects",
+     "items": [
+      {
+       "kind": "car",
+       "n": 7
+      }
+     ]
+    },
+    {
+     "k": "storymat",
+     "scene": "park",
+     "item": "car",
+     "start": 7,
+     "change": 2,
+     "action": "leave",
+     "show": "sentence",
+     "answer": 5
+    }
+   ],
+   "new": [
+    {
+     "k": "objects",
+     "items": [
+      {
+       "kind": "car",
+       "n": 7
+      }
+     ]
+    },
+    {
+     "k": "storymat",
+     "scene": "park",
+     "item": "car",
+     "start": 7,
+     "change": 2,
+     "action": "leave",
+     "show": "sentence",
+     "answer": 5
+    },
+    {
+     "k": "equationbalance",
+     "left": "7 − 2",
+     "right": "9",
+     "show": "cubes"
+    }
+   ],
+   "why": [
+    "7 take away 2 is 5, not 9: the balance tips."
    ],
    "ctx": "></div><h5>Teacher words</h5><p>“Take away means fewer. 5 are left, not 9.”</p></details>"
   }
@@ -33043,6 +35217,133 @@
    ],
    "why": [
     "The tool has no minus sign; the hidden start balances 5 + 4."
+   ],
+   "ctx": "eacher words</h5><p>“We landed on 4 after 5 jumps back, so we started on 9.”</p></details>"
+  },
+  {
+   "q": "upgrade-18dec k-subtraction-on-a-number-line#0",
+   "old": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 10,
+     "step": 1,
+     "labels": "all",
+     "marks": [
+      4,
+      {
+       "at": 9,
+       "show": "?",
+       "answer": 9
+      }
+     ],
+     "jumps": [
+      [
+       4,
+       5,
+       ""
+      ],
+      [
+       5,
+       6,
+       ""
+      ],
+      [
+       6,
+       7,
+       ""
+      ],
+      [
+       7,
+       8,
+       ""
+      ],
+      [
+       8,
+       9,
+       ""
+      ]
+     ]
+    },
+    {
+     "k": "partwhole",
+     "whole": "?",
+     "parts": [
+      5,
+      4
+     ],
+     "answer": 9
+    },
+    {
+     "k": "equationbalance",
+     "left": "?",
+     "right": "5 + 4",
+     "show": "cubes",
+     "answer": 9
+    }
+   ],
+   "new": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 10,
+     "step": 1,
+     "labels": "all",
+     "marks": [
+      4,
+      {
+       "at": 9,
+       "show": "?",
+       "answer": 9
+      }
+     ],
+     "jumps": [
+      [
+       4,
+       5,
+       ""
+      ],
+      [
+       5,
+       6,
+       ""
+      ],
+      [
+       6,
+       7,
+       ""
+      ],
+      [
+       7,
+       8,
+       ""
+      ],
+      [
+       8,
+       9,
+       ""
+      ]
+     ]
+    },
+    {
+     "k": "partwhole",
+     "whole": "?",
+     "parts": [
+      5,
+      4
+     ],
+     "answer": 9
+    },
+    {
+     "k": "equationbalance",
+     "left": "? − 5",
+     "right": "4",
+     "show": "cubes",
+     "answer": 9
+    }
+   ],
+   "why": [
+    "The balance can take away now (18 Dec upgrade): the problem's own subtraction."
    ],
    "ctx": "eacher words</h5><p>“We landed on 4 after 5 jumps back, so we started on 9.”</p></details>"
   }
@@ -33415,6 +35716,46 @@
     "The car-in-box scene gives an example answer for a drawing task."
    ],
    "ctx": " true}}\"></div><h5>Teacher words</h5><p>“Smaller than the box fits inside.”</p></details>"
+  },
+  {
+   "q": "upgrade-18dec pk-compare-capacity#7",
+   "old": [
+    {
+     "k": "jug",
+     "scale": false,
+     "jugs": [
+      0.4,
+      1
+     ]
+    }
+   ],
+   "new": [
+    {
+     "k": "pour",
+     "containers": [
+      "big cup",
+      "small cup"
+     ],
+     "levels": [
+      1,
+      0
+     ],
+     "mode": "pour",
+     "ask": "more"
+    },
+    {
+     "k": "jug",
+     "scale": false,
+     "jugs": [
+      0.4,
+      1
+     ]
+    }
+   ],
+   "why": [
+    "Big and small cups now draw at two sizes: pour the big cup into the small cup."
+   ],
+   "ctx": "<h5>Teacher words</h5><p>“The big cup holds more. The small cup holds less.”</p></details>"
   }
  ],
  "pk-compare-capacity-spring": [
@@ -33698,6 +36039,54 @@
     "Day and night cards do not fit a timer problem."
    ],
    "ctx": "Teacher words</h5><p>“All the sand is at the bottom. The time has finished.”</p></details>"
+  },
+  {
+   "q": "audit-18dec position",
+   "old": [
+    {
+     "k": "position",
+     "obj": "ball",
+     "hide": true
+    },
+    {
+     "k": "placescene",
+     "scene": "table",
+     "items": [
+      [
+       "ball",
+       "under",
+       "table"
+      ]
+     ],
+     "ask": "under",
+     "hide": true
+    }
+   ],
+   "new": [
+    {
+     "k": "position",
+     "obj": "ball",
+     "hide": true,
+     "spot": "under"
+    },
+    {
+     "k": "placescene",
+     "scene": "table",
+     "items": [
+      [
+       "ball",
+       "under",
+       "table"
+      ]
+     ],
+     "ask": "under",
+     "hide": true
+    }
+   ],
+   "why": [
+    "Position word from the problem: under."
+   ],
+   "ctx": "ot;: true}]\"></div><h5>Teacher words</h5><p>“Under is below. On is on top.”</p></details>"
   }
  ],
  "pk-copy-2-d-shape-pictures": [
@@ -34172,6 +36561,722 @@
     "Shelf rows are not supported and showing only the strawberries gives the answer away."
    ],
    "ctx": "/div><h5>Teacher words</h5><p>“Just under the bananas are the strawberries.”</p></details>"
+  },
+  {
+   "q": "audit-18dec position",
+   "old": [
+    {
+     "k": "placescene",
+     "scene": "bedroom",
+     "items": [
+      [
+       "teddy",
+       "in front of",
+       "box"
+      ],
+      [
+       "teddy",
+       "behind",
+       "box"
+      ]
+     ],
+     "ask": "in front of",
+     "hide": true
+    },
+    {
+     "k": "position",
+     "obj": "teddy",
+     "hide": true
+    }
+   ],
+   "new": [
+    {
+     "k": "placescene",
+     "scene": "bedroom",
+     "items": [
+      [
+       "teddy",
+       "in front of",
+       "box"
+      ],
+      [
+       "teddy",
+       "behind",
+       "box"
+      ]
+     ],
+     "ask": "in front of",
+     "hide": true
+    },
+    {
+     "k": "position",
+     "obj": "teddy",
+     "hide": true,
+     "spot": "in front of"
+    }
+   ],
+   "why": [
+    "Position word from the problem: in front of."
+   ],
+   "ctx": "5>Teacher words</h5><p>“In front of is at the front. Nothing is in the way.”</p></details>"
+  },
+  {
+   "q": "audit-18dec position",
+   "old": [
+    {
+     "k": "gridmap",
+     "cols": 1,
+     "rows": 3,
+     "items": [
+      [
+       0,
+       2,
+       "bananas"
+      ],
+      [
+       0,
+       1,
+       "plums"
+      ],
+      [
+       0,
+       0,
+       "apples"
+      ]
+     ],
+     "char": "none",
+     "label": "Picture map"
+    },
+    {
+     "k": "position",
+     "obj": "apple",
+     "hide": true
+    }
+   ],
+   "new": [
+    {
+     "k": "gridmap",
+     "cols": 1,
+     "rows": 3,
+     "items": [
+      [
+       0,
+       2,
+       "bananas"
+      ],
+      [
+       0,
+       1,
+       "plums"
+      ],
+      [
+       0,
+       0,
+       "apples"
+      ]
+     ],
+     "char": "none",
+     "label": "Picture map"
+    },
+    {
+     "k": "position",
+     "obj": "apple",
+     "hide": true,
+     "spot": "under"
+    }
+   ],
+   "why": [
+    "Position word from the problem: under."
+   ],
+   "ctx": "<h5>Teacher words</h5><p>“The plums are lower down than the bananas: under.”</p></details>"
+  },
+  {
+   "q": "audit-18dec position",
+   "old": [
+    {
+     "k": "placescene",
+     "scene": "park",
+     "items": [
+      [
+       "trees",
+       "behind",
+       "slide"
+      ],
+      [
+       "trees",
+       "behind",
+       "swing"
+      ]
+     ],
+     "ask": "behind",
+     "hide": true
+    },
+    {
+     "k": "gridmap",
+     "cols": 3,
+     "rows": 2,
+     "items": [
+      [
+       0,
+       1,
+       "trees"
+      ],
+      [
+       1,
+       1,
+       "trees"
+      ],
+      [
+       2,
+       1,
+       "trees"
+      ],
+      [
+       0,
+       0,
+       "slide"
+      ],
+      [
+       2,
+       0,
+       "swing"
+      ]
+     ],
+     "char": "none",
+     "label": "Picture map"
+    },
+    {
+     "k": "position",
+     "obj": "ball",
+     "hide": true
+    }
+   ],
+   "new": [
+    {
+     "k": "placescene",
+     "scene": "park",
+     "items": [
+      [
+       "trees",
+       "behind",
+       "slide"
+      ],
+      [
+       "trees",
+       "behind",
+       "swing"
+      ]
+     ],
+     "ask": "behind",
+     "hide": true
+    },
+    {
+     "k": "gridmap",
+     "cols": 3,
+     "rows": 2,
+     "items": [
+      [
+       0,
+       1,
+       "trees"
+      ],
+      [
+       1,
+       1,
+       "trees"
+      ],
+      [
+       2,
+       1,
+       "trees"
+      ],
+      [
+       0,
+       0,
+       "slide"
+      ],
+      [
+       2,
+       0,
+       "swing"
+      ]
+     ],
+     "char": "none",
+     "label": "Picture map"
+    },
+    {
+     "k": "position",
+     "obj": "ball",
+     "hide": true,
+     "spot": "behind"
+    }
+   ],
+   "why": [
+    "Position word from the problem: behind."
+   ],
+   "ctx": "<h5>Teacher words</h5><p>“The trees are at the back: behind the playground.”</p></details>"
+  },
+  {
+   "q": "audit-18dec position",
+   "old": [
+    {
+     "k": "placescene",
+     "scene": "table",
+     "items": [
+      [
+       "apples",
+       "above",
+       "strawberries"
+      ]
+     ],
+     "ask": "above",
+     "hide": true
+    },
+    {
+     "k": "gridmap",
+     "cols": 1,
+     "rows": 3,
+     "items": [
+      [
+       0,
+       2,
+       "pears"
+      ],
+      [
+       0,
+       1,
+       "apples"
+      ],
+      [
+       0,
+       0,
+       "strawberries"
+      ]
+     ],
+     "char": "none",
+     "label": "Picture map"
+    },
+    {
+     "k": "position",
+     "obj": "apple",
+     "hide": true
+    }
+   ],
+   "new": [
+    {
+     "k": "placescene",
+     "scene": "table",
+     "items": [
+      [
+       "apples",
+       "above",
+       "strawberries"
+      ]
+     ],
+     "ask": "above",
+     "hide": true
+    },
+    {
+     "k": "gridmap",
+     "cols": 1,
+     "rows": 3,
+     "items": [
+      [
+       0,
+       2,
+       "pears"
+      ],
+      [
+       0,
+       1,
+       "apples"
+      ],
+      [
+       0,
+       0,
+       "strawberries"
+      ]
+     ],
+     "char": "none",
+     "label": "Picture map"
+    },
+    {
+     "k": "position",
+     "obj": "apple",
+     "hide": true,
+     "spot": "above"
+    }
+   ],
+   "why": [
+    "Position word from the problem: above."
+   ],
+   "ctx": "eacher words</h5><p>“The apples are higher up than the strawberries: above.”</p></details>"
+  },
+  {
+   "q": "audit-18dec position",
+   "old": [
+    {
+     "k": "placescene",
+     "scene": "park",
+     "items": [
+      [
+       "bird",
+       "above",
+       "bus"
+      ]
+     ],
+     "ask": "above",
+     "hide": true
+    },
+    {
+     "k": "gridmap",
+     "cols": 3,
+     "rows": 3,
+     "items": [
+      [
+       1,
+       2,
+       "bird"
+      ],
+      [
+       1,
+       0,
+       "bus"
+      ]
+     ],
+     "char": "none",
+     "label": "Picture map"
+    },
+    {
+     "k": "position",
+     "obj": "ball",
+     "hide": true
+    }
+   ],
+   "new": [
+    {
+     "k": "placescene",
+     "scene": "park",
+     "items": [
+      [
+       "bird",
+       "above",
+       "bus"
+      ]
+     ],
+     "ask": "above",
+     "hide": true
+    },
+    {
+     "k": "gridmap",
+     "cols": 3,
+     "rows": 3,
+     "items": [
+      [
+       1,
+       2,
+       "bird"
+      ],
+      [
+       1,
+       0,
+       "bus"
+      ]
+     ],
+     "char": "none",
+     "label": "Picture map"
+    },
+    {
+     "k": "position",
+     "obj": "ball",
+     "hide": true,
+     "spot": "above"
+    }
+   ],
+   "why": [
+    "Position word from the problem: above."
+   ],
+   "ctx": "quot;}]\"></div><h5>Teacher words</h5><p>“Above is higher up, not touching.”</p></details>"
+  },
+  {
+   "q": "audit-18dec position",
+   "old": [
+    {
+     "k": "placescene",
+     "scene": "park",
+     "items": [
+      [
+       "dog",
+       "on",
+       "bench"
+      ],
+      [
+       "dog",
+       "under",
+       "bench"
+      ]
+     ],
+     "ask": "under",
+     "hide": true
+    },
+    {
+     "k": "position",
+     "obj": "ball",
+     "hide": true
+    }
+   ],
+   "new": [
+    {
+     "k": "placescene",
+     "scene": "park",
+     "items": [
+      [
+       "dog",
+       "on",
+       "bench"
+      ],
+      [
+       "dog",
+       "under",
+       "bench"
+      ]
+     ],
+     "ask": "under",
+     "hide": true
+    },
+    {
+     "k": "position",
+     "obj": "ball",
+     "hide": true,
+     "spot": "under"
+    }
+   ],
+   "why": [
+    "Position word from the problem: under."
+   ],
+   "ctx": "true}]\"></div><h5>Teacher words</h5><p>“Under is lower down than the seat.”</p></details>"
+  },
+  {
+   "q": "audit-18dec position",
+   "old": [
+    {
+     "k": "placescene",
+     "scene": "park",
+     "items": [
+      [
+       "ball",
+       "in front of",
+       "school"
+      ]
+     ],
+     "ask": "in front of",
+     "hide": true
+    },
+    {
+     "k": "gridmap",
+     "cols": 3,
+     "rows": 2,
+     "items": [
+      [
+       1,
+       1,
+       "school"
+      ]
+     ],
+     "char": "none",
+     "label": "Picture map"
+    },
+    {
+     "k": "position",
+     "obj": "ball",
+     "hide": true
+    }
+   ],
+   "new": [
+    {
+     "k": "placescene",
+     "scene": "park",
+     "items": [
+      [
+       "ball",
+       "in front of",
+       "school"
+      ]
+     ],
+     "ask": "in front of",
+     "hide": true
+    },
+    {
+     "k": "gridmap",
+     "cols": 3,
+     "rows": 2,
+     "items": [
+      [
+       1,
+       1,
+       "school"
+      ]
+     ],
+     "char": "none",
+     "label": "Picture map"
+    },
+    {
+     "k": "position",
+     "obj": "ball",
+     "hide": true,
+     "spot": "in front of"
+    }
+   ],
+   "why": [
+    "Position word from the problem: in front of."
+   ],
+   "ctx": " map&quot;}]\"></div><h5>Teacher words</h5><p>“In front of is at the front.”</p></details>"
+  },
+  {
+   "q": "audit-18dec position",
+   "old": [
+    {
+     "k": "gridmap",
+     "cols": 1,
+     "rows": 3,
+     "items": [
+      [
+       0,
+       2,
+       "bananas"
+      ],
+      [
+       0,
+       1,
+       "strawberries"
+      ],
+      [
+       0,
+       0,
+       "pears"
+      ]
+     ],
+     "char": "none",
+     "label": "Picture map"
+    },
+    {
+     "k": "position",
+     "obj": "apple",
+     "hide": true
+    }
+   ],
+   "new": [
+    {
+     "k": "gridmap",
+     "cols": 1,
+     "rows": 3,
+     "items": [
+      [
+       0,
+       2,
+       "bananas"
+      ],
+      [
+       0,
+       1,
+       "strawberries"
+      ],
+      [
+       0,
+       0,
+       "pears"
+      ]
+     ],
+     "char": "none",
+     "label": "Picture map"
+    },
+    {
+     "k": "position",
+     "obj": "apple",
+     "hide": true,
+     "spot": "under"
+    }
+   ],
+   "why": [
+    "Position word from the problem: under."
+   ],
+   "ctx": "/div><h5>Teacher words</h5><p>“Just under the bananas are the strawberries.”</p></details>"
+  },
+  {
+   "q": "audit-18dec position",
+   "old": [
+    {
+     "k": "placescene",
+     "scene": "park",
+     "items": [
+      [
+       "sun",
+       "above",
+       "bus"
+      ]
+     ],
+     "ask": "above",
+     "hide": true
+    },
+    {
+     "k": "gridmap",
+     "cols": 3,
+     "rows": 3,
+     "items": [
+      [
+       1,
+       0,
+       "bus"
+      ]
+     ],
+     "char": "none",
+     "label": "Picture map"
+    },
+    {
+     "k": "position",
+     "obj": "ball",
+     "hide": true
+    }
+   ],
+   "new": [
+    {
+     "k": "placescene",
+     "scene": "park",
+     "items": [
+      [
+       "sun",
+       "above",
+       "bus"
+      ]
+     ],
+     "ask": "above",
+     "hide": true
+    },
+    {
+     "k": "gridmap",
+     "cols": 3,
+     "rows": 3,
+     "items": [
+      [
+       1,
+       0,
+       "bus"
+      ]
+     ],
+     "char": "none",
+     "label": "Picture map"
+    },
+    {
+     "k": "position",
+     "obj": "ball",
+     "hide": true,
+     "spot": "above"
+    }
+   ],
+   "why": [
+    "Position word from the problem: above."
+   ],
+   "ctx": "quot;}]\"></div><h5>Teacher words</h5><p>“Above is higher up, not touching.”</p></details>"
   }
  ],
  "pk-explore-capacity": [
@@ -34270,6 +37375,69 @@
     "Kept the scoops set-up; dropped the cup and bowl pour, as the problem names no bowl."
    ],
    "ctx": "ds</h5><p>“The cup of stones did not fill the bowl, so the bowl holds more.”</p></details>"
+  },
+  {
+   "q": "upgrade-18dec pk-explore-capacity#9",
+   "old": [
+    {
+     "k": "pour",
+     "containers": [
+      "cup",
+      "jug"
+     ],
+     "mode": "scoops",
+     "scoop": "stone",
+     "holds": [
+      2,
+      6
+     ],
+     "ask": "more"
+    },
+    {
+     "k": "cube",
+     "towers": [
+      2,
+      6
+     ]
+    },
+    {
+     "k": "compare",
+     "a": 2,
+     "b": 6
+    }
+   ],
+   "new": [
+    {
+     "k": "pour",
+     "containers": [
+      "small jug",
+      "big jug"
+     ],
+     "mode": "scoops",
+     "scoop": "stone",
+     "holds": [
+      2,
+      6
+     ],
+     "ask": "more"
+    },
+    {
+     "k": "cube",
+     "towers": [
+      2,
+      6
+     ]
+    },
+    {
+     "k": "compare",
+     "a": 2,
+     "b": 6
+    }
+   ],
+   "why": [
+    "The problem has a small jug and a big jug; they now draw at two sizes."
+   ],
+   "ctx": "<h5>Teacher words</h5><p>“More stones fit in the big jug, so it holds more.”</p></details>"
   }
  ],
  "pk-explore-own-pattern-rules": [
@@ -34392,6 +37560,4572 @@
     "The problem finds the part that repeats, so no blank."
    ],
    "ctx": "}]\"></div><h5>Teacher words</h5><p>“Apple, banana happens again and again.”</p></details>"
+  },
+  {
+   "q": "audit-18dec position",
+   "old": [
+    {
+     "k": "position",
+     "obj": "ball",
+     "hide": true
+    },
+    {
+     "k": "topview",
+     "items": [
+      [
+       1,
+       1,
+       "table"
+      ],
+      [
+       1,
+       0,
+       "ball"
+      ]
+     ],
+     "cols": 3,
+     "rows": 2,
+     "view": "side",
+     "words": true
+    }
+   ],
+   "new": [
+    {
+     "k": "position",
+     "obj": "ball",
+     "hide": true,
+     "spot": "under"
+    },
+    {
+     "k": "topview",
+     "items": [
+      [
+       1,
+       1,
+       "table"
+      ],
+      [
+       1,
+       0,
+       "ball"
+      ]
+     ],
+     "cols": 3,
+     "rows": 2,
+     "view": "side",
+     "words": true
+    }
+   ],
+   "why": [
+    "Position word from the problem: under."
+   ],
+   "ctx": "uot;: true}]\"></div><h5>Teacher words</h5><p>“The ball is under the table.”</p></details>"
+  }
+ ],
+ "pk-represent-maps-with-models": [
+  {
+   "q": "audit-18dec position",
+   "old": [
+    {
+     "k": "topview",
+     "items": [
+      [
+       1,
+       3,
+       "tree"
+      ],
+      [
+       3,
+       3,
+       "cow"
+      ],
+      [
+       2,
+       1,
+       "ducks"
+      ],
+      [
+       6,
+       1,
+       "sheep"
+      ]
+     ],
+     "cols": 8,
+     "rows": 5,
+     "view": "both",
+     "copy": true,
+     "words": true
+    },
+    {
+     "k": "gridmap",
+     "cols": 8,
+     "rows": 5,
+     "items": [
+      [
+       1,
+       3,
+       "tree"
+      ],
+      [
+       3,
+       3,
+       "cow"
+      ],
+      [
+       2,
+       1,
+       "ducks"
+      ],
+      [
+       6,
+       1,
+       "sheep"
+      ]
+     ],
+     "start": [
+      0,
+      0
+     ],
+     "mode": "arrows"
+    },
+    {
+     "k": "position",
+     "obj": "teddy"
+    }
+   ],
+   "new": [
+    {
+     "k": "topview",
+     "items": [
+      [
+       1,
+       3,
+       "tree"
+      ],
+      [
+       3,
+       3,
+       "cow"
+      ],
+      [
+       2,
+       1,
+       "ducks"
+      ],
+      [
+       6,
+       1,
+       "sheep"
+      ]
+     ],
+     "cols": 8,
+     "rows": 5,
+     "view": "both",
+     "copy": true,
+     "words": true
+    },
+    {
+     "k": "gridmap",
+     "cols": 8,
+     "rows": 5,
+     "items": [
+      [
+       1,
+       3,
+       "tree"
+      ],
+      [
+       3,
+       3,
+       "cow"
+      ],
+      [
+       2,
+       1,
+       "ducks"
+      ],
+      [
+       6,
+       1,
+       "sheep"
+      ]
+     ],
+     "start": [
+      0,
+      0
+     ],
+     "mode": "arrows"
+    },
+    {
+     "k": "position",
+     "obj": "teddy",
+     "spot": "on"
+    }
+   ],
+   "why": [
+    "Position word from the problem: on."
+   ],
+   "ctx": "5>Teacher words</h5><p>“Same place as the map: the cow is next to the tree.”</p></details>"
+  }
+ ],
+ "pk-find-6-7-and-8": [
+  {
+   "q": "audit-18dec position",
+   "old": [
+    {
+     "k": "position",
+     "obj": "teddy"
+    },
+    {
+     "k": "topview",
+     "items": [
+      [
+       1,
+       1,
+       "table"
+      ],
+      [
+       1,
+       1,
+       "cat"
+      ]
+     ],
+     "cols": 3,
+     "rows": 3,
+     "view": "side",
+     "words": true
+    }
+   ],
+   "new": [
+    {
+     "k": "position",
+     "obj": "teddy",
+     "spot": "under"
+    },
+    {
+     "k": "topview",
+     "items": [
+      [
+       1,
+       1,
+       "table"
+      ],
+      [
+       1,
+       1,
+       "cat"
+      ]
+     ],
+     "cols": 3,
+     "rows": 3,
+     "view": "side",
+     "words": true
+    }
+   ],
+   "why": [
+    "Position word from the problem: under."
+   ],
+   "ctx": "uot;teddy&quot;}]\"></div><h5>Teacher words</h5><p>“Under: below the table.”</p></details>"
+  }
+ ],
+ "k-recognise-and-name-3d-shapes": [
+  {
+   "q": "audit-18dec position",
+   "old": [
+    {
+     "k": "position",
+     "obj": "ball"
+    },
+    {
+     "k": "gridmap",
+     "size": 3,
+     "start": [
+      1,
+      1
+     ],
+     "goal": [
+      1,
+      0
+     ],
+     "mode": "arrows"
+    }
+   ],
+   "new": [
+    {
+     "k": "position",
+     "obj": "ball",
+     "spot": "above"
+    },
+    {
+     "k": "gridmap",
+     "size": 3,
+     "start": [
+      1,
+      1
+     ],
+     "goal": [
+      1,
+      0
+     ],
+     "mode": "arrows"
+    }
+   ],
+   "why": [
+    "Position word from the problem: above."
+   ],
+   "ctx": "&quot;ball&quot;}]\"></div><h5>Teacher words</h5><p>“Above means higher up.”</p></details>"
+  }
+ ],
+ "pk-1-less": [
+  {
+   "q": "audit-18dec position",
+   "old": [
+    {
+     "k": "position",
+     "obj": "ball",
+     "hide": true
+    },
+    {
+     "k": "placescene",
+     "scene": "table",
+     "items": [
+      [
+       "ball",
+       "under",
+       "table"
+      ]
+     ],
+     "ask": "under",
+     "hide": true
+    }
+   ],
+   "new": [
+    {
+     "k": "position",
+     "obj": "ball",
+     "hide": true,
+     "spot": "under"
+    },
+    {
+     "k": "placescene",
+     "scene": "table",
+     "items": [
+      [
+       "ball",
+       "under",
+       "table"
+      ]
+     ],
+     "ask": "under",
+     "hide": true
+    }
+   ],
+   "why": [
+    "Position word from the problem: under."
+   ],
+   "ctx": "uot;hide&quot;: true}]\"></div><h5>Teacher words</h5><p>“Under means below.”</p></details>"
+  }
+ ],
+ "pk-compare-length": [
+  {
+   "q": "audit-18dec position",
+   "old": [
+    {
+     "k": "position",
+     "obj": "teddy",
+     "hide": true
+    },
+    {
+     "k": "placescene",
+     "scene": "table",
+     "items": [
+      [
+       "cat",
+       "in",
+       "box"
+      ]
+     ],
+     "ask": "in",
+     "hide": true
+    }
+   ],
+   "new": [
+    {
+     "k": "position",
+     "obj": "teddy",
+     "hide": true,
+     "spot": "in"
+    },
+    {
+     "k": "placescene",
+     "scene": "table",
+     "items": [
+      [
+       "cat",
+       "in",
+       "box"
+      ]
+     ],
+     "ask": "in",
+     "hide": true
+    }
+   ],
+   "why": [
+    "Position word from the problem: in."
+   ],
+   "ctx": "&quot;hide&quot;: true}]\"></div><h5>Teacher words</h5><p>“In means inside.”</p></details>"
+  }
+ ],
+ "pk-my-day-and-night": [
+  {
+   "q": "audit-18dec position",
+   "old": [
+    {
+     "k": "position",
+     "obj": "teddy",
+     "label": "Position: next to, in"
+    },
+    {
+     "k": "topview",
+     "items": [
+      [
+       1,
+       1,
+       "box"
+      ],
+      [
+       1,
+       1,
+       "cat"
+      ]
+     ],
+     "cols": 3,
+     "rows": 2,
+     "view": "side",
+     "words": true
+    }
+   ],
+   "new": [
+    {
+     "k": "position",
+     "obj": "teddy",
+     "label": "Position: next to, in",
+     "spot": "in"
+    },
+    {
+     "k": "topview",
+     "items": [
+      [
+       1,
+       1,
+       "box"
+      ],
+      [
+       1,
+       1,
+       "cat"
+      ]
+     ],
+     "cols": 3,
+     "rows": 2,
+     "view": "side",
+     "words": true
+    }
+   ],
+   "why": [
+    "Position word from the problem: in."
+   ],
+   "ctx": "ext to, in&quot;}]\"></div><h5>Teacher words</h5><p>“The cat is in the box.”</p></details>"
+  }
+ ],
+ "pk-subitise-4-and-5": [
+  {
+   "q": "audit-18dec position",
+   "old": [
+    {
+     "k": "position",
+     "obj": "ball",
+     "hide": true
+    },
+    {
+     "k": "topview",
+     "items": [
+      [
+       1,
+       1,
+       "table"
+      ],
+      [
+       1,
+       0,
+       "ball"
+      ]
+     ],
+     "cols": 3,
+     "rows": 2,
+     "view": "side",
+     "words": true
+    }
+   ],
+   "new": [
+    {
+     "k": "position",
+     "obj": "ball",
+     "hide": true,
+     "spot": "under"
+    },
+    {
+     "k": "topview",
+     "items": [
+      [
+       1,
+       1,
+       "table"
+      ],
+      [
+       1,
+       0,
+       "ball"
+      ]
+     ],
+     "cols": 3,
+     "rows": 2,
+     "view": "side",
+     "words": true
+    }
+   ],
+   "why": [
+    "Position word from the problem: under."
+   ],
+   "ctx": "</div><h5>Teacher words</h5><p>“The table is over it, so the ball is under.”</p></details>"
+  }
+ ],
+ "pk-describe-position": [
+  {
+   "q": "audit-18dec position",
+   "old": [
+    {
+     "k": "placescene",
+     "scene": "table",
+     "items": [
+      [
+       "cat",
+       "on",
+       "table"
+      ],
+      [
+       "cat",
+       "under",
+       "table"
+      ]
+     ],
+     "ask": "on",
+     "hide": true
+    },
+    {
+     "k": "position",
+     "obj": "cup",
+     "hide": true
+    }
+   ],
+   "new": [
+    {
+     "k": "placescene",
+     "scene": "table",
+     "items": [
+      [
+       "cat",
+       "on",
+       "table"
+      ],
+      [
+       "cat",
+       "under",
+       "table"
+      ]
+     ],
+     "ask": "on",
+     "hide": true
+    },
+    {
+     "k": "position",
+     "obj": "cup",
+     "hide": true,
+     "spot": "on"
+    }
+   ],
+   "why": [
+    "Position word from the problem: on."
+   ],
+   "ctx": ";, &quot;hide&quot;: true}]\"></div><h5>Teacher words</h5><p>“On is on top.”</p></details>"
+  },
+  {
+   "q": "audit-18dec position",
+   "old": [
+    {
+     "k": "placescene",
+     "scene": "table",
+     "items": [
+      [
+       "ball",
+       "on",
+       "table"
+      ]
+     ],
+     "ask": "on",
+     "hide": true
+    },
+    {
+     "k": "position",
+     "obj": "ball",
+     "hide": true
+    }
+   ],
+   "new": [
+    {
+     "k": "placescene",
+     "scene": "table",
+     "items": [
+      [
+       "ball",
+       "on",
+       "table"
+      ]
+     ],
+     "ask": "on",
+     "hide": true
+    },
+    {
+     "k": "position",
+     "obj": "ball",
+     "hide": true,
+     "spot": "on"
+    }
+   ],
+   "why": [
+    "Position word from the problem: on."
+   ],
+   "ctx": ";, &quot;hide&quot;: true}]\"></div><h5>Teacher words</h5><p>“On is on top.”</p></details>"
+  },
+  {
+   "q": "audit-18dec position",
+   "old": [
+    {
+     "k": "placescene",
+     "scene": "classroom",
+     "items": [
+      [
+       "duck",
+       "on",
+       "chair"
+      ],
+      [
+       "duck",
+       "under",
+       "chair"
+      ]
+     ],
+     "ask": "under",
+     "hide": true
+    },
+    {
+     "k": "position",
+     "obj": "ball",
+     "hide": true
+    }
+   ],
+   "new": [
+    {
+     "k": "placescene",
+     "scene": "classroom",
+     "items": [
+      [
+       "duck",
+       "on",
+       "chair"
+      ],
+      [
+       "duck",
+       "under",
+       "chair"
+      ]
+     ],
+     "ask": "under",
+     "hide": true
+    },
+    {
+     "k": "position",
+     "obj": "ball",
+     "hide": true,
+     "spot": "under"
+    }
+   ],
+   "why": [
+    "Position word from the problem: under."
+   ],
+   "ctx": "ue}]\"></div><h5>Teacher words</h5><p>“Under is lower down, below the seat.”</p></details>"
+  },
+  {
+   "q": "audit-18dec position",
+   "old": [
+    {
+     "k": "placescene",
+     "scene": "bedroom",
+     "items": [
+      [
+       "teddy",
+       "in front of",
+       "box"
+      ],
+      [
+       "teddy",
+       "behind",
+       "box"
+      ],
+      [
+       "teddy",
+       "on",
+       "box"
+      ]
+     ],
+     "ask": "behind",
+     "hide": true
+    },
+    {
+     "k": "position",
+     "obj": "teddy",
+     "hide": true
+    }
+   ],
+   "new": [
+    {
+     "k": "placescene",
+     "scene": "bedroom",
+     "items": [
+      [
+       "teddy",
+       "in front of",
+       "box"
+      ],
+      [
+       "teddy",
+       "behind",
+       "box"
+      ],
+      [
+       "teddy",
+       "on",
+       "box"
+      ]
+     ],
+     "ask": "behind",
+     "hide": true
+    },
+    {
+     "k": "position",
+     "obj": "teddy",
+     "hide": true,
+     "spot": "behind"
+    }
+   ],
+   "why": [
+    "Position word from the problem: behind."
+   ],
+   "ctx": "iv><h5>Teacher words</h5><p>“Behind is at the back. We see only part of it.”</p></details>"
+  }
+ ],
+ "pk-1-more": [
+  {
+   "q": "audit-18dec position",
+   "old": [
+    {
+     "k": "position",
+     "obj": "ball",
+     "hide": true
+    },
+    {
+     "k": "placescene",
+     "scene": "table",
+     "items": [
+      [
+       "ball",
+       "in",
+       "box"
+      ]
+     ],
+     "ask": "in",
+     "hide": true
+    }
+   ],
+   "new": [
+    {
+     "k": "position",
+     "obj": "ball",
+     "hide": true,
+     "spot": "in"
+    },
+    {
+     "k": "placescene",
+     "scene": "table",
+     "items": [
+      [
+       "ball",
+       "in",
+       "box"
+      ]
+     ],
+     "ask": "in",
+     "hide": true
+    }
+   ],
+   "why": [
+    "Position word from the problem: in."
+   ],
+   "ctx": "&quot;hide&quot;: true}]\"></div><h5>Teacher words</h5><p>“In means inside.”</p></details>"
+  }
+ ],
+ "pk-compose-shapes": [
+  {
+   "q": "audit-18dec position",
+   "old": [
+    {
+     "k": "position",
+     "obj": "ball",
+     "hide": true
+    },
+    {
+     "k": "placescene",
+     "scene": "table",
+     "items": [
+      [
+       "ball",
+       "under",
+       "table"
+      ]
+     ],
+     "ask": "under",
+     "hide": true
+    }
+   ],
+   "new": [
+    {
+     "k": "position",
+     "obj": "ball",
+     "hide": true,
+     "spot": "under"
+    },
+    {
+     "k": "placescene",
+     "scene": "table",
+     "items": [
+      [
+       "ball",
+       "under",
+       "table"
+      ]
+     ],
+     "ask": "under",
+     "hide": true
+    }
+   ],
+   "why": [
+    "Position word from the problem: under."
+   ],
+   "ctx": "uot;hide&quot;: true}]\"></div><h5>Teacher words</h5><p>“Under means below.”</p></details>"
+  }
+ ],
+ "k-describe-position-left-and-right": [
+  {
+   "q": "audit-18dec position",
+   "old": [
+    {
+     "k": "gridmap",
+     "cols": 5,
+     "rows": 1,
+     "mode": "arrows",
+     "items": [
+      [
+       1,
+       0,
+       "triangle"
+      ],
+      [
+       3,
+       0,
+       "circle"
+      ]
+     ],
+     "char": "none"
+    },
+    {
+     "k": "position",
+     "obj": "ball"
+    },
+    {
+     "k": "numbertrack",
+     "from": 1,
+     "to": 5
+    }
+   ],
+   "new": [
+    {
+     "k": "gridmap",
+     "cols": 5,
+     "rows": 1,
+     "mode": "arrows",
+     "items": [
+      [
+       1,
+       0,
+       "triangle"
+      ],
+      [
+       3,
+       0,
+       "circle"
+      ]
+     ],
+     "char": "none"
+    },
+    {
+     "k": "position",
+     "obj": "ball",
+     "spot": "on"
+    },
+    {
+     "k": "numbertrack",
+     "from": 1,
+     "to": 5
+    }
+   ],
+   "why": [
+    "Position word from the problem: on."
+   ],
+   "ctx": "v><h5>Teacher words</h5><p>“The triangle is on the left side of the circle.”</p></details>"
+  },
+  {
+   "q": "audit-18dec position",
+   "old": [
+    {
+     "k": "gridmap",
+     "cols": 5,
+     "rows": 1,
+     "mode": "arrows",
+     "items": [
+      [
+       0,
+       0,
+       "square"
+      ],
+      [
+       3,
+       0,
+       "heart"
+      ]
+     ],
+     "char": "none"
+    },
+    {
+     "k": "position",
+     "obj": "ball"
+    },
+    {
+     "k": "numbertrack",
+     "from": 1,
+     "to": 5
+    }
+   ],
+   "new": [
+    {
+     "k": "gridmap",
+     "cols": 5,
+     "rows": 1,
+     "mode": "arrows",
+     "items": [
+      [
+       0,
+       0,
+       "square"
+      ],
+      [
+       3,
+       0,
+       "heart"
+      ]
+     ],
+     "char": "none"
+    },
+    {
+     "k": "position",
+     "obj": "ball",
+     "spot": "on"
+    },
+    {
+     "k": "numbertrack",
+     "from": 1,
+     "to": 5
+    }
+   ],
+   "why": [
+    "Position word from the problem: on."
+   ],
+   "ctx": "\"></div><h5>Teacher words</h5><p>“The heart is to the right of the square.”</p></details>"
+  },
+  {
+   "q": "audit-18dec position",
+   "old": [
+    {
+     "k": "gridmap",
+     "cols": 5,
+     "rows": 1,
+     "mode": "arrows",
+     "items": [
+      [
+       3,
+       0,
+       "triangle"
+      ]
+     ],
+     "char": "circle",
+     "start": [
+      0,
+      0
+     ]
+    },
+    {
+     "k": "position",
+     "obj": "ball"
+    },
+    {
+     "k": "numbertrack",
+     "from": 1,
+     "to": 5
+    }
+   ],
+   "new": [
+    {
+     "k": "gridmap",
+     "cols": 5,
+     "rows": 1,
+     "mode": "arrows",
+     "items": [
+      [
+       3,
+       0,
+       "triangle"
+      ]
+     ],
+     "char": "circle",
+     "start": [
+      0,
+      0
+     ]
+    },
+    {
+     "k": "position",
+     "obj": "ball",
+     "spot": "in"
+    },
+    {
+     "k": "numbertrack",
+     "from": 1,
+     "to": 5
+    }
+   ],
+   "why": [
+    "Position word from the problem: in."
+   ],
+   "ctx": "v><h5>Teacher words</h5><p>“Left is this side ←, the side of our left hand.”</p></details>"
+  },
+  {
+   "q": "audit-18dec position",
+   "old": [
+    {
+     "k": "gridmap",
+     "cols": 4,
+     "rows": 1,
+     "mode": "arrows",
+     "items": [
+      [
+       0,
+       0,
+       "circle"
+      ],
+      [
+       2,
+       0,
+       "triangle"
+      ]
+     ],
+     "char": "none"
+    },
+    {
+     "k": "position",
+     "obj": "ball"
+    },
+    {
+     "k": "numbertrack",
+     "from": 1,
+     "to": 4
+    }
+   ],
+   "new": [
+    {
+     "k": "gridmap",
+     "cols": 4,
+     "rows": 1,
+     "mode": "arrows",
+     "items": [
+      [
+       0,
+       0,
+       "circle"
+      ],
+      [
+       2,
+       0,
+       "triangle"
+      ]
+     ],
+     "char": "none"
+    },
+    {
+     "k": "position",
+     "obj": "ball",
+     "spot": "on"
+    },
+    {
+     "k": "numbertrack",
+     "from": 1,
+     "to": 4
+    }
+   ],
+   "why": [
+    "Position word from the problem: on."
+   ],
+   "ctx": "rds</h5><p>“The triangle is on the right side of the circle, so it is true.”</p></details>"
+  },
+  {
+   "q": "audit-18dec position",
+   "old": [
+    {
+     "k": "gridmap",
+     "cols": 4,
+     "rows": 1,
+     "mode": "arrows",
+     "items": [
+      [
+       0,
+       0,
+       "star"
+      ],
+      [
+       2,
+       0,
+       "circle"
+      ]
+     ],
+     "char": "none"
+    },
+    {
+     "k": "position",
+     "obj": "ball"
+    },
+    {
+     "k": "numbertrack",
+     "from": 1,
+     "to": 4
+    }
+   ],
+   "new": [
+    {
+     "k": "gridmap",
+     "cols": 4,
+     "rows": 1,
+     "mode": "arrows",
+     "items": [
+      [
+       0,
+       0,
+       "star"
+      ],
+      [
+       2,
+       0,
+       "circle"
+      ]
+     ],
+     "char": "none"
+    },
+    {
+     "k": "position",
+     "obj": "ball",
+     "spot": "on"
+    },
+    {
+     "k": "numbertrack",
+     "from": 1,
+     "to": 4
+    }
+   ],
+   "why": [
+    "Position word from the problem: on."
+   ],
+   "ctx": "}]\"></div><h5>Teacher words</h5><p>“The star is to the left of the circle.”</p></details>"
+  },
+  {
+   "q": "audit-18dec position",
+   "old": [
+    {
+     "k": "gridmap",
+     "cols": 4,
+     "rows": 1,
+     "mode": "arrows",
+     "items": [
+      [
+       1,
+       0,
+       "heart"
+      ],
+      [
+       3,
+       0,
+       "square"
+      ]
+     ],
+     "char": "none"
+    },
+    {
+     "k": "position",
+     "obj": "ball"
+    },
+    {
+     "k": "numbertrack",
+     "from": 1,
+     "to": 4
+    }
+   ],
+   "new": [
+    {
+     "k": "gridmap",
+     "cols": 4,
+     "rows": 1,
+     "mode": "arrows",
+     "items": [
+      [
+       1,
+       0,
+       "heart"
+      ],
+      [
+       3,
+       0,
+       "square"
+      ]
+     ],
+     "char": "none"
+    },
+    {
+     "k": "position",
+     "obj": "ball",
+     "spot": "on"
+    },
+    {
+     "k": "numbertrack",
+     "from": 1,
+     "to": 4
+    }
+   ],
+   "why": [
+    "Position word from the problem: on."
+   ],
+   "ctx": "\"></div><h5>Teacher words</h5><p>“The square is to the right of the heart.”</p></details>"
+  },
+  {
+   "q": "audit-18dec position",
+   "old": [
+    {
+     "k": "gridmap",
+     "cols": 4,
+     "rows": 1,
+     "mode": "arrows",
+     "items": [
+      [
+       0,
+       0,
+       "circle"
+      ],
+      [
+       1,
+       0,
+       "square"
+      ]
+     ],
+     "char": "none"
+    },
+    {
+     "k": "position",
+     "obj": "ball"
+    },
+    {
+     "k": "numbertrack",
+     "from": 1,
+     "to": 4
+    }
+   ],
+   "new": [
+    {
+     "k": "gridmap",
+     "cols": 4,
+     "rows": 1,
+     "mode": "arrows",
+     "items": [
+      [
+       0,
+       0,
+       "circle"
+      ],
+      [
+       1,
+       0,
+       "square"
+      ]
+     ],
+     "char": "none"
+    },
+    {
+     "k": "position",
+     "obj": "ball",
+     "spot": "on"
+    },
+    {
+     "k": "numbertrack",
+     "from": 1,
+     "to": 4
+    }
+   ],
+   "why": [
+    "Position word from the problem: on."
+   ],
+   "ctx": "\"></div><h5>Teacher words</h5><p>“The circle is to the left of the square.”</p></details>"
+  },
+  {
+   "q": "audit-18dec position",
+   "old": [
+    {
+     "k": "gridmap",
+     "cols": 5,
+     "rows": 1,
+     "mode": "arrows",
+     "items": [
+      [
+       1,
+       0,
+       "star"
+      ]
+     ],
+     "char": "square",
+     "start": [
+      0,
+      0
+     ]
+    },
+    {
+     "k": "position",
+     "obj": "ball"
+    },
+    {
+     "k": "numbertrack",
+     "from": 1,
+     "to": 5
+    }
+   ],
+   "new": [
+    {
+     "k": "gridmap",
+     "cols": 5,
+     "rows": 1,
+     "mode": "arrows",
+     "items": [
+      [
+       1,
+       0,
+       "star"
+      ]
+     ],
+     "char": "square",
+     "start": [
+      0,
+      0
+     ]
+    },
+    {
+     "k": "position",
+     "obj": "ball",
+     "spot": "next to"
+    },
+    {
+     "k": "numbertrack",
+     "from": 1,
+     "to": 5
+    }
+   ],
+   "why": [
+    "Position word from the problem: next to."
+   ],
+   "ctx": "0]}]\"></div><h5>Teacher words</h5><p>“Right is the side of our right hand.”</p></details>"
+  },
+  {
+   "q": "audit-18dec position",
+   "old": [
+    {
+     "k": "gridmap",
+     "cols": 6,
+     "rows": 1,
+     "mode": "arrows",
+     "items": [
+      [
+       0,
+       0,
+       "circle"
+      ],
+      [
+       1,
+       0,
+       "square"
+      ],
+      [
+       2,
+       0,
+       "heart"
+      ],
+      [
+       3,
+       0,
+       "star"
+      ],
+      [
+       5,
+       0,
+       "triangle"
+      ]
+     ],
+     "char": "none"
+    },
+    {
+     "k": "position",
+     "obj": "ball"
+    },
+    {
+     "k": "numbertrack",
+     "from": 1,
+     "to": 6
+    }
+   ],
+   "new": [
+    {
+     "k": "gridmap",
+     "cols": 6,
+     "rows": 1,
+     "mode": "arrows",
+     "items": [
+      [
+       0,
+       0,
+       "circle"
+      ],
+      [
+       1,
+       0,
+       "square"
+      ],
+      [
+       2,
+       0,
+       "heart"
+      ],
+      [
+       3,
+       0,
+       "star"
+      ],
+      [
+       5,
+       0,
+       "triangle"
+      ]
+     ],
+     "char": "none"
+    },
+    {
+     "k": "position",
+     "obj": "ball",
+     "spot": "on"
+    },
+    {
+     "k": "numbertrack",
+     "from": 1,
+     "to": 6
+    }
+   ],
+   "why": [
+    "Position word from the problem: on."
+   ],
+   "ctx": "her words</h5><p>“To the right means the whole side, not only the next one.”</p></details>"
+  }
+ ],
+ "pk-explore-mapping": [
+  {
+   "q": "audit-18dec position",
+   "old": [
+    {
+     "k": "position",
+     "obj": "ball",
+     "hide": true
+    },
+    {
+     "k": "topview",
+     "items": [
+      [
+       1,
+       1,
+       "box"
+      ],
+      [
+       2,
+       1,
+       "ball"
+      ]
+     ],
+     "cols": 3,
+     "rows": 3,
+     "view": "side"
+    }
+   ],
+   "new": [
+    {
+     "k": "position",
+     "obj": "ball",
+     "hide": true,
+     "spot": "next to"
+    },
+    {
+     "k": "topview",
+     "items": [
+      [
+       1,
+       1,
+       "box"
+      ],
+      [
+       2,
+       1,
+       "ball"
+      ]
+     ],
+     "cols": 3,
+     "rows": 3,
+     "view": "side"
+    }
+   ],
+   "why": [
+    "Position word from the problem: next to."
+   ],
+   "ctx": "Teacher words</h5><p>“The ball is at the side of the box, so it is next to.”</p></details>"
+  },
+  {
+   "q": "audit-18dec position",
+   "old": [
+    {
+     "k": "topview",
+     "items": [
+      [
+       1,
+       4,
+       "parking lot"
+      ],
+      [
+       3,
+       4,
+       "garden"
+      ],
+      [
+       0,
+       3,
+       "road"
+      ],
+      [
+       3,
+       3,
+       "road"
+      ],
+      [
+       1,
+       2,
+       "school"
+      ],
+      [
+       2,
+       2,
+       "playground"
+      ],
+      [
+       2,
+       0,
+       "soccer field"
+      ]
+     ],
+     "cols": 4,
+     "rows": 5,
+     "view": "both",
+     "words": true
+    },
+    {
+     "k": "gridmap",
+     "cols": 4,
+     "rows": 5,
+     "mode": "arrows",
+     "start": [
+      1,
+      2
+     ],
+     "items": [
+      [
+       1,
+       4,
+       "parking lot"
+      ],
+      [
+       3,
+       4,
+       "garden"
+      ],
+      [
+       0,
+       3,
+       "road"
+      ],
+      [
+       3,
+       3,
+       "road"
+      ],
+      [
+       1,
+       2,
+       "school"
+      ],
+      [
+       2,
+       2,
+       "playground"
+      ],
+      [
+       2,
+       0,
+       "soccer field"
+      ]
+     ]
+    },
+    {
+     "k": "position",
+     "obj": "teddy"
+    }
+   ],
+   "new": [
+    {
+     "k": "topview",
+     "items": [
+      [
+       1,
+       4,
+       "parking lot"
+      ],
+      [
+       3,
+       4,
+       "garden"
+      ],
+      [
+       0,
+       3,
+       "road"
+      ],
+      [
+       3,
+       3,
+       "road"
+      ],
+      [
+       1,
+       2,
+       "school"
+      ],
+      [
+       2,
+       2,
+       "playground"
+      ],
+      [
+       2,
+       0,
+       "soccer field"
+      ]
+     ],
+     "cols": 4,
+     "rows": 5,
+     "view": "both",
+     "words": true
+    },
+    {
+     "k": "gridmap",
+     "cols": 4,
+     "rows": 5,
+     "mode": "arrows",
+     "start": [
+      1,
+      2
+     ],
+     "items": [
+      [
+       1,
+       4,
+       "parking lot"
+      ],
+      [
+       3,
+       4,
+       "garden"
+      ],
+      [
+       0,
+       3,
+       "road"
+      ],
+      [
+       3,
+       3,
+       "road"
+      ],
+      [
+       1,
+       2,
+       "school"
+      ],
+      [
+       2,
+       2,
+       "playground"
+      ],
+      [
+       2,
+       0,
+       "soccer field"
+      ]
+     ]
+    },
+    {
+     "k": "position",
+     "obj": "teddy",
+     "spot": "next to"
+    }
+   ],
+   "why": [
+    "Position word from the problem: next to."
+   ],
+   "ctx": "rds</h5><p>“They are side by side, so the playground is next to the school.”</p></details>"
+  },
+  {
+   "q": "audit-18dec position",
+   "old": [
+    {
+     "k": "topview",
+     "items": [
+      [
+       1,
+       4,
+       "parking lot"
+      ],
+      [
+       3,
+       4,
+       "garden"
+      ],
+      [
+       0,
+       3,
+       "road"
+      ],
+      [
+       3,
+       3,
+       "road"
+      ],
+      [
+       1,
+       2,
+       "school"
+      ],
+      [
+       2,
+       2,
+       "playground"
+      ],
+      [
+       2,
+       0,
+       "soccer field"
+      ]
+     ],
+     "cols": 4,
+     "rows": 5,
+     "view": "both",
+     "words": true
+    },
+    {
+     "k": "gridmap",
+     "cols": 4,
+     "rows": 5,
+     "mode": "arrows",
+     "start": [
+      1,
+      2
+     ],
+     "items": [
+      [
+       1,
+       4,
+       "parking lot"
+      ],
+      [
+       3,
+       4,
+       "garden"
+      ],
+      [
+       0,
+       3,
+       "road"
+      ],
+      [
+       3,
+       3,
+       "road"
+      ],
+      [
+       1,
+       2,
+       "school"
+      ],
+      [
+       2,
+       2,
+       "playground"
+      ],
+      [
+       2,
+       0,
+       "soccer field"
+      ]
+     ]
+    },
+    {
+     "k": "position",
+     "obj": "car"
+    }
+   ],
+   "new": [
+    {
+     "k": "topview",
+     "items": [
+      [
+       1,
+       4,
+       "parking lot"
+      ],
+      [
+       3,
+       4,
+       "garden"
+      ],
+      [
+       0,
+       3,
+       "road"
+      ],
+      [
+       3,
+       3,
+       "road"
+      ],
+      [
+       1,
+       2,
+       "school"
+      ],
+      [
+       2,
+       2,
+       "playground"
+      ],
+      [
+       2,
+       0,
+       "soccer field"
+      ]
+     ],
+     "cols": 4,
+     "rows": 5,
+     "view": "both",
+     "words": true
+    },
+    {
+     "k": "gridmap",
+     "cols": 4,
+     "rows": 5,
+     "mode": "arrows",
+     "start": [
+      1,
+      2
+     ],
+     "items": [
+      [
+       1,
+       4,
+       "parking lot"
+      ],
+      [
+       3,
+       4,
+       "garden"
+      ],
+      [
+       0,
+       3,
+       "road"
+      ],
+      [
+       3,
+       3,
+       "road"
+      ],
+      [
+       1,
+       2,
+       "school"
+      ],
+      [
+       2,
+       2,
+       "playground"
+      ],
+      [
+       2,
+       0,
+       "soccer field"
+      ]
+     ]
+    },
+    {
+     "k": "position",
+     "obj": "car",
+     "spot": "above"
+    }
+   ],
+   "why": [
+    "Position word from the problem: above."
+   ],
+   "ctx": "ords</h5><p>“Higher on the map is above. The parking lot is above the road.”</p></details>"
+  },
+  {
+   "q": "audit-18dec position",
+   "old": [
+    {
+     "k": "topview",
+     "items": [
+      [
+       1,
+       4,
+       "parking lot"
+      ],
+      [
+       3,
+       4,
+       "garden"
+      ],
+      [
+       0,
+       3,
+       "road"
+      ],
+      [
+       3,
+       3,
+       "road"
+      ],
+      [
+       1,
+       2,
+       "school"
+      ],
+      [
+       2,
+       2,
+       "playground"
+      ],
+      [
+       2,
+       0,
+       "soccer field"
+      ]
+     ],
+     "cols": 4,
+     "rows": 5,
+     "view": "both",
+     "words": true
+    },
+    {
+     "k": "gridmap",
+     "cols": 4,
+     "rows": 5,
+     "mode": "arrows",
+     "start": [
+      1,
+      2
+     ],
+     "items": [
+      [
+       1,
+       4,
+       "parking lot"
+      ],
+      [
+       3,
+       4,
+       "garden"
+      ],
+      [
+       0,
+       3,
+       "road"
+      ],
+      [
+       3,
+       3,
+       "road"
+      ],
+      [
+       1,
+       2,
+       "school"
+      ],
+      [
+       2,
+       2,
+       "playground"
+      ],
+      [
+       2,
+       0,
+       "soccer field"
+      ]
+     ]
+    },
+    {
+     "k": "position",
+     "obj": "ball"
+    }
+   ],
+   "new": [
+    {
+     "k": "topview",
+     "items": [
+      [
+       1,
+       4,
+       "parking lot"
+      ],
+      [
+       3,
+       4,
+       "garden"
+      ],
+      [
+       0,
+       3,
+       "road"
+      ],
+      [
+       3,
+       3,
+       "road"
+      ],
+      [
+       1,
+       2,
+       "school"
+      ],
+      [
+       2,
+       2,
+       "playground"
+      ],
+      [
+       2,
+       0,
+       "soccer field"
+      ]
+     ],
+     "cols": 4,
+     "rows": 5,
+     "view": "both",
+     "words": true
+    },
+    {
+     "k": "gridmap",
+     "cols": 4,
+     "rows": 5,
+     "mode": "arrows",
+     "start": [
+      1,
+      2
+     ],
+     "items": [
+      [
+       1,
+       4,
+       "parking lot"
+      ],
+      [
+       3,
+       4,
+       "garden"
+      ],
+      [
+       0,
+       3,
+       "road"
+      ],
+      [
+       3,
+       3,
+       "road"
+      ],
+      [
+       1,
+       2,
+       "school"
+      ],
+      [
+       2,
+       2,
+       "playground"
+      ],
+      [
+       2,
+       0,
+       "soccer field"
+      ]
+     ]
+    },
+    {
+     "k": "position",
+     "obj": "ball",
+     "spot": "next to"
+    }
+   ],
+   "why": [
+    "Position word from the problem: next to."
+   ],
+   "ctx": "eacher words</h5><p>“The garden is at the side of the parking lot: next to.”</p></details>"
+  },
+  {
+   "q": "audit-18dec position",
+   "old": [
+    {
+     "k": "topview",
+     "items": [
+      [
+       1,
+       4,
+       "parking lot"
+      ],
+      [
+       3,
+       4,
+       "garden"
+      ],
+      [
+       0,
+       3,
+       "road"
+      ],
+      [
+       3,
+       3,
+       "road"
+      ],
+      [
+       1,
+       2,
+       "school"
+      ],
+      [
+       2,
+       2,
+       "playground"
+      ],
+      [
+       2,
+       0,
+       "soccer field"
+      ]
+     ],
+     "cols": 4,
+     "rows": 5,
+     "view": "both",
+     "words": true
+    },
+    {
+     "k": "gridmap",
+     "cols": 4,
+     "rows": 5,
+     "mode": "arrows",
+     "start": [
+      1,
+      2
+     ],
+     "items": [
+      [
+       1,
+       4,
+       "parking lot"
+      ],
+      [
+       3,
+       4,
+       "garden"
+      ],
+      [
+       0,
+       3,
+       "road"
+      ],
+      [
+       3,
+       3,
+       "road"
+      ],
+      [
+       1,
+       2,
+       "school"
+      ],
+      [
+       2,
+       2,
+       "playground"
+      ],
+      [
+       2,
+       0,
+       "soccer field"
+      ]
+     ]
+    },
+    {
+     "k": "position",
+     "obj": "ball"
+    }
+   ],
+   "new": [
+    {
+     "k": "topview",
+     "items": [
+      [
+       1,
+       4,
+       "parking lot"
+      ],
+      [
+       3,
+       4,
+       "garden"
+      ],
+      [
+       0,
+       3,
+       "road"
+      ],
+      [
+       3,
+       3,
+       "road"
+      ],
+      [
+       1,
+       2,
+       "school"
+      ],
+      [
+       2,
+       2,
+       "playground"
+      ],
+      [
+       2,
+       0,
+       "soccer field"
+      ]
+     ],
+     "cols": 4,
+     "rows": 5,
+     "view": "both",
+     "words": true
+    },
+    {
+     "k": "gridmap",
+     "cols": 4,
+     "rows": 5,
+     "mode": "arrows",
+     "start": [
+      1,
+      2
+     ],
+     "items": [
+      [
+       1,
+       4,
+       "parking lot"
+      ],
+      [
+       3,
+       4,
+       "garden"
+      ],
+      [
+       0,
+       3,
+       "road"
+      ],
+      [
+       3,
+       3,
+       "road"
+      ],
+      [
+       1,
+       2,
+       "school"
+      ],
+      [
+       2,
+       2,
+       "playground"
+      ],
+      [
+       2,
+       0,
+       "soccer field"
+      ]
+     ]
+    },
+    {
+     "k": "position",
+     "obj": "ball",
+     "spot": "under"
+    }
+   ],
+   "why": [
+    "Position word from the problem: under."
+   ],
+   "ctx": "/div><h5>Teacher words</h5><p>“Lower on the map is below: the soccer field.”</p></details>"
+  },
+  {
+   "q": "audit-18dec position",
+   "old": [
+    {
+     "k": "topview",
+     "items": [
+      [
+       1,
+       4,
+       "parking lot"
+      ],
+      [
+       3,
+       4,
+       "garden"
+      ],
+      [
+       0,
+       3,
+       "road"
+      ],
+      [
+       3,
+       3,
+       "road"
+      ],
+      [
+       1,
+       2,
+       "school"
+      ],
+      [
+       2,
+       2,
+       "playground"
+      ],
+      [
+       2,
+       0,
+       "soccer field"
+      ]
+     ],
+     "cols": 4,
+     "rows": 5,
+     "view": "both",
+     "words": true
+    },
+    {
+     "k": "gridmap",
+     "cols": 4,
+     "rows": 5,
+     "mode": "arrows",
+     "start": [
+      1,
+      2
+     ],
+     "items": [
+      [
+       1,
+       4,
+       "parking lot"
+      ],
+      [
+       3,
+       4,
+       "garden"
+      ],
+      [
+       0,
+       3,
+       "road"
+      ],
+      [
+       3,
+       3,
+       "road"
+      ],
+      [
+       1,
+       2,
+       "school"
+      ],
+      [
+       2,
+       2,
+       "playground"
+      ],
+      [
+       2,
+       0,
+       "soccer field"
+      ]
+     ]
+    },
+    {
+     "k": "position",
+     "obj": "car"
+    }
+   ],
+   "new": [
+    {
+     "k": "topview",
+     "items": [
+      [
+       1,
+       4,
+       "parking lot"
+      ],
+      [
+       3,
+       4,
+       "garden"
+      ],
+      [
+       0,
+       3,
+       "road"
+      ],
+      [
+       3,
+       3,
+       "road"
+      ],
+      [
+       1,
+       2,
+       "school"
+      ],
+      [
+       2,
+       2,
+       "playground"
+      ],
+      [
+       2,
+       0,
+       "soccer field"
+      ]
+     ],
+     "cols": 4,
+     "rows": 5,
+     "view": "both",
+     "words": true
+    },
+    {
+     "k": "gridmap",
+     "cols": 4,
+     "rows": 5,
+     "mode": "arrows",
+     "start": [
+      1,
+      2
+     ],
+     "items": [
+      [
+       1,
+       4,
+       "parking lot"
+      ],
+      [
+       3,
+       4,
+       "garden"
+      ],
+      [
+       0,
+       3,
+       "road"
+      ],
+      [
+       3,
+       3,
+       "road"
+      ],
+      [
+       1,
+       2,
+       "school"
+      ],
+      [
+       2,
+       2,
+       "playground"
+      ],
+      [
+       2,
+       0,
+       "soccer field"
+      ]
+     ]
+    },
+    {
+     "k": "position",
+     "obj": "car",
+     "spot": "next to"
+    }
+   ],
+   "why": [
+    "Position word from the problem: next to."
+   ],
+   "ctx": "\"></div><h5>Teacher words</h5><p>“Next to is at the side: the parking lot.”</p></details>"
+  }
+ ],
+ "pk-identify-and-name-shapes-with-4-sides": [
+  {
+   "q": "audit-18dec position",
+   "old": [
+    {
+     "k": "position",
+     "obj": "ball",
+     "hide": true
+    },
+    {
+     "k": "topview",
+     "items": [
+      [
+       1,
+       1,
+       "table"
+      ],
+      [
+       1,
+       0,
+       "ball"
+      ]
+     ],
+     "cols": 3,
+     "rows": 2,
+     "view": "side",
+     "words": true
+    }
+   ],
+   "new": [
+    {
+     "k": "position",
+     "obj": "ball",
+     "hide": true,
+     "spot": "under"
+    },
+    {
+     "k": "topview",
+     "items": [
+      [
+       1,
+       1,
+       "table"
+      ],
+      [
+       1,
+       0,
+       "ball"
+      ]
+     ],
+     "cols": 3,
+     "rows": 2,
+     "view": "side",
+     "words": true
+    }
+   ],
+   "why": [
+    "Position word from the problem: under."
+   ],
+   "ctx": "uot;: true}]\"></div><h5>Teacher words</h5><p>“The ball is under the table.”</p></details>"
+  }
+ ],
+ "pk-combine-shapes-with-4-sides": [
+  {
+   "q": "audit-18dec position",
+   "old": [
+    {
+     "k": "position",
+     "obj": "ball",
+     "hide": true
+    },
+    {
+     "k": "placescene",
+     "scene": "table",
+     "items": [
+      [
+       "ball",
+       "under",
+       "table"
+      ]
+     ],
+     "ask": "under",
+     "hide": true
+    }
+   ],
+   "new": [
+    {
+     "k": "position",
+     "obj": "ball",
+     "hide": true,
+     "spot": "under"
+    },
+    {
+     "k": "placescene",
+     "scene": "table",
+     "items": [
+      [
+       "ball",
+       "under",
+       "table"
+      ]
+     ],
+     "ask": "under",
+     "hide": true
+    }
+   ],
+   "why": [
+    "Position word from the problem: under."
+   ],
+   "ctx": "uot;hide&quot;: true}]\"></div><h5>Teacher words</h5><p>“Under means below.”</p></details>"
+  }
+ ],
+ "k-describe-position-above-and-below": [
+  {
+   "q": "audit-18dec position",
+   "old": [
+    {
+     "k": "position",
+     "obj": "teddy"
+    },
+    {
+     "k": "gridmap",
+     "cols": 1,
+     "rows": 3,
+     "mode": "arrows",
+     "char": "none",
+     "items": [
+      [
+       0,
+       1,
+       "cat"
+      ],
+      [
+       0,
+       0,
+       "table"
+      ]
+     ]
+    },
+    {
+     "k": "cube",
+     "n": 3
+    }
+   ],
+   "new": [
+    {
+     "k": "position",
+     "obj": "teddy",
+     "spot": "under"
+    },
+    {
+     "k": "gridmap",
+     "cols": 1,
+     "rows": 3,
+     "mode": "arrows",
+     "char": "none",
+     "items": [
+      [
+       0,
+       1,
+       "cat"
+      ],
+      [
+       0,
+       0,
+       "table"
+      ]
+     ]
+    },
+    {
+     "k": "cube",
+     "n": 3
+    }
+   ],
+   "why": [
+    "Position word from the problem: under."
+   ],
+   "ctx": "quot;]]}]\"></div><h5>Teacher words</h5><p>“The cat is under the table top.”</p></details>"
+  },
+  {
+   "q": "audit-18dec position",
+   "old": [
+    {
+     "k": "position",
+     "obj": "ball"
+    },
+    {
+     "k": "gridmap",
+     "cols": 1,
+     "rows": 3,
+     "mode": "arrows",
+     "char": "none",
+     "items": [
+      [
+       0,
+       1,
+       "circle"
+      ],
+      [
+       0,
+       0,
+       "square"
+      ]
+     ]
+    },
+    {
+     "k": "cube",
+     "n": 3
+    }
+   ],
+   "new": [
+    {
+     "k": "position",
+     "obj": "ball",
+     "spot": "on"
+    },
+    {
+     "k": "gridmap",
+     "cols": 1,
+     "rows": 3,
+     "mode": "arrows",
+     "char": "none",
+     "items": [
+      [
+       0,
+       1,
+       "circle"
+      ],
+      [
+       0,
+       0,
+       "square"
+      ]
+     ]
+    },
+    {
+     "k": "cube",
+     "n": 3
+    }
+   ],
+   "why": [
+    "Position word from the problem: on."
+   ],
+   "ctx": "\"></div><h5>Teacher words</h5><p>“The circle is to the left of the square.”</p></details>"
+  },
+  {
+   "q": "audit-18dec position",
+   "old": [
+    {
+     "k": "position",
+     "obj": "teddy"
+    },
+    {
+     "k": "gridmap",
+     "cols": 1,
+     "rows": 3,
+     "mode": "arrows",
+     "char": "none",
+     "items": [
+      [
+       0,
+       0,
+       "star"
+      ],
+      [
+       0,
+       1,
+       "square"
+      ]
+     ]
+    },
+    {
+     "k": "cube",
+     "n": 3
+    }
+   ],
+   "new": [
+    {
+     "k": "position",
+     "obj": "teddy",
+     "spot": "above"
+    },
+    {
+     "k": "gridmap",
+     "cols": 1,
+     "rows": 3,
+     "mode": "arrows",
+     "char": "none",
+     "items": [
+      [
+       0,
+       0,
+       "star"
+      ],
+      [
+       0,
+       1,
+       "square"
+      ]
+     ]
+    },
+    {
+     "k": "cube",
+     "n": 3
+    }
+   ],
+   "why": [
+    "Position word from the problem: above."
+   ],
+   "ctx": "><p>“Above means higher than the other thing. The star is above the square.”</p></details>"
+  },
+  {
+   "q": "audit-18dec position",
+   "old": [
+    {
+     "k": "position",
+     "obj": "teddy"
+    },
+    {
+     "k": "gridmap",
+     "cols": 1,
+     "rows": 3,
+     "mode": "arrows",
+     "char": "none",
+     "items": [
+      [
+       0,
+       1,
+       "circle"
+      ],
+      [
+       0,
+       0,
+       "heart"
+      ]
+     ]
+    },
+    {
+     "k": "cube",
+     "n": 3
+    }
+   ],
+   "new": [
+    {
+     "k": "position",
+     "obj": "teddy",
+     "spot": "under"
+    },
+    {
+     "k": "gridmap",
+     "cols": 1,
+     "rows": 3,
+     "mode": "arrows",
+     "char": "none",
+     "items": [
+      [
+       0,
+       1,
+       "circle"
+      ],
+      [
+       0,
+       0,
+       "heart"
+      ]
+     ]
+    },
+    {
+     "k": "cube",
+     "n": 3
+    }
+   ],
+   "why": [
+    "Position word from the problem: under."
+   ],
+   "ctx": "><p>“Below means lower than the other thing. The circle is below the heart.”</p></details>"
+  },
+  {
+   "q": "audit-18dec position",
+   "old": [
+    {
+     "k": "objects",
+     "items": [
+      {
+       "kind": "cube",
+       "n": 1,
+       "color": "red"
+      },
+      {
+       "kind": "cube",
+       "n": 1,
+       "color": "blue"
+      },
+      {
+       "kind": "cube",
+       "n": 1,
+       "color": "green"
+      }
+     ]
+    },
+    {
+     "k": "position",
+     "obj": "teddy"
+    },
+    {
+     "k": "gridmap",
+     "cols": 1,
+     "rows": 3,
+     "mode": "arrows",
+     "char": "none",
+     "items": [
+      [
+       0,
+       1,
+       "cube"
+      ],
+      [
+       0,
+       0,
+       "cube"
+      ]
+     ]
+    }
+   ],
+   "new": [
+    {
+     "k": "objects",
+     "items": [
+      {
+       "kind": "cube",
+       "n": 1,
+       "color": "red"
+      },
+      {
+       "kind": "cube",
+       "n": 1,
+       "color": "blue"
+      },
+      {
+       "kind": "cube",
+       "n": 1,
+       "color": "green"
+      }
+     ]
+    },
+    {
+     "k": "position",
+     "obj": "teddy",
+     "spot": "under"
+    },
+    {
+     "k": "gridmap",
+     "cols": 1,
+     "rows": 3,
+     "mode": "arrows",
+     "char": "none",
+     "items": [
+      [
+       0,
+       1,
+       "cube"
+      ],
+      [
+       0,
+       0,
+       "cube"
+      ]
+     ]
+    }
+   ],
+   "why": [
+    "Position word from the problem: under."
+   ],
+   "ctx": "eacher words</h5><p>“Blue is lower than red, so blue is below the red cube.”</p></details>"
+  },
+  {
+   "q": "audit-18dec position",
+   "old": [
+    {
+     "k": "position",
+     "obj": "cup"
+    },
+    {
+     "k": "gridmap",
+     "cols": 1,
+     "rows": 3,
+     "mode": "arrows",
+     "char": "none",
+     "items": [
+      [
+       0,
+       1,
+       "cup"
+      ],
+      [
+       0,
+       0,
+       "book"
+      ]
+     ]
+    },
+    {
+     "k": "cube",
+     "n": 3
+    }
+   ],
+   "new": [
+    {
+     "k": "position",
+     "obj": "cup",
+     "spot": "under"
+    },
+    {
+     "k": "gridmap",
+     "cols": 1,
+     "rows": 3,
+     "mode": "arrows",
+     "char": "none",
+     "items": [
+      [
+       0,
+       1,
+       "cup"
+      ],
+      [
+       0,
+       0,
+       "book"
+      ]
+     ]
+    },
+    {
+     "k": "cube",
+     "n": 3
+    }
+   ],
+   "why": [
+    "Position word from the problem: under."
+   ],
+   "ctx": "</h5><p>“Below means lower than the other thing. The cup is below the book.”</p></details>"
+  },
+  {
+   "q": "audit-18dec position",
+   "old": [
+    {
+     "k": "position",
+     "obj": "teddy"
+    },
+    {
+     "k": "gridmap",
+     "cols": 1,
+     "rows": 3,
+     "mode": "arrows",
+     "char": "none",
+     "items": [
+      [
+       0,
+       1,
+       "circle"
+      ],
+      [
+       0,
+       0,
+       "square"
+      ]
+     ]
+    },
+    {
+     "k": "cube",
+     "n": 3
+    }
+   ],
+   "new": [
+    {
+     "k": "position",
+     "obj": "teddy",
+     "spot": "under"
+    },
+    {
+     "k": "gridmap",
+     "cols": 1,
+     "rows": 3,
+     "mode": "arrows",
+     "char": "none",
+     "items": [
+      [
+       0,
+       1,
+       "circle"
+      ],
+      [
+       0,
+       0,
+       "square"
+      ]
+     ]
+    },
+    {
+     "k": "cube",
+     "n": 3
+    }
+   ],
+   "why": [
+    "Position word from the problem: under."
+   ],
+   "ctx": ">Teacher words</h5><p>“Below means lower. The circle goes under the square.”</p></details>"
+  },
+  {
+   "q": "audit-18dec position",
+   "old": [
+    {
+     "k": "position",
+     "obj": "teddy"
+    },
+    {
+     "k": "gridmap",
+     "cols": 1,
+     "rows": 3,
+     "mode": "arrows",
+     "char": "none",
+     "items": [
+      [
+       0,
+       0,
+       "triangle"
+      ],
+      [
+       0,
+       1,
+       "star"
+      ]
+     ]
+    },
+    {
+     "k": "cube",
+     "n": 3
+    }
+   ],
+   "new": [
+    {
+     "k": "position",
+     "obj": "teddy",
+     "spot": "above"
+    },
+    {
+     "k": "gridmap",
+     "cols": 1,
+     "rows": 3,
+     "mode": "arrows",
+     "char": "none",
+     "items": [
+      [
+       0,
+       0,
+       "triangle"
+      ],
+      [
+       0,
+       1,
+       "star"
+      ]
+     ]
+    },
+    {
+     "k": "cube",
+     "n": 3
+    }
+   ],
+   "why": [
+    "Position word from the problem: above."
+   ],
+   "ctx": "p>“Above means higher than the other thing. The triangle is above the star.”</p></details>"
+  },
+  {
+   "q": "audit-18dec position",
+   "old": [
+    {
+     "k": "position",
+     "obj": "apple"
+    },
+    {
+     "k": "gridmap",
+     "cols": 1,
+     "rows": 3,
+     "mode": "arrows",
+     "char": "none",
+     "items": [
+      [
+       0,
+       1,
+       "apple"
+      ],
+      [
+       0,
+       0,
+       "cup"
+      ]
+     ]
+    },
+    {
+     "k": "cube",
+     "n": 3
+    }
+   ],
+   "new": [
+    {
+     "k": "position",
+     "obj": "apple",
+     "spot": "under"
+    },
+    {
+     "k": "gridmap",
+     "cols": 1,
+     "rows": 3,
+     "mode": "arrows",
+     "char": "none",
+     "items": [
+      [
+       0,
+       1,
+       "apple"
+      ],
+      [
+       0,
+       0,
+       "cup"
+      ]
+     ]
+    },
+    {
+     "k": "cube",
+     "n": 3
+    }
+   ],
+   "why": [
+    "Position word from the problem: under."
+   ],
+   "ctx": "/h5><p>“Below means lower than the other thing. The apple is below the cup.”</p></details>"
+  },
+  {
+   "q": "audit-18dec position",
+   "old": [
+    {
+     "k": "position",
+     "obj": "ball"
+    },
+    {
+     "k": "gridmap",
+     "cols": 1,
+     "rows": 3,
+     "mode": "arrows",
+     "char": "none",
+     "items": [
+      [
+       0,
+       0,
+       "heart"
+      ],
+      [
+       0,
+       1,
+       "star"
+      ]
+     ]
+    },
+    {
+     "k": "cube",
+     "n": 3
+    }
+   ],
+   "new": [
+    {
+     "k": "position",
+     "obj": "ball",
+     "spot": "above"
+    },
+    {
+     "k": "gridmap",
+     "cols": 1,
+     "rows": 3,
+     "mode": "arrows",
+     "char": "none",
+     "items": [
+      [
+       0,
+       0,
+       "heart"
+      ],
+      [
+       0,
+       1,
+       "star"
+      ]
+     ]
+    },
+    {
+     "k": "cube",
+     "n": 3
+    }
+   ],
+   "why": [
+    "Position word from the problem: above."
+   ],
+   "ctx": "5><p>“Above means higher than the other thing. The heart is above the star.”</p></details>"
+  },
+  {
+   "q": "audit-18dec position",
+   "old": [
+    {
+     "k": "objects",
+     "items": [
+      {
+       "kind": "cube",
+       "n": 1,
+       "color": "yellow"
+      },
+      {
+       "kind": "cube",
+       "n": 1,
+       "color": "green"
+      }
+     ]
+    },
+    {
+     "k": "position",
+     "obj": "teddy"
+    },
+    {
+     "k": "gridmap",
+     "cols": 1,
+     "rows": 3,
+     "mode": "arrows",
+     "char": "none",
+     "items": [
+      [
+       0,
+       0,
+       "cube"
+      ],
+      [
+       0,
+       1,
+       "cube"
+      ]
+     ]
+    }
+   ],
+   "new": [
+    {
+     "k": "objects",
+     "items": [
+      {
+       "kind": "cube",
+       "n": 1,
+       "color": "yellow"
+      },
+      {
+       "kind": "cube",
+       "n": 1,
+       "color": "green"
+      }
+     ]
+    },
+    {
+     "k": "position",
+     "obj": "teddy",
+     "spot": "above"
+    },
+    {
+     "k": "gridmap",
+     "cols": 1,
+     "rows": 3,
+     "mode": "arrows",
+     "char": "none",
+     "items": [
+      [
+       0,
+       0,
+       "cube"
+      ],
+      [
+       0,
+       1,
+       "cube"
+      ]
+     ]
+    }
+   ],
+   "why": [
+    "Position word from the problem: above."
+   ],
+   "ctx": "rds</h5><p>“Yellow is higher than green, so yellow is above the green cube.”</p></details>"
+  },
+  {
+   "q": "audit-18dec position",
+   "old": [
+    {
+     "k": "position",
+     "obj": "teddy"
+    },
+    {
+     "k": "gridmap",
+     "cols": 1,
+     "rows": 3,
+     "mode": "arrows",
+     "char": "none",
+     "items": [
+      [
+       0,
+       1,
+       "star"
+      ],
+      [
+       0,
+       0,
+       "circle"
+      ]
+     ]
+    },
+    {
+     "k": "cube",
+     "n": 3
+    }
+   ],
+   "new": [
+    {
+     "k": "position",
+     "obj": "teddy",
+     "spot": "above"
+    },
+    {
+     "k": "gridmap",
+     "cols": 1,
+     "rows": 3,
+     "mode": "arrows",
+     "char": "none",
+     "items": [
+      [
+       0,
+       1,
+       "star"
+      ],
+      [
+       0,
+       0,
+       "circle"
+      ]
+     ]
+    },
+    {
+     "k": "cube",
+     "n": 3
+    }
+   ],
+   "why": [
+    "Position word from the problem: above."
+   ],
+   "ctx": "h5>Teacher words</h5><p>“Above means higher. The star goes over the circle.”</p></details>"
+  }
+ ],
+ "pk-replicate-and-build-scenes-and-constructions": [
+  {
+   "q": "audit-18dec position",
+   "old": [
+    {
+     "k": "position",
+     "obj": "teddy"
+    },
+    {
+     "k": "topview",
+     "items": [
+      [
+       1,
+       1,
+       "tree"
+      ],
+      [
+       1,
+       2,
+       "cat"
+      ]
+     ],
+     "cols": 3,
+     "rows": 3,
+     "view": "side",
+     "words": true
+    }
+   ],
+   "new": [
+    {
+     "k": "position",
+     "obj": "teddy",
+     "spot": "behind"
+    },
+    {
+     "k": "topview",
+     "items": [
+      [
+       1,
+       1,
+       "tree"
+      ],
+      [
+       1,
+       2,
+       "cat"
+      ]
+     ],
+     "cols": 3,
+     "rows": 3,
+     "view": "side",
+     "words": true
+    }
+   ],
+   "why": [
+    "Position word from the problem: behind."
+   ],
+   "ctx": "her words</h5><p>“Behind means at the back. The tree hides part of the cat.”</p></details>"
+  },
+  {
+   "q": "audit-18dec position",
+   "old": [
+    {
+     "k": "topview",
+     "items": [
+      [
+       0,
+       1,
+       "girl"
+      ],
+      [
+       1,
+       1,
+       "house"
+      ],
+      [
+       2,
+       1,
+       "tree"
+      ],
+      [
+       2,
+       2,
+       "cat"
+      ],
+      [
+       1,
+       0,
+       "car"
+      ]
+     ],
+     "cols": 3,
+     "rows": 3,
+     "view": "side",
+     "copy": true,
+     "words": true
+    },
+    {
+     "k": "position",
+     "obj": "car"
+    }
+   ],
+   "new": [
+    {
+     "k": "topview",
+     "items": [
+      [
+       0,
+       1,
+       "girl"
+      ],
+      [
+       1,
+       1,
+       "house"
+      ],
+      [
+       2,
+       1,
+       "tree"
+      ],
+      [
+       2,
+       2,
+       "cat"
+      ],
+      [
+       1,
+       0,
+       "car"
+      ]
+     ],
+     "cols": 3,
+     "rows": 3,
+     "view": "side",
+     "copy": true,
+     "words": true
+    },
+    {
+     "k": "position",
+     "obj": "car",
+     "spot": "in"
+    }
+   ],
+   "why": [
+    "Position word from the problem: in."
+   ],
+   "ctx": "acher words</h5><p>“The toys are the same. The car is in a different place.”</p></details>"
+  },
+  {
+   "q": "audit-18dec position",
+   "old": [
+    {
+     "k": "topview",
+     "items": [
+      [
+       1,
+       1,
+       "bench"
+      ],
+      [
+       1,
+       1,
+       "teddy"
+      ],
+      [
+       1,
+       0,
+       "ball"
+      ]
+     ],
+     "cols": 3,
+     "rows": 3,
+     "view": "side",
+     "copy": true,
+     "words": true
+    },
+    {
+     "k": "position",
+     "obj": "ball"
+    }
+   ],
+   "new": [
+    {
+     "k": "topview",
+     "items": [
+      [
+       1,
+       1,
+       "bench"
+      ],
+      [
+       1,
+       1,
+       "teddy"
+      ],
+      [
+       1,
+       0,
+       "ball"
+      ]
+     ],
+     "cols": 3,
+     "rows": 3,
+     "view": "side",
+     "copy": true,
+     "words": true
+    },
+    {
+     "k": "position",
+     "obj": "ball",
+     "spot": "under"
+    }
+   ],
+   "why": [
+    "Position word from the problem: under."
+   ],
+   "ctx": "ords</h5><p>“The ball is under the bench, so in the copy it goes under too.”</p></details>"
+  },
+  {
+   "q": "audit-18dec position",
+   "old": [
+    {
+     "k": "position",
+     "obj": "ball"
+    },
+    {
+     "k": "topview",
+     "items": [
+      [
+       1,
+       1,
+       "table"
+      ],
+      [
+       1,
+       0,
+       "ball"
+      ]
+     ],
+     "cols": 3,
+     "rows": 3,
+     "view": "side",
+     "copy": true,
+     "words": true
+    }
+   ],
+   "new": [
+    {
+     "k": "position",
+     "obj": "ball",
+     "spot": "under"
+    },
+    {
+     "k": "topview",
+     "items": [
+      [
+       1,
+       1,
+       "table"
+      ],
+      [
+       1,
+       0,
+       "ball"
+      ]
+     ],
+     "cols": 3,
+     "rows": 3,
+     "view": "side",
+     "copy": true,
+     "words": true
+    }
+   ],
+   "why": [
+    "Position word from the problem: under."
+   ],
+   "ctx": "acher words</h5><p>“The ball is under the table. Draw it in the same place.”</p></details>"
+  },
+  {
+   "q": "audit-18dec position",
+   "old": [
+    {
+     "k": "topview",
+     "items": [
+      [
+       1,
+       1,
+       "bench"
+      ],
+      [
+       1,
+       1,
+       "cat"
+      ]
+     ],
+     "cols": 3,
+     "rows": 3,
+     "view": "side",
+     "copy": true,
+     "words": true
+    },
+    {
+     "k": "position",
+     "obj": "teddy"
+    }
+   ],
+   "new": [
+    {
+     "k": "topview",
+     "items": [
+      [
+       1,
+       1,
+       "bench"
+      ],
+      [
+       1,
+       1,
+       "cat"
+      ]
+     ],
+     "cols": 3,
+     "rows": 3,
+     "view": "side",
+     "copy": true,
+     "words": true
+    },
+    {
+     "k": "position",
+     "obj": "teddy",
+     "spot": "under"
+    }
+   ],
+   "why": [
+    "Position word from the problem: under."
+   ],
+   "ctx": ">Teacher words</h5><p>“The cat was on the bench. Now it is under the bench.”</p></details>"
+  }
+ ],
+ "pk-give-instructions-to-build": [
+  {
+   "q": "audit-18dec position",
+   "old": [
+    {
+     "k": "position",
+     "obj": "ball",
+     "hide": true,
+     "label": "Position: under (cat under the table)"
+    },
+    {
+     "k": "topview",
+     "items": [
+      [
+       1,
+       1,
+       "table"
+      ],
+      [
+       1,
+       0,
+       "cat"
+      ]
+     ],
+     "cols": 3,
+     "rows": 2,
+     "view": "side",
+     "words": true
+    }
+   ],
+   "new": [
+    {
+     "k": "position",
+     "obj": "ball",
+     "hide": true,
+     "label": "Position: under (cat under the table)",
+     "spot": "under"
+    },
+    {
+     "k": "topview",
+     "items": [
+      [
+       1,
+       1,
+       "table"
+      ],
+      [
+       1,
+       0,
+       "cat"
+      ]
+     ],
+     "cols": 3,
+     "rows": 2,
+     "view": "side",
+     "words": true
+    }
+   ],
+   "why": [
+    "Position word from the problem: under."
+   ],
+   "ctx": "he table)&quot;}]\"></div><h5>Teacher words</h5><p>“Under: below the table.”</p></details>"
+  },
+  {
+   "q": "audit-18dec position",
+   "old": [
+    {
+     "k": "topview",
+     "items": [
+      [
+       0,
+       1,
+       "fence"
+      ],
+      [
+       1,
+       1,
+       "hay"
+      ],
+      [
+       3,
+       2,
+       "tree"
+      ],
+      [
+       3,
+       1,
+       "cow"
+      ],
+      [
+       0,
+       1,
+       "sheep"
+      ],
+      [
+       1,
+       1,
+       "hen"
+      ],
+      [
+       2,
+       0,
+       "dog"
+      ]
+     ],
+     "cols": 4,
+     "rows": 3,
+     "view": "side",
+     "copy": true,
+     "words": true
+    },
+    {
+     "k": "position",
+     "obj": "teddy",
+     "hide": true,
+     "label": "Position word: in"
+    }
+   ],
+   "new": [
+    {
+     "k": "topview",
+     "items": [
+      [
+       0,
+       1,
+       "fence"
+      ],
+      [
+       1,
+       1,
+       "hay"
+      ],
+      [
+       3,
+       2,
+       "tree"
+      ],
+      [
+       3,
+       1,
+       "cow"
+      ],
+      [
+       0,
+       1,
+       "sheep"
+      ],
+      [
+       1,
+       1,
+       "hen"
+      ],
+      [
+       2,
+       0,
+       "dog"
+      ]
+     ],
+     "cols": 4,
+     "rows": 3,
+     "view": "side",
+     "copy": true,
+     "words": true
+    },
+    {
+     "k": "position",
+     "obj": "teddy",
+     "hide": true,
+     "label": "Position word: in",
+     "spot": "in"
+    }
+   ],
+   "why": [
+    "Position word from the problem: in."
+   ],
+   "ctx": "v><h5>Teacher words</h5><p>“Inside: in the middle, the fence all around it.”</p></details>"
+  },
+  {
+   "q": "audit-18dec position",
+   "old": [
+    {
+     "k": "topview",
+     "items": [
+      [
+       0,
+       1,
+       "fence"
+      ],
+      [
+       1,
+       1,
+       "hay"
+      ],
+      [
+       3,
+       2,
+       "tree"
+      ],
+      [
+       3,
+       1,
+       "cow"
+      ],
+      [
+       0,
+       1,
+       "sheep"
+      ],
+      [
+       1,
+       1,
+       "hen"
+      ],
+      [
+       2,
+       0,
+       "dog"
+      ]
+     ],
+     "cols": 4,
+     "rows": 3,
+     "view": "side",
+     "copy": true,
+     "words": true
+    },
+    {
+     "k": "position",
+     "obj": "teddy",
+     "hide": true,
+     "label": "Position word: on"
+    }
+   ],
+   "new": [
+    {
+     "k": "topview",
+     "items": [
+      [
+       0,
+       1,
+       "fence"
+      ],
+      [
+       1,
+       1,
+       "hay"
+      ],
+      [
+       3,
+       2,
+       "tree"
+      ],
+      [
+       3,
+       1,
+       "cow"
+      ],
+      [
+       0,
+       1,
+       "sheep"
+      ],
+      [
+       1,
+       1,
+       "hen"
+      ],
+      [
+       2,
+       0,
+       "dog"
+      ]
+     ],
+     "cols": 4,
+     "rows": 3,
+     "view": "side",
+     "copy": true,
+     "words": true
+    },
+    {
+     "k": "position",
+     "obj": "teddy",
+     "hide": true,
+     "label": "Position word: on",
+     "spot": "on"
+    }
+   ],
+   "why": [
+    "Position word from the problem: on."
+   ],
+   "ctx": "ion word: on&quot;}]\"></div><h5>Teacher words</h5><p>“On top of: up on it.”</p></details>"
+  },
+  {
+   "q": "audit-18dec position",
+   "old": [
+    {
+     "k": "topview",
+     "items": [
+      [
+       0,
+       1,
+       "fence"
+      ],
+      [
+       1,
+       1,
+       "hay"
+      ],
+      [
+       3,
+       2,
+       "tree"
+      ],
+      [
+       3,
+       1,
+       "cow"
+      ],
+      [
+       0,
+       1,
+       "sheep"
+      ],
+      [
+       1,
+       1,
+       "hen"
+      ],
+      [
+       2,
+       0,
+       "dog"
+      ]
+     ],
+     "cols": 4,
+     "rows": 3,
+     "view": "side",
+     "copy": true,
+     "words": true
+    },
+    {
+     "k": "position",
+     "obj": "teddy",
+     "hide": true,
+     "label": "Position word: under or next to"
+    }
+   ],
+   "new": [
+    {
+     "k": "topview",
+     "items": [
+      [
+       0,
+       1,
+       "fence"
+      ],
+      [
+       1,
+       1,
+       "hay"
+      ],
+      [
+       3,
+       2,
+       "tree"
+      ],
+      [
+       3,
+       1,
+       "cow"
+      ],
+      [
+       0,
+       1,
+       "sheep"
+      ],
+      [
+       1,
+       1,
+       "hen"
+      ],
+      [
+       2,
+       0,
+       "dog"
+      ]
+     ],
+     "cols": 4,
+     "rows": 3,
+     "view": "side",
+     "copy": true,
+     "words": true
+    },
+    {
+     "k": "position",
+     "obj": "teddy",
+     "hide": true,
+     "label": "Position word: under or next to",
+     "spot": "under"
+    }
+   ],
+   "why": [
+    "Position word from the problem: under."
+   ],
+   "ctx": ">Teacher words</h5><p>“Under and next to are different. Say the right word.”</p></details>"
+  },
+  {
+   "q": "audit-18dec position",
+   "old": [
+    {
+     "k": "position",
+     "obj": "teddy",
+     "hide": true,
+     "label": "Position word: under"
+    },
+    {
+     "k": "topview",
+     "items": [
+      [
+       0,
+       1,
+       "fence"
+      ],
+      [
+       1,
+       1,
+       "hay"
+      ],
+      [
+       3,
+       2,
+       "tree"
+      ],
+      [
+       3,
+       1,
+       "cow"
+      ],
+      [
+       0,
+       1,
+       "sheep"
+      ],
+      [
+       1,
+       1,
+       "hen"
+      ],
+      [
+       2,
+       0,
+       "dog"
+      ]
+     ],
+     "cols": 4,
+     "rows": 3,
+     "view": "side",
+     "copy": true,
+     "words": true
+    }
+   ],
+   "new": [
+    {
+     "k": "position",
+     "obj": "teddy",
+     "hide": true,
+     "label": "Position word: under",
+     "spot": "under"
+    },
+    {
+     "k": "topview",
+     "items": [
+      [
+       0,
+       1,
+       "fence"
+      ],
+      [
+       1,
+       1,
+       "hay"
+      ],
+      [
+       3,
+       2,
+       "tree"
+      ],
+      [
+       3,
+       1,
+       "cow"
+      ],
+      [
+       0,
+       1,
+       "sheep"
+      ],
+      [
+       1,
+       1,
+       "hen"
+      ],
+      [
+       2,
+       0,
+       "dog"
+      ]
+     ],
+     "cols": 4,
+     "rows": 3,
+     "view": "side",
+     "copy": true,
+     "words": true
+    }
+   ],
+   "why": [
+    "Position word from the problem: under."
+   ],
+   "ctx": "ord: under&quot;}]\"></div><h5>Teacher words</h5><p>“Under: below the tree.”</p></details>"
+  },
+  {
+   "q": "audit-18dec position",
+   "old": [
+    {
+     "k": "position",
+     "obj": "teddy",
+     "hide": true,
+     "label": "Position word: on"
+    },
+    {
+     "k": "topview",
+     "items": [
+      [
+       0,
+       1,
+       "fence"
+      ],
+      [
+       1,
+       1,
+       "hay"
+      ],
+      [
+       3,
+       2,
+       "tree"
+      ],
+      [
+       3,
+       1,
+       "cow"
+      ],
+      [
+       0,
+       1,
+       "sheep"
+      ],
+      [
+       1,
+       1,
+       "hen"
+      ],
+      [
+       2,
+       0,
+       "dog"
+      ]
+     ],
+     "cols": 4,
+     "rows": 3,
+     "view": "side",
+     "copy": true,
+     "words": true
+    }
+   ],
+   "new": [
+    {
+     "k": "position",
+     "obj": "teddy",
+     "hide": true,
+     "label": "Position word: on",
+     "spot": "on"
+    },
+    {
+     "k": "topview",
+     "items": [
+      [
+       0,
+       1,
+       "fence"
+      ],
+      [
+       1,
+       1,
+       "hay"
+      ],
+      [
+       3,
+       2,
+       "tree"
+      ],
+      [
+       3,
+       1,
+       "cow"
+      ],
+      [
+       0,
+       1,
+       "sheep"
+      ],
+      [
+       1,
+       1,
+       "hen"
+      ],
+      [
+       2,
+       0,
+       "dog"
+      ]
+     ],
+     "cols": 4,
+     "rows": 3,
+     "view": "side",
+     "copy": true,
+     "words": true
+    }
+   ],
+   "why": [
+    "Position word from the problem: on."
+   ],
+   "ctx": "ion word: on&quot;}]\"></div><h5>Teacher words</h5><p>“On top of: up on it.”</p></details>"
+  }
+ ],
+ "pk-bonds-to-10-3-parts": [
+  {
+   "q": "audit-18dec position",
+   "old": [
+    {
+     "k": "position",
+     "obj": "teddy",
+     "hide": true
+    },
+    {
+     "k": "placescene",
+     "scene": "table",
+     "items": [
+      [
+       "cat",
+       "under",
+       "table"
+      ]
+     ],
+     "ask": "under",
+     "hide": true
+    }
+   ],
+   "new": [
+    {
+     "k": "position",
+     "obj": "teddy",
+     "hide": true,
+     "spot": "under"
+    },
+    {
+     "k": "placescene",
+     "scene": "table",
+     "items": [
+      [
+       "cat",
+       "under",
+       "table"
+      ]
+     ],
+     "ask": "under",
+     "hide": true
+    }
+   ],
+   "why": [
+    "Position word from the problem: under."
+   ],
+   "ctx": "uot;hide&quot;: true}]\"></div><h5>Teacher words</h5><p>“Under means below.”</p></details>"
   }
  ]
 }

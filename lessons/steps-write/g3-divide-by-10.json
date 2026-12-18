@@ -1,0 +1,316 @@
+{
+ "warm-2": {
+  "goal": "We find: how many sides a hexagon has.",
+  "steps": [
+   "Put a finger on one side. Mark it.",
+   "Go around. Count each side once: 1, 2, 3, 4, 5, 6.",
+   "Stop when you get back to the mark.",
+   "So a hexagon has 6 sides."
+  ],
+  "why": "A hexagon is a shape with 6 straight sides.",
+  "say": [
+   "I count each side once.",
+   "A hexagon has 6 sides."
+  ],
+  "answer": "A hexagon has 6 sides."
+ },
+ "warm-1": {
+  "goal": "We find: half of 18.",
+  "steps": [
+   "Draw a bar for 18 in 2 equal parts.",
+   "Half is 1 part. Find 18 ÷ 2 = 9.",
+   "So half of 18 = 9."
+  ],
+  "why": "2 equal parts of 9 make 18.",
+  "say": [
+   "Half is 1 part.",
+   "18 ÷ 2 = 9.",
+   "Half of 18 is 9."
+  ],
+  "answer": "Half of 18 = 9."
+ },
+ "ido-0": {
+  "goal": "We find: 220 ÷ 10.",
+  "steps": [
+   "Write 220 in a place value chart: 2 hundreds and 2 tens.",
+   "÷ 10: every digit moves 1 place to the right.",
+   "2 hundreds become 2 tens. 2 tens become 2 ones.",
+   "So 220 ÷ 10 = 22."
+  ],
+  "why": "Every digit moves 1 place right, so the number is 10 times smaller. Check: 22 × 10 = 220.",
+  "say": [
+   "÷ 10: 1 place right.",
+   "The digits move.",
+   "220 ÷ 10 = 22."
+  ],
+  "answer": "220 ÷ 10 = 22."
+ },
+ "ido-1": {
+  "goal": "We find: 350 ÷ 10.",
+  "steps": [
+   "Write 350 in a place value chart: 3 hundreds and 5 tens.",
+   "÷ 10: every digit moves 1 place to the right.",
+   "3 hundreds become 3 tens. 5 tens become 5 ones.",
+   "So 350 ÷ 10 = 35."
+  ],
+  "why": "Every digit moves 1 place right, so the number is 10 times smaller. Check: 35 × 10 = 350.",
+  "say": [
+   "÷ 10: 1 place right.",
+   "The digits move.",
+   "350 ÷ 10 = 35."
+  ],
+  "answer": "350 ÷ 10 = 35."
+ },
+ "wedo-0": {
+  "goal": "We find: 70 ÷ 10.",
+  "steps": [
+   "Write 70 in a place value chart: 7 tens.",
+   "÷ 10: every digit moves 1 place to the right.",
+   "7 tens become 7 ones.",
+   "So 70 ÷ 10 = 7."
+  ],
+  "why": "Every digit moves 1 place right, so the number is 10 times smaller. Check: 7 × 10 = 70.",
+  "say": [
+   "÷ 10: 1 place right.",
+   "The digits move.",
+   "70 ÷ 10 = 7."
+  ],
+  "answer": "70 ÷ 10 = 7."
+ },
+ "wedo-1": {
+  "goal": "We find: 150 ÷ 10.",
+  "steps": [
+   "Write 150 in a place value chart: 1 hundred and 5 tens.",
+   "÷ 10: every digit moves 1 place to the right.",
+   "1 hundred becomes 1 ten. 5 tens become 5 ones.",
+   "So 150 ÷ 10 = 15."
+  ],
+  "why": "Every digit moves 1 place right, so the number is 10 times smaller. Check: 15 × 10 = 150.",
+  "say": [
+   "÷ 10: 1 place right.",
+   "The digits move.",
+   "150 ÷ 10 = 15."
+  ],
+  "answer": "150 ÷ 10 = 15."
+ },
+ "wedo-2": {
+  "goal": "We find: 250 ÷ 10.",
+  "steps": [
+   "Write 250 in a place value chart: 2 hundreds and 5 tens.",
+   "÷ 10: every digit moves 1 place to the right.",
+   "2 hundreds become 2 tens. 5 tens become 5 ones.",
+   "So 250 ÷ 10 = 25."
+  ],
+  "why": "Every digit moves 1 place right, so the number is 10 times smaller. Check: 25 × 10 = 250.",
+  "say": [
+   "÷ 10: 1 place right.",
+   "The digits move.",
+   "250 ÷ 10 = 25."
+  ],
+  "answer": "250 ÷ 10 = 25."
+ },
+ "wedo-3": {
+  "goal": "We find: 130 ÷ 10.",
+  "steps": [
+   "Write 130 in a place value chart: 1 hundred and 3 tens.",
+   "÷ 10: every digit moves 1 place to the right.",
+   "1 hundred becomes 1 ten. 3 tens become 3 ones.",
+   "So 130 ÷ 10 = 13."
+  ],
+  "why": "Every digit moves 1 place right, so the number is 10 times smaller. Check: 13 × 10 = 130.",
+  "say": [
+   "÷ 10: 1 place right.",
+   "The digits move.",
+   "130 ÷ 10 = 13."
+  ],
+  "answer": "130 ÷ 10 = 13."
+ },
+ "youdo-0": {
+  "goal": "We find: 30 ÷ 10.",
+  "steps": [
+   "Write 30 in a place value chart: 3 tens.",
+   "÷ 10: every digit moves 1 place to the right.",
+   "3 tens become 3 ones.",
+   "So 30 ÷ 10 = 3."
+  ],
+  "why": "Every digit moves 1 place right, so the number is 10 times smaller. Check: 3 × 10 = 30.",
+  "say": [
+   "÷ 10: 1 place right.",
+   "The digits move.",
+   "30 ÷ 10 = 3."
+  ],
+  "answer": "30 ÷ 10 = 3."
+ },
+ "youdo-3": {
+  "goal": "We find: 410 ÷ 10.",
+  "steps": [
+   "Write 410 in a place value chart: 4 hundreds and 1 ten.",
+   "÷ 10: every digit moves 1 place to the right.",
+   "4 hundreds become 4 tens. 1 ten becomes 1 one.",
+   "So 410 ÷ 10 = 41."
+  ],
+  "why": "Every digit moves 1 place right, so the number is 10 times smaller. Check: 41 × 10 = 410.",
+  "say": [
+   "÷ 10: 1 place right.",
+   "The digits move.",
+   "410 ÷ 10 = 41."
+  ],
+  "answer": "410 ÷ 10 = 41."
+ },
+ "exit-0": {
+  "goal": "We find: 480 ÷ 10 and 840 ÷ 10.",
+  "steps": [
+   "480 ÷ 10: digits move 1 place right. 480 ÷ 10 = 48.",
+   "840 ÷ 10: digits move 1 place right. 840 ÷ 10 = 84.",
+   "So 480 ÷ 10 = 48 and 840 ÷ 10 = 84."
+  ],
+  "why": "÷ 10 moves every digit 1 place to the right, each time.",
+  "say": [
+   "÷ 10: 1 place right.",
+   "Do each one.",
+   "48, 84."
+  ],
+  "answer": "480 ÷ 10 = 48 and 840 ÷ 10 = 84."
+ },
+ "youdo-1": {
+  "goal": "We find: 50 ÷ 10.",
+  "steps": [
+   "Write 50 in a place value chart: 5 tens.",
+   "÷ 10: every digit moves 1 place to the right.",
+   "5 tens become 5 ones.",
+   "So 50 ÷ 10 = 5."
+  ],
+  "why": "Every digit moves 1 place right, so the number is 10 times smaller. Check: 5 × 10 = 50.",
+  "say": [
+   "÷ 10: 1 place right.",
+   "The digits move.",
+   "50 ÷ 10 = 5."
+  ],
+  "answer": "50 ÷ 10 = 5."
+ },
+ "youdo-2": {
+  "goal": "We find: 230 ÷ 10.",
+  "steps": [
+   "Write 230 in a place value chart: 2 hundreds and 3 tens.",
+   "÷ 10: every digit moves 1 place to the right.",
+   "2 hundreds become 2 tens. 3 tens become 3 ones.",
+   "So 230 ÷ 10 = 23."
+  ],
+  "why": "Every digit moves 1 place right, so the number is 10 times smaller. Check: 23 × 10 = 230.",
+  "say": [
+   "÷ 10: 1 place right.",
+   "The digits move.",
+   "230 ÷ 10 = 23."
+  ],
+  "answer": "230 ÷ 10 = 23."
+ },
+ "youdo-4": {
+  "goal": "We find: 270 ÷ 10 and 720 ÷ 10.",
+  "steps": [
+   "270 ÷ 10: digits move 1 place right. 270 ÷ 10 = 27.",
+   "720 ÷ 10: digits move 1 place right. 720 ÷ 10 = 72.",
+   "So 270 ÷ 10 = 27 and 720 ÷ 10 = 72."
+  ],
+  "why": "÷ 10 moves every digit 1 place to the right, each time.",
+  "say": [
+   "÷ 10: 1 place right.",
+   "Do each one.",
+   "27, 72."
+  ],
+  "answer": "270 ÷ 10 = 27 and 720 ÷ 10 = 72."
+ },
+ "youdo-7": {
+  "goal": "We find: 360 ÷ 10.",
+  "steps": [
+   "Write 360 in a place value chart: 3 hundreds and 6 tens.",
+   "÷ 10: every digit moves 1 place to the right.",
+   "3 hundreds become 3 tens. 6 tens become 6 ones.",
+   "So 360 ÷ 10 = 36."
+  ],
+  "why": "Every digit moves 1 place right, so the number is 10 times smaller. Check: 36 × 10 = 360.",
+  "say": [
+   "÷ 10: 1 place right.",
+   "The digits move.",
+   "360 ÷ 10 = 36."
+  ],
+  "answer": "360 ÷ 10 = 36."
+ },
+ "youdo-6": {
+  "goal": "We find: how many 10 dh coins Aisha has.",
+  "steps": [
+   "QR 3 is 300 dh. 300 + 40 = 340 dh.",
+   "Each coin is 10 dh: 340 ÷ 10.",
+   "÷ 10: the digits move 1 place right. 34.",
+   "So 340 dh ÷ 10 = 34 coins."
+  ],
+  "why": "34 coins of 10 dh make 340 dh: 34 × 10 = 340.",
+  "say": [
+   "QR 3 and 40 dh.",
+   "That is 340 dh.",
+   "340 ÷ 10 = 34."
+  ],
+  "answer": "340 dh. 340 ÷ 10 = 34 coins."
+ },
+ "exit-1": {
+  "goal": "We find: the missing number.",
+  "steps": [
+   "? ÷ 10 = 36. Use the inverse: 36 × 10.",
+   "× 10: every digit moves 1 place left.",
+   "Write 0 in the empty ones place: 360.",
+   "So 360 ÷ 10 = 36."
+  ],
+  "why": "Check: 360 ÷ 10 = 36.",
+  "say": [
+   "Use the inverse.",
+   "36 × 10 = 360.",
+   "360 ÷ 10 = 36."
+  ],
+  "answer": "360 ÷ 10 = 36.",
+  "note": "Exit answer key is empty; 360 is worked out (36 × 10)."
+ },
+ "youdo-5": {
+  "goal": "We find: the missing numbers.",
+  "steps": [
+   "Use the inverse: × 10.",
+   "52 × 10: digits move 1 place left. 520.",
+   "9 × 10: the 9 moves 1 place left. 90.",
+   "So 520 ÷ 10 = 52 and 90 ÷ 10 = 9."
+  ],
+  "why": "Check: 520 ÷ 10 = 52 and 90 ÷ 10 = 9.",
+  "say": [
+   "Use the inverse.",
+   "52 × 10 = 520.",
+   "9 × 10 = 90."
+  ],
+  "answer": "520 and 90."
+ },
+ "warm-3": {
+  "goal": "We find: 1 m = ? cm.",
+  "steps": [
+   "Look at a meter stick.",
+   "Count the cm marks in 10s to the end.",
+   "So 1 m = 100 cm."
+  ],
+  "why": "Centi means one hundredth: 100 cm make 1 m.",
+  "say": [
+   "How many cm in 1 m?",
+   "1 m = 100 cm."
+  ],
+  "answer": "1 m = 100 cm."
+ },
+ "pre-2": {
+  "goal": "We find: 40 = ? tens.",
+  "steps": [
+   "Count in 10s to 40: 10, 20, 30, 40.",
+   "Count the 10s you said.",
+   "So 40 = 4 tens."
+  ],
+  "why": "Each 10 is 1 ten. 10, 20, 30, 40 is 4 tens.",
+  "say": [
+   "Count in 10s.",
+   "Count the 10s to 40.",
+   "40 is 4 tens."
+  ],
+  "answer": "40 = 4 tens."
+ }
+}

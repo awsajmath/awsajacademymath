@@ -1,0 +1,31 @@
+{
+ "warm-3": {
+  "goal": "We find: how many sides a hexagon has.",
+  "steps": [
+   "Put a finger on one side of the hexagon. Mark it.",
+   "Count each side once: 1, 2, 3, 4, 5, 6.",
+   "So a hexagon has 6 sides."
+  ],
+  "why": "We counted 6 straight sides, and hexa means 6.",
+  "say": [
+   "Hexa means 6.",
+   "A hexagon has 6 sides."
+  ],
+  "answer": "A hexagon has 6 sides."
+ },
+ "warm-1": {
+  "goal": "We find: the minutes in 1 hour.",
+  "steps": [
+   "The long hand goes round once in 1 hour.",
+   "Count in 5s round the clock: 5, 10, 15 ... 60.",
+   "So 1 hour = 60 minutes."
+  ],
+  "why": "12 jumps of 5 minutes take the long hand all the way round: 60.",
+  "say": [
+   "The long hand goes round once.",
+   "Count in 5s.",
+   "1 hour is 60 minutes."
+  ],
+  "answer": "1 hour = 60 minutes."
+ }
+}

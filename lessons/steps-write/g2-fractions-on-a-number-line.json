@@ -1,0 +1,32 @@
+{
+ "pre-1": {
+  "goal": "We find: half of 70.",
+  "steps": [
+   "Draw a bar for 70 in 2 equal parts.",
+   "Share 70 into 2 equal parts. 35 in each part.",
+   "So half of 70 is 35."
+  ],
+  "why": "2 parts of 35 make 70: 35 + 35 = 70.",
+  "say": [
+   "Share 70 into 2 parts.",
+   "35 in each part.",
+   "Half of 70 is 35."
+  ],
+  "answer": "Half of 70 is 35."
+ },
+ "warm-3": {
+  "goal": "We find: the total of 25 dh, 25 dh, 10 dh and 5 dh.",
+  "steps": [
+   "Start with the biggest coin: 25 dh.",
+   "Count on: 50, 60, 65 dh.",
+   "So the total is 65 dirhams."
+  ],
+  "why": "25 + 25 + 10 + 5 = 65 dirhams.",
+  "say": [
+   "Biggest first.",
+   "Count on: 25, 50, 60, 65.",
+   "It is 65 dirhams."
+  ],
+  "answer": "The total is 65 dirhams."
+ }
+}

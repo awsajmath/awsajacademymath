@@ -1,0 +1,302 @@
+{
+ "exit-0": {
+  "goal": "We find: the name of the polygon with 8 straight sides, and if its sides are equal or different.",
+  "steps": [
+   "Put a finger on one side. Count each side once: 8.",
+   "8 straight sides: an octagon.",
+   "Check the side lengths. They are all the same.",
+   "So it is an octagon. Its sides are equal."
+  ],
+  "why": "It has 8 straight sides, so it is an octagon, and every side is the same length.",
+  "say": [
+   "The number of sides",
+   "gives the name.",
+   "8 sides: octagon.",
+   "Its sides are equal."
+  ],
+  "answer": "It is an octagon, and its sides are equal.",
+  "note": "The answer key is empty. The answer (octagon; equal) is taken from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: the perimeter of a regular pentagon with sides of 5 cm.",
+  "steps": [
+   "Regular means all the sides are equal.",
+   "A pentagon has 5 sides. Each side is 5 cm.",
+   "Multiply: 5 × 5 = 25.",
+   "So the perimeter is 25 cm."
+  ],
+  "why": "A regular pentagon has 5 sides of 5 cm, and 5 × 5 = 25.",
+  "say": [
+   "Regular: all sides are 5 cm.",
+   "5 sides of 5 cm.",
+   "5 × 5 = 25 cm."
+  ],
+  "answer": "The perimeter is 25 cm.",
+  "note": "The answer key is empty. The answer (25 cm) is taken from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: all the polygons.",
+  "steps": [
+   "A polygon is closed and has only straight sides.",
+   "Test A, D and F: closed, all sides straight. Yes.",
+   "Test B, C and E: a curve or a gap. No.",
+   "So circle A, D and F. Do not circle B, C or E."
+  ],
+  "why": "A, D and F are closed with only straight sides; the others have a curve or a gap.",
+  "say": [
+   "A polygon is closed",
+   "with straight sides.",
+   "I circle A, D and F."
+  ],
+  "answer": "The polygons are A, D and F.",
+  "note": "The guide names only the polygons (triangle, hexagon, uneven pentagon) and the circle, not what B, C and E are, so the steps test them together."
+ },
+ "ido-1": {
+  "goal": "We decide: is this shape regular?",
+  "steps": [
+   "Regular needs 2 tests: equal sides and equal angles.",
+   "Test 1: are all the sides equal? Yes.",
+   "Test 2: are all the angles equal? No: 2 sharp, 2 wide.",
+   "So circle irregular."
+  ],
+  "why": "Its sides are equal but its angles are not, so it fails the angle test.",
+  "say": [
+   "Regular needs 2 tests:",
+   "sides and angles.",
+   "Angles equal: no.",
+   "It is irregular."
+  ],
+  "answer": "The shape is irregular."
+ },
+ "pre-0": {
+  "goal": "We find: how many sides a hexagon has.",
+  "steps": [
+   "Put a finger on one side. Mark it.",
+   "Tick each side once: 1, 2, 3, 4, 5, 6.",
+   "Stop when you get back to the mark.",
+   "So a hexagon has 6 sides."
+  ],
+  "why": "A hexagon is a shape with 6 straight sides.",
+  "say": [
+   "I tick each side.",
+   "A hexagon has 6 sides."
+  ],
+  "answer": "A hexagon has 6 sides."
+ },
+ "pre-2": {
+  "goal": "We find: the shape with all sides equal.",
+  "steps": [
+   "Shape A: 2 long sides and 2 short sides. Not all equal.",
+   "Shape B: all 4 sides are the same length. Equal.",
+   "So circle B."
+  ],
+  "why": "Shape B is a square with 4 equal sides; shape A has long and short sides.",
+  "say": [
+   "A square has",
+   "4 equal sides.",
+   "I circle B."
+  ],
+  "answer": "Shape B has all sides equal."
+ },
+ "wedo-0": {
+  "goal": "We find: how many sides, and the name of the shape.",
+  "steps": [
+   "Put a finger on one side. Mark it.",
+   "Count each side once: 1, 2, 3, 4, 5, 6, 7, 8.",
+   "8 straight sides: an octagon.",
+   "So it has 8 sides. It is an octagon."
+  ],
+  "why": "It has 8 straight sides, so it is an octagon.",
+  "say": [
+   "I count the sides.",
+   "8 sides:",
+   "it is an octagon."
+  ],
+  "answer": "It has 8 sides, so it is an octagon."
+ },
+ "wedo-1": {
+  "goal": "We decide: is Tiny right that the shape is regular? Circle True or False.",
+  "steps": [
+   "Regular needs equal sides and equal angles.",
+   "Test the sides: all 12 are equal. Yes.",
+   "Test the angles: some point in, some point out. No.",
+   "Tiny is not right.",
+   "So circle False."
+  ],
+  "why": "The sides are equal but the angles are not, so the shape is not regular.",
+  "say": [
+   "Regular needs 2 tests:",
+   "sides and angles.",
+   "The angles are not equal.",
+   "Tiny is not right."
+  ],
+  "answer": "False: the sides are equal, but the angles are not, so it is not regular.",
+  "note": "The guide's class echo says \"It is [False]\"; the say lines use \"Tiny is not right.\""
+ },
+ "wedo-2": {
+  "goal": "We find: all the regular polygons.",
+  "steps": [
+   "Regular means equal sides and equal angles.",
+   "Test A, C and E: sides equal, angles equal. Yes.",
+   "Test B, D and F: sides or angles not all equal. No.",
+   "So circle A, C and E."
+  ],
+  "why": "The square, the equal triangle and the regular hexagon pass both tests; the others fail one.",
+  "say": [
+   "Regular means equal sides",
+   "and equal angles.",
+   "I circle A, C and E."
+  ],
+  "answer": "The regular polygons are A, C and E.",
+  "note": "The guide says the rectangle, rhombus and uneven pentagon fail but does not give their letters, so the steps test B, D and F together."
+ },
+ "wedo-3": {
+  "goal": "We find: the perimeter of a regular hexagon with sides of 4 cm.",
+  "steps": [
+   "Regular means all the sides are equal.",
+   "A hexagon has 6 sides. Each side is 4 cm.",
+   "Multiply: 6 × 4 = 24.",
+   "So the perimeter is 24 cm."
+  ],
+  "why": "A regular hexagon has 6 sides of 4 cm, and 6 × 4 = 24.",
+  "say": [
+   "Regular: all sides are 4 cm.",
+   "6 sides of 4 cm.",
+   "6 × 4 = 24 cm."
+  ],
+  "answer": "The perimeter is 24 cm."
+ },
+ "youdo-0": {
+  "goal": "We find: the name of the shape.",
+  "steps": [
+   "Put a finger on one side. Mark it.",
+   "Count each side once: 1, 2, 3, 4, 5.",
+   "5 straight sides: a pentagon.",
+   "So it is a pentagon."
+  ],
+  "why": "It has 5 straight sides, so it is a pentagon.",
+  "say": [
+   "I count the sides.",
+   "5 sides:",
+   "it is a pentagon."
+  ],
+  "answer": "It is a pentagon."
+ },
+ "youdo-1": {
+  "goal": "We decide: is this shape a polygon?",
+  "steps": [
+   "A polygon is closed and has only straight sides.",
+   "Run a finger along each side.",
+   "One side is curved.",
+   "So circle No."
+  ],
+  "why": "It has a curved side, and a polygon has only straight sides.",
+  "say": [
+   "A polygon has",
+   "only straight sides.",
+   "It has a curved side.",
+   "I circle No."
+  ],
+  "answer": "No, it is not a polygon because it has a curved side."
+ },
+ "youdo-2": {
+  "goal": "We find: the name of the shape.",
+  "steps": [
+   "Put a finger on one side. Mark it.",
+   "Tick each side once: 1, 2, 3, 4, 5, 6.",
+   "6 straight sides: a hexagon.",
+   "So it is a hexagon, even though it looks like an L."
+  ],
+  "why": "It has 6 straight sides, so it is a hexagon, whatever it looks like.",
+  "say": [
+   "I count the sides,",
+   "not the look.",
+   "6 straight sides:",
+   "it is a hexagon."
+  ],
+  "answer": "It is a hexagon."
+ },
+ "youdo-3": {
+  "goal": "We decide: the name of a polygon with 8 sides.",
+  "steps": [
+   "A hexagon has 6 sides. Not this one.",
+   "A pentagon has 5 sides. Not this one.",
+   "An octagon has 8 sides. Yes.",
+   "So circle b) octagon."
+  ],
+  "why": "An octagon is a polygon with 8 sides.",
+  "say": [
+   "The number of sides",
+   "gives the name.",
+   "8 sides: octagon.",
+   "I circle b."
+  ],
+  "answer": "A polygon with 8 sides is an octagon."
+ },
+ "youdo-4": {
+  "goal": "We decide: is this rectangle regular?",
+  "steps": [
+   "Regular needs equal sides and equal angles.",
+   "Test the angles: all 4 are right angles. Yes.",
+   "Test the sides: 2 long, 2 short. No.",
+   "So circle irregular."
+  ],
+  "why": "Its angles are equal but its sides are not, so it fails the side test.",
+  "say": [
+   "Regular needs 2 tests:",
+   "sides and angles.",
+   "Sides equal: no.",
+   "It is irregular."
+  ],
+  "answer": "The rectangle is irregular."
+ },
+ "youdo-5": {
+  "goal": "We find: a way to draw 2 different quadrilaterals.",
+  "steps": [
+   "Use a ruler. Join 4 dots with straight lines: a square.",
+   "Check: closed, 4 straight sides.",
+   "Join 4 different dots: a kite.",
+   "Check: 4 straight sides, not the same as the square.",
+   "So I drew 2 different quadrilaterals: a square and a kite."
+  ],
+  "why": "Each shape is closed with 4 straight sides, and the 2 shapes are different.",
+  "say": [
+   "A quadrilateral has",
+   "4 straight sides.",
+   "A square and a kite."
+  ],
+  "answer": "I drew 2 different quadrilaterals, for example a square and a kite."
+ },
+ "youdo-6": {
+  "goal": "We find: a way to draw 2 shapes that are not quadrilaterals.",
+  "steps": [
+   "A quadrilateral has 4 sides. Our shapes must not.",
+   "Use a ruler. Join 3 dots: a triangle.",
+   "Join 5 dots: a pentagon.",
+   "Check: count the sides. 3 and 5, not 4.",
+   "So I drew a triangle and a pentagon."
+  ],
+  "why": "A triangle has 3 sides and a pentagon has 5, so neither has 4 sides.",
+  "say": [
+   "Not a quadrilateral:",
+   "not 4 sides.",
+   "A triangle and a pentagon."
+  ],
+  "answer": "I drew 2 shapes that are not quadrilaterals, for example a triangle and a pentagon."
+ },
+ "youdo-7": {
+  "goal": "We find: the perimeter of an octagon with 8 equal sides of 4 inches.",
+  "steps": [
+   "An octagon has 8 sides.",
+   "Each side is 4 inches.",
+   "Multiply: 8 × 4 = 32.",
+   "So the perimeter is 32 inches."
+  ],
+  "why": "There are 8 sides of 4 inches, and 8 × 4 = 32.",
+  "say": [
+   "All 8 sides are 4 inches.",
+   "8 × 4 = 32 inches."
+  ],
+  "answer": "The perimeter is 32 inches."
+ }
+}

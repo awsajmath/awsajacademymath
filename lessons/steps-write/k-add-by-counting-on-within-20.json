@@ -1,0 +1,66 @@
+{
+ "pre-1": {
+  "goal": "We find: 6, 7, 8, ?",
+  "steps": [
+   "Count on. Each number is 1 more.",
+   "Start at 8. Jump +1.",
+   "8 + 1 = 9.",
+   "So 6, 7, 8, 9."
+  ],
+  "why": "9 is 1 more than 8.",
+  "say": [
+   "I count on from 6.",
+   "Each number is 1 more.",
+   "6, 7, 8, 9."
+  ],
+  "answer": "The next number is 9."
+ },
+ "warm-3": {
+  "goal": "We find: which shape is the triangle.",
+  "steps": [
+   "Look at each shape.",
+   "Run your finger along each side. Count the sides.",
+   "The shape in the middle has 3 straight sides.",
+   "So the triangle is in the middle. Circle it."
+  ],
+  "why": "It has 3 straight sides and 3 corners, so it is a triangle.",
+  "say": [
+   "A triangle has 3 sides.",
+   "It has 3 corners.",
+   "The triangle is in the middle."
+  ],
+  "answer": "The triangle is in the middle."
+ },
+ "warm-0": {
+  "goal": "We find: how many balls?",
+  "steps": [
+   "Touch each ball once.",
+   "Say 1 number for each: 1, 2, 3, 4, 5, 6.",
+   "Keep going: 7, 8.",
+   "So there are 8 balls."
+  ],
+  "why": "One touch, one number. The last number we said was 8.",
+  "say": [
+   "Touch each ball once.",
+   "Say 1 number for each.",
+   "There are 8 balls."
+  ],
+  "answer": "There are 8 balls."
+ },
+ "youdo-7": {
+  "goal": "We find: 5 + ? = 8",
+  "steps": [
+   "The whole is 8. One part is 5.",
+   "Touch 5. Count on to 8: 6, 7, 8.",
+   "Count the jumps: 3.",
+   "So 5 + 3 = 8."
+  ],
+  "why": "From 5 to 8 is 3 jumps, so 5 and 3 make 8.",
+  "say": [
+   "Start at 5.",
+   "Count on: 6, 7, 8.",
+   "5 + 3 = 8."
+  ],
+  "answer": "5 + 3 = 8. The missing number is 3."
+ }
+}

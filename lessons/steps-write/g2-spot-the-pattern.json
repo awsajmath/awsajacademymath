@@ -1,0 +1,101 @@
+{
+ "pre-2": {
+  "goal": "We find: 20 more than 50.",
+  "steps": [
+   "50 is 5 tens. 20 is 2 tens.",
+   "Count on 2 tens: 60, 70.",
+   "So 20 more than 50 is 70."
+  ],
+  "why": "5 tens and 2 tens make 7 tens.",
+  "say": [
+   "20 more is 2 more tens.",
+   "50, 60, 70.",
+   "20 more than 50 is 70."
+  ],
+  "answer": "20 more than 50 is 70."
+ },
+ "youdo-3": {
+  "goal": "We find: the missing numbers in 3 sentences.",
+  "steps": [
+   "500 more than 238: hundreds 2 + 5 = 7. That is 738.",
+   "727 is ? less than 729: ones 9 − 7 = 2.",
+   "429 is 20 more than ?: take 2 tens from 429. That is 409.",
+   "Check: only one digit changes each time.",
+   "So 738, 2 and 409."
+  ],
+  "why": "Each time only one place changes: hundreds, then ones, then tens.",
+  "say": [
+   "Change only one digit.",
+   "238 + 500 = 738.",
+   "729 − 2 = 727.",
+   "409 + 20 = 429."
+  ],
+  "answer": "500 more than 238 is 738, 727 is 2 less than 729, and 429 is 20 more than 409."
+ },
+ "warm-0": {
+  "goal": "We find: 40 + 30 = ?",
+  "steps": [
+   "40 is 4 tens. 30 is 3 tens.",
+   "Think 4 + 3 = 7.",
+   "7 tens is 70.",
+   "So 40 + 30 = 70."
+  ],
+  "why": "4 + 3 = 7, so 4 tens + 3 tens = 7 tens.",
+  "say": [
+   "40 is 4 tens.",
+   "30 is 3 tens.",
+   "4 + 3 = 7.",
+   "40 + 30 = 70."
+  ],
+  "answer": "40 + 30 = 70."
+ },
+ "pre-0": {
+  "goal": "We find: 20 + 40 = ?",
+  "steps": [
+   "20 is 2 tens. 40 is 4 tens.",
+   "Think 2 + 4 = 6.",
+   "6 tens is 60.",
+   "So 20 + 40 = 60."
+  ],
+  "why": "2 + 4 = 6, so 2 tens + 4 tens = 6 tens.",
+  "say": [
+   "20 is 2 tens.",
+   "40 is 4 tens.",
+   "2 + 4 = 6.",
+   "20 + 40 = 60."
+  ],
+  "answer": "20 + 40 = 60."
+ },
+ "pre-1": {
+  "goal": "We find: 800 − 300 = ?",
+  "steps": [
+   "800 is 8 hundreds. 300 is 3 hundreds.",
+   "Think 8 − 3 = 5.",
+   "5 hundreds is 500.",
+   "So 800 − 300 = 500."
+  ],
+  "why": "8 − 3 = 5, so 8 hundreds − 3 hundreds = 5 hundreds.",
+  "say": [
+   "800 is 8 hundreds.",
+   "300 is 3 hundreds.",
+   "8 − 3 = 5.",
+   "800 − 300 = 500."
+  ],
+  "answer": "800 − 300 = 500."
+ },
+ "warm-3": {
+  "goal": "We find: the total of 25 dh, 25 dh and 10 dh.",
+  "steps": [
+   "Start with the biggest coin: 25 dh.",
+   "Count on: 50, 60 dh.",
+   "So the total is 60 dirhams."
+  ],
+  "why": "25 + 25 + 10 = 60 dirhams.",
+  "say": [
+   "Biggest first.",
+   "Count on: 25, 50, 60.",
+   "It is 60 dirhams."
+  ],
+  "answer": "The total is 60 dirhams."
+ }
+}

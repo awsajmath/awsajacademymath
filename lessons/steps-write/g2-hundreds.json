@@ -1,0 +1,154 @@
+{
+ "ido-0": {
+  "goal": "We find: what number is shown? Count in 100s.",
+  "steps": [
+   "Each flat is 1 hundred.",
+   "Touch each flat. Count in 100s.",
+   "100, 200, 300, 400, 500.",
+   "There are 5 hundreds.",
+   "So the number shown is 500."
+  ],
+  "why": "5 flats of 100 make 500.",
+  "say": [
+   "A flat is 1 hundred.",
+   "I count in 100s.",
+   "100, 200, 300, 400, 500.",
+   "5 hundreds is 500."
+  ],
+  "answer": "The number shown is 500."
+ },
+ "wedo-0": {
+  "goal": "We find: what number is shown? Count in 100s.",
+  "steps": [
+   "Each flat is 1 hundred.",
+   "3 flats are counted: 100, 200, 300.",
+   "Touch the last flat. Jump +100.",
+   "300 + 100 = 400.",
+   "So the number shown is 400."
+  ],
+  "why": "4 flats of 100 make 400.",
+  "say": [
+   "A flat is 1 hundred.",
+   "I count in 100s.",
+   "100, 200, 300, 400.",
+   "4 hundreds is 400."
+  ],
+  "answer": "The number shown is 400."
+ },
+ "wedo-2": {
+  "goal": "We find: the missing numbers on the 100s track.",
+  "steps": [
+   "Start at 100. Jump +100 each time.",
+   "200 + 100 = 300.",
+   "400 + 100 = 500.",
+   "500 + 100 = 600.",
+   "Check: 600 + 100 = 700. 700 is on the track.",
+   "So the missing numbers are 300, 500 and 600."
+  ],
+  "why": "Each box is 100 more, and 600 + 100 lands on 700.",
+  "say": [
+   "Each step is 1 more hundred.",
+   "100, 200, 300, 400.",
+   "500, 600, 700."
+  ],
+  "answer": "The missing numbers are 300, 500 and 600."
+ },
+ "youdo-3": {
+  "goal": "We find: the missing numbers on the 100s track.",
+  "steps": [
+   "Start at 200. Jump +100 each time.",
+   "300 + 100 = 400.",
+   "400 + 100 = 500.",
+   "Check: 500 + 100 = 600. 600 is on the track.",
+   "600 + 100 = 700.",
+   "So the missing numbers are 400, 500 and 700."
+  ],
+  "why": "Each box is 100 more, and 500 + 100 lands on 600.",
+  "say": [
+   "Each step is 1 more hundred.",
+   "200, 300, 400.",
+   "500, 600, 700."
+  ],
+  "answer": "The missing numbers are 400, 500 and 700."
+ },
+ "youdo-5": {
+  "goal": "We find: the missing numbers, counting back in 100s.",
+  "steps": [
+   "Count back. Jump −100 each time.",
+   "900 − 100 = 800.",
+   "Check: 800 − 100 = 700. 700 is on the track.",
+   "700 − 100 = 600.",
+   "Check: 600 − 100 = 500.",
+   "So the missing numbers are 800 and 600."
+  ],
+  "why": "Each box is 100 less, and 600 is 100 more than 500.",
+  "say": [
+   "I count back in 100s.",
+   "Each step is 100 less.",
+   "900, 800, 700.",
+   "600, 500."
+  ],
+  "answer": "The missing numbers are 800 and 600."
+ },
+ "warm-0": {
+  "goal": "We find: how many sides the pentagon has.",
+  "steps": [
+   "Put a dot on one side. It is the start.",
+   "Count each side once: 1, 2, 3, 4, 5.",
+   "Stop when you get back to the start.",
+   "So the pentagon has 5 sides."
+  ],
+  "why": "Each side of the pentagon counted once makes 5 sides.",
+  "say": [
+   "I count each side once.",
+   "A pentagon has 5 sides."
+  ],
+  "answer": "The pentagon has 5 sides."
+ },
+ "pre-1": {
+  "goal": "We find: 10 more than 90.",
+  "steps": [
+   "Show 9 rods: 9 tens.",
+   "Add 1 more rod: 10 tens.",
+   "10 tens make 1 hundred.",
+   "So 10 more than 90 is 100."
+  ],
+  "why": "9 tens and 1 ten make 10 tens, which is 1 hundred.",
+  "say": [
+   "9 tens and 1 ten.",
+   "10 tens make 1 hundred.",
+   "10 more than 90 is 100."
+  ],
+  "answer": "10 more than 90 is 100."
+ },
+ "warm-1": {
+  "goal": "We find: the total of 25 dh, 10 dh, 5 dh and 1 dh.",
+  "steps": [
+   "Start with the biggest coin: 25 dh.",
+   "Count on: 35, 40, 41 dh.",
+   "So the total is 41 dirhams."
+  ],
+  "why": "25 + 10 + 5 + 1 = 41 dirhams.",
+  "say": [
+   "Biggest first.",
+   "Count on: 25, 35, 40, 41.",
+   "It is 41 dirhams."
+  ],
+  "answer": "The total is 41 dirhams."
+ },
+ "pre-0": {
+  "goal": "We find: 4 tens = ?",
+  "steps": [
+   "Each ten is 10.",
+   "Count the 4 tens in 10s. Touch each one.",
+   "So 4 tens is 40."
+  ],
+  "why": "Each ten is 10. 10, 20, 30, 40: 4 tens is 40.",
+  "say": [
+   "Count in 10s.",
+   "10, 20, 30, 40.",
+   "4 tens is 40."
+  ],
+  "answer": "4 tens is 40."
+ }
+}

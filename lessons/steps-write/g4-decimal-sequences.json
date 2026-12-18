@@ -1,0 +1,20 @@
+{
+ "warm-1": {
+  "goal": "We decide: which number is a multiple of 6?",
+  "steps": [
+   "Count in 6s: 6, 12, 18, 24, 30, 36, 42, 48, 54.",
+   "42 is in the count. Yes.",
+   "26 is between 24 and 30. No.",
+   "32 is between 30 and 36. No.",
+   "50 is between 48 and 54. No.",
+   "So circle 42."
+  ],
+  "why": "42 = 6 × 7. 26, 32 and 50 are not in the 6s count.",
+  "say": [
+   "Count in 6s.",
+   "42 is in the count.",
+   "Circle 42."
+  ],
+  "answer": "42 is a multiple of 6."
+ }
+}

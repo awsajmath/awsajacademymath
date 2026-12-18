@@ -1,0 +1,16 @@
+{
+ "warm-3": {
+  "goal": "We find: 35 hundredths as a decimal.",
+  "steps": [
+   "35 hundredths is 3 tenths and 5 hundredths.",
+   "Place value chart: 0 ones, 3 tenths, 5 hundredths.",
+   "So 35 hundredths = 0.35."
+  ],
+  "why": "Hundredths are the second place after the decimal point.",
+  "say": [
+   "Tenths first, then hundredths.",
+   "35 hundredths is 0.35."
+  ],
+  "answer": "35 hundredths = 0.35."
+ }
+}

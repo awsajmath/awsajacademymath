@@ -2701,7 +2701,8 @@
     estimateline: c => { const f = +c.from, t = +c.to; if (!(t > f)) return null;
       const m = c.n === '?' || c.n == null ? (c.at != null ? { at: c.at, show: '?' } : null) : { at: c.n, label: String(c.n) };
       return Object.assign({ k: 'numberline', from: f, to: t, step: (t - f) / (c.ticks === 'none' ? 2 : 10), labels: 'ends' }, m ? { marks: [m] } : {}); },
-    thermometer: c => Object.assign({ k: 'numberline', from: c.min, to: c.max, step: c.step, marks: [{ at: c.value, show: '?' }] }, c.value2 != null ? { jumps: [[c.value, c.value + c.value2]] } : {}),
+    // value2: the change (+ warmer, − colder): jump from value, the "?" where it lands (18 Dec audit: the "?" sat on the start)
+    thermometer: c => Object.assign({ k: 'numberline', from: c.min, to: c.max, step: c.step, marks: [{ at: c.value2 != null ? c.value + c.value2 : c.value, show: '?' }] }, c.value2 != null ? { jumps: [[c.value, c.value + c.value2]] } : {}),
     ratiotable: c => { const P = Array.isArray(c.pairs) ? c.pairs : [], R = Array.isArray(c.rows) ? c.rows : [];
       if (!P.length || R.length < 2 || !(+P[0][0])) return null; return { k: 'convert', from: R[0], to: R[1], factor: P[0][1] / P[0][0], rows: P.map(p => p[0]) }; },
     // a rectangle with sides up to 10: the geoboard; any other perimeter set-up: Walk the edge (tk/walkedge.js, Tim 18 Dec)
@@ -3292,6 +3293,9 @@
   // Steps on each problem: step by step on the problem, in place or in a pop-up (probsteps.js, PROBSTEPS.md)
   if (PLAYER_DIR && !window.AwsajSteps) { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = PLAYER_DIR + 'probsteps.css'; document.head.appendChild(l);
     const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'probsteps.js'; document.body.appendChild(sc); }
+  // Make it, See it, Write it: chip row on teacher-led slides, exit-ticket pill, Make it / See it lines (cpa.js, L6, Tim 13 Dec)
+  if (PLAYER_DIR && !window.AwsajCPA) { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = PLAYER_DIR + 'cpa.css'; document.head.appendChild(l);
+    const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'cpa.js'; document.body.appendChild(sc); }
   // the lesson part bar in the top bar (partbar.js, Tim 4 Dec, Simplify item 6, option B)
   if (PLAYER_DIR && !window.AwsajParts) { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = PLAYER_DIR + 'partbar.css'; document.head.appendChild(l);
     const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'partbar.js'; document.body.appendChild(sc); }

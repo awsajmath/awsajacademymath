@@ -1,5 +1,5 @@
 /* Kit tool: jug (Measuring jug). Key and set-up keys as before: { k: 'jug', value (or "?" with answer), max, step, minor
-   (marks between numbers), unit, hide } (a jug with a scale), or { k: 'jug', scale: false, jugs: [0.9, 0.2] } (2 or 3
+   (marks between numbers), unit, hide (the amount is a "?" until shown unless hide: false) } (a jug with a scale), or { k: 'jug', scale: false, jugs: [0.9, 0.2] } (2 or 3
    containers to compare, how full each is), label. PK-K with no set-up: 2 containers; a lesson about cups: a cups jug.
    On the shared touch frame (TOOLS_PLAN, 4 Dec): no pop-ups. Drag the water up or down (it snaps to the marks); tap a
    numbered mark = fill to it; Compare: tap a container to pick it. Beside the picture (a tall model, layout 'side'):
@@ -12,6 +12,10 @@
   const TK = window.AwsajTK, W3 = window.AwsajW3; if (!TK || !W3) return;
   const { esc, clamp, num, int, NS, P2S, HELPBTN, elC, size } = TK.util;
   const MW = 440, H = 552;                               // the measuring jug's picture
+  const mL = u => /^ml$/i.test(u) ? 'mL' : u;          // always written "mL" (not "ml")
+  // the numbers the problem gives: its words, and its data's gives (LESSON.best)
+  const gives = () => { const P = window.AwsajPlayer, L = window.LESSON || {}, q = P && P.currentProblem && P.currentProblem(), r = L.best && L.best[q ? (q.key || q.label || 'slide') : 'none'];
+    return TK.numsIn(TK.textOf(TK.probEl())).concat(r && Array.isArray(r.gives) ? TK.numsIn(r.gives.join(' ')) : []); };
   const isQ = v => typeof v === 'string' && v.trim() === '?';
   const PSZ = [[200, 450], [140, 300], [104, 200]], PG = 44, PX = 24;
   const plainW = s => PX * 2 + s.lv.reduce((t, _, i) => t + (PSZ[i] || PSZ[2])[0], 0) + PG * (s.lv.length - 1);
@@ -26,25 +30,27 @@
   const fix3 = v => Math.round(v * 1000) / 1000;
   const word = v => v >= 0.97 ? 'full' : v <= 0.03 ? 'empty' : Math.abs(v - 0.5) < 0.08 ? 'half full' : v > 0.75 ? 'nearly full' : v < 0.25 ? 'nearly empty' : v > 0.5 ? 'more than half full' : 'less than half full';
   const NAMES = n => n === 2 ? ['big', 'small'] : ['big', 'middle', 'small'];
-  const amt = s => W3.nice(fix3(s.lv[0])) + (s.unit ? ' ' + s.unit : '');
+  const amt = s => W3.nice(fix3(s.lv[0])) + (s.unit ? ' ' + mL(s.unit) : '');
   // the scale's choices (gear): Up to, A number every (1 to 20 numbers on the jug)
   const MAXES = [1, 2, 3, 4, 5, 6, 8, 10, 12, 15, 16, 20, 25, 30, 40, 50, 60, 80, 100, 200, 250, 300, 400, 500, 600, 800, 1000, 1500, 2000, 2500, 3000, 4000, 5000, 10000];
   const STEPS = [0.1, 0.2, 0.25, 0.5, 1, 2, 2.5, 5, 10, 20, 25, 50, 100, 200, 250, 500, 1000, 2000, 2500, 5000];
   const okStep = (max, v) => { const n = max / v; return Math.abs(n - Math.round(n)) < 1e-6 && n >= 1 && n <= 20; };
   const bestStep = max => STEPS.filter(v => okStep(max, v)).find(v => max / v <= 10) || STEPS.filter(v => okStep(max, v)).pop() || max / 10;
-  const UNITS = [['ml', 'ml'], ['L', 'L'], ['cups', 'cups'], ['fl oz', 'fl oz'], ['', 'none']];
+  const UNITS = [['mL', 'mL'], ['L', 'L'], ['cups', 'cups'], ['fl oz', 'fl oz'], ['', 'none']];
   const def = {
     key: 'jug', title: 'Measuring jug', icon: '🫗', place: 'tab', kit: 'Dial', ctrlAt: 'side', headH: 0, winId: 'p-jug',
     winW: (ctx, AW) => Math.min(AW * 0.5, 680),
     init(cfg, ctx) {
       const early = /^(PK|K)/.test(String(ctx.grade || '')), cups = /cup|pint|quart|gallon/i.test(String((window.LESSON || {}).title || ''));
       const plain = cfg.scale === false || (early && cfg.value == null && cfg.max == null && cfg.scale !== true);
-      const d = cups ? { max: 8, step: 1, minor: 2, unit: 'cups', value: 3 } : { max: 1000, step: 100, minor: 2, unit: 'ml', value: 600 };
+      const d = cups ? { max: 8, step: 1, minor: 2, unit: 'cups', value: 3 } : { max: 1000, step: 100, minor: 2, unit: 'mL', value: 600 };
       const max = num(cfg.max) > 0 ? num(cfg.max) : d.max, step = num(cfg.step) > 0 ? num(cfg.step) : (cfg.max != null ? max / 10 : d.step);
       const minor = clamp(int(cfg.minor, cfg.step != null || cfg.max != null ? 2 : d.minor), 1, 10), unit = cfg.unit != null ? String(cfg.unit) : d.unit;
       const vq = isQ(cfg.value), v0 = vq ? cfg.answer : cfg.value;
-      // hq: the amount is a "?" (value "?", hide, hideAnswer, or a jug with no set-up: read the scale first)
-      const s = { plain, max, step, minor, unit, lv: [], hq: vq || !!cfg.hide || cfg.value == null, rev: {} };
+      // hq: the amount is a "?" until Show steps, Show answer or a tap (tool audit 18 Dec: "1/4 of 1,000" opened reading
+      // 250 mL), unless the problem gives it; hide: false shows it at once
+      let giv = false; if (cfg.hide == null && !vq && cfg.value != null) { try { const x = num(cfg.value, NaN); giv = gives().some(g => Math.abs(g - x) < 1e-9); } catch (e) { giv = false; } }
+      const s = { plain, max, step, minor, unit, lv: [], hq: cfg.hide != null ? cfg.hide !== false : !giv, rev: {} };
       s.lv = plain ? (Array.isArray(cfg.jugs) ? cfg.jugs : [0.9, 0.4]).slice(0, 3).map(v => clamp(num(v) || 0, 0, 1)) : [clamp(num(v0 != null ? v0 : d.value) || 0, 0, max)];
       if (!s.lv.length) s.lv = [0.9, 0.4];
       return s;
@@ -53,7 +59,7 @@
     read(ctx) {
       const s = ctx.s;
       if (s.plain) return s.lv.map((v, i) => ({ k: 'w' + i, label: `The ${NAMES(s.lv.length)[i]} one is`, val: word(v) }));
-      return s.hq && !ctx.shown('v') ? [{ k: 'v', label: 'The jug holds', val: amt(s), big: true }] : [];
+      return s.hq ? [{ k: 'v', label: 'The jug holds', val: amt(s), html: `<span style="color:var(--dm-blue)">${esc(amt(s))}</span>`, big: true }] : [];
     },
     pick(ctx) { const j = ctx.sel && ctx.sel.jug; return Number.isInteger(j) && j < ctx.s.lv.length ? j : 0; },
     controls(ctx) {
@@ -85,7 +91,7 @@
           dec: () => { const v = si >= 0 ? sts[si - 1] : sts.filter(x => x < s.step).pop(); if (!v) { ctx.toast('Up to 20 numbers on the jug'); return false; } s.step = v; } },
         { t: 'step', k: 'minor', label: 'Marks between numbers', val: s.minor - 1, min: 0, max: 9, opt: true,
           inc: () => { if (s.minor >= 10) return false; s.minor++; }, dec: () => { if (s.minor <= 1) return false; s.minor--; s.lv = [snapV(s, s.lv[0])]; } },
-        { t: 'seg', k: 'unit', label: 'The unit', val: s.unit, opt: true, opts: UNITS, pick: v => { if (v === s.unit) return false; s.unit = v; } },
+        { t: 'seg', k: 'unit', label: 'The unit', val: mL(s.unit), opt: true, opts: UNITS, pick: v => { if (v === mL(s.unit)) return false; s.unit = v; } },
         { t: 'btn', k: 'hq', label: hid ? 'Show the amount' : 'Hide the amount (?)', ic: hid ? 'eye' : 'eyeoff', opt: true, run: () => { if (hid) s.rev.v = true; else { s.hq = true; s.rev.v = false; s.all = false; } } },
         { t: 'btn', k: 'fill', label: 'Fill it', ic: 'plus', opt: true, dis: s.lv[0] >= s.max, why: 'It is full', run: () => { s.lv[0] = s.max; } },
         { t: 'btn', k: 'empty', label: 'Empty it', ic: 'minus', opt: true, dis: s.lv[0] <= 0, why: 'It is empty', run: () => { s.lv[0] = 0; } },
@@ -98,14 +104,14 @@
       if (!s.hq || ctx.shown('v')) out.push(amt(s));
       return out;
     },
-    // the amount is the problem's answer: it becomes a "?" (the water stays where it is)
-    hideAnswer(cfg, A) { const v = num(cfg.value, NaN); if (cfg.scale !== false && Number.isFinite(v) && A.hit(v)) cfg.hide = true; return cfg; },
+    // the amount is the problem's answer: it stays a "?" (the water stays where it is); a number the problem gives shows
+    hideAnswer(cfg, A) { const v = num(cfg.value, NaN); if (cfg.scale !== false && Number.isFinite(v) && cfg.hide == null) cfg.hide = A.hit(v) || !(A.gives || []).some(g => Math.abs(g - v) < 1e-9); return cfg; },
     // Show steps (Tim, 4 Dec): one mark lit a step, counting up the jug to the water: the numbered marks ("100, 200"), then
     // the small marks ("200 + 50 = 250"), then the water line with the amount. Compare: each container's water in turn
     steps(ctx) {
       const s = ctx.s;
       if (s.plain) return s.lv.map((v, i) => ({ say: `The ${NAMES(s.lv.length)[i]} one is ${word(v)}`, run: S => { S.rev['w' + i] = true; }, hi: `[data-jug="${i}"] .jg-water` }));
-      const n = W3.nice, un = s.unit ? ' ' + s.unit : '', d = sub(s), v = fix3(s.lv[0]), K = Math.round(v / d), M = Math.floor(K / s.minor), r = K - M * s.minor;
+      const n = W3.nice, un = s.unit ? ' ' + mL(s.unit) : '', d = sub(s), v = fix3(s.lv[0]), K = Math.round(v / d), M = Math.floor(K / s.minor), r = K - M * s.minor;
       const tk = k => `[data-tick="${k}"]`, out = [];
       // the numbered marks up to the water (more than 5: the first, then the last)
       const maj = []; for (let j = 1; j <= M; j++) maj.push(j);
@@ -139,7 +145,7 @@
             g += `<line class="jg-tick" data-tick="${k}" x1="${x}" y1="${yy}" x2="${x + (maj ? 60 : 32)}" y2="${yy}" stroke-width="${maj ? 4 : 2.5}"/>`;
             if (maj && k) g += `<g data-mark="${k}"><rect class="w3-hit${sel.mark === k ? ' sel' : ''}" x="${x - 116}" y="${yy - 22}" width="112" height="44" rx="10"/><text class="w3-ink" x="${x - 14}" y="${yy + 1}" font-size="${n / s.minor > 12 ? 24 : 30}" text-anchor="end" dominant-baseline="middle" font-weight="700">${esc(W3.nice(fix3(val)))}</text></g>`;
           }
-          g += `<text class="w3-mut" x="${x - 14}" y="${y + h + 4}" font-size="24" text-anchor="end" dominant-baseline="middle">0</text><text class="w3-mut" x="${x + w / 2}" y="${y + h + 36}" font-size="28" text-anchor="middle" dominant-baseline="middle">${esc(s.unit || '')}</text>`;
+          g += `<text class="w3-mut" x="${x - 14}" y="${y + h + 4}" font-size="24" text-anchor="end" dominant-baseline="middle">0</text><text class="w3-mut" x="${x + w / 2}" y="${y + h + 36}" font-size="28" text-anchor="middle" dominant-baseline="middle">${esc(mL(s.unit || ''))}</text>`;
         } else g += `<text class="w3-mut" x="${x + w / 2}" y="${y + h + 36}" font-size="28" text-anchor="middle" dominant-baseline="middle">${NAMES(s.lv.length)[i]}</text>`;
       });
       v.box.innerHTML = `<svg viewBox="0 0 ${W} ${H}" xmlns="${NS}" role="img" aria-label="${s.plain ? 'Containers' : 'Measuring jug'}">${g}</svg>`;

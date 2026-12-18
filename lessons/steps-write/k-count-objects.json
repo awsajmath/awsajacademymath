@@ -1,0 +1,334 @@
+{
+ "warm-1": {
+  "goal": "We find: how many corners a triangle has.",
+  "steps": [
+   "A corner is where 2 sides meet.",
+   "Put a dot on the top corner to start.",
+   "Touch each corner once: 1, 2, 3.",
+   "Stop when you get back to the dot.",
+   "So a triangle has 3 corners."
+  ],
+  "why": "Its 3 sides meet at 3 corners, so a triangle has 3 corners.",
+  "say": [
+   "A corner is where 2 sides meet.",
+   "A triangle has 3 corners."
+  ],
+  "answer": "A triangle has 3 corners."
+ },
+ "warm-0": {
+  "goal": "We find: how many stars?",
+  "steps": [
+   "Touch each star once.",
+   "Say 1 number for each: 1, 2, 3, 4, 5.",
+   "So there are 5 stars."
+  ],
+  "why": "One touch, one number. The last number we said was 5.",
+  "say": [
+   "Touch each star once.",
+   "Say 1 number for each.",
+   "There are 5 stars."
+  ],
+  "answer": "There are 5 stars."
+ },
+ "pre-1": {
+  "goal": "We find: how many dots?",
+  "steps": [
+   "Touch each dot once.",
+   "Say 1 number for each: 1, 2, 3, 4, 5.",
+   "So there are 5 dots."
+  ],
+  "why": "One touch, one number. The last number we said was 5.",
+  "say": [
+   "Touch each dot once.",
+   "Say 1 number for each.",
+   "There are 5 dots."
+  ],
+  "answer": "There are 5 dots."
+ },
+ "pre-2": {
+  "goal": "We find: how many cubes?",
+  "steps": [
+   "Touch each cube once.",
+   "Say 1 number for each: 1, 2, 3, 4.",
+   "So there are 4 cubes."
+  ],
+  "why": "One touch, one number. The last number we said was 4.",
+  "say": [
+   "Touch each cube once.",
+   "Say 1 number for each.",
+   "There are 4 cubes."
+  ],
+  "answer": "There are 4 cubes."
+ },
+ "wedo-2": {
+  "goal": "We find: how many counters?",
+  "steps": [
+   "The top row is full: 5.",
+   "Count on along the bottom row: 6, 7, 8, 9.",
+   "So there are 9 counters."
+  ],
+  "why": "5 on top and 4 more on the bottom make 9.",
+  "say": [
+   "The top row is 5.",
+   "Count on along the bottom.",
+   "There are 9 counters."
+  ],
+  "answer": "There are 9 counters."
+ },
+ "wedo-3": {
+  "goal": "We find: how many crayons?",
+  "steps": [
+   "Touch each crayon once.",
+   "Say 1 number for each: 1, 2, 3, 4, 5, 6.",
+   "Keep going: 7, 8.",
+   "The last number you say is how many.",
+   "So there are 8 crayons."
+  ],
+  "why": "One touch, one number. The last number we said was 8.",
+  "say": [
+   "Touch each crayon once.",
+   "Say 1 number for each.",
+   "There are 8 crayons."
+  ],
+  "answer": "There are 8 crayons."
+ },
+ "youdo-0": {
+  "goal": "We find: how many balls?",
+  "steps": [
+   "Touch each ball once.",
+   "Say 1 number for each: 1, 2, 3, 4, 5.",
+   "The last number you say is how many.",
+   "So there are 5 balls."
+  ],
+  "why": "One touch, one number. The last number we said was 5.",
+  "say": [
+   "Touch each ball once.",
+   "Say 1 number for each.",
+   "There are 5 balls."
+  ],
+  "answer": "There are 5 balls."
+ },
+ "youdo-1": {
+  "goal": "We find: how many bears?",
+  "steps": [
+   "Touch each bear once.",
+   "Say 1 number for each: 1, 2, 3, 4, 5, 6, 7.",
+   "The last number you say is how many.",
+   "So there are 7 bears."
+  ],
+  "why": "One touch, one number. The last number we said was 7.",
+  "say": [
+   "Touch each bear once.",
+   "Say 1 number for each.",
+   "There are 7 bears."
+  ],
+  "answer": "There are 7 bears."
+ },
+ "youdo-2": {
+  "goal": "We find: how many counters?",
+  "steps": [
+   "The top row is full: 5.",
+   "Count on along the bottom row: 6, 7, 8, 9, 10.",
+   "So there are 10 counters. The frame is full."
+  ],
+  "why": "A full frame is 10.",
+  "say": [
+   "The top row is 5.",
+   "Count on along the bottom.",
+   "There are 10 counters."
+  ],
+  "answer": "There are 10 counters. The frame is full."
+ },
+ "youdo-3": {
+  "goal": "We find: how many frogs?",
+  "steps": [
+   "Touch each frog once.",
+   "Say 1 number for each: 1, 2, 3, 4, 5, 6.",
+   "Keep going: 7, 8.",
+   "The last number you say is how many.",
+   "So there are 8 frogs."
+  ],
+  "why": "One touch, one number. The last number we said was 8.",
+  "say": [
+   "Touch each frog once.",
+   "Say 1 number for each.",
+   "There are 8 frogs."
+  ],
+  "answer": "There are 8 frogs."
+ },
+ "exit-1": {
+  "goal": "We find: how many counters?",
+  "steps": [
+   "The top row is full: 5.",
+   "Count on along the bottom row: 6, 7, 8, 9.",
+   "1 space is empty.",
+   "So there are 9 counters."
+  ],
+  "why": "A full frame is 10. 1 space is empty, so it is 1 less.",
+  "say": [
+   "The top row is 5.",
+   "Count on along the bottom.",
+   "There are 9 counters."
+  ],
+  "answer": "There are 9 counters."
+ },
+ "ido-0": {
+  "goal": "We find: how many cubes?",
+  "steps": [
+   "Start at the first cube. Say 1.",
+   "Touch each cube once: 2, 3, 4, 5, 6.",
+   "The last number you say is how many.",
+   "So the last number I said was 6. There are 6 in total."
+  ],
+  "why": "One touch, one number. The last number we said was 6.",
+  "say": [
+   "Touch each cube once.",
+   "The last number is how many.",
+   "There are 6 in total."
+  ],
+  "answer": "The last number I said was 6. There are 6 in total."
+ },
+ "ido-1": {
+  "goal": "We find: how many apples, counted 2 ways?",
+  "steps": [
+   "Count from the left: 1, 2, 3, 4.",
+   "Now count from the right: 1, 2, 3, 4.",
+   "Both ways end on the same number.",
+   "So there are 4 apples, the same both ways."
+  ],
+  "why": "Each apple gets one number either way, so the total does not change.",
+  "say": [
+   "Count from the left.",
+   "Count from the right.",
+   "There are 4 apples."
+  ],
+  "answer": "There are 4 apples, the same both ways."
+ },
+ "wedo-0": {
+  "goal": "We find: how many cubes?",
+  "steps": [
+   "1 to 5 are counted.",
+   "Start at 5. Touch the next cube: 6.",
+   "Keep going: 7, 8.",
+   "So there are 8 cubes."
+  ],
+  "why": "5 cubes are counted, and 3 more make 8.",
+  "say": [
+   "1 to 5 are done.",
+   "Count on: 6, 7, 8.",
+   "There are 8 cubes."
+  ],
+  "answer": "There are 8 cubes."
+ },
+ "wedo-1": {
+  "goal": "We decide: is Tiny right that there are 6 apples?",
+  "steps": [
+   "Tiny starts at 0. We start at 1.",
+   "Touch the first apple: 1.",
+   "Touch each apple once: 2, 3, 4, 5, 6, 7.",
+   "So circle False. There are 7 apples."
+  ],
+  "why": "The first apple is 1, not 0, so Tiny missed one.",
+  "say": [
+   "The first one is 1.",
+   "Touch each apple once.",
+   "Circle False. There are 7."
+  ],
+  "answer": "False. There are 7 apples."
+ },
+ "wedo-4": {
+  "goal": "We decide: is Noor right that there are 10 cars?",
+  "steps": [
+   "Touch each car once: 1, 2, 3, 4, 5, 6, 7, 8, 9.",
+   "1 space is empty. We count cars, not spaces.",
+   "So circle False. There are 9 cars."
+  ],
+  "why": "A full frame is 10, but 1 space has no car.",
+  "say": [
+   "Count the cars, not spaces.",
+   "1 space is empty.",
+   "Circle False. There are 9."
+  ],
+  "answer": "False. There are 9 cars."
+ },
+ "exit-0": {
+  "goal": "We find: how many crayons?",
+  "steps": [
+   "Touch each crayon once.",
+   "Say 1 number for each: 1, 2, 3, 4, 5, 6, 7.",
+   "The last number you say is how many.",
+   "So the last number I said was 7. There are 7 in total."
+  ],
+  "why": "One touch, one number. The last number we said was 7.",
+  "say": [
+   "Touch each crayon once.",
+   "The last number is how many.",
+   "There are 7 in total."
+  ],
+  "answer": "The last number I said was 7. There are 7 in total.",
+  "note": "The Exit key is empty; the answer is worked out from the guide."
+ },
+ "youdo-4": {
+  "goal": "We find: how to draw 6 counters.",
+  "steps": [
+   "Say 1 and draw 1 counter.",
+   "Say 2 and draw 1 more.",
+   "Keep going: 3, 4, 5, 6. Stop at 6.",
+   "So draw 6 counters. Count to check: 1 to 6."
+  ],
+  "why": "We drew 1 counter for each number, and we stopped at 6.",
+  "say": [
+   "Say a number, draw 1.",
+   "Stop at 6.",
+   "There are 6 counters."
+  ],
+  "answer": "Draw 6 counters."
+ },
+ "youdo-5": {
+  "goal": "We find: the group with 7.",
+  "steps": [
+   "Count group A: 1, 2, 3, 4, 5, 6.",
+   "Count group B: 1, 2, 3, 4, 5, 6, 7.",
+   "Count group C: 1, 2, 3, 4, 5, 6, 7, 8.",
+   "So circle B. It has 7."
+  ],
+  "why": "Group B is the only group that ends on 7.",
+  "say": [
+   "Count each group.",
+   "Group B has 7.",
+   "Circle B."
+  ],
+  "answer": "Circle group B. It has 7."
+ },
+ "youdo-6": {
+  "goal": "We decide: is Rami right that there are 10 cars?",
+  "steps": [
+   "This frame has only 8 spaces.",
+   "Touch each car once: 1, 2, 3, 4, 5, 6, 7, 8.",
+   "A full frame of 8 spaces is not 10.",
+   "So circle False. There are 8 cars."
+  ],
+  "why": "We count the cars. The frame is full, but it has 8 spaces.",
+  "say": [
+   "Count the cars.",
+   "This frame has 8 spaces.",
+   "Circle False. There are 8."
+  ],
+  "answer": "False. There are 8 cars."
+ },
+ "warm-3": {
+  "goal": "We find: 2 tens and 3 ones = ?",
+  "steps": [
+   "Count the tens in 10s: 10, 20.",
+   "Count on 3 ones from 20.",
+   "So 2 tens is 20. 3 more ones: 23."
+  ],
+  "why": "2 tens is 20. 3 more ones make 23.",
+  "say": [
+   "Count the tens in 10s.",
+   "Then count on the ones.",
+   "2 tens and 3 ones is 23."
+  ],
+  "answer": "2 tens and 3 ones is 23."
+ }
+}

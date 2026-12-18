@@ -1,0 +1,16 @@
+{
+ "pre-2": {
+  "goal": "We find: 1 less than 10.",
+  "steps": [
+   "Start at 10.",
+   "Count back 1.",
+   "So 1 less than 10 is 9."
+  ],
+  "why": "9 comes just before 10.",
+  "say": [
+   "1 less is 1 step back.",
+   "1 less than 10 is 9."
+  ],
+  "answer": "1 less than 10 is 9."
+ }
+}

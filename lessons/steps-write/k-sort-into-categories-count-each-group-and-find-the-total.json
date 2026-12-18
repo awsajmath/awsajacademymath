@@ -1,0 +1,340 @@
+{
+ "warm-0": {
+  "goal": "We find: 3 + 2 = ?",
+  "steps": [
+   "Count the red counters: 3.",
+   "Keep counting the blue: 4, 5.",
+   "So 3 + 2 = 5."
+  ],
+  "why": "3 and 2 more make 5.",
+  "say": [
+   "3 and 2 more.",
+   "I count them all.",
+   "3 + 2 = 5."
+  ],
+  "answer": "3 + 2 = 5."
+ },
+ "pre-0": {
+  "goal": "We find: how many bears?",
+  "steps": [
+   "Touch each bear once.",
+   "Say 1 number for each: 1, 2, 3, 4, 5, 6.",
+   "So there are 6 bears."
+  ],
+  "why": "One touch, one number. The last number we said was 6.",
+  "say": [
+   "Touch each bear once.",
+   "Say 1 number for each.",
+   "There are 6 bears."
+  ],
+  "answer": "There are 6 bears."
+ },
+ "ido-0": {
+  "goal": "We find: how many in each group, and the total.",
+  "steps": [
+   "Count the apples: 1, 2, 3.",
+   "Count the cars: 1, 2.",
+   "Now count all. The apples are 3. Keep counting the cars: 4, 5.",
+   "So there are 3 apples and 2 cars. The total is 5."
+  ],
+  "why": "3 and 2 make 5.",
+  "say": [
+   "Count each group.",
+   "Then count all.",
+   "The total is 5."
+  ],
+  "answer": "There are 3 apples and 2 cars. The total is 5."
+ },
+ "ido-1": {
+  "goal": "We find: how many in each group, and the total.",
+  "steps": [
+   "Count the red balls: 1, 2, 3, 4.",
+   "Count the blue balls: 1, 2, 3.",
+   "Now count all. The red balls are 4. Keep counting the blue balls: 5, 6, 7.",
+   "So there are 4 red balls and 3 blue balls. The total is 7."
+  ],
+  "why": "4 and 3 make 7.",
+  "say": [
+   "Count each group.",
+   "Then count all.",
+   "The total is 7."
+  ],
+  "answer": "There are 4 red balls and 3 blue balls. The total is 7."
+ },
+ "wedo-0": {
+  "goal": "We find: how many in each group, and the total.",
+  "steps": [
+   "Count the yellow stars: 1, 2, 3, 4, 5.",
+   "Count the red stars: 1, 2, 3.",
+   "Now count all. The yellow stars are 5. Keep counting the red stars: 6, 7, 8.",
+   "So there are 5 yellow stars and 3 red stars. The total is 8."
+  ],
+  "why": "5 and 3 make 8.",
+  "say": [
+   "Count each group.",
+   "Then count all.",
+   "The total is 8."
+  ],
+  "answer": "There are 5 yellow stars and 3 red stars. The total is 8."
+ },
+ "wedo-1": {
+  "goal": "We find: how many in each group, and the total.",
+  "steps": [
+   "Count the cookies: 1, 2, 3, 4, 5, 6.",
+   "Count the balls: 1, 2, 3, 4.",
+   "Now count all. The cookies are 6. Keep counting the balls: 7, 8, 9, 10.",
+   "So there are 6 cookies and 4 balls. The total is 10."
+  ],
+  "why": "6 and 4 make 10.",
+  "say": [
+   "Count each group.",
+   "Then count all.",
+   "The total is 10."
+  ],
+  "answer": "There are 6 cookies and 4 balls. The total is 10."
+ },
+ "youdo-0": {
+  "goal": "We find: how many in each group, and the total.",
+  "steps": [
+   "Count the apples: 1, 2, 3.",
+   "Count the balls: 1, 2.",
+   "Now count all. The apples are 3. Keep counting the balls: 4, 5.",
+   "So there are 3 apples and 2 balls. The total is 5."
+  ],
+  "why": "3 and 2 make 5.",
+  "say": [
+   "Count each group.",
+   "Then count all.",
+   "The total is 5."
+  ],
+  "answer": "There are 3 apples and 2 balls. The total is 5."
+ },
+ "youdo-2": {
+  "goal": "We find: how many in each group, and the total.",
+  "steps": [
+   "Count the frogs: 1, 2, 3, 4.",
+   "Count the birds: 1, 2.",
+   "Now count all. The frogs are 4. Keep counting the birds: 5, 6.",
+   "So there are 4 frogs and 2 birds. The total is 6."
+  ],
+  "why": "4 and 2 make 6.",
+  "say": [
+   "Count each group.",
+   "Then count all.",
+   "The total is 6."
+  ],
+  "answer": "There are 4 frogs and 2 birds. The total is 6."
+ },
+ "exit-0": {
+  "goal": "We find: how many in each group, and the total.",
+  "steps": [
+   "Count the balls: 1, 2, 3, 4.",
+   "Count the bears: 1, 2, 3.",
+   "Now count all. The balls are 4. Keep counting the bears: 5, 6, 7.",
+   "So there are 4 balls and 3 bears. The total is 7."
+  ],
+  "why": "4 and 3 make 7.",
+  "say": [
+   "Count each group.",
+   "Then count all.",
+   "The total is 7."
+  ],
+  "answer": "There are 4 balls and 3 bears. The total is 7.",
+  "note": "The Exit key is empty; the answer is worked out from the guide."
+ },
+ "youdo-4": {
+  "goal": "We find: how many in each group, and the total.",
+  "steps": [
+   "Count the bears: 1, 2, 3.",
+   "Count the balls: 1, 2, 3, 4.",
+   "Count the cars: 1, 2.",
+   "Now count all. The bears are 3. Keep counting: 4, 5, 6, 7, 8, 9.",
+   "So there are 3 bears, 4 balls and 2 cars. The total is 9."
+  ],
+  "why": "3 and 4 and 2 make 9.",
+  "say": [
+   "Count each group.",
+   "Then count all.",
+   "The total is 9."
+  ],
+  "answer": "There are 3 bears, 4 balls and 2 cars. The total is 9."
+ },
+ "youdo-6": {
+  "goal": "We find: how many in each group, and the total.",
+  "steps": [
+   "Count the cookies: 1, 2, 3, 4, 5, 6, 7.",
+   "Count the stars: 1, 2, 3, 4, 5.",
+   "Now count all. The cookies are 7. Keep counting the stars: 8, 9, 10, 11, 12.",
+   "So there are 7 cookies and 5 stars. The total is 12."
+  ],
+  "why": "7 and 5 make 12.",
+  "say": [
+   "Count each group.",
+   "Then count all.",
+   "The total is 12."
+  ],
+  "answer": "There are 7 cookies and 5 stars. The total is 12."
+ },
+ "youdo-8": {
+  "goal": "We find: how many in each group, and the total.",
+  "steps": [
+   "Count the apples: 1, 2, 3, 4, 5.",
+   "Count the pears: 1, 2, 3, 4.",
+   "Count the oranges: 1, 2, 3.",
+   "Now count all. The apples are 5. Keep counting: 6, 7, 8, 9, 10, 11, 12.",
+   "So there are 5 apples, 4 pears and 3 oranges. The total is 12."
+  ],
+  "why": "5 and 4 and 3 make 12.",
+  "say": [
+   "Count each group.",
+   "Then count all.",
+   "The total is 12."
+  ],
+  "answer": "There are 5 apples, 4 pears and 3 oranges. The total is 12."
+ },
+ "exit-1": {
+  "goal": "We find: how many in each group, and the total.",
+  "steps": [
+   "Count the frogs: 1, 2, 3, 4, 5.",
+   "Count the cats: 1, 2, 3.",
+   "Now count all. The frogs are 5. Keep counting the cats: 6, 7, 8.",
+   "So there are 5 frogs and 3 cats. The total is 8."
+  ],
+  "why": "5 and 3 make 8.",
+  "say": [
+   "Count each group.",
+   "Then count all.",
+   "The total is 8."
+  ],
+  "answer": "There are 5 frogs and 3 cats. The total is 8."
+ },
+ "youdo-1": {
+  "goal": "We find: how many in each group, and the total.",
+  "steps": [
+   "Color each car red. Color each ball blue.",
+   "Count the cars: 1, 2, 3.",
+   "Count the balls: 1, 2, 3, 4.",
+   "Now count all. The cars are 3. Keep counting the balls: 4, 5, 6, 7.",
+   "So there are 3 cars and 4 balls. The total is 7."
+  ],
+  "why": "3 and 4 make 7.",
+  "say": [
+   "Count each group.",
+   "Then count all.",
+   "The total is 7."
+  ],
+  "answer": "There are 3 cars and 4 balls. The total is 7."
+ },
+ "youdo-3": {
+  "goal": "We find: how many in each group, and the total.",
+  "steps": [
+   "Color each car red. Color each boat blue.",
+   "Count the cars: 1, 2, 3.",
+   "Count the boats: 1, 2, 3, 4.",
+   "Now count all. The cars are 3. Keep counting the boats: 4, 5, 6, 7.",
+   "So there are 3 cars and 4 boats. In all there are 7."
+  ],
+  "why": "3 and 4 make 7.",
+  "say": [
+   "Count each group.",
+   "Then count all.",
+   "In all there are 7."
+  ],
+  "answer": "There are 3 cars and 4 boats. In all there are 7."
+ },
+ "wedo-2": {
+  "goal": "We find: the group with fewer.",
+  "steps": [
+   "Count the cars: 1, 2, 3, 4.",
+   "Count the bears: 1, 2, 3, 4, 5, 6.",
+   "4 is fewer than 6.",
+   "So circle the cars."
+  ],
+  "why": "Fewer means the smaller number. 4 is smaller than 6.",
+  "say": [
+   "Count each group.",
+   "4 is fewer than 6.",
+   "Circle the cars."
+  ],
+  "answer": "Circle the cars. 4 is fewer than 6."
+ },
+ "youdo-5": {
+  "goal": "We find: the group with more.",
+  "steps": [
+   "Count the balloons: 1, 2, 3, 4, 5.",
+   "Count the bananas: 1, 2, 3, 4, 5, 6, 7.",
+   "7 is more than 5.",
+   "So circle the bananas."
+  ],
+  "why": "More means the greater number. 7 is greater than 5.",
+  "say": [
+   "Count each group.",
+   "7 is more than 5.",
+   "Circle the bananas."
+  ],
+  "answer": "Circle the bananas. 7 is more than 5."
+ },
+ "wedo-3": {
+  "goal": "We find: the one in the wrong group.",
+  "steps": [
+   "This hoop is for apples.",
+   "Say the name of each thing in the hoop.",
+   "Find the one thing that is not an apple.",
+   "So circle the ball in the apples hoop."
+  ],
+  "why": "A ball is not an apple, so it does not belong in the apples hoop.",
+  "say": [
+   "This hoop is for apples.",
+   "A ball is not an apple.",
+   "Circle the ball."
+  ],
+  "answer": "Circle the ball in the apples hoop."
+ },
+ "youdo-7": {
+  "goal": "We find: the one in the wrong group.",
+  "steps": [
+   "Say the name of each one in each hoop.",
+   "One hoop is for cats.",
+   "Look in the cats hoop. Find the animal that is not a cat.",
+   "So circle the dog in the cats hoop."
+  ],
+  "why": "A dog is not a cat, so it does not belong in the cats hoop.",
+  "say": [
+   "One hoop is for cats.",
+   "A dog is not a cat.",
+   "Circle the dog."
+  ],
+  "answer": "Circle the dog in the cats hoop."
+ },
+ "warm-3": {
+  "goal": "We find: 1 full ten frame and 6 more = ?",
+  "steps": [
+   "The full frame is 10.",
+   "Count on 6 ones from 10.",
+   "So 10 and 6 more is 16."
+  ],
+  "why": "1 ten is 10. 6 more ones make 16.",
+  "say": [
+   "The full frame is 10.",
+   "Then count on the ones.",
+   "10 and 6 more is 16."
+  ],
+  "answer": "10 and 6 more is 16."
+ },
+ "pre-2": {
+  "goal": "We find: how many balls in all, 3 balls and 2 balls.",
+  "steps": [
+   "The parts are 3 balls and 2 balls.",
+   "Count 3 balls: 1, 2, 3.",
+   "Count on 2 more: 4, 5.",
+   "So there are 5 balls in all."
+  ],
+  "why": "3 and 2 make 5.",
+  "say": [
+   "Count the 3 balls.",
+   "Count on 2 more: 4, 5.",
+   "There are 5 in all."
+  ],
+  "answer": "There are 5 balls in all."
+ }
+}

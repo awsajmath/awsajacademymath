@@ -1,0 +1,18 @@
+{
+ "pre-0": {
+  "goal": "We find: a common multiple of 4 and 6.",
+  "steps": [
+   "Count in 4s: 4, 8, 12.",
+   "Count in 6s: 6, 12.",
+   "Find a number in both lists.",
+   "So 12 is a common multiple of 4 and 6."
+  ],
+  "why": "12 = 4 × 3 = 6 × 2. 24 works too.",
+  "say": [
+   "A common multiple is in both lists.",
+   "4, 8, 12. 6, 12.",
+   "12 is a common multiple."
+  ],
+  "answer": "12 is a common multiple of 4 and 6."
+ }
+}

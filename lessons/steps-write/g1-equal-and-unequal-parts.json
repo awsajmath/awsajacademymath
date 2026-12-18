@@ -1,0 +1,299 @@
+{
+ "exit-0": {
+  "goal": "We find: 1 line that splits the square into 2 equal parts.",
+  "steps": [
+   "Find the middle of the square.",
+   "Draw 1 line through the middle: down, across, or corner to corner.",
+   "Fold on the line. Check: the 2 parts match.",
+   "So 1 line through the middle makes 2 equal parts."
+  ],
+  "why": "The line goes through the middle, so both parts are the same size.",
+  "say": [
+   "1 line through the middle",
+   "makes 2 equal parts.",
+   "Down, across, or corner to corner."
+  ],
+  "answer": "One line down the middle, across the middle, or corner to corner splits the square into 2 equal parts.",
+  "note": "Answer key is empty; answer taken from the guide."
+ },
+ "exit-1": {
+  "goal": "We decide: are the parts equal or unequal?",
+  "steps": [
+   "Look at each part of the shape.",
+   "Check the size: are the parts the same size? No.",
+   "So the parts are unequal. Circle unequal."
+  ],
+  "why": "The parts are different sizes, so they are not equal.",
+  "say": [
+   "The parts are different sizes.",
+   "I circle unequal."
+  ],
+  "answer": "The parts are unequal.",
+  "note": "Answer key is empty; answer taken from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: how many groups, and how many candies in each group.",
+  "steps": [
+   "Count the groups: 4.",
+   "Count the candies in 1 group: 3.",
+   "Count the other groups: 3, 3, 3. All the same.",
+   "So there are 4 equal groups, with 3 in each group."
+  ],
+  "why": "Every group has 3 candies, so the 4 groups are equal.",
+  "say": [
+   "Equal groups have the same number.",
+   "4 equal groups.",
+   "3 in each group."
+  ],
+  "answer": "There are 4 equal groups with 3 candies in each group."
+ },
+ "ido-1": {
+  "goal": "We decide: are the parts of the square equal, and how many parts are there?",
+  "steps": [
+   "Lay the shaded part on each other part.",
+   "It fits every time, so the parts are equal.",
+   "Count all the parts: 4.",
+   "So circle equal. There are 4 equal parts."
+  ],
+  "why": "Each part fits exactly on the others, so the 4 parts are equal.",
+  "say": [
+   "Each part fits on the others.",
+   "The parts are equal.",
+   "There are 4 equal parts."
+  ],
+  "answer": "The parts are equal, and there are 4 equal parts."
+ },
+ "ido-2": {
+  "goal": "We decide: are the parts of the rectangle equal or unequal?",
+  "steps": [
+   "Count the parts: 3.",
+   "Lay the first part on the last part.",
+   "It does not fit: the last part is bigger.",
+   "So the parts are not the same size. Circle unequal."
+  ],
+  "why": "The last part is bigger than the others, so the parts are unequal.",
+  "say": [
+   "The last part is bigger.",
+   "The parts are unequal.",
+   "I circle unequal."
+  ],
+  "answer": "The parts are unequal because the last part is bigger."
+ },
+ "wedo-0": {
+  "goal": "We find: how many counters are in each group when 12 counters make 2 equal groups.",
+  "steps": [
+   "Draw 2 groups.",
+   "Draw 1 counter in each group, again and again.",
+   "Stop when you have drawn 12 counters.",
+   "Count each group: 6 and 6. They are the same.",
+   "So there are 6 in each group."
+  ],
+  "why": "12 shared into 2 equal groups gives 6 and 6.",
+  "say": [
+   "I give 1 to each,",
+   "again and again.",
+   "6 and 6.",
+   "6 in each group."
+  ],
+  "answer": "There are 6 counters in each group."
+ },
+ "wedo-1": {
+  "goal": "We decide: are the parts equal or unequal?",
+  "steps": [
+   "The parts are triangles. Count them: 4.",
+   "Lay 1 triangle on another. It fits.",
+   "Check all 4 triangles. They all fit.",
+   "So the parts are equal. Circle equal. There are 4 equal parts."
+  ],
+  "why": "Each triangle fits exactly on the others, so the 4 parts are equal.",
+  "say": [
+   "Triangles can be equal parts too.",
+   "There are 4 equal parts."
+  ],
+  "answer": "The parts are equal: there are 4 equal parts."
+ },
+ "wedo-2": {
+  "goal": "We find: how many equal parts the circle has.",
+  "steps": [
+   "Check the parts of the circle. Are they the same size? Yes.",
+   "Count the parts, not the lines: 1, 2, 3.",
+   "So the circle has 3 equal parts."
+  ],
+  "why": "The circle has 3 parts, and they are all the same size.",
+  "say": [
+   "Check the size first,",
+   "then count.",
+   "There are 3 equal parts."
+  ],
+  "answer": "The circle has 3 equal parts."
+ },
+ "wedo-3": {
+  "goal": "We find: 1 line that splits the rectangle into 2 equal parts.",
+  "steps": [
+   "Fold the rectangle in half. Match the edges.",
+   "Open it. The fold is the middle.",
+   "Draw 1 line on the fold.",
+   "Check: the 2 parts are the same size.",
+   "So draw 1 line through the middle: down, across, or corner to corner."
+  ],
+  "why": "The line goes through the middle, so the 2 parts are the same size.",
+  "say": [
+   "1 line through the middle",
+   "makes 2 equal parts.",
+   "Down, across, or corner to corner."
+  ],
+  "answer": "Draw 1 line down the middle, across the middle, or corner to corner."
+ },
+ "youdo-0": {
+  "goal": "We find: the shapes with equal parts.",
+  "steps": [
+   "Look at A. Are the parts the same size? Yes.",
+   "Look at B. Same size? No: 1 small part, 1 big part.",
+   "Look at C. Are the parts the same size? Yes.",
+   "So circle A (equal) and C (equal). Do not circle B (unequal)."
+  ],
+  "why": "A and C have parts the same size, but B has a small part and a big part.",
+  "say": [
+   "Equal parts are the same size.",
+   "I circle A and C."
+  ],
+  "answer": "A and C are the shapes with equal parts."
+ },
+ "youdo-1": {
+  "goal": "We find: how many equal parts the rectangle has.",
+  "steps": [
+   "Check the parts of the rectangle. Same size? Yes.",
+   "Count all the parts, shaded or not: 1, 2.",
+   "So the rectangle has 2 equal parts."
+  ],
+  "why": "The rectangle is split into 2 parts of the same size.",
+  "say": [
+   "Equal parts are the same size.",
+   "There are 2 equal parts."
+  ],
+  "answer": "There are 2 equal parts."
+ },
+ "youdo-2": {
+  "goal": "We find: how many equal parts the shape has.",
+  "steps": [
+   "Check the parts. Are they the same size? Yes.",
+   "Go round and count the parts: 1, 2, 3, 4, 5.",
+   "So the shape has 5 equal parts."
+  ],
+  "why": "Every part is the same size, and there are 5 parts.",
+  "say": [
+   "Equal parts are the same size.",
+   "There are 5 equal parts."
+  ],
+  "answer": "There are 5 equal parts."
+ },
+ "youdo-3": {
+  "goal": "We find: how many groups, and how many candies in each group.",
+  "steps": [
+   "Count the groups: 3.",
+   "Count the candies in 1 group: 2.",
+   "Count the other groups: 2, 2. All the same.",
+   "So there are 3 equal groups, with 2 in each group."
+  ],
+  "why": "Each of the 3 groups has 2 candies, so the groups are equal.",
+  "say": [
+   "Equal groups have the same number.",
+   "3 equal groups.",
+   "Each group has 2."
+  ],
+  "answer": "There are 3 equal groups, and each group has 2."
+ },
+ "youdo-4": {
+  "goal": "We find: the shape with equal parts.",
+  "steps": [
+   "Look at circle A. Are all the parts the same size? No.",
+   "Look at circle B. Same size? Yes: 4 equal parts.",
+   "Look at circle C. Are all the parts the same size? No.",
+   "So circle B (equal). A and C have unequal parts."
+  ],
+  "why": "Only circle B has 4 parts that are all the same size.",
+  "say": [
+   "Equal parts are the same size.",
+   "Only B has equal parts."
+  ],
+  "answer": "B is the shape with equal parts."
+ },
+ "youdo-5": {
+  "goal": "We decide: are the 3 parts of the bread equal or unequal?",
+  "steps": [
+   "The bread is cut into 3 parts.",
+   "Line up the pieces. Compare their lengths.",
+   "Are they the same length? No.",
+   "So the parts are unequal. Circle unequal."
+  ],
+  "why": "The 3 pieces of bread are different lengths, so they are not equal.",
+  "say": [
+   "The pieces are different lengths.",
+   "I circle unequal."
+  ],
+  "answer": "The parts are unequal because they are not the same size."
+ },
+ "youdo-6": {
+  "goal": "We find: a way to split the square into 2 parts that are not equal.",
+  "steps": [
+   "Find the middle of the square.",
+   "Draw 1 line away from the middle.",
+   "Check: 1 part is big and 1 part is small.",
+   "So 1 line away from the middle makes 2 unequal parts."
+  ],
+  "why": "A line away from the middle makes 1 big part and 1 small part, so they are not equal.",
+  "say": [
+   "A line away from the middle",
+   "makes unequal parts.",
+   "1 big part and 1 small part."
+  ],
+  "answer": "Draw 1 line away from the middle, so one part is bigger than the other.",
+  "note": "The card says 'Draw lines', but 1 line is enough to make 2 parts that are not equal."
+ },
+ "youdo-7": {
+  "goal": "We decide: is Tiny right that the groups are unequal because they look different?",
+  "steps": [
+   "Count the first group: 4.",
+   "Count the second group: 4.",
+   "Same number, so the groups are equal.",
+   "So Tiny is not right. Circle No."
+  ],
+  "why": "Each group has 4, so the groups are equal even though they look different.",
+  "say": [
+   "Same number means equal.",
+   "Each group has 4.",
+   "I circle No."
+  ],
+  "answer": "Tiny is not right: each group has 4, so the groups are equal."
+ },
+ "warm-0": {
+  "goal": "We find: 9 + 4 = ?",
+  "steps": [
+   "Start at 9.",
+   "9 and 1 make 10. 4 is 1 and 3.",
+   "10 and 3 more is 13.",
+   "So 9 + 4 = 13."
+  ],
+  "why": "We made 10 first. 10 and 3 make 13.",
+  "say": [
+   "9 and 1 make 10.",
+   "4 is 1 and 3.",
+   "10 and 3 is 13."
+  ],
+  "answer": "9 + 4 = 13."
+ },
+ "warm-1": {
+  "goal": "We decide: which pencil is longer?",
+  "steps": [
+   "They start at the same line.",
+   "The bottom pencil goes further.",
+   "So circle the bottom pencil. It is longer."
+  ],
+  "why": "From the same start, the one that goes further is longer.",
+  "say": [
+   "Line up the starts.",
+   "The one that goes further is longer."
+  ],
+  "answer": "The bottom pencil is longer."
+ }
+}

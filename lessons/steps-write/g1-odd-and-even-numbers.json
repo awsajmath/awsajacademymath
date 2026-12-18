@@ -1,0 +1,48 @@
+{
+ "warm-3": {
+  "goal": "We find: 15 − 7 = ?",
+  "steps": [
+   "Start at 15.",
+   "Jump back 5 to 10. 7 is 5 and 2.",
+   "10 − 2 = 8.",
+   "So 15 − 7 = 8."
+  ],
+  "why": "We jumped back to 10 first. Check: 8 + 7 = 15.",
+  "say": [
+   "Jump back 5 to 10.",
+   "2 more back is 8.",
+   "15 − 7 = 8."
+  ],
+  "answer": "15 − 7 = 8."
+ },
+ "pre-1": {
+  "goal": "We find: 4 + 4 = ?",
+  "steps": [
+   "Start at 4.",
+   "Count on 4: 5, 6, 7, 8.",
+   "So 4 + 4 = 8."
+  ],
+  "why": "4 + 4 is a double. 4 and 4 more make 8.",
+  "say": [
+   "Start at 4.",
+   "Count on 4.",
+   "4 + 4 = 8."
+  ],
+  "answer": "4 + 4 = 8."
+ },
+ "pre-2": {
+  "goal": "We find: the ones digit in 47.",
+  "steps": [
+   "Say 47.",
+   "The last digit tells the ones.",
+   "So the ones digit is 7."
+  ],
+  "why": "47 is 4 tens and 7 ones. The 7 is in the ones place.",
+  "say": [
+   "Say 47.",
+   "The last digit tells the ones.",
+   "The ones digit is 7."
+  ],
+  "answer": "The ones digit is 7."
+ }
+}

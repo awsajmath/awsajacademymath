@@ -1,0 +1,34 @@
+{
+ "warm-0": {
+  "goal": "We find: 14 − 6 = ?",
+  "steps": [
+   "Start at 14.",
+   "Jump back 4 to 10. 6 is 4 and 2.",
+   "10 − 2 = 8.",
+   "So 14 − 6 = 8."
+  ],
+  "why": "We jumped back to 10 first. Check: 8 + 6 = 14.",
+  "say": [
+   "Jump back 4 to 10.",
+   "2 more back is 8.",
+   "14 − 6 = 8."
+  ],
+  "answer": "14 − 6 = 8."
+ },
+ "pre-1": {
+  "goal": "We find: 10 + 5 = ?",
+  "steps": [
+   "10 is one full ten.",
+   "Add 5 more ones.",
+   "1 ten and 5 ones is 15.",
+   "So 10 + 5 = 15."
+  ],
+  "why": "15 is 1 ten and 5 ones.",
+  "say": [
+   "10 is one full ten.",
+   "5 more is 15.",
+   "10 + 5 = 15."
+  ],
+  "answer": "10 + 5 = 15."
+ }
+}

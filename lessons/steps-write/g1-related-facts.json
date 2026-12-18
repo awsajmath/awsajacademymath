@@ -1,0 +1,93 @@
+{
+ "warm-0": {
+  "goal": "We find: 9 + 1 = ?",
+  "steps": [
+   "Start at 9.",
+   "Count on 1: 10.",
+   "So 9 + 1 = 10."
+  ],
+  "why": "9 and 1 make 10. They fill the ten frame.",
+  "say": [
+   "9 and 1 make 10.",
+   "9 + 1 = 10."
+  ],
+  "answer": "9 + 1 = 10."
+ },
+ "warm-3": {
+  "goal": "We find: 16 + 4 = ?",
+  "steps": [
+   "16 is 10 and 6.",
+   "Think 6 + 4 = 10.",
+   "10 and 10 make 20.",
+   "So 16 + 4 = 20."
+  ],
+  "why": "6 and 4 make a new ten. 2 tens make 20.",
+  "say": [
+   "16 is 10 and 6.",
+   "6 + 4 = 10.",
+   "16 + 4 = 20."
+  ],
+  "answer": "16 + 4 = 20."
+ },
+ "pre-0": {
+  "goal": "We find: 3 + 5 = ?",
+  "steps": [
+   "Start at 5, the bigger number.",
+   "Count on 3: 6, 7, 8.",
+   "So 3 + 5 = 8."
+  ],
+  "why": "5 and 3 more make 8.",
+  "say": [
+   "Start at 5.",
+   "Count on 3.",
+   "3 + 5 = 8."
+  ],
+  "answer": "3 + 5 = 8."
+ },
+ "pre-2": {
+  "goal": "We find: 8 − 3 = ?",
+  "steps": [
+   "Show 8 on the ten frame.",
+   "Take away 3.",
+   "Count what is left: 1, 2, 3, 4, 5.",
+   "So 8 − 3 = 5."
+  ],
+  "why": "8 take away 3 leaves 5. Check: 5 + 3 = 8.",
+  "say": [
+   "8 take away 3.",
+   "Count what is left.",
+   "8 − 3 = 5."
+  ],
+  "answer": "8 − 3 = 5."
+ },
+ "warm-1": {
+  "goal": "We find: 2 tens = ?",
+  "steps": [
+   "Each ten is 10.",
+   "Count the 2 tens in 10s. Touch each one.",
+   "So 2 tens is 20."
+  ],
+  "why": "Each ten is 10. 10, 20: 2 tens is 20.",
+  "say": [
+   "Count in 10s.",
+   "10, 20.",
+   "2 tens is 20."
+  ],
+  "answer": "2 tens is 20."
+ },
+ "pre-1": {
+  "goal": "We find: 4 ten rods = ?",
+  "steps": [
+   "Each ten is 10.",
+   "Count the 4 tens in 10s. Touch each one.",
+   "So 4 tens is 40."
+  ],
+  "why": "Each ten is 10. 10, 20, 30, 40: 4 tens is 40.",
+  "say": [
+   "Count in 10s.",
+   "10, 20, 30, 40.",
+   "4 tens is 40."
+  ],
+  "answer": "4 tens is 40."
+ }
+}

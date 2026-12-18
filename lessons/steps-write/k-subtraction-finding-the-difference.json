@@ -1,0 +1,35 @@
+{
+ "warm-1": {
+  "goal": "We find: the circle.",
+  "steps": [
+   "Look at each shape.",
+   "Run your finger around each shape.",
+   "Find the round shape with no corners.",
+   "So the circle is on the right. Circle it."
+  ],
+  "why": "The shape on the right is round, with no straight sides and no corners, so it is a circle.",
+  "say": [
+   "A circle is round.",
+   "It has no corners.",
+   "The circle is",
+   "on the right."
+  ],
+  "answer": "The circle is on the right."
+ },
+ "pre-0": {
+  "goal": "We find: 6 − 2 = ?",
+  "steps": [
+   "Count the counters: 6.",
+   "Take away 2.",
+   "Count the counters left: 1, 2, 3, 4.",
+   "So 6 − 2 = 4."
+  ],
+  "why": "6 take away 2 leaves 4.",
+  "say": [
+   "6 take away 2.",
+   "Count the counters left.",
+   "6 − 2 = 4."
+  ],
+  "answer": "6 − 2 = 4."
+ }
+}

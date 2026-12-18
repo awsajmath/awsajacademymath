@@ -1,0 +1,62 @@
+{
+ "warm-3": {
+  "goal": "We find: 7 − 3 = ?",
+  "steps": [
+   "Count the counters: 7.",
+   "Take away 3.",
+   "Count the counters left: 1, 2, 3, 4.",
+   "So 7 − 3 = 4."
+  ],
+  "why": "7 take away 3 leaves 4.",
+  "say": [
+   "7 take away 3.",
+   "Count the counters left.",
+   "7 − 3 = 4."
+  ],
+  "answer": "7 − 3 = 4."
+ },
+ "warm-0": {
+  "goal": "We find: how many dots?",
+  "steps": [
+   "Touch each dot once.",
+   "Say 1 number for each: 1, 2, 3, 4, 5, 6, 7.",
+   "So there are 7 dots."
+  ],
+  "why": "One touch, one number. The last number we said was 7.",
+  "say": [
+   "Touch each dot once.",
+   "Say 1 number for each.",
+   "There are 7 dots."
+  ],
+  "answer": "There are 7 dots."
+ },
+ "warm-1": {
+  "goal": "We decide: which ribbon is longer?",
+  "steps": [
+   "They start at the same line.",
+   "The top ribbon goes further.",
+   "So circle the top ribbon. It is longer."
+  ],
+  "why": "From the same start, the one that goes further is longer.",
+  "say": [
+   "Line up the ends.",
+   "Longer goes further."
+  ],
+  "answer": "The top ribbon is longer."
+ },
+ "warm-2": {
+  "goal": "We find: 1 full ten and 3 ones = ?",
+  "steps": [
+   "The full frame is 10.",
+   "Count on 3 ones from 10.",
+   "So 10 and 3 more is 13."
+  ],
+  "why": "1 ten is 10. 3 more ones make 13.",
+  "say": [
+   "The full frame is 10.",
+   "Then count on the ones.",
+   "10 and 3 more is 13."
+  ],
+  "answer": "10 and 3 more is 13."
+ }
+}

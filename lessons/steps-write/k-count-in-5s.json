@@ -1,0 +1,318 @@
+{
+ "warm-0": {
+  "goal": "We find: 2, 4, 6, ?",
+  "steps": [
+   "Each number is 2 more.",
+   "Start at 6. Jump +2.",
+   "6 + 2 = 8.",
+   "So 2, 4, 6, 8."
+  ],
+  "why": "8 is 2 more than 6.",
+  "say": [
+   "In 2s, each number is 2 more.",
+   "2, 4, 6, 8."
+  ],
+  "answer": "The next number is 8."
+ },
+ "warm-3": {
+  "goal": "We find: 10, 20, 30, ?",
+  "steps": [
+   "Each number is 10 more.",
+   "Start at 30. Jump +10.",
+   "30 + 10 = 40.",
+   "So 10, 20, 30, 40."
+  ],
+  "why": "40 is 10 more than 30.",
+  "say": [
+   "In 10s, each number is 10 more.",
+   "10, 20, 30, 40."
+  ],
+  "answer": "The next number is 40."
+ },
+ "pre-1": {
+  "goal": "We find: 10, 20, ?",
+  "steps": [
+   "Each number is 10 more.",
+   "Start at 20. Jump +10.",
+   "20 + 10 = 30.",
+   "So 10, 20, 30."
+  ],
+  "why": "30 is 10 more than 20.",
+  "say": [
+   "In 10s, each jump is 10 more.",
+   "10, 20, 30."
+  ],
+  "answer": "The next number is 30."
+ },
+ "ido-0": {
+  "goal": "We find: the fingers, counting in 5s.",
+  "steps": [
+   "Each hand has 5 fingers.",
+   "Hand 1: 5.",
+   "Hand 2: 5 more is 10.",
+   "Hand 3: 5 more is 15.",
+   "So we write 10 and 15."
+  ],
+  "why": "Each hand is 5 more: 5, 10, 15.",
+  "say": [
+   "Each hand is 1 group of 5.",
+   "5, 10, 15."
+  ],
+  "answer": "We write 10 and 15. There are 15 fingers."
+ },
+ "wedo-0": {
+  "goal": "We find: how many counters?",
+  "steps": [
+   "Each row has 5 counters.",
+   "There are 3 rows.",
+   "Count in 5s, 1 number each row: 5, 10, 15.",
+   "So there are 15 counters in all."
+  ],
+  "why": "3 rows of 5: 5, 10, 15.",
+  "say": [
+   "Each row is 5.",
+   "5, 10, 15.",
+   "There are 15 in all."
+  ],
+  "answer": "There are 15 counters in all."
+ },
+ "wedo-1": {
+  "goal": "We find: the missing numbers on the track.",
+  "steps": [
+   "Start at 5. Jump +5 each time.",
+   "5 more than 10 is 15.",
+   "5 more than 15 is 20. It is there.",
+   "5 more than 20 is 25.",
+   "So the missing numbers are 15 and 25."
+  ],
+  "why": "Each jump is 5 more: 10, 15, 20, 25.",
+  "say": [
+   "In 5s, each number is 5 more.",
+   "5, 10, 15, 20, 25."
+  ],
+  "answer": "The missing numbers are 15 and 25."
+ },
+ "wedo-2": {
+  "goal": "We find: the missing numbers, counting back in 5s.",
+  "steps": [
+   "Start at 30. Jump back 5 each time.",
+   "5 less than 25 is 20.",
+   "5 less than 20 is 15. It is there.",
+   "5 less than 15 is 10.",
+   "So the missing numbers are 20 and 10."
+  ],
+  "why": "Each jump back is 5 less: 25, 20, 15, 10.",
+  "say": [
+   "Back in 5s: 5 less each time.",
+   "30, 25, 20, 15, 10."
+  ],
+  "answer": "The missing numbers are 20 and 10."
+ },
+ "wedo-3": {
+  "goal": "We decide: is Tiny right? True or False.",
+  "steps": [
+   "Count in 5s: 5, 10, 15.",
+   "5 more than 15 is 20.",
+   "Tiny says 21, not 20.",
+   "So Tiny is not right. Circle False."
+  ],
+  "why": "After 15 comes 20. The 5s end in 5 or 0, and 21 ends in 1.",
+  "say": [
+   "The 5s end in 5 or 0.",
+   "After 15 comes 20.",
+   "Tiny is not right."
+  ],
+  "answer": "False. After 15 comes 20."
+ },
+ "youdo-0": {
+  "goal": "We find: the fingers, counting in 5s.",
+  "steps": [
+   "Each hand has 5 fingers.",
+   "There are 4 hands.",
+   "Count in 5s, 1 number each hand: 5, 10, 15, 20.",
+   "So we write 10, 15 and 20."
+  ],
+  "why": "4 hands of 5: 5, 10, 15, 20.",
+  "say": [
+   "Each hand is 1 group of 5.",
+   "5, 10, 15, 20."
+  ],
+  "answer": "We write 10, 15 and 20. There are 20 fingers."
+ },
+ "youdo-1": {
+  "goal": "We find: the missing numbers on the track.",
+  "steps": [
+   "Start at 5. Jump +5 each time.",
+   "5, 10, 15.",
+   "5 more than 15 is 20.",
+   "5 more than 20 is 25.",
+   "So the missing numbers are 20 and 25."
+  ],
+  "why": "Each jump is 5 more: 15, 20, 25.",
+  "say": [
+   "In 5s, each number is 5 more.",
+   "5, 10, 15, 20, 25."
+  ],
+  "answer": "The missing numbers are 20 and 25."
+ },
+ "youdo-3": {
+  "goal": "We find: how many counters?",
+  "steps": [
+   "Each row has 5 counters.",
+   "There are 5 rows.",
+   "Count in 5s, 1 number each row.",
+   "5, 10, 15, 20, 25.",
+   "So there are 25 counters in all."
+  ],
+  "why": "5 rows of 5: 5, 10, 15, 20, 25.",
+  "say": [
+   "Each row is 5.",
+   "5, 10, 15, 20, 25.",
+   "There are 25 in all."
+  ],
+  "answer": "There are 25 counters in all."
+ },
+ "exit-0": {
+  "goal": "We find: the missing numbers on the track.",
+  "steps": [
+   "Start at 10. Jump +5 each time.",
+   "5 more than 15 is 20.",
+   "5 more than 20 is 25. It is there.",
+   "5 more than 25 is 30.",
+   "So the missing numbers are 20 and 30."
+  ],
+  "why": "Each jump is 5 more: 15, 20, 25, 30.",
+  "say": [
+   "In 5s, each number is 5 more.",
+   "10, 15, 20, 25, 30."
+  ],
+  "answer": "The missing numbers are 20 and 30."
+ },
+ "youdo-2": {
+  "goal": "We find: how many apples?",
+  "steps": [
+   "Each ring has 5 apples.",
+   "There are 3 rings.",
+   "Count in 5s, 1 number each ring: 5, 10, 15.",
+   "So there are 15 apples in all."
+  ],
+  "why": "3 rings of 5: 5, 10, 15.",
+  "say": [
+   "Each ring is 1 group of 5.",
+   "5, 10, 15.",
+   "There are 15 apples."
+  ],
+  "answer": "There are 15 apples in all."
+ },
+ "youdo-4": {
+  "goal": "We find: the missing numbers, counting back in 5s.",
+  "steps": [
+   "Start at 50. Jump back 5 each time.",
+   "5 less than 45 is 40.",
+   "5 less than 40 is 35.",
+   "Check: 5 less than 35 is 30.",
+   "So the missing numbers are 40 and 35."
+  ],
+  "why": "Each jump back is 5 less: 45, 40, 35, 30.",
+  "say": [
+   "Back in 5s: 5 less each time.",
+   "50, 45, 40, 35, 30."
+  ],
+  "answer": "The missing numbers are 40 and 35."
+ },
+ "youdo-5": {
+  "goal": "We decide: which number do we say when we count in 5s?",
+  "steps": [
+   "Count in 5s: 5, 10, 15, 20, 25, 30, 35.",
+   "We say 30.",
+   "We do not say 23 or 34.",
+   "So the answer is b) 30. Circle it."
+  ],
+  "why": "30 ends in 0. The 5s end in 5 or 0.",
+  "say": [
+   "The 5s end in 5 or 0.",
+   "30 ends in 0.",
+   "I circle b."
+  ],
+  "answer": "We say 30, so the answer is b) 30."
+ },
+ "youdo-6": {
+  "goal": "We find: the 5s on the 1 to 30 square.",
+  "steps": [
+   "Count in 5s: jump +5 each time.",
+   "5, 10, 15, 20, 25, 30.",
+   "Each one ends in 5 or 0.",
+   "So we color 5, 10, 15, 20, 25 and 30."
+  ],
+  "why": "Every 5th number is a 5. They end in 5 or 0.",
+  "say": [
+   "I color every 5th number.",
+   "5, 10, 15, 20, 25, 30."
+  ],
+  "answer": "We color 5, 10, 15, 20, 25 and 30."
+ },
+ "youdo-7": {
+  "goal": "We find: how many fingers on 5 hands?",
+  "steps": [
+   "Each hand has 5 fingers.",
+   "There are 5 hands.",
+   "Count in 5s, 1 number each hand.",
+   "5, 10, 15, 20, 25.",
+   "So there are 25 fingers in all."
+  ],
+  "why": "5 hands of 5: 5, 10, 15, 20, 25.",
+  "say": [
+   "Each hand is 1 group of 5.",
+   "5, 10, 15, 20, 25.",
+   "There are 25 fingers."
+  ],
+  "answer": "There are 25 fingers in all."
+ },
+ "exit-1": {
+  "goal": "We find: how many stars?",
+  "steps": [
+   "Each ring has 5 stars.",
+   "There are 4 rings.",
+   "Count in 5s, 1 number each ring: 5, 10, 15, 20.",
+   "So there are 20 stars in all."
+  ],
+  "why": "4 rings of 5: 5, 10, 15, 20.",
+  "say": [
+   "Each ring is 1 group of 5.",
+   "5, 10, 15, 20.",
+   "There are 20 stars."
+  ],
+  "answer": "There are 20 stars in all."
+ },
+ "warm-1": {
+  "goal": "We find: which shape is the triangle.",
+  "steps": [
+   "Look at each shape.",
+   "Run your finger along each side. Count the sides.",
+   "The shape in the middle has 3 straight sides.",
+   "So the triangle is in the middle. Circle it."
+  ],
+  "why": "It has 3 straight sides and 3 corners, so it is a triangle.",
+  "say": [
+   "A triangle has 3 sides.",
+   "It has 3 corners.",
+   "The triangle is in the middle."
+  ],
+  "answer": "The triangle is in the middle."
+ },
+ "pre-2": {
+  "goal": "We find: how many dots?",
+  "steps": [
+   "The top row is full: 5.",
+   "Count on along the bottom row: 6, 7, 8, 9, 10.",
+   "So there are 10 dots. The frame is full."
+  ],
+  "why": "A full frame is 10.",
+  "say": [
+   "The top row is 5.",
+   "Count on along the bottom.",
+   "There are 10 dots."
+  ],
+  "answer": "There are 10 dots. The frame is full."
+ }
+}

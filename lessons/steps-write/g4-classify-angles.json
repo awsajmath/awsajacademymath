@@ -1,0 +1,16 @@
+{
+ "warm-2": {
+  "goal": "We find: 3 tenths as a decimal.",
+  "steps": [
+   "Tenths go in the first place after the decimal point.",
+   "There are no ones, so write 0 in the ones place.",
+   "So 3 tenths = 0.3."
+  ],
+  "why": "3 tenths is 3 of 10 equal parts, less than 1 whole.",
+  "say": [
+   "Tenths come first after the point.",
+   "3 tenths is 0.3."
+  ],
+  "answer": "3 tenths = 0.3."
+ }
+}

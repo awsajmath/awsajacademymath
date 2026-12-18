@@ -1,0 +1,338 @@
+{
+ "pre-1": {
+  "goal": "We find: all the factors of 9.",
+  "steps": [
+   "Go in order. Start at 1: 1 × 9 = 9.",
+   "2 does not work. Try 3: 3 × 3 = 9.",
+   "3 pairs with itself. Write 3 once.",
+   "So the factors of 9 are 1, 3 and 9."
+  ],
+  "why": "1 × 9 and 3 × 3 each make 9. Every other number leaves a remainder.",
+  "say": [
+   "Go in order from 1.",
+   "Stop when the pairs repeat.",
+   "9 has 3 factors."
+  ],
+  "answer": "The factors of 9 are 1, 3 and 9."
+ },
+ "pre-2": {
+  "goal": "We find: all the factors of 17.",
+  "steps": [
+   "Go in order. Start at 1: 1 × 17 = 17.",
+   "Try 2 up to 16. None divides 17 exactly.",
+   "So the factors of 17 are 1 and 17."
+  ],
+  "why": "Only 1 × 17 makes 17. Every other number leaves a remainder.",
+  "say": [
+   "Go in order from 1.",
+   "No other number works.",
+   "17 has 2 factors."
+  ],
+  "answer": "The factors of 17 are 1 and 17."
+ },
+ "ido-0": {
+  "goal": "We find: the factors of 5. We decide: is 5 prime?",
+  "steps": [
+   "Go in order. Start at 1: 1 × 5 = 5.",
+   "Try 2 up to 4. None divides 5 exactly.",
+   "Count the factors. Exactly 2 is prime.",
+   "So the factors are 1 and 5. Yes, 5 is prime."
+  ],
+  "why": "5 has exactly 2 factors: 1 and 5.",
+  "say": [
+   "A prime has exactly 2 factors.",
+   "5 has 1 and 5.",
+   "5 is prime."
+  ],
+  "answer": "The factors of 5 are 1 and 5. Yes, 5 is prime."
+ },
+ "ido-1": {
+  "goal": "We find: the factors of 6. We decide: is 6 prime?",
+  "steps": [
+   "Go in order. Start at 1: 1 × 6 = 6.",
+   "Try 2: 2 × 3 = 6.",
+   "3 is in a pair already. Stop.",
+   "Count the factors. Exactly 2 is prime.",
+   "So the factors are 1, 2, 3 and 6. No, 6 is not prime."
+  ],
+  "why": "6 has 4 factors: 1, 2, 3 and 6. A prime has exactly 2.",
+  "say": [
+   "A prime has exactly 2 factors.",
+   "6 has 1, 2, 3 and 6.",
+   "6 is not prime."
+  ],
+  "answer": "The factors of 6 are 1, 2, 3 and 6. No, 6 is not prime."
+ },
+ "ido-2": {
+  "goal": "We decide: is 1 a prime number?",
+  "steps": [
+   "A prime has exactly 2 factors.",
+   "1 × 1 = 1. The only factor of 1 is 1.",
+   "1 has 1 factor, not 2.",
+   "So circle No. 1 is not prime."
+  ],
+  "why": "A prime needs exactly 2 factors. 1 has only 1 factor.",
+  "say": [
+   "A prime needs exactly 2 factors.",
+   "1 has only 1 factor.",
+   "1 is not prime."
+  ],
+  "answer": "No. 1 has only 1 factor, so 1 is not prime."
+ },
+ "wedo-0": {
+  "goal": "We find: the factors of 9, 11 and 14, and which are prime.",
+  "steps": [
+   "Prime means exactly 2 factors.",
+   "9: 1 × 9 and 3 × 3. Factors 1, 3, 9. No.",
+   "11: only 1 × 11. Factors 1, 11. Yes.",
+   "14: 1 × 14 and 2 × 7. Factors 1, 2, 7, 14. No.",
+   "So 9: 1, 3, 9 (No). 11: 1, 11 (Yes). 14: 1, 2, 7, 14 (No)."
+  ],
+  "why": "Only 11 has exactly 2 factors. 9 has 3 and 14 has 4.",
+  "say": [
+   "Prime: exactly 2 factors.",
+   "9: No. 11: Yes.",
+   "14: No."
+  ],
+  "answer": "9: 1, 3, 9, not prime. 11: 1, 11, prime. 14: 1, 2, 7, 14, not prime."
+ },
+ "wedo-1": {
+  "goal": "We find: the prime numbers up to 20.",
+  "steps": [
+   "Cross out 1. It has only 1 factor.",
+   "Circle 2. Cross out the other even numbers.",
+   "Circle 3. Cross out 9 and 15.",
+   "Circle each number left: each has only 1 and itself.",
+   "So the primes up to 20 are 2, 3, 5, 7, 11, 13, 17 and 19."
+  ],
+  "why": "Each of these has exactly 2 factors. Every other number up to 20 has more, or only 1.",
+  "say": [
+   "A prime has exactly 2 factors.",
+   "Primes: 2, 3, 5, 7.",
+   "Then 11, 13, 17, 19."
+  ],
+  "answer": "The primes up to 20 are 2, 3, 5, 7, 11, 13, 17 and 19."
+ },
+ "wedo-2": {
+  "goal": "We find: why 126, 2,378, 175 and 777 are not prime.",
+  "steps": [
+   "One more factor means not prime.",
+   "126 and 2,378 end in 6 and 8. They are even: 2 is a factor.",
+   "175 ends in 5: 5 is a factor.",
+   "777: 7 + 7 + 7 = 21. 21 is in the 3s.",
+   "So 126 and 2,378 are even, 175 ends in 5, and 777 is a multiple of 3."
+  ],
+  "why": "Each number has a factor other than 1 and itself, so none is prime. 777 = 7 × 111 too.",
+  "say": [
+   "One more factor means not prime.",
+   "126 and 2,378 are even.",
+   "175 ends in 5.",
+   "777 is a multiple of 3."
+  ],
+  "answer": "126 and 2,378 are even. 175 ends in 5. 777 is a multiple of 3."
+ },
+ "wedo-3": {
+  "goal": "We decide: do we agree that prime numbers are always odd?",
+  "steps": [
+   "A prime has exactly 2 factors.",
+   "Look at 2: its factors are 1 and 2.",
+   "2 has exactly 2 factors, so 2 is prime.",
+   "2 is even.",
+   "So circle Disagree. 2 is prime and even."
+  ],
+  "why": "2 is a prime number, and it is even.",
+  "say": [
+   "2 has 2 factors: 1 and 2.",
+   "2 is prime and even.",
+   "I disagree."
+  ],
+  "answer": "Disagree. 2 is prime and even."
+ },
+ "youdo-0": {
+  "goal": "We find: the factors of 7. We decide: is 7 prime?",
+  "steps": [
+   "Go in order. Start at 1: 1 × 7 = 7.",
+   "Try 2 up to 6. None divides 7 exactly.",
+   "Count the factors. Exactly 2 is prime.",
+   "So the factors are 1 and 7. Yes, 7 is prime."
+  ],
+  "why": "7 has exactly 2 factors: 1 and 7.",
+  "say": [
+   "A prime has exactly 2 factors.",
+   "7 has 1 and 7.",
+   "7 is prime."
+  ],
+  "answer": "The factors of 7 are 1 and 7. Yes, 7 is prime."
+ },
+ "youdo-3": {
+  "goal": "We find: the factors of 25. We decide: is 25 prime?",
+  "steps": [
+   "Go in order. Start at 1: 1 × 25 = 25.",
+   "2 to 4 do not work. Try 5: 5 × 5 = 25.",
+   "5 pairs with itself. Write 5 once.",
+   "Count the factors. Exactly 2 is prime.",
+   "So the factors are 1, 5 and 25. No, 25 is not prime."
+  ],
+  "why": "25 has 3 factors: 1, 5 and 25. A prime has exactly 2.",
+  "say": [
+   "A prime has exactly 2 factors.",
+   "25 has 1, 5 and 25.",
+   "25 is not prime."
+  ],
+  "answer": "The factors of 25 are 1, 5 and 25. No, 25 is not prime."
+ },
+ "youdo-6": {
+  "goal": "We find: Teddy's prime number from the clues.",
+  "steps": [
+   "3 less than a multiple of 10: 17, 27 or 37.",
+   "27 = 3 × 9. It is not prime.",
+   "17: 16 is not a multiple of 6. No.",
+   "37: 36 + 1. 36 is a multiple of 6. Yes.",
+   "Check: 40 − 3 = 37, and 37 is prime.",
+   "So Teddy's number is 37."
+  ],
+  "why": "37 is prime, 37 = 36 + 1 and 37 = 40 − 3.",
+  "say": [
+   "I use each clue.",
+   "36 + 1 = 37.",
+   "40 − 3 = 37."
+  ],
+  "answer": "Teddy's number is 37."
+ },
+ "exit-0": {
+  "goal": "We find: the factors of 15. We decide: is 15 prime?",
+  "steps": [
+   "Go in order. Start at 1: 1 × 15 = 15.",
+   "2 does not work. Try 3: 3 × 5 = 15.",
+   "4 does not work. 5 is in a pair already. Stop.",
+   "Count the factors. Exactly 2 is prime.",
+   "So the factors are 1, 3, 5 and 15. No, 15 is not prime."
+  ],
+  "why": "15 has 4 factors: 1, 3, 5 and 15. A prime has exactly 2.",
+  "say": [
+   "A prime has exactly 2 factors.",
+   "15 has 1, 3, 5 and 15.",
+   "15 is not prime."
+  ],
+  "answer": "The factors of 15 are 1, 3, 5 and 15. No, 15 is not prime.",
+  "note": "Exit key is empty in the lesson data; the answer follows the guide."
+ },
+ "youdo-1": {
+  "goal": "We find: the factors of 14. We decide: is 14 prime?",
+  "steps": [
+   "Go in order. Start at 1: 1 × 14 = 14.",
+   "Try 2: 2 × 7 = 14.",
+   "3 to 6 do not work. 7 is in a pair already. Stop.",
+   "Count the factors. Exactly 2 is prime.",
+   "So the factors are 1, 2, 7 and 14. No, 14 is not prime."
+  ],
+  "why": "14 has 4 factors: 1, 2, 7 and 14. A prime has exactly 2.",
+  "say": [
+   "A prime has exactly 2 factors.",
+   "14 has 1, 2, 7 and 14.",
+   "14 is not prime."
+  ],
+  "answer": "The factors of 14 are 1, 2, 7 and 14. No, 14 is not prime."
+ },
+ "youdo-2": {
+  "goal": "We decide: true or false for each prime claim.",
+  "steps": [
+   "A prime has exactly 2 factors: 1 and itself.",
+   "13: only 1 × 13. 2 factors. True.",
+   "21 = 3 × 7. 4 factors: 1, 3, 7, 21. False.",
+   "2: only 1 × 2. 2 factors. True.",
+   "So the answers are True, False, True."
+  ],
+  "why": "13 and 2 have exactly 2 factors. 21 has 4.",
+  "say": [
+   "A prime has exactly 2 factors.",
+   "13: true. 21: false.",
+   "2: true."
+  ],
+  "answer": "True, False, True."
+ },
+ "youdo-4": {
+  "goal": "We find: the missing primes in the two rows.",
+  "steps": [
+   "Row 1: 7, 11, 13, ☐, 19. Count on from 13.",
+   "14 and 16 are even. 15 = 3 × 5. 17 is prime.",
+   "Row 2: 37, 31, 29, ☐, 19. Count back from 29.",
+   "28, 26, 24 are even. 27 = 3 × 9. 25 = 5 × 5.",
+   "23 has only 1 and 23 as factors.",
+   "So the missing primes are 17 and 23."
+  ],
+  "why": "17 is the next prime after 13, and 23 is the next prime before 29.",
+  "say": [
+   "I check each number",
+   "for factors.",
+   "The missing primes are 17 and 23."
+  ],
+  "answer": "The missing primes are 17 and 23."
+ },
+ "youdo-5": {
+  "goal": "We find: the prime numbers from 51 to 80.",
+  "steps": [
+   "Cross out the even numbers.",
+   "Cross out the numbers that end in 5.",
+   "Digit sum in the 3s means ÷ 3: cross out 51, 57, 63, 69.",
+   "Check the 7s: cross out 77 = 7 × 11.",
+   "So the primes are 53, 59, 61, 67, 71, 73 and 79."
+  ],
+  "why": "Each of these has no factor but 1 and itself. The rest are even, end in 5 or are in the 3s or 7s.",
+  "say": [
+   "Even or ends in 5: not prime.",
+   "I check 3 and 7.",
+   "53, 59, 61, 67, 71, 73, 79."
+  ],
+  "answer": "The primes are 53, 59, 61, 67, 71, 73 and 79.",
+  "note": "The number grid (51 to 80) is only in the picture; the range follows the guide."
+ },
+ "youdo-7": {
+  "goal": "We find: Kim's prime number from the clues.",
+  "steps": [
+   "Factors of 48: 1, 2, 3, 4, 6, 8, 12, 16, 24, 48.",
+   "Take away 1 from each: 0, 1, 2, 3, 5, 7, 11, 15, 23, 47.",
+   "1 more than a multiple of 11: 12, 23, 34, 45 ...",
+   "23 is in both lists, and 23 is prime.",
+   "So Kim's number is 23."
+  ],
+  "why": "23 = 22 + 1, 22 is a multiple of 11, and 23 + 1 = 24 is a factor of 48.",
+  "say": [
+   "I use each clue.",
+   "22 + 1 = 23.",
+   "23 + 1 = 24."
+  ],
+  "answer": "Kim's number is 23."
+ },
+ "exit-1": {
+  "goal": "We decide: which number is the only even prime?",
+  "steps": [
+   "A prime has exactly 2 factors.",
+   "2: only 1 × 2. 2 factors. Prime.",
+   "4 = 2 × 2. 10 = 2 × 5. Not prime.",
+   "So circle 2."
+  ],
+  "why": "2 has exactly 2 factors: 1 and 2. Every other even number has 2 as a factor too.",
+  "say": [
+   "2 has 2 factors: 1 and 2.",
+   "2 is the only even prime.",
+   "I circle 2."
+  ],
+  "answer": "2 is the only even prime number.",
+  "note": "The card's choice list runs together in the lesson text (2410). The numbers 2, 4, 10 are read from the guide and key."
+ },
+ "warm-3": {
+  "goal": "We find: 1 kg = ? g.",
+  "steps": [
+   "Think of 1 kg as 10 equal parts of 100 g.",
+   "Count the parts in 100s.",
+   "So 1 kg = 1,000 g."
+  ],
+  "why": "Kilo means 1,000, so 1 kg = 1,000 g.",
+  "say": [
+   "1 kg = 1,000 g.",
+   "Kilo means 1,000."
+  ],
+  "answer": "1 kg = 1,000 g."
+ }
+}

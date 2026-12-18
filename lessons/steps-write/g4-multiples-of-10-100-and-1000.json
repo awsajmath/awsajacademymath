@@ -1,0 +1,35 @@
+{
+ "pre-0": {
+  "goal": "We find: 24 × 10.",
+  "steps": [
+   "Write 24 in a place value chart: 2 tens and 4 ones.",
+   "× 10: every digit moves 1 place to the left.",
+   "2 tens become 2 hundreds. 4 ones become 4 tens.",
+   "Write 0 in the empty ones place.",
+   "So 24 × 10 = 240."
+  ],
+  "why": "Every digit moves 1 place left, so the number is 10 times bigger. Check: 240 ÷ 10 = 24.",
+  "say": [
+   "× 10: 1 place left.",
+   "Write 0 in the ones.",
+   "24 × 10 = 240."
+  ],
+  "answer": "24 × 10 = 240."
+ },
+ "pre-1": {
+  "goal": "We find: 480 ÷ 10.",
+  "steps": [
+   "Write 480 in a place value chart: 4 hundreds and 8 tens.",
+   "÷ 10: every digit moves 1 place to the right.",
+   "4 hundreds become 4 tens. 8 tens become 8 ones.",
+   "So 480 ÷ 10 = 48."
+  ],
+  "why": "Every digit moves 1 place right, so the number is 10 times smaller. Check: 48 × 10 = 480.",
+  "say": [
+   "÷ 10: 1 place right.",
+   "The digits move.",
+   "480 ÷ 10 = 48."
+  ],
+  "answer": "480 ÷ 10 = 48."
+ }
+}

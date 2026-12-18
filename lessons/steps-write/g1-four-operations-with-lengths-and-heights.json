@@ -1,0 +1,63 @@
+{
+ "warm-2": {
+  "goal": "We find: the next number in 5s: 5, 10, 15, ?",
+  "steps": [
+   "Read 5, 10, 15.",
+   "Each jump is +5.",
+   "Jump +5 from 15: 20.",
+   "So 5, 10, 15, 20."
+  ],
+  "why": "15 and 5 more is 20.",
+  "say": [
+   "Count in 5s: 5 more each time.",
+   "5, 10, 15, 20."
+  ],
+  "answer": "The next number is 20."
+ },
+ "pre-0": {
+  "goal": "We find: 50 + 30 = ?",
+  "steps": [
+   "50 is 5 tens. 30 is 3 tens.",
+   "Think 5 + 3 = 8.",
+   "8 tens is 80.",
+   "So 50 + 30 = 80."
+  ],
+  "why": "5 + 3 = 8, so 5 tens + 3 tens = 8 tens.",
+  "say": [
+   "50 is 5 tens.",
+   "30 is 3 tens.",
+   "5 + 3 = 8.",
+   "50 + 30 = 80."
+  ],
+  "answer": "50 + 30 = 80."
+ },
+ "youdo-3": {
+  "goal": "We find: half of 18 cm.",
+  "steps": [
+   "Draw a bar for 18 cm in 2 equal parts.",
+   "Share 18 into 2 equal parts. 9 in each part.",
+   "So half of 18 cm is 9 cm."
+  ],
+  "why": "2 equal parts of 9 make 18.",
+  "say": [
+   "Share 18 into 2 parts.",
+   "9 in each part.",
+   "Half of 18 is 9."
+  ],
+  "answer": "Half of 18 cm is 9 cm."
+ },
+ "warm-1": {
+  "goal": "We decide: which line is the shortest?",
+  "steps": [
+   "They start at the same line.",
+   "B stops first.",
+   "So circle B. It is the shortest."
+  ],
+  "why": "From the same start, the one that stops first is shorter.",
+  "say": [
+   "Shortest means the least length.",
+   "B is the shortest."
+  ],
+  "answer": "B is the shortest."
+ }
+}

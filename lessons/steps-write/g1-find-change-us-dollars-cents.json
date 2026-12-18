@@ -1,0 +1,66 @@
+{
+ "warm-0": {
+  "goal": "We find: 12 − 5 = ?",
+  "steps": [
+   "Start at 12.",
+   "Jump back 2 to 10. 5 is 2 and 3.",
+   "10 − 3 = 7.",
+   "So 12 − 5 = 7."
+  ],
+  "why": "We jumped back to 10 first. Check: 7 + 5 = 12.",
+  "say": [
+   "Jump back 2 to 10.",
+   "3 more back is 7.",
+   "12 − 5 = 7."
+  ],
+  "answer": "12 − 5 = 7."
+ },
+ "pre-2": {
+  "goal": "We find: 100 − 60 = ?",
+  "steps": [
+   "100 is 10 tens. 60 is 6 tens.",
+   "Think 10 − 6 = 4.",
+   "4 tens is 40.",
+   "So 100 − 60 = 40."
+  ],
+  "why": "10 − 6 = 4, so 10 tens − 6 tens = 4 tens.",
+  "say": [
+   "100 is 10 tens.",
+   "60 is 6 tens.",
+   "10 − 6 = 4.",
+   "100 − 60 = 40."
+  ],
+  "answer": "100 − 60 = 40."
+ },
+ "warm-3": {
+  "goal": "We find: half of 14.",
+  "steps": [
+   "Draw a bar for 14 in 2 equal parts.",
+   "Share 14 into 2 equal parts. 7 in each part.",
+   "So half of 14 = 7."
+  ],
+  "why": "2 equal parts of 7 make 14.",
+  "say": [
+   "Share 14 into 2 parts.",
+   "7 in each part.",
+   "Half of 14 is 7."
+  ],
+  "answer": "Half of 14 = 7."
+ },
+ "pre-0": {
+  "goal": "We find: how many dirhams make QR 1.",
+  "steps": [
+   "QR 1 is worth the same as 2 coins of 50 dh.",
+   "Count the coins: 50, then 50 more.",
+   "50 + 50 = 100.",
+   "So QR 1 = 100 dh."
+  ],
+  "why": "2 coins of 50 dh make 100 dh, and that is the same value as QR 1.",
+  "say": [
+   "QR 1 is two 50 dh coins.",
+   "50 and 50 make 100.",
+   "QR 1 is 100 dh."
+  ],
+  "answer": "QR 1 = 100 dh."
+ }
+}

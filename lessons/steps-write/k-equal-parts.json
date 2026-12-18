@@ -1,0 +1,270 @@
+{
+ "warm-2": {
+  "goal": "We find: which shape is the square.",
+  "steps": [
+   "Look at each shape.",
+   "Run your finger along each side. Count the sides.",
+   "The 2nd shape has 4 straight sides.",
+   "Check: the 4 sides are all the same length.",
+   "So the square is the 2nd shape. Circle it."
+  ],
+  "why": "It has 4 straight sides, all the same length, so it is a square.",
+  "say": [
+   "A square has 4 sides.",
+   "The sides are all the same.",
+   "The square is the 2nd shape."
+  ],
+  "answer": "The square is the 2nd shape."
+ },
+ "exit-0": {
+  "goal": "We find: the shape with equal parts.",
+  "steps": [
+   "Look at A. Are the parts the same size? No.",
+   "Look at B. It is cut in the middle.",
+   "Are B's 2 parts the same size? Yes.",
+   "So A is not equal, and B is equal. Circle B."
+  ],
+  "why": "B is cut in the middle, so its 2 parts are the same size.",
+  "say": [
+   "B is cut in the middle.",
+   "B has equal parts."
+  ],
+  "answer": "B has equal parts."
+ },
+ "exit-1": {
+  "goal": "We decide: are the groups equal?",
+  "steps": [
+   "Count the first plate: 4.",
+   "Count the second plate: 4.",
+   "4 and 4 are the same number.",
+   "So the groups are equal. Circle Yes."
+  ],
+  "why": "Each plate has 4, the same number, so the groups are equal.",
+  "say": [
+   "4 and 4 are the same number.",
+   "Yes, the groups are equal."
+  ],
+  "answer": "Yes, the groups are equal: 4 and 4."
+ },
+ "ido-0": {
+  "goal": "We decide: are the parts equal?",
+  "steps": [
+   "Count the parts: 2.",
+   "Lay one part on the other.",
+   "Do the parts match? Yes, they are the same size.",
+   "So the parts are equal. Circle equal."
+  ],
+  "why": "The 2 parts match, so they are the same size.",
+  "say": [
+   "I lay one part on the other.",
+   "They match.",
+   "The parts are equal."
+  ],
+  "answer": "The parts are equal."
+ },
+ "ido-1": {
+  "goal": "We decide: are Sara's and Omar's groups equal?",
+  "steps": [
+   "Count one plate: 4.",
+   "Count the other plate: 2.",
+   "4 and 2 are not the same number.",
+   "So the groups are not equal. Circle not equal."
+  ],
+  "why": "One plate has 4 and one has 2, so they are not the same number.",
+  "say": [
+   "Equal groups have the same number.",
+   "4 and 2.",
+   "The groups are not equal."
+  ],
+  "answer": "The groups are not equal: 4 and 2 are not the same number."
+ },
+ "wedo-0": {
+  "goal": "We decide: are Sara's and Omar's groups equal?",
+  "steps": [
+   "Count one plate: 5.",
+   "Count the other plate: 3.",
+   "Write 5 and 3.",
+   "5 and 3 are not the same number.",
+   "So 5 and 3: the groups are not equal. Circle not equal."
+  ],
+  "why": "One plate has 5 and one has 3, so they are not the same number.",
+  "say": [
+   "I count each plate.",
+   "5 and 3 are not the same.",
+   "The groups are not equal."
+  ],
+  "answer": "5 and 3: the groups are not equal."
+ },
+ "wedo-1": {
+  "goal": "We find: the shape with equal parts.",
+  "steps": [
+   "Look at A. It is cut in the middle.",
+   "Are A's 2 parts the same size? Yes.",
+   "Look at B. Is one part bigger? Yes.",
+   "So A is equal, and B is not equal. Circle A."
+  ],
+  "why": "A is cut in the middle, so its 2 parts are the same size.",
+  "say": [
+   "A is cut in the middle.",
+   "A has equal parts."
+  ],
+  "answer": "A has equal parts."
+ },
+ "wedo-2": {
+  "goal": "We decide: are Ali's and Noor's groups equal?",
+  "steps": [
+   "Count one plate: 3.",
+   "Count the other plate: 3.",
+   "3 and 3 are the same number.",
+   "So the groups are equal. Circle equal."
+  ],
+  "why": "Each plate has 3, the same number, so the groups are equal.",
+  "say": [
+   "3 and 3 are the same number.",
+   "The groups are equal."
+  ],
+  "answer": "The groups are equal: 3 and 3."
+ },
+ "youdo-0": {
+  "goal": "We find: the shape with equal parts.",
+  "steps": [
+   "Look at A. Is one part bigger? Yes.",
+   "Look at B. It is cut in the middle.",
+   "Are B's 2 parts the same size? Yes.",
+   "So A is not equal, and B is equal. Circle B."
+  ],
+  "why": "B is cut in the middle, so its 2 parts are the same size.",
+  "say": [
+   "B is cut in the middle.",
+   "B has equal parts."
+  ],
+  "answer": "B has equal parts."
+ },
+ "youdo-1": {
+  "goal": "We decide: are the groups equal?",
+  "steps": [
+   "Count the first plate: 2.",
+   "Count the second plate: 2.",
+   "2 and 2 are the same number.",
+   "So the groups are equal. Circle equal."
+  ],
+  "why": "Each plate has 2, the same number, so the groups are equal.",
+  "say": [
+   "2 and 2 are the same number.",
+   "The groups are equal."
+  ],
+  "answer": "The groups are equal: 2 and 2."
+ },
+ "youdo-2": {
+  "goal": "We find: the shapes with equal parts, and how many.",
+  "steps": [
+   "Look at A. Are the 2 parts the same size? Yes.",
+   "Look at B. Are the 2 parts the same size? No.",
+   "Look at C. Are the 2 parts the same size? Yes.",
+   "Look at D. Are the 2 parts the same size? No.",
+   "Count the shapes with equal parts: A and C make 2.",
+   "So A yes, B no, C yes, D no: 2 shapes."
+  ],
+  "why": "Only A and C are cut in the middle, so only 2 shapes have equal parts.",
+  "say": [
+   "A and C: cut in the middle.",
+   "2 shapes have equal parts."
+  ],
+  "answer": "2 shapes have equal parts: A and C."
+ },
+ "youdo-3": {
+  "goal": "We decide: are the groups equal?",
+  "steps": [
+   "Count the first plate: 4.",
+   "Count the second plate: 3.",
+   "4 and 3 are not the same number.",
+   "So the groups are not equal. Circle not equal."
+  ],
+  "why": "One plate has 4 and one has 3, so they are not the same number.",
+  "say": [
+   "4 and 3 are not the same.",
+   "The groups are not equal."
+  ],
+  "answer": "The groups are not equal: 4 and 3."
+ },
+ "youdo-4": {
+  "goal": "We find: the square with 4 equal parts.",
+  "steps": [
+   "Look at A. Count the parts: 4.",
+   "Are all 4 parts the same size? Yes.",
+   "Look at B. Count the parts: 4.",
+   "Are all 4 parts the same size? No.",
+   "So A has 4 equal parts, and B does not. Circle A."
+  ],
+  "why": "A is cut in the middle both ways, so its 4 parts are the same size.",
+  "say": [
+   "A has 4 parts.",
+   "They are the same size.",
+   "A has 4 equal parts."
+  ],
+  "answer": "A has 4 equal parts."
+ },
+ "youdo-5": {
+  "goal": "We find: a line that makes 2 equal parts.",
+  "steps": [
+   "Fold a paper square so the sides match.",
+   "The fold goes through the middle.",
+   "Draw a line on the fold.",
+   "Check: are the 2 parts the same size? Yes.",
+   "So a line through the middle makes 2 equal parts."
+  ],
+  "why": "A line through the middle cuts the shape into 2 parts the same size.",
+  "say": [
+   "I draw a line in the middle.",
+   "The 2 parts are the same size."
+  ],
+  "answer": "Draw a line through the middle (up and down, across or corner to corner)."
+ },
+ "youdo-6": {
+  "goal": "We find: how many dates go on each plate.",
+  "steps": [
+   "Count the dates: 10.",
+   "Share 10 into 2 equal groups.",
+   "Put 1 date on each plate. Keep going until none are left.",
+   "Count each plate: 5 and 5.",
+   "So there are 5 dates on each plate."
+  ],
+  "why": "10 shared 1 at a time onto 2 plates gives 5 and 5.",
+  "say": [
+   "I share 1 at a time.",
+   "5 and 5.",
+   "One plate has 5."
+  ],
+  "answer": "There are 5 dates on each plate."
+ },
+ "warm-0": {
+  "goal": "We find: 4 + 2 = ?",
+  "steps": [
+   "Count the red counters: 4.",
+   "Keep counting the blue: 5, 6.",
+   "So 4 + 2 = 6."
+  ],
+  "why": "4 and 2 more make 6.",
+  "say": [
+   "4 and 2 more.",
+   "I count them all.",
+   "4 + 2 = 6."
+  ],
+  "answer": "4 + 2 = 6."
+ },
+ "warm-1": {
+  "goal": "We find: how many counters?",
+  "steps": [
+   "The top row is full: 5.",
+   "Count on along the bottom row: 6, 7.",
+   "So there are 7 counters."
+  ],
+  "why": "5 on top and 2 more on the bottom make 7.",
+  "say": [
+   "The top row is 5.",
+   "Count on along the bottom.",
+   "There are 7 counters."
+  ],
+  "answer": "There are 7 counters."
+ }
+}

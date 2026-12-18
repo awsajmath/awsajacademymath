@@ -1,0 +1,67 @@
+{
+ "ido-1": {
+  "goal": "We find: the end time.",
+  "steps": [
+   "Start at 4:15 p.m.",
+   "Jump on 1 hour to 5:15 p.m.",
+   "Jump on 30 minutes to 5:45 p.m.",
+   "So the film ends at 5:45 p.m."
+  ],
+  "why": "From 4:15 p.m. to 5:45 p.m. is 1 hour and 30 minutes.",
+  "say": [
+   "Start at 4:15 p.m.",
+   "Jump the hours first.",
+   "It ends at 5:45 p.m."
+  ],
+  "answer": "The film ends at 5:45 p.m."
+ },
+ "youdo-3": {
+  "goal": "We find: how long lunch is.",
+  "steps": [
+   "Start at 11:40. Jump to the o’clock first.",
+   "Jump to 12:00: 20 minutes.",
+   "Jump to 12:15: 15 minutes.",
+   "Add the jumps: 20 + 15 = 35 minutes.",
+   "So lunch is 35 minutes."
+  ],
+  "why": "The jumps 20 minutes + 15 minutes make 35 minutes.",
+  "say": [
+   "Start at 11:40.",
+   "Jump to the o’clock first.",
+   "It is 35 minutes."
+  ],
+  "answer": "Lunch is 35 minutes."
+ },
+ "exit-1": {
+  "goal": "We find: the time Fatima comes.",
+  "steps": [
+   "Early means before school starts.",
+   "Start at 7:15 a.m. Count back.",
+   "Jump back 15 minutes to 7:00 a.m.",
+   "Jump back 5 more minutes to 6:55 a.m.",
+   "So Fatima comes at 6:55 a.m."
+  ],
+  "why": "From 6:55 a.m. to 7:15 a.m. is 20 minutes.",
+  "say": [
+   "Early means before.",
+   "Count back from 7:15 a.m.",
+   "Fatima comes at 6:55 a.m."
+  ],
+  "answer": "Fatima comes at 6:55 a.m.",
+  "note": "Exit answer key is empty; 6:55 a.m. is from the guide."
+ },
+ "pre-0": {
+  "goal": "We find: 1 kg = ? g.",
+  "steps": [
+   "Think of 1 kg as 10 equal parts of 100 g.",
+   "Count the parts in 100s.",
+   "So 1 kg = 1,000 g. Circle 1,000."
+  ],
+  "why": "Kilo means 1,000, so 1 kg = 1,000 g.",
+  "say": [
+   "1 kg = 1,000 g.",
+   "Kilo means 1,000."
+  ],
+  "answer": "1 kg = 1,000 g. Circle 1,000."
+ }
+}

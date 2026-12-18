@@ -1,0 +1,62 @@
+{
+ "warm-1": {
+  "goal": "We find: how many vertices a triangle has.",
+  "steps": [
+   "A vertex is a corner where 2 sides meet.",
+   "Put a dot on each vertex of the triangle.",
+   "Count the dots: 1, 2, 3.",
+   "So a triangle has 3 vertices."
+  ],
+  "why": "A triangle has 3 sides, and they meet at 3 vertices.",
+  "say": [
+   "A vertex is a corner.",
+   "A triangle has 3 vertices."
+  ],
+  "answer": "A triangle has 3 vertices."
+ },
+ "warm-0": {
+  "goal": "We find: 7 + 6 = ?",
+  "steps": [
+   "Start at 7.",
+   "7 and 3 make 10. 6 is 3 and 3.",
+   "10 and 3 more is 13.",
+   "So 7 + 6 = 13."
+  ],
+  "why": "We made 10 first. 10 and 3 make 13.",
+  "say": [
+   "7 and 3 make 10.",
+   "6 is 3 and 3.",
+   "10 and 3 is 13."
+  ],
+  "answer": "7 + 6 = 13."
+ },
+ "pre-1": {
+  "goal": "We decide: which is longer: 12 cm or 9 cm?",
+  "steps": [
+   "12 is greater than 9.",
+   "So circle 12 cm. It is longer."
+  ],
+  "why": "Same unit: compare the numbers.",
+  "say": [
+   "Same unit:",
+   "the greater number is longer."
+  ],
+  "answer": "12 cm is longer than 9 cm."
+ },
+ "pre-2": {
+  "goal": "We find: the whole is 20, one part is 12. What is the other part?",
+  "steps": [
+   "The whole is 20. One part is 12.",
+   "Count on from 12 to 20: 13, 14, 15, 16, 17, 18, 19, 20.",
+   "That is 8.",
+   "So the other part is 8."
+  ],
+  "why": "12 and 8 make 20. Check: 20 − 12 = 8.",
+  "say": [
+   "The whole is 20.",
+   "One part is 12.",
+   "12 and 8 make 20."
+  ],
+  "answer": "The other part is 8."
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "warm-1": {
+  "goal": "We find: which shape is the circle.",
+  "steps": [
+   "Look at each shape.",
+   "Run your finger around the edge of each shape.",
+   "Look for corners and straight sides.",
+   "The 1st shape is round. It has no corners.",
+   "So the circle is the 1st shape. Circle it."
+  ],
+  "why": "It is round, with no straight sides and no corners, so it is a circle.",
+  "say": [
+   "A circle is round.",
+   "It has no corners.",
+   "The circle is the 1st shape."
+  ],
+  "answer": "The circle is the 1st shape."
+ },
+ "pre-1": {
+  "goal": "We find: 1 more than 6.",
+  "steps": [
+   "Find 6 on the number track.",
+   "Move 1 step on.",
+   "So 1 more than 6 is 7."
+  ],
+  "why": "7 comes just after 6.",
+  "say": [
+   "1 more is 1 step on.",
+   "1 more than 6 is 7."
+  ],
+  "answer": "1 more than 6 is 7."
+ },
+ "pre-2": {
+  "goal": "We find: 1 less than 9.",
+  "steps": [
+   "Find 9 on the number track.",
+   "Move 1 step back.",
+   "So 1 less than 9 is 8."
+  ],
+  "why": "8 comes just before 9.",
+  "say": [
+   "1 less is 1 step back.",
+   "1 less than 9 is 8."
+  ],
+  "answer": "1 less than 9 is 8."
+ },
+ "warm-0": {
+  "goal": "We find: how many counters?",
+  "steps": [
+   "The top row is full: 5.",
+   "Count on along the bottom row: 6, 7, 8.",
+   "So there are 8 counters."
+  ],
+  "why": "5 on top and 3 more on the bottom make 8.",
+  "say": [
+   "The top row is 5.",
+   "Count on along the bottom.",
+   "There are 8 counters."
+  ],
+  "answer": "There are 8 counters."
+ }
+}

@@ -1,0 +1,324 @@
+{
+ "warm-0": {
+  "goal": "We find: 7 × 6 = ?",
+  "steps": [
+   "Count in 6s, 7 times.",
+   "6, 12, 18, 24, 30, 36, 42.",
+   "That is 7 jumps.",
+   "So 7 × 6 = 42."
+  ],
+  "why": "7 jumps of 6 land on 42.",
+  "say": [
+   "Count in 6s, 7 times.",
+   "6, 12, 18, 24, 30, 36, 42.",
+   "7 × 6 = 42."
+  ],
+  "answer": "7 × 6 = 42."
+ },
+ "warm-1": {
+  "goal": "We find: an estimate for 49 + 32.",
+  "steps": [
+   "Round 49 to the nearest 10: 50.",
+   "Round 32 to the nearest 10: 30.",
+   "Add: 50 + 30 = 80.",
+   "So 49 + 32 is about 80."
+  ],
+  "why": "49 is close to 50 and 32 is close to 30.",
+  "say": [
+   "49 rounds to 50.",
+   "32 rounds to 30.",
+   "50 + 30 = 80."
+  ],
+  "answer": "49 + 32 is about 80."
+ },
+ "warm-2": {
+  "goal": "We find: the area of 4 rows of 6 squares.",
+  "steps": [
+   "Count the rows: 4.",
+   "Count the squares in a row: 6.",
+   "Count in 6s, 4 times: 6, 12, 18, 24.",
+   "So the area is 24 square units."
+  ],
+  "why": "4 rows of 6 squares cover 24 squares.",
+  "say": [
+   "4 rows of 6 squares.",
+   "6, 12, 18, 24.",
+   "The area is 24 square units."
+  ],
+  "answer": "The area is 24 square units."
+ },
+ "warm-3": {
+  "goal": "We find: 345 + 428 = ?",
+  "steps": [
+   "Write 428 under 345. Line up the places.",
+   "Ones: 5 + 8 = 13. Write 3, exchange 1 ten.",
+   "Tens: 4 + 2 + 1 = 7.",
+   "Hundreds: 3 + 4 = 7.",
+   "So 345 + 428 = 773."
+  ],
+  "why": "13 ones is 1 ten and 3 ones, so the tens go up to 7.",
+  "say": [
+   "Ones: 5 + 8 = 13.",
+   "Write 3. Exchange 1 ten.",
+   "Tens make 7. Hundreds make 7.",
+   "345 + 428 = 773."
+  ],
+  "answer": "345 + 428 = 773."
+ },
+ "pre-0": {
+  "goal": "We find: 4 × 10 = ?",
+  "steps": [
+   "4 × 10 is 4 groups of 10.",
+   "Count in 10s, 4 times: 10, 20, 30, 40.",
+   "So 4 × 10 = 40."
+  ],
+  "why": "× 10 makes 4 ones into 4 tens: 40.",
+  "say": [
+   "4 groups of 10.",
+   "10, 20, 30, 40.",
+   "4 × 10 = 40."
+  ],
+  "answer": "4 × 10 = 40."
+ },
+ "ido-0": {
+  "goal": "We find: 3 × 5, 3 × 50 and 3 × 500.",
+  "steps": [
+   "Ones: 3 rows of 5 ones. 3 × 5 = 15.",
+   "Tens: 3 × 5 tens = 15 tens = 150.",
+   "Hundreds: 3 × 5 hundreds = 15 hundreds = 1,500.",
+   "So 3 × 5 = 15, 3 × 50 = 150, 3 × 500 = 1,500."
+  ],
+  "why": "Same array, bigger counters: 15 ones, 15 tens, 15 hundreds.",
+  "say": [
+   "3 × 5 = 15.",
+   "3 × 5 tens = 15 tens.",
+   "3 × 50 = 150.",
+   "3 × 500 = 1,500."
+  ],
+  "answer": "3 × 5 = 15, 3 × 50 = 150, 3 × 500 = 1,500."
+ },
+ "ido-1": {
+  "goal": "We find: 18 tens shared into 3 equal rows.",
+  "steps": [
+   "18 tens are shared into 3 equal rows.",
+   "We know 18 ÷ 3 = 6.",
+   "Deal the tens onto 3 rows. Each row gets 6 tens.",
+   "6 tens = 60.",
+   "So 18 ÷ 3 = 6, 18 tens ÷ 3 = 6 tens, 180 ÷ 3 = 60."
+  ],
+  "why": "3 × 60 = 180, so 180 shared into 3 is 60.",
+  "say": [
+   "18 ÷ 3 = 6.",
+   "18 tens ÷ 3 = 6 tens.",
+   "180 ÷ 3 = 60."
+  ],
+  "answer": "18 ÷ 3 = 6, 18 tens ÷ 3 = 6 tens, 180 ÷ 3 = 60."
+ },
+ "wedo-0": {
+  "goal": "We find: 4 × 6 tens, 4 × 60 and 4 × 600.",
+  "steps": [
+   "We know 4 × 6 = 24.",
+   "4 × 6 tens = 24 tens.",
+   "24 tens = 240. 4 × 60 = 240.",
+   "4 × 6 hundreds = 24 hundreds = 2,400.",
+   "So 4 × 6 tens = 24 tens, 4 × 60 = 240, 4 × 600 = 2,400."
+  ],
+  "why": "Each one is 4 × 6 = 24, in tens or in hundreds.",
+  "say": [
+   "4 × 6 = 24.",
+   "4 × 6 tens = 24 tens.",
+   "4 × 60 = 240.",
+   "4 × 600 = 2,400."
+  ],
+  "answer": "4 × 6 tens = 24 tens, 4 × 60 = 240, 4 × 600 = 2,400."
+ },
+ "wedo-1": {
+  "goal": "We find: 36 ÷ 4, 360 ÷ 4 and 3,600 ÷ 4.",
+  "steps": [
+   "We know 36 ÷ 4 = 9.",
+   "360 is 36 tens. 36 tens ÷ 4 = 9 tens = 90.",
+   "3,600 is 36 hundreds. 36 hundreds ÷ 4 = 9 hundreds.",
+   "9 hundreds = 900.",
+   "So 36 ÷ 4 = 9, 360 ÷ 4 = 90, 3,600 ÷ 4 = 900."
+  ],
+  "why": "4 × 90 = 360 and 4 × 900 = 3,600.",
+  "say": [
+   "36 ÷ 4 = 9.",
+   "36 tens ÷ 4 = 9 tens.",
+   "360 ÷ 4 = 90.",
+   "3,600 ÷ 4 = 900."
+  ],
+  "answer": "36 ÷ 4 = 9, 360 ÷ 4 = 90, 3,600 ÷ 4 = 900."
+ },
+ "youdo-0": {
+  "goal": "We find: 80 × 7 and 800 × 7.",
+  "steps": [
+   "We know 8 × 7 = 56.",
+   "80 is 8 tens. 80 × 7 = 56 tens = 560.",
+   "800 is 8 hundreds. 800 × 7 = 56 hundreds.",
+   "56 hundreds = 5,600.",
+   "So 80 × 7 = 560 and 800 × 7 = 5,600."
+  ],
+  "why": "8 × 7 = 56, so 8 tens × 7 is 56 tens and 8 hundreds × 7 is 56 hundreds.",
+  "say": [
+   "8 × 7 = 56.",
+   "80 × 7 is 56 tens: 560.",
+   "800 × 7 is 56 hundreds.",
+   "That is 5,600."
+  ],
+  "answer": "80 × 7 = 560 and 800 × 7 = 5,600."
+ },
+ "youdo-1": {
+  "goal": "We find: 21 tens ÷ 7 and 210 ÷ 7.",
+  "steps": [
+   "We know 21 ÷ 7 = 3.",
+   "21 tens ÷ 7 = 3 tens.",
+   "210 is 21 tens. 3 tens = 30.",
+   "So 21 tens ÷ 7 = 3 tens and 210 ÷ 7 = 30."
+  ],
+  "why": "7 × 30 = 210, so 210 ÷ 7 = 30.",
+  "say": [
+   "21 ÷ 7 = 3.",
+   "21 tens ÷ 7 = 3 tens.",
+   "210 ÷ 7 = 30."
+  ],
+  "answer": "21 tens ÷ 7 = 3 tens and 210 ÷ 7 = 30."
+ },
+ "youdo-2": {
+  "goal": "We find: 5 × 700 = ?",
+  "steps": [
+   "Find the fact: 5 × 7 = 35.",
+   "700 is 7 hundreds.",
+   "5 × 7 hundreds = 35 hundreds.",
+   "So 5 × 700 = 3,500."
+  ],
+  "why": "5 × 7 = 35, so 5 × 7 hundreds is 35 hundreds.",
+  "say": [
+   "5 × 7 = 35.",
+   "5 × 7 hundreds = 35 hundreds.",
+   "5 × 700 = 3,500."
+  ],
+  "answer": "5 × 700 = 3,500."
+ },
+ "youdo-3": {
+  "goal": "We decide: which facts are true? We circle them.",
+  "steps": [
+   "60 × 4: 6 tens × 4 = 24 tens = 240. True.",
+   "240 ÷ 6: 24 tens ÷ 6 = 4 tens = 40. True.",
+   "6 × 400: 24 hundreds = 2,400, not 240. False.",
+   "2,400 ÷ 4: 24 hundreds ÷ 4 = 6 hundreds. True.",
+   "So we circle 60 × 4 = 240, 240 ÷ 6 = 40, 2,400 ÷ 4 = 600. 6 × 400 = 240 is false."
+  ],
+  "why": "Each true fact uses 6 × 4 = 24 in tens or hundreds. 6 × 400 is 2,400.",
+  "say": [
+   "60 × 4 = 240. True.",
+   "240 ÷ 6 = 40. True.",
+   "6 × 400 = 2,400. False.",
+   "2,400 ÷ 4 = 600. True."
+  ],
+  "answer": "We circle 60 × 4 = 240, 240 ÷ 6 = 40 and 2,400 ÷ 4 = 600, but 6 × 400 = 240 is false."
+ },
+ "youdo-4": {
+  "goal": "We decide: true or false, for each one.",
+  "steps": [
+   "6 × 800 = 48 hundreds. 8 × 600 = 48 hundreds. True.",
+   "72 ÷ 8 = 9. 720 ÷ 8 = 90. Not the same. False.",
+   "4 × 900 = 36 hundreds. 9 × 400 = 36 hundreds. True.",
+   "So 6 × 800 = 8 × 600 is true. 72 ÷ 8 = 720 ÷ 8 is false. 4 × 900 = 9 × 400 is true."
+  ],
+  "why": "Both × pairs are the same hundreds. 720 is 10 times 72, so 720 ÷ 8 is 10 times bigger.",
+  "say": [
+   "Both are 48 hundreds. True.",
+   "72 ÷ 8 = 9.",
+   "720 ÷ 8 = 90. False.",
+   "Both are 36 hundreds. True."
+  ],
+  "answer": "6 × 800 = 8 × 600 is true, 72 ÷ 8 = 720 ÷ 8 is false, and 4 × 900 = 9 × 400 is true."
+ },
+ "youdo-5": {
+  "goal": "We find: how many toys are in each box?",
+  "steps": [
+   "3 machines. Each makes 400 toys.",
+   "All the toys: 3 × 4 hundreds = 12 hundreds = 1,200.",
+   "The toys are shared equally into 6 boxes: 1,200 ÷ 6.",
+   "Deal the 12 hundreds onto 6 boxes: 2 hundreds each.",
+   "So there are 200 toys in each box."
+  ],
+  "why": "3 × 400 = 1,200 toys, and 6 × 200 = 1,200.",
+  "say": [
+   "3 × 400 = 1,200.",
+   "Share 12 hundreds into 6 boxes.",
+   "2 hundreds each: 200 toys."
+  ],
+  "answer": "There are 200 toys in each box."
+ },
+ "youdo-6": {
+  "goal": "We decide: who gets the greater answer?",
+  "steps": [
+   "Teddy: 9 × 700. The fact is 9 × 7 = 63.",
+   "Teddy gets 63 hundreds = 6,300.",
+   "Annie: 7 × 900. The fact is 7 × 9 = 63.",
+   "Annie gets 63 hundreds = 6,300.",
+   "So both are the same: 6,300. We circle Both the same."
+  ],
+  "why": "9 × 7 and 7 × 9 are both 63, so both answers are 63 hundreds.",
+  "say": [
+   "9 × 700 = 63 hundreds.",
+   "7 × 900 = 63 hundreds.",
+   "Both are 6,300."
+  ],
+  "answer": "Both are the same, 6,300, so we circle Both the same."
+ },
+ "youdo-7": {
+  "goal": "We find: 4 more facts from 9 × 3 = 27.",
+  "steps": [
+   "Make a tens fact: 90 × 3 = 27 tens = 270.",
+   "Make a hundreds fact: 9 × 300 = 27 hundreds = 2,700.",
+   "Use the inverse: 270 ÷ 3 = 90.",
+   "Use the inverse: 2,700 ÷ 9 = 300.",
+   "So 90 × 3 = 270, 9 × 300 = 2,700, 270 ÷ 3 = 90, 2,700 ÷ 9 = 300."
+  ],
+  "why": "Each fact uses 9 × 3 = 27 in tens or hundreds.",
+  "say": [
+   "90 × 3 = 270.",
+   "9 × 300 = 2,700.",
+   "270 ÷ 3 = 90.",
+   "2,700 ÷ 9 = 300."
+  ],
+  "answer": "90 × 3 = 270, 9 × 300 = 2,700, 270 ÷ 3 = 90, 2,700 ÷ 9 = 300."
+ },
+ "exit-0": {
+  "goal": "We find: 80 × 6 and 8 × 600.",
+  "steps": [
+   "We know 8 × 6 = 48.",
+   "80 is 8 tens. 80 × 6 = 48 tens = 480.",
+   "600 is 6 hundreds. 8 × 600 = 48 hundreds.",
+   "48 hundreds = 4,800.",
+   "So 80 × 6 = 480 and 8 × 600 = 4,800."
+  ],
+  "why": "8 × 6 = 48, so the answers are 48 tens and 48 hundreds.",
+  "say": [
+   "8 × 6 = 48.",
+   "80 × 6 is 48 tens: 480.",
+   "8 × 600 is 48 hundreds.",
+   "That is 4,800."
+  ],
+  "answer": "80 × 6 = 480 and 8 × 600 = 4,800."
+ },
+ "exit-1": {
+  "goal": "We find: 420 ÷ 6 = ?",
+  "steps": [
+   "We know 42 ÷ 6 = 7.",
+   "420 is 42 tens.",
+   "42 tens ÷ 6 = 7 tens = 70.",
+   "So 420 ÷ 6 = 70."
+  ],
+  "why": "6 × 70 = 420, so 420 ÷ 6 = 70.",
+  "say": [
+   "42 ÷ 6 = 7.",
+   "42 tens ÷ 6 = 7 tens.",
+   "420 ÷ 6 = 70."
+  ],
+  "answer": "420 ÷ 6 = 70."
+ }
+}

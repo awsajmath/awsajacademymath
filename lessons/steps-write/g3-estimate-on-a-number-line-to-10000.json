@@ -1,0 +1,307 @@
+{
+ "pre-2": {
+  "goal": "We find: 1/4 of 100.",
+  "steps": [
+   "Draw a bar for 100 in 4 equal parts.",
+   "1/4 is 1 part. Find 100 ÷ 4 = 25.",
+   "So 1/4 of 100 = 25."
+  ],
+  "why": "4 equal parts of 25 make 100.",
+  "say": [
+   "1/4 is 1 part.",
+   "100 ÷ 4 = 25.",
+   "1/4 of 100 is 25."
+  ],
+  "answer": "1/4 of 100 = 25."
+ },
+ "warm-3": {
+  "goal": "We find: the total of QR 1, QR 1, 25 dh and 10 dh.",
+  "steps": [
+   "Count the QR 1 notes: QR 1, QR 2.",
+   "Then count on the coins in dirhams: 25, 35 dh.",
+   "So the total is QR 2 and 35 dh."
+  ],
+  "why": "The notes make QR 2 and the coins make 35 dh.",
+  "say": [
+   "Notes first.",
+   "The notes make QR 2.",
+   "The coins make 35 dh.",
+   "It is QR 2 and 35 dh."
+  ],
+  "answer": "The total is QR 2 and 35 dh."
+ },
+ "ido-0": {
+  "goal": "We find: the midpoint of the number line.",
+  "steps": [
+   "The line goes from 0 to 100.",
+   "The midpoint is half of 100.",
+   "So the midpoint is 100 ÷ 2 = 50."
+  ],
+  "why": "50 is 50 more than 0 and 50 less than 100.",
+  "say": [
+   "The line ends at 100.",
+   "Half of 100.",
+   "The midpoint is 50."
+  ],
+  "answer": "The midpoint is 100 ÷ 2 = 50."
+ },
+ "ido-1": {
+  "goal": "We find: about what number the arrow points to.",
+  "steps": [
+   "There are 10 intervals from 0 to 10,000.",
+   "10,000 ÷ 10 = 1,000. Each interval is 1,000.",
+   "The arrow is between 1,000 and 2,000.",
+   "The arrow is right on halfway.",
+   "Half of 1,000 is 500.",
+   "So it is about 1,500."
+  ],
+  "why": "1,000 + 500 = 1,500, the number halfway between 1,000 and 2,000.",
+  "say": [
+   "It is between 1,000 and 2,000.",
+   "It is right on halfway.",
+   "It is about 1,500."
+  ],
+  "answer": "It is about 1,500."
+ },
+ "ido-2": {
+  "goal": "We decide: is the arrow at 6,500?",
+  "steps": [
+   "The line goes from 0 to 10,000. Count the intervals: 5.",
+   "10,000 ÷ 5 = 2,000. Each interval is 2,000.",
+   "The arrow is between 6,000 and 8,000.",
+   "The arrow is halfway between them.",
+   "So Teddy is wrong. It is about 7,000."
+  ],
+  "why": "Each interval is 2,000, not 1,000, so halfway between 6,000 and 8,000 is 7,000.",
+  "say": [
+   "Check the intervals first.",
+   "Each is 2,000.",
+   "It is about 7,000."
+  ],
+  "answer": "Teddy is wrong. It is about 7,000."
+ },
+ "wedo-0": {
+  "goal": "We decide: where 4,500 goes on the number line.",
+  "steps": [
+   "The midpoint is 5,000. The fourth marks are 2,500 and 7,500.",
+   "4,500 is less than 5,000. It goes left of the midpoint.",
+   "4,500 is 500 from 5,000. It is 2,000 from 2,500.",
+   "So 4,500 is closer to 5,000 than 2,500. Draw it just left of 5,000."
+  ],
+  "why": "4,500 is only 500 less than the midpoint.",
+  "say": [
+   "The midpoint is 5,000.",
+   "4,500 is less.",
+   "Closer to 5,000."
+  ],
+  "answer": "Draw the arrow just left of the midpoint. 4,500 is closer to 5,000 than 2,500."
+ },
+ "wedo-1": {
+  "goal": "We decide: where 7,300 goes on the number line.",
+  "steps": [
+   "The midpoint is 5,000. The fourth marks are 2,500 and 7,500.",
+   "7,300 is more than 5,000. It goes right of the midpoint.",
+   "7,300 is 200 from 7,500. It is 2,300 from 5,000.",
+   "So 7,300 is closer to 7,500 than 5,000. Draw it just left of 7,500."
+  ],
+  "why": "7,300 is only 200 less than 7,500.",
+  "say": [
+   "The midpoint is 5,000.",
+   "7,300 is more.",
+   "Closer to 7,500."
+  ],
+  "answer": "Draw the arrow just left of 7,500. 7,300 is closer to 7,500 than 5,000."
+ },
+ "wedo-2": {
+  "goal": "We decide: which number each arrow shows.",
+  "steps": [
+   "The midpoint is 5,000.",
+   "9,900 is nearly 10,000: C.",
+   "1,200 is the smallest: A.",
+   "2,900 is left of the midpoint, after A: B.",
+   "So A = 1,200, B = 2,900, C = 9,900."
+  ],
+  "why": "We use the midpoint and the ends to place each number.",
+  "say": [
+   "Use the midpoint.",
+   "9,900 is nearly 10,000.",
+   "Match each arrow."
+  ],
+  "answer": "A = 1,200, B = 2,900, C = 9,900."
+ },
+ "wedo-3": {
+  "goal": "We find: the end point of the number line.",
+  "steps": [
+   "The line starts at 0.",
+   "4,000 is the midpoint.",
+   "The end is double the midpoint.",
+   "So the end point is 4,000 + 4,000 = 8,000."
+  ],
+  "why": "The midpoint is halfway, so the end is twice as far from 0.",
+  "say": [
+   "The midpoint is halfway.",
+   "The end is double."
+  ],
+  "answer": "The end point is 4,000 + 4,000 = 8,000."
+ },
+ "youdo-0": {
+  "goal": "We find: the midpoint of the number line.",
+  "steps": [
+   "The line goes from 0 to 1,000.",
+   "The midpoint is half of 1,000.",
+   "So the midpoint is 1,000 ÷ 2 = 500."
+  ],
+  "why": "500 is 500 more than 0 and 500 less than 1,000.",
+  "say": [
+   "The line ends at 1,000.",
+   "Half of 1,000.",
+   "The midpoint is 500."
+  ],
+  "answer": "The midpoint is 1,000 ÷ 2 = 500."
+ },
+ "youdo-3": {
+  "goal": "We find: about what numbers the arrows point to.",
+  "steps": [
+   "From 6,000 to 7,000 is 1,000. There are 10 intervals.",
+   "1,000 ÷ 10 = 100. Each interval is 100.",
+   "First arrow: halfway between 6,200 and 6,300. About 6,250.",
+   "Second arrow: on the mark 6,800.",
+   "So the arrows show about 6,250 and 6,800."
+  ],
+  "why": "Find the 2 marks each arrow is between. Then use halfway to estimate.",
+  "say": [
+   "Find the 2 marks.",
+   "Before or after halfway?",
+   "About 6,250 and 6,800."
+  ],
+  "answer": "The arrows show about 6,250 and 6,800."
+ },
+ "youdo-6": {
+  "goal": "We decide: who has the better estimate, Sam or Huan?",
+  "steps": [
+   "The midpoint is 5,000.",
+   "The arrow is past 5,000, nearly at 10,000.",
+   "900 would be near 0.",
+   "9,000 would be near 10,000.",
+   "So Huan has the better estimate. It is about 9,000."
+  ],
+  "why": "900 is near the start, but the arrow is near the end.",
+  "say": [
+   "The midpoint is 5,000.",
+   "The arrow is near 10,000.",
+   "Huan is right."
+  ],
+  "answer": "Huan has the better estimate. It is about 9,000."
+ },
+ "exit-0": {
+  "goal": "We find: the midpoint, then where 7,500 goes.",
+  "steps": [
+   "The line goes from 0 to 10,000.",
+   "Half of 10,000 is 5,000.",
+   "7,500 is between 5,000 and 10,000.",
+   "5,000 + 2,500 = 7,500, halfway to 10,000.",
+   "So the midpoint is 5,000. Draw 7,500 halfway between 5,000 and 10,000."
+  ],
+  "why": "7,500 is halfway between the midpoint and the end.",
+  "say": [
+   "The midpoint is halfway.",
+   "Half of 10,000 is 5,000."
+  ],
+  "answer": "The midpoint is 5,000. Draw 7,500 halfway between 5,000 and 10,000.",
+  "note": "The Exit key is empty; the answer is worked out from the card picture and the guide."
+ },
+ "youdo-1": {
+  "goal": "We find: about what number the arrow points to.",
+  "steps": [
+   "There are 10 intervals from 0 to 10,000.",
+   "10,000 ÷ 10 = 1,000. Each interval is 1,000.",
+   "The arrow is on the 3rd mark after 0.",
+   "So it is about 3 × 1,000 = 3,000."
+  ],
+  "why": "3 intervals of 1,000 from 0 land on 3,000.",
+  "say": [
+   "Each interval is 1,000.",
+   "Count 3 intervals from 0.",
+   "It is about 3,000."
+  ],
+  "answer": "It is about 3,000."
+ },
+ "youdo-2": {
+  "goal": "We decide: is each number left or right of the midpoint?",
+  "steps": [
+   "The midpoint is 5,000.",
+   "3,000 is less than 5,000.",
+   "9,000 is more than 5,000.",
+   "So 3,000 is left. 9,000 is right."
+  ],
+  "why": "Less than the midpoint is left. More is right.",
+  "say": [
+   "The midpoint is 5,000.",
+   "Less is left.",
+   "More is right."
+  ],
+  "answer": "3,000 is left. 9,000 is right."
+ },
+ "youdo-4": {
+  "goal": "We decide: where 3,450 and 3,900 go on the number line.",
+  "steps": [
+   "3,450 is between 3,000 and 4,000, before halfway.",
+   "3,900 is between 3,000 and 4,000, after halfway.",
+   "So draw 3,450 just before 3,500, 3,900 near 4,000."
+  ],
+  "why": "Find the 2 marks each number is between. Then use halfway.",
+  "say": [
+   "Find the 2 marks.",
+   "Before or after halfway?",
+   "Draw the arrows."
+  ],
+  "answer": "Draw 3,450 just before 3,500, 3,900 near 4,000."
+ },
+ "youdo-5": {
+  "goal": "We find: about what number A, B and C show.",
+  "steps": [
+   "The midpoint is 5,000. The fourth marks are 2,500 and 7,500.",
+   "A is a little after 0, before 2,500.",
+   "B is a little before 7,500.",
+   "C is nearly at 10,000.",
+   "So A ≈ 1,000, B ≈ 7,000, C ≈ 9,900."
+  ],
+  "why": "The midpoint and the fourth marks help us estimate.",
+  "say": [
+   "The midpoint is 5,000.",
+   "Find the fourth marks.",
+   "Estimate each arrow."
+  ],
+  "answer": "A is about 1,000. B is about 7,000. C is about 9,900."
+ },
+ "youdo-7": {
+  "goal": "We find: the end point of the number line.",
+  "steps": [
+   "The line starts at 0.",
+   "3,000 is the midpoint.",
+   "The end is double the midpoint.",
+   "So the end point is 3,000 + 3,000 = 6,000."
+  ],
+  "why": "The midpoint is halfway, so the end is twice as far from 0.",
+  "say": [
+   "The midpoint is halfway.",
+   "The end is double."
+  ],
+  "answer": "The end point is 3,000 + 3,000 = 6,000."
+ },
+ "exit-1": {
+  "goal": "We decide: is the arrow closer to 5,000 or 10,000?",
+  "steps": [
+   "The line goes from 0 to 10,000.",
+   "The midpoint is 10,000 ÷ 2 = 5,000.",
+   "The arrow is just past 5,000.",
+   "So it is closer to 5,000. It is about 6,000."
+  ],
+  "why": "The arrow is just right of the midpoint, far from 10,000.",
+  "say": [
+   "The midpoint is 5,000.",
+   "The arrow is just past it."
+  ],
+  "answer": "It is closer to 5,000. It is about 6,000."
+ }
+}

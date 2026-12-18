@@ -1,0 +1,63 @@
+{
+ "warm-2": {
+  "goal": "We find: how many sides a hexagon has.",
+  "steps": [
+   "Look at the hexagon.",
+   "Put a dot on one side. It is the start.",
+   "Count each side once: 1, 2, 3, 4, 5, 6.",
+   "Stop when you get back to the start.",
+   "So a hexagon has 6 sides."
+  ],
+  "why": "A hexagon is a shape with 6 straight sides.",
+  "say": [
+   "A hexagon has",
+   "6 straight sides."
+  ],
+  "answer": "A hexagon has 6 sides."
+ },
+ "exit-0": {
+  "goal": "We find: 1 centimeter = ? millimeters.",
+  "steps": [
+   "Look at 1 cm on a ruler.",
+   "Count the small spaces in 1 cm.",
+   "So 1 centimeter = 10 millimeters."
+  ],
+  "why": "Each cm is split into 10 equal mm.",
+  "say": [
+   "How many millimeters in 1 centimeter?",
+   "1 centimeter = 10 millimeters."
+  ],
+  "answer": "1 centimeter = 10 millimeters.",
+  "note": "The Exit key is empty; the answer is worked out from the guide."
+ },
+ "youdo-2": {
+  "goal": "We decide: which is longer: 1 mm or 1 cm?",
+  "steps": [
+   "1 cm = 10 mm.",
+   "1 is less than 10.",
+   "So circle 1 cm. It is longer."
+  ],
+  "why": "Use the same unit first. Then compare the numbers.",
+  "say": [
+   "1 cm is 10 mm.",
+   "1 cm is longer than 1 mm."
+  ],
+  "answer": "1 cm is longer than 1 mm."
+ },
+ "youdo-7": {
+  "goal": "We decide: is A longer, is B longer, or are they the same?",
+  "steps": [
+   "A is 40 mm. B is 4 cm.",
+   "1 cm = 10 mm.",
+   "4 cm is 4 groups of 10 mm: 40 mm.",
+   "40 mm and 40 mm are the same.",
+   "So circle They are the same."
+  ],
+  "why": "Use the same unit first: 4 cm = 40 mm.",
+  "say": [
+   "1 cm is 10 mm.",
+   "4 cm is 40 mm."
+  ],
+  "answer": "They are the same: 4 cm = 40 mm."
+ }
+}

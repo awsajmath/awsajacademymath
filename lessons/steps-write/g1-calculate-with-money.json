@@ -1,0 +1,63 @@
+{
+ "warm-0": {
+  "goal": "We find: 8 + 5 = ?",
+  "steps": [
+   "Start at 8.",
+   "8 and 2 make 10. 5 is 2 and 3.",
+   "10 and 3 more is 13.",
+   "So 8 + 5 = 13."
+  ],
+  "why": "We made 10 first. 10 and 3 make 13.",
+  "say": [
+   "8 and 2 make 10.",
+   "5 is 2 and 3.",
+   "10 and 3 is 13."
+  ],
+  "answer": "8 + 5 = 13."
+ },
+ "pre-0": {
+  "goal": "We find: the total of 10 dh, 5 dh and 1 dh.",
+  "steps": [
+   "Start with the biggest coin: 10 dh.",
+   "Count on: 15, 16 dh.",
+   "So the total is 16 dirhams."
+  ],
+  "why": "10 + 5 + 1 = 16 dirhams.",
+  "say": [
+   "Biggest first.",
+   "Count on: 10, 15, 16.",
+   "It is 16 dirhams."
+  ],
+  "answer": "The total is 16 dirhams."
+ },
+ "youdo-1": {
+  "goal": "We find: how much money in all.",
+  "steps": [
+   "Start with the biggest coin: 25 dh.",
+   "Count on: 35, 40 dh.",
+   "So the total is 40 dirhams."
+  ],
+  "why": "25 + 10 + 5 = 40 dirhams.",
+  "say": [
+   "Biggest first.",
+   "Count on: 25, 35, 40.",
+   "It is 40 dirhams."
+  ],
+  "answer": "The total is 40 dirhams."
+ },
+ "warm-2": {
+  "goal": "We find: 4 tens and 3 ones = ?",
+  "steps": [
+   "Count the tens in 10s: 10, 20, 30, 40.",
+   "Count on 3 ones from 40.",
+   "So 4 tens is 40. 3 more ones: 43."
+  ],
+  "why": "4 tens is 40. 3 more ones make 43.",
+  "say": [
+   "Count the tens in 10s.",
+   "Then count on the ones.",
+   "4 tens and 3 ones is 43."
+  ],
+  "answer": "4 tens and 3 ones is 43."
+ }
+}

@@ -1,0 +1,333 @@
+{
+ "warm-3": {
+  "goal": "We find: the total of 25 dh, 25 dh, 10 dh and 5 dh.",
+  "steps": [
+   "Start with the biggest coin: 25 dh.",
+   "Count on: 50, 60, 65 dh.",
+   "So the total is 65 dh."
+  ],
+  "why": "25 + 25 + 10 + 5 = 65 dh.",
+  "say": [
+   "Biggest first.",
+   "Count on: 25, 50, 60, 65.",
+   "It is 65 dh."
+  ],
+  "answer": "The total is 65 dh."
+ },
+ "pre-2": {
+  "goal": "We find: 300 ÷ 10.",
+  "steps": [
+   "Write 300 in a place value chart: 3 hundreds.",
+   "÷ 10: every digit moves 1 place to the right.",
+   "3 hundreds become 3 tens.",
+   "Write 0 in the empty ones place.",
+   "So 300 ÷ 10 = 30."
+  ],
+  "why": "Every digit moves 1 place right, so the number is 10 times smaller. Check: 30 × 10 = 300.",
+  "say": [
+   "÷ 10: 1 place right.",
+   "Write 0 in the ones.",
+   "300 ÷ 10 = 30."
+  ],
+  "answer": "300 ÷ 10 = 30."
+ },
+ "ido-0": {
+  "goal": "We find: 1 ÷ 10.",
+  "steps": [
+   "Write 1 in a place value chart: 1 one.",
+   "÷ 10: every digit moves 1 place to the right.",
+   "1 one becomes 1 tenth.",
+   "Write 0 in the ones.",
+   "So 1 ÷ 10 = 0.1."
+  ],
+  "why": "Every digit moves 1 place right, so the number is 10 times smaller. Check: 0.1 × 10 = 1.",
+  "say": [
+   "÷ 10: 1 place right.",
+   "Write 0 in the ones.",
+   "1 ÷ 10 = 0.1."
+  ],
+  "answer": "1 ÷ 10 = 0.1."
+ },
+ "ido-1": {
+  "goal": "We find: 5 ÷ 10.",
+  "steps": [
+   "Write 5 in a place value chart: 5 ones.",
+   "÷ 10: every digit moves 1 place to the right.",
+   "5 ones become 5 tenths.",
+   "Write 0 in the ones.",
+   "So 5 ÷ 10 = 0.5."
+  ],
+  "why": "Every digit moves 1 place right, so the number is 10 times smaller. Check: 0.5 × 10 = 5.",
+  "say": [
+   "÷ 10: 1 place right.",
+   "Write 0 in the ones.",
+   "5 ÷ 10 = 0.5."
+  ],
+  "answer": "5 ÷ 10 = 0.5."
+ },
+ "wedo-0": {
+  "goal": "We find: 4 ÷ 10.",
+  "steps": [
+   "Write 4 in a place value chart: 4 ones.",
+   "÷ 10: every digit moves 1 place to the right.",
+   "4 ones become 4 tenths.",
+   "Write 0 in the ones.",
+   "So 4 ÷ 10 = 0.4."
+  ],
+  "why": "Every digit moves 1 place right, so the number is 10 times smaller. Check: 0.4 × 10 = 4.",
+  "say": [
+   "÷ 10: 1 place right.",
+   "Write 0 in the ones.",
+   "4 ÷ 10 = 0.4."
+  ],
+  "answer": "4 ÷ 10 = 0.4."
+ },
+ "wedo-1": {
+  "goal": "We find: 7 ÷ 10.",
+  "steps": [
+   "Write 7 in a place value chart: 7 ones.",
+   "÷ 10: every digit moves 1 place to the right.",
+   "7 ones become 7 tenths.",
+   "Write 0 in the ones.",
+   "So 7 ÷ 10 = 0.7."
+  ],
+  "why": "Every digit moves 1 place right, so the number is 10 times smaller. Check: 0.7 × 10 = 7.",
+  "say": [
+   "÷ 10: 1 place right.",
+   "Write 0 in the ones.",
+   "7 ÷ 10 = 0.7."
+  ],
+  "answer": "7 ÷ 10 = 0.7."
+ },
+ "youdo-0": {
+  "goal": "We find: 6 ÷ 10.",
+  "steps": [
+   "Write 6 in a place value chart: 6 ones.",
+   "÷ 10: every digit moves 1 place to the right.",
+   "6 ones become 6 tenths.",
+   "Write 0 in the ones.",
+   "So 6 ÷ 10 = 0.6."
+  ],
+  "why": "Every digit moves 1 place right, so the number is 10 times smaller. Check: 0.6 × 10 = 6.",
+  "say": [
+   "÷ 10: 1 place right.",
+   "Write 0 in the ones.",
+   "6 ÷ 10 = 0.6."
+  ],
+  "answer": "6 ÷ 10 = 0.6."
+ },
+ "youdo-1": {
+  "goal": "We find: 2 ÷ 10.",
+  "steps": [
+   "Write 2 in a place value chart: 2 ones.",
+   "÷ 10: every digit moves 1 place to the right.",
+   "2 ones become 2 tenths.",
+   "Write 0 in the ones.",
+   "So 2 ÷ 10 = 0.2."
+  ],
+  "why": "Every digit moves 1 place right, so the number is 10 times smaller. Check: 0.2 × 10 = 2.",
+  "say": [
+   "÷ 10: 1 place right.",
+   "Write 0 in the ones.",
+   "2 ÷ 10 = 0.2."
+  ],
+  "answer": "2 ÷ 10 = 0.2."
+ },
+ "youdo-3": {
+  "goal": "We find: 7 ÷ 10.",
+  "steps": [
+   "Write 7 in a place value chart: 7 ones.",
+   "÷ 10: every digit moves 1 place to the right.",
+   "7 ones become 7 tenths.",
+   "Write 0 in the ones.",
+   "So 7 ÷ 10 = 0.7."
+  ],
+  "why": "Every digit moves 1 place right, so the number is 10 times smaller. Check: 0.7 × 10 = 7.",
+  "say": [
+   "÷ 10: 1 place right.",
+   "Write 0 in the ones.",
+   "7 ÷ 10 = 0.7."
+  ],
+  "answer": "7 ÷ 10 = 0.7."
+ },
+ "exit-0": {
+  "goal": "We find: 7 ÷ 10.",
+  "steps": [
+   "Write 7 in a place value chart: 7 ones.",
+   "÷ 10: every digit moves 1 place to the right.",
+   "7 ones become 7 tenths.",
+   "Write 0 in the ones.",
+   "So 7 ÷ 10 = 0.7."
+  ],
+  "why": "Every digit moves 1 place right, so the number is 10 times smaller. Check: 0.7 × 10 = 7.",
+  "say": [
+   "÷ 10: 1 place right.",
+   "Write 0 in the ones.",
+   "7 ÷ 10 = 0.7."
+  ],
+  "answer": "7 ÷ 10 = 0.7."
+ },
+ "exit-1": {
+  "goal": "We find: 6 ÷ 10.",
+  "steps": [
+   "Write 6 in a place value chart: 6 ones.",
+   "÷ 10: every digit moves 1 place to the right.",
+   "6 ones become 6 tenths.",
+   "Write 0 in the ones.",
+   "So 6 ÷ 10 = 0.6."
+  ],
+  "why": "Every digit moves 1 place right, so the number is 10 times smaller. Check: 0.6 × 10 = 6.",
+  "say": [
+   "÷ 10: 1 place right.",
+   "Write 0 in the ones.",
+   "6 ÷ 10 = 0.6."
+  ],
+  "answer": "6 ÷ 10 = 0.6."
+ },
+ "youdo-2": {
+  "goal": "We find: 9 ÷ 10.",
+  "steps": [
+   "Write 9 in a place value chart: 9 ones.",
+   "÷ 10: every digit moves 1 place to the right.",
+   "9 ones become 9 tenths.",
+   "Write 0 in the ones.",
+   "So 9 ÷ 10 = 0.9."
+  ],
+  "why": "Every digit moves 1 place right, so the number is 10 times smaller. Check: 0.9 × 10 = 9.",
+  "say": [
+   "÷ 10: 1 place right.",
+   "Write 0 in the ones.",
+   "9 ÷ 10 = 0.9."
+  ],
+  "answer": "9 ÷ 10 = 0.9."
+ },
+ "ido-2": {
+  "goal": "We find: 3 ÷ 10 on the place value chart.",
+  "steps": [
+   "Write 3 in the ones.",
+   "÷ 10: the digit moves 1 place to the right.",
+   "3 ones become 3 tenths.",
+   "Write 0 in the ones. Read 0.3.",
+   "So 3 ones divided by 10 is equal to 3 tenths."
+  ],
+  "why": "The 3 moves 1 place right, so it is 10 times smaller: 0.3. Check: 0.3 × 10 = 3.",
+  "say": [
+   "÷ 10: 1 place right.",
+   "3 ones become 3 tenths.",
+   "3 ÷ 10 = 0.3."
+  ],
+  "answer": "3 ones divided by 10 is equal to 3 tenths."
+ },
+ "wedo-2": {
+  "goal": "We decide: who is correct, Dora, Alex, both or neither.",
+  "steps": [
+   "Try 4 ÷ 10 Dora's way: 4 tenths.",
+   "Try it Alex's way: 0.4.",
+   "4 tenths and 0.4 are the same number.",
+   "So circle c) both."
+  ],
+  "why": "4 tenths is written 0.4, so both ways give the same answer.",
+  "say": [
+   "4 tenths.",
+   "0.4.",
+   "Both are correct."
+  ],
+  "answer": "Circle c) both.",
+  "note": "Dora's and Alex's words are only in the picture; the guide tries 4 ÷ 10 both ways."
+ },
+ "wedo-3": {
+  "goal": "We decide: <, > or = for 2 ÷ 10 and 10 ÷ 2.",
+  "steps": [
+   "2 ÷ 10: the 2 moves 1 place right. 0.2.",
+   "10 ÷ 2 = 5.",
+   "0.2 is less than 5.",
+   "So 2 ÷ 10 < 10 ÷ 2."
+  ],
+  "why": "0.2 is less than 1 and 5 is more than 1.",
+  "say": [
+   "2 ÷ 10 = 0.2.",
+   "10 ÷ 2 = 5.",
+   "0.2 is less."
+  ],
+  "answer": "2 ÷ 10 < 10 ÷ 2 (0.2 is less than 5)."
+ },
+ "youdo-6": {
+  "goal": "We find: all that equal 0.5.",
+  "steps": [
+   "5 ÷ 10: the 5 moves 1 place right. 0.5. Yes.",
+   "50 ÷ 10 = 5. No.",
+   "5 tenths = 0.5. Yes.",
+   "0.05 is 5 hundredths. No.",
+   "So circle 5 ÷ 10 and 5 tenths."
+  ],
+  "why": "0.5 is 5 tenths, and 5 ÷ 10 is 5 tenths too.",
+  "say": [
+   "0.5 is 5 tenths.",
+   "5 ÷ 10 is 0.5.",
+   "Two of them match."
+  ],
+  "answer": "Circle 5 ÷ 10 and 5 tenths."
+ },
+ "youdo-4": {
+  "goal": "We decide: true or false for each one.",
+  "steps": [
+   "4 ÷ 10: the 4 moves 1 place right. 0.4. True.",
+   "6 ÷ 10 = 0.6, not 60. False.",
+   "1 ÷ 10 = 0.1. True.",
+   "So True, False, True."
+  ],
+  "why": "÷ 10 moves the digit right: 0.4, 0.6, 0.1.",
+  "say": [
+   "÷ 10: 1 place right.",
+   "6 ÷ 10 = 0.6.",
+   "True, false, true."
+  ],
+  "answer": "True, False (6 ÷ 10 = 0.6), True."
+ },
+ "youdo-5": {
+  "goal": "We decide: <, > or = for each pair.",
+  "steps": [
+   "7 ÷ 10 = 0.7. 3 ÷ 10 = 0.3.",
+   "0.7 is more than 0.3. Write >.",
+   "4 ÷ 10 = 0.4. 0.4 is the same. Write =.",
+   "So 7 ÷ 10 > 3 ÷ 10, and 4 ÷ 10 = 0.4."
+  ],
+  "why": "7 tenths is more than 3 tenths, and 4 ÷ 10 is 4 tenths.",
+  "say": [
+   "0.7 and 0.3.",
+   "0.7 is more.",
+   "0.4 is the same."
+  ],
+  "answer": "> (0.7 > 0.3) and = (0.4 = 0.4)."
+ },
+ "youdo-7": {
+  "goal": "We find: how much rice is in each bag.",
+  "steps": [
+   "Add: 4 + 3 = 7 kg.",
+   "Share 7 kg into 10 equal bags: 7 ÷ 10.",
+   "÷ 10: the 7 moves 1 place right. 0.7.",
+   "So there is 0.7 kg of rice in each bag."
+  ],
+  "why": "10 bags of 0.7 kg make 7 kg: 0.7 × 10 = 7.",
+  "say": [
+   "4 + 3 = 7 kg.",
+   "7 ÷ 10 = 0.7.",
+   "0.7 kg in each bag."
+  ],
+  "answer": "There is 0.7 kg of rice in each bag."
+ },
+ "warm-1": {
+  "goal": "We find: 3 tenths as a decimal.",
+  "steps": [
+   "Tenths go in the first place after the decimal point.",
+   "There are no ones, so write 0 in the ones place.",
+   "So 3 tenths = 0.3."
+  ],
+  "why": "3 tenths is 3 of 10 equal parts, less than 1 whole.",
+  "say": [
+   "Tenths come first after the point.",
+   "3 tenths is 0.3."
+  ],
+  "answer": "3 tenths = 0.3."
+ }
+}

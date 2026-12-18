@@ -1,0 +1,282 @@
+{
+ "warm-0": {
+  "goal": "We find: 4 + 1 = ?",
+  "steps": [
+   "Count the red counters: 4.",
+   "Keep counting the blue: 5.",
+   "So 4 + 1 = 5."
+  ],
+  "why": "4 and 1 more make 5.",
+  "say": [
+   "4 and 1 more.",
+   "I count them all.",
+   "4 + 1 = 5."
+  ],
+  "answer": "4 + 1 = 5."
+ },
+ "warm-3": {
+  "goal": "We decide: which is heavier?",
+  "steps": [
+   "Look at the scale. Down is heavier. Up is lighter.",
+   "The bucket side is down.",
+   "So circle the bucket. It is heavier."
+  ],
+  "why": "The heavier side goes down.",
+  "say": [
+   "The heavier side goes down.",
+   "The bucket is heavier."
+  ],
+  "answer": "The bucket is heavier."
+ },
+ "ido-0": {
+  "goal": "We decide: which can hold more?",
+  "steps": [
+   "A is a bath. B is a bottle.",
+   "Think: fill the bottle. Pour it into the bath.",
+   "The bottle does not fill the bath.",
+   "So circle A, the bath. It can hold more."
+  ],
+  "why": "The bath can hold much more water: it has a greater capacity.",
+  "say": [
+   "The bath can hold much more water.",
+   "It has a greater capacity."
+  ],
+  "answer": "A, the bath, can hold more."
+ },
+ "wedo-0": {
+  "goal": "We decide: which can hold more?",
+  "steps": [
+   "Think: fill A. Pour it into B, the jug.",
+   "It does not fill the jug.",
+   "So circle B, the jug. It can hold more."
+  ],
+  "why": "The jug can hold more: it has a greater capacity.",
+  "say": [
+   "The jug can hold more.",
+   "It has a greater capacity."
+  ],
+  "answer": "B, the jug, can hold more."
+ },
+ "youdo-0": {
+  "goal": "We decide: which can hold more?",
+  "steps": [
+   "Think: fill B. Pour it into A, the bucket.",
+   "It does not fill the bucket.",
+   "So circle A, the bucket. It can hold more."
+  ],
+  "why": "The bucket holds more: it has a greater capacity.",
+  "say": [
+   "The bucket holds more.",
+   "A, the bucket, can hold more."
+  ],
+  "answer": "A, the bucket, can hold more."
+ },
+ "exit-0": {
+  "goal": "We decide: which can hold the most water?",
+  "steps": [
+   "Think: fill A. Pour it into B, the bucket.",
+   "It does not fill the bucket.",
+   "So circle B, the bucket. It can hold the most."
+  ],
+  "why": "The bucket holds the most water.",
+  "say": [
+   "A bucket is bigger than a cup.",
+   "The bucket holds the most."
+  ],
+  "answer": "B, the bucket, can hold the most water.",
+  "note": "Empty Exit key; the answer is from the guide."
+ },
+ "ido-1": {
+  "goal": "We decide: which word fits the glass?",
+  "steps": [
+   "Find the water level.",
+   "The water goes right to the top.",
+   "So circle full."
+  ],
+  "why": "Water to the top is full.",
+  "say": [
+   "Water to the top is full.",
+   "The glass is full."
+  ],
+  "answer": "The glass is full."
+ },
+ "ido-2": {
+  "goal": "We decide: which word fits the glass?",
+  "steps": [
+   "Find the water level.",
+   "It is close to the top, but not at the top.",
+   "So circle nearly full."
+  ],
+  "why": "Close to the top, but not at the top, is nearly full.",
+  "say": [
+   "Close to the top,",
+   "but not at the top,",
+   "is nearly full."
+  ],
+  "answer": "The glass is nearly full."
+ },
+ "wedo-1": {
+  "goal": "We decide: which word fits the glass?",
+  "steps": [
+   "Find the water level.",
+   "There is only a little water at the bottom.",
+   "So circle nearly empty."
+  ],
+  "why": "A little water at the bottom is nearly empty.",
+  "say": [
+   "A little water at the bottom",
+   "is nearly empty."
+  ],
+  "answer": "The glass is nearly empty."
+ },
+ "wedo-2": {
+  "goal": "We decide: is Tiny right that they cannot both be nearly full?",
+  "steps": [
+   "Look at glass A. Its water is close to the top.",
+   "Look at glass B. Its water is close to the top too.",
+   "The glasses look different, but both are close to the top.",
+   "So circle False. Both are nearly full."
+  ],
+  "why": "Both levels are close to the top, so both are nearly full.",
+  "say": [
+   "Both are close to the top,",
+   "so both are nearly full."
+  ],
+  "answer": "False. Both are close to the top, so both are nearly full."
+ },
+ "wedo-3": {
+  "goal": "We find: where to draw the water to make the glass nearly full.",
+  "steps": [
+   "Find the top of the glass.",
+   "Go down a little.",
+   "Draw a line there. Color under it.",
+   "So the glass is nearly full: close to the top, with a small gap."
+  ],
+  "why": "Nearly full is close to the top, with a small gap.",
+  "say": [
+   "Nearly full is close to the top,",
+   "with a small gap."
+  ],
+  "answer": "Draw water close to the top, but not to the top.",
+  "note": "Answers vary: water close to the top with a small gap is right."
+ },
+ "youdo-1": {
+  "goal": "We decide: which word fits the glass?",
+  "steps": [
+   "Find the water level.",
+   "There is nothing inside.",
+   "So circle empty."
+  ],
+  "why": "Nothing inside is empty.",
+  "say": [
+   "Nothing inside is empty.",
+   "The glass is empty."
+  ],
+  "answer": "The glass is empty."
+ },
+ "youdo-2": {
+  "goal": "We decide: which word fits the glass?",
+  "steps": [
+   "Find the water level.",
+   "The water goes right to the top.",
+   "So circle full."
+  ],
+  "why": "Water to the top is full.",
+  "say": [
+   "Water to the top is full.",
+   "The glass is full."
+  ],
+  "answer": "The glass is full."
+ },
+ "youdo-3": {
+  "goal": "We decide: which word fits the glass?",
+  "steps": [
+   "Find the water level.",
+   "It is close to the top, but not at the top.",
+   "So circle nearly full."
+  ],
+  "why": "Close to the top, but not at the top, is nearly full.",
+  "say": [
+   "Close to the top is nearly full.",
+   "The glass is nearly full."
+  ],
+  "answer": "The glass is nearly full."
+ },
+ "youdo-4": {
+  "goal": "We decide: which glass is nearly empty?",
+  "steps": [
+   "Look at A, B and C.",
+   "Nearly empty is a little water at the bottom.",
+   "B has a little water at the bottom.",
+   "So circle B. It is nearly empty."
+  ],
+  "why": "A little water at the bottom is nearly empty.",
+  "say": [
+   "A little water at the bottom",
+   "is nearly empty."
+  ],
+  "answer": "B is nearly empty."
+ },
+ "youdo-5": {
+  "goal": "We decide: is Tiny right that the jug has more water?",
+  "steps": [
+   "Look inside the jug. It is empty.",
+   "Look inside the glass. It has water.",
+   "A big jug can be empty.",
+   "So circle False. The glass has more water."
+  ],
+  "why": "Look inside, not at the size. The jug is empty.",
+  "say": [
+   "A big jug can be empty.",
+   "I look inside."
+  ],
+  "answer": "False. The jug is empty, so the glass has more water."
+ },
+ "youdo-6": {
+  "goal": "We find: where to draw the water to make the glass nearly empty.",
+  "steps": [
+   "Find the bottom of the glass.",
+   "Draw a low line, just above the bottom.",
+   "Color under it.",
+   "So the glass is nearly empty: a little water at the bottom."
+  ],
+  "why": "Nearly empty is a little water at the bottom.",
+  "say": [
+   "Nearly empty is a little water",
+   "at the bottom."
+  ],
+  "answer": "Draw a little water at the bottom of the glass.",
+  "note": "Answers vary: a little water at the bottom is right."
+ },
+ "youdo-7": {
+  "goal": "We decide: which glasses are full?",
+  "steps": [
+   "Full is water right to the top.",
+   "Look at each glass.",
+   "A: to the top. B: not to the top. C: to the top.",
+   "So circle A and C."
+  ],
+  "why": "Water to the top is full. More than 1 glass can be full.",
+  "say": [
+   "Water to the top is full.",
+   "A and C are full."
+  ],
+  "answer": "A and C are full.",
+  "note": "The guide names A and C as full; B's level is only in the picture."
+ },
+ "exit-1": {
+  "goal": "We decide: which glass is nearly full?",
+  "steps": [
+   "Nearly full is close to the top, but not at the top.",
+   "Look at each glass.",
+   "The water in B is close to the top.",
+   "So circle B. It is nearly full."
+  ],
+  "why": "Close to the top, but not at the top, is nearly full.",
+  "say": [
+   "Close to the top is nearly full.",
+   "B is nearly full."
+  ],
+  "answer": "B is nearly full."
+ }
+}

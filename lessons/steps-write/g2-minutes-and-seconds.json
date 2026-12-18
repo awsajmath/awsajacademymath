@@ -1,0 +1,314 @@
+{
+ "pre-1": {
+  "goal": "We find: 60 + 60 = ?",
+  "steps": [
+   "Each 60 is 6 tens.",
+   "Think 6 + 6 = 12.",
+   "12 tens is 120.",
+   "So 60 + 60 = 120."
+  ],
+  "why": "6 + 6 = 12, so 6 tens + 6 tens = 12 tens.",
+  "say": [
+   "Each 60 is 6 tens.",
+   "6 + 6 = 12.",
+   "60 + 60 = 120."
+  ],
+  "answer": "60 + 60 = 120."
+ },
+ "warm-3": {
+  "goal": "We find: the hours in 1 day.",
+  "steps": [
+   "The hour hand goes round 2 times in 1 day.",
+   "Each time round is 12 hours: 12 + 12 = 24.",
+   "So 1 day = 24 hours."
+  ],
+  "why": "The hour hand goes round once for 12 hours, and 2 times in a day: 12 + 12 = 24.",
+  "say": [
+   "The hour hand goes round 2 times.",
+   "12 + 12 = 24.",
+   "1 day is 24 hours."
+  ],
+  "answer": "1 day = 24 hours."
+ },
+ "ido-0": {
+  "goal": "We find: the time on the stopwatch.",
+  "steps": [
+   "Find the dots on the stopwatch.",
+   "The number before the dots is the minutes: 1.",
+   "The number after the dots is the seconds: 40.",
+   "So the time is 1 minute and 40 seconds."
+  ],
+  "why": "Minutes come before the dots and seconds after them.",
+  "say": [
+   "Minutes are before the dots.",
+   "Seconds are after the dots.",
+   "1 minute and 40 seconds."
+  ],
+  "answer": "1 minute and 40 seconds.",
+  "note": "Card text has no stopwatch numbers; 1 and 40 are from the key."
+ },
+ "ido-1": {
+  "goal": "We find: 2 minutes and 17 seconds in seconds.",
+  "steps": [
+   "1 minute is 60 seconds.",
+   "Draw 2 bars of 60.",
+   "Add: 60 + 60 = 120.",
+   "Add the 17 seconds: 120 + 17 = 137.",
+   "So 2 minutes and 17 seconds = 137 seconds."
+  ],
+  "why": "Each minute is 60 seconds, so 2 minutes is 2 groups of 60. Then 17 more.",
+  "say": [
+   "1 minute is 60 seconds.",
+   "60 + 60 = 120.",
+   "120 + 17 = 137.",
+   "It is 137 seconds."
+  ],
+  "answer": "2 minutes and 17 seconds = 137 seconds."
+ },
+ "ido-2": {
+  "goal": "We find: 75 seconds in minutes and seconds.",
+  "steps": [
+   "1 minute is 60 seconds.",
+   "Draw a bar of 75. Cut off 60 seconds: 1 minute.",
+   "75 − 60 = 15 seconds are left.",
+   "So 75 seconds = 1 minute and 15 seconds."
+  ],
+  "why": "1 minute is 60 seconds, and 60 + 15 = 75.",
+  "say": [
+   "1 minute is 60 seconds.",
+   "Cut off 60: 1 minute.",
+   "15 seconds are left."
+  ],
+  "answer": "75 seconds = 1 minute and 15 seconds."
+ },
+ "wedo-0": {
+  "goal": "We find: 1 minute and 30 seconds in seconds.",
+  "steps": [
+   "1 minute is 60 seconds.",
+   "Add the 30 seconds: 60 + 30 = 90.",
+   "So 1 minute and 30 seconds = 90 seconds."
+  ],
+  "why": "1 minute is 60 seconds, and 60 + 30 = 90.",
+  "say": [
+   "1 minute is 60 seconds.",
+   "60 + 30 = 90.",
+   "It is 90 seconds."
+  ],
+  "answer": "1 minute and 30 seconds = 90 seconds."
+ },
+ "wedo-1": {
+  "goal": "We decide: <, > or = for 1 minute and 23 seconds and 81 seconds.",
+  "steps": [
+   "Change to the same unit: seconds.",
+   "1 minute is 60 seconds: 60 + 23 = 83.",
+   "Compare 83 and 81. 83 is greater.",
+   "So 1 minute and 23 seconds > 81 seconds."
+  ],
+  "why": "1 minute and 23 seconds is 83 seconds, and 83 > 81.",
+  "say": [
+   "Change to the same unit.",
+   "60 + 23 = 83.",
+   "83 is greater than 81."
+  ],
+  "answer": "1 minute and 23 seconds > 81 seconds."
+ },
+ "wedo-2": {
+  "goal": "We decide: is 327 seconds 3 minutes and 27 seconds?",
+  "steps": [
+   "1 minute is 60 seconds.",
+   "3 minutes: 60 + 60 + 60 = 180 seconds.",
+   "180 + 27 = 207, not 327.",
+   "Count in 60s to 300: 5 minutes. 27 seconds are left.",
+   "So circle False. 3 minutes = 180 seconds. 327 seconds is 5 minutes and 27 seconds."
+  ],
+  "why": "Time does not count in 100s. 3 minutes is 180 seconds, not 300.",
+  "say": [
+   "1 minute is 60 seconds.",
+   "3 minutes is 180, not 300.",
+   "Huda is not right."
+  ],
+  "answer": "False. 3 minutes = 180 seconds. 327 seconds is 5 minutes and 27 seconds."
+ },
+ "wedo-3": {
+  "goal": "We find: the race order, fastest first.",
+  "steps": [
+   "All 3 times have 1 minute.",
+   "Compare the seconds: Sara 3, Omar 30, Ali 40.",
+   "The fewest seconds is the fastest.",
+   "So 1st Sara, 2nd Omar, 3rd Ali."
+  ],
+  "why": "The fastest runner takes the least time: 3 seconds is the least.",
+  "say": [
+   "All are 1 minute.",
+   "Compare the seconds.",
+   "Sara, Omar, Ali."
+  ],
+  "answer": "1st Sara, 2nd Omar, 3rd Ali.",
+  "note": "Card text has no race times; they are from the guide (1 minute and 3, 30, 40 seconds)."
+ },
+ "youdo-0": {
+  "goal": "We find: the seconds in 1 minute.",
+  "steps": [
+   "The second hand goes round once in 1 minute.",
+   "Count in 5s round the clock: 5, 10, 15 ... 60.",
+   "So 1 minute = 60 seconds."
+  ],
+  "why": "12 jumps of 5 seconds take the second hand all the way round: 60.",
+  "say": [
+   "The second hand goes round once.",
+   "Count in 5s.",
+   "1 minute is 60 seconds."
+  ],
+  "answer": "1 minute = 60 seconds."
+ },
+ "youdo-3": {
+  "goal": "We find: 4 minutes and 42 seconds in seconds.",
+  "steps": [
+   "1 minute is 60 seconds.",
+   "Draw 4 bars of 60.",
+   "4 groups of 60: 4 × 60 = 240.",
+   "Add the 42 seconds: 240 + 42 = 282.",
+   "So 4 minutes and 42 seconds = 282 seconds."
+  ],
+  "why": "Each minute is 60 seconds, so 4 minutes is 4 groups of 60. Then 42 more.",
+  "say": [
+   "1 minute is 60 seconds.",
+   "4 × 60 = 240.",
+   "240 + 42 = 282.",
+   "It is 282 seconds."
+  ],
+  "answer": "4 minutes and 42 seconds = 282 seconds."
+ },
+ "youdo-6": {
+  "goal": "We find: 2 minutes and 10 seconds in seconds, and the longer ride.",
+  "steps": [
+   "1. 1 minute is 60 seconds: 60 + 60 + 10 = 130 seconds.",
+   "2. Compare 137 and 130. 137 is greater.",
+   "So 2 minutes and 10 seconds = 130 seconds. The 137 second ride is longer."
+  ],
+  "why": "137 seconds is 7 seconds more than 130 seconds.",
+  "say": [
+   "Change to the same unit.",
+   "60 + 60 + 10 = 130.",
+   "The 137 second ride is longer."
+  ],
+  "answer": "2 minutes and 10 seconds = 130 seconds. The 137 second ride is longer."
+ },
+ "exit-0": {
+  "goal": "We find: 2 minutes and 17 seconds in seconds.",
+  "steps": [
+   "1 minute is 60 seconds.",
+   "Draw 2 bars of 60.",
+   "Add: 60 + 60 = 120.",
+   "Add the 17 seconds: 120 + 17 = 137.",
+   "So 2 minutes and 17 seconds = 137 seconds."
+  ],
+  "why": "Each minute is 60 seconds, so 2 minutes is 2 groups of 60. Then 17 more.",
+  "say": [
+   "1 minute is 60 seconds.",
+   "60 + 60 = 120.",
+   "120 + 17 = 137.",
+   "It is 137 seconds."
+  ],
+  "answer": "2 minutes and 17 seconds = 137 seconds.",
+  "note": "Exit answer key is empty; 137 is from the guide."
+ },
+ "exit-1": {
+  "goal": "We decide: is 327 seconds 3 minutes and 27 seconds?",
+  "steps": [
+   "1 minute is 60 seconds.",
+   "Count in 60s: 60, 120, 180, 240, 300. That is 5 minutes.",
+   "327 − 300 = 27 seconds are left.",
+   "So circle No. 327 seconds = 5 minutes and 27 seconds."
+  ],
+  "why": "5 minutes is 300 seconds, and 300 + 27 = 327.",
+  "say": [
+   "Count in 60s to 300.",
+   "300 is 5 minutes.",
+   "5 minutes and 27 seconds."
+  ],
+  "answer": "No. 327 seconds = 5 minutes and 27 seconds.",
+  "note": "Exit answer key is empty; the answer is from the guide."
+ },
+ "youdo-1": {
+  "goal": "We find: the time on the stopwatch.",
+  "steps": [
+   "Find the dots on the stopwatch.",
+   "The number before the dots is the minutes: 3.",
+   "The number after the dots is the seconds: 25.",
+   "So the time is 3 minutes and 25 seconds."
+  ],
+  "why": "Minutes come before the dots and seconds after them.",
+  "say": [
+   "Minutes are before the dots.",
+   "Seconds are after the dots.",
+   "3 minutes and 25 seconds."
+  ],
+  "answer": "3 minutes and 25 seconds.",
+  "note": "Card text has no stopwatch numbers; 3 and 25 are from the key."
+ },
+ "youdo-2": {
+  "goal": "We find: 2 minutes in seconds.",
+  "steps": [
+   "1 minute is 60 seconds.",
+   "Draw 2 bars of 60.",
+   "Add: 60 + 60 = 120.",
+   "So 2 minutes = 120 seconds."
+  ],
+  "why": "Each minute is 60 seconds, so 2 minutes is 2 groups of 60.",
+  "say": [
+   "1 minute is 60 seconds.",
+   "60 + 60 = 120.",
+   "It is 120 seconds."
+  ],
+  "answer": "2 minutes = 120 seconds."
+ },
+ "youdo-4": {
+  "goal": "We decide: which time is the same as 100 seconds.",
+  "steps": [
+   "1 minute is 60 seconds.",
+   "Cut 60 off 100: 1 minute. 100 − 60 = 40 seconds are left.",
+   "a) 1 minute is 60. c) 2 minutes is 120. d) 10 minutes: no.",
+   "So circle b) 1 minute and 40 seconds."
+  ],
+  "why": "60 + 40 = 100, so 100 seconds is 1 minute and 40 seconds.",
+  "say": [
+   "100 has one 60 in it.",
+   "100 − 60 = 40.",
+   "1 minute and 40 seconds."
+  ],
+  "answer": "100 seconds is b) 1 minute and 40 seconds."
+ },
+ "youdo-5": {
+  "goal": "We decide: <, > or = for 89 seconds and 1 minute and 34 seconds.",
+  "steps": [
+   "Change to the same unit: seconds.",
+   "1 minute is 60 seconds: 60 + 34 = 94.",
+   "Compare 89 and 94. 89 is less.",
+   "So 89 seconds < 1 minute and 34 seconds."
+  ],
+  "why": "1 minute and 34 seconds is 94 seconds, and 89 < 94.",
+  "say": [
+   "Change to the same unit.",
+   "60 + 34 = 94.",
+   "89 is less than 94."
+  ],
+  "answer": "89 seconds < 1 minute and 34 seconds."
+ },
+ "youdo-7": {
+  "goal": "We decide: is Omar right that the highest time wins?",
+  "steps": [
+   "The winner finishes first.",
+   "Finishing first takes the least time.",
+   "The least time is the fewest seconds, not the highest.",
+   "So circle No. The winner has the fewest seconds."
+  ],
+  "why": "The winner takes the shortest time, so the winning time is the lowest.",
+  "say": [
+   "The winner takes the least time.",
+   "Fewest seconds wins.",
+   "Omar is not right."
+  ],
+  "answer": "No. The winner has the fewest seconds."
+ }
+}

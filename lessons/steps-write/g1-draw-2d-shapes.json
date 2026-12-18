@@ -1,0 +1,342 @@
+{
+ "exit-0": {
+  "goal": "We find: a shape with 5 straight sides and its name.",
+  "steps": [
+   "Use a ruler. Join the dots with straight lines.",
+   "Count each side as you draw: 1, 2, 3, 4, 5.",
+   "Join back to the start.",
+   "Check: 5 straight sides, 5 vertices.",
+   "So it is a pentagon."
+  ],
+  "why": "Any shape with 5 straight sides is a pentagon.",
+  "say": [
+   "5 sides",
+   "means 5 vertices.",
+   "It is a pentagon."
+  ],
+  "answer": "It is a pentagon.",
+  "note": "Answer key is blank; answer (pentagon) taken from the guide."
+ },
+ "exit-1": {
+  "goal": "We decide: can you draw 2 rectangles that are the same?",
+  "steps": [
+   "Use a ruler. Draw a rectangle.",
+   "Draw it again with the same side lengths.",
+   "Check: the 2 rectangles are the same.",
+   "So circle Yes."
+  ],
+  "why": "You can draw the same rectangle twice, so the answer is Yes.",
+  "say": [
+   "The same shape",
+   "can be drawn twice.",
+   "I circle Yes."
+  ],
+  "answer": "Yes, you can draw 2 rectangles that are the same."
+ },
+ "ido-0": {
+  "goal": "We find: how to draw a rectangle, and its sides and vertices.",
+  "steps": [
+   "Start on the green dot.",
+   "Draw a long side along a grid line: 1.",
+   "Turn at a vertex. Draw a short side: 2.",
+   "Draw a long side: 3. Draw a short side: 4.",
+   "Join to the start. Count the vertices: 4.",
+   "So a rectangle has 4 sides and 4 vertices."
+  ],
+  "why": "The rectangle has 2 long and 2 short straight sides that meet at 4 vertices.",
+  "say": [
+   "A rectangle has",
+   "2 long sides",
+   "and 2 short sides.",
+   "It has 4 sides and 4 vertices."
+  ],
+  "answer": "For example, a rectangle 6 squares long and 3 squares tall: it has 4 sides and 4 vertices."
+ },
+ "ido-1": {
+  "goal": "We find: 2 different triangles, and their sides and vertices.",
+  "steps": [
+   "Use a ruler. Draw a small triangle: 3 straight sides.",
+   "Draw a big, tall triangle: 3 straight sides.",
+   "Count the vertices of each: 3.",
+   "So each triangle has 3 sides and 3 vertices."
+  ],
+  "why": "Big or small, each shape has 3 straight sides, so each is a triangle.",
+  "say": [
+   "Big or small,",
+   "a triangle has",
+   "3 straight sides.",
+   "Each has 3 sides and 3 vertices."
+  ],
+  "answer": "For example, a small triangle and a big tall one: each has 3 sides and 3 vertices."
+ },
+ "pre-0": {
+  "goal": "We decide: is it a square?",
+  "steps": [
+   "Count the sides: 4.",
+   "Check: the 4 sides are the same length.",
+   "Turn the page so it sits flat.",
+   "So yes, it is a square, even when turned."
+  ],
+  "why": "It has 4 equal straight sides, and turning it does not change the shape.",
+  "say": [
+   "A turned square",
+   "is still a square.",
+   "I circle Yes."
+  ],
+  "answer": "Yes, it is a square, because a turned square is still a square."
+ },
+ "pre-1": {
+  "goal": "We find: how many sides a hexagon has.",
+  "steps": [
+   "Put a finger on one side. Mark the start.",
+   "Count each side once: 1, 2, 3, 4, 5, 6.",
+   "So a hexagon has 6 sides."
+  ],
+  "why": "We counted 6 straight sides on the hexagon, each one once.",
+  "say": [
+   "I count the sides.",
+   "A hexagon has 6 sides."
+  ],
+  "answer": "A hexagon has 6 sides."
+ },
+ "pre-2": {
+  "goal": "We find: how many vertices a triangle has.",
+  "steps": [
+   "A vertex is where 2 sides meet.",
+   "Point to each vertex and count: 1, 2, 3.",
+   "So a triangle has 3 vertices."
+  ],
+  "why": "2 sides meet at 3 points on a triangle, so it has 3 vertices.",
+  "say": [
+   "A vertex is where",
+   "2 sides meet.",
+   "A triangle has 3 vertices."
+  ],
+  "answer": "A triangle has 3 vertices."
+ },
+ "wedo-0": {
+  "goal": "We find: how to draw a hexagon, and its sides and vertices.",
+  "steps": [
+   "Use a ruler. Join the dots with straight lines.",
+   "Count each side as you draw: 1 to 6.",
+   "Stop at 6. Join back to the start.",
+   "Count the vertices: 6.",
+   "So a hexagon has 6 sides and 6 vertices."
+  ],
+  "why": "Any shape with 6 straight sides is a hexagon, and its sides meet at 6 vertices.",
+  "say": [
+   "A hexagon has",
+   "6 straight sides.",
+   "It has 6 sides and 6 vertices."
+  ],
+  "answer": "For example, an L shape: a hexagon has 6 sides and 6 vertices."
+ },
+ "wedo-1": {
+  "goal": "We decide: is Tiny's shape a triangle?",
+  "steps": [
+   "A triangle has 3 straight sides.",
+   "Lay a ruler on each side of Tiny's shape.",
+   "The sides curve. They are not straight.",
+   "So circle No. The sides are not straight."
+  ],
+  "why": "A triangle needs straight sides, and Tiny's sides are curved.",
+  "say": [
+   "Sides must be straight.",
+   "The sides are not straight.",
+   "I circle No."
+  ],
+  "answer": "No, it is not a triangle, because the sides are not straight."
+ },
+ "wedo-2": {
+  "goal": "We find: a shape with 4 vertices that is not a square or a rectangle.",
+  "steps": [
+   "4 vertices means 4 sides.",
+   "Use a ruler. Start each line at a vertex.",
+   "Draw a kite: 2 short sides and 2 long sides.",
+   "Check: 4 sides, 4 vertices. Not a square or a rectangle.",
+   "So Kim's shape can be a kite. It has 4 sides."
+  ],
+  "why": "4 vertices means 4 sides, and a kite has 4 sides but is not a square or a rectangle.",
+  "say": [
+   "4 vertices",
+   "means 4 sides.",
+   "It has 4 sides.",
+   "It is not a square."
+  ],
+  "answer": "For example, a kite: it has 4 sides."
+ },
+ "wedo-3": {
+  "goal": "We decide: can Mo's shape be a triangle?",
+  "steps": [
+   "Count the sides you can see: 4.",
+   "More sides may be under the paint.",
+   "A triangle has only 3 sides.",
+   "So circle No. I can see 4 sides."
+  ],
+  "why": "We can already see 4 sides, and a triangle has only 3.",
+  "say": [
+   "A triangle has 3 sides.",
+   "I can see 4 sides.",
+   "I circle No."
+  ],
+  "answer": "No, it cannot be a triangle: I can see 4 sides (it could be a pentagon)."
+ },
+ "youdo-0": {
+  "goal": "We find: how to draw a square, and its sides and vertices.",
+  "steps": [
+   "Start on a dot.",
+   "Draw a side 3 squares long. Count: 1.",
+   "Draw 3 more sides, each 3 squares long.",
+   "Join to the start. Count the vertices: 4.",
+   "So a square has 4 sides and 4 vertices."
+  ],
+  "why": "All 4 sides are 3 squares long, so it is a square, and it has 4 vertices.",
+  "say": [
+   "A square has",
+   "4 equal sides.",
+   "It has 4 sides and 4 vertices."
+  ],
+  "answer": "For example, a 3 by 3 square: a square has 4 sides and 4 vertices."
+ },
+ "youdo-1": {
+  "goal": "We find: how to draw the rectangle, and its sides and vertices.",
+  "steps": [
+   "Start on a dot.",
+   "Draw a long side: 6 squares.",
+   "Turn. Draw a short side: 2 squares.",
+   "Draw 6 squares, then 2 squares. Join to the start.",
+   "Count the vertices: 4.",
+   "So the rectangle has 4 sides and 4 vertices."
+  ],
+  "why": "2 long sides of 6 squares and 2 short sides of 2 squares make a rectangle with 4 vertices.",
+  "say": [
+   "A rectangle has",
+   "2 long sides",
+   "and 2 short sides.",
+   "It has 4 sides and 4 vertices."
+  ],
+  "answer": "A 6 by 2 rectangle has 4 sides and 4 vertices."
+ },
+ "youdo-2": {
+  "goal": "We find: how to draw a tall, thin triangle, and its sides and vertices.",
+  "steps": [
+   "Pick 2 dots close together at the bottom.",
+   "Pick 1 dot high up.",
+   "Use a ruler. Join the 3 dots.",
+   "Count the sides and the vertices: 3 and 3.",
+   "So the triangle has 3 sides and 3 vertices."
+  ],
+  "why": "Tall or thin, it has 3 straight sides, so it is a triangle with 3 vertices.",
+  "say": [
+   "Tall or thin,",
+   "a triangle has",
+   "3 straight sides.",
+   "It has 3 sides and 3 vertices."
+  ],
+  "answer": "A tall, thin triangle has 3 sides and 3 vertices."
+ },
+ "youdo-3": {
+  "goal": "We find: 2 different squares, and how many sides each has.",
+  "steps": [
+   "Use a ruler. Draw a small square: 2 by 2.",
+   "Draw a bigger square: 4 by 4.",
+   "Check: each square has 4 equal sides.",
+   "So each square has 4 sides."
+  ],
+  "why": "Both shapes have 4 equal sides; only the size is different.",
+  "say": [
+   "Big or small,",
+   "a square has",
+   "4 equal sides.",
+   "Each square has 4 sides."
+  ],
+  "answer": "For example, a 2 by 2 and a 4 by 4 square: each square has 4 sides."
+ },
+ "youdo-4": {
+  "goal": "We find: 2 different hexagons, and how many sides each has.",
+  "steps": [
+   "Draw a hexagon. Count each side: 1 to 6.",
+   "Draw a different one: bigger, or a new shape.",
+   "Count each side again: 1 to 6.",
+   "Count the vertices of each: 6.",
+   "So each hexagon has 6 sides and 6 vertices."
+  ],
+  "why": "Both shapes have 6 straight sides, so both are hexagons.",
+  "say": [
+   "Any shape with",
+   "6 straight sides",
+   "is a hexagon.",
+   "Each has 6 sides and 6 vertices."
+  ],
+  "answer": "Each hexagon has 6 sides and 6 vertices."
+ },
+ "youdo-5": {
+  "goal": "We decide: is Sam right that it is a triangle?",
+  "steps": [
+   "Mark each side.",
+   "Look at the bottom: it is 2 sides.",
+   "Count all the sides: 4.",
+   "A triangle has 3 sides. 4 is not 3.",
+   "So Sam is not right. Circle No. It has 4 sides."
+  ],
+  "why": "The bottom is 2 sides, so the shape has 4 sides, not 3.",
+  "say": [
+   "A triangle has 3 sides.",
+   "It has 4 sides.",
+   "I circle No."
+  ],
+  "answer": "No, Sam is not right: it has 4 sides, so it is not a triangle."
+ },
+ "youdo-6": {
+  "goal": "We find: a shape with 8 vertices and its name.",
+  "steps": [
+   "8 vertices means 8 sides.",
+   "Use a ruler. Draw and tick each side: 1 to 8.",
+   "Join back to the start.",
+   "Check: 8 sides and 8 vertices.",
+   "So it is an octagon."
+  ],
+  "why": "A shape with 8 vertices has 8 straight sides, so it is an octagon.",
+  "say": [
+   "8 vertices",
+   "means 8 sides.",
+   "It is an octagon."
+  ],
+  "answer": "It is an octagon."
+ },
+ "youdo-7": {
+  "goal": "We find: where to draw the rectangle, the triangle and the square.",
+  "steps": [
+   "Draw a rectangle in the middle of the space.",
+   "Above means higher up the page.",
+   "Draw a triangle above the rectangle.",
+   "Below means lower down the page.",
+   "Draw a square below the rectangle.",
+   "So: rectangle in the middle, triangle above, square below."
+  ],
+  "why": "The triangle is higher than the rectangle and the square is lower, as the sentences say.",
+  "say": [
+   "I read one sentence,",
+   "then I draw.",
+   "Rectangle in the middle.",
+   "Triangle above. Square below."
+  ],
+  "answer": "A rectangle is in the middle, a triangle is above it and a square is below it."
+ },
+ "warm-0": {
+  "goal": "We find: 10 − 3 = ?",
+  "steps": [
+   "Show 10 on the ten frame.",
+   "Take away 3.",
+   "Count what is left: 1, 2, 3, 4, 5, 6, 7.",
+   "So 10 − 3 = 7."
+  ],
+  "why": "10 take away 3 leaves 7. Check: 7 + 3 = 10.",
+  "say": [
+   "10 take away 3.",
+   "Count what is left.",
+   "10 − 3 = 7."
+  ],
+  "answer": "10 − 3 = 7."
+ }
+}

@@ -1,0 +1,81 @@
+{
+ "warm-1": {
+  "goal": "We find: which shape is the circle.",
+  "steps": [
+   "Look at each shape.",
+   "Run your finger around the edge of each shape.",
+   "Look for corners and straight sides.",
+   "Find the round shape with no corners.",
+   "So the round shape is the circle. Circle it."
+  ],
+  "why": "It is round, with no straight sides and no corners, so it is a circle.",
+  "say": [
+   "A circle is round.",
+   "It has no corners.",
+   "I circle the circle."
+  ],
+  "answer": "The round shape with no corners is the circle."
+ },
+ "youdo-6": {
+  "goal": "We decide: which shape to draw 1st, 2nd and 3rd.",
+  "steps": [
+   "Find the 1st box. It is next to the flag.",
+   "Draw a circle in the 1st box.",
+   "Draw a square in the 2nd box. Use a ruler.",
+   "Draw a triangle in the 3rd box. Use a ruler.",
+   "So the circle is 1st, the square 2nd, the triangle 3rd."
+  ],
+  "why": "The 1st box is next to the flag, so the circle goes there, then the square, then the triangle.",
+  "say": [
+   "1st is next to the flag.",
+   "Circle 1st, square 2nd,",
+   "triangle 3rd."
+  ],
+  "answer": "I draw a circle 1st, a square 2nd and a triangle 3rd."
+ },
+ "warm-0": {
+  "goal": "We find: 3 + 3 = ?",
+  "steps": [
+   "Count the red counters: 3.",
+   "Keep counting the blue: 4, 5, 6.",
+   "So 3 + 3 = 6."
+  ],
+  "why": "3 + 3 is a double. 3 and 3 more make 6.",
+  "say": [
+   "3 and 3 is a double.",
+   "I count them all.",
+   "3 + 3 = 6."
+  ],
+  "answer": "3 + 3 = 6."
+ },
+ "warm-3": {
+  "goal": "We find: 9 − 4 = ?",
+  "steps": [
+   "Count the counters: 9.",
+   "Take away 4.",
+   "Count the counters left: 1, 2, 3, 4, 5.",
+   "So 9 − 4 = 5."
+  ],
+  "why": "9 take away 4 leaves 5.",
+  "say": [
+   "9 take away 4.",
+   "Count the counters left.",
+   "9 − 4 = 5."
+  ],
+  "answer": "9 − 4 = 5."
+ },
+ "warm-2": {
+  "goal": "We decide: which is lighter?",
+  "steps": [
+   "Look at the scale. Down is heavier. Up is lighter.",
+   "The apple side is up.",
+   "So circle the apple. It is lighter."
+  ],
+  "why": "The lighter side goes up.",
+  "say": [
+   "The heavy side goes down.",
+   "The side that is up is lighter."
+  ],
+  "answer": "The apple is lighter."
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "warm-0": {
+  "goal": "We find: how many stars?",
+  "steps": [
+   "Touch each star once.",
+   "Say 1 number for each: 1, 2, 3, 4, 5, 6.",
+   "So there are 6 stars."
+  ],
+  "why": "One touch, one number. The last number we said was 6.",
+  "say": [
+   "Touch each star once.",
+   "Say 1 number for each.",
+   "There are 6 stars."
+  ],
+  "answer": "There are 6 stars."
+ },
+ "warm-2": {
+  "goal": "We find: how many cubes?",
+  "steps": [
+   "Touch each cube once.",
+   "Say 1 number for each: 1, 2, 3, 4, 5, 6.",
+   "Keep going: 7, 8.",
+   "So there are 8 cubes."
+  ],
+  "why": "One touch, one number. The last number we said was 8.",
+  "say": [
+   "Touch each cube once.",
+   "Say 1 number for each.",
+   "There are 8 cubes."
+  ],
+  "answer": "There are 8 cubes."
+ },
+ "pre-0": {
+  "goal": "We find: how many cubes?",
+  "steps": [
+   "Touch each cube once.",
+   "Say 1 number for each: 1, 2, 3, 4, 5.",
+   "So there are 5 cubes."
+  ],
+  "why": "One touch, one number. The last number we said was 5.",
+  "say": [
+   "Touch each cube once.",
+   "Say 1 number for each.",
+   "There are 5 cubes."
+  ],
+  "answer": "There are 5 cubes."
+ }
+}

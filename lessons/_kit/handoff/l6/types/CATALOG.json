@@ -1,0 +1,2498 @@
+{
+ "meta": {
+  "total_problems": 19509,
+  "lessons": 825,
+  "types": 78,
+  "classified": 19509,
+  "coverage_pct": 100.0,
+  "method": "Script over every problem on the K-5 lesson slides (origin/main 4a33837c06): main lesson problems by lesson, Warm-up and Check items by their own text; mixed lessons by text. Spot check of 120 random problems: about 95% in the right type.",
+  "how": {
+   "by_lesson": 13485,
+   "by_text": 4659,
+   "quick_fact_rule": 973,
+   "lesson_fallback": 392
+  },
+  "pct_in_top_8": 25.2,
+  "pct_in_top_40": 75.4
+ },
+ "types": [
+  {
+   "id": "quick-fact",
+   "name": "Quick fact recall (Warm-up and Check)",
+   "count": 973,
+   "grades": [
+    "K",
+    "G1",
+    "G2",
+    "G3",
+    "G4",
+    "G5"
+   ],
+   "by_grade": {
+    "K": 60,
+    "G1": 180,
+    "G2": 193,
+    "G3": 193,
+    "G4": 193,
+    "G5": 154
+   },
+   "in_warmup_check": 973,
+   "flow": "See it + Write it",
+   "make_it": "none: See it + Write it only (Tim)",
+   "see_it": "small array or ten frame for the fact",
+   "example": {
+    "grade": "G5",
+    "lesson": "g5-division-using-factors",
+    "slide": 2,
+    "part": "Warm-up 1",
+    "q": "warm-0",
+    "text": "8 × 7 = □"
+   },
+   "rank": 1,
+   "cum_pct": 5.0
+  },
+  {
+   "id": "times-table-array",
+   "name": "Times tables and arrays (multiply and divide facts)",
+   "count": 615,
+   "grades": [
+    "K",
+    "G1",
+    "G2",
+    "G3",
+    "G4",
+    "G5"
+   ],
+   "by_grade": {
+    "K": 13,
+    "G1": 84,
+    "G2": 231,
+    "G3": 269,
+    "G4": 4,
+    "G5": 14
+   },
+   "in_warmup_check": 52,
+   "flow": "Make it + See it + Write it",
+   "make_it": "counters in rows (array), or cube towers of n",
+   "see_it": "array drawn as dot rows, split into known facts",
+   "example": {
+    "grade": "G3",
+    "lesson": "g3-properties-of-multiplication-commutative-identity-and-distributive",
+    "slide": 9,
+    "part": "I Do 3",
+    "q": "ido-2",
+    "text": "Split 7 rows of 6 into 5 rows and 2 rows. Find 7 × 6. 5 × 6 = □ 2 × 6 = □ 7 × 6 = □"
+   },
+   "rank": 2,
+   "cum_pct": 8.1
+  },
+  {
+   "id": "count-sequence",
+   "name": "Count on, count back and skip count",
+   "count": 613,
+   "grades": [
+    "K",
+    "G1",
+    "G2",
+    "G3",
+    "G4",
+    "G5"
+   ],
+   "by_grade": {
+    "K": 275,
+    "G1": 166,
+    "G2": 132,
+    "G3": 13,
+    "G4": 20,
+    "G5": 7
+   },
+   "in_warmup_check": 330,
+   "flow": "Make it + See it + Write it",
+   "make_it": "cube towers or counters added one group at a time (1s, 2s, 5s, 10s, 50s)",
+   "see_it": "number track or hundred chart with the counted numbers circled",
+   "example": {
+    "grade": "K",
+    "lesson": "k-count-in-5s",
+    "slide": 8,
+    "part": "We Do 1",
+    "q": "wedo-0",
+    "text": "Count the counters in 5s. □ in all"
+   },
+   "rank": 3,
+   "cum_pct": 11.3
+  },
+  {
+   "id": "shapes-2d",
+   "name": "2D shapes and lines: name, sort, properties, parallel, perpendicular",
+   "count": 603,
+   "grades": [
+    "K",
+    "G1",
+    "G2",
+    "G3",
+    "G4",
+    "G5"
+   ],
+   "by_grade": {
+    "K": 147,
+    "G1": 123,
+    "G2": 115,
+    "G3": 98,
+    "G4": 51,
+    "G5": 69
+   },
+   "in_warmup_check": 264,
+   "flow": "Make it + See it + Write it",
+   "make_it": "paper shapes, geostrips or straws, geoboard, paper right angle corner",
+   "see_it": "the shape with sides, vertices, parallel and right angle marks",
+   "example": {
+    "grade": "G1",
+    "lesson": "g1-count-vertices-on-2d-shapes",
+    "slide": 7,
+    "part": "I Do 1",
+    "q": "ido-0",
+    "text": "Circle each vertex. Count. An octagon has □ vertices."
+   },
+   "rank": 4,
+   "cum_pct": 14.4
+  },
+  {
+   "id": "fraction-of-shape",
+   "name": "Fraction of a shape (equal parts, unit and non-unit fractions)",
+   "count": 585,
+   "grades": [
+    "K",
+    "G1",
+    "G2",
+    "G3",
+    "G4",
+    "G5"
+   ],
+   "by_grade": {
+    "K": 74,
+    "G1": 166,
+    "G2": 106,
+    "G3": 131,
+    "G4": 58,
+    "G5": 50
+   },
+   "in_warmup_check": 283,
+   "flow": "Make it + See it + Write it",
+   "make_it": "paper shapes folded into equal parts and shaded",
+   "see_it": "shape split into equal parts with the fraction shaded",
+   "example": {
+    "grade": "G2",
+    "lesson": "g2-understand-the-numerators-of-non-unit-fractions",
+    "slide": 7,
+    "part": "I Do 1",
+    "q": "ido-0",
+    "text": "Write the fraction that is shaded."
+   },
+   "rank": 5,
+   "cum_pct": 17.4
+  },
+  {
+   "id": "add-sub-one-place",
+   "name": "1, 10, 100, 1,000 more or less; add or subtract 1s, 10s, 100s",
+   "count": 544,
+   "grades": [
+    "K",
+    "G1",
+    "G2",
+    "G3",
+    "G4",
+    "G5"
+   ],
+   "by_grade": {
+    "K": 137,
+    "G1": 124,
+    "G2": 186,
+    "G3": 51,
+    "G4": 42,
+    "G5": 4
+   },
+   "in_warmup_check": 223,
+   "flow": "Make it + See it + Write it",
+   "make_it": "base ten or place value counters: add or take away in one column only",
+   "see_it": "place value chart with the one changing column shaded, or jumps of 10 on a number line",
+   "example": {
+    "grade": "G3",
+    "lesson": "g3-add-and-subtract-1s-10s-100s-and-1000s",
+    "slide": 7,
+    "part": "I Do 1",
+    "q": "ido-0",
+    "text": "This is 6,347. Add 2 thousands. 6,347 + 2,000 = □"
+   },
+   "rank": 6,
+   "cum_pct": 20.2
+  },
+  {
+   "id": "rounding",
+   "name": "Round, estimate and check (whole numbers and decimals)",
+   "count": 520,
+   "grades": [
+    "G2",
+    "G3",
+    "G4",
+    "G5"
+   ],
+   "by_grade": {
+    "G2": 14,
+    "G3": 183,
+    "G4": 209,
+    "G5": 114
+   },
+   "in_warmup_check": 162,
+   "flow": "Make it + See it + Write it",
+   "make_it": "paper strip number line between the two multiples, counter on the number, fold at halfway",
+   "see_it": "number line with halfway marked and the arrow to the nearer multiple; estimate written beside",
+   "example": {
+    "grade": "G4",
+    "lesson": "g4-round-to-the-nearest-10-100-or-1000",
+    "slide": 11,
+    "part": "We Do 2",
+    "q": "wedo-1",
+    "text": "Round 6,143 to the nearest 100. □"
+   },
+   "rank": 7,
+   "cum_pct": 22.8
+  },
+  {
+   "id": "time-durations",
+   "name": "Units of time, calendar, durations, 24-hour clock, timetables",
+   "count": 473,
+   "grades": [
+    "K",
+    "G1",
+    "G2",
+    "G3",
+    "G4",
+    "G5"
+   ],
+   "by_grade": {
+    "K": 54,
+    "G1": 40,
+    "G2": 166,
+    "G3": 110,
+    "G4": 88,
+    "G5": 15
+   },
+   "in_warmup_check": 116,
+   "flow": "Make it + See it + Write it",
+   "make_it": "geared clock moved hour by hour then minutes; calendar page",
+   "see_it": "timeline with the jumps from start to end, or the units grouped",
+   "example": {
+    "grade": "G2",
+    "lesson": "g2-solve-problems-with-time",
+    "slide": 11,
+    "part": "We Do 2",
+    "q": "wedo-1",
+    "text": "The PE lesson starts at 10:20 a.m. It ends at 10:55 a.m. Find how long it lasts. □ minutes"
+   },
+   "rank": 8,
+   "cum_pct": 25.2
+  },
+  {
+   "id": "number-bonds",
+   "name": "Number bonds, part-whole, fact families",
+   "count": 468,
+   "grades": [
+    "K",
+    "G1",
+    "G2",
+    "G3",
+    "G4",
+    "G5"
+   ],
+   "by_grade": {
+    "K": 224,
+    "G1": 115,
+    "G2": 84,
+    "G3": 20,
+    "G4": 24,
+    "G5": 1
+   },
+   "in_warmup_check": 136,
+   "flow": "Make it + See it + Write it",
+   "make_it": "two colors of counters on a ten frame, a cube train in two colors (tens rods for bonds to 100)",
+   "see_it": "part-whole model (cherry) or bar with the parts, the whole and the facts",
+   "example": {
+    "grade": "K",
+    "lesson": "k-fact-families-the-eight-facts",
+    "slide": 8,
+    "part": "I Do 2",
+    "q": "ido-1",
+    "text": "The whole is 9. The parts are 5 and 4. Write all 8 facts. 5 + 4 = □ 9 − 5 = □ 4 + □ = 9 9 − □ = 5 9 = 5 + □ □ = 9 − 5 9 = □ + 5 5 = 9 − □"
+   },
+   "rank": 9,
+   "cum_pct": 27.6
+  },
+  {
+   "id": "fraction-of-set",
+   "name": "Fraction or percentage of an amount (and find the whole)",
+   "count": 468,
+   "grades": [
+    "K",
+    "G1",
+    "G2",
+    "G3",
+    "G4",
+    "G5"
+   ],
+   "by_grade": {
+    "K": 65,
+    "G1": 97,
+    "G2": 75,
+    "G3": 12,
+    "G4": 76,
+    "G5": 143
+   },
+   "in_warmup_check": 118,
+   "flow": "Make it + See it + Write it",
+   "make_it": "counters shared onto plates, one plate per part (10 cups for 10% steps)",
+   "see_it": "bar model split into the denominator (or 10 parts of 10%) with the amount in each part",
+   "example": {
+    "grade": "G5",
+    "lesson": "g5-percentages-missing-values",
+    "slide": 7,
+    "part": "I Do 1",
+    "q": "ido-0",
+    "text": "50% of a number is 250. Find the number. 50% of □ = 250"
+   },
+   "rank": 10,
+   "cum_pct": 30.0
+  },
+  {
+   "id": "count-money",
+   "name": "Count and make amounts of money",
+   "count": 404,
+   "grades": [
+    "K",
+    "G1",
+    "G2",
+    "G3",
+    "G4",
+    "G5"
+   ],
+   "by_grade": {
+    "K": 44,
+    "G1": 165,
+    "G2": 82,
+    "G3": 87,
+    "G4": 22,
+    "G5": 4
+   },
+   "in_warmup_check": 165,
+   "flow": "Make it + See it + Write it",
+   "make_it": "play coins and notes, counted biggest first",
+   "see_it": "the coins drawn in order with a running total",
+   "example": {
+    "grade": "G1",
+    "lesson": "g1-make-the-same-amount-us-dollars-cents",
+    "slide": 7,
+    "part": "I Do 1",
+    "q": "ido-0",
+    "text": "Count A and B. Circle: same or not the same? A: □ dh B: □ dh same not the same"
+   },
+   "rank": 11,
+   "cum_pct": 32.1
+  },
+  {
+   "id": "powers-of-10",
+   "name": "Multiply and divide by 10, 100, 1,000 (digits move)",
+   "count": 401,
+   "grades": [
+    "G1",
+    "G2",
+    "G3",
+    "G4",
+    "G5"
+   ],
+   "by_grade": {
+    "G1": 2,
+    "G2": 8,
+    "G3": 135,
+    "G4": 137,
+    "G5": 119
+   },
+   "in_warmup_check": 89,
+   "flow": "Make it + See it + Write it",
+   "make_it": "place value counters on a mat, each counter swapped for the next column",
+   "see_it": "place value chart with arrows moving every digit",
+   "example": {
+    "grade": "G4",
+    "lesson": "g4-powers-of-10",
+    "slide": 8,
+    "part": "I Do 2",
+    "q": "ido-1",
+    "text": "What is the number 1 row up? What is the number 3 rows up? 1 row up: □ 3 rows up: □"
+   },
+   "rank": 12,
+   "cum_pct": 34.2
+  },
+  {
+   "id": "number-line-position",
+   "name": "Place or estimate a number on a number line",
+   "count": 396,
+   "grades": [
+    "K",
+    "G1",
+    "G2",
+    "G3",
+    "G4",
+    "G5"
+   ],
+   "by_grade": {
+    "K": 151,
+    "G1": 79,
+    "G2": 63,
+    "G3": 59,
+    "G4": 22,
+    "G5": 22
+   },
+   "in_warmup_check": 55,
+   "flow": "Make it + See it + Write it",
+   "make_it": "paper strip number line on the table, counter slid to the spot (fold for halfway)",
+   "see_it": "number line with end points, halfway mark and the arrow",
+   "example": {
+    "grade": "K",
+    "lesson": "k-use-a-number-line-to-20",
+    "slide": 7,
+    "part": "I Do 1",
+    "q": "ido-0",
+    "text": "What number is the arrow pointing to? The arrow points to □ ."
+   },
+   "rank": 13,
+   "cum_pct": 36.2
+  },
+  {
+   "id": "count-objects",
+   "name": "Count and sort objects (to 20)",
+   "count": 377,
+   "grades": [
+    "K",
+    "G1",
+    "G2",
+    "G3",
+    "G4",
+    "G5"
+   ],
+   "by_grade": {
+    "K": 305,
+    "G1": 22,
+    "G2": 14,
+    "G3": 12,
+    "G4": 12,
+    "G5": 12
+   },
+   "in_warmup_check": 248,
+   "flow": "Make it + See it + Write it",
+   "make_it": "counters or cubes moved one at a time onto a count mat; real objects into sorting hoops; story objects as counters",
+   "see_it": "dot picture of the set, each dot ticked as it is counted (sorted groups circled)",
+   "example": {
+    "grade": "K",
+    "lesson": "k-add-and-subtract-within-5-written-vertically-column-form",
+    "slide": 11,
+    "part": "We Do 2",
+    "q": "wedo-1",
+    "text": "Count. Write the answer."
+   },
+   "rank": 14,
+   "cum_pct": 38.1
+  },
+  {
+   "id": "factors-multiples-primes",
+   "name": "Factors, multiples, primes, square and cube numbers",
+   "count": 368,
+   "grades": [
+    "G2",
+    "G3",
+    "G4",
+    "G5"
+   ],
+   "by_grade": {
+    "G2": 4,
+    "G3": 57,
+    "G4": 150,
+    "G5": 157
+   },
+   "in_warmup_check": 76,
+   "flow": "Make it + See it + Write it",
+   "make_it": "counters made into every rectangle for the number; square tiles and interlocking cubes for square and cube numbers",
+   "see_it": "factor pairs list (rainbow), multiples on a hundred chart, square and cube drawings",
+   "example": {
+    "grade": "G5",
+    "lesson": "g5-common-factors",
+    "slide": 9,
+    "part": "I Do 3",
+    "q": "ido-2",
+    "text": "Whitney's number is 30. Tommy's number is between 20 and 50. The common factors of the two numbers are 1, 3, 5 and 15. What is Tommy's number? Tommy's number is"
+   },
+   "rank": 15,
+   "cum_pct": 40.0
+  },
+  {
+   "id": "convert-units",
+   "name": "Convert units (length, mass, capacity, customary, metric)",
+   "count": 366,
+   "grades": [
+    "G2",
+    "G3",
+    "G4",
+    "G5"
+   ],
+   "by_grade": {
+    "G2": 112,
+    "G3": 25,
+    "G4": 105,
+    "G5": 124
+   },
+   "in_warmup_check": 91,
+   "flow": "Make it + See it + Write it",
+   "make_it": "rulers, meter stick, jugs, scales: show both units on the same object",
+   "see_it": "double number line or conversion table",
+   "example": {
+    "grade": "G5",
+    "lesson": "g5-miles-and-kilometres",
+    "slide": 8,
+    "part": "I Do 2",
+    "q": "ido-1",
+    "text": "Complete. Use the double number line. 15 miles ≈ □ km"
+   },
+   "rank": 16,
+   "cum_pct": 41.9
+  },
+  {
+   "id": "compare-measures",
+   "name": "Compare and order lengths, mass, capacity",
+   "count": 359,
+   "grades": [
+    "K",
+    "G1",
+    "G2",
+    "G3",
+    "G4",
+    "G5"
+   ],
+   "by_grade": {
+    "K": 158,
+    "G1": 115,
+    "G2": 78,
+    "G3": 2,
+    "G4": 5,
+    "G5": 1
+   },
+   "in_warmup_check": 102,
+   "flow": "Make it + See it + Write it",
+   "make_it": "real objects side by side, a balance, two jugs",
+   "see_it": "side-by-side picture (heights lined up, balance tilt, water levels)",
+   "example": {
+    "grade": "K",
+    "lesson": "k-heavier-and-lighter",
+    "slide": 7,
+    "part": "I Do 1",
+    "q": "ido-0",
+    "text": "Circle the heavier one. apple sweet"
+   },
+   "rank": 17,
+   "cum_pct": 43.7
+  },
+  {
+   "id": "tens-ones",
+   "name": "2-digit numbers as tens and ones (represent, partition)",
+   "count": 350,
+   "grades": [
+    "K",
+    "G1",
+    "G2",
+    "G3",
+    "G4",
+    "G5"
+   ],
+   "by_grade": {
+    "K": 82,
+    "G1": 200,
+    "G2": 48,
+    "G3": 12,
+    "G4": 6,
+    "G5": 2
+   },
+   "in_warmup_check": 116,
+   "flow": "Make it + See it + Write it",
+   "make_it": "base ten rods and cubes (or bundles of 10 straws)",
+   "see_it": "place value chart and part-whole model with the tens and ones",
+   "example": {
+    "grade": "G1",
+    "lesson": "g1-write-numbers-to-100-in-words",
+    "slide": 9,
+    "part": "I Do 3",
+    "q": "ido-2",
+    "text": "Write fifty-eight as a numeral. fifty-eight = □"
+   },
+   "rank": 18,
+   "cum_pct": 45.5
+  },
+  {
+   "id": "fraction-decimal-percent",
+   "name": "Fractions, decimals and percentages on a hundred square",
+   "count": 350,
+   "grades": [
+    "G3",
+    "G4",
+    "G5"
+   ],
+   "by_grade": {
+    "G3": 128,
+    "G4": 120,
+    "G5": 102
+   },
+   "in_warmup_check": 46,
+   "flow": "Make it + See it + Write it",
+   "make_it": "hundred square (decimal grid) and shading pens, tenths strips",
+   "see_it": "hundred square shaded with fraction, decimal and percent labels",
+   "example": {
+    "grade": "G3",
+    "lesson": "g3-tenths-as-fractions",
+    "slide": 8,
+    "part": "I Do 2",
+    "q": "ido-1",
+    "text": "1 whole is split into 10 equal parts. What fraction is shaded? Each part is □"
+   },
+   "rank": 19,
+   "cum_pct": 47.3
+  },
+  {
+   "id": "compare-multi-digit",
+   "name": "Compare and order numbers beyond 20 and decimals (place value)",
+   "count": 346,
+   "grades": [
+    "K",
+    "G1",
+    "G2",
+    "G3",
+    "G4",
+    "G5"
+   ],
+   "by_grade": {
+    "K": 53,
+    "G1": 47,
+    "G2": 48,
+    "G3": 84,
+    "G4": 103,
+    "G5": 11
+   },
+   "in_warmup_check": 107,
+   "flow": "Make it + See it + Write it",
+   "make_it": "build both numbers with base ten or (decimal) place value counters, compare from the biggest column",
+   "see_it": "two place value charts lined up, first different column circled",
+   "example": {
+    "grade": "G4",
+    "lesson": "g4-order-and-compare-decimals-same-number-of-decimal-places",
+    "slide": 8,
+    "part": "I Do 2",
+    "q": "ido-1",
+    "text": "Compare. Write < or >. 0.814 □ 0.816"
+   },
+   "rank": 20,
+   "cum_pct": 49.1
+  },
+  {
+   "id": "place-value-3-4-digit",
+   "name": "3- and 4-digit place value (represent, partition, read, write)",
+   "count": 331,
+   "grades": [
+    "G1",
+    "G2",
+    "G3",
+    "G4",
+    "G5"
+   ],
+   "by_grade": {
+    "G1": 2,
+    "G2": 146,
+    "G3": 144,
+    "G4": 35,
+    "G5": 4
+   },
+   "in_warmup_check": 94,
+   "flow": "Make it + See it + Write it",
+   "make_it": "place value counters (1, 10, 100, 1,000) on a Th H T O mat",
+   "see_it": "place value chart with digits, and the expanded form",
+   "example": {
+    "grade": "G2",
+    "lesson": "g2-represent-numbers-to-1000",
+    "slide": 8,
+    "part": "I Do 2",
+    "q": "ido-1",
+    "text": "The pieces are mixed up. What number is shown? □ hundreds □ tens □ ones The number is □ ."
+   },
+   "rank": 21,
+   "cum_pct": 50.8
+  },
+  {
+   "id": "divide-by-1-digit",
+   "name": "Divide multi-digit numbers (short and long division, remainders)",
+   "count": 331,
+   "grades": [
+    "G1",
+    "G2",
+    "G3",
+    "G4",
+    "G5"
+   ],
+   "by_grade": {
+    "G1": 1,
+    "G2": 59,
+    "G3": 61,
+    "G4": 107,
+    "G5": 103
+   },
+   "in_warmup_check": 73,
+   "flow": "Make it + See it + Write it",
+   "make_it": "place value counters shared into n groups (or grouped by the divisor), exchange when a column will not share",
+   "see_it": "bar split into equal parts, then the short or long division layout",
+   "example": {
+    "grade": "G4",
+    "lesson": "g4-divide-with-remainders",
+    "slide": 7,
+    "part": "I Do 1",
+    "q": "ido-0",
+    "text": "Make triangles with 17 sticks. Each triangle uses 3 sticks. How many triangles? How many sticks are left? 17 ÷ 3 = □ r □"
+   },
+   "rank": 22,
+   "cum_pct": 52.5
+  },
+  {
+   "id": "perimeter",
+   "name": "Perimeter",
+   "count": 317,
+   "grades": [
+    "G2",
+    "G3",
+    "G4",
+    "G5"
+   ],
+   "by_grade": {
+    "G2": 52,
+    "G3": 136,
+    "G4": 91,
+    "G5": 38
+   },
+   "in_warmup_check": 78,
+   "flow": "Make it + See it + Write it",
+   "make_it": "string around the shape, geostrips, or a ruler along each side",
+   "see_it": "the shape with every side labeled and traced in one color",
+   "example": {
+    "grade": "G3",
+    "lesson": "g3-perimeter-of-regular-polygons",
+    "slide": 7,
+    "part": "I Do 1",
+    "q": "ido-0",
+    "text": "Find the perimeter. The triangle is regular. 5 + 5 + 5 = □ cm"
+   },
+   "rank": 23,
+   "cum_pct": 54.1
+  },
+  {
+   "id": "area-rectangles",
+   "name": "Area (count squares, rectangles, compound shapes, triangles)",
+   "count": 295,
+   "grades": [
+    "K",
+    "G1",
+    "G2",
+    "G3",
+    "G4",
+    "G5"
+   ],
+   "by_grade": {
+    "K": 2,
+    "G1": 1,
+    "G2": 16,
+    "G3": 92,
+    "G4": 72,
+    "G5": 112
+   },
+   "in_warmup_check": 58,
+   "flow": "Make it + See it + Write it",
+   "make_it": "square tiles on a grid; paper triangles cut and moved into a rectangle",
+   "see_it": "the shape on a cm grid, split into rectangles, base and height marked",
+   "example": {
+    "grade": "G5",
+    "lesson": "g5-shapes-same-area",
+    "slide": 9,
+    "part": "I Do 3",
+    "q": "ido-2",
+    "text": "Use the factor pairs of 12. Write every rectangle with area 12 cm². 1 × □ 2 × □ 3 × □"
+   },
+   "rank": 24,
+   "cum_pct": 55.6
+  },
+  {
+   "id": "decimal-place-value",
+   "name": "Decimal place value (tenths, hundredths, thousandths)",
+   "count": 290,
+   "grades": [
+    "G3",
+    "G4",
+    "G5"
+   ],
+   "by_grade": {
+    "G3": 85,
+    "G4": 125,
+    "G5": 80
+   },
+   "in_warmup_check": 92,
+   "flow": "Make it + See it + Write it",
+   "make_it": "decimal place value counters (1, 0.1, 0.01) on a O . t h mat",
+   "see_it": "place value chart with the decimal point, and the matching hundred square",
+   "example": {
+    "grade": "G4",
+    "lesson": "g4-thousandths-on-a-place-value-chart",
+    "slide": 8,
+    "part": "I Do 2",
+    "q": "ido-1",
+    "text": "Write the number. Look at the empty column. The number is □"
+   },
+   "rank": 25,
+   "cum_pct": 57.1
+  },
+  {
+   "id": "tell-time",
+   "name": "Tell the time on an analog or digital clock",
+   "count": 288,
+   "grades": [
+    "K",
+    "G1",
+    "G2",
+    "G3",
+    "G4",
+    "G5"
+   ],
+   "by_grade": {
+    "K": 37,
+    "G1": 111,
+    "G2": 96,
+    "G3": 36,
+    "G4": 7,
+    "G5": 1
+   },
+   "in_warmup_check": 124,
+   "flow": "Make it + See it + Write it",
+   "make_it": "geared clock with hour and minute hands",
+   "see_it": "clock face with the hands and the 5-minute marks",
+   "example": {
+    "grade": "G1",
+    "lesson": "g1-tell-time-to-the-hour",
+    "slide": 9,
+    "part": "I Do 3",
+    "q": "ido-2",
+    "text": "Draw the hands. Show quarter to 3."
+   },
+   "rank": 26,
+   "cum_pct": 58.6
+  },
+  {
+   "id": "money-calculation",
+   "name": "Add, subtract and give change with money",
+   "count": 277,
+   "grades": [
+    "G1",
+    "G2",
+    "G3",
+    "G4",
+    "G5"
+   ],
+   "by_grade": {
+    "G1": 57,
+    "G2": 90,
+    "G3": 108,
+    "G4": 8,
+    "G5": 14
+   },
+   "in_warmup_check": 61,
+   "flow": "Make it + See it + Write it",
+   "make_it": "play money: pay, then count up the change",
+   "see_it": "bar model or number line counting up to the amount paid",
+   "example": {
+    "grade": "G3",
+    "lesson": "g3-solve-problems-with-money-us-dollars-cents",
+    "slide": 9,
+    "part": "I Do 3",
+    "q": "ido-2",
+    "text": "Find the difference between QR 3 and 70 dh and QR 8 and 45 dh. QR □ and □ dh"
+   },
+   "rank": 27,
+   "cum_pct": 60.0
+  },
+  {
+   "id": "coordinates",
+   "name": "Coordinates, translation and reflection",
+   "count": 276,
+   "grades": [
+    "G3",
+    "G4",
+    "G5"
+   ],
+   "by_grade": {
+    "G3": 79,
+    "G4": 97,
+    "G5": 100
+   },
+   "in_warmup_check": 38,
+   "flow": "Make it + See it + Write it",
+   "make_it": "counters on a large grid (floor or paper), moved along then up",
+   "see_it": "coordinate grid with the point(s) and the move arrows",
+   "example": {
+    "grade": "G5",
+    "lesson": "g5-translations",
+    "slide": 8,
+    "part": "I Do 2",
+    "q": "ido-1",
+    "text": "Translate the triangle 4 squares right and 3 squares down."
+   },
+   "rank": 28,
+   "cum_pct": 61.4
+  },
+  {
+   "id": "add-sub-fractions",
+   "name": "Add and subtract fractions (same or different denominators)",
+   "count": 274,
+   "grades": [
+    "G2",
+    "G3",
+    "G4",
+    "G5"
+   ],
+   "by_grade": {
+    "G2": 36,
+    "G3": 58,
+    "G4": 119,
+    "G5": 61
+   },
+   "in_warmup_check": 54,
+   "flow": "Make it + See it + Write it",
+   "make_it": "fraction strips: join or take away pieces of the same size (swap for a common size first)",
+   "see_it": "bar model in equal parts, shaded parts joined or crossed out",
+   "example": {
+    "grade": "G4",
+    "lesson": "g4-decompose-a-fraction-into-a-sum-of-fractions-equations-and-drawings",
+    "slide": 9,
+    "part": "I Do 3",
+    "q": "ido-2",
+    "text": "Decompose 2 1/8 into wholes and eighths."
+   },
+   "rank": 29,
+   "cum_pct": 62.8
+  },
+  {
+   "id": "read-scales",
+   "name": "Read a scale (mass, capacity, temperature)",
+   "count": 266,
+   "grades": [
+    "K",
+    "G1",
+    "G2",
+    "G3",
+    "G4",
+    "G5"
+   ],
+   "by_grade": {
+    "K": 35,
+    "G1": 91,
+    "G2": 100,
+    "G3": 18,
+    "G4": 17,
+    "G5": 5
+   },
+   "in_warmup_check": 31,
+   "flow": "Make it + See it + Write it",
+   "make_it": "kitchen scale, measuring jug, thermometer",
+   "see_it": "the scale drawn with the needle and labeled marks",
+   "example": {
+    "grade": "G2",
+    "lesson": "g2-measure-mass-in-kilograms-and-grams",
+    "slide": 9,
+    "part": "I Do 3",
+    "q": "ido-2",
+    "text": "Write the mass. □ kg □ g"
+   },
+   "rank": 30,
+   "cum_pct": 64.2
+  },
+  {
+   "id": "bar-model-word-problem",
+   "name": "Word problems (add and subtract, multi-step) with a bar model",
+   "count": 261,
+   "grades": [
+    "K",
+    "G1",
+    "G2",
+    "G3",
+    "G4",
+    "G5"
+   ],
+   "by_grade": {
+    "K": 29,
+    "G1": 23,
+    "G2": 87,
+    "G3": 48,
+    "G4": 35,
+    "G5": 39
+   },
+   "in_warmup_check": 39,
+   "flow": "Make it + See it + Write it",
+   "make_it": "counters plus the story (\"Count out 12 counters. These are the ...\"), cube towers for each part",
+   "see_it": "bar model with whole, parts and the ? box",
+   "example": {
+    "grade": "G2",
+    "lesson": "g2-solve-two-step-word-problems-identifying-both-operations",
+    "slide": 7,
+    "part": "I Do 1",
+    "q": "ido-0",
+    "text": "28 children are on a bus. 15 get on. Then 9 get off. How many are on the bus now? Step 1: 28 + 15 = □ Step 2: □ − 9 = □"
+   },
+   "rank": 31,
+   "cum_pct": 65.5
+  },
+  {
+   "id": "missing-angles",
+   "name": "Calculate missing angles (straight line, around a point, triangle, polygon)",
+   "count": 234,
+   "grades": [
+    "G2",
+    "G4",
+    "G5"
+   ],
+   "by_grade": {
+    "G2": 1,
+    "G4": 85,
+    "G5": 148
+   },
+   "in_warmup_check": 47,
+   "flow": "Make it + See it + Write it",
+   "make_it": "paper angles torn off and put together on a line or point (folding)",
+   "see_it": "the diagram with known angles labeled and the unknown marked",
+   "example": {
+    "grade": "G5",
+    "lesson": "g5-calculate-angles",
+    "slide": 8,
+    "part": "I Do 2",
+    "q": "ido-1",
+    "text": "Find a. a = □ °"
+   },
+   "rank": 32,
+   "cum_pct": 66.7
+  },
+  {
+   "id": "measure-length",
+   "name": "Measure length (non-standard, cm, mm, m, in)",
+   "count": 225,
+   "grades": [
+    "K",
+    "G1",
+    "G2",
+    "G3",
+    "G4",
+    "G5"
+   ],
+   "by_grade": {
+    "K": 32,
+    "G1": 35,
+    "G2": 111,
+    "G3": 34,
+    "G4": 5,
+    "G5": 8
+   },
+   "in_warmup_check": 20,
+   "flow": "Make it + See it + Write it",
+   "make_it": "ruler or tape: zero at the end of the object",
+   "see_it": "picture of the object on a ruler, end lined up",
+   "example": {
+    "grade": "G2",
+    "lesson": "g2-measure-in-millimetres",
+    "slide": 9,
+    "part": "I Do 3",
+    "q": "ido-2",
+    "text": "Find the length that arrow A points to. A = □ mm"
+   },
+   "rank": 33,
+   "cum_pct": 67.9
+  },
+  {
+   "id": "shapes-3d",
+   "name": "3D shapes: name, sort, faces, edges, vertices, nets",
+   "count": 224,
+   "grades": [
+    "K",
+    "G1",
+    "G2",
+    "G4",
+    "G5"
+   ],
+   "by_grade": {
+    "K": 57,
+    "G1": 92,
+    "G2": 36,
+    "G4": 18,
+    "G5": 21
+   },
+   "in_warmup_check": 29,
+   "flow": "Make it + See it + Write it",
+   "make_it": "real solids and nets to fold",
+   "see_it": "the solid drawn with faces shaded, edges and vertices marked",
+   "example": {
+    "grade": "G1",
+    "lesson": "g1-sort-3d-shapes",
+    "slide": 8,
+    "part": "I Do 2",
+    "q": "ido-1",
+    "text": "Circle the odd one out. A B C D The odd one out is the □ ."
+   },
+   "rank": 34,
+   "cum_pct": 69.0
+  },
+  {
+   "id": "pictogram-tally",
+   "name": "Tally charts, pictograms, block diagrams, line plots",
+   "count": 223,
+   "grades": [
+    "G1",
+    "G2",
+    "G3",
+    "G4",
+    "G5"
+   ],
+   "by_grade": {
+    "G1": 103,
+    "G2": 67,
+    "G3": 18,
+    "G4": 18,
+    "G5": 17
+   },
+   "in_warmup_check": 14,
+   "flow": "Make it + See it + Write it",
+   "make_it": "cubes or counters as marks (one per item, or per key value; above a paper number line for line plots)",
+   "see_it": "the tally, pictogram or line plot drawn with the key",
+   "example": {
+    "grade": "G1",
+    "lesson": "g1-make-tally-charts",
+    "slide": 9,
+    "part": "I Do 3",
+    "q": "ido-2",
+    "text": "Count the shapes. Complete the tally chart."
+   },
+   "rank": 35,
+   "cum_pct": 70.2
+  },
+  {
+   "id": "identify-angles",
+   "name": "Identify, compare and classify angles; turns",
+   "count": 214,
+   "grades": [
+    "G2",
+    "G3",
+    "G4",
+    "G5"
+   ],
+   "by_grade": {
+    "G2": 53,
+    "G3": 66,
+    "G4": 69,
+    "G5": 26
+   },
+   "in_warmup_check": 50,
+   "flow": "Make it + See it + Write it",
+   "make_it": "paper corner (folded right angle), geostrips, turn your body",
+   "see_it": "the angle with an arc, next to a right angle corner",
+   "example": {
+    "grade": "G4",
+    "lesson": "g4-understand-and-use-degrees",
+    "slide": 7,
+    "part": "I Do 1",
+    "q": "ido-0",
+    "text": "Write how many degrees are in a full turn. A full turn = □ °"
+   },
+   "rank": 36,
+   "cum_pct": 71.3
+  },
+  {
+   "id": "compare-small",
+   "name": "Compare and order numbers to 20 (more, fewer, same, <, >)",
+   "count": 213,
+   "grades": [
+    "K",
+    "G1",
+    "G2",
+    "G3",
+    "G4",
+    "G5"
+   ],
+   "by_grade": {
+    "K": 180,
+    "G1": 22,
+    "G2": 1,
+    "G3": 7,
+    "G4": 1,
+    "G5": 2
+   },
+   "in_warmup_check": 65,
+   "flow": "Make it + See it + Write it",
+   "make_it": "two cube towers side by side, or match counters one to one",
+   "see_it": "two rows of dots lined up, extra dots circled",
+   "example": {
+    "grade": "K",
+    "lesson": "k-order-objects-and-numbers",
+    "slide": 8,
+    "part": "I Do 2",
+    "q": "ido-1",
+    "text": "Order the cube trains from greatest to smallest. □ , □ , □"
+   },
+   "rank": 37,
+   "cum_pct": 72.4
+  },
+  {
+   "id": "equal-groups",
+   "name": "Equal groups, repeated addition, correspondence (how many ways)",
+   "count": 207,
+   "grades": [
+    "K",
+    "G1",
+    "G2",
+    "G3",
+    "G4",
+    "G5"
+   ],
+   "by_grade": {
+    "K": 34,
+    "G1": 93,
+    "G2": 50,
+    "G3": 24,
+    "G4": 3,
+    "G5": 3
+   },
+   "in_warmup_check": 44,
+   "flow": "Make it + See it + Write it",
+   "make_it": "counters on plates, the same number on each plate (pairs of hats and scarves as two colors of counters)",
+   "see_it": "number line with equal jumps, or a table listing every pair",
+   "example": {
+    "grade": "G1",
+    "lesson": "g1-recognise-equal-groups",
+    "slide": 8,
+    "part": "I Do 2",
+    "q": "ido-1",
+    "text": "Complete the sentences. □ equal groups of □ □ altogether"
+   },
+   "rank": 38,
+   "cum_pct": 73.4
+  },
+  {
+   "id": "add-sub-2-digit-no-exchange",
+   "name": "Add or subtract 2-digit numbers, no exchange",
+   "count": 195,
+   "grades": [
+    "G1",
+    "G2",
+    "G3",
+    "G4",
+    "G5"
+   ],
+   "by_grade": {
+    "G1": 50,
+    "G2": 98,
+    "G3": 41,
+    "G4": 4,
+    "G5": 2
+   },
+   "in_warmup_check": 82,
+   "flow": "Make it + See it + Write it",
+   "make_it": "base ten rods and cubes, combine or take away",
+   "see_it": "place value chart, tens and ones added in their own columns",
+   "example": {
+    "grade": "G2",
+    "lesson": "g2-subtract-two-numbers-no-exchange",
+    "slide": 8,
+    "part": "I Do 2",
+    "q": "ido-1",
+    "text": "Use place value counters. Work out 652 − 340. 652 − 340 = □"
+   },
+   "rank": 39,
+   "cum_pct": 74.4
+  },
+  {
+   "id": "measure-calculation",
+   "name": "Add, subtract, multiply measures (length, mass, capacity)",
+   "count": 185,
+   "grades": [
+    "G1",
+    "G2",
+    "G3",
+    "G4",
+    "G5"
+   ],
+   "by_grade": {
+    "G1": 55,
+    "G2": 84,
+    "G3": 6,
+    "G4": 19,
+    "G5": 21
+   },
+   "in_warmup_check": 33,
+   "flow": "Make it + See it + Write it",
+   "make_it": "ruler, jug or scale for the two amounts, put together or take away",
+   "see_it": "bar model with the units written on each part",
+   "example": {
+    "grade": "G2",
+    "lesson": "g2-add-lengths",
+    "slide": 9,
+    "part": "I Do 3",
+    "q": "ido-2",
+    "text": "A mat is 45 cm long. A rug is 63 cm long. Find the total length. 45 cm + 63 cm = □ cm ___ cm = □ m and □ cm"
+   },
+   "rank": 40,
+   "cum_pct": 75.4
+  },
+  {
+   "id": "equivalent-fractions",
+   "name": "Equivalent fractions and simplifying",
+   "count": 183,
+   "grades": [
+    "G1",
+    "G2",
+    "G3",
+    "G4",
+    "G5"
+   ],
+   "by_grade": {
+    "G1": 17,
+    "G2": 36,
+    "G3": 36,
+    "G4": 57,
+    "G5": 37
+   },
+   "in_warmup_check": 13,
+   "flow": "Make it + See it + Write it",
+   "make_it": "fraction strips (halves to twelfths) lined up under each other",
+   "see_it": "stacked bars or number lines with equal lengths shaded",
+   "example": {
+    "grade": "G4",
+    "lesson": "g4-recognise-equivalent-fractions",
+    "slide": 8,
+    "part": "I Do 2",
+    "q": "ido-1",
+    "text": "Is 3/5 equivalent to 12/20 ? Circle Yes or No."
+   },
+   "rank": 41,
+   "cum_pct": 76.3
+  },
+  {
+   "id": "column-subtract",
+   "name": "Column subtraction, 3 or more digits",
+   "count": 179,
+   "grades": [
+    "G2",
+    "G3",
+    "G4",
+    "G5"
+   ],
+   "by_grade": {
+    "G2": 3,
+    "G3": 68,
+    "G4": 72,
+    "G5": 36
+   },
+   "in_warmup_check": 126,
+   "flow": "Make it + See it + Write it",
+   "make_it": "place value counters, exchange 1 for 10 to the right, then take away",
+   "see_it": "column method with the exchange marked",
+   "example": {
+    "grade": "G4",
+    "lesson": "g4-subtract-whole-numbers-with-more-than-four-digits",
+    "slide": 8,
+    "part": "I Do 2",
+    "q": "ido-1",
+    "text": "Find 31,534 − 3,274. Line up the ones first."
+   },
+   "rank": 42,
+   "cum_pct": 77.2
+  },
+  {
+   "id": "add-2-digit-exchange",
+   "name": "Add within 1,000 with an exchange (across 10 or 100)",
+   "count": 172,
+   "grades": [
+    "G1",
+    "G2",
+    "G3",
+    "G4",
+    "G5"
+   ],
+   "by_grade": {
+    "G1": 19,
+    "G2": 118,
+    "G3": 27,
+    "G4": 7,
+    "G5": 1
+   },
+   "in_warmup_check": 72,
+   "flow": "Make it + See it + Write it",
+   "make_it": "base ten: combine, trade 10 ones for 1 ten",
+   "see_it": "place value chart with the exchange arrow (or number line jumps)",
+   "example": {
+    "grade": "G2",
+    "lesson": "g2-add-1s-across-a-10",
+    "slide": 9,
+    "part": "We Do 1",
+    "q": "wedo-0",
+    "text": "36 + 8. Fill the ten first. 36 + 4 = □ 40 + 4 = □"
+   },
+   "rank": 43,
+   "cum_pct": 78.1
+  },
+  {
+   "id": "multiply-by-1-digit",
+   "name": "Multiply up to 4 digits by 1 digit",
+   "count": 170,
+   "grades": [
+    "G2",
+    "G3",
+    "G4",
+    "G5"
+   ],
+   "by_grade": {
+    "G2": 31,
+    "G3": 74,
+    "G4": 40,
+    "G5": 25
+   },
+   "in_warmup_check": 52,
+   "flow": "Make it + See it + Write it",
+   "make_it": "place value counters in n equal rows, then exchange",
+   "see_it": "grid / area model and the short multiplication",
+   "example": {
+    "grade": "G3",
+    "lesson": "g3-multiply-a-3-digit-number-by-a-1-digit-number",
+    "slide": 8,
+    "part": "I Do 2",
+    "q": "ido-1",
+    "text": "Work out 251 × 3. Use the column method."
+   },
+   "rank": 44,
+   "cum_pct": 79.0
+  },
+  {
+   "id": "subtract-2-digit-exchange",
+   "name": "Subtract within 1,000 with an exchange",
+   "count": 168,
+   "grades": [
+    "G1",
+    "G2",
+    "G3",
+    "G4",
+    "G5"
+   ],
+   "by_grade": {
+    "G1": 32,
+    "G2": 103,
+    "G3": 24,
+    "G4": 5,
+    "G5": 4
+   },
+   "in_warmup_check": 74,
+   "flow": "Make it + See it + Write it",
+   "make_it": "base ten: break 1 ten into 10 ones, then take away",
+   "see_it": "place value chart with the broken ten and the crossed-out ones",
+   "example": {
+    "grade": "G2",
+    "lesson": "g2-subtract-two-numbers-across-a-100",
+    "slide": 9,
+    "part": "I Do 3",
+    "q": "ido-2",
+    "text": "Tiny says 627 − 354 = 373. Is Tiny right? Circle Yes or No. Yes / No 627 − 354 = □"
+   },
+   "rank": 45,
+   "cum_pct": 79.8
+  },
+  {
+   "id": "position-direction",
+   "name": "Position, direction and turns (left, right, above, quarter turn)",
+   "count": 166,
+   "grades": [
+    "K",
+    "G1",
+    "G2",
+    "G3",
+    "G4",
+    "G5"
+   ],
+   "by_grade": {
+    "K": 88,
+    "G1": 72,
+    "G2": 2,
+    "G3": 1,
+    "G4": 1,
+    "G5": 2
+   },
+   "in_warmup_check": 21,
+   "flow": "Make it + See it + Write it",
+   "make_it": "toy or counter moved on a mat, children turn",
+   "see_it": "grid or picture with the move drawn as arrows",
+   "example": {
+    "grade": "K",
+    "lesson": "k-describe-position-above-and-below",
+    "slide": 9,
+    "part": "We Do 1",
+    "q": "wedo-0",
+    "text": "The blue cube is □ the red cube. Circle the word. above below"
+   },
+   "rank": 46,
+   "cum_pct": 80.7
+  },
+  {
+   "id": "compare-fractions",
+   "name": "Compare and order fractions",
+   "count": 165,
+   "grades": [
+    "G2",
+    "G3",
+    "G4",
+    "G5"
+   ],
+   "by_grade": {
+    "G2": 34,
+    "G3": 25,
+    "G4": 69,
+    "G5": 37
+   },
+   "in_warmup_check": 30,
+   "flow": "Make it + See it + Write it",
+   "make_it": "fraction strips side by side from the same start",
+   "see_it": "bars aligned with the longer shaded part marked",
+   "example": {
+    "grade": "G4",
+    "lesson": "g4-order-fractions-less-than-1",
+    "slide": 8,
+    "part": "I Do 2",
+    "q": "ido-1",
+    "text": "Order 5/9 , 5/7 , 5/12 . Start with the greatest."
+   },
+   "rank": 47,
+   "cum_pct": 81.5
+  },
+  {
+   "id": "add-sub-mixed",
+   "name": "Add and subtract mixed numbers",
+   "count": 162,
+   "grades": [
+    "G3",
+    "G4",
+    "G5"
+   ],
+   "by_grade": {
+    "G3": 35,
+    "G4": 90,
+    "G5": 37
+   },
+   "in_warmup_check": 9,
+   "flow": "Make it + See it + Write it",
+   "make_it": "fraction circles: wholes and parts in separate piles, exchange a whole when needed",
+   "see_it": "number line jumps (wholes then parts) or bar model",
+   "example": {
+    "grade": "G4",
+    "lesson": "g4-subtract-from-a-mixed-number-breaking-the-whole",
+    "slide": 9,
+    "part": "I Do 3",
+    "q": "ido-2",
+    "text": "Find 3 1/6 − 5/6 ."
+   },
+   "rank": 48,
+   "cum_pct": 82.4
+  },
+  {
+   "id": "ratio-proportion",
+   "name": "Ratio, proportion, scale and recipes",
+   "count": 162,
+   "grades": [
+    "G4",
+    "G5"
+   ],
+   "by_grade": {
+    "G4": 1,
+    "G5": 161
+   },
+   "in_warmup_check": 10,
+   "flow": "Make it + See it + Write it",
+   "make_it": "two-color counters in repeated groups",
+   "see_it": "ratio table or bar model with the groups",
+   "example": {
+    "grade": "G5",
+    "lesson": "g5-use-scale-factors",
+    "slide": 8,
+    "part": "I Do 2",
+    "q": "ido-1",
+    "text": "Shape P is enlarged to make shape Q. Find the scale factor. The scale factor is □"
+   },
+   "rank": 49,
+   "cum_pct": 83.2
+  },
+  {
+   "id": "column-add",
+   "name": "Column addition, 3 or more digits",
+   "count": 159,
+   "grades": [
+    "G2",
+    "G3",
+    "G4",
+    "G5"
+   ],
+   "by_grade": {
+    "G2": 2,
+    "G3": 66,
+    "G4": 62,
+    "G5": 29
+   },
+   "in_warmup_check": 107,
+   "flow": "Make it + See it + Write it",
+   "make_it": "place value counters on a Th H T O mat, exchange 10 for 1 to the left",
+   "see_it": "column method with exchange digit and matching counters chart",
+   "example": {
+    "grade": "G3",
+    "lesson": "g3-add-two-4-digit-numbers-one-exchange",
+    "slide": 8,
+    "part": "I Do 2",
+    "q": "ido-1",
+    "text": "Work out 125 + 346."
+   },
+   "rank": 50,
+   "cum_pct": 84.0
+  },
+  {
+   "id": "place-value-large",
+   "name": "Place value to 10,000,000 (read, write, digit value)",
+   "count": 156,
+   "grades": [
+    "G4",
+    "G5"
+   ],
+   "by_grade": {
+    "G4": 90,
+    "G5": 66
+   },
+   "in_warmup_check": 22,
+   "flow": "Make it + See it + Write it",
+   "make_it": "place value counters on a millions to ones mat (one column at a time)",
+   "see_it": "place value chart with comma groups and the digit's column shaded",
+   "example": {
+    "grade": "G4",
+    "lesson": "g4-numbers-to-100000",
+    "slide": 9,
+    "part": "We Do 1",
+    "q": "wedo-0",
+    "text": "What number is shown? 2 ten thousands, 1 thousand, 3 hundreds, 1 ten, 4 ones is □ ."
+   },
+   "rank": 51,
+   "cum_pct": 84.8
+  },
+  {
+   "id": "doubles-halves",
+   "name": "Doubles, near doubles, halving, odd and even",
+   "count": 154,
+   "grades": [
+    "K",
+    "G1",
+    "G2",
+    "G3",
+    "G4",
+    "G5"
+   ],
+   "by_grade": {
+    "K": 56,
+    "G1": 39,
+    "G2": 44,
+    "G3": 3,
+    "G4": 2,
+    "G5": 10
+   },
+   "in_warmup_check": 37,
+   "flow": "Make it + See it + Write it",
+   "make_it": "counters on both sides of a mirror line; counters lined up in pairs",
+   "see_it": "double ten frame or two equal bars; dots in pairs with the odd one circled",
+   "example": {
+    "grade": "K",
+    "lesson": "k-doubles",
+    "slide": 9,
+    "part": "We Do 1",
+    "q": "wedo-0",
+    "text": "Complete the sentence. Double 2 is □ ."
+   },
+   "rank": 52,
+   "cum_pct": 85.6
+  },
+  {
+   "id": "teen-numbers",
+   "name": "Numbers 10 to 20 as ten and ones",
+   "count": 151,
+   "grades": [
+    "K",
+    "G1",
+    "G2",
+    "G3"
+   ],
+   "by_grade": {
+    "K": 117,
+    "G1": 32,
+    "G2": 1,
+    "G3": 1
+   },
+   "in_warmup_check": 36,
+   "flow": "Make it + See it + Write it",
+   "make_it": "two ten frames and counters (fill one frame first)",
+   "see_it": "two ten frames drawn, full ten and the ones",
+   "example": {
+    "grade": "K",
+    "lesson": "k-understand-10",
+    "slide": 10,
+    "part": "We Do 1",
+    "q": "wedo-0",
+    "text": "Is the ten frame full? How many? Yes. The ten frame is full. There are □ ."
+   },
+   "rank": 53,
+   "cum_pct": 86.4
+  },
+  {
+   "id": "add-sub-decimals",
+   "name": "Add and subtract decimals",
+   "count": 151,
+   "grades": [
+    "G3",
+    "G4",
+    "G5"
+   ],
+   "by_grade": {
+    "G3": 1,
+    "G4": 127,
+    "G5": 23
+   },
+   "in_warmup_check": 18,
+   "flow": "Make it + See it + Write it",
+   "make_it": "decimal place value counters (1, 0.1, 0.01), exchange 10 for 1",
+   "see_it": "column method lined up at the point, or number line jumps",
+   "example": {
+    "grade": "G4",
+    "lesson": "g4-use-known-facts-to-add-and-subtract-decimals-within-1",
+    "slide": 7,
+    "part": "I Do 1",
+    "q": "ido-0",
+    "text": "I know 3 + 4 = 7. Use it to add. 3 tenths + 4 tenths = □ tenths 0.3 + 0.4 = □"
+   },
+   "rank": 54,
+   "cum_pct": 87.2
+  },
+  {
+   "id": "share-group-divide",
+   "name": "Share and group (early division)",
+   "count": 149,
+   "grades": [
+    "K",
+    "G1",
+    "G2",
+    "G4",
+    "G5"
+   ],
+   "by_grade": {
+    "K": 32,
+    "G1": 91,
+    "G2": 20,
+    "G4": 4,
+    "G5": 2
+   },
+   "in_warmup_check": 23,
+   "flow": "Make it + See it + Write it",
+   "make_it": "counters dealt one at a time onto plates, or put into groups of n",
+   "see_it": "bar split into equal parts with the number in each",
+   "example": {
+    "grade": "G1",
+    "lesson": "g1-make-equal-groups-sharing",
+    "slide": 7,
+    "part": "I Do 1",
+    "q": "ido-0",
+    "text": "Share 15 counters onto 3 plates. There are □ in each group. 15 ÷ 3 = □"
+   },
+   "rank": 55,
+   "cum_pct": 87.9
+  },
+  {
+   "id": "equation-balance",
+   "name": "Missing numbers and equations (balance)",
+   "count": 145,
+   "grades": [
+    "K",
+    "G1",
+    "G4",
+    "G5"
+   ],
+   "by_grade": {
+    "K": 13,
+    "G1": 31,
+    "G4": 21,
+    "G5": 80
+   },
+   "in_warmup_check": 15,
+   "flow": "Make it + See it + Write it",
+   "make_it": "cube balance (pan balance with cubes, a bag for the unknown)",
+   "see_it": "balance picture, then bar model with the unknown",
+   "example": {
+    "grade": "G5",
+    "lesson": "g5-solve-problems-with-two-unknowns",
+    "slide": 7,
+    "part": "I Do 1",
+    "q": "ido-0",
+    "text": "a + b = 30. a is 4 more than b. Find a and b. 30 − 4 = □ b = □ a = □"
+   },
+   "rank": 56,
+   "cum_pct": 88.7
+  },
+  {
+   "id": "mixed-improper",
+   "name": "Mixed numbers and improper fractions (convert, partition, compare)",
+   "count": 144,
+   "grades": [
+    "G3",
+    "G4",
+    "G5"
+   ],
+   "by_grade": {
+    "G3": 91,
+    "G4": 48,
+    "G5": 5
+   },
+   "in_warmup_check": 25,
+   "flow": "Make it + See it + Write it",
+   "make_it": "fraction circles or strips: whole ones and the extra parts",
+   "see_it": "wholes shaded plus the part, counted in parts",
+   "example": {
+    "grade": "G3",
+    "lesson": "g3-understand-improper-fractions",
+    "slide": 7,
+    "part": "I Do 1",
+    "q": "ido-0",
+    "text": "Find how many wholes."
+   },
+   "rank": 57,
+   "cum_pct": 89.4
+  },
+  {
+   "id": "expressions-order-ops",
+   "name": "Expressions, order of operations, formulae, substitution",
+   "count": 143,
+   "grades": [
+    "G3",
+    "G4",
+    "G5"
+   ],
+   "by_grade": {
+    "G3": 2,
+    "G4": 4,
+    "G5": 137
+   },
+   "in_warmup_check": 19,
+   "flow": "Make it + See it + Write it",
+   "make_it": "cubes in cups (a cup for the letter), groups for each step",
+   "see_it": "the expression with brackets and the step order marked",
+   "example": {
+    "grade": "G5",
+    "lesson": "g5-write-and-interpret-numerical-expressions-words-to-expressions-expressions-to-words",
+    "slide": 8,
+    "part": "I Do 2",
+    "q": "ido-1",
+    "text": "How does 3 × (18,932 + 921) compare with 18,932 + 921? Do not work it out. It is □ times as large."
+   },
+   "rank": 58,
+   "cum_pct": 90.1
+  },
+  {
+   "id": "add-within-20",
+   "name": "Add within 20 (count all, count on, add more)",
+   "count": 138,
+   "grades": [
+    "K",
+    "G1",
+    "G2",
+    "G3",
+    "G4",
+    "G5"
+   ],
+   "by_grade": {
+    "K": 87,
+    "G1": 28,
+    "G2": 10,
+    "G3": 7,
+    "G4": 3,
+    "G5": 3
+   },
+   "in_warmup_check": 41,
+   "flow": "Make it + See it + Write it",
+   "make_it": "counters on ten frames, then count on",
+   "see_it": "number track with the jumps, or dot picture of both parts",
+   "example": {
+    "grade": "K",
+    "lesson": "k-addition-problems",
+    "slide": 7,
+    "part": "I Do 1",
+    "q": "ido-0",
+    "text": "Kim has 2 stickers. Ron has 4. How many in all? □ + □ = □ stickers"
+   },
+   "rank": 59,
+   "cum_pct": 90.8
+  },
+  {
+   "id": "shape-patterns",
+   "name": "Shape patterns, growing patterns, composing shapes",
+   "count": 138,
+   "grades": [
+    "K",
+    "G1",
+    "G3",
+    "G4"
+   ],
+   "by_grade": {
+    "K": 35,
+    "G1": 53,
+    "G3": 16,
+    "G4": 34
+   },
+   "in_warmup_check": 5,
+   "flow": "Make it + See it + Write it",
+   "make_it": "pattern blocks, paper shapes or cubes laid out",
+   "see_it": "pattern with the repeating unit circled, or big shape with the small shapes outlined",
+   "example": {
+    "grade": "G1",
+    "lesson": "g1-shape-patterns-with-turns",
+    "slide": 8,
+    "part": "I Do 2",
+    "q": "ido-1",
+    "text": "Kim says: “A quarter turn counterclockwise each time.” Mo says: “A three-quarter turn clockwise each time.” Circle who is right. a) Kim b) Mo c) both"
+   },
+   "rank": 60,
+   "cum_pct": 91.5
+  },
+  {
+   "id": "fraction-number-line",
+   "name": "Fractions on a number line, count in fractions",
+   "count": 136,
+   "grades": [
+    "G1",
+    "G2",
+    "G3"
+   ],
+   "by_grade": {
+    "G1": 16,
+    "G2": 50,
+    "G3": 70
+   },
+   "in_warmup_check": 2,
+   "flow": "Make it + See it + Write it",
+   "make_it": "fraction strips laid under a paper number line, counter on the point",
+   "see_it": "number line split into equal parts, fractions marked",
+   "example": {
+    "grade": "G3",
+    "lesson": "g3-tenths-on-a-number-line",
+    "slide": 8,
+    "part": "I Do 2",
+    "q": "ido-1",
+    "text": "Complete the number line."
+   },
+   "rank": 61,
+   "cum_pct": 92.2
+  },
+  {
+   "id": "function-machine-rule",
+   "name": "Rules, function machines, number patterns, sequences",
+   "count": 135,
+   "grades": [
+    "K",
+    "G1",
+    "G2",
+    "G3",
+    "G4",
+    "G5"
+   ],
+   "by_grade": {
+    "K": 2,
+    "G1": 1,
+    "G2": 5,
+    "G3": 20,
+    "G4": 17,
+    "G5": 90
+   },
+   "in_warmup_check": 16,
+   "flow": "Make it + See it + Write it",
+   "make_it": "cubes into an IN/OUT box with the rule card",
+   "see_it": "input-output table with the rule arrow",
+   "example": {
+    "grade": "G5",
+    "lesson": "g5-generate-two-sequences-using-two-different-rules",
+    "slide": 8,
+    "part": "I Do 2",
+    "q": "ido-1",
+    "text": "Two rules. Both start at 0. Fill in both patterns."
+   },
+   "rank": 62,
+   "cum_pct": 92.9
+  },
+  {
+   "id": "negative-numbers",
+   "name": "Negative numbers (count through zero, compare, add, subtract)",
+   "count": 131,
+   "grades": [
+    "G4",
+    "G5"
+   ],
+   "by_grade": {
+    "G4": 71,
+    "G5": 60
+   },
+   "in_warmup_check": 12,
+   "flow": "Make it + See it + Write it",
+   "make_it": "vertical thermometer strip with a clip, or two-color counters as zero pairs",
+   "see_it": "vertical number line through 0 with the jumps",
+   "example": {
+    "grade": "G4",
+    "lesson": "g4-understand-negative-numbers",
+    "slide": 8,
+    "part": "I Do 2",
+    "q": "ido-1",
+    "text": "Write the missing numbers."
+   },
+   "rank": 63,
+   "cum_pct": 93.6
+  },
+  {
+   "id": "fraction-times-whole",
+   "name": "Multiply fractions (by a whole number or by a fraction)",
+   "count": 116,
+   "grades": [
+    "G4",
+    "G5"
+   ],
+   "by_grade": {
+    "G4": 53,
+    "G5": 63
+   },
+   "in_warmup_check": 12,
+   "flow": "Make it + See it + Write it",
+   "make_it": "fraction strips (n copies of the fraction); paper folded one way then the other for fraction x fraction",
+   "see_it": "bar model with n equal fraction groups, or area model shaded both ways",
+   "example": {
+    "grade": "G5",
+    "lesson": "g5-multiply-fractions-by-integers",
+    "slide": 7,
+    "part": "I Do 1",
+    "q": "ido-0",
+    "text": "Find 2/5 × 4. Use the bars. Write the answer 2 ways."
+   },
+   "rank": 64,
+   "cum_pct": 94.2
+  },
+  {
+   "id": "volume",
+   "name": "Volume with cubes (cuboids, compound solids)",
+   "count": 115,
+   "grades": [
+    "G1",
+    "G4",
+    "G5"
+   ],
+   "by_grade": {
+    "G1": 1,
+    "G4": 52,
+    "G5": 62
+   },
+   "in_warmup_check": 14,
+   "flow": "Make it + See it + Write it",
+   "make_it": "centimeter or interlocking cubes built into the solid",
+   "see_it": "layers of the cuboid drawn on isometric dots",
+   "example": {
+    "grade": "G5",
+    "lesson": "g5-volume-of-a-cuboid",
+    "slide": 9,
+    "part": "I Do 3",
+    "q": "ido-2",
+    "text": "The volume is 60 m³. The base is 5 m by 3 m. Find the height. 5 × 3 × □ = 60"
+   },
+   "rank": 65,
+   "cum_pct": 94.8
+  },
+  {
+   "id": "multiply-by-2-digit",
+   "name": "Multiply by a 2-digit number (area model, long multiplication)",
+   "count": 105,
+   "grades": [
+    "G4",
+    "G5"
+   ],
+   "by_grade": {
+    "G4": 76,
+    "G5": 29
+   },
+   "in_warmup_check": 8,
+   "flow": "Make it + See it + Write it",
+   "make_it": "base ten flats, rods and cubes in a rectangle (place value counters when big)",
+   "see_it": "area model split by place value, then the column method",
+   "example": {
+    "grade": "G4",
+    "lesson": "g4-multiply-a-4-digit-number-by-a-2-digit-number",
+    "slide": 9,
+    "part": "I Do 3",
+    "q": "ido-2",
+    "text": "Estimate first: 6,000 × 30 = 180,000. 6,324 × 33 ="
+   },
+   "rank": 66,
+   "cum_pct": 95.3
+  },
+  {
+   "id": "subtract-within-20",
+   "name": "Subtract within 20 (take away, count back, difference)",
+   "count": 97,
+   "grades": [
+    "K",
+    "G1",
+    "G5"
+   ],
+   "by_grade": {
+    "K": 93,
+    "G1": 3,
+    "G5": 1
+   },
+   "in_warmup_check": 14,
+   "flow": "Make it + See it + Write it",
+   "make_it": "counters, cross out or remove the ones taken away",
+   "see_it": "counters crossed out, or number line jumping back",
+   "example": {
+    "grade": "K",
+    "lesson": "k-add-and-subtract-within-5-written-vertically-column-form",
+    "slide": 13,
+    "part": "We Do 4",
+    "q": "wedo-3",
+    "text": "Circle the column that shows 4 − 3."
+   },
+   "rank": 67,
+   "cum_pct": 95.8
+  },
+  {
+   "id": "mult-div-decimals",
+   "name": "Multiply and divide decimals",
+   "count": 96,
+   "grades": [
+    "G4",
+    "G5"
+   ],
+   "by_grade": {
+    "G4": 14,
+    "G5": 82
+   },
+   "in_warmup_check": 4,
+   "flow": "Make it + See it + Write it",
+   "make_it": "decimal place value counters in equal rows or shared into groups",
+   "see_it": "place value chart groups, or area model with decimals",
+   "example": {
+    "grade": "G5",
+    "lesson": "g5-multiply-decimals-by-integers",
+    "slide": 8,
+    "part": "I Do 2",
+    "q": "ido-1",
+    "text": "Work out 2.4 × 3. 2.4 × 3 = □"
+   },
+   "rank": 68,
+   "cum_pct": 96.3
+  },
+  {
+   "id": "symmetry",
+   "name": "Lines of symmetry and symmetric figures",
+   "count": 93,
+   "grades": [
+    "G1",
+    "G3",
+    "G4",
+    "G5"
+   ],
+   "by_grade": {
+    "G1": 32,
+    "G3": 37,
+    "G4": 21,
+    "G5": 3
+   },
+   "in_warmup_check": 10,
+   "flow": "Make it + See it + Write it",
+   "make_it": "paper folded on the line, mirror",
+   "see_it": "the shape with the dotted fold line, halves matching",
+   "example": {
+    "grade": "G3",
+    "lesson": "g3-lines-of-symmetry",
+    "slide": 8,
+    "part": "I Do 2",
+    "q": "ido-1",
+    "text": "Is the dashed line a line of symmetry? Circle Yes or No. Yes No"
+   },
+   "rank": 69,
+   "cum_pct": 96.8
+  },
+  {
+   "id": "tables-data",
+   "name": "Tables and two-way tables",
+   "count": 92,
+   "grades": [
+    "K",
+    "G1",
+    "G2",
+    "G4"
+   ],
+   "by_grade": {
+    "K": 1,
+    "G1": 18,
+    "G2": 38,
+    "G4": 35
+   },
+   "in_warmup_check": 8,
+   "flow": "Make it + See it + Write it",
+   "make_it": "counters sorted into a table drawn on paper",
+   "see_it": "the table with the needed row and column highlighted",
+   "example": {
+    "grade": "G2",
+    "lesson": "g2-two-way-tables",
+    "slide": 8,
+    "part": "I Do 2",
+    "q": "ido-1",
+    "text": "Find the total for Swim."
+   },
+   "rank": 70,
+   "cum_pct": 97.3
+  },
+  {
+   "id": "bar-chart",
+   "name": "Bar charts and the mean (cube towers)",
+   "count": 89,
+   "grades": [
+    "G2",
+    "G3",
+    "G5"
+   ],
+   "by_grade": {
+    "G2": 34,
+    "G3": 14,
+    "G5": 41
+   },
+   "in_warmup_check": 9,
+   "flow": "Make it + See it + Write it",
+   "make_it": "cube towers on a labeled strip, one tower per bar; level the towers for the mean",
+   "see_it": "bar chart with the scale and the bar read across",
+   "example": {
+    "grade": "G5",
+    "lesson": "g5-the-mean",
+    "slide": 8,
+    "part": "I Do 2",
+    "q": "ido-1",
+    "text": "Find the mean of 3, 9, 6 and 10."
+   },
+   "rank": 71,
+   "cum_pct": 97.7
+  },
+  {
+   "id": "line-graph",
+   "name": "Line graphs",
+   "count": 81,
+   "grades": [
+    "G3",
+    "G4",
+    "G5"
+   ],
+   "by_grade": {
+    "G3": 32,
+    "G4": 33,
+    "G5": 16
+   },
+   "in_warmup_check": 1,
+   "flow": "Make it + See it + Write it",
+   "make_it": "cubes stacked at each time, then a string across the tops",
+   "see_it": "line graph with the reading line from the axis",
+   "example": {
+    "grade": "G4",
+    "lesson": "g4-draw-line-graphs",
+    "slide": 9,
+    "part": "We Do 1",
+    "q": "wedo-0",
+    "text": "1. Graph the data. 2. Write a title on each axis."
+   },
+   "rank": 72,
+   "cum_pct": 98.1
+  },
+  {
+   "id": "times-as-many",
+   "name": "Times as many, scaling, multiplicative comparison",
+   "count": 77,
+   "grades": [
+    "G2",
+    "G4",
+    "G5"
+   ],
+   "by_grade": {
+    "G2": 17,
+    "G4": 39,
+    "G5": 21
+   },
+   "in_warmup_check": 8,
+   "flow": "Make it + See it + Write it",
+   "make_it": "cube towers: one tower, then n towers of the same",
+   "see_it": "comparison bar model (1 bar and n equal bars)",
+   "example": {
+    "grade": "G4",
+    "lesson": "g4-multiplicative-comparison-word-problems-how-many-times-as-many-unknown-multiplier",
+    "slide": 7,
+    "part": "I Do 1",
+    "q": "ido-0",
+    "text": "Red ribbon: 6 inches. Blue ribbon: 18 inches. How many times as long is the blue ribbon? 18 = n × 6, n = 18 ÷ 6 = □"
+   },
+   "rank": 73,
+   "cum_pct": 98.5
+  },
+  {
+   "id": "make-10-to-add",
+   "name": "Add and subtract across 10 (make 10, back to 10)",
+   "count": 74,
+   "grades": [
+    "K",
+    "G1",
+    "G2",
+    "G3",
+    "G4"
+   ],
+   "by_grade": {
+    "K": 1,
+    "G1": 67,
+    "G2": 2,
+    "G3": 3,
+    "G4": 1
+   },
+   "in_warmup_check": 11,
+   "flow": "Make it + See it + Write it",
+   "make_it": "two ten frames and counters: fill (or empty) to 10 first, then the rest",
+   "see_it": "number line: jump to 10, then the rest",
+   "example": {
+    "grade": "G1",
+    "lesson": "g1-subtract-from-a-10",
+    "slide": 7,
+    "part": "I Do 1",
+    "q": "ido-0",
+    "text": "Use the ten frames. Use 10 − 4 to work out 20 − 4. 10 − 4 = □ 20 − 4 = □"
+   },
+   "rank": 74,
+   "cum_pct": 98.9
+  },
+  {
+   "id": "divide-fractions",
+   "name": "Divide fractions and wholes (fractions as division)",
+   "count": 71,
+   "grades": [
+    "G5"
+   ],
+   "by_grade": {
+    "G5": 71
+   },
+   "in_warmup_check": 2,
+   "flow": "Make it + See it + Write it",
+   "make_it": "paper strips cut into equal parts / counters shared",
+   "see_it": "bar split into the divisor, one part shaded",
+   "example": {
+    "grade": "G5",
+    "lesson": "g5-fractions-as-division",
+    "slide": 7,
+    "part": "I Do 1",
+    "q": "ido-0",
+    "text": "Share 3 pizzas between 4 children. Each child gets 1 slice of each pizza. 3 ÷ 4 = / of a pizza"
+   },
+   "rank": 75,
+   "cum_pct": 99.3
+  },
+  {
+   "id": "roman-numerals",
+   "name": "Roman numerals",
+   "count": 57,
+   "grades": [
+    "G2",
+    "G3",
+    "G4"
+   ],
+   "by_grade": {
+    "G2": 18,
+    "G3": 21,
+    "G4": 18
+   },
+   "in_warmup_check": 7,
+   "flow": "Make it + See it + Write it",
+   "make_it": "straws or craft sticks laid as I, V, X (L, C, D, M cards)",
+   "see_it": "numeral split into parts with each part's value under it",
+   "example": {
+    "grade": "G3",
+    "lesson": "g3-roman-numerals",
+    "slide": 9,
+    "part": "I Do 3",
+    "q": "ido-2",
+    "text": "Write 94 in Roman numerals. 90 = □ 4 = □ 94 = □"
+   },
+   "rank": 76,
+   "cum_pct": 99.6
+  },
+  {
+   "id": "pie-chart",
+   "name": "Pie charts",
+   "count": 47,
+   "grades": [
+    "G5"
+   ],
+   "by_grade": {
+    "G5": 47
+   },
+   "in_warmup_check": 1,
+   "flow": "Make it + See it + Write it",
+   "make_it": "fraction circles (halves, quarters, tenths)",
+   "see_it": "pie chart with each sector's fraction or percent",
+   "example": {
+    "grade": "G5",
+    "lesson": "g5-read-and-interpret-pie-charts",
+    "slide": 8,
+    "part": "I Do 2",
+    "q": "ido-1",
+    "text": "30 children chose a color. How many chose blue? 3/5 of 30 = □"
+   },
+   "rank": 77,
+   "cum_pct": 99.8
+  },
+  {
+   "id": "measure-angles",
+   "name": "Measure and draw angles with a protractor",
+   "count": 37,
+   "grades": [
+    "G4",
+    "G5"
+   ],
+   "by_grade": {
+    "G4": 36,
+    "G5": 1
+   },
+   "in_warmup_check": 3,
+   "flow": "Make it + See it + Write it",
+   "make_it": "protractor and ruler",
+   "see_it": "protractor on the angle, 0 line on one arm, reading circled",
+   "example": {
+    "grade": "G4",
+    "lesson": "g4-measure-angles-up-to-180",
+    "slide": 9,
+    "part": "I Do 3",
+    "q": "ido-2",
+    "text": "Annie says: “The angle is 30°.” Is Annie right? Explain. Yes No The angle is □ °. I know because □ ."
+   },
+   "rank": 78,
+   "cum_pct": 100.0
+  }
+ ]
+}

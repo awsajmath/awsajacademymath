@@ -1,0 +1,388 @@
+{
+ "warm-0": {
+  "goal": "We find: 5 × 4 = ?",
+  "steps": [
+   "5 × 4 is 4 groups of 5.",
+   "Count in 5s, 4 times: 5, 10, 15, 20.",
+   "That is 4 jumps.",
+   "So 5 × 4 = 20."
+  ],
+  "why": "4 jumps of 5 land on 20.",
+  "say": [
+   "4 groups of 5.",
+   "5, 10, 15, 20.",
+   "5 × 4 = 20."
+  ],
+  "answer": "5 × 4 is 20."
+ },
+ "warm-1": {
+  "goal": "We find: how much money, 50 dh, 25 dh, 5 dh.",
+  "steps": [
+   "Start with the biggest coin: 50.",
+   "Count on 25: 75.",
+   "Count on 5: 80.",
+   "So the money is 80 dirhams."
+  ],
+  "why": "50 + 25 + 5 = 80.",
+  "say": [
+   "I start with the greatest coin.",
+   "50, 75, 80.",
+   "There are 80 dirhams."
+  ],
+  "answer": "There are 80 dirhams."
+ },
+ "warm-2": {
+  "goal": "We find: 6 hundreds, 0 tens, 4 ones = ?",
+  "steps": [
+   "Hundreds: 6.",
+   "Tens: 0. The 0 holds the tens place.",
+   "Ones: 4.",
+   "So 6 hundreds, 0 tens, 4 ones = 604."
+  ],
+  "why": "The 0 keeps the 6 in the hundreds place: 600 + 4 = 604.",
+  "say": [
+   "0 holds the tens place.",
+   "6 hundreds, 0 tens, 4 ones.",
+   "That is 604."
+  ],
+  "answer": "The number is 604."
+ },
+ "warm-3": {
+  "goal": "We decide: which is greater, 1/3 or 1/5.",
+  "steps": [
+   "Look at 2 bars the same size.",
+   "1/3 is 1 of 3 equal parts.",
+   "1/5 is 1 of 5 equal parts.",
+   "Fewer parts means bigger parts.",
+   "So 1/3 is greater. Circle 1/3."
+  ],
+  "why": "The bar cut into 3 has bigger parts than the bar cut into 5.",
+  "say": [
+   "More parts means smaller parts.",
+   "1 third is greater than 1 fifth."
+  ],
+  "answer": "1/3 is greater."
+ },
+ "pre-0": {
+  "goal": "We find: 10 = 6 + ?",
+  "steps": [
+   "The whole is 10. One part is 6.",
+   "Count on from 6 to 10: 7, 8, 9, 10. That is 4.",
+   "So 10 = 6 + 4."
+  ],
+  "why": "6 and 4 make 10.",
+  "say": [
+   "The whole is 10.",
+   "One part is 6.",
+   "The other part is 4."
+  ],
+  "answer": "The other part is 4."
+ },
+ "pre-1": {
+  "goal": "We find: what fraction is shaded, 2 of 5 equal parts.",
+  "steps": [
+   "Count all the equal parts: 5. That is the bottom number.",
+   "Count the shaded parts: 2. That is the top number.",
+   "So 2/5 is shaded."
+  ],
+  "why": "2 of 5 equal parts are shaded. That is 2 fifths.",
+  "say": [
+   "The bottom number is all parts.",
+   "The top number is shaded parts.",
+   "It is 2 fifths."
+  ],
+  "answer": "2/5 is shaded."
+ },
+ "pre-2": {
+  "goal": "We find: how many equal parts the bar is split into.",
+  "steps": [
+   "Touch each part.",
+   "Count: 1, 2, 3, 4, 5, 6, 7, 8.",
+   "So the bar is split into 8 equal parts."
+  ],
+  "why": "We touched each part once and counted 8.",
+  "say": [
+   "The denominator is all the parts.",
+   "The bar has 8 equal parts."
+  ],
+  "answer": "The bar has 8 equal parts."
+ },
+ "ido-0": {
+  "goal": "We find: ? = 1, when all the parts are shaded.",
+  "steps": [
+   "Count the equal parts: 4.",
+   "Count the shaded parts: 4.",
+   "Write 4 over 4: 4/4.",
+   "So 4/4 = 1."
+  ],
+  "why": "Every part is shaded, so we have the whole: 4 fourths is 1.",
+  "say": [
+   "All parts shaded is 1 whole.",
+   "4 fourths is 1 whole."
+  ],
+  "answer": "4/4 is 1 whole."
+ },
+ "ido-1": {
+  "goal": "We find: 1 = 1/3 + ?",
+  "steps": [
+   "The bar is 3 thirds. That is 1 whole.",
+   "1 third is yellow.",
+   "Count the other parts: 2 thirds.",
+   "So 1 = 1/3 + 2/3."
+  ],
+  "why": "1 + 2 = 3, so 1 third and 2 thirds make the whole bar.",
+  "say": [
+   "The 3 parts make the whole.",
+   "1 = 1 third + 2 thirds."
+  ],
+  "answer": "The missing part is 2/3."
+ },
+ "ido-2": {
+  "goal": "We find: the fraction Dora eats.",
+  "steps": [
+   "The bag is 1 whole: 7 sevenths.",
+   "Mo eats 3 sevenths.",
+   "Dora eats the rest: 7 − 3 = 4.",
+   "So Dora eats 4/7 of the dates."
+  ],
+  "why": "3/7 + 4/7 = 1, because 3 + 4 = 7.",
+  "say": [
+   "The bag is 1 whole.",
+   "1 whole is 7 sevenths.",
+   "7 − 3 = 4.",
+   "Dora eats 4 sevenths."
+  ],
+  "answer": "Dora eats 4/7 of the dates."
+ },
+ "wedo-0": {
+  "goal": "We find: 1 = 2/5 + ?",
+  "steps": [
+   "The bar is 5 fifths. That is 1 whole.",
+   "2 fifths are shaded.",
+   "Count the parts not shaded: 3.",
+   "So 1 = 2/5 + 3/5."
+  ],
+  "why": "2 + 3 = 5, so 2 fifths and 3 fifths make 5 fifths, 1 whole.",
+  "say": [
+   "5 fifths make 1 whole.",
+   "2 and 3 make 5.",
+   "2 fifths + 3 fifths = 1."
+  ],
+  "answer": "The missing part is 3/5."
+ },
+ "wedo-1": {
+  "goal": "We find: the other part when the whole is 1 and one part is 5/8.",
+  "steps": [
+   "The whole is 1. That is 8 eighths.",
+   "One part is 5 eighths.",
+   "5 + 3 = 8.",
+   "So the other part is 3/8."
+  ],
+  "why": "5/8 + 3/8 = 8/8, which is 1.",
+  "say": [
+   "The parts make the whole, 1.",
+   "1 is 8 eighths.",
+   "5 + 3 = 8.",
+   "The other part is 3 eighths."
+  ],
+  "answer": "The other part is 3/8."
+ },
+ "wedo-2": {
+  "goal": "We decide: true or false, 6/6 = 1.",
+  "steps": [
+   "The top number is 6. The bottom number is 6.",
+   "6 of 6 equal parts is every part.",
+   "Every part is the whole: 1.",
+   "So 6/6 = 1 is true."
+  ],
+  "why": "All 6 sixths make 1 whole.",
+  "say": [
+   "All parts shaded is 1 whole.",
+   "6 sixths is 1 whole.",
+   "It is true."
+  ],
+  "answer": "It is true. 6/6 is 1."
+ },
+ "wedo-3": {
+  "goal": "We find: all the ways to make 1 with fourths.",
+  "steps": [
+   "1 whole is 4 fourths. The top numbers must make 4.",
+   "Start with 1 fourth: 1 + 3 = 4.",
+   "Then 2 fourths: 2 + 2 = 4.",
+   "Then 3 fourths: 3 + 1 = 4.",
+   "So 1 = 1/4 + 3/4, 1 = 2/4 + 2/4, 1 = 3/4 + 1/4."
+  ],
+  "why": "We worked in order, so no way is missed. Each pair of top numbers makes 4.",
+  "say": [
+   "The top numbers add to 4.",
+   "1 fourth + 3 fourths.",
+   "2 fourths + 2 fourths.",
+   "3 fourths + 1 fourth."
+  ],
+  "answer": "1/4 + 3/4, 2/4 + 2/4 and 3/4 + 1/4 make 1."
+ },
+ "youdo-0": {
+  "goal": "We find: 4/6 + ? = 1",
+  "steps": [
+   "The bar is 6 sixths. That is 1 whole.",
+   "4 sixths are shaded.",
+   "Count the parts not shaded: 2.",
+   "So 4/6 + 2/6 = 1."
+  ],
+  "why": "4 + 2 = 6, so 4 sixths and 2 sixths make 1 whole.",
+  "say": [
+   "The unshaded parts are the rest.",
+   "4 + 2 = 6.",
+   "I need 2 more sixths."
+  ],
+  "answer": "The missing part is 2/6."
+ },
+ "youdo-1": {
+  "goal": "We find: 1 = 3/9 + ?",
+  "steps": [
+   "The bar is 9 ninths. That is 1 whole.",
+   "3 ninths are shaded.",
+   "Count the rest: 6.",
+   "So 1 = 3/9 + 6/9."
+  ],
+  "why": "3 + 6 = 9, so 3 ninths and 6 ninths make 1 whole.",
+  "say": [
+   "9 ninths make 1 whole.",
+   "3 + 6 = 9.",
+   "1 = 3 ninths + 6 ninths."
+  ],
+  "answer": "The missing part is 6/9."
+ },
+ "youdo-2": {
+  "goal": "We find: 1 = ? + 7/10",
+  "steps": [
+   "The bottom number is 10. 1 whole is 10 tenths.",
+   "7 and what make 10? 7 and 3 make 10.",
+   "So 1 = 3/10 + 7/10."
+  ],
+  "why": "3 + 7 = 10, so 3 tenths and 7 tenths make 1 whole.",
+  "say": [
+   "The top numbers add to 10.",
+   "7 and 3 make 10.",
+   "The other part is 3 tenths."
+  ],
+  "answer": "The missing part is 3/10."
+ },
+ "youdo-3": {
+  "goal": "We find: the other part when the whole is 1 and one part is 2/7.",
+  "steps": [
+   "The whole is 1. That is 7 sevenths.",
+   "One part is 2 sevenths.",
+   "2 + 5 = 7.",
+   "So the other part is 5/7."
+  ],
+  "why": "2/7 + 5/7 = 7/7, which is 1.",
+  "say": [
+   "The parts make the whole, 1.",
+   "1 is 7 sevenths.",
+   "2 + 5 = 7.",
+   "The other part is 5 sevenths."
+  ],
+  "answer": "The other part is 5/7."
+ },
+ "youdo-4": {
+  "goal": "We find: all the fractions equal to 1.",
+  "steps": [
+   "5/5: top and bottom are the same. Equal to 1.",
+   "1/5: not the same. Not 1.",
+   "8/8: top and bottom are the same. Equal to 1.",
+   "3/4: not the same. Not 1.",
+   "So 5/5 and 8/8 are equal to 1."
+  ],
+  "why": "When the top and bottom numbers are the same, we have every part: 1 whole.",
+  "say": [
+   "Same top and bottom is 1.",
+   "5 fifths is 1.",
+   "8 eighths is 1."
+  ],
+  "answer": "5/5 and 8/8 are equal to 1."
+ },
+ "youdo-5": {
+  "goal": "We find: 1 = 1/6 + 2/6 + ?",
+  "steps": [
+   "The bar is 6 sixths. That is 1 whole.",
+   "1 sixth and 2 sixths are shaded. That is 3.",
+   "Count the rest: 3.",
+   "So 1 = 1/6 + 2/6 + 3/6."
+  ],
+  "why": "1 + 2 + 3 = 6, so the 3 parts make 6 sixths, 1 whole.",
+  "say": [
+   "3 parts still make the whole.",
+   "1 + 2 + 3 = 6.",
+   "The rest is 3 sixths."
+  ],
+  "answer": "The missing part is 3/6."
+ },
+ "youdo-6": {
+  "goal": "We find: what fraction of the class drink juice.",
+  "steps": [
+   "The class is 28 children. That is 28 twenty-eighths.",
+   "Milk 12 and water 9: 12 + 9 = 21.",
+   "The rest drink juice: 28 − 21 = 7.",
+   "So 7/28 of the class drink juice."
+  ],
+  "why": "12 + 9 + 7 = 28, so the 3 parts make the whole class.",
+  "say": [
+   "The class is 1 whole.",
+   "12 + 9 = 21.",
+   "28 − 21 = 7.",
+   "Juice is 7 twenty-eighths."
+  ],
+  "answer": "7/28 of the class drink juice."
+ },
+ "youdo-7": {
+  "goal": "We decide: is Tiny right that 3/8 + 3/8 = 1?",
+  "steps": [
+   "1 whole is 8 eighths.",
+   "3 eighths + 3 eighths = 6 eighths.",
+   "6 is not 8. It is false.",
+   "3 and 5 make 8.",
+   "So it is false. 3/8 + 5/8 = 1."
+  ],
+  "why": "3 + 3 = 6, not 8. Tiny needs 5 eighths, not 3.",
+  "say": [
+   "1 whole is 8 eighths.",
+   "3 + 3 = 6, not 8.",
+   "It is false.",
+   "3 eighths + 5 eighths = 1."
+  ],
+  "answer": "False. 3/8 + 5/8 = 1."
+ },
+ "exit-0": {
+  "goal": "We find: 5/9 + ? = 1",
+  "steps": [
+   "1 whole is 9 ninths.",
+   "One part is 5 ninths.",
+   "5 and 4 make 9.",
+   "So 5/9 + 4/9 = 1."
+  ],
+  "why": "5 + 4 = 9, so 5 ninths and 4 ninths make 1 whole.",
+  "say": [
+   "9 ninths make 1 whole.",
+   "5 + 4 = 9.",
+   "The missing part is 4 ninths."
+  ],
+  "answer": "The missing part is 4/9."
+ },
+ "exit-1": {
+  "goal": "We decide: true or false, when the numerator and the denominator are the same, the fraction is 1.",
+  "steps": [
+   "The numerator and the denominator are the same, like 4/4.",
+   "4 of 4 equal parts is every part.",
+   "Every part is 1 whole.",
+   "So it is true."
+  ],
+  "why": "The same numerator and denominator means we have all the equal parts: 1 whole.",
+  "say": [
+   "All the equal parts is 1 whole.",
+   "Same numerator and denominator is 1.",
+   "It is true."
+  ],
+  "answer": "It is true."
+ }
+}

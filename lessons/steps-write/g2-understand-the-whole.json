@@ -1,0 +1,367 @@
+{
+ "warm-3": {
+  "goal": "We find: how many sides a pentagon has.",
+  "steps": [
+   "Put a dot on one side to mark the start.",
+   "Count each side once: 1, 2, 3, 4, 5.",
+   "Stop at the dot.",
+   "So a pentagon has 5 sides."
+  ],
+  "why": "A pentagon is a shape with 5 straight sides.",
+  "say": [
+   "A pentagon has",
+   "5 straight sides."
+  ],
+  "answer": "A pentagon has 5 sides."
+ },
+ "exit-0": {
+  "goal": "We find: how many thirds make 1 whole.",
+  "steps": [
+   "Count all the equal parts: 3. They are thirds.",
+   "Count the shaded parts: 3.",
+   "All 3 parts are shaded: that is the whole shape.",
+   "So 3 thirds (3/3) = 1 whole."
+  ],
+  "why": "All 3 equal parts are shaded, so 3 thirds is the whole shape: 1 whole.",
+  "say": [
+   "All the parts shaded",
+   "is 1 whole.",
+   "3 thirds = 1 whole."
+  ],
+  "answer": "3 thirds = 1 whole.",
+  "note": "The answer key is empty; the answer 3 thirds is from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: how much more makes 1 whole.",
+  "steps": [
+   "Count all the equal parts: 2. They are halves.",
+   "Count the shaded parts: 1.",
+   "Count the parts not shaded: 1.",
+   "So circle 1 half: 1 half more makes 1 whole."
+  ],
+  "why": "2 halves make 1 whole and only 1 half is shaded, so 1 more half is needed.",
+  "say": [
+   "2 halves make 1 whole.",
+   "1 half is shaded.",
+   "1 half more makes 1 whole."
+  ],
+  "answer": "1 half more makes 1 whole.",
+  "note": "The answer key is empty; the answer 1 half is from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: how many thirds make 1 whole.",
+  "steps": [
+   "Count all the equal parts of the circle: 3.",
+   "Count the shaded parts: 3.",
+   "All 3 parts are shaded: that is the whole circle.",
+   "So 3 thirds (3/3) = 1 whole."
+  ],
+  "why": "3 of the 3 equal parts are shaded, so 3 thirds is the whole circle: 1 whole.",
+  "say": [
+   "All the parts shaded",
+   "is 1 whole.",
+   "3 thirds = 1 whole."
+  ],
+  "answer": "3 thirds = 1 whole."
+ },
+ "ido-1": {
+  "goal": "We find: how many more fourths to shade to make 1 whole.",
+  "steps": [
+   "Count all the equal parts: 4. They are fourths.",
+   "Count the shaded parts: 1.",
+   "Count the parts not shaded: 3.",
+   "Shade those 3 parts. Now all 4 are shaded.",
+   "So shade 3 more: 1 fourth and 3 fourths make 1 whole."
+  ],
+  "why": "4 fourths make 1 whole and 1 is shaded, so 3 more fourths fill the whole.",
+  "say": [
+   "4 fourths make 1 whole.",
+   "1 is shaded.",
+   "I shade 3 more."
+  ],
+  "answer": "I shade 3 more: 1 fourth and 3 fourths make 1 whole."
+ },
+ "ido-2": {
+  "goal": "We find: all the ones that are 1 whole.",
+  "steps": [
+   "2 halves: 2 of 2 parts. 1 whole.",
+   "1 third: 1 of 3 parts. Not 1 whole.",
+   "4 fourths: 4 of 4 parts. 1 whole.",
+   "3 thirds: 3 of 3 parts. 1 whole.",
+   "2 fourths: 2 of 4 parts. Not 1 whole.",
+   "So circle 2 halves, 4 fourths and 3 thirds."
+  ],
+  "why": "2 halves, 4 fourths and 3 thirds have all their equal parts, so each one is 1 whole.",
+  "say": [
+   "It is 1 whole",
+   "when all the parts are there.",
+   "I circle 2 halves,",
+   "4 fourths and 3 thirds."
+  ],
+  "answer": "2 halves, 4 fourths and 3 thirds are 1 whole."
+ },
+ "pre-1": {
+  "goal": "We find: how many equal parts the bar has.",
+  "steps": [
+   "Touch each part of the bar, not the lines.",
+   "Count the parts: 1, 2, 3, 4.",
+   "So the bar has 4 equal parts."
+  ],
+  "why": "The bar is cut into 4 same-size parts, so it has 4 equal parts (fourths).",
+  "say": [
+   "I count the parts,",
+   "not the lines.",
+   "The bar has 4 equal parts."
+  ],
+  "answer": "The bar has 4 equal parts."
+ },
+ "pre-2": {
+  "goal": "We decide: is it a half or a third?",
+  "steps": [
+   "Count all the equal parts: 2.",
+   "2 equal parts are halves.",
+   "Count the shaded parts: 1.",
+   "So it is a half (1/2)."
+  ],
+  "why": "1 of 2 equal parts is shaded, so it is a half, not a third.",
+  "say": [
+   "1 of 2 equal parts",
+   "is 1 half.",
+   "It is a half."
+  ],
+  "answer": "It is a half."
+ },
+ "wedo-0": {
+  "goal": "We find: how many more fourths to shade to make 1 whole.",
+  "steps": [
+   "Count all the equal parts: 4. They are fourths.",
+   "Count the shaded parts: 2.",
+   "Count the parts not shaded: 2.",
+   "Shade those 2 parts. Now all 4 are shaded.",
+   "So shade 2 more: 2 fourths and 2 fourths make 1 whole."
+  ],
+  "why": "4 fourths make 1 whole and 2 are shaded, so 2 more fourths fill the whole.",
+  "say": [
+   "4 fourths make 1 whole.",
+   "2 are shaded.",
+   "I shade 2 more."
+  ],
+  "answer": "I shade 2 more: 2 fourths and 2 fourths make 1 whole."
+ },
+ "wedo-1": {
+  "goal": "We find: how many thirds are not shaded.",
+  "steps": [
+   "The circle is cut into 3 thirds. That is the whole.",
+   "1 third is shaded.",
+   "Count the parts not shaded: 2.",
+   "So 2 thirds are not shaded."
+  ],
+  "why": "1 third and 2 thirds make 3 thirds, the whole circle, so 2 thirds are not shaded.",
+  "say": [
+   "The whole is 3 thirds.",
+   "1 third is shaded.",
+   "2 thirds are not shaded."
+  ],
+  "answer": "2 thirds are not shaded."
+ },
+ "wedo-2": {
+  "goal": "We decide: are the shaded parts the same amount, true or false?",
+  "steps": [
+   "Check the wholes: the 2 squares are the same size.",
+   "Count the equal parts in each square: 4 and 4.",
+   "Count the shaded parts: 1 in each. Each is 1 fourth.",
+   "So circle True: both shaded parts are 1 fourth, the same amount."
+  ],
+  "why": "Both squares are the same size and each has 1 of its 4 equal parts shaded, so both show 1 fourth.",
+  "say": [
+   "Same size squares,",
+   "4 equal parts each.",
+   "Each shows 1 fourth.",
+   "It is true."
+  ],
+  "answer": "True: both shaded parts are 1 fourth of the same size square."
+ },
+ "wedo-3": {
+  "goal": "We find: how much of the sandwich is left.",
+  "steps": [
+   "The sandwich is cut into halves: 2 halves make the whole.",
+   "Ali eats 1 half.",
+   "Count the halves still there: 1.",
+   "So circle 1 half: 1 half is left."
+  ],
+  "why": "The sandwich is 2 halves and Ali eats 1 of them, so 1 half is left.",
+  "say": [
+   "The whole is 2 halves.",
+   "Ali eats 1 half.",
+   "1 half is left."
+  ],
+  "answer": "1 half of the sandwich is left."
+ },
+ "youdo-0": {
+  "goal": "We find: how many halves make 1 whole.",
+  "steps": [
+   "Count all the equal parts of the circle: 2.",
+   "Count the shaded parts: 2.",
+   "Both parts are shaded: that is the whole circle.",
+   "So 2 halves (2/2) = 1 whole."
+  ],
+  "why": "2 of the 2 equal parts are shaded, so 2 halves is the whole circle: 1 whole.",
+  "say": [
+   "All the parts shaded",
+   "is 1 whole.",
+   "2 halves = 1 whole."
+  ],
+  "answer": "2 halves = 1 whole."
+ },
+ "youdo-1": {
+  "goal": "We find: how many more thirds to shade to make 1 whole.",
+  "steps": [
+   "Count all the equal parts: 3. They are thirds.",
+   "Count the shaded parts: 1.",
+   "Count the parts not shaded: 2.",
+   "Shade those 2 parts. Now all 3 are shaded.",
+   "So shade 2 more: 1 third and 2 thirds make 1 whole."
+  ],
+  "why": "3 thirds make 1 whole and 1 is shaded, so 2 more thirds fill the whole.",
+  "say": [
+   "3 thirds make 1 whole.",
+   "1 is shaded.",
+   "I shade 2 more."
+  ],
+  "answer": "I shade 2 more: 1 third and 2 thirds make 1 whole."
+ },
+ "youdo-2": {
+  "goal": "We find: all the ones that are 1 whole.",
+  "steps": [
+   "3 thirds: 3 of 3 parts. 1 whole.",
+   "1 half: 1 of 2 parts. Not 1 whole.",
+   "2 halves: 2 of 2 parts. 1 whole.",
+   "3 fourths: 3 of 4 parts. Not 1 whole.",
+   "4 fourths: 4 of 4 parts. 1 whole.",
+   "So circle 3 thirds, 2 halves and 4 fourths."
+  ],
+  "why": "3 thirds, 2 halves and 4 fourths have all their equal parts, so each one is 1 whole.",
+  "say": [
+   "It is 1 whole",
+   "when all the parts are there.",
+   "I circle 3 thirds,",
+   "2 halves and 4 fourths."
+  ],
+  "answer": "3 thirds, 2 halves and 4 fourths are 1 whole."
+ },
+ "youdo-3": {
+  "goal": "We find: what completes each one to make 1 whole.",
+  "steps": [
+   "4 fourths make 1 whole.",
+   "3 fourths and 1 fourth make 4 fourths.",
+   "2 halves make 1 whole.",
+   "1 half and 1 half make 2 halves.",
+   "So write 1 fourth and 1 half."
+  ],
+  "why": "3 fourths needs 1 more fourth to make 4 fourths, and 1 half needs 1 more half to make 2 halves.",
+  "say": [
+   "4 fourths make 1 whole.",
+   "2 halves make 1 whole.",
+   "3 fourths and 1 fourth.",
+   "1 half and 1 half."
+  ],
+  "answer": "3 fourths and 1 fourth make 1 whole, and 1 half and 1 half make 1 whole."
+ },
+ "youdo-4": {
+  "goal": "We find: how many equal parts make 1 whole.",
+  "steps": [
+   "Fourths: the whole has 4 equal parts.",
+   "Thirds: the whole has 3 equal parts.",
+   "All the equal parts make 1 whole.",
+   "So 4 fourths = 1 whole, and 3 thirds = 1 whole."
+  ],
+  "why": "A whole cut into fourths has 4 equal parts, and a whole cut into thirds has 3.",
+  "say": [
+   "All the equal parts",
+   "make 1 whole.",
+   "4 fourths make 1 whole.",
+   "3 thirds make 1 whole."
+  ],
+  "answer": "4 fourths = 1 whole, and 3 thirds = 1 whole."
+ },
+ "youdo-5": {
+  "goal": "We decide: are the shaded parts the same amount, true or false?",
+  "steps": [
+   "Check the wholes: the 2 squares are the same size.",
+   "Count the equal parts: 4 in one square, 3 in the other.",
+   "1 part is shaded in each: 1 fourth and 1 third.",
+   "More equal parts means smaller parts: 1 fourth is smaller.",
+   "So circle False: 1 fourth and 1 third are not the same amount."
+  ],
+  "why": "1 fourth and 1 third of the same size square are different sizes, so the shaded amounts are not the same.",
+  "say": [
+   "More equal parts means",
+   "smaller parts.",
+   "1 fourth and 1 third",
+   "are not the same."
+  ],
+  "answer": "False: one shaded part is 1 fourth and the other is 1 third."
+ },
+ "youdo-6": {
+  "goal": "We find: how many thirds have no olives.",
+  "steps": [
+   "The pizza is cut into thirds: 3 thirds make the whole.",
+   "1 third has olives.",
+   "Count the thirds with no olives: 2.",
+   "So 2 thirds have no olives."
+  ],
+  "why": "1 third and 2 thirds make 3 thirds, the whole pizza, so 2 thirds have no olives.",
+  "say": [
+   "The whole is 3 thirds.",
+   "1 third has olives.",
+   "2 thirds have no olives."
+  ],
+  "answer": "2 thirds of the pizza have no olives."
+ },
+ "youdo-7": {
+  "goal": "We decide: is 4 fourths less than 1 whole?",
+  "steps": [
+   "Count all the equal parts of the bar: 4.",
+   "Count the shaded parts: 4.",
+   "All 4 parts are shaded, so 4 fourths is the whole bar.",
+   "So Tiny is not right: circle No. 4 fourths = 1 whole."
+  ],
+  "why": "4 fourths is all 4 equal parts, so it is exactly 1 whole, not less.",
+  "say": [
+   "4 fourths make 1 whole.",
+   "Tiny is not right.",
+   "I circle No."
+  ],
+  "answer": "Tiny is not right: 4 fourths = 1 whole."
+ },
+ "warm-2": {
+  "goal": "We find: the total of 50 dh, 25 dh and 10 dh.",
+  "steps": [
+   "Start with the biggest coin: 50 dh.",
+   "Count on: 75, 85 dh.",
+   "So the total is 85 dirhams."
+  ],
+  "why": "50 + 25 + 10 = 85 dirhams.",
+  "say": [
+   "Biggest first.",
+   "Count on: 50, 75, 85.",
+   "It is 85 dirhams."
+  ],
+  "answer": "The total is 85 dirhams."
+ },
+ "warm-0": {
+  "goal": "We find: 7 tens = ?",
+  "steps": [
+   "Each ten is 10.",
+   "Count the 7 tens in 10s. Touch each one.",
+   "So 7 tens is 70."
+  ],
+  "why": "Each ten is 10. 10, 20, 30, 40, 50, 60, 70: 7 tens is 70.",
+  "say": [
+   "Count in 10s.",
+   "Count 7 tens.",
+   "7 tens is 70."
+  ],
+  "answer": "7 tens is 70."
+ }
+}

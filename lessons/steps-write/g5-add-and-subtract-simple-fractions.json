@@ -1,0 +1,17 @@
+{
+ "pre-2": {
+  "goal": "We decide: is 12 a multiple of 4?",
+  "steps": [
+   "Count in 4s: 4, 8, 12.",
+   "12 is in the count: 3 jumps of 4.",
+   "So circle Yes. 4 × 3 = 12. 12 is a multiple of 4."
+  ],
+  "why": "3 jumps of 4 land on 12.",
+  "say": [
+   "Count in 4s.",
+   "4 × 3 = 12.",
+   "12 is a multiple of 4."
+  ],
+  "answer": "Yes, 12 is a multiple of 4. 4 × 3 = 12."
+ }
+}

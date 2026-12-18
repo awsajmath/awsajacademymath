@@ -1,0 +1,294 @@
+{
+ "warm-2": {
+  "goal": "We find: the total of 50 dh, 25 dh and 10 dh.",
+  "steps": [
+   "Start with the biggest coin: 50 dh.",
+   "Count on: 75, 85 dh.",
+   "So the total is 85 dh."
+  ],
+  "why": "50 + 25 + 10 = 85 dh.",
+  "say": [
+   "Biggest first.",
+   "Count on: 50, 75, 85.",
+   "It is 85 dh."
+  ],
+  "answer": "The total is 85 dh."
+ },
+ "ido-0": {
+  "goal": "We find: the fraction of the flowers that are blue.",
+  "steps": [
+   "Count all the flowers: they are the whole.",
+   "Each flower is 1 equal part of the whole.",
+   "Count the blue flowers.",
+   "So there are 10 flowers, 3 are blue: 3/10."
+  ],
+  "why": "10 flowers make the whole, so 3 blue flowers are 3 tenths.",
+  "say": [
+   "10 flowers is the whole.",
+   "3 are blue.",
+   "That is 3/10."
+  ],
+  "answer": "There are 10 flowers. 3 are blue. The fraction is 3/10.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "ido-1": {
+  "goal": "We find: the fraction that is shaded.",
+  "steps": [
+   "1 whole is split into 10 equal parts.",
+   "Each part is 1 tenth.",
+   "Count the shaded parts.",
+   "So 1/10 is shaded. Each part is 1/10."
+  ],
+  "why": "10 equal parts: each part is 1 tenth.",
+  "say": [
+   "10 equal parts.",
+   "Each part is 1/10."
+  ],
+  "answer": "1/10 is shaded. Each part is 1/10.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "ido-2": {
+  "goal": "We find: the missing tenths on the number line.",
+  "steps": [
+   "The line goes from 0 to 1 in tenths.",
+   "Count in tenths: the top number goes up by 1.",
+   "The bottom number stays 10.",
+   "So 3/10, 6/10, 9/10, then 10/10 = 1."
+  ],
+  "why": "The numerator counts on; 10 tenths make 1 whole.",
+  "say": [
+   "Count in tenths.",
+   "The top goes up by 1.",
+   "10 tenths is 1."
+  ],
+  "answer": "The missing numbers are 3/10, 6/10, 9/10, and 10/10 = 1.",
+  "note": "The number line is only in the picture; the boxes are taken from the guide and key."
+ },
+ "wedo-0": {
+  "goal": "We decide: which pictures show tenths?",
+  "steps": [
+   "Tenths need 10 parts and equal parts.",
+   "A: 10 parts, not equal. No.",
+   "B: 10 equal parts. Yes. C: 10 equal parts. Yes.",
+   "D: 5 equal parts, fifths. No.",
+   "So circle B and C."
+  ],
+  "why": "Only B and C have 10 equal parts.",
+  "say": [
+   "10 parts.",
+   "Equal parts.",
+   "Then they are tenths."
+  ],
+  "answer": "B and C show tenths.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "wedo-1": {
+  "goal": "We find: the fraction for each ten frame.",
+  "steps": [
+   "A ten frame is 1 whole: each space is 1 tenth.",
+   "Count the counters in A. Count the counters in B.",
+   "Where the counters sit does not matter.",
+   "So A is 5/10 and B is 5/10."
+  ],
+  "why": "Both frames have 5 counters out of 10.",
+  "say": [
+   "Each space is 1 tenth.",
+   "5 out of 10 is 5/10."
+  ],
+  "answer": "A is 5/10 and B is 5/10: both show 5 tenths.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "wedo-2": {
+  "goal": "We find: the shaded and not shaded fractions.",
+  "steps": [
+   "The bar has 10 equal parts: each part is 1 tenth.",
+   "Count the shaded parts.",
+   "Count the parts that are not shaded.",
+   "So shaded 4/10 and not shaded 6/10."
+  ],
+  "why": "4 tenths and 6 tenths make 10 tenths, the whole.",
+  "say": [
+   "Each part is 1 tenth.",
+   "4 and 6 make 10."
+  ],
+  "answer": "Shaded 4/10 and not shaded 6/10.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "wedo-3": {
+  "goal": "We find: the fraction of the straws Jassim has left.",
+  "steps": [
+   "10 straws are 1 whole: each straw is 1 tenth.",
+   "Jassim gives away 5 and 2: 5 + 2 = 7 straws.",
+   "Take them from 10: 10 − 7 = 3 straws left.",
+   "So Jassim has 3/10 left."
+  ],
+  "why": "3 straws out of 10 is 3 tenths.",
+  "say": [
+   "10 straws is 1 whole.",
+   "3 are left.",
+   "That is 3/10."
+  ],
+  "answer": "Jassim has 3/10 left."
+ },
+ "youdo-0": {
+  "goal": "We find: the fraction that is shaded.",
+  "steps": [
+   "The bar has 10 equal parts: each part is 1 tenth.",
+   "Count the shaded parts.",
+   "The bottom number is 10.",
+   "So 8/10 is shaded."
+  ],
+  "why": "8 shaded parts of 10 is 8 tenths.",
+  "say": [
+   "Count the shaded tenths.",
+   "8 tenths is 8/10."
+  ],
+  "answer": "8/10 is shaded.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "youdo-1": {
+  "goal": "We find: the fraction for the ten frame.",
+  "steps": [
+   "A ten frame is 1 whole: each space is 1 tenth.",
+   "Count the counters.",
+   "The bottom number is 10.",
+   "So the fraction is 6/10."
+  ],
+  "why": "6 counters out of 10 spaces is 6 tenths.",
+  "say": [
+   "Each space is 1 tenth.",
+   "6 tenths is 6/10."
+  ],
+  "answer": "The fraction is 6/10.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "youdo-2": {
+  "goal": "We find: how to color 3/10 of the bar.",
+  "steps": [
+   "The bar has 10 equal parts: each part is 1 tenth.",
+   "The top number 3 tells how many parts to color.",
+   "Color 3 parts. Any 3 parts work.",
+   "So color 3 of the 10 parts."
+  ],
+  "why": "3/10 is 3 of the 10 equal parts.",
+  "say": [
+   "The top number tells how many.",
+   "Color 3 parts."
+  ],
+  "answer": "Color any 3 of the 10 parts."
+ },
+ "youdo-3": {
+  "goal": "We find: the missing tenths.",
+  "steps": [
+   "Count in tenths: the top number goes up by 1.",
+   "The bottom number stays 10.",
+   "Fill each box with the next tenth.",
+   "So the missing numbers are 4/10, 6/10 and 7/10."
+  ],
+  "why": "Each count adds 1 tenth.",
+  "say": [
+   "Count in tenths.",
+   "The top goes up by 1."
+  ],
+  "answer": "The missing numbers are 4/10, 6/10 and 7/10.",
+  "note": "The count is only in the picture; the boxes are taken from the guide and key."
+ },
+ "youdo-6": {
+  "goal": "We find: the fraction of the pencils Khadija has left.",
+  "steps": [
+   "10 pencils are 1 whole: each pencil is 1 tenth.",
+   "Khadija gives away 4 and 1: 4 + 1 = 5 pencils.",
+   "Take them from 10: 10 − 5 = 5 pencils left.",
+   "So Khadija has 5/10 left."
+  ],
+  "why": "5 pencils out of 10 is 5 tenths.",
+  "say": [
+   "10 pencils is 1 whole.",
+   "5 are left.",
+   "That is 5/10."
+  ],
+  "answer": "Khadija has 5/10 left."
+ },
+ "exit-0": {
+  "goal": "We find: the shaded and not shaded fractions.",
+  "steps": [
+   "The bar has 10 equal parts: each part is 1 tenth.",
+   "Count the shaded parts.",
+   "Count the parts that are not shaded.",
+   "So shaded 7/10 and not shaded 3/10."
+  ],
+  "why": "7 tenths and 3 tenths make 10 tenths, the whole.",
+  "say": [
+   "Shaded and not shaded make the whole.",
+   "Shaded 7 tenths. Not shaded 3 tenths."
+  ],
+  "answer": "Shaded 7/10 and not shaded 3/10.",
+  "note": "Empty Exit key; the parts are only in the picture. The counts are taken from the guide (7 shaded, 3 not shaded)."
+ },
+ "youdo-4": {
+  "goal": "We find: the fraction at each arrow.",
+  "steps": [
+   "The line goes from 0 to 1 in 10 equal jumps.",
+   "Each jump is 1 tenth.",
+   "Count the jumps from 0 to each arrow.",
+   "So the arrows show 4/10 and 8/10."
+  ],
+  "why": "Each jump on a 0 to 1 line in tenths is 1 tenth.",
+  "say": [
+   "Each jump is 1 tenth.",
+   "Count the jumps."
+  ],
+  "answer": "The arrows show 4/10 and 8/10.",
+  "note": "The arrows are only in the picture; their places are taken from the guide and key."
+ },
+ "youdo-5": {
+  "goal": "We decide: which pictures show 4/10?",
+  "steps": [
+   "4/10 needs 10 equal parts with 4 shaded.",
+   "Look at each picture: count the parts, check they are equal.",
+   "B has 10 parts, but they are not equal. No.",
+   "So circle A and C."
+  ],
+  "why": "A and C have 10 equal parts with 4 shaded.",
+  "say": [
+   "10 equal parts.",
+   "4 shaded.",
+   "That is 4/10."
+  ],
+  "answer": "A and C show 4/10.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "youdo-7": {
+  "goal": "We find: the missing part in the part-whole model.",
+  "steps": [
+   "The whole is 1: 10 tenths.",
+   "The known parts are 2 tenths and 5 tenths: 7 tenths.",
+   "Count on from 7 tenths to 10 tenths.",
+   "So the missing part is 3/10."
+  ],
+  "why": "2 + 5 + 3 = 10 tenths, 1 whole.",
+  "say": [
+   "The whole is 10 tenths.",
+   "2 and 5 make 7.",
+   "7 and 3 make 10."
+  ],
+  "answer": "The missing part is 3/10.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "exit-1": {
+  "goal": "We find: what comes next when we count in tenths.",
+  "steps": [
+   "Count in tenths: the top number goes up by 1.",
+   "Read the last number in the count.",
+   "Add 1 tenth.",
+   "So 10 tenths comes next. 10 tenths = 1."
+  ],
+  "why": "Counting in tenths reaches 10 tenths, 1 whole.",
+  "say": [
+   "Count in tenths.",
+   "10 tenths is 1 whole."
+  ],
+  "answer": "10 tenths comes next: 10/10 = 1.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "warm-3": {
+  "goal": "We find: 5 + 3 = ?",
+  "steps": [
+   "Count the red counters: 5.",
+   "Keep counting the blue: 6, 7, 8.",
+   "So 5 + 3 = 8."
+  ],
+  "why": "5 and 3 more make 8.",
+  "say": [
+   "5 and 3 more.",
+   "I count them all.",
+   "5 + 3 = 8."
+  ],
+  "answer": "5 + 3 = 8."
+ },
+ "warm-0": {
+  "goal": "We find: how many apples?",
+  "steps": [
+   "Touch each apple once.",
+   "Say 1 number for each: 1, 2, 3, 4, 5, 6.",
+   "So there are 6 apples."
+  ],
+  "why": "One touch, one number. The last number we said was 6.",
+  "say": [
+   "Touch each apple once.",
+   "Say 1 number for each.",
+   "There are 6 apples."
+  ],
+  "answer": "There are 6 apples."
+ },
+ "pre-2": {
+  "goal": "We decide: which holds more?",
+  "steps": [
+   "Think: fill the cup. Pour it into the bucket.",
+   "It takes many cups to fill the bucket.",
+   "So circle the bucket. It holds more."
+  ],
+  "why": "A bucket holds more than a cup.",
+  "say": [
+   "A bucket holds more than a cup.",
+   "The bucket holds more."
+  ],
+  "answer": "The bucket holds more."
+ },
+ "wedo-3": {
+  "goal": "We decide: which has the greater capacity?",
+  "steps": [
+   "Count the cups that fill A, the jug: 4.",
+   "Count the cups that fill B, the bottle: 2.",
+   "4 is more than 2.",
+   "So circle A. It has the greater capacity."
+  ],
+  "why": "More cups means it holds more.",
+  "say": [
+   "More cups means greater capacity.",
+   "A has the greater capacity."
+  ],
+  "answer": "A has the greater capacity."
+ },
+ "youdo-5": {
+  "goal": "We decide: which has the greater capacity?",
+  "steps": [
+   "Count the cups that fill A, the tank: 9.",
+   "Count the cups that fill B, the jug: 4.",
+   "9 is more than 4.",
+   "So circle A. It has the greater capacity."
+  ],
+  "why": "More cups means it holds more.",
+  "say": [
+   "More cups means greater capacity.",
+   "A has the greater capacity."
+  ],
+  "answer": "A has the greater capacity."
+ }
+}

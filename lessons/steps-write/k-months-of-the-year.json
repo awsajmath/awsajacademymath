@@ -1,0 +1,79 @@
+{
+ "pre-2": {
+  "goal": "We find: 10, 11, ?",
+  "steps": [
+   "Count on. Each number is 1 more.",
+   "Start at 11. Jump +1.",
+   "11 + 1 = 12.",
+   "So the next number is 12."
+  ],
+  "why": "12 is 1 more than 11.",
+  "say": [
+   "Counting on, each is 1 more.",
+   "10, 11, 12."
+  ],
+  "answer": "The next number is 12."
+ },
+ "warm-3": {
+  "goal": "We find: which shape is the circle.",
+  "steps": [
+   "Look at each shape.",
+   "Run your finger around the edge of each shape.",
+   "Look for corners and straight sides.",
+   "Find the round shape with no corners.",
+   "So the round shape is the circle. Circle it."
+  ],
+  "why": "It is round, with no straight sides and no corners, so it is a circle.",
+  "say": [
+   "A circle is round.",
+   "It has no corners.",
+   "I circle the circle."
+  ],
+  "answer": "The round shape with no corners is the circle."
+ },
+ "warm-0": {
+  "goal": "We find: 3 + 2 = ?",
+  "steps": [
+   "Count the red counters: 3.",
+   "Keep counting the blue: 4, 5.",
+   "So 3 + 2 = 5."
+  ],
+  "why": "3 and 2 more make 5.",
+  "say": [
+   "3 and 2 more.",
+   "I count them all.",
+   "3 + 2 = 5."
+  ],
+  "answer": "3 + 2 = 5."
+ },
+ "pre-0": {
+  "goal": "We find: how many days are in a week.",
+  "steps": [
+   "Say the days, Sunday to Saturday.",
+   "Count them: Sunday 1 ... Saturday 7.",
+   "So there are 7 days in a week."
+  ],
+  "why": "Sunday, Monday, Tuesday, Wednesday, Thursday, Friday, Saturday: 7 days.",
+  "say": [
+   "Say the days.",
+   "Count them.",
+   "A week has 7 days."
+  ],
+  "answer": "There are 7 days in a week."
+ },
+ "youdo-1": {
+  "goal": "We find: how many months are in a year.",
+  "steps": [
+   "Say the months, January to December.",
+   "Count them: January 1, February 2 ... December 12.",
+   "So there are 12 months in a year."
+  ],
+  "why": "January to December is 12 months.",
+  "say": [
+   "Say the months.",
+   "Count them.",
+   "1 year is 12 months."
+  ],
+  "answer": "There are 12 months in a year."
+ }
+}

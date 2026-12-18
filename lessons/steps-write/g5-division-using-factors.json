@@ -1,0 +1,35 @@
+{
+ "pre-1": {
+  "goal": "We find: 390 ÷ 10.",
+  "steps": [
+   "Write 390 in a place value chart: 3 hundreds and 9 tens.",
+   "÷ 10: every digit moves 1 place to the right.",
+   "3 hundreds become 3 tens. 9 tens become 9 ones.",
+   "So 390 ÷ 10 = 39."
+  ],
+  "why": "Every digit moves 1 place right, so the number is 10 times smaller. Check: 39 × 10 = 390.",
+  "say": [
+   "÷ 10: 1 place right.",
+   "The digits move.",
+   "390 ÷ 10 = 39."
+  ],
+  "answer": "390 ÷ 10 = 39."
+ },
+ "pre-0": {
+  "goal": "We find: the missing numbers in the factor pairs of 30.",
+  "steps": [
+   "A factor pair multiplies to make 30.",
+   "2 × ☐ = 30: count in 2s to 30. That is 15 jumps.",
+   "3 × ☐ = 30: 3 × 10 = 30.",
+   "5 × ☐ = 30: count in 5s to 30. That is 6 jumps.",
+   "So 2 × 15, 3 × 10 and 5 × 6."
+  ],
+  "why": "2 × 15 = 30, 3 × 10 = 30 and 5 × 6 = 30.",
+  "say": [
+   "A factor pair makes 30.",
+   "2 × 15 and 3 × 10.",
+   "5 × 6."
+  ],
+  "answer": "The missing numbers are 15, 10 and 6."
+ }
+}

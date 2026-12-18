@@ -1,0 +1,17 @@
+{
+ "pre-0": {
+  "goal": "We find: 200 more than 345.",
+  "steps": [
+   "200 is 2 hundreds.",
+   "Add the hundreds: 3 + 2 = 5.",
+   "The tens and ones stay.",
+   "So 200 more than 345 is 545."
+  ],
+  "why": "Only the hundreds change: 3 hundreds become 5 hundreds.",
+  "say": [
+   "Only the hundreds change.",
+   "345 + 200 = 545."
+  ],
+  "answer": "200 more than 345 is 545."
+ }
+}

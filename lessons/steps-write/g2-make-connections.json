@@ -1,0 +1,65 @@
+{
+ "warm-0": {
+  "goal": "We find: 9 + 6 = ?",
+  "steps": [
+   "Start at 9.",
+   "9 and 1 make 10. 6 is 1 and 5.",
+   "10 and 5 more is 15.",
+   "So 9 + 6 = 15."
+  ],
+  "why": "We made 10 first. 10 and 5 make 15.",
+  "say": [
+   "9 and 1 make 10.",
+   "6 is 1 and 5.",
+   "10 and 5 is 15."
+  ],
+  "answer": "9 + 6 = 15."
+ },
+ "warm-1": {
+  "goal": "We find: 17 − 9 = ?",
+  "steps": [
+   "Start at 17.",
+   "Jump back 7 to 10. 9 is 7 and 2.",
+   "10 − 2 = 8.",
+   "So 17 − 9 = 8."
+  ],
+  "why": "We jumped back to 10 first. Check: 8 + 9 = 17.",
+  "say": [
+   "Jump back 7 to 10.",
+   "2 more back is 8.",
+   "17 − 9 = 8."
+  ],
+  "answer": "17 − 9 = 8."
+ },
+ "pre-0": {
+  "goal": "We find: 8 − 3 = ?",
+  "steps": [
+   "Show 8 on the ten frame.",
+   "Take away 3.",
+   "Count what is left: 1, 2, 3, 4, 5.",
+   "So 8 − 3 = 5."
+  ],
+  "why": "8 take away 3 leaves 5. Check: 5 + 3 = 8.",
+  "say": [
+   "8 take away 3.",
+   "Count what is left.",
+   "8 − 3 = 5."
+  ],
+  "answer": "8 − 3 = 5."
+ },
+ "warm-2": {
+  "goal": "We decide: which is longer: 2 m or 150 cm?",
+  "steps": [
+   "1 m = 100 cm.",
+   "2 m is 2 groups of 100 cm: 200 cm.",
+   "Compare the hundreds: 2 and 1. 200 is greater than 150.",
+   "So circle 2 m. It is longer."
+  ],
+  "why": "Use the same unit first. Then compare the numbers.",
+  "say": [
+   "1 meter is 100 cm.",
+   "2 m is 200 cm."
+  ],
+  "answer": "2 m is longer than 150 cm."
+ }
+}

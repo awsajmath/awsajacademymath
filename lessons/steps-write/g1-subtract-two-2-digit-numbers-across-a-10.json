@@ -1,0 +1,49 @@
+{
+ "warm-0": {
+  "goal": "We find: 11 − 5 = ?",
+  "steps": [
+   "Start at 11.",
+   "Jump back 1 to 10. 5 is 1 and 4.",
+   "10 − 4 = 6.",
+   "So 11 − 5 = 6."
+  ],
+  "why": "We jumped back to 10 first. Check: 6 + 5 = 11.",
+  "say": [
+   "Jump back 1 to 10.",
+   "4 more back is 6.",
+   "11 − 5 = 6."
+  ],
+  "answer": "11 − 5 = 6."
+ },
+ "pre-1": {
+  "goal": "We find: 1 ten = ? ones.",
+  "steps": [
+   "Look at 1 ten rod.",
+   "Lay cubes along it, 1 at a time.",
+   "Count the cubes.",
+   "So 1 ten = 10 ones."
+  ],
+  "why": "10 ones fill 1 ten rod. We can exchange 10 ones for 1 ten.",
+  "say": [
+   "Count the cubes in 1 ten.",
+   "10 ones make 1 ten."
+  ],
+  "answer": "1 ten = 10 ones."
+ },
+ "pre-2": {
+  "goal": "We find: 15 − 6 = ? Circle 9, 11 or 21.",
+  "steps": [
+   "6 is 5 and 1.",
+   "15 − 5 = 10.",
+   "10 − 1 = 9.",
+   "So 15 − 6 = 9. Circle 9."
+  ],
+  "why": "We took 5 to get to 10. Then 1 more. Check: 9 + 6 = 15.",
+  "say": [
+   "6 is 5 and 1.",
+   "15 − 5 = 10.",
+   "10 − 1 = 9."
+  ],
+  "answer": "15 − 6 = 9."
+ }
+}
