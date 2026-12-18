@@ -18,7 +18,7 @@ def vsent(name=None):
 
 
 def pattern():
-    """Ann's pattern: term 1 square, term 2 square + triangle, term 3 square + triangle + square, with a box under each."""
+    """Amal's pattern: term 1 square, term 2 square + triangle, term 3 square + triangle + square, with a box under each."""
     s, gap, tw = 46, 8, 0
     terms = [["s"], ["s", "t"], ["s", "t", "s"]]
     body, x = "", 14
@@ -111,7 +111,7 @@ L = dict(
         dict(prompt="Count the sides and the vertices.", svg=sv_rows([(TRI, "blue"), (SQUARE, "orange")], size=84, gap=18),
              work=frame(f'The numbers are the {GAP}'),
              a="triangle 3 sides 3 vertices · square 4 sides 4 vertices. The numbers are the same.",
-             notes="SAY: 'Dora noticed a pattern.' Count sides, then vertices, on each shape. ASK: 'What do you notice?' (The same number.) SAY: 'A shape has the same number of sides and vertices.'"),
+             notes="SAY: 'Dana noticed a pattern.' Count sides, then vertices, on each shape. ASK: 'What do you notice?' (The same number.) SAY: 'A shape has the same number of sides and vertices.'"),
         dict(prompt="Tiny says it has 5 vertices. Circle Yes or No.", svg=pic(star(5), 210, "yellow", rings=[0, 2, 4, 6, 8]),
              work=yes_no() + frame(f'It has {BOX} vertices.'), a="No. Tiny missed the inside vertices. It has 10 vertices.",
              notes="ASK: 'Look at Tiny's circles. Has Tiny circled every place where two sides meet?' Point to an inside corner. SAY: 'Two sides meet here too. It is a vertex.' Circle the 5 inside ones: 10 in all."),

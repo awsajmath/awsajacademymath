@@ -81,7 +81,7 @@ L = dict(
     ],
     exit=[
         dict(wide=True, work="", prompt="Work out 8,407 ÷ 4. Use short division.", svg=B("8407", 4), a="8 ÷ 4 = 2, 4 ÷ 4 = 1, 0 ÷ 4 = 0, 7 ÷ 4 = 1 r 3. 8,407 ÷ 4 = 2,101 r 3"),
-        dict(wide=True, work=yes_no() + lines(1), prompt="Sam divides a number by 8. Sam gets a remainder of 9. Can Sam be right? Explain.",
+        dict(wide=True, work=yes_no() + lines(1), prompt="Saad divides a number by 8. Saad gets a remainder of 9. Can Saad be right? Explain.",
              a="No. 9 has another group of 8 in it. The remainder must be less than 8 (7 at most)."),
     ],
 )
@@ -201,7 +201,7 @@ for p, g in zip(L["exit"], [
     _gd(point="Short division with a remainder.", ell="Read the prompt aloud. Frame: “The remainder is ___.”",
         tier2="Allow a multiplication chart.", watch="Writing 211 r 3 (dropped the 0). Response: “0 tens ÷ 4 = 0. Write the 0.”",
         reveals="Divides and writes the remainder: 2,101 r 3."),
-    _gd(point="Remainder less than the divisor.", ell="Frame: “Sam is not right because ___.”",
+    _gd(point="Remainder less than the divisor.", ell="Frame: “Saad is not right because ___.”",
         tier2="Allow counters.", watch="Circling Yes. Response: “9 left: can you make another group of 8?”",
         reveals="Knows the remainder rule: the remainder is less than 8."),
 ]): p["guide"] = g
@@ -240,7 +240,7 @@ intros(L,
            "In this problem we divide 5,862 by 5.", "In this problem we divide 7,415 by 8.",
            "In this problem we find the answer that is wrong.", "In this problem we circle all the numbers with remainder 1.",
            "In this problem we find full packs and bottles left.", "In this problem we find a number with remainder 2."],
-    exit=["In this problem we divide 8,407 by 4.", "In this problem we check the remainder Sam gets."])
+    exit=["In this problem we divide 8,407 by 4.", "In this problem we check the remainder Saad gets."])
 fit_boxes(L)
 L["prereq"][0] = dict(q=f'<p class="big">848 ÷ 4 = {SBOX}</p>', a="212", slide="848 ÷ 4 = ___", guide=L["prereq"][0]["guide"])
 L["wedo"][2]["work"] = "".join(f'<p class="big">÷ {d}: {BOX}</p>' for d in (7, 4, 9))

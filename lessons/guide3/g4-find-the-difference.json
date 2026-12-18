@@ -112,10 +112,10 @@
   {
    "n": 13,
    "say": "Count the jumps, not the numbers.",
-   "ask": "Is Kim right?",
+   "ask": "Is Khadija right?",
    "look_for": {
-    "right": "False. Kim counted the numbers, not the jumps. There are 4 jumps, so the difference is 4.",
-    "mistake": "Agrees with Kim: counts the numbers, not the jumps."
+    "right": "False. Khadija counted the numbers, not the jumps. There are 4 jumps, so the difference is 4.",
+    "mistake": "Agrees with Khadija: counts the numbers, not the jumps."
    }
   },
   {

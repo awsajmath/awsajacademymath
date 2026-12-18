@@ -25,5 +25,5 @@
   {"n": 23, "say": "Count the intervals on each line.", "ask": "Which line has 5 intervals?", "look_for": {"right": "C: it shows fifths; A and B show fourths.", "mistake": "Picks B because it is the longest."}},
   {"n": 24, "say": "You want 5 equal intervals from 0 to 1.", "ask": "How many marks go between 0 and 1?", "look_for": {"right": "4 marks", "mistake": "Writes 5 marks: thinks marks and intervals are the same number."}},
   {"n": 25, "say": "The line is split into fifths.", "ask": "How many jumps from 0 is 2/5?", "look_for": {"right": "A", "mistake": "Picks B: counts 2 jumps back from 1, not on from 0."}},
-  {"n": 26, "say": "Eva says the dot is at 1/6 because there are 6 marks.", "ask": "How many spaces are there?", "look_for": {"right": "No, there are 5 intervals, so the dot is at 1/5.", "mistake": "Agrees with Eva: counts the marks."}}
+  {"n": 26, "say": "Eman says the dot is at 1/6 because there are 6 marks.", "ask": "How many spaces are there?", "look_for": {"right": "No, there are 5 intervals, so the dot is at 1/5.", "mistake": "Agrees with Eman: counts the marks."}}
  ]}

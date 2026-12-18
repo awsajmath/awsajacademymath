@@ -193,10 +193,10 @@
   {
    "n": 22,
    "say": "Check every exchange.",
-   "ask": "Is Kim right that 46,375 + 28,519 = 74,884?",
+   "ask": "Is Khadija right that 46,375 + 28,519 = 74,884?",
    "look_for": {
-    "right": "False. Kim did not add the exchanged 1 ten. 46,375 + 28,519 = 74,894.",
-    "mistake": "Agrees with Kim: forgets the exchanged 1 ten."
+    "right": "False. Khadija did not add the exchanged 1 ten. 46,375 + 28,519 = 74,894.",
+    "mistake": "Agrees with Khadija: forgets the exchanged 1 ten."
    }
   },
   {
@@ -204,7 +204,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 68,647 · 2: 57,785 · 3: 61,113 · 4: 378,221 · 5: b) 51,050 and d) 51,100 · 6: QR 32,125 · 7: 110,600 · 8: False. Kim did not add the exchanged 1 ten. 46,375 + 28,519 = 74,894.",
+    "right": "1: 68,647 · 2: 57,785 · 3: 61,113 · 4: 378,221 · 5: b) 51,050 and d) 51,100 · 6: QR 32,125 · 7: 110,600 · 8: False. Khadija did not add the exchanged 1 ten. 46,375 + 28,519 = 74,894.",
     "mistake": "Writes 57,775 for problem 2: forgets the exchanged 1 ten."
    }
   },

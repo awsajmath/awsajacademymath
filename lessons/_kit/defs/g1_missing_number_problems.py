@@ -1,7 +1,7 @@
 """G1 · Missing number problems (support block).
 Sources: WRM Y2 Autumn Block 2 Step 21 worksheet, answers, TA pre-teach and its Guide D teaching guide (Curriculum
 Hub). Pictures are redrawn for SPED/ELL: the two sides of = as ten frames side by side (make both sides look the
-same), part-whole models to partition one number, and speech bubbles for Kim and Tiny."""
+same), part-whole models to partition one number, and speech bubbles for Khadija and Tiny."""
 import svg
 from lessons import yes_no, coins_svg, _gd
 from defs._yb02 import say, eq, calc, picks, W, guides, tf, sides, BLUE, GRN
@@ -53,10 +53,10 @@ L = dict(
         dict(prompt="Complete the part-whole model. Then find the missing number.", svg=PW(7, 4),
              work=eq("34 − 7 = 30 − {B}"), a="3",
              notes="SAY: '34 is 4 more than 30. 30 has 4 fewer, so we take away 4 less: 7 − 4 = 3.' Check: 27 = 27."),
-        dict(prompt="Find the missing number. Use Kim's way.",
-             svg=say("Kim", "42 is 1 less than 43,|so the missing number|is 1 more than 5.", fs=20),
+        dict(prompt="Find the missing number. Use Khadija's way.",
+             svg=say("Khadija", "42 is 1 less than 43,|so the missing number|is 1 more than 5.", fs=20),
              work=eq("43 + 5 = 42 + {B}"), a="6",
-             notes="Read Kim's words together. ASK: 'Why 1 more?' (The other part is 1 less, so this part must be 1 more.) Check: 48 = 48."),
+             notes="Read Khadija's words together. ASK: 'Why 1 more?' (The other part is 1 less, so this part must be 1 more.) Check: 48 = 48."),
     ],
     youdo=[
         dict(stars=1, prompt="Find the missing number. Make both sides the same.", svg=frames(10, 4, 12),
@@ -171,9 +171,9 @@ guides(L, "wedo", [
         tools=[PWT(7, 4), {"k": "numberline", "from": 25, "to": 35}], point="Start with 4 less, so take away 4 less.",
         say="“30 has 4 fewer. Take away 4 less.”", student="“30 is 4 less than 34, so take away 4 less than 7.”", ell="Point down for “less”.",
         tier2="Check both sides on a number line.", watch="Writing 11. Response: “Check: 30 − 11 is 19, not 27.”"),
-    _gd(intro="In this problem we use Kim's way.", steps=["42 is 1 less than 43.", "So the other part is 1 more than 5.", "Write 6.", "Check: 48 = 48."],
+    _gd(intro="In this problem we use Khadija's way.", steps=["42 is 1 less than 43.", "So the other part is 1 more than 5.", "Write 6.", "Check: 48 = 48."],
         tools=[{"k": "barmodel", "mode": "partwhole", "whole": 48, "parts": [42, "?"]}, {"k": "numberline", "from": 40, "to": 50, "marks": [42, 43], "jumps": [[43, 48, "+5"], [42, 48, "+6"]]}], point="One part is 1 less, so the other part is 1 more.", say="“Why 1 more?”",
-        student="“42 is 1 less than 43, so the missing number is 1 more than 5.”", ell="Read Kim's words together.", tier2="Check by working out both sides.",
+        student="“42 is 1 less than 43, so the missing number is 1 more than 5.”", ell="Read Khadija's words together.", tier2="Check by working out both sides.",
         watch="Writing 4. Response: “The left side is 48. 42 + 4 is 46.”"),
 ])
 guides(L, "youdo", [

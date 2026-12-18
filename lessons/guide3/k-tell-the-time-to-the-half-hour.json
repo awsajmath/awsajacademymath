@@ -22,7 +22,7 @@
   {"n": 20, "say": "Let's find half past 8.", "ask": "Which clock shows half past 8?", "look_for": {"right": "C", "mistake": "Circles A (8 o’clock)."}},
   {"n": 21, "say": "Let's say where the minute hand points at half past.", "ask": "At half past, where is the minute hand?", "look_for": {"right": "6", "mistake": "Circles 12: mixes up o’clock and half past."}},
   {"n": 22, "say": "Tiny draws half past 11.", "ask": "Is Tiny right?", "look_for": {"right": "False. The hour hand must be halfway between 11 and 12.", "mistake": "Circles True: does not check the hour hand."}},
-  {"n": 23, "say": "Let's compare wake-up times.", "ask": "Who wakes up first?", "look_for": {"right": "a) Sam", "mistake": "Circles Ali: thinks half past comes first."}},
+  {"n": 23, "say": "Let's compare wake-up times.", "ask": "Who wakes up first?", "look_for": {"right": "a) Saad", "mistake": "Circles Ali: thinks half past comes first."}},
   {"n": 24, "say": "Let's draw half past 11.", "ask": "Where do the hands go?", "look_for": {"right": "minute hand to 6; hour hand halfway between 11 and 12", "mistake": "Puts the short hand on 11: forgets it moves halfway."}},
   {"n": 25, "say": "Tiny says half past 2.", "ask": "Is Tiny right?", "look_for": {"right": "False. It is half past 1.", "mistake": "Circles True: reads the next number, 2."}}
  ]}

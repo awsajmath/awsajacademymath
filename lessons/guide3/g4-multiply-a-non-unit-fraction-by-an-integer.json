@@ -67,9 +67,9 @@
   {
    "n": 8,
    "say": "The denominator stays the same.",
-   "ask": "How much does Ron drink?",
+   "ask": "How much does Rashid drink?",
    "look_for": {
-    "right": "Adding: 6/9. Multiplying: 6/9. Ron drinks 6/9 of a jug.",
+    "right": "Adding: 6/9. Multiplying: 6/9. Rashid drinks 6/9 of a jug.",
     "mistake": "Writes 6/27: multiplies the denominator too."
    }
   },

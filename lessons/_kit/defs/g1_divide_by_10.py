@@ -61,7 +61,7 @@ L = dict(
         dict(prompt="Use the array. Complete the facts.", svg=array(2, 10, r=11, gap=30, color=RED),
              work=eq("2 × 10 = {B}") + eq("20 ÷ 10 = {B}"), a="2 × 10 = 20 · 20 ÷ 10 = 2",
              notes="ASK: 'How many rows? How many in each row?' 2 rows of 10 is 20. SAY: 'Divide goes back: 20 ÷ 10 = 2 rows.'"),
-        dict(prompt="Ron has 70 balls. 10 balls fit in a bag. How many bags?", svg=nline10(70, unit=52),
+        dict(prompt="Rashid has 70 balls. 10 balls fit in a bag. How many bags?", svg=nline10(70, unit=52),
              work=eq("70 ÷ 10 = {B} bags"), a="70 ÷ 10 = 7 bags",
              notes="ASK: 'What do we know? 70 balls, 10 in each bag.' Jump in 10s on the line to 70: 7 jumps. Or: 'I know 7 × 10 = 70.'"),
     ],
@@ -73,7 +73,7 @@ L = dict(
         dict(stars=1, prompt="", work=calc("50 ÷ 10"), calc=True, a="5"),
         dict(stars=2, prompt="Write the missing numbers.", work=eq("{B} ÷ 10 = 2") + eq("{B} ÷ 10 = 6"), a="20 · 60"),
         dict(stars=2, prompt="Circle the answer to 100 ÷ 10.", work=picks(1, 10, 90, 100), a="10"),
-        dict(stars=2, work=True, prompt="Sam has 80 dirhams. One coin is 20 dh. The rest are 10 dh coins. How many 10 dh coins does Sam have?",
+        dict(stars=2, work=True, prompt="Saad has 80 dirhams. One coin is 20 dh. The rest are 10 dh coins. How many 10 dh coins does Saad have?",
              svg=coins_svg([20], grade="Grade 1"), a="80 − 20 = 60 · 60 ÷ 10 = 6 coins"),
         dict(stars=3, prompt="Circle all that equal 3.", work=picks("30 ÷ 10", "40 ÷ 10", "1 + 2", "10 ÷ 10"), a="30 ÷ 10 and 1 + 2"),
         dict(stars=3, prompt="100 ÷ 10 = 20 ÷ 2. True or false? Explain why.", work=TF + eq("100 ÷ 10 = {B}") + eq("20 ÷ 2 = {B}"),
@@ -81,7 +81,7 @@ L = dict(
     ],
     exit=[
         dict(wide=True, prompt="Use the tens. Find 50 ÷ 10.", svg=rod_row(5, s=16, gap=16), work=eq("50 ÷ 10 = {B}"), a="5"),
-        dict(wide=True, prompt="Jo has 100 stickers. 10 fit on a page. How many pages?", work=eq("100 ÷ 10 = {B} pages"), a="10 pages"),
+        dict(wide=True, prompt="Joud has 100 stickers. 10 fit on a page. How many pages?", work=eq("100 ÷ 10 = {B} pages"), a="10 pages"),
     ],
 )
 for _k, _i in (("ido", 0), ("ido", 1), ("wedo", 1), ("wedo", 3), ("youdo", 0), ("youdo", 1), ("youdo", 6)):
@@ -116,7 +116,7 @@ L["guide"] = {
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep tens rods and a 0 to 100 number line on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: groups of 10 to a division. Leave the ★★★ “circle all” and true or false problems until dividing by 10 is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>50 ÷ 10 = 5 with tens. Shows: counts groups of 10.</li><li>100 stickers, 10 a page: 10 pages. Shows: divides in context.</li></ul>
-<h4>Show call</h4><p>“Ron has 70 balls, 10 in each bag. How many bags?” Show counters, a number line and 7 × 10 = 70. (7 bags)</p>""",
+<h4>Show call</h4><p>“Rashid has 70 balls, 10 in each bag. How many bags?” Show counters, a number line and 7 × 10 = 70. (7 bags)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“There are ___ tens in ___. ___ ÷ 10 = ___.”</p><h4>Support</h4><p>Tens rods, counters, a 0 to 100 number line.</p>""",
 }
@@ -165,7 +165,7 @@ guides(L, "wedo", [
         tools=[{"k": "array", "rows": 2, "cols": 10, "showTotal": True}], point="× and ÷ are a fact family: 2 × 10 = 20, so 20 ÷ 10 = 2.",
         say="“Divide goes back.”", student="“2 × 10 = 20, so 20 ÷ 10 = 2.”", ell="Point to rows and say “rows of 10”.",
         tier2="Cover one row to show 1 row of 10.", watch="Writing 20 ÷ 10 = 10. Response: “How many rows of 10?”"),
-    _gd(intro="In this problem Ron puts 70 balls in bags of 10.", steps=["70 balls, 10 in each bag.", "Jump in 10s to 70: 7 jumps.", "70 ÷ 10 = 7 bags."],
+    _gd(intro="In this problem Rashid puts 70 balls in bags of 10.", steps=["70 balls, 10 in each bag.", "Jump in 10s to 70: 7 jumps.", "70 ÷ 10 = 7 bags."],
         tools=[NL(70), GRP(70)], point="A word problem: “10 in each” means groups of 10, so divide by 10.", say="“What do we know? What do we find?”",
         student="“I know 7 × 10 = 70, so 70 ÷ 10 = 7.”", ell="Pre-teach “fit in a bag”. Act it out with a bag.", tier2="7 tens rods as bags.",
         watch="Writing 80 (adding 70 + 10). Response: “10 in EACH bag. How many bags?”"),
@@ -186,9 +186,9 @@ guides(L, "youdo", [
     _gd(intro="In this problem we choose the answer to 100 ÷ 10.", steps=["1. How many tens in 100?", "2. Count in 10s: 10 tens.", "3. Circle 10."],
         tools=[NL(100)], point="★★ Assessment format: choose 1 of 4. 100 is 10 tens.", tell="“Count the jumps of 10 to 100.”",
         ell="Read each choice aloud.", tier2="Use a 0 to 100 number line.", watch="Circling 1 or 90. Response: “Count the tens in 100.”"),
-    _gd(intro="In this problem Sam has 80 dh with one 20 dh coin.", steps=["1. Take away the 20 dh coin: 80 − 20 = 60.", "2. 60 in 10 dh coins: 60 ÷ 10 = 6.", "3. Write 6 coins on the grid."],
+    _gd(intro="In this problem Saad has 80 dh with one 20 dh coin.", steps=["1. Take away the 20 dh coin: 80 − 20 = 60.", "2. 60 in 10 dh coins: 60 ÷ 10 = 6.", "3. Write 6 coins on the grid."],
         tools=[{"k": "coins", "coins": [20, 10, 10, 10, 10, 10, 10]}, GRP(60)], point="★★ Two steps: subtract the 20 first, then divide by 10.",
-        tell="“Two steps. First take away the 20. Then find the 10s.”", ell="Pre-teach “the rest”. Frame: “Sam has ___ coins of 10 dh.”",
+        tell="“Two steps. First take away the 20. Then find the 10s.”", ell="Pre-teach “the rest”. Frame: “Saad has ___ coins of 10 dh.”",
         tier2="Real coins: one 20 and tens to make 80.", watch="Writing 8 (80 ÷ 10). Response: “Did you take away the 20 dh coin first?”"),
     _gd(intro="In this problem we circle all that equal 3.", steps=["1. 30 ÷ 10 = 3. 2. 40 ÷ 10 = 4.", "3. 1 + 2 = 3. 4. 10 ÷ 10 = 1.", "5. Circle 2 answers."],
         tools=[{"k": "bundles", "tens": 3, "ones": 0}], point="★★★ Assessment format: “circle all”. Work out every one.",
@@ -203,7 +203,7 @@ guides(L, "exit", [
     _gd(intro="In this problem we find 50 ÷ 10 with tens.", steps=["Count the rods: 5.", "50 ÷ 10 = 5."],
         point="Counts groups of 10.", reveals="5. Students who write 50 count cubes, not rods.", ell="Read aloud.",
         tier2="Read aloud; allow real rods.", watch="Writing 50. Note it for tomorrow."),
-    _gd(intro="In this problem Jo puts 100 stickers on pages of 10.", steps=["10 on each page.", "100 ÷ 10 = 10 pages."],
+    _gd(intro="In this problem Joud puts 100 stickers on pages of 10.", steps=["10 on each page.", "100 ÷ 10 = 10 pages."],
         point="Divides by 10 in a story.", reveals="10 pages. Students who write 90 or 110 add or subtract.", ell="Read aloud.",
         tier2="Read aloud; allow a number line.", watch="Writing 1000. Note it."),
 ])

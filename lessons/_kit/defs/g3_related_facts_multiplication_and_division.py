@@ -64,8 +64,8 @@ L = dict(
         dict(stars=2, wide=True, work=True, multistep=True,
              prompt="3 machines make toys. Each machine makes 400 toys. The toys are packed into 6 boxes equally. How many toys are in each box?",
              a="3 × 400 = 1,200 toys. 1,200 ÷ 6 = 200 toys in each box."),
-        dict(stars=3, prompt="Teddy finds 9 × 700. Annie finds 7 × 900. Who gets the greater answer? Explain.",
-             work=f'<p class="frame">{pick("Teddy", "Annie", "Both the same")}</p>' + lines(1),
+        dict(stars=3, prompt="Talal finds 9 × 700. Amna finds 7 × 900. Who gets the greater answer? Explain.",
+             work=f'<p class="frame">{pick("Talal", "Amna", "Both the same")}</p>' + lines(1),
              a="Both the same: 9 × 7 = 63, so both are 63 hundreds = 6,300."),
         dict(stars=3, prompt="I know 9 × 3 = 27. Write 4 more facts I know.",
              work=frs("{B} × {B} = {B}", "{B} × {B} = {B}", "{B} ÷ {B} = {B}", "{B} ÷ {B} = {B}"),
@@ -115,7 +115,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>12 ÷ 30 = 40 (Tiny):</b> “Share 12 into 30 groups. Is each group 40?” Only × can swap.</li></ul>
 <h4>If stuck</h4><p>Go back to the ones fact. Then read the same array as tens.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Counters and a multiplication chart on every desk. The word problem has grid paper: write both steps.</p>
-<h4>Skip if overloaded</h4><p>Protect: scale one × fact and one ÷ fact. Leave Teddy and Annie and the 4 facts (★★★) until scaling is secure.</p>""",
+<h4>Skip if overloaded</h4><p>Protect: scale one × fact and one ÷ fact. Leave Talal and Amna and the 4 facts (★★★) until scaling is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>80 × 6 and 8 × 600: scales a × fact by 10 and 100.</li><li>420 ÷ 6: scales a ÷ fact.</li></ul>
 <h4>Show call</h4><p>Show 3 × 400 and 4 × 300 with counters. “Equal or not? How do you know?” (Both are 12 hundreds = 1,200.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
@@ -217,7 +217,7 @@ for p, g in zip(L["youdo"], [
     _gd(intro="In this problem we compare 2 answers and explain.", point="★★★ Both use 9 × 7 = 63: 63 hundreds = 6,300. They are the same.",
         steps="1. Find the fact in each: 9 × 7 and 7 × 9. 2. Both are 63 hundreds. 3. Circle “Both the same”. 4. Write why.",
         tell="“Look at the fact inside each one.”", ell="Frame: “They are the same because ___.”", tier2="Show 9 × 7 hundreds and 7 × 9 hundreds as arrays.",
-        watch="Choosing Annie because 900 is bigger. Response: “Teddy has more groups. Find both totals.”", reveals="Reasons from the fact, not one number.",
+        watch="Choosing Amna because 900 is bigger. Response: “Talal has more groups. Find both totals.”", reveals="Reasons from the fact, not one number.",
         tools=[{"k": "multchart", "hit": [9, 7]}, {"k": "pvchart", "digits": "6300", "cols": ["Th", "H", "T", "O"]}]),
     _gd(intro="In this problem we write 4 facts from 9 × 3 = 27.", point="★★★ Scale one number by 10 or 100, then use the inverse to write ÷ facts.",
         steps="1. Make a × fact with tens: 90 × 3 = 270. 2. Make one with hundreds: 9 × 300 = 2,700. 3. Write the ÷ facts: 270 ÷ 3 = 90, 2,700 ÷ 9 = 300.",

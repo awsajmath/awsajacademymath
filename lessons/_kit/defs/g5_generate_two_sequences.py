@@ -75,11 +75,11 @@ L = dict(
              work=f'<p class="frame">Each A term is {SBOX} times the B term.</p><p class="frame">Circle: each B term is <b>double</b> / <b>half</b> the A term.</p>',
              a="2 times. Each Add 2 term is half the Add 4 term.",
              notes="SAY: 'Careful: now the top row is bigger.' ASK: 'Is 2 bigger or smaller than 4?' Students see each Add 2 term is half. Both statements are true: 8 is 2 times 4, and 4 is half of 8."),
-        dict(prompt="Sam saves QR 2 each week. Kim saves QR 6 each week. Both start with QR 0. Fill in the table.",
-             svg=T([("Sam: add QR 2", [0, None, None, None, None]), ("Kim: add QR 6", [0, None, None, None, None])], head="Week", first=0, hw=170),
-             work=f'<p class="frame">Kim always has {SBOX} times as much as Sam.</p>',
-             a="Sam: QR 0, 2, 4, 6, 8; Kim: QR 0, 6, 12, 18, 24; 3 times",
-             notes="Week 0 is the start: both have QR 0. Partners fill week by week. ASK: 'In week 4, Sam has QR 8 and Kim has QR 24. How many times as much?' (3). SAY: 'Add 6 is three jumps of 2, so Kim has 3 times as much every week.'"),
+        dict(prompt="Saad saves QR 2 each week. Khadija saves QR 6 each week. Both start with QR 0. Fill in the table.",
+             svg=T([("Saad: add QR 2", [0, None, None, None, None]), ("Khadija: add QR 6", [0, None, None, None, None])], head="Week", first=0, hw=170),
+             work=f'<p class="frame">Khadija always has {SBOX} times as much as Saad.</p>',
+             a="Saad: QR 0, 2, 4, 6, 8; Khadija: QR 0, 6, 12, 18, 24; 3 times",
+             notes="Week 0 is the start: both have QR 0. Partners fill week by week. ASK: 'In week 4, Saad has QR 8 and Khadija has QR 24. How many times as much?' (3). SAY: 'Add 6 is three jumps of 2, so Khadija has 3 times as much every week.'"),
     ],
     youdo=[
         dict(stars=1, prompt="Start at 0. The rule is Add 5. Write the next terms.",
@@ -181,8 +181,8 @@ for p, g in zip(L["wedo"], [
     _gd(point="When pattern A is bigger: A is 2 times B, and B is half of A.", say="“Which row is bigger now?”", student="“Each Add 2 term is half the Add 4 term.”",
         ell="Teach “double” and “half” with a paper strip folded in two.", tier2="Cover all but one column (8 and 4) and ask “double or half?”",
         watch="Saying “Add 2 is 2 times Add 4”. Response: “Is 4 bigger than 8? The smaller one is half.”"),
-    _gd(point="A money context: weeks and riyals. Kim has 3 times as much as Sam, because one jump of QR 6 is three jumps of QR 2.", say="“Week 0 is the start. How much do they have?”", student="“Kim always has 3 times as much as Sam.”",
-        ell="Teach “saves” (keeps money) and “each week”. Read QR 2 as “2 riyals”.", tier2="Use play QR notes for the first two weeks: Sam puts down one QR 2 note, Kim three.",
+    _gd(point="A money context: weeks and riyals. Khadija has 3 times as much as Saad, because one jump of QR 6 is three jumps of QR 2.", say="“Week 0 is the start. How much do they have?”", student="“Khadija always has 3 times as much as Saad.”",
+        ell="Teach “saves” (keeps money) and “each week”. Read QR 2 as “2 riyals”.", tier2="Use play QR notes for the first two weeks: Saad puts down one QR 2 note, Khadija three.",
         watch="Starting week 0 at QR 2 or QR 6. Response: “At the start they have QR 0. The first save is week 1.”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
@@ -226,7 +226,7 @@ intros(L, "prereq", ["In this problem we continue a pattern.", "In this problem 
 intros(L, "ido", ["In this problem we use one rule to make a pattern.", "In this problem we use two rules to make two patterns.",
                   "In this problem we compare the terms in each column."])
 intros(L, "wedo", ["In this problem we make Add 2 and Add 4 patterns and compare them.", "In this problem we make Add 1 and Add 5 patterns and compare them.",
-                   "In this problem pattern A is the bigger one.", "In this problem we compare how much Sam and Kim save."])
+                   "In this problem pattern A is the bigger one.", "In this problem we compare how much Saad and Khadija save."])
 intros(L, "youdo", ["In this problem we write the next terms for Add 5.", "In this problem we fill Add 4 and Add 12 and compare them.",
                     "In this problem we compare Add 5 and Add 10.", "In this problem we find each rule from the terms.",
                     "In this problem we check Tiny's idea about Add 3 and Add 9.", "In this problem we count the wheels on cars.",
@@ -295,8 +295,8 @@ _sup(L, {
         ([ST("A: add 2", [0, 2, 4, 6, 8], "B: add 4", [0, 4, 8, 12, 16], hide=(2, 4, 6, 8)), RTX(2, [2, 4, 6, 8])], ["Build towers that grow by 2 and by 4.", "Put each pair side by side: the red is 2 blue towers."], ["Fill both rows.", "Arrow down each column: × 2."], "“One jump of 4 is two jumps of 2.”"),
         ([ST("A: add 1", [0, 1, 2, 3, 4], "B: add 5", [0, 5, 10, 15, 20], hide=(1, 2, 3, 4)), RTX(5, [1, 2, 3, 4])], ["Build towers that grow by 1 and by 5.", "Each red tower is 5 blue towers."], ["Fill both rows.", "Arrow down each column: × 5."], "“One jump of 5 is five jumps of 1.”"),
         ([ST("A: add 4", [0, 4, 8, 12, 16], "B: add 2", [0, 2, 4, 6, 8], hideb=()), RTX(2, [2, 4, 6, 8])], ["Put a 4-tower beside a 2-tower.", "Split the 4-tower in half: it matches."], ["Fold a strip of 8 in half: 4.", "Write: A is 2 times B; B is half of A."], "“Double one way, half the other way.”"),
-        ([ST("Sam: add QR 2", [0, 2, 4, 6, 8], "Kim: add QR 6", [0, 6, 12, 18, 24], hide=(2, 4, 6, 8)), {"k": "coins", "bills": [1, 1, 1, 1, 1, 1, 1, 1], "price": "QR 8", "grade": "Grade 5"}],
-         ["Each week Sam puts down QR 2 and Kim QR 6 in play notes.", "After 4 weeks: Sam QR 8, Kim QR 24.", "Kim's pile is 3 of Sam's piles."], ["Fill the table week by week.", "Arrow down each column: × 3."], "“QR 6 is 3 lots of QR 2, so Kim always has 3 times as much.”"),
+        ([ST("Saad: add QR 2", [0, 2, 4, 6, 8], "Khadija: add QR 6", [0, 6, 12, 18, 24], hide=(2, 4, 6, 8)), {"k": "coins", "bills": [1, 1, 1, 1, 1, 1, 1, 1], "price": "QR 8", "grade": "Grade 5"}],
+         ["Each week Saad puts down QR 2 and Khadija QR 6 in play notes.", "After 4 weeks: Saad QR 8, Khadija QR 24.", "Khadija's pile is 3 of Saad's piles."], ["Fill the table week by week.", "Arrow down each column: × 3."], "“QR 6 is 3 lots of QR 2, so Khadija always has 3 times as much.”"),
     ],
     "youdo": [
         ([JL(20, 5), ST("Add 5", [0, 5, 10, 15, 20], hide=(15, 20))], ["Add a tower of 5 cubes each time.", "Count: 15, then 20."], ["Number line jumps of 5 from 10.", "Land on 15 and 20."], "“Add 5 to the last term.”"),
@@ -361,7 +361,7 @@ _sb(L, {
         [{"k": "datatable", "corner": "Term", "cols": ["1", "2", "3", "4", "5"], "rows": ["A: add 2", "B: add 4"], "data": [["0", "?", "?", "?", "?"], ["?", "?", "?", "?", "?"]], "answers": ["2", "4", "6", "8", "0", "4", "8", "12", "16"]}, {"k": "ruletable", "rule": "× 2", "inputs": [2, 4, 6, 8], "outputs": ["?", "?", "?", "?"], "hideRule": True}, {"k": "functionmachine", "input": 2, "rules": ["× 2"], "output": "?"}],
         [{"k": "datatable", "corner": "Term", "cols": ["1", "2", "3", "4", "5"], "rows": ["A: add 1", "B: add 5"], "data": [["0", "?", "?", "?", "?"], ["?", "?", "?", "?", "?"]], "answers": ["1", "2", "3", "4", "0", "5", "10", "15", "20"]}, {"k": "ruletable", "rule": "× 5", "inputs": [1, 2, 3, 4], "outputs": ["?", "?", "?", "?"], "hideRule": True}, {"k": "functionmachine", "input": 1, "rules": ["× 5"], "output": "?"}],
         [{"k": "datatable", "corner": "Term", "cols": ["1", "2", "3", "4", "5"], "rows": ["A: add 4", "B: add 2"], "data": [["0", "4", "8", "12", "16"], ["0", "2", "4", "6", "8"]], "answers": []}, {"k": "ruletable", "rule": "× 2", "inputs": [2, 4, 6, 8], "outputs": ["?", "?", "?", "?"], "hideRule": True}, {"k": "functionmachine", "input": 2, "rules": ["× 2"], "output": "?"}],
-        [{"k": "datatable", "corner": "Term", "cols": ["1", "2", "3", "4", "5"], "rows": ["Sam: add QR 2", "Kim: add QR 6"], "data": [["0", "?", "?", "?", "?"], ["?", "?", "?", "?", "?"]], "answers": ["2", "4", "6", "8", "0", "6", "12", "18", "24"]}, {"k": "coins", "bills": [1, 1, 1, 1, 1, 1, 1, 1], "price": "QR 8", "grade": "Grade 5"}],
+        [{"k": "datatable", "corner": "Term", "cols": ["1", "2", "3", "4", "5"], "rows": ["Saad: add QR 2", "Khadija: add QR 6"], "data": [["0", "?", "?", "?", "?"], ["?", "?", "?", "?", "?"]], "answers": ["2", "4", "6", "8", "0", "6", "12", "18", "24"]}, {"k": "coins", "bills": [1, 1, 1, 1, 1, 1, 1, 1], "price": "QR 8", "grade": "Grade 5"}],
     ],
     "youdo": [
         [{"k": "datatable", "corner": "Term", "cols": ["1", "2", "3", "4", "5"], "rows": ["Add 5"], "data": [["0", "5", "10", "?", "?"]], "answers": ["15", "20"]}, {"k": "numberline", "from": 0, "to": 20, "step": 5, "jumps": [[0, 5, "+ 5"], [5, 10, "+ 5"], [10, 15, "+ 5"], [15, 20, "+ 5"]]}],
@@ -399,7 +399,7 @@ _sst(L, {
         ({"k": "datatable", "corner": "Term", "cols": ["1", "2", "3", "4", "5"], "rows": ["A: add 2", "B: add 4"], "data": [["0", "?", "?", "?", "?"], ["?", "?", "?", "?", "?"]], "answers": ["2", "4", "6", "8", "0", "4", "8", "12", "16"]}, {"k": "ruletable", "rule": "× 2", "inputs": [2, 4, 6, 8], "outputs": ["?", "?", "?", "?"], "hideRule": True}),
         ({"k": "datatable", "corner": "Term", "cols": ["1", "2", "3", "4", "5"], "rows": ["A: add 1", "B: add 5"], "data": [["0", "?", "?", "?", "?"], ["?", "?", "?", "?", "?"]], "answers": ["1", "2", "3", "4", "0", "5", "10", "15", "20"]}, {"k": "ruletable", "rule": "× 5", "inputs": [1, 2, 3, 4], "outputs": ["?", "?", "?", "?"], "hideRule": True}),
         ({"k": "datatable", "corner": "Term", "cols": ["1", "2", "3", "4", "5"], "rows": ["A: add 4", "B: add 2"], "data": [["0", "4", "8", "12", "16"], ["0", "2", "4", "6", "8"]], "answers": []}, {"k": "ruletable", "rule": "× 2", "inputs": [2, 4, 6, 8], "outputs": ["?", "?", "?", "?"], "hideRule": True}),
-        ({"k": "coins", "bills": [1, 1, 1, 1, 1, 1, 1, 1], "price": "QR 8", "grade": "Grade 5"}, {"k": "datatable", "corner": "Term", "cols": ["1", "2", "3", "4", "5"], "rows": ["Sam: add QR 2", "Kim: add QR 6"], "data": [["0", "?", "?", "?", "?"], ["?", "?", "?", "?", "?"]], "answers": ["2", "4", "6", "8", "0", "6", "12", "18", "24"]}),
+        ({"k": "coins", "bills": [1, 1, 1, 1, 1, 1, 1, 1], "price": "QR 8", "grade": "Grade 5"}, {"k": "datatable", "corner": "Term", "cols": ["1", "2", "3", "4", "5"], "rows": ["Saad: add QR 2", "Khadija: add QR 6"], "data": [["0", "?", "?", "?", "?"], ["?", "?", "?", "?", "?"]], "answers": ["2", "4", "6", "8", "0", "6", "12", "18", "24"]}),
     ],
     "youdo": [
         ({"k": "numberline", "from": 0, "to": 20, "step": 5, "jumps": [[0, 5, "+ 5"], [5, 10, "+ 5"], [10, 15, "+ 5"], [15, 20, "+ 5"]]}, {"k": "datatable", "corner": "Term", "cols": ["1", "2", "3", "4", "5"], "rows": ["Add 5"], "data": [["0", "5", "10", "?", "?"]], "answers": ["15", "20"]}),

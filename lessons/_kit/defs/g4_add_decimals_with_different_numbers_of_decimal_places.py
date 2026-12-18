@@ -2,7 +2,7 @@
 Sources: WRM Y5 Summer Block 3 (Decimals) Step 6 teaching slides, worksheet, answers, TA pre-teach and its Guide D
 teaching guide (Curriculum Hub). Line up the decimal points, write a placeholder 0 in an empty place (2.5 = 2.50: the
 same value), then add from the smallest place and exchange at 10, as with the same number of decimal places. Biggest
-error: lining up the last digits on the right (Filip). Pictures are our own: place value column charts with the points
+error: lining up the last digits on the right (Faisal). Pictures are our own: place value column charts with the points
 lined up and placeholder zeros in orange; Tiny's working lined up on the right. Test formats: column addition, multiple
 choice, True / False with "Explain", missing digits, multi-step problems with their own working grid. Year build yb68."""
 from defs._yb68_dec import (N, attach, finish_warm, guide, gd, big, fr, frs, pick, TF, wq, Wm, calc, mc, choices, cq, col,

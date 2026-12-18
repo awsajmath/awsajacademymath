@@ -1,6 +1,6 @@
 """PK4 · Add more (WRM Reception Summer Block 2 Step 1).
 Sources: the teaching slides (How many now? fingers 5 and 2, 5 and 4, 4 and 2; first there were 6 counters, then
-Annie added 3 more, now there are 9 in all; 4 and 4; 8 and 2; your turn with a numeral card and double-sided
+Amna added 3 more, now there are 9 in all; 4 and 4; 8 and 2; your turn with a numeral card and double-sided
 counters), the step page (notes and guidance, key questions, sentence stems "First there were ___. Then ___ more were
 added. Now there are ___ in all."; adult-led learning: fingers, ten frames with double-sided counters, a bus and bus
 stops, Mouse Count, hidden cubes under a cloth) and its Guide D teaching guide. All pictures are redrawn."""

@@ -102,7 +102,7 @@ L = dict(
              a="3 sides: B, D · 4 sides: A, C, E"),
         dict(wide=True, stars=2, prompt="Sort the shapes. Write the letters.", svg=sortpic([(TRI, "pink"), (HOUSE, "green"), (SQUARE, "blue"), (TRI_R, "yellow")], ["triangles", "not triangles"], wide=True),
              a="triangles: A, D · not triangles: B, C"),
-        dict(stars=3, prompt="Max sorted these. Is Max correct? Circle Yes or No.", svg=hp(["triangles", "not triangles"], [[(TRI, "blue"), (TRI_D, "pink")], [(TRI_R, "green"), (SCALENE, "yellow")]]),
+        dict(stars=3, prompt="Majid sorted these. Is Majid correct? Circle Yes or No.", svg=hp(["triangles", "not triangles"], [[(TRI, "blue"), (TRI_D, "pink")], [(TRI_R, "green"), (SCALENE, "yellow")]]),
              work=YN + fr("The shapes in both groups have {S} sides."), a="No. All the shapes have 3 sides. They are all triangles."),
         dict(stars=3, prompt="Draw a shape that is not a triangle.", svg=dotgrid(6, 4, 40), a="any shape without 3 sides, for example a square"),
     ],
@@ -134,7 +134,7 @@ L["guide"] = {
     "We Do": """<h4>Partner talk</h4><p>A sorts 4 tiles into 2 hoops. B guesses the rule: “You sorted by ___.” Swap.</p>
 <h4>Watch for</h4><ul><li><b>Sorts by color when the rule is shape:</b> “What is our rule this time? Count the sides.”</li><li><b>A rectangle in the squares group:</b> “Are all 4 sides the same?”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep shape tiles and 2 paper hoops on the tables. Read each question aloud.</p>
-<h4>Skip if overloaded</h4><p>Protect: sort by 1 rule and say it. Leave Max and the drawing until single-rule sorting is secure.</p>""",
+<h4>Skip if overloaded</h4><p>Protect: sort by 1 rule and say it. Leave Majid and the drawing until single-rule sorting is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Triangles A, D; squares B, C, E. Shows: sorts by shape in any turn.</li><li>Squares (some turned). Shows: turning does not change a shape.</li></ul>
 <h4>Show call</h4><p>Two hoops: squares (2 squares) and triangles (a turned square and a triangle). “Sorted right? True or false? How do you know?” (False: the turned shape has 4 sides, all the same.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
@@ -207,7 +207,7 @@ for p, g in zip(L["youdo"], [
     _gd(intro="In this problem we sort triangles and not triangles.", steps=["Count the sides of each shape.", "3 sides: A, D.", "Not 3 sides: B, C."], tools=[sh("triangle", "pentagon", "square")],
         point="★★ Count, do not guess.", ell="Teach “not” with a head shake.", tier2="Put a counter on each side.", tell="“Look out for the house. Count its sides.”",
         watch="Putting the house with triangles. Response: “Count: 5 sides.”"),
-    _gd(intro="In this problem we check Max's groups.", steps=["Count the sides of each shape.", "All have 3 sides.", "Circle No. Write 3."], tools=[sh("triangle")],
+    _gd(intro="In this problem we check Majid's groups.", steps=["Count the sides of each shape.", "All have 3 sides.", "Circle No. Write 3."], tools=[sh("triangle")],
         point="★★★ Every shape is a triangle, so the not triangles group is wrong.", ell="Frame: “No. They all have 3 sides.”", tier2="Count the sides of each shape with counters.",
         tell="“Check every shape against the label.”", watch="Saying yes because the shapes look different. Response: “Count the sides.”", reveals="Checks a sort against its rule. Skip if overloaded."),
     _gd(intro="In this problem we draw a shape that is not a triangle.", steps=["Choose a shape: a square.", "Join the dots: 4 straight sides.", "Check: not 3 sides."], tools=[{"k": "dots"}, sh("square", "rectangle")],
@@ -275,7 +275,7 @@ add_support(L, {
           "“Long or thin, turned or not: count the sides.”", [SH(T("square", 20), "triangle", "rectangle", T("triangle", 180), "rectangle")]),
         S(["Put 2 hoops: triangles and not triangles.", "Count the sides of each tile.", "The house has 5 sides: not a triangle."], ["Write the number of sides under each letter.", "3 sides: A, D. Not 3: B, C."],
           "“Not triangles means any shape without 3 sides.”", [SH("triangle", "pentagon", "square", "right triangle")]),
-        S(["Copy both of Max's groups with tiles.", "Count the sides of every tile: 3, 3, 3, 3."], ["Write 3 on each shape.", "They are all triangles."], "“Every shape has 3 sides, so none is a not triangle. Max is wrong.”",
+        S(["Copy both of Majid's groups with tiles.", "Count the sides of every tile: 3, 3, 3, 3."], ["Write 3 on each shape.", "They are all triangles."], "“Every shape has 3 sides, so none is a not triangle. Majid is wrong.”",
           [SH("triangle", T("triangle", 180), "right triangle", {"name": "triangle", "regular": False})]),
         S(["Make a shape with 4 straws or sticks.", "Count the sides: 4, not 3."], ["Join 4 dots to make a square.", "Number the sides: 4."], "“A triangle has 3 sides. Mine has 4, so it is not a triangle.”",
           [{"k": "dots"}, SH("square", "rectangle")]),
@@ -415,7 +415,7 @@ set_nopencil(L, {
         dict(mode='point', prompt='Point to how the shapes are sorted.', correct_when='Points to by color (yellow and red)', tool={'k': 'sorter', 'items': ['yellow square', 'yellow triangle', 'yellow circle', 'red rectangle', 'red triangle', 'red square'], 'groups': ['yellow', 'red']}),
         dict(mode='sort', prompt='Move each one to its group.', groups={'3 sides': ['B', 'D'], '4 sides': ['A', 'C', 'E']}, correct_when='Sorts them: 3 sides: B, D · 4 sides: A, C, E', tool={'k': 'sorter', 'items': ['A square', 'B triangle', 'C rectangle', 'D triangle', 'E rectangle'], 'groups': ['3 sides', '4 sides']}),
         dict(mode='sort', prompt='Move each one to its group.', groups={'triangles': ['A', 'D'], 'not triangles': ['B', 'C']}, correct_when='Sorts them: triangles: A, D · not triangles: B, C', tool={'k': 'sorter', 'items': ['A triangle', 'B house', 'C square', 'D triangle'], 'groups': ['triangles', 'not triangles']}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Max correct?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): No. All the shapes have 3 sides. They are all triangles.', tool={'k': 'shapes2d', 'shapes': ['triangle', {'name': 'triangle', 'rotate': 180}, 'right triangle', {'name': 'triangle', 'regular': False}], 'show': ['sides']}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Majid correct?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): No. All the shapes have 3 sides. They are all triangles.', tool={'k': 'shapes2d', 'shapes': ['triangle', {'name': 'triangle', 'rotate': 180}, 'right triangle', {'name': 'triangle', 'regular': False}], 'show': ['sides']}),
         dict(mode='build', prompt='Use the geoboard bands to show a shape that is not a triangle.', correct_when='Builds it: any shape without 3 sides, for example a square', tool={'k': 'geoboard', 'size': 5, 'shapes': [], 'show': ['sides']}),
     ],
     "exit": [

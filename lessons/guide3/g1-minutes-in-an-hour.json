@@ -20,9 +20,9 @@
   {"n": 18, "say": "Add 60 and 10.", "ask": "What is 60 + 10?", "look_for": {"right": "70", "mistake": "Writes 110, thinking 1 hour is 100."}},
   {"n": 19, "say": "Take away the 60 minutes in 1 hour.", "ask": "What is 85 − 60?", "look_for": {"right": "25", "mistake": "Writes 85: does not take away the 60 minutes."}},
   {"n": 20, "say": "Change 1 hour to 60 minutes, then compare.", "ask": "Is 60 more than 50?", "look_for": {"right": ">", "mistake": "Writes <: thinks 1 is less than 50."}},
-  {"n": 21, "say": "Change Amir's time to minutes, then compare.", "ask": "Is 65 or 70 more?", "look_for": {"right": "65; Ann", "mistake": "Says Amir reads longer because he reads 1 hour."}},
+  {"n": 21, "say": "Change Amir's time to minutes, then compare.", "ask": "Is 65 or 70 more?", "look_for": {"right": "65; Amal", "mistake": "Says Amir reads longer because he reads 1 hour."}},
   {"n": 22, "say": "Use the clock to help.", "ask": "What is half of 60?", "look_for": {"right": "60; 30", "mistake": "Writes 50, half of 100."}},
-  {"n": 23, "say": "Mark your own work with a colored pen.", "ask": "What is 85 − 60?", "look_for": {"right": "1: 60 · 2: 30 · 3: b) 15 minutes · 4: 70 · 5: 25 · 6: > · 7: 65; Ann · 8: 60; 30", "mistake": "5: writes 85: does not take away the 60 minutes in 1 hour."}},
+  {"n": 23, "say": "Mark your own work with a colored pen.", "ask": "What is 85 − 60?", "look_for": {"right": "1: 60 · 2: 30 · 3: b) 15 minutes · 4: 70 · 5: 25 · 6: > · 7: 65; Amal · 8: 60; 30", "mistake": "5: writes 85: does not take away the 60 minutes in 1 hour."}},
   {"n": 24, "say": "Show me what you learned today on your own.", "ask": "How many minutes are in a quarter of an hour?", "look_for": {"right": "60; 15", "mistake": "Writes 25, thinking of 100."}},
   {"n": 25, "say": "1 hour is 60 minutes.", "ask": "What is 60 + 15?", "look_for": {"right": "75", "mistake": "Writes 115, thinking 1 hour is 100."}}
  ]}

@@ -148,7 +148,7 @@
   {
    "n": 17,
    "say": "Now try this one on your own.",
-   "ask": "” Is Jo correct?",
+   "ask": "” Is Joud correct?",
    "look_for": {
     "right": "No. 4.12 ÷ 2 = 2.06. 1 tenth ÷ 2 = 0 tenths with 1 left, so a 0 holds the tenths",
     "mistake": "Guesses without looking at the picture."
@@ -160,7 +160,7 @@
    "ask": "Is 4.12 ÷ 2 equal to 2.6?",
    "look_for": {
     "right": "1: 1.3 · 2: 2.2 · 3: No. 4.12 ÷ 2 = 2.06. 1 tenth ÷ 2 = 0 tenths with 1 left, so a 0 holds the tenths place.",
-    "mistake": "Agreeing with Jo and missing the 0."
+    "mistake": "Agreeing with Joud and missing the 0."
    }
   },
   {

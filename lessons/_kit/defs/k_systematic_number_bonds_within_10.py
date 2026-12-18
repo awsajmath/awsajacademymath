@@ -86,7 +86,7 @@ L = dict(
              work='', a="1 + 5 = 6 and 0 + 6 = 6"),
         dict(stars=2, prompt="Complete. Swap the parts.", svg=crow(2, 7, split=True),
              work=add_sent(2, 7) + add_sent(), a="2 + 7 = 9 and 7 + 2 = 9"),
-        dict(stars=3, prompt="Eva found 3 + 2, 4 + 1, 0 + 5, 1 + 4, 5 + 0 for 5. Color the counters red and yellow to check. Find the missing bond.", svg=crow(0, 0, 5, write=True),
+        dict(stars=3, prompt="Eman found 3 + 2, 4 + 1, 0 + 5, 1 + 4, 5 + 0 for 5. Color the counters red and yellow to check. Find the missing bond.", svg=crow(0, 0, 5, write=True),
              work=add_sent(None, None, 5), a="2 + 3 = 5"),
         dict(stars=3, prompt="Find all the bonds to 7.", svg=ladder(7, given=0, colour=True, cols=2, r=14, gap=32), wide=True,
              work='', a="7 + 0, 6 + 1, 5 + 2, 4 + 3, 3 + 4, 2 + 5, 1 + 6, 0 + 7"),
@@ -121,7 +121,7 @@ L["guide"] = {
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep double-sided counters and ten frames on the tables. Read each question aloud.</p>
 <h4>Skip if overloaded</h4><p>Protect: start with all red, turn one at a time, write each bond. Leave the ★★★ questions until bonds to 5 in order are secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>The last 2 bonds to 5 in order: 1 + 4, 0 + 5. Shows: continues the order to the 0 bond.</li><li>Tiny's 3 + 1, 2 + 2, 1 + 3 for 4: No, missing 4 + 0 and 0 + 4. Shows: spots a missing bond.</li></ul>
-<h4>Show call</h4><p>Show Eva's jumbled list of the bonds to 6 with 4 + 2 missing: “Has Eva found them all? Which is missing? How do you know?”</p>""",
+<h4>Show call</h4><p>Show Eman's jumbled list of the bonds to 6 with 4 + 2 missing: “Has Eman found them all? Which is missing? How do you know?”</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (4 boxes) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“___ red and ___ yellow. ___ and ___ are a bond to ___.”</p><h4>Support</h4><p>Double-sided counters and ten frames on the tables. Keep red as the first number and yellow as the second.</p>""",
 }
@@ -197,10 +197,10 @@ for p, g in zip(L["youdo"], [
         point="★★ Same numbers, swapped.", student="“2 + 7 = 9 and 7 + 2 = 9.”", steps=["Count red: 2. Count yellow: 7.", "Write 2 + 7 = 9.", "Swap the parts.", "Write 7 + 2 = 9."],
         tell="“The whole stays 9. Only the parts swap places.”", ell="Cross your arms for “swap”. Students read both sentences aloud.",
         tier2="Give 2 red and 7 yellow cubes; swap the 2 groups.", watch="Writing 2 + 7 = 9 twice. Response: “Start with the 7 this time.”"),
-    _gd(intro="In this problem we find the bond Eva missed.", tools=[{"k": "counters", "n": 5}, {"k": "partwhole", "whole": 5, "parts": ["?", "?"]}],
+    _gd(intro="In this problem we find the bond Eman missed.", tools=[{"k": "counters", "n": 5}, {"k": "partwhole", "whole": 5, "parts": ["?", "?"]}],
         point="★★★ Put a jumbled list in order to find the gap.", tier2="Write each bond on a card and put the cards in order.", reveals="Values working in order. Skip if overloaded.",
-        steps=["Start the list at 5 + 0.", "Find 4 + 1, then 3 + 2, in Eva's list.", "Keep going in order.", "The one not there is 2 + 3."], tell="“Eva's list is jumbled. Put it in order, then look for the gap.”",
-        ell="Teach “jumbled” (mix your hands up) and “in order” (staircase).", watch="Picking a bond Eva already has. Response: “Tick each one you find. Which is not ticked?”"),
+        steps=["Start the list at 5 + 0.", "Find 4 + 1, then 3 + 2, in Eman's list.", "Keep going in order.", "The one not there is 2 + 3."], tell="“Eman's list is jumbled. Put it in order, then look for the gap.”",
+        ell="Teach “jumbled” (mix your hands up) and “in order” (staircase).", watch="Picking a bond Eman already has. Response: “Tick each one you find. Which is not ticked?”"),
     _gd(intro="In this problem we find all the bonds to 7.", tools=[{"k": "counters", "n": 7}, {"k": "tenframe", "count": 7}],
         point="★★★ Find all the bonds to 7 alone.", reveals="Generates a complete ordered set. Skip if overloaded.",
         steps=["Start with all red: 7 + 0.", "One more yellow each row.", "End with all yellow: 0 + 7.", "Count: 8 bonds."], tell="“Start all red and end all yellow. Then you miss none.”",
@@ -293,7 +293,7 @@ add_support(L, {
         S(LAD(2), LADV(2), "“2 + 0, 1 + 1, 0 + 2: 3 bonds.”", [{"k": "counters", "n": 2}]),
         S(["Line up 9 counters: 5 red, 4 yellow.", "Turn 1 over: 4 red, 5 yellow."], ["Draw the rows in order to the gap.", "After 5 + 4 draw 4 red, 5 yellow."], "“After 5 + 4 comes 4 + 5.”", [{"k": "tenframe", "count": 9}, PWT(9, 4, 5)]),
         S(["Line up 6 counters: 2 red, 4 yellow.", "Turn 1: 1 + 5. Turn the last: 0 + 6."], ["Draw the row 2 red, 4 yellow.", "Draw 2 more rows, 1 more yellow each time."], "“Each row has 1 more yellow. End with all yellow.”", [{"k": "counters", "n": 6}, PWT(6, 1, 5)]),
-        S(["Write each of Eva's bonds on a card.", "Put the cards in order from 5 + 0.", "Find the gap: 2 + 3."], ["Draw the counter rows 5 + 0 to 0 + 5 in order.", "Tick each one Eva has. 2 + 3 has no tick."], "“Put the list in order. Then the gap shows.”", [{"k": "counters", "n": 5}, PWT(5, 2, 3)]),
+        S(["Write each of Eman's bonds on a card.", "Put the cards in order from 5 + 0.", "Find the gap: 2 + 3."], ["Draw the counter rows 5 + 0 to 0 + 5 in order.", "Tick each one Eman has. 2 + 3 has no tick."], "“Put the list in order. Then the gap shows.”", [{"k": "counters", "n": 5}, PWT(5, 2, 3)]),
     ],
     "exit": [
         S(["Line up 5 counters: 2 red, 3 yellow.", "Turn 1: 1 + 4. Turn the last: 0 + 5."], ["Draw the row 2 red, 3 yellow.", "Draw 2 more rows, 1 more yellow each time."], "“End with all yellow: 0 + 5.”", [{"k": "counters", "n": 5}, PWT(5, 1, 4)]),

@@ -112,7 +112,7 @@
   {
    "n": 13,
    "say": "Try it with 1 spider.",
-   "ask": "Is Sam right?",
+   "ask": "Is Saad right?",
    "look_for": {
     "right": "False. 1 spider has 8 legs, so l = 8s.",
     "mistake": "Says True: does not check what s and l stand for."

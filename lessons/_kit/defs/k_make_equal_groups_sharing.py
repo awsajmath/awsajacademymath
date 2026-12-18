@@ -1,5 +1,5 @@
 """Kindergarten · Make equal groups - sharing.
-Sources: WRM Y1 Summer Block 1 (Multiplication and division) Step 9 teaching slides, worksheet (Jo and Max share 8
+Sources: WRM Y1 Summer Block 1 (Multiplication and division) Step 9 teaching slides, worksheet (Joud and Majid share 8
 sweets, 5 children share 10 grapes, 20 bananas into 5 boxes, 30 counters shared 3 ways), TA pre-teach, true or false
 and its Guide D teaching guide (Curriculum Hub). Kindergarten support-block lesson: share by giving 1 to each group at
 a time until none are left, then check the groups are equal: “___ shared into ___ equal groups is ___ in each group.”

@@ -84,7 +84,7 @@ L = dict(
              work=choices(["a", "b"]) + fr("a = 540° ÷ 5 = {B}°"), a="a; 108 (A is regular: equal angles)"),
         dict(stars=3, prompt="A square and 2 equilateral triangles meet at a point. Find angle x.", svg=big_pic(square_tris(s=210, fs=46, lr=62), 5),
              work=fr("360° − {B}° = {B}°"), a="210, 150 (90 + 60 + 60 = 210)"),
-        dict(stars=3, prompt="Dani says: “A decagon has 10 sides, so its angles sum to 10 × 180° = 1,800°.” Explain why Dani is wrong.", svg=None,
+        dict(stars=3, prompt="Dalal says: “A decagon has 10 sides, so its angles sum to 10 × 180° = 1,800°.” Explain why Dalal is wrong.", svg=None,
              work=fr("Triangles = sides − 2 = {B}.") + fr("{B} × 180° = {B}°"), a="8; 8, 1,440"),
     ],
     exit=[
@@ -119,7 +119,7 @@ L["guide"] = guide(
                 "<b>Adds all the angles and stops:</b> “That is the known part. Now take it from 540.”"],
     stuck="Use the table: sides, then sides − 2, then × 180. Draw on a paper polygon and color each triangle.",
     indep="Check every student's first ★ problem within 2 minutes. Read each question aloud. The table from We Do stays on the board.",
-    skip="Protect: lines from 1 vertex, triangles = sides − 2, × 180°. Leave the shapes at a point and Dani (★★★) until the table method is secure.",
+    skip="Protect: lines from 1 vertex, triangles = sides − 2, × 180°. Leave the shapes at a point and Dalal (★★★) until the table method is secure.",
     exits=["1,080°: 8 − 2 = 6 triangles; 6 × 180 = 1,080.", "135°: 1,080 ÷ 8 = 135."],
     show="Show a hexagon. “How many triangles from 1 vertex? What is the angle sum?” (4 triangles, 720°.)",
     stems="“A ___ has ___ sides, so ___ triangles.” “___ × 180° = ___°.” “It is regular, so each angle is ___ ÷ ___ = ___°.”",
@@ -187,8 +187,8 @@ attach(L, {
           ["1. Square corner: 90°.", "2. Equilateral triangle: 60° each.", "3. 360 − 210 = 150."], "Frame: “The angles around the point sum to 360°.”",
           "Put paper shapes around a dot.", "Using 180. Response: “Around a point is 360.”", tell="“Find each angle at the point first.”",
           reveals="Links polygon angles and angles around a point. Skip if overloaded.", tools=[AN(150)]),
-        N("In this problem Dani is wrong.", "Dani used sides × 180. A decagon makes 10 − 2 = 8 triangles: 8 × 180 = 1,440°.", ["1. Triangles = 10 − 2 = 8.", "2. 8 × 180.", "3. Write 1,440."],
-          "Frame: “Dani is wrong because a decagon makes 8 triangles, not 10.”", "Draw a decagon and the lines from 1 vertex.", "Agreeing with Dani. Response: “Count the triangles.”",
+        N("In this problem Dalal is wrong.", "Dalal used sides × 180. A decagon makes 10 − 2 = 8 triangles: 8 × 180 = 1,440°.", ["1. Triangles = 10 − 2 = 8.", "2. 8 × 180.", "3. Write 1,440."],
+          "Frame: “Dalal is wrong because a decagon makes 8 triangles, not 10.”", "Draw a decagon and the lines from 1 vertex.", "Agreeing with Dalal. Response: “Count the triangles.”",
           tell="“Explain with the word triangles.”", reveals="Explains the sides − 2 rule. Skip if overloaded.", tools=[{"k": "column", "op": "x", "a": 180, "b": 8}]),
     ],
     "exit": [
@@ -278,7 +278,7 @@ _cards("youdo", [
          ["Draw a circle round the point: 360°.", "Bar model: 360 = 90 + 60 + 60 + ?."], "“Around a point is a full turn, 360°.”",
          [AN(150), {"k": "barmodel", "mode": "partwhole", "whole": 360, "parts": [90, 60, 60, "?"], "answer": 150}]),
     _sup(["Draw a decagon on dot paper.", "Draw lines from 1 vertex. Count: 8 triangles, not 10.", "8 × 180° = 1,440°."],
-         ["Table: sides 5, 6, 7, 8, 10. Triangles 3, 4, 5, 6, 8."], "“Dani counted sides. We count triangles.”",
+         ["Table: sides 5, 6, 7, 8, 10. Triangles 3, 4, 5, 6, 8."], "“Dalal counted sides. We count triangles.”",
          [COL("x", 180, 8), COL("x", 180, 10)]),
 ])
 _cards("exit", [

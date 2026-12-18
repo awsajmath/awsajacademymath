@@ -139,10 +139,10 @@
   {
    "n": 16,
    "say": "Check your answers and fix any mistakes.",
-   "ask": "Why is Ron wrong?",
+   "ask": "Why is Rashid wrong?",
    "look_for": {
     "right": "1: 1, 4, 0, 6, 2. 14.062. · 2: 0.2; 0.4 + 0.07 · 3: 5; 5 and 0. Both have 5 tenths. The 0 hundredths adds nothing: 4.5 = 4.50.",
-    "mistake": "Agrees with Ron: thinks more digits means a greater number."
+    "mistake": "Agrees with Rashid: thinks more digits means a greater number."
    }
   },
   {

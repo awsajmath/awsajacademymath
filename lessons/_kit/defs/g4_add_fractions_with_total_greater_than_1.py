@@ -1,6 +1,6 @@
 """G4 · Add fractions with total greater than 1. WRM Y5 Autumn Block 4 (Fractions A) Step 11.
 Sources: the step's Guide D teaching guide, teaching slides (2/3 + 5/6 on bars that pass 1 whole, 3/4 + 5/12,
-3/5 + 1/2 + 6/10, Annie's 11/20 + 4/5 km) and worksheet (bars, additions, tins, missing numerators).
+3/5 + 1/2 + 6/10, Amna's 11/20 + 4/5 km) and worksheet (bars, additions, tins, missing numerators).
 One denominator is a multiple of the other; the total passes 1, so the improper answer is also written as a mixed number.
 Pictures are our own: fraction bars of the same length; the total runs into a second whole bar."""
 from defs._yb17 import (WORK, BOX, SBOX, choices, finish, warm_guide, guide, learn_guide, xeq, fbars, R, col, C1, C2,

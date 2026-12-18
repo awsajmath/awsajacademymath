@@ -211,7 +211,7 @@
   {
    "n": 24,
    "say": "Think about how 5% and 10% are linked.",
-   "ask": "Why is Dora right?",
+   "ask": "Why is Dana right?",
    "look_for": {
     "right": "5% is half of 10%: 2 lots of 5% make 10%.",
     "mistake": "Thinking 5% is double 10%."

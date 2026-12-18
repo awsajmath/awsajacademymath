@@ -175,7 +175,7 @@
   {
    "n": 20,
    "say": "Check both numbers.",
-   "ask": "Is Kim right?",
+   "ask": "Is Khadija right?",
    "look_for": {
     "right": "False. 1³ = 1 is right, but 3³ = 3 × 3 × 3 = 27.",
     "mistake": "Circles True: thinks 3³ means 3 × 3."

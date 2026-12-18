@@ -81,7 +81,7 @@ L = dict(
     ],
     exit=[
         dict(wide=True, prompt="1 layer has 6 cubes. There are about 4 layers. Estimate the volume.", svg=None, work=fr("about {B} cm³"), a="about 24"),
-        dict(wide=True, prompt="Jack fills a can with cubes. Jack estimates 25 cm³. Will the real volume be greater or less? Circle one.", svg=None,
+        dict(wide=True, prompt="Jassim fills a can with cubes. Jassim estimates 25 cm³. Will the real volume be greater or less? Circle one.", svg=None,
              work=choices(["greater", "less"]), a="greater: cubes do not fill the curved space."),
     ],
 )

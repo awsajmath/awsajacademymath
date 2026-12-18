@@ -83,12 +83,12 @@ L = dict(
         dict(wide=True, prompt="Use the number line to convert 1 3/4.", svg=qline(arrows={7: M(1, 3, 4)}, w=620), work=CV(1, 3, 4, fs=32),
              a="1 3/4 = 7/4",
              notes="Point to 1 on top and 4/4 below: 'Same point.' Count on 3 quarters from 4/4: 5/4, 6/4, 7/4. 'Land on the mark.' 1 3/4 = 7/4."),
-        dict(prompt="Convert 2 1/3. Teddy says 3/3. Alex says 6/3. Who is right?",
-             svg=col(row(bubble("Teddy", [M(2, 1, 3), "=", (3, 3)], fs=34), bubble("Alex", [M(2, 1, 3), "=", (6, 3)], fs=34), gap=24),
+        dict(prompt="Convert 2 1/3. Talal says 3/3. Ahmed says 6/3. Who is right?",
+             svg=col(row(bubble("Talal", [M(2, 1, 3), "=", (3, 3)], fs=34), bubble("Ahmed", [M(2, 1, 3), "=", (6, 3)], fs=34), gap=24),
                      B([R(3, 7, nb=3, lab=None)], unit=100, h=44), gap=10),
-             work=choices(["Teddy", "Alex", "Neither"]) + f'<p class="frame">2 1/3 = {BOX}</p>',
+             work=choices(["Talal", "Ahmed", "Neither"]) + f'<p class="frame">2 1/3 = {BOX}</p>',
              a="Neither. 2 wholes = 6 thirds, add 1 more third: 7/3.",
-             notes="ASK: 'What did Teddy do?' (Added 2 + 1.) 'Each whole is 3 thirds, not 1.' 'What did Alex do?' (2 × 3 = 6.) 'Alex found the wholes but forgot the extra third.' Count the bars: 3, 6, 7. 7/3."),
+             notes="ASK: 'What did Talal do?' (Added 2 + 1.) 'Each whole is 3 thirds, not 1.' 'What did Ahmed do?' (2 × 3 = 6.) 'Ahmed found the wholes but forgot the extra third.' Count the bars: 3, 6, 7. 7/3."),
         dict(prompt="True or false? The missing numerator is 16 every time.",
              svg=row(xeq([M(2, 4, 6), "=", (None, 6)], fs=28), xeq([M(5, 1, 3), "=", (None, 3)], fs=28), xeq([M(3, 1, 5), "=", (None, 5)], fs=28), gap=30),
              work=choices(["True", "False"]), a="True. 16/6, 16/3 and 16/5.",
@@ -122,8 +122,8 @@ L = dict(
         dict(wide=True, work="", prompt="Convert 2 3/5 to an improper fraction. Count the parts in the wholes, then add.",
              svg=row(B([R(5, 13, nb=3, lab=None)], unit=120, h=50), CV(2, 3, 5), gap=30),
              a="10/5 + 3/5 = 13/5"),
-        dict(wide=True, work="", prompt="Teddy says 3 1/4 = 5/4. Is Teddy right? Write the correct improper fraction.",
-             svg=row(bubble("Teddy", [M(3, 1, 4), "=", (5, 4)], fs=30), CV(3, 1, 4), gap=40),
+        dict(wide=True, work="", prompt="Talal says 3 1/4 = 5/4. Is Talal right? Write the correct improper fraction.",
+             svg=row(bubble("Talal", [M(3, 1, 4), "=", (5, 4)], fs=30), CV(3, 1, 4), gap=40),
              a="No. 3 wholes = 12 quarters, + 1 = 13/4"),
     ],
 )
@@ -146,12 +146,12 @@ L["guide"] = {
     "I Do": """<h4>Teaching route</h4><ol><li>Same bar, two names: 1 2/3 = 5/3.</li><li>Whole numbers as quarters: 1 = 4/4, 2 = 8/4, 3 = 12/4 (multiply the whole by the denominator).</li><li>The full stem: 3 4/5 = 15/5 + 4/5 = 19/5.</li></ol>
 <h4>Watch for</h4><ul><li><b>Adds whole + numerator (3 4/5 = 7/5):</b> “Each whole is 5 fifths, not 1.”</li><li><b>Forgets the fractional part (15/5):</b> point to the last parts: “How many more?”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A counts the parts in the wholes, partner B adds the extra parts. Both say the stem.</p>
-<h4>Watch for</h4><ul><li><b>Teddy (2 + 1 = 3/3):</b> “Each whole is 3 thirds.”</li><li><b>Alex (2 × 3 = 6/3):</b> “You found the wholes. Now add the extra part.”</li><li><b>Number line:</b> “Count the jumps, not the marks.”</li></ul>
+<h4>Watch for</h4><ul><li><b>Talal (2 + 1 = 3/3):</b> “Each whole is 3 thirds.”</li><li><b>Ahmed (2 × 3 = 6/3):</b> “You found the wholes. Now add the extra part.”</li><li><b>Number line:</b> “Count the jumps, not the marks.”</li></ul>
 <h4>If stuck</h4><p>Smaller numbers first (1 1/4), times table square on the table.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Fraction strips, a 0 to 4 number line and a times table square on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: count parts in the wholes, add the fractional part, say the stem. Leave the ★★★ problems (Tiny, missing number) until the bar method is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>2 3/5 = 10/5 + 3/5 = 13/5. Shows: wholes → parts, then add.</li><li>Teddy, 3 1/4 = 5/4: No, 13/4. Shows: can justify the correct conversion.</li></ul>
-<h4>Show call</h4><p>Teddy (3 + 2 = 5/4) and Alex (3 × 2 = 6/4) for 3 1/4: “What did each get wrong? What is correct?” (13/4.)</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>2 3/5 = 10/5 + 3/5 = 13/5. Shows: wholes → parts, then add.</li><li>Talal, 3 1/4 = 5/4: No, 13/4. Shows: can justify the correct conversion.</li></ul>
+<h4>Show call</h4><p>Talal (3 + 2 = 5/4) and Ahmed (3 × 2 = 6/4) for 3 1/4: “What did each get wrong? What is correct?” (13/4.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“The whole number is ___. That is ___ fifths. There are ___ more fifths. ___ + ___ = ___. So the improper fraction is ___.”</p><h4>Support</h4><p>Fraction strips, cubes, a number line and a times table square.</p>""",
 }
@@ -201,10 +201,10 @@ for p, g in zip(L["wedo"], [
         tier2="Hop a finger along each quarter and say the fraction.",
         steps="1. Find 1 on top. 2. Read 4/4 below it. 3. Count on 3 jumps. 4. Write 7/4.",
         watch="Counting the tick marks, not the jumps (6/4). Response: “Count the jumps between the marks.”"),
-    _gd(point="Spot both errors: Teddy adds, Alex forgets the extra part.", say="“What did Teddy do? What did Alex do?”",
+    _gd(point="Spot both errors: Talal adds, Ahmed forgets the extra part.", say="“What did Talal do? What did Ahmed do?”",
         student="“Neither. 2 wholes are 6 thirds, plus 1 more is 7/3.”",
-        ell="Frame: “Teddy is wrong because ___. Alex is wrong because ___.”", tier2="Point to the bars: count all the shaded thirds.",
-        watch="Choosing Alex (6/3 looks right). Response: “6/3 is exactly 2. Where is the 1/3?”"),
+        ell="Frame: “Talal is wrong because ___. Ahmed is wrong because ___.”", tier2="Point to the bars: count all the shaded thirds.",
+        watch="Choosing Ahmed (6/3 looks right). Response: “6/3 is exactly 2. Where is the 1/3?”"),
     _gd(point="Different mixed numbers can have the same numerator.", say="“Check each one: multiply, then add.”",
         student="“True. 2 × 6 + 4 = 16, 5 × 3 + 1 = 16, 3 × 5 + 1 = 16.”",
         ell="Forced choice first: “True or false?” Then “because ___.”", tier2="Give each student one to check with a bar sketch.",
@@ -259,8 +259,8 @@ for p, g in zip(L["exit"], [
         ell="Read the question aloud. Stem on the board: “The whole number is ___. That is ___ fifths.”",
         tier2="The bar is on the page; let them count. No other help.",
         watch="Writing 10/5 (forgot the 3) or 5/5 (2 + 3). Note it: re-teach with the bar tomorrow."),
-    _gd(point="Teddy is wrong: 3 1/4 = 13/4.", reveals="Can justify the correct conversion, not just compute it.",
-        ell="Read Teddy's bubble aloud. Frame: “No, because each whole is ___ quarters.”",
+    _gd(point="Talal is wrong: 3 1/4 = 13/4.", reveals="Can justify the correct conversion, not just compute it.",
+        ell="Read Talal's bubble aloud. Frame: “No, because each whole is ___ quarters.”",
         tier2="Read the yes or no question aloud. Times table square allowed.",
         watch="Writing 12/4 (forgot the 1). Note it: “You found the wholes, now add the extra part.”"),
 ]): p["guide"] = g
@@ -332,8 +332,8 @@ upgrade(L, {
         dict(intro="In this problem we use the number line.", tools=[NL4],
              steps=["Find 1 on top. Below it is 4/4.", "Count on 3 quarters: 5/4, 6/4, 7/4.", "Write 7/4."],
              point="The number line shows both names at the same point: 1 3/4 and 7 quarters are the same distance from 0."),
-        dict(intro="In this problem we check Teddy and Alex.", tools=[MX(2, 1, 3)],
-             steps=["Teddy added 2 + 1: wrong.", "Alex did 2 × 3 = 6 but did not add the 1 third.", "2 wholes = 6 thirds, add 1: 7/3.", "Circle Neither."]),
+        dict(intro="In this problem we check Talal and Ahmed.", tools=[MX(2, 1, 3)],
+             steps=["Talal added 2 + 1: wrong.", "Ahmed did 2 × 3 = 6 but did not add the 1 third.", "2 wholes = 6 thirds, add 1: 7/3.", "Circle Neither."]),
         dict(intro="In this problem we decide if it is true or false.", tools=[MX(2, 4, 6), MX(5, 1, 3), MX(3, 1, 5)],
              steps=["2 × 6 + 4 = 16.", "5 × 3 + 1 = 16.", "3 × 5 + 1 = 16.", "All are 16: circle True."]),
     ],
@@ -359,7 +359,7 @@ upgrade(L, {
     "exit": [
         dict(intro="In this problem we convert 2 3/5.", tools=[MX(2, 3, 5)],
              steps=["2 wholes = 10 fifths.", "Add 3 fifths: 13 fifths.", "Write 13/5."]),
-        dict(intro="In this problem we check Teddy.", tools=[MX(3, 1, 4)],
+        dict(intro="In this problem we check Talal.", tools=[MX(3, 1, 4)],
              steps=["3 wholes = 12 quarters.", "Add 1 quarter: 13 quarters.", "Circle No. Write 13/4."]),
     ],
 }, WARM4, "In this lesson we will change mixed numbers into improper fractions. We count the parts in the wholes, then add the extra parts.",
@@ -421,7 +421,7 @@ done(L, warm=[
         m2i(2, 3, 6),
         S(["Make a floor line from 0 to 2 in quarters.", "Hop from 0 in quarters to 1 3/4. Count the hops: 7."], ["Draw the line. Write 4/4 under 1.", "Count on 3 quarters: 5/4, 6/4, 7/4."],
           "“Count the quarters from 0.”", [NL(0, 2, den=4, labels="all", marks=["7/4"])]),
-        m2i(2, 1, 3, "Teddy forgot the 2 wholes. Alex forgot the 1 more third."),
+        m2i(2, 1, 3, "Talal forgot the 2 wholes. Ahmed forgot the 1 more third."),
         S(["Make 2 4/6, 5 1/3 and 3 1/5 with strips.", "Count all the parts in each: 16, 16, 16."], ["Draw the bars for each one.", "2 × 6 + 4, 5 × 3 + 1, 3 × 5 + 1: all 16."],
           "“Wholes times parts, then add the extra parts.”", [MIX(2, 4, 6, "improper"), MIX(5, 1, 3, "improper"), MIX(3, 1, 5, "improper")]),
     ],
@@ -441,7 +441,7 @@ done(L, warm=[
     ],
     "exit": [
         m2i(2, 3, 5),
-        m2i(3, 1, 4, "Teddy counted only 1 whole."),
+        m2i(3, 1, 4, "Talal counted only 1 whole."),
     ],
 })
 

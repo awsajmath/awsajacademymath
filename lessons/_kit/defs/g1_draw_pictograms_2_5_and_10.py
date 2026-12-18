@@ -76,7 +76,7 @@ L = dict(
         dict(stars=3, prompt="Complete the pictogram. 1 circle = 5 days.", wide=True,
              svg=blank(["sun", "cloud", "rain"], ("Weather", "Pictogram"), "5 days", [("t", 15), ("t", 10), ("t", 5)], "Tally"),
              a="sun 3, cloud 2, rain 1 circle"),
-        dict(stars=3, prompt="1 circle = 10. Kim needs to show 35. Circle the right way.",
+        dict(stars=3, prompt="1 circle = 10. Khadija needs to show 35. Circle the right way.",
              work=choices(["3 circles", "3 and a half circles", "35 circles"]), a="3 and a half circles"),
     ],
     exit=[

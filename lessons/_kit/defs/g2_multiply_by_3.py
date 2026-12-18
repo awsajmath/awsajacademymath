@@ -58,7 +58,7 @@ L = dict(
         dict(prompt="Complete the number line.", wide=True, svg=jumps(3, 9, blanks={5, 6, 7, 8, 9}, unit=62),
              work=frame(f'9 × 3 = {BOX}'), a="15, 18, 21, 24, 27. 9 × 3 = 27",
              notes="Jump together with your finger: '+3, +3.' Students write each number. ASK: 'How many jumps of 3 to get to 27?' (9, so 9 × 3 = 27.)"),
-        dict(prompt="Jack knows 5 × 3 = 15. Use it to find 6 × 3.", svg=roomy(label(cols_array(3, 6, extra=1), "6 columns of 3", 22)),
+        dict(prompt="Jassim knows 5 × 3 = 15. Use it to find 6 × 3.", svg=roomy(label(cols_array(3, 6, extra=1), "6 columns of 3", 22)),
              work=frame('5 × 3 = 15') + frame(f'6 × 3 = 15 + {BOX} = {BOX}'), a="6 × 3 = 15 + 3 = 18",
              notes="Cover the yellow column. SAY: '5 columns of 3 is 15.' Uncover it: 'One more group of 3. 15 + 3 = 18.' ASK: 'Is 6 groups of 3 6 more than 5 groups of 3?' (No, 3 more.)"),
     ],
@@ -74,8 +74,8 @@ L = dict(
              work=frame(f'10 × 3 = {BOX}'), a="9, 15, 21, 30. 10 × 3 = 30"),
         dict(stars=2, prompt="Draw 6 equal groups of 3.", svg=draw_box(340, 140).replace('<svg ', '<svg data-write="1" ', 1),
              work=frame(f'{BOX} × 3 = 18'), a="3 + 3 + 3 + 3 + 3 + 3 = 18. 6 × 3 = 18"),
-        dict(stars=3, prompt="Dora says 6 groups of 3 is 6 more than 5 groups of 3. Is Dora correct? Circle Yes or No.",
-             svg=svg.speech("Dora", "6 groups of 3 is 6 more|than 5 groups of 3.", 230),
+        dict(stars=3, prompt="Dana says 6 groups of 3 is 6 more than 5 groups of 3. Is Dana correct? Circle Yes or No.",
+             svg=svg.speech("Dana", "6 groups of 3 is 6 more|than 5 groups of 3.", 230),
              work=yes_no() + frame(f'It is {BOX} more.'), a="No. It is 3 more (15, then 18)"),
         dict(stars=3, prompt="Use 10 × 3 = 30 to find 12 × 3.", svg=label(bar(3, 12, '', w=420), "10 × 3 = 30, then 2 more 3s", 22),
              work=frame(f'12 × 3 = 30 + {BOX} = {BOX}'), a="12 × 3 = 30 + 6 = 36"),
@@ -110,7 +110,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>“6 × 3 and 3 × 6 are different”:</b> turn the array. “Same counters, same total.”</li><li><b>Recites from 1 × 3 every time:</b> “You know 5 × 3 = 15. Count on one more 3.”</li></ul>
 <h4>If stuck</h4><p>Forced choice: “Is 4 × 3 twelve or fifteen?” Then count the jumps to check.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep counters and a 0 to 30 number line on the tables.</p>
-<h4>Skip if overloaded</h4><p>Protect: equal groups of 3, repeated addition, ___ × 3, on the array and number line. Leave the ★★★ Dora and 12 × 3 problems until the core link is secure.</p>""",
+<h4>Skip if overloaded</h4><p>Protect: equal groups of 3, repeated addition, ___ × 3, on the array and number line. Leave the ★★★ Dana and 12 × 3 problems until the core link is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>4 equal groups of 3: 3 + 3 + 3 + 3 = 12 and 4 × 3 = 12. Shows: groups, repeated addition, × 3.</li><li>Number line 0, 3, 6, 9, 12, 15, 18 and 6 × 3 = 18. Shows: counts in 3s to a × fact.</li></ul>
 <h4>Show call</h4><p>Show an array of 9 rows of 3. “Write two multiplication sentences for this array.” (9 × 3 = 27 and 3 × 9 = 27.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
@@ -209,12 +209,12 @@ for p, g in zip(L["youdo"], [
         ell="Students say what they drew: “I drew 6 groups of 3.”",
         tier2="Give 6 paper plates and 18 counters to build before drawing.",
         watch="Drawing 3 groups of 6 (still 18, but not the stem). Response: “How many groups did the question say?”"),
-    _gd(point="★★★ One more group of 3 is 3 more, not 6 more.", student="“Dora is wrong. 6 groups of 3 is 3 more than 5 groups of 3.”",
-        steps="1. Find 5 × 3. 2. Find 6 × 3. 3. How many more? 4. Say if Dora is correct.",
+    _gd(point="★★★ One more group of 3 is 3 more, not 6 more.", student="“Dana is wrong. 6 groups of 3 is 3 more than 5 groups of 3.”",
+        steps="1. Find 5 × 3. 2. Find 6 × 3. 3. How many more? 4. Say if Dana is correct.",
         tell="“Look at what changes: one more group. How big is one group?”",
-        ell="Pre-teach “correct” = right. Frame: “Dora is not correct because ___.”",
+        ell="Pre-teach “correct” = right. Frame: “Dana is not correct because ___.”",
         tier2="Build 5 groups of 3, then add one group. Count the new counters.",
-        watch="Agreeing with Dora because 6 is in the question. Response: “One more group. How many in a group?”",
+        watch="Agreeing with Dana because 6 is in the question. Response: “One more group. How many in a group?”",
         reveals="Whether the student understands the size of a group."),
     _gd(point="★★★ Derive 12 × 3 from 10 × 3.", say="“10 × 3 = 30. Two more 3s?”",
         steps="1. Start with 10 × 3 = 30. 2. Two more 3s is 6. 3. Add: 30 + 6.",
@@ -270,7 +270,7 @@ upgrade(L, {
         ("In this problem we write two multiplications for a bar model.", None, [{"k": "barmodel", "mode": "equal", "groups": 7, "each": 3, "total": "?", "answer": 21}]),
         ("In this problem we fill the number line in 3s.", None, [{"k": "numberline", "from": 0, "to": 30, "step": 3, "labels": [0, 3, 6, 12, 18, 24, 27]}]),
         ("In this problem we draw 6 equal groups of 3.", None, [{"k": "equalgroups", "groups": 6, "each": 3, "total": 18}]),
-        ("In this problem we check what Dora says.", None, [{"k": "array", "rows": 3, "cols": 6, "split": 5}]),
+        ("In this problem we check what Dana says.", None, [{"k": "array", "rows": 3, "cols": 6, "split": 5}]),
         ("In this problem we use 10 × 3 to find 12 × 3.", None, [{"k": "array", "rows": 3, "cols": 12, "split": 10}]),
     ],
     "exit": [
@@ -459,7 +459,7 @@ set_nopencil(L, {
         dict(mode='say', prompt='Tell me your answer.', frame='7 × 3 = 21, 3 × 7 = ___.', correct_when='Says it (or points while the adult says it): 7 × 3 = 21, 3 × 7 = 21', tool={'k': 'barmodel', 'mode': 'equal', 'groups': 7, 'each': 3, 'total': '?', 'answer': 21}),
         dict(mode='tap', card='number', prompt='Point to the answer.', choices=[20, 30, 40], answer=30, correct_when='Points to or taps 30: 9, 15, 21, 30. 10 × 3 = 30', tool={'k': 'numberline', 'from': 0, 'to': 30, 'step': 3, 'labels': [0, 3, 6, 12, 18, 24, 27]}),
         dict(mode='hold_up', card='fingers', prompt='Show the missing number on your fingers or a card.', choices=[5, 6, 7], answer=6, correct_when='Shows 6 (fingers or the 6 card): 3 + 3 + 3 + 3 + 3 + 3 = 18. 6 × 3 = 18', tool={'k': 'equalgroups', 'groups': 6, 'each': 3, 'total': 18}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Dora correct?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. It is 3 more (15, then 18)', tool={'k': 'equalgroups', 'groups': 3, 'each': 6, 'total': '?', 'answer': 18}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Dana correct?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. It is 3 more (15, then 18)', tool={'k': 'equalgroups', 'groups': 3, 'each': 6, 'total': '?', 'answer': 18}),
         dict(mode='hold_up', card='number', prompt='Show the answer to 12 × 3 with your number cards.', choices=[35, 36, 37], answer=36, correct_when='Shows 36 (the number cards): 12 × 3 = 30 + 6 = 36', tool={'k': 'equalgroups', 'groups': 3, 'each': 12, 'total': '?', 'answer': 36}),
     ],
     "exit": [

@@ -23,7 +23,7 @@
   "6bf8d69974": "Prerequisite first: the right side is past, the left side is to. Then ask, where is the long hand?",
   "86b211c61e": "Choice of 2: show only a and b. Ask, is the long hand on 3 or 9?",
   "b345d25707": "Fewer: check A and B only. Ask, is the long hand on 3?",
-  "cf79cb46c1": "Prerequisite first: say the long hand is minutes, the short hand is hours. Then read each hand.",
+  "fb1db603b4": "Prerequisite first: say the long hand is minutes, the short hand is hours. Then read each hand.",
   "a919b45ec0": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
  }
 }

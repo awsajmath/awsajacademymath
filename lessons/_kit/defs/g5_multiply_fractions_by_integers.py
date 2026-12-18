@@ -1,6 +1,6 @@
 """G5 · Multiply fractions by integers. WRM Y6 Autumn Block 4 (Fractions B) Step 1.
 Sources: the step's teaching slides, worksheet (2/5 × 4 on bars, patterns in 1/3 × 1 to 6, 2 2/5 × 3 on bars, match
-the calculations, answers in simplest form, missing numbers, Tommy's dog food, towers of gray and red blocks), TA
+the calculations, answers in simplest form, missing numbers, Tamim's dog food, towers of gray and red blocks), TA
 pre-teach, true or false and its Guide D teaching guide (Curriculum Hub).
 Core idea (Guide D): fraction × integer is repeated addition: multiply the numerator, keep the denominator, then
 simplify or write a mixed number (2/5 × 4 = 8/5 = 1 3/5). A mixed number × integer: partition, multiply the whole and
@@ -76,7 +76,7 @@ L = dict(
         dict(stars=3, prompt="True or false? Explain why.", svg=E((3, 8), "×", "4", "=", ("m", 1, 1, 2)),
              work=choices(["True", "False"]) + '<p class="frame">Because ___</p>', a="True. 12/8 = 1 4/8 = 1 1/2."),
         dict(stars=3, prompt="How tall is the tower?", svg=story(["Gray block:", ("m", 2, 1, 4), "cm"], ["Red block:", ("m", 1, 1, 2), "cm"],
-                                                                   ["Jo stacks 4 gray"], ["and 2 red blocks."], fs=34),
+                                                                   ["Joud stacks 4 gray"], ["and 2 red blocks."], fs=34),
              work=True, a="2 1/4 × 4 = 9 cm; 1 1/2 × 2 = 3 cm; 9 + 3 = 12 cm"),
     ],
     exit=[

@@ -16,7 +16,7 @@
   {"n": 14, "say": "Start at 1 star and go as far as you can.", "ask": "What is 2 × 5?", "look_for": {"right": "10", "mistake": "Writes 7: adds 2 and 5, not 2 fives."}},
   {"n": 15, "say": "Count jumps, not marks.", "ask": "What is 4 × 5?", "look_for": {"right": "20", "mistake": "Writes 4: counts the jumps, not in 5s."}},
   {"n": 16, "say": "Look out: 5 × 0 means 5 groups of nothing.", "ask": "What is 5 × 0?", "look_for": {"right": "55 · 7 · 0 · 2", "mistake": "Writes 5 for 5 × 0: thinks × 0 leaves 5."}},
-  {"n": 17, "say": "2 steps.", "ask": "How much change does Jack get?", "look_for": {"right": "30 dh. 4 × 5 = 20, 50 − 20 = 30.", "mistake": "Stopping at 20."}},
+  {"n": 17, "say": "2 steps.", "ask": "How much change does Jassim get?", "look_for": {"right": "30 dh. 4 × 5 = 20, 50 − 20 = 30.", "mistake": "Stopping at 20."}},
   {"n": 18, "say": "Mark your own work with a colored pen.", "ask": "What is 11 × 5?", "look_for": {"right": "1: 10 · 2: 20 · 3: 55 · 7 · 0 · 2 · 4: 30 dh. 4 × 5 = 20, 50 − 20 = 30.", "mistake": "3: writes 50 for 11 × 5: stops at 10 fives."}},
   {"n": 19, "say": "Show me what you learned today on your own.", "ask": "What is 10 × 5?", "look_for": {"right": "50 · 3", "mistake": "Writes 15 for 10 × 5, adding."}},
   {"n": 20, "say": "Count the groups.", "ask": "Is 7 fives less than 8 fives?", "look_for": {"right": "< (7 fives is less than 8 fives)", "mistake": "Circles >: compares the first numbers, 7 and 5, not the groups of 5."}},
