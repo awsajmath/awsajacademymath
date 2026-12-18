@@ -7900,13 +7900,14 @@
     }
     function hourSee(h, m, st, pic) {
       if (m === 0) return { text: `Look at the ${SH}. Which number does it point to? That is the hour.` };
-      if (m === 30 && /hour hand is between and/i.test(t)) return { text: `The ${SH} is halfway between 2 numbers. Which 2 numbers? Which one has it just gone past? That is the hour.` };
-      if (m === 30 && (st === 'half' || gn <= 1)) return { text: `The ${SH} is halfway between 2 numbers. Which number has it just gone past? That is the hour.` };
+      if (m === 30 && /hour hand is between and/i.test(t)) return { text: `The ${SH} is halfway between 2 numbers. Which 2 numbers? Which one has it gone past? That is the hour.` };
+      if (m === 30 && (st === 'half' || gn <= 1)) return { text: `The ${SH} is halfway between 2 numbers. Which number has it gone past? That is the hour.` };
       if (m === 30) return { text: `The ${SH} is halfway between 2 numbers. Which number has it gone past? That is the hour.` };
       if ((st === 'qt' || st === 'to') && m < 45) return { text: `The ${SH} is going to the next number. Which number? That is the hour it is going to.` };
       if (st === 'qt' || st === 'to') return { text: `The ${SH} is nearly at a number. Which number? That is the hour it is going to.` };
       if (m >= 50) return { text: `The ${SH} is nearly at a number, but not there yet. Which number has it gone past? That is the hour.` };
       if (m > 30) return { text: `The ${SH} is between 2 numbers. Which number has it gone past? That is the hour.` };
+      if (m > 10) return { text: `The ${SH} is between 2 numbers. Which number has it gone past? That is the hour.` };   // "just past" only for about 1-10 minutes, as the cards do
       return { text: `The ${SH} has just gone past a number. Which number? That is the hour.` };
     }
     const sayLast = { oc: 'Say the time: ☐ o’clock.', half: 'Say the time: half past ☐.', qp: 'Say the time: quarter past ☐.', qt: 'Say the time: quarter to ☐.', past: 'Say the time: ☐ minutes past ☐.', to: 'Say the time: ☐ minutes to ☐.', dig: 'Write the hour, then :, then the minutes. The minutes always have 2 digits.' };
@@ -8000,7 +8001,7 @@
       else if (sty === 'half') { mk.push({ text: `Half past: turn the ${LH} half way round from 12. The ${SH} moves half way to the next number.` });
         see.push({ text: `${w.say === 'dig' ? `${ph} is half past ${h}. ` : ''}Half past: the ${LH} goes half way round from 12. Where does it stop?`, pic: E({ shade: [0, 30] }) }); minT = `the ${LH} points to ${rn(6)}`; hourT = `the ${SH} is halfway between ${rn(h)} and ${rn(ttNext(h))}`; }
       else if (sty === 'qp') { mk.push({ text: `Quarter past: turn the ${LH} a quarter of the way round from 12.` });
-        see.push({ text: `Quarter past: the ${LH} goes a quarter of the way round from 12. Where does it stop?`, pic: E({ shade: [0, 15] }) }); minT = `the ${LH} points to 3`; hourT = `the ${SH} has just gone past ${h}`; }
+        see.push({ text: `Quarter past: the ${LH} goes a quarter of the way round from 12. Where does it stop?`, pic: E({ shade: [0, 15] }) }); minT = `the ${LH} points to 3`; hourT = `the ${SH} has gone past ${h}: it is between ${h} and ${ttNext(h)}`; }
       else if (sty === 'qt') { mk.push({ text: `Quarter to: turn the ${LH} three quarters of the way round. A quarter is left to go to 12.` });
         see.push({ text: `Quarter to: the ${LH} is a quarter of the way before 12. Where is that?`, pic: E({ shade: [45, 60] }) }); minT = `the ${LH} points to 9`; hourT = `the ${SH} is nearly at ${w.to}`; }
       else if (sty === 'to') { const b = 60 - m; if (b % 5) return null;
@@ -8010,7 +8011,7 @@
         mk.push({ text: `Turn the ${LH} from 12 in 5s: ${Array.from({ length: k }, (_, i) => (i + 1) * 5).join(', ')}${r ? `. Then ${r} small ${r === 1 ? 'mark' : 'marks'} more` : ''}.` });
         see.push({ text: `${w.say === 'dig' ? `${ph} is ${m} minutes past ${h}. ` : ''}Count in 5s from 12 to ${k * 5}.${r ? ` Then count on ${r} small ${r === 1 ? 'mark' : 'marks'}.` : ''} Stop there.`, pic: E({ ring: { dir: 1, all: true } }) });
         minT = r ? `the ${LH} points ${r} small ${r === 1 ? 'mark' : 'marks'} past ${k || 12}` : `the ${LH} points to ${k || 12}`;
-        hourT = m < 30 ? `the ${SH} has just gone past ${h}` : m === 30 ? `the ${SH} is halfway between ${h} and ${ttNext(h)}` : `the ${SH} has gone past ${h}: it is between ${h} and ${ttNext(h)}`; }
+        hourT = m <= 10 ? `the ${SH} has just gone past ${h}` : m === 30 ? `the ${SH} is halfway between ${h} and ${ttNext(h)}` : `the ${SH} has gone past ${h}: it is between ${h} and ${ttNext(h)}`; }
       see.push({ text: `${ph[0].toUpperCase() + ph.slice(1)}: ${minT}, and ${hourT}. Draw both hands: the ${LH} long and thin, the ${SH} short and thick.` });
       const qk = { text: see[see.length - 1].text, pic: E({}) };
       return out('draw', mk, see, qk, `${h}:${pad(m)}`);
@@ -8035,7 +8036,7 @@
         const qtr = gn >= 2 || /quarter/i.test((window.LESSON || {}).title || '') || w.say === 'qp' || w.say === 'qt';   // K, and G1 outside the quarter lessons: no quarters
         const see = [qtr ? { text: `Split the clock into 4 quarters. ${rule}`, pic: EMPTY({ quarters: w.say !== 'oc' }) } : { text: rule, pic: EMPTY(w.say === 'half' ? { shade: [0, 30] } : {}) }];
         see.push({ text: /Circle/i.test(t) ? 'Which number does it point to? Circle it.' : 'Which number does the minute hand point to?' });
-        if (hourQ) see.push({ text: `${say[0].toUpperCase() + say.slice(1)} ${w.to || w.h}: ${w.say === 'qt' ? `it is not ${w.to} o’clock yet. The hour hand is nearly at ${w.to}` : `the hour hand has just gone past ${w.h}`}. Which 2 numbers is it between?` });
+        if (hourQ) see.push({ text: `${say[0].toUpperCase() + say.slice(1)} ${w.to || w.h}: ${w.say === 'qt' ? `it is not ${w.to} o’clock yet. The hour hand is nearly at ${w.to}` : `the hour hand has gone past ${w.h}`}. Which 2 numbers is it between?` });
         return out('where', mk, see, { text: `${rule} Which number does it point to?`, pic: see[0].pic }, `${w.m}`);
       }
     }

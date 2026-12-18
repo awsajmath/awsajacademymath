@@ -58,6 +58,11 @@ The template is the last in the list, so it only sees problems no other type tak
 - Digital clock picture: 14 px more room below.
 - New claims: g1-describe-turns pre-2 (a face with only 12, 3, 6, 9), g1-quarter-past-and-quarter-to exit-1.
 
+## Hour-hand wording fix (18 Dec, from the L5 spot check)
+- Half past: the See it hour question no longer says "just gone past" (halfway is not "just" past): "Which number has it gone past?". The "where" hour line (half past, quarter past) says "the hour hand has gone past N".
+- "Just past" only for about 1-10 minutes past, as the cards do. 11-29 minutes past (quarter past, 20 past, 4:25, 2:17): "The short hand is between 2 numbers. Which number has it gone past?" and, in draws, "the short hand has gone past 4: it is between 4 and 5".
+- Dump diff against the earlier dump: 98 tell-time problems changed step text, no other type changed, count still 257.
+
 ## Later
 - "Pick the clock" kind, not built (10): k-tell-the-time-to-the-half-hour wedo-0, youdo-4; k-tell-the-time-to-the-hour wedo-0; g1-o-clock-and-half-past wedo-0, youdo-4; g1-quarter-past-and-quarter-to wedo-0, youdo-5; g1-tell-time-past-the-hour wedo-0; g1-tell-time-to-the-hour youdo-6; g2-read-time-on-a-digital-clock youdo-6.
 - Could claim later: g2-read-time-on-a-digital-clock youdo-7, g1-tell-time-past-the-hour youdo-6.
