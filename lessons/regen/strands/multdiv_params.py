@@ -1280,3 +1280,19 @@ def _tens(text):
 
 
 ROUND3["multdiv_tens"] = _tens
+
+
+_EST_THEN = re.compile(r"^(?:Find ([\d,]+) × (\d+)\. Estimate first(?:: [\d,]+ × \d+ = [\d,]+)?\.|Estimate first: [\d,]+ × \d+\. Then work out ([\d,]+) × (\d+)\.) \|")
+
+
+def _estimate6(text):
+    """round 6: estimate first, then the exact product (kind then; form given, first or est), else the round 5 kinds"""
+    m = _EST_THEN.match(text)
+    if not m:
+        return _estimate(text)
+    a, b = [int(x.replace(",", "")) for x in (m.group(1, 2) if m.group(1) else m.group(3, 4))]
+    form = "first" if text.startswith("Estimate first") else "given" if re.match(r"Find [\d,]+ × \d+\. Estimate first: ", text) else "est"
+    return {"kind": "then", "form": form, "c": 0 if a < 100 else 1 if b < 10 else 2}
+
+
+ROUND3["multdiv_estimate"] = _estimate6

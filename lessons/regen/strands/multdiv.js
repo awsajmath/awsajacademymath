@@ -3133,7 +3133,10 @@
   // Tiers (c): mul 3 digits × 1 digit, 4 digits × 1 digit, 4 digits × 2 digits; sub 3 digits, 4 digits; notmore ÷ 2 to 5,
   // 6 to 9, 11 to 25; div 3 digits ÷ 2 digits (to 20 to 50), 4 digits ÷ 2 digits.
   var ES_TIERS = { mul: [{ c: 0, simple: 1 }, { c: 1, simple: 1 }, { c: 2, simple: 1 }], sub: [{ c: 0, simple: 1 }, { c: 1, simple: 1 }],
-    notmore: [{ c: 0, simple: 1 }, { c: 1, simple: 1 }, { c: 2, simple: 1 }], div: [{ c: 0, simple: 1 }, { c: 1, simple: 1 }] };
+    notmore: [{ c: 0, simple: 1 }, { c: 1, simple: 1 }, { c: 2, simple: 1 }], div: [{ c: 0, simple: 1 }, { c: 1, simple: 1 }],
+    // round 6: then (estimate first, then the exact product): 2 digits × 2 digits (each to the nearest 10), 4 digits × 1 digit
+    // (to the nearest 100), 4 digits × 2 digits (the thousands, and the nearest 10)
+    then: [{ c: 0, simple: 1 }, { c: 1, simple: 1 }, { c: 2, simple: 1 }] };
   function esNear(r, lead, p) { var u = Math.pow(10, p), off = ri(r, -Math.floor(u * 0.28), Math.floor(u * 0.28)); return lead * u + off; }
   D.multdiv_estimate = {
     label: 'Estimate: circle the closest, round and work it out', grades: ['G4', 'G5'],
@@ -3161,6 +3164,14 @@
           if (at2 === 0 && rs === 1) at2 = 1;
           return { kind: kind, a: x, b: y, ra: ra2 * Math.pow(10, p), rb: rs * Math.pow(10, p), at: at2 };
         }
+        if (kind === 'then') {
+          var off = function (lo, hi) { var o = ri(r, lo, hi); return r() < 0.5 ? -o : o; }, ta, tb, tra, trb;
+          if (c === 0) { tra = 10 * ri(r, 2, 9); trb = 10 * ri(r, 2, 9); ta = tra + off(1, 4); tb = trb + off(1, 4); }
+          else if (c === 1) { tra = 100 * ri(r, 11, 99); trb = ri(r, 3, 9); ta = tra + off(1, 30); tb = trb; if (tra % 1000 === 0) continue; }
+          else { tra = 1000 * ri(r, 2, 8); trb = 10 * ri(r, 2, 6); ta = tra + off(50, 280); tb = trb + off(1, 4); }
+          if (ta === tb || ta % 10 === 0) continue;
+          return { kind: kind, a: ta, b: tb, ra: tra, rb: trb };
+        }
         if (kind === 'notmore') {
           var k = c === 0 ? ri(r, 2, 5) : c === 1 ? ri(r, 6, 9) : ri(r, 11, 25), m = ri(r, 1, 9) * 10, lo2 = k * m, n2 = ri(r, lo2 + 1, lo2 + k * 10 - 1);
           return { kind: kind, k: k, m: m, n: n2, sw: r() < 0.5 };
@@ -3175,6 +3186,19 @@
     },
     build: function (v, P) {
       var A = fmt(v.a), B = fmt(v.b);
+      if (v.kind === 'then') {
+        // params.form: given ("Find 3,504 × 5. Estimate first: 3,500 × 5 = 17,500."), first ("Estimate first: 40 × 20. Then work
+        // out 35 × 23."), est ("Find 4,267 × 34. Estimate first. | Estimate: 4,000 × 30 = []")
+        var est2 = v.ra * v.rb, ex2 = v.a * v.b, RA = fmt(v.ra), RB = fmt(v.rb), f3 = P.form || 'est', pr3, fr3, an3;
+        if (f3 === 'given') { pr3 = 'Find ' + A + ' × ' + B + '. Estimate first: ' + RA + ' × ' + RB + ' = ' + fmt(est2) + '.'; fr3 = A + ' × ' + B + ' = []'; an3 = [fmt(ex2)]; }
+        else if (f3 === 'first') { pr3 = 'Estimate first: ' + RA + ' × ' + RB + '. Then work out ' + A + ' × ' + B + '.'; fr3 = RA + ' × ' + RB + ' = []\n' + A + ' × ' + B + ' = []'; an3 = [fmt(est2), fmt(ex2)]; }
+        else { pr3 = 'Find ' + A + ' × ' + B + '. Estimate first.'; fr3 = 'Estimate: ' + RA + ' × ' + RB + ' = []\n' + A + ' × ' + B + ' = []'; an3 = [fmt(est2), fmt(ex2)]; }
+        return { prompt: pr3, frame: fr3, picture: '', ans: an3, join: ', ', leak: an3.length > 1 ? 'joined' : '',
+          steps: [{ text: 'Estimate with the rounded numbers.', change: RA + ' × ' + RB + ' = ' + fmt(est2), say: A + ' is about ' + RA + '. ' + B + ' is about ' + RB + '.' },
+            { text: 'Work out the exact answer.', change: A + ' × ' + B + ' = ' + fmt(ex2), say: 'Use the column method.' },
+            { text: 'Check it is close to the estimate.', change: fmt(ex2) + ' is close to ' + fmt(est2), say: 'The answer makes sense.' }],
+          mistake: fmt(v.a * (v.b % 10) + (v.b >= 10 ? v.a * Math.floor(v.b / 10) : 0)) + ' = forgot the 0 for the tens.', meta: { max: v.a } };
+      }
       if (v.kind === 'notmore') {
         var f1 = v.k + ' × ' + v.m + ' = ' + fmt(v.k * v.m), f2 = v.k + ' × ' + (v.m + 10) + ' = ' + fmt(v.k * (v.m + 10)), its = v.sw ? [f2, f1] : [f1, f2], rt = v.sw ? 1 : 0;
         var wy = ['', '']; wy[1 - rt] = fmt(v.k * (v.m + 10)) + ' is more than ' + fmt(v.n);

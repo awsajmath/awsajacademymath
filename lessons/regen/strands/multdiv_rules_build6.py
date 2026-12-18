@@ -18,6 +18,13 @@ RULES = [
  # ---- two-step word problems in the lesson's own frame (multdiv_multistep: form, ctx, fr and c from multdiv_params._multistep)
  {"type": "multdiv_multistep", "grades": "G2 G3 G4 G5", "note": "round 6: two-step word problems (× then ×, × then ÷, change, two products, price of 1, empty seats, who has more, enough, packs then cost)",
   "pattern": "^(?:" + "|".join("(?:" + rx.lstrip("^") + ")" for _, _, rx in MP.MS_RX) + r")[^|]*\|"},
+ # ---- split a factor (multdiv_split): "Split each row into 10 and 1." (the 11s; "Find 11 × 12. Split 11 ..." stays not yet:
+ # its own level, 11 × 12, is the only problem of the top tier for the 11s)
+ {"type": "multdiv_split", "grades": "G3", "note": "round 6: split each row of 11 into 10 and 1",
+  "pattern": r"^Split each row into 10 and 1\. \| (?:\[PIC\] )?\d+ × \d+ = \d+ × \d+ = \d+ × \d+ =$"},
+ # ---- estimate first, then the exact product (multdiv_estimate, kind then)
+ {"type": "multdiv_estimate", "grades": "G4 G5", "note": "round 6: estimate first, then the exact product (given, first, est)",
+  "pattern": r"^(?:Find [\d,]+ × \d+\. Estimate first: [\d,]+ × \d+ = [\d,]+\. \|$|Estimate first: \d+ × \d+\. Then work out \d+ × \d+\. \|$|Find [\d,]+ × \d+\. Estimate first\. \| Estimate: [\d,]+ × \d+ =$)"},
  # ---- column pictures with no numbers in the words ("Multiply. |" and the column drawn): the picture's text sets the rule
  {"type": "multdiv_tens", "grades": "G3", "note": "round 6: a tens number times a 1-digit number in a column picture (40 × 3, Use 4 × 3 = 12)",
   "pattern": r"^Multiply\.(?: Use \d × \d = \d+\.)? \|$", "pic": r"^H T O \d 0 \d ×$"},

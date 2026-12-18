@@ -78,6 +78,15 @@ const solve = {
       H.ok(ok.length === 1, 'multdiv_estimate: exactly one is not more');
       return { answer: [items[ok[0]]], right: ok[0], score: [band(k, [5, 9])] };
     }
+    if ((m = /^Find ([\d,]+) × (\d+)\. Estimate first(?:: ([\d,]+) × (\d+) = ([\d,]+))?\.$/.exec(pr)) || (m = /^Estimate first: ([\d,]+) × (\d+)\. Then work out ([\d,]+) × (\d+)\.$/.exec(pr))) {
+      // round 6, estimate then the exact product: round each number the lesson's way, then multiply
+      const first = /^Estimate first/.test(pr), a = N(first ? m[3] : m[1]), b = N(first ? m[4] : m[2]);
+      const ra = a < 100 ? near(a, 10) : b < 10 ? near(a, 100) : lead(a), rb = b < 10 ? b : near(b, 10), est = ra * rb;
+      if (m[5]) { H.ok(N(m[3]) === ra && N(m[4]) === rb && N(m[5]) === est, 'multdiv_estimate: the given estimate is right'); return { answer: [H.fmt(a * b)], score: [a < 100 ? 0 : b < 10 ? 1 : 2] }; }
+      if (first) H.ok(N(m[1]) === ra && N(m[2]) === rb, 'multdiv_estimate: the rounded numbers');
+      else H.ok(f.indexOf('Estimate: ' + H.fmt(ra) + ' × ' + H.fmt(rb) + ' = []') === 0, 'multdiv_estimate: the frame rounds the lesson way');
+      return { answer: [est, a * b].map(H.fmt), score: [a < 100 ? 0 : b < 10 ? 1 : 2] };
+    }
     if ((m = /^Estimate ([\d,]+) ÷ (\d+)\.$/.exec(pr))) {
       const a = N(m[1]), b = +m[2], ra = near(a, 100), rb = near(b, 10), q = /^([\d,]+) ÷ (\d+) = \[\]$/.exec(f);
       H.ok(q && N(q[1]) === ra && +q[2] === rb && ra % rb === 0, 'multdiv_estimate: the frame shows the rounded numbers');
@@ -111,7 +120,7 @@ const params = {
   multdiv_remstory: [{}, { kind: 'left', form: 'lab', ctx: 'pencils' }, { kind: 'left', form: 'words', ctx: 'bottles' }, { kind: 'left', form: 'fill', ctx: 'eggs' }, { kind: 'left', ctx: 'sticks' },
     { kind: 'up', ctx: 'cookies' }, { kind: 'up', ctx: 'visitors' }, { kind: 'up', form: 'eq', ctx: 'cookies' }, { kind: 'upc', ctx: 'cupcakes' }, { kind: 'seats', ctx: 'people' }],
   multdiv_tenframes: [{}, { form: 'trays' }, { form: 'groups' }],
-  multdiv_estimate: [{}, { kind: 'mul', n: 4, lead: 'Which is the best estimate for {a} × {b}? Circle.' }, { kind: 'sub' }, { kind: 'sub', form: 'work' }, { kind: 'sub', form: 'work', near: 1 }, { kind: 'notmore' }, { kind: 'div' }]
+  multdiv_estimate: [{}, { kind: 'mul', n: 4, lead: 'Which is the best estimate for {a} × {b}? Circle.' }, { kind: 'sub' }, { kind: 'sub', form: 'work' }, { kind: 'sub', form: 'work', near: 1 }, { kind: 'notmore' }, { kind: 'div' }, { kind: 'then', form: 'given' }, { kind: 'then', form: 'first' }, { kind: 'then', form: 'est' }]
 };
 
 const pages = [
