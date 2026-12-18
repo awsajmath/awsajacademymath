@@ -118,7 +118,17 @@
         }
       }
       const cA = s.col.arc, sp = s.split;
-      if (sp == null) g += `<g data-ang="d">${this.sector(s, 0, s.deg, s.deg === 90 ? 0.01 : 90, 'an-sec' + (sel.ang ? ' hi' : ''), cA)}${this.sector(s, 0, s.deg, 150, 'w3-hit', null)}</g>`;
+      // a reflex angle (more than 180°): the big side is shaded wider, a dashed straight line shows 180° and an arrow goes
+      // round the big side from the base arm to the arm, so 190° never reads as 170° (audit 18 Dec)
+      const RFX = sp == null && s.deg > 180 && s.deg < 360;
+      if (RFX) {
+        const [sx, sy] = this.pt(s, 180, RAY * 0.85), AR = 150, a0 = 6, a1 = s.deg - 6, [p0x, p0y] = this.pt(s, a0, AR), [p1x, p1y] = this.pt(s, a1, AR);
+        const [h1x, h1y] = this.pt(s, a1 - 8, AR - 14), [h2x, h2y] = this.pt(s, a1 - 8, AR + 14), ac = cA || 'var(--w3-arc)';
+        g += `<line x1="${CX}" y1="${CY}" x2="${sx.toFixed(1)}" y2="${sy.toFixed(1)}" style="stroke:var(--muted);stroke-width:4;stroke-dasharray:12 9;pointer-events:none"/>`;
+        g += `<g style="pointer-events:none"><path d="M${p0x.toFixed(1)} ${p0y.toFixed(1)} A${AR} ${AR} 0 ${a1 - a0 > 180 ? 1 : 0} 0 ${p1x.toFixed(1)} ${p1y.toFixed(1)}" style="fill:none;stroke:${ac};stroke-width:5;stroke-linecap:round"/>` +
+          `<path d="M${h1x.toFixed(1)} ${h1y.toFixed(1)} L${p1x.toFixed(1)} ${p1y.toFixed(1)} L${h2x.toFixed(1)} ${h2y.toFixed(1)}" style="fill:none;stroke:${ac};stroke-width:5;stroke-linecap:round;stroke-linejoin:round"/></g>`;
+      }
+      if (sp == null) g += `<g data-ang="d">${this.sector(s, 0, s.deg, s.deg === 90 ? 0.01 : RFX ? 120 : 90, 'an-sec' + (sel.ang ? ' hi' : ''), cA, RFX && !cA ? ' style="fill-opacity:.32"' : '')}${this.sector(s, 0, s.deg, RFX ? 200 : 150, 'w3-hit', null)}</g>`;
       else g += `<g data-ang="a">${this.sector(s, 0, sp, 90, 'an-sec a' + (sel.ang ? ' hi' : ''), s.col.a)}${this.sector(s, 0, sp, 150, 'w3-hit', null)}</g><g data-ang="b">${this.sector(s, sp, s.deg, 118, 'an-sec b' + (sel.ang ? ' hi' : ''), s.col.b)}${this.sector(s, sp, s.deg, 150, 'w3-hit', null)}</g>`;
       if (s.deg === 90 && sp == null) { const [ax, ay] = this.pt(s, 0, 44), [bx, by] = this.pt(s, 90, 44), [qx, qy] = this.pt(s, 45, 44 * Math.SQRT2); g += `<path class="an-sq" d="M${ax} ${ay} L${qx} ${qy} L${bx} ${by}"${cA ? ` style="stroke:${cA}"` : ''}/>`; }
       if (s.chk) { const [ax, ay] = this.pt(s, 0, 70), [bx, by] = this.pt(s, 90, 70), [qx, qy] = this.pt(s, 45, 70 * Math.SQRT2); g += `<path class="an-chk" d="M${CX} ${CY} L${ax} ${ay} L${qx} ${qy} L${bx} ${by} Z"/>`; }
@@ -127,7 +137,12 @@
         const [x, y] = this.pt(s, (a0 + a1) / 2, r);
         return ctx.shown(k) ? T(x, y, txt, 30, 'an-lab') : `<g data-q="${k}"><rect class="qbox" x="${(x - 28).toFixed(1)}" y="${(y - 28).toFixed(1)}" width="56" height="56" rx="12"/>${T(x, y + 2, '?', 38, 'qtxt')}</g>`;
       };
-      if (sp == null) g += lab(0, s.deg, s.pro ? 125 : s.deg < 40 ? 200 : 140, s.deg + '°', 'd'); else g += lab(0, sp, 62, sp + '°', 'a') + lab(sp, s.deg, 165, (s.deg - sp) + '°', 'b');
+      if (sp == null && RFX) {
+        // the label sits in the big side; with the protractor on, below the straight line (off the scale)
+        const am = s.pro ? Math.max(215, (180 + s.deg) / 2) : s.deg / 2, ar = s.pro ? 200 : 205;
+        g += lab(am, am, ar, s.deg + '°', 'd');
+        if (ctx.shown('d')) { const [mx, my] = this.pt(s, am, ar); g += T(mx, my + 36, 'more than 180°', 22, 'an-lab'); }
+      } else if (sp == null) g += lab(0, s.deg, s.pro ? 125 : s.deg < 40 ? 200 : 140, s.deg + '°', 'd'); else g += lab(0, sp, 62, sp + '°', 'a') + lab(sp, s.deg, 165, (s.deg - sp) + '°', 'b');
       const LB = (ctx._frz || this.box(s, ctx.room ? ctx.room() : null)).lb; ctx._lb = LB;
       const ray = (a, k, cls) => { const [x, y] = this.pt(s, a, k === 'base' ? LB : RAY), c = s.col['r' + k]; return `<line class="an-ray ${cls}" data-ray="${k}" x1="${CX}" y1="${CY}" x2="${x.toFixed(1)}" y2="${y.toFixed(1)}"${c ? ` style="stroke:${c}"` : ''}/><g data-grip="${k}"><circle class="w3-hit" cx="${x}" cy="${y}" r="34"/><circle class="w3-grip${sel.grip === k ? ' hi' : ''}" cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="22"/></g>`; };
       g += ray(0, 'base', '') + ray(s.deg, 'arm', '') + (sp != null ? ray(sp, 'split', 'sp') : '') + `<circle class="an-pin" cx="${CX}" cy="${CY}" r="9"/>`;

@@ -18,7 +18,10 @@
   'use strict';
   const TK = window.AwsajTK, W1 = window.AwsajW1, W2 = window.AwsajW2, PB = window.AwsajPB; if (!TK || !W1 || !W2 || !PB) return;
   const { esc, clamp, fmt, NS, P2S, R2S, elC, HELPBTN, size } = TK.util;
-  const CW = 46, FS = 66, CG = 18, DG = 22, PAD = 14, TAB = 24, CH = 96, STY = 26, W0 = 1000;
+  // CW (a digit's column) is wider than a digit and a whole card starts only PADL left of its digit, so stacked cards never
+  // cover the digit (or the comma) before them; CG is the comma's gap between the periods (audit 18 Dec: 2,046,143 read as
+  // an unreadable strip)
+  const CW = 64, FS = 66, CG = 34, DG = 22, PAD = 14, PADL = 6, TAB = 24, CH = 96, STY = 26, W0 = 1000;
   const ONE = { 6: 'million', 5: 'hundred thousand', 4: 'ten thousand', 3: 'thousand', 2: 'hundred', 1: 'ten', 0: 'one', '-1': 'tenth', '-2': 'hundredth', '-3': 'thousandth' };
   const name = (p, d) => d === 1 ? ONE[p] : ONE[p] + 's';
   const FILL = { 6: '#d9f3f5', 5: '#ffe2c2', 4: '#ead9ff', 3: '#d7f2d0', 2: '#ffd6d6', 1: '#cfe3ff', 0: '#fff3c4', '-1': '#f8d7ec', '-2': '#e2e8f0', '-3': '#fbe7c6' };
@@ -64,7 +67,7 @@
   }
   // one card's shape and writing, with its left at x0 when ox is given (else on the stack's grid at ox = 0)
   function cardBox(s, G, p) {
-    if (p >= 0) return { l: G.X[p] - CW / 2 - PAD, r: G.X[0] + CW / 2 + PAD, tabR: true };
+    if (p >= 0) return { l: G.X[p] - CW / 2 - PADL, r: G.X[0] + CW / 2 + PAD, tabR: true };
     return { l: G.pt - DG / 2 - 2, r: G.X[p] + CW / 2 + PAD, tabR: false };
   }
   function cardSVG(s, G, p, dx, y, o = {}) {
@@ -83,15 +86,18 @@
   // pulled-apart layout: cards in place order, in rows, each row centred
   const cardW = (s, G, p) => { const b = cardBox(s, G, p); return b.r - b.l + (b.tabR ? TAB : 0); };
   function apartLayout(s, G, W) {
-    const rowsA = [[]], rowH = CH + 46 + (blocksOn(s) ? 70 : 0); let x = 40;
-    places(s).forEach(p => { const w = cardW(s, G, p); if (x + w > W - 30 && x > 40) { rowsA.push([]); x = 40; } rowsA[rowsA.length - 1].push([p, w]); x += w + 34; });
+    const rowsA = [[]], rowH = CH + 56 + (blocksOn(s) ? 70 : 0); let x = 40;
+    // all pushed together: no pulled-apart places (the stack draws as big as the room allows); one card out: every place
+    // keeps its spot (so the cards do not jump about), a zero place as a "0 tens" slot
+    const anyOut = places(s).some(p => D(s, p) && s.out[p]);
+    (anyOut ? places(s) : []).forEach(p => { const w = cardW(s, G, p); if (x + w > W - 30 && x > 40) { rowsA.push([]); x = 40; } rowsA[rowsA.length - 1].push([p, w]); x += w + 34; });
     const out = []; let y = STY + CH + 52 + (blocksOn(s) ? 70 : 0);
     rowsA.forEach((r, i) => {
       const tot = r.reduce((a, c) => a + c[1], 0) + 34 * (r.length - 1); let xx = Math.max(40, (W - tot) / 2);
       if (i) y += rowH;
       r.forEach(([p, w]) => { const b = cardBox(s, G, p); out.push({ p, dx: xx - b.l, x: xx, y, w }); xx += w + 34; });
     });
-    return { cards: out, bottom: (out.length ? out[out.length - 1].y : STY + CH + 52) + CH + 40 };
+    return { cards: out, bottom: (out.length ? out[out.length - 1].y : STY + CH + 52) + CH + 56 };
   }
   const blocksOn = s => !!s.blocks && s.hi <= 2 && !s.dp;
   function blocksSVG(p, d, x, y) {       // base-ten pictures over a card: hundreds, tens, ones (y = bottom)
@@ -228,39 +234,44 @@
         const loB = Math.max(G.w + 2 * PAD + 2 * TAB + 60, Math.max(...ps.map(p => cardW(s, G, p))) + 80 + exW);
         [false, true].forEach(b => { for (let w = (b ? hi + exW : hi); w >= (b ? loB : lo); w -= 10) { const k = Math.min(rm.w / w, rm.h / hOf(w, b)); if (k > best * 1.02) { best = k; W = w; exB = b; } } });
       }
-      const sx = (W - G.w) / 2, L = lay(W, exB); return { s, G, W, sx, A: L.A, exB, exW, bot: L.bottom };
+      const sx = (W - G.w) / 2, L = lay(W, exB);
+      // the scale the picture draws at (room px per drawing unit), for labels 16 px on screen (audit: 14 px or more)
+      const k = rm.w > 60 && rm.h > 60 ? Math.min(rm.w / W, rm.h / hOf(W, exB)) : 0.8;
+      return { s, G, W, sx, A: L.A, exB, exW, bot: L.bottom, k };
     },
     draw(ctx) {
-      const { s, G, W, sx, A, exB, exW, bot } = this.geo(ctx), sel = ctx.sel && ctx.sel.p != null ? ctx.sel.p : null;
+      const { s, G, W, sx, A, exB, exW, bot, k } = this.geo(ctx), sel = ctx.sel && ctx.sel.p != null ? ctx.sel.p : null;
+      const LF = clamp(16 * Math.max(1, ctx.z || 1) / (k || 0.8), 22, 36);   // the part labels' size: 16 px on screen (at least 14)
       let y = A.bottom + 4;
       let g = `<rect class="pb-stackz" data-stack="1" x="10" y="10" width="${W - 20}" height="${CH + 32}" rx="18"/>`;
       const inS = places(s).filter(p => D(s, p) && !s.out[p]);
-      if (!inS.length) g += `<text class="w2-lab" x="${W / 2}" y="${STY + CH / 2}" font-size="26" text-anchor="middle" dominant-baseline="middle">Drag cards here to stack them</text>`;
+      if (!inS.length) g += `<text class="w2-lab" x="${W / 2}" y="${STY + CH / 2}" font-size="${Math.round(Math.max(26, LF))}" text-anchor="middle" dominant-baseline="middle">Drag cards here to stack them</text>`;
       inS.filter(p => p >= 0).forEach(p => { g += cardSVG(s, G, p, sx, STY, { sel: sel === p, shown: ctx.shown('a') }); });
       inS.filter(p => p < 0).sort((a, b) => a - b).forEach(p => { g += cardSVG(s, G, p, sx, STY, { sel: sel === p, shown: ctx.shown('a') }); });
-      g += `<text class="w2-lab" x="${W - 26}" y="${CH + 64}" font-size="20" text-anchor="end">${inS.length ? 'Stacked' : ''}</text>`;
+      g += `<text class="w2-lab" x="${W - 26}" y="${CH + 64}" font-size="${Math.round(LF * 0.9)}" text-anchor="end">${inS.length ? 'Stacked' : ''}</text>`;
       A.cards.forEach(c => {
         const d = D(s, c.p);
         if (d && s.out[c.p]) {
           if (blocksOn(s)) g += `<g pointer-events="none">${blocksSVG(c.p, d, c.x + 6, c.y - 8)}</g>`;
           g += cardSVG(s, G, c.p, c.dx, c.y, { sel: sel === c.p, shown: ctx.shown('a') });
-          g += `<text class="w2-lab" x="${c.x + c.w / 2}" y="${c.y + CH + 24}" font-size="22" text-anchor="middle">${askHid(ctx, c.p) ? '? ' + ONE[c.p] + 's' : d + ' ' + name(c.p, d)}</text>`;
+          const lt = askHid(ctx, c.p) ? '? ' + ONE[c.p] + 's' : d + ' ' + name(c.p, d);
+          g += `<text class="w2-lab" x="${c.x + c.w / 2}" y="${c.y + CH + 10 + LF * 0.7}" font-size="${Math.round(Math.min(LF, W1.fitSize(lt, c.w + 28, LF)))}" text-anchor="middle">${lt}</text>`;
         } else if (!d) {
           g += `<g class="pb-slot${sel === c.p ? ' sel' : ''}" data-slot="${c.p}"><rect x="${c.x}" y="${c.y}" width="${c.w}" height="${CH}" rx="12"/>` +
-            `<text x="${c.x + c.w / 2}" y="${c.y + CH / 2}" font-size="24" text-anchor="middle" dominant-baseline="middle" font-weight="700">0 ${ONE[c.p]}s</text></g>`;
+            `<text x="${c.x + c.w / 2}" y="${c.y + CH / 2}" font-size="${Math.round(Math.min(Math.max(24, LF), W1.fitSize('0 ' + ONE[c.p] + 's', c.w - 16, Math.max(24, LF))))}" text-anchor="middle" dominant-baseline="middle" font-weight="700">0 ${ONE[c.p]}s</text></g>`;
         }
       });
-      if (A.cards.every(c => D(s, c.p) && !s.out[c.p]) && A.cards.length) g += `<text class="w2-lab" x="${W / 2}" y="${A.cards[0].y + CH / 2}" font-size="26" text-anchor="middle" dominant-baseline="middle">Tap a card to pull it out</text>`;
+      if (!A.cards.length && inS.length) g += `<text class="w2-lab" x="${exB ? (W - exW) / 2 : W / 2}" y="${STY + CH + 52 + CH / 2}" font-size="${Math.round(Math.max(26, LF))}" text-anchor="middle" dominant-baseline="middle">Tap a card to pull it out</text>`;
       // the expanded form and the words, written from the cards ("?" until tapped)
       const ex = expanded(s);
       if (exB) {      // beside the cards: its label over it
         const cx = W - exW / 2, cy = (A.cards.length ? A.cards[0].y : STY + CH + 52) + CH / 2 + 14, exS = W1.fitSize(ex, exW - 50, 46);
-        g += `<text class="w2-lab" x="${cx}" y="${cy - 50}" font-size="22" text-anchor="middle">Expanded form</text>`;
+        g += `<text class="w2-lab" x="${cx}" y="${cy - 50}" font-size="${Math.round(LF)}" text-anchor="middle">Expanded form</text>`;
         g += W2.qbox(cx, cy, Math.min(exW - 20, Math.max(140, ex.length * exS * 0.6 + 40)), 76, 'x', ctx.shown('x'), ex, exS);
         y = bot;
       } else {
         const exS = W1.fitSize(ex, W - 120, 46);
-        g += `<text class="w2-lab" x="40" y="${y + 6}" font-size="22">Expanded form</text>`;
+        g += `<text class="w2-lab" x="40" y="${y + 6}" font-size="${Math.round(LF)}">Expanded form</text>`;
         g += W2.qbox(W / 2, y + 56, Math.min(W - 60, Math.max(140, ex.length * exS * 0.6 + 40)), 76, 'x', ctx.shown('x'), ex, exS);
         y += 110;
       }

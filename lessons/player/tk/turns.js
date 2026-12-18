@@ -1,6 +1,6 @@
 /* Kit tool: turns and directions. Key and set-up keys as before: { k: 'turns', start: 'up' | 'right' | 'north' | 90 ..., turn: 'quarter' |
    'half' | 'three-quarter' | 'full' | 1-8, dir: 'clockwise' | 'counterclockwise' | 'anticlockwise', end: true (already turned),
-   hide: true (the turn's name is ? until shown), around: [4 things: up, right, down, left], char: 'arrow' | 'bot' | 'teddy' ...,
+   hide: true (the turn's name is ? until shown; with end, only the start shows until then), around: [4 things: up, right, down, left], char: 'arrow' | 'bot' | 'teddy' ...,
    ways: 'clockwise' (no counterclockwise), anti }.
    On the shared touch frame (TOOLS_PLAN, 4 Dec): no pop-ups. Tap the picture = a quarter turn clockwise; tap a dot on the circle
    = turn clockwise to face it; drag the picture round = turn it (it settles on a quarter turn). Under the picture: Show the
@@ -37,13 +37,15 @@
       const s = { start, ang: start * 90, last: null, q, cw, ghost: true, hide: !!cfg.hide, char: String(cfg.char || 'arrow'), around: Array.isArray(cfg.around) ? cfg.around.slice(0, 4).map(x => x ? String(x) : '') : [],
         anti: /anti/i.test(String(cfg.dir || '')) || !!cfg.anti, ccw: cfg.ways !== 'clockwise' && cfg.ways !== false, rev: {} };
       while (s.around.length < 4) s.around.push('');
-      if (q && cfg.end) { s.last = { q, cw, from: s.ang }; s.ang += (cw ? 1 : -1) * q * 90; }
+      // end: the turn already done; with hide the turn is the answer, so only the start shows until the last step or Show
+      // answer (tool audit 18 Dec: the end arrow and arc gave the quarter turn away)
+      if (q && cfg.end && !s.hide) { s.last = { q, cw, from: s.ang }; s.ang += (cw ? 1 : -1) * q * 90; }
       if (!s.hide) s.rev.t = true;
       return s;
     },
     // where it starts, where it faces and the turn (its arrow) are on the picture: the turn's name is a reading only when
     // the problem hides it (a ? to show)
-    read(ctx) { return ctx.s.hide ? [{ k: 't', label: 'The turn', val: turnTxt(ctx.s) }] : []; },
+    read(ctx) { const s = ctx.s, v = !s.last && s.q ? tName(s.q) + ' ' + way(s, s.cw) : turnTxt(s); return s.hide ? [{ k: 't', label: 'The turn', val: v, html: `<span style="color:var(--dm-blue)">${esc(v)}</span>` }] : []; },
     // a problem with a turn has an answer (where it faces after the turn, or the turn's name)
     hasAnswer: ctx => !!ctx.s.q,
     controls(ctx) {
