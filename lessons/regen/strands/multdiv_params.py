@@ -645,8 +645,10 @@ def _key5(lines, r):
 
 def _parse5(frame):
     toks = _tok5(frame)
-    if not toks or not any(t in ("×", "÷") for t in toks if isinstance(t, str)):
+    if not toks:
         return None
+    if not any(t in ("×", "÷") for t in toks if isinstance(t, str)) and not (len(toks) <= 4 and "=" in toks):
+        return None  # + and − only: one short sentence (a prerequisite "40 − 4 =" or "26 = 20 +")
     best = None
     for lines in _parses5(toks):
         r = _check5(lines)
@@ -742,15 +744,23 @@ def _model5(lines, head):
 def _lines(text):
     head, frame = (text.split("|", 1) + [""])[:2]
     head = head.strip()
+    know = 0
+    if frame.strip().startswith("I know: "):  # "I know: 3 × 4 = 12  3 × 40 = ..." (the known fact first)
+        frame, know = frame.strip()[len("I know: "):], 1
     got = _parse5(frame)
     if not got:
         return {}
     lines, (boxes, kinds) = got
+    if know and any(x == "B" for seg in lines[0] for x in seg):
+        return {}
     M = _model5(lines, head)
     if not M:
         return {}
     blk = ",".join(("i" if b.denominator == 1 else "d") + str(-1 if b == 0 or _lvl5(b)[0] is None else _lvl5(b)[0]) for b in boxes)
-    return {"tpl": M["tpl"], "cls": M["cls"], "cons": M["cons"], "lead": M["lead"], "blk": blk, "c": 0}
+    out = {"tpl": M["tpl"], "cls": M["cls"], "cons": M["cons"], "lead": M["lead"], "blk": blk, "c": 0}
+    if know:
+        out["know"] = 1
+    return out
 
 
 ROUND3["multdiv_lines"] = _lines

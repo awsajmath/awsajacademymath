@@ -169,7 +169,7 @@ module.exports = { strand: 'multdiv4', solve, params, pages, names: ['Tiny'] };
   };
   const show = (x, H) => { const r = +x.toFixed(6); if (Number.isInteger(r)) return H.fmt(r); const [i, d] = String(r).split('.'); return H.fmt(+i) + '.' + d; };
   module.exports.solve.multdiv_lines = function (p, H) {
-    const lines = String(p.frame).split('\n').map((l) => l.split(' = ').map((sg) => sg.split(' ').map((t) => (t === '[]' ? 'B' : /^[×÷+−]$/.test(t) ? t : N(t)))));
+    const lines = String(p.frame).replace(/^I know: /, '').split('\n').map((l) => l.split(' = ').map((sg) => sg.split(' ').map((t) => (t === '[]' ? 'B' : /^[×÷+−]$/.test(t) ? t : N(t)))));
     const vals = [], boxes = [];
     for (const segs0 of lines) {
       const segs = segs0.map((s) => s.slice());
@@ -196,7 +196,9 @@ module.exports = { strand: 'multdiv4', solve, params, pages, names: ['Tiny'] };
     { tpl: 'a × c = B / 1 × c = B / B + B = B', cls: 'a:0:0,b:1:0,c:1:0', cons: 'a+1=b', lead: 'Work out {b} × {c}. Partition {b} into {a} and 1.', blk: 'iiiii', c: 0, grades: ['G3'] },
     { tpl: 'd ÷ b = B / e ÷ b = B / f ÷ b = B', cls: 'a:0:0,b:0:0,c:3:0,d:3:1,e:3:2,f:5:0', cons: 'a*b=c;c+e=f;c*10=d;c*100=e;d*10=e', lead: '{c} ÷ {b} = {a}. Use it.', blk: 'iii', c: 0, grades: ['G4'] },
     { tpl: 'a × c = B / B × b = B', cls: 'a:0:0,b:0:0,c:0:0', cons: '', lead: 'Write the multiplications for the arrays.', blk: 'iii', c: 0, grades: ['G3'] },
-    { tpl: 'd ÷ b = B / d ÷ a = B', cls: 'a:1:0,b:1:0,c:3:0,d:3:1', cons: 'a*b=c;c*10=d', lead: 'Use {a} × {b} = {c}.', blk: 'ii', c: 0, grades: ['G5'] }];
+    { tpl: 'd ÷ b = B / d ÷ a = B', cls: 'a:1:0,b:1:0,c:3:0,d:3:1', cons: 'a*b=c;c*10=d', lead: 'Use {a} × {b} = {c}.', blk: 'ii', c: 0, grades: ['G5'] },
+    { tpl: 'c × b = d / e × b = B / c × f = B / a × b = B', cls: 'a:1:-1,b:1:0,c:1:0,d:3:0,e:1:1,f:1:2', cons: 'a*10=c;a*100=e;b*c=d;b*100=f;c*10=e', lead: 'Use {c} × {b} = {d}.', blk: 'i3,i3,d3', know: 1, c: 0, grades: ['G5'] },
+    { tpl: 'c × 10 = d / c × a = d − B = B / c × b = d + B = B', cls: 'a:1:0,b:2:0,c:3:0,d:3:1', cons: 'c*10=d;1+10=b;10-1=a', lead: 'Use {c} × 10 = {d}.', blk: 'i3,i4,i3,i4', know: 1, c: 0, grades: ['G5'] }];
   module.exports.pages.push([[{ type: 'multdiv_lines', params: { grade: 'G4', tpl: 'a ÷ 10 = B / b ÷ 100 = B / c ÷ 1000 = B', cls: 'a:3:1,b:3:2,c:3:3', cons: 'a*10=b;a*100=c;b*10=c', lead: 'Complete.', blk: 'iii', c: 0 } }], { count: 6, level: 'mixed' }]);
 }
 

@@ -2449,7 +2449,7 @@
         : 'Multiplying when the line divides, or the other way round (' + filled[0] + ').';
       var max = 0; Object.keys(val).forEach(function (k) { max = Math.max(max, val[k].n / val[k].d); });
       return {
-        prompt: lead || 'Complete.', frame: rows.join('\n'), picture: '', ans: ans, join: ', ', leak: 'joined',
+        prompt: lead || 'Complete.', frame: (P.know ? 'I know: ' : '') + rows.join('\n'), picture: '', ans: ans, join: ', ', leak: 'joined',
         steps: steps.slice(0, 6), mistake: mistake, meta: { max: max, lines: rows.length }
       };
     }
