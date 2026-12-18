@@ -1,0 +1,20 @@
+{
+ "warm-1": {
+  "goal": "We decide: which numbers are factors of 12?",
+  "steps": [
+   "Try each number. Does it divide 12 with no remainder?",
+   "3: 3 × 4 = 12. Yes.",
+   "5: 12 ÷ 5 leaves a remainder. No.",
+   "6: 6 × 2 = 12. Yes.",
+   "8: 12 ÷ 8 leaves a remainder. No.",
+   "So circle 3 and 6."
+  ],
+  "why": "3 × 4 = 12 and 6 × 2 = 12. The others leave a remainder.",
+  "say": [
+   "A factor leaves no remainder.",
+   "Try each number with 12.",
+   "Circle 3 and 6."
+  ],
+  "answer": "3 and 6 are factors of 12."
+ }
+}

@@ -47,5 +47,21 @@
    "It is 180 minutes."
   ],
   "answer": "3 hours = 180 minutes."
+ },
+ "warm-1": {
+  "goal": "We decide: is 51 a prime number?",
+  "steps": [
+   "Try 2: 51 is odd. 2 does not work.",
+   "Try 3: 3 × 17 = 51.",
+   "51 has more than 2 factors.",
+   "So circle No. 51 is not a prime number."
+  ],
+  "why": "51 has 4 factors: 1, 3, 17 and 51. A prime has exactly 2.",
+  "say": [
+   "A prime has exactly 2 factors.",
+   "3 × 17 = 51.",
+   "51 is not prime."
+  ],
+  "answer": "No, 51 is not prime. 3 × 17 = 51."
  }
 }

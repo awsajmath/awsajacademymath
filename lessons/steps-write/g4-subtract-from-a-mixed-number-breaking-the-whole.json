@@ -14,5 +14,23 @@
    "It is 35 minutes."
   ],
   "answer": "From 3:40 to 4:15 is 35 minutes."
+ },
+ "warm-1": {
+  "goal": "We decide: which numbers are multiples of 6?",
+  "steps": [
+   "Count in 6s: 6, 12, 18, 24, 30, 36.",
+   "12 is in the count. Yes.",
+   "16 is between 12 and 18. No.",
+   "24 is in the count. Yes.",
+   "33 is between 30 and 36. No.",
+   "So circle 12 and 24."
+  ],
+  "why": "12 = 6 × 2 and 24 = 6 × 4. 16 and 33 are not in the 6s count.",
+  "say": [
+   "Count in 6s.",
+   "12 and 24 are in the count.",
+   "Circle 12 and 24."
+  ],
+  "answer": "12 and 24 are multiples of 6."
  }
 }

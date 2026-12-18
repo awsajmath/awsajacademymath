@@ -14,5 +14,275 @@
    "It is 35 minutes."
   ],
   "answer": "From 8:10 to 8:45 is 35 minutes."
+ },
+ "ido-0": {
+  "goal": "We find: the first 3 multiples of 3, and why 6 is a multiple of 3.",
+  "steps": [
+   "Build 1 row of 3: 3 × 1 = 3.",
+   "Build 2 rows of 3: 3 × 2 = 6.",
+   "Build 3 rows of 3: 3 × 3 = 9.",
+   "So the first 3 multiples are 3, 6 and 9. 6 is a multiple because 3 × 2 = 6."
+  ],
+  "why": "Each multiple of 3 is 3 × a whole number: 3 × 1, 3 × 2, 3 × 3.",
+  "say": [
+   "The 1st multiple is 3 × 1.",
+   "3, 6, 9.",
+   "3 × 2 = 6."
+  ],
+  "answer": "The first 3 multiples of 3 are 3, 6 and 9. 3 × 2 = 6."
+ },
+ "ido-1": {
+  "goal": "We decide: which numbers are in the 7 times table?",
+  "steps": [
+   "Test each number: 7 × ☐ = ?",
+   "35 = 7 × 5. Yes. 70 = 7 × 10. Yes.",
+   "84: 70, 77, 84. 84 = 7 × 12. Yes.",
+   "5, 15, 43 and 79 have no 7 × fact. No.",
+   "So circle 35, 70 and 84."
+  ],
+  "why": "35 = 7 × 5, 70 = 7 × 10 and 84 = 7 × 12. The others are not in the 7s.",
+  "say": [
+   "A multiple of 7",
+   "is in the 7 times table.",
+   "35, 70 and 84."
+  ],
+  "answer": "35, 70 and 84 are in the 7 times table."
+ },
+ "wedo-0": {
+  "goal": "We find: the numbers the rows show, and what they are multiples of.",
+  "steps": [
+   "Count the counters in 1 row: 5.",
+   "Each row is 1 more group of 5.",
+   "Skip count down the rows: 5, 10, 15, 20.",
+   "So the numbers are 5, 10, 15, 20. They are all multiples of 5."
+  ],
+  "why": "5, 10, 15 and 20 are 5 × 1, 5 × 2, 5 × 3 and 5 × 4.",
+  "say": [
+   "Each row is 1 more 5.",
+   "5, 10, 15, 20.",
+   "These are multiples of 5."
+  ],
+  "answer": "The numbers are 5, 10, 15 and 20. They are all multiples of 5."
+ },
+ "wedo-1": {
+  "goal": "We find: the missing numbers in the track of 9s.",
+  "steps": [
+   "Find the step: 9 − 0 = 9.",
+   "Add 9 each time: 18, 27, 36.",
+   "Check: 36 + 9 = 45. 45 is in its box.",
+   "Keep adding 9: 54, 63, 72. Then 81, 90.",
+   "So the track is 0, 9, 18, 27, 36, 45, 54, 63, 72, 81, 90."
+  ],
+  "why": "Each box is 9 more than the one before. 45 and 81 land in their boxes.",
+  "say": [
+   "The step is 9.",
+   "I add 9 each time.",
+   "18, 27, 36 ... 90."
+  ],
+  "answer": "The missing numbers are 18, 27, 36, 54, 63, 72 and 90."
+ },
+ "wedo-2": {
+  "goal": "We find: the multiples of 2 up to 20.",
+  "steps": [
+   "Draw a number line from 0. Jump in 2s.",
+   "The first jump lands on 2 × 1 = 2.",
+   "Keep jumping: 4, 6, 8, 10, 12.",
+   "Then 14, 16, 18, 20.",
+   "Stop at 20.",
+   "So the multiples of 2 up to 20 are 2, 4, 6, 8, 10, 12, 14, 16, 18 and 20."
+  ],
+  "why": "Each multiple is 1 more group of 2: 2 × 1, 2 × 2, 2 × 3 ...",
+  "say": [
+   "Count in 2s from 2.",
+   "Each jump is 1 more 2.",
+   "Stop at 20."
+  ],
+  "answer": "The multiples of 2 up to 20 are 2, 4, 6, 8, 10, 12, 14, 16, 18 and 20."
+ },
+ "wedo-3": {
+  "goal": "We decide: which numbers are multiples of 3?",
+  "steps": [
+   "Test each number: 3 × ☐ = ?",
+   "23 and 13 have a digit 3, but no 3 × fact. No.",
+   "6 = 3 × 2. Yes. 18 = 3 × 6. Yes.",
+   "21 = 3 × 7. Yes. 32 has no 3 × fact. No.",
+   "So circle 6, 18 and 21."
+  ],
+  "why": "6, 18 and 21 are in the 3 times table. A digit 3 does not make a multiple.",
+  "say": [
+   "Multiples of 3 are in the 3s.",
+   "A digit 3 does not count.",
+   "6, 18 and 21."
+  ],
+  "answer": "6, 18 and 21 are multiples of 3."
+ },
+ "youdo-0": {
+  "goal": "We find: the multiples of 4 up to 20.",
+  "steps": [
+   "Draw a number line from 0. Jump in 4s.",
+   "The first jump lands on 4 × 1 = 4.",
+   "Keep jumping: 8, 12, 16, 20.",
+   "Stop at 20.",
+   "So the multiples of 4 up to 20 are 4, 8, 12, 16 and 20."
+  ],
+  "why": "Each multiple is 1 more group of 4: 4 × 1, 4 × 2, 4 × 3 ...",
+  "say": [
+   "Count in 4s from 4.",
+   "Each jump is 1 more 4.",
+   "Stop at 20."
+  ],
+  "answer": "The multiples of 4 up to 20 are 4, 8, 12, 16 and 20."
+ },
+ "youdo-3": {
+  "goal": "We decide: which numbers are multiples of 5?",
+  "steps": [
+   "Multiples of 5 end in 0 or 5.",
+   "12 ends in 2. No. 53 ends in 3. No.",
+   "25, 40, 70 and 85 end in 0 or 5. Yes.",
+   "So circle 25, 40, 70 and 85."
+  ],
+  "why": "Counting in 5s always lands on numbers ending in 0 or 5.",
+  "say": [
+   "Multiples of 5",
+   "end in 0 or 5.",
+   "25, 40, 70 and 85."
+  ],
+  "answer": "25, 40, 70 and 85 are multiples of 5."
+ },
+ "youdo-6": {
+  "goal": "We find: all the multiples of 15 between 100 and 160.",
+  "steps": [
+   "Start from a fact: 15 × 10 = 150.",
+   "Count back in 15s: 135, 120, 105.",
+   "105 − 15 = 90. 90 is less than 100. Stop.",
+   "Count on: 150 + 15 = 165. Too big.",
+   "So the multiples are 105, 120, 135 and 150."
+  ],
+  "why": "105, 120, 135 and 150 are 15 × 7, 8, 9 and 10. All are between 100 and 160.",
+  "say": [
+   "15 × 10 = 150.",
+   "I count back in 15s.",
+   "105, 120, 135, 150."
+  ],
+  "answer": "The multiples of 15 between 100 and 160 are 105, 120, 135 and 150."
+ },
+ "exit-0": {
+  "goal": "We find: the first 5 multiples of 6.",
+  "steps": [
+   "Draw a number line from 0. Jump in 6s.",
+   "The first jump lands on 6 × 1 = 6.",
+   "Keep jumping: 12, 18, 24, 30.",
+   "Stop after 5 jumps.",
+   "So the first 5 multiples of 6 are 6, 12, 18, 24 and 30."
+  ],
+  "why": "Each multiple is 1 more group of 6: 6 × 1, 6 × 2, 6 × 3 ...",
+  "say": [
+   "Count in 6s from 6.",
+   "Each jump is 1 more 6.",
+   "Stop at 30."
+  ],
+  "answer": "The first 5 multiples of 6 are 6, 12, 18, 24 and 30.",
+  "note": "Exit key is empty in the lesson data; the answer follows the guide."
+ },
+ "exit-1": {
+  "goal": "We decide: is 57 a multiple of 6?",
+  "steps": [
+   "6 × 9 = 54. 6 × 10 = 60.",
+   "57 is between them. We do not land on it.",
+   "Multiples of 6 are even. 57 is odd.",
+   "So circle No. 57 is not a multiple of 6."
+  ],
+  "why": "Counting in 6s jumps from 54 to 60. It skips 57.",
+  "say": [
+   "6 × 9 = 54.",
+   "6 × 10 = 60.",
+   "57 is not a multiple of 6."
+  ],
+  "answer": "No, 57 is not a multiple of 6.",
+  "note": "Exit key is empty in the lesson data; the answer follows the guide."
+ },
+ "youdo-1": {
+  "goal": "We find: the missing numbers in the track of 7s.",
+  "steps": [
+   "Find the step: 14 − 7 = 7.",
+   "Add 7 each time: 21 + 7 = 28. Then 35.",
+   "Check: 35 + 7 = 42. 42 is in its box.",
+   "Keep adding 7: 49 + 7 = 56. Then 63. Check: 70.",
+   "So the missing numbers are 28, 35, 56 and 63."
+  ],
+  "why": "Each box is 7 more than the one before. 42 and 70 land in their boxes.",
+  "say": [
+   "The step is 7.",
+   "I add 7 each time.",
+   "28, 35, 56 and 63."
+  ],
+  "answer": "The missing numbers are 28, 35, 56 and 63."
+ },
+ "youdo-2": {
+  "goal": "We find: the missing numbers in the track of 8s.",
+  "steps": [
+   "Find the step: 16 − 8 = 8.",
+   "The box before 8: 8 − 8 = 0.",
+   "Add 8 after 16: 24, 32. Check: 40 is in its box.",
+   "Keep adding 8: 48, 56, 64, 72, 80.",
+   "So the missing numbers are 0, 24, 32, 48, 56, 64, 72 and 80."
+  ],
+  "why": "Each box is 8 more than the one before. 0 is 0 groups of 8.",
+  "say": [
+   "The step is 8.",
+   "Before 8 comes 0.",
+   "0, 24, 32 ... 80."
+  ],
+  "answer": "The missing numbers are 0, 24, 32, 48, 56, 64, 72 and 80."
+ },
+ "youdo-4": {
+  "goal": "We decide: is 47 a multiple of 4?",
+  "steps": [
+   "4 × 11 = 44. 4 × 12 = 48.",
+   "47 is between them. We do not land on it.",
+   "Multiples of 4 are even. 47 is odd.",
+   "So circle No. 47 is not a multiple of 4."
+  ],
+  "why": "Counting in 4s jumps from 44 to 48. It skips 47.",
+  "say": [
+   "4 × 11 = 44.",
+   "4 × 12 = 48.",
+   "47 is not a multiple of 4."
+  ],
+  "answer": "No, 47 is not a multiple of 4."
+ },
+ "youdo-5": {
+  "goal": "We decide: which number is not a multiple of 8?",
+  "steps": [
+   "Test each number: 8 × ☐ = ?",
+   "8 = 8 × 1. 16 = 8 × 2. 56 = 8 × 7.",
+   "6 is less than 8. It is not a whole group of 8.",
+   "So circle 6."
+  ],
+  "why": "8, 16 and 56 are in the 8s. 6 has no 8 × fact.",
+  "say": [
+   "A multiple of 8",
+   "is whole groups of 8.",
+   "6 is not a multiple of 8."
+  ],
+  "answer": "6 is not a multiple of 8."
+ },
+ "youdo-7": {
+  "goal": "We decide: could Rosie and Jack think of the same number?",
+  "steps": [
+   "The number must work for both clues.",
+   "List the multiples of 10: 10, 20, 30, 40 ...",
+   "Test each one for the other clues: 30 is in the 3s and the 5s.",
+   "30 works for Rosie and for Jack.",
+   "So circle Yes. They could both be thinking of 30."
+  ],
+  "why": "30 = 3 × 10 = 5 × 6 = 10 × 3. 60 and 90 work too.",
+  "say": [
+   "A number can be in two tables.",
+   "It must work for both.",
+   "They could both think of 30."
+  ],
+  "answer": "Yes. They could both be thinking of 30.",
+  "note": "The children's clues are only in the picture; the steps follow the guide (multiples of 3, 5 and 10)."
  }
 }

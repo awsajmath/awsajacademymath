@@ -1,0 +1,17 @@
+{
+ "warm-1": {
+  "goal": "We decide: is 7 a factor of 42?",
+  "steps": [
+   "Count in 7s: 7, 14, 21, 28, 35, 42.",
+   "We land on 42 after 6 jumps.",
+   "So yes, 7 × 6 = 42. 7 is a factor of 42."
+  ],
+  "why": "42 ÷ 7 = 6 with no remainder.",
+  "say": [
+   "Count in 7s to 42.",
+   "No remainder.",
+   "7 is a factor of 42."
+  ],
+  "answer": "Yes, 7 is a factor of 42. 7 × 6 = 42."
+ }
+}

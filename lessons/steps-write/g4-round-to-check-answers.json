@@ -316,5 +316,23 @@
    "Whitney is closer."
   ],
   "answer": "Dexter: 6,000. Whitney: 6,600. Whitney's estimate is closer."
+ },
+ "warm-1": {
+  "goal": "We decide: which numbers are multiples of 3?",
+  "steps": [
+   "Count in 3s: 3, 6, 9, 12, 15, 18.",
+   "Keep going: 21, 24, 27.",
+   "12 and 21 are in the count. Yes.",
+   "14 is between 12 and 15. No.",
+   "25 is between 24 and 27. No.",
+   "So circle 12 and 21."
+  ],
+  "why": "12 = 3 × 4 and 21 = 3 × 7. 14 and 25 are not in the 3s count.",
+  "say": [
+   "Count in 3s.",
+   "12 and 21 are in the count.",
+   "Circle 12 and 21."
+  ],
+  "answer": "12 and 21 are multiples of 3."
  }
 }

@@ -15,5 +15,22 @@
    "1/3 = 2/6."
   ],
   "answer": "Yes, the shaded parts are the same size: 1/3 = 2/6."
+ },
+ "pre-1": {
+  "goal": "We find: the common factors of 20 and 24.",
+  "steps": [
+   "Find the pairs of 20: 1 × 20, 2 × 10, 4 × 5.",
+   "The factors of 20 are 1, 2, 4, 5, 10, 20.",
+   "The factors of 24 are 1, 2, 3, 4, 6, 8, 12, 24.",
+   "Ring each number that is in both lists.",
+   "So the common factors of 20 and 24 are 1, 2 and 4."
+  ],
+  "why": "1, 2 and 4 divide both 20 and 24 with no remainder.",
+  "say": [
+   "A common factor divides both.",
+   "Ring the ones in both lists.",
+   "Common factors: 1, 2 and 4."
+  ],
+  "answer": "The common factors of 20 and 24 are 1, 2 and 4."
  }
 }

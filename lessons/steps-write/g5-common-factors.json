@@ -1,0 +1,347 @@
+{
+ "pre-0": {
+  "goal": "We decide: which numbers are factors of 16?",
+  "steps": [
+   "2: 2 × 8 = 16. Yes.",
+   "3: 16 ÷ 3 leaves a remainder. No.",
+   "4: 4 × 4 = 16. Yes.",
+   "6: 16 ÷ 6 leaves a remainder. No.",
+   "8: 8 × 2 = 16. Yes.",
+   "So circle 2, 4 and 8."
+  ],
+  "why": "2 × 8 = 16, 4 × 4 = 16 and 8 × 2 = 16. The others leave a remainder.",
+  "say": [
+   "A factor leaves no remainder.",
+   "Try each number with 16.",
+   "Circle 2, 4 and 8."
+  ],
+  "answer": "2, 4 and 8 are factors of 16."
+ },
+ "pre-1": {
+  "goal": "We decide: is 7 a factor of 21?",
+  "steps": [
+   "Count in 7s: 7, 14, 21.",
+   "We land on 21 after 3 jumps.",
+   "So yes, 7 × 3 = 21. 7 is a factor of 21."
+  ],
+  "why": "21 ÷ 7 = 3 with no remainder.",
+  "say": [
+   "Count in 7s to 21.",
+   "No remainder.",
+   "7 is a factor of 21."
+  ],
+  "answer": "Yes, 7 is a factor of 21. 7 × 3 = 21."
+ },
+ "pre-2": {
+  "goal": "We find: all the factors of 11.",
+  "steps": [
+   "Go in order. Start at 1: 1 × 11 = 11.",
+   "Try 2 up to 10. None divides 11 exactly.",
+   "So the factors of 11 are 1 and 11."
+  ],
+  "why": "Only 1 × 11 makes 11. Every other number leaves a remainder.",
+  "say": [
+   "Go in order from 1.",
+   "Stop when the pairs repeat.",
+   "11 has 2 factors."
+  ],
+  "answer": "The factors of 11 are 1 and 11."
+ },
+ "ido-0": {
+  "goal": "We find: the common factors of 10 and 20.",
+  "steps": [
+   "Find the pairs of 10: 1 × 10, 2 × 5.",
+   "The factors of 10 are 1, 2, 5, 10.",
+   "Find the pairs of 20: 1 × 20, 2 × 10, 4 × 5.",
+   "The factors of 20 are 1, 2, 4, 5, 10, 20.",
+   "Ring each number that is in both lists.",
+   "So the common factors of 10 and 20 are 1, 2, 5 and 10."
+  ],
+  "why": "1, 2, 5 and 10 divide both 10 and 20 with no remainder.",
+  "say": [
+   "A common factor divides both.",
+   "Ring the ones in both lists.",
+   "Common factors: 1, 2, 5 and 10."
+  ],
+  "answer": "The common factors of 10 and 20 are 1, 2, 5 and 10."
+ },
+ "ido-1": {
+  "goal": "We find: the common factors of 12 and 8 from the Venn diagram.",
+  "steps": [
+   "Take each number. Ask: factor of 12? Factor of 8?",
+   "3, 6 and 12 divide 12, not 8. 12 only.",
+   "8 divides 8, not 12. 8 only.",
+   "1, 2 and 4 divide both. Middle.",
+   "So the common factors of 12 and 8 are 1, 2 and 4."
+  ],
+  "why": "The middle holds the numbers that divide both 12 and 8.",
+  "say": [
+   "The middle holds factors of both.",
+   "Common factors of 12 and 8:",
+   "1, 2 and 4."
+  ],
+  "answer": "The common factors of 12 and 8 are 1, 2 and 4."
+ },
+ "ido-2": {
+  "goal": "We find: Tommy's number from the common factors 1, 3, 5 and 15.",
+  "steps": [
+   "15 is a common factor, so Tommy's number is a multiple of 15.",
+   "Multiples of 15 between 20 and 50: 30 and 45.",
+   "30 and 30 share 2, 6 and 10 as well. No.",
+   "45: its factors are 1, 3, 5, 9, 15, 45.",
+   "With 30, 45 shares only 1, 3, 5 and 15.",
+   "So Tommy's number is 45."
+  ],
+  "why": "The common factors of 30 and 45 are exactly 1, 3, 5 and 15.",
+  "say": [
+   "15 is a common factor.",
+   "I try multiples of 15.",
+   "Tommy's number is 45."
+  ],
+  "answer": "Tommy's number is 45. It shares only 1, 3, 5 and 15 with 30."
+ },
+ "wedo-0": {
+  "goal": "We find: where the numbers go in the Venn diagram for factors of 15 and 24.",
+  "steps": [
+   "Ask 2 questions: factor of 15? Factor of 24?",
+   "1 and 3 divide both. Middle.",
+   "5 and 15 divide 15, not 24. 15 only.",
+   "2, 4, 6, 8, 12 and 24 divide 24, not 15. 24 only.",
+   "So the common factors are 1 and 3."
+  ],
+  "why": "1 and 3 divide both 15 and 24. 5 does not divide 24.",
+  "say": [
+   "The middle holds factors of both.",
+   "Both: 1 and 3.",
+   "15 only: 5 and 15."
+  ],
+  "answer": "15 only: 5, 15; both: 1, 3; 24 only: 2, 4, 6, 8, 12, 24."
+ },
+ "wedo-1": {
+  "goal": "We find: the common factors of 12 and 20.",
+  "steps": [
+   "Find the pairs of 12: 1 × 12, 2 × 6, 3 × 4.",
+   "The factors of 12 are 1, 2, 3, 4, 6, 12.",
+   "Find the pairs of 20: 1 × 20, 2 × 10, 4 × 5.",
+   "The factors of 20 are 1, 2, 4, 5, 10, 20.",
+   "Ring each number that is in both lists.",
+   "So the common factors of 12 and 20 are 1, 2 and 4."
+  ],
+  "why": "1, 2 and 4 divide both 12 and 20 with no remainder.",
+  "say": [
+   "A common factor divides both.",
+   "Ring the ones in both lists.",
+   "Common factors: 1, 2 and 4."
+  ],
+  "answer": "The common factors of 12 and 20 are 1, 2 and 4."
+ },
+ "wedo-2": {
+  "goal": "We find: how many party bags Alex can make with 35 candies and 25 balloons.",
+  "steps": [
+   "Equal bags with none left use a common factor of 35 and 25.",
+   "Factors of 35: 1, 5, 7, 35.",
+   "Factors of 25: 1, 5, 25.",
+   "Common: 1 and 5. More than 1 bag: 5 bags.",
+   "Each bag: 35 ÷ 5 = 7 candies. 25 ÷ 5 = 5 balloons.",
+   "So Alex makes 5 bags, each with 7 candies and 5 balloons."
+  ],
+  "why": "5 is the only common factor of 35 and 25 greater than 1.",
+  "say": [
+   "Equal bags use a common factor.",
+   "5 bags.",
+   "7 candies and 5 balloons each."
+  ],
+  "answer": "The common factors are 1 and 5, so Alex makes 5 bags of 7 candies and 5 balloons."
+ },
+ "wedo-3": {
+  "goal": "We decide: is 1 a common factor of every pair of numbers?",
+  "steps": [
+   "1 × any number is that number.",
+   "That means 1 divides every number with no remainder.",
+   "1 is a factor of both numbers in any pair.",
+   "So circle Yes. 1 is always a common factor."
+  ],
+  "why": "1 × n = n, so 1 is a factor of every number.",
+  "say": [
+   "1 is a factor of every number.",
+   "1 × n = n.",
+   "1 is always a common factor."
+  ],
+  "answer": "Yes. 1 is a factor of every number, so it is a common factor of every pair."
+ },
+ "youdo-0": {
+  "goal": "We find: the common factors of 6 and 9 from the two rows.",
+  "steps": [
+   "The 6 row: 1, 2, 3, 6.",
+   "The 9 row: 1, 3, 9.",
+   "Ring each number that is in both rows.",
+   "So the common factors of 6 and 9 are 1 and 3."
+  ],
+  "why": "1 and 3 divide both 6 and 9. 2 and 6 do not divide 9.",
+  "say": [
+   "A common factor divides both.",
+   "Ring the ones in both rows.",
+   "Common factors: 1 and 3."
+  ],
+  "answer": "The common factors of 6 and 9 are 1 and 3."
+ },
+ "youdo-1": {
+  "goal": "We find: where 1, 2, 4, 5, 8, 10 go in the Venn diagram.",
+  "steps": [
+   "Ask 2 questions: factor of 8? Factor of 10?",
+   "1 and 2 divide both. Middle.",
+   "4 and 8 divide 8, not 10. 8 only.",
+   "5 and 10 divide 10, not 8. 10 only.",
+   "So both: 1, 2. 8 only: 4, 8. 10 only: 5, 10."
+  ],
+  "why": "The middle holds the common factors of 8 and 10: 1 and 2.",
+  "say": [
+   "The middle holds factors of both.",
+   "Both: 1 and 2.",
+   "8 only: 4, 8.",
+   "10 only: 5, 10."
+  ],
+  "answer": "Both: 1 and 2. 8 only: 4 and 8. 10 only: 5 and 10."
+ },
+ "youdo-3": {
+  "goal": "We find: the common factors of 20 and 50.",
+  "steps": [
+   "Find the pairs of 20: 1 × 20, 2 × 10, 4 × 5.",
+   "The factors of 20 are 1, 2, 4, 5, 10, 20.",
+   "Find the pairs of 50: 1 × 50, 2 × 25, 5 × 10.",
+   "The factors of 50 are 1, 2, 5, 10, 25, 50.",
+   "Ring each number that is in both lists.",
+   "So the common factors of 20 and 50 are 1, 2, 5 and 10."
+  ],
+  "why": "1, 2, 5 and 10 divide both 20 and 50 with no remainder.",
+  "say": [
+   "A common factor divides both.",
+   "Ring the ones in both lists.",
+   "Common factors: 1, 2, 5 and 10."
+  ],
+  "answer": "The common factors of 20 and 50 are 1, 2, 5 and 10."
+ },
+ "youdo-6": {
+  "goal": "We find: the greatest common factor of 24 and 36.",
+  "steps": [
+   "The factors of 24 are 1, 2, 3, 4, 6, 8, 12, 24.",
+   "The factors of 36 are 1, 2, 3, 4, 6, 9, 12, 18, 36.",
+   "Ring each number in both lists: 1, 2, 3, 4, 6, 12.",
+   "Find the greatest ringed number.",
+   "So the greatest common factor of 24 and 36 is 12."
+  ],
+  "why": "12 divides 24 and 36 with no remainder. No greater number does.",
+  "say": [
+   "List both sets of factors.",
+   "Ring the ones in both.",
+   "The greatest is 12."
+  ],
+  "answer": "The common factors of 24 and 36 are 1, 2, 3, 4, 6 and 12, and the greatest is 12."
+ },
+ "exit-0": {
+  "goal": "We find: all the factors of 24.",
+  "steps": [
+   "Go in order. Start at 1: 1 × 24 = 24.",
+   "Try 2: 2 × 12 = 24.",
+   "Try 3: 3 × 8 = 24.",
+   "Try 4: 4 × 6 = 24.",
+   "5 does not work. 6 is in a pair already. Stop.",
+   "So the factors of 24 are 1, 2, 3, 4, 6, 8, 12 and 24."
+  ],
+  "why": "1 × 24, 2 × 12, 3 × 8 and 4 × 6 each make 24. Every other number leaves a remainder.",
+  "say": [
+   "Go in order from 1.",
+   "Stop when the pairs repeat.",
+   "24 has 8 factors."
+  ],
+  "answer": "The factors of 24 are 1, 2, 3, 4, 6, 8, 12 and 24.",
+  "note": "Exit key is empty in the lesson data; the answer follows the guide."
+ },
+ "exit-1": {
+  "goal": "We find: the common factors of 24 and 30.",
+  "steps": [
+   "The factors of 24 are 1, 2, 3, 4, 6, 8, 12, 24.",
+   "The factors of 30 are 1, 2, 3, 5, 6, 10, 15, 30.",
+   "Ring each number that is in both lists.",
+   "So the common factors of 24 and 30 are 1, 2, 3 and 6."
+  ],
+  "why": "1, 2, 3 and 6 divide both 24 and 30 with no remainder.",
+  "say": [
+   "A common factor divides both.",
+   "Ring the ones in both lists.",
+   "Common factors: 1, 2, 3 and 6."
+  ],
+  "answer": "The common factors of 24 and 30 are 1, 2, 3 and 6.",
+  "note": "Exit key is empty in the lesson data; the answer follows the guide."
+ },
+ "youdo-2": {
+  "goal": "We decide: is 4 a common factor of 32 and 44?",
+  "steps": [
+   "A common factor divides both numbers.",
+   "32 ÷ 4: count in 4s to 32. That is 8 jumps.",
+   "44 ÷ 4: 40 ÷ 4 = 10, and 4 more is 1 more jump.",
+   "So yes. 32 ÷ 4 = 8 and 44 ÷ 4 = 11."
+  ],
+  "why": "4 divides 32 and 44 with no remainder.",
+  "say": [
+   "A common factor divides both.",
+   "32 ÷ 4 = 8.",
+   "44 ÷ 4 = 11."
+  ],
+  "answer": "Yes. 32 ÷ 4 = 8 and 44 ÷ 4 = 11."
+ },
+ "youdo-4": {
+  "goal": "We decide: which number is not a common factor of 20 and 60?",
+  "steps": [
+   "Test each number with 20, then with 60.",
+   "a) 4: 4 × 5 = 20 and 4 × 15 = 60. Common.",
+   "b) 5: 5 × 4 = 20 and 5 × 12 = 60. Common.",
+   "c) 6: 6 × 10 = 60, but 20 ÷ 6 leaves 2. Not common.",
+   "d) 10: 10 × 2 = 20 and 10 × 6 = 60. Common.",
+   "So circle c) 6."
+  ],
+  "why": "6 divides 60 but not 20.",
+  "say": [
+   "A common factor divides both.",
+   "6 is a factor of 60.",
+   "6 is not a factor of 20."
+  ],
+  "answer": "c) 6 is not a common factor of 20 and 60."
+ },
+ "youdo-5": {
+  "goal": "We decide: true or false for each common factor claim.",
+  "steps": [
+   "A common factor divides both numbers.",
+   "5: 5 × 3 = 15 and 5 × 4 = 20. True.",
+   "4: 4 × 3 = 12, but 18 ÷ 4 leaves 2. False.",
+   "1: 1 divides every number. True.",
+   "So the answers are True, False, True."
+  ],
+  "why": "5 divides 15 and 20. 4 does not divide 18. 1 divides 7 and 9.",
+  "say": [
+   "A common factor divides both.",
+   "5 for 15 and 20: true.",
+   "4 for 12 and 18: false.",
+   "1 for 7 and 9: true."
+  ],
+  "answer": "True, False, True."
+ },
+ "youdo-7": {
+  "goal": "We find: the greatest number of bags for 24 pencils and 18 erasers.",
+  "steps": [
+   "The number of bags must divide 24 and 18.",
+   "Factors of 24: 1, 2, 3, 4, 6, 8, 12, 24.",
+   "Factors of 18: 1, 2, 3, 6, 9, 18.",
+   "Common: 1, 2, 3, 6. The greatest is 6 bags.",
+   "Each bag: 24 ÷ 6 = 4 pencils. 18 ÷ 6 = 3 erasers.",
+   "So 6 bags, each with 4 pencils and 3 erasers."
+  ],
+  "why": "6 is the greatest common factor of 24 and 18, so 6 bags use every pencil and eraser.",
+  "say": [
+   "I use the greatest common factor.",
+   "6 bags.",
+   "4 pencils and 3 erasers each."
+  ],
+  "answer": "There are 6 bags, each with 4 pencils and 3 erasers."
+ }
+}

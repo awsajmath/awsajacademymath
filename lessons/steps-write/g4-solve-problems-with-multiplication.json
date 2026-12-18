@@ -16,5 +16,40 @@
    "100 × 35 = 3,500."
   ],
   "answer": "100 × 35 = 3,500."
+ },
+ "warm-1": {
+  "goal": "We decide: which numbers are multiples of 4?",
+  "steps": [
+   "Count in 4s: 4, 8, 12, 16, 20, 24.",
+   "Keep going: 28, 32.",
+   "12 and 20 are in the count. Yes.",
+   "18 is between 16 and 20. No.",
+   "30 is between 28 and 32. No.",
+   "So circle 12 and 20."
+  ],
+  "why": "12 = 4 × 3 and 20 = 4 × 5. 18 and 30 are not in the 4s count.",
+  "say": [
+   "Count in 4s.",
+   "12 and 20 are in the count.",
+   "Circle 12 and 20."
+  ],
+  "answer": "12 and 20 are multiples of 4."
+ },
+ "pre-1": {
+  "goal": "We find: all the factors of 12.",
+  "steps": [
+   "Go in order. Start at 1: 1 × 12 = 12.",
+   "Try 2: 2 × 6 = 12.",
+   "Try 3: 3 × 4 = 12.",
+   "4 is in a pair already. Stop.",
+   "So the factors of 12 are 1, 2, 3, 4, 6 and 12."
+  ],
+  "why": "1 × 12, 2 × 6 and 3 × 4 each make 12. Every other number leaves a remainder.",
+  "say": [
+   "Go in order from 1.",
+   "Stop when the pairs repeat.",
+   "12 has 6 factors."
+  ],
+  "answer": "The factors of 12 are 1, 2, 3, 4, 6 and 12."
  }
 }

@@ -13,5 +13,22 @@
    "Half of 18 is 9."
   ],
   "answer": "Half of 18 = 9."
+ },
+ "pre-0": {
+  "goal": "We decide: which of 12, 18, 20, 30 are multiples of 3?",
+  "steps": [
+   "Count in 3s: 3, 6, 9, 12, 15, 18.",
+   "Keep going: 21, 24, 27, 30.",
+   "12, 18 and 30 are in the count. Yes.",
+   "20 is between 18 and 21. No.",
+   "So circle 12, 18 and 30."
+  ],
+  "why": "12 = 3 × 4, 18 = 3 × 6 and 30 = 3 × 10. 20 is not in the 3s count.",
+  "say": [
+   "Count in 3s.",
+   "Check each number.",
+   "Circle 12, 18 and 30."
+  ],
+  "answer": "12, 18 and 30 are multiples of 3."
  }
 }

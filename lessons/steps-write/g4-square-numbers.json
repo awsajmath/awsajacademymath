@@ -1,0 +1,249 @@
+{
+ "ido-0": {
+  "goal": "We find: the square number 3 × 3, and 3².",
+  "steps": [
+   "Count the rows: 3. Count the columns: 3.",
+   "3 rows of 3 make a square.",
+   "3² means 3 × 3.",
+   "So 3 × 3 = 9 and 3² = 9."
+  ],
+  "why": "3 rows of 3 tiles make 9 tiles in a square.",
+  "say": [
+   "3 rows of 3 is a square.",
+   "3 squared is 3 × 3.",
+   "3 squared is 9."
+  ],
+  "answer": "3 × 3 = 9 and 3² = 9."
+ },
+ "ido-1": {
+  "goal": "We decide: is 12 a square number?",
+  "steps": [
+   "A square number makes a square: the same rows and columns.",
+   "12 makes 1 × 12, 2 × 6 and 3 × 4.",
+   "Each one is a long rectangle, not a square.",
+   "So circle No. 12 is not a square number."
+  ],
+  "why": "3 × 3 = 9 and 4 × 4 = 16. 12 is between them, so no square makes 12.",
+  "say": [
+   "Arrays of 12 are rectangles.",
+   "None is a square.",
+   "12 is not a square number."
+  ],
+  "answer": "No. 12 is not a square number."
+ },
+ "wedo-0": {
+  "goal": "We find: 5².",
+  "steps": [
+   "5² means 5 × 5: 5 rows of 5.",
+   "Count in 5s: 5, 10, 15, 20, 25.",
+   "So 5² = 5 × 5 = 25."
+  ],
+  "why": "5 rows of 5 make a square of 25.",
+  "say": [
+   "Squared means times itself.",
+   "5 squared is 5 × 5.",
+   "5 squared is 25."
+  ],
+  "answer": "5² = 25."
+ },
+ "wedo-1": {
+  "goal": "We decide: which are square numbers?",
+  "steps": [
+   "A square number is a number times itself.",
+   "a) 16 = 4 × 4. Yes.",
+   "b) 20: 4 × 4 = 16, 5 × 5 = 25. No.",
+   "c) 25 = 5 × 5. Yes.",
+   "d) 30: 5 × 5 = 25, 6 × 6 = 36. No.",
+   "So circle a) 16 and c) 25."
+  ],
+  "why": "16 = 4 × 4 and 25 = 5 × 5. 20 and 30 sit between square numbers.",
+  "say": [
+   "A square number is",
+   "a number times itself.",
+   "Circle 16 and 25."
+  ],
+  "answer": "a) 16 and c) 25 are square numbers."
+ },
+ "wedo-2": {
+  "goal": "We decide: is Tiny right that 4² = 8?",
+  "steps": [
+   "Squared means times itself, not times 2.",
+   "4² means 4 × 4.",
+   "4 rows of 4: 4, 8, 12, 16.",
+   "So circle False. 4² = 4 × 4 = 16."
+  ],
+  "why": "4 × 4 = 16. Tiny did 4 × 2.",
+  "say": [
+   "Squared means times itself.",
+   "Not times 2.",
+   "4 squared is 16."
+  ],
+  "answer": "False. 4² = 16."
+ },
+ "youdo-0": {
+  "goal": "We find: the square number 5 × 5, and 5².",
+  "steps": [
+   "Count the rows: 5. Count the columns: 5.",
+   "5² means 5 × 5.",
+   "Count in 5s: 5, 10, 15, 20, 25.",
+   "So 5 × 5 = 25 and 5² = 25."
+  ],
+  "why": "5 rows of 5 make a square of 25.",
+  "say": [
+   "5 rows of 5 is a square.",
+   "5 squared is 5 × 5.",
+   "5 squared is 25."
+  ],
+  "answer": "5 × 5 = 25 and 5² = 25."
+ },
+ "youdo-1": {
+  "goal": "We find: 2² and 7².",
+  "steps": [
+   "Squared means times itself.",
+   "2² means 2 × 2.",
+   "7² means 7 × 7. Count in 7s: 7, 14, 21, 28, 35, 42, 49.",
+   "So 2² = 4 and 7² = 49."
+  ],
+  "why": "2 × 2 = 4 and 7 × 7 = 49.",
+  "say": [
+   "Squared means times itself.",
+   "2 × 2 = 4.",
+   "7 × 7 = 49."
+  ],
+  "answer": "2² = 4 and 7² = 49."
+ },
+ "youdo-2": {
+  "goal": "We find: the missing square numbers in 1, 4, 9, ☐, ☐, 36.",
+  "steps": [
+   "1, 4 and 9 are 1 × 1, 2 × 2 and 3 × 3.",
+   "The next is 4 × 4.",
+   "Then 5 × 5.",
+   "Check: 6 × 6 = 36.",
+   "So the missing numbers are 16 and 25."
+  ],
+  "why": "4 × 4 = 16 and 5 × 5 = 25 come between 9 and 36.",
+  "say": [
+   "1, 4, 9 are square numbers.",
+   "4 × 4 = 16.",
+   "5 × 5 = 25."
+  ],
+  "answer": "The missing square numbers are 16 and 25."
+ },
+ "youdo-3": {
+  "goal": "We decide: which is 8²?",
+  "steps": [
+   "8² means 8 × 8, not 8 × 2.",
+   "Count in 8s: 8, 16, 24, 32, 40, 48, 56, 64.",
+   "a) 16 is 8 × 2. c) 82 and d) 88 are just digits.",
+   "So circle b) 64."
+  ],
+  "why": "8 rows of 8 make 64.",
+  "say": [
+   "Squared means times itself.",
+   "8 squared is 8 × 8.",
+   "8 squared is 64."
+  ],
+  "answer": "b) 64 is 8²."
+ },
+ "youdo-4": {
+  "goal": "We decide: true or false for each square number fact.",
+  "steps": [
+   "Squared means times itself.",
+   "9² = 9 × 9 = 81. True.",
+   "10² = 10 × 10 = 100, not 20. False.",
+   "1² = 1 × 1 = 1. True.",
+   "So the answers are True, False, True."
+  ],
+  "why": "10² is 100. 20 is 10 × 2.",
+  "say": [
+   "Squared means times itself.",
+   "9 squared is 81: true.",
+   "10 squared is 100: false.",
+   "1 squared is 1: true."
+  ],
+  "answer": "True, False, True."
+ },
+ "youdo-5": {
+  "goal": "We decide: is 30 a square number?",
+  "steps": [
+   "5 × 5 = 25.",
+   "6 × 6 = 36.",
+   "30 is between 25 and 36.",
+   "So circle No. 30 is not a square number."
+  ],
+  "why": "No whole number times itself makes 30.",
+  "say": [
+   "5 × 5 = 25.",
+   "6 × 6 = 36.",
+   "30 is not a square number."
+  ],
+  "answer": "No. 5 × 5 = 25 and 6 × 6 = 36, and 30 is between them."
+ },
+ "youdo-6": {
+  "goal": "We find: how many more tiles the garden needs.",
+  "steps": [
+   "The garden is 9 m by 9 m: 9² tiles.",
+   "9 × 9 = 81 tiles in all.",
+   "50 tiles are on already.",
+   "Take away: 81 − 50.",
+   "So 9² = 81 tiles, and 31 more tiles are needed."
+  ],
+  "why": "81 tiles cover the garden. 81 − 50 = 31.",
+  "say": [
+   "A 9 by 9 square",
+   "has 9 squared tiles.",
+   "81 − 50 = 31."
+  ],
+  "answer": "9² = 81, so 31 more tiles are needed."
+ },
+ "exit-0": {
+  "goal": "We decide: is 25 a square number?",
+  "steps": [
+   "A square number is a number times itself.",
+   "Look for the same number twice: 5 × 5 = 25.",
+   "5 rows of 5 make a square.",
+   "So yes, 25 = 5 × 5 = 5². 25 is a square number."
+  ],
+  "why": "5 × 5 = 25, so 25 makes a square.",
+  "say": [
+   "A square number is",
+   "a number times itself.",
+   "25 is 5 squared."
+  ],
+  "answer": "Yes. 25 = 5 × 5 = 5², so 25 is a square number.",
+  "note": "Exit key is empty in the lesson data; the answer follows the guide."
+ },
+ "exit-1": {
+  "goal": "We decide: what is 6², and is Tiny right that it is 12?",
+  "steps": [
+   "Squared means times itself, not times 2.",
+   "6² means 6 × 6.",
+   "Count in 6s: 6, 12, 18, 24, 30, 36.",
+   "So 6² = 6 × 6 = 36. Tiny is wrong: Tiny did 6 × 2."
+  ],
+  "why": "6 rows of 6 make 36. 12 is 6 × 2.",
+  "say": [
+   "Squared means times itself.",
+   "6 squared is 36.",
+   "Tiny did 6 × 2."
+  ],
+  "answer": "6² = 6 × 6 = 36, so Tiny is wrong.",
+  "note": "Exit key is empty in the lesson data; the answer follows the guide."
+ },
+ "youdo-7": {
+  "goal": "We find: why 16 is a square number.",
+  "steps": [
+   "A square number is a number times itself.",
+   "Find the number times itself: 4 × 4 = 16.",
+   "4 rows of 4 make a square.",
+   "So 4 × 4 = 16. 16 is a square number."
+  ],
+  "why": "4 rows of 4 tiles make a square of 16.",
+  "say": [
+   "A square number is",
+   "a number times itself.",
+   "4 rows of 4 make a square."
+  ],
+  "answer": "4 × 4 = 16: 4 rows of 4 make a square."
+ }
+}
