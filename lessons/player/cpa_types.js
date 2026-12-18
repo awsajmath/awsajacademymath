@@ -946,19 +946,33 @@
   const rnPlace = s => { s = String(s).toLowerCase().replace(/,/g, ''); return RN_PLACE[s] != null ? RN_PLACE[s] : null; };
   const rnName = e => ({ '-2': 'hundredth', '-1': 'tenth', 0: 'whole number', 1: '10', 2: '100', 3: '1,000', 4: '10,000', 5: '100,000', 6: '1,000,000' })[e];
   // one number to round to 10^e: its two ends, halfway and how to print them; null when there is nothing to round
-  function rnItem(raw, e) {
+  // unit: 'qrdh' (QR 5 and 20 dh, read as 5.20 riyals) or 'dh' (146 dh); the words then say riyals and dirhams
+  function rnItem(raw, e, unit) {
     raw = String(raw).trim(); const pre = /^QR/i.test(raw) ? 'QR ' : /^\$/.test(raw) ? '$' : '', s = raw.replace(/^(QR\s*|\$\s?)/i, '').replace(/,/g, '');
     if (!/^\d+(\.\d+)?$/.test(s)) return null;
     const dp = (s.split('.')[1] || '').length, n = +s, top = s.split('.')[0].length - 1;
     if (e - 1 < -dp || e > top + 1) return null;                  // no digit after the place, or a place far past the number
     const u = 10 ** e, lo = Math.floor(n / u + 1e-9) * u; if (Math.abs(lo - n) < 1e-9) return null;   // already a multiple: nothing to decide
-    const hi = lo + u, mid = lo + u / 2, f = v => pre + (e >= 0 ? fmt(Math.round(v)) : v.toFixed(-e)), fm = v => pre + (e >= 1 ? fmt(Math.round(v)) : v.toFixed(pre && e === 0 ? 2 : 1 - e));
-    return { raw, pre, n, e, u, lo, hi, mid, dp, shown: pre ? pre + s.replace(/^(\d+)/, m => fmt(+m)) : raw, loS: f(lo), hiS: f(hi), midS: fm(mid), half: Math.abs(n - mid) < 1e-9 };
+    const d = (v, k) => { const [i, r] = v.toFixed(k).split('.'); return fmt(+i) + (r ? '.' + r : ''); };   // 3,086.15: the comma stays
+    const hi = lo + u, mid = lo + u / 2, f = v => pre + (e >= 0 ? fmt(Math.round(v)) : d(v, 1 - e)), fm = v => pre + (e >= 1 ? fmt(Math.round(v)) : d(v, pre && e === 0 ? 2 : 1 - e));
+    const it = { raw, pre, n, e, u, lo, hi, mid, dp, shown: pre + s.replace(/^(\d+)/, m => fmt(+m)), loS: f(lo), hiS: f(hi), midS: fm(mid), half: Math.abs(n - mid) < 1e-9 };
+    if (unit === 'qrdh') {   // QR 5 and 20 dh: pictures "QR 5 and 20 dh", words "5 riyals and 20 dirhams"
+      const qd = v => { const r = Math.round(v * 100), a = Math.floor(r / 100), b = r % 100; return b ? [`QR ${a} and ${b} dh`, `${a} ${a === 1 ? 'riyal' : 'riyals'} and ${b} dirhams`] : [`QR ${a}`, `${a} ${a === 1 ? 'riyal' : 'riyals'}`]; };
+      [['shown', n], ['loS', lo], ['hiS', hi], ['midS', mid]].forEach(([k, v]) => { const [p, w] = qd(v); it[k] = p; it[k + 'W'] = w; });
+    } else if (unit === 'dh') [['shown', n], ['loS', lo], ['hiS', hi], ['midS', mid]].forEach(([k, v]) => { it[k] = fmt(Math.round(v)) + ' dh'; it[k + 'W'] = fmt(Math.round(v)) + ' dirhams'; });
+    else ['shown', 'loS', 'hiS', 'midS'].forEach(k => { it[k + 'W'] = it[k]; });
+    return it;
   }
   // the rounding tasks in the words: [{raw, e}] in order, or null (not a plain rounding: estimating, which numbers round to, true or false ...)
   function rnTasks(t) {
     t = t.replace(/−/g, '-');
     if (!/\bround/i.test(t)) return null;
+    let unit = null;   // money in riyals and dirhams: "Round QR 5 and 20 dh to the nearest riyal", "Round 146 dh to the nearest 10 dirhams"
+    if (/QR\s*\d+ and \d{1,2} dh\b/.test(t)) { t = t.replace(/QR\s*(\d+) and (\d{1,2}) dh\b/g, (m, a, b) => `QR ${a}.${b.padStart(2, '0')}`); unit = 'qrdh'; }
+    else if (/\d dh to the nearest \d+ dirhams\b/.test(t)) { t = t.replace(/(\d+) dh to the nearest (\d+) dirhams\b/g, '$1 to the nearest $2'); unit = 'dh'; }
+    const r = rnTasks0(t); return r && r.map(x => Object.assign(x, { unit }));
+  }
+  function rnTasks0(t) {
     if (/estimat|\bfirst\b|then add|by rounding|\d\s*[+\-×÷x*]\s*\d|true or false|\bright\?|\bcorrect\?|\bsays?\b|\bexplain|\bwrong\b|rounded to(?! the| \d decimal)|that rounds?\b|\b(a|which) number\b|\bcircle (all )?(the )?numbers?|could|smallest|greatest|largest|\?\s*\d|\d\?|cannot|digits? (that )?can|°|degrees?|minutes?|hours?|\(nearest|rounds (down|up) to|\bgets\b/i.test(t)) return null;
     const PL = `(?:(?:the )?nearest (?:${RN_P}(?:(?:, | and | or |, and )(?:the )?(?:nearest )?${RN_P})*)|(1|2|one|two) decimal places?)`;
     const placesOf = s => { const m = new RegExp(`(1|2|one|two) decimal place`, 'i').exec(s); if (m && !/nearest/i.test(s)) return [-({ 1: 1, one: 1, 2: 2, two: 2 })[m[1].toLowerCase()]];
@@ -967,7 +981,10 @@
     // "Round 73 to the nearest 10", "Round 44 and 250 to the nearest 100", "Round 2,755 to the nearest 10, 100 and 1,000", "Round 3.72 to 1 decimal place"
     for (const m of t.matchAll(new RegExp(`\\bRound ${RN_N}((?:,? and ${'(?:' + RN_N.slice(1)})*) to (${PL})`, 'gi'))) {
       const ns = [m[1]].concat([...m[2].matchAll(new RegExp(RN_N, 'g'))].map(x => x[1])), es = placesOf(m[3]);
-      ns.forEach(raw => es.forEach(e => out.push({ raw, e }))); }
+      ns.forEach(raw => es.forEach(e => out.push({ raw, e })));
+      // "Round 4,996 to the nearest 100 and 2,006 to the nearest 1,000": a second number with its own place
+      const after = t.slice(m.index + m[0].length), mm = new RegExp(`^,? and ${RN_N} to (${PL})`, 'i').exec(after);
+      if (mm) placesOf(mm[2]).forEach(e => out.push({ raw: mm[1], e })); }
     // "Round 547,639. to the nearest 10: to the nearest 100:", "Round 38,472. nearest 100: nearest 1,000:", "Nearest hundred: Nearest thousand:"
     const lp = new RegExp(`\\bRound ${RN_N}\\.((?:\\s*(?:to )?(?:the )?nearest ${RN_P}\\s*:)+)`, 'i').exec(t);
     if (!out.length && lp) { const es = [...lp[2].matchAll(new RegExp(RN_P, 'gi'))].map(x => rnPlace(x[1])); if (es.every(e => e != null)) es.forEach(e => out.push({ raw: lp[1], e })); }
@@ -985,54 +1002,77 @@
     return ns.map(raw => ({ raw, e: es[0] }));
   }
   // a paper strip (o.strip) or a number line from lo to hi: 10 small steps, halfway (o.mid), the number (o.at); no arrow
+  // o.cap: a small caption "each mark is 1,000" (G4-G5)
   function rnLine(x, o) {
     o = o || {}; const W = 640, L0 = Math.max(60, Math.max(x.loS.length, x.hiS.length) * 8 + 16), R0 = W - L0, Y = o.strip ? 110 : 120, X = v => L0 + (v - x.lo) / (x.hi - x.lo) * (R0 - L0);
     let s = '';
     if (o.strip) { s += `<rect x="${L0 - 30}" y="${Y - 34}" width="${R0 - L0 + 60}" height="68" rx="4" fill="#FFF8E1" stroke="#B08900" stroke-width="2.4"/>`;
       s += `<line x1="${L0}" x2="${R0}" y1="${Y}" y2="${Y}" stroke="${INK}" stroke-width="3"/>`; }
     else s += `<line x1="${L0 - 30}" x2="${R0 + 30}" y1="${Y}" y2="${Y}" stroke="${INK}" stroke-width="3.5"/><path d="M${L0 - 30} ${Y}l10 -8M${L0 - 30} ${Y}l10 8M${R0 + 30} ${Y}l-10 -8M${R0 + 30} ${Y}l-10 8" stroke="${INK}" stroke-width="3"/>`;
-    for (let i = 0; i <= 10; i++) { const xx = L0 + i * (R0 - L0) / 10, big = i === 0 || i === 10; s += `<line x1="${xx}" x2="${xx}" y1="${Y - (big ? 16 : 9)}" y2="${Y + (big ? 16 : 9)}" stroke="${INK}" stroke-width="${big ? 3.5 : 2}"/>`; }
+    for (let i = 1; i < 10; i++) { const xx = L0 + i * (R0 - L0) / 10; s += `<line x1="${xx}" x2="${xx}" y1="${Y - 9}" y2="${Y + 9}" stroke="${INK}" stroke-width="2"/>`; }
+    const ends = [L0, R0].map(xx => `<line x1="${xx}" x2="${xx}" y1="${Y - 24}" y2="${Y + 24}" stroke="${INK}" stroke-width="3.5"/>`).join('');
     const LY = o.strip ? Y + 58 : Y + 46, lab = (xx, str, col) => txt(xx, LY, str, { size: 26, w: 800, fill: col || INK });
     s += lab(L0, x.loS) + lab(R0, x.hiS);
+    if (o.cap) { const st = x.u / 10, c = st >= 1 ? fmt(Math.round(st)) : String(+st.toFixed(4)); s += txt(12, 18, `each mark is ${x.pre === 'QR ' && st < 1 ? Math.round(st * 100) + ' dh' : c}`, { size: 17, w: 600, fill: '#5B6770', anchor: 'start' }); }
     if (o.mid) { const xm = X(x.mid);
       s += `<line x1="${xm}" x2="${xm}" y1="${Y - 52}" y2="${Y + 22}" stroke="${SEE}" stroke-width="3.5" stroke-dasharray="7 5"/>` + txt(xm, Y - 66, (o.strip ? 'fold: ' : 'halfway ') + x.midS, { size: 21, fill: SEE }); }
-    if (o.at) { const xn = X(x.n), lw = x.shown.length * 14 + 18, near = Math.abs(xn - L0) < 60 || Math.abs(xn - R0) < 60 || (o.mid && Math.abs(xn - X(x.mid)) < 50);
+    let drop = false;
+    if (o.at) { const xn = X(x.n), lw = x.shown.length * 14 + 18, ew = str => str.length * 16,
+        near = Math.abs(xn - L0) < (lw + ew(x.loS)) / 2 + 12 || Math.abs(xn - R0) < (lw + ew(x.hiS)) / 2 + 12 || (o.mid && Math.abs(xn - X(x.mid)) < 50);
+      drop = near;
       s += `<circle cx="${xn}" cy="${Y}" r="13" fill="#E07B00" stroke="#fff" stroke-width="3"/>`;
       const ly = near ? LY + 46 : LY; s += `<rect x="${xn - lw / 2}" y="${ly - 20}" width="${lw}" height="40" rx="6" fill="#FFF1E0" stroke="#E07B00" stroke-width="2.4"/>` + txt(xn, ly + 1, x.shown, { size: 24, fill: '#B35500' }); }
-    return svg(W, o.at ? 240 : 200, s);
+    s += ends;   // the end ticks over the counter, so a counter near an end never hides it
+    return svg(W, drop ? 256 : o.at ? 240 : 200, s);
   }
   T.push({ id: 'rounding', match(t, ctx) {
     ctx = ctx || {};
+    const tagEl = ctx.el && ctx.el.querySelector ? ctx.el.querySelector('.wtag') : null, tag = tagEl ? tagEl.textContent.trim() : '';
+    if (tag && t.startsWith(tag)) t = t.slice(tag.length).trim();   // "RoundingRound 467 to the nearest 10.": the Warm-up strand tag is glued on
+    const G = String(ctx.grade || (window.LESSON || {}).grade || '').toUpperCase(), cap = /^G[45]$/.test(G);
     const tasks = rnTasks(t);
     if (!tasks || !tasks.length) {   // "Estimate 4,616 + 7,475. Round to the nearest 1,000.": round each number, then add or subtract
-      const em = new RegExp(`\\bEstimate ${RN_N}\\s*([+−-])\\s*${RN_N}\\.?\\s*(?:Round |Estimate )?to the nearest ${RN_P}`, 'i').exec(t);
+      const t2 = t.replace(/−/g, '-');
+      let em = new RegExp(`\\bEstimate ${RN_N}\\s*([+-])\\s*${RN_N}\\.?\\s*(?:Round |Estimate )?to the nearest ${RN_P}`, 'i').exec(t2), A = 1, OP = 2, B = 3, P = 4, chk = false;
+      if (!em) { em = new RegExp(`^[\\s★]*(?:1\\.\\s*)?Find ${RN_N}\\s*([+-])\\s*${RN_N}\\.\\s*(?:2\\.\\s*)?Estimate to check\\.\\s*Round to the nearest ${RN_P}\\.?\\s*$`, 'i').exec(t2); chk = !!em; }   // "1. Find 2,348 + 3,519. 2. Estimate to check. Round to the nearest 1,000."
+      if (!em) { em = new RegExp(`^\\s*Round to the nearest ${RN_P}\\.\\s*Estimate ${RN_N}\\s*([+-])\\s*${RN_N}\\.?\\s*$`, 'i').exec(t2); if (em) { P = 1; A = 2; OP = 3; B = 4; } }   // "Round to the nearest 10. Estimate 49 + 32."
       if (!em || /\bsays?\b|true or false|which|whose|circle/i.test(t)) return null;
-      const e = rnPlace(em[4]), a = rnItem(em[1], e), b = rnItem(em[3], e); if (e == null || !a || !b) return null;
-      const op = em[2] === '+' ? 'Add' : 'Subtract', q = y => y.half ? `${y.shown} is right on halfway.` : `Is ${y.shown} nearer ${y.loS} or ${y.hiS}?`;
-      const make = [{ text: `Make a paper strip from ${a.loS} to ${a.hiS}. Fold it in half. Put a counter on ${a.shown}.`, pic: () => rnLine(a, { strip: true, mid: true, at: true }) },
-        { text: `Make a strip from ${b.loS} to ${b.hiS} for ${b.shown} the same way.`, pic: () => rnLine(b, { strip: true, mid: true, at: true }) }];
-      const see = [{ text: `On a number line from ${a.loS} to ${a.hiS}, halfway is ${a.midS}. ${q(a)}`, pic: () => rnLine(a, { mid: true, at: true }) },
-        { text: `On a number line from ${b.loS} to ${b.hiS}, halfway is ${b.midS}. ${q(b)}`, pic: () => rnLine(b, { mid: true, at: true }) },
-        { text: `${op} the two rounded numbers. That is the estimate.` }];
+      const e = rnPlace(em[P]), a = rnItem(em[A], e), b = rnItem(em[B], e); if (e == null || !a || !b) return null;
+      const op = em[OP] === '+' ? 'Add' : 'Subtract', q = y => y.half ? `${y.shownW} is right on halfway.` : `Is ${y.shownW} nearer ${y.loSW} or ${y.hiSW}?`;
+      const make = [{ text: `Make a paper strip from ${a.loSW} to ${a.hiSW}. Fold it in half.`, pic: () => rnLine(a, { strip: true, mid: true, cap }) },
+        { text: a.half ? `Put a counter on ${a.shownW}. It is right on the fold.` : `Put a counter on ${a.shownW}. Is it before or after the fold?`, pic: () => rnLine(a, { strip: true, mid: true, at: true, cap }) },
+        { text: `Make a strip from ${b.loSW} to ${b.hiSW} for ${b.shownW} the same way.`, pic: () => rnLine(b, { strip: true, mid: true, at: true, cap }) }];
+      const see = [{ text: `On a number line from ${a.loSW} to ${a.hiSW}, halfway is ${a.midSW}. ${q(a)}`, pic: () => rnLine(a, { mid: true, at: true }) },
+        { text: `On a number line from ${b.loSW} to ${b.hiSW}, halfway is ${b.midSW}. ${q(b)}`, pic: () => rnLine(b, { mid: true, at: true }) },
+        { text: chk ? `${op} the two rounded numbers. That is the estimate. Is your answer near it?` : `${op} the two rounded numbers. That is the estimate.` }];
       if (ctx.mode === 'quick') return { type: 'rounding', make: [], see: see.slice(0, 1) };
       return { type: 'rounding', make, see };
     }
-    const its = tasks.map(q => rnItem(q.raw, q.e)); if (!its.length || its.some(x => !x)) return null;
+    const its = tasks.map(q => rnItem(q.raw, q.e, q.unit)); if (!its.length || its.some(x => !x)) return null;
     const x = its[0];
     const make = [], see = [];
-    make.push({ text: `Make a paper strip number line from ${x.loS} to ${x.hiS}.`, pic: () => rnLine(x, { strip: true }) });
-    make.push({ text: `Fold it in half. The fold is halfway: ${x.midS}.`, pic: () => rnLine(x, { strip: true, mid: true }) });
-    make.push({ text: x.half ? `Put a counter on ${x.shown}. It is right on the fold.` : `Put a counter on ${x.shown}. Is it before or after the fold?`, pic: () => rnLine(x, { strip: true, mid: true, at: true }) });
-    see.push({ text: `${x.shown} is between ${x.loS} and ${x.hiS}. Draw a number line. Mark halfway: ${x.midS}.`, pic: () => rnLine(x, { mid: true }) });
+    make.push({ text: `Make a paper strip number line from ${x.loSW} to ${x.hiSW}.`, pic: () => rnLine(x, { strip: true, cap }) });
+    make.push({ text: `Fold it in half. The fold is halfway: ${x.midSW}.`, pic: () => rnLine(x, { strip: true, mid: true, cap }) });
+    make.push({ text: x.half ? `Put a counter on ${x.shownW}. It is right on the fold.` : `Put a counter on ${x.shownW}. Is it before or after the fold?`, pic: () => rnLine(x, { strip: true, mid: true, at: true, cap }) });
+    see.push({ text: `${x.shownW} is between ${x.loSW} and ${x.hiSW}. Draw a number line. Mark halfway: ${x.midSW}.`, pic: () => rnLine(x, { mid: true }) });
     const nr = /\bcloser\b/i.test(t) ? 'closer to' : 'nearer';
-    see.push({ text: x.half ? `Mark ${x.shown}. It is right on halfway. Which way does halfway go?` : `Mark ${x.shown}. Is it before or after halfway? Is it ${nr} ${x.loS} or ${x.hiS}?`, pic: () => rnLine(x, { mid: true, at: true }) });
+    const onHalf = `It is right on halfway. Which way does halfway go?`;
+    see.push({ text: x.half ? `Mark ${x.shownW}. ${onHalf}` : `Mark ${x.shownW}. Is it before or after halfway? Is it ${nr} ${x.loSW} or ${x.hiSW}?`, pic: () => rnLine(x, { mid: true, at: true }) });
     const rest = its.slice(1);
     if (rest.length) {
-      const sameN = rest.every(y => y.raw === x.raw), list = arr => arr.length > 1 ? `${arr.slice(0, -1).join(', ')} and ${arr[arr.length - 1]}` : arr[0];
-      const tx = sameN ? `Then do the same to the nearest ${list(rest.map(y => rnName(y.e)))}.` : `Do the same for ${list(rest.map(y => y.shown))}.`;
-      make.push({ text: tx }); see.push({ text: tx });
+      const list = arr => arr.length > 1 ? `${arr.slice(0, -1).join(', ')} and ${arr[arr.length - 1]}` : arr[0], pn = e => `the nearest ${rnName(e)}`;
+      const sameN = rest.every(y => y.raw === x.raw);
+      if (sameN) {   // "Now round 62 to the nearest 100. Make a new strip."
+        const ps = list(rest.map(y => rnName(y.e))), m1 = rest.length > 1 ? ' for each' : '';
+        make.push({ text: `Now round ${x.shownW} to the nearest ${ps}. Make a new strip${m1}.` });
+        see.push({ text: `Now round ${x.shownW} to the nearest ${ps}. Draw a new number line${m1}.` });
+      } else {       // "Do the same for 1,705 and 7,511 to the nearest 1,000."
+        const allE = rest.every(y => y.e === rest[0].e), tx = rest.every(y => y.e === x.e) ? `Do the same for ${list(rest.map(y => y.shownW))}.`
+          : allE ? `Do the same for ${list(rest.map(y => y.shownW))} to ${pn(rest[0].e)}.` : `Do the same for ${list(rest.map(y => `${y.shownW} to ${pn(y.e)}`))}.`;
+        make.push({ text: tx }); see.push({ text: tx });
+      }
     }
-    if (ctx.mode === 'quick') return { type: 'rounding', make: [], see: [{ text: `On a number line from ${x.loS} to ${x.hiS}, halfway is ${x.midS}. Is ${x.shown} ${nr} ${x.loS} or ${x.hiS}?`, pic: () => rnLine(x, { mid: true, at: true }) }] };
+    if (ctx.mode === 'quick') return { type: 'rounding', make: [], see: [{ text: `On a number line from ${x.loSW} to ${x.hiSW}, halfway is ${x.midSW}. ${x.half ? `${x.shownW} is right on halfway. Which way does halfway go?` : `Is ${x.shownW} ${nr} ${x.loSW} or ${x.hiSW}?`}`, pic: () => rnLine(x, { mid: true, at: true }) }] };
     return { type: 'rounding', make, see };
   } });
 
