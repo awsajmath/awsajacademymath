@@ -15,5 +15,277 @@
    "It is an octagon."
   ],
   "answer": "The shape has 8 sides, so it is an octagon."
+ },
+ "ido-1": {
+  "goal": "We find: 75 rounded to the nearest 10.",
+  "steps": [
+   "75 is between 70 and 80.",
+   "Mark halfway: 75.",
+   "75 is exactly halfway.",
+   "Halfway rounds up to 80.",
+   "So 75 rounds to 80."
+  ],
+  "why": "75 is exactly halfway between 70 and 80, and halfway rounds up.",
+  "say": [
+   "75 is between 70 and 80.",
+   "It is exactly halfway.",
+   "Halfway rounds up.",
+   "75 rounds to 80."
+  ],
+  "answer": "75 rounds to 80."
+ },
+ "ido-2": {
+  "goal": "We find: 144 rounded to the nearest 10.",
+  "steps": [
+   "144 is between 140 and 150.",
+   "Mark halfway: 145.",
+   "144 is before halfway.",
+   "144 is closer to 140 than 150.",
+   "So 144 rounds to 140."
+  ],
+  "why": "144 is before halfway, 145, so it is closer to 140.",
+  "say": [
+   "144 is between 140 and 150.",
+   "It is before halfway.",
+   "144 rounds to 140."
+  ],
+  "answer": "144 rounds to 140."
+ },
+ "wedo-0": {
+  "goal": "We find: 86 rounded to the nearest 10.",
+  "steps": [
+   "86 is between 80 and 90.",
+   "Mark halfway: 85.",
+   "86 is after halfway.",
+   "86 is nearer 90 than 80.",
+   "So 86 rounds to 90."
+  ],
+  "why": "86 is after halfway, 85, so it is nearer 90.",
+  "say": [
+   "86 is between 80 and 90.",
+   "It is after halfway.",
+   "86 rounds to 90."
+  ],
+  "answer": "86 rounds to 90."
+ },
+ "wedo-1": {
+  "goal": "We find: 78 rounded to the nearest 10.",
+  "steps": [
+   "78 is between 70 and 80.",
+   "Mark halfway: 75.",
+   "78 is after halfway.",
+   "78 is closer to 80 than 70.",
+   "So 78 is between 70 and 80. It rounds to 80."
+  ],
+  "why": "78 is after halfway, 75, so it is closer to 80.",
+  "say": [
+   "78 is between 70 and 80.",
+   "It is after halfway.",
+   "78 rounds to 80."
+  ],
+  "answer": "78 is between 70 and 80. It rounds to 80."
+ },
+ "wedo-2": {
+  "goal": "We find: 304 rounded to the nearest 10.",
+  "steps": [
+   "304 is between 300 and 310.",
+   "Mark halfway: 305.",
+   "304 is before halfway.",
+   "304 is closer to 300 than 310.",
+   "So 304 is between 300 and 310. It rounds to 300."
+  ],
+  "why": "304 is before halfway, 305, so it is closer to 300.",
+  "say": [
+   "304 is between 300 and 310.",
+   "It is before halfway.",
+   "304 rounds to 300."
+  ],
+  "answer": "304 is between 300 and 310. It rounds to 300."
+ },
+ "wedo-3": {
+  "goal": "We find: 153 rounded to the nearest 10.",
+  "steps": [
+   "153 is between 150 and 160.",
+   "Mark halfway: 155.",
+   "153 is before halfway.",
+   "153 is closer to 150 than 160.",
+   "So 153 rounds to 150."
+  ],
+  "why": "153 is before halfway, 155, so it is closer to 150.",
+  "say": [
+   "153 is between 150 and 160.",
+   "It is before halfway.",
+   "153 rounds to 150."
+  ],
+  "answer": "153 rounds to 150."
+ },
+ "wedo-4": {
+  "goal": "We find: the numbers that round to 240.",
+  "steps": [
+   "Round each number to the nearest 10.",
+   "234 → 230, 235 → 240, 239 → 240.",
+   "244 → 240, 245 → 250, 248 → 250.",
+   "So circle 235, 239 and 244."
+  ],
+  "why": "Only the numbers whose nearer ten is 240 round to it.",
+  "say": [
+   "Round each number.",
+   "Is it 240?",
+   "Circle the ones that are."
+  ],
+  "answer": "The numbers that round to 240: 235, 239, 244."
+ },
+ "youdo-1": {
+  "goal": "We find: 23 rounded to the nearest 10.",
+  "steps": [
+   "23 is between 20 and 30.",
+   "Mark halfway: 25.",
+   "23 is before halfway.",
+   "23 is nearer 20 than 30.",
+   "So 23 rounds to 20."
+  ],
+  "why": "23 is before halfway, 25, so it is nearer 20.",
+  "say": [
+   "23 is between 20 and 30.",
+   "It is before halfway.",
+   "23 rounds to 20."
+  ],
+  "answer": "23 rounds to 20."
+ },
+ "youdo-2": {
+  "goal": "We find: 45 rounded to the nearest 10.",
+  "steps": [
+   "45 is between 40 and 50.",
+   "Mark halfway: 45.",
+   "45 is exactly halfway.",
+   "Halfway rounds up to 50.",
+   "So 45 rounds to 50."
+  ],
+  "why": "45 is exactly halfway between 40 and 50, and halfway rounds up.",
+  "say": [
+   "45 is between 40 and 50.",
+   "It is exactly halfway.",
+   "Halfway rounds up.",
+   "45 rounds to 50."
+  ],
+  "answer": "45 rounds to 50."
+ },
+ "exit-0": {
+  "goal": "We find: each number rounded to the nearest 10.",
+  "steps": [
+   "34 is between 30 and 40, before 35. It is nearer 30.",
+   "145 is halfway between 140 and 150. Halfway rounds up.",
+   "898 is between 890 and 900, after 895. It is nearer 900.",
+   "So 34 → 30, 145 → 150, 898 → 900."
+  ],
+  "why": "Each number goes to the nearer ten. 145 is exactly halfway, so it rounds up.",
+  "say": [
+   "Find the two tens.",
+   "Mark halfway.",
+   "Go to the nearer one.",
+   "Halfway rounds up."
+  ],
+  "answer": "34 rounds to 30, 145 rounds to 150, 898 rounds to 900.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out and agrees with the guide."
+ },
+ "exit-1": {
+  "goal": "We find: the numbers that round to 760.",
+  "steps": [
+   "Round each number to the nearest 10.",
+   "761 rounds to 760. Yes.",
+   "765 rounds to 770. No.",
+   "763 rounds to 760. Yes.",
+   "767 rounds to 770. No.",
+   "So circle 761 and 763."
+  ],
+  "why": "Only the numbers whose nearer ten is 760 round to it.",
+  "say": [
+   "Round each number.",
+   "Is it 760?",
+   "Circle the ones that are."
+  ],
+  "answer": "The numbers that round to 760: 761, 763.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out and agrees with the guide."
+ },
+ "youdo-3": {
+  "goal": "We find: each number rounded to the nearest 10.",
+  "steps": [
+   "41 is between 40 and 50, before 45. It is nearer 40.",
+   "79 is between 70 and 80, after 75. It is nearer 80.",
+   "99 is between 90 and 100, after 95. It is nearer 100.",
+   "So 41 rounds to 40, 79 rounds to 80, 99 rounds to 100."
+  ],
+  "why": "Each number goes to the nearer ten.",
+  "say": [
+   "Find the two tens.",
+   "Mark halfway.",
+   "Go to the nearer one."
+  ],
+  "answer": "41 rounds to 40, 79 rounds to 80, 99 rounds to 100."
+ },
+ "youdo-4": {
+  "goal": "We find: each number rounded to the nearest 10.",
+  "steps": [
+   "712 is between 710 and 720, before 715. It is nearer 710.",
+   "125 is halfway between 120 and 130. Halfway rounds up.",
+   "697 is between 690 and 700, after 695. It is nearer 700.",
+   "So 712 rounds to 710, 125 rounds to 130, 697 rounds to 700."
+  ],
+  "why": "Each number goes to the nearer ten. 125 is exactly halfway, so it rounds up.",
+  "say": [
+   "Find the two tens.",
+   "Mark halfway.",
+   "Go to the nearer one.",
+   "Halfway rounds up."
+  ],
+  "answer": "712 rounds to 710, 125 rounds to 130, 697 rounds to 700."
+ },
+ "youdo-5": {
+  "goal": "We find: the numbers that round to 380.",
+  "steps": [
+   "Round each number to the nearest 10.",
+   "389 → 390, 379 → 380, 371 → 370.",
+   "381 → 380, 375 → 380, 385 → 390.",
+   "So circle 379, 381 and 375."
+  ],
+  "why": "Only the numbers whose nearer ten is 380 round to it.",
+  "say": [
+   "Round each number.",
+   "Is it 380?",
+   "Circle the ones that are."
+  ],
+  "answer": "The numbers that round to 380: 379, 381, 375."
+ },
+ "youdo-6": {
+  "goal": "We decide: is Mona right that 562 rounds to 570?",
+  "steps": [
+   "562 is between 560 and 570.",
+   "Mark halfway: 565. 562 is before halfway.",
+   "562 is nearer 560.",
+   "So circle No. 562 rounds to 560."
+  ],
+  "why": "562 is before 565, so it is nearer 560, not 570.",
+  "say": [
+   "562 is between 560 and 570.",
+   "It is before halfway.",
+   "562 rounds to 560."
+  ],
+  "answer": "No. 562 rounds to 560."
+ },
+ "youdo-7": {
+  "goal": "We decide: is 49 the greatest whole number that rounds to 50?",
+  "steps": [
+   "50 is the ten for 45 up to 54.",
+   "54 is before halfway between 50 and 60, so it rounds to 50.",
+   "55 is halfway, so it rounds up to 60.",
+   "So circle False. The greatest is 54."
+  ],
+  "why": "54 is still nearer 50 than 60, and 55 is halfway, so it rounds up.",
+  "say": [
+   "54 rounds to 50.",
+   "55 rounds up to 60.",
+   "The greatest is 54."
+  ],
+  "answer": "False. The greatest is 54."
  }
 }

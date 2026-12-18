@@ -1,0 +1,19 @@
+{
+ "pre-0": {
+  "goal": "We find: 6,212 rounded to the nearest 100.",
+  "steps": [
+   "6,212 is between 6,200 and 6,300.",
+   "Mark halfway: 6,250.",
+   "6,212 is before halfway.",
+   "6,212 is nearer 6,200 than 6,300.",
+   "So 6,212 rounds to 6,200."
+  ],
+  "why": "6,212 is before halfway, 6,250, so it is nearer 6,200.",
+  "say": [
+   "6,212 is between 6,200 and 6,300.",
+   "It is before halfway.",
+   "6,212 rounds to 6,200."
+  ],
+  "answer": "6,212 rounds to 6,200."
+ }
+}

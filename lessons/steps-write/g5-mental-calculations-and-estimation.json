@@ -1,0 +1,35 @@
+{
+ "pre-0": {
+  "goal": "We find: 39 rounded to the nearest 10.",
+  "steps": [
+   "39 is between 30 and 40.",
+   "Mark halfway: 35.",
+   "39 is after halfway.",
+   "39 is nearer 40 than 30.",
+   "So 39 rounds to 40."
+  ],
+  "why": "39 is after halfway, 35, so it is nearer 40.",
+  "say": [
+   "39 is between 30 and 40.",
+   "It is after halfway.",
+   "39 rounds to 40."
+  ],
+  "answer": "39 rounds to 40."
+ },
+ "wedo-2": {
+  "goal": "We find: an estimate of 680 − 410.",
+  "steps": [
+   "680 is between 600 and 700. It rounds to 700.",
+   "410 is between 400 and 500. It rounds to 400.",
+   "700 − 400 = 300.",
+   "So 680 − 410 ≈ 700 − 400 = 300."
+  ],
+  "why": "680 rounds to 700 and 410 rounds to 400. 700 − 400 = 300.",
+  "say": [
+   "Round each number first.",
+   "700 − 400 = 300.",
+   "The estimate is 300."
+  ],
+  "answer": "680 − 410 ≈ 700 − 400 = 300."
+ }
+}

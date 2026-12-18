@@ -573,6 +573,21 @@
       const x = its[0], want = keys.length ? nums(keys[keys.length - 1]) : nums(A);
       if (want.length && !want.some(v => near(v, x.ansN))) return null;
     }
+    // L5 Write it (rounding pass, 18 Dec): the written steps stay, as L6's See it teaches it (the two multiples, halfway,
+    // before or after halfway, the nearer one); the picture is the number line alone, one view per written step: the
+    // number it talks about, halfway from the step that names it, the green jump to the answer from the step that finds it
+    if (src.from === 'write' && src.steps && src.steps.length) {
+      const esc2 = t => String(t).replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), has = (t, w) => new RegExp('(^|[^\\d.,])' + esc2(w) + '(?![\\d]|[.,]\\d)').test(t);
+      let cur = 0, half = false; const fin = {};
+      const views = src.steps.map((st0, i) => { const t = String(st0.text || '');
+        let best = -1, bs = 0; its.forEach((x, j) => { if (fin[j] && its.length > 1 && j !== cur && !has(t, x.shown)) return; let sc = 0; if (has(t, x.shown)) sc += 2; if (has(t, x.loS) && has(t, x.hiS)) sc += 2; if (t.includes('nearest ' + rpLabel(x))) sc += 1; if (sc > bs || (sc && sc === bs && j === cur)) { bs = sc; best = j; } });
+        if (best >= 0 && best !== cur) { cur = best; half = false; }
+        if (/\bhalf(way)?\b/i.test(t)) half = true;
+        const x = its[cur], last = i === src.steps.length - 1, done = last || (has(t, x.ansS) && /\b(rounds? to|nearer|closer|round (it )?(up|down))\b|→/i.test(t) && !/\bbetween\b/i.test(t));
+        if (done) fin[cur] = 1;
+        return { item: cur, k: 0, line: true, half, final: !!done }; });
+      return { kind: 'round', vis: 'round', line: true, items: its, views, ans: its.map(x => x.ansS).join(' · '), why: null, goal: '' };
+    }
     const script = [], views = [];
     const step = (o, v) => { script.push(o); views.push(v); };
     its.forEach((x, j) => {
@@ -608,7 +623,24 @@
   // the picture (viewBox 1000 wide): the number big (circled place, underlined decider), the rhyme card, the Rounding
   // mountain, the place value chart (from the roll up step), the number line (the answer green on the last step)
   const RD = { blue: '#1565C0', orange: '#C25E00', ball: '#E07B00', green: '#2E7D32', olive: '#6B5B00', ink: '#1F2937', soft: '#5F6B7A', hill: '#FFF6E0' };
+  // the Write it number line (L5 rounding): the number, the two multiples, halfway, the green jump to the nearer one
+  function drawRoundLine(p, st) {
+    const v = p.views[Math.min(st.k, p.views.length - 1)] || p.views[0], x = p.items[v.item];
+    const tx = (X, Y, s, o) => `<text x="${(+X).toFixed(1)}" y="${(+Y).toFixed(1)}"${o || ''}>${esc(s)}</text>`;
+    let s = svgOpen(330, 'ps-round ps-round-line', 'rounding: a number line with the two multiples, halfway and the number');
+    const L0 = 90, R0 = 910, NY = 190, NX = val => L0 + (val - x.lo) / (x.hi - x.lo) * (R0 - L0), fin = !!v.final, ansHi = x.up;
+    s += `<line x1="${L0 - 30}" y1="${NY}" x2="${R0 + 30}" y2="${NY}" stroke="${RD.ink}" stroke-width="5"/>`;
+    for (let i = 0; i <= 10; i++) { const X = L0 + i * (R0 - L0) / 10, big = i % 5 === 0; s += `<line x1="${X}" y1="${NY - (big ? 20 : 10)}" x2="${X}" y2="${NY + (big ? 20 : 10)}" stroke="${v.half && i === 5 ? RD.olive : RD.ink}" stroke-width="${big ? 5 : 3}"/>`; }
+    if (v.half) s += tx((L0 + R0) / 2, NY + 64, 'halfway ' + x.midS, ` text-anchor="middle" font-size="30" font-weight="700" fill="${RD.olive}" class="rd-half"`);
+    const endLab = (X, str, isAns) => fin && isAns ? tag(X, NY + 62, str, 'res', 38) : tx(X, NY + 66, str, ` text-anchor="middle" font-size="38" font-weight="800" fill="${RD.ink}"`);
+    s += endLab(L0, x.loS, !ansHi) + endLab(R0, x.hiS, ansHi);
+    const nX = NX(x.n);
+    if (fin) s += hopArc(nX, ansHi ? R0 : L0, NY, RD.green, 6, 70, ' class="ps-hop rd-ans"').svg;
+    s += `<circle cx="${nX.toFixed(1)}" cy="${NY}" r="16" fill="${RD.ball}" stroke="#fff" stroke-width="3"/>` + tx(nX, NY - (fin ? 96 : 36), x.shown, ` text-anchor="middle" font-size="38" font-weight="800" fill="${RD.orange}"`);
+    return s + '</svg>';
+  }
   function drawRound(p, st) {
+    if (p.line) return drawRoundLine(p, st);
     const v = p.views[Math.min(st.k, p.views.length - 1)] || p.views[0], x = p.items[v.item], k = v.k;
     const tx = (X, Y, s, o) => `<text x="${(+X).toFixed(1)}" y="${(+Y).toFixed(1)}"${o || ''}>${esc(s)}</text>`;
     let s = svgOpen(690, 'ps-round', 'rounding: the number, the rhyme, the Rounding mountain, the number line');

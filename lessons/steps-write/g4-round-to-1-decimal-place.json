@@ -1,0 +1,391 @@
+{
+ "pre-2": {
+  "goal": "We find: 4.7 rounded to the nearest whole number.",
+  "steps": [
+   "4.7 is between 4 and 5.",
+   "Mark halfway: 4.5.",
+   "4.7 is after halfway.",
+   "4.7 is nearer 5 than 4.",
+   "So 4.7 rounds to 5."
+  ],
+  "why": "4.7 is after halfway, 4.5, so it is nearer 5.",
+  "say": [
+   "4.7 is between 4 and 5.",
+   "It is after halfway.",
+   "4.7 rounds to 5."
+  ],
+  "answer": "4.7 rounds to 5."
+ },
+ "ido-0": {
+  "goal": "We find: 3.72 rounded to 1 decimal place.",
+  "steps": [
+   "Count in tenths: 3.72 is between 3.7 and 3.8.",
+   "Mark halfway: 3.75.",
+   "3.72 is before halfway.",
+   "3.72 is nearer 3.7 than 3.8.",
+   "So 3.72 rounds to 3.7."
+  ],
+  "why": "3.72 is before halfway, 3.75, so it is nearer 3.7.",
+  "say": [
+   "3.72 is between 3.7 and 3.8.",
+   "It is before halfway.",
+   "3.72 rounds to 3.7."
+  ],
+  "answer": "3.72 rounds to 3.7."
+ },
+ "ido-1": {
+  "goal": "We find: 3.48 rounded to 1 decimal place.",
+  "steps": [
+   "Count in tenths: 3.48 is between 3.4 and 3.5.",
+   "Mark halfway: 3.45.",
+   "3.48 is after halfway.",
+   "3.48 is nearer 3.5 than 3.4.",
+   "So 3.48 rounds to 3.5."
+  ],
+  "why": "3.48 is after halfway, 3.45, so it is nearer 3.5.",
+  "say": [
+   "3.48 is between 3.4 and 3.5.",
+   "It is after halfway.",
+   "3.48 rounds to 3.5."
+  ],
+  "answer": "3.48 rounds to 3.5."
+ },
+ "ido-2": {
+  "goal": "We find: 6.95 rounded to 1 decimal place.",
+  "steps": [
+   "Count in tenths: 6.95 is between 6.9 and 7.0.",
+   "Mark halfway: 6.95.",
+   "6.95 is exactly halfway.",
+   "Halfway rounds up to 7.0.",
+   "So 6.95 rounds to 7.0."
+  ],
+  "why": "6.95 is exactly halfway between 6.9 and 7.0, and halfway rounds up.",
+  "say": [
+   "6.95 is between 6.9 and 7.0.",
+   "It is exactly halfway.",
+   "Halfway rounds up.",
+   "6.95 rounds to 7.0."
+  ],
+  "answer": "6.95 rounds to 7.0."
+ },
+ "wedo-0": {
+  "goal": "We find: 5.63 rounded to 1 decimal place.",
+  "steps": [
+   "Count in tenths: 5.63 is between 5.6 and 5.7.",
+   "Mark halfway: 5.65.",
+   "5.63 is before halfway.",
+   "5.63 is nearer 5.6 than 5.7.",
+   "So 5.63 rounds to 5.6."
+  ],
+  "why": "5.63 is before halfway, 5.65, so it is nearer 5.6.",
+  "say": [
+   "5.63 is between 5.6 and 5.7.",
+   "It is before halfway.",
+   "5.63 rounds to 5.6."
+  ],
+  "answer": "5.63 rounds to 5.6."
+ },
+ "wedo-1": {
+  "goal": "We find: 3.75 rounded to 1 decimal place.",
+  "steps": [
+   "Count in tenths: 3.75 is between 3.7 and 3.8.",
+   "Mark halfway: 3.75.",
+   "3.75 is exactly halfway.",
+   "Halfway rounds up to 3.8.",
+   "So 3.75 rounds to 3.8."
+  ],
+  "why": "3.75 is exactly halfway between 3.7 and 3.8, and halfway rounds up.",
+  "say": [
+   "3.75 is between 3.7 and 3.8.",
+   "It is exactly halfway.",
+   "Halfway rounds up.",
+   "3.75 rounds to 3.8."
+  ],
+  "answer": "3.75 rounds to 3.8."
+ },
+ "wedo-2": {
+  "goal": "We decide: is Tiny right that 34.04 rounds to 34 to 1 decimal place?",
+  "steps": [
+   "1 decimal place keeps a tenths digit.",
+   "Count in tenths: 34.04 is between 34.0 and 34.1.",
+   "Mark halfway: 34.05. 34.04 is before halfway.",
+   "So circle False. 34.04 rounds to 34.0."
+  ],
+  "why": "34.04 is nearer 34.0, and to 1 decimal place we write the 0 tenths: 34.0.",
+  "say": [
+   "34.04 is before halfway.",
+   "Keep the tenths digit.",
+   "It rounds to 34.0."
+  ],
+  "answer": "False. 34.04 rounds to 34.0."
+ },
+ "wedo-3": {
+  "goal": "We find: 10.65 rounded to 1 decimal place.",
+  "steps": [
+   "Count in tenths: 10.65 is between 10.6 and 10.7.",
+   "Mark halfway: 10.65.",
+   "10.65 is exactly halfway.",
+   "Halfway rounds up to 10.7.",
+   "So 10.65 rounds to 10.7. Circle b) 10.7."
+  ],
+  "why": "10.65 is exactly halfway between 10.6 and 10.7, and halfway rounds up.",
+  "say": [
+   "10.65 is between 10.6 and 10.7.",
+   "It is exactly halfway.",
+   "Halfway rounds up.",
+   "10.65 rounds to 10.7."
+  ],
+  "answer": "10.65 rounds to 10.7. Circle b) 10.7."
+ },
+ "youdo-0": {
+  "goal": "We find: 2.31 rounded to 1 decimal place.",
+  "steps": [
+   "Count in tenths: 2.31 is between 2.3 and 2.4.",
+   "Mark halfway: 2.35.",
+   "2.31 is before halfway.",
+   "2.31 is nearer 2.3 than 2.4.",
+   "So 2.31 rounds to 2.3."
+  ],
+  "why": "2.31 is before halfway, 2.35, so it is nearer 2.3.",
+  "say": [
+   "2.31 is between 2.3 and 2.4.",
+   "It is before halfway.",
+   "2.31 rounds to 2.3."
+  ],
+  "answer": "2.31 rounds to 2.3."
+ },
+ "youdo-1": {
+  "goal": "We find: 8.57 rounded to 1 decimal place.",
+  "steps": [
+   "Count in tenths: 8.57 is between 8.5 and 8.6.",
+   "Mark halfway: 8.55.",
+   "8.57 is after halfway.",
+   "8.57 is nearer 8.6 than 8.5.",
+   "So 8.57 rounds to 8.6."
+  ],
+  "why": "8.57 is after halfway, 8.55, so it is nearer 8.6.",
+  "say": [
+   "8.57 is between 8.5 and 8.6.",
+   "It is after halfway.",
+   "8.57 rounds to 8.6."
+  ],
+  "answer": "8.57 rounds to 8.6."
+ },
+ "youdo-2": {
+  "goal": "We find: each number rounded to the nearest tenth.",
+  "steps": [
+   "4.26 is between 4.2 and 4.3, after 4.25. It is nearer 4.3.",
+   "7.92 is between 7.9 and 8.0, before 7.95. It is nearer 7.9.",
+   "So 4.26 rounds to 4.3, 7.92 rounds to 7.9."
+  ],
+  "why": "Each number goes to the nearer tenth.",
+  "say": [
+   "Find the two tenths.",
+   "Mark halfway.",
+   "Go to the nearer one."
+  ],
+  "answer": "4.26 rounds to 4.3, 7.92 rounds to 7.9."
+ },
+ "youdo-3": {
+  "goal": "We find: the numbers that round to 2.5.",
+  "steps": [
+   "Round each number to the nearest tenth.",
+   "2.45 rounds to 2.5. Yes.",
+   "2.54 rounds to 2.5. Yes.",
+   "2.56 rounds to 2.6. No.",
+   "2.49 rounds to 2.5. Yes.",
+   "So circle a) 2.45, b) 2.54 and d) 2.49."
+  ],
+  "why": "Only the numbers whose nearer tenth is 2.5 round to it.",
+  "say": [
+   "Round each number.",
+   "Is it 2.5?",
+   "Circle the ones that are."
+  ],
+  "answer": "The numbers that round to 2.5: a) 2.45, b) 2.54, d) 2.49."
+ },
+ "youdo-4": {
+  "goal": "We find: 3,086.157 rounded to the nearest tenth.",
+  "steps": [
+   "Count in tenths: 3,086.157 is between 3,086.1 and 3,086.2.",
+   "Mark halfway: 3,086.15.",
+   "3,086.157 is after halfway.",
+   "3,086.157 is nearer 3,086.2 than 3,086.1.",
+   "So 3,086.157 rounds to 3,086.2."
+  ],
+  "why": "3,086.157 is after halfway, 3,086.15, so it is nearer 3,086.2.",
+  "say": [
+   "3,086.157 is between 3,086.1 and 3,086.2.",
+   "It is after halfway.",
+   "3,086.157 rounds to 3,086.2."
+  ],
+  "answer": "3,086.157 rounds to 3,086.2."
+ },
+ "youdo-5": {
+  "goal": "We find: 1.68 L rounded to 1 decimal place.",
+  "steps": [
+   "Count in tenths: 1.68 is between 1.6 and 1.7.",
+   "Mark halfway: 1.65.",
+   "1.68 is after halfway. It is nearer 1.7.",
+   "So the bottle holds about 1.7 L."
+  ],
+  "why": "1.68 is after halfway 1.65, so it is nearer 1.7.",
+  "say": [
+   "1.68 is between 1.6 and 1.7.",
+   "It is after halfway.",
+   "It rounds to 1.7 L."
+  ],
+  "answer": "The bottle holds about 1.7 L."
+ },
+ "youdo-6": {
+  "goal": "We find: the smallest and largest numbers with 2 decimal places that round to 4.3.",
+  "steps": [
+   "Halfway between 4.2 and 4.3 is 4.25. It rounds up to 4.3.",
+   "Halfway between 4.3 and 4.4 is 4.35. It rounds up to 4.4.",
+   "4.34 is the last one before 4.35.",
+   "So the smallest is 4.25 and the largest is 4.34."
+  ],
+  "why": "4.25 is halfway and rounds up to 4.3; 4.35 rounds up to 4.4, so 4.34 is the largest.",
+  "say": [
+   "The smallest is 4.25.",
+   "The largest is 4.34."
+  ],
+  "answer": "The smallest is 4.25. The largest is 4.34."
+ },
+ "youdo-7": {
+  "goal": "We decide: is Max right that 9.96 rounds to 9.10?",
+  "steps": [
+   "Count in tenths: 9.96 is between 9.9 and 10.0.",
+   "Mark halfway: 9.95. 9.96 is after halfway.",
+   "9.96 is nearer 10.0. 9.10 is much smaller.",
+   "So circle False. 9.96 rounds to 10.0."
+  ],
+  "why": "9.96 is after 9.95, so it is nearer 10.0; 9.10 is not even close to 9.96.",
+  "say": [
+   "9.96 is after halfway.",
+   "It is nearer 10.0.",
+   "It rounds to 10.0."
+  ],
+  "answer": "False. 9.96 rounds to 10.0."
+ },
+ "exit-0": {
+  "goal": "We find: 6.51 rounded to the nearest tenth.",
+  "steps": [
+   "Count in tenths: 6.51 is between 6.5 and 6.6.",
+   "Mark halfway: 6.55.",
+   "6.51 is before halfway.",
+   "6.51 is nearer 6.5 than 6.6.",
+   "So 6.51 rounds to 6.5."
+  ],
+  "why": "6.51 is before halfway, 6.55, so it is nearer 6.5.",
+  "say": [
+   "6.51 is between 6.5 and 6.6.",
+   "It is before halfway.",
+   "6.51 rounds to 6.5."
+  ],
+  "answer": "6.51 rounds to 6.5.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out and agrees with the guide."
+ },
+ "exit-1": {
+  "goal": "We find: 8.45 rounded to 1 decimal place.",
+  "steps": [
+   "Count in tenths: 8.45 is between 8.4 and 8.5.",
+   "Mark halfway: 8.45.",
+   "8.45 is exactly halfway.",
+   "Halfway rounds up to 8.5.",
+   "So 8.45 rounds to 8.5."
+  ],
+  "why": "8.45 is exactly halfway between 8.4 and 8.5, and halfway rounds up.",
+  "say": [
+   "8.45 is between 8.4 and 8.5.",
+   "It is exactly halfway.",
+   "Halfway rounds up.",
+   "8.45 rounds to 8.5."
+  ],
+  "answer": "8.45 rounds to 8.5.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out and agrees with the guide."
+ },
+ "youdo-8": {
+  "goal": "We find: 5.43 rounded to 1 decimal place.",
+  "steps": [
+   "Count in tenths: 5.43 is between 5.4 and 5.5.",
+   "Mark halfway: 5.45.",
+   "5.43 is before halfway.",
+   "5.43 is nearer 5.4 than 5.5.",
+   "So 5.43 rounds to 5.4."
+  ],
+  "why": "5.43 is before halfway, 5.45, so it is nearer 5.4.",
+  "say": [
+   "5.43 is between 5.4 and 5.5.",
+   "It is before halfway.",
+   "5.43 rounds to 5.4."
+  ],
+  "answer": "5.43 rounds to 5.4."
+ },
+ "youdo-9": {
+  "goal": "We find: 7.86 rounded to 1 decimal place.",
+  "steps": [
+   "Count in tenths: 7.86 is between 7.8 and 7.9.",
+   "Mark halfway: 7.85.",
+   "7.86 is after halfway.",
+   "7.86 is nearer 7.9 than 7.8.",
+   "So 7.86 rounds to 7.9."
+  ],
+  "why": "7.86 is after halfway, 7.85, so it is nearer 7.9.",
+  "say": [
+   "7.86 is between 7.8 and 7.9.",
+   "It is after halfway.",
+   "7.86 rounds to 7.9."
+  ],
+  "answer": "7.86 rounds to 7.9."
+ },
+ "youdo-10": {
+  "goal": "We find: Hamad's 2.35 kg of rice rounded to 1 decimal place.",
+  "steps": [
+   "Count in tenths: 2.35 is between 2.3 and 2.4.",
+   "Mark halfway: 2.35.",
+   "2.35 is exactly halfway. Halfway rounds up.",
+   "So the rice weighs about 2.4 kg."
+  ],
+  "why": "2.35 is exactly halfway between 2.3 and 2.4, and halfway rounds up.",
+  "say": [
+   "2.35 is exactly halfway.",
+   "Halfway rounds up.",
+   "It rounds to 2.4 kg."
+  ],
+  "answer": "The rice weighs about 2.4 kg."
+ },
+ "youdo-11": {
+  "goal": "We find: the numbers that round to 6.2.",
+  "steps": [
+   "Round each number to the nearest tenth.",
+   "6.15 rounds to 6.2. Yes.",
+   "6.24 rounds to 6.2. Yes.",
+   "6.25 rounds to 6.3. No.",
+   "6.19 rounds to 6.2. Yes.",
+   "So circle a) 6.15, b) 6.24 and d) 6.19."
+  ],
+  "why": "Only the numbers whose nearer tenth is 6.2 round to it.",
+  "say": [
+   "Round each number.",
+   "Is it 6.2?",
+   "Circle the ones that are."
+  ],
+  "answer": "The numbers that round to 6.2: a) 6.15, b) 6.24, d) 6.19."
+ },
+ "youdo-12": {
+  "goal": "We find: the smallest and largest numbers with 2 decimal places that round to 8.0.",
+  "steps": [
+   "Halfway between 7.9 and 8.0 is 7.95. It rounds up to 8.0.",
+   "Halfway between 8.0 and 8.1 is 8.05. It rounds up to 8.1.",
+   "8.04 is the last one before 8.05.",
+   "So the smallest is 7.95 and the largest is 8.04."
+  ],
+  "why": "7.95 is halfway and rounds up to 8.0; 8.05 rounds up to 8.1, so 8.04 is the largest.",
+  "say": [
+   "The smallest is 7.95.",
+   "The largest is 8.04."
+  ],
+  "answer": "The smallest is 7.95. The largest is 8.04."
+ }
+}
