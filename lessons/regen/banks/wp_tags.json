@@ -17,7 +17,7 @@
    "type": "wp_puttogether",
    "unknown": "part",
    "band": 1,
-   "q": "10 candies. Sam has 4. Mo has the rest. How many candies does Mo have?"
+   "q": "10 candies. Saad has 4. Mo has the rest. How many candies does Mo have?"
   },
   "K_Addition_add_together|wedo|1": {
    "type": "wp_puttogether",
@@ -29,7 +29,7 @@
    "type": "wp_puttogether",
    "unknown": "result",
    "band": 0,
-   "q": "Ron has 1 dog and 4 cats. How many pets?"
+   "q": "Rashid has 1 dog and 4 cats. How many pets?"
   },
   "K_Addition_add_more|wedo|3": {
    "type": "wp_puttogether",
@@ -53,7 +53,7 @@
    "type": "wp_puttogether",
    "unknown": "result",
    "band": 0,
-   "q": "Mo has 4 coins. Ben gives Mo 5 more coins. How many coins now?"
+   "q": "Mo has 4 coins. Bilal gives Mo 5 more coins. How many coins now?"
   },
   "K_Addition_add_more|exit|0": {
    "type": "wp_puttogether",
@@ -65,7 +65,7 @@
    "type": "wp_puttogether",
    "unknown": "result",
    "band": 0,
-   "q": "Kim has 2 stickers. Ron has 4. How many in all?"
+   "q": "Khadija has 2 stickers. Rashid has 4. How many in all?"
   },
   "K_Addition_problems|ido|1": {
    "type": "wp_puttogether",
@@ -77,37 +77,37 @@
    "type": "wp_puttogether",
    "unknown": "result",
    "band": 0,
-   "q": "Ann has 3 cats. Ben has 2 cats. How many cats in total?"
+   "q": "Amal has 3 cats. Bilal has 2 cats. How many cats in total?"
   },
   "K_Addition_problems|wedo|2": {
    "type": "wp_puttogether",
    "unknown": "result",
    "band": 0,
-   "q": "Dan has 7 pens. Kay has 3 pens. How many pens in all?"
+   "q": "Dawood has 7 pens. Khawla has 3 pens. How many pens in all?"
   },
   "K_Addition_problems|youdo|1": {
    "type": "wp_puttogether",
    "unknown": "result",
    "band": 0,
-   "q": "Ron has 6 marbles in one hand and 1 in the other. How many in total?"
+   "q": "Rashid has 6 marbles in one hand and 1 in the other. How many in total?"
   },
   "K_Addition_problems|youdo|2": {
    "type": "wp_puttogether",
    "unknown": "result",
    "band": 0,
-   "q": "Sam has 3 stickers. Sam gets 4 more. How many now?"
+   "q": "Saad has 3 stickers. Saad gets 4 more. How many now?"
   },
   "K_Addition_problems|youdo|5": {
    "type": "wp_puttogether",
    "unknown": "result",
    "band": 0,
-   "q": "Jo scores 7 points, then 2 points. How many in total?"
+   "q": "Joud scores 7 points, then 2 points. How many in total?"
   },
   "K_Addition_problems|exit|0": {
    "type": "wp_puttogether",
    "unknown": "result",
    "band": 0,
-   "q": "Dan has 5 stickers. Fay has 3 stickers. How many in total?"
+   "q": "Dawood has 5 stickers. Fatima has 3 stickers. How many in total?"
   },
   "K_Addition_problems|exit|1": {
    "type": "wp_puttogether",
@@ -173,7 +173,7 @@
    "type": "wp_puttogether",
    "unknown": "result",
    "band": 0,
-   "q": "Sam has 5 shells. Then Sam gets 2 more. How many now?"
+   "q": "Saad has 5 shells. Then Saad gets 2 more. How many now?"
   },
   "K_Subtraction_counting_back|youdo|7": {
    "type": "wp_takeaway",
@@ -191,7 +191,7 @@
    "type": "wp_takeaway",
    "unknown": "change",
    "band": 1,
-   "q": "Eva sees 15 birds. Some fly away. Now there are 7. How many fly away?"
+   "q": "Eman sees 15 birds. Some fly away. Now there are 7. How many fly away?"
   },
   "G1_Add_two_2digit_not_across_10|wedo|1": {
    "type": "wp_puttogether",
@@ -365,7 +365,7 @@
    "type": "wp_equalgroups",
    "unknown": "share",
    "band": 2,
-   "q": "Kim has 84 beads. Kim shares them equally between 6 friends. How many beads does each friend get?"
+   "q": "Khadija has 84 beads. Khadija shares them equally between 6 friends. How many beads does each friend get?"
   },
   "G4_Multiply_2digit_by_2digit|youdo|6": {
    "type": "wp_equalgroups",
@@ -401,7 +401,7 @@
    "type": "wp_timesmany",
    "unknown": "product",
    "band": 0,
-   "q": "Kim has QR 8. Joe has 4 times as much money. How much does Joe have?"
+   "q": "Khadija has QR 8. Jaber has 4 times as much money. How much does Jaber have?"
   },
   "G4_Multiplicative_comparison_times_as_many|exit|1": {
    "type": "wp_timesmany",
@@ -437,7 +437,7 @@
    "type": "wp_timesmany",
    "unknown": "times",
    "band": 1,
-   "q": "Ella has 9 apples. Sam has 27. How many times as many does Sam have?"
+   "q": "Esraa has 9 apples. Saad has 27. How many times as many does Saad have?"
   },
   "G4_Multiplicative_comparison_word_problems|youdo|2": {
    "type": "wp_compare",
@@ -455,7 +455,7 @@
    "type": "wp_timesmany",
    "unknown": "times",
    "band": 1,
-   "q": "Mia read 6 books. Tom read 42. How many times as many did Tom read? Use n."
+   "q": "Maha read 6 books. Tariq read 42. How many times as many did Tariq read? Use n."
   },
   "G4_Multiplicative_comparison_word_problems|exit|0": {
    "type": "wp_timesmany",
@@ -467,7 +467,7 @@
    "type": "wp_timesmany",
    "unknown": "one",
    "band": 1,
-   "q": "Lily has QR 28. That is 4 times as much as Sam has. How much does Sam have?"
+   "q": "Lily has QR 28. That is 4 times as much as Saad has. How much does Saad have?"
   },
   "G4_Solve_problems_with_multiplication|youdo|2": {
    "type": "wp_equalgroups",
@@ -521,13 +521,13 @@
    "type": "wp_equalgroups",
    "unknown": "share",
    "band": 2,
-   "q": "Ron helped wash the car 7 times. Ron earned QR 29.40 and got the same amount each time. How much did Ron get each time?"
+   "q": "Rashid helped wash the car 7 times. Rashid earned QR 29.40 and got the same amount each time. How much did Rashid get each time?"
   },
   "G5_Multiply_and_divide_decimals_in_context|youdo|2": {
    "type": "wp_equalgroups",
    "unknown": "share",
    "band": 2,
-   "q": "Huan saved the same amount each week for 5 weeks. Huan saved QR 16.65 in all. How much did Huan save each week?"
+   "q": "Hamad saved the same amount each week for 5 weeks. Hamad saved QR 16.65 in all. How much did Hamad save each week?"
   },
   "G5_Multiply_and_divide_decimals_in_context|exit|1": {
    "type": "wp_equalgroups",
@@ -551,7 +551,7 @@
    "type": "wp_compare",
    "unknown": "difference",
    "band": 1,
-   "q": "Sam has 36 stickers. Ana has 52 stickers. How many more stickers does Ana have?"
+   "q": "Saad has 36 stickers. Asma has 52 stickers. How many more stickers does Asma have?"
   },
   "G2_One_step_word_problems_bar_models|wedo|0": {
    "type": "wp_puttogether",
@@ -563,7 +563,7 @@
    "type": "wp_puttogether",
    "unknown": "part",
    "band": 1,
-   "q": "Jo had 30 cards. Then Jo got some more. Now Jo has 47. How many cards did Jo get?"
+   "q": "Joud had 30 cards. Then Joud got some more. Now Joud has 47. How many cards did Joud get?"
   },
   "G2_One_step_word_problems_bar_models|wedo|3": {
    "type": "wp_takeaway",
