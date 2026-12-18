@@ -19,6 +19,7 @@ import os, re, sys, json, html as H, collections
 KIT = os.path.dirname(os.path.abspath(__file__))
 SITE = os.path.abspath(os.path.join(KIT, '..'))
 FILES = ('best_topup.json', 'best_topup_helpers.json')
+STAGE2 = ('best_wrongfix.json',)        # fixes to wrong set-ups, matched on the topped-up row (Tim 18 Dec)
 # the 13 Dec tools and modes: the "Design missing tools" thread is fixing their set-ups, so their rows wait
 WAIT = {'sequencecards', 'ordercards', 'placescene', 'numeralwrite', 'expression', 'roman', 'actionpattern',
         'equationbalance', 'linegraph', 'pour', 'pourfill', 'pvslide', 'shapehunt', 'shapepicture', 'topview'}
@@ -263,18 +264,17 @@ def _slug(L):
 
 
 # ---------------------------------------------------------------- apply
-_FIX = None
+_FIX = {}
 
 
-def fixes():
-    global _FIX
-    if _FIX is None:
-        _FIX = collections.defaultdict(list)
-        for fn in FILES:
+def fixes(files=FILES):
+    if files not in _FIX:
+        D = _FIX[files] = collections.defaultdict(list)
+        for fn in files:
             p = os.path.join(KIT, fn)
             if os.path.isfile(p):
-                for s, F in json.load(open(p, encoding='utf-8')).items(): _FIX[s] += F
-    return _FIX
+                for s, F in json.load(open(p, encoding='utf-8')).items(): D[s] += F
+    return _FIX[files]
 
 
 def _div(new):
@@ -306,8 +306,13 @@ def ctx_of(text):
     return out
 
 
+def _plain(win):
+    return H.unescape(re.sub(r'\s+', ' ', re.sub(r'<[^>]*>', ' ', win.replace('\\"', '"')))).replace(' ,', ',').replace(' .', '.')
+
+
 def _pick(cands, win):
     """The entry for this row: one whose ctx words are all in its note, else one with no ctx."""
+    if cands and any(f.get('ctx') for f in cands): win = win + ' ' + _plain(win)
     for f in cands:
         if f.get('ctx') and all(c in win for c in f['ctx']): return f
     for f in cands:
@@ -319,12 +324,29 @@ def _note_start(s, i):
     return max(s.rfind(GQ[0], 0, i), s.rfind(GQ[1], 0, i), 0)
 
 
+def _unit(s, i, esc):
+    """The one problem a row at i belongs to: its own guide string (escaped page) cut to its gq block if it is in one.
+    A row can sit at the start of its problem (after the tools) or at its end (warm-up blocks), so use the whole unit."""
+    lo, hi = 0, len(s)
+    if esc:
+        j = s.rfind('"', 0, i)
+        while j > 0 and s[j - 1] == '\\': j = s.rfind('"', 0, j)
+        k = s.find('"', i)
+        while k > 0 and s[k - 1] == '\\': k = s.find('"', k + 1)
+        lo, hi = max(j, 0), (k if k >= 0 else len(s))
+    g = max(s.rfind(GQ[0], lo, i), s.rfind(GQ[1], lo, i))
+    if g >= 0: lo = g
+    n = [x for x in (s.find(GQ[0], i, hi), s.find(GQ[1], i, hi)) if x >= 0]
+    if n: hi = min(n)
+    return lo, hi
+
+
 def _note_end(s, i):
     return min([j for j in (s.find(GQ[0], i), s.find(GQ[1], i)) if j >= 0] or [len(s)])
 
 
-def _sub(text, slug, esc):
-    F = fixes().get(slug) or []
+def _sub(text, slug, esc, files=FILES):
+    F = fixes(files).get(slug) or []
     if not F: return text, 0
     if esc:
         dec = lambda s: json.loads('"' + s + '"'); enc = lambda d: json.dumps(d, ensure_ascii=False)[1:-1]; GB, GT = GB_ESC, GT_ESC
@@ -337,8 +359,8 @@ def _sub(text, slug, esc):
     def rb(m):
         try: cur = json.loads(H.unescape(dec(m.group(1))))
         except ValueError: return m.group(0)
-        s = m.string
-        f = _pick(by.get(('best', json.dumps(cur, sort_keys=True)), []), s[_note_start(s, m.start()):m.start()])
+        s = m.string; lo, hi = _unit(s, m.start(), esc)
+        f = _pick(by.get(('best', json.dumps(cur, sort_keys=True)), []), s[lo:m.start()] + ' ' + s[m.end():hi])
         if not f: return m.group(0)
         n[0] += 1; return enc(_div(f['new']))
     text = GB.sub(rb, text)
@@ -350,9 +372,9 @@ def _sub(text, slug, esc):
         try: cur = json.loads(H.unescape(dec(m.group(1))))
         except ValueError: return m.group(0)
         key = json.dumps([c for c in cur if isinstance(c, dict) and c.get('k') in TC.CATALOG][:3], sort_keys=True)
-        end = _note_end(s, m.end())
-        if 'gbest' in s[m.end():end]: return m.group(0)                    # this problem already has a row
-        f = _pick(by.get(('tools', key), []), s[m.end():end])
+        lo, hi = _unit(s, m.start(), esc)
+        if 'gbest' in s[lo:hi]: return m.group(0)                          # this problem already has a row
+        f = _pick(by.get(('tools', key), []), s[m.end():hi])
         if not f: return m.group(0)
         n[0] += 1; return m.group(0) + enc(_div(f['new']))
     if any(k[0] == 'tools' for k in by): text = GT.sub(rt, text)
@@ -370,18 +392,24 @@ def _sub(text, slug, esc):
 
 
 def apply_text(text, slug):
-    text, a = _sub(text, slug, True)
-    text, b = _sub(text, slug, False)
-    return text, a + b
+    n = 0
+    for files in (FILES, STAGE2):
+        for esc in (True, False):
+            text, k = _sub(text, slug, esc, files); n += k
+    return text, n
 
 
 def apply_lesson(L, slug):
-    if slug not in fixes(): return 0
+    return _apply_lesson(L, slug, FILES) + _apply_lesson(L, slug, STAGE2)
+
+
+def _apply_lesson(L, slug, files):
+    if slug not in fixes(files): return 0
     n = [0]
     def walk(o):
         if isinstance(o, str):
             if 'gbest' not in o and 'gtools' not in o: return o
-            t, k = _sub(o, slug, False); n[0] += k
+            t, k = _sub(o, slug, False, files); n[0] += k
             return t
         if isinstance(o, list):
             for i, v in enumerate(o): o[i] = walk(v)
@@ -396,7 +424,7 @@ if __name__ == '__main__':
     if '--build' in sys.argv: build(); sys.exit()
     check = '--check' in sys.argv
     tot = 0
-    for slug in sorted(fixes()):
+    for slug in sorted(set(fixes()) | set(fixes(STAGE2))):
         p = os.path.join(SITE, slug, 'index.html')
         if not os.path.isfile(p): print('missing', slug); continue
         t = open(p, encoding='utf-8').read()
