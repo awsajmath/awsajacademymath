@@ -1285,6 +1285,201 @@
     }
   };
 
+  // ---- 28. combinations (G3 Correspondence problems: "4 shirts. 3 caps. How many combinations? | 4 × 3 = []")
+  // params.kind: two (default), three (3 kinds of things: "2 breads. 3 fillings. 2 drinks. How many meals?"), back ("There are
+  // 12 combinations. There are 4 shirts. How many caps? | 4 × [] = 12"); params.blank 1: the frame is "[] × [] = []" (the
+  // student writes the multiplication); params.unit 1: the frame ends with the word ("4 × 3 = [] combinations");
+  // params.style: menu ("A menu has 4 breads and 5 fillings."), cafe ("A cafe has 3 breads, 2 fillings and 3 drinks.").
+  // Tiers (c): the biggest number of choices 2 to 3, 4 to 5, 6 to 8, 9 to 12 (three kinds: the other two are 2 or 3).
+  var COMBO2 = [['shirts', 'caps', 'combinations'], ['cups', 'juices', 'drinks'], ['sandwiches', 'drinks', 'meals'], ['breads', 'fillings', 'sandwiches'],
+    ['cones', 'flavors', 'ice creams'], ['shirts', 'shorts', 'outfits'], ['ice cream flavors', 'sauces', 'choices'], ['pizza bases', 'toppings', 'pizzas']];
+  var COMBO3 = [['breads', 'fillings', 'drinks', 'meals'], ['shirts', 'shorts', 'caps', 'outfits'], ['cones', 'flavors', 'sauces', 'ice creams'], ['rice dishes', 'salads', 'juices', 'meals']];
+  var COMBO_TIERS = [{ c: 0, lo: 2, hi: 3, simple: 1 }, { c: 1, lo: 4, hi: 5, simple: 1 }, { c: 2, lo: 6, hi: 8, simple: 1 }, { c: 3, lo: 9, hi: 12, simple: 1 }];
+  D.multdiv_combos = {
+    label: 'Combinations: multiply the choices', grades: ['G3'],
+    defaults: { G3: 1 },
+    tiers: function () { return COMBO_TIERS; },
+    pick: function (r, t, P) {
+      var kind = ['three', 'back'].indexOf(P.kind) >= 0 ? P.kind : 'two', n = kind === 'three' ? 3 : 2, f = [];
+      for (var i = 0; i < n; i++) f.push(ri(r, 2, kind === 'three' ? Math.min(3, t.hi) : t.hi));
+      f[kind === 'back' ? 1 : ri(r, 0, n - 1)] = ri(r, t.lo, t.hi);   // back: the missing number carries the tier
+      var style = kind === 'three' ? (P.style === 'cafe' ? 'cafe' : '') : kind === 'two' && P.style === 'menu' ? 'menu' : '';
+      // a menu or a cafe has food: those sets only
+      var sets = style ? (n === 3 ? [0, 2, 3] : [2, 3, 4, 6, 7]) : (n === 3 ? COMBO3 : COMBO2).map(function (x, i) { return i; });
+      return { kind: kind, f: f, set: pick(r, sets), style: style, blank: !!P.blank && kind !== 'back', unit: !!P.unit && kind !== 'back' };
+    },
+    build: function (v) {
+      var f = v.f, s = (v.kind === 'three' ? COMBO3 : COMBO2)[v.set], p = f.reduce(function (a, b) { return a * b; }, 1), things = s[s.length - 1];
+      var parts = f.map(function (x, i) { return x + ' ' + s[i]; }), expr = f.join(' × ');
+      if (v.kind === 'back') {
+        return {
+          prompt: 'There are ' + p + ' ' + things + '. There are ' + parts[0] + '. How many ' + s[1] + '?', frame: f[0] + ' × [] = ' + p,
+          picture: '', ans: [String(f[1])],
+          steps: [{ text: 'The ' + things + ' are ' + s[0] + ' times ' + s[1] + '.', change: f[0] + ' × [] = ' + p, say: 'Each of the ' + s[0] + ' goes with every one of the ' + s[1] + '.' },
+            { text: 'Find the missing factor.', change: p + ' ÷ ' + f[0] + ' = ' + f[1], say: 'What times ' + f[0] + ' makes ' + p + '?' },
+            { text: 'Write the answer.', change: f[1] + ' ' + s[1], say: 'There are ' + f[1] + ' ' + s[1] + '.' }],
+          mistake: (p - f[0]) + ' = subtracted, not divided.', meta: { f: f, kind: 'back', max: Math.max.apply(null, f) }
+        };
+      }
+      var lead = v.style === 'menu' ? 'A menu has ' + parts.join(' and ') + '.' : v.style === 'cafe' ? 'A cafe has ' + parts[0] + ', ' + parts[1] + ' and ' + parts[2] + '.' : parts.join('. ') + '.';
+      var frame = (v.blank ? f.map(function () { return '[]'; }).join(' × ') : expr) + ' = []' + (v.unit ? ' ' + things : '');
+      var ans = v.blank ? f.map(String).concat([String(p)]) : [String(p)];
+      var steps = [{ text: 'Each choice goes with every other choice.', change: parts.join(', '), say: 'Each of the ' + s[0] + ' goes with every one of the ' + s[1] + '.' },
+        { text: 'Multiply the numbers of choices.', change: expr, say: 'We do not add. We multiply.' },
+        { text: 'Work it out.', change: expr + ' = ' + p, say: 'There are ' + p + ' ' + things + '.' }];
+      return {
+        prompt: lead + ' How many ' + things + '?', frame: frame, picture: '', ans: ans, join: v.blank ? ', ' : undefined, leak: v.blank ? 'joined' : '',
+        steps: steps, mistake: f.reduce(function (a, b) { return a + b; }, 0) + ' = added the choices, not multiplied.',
+        meta: { f: f, kind: v.kind, max: Math.max.apply(null, f), answerText: v.blank ? expr + ' = ' + p : undefined }
+      };
+    }
+  };
+
+  // ---- 29. times as many in a story (G4 Multiplicative comparison: "A cat weighs 12 pounds. A dog weighs 4 times as much.")
+  // params.kind: bigger (find the bigger amount: t × a), times (how many times as many: b = n × a), smaller (b is t times
+  // as much as the smaller one: b ÷ t), moretimes (how many more? how many times as many?); params.ctx: count, money,
+  // length, height, weight (the lesson's own kind of amount). Tiers (c): the smaller amount a 2 to 5 (t up to 5), 6 to 10,
+  // 11 to 25, 26 to 99 (t 2 to 9). Story text: local names, riyals as QR beside the price, US customary units as the lessons.
+  var TW_COUNT = ['stickers', 'cards', 'marbles', 'shells', 'stamps', 'books', 'beads'];
+  var TW_MONEY = [['pen', 'book'], ['ball', 'bike'], ['cup', 'lamp'], ['notebook', 'bag'], ['cap', 'jacket'], ['pencil', 'game']];
+  var TW_LONG = { length: [['string', 'rope', 'feet', 'long'], ['ribbon', 'scarf', 'inches', 'long'], ['stick', 'pole', 'feet', 'long']],
+    height: [['bush', 'tree', 'feet', 'tall'], ['box', 'shelf', 'inches', 'tall'], ['plant', 'wall', 'inches', 'tall']] };
+  var TW_WEIGHT = [['cat', 'dog'], ['puppy', 'goat'], ['chick', 'lamb'], ['rabbit', 'sheep']];
+  var TW_TIERS = [{ c: 0, lo: 2, hi: 5, th: 5, simple: 1 }, { c: 1, lo: 6, hi: 10, th: 9, simple: 1 }, { c: 2, lo: 11, hi: 25, th: 9, simple: 1 }, { c: 3, lo: 26, hi: 99, th: 9, simple: 1 }];
+  function an(w) { return /^[aeiou]/.test(w) ? 'an ' + w : 'a ' + w; }
+  D.multdiv_timesword = {
+    label: 'Times as many: word problem', grades: ['G4'],
+    defaults: { G4: 1 },
+    tiers: function () { return TW_TIERS; },
+    pick: function (r, t, P) {
+      var kind = ['times', 'smaller', 'moretimes'].indexOf(P.kind) >= 0 ? P.kind : 'bigger';
+      var ctx = ['money', 'length', 'height', 'weight'].indexOf(P.ctx) >= 0 ? P.ctx : 'count';
+      if (kind === 'moretimes' && (ctx === 'length' || ctx === 'height')) ctx = 'count';
+      var a = ri(r, t.lo, t.hi), m = ri(r, 2, t.th), list = ctx === 'count' ? TW_COUNT : ctx === 'money' ? TW_MONEY : ctx === 'weight' ? TW_WEIGHT : TW_LONG[ctx];
+      var n1 = storyName(r), n2 = storyName(r);
+      while (n2 === n1) n2 = storyName(r);
+      return { kind: kind, ctx: ctx, a: a, m: m, set: ri(r, 0, list.length - 1), n1: n1, n2: n2 };
+    },
+    build: function (v) {
+      var a = v.a, m = v.m, b = a * m, A = fmt(a), B = fmt(b), M = String(m), k = v.kind, cx = v.ctx, q, who, unitA, unitB, sent, l;
+      var amt = function (x) { return cx === 'money' ? 'QR ' + x : cx === 'count' ? x : x + ' ' + it[2]; };
+      var it = cx === 'count' ? [TW_COUNT[v.set]] : cx === 'money' ? TW_MONEY[v.set] : cx === 'weight' ? TW_WEIGHT[v.set].concat(['pounds']) : TW_LONG[cx][v.set];
+      if (cx === 'count') {
+        var th = it[0];
+        l = v.n2.charAt(0).toLowerCase();
+        q = k === 'bigger' ? v.n1 + ' has ' + A + ' ' + th + '. ' + v.n2 + ' has ' + M + ' times as many. How many ' + th + ' does ' + v.n2 + ' have?'
+          : k === 'times' ? v.n1 + ' has ' + A + ' ' + th + '. ' + v.n2 + ' has ' + B + '. How many times as many does ' + v.n2 + ' have?'
+          : k === 'smaller' ? v.n2 + ' has ' + B + ' ' + th + '. That is ' + M + ' times as many as ' + v.n1 + ' has. How many ' + th + ' does ' + v.n1 + ' have?'
+          : v.n2 + ' has ' + B + ' ' + th + '. ' + v.n1 + ' has ' + A + '. How many more? How many times as many?';
+        sent = (k === 'smaller' ? v.n1 : v.n2) + ' has [] ' + th + '.';
+        if (k === 'smaller') l = v.n1.charAt(0).toLowerCase();
+      } else if (cx === 'money') {
+        var lo = it[0], hi = it[1];
+        q = k === 'bigger' ? 'A ' + lo + ' costs QR ' + A + '. A ' + hi + ' costs ' + M + ' times as much as the ' + lo + '. How much is the ' + hi + '?'
+          : k === 'times' ? 'A ' + lo + ' costs QR ' + A + '. A ' + hi + ' costs QR ' + B + '. How many times as much is the ' + hi + '?'
+          : k === 'smaller' ? 'A ' + hi + ' costs QR ' + B + '. It costs ' + M + ' times as much as ' + an(lo) + '. How much does the ' + lo + ' cost?'
+          : 'A ' + hi + ' costs QR ' + B + '. A ' + lo + ' costs QR ' + A + '. How much more? How many times as much?';
+        l = (k === 'smaller' ? lo : hi).charAt(0);
+        sent = 'The ' + (k === 'smaller' ? lo : hi) + ' costs QR [].';
+      } else {
+        var verb = cx === 'weight' ? 'weighs' : 'is', adj = cx === 'weight' ? '' : ' ' + it[3], u = it[2];
+        var much = cx === 'weight' ? 'as much' : 'as ' + it[3], cmpq = cx === 'weight' ? 'heavy' : it[3];
+        q = k === 'bigger' ? 'A ' + it[0] + ' ' + verb + ' ' + A + ' ' + u + adj + '. A ' + it[1] + ' ' + verb + ' ' + M + ' times ' + much + '. ' + (cx === 'weight' ? 'What does the ' + it[1] + ' weigh?' : 'How ' + it[3] + ' is the ' + it[1] + '?')
+          : k === 'times' ? 'A ' + it[1] + ' ' + verb + ' ' + B + ' ' + u + adj + '. A ' + it[0] + ' ' + verb + ' ' + A + ' ' + u + adj + '. How many times as ' + cmpq + ' is the ' + it[1] + '?'
+          : k === 'smaller' ? 'A ' + it[1] + ' ' + verb + ' ' + B + ' ' + u + adj + '. That is ' + M + ' times ' + much + ' as the ' + it[0] + '. ' + (cx === 'weight' ? 'What does the ' + it[0] + ' weigh?' : 'How ' + it[3] + ' is the ' + it[0] + '?')
+          : 'A ' + it[1] + ' weighs ' + B + ' pounds. A ' + it[0] + ' weighs ' + A + ' pounds. How many more pounds? How many times as heavy?';
+        l = (k === 'smaller' ? it[0] : it[1]).charAt(0);
+        sent = 'The ' + (k === 'smaller' ? it[0] : it[1]) + ' ' + verb + ' [] ' + u + adj + '.';
+      }
+      void unitA; void unitB; void who;
+      var frame, ans, steps, mistake;
+      if (k === 'bigger') {
+        frame = l + ' = [] × []\n' + sent; ans = [M, A, B];
+        steps = [{ text: M + ' times as much: multiply by ' + M + '.', change: l + ' = ' + M + ' × ' + A, say: 'Times as many means equal groups of the smaller amount.' },
+          { text: 'Work it out.', change: M + ' × ' + A + ' = ' + B, say: M + ' groups of ' + A + ' is ' + B + '.' },
+          { text: 'Write the answer.', change: amt(B), say: 'The answer is ' + amt(B) + '.' }];
+        mistake = fmt(a + m) + ' = added ' + M + ', not ' + M + ' times as much.';
+      } else if (k === 'times') {
+        frame = B + ' = n × ' + A + '\nn = []'; ans = [M];
+        steps = [{ text: 'Write the equation.', change: B + ' = n × ' + A, say: 'How many groups of ' + A + ' make ' + B + '?' },
+          { text: 'Divide to find n.', change: 'n = ' + B + ' ÷ ' + A + ' = ' + M, say: 'Check: ' + M + ' × ' + A + ' = ' + B + '.' },
+          { text: 'Write the answer.', change: M + ' times', say: 'It is ' + M + ' times as much.' }];
+        mistake = fmt(b - a) + ' = found how many more, not how many times.';
+      } else if (k === 'smaller') {
+        frame = B + ' = ' + M + ' × ' + l + '\n' + l + ' = ' + B + ' ÷ ' + M + ' = ' + (cx === 'money' ? 'QR []' : cx === 'count' ? '[]' : '[] ' + it[2]); ans = [A];
+        steps = [{ text: 'The bigger amount is ' + M + ' times the smaller one.', change: B + ' = ' + M + ' × ' + l, say: 'We know the bigger amount. Find the smaller one.' },
+          { text: 'Divide by ' + M + '.', change: B + ' ÷ ' + M + ' = ' + A, say: 'Check: ' + M + ' × ' + A + ' = ' + B + '.' },
+          { text: 'Write the answer.', change: amt(A), say: 'The answer is ' + amt(A) + '.' }];
+        mistake = fmt(b * m) + ' = multiplied, not divided.';
+      } else {
+        frame = (cx === 'money' ? 'More: QR ' + B + ' − QR ' + A + ' = QR []' : 'More: ' + B + ' − ' + A + ' = []') + '\nTimes: ' + B + ' ÷ ' + A + ' = []'; ans = [fmt(b - a), M];
+        steps = [{ text: 'How many more: subtract.', change: B + ' − ' + A + ' = ' + fmt(b - a), say: 'More than means the difference.' },
+          { text: 'How many times as many: divide.', change: B + ' ÷ ' + A + ' = ' + M, say: 'Times as many means equal groups.' },
+          { text: 'Write both answers.', change: fmt(b - a) + ' more, ' + M + ' times', say: 'Two questions, two answers.' }];
+        mistake = fmt(b - a) + ' for both = found how many more, not how many times.';
+      }
+      var join = ans.length > 1 ? ', ' : undefined;
+      return {
+        prompt: q, frame: frame, picture: '', ans: ans, join: join, leak: join ? 'joined' : '', steps: steps, mistake: mistake,
+        meta: { a: a, m: m, b: b, kind: k, ctx: cx, max: b, answerText: k === 'bigger' ? M + ' × ' + A + ' = ' + B + ' (the factors in either order)' : undefined }
+      };
+    }
+  };
+
+  // ---- 30. multiply and divide by 1 and 0 (G3 Multiply by 1 and 0, Divide a number by 1 and itself)
+  // params.forms: the lesson's own lines, in order: 'a×1' (3 × 1 = []), '1×a', 'a×0', '0×a', 'a÷1', 'a÷a'; with params.kind
+  // missing: '1×?' (1 × [] = 14), '?×1', 'a×?0' (12 × [] = 0), '?÷1' ([] ÷ 1 = 18), 'a÷?1' (15 ÷ [] = 1); params.kind vase: "There are
+  // 8 vases. There are 0 flowers in each vase. Write a multiplication." (params.k 0 or 1). Tiers (c): numbers 2 to 5, 6 to 10,
+  // 11 to 20, 21 to 99, 100 to 999 (the lessons go up to 379 × 0).
+  var OZ_TIERS = [{ c: 0, lo: 2, hi: 5, simple: 1 }, { c: 1, lo: 6, hi: 10, simple: 1 }, { c: 2, lo: 11, hi: 20, simple: 1 }, { c: 3, lo: 21, hi: 99, simple: 1 }, { c: 4, lo: 100, hi: 999, simple: 1 }];
+  var OZ_VASE = [['vases', 'vase', 'flower', 'flowers'], ['plates', 'plate', 'strawberry', 'strawberries'], ['boxes', 'box', 'pen', 'pens'], ['bags', 'bag', 'apple', 'apples'], ['cups', 'cup', 'straw', 'straws']];
+  var OZ_LINE = {
+    'a×1': function (n) { return [fmt(n) + ' × 1 = []', n, n + ' groups of 1 is ' + n + '.']; }, '1×a': function (n) { return ['1 × ' + fmt(n) + ' = []', n, '1 group of ' + n + ' is ' + n + '.']; },
+    'a×0': function (n) { return [fmt(n) + ' × 0 = []', 0, n + ' groups of 0 is 0.']; }, '0×a': function (n) { return ['0 × ' + fmt(n) + ' = []', 0, '0 groups of ' + n + ' is 0.']; },
+    'a÷1': function (n) { return [fmt(n) + ' ÷ 1 = []', n, n + ' shared into 1 group is ' + n + '.']; }, 'a÷a': function (n) { return [fmt(n) + ' ÷ ' + fmt(n) + ' = []', 1, n + ' shared into ' + n + ' groups is 1 each.']; },
+    '1×?': function (n) { return ['1 × [] = ' + fmt(n), n, '1 times ' + n + ' is ' + n + '.']; }, '?×1': function (n) { return ['[] × 1 = ' + fmt(n), n, n + ' times 1 is ' + n + '.']; },
+    'a×?0': function (n) { return [fmt(n) + ' × [] = 0', 0, 'Only times 0 makes 0.']; }, '?÷1': function (n) { return ['[] ÷ 1 = ' + fmt(n), n, n + ' divided by 1 is ' + n + '.']; },
+    'a÷?1': function (n) { return [fmt(n) + ' ÷ [] = 1', n, 'A number divided by itself is 1.']; }
+  };
+  D.multdiv_onezero = {
+    label: 'Multiply and divide by 1 and 0', grades: ['G3'],
+    defaults: { G3: 0 },
+    tiers: function () { return OZ_TIERS; },
+    pick: function (r, t, P) {
+      if (P.kind === 'vase') return { kind: 'vase', n: ri(r, t.lo, t.hi), k: P.k === 1 ? 1 : 0, set: ri(r, 0, OZ_VASE.length - 1) };
+      var forms = (P.forms && P.forms.length >= 2 && P.forms.every(function (f) { return OZ_LINE[f]; })) ? P.forms.slice() : ['a×1', '1×a', 'a×0'];
+      // "[] ÷ 1 = 18" then "15 ÷ [] = 1" would print the two answers side by side ("18 15"): that pair goes the other way round
+      var at = forms.indexOf('?÷1');
+      if (at >= 0 && forms[at + 1] === 'a÷?1') { forms[at] = 'a÷?1'; forms[at + 1] = '?÷1'; }
+      var ns = [];
+      forms.forEach(function (f, i) { ns.push(i ? inRange(r, t.lo, t.hi, function (x) { return ns.indexOf(x) < 0; }) : ri(r, t.lo, t.hi)); });
+      return { kind: 'lines', forms: forms, ns: ns };
+    },
+    build: function (v) {
+      if (v.kind === 'vase') {
+        var s = OZ_VASE[v.set], n = v.n, k = v.k, N = fmt(n);
+        return {
+          prompt: 'There are ' + N + ' ' + s[0] + '. ' + (k ? 'There is 1 ' + s[2] : 'There are 0 ' + s[3]) + (s[1] === 'plate' ? ' on each ' : ' in each ') + s[1] + '. Write a multiplication.',
+          frame: '[] × [] = []', picture: '', ans: [N, String(k), fmt(n * k)], join: ', ', leak: 'joined',
+          steps: [{ text: 'Count the groups.', change: N + ' ' + s[0], say: 'Each ' + s[1] + ' is a group.' },
+            { text: 'Find how many in each group.', change: k + ' in each ' + s[1], say: k ? 'There is 1 in each group.' : 'There are none in each group.' },
+            { text: 'Write the multiplication.', change: N + ' × ' + k + ' = ' + fmt(n * k), say: N + ' groups of ' + k + ' is ' + fmt(n * k) + '.' }],
+          mistake: k ? '1 = wrote 1, not ' + N + ' groups of 1.' : N + ' = thought groups of 0 make ' + N + '.', meta: { n: n, k: k, kind: 'vase', max: n }
+        };
+      }
+      var L = v.forms.map(function (f, i) { return OZ_LINE[f](v.ns[i]); });
+      var miss = v.forms.some(function (f) { return f.indexOf('?') >= 0; }), div = v.forms.every(function (f) { return f.indexOf('÷') >= 0; });
+      var steps = L.map(function (x, i) { return { text: (miss ? 'Find the missing number in line ' : 'Work out line ') + (i + 1) + '.', change: x[0].replace('[]', fmt(x[1])), say: x[2] }; });
+      steps.unshift({ text: div ? 'Dividing by 1 does not change the number.' : 'Times 1 keeps the number. Times 0 makes 0.', change: div ? 'a ÷ 1 = a, a ÷ a = 1' : 'a × 1 = a, a × 0 = 0', say: div ? 'A number divided by itself is 1.' : 'Groups of 0 make 0.' });
+      return {
+        prompt: miss ? (L.length > 1 ? 'Find the missing numbers.' : 'Find the missing number.') : 'Complete.', frame: L.map(function (x) { return x[0]; }).join('\n'),
+        picture: '', ans: L.map(function (x) { return fmt(x[1]); }), join: ', ', leak: 'joined', steps: steps,
+        mistake: div ? '0 = thought dividing a number by itself makes 0.' : 'the number itself for × 0 = thought times 0 keeps the number.',
+        meta: { forms: v.forms, ns: v.ns, max: Math.max.apply(null, v.ns) }
+      };
+    }
+  };
+
   // ------------------------------------------------------------ the lessons' own problems (Original, for the demo)
   function demo(type, label, grade, tier, values, src, extra) {
     (D[type].demo = D[type].demo || []).push({ label: label, params: Object.assign({ grade: grade, tier: tier }, extra || {}), values: values, src: src });

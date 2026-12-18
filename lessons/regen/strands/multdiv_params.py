@@ -7,6 +7,10 @@ the round 2 types (Dec 11), so that Easier / Same / Harder keep the lesson's own
     multdiv_split       factor, parts   the factor split (not n: tier_for keeps n for the CPV key number): 7 = 5 + 2, 11 = 10 + 1, 12 = 10 + 2, 9 = 6 + 3, 6 = 5 + 1
     multdiv_related     op     × or ÷ (the known fact's operation); tens 1 (a first line in tens: 4 × 6 tens = [] tens); side b (4 × 60)
     multdiv_nextfact    dir    + (more groups) or − (fewer groups)
+Round 3 (Dec 18):
+    multdiv_combos      kind (two, three, back), blank (the frame is [] × [] = []), unit (the frame ends in the word), style (menu, cafe)
+    multdiv_timesword   kind (bigger, times, smaller, moretimes), ctx (count, money, length, height, weight)
+    multdiv_onezero     kind (vase, k), forms (the lesson's own lines: 'a×1', '1×a', 'a×0', '0×a', 'a÷1', 'a÷a', '1×?', '?×1', 'a×?0', '?÷1', 'a÷?1')
 and the size class of the lesson's own numbers (c, k or big: a tier field, see size_class below).
 
     wording(type, text) -> dict of params (empty when the words say nothing)
@@ -60,8 +64,68 @@ def wording(t, text):
         work = text.split(" | ", 1)[-1]
         if re.search(r"= [\d,]+ −", work):
             P["dir"] = "−"
+    elif t in ROUND3:
+        P.update(ROUND3[t](text))
     P.update(size_class(t, text))
     return P
+
+
+# ---------------------------------------------------------------- round 3 (Dec 18): the lesson's own kind of problem
+def _combos(text):
+    story, frame = (text.split(" | ", 1) + [""])[:2]
+    P = {}
+    if story.startswith("There are "):
+        P["kind"] = "back"
+    elif len(re.findall(r"\d+ [a-z]", story)) == 3:
+        P["kind"] = "three"
+    if story.startswith("A menu has"):
+        P["style"] = "menu"
+    elif story.startswith("A cafe has"):
+        P["style"] = "cafe"
+    if re.match(r"×(?: ×)? =", frame):
+        P["blank"] = 1
+    if re.search(r"= [a-z]+$", frame):
+        P["unit"] = 1
+    return P
+
+
+def _timesword(text):
+    story = text.split(" | ", 1)[0]
+    kind = ("moretimes" if re.search(r"How many more", story) else "times" if re.search(r"How many times as", story)
+            else "smaller" if re.search(r"(?:That is|It costs) \d+ times as much as", story) else "bigger")
+    ctx = ("money" if re.search(r"\bQR\b", story) else "weight" if re.search(r"pounds|weighs", story) else "height" if re.search(r"\btall\b", story)
+           else "length" if re.search(r"\blong\b|\bfeet\b|\binches\b", story) else "count")
+    return {"kind": kind, "ctx": ctx}
+
+
+OZ_FORMS = [("a÷a", r"(\d+) ÷ \1 ="), ("a×1", r"\d+ × 1 ="), ("1×a", r"1 × \d+ ="), ("a×0", r"\d+ × 0 ="), ("0×a", r"0 × \d+ ="), ("a÷1", r"\d+ ÷ 1 ="),
+            ("1×?", r"1 × = \d+"), ("?×1", r"× 1 = \d+"), ("a×?0", r"\d+ × = 0"), ("?÷1", r"÷ 1 = \d+"), ("a÷?1", r"\d+ ÷ = 1")]
+
+
+def oz_forms(frame):
+    """the lesson's own lines of a 1 and 0 problem ("3 × 1 = 1 × 9 = 7 × 0 =" -> a×1, 1×a, a×0), or None"""
+    out, rest = [], frame.strip()
+    while rest:
+        for f, rx in OZ_FORMS:
+            m = re.match(rx + r"(?: |$)", rest)
+            if m:
+                out.append(f)
+                rest = rest[m.end():].strip()
+                break
+        else:
+            return None
+    return out if len(out) >= 2 else None
+
+
+def _onezero(text):
+    story, frame = (text.split(" | ", 1) + [""])[:2]
+    if re.match(r"There are \d+ [a-z]+\. There (?:are 0|is 1)", story):
+        return {"kind": "vase", "k": 1 if "There is 1" in story else 0}
+    f = oz_forms(frame)
+    return {"forms": f} if f else {}
+
+
+ROUND3 = {"multdiv_combos": _combos, "multdiv_timesword": _timesword, "multdiv_onezero": _onezero}
 
 
 # ---------------------------------------------------------------- the size class of the lesson's own numbers
@@ -70,6 +134,10 @@ def wording(t, text):
 # so the class is read from the one number that sets the level, and tier_for keeps only the tiers of that class.
 def _cls(a):
     return 0 if a <= 5 else 1 if a <= 10 else 2
+
+
+def _c4(x):
+    return 0 if x <= 3 else 1 if x <= 5 else 2 if x <= 8 else 3
 
 
 def _pcls(p):
@@ -123,6 +191,29 @@ def size_class(t, text):
         d = abs(k2 - k)
         c = 0 if gg <= 10 and k <= 10 and d == 1 and gg in (2, 5, 10) else 1 if gg <= 10 and k <= 10 and d == 1 else 2 if gg <= 12 else 3 if k <= 9 else 4
         return {"k": c}
+    if t == "multdiv_combos":
+        story = text.split(" | ", 1)[0]
+        f = [int(x) for x in re.findall(r"(\d+) [a-z]", story)]
+        if story.startswith("There are ") and len(f) == 2 and f[0] % f[1] == 0:
+            f = [f[1], f[0] // f[1]]  # back: the given kind and the missing one
+        return {"c": _c4(max(f))} if f else {}
+    if t == "multdiv_timesword":
+        story = text.split(" | ", 1)[0]
+        ns = [int(x.replace(",", "")) for x in re.findall(r"\d[\d,]*", story)]
+        m = re.search(r"(\d+) times as", story)
+        if len(ns) != 2:
+            return {}
+        if m and re.search(r"(?:That is|It costs) \d+ times as much as", story):
+            a = max(ns) // int(m.group(1))
+        elif m:
+            a = [x for x in ns if x != int(m.group(1))][0] if len(set(ns)) == 2 else ns[0]
+        else:
+            a = min(ns)
+        return {"c": 0 if a <= 5 else 1 if a <= 10 else 2 if a <= 25 else 3}
+    if t == "multdiv_onezero":
+        ns = [int(x) for x in re.findall(r"\d+", text)]
+        big = max([x for x in ns if x > 1] or [2])
+        return {"c": 0 if big <= 5 else 1 if big <= 10 else 2 if big <= 20 else 3 if big <= 99 else 4}
     if t == "multdiv_divfactors":
         g = nums(r"÷ (\d+)")
         return {"big": 1 if g[0] > 9 else 0} if g else {}
