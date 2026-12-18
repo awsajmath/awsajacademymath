@@ -406,3 +406,99 @@ module.exports.extra = function (H, runs) {
     H.ok(sigs.size >= 3, what + ': codes give new problems');
   }
 };
+
+// ------------------------------------------------------------ round 3 (job 5b, 18 Dec)
+function calcKind(a, op, b) {
+  const big = Math.max(a, b), small = Math.min(a, b);
+  if (op === '+' ? a + b <= 10 : a <= 10) return 'w10';
+  if (op === '+' ? a + b <= 20 : a <= 20) return 'w20';
+  if (big <= 99) return small < 10 ? '2d1' : small % 10 === 0 ? '2d10' : '2d2';
+  const D = String(big).length;
+  if (D >= 5) return '5d';
+  if (D === 4) return '4d';
+  if (small < 10) return '3d1';
+  if (small % 10 === 0 && small < 100) return '3d10';
+  return small < 100 ? '3d2' : '3d3';
+}
+const PICK_K = ['w10', 'w20', '2d1', '2d10', '3d1', '3d10', '2d2', '3d2', '3d3', '4d', '5d'];
+function exchCount(a, b, op) {
+  let n = 0, c = 0;
+  for (let k = 0; k < Math.max(nd(a), nd(b)); k++) {
+    const x = Math.floor(a / 10 ** k) % 10, y = Math.floor(b / 10 ** k) % 10;
+    if (op === '+') { c = x + y + c >= 10 ? 1 : 0; } else { c = x - c < y ? 1 : 0; }
+    n += c;
+  }
+  return n;
+}
+Object.assign(S, {
+  addsub_sentence(p, H) {
+    const pic = p.picture;
+    let a, b, take;
+    if (/number line/.test(pic)) {
+      const labels = [...pic.matchAll(/<text x="([\d.]+)"[^>]*>([\d,]+)<\/text>/g)].map((x) => ({ x: +x[1], v: n(x[2]) }));
+      const l0 = labels[0], l1 = labels[labels.length - 1], val = (x) => l0.v + (x - l0.x) * (l1.v - l0.v) / (l1.x - l0.x);
+      a = Math.round(val(+/<g data-part="start"><circle cx="([\d.]+)"/.exec(pic)[1]));
+      b = (pic.match(/<g data-part="hop">/g) || []).length; take = true;
+      H.ok(/jumps/.test(p.prompt), 'addsub_sentence: a number line goes with the jumps');
+    } else {
+      const red = H.countFill(pic, RED), yel = H.countFill(pic, YEL), xs = H.countFill(pic, XS);
+      take = xs > 0;
+      if (take) { a = red; b = xs; H.ok(yel === 0, 'addsub_sentence: take away has one color'); } else { a = red; b = yel; }
+    }
+    const f = p.frame, w = take ? a : a + b;
+    H.ok(take ? f === '[] − [] = []' : /^(\[\] \+ \[\] = (\[\]|\d+)|\[\] = \[\] \+ \[\])$/.test(f), 'addsub_sentence: the frame fits the picture');
+    let ans;
+    if (take) ans = [a, b, a - b];
+    else if (f === '[] = [] + []') ans = [w, a, b];
+    else if (/= \d+$/.test(f)) { H.ok(+f.split('= ')[1] === w, 'addsub_sentence: the bond whole matches the counters'); ans = [a, b]; }
+    else ans = [a, b, w];
+    const pn = (p.prompt.match(/\d+/g) || []).map(Number);
+    H.ok(!pn.length || (pn[0] === a && pn[1] === b), 'addsub_sentence: the words name the picture numbers');
+    return { answer: ans.map(String), score: [w <= 5 ? 0 : w <= 10 ? 1 : 2] };
+  },
+  addsub_takenow(p, H) {
+    const red = H.countFill(p.picture, RED), xs = H.countFill(p.picture, XS), pn = p.prompt.match(/\d+/g).map(Number);
+    H.ok(pn[0] === red && pn[1] === xs, 'addsub_takenow: the words and the picture show the same numbers');
+    H.ok(p.frame === 'Now there are [].', 'addsub_takenow: the lesson sentence');
+    const one = pn[1] === 1;
+    H.ok(!/\b1 (?:apples|cookies|balls|counters|frogs|birds|cars)\b|\b1 were\b|\b1 (?:are|fly|jump|get|drive)\b/.test(p.prompt) && (one || !/\b(?:is|flies|jumps|gets|drives|was)\b/.test(p.prompt.replace(/^First there were \d+\. /, ''))), 'addsub_takenow: one or many: the verb agrees');
+    return { answer: [String(red - xs)], score: [red <= 5 ? 0 : red <= 10 ? 1 : 2] };
+  },
+  addsub_exch(p, H) {
+    const m = /^([\d,]+) (\+|−) ([\d,]+) = \[\]\nHow many exchanges\? \[\]$/.exec(p.frame), a = n(m[1]), op = m[2], b = n(m[3]);
+    const pm = /([\d,]+) (\+|−) ([\d,]+)/.exec(p.prompt);
+    H.ok(pm && n(pm[1]) === a && pm[2] === op && n(pm[3]) === b, 'addsub_exch: the words name this calculation');
+    H.ok(op === '+' || a > b, 'addsub_exch: a positive answer');
+    const k = nd(a) === 2 ? 0 : nd(a) === 3 && nd(b) === 2 ? 1 : nd(a) === 3 ? 2 : 3;
+    return { answer: [H.fmt(calc(a, op, b)), String(exchCount(a, b, op))], score: [k] };
+  },
+  addsub_pick(p, H) {
+    let res, k, m;
+    if ((m = /([\d,]+) \+ \[\] = ([\d,]+)/.exec(p.prompt))) { res = n(m[2]) - n(m[1]); k = 10 + String(n(m[2])).length; }
+    else if ((m = /difference between ([\d,]+) and ([\d,]+)/.exec(p.prompt))) { const a = n(m[1]), b = n(m[2]); res = Math.abs(a - b); k = PICK_K.indexOf(calcKind(Math.max(a, b), '−', Math.min(a, b))); }
+    else { m = /([\d,]+) (\+|−) ([\d,]+)/.exec(p.prompt); const a = n(m[1]), b = n(m[3]); res = calc(a, m[2], b); k = /^10+$/.test(String(a)) && m[2] === '−' ? 10 + String(a).length : PICK_K.indexOf(calcKind(a, m[2], b)); }
+    const its = p.choices.items, right = its.indexOf(H.fmt(res));
+    H.ok(right >= 0 && its.filter((x) => x === H.fmt(res)).length === 1 && new Set(its).size === its.length, 'addsub_pick: exactly one choice is the answer');
+    H.ok(its.every((x) => n(x) > 0), 'addsub_pick: every choice is a whole number');
+    return { right, answer: [p.choices.style === 'circle' ? H.fmt(res) : 'ABCD'[right]], score: [k] };
+  }
+});
+module.exports.leak = Object.assign(module.exports.leak || {}, {
+  // the words may say the numbers of the picture (7 counters, 2 taken away): only the number worked out must not show
+  addsub_sentence(p, text) {
+    // (a number line's labels are its scale, data-scale="1": the start or the landing may sit on a label)
+    const toks = (text.replace(/<[^>]+>/g, ' ') && [p.story, p.prompt, p.frame.replace(/\[\]/g, ' '), p.picture.replace(/<text[^>]*data-scale="1"[^>]*>[^<]*<\/text>/g, '').replace(/<[^>]+>/g, ' ')].join(' ')).match(/\d+/g) || [];
+    return p.meta.res == null ? p.answerParts.some((x) => toks.filter((t) => t === x).length > (p.frame.endsWith(' ' + x) ? 1 : 0)) : toks.includes(String(p.meta.res));
+  }
+});
+Object.assign(module.exports.params, {
+  addsub_sentence: [{ form: 'add' }, { form: 'take' }, { form: 'jumps' }, { form: 'wf' }, { form: 'ten' }, { form: 'take', lead: '{a} counters. {b} {are} taken away. Write the subtraction.' }, { form: 'add', lead: 'The parts are {a} and {b}. Write the number sentence.' }],
+  addsub_takenow: [{}, { obj: 'frogs' }, { obj: 'apples', form: 'cross' }, { obj: 'cookies', form: 'cross2' }, { form: 'first' }, { obj: 'children on the bus' }],
+  addsub_exch: [{ op: '+' }, { op: '−' }, { op: '+', lead: 'Work out {a} + {b}. How many exchanges?' }],
+  addsub_pick: [{ op: '−', style: 'circle', nc: 4 }, { op: '−', nc: 4 }, { op: '+', nc: 3 }, { form: 'comp', nc: 4, grades: ['G4'] }, { form: 'from', nc: 4, grades: ['G4'] }, { form: 'diff', nc: 3, grades: ['K', 'G1'] }, { op: '−', lead: 'Find {a} − {b}. Circle the correct answer.' }]
+});
+module.exports.pages.push(
+  [[{ type: 'addsub_sentence', params: { grade: 'K', form: 'add' } }], { count: 8, level: 'same' }],
+  [[{ type: 'addsub_takenow', params: { grade: 'K', obj: 'frogs' } }], { count: 8, level: 'same' }],
+  [[{ type: 'addsub_exch', params: { grade: 'G2', op: '+' } }], { count: 8, level: 'same' }],
+  [[{ type: 'addsub_pick', params: { grade: 'G3', op: '−', nc: 4 } }], { count: 8, level: 'same' }]);
