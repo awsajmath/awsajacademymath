@@ -165,6 +165,18 @@ module.exports = {
       return { answer: [], key: ex, score: [w] };
     },
 
+    pk_towers(p, H) {
+      const m = /^Draw (?:towers|a picture) to show (\d+) is (less than|greater than|equal to) (\d+)\.$/.exec(p.prompt);
+      H.ok(!!m, 'pk_towers: the question');
+      if (!m) return { answer: [], key: '', score: [0] };
+      const a = +m[1], b = +m[3], key = p.meta.keyPicture;
+      H.ok(m[2] === 'less than' ? a < b : m[2] === 'greater than' ? a > b : a === b, 'pk_towers: the sentence is true');
+      H.ok(count(H, part(key, 'a')) === a && count(H, part(key, 'b')) === b && count(H, part(p.picture, 'a')) === 0 && count(H, part(p.picture, 'b')) === 0, 'pk_towers: empty places; the key draws the 2 towers');
+      H.ok(p.frame === a + ' ' + b, 'pk_towers: the numbers under the towers');
+      const c = (n) => n + (n === 1 ? ' cube' : ' cubes'), sign = { 'less than': '<', 'greater than': '>', 'equal to': '=' }[m[2]];
+      return { answer: [], key: 'a tower of ' + c(a) + ' and a tower of ' + c(b) + ': ' + a + ' ' + sign + ' ' + b, score: [Math.max(a, b)] };
+    },
+
     pk_parts(p, H) {
       const a = count(H, part(p.picture, 'a')), b = count(H, part(p.picture, 'b')), pr = p.prompt;
       const kb = count(H, part(p.meta.keyPicture, 'b'));
@@ -301,6 +313,7 @@ module.exports = {
       { ask: 'teen', box: 'is10', grades: 'K' }, { ask: 'teen', q: 'fill', grades: 'K' }, { ask: 'teen10', q: 'for' }, { ask: 'teen10', q: 'make', obj: 'pom-poms' }],
     pk_colors: [{ q: 'color', c1: 'red', c2: 'blue' }, { q: 'color', c1: 'red', c2: 'yellow' }, { q: 'draw', c1: 'red', c2: 'blue' }, { q: 'list', c1: 'red', c2: 'yellow', c3: 'blue' }, { q: 'cubes', c1: 'yellow', c2: 'blue' }],
     pk_split: [{ q: 'hoops' }, { q: 'hoops', obj: 'sheep', place: 'fields' }, { q: 'sides' }, { q: 'counters', c1: 'red', c2: 'yellow' }, { q: 'counters', hw: 'frame5', c1: 'red', c2: 'yellow', d: 5 }, { q: 'show', c1: 'red', c2: 'blue' }, { q: 'whole' }, { q: 'some', c1: 'red', c2: 'yellow' }],
+    pk_towers: [{ rel: 'lt' }, { rel: 'gt' }, { rel: 'eq' }],
     pk_parts: [{ ask: 'both' }, { ask: 'both', scene: 'bug' }, { ask: 'both', scene: 'hoop' }, {}, { part: 'a' }, { scene: 'hoop' }, { scene: 'hoop', part: 'a' }, { ask: 'missing' }, { ask: 'missing', scene: 'hoop' }, { ask: 'missing', scene: 'bug' },
       { ask: 'draw' }, { ask: 'draw', scene: 'hoop' }, { ask: 'draw', scene: 'bug', q: 'make' }, { ask: 'draw', scene: 'plates', q: 'other' }, { ask: 'draw', scene: 'bug', q: 'other' }],
     pk_double: [{ ask: 'is' }, { ask: 'is', look: 'bug' }, { ask: 'pick' }, { ask: 'find' }, { ask: 'find', q: 'count', look: 'domino' }, { ask: 'find', q: 'pot' }, { ask: 'find', q: 'potobj', obj: 'cubes' }, { ask: 'find', q: 'potobj', obj: 'dots' }, { ask: 'find', q: 'potobj', obj: 'strawberries' }, { ask: 'draw', q: 'show' }, { ask: 'draw', q: 'showis' },

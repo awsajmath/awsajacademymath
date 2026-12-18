@@ -944,5 +944,44 @@
     }
   });
 
+
+  // ======================================================================== pk_towers (draw towers to compare; regen-80 round 6)
+  // "Draw towers to show 1 is less than 3." / "Draw towers to show 4 is greater than 3." / "Draw a picture to show 2 is equal
+  // to 2." (params.rel lt | gt | eq). The picture: 2 empty places with the numbers under them; the key draws the 2 towers.
+  // params.d: the lesson's bigger number.
+  var TW_TIERS = { ne: [{ dlo: 2, dhi: 2, simple: 1 }, { dlo: 3, dhi: 4, simple: 1 }, { dlo: 5, dhi: 7, simple: 1 }, { dlo: 8, dhi: 10, simple: 1 }],
+    eq: [{ dlo: 1, dhi: 1, simple: 1 }, { dlo: 2, dhi: 4, simple: 1 }, { dlo: 5, dhi: 7, simple: 1 }, { dlo: 8, dhi: 10, simple: 1 }] };
+  function twPic(a, b, key) {
+    var s = 34, gap = 120, base = 10 * s + 10, W = 2 * s + gap + 80, body = '';
+    [a, b].forEach(function (n, i) {
+      var x = 40 + i * (s + gap);
+      body += '<line x1="' + (x - 20) + '" y1="' + base + '" x2="' + (x + s + 20) + '" y2="' + base + '" stroke="#555" stroke-width="3"/>';
+      body += '<text x="' + r1(x + s / 2) + '" y="' + (base + 34) + '" text-anchor="middle" font-size="28" font-weight="700" font-family="Andika, sans-serif" fill="#1F4E8C">' + n + '</text>';
+      body += '<g data-part="' + (i ? 'b' : 'a') + '">' + (key ? tower(n, x, base, s).replace(/#3f9b3a/g, BLUE).replace(/#1d5c1a/g, '#173a6b') : '') + '</g>';
+    });
+    return svgWrap(W, base + 46, body, key ? 'towers drawn' : 'draw towers');
+  }
+  Regen.register('pk_towers', {
+    label: 'Draw towers to compare 2 numbers', grades: ['K'], defaults: {},
+    tiers: function (P) { return TW_TIERS[P.rel === 'eq' ? 'eq' : 'ne']; },
+    defaultTier: function (P, list) { return tierOfD(list, P.d, 'd', 1); },
+    pick: function (r, t, P) {
+      var hi = ri(r, t.dlo, t.dhi);
+      if (P.rel === 'eq') return { a: hi, b: hi };
+      var lo = ri(r, 1, hi - 1);
+      return P.rel === 'gt' ? { a: hi, b: lo } : { a: lo, b: hi };
+    },
+    build: function (v, P) {
+      var a = v.a, b = v.b, rel = P.rel === 'eq' ? 'is equal to' : P.rel === 'gt' ? 'is greater than' : 'is less than', sign = P.rel === 'eq' ? '=' : P.rel === 'gt' ? '>' : '<';
+      var cubes = function (n) { return n + (n === 1 ? ' cube' : ' cubes'); };
+      var txt = 'a tower of ' + cubes(a) + ' and a tower of ' + cubes(b) + ': ' + a + ' ' + sign + ' ' + b;
+      var prompt = (P.rel === 'eq' ? 'Draw a picture to show ' : 'Draw towers to show ') + a + ' ' + rel + ' ' + b + '.';
+      var steps = [{ text: 'Draw a tower of ' + cubes(a) + '.', change: cubes(a), say: 'Count as you draw.' }, { text: 'Draw a tower of ' + cubes(b) + '.', change: cubes(b), say: 'Count as you draw.' },
+        { text: 'Compare the towers.', change: txt, say: a + ' ' + rel + ' ' + b + '.' }];
+      return { prompt: prompt, frame: a + ' ' + b, picture: twPic(a, b, false), ans: [], steps: steps, mistake: 'Drawing the towers the same height: count the cubes in each tower.',
+        meta: { check: 'teacher', answerText: txt, checkNote: 'Teacher check: ' + txt + '.', keyPicture: twPic(a, b, true), max: Math.max(a, b) } };
+    }
+  });
+
   if (typeof module !== 'undefined' && module.exports) module.exports = {};
 })(typeof window !== 'undefined' ? window : this);

@@ -1,6 +1,7 @@
 {
  "note": "regen-80 round 3 (18 Dec): more PK to G3 picture problems (types/pk2.js). nparam: the lesson's number goes into params.d.",
  "rules": [
+  {"type": "pv_orderpic", "match": "^Count each group\\. Write the numbers from smallest to greatest\\. \\| , ,$", "grades": "G1 G2", "params": {}, "number": "(\\d+)\\D*$", "nparam": "d", "answer": "^A = \\d\\d, B = \\d\\d, C = \\d\\d\\. \\d\\d, \\d\\d, \\d\\d", "note": "regen-80 round 6"},
   {"type": "pk_matchlines", "match": "^Match (?:the cards to the numbers|each card to its number)\\. \\|$", "grades": "PK", "params": {"say": ["^(Match[^|]+\\.)", 1, "str"], "k": 3}, "number": "to (\\d+)", "nparam": "d", "note": "regen-80 round 6: draw lines, one right set (teacher check, the key draws the lines)"},
   {"type": "pk_matchlines", "match": "^Match the numbers to the dot plates\\. \\|$", "grades": "PK", "params": {"say": ["^(Match[^|]+\\.)", 1, "str"], "k": 3, "look": "plate"}, "number": "to (\\d+)", "nparam": "d"},
   {"type": "pk_matchlines", "match": "^Match (?:the plates to the numbers|the number to the plate)\\. \\|$", "grades": "PK", "params": {"say": ["^(Match[^|]+\\.)", 1, "str"], "k": 2, "look": "plate"}, "number": "to (\\d+)", "nparam": "d"},

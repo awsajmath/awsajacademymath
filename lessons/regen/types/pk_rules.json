@@ -1,6 +1,9 @@
 {
  "note": "regen-80 (18 Dec): PK and K picture problems (types/pk.js). nparam: the lesson's number (the rule's number) goes into params.d; the type's defaultTier puts Same on that number's tier (coverage.params_for).",
  "rules": [
+  {"type": "pk_towers", "match": "^Draw towers to show (\\d+) is less than (\\d+)\\. \\| \\d+ \\d+$", "grades": "K", "params": {"rel": "lt"}, "number": "less than (\\d+)", "nparam": "d", "note": "regen-80 round 6"},
+  {"type": "pk_towers", "match": "^Draw towers to show (\\d+) is greater than (\\d+)\\. \\| \\d+ \\d+$", "grades": "K", "params": {"rel": "gt"}, "number": "show (\\d+)", "nparam": "d"},
+  {"type": "pk_towers", "match": "^Draw a picture to show (\\d+) is equal to \\1\\. \\| \\d+ \\d+$", "grades": "K", "params": {"rel": "eq"}, "number": "show (\\d+)", "nparam": "d"},
   {"type": "pk_draw", "match": "^\\|? ?Draw (\\d) counters? on the five frame\\.(?: \\|)?$", "grades": "PK K", "params": {"holder": "frame5"}, "number": "Draw (\\d+)", "nparam": "d", "note": "regen-80 round 6"},
   {"type": "pk_draw", "match": "^Draw counters to show (1\\d)\\. \\| \\d+ is 10 and \\.$", "grades": "K", "params": {"ask": "teen", "box": "is10"}, "number": "show (\\d+)", "nparam": "d"},
   {"type": "pk_draw", "match": "^Draw (1\\d)\\. Fill the first ten frame\\. Draw the ones in the next frame\\. \\|$", "grades": "K", "params": {"ask": "teen", "q": "fill"}, "number": "Draw (\\d+)", "nparam": "d"},

@@ -223,6 +223,15 @@ module.exports = {
       H.ok(p.meta.check === 'teacher', 'pk_matchlines: a teacher check');
       return { answer: [txt], key: txt, score: [bond ? +bond[1] : Math.max(...L, ...R), k] };
     },
+    pv_orderpic(p, H) {
+      H.ok(p.prompt === 'Count each group. Write the numbers from smallest to greatest.' && p.frame === '[], [], []', 'pv_orderpic: the question and 3 boxes');
+      const vals = sets(p.picture).map((s) => 10 * (s.match(/data-pv="10"/g) || []).length + (s.match(/data-pv="1"/g) || []).length);
+      H.ok(vals.length === 3 && new Set(vals).size === 3 && vals.every((x) => x >= 11 && x <= 99), 'pv_orderpic: 3 different 2-digit groups');
+      const sorted = vals.slice().sort((a, b) => a - b);
+      H.ok(vals.join() !== sorted.join(), 'pv_orderpic: not in order already');
+      const mx = sorted[2];
+      return { answer: sorted.map(String), score: [mx < 20 ? 0 : mx < 30 ? 1 : mx < 50 ? 2 : mx < 70 ? 3 : 4] };
+    },
     pv_shows(p, H) {
       const pr = p.prompt, m = /show (\d+)\b/.exec(pr), n = +m[1];
       const vals = sets(p.picture).map((s) => 10 * (s.match(/data-pv="10"/g) || []).length + (s.match(/data-pv="1"/g) || []).length);

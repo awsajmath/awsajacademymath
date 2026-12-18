@@ -1012,4 +1012,43 @@
     var m = { frogs: 'frog', frog: 'frog', fish: 'fish', ducks: 'duck', duck: 'duck', apples: 'apple', apple: 'apple' };
     return m[String(w).toLowerCase()] || null;
   }
+
+  // ======================================================================== pv_orderpic (count base 10 groups, then order; regen-80 round 6)
+  // "Count each group. Write the numbers from smallest to greatest. | [], [], []": 3 groups A, B, C of rods (tens) and cubes
+  // (ones). The tiers go by the biggest number: teens, 20s, 30 to 49, 50 to 69, 70 to 99. params.d: the lesson's biggest number.
+  var OP_TIERS = [{ lo: 11, hi: 19 }, { lo: 20, hi: 29 }, { lo: 30, hi: 49 }, { lo: 50, hi: 69 }, { lo: 70, hi: 99 }];
+  function opPic(ns) {
+    var W = 230, H = 170, gap = 22, top = 36, body = '';
+    ns.forEach(function (n, i) {
+      var x = i * (W + gap);
+      body += text(x + W / 2, top - 8, 'ABC'[i], 26, NAVY) + '<g data-set="' + i + '">' + psCard({ t: Math.floor(n / 10), o: n % 10, s: 'rods' }, x, top, W, H) + '</g>';
+    });
+    return svgWrap(3 * W + 2 * gap + 8, top + H + 8, '<g transform="translate(4,4)">' + body + '</g>', 'base 10 groups');
+  }
+  Regen.register('pv_orderpic', {
+    label: 'Count base 10 groups, then order them', grades: ['G1', 'G2'], defaults: {},
+    tiers: function () { return OP_TIERS; },
+    defaultTier: function (P, list) { for (var i = 0; i < list.length; i++) if (P.d >= list[i].lo && P.d <= list[i].hi) return i; return 2; },
+    pick: function (r, t) {
+      for (var tries = 0; tries < 300; tries++) {
+        var mx = ri(r, t.lo, t.hi), ns = [mx], g = 0;
+        while (ns.length < 3 && g++ < 50) { var x = ri(r, Math.max(11, mx - 20), mx - 1); if (ns.indexOf(x) < 0) ns.push(x); }
+        if (ns.length < 3) continue;
+        if (ns.some(function (x) { return x % 10 === 0 && x < 20; })) continue;
+        var sorted = ns.slice().sort(function (a, b) { return a - b; });
+        ns = shuffle(r, ns);
+        if (ns.join() === sorted.join()) continue;   // not in order already
+        return { ns: ns };
+      }
+      throw new Error('pv_orderpic');
+    },
+    build: function (v) {
+      var ns = v.ns, sorted = ns.slice().sort(function (a, b) { return a - b; });
+      var steps = [{ text: 'Count each group: tens, then ones.', change: ns.map(function (n, i) { return 'ABC'[i] + ' = ' + n; }).join(', '), say: 'Count the rods in tens, then count on the cubes.' },
+        { text: 'Compare the tens first.', change: 'smallest ' + sorted[0], say: 'Fewer tens is smaller. Same tens? Look at the ones.' },
+        { text: 'Write them from smallest to greatest.', change: sorted.join(', '), say: sorted.join(', ') + '.' }];
+      return { prompt: 'Count each group. Write the numbers from smallest to greatest.', frame: '[], [], []', picture: opPic(ns), ans: sorted.map(String), steps: steps,
+        mistake: 'Writing ' + ns.join(', ') + ': that is the order A, B, C, not smallest to greatest.', meta: { max: sorted[2], nums: ns } };
+    }
+  });
 })(typeof window !== 'undefined' ? window : this);
