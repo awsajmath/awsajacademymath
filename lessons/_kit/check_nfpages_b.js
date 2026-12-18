@@ -76,9 +76,9 @@ function inPage() {
     // match lines end at the right row
     sh.querySelectorAll('line[data-k]').forEach(l => { const row = sh.querySelectorAll('.nbmr')[+l.dataset.r]; const right = row.querySelectorAll('.nbmb')[1].textContent; if (right !== l.dataset.k) out.over.push(si + ': match line to ' + right + ' marked ' + l.dataset.k); });
     if (key) {
-      sh.querySelectorAll('.db, .cmp, .ld .q, .nbsb b, [data-k]').forEach(el => { out.keyAns.push(el.dataset && el.dataset.k ? el.dataset.k : el.textContent.trim()); });
+      sh.querySelectorAll('.fr.fb, .db, .cmp, .ld .q, .nbsb b, [data-k]').forEach(el => { if (el.closest('.fr.fb') && !el.matches('.fr.fb')) return; out.keyAns.push(el.dataset && el.dataset.k ? el.dataset.k : el.matches('.fr.fb') ? [...el.querySelectorAll('.db')].map(x => x.textContent.trim()).join('/') : el.textContent.trim()); });   // a stacked fraction answer reads n/d
     } else {
-      out.sheetSlots += sh.querySelectorAll('.db, .cmp, .ld, .nbsb').length + Math.max(0, sh.querySelectorAll('.nbmr').length - 1) + sh.querySelectorAll('.nbpr').length / 2;
+      out.sheetSlots += sh.querySelectorAll('.db, .cmp, .ld, .nbsb').length - sh.querySelectorAll('.fr.fb').length + Math.max(0, sh.querySelectorAll('.nbmr').length - 1) + sh.querySelectorAll('.nbpr').length / 2;
       sh.querySelectorAll('.nbstart').forEach(s => out.starts.push(s.textContent.replace('Start', '').trim()));
     }
   });
