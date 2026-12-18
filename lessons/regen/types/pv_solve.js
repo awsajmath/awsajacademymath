@@ -281,6 +281,25 @@ module.exports = {
       return { answer: [H.fmt(count ? k : w)], score: [band, a > 0 ? 1 : 0] };
     },
 
+    pw_all(p, H) {
+      const groups = p.picture.split('<g data-group="').slice(1).map((g) => H.lessonObjs('<g data-group="' + g));
+      H.ok(groups.length >= 2 && groups.every((g) => g.length >= 1 && g.every((o) => o.real)), 'pw_all: 2 or 3 groups of checked lesson objects');
+      const kinds = new Set([].concat(...groups).map((o) => o.kind));
+      H.ok(kinds.size === 1, 'pw_all: one kind of thing');
+      const parts = groups.map((g) => g.length), w = parts.reduce((a, b) => a + b, 0);
+      const here = /^(\d+) here and (\d+) here\./.exec(p.prompt);
+      if (here) H.ok(+here[1] === parts[0] && +here[2] === parts[1], 'pw_all: the numbers said are the groups drawn');
+      const named = /^Count the (\w+) in each place\./.exec(p.prompt);
+      if (named) H.ok(H.OBJ[[...kinds][0]].many === named[1] && parts.length === 3, 'pw_all: the words name the things, 3 places');
+      if (/^Count the spots\./.test(p.prompt)) H.ok([...kinds][0] === 'counter', 'pw_all: spots are counters');
+      const things = /^Count the (\w+)\. Circle how many in all\./.exec(p.prompt);
+      if (things) H.ok(H.OBJ[[...kinds][0]].many === things[1], 'pw_all: the words name the things');
+      H.ok(/Circle (how many|the whole|the number)/.test(p.prompt), 'pw_all: the prompt asks to circle');
+      const it = p.choices.items.map(Number);
+      H.ok(it.every((x, i) => i === 0 || it[i - 1] < x), 'pw_all: the numbers to circle are in order');
+      return { answer: [String(w)], correct: it.map((x, i) => (x === w ? i : -1)).filter((i) => i >= 0), score: [w <= 2 ? 0 : w <= 5 ? 1 : w <= 8 ? 2 : 3] };
+    },
+
     pv_commas(p, H) {
       const m = /^(\d+) = \[\]$/.exec(p.frame);
       H.ok(!!m && p.prompt === 'Write the number with commas.', 'pv_commas: a number with no commas');
@@ -304,6 +323,7 @@ module.exports = {
     pv_multtens: [{ form: 'ot' }, { form: 'to' }, { form: 'tt' }, { form: 'td' }, { form: 'hd' }, { form: 'dt' }, { form: 'ot', fill: 1 }, { form: 'ot', short: 1 }, { form: 'tt', short: 1 }],
     ml_now: [{ dir: 'more' }, { dir: 'less' }, { dir: 'more', form: 'circle' }, { dir: 'less', form: 'circle' }, { dir: 'more', q: 'there', obj: 'cubes', grades: 'K' }, { dir: 'less', q: 'take', obj: 'cube', grades: 'K' }, { dir: 'more', q: 'cnt', grades: 'K' }, { dir: 'less', q: 'cnt', grades: 'K' }, { dir: 'more', obj: 'strawberries' }],
     nl_interval: [{}, { q: 'complete' }, { q: 'words', grades: 'G2 G3 G4 G5' }, { q: 'parts', grades: 'G4 G5' }, { ask: 'count' }],
+    pw_all: [{}, { q: 'here' }, { q: 'all' }, { q: 'whole' }, { q: 'place', groups: 3, obj: 'ducks' }, { q: 'tray' }, { q: 'spots' }, { q: 'parts' }, { q: 'things', obj: 'flowers' }],
     pv_inwords: [{}, { kind: 'dec' }, { kind: 'n' }]
   },
   // Yes and No (True and False) come up about evenly on the statement cards

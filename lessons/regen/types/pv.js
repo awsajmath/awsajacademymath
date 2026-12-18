@@ -1006,6 +1006,73 @@
     }
   }, true);
 
+  // ======================================================================== pw_all: 2 groups, circle how many in all (PK)
+  // The things sit on 2 mats (or 3 places); the child counts each group and circles the whole from 3 numbers in order.
+  // params.q, the lesson's words: 'each' Count each group. Circle how many in all. / 'here' 4 here and 1 here. Circle
+  // how many in all. / 'all' Circle how many in all. / 'whole' Count the whole. Circle the number. / 'parts' Find the
+  // parts. Circle the whole. / 'place' Count the ducks in each place. Circle how many in all. (params.groups 3) /
+  // 'tray' Count each tray. Circle how many. / 'spots' Count the spots. Circle the whole. (counters) / 'things' Count the flowers. Circle how many in all. params.obj: the lesson's things (a lesson picture kind), else one is chosen.
+  var PW_KINDS = ['apple', 'duck', 'fish', 'flower', 'shell', 'star', 'ball', 'car', 'strawberry', 'frog'];
+  function pwPic(parts, kind) {
+    var s = 40, pad = 10, gap = 22, body = '', x = 0, H = 0;
+    var boxes = parts.map(function (n) { var cols = Math.min(5, Math.max(2, n)), rows = Math.ceil(n / cols); return { n: n, cols: cols, w: cols * s + 2 * pad, h: rows * s + 2 * pad }; });
+    H = Math.max.apply(null, boxes.map(function (b) { return b.h; }));
+    boxes.forEach(function (b, gi) {
+      body += '<g data-group="' + gi + '"><rect x="' + (x + 2) + '" y="2" width="' + b.w + '" height="' + H + '" rx="14" fill="#f4f8ee" stroke="#4a7a2a" stroke-width="2.5"/>';
+      for (var i = 0; i < b.n; i++) body += Regen.drawObj(kind, x + 2 + pad + (i % b.cols) * s + s / 2, 2 + pad + Math.floor(i / b.cols) * s + s / 2, s);
+      body += '</g>';
+      x += b.w + gap;
+    });
+    return svgWrap(x - gap + 4, H + 4, body, 'groups');
+  }
+  reg('pw_all', {
+    label: 'Two groups: how many in all?', grades: ['PK', 'K'], defaults: {},
+    // kindParam: a lesson problem (params.k 'n') sizes to the 3-5, 6-8 or 9-10 tier; the whole of 2 is only an Easier
+    kindParam: 'k',
+    tiers: function (P) {
+      var all = [{ lo: 2, hi: 2, k: 'e', simple: 1 }, { lo: 3, hi: 5, k: 'n', simple: 1 }, { lo: 6, hi: 8, k: 'n', simple: 1 }, { lo: 9, hi: 10, k: 'n', simple: 1 }];
+      return makeable('pw_all', all, P);
+    },
+    defaultTier: function () { return 1; },
+    pick: function (r, t, P) {
+      var g = P.groups === 3 ? 3 : 2;
+      for (var tries = 0; tries < 200; tries++) {
+        var w = ri(r, t.lo, t.hi), parts = [], left = w;
+        if (w < g) continue;
+        for (var i = 0; i < g - 1; i++) { var p = ri(r, 1, left - (g - 1 - i)); parts.push(p); left -= p; }
+        parts.push(left);
+        if (parts.some(function (x) { return x > 10; })) continue;
+        return { parts: parts, ctx: Math.floor(r() * 1e9) };
+      }
+      throw new Error('pw_all: no groups');
+    },
+    build: function (v, P) {
+      var parts = v.parts, w = parts.reduce(function (a, b) { return a + b; }, 0), r = K.mulberry(v.ctx || 1), q = P.q || 'each';
+      var kind = NOW_OBJ[String(P.obj || '').toLowerCase()];
+      if (!kind || PW_KINDS.indexOf(kind) < 0 && kind !== 'counter') kind = pick(r, PW_KINDS);
+      if (q === 'spots') kind = 'counter';
+      var many = Regen.objNoun(kind, 2), prompt;
+      if (q === 'here') prompt = parts[0] + ' here and ' + parts[1] + ' here. Circle how many in all.';
+      else if (q === 'all') prompt = 'Circle how many in all.';
+      else if (q === 'whole') prompt = 'Count the whole. Circle the number.';
+      else if (q === 'parts') prompt = 'Find the parts. Circle the whole.';
+      else if (q === 'place') prompt = 'Count the ' + many + ' in each place. Circle how many in all.';
+      else if (q === 'tray') prompt = 'Count each tray. Circle how many.';
+      else if (q === 'spots') prompt = 'Count the spots. Circle the whole.';
+      else if (q === 'things') prompt = 'Count the ' + many + '. Circle how many in all.';
+      else prompt = 'Count each group. Circle how many in all.';
+      var items = [w - 1, w, w + 1].filter(function (x) { return x >= 1; });
+      if (items.length < 3) items.push(w + 2);
+      var why = items.map(function (x) { return x === w ? '' : x < w ? 'missed ' + (w - x === 1 ? 'one' : 'some') : 'counted ' + (x - w === 1 ? 'one' : 'some') + ' twice'; });
+      var said = parts.join(' and ');
+      var steps = [{ text: 'Count each group: ' + said + '.', change: said, say: parts.map(function (x) { return x + ' here'; }).join(', ') + '.' },
+        { text: 'Count them all.', change: parts.join(' and ') + ' make ' + w, say: 'Count on from the first group. ' + w + ' in all.' },
+        { text: 'Circle ' + w + '.', change: 'circle ' + w, say: 'There are ' + w + ' in all.' }];
+      return { prompt: prompt, frame: '', picture: pwPic(parts, kind), ans: [String(w)], steps: steps, mistake: '',
+        choices: { style: 'circle', items: items.map(String), right: items.indexOf(w), why: why }, meta: { parts: parts, max: w } };
+    }
+  });
+
   // the player draws the boxed types the strand way (boxes inside the sentence)
   if (root && root.AwsajRegenView && root.AwsajRegenView.strand) BOXED.forEach(function (t) { root.AwsajRegenView.strand(t, true); });
   if (typeof module !== 'undefined' && module.exports) module.exports = { BOXED: BOXED };

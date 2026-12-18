@@ -647,6 +647,107 @@
    "params": {
     "ask": "count"
    }
+  },
+  {
+   "type": "pw_all",
+   "match": "^Count each group\\. Circle how many in all\\. ?\\|?\\s*$",
+   "grades": "PK",
+   "number": "\\|\\s*[“\\\"]?(?:\\d+ and \\d+ make )?(\\d+)(?: \\([^)]*\\))?[.”\\s]",
+   "params": {
+    "q": "each",
+    "k": "n"
+   }
+  },
+  {
+   "type": "pw_all",
+   "match": "^\\d+ here and \\d+ here\\. Circle how many in all\\. ?\\|?\\s*$",
+   "grades": "PK",
+   "number": "\\|\\s*[“\\\"]?(?:\\d+ and \\d+ make )?(\\d+)(?: \\([^)]*\\))?[.”\\s]",
+   "params": {
+    "q": "here",
+    "k": "n"
+   }
+  },
+  {
+   "type": "pw_all",
+   "match": "^Circle how many in all\\. ?\\|?\\s*$",
+   "grades": "PK",
+   "number": "\\|\\s*[“\\\"]?(?:\\d+ and \\d+ make )?(\\d+)(?: \\([^)]*\\))?[.”\\s]",
+   "params": {
+    "q": "all",
+    "k": "n"
+   }
+  },
+  {
+   "type": "pw_all",
+   "match": "^Count the whole\\. Circle the number\\. ?\\|?\\s*$",
+   "grades": "PK",
+   "number": "\\|\\s*[“\\\"]?(?:\\d+ and \\d+ make )?(\\d+)(?: \\([^)]*\\))?[.”\\s]",
+   "params": {
+    "q": "whole",
+    "k": "n"
+   }
+  },
+  {
+   "type": "pw_all",
+   "match": "^Find the parts\\. Circle the whole\\. ?\\|?\\s*$",
+   "grades": "PK",
+   "number": "\\|\\s*[“\\\"]?(?:\\d+ and \\d+ make )?(\\d+)(?: \\([^)]*\\))?[.”\\s]",
+   "params": {
+    "q": "parts",
+    "k": "n"
+   }
+  },
+  {
+   "type": "pw_all",
+   "match": "^Count the spots\\. Circle the whole\\. ?\\|?\\s*$",
+   "grades": "PK",
+   "number": "\\|\\s*[“\\\"]?(?:\\d+ and \\d+ make )?(\\d+)(?: \\([^)]*\\))?[.”\\s]",
+   "params": {
+    "q": "spots",
+    "k": "n"
+   }
+  },
+  {
+   "type": "pw_all",
+   "match": "^Count the (\\w+) in each place\\. Circle how many in all\\. ?\\|?\\s*$",
+   "grades": "PK",
+   "number": "\\|\\s*[“\\\"]?(?:\\d+ and \\d+ make )?(\\d+)(?: \\([^)]*\\))?[.”\\s]",
+   "params": {
+    "q": "place",
+    "groups": 3,
+    "obj": [
+     "Count the (\\w+)",
+     1,
+     "str"
+    ],
+    "k": "n"
+   }
+  },
+  {
+   "type": "pw_all",
+   "match": "^Count each tray\\. Circle how many\\. ?\\|?\\s*$",
+   "grades": "PK",
+   "number": "\\|\\s*[“\\\"]?(?:\\d+ and \\d+ make )?(\\d+)(?: \\([^)]*\\))?[.”\\s]",
+   "params": {
+    "q": "tray",
+    "k": "n"
+   }
+  },
+  {
+   "type": "pw_all",
+   "match": "^Count the (flowers|shells|fish|apples|ducks|stars)\\. Circle how many in all\\. ?\\|?\\s*$",
+   "grades": "PK",
+   "number": "\\|\\s*[“\\\"]?(?:\\d+ and \\d+ make )?(\\d+)(?: \\([^)]*\\))?[.”\\s]",
+   "params": {
+    "q": "things",
+    "obj": [
+     "Count the (\\w+)",
+     1,
+     "str"
+    ],
+    "k": "n"
+   }
   }
  ]
 }
