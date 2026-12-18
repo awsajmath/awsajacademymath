@@ -1,5 +1,7 @@
 # times-table-array: the problems (L6 type 2)
 
+HELD BACK (go-live fix wave, 18 Dec): cpa_types.js HOLD set makes forProblem return null for these problems (1505 in the 18 Dec dump), so the card's own Make it / See it shows and no other template claims them. Remove 'times-table-array' from HOLD when its Write it (Tim's other session) lands. Plurals fixed meanwhile (1 row of 1 counter, 1 plate, 1 jump).
+
 633 problems in 29 lessons that teach times tables, arrays, multiply by n and divide by n facts (K, G1, G2, G3; Learn, I Do, We Do, You Do, Exit). The catalog counts 615 (K 13, G1 84, G2 231, G3 269, G4 4, G5 14, 52 of them Warm-up or Check). This list is by lesson, so it is a little wider: divide-by-n lessons are in (they are facts; L5 Q3 decides their story wording); doubling and halving (type doubles-halves) and the K and G1 add/subtract Related facts lessons are out. Warm-up and Check items and the odd G4/G5 problem are left for the hand pass. Slide numbers count from 1 (Title = 1). Made by the L6 thread from origin/main, 13 Dec.
 
 | lesson | slide | part | problem (guide Introduce line) |
