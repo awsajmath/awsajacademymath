@@ -117,6 +117,14 @@ module.exports = {
       return { answer: ans.map(H.fmt), score: [sz, cross] };
     },
 
+    rd_between(p, H) {
+      const m = /^([\d,]+) is between ([\d,]+) and \[\]\.$/.exec(p.frame), u = /^Find the next multiple of ([\d,]+)\.$/.exec(p.prompt);
+      H.ok(!!m && !!u, 'rd_between: the sentence and the unit');
+      const n = H.num(m[1]), a = H.num(m[2]), un = H.num(u[1]);
+      H.ok(a % un === 0 && a < n && n < a + un, 'rd_between: the multiple before the number');
+      return { answer: [H.fmt(a + un)], score: [String(un).length, String(n).length, n] };
+    },
+
     ml_plus(p, H) {
       const eqs = [...p.frame.matchAll(/([\d,]+) \+ ([\d,]+) = \[\]/g)];
       H.ok(eqs.length >= 1 && eqs.length <= 2, 'ml_plus: 1 or 2 sums');
@@ -143,6 +151,7 @@ module.exports = {
     pk_circlen: [{ q: 'last', obj: 'balls' }, { q: 'not', obj: 'apples' }, { q: 'last' }],
     pk_wordpair: [{}],
     ml_missing: [{ grades: 'K G1' }, { q: 'say', grades: 'K G1' }, { q: 'say', dir: 'less', grades: 'K G1' }, { dir: 'both', grades: 'K G1' }, { q: 'what', delta: 10, grades: 'G2' }],
+    rd_between: [{ grades: 'G3 G4 G5' }, { n: 2478, a: 2000, grades: 'G3 G4 G5' }, { n: 73, a: 70, grades: 'G3' }],
     ml_plus: [{ q: 'find' }, { q: 'find', m: 3, cross: 1 }, { q: 'two' }, { q: 'then', m: 3 }]
   }
 };

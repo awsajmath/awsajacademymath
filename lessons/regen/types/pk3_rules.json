@@ -739,6 +739,29 @@
     "q": "then",
     "m": 3
    }
+  },
+  {
+   "type": "rd_between",
+   "match": "^\\| ([\\d,]+) is between ([\\d,]+) and\\s*$",
+   "grades": "G3 G4 G5",
+   "number": "([\\d,]+) is between",
+   "nparam": "n",
+   "params": {
+    "a": [
+     "between ([\\d,]+) and",
+     1,
+     "int"
+    ]
+   }
+  },
+  {
+   "type": "pv_inwords",
+   "match": "^(?:(\\d+) is \\d tens and \\d ones\\. )?Write ([\\d,]+) in words\\.(?: Use the word bank\\.)?(?: \\[PIC\\])? \\|(?: \\[PIC\\])?(?: [a-z ,-]*(?:thousand|million),| \\d tens is [a-z]+\\. \\d ones is [a-z]+\\.)?\\s*$",
+   "grades": "G1 G2 G3 G4 G5",
+   "number": "Write ([\\d,]+) in words",
+   "params": {
+    "kind": "n"
+   }
   }
  ]
 }

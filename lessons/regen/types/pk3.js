@@ -323,5 +323,41 @@
       return { prompt: prompt, frame: frame, picture: '', ans: ans, join: ', ', steps: steps, mistake: fmt(n + v.d / 10) + ' = added to the wrong place.', meta: { n: n, max: n + Math.max(v.d, v.d2) } };
     }
   });
+
+  // ======================================================================== rd_between (73 is between 70 and [].)
+  // The rounding lessons' warm-up: the multiple of 10 (100, 1,000) just after the number. params.n the lesson's number,
+  // params.a the multiple before it (the unit comes from it: 70 -> 10, 200 -> 100, 2,000 -> 1,000).
+  var RB_TIERS = [{ u: 10, D: 2, small: 1 }, { u: 10, D: 2 }, { u: 10, D: 3 }, { u: 100, D: 3 }, { u: 100, D: 4 }, { u: 1000, D: 4 }, { u: 1000, D: 5 }, { u: 10000, D: 5 }, { u: 10000, D: 6 }];
+  var RB_MAX = { G2: 1000, G3: 100000, G4: 1000000, G5: 10000000 };
+  function rbUnit(n, a) { var best = 10; for (var u = 10; u <= 10000; u *= 10) if (a > 0 && a % u === 0 && a < n && n < a + u) best = u; return best; }
+  Regen.register('rd_between', {
+    label: 'Between two multiples: 73 is between 70 and []', grades: ['G3', 'G4', 'G5'], defaults: {},
+    tiers: function (P) { var mx = RB_MAX[P.grade] || 10000; return RB_TIERS.filter(function (t) { return Math.pow(10, t.D - 1) < mx; }); },
+    defaultTier: function (P, list) {
+      if (P.n == null || P.a == null) return 1;
+      var u = rbUnit(P.n, P.a), D = String(P.n).length;
+      for (var i = 0; i < list.length; i++) if (list[i].u === u && list[i].D === D && !list[i].small) return i;
+      return 1;
+    },
+    pick: function (r, t, P) {
+      var mx = RB_MAX[P.grade] || 10000;
+      for (var tries = 0; tries < 200; tries++) {
+        var n = t.small ? ri(r, 11, 49) : ri(r, t.D === 2 ? 51 : Math.pow(10, t.D - 1), Math.min(Math.pow(10, t.D) - 1, mx - 1));
+        if (n % t.u === 0) continue;
+        var a = n - n % t.u;
+        if (a === 0 || a + t.u > mx) continue;
+        return { n: n, a: a, u: t.u };
+      }
+      throw new Error('rd_between');
+    },
+    build: function (v) {
+      var b = v.a + v.u, uw = { 10: 'ten', 100: 'hundred', 1000: 'thousand', 10000: 'ten thousand' }[v.u], k = v.a / v.u;
+      var ps = { 10: 'tens', 100: 'hundreds', 1000: 'thousands', 10000: 'ten thousands' }[v.u];
+      return { prompt: 'Find the next multiple of ' + fmt(v.u) + '.', frame: fmt(v.n) + ' is between ' + fmt(v.a) + ' and [].', picture: '', ans: [fmt(b)],
+        steps: [{ text: fmt(v.n) + ' has ' + fmt(k) + ' ' + (k === 1 ? uw : ps) + ' and a bit more.', change: fmt(v.a) + ' and a bit', say: fmt(v.a) + ' is ' + fmt(k) + ' ' + (k === 1 ? uw : ps) + '.' },
+          { text: 'The next multiple is 1 ' + uw + ' more.', change: fmt(v.a) + ' + ' + fmt(v.u) + ' = ' + fmt(b), say: fmt(v.n) + ' is between ' + fmt(v.a) + ' and ' + fmt(b) + '.' }],
+        mistake: 'Writing ' + fmt(v.a + v.u / 10) + ': adding 1 to the wrong place.', meta: { n: v.n, max: b } };
+    }
+  });
   var PLACE_W = ['ones', 'tens', 'hundreds', 'thousands', 'ten thousands', 'hundred thousands', 'millions'];
 })(typeof window !== 'undefined' ? window : this);
