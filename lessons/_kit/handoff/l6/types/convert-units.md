@@ -1,6 +1,6 @@
 # convert-units: the problems (L6 type 16)
 
-262 problems in 81 lessons (G2 72, G3 25, G4 78, G5 87; quick 93, line 94, full 49, pill 26) (catalog estimate 366: it also counted the measure stories ("Sara uses 750 g. How much is left?"), compare and order ("Which is greater: 15 cm or 1.5 m?"), reading scales and intervals, best-unit questions, money (count-money owns riyals and dirhams) and time (time-durations owns minutes, hours, days); those are left out here or belong to other types). A problem can hold up to 4 conversions (290 in all): fact 70, big to small 116, small to big 41, mixed to small 17, small to mixed 12, fraction of a unit 7, make 1 whole unit 6, approximate 22.
+272 problems in 84 lessons (G2 73, G3 25, G4 87, G5 87; quick 94, line 102, full 50, pill 26; 18 Dec after the Fable fixes) (catalog estimate 366: it also counted the measure stories ("Sara uses 750 g. How much is left?"), compare and order ("Which is greater: 15 cm or 1.5 m?"), reading scales and intervals, best-unit questions, money (count-money owns riyals and dirhams) and time (time-durations owns minutes, hours, days); those are left out here or belong to other types). A problem can hold up to 4 conversions (290 in all): fact 70, big to small 116, small to big 41, mixed to small 17, small to mixed 12, fraction of a unit 7, make 1 whole unit 6, approximate 22, plus 8 card tables to complete (table) and 4 more plain conversions typed after the design check.
 - fact: "1 kg = g", "cm = 1 m", "There are meters in 1 kilometer.", "Find how many quarts are in 1 gallon." Make it: the real thing ("Put 100 g weights on a scale, 1 at a time, until it shows 1 kg. Count in 100s.", "Look at a foot ruler. Count the inch marks.", gallon, quart and pint jugs). See it: a bar for 1 big unit split into 10 parts of 100 (or 10) for metric, or parts of 1 small unit for customary ("Split it into parts of 1 inch each."; the number of parts is not said), "Count the grams in the whole bar: count in 100s."
 - b2s: "3 m = cm", "Convert 3 quarts to pints.", "Use the double number line. Find 4 cm in mm." Make it: that many meter sticks, 1 cm rods, 1 km cards, 1 kg bags, 1 L bottles, foot rulers, yardsticks or jugs, each labeled with its small units, counted with running totals (first 1 or 2 shown, the rest empty boxes). See it: a bar of N parts with "? cm" over it, counted along; a double number line when the card says "double number line"; a ratio table (× N on both sides, "Do the same to the other side: 16 × 2.") when the card says "table". G4-G5 metric decimals, numbers over 10, and the convert-metric lesson ("ladder") use the powers-of-10 place value chart: place value counters exchanged for ones 10, 100 or 1,000 times bigger (Make it), then the digits move ("Each digit moves 3 places to the left. Write 0 in each empty box.").
 - s2b: "700 cm = m", "6,000 g = kg". Make it: groups of 100 cm (or 1,000 g ...), each group is 1 m. See it: a double number line with 1 m over 100 cm ("Count in 100s below to 700. Count the jumps on top."), or the place value chart (G4-G5 metric) with "Divide by 1,000".
@@ -9,6 +9,7 @@
 - frac: "1/4 L = mL", "1 half of a liter = mL". A bar for 1,000 mL in 4 parts, "Find 1,000 ÷ 4. That is 1 part."
 - one: "750 mL + mL = 1 L", "400 g + g = 1 kg". Make it: pour 750 mL into a 1 L jug, add 100 mL cups (scale for kg, meter stick for cm). See it: a bar for 1 L = 1,000 mL with 750 mL shaded, count on to 1,000.
 - apx: "1 kg ≈ 2.2 lb. 3 kg is about lb", "15 miles ≈ km", "40 km ≈ miles". The card's facts: 1 inch ≈ 2.5 cm, 1 kg ≈ 2.2 lb, 5 miles ≈ 8 km (a fact in the problem's words wins: "1 mile ≈ 1.6 km"). Make it: a paper strip with both units, stepped along (folded in half for 2.5 miles). See it: a double number line stepped on to the number, or a ratio table (× k, ÷ 2) for more than 10 steps, halves, or when the card says "table".
+- table (added 18 Dec, Fable fault 7): "Complete the table." with the card's own two-row table (feet 1 2 3 4 over inches 12 24 _ _; yards 1 2 5 over feet 3 _ _), read from the card's picture. Make it: 1 foot ruler (1 kg bag ...) of F small units, "Add 1 more foot ruler each time. Count on 12 for each one." See it: our copy of the table, then "+1" over each step on top and "+12" under it: "Each step on top is 1 more foot. Add 12 inches each time. Fill each empty box." A blank after a jump is "Under 5: 3 × 5." (G4 customary length and weight; the G4 capacity tables are drawn in columns and stay untyped.)
 A second or later conversion on the same card gets one step ("Do the same for 3 km.", "Now 2,000 m = ☐ km. How many groups of 1,000 m?"). Quick (Warm-up, Check) shows one step of its own ("1 cm = 10 mm. Count in 10s 6 times."). The answer is never printed. Steps use the cards' own words: US spelling (meters, liters, kilometers, milliliters), the abbreviations m, cm, mm, km, g, kg, mL, L as the cards write them, customary units in full (feet, inches, pounds, ounces, cups, pints, quarts, gallons). Always open in Make it (full: true; G2-G3 K-3 rule, G4-G5 conversions DECIDED).
 Left out: stories (buys, uses, cuts, pours, left, total, in all, altogether, laps, how far, how long), compare and order (greater, less, longer, which, order, <, >), true or false and "says", explain, estimate, measure and read the scale or interval, perimeter and area, speed, recipes, money and time words, + and − (except "750 mL + mL = 1 L"), multiplication scaffolds that are not this conversion ("5 × 200 mL = mL"), whole numbers over 12 for big to small without the chart (customary "20 feet = inches"), small to big over 10 groups (customary "240 ounces = pounds"), an approximate conversion that asks for the fact itself ("5 miles ≈ km"), 1 mile = 5,280 feet and 1,760 yards facts, more than 4 conversions, any other number in the words, and K-G1. Slide numbers count from 1 (Title = 1). Made by the L6 thread on 18 Dec from the l6 branch.
 
@@ -72,6 +73,7 @@ Left out: stories (buys, uses, cuts, pours, left, total, in all, altogether, lap
 | g2-equivalent-masses-kilograms-and-grams | 22 | Extra Practice 3 ★ | line | one | ★ Complete. 400 g + g = 1 kg |
 | g2-equivalent-masses-kilograms-and-grams | 26 | Extra Practice 7 | line | frac | Complete. 1/2 kg = g 1/4 kg = g |
 | g2-measure-and-draw-accurately | 5 | Check 6 | quick | fact | 1 cm = mm |
+| g2-measure-and-estimate-in-inches-and-feet | 25 | Extra Practice 1 ★★★ | line | fact+b2s | ★★★ 1 foot is 12 inches. How many inches are 2 feet? 2 feet = |
 | g2-measure-capacity-and-volume-in-litres-and-millilitres | 2 | Warm-up 4 | quick | fact | Mass1 kg = g |
 | g2-measure-capacity-and-volume-in-litres-and-millilitres | 5 | Check 5 | quick | fact | 1 liter = milliliters |
 | g2-measure-capacity-and-volume-in-millilitres | 5 | Check 5 | quick | fact | 1 liter = milliliters |
@@ -118,6 +120,7 @@ Left out: stories (buys, uses, cuts, pours, left, total, in all, altogether, lap
 | g4-convert-between-metric-and-imperial-units | 5 | Check 7 | quick | fact | 1 foot = inches |
 | g4-convert-between-metric-and-imperial-units | 8 | I Do 1 | full | apx dnl | 1 inch ≈ 2.5 cm. Complete the double number line. 4 inches is about cm |
 | g4-convert-between-metric-and-imperial-units | 9 | I Do 2 | full | apx dnl | Use the fact: 1 kg ≈ 2.2 lb. Convert. 3 kg is about lb |
+| g4-convert-between-metric-and-imperial-units | 10 | I Do 3 | full | m2s | Omar is 4 feet 8 inches tall. Find Omar's height in inches. Use the fact: 1 foot = 12 inches. inches |
 | g4-convert-between-metric-and-imperial-units | 11 | We Do 1 | full | apx dnl | 1 inch ≈ 2.5 cm. Convert. 6 inches is about cm |
 | g4-convert-between-metric-and-imperial-units | 12 | We Do 2 | line | apx dnl | Use the fact: 1 kg ≈ 2.2 lb. Convert. 10 kg is about lb |
 | g4-convert-between-metric-and-imperial-units | 13 | We Do 3 | line | apx dnl | Go the other way. Convert cm to inches. 25 cm is about inches |
@@ -149,9 +152,16 @@ Left out: stories (buys, uses, cuts, pours, left, total, in all, altogether, lap
 | g4-customary-capacity-cups-pints-quarts-and-gallons | 20 | You Do 6 ★★★ | line | fact | ★★★ Find how many pints are in 1 gallon. |
 | g4-customary-capacity-cups-pints-quarts-and-gallons | 22 | Exit 1 | pill | b2s | Convert 6 quarts to pints. |
 | g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds | 5 | Check 7 | quick | fact | 1 foot = inches: 10, 12 or 100? |
-| g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds | 8 | I Do 1 | full | b2s table | Complete the table. 4 feet = inches |
+| g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds | 8 | I Do 1 | full | table | Complete the table. 4 feet = inches |
 | g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds | 9 | I Do 2 | full | b2s | Convert pounds to ounces. 2 pounds = ounces |
-| g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds | 10 | I Do 3 | full | b2s table | Complete the table. 5 yards = feet |
+| g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds | 10 | I Do 3 | full | table | Complete the table. 5 yards = feet |
+| g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds | 13 | We Do 3 | line | table | Complete the table. |
+| g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds | 15 | You Do 1 ★ | line | table | ★ Complete the table. |
+| g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds | 17 | You Do 3 ★ | line | table | ★ Complete the table. |
+| g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds | 18 | You Do 4 ★★ | line | table | ★★ Complete the table. |
+| g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds | 19 | You Do 5 ★★ | line | table | ★★ Complete the table. |
+| g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds | 24 | Extra Practice 2 ★★ | line | table | ★★ Complete the table. |
+| g4-divide-by-10-100-and-1000 | 23 | Extra Practice 1 ★★★ | line | s2b | ★★★ A rope is 900 cm long. 100 cm = 1 m. How long is it in m? m |
 | g4-draw-line-graphs | 2 | Warm-up 2 | quick | b2s | Measure3 km = m |
 | g4-estimate-capacity | 2 | Warm-up 2 | quick | b2s | Customary units3 gallons = quarts |
 | g4-estimate-capacity | 2 | Warm-up 3 | quick | b2s | Convert length2 km = m: 20, 200 or 2,000? |
@@ -169,6 +179,7 @@ Left out: stories (buys, uses, cuts, pours, left, total, in all, altogether, lap
 | g4-kilograms-and-kilometres | 21 | Extra Practice 1 ★ | line | b2s chart | ★ Convert. 15 km = m |
 | g4-kilograms-and-kilometres | 23 | Extra Practice 3 ★★ | line | s2m | ★★ Write 4,750 g in kg and g. 4,750 g = kg g |
 | g4-measurement-word-problems-distance-time-mass-money-and-capacity | 5 | Check 5 | quick | fact | 1 kg = g: 10, 100 or 1,000? |
+| g4-mental-strategies | 2 | Warm-up 3 | quick | fact | Measurement1 km = ? m: 10, 100 or 1,000? |
 | g4-millimetres-and-millilitres | 5 | Check 7 | quick | fact | 1 cm = mm |
 | g4-millimetres-and-millilitres | 8 | I Do 1 | full | b2s | Convert 3 L to milliliters. 3 L = mL |
 | g4-millimetres-and-millilitres | 9 | I Do 2 | full | s2b dnl | Convert 5,000 mm to meters. 5,000 mm = m |
