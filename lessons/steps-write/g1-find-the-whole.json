@@ -14,5 +14,295 @@
    "15 − 6 = 9."
   ],
   "answer": "15 − 6 = 9."
+ },
+ "pre-0": {
+  "goal": "We find: 1/2 of 8.",
+  "steps": [
+   "Draw a bar for 8 in 2 equal parts.",
+   "Share 8 into 2 equal parts: 4 in each part.",
+   "So 1/2 of 8 is 4."
+  ],
+  "why": "2 equal parts of 4 make 8.",
+  "say": [
+   "Share 8 into 2 parts.",
+   "4 in each part.",
+   "1/2 of 8 is 4."
+  ],
+  "answer": "1/2 of 8 is 4."
+ },
+ "ido-0": {
+  "goal": "We find: 1/4 of 8.",
+  "steps": [
+   "The whole is 8. It has 4 equal parts.",
+   "Draw a bar for 8 in 4 equal parts.",
+   "Share 8 into 4 equal parts: 2 in each part.",
+   "So each part is 2. 1/4 of 8 = 2."
+  ],
+  "why": "4 equal parts of 2 make 8.",
+  "say": [
+   "Share 8 into 4 parts.",
+   "2 in each part.",
+   "1/4 of 8 is 2."
+  ],
+  "answer": "Each part is 2. 1/4 of 8 = 2."
+ },
+ "ido-1": {
+  "goal": "We find: how many candies there were.",
+  "steps": [
+   "Ron eats 4. That is 1 part, not the whole.",
+   "Draw a bar in 3 equal parts. 1 part is 4.",
+   "Each part is 4. Write 4 in every part.",
+   "Count all 3 parts: 4, 8, 12.",
+   "So there were 12 candies. 1/3 of 12 = 4."
+  ],
+  "why": "Check: 12 ÷ 3 = 4.",
+  "say": [
+   "1 part is 4.",
+   "3 parts make the whole.",
+   "The whole is 12."
+  ],
+  "answer": "There were 12 candies. 1/3 of 12 = 4."
+ },
+ "ido-2": {
+  "goal": "We find: the whole when 1/4 is 5.",
+  "steps": [
+   "Draw a bar in 4 equal parts. 1 part is 5.",
+   "Each part is 5. Write 5 in every part.",
+   "Count all 4 parts: 5, 10, 15, 20.",
+   "So the whole is 20."
+  ],
+  "why": "Check: 20 ÷ 4 = 5.",
+  "say": [
+   "1 part is 5.",
+   "4 parts make the whole.",
+   "The whole is 20."
+  ],
+  "answer": "The whole is 20."
+ },
+ "wedo-0": {
+  "goal": "We find: the whole when 1/2 is 3.",
+  "steps": [
+   "Draw a bar in 2 equal parts. 1 part is 3.",
+   "Each part is 3. Write 3 in every part.",
+   "Both parts: 3 + 3 = 6.",
+   "So the whole is 6."
+  ],
+  "why": "Check: 6 ÷ 2 = 3.",
+  "say": [
+   "1 part is 3.",
+   "2 parts make the whole.",
+   "The whole is 6."
+  ],
+  "answer": "The whole is 6."
+ },
+ "wedo-1": {
+  "goal": "We find: the whole when 1/4 is 2.",
+  "steps": [
+   "Draw a bar in 4 equal parts. 1 part is 2.",
+   "Each part is 2. Write 2 in every part.",
+   "Count all 4 parts: 2, 4, 6, 8.",
+   "So the whole is 8."
+  ],
+  "why": "Check: 8 ÷ 4 = 2.",
+  "say": [
+   "1 part is 2.",
+   "4 parts make the whole.",
+   "The whole is 8."
+  ],
+  "answer": "The whole is 8."
+ },
+ "wedo-2": {
+  "goal": "We decide: is Tiny right that the whole is 4?",
+  "steps": [
+   "Is 8 a part or the whole? 8 is 1 part.",
+   "Draw a bar in 2 equal parts. Write 8 in each part.",
+   "Both parts: 8 + 8 = 16.",
+   "So circle No. The whole is 16."
+  ],
+  "why": "8 is half, so the whole is 2 halves: 8 + 8 = 16. 4 is half of 8, not the whole.",
+  "say": [
+   "8 is 1 part.",
+   "8 + 8 = 16.",
+   "The whole is 16."
+  ],
+  "answer": "No. The whole is 16."
+ },
+ "wedo-3": {
+  "goal": "We find: the whole when 1/3 is 2.",
+  "steps": [
+   "Draw a bar in 3 equal parts. 1 part is 2.",
+   "Each part is 2. Write 2 in every part.",
+   "Count all 3 parts: 2, 4, 6.",
+   "So the whole is 6."
+  ],
+  "why": "Check: 6 ÷ 3 = 2.",
+  "say": [
+   "1 part is 2.",
+   "3 parts make the whole.",
+   "The whole is 6."
+  ],
+  "answer": "The whole is 6."
+ },
+ "youdo-0": {
+  "goal": "We find: the whole when 1/2 is 4.",
+  "steps": [
+   "Draw a bar in 2 equal parts. 1 part is 4.",
+   "Each part is 4. Write 4 in every part.",
+   "Both parts: 4 + 4 = 8.",
+   "So the whole is 8."
+  ],
+  "why": "Check: 8 ÷ 2 = 4.",
+  "say": [
+   "1 part is 4.",
+   "2 parts make the whole.",
+   "The whole is 8."
+  ],
+  "answer": "The whole is 8."
+ },
+ "youdo-3": {
+  "goal": "We find: the whole when 1/2 is 5.",
+  "steps": [
+   "Draw a bar in 2 equal parts. 1 part is 5.",
+   "Each part is 5. Write 5 in every part.",
+   "Both parts: 5 + 5 = 10.",
+   "So the whole is 10."
+  ],
+  "why": "Check: 10 ÷ 2 = 5.",
+  "say": [
+   "1 part is 5.",
+   "2 parts make the whole.",
+   "The whole is 10."
+  ],
+  "answer": "The whole is 10."
+ },
+ "youdo-6": {
+  "goal": "We find: the length of the ribbon.",
+  "steps": [
+   "Draw a bar in 3 equal parts. 1 part is 3 cm.",
+   "Each part is 3. Write 3 in every part.",
+   "Count all 3 parts: 3, 6, 9.",
+   "So the ribbon is 9 cm."
+  ],
+  "why": "Check: 9 ÷ 3 = 3.",
+  "say": [
+   "1 part is 3.",
+   "3 parts make the whole.",
+   "The whole is 9."
+  ],
+  "answer": "The ribbon is 9 cm."
+ },
+ "exit-0": {
+  "goal": "We find: the whole when 1/3 is 5.",
+  "steps": [
+   "Draw a bar in 3 equal parts. 1 part is 5.",
+   "Each part is 5. Write 5 in every part.",
+   "Count all 3 parts: 5, 10, 15.",
+   "So the whole is 15."
+  ],
+  "why": "Check: 15 ÷ 3 = 5.",
+  "say": [
+   "1 part is 5.",
+   "3 parts make the whole.",
+   "The whole is 15."
+  ],
+  "answer": "The whole is 15.",
+  "note": "Exit answer key is empty; 15 is from the guide."
+ },
+ "youdo-1": {
+  "goal": "We find: the whole when 1/3 is 3.",
+  "steps": [
+   "Draw a bar in 3 equal parts. 1 part is 3.",
+   "Each part is 3. Write 3 in every part.",
+   "Count all 3 parts: 3, 6, 9.",
+   "So the whole is 9."
+  ],
+  "why": "Check: 9 ÷ 3 = 3.",
+  "say": [
+   "1 part is 3.",
+   "3 parts make the whole.",
+   "The whole is 9."
+  ],
+  "answer": "The whole is 9."
+ },
+ "youdo-2": {
+  "goal": "We find: the whole when 1/4 is 1.",
+  "steps": [
+   "Draw a bar in 4 equal parts. 1 part is 1.",
+   "Each part is 1. Write 1 in every part.",
+   "Count all 4 parts: 1, 2, 3, 4.",
+   "So the whole is 4."
+  ],
+  "why": "Check: 4 ÷ 4 = 1.",
+  "say": [
+   "1 part is 1.",
+   "4 parts make the whole.",
+   "The whole is 4."
+  ],
+  "answer": "The whole is 4."
+ },
+ "youdo-4": {
+  "goal": "We find: the whole when 1/3 is 6.",
+  "steps": [
+   "Draw a bar in 3 equal parts. 1 part is 6.",
+   "Each part is 6. Write 6 in every part.",
+   "Count all 3 parts: 6, 12, 18.",
+   "So the whole is 18."
+  ],
+  "why": "Check: 18 ÷ 3 = 6.",
+  "say": [
+   "1 part is 6.",
+   "3 parts make the whole.",
+   "The whole is 18."
+  ],
+  "answer": "The whole is 18."
+ },
+ "youdo-7": {
+  "goal": "We find: each whole, and the greater whole.",
+  "steps": [
+   "1/2 of the whole is 7. Both parts: 7 + 7 = 14.",
+   "1/4 of the whole is 3. All 4 parts: 3, 6, 9, 12.",
+   "14 is greater than 12.",
+   "So the wholes are 14 and 12. Circle 14."
+  ],
+  "why": "2 parts of 7 make 14, and 4 parts of 3 make 12.",
+  "say": [
+   "2 parts of 7 is 14.",
+   "4 parts of 3 is 12.",
+   "14 is greater."
+  ],
+  "answer": "The wholes are 14 and 12. 14 is greater."
+ },
+ "exit-1": {
+  "goal": "We find: the length of the race.",
+  "steps": [
+   "Kay runs 10 m. That is 1 part.",
+   "Draw a bar in 2 equal parts. 1 part is 10 m.",
+   "Each part is 10. Write 10 in every part.",
+   "Both parts: 10 + 10 = 20.",
+   "So the race is 20 m."
+  ],
+  "why": "Check: 20 ÷ 2 = 10.",
+  "say": [
+   "1 part is 10.",
+   "2 parts make the whole.",
+   "The whole is 20."
+  ],
+  "answer": "The race is 20 m."
+ },
+ "youdo-5": {
+  "goal": "We find: the whole when 1/4 is 3.",
+  "steps": [
+   "Draw a bar in 4 equal parts. 1 part is 3.",
+   "Each part is 3. Write 3 in every part.",
+   "Count all 4 parts: 3, 6, 9, 12.",
+   "So the whole is 12."
+  ],
+  "why": "Check: 12 ÷ 4 = 3.",
+  "say": [
+   "1 part is 3.",
+   "4 parts make the whole.",
+   "The whole is 12."
+  ],
+  "answer": "The whole is 12."
  }
 }

@@ -1,0 +1,17 @@
+{
+ "pre-2": {
+  "goal": "We find: half of 42.",
+  "steps": [
+   "Draw a bar for 42 in 2 equal parts.",
+   "Half is 1 part. Find 42 ÷ 2 = 21.",
+   "So half of 42 = 21."
+  ],
+  "why": "Half of 40 is 20 and half of 2 is 1: 21.",
+  "say": [
+   "Half is 1 part.",
+   "42 ÷ 2 = 21.",
+   "Half of 42 is 21."
+  ],
+  "answer": "Half of 42 = 21."
+ }
+}

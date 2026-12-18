@@ -30,5 +30,20 @@
    "10 and 2 is 12."
   ],
   "answer": "6 + 6 = 12."
+ },
+ "youdo-2": {
+  "goal": "We find: half of 6.",
+  "steps": [
+   "Draw a bar for 6 in 2 equal parts.",
+   "Half is 1 part. Find 6 ÷ 2 = 3.",
+   "So half of 6 = 3. Draw 3 counters in each box."
+  ],
+  "why": "2 equal parts of 3 make 6.",
+  "say": [
+   "Half is 1 part.",
+   "6 ÷ 2 = 3.",
+   "Half of 6 is 3."
+  ],
+  "answer": "Half of 6 = 3."
  }
 }

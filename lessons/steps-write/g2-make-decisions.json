@@ -14,5 +14,20 @@
    "10 and 5 is 15."
   ],
   "answer": "7 + 8 = 15."
+ },
+ "warm-1": {
+  "goal": "We find: half of 18.",
+  "steps": [
+   "Draw a bar for 18 in 2 equal parts.",
+   "Half is 1 part. Find 18 ÷ 2 = 9.",
+   "So half of 18 = 9."
+  ],
+  "why": "2 equal parts of 9 make 18.",
+  "say": [
+   "Half is 1 part.",
+   "18 ÷ 2 = 9.",
+   "Half of 18 is 9."
+  ],
+  "answer": "Half of 18 = 9."
  }
 }

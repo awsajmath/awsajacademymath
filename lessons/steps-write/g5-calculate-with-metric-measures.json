@@ -1,0 +1,17 @@
+{
+ "warm-2": {
+  "goal": "We find: 1 fourth of 1,000.",
+  "steps": [
+   "Draw a bar for 1,000 in 4 equal parts.",
+   "1 fourth is 1 part. Find 1,000 ÷ 4 = 250.",
+   "So 1 fourth of 1,000 = 250."
+  ],
+  "why": "4 equal parts of 250 make 1,000.",
+  "say": [
+   "1 fourth is 1 part.",
+   "1,000 ÷ 4 = 250.",
+   "1 fourth of 1,000 is 250."
+  ],
+  "answer": "1 fourth of 1,000 = 250."
+ }
+}

@@ -1,0 +1,284 @@
+{
+ "ido-0": {
+  "goal": "We find: how many balloons are green.",
+  "steps": [
+   "Draw a bar for 15 in 5 equal parts.",
+   "Find 1 part: 15 ÷ 5 = 3.",
+   "3/5 are red: shade 3 parts. The rest is 2 parts.",
+   "Green is 2 parts: 3 + 3 = 6.",
+   "So 6 balloons are green."
+  ],
+  "why": "5 parts of 3 make 15; 3 parts are red, so 2 parts, 6 balloons, are green.",
+  "say": [
+   "1 part: 15 ÷ 5 = 3.",
+   "The rest is 2 parts.",
+   "6 balloons are green."
+  ],
+  "answer": "6 balloons are green."
+ },
+ "ido-1": {
+  "goal": "We find: how far Alex has left to run.",
+  "steps": [
+   "Draw a bar for 10 km in 5 equal parts.",
+   "Find 1 part: 10 ÷ 5 = 2 km.",
+   "Alex has run 4 parts. 1 part is left.",
+   "So Alex has 2 km left."
+  ],
+  "why": "5 parts of 2 km make 10 km; 4 parts are run, so 1 part, 2 km, is left.",
+  "say": [
+   "1 part: 10 ÷ 5 = 2.",
+   "1 part is left.",
+   "2 km are left."
+  ],
+  "answer": "Alex has 2 km left."
+ },
+ "ido-2": {
+  "goal": "We find: how much money Sam had.",
+  "steps": [
+   "Draw a bar in 3 equal parts. Sam spends 1 part.",
+   "40 riyals is the other 2 parts.",
+   "Find 1 part: 40 ÷ 2 = 20.",
+   "All 3 parts: 3 × 20 = 60.",
+   "So Sam had 60 riyals."
+  ],
+  "why": "Check: 60 ÷ 3 = 20 spent, and 60 − 20 = 40 left.",
+  "say": [
+   "40 riyals is 2 parts.",
+   "1 part is 20 riyals.",
+   "Sam had 60 riyals."
+  ],
+  "answer": "Sam had 60 riyals."
+ },
+ "wedo-0": {
+  "goal": "We find: how many children do not have a brother or sister.",
+  "steps": [
+   "Draw a bar for 32 in 8 equal parts.",
+   "Find 1 part: 32 ÷ 8 = 4.",
+   "7/8 have one: 7 parts. 1 part is left.",
+   "So 4 children do not."
+  ],
+  "why": "8 parts of 4 make 32; 7 parts have one, so 1 part, 4 children, do not.",
+  "say": [
+   "1 part: 32 ÷ 8 = 4.",
+   "1 part does not.",
+   "4 children do not."
+  ],
+  "answer": "4 children do not."
+ },
+ "wedo-1": {
+  "goal": "We decide: is 4/5 of 20 the same as 20 − 1/5 of 20?",
+  "steps": [
+   "1 part: 20 ÷ 5 = 4. So 1/5 of 20 is 4.",
+   "4/5 of 20 is 4 parts: 4 + 4 + 4 + 4 = 16.",
+   "20 − 1/5 of 20 is 20 − 4 = 16.",
+   "Both sides are 16.",
+   "So circle True."
+  ],
+  "why": "4/5 is the whole bar take away 1/5, so both sides are 16.",
+  "say": [
+   "4/5 of 20 is 16.",
+   "20 − 4 = 16.",
+   "It is true."
+  ],
+  "answer": "True. Both sides are 16."
+ },
+ "wedo-2": {
+  "goal": "We find: the fraction that chose juice.",
+  "steps": [
+   "Add all the votes: 2 + 6 + 3 = 11.",
+   "11 is the whole: the bottom number.",
+   "3 chose juice: the top number.",
+   "So 3/11 chose juice."
+  ],
+  "why": "3 of the 11 votes were for juice.",
+  "say": [
+   "11 votes in all.",
+   "3 chose juice.",
+   "3/11 chose juice."
+  ],
+  "answer": "3/11 chose juice."
+ },
+ "wedo-3": {
+  "goal": "We find: how much each child gets.",
+  "steps": [
+   "Shared equally between 2 is half.",
+   "Split 170 into 100 and 70.",
+   "Half of 100 is 50. Half of 70 is 35.",
+   "50 + 35 = 85.",
+   "So each child gets 85 riyals."
+  ],
+  "why": "85 + 85 = 170, so 2 equal shares are 85 riyals each.",
+  "say": [
+   "Half of 100 is 50.",
+   "Half of 70 is 35.",
+   "Each gets 85 riyals."
+  ],
+  "answer": "Each child gets 85 riyals."
+ },
+ "youdo-0": {
+  "goal": "We find: how many dates are left.",
+  "steps": [
+   "Draw a bar for 12 in 4 equal parts.",
+   "Find 1 part: 12 ÷ 4 = 3.",
+   "1 part is eaten. 3 parts are left.",
+   "3 parts: 3 + 3 + 3 = 9.",
+   "So 9 dates are left."
+  ],
+  "why": "3 dates are eaten and 12 − 3 = 9 are left.",
+  "say": [
+   "1 part: 12 ÷ 4 = 3.",
+   "3 parts are left.",
+   "9 dates are left."
+  ],
+  "answer": "9 dates are left."
+ },
+ "youdo-3": {
+  "goal": "We find: how many cakes are plain.",
+  "steps": [
+   "Draw a bar for 18 in 3 equal parts.",
+   "Find 1 part: 18 ÷ 3 = 6.",
+   "2 parts have icing. 1 part is plain.",
+   "So 6 cakes are plain."
+  ],
+  "why": "3 parts of 6 make 18; 1 part, 6 cakes, is plain.",
+  "say": [
+   "1 part: 18 ÷ 3 = 6.",
+   "1 part is plain.",
+   "6 cakes are plain."
+  ],
+  "answer": "6 cakes are plain."
+ },
+ "youdo-6": {
+  "goal": "We find: how many candies Eva has now.",
+  "steps": [
+   "1/4 of 24: 24 ÷ 4 = 6. Eva eats 6.",
+   "24 − 6 = 18 are left.",
+   "Draw a new bar for 18 in 3 parts: 18 ÷ 3 = 6 to Mo.",
+   "18 − 6 = 12.",
+   "So Eva has 12 candies now."
+  ],
+  "why": "Eva eats 6 and gives Mo 6: 24 − 6 − 6 = 12.",
+  "say": [
+   "She eats 6.",
+   "She gives Mo 6.",
+   "She has 12 now."
+  ],
+  "answer": "Eva has 12 candies now."
+ },
+ "exit-0": {
+  "goal": "We find: how many cakes are plain.",
+  "steps": [
+   "Draw a bar for 15 in 5 equal parts.",
+   "Find 1 part: 15 ÷ 5 = 3.",
+   "2 parts have icing. 3 parts are plain.",
+   "3 parts: 3 + 3 + 3 = 9.",
+   "So 9 cakes are plain."
+  ],
+  "why": "2 parts, 6 cakes, have icing, and 15 − 6 = 9 are plain.",
+  "say": [
+   "1 part: 15 ÷ 5 = 3.",
+   "3 parts are plain.",
+   "9 cakes are plain."
+  ],
+  "answer": "9 cakes are plain.",
+  "note": "Exit answer key and guide are empty; 9 is worked out (15 ÷ 5 = 3, 3 plain parts)."
+ },
+ "youdo-1": {
+  "goal": "We find: how far Noor has left to walk.",
+  "steps": [
+   "Draw a bar for 20 km in 4 equal parts.",
+   "Find 1 part: 20 ÷ 4 = 5 km.",
+   "Noor has walked 3 parts. 1 part is left.",
+   "So Noor has 5 km left."
+  ],
+  "why": "4 parts of 5 km make 20 km; 1 part is left.",
+  "say": [
+   "1 part: 20 ÷ 4 = 5.",
+   "1 part is left.",
+   "5 km are left."
+  ],
+  "answer": "Noor has 5 km left."
+ },
+ "youdo-4": {
+  "goal": "We decide: true or false for each one.",
+  "steps": [
+   "3/4 of 8 is 6. 1/4 of 8 is 2. 6 + 2 = 8. True.",
+   "1/3 of 9 is 3. 2/3 of 9 is 6. 3 + 6 = 9. False.",
+   "So the first is True. The second is False."
+  ],
+  "why": "The parts of a whole add to the whole: 8 and 9.",
+  "say": [
+   "6 + 2 = 8: true.",
+   "3 + 6 = 9, not 6.",
+   "The second is false."
+  ],
+  "answer": "The first is True (6 + 2 = 8). The second is False (3 + 6 = 9)."
+ },
+ "youdo-7": {
+  "goal": "We find: why 2/5 of 20 and 3/5 of 20 add to 20.",
+  "steps": [
+   "1 part: 20 ÷ 5 = 4. 2/5 of 20 is 4 + 4 = 8.",
+   "3/5 of 20 is 4 + 4 + 4 = 12.",
+   "2 fifths + 3 fifths = 5 fifths: the whole bar.",
+   "So 8 + 12 = 20. 2 fifths + 3 fifths = 5 fifths, the whole."
+  ],
+  "why": "5 fifths is the whole bar, so the 2 parts make all of 20.",
+  "say": [
+   "2 fifths is 8.",
+   "3 fifths is 12.",
+   "5 fifths is the whole."
+  ],
+  "answer": "8 + 12 = 20. 2 fifths + 3 fifths = 5 fifths, the whole."
+ },
+ "exit-1": {
+  "goal": "We find: how much money Sam had.",
+  "steps": [
+   "Draw a bar in 3 equal parts. Sam spends 1 part.",
+   "8 riyals is the other 2 parts.",
+   "Find 1 part: 8 ÷ 2 = 4.",
+   "All 3 parts: 3 × 4 = 12.",
+   "So Sam had 12 riyals."
+  ],
+  "why": "Check: 12 ÷ 3 = 4 spent, and 12 − 4 = 8 left.",
+  "say": [
+   "8 riyals is 2 parts.",
+   "1 part is 4 riyals.",
+   "Sam had 12 riyals."
+  ],
+  "answer": "Sam had 12 riyals."
+ },
+ "youdo-5": {
+  "goal": "We find: how much money Ali had.",
+  "steps": [
+   "Draw a bar in 4 equal parts. Ali spends 1 part.",
+   "30 riyals is the other 3 parts.",
+   "Find 1 part: 30 ÷ 3 = 10.",
+   "All 4 parts: 4 × 10 = 40.",
+   "So circle a) 40."
+  ],
+  "why": "Check: 40 ÷ 4 = 10 spent, and 40 − 10 = 30 left.",
+  "say": [
+   "30 riyals is 3 parts.",
+   "1 part is 10 riyals.",
+   "Ali had 40 riyals."
+  ],
+  "answer": "Ali had a) 40 riyals."
+ },
+ "youdo-2": {
+  "goal": "We find: 3/5 of 10 + 1/5 of 10.",
+  "steps": [
+   "Draw a bar for 10 in 5 equal parts.",
+   "Find 1 part: 10 ÷ 5 = 2.",
+   "3/5 is 3 parts: 6. 1/5 is 1 part: 2.",
+   "Add: 6 + 2 = 8.",
+   "So 3/5 of 10 + 1/5 of 10 = 8."
+  ],
+  "why": "3 fifths and 1 fifth make 4 fifths: 4 parts of 2 is 8.",
+  "say": [
+   "1 part is 2.",
+   "3 parts is 6.",
+   "6 + 2 = 8."
+  ],
+  "answer": "3/5 of 10 + 1/5 of 10 = 8."
+ }
+}

@@ -1,0 +1,299 @@
+{
+ "warm-3": {
+  "goal": "We find: half of 36.",
+  "steps": [
+   "Draw a bar for 36 in 2 equal parts.",
+   "Half is 1 part. Find 36 ÷ 2 = 18.",
+   "So half of 36 = 18."
+  ],
+  "why": "2 equal parts of 18 make 36.",
+  "say": [
+   "Half is 1 part.",
+   "36 ÷ 2 = 18.",
+   "Half of 36 is 18."
+  ],
+  "answer": "Half of 36 = 18."
+ },
+ "ido-0": {
+  "goal": "We find: 10% of 60.",
+  "steps": [
+   "Draw a bar for 60 in 10 equal parts.",
+   "10% is 1 part. Find 60 ÷ 10 = 6.",
+   "So 10% of 60 = 6."
+  ],
+  "why": "10 equal parts of 6 make 60.",
+  "say": [
+   "10% is 1 part.",
+   "60 ÷ 10 = 6.",
+   "10% of 60 is 6."
+  ],
+  "answer": "10% of 60 = 6."
+ },
+ "ido-1": {
+  "goal": "We find: 40% of 50.",
+  "steps": [
+   "Draw a bar for 50 in 10 equal parts. Each part is 10%.",
+   "Find 1 part: 50 ÷ 10 = 5.",
+   "40% is 4 parts: 4 × 5 = 20.",
+   "So 40% of 50 = 20."
+  ],
+  "why": "1 part is 5, and 40% is 4 parts: 4 × 5 = 20.",
+  "say": [
+   "1 part: 50 ÷ 10 = 5.",
+   "4 parts: 4 × 5 = 20.",
+   "40% of 50 is 20."
+  ],
+  "answer": "40% of 50 = 20."
+ },
+ "ido-2": {
+  "goal": "We find: 25% of 80.",
+  "steps": [
+   "Draw a bar for 80 in 4 equal parts.",
+   "25% is 1 part. Find 80 ÷ 4 = 20.",
+   "So 25% of 80 = 20."
+  ],
+  "why": "4 equal parts of 20 make 80.",
+  "say": [
+   "25% is 1 part.",
+   "80 ÷ 4 = 20.",
+   "25% of 80 is 20."
+  ],
+  "answer": "25% of 80 = 20."
+ },
+ "wedo-0": {
+  "goal": "We find: 20% of 70.",
+  "steps": [
+   "Draw a bar for 70 in 5 equal parts.",
+   "20% is 1 part. Find 70 ÷ 5 = 14.",
+   "So 20% of 70 = 14."
+  ],
+  "why": "5 equal parts of 14 make 70.",
+  "say": [
+   "20% is 1 part.",
+   "70 ÷ 5 = 14.",
+   "20% of 70 is 14."
+  ],
+  "answer": "20% of 70 = 14."
+ },
+ "wedo-1": {
+  "goal": "We find: 60% of 40.",
+  "steps": [
+   "Draw a bar for 40 in 10 equal parts. Each part is 10%.",
+   "Find 1 part: 40 ÷ 10 = 4.",
+   "60% is 6 parts: 6 × 4 = 24.",
+   "So 60% of 40 = 24."
+  ],
+  "why": "1 part is 4, and 60% is 6 parts: 6 × 4 = 24.",
+  "say": [
+   "1 part: 40 ÷ 10 = 4.",
+   "6 parts: 6 × 4 = 24.",
+   "60% of 40 is 24."
+  ],
+  "answer": "60% of 40 = 24."
+ },
+ "wedo-2": {
+  "goal": "We find: 90% of 200.",
+  "steps": [
+   "Draw a bar for 200 in 10 equal parts. Each part is 10%.",
+   "Find 1 part: 200 ÷ 10 = 20.",
+   "90% is 9 parts: 9 × 20 = 180.",
+   "So 90% of 200 = 180."
+  ],
+  "why": "1 part is 20, and 90% is 9 parts: 9 × 20 = 180.",
+  "say": [
+   "1 part: 200 ÷ 10 = 20.",
+   "9 parts: 9 × 20 = 180.",
+   "90% of 200 is 180."
+  ],
+  "answer": "90% of 200 = 180."
+ },
+ "wedo-3": {
+  "goal": "We find: 25% of 36.",
+  "steps": [
+   "Draw a bar for 36 in 4 equal parts.",
+   "25% is 1 part. Find 36 ÷ 4 = 9.",
+   "So 25% of 36 = 9."
+  ],
+  "why": "4 equal parts of 9 make 36.",
+  "say": [
+   "25% is 1 part.",
+   "36 ÷ 4 = 9.",
+   "25% of 36 is 9."
+  ],
+  "answer": "25% of 36 = 9."
+ },
+ "youdo-0": {
+  "goal": "We find: 10% of 90.",
+  "steps": [
+   "Draw a bar for 90 in 10 equal parts.",
+   "10% is 1 part. Find 90 ÷ 10 = 9.",
+   "So 10% of 90 = 9."
+  ],
+  "why": "10 equal parts of 9 make 90.",
+  "say": [
+   "10% is 1 part.",
+   "90 ÷ 10 = 9.",
+   "10% of 90 is 9."
+  ],
+  "answer": "10% of 90 = 9."
+ },
+ "youdo-3": {
+  "goal": "We find: 75% of 60.",
+  "steps": [
+   "Draw a bar for 60 in 4 equal parts. Each part is 25%.",
+   "Find 1 part: 60 ÷ 4 = 15.",
+   "75% is 3 parts: 3 × 15 = 45.",
+   "So 75% of 60 = 45."
+  ],
+  "why": "1 part is 15, and 75% is 3 parts: 3 × 15 = 45.",
+  "say": [
+   "1 part: 60 ÷ 4 = 15.",
+   "3 parts: 3 × 15 = 45.",
+   "75% of 60 is 45."
+  ],
+  "answer": "75% of 60 = 45."
+ },
+ "youdo-6": {
+  "goal": "We find: how many riyals off, 20% of QR 60.",
+  "steps": [
+   "Draw a bar for 60 in 5 equal parts.",
+   "20% is 1 part. Find 60 ÷ 5 = 12.",
+   "So 20% of QR 60 = QR 12."
+  ],
+  "why": "5 equal parts of 12 make 60.",
+  "say": [
+   "20% is 1 part.",
+   "60 ÷ 5 = 12.",
+   "20% of 60 is 12."
+  ],
+  "answer": "20% of QR 60 = QR 12."
+ },
+ "exit-0": {
+  "goal": "We find: 30% of 90.",
+  "steps": [
+   "Draw a bar for 90 in 10 equal parts. Each part is 10%.",
+   "Find 1 part: 90 ÷ 10 = 9.",
+   "30% is 3 parts: 3 × 9 = 27.",
+   "So 30% of 90 = 27."
+  ],
+  "why": "1 part is 9, and 30% is 3 parts: 3 × 9 = 27.",
+  "say": [
+   "1 part: 90 ÷ 10 = 9.",
+   "3 parts: 3 × 9 = 27.",
+   "30% of 90 is 27."
+  ],
+  "answer": "30% of 90 = 27.",
+  "note": "Exit answer key is empty; 27 is from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: 25% of 60.",
+  "steps": [
+   "Draw a bar for 60 in 4 equal parts.",
+   "25% is 1 part. Find 60 ÷ 4 = 15.",
+   "So 25% of 60 = 15."
+  ],
+  "why": "4 equal parts of 15 make 60.",
+  "say": [
+   "25% is 1 part.",
+   "60 ÷ 4 = 15.",
+   "25% of 60 is 15."
+  ],
+  "answer": "25% of 60 = 15.",
+  "note": "Exit answer key is empty; 15 is from the guide."
+ },
+ "youdo-1": {
+  "goal": "We find: 30% of 50.",
+  "steps": [
+   "Draw a bar for 50 in 10 equal parts. Each part is 10%.",
+   "Find 1 part: 50 ÷ 10 = 5.",
+   "30% is 3 parts: 3 × 5 = 15.",
+   "So 30% of 50 = 15."
+  ],
+  "why": "1 part is 5, and 30% is 3 parts: 3 × 5 = 15.",
+  "say": [
+   "1 part: 50 ÷ 10 = 5.",
+   "3 parts: 3 × 5 = 15.",
+   "30% of 50 is 15."
+  ],
+  "answer": "30% of 50 = 15."
+ },
+ "youdo-2": {
+  "goal": "We find: 20% of 120.",
+  "steps": [
+   "Draw a bar for 120 in 5 equal parts.",
+   "20% is 1 part. Find 120 ÷ 5 = 24.",
+   "So 20% of 120 = 24."
+  ],
+  "why": "5 equal parts of 24 make 120.",
+  "say": [
+   "20% is 1 part.",
+   "120 ÷ 5 = 24.",
+   "20% of 120 is 24."
+  ],
+  "answer": "20% of 120 = 24."
+ },
+ "youdo-4": {
+  "goal": "We find: 70% of 120.",
+  "steps": [
+   "Draw a bar for 120 in 10 equal parts. Each part is 10%.",
+   "Find 1 part: 120 ÷ 10 = 12.",
+   "70% is 7 parts: 7 × 12 = 84.",
+   "So 70% of 120 = 84."
+  ],
+  "why": "1 part is 12, and 70% is 7 parts: 7 × 12 = 84.",
+  "say": [
+   "1 part: 120 ÷ 10 = 12.",
+   "7 parts: 7 × 12 = 84.",
+   "70% of 120 is 84."
+  ],
+  "answer": "70% of 120 = 84."
+ },
+ "youdo-5": {
+  "goal": "We find: 80% of 350.",
+  "steps": [
+   "Draw a bar for 350 in 10 equal parts. Each part is 10%.",
+   "Find 1 part: 350 ÷ 10 = 35.",
+   "80% is 8 parts: 8 × 35 = 280.",
+   "So 80% of 350 = 280."
+  ],
+  "why": "1 part is 35, and 80% is 8 parts: 8 × 35 = 280.",
+  "say": [
+   "1 part: 350 ÷ 10 = 35.",
+   "8 parts: 8 × 35 = 280.",
+   "80% of 350 is 280."
+  ],
+  "answer": "80% of 350 = 280."
+ },
+ "youdo-7": {
+  "goal": "We find: how many students walk, 75% of 40.",
+  "steps": [
+   "Draw a bar for 40 in 4 equal parts. Each part is 25%.",
+   "Find 1 part: 40 ÷ 4 = 10.",
+   "75% is 3 parts: 3 × 10 = 30.",
+   "So 75% of 40 = 30. 30 students walk."
+  ],
+  "why": "1 part is 10, and 75% is 3 parts: 3 × 10 = 30.",
+  "say": [
+   "1 part: 40 ÷ 4 = 10.",
+   "3 parts: 3 × 10 = 30.",
+   "75% of 40 is 30."
+  ],
+  "answer": "75% of 40 = 30. 30 students walk."
+ },
+ "youdo-8": {
+  "goal": "We decide: is 10% of 50 equal to 10?",
+  "steps": [
+   "Draw a bar for 50 in 10 equal parts.",
+   "10% is 1 part. Find 50 ÷ 10 = 5.",
+   "5 is not 10.",
+   "So circle False. 10% of 50 = 5."
+  ],
+  "why": "10 equal parts of 5 make 50, so 10% of 50 is 5.",
+  "say": [
+   "10% is 1 of 10 parts.",
+   "50 ÷ 10 = 5.",
+   "Tiny is not right."
+  ],
+  "answer": "False. 10% of 50 = 5."
+ }
+}

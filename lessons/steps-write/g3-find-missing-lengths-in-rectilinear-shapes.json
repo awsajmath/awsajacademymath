@@ -14,5 +14,20 @@
    "11 − 6 = 5."
   ],
   "answer": "11 − 6 = 5."
+ },
+ "warm-3": {
+  "goal": "We find: half of 20.",
+  "steps": [
+   "Draw a bar for 20 in 2 equal parts.",
+   "Half is 1 part. Find 20 ÷ 2 = 10.",
+   "So half of 20 = 10."
+  ],
+  "why": "2 equal parts of 10 make 20.",
+  "say": [
+   "Half is 1 part.",
+   "20 ÷ 2 = 10.",
+   "Half of 20 is 10."
+  ],
+  "answer": "Half of 20 = 10."
  }
 }

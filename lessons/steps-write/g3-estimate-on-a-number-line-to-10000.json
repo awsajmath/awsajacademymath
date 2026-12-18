@@ -1,0 +1,17 @@
+{
+ "pre-2": {
+  "goal": "We find: 1/4 of 100.",
+  "steps": [
+   "Draw a bar for 100 in 4 equal parts.",
+   "1/4 is 1 part. Find 100 ÷ 4 = 25.",
+   "So 1/4 of 100 = 25."
+  ],
+  "why": "4 equal parts of 25 make 100.",
+  "say": [
+   "1/4 is 1 part.",
+   "100 ÷ 4 = 25.",
+   "1/4 of 100 is 25."
+  ],
+  "answer": "1/4 of 100 = 25."
+ }
+}

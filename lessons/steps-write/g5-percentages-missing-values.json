@@ -1,0 +1,302 @@
+{
+ "warm-1": {
+  "goal": "We find: 25% of 80.",
+  "steps": [
+   "Draw a bar for 80 in 4 equal parts.",
+   "25% is 1 part. Find 80 ÷ 4 = 20.",
+   "So 25% of 80 = 20."
+  ],
+  "why": "4 equal parts of 20 make 80.",
+  "say": [
+   "25% is 1 part.",
+   "80 ÷ 4 = 20.",
+   "25% of 80 is 20."
+  ],
+  "answer": "25% of 80 = 20."
+ },
+ "pre-0": {
+  "goal": "We find: 10% of 350.",
+  "steps": [
+   "Draw a bar for 350 in 10 equal parts.",
+   "10% is 1 part. Find 350 ÷ 10 = 35.",
+   "So 10% of 350 is 35."
+  ],
+  "why": "10 equal parts of 35 make 350.",
+  "say": [
+   "10% is 1 part.",
+   "350 ÷ 10 = 35.",
+   "10% of 350 is 35."
+  ],
+  "answer": "10% of 350 is 35."
+ },
+ "ido-0": {
+  "goal": "We find: the number when 50% of it is 250.",
+  "steps": [
+   "Draw a bar in 2 equal parts. Each part is 50%. 1 part is 250.",
+   "Each part is 250. Write 250 in every part.",
+   "All 2 parts: 2 × 250 = 500.",
+   "So 50% of 500 = 250."
+  ],
+  "why": "Check: 500 ÷ 2 = 250.",
+  "say": [
+   "1 part is 250.",
+   "2 parts make the whole.",
+   "The whole is 500."
+  ],
+  "answer": "50% of 500 = 250."
+ },
+ "ido-1": {
+  "goal": "We find: the number when 25% of it is 250.",
+  "steps": [
+   "Draw a bar in 4 equal parts. Each part is 25%. 1 part is 250.",
+   "Each part is 250. Write 250 in every part.",
+   "All 4 parts: 4 × 250 = 1,000.",
+   "So 25% of 1,000 = 250."
+  ],
+  "why": "Check: 1,000 ÷ 4 = 250.",
+  "say": [
+   "1 part is 250.",
+   "4 parts make the whole.",
+   "The whole is 1,000."
+  ],
+  "answer": "25% of 1,000 = 250."
+ },
+ "ido-2": {
+  "goal": "We find: the number when 30% of it is 210.",
+  "steps": [
+   "Draw a bar in 10 equal parts. Each part is 10%. 3 parts are 210.",
+   "Find 1 part: 210 ÷ 3 = 70.",
+   "All 10 parts: 10 × 70 = 700.",
+   "So 210 ÷ 3 = 70. 10% = 70. 100% = 700."
+  ],
+  "why": "Check: 700 ÷ 10 = 70, and 3 parts are 3 × 70 = 210.",
+  "say": [
+   "3 parts are 210.",
+   "1 part is 70.",
+   "The whole is 700."
+  ],
+  "answer": "210 ÷ 3 = 70. 10% = 70. 100% = 700."
+ },
+ "wedo-0": {
+  "goal": "We find: the number when 10% of it is 342.",
+  "steps": [
+   "Draw a bar in 10 equal parts. Each part is 10%. 1 part is 342.",
+   "Each part is 342. Write 342 in every part.",
+   "All 10 parts: 10 × 342 = 3,420.",
+   "So 10% of 3,420 = 342."
+  ],
+  "why": "Check: 3,420 ÷ 10 = 342.",
+  "say": [
+   "1 part is 342.",
+   "10 parts make the whole.",
+   "The whole is 3,420."
+  ],
+  "answer": "10% of 3,420 = 342."
+ },
+ "wedo-1": {
+  "goal": "We decide: is Tiny right that the number is 20?",
+  "steps": [
+   "10% is 1 of 10 parts. 1 part is 200.",
+   "The whole must be bigger than 200.",
+   "All 10 parts: 10 × 200 = 2,000.",
+   "So circle False. The number is 2,000."
+  ],
+  "why": "200 is only 10%, so we multiply by 10, not divide.",
+  "say": [
+   "10% is 200.",
+   "Multiply by 10.",
+   "The number is 2,000."
+  ],
+  "answer": "False. The number is 2,000."
+ },
+ "wedo-2": {
+  "goal": "We find: 1%, then the number, when 12% is 36.",
+  "steps": [
+   "12% is 12 parts of 1%. 1 part: 36 ÷ 12 = 3.",
+   "100% is 100 parts: 100 × 3 = 300.",
+   "So 1% = 3. 100% = 300."
+  ],
+  "why": "Check: 12% of 300 is 12 × 3 = 36.",
+  "say": [
+   "12% is 36.",
+   "1% is 3.",
+   "100% is 300."
+  ],
+  "answer": "1% = 3. 100% = 300."
+ },
+ "wedo-3": {
+  "goal": "We find: the number when 25% of it is 35, and circle it.",
+  "steps": [
+   "Draw a bar in 4 equal parts. Each part is 25%.",
+   "1 part is 35.",
+   "All 4 parts: 4 × 35 = 140.",
+   "So circle c) 140."
+  ],
+  "why": "Check: 140 ÷ 4 = 35.",
+  "say": [
+   "25% is 35.",
+   "4 parts make 100%.",
+   "The number is 140."
+  ],
+  "answer": "The number is c) 140."
+ },
+ "youdo-0": {
+  "goal": "We find: the number when 25% of it is 60.",
+  "steps": [
+   "Draw a bar in 4 equal parts. Each part is 25%. 1 part is 60.",
+   "Each part is 60. Write 60 in every part.",
+   "All 4 parts: 4 × 60 = 240.",
+   "So 25% of 240 = 60."
+  ],
+  "why": "Check: 240 ÷ 4 = 60.",
+  "say": [
+   "1 part is 60.",
+   "4 parts make the whole.",
+   "The whole is 240."
+  ],
+  "answer": "25% of 240 = 60."
+ },
+ "youdo-3": {
+  "goal": "We find: the 2 missing numbers.",
+  "steps": [
+   "20% is 1 of 5 parts. 1 part is 60. 5 × 60 = 300.",
+   "10% is 1 of 10 parts. 1 part is 40. 10 × 40 = 400.",
+   "So 20% of 300 = 60. 10% of 400 = 40."
+  ],
+  "why": "5 groups of 20% and 10 groups of 10% each make 100%.",
+  "say": [
+   "20% of 300 is 60.",
+   "10% of 400 is 40."
+  ],
+  "answer": "20% of 300 = 60. 10% of 400 = 40."
+ },
+ "youdo-6": {
+  "goal": "We find: how many girls there are.",
+  "steps": [
+   "40% is 4 groups of 10%. 10% = 188 ÷ 4 = 47.",
+   "100% is 10 groups: 10 × 47 = 470.",
+   "Girls = 470 − 188 = 282.",
+   "So 10% = 47, 100% = 470. There are 282 girls."
+  ],
+  "why": "Girls are the other 60%: 6 × 47 = 282.",
+  "say": [
+   "10% is 47.",
+   "100% is 470.",
+   "282 girls."
+  ],
+  "answer": "10% = 47. 100% = 470. There are 282 girls."
+ },
+ "exit-0": {
+  "goal": "We find: the number when 25% of it is 45.",
+  "steps": [
+   "Draw a bar in 4 equal parts. Each part is 25%. 1 part is 45.",
+   "Each part is 45. Write 45 in every part.",
+   "All 4 parts: 4 × 45 = 180.",
+   "So the number is 180."
+  ],
+  "why": "Check: 180 ÷ 4 = 45.",
+  "say": [
+   "1 part is 45.",
+   "4 parts make the whole.",
+   "The whole is 180."
+  ],
+  "answer": "The number is 180.",
+  "note": "Exit answer key is empty; 180 is worked out (45 × 4)."
+ },
+ "exit-1": {
+  "goal": "We find: the number when 15% of it is 90.",
+  "steps": [
+   "15% is 15 parts of 1%. 1 part: 90 ÷ 15 = 6.",
+   "100% is 100 parts: 100 × 6 = 600.",
+   "So 1% = 6. 100% = 600."
+  ],
+  "why": "Check: 15% of 600 is 15 × 6 = 90.",
+  "say": [
+   "15% is 90.",
+   "1% is 6.",
+   "100% is 600."
+  ],
+  "answer": "1% = 6. 100% = 600.",
+  "note": "Exit answer key is empty; 6 and 600 are worked out (the guide: ÷ 15, × 100)."
+ },
+ "youdo-1": {
+  "goal": "We find: the number when 50% of it is 342.",
+  "steps": [
+   "Draw a bar in 2 equal parts. Each part is 50%. 1 part is 342.",
+   "Each part is 342. Write 342 in every part.",
+   "All 2 parts: 2 × 342 = 684.",
+   "So 50% of 684 = 342."
+  ],
+  "why": "Check: 684 ÷ 2 = 342.",
+  "say": [
+   "1 part is 342.",
+   "2 parts make the whole.",
+   "The whole is 684."
+  ],
+  "answer": "50% of 684 = 342."
+ },
+ "youdo-2": {
+  "goal": "We find: the number when 20% of it is 30.",
+  "steps": [
+   "Draw a bar in 5 equal parts. Each part is 20%.",
+   "1 part is 30. 10% is half of 20%: 15.",
+   "All 5 parts: 5 × 30 = 150.",
+   "So 10% = 15. 100% = 150."
+  ],
+  "why": "Check: 150 ÷ 5 = 30.",
+  "say": [
+   "20% is 30.",
+   "10% is 15.",
+   "100% is 150."
+  ],
+  "answer": "10% = 15. 100% = 150."
+ },
+ "youdo-4": {
+  "goal": "We find: the 2 missing percents.",
+  "steps": [
+   "400 is 4 groups of 100. 100 is 1 of 4 parts: 25%.",
+   "30 × 10 = 300. 30 is 1 of 10 parts: 10%.",
+   "So 25% of 400 = 100. 10% of 300 = 30."
+  ],
+  "why": "4 parts of 100 make 400, and 10 parts of 30 make 300.",
+  "say": [
+   "100 is 1 of 4 parts.",
+   "30 is 1 of 10 parts.",
+   "25% and 10%."
+  ],
+  "answer": "25% of 400 = 100. 10% of 300 = 30."
+ },
+ "youdo-5": {
+  "goal": "We decide: which ones are true.",
+  "steps": [
+   "50% of 80: half is 40. True.",
+   "25% of 40: 40 ÷ 4 = 10, not 80. False.",
+   "10% of 300: 300 ÷ 10 = 30. True.",
+   "75% of 40: 40 ÷ 4 = 10. 3 × 10 = 30. True.",
+   "So circle the 3 true ones: 50% of 80, 10% of 300, 75% of 40."
+  ],
+  "why": "3 cards are right; 25% of 40 is 10, not 80.",
+  "say": [
+   "50% of 80 is 40.",
+   "10% of 300 is 30.",
+   "75% of 40 is 30."
+  ],
+  "answer": "50% of 80 = 40. 10% of 300 = 30. 75% of 40 = 30."
+ },
+ "youdo-7": {
+  "goal": "We decide: why Hamad is wrong.",
+  "steps": [
+   "60% is 6 groups of 10%. 10% = 30 ÷ 6 = 5.",
+   "100% is 10 groups: 10 × 5 = 50.",
+   "18 is less than 30. The whole must be more than 30.",
+   "So the number is 50, because 10% is 5 and 100% is 50."
+  ],
+  "why": "30 is only 60%, so the whole is bigger than 30: 50.",
+  "say": [
+   "10% is 5.",
+   "100% is 50.",
+   "Hamad is not right."
+  ],
+  "answer": "The number is 50, because 10% = 30 ÷ 6 = 5 and 100% = 50."
+ }
+}

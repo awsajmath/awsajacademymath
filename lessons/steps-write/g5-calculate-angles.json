@@ -1,0 +1,18 @@
+{
+ "warm-3": {
+  "goal": "We find: 3/4 of 28.",
+  "steps": [
+   "Draw a bar for 28 in 4 equal parts.",
+   "Find 1 part: 28 ÷ 4 = 7.",
+   "3/4 is 3 parts: 3 × 7 = 21.",
+   "So 3/4 of 28 = 21."
+  ],
+  "why": "1 part is 7, and 3/4 is 3 parts: 3 × 7 = 21.",
+  "say": [
+   "1 part: 28 ÷ 4 = 7.",
+   "3 parts: 3 × 7 = 21.",
+   "3/4 of 28 is 21."
+  ],
+  "answer": "3/4 of 28 = 21."
+ }
+}

@@ -13,5 +13,20 @@
    "50, 60, 70."
   ],
   "answer": "The next number is 70."
+ },
+ "pre-1": {
+  "goal": "We find: half of 2.",
+  "steps": [
+   "Draw a bar for 2 in 2 equal parts.",
+   "Half is 1 part. Find 2 ÷ 2 = 1.",
+   "So half of 2 = 1."
+  ],
+  "why": "2 equal parts of 1 make 2.",
+  "say": [
+   "Half is 1 part.",
+   "2 ÷ 2 = 1.",
+   "Half of 2 is 1."
+  ],
+  "answer": "Half of 2 = 1."
  }
 }

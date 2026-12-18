@@ -1,0 +1,18 @@
+{
+ "warm-1": {
+  "goal": "We find: 3/4 of 12.",
+  "steps": [
+   "Draw a bar for 12 in 4 equal parts.",
+   "Find 1 part: 12 ÷ 4 = 3.",
+   "3/4 is 3 parts: 3 × 3 = 9.",
+   "So 3/4 of 12 = 9."
+  ],
+  "why": "1 part is 3, and 3/4 is 3 parts: 3 × 3 = 9.",
+  "say": [
+   "1 part: 12 ÷ 4 = 3.",
+   "3 parts: 3 × 3 = 9.",
+   "3/4 of 12 is 9."
+  ],
+  "answer": "3/4 of 12 = 9."
+ }
+}

@@ -13,5 +13,20 @@
    "1 year is 12 months."
   ],
   "answer": "There are 12 months in 1 year."
+ },
+ "warm-3": {
+  "goal": "We find: half of 8.",
+  "steps": [
+   "Draw a bar for 8 in 2 equal parts.",
+   "Half is 1 part. Find 8 ÷ 2 = 4.",
+   "So half of 8 = 4."
+  ],
+  "why": "2 equal parts of 4 make 8.",
+  "say": [
+   "Half is 1 part.",
+   "8 ÷ 2 = 4.",
+   "Half of 8 is 4."
+  ],
+  "answer": "Half of 8 = 4."
  }
 }

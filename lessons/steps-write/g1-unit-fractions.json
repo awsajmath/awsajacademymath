@@ -325,5 +325,20 @@
    "10 and 4 is 14."
   ],
   "answer": "7 + 7 = 14."
+ },
+ "pre-1": {
+  "goal": "We find: 1/2 of 10.",
+  "steps": [
+   "Draw a bar for 10 in 2 equal parts.",
+   "Share 10 into 2 equal parts: 5 in each part.",
+   "So 1/2 of 10 is 5."
+  ],
+  "why": "2 equal parts of 5 make 10.",
+  "say": [
+   "Share 10 into 2 parts.",
+   "5 in each part.",
+   "1/2 of 10 is 5."
+  ],
+  "answer": "1/2 of 10 is 5."
  }
 }

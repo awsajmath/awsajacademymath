@@ -32,5 +32,20 @@
    "1,000 − 600 = 400."
   ],
   "answer": "1,000 − 600 = 400."
+ },
+ "pre-1": {
+  "goal": "We find: half of 1,000.",
+  "steps": [
+   "Draw a bar for 1,000 in 2 equal parts.",
+   "Half is 1 part. Find 1,000 ÷ 2 = 500.",
+   "So half of 1,000 = 500."
+  ],
+  "why": "2 parts of 500 make 1,000: 500 + 500 = 1,000.",
+  "say": [
+   "Half is 1 part.",
+   "1,000 ÷ 2 = 500.",
+   "Half of 1,000 is 500."
+  ],
+  "answer": "Half of 1,000 = 500."
  }
 }

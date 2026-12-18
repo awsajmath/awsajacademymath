@@ -29,5 +29,20 @@
    "10 and 4 is 14."
   ],
   "answer": "8 + 6 = 14."
+ },
+ "warm-1": {
+  "goal": "We find: half of 14.",
+  "steps": [
+   "Draw a bar for 14 in 2 equal parts.",
+   "Share 14 into 2 equal parts: 7 in each part.",
+   "So half of 14 = 7."
+  ],
+  "why": "2 equal parts of 7 make 14.",
+  "say": [
+   "Share 14 into 2 parts.",
+   "7 in each part.",
+   "Half of 14 is 7."
+  ],
+  "answer": "Half of 14 = 7."
  }
 }

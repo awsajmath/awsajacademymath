@@ -55,7 +55,7 @@
    "The minutes stay 10.",
    "So 18:10 is 6:10 p.m."
   ],
-  "why": "18 − 12 = 6, and an hour after 12 noon is p.m.",
+  "why": "18 − 12 = 6, and a time after 12 noon is p.m.",
   "say": [
    "18 is 13 or more.",
    "18 − 12 = 6.",
@@ -87,7 +87,7 @@
    "The minutes stay 12.",
    "So 21:12 is 9:12 p.m."
   ],
-  "why": "21 − 12 = 9, and an hour after 12 noon is p.m.",
+  "why": "21 − 12 = 9, and a time after 12 noon is p.m.",
   "say": [
    "21 is 13 or more.",
    "21 − 12 = 9.",
@@ -153,7 +153,7 @@
    "The minutes stay 00.",
    "So 15:00 is 3:00 p.m."
   ],
-  "why": "15 − 12 = 3, and an hour after 12 noon is p.m.",
+  "why": "15 − 12 = 3, and a time after 12 noon is p.m.",
   "say": [
    "15 is 13 or more.",
    "15 − 12 = 3.",
@@ -185,7 +185,7 @@
    "The minutes stay 05.",
    "So 23:05 is 11:05 p.m."
   ],
-  "why": "23 − 12 = 11, and an hour after 12 noon is p.m.",
+  "why": "23 − 12 = 11, and a time after 12 noon is p.m.",
   "say": [
    "23 is 13 or more.",
    "23 − 12 = 11.",
@@ -267,7 +267,7 @@
    "The minutes stay 35.",
    "So 22:35 is 10:35 p.m."
   ],
-  "why": "22 − 12 = 10, and an hour after 12 noon is p.m.",
+  "why": "22 − 12 = 10, and a time after 12 noon is p.m.",
   "say": [
    "22 is 13 or more.",
    "22 − 12 = 10.",

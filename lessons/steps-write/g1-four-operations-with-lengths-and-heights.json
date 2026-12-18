@@ -30,5 +30,20 @@
    "50 + 30 = 80."
   ],
   "answer": "50 + 30 = 80."
+ },
+ "youdo-3": {
+  "goal": "We find: half of 18 cm.",
+  "steps": [
+   "Draw a bar for 18 cm in 2 equal parts.",
+   "Share 18 into 2 equal parts: 9 in each part.",
+   "So half of 18 cm is 9 cm."
+  ],
+  "why": "2 equal parts of 9 make 18.",
+  "say": [
+   "Share 18 into 2 parts.",
+   "9 in each part.",
+   "Half of 18 is 9."
+  ],
+  "answer": "Half of 18 cm is 9 cm."
  }
 }

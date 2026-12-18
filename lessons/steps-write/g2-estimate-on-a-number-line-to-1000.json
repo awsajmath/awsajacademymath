@@ -14,5 +14,20 @@
    "15 − 6 = 9."
   ],
   "answer": "15 − 6 = 9."
+ },
+ "pre-0": {
+  "goal": "We find: half of 10.",
+  "steps": [
+   "Draw a bar for 10 in 2 equal parts.",
+   "Half is 1 part. Find 10 ÷ 2 = 5.",
+   "So half of 10 = 5."
+  ],
+  "why": "2 equal parts of 5 make 10.",
+  "say": [
+   "Half is 1 part.",
+   "10 ÷ 2 = 5.",
+   "Half of 10 is 5."
+  ],
+  "answer": "Half of 10 = 5."
  }
 }

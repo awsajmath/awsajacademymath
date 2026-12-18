@@ -326,5 +326,20 @@
   ],
   "answer": "B, C, A.",
   "note": "Card text has no times; they are from the guide (2 minutes = 120 seconds; 90, 100). A and C are read from the guide's order B, C, A."
+ },
+ "warm-2": {
+  "goal": "We find: half of 20.",
+  "steps": [
+   "Draw a bar for 20 in 2 equal parts.",
+   "Half is 1 part. Find 20 ÷ 2 = 10.",
+   "So half of 20 = 10."
+  ],
+  "why": "2 equal parts of 10 make 20.",
+  "say": [
+   "Half is 1 part.",
+   "20 ÷ 2 = 10.",
+   "Half of 20 is 10."
+  ],
+  "answer": "Half of 20 = 10."
  }
 }

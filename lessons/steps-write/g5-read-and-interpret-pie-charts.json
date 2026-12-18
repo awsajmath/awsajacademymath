@@ -1,0 +1,49 @@
+{
+ "warm-1": {
+  "goal": "We find: 1 tenth of 250.",
+  "steps": [
+   "Draw a bar for 250 in 10 equal parts.",
+   "1 tenth is 1 part. Find 250 ÷ 10 = 25.",
+   "So 1 tenth of 250 = 25."
+  ],
+  "why": "10 equal parts of 25 make 250.",
+  "say": [
+   "1 tenth is 1 part.",
+   "250 ÷ 10 = 25.",
+   "1 tenth of 250 is 25."
+  ],
+  "answer": "1 tenth of 250 = 25."
+ },
+ "pre-0": {
+  "goal": "We find: 3/8 of 56.",
+  "steps": [
+   "Draw a bar for 56 in 8 equal parts.",
+   "Find 1 part: 56 ÷ 8 = 7.",
+   "3/8 is 3 parts: 3 × 7 = 21.",
+   "So 3/8 of 56 = 21."
+  ],
+  "why": "1 part is 7, and 3/8 is 3 parts: 3 × 7 = 21.",
+  "say": [
+   "1 part: 56 ÷ 8 = 7.",
+   "3 parts: 3 × 7 = 21.",
+   "3/8 of 56 is 21."
+  ],
+  "answer": "3/8 of 56 = 21."
+ },
+ "ido-1": {
+  "goal": "We find: how many children chose blue, 3/5 of 30.",
+  "steps": [
+   "Draw a bar for 30 in 5 equal parts.",
+   "Find 1 part: 30 ÷ 5 = 6.",
+   "3/5 is 3 parts: 3 × 6 = 18.",
+   "So 3/5 of 30 = 18. 18 children chose blue."
+  ],
+  "why": "1 part is 6, and 3/5 is 3 parts: 3 × 6 = 18.",
+  "say": [
+   "1 part: 30 ÷ 5 = 6.",
+   "3 parts: 3 × 6 = 18.",
+   "3/5 of 30 is 18."
+  ],
+  "answer": "3/5 of 30 = 18. 18 children chose blue."
+ }
+}

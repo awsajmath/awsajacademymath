@@ -1,0 +1,17 @@
+{
+ "warm-3": {
+  "goal": "We find: 1 half of 30.",
+  "steps": [
+   "Draw a bar for 30 in 2 equal parts.",
+   "1 half is 1 part. Find 30 ÷ 2 = 15.",
+   "So 1 half of 30 = 15."
+  ],
+  "why": "2 equal parts of 15 make 30.",
+  "say": [
+   "1 half is 1 part.",
+   "30 ÷ 2 = 15.",
+   "1 half of 30 is 15."
+  ],
+  "answer": "1 half of 30 = 15."
+ }
+}
