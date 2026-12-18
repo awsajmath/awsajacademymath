@@ -296,5 +296,22 @@
    "4,958 + 50 = 5,008."
   ],
   "answer": "4,958 + 50 = 5,008. The thousands, hundreds and tens change."
+ },
+ "warm-2": {
+  "goal": "We decide: which is greater, 3/5 or 3/8.",
+  "steps": [
+   "Draw 2 bars the same length, in 5 and 8 equal parts.",
+   "Shade 3 parts of each bar.",
+   "The more parts in a whole, the smaller each part.",
+   "Fifths are bigger parts than eighths.",
+   "So 3/5 is greater. Circle 3/5."
+  ],
+  "why": "With the same number of shaded parts, the fraction with bigger parts is greater.",
+  "say": [
+   "Same numerator: 3 parts.",
+   "More parts, smaller parts.",
+   "3/5 is greater."
+  ],
+  "answer": "3/5 is greater."
  }
 }

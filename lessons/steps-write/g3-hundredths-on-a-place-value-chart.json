@@ -131,5 +131,22 @@
   ],
   "answer": "The number is 3.08.",
   "note": "The Exit key is empty and the numbers are only in the card's picture; the answer is worked out from the guide."
+ },
+ "warm-2": {
+  "goal": "We decide: which is greater, 3 fourths or 3 eighths.",
+  "steps": [
+   "Draw 2 bars the same length, in 4 and 8 equal parts.",
+   "Shade 3 parts on each bar.",
+   "The more parts in a whole, the smaller each part.",
+   "Eighths are smaller parts than fourths.",
+   "So 3 fourths is greater. Circle 3 fourths."
+  ],
+  "why": "Both have 3 parts, and fourths are bigger parts than eighths, so 3 fourths is greater.",
+  "say": [
+   "More parts means smaller parts.",
+   "Fourths are bigger parts.",
+   "3 fourths is greater."
+  ],
+  "answer": "3 fourths (circle 3 fourths)."
  }
 }

@@ -321,5 +321,22 @@
    "There are 5 intervals."
   ],
   "answer": "There are 5 intervals from 0 to 1,000."
+ },
+ "warm-1": {
+  "goal": "We decide: which is greater, 3/8 or 5/8.",
+  "steps": [
+   "Draw 2 bars the same length, each in 8 equal parts.",
+   "Shade 3 parts and 5 parts.",
+   "The parts are the same size (eighths).",
+   "Compare the shaded parts: 5 is more than 3.",
+   "So 5/8 is greater. Circle 5/8."
+  ],
+  "why": "The parts are the same size, so the fraction with more parts is greater.",
+  "say": [
+   "Both are eighths.",
+   "More parts is greater.",
+   "5/8 is greater than 3/8."
+  ],
+  "answer": "5/8 (circle 5/8)."
  }
 }

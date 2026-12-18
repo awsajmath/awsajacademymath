@@ -114,5 +114,22 @@
    "Add the rows."
   ],
   "answer": "1 × 4 = 4. 20 × 4 = 80. 21 × 4 = 84."
+ },
+ "warm-3": {
+  "goal": "We find: 72 − 48.",
+  "steps": [
+   "Write 72 over 48, ones under ones. Ones: 2 is less than 8.",
+   "Exchange 1 ten for 10 ones. Ones: 12 − 8 = 4.",
+   "Tens: 7 is now 6. 6 − 4 = 2.",
+   "So 72 − 48 = 24."
+  ],
+  "why": "Exchanging 1 ten for 10 ones keeps the number the same, so we can take away.",
+  "say": [
+   "Not enough ones: exchange.",
+   "Ones: 12 − 8 = 4.",
+   "Tens: 6 − 4 = 2.",
+   "72 − 48 = 24."
+  ],
+  "answer": "72 − 48 = 24."
  }
 }

@@ -31,5 +31,212 @@
    "800 − 250 = 550."
   ],
   "answer": "800 − 250 = 550."
+ },
+ "exit-0": {
+  "goal": "We find: the sign between 3/4 and 5/8.",
+  "steps": [
+   "Draw 2 bars the same length. Shade 3/4 and 5/8.",
+   "Make the denominators the same: 4 × 2 = 8.",
+   "Split each fourth into 2 parts: 3/4 = 6/8.",
+   "Compare the eighths: 6/8 > 5/8.",
+   "So 3/4 > 5/8. The open side faces 3/4."
+  ],
+  "why": "When the denominators are the same, the parts are the same size, so we compare the numerators.",
+  "say": [
+   "Make the denominators the same.",
+   "6/8 > 5/8.",
+   "3/4 > 5/8."
+  ],
+  "answer": "3/4 > 5/8",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: the sign between 3/10 and 3/23.",
+  "steps": [
+   "Draw 2 bars the same length, in 10 and 23 equal parts.",
+   "Shade 3 parts of each bar.",
+   "The more parts in a whole, the smaller each part.",
+   "Tenths are bigger parts than twenty-thirds.",
+   "So 3/10 > 3/23. The open side faces 3/10."
+  ],
+  "why": "With the same number of shaded parts, the fraction with bigger parts is greater.",
+  "say": [
+   "Same numerator: 3 parts.",
+   "More parts, smaller parts.",
+   "3/10 > 3/23."
+  ],
+  "answer": "3/10 > 3/23",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: the sign between 2/5 and 4/5.",
+  "steps": [
+   "Draw 2 bars the same length, each in 5 equal parts.",
+   "Shade 2 parts and 4 parts.",
+   "The parts are the same size. Compare the shaded parts: 2 and 4.",
+   "So 2/5 < 4/5. The open side faces 4/5."
+  ],
+  "why": "The parts are the same size, so more shaded parts means a greater fraction.",
+  "say": [
+   "Same denominator: same size parts.",
+   "More parts is more.",
+   "2/5 < 4/5."
+  ],
+  "answer": "2/5 < 4/5"
+ },
+ "ido-1": {
+  "goal": "We find: the sign between 1/3 and 1/7.",
+  "steps": [
+   "Draw 2 bars the same length, in 3 and 7 equal parts.",
+   "Shade 1 part of each bar.",
+   "The more parts in a whole, the smaller each part.",
+   "Thirds are bigger parts than sevenths.",
+   "So 1/3 > 1/7. The open side faces 1/3."
+  ],
+  "why": "With the same number of shaded parts, the fraction with bigger parts is greater.",
+  "say": [
+   "Same numerator: 1 part.",
+   "More parts, smaller parts.",
+   "1/3 > 1/7."
+  ],
+  "answer": "1/3 > 1/7"
+ },
+ "ido-2": {
+  "goal": "We find: the sign between 7/10 and 3/5.",
+  "steps": [
+   "Draw 2 bars the same length. Shade 7/10 and 3/5.",
+   "Make the denominators the same: 5 × 2 = 10.",
+   "Split each fifth into 2 parts: 3/5 = 6/10.",
+   "Compare the tenths: 7/10 > 6/10.",
+   "So 7/10 > 3/5. The open side faces 7/10."
+  ],
+  "why": "When the denominators are the same, the parts are the same size, so we compare the numerators.",
+  "say": [
+   "Make the denominators the same.",
+   "7/10 > 6/10.",
+   "7/10 > 3/5."
+  ],
+  "answer": "7/10 > 3/5"
+ },
+ "wedo-0": {
+  "goal": "We find: the sign between 3/8 and 7/8.",
+  "steps": [
+   "Draw 2 bars the same length, each in 8 equal parts.",
+   "Shade 3 parts and 7 parts.",
+   "The parts are the same size. Compare the shaded parts: 3 and 7.",
+   "So 3/8 < 7/8. The open side faces 7/8."
+  ],
+  "why": "The parts are the same size, so more shaded parts means a greater fraction.",
+  "say": [
+   "Same denominator: same size parts.",
+   "More parts is more.",
+   "3/8 < 7/8."
+  ],
+  "answer": "3/8 < 7/8",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-1": {
+  "goal": "We find: the sign between 3/10 and 3/4.",
+  "steps": [
+   "Draw 2 bars the same length, in 10 and 4 equal parts.",
+   "Shade 3 parts of each bar.",
+   "The more parts in a whole, the smaller each part.",
+   "Fourths are bigger parts than tenths.",
+   "So 3/10 < 3/4. The open side faces 3/4."
+  ],
+  "why": "With the same number of shaded parts, the fraction with bigger parts is greater.",
+  "say": [
+   "Same numerator: 3 parts.",
+   "More parts, smaller parts.",
+   "3/10 < 3/4."
+  ],
+  "answer": "3/10 < 3/4",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-2": {
+  "goal": "We find: the sign between 2/5 and 7/15.",
+  "steps": [
+   "Draw 2 bars the same length. Shade 2/5 and 7/15.",
+   "Make the denominators the same: 5 × 3 = 15.",
+   "Split each fifth into 3 parts: 2/5 = 6/15.",
+   "Compare the fifteenths: 6/15 < 7/15.",
+   "So 2/5 < 7/15. The open side faces 7/15."
+  ],
+  "why": "When the denominators are the same, the parts are the same size, so we compare the numerators.",
+  "say": [
+   "Make the denominators the same.",
+   "6/15 < 7/15.",
+   "2/5 < 7/15."
+  ],
+  "answer": "2/5 < 7/15",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-2": {
+  "goal": "We find: the signs for 7/9 and 4/9, then 5/12 and 7/12.",
+  "steps": [
+   "The denominators are the same, so compare the numerators.",
+   "Ninths: 7 is more than 4, so 7/9 > 4/9.",
+   "Twelfths: 5 is less than 7, so 5/12 < 7/12.",
+   "So 7/9 > 4/9 and 5/12 < 7/12."
+  ],
+  "why": "The parts are the same size, so more shaded parts means a greater fraction.",
+  "say": [
+   "Same denominator: same size parts.",
+   "7/9 > 4/9.",
+   "5/12 < 7/12."
+  ],
+  "answer": "7/9 > 4/9 and 5/12 < 7/12",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-3": {
+  "goal": "We find: the signs for 4/10 and 4/7, then 5/9 and 5/6.",
+  "steps": [
+   "Same numerator: the more parts in a whole, the smaller each part.",
+   "Tenths are smaller than sevenths, so 4/10 < 4/7.",
+   "Ninths are smaller than sixths, so 5/9 < 5/6.",
+   "So 4/10 < 4/7 and 5/9 < 5/6."
+  ],
+  "why": "With the same number of shaded parts, the fraction with bigger parts is greater.",
+  "say": [
+   "Same numerator.",
+   "More parts, smaller parts.",
+   "4/10 < 4/7. 5/9 < 5/6."
+  ],
+  "answer": "4/10 < 4/7 and 5/9 < 5/6",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-4": {
+  "goal": "We find: 2/3 = ?/6, then the sign between 2/3 and 5/6.",
+  "steps": [
+   "Draw 2 bars the same length. Shade 2/3 and 5/6.",
+   "Make the denominators the same: 3 × 2 = 6.",
+   "Split each third into 2 parts: 2/3 = 4/6.",
+   "Compare the sixths: 4/6 < 5/6.",
+   "So 2/3 = 4/6, and 2/3 < 5/6. The open side faces 5/6."
+  ],
+  "why": "Bars of the same length show the same amount, so 2/3 and 4/6 are equal.",
+  "say": [
+   "2 thirds = 4 sixths.",
+   "4/6 < 5/6.",
+   "2/3 < 5/6."
+  ],
+  "answer": "2/3 = 4/6, so 2/3 < 5/6"
+ },
+ "youdo-5": {
+  "goal": "We find: the signs for 2/3 and 7/12, then 7/10 and 4/5.",
+  "steps": [
+   "Make the denominators the same, then compare the numerators.",
+   "3 × 4 = 12, so 2/3 = 8/12. 8/12 > 7/12.",
+   "5 × 2 = 10, so 4/5 = 8/10. 7/10 < 8/10.",
+   "So 2/3 > 7/12 and 7/10 < 4/5."
+  ],
+  "why": "When the denominators are the same, the parts are the same size, so we compare the numerators.",
+  "say": [
+   "Make the denominators the same.",
+   "2/3 = 8/12. 4/5 = 8/10.",
+   "2/3 > 7/12. 7/10 < 4/5."
+  ],
+  "answer": "2/3 > 7/12 and 7/10 < 4/5",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  }
 }

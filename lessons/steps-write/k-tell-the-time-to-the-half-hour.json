@@ -201,5 +201,21 @@
    "9 is bigger than 4."
   ],
   "answer": "9 is bigger than 4. Circle 9."
+ },
+ "warm-1": {
+  "goal": "We decide: is it a quarter turn or a half turn.",
+  "steps": [
+   "Start at the gray arrow.",
+   "Follow the blue arrow to the red arrow.",
+   "Count the quarters it goes round: 1, 2.",
+   "So it is a half turn."
+  ],
+  "why": "A quarter turn goes 1 fourth of the way round; a half turn goes 2 quarters.",
+  "say": [
+   "Count the quarters.",
+   "It goes round 2 quarters.",
+   "It is a half turn."
+  ],
+  "answer": "Half turn."
  }
 }

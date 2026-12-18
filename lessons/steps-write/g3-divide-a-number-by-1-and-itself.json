@@ -47,5 +47,21 @@
    "63 + 25 = 88."
   ],
   "answer": "63 + 25 = 88."
+ },
+ "warm-1": {
+  "goal": "We decide: which is greater, 3 eighths or 5 eighths.",
+  "steps": [
+   "Draw 2 bars the same length, each in 8 equal parts.",
+   "Shade 3 parts and 5 parts.",
+   "The parts are the same size. Compare the shaded parts: 3 and 5.",
+   "So 5 eighths is greater. Circle 5 eighths."
+  ],
+  "why": "The parts are the same size, so more shaded parts means a greater fraction.",
+  "say": [
+   "Same denominator: same size parts.",
+   "More parts is more.",
+   "5 eighths is greater."
+  ],
+  "answer": "5 eighths is greater."
  }
 }

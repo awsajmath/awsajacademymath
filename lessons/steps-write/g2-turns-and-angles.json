@@ -46,5 +46,220 @@
    "28 + 46 = 74."
   ],
   "answer": "28 + 46 = 74."
+ },
+ "warm-2": {
+  "goal": "We find: 70 − 35.",
+  "steps": [
+   "Write 70 over 35, ones under ones. Ones: 0 is less than 5.",
+   "Exchange 1 ten for 10 ones. Ones: 10 − 5 = 5.",
+   "Tens: 7 is now 6. 6 − 3 = 3.",
+   "So 70 − 35 = 35."
+  ],
+  "why": "Exchanging 1 ten for 10 ones keeps the number the same, so we can take away.",
+  "say": [
+   "Not enough ones: exchange.",
+   "Ones: 10 − 5 = 5.",
+   "Tens: 6 − 3 = 3.",
+   "70 − 35 = 35."
+  ],
+  "answer": "70 − 35 = 35."
+ },
+ "exit-0": {
+  "goal": "We find: where Aisha faces now.",
+  "steps": [
+   "Aisha starts facing N. Each quarter turn moves 1 letter.",
+   "Clockwise is the way clock hands go: N, E, S, W.",
+   "Move 1 letter clockwise: N to E.",
+   "So Aisha faces E."
+  ],
+  "why": "N, E, S and W go round the circle, and each quarter turn moves 1 letter.",
+  "say": [
+   "Start at N.",
+   "Quarter turn clockwise: 1 letter.",
+   "Aisha faces E."
+  ],
+  "answer": "Aisha faces E.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We decide: which turn is 12 to 9.",
+  "steps": [
+   "The minute hand starts at 12 and stops at 9.",
+   "Count the quarters: 12 to 3, 3 to 6, 6 to 9.",
+   "That is 3 quarters. Clock hands always turn clockwise.",
+   "So circle c) three-quarter turn clockwise."
+  ],
+  "why": "The clock has 4 quarters, and the hand turned 3 of them the clock way.",
+  "say": [
+   "12 to 3, 6, 9.",
+   "That is 3 quarters.",
+   "A three-quarter turn clockwise."
+  ],
+  "answer": "c) three-quarter turn clockwise."
+ },
+ "ido-0": {
+  "goal": "We decide: which turn is N to E.",
+  "steps": [
+   "The gray arrow points N: the start. The red arrow points E: the end.",
+   "Go round the short way: N to E. Count the quarters: 1.",
+   "It goes the way clock hands go: clockwise.",
+   "So circle a) quarter turn clockwise."
+  ],
+  "why": "N to E is 1 quarter of a full turn, the way clock hands go.",
+  "say": [
+   "Size first, then direction.",
+   "N to E is 1 quarter.",
+   "A quarter turn clockwise."
+  ],
+  "answer": "a) quarter turn clockwise."
+ },
+ "ido-1": {
+  "goal": "We find: where Ali faces now.",
+  "steps": [
+   "Ali starts facing N. Each quarter turn moves 1 letter.",
+   "Counterclockwise is the other way from clock hands.",
+   "Move 1 letter counterclockwise: N to W.",
+   "So circle b). Ali faces W now."
+  ],
+  "why": "Counterclockwise goes the other way from clock hands, so from N it goes to W.",
+  "say": [
+   "Start at N.",
+   "Go the other way.",
+   "1 quarter to W.",
+   "I circle b."
+  ],
+  "answer": "b) Ali faces W now."
+ },
+ "wedo-0": {
+  "goal": "We find: where the arrow faces now.",
+  "steps": [
+   "The arrow starts facing N. Each quarter turn moves 1 letter.",
+   "A half turn is 2 quarter turns, clockwise.",
+   "Move 2 letters: 1 to E, 2 to S.",
+   "So the arrow faces S."
+  ],
+  "why": "N, E, S and W go round the circle, and a half turn moves 2 letters.",
+  "say": [
+   "A half turn is 2 quarters.",
+   "N to E to S.",
+   "It faces S."
+  ],
+  "answer": "The arrow faces S."
+ },
+ "wedo-1": {
+  "goal": "We decide: which turn is 12 to 3.",
+  "steps": [
+   "The minute hand starts at 12 and stops at 3.",
+   "Count the quarters: 12 to 3 is 1 quarter.",
+   "Clock hands always turn clockwise.",
+   "So circle a) quarter turn clockwise."
+  ],
+  "why": "The clock has 4 quarters, and 12 to 3 is 1 of them, the clock way.",
+  "say": [
+   "12 to 3 is 1 quarter.",
+   "Clock hands go clockwise.",
+   "A quarter turn clockwise."
+  ],
+  "answer": "a) quarter turn clockwise."
+ },
+ "youdo-0": {
+  "goal": "We decide: which turn is it.",
+  "steps": [
+   "Look at the start: N. Look at the end: E.",
+   "Turn your pencil from N to E. Count the quarter turns: 1.",
+   "It goes the way clock hands go: clockwise.",
+   "So circle a) quarter turn clockwise."
+  ],
+  "why": "N to E is 1 quarter of a full turn, the way clock hands go.",
+  "say": [
+   "Size first, then direction.",
+   "N to E is 1 quarter.",
+   "A quarter turn clockwise."
+  ],
+  "answer": "a) quarter turn clockwise."
+ },
+ "youdo-1": {
+  "goal": "We decide: what size is the turn.",
+  "steps": [
+   "Look at the start: E. Look at the end: W.",
+   "Turn your pencil from E to W. Count the quarter turns: 1, 2.",
+   "2 quarter turns make a half turn.",
+   "So circle b) half turn."
+  ],
+  "why": "A full turn has 4 quarters, and 2 quarters make a half turn.",
+  "say": [
+   "E to W.",
+   "That is 2 quarters.",
+   "It is a half turn."
+  ],
+  "answer": "b) half turn."
+ },
+ "youdo-2": {
+  "goal": "We find: where the arrow faces now.",
+  "steps": [
+   "The arrow starts facing E. Each quarter turn moves 1 letter.",
+   "Clockwise is the way clock hands go: N, E, S, W.",
+   "Move 1 letter clockwise: E to S.",
+   "So the arrow faces S."
+  ],
+  "why": "N, E, S and W go round the circle, and each quarter turn moves 1 letter.",
+  "say": [
+   "Start at E.",
+   "Quarter turn clockwise: 1 letter.",
+   "It faces S."
+  ],
+  "answer": "The arrow faces S."
+ },
+ "youdo-3": {
+  "goal": "We find: where the arrow faces now.",
+  "steps": [
+   "The arrow starts facing N. Each quarter turn moves 1 letter.",
+   "Counterclockwise is the other way from clock hands.",
+   "A three-quarter turn is 3 quarter turns. Move 3 letters.",
+   "1 to W, 2 to S, 3 to E.",
+   "So the arrow faces E."
+  ],
+  "why": "Each quarter turn moves 1 letter, so 3 quarter turns move 3 letters.",
+  "say": [
+   "Start at N.",
+   "Go the other way.",
+   "W, S, E.",
+   "It faces E."
+  ],
+  "answer": "The arrow faces E."
+ },
+ "youdo-4": {
+  "goal": "We decide: which turn is 12 to 6.",
+  "steps": [
+   "The minute hand starts at 12 and stops at 6.",
+   "Count the quarters: 12 to 3, 3 to 6. That is 2.",
+   "2 quarters make a half turn. Clock hands always turn clockwise.",
+   "So circle b) half turn clockwise."
+  ],
+  "why": "The clock has 4 quarters, and 12 to 6 is 2 of them: halfway round.",
+  "say": [
+   "12 to 3, 6.",
+   "That is 2 quarters.",
+   "A half turn clockwise."
+  ],
+  "answer": "b) half turn clockwise."
+ },
+ "youdo-7": {
+  "goal": "We find: where the arrow points after a three-quarter turn clockwise.",
+  "steps": [
+   "The arrow starts facing N. Each quarter turn moves 1 letter.",
+   "Clockwise is the way clock hands go.",
+   "A three-quarter turn is 3 quarter turns. Move 3 letters.",
+   "1 to E, 2 to S, 3 to W.",
+   "So draw the arrow pointing to W."
+  ],
+  "why": "Each quarter turn moves 1 letter, so 3 quarter turns move 3 letters.",
+  "say": [
+   "Start at N.",
+   "Go the clock way.",
+   "E, S, W.",
+   "It points to W."
+  ],
+  "answer": "The arrow points to W."
  }
 }

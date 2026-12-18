@@ -117,5 +117,22 @@
    "35 × 4 = 140."
   ],
   "answer": "35 × 4 = 140."
+ },
+ "warm-1": {
+  "goal": "We decide: <, > or = for 1 third and 1 fifth.",
+  "steps": [
+   "Draw 2 bars the same length, in 3 and 5 equal parts.",
+   "Shade 1 part on each bar.",
+   "The more parts in a whole, the smaller each part.",
+   "Fifths are smaller parts than thirds.",
+   "So 1 third > 1 fifth."
+  ],
+  "why": "Both have 1 part, and thirds are bigger parts than fifths, so 1 third is greater.",
+  "say": [
+   "More parts means smaller parts.",
+   "Thirds are bigger parts.",
+   "1 third is greater than 1 fifth."
+  ],
+  "answer": "1 third > 1 fifth (1 third is greater than 1 fifth)."
  }
 }

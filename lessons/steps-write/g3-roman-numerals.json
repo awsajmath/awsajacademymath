@@ -45,5 +45,21 @@
    "The other part is 2."
   ],
   "answer": "72 = 70 + 2."
+ },
+ "warm-3": {
+  "goal": "We decide: which is greater, 2/9 or 6/9.",
+  "steps": [
+   "Draw 2 bars the same length, each in 9 equal parts.",
+   "Shade 2 parts and 6 parts.",
+   "The parts are the same size. Compare the shaded parts: 2 and 6.",
+   "So 6/9 is greater. Circle 6/9."
+  ],
+  "why": "The parts are the same size, so more shaded parts means a greater fraction.",
+  "say": [
+   "Same denominator: same size parts.",
+   "More parts is more.",
+   "6/9 is greater."
+  ],
+  "answer": "6/9 is greater."
  }
 }

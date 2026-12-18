@@ -307,5 +307,22 @@
    "The total is 750 g."
   ],
   "answer": "450 g + 300 g = 750 g."
+ },
+ "warm-3": {
+  "goal": "We find: 54 − 28.",
+  "steps": [
+   "Write 54 over 28, ones under ones.",
+   "Ones: 4 is less than 8. Exchange 1 ten: 14 − 8 = 6.",
+   "Tens: 5 is now 4. 4 − 2 = 2.",
+   "So 54 − 28 = 26."
+  ],
+  "why": "There were not enough ones, so we exchanged 1 ten for 10 ones. The number stays the same.",
+  "say": [
+   "Not enough ones.",
+   "Exchange 1 ten for 10 ones.",
+   "14 − 8 = 6.",
+   "54 − 28 = 26."
+  ],
+  "answer": "54 − 28 = 26."
  }
 }

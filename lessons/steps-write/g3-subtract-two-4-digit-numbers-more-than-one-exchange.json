@@ -232,5 +232,22 @@
    "910 − 456 = 454."
   ],
   "answer": "910 − 456 = 454."
+ },
+ "pre-0": {
+  "goal": "We find: 42 − 18.",
+  "steps": [
+   "Write 42 over 18, ones under ones. Ones: 2 is less than 8.",
+   "Exchange 1 ten for 10 ones. Ones: 12 − 8 = 4.",
+   "Tens: 4 is now 3. 3 − 1 = 2.",
+   "So 42 − 18 = 24."
+  ],
+  "why": "Exchanging 1 ten for 10 ones keeps the number the same, so we can take away.",
+  "say": [
+   "Not enough ones: exchange.",
+   "Ones: 12 − 8 = 4.",
+   "Tens: 3 − 1 = 2.",
+   "42 − 18 = 24."
+  ],
+  "answer": "42 − 18 = 24."
  }
 }

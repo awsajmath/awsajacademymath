@@ -114,5 +114,58 @@
    "is 30 dirhams."
   ],
   "answer": "30 dirhams"
+ },
+ "wedo-0": {
+  "goal": "We find: 43 − 7.",
+  "steps": [
+   "Draw a number line. Start at 43.",
+   "Split 7 into 3 and 4.",
+   "Jump back 3 to the ten: 43 − 3 = 40.",
+   "Jump back 4 more: 40 − 4 = 36.",
+   "So 43 − 7 = 36."
+  ],
+  "why": "We jumped back to 40 first, then took the rest. 3 and 4 make 7.",
+  "say": [
+   "7 is 3 and 4.",
+   "43 − 3 = 40.",
+   "40 − 4 = 36."
+  ],
+  "answer": "7 is 3 and 4. 43 − 3 = 40. 40 − 4 = 36, so 43 − 7 = 36."
+ },
+ "youdo-2": {
+  "goal": "We find: 31 − 4.",
+  "steps": [
+   "Write 31 over 4, ones under ones.",
+   "Ones: 1 is less than 4. Exchange 1 ten for 10 ones.",
+   "Now 2 tens and 11 ones. 11 − 4 = 7.",
+   "Tens: 2. Nothing to take away.",
+   "So 31 − 4 = 27."
+  ],
+  "why": "There were not enough ones, so we exchanged 1 ten for 10 ones. The number stays the same.",
+  "say": [
+   "Not enough ones.",
+   "Exchange 1 ten for 10 ones.",
+   "11 − 4 = 7.",
+   "31 − 4 = 27."
+  ],
+  "answer": "Exchange: 2 tens and 11 ones. 11 − 4 = 7. 31 − 4 = 27."
+ },
+ "youdo-3": {
+  "goal": "We find: 31 − 7, 64 − 9, 32 − 8 and 74 − 9.",
+  "steps": [
+   "Jump back to the ten first. Then take away the rest.",
+   "31 − 1 = 30. 30 − 6 = 24.",
+   "64 − 4 = 60. 60 − 5 = 55.",
+   "32 − 2 = 30. 30 − 6 = 24.",
+   "74 − 4 = 70. 70 − 5 = 65.",
+   "So the answers are 24, 55, 24 and 65."
+  ],
+  "why": "Jumping back to the ten first splits each take away into 2 easy parts.",
+  "say": [
+   "Jump back to the ten.",
+   "Then take away the rest.",
+   "24, 55, 24 and 65."
+  ],
+  "answer": "31 − 7 = 24. 64 − 9 = 55. 32 − 8 = 24. 74 − 9 = 65."
  }
 }

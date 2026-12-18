@@ -117,5 +117,123 @@
    "After turn 2: west."
   ],
   "answer": "After turn 1: east. After turn 2: west."
+ },
+ "wedo-0": {
+  "goal": "We find: the size of the turn.",
+  "steps": [
+   "The gray arrow is the start. The red arrow is the end.",
+   "The dashed lines cut the circle into 4 quarters.",
+   "Follow the blue arrow from right to up. Count the quarters: 1, 2, 3.",
+   "It goes the way clock hands go: clockwise.",
+   "So it is a three-quarter turn clockwise. Circle three-quarter."
+  ],
+  "why": "The arrow goes round 3 of the 4 quarters.",
+  "say": [
+   "I count the quarter turns.",
+   "1, 2, 3.",
+   "A three-quarter turn clockwise."
+  ],
+  "answer": "A three-quarter turn (clockwise)."
+ },
+ "wedo-1": {
+  "goal": "We decide: is the turn clockwise or counterclockwise.",
+  "steps": [
+   "The gray arrow is the start. The red arrow is the end.",
+   "The arrow starts pointing left. It ends pointing down.",
+   "Clockwise is the way clock hands go. Counterclockwise is the other way.",
+   "Left to down goes against the clock. It is 1 quarter.",
+   "So it is a quarter turn counterclockwise. Circle counterclockwise."
+  ],
+  "why": "Left to down goes the other way from clock hands.",
+  "say": [
+   "Against the clock is counterclockwise.",
+   "Left to down.",
+   "A quarter turn counterclockwise."
+  ],
+  "answer": "counterclockwise (a quarter turn)"
+ },
+ "wedo-2": {
+  "goal": "We find: the turn from 12 to 6.",
+  "steps": [
+   "The minute hand starts at 12 and stops at 6.",
+   "The clock has 4 quarters. 12 to 3 is 1 quarter.",
+   "Count the quarters the hand turns: 12 to 3, 3 to 6. That is 2.",
+   "2 quarters make a half turn.",
+   "So it is a half turn. Circle b."
+  ],
+  "why": "12 to 6 is 2 of the 4 quarters, half way around.",
+  "say": [
+   "12 to 6 is half way.",
+   "2 quarters make a half.",
+   "I circle b."
+  ],
+  "answer": "b) half turn"
+ },
+ "youdo-0": {
+  "goal": "We find: the size of the turn.",
+  "steps": [
+   "The gray arrow is the start. The red arrow is the end.",
+   "The dashed lines cut the circle into 4 quarters.",
+   "Follow the blue arrow from up to down. Count the quarters: 1, 2.",
+   "2 quarters make a half turn.",
+   "So it is a half turn. Circle half."
+  ],
+  "why": "Up to down is 2 of the 4 quarters, half way around.",
+  "say": [
+   "Up to down.",
+   "2 quarter turns.",
+   "It is a half turn."
+  ],
+  "answer": "half turn"
+ },
+ "youdo-1": {
+  "goal": "We decide: is the turn clockwise or counterclockwise.",
+  "steps": [
+   "The gray arrow is the start. The red arrow is the end.",
+   "The arrow starts pointing down. It ends pointing left.",
+   "Clockwise is the way clock hands go. Counterclockwise is the other way.",
+   "Down to left goes the way clock hands go. It is 1 quarter.",
+   "So it is a quarter turn clockwise. Circle clockwise."
+  ],
+  "why": "Down to left goes the same way as clock hands.",
+  "say": [
+   "Clockwise is the clock's way.",
+   "Down to left.",
+   "A quarter turn clockwise."
+  ],
+  "answer": "clockwise (a quarter turn)"
+ },
+ "youdo-2": {
+  "goal": "We find: where the arrow points after a quarter turn clockwise.",
+  "steps": [
+   "Lay your pencil on the arrow. It points up.",
+   "Clockwise is the way clock hands go.",
+   "Turn the pencil 1 quarter turn clockwise. Now it points right.",
+   "So draw an arrow pointing right."
+  ],
+  "why": "A quarter turn clockwise from up ends pointing right.",
+  "say": [
+   "Up, then a quarter turn.",
+   "Turn the clock's way.",
+   "The arrow points right."
+  ],
+  "answer": "An arrow pointing right."
+ },
+ "youdo-5": {
+  "goal": "We find: the turn from 12 to 9, clockwise.",
+  "steps": [
+   "The minute hand starts at 12 and stops at 9.",
+   "The clock has 4 quarters. 12 to 3 is 1 quarter.",
+   "Count clockwise: 12 to 3, 3 to 6, 6 to 9. That is 3.",
+   "3 quarters make a three-quarter turn.",
+   "So it is a three-quarter turn. Circle c."
+  ],
+  "why": "12 to 9 clockwise is 3 of the 4 quarters.",
+  "say": [
+   "12 to 3, 3 to 6.",
+   "6 to 9: 3 quarters.",
+   "I circle c."
+  ],
+  "answer": "c) three-quarter turn"
  }
 }

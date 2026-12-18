@@ -1,0 +1,19 @@
+{
+ "warm-2": {
+  "goal": "We decide: which is smaller, 2/3 or 2/9.",
+  "steps": [
+   "Draw 2 bars the same length, in 3 and 9 equal parts.",
+   "Shade 2 parts on each bar.",
+   "The more parts in a whole, the smaller each part.",
+   "Ninths are smaller parts than thirds.",
+   "So 2/9 is smaller. Circle 2/9."
+  ],
+  "why": "Both have 2 parts, and ninths are smaller parts than thirds, so 2/9 is smaller.",
+  "say": [
+   "More parts means smaller parts.",
+   "Ninths are smaller parts.",
+   "2/9 is less than 2/3."
+  ],
+  "answer": "2/9 (circle 2/9)."
+ }
+}

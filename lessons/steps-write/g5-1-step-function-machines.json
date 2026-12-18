@@ -14,5 +14,21 @@
    "Write each answer on top."
   ],
   "answer": "672 ÷ 4 = 168."
+ },
+ "pre-0": {
+  "goal": "We find: 45 − 9.",
+  "steps": [
+   "Write 45 over 9, ones under ones. Ones: 5 is less than 9.",
+   "Exchange 1 ten for 10 ones. Ones: 15 − 9 = 6.",
+   "Tens: 4 is now 3. Nothing to take away.",
+   "So 45 − 9 = 36."
+  ],
+  "why": "Exchanging 1 ten for 10 ones keeps the number the same, so we can take away.",
+  "say": [
+   "Not enough ones: exchange.",
+   "Ones: 15 − 9 = 6.",
+   "45 − 9 = 36."
+  ],
+  "answer": "45 − 9 = 36."
  }
 }

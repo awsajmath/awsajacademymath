@@ -128,5 +128,22 @@
    "356 + 248 = 604."
   ],
   "answer": "356 + 248 = 604."
+ },
+ "pre-1": {
+  "goal": "We find: 40 − 37.",
+  "steps": [
+   "Write 40 over 37, ones under ones. Ones: 0 is less than 7.",
+   "Exchange 1 ten for 10 ones. Ones: 10 − 7 = 3.",
+   "Tens: 4 is now 3. 3 − 3 = 0.",
+   "So 40 − 37 = 3."
+  ],
+  "why": "Exchanging 1 ten for 10 ones keeps the number the same, so we can take away.",
+  "say": [
+   "Not enough ones: exchange.",
+   "Ones: 10 − 7 = 3.",
+   "Tens: 3 − 3 = 0.",
+   "40 − 37 = 3."
+  ],
+  "answer": "40 − 37 = 3."
  }
 }

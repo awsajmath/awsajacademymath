@@ -81,5 +81,22 @@
    "351 + 263 = 614 m."
   ],
   "answer": "351 + 263 = 614 m."
+ },
+ "warm-2": {
+  "goal": "We decide: which is greater, 3 fifths or 3 eighths.",
+  "steps": [
+   "Draw 2 bars the same length, in 5 and 8 equal parts.",
+   "Shade 3 parts of each bar.",
+   "The more parts in a whole, the smaller each part.",
+   "Fifths are bigger parts than eighths.",
+   "So 3 fifths is greater. Circle 3 fifths."
+  ],
+  "why": "With the same number of shaded parts, the fraction with bigger parts is greater.",
+  "say": [
+   "Same numerator: 3 parts.",
+   "More parts, smaller parts.",
+   "3 fifths is greater."
+  ],
+  "answer": "3 fifths is greater."
  }
 }

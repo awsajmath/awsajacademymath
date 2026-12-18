@@ -311,5 +311,22 @@
    "10 tenths is 1."
   ],
   "answer": "10 tenths is 1."
+ },
+ "warm-2": {
+  "goal": "We decide: which is greater, 4 sevenths or 4 ninths.",
+  "steps": [
+   "Draw 2 bars the same length, in 7 and 9 equal parts.",
+   "Shade 4 parts on each bar.",
+   "The more parts in a whole, the smaller each part.",
+   "Ninths are smaller parts than sevenths.",
+   "So 4 sevenths is greater. Circle 4 sevenths."
+  ],
+  "why": "Both have 4 parts, and sevenths are bigger parts than ninths, so 4 sevenths is greater.",
+  "say": [
+   "More parts means smaller parts.",
+   "Sevenths are bigger parts.",
+   "4 sevenths is greater."
+  ],
+  "answer": "4 sevenths (circle 4 sevenths)."
  }
 }

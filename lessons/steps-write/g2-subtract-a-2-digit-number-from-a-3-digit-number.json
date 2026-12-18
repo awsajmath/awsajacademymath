@@ -111,5 +111,173 @@
    "212 − 42 = 170 cm."
   ],
   "answer": "212 − 42 = 170 cm."
+ },
+ "exit-0": {
+  "goal": "We find: 463 − 38.",
+  "steps": [
+   "Write 463 over 38, ones under ones.",
+   "Ones: 3 is less than 8. Exchange 1 ten: 13 − 8 = 5.",
+   "Tens: 6 is now 5. 5 − 3 = 2.",
+   "Hundreds: 4. Nothing to take away.",
+   "So 463 − 38 = 425."
+  ],
+  "why": "There were not enough ones, so we exchanged 1 ten for 10 ones. The number stays the same.",
+  "say": [
+   "Not enough ones.",
+   "Exchange 1 ten for 10 ones.",
+   "13 − 8 = 5.",
+   "463 − 38 = 425."
+  ],
+  "answer": "463 − 38 = 425.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: 302 − 45.",
+  "steps": [
+   "Write 302 over 45, ones under ones.",
+   "Ones: 2 is less than 5, and there are no tens.",
+   "Exchange 1 hundred for 10 tens, then 1 ten for 10 ones.",
+   "Now 2 hundreds, 9 tens, 12 ones. Ones: 12 − 5 = 7.",
+   "Tens: 9 − 4 = 5. Hundreds: 2, nothing to take away.",
+   "So 302 − 45 = 257."
+  ],
+  "why": "We exchanged 1 hundred for 10 tens, then 1 ten for 10 ones. The number stays the same.",
+  "say": [
+   "There are no tens.",
+   "Exchange 1 hundred, then 1 ten.",
+   "12 − 5 = 7.",
+   "302 − 45 = 257."
+  ],
+  "answer": "Exchange 1 hundred, then 1 ten: 2 hundreds, 9 tens, 12 ones. 302 − 45 = 257."
+ },
+ "ido-0": {
+  "goal": "We find: 351 − 26.",
+  "steps": [
+   "Write 351 over 26, ones under ones.",
+   "Ones: 1 is less than 6. Exchange 1 ten: 11 − 6 = 5.",
+   "Tens: 5 is now 4. 4 − 2 = 2.",
+   "Hundreds: 3. Nothing to take away.",
+   "So 351 − 26 = 325."
+  ],
+  "why": "There were not enough ones, so we exchanged 1 ten for 10 ones. The number stays the same.",
+  "say": [
+   "Not enough ones.",
+   "Exchange 1 ten for 10 ones.",
+   "11 − 6 = 5.",
+   "351 − 26 = 325."
+  ],
+  "answer": "351 − 26 = 325."
+ },
+ "ido-1": {
+  "goal": "We find: 201 − 37.",
+  "steps": [
+   "Write 201 over 37, ones under ones.",
+   "Ones: 1 is less than 7, and there are no tens.",
+   "Exchange 1 hundred for 10 tens, then 1 ten for 10 ones.",
+   "Now 1 hundred, 9 tens, 11 ones. Ones: 11 − 7 = 4.",
+   "Tens: 9 − 3 = 6. Hundreds: 1, nothing to take away.",
+   "So 201 − 37 = 164."
+  ],
+  "why": "We exchanged 1 hundred for 10 tens, then 1 ten for 10 ones. The number stays the same.",
+  "say": [
+   "There are no tens.",
+   "Exchange 1 hundred, then 1 ten.",
+   "11 − 7 = 4.",
+   "201 − 37 = 164."
+  ],
+  "answer": "Exchange 1 hundred, then 1 ten: 1 hundred, 9 tens, 11 ones. 201 − 37 = 164."
+ },
+ "pre-2": {
+  "goal": "We find: 372 − 145.",
+  "steps": [
+   "Write 372 over 145, ones under ones.",
+   "Ones: 2 is less than 5. Exchange 1 ten: 12 − 5 = 7.",
+   "Tens: 7 is now 6. 6 − 4 = 2.",
+   "Hundreds: 3 − 1 = 2.",
+   "So 372 − 145 = 227."
+  ],
+  "why": "There were not enough ones, so we exchanged 1 ten for 10 ones. The number stays the same.",
+  "say": [
+   "Not enough ones.",
+   "Exchange 1 ten for 10 ones.",
+   "12 − 5 = 7.",
+   "372 − 145 = 227."
+  ],
+  "answer": "372 − 145 = 227."
+ },
+ "wedo-0": {
+  "goal": "We find: 253 − 27.",
+  "steps": [
+   "Write 253 over 27, ones under ones.",
+   "Ones: 3 is less than 7. Exchange 1 ten: 13 − 7 = 6.",
+   "Tens: 5 is now 4. 4 − 2 = 2.",
+   "Hundreds: 2. Nothing to take away.",
+   "So 253 − 27 = 226."
+  ],
+  "why": "There were not enough ones, so we exchanged 1 ten for 10 ones. The number stays the same.",
+  "say": [
+   "Not enough ones.",
+   "Exchange 1 ten for 10 ones.",
+   "13 − 7 = 6.",
+   "253 − 27 = 226."
+  ],
+  "answer": "253 − 27 = 226."
+ },
+ "wedo-3": {
+  "goal": "We find: 400 − 26.",
+  "steps": [
+   "Write 400 over 26, ones under ones.",
+   "Ones: 0 is less than 6, and there are no tens.",
+   "Exchange 1 hundred for 10 tens, then 1 ten for 10 ones.",
+   "Now 3 hundreds, 9 tens, 10 ones. Ones: 10 − 6 = 4.",
+   "Tens: 9 − 2 = 7. Hundreds: 3, nothing to take away.",
+   "So 400 − 26 = 374."
+  ],
+  "why": "We exchanged 1 hundred for 10 tens, then 1 ten for 10 ones. The number stays the same.",
+  "say": [
+   "There are no tens.",
+   "Exchange 1 hundred, then 1 ten.",
+   "10 − 6 = 4.",
+   "400 − 26 = 374."
+  ],
+  "answer": "Exchange 1 hundred, then 1 ten: 3 hundreds, 9 tens, 10 ones. 400 − 26 = 374."
+ },
+ "youdo-0": {
+  "goal": "We find: 426 − 82.",
+  "steps": [
+   "Write 426 over 82, ones under ones.",
+   "Ones: 6 − 2 = 4.",
+   "Tens: 2 is less than 8. Exchange 1 hundred for 10 tens.",
+   "Now 3 hundreds and 12 tens. 12 − 8 = 4.",
+   "Hundreds: 3. Nothing to take away.",
+   "So 426 − 82 = 344."
+  ],
+  "why": "There were not enough tens, so we exchanged 1 hundred for 10 tens. The number stays the same.",
+  "say": [
+   "Not enough tens.",
+   "Exchange 1 hundred for 10 tens.",
+   "12 − 8 = 4.",
+   "426 − 82 = 344."
+  ],
+  "answer": "Exchange: 3 hundreds and 12 tens. 426 − 82 = 344.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-1": {
+  "goal": "We find: 265 − 38.",
+  "steps": [
+   "Write 265 over 38, ones under ones.",
+   "Ones: 5 is less than 8. Exchange 1 ten: 15 − 8 = 7.",
+   "Tens: 6 is now 5. 5 − 3 = 2.",
+   "Hundreds: 2. Nothing to take away.",
+   "So 265 − 38 = 227."
+  ],
+  "why": "There were not enough ones, so we exchanged 1 ten for 10 ones. The number stays the same.",
+  "say": [
+   "Not enough ones.",
+   "Exchange 1 ten for 10 ones.",
+   "15 − 8 = 7.",
+   "265 − 38 = 227."
+  ],
+  "answer": "Exchange: 5 tens and 15 ones. 265 − 38 = 227."
  }
 }

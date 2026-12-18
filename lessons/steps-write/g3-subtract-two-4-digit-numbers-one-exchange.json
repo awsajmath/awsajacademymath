@@ -211,5 +211,22 @@
    "527 − 62 = 465."
   ],
   "answer": "527 − 62 = 465."
+ },
+ "pre-0": {
+  "goal": "We find: 57 − 28.",
+  "steps": [
+   "Write 57 over 28, ones under ones.",
+   "Ones: 7 is less than 8. Exchange 1 ten: 17 − 8 = 9.",
+   "Tens: 5 is now 4. 4 − 2 = 2.",
+   "So 57 − 28 = 29."
+  ],
+  "why": "There were not enough ones, so we exchanged 1 ten for 10 ones. The number stays the same.",
+  "say": [
+   "Not enough ones.",
+   "Exchange 1 ten for 10 ones.",
+   "17 − 8 = 9.",
+   "57 − 28 = 29."
+  ],
+  "answer": "57 − 28 = 29."
  }
 }

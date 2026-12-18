@@ -335,5 +335,39 @@
    "It is 20 minutes, not 60."
   ],
   "answer": "No. From 4:50 to 5:10 is 20 minutes."
+ },
+ "pre-2": {
+  "goal": "We find: 60 − 35.",
+  "steps": [
+   "Write 60 over 35, ones under ones.",
+   "Ones: 0 is less than 5. Exchange 1 ten: 10 − 5 = 5.",
+   "Tens: 6 is now 5. 5 − 3 = 2.",
+   "So 60 − 35 = 25."
+  ],
+  "why": "There were not enough ones, so we exchanged 1 ten for 10 ones. The number stays the same.",
+  "say": [
+   "Not enough ones.",
+   "Exchange 1 ten for 10 ones.",
+   "10 − 5 = 5.",
+   "60 − 35 = 25."
+  ],
+  "answer": "60 − 35 = 25."
+ },
+ "warm-2": {
+  "goal": "We find: 92 − 47.",
+  "steps": [
+   "Write 92 over 47, ones under ones.",
+   "Ones: 2 is less than 7. Exchange 1 ten: 12 − 7 = 5.",
+   "Tens: 9 is now 8. 8 − 4 = 4.",
+   "So 92 − 47 = 45."
+  ],
+  "why": "There were not enough ones, so we exchanged 1 ten for 10 ones. The number stays the same.",
+  "say": [
+   "Not enough ones.",
+   "Exchange 1 ten for 10 ones.",
+   "12 − 7 = 5.",
+   "92 − 47 = 45."
+  ],
+  "answer": "92 − 47 = 45."
  }
 }

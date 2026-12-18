@@ -95,5 +95,22 @@
    "36 − 21 = 15."
   ],
   "answer": "36 + 21 = 57 and 36 − 21 = 15."
+ },
+ "ido-1": {
+  "goal": "We find: the difference between 72 and 46.",
+  "steps": [
+   "Write 72 over 46, ones under ones. Ones: 2 is less than 6.",
+   "Exchange 1 ten for 10 ones. Ones: 12 − 6 = 6.",
+   "Tens: 7 is now 6. 6 − 4 = 2.",
+   "So 72 − 46 = 26."
+  ],
+  "why": "Exchanging 1 ten for 10 ones keeps the number the same, so we can take away.",
+  "say": [
+   "Not enough ones: exchange.",
+   "Ones: 12 − 6 = 6.",
+   "Tens: 6 − 4 = 2.",
+   "72 − 46 = 26."
+  ],
+  "answer": "72 − 46 = 26."
  }
 }

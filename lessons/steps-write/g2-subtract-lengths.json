@@ -208,5 +208,22 @@
    "8 − 3 = 5 cm."
   ],
   "answer": "30 mm = 3 cm. 8 cm − 30 mm = 5 cm."
+ },
+ "pre-2": {
+  "goal": "We find: 72 − 45.",
+  "steps": [
+   "Write 72 over 45, ones under ones. Ones: 2 is less than 5.",
+   "Exchange 1 ten for 10 ones. Ones: 12 − 5 = 7.",
+   "Tens: 7 is now 6. 6 − 4 = 2.",
+   "So 72 − 45 = 27."
+  ],
+  "why": "Exchanging 1 ten for 10 ones keeps the number the same, so we can take away.",
+  "say": [
+   "Not enough ones: exchange.",
+   "Ones: 12 − 5 = 7.",
+   "Tens: 6 − 4 = 2.",
+   "72 − 45 = 27."
+  ],
+  "answer": "72 − 45 = 27."
  }
 }

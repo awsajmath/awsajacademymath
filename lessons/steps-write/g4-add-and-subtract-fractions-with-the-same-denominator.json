@@ -217,5 +217,22 @@
    "23 × 4 = 92."
   ],
   "answer": "23 × 4 = 92."
+ },
+ "warm-1": {
+  "goal": "We decide: <, > or = to compare 7/4 and 9/4.",
+  "steps": [
+   "Draw 2 bars the same length, 3 wholes long, each whole in 4 parts.",
+   "Shade 7 parts and 9 parts.",
+   "The parts are the same size (fourths).",
+   "Compare the shaded parts: 7 is less than 9.",
+   "So 7/4 < 9/4."
+  ],
+  "why": "The parts are the same size, so the fraction with more parts is greater.",
+  "say": [
+   "Same-size parts.",
+   "More parts is greater.",
+   "7/4 is less than 9/4."
+  ],
+  "answer": "7/4 < 9/4 (7/4 is less than 9/4)."
  }
 }

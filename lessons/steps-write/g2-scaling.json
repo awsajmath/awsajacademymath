@@ -13,5 +13,22 @@
    "There are 3 equal parts."
   ],
   "answer": "The bar has 3 equal parts."
+ },
+ "warm-3": {
+  "goal": "We find: 63 − 28.",
+  "steps": [
+   "Write 63 over 28, ones under ones. Ones: 3 is less than 8.",
+   "Exchange 1 ten for 10 ones. Ones: 13 − 8 = 5.",
+   "Tens: 6 is now 5. 5 − 2 = 3.",
+   "So 63 − 28 = 35."
+  ],
+  "why": "Exchanging 1 ten for 10 ones keeps the number the same, so we can take away.",
+  "say": [
+   "Not enough ones: exchange.",
+   "Ones: 13 − 8 = 5.",
+   "Tens: 5 − 2 = 3.",
+   "63 − 28 = 35."
+  ],
+  "answer": "63 − 28 = 35."
  }
 }

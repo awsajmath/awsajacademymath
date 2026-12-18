@@ -245,5 +245,22 @@
   ],
   "answer": "The pencil is about 4 inches long.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "warm-3": {
+  "goal": "We find: 52 − 28.",
+  "steps": [
+   "Write 52 over 28, ones under ones. Ones: 2 is less than 8.",
+   "Exchange 1 ten for 10 ones. Ones: 12 − 8 = 4.",
+   "Tens: 5 is now 4. 4 − 2 = 2.",
+   "So 52 − 28 = 24."
+  ],
+  "why": "Exchanging 1 ten for 10 ones keeps the number the same, so we can take away.",
+  "say": [
+   "Not enough ones: exchange.",
+   "Ones: 12 − 8 = 4.",
+   "Tens: 4 − 2 = 2.",
+   "52 − 28 = 24."
+  ],
+  "answer": "52 − 28 = 24."
  }
 }

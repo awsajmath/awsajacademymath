@@ -130,5 +130,22 @@
    "60 + 9 = 69."
   ],
   "answer": "23 × 3 = 69."
+ },
+ "warm-2": {
+  "goal": "We find: the sign between 1 fourth and 1 third.",
+  "steps": [
+   "Draw 2 bars the same length, in 4 and 3 equal parts.",
+   "Shade 1 part of each bar.",
+   "The more parts in a whole, the smaller each part.",
+   "Thirds are bigger parts than fourths.",
+   "So 1 fourth < 1 third. The open side faces 1 third."
+  ],
+  "why": "With the same number of shaded parts, the fraction with bigger parts is greater.",
+  "say": [
+   "Same numerator: 1 part.",
+   "More parts, smaller parts.",
+   "1 fourth < 1 third."
+  ],
+  "answer": "1 fourth < 1 third"
  }
 }

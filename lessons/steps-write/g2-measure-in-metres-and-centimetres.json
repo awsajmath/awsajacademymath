@@ -180,5 +180,22 @@
   ],
   "answer": "The straw is 9 cm long.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "warm-3": {
+  "goal": "We find: 54 − 27.",
+  "steps": [
+   "Write 54 over 27, ones under ones.",
+   "Ones: 4 is less than 7. Exchange 1 ten: 14 − 7 = 7.",
+   "Tens: 5 is now 4. 4 − 2 = 2.",
+   "So 54 − 27 = 27."
+  ],
+  "why": "There were not enough ones, so we exchanged 1 ten for 10 ones. The number stays the same.",
+  "say": [
+   "Not enough ones.",
+   "Exchange 1 ten for 10 ones.",
+   "14 − 7 = 7.",
+   "54 − 27 = 27."
+  ],
+  "answer": "54 − 27 = 27."
  }
 }

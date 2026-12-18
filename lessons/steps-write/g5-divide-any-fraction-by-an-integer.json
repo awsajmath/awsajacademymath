@@ -13,5 +13,22 @@
    "2 fifths = 4 tenths."
   ],
   "answer": "2/5 = 4/10"
+ },
+ "pre-2": {
+  "goal": "We decide: which is smaller, 1/6 or 1/12.",
+  "steps": [
+   "Draw 2 bars the same length, in 6 and 12 equal parts.",
+   "Shade 1 part of each bar.",
+   "The more parts in a whole, the smaller each part.",
+   "Sixths are bigger parts than twelfths.",
+   "So 1/12 is smaller. Circle 1/12."
+  ],
+  "why": "With the same number of shaded parts, the fraction with bigger parts is greater.",
+  "say": [
+   "Same numerator: 1 part.",
+   "More parts, smaller parts.",
+   "1/12 is smaller."
+  ],
+  "answer": "1/12 is smaller."
  }
 }

@@ -207,5 +207,22 @@
    "7 fifths left"
   ],
   "answer": "7/5 = 1 2/5"
+ },
+ "warm-0": {
+  "goal": "We find: 81 − 46.",
+  "steps": [
+   "Write 81 over 46, ones under ones.",
+   "Ones: 1 is less than 6. Exchange 1 ten: 11 − 6 = 5.",
+   "Tens: 8 is now 7. 7 − 4 = 3.",
+   "So 81 − 46 = 35."
+  ],
+  "why": "There were not enough ones, so we exchanged 1 ten for 10 ones. The number stays the same.",
+  "say": [
+   "Not enough ones.",
+   "Exchange 1 ten for 10 ones.",
+   "11 − 6 = 5.",
+   "81 − 46 = 35."
+  ],
+  "answer": "81 − 46 = 35."
  }
 }

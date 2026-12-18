@@ -47,5 +47,22 @@
    "151 + 426 = 577."
   ],
   "answer": "151 + 426 = 577."
+ },
+ "warm-2": {
+  "goal": "We decide: which is greater, 2 ninths or 2 fifths.",
+  "steps": [
+   "Draw 2 bars the same length, in 9 and 5 equal parts.",
+   "Shade 2 parts on each bar.",
+   "The more parts in a whole, the smaller each part.",
+   "Ninths are smaller parts than fifths.",
+   "So 2 fifths is greater. Circle 2 fifths."
+  ],
+  "why": "Both have 2 parts, and fifths are bigger parts than ninths, so 2 fifths is greater.",
+  "say": [
+   "More parts means smaller parts.",
+   "Fifths are bigger parts.",
+   "2 fifths is greater."
+  ],
+  "answer": "2 fifths (circle 2 fifths)."
  }
 }

@@ -222,5 +222,24 @@
    "Change: QR 3 and 55 dh."
   ],
   "answer": "Total QR 6 and 45 dh. Change QR 3 and 55 dh."
+ },
+ "pre-0": {
+  "goal": "We find: 100 − 65.",
+  "steps": [
+   "Write 100 over 65, ones under ones. Start with the ones.",
+   "Ones: 0 is less than 5. There are 0 tens too.",
+   "Exchange 1 hundred for 10 tens. Then exchange 1 ten for 10 ones.",
+   "Ones: 10 − 5 = 5.",
+   "Tens: 9 − 6 = 3. Hundreds: 0 are left.",
+   "So 100 − 65 = 35."
+  ],
+  "why": "Exchanging keeps the number the same: 100 is 9 tens and 10 ones.",
+  "say": [
+   "Exchange 1 hundred, then 1 ten.",
+   "Ones: 10 − 5 = 5.",
+   "Tens: 9 − 6 = 3.",
+   "100 − 65 = 35."
+  ],
+  "answer": "100 − 65 = 35."
  }
 }

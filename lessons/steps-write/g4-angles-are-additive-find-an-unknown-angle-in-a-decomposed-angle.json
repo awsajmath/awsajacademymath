@@ -290,5 +290,22 @@
    "1 half = 2 fourths."
   ],
   "answer": "1/2 = 2/4"
+ },
+ "pre-0": {
+  "goal": "We find: 90 − 35.",
+  "steps": [
+   "Write 90 over 35, ones under ones. Ones: 0 is less than 5.",
+   "Exchange 1 ten for 10 ones. Ones: 10 − 5 = 5.",
+   "Tens: 9 is now 8. 8 − 3 = 5.",
+   "So 90 − 35 = 55."
+  ],
+  "why": "Exchanging 1 ten for 10 ones keeps the number the same, so we can take away.",
+  "say": [
+   "Not enough ones: exchange.",
+   "Ones: 10 − 5 = 5.",
+   "Tens: 8 − 3 = 5.",
+   "90 − 35 = 55."
+  ],
+  "answer": "90 − 35 = 55."
  }
 }

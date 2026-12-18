@@ -320,5 +320,22 @@
    "2 × 16 = 32."
   ],
   "answer": "2 × 16 = 32."
+ },
+ "warm-3": {
+  "goal": "We decide: <, > or = to compare 3/5 and 4/5.",
+  "steps": [
+   "Draw 2 bars the same length, each in 5 equal parts.",
+   "Shade 3 parts and 4 parts.",
+   "The parts are the same size (fifths).",
+   "Compare the shaded parts: 3 is less than 4.",
+   "So 3/5 < 4/5."
+  ],
+  "why": "The parts are the same size, so the fraction with more parts is greater.",
+  "say": [
+   "Same-size parts.",
+   "More parts is greater.",
+   "3/5 is less than 4/5."
+  ],
+  "answer": "3/5 < 4/5 (3/5 is less than 4/5)."
  }
 }

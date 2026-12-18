@@ -43,5 +43,22 @@
    "It is 100 dirhams."
   ],
   "answer": "The total is 100 dirhams."
+ },
+ "warm-1": {
+  "goal": "We find: 92 − 47.",
+  "steps": [
+   "Write 92 over 47, ones under ones.",
+   "Ones: 2 is less than 7. Exchange 1 ten: 12 − 7 = 5.",
+   "Tens: 9 is now 8. 8 − 4 = 4.",
+   "So 92 − 47 = 45."
+  ],
+  "why": "There were not enough ones, so we exchanged 1 ten for 10 ones. The number stays the same.",
+  "say": [
+   "Not enough ones.",
+   "Exchange 1 ten for 10 ones.",
+   "12 − 7 = 5.",
+   "92 − 47 = 45."
+  ],
+  "answer": "92 − 47 = 45."
  }
 }

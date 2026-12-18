@@ -48,5 +48,21 @@
   ],
   "answer": "The perimeter is 24 m.",
   "note": "The side lengths are only in the card's picture; they are taken from the guide and key."
+ },
+ "warm-3": {
+  "goal": "We decide: which is greater, 3/8 or 5/8.",
+  "steps": [
+   "Draw 2 bars the same length, each in 8 equal parts.",
+   "Shade 3 parts and 5 parts.",
+   "The parts are the same size. Compare the shaded parts: 3 and 5.",
+   "So 5/8 is greater. Circle 5/8."
+  ],
+  "why": "The parts are the same size, so more shaded parts means a greater fraction.",
+  "say": [
+   "Same denominator: same size parts.",
+   "More parts is more.",
+   "5/8 is greater."
+  ],
+  "answer": "5/8 is greater."
  }
 }

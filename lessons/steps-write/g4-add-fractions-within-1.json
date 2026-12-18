@@ -305,5 +305,21 @@
    "524 − 187 = 337."
   ],
   "answer": "524 − 187 = 337."
+ },
+ "warm-2": {
+  "goal": "We find: the sign between 5/8 and 3/8.",
+  "steps": [
+   "Draw 2 bars the same length, each in 8 equal parts.",
+   "Shade 5 parts and 3 parts.",
+   "The parts are the same size. Compare the shaded parts: 5 and 3.",
+   "So 5/8 > 3/8. The open side faces 5/8."
+  ],
+  "why": "The parts are the same size, so more shaded parts means a greater fraction.",
+  "say": [
+   "Same denominator: same size parts.",
+   "More parts is more.",
+   "5/8 > 3/8."
+  ],
+  "answer": "5/8 > 3/8"
  }
 }

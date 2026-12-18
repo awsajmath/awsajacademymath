@@ -235,5 +235,22 @@
   ],
   "answer": "A straight line. Each point is 1 across and 2 up from the last.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "warm-2": {
+  "goal": "We find: 83 − 27.",
+  "steps": [
+   "Write 83 over 27, ones under ones.",
+   "Ones: 3 is less than 7. Exchange 1 ten: 13 − 7 = 6.",
+   "Tens: 8 is now 7. 7 − 2 = 5.",
+   "So 83 − 27 = 56."
+  ],
+  "why": "There were not enough ones, so we exchanged 1 ten for 10 ones. The number stays the same.",
+  "say": [
+   "Not enough ones.",
+   "Exchange 1 ten for 10 ones.",
+   "13 − 7 = 6.",
+   "83 − 27 = 56."
+  ],
+  "answer": "83 − 27 = 56."
  }
 }

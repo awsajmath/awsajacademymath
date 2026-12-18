@@ -226,5 +226,21 @@
    "Short hand between 9 and 10."
   ],
   "answer": "Long hand to 6; short hand halfway between 9 and 10."
+ },
+ "warm-2": {
+  "goal": "We decide: is the turn clockwise or counterclockwise.",
+  "steps": [
+   "Find the gray arrow: the start.",
+   "Follow the blue arrow to the red arrow.",
+   "Clock hands go the other way.",
+   "So it is a turn counterclockwise."
+  ],
+  "why": "Clockwise is the way clock hands go; this turn goes the other way.",
+  "say": [
+   "Follow the blue arrow.",
+   "Not the way clock hands go.",
+   "Counterclockwise."
+  ],
+  "answer": "counterclockwise"
  }
 }
