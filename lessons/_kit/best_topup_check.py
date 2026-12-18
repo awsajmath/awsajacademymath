@@ -34,6 +34,17 @@ def in_text(v, text):
     return re.search(r'(?<![\d.])' + re.escape(s) + r'(?![\d])', T) is not None
 
 
+_SW = None
+
+
+def SWAPS():
+    global _SW
+    if _SW is None:
+        p = os.path.join(KIT, 'best_topup_swaps.json')
+        _SW = json.load(open(p, encoding='utf-8')) if os.path.isfile(p) else {}
+    return _SW
+
+
 def check(path):
     inp = path.replace('/out/', '/in/')
     rows = json.load(open(inp, encoding='utf-8'))
@@ -44,19 +55,22 @@ def check(path):
     for i, (r, o) in enumerate(zip(rows, out)):
         tag = f"{r['slug']} {r['q']}"
         if o.get('slug') != r['slug'] or o.get('q') != r['q']: print(f'  row {i}: slug/q mismatch {o.get("slug")} {o.get("q")}'); err += 1; continue
-        have = {c['k'] for c in r['current']}; add = o.get('add') or []
+        SW = SWAPS()
+        sk = lambda c: SW.get(json.dumps(c, sort_keys=True), c.get('k'))     # the tool it really opens (player.js SWAP)
+        have = {c['k'] for c in r['current']} | {sk(c) for c in r['current'] if isinstance(c, dict)}; add = o.get('add') or []
         good = []
         BAD = {json.dumps(c, sort_keys=True) for c in json.load(open(os.path.join(KIT, 'best_topup_bad.json')))} if os.path.isfile(os.path.join(KIT, 'best_topup_bad.json')) else set()
         for c in add:
             k = c.get('k') if isinstance(c, dict) else None
             if k not in TC.CATALOG: print(f'  {tag}: unknown key {k}'); err += 1; continue
             if k in have: print(f'  {tag}: {k} already in the row'); err += 1; continue
+            if sk(c) in have: print(f'  {tag}: {k} opens as {sk(c)}, already in the row, dropped'); continue
             try: TC.validate_best([c])
             except Exception as e: print(f'  {tag}: {k} refused: {e}'); err += 1; continue
             if json.dumps(c, sort_keys=True) in BAD: print(f'  {tag}: {k} opens as coming soon, dropped'); continue
             miss = [v for v in nums(c) if not in_text(v, r['text'])]
             if miss: print(f'  {tag}: warn {k} numbers not in text: {miss[:5]}'); warn += 1
-            have.add(k); good.append(c)
+            have.add(k); have.add(sk(c)); good.append(c)
         if len(r['current']) + len(good) < 3 and not o.get('short_because'): print(f'  {tag}: under 3 and no short_because'); warn += 1
         if good:
             import best_topup as BT
