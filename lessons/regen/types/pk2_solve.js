@@ -128,6 +128,7 @@ module.exports = {
       let answer;
       if (f === '[] tens and [] ones. [] in all.') answer = [g, o, tot];
       else if (f === '[] tens') answer = [g];
+      else if (f === '[] ten [] ones' || f === '[] ten and [] ones') { H.ok(g === 1 && o >= 1, 'pk_groups: a teen number'); answer = [g, o]; }
       else if (f === '[] groups of 10. [] in all.') answer = [g, tot];
       else { H.ok(f === '[] in all.', 'pk_groups: a known frame'); answer = [tot]; }
       return { answer: answer.map(String), score: [tot] };
@@ -177,6 +178,35 @@ module.exports = {
       return { answer: [key], key, score: [bs.length] };
     },
 
+    pk_shows(p, H) {
+      const pr = p.prompt, n = +/(?:show|shows|with) (\d+)\b/.exec(pr)[1];
+      const vals = sets(p.picture).map((s) => { const t = H.svgTexts(s); return t.length ? +t[0] : count(H, s); });
+      const right = vals.map((v, i) => (v === n ? i : -1)).filter((i) => i >= 0);
+      H.ok(right.length >= 2 && right.length < vals.length && vals.every((v) => v >= 1), 'pk_shows: some cards show the number');
+      if (/Circle the 2 plates/.test(pr)) H.ok(right.length === 2, 'pk_shows: exactly 2 plates');
+      H.ok(JSON.stringify(keyedSets(p.meta.keyPicture)) === JSON.stringify(right), 'pk_shows: the key circles every right card');
+      const letters = H.svgTexts(p.picture).filter((x) => /^[A-F]$/.test(x));
+      const plates = /plates/.test(pr);
+      const key = letters.length ? right.map((i) => letters[i]).join(' and ') : 'the ' + right.length + ' ' + (plates ? 'plates' : 'cards') + ' that show ' + n;
+      return { answer: [key], key, score: [n] };
+    },
+
+    pk_toframe(p, H) {
+      const n = count(H, part(p.picture, 'given')), k = part(p.meta.keyPicture, 'frame');
+      H.ok(count(H, part(p.picture, 'frame')) === 0 && count(H, k) === n, 'pk_toframe: an empty frame; the key shows the dots');
+      const key = n > 5 ? n + ': 5 on top and ' + (n - 5) + ' more' : n + ' on the top row';
+      return { answer: [key], key, score: [n] };
+    },
+
+    pk_tower(p, H) {
+      const ss = sets(p.picture), c = ss.map((s) => (/data-gap="1"/.test(s) ? null : count(H, s))), g = c.indexOf(null);
+      H.ok(g > 0 && g < c.length - 1 && c.filter((x) => x === null).length === 1, 'pk_tower: one gap inside the staircase');
+      c.forEach((x, i) => { if (i && x !== null && c[i - 1] !== null) H.ok(x === c[i - 1] + 1, 'pk_tower: 1 more each time'); });
+      const m = c[g - 1] + 1;
+      H.ok(c[g + 1] === m + 1, 'pk_tower: the gap fits between');
+      return { answer: [String(m)], correct: p.choices.items.map((x, i) => (+x === m ? i : -1)).filter((i) => i >= 0), score: [m] };
+    },
+
     pk_drawpv(p, H) {
       const mm = /show (\d+)|^Draw (\d+)/.exec(p.prompt), n = +(mm[1] || mm[2]), key = p.meta.keyPicture;
       H.ok(!/data-pv=/.test(p.picture), 'pk_drawpv: the chart is empty');
@@ -196,13 +226,16 @@ module.exports = {
     pk_plates: [{}, { q: 'circle' }, { q: 'findc' }],
     pk_side: [{}, { ask: 'lr' }, { ask: 'rows', grades: 'G2' }, { ask: 'ba', grades: 'K G1' }],
     pk_counton: [{}, { q: 'land', grades: 'G1' }, { q: 'circle', grades: 'G1' }],
-    pk_groups: [{}, { q: 'circle' }, { q: 'pack', obj: 'pencils' }, { q: 'rod' }, { q: 'counters' }, { q: 'total' }, { ask: 'tensall' }, { ask: 'tens' },
+    pk_groups: [{}, { q: 'circle' }, { q: 'pack', obj: 'pencils' }, { q: 'rod' }, { q: 'counters' }, { q: 'total' }, { ask: 'tensall' }, { ask: 'tens' }, { ask: 'teen', grades: 'K' }, { ask: 'teen', q: 'complete', grades: 'K' },
       { ask: 'gall', obj: 'stars', grades: 'G1' }, { ask: 'gall', q: 'circle', grades: 'G1' }, { ask: 'bags', obj: 'candies', q: 'there', grades: 'K' },
       { ask: 'bags', size: 50, obj: 'cards', grades: 'G2' }, { ask: 'bags', size: 100, obj: 'pencils', bag: 'box', q: 'each', grades: 'G2' },
       { ask: 'skip', size: 2, grades: 'G1' }, { ask: 'skip', size: 3, grades: 'G1' }, { ask: 'skip', size: 5, grades: 'G1' }, { ask: 'skip', size: 10, grades: 'G1' },
       { ask: 'skip', size: 2, obj: 'cubes', q: 'total', grades: 'G1' }, { ask: 'who', grades: 'K G1' }, { ask: 'who', q: 'more', obj: 'marbles', grades: 'G1' }, { ask: 'who', q: 'fewer', grades: 'G1' }],
     pk_sort: [{}, { attr: 'size', val: 'big' }, { attr: 'holes', val: '2' }, { attr: 'shape', val: 'round' }, { ask: 'odd' }, { ask: 'odd', q: 'not' }, { ask: 'rule', val: 'red' },
       { ask: 'rule', attr: 'shape', val: 'round', q: 'in' }, { ask: 'hoops' }, { ask: 'hoops', attr: 'holes' }, { ask: 'hoops', attr: 'size', q: 'how' }, { ask: 'count' }, { ask: 'count', val: 'yellow', obj: 'counters' }],
+    pk_shows: [{}, { q: 'circle' }, { q: 'every' }, { q: 'plates' }, { q: 'two' }, { lt: 1, grades: 'K' }, { lt: 1, hw: 'sets', grades: 'K' }],
+    pk_toframe: [{}],
+    pk_tower: [{}, { q: 'which' }],
     pk_drawpv: [{}, { how: 'counters' }, { how: 'lines' }, { how: 'tens', box: 1 }, { how: 'lines', box: 1 }]
   }
 };

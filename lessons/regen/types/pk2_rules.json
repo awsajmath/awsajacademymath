@@ -536,6 +536,133 @@
    },
    "number": "show (\\d+)",
    "nparam": "d"
+  },
+  {
+   "type": "pk_shows",
+   "match": "^Find the cards that show (\\d+)\\. \\|$",
+   "grades": "PK",
+   "params": {
+    "q": "find"
+   },
+   "number": "show (\\d+)",
+   "nparam": "d"
+  },
+  {
+   "type": "pk_shows",
+   "match": "^Circle the cards that show (\\d+)\\. \\|$",
+   "grades": "PK",
+   "params": {
+    "q": "circle"
+   },
+   "number": "show (\\d+)",
+   "nparam": "d"
+  },
+  {
+   "type": "pk_shows",
+   "match": "^Circle every card that shows (\\d+)\\. \\|$",
+   "grades": "PK",
+   "params": {
+    "q": "every"
+   },
+   "number": "shows (\\d+)",
+   "nparam": "d"
+  },
+  {
+   "type": "pk_shows",
+   "match": "^Circle the plates with (\\d+) dots\\. \\|$",
+   "grades": "PK",
+   "params": {
+    "q": "plates"
+   },
+   "number": "with (\\d+)",
+   "nparam": "d"
+  },
+  {
+   "type": "pk_shows",
+   "match": "^Circle the 2 plates with (\\d+) dots\\. \\|$",
+   "grades": "PK",
+   "params": {
+    "q": "two"
+   },
+   "number": "with (\\d+)",
+   "nparam": "d"
+  },
+  {
+   "type": "pk_shows",
+   "match": "^Circle all the (?:pictures|sets) that show (\\d+)\\. \\| A B C$",
+   "grades": "K",
+   "params": {
+    "lt": 1,
+    "hw": [
+     "all the (pictures|sets)",
+     1,
+     "str"
+    ]
+   },
+   "number": "show (\\d+)",
+   "nparam": "d"
+  },
+  {
+   "type": "pk_toframe",
+   "match": "^Show the dots on the ten frame\\. \\|$",
+   "grades": "PK",
+   "number": "\\| (\\d+)",
+   "nparam": "d"
+  },
+  {
+   "type": "pk_tower",
+   "match": "^Find the missing tower\\. Circle its number\\. \\|$",
+   "grades": "PK",
+   "params": {
+    "q": "find"
+   },
+   "number": "\\| (\\d+)",
+   "nparam": "d"
+  },
+  {
+   "type": "pk_tower",
+   "match": "^(?:The kangaroo takes a tower\\. )?Which tower is missing\\? \\|$",
+   "grades": "PK",
+   "params": {
+    "q": "which"
+   },
+   "number": "\\| (?:the tower of )?(\\d+)",
+   "nparam": "d"
+  },
+  {
+   "type": "pk_groups",
+   "match": "^How many tens\\? How many ones\\? \\| ten ones$",
+   "grades": "K",
+   "params": {
+    "ask": "teen"
+   },
+   "number": "1 ten (?:and )?(\\d)",
+   "nparam": "x"
+  },
+  {
+   "type": "pk_groups",
+   "match": "^Count the tens\\. Count the ones\\. Complete\\. \\| ten and ones$",
+   "grades": "K",
+   "params": {
+    "ask": "teen",
+    "q": "complete"
+   },
+   "number": "1 ten (?:and )?(\\d)",
+   "nparam": "x"
+  },
+  {
+   "type": "pk_setpick",
+   "match": "^Circle the ten frame that shows (\\d)\\. \\| A B$",
+   "grades": "K",
+   "params": {
+    "look": "frame",
+    "which": "n",
+    "q": "shows",
+    "lt": 1,
+    "hw": "ten frame"
+   },
+   "number": "shows? (\\d+)",
+   "nparam": "d"
   }
  ]
 }

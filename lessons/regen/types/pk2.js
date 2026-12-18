@@ -242,6 +242,7 @@
   var GR_T2 = [{ dlo: 11, dhi: 19 }, { dlo: 20, dhi: 39 }, { dlo: 40, dhi: 59 }, { dlo: 60, dhi: 99 }];
   function grTiers(P) {
     var a = P.ask || 'all', z = +(P.size || 10);
+    if (a === 'teen') return [{ dlo: 11, dhi: 13 }, { dlo: 14, dhi: 16 }, { dlo: 17, dhi: 19 }];
     if (a === 'skip') return [{ glo: 3, ghi: 5 }, { glo: 6, ghi: 8 }, { glo: 9, ghi: 10 }];
     if (a === 'bags') return z === 100 ? [{ glo: 2, ghi: 3 }, { glo: 4, ghi: 6 }, { glo: 7, ghi: 9 }] : z === 50 ? [{ glo: 2, ghi: 3 }, { glo: 4, ghi: 7 }, { glo: 8, ghi: 12 }, { glo: 13, ghi: 19 }] : [{ glo: 2, ghi: 3 }, { glo: 4, ghi: 6 }, { glo: 7, ghi: 9 }];
     if (a === 'who') return [{ one: 1 }, { dlo: 11, dhi: 19, close: 1 }, { dlo: 21, dhi: 60 }, { dlo: 21, dhi: 99, close: 1 }];
@@ -360,7 +361,7 @@
         if (t.glo) { g = ri(r, t.glo, t.ghi); o = 0; }
         else { var n = ri(r, t.dlo, t.dhi); g = Math.floor(n / 10); o = n % 10; if (!o && a !== 'all') continue; if (!o && P.q === 'circle') continue; }
         if (g < 1) continue;
-        var look = P.q === 'rod' ? 'rod' : (P.q === 'circle' || a === 'gall' && P.q === 'circle') ? 'rows' : 'pack';
+        var look = P.q === 'rod' || a === 'teen' ? 'rod' : (P.q === 'circle' || a === 'gall' && P.q === 'circle') ? 'rows' : 'pack';
         if (look === 'rows' && g > 6) continue;
         return { g: g, o: o, look: look, kind: look === 'rod' ? 'cube' : (kind || (P.q === 'counters' ? 'counter' : look === 'rows' ? 'star' : 'pencil')) };
       }
@@ -408,7 +409,8 @@
       var g = v.g, o = v.o, tot = 10 * g + o, things2 = noun(v.kind, 2), tensW = g === 1 ? 'ten' : 'tens', onesW = o === 1 ? 'one' : 'ones';
       pic = grPic(v, P, false);
       if (v.look === 'rows') key = grPic(v, P, true);
-      if (a === 'tensall') { prompt = 'Count the groups of ten. Count the ones.'; frame = '[] tens and [] ones. [] in all.'; ans = [String(g), String(o), String(tot)]; }
+      if (a === 'teen') { prompt = q === 'complete' ? 'Count the tens. Count the ones. Complete.' : 'How many tens? How many ones?'; frame = q === 'complete' ? '[] ten and [] ones' : '[] ten [] ones'; ans = [String(g), String(o)]; }
+      else if (a === 'tensall') { prompt = 'Count the groups of ten. Count the ones.'; frame = '[] tens and [] ones. [] in all.'; ans = [String(g), String(o), String(tot)]; }
       else if (a === 'tens') { prompt = 'Count the groups of ten.'; frame = '[] tens'; ans = [String(g)]; }
       else if (a === 'gall') { prompt = q === 'circle' ? 'Circle groups of 10. Count.' : 'Count the ' + things2 + '.'; frame = '[] groups of 10. [] in all.'; ans = [String(g), String(tot)]; }
       else {
@@ -677,6 +679,155 @@
       steps.push({ text: 'Check: count them all.', change: txt, say: 'It makes ' + n + '.' });
       return { prompt: prompt, frame: '', picture: pic, ans: [], steps: steps, mistake: 'Draw the tens in the Tens column and the ones in the Ones column.',
         meta: { check: 'teacher', answerText: txt, keyPicture: keyPic, max: n } };
+    }
+  });
+
+  // ======================================================================== pk_shows (circle every card that shows the number)
+  // params.look: cards (plates, ten frames, things and numerals) | plates (all plates of dots); params.lt: K letters A, B, C;
+  // params.q: find (Find the cards that show 3.) | circle (Circle the cards that show 3.) | every (Circle every card that shows
+  // 10.) | plates (Circle the plates with 2 dots.) | two (Circle the 2 plates with 5 dots.) | all (K: Circle all the pictures
+  // that show 13.; params.hw pictures | sets); params.d: the number. A teacher check: the key loops every right card.
+  function shTiers(P) {
+    if (P.lt) return [{ nlo: 2, nhi: 5, k: 3, right: 2 }, { nlo: 6, nhi: 10, k: 3, right: 2 }, { nlo: 11, nhi: 15, k: 3, right: 2 }, { nlo: 16, nhi: 20, k: 3, right: 2 }];
+    if (P.q === 'two') return [{ nlo: 2, nhi: 3, k: 4, right: 2 }, { nlo: 4, nhi: 6, k: 4, right: 2 }, { nlo: 7, nhi: 9, k: 5, right: 2 }];
+    return [{ nlo: 1, nhi: 2, k: 4, right: 2 }, { nlo: 3, nhi: 5, k: 5, right: 2 }, { nlo: 6, nhi: 8, k: 5, right: 3 }, { nlo: 9, nhi: 10, k: 6, right: 3 }];
+  }
+  var SH_THINGS = ['apple', 'duck', 'star', 'fish', 'car', 'ball', 'strawberry', 'chick'];
+  function shCard(c, x, y, W, H) {
+    var g = '<rect x="' + r1(x) + '" y="' + r1(y) + '" width="' + W + '" height="' + H + '" rx="12" fill="#fff" stroke="#7a7a7a" stroke-width="2.5"/>', n = c.n;
+    if (c.kind === 'numeral') g += text(x + W / 2, y + H / 2 + 22, String(n), 64, NAVY, ' data-numeral="1"');
+    else if (c.kind === 'plate') { if (n <= 9) g += plate(x + W / 2, y + H / 2, Math.min(W, H) / 2 - 8, n); else { for (var i = 0; i < n; i++) g += dot(x + 18 + (i % 5) * ((W - 36) / 4), y + H / 2 - 16 + Math.floor(i / 5) * 32, 10); } }
+    else if (c.kind === 'frame') {
+      var fr = n > 10 ? 2 : 1, s = Math.min((W - 16) / 5, (H - 16 - (fr - 1) * 8) / (2 * fr));
+      for (var f = 0; f < fr; f++) for (var j = 0; j < 10; j++) {
+        var cx = x + (W - 5 * s) / 2 + (j % 5) * s, cy = y + (H - (2 * fr * s + (fr - 1) * 8)) / 2 + f * (2 * s + 8) + Math.floor(j / 5) * s;
+        g += '<rect x="' + r1(cx) + '" y="' + r1(cy) + '" width="' + r1(s) + '" height="' + r1(s) + '" fill="#fff" stroke="#333" stroke-width="1.5"/>';
+        if (f * 10 + j < n) g += dot(cx + s / 2, cy + s / 2, s * 0.34);
+      }
+    } else {
+      var cols = n <= 4 ? 2 : n <= 9 ? 3 : n <= 12 ? 4 : 5, rows = Math.ceil(n / cols), sz = Math.min((W - 12) / cols, (H - 12) / rows);
+      for (var k = 0; k < n; k++) g += Regen.drawObj(c.obj, x + (W - cols * sz) / 2 + (k % cols) * sz + sz / 2, y + (H - rows * sz) / 2 + Math.floor(k / cols) * sz + sz / 2, sz, 1);
+    }
+    return g;
+  }
+  function shPic(cards, P, keys) {
+    var W = 150, H = 150, gap = 18, per = cards.length > 4 ? 3 : cards.length, top = P.lt ? 36 : 0, body = '';
+    cards.forEach(function (c, i) {
+      var x = (i % per) * (W + gap), y = top + Math.floor(i / per) * (H + gap + top);
+      if (P.lt) body += text(x + W / 2, y - 8, 'ABCDEF'[i], 26, NAVY);
+      body += '<g data-set="' + i + '">' + shCard(c, x, y, W, H) + (keys && keys.indexOf(i) >= 0 ? loopRect(x, y, W, H) : '') + '</g>';
+    });
+    var rows = Math.ceil(cards.length / per);
+    return svgWrap(per * (W + gap) - gap + 20, rows * (H + gap + top) - gap + 20, '<g transform="translate(10,10)">' + body + '</g>', 'cards');
+  }
+  Regen.register('pk_shows', {
+    label: 'Circle every card that shows the number', grades: ['PK', 'K'], defaults: {},
+    tiers: shTiers,
+    defaultTier: function (P, list) { return tierOfD(list, P.d, 'n', 1); },
+    pick: function (r, t, P) {
+      var plates = P.look === 'plates' || P.q === 'two' || P.q === 'plates';
+      for (var tries = 0; tries < 300; tries++) {
+        var n = ri(r, t.nlo, t.nhi), cards = [], kinds = plates ? ['plate'] : n > 10 ? ['frame', 'objs'] : P.lt ? ['frame', 'objs', 'plate'] : ['plate', 'frame', 'objs', 'numeral'];
+        var obj = pick(r, SH_THINGS);
+        for (var i = 0; i < t.k; i++) {
+          var m = i < t.right ? n : n + pick(r, t.nlo >= 6 ? [-1, 1] : [-2, -1, 1, 2]);
+          if (m < 1) m = n + 1; if (m > (n > 10 ? 20 : 10)) m = n - 1;
+          cards.push({ n: m, kind: kinds[i % kinds.length], obj: obj });
+        }
+        if (cards.filter(function (c) { return c.n === n; }).length !== t.right) continue;
+        if (plates && cards.some(function (c) { return c.n > 9; })) continue;
+        cards = shuffle(r, cards);
+        return { n: n, cards: cards };
+      }
+      throw new Error('pk_shows');
+    },
+    build: function (v, P) {
+      var n = v.n, right = v.cards.map(function (c, i) { return c.n === n ? i : -1; }).filter(function (i) { return i >= 0; }), q = P.q || 'find', hw = P.hw || 'pictures';
+      var plates = P.look === 'plates' || q === 'two' || q === 'plates', prompt;
+      if (P.lt) prompt = 'Circle all the ' + hw + ' that show ' + n + '.';
+      else if (q === 'two') prompt = 'Circle the 2 plates with ' + n + ' dots.';
+      else if (q === 'plates') prompt = 'Circle the plates with ' + n + (n === 1 ? ' dot.' : ' dots.');
+      else if (q === 'every') prompt = 'Circle every card that shows ' + n + '.';
+      else prompt = (q === 'circle' ? 'Circle' : 'Find') + ' the cards that show ' + n + '.';
+      var txt = P.lt ? right.map(function (i) { return 'ABCDEF'[i]; }).join(' and ') : 'the ' + right.length + ' ' + (plates ? 'plates' : 'cards') + ' that show ' + n;
+      var counts = v.cards.map(function (c) { return c.n; }).join(', ');
+      var steps = [{ text: 'Count each ' + (plates ? 'plate' : 'card') + '.', change: counts, say: 'Touch and count: ' + counts + '.' },
+        { text: 'Find every one with ' + n + '.', change: right.length + ' show ' + n, say: 'There are ' + right.length + ' with ' + n + '.' },
+        { text: 'Circle them all.', change: txt, say: 'I circle ' + txt + '.' }];
+      return { prompt: prompt, frame: '', picture: shPic(v.cards, P, null), ans: [], steps: steps, mistake: 'Count each one. ' + (n + 1) + ' is not ' + n + '.',
+        meta: { check: 'teacher', answerText: txt, keyPicture: shPic(v.cards, P, right), max: n } };
+    }
+  });
+
+  // ======================================================================== pk_toframe (Show the dots on the ten frame.)
+  // A card of dots and an empty ten frame; the key fills the top row first. params.d: the number.
+  var TF_TIERS = [{ dlo: 3, dhi: 5 }, { dlo: 6, dhi: 8 }, { dlo: 9, dhi: 10 }];
+  var TF_PTS = { 3: [[1, 1], [2, 2], [3, 3]], 4: [[1, 1], [3, 1], [1, 3], [3, 3]], 5: [[1, 1], [3, 1], [2, 2], [1, 3], [3, 3]], 6: [[1, 1], [3, 1], [1, 2], [3, 2], [1, 3], [3, 3]],
+    7: [[1, 1], [3, 1], [1, 2], [2, 2], [3, 2], [1, 3], [3, 3]], 8: [[1, 1], [2, 1], [3, 1], [1, 2], [3, 2], [1, 3], [2, 3], [3, 3]], 9: [[1, 1], [2, 1], [3, 1], [1, 2], [2, 2], [3, 2], [1, 3], [2, 3], [3, 3]],
+    10: [[0.6, 1], [1.4, 1], [2.2, 1], [3, 1], [3.8, 1], [0.6, 3], [1.4, 3], [2.2, 3], [3, 3], [3.8, 3]] };
+  function tfPic(n, key) {
+    var body = '<rect x="0" y="0" width="150" height="150" rx="12" fill="#fff" stroke="#7a7a7a" stroke-width="2.5"/><g data-part="given">';
+    TF_PTS[n].forEach(function (p) { body += dot(p[0] * 36, p[1] * 36 + 3, 13); });
+    body += '</g>';
+    var s = 50, x0 = 190, y0 = 25, g = '';
+    for (var i = 0; i < 10; i++) {
+      var cx = x0 + (i % 5) * s, cy = y0 + Math.floor(i / 5) * s;
+      g += '<rect x="' + cx + '" y="' + cy + '" width="' + s + '" height="' + s + '" fill="#fff" stroke="#333" stroke-width="2"/>';
+      if (key && i < n) g += dot(cx + s / 2, cy + s / 2, s * 0.34, BLUE);
+    }
+    return svgWrap(x0 + 5 * s + 6, 156, '<g transform="translate(3,3)">' + body + '<g data-part="frame">' + g + '</g></g>', 'dots and a ten frame');
+  }
+  Regen.register('pk_toframe', {
+    label: 'Show the dots on the ten frame', grades: ['PK'], defaults: {},
+    tiers: function () { return TF_TIERS; },
+    defaultTier: function (P, list) { return tierOfD(list, P.d, 'd', 1); },
+    pick: function (r, t) { return { n: ri(r, t.dlo, t.dhi) }; },
+    build: function (v) {
+      var n = v.n, txt = n > 5 ? n + ': 5 on top and ' + (n - 5) + ' more' : n + ' on the top row';
+      var steps = [{ text: 'Count the dots.', change: String(n), say: 'There are ' + n + '.' },
+        { text: 'Fill the top row first.', change: Math.min(n, 5) + ' on top', say: 'Put ' + Math.min(n, 5) + ' on the top row.' },
+        { text: n > 5 ? 'Put the rest below.' : 'Check: count again.', change: txt, say: n > 5 ? '5 and ' + (n - 5) + ' more is ' + n + '.' : 'There are ' + n + '.' }];
+      return { prompt: 'Show the dots on the ten frame.', frame: '', picture: tfPic(n, false), ans: [], steps: steps, mistake: 'Fill the top row first, then the bottom row.',
+        meta: { check: 'teacher', answerText: txt, keyPicture: tfPic(n, true), max: n } };
+    }
+  });
+
+  // ======================================================================== pk_tower (the missing tower in a staircase)
+  // Towers 1 more each time; one is missing (an empty dashed place). params.q: find (Find the missing tower. Circle its number.) |
+  // which (Which tower is missing? Circle its number.); params.d: the missing number. Teen towers: 10 yellow and some blue.
+  var TW_TIERS = [{ dlo: 2, dhi: 5, k: 4 }, { dlo: 6, dhi: 10, k: 4 }, { dlo: 11, dhi: 15, k: 5 }, { dlo: 16, dhi: 19, k: 5 }];
+  function twPic(list, gap) {
+    var c = 13, w = 30, body = '', max = Math.max.apply(null, list), H = max * c;
+    list.forEach(function (n, i) {
+      var x = i * (w + 16), g = '';
+      if (i === gap) g = '<rect data-gap="1" x="' + x + '" y="' + (H - n * c) + '" width="' + w + '" height="' + (n * c) + '" fill="none" stroke="#999" stroke-width="2" stroke-dasharray="6 5"/>';
+      else for (var j = 0; j < n; j++) g += '<rect data-cube="1" x="' + x + '" y="' + (H - (j + 1) * c) + '" width="' + w + '" height="' + c + '" fill="' + (j < 10 && n >= 10 ? '#f2c300' : n > 10 ? BLUE : '#3f9b3a') + '" stroke="#333" stroke-width="1"/>';
+      body += '<g data-set="' + i + '">' + g + '</g>';
+    });
+    body += '<line x1="-6" y1="' + (H + 1) + '" x2="' + (list.length * (w + 16) - 10) + '" y2="' + (H + 1) + '" stroke="#888" stroke-width="3"/>';
+    return svgWrap(list.length * (w + 16) + 6, H + 8, '<g transform="translate(8,3)">' + body + '</g>', 'towers');
+  }
+  Regen.register('pk_tower', {
+    label: 'Find the missing tower', grades: ['PK'], defaults: {},
+    tiers: function () { return TW_TIERS; },
+    defaultTier: function (P, list) { return tierOfD(list, P.d, 'd', 1); },
+    pick: function (r, t) {
+      for (var tries = 0; tries < 100; tries++) {
+        var m = ri(r, t.dlo, t.dhi), pos = ri(r, 1, t.k - 2), start = m - pos;
+        if (start < 1) continue;
+        var list = []; for (var i = 0; i < t.k; i++) list.push(start + i);
+        return { list: list, gap: pos, m: m };
+      }
+      throw new Error('pk_tower');
+    },
+    build: function (v, P) {
+      var m = v.m, prev = m - 1, next = m + 1;
+      var items = [prev, m, next], why = [prev + ' is there already', '', next + ' is there already'];
+      var steps = [{ text: 'Count the cubes in each tower.', change: v.list.filter(function (x, i) { return i !== v.gap; }).join(', '), say: 'Each tower is 1 more.' },
+        { text: 'Find the gap.', change: 'after ' + prev + ', before ' + next, say: m + ' comes after ' + prev + ' and before ' + next + '.' },
+        { text: 'Circle its number.', change: 'circle ' + m, say: 'The tower of ' + m + ' is missing.' }];
+      return { prompt: P.q === 'which' ? 'Which tower is missing? Circle its number.' : 'Find the missing tower. Circle its number.', frame: '', picture: twPic(v.list, v.gap), ans: [String(m)], steps: steps, mistake: '',
+        choices: { style: 'circle', items: items.map(String), right: 1, why: why }, meta: { max: m } };
     }
   });
 })(typeof window !== 'undefined' ? window : this);
