@@ -90,6 +90,12 @@
   const def = {
     key: 'partmat', title: 'Part-whole mat', icon: '⚪', place: 'split', kit: 'Counting', headH: 0, winId: 'p-partmat', fluid: 'both',
     winW: (ctx, AW) => Math.min(AW * 0.5, 820),
+    // the mat has room for two parts: 3 or 4 parts open the Part-whole model, which shows them all (18 Dec audit:
+    // pk-bonds-to-10-3-parts lost its third part)
+    redirect(c) {
+      if (!Array.isArray(c.parts) || c.parts.length < 3 || !(window.AwsajTK.defs || {}).partwhole) return null;
+      return { k: 'partwhole', whole: c.whole != null ? c.whole : '?', parts: c.parts.slice(0, 4), counters: true };
+    },
     init(cfg) {
       const parts = Array.isArray(cfg.parts) && cfg.parts.length >= 2 ? cfg.parts.slice(0, 2) : cfg.whole != null ? [cfg.whole, 0] : [5, 1];
       const P = W1.solvePW(cfg.whole != null ? cfg.whole : '?', parts, cfg);

@@ -14,7 +14,7 @@
   'use strict';
   const TK = window.AwsajTK; if (!TK) return;
   const { esc, NS, HELPBTN, size } = TK.util;
-  const BLUE = '#1857b8', INK = '#1d2733', GREY = '#8a93a0', C_Y = '#fde68a', C_YB = '#d4a514', C_O = '#ffd8b5', C_OB = '#e07a1f';
+  const BLUE = '#1857b8', INK = '#1d2733', GREY = '#8a93a0', C_X = '#c62828', C_Y = '#fde68a', C_YB = '#d4a514', C_O = '#ffd8b5', C_OB = '#e07a1f';
   const SP = (c, x) => `<span class="dm-${c}">${esc(x)}</span>`;
   const B = x => `<b>${esc(x)}</b>`;
   const EQ = TK.EQ;
@@ -26,13 +26,19 @@
   function side(str) {
     const t = String(str == null ? '' : str).trim();
     let m = t.match(/^(\d+)\s*(cubes?|blocks?)$/i); if (m) return { k: 'cubes', terms: [+m[1]] };
-    if (/^[\d?\s+]+$/.test(t) && /[\d?]/.test(t)) {
-      const terms = t.split('+').map(x => x.trim()).filter(Boolean).map(x => x === '?' ? '?' : +x);
-      if (terms.length && terms.every(x => x === '?' || Number.isFinite(x))) return { k: 'num', terms };
+    // "a + b − c": plus terms, and "sub" = the numbers taken away (18 Dec: a "−" side was read as a picture name)
+    const u = t.replace(/[−–]/g, '-');
+    if (/^[\d?\s+-]+$/.test(u) && /[\d?]/.test(u) && !/^\s*-/.test(u)) {
+      const terms = [], sub = []; let ok = true;
+      u.split(/(?=[+-])/).forEach(tok => { const neg = tok.trim()[0] === '-', x = tok.replace(/[+-]/, '').trim(); if (!x) { ok = false; return; } const v = x === '?' ? '?' : +x; if (v !== '?' && !Number.isFinite(v)) ok = false; (neg ? sub : terms).push(v); });
+      if (ok && terms.length && !sub.includes('?')) return sub.length ? { k: 'num', terms, sub } : { k: 'num', terms };
+      if (ok && sub.includes('?')) return { k: 'num', terms, sub, bad: true };
     }
     return { k: 'pic', name: t.toLowerCase() || 'apple', terms: [] };
   }
-  const known = sd => sd.terms.reduce((t, x) => t + (x === '?' ? 0 : x), 0);
+  const plus = sd => sd.terms.reduce((t, x) => t + (x === '?' ? 0 : x), 0);
+  const subOf = sd => (sd.sub || []).reduce((t, x) => t + (x === '?' ? 0 : x), 0);
+  const known = sd => plus(sd) - subOf(sd);
   const hasQ = sd => sd.terms.includes('?');
   function parse(cfg) {
     const c = cfg || {}, L = side(c.left), R = side(c.right), S = [L, R];
@@ -44,6 +50,7 @@
       const o = S[1 - pi];
       if (o.k !== 'pic' && !hasQ(o)) { s.kind = 'pic'; s.q = 1 - pi; s.picW = known(o); s.ans = s.picW; o.terms = []; o.k = 'cubes'; }
       else { s.kind = 'none'; s.picW = 1; }
+    } else if (S.some(sd => sd.bad)) { s.kind = 'none'; s.q = qs.indexOf(true);
     } else if (nq === 1) {
       const q = qs.indexOf(true), a = known(S[1 - q]) - known(S[q]);
       s.kind = 'miss'; s.q = q; s.ans = a >= 0 ? a : null;
@@ -52,9 +59,9 @@
     else { s.kind = 'full'; s.ans = known(L) === known(R) ? '=' : '≠'; s.side = known(L) <= known(R) ? 0 : 1; }
     return s;
   }
-  const val = (s, i) => s.S[i].k === 'pic' ? s.picW : known(s.S[i]) + s.o[i];
+  const val = (s, i) => s.S[i].k === 'pic' ? s.picW : Math.max(0, known(s.S[i]) + s.o[i]);
   const addSide = s => s.kind === 'miss' || s.kind === 'pic' || (s.kind === 'none' && s.q >= 0) ? s.q : s.side;
-  const termsTxt = sd => sd.k === 'pic' ? sd.name : sd.terms.map(x => String(x)).join(' + ');
+  const termsTxt = sd => sd.k === 'pic' ? sd.name : sd.terms.map(x => String(x)).join(' + ') + (sd.sub || []).map(x => ' − ' + x).join('');
 
   /* ---------------- drawing */
   const W = 720, CX = 360, CY = 380, ARM = 212, BASEY = 480, TRAY = 512;
@@ -70,6 +77,8 @@
       if (!g.cont && col > 0) { row++; col = 0; }
       for (let k = 0; k < g.n; k++) { if (col === 5) { row++; col = 0; } out.push({ c: g.c, row, col, oi: g.c === 'o' ? k : -1 }); col++; }
     });
+    // taken away: the last cubes fade with a red cross (they do not count on the scale)
+    for (let k = 0, n = subOf(sd); k < n && k < out.length; k++) out[out.length - 1 - k].x = true;
     return out;
   }
   function picSVG(name, x, y, sz) {
@@ -92,14 +101,15 @@
       return { g, top };
     }
     if (s.show === 'numbers') {
-      const T = sd.terms.filter(x => x !== '?'), tiles = T.map(x => ({ t: String(x), c: 'y' })).concat(Array.from({ length: s.o[i] }, (_, k) => ({ t: '1', c: 'o', oi: k })));
+      const T = sd.terms.filter(x => x !== '?'), tiles = T.map(x => ({ t: String(x), c: 'y' })).concat(Array.from({ length: s.o[i] }, (_, k) => ({ t: '1', c: 'o', oi: k }))).concat((sd.sub || []).map(x => ({ t: '−' + x, c: 's' })));
       const tw = t => t.c === 'o' ? 46 : 30 + 22 * t.t.length, rows = [[]]; let rw = 0;
       tiles.forEach(t => { if (rw + tw(t) > 260 && rows[rows.length - 1].length) { rows.push([]); rw = 0; } rows[rows.length - 1].push(t); rw += tw(t) + 8; });
       rows.forEach((R, r) => {
         const tot = R.reduce((a, t) => a + tw(t) + 8, -8); let x = -tot / 2; const y = D - 64 - r * 66;
         R.forEach(t => {
           const w = tw(t), o = t.c === 'o';
-          g += `<g${o ? ` data-o="${i}:${t.oi}"` : ''}><rect x="${x}" y="${o ? y + 14 : y}" width="${w}" height="${o ? 46 : 60}" rx="10" fill="${o ? C_O : C_Y}" stroke="${o ? C_OB : C_YB}" stroke-width="3"/><text x="${x + w / 2}" y="${o ? y + 47 : y + 42}" text-anchor="middle" font-size="${o ? 26 : 34}" font-weight="800" fill="${INK}">${esc(t.t)}</text></g>`;
+          const sb = t.c === 's';
+          g += `<g${o ? ` data-o="${i}:${t.oi}"` : ''}><rect x="${x}" y="${o ? y + 14 : y}" width="${w}" height="${o ? 46 : 60}" rx="10" fill="${o ? C_O : sb ? '#fff' : C_Y}" stroke="${o ? C_OB : sb ? C_X : C_YB}" stroke-width="3"/><text x="${x + w / 2}" y="${o ? y + 47 : y + 42}" text-anchor="middle" font-size="${o ? 26 : 34}" font-weight="800" fill="${INK}">${esc(t.t)}</text></g>`;
           x += w + 8;
         });
         top = Math.min(top, y - 6);
@@ -111,8 +121,9 @@
     const yOf = r => D - 4 - (r + 1) * P - Math.floor(r / 2) * 8;
     C.forEach((cb, k) => {
       const x = -2.5 * P + cb.col * P, y = yOf(cb.row), o = cb.c === 'o';
-      g += `<g${o ? ` data-o="${i}:${cb.oi}"` : ''}><rect x="${x + 2}" y="${y}" width="${cs}" height="${cs}" rx="5" fill="${o ? C_O : C_Y}" stroke="${o ? C_OB : C_YB}" stroke-width="2.5"/>` +
-        (s.cnt[i] ? `<text x="${x + 2 + cs / 2}" y="${y + cs * 0.7}" text-anchor="middle" font-size="${cs * 0.52}" font-weight="800" fill="${fin && k === C.length - 1 && s.kind === 'pic' ? BLUE : INK}">${k + 1}</text>` : '') + '</g>';
+      g += `<g${o ? ` data-o="${i}:${cb.oi}"` : ''}><rect x="${x + 2}" y="${y}" width="${cs}" height="${cs}" rx="5" fill="${o ? C_O : C_Y}" stroke="${o ? C_OB : C_YB}" stroke-width="2.5"${cb.x ? ' opacity="0.35"' : ''}/>` +
+        (cb.x ? `<path d="M${x + 6} ${y + 4} l${cs - 8} ${cs - 8} m0 ${-(cs - 8)} l${-(cs - 8)} ${cs - 8}" stroke="${C_X}" stroke-width="4.5" stroke-linecap="round"/>` : '') +
+        (s.cnt[i] && !cb.x ? `<text x="${x + 2 + cs / 2}" y="${y + cs * 0.7}" text-anchor="middle" font-size="${cs * 0.52}" font-weight="800" fill="${fin && k === C.length - 1 && s.kind === 'pic' ? BLUE : INK}">${k + 1}</text>` : '') + '</g>';
       top = Math.min(top, y - 6);
     });
     // the "?" side with no cubes yet: a dashed space
@@ -126,6 +137,7 @@
       g += `<rect x="${-2.5 * P}" y="${y}" width="${5 * P}" height="${P}" rx="8" fill="none" stroke="${GREY}" stroke-width="3" stroke-dasharray="8 6"/>`;
       top = Math.min(top, y - 6);
     }
+    if (subOf(sd)) g += `<text x="0" y="48" text-anchor="middle" font-size="26" font-weight="800" fill="${C_X}">take away ${subOf(sd)}</text>`;
     return { g, top };
   }
 
@@ -133,11 +145,26 @@
   const countOn = (a, b) => { const n = b - a + 1; return n <= 0 ? '' : n <= 6 ? Array.from({ length: n }, (_, k) => a + k).join(', ') : `${a}, ${a + 1}, ${a + 2}, ... ${b}`; };
   const andList = xs => xs.length <= 1 ? String(xs[0]) : xs.slice(0, -1).join(', ') + ' and ' + xs[xs.length - 1];
   const eqHTML = (s0, ansHTML, mid) => {
-    const t = sd => sd.terms.map(x => x === '?' ? ansHTML : esc(x)).join(' + ');
+    const t = sd => sd.terms.map(x => x === '?' ? ansHTML : esc(x)).join(' + ') + (sd.sub || []).map(x => ' − ' + esc(x)).join('');
     return `${t(s0.S[0])} ${mid} ${t(s0.S[1])}`;
   };
+  const MINUS = sd => (sd.sub || []).map(x => `<span class="eq-op">−</span>${EQ.g(x)}`).join('');
+  // a side with numbers taken away, in words: "Right: 9 take away 4 is 5."
+  const takeDesc = (sd, i, v) => `${cap(SIDE[i])}: ${sd.terms.filter(x => x !== '?').join(' + ') || 'some cubes'} take away ${subOf(sd)} is ${B(v)}.`;
   function plan(s0) {
     const S = s0.S;
+    if (s0.kind === 'miss' && s0.ans != null && (subOf(S[0]) || subOf(S[1]))) {
+      const q = s0.q, o = 1 - q, T = known(S[o]), a = s0.ans, Kp = plus(S[q]), n = subOf(S[q]);
+      const other = subOf(S[o]) ? takeDesc(S[o], o, T) : `${cap(SIDE[o])} has ${SP('y', T)}.`;
+      const steps = [{ say: other + (n ? ` ${cap(SIDE[q])}: ${Kp ? SP('y', Kp) + ' and ' : ''}some cubes, then take ${n} away.` : Kp ? ` ${cap(SIDE[q])} has ${SP('y', Kp)}.` : ` ${cap(SIDE[q])} has no cubes yet.`), run: Sx => { Sx.cnt = [true, true]; } }];
+      steps.push({ say: (a > 0 ? `Add cubes to the ${SIDE[q]}: ${countOn(Kp + 1, Kp + a)}.` : 'No cubes to add.') + (n ? ` Take ${n} away: ${T} are left.` : ''), run: Sx => { Sx.o[q] = a; } });
+      const qt = S[q].terms.map(x => x === '?' ? B(a) : esc(x)).join(' + ');
+      const why = n ? `Take ${n} away from ${Kp + a} and ${T} are left. Both sides have ${T}.` : `Both sides have ${T}.`;
+      const echo = n ? `${qt} take away ${n} is ${esc(T)}.` : `${qt} is the same as ${S[o].terms.join(' + ')} take away ${subOf(S[o])}.`;
+      steps.push({ say: `It balances. ${eqHTML(s0, SP('a', a), '=')}.` + EQ.end(why, echo), run: () => { } });
+      const strip = d => { const t = sd => sd.terms.map(x => x === '?' ? EQ.a(a, d) : EQ.g(x)).join('<span class="eq-op">+</span>') + MINUS(sd); return `${t(S[0])}<span class="eq-op">=</span>${t(S[1])}`; };
+      return { eq: strip, steps, hint: 'Tap the tray to add a cube. Tap a cube to take it off.', hidden: true };
+    }
     if (s0.kind === 'miss') {
       if (s0.ans == null) return null;
       const q = s0.q, K = known(S[q]), T = known(S[1 - q]), a = s0.ans, vals = [0, 1].map(i => i === q ? K : T);
@@ -146,7 +173,7 @@
       steps.push({ say: a > 0 ? `Add cubes to the ${SIDE[q]}: ${countOn(K + 1, T)}.` : 'No cubes to add. The sides are the same.', run: Sx => { Sx.o[q] = a; } });
       const qt = S[q].terms.map(x => x === '?' ? B(a) : esc(x)), echo = qt.length > 1 ? `${andList(qt)} make ${esc(T)}.` : `${B(a)} is the same as ${esc(T)}.`;
       steps.push({ say: `It balances. ${eqHTML(s0, SP('a', a), '=')}.` + EQ.end(`Both sides have ${T}.`, echo), run: () => { } });
-      const strip = d => { const t = sd => sd.terms.map(x => x === '?' ? EQ.a(a, d) : EQ.g(x)).join('<span class="eq-op">+</span>'); return `${t(S[0])}<span class="eq-op">=</span>${t(S[1])}`; };
+      const strip = d => { const t = sd => sd.terms.map(x => x === '?' ? EQ.a(a, d) : EQ.g(x)).join('<span class="eq-op">+</span>') + MINUS(sd); return `${t(S[0])}<span class="eq-op">=</span>${t(S[1])}`; };
       return { eq: strip, steps, hint: 'Tap the tray to add a cube. Tap a cube to take it off.', hidden: true };
     }
     if (s0.kind === 'pic') {
@@ -158,13 +185,22 @@
     }
     if (s0.kind === 'full') {
       const v = [known(S[0]), known(S[1])], eq = v[0] === v[1], sign = eq ? '=' : '≠';
-      const desc = i => S[i].terms.length > 1 ? `${cap(SIDE[i])}: ${andList(S[i].terms.map(x => SP('y', x)))} make ${B(v[i])}.` : `${cap(SIDE[i])} has ${SP('y', v[i])}.`;
+      const neg = [0, 1].find(i => v[i] < 0);
+      if (neg != null) {
+        // "2 − 5": more taken away than there is (the whole goes first)
+        const sd = S[neg], p0 = plus(sd), n0 = subOf(sd), Lt = termsTxt(S[0]), Rt = termsTxt(S[1]);
+        const steps = [{ say: `${cap(SIDE[neg])} has ${SP('y', p0)}. We cannot take ${n0} away from ${p0}.`, run: Sx => { Sx.cnt[neg] = true; Sx.lit = [neg]; } },
+          { say: `So ${eqHTML(s0, '', SP('a', '≠'))}. The whole goes first: ${n0} − ${p0} = ${n0 - p0}.` + EQ.end(`We cannot take away more than we have.`, `${esc(p0)} take away ${esc(n0)} ${B('does not work')}. The whole goes first.`), run: Sx => { Sx.cnt[1 - neg] = true; Sx.lit = []; } }];
+        const strip = d => { const t = sd => sd.terms.map(x => EQ.g(x)).join('<span class="eq-op">+</span>') + MINUS(sd); return `${t(S[0])}${EQ.a('≠', d)}${t(S[1])}`; };
+        return { eq: strip, steps, hint: 'Tap a pan. Then tap the tray to add a cube there.', hidden: true };
+      }
+      const desc = i => subOf(S[i]) ? takeDesc(S[i], i, v[i]) : S[i].terms.length > 1 ? `${cap(SIDE[i])}: ${andList(S[i].terms.map(x => SP('y', x)))} make ${B(v[i])}.` : `${cap(SIDE[i])} has ${SP('y', v[i])}.`;
       const L = termsTxt(S[0]), R = termsTxt(S[1]);
       const steps = [{ say: desc(0), run: Sx => { Sx.cnt[0] = true; Sx.lit = [0]; } },
         { say: `${desc(1)} ` + (eq ? `Both sides have ${v[0]}. So ${eqHTML(s0, '', SP('a', '='))}.` : `${v[0]} is not equal to ${v[1]}. So ${eqHTML(s0, '', SP('a', '≠'))}.`) +
           EQ.end(eq ? `Both sides have ${v[0]}. "=" means "the same as".` : `${v[0]} and ${v[1]} are not the same. The beam tips.`, eq ? `${esc(L)} ${B('is the same as')} ${esc(R)}.` : `${esc(L)} ${B('is not the same as')} ${esc(R)}.`),
           run: Sx => { Sx.cnt[1] = true; Sx.lit = []; } }];
-      const strip = d => { const t = sd => sd.terms.map(x => EQ.g(x)).join('<span class="eq-op">+</span>'); return `${t(S[0])}${EQ.a(sign, d)}${t(S[1])}`; };
+      const strip = d => { const t = sd => sd.terms.map(x => EQ.g(x)).join('<span class="eq-op">+</span>') + MINUS(sd); return `${t(S[0])}${EQ.a(sign, d)}${t(S[1])}`; };
       return { eq: strip, steps, hint: 'Tap a pan. Then tap the tray to add a cube there.', hidden: true };
     }
     return null;
