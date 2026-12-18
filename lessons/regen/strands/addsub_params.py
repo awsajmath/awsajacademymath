@@ -184,6 +184,12 @@ def wording(t, text, answer=""):
         op = _sign(text)
         if op:
             P["op"] = op
+    elif t == "check_addsub":
+        if re.search(r"Circle Yes or No", text) and not re.search(r"True or False", text, re.I):
+            P["ask"] = "yesno"  # "Max says: “17 + 5 = 21.” Circle Yes or No."
+        ops = set(re.findall(r"\d ([+−]) \d", text))
+        if len(ops) == 1:
+            P["op"] = ops.pop()  # the lesson's own operation: "17 + 5 = 21" regenerates as an addition
     elif t == "addsub_tens":
         m = re.fullmatch(rf"Use base 10\. Work out {NUM} ([+−]) {NUM}\.", first)
         if m:

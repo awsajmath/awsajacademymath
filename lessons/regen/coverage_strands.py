@@ -498,7 +498,7 @@ def params_for(t, text, grade, answer="", pic=()):
     if t in ("cmp_length", "cmp_height", "cmp_capacity"):
         P.update(compare_params.wording(t, text, answer, pic, grade))  # the lesson's words, objects, K letters, Harder kind (tier)
     P.update(cpv.strand_words(t, text, P))  # a yesno rule's own params, the lesson's own instruction (L2 round 2)
-    if t.startswith("addsub_"):
+    if t.startswith("addsub_") or t == "check_addsub":
         P.update(addsub_params.wording(t, text, answer))  # op, form, kind (tier field k) and the lesson's own instruction
     if t in ("fractions_compare", "fractions_order"):
         k = frac_kind(t, _fracs(text) if len(_fracs(text)) >= 2 else _fracs(answer or ""))
