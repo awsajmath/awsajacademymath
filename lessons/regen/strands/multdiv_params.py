@@ -712,9 +712,11 @@ def _model5(lines, head):
         cls.append("%s:%d:%d" % (name[x], lv, e))
     allv = vs + sorted({x for x in nums + hn if const(x) and x not in (0, 1)} | {_F(1), _F(10), _F(100), _F(1000)} | ({_F(2)} if two else set()))
     cons = []
+    # 9 next to 10 (9 × 5 = 10 × 5 − 5): one less than 10 is the lesson's link, not 3 × 3 (the 9 and 11 tables keep their 9, 11)
+    near = {x for x in vs for p in (10, 100, 1000) if 0 < p - x <= 2 and (_F(p) in set(nums + hn) or p >= 100)}
     for x in vs:  # 6 is 2 × 3, 9 is 3 × 3 (the 3, 6 and 9 tables; 36 × 5 = 18 × 10)
         for k in (2, 3):
-            if x >= 3 and x * k in name and _F(k) not in name:
+            if x >= 3 and x * k in name and _F(k) not in name and x * k not in near:
                 cons.append("%d*%s=%s" % (k, name[x], name[x * k]))
     for i, x in enumerate(allv):
         for y in allv[i:]:
@@ -723,7 +725,8 @@ def _model5(lines, head):
                     continue
                 z = x * y if op == "*" else x + y
                 if op == "*" and x == y and x in (2, 3) and z in name and x in name:  # 3 × 3 = 9 on the 3, 6, 9 tracks: 9 is 3 times the 3
-                    cons.append("%d*%s=%s" % (x, name[x], name[z]))
+                    if z not in near:
+                        cons.append("%d*%s=%s" % (x, name[x], name[z]))
                     continue
                 if z in name and z != x and z != y and not (op == "*" and (x == 1 or y == 1 or (x == y and x < 3))):
                     cons.append("%s%s%s=%s" % (nm(x), op, nm(y), name[z]))

@@ -187,7 +187,7 @@ module.exports = { strand: 'multdiv4', solve, params, pages, names: ['Tiny'] };
     }
     H.ok(boxes.every((b) => isFinite(b) && b >= 0), 'multdiv_lines: every box is a number');
     const shown = (String(p.prompt) + ' ' + String(p.frame)).match(/\d[\d,]*(?:\.\d+)?/g) || [];
-    const score = [Math.max(-1, ...shown.map((x) => lv(N(x))))];
+    const score = [Math.max(-1, ...shown.map((x) => lv(N(x)))), shown.reduce((a, x) => a + lv(N(x)), 0)];
     return { answer: boxes.map((b) => show(b, H)), score };
   };
   module.exports.params.multdiv_lines = [{},
@@ -212,7 +212,7 @@ module.exports = { strand: 'multdiv4', solve, params, pages, names: ['Tiny'] };
   };
   const near = (a, b) => Math.abs(a - b) < 1e-7 * Math.max(1, Math.abs(b));
   const lv = (x) => { let s = String(+(+x).toFixed(6)).replace('.', '').replace(/^0+/, '').replace(/0+$/, ''); const m = +s; return m <= 1 ? -1 : m <= 5 ? 0 : m <= 9 ? 1 : m <= 12 ? 2 : m <= 99 ? 3 : m <= 999 ? 4 : m <= 9999 ? 5 : 6; };
-  const score = (txt) => [Math.max(-1, ...(String(txt).match(/\d[\d,]*(?:\.\d+)?/g) || []).map((x) => lv(N(x))))];
+  const score = (txt) => { const l = (String(txt).match(/\d[\d,]*(?:\.\d+)?/g) || []).map((x) => lv(N(x))); return [Math.max(-1, ...l), l.reduce((a, x) => a + x, 0)]; };
   const truth = (sn) => { const [l, r] = sn.split(' = '); return near(ev(l), ev(r)); };
   module.exports.solve.multdiv_tfrows = function (p, H) {
     if (p.choices.style === 'rows') {
@@ -271,7 +271,7 @@ module.exports = { strand: 'multdiv4', solve, params, pages, names: ['Tiny'] };
     const nums = (pr + ' ' + lines.map((l) => l.slice(3)).join(' ')).match(/\d[\d,]*(?:\.\d+)?/g) || [];
     const want = right.join(',');
     const value = (a) => String(a).replace(/ and /g, ', ').split(', ').map((x) => x.trim()).sort().join(',') === want;
-    return { answer: [right.join(', ')], value, score: [Math.max(-1, ...nums.map((x) => lv(N(x))))] };
+    return { answer: [right.join(', ')], value, score: [Math.max(-1, ...nums.map((x) => lv(N(x)))), nums.reduce((a, x) => a + lv(N(x)), 0)] };
   };
   module.exports.params.multdiv_circlex = [{},
     { tpl: 'a × b = c / b × a = c / a × d = c / e × b = c', cls: 'a:1:0,b:2:0,c:3:0,d:1:0,e:0:0', cons: 'a*b=c', cxl: 'Circle all the facts with a product of {c}.', tf: 'TTFF', off: '', eq: 0, c: 0, grades: ['G3'] },

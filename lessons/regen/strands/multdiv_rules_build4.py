@@ -89,11 +89,28 @@ LINES_RULES = [
 ]
 
 
+# lesson problems a round 4 rule matches but whose numbers are too tied to make a practice page of 8 different problems
+# (lessons/player/build_regen_matches.py: the engine could not make them): left not yet
+SKIP = [
+    "1. Circle groups of 3. 2. Color the one left over. |",
+    "Draw counters to show half of 8. | 8 ÷ 2 =",
+    "Use the 3s to find the 6s. 6 is double 3. | 4 × 3 = 12 4 × 6 =",
+    "True or False? Circle. | 6 × 6 = 32 True False 60 ÷ 6 = 10 True False",
+    "Find 11 × 12. Split 11 into 10 + 1. | 10 × 12 = 1 × 12 = 11 × 12 =",
+    "Explain how 10 × 11 helps you find 11 × 11. | 10 × 11 = + 11 =",
+    "True or false? Circle one. | 9 ÷ 1 ÷ 3 = 3 True False",
+    "Do not work it out. 6 × 4 × 2 = 48. What is 2 × 6 × 4? Circle it. | a) 24 b) 48 c) 96",
+    "Find the missing numbers. | 300 × = 9,000 × 90 = 27,000",
+]
+
+
 def main():
     p = Path(__file__).with_name("multdiv_rules.json")
     d = json.loads(p.read_text())
     d["rules"] = [r for r in d["rules"] if "round 4" not in r.get("note", "")]
     old = d["not_yet"]
+    if old.startswith("(?#skip4)"):
+        old = old[old.index("(?#endskip4)|") + len("(?#endskip4)|"):]
     if old.startswith("(?#round4)"):
         old = old[old.index("(?#end4)") + len("(?#end4)"):]
     # the lines rule takes only problems the older rules leave not yet (it goes before them, as a lookahead on the old not-yet)
@@ -102,6 +119,7 @@ def main():
     tail = [dict(r, note=r["note"] + " (last)") for r in LINES_RULES]
     d["rules"] = RULES + lines + d["rules"] + tail
     d["not_yet"] = "(?#round4)^(?!(?:" + "|".join("(?:" + r["pattern"] + ")" for r in RULES + LINES_RULES) + "))(?#end4)" + old
+    d["not_yet"] = "(?#skip4)^(?:" + "|".join(re.escape(t) for t in SKIP) + ")$(?#endskip4)|" + d["not_yet"]
     for r in RULES + LINES_RULES:
         re.compile(r["pattern"])
     re.compile(d["not_yet"])

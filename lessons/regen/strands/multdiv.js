@@ -2383,14 +2383,15 @@
         got = v.e >= 0 ? Q5(m * Math.pow(10, v.e)) : Q5(m, Math.pow(10, -v.e));
       }
       if (got.n <= 0 || got.n > 1e8 || (v.e >= 0 && got.d !== 1) || !qterm5(got)) return null;
-      if (!v.free && (e5(got) !== v.e || Math.abs(lvl5(got) - v.lv) > 1)) return null; // a linked number keeps its zeros and stays near its size
+      if (!v.free && (e5(got) !== v.e || Math.abs(lvl5(got) - v.lv) > 1 + 2 * Math.abs(shift))) return null; // a linked number keeps its zeros and stays near its size (Easier, Harder: it may move with the numbers it comes from)
       val[v.name] = got;
     }
     var ok = spec.cons.every(function (c) { var x = get(c.x), y = get(c.y); return qeq5(c.op === '*' ? qmul5(x, y) : c.op === '-' ? qsub5(x, y) : qadd5(x, y), val[c.z]); });
     if (!ok) return null;
     var seen = {}, mx = -1;
     for (var k0 in val) mx = Math.max(mx, lvl5(val[k0]));
-    if (spec.vars.length && (shift < 0 ? mx >= spec.max : shift > 0 ? mx <= spec.max : mx !== spec.max)) return null;
+    // Same: the lesson's largest size; Easier: smaller; Harder: the free numbers move up a size (a fixed 9 or 11 may stay the largest)
+    if (spec.vars.length && (shift < 0 ? mx >= spec.max : shift > 0 ? mx < spec.max : mx !== spec.max)) return null;
     for (var k in val) { var s = val[k].n + '/' + val[k].d; if (seen[s] || (val[k].d === 1 && /^10*$/.test(String(val[k].n)))) return null; seen[s] = 1; }
     if (noLines) return { val: val };
     var lines = spec.lines.map(function (l) { return l.map(function (sg) { return sg.map(function (t) { return t === 'B' || /^[×÷+−]$/.test(t) ? t : get(t); }); }); });
@@ -2416,9 +2417,11 @@
     label: 'Number lines with boxes: chains, facts, ×/÷ 10, 100, 1,000', grades: ['G1', 'G2', 'G3', 'G4', 'G5'],
     tiers: function (P) {
       var spec = lnSpec5(P), out = [];
+      // the steps beyond the next one (c -2, c 2, c 3) are for a practice page of 8 when the lesson's own size has few problems
+      if (spec.top > 1 && lnOk5(spec, -1) >= 2 && lnOk5(spec, -2) >= 2) out.push({ c: -2, simple: 1 });
       if (spec.top > 0 && lnOk5(spec, -1) >= 2) out.push({ c: -1, simple: 1 });
       out.push({ c: 0 });
-      if (spec.top < 6 && lnOk5(spec, 1) >= 2) out.push({ c: 1 });
+      for (var h = 1; h <= 3 && spec.top + h <= 6 && lnOk5(spec, h) >= 2; h++) out.push({ c: h });
       return out;
     },
     defaultTier: function (P) { return this.tiers(P).findIndex(function (t) { return t.c === 0; }); },
