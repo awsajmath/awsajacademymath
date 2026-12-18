@@ -4572,6 +4572,10 @@
   //     parts     Which number has 6 ones and 3 tenths?
   //     squares   7 squares are shaded. Circle the decimal. (a hundred square)
   //     closer    Is 4.3 closer to 4 or 5? (params.tail number: Circle the number.)
+  //     exch      10 ones make 1 ___. (params.q make | eq: 10 hundredths = ? with 1 tenth, 10 tenths, 1 whole)
+  //     pow       10 × 10 × 10 = ? (params.q prod | exp: Which is equal to 10³?)
+  //     moves     Circle how many places the digits move for × 100. (params.q places | way: which way | undo: what undoes)
+  //   digit with params.write: Write the tenths digit in 8.63. (a box, not a choice; params.q 'what': The tenths digit is [].)
   //   Each kind's tiers go from the smallest place (or the smallest numbers) to the biggest; every tier is a step.
   var WH10 = {
     numden: [{ lo: 2, hi: 5 }, { lo: 6, hi: 12 }, { lo: 2, hi: 9, imp: 1 }],
@@ -4581,7 +4585,10 @@
     wordform: [{ pl: 1 }, { pl: 2 }, { pl: 3 }],
     parts: [{ dp: 1 }, { dp: 2 }, { dp: 3 }],
     squares: [{ big: 0 }, { big: 1 }],
-    closer: [{ dp: 1 }, { dp: 2 }, { dp: 3 }]
+    closer: [{ dp: 1 }, { dp: 2 }, { dp: 3 }],
+    exch: [{ s: 0 }, { s: -1 }, { s: -2 }, { s: -3 }],
+    pow: [{ n: 2 }, { n: 3 }, { n: 4 }, { n: 5 }],
+    moves: [{ p: 1 }, { p: 2 }, { p: 3 }]
   };
   Object.keys(WH10).forEach(function (k) { WH10[k].forEach(function (t) { t.simple = 1; }); });
   var PL10 = { 2: ['hundred', 'hundreds'], 1: ['ten', 'tens'], 0: ['one', 'ones'], '-1': ['tenth', 'tenths'], '-2': ['hundredth', 'hundredths'], '-3': ['thousandth', 'thousandths'] };
@@ -4604,6 +4611,9 @@
         if (kind === 'numden') { var d = ri(r, t.lo, t.hi), n = t.imp ? ri(r, d + 1, 2 * d - 1) : ri(r, 1, d - 1); if (gcd(n, d) > 1 && r() < 0.7) continue; return { n: n, d: d }; }
         if (kind === 'find' || kind === 'wordform') return { d: kind === 'find' && r() < 0.15 ? 1 : ri(r, 2, 9), pl: t.pl };
         if (kind === 'squares') { var k = t.big ? ri(r, 11, 99) : ri(r, 1, 9); if (k % 10 === 0) continue; return { k: k }; }
+        if (kind === 'exch') return { s: t.s, ord: shuffle(r, [0, 1, 2]) };
+        if (kind === 'pow') return { n: t.n, ord: shuffle(r, P.q === 'exp' ? [0, 1, 2, 3] : [0, 1, 2]) };
+        if (kind === 'moves') return { p: t.p, op: r() < 0.5 ? '×' : '÷', ord: shuffle(r, P.q === 'way' ? [0, 1] : [0, 1, 2]) };
         if (kind === 'closer') { var u = ri(r, 1, 19) * Math.pow(10, t.dp) + ri(r, 1, Math.pow(10, t.dp) - 1); if ((u % Math.pow(10, t.dp)) * 2 === Math.pow(10, t.dp)) continue; if (t.dp > 1 && u % 10 === 0) continue; return { s: dstr(u, t.dp), dp: t.dp }; }
         var s = randNum10(r, kind === 'digit' && t.dp === 1 ? 1 : t.dp, kind === 'worth' && t.dp >= 2 && r() < 0.4), ds = digs10(s);
         if (kind === 'digit') {
@@ -4646,6 +4656,36 @@
         prompt = lw === 'in' ? 'In ' + v.s + ', what is the ' + v.d + ' worth? Circle it.' : lw === 'value' ? 'Circle the value of the ' + v.d + ' in ' + v.s + '.' : 'What is the ' + v.d + ' in ' + v.s + ' worth? Circle it.';
         steps = [{ text: 'Find the place of the ' + v.d + '.', change: 'the ' + PL10[v.pl][1] + ' place', say: 'Count the places from the decimal point.' },
           { text: 'Say its value.', change: plw10(v.d, v.pl) + ' = ' + val10(v.d, v.pl), say: 'The ' + v.d + ' is worth ' + plw10(v.d, v.pl) + '.' },
+          { text: 'Circle it.', change: items[right], say: 'Circle ' + items[right] + '.' }];
+      } else if (kind === 'digit' && P.write) {
+        var plw = PL10[v.pl][1];
+        return { prompt: P.q === 'what' ? 'What is the ' + plw + ' digit in ' + v.s + '?' : 'Write the ' + plw + ' digit in ' + v.s + '.', frame: P.q === 'what' ? 'The ' + plw + ' digit is [].' : '[]', picture: '', ans: [String(v.d)],
+          steps: [{ text: 'Start at the decimal point.', change: 'tenths, hundredths, thousandths', say: 'The first place after the point is tenths.' },
+            { text: 'Find the ' + plw + ' place.', change: String(v.d), say: 'The ' + plw + ' digit is ' + v.d + '.' }],
+          mistake: digs10(v.s).filter(function (x) { return x.pl === v.pl + 1; })[0].d + ' = the digit one place to the left.', meta: { kind: kind, format: 'number', answerText: String(v.d) } };
+      } else if (kind === 'exch') {
+        var sm = v.s, one10 = function (pl) { return pl === 0 && P.q === 'eq' ? 'whole' : PL10[pl][0]; };
+        var others = [sm + 2, sm - 1].filter(function (x) { return x <= 2 && x >= -3; });
+        if (others.length < 2) others = [sm + 2, sm + 3];
+        if (P.q === 'eq') { items = ['1 ' + one10(sm + 1), '10 ' + PL10[sm + 1][1], '1 ' + one10(sm + 2)]; right = 0; why = ['', 'that is 100 ' + PL10[sm][1], 'that is 100 ' + PL10[sm][1]]; prompt = '10 ' + PL10[sm][1] + ' = ? Circle.'; }
+        else { items = [PL10[sm + 1][0]].concat(others.map(function (x) { return PL10[x][0]; })); right = 0; why = ['', 'it takes 100 ' + PL10[sm][1] + ' to make 1 ' + PL10[others[0]][0], 'a ' + PL10[others[1]][0] + ' is smaller than ' + (sm === 0 ? 'one' : 'a ' + PL10[sm][0])]; prompt = '10 ' + PL10[sm][1] + ' make 1 ___. Circle.'; }
+        steps = [{ text: 'Ten of a place make 1 of the next place.', change: '10 ' + PL10[sm][1] + ' = 1 ' + PL10[sm + 1][0], say: 'Exchange 10 for 1.' }, { text: 'Circle it.', change: items[right], say: 'Circle ' + items[right] + '.' }];
+      } else if (kind === 'pow') {
+        var tens = []; for (var q = 0; q < v.n; q++) tens.push('10');
+        var pw = function (e) { return K.fmt(Math.pow(10, e)); }, prod = P.q === 'exp';
+        items = prod ? [K.fmt(10 * v.n), pw(v.n - 1), pw(v.n), pw(v.n + 1)] : [K.fmt(10 * v.n), pw(v.n - 1), pw(v.n)]; right = 2;
+        why = [prod ? 'that is 10 × ' + v.n : 'that is 10 + 10 ... added, not multiplied', 'one 10 too few', '', 'one 10 too many'];
+        if (!prod) why[0] = 'that is ' + v.n + ' tens added, not multiplied';
+        var SUPX = { 2: '²', 3: '³', 4: '⁴', 5: '⁵' };
+        prompt = prod ? 'Which is equal to 10' + SUPX[v.n] + '? Circle it.' : tens.join(' × ') + ' = ? Circle.';
+        steps = [{ text: prod ? '10' + SUPX[v.n] + ' = ' + tens.join(' × ') + '.' : 'Multiply the 10s one at a time.', change: tens.join(' × '), say: v.n + ' tens multiplied.' },
+          { text: 'Count the zeros: ' + v.n + '.', change: pw(v.n), say: 'It is 1 with ' + v.n + ' zeros.' }];
+      } else if (kind === 'moves') {
+        var pf = K.fmt(Math.pow(10, v.p)), inv = v.op === '×' ? '÷' : '×', qm = P.q || 'places';
+        if (qm === 'way') { items = ['left', 'right']; right = v.op === '×' ? 0 : 1; why = right ? ['× makes it greater: the digits move left', ''] : ['', '÷ makes it smaller: the digits move right']; prompt = 'Circle which way the digits move for ' + v.op + ' ' + pf + '.'; }
+        else if (qm === 'undo') { var other = K.fmt(Math.pow(10, v.p === 1 ? 2 : v.p - 1)); items = [v.op + ' ' + pf, inv + ' ' + pf, inv + ' ' + other]; right = 1; why = ['that does it again', '', 'the wrong power of 10']; prompt = 'Circle what undoes ' + v.op + ' ' + pf + '.'; }
+        else { items = ['1', '2', '3']; right = v.p - 1; why = items.map(function (x) { return +x === v.p ? '' : 'that is for ' + K.fmt(Math.pow(10, +x)); }); prompt = 'Circle how many places the digits move for ' + v.op + ' ' + pf + '.'; }
+        steps = [{ text: pf + ' has ' + v.p + (v.p === 1 ? ' zero.' : ' zeros.'), change: v.p + (v.p === 1 ? ' place ' : ' places ') + (v.op === '×' ? 'left' : 'right'), say: v.op === '×' ? 'Multiply: the digits move left.' : 'Divide: the digits move right.' },
           { text: 'Circle it.', change: items[right], say: 'Circle ' + items[right] + '.' }];
       } else if (kind === 'digit') {
         var dd = digs10(v.s).map(function (x) { return x.d; }).filter(function (x, i, a) { return a.indexOf(x) === i && x !== v.d; });
@@ -4702,6 +4742,11 @@
         steps = [{ text: 'Halfway between ' + wh + ' and ' + (wh + 1) + ' is ' + half + '.', change: 'halfway ' + half, say: 'Look at the tenths digit.' },
           { text: v.s + (up ? ' is past halfway.' : ' is before halfway.'), change: items[right], say: 'It is closer to ' + items[right] + '.' }];
       }
+      if (v.ord && v.ord.length === items.length) {
+        // exch, pow, moves: the items in the problem's own order (the lesson's order is the identity)
+        var it2 = v.ord.map(function (i) { return items[i]; }), wy2 = v.ord.map(function (i) { return why[i]; });
+        right = v.ord.indexOf(right); items = it2; why = wy2;
+      }
       var core = { prompt: prompt, picture: pic, ans: [items[right]], steps: steps, mistake: items.map(function (x, i) { return i === right ? '' : x + ' = ' + why[i]; }).filter(Boolean)[0], meta: { kind: kind } };
       core.choices = P.letters ? { items: items, right: right, why: why } : { style: 'circle', items: items, right: right, why: why };
       return core;
@@ -4751,6 +4796,48 @@
   demo10('fractions_intervals', [{ label: 'G3, split the line into 6, mark 5/6 as A', params: { grade: 'G3', ask: 'drawmark', tier: 1 }, values: { d: 6, d2: 5, k: 5, truth: false, ctx: 1 }, src: 'G3 Fractions on a number line · You Do 6 (exact)' }]);
   demo10('fractions_shade', [{ label: 'G4, shade 8/3 on the bars, then convert', params: { grade: 'G4', form: 'bars', tier: 1 }, values: { form: 'bars', d: 3, w: 2, k: 2 }, src: 'G4 Convert improper fractions to mixed numbers · You Do 2 (exact)' },
     { label: 'G1, draw 1 line: split the rectangle into 2 equal parts', params: { grade: 'G1', form: 'line', bar: 'rectangle', tier: 0 }, values: { form: 'line', n: 1, d: 2, shape: 'bar' }, src: 'G1 Equal and unequal parts · We Do 3 (exact)' }]);
+  //   fractions_inwholes   how many of a unit fraction are in wholes: n wholes, each cut into d equal parts (G3, G4). params.ask:
+  //     there   There are 3 thirds in 1 whole. Find the thirds in 4 wholes. ([] thirds; circles cut in thirds)
+  //     cut     Saad has 3 cakes. Saad cuts each cake in half. How many halves are there? (a story; no picture)
+  //     pizzas  The pizzas are cut into fifths. How many fifths are there? (the pizzas drawn)
+  //     parts   5 wholes. Each whole is 6 parts. Find how many parts. (5 × 6 = [])
+  //     one     How many quarters make one whole? (1 circle; params.q 'count': Count the thirds in 1 whole.)
+  //   Tiers by the number of parts in all: up to 12; 13 to 30; 31 to 60 (one: the denominator only, up to 4; 5 or 6; 8 to 12).
+  var IW10 = [{ lo: 4, hi: 12 }, { lo: 13, hi: 30 }, { lo: 31, hi: 60 }];
+  var IW10_ONE = [{ ds: [2, 3, 4] }, { ds: [5, 6, 8] }, { ds: [9, 10, 12] }];
+  IW10.concat(IW10_ONE).forEach(function (t) { t.simple = 1; });
+  var IWN10 = { 2: ['half', 'halves'], 3: ['third', 'thirds'], 4: ['quarter', 'quarters'], 5: ['fifth', 'fifths'], 6: ['sixth', 'sixths'], 8: ['eighth', 'eighths'], 9: ['ninth', 'ninths'], 10: ['tenth', 'tenths'], 12: ['twelfth', 'twelfths'] };
+  reg5('fractions_inwholes', {
+    label: 'How many halves (thirds, quarters ...) in some wholes?', grades: ['G3', 'G4'], defaults: { G3: 0, G4: 1 },
+    tiers: function (P) { return P.ask === 'one' ? IW10_ONE : IW10; },
+    pick: function (r, t, P) {
+      if (P.ask === 'one') return { d: pick(r, t.ds), n: 1, ctx: ri(r, 1, 1e9), bar: r() < 0.5 ? 1 : 0 };
+      for (var i = 0; i < 500; i++) {
+        var d = pick(r, [2, 3, 4, 5, 6, 8, 10]), n = ri(r, 2, P.ask === 'parts' || P.ask === 'cut' ? 9 : 6);
+        if (n * d >= t.lo && n * d <= t.hi && n !== d) return { d: d, n: n, ctx: ri(r, 1, 1e9) };
+      }
+      throw new Error('fractions_inwholes');
+    },
+    build: function (v, P) {
+      var ask = P.ask || 'there', d = v.d, n = v.n, pl = IWN10[d][1], tot = n * d, prompt, frame = '[] ' + pl, pic = '', story = '';
+      if (ask === 'one') { prompt = P.q === 'count' ? 'Count the ' + pl + ' in 1 whole.' : 'How many ' + pl + ' make one whole?'; pic = v.bar ? bars(d, 0, 1) : pies(d, 0, 1, 100); }
+      else if (ask === 'there') { prompt = 'There are ' + d + ' ' + pl + ' in 1 whole. Find the ' + pl + ' in ' + n + ' wholes.'; pic = pies(d, 0, n, n > 4 ? 56 : 70); }
+      else if (ask === 'pizzas') { prompt = 'The pizzas are cut into ' + pl + '. How many ' + pl + ' are there?'; pic = pies(d, 0, n, n > 4 ? 56 : 70); }
+      else if (ask === 'parts') { prompt = n + ' wholes. Each whole is ' + d + ' parts. Find how many parts.'; frame = n + ' × ' + d + ' = []'; }
+      else {
+        var nm = K.storyName(mulberry(v.ctx));
+        story = nm + ' has ' + n + ' cakes. ' + nm + ' cuts each cake ' + (d === 2 ? 'in half.' : 'into ' + pl + '.');
+        prompt = 'How many ' + pl + ' are there?';
+      }
+      var steps = ask === 'one'
+        ? [{ text: 'Count the equal parts in the whole.', change: d + ' equal parts', say: 'Each part is 1 ' + IWN10[d][0] + '.' }, { text: 'Write the number.', change: String(d), say: d + ' ' + pl + ' make one whole.' }]
+        : [{ text: 'Each whole has ' + d + ' ' + pl + '.', change: '1 whole = ' + d + ' ' + pl, say: 'Count the parts in one whole.' },
+          { text: n + ' wholes: ' + n + ' groups of ' + d + '.', change: n + ' × ' + d + ' = ' + tot, say: 'Multiply the wholes by the parts.' }];
+      return { story: story, prompt: prompt, frame: frame, picture: pic, ans: [String(ask === 'one' ? d : tot)], steps: steps,
+        mistake: ask === 'one' ? (d + 1) + ' = counted the lines, not the parts.' : (n + d) + ' = added the wholes and the parts, not multiplied.', meta: { format: 'number', answerText: String(ask === 'one' ? d : tot) } };
+    }
+  });
+  demo10('fractions_inwholes', [{ label: 'G3, the thirds in 4 wholes', params: { grade: 'G3', ask: 'there', tier: 1 }, values: { d: 3, n: 4, ctx: 1 }, src: 'G3 Understand improper fractions · We Do 0 (exact)' }]);
   // ======================================================================== END ROUND 10
 
   Regen.fractions = { gcd: gcd, lcm: lcm, low: low, toMixed: toMixed, dstr: dstr, types: Object.keys(DEFS) };

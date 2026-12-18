@@ -1547,6 +1547,15 @@ _W10 = [  # (pattern, params); the kind's tier comes from the numbers (which10_p
     (r"^\| (\d+)/(\d+): which number is the (numerator|denominator)\? Circle\. \d+ \d+$", {"kind": "numden", "q": "colon"}),
     (r"^\| Circle the (numerator|denominator)\.\[PIC\] (\d+) (\d+)$", {"kind": "numden", "q": "pic"}),
     (r"^\| Which number is the (numerator|denominator)\? \[PIC\] (\d+) (\d+)$", {"kind": "numden", "q": "picq"}),
+    (r"^\| 10 (ones) make 1 ___\. Circle\. ten hundred tenth$", {"kind": "exch", "q": "make"}),
+    (r"^\| 10 (hundredths) = \? Circle\. 1 tenth 10 tenths 1 whole$", {"kind": "exch", "q": "eq"}),
+    (r"^\| (10 × 10 × 10) = \? Circle\. 30 100 1,000$", {"kind": "pow", "tier": 1}),
+    (r"^Which is equal to 10(³)\? Circle it\. \| a\) 30 b\) 100 c\) 1,000 d\) 10,000$", {"kind": "pow", "q": "exp", "letters": 1, "tier": 1}),
+    (r"^\| Circle (how many places) the digits move for [×÷] (10|100|1,000)\. 1 2 3$", {"kind": "moves", "q": "places"}),
+    (r"^\| Circle (which way) the digits move for [×÷] (10|100|1,000)\. left right$", {"kind": "moves", "q": "way"}),
+    (r"^\| Circle (what undoes) [×÷] (10|100|1,000)\. [×÷] [\d,]+ [×÷] [\d,]+ [×÷] [\d,]+$", {"kind": "moves", "q": "undo"}),
+    (r"^\| What is the (tenths) digit in (\d+\.\d+)\? The tenths digit is$", {"kind": "digit", "write": 1, "q": "what", "tier": 0}),
+    (r"^\| Write the (tenths) digit in (\d+\.\d+)\.$", {"kind": "digit", "write": 1, "tier": 0}),
 ]
 
 
@@ -1560,12 +1569,16 @@ def which10_params(text, answer, pic, P):
         if k == "worth":
             num = m.group(1) if base["q"] != "what" and base["q"] != "value" else m.group(2)
             Q["tier"] = len(num.split(".")[1]) if "." in num else 0
-        elif k == "digit":
+        elif k == "digit" and not base.get("write"):
             Q["tier"] = {"tenths": 0, "hundredths": 1, "thousandths": 2}[m.group(2)]
         elif k == "find":
             Q["tier"] = {"tenth": 0, "hundredth": 1, "thousandth": 2}[m.group(2).rstrip("s")]
         elif k == "wordform":
             Q["tier"] = len(m.group(1))
+        elif k == "exch":
+            Q["tier"] = {"ones": 0, "tenths": 1, "hundredths": 2, "thousandths": 3}[m.group(1)]
+        elif k == "moves":
+            Q["tier"] = {"10": 0, "100": 1, "1,000": 2}[m.group(2)]
         elif k == "closer":
             Q["tier"] = len(m.group(1)) - 1
             if m.group(2) == "the number":
@@ -1720,3 +1733,46 @@ ROUND10_RULES += [
     {"type": "fractions_shade", "grades": "K G1 G4", "note": "round 10: draw a line to split a shape (teacher check), shade bars then convert, find an equivalent fraction", "pattern": "|".join("(?:" + rx + ")" for rx, b in SH10)},
     {"type": "fractions_circled", "grades": "G1", "note": "round 10: the unit fraction of circled groups", "pattern": CI10},
 ]
+
+
+IW10_RULES = [
+    (r"^There are (\d+) (halves|thirds|quarters|fifths|sixths|eighths|tenths) in 1 whole\. Find the \2 in (\d+) wholes\. \| \2$", {"ask": "there"}),
+    (r"^[A-Z][a-z]+ has (\d+) cakes\. [A-Z][a-z]+ cuts each cake (in half|into (?:thirds|quarters|fifths|sixths))\. How many (?:halves|thirds|quarters|fifths|sixths) are there\? \|$", {"ask": "cut"}),
+    (r"^\| (\d+) wholes\. Each whole is (\d+) parts\. Find how many parts\. \d+ × \d+ =$", {"ask": "parts"}),
+    (r"^\| How many (halves|thirds|quarters|fifths|sixths|eighths|tenths) make one whole\?\[PIC\](?: \1)?$", {"ask": "one"}),
+    (r"^\| Count the (halves|thirds|quarters|fifths|sixths|eighths|tenths) in 1 whole\. \[PIC\](?: \1)?$", {"ask": "one", "q": "count"}),
+]
+_IWD = {"halves": 2, "half": 2, "thirds": 3, "quarters": 4, "fifths": 5, "sixths": 6, "eighths": 8, "tenths": 10}
+
+
+def inwholes10_params(text, answer, pic, P):
+    for rx, base in IW10_RULES:
+        m = re.match(rx, text)
+        if not m:
+            continue
+        Q = dict(base, key=None)
+        if base["ask"] == "one":
+            d = _IWD[m.group(1)]
+            Q["tier"] = 0 if d <= 4 else 1 if d <= 8 else 2
+            return Q
+        if base["ask"] == "there":
+            t = int(m.group(1)) * int(m.group(3))
+        elif base["ask"] == "cut":
+            t = int(m.group(1)) * _IWD[m.group(2).split()[-1]]
+        else:
+            t = int(m.group(1)) * int(m.group(2))
+        if t > 60:
+            return {}
+        Q["tier"] = 0 if t <= 12 else 1 if t <= 30 else 2
+        return Q
+    return {}
+
+
+# lookbehind-free backreferences are not allowed in plain rules (the not_yet lookahead joins them): spell the words out
+def _nobackref(rx):
+    return rx.replace("in 1 whole\\. Find the \\2 in", "in 1 whole\\. Find the (?:halves|thirds|quarters|fifths|sixths|eighths|tenths) in").replace(" \\| \\2$", " \\| (?:halves|thirds|quarters|fifths|sixths|eighths|tenths)$").replace("(?: \\1)?", "(?: (?:halves|thirds|quarters|fifths|sixths|eighths|tenths))?")
+
+
+ROUND10_PARAMS["fractions_inwholes"] = inwholes10_params
+ROUND10_RULES.append({"type": "fractions_inwholes", "grades": "G3 G4 G5", "note": "round 10: how many halves (thirds ...) in some wholes",
+                      "pattern": "|".join("(?:" + _nobackref(rx) + ")" for rx, b in IW10_RULES)})

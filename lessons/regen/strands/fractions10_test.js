@@ -79,8 +79,52 @@ const solve = {
       H.ok(b === a + 1 && x > a * 1000 && x < b * 1000 && x * 2 !== (a + b) * 1000 && p.choices.items.join(' ') === a + ' ' + b, 'fractions_which: closer: between the two whole numbers, not halfway');
       return pickOne(p, H, String(x * 2 < (a + b) * 1000 ? a : b), [(m[1].split('.')[1] || '').length], 'fractions_which: closer');
     }
+    if ((m = /^(?:Write the (tenths|hundredths|thousandths) digit in ([\d.]+)\.|What is the (tenths|hundredths|thousandths) digit in ([\d.]+)\?)$/.exec(P))) {
+      const pl = PL[m[1] || m[3]], s = m[2] || m[4], at = places(s).filter((x) => x.pl === pl);
+      H.ok(at.length === 1 && places(s).filter((x) => x.d === at[0].d).length === 1 && p.frame === (m[3] ? 'The ' + m[3] + ' digit is [].' : '[]'), 'fractions_which: write the digit: one box, the digit once');
+      return { answer: [String(at[0].d)], score: [-pl - 1] };
+    }
+    if ((m = /^10 (ones|tenths|hundredths|thousandths) (?:make 1 ___|= \?)\. Circle\.$/.exec(P)) || (m = /^10 (ones|tenths|hundredths|thousandths) = \? Circle\.$/.exec(P))) {
+      const sm = PL[m[1]], up = sm + 1, eq = /= \?/.test(P);
+      const want = eq ? '1 ' + (up === 0 ? 'whole' : PLN[up][0]) : PLN[up][0];
+      return pickOne(p, H, want, [-sm], 'fractions_which: exch');
+    }
+    if ((m = /^((?:10 × )+10) = \? Circle\.$/.exec(P)) || (m = /^Which is equal to 10([²³⁴⁵])\? Circle it\.$/.exec(P))) {
+      const n = m[1].includes('10') ? m[1].split(' × ').length : { '²': 2, '³': 3, '⁴': 4, '⁵': 5 }[m[1]];
+      return pickOne(p, H, fmt(10 ** n), [n], 'fractions_which: pow');
+    }
+    if ((m = /^Circle (how many places|which way|what undoes)(?: the digits move for)? ([×÷]) (10|100|1,000)\.$/.exec(P))) {
+      const pw = { 10: 1, 100: 2, '1,000': 3 }[m[3]], inv = m[2] === '×' ? '÷' : '×';
+      const want = m[1] === 'how many places' ? String(pw) : m[1] === 'which way' ? (m[2] === '×' ? 'left' : 'right') : inv + ' ' + m[3];
+      return pickOne(p, H, want, [pw], 'fractions_which: moves');
+    }
     H.ok(false, 'fractions_which: a known question: ' + P);
     return { answer: ['?'], score: [0] };
+  },
+  fractions_inwholes(p, H) {
+    const W = { half: 2, halves: 2, thirds: 3, quarters: 4, fifths: 5, sixths: 6, eighths: 8, ninths: 9, tenths: 10, twelfths: 12 };
+    const cut = (svg) => { const ps = [0, 1, 2, 3, 4, 5, 6, 7].map((i) => H.part(svg, 'pie' + i)).filter(Boolean); return ps.map((g) => (g.match(/<path /g) || []).length); };
+    const band = (t) => (t <= 12 ? 0 : t <= 30 ? 1 : 2);
+    let m;
+    if ((m = /^(?:How many (\w+) make one whole\?|Count the (\w+) in 1 whole\.)$/.exec(p.prompt))) {
+      const d = W[m[1] || m[2]], c = cut(p.picture), b = H.part(p.picture, 'bar0'), bc = b ? (b.match(/<rect /g) || []).length : 0;
+      H.ok((c.length === 1 && c[0] === d && !b) || (!c.length && bc === d && !H.part(p.picture, 'bar1')), 'fractions_inwholes: one circle (or bar) cut in ' + d);
+      H.ok(p.frame === '[] ' + (m[1] || m[2]), 'fractions_inwholes: one frame');
+      return { answer: [String(d)], score: [d <= 4 ? 0 : d <= 8 ? 1 : 2] };
+    }
+    if ((m = /^There are (\d+) (\w+) in 1 whole\. Find the \2 in (\d+) wholes\.$/.exec(p.prompt)) || (m = /^The pizzas are cut into ()(\w+)\. How many \2 are there\?$/.exec(p.prompt))) {
+      const d = W[m[2]], c = cut(p.picture), n = m[3] ? +m[3] : c.length;
+      H.ok((!m[1] || +m[1] === d) && c.length === n && c.every((x) => x === d), 'fractions_inwholes: ' + n + ' circles, each cut in ' + d);
+      return { answer: [String(n * d)], score: [band(n * d)] };
+    }
+    if ((m = /^(\d+) wholes\. Each whole is (\d+) parts\. Find how many parts\.$/.exec(p.prompt))) {
+      H.ok(p.frame === m[1] + ' × ' + m[2] + ' = []', 'fractions_inwholes: parts frame');
+      return { answer: [String(+m[1] * +m[2])], score: [band(+m[1] * +m[2])] };
+    }
+    m = /^([A-Z][a-z]+) has (\d+) cakes\. \1 cuts each cake (?:in (half)|into (\w+))\.$/.exec(p.story);
+    H.ok(!!m && p.prompt === 'How many ' + (m[3] ? 'halves' : m[4]) + ' are there?', 'fractions_inwholes: cake story');
+    const t = +m[2] * (m[3] ? 2 : W[m[4]]);
+    return { answer: [String(t)], score: [band(t)] };
   },
   fractions_wholeparts(p, H) {
     const PARTS = { house: ['door', 'window', 'roof', 'wall', 'step'], tree: ['leaf', 'trunk', 'branch', 'root'], car: ['wheel', 'door', 'window', 'seat', 'light'],
@@ -102,7 +146,12 @@ const params = {
     .concat(range(4).map((i) => ({ kind: 'worth', tier: i, grades: ['G4'] })), range(4).map((i) => ({ kind: 'worth', say: 'words', q: 'in', tier: i, grades: ['G4'] })),
       range(3).map((i) => ({ kind: 'digit', tier: i, grades: ['G4'] })), range(3).map((i) => ({ kind: 'find', tier: i, grades: ['G5'] })), range(3).map((i) => ({ kind: 'find', nch: 3, tier: i, grades: ['G5'] })),
       range(3).map((i) => ({ kind: 'wordform', tier: i, grades: ['G5'] })), range(3).map((i) => ({ kind: 'parts', tier: i, letters: 1, grades: ['G3'] })), range(2).map((i) => ({ kind: 'squares', tier: i, grades: ['G4'] })),
-      range(3).map((i) => ({ kind: 'closer', tier: i, grades: ['G3'] })), range(3).map((i) => ({ kind: 'numden', tier: i, q: 'in', grades: ['G4'] }))),
+      range(3).map((i) => ({ kind: 'closer', tier: i, grades: ['G3'] })), range(3).map((i) => ({ kind: 'numden', tier: i, q: 'in', grades: ['G4'] })),
+      [{ kind: 'digit', write: 1 }, { kind: 'digit', write: 1, q: 'what' }, { kind: 'exch' }, { kind: 'exch', q: 'eq' }, { kind: 'pow' }, { kind: 'pow', q: 'exp', letters: 1 }, { kind: 'moves' }, { kind: 'moves', q: 'way' }, { kind: 'moves', q: 'undo' }],
+      range(3).map((i) => ({ kind: 'digit', write: 1, tier: i, grades: ['G3'] })), range(4).map((i) => ({ kind: 'exch', tier: i, grades: ['G3'] })), range(4).map((i) => ({ kind: 'exch', q: 'eq', tier: i, grades: ['G4'] })),
+      range(4).map((i) => ({ kind: 'pow', tier: i, grades: ['G5'] })), range(3).map((i) => ({ kind: 'moves', q: 'undo', tier: i, grades: ['G4'] })), range(3).map((i) => ({ kind: 'moves', q: 'way', tier: i, grades: ['G4'] }))),
+  fractions_inwholes: [{}, { ask: 'cut' }, { ask: 'pizzas' }, { ask: 'parts' }, { ask: 'one' }, { ask: 'one', q: 'count' }]
+    .concat(range(3).map((i) => ({ tier: i, grades: ['G3'] })), range(3).map((i) => ({ tier: i, ask: 'cut', grades: ['G4'] })), range(3).map((i) => ({ tier: i, ask: 'one', grades: ['G4'] }))),
   fractions_wholeparts: [{}, { ask: 'all' }].concat(range(4).map((i) => ({ tier: i, grades: ['G1'] })))
 };
 const pages = [[[{ type: 'fractions_which', params: { grade: 'G4', kind: 'worth' } }, { type: 'fractions_which', params: { grade: 'G4', kind: 'numden' } }], { count: 6, level: 'mixed' }]];
