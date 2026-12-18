@@ -3,7 +3,7 @@
    steps, each with its own picture. A problem no template reads keeps the lines from its Concrete/visual card.
    Look: Tim's approved /mnt/project-files/large/L6/q/steps-make-see-write.png (given numbers in colored boxes: the first
    red, the second blue; moves in gold; the answer is never shaded).
-   Types built: make-10-to-add, number-bonds, times-table-array, count-sequence, shapes-2d, fraction-of-shape, add-sub-one-place, rounding, quick-fact, time-durations, fraction-of-set, count-money, powers-of-10, number-line-position, count-objects, factors-multiples-primes, convert-units, compare-measures, tens-ones, fraction-decimal-percent, compare-multi-digit, place-value-3-4-digit, divide-by-1-digit, perimeter, area-rectangles, decimal-place-value, tell-time, money-calculation, coordinates, add-sub-fractions, read-scales, bar-model-word-problem, missing-angles, measure-length, shapes-3d, pictogram-tally, identify-angles, compare-small, equal-groups, add-sub-2-digit-no-exchange, measure-calculation, equivalent-fractions, column-subtract, add-2-digit-exchange, multiply-by-1-digit. */
+   Types built: make-10-to-add, number-bonds, times-table-array, count-sequence, shapes-2d, fraction-of-shape, add-sub-one-place, rounding, quick-fact, time-durations, fraction-of-set, count-money, powers-of-10, number-line-position, count-objects, factors-multiples-primes, convert-units, compare-measures, tens-ones, fraction-decimal-percent, compare-multi-digit, place-value-3-4-digit, divide-by-1-digit, perimeter, area-rectangles, decimal-place-value, tell-time, money-calculation, coordinates, add-sub-fractions, read-scales, bar-model-word-problem, missing-angles, measure-length, shapes-3d, pictogram-tally, identify-angles, compare-small, equal-groups, add-sub-2-digit-no-exchange, measure-calculation, equivalent-fractions, column-subtract, add-2-digit-exchange, multiply-by-1-digit, subtract-2-digit-exchange, position-direction, compare-fractions. */
 (function () {
   'use strict';
   if (window.AwsajCPATypes) return;
@@ -9859,6 +9859,778 @@
       if (quick) return { type: 'multiply-by-1-digit', kind, make: [], see: [{ text: `Write ${As} with ${n} under the ones. Multiply the ones, then the ${cmdList(placesUp)}. Exchange when you get 10 or more.${then}`, pic: () => mbCols(A, n, { ask: true }) }] };
     }
     return { type: 'multiply-by-1-digit', kind, make, see };
+  } });
+
+  /* ---------------------------------------------------------------- subtract-2-digit-exchange: subtract within 1,000 with an exchange (G1-G5)
+     The problem's own subtraction a − b (a up to 999; G3-G5 only 2-digit a, the rest is column-subtract) where a column needs an
+     exchange: "Use base 10. Work out 43 − 16. 13 − 6 = ones 43 − 16 =", "Work out 80 − 46. There are no ones!", "Use counters. Make
+     only 451. Work out 451 − 325.", "Work out 201 − 37. There are no tens!", "Find the difference between 94 and 37.", "Work out
+     the missing part. 64 − 18 =", the cards that give the numbers in their own column chart ("Complete the column subtraction."),
+     Warm-up and Check items ("Subtract 2-digit numbers52 − 17 = (column method)", "372 − 145 ="), up to 4 subtractions in one
+     problem (the first is modeled) and the number line for a 1-digit number ("Subtract with 2 jumps: 245 − 8. 8 = 5 + 3",
+     "Complete the jumps: 341 − 5.", "24 − 6. Take the ones first. 24 − 4 = 20 − 2 =", "Work out 43 − 7. Split 7 into 3 and 4.").
+     Left out: no exchange, claims (says, True or False, Yes or No), Circle/Which, Explain, "Show the 2 steps" blanks, How many
+     exchanges, missing digits, sort, compare, estimate, checks and the inverse, quick ways, stories, money, units and any other
+     words. Kinds: one-exchange, more-exchanges, across-zero (the exchange goes past a 0), line-ones.
+     Make it: base ten (G1, G2, or "Use base 10") or place value counters: make the first number only; a column at a time from
+     the ones, exchange 1 ten for 10 ones (or 1 hundred for 10 tens) when there are not enough, then take away.
+     See it: the column method in a place value chart, each exchange marked (the top digit crossed out, the new number above
+     it), the answer row empty (a ? in the last step); "34 = 2 tens and ones" cards: the new ones stay a ?; the number line:
+     jump back to the ten, then the rest, the end box empty. */
+  const SDE_TAG = /^(Subtract|Subtraction|Subtract \d-digit numbers|Subtract 1s|Subtraction \(\d-digit\)|Column subtraction|Add and subtract|Subtraction facts)$/;
+  // a number line that ends at a, with jumps back [{d, lab}] (lab '−?' hides the size), drawn to the scale of span; the middle stops are not named; the end box is empty
+  function sdeHops(a, hops, span) {
+    const tot = span || hops.reduce((p, h) => p + h.d, 0), W = 600, x0 = 80, x1 = W - 80, X = v => x0 + (v - (a - tot)) / tot * (x1 - x0), Y = 160, bw = Math.max(64, fmt(a).length * 15 + 20);
+    let s = defs + `<line x1="${x0 - 50}" x2="${x1 + 50}" y1="${Y}" y2="${Y}" stroke="${INK}" stroke-width="3"/>`;
+    s += `<path d="M${x0 - 50} ${Y}l10 -8M${x0 - 50} ${Y}l10 8M${x1 + 50} ${Y}l-10 -8M${x1 + 50} ${Y}l-10 8" stroke="${INK}" stroke-width="3"/>`;
+    let v = a;
+    hops.forEach((h, i) => { const b = v - h.d, xa = X(v), xb = X(b), mx = (xa + xb) / 2, ht = 30 + Math.min(60, (xa - xb) * .35), lw = h.lab.length * 11 + 18;
+      s += `<line x1="${xb}" x2="${xb}" y1="${Y - 10}" y2="${Y + 10}" stroke="${INK}" stroke-width="2.4"/>`;
+      s += `<path d="M${xa} ${Y - 6}Q${mx} ${Y - 6 - ht * 2} ${xb} ${Y - 6}" fill="none" stroke="${GOLD}" stroke-width="3.5" marker-end="url(#cpaAh)"/>`;
+      s += `<rect x="${mx - lw / 2}" y="${Y - 6 - ht - 28}" width="${lw}" height="26" rx="7" fill="#FFE08A" stroke="${GOLD}" stroke-width="2"/>` + txt(mx, Y - 6 - ht - 15, h.lab, { size: 17, fill: '#6E4300' });
+      if (i === hops.length - 1) s += `<rect x="${xb - bw / 2}" y="${Y + 18}" width="${bw}" height="40" rx="6" fill="#fff" stroke="${INK}" stroke-width="2.6"/>`;
+      v = b; });
+    s += `<line x1="${X(a)}" x2="${X(a)}" y1="${Y - 12}" y2="${Y + 12}" stroke="${INK}" stroke-width="3"/>` + box(X(a), Y + 38, fmt(a), RED, 22);
+    return svg(W, 244, s);
+  }
+  // the card's own column sum (place headers, a − sign, 2 rows of big digits; small exchange marks above the top row allowed):
+  // [a, b]; null when there is none; false when a picture holds something else
+  function sdeRead(el) {
+    if (!el || !el.querySelectorAll) return null;
+    const HD = { H: 2, T: 1, O: 0, Hundreds: 2, Tens: 1, Ones: 0 }, got = [];
+    for (const S of csSvgs(el)) {
+      const T = [...S.querySelectorAll('text')].filter(x => x.closest('svg') === S).map(x => ({ s: x.textContent.trim(), x: +x.getAttribute('x') || 0, y: +x.getAttribute('y') || 0, f: +x.getAttribute('font-size') || 99 })).filter(x => x.s && x.s !== '=');
+      if (!T.some(x => x.s === '−') || !T.some(x => x.s in HD)) continue;
+      if (T.some(x => !(x.s in HD) && x.s !== '−' && !/^\d$/.test(x.s))) return false;
+      const H = T.filter(x => x.s in HD), big = T.filter(x => /^\d$/.test(x.s) && x.f >= 28), small = T.filter(x => /^\d$/.test(x.s) && x.f < 28);
+      const rows = [...new Set(big.map(z => Math.round(z.y)))].sort((p, q) => p - q);
+      if (rows.length !== 2 || small.some(z => z.y >= rows[0])) return false;
+      const nums = rows.map(ry => { const dig = {};
+        for (const z of big.filter(q => Math.round(q.y) === ry)) { const h = H.find(q => Math.abs(q.x - z.x) < 4 && q.y < z.y); if (!h || dig[HD[h.s]] != null) return null; dig[HD[h.s]] = +z.s; }
+        const ks = Object.keys(dig).map(Number).sort((p, q) => q - p); if (!ks.length || ks[ks.length - 1] !== 0) return null;
+        let v = 0; for (let k = ks[0]; k >= 0; k--) { if (dig[k] == null) return null; v = v * 10 + dig[k]; } return v; });
+      if (nums.some(v => v == null)) return false;
+      got.push(nums);
+    }
+    return got.length > 1 ? false : got.length ? got[0] : null;
+  }
+  // the card's other pictures hold only place words, counters (100, 10, 1), the numbers of the sum, and number line marks near it
+  function sdePics(el, a, b) {
+    if (!el || !el.querySelectorAll) return true;
+    for (const S of csSvgs(el)) {
+      const T = [...S.querySelectorAll('text')].filter(x => x.closest('svg') === S).map(x => x.textContent.trim()).filter(x => x && x !== '=');
+      if (T.includes('−') && T.some(x => /^(H|T|O|Hundreds|Tens|Ones)$/.test(x))) continue;   // the column sum: sdeRead
+      for (const x of T) {
+        if (/^(H|T|O|Hundreds|Tens|Ones|100|10|1|exchange)$/.test(x)) continue;
+        const m = /^([−-])?(\d+)$/.exec(x); if (!m) return false;
+        const v = +m[2]; if (m[1] ? v > b : !(v === a || v === b || (v >= a - b - 10 && v <= a + 10))) return false;
+      }
+    }
+    return true;
+  }
+  T.push({ id: 'subtract-2-digit-exchange', match(t, ctx) {
+    ctx = ctx || {};
+    const G = String(ctx.grade || (window.LESSON || {}).grade || '').toUpperCase(), quick = ctx.mode === 'quick', L = String((window.LESSON || {}).id || '').toLowerCase().replace(/_/g, '-');
+    if (!/^G[1-5]$/.test(G)) return null;
+    const tagEl = ctx.el && ctx.el.querySelector ? ctx.el.querySelector('.wtag') : null, tag = tagEl ? tagEl.textContent.trim() : '';
+    if (tag && !SDE_TAG.test(tag)) return null;   // a Warm-up review item of another kind (Number bonds, Money, Angles)
+    if (!quick && /efficient|checking|inverse|mental|estimat|compare|missing-num|reason-from|connections|decisions|fact-famil|related-facts|round/.test(L)) return null;
+    const all = (ctx.el ? cmdWords(ctx.el) : t) || t;
+    let w = all.replace(/★/g, ' ').replace(/[“”]/g, '"').replace(/\s+([.,?:!])/g, '$1').replace(/\s+/g, ' ').trim();
+    w = w.replace(/^(Subtract \d-digit numbers|Subtraction \(\d-digit\)|Subtract 1s|Subtraction facts|Column subtraction|Add and subtract|Subtraction|Subtract)(?=\d)/, '');   // the Warm-up tag, run into the sum
+    if (/[×÷<>□"]|\d\.\d|\d\/\d/.test(w)) return null;
+    const N = '(\\d{1,3}(?:,\\d{3})+|\\d+)', pn = s => +s.replace(/,/g, '');
+    const SUB = new RegExp(`(^|[^\\d,.])${N} ?− ?${N}(?![\\d,]*\\d|\\.\\d)`, 'g');
+    const m0 = new RegExp(SUB.source).exec(w);
+    let e = m0 ? { a: pn(m0[2]), b: pn(m0[3]) } : null;
+    const rd = ctx.el ? sdeRead(ctx.el) : null;
+    if (rd === false) return null;
+    if (rd) { if (e && (e.a !== rd[0] || e.b !== rd[1])) return null; e = { a: rd[0], b: rd[1] }; }
+    if (!e) return null;
+    const { a, b } = e, u = a % 10, v1 = b % 10;
+    // the scaffolds that only restate given numbers, each checked against the sum
+    const cut = (re, ok) => { const m = re.exec(w); if (!m) return null; if (!ok(m)) return false; w = w.replace(m[0], ' '); return m; };
+    const chain = cut(/(?:^|\s)(\d+) − (\d) = (\d*0) − (\d) =/, m => +m[1] === a && +m[2] === u && +m[3] === a - u && +m[4] === b - u && b < 10);   // 43 − 3 = 40 − 4 =
+    const split = cut(/(?:^|\s)(\d) = (\d) \+ (\d)(?=\s|$)/, m => +m[1] === b && +m[2] === u && +m[3] === b - u && b < 10);   // 8 = 5 + 3
+    const splitW = cut(/Split (\d) into (\d) and (\d)\./, m => +m[1] === b && +m[2] === u && +m[3] === b - u && b < 10);
+    const onesS = cut(/(?:^|\s)(\d+) − (\d) = ones(?=\s|$)/, m => +m[1] === 10 + u && +m[2] === v1 && b >= 10);   // 13 − 6 = ones
+    const hide = cut(/(?:^|\s)(\d+) = (\d) tens (?:and )?ones(?=\s|$)/, m => +m[1] === a && +m[2] === Math.floor(a / 10) - 1 && a < 100);   // 34 = 2 tens and ones: the new ones are a blank
+    const only = cut(/There are only (\d) ones\./, m => +m[1] === u);
+    const diff = cut(/Find the difference between (\d+) and (\d+)\./, m => +m[1] === a && +m[2] === b);
+    const mk1 = cut(/Make only (\d+)\./, m => +m[1] === a);
+    const noT = cut(/(\d+) has no tens\./, m => +m[1] === a && a > 99 && !dgt(a, 3)[1]);
+    if ([chain, split, splitW, onesS, hide, only, diff, mk1, noT].includes(false)) return null;
+    if (/There are no tens and no ones\./.test(w) && (a % 100 || a < 100)) return null;
+    if (/There are no tens!/.test(w) && (a < 100 || dgt(a, 3)[1])) return null;
+    if (/There are no ones!|There are 0 ones\./.test(w) && u) return null;
+    if (/\+/.test(w)) return null;
+    const ex = []; w = w.replace(SUB, (m, p, x, y) => { ex.push({ a: pn(x), b: pn(y) }); return p + ' E '; });
+    const OK = ['There are no tens and no ones.', 'There are no tens!', 'There are no ones!', 'There are 0 ones.', 'Exchange 1 ten for 10 ones.', 'Complete the column subtraction.',
+      'Complete the subtractions.', 'Use place value counters.', 'Use the place value chart.', 'Use the number line.', 'Work out the missing part.', 'Find the difference.',
+      'Take the ones first.', 'Count the exchanges.', 'Show the exchange.', 'Start with the ones.', 'Line up the digits.', 'Line up the ones.', 'Use base 10.', 'Use base ten.',
+      'Use counters.', 'Ones first.', 'Draw it.', 'Work it out.', '(column method)', 'Subtract with 2 jumps', 'Complete the jumps', 'Use 2 jumps', 'in columns', 'Work out',
+      'Complete', 'Subtract', 'Find'];
+    OK.forEach(p => { w = w.split(p).join(' '); });
+    if (!/^[\sE=?.:!]*$/.test(w)) return null;
+    const uniq = [{ a, b }]; ex.forEach(z => { if (!uniq.some(q => q.a === z.a && q.b === z.b)) uniq.push(z); });
+    if (uniq.length > 4) return null;
+    const needs = z => { const n = ndig(z.a), da = dgt(z.a, n), db = dgt(z.b, n); return da.some((d, k) => d < db[k]); };
+    const fine = z => z.a >= 11 && z.a <= 999 && z.b >= 1 && z.b < z.a && needs(z) && (/^G[12]$/.test(G) || z.a < 100);
+    if (!uniq.every(fine)) return null;
+    if (uniq.length > 1 && (quick || chain || split || splitW || onesS || hide || only || diff || mk1 || rd)) return null;
+    const lineCard = ctx.el && ctx.el.querySelectorAll ? csSvgs(ctx.el).some(S => [...S.querySelectorAll('text')].some(x => /^[−-]\d+$/.test(x.textContent.trim()) || +x.textContent.trim() === a - u)) : false;
+    if (!sdePics(ctx.el, a, b)) return null;
+    const lineW = (uniq.length === 1 || (/1-?digit-from|1s-across/.test(L) && uniq.every(z => z.b < 10 && z.a % 10))) && (/jumps|number line|Take the ones first/.test(all) || chain || split || splitW || lineCard || (uniq.length > 1 && /1-?digit-from|1s-across/.test(L)));
+    if (lineW && (b > 9 || !u || /column|base 10|counters|place value chart/.test(all))) return null;
+    if (!lineW && b < 10 && !quick && !/^G[12]$/.test(G)) return null;
+    const n = ndig(a), da = dgt(a, n), db = dgt(b, n), lb = ndig(b), A = fmt(a), B = fmt(b);
+    const blocks = /^G[12]$/.test(G) || /base (10|ten)/i.test(all), useB = blocks && !/counters|place value chart/i.test(all);
+    const P1 = useB ? ['cube', 'ten rod', 'hundred flat'] : PL1, PC = useB ? ['cubes', 'ten rods', 'hundred flats'] : PLC;
+    const tool = useB ? 'base ten' : 'place value counters', cap = x => x.charAt(0).toUpperCase() + x.slice(1);
+    const unit = (k, m) => `${m} ${m === 1 ? P1[k] : PC[k]}`, orL = x => x.length > 1 ? `${x.slice(0, -1).join(', ')} or ${x[x.length - 1]}` : x[0];
+    // the exchanges, a column at a time from the ones: work[k] = {top (before), m, chain: [places that gave 1, from the top down], after}
+    const d = da.slice(), work = [];
+    for (let k = 0; k < n; k++) { const top = d[k], ch = [];
+      if (d[k] < db[k]) { let j = k + 1; while (j < n && !d[j]) j++; if (j >= n) return null;
+        for (let i = j; i > k; i--) { ch.push(i); d[i] -= 1; d[i - 1] += 10; } }
+      work.push({ k, top, m: db[k], chain: ch, after: d.slice() }); }
+    const exs = work.filter(c => c.chain.length);
+    if (!exs.length) return null;
+    const others = uniq.slice(1).map(z => `${fmt(z.a)} − ${fmt(z.b)}`), then = others.length ? ` Then do ${cmdList(others)} the same way.` : '';
+    const kind = lineW ? 'line-ones' : exs.some(c => c.chain.length > 1) ? 'across-zero' : exs.length === 1 ? 'one-exchange' : 'more-exchanges';
+    // Make it: the first number only, then a column at a time
+    const parts = []; for (let k = n - 1; k >= 0; k--) if (da[k]) parts.push(unit(k, da[k]));
+    const make = [{ text: `Make ${A} with ${tool}: ${cmdList(parts)}. Do not make ${B}.`, pic: () => pvPic(da.slice(), { blocks: useB }) }];
+    const cnt = da.slice(); let first = true;
+    work.filter(c => c.m > 0 || c.chain.length).forEach(c => {
+      const k = c.k, lead = first ? `Take away ${B}. Start with the ${PC[k]}. ` : ''; first = false;
+      if (c.chain.length) { const none = []; for (let z = k + 1; z < c.chain[0]; z++) none.push(PC[z]);
+        c.chain.forEach((g, z) => { cnt[g] -= 1; cnt[g - 1] += 10; const cc = cnt.slice();
+          const pre = !z ? `${lead}${c.top ? `There are not enough ${PC[k]} to take away ${c.m}.` : `There are no ${PC[k]}.`}${none.length ? ` There are no ${orL(none)} either.` : ''} ` : 'Then ';
+          make.push({ text: `${pre}${z ? 'e' : 'E'}xchange 1 ${P1[g]} for 10 ${PC[g - 1]}.`, pic: () => pvPic(cc, { blocks: useB, gave: [g] }) }); });
+        const cc = cnt.slice(); make.push({ text: `Take away ${unit(k, c.m)}.`, pic: () => pvPic(cc, { blocks: useB, gone: { k, m: c.m } }) }); }
+      else { const cc = cnt.slice(); make.push({ text: `${lead}Take away ${unit(k, c.m)}.`, pic: () => pvPic(cc, { blocks: useB, gone: { k, m: c.m } }) }); }
+      cnt[k] -= c.m; });
+    make.push({ text: `Count what is left in each column.${then}` });
+    if (lineW) {   // the number line way: take away the ones first, then exchange and take away the rest
+      const c0 = da.slice(), r = b - u, c1 = da.slice(); c1[0] = 0; c1[1] -= 1; const c2 = c1.slice(); c2[0] = 10;
+      make.splice(1, make.length - 1, { text: `Take away ${B}. Take away the ${unit(0, u)} first.`, pic: () => pvPic(c0, { blocks: useB, gone: { k: 0, m: u } }) },
+        { text: `There are no ${PC[0]} left. Exchange 1 ${P1[1]} for 10 ${PC[0]}.`, pic: () => pvPic(c2, { blocks: useB, gave: [1] }) },
+        { text: `Take away ${unit(0, r)} more.`, pic: () => pvPic(c2, { blocks: useB, gone: { k: 0, m: r } }) },
+        { text: `Count what is left in each column.${then}` });
+    }
+    // See it
+    let see;
+    if (lineW) {
+      const r = b - u, show = !!(split || splitW || chain || lineCard) || !/Complete/.test(all);
+      const h1 = { d: u, lab: show ? `−${u}` : '−?' }, h2 = { d: r, lab: show ? `−${r}` : '−?' };
+      see = [{ text: `Draw a number line. Start at ${A}. ${show ? `Take away the ${u} ones first: jump back ${u} to the ten.` : 'Take away the ones first: jump back to the ten.'}`, pic: () => sdeHops(a, [h1], b) },
+        { text: show ? `So jump back the rest of the ${b}: ${r} more. Write where you land.${then}` : `So jump back the rest of the ${b}. Write the jumps and where you land.${then}`, pic: () => sdeHops(a, [h1, h2]) }];
+      if (split || splitW) see[0].text = `Draw a number line. Start at ${A}. Split ${b} into ${u} and ${r}. Jump back ${u} to the ten.`;
+      if (quick) return { type: 'subtract-2-digit-exchange', kind, make: [], see: [{ text: `Start at ${A} on a number line. Jump back ${u} to the ten first. Then jump back the rest of the ${b}. Write where you land.`, pic: () => sdeHops(a, [{ d: u, lab: `−${u}` }, { d: r, lab: `−${r}` }]) }] };
+    } else {
+      const marks = upTo => { const mk = {}, d2 = da.slice();
+        work.filter(c => c.k <= upTo).forEach(c => c.chain.forEach(i => { d2[i] -= 1; d2[i - 1] += 10; (mk[i] = mk[i] || []).push(d2[i]); (mk[i - 1] = mk[i - 1] || []).push(hide && i - 1 === 0 ? '?' : d2[i - 1]); }));
+        return mk; };
+      const allMk = marks(n - 1);
+      const exSay = c => { const k = c.k, af = c.after, ks = [...c.chain, k], none = []; for (let z = k + 1; z < c.chain[0]; z++) none.push(PLC[z]);
+        const links = c.chain.map(i => `exchange 1 ${PL1[i]} for 10 ${PLC[i - 1]}`);
+        const lead = `${cap(PLC[k])}: ${c.top} is less than ${c.m}${none.length ? `, and there are no ${orL(none)}` : ''}.`;
+        const did = links.length > 1 ? `${cap(links[0])}. Then ${links.slice(1).join('. Then ')}.` : `${cap(links[0])}.`;
+        if (hide) return `${lead} ${did} Cross out the tens and write ${af[1]}. The ones go up by 10: write the new number of ones above them.`;
+        return `${lead} ${did} Cross out and write the new numbers: ${cmdList(ks.map(i => `${PLC[i]} ${af[i]}`))}.`; };
+      see = [{ text: `Write ${A} over ${B} in a place value chart. Line up the ones. Start with the ones.`, pic: () => csChart(a, b, n, {}) }];
+      exs.forEach(c => { const hi = [...new Set([c.k, ...c.chain])]; see.push({ text: exSay(c), pic: () => csChart(a, b, n, { mk: marks(c.k), hi }) }); });
+      const fin = work.map(c => { const v = c.after[c.k];
+        if (c.k >= lb) return c.k === n - 1 && !v ? `${PLC[c.k]}: none left` : `${PLC[c.k]}: nothing to take away`;
+        return hide && !c.k ? `ones: the new number − ${c.m}` : `${PLC[c.k]} ${v} − ${c.m}`; });
+      see.push({ text: `So take away in each column: ${cmdList(fin)}. Write the answer in each column.${then}`, pic: () => csChart(a, b, n, { mk: allMk, ask: true }) });
+      if (quick) { const c0 = exs[0], none = []; for (let z = c0.k + 1; z < c0.chain[0]; z++) none.push(PLC[z]);
+        const s0 = `In the ${PLC[c0.k]}, ${c0.top} is less than ${c0.m}${none.length ? ` and there are no ${orL(none)}` : ''}, so ${c0.chain.map(i => `exchange 1 ${PL1[i]} for 10 ${PLC[i - 1]}`).join(', then ')}.`;
+        return { type: 'subtract-2-digit-exchange', kind, make: [], see: [{ text: `Write ${A} over ${B}, ones under ones. Start with the ones. ${s0}${exs.length > 1 ? ' Exchange again when the top digit is too small.' : ''} Take away in each column.`, pic: () => csChart(a, b, n, { mk: allMk, ask: true }) }] };
+      }
+    }
+    return { type: 'subtract-2-digit-exchange', kind, make, see };
+  } });
+
+  /* ---------------------------------------------------------------- position-direction: position, direction and turns (K-G3)
+     Kinds: word ("The star is the square. Circle the word. above below", "The heart is to the of the square. left right",
+     "Circle the word. The cat is below behind the table.", Warm-up/Check "Is the cat on or under the table?"), draw ("Draw a
+     circle below the square."), find ("Circle the animal to the right of the frog. dog cat", "Circle the animal between the cat
+     and the frog.", "Circle 2 words. The car is between the and the ."), hop ("Move the star 3 squares to the right. Draw it.",
+     "The counter faces left. It moves 3 squares forwards. Draw a dot where it stops."), count ("The car moves to the dot.
+     Circle the word. Write the squares. forwards backwards", "The counter moves to the star. Complete the moves."), turn (the
+     card's own dial: "Circle the turn. quarter turn half turn", "Circle the direction of the turn."; the minute hand from 12;
+     from up to down, from N to E), after ("The arrow faces N. It makes a half turn clockwise. Circle where it faces now.",
+     "The arrow makes a half turn. Draw the end arrow."), turn-word ("A left turn is the same as a quarter turn ...") and
+     pattern ("Draw the next shape. The arrow makes a turn clockwise each time.").
+     Only in the lessons on position, movement and turns (any lesson for a Warm-up turn read from the card's own dial).
+     Left out: claims (True or False, says, Always, sometimes or never, Explain), Which/Who questions, routes (Trace the route,
+     Draw the route), coloring towers, "the same turn as" picks, "Circle the shape that comes next" and bare lines with no
+     words to read ("Circle the word.", "Complete the sentence.").
+     Make it: toys on the table, a counter hopped on a paper track, a pencil turned on a paper circle, N E S W cards.
+     See it: a key of the position words around the given thing, a track with the first hop, a forwards / backwards key,
+     the dial with the 4 quarters (start and end arrows when the card has them), clockwise and counterclockwise arrows,
+     the clock face. No step and no picture shows the answer (the word, the square where it stops, the turn, the end arrow). */
+  const PD_DEF = { above: 'Above means higher up.', below: 'Below means lower down.', under: 'Under means lower down, below it.', on: 'On means on top, touching it.',
+    behind: 'Behind means at the back, partly hidden.', left: 'Left is the side of your left hand.', right: 'Right is the side of your right hand.', between: 'Between means in the middle, with one thing on each side.' };
+  const PD_OPP = { up: 'down', down: 'up', left: 'right', right: 'left' };
+  const PD_UD = ['up', 'right', 'down', 'left'];
+  const pdS = n => n === 1 ? '' : 's';
+  // a key of the position words around the given thing: axis 'v' (above / below) or 'h' (left / right)
+  function pdKey(axis, ref) {
+    const lab = String(ref).slice(0, 14), bw = Math.max(110, lab.length * 15 + 30);
+    let s = defs;
+    const zone = (x, y, w, h, word, col) => `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="12" fill="#FFF8E1" stroke="${col}" stroke-width="2.4" stroke-dasharray="8 6"/>` + txt(x + w / 2, y + h / 2, word, { size: 26, fill: '#6E4300' });
+    if (axis === 'v') {
+      const W = Math.max(320, bw + 120), cx = W / 2;
+      s += zone(cx - 110, 12, 220, 70, 'above', GOLD) + zone(cx - 110, 218, 220, 70, 'below', GOLD);
+      s += `<rect x="${cx - bw / 2}" y="118" width="${bw}" height="64" rx="10" fill="#E8F0FB" stroke="${BLUE}" stroke-width="3"/>` + txt(cx, 151, lab, { size: 24, fill: BLUE });
+      s += arrow(cx, 114, cx, 88) + arrow(cx, 186, cx, 212);
+      return svg(W, 300, s);
+    }
+    const W = bw + 2 * 190, cx = W / 2;
+    s += zone(10, 40, 150, 70, '← left', GOLD) + zone(W - 160, 40, 150, 70, 'right →', GOLD);
+    s += `<rect x="${cx - bw / 2}" y="43" width="${bw}" height="64" rx="10" fill="#E8F0FB" stroke="${BLUE}" stroke-width="3"/>` + txt(cx, 76, lab, { size: 24, fill: BLUE });
+    return svg(W, 150, s);
+  }
+  // a track with a red counter and the first hop (gold, numbered 1) the way dir goes; o.label: the word at the end
+  function pdTrack(dir) {
+    const c = 60, n = 5, horiz = dir === 'left' || dir === 'right';
+    const st = dir === 'right' || dir === 'down' ? 0 : n - 1, nx = st + (dir === 'right' || dir === 'down' ? 1 : -1);
+    let s = defs; const X0 = horiz ? 20 : 120, Y0 = horiz ? 70 : 20;
+    const cc = i => horiz ? [X0 + i * c + c / 2, Y0 + c / 2] : [X0 + c / 2, Y0 + i * c + c / 2];
+    for (let i = 0; i < n; i++) { const x = horiz ? X0 + i * c : X0, y = horiz ? Y0 : Y0 + i * c; s += `<rect x="${x}" y="${y}" width="${c}" height="${c}" fill="#fff" stroke="${INK}" stroke-width="2.4"/>`; }
+    const a = cc(st), b = cc(nx);
+    s += `<circle cx="${a[0]}" cy="${a[1]}" r="18" fill="${RED}" stroke="${INK}" stroke-width="2"/>`;
+    if (horiz) { const mx = (a[0] + b[0]) / 2; s += `<path d="M${a[0]} ${Y0 - 4}Q${mx} ${Y0 - 52} ${b[0]} ${Y0 - 4}" fill="none" stroke="${GOLD}" stroke-width="4" marker-end="url(#cpaAh)"/>` + txt(mx, Y0 - 46, '1', { size: 24, fill: '#6E4300' });
+      s += txt(dir === 'right' ? X0 + n * c - 4 : X0 + 4, Y0 + c + 30, dir === 'right' ? 'right →' : '← left', { size: 24, anchor: dir === 'right' ? 'end' : 'start' });
+      return svg(X0 * 2 + n * c, Y0 + c + 52, s); }
+    const my = (a[1] + b[1]) / 2; s += `<path d="M${X0 + c + 4} ${a[1]}Q${X0 + c + 52} ${my} ${X0 + c + 4} ${b[1]}" fill="none" stroke="${GOLD}" stroke-width="4" marker-end="url(#cpaAh)"/>` + txt(X0 + c + 50, my, '1', { size: 24, fill: '#6E4300' });
+    s += txt(X0 - 14, dir === 'up' ? Y0 + 14 : Y0 + n * c - 14, dir === 'up' ? 'up ↑' : 'down ↓', { size: 24, anchor: 'end' });
+    return svg(X0 + c + 90, Y0 * 2 + n * c, s);
+  }
+  // forwards / backwards: a counter with a pointer the way it faces (face 0 up .. 3 left); face null: two counters, one facing right, one facing left
+  function pdFace(face) {
+    const one = (cx, cy, f) => { const t = f * 90 * Math.PI / 180, ux = Math.sin(t), uy = -Math.cos(t), px = -uy, py = ux;
+      let s = `<circle cx="${cx}" cy="${cy}" r="24" fill="${RED}" stroke="${INK}" stroke-width="2"/>`;
+      s += `<polygon points="${(cx + ux * 18).toFixed(1)},${(cy + uy * 18).toFixed(1)} ${(cx - ux * 6 + px * 11).toFixed(1)},${(cy - uy * 6 + py * 11).toFixed(1)} ${(cx - ux * 6 - px * 11).toFixed(1)},${(cy - uy * 6 - py * 11).toFixed(1)}" fill="#fff"/>`;
+      s += `<path d="M${(cx + ux * 32).toFixed(1)} ${(cy + uy * 32).toFixed(1)}L${(cx + ux * 92).toFixed(1)} ${(cy + uy * 92).toFixed(1)}" stroke="${GOLD}" stroke-width="5" marker-end="url(#cpaAh)"/>`;
+      s += `<path d="M${(cx - ux * 32).toFixed(1)} ${(cy - uy * 32).toFixed(1)}L${(cx - ux * 92).toFixed(1)} ${(cy - uy * 92).toFixed(1)}" stroke="${MUTE}" stroke-width="5" marker-end="url(#pdAhG)"/>`;
+      const lf = [cx + ux * 112 + (f % 2 ? 0 : 0), cy + uy * 112], lb = [cx - ux * 112, cy - uy * 112];
+      s += txt(lf[0], f % 2 ? lf[1] + 34 : lf[1], 'forwards', { size: 20, fill: '#6E4300' }) + txt(lb[0], f % 2 ? lb[1] + 34 : lb[1], 'backwards', { size: 20, fill: '#5F6B7A' });
+      return s; };
+    const g = `<defs><marker id="pdAhG" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="${MUTE}"/></marker></defs>`;
+    if (face == null) return svg(560, 226, defs + g + one(280, 44, 1) + one(280, 168, 3));
+    return face % 2 ? svg(560, 110, defs + g + one(280, 40, face)) : svg(300, 300, defs + g + one(150, 150, face));
+  }
+  // clockwise (gold, the way clock hands go) and counterclockwise (blue) round a small clock face
+  function pdCw() {
+    const cx = 200, cy = 150, R = 78, P = (t, r) => [(cx + r * Math.sin(t * Math.PI / 180)).toFixed(1), (cy - r * Math.cos(t * Math.PI / 180)).toFixed(1)];
+    let s = defs + `<defs><marker id="pdAhB" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="${BLUE}"/></marker></defs>`;
+    s += `<circle cx="${cx}" cy="${cy}" r="${R}" fill="#fff" stroke="${INK}" stroke-width="3"/>`;
+    [[12, 0], [3, 90], [6, 180], [9, 270]].forEach(([n, t]) => { const p = P(t, R - 20); s += txt(p[0], p[1], n, { size: 20 }); });
+    s += `<line x1="${cx}" y1="${cy}" x2="${cx}" y2="${cy - R + 34}" stroke="${INK}" stroke-width="5" stroke-linecap="round"/><circle cx="${cx}" cy="${cy}" r="5" fill="${INK}"/>`;
+    const a = P(20, R + 16), b = P(100, R + 16), c = P(-20, R + 16), d = P(-100, R + 16);
+    s += `<path d="M${a[0]} ${a[1]}A${R + 16} ${R + 16} 0 0 1 ${b[0]} ${b[1]}" fill="none" stroke="${GOLD}" stroke-width="5" marker-end="url(#cpaAh)"/>`;
+    s += `<path d="M${c[0]} ${c[1]}A${R + 16} ${R + 16} 0 0 0 ${d[0]} ${d[1]}" fill="none" stroke="${BLUE}" stroke-width="5" marker-end="url(#pdAhB)"/>`;
+    s += txt(cx + R + 30, cy + 62, 'clockwise', { size: 20, fill: '#6E4300', anchor: 'start' }) + txt(cx - R - 30, cy + 62, 'counter-', { size: 20, fill: BLUE, anchor: 'end' }) + txt(cx - R - 30, cy + 86, 'clockwise', { size: 20, fill: BLUE, anchor: 'end' });
+    return svg(400, 260, s);
+  }
+  T.push({ id: 'position-direction', match(t, ctx) {
+    ctx = ctx || {};
+    const G = String(ctx.grade || (window.LESSON || {}).grade || '').toUpperCase(), quick = ctx.mode === 'quick';
+    const L = String((window.LESSON || {}).id || '').toLowerCase().replace(/_/g, '-');
+    if (!/^(K|G[1-3])$/.test(G)) return null;
+    const inL = /describe-position|describe-turns|describe-movement|language-of-position|shape-patterns-with-turns|turns-and-angles|understand-angles-as-turns/.test(L);
+    let w = (ctx.el ? cmdWords(ctx.el) : t) || t;
+    w = w.replace(/^[^\w★“]*/, '').replace(/^[★\s]+/, '').replace(/_+/g, ' ').replace(/\s+([.,?:])/g, '$1').replace(/\s+/g, ' ').trim();
+    if (/\b(True|False|Explain|says?|Always|always|sometimes|never|Who|wrong|Yes|No|Trace|route|Color|colou?r|own pattern|another turn|comes next|all the turns|clock that shows|tower)\b|[“”]/.test(w)) return null;
+    if (/^Which\b|\bWhich (way|arrow|shape|turn|angle|square)\b/.test(w)) return null;
+    const ret = (kind, make, see) => {
+      if (!see.length || see.some(x => !x || /undefined|NaN/.test(x.text)) || make.some(x => /undefined|NaN/.test(x.text))) return null;
+      return quick ? { type: 'position-direction', kind, make: [], see: [see[0]] } : { type: 'position-direction', kind, make, see }; };
+    const Up = s => s[0].toUpperCase() + s.slice(1);
+    const N = '([a-z]+(?: [a-z]+)?)';
+    let m;
+    // ---- a turn read from the card's own dial (any lesson for a Warm-up or Check question)
+    const D = iaTurnRead(ctx.el);
+    const TW = '(?:quarter|half|three-quarter|full)(?: turn)?(?: (?:clockwise|counterclockwise))?';
+    const sizeQ = new RegExp(`^(?:(?:Look at the start and the end\\. |The arrow turns all the way round\\. )?Circle the (?:size of the )?turn\\.(?: It is a turn\\.)?|(?:The arrow turns\\. )?What turn is it\\?|Is it a quarter turn or a half turn\\?|Quarter, half or full turn\\?|Complete the sentence\\.(?: Circle the turn\\.)? This is a)(?: (?:[a-d]\\) )?${TW})*(?: ?\\.)?$`);
+    const dirQ = /^(?:Circle the direction of the turn\.(?: clockwise counterclockwise)?|Circle the way it turns\.|Is it a turn clockwise or counterclockwise\?)$/;
+    const bothQ = new RegExp(`^Complete the sentence\\.((?: ${TW}){2,4})$`);
+    if ((sizeQ.test(w) || dirQ.test(w) || bothQ.test(w)) && (inL || (quick && D))) {
+      const isDir = dirQ.test(w), both = bothQ.test(w) && /clockwise/.test(w);
+      const ask = isDir ? 'the direction of the turn' : both ? 'the size and the direction of the turn' : 'the turn';
+      const so = /Complete the sentence/.test(w) ? 'So complete the sentence.' : /Is it|Quarter, half/.test(w) ? 'So say the turn.' : isDir ? 'So circle the direction.' : 'So circle the turn.';
+      const make = [{ text: 'Fold a paper circle in half, then in half again. Open it: 4 quarters. Each quarter is a quarter turn.' },
+        { text: 'Put a pencil on the circle like the arrow at the start. Turn it to the end, one quarter at a time.' }];
+      if (D) {
+        const pic = () => iaDial({ start: D.start, end: D.end, path: D.q });
+        const see = [{ text: 'The gray arrow is the start. The red arrow is the end. The dashed lines cut the circle into 4 quarters.', pic }];
+        if (!isDir) see.push({ text: 'Follow the blue arrow from the start to the end. Count the quarters it goes round.' });
+        if (isDir || both) see.push({ text: 'Clockwise is the way clock hands go. Counterclockwise is the other way. Which way does the blue arrow go?', pic: () => pdCw() });
+        see.push({ text: so });
+        if (quick) return ret('turn', [], [{ text: isDir ? 'Follow the blue arrow from the gray arrow to the red arrow. Is that the way clock hands go, or the other way?' : 'Start at the gray arrow. Follow the blue arrow to the red arrow. Count the quarters it goes round.', pic }]);
+        return ret('turn', make, see);
+      }
+      if (quick) return null;
+      const see = [{ text: 'Look at the start and the end of the turn. The dashed lines cut a full turn into 4 quarter turns.', pic: () => iaDial({}) }];
+      if (!isDir) see.push({ text: 'Turn your pencil from the start to the end, one quarter turn at a time. Count the quarter turns.' });
+      if (isDir || both) see.push({ text: 'Clockwise is the way clock hands go. Counterclockwise is the other way. Which way does it turn?', pic: () => pdCw() });
+      see.push({ text: so });
+      return ret('turn', make, see);
+    }
+    if (!inL) return null;
+    // ---- the minute hand turns from 12
+    if ((m = /^The minute hand turns from 12 to (3|6|9)(, clockwise)?\. Circle the turn\.((?: [a-d]\) (?:quarter|half|three-quarter|full) turn(?: clockwise| counterclockwise)?)+)$/.exec(w))) {
+      const h = +m[1], dirs = /clockwise/.test(m[3]);
+      const see = [{ text: `The minute hand starts at 12 and stops at ${h}. The clock has 4 quarters: 12 to 3, 3 to 6, 6 to 9 and 9 to 12.`, pic: () => iaClock(h) },
+        { text: 'Count the quarters the hand turns.' }];
+      if (dirs) see.push({ text: 'Clock hands always turn clockwise.' });
+      see.push({ text: 'So circle the turn.' });
+      return ret('turn', [{ text: 'Use a clock with hands that move. Put the minute hand on 12.' }, { text: `Turn it to ${h}, a quarter of the clock at a time. Count the quarters.` }], see);
+    }
+    // ---- from one way to another: up to down, N to E
+    const DW = '(up|down|left|right|N|E|S|W)', dI = s => s.length === 1 ? IA_LET.indexOf(s) : PD_UD.indexOf(s);
+    if ((m = new RegExp(`^The arrow turns (clockwise )?from ${DW} to ${DW}\\. (?:Quarter, half or full turn\\?|Is it a quarter turn or a half turn\\?|Circle the turn\\.((?: [a-d]\\) (?:quarter|half|three-quarter|full) turn(?: clockwise| counterclockwise)?)+))$`).exec(w))) {
+      const st = dI(m[2]), en = dI(m[3]); if (st < 0 || en < 0 || st === en || (m[2].length === 1) !== (m[3].length === 1)) return null;
+      const let_ = m[2].length === 1, dirs = /clockwise/.test(m[4] || '');
+      const pic = () => iaDial({ letters: let_, start: st, end: en });
+      const see = [{ text: `The gray arrow points ${m[2]}: the start. The red arrow points ${m[3]}: the end.${m[1] ? ' It turns clockwise, the way clock hands go.' : ''}`, pic },
+        { text: m[1] ? 'Go round the circle clockwise from the start to the end. Count the quarters.' : 'Go round the circle the short way from the start to the end. Count the quarters.' }];
+      if (dirs) see.push({ text: 'Which way did you go: the way clock hands go (clockwise), or the other way?', pic: () => pdCw() });
+      see.push({ text: m[4] ? 'So circle the turn.' : 'So say the turn.' });
+      if (quick) return ret('turn', [], [{ text: `${see[0].text} ${see[1].text}`, pic }]);
+      return ret('turn', [{ text: 'Fold a paper circle into 4 quarters. Put a pencil on it like the gray arrow.' }, { text: 'Turn the pencil to the red arrow, one quarter at a time. Count.' }], see);
+    }
+    // ---- faces or points one way, makes a turn: where now?
+    const TURN = '(?:does|makes|turns) a (quarter|half|three-quarter|full) turn( clockwise| counterclockwise)?';
+    m = new RegExp(`^(The arrow|The token|[A-Z][a-z]+) (?:faces|points) ${DW}\\. (?:It|She|He|[A-Z][a-z]+) (?:${TURN}|turns (left|right))\\. (Circle where (?:it|she|he|[A-Z][a-z]+) faces now\\.(?: N E S W|(?: [a-d]\\) [A-Z][a-z]+ faces [NESW] now)+)|Circle the (?:arrow|token) after\\.(?: A B C D)?)$`).exec(w)
+      || new RegExp(`^(The arrow) faces ([NESW])\\. Draw the arrow after a (quarter|half|three-quarter|full) turn( clockwise| counterclockwise)?\\.()()$`).exec(w);
+    if (m) {
+      let who = m[1], dir = m[2], nm = m[3], way = (m[4] || '').trim(), lr = m[5], ask = m[6] || 'Draw the arrow after.';
+      if (lr) { nm = 'quarter'; way = ''; }
+      const st = dI(dir), q = IA_Q[nm]; if (st < 0 || !q) return null;
+      if ((q === 1 || q === 3) && !way && !lr) return null;
+      const cw = lr ? (lr === 'right' ? 1 : -1) : way === 'clockwise' ? 1 : way === 'counterclockwise' ? -1 : 0;
+      const let_ = dir.length === 1, thing = who.toLowerCase().startsWith('the ') ? who.toLowerCase() : who;
+      const pic = () => iaDial({ letters: let_, start: st, startCol: 'red', ring: let_ ? st : undefined, hint: q === 4 ? 0 : (cw || 1) });
+      const how = lr ? `A ${lr} turn is a quarter turn ${lr === 'right' ? 'clockwise, the way clock hands go' : 'counterclockwise, the other way from clock hands'}.`
+        : q === 4 ? 'A full turn goes all the way round: 4 quarter turns.' : `${q === 1 ? `A quarter turn ${way}` : `A ${nm} turn is ${q} quarter turns`}${cw ? `${q === 1 ? ' goes' : ','} ${q === 1 ? '' : way + ', '}${cw > 0 ? 'the way clock hands go' : 'the other way from clock hands'}` : ', either way'}.`;
+      const see = [{ text: `${Up(thing)} starts facing ${let_ ? dir : dir}. ${let_ ? 'Each quarter turn moves 1 letter round the circle.' : 'The dashed lines cut the circle into 4 quarters.'}`, pic },
+        { text: `${how} Move ${q === 4 ? 'all the way round' : `${q} ${let_ ? 'letter' : 'quarter'}${pdS(q)}`}${q > 1 && q < 4 ? ', one at a time' : ''}.` }];
+      const so = /^Circle where/.test(ask) ? `So circle where ${thing} faces now.` : /^Draw/.test(ask) ? 'So draw the arrow after.' : `So circle the ${/token/.test(ask) ? 'token' : 'arrow'} after.`;
+      see.push({ text: so });
+      const make = let_ ? [{ text: `Put N, E, S and W cards on the floor around you. Stand up and face ${dir}.` }, { text: lr ? `Turn ${lr}.` : `Make a ${nm} turn${way ? ' ' + way : ''}, one quarter turn at a time.` }]
+        : [{ text: `Stand up. Point your arm ${dir}.` }, { text: lr ? `Turn ${lr}, a quarter turn.` : `Make a ${nm} turn${way ? ' ' + way : ''}, one quarter turn at a time.` }];
+      return ret('after', make, see);
+    }
+    // ---- a turn, then draw the end (the start is in the card's picture)
+    m = /^The (arrow|pencil|flag) (?:does|makes) a (quarter|half|three-quarter|full) turn( clockwise| counterclockwise)?\. Draw the (?:end arrow|(?:arrow|pencil|flag) after)\.$/.exec(w)
+      || /^Draw the (arrow) after a (quarter|half|three-quarter|full) turn( clockwise| counterclockwise)?\.$/.exec(w);
+    if (m) {
+      const th = m[1], nm = m[2], way = (m[3] || '').trim(), q = IA_Q[nm];
+      if ((q === 1 || q === 3) && !way) return null;
+      const see = [{ text: `Lay your ${th === 'pencil' ? 'own ' : ''}pencil on the ${th} in the picture, pointing the same way.${way ? ` ${Up(way)} is ${way === 'clockwise' ? 'the way clock hands go' : 'the other way from clock hands'}.` : ''}`, pic: way ? () => pdCw() : () => iaDial({}) },
+        { text: q === 4 ? 'A full turn is 4 quarter turns: all the way round. Turn the pencil 4 quarter turns.' : q === 1 ? `Turn the pencil 1 quarter turn ${way}.` : `A ${nm} turn is ${q} quarter turns. Turn the pencil ${q} quarter turns${way ? ' ' + way : ''}, one at a time.` },
+        { text: `So draw the ${th} after.` }];
+      return ret('after', [{ text: 'Fold a paper circle into 4 quarters. Put a pencil on it like the picture at the start.' }, { text: `Make a ${nm} turn${way ? ' ' + way : ''} with the pencil, one quarter at a time.` }], see);
+    }
+    // ---- left and right turns are quarter turns
+    if (/^A (left|right) turn is the same as a quarter turn\. Circle the word\. clockwise counterclockwise$/.test(w) || /^The token does a quarter turn (clockwise|counterclockwise)\. Circle the same turn\. turn left turn right$/.test(w)) {
+      const toLR = /token/.test(w), lr = (/A (left|right) turn/.exec(w) || [])[1], way = (/quarter turn (clockwise|counterclockwise)/.exec(w) || [])[1];
+      const see = [{ text: 'Clockwise is the way clock hands go. Counterclockwise is the other way.', pic: () => pdCw() },
+        { text: toLR ? `Stand up. Make a quarter turn ${way}. Do you turn to the side of your left hand or your right hand?` : `Stand up. Turn ${lr}: a quarter turn to the side of your ${lr} hand. Is that the way clock hands go, or the other way?` },
+        { text: 'So circle the word.' }];
+      return ret('turn-word', [{ text: 'Stand up, facing a clock on the wall.' }, { text: toLR ? `Make a quarter turn ${way}.` : `Turn ${lr}.` }], see);
+    }
+    if (/\bsame (as|turn)\b/.test(w)) return null;
+    // ---- shape patterns with turns
+    if (/shape-patterns-with-turns/.test(L) && (m = /^(?:Draw the next (shape|2 shapes)\.)? ?(?:Complete the sentence\. The (?:arrow|flag|triangle|shape) makes a turn( clockwise| counterclockwise)? each time\.|Circle the turn\. quarter half three-quarter|The triangles turn\. The arrows turn\.)?$/.exec(w)) && w) {
+      const draw = m[1], sent = /Complete the sentence/.test(w), circ = /Circle the turn/.test(w), wayGiven = !!m[2];
+      if (!draw && !sent) return null;
+      const see = [{ text: 'Look at shape 1 and shape 2. Put a pencil on shape 1, pointing the same way. Turn it to match shape 2. Count the quarter turns.', pic: () => iaDial({}) }];
+      if (sent && !wayGiven) see.push({ text: 'Clockwise is the way clock hands go. Counterclockwise is the other way. Which way did the pencil turn?', pic: () => pdCw() });
+      see.push({ text: 'Check shape 2 to shape 3. It is the same turn each time.' });
+      if (draw) see.push({ text: `Turn the last shape the same turn once more${draw === '2 shapes' ? ', then once more again' : ''}.` });
+      const parts = [draw ? `draw the next ${draw === '2 shapes' ? '2 shapes' : 'shape'}` : '', circ ? 'circle the turn' : '', sent ? 'complete the sentence' : ''].filter(Boolean);
+      see.push({ text: `So ${parts.length > 1 ? parts.slice(0, -1).join(', ') + ' and ' + parts[parts.length - 1] : parts[0]}.` });
+      return ret('pattern', [{ text: 'Cut out a paper shape like shape 1. Lay it on shape 1.' }, { text: 'Turn it, one quarter turn at a time, until it matches shape 2.' }], see);
+    }
+    // ---- position words
+    const PW = '(above|below|behind|under|on|left|right)';
+    let X, Y, opts;
+    if ((m = new RegExp(`^The ${N} is (to the of )?the ${N}\\. Circle the word\\. ${PW} ${PW}$`).exec(w))) { X = m[1]; Y = m[3]; opts = [m[4], m[5]]; if (!!m[2] !== /left|right/.test(m[4])) return null; }
+    else if ((m = new RegExp(`^Look at the ${N}\\. Circle the word\\. The \\1 is the ${N}\\. ${PW} ${PW}$`).exec(w))) { X = m[1]; Y = m[2]; opts = [m[3], m[4]]; }
+    else if ((m = new RegExp(`^(?:Look at the ${N}\\. )?Circle the word\\. The ${N} is ${PW} ${PW} the ${N}\\.$`).exec(w))) { if (m[1] && m[1] !== m[2]) return null; X = m[2]; Y = m[5]; opts = [m[3], m[4]]; }
+    else if ((m = new RegExp(`^(?:Is the ${N} (left of or right of|on or under|above or below) the ${N}\\?|The ${N} is to the (left or right) of the ${N}\\?)$`).exec(w))) {
+      X = m[1] || m[4]; Y = m[3] || m[6]; opts = (m[2] || m[5]).replace(/ of/g, '').split(' or ');
+    }
+    if (X) {
+      if (opts[0] === opts[1] || X === Y) return null;
+      const hz = opts.some(o => o === 'left' || o === 'right');
+      if (hz && !opts.every(o => o === 'left' || o === 'right')) return null;
+      const defs2 = opts.map(o => PD_DEF[o]).join(' ');
+      const see = [{ text: `Put your finger on the ${Y}.${hz ? ' Look at the picture the way it is in front of you.' : ''}`, pic: () => pdKey(hz ? 'h' : 'v', Y) },
+        { text: `Now look at the ${X}. ${defs2} Which word fits the ${X}?` },
+        { text: quick ? 'So say the word.' : 'So circle the word.' }];
+      const make = (hz ? [{ text: 'Hold up your left hand. The thumb and first finger make an L: L for left.' }] : [])
+        .concat([{ text: `Use 2 toys: one for the ${Y} and one for the ${X}. Put them on the table like the picture.` }, { text: `Point and say “The ${X} is ${hz ? 'to the ... of' : '...'} the ${Y}.”` }]);
+      if (quick) return ret('word', [], [{ text: `Find the ${Y}. Then look at the ${X}. ${defs2}`, pic: see[0].pic }]);
+      return ret('word', make, see);
+    }
+    // ---- draw a shape in a place
+    const WH = '(above|below|under|to the left of|to the right of)';
+    if ((m = new RegExp(`^Draw an? ${N} ${WH} the ${N}\\.(?: Draw an? ${N} ${WH} the \\3\\.)?$`).exec(w))) {
+      const items = [[m[1], m[2]]].concat(m[4] ? [[m[4], m[5]]] : []), Yr = m[3];
+      const hz = items.map(x => /left|right/.test(x[1]));
+      const key = hz[0] && (hz.length === 1 || hz[1]) ? 'h' : !hz[0] && (hz.length === 1 || !hz[1]) ? 'v' : null; if (!key) return null;
+      const wd = x => x.replace(/^to the (left|right) of$/, '$1');
+      const see = [{ text: `Put your finger on the ${Yr}.`, pic: () => pdKey(key, Yr) }]
+        .concat(items.map(x => ({ text: `${PD_DEF[wd(x[1])]} Find the space ${x[1]} the ${Yr} for the ${x[0]}.` })));
+      see.push({ text: `So draw ${items.map(x => `the ${x[0]}`).join(' and ')}.` });
+      return ret('draw', [{ text: `Put a block for the ${Yr} on the table.` }].concat(items.map(x => ({ text: `Put a counter for the ${x[0]} ${x[1]} the block.` }))), see);
+    }
+    // ---- find a thing by its position
+    if ((m = new RegExp(`^Circle (all )?the (shape|animal|thing)s? to the (left|right) of the ${N}\\.(?: [a-z]+(?: [a-z]+)*| A B C D(?: E)?)?$`).exec(w))) {
+      const all = !!m[1], kind = m[2], side = m[3], Yr = m[4];
+      const see = [{ text: `Put your finger on the ${Yr}. Look at the picture the way it is in front of you.`, pic: () => pdKey('h', Yr) },
+        { text: `${PD_DEF[side]} Look at ${all ? `every ${kind}` : `the ${kind}`} on that side of the ${Yr}.` },
+        { text: `So circle ${all ? `all the ${kind}s` : `the ${kind}`}.` }];
+      return ret('find', [{ text: 'Hold up your left hand. The thumb and first finger make an L: L for left.' }, { text: `Put toys in a row like the picture. Point to the ${Yr}, then to its ${side}.` }], see);
+    }
+    if ((m = new RegExp(`^Circle the (animal|shape|thing) between the ${N} and the ${N}\\.(?: [a-z]+){0,4}$`).exec(w))) {
+      const see = [{ text: `Put one finger on the ${m[2]} and one finger on the ${m[3]}.` }, { text: `${PD_DEF.between} Look at the ${m[1]} in the middle of your fingers.` }, { text: `So circle the ${m[1]}.` }];
+      return ret('find', [{ text: 'Put 3 toys in a row like the picture.' }, { text: `Put your hands on the ${m[2]} and the ${m[3]}. Look at the toy between your hands.` }], see);
+    }
+    if ((m = new RegExp(`^Circle 2 words\\. The ${N} is between the and the\\.((?: [a-z]+){3})$`).exec(w))) {
+      const see = [{ text: `Put your finger on the ${m[1]}.` }, { text: `${PD_DEF.between} Look at the thing on each side of the ${m[1]}.` }, { text: 'So circle the 2 words.' }];
+      return ret('find', [{ text: 'Put 3 toys in a row like the picture.' }, { text: `Point to the ${m[1]}. Touch the toy on each side of it.` }], see);
+    }
+    if (/^Find the shape\. It is to the right of the (circle|square|triangle|star|heart)\. It is to the left of the (circle|square|triangle|star|heart)\. A B C D(?: E)?$/.test(w)) {
+      const [, a, b] = /right of the (\w+)\. It is to the left of the (\w+)/.exec(w);
+      const see = [{ text: `Put your finger on the ${a}. The shape is on its right side.`, pic: () => pdKey('h', a) }, { text: `Now find the ${b}. The shape is on its left side too. Look between them.` }, { text: 'So circle the letter of the shape.' }];
+      return ret('find', [{ text: 'Put shape cards in a row like the picture.' }, { text: `Put one hand to the right of the ${a} and one hand to the left of the ${b}.` }], see);
+    }
+    // ---- hop on a track: a given number of squares
+    const TH = '(counter|star|square|circle|triangle|heart|car|bus|token)';
+    const moves = [];
+    let thing, face = null, end = '';
+    if ((m = new RegExp(`^Move the ${TH} (\\d+) squares? (?:to the )?(left|right|up|down)\\.(?: Then move it (\\d+) squares? (?:to the )?(left|right|up|down)\\.)? (Draw it\\.|Draw a dot where it stops\\.|Draw where it stops\\.)$`).exec(w))) {
+      thing = m[1]; moves.push([+m[2], m[3]]); if (m[4]) moves.push([+m[4], m[5]]); end = m[6];
+    } else if ((m = new RegExp(`^The ${TH} moves (\\d+) squares? (?:to the )?(left|right|up|down) and (\\d+) squares? (?:to the )?(left|right|up|down)\\. (Draw a dot where it stops\\.)$`).exec(w))) {
+      thing = m[1]; moves.push([+m[2], m[3]], [+m[4], m[5]]); end = m[6];
+    } else if ((m = new RegExp(`^The ${TH} (?:faces (up|down|left|right)\\. It )?moves (\\d+) squares? (forwards|backwards)\\.(?: Then it moves (\\d+) squares? (forwards|backwards)\\.)? (Draw a dot where it stops\\.)$`).exec(w))) {
+      thing = m[1]; face = m[2] || null; moves.push([+m[3], m[4]]); if (m[5]) moves.push([+m[5], m[6]]); end = m[7];
+    }
+    if (thing) {
+      if (moves.some(x => !(x[0] >= 1 && x[0] <= 9))) return null;
+      const fb = moves.some(x => /wards/.test(x[1]));
+      const pdir = d => !fb ? d : face ? (d === 'forwards' ? face : PD_OPP[face]) : null;
+      const see = [];
+      if (fb) see.push({ text: face ? `The ${thing} faces ${face}. Forwards is the way it faces. Backwards is the other way.` : `Find which way the ${thing} faces. Forwards is the way it faces. Backwards is the other way.`, pic: () => pdFace(face ? PD_UD.indexOf(face) : null) });
+      moves.forEach((x, i) => { const pd = pdir(x[1]), sq = `${x[0]} square${pdS(x[0])}`;
+        see.push({ text: `${i ? 'Then hop' : `Put your finger on the ${thing}. Hop`} ${sq} ${x[1]}${pd && fb ? ` (${pd} on the page)` : ''}, 1 square at a time. Do not count the square you start on.`, pic: pd ? () => pdTrack(pd) : undefined }); });
+      see.push({ text: /Draw (it|where)/.test(end) ? `So draw the ${thing} where it stops.` : 'So draw a dot where it stops.' });
+      if (see.some(x => x.pic === undefined)) see.forEach(x => { if (x.pic === undefined) delete x.pic; });
+      const make = [{ text: `Put a counter on a paper ${moves.some(x => /up|down/.test(x[1])) ? 'grid' : 'track'}, where the ${thing} is.` }]
+        .concat(moves.map((x, i) => ({ text: `${i ? 'Then hop' : 'Hop'} it ${x[0]} square${pdS(x[0])} ${x[1]}, saying ${Array.from({ length: x[0] }, (_, k) => k + 1).join(', ')}.` })));
+      if (fb && !face) make.unshift({ text: `Stand like the ${thing}, facing the same way. Step forwards, then backwards.` });
+      return ret('hop', make, see);
+    }
+    // ---- count the squares to the dot or the star; say which way
+    let cm = null;
+    if ((m = new RegExp(`^The ${TH} moves (forwards )?to the (dot|star)\\. (.*)$`).exec(w))) cm = { th: m[1], fw: !!m[2], to: m[3], rest: m[4] };
+    else if ((m = new RegExp(`^The ${TH} moves (\\d+) squares?\\. (Circle the word\\. forwards backwards)$`).exec(w))) cm = { th: m[1], given: +m[2], to: 'end', rest: m[3] };
+    else if ((m = /^How many squares does the (token|counter|car) move( forwards)?\?(?: It moves squares forwards\.)?$/.exec(w))) cm = { th: m[1], fw: !!m[2], to: 'end', rest: 'How many squares?' };
+    else if ((m = new RegExp(`^The ${TH} faces (up|down|left|right)\\. It moves (?:(\\d+) squares? )?(?:to the )?(up|down|left|right)\\. Circle the word\\. It moves(?: (\\d+) squares?)?: forwards backwards$`).exec(w))) {
+      if (m[5] && m[3] !== m[5]) return null;
+      const f = m[2];
+      const see = [{ text: `The ${m[1]} faces ${f}. Forwards is the way it faces. Backwards is the other way.`, pic: () => pdFace(PD_UD.indexOf(f)) },
+        { text: `It moves ${m[4]}. Is that the way it faces?` }, { text: 'So circle the word.' }];
+      return ret('count', [{ text: `Stand up and face the same way as the ${m[1]}: ${f}.` }, { text: `Step ${m[4]}. Did you walk the way you face?` }], see);
+    }
+    if (cm) {
+      const r = cm.rest;
+      const askW = /forwards backwards/.test(r), askN = /Write the squares|How many squares|squares (right|left|up|down)|Complete the moves/.test(r) || (cm.to === 'end' && /How many/.test(r));
+      const dm = /Circle the direction\.(?: squares)?(?: (left right|up down))?/.exec(r), cmv = /^Complete the moves\. squares (right|left|up|down) squares (right|left|up|down)$/.exec(r), hmd = /How many squares (?:does it move (?:to the )?)?(left|right|up|down)\?(?: squares)?$/.exec(r);
+      const okRest = /^(Circle the word\. (Write the squares\. )?forwards backwards( squares)?|How many squares\?( squares)?|How many squares (?:does it move (?:to the )?)?(left|right|up|down)\?( squares)?|Write the squares\. Circle the direction\. squares (left right|up down)|Circle the direction\.|Complete the moves\. squares (right|left|up|down) squares (right|left|up|down))$/.test(r);
+      if (!okRest) return null;
+      const to = cm.to === 'end' ? 'the square where it stops' : `the ${cm.to}`;
+      const see = [{ text: cm.to === 'end' ? `Put your finger on the ${cm.th} at the start.` : `Put your finger on the ${cm.th}. Then find the ${cm.to}.` }];
+      if (askW) { see[0].text += ` Which way does the ${cm.th} face?`; see[0].pic = () => pdFace(null);
+        see.push({ text: `Forwards is the way the ${cm.th} faces. Backwards is the other way. Is ${to} the way it faces?` }); }
+      if (dm) see.push({ text: `Is ${to} to the left, to the right, up or down from the ${cm.th}?` });
+      if (cmv) see.push({ text: `Hop from the ${cm.th} to ${to}. Count the squares ${cmv[1]} first. Then count the squares ${cmv[2]}.` });
+      else if (askN || hmd || (dm && /Write the squares/.test(r))) see.push({ text: `Hop from the ${cm.th} to ${to}, 1 square at a time. Count the hops. Do not count the square you start on.`, pic: hmd ? () => pdTrack(hmd[1]) : undefined });
+      const so = [askW ? 'circle the word' : dm ? 'circle the direction' : '', (askN || hmd || cmv) ? (cmv ? 'write the 2 numbers' : 'write the squares') : ''].filter(Boolean);
+      if (!so.length) return null;
+      see.push({ text: `So ${so.join(' and ')}.` });
+      see.forEach(x => { if (x.pic === undefined) delete x.pic; });
+      const make = [{ text: `Put a counter on a paper ${cmv || (dm && /up down/.test(r)) ? 'grid' : 'track'} like the picture, where the ${cm.th} is.` }, { text: `Hop it to ${cm.to === 'end' ? 'the end' : to}, saying 1, 2, 3 ... for each square.` }];
+      if (askW) make.unshift({ text: `Stand like the ${cm.th}, facing the same way.` });
+      if (quick) return ret('count', [], [{ text: `Put your finger on the ${cm.th}. Hop to the end, 1 square at a time. Count the hops.` }]);
+      return ret('count', make, see);
+    }
+    // ---- which way does the arrow point (Warm-up, Check)
+    if (quick && /^Does the arrow point up or down\?$/.test(w)) return ret('word', [], [{ text: 'Look at the tip of the arrow. Up is to the top of the page. Down is to the bottom.' }]);
+    return null;
+  } });
+
+  /* ---------------------------------------------------------------- compare-fractions: compare and order fractions (G2-G5)
+     Two fractions with <, > or = ("Compare 4/7 and 2/7. Write < or >.", "Write <, > or =: 9/7 ○ 11/7", "1/4 ○ 1/6. Write <, >
+     or =.", the card's own pair a/b ○ c/d with "Write <, > or =.", "Use the bars.", "Same numerator.", "Make the denominators
+     the same." and the card's helper row 3/5 = □/10; 2 pairs on one card: the first is modeled), the greater or smaller one
+     ("Circle the greater fraction. 3/8 5/8", "Which is smaller? Circle. 2/3 2/9", "Which is greater: 5/2 or 9/4? Write <, >
+     or =.") and order 3 or 4 ("Order 5/9, 5/7, 5/12. Start with the greatest.", "Write the fractions in ascending order." over
+     the card's own fractions and smallest → greatest boxes). Kinds: same-denominator, same-numerator, common-denominator
+     (one denominator up to 24 that both go into: the card's helper row, "Make the denominators 12", or G4-G5), common-numerator
+     (the card's helper row 3/7 = 6/□), wholes (mixed numbers: compare the wholes first; the same wholes: compare the
+     fractions), order. Only in the compare and order lessons (CF_L); a Warm-up or Check item anywhere. Left out: claims
+     (says, True or False, Yes or No, agree), Explain, Circle all, missing numbers or digits, Shade the bars (the child
+     shades), number lines (Mark, Circle on the line), compare with 1/2, stories (Who ...?), decimals and percents, the G3
+     mixed number lesson (mixed-improper), mixed numbers with improper fractions in one list, more than 5 wholes, cards whose
+     pictures hold any other words or numbers, and order boxes that do not match the fractions found.
+     Make it: fraction strip pieces under a 1 whole strip, each row from the same start (whole strips first for mixed numbers
+     and improper fractions); pieces that are not the same size are covered with smaller pieces of one size. See it: one bar
+     per fraction, the same length and lined up at the left (the first red, then blue, green, purple), a gold line at the end
+     of each shaded part; for a common denominator dashed lines split the parts. The So step asks; no step says which
+     fraction is greater or gives a new numerator or denominator. */
+  const CF_L = /^(g2-compare-and-order-(non-)?unit-fractions|g3-compare-and-order-non-unit-fractions|g4-compare-fractions-less-than-1|g4-order-fractions-less-than-1|g4-compare-and-order-fractions-greater-than-1|g5-compare-and-order-(numerator|denominator))$/;
+  const CF_N = Object.assign({ 13: ['thirteenth', 'thirteenths'], 17: ['seventeenth', 'seventeenths'], 19: ['nineteenth', 'nineteenths'], 22: ['twenty-second', 'twenty-seconds'], 23: ['twenty-third', 'twenty-thirds'] }, ASF_N);
+  const CF_W = { half: 2, halves: 2, quarter: 4, quarters: 4 }; Object.keys(CF_N).forEach(d => { CF_N[d].forEach(x => { if (!CF_W[x]) CF_W[x] = +d; }); });
+  const CF_FILL = ['#F3A6A6', '#8FBCE6', '#A5D6A7', '#D7B8EC'], CF_COL = [RED, BLUE, GREEN, '#6A1B9A'];
+  const cfPl = d => CF_N[d][1], cfSg = d => CF_N[d][0], cfV = f => f.w + f.n / f.d, cfS = f => `${f.w ? f.w + ' ' : ''}${f.n}/${f.d}`;
+  const cfSame = (f, g) => f.w === g.w && f.n === g.n && f.d === g.d;
+  // the fractions in words: 3/8, 2 1/5, 3 eighths, 1 fourth (quarter)
+  const CF_FR = String.raw`(?:(?:\d{1,2} )?\d{1,2}\/\d{1,2}|\d{1,2} [a-z]+(?: \(quarters?\))?)`;
+  function cfParse(s) {
+    let m = /^(?:(\d{1,2}) )?(\d{1,2})\/(\d{1,2})$/.exec(s);
+    if (m) return { w: +(m[1] || 0), n: +m[2], d: +m[3] };
+    m = /^(\d{1,2}) ([a-z]+)(?: \((quarters?)\))?$/.exec(s); if (!m) return null;
+    const d = CF_W[m[2]]; if (!d || CF_N[d][+m[1] === 1 ? 0 : 1] !== m[2] && !(d === 4 && m[2] === (+m[1] === 1 ? 'quarter' : 'quarters'))) return null;
+    return { w: 0, n: +m[1], d };
+  }
+  const cfList = s => s.split(/ , | and |, /).map(x => cfParse(x.trim()));
+  // the card's own pictures: fractions (a numerator over a denominator, a whole number before it), ○ circles between 2 of them,
+  // helper rows (a fraction = a fraction with a box), blank order fractions with < or > and smallest → greatest;
+  // {pairs, labels, helpers, blanks, order}; null when a picture holds anything else
+  function cfRead(el) {
+    const out = { pairs: [], labels: [], helpers: [], blanks: 0, order: null, signs: [] };
+    if (!el || !el.querySelectorAll) return out;
+    const A = (e, k) => +e.getAttribute(k) || 0;
+    for (const S of [...el.querySelectorAll('svg')].filter(x => !(x.closest && x.closest('.answer, .cpa-pill, .ps-layer, .cpa-chips')))) {
+      const own = sel => [...S.querySelectorAll(sel)].filter(e => e.closest('svg') === S);
+      const off = e => { let dx = 0, dy = 0, p = e.parentElement; while (p && p !== S) { const m = /translate\(\s*([-\d.]+)[ ,]+([-\d.]+)?/.exec(p.getAttribute && p.getAttribute('transform') || ''); if (m) { dx += +m[1]; dy += +(m[2] || 0); } p = p.parentElement; } return [dx, dy]; };
+      const T = own('text').map(e => { const [dx, dy] = off(e); return { s: e.textContent.replace(/\s+/g, ' ').trim(), x: A(e, 'x') + dx, y: A(e, 'y') + dy }; }).filter(x => x.s);
+      if (!T.length) continue;
+      const L = own('line').filter(e => Math.abs(A(e, 'y1') - A(e, 'y2')) < 0.5).map(e => { const [dx, dy] = off(e), a = A(e, 'x1') + dx, b = A(e, 'x2') + dx; return { x1: Math.min(a, b), x2: Math.max(a, b), y: A(e, 'y1') + dy }; }).filter(l => l.x2 - l.x1 >= 12 && l.x2 - l.x1 <= 80);
+      const B = own('rect').filter(e => e.hasAttribute('rx') && /^(white|#fff|#ffffff)$/i.test(e.getAttribute('fill') || '') && A(e, 'width') <= 100 && A(e, 'height') <= 80)
+        .map(e => { const [dx, dy] = off(e); return { x: A(e, 'x') + dx + A(e, 'width') / 2, y: A(e, 'y') + dy + A(e, 'height') / 2, h: A(e, 'height') }; });
+      const Cc = own('circle').filter(e => /^(white|#fff|#ffffff)$/i.test(e.getAttribute('fill') || '') && A(e, 'r') >= 18 && A(e, 'r') <= 50).map(e => { const [dx, dy] = off(e); return { x: A(e, 'cx') + dx, y: A(e, 'cy') + dy }; });
+      const usedT = new Set(), usedB = new Set(), F = [];
+      for (const l of L) {
+        const inX = x => x >= l.x1 - 4 && x <= l.x2 + 4;
+        const pick = up => { const t = T.filter(x => !usedT.has(x) && /^\d{1,2}$/.test(x.s) && inX(x.x) && (up ? x.y < l.y && x.y > l.y - 60 : x.y > l.y && x.y < l.y + 60));
+          const b = B.filter(x => !usedB.has(x) && inX(x.x) && (up ? x.y < l.y && x.y > l.y - 60 : x.y > l.y && x.y < l.y + 60));
+          if (t.length + b.length !== 1) return undefined; if (t.length) { usedT.add(t[0]); return +t[0].s; } usedB.add(b[0]); return null; };
+        const n = pick(true), d = pick(false); if (n === undefined || d === undefined) return null;
+        F.push({ n, d, w: 0, x1: l.x1, x2: l.x2, y: l.y });
+      }
+      // a whole number (or a box) just before a fraction, about level with its line
+      for (const f of F) {
+        const t = T.filter(x => !usedT.has(x) && /^\d{1,2}$/.test(x.s) && x.x < f.x1 && f.x1 - x.x < 46 && x.y > f.y - 8 && x.y < f.y + 34);
+        const b = B.filter(x => !usedB.has(x) && x.x < f.x1 && f.x1 - x.x < 46 && Math.abs(x.y - f.y) < 12 && x.h > 32);
+        if (t.length + b.length > 1) return null;
+        if (t.length) { usedT.add(t[0]); f.w = +t[0].s; f.x1 = t[0].x - 10; } else if (b.length) { usedB.add(b[0]); f.w = null; f.x1 = b[0].x - 10; }
+      }
+      const full = f => f.n != null && f.d != null && f.w != null && f.d >= 2;
+      const eqs = T.filter(x => x.s === '='), cmp = T.filter(x => /^[<>]$/.test(x.s)), ord = T.filter(x => /^(smallest → greatest|greatest → smallest)$/.test(x.s));
+      eqs.forEach(x => usedT.add(x)); cmp.forEach(x => usedT.add(x)); ord.forEach(x => usedT.add(x)); T.filter(x => x.s === ',').forEach(x => usedT.add(x));
+      if (T.some(x => !usedT.has(x)) || B.some(x => !usedB.has(x))) return null;   // other words, numbers or boxes in the picture
+      const used = new Set();
+      for (const e of eqs) {
+        const lf = F.filter(f => f.x2 < e.x && e.x - f.x2 < 50 && Math.abs(f.y - e.y) < 26), rt = F.filter(f => f.x1 > e.x && f.x1 - e.x < 50 && Math.abs(f.y - e.y) < 26);
+        if (lf.length !== 1 || rt.length !== 1 || !full(lf[0]) || lf[0].w || rt[0].w || (rt[0].n == null) === (rt[0].d == null)) return null;
+        used.add(lf[0]); used.add(rt[0]); out.helpers.push({ g: lf[0], n: rt[0].n, d: rt[0].d });
+      }
+      for (const c of Cc.sort((p, q) => p.y - q.y || p.x - q.x)) {
+        const lf = F.filter(f => !used.has(f) && f.x2 < c.x && Math.abs(f.y - c.y) < 16).sort((p, q) => q.x2 - p.x2)[0], rt = F.filter(f => !used.has(f) && f.x1 > c.x && Math.abs(f.y - c.y) < 16).sort((p, q) => p.x1 - q.x1)[0];
+        if (!lf || !rt || !full(lf) || !full(rt)) return null;
+        used.add(lf); used.add(rt); out.pairs.push([lf, rt]);
+      }
+      for (const f of F) { if (used.has(f)) continue;
+        if (f.n == null && f.d == null) { out.blanks++; continue; }
+        if (!full(f)) return null;
+        out.labels.push(f); }
+      if (ord.length) { if (ord.length > 1 || out.order) return null; out.order = /^smallest/.test(ord[0].s) ? 'smallest' : 'greatest'; }
+      out.signs = out.signs.concat(cmp.map(x => x.s));
+    }
+    if ((out.blanks || out.signs.length) && !out.order) return null;   // < or > and blank fractions: only with smallest → greatest
+    return out;
+  }
+  // bars the same length, lined up at the left, one per fraction: u wholes long (thick lines between wholes), each whole in d
+  // parts (o.sub[i]: each part split again, dashed); o.ends: a gold line at the end of each shaded part
+  function cfBars(fs, o) {
+    o = o || {}; const u = Math.max(1, ...fs.map(f => Math.ceil(cfV(f) - 1e-9))), LW = fs.some(f => f.w) ? 112 : 84, W = 660, BW = W - LW - 24, BH = 50, GAP = 22, sub = o.sub || [];
+    let s = '', y = 14; const ends = [];
+    fs.forEach((f, i) => { const k = sub[i] || 1, per = f.d * k, n = u * per, cw = BW / n, sh = (f.w * f.d + f.n) * k;
+      for (let j = 0; j < n; j++) s += `<rect x="${LW + j * cw}" y="${y}" width="${cw}" height="${BH}" fill="${j < sh ? CF_FILL[i] : '#fff'}"/>`;
+      for (let j = 1; j < n; j++) { const xx = LW + j * cw; s += j % per === 0 ? `<line x1="${xx}" x2="${xx}" y1="${y - 4}" y2="${y + BH + 4}" stroke="${INK}" stroke-width="4.5"/>` : j % k ? `<line x1="${xx}" x2="${xx}" y1="${y}" y2="${y + BH}" stroke="${GOLD}" stroke-width="2.2" stroke-dasharray="6 4"/>` : `<line x1="${xx}" x2="${xx}" y1="${y}" y2="${y + BH}" stroke="${INK}" stroke-width="2.2"/>`; }
+      s += `<rect x="${LW}" y="${y}" width="${BW}" height="${BH}" fill="none" stroke="${INK}" stroke-width="3.5"/>` + txt(LW - 14, y + BH / 2 + 1, cfS(f), { size: 24, anchor: 'end', fill: CF_COL[i] });
+      ends.push({ x: LW + sh * cw, y }); y += BH + GAP; });
+    if (o.ends) ends.forEach(e => { s += `<line x1="${e.x}" x2="${e.x}" y1="${e.y - 9}" y2="${e.y + BH + 9}" stroke="${GOLD}" stroke-width="5" stroke-linecap="round"/>`; });
+    if (u > 1) for (let j = 0; j <= u; j++) s += txt(LW + j * BW / u, y + 4, j, { size: 18, w: 600, fill: '#5F6B7A' });
+    return svg(W, y + (u > 1 ? 30 : -GAP + 14), s);
+  }
+  // how to compare: {kind, D (common denominator), N (common numerator), sub (split of each bar), wholes}
+  function cfPlan(fs, G, helpers, hintD) {
+    const ds = new Set(fs.map(f => f.d)), ns = new Set(fs.map(f => f.n)), anyW = fs.some(f => f.w);
+    if (fs.some(f => f.n < 0 || f.d < 2 || f.d > 24 || (f.w && f.n >= f.d) || (f.w && f.n === 0))) return null;
+    if (anyW) {
+      if (fs.some(f => f.n >= f.d)) return null;   // mixed numbers with improper fractions
+      const ws = fs.map(f => f.w);
+      if (new Set(ws).size === fs.length) return { kind: 'wholes', diff: true };
+      if (fs.length !== 2) return null;
+      const inner = cfPlan(fs.map(f => ({ w: 0, n: f.n, d: f.d })), G, helpers, hintD); if (!inner || inner.kind === 'common-numerator') return null;
+      return Object.assign(inner, { kind: 'wholes', diff: false, inner: inner.kind });
+    }
+    if (ds.size === 1) return { kind: 'same-denominator' };
+    if (ns.size === 1 && fs[0].n > 0) return { kind: 'same-numerator' };
+    const hN = helpers.filter(h => h.n != null), hD = helpers.filter(h => h.d != null);
+    if (hN.length && !hD.length) {
+      if (fs.length !== 2 || hN.length !== 1) return null;
+      const N = hN[0].n, g = hN[0].g, i = fs.findIndex(f => f.n === g.n && f.d === g.d), o = fs[1 - i];
+      if (i < 0 || o.n !== N || N % g.n || g.d * N / g.n > 30) return null;
+      const sub = [1, 1]; sub[i] = N / g.n; return { kind: 'common-numerator', N, sub, at: i };
+    }
+    let D = hD.length ? hD[0].d : hintD || (/^G[45]$/.test(G) ? fs.map(f => f.d).reduce(asfLcm, 1) : 0);
+    if (!D || D > 24 || hD.some(h => h.d !== D) || fs.some(f => D % f.d)) return null;
+    return { kind: 'common-denominator', D, sub: fs.map(f => D / f.d) };
+  }
+  T.push({ id: 'compare-fractions', match(t, ctx) {
+    ctx = ctx || {};
+    const G = String(ctx.grade || (window.LESSON || {}).grade || '').toUpperCase(), L = String((window.LESSON || {}).id || '').toLowerCase().replace(/_/g, '-'), quick = ctx.mode === 'quick';
+    if (!/^G[2-5]$/.test(G)) return null;
+    if (!quick && !CF_L.test(L) || /decimal|percent/.test(L) && !quick) return null;
+    let w = (ctx.el ? asfWords(ctx.el) : t) || t;
+    w = w.replace(/^[^\w★]*/, '').replace(/^(Fractions|Compare fractions)(?=[A-Z★])/, '').replace(/^[^\w]*★*\s*/, '').replace(/([a-z\)])(\d)/g, '$1 $2').replace(/\s+([.,!?:])(?!\d)/g, '$1').replace(/\s+/g, ' ').trim();
+    if (/True|False|\bYes\b|\bNo\b|says|Explain|because|agree|right\?|mistake|Circle all|missing|Find|\bWho\b|Mark|on the line|Shade|digit|Use 1\/2|numerator in|which number|wholes in|Show|cards?\b|%|\d\.\d|Draw|between|could|\bof\b|ribbon|Mona|Omar/i.test(w) || /\bIs\b/.test(w)) return null;
+    // hints before the question
+    let rest = w, hintD = 0, said = '', guard = 0;
+    const HINT = [/^Same (denominator|numerator|wholes)\.\s*/, /^Make the (denominators|numerators) the same\.\s*/, /^Make the denominators (\d{1,2})\.\s*/, /^Compare the wholes(?: first)?\.\s*/, /^Use the bars\.\s*/, /^Complete\.\s*/, /^Then\s+/];
+    while (guard++ < 5) { let hit = false;
+      for (const re of HINT) { const q = re.exec(rest); if (!q) continue; if (q[1] && /^\d/.test(q[1])) hintD = +q[1]; said += q[0]; rest = rest.slice(q[0].length); hit = true; break; }
+      if (!hit) break; }
+    rest = rest.charAt(0).toUpperCase() + rest.slice(1);
+    const SG = '(<, > or =|< or >|<, >, or =)', FR = CF_FR, FL = `(${FR}(?: , | and |, )${FR}(?:(?: , | and |, )${FR}){0,2})`;
+    let kind = null, tf = null, sign = null, dir = null, m;
+    if ((m = new RegExp(`^Compare (${FR}) and (${FR})\\s*(?:[.:]\\s*(?:Write )?${SG}?\\.?)?$`).exec(rest))) { kind = 'two'; tf = [m[1], m[2]]; sign = m[3] || '<, > or ='; }
+    else if ((m = new RegExp(`^Write ${SG}(?:[.:] (${FR})(?: ○)? (${FR}))?\\.?$`).exec(rest))) { kind = 'two'; sign = m[1]; if (m[2]) tf = [m[2], m[3]]; }
+    else if ((m = new RegExp(`^(${FR}) ○ (${FR})\\. Write ${SG}\\.$`).exec(rest))) { kind = 'two'; tf = [m[1], m[2]]; sign = m[3]; }
+    else if ((m = new RegExp(`^(${FR}) (${FR})$`).exec(rest))) { kind = 'two'; tf = [m[1], m[2]]; sign = '<, > or ='; if (!ctx.el) return null; }
+    else if ((m = new RegExp(`^(?:Which is (greater|smaller)\\? Circle\\.|Circle the (greater|smaller) fraction\\.) (${FR}) (${FR})$`).exec(rest))) { kind = 'pick'; dir = m[1] || m[2]; tf = [m[3], m[4]]; }
+    else if ((m = new RegExp(`^Which is (greater|smaller)[,:] (${FR}) or (${FR})\\? (?:Circle\\.|Write ${SG}\\.)$`).exec(rest))) { kind = m[4] ? 'two' : 'pick'; dir = m[1]; tf = [m[2], m[3]]; sign = m[4] || null; }
+    else if (/^Compare the fractions\.$/.test(rest) && /^Same wholes/.test(said)) { kind = 'two'; sign = '<, > or ='; }
+    else if (/^Compare\.$/.test(rest) && /Then $/.test(said)) { kind = 'two'; sign = '<, > or ='; }
+    else if ((m = new RegExp(`^Order ${FL}\\.? Start with the (smallest|greatest)\\.$`).exec(rest))) { kind = 'order'; tf = cfList(m[1]); dir = m[2]; }
+    else if ((m = new RegExp(`^Order ${FL} from (smallest|greatest) to (?:greatest|smallest)\\.$`).exec(rest))) { kind = 'order'; tf = cfList(m[1]); dir = m[2]; }
+    else if ((m = /^Order from (smallest|greatest) to (greatest|smallest)\.$/.exec(rest)) && m[1] !== m[2]) { kind = 'order'; dir = m[1]; }
+    else if ((m = /^Write (?:the fractions )?in (ascending|descending) order\.$/.exec(rest))) { kind = 'order'; dir = m[1] === 'ascending' ? 'smallest' : 'greatest'; }
+    else if ((m = new RegExp(`^Write ${FL} in (ascending|descending) order\\.$`).exec(rest))) { kind = 'order'; tf = cfList(m[1]); dir = m[2] === 'ascending' ? 'smallest' : 'greatest'; }
+    if (!kind) return null;
+    if (tf && kind !== 'order') tf = tf.map(cfParse);
+    if (tf && tf.some(f => !f)) return null;
+    const R = cfRead(ctx.el); if (!R) return null;
+    if (/^Complete/.test(said) && !R.helpers.length) return null;
+    let fs, pairs;
+    if (kind === 'order') {
+      if (R.pairs.length || (R.order && R.order !== dir)) return null;
+      const lab = []; R.labels.concat(R.helpers.map(h => h.g)).forEach(f => { if (!lab.some(g => cfSame(f, g))) lab.push({ w: f.w, n: f.n, d: f.d }); });
+      fs = tf || lab;
+      if (tf && lab.some(f => !tf.some(g => cfSame(f, g)))) return null;
+      if (fs.length < 3 || fs.length > 4 || (R.order && R.blanks !== fs.length) || (!R.order && R.blanks)) return null;
+      if (R.signs.some(x => x !== (dir === 'smallest' ? '<' : '>'))) return null;
+      if (fs.some((f, i) => fs.some((g, j) => j > i && cfSame(f, g)))) return null;
+      pairs = [fs];
+    } else {
+      if (R.order || R.blanks) return null;
+      pairs = R.pairs.map(p => p.map(f => ({ w: f.w, n: f.n, d: f.d })));
+      if (tf) { if (pairs.length > 1 || pairs.length && !(cfSame(pairs[0][0], tf[0]) && cfSame(pairs[0][1], tf[1]))) return null; pairs = [tf]; }
+      if (!pairs.length || pairs.length > 2) return null;
+      const all = pairs.flat();
+      if (R.labels.some(f => !all.some(g => cfSame(f, g)))) return null;   // bar labels: only the fractions compared
+      if (kind === 'pick' && (pairs.length > 1 || cfSame(pairs[0][0], pairs[0][1]))) return null;
+    }
+    fs = pairs[0];
+    const hs = R.helpers.filter(h => fs.some(f => f.n === h.g.n && f.d === h.g.d));
+    if (hs.length !== R.helpers.length && pairs.length === 1) return null;
+    const plan = cfPlan(fs, G, hs, hintD); if (!plan) return null;
+    const plan2 = pairs[1] ? cfPlan(pairs[1], G, R.helpers.filter(h => pairs[1].some(f => f.n === h.g.n && f.d === h.g.d)), hintD) : null;
+    if (pairs[1] && (!plan2 || plan2.kind !== plan.kind)) return null;
+    if (pairs[1] && R.helpers.some(h => !pairs.flat().some(f => f.n === h.g.n && f.d === h.g.d))) return null;
+    // the said hint must fit the numbers
+    if (/^Same denominator/.test(said) && plan.kind !== 'same-denominator' || /^Same numerator/.test(said) && plan.kind !== 'same-numerator' || /^Same wholes/.test(said) && !(plan.kind === 'wholes' && !plan.diff)
+      || /^Compare the wholes/.test(said) && plan.kind !== 'wholes' || /^Make the denominators/.test(said) && !(plan.kind === 'common-denominator' || plan.inner === 'common-denominator')
+      || /^Make the numerators/.test(said) && plan.kind !== 'common-numerator') return null;
+    if (hintD && plan.D !== hintD) return null;
+    const sameW = plan.kind === 'wholes' && !plan.diff, fd = sameW ? fs.map(f => ({ w: 0, n: f.n, d: f.d })) : fs;   // the same wholes: bars for the fractions only
+    const u = Math.max(1, ...fd.map(f => Math.ceil(cfV(f) - 1e-9))), sub = plan.sub || fs.map(() => 1);
+    if (u > 5 || fs.some((f, i) => u * f.d * sub[i] > 60)) return null;
+    const k = fs.length, two = k === 2, names = fs.map(cfS), dn = fd.map(cfS), [a, b] = fs;
+    const bars = o => () => cfBars(fd, o);
+    const nParts = f => `${f.w ? `${f.w} whole${f.w === 1 ? '' : 's'} and ` : ''}${f.n} ${f.n === 1 ? 'part' : 'parts'}`;
+    const shadeT = !sameW && fd.every(f => !f.w && f.n === fd[0].n) ? `Shade ${fd[0].n} ${fd[0].n === 1 ? 'part' : 'parts'} on each bar.` : two ? `Shade ${nParts(fd[0])} on the top bar and ${nParts(fd[1])} on the bottom bar.` : `Shade each fraction: ${fd.map((f, i) => `${nParts(f)} for ${dn[i]}`).join(', ')}.`;
+    const lenT = u > 1 ? `, ${u} wholes long` : '';
+    const dsame = new Set(fs.map(f => f.d)).size === 1;
+    const s1 = { text: `${sameW ? `The wholes are the same: ${a.w}. Compare only the fractions ${cmdList(dn)}. ` : ''}Draw ${k} bars the same length${lenT}, one under the other. Line them up at the left. ${dsame ? `Split each ${u > 1 ? 'whole' : 'bar'} into ${a.d} equal parts.` : `Split ${u > 1 ? 'each whole of ' : ''}the bars into ${cmdList(fs.map(f => String(f.d)))} equal parts.`} ${shadeT}`, pic: bars({}) };
+    const endsT = 'The gold lines show where each shading ends.';
+    let s2, s3 = null, so, mk2;
+    const inner = plan.kind === 'wholes' ? plan.inner : plan.kind;
+    const partsT = fs.map(f => `${f.n} ${f.n === 1 ? cfSg(f.d) : cfPl(f.d)}`);
+    if (plan.kind === 'wholes' && plan.diff) {
+      s2 = { text: `Look at the whole numbers first: ${cmdList(fs.map(f => String(f.w)))}. ${endsT}`, pic: bars({ ends: true }) };
+      so = 'wholes'; mk2 = 'Lay the rows under each other, from the same start. Count the whole strips in each row first.';
+    } else if (inner === 'same-denominator') {
+      s2 = { text: `All the parts are ${cfPl(a.d)}: they are the same size. Compare the number of shaded ${cfPl(a.d)}: ${cmdList(fs.map(f => String(f.n)))}. ${endsT}`, pic: bars({ ends: true }) };
+      so = 'count'; mk2 = 'Lay the rows under each other, from the same start. Look at the right ends of the rows.';
+    } else if (inner === 'same-numerator') {
+      s2 = { text: `Each bar has ${a.n} shaded ${a.n === 1 ? 'part' : 'parts'}. The bars are split into ${cmdList(fs.map(f => String(f.d)))} parts. The more parts in a whole, the smaller each part. Look at the size of one part on each bar. ${endsT}`, pic: bars({ ends: true }) };
+      so = 'size'; mk2 = `Each row has ${a.n} ${a.n === 1 ? 'piece' : 'pieces'}. Lay the rows under each other, from the same start. Look at the size of the pieces and the right ends of the rows.`;
+    } else if (inner === 'common-denominator') {
+      const D = plan.D, spl = fs.map((f, i) => ({ f, k: sub[i] })).filter(x => x.k > 1).filter((x, i, arr) => arr.findIndex(y => y.f.d === x.f.d) === i);
+      s2 = { text: `Make the denominators the same: ${D}. ${spl.map(x => `Split each ${cfSg(x.f.d)} into ${x.k} equal parts.`).join(' ')} Now all the bars are in ${cfPl(D)}.`, pic: bars({ sub, ends: true }) };
+      so = 'common'; mk2 = `Cover each row with ${cfPl(D)} pieces (1/${D}) of the same length. Count the ${cfPl(D)} pieces in each row.`;
+    } else if (inner === 'common-numerator') {
+      const i = plan.at, f = fs[i], kk = sub[i];
+      s2 = { text: `Make the numerators the same: ${plan.N}. Split each ${cfSg(f.d)} of the ${i ? 'bottom' : 'top'} bar into ${kk} equal parts. Now both bars have ${plan.N} shaded parts.`, pic: bars({ sub }) };
+      s3 = { text: `Look at the size of one small part on each bar. The more parts in a whole, the smaller each part. ${endsT}`, pic: bars({ sub, ends: true }) };
+      so = 'size'; mk2 = `Fold each part of the ${names[i]} strip again, into ${kk} equal parts. Now both strips have ${plan.N} shaded parts. Compare the size of the parts.`;
+    } else return null;
+    const restP = pairs.slice(1).map(p => `${cfS(p[0])} and ${cfS(p[1])}`), restT = restP.length ? ` Then compare ${restP[0]} the same way.` : '';
+    const signT = s => `write ${s}. The open side faces the greater ${plan.kind === 'wholes' ? 'number' : 'fraction'}.`;
+    let soT;
+    if (kind === 'order') soT = `So ${so === 'wholes' ? 'put the numbers in order of their wholes' : so === 'common' ? `count the shaded ${cfPl(plan.D)} on each bar` : so === 'size' ? 'look at the gold lines' : 'look at the gold lines'}. Write the ${plan.kind === 'wholes' ? 'numbers' : 'fractions'}, ${dir} first.`;
+    else if (kind === 'pick') soT = `So ${so === 'common' ? `count the shaded ${cfPl(plan.D)} on each bar, and ` : ''}circle the ${dir} fraction.`;
+    else soT = `So ${so === 'common' ? `count the shaded ${cfPl(plan.D)} on each bar. Then ` : so === 'wholes' ? 'compare the wholes. Then ' : ''}${signT(sign || '<, > or =')}`;
+    soT = soT.replace(/\. Then w/, '. W').replace(/^So (count[^.]*)\. Then write/, 'So $1. Write') + restT;
+    const see = [s1, s2]; if (s3) see.push(s3); see.push({ text: soT });
+    if (see.some(x => /undefined|NaN/.test(x.text))) return null;
+    if (quick) {
+      if (inner === 'common-numerator' || plan.kind === 'wholes' || k !== 2) return null;
+      const split = dsame ? `each ${u > 1 ? 'whole ' : ''}in ${a.d} equal parts` : `in ${a.d} and ${b.d} equal parts`, sh = a.n === b.n ? `Shade ${a.n} ${a.n === 1 ? 'part' : 'parts'} of each.` : `Shade ${a.n} parts and ${b.n} parts.`;
+      const tail = inner === 'same-denominator' ? `The parts are the same size (${cfPl(a.d)}). Compare the number of shaded parts.`
+        : inner === 'same-numerator' ? 'The more parts in a whole, the smaller each part. Look at the size of one part on each bar.'
+        : `Split the parts so both bars are in ${cfPl(plan.D)}. Count the shaded ${cfPl(plan.D)} on each bar.`;
+      const q = { text: `Draw 2 bars the same length${lenT}, lined up at the left, ${split}. ${sh} ${tail}`, pic: bars({ sub: inner === 'common-denominator' ? sub : null }) };
+      return { type: 'compare-fractions', kind: plan.kind, make: [], see: [q] };
+    }
+    const proper = fs.every(f => !f.w && f.n <= f.d && f.n > 0);
+    const make = inner === 'common-numerator' ? [{ text: `Fold 2 paper strips the same length: one into ${a.d} equal parts, one into ${b.d} equal parts. Shade ${a.n} and ${b.n} parts.` }, { text: mk2 }]
+      : proper ? [{ text: `Make ${cmdList(names)} with fraction strip pieces, ${k} rows under a 1 whole strip. Start each row at the left.`, pic: () => asfStrips(fs.map((f, i) => Array.from({ length: f.n }, () => ({ d: f.d, col: i % 3 })))) }, { text: mk2 }]
+      : [{ text: `Make ${cmdList(names)} with fraction strips: a 1 whole strip for each whole, then the ${cmdList([...new Set(fs.map(f => cfPl(f.d)))])} pieces. Start each row at the left.` }, { text: mk2 }];
+    return { type: 'compare-fractions', kind: kind === 'order' ? 'order' : plan.kind, make, see };
   } });
 
   function words(el) {
