@@ -29,5 +29,149 @@
   ],
   "answer": "10 and 6 more is 16.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "exit-0": {
+  "goal": "We find: the sign between 15 and 13.",
+  "steps": [
+   "Line up 15 dots and 13 dots, one under the other.",
+   "Match each dot with a partner. 2 of the 15 dots have no partner.",
+   "15 is more than 13.",
+   "So the open side faces 15: 15 > 13."
+  ],
+  "why": "The open side of the sign always faces the greater number.",
+  "say": [
+   "15 is more than 13.",
+   "The open side faces",
+   "the greater number, 15."
+  ],
+  "answer": "15 > 13. 15 is greater than 13.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We decide: is 12 greater than or less than 15.",
+  "steps": [
+   "Line up 12 dots and 15 dots, one under the other.",
+   "Match each dot with a partner. 3 of the 15 dots have no partner.",
+   "15 is more than 12.",
+   "So 12 is less than 15. Circle less than."
+  ],
+  "why": "The row with dots left over is the greater number.",
+  "say": [
+   "15 has dots left over.",
+   "12 is less than 15."
+  ],
+  "answer": "12 is less than 15. Circle less than.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-1": {
+  "goal": "We find: the sign between 13 and 19.",
+  "steps": [
+   "Line up 13 dots and 19 dots, one under the other.",
+   "Match each dot with a partner. 6 of the 19 dots have no partner.",
+   "19 is more than 13.",
+   "So the open side faces 19: 13 < 19."
+  ],
+  "why": "The open side of the sign always faces the greater number.",
+  "say": [
+   "19 is more than 13.",
+   "The open side faces",
+   "the greater number, 19."
+  ],
+  "answer": "13 < 19. 13 is less than 19."
+ },
+ "pre-2": {
+  "goal": "We find: the bigger number, 6 or 9.",
+  "steps": [
+   "Line up 6 dots and 9 dots, one under the other.",
+   "Match each dot with a partner. 3 of the 9 dots have no partner.",
+   "9 is more than 6.",
+   "So 9 is bigger. Circle 9."
+  ],
+  "why": "The row with dots left over has more, so its number is bigger.",
+  "say": [
+   "Match each dot.",
+   "3 dots have no partner.",
+   "9 is bigger."
+  ],
+  "answer": "9 is bigger than 6. Circle 9."
+ },
+ "wedo-1": {
+  "goal": "We decide: is 18 greater than or less than 10.",
+  "steps": [
+   "Line up 18 dots and 10 dots, one under the other.",
+   "Match each dot with a partner. 8 of the 18 dots have no partner.",
+   "18 is more than 10.",
+   "So 18 is greater than 10. Circle greater than."
+  ],
+  "why": "The row with dots left over is the greater number.",
+  "say": [
+   "18 has dots left over.",
+   "18 is greater than 10."
+  ],
+  "answer": "18 is greater than 10. Circle greater than."
+ },
+ "wedo-3": {
+  "goal": "We find: the sign between 19 and 20.",
+  "steps": [
+   "Line up 19 dots and 20 dots, one under the other.",
+   "Match each dot with a partner. 1 of the 20 dots has no partner.",
+   "20 is more than 19.",
+   "So the open side faces 20: 19 < 20."
+  ],
+  "why": "The open side of the sign always faces the greater number.",
+  "say": [
+   "20 is more than 19.",
+   "The open side faces",
+   "the greater number, 20."
+  ],
+  "answer": "19 < 20. 19 is less than 20."
+ },
+ "youdo-3": {
+  "goal": "We find: the greater number, 12 or 19.",
+  "steps": [
+   "Line up 12 dots and 19 dots, one under the other.",
+   "Match each dot with a partner. 7 of the 19 dots have no partner.",
+   "19 is more than 12.",
+   "So 19 is greater. Circle 19."
+  ],
+  "why": "The row with dots left over has more, so its number is greater.",
+  "say": [
+   "Match each dot.",
+   "7 dots have no partner.",
+   "19 is greater."
+  ],
+  "answer": "19 is greater than 12. Circle 19."
+ },
+ "youdo-4": {
+  "goal": "We find: the smaller number, 16 or 8.",
+  "steps": [
+   "Line up 16 dots and 8 dots, one under the other.",
+   "Match each dot with a partner. 8 of the 16 dots have no partner.",
+   "8 is less than 16. 8 comes first when we count.",
+   "So 8 is smaller. Circle 8."
+  ],
+  "why": "The row with no dots left over has fewer, so its number is smaller.",
+  "say": [
+   "Match each dot.",
+   "16 has dots left over.",
+   "8 is smaller."
+  ],
+  "answer": "8 is smaller than 16. Circle 8."
+ },
+ "youdo-6": {
+  "goal": "We find: the sign between 9 and 11.",
+  "steps": [
+   "Line up 9 dots and 11 dots, one under the other.",
+   "Match each dot with a partner. 2 of the 11 dots have no partner.",
+   "11 is more than 9.",
+   "So the open side faces 11: 9 < 11."
+  ],
+  "why": "The open side of the sign always faces the greater number.",
+  "say": [
+   "11 is more than 9.",
+   "The open side faces",
+   "the greater number, 11."
+  ],
+  "answer": "9 < 11. 9 is less than 11."
  }
 }

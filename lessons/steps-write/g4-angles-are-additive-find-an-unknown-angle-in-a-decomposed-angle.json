@@ -259,5 +259,21 @@
    "The missing angle is 25°."
   ],
   "answer": "25° + 25° + 40° = 90°. The missing angle is 25°."
+ },
+ "youdo-7": {
+  "goal": "We find: the total turn of the fan.",
+  "steps": [
+   "The fan turns 35°, then 40° more.",
+   "More turn means add.",
+   "Add: 35° + 40° = 75°.",
+   "So the total turn is 75°."
+  ],
+  "why": "The 2 turns sit side by side with no gap, so their sizes add.",
+  "say": [
+   "More turn means add.",
+   "35 + 40 = 75.",
+   "The fan turns 75°."
+  ],
+  "answer": "35° + 40° = 75°."
  }
 }

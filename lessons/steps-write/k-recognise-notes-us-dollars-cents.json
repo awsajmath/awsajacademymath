@@ -46,5 +46,22 @@
   ],
   "answer": "23 is the greater number.",
   "note": "The card's number list runs together in the lesson text; read with the key and guide."
+ },
+ "pre-0": {
+  "goal": "We decide: which number is greater, 5 or 10.",
+  "steps": [
+   "Line up 5 dots and 10 dots, one under the other.",
+   "Match each dot with a partner.",
+   "5 of the 10 dots have no partner.",
+   "10 is more than 5.",
+   "So 10 is the greater number. Circle 10."
+  ],
+  "why": "The row with dots left over has more, so 10 is greater.",
+  "say": [
+   "Match each dot.",
+   "10 has dots left over.",
+   "10 is greater than 5."
+  ],
+  "answer": "10 is greater than 5. Circle 10."
  }
 }

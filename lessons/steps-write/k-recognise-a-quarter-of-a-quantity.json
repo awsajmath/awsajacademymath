@@ -272,5 +272,21 @@
    "Half of 8 is 4."
   ],
   "answer": "Half of 8 is 4."
+ },
+ "warm-2": {
+  "goal": "We find: the smaller number, 19 or 14.",
+  "steps": [
+   "Line up 19 dots and 14 dots, one under the other.",
+   "Match each dot with a partner. 5 of the 19 dots have no partner.",
+   "14 is less than 19. 14 comes first when we count.",
+   "So 14 is smaller. Circle 14."
+  ],
+  "why": "The row with no dots left over has fewer, so its number is smaller.",
+  "say": [
+   "Match each dot.",
+   "19 has dots left over.",
+   "14 is smaller."
+  ],
+  "answer": "14 is smaller than 19. Circle 14."
  }
 }

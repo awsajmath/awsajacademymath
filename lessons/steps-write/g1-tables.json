@@ -115,5 +115,21 @@
    "green 3."
   ],
   "answer": "Red 6, blue 11, green 3."
+ },
+ "pre-2": {
+  "goal": "We find: the bigger number, 16 or 8.",
+  "steps": [
+   "Line up 16 dots and 8 dots, one under the other.",
+   "Match each dot with a partner.",
+   "8 of the 16 dots have no partner.",
+   "So 16 is bigger. Circle 16."
+  ],
+  "why": "The row with dots left over has more, so its number is bigger.",
+  "say": [
+   "Match each dot.",
+   "8 dots have no partner.",
+   "16 is bigger."
+  ],
+  "answer": "16 is bigger. Circle 16."
  }
 }

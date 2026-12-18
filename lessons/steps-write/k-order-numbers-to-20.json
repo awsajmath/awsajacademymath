@@ -61,5 +61,144 @@
    "There are 6 birds."
   ],
   "answer": "5 + 1 = 6. There are 6 birds."
+ },
+ "exit-0": {
+  "goal": "We find: the numbers in order, smallest first.",
+  "steps": [
+   "Draw a row of dots for each number: 16, 18 and 17.",
+   "The 16 row is the shortest. 16 is the smallest.",
+   "The 18 row is the longest. 18 is the greatest.",
+   "17 is in between.",
+   "So the order is 16, 17, 18."
+  ],
+  "why": "A shorter row has fewer dots, so its number is smaller.",
+  "say": [
+   "Shortest row is smallest.",
+   "Longest row is greatest.",
+   "Smallest first."
+  ],
+  "answer": "16, 17, 18.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: the numbers in order, greatest first.",
+  "steps": [
+   "Draw a row of dots for each number: 9, 20 and 19.",
+   "The 9 row is the shortest. 9 is the smallest.",
+   "The 20 row is the longest. 20 is the greatest.",
+   "19 is in between.",
+   "So the order is 20, 19, 9."
+  ],
+  "why": "A shorter row has fewer dots, so its number is smaller.",
+  "say": [
+   "Shortest row is smallest.",
+   "Longest row is greatest.",
+   "Greatest first."
+  ],
+  "answer": "20, 19, 9."
+ },
+ "pre-0": {
+  "goal": "We find: the greater number, 14 or 16.",
+  "steps": [
+   "Line up 14 dots and 16 dots, one under the other.",
+   "Match each dot with a partner. 2 of the 16 dots have no partner.",
+   "16 is more than 14.",
+   "So 16 is greater. Circle 16."
+  ],
+  "why": "The row with dots left over has more, so its number is greater.",
+  "say": [
+   "Match each dot.",
+   "2 dots have no partner.",
+   "16 is greater."
+  ],
+  "answer": "16 is greater than 14. Circle 16."
+ },
+ "youdo-0": {
+  "goal": "We find: the numbers in order, smallest first.",
+  "steps": [
+   "Draw a row of dots for each number: 12, 8 and 15.",
+   "The 8 row is the shortest. 8 is the smallest.",
+   "The 15 row is the longest. 15 is the greatest.",
+   "12 is in between.",
+   "So the order is 8, 12, 15."
+  ],
+  "why": "A shorter row has fewer dots, so its number is smaller.",
+  "say": [
+   "Shortest row is smallest.",
+   "Longest row is greatest.",
+   "Smallest first."
+  ],
+  "answer": "8, 12, 15.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-1": {
+  "goal": "We find: the numbers in order, smallest first.",
+  "steps": [
+   "Draw a row of dots for each number: 20, 13 and 9.",
+   "The 9 row is the shortest. 9 is the smallest.",
+   "The 20 row is the longest. 20 is the greatest.",
+   "13 is in between.",
+   "So the order is 9, 13, 20."
+  ],
+  "why": "A shorter row has fewer dots, so its number is smaller.",
+  "say": [
+   "Shortest row is smallest.",
+   "Longest row is greatest.",
+   "Smallest first."
+  ],
+  "answer": "9, 13, 20.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-2": {
+  "goal": "We find: the numbers in order, smallest first.",
+  "steps": [
+   "Draw a row of dots for each number: 14, 6 and 11.",
+   "The 6 row is the shortest. 6 is the smallest.",
+   "The 14 row is the longest. 14 is the greatest.",
+   "11 is in between.",
+   "So the order is 6, 11, 14."
+  ],
+  "why": "A shorter row has fewer dots, so its number is smaller.",
+  "say": [
+   "Shortest row is smallest.",
+   "Longest row is greatest.",
+   "Smallest first."
+  ],
+  "answer": "6, 11, 14.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-3": {
+  "goal": "We find: the greatest number, 12, 7 or 15.",
+  "steps": [
+   "Draw a row of dots for each number: 12, 7 and 15.",
+   "Look at the right end of each row.",
+   "The 15 row is the longest.",
+   "So 15 is the greatest. Circle 15."
+  ],
+  "why": "The longest row has the most dots, so its number is greatest.",
+  "say": [
+   "Look at the ends.",
+   "The longest row wins.",
+   "15 is the greatest."
+  ],
+  "answer": "15 is the greatest. Circle 15."
+ },
+ "youdo-5": {
+  "goal": "We find: the numbers in order, greatest first.",
+  "steps": [
+   "Draw a row of dots for each number: 16, 7 and 13.",
+   "The 7 row is the shortest. 7 is the smallest.",
+   "The 16 row is the longest. 16 is the greatest.",
+   "13 is in between.",
+   "So the order is 16, 13, 7."
+  ],
+  "why": "A shorter row has fewer dots, so its number is smaller.",
+  "say": [
+   "Shortest row is smallest.",
+   "Longest row is greatest.",
+   "Greatest first."
+  ],
+  "answer": "16, 13, 7.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  }
 }

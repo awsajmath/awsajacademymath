@@ -80,5 +80,21 @@
   ],
   "answer": "The area is 8 square units.",
   "note": "The Exit key is empty and the squares are only in the card's picture; the answer is worked out from the guide."
+ },
+ "pre-1": {
+  "goal": "We find: the sign between 15 and 12.",
+  "steps": [
+   "Line up 15 dots and 12 dots, one under the other.",
+   "Match each dot with a partner. 3 of the 15 dots have no partner.",
+   "15 is more than 12.",
+   "So the open side faces 15: 15 > 12."
+  ],
+  "why": "The open side of the sign always faces the greater number.",
+  "say": [
+   "15 is more than 12.",
+   "The open side faces",
+   "the greater number, 15."
+  ],
+  "answer": "15 > 12. 15 is greater than 12."
  }
 }

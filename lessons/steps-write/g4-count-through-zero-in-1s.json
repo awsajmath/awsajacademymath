@@ -29,5 +29,22 @@
    "The perimeter is 20 cm."
   ],
   "answer": "The perimeter is 20 cm."
+ },
+ "pre-1": {
+  "goal": "We decide: which number is smaller, 6 or 2.",
+  "steps": [
+   "Line up 6 dots and 2 dots, one under the other.",
+   "Match each dot with a partner.",
+   "4 of the 6 dots have no partner.",
+   "The 2 row runs out first. 2 is less than 6.",
+   "So 2 is the smaller number. Circle 2."
+  ],
+  "why": "The row that runs out first has fewer dots, so 2 is less.",
+  "say": [
+   "Match each dot.",
+   "2 runs out first.",
+   "2 is smaller than 6."
+  ],
+  "answer": "2 is smaller than 6. Circle 2."
  }
 }

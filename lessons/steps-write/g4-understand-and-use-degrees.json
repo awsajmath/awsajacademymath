@@ -30,5 +30,213 @@
    "It is 120 seconds."
   ],
   "answer": "2 minutes = 120 seconds."
+ },
+ "exit-1": {
+  "goal": "We find: how many degrees Sara turns.",
+  "steps": [
+   "N, E, S, W go round the circle clockwise. Start at N.",
+   "Go clockwise to W, 1 letter at a time: E, S, W.",
+   "That is 3 quarter turns.",
+   "Each quarter turn is 90°. 90 + 90 + 90 = 270.",
+   "So Sara turns 270°."
+  ],
+  "why": "Each quarter turn is 90°, and north to west clockwise is 3 quarter turns.",
+  "say": [
+   "North to west, clockwise,",
+   "is 3 quarter turns.",
+   "Sara turns 270°."
+  ],
+  "answer": "Sara turns 270°."
+ },
+ "ido-0": {
+  "goal": "We find: how many degrees are in a full turn.",
+  "steps": [
+   "A full turn goes all the way round: 4 right angles.",
+   "Each right angle is 90°.",
+   "Add: 90 + 90 + 90 + 90 = 360.",
+   "So a full turn is 360°."
+  ],
+  "why": "A full turn is 4 right angles, and each right angle is 90°.",
+  "say": [
+   "A full turn goes all the way.",
+   "It is 4 right angles.",
+   "A full turn is 360°."
+  ],
+  "answer": "A full turn = 360°."
+ },
+ "ido-1": {
+  "goal": "We find: how many degrees are in a quarter turn.",
+  "steps": [
+   "A full turn is 360°.",
+   "A quarter turn is 1 of 4 equal parts.",
+   "Share 360° into 4 equal parts: 360 ÷ 4 = 90.",
+   "So a quarter turn is 90°."
+  ],
+  "why": "4 equal quarter turns make 360°, so 1 quarter turn is 360 ÷ 4.",
+  "say": [
+   "A quarter turn is 1 of 4.",
+   "360 ÷ 4 = 90.",
+   "A quarter turn is 90°."
+  ],
+  "answer": "360 ÷ 4 = 90. A quarter turn is 90°."
+ },
+ "ido-2": {
+  "goal": "We find: how many degrees are in a three-quarter turn.",
+  "steps": [
+   "A three-quarter turn is 3 quarter turns.",
+   "Each quarter turn is 90°.",
+   "Add: 90 + 90 + 90 = 270.",
+   "So a three-quarter turn is 270°."
+  ],
+  "why": "A three-quarter turn is 3 quarter turns of 90° each.",
+  "say": [
+   "3 quarter turns.",
+   "90 + 90 + 90 = 270.",
+   "It is 270°."
+  ],
+  "answer": "90 + 90 + 90 = 270. A three-quarter turn is 270°."
+ },
+ "pre-0": {
+  "goal": "We find: the size and the direction of the turn.",
+  "steps": [
+   "Start at the gray arrow. Follow the blue arrow to the red arrow.",
+   "Count the quarters: 1. It is a quarter turn.",
+   "It goes the way clock hands go: clockwise.",
+   "So it is a quarter turn clockwise."
+  ],
+  "why": "The arrow goes round 1 of 4 quarters, the way clock hands go.",
+  "say": [
+   "Up to right is 1 quarter.",
+   "The way clock hands go.",
+   "A quarter turn clockwise."
+  ],
+  "answer": "A quarter turn clockwise."
+ },
+ "wedo-0": {
+  "goal": "We find: how many degrees are in a half turn.",
+  "steps": [
+   "A half turn is 2 right angles.",
+   "Each right angle is 90°.",
+   "Add: 90 + 90 = 180.",
+   "So a half turn is 180°."
+  ],
+  "why": "A half turn is 2 right angles of 90° each. It makes a straight line.",
+  "say": [
+   "A half turn is 2 quarters.",
+   "90 + 90 = 180.",
+   "A half turn is 180°."
+  ],
+  "answer": "A half turn = 180°."
+ },
+ "wedo-1": {
+  "goal": "We find: which way Talal faces after turning 90° clockwise.",
+  "steps": [
+   "N, E, S, W go round the circle clockwise. Talal starts at N.",
+   "90° is a quarter turn. Each quarter turn moves 1 letter.",
+   "Move 1 letter clockwise, the way clock hands go: N to E.",
+   "So Talal faces east."
+  ],
+  "why": "90° is a quarter turn, and a quarter turn clockwise moves from N to E.",
+  "say": [
+   "90° is a quarter turn.",
+   "Clockwise from north.",
+   "Talal faces east."
+  ],
+  "answer": "Talal faces east."
+ },
+ "wedo-2": {
+  "goal": "We find: how many degrees the minute hand turns from 12 to 3.",
+  "steps": [
+   "From 12 to 3 is a quarter of the clock.",
+   "That is a quarter turn: 1 right angle.",
+   "A right angle is 90°.",
+   "So the minute hand turns 90°."
+  ],
+  "why": "12 to 3 is a quarter turn, and a quarter turn is 90°.",
+  "say": [
+   "12 to 3 is a quarter turn.",
+   "It turns 90°."
+  ],
+  "answer": "It turns 90°."
+ },
+ "youdo-0": {
+  "goal": "We find: the degrees in a quarter turn and a half turn.",
+  "steps": [
+   "A full turn is 360°. A quarter turn is 1 of 4 equal parts.",
+   "Quarter turn: 360 ÷ 4 = 90. It is 90°.",
+   "Half turn: 2 quarter turns. 90 + 90 = 180. It is 180°.",
+   "So a quarter turn is 90° and a half turn is 180°."
+  ],
+  "why": "A quarter turn is 1 of 4 equal parts of 360°, and a half turn is 2 quarters.",
+  "say": [
+   "A quarter turn is 90°.",
+   "A half turn is 2 quarters.",
+   "A half turn is 180°."
+  ],
+  "answer": "A quarter turn = 90°. A half turn = 180°."
+ },
+ "youdo-1": {
+  "goal": "We find: how many degrees the minute hand turns from 12 to 9.",
+  "steps": [
+   "From 12 to 9: 12 to 3, 3 to 6, 6 to 9.",
+   "That is 3 quarter turns: a three-quarter turn, 3 right angles.",
+   "Each right angle is 90°. Add: 90 + 90 + 90 = 270.",
+   "So the minute hand turns 270°."
+  ],
+  "why": "12 to 9 is 3 quarter turns, and each quarter turn is 90°.",
+  "say": [
+   "12 to 9 is 3 quarter turns.",
+   "90 + 90 + 90 = 270.",
+   "It turns 270°."
+  ],
+  "answer": "It turns 270°."
+ },
+ "youdo-2": {
+  "goal": "We find: which way Ali faces after turning 180°.",
+  "steps": [
+   "N, E, S, W go round the circle clockwise. Ali starts at E.",
+   "180° is a half turn: 2 quarter turns.",
+   "Each quarter turn moves 1 letter. Move 2 letters: E, S, W.",
+   "So Ali faces west."
+  ],
+  "why": "180° is a half turn, so Ali faces the opposite way.",
+  "say": [
+   "180° is a half turn.",
+   "I face the other way.",
+   "Ali faces west."
+  ],
+  "answer": "Ali faces west."
+ },
+ "youdo-4": {
+  "goal": "We find: how many degrees the minute hand turns from 12 to 6.",
+  "steps": [
+   "From 12 to 6 is half of the clock.",
+   "That is a half turn: 2 right angles.",
+   "Each right angle is 90°. Add: 90 + 90 = 180.",
+   "So the minute hand turns 180°."
+  ],
+  "why": "12 to 6 is a half turn, 2 right angles of 90° each.",
+  "say": [
+   "12 to 6 is a half turn.",
+   "It turns 180°."
+  ],
+  "answer": "It turns 180°."
+ },
+ "youdo-6": {
+  "goal": "We find: how many degrees Mo turns in all, and what turn that is.",
+  "steps": [
+   "Mo turns 90°, then 180° more, the same way.",
+   "Add: 90 + 180 = 270.",
+   "A quarter turn is 90°. Count the 90s in 270: 90, 180, 270.",
+   "That is 3 quarter turns.",
+   "So Mo turns 270°. That is a three-quarter turn."
+  ],
+  "why": "Both turns go the same way, so we add them; 3 quarter turns make a three-quarter turn.",
+  "say": [
+   "I add the turns.",
+   "90 + 180 = 270.",
+   "A three-quarter turn."
+  ],
+  "answer": "90° + 180° = 270°. That is a three-quarter turn."
  }
 }

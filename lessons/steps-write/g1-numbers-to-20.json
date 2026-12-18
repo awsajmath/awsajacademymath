@@ -173,5 +173,21 @@
   ],
   "answer": "10 + 5 = 15.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "warm-3": {
+  "goal": "We find: the greater number, 6 or 9.",
+  "steps": [
+   "Line up 6 dots and 9 dots, one under the other.",
+   "Match each dot with a partner. 3 of the 9 dots have no partner.",
+   "9 is more than 6.",
+   "So 9 is greater. Circle 9."
+  ],
+  "why": "The row with dots left over has more, so its number is greater.",
+  "say": [
+   "Match each dot.",
+   "3 dots have no partner.",
+   "9 is greater."
+  ],
+  "answer": "9 is greater than 6. Circle 9."
  }
 }

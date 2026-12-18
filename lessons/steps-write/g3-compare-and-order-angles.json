@@ -14,5 +14,37 @@
    "QR 5 and 50 dh."
   ],
   "answer": "QR 5 and 50 dh"
+ },
+ "pre-0": {
+  "goal": "We decide: is the angle acute, right or obtuse.",
+  "steps": [
+   "Put a paper corner on the angle, one side on a line.",
+   "The other line is inside the paper corner.",
+   "The angle is smaller than a right angle.",
+   "So the angle is acute."
+  ],
+  "why": "Smaller than a right angle: acute.",
+  "say": [
+   "Check with a paper corner.",
+   "It is smaller than a right angle.",
+   "It is acute."
+  ],
+  "answer": "The angle is acute."
+ },
+ "pre-1": {
+  "goal": "We decide: is the angle acute, right or obtuse.",
+  "steps": [
+   "Put a paper corner on the angle, one side on a line.",
+   "The other line opens past the paper corner.",
+   "The angle is bigger than a right angle.",
+   "So the angle is obtuse."
+  ],
+  "why": "Bigger than a right angle, smaller than a straight line: obtuse.",
+  "say": [
+   "Check with a paper corner.",
+   "It is bigger than a right angle.",
+   "It is obtuse."
+  ],
+  "answer": "The angle is obtuse."
  }
 }

@@ -331,5 +331,22 @@
    "64 = 64."
   ],
   "answer": "64 = 64 (4 ones and 6 tens is 64)."
+ },
+ "pre-1": {
+  "goal": "We decide: which number is greater, 3 or 6.",
+  "steps": [
+   "Line up 3 dots and 6 dots, one under the other.",
+   "Match each dot with a partner.",
+   "3 of the 6 dots have no partner.",
+   "6 is more than 3.",
+   "So 6 is the greater number. Circle 6."
+  ],
+  "why": "The row with dots left over has more, so 6 is greater.",
+  "say": [
+   "Match each dot.",
+   "6 has dots left over.",
+   "6 is greater than 3."
+  ],
+  "answer": "6 is greater than 3. Circle 6."
  }
 }

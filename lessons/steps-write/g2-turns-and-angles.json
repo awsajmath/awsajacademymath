@@ -13,5 +13,22 @@
    "Half of 8 is 4."
   ],
   "answer": "Half of 8 = 4."
+ },
+ "youdo-6": {
+  "goal": "We find: where Sara faces after 2 turns.",
+  "steps": [
+   "Sara starts facing W. Each quarter turn moves 1 letter.",
+   "Quarter turn clockwise: W to N.",
+   "A half turn is 2 quarter turns. Move 2 letters: N, E, S.",
+   "So Sara faces S."
+  ],
+  "why": "N, E, S and W go round the circle, and each quarter turn moves 1 letter.",
+  "say": [
+   "Start at W.",
+   "Quarter turn clockwise: N.",
+   "Half turn: 2 letters to S.",
+   "She faces S."
+  ],
+  "answer": "Sara faces S."
  }
 }

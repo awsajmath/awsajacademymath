@@ -31,5 +31,21 @@
    "There are 8 candies."
   ],
   "answer": "There are 8 candies."
+ },
+ "warm-2": {
+  "goal": "We find: the greater number, 15 or 18.",
+  "steps": [
+   "Line up 15 dots and 18 dots, one under the other.",
+   "Match each dot with a partner.",
+   "3 of the 18 dots have no partner.",
+   "So 18 is greater. Circle 18."
+  ],
+  "why": "The row with dots left over has more, so its number is greater.",
+  "say": [
+   "Match each dot.",
+   "3 dots have no partner.",
+   "18 is greater."
+  ],
+  "answer": "18 is greater. Circle 18."
  }
 }

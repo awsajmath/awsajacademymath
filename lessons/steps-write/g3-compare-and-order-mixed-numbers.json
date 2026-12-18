@@ -31,5 +31,23 @@
   ],
   "answer": "4:45",
   "note": "The card gives the hand positions in words; the answer agrees with the key and guide."
+ },
+ "pre-1": {
+  "goal": "We find: the sign for 7 ○ 4.",
+  "steps": [
+   "Draw 7 dots in a row. Draw 4 dots under it.",
+   "Draw a line from each top dot to its partner.",
+   "3 of the 7 dots have no partner.",
+   "7 is greater than 4.",
+   "The open side faces the bigger number: 7 > 4.",
+   "So write >: 7 > 4."
+  ],
+  "why": "The open side of the sign always faces the greater number.",
+  "say": [
+   "7 has dots left over.",
+   "7 is greater than 4.",
+   "The open side faces 7."
+  ],
+  "answer": "7 > 4. 7 is greater than 4."
  }
 }

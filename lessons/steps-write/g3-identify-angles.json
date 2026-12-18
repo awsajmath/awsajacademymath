@@ -13,5 +13,52 @@
    "Add the answers."
   ],
   "answer": "72 ÷ 3 = 24."
+ },
+ "pre-1": {
+  "goal": "We find: how many right angles the rectangle has.",
+  "steps": [
+   "Put a paper corner in each corner of the rectangle.",
+   "It fits in all 4 corners. Count: 1, 2, 3, 4.",
+   "So the rectangle has 4 right angles."
+  ],
+  "why": "Every corner of a rectangle is a square corner.",
+  "say": [
+   "Check every corner.",
+   "Count: 1, 2, 3, 4.",
+   "A rectangle has 4 right angles."
+  ],
+  "answer": "4 right angles."
+ },
+ "pre-2": {
+  "goal": "We find: the size of the turn.",
+  "steps": [
+   "Start at the gray arrow. It points up.",
+   "Follow the blue arrow to the red arrow. It points down.",
+   "Count the quarters: 2 quarter turns.",
+   "So the arrow makes a half turn."
+  ],
+  "why": "2 quarter turns make a half turn.",
+  "say": [
+   "Up to down.",
+   "2 quarter turns.",
+   "It is a half turn."
+  ],
+  "answer": "A half turn."
+ },
+ "warm-3": {
+  "goal": "We find: the size of the clockwise turn.",
+  "steps": [
+   "Start at the gray arrow. It points up.",
+   "Follow the blue arrow clockwise to the red arrow. It points right.",
+   "Count the quarters: 1 quarter.",
+   "So the arrow makes a quarter turn clockwise."
+  ],
+  "why": "Up to right is 1 of 4 equal parts of a full turn.",
+  "say": [
+   "Up to right, clockwise.",
+   "Count 1 quarter.",
+   "It is a quarter turn."
+  ],
+  "answer": "A quarter turn."
  }
 }

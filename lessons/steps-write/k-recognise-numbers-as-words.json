@@ -60,5 +60,21 @@
    "There are 4 apples."
   ],
   "answer": "There are 4 apples."
+ },
+ "warm-3": {
+  "goal": "We find: the bigger number, 10 or 6.",
+  "steps": [
+   "Line up 10 dots and 6 dots, one under the other.",
+   "Match each dot with a partner. 4 of the 10 dots have no partner.",
+   "10 is more than 6.",
+   "So 10 is bigger. Circle 10."
+  ],
+  "why": "The row with dots left over has more, so its number is bigger.",
+  "say": [
+   "Match each dot.",
+   "4 dots have no partner.",
+   "10 is bigger."
+  ],
+  "answer": "10 is bigger than 6. Circle 10."
  }
 }

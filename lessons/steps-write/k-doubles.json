@@ -45,5 +45,22 @@
    "There are 5 dots."
   ],
   "answer": "There are 5 dots."
+ },
+ "warm-2": {
+  "goal": "We decide: which number is smaller, 9 or 6.",
+  "steps": [
+   "Line up 9 dots and 6 dots, one under the other.",
+   "Match each dot with a partner.",
+   "3 of the 9 dots have no partner.",
+   "The 6 row runs out first. 6 is less than 9.",
+   "So 6 is the smaller number. Circle 6."
+  ],
+  "why": "The row that runs out first has fewer dots, so 6 is less.",
+  "say": [
+   "Match each dot.",
+   "6 runs out first.",
+   "6 is smaller than 9."
+  ],
+  "answer": "6 is smaller than 9. Circle 6."
  }
 }

@@ -13,5 +13,38 @@
    "Half of 12 is 6."
   ],
   "answer": "Half of 12 = 6."
+ },
+ "pre-1": {
+  "goal": "We find: the sign between 8 and 5.",
+  "steps": [
+   "Line up 8 dots and 5 dots, one under the other.",
+   "Match each dot with a partner. 3 of the 8 dots have no partner.",
+   "8 is more than 5.",
+   "So the open side faces 8: 8 > 5."
+  ],
+  "why": "The open side of the sign always faces the greater number.",
+  "say": [
+   "8 is more than 5.",
+   "The open side faces",
+   "the greater number, 8."
+  ],
+  "answer": "8 > 5. 8 is greater than 5."
+ },
+ "exit-1": {
+  "goal": "We find: the sign to compare angle A and angle B.",
+  "steps": [
+   "An acute angle is smaller than a right angle.",
+   "An obtuse angle is bigger than a right angle.",
+   "Angle A is acute. Angle B is obtuse. B is the bigger turn.",
+   "So A < B. The open side faces the bigger angle."
+  ],
+  "why": "Acute is smaller than a right angle and obtuse is bigger, so acute is always less.",
+  "say": [
+   "Acute is smaller than a right angle.",
+   "Obtuse is bigger.",
+   "A is less than B.",
+   "A < B."
+  ],
+  "answer": "A < B."
  }
 }

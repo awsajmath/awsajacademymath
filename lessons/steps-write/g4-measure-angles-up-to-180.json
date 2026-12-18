@@ -1,0 +1,19 @@
+{
+ "pre-1": {
+  "goal": "We find: how many degrees in a right angle.",
+  "steps": [
+   "A full turn is 360°.",
+   "A right angle is 1 of 4 equal parts of a full turn.",
+   "Share 360° into 4 equal parts: 360 ÷ 4 = 90.",
+   "So a right angle is 90°."
+  ],
+  "why": "4 right angles make a full turn, so each one is a quarter of 360°.",
+  "say": [
+   "A full turn is 360°.",
+   "4 right angles make a turn.",
+   "360 ÷ 4 = 90.",
+   "A right angle is 90°."
+  ],
+  "answer": "A right angle is 90 degrees."
+ }
+}

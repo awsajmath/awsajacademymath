@@ -206,5 +206,21 @@
    "6 balloons are left."
   ],
   "answer": "9 − 3 = 6. 6 balloons are left."
+ },
+ "warm-1": {
+  "goal": "We find: the smaller number, 16 or 13.",
+  "steps": [
+   "Line up 16 dots and 13 dots, one under the other.",
+   "Match each dot with a partner. 3 of the 16 dots have no partner.",
+   "13 is less than 16. 13 comes first when we count.",
+   "So 13 is smaller. Circle 13."
+  ],
+  "why": "The row with no dots left over has fewer, so its number is smaller.",
+  "say": [
+   "Match each dot.",
+   "16 has dots left over.",
+   "13 is smaller."
+  ],
+  "answer": "13 is smaller than 16. Circle 13."
  }
 }

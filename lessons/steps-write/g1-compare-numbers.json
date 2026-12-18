@@ -384,5 +384,22 @@
   ],
   "answer": "9 tens is the greater amount: 90 > 9.",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "pre-2": {
+  "goal": "We decide: which number is greater, 14 or 20.",
+  "steps": [
+   "Line up 14 dots and 20 dots, one under the other.",
+   "Match each dot with a partner.",
+   "6 of the 20 dots have no partner.",
+   "20 is more than 14.",
+   "So 20 is the greater number. Circle 20."
+  ],
+  "why": "The row with dots left over has more, so 20 is greater.",
+  "say": [
+   "Match each dot.",
+   "20 has dots left over.",
+   "20 is greater than 14."
+  ],
+  "answer": "20 is greater than 14. Circle 20."
  }
 }

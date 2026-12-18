@@ -144,5 +144,37 @@
   ],
   "answer": "26 < 31: 26 is less than 31.",
   "note": "The numbers are in the card's picture (A and B); the card text and key give them."
+ },
+ "youdo-0": {
+  "goal": "We find: the sign for 10 ○ 7.",
+  "steps": [
+   "Draw 10 dots in a row. Draw 7 dots under them.",
+   "Match each dot with a partner.",
+   "3 of the 10 dots have no partner.",
+   "10 is more than 7.",
+   "So the open side faces 10: 10 > 7."
+  ],
+  "why": "The row with dots left over has more, so its number is greater.",
+  "say": [
+   "3 dots have no partner.",
+   "10 is greater than 7.",
+   "10 > 7."
+  ],
+  "answer": "10 > 7"
+ },
+ "youdo-2": {
+  "goal": "We find: the sign for 15 ○ 15.",
+  "steps": [
+   "Draw 15 dots in a row. Draw 15 dots under them.",
+   "Every dot has a partner. No dots are left over.",
+   "So they are equal: 15 = 15."
+  ],
+  "why": "Every dot has a partner, so the two numbers are the same.",
+  "say": [
+   "Every dot has a partner.",
+   "15 is equal to 15.",
+   "15 = 15."
+  ],
+  "answer": "15 = 15"
  }
 }

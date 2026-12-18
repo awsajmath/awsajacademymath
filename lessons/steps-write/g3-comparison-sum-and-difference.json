@@ -1,0 +1,55 @@
+{
+ "pre-2": {
+  "goal": "We decide: is 13 greater than, less than or equal to 6.",
+  "steps": [
+   "Draw 13 dots in a row. Draw 6 dots under them.",
+   "Match each dot with a partner.",
+   "7 of the 13 dots have no partner.",
+   "13 is more than 6.",
+   "So 13 is greater than 6: 13 > 6."
+  ],
+  "why": "The row with dots left over has more, so its number is greater.",
+  "say": [
+   "7 dots have no partner.",
+   "13 is greater than 6.",
+   "13 > 6."
+  ],
+  "answer": "13 > 6 (13 is greater than 6)."
+ },
+ "wedo-1": {
+  "goal": "We find: the sign to circle for 6 ○ 13.",
+  "steps": [
+   "Team A is 6. Team C is 13.",
+   "Draw 6 dots in a row. Draw 13 dots under them.",
+   "Match each dot with a partner.",
+   "7 of the 13 dots have no partner.",
+   "13 is more than 6.",
+   "So the open side faces 13: 6 < 13."
+  ],
+  "why": "The row with dots left over has more, so its number is greater.",
+  "say": [
+   "7 dots have no partner.",
+   "6 is less than 13.",
+   "6 < 13."
+  ],
+  "answer": "6 < 13 (6 is less than 13). Circle <."
+ },
+ "youdo-4": {
+  "goal": "We find: the sign to circle for 12 ○ 8.",
+  "steps": [
+   "Apple is 12. Orange is 8.",
+   "Draw 12 dots in a row. Draw 8 dots under them.",
+   "Match each dot with a partner.",
+   "4 of the 12 dots have no partner.",
+   "12 is more than 8.",
+   "So the open side faces 12: 12 > 8."
+  ],
+  "why": "The row with dots left over has more, so its number is greater.",
+  "say": [
+   "4 dots have no partner.",
+   "12 is greater than 8.",
+   "12 > 8."
+  ],
+  "answer": "12 > 8 (12 is greater than 8). Circle >."
+ }
+}

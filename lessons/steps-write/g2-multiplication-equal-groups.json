@@ -44,5 +44,88 @@
   ],
   "answer": "10:30",
   "note": "The time is only in the card's picture; it is taken from the key and guide."
+ },
+ "ido-0": {
+  "goal": "We find: how many groups, how many in each, and how many altogether.",
+  "steps": [
+   "Count the groups: 3.",
+   "Count in 1 group: 5. Every group has 5.",
+   "Count in 5s: 5, 10, 15.",
+   "So there are 3 equal groups of 5. There are 15 altogether."
+  ],
+  "why": "Every group has 5, so we count in 5s once for each group.",
+  "say": [
+   "Every plate has 5.",
+   "3 equal groups of 5.",
+   "5, 10, 15."
+  ],
+  "answer": "There are 3 equal groups of 5. There are 15 altogether.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "ido-1": {
+  "goal": "We find: how to describe the dice, and the addition.",
+  "steps": [
+   "There are 5 dice. Each die has 4 spots.",
+   "That is 5 equal groups of 4.",
+   "Make 1 jump of 4 for each die: 4, 8, 12, 16, 20.",
+   "So 5 equal groups of 4. 4 + 4 + 4 + 4 + 4 = 20."
+  ],
+  "why": "Each die is a group of 4, so we write one 4 for each die.",
+  "say": [
+   "Each die is a group of 4.",
+   "4, 8, 12, 16, 20.",
+   "20 altogether."
+  ],
+  "answer": "There are 5 equal groups of 4. 20 altogether. 4 + 4 + 4 + 4 + 4 = 20."
+ },
+ "wedo-3": {
+  "goal": "We find: how to describe the bags, and the addition.",
+  "steps": [
+   "There are 4 bags. Each bag has 3.",
+   "That is 4 equal groups of 3.",
+   "Make 1 jump of 3 for each bag: 3, 6, 9, 12.",
+   "So 4 equal groups of 3. 3 + 3 + 3 + 3 = 12."
+  ],
+  "why": "Each bag is a group of 3, so we write one 3 for each bag.",
+  "say": [
+   "Each bag is a group of 3.",
+   "3, 6, 9, 12.",
+   "12 altogether."
+  ],
+  "answer": "There are 4 equal groups of 3. 3 + 3 + 3 + 3 = 12."
+ },
+ "youdo-0": {
+  "goal": "We find: how many equal groups, and how many in each.",
+  "steps": [
+   "Count the plates: 4.",
+   "Count in 1 plate: 3.",
+   "Check: every plate has 3.",
+   "So there are 4 equal groups of 3."
+  ],
+  "why": "Each plate is 1 group, and every plate has the same number.",
+  "say": [
+   "The plates are the groups.",
+   "Every plate has 3.",
+   "4 equal groups of 3."
+  ],
+  "answer": "There are 4 equal groups of 3.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-1": {
+  "goal": "We find: how many equal groups, and how many in each.",
+  "steps": [
+   "Count the bags: 4.",
+   "Count in 1 bag: 5.",
+   "Check: every bag has 5.",
+   "So there are 4 equal groups of 5."
+  ],
+  "why": "Each bag is 1 group, and every bag has the same number.",
+  "say": [
+   "The bags are the groups.",
+   "Every bag has 5.",
+   "4 equal groups of 5."
+  ],
+  "answer": "There are 4 equal groups of 5.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  }
 }

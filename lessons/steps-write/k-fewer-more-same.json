@@ -44,5 +44,130 @@
    "There are 5 cubes."
   ],
   "answer": "There are 5 cubes."
+ },
+ "exit-1": {
+  "goal": "We decide: do Ali and Sara have fewer, more or the same.",
+  "steps": [
+   "Draw 5 dots for Ali. Draw 5 dots under them for Sara.",
+   "Match each dot with a partner. Every dot has a partner.",
+   "So they have the same. Circle same."
+  ],
+  "why": "When every dot has a partner, the two rows are the same.",
+  "say": [
+   "Every dot has a partner.",
+   "No extra dots.",
+   "They are the same."
+  ],
+  "answer": "Ali and Sara have the same: 5 and 5. Circle same."
+ },
+ "ido-0": {
+  "goal": "We decide: does Ali have fewer or more.",
+  "steps": [
+   "Draw 5 dots for Ali. Draw 7 dots under them for Sara.",
+   "Match each dot with a partner. Sara has 2 dots with no partner.",
+   "Sara has more.",
+   "So Ali has fewer. Circle fewer."
+  ],
+  "why": "The row with dots left over has more. The other row has fewer.",
+  "say": [
+   "Sara has 2 extra.",
+   "Sara has more.",
+   "Ali has fewer."
+  ],
+  "answer": "Ali has fewer. Circle fewer."
+ },
+ "ido-1": {
+  "goal": "We decide: do Omar and Huda have fewer, more or the same.",
+  "steps": [
+   "Draw 4 dots for Omar. Draw 4 dots under them for Huda.",
+   "Match each dot with a partner. Every dot has a partner.",
+   "So they have the same. Circle same."
+  ],
+  "why": "When every dot has a partner, the two rows are the same.",
+  "say": [
+   "Every dot has a partner.",
+   "No extra dots.",
+   "They are the same."
+  ],
+  "answer": "Omar and Huda have the same: 4 and 4. Circle same."
+ },
+ "pre-2": {
+  "goal": "We find: the bigger number, 2 or 5.",
+  "steps": [
+   "Line up 2 dots and 5 dots, one under the other.",
+   "Match each dot with a partner. 3 of the 5 dots have no partner.",
+   "5 is more than 2.",
+   "So 5 is bigger. Circle 5."
+  ],
+  "why": "The row with dots left over has more, so its number is bigger.",
+  "say": [
+   "Match each dot.",
+   "3 dots have no partner.",
+   "5 is bigger."
+  ],
+  "answer": "5 is bigger than 2. Circle 5."
+ },
+ "wedo-0": {
+  "goal": "We decide: does Rami have fewer or more.",
+  "steps": [
+   "Draw 6 dots for Noor. Draw 4 dots under them for Rami.",
+   "Match each dot with a partner. Noor has 2 dots with no partner.",
+   "Noor has more.",
+   "So Rami has fewer. Circle fewer."
+  ],
+  "why": "The row with dots left over has more. The other row has fewer.",
+  "say": [
+   "Noor has 2 extra.",
+   "Noor has more.",
+   "Rami has fewer."
+  ],
+  "answer": "Rami has fewer. Circle fewer."
+ },
+ "wedo-2": {
+  "goal": "We decide: do Noor and Rami have fewer, more or the same.",
+  "steps": [
+   "Draw 3 dots for Noor. Draw 3 dots under them for Rami.",
+   "Match each dot with a partner. Every dot has a partner.",
+   "So they have the same. Circle same."
+  ],
+  "why": "When every dot has a partner, the two rows are the same.",
+  "say": [
+   "Every dot has a partner.",
+   "No extra dots.",
+   "They are the same."
+  ],
+  "answer": "Noor and Rami have the same: 3 and 3. Circle same."
+ },
+ "youdo-0": {
+  "goal": "We decide: does Sara have fewer or more.",
+  "steps": [
+   "Draw 6 dots for Ali. Draw 3 dots under them for Sara.",
+   "Match each dot with a partner. Ali has 3 dots with no partner.",
+   "Ali has more.",
+   "So Sara has fewer. Circle fewer."
+  ],
+  "why": "The row with dots left over has more. The other row has fewer.",
+  "say": [
+   "Ali has 3 extra.",
+   "Ali has more.",
+   "Sara has fewer."
+  ],
+  "answer": "Sara has fewer. Circle fewer."
+ },
+ "youdo-1": {
+  "goal": "We decide: does Mona have fewer or more.",
+  "steps": [
+   "Draw 4 dots for Mona. Draw 7 dots under them for Khalid.",
+   "Match each dot with a partner. Khalid has 3 dots with no partner.",
+   "Khalid has more.",
+   "So Mona has fewer. Circle fewer."
+  ],
+  "why": "The row with dots left over has more. The other row has fewer.",
+  "say": [
+   "Khalid has 3 extra.",
+   "Khalid has more.",
+   "Mona has fewer."
+  ],
+  "answer": "Mona has fewer. Circle fewer."
  }
 }

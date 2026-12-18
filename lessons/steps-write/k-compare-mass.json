@@ -314,5 +314,22 @@
   ],
   "answer": "The book is 4 cubes heavier: 8 − 4 = 4.",
   "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "pre-1": {
+  "goal": "We decide: which number is bigger, 5 or 8.",
+  "steps": [
+   "Line up 5 dots and 8 dots, one under the other.",
+   "Match each dot with a partner.",
+   "3 of the 8 dots have no partner.",
+   "8 is more than 5.",
+   "So 8 is the bigger number. Circle 8."
+  ],
+  "why": "The row with dots left over has more, so 8 is bigger.",
+  "say": [
+   "Match each dot.",
+   "8 has dots left over.",
+   "8 is bigger than 5."
+  ],
+  "answer": "8 is bigger than 5. Circle 8."
  }
 }

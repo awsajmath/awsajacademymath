@@ -43,5 +43,22 @@
    "10 and 9 more is 19."
   ],
   "answer": "10 and 9 more is 19."
+ },
+ "warm-1": {
+  "goal": "We decide: which number is smaller, 19 or 14.",
+  "steps": [
+   "Line up 19 dots and 14 dots, one under the other.",
+   "Match each dot with a partner.",
+   "5 of the 19 dots have no partner.",
+   "The 14 row runs out first. 14 is less than 19.",
+   "So 14 is the smaller number. Circle 14."
+  ],
+  "why": "The row that runs out first has fewer dots, so 14 is less.",
+  "say": [
+   "Match each dot.",
+   "14 runs out first.",
+   "14 is smaller than 19."
+  ],
+  "answer": "14 is smaller than 19. Circle 14."
  }
 }

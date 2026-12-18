@@ -29,5 +29,21 @@
    "2 + 2 = 4."
   ],
   "answer": "2 + 2 = 4."
+ },
+ "warm-2": {
+  "goal": "We find: the greater number, 14 or 19.",
+  "steps": [
+   "Line up 14 dots and 19 dots, one under the other.",
+   "Match each dot with a partner.",
+   "5 of the 19 dots have no partner.",
+   "So 19 is greater. Circle 19."
+  ],
+  "why": "The row with dots left over has more, so its number is greater.",
+  "say": [
+   "Match each dot.",
+   "5 dots have no partner.",
+   "19 is greater."
+  ],
+  "answer": "19 is greater. Circle 19."
  }
 }

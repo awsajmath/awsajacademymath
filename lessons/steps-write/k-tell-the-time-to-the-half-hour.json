@@ -184,5 +184,22 @@
    "Short hand between 5 and 6."
   ],
   "answer": "Long hand to 6; short hand halfway between 5 and 6."
+ },
+ "warm-2": {
+  "goal": "We decide: which number is bigger, 9 or 4.",
+  "steps": [
+   "Line up 9 dots and 4 dots, one under the other.",
+   "Match each dot with a partner.",
+   "5 of the 9 dots have no partner.",
+   "9 is more than 4.",
+   "So 9 is the bigger number. Circle 9."
+  ],
+  "why": "The row with dots left over has more, so 9 is bigger.",
+  "say": [
+   "Match each dot.",
+   "9 has dots left over.",
+   "9 is bigger than 4."
+  ],
+  "answer": "9 is bigger than 4. Circle 9."
  }
 }

@@ -332,5 +332,20 @@
    "2/5 of 30 is 12."
   ],
   "answer": "2/5 of 30 = 12."
+ },
+ "pre-0": {
+  "goal": "We find: how many right angles the rectangle has.",
+  "steps": [
+   "Put a paper corner in each corner of the rectangle.",
+   "It fits in all 4 corners. Count: 1, 2, 3, 4.",
+   "So the rectangle has 4 right angles."
+  ],
+  "why": "Every corner of a rectangle is a square corner.",
+  "say": [
+   "Check every corner.",
+   "Count: 1, 2, 3, 4.",
+   "A rectangle has 4 right angles."
+  ],
+  "answer": "4 right angles."
  }
 }

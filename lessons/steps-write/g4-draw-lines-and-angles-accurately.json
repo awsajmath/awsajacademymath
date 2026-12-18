@@ -1,0 +1,17 @@
+{
+ "pre-0": {
+  "goal": "We decide: is 100° bigger or smaller than a right angle.",
+  "steps": [
+   "A right angle is 90°.",
+   "Compare 100 with 90. 100 is more than 90.",
+   "So 100° is bigger than a right angle."
+  ],
+  "why": "A right angle is 90°, and 100 is more than 90.",
+  "say": [
+   "A right angle is 90°.",
+   "100 is more than 90.",
+   "100° is bigger."
+  ],
+  "answer": "Bigger. 100° is bigger than a right angle (90°)."
+ }
+}
