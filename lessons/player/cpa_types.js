@@ -3,7 +3,7 @@
    steps, each with its own picture. A problem no template reads keeps the lines from its Concrete/visual card.
    Look: Tim's approved /mnt/project-files/large/L6/q/steps-make-see-write.png (given numbers in colored boxes: the first
    red, the second blue; moves in gold; the answer is never shaded).
-   Types built: make-10-to-add, number-bonds, times-table-array, count-sequence, shapes-2d, fraction-of-shape, add-sub-one-place, rounding, quick-fact, time-durations, fraction-of-set, count-money, powers-of-10, number-line-position, count-objects, factors-multiples-primes, convert-units, compare-measures, tens-ones, fraction-decimal-percent, compare-multi-digit, place-value-3-4-digit, divide-by-1-digit. */
+   Types built: make-10-to-add, number-bonds, times-table-array, count-sequence, shapes-2d, fraction-of-shape, add-sub-one-place, rounding, quick-fact, time-durations, fraction-of-set, count-money, powers-of-10, number-line-position, count-objects, factors-multiples-primes, convert-units, compare-measures, tens-ones, fraction-decimal-percent, compare-multi-digit, place-value-3-4-digit, divide-by-1-digit, perimeter. */
 (function () {
   'use strict';
   if (window.AwsajCPATypes) return;
@@ -4952,6 +4952,120 @@
     }
     if (quick) return { type: 'divide-by-1-digit', make: [], see: [see[0]] };
     return { type: 'divide-by-1-digit', make, see };
+  } });
+
+  /* ---------------------------------------------------------------- perimeter: the distance around a shape (G2-G5)
+     Rectangles from the words ("A rectangle is 7 cm by 4 cm", "It is 9 m long and 6 m wide"), regular shapes ("An octagon
+     has 8 equal sides. Each side is 4 inches.", "All the sides of the square are 6 m"), the sides written as a sum
+     ("7 + 3 + 7 + 3 = cm") and the card's own picture of one shape with its sides labeled (a rectangle with 2 labels, or a
+     label on every side). Missing sides, a perimeter given to find a side, grids to count, rulers to read, mixed units,
+     claims, choices and drawing tasks are left out.
+     Make it (always open): a string laid around the edge (geostrips, one for each side), then pulled straight: the sides
+     end to end in a line with an empty box for the total. See it: the shape with every side labeled and each side its own
+     color (opposite sides of a rectangle filled in), then the sides end to end; one So line. The total is never shown. */
+  const PER_COL = ['#d62828', '#1565C0', '#2E7D32', '#EF6C00', '#6A1B9A', '#00838F', '#AD1457', '#5D4037', '#C98A00', '#455A64'];
+  const PER_U = String.raw`(cm|mm|m|km|inches|inch|in|feet|foot|ft|yards|yd)`;
+  const perU = u => ({ inch: 'inches', in: 'inches', foot: 'feet', ft: 'feet', yd: 'yards' }[u] || u);
+  // the card's picture: one shape (polygon or closed path) and its side labels "6 cm"
+  function perPicRead(el) {
+    if (!el || !el.querySelectorAll) return null;
+    const svgs = [...el.querySelectorAll('svg')].filter(x => !(x.parentElement && x.parentElement.closest && x.parentElement.closest('svg')) && !(x.closest && x.closest('.answer, .cpa-pill, .ps-layer')));
+    if (svgs.length !== 1) return null;
+    const S = svgs[0], shapes = [...S.querySelectorAll('polygon, path, rect')].filter(x => !(x.tagName.toLowerCase() === 'path' && !/z\s*$/i.test(x.getAttribute('d') || '')));
+    if (shapes.length !== 1) return null;
+    const sh = shapes[0], tag = sh.tagName.toLowerCase(); let V;
+    if (tag === 'rect') V = 4; else { const pts = (tag === 'polygon' ? sh.getAttribute('points') : sh.getAttribute('d').replace(/[MLZ]/gi, ' ')).trim().split(/[\s,]+/).filter(Boolean); V = pts.length / 2; }
+    const tx = [...S.querySelectorAll('text')].map(x => x.textContent.trim()).filter(Boolean);
+    const L = tx.map(s => new RegExp(`^(\\d+) ?${PER_U}$`).exec(s));
+    if (!tx.length || L.some(m => !m)) return null;
+    const u = perU(L[0][2]); if (L.some(m => perU(m[2]) !== u)) return null;
+    const vals = L.map(m => +m[1]);
+    if (V === 4 && vals.length === 2) {
+      // a rectangle: every corner square (axis lines only)
+      if (tag !== 'rect') { const p = (tag === 'polygon' ? sh.getAttribute('points') : sh.getAttribute('d').replace(/[MLZ]/gi, ' ')).trim().split(/[\s,]+/).map(Number), xs = new Set(), ys = new Set();
+        for (let i = 0; i < p.length; i += 2) { xs.add(Math.round(p[i])); ys.add(Math.round(p[i + 1])); } if (xs.size !== 2 || ys.size !== 2) return null; }
+      return { kind: 'rect', a: vals[0], b: vals[1], u, pic: null };
+    }
+    if (vals.length === V && V >= 3) return { kind: 'poly', sides: vals, u, pic: cmCardPic(el) };
+    return null;
+  }
+  // a rectangle a by b with all 4 sides labeled, each side its own color
+  function perRect(a, b, u, o) {
+    o = o || {}; const k = Math.min(300 / Math.max(a, b * 1.6), 34), W0 = Math.max(120, Math.min(320, a * k)), H0 = Math.max(70, Math.min(180, b * k)), X = 90, Y = 50;
+    let s = '';
+    const side = (x1, y1, x2, y2, c) => `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${c}" stroke-width="8" stroke-linecap="round"/>`;
+    s += `<rect x="${X}" y="${Y}" width="${W0}" height="${H0}" fill="#EEF4FB"/>`;
+    s += side(X, Y, X + W0, Y, PER_COL[0]) + side(X + W0, Y, X + W0, Y + H0, PER_COL[1]) + side(X + W0, Y + H0, X, Y + H0, PER_COL[2]) + side(X, Y + H0, X, Y, PER_COL[3]);
+    const lab = (x, y, v, c, anc, given) => txt(x, y, `${v} ${u}`, { size: 22, fill: c, anchor: anc, w: given ? 800 : 600 });
+    s += lab(X + W0 / 2, Y - 22, a, PER_COL[0], 'middle', true) + lab(X + W0 + 14, Y + H0 / 2, b, PER_COL[1], 'start', true);
+    if (o.all) s += lab(X + W0 / 2, Y + H0 + 28, a, PER_COL[2], 'middle') + lab(X - 14, Y + H0 / 2, b, PER_COL[3], 'end');
+    return svg(X + W0 + 120, Y + H0 + 56, s);
+  }
+  // a regular shape of n sides, each side its own color, one label on each side (o.one: one label and "all equal")
+  function perReg(n, v, u, o) {
+    o = o || {}; const R = 110, cx = 230, cy = 150, P = Array.from({ length: n }, (_, i) => { const t = -Math.PI / 2 + (i + .5) * 2 * Math.PI / n + (n % 2 ? -Math.PI / n : 0); return [cx + R * Math.cos(t), cy + R * Math.sin(t)]; });
+    let s = `<polygon points="${P.map(p => p.join(',')).join(' ')}" fill="#EEF4FB"/>`;
+    P.forEach((p, i) => { const q = P[(i + 1) % n], c = PER_COL[i % PER_COL.length], mx = (p[0] + q[0]) / 2, my = (p[1] + q[1]) / 2, dx = mx - cx, dy = my - cy, dl = Math.hypot(dx, dy);
+      s += `<line x1="${p[0]}" y1="${p[1]}" x2="${q[0]}" y2="${q[1]}" stroke="${c}" stroke-width="7" stroke-linecap="round"/>`;
+      if (!o.one || i === 0) s += txt(mx + dx / dl * 34, my + dy / dl * 26, `${v} ${u}`, { size: n > 6 ? 16 : 19, fill: c }); });
+    if (o.one) s += txt(cx, cy + 4, `${n} equal sides`, { size: 18, w: 600, fill: '#5F6B7A' });
+    return svg(460, 300, s);
+  }
+  // the sides end to end in a straight line, an empty box for the total
+  function perLine(sides, u) {
+    const tot = sides.reduce((a, b) => a + b, 0), L = 470, X = 20; let s = defs, x = X;
+    sides.forEach((v, i) => { const w = Math.max(28, L * v / tot), c = PER_COL[i % PER_COL.length];
+      s += `<line x1="${x}" y1="70" x2="${x + w}" y2="70" stroke="${c}" stroke-width="10"/><line x1="${x + w}" y1="58" x2="${x + w}" y2="82" stroke="${INK}" stroke-width="2"/>`;
+      s += txt(x + w / 2, 40, v, { size: sides.length > 8 ? 15 : 20, fill: c }); x += w; });
+    s += `<line x1="${X}" y1="58" x2="${X}" y2="82" stroke="${INK}" stroke-width="2"/>`;
+    s += `<path d="M${X} 104L${x} 104" stroke="${GOLD}" stroke-width="3" marker-end="url(#cpaAh)"/>` + `<rect x="${(X + x) / 2 - 50}" y="116" width="100" height="44" rx="6" fill="#fff" stroke="${MUTE}" stroke-width="2.4" stroke-dasharray="6 4"/>` + txt((X + x) / 2 + 70, 138, u, { size: 20, anchor: 'start', fill: '#5F6B7A' });
+    return svg(Math.max(x + 30, (X + x) / 2 + 140), 176, s);
+  }
+  const PER_N = { triangle: 3, square: 4, pentagon: 5, hexagon: 6, heptagon: 7, octagon: 8, nonagon: 9, decagon: 10 };
+  T.push({ id: 'perimeter', match(t, ctx) {
+    ctx = ctx || {};
+    const G = String(ctx.grade || (window.LESSON || {}).grade || '').toUpperCase(), L = String((window.LESSON || {}).id || '').toLowerCase().replace(/_/g, '-'), quick = ctx.mode === 'quick';
+    if (!/^G[2-5]$/.test(G)) return null;
+    let w = (ctx.el ? cmdWords(ctx.el) : t) || t;
+    w = w.replace(/^[^\w★]*/, '').replace(/^(Perimeter|Measures?|Shape)(?=[A-Z★])/, '').replace(/^[^\w]*(\d{1,2}\.\s+)?★*\s*/, '').replace(/\s+/g, ' ').trim();
+    const said = /perimeter|around|Add the sides|Add all the sides|Count every side/i.test(w);
+    if (!said && (quick || !/perimeter/.test(L))) return null;
+    if (/missing|width\?|Find the width|Find side|How wide|one side|has a perimeter of|perimeter (?:is|of) \d|True|False|Circle|Explain|Draw|Who is right|Which|right\?|Measure|ruler|1 square|squares|grid|area|Label the sides first(?!.)|\d\s*mm\b.*\bcm\b|\bcm\b.*\d\s*mm\b|fence|left\b|cost|÷|−|Use your|has sides/i.test(w)) return null;
+    let kind = null, sides = [], u = '', n = 0, a = 0, b = 0, pic = null;
+    let rm = new RegExp(`(\\d+) ?${PER_U} (?:long )?(?:by|and) (\\d+) ?${PER_U}(?: wide)?`).exec(w);
+    if (rm && !/ by /.test(rm[0]) && !/long and .* wide$/.test(rm[0])) rm = null;   // "2 m and 5 m" in a list of sides is not a rectangle
+    const lm = new RegExp(`sides are ((?:\\d+ ?${PER_U},? (?:and )?){2,}\\d+ ?${PER_U})`, 'i').exec(w);
+    const eq = new RegExp(`(?:Each side is|All (?:the )?sides(?: of the (?:square|shape))? are|with (?=\\d+ ?${PER_U} sides)|sides of) (\\d+) ?${PER_U}`, 'i').exec(w);
+    const sum = /(\d+(?:\s*\+\s*\d+){2,})\s*=/.exec(w);
+    const shapeW = /\b(triangle|square|pentagon|hexagon|heptagon|octagon|nonagon|decagon)\b/i.exec(w), nEq = /(\d+) equal sides/i.exec(w);
+    if (rm && /rectangle|garden|rug|field|mat|playground|room|park|table|sign/i.test(w) && !/(square|triangle|pentagon|hexagon|octagon)/i.test(w.replace(/rectangle/gi, ''))) {
+      if (perU(rm[2]) !== perU(rm[4])) return null; kind = 'rect'; a = +rm[1]; b = +rm[3]; u = perU(rm[2]); }
+    else if (lm) { const xs = [...lm[1].matchAll(new RegExp(`(\\d+) ?${PER_U}`, 'g'))]; if (new Set(xs.map(x => perU(x[2]))).size > 1) return null;
+      sides = xs.map(x => +x[1]); u = perU(xs[0][2]); kind = sides.every(x => x === sides[0]) ? 'reg' : 'sum'; if (kind === 'reg') n = sides.length; }
+    else if (eq) { u = perU(eq[2]); const v = +eq[1];
+      n = nEq ? +nEq[1] : shapeW ? PER_N[shapeW[1].toLowerCase()] : 0;
+      if (!n && ctx.el) { const pr = perPicRead(ctx.el); if (pr && pr.kind === 'poly') n = pr.sides.length; else { const S = ctx.el.querySelector && ctx.el.querySelector('svg polygon'); if (S) n = S.getAttribute('points').trim().split(/[\s,]+/).length / 2; } }
+      if (!n || n < 3 || n > 10) return null; kind = 'reg'; sides = Array(n).fill(v); }
+    else if (sum && said) { sides = sum[1].split('+').map(x => +x.trim()); const um = new RegExp(`=\\s*${PER_U}\\b`).exec(w.slice(sum.index)); u = um ? perU(um[1]) : (new RegExp(`\\b${PER_U}\\b`).exec(w) || [])[1] || ''; u = u ? perU(u) : '';
+      if (sides.length === 4 && sides[0] === sides[2] && sides[1] === sides[3] && sides[0] !== sides[1]) { kind = 'rect'; a = sides[0]; b = sides[1]; } else kind = sides.every(x => x === sides[0]) ? 'reg' : 'sum';
+      if (kind === 'reg') n = sides.length; }
+    else if (ctx.el) { const pr = perPicRead(ctx.el); if (!pr) return null; u = pr.u;
+      if (pr.kind === 'rect') { kind = 'rect'; a = pr.a; b = pr.b; } else { kind = 'sum'; sides = pr.sides; pic = pr.pic; } }
+    if (!kind) return null;
+    if (kind === 'rect') sides = [a, b, a, b];
+    if (sides.some(x => !(x > 0)) || sides.length > 10) return null;
+    const uw = u ? ` ${u}` : '', U = u || 'units';
+    const shapePic = o => kind === 'rect' ? () => perRect(a, b, U, o) : kind === 'reg' ? () => perReg(n, sides[0], U, o) : pic || null;
+    const dbl = kind === 'rect' && (/^G[345]$/.test(G) || /double|2 ×/i.test(w));
+    const say = kind === 'rect' ? `Opposite sides of a rectangle are equal. Label all 4 sides: ${a}, ${b}, ${a} and ${b}${uw}.`
+      : kind === 'reg' ? `All ${n} sides are ${sides[0]}${uw}. Label each side.` : `Touch each side once and say its length: ${cmdList(sides.map(String))}${uw}.`;
+    const add = kind === 'rect' ? (dbl ? `Add the sides: ${a} + ${b} + ${a} + ${b}. Or add the length and the width, then double: 2 × (${a} + ${b}).` : `Add the sides: ${a} + ${b} + ${a} + ${b}.`)
+      : kind === 'reg' ? (/^G[345]$/.test(G) ? `Add the ${n} sides, or multiply: ${n} × ${sides[0]}.` : `Add the ${n} sides: ${sides.map(String).join(' + ')}.`) : `Add the sides: ${sides.join(' + ')}.`;
+    const see = [{ text: say, pic: shapePic({ all: true }) || (() => perLine(sides, U)) }, { text: add, pic: () => perLine(sides, U) }, { text: `So write the perimeter${u ? ` in ${u}` : ''}.` }];
+    if (quick) return { type: 'perimeter', kind, make: [], see: [see[1]] };
+    const make = [{ text: kind === 'rect' || kind === 'reg' ? `Lay a geostrip along each side of the shape: ${sides.length} strips.` : 'Lay a string all the way around the edge of the shape. Start and stop at the same corner.', pic: shapePic({}) || (() => perLine(sides, U)) },
+      { text: kind === 'rect' || kind === 'reg' ? 'Take the strips off. Lay them end to end in a line. How long is the line?' : 'Pull the string straight. Lay it along a ruler. How long is it?', pic: () => perLine(sides, U) }];
+    return { type: 'perimeter', kind, make, see };
   } });
 
   function words(el) {
