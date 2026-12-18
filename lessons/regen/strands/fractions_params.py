@@ -15,8 +15,16 @@ coverage_strands.params_for reads the shared wording (op, dir ...) and the size 
     wording(type, text, answer, pic, P) -> dict of params (empty when the words say nothing)
 """
 import re
+from math import gcd
 
 CHOICES = re.compile(r"\ba\) (.+?) b\) (.+?)(?: c\) (.+?))?(?: d\) (.+?))?\s*$")
+
+
+# the types that answer with words or letters of their own (their build makes the choices): never the number choices form
+NO_CHOICES = {"fractions_equal_shape", "fractions_circleall", "fractions_shapepick", "fractions_shade", "fractions_claim"}
+
+
+ROUND5_PARAMS = {}  # round 5 types' own params readers (filled at the end of this file)
 
 
 def _pic_text(pic):
@@ -31,7 +39,7 @@ def wording(t, text, answer="", pic=(), P=None):
     import coverage_strands as cs  # noqa: E402
     Q = {}
     m = CHOICES.search(text)
-    if m:
+    if m and t not in NO_CHOICES:
         Q["form"] = "choices"
         n = sum(1 for g in m.groups() if g)
         if n == 3:
@@ -81,6 +89,10 @@ def wording(t, text, answer="", pic=(), P=None):
         if Q["ask"] != "groups" and Q["yn"] != "yesno" and Q["ask"] != "equal":
             Q.pop("yn")
         Q["key"] = None
+    if t == "fractions_claim":
+        Q.update(claim_params(text))
+    if t in ROUND5_PARAMS:
+        Q.update(ROUND5_PARAMS[t](text, answer, pic, P or {}))
     if t == "fractions_addsub" and "op" not in (P or {}):
         # the sum is in the picture ("3 1 4 − 1 1 2 =" is 3 1/4 − 1 1/2): its sign, mixed numbers and denominators
         f = re.match(r"^(?:(\d+) )?(\d+) (\d+) ([+−]) (?:(\d+) )?(\d+) (\d+) =", _pic_text(pic))
@@ -117,3 +129,755 @@ def wording(t, text, answer="", pic=(), P=None):
             else:
                 Q.update(order="kx", kind="mixed")
     return Q
+
+
+# ---------------------------------------------------------------- round 5 (18 Dec): fractions_claim (Tiny says ...)
+# The claim sentences the type makes, each with its kind; the lesson's own sentence gives the kind and its tier (Same).
+_F5 = r"(?:\d+ )?\d+/\d+"
+_D5 = r"\d[\d,]*\.\d+|\d[\d,]*"
+CLAIM_SENTS = [
+    ("fracof", r"(?:Half|A quarter|\d+/\d+) of \d+ (?:is|=) \d+"),
+    ("unit", r"\d+/\d+ is a unit fraction"),
+    ("whole", r"(?:\d+/\d+|\d+ (?:halves|thirds|quarters|fifths|sixths)) is (?:less than|equal to|more than) 1 whole"),
+    ("cmpfrac", r"\d+/\d+ (?:is (?:greater|less) than|[<>]) \d+/\d+"),
+    ("cmpdec", r"\d+\.\d+ (?:is (?:greater|less) than|[<>]) \d+\.\d+"),
+    ("next", r"After \d+\.\d+ comes \d+\.\d+|\d+\.\d+, \d+\.\d+, \d+\.\d+"),
+    ("round", r"\d+\.\d+ rounds (?:down |up )?to \d+(?:\.\d+)?(?: to 1 decimal place| to the nearest tenth)?|\d+\.\d+ rounded to the nearest whole number is \d+"),
+    ("fracdec", r"\d+/\d+ = 0\.\d+"),
+    ("pvw", r"\d ones, \d tenths and \d thousandths? is \d+\.\d+|\d ones and \d (?:tenths|hundredths) is \d+\.\d+|\d+ thousandths (?:is|as) 0\.\d+"),
+    ("equiv", r"\d+/\d+ (?:=|is equal to|is equivalent to) \d+/\d+"),
+    ("mixsum", _F5 + r" [+−] " + _F5 + r" = (?:" + _F5 + r"|\d+)|\d+ \d+/\d+ × \d+ = \d+ \d+/\d+"),
+    ("decsum", r"0\.\d \+ 0\.\d = [\d.]+|\d\.\d − \d\.\d\d = [\d.]+|\d+\.\d × \d = [\d,.]+|\d ÷ 0\.\d = [\d.]+"),
+]
+CLAIM_SENT_RX = "(?:" + "|".join("(?:" + rx + ")" for k, rx in CLAIM_SENTS) + ")"
+CLAIM_LEAD = r"(?:(?:Tiny|[A-Z][a-z]+) (?:says|counts|writes)(?::|,)? “?|True or false\? )"
+CLAIM_TAIL = r"(?:,? because [^|]*?|\. [A-Z][^|]*?)?\.?”?\.?"
+CLAIM_ASK = (r"(?: (?:Is \w+ (?:right|correct|finished)\?|Is the answer finished\?|Circle (?:True or False|Yes or No|yes or no|Agree or Disagree)\.|"
+             r"Do you agree\?|True or false\?|Explain(?: why)?\.|Write the next number\.))+")
+CLAIM_PATTERN = "^" + CLAIM_LEAD + "(" + CLAIM_SENT_RX + ")" + CLAIM_TAIL + CLAIM_ASK + r" \| (?:True False|Yes No|Agree Disagree)\b(?!.*(?:True False|Yes No).*(?:True False|Yes No))"
+
+
+def _q(s):
+    from fractions import Fraction
+    s = s.replace(",", "")
+    m = re.match(r"^(\d+) (\d+)/(\d+)$", s)
+    if m:
+        return Fraction(int(m.group(1)) * int(m.group(3)) + int(m.group(2)), int(m.group(3)))
+    return Fraction(s) if "/" in s else Fraction(s)
+
+
+def claim_params(text):
+    """kind, tier, ask, who, exp, sym, eq, form of a lesson's claim ("Tiny says 4 2/9 + 5/9 = 7/9. Is Tiny right?"); {} when
+    the sentence is not one the type makes"""
+    m = re.match(CLAIM_PATTERN, text)
+    if not m:
+        return {}
+    s = m.group(1)
+    s = re.sub(r"^(\d+) thousandths as ", r"\1 thousandths is ", s)
+    kind = next(k for k, rx in CLAIM_SENTS if re.fullmatch(rx, s))
+    Q = {"kind": kind}
+    head = text.split(" | ")[0]
+    Q["ask"] = "finished" if "finished" in head else "tf" if re.search(r"True or False|True or false", head) else "agree" if re.search(r"agree", head, re.I) else "yesno"
+    if kind == "mixsum" and Q["ask"] == "finished":
+        Q["kind"] = kind = "finished"
+    if head.startswith("True or false?"):
+        Q["who"] = "none"
+    if "Explain" in head:
+        Q["exp"] = 1
+    if re.search(r" [<>] ", s):
+        Q["sym"] = 1
+    if kind == "next" and "," in s:
+        Q["form"] = "count"
+    t = 0
+    if kind == "fracof":
+        f = re.match(r"(Half|A quarter|(\d+)/(\d+)) of (\d+) (is|=)", s)
+        if f.group(5) == "=":
+            Q["eq"] = 1
+        t = 0 if f.group(1) == "Half" else 1 if f.group(1) == "A quarter" else 2 if f.group(2) == "1" else 4 if int(f.group(4)) > 60 else 3
+    elif kind == "unit":
+        d = int(re.match(r"\d+/(\d+)", s).group(1))
+        t = 0 if d <= 4 else 1 if d <= 10 else 2
+    elif kind == "whole":
+        f = re.match(r"(\d+)/(\d+)", s)
+        t = 0 if not f else 2 if int(f.group(1)) > int(f.group(2)) else 1
+    elif kind == "cmpfrac":
+        a, b = re.findall(r"(\d+)/(\d+)", s)
+        ds = {int(a[1]), int(b[1])}
+        t = 0 if a[1] == b[1] else 1 if a[0] == b[0] == "1" else 2 if a[0] == b[0] else 4 if ds == {10, 100} else 5 if ds == {100, 1000} else 3
+    elif kind == "cmpdec":
+        dps = [len(x) for x in re.findall(r"\.(\d+)", s)]
+        mx, mix = max(dps), len(set(dps)) > 1
+        t = 0 if mx == 1 else 1 if mx == 2 else 3 if mix else 2
+    elif kind == "next":
+        x = re.findall(r"\d+\.\d+", s)[-2]
+        dp = len(x.split(".")[1])
+        t = (0 if dp == 1 else 2) + (1 if int(x.split(".")[0]) > 0 or x.endswith(".99") else 0)
+    elif kind == "round":
+        x, y = re.findall(r"\d+(?:\.\d+)?", s)[:2]
+        frm = len(x.split(".")[1])
+        to = 1 if re.search(r"decimal place|tenth", s) or "." in y else 0
+        nd = int(x.replace(".", "")[-1]) if frm - to == 1 else int(x.split(".")[1][to])
+        if to == 1:
+            t = 5 if x.split(".")[1][0] == "9" and int(x[-1]) >= 5 else 4
+        elif frm == 2:
+            t = 3
+        else:
+            t = 1 if nd == 5 else 2 if float(x) >= 10 else 0
+    elif kind == "fracdec":
+        d = int(re.match(r"\d+/(\d+)", s).group(1))
+        t = 0 if d == 10 else 1 if d == 100 else 2 if d <= 5 else 3
+    elif kind == "pvw":
+        t = 2 if "thousandth" in s and "ones" in s else 3 if "thousandths" in s else 0 if "tenths" in s else 1
+    elif kind == "equiv":
+        a, b = re.findall(r"(\d+)/(\d+)", s)
+        t = 0 if a[0] == "1" else 2 if int(a[1]) > int(b[1]) else 1
+    elif kind in ("mixsum", "finished"):
+        f = re.match("(" + _F5 + ") ([+−×]) (" + _F5 + r"|\d+) =", s)
+        A, op, B = f.group(1), f.group(2), f.group(3)
+        da, db = int(A.split("/")[1]), int(B.split("/")[1]) if "/" in B else 0
+        ma, mb = " " in A, " " in B
+        if kind == "finished":
+            t = 2 if op == "×" else 0 if da == db else 1 if (da % db == 0 or db % da == 0) else 3
+        else:
+            t = 0 if not ma and not mb and da == db else 1 if ma and not mb and op == "+" else 2 if ma and not mb else 3 if not ma and not mb else 4
+    elif kind == "decsum":
+        t = "+−×÷".index(re.search(r" ([+−×÷]) ", s).group(1))
+    Q["tier"] = t
+    Q["key"] = None
+    return Q
+
+
+# ---------------------------------------------------------------- round 5: the other types' rules and params
+ROUND5_RULES = []
+ROUND5_SKIP = []
+
+
+# ---------------------------------------------------------------- round 5b: circle the shape (fractions_shapepick)
+SHAPEPICK_ASK = {"with equal parts": "equal", "that shows one half": "half", "that show one half": "half", "with half shaded": "half",
+                 "with 1 quarter shaded": "quarter", "with 1 equal part shaded": "unit", "that shows three quarters": "threeq",
+                 "that show three quarters": "threeq"}
+SHAPEPICK_PATTERN = (r"^(?:\| )?Circle (all )?the (shape|square)(s?) (with equal parts|with \d equal parts|that shows? one half|with half shaded"
+                     r"|with 1 quarter shaded|with 1 equal part shaded|that shows? three quarters)\.(?: ?\|.*| \[PIC\].*)?$")
+
+
+def shapepick_params(text, answer, pic, P):
+    m = re.match(SHAPEPICK_PATTERN, text)
+    if not m:
+        return {}
+    words, Q = m.group(4), {"key": None}
+    n = re.match(r"with (\d) equal parts", words)
+    Q["ask"] = "nparts" if n else SHAPEPICK_ASK[words]
+    if n:
+        Q["n"] = int(n.group(1))
+    if m.group(2) == "square":
+        Q["noun"] = "square"
+    if m.group(1) or m.group(3):
+        Q["all"] = 1
+        if words not in ("with equal parts",) and not n:
+            Q["words"] = words.replace("shows", "show")
+        Q["tier"] = 1 if re.search(r"\bA B C D\b", text) else 0
+    else:
+        if words != "with equal parts" and not n:
+            Q["words"] = words
+        Q["tier"] = 0 if re.search(r"\[PIC\] A B$", text) or P.get("grade") == "K" else 1
+    return Q
+
+
+# ---------------------------------------------------------------- round 5c: shade it (fractions_shade)
+SHADE_WORDS = {"one half": 0, "half": 0, "1 quarter": 1, "one quarter": 1, "three quarters": 2}
+SHADE_PATTERN = (r"^(?:(Color|Shade) (one half|half|1 quarter|three quarters|\d+/\d+|\d+ tenths) of (?:the|each) (square|circle|rectangle|bar|shape|hundred square)\.(?: Write the fraction\.)?"
+                 r"|Color 1 quarter\. Write the fraction\."
+                 r"|Split the (square|circle|rectangle|bar) (?:in half|into (\d) equal parts)\. Shade 1 part\. Write the fraction\."
+                 r"|Shade (\d+) tenths\. Write the decimal\."
+                 r"|Shade the hundred square to show 0\.\d\d\."
+                 r"|Shade the bottom bar to show the same amount\.)(?: ?\|.*)?$")
+
+
+def shade_params(text, answer, pic, P):
+    m = re.match(SHADE_PATTERN, text)
+    if not m:
+        return {}
+    Q = {"key": None}
+    if text.startswith("Split"):
+        d = int(m.group(5) or 2)
+        Q.update(form="split", tier={2: 0, 3: 1, 4: 2}.get(d, 3))
+        if m.group(4) == "rectangle":
+            Q["bar"] = "rectangle"
+    elif text.startswith("Color 1 quarter. Write"):
+        Q.update(form="write", tier=1)
+    elif m.group(6):
+        Q.update(form="dec", tier=0)
+    elif text.startswith("Shade the hundred square"):
+        Q.update(form="color", fw="dec", tier=1)
+    elif text.startswith("Shade the bottom bar"):
+        Q.update(form="same", tier=1)
+    else:
+        verb, what, noun = m.group(1), m.group(2), m.group(3)
+        Q["form"] = "write" if "Write the fraction" in text else "color"
+        if verb == "Shade":
+            Q["verb"] = "Shade"
+        if noun == "rectangle":
+            Q["bar"] = "rectangle"
+        if what in SHADE_WORDS:
+            Q.update(fw="words", tier=SHADE_WORDS[what])
+            Q["form"] = "write" if Q["form"] == "write" else "color"
+        elif "tenths" in what:
+            Q.update(fw="tenths", tier=0)
+        else:
+            d = int(what.split("/")[1])
+            Q.update(fw="digits", tier=0 if d <= 5 else 1 if d <= 8 else 2 if d <= 12 else 3)
+    return Q
+
+
+ROUND5_PARAMS.update(fractions_shapepick=shapepick_params, fractions_shade=shade_params)
+ROUND5_RULES += [
+    {"type": "fractions_shapepick", "grades": "K G1 G2 G3", "note": "round 5: circle the shape (all the shapes) with equal parts, one half, 1 quarter",
+     "pattern": SHAPEPICK_PATTERN},
+    {"type": "fractions_shade", "grades": "G1 G2 G3 G4", "note": "round 5: color a fraction of a shape; split it; shade tenths or hundredths",
+     "pattern": SHADE_PATTERN},
+]
+
+
+# ---------------------------------------------------------------- round 5d: circle all (fractions_circleall)
+_N5 = r"\d+(?:\.\d+)?"
+CIRCLEALL_PATTERN = (r"^(?:\| )?(?:"
+                     r"Circle all the numbers between " + _N5 + r" and " + _N5 + r"\."
+                     r"|Circle all the numbers (?:greater|less) than \d+\.\d+\."
+                     r"|Circle all the numbers that round to " + _N5 + r"\."
+                     r"|Circle all (?:the numbers equal to|that are equal to) \d+\.\d+\.(?= \|.*\d\.\d)"
+                     r"|Circle all (?:the numbers with|that have) \d (?:tenths|hundredths|thousandths)\."
+                     r"|Circle the fractions equivalent to \d+/\d+\."
+                     r"|Circle (?:all )?the (?:unit|non-unit|improper) fractions\."
+                     r"|Circle the (?:unit fraction|mixed number|improper fraction)\. \d+(?: \d+)?(?:/| )\d+ \d+(?: \d+)?(?:/| )\d+"
+                     r"|Circle the fraction in its simplest form\."
+                     r"|Circle all the (?:sums that equal|pairs that make|additions that make|calculations with the answer) " + _N5 + r"\."
+                     r"|Circle all the sums that are more than 1\."
+                     r"|Circle the 2 bonds that make 1 whole\."
+                     r"|Circle all that are equal to (?:\d tenths|\d+/\d+)\."
+                     r"|Circle all the ways to show \d tenths\."
+                     r"|Circle all that equal \d+\.\d+\.(?= \|.*÷)"
+                     r"|Circle all the ones that are 1 whole\."
+                     r"|Circle the (?:greater|smaller) (?:number|fraction)\. " + _N5 + r"(?:/\d+)? " + _N5 + r"(?:/\d+)?$"
+                     r"|Circle the one equal to \d+\.\d+\."
+                     r"|Which (?:number|fraction) is (?:the )?(?:greater|smaller|greatest|smallest)\? Circle it\.(?= \| (?:a\) )?\d+\.\d+ )"
+                     r"|Which number is (?:greater|less) than \d+\.\d+\? Circle it\."
+                     r"|Which number has \d (?:in the )?(?:tenths|hundredths|thousandths)\? Circle (?:it|the answer)\."
+                     r"|Which are equal to \d\.\d+\? Circle all that apply\."
+                     r"|Which numbers round to \d+(?:\.\d)?\?(?: Round to the nearest whole number\.)? Circle all that apply\."
+                     r")(?: ?\|.*| .*)?$")
+
+
+def _which_to_circle(t):
+    """a lesson's "Which ...? Circle it." as the "Circle ..." sentence it asks"""
+    for rx, rep in ((r"^Which (number|fraction) is (?:the )?(greater|smaller|greatest|smallest)\? Circle it\.", r"Circle the \2 \1."),
+                    (r"^Which number is (greater|less) than (\S+)\? Circle it\.", r"Circle the number \1 than \2."),
+                    (r"^Which number has (\d) (?:in the )?(tenths|hundredths|thousandths)\? Circle (?:it|the answer)\.", r"Circle the number with \1 \2."),
+                    (r"^Which are equal to (\S+)\? Circle all that apply\.", r"Circle all that are equal to \1."),
+                    (r"^Which numbers round to (\S+)\?(?: Round to the nearest whole number\.)? Circle all that apply\.", r"Circle all the numbers that round to \1.")):
+        u = re.sub(rx, rep, t)
+        if u != t:
+            return u
+    return None
+
+
+def _dps(s):
+    return max([len(m) for m in re.findall(r"\d\.(\d+)", s)] or [0])
+
+
+def circleall_params(text, answer, pic, P):
+    t = re.sub(r"^\| ", "", text)
+    if not re.match(CIRCLEALL_PATTERN, text):
+        return {}
+    head, _, tail = t.partition("|")
+    if not tail:  # a prerequisite row: the items follow the sentence
+        m = re.match(r"^(.*?\.)\s*(.*)$", t)
+        head, tail = m.group(1), m.group(2)
+    head, mx, Q = head.strip(), _dps(tail), {"key": None}
+    w = _which_to_circle(head)
+    if w:
+        Q = {"key": None, "ask": "which"}
+        m = re.match(r"Circle the (greater|smaller|greatest|smallest) (number|fraction)\.", w)
+        if m:
+            n = len(re.findall(r"\d+\.\d+", tail))
+            return dict(Q, kind="max" if m.group(1).startswith("great") else "min", one=1,
+                        tier=2 if n > 2 else 1 if len({len(x) for x in re.findall(r"\.(\d+)", tail)}) > 1 else 0)
+        m = re.match(r"Circle the number (greater|less) than (\S+)\.", w)
+        if m:
+            Q.update(kind="greater", one=1, tier=2 if _dps(m.group(2)) >= 2 else 1 if mx >= 2 else 0)
+            if m.group(1) == "less":
+                Q["rel"] = "less"
+            return Q
+        m = re.match(r"Circle the number with \d (tenths|hundredths|thousandths)\.", w)
+        if m:
+            return dict(Q, kind="digit", one=1, tier=["tenths", "hundredths", "thousandths"].index(m.group(1)))
+        m = re.match(r"Circle all that are equal to (\S+)\.", w)
+        if m:
+            return dict(Q, kind="same", tform="dec", tier=1 if _dps(m.group(1)) >= 2 else 0)
+        m = re.match(r"Circle all the numbers that round to (\S+)\.", w)
+        if m:
+            return dict(Q, kind="roundto", tier=2 if "." in m.group(1) else 1 if mx >= 2 else 0)
+    m = re.match(r"Circle all the numbers between (\S+) and (\S+)\.", head)
+    if m:
+        return dict(Q, kind="between", tier=2 if m.group(1).endswith(".5") else 1 if mx >= 2 else 0)
+    m = re.match(r"Circle all the numbers (greater|less) than (\S+)\.", head)
+    if m:
+        Q.update(kind="greater", tier=2 if _dps(m.group(2)) >= 2 else 1 if mx >= 2 else 0)
+        if m.group(1) == "less":
+            Q["rel"] = "less"
+        return Q
+    m = re.match(r"Circle all the numbers that round to (\S+)\.", head)
+    if m:
+        return dict(Q, kind="roundto", tier=2 if "." in m.group(1) else 1 if mx >= 2 else 0)
+    m = re.match(r"Circle all (the numbers equal to|that are equal to) (\d+\.\d+)\.", head)
+    if m:
+        words = 1 if re.search(r"tenths|hundredths", tail) else 0
+        return dict(Q, kind="eqdec", tier=2 if _dps(m.group(2)) >= 2 else words)
+    m = re.match(r"Circle all (the numbers with|that have) \d (tenths|hundredths|thousandths)\.", head)
+    if m:
+        Q.update(kind="digit", tier=["tenths", "hundredths", "thousandths"].index(m.group(2)))
+        if m.group(1) == "that have":
+            Q["lead"] = "Circle all that have {x}."
+        return Q
+    m = re.match(r"Circle the fractions equivalent to (\d+)/(\d+)\.", head)
+    if m:
+        a, b = int(m.group(1)), int(m.group(2))
+        return dict(Q, kind="equiv", tier=0 if a == 1 else 2 if gcd(a, b) > 1 else 1)
+    m = re.match(r"Circle (all )?the (unit|non-unit|improper) fractions\.", head)
+    if m:
+        return dict(Q, kind="ftype", what=m.group(2).replace("-", ""), tier=0 if P.get("grade") in ("G1", "G2") else 1)
+    m = re.match(r"Circle the (unit fraction|mixed number|improper fraction)\.", head)
+    if m:
+        ds = [int(x) for x in re.findall(r"(?:/| )(\d+)(?= |$)", tail)] or [4]
+        return dict(Q, kind="ftype", what=m.group(1).split()[0], one=1, tier=0 if max(ds) <= 4 else 1)
+    if head.startswith("Circle the fraction in its simplest form"):
+        ds = [int(x) for x in re.findall(r"/(\d+)", tail)] or [12]
+        return dict(Q, kind="ftype", what="simplest", one=1, tier=0 if max(ds) <= 6 else 1 if max(ds) <= 10 else 2)
+    m = re.match(r"Circle all the (sums that equal|pairs that make|additions that make|calculations with the answer) (\S+)\.", head)
+    if m:
+        x = float(m.group(2))
+        Q.update(kind="sum", tier=2 if x >= 2 else 1 if mx >= 2 else 0)
+        if m.group(1) == "pairs that make":
+            Q["bond"] = 1
+        if m.group(1) == "additions that make":
+            Q["lead"] = "Circle all the additions that make {x}."
+        if m.group(1) == "calculations with the answer":
+            Q["op"] = "−" if "−" in tail else "+"
+        return Q
+    if head.startswith("Circle all the sums that are more than 1"):
+        return dict(Q, kind="sum", rel="gt", tier=1 if mx >= 2 else 0)
+    if head.startswith("Circle the 2 bonds that make 1 whole"):
+        return dict(Q, kind="sum", bond=1, lead="Circle the 2 bonds that make {x}.", tier=1 if mx >= 2 else 0)
+    m = re.match(r"Circle all (?:that are equal to|the ways to show) (.+)\.", head)
+    if m:
+        x = m.group(1)
+        Q.update(kind="same", tform="words" if "tenths" in x else "frac", tier=0 if re.search(r"tenths|/10$", x) else 1 if re.search(r"/100$", x) else 2)
+        if head.startswith("Circle all the ways"):
+            Q["lead"] = "Circle all the ways to show {x}."
+        return Q
+    m = re.match(r"Circle all that equal (\d+\.\d+)\.", head)
+    if m:
+        return dict(Q, kind="divten", tier=2 if _dps(m.group(1)) >= 2 else 1 if float(m.group(1)) >= 1 else 0)
+    if head.startswith("Circle all the ones that are 1 whole"):
+        return dict(Q, kind="whole", tier=2 if re.search(r"fifth|sixth|eighth", tail) else 1 if "third" in tail else 0)
+    m = re.match(r"Circle the (greater|smaller) (number|fraction)\.", head)
+    if m:
+        Q.update(kind="max" if m.group(1) == "greater" else "min", one=1)
+        if m.group(2) == "fraction":
+            ds = re.findall(r"/(\d+)", tail)
+            Q.update(vals="frac", tier=1 if len(set(ds)) > 1 else 0)
+        else:
+            Q["tier"] = 1 if len({len(x) for x in re.findall(r"\.(\d+)", tail)}) > 1 else 0
+        return Q
+    if head.startswith("Circle the one equal to"):
+        return dict(Q, kind="eqdec", one=1, lead="Circle the one equal to {x}.", tier=0)
+    return {}
+
+
+ROUND5_PARAMS["fractions_circleall"] = circleall_params
+ROUND5_RULES.append({"type": "fractions_circleall", "grades": "G1 G2 G3 G4 G5", "note": "round 5: circle all (or the one): numbers between, greater, round to, equal, equivalent, sums",
+                     "pattern": CIRCLEALL_PATTERN})
+
+
+# ---------------------------------------------------------------- round 5e: scaling (fractions_scale), 5f: rows and columns (fractions_grid)
+SCALE_PATTERN = (r"^(?:\| )?(?:Circle\. Is (\S+) × \d+ greater or less than \d+\?|Circle\. Is (\d+/\d+) greater or less than 1\?"
+                 r"|Compare\.(?: Do not multiply\.)? Circle >, (\S+) × \d+ ○ \d+ < > =|Circle the product that is greater than \d+\.)(?: ?\|.*| .*)?$")
+
+
+def _sc_tier(f):
+    if "/" not in f:
+        return 0
+    n, d = (int(x) for x in f.split("/"))
+    return 1 if n == 1 else 2 if n < d else 3
+
+
+def scale_params(text, answer, pic, P):
+    m = re.match(SCALE_PATTERN, text)
+    if not m:
+        return {}
+    if m.group(1):
+        return {"key": None, "form": "gl", "tier": _sc_tier(m.group(1))}
+    if m.group(2):
+        return {"key": None, "form": "one", "tier": _sc_tier(m.group(2)) - 1}
+    if m.group(3):
+        return {"key": None, "form": "cmp", "tier": _sc_tier(m.group(3))}
+    return {"key": None, "form": "prod", "tier": 1 if re.search(r"\d/\d+ ×", text) else 0}
+
+
+GRID_PATTERN = (r"^(?:\| )?(?:Count the rows\. Count the squares in one row\. Count all the squares\."
+                r"|1\. Draw lines to make (\d) rows and (\d) columns\. 2\. Count the squares\."
+                r"|1\. Draw the lines (?:across|down) to make \d (?:rows|columns)\. 2\. Count the squares\."
+                r"|Are these same-size squares\? Circle\.|Count the squares\. \[PIC\])(?: ?\|.*)?$")
+
+
+def grid_params(text, answer, pic, P):
+    m = re.match(GRID_PATTERN, text)
+    if not m:
+        return {}
+    t, Q = re.sub(r"^\| ", "", text), {"key": None, "tier": 1}
+    if m.group(1):
+        n = int(m.group(1)) * int(m.group(2))
+        return dict(Q, form="draw", tier=0 if n <= 6 else 1 if n <= 12 else 2)
+    d = re.match(r"1\. Draw the lines (across|down)", t)
+    if d:
+        return dict(Q, form="draw", part=d.group(1))
+    if t.startswith("Are these"):
+        return dict(Q, form="same")
+    if t.startswith("Count the squares"):
+        return dict(Q, form="all")
+    return dict(Q, form="count")
+
+
+ROUND5_PARAMS.update(fractions_scale=scale_params, fractions_grid=grid_params)
+ROUND5_RULES += [
+    {"type": "fractions_scale", "grades": "G5", "note": "round 5: multiplication as scaling: greater or less, compare without multiplying", "pattern": SCALE_PATTERN},
+    {"type": "fractions_grid", "grades": "G2", "note": "round 5: rows and columns of same-size squares: count, draw, same size", "pattern": GRID_PATTERN},
+]
+
+
+# ---------------------------------------------------------------- round 6 (r3, 18 Dec): fraction and decimal word problems
+# fractions_story (fractions.js ROUND 6): the lesson's story gives the kind (params.kind) and its tier (Same), from its own
+# numbers, as the solver (strands/fractions6_test.js) ranks a story. One step only: two-step stories, two questions, three
+# amounts and "explain" stories are left out. Picture stories (G5 Multi-step problems: the story is in the picture) read the
+# picture's stacked numbers ("1 1 2" is 1 1/2). The area of a labeled rectangle is params.form 'pic'.
+ROUND6_RULES = []
+_FX = r"(\d+ \d+/\d+|\d+/\d+)"
+_DX = r"(\d[\d,]*\.\d+)"
+_NAME = r"[A-Z][a-z]+"
+
+
+def _q(s):
+    from fractions import Fraction
+    m = re.match(r"^(\d+) (\d+)/(\d+)$", s)
+    if m:
+        return Fraction(int(m.group(1)) * int(m.group(3)) + int(m.group(2)), int(m.group(3)))
+    return Fraction(s.replace(",", ""))
+
+
+def _parts(s):
+    m = re.match(r"^(?:(\d+) )?(\d+)/(\d+)$", s)
+    return int(m.group(1) or 0), int(m.group(2)), int(m.group(3))
+
+
+def _stacked(pt):
+    """the picture's stacked numbers as fractions: '1 1 2 km' -> '1 1/2 km', '3 4 km' -> '3/4 km'"""
+    pt = re.sub(r"(?<![\d/])(\d+) (\d+) (\d+)(?![\d/])", r"\1 \2/\3", pt)
+    return re.sub(r"(?<![\d/])(\d+) (\d+)(?![\d/])", r"\1/\2", pt)
+
+
+_ADDRANK = {"same0": 0, "same1": 1, "same2": 2, "related0": 3, "related1": 4, "any0": 5, "related2": 6, "any2": 7}
+
+
+def _rel(a, b):
+    return "same" if a == b else "related" if max(a, b) % min(a, b) == 0 else "any"
+
+
+def _two(fr):
+    (w1, n1, d1), (w2, n2, d2) = _parts(fr[0]), _parts(fr[1])
+    mix = (1 if w1 else 0) + (1 if w2 else 0)
+    return _ADDRANK.get(_rel(d1, d2) + str(mix), 5 if _rel(d1, d2) == "any" else 4)
+
+
+def _area_rank(x, y):
+    (w1, n1, d1), (w2, n2, d2) = _parts(x), _parts(y)
+    mx = (1 if w1 else 0) + (1 if w2 else 0)
+    if mx:
+        return 2 + mx
+    u = (1 if n1 == 1 else 0) + (1 if n2 == 1 else 0)
+    return 0 if u == 2 else 1 if u == 1 else 2
+
+
+def _dp(s):
+    return len(s.split(".")[1]) if "." in s else 0
+
+
+# (kind, grades, pattern on the words) ; the tier comes from story_params below
+STORY_PATTERNS = [
+    ("add", "G4 G5", r"^%s eats %s of a bar\. %s eats %s of a bar\. Find how much they eat in all\." % (_NAME, _FX, _NAME, _FX)),
+    ("add", "G4 G5", r"^A jug has %s (?:liter|l|L)\. %s adds %s (?:liter|l|L)\. Find the total\." % (_FX, _NAME, _FX)),
+    ("add", "G4 G5", r"^%s (?:walks|runs) %s km(?: to school)?\. Then (?:%s|he|she) (?:walks|runs) %s km(?: more| to the park)?\. Find (?:how far %s (?:walks|runs)|the total distance)\." % (_NAME, _FX, _NAME, _FX, _NAME)),
+    ("add", "G4 G5", r"^A red ribbon is %s m\. A blue ribbon is %s m\. Find the total length\." % (_FX, _FX)),
+    ("add", "G4 G5", r"^%s reads %s of a book on Monday\. %s reads %s on Tuesday\. Find how much %s reads in all\." % (_NAME, _FX, _NAME, _FX, _NAME)),
+    ("add", "G4 G5", r"^%s drinks %s l of milk and %s l of water\. Find how much she drinks in all\." % (_NAME, _FX, _FX)),
+    ("sub", "G4 G5", r"^%s has %s liters of juice\. %s pours out %s liters\. Find how much juice is left\." % (_NAME, _FX, _NAME, _FX)),
+    ("sub", "G4 G5", r"^A (?:bag|jug) has %s (?:kg|l|liter) of (?:rice|juice|dog food)\. (?:%s|The dog) (?:uses|pours out|eats|drinks) %s (?:kg|l|liter)\. Find how much is left\." % (_FX, _NAME, _FX)),
+    ("sub", "G4 G5", r"^%s has %s bags of sugar\. %s uses %s of a bag\. Find how much is left\." % (_NAME, _FX, _NAME, _FX)),
+    ("diff", "G4 G5", r"^%s walks %s km to school\. %s walks %s km\. How much further does %s walk\?" % (_NAME, _FX, _NAME, _FX, _NAME)),
+    ("diff", "G4 G5", r"^A plant is %s in tall\. Another plant is %s in tall\. Find how much taller the first plant is\." % (_FX, _FX)),
+    ("diff", "G4 G5", r"^%s has %s kg of potatoes and %s kg of carrots\. Find how much heavier the potatoes are\." % (_NAME, _FX, _FX)),
+    ("of", "G4 G5", r"^A class has (\d+) students\. (\d+/\d+) of them walk to school\. How many (?:students )?walk\?"),
+    ("of", "G4 G5", r"^A water bottle holds ([\d,]+) ml\. %s drinks (\d+/\d+) of it\. How much does she drink\?" % _NAME),
+    ("ofleft", "G4 G5", r"^%s has QR ([\d,]+)\. (?:%s|He|She) spends (\d+/\d+) of it(?: on books)?\. How much money does %s have left\?" % (_NAME, _NAME, r"(?:%s|he|she)" % _NAME)),
+    ("ofleft", "G4 G5", r"^([\d,]+) people go on a school trip\. (\d+/\d+) of the people are students\. The rest are adults\. How many adults go on the trip\?"),
+    ("whole", "G1 G4 G5", r"^%s has a ribbon\. (\d+/\d+) of the ribbon is (\d+) cm\. Find the length of the ribbon\." % _NAME),
+    ("whole", "G1 G4 G5", r"^%s runs (\d+) m\. That is (\d+/\d+) of the race\. Find the length of the race\." % _NAME),
+    ("whole", "G1 G4 G5", r"^%s has run (\d+/\d+) of a race\. She has run ([\d,]+) m\. How long is the race\?" % _NAME),
+    ("whole", "G1 G4 G5", r"^(1/\d+) of the people in a town voted\. ([\d,]+) people voted\. Find how many people are in the town\."),
+    ("times", "G4 G5", r"^%s drinks (\d+/\d+) of a jug each day\. He drinks for (\d+) days\. How much does he drink\?" % _NAME),
+    ("times", "G4 G5", r"^%s uses (\d+/\d+) of a cup of rice for 1 pot\. She makes (\d+) pots\. How many cups of rice does she use\? Write a mixed number\." % _NAME),
+    ("times", "G4 G5", r"^%s has (\d+) bottles of juice\. Each bottle has (1/\d+) liter\. How many liters altogether\? Write a mixed number\." % _NAME),
+    ("times", "G4 G5", r"^A ribbon is (\d+ \d+/\d+) m long\. %s needs (\d+) ribbons\. Find how many meters of ribbon %s needs\." % (_NAME, _NAME)),
+    ("divunit", "G5", r"^(?:There are|%s has) (\d+) (?:cups of rice|m|liters of juice|m of rope)(?: long)?\. Each (?:person eats|piece is|cup holds|bowl gets) (1/\d+) (?:cup|m|liter)(?: long)?\. Find the number of (?:people|pieces|cups|bowls)\." % _NAME),
+    ("divunit", "G5", r"^A ribbon is (\d+) m long\. Each piece is (1/\d+) m long\. Find the number of pieces\."),
+    ("fdiv", "G5", r"^%s has (\d+/\d+) of a (?:pizza|cake)\. (?:He|She) (?:cuts it into|shares it equally with) (\d+) (?:equal pieces|children)\. (?:What fraction|Find the fraction)" % _NAME),
+    ("fdiv", "G5", r"^(\d+/\d+) of a pizza is shared equally by (\d+) children\. Find the fraction of the pizza each child gets\."),
+    ("area", "G5", r"^A (?:tile|mat|card|rectangle) is %s m long and %s m wide\. Find (?:its area|the area)\." % (_FX, _FX)),
+    ("recipe", "G5", r"^(?:Rice: (\d+ \d+/\d+) cups\. %s makes (1/2) of the recipe\. How much rice does he need\?|A recipe needs (\d+ \d+/\d+) cups of flour\. %s makes (1/2) of the recipe\. How much flour does she need\?)" % (_NAME, _NAME)),
+    ("who", "G4 G5", r"^%s takes (\d+/\d+) of the marbles\. %s takes (\d+/\d+) of the marbles\. Who has more marbles\?" % (_NAME, _NAME)),
+    ("who", "G4 G5", r"^%s has (\d+ \d+/\d+) bottles of juice\. %s has (\d+ \d+/\d+) bottles\. Who has more juice\?" % (_NAME, _NAME)),
+    ("who", "G4 G5", r"^%s (?:eats|runs|drinks) (\d+/\d+) of (?:a cake|a km|a bottle of water)\. %s (?:eats|runs|drinks) (\d+/\d+) of (?:the same size cake|a km|the same size bottle)\. Who (?:eats more|runs farther|drinks more)\?" % (_NAME, _NAME)),
+    ("dadd", "G3 G4 G5", r"^%s runs (0\.\d) km\. Then she runs (0\.\d) km more\. How far does she run\?" % _NAME),
+    ("dadd", "G3 G4 G5", r"^A book costs QR (\d+\.\d\d)\. A game costs QR (\d+\.\d\d)\. Find the total cost\."),
+    ("dadd", "G3 G4 G5", r"^A bus drives (\d+\.\d+) km\. Then it drives (\d+\.\d+) km\. Find the total distance\."),
+    ("dsub", "G3 G4 G5", r"^%s has QR (1|\d+\.\d\d)\. (?:%s|She|He) (?:spends|buys a pen for) QR (\d+\.\d\d)\. How much (?:money )?is left\?" % (_NAME, _NAME)),
+    ("dsub", "G3 G4 G5", r"^A ribbon is (1) m long\. One piece is (0\.\d+) m\. How long is the rest\?"),
+    ("dsub", "G3 G4 G5", r"^A (?:plank|bottle) (?:is|holds) (\d+\.\d) (?:m long|L of water)\. (?:A worker|%s) (?:cuts off|drinks) (\d+\.\d+) (?:m|L)\. How (?:long is the plank now|much water is left)\?" % _NAME),
+    ("dmul", "G5", r"^%s runs (\d+\.\d+) km every day for (\d) days\. How far does %s run in all\?" % (_NAME, _NAME)),
+    ("dmul", "G5", r"^A (?:banana|cake) has a mass of (\d+\.\d+) kg\. What is the mass of (\d) (?:bananas|cakes)\?"),
+    ("dmul", "G5", r"^A bottle of milk costs QR (\d+\.\d\d)\. How much do (\d) bottles cost\?"),
+    ("ddiv", "G5", r"^%s helped wash the car (\d) times\. %s earned QR (\d+\.\d\d) and got the same amount each time\." % (_NAME, _NAME)),
+    ("ddiv", "G5", r"^%s saved the same amount each week for (\d) weeks\. %s saved QR (\d+\.\d\d) in all\." % (_NAME, _NAME)),
+    ("ddiv", "G5", r"^(\d) rods have a total length of (\d+\.\d+) m\. How long is one rod\?"),
+    ("ddiv", "G5", r"^A plank is (\d+\.\d+) m long\. It is cut into (\d) equal pieces\. How long is each piece\?"),
+    ("dround", "G3 G4", r"^A (?:pen|book|scarf) costs QR (\d+\.\d\d)\. Round it to the nearest riyal\."),
+    ("dround", "G3 G4", r"^%s's bag of rice weighs (\d+\.\d\d) kg\. Round it to 1 decimal place\." % _NAME),
+]
+# picture stories (G5 Multi-step problems): (kind, words, picture)
+STORY_PICS = [
+    ("add", r"^How (?:much does %s drink|far does %s walk) in all\? \|" % (_NAME, _NAME), r"^%s (?:drinks|walks) \d+ \d+(?: \d+)? (?:cup|km)[^.]*\. (?:Then )?%s (?:drinks|walks) \d+ \d+(?: \d+)? (?:cup|km)[^.]*\.$" % (_NAME, _NAME)),
+    ("diff", r"^How much taller is the (?:first plant|sunflower)\? \|", r"^(?:Plant A|A sunflower) is \d+ \d+ \d+ (?:inches|feet) tall\. (?:Plant B|A rose) is \d+ \d+ \d+ (?:inches|feet) tall\.$"),
+    ("diff", r"^How much more water than milk does %s drink\? \|" % _NAME, r"^Milk: \d+ \d+ cup\. Water: \d+ \d+ cup\.$"),
+    ("times", r"^How many tins does the dog eat in (\d+) weeks\? \|", r"^A dog eats \d+ \d+ \d+ tins of food a week\.$"),
+    ("area", r"^Find the area of the rectangle\. \| m²", r"^\d+ \d+ m \d+ \d+ m$"),
+]
+
+
+def story_params(text, answer, pic, P):
+    words = text.split(" | ")[0]
+    for kind, grades, pat in STORY_PATTERNS:
+        if re.match(pat, words):
+            Q = dict(_story_tier(kind, words), kind=kind, key=None)
+            if kind == "add" and _within1(words, answer):
+                Q["w1"] = 1
+            return Q
+    pt = _pic_text(pic)
+    for kind, wpat, ppat in STORY_PICS:
+        if re.match(wpat, text) and re.match(ppat, pt):
+            Q = dict(_story_tier(kind, _stacked(pt) + " " + words), kind=kind, key=None)
+            if kind == "area":
+                Q["form"] = "pic"
+            return Q
+    return {}
+
+
+def _within1(words, answer):
+    # two proper fractions and a proper-fraction answer: the lesson adds within 1, so the sums stay under 1
+    fr = re.findall(r"\d+ \d+/\d+|\d+/\d+", words)
+    last = re.findall(r"\d+ \d+/\d+|\d+/\d+", str(answer or "").split("=")[-1])
+    if len(fr) < 2 or not last or any(" " in x for x in fr[:2] + last[-1:]):
+        return False
+    n, d = map(int, last[-1].split("/"))
+    return n < d
+
+
+def _story_tier(kind, s):
+    fr = re.findall(r"\d+ \d+/\d+|\d+/\d+", s)
+    nums = [x for x in re.findall(r"\d[\d,]*\.\d+|\d[\d,]*", re.sub(r"\d+ \d+/\d+|\d+/\d+", " ", s))]
+    if kind in ("add", "sub", "diff"):
+        return {"tier": _two(fr[:2])}
+    if kind in ("of", "ofleft"):
+        w, n, d = _parts(fr[0])
+        N = int(nums[0].replace(",", ""))
+        return {"tier": (0 if N <= 20 else 1) if n == 1 else (2 if N <= 60 else 3 if N <= 200 else 4)}
+    if kind == "whole":
+        w, n, d = _parts(fr[0])
+        p = int(nums[0].replace(",", ""))
+        if n == 1:
+            return {"tier": 2 if p > 10 else 0 if d == 2 else 1}
+        return {"tier": 4 if p * d // n > 100 else 3}
+    if kind == "times":
+        w, n, d = _parts(fr[0])
+        k = int(nums[0])
+        return {"tier": 3 if w else 2 if n > 1 else 1 if k >= 6 else 0}
+    if kind == "divunit":
+        n, d = int(nums[0]), _parts(fr[0])[2]
+        return {"tier": 2 if n > 6 or d > 6 else 1 if n > 3 or d > 4 else 0}
+    if kind == "fdiv":
+        w, a, b = _parts(fr[0])
+        k = int(nums[0])
+        return {"tier": 0 if a % k == 0 else 1 if a == 1 else 3 if b >= 7 or k >= 5 else 2}
+    if kind == "area":
+        return {"tier": _area_rank(fr[0], fr[1])}
+    if kind == "recipe":
+        big, f = (fr[0], fr[1])
+        w, n, d = _parts(f)
+        return {"tier": (0 if (n, d) == (1, 2) else 2 if n == 1 else 3) + (1 if _parts(big)[0] and (n, d) == (1, 2) else 0)}
+    if kind == "who":
+        (w1, n1, d1), (w2, n2, d2) = _parts(fr[0]), _parts(fr[1])
+        return {"tier": 4 if w1 or w2 else 0 if d1 == d2 else 1 if n1 == n2 else 2 if _rel(d1, d2) == "related" else 3}
+    ds = re.findall(r"\d[\d,]*\.\d+|\d+", s)
+    if kind == "dadd":
+        a, b = _dp(ds[0]), _dp(ds[1])
+        return {"tier": 0 if a == b == 1 else 1 if a == b == 2 else 2}
+    if kind == "dsub":
+        x, y = ds[0], ds[1]
+        return {"tier": (0 if _dp(y) == 2 else 1) if x == "1" else 2 if _dp(x) == 2 else 3}
+    if kind == "dmul":
+        x = [v for v in ds if "." in v][0]
+        return {"tier": 0 if _dp(x) == 1 else 1 if float(x) < 1 else 2}
+    if kind == "ddiv":
+        from fractions import Fraction
+        x = [v for v in ds if "." in v][0]
+        k = [v for v in ds if "." not in v][0]
+        a = Fraction(x) / int(k)
+        return {"tier": 0 if (a * 10).denominator == 1 else 1 if a < 1 else 2}
+    if kind == "dround":
+        x = [v for v in ds if "." in v][0]
+        return {"tier": 2 if "decimal place" in s else 0 if x.endswith("0") else 1}
+    return {}
+
+
+ROUND5_PARAMS["fractions_story"] = story_params
+NO_CHOICES.add("fractions_story")
+for _k in dict.fromkeys(k for k, g, p in STORY_PATTERNS):
+    ROUND6_RULES.append({"type": "fractions_story", "grades": next(g for k, g, p in STORY_PATTERNS if k == _k), "note": "round 6: word problem (" + _k + ")",
+                         "pattern": "|".join("(?:" + p + ")" for k, g, p in STORY_PATTERNS if k == _k)})
+for _k, _w, _p in STORY_PICS:
+    ROUND6_RULES.append({"type": "fractions_story", "grades": "G5", "note": "round 6: picture word problem (" + _k + ")", "pattern": _w, "pic": _p})
+
+
+# ---------------------------------------------------------------- round 7 (r3, 18 Dec): decimal and fraction frames
+# fractions_frames (fractions.js ROUND 7): params.form and its tier from the lesson's own numbers (fractions written 3/4 or
+# stacked "3 4" in the lesson text). Two-part problems ("Then write it in words") are left out.
+_ST = r"(\d+)(?:/| )(\d+)"
+FRAME_PATTERNS = [
+    ("fdec", "G4 G5", r"^Complete\. \| %s = (10|100) =$" % _ST),
+    ("fdec", "G4 G5", r"^Write (\d+)/(\d+) as (?:tenths|hundredths) and as a decimal\. \| \d+/\d+ = (10|100) =$"),
+    ("fdec", "G4 G5", r"^8 does not go into 100\. Make the denominator 1,000\. \| %s = (1,000) =$" % _ST),
+    ("part", "G3 G4", r"^(?:Partition(?: \d+/\d+(?: into tenths and hundredths)?)?\.|\d+ hundredths is \d tenths and \d hundredths\. Complete\.) \| %s = 10 \+ 100(?: \+ 1000)?$" % _ST),
+    ("partalt", "G3 G4", r"^Partition (\d+)/(\d+) another way\. Complete\. \| \d+/\d+ = \d/10 \+ \d/100 \+ 1000$"),
+    ("partalt", "G3 G4", r"^Partition (0\.\d+) another way\. Complete\. \| 0\.\d+ = 0\.\d \+ 0\.0\d \+$"),
+    ("sumdec", "G4 G5", r"^Write the sum as a decimal\. \| (\d+ \d+(?: \+ \d+ \d+)+) =$"),
+    ("expand", "G4 G5", r"^Complete the expanded form of (\d+\.\d+)\. \| \d+\.\d+ = \d+ × 1 \+ × 1/10 \+ × 1/100(?: \+ × 1/1000)?$"),
+    ("expand", "G4 G5", r"^Write (\d+\.\d+) in expanded form with fractions\. \| \d+ × 1 \+ × 1/10 \+ × 1/100(?: \+ × 1/1000)?$"),
+    ("toword", "G5", r"^Write (0\.\d+) in word form\. \| (?:tenths|hundredths|thousandths)$"),
+    ("fromword", "G5", r"^Write the number: [a-z]+ and [a-z -]+ (tenths|hundredths|thousandths)\. \|$"),
+    ("pvnum", "G3 G4 G5", r"^Write the number: (\d [a-z]+(?:, \d [a-z]+)+)\. \|$"),
+    ("pvnum", "G3 G4 G5", r"^\| (\d ones, \d tenths and \d hundredths)\. Write the number\.$"),
+    ("th", "G3 G4", r"^Complete\. \| %s = (10|100|1000) %s = (10|100|1000)$" % (_ST, _ST)),
+    ("th", "G3 G4", r"^\| Complete\. (1)/(10) = (100)$"),
+    ("conv", "G3 G4 G5", r"^Write each (fraction|decimal|number) as a (decimal|fraction)\. \| ((?:(?:\d+ \d+|0\.\d+|\d+ (?:tenths|hundredths)) = ?)+)$"),
+    ("conv", "G3 G4 G5", r"^Write as a fraction\. \| ((?:\d+ hundredths = ?)+)$"),
+    ("conv", "G3 G4 G5", r"^Write (?:the mixed number|\d+ \d+/100) as a decimal\. \| (\d+ \d+(?:/| )(?:10|100)) =$"),
+    ("digpick", "G5", r"^Which number has an? \d worth (10 times|1/10 of) the \d in \d+\.\d+\? Circle it\. \| (.+)$"),
+]
+
+
+def frames_params(text, answer, pic, P):
+    for form, grades, pat in FRAME_PATTERNS:
+        m = re.match(pat, text)
+        if m:
+            Q = dict(_frame_tier(form, text, m), form=form, key=None)
+            return Q
+    return {}
+
+
+def _frame_tier(form, text, m):
+    if form == "fdec":
+        d, to = int(m.group(2)), int(m.group(3).replace(",", ""))
+        Q = {"tier": 0 if to == 10 else 3 if to == 1000 else 1 if d <= 5 else 2}
+        if text.startswith("Write"):
+            Q["ask"] = "write"
+        if text.startswith("8 does"):
+            Q["ask"] = "make"
+        return Q
+    if form == "part":
+        n, den = m.group(1), int(m.group(2))
+        return {"tier": 0 if den == 100 else 2 if "0" in n else 1}
+    if form == "partalt":
+        if "." in m.group(1):
+            return {"tier": 1 if len(m.group(1)) == 5 else 0, "dec": 1}
+        return {"tier": 0 if m.group(2) == "100" else 1}
+    if form == "sumdec":
+        dens = [len(t.split()[1]) - 1 for t in m.group(1).split(" + ")]
+        return {"tier": 2 if any(d != i + 1 for i, d in enumerate(dens)) else 1 if len(dens) == 3 else 0}
+    if form == "expand":
+        dg = m.group(1).split(".")[1]
+        Q = {"tier": 0 if len(dg) == 2 else 2 if "0" in dg else 1}
+        if text.startswith("Write"):
+            Q["ask"] = "write"
+        return Q
+    if form == "toword":
+        return {"tier": len(m.group(1).split(".")[1]) - 1}
+    if form == "fromword":
+        return {"tier": {"tenths": 0, "hundredths": 1, "thousandths": 2}[m.group(1)]}
+    if form == "pvnum":
+        s = m.group(1)
+        return {"tier": (3 if "thousandth" in s else 2) if "tens" in s else 1 if re.search(r"\b0 ", s) else 0}
+    if form == "th":
+        if text.startswith("| "):
+            return {"tier": 0, "rows": 1}
+        return {"tier": 1 if "1000" in (m.group(3), m.group(6)) else 0}
+    if form == "conv":
+        g = m.groups()
+        if text.startswith("Write as a fraction"):
+            return {"kind": "w2f", "tier": 1, "rows": len(re.findall(r"=", g[0]))}
+        if text.startswith("Write the mixed") or re.match(r"^Write \d", text):
+            return {"kind": "f2d", "tier": 3, "rows": 1}
+        rows = re.findall(r"(\d+ \d+|0\.\d+|\d+ (?:tenths|hundredths)) =", g[2])
+        kind = {"fraction": "f2d", "decimal": "d2f", "number": "w2d"}[g[0]]
+        ks = []
+        for x in rows:
+            if x.startswith("0."):
+                ks.append(len(x) - 2)
+            elif x.endswith("ths"):
+                ks.append(1 if "tenth" in x else 2)
+            else:
+                ks.append(len(x.split()[1]) - 1)
+        return {"kind": kind, "tier": max(ks) - 1, "rows": len(rows)}
+    if form == "digpick":
+        n = len(re.findall(r"\d[\d,]*\.\d+", m.group(2)))
+        return {"tier": 1 if m.group(1) == "10 times" else 2, "nch": 4 if n >= 4 else 2}
+    return {}
+
+
+ROUND5_PARAMS["fractions_frames"] = frames_params
+NO_CHOICES.add("fractions_frames")
+for _k in dict.fromkeys(k for k, g, p in FRAME_PATTERNS):
+    ROUND6_RULES.append({"type": "fractions_frames", "grades": next(g for k, g, p in FRAME_PATTERNS if k == _k), "note": "round 6: frame (" + _k + ")",
+                         "pattern": "|".join("(?:" + p + ")" for k, g, p in FRAME_PATTERNS if k == _k)})
+
+
+# fractions_dec_shift with an exponent (G5 Powers of 10: "Draw the arrows. Find 380 ÷ 10².")
+SHIFT_EXP_PATTERN = r"^Draw the arrows\.(?: Find)? (\d+) (÷|×) 10([¹²³])(?:\.| = \?) \| \d+ [÷×] 10[¹²³] =$"
+
+
+def shift_exp_params(text, answer, pic, P):
+    m = re.match(SHIFT_EXP_PATTERN, text)
+    if not m:
+        return {}
+    a, p = m.group(1), "¹²³".index(m.group(3)) + 1
+    return {"exp": 1, "op": m.group(2), "power": p, "key": None, "tier": min(len(a), 3) - 1 if m.group(2) == "÷" else 0}
+
+
+ROUND5_PARAMS["fractions_dec_shift"] = shift_exp_params
+ROUND6_RULES.append({"type": "fractions_dec_shift", "grades": "G5", "note": "round 6: × or ÷ by a power of 10 with an exponent", "pattern": SHIFT_EXP_PATTERN})

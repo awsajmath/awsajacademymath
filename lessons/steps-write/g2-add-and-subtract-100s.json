@@ -154,21 +154,21 @@
   "note": "Card text shows only the instruction; the whole 872 and part 572 come from the guide."
  },
  "youdo-6": {
-  "goal": "We find: how many Tommy added.",
+  "goal": "We find: how many Tamim added.",
   "steps": [
-   "Eva: 731 − 300. 7 hundreds − 3 hundreds = 4 hundreds.",
-   "Eva finishes at 431.",
-   "Tommy finishes at 431 too. 231 + ? = 431.",
+   "Eman: 731 − 300. 7 hundreds − 3 hundreds = 4 hundreds.",
+   "Eman finishes at 431.",
+   "Tamim finishes at 431 too. 231 + ? = 431.",
    "The hundreds go from 2 to 4. That is 2 hundreds.",
-   "So 231 + 200 = 431. Tommy added 200."
+   "So 231 + 200 = 431. Tamim added 200."
   ],
-  "why": "Only the hundreds changed, from 2 to 4, so Tommy added 200.",
+  "why": "Only the hundreds changed, from 2 to 4, so Tamim added 200.",
   "say": [
    "731 − 300 = 431.",
    "231 + 200 = 431.",
-   "Tommy added 200."
+   "Tamim added 200."
   ],
-  "answer": "Tommy added 200."
+  "answer": "Tamim added 200."
  },
  "exit-0": {
   "goal": "We find: 462 + 300 and 845 − 800.",

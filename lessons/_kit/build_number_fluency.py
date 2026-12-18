@@ -5,6 +5,8 @@ each fact tagged with its skill, plus the lesson -> level map) and writes small 
 
   lessons/player/fluency/<grade>.json   levels (name, skills, facts), skills (name, strand, facts), lesson levels
   lessons/player/fluency/index.json     every grade's skills and levels, names only (for By strand / By grade)
+  home/nf_index.json                    the few built lessons WITHOUT a fluency level (the lesson rows' Fluency chip
+                                        shows on every other lesson; a short list keeps the site pages light)
 
 No new math: every fact, answer and picture comes from the ladder files, which are checked by the warm-up audits.
 Run from the repo root:  python3 lessons/_kit/build_number_fluency.py
@@ -100,6 +102,20 @@ def main():
                               'skills': [[s['id'], s['name'], s['strand'], s['levels'], len(s['facts'])] for s in out['skills']]}
         print(g, len(levels), 'levels', len(out['skills']), 'skills', sum(len(s['facts']) for s in out['skills']), 'facts')
     json.dump(index, open(os.path.join(OUT, 'index.json'), 'w'), ensure_ascii=False, separators=(',', ':'))
+    write_home_list()
+
+
+def write_home_list():
+    # the lesson rows (index.html MA_ROW_BTNS, lessons/intervention/pathway.js) show a "Fluency · 2 min" chip on lessons with a level
+    have = set()
+    for g in GRADES:
+        have.update(json.load(open(os.path.join(OUT, g + '.json')))['lessons'])
+    L = os.path.join(ROOT, 'lessons')
+    built = sorted(d for d in os.listdir(L) if re.match(r'^(pk|k|g[1-5])-', d) and os.path.isfile(os.path.join(L, d, 'index.html')))
+    none = [d for d in built if d not in have]
+    out = {'about': 'Built lessons with no Number Fluency level (no Fluency chip on their row). Rebuild: python3 lessons/_kit/build_number_fluency.py', 'none': none}
+    json.dump(out, open(os.path.join(ROOT, 'home', 'nf_index.json'), 'w'), ensure_ascii=False, separators=(',', ':'))
+    print('home/nf_index.json:', len(built), 'built lessons,', len(none), 'without a level')
 
 
 if __name__ == '__main__':

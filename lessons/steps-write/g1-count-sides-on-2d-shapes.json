@@ -33,7 +33,7 @@
   "note": "Answer key is blank; answer (5 sides, pentagon) taken from the guide."
  },
  "exit-1": {
-  "goal": "We decide: is Kim right that it is a square?",
+  "goal": "We decide: is Khadija right that it is a square?",
   "steps": [
    "Put a dot at one corner. Mark each side as you count.",
    "Count: 6 sides.",
@@ -141,7 +141,7 @@
   "answer": "No, Majid is not right: it has 6 sides."
  },
  "wedo-3": {
-  "goal": "We decide: is Kim right that it is a square?",
+  "goal": "We decide: is Khadija right that it is a square?",
   "steps": [
    "Put a dot at one corner.",
    "Mark and count each side: 5.",

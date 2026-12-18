@@ -349,7 +349,7 @@
   "answer": "There are 9 teams."
  },
  "exit-0": {
-  "goal": "We find: Esther shares 21 balloons into 3 bags. How many in each bag?",
+  "goal": "We find: Ebtisam shares 21 balloons into 3 bags. How many in each bag?",
   "steps": [
    "21 balloons. 3 bags.",
    "Deal 1 balloon to each bag, round and round.",

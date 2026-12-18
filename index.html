@@ -952,6 +952,9 @@ const MA_ROW_BTNS = [
   ["sheet", "PDF", "play", cl => cl.path + "#sheet", "The student sheet PDF, in the lesson (Tim 16 Dec: green PDF button)"],
   ["open", "Slides", "play", cl => cl.path + "#slides", "The lesson slides, with pens, tools and teacher notes", true],
   ["print", "Print", "print", cl => cl.path + "#print", "Print: tick the parts you want, then print or save as PDF"],
+  // the daily Number Fluency chip (approved mockup number-fluency/phase3-mockups/ideas/5-daily-chip): opens the lesson with the
+  // Number Fluency panel on This lesson's mix (?nf=1, lessons/player/numfluency.js); lessons without a level: home/nf_index.json
+  ["nf", "Fluency · 2 min", "zap", cl => cl.path + "?nf=1#slides", "Number Fluency: a 2 minute class round of this lesson's facts (This lesson's mix)"],
   ["group", "Group", "group", cl => cl.path + "group.html", "Group view: one page for the adult leading one group"],
   ["hw", "HW", "sheet", null, "Homework: this lesson's homework paper, in the player"],
   // Tim 17 Dec: the answer key (lessons/player/sheetkey.js): the sheet with answers in red, then Extra Practice and HW keys
@@ -980,6 +983,17 @@ function MaHwBtn({ path }) {
 // Extra Practice (Tim 15 Dec): the lesson's extra.pdf (home/xp_index.json lists the lessons that have one)
 let MA_XP = null;
 function maXp() { if (!MA_XP) MA_XP = fetch("home/xp_index.json").then(r => (r.ok ? r.json() : {})).then(d => new Set(d.xp || [])).catch(() => new Set()); return MA_XP; }
+// the Fluency chip (MA_ROW_BTNS "nf"): on every lesson but the few in home/nf_index.json (built lessons with no fluency level)
+let MA_NF = null;
+function maNf() { if (!MA_NF) MA_NF = fetch("home/nf_index.json").then(r => (r.ok ? r.json() : {})).then(d => new Set(d.none || [])).catch(() => new Set()); return MA_NF; }
+const MA_NF_SVG = '<path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"/>';
+function MaNfBtn({ cl, label, href, title }) {
+  const sl = maSlugOf(cl), [off, setOff] = React.useState(false);
+  React.useEffect(() => { let ok = true; maNf().then(x => { if (ok) setOff(x.has(sl)); }); return () => { ok = false; }; }, [sl]);
+  if (off) return null;
+  return React.createElement("a", { className: "ll-b ll-nf", href: href(cl), target: "_blank", rel: "noreferrer", "data-nf-lesson": cl.path, title },
+    React.createElement("svg", { viewBox: "0 0 24 24", width: 16, height: 16, "aria-hidden": "true", fill: "currentColor", style: { flex: "none" }, dangerouslySetInnerHTML: { __html: MA_NF_SVG } }), label);
+}
 function MaXpBtn({ path }) {
   const sl = String(path).replace(/\/$/, "").split("/").pop(), [on, setOn] = React.useState(undefined);
   React.useEffect(() => { let ok = true; maXp().then(x => { if (ok) setOn(x.has(sl)); }); return () => { ok = false; }; }, [sl]);
@@ -1114,6 +1128,7 @@ function maRowBtns(cl, only) {
   const h = React.createElement;
   return MA_ROW_BTNS.filter(x => !only || only.includes(x[0])).map(([k, label, icon, href, title, pri]) => ((k === "sheet" || k === "key") && !cl.sheet) ? null : k === "hw"
     ? h(React.Fragment, { key: k }, h(MaHwBtn, { path: cl.path }), h(MaXpBtn, { path: cl.path }))
+    : k === "nf" ? h(MaNfBtn, { key: k, cl, label, href, title })
     : h("a", { key: k, className: "ll-b" + (pri ? " pri" : "") + (k === "sheet" ? " ll-pdf" : k === "key" ? " ll-akey" : ""), href: href(cl), target: "_blank", rel: "noreferrer", ["data-" + (k === "group" ? "group-view" : k + "-lesson")]: cl.path, title }, h(MaIc, { n: icon, s: 18 }), label));
 }
 // one More resources panel open at a time, site wide

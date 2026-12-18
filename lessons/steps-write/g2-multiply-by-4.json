@@ -241,22 +241,22 @@
   "answer": "The doubles are 22 and 44, and 11 × 4 = 44."
  },
  "youdo-4": {
-  "goal": "We decide: Ron says to multiply by 4, double, then double again. Is Ron correct? Try 5 × 4.",
+  "goal": "We decide: Rashid says to multiply by 4, double, then double again. Is Rashid correct? Try 5 × 4.",
   "steps": [
    "Double 5: 5 + 5 = 10.",
    "Double again: 10 + 10 = 20.",
    "Check 5 × 4. Count in 4s, 5 times: 4, 8, 12, 16, 20.",
    "Both ways give 20.",
-   "So Yes, Ron is correct. 5 → 10 → 20, and 5 × 4 = 20."
+   "So Yes, Rashid is correct. 5 → 10 → 20, and 5 × 4 = 20."
   ],
   "why": "Double, then double again is × 2 × 2, which is × 4.",
   "say": [
    "Double, then double again.",
    "5, 10, 20.",
    "5 × 4 = 20.",
-   "Ron is correct."
+   "Rashid is correct."
   ],
-  "answer": "Yes, Ron is correct, because 5 × 4 = 20."
+  "answer": "Yes, Rashid is correct, because 5 × 4 = 20."
  },
  "youdo-5": {
   "goal": "We decide: Ms Huda needs 30 liters. Are 7 bottles of 4 liters enough?",

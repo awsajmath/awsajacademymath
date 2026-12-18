@@ -326,7 +326,7 @@
  "youdo-7": {
   "goal": "We find: how many pairs?",
   "steps": [
-   "We know: Jo has 10 grapes. Mo has 6 grapes.",
+   "We know: Joud has 10 grapes. Mo has 6 grapes.",
    "Put them all together: 10 + 6 = 16.",
    "A pair is 2. Make groups of 2.",
    "Count up in 2s to 16: 2, 4, 6, 8, 10, 12, 14, 16.",

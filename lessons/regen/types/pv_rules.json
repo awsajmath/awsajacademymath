@@ -748,6 +748,89 @@
     ],
     "k": "n"
    }
+  },
+  {
+   "type": "tensones",
+   "match": "^\\|? ?Write the number\\.(?: \\|)?(?: \\[PIC\\])*\\s*$",
+   "grades": "K G1",
+   "answer": "^\\s*(1[0-5])\\s*$",
+   "params": {
+    "tier": 0
+   },
+   "nparam": "n",
+   "note": "regen-80 (CPV): K and G1 picture wordings"
+  },
+  {
+   "type": "tensones",
+   "match": "^\\|? ?Write the number\\.(?: \\|)?(?: \\[PIC\\])*\\s*$",
+   "grades": "K G1",
+   "answer": "^\\s*(1[6-9]|20)\\s*$",
+   "params": {
+    "tier": 1
+   },
+   "nparam": "n",
+   "note": "regen-80 (CPV): K and G1 picture wordings"
+  },
+  {
+   "type": "tensones",
+   "match": "^\\|? ?Write the number\\.(?: \\|)?(?: \\[PIC\\])*\\s*$",
+   "grades": "K G1",
+   "answer": "^\\s*[2-9]\\d\\s*$",
+   "number": "\\|\\s*(\\d+)\\s*$",
+   "note": "regen-80 (CPV): K and G1 picture wordings"
+  },
+  {
+   "type": "pv_frames",
+   "match": "^How many tens\\? What number\\? \\| (?:\\d+ full ten frames\\. )?(?:\\d+ )?tens =\\s*$",
+   "grades": "K G1",
+   "params": {
+    "ask": "both",
+    "model": "frames"
+   },
+   "note": "regen-80 (CPV): K and G1 picture wordings"
+  },
+  {
+   "type": "pv_frames",
+   "match": "^\\d+ full ten frames\\. How many tens\\? What number\\? \\| There are tens\\. This is equal to \\.\\s*$",
+   "grades": "K G1",
+   "params": {
+    "ask": "both",
+    "model": "frames",
+    "q": "there"
+   },
+   "note": "regen-80 (CPV): K and G1 picture wordings"
+  },
+  {
+   "type": "pv_frames",
+   "match": "^How many tens\\? What number\\? \\| There are tens\\. This is equal to \\.\\s*$",
+   "grades": "K G1",
+   "params": {
+    "ask": "both",
+    "model": "rods",
+    "q": "there"
+   },
+   "note": "regen-80 (CPV): K and G1 picture wordings"
+  },
+  {
+   "type": "pv_frames",
+   "match": "^How many tens\\? \\| tens\\s*$",
+   "grades": "K G1",
+   "params": {
+    "ask": "tens",
+    "model": "rods"
+   },
+   "note": "regen-80 (CPV): K and G1 picture wordings"
+  },
+  {
+   "type": "pv_units",
+   "match": "^\\|? ?How many tens make 1 hundred\\?(?: \\|)?(?: tens)?(?: \\[PIC\\])?\\s*$",
+   "grades": "G2 G3 G4 G5",
+   "params": {
+    "ask": "in",
+    "u": 10
+   },
+   "nparam": "n",
+   "note": "regen-80 (CPV): K and G1 picture wordings"
   }
  ]
 }

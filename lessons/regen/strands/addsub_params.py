@@ -213,6 +213,14 @@ def wording(t, text, answer="", svg=""):
         P.update(tiny_params(text))
     elif t == "addsub_digits":
         P.update(digits_params(text, answer, svg))
+    elif t == "addsub_fill":
+        P.update(fill_params(text))
+    elif t == "addsub_xone":
+        P.update(xone_params(text))
+    elif t == "addsub_wp2":
+        P.update(wp2_params(text, answer))
+    elif t == "addsub_circleall":
+        P.update(circleall_params(text, answer))
     elif t == "addsub_kparts":
         P.update(kparts_params(text, svg))
         m = re.search(r"whole is (\d+)|(\d+) is the whole", answer)
@@ -228,7 +236,40 @@ def tiny_params(text):
     P, first = {}, _first(text)
     body = text.split(" | ", 1)[1] if " | " in text else ""
     nrows = max(len(re.findall(r"True False", body)), len(re.findall(r"Yes No", body)))
-    if re.search(r"exchange", text):
+    if re.search(r"\bdouble \d+ is \d+", text, re.I):
+        P["kind"] = "dbl"  # round 3: "Tiny says double 4 is 44."
+    elif re.search(r"\b(?:1|10) (?:more|less) than [\d,]+ is [\d,]+", text):
+        P["kind"] = "ml10"  # round 3: "10 more than 36 is 40."
+        m = re.search(r"\b(1|10) (more|less) than ([\d,]+) is", text)
+        P["k"] = "d1" if m.group(1) == "1" else "x100" if _n(m.group(3)) > 90 else "d10"
+        P["op"] = "+" if m.group(2) == "more" else MINUS
+    elif re.search(r"\d \+ \d = \d+, so [\d,]+ \+|If \d \+ \d = \d+, then [\d,]+ \+", text):
+        P["kind"] = "so"  # round 3: "2 + 8 = 10, so 72 + 8 = 80." "If 3 + 1 = 4, then 30 + 10 = 400"
+        m = re.search(r"(?:so|then) ([\d,]+) \+ ([\d,]+)", text)
+        a, b = _n(m.group(1)), _n(m.group(2))
+        P["k"] = "hund" if a % 100 == 0 and b % 100 == 0 else "tens" if a % 10 == 0 and b % 10 == 0 else "next"
+    elif re.search(r"is about [\d,]+ True False|is a good estimate for", text):
+        P["kind"] = "about"  # round 3: "4,821 + 3,109 is about 8,000." "So 2,000 is a good estimate for 7,151 − 5,957."
+        m = re.search(rf"({NUM}) ([+−]) ({NUM}) is about|good estimate for ({NUM}) ([+−]) ({NUM})", text)
+        A = m.group(1) or m.group(4)
+        P["op"] = m.group(2) or m.group(5)
+        if "good estimate" in text:
+            P["form"] = "good"
+        P["k"] = {2: "2d", 3: "3d", 4: "4d"}.get(len(A.replace(",", "")), "5d")
+        P["ask"], P["who"] = "tf", "none"
+        return P
+    elif re.search(r"Check (?:it )?with (?:subtraction|addition)|Write an addition to check|[Ee]stimate(?: to check)?\.|Round to the nearest 10+ to check|says \d{1,3},\d{3} [+−] \d{1,3},\d{3} = [\d,]+\. Circle True or False", text) and re.search(rf"(?:{NUM}) [+−] (?:{NUM}) = (?:{NUM})", text):
+        P["kind"] = "calc"  # round 3: check a whole calculation with the inverse or an estimate
+        P["check"] = "inv" if re.search(r"Check (?:it )?with|addition to check", text) else "est" if re.search(r"[Ee]stimate|Round to the nearest", text) else None
+        if P["check"] is None:
+            del P["check"]
+        m = re.search(rf"({NUM}) ([+−]) ({NUM}) = ({NUM})", text)
+        D = len(m.group(1).replace(",", ""))
+        P["k"] = {2: "2d", 3: "3d", 4: "4d"}.get(D, "5d")
+        P["op"] = m.group(2)
+        if not re.search(r"True or False", text):
+            P["ask"] = "yesno"
+    elif re.search(r"exchange", text):
         P["kind"] = "exch"
     elif re.search(r"Do they make", text):
         P["kind"] = "make"
@@ -261,6 +302,8 @@ def tiny_params(text):
     ops = set(re.findall(r"\d ([+−]) \d", text))
     if P["kind"] == "story":
         ops = {"+"} if re.search(r"\d+ more\.", text) else {MINUS}
+    if P["kind"] == "calc":
+        return P
     if len(ops) == 1 and P["kind"] in ("eq", "exch", "story", "two"):
         P["op"] = ops.pop()
     if re.search(r"Are the two sides equal", text):
@@ -428,4 +471,310 @@ def machine_params(text, svg):
             P["k"] = [1, 10, 100][min(2, len(rules) - 1)]
         else:
             P["k"] = 100 if rules[0][1] >= 100 else 10 if rules[0][1] >= 10 else 1
+    return P
+
+
+UNITS = ["ones", "tens", "hundreds", "thousands"]
+UNIT1 = ["one", "ten", "hundred", "thousand"]
+
+
+def _ui(w):
+    return UNITS.index(w) if w in UNITS else UNIT1.index(w)
+
+
+def _wk(n):
+    return "w5" if n <= 5 else "w10" if n <= 10 else "w20"
+
+
+def fill_params(text):
+    """addsub_fill (round 3, regen-80): the form (swap, diff, jumps, sides, more10, bridge, unit, has, regroup, seq), the
+    lesson's own way of asking, and its own level (the tier field k), so Same is the lesson's level"""
+    m = re.search(r"(Find|What is) ([\d,]+) (more|less) than ([\d,]+)[.?]$", text)
+    if m:
+        A, B = _n(m.group(2)), _n(m.group(4))
+        P = {"form": "nmore", "k": {2: "2d", 3: "3d"}.get(len(str(B)), "4d")}
+        if m.group(1) == "What is":
+            P["ask"] = "what"
+        if m.group(3) == "less":
+            P["op"] = MINUS
+        P["u"] = 100 if A % 100 == 0 and B >= 100 else 50 if A % 50 == 0 and B >= 100 else 10
+        if B >= 100 and B % 100 == 0:
+            P["round"] = 1
+        return P
+    P, first = {}, _first(text)
+    m = re.match(r"(\d+) \+ (\d+) = (\d+)\. Swap the parts", text)
+    if m:
+        w = int(m.group(3))
+        return dict(form="swap", k="w3" if w <= 4 else _wk(w))
+    m = re.search(r"The difference between (\d+) and (\d+) is", text)
+    if m and first == "Find the difference.":
+        return dict(form="diff", k=_wk(int(m.group(1))))
+    m = re.search(r"(Count|Draw) the jumps from (\d+) (?:back )?to (\d+)", text)
+    if m:
+        P = dict(form="jumps", k=_wk(int(m.group(2))))
+        if m.group(1) == "Draw":
+            P["draw"] = 1
+        return P
+    m = re.search(r"Make both sides the same\. \| (\d+) \+ (\d+) = (\d+) \+", text)
+    if m:
+        s0 = int(m.group(1)) + int(m.group(2))
+        return dict(form="sides", k="w10" if s0 <= 10 else "w20" if s0 <= 20 else "2d")
+    m = re.findall(r"\b(1|10|100) (?:more|less) than (?:([\d,]+) is|is ([\d,]+))", text)
+    if first == "Complete the sentences." and m:
+        d = m[0][0]
+        nums = [_n(x[1] or x[2]) for x in m]
+        P = dict(form="more10", k="d1" if d == "1" else "d100" if d == "100" else "x100" if max(nums) > 90 else "d10")
+        if len(m) == 4:
+            P["lines"] = 4
+        return P
+    m = re.match(r"Find ([\d,]+) \+ (\d)\. \|", text)
+    if m:
+        a = _n(m.group(1))
+        return dict(form="bridge", k="teen" if a < 10 else "2d" if a < 100 else "3d")
+    m = re.search(r"How many (\w+) make 1 (\w+)\?", text)
+    if m:
+        return dict(form="unit", ask="how", k=_ui(m.group(1)))
+    m = re.search(r"\b1 (ten|hundred|thousand) = (ones|tens|hundreds)\b", text)
+    if m:
+        return dict(form="unit", ask="eq", k=_ui(m.group(2)))
+    m = re.match(r"\| ([\d,]+) = (tens|hundreds)$", text)
+    if m:
+        v = _n(m.group(1))
+        return dict(form="unit", ask="num", k=2 if m.group(2) == "hundreds" else 0 if v < 100 else 1)
+    m = re.search(r"([\d,]+) has (ones|tens|hundreds)\b", text) or re.search(r"Write how many (ones|tens|hundreds) are in ([\d,]+)", text)
+    if m:
+        num, place = (m.group(1), m.group(2)) if m.group(1)[0].isdigit() else (m.group(2), m.group(1))
+        P = dict(form="has", place=place, k="teen" if 11 <= _n(num) <= 19 else str(len(str(_n(num)))) + "d")
+        if "[PIC]" in text:
+            P["pic"] = 1
+        if text.startswith("| Write how many"):
+            P["ask"] = "write"
+        return P
+    m = re.search(r"(\d+) (ones|tens|hundreds) (is 1 \w+ and|= \w+ and|= \w+ \+)", text)
+    if m:
+        return dict(form="regroup", ask="and" if m.group(3).startswith("is") else "plus" if "+" in m.group(3) else "two", k=_ui(m.group(2)))
+    m = re.search(r"Count (back|on|in 10s)(?: in (tens|10s))?(?: from \d+)?[.:] ([\d, ]+\d)", text)
+    if m:
+        nums = [_n(x) for x in m.group(3).split(", ")]
+        st = abs(nums[1] - nums[0])
+        P = dict(form="seq", dir="back" if nums[1] < nums[0] else "on")
+        top = max(nums) + (st if P["dir"] == "on" else 0)
+        cross = (nums[-1] // 100) != ((nums[-1] + (st if P["dir"] == "on" else -st)) // 100)
+        P["k"] = ("1w5" if top <= 5 else "1w10" if top <= 10 else "1w20") if st == 1 else "100" if st == 100 else "10x" if cross else "10"
+        if "Circle the next number" in text:
+            P["circle"] = 1
+        return P
+    return P
+
+
+def circleall_params(text, answer):
+    """addsub_circleall (round 3, regen-80): the kind (from the lesson's question), its one operation, how many cards are
+    right in the lesson (the lesson's answer) and the size (tier field D)"""
+    first = _first(text)
+    body = text.split(" | ", 1)[1] if " | " in text else ""
+    N1 = rf"(?:{NUM})"
+    cards = [m.group(0) for m in re.finditer(rf"{N1}(?: [+−] {N1})+(?: = {N1})?", body)]
+    kinds = [("cross a 10", "cross10"), ("cross a hundred", "cross100"), ("need no exchange", "noexch"), ("only the tens digit", "tensonly"),
+             ("that are true", "true"), ("make ", "make"), ("equal to", "eq"), ("that are (?:greater|less) than", "gt"), ("an answer greater than", "cmp")]
+    kind = next(k for w, k in kinds if re.search(w, first))
+    P = dict(kind=kind)
+    letters = re.findall(r"\b([a-d])\)", answer.split(".")[0])
+    right = len(letters) if letters else len(re.split(r", | and ", answer.split(". ")[0]))
+    if right == 3:
+        P["right"] = 3
+    ops = set(re.findall(r" ([+−]) ", " ".join(cards)))
+    if kind == "cmp":
+        ops = set(re.findall(r" ([+−]) ", first))
+    if len(ops) == 1:
+        P["op"] = ops.pop()
+    firsts = [len(str(_n(c.split(" ")[0]))) for c in cards] or [2]
+    if kind == "make":
+        N = _n(re.search(rf"make ((?:{NUM}))", first).group(1))
+        P["D"] = 1 if N <= 10 else 2 if N <= 20 else 3
+    elif kind == "eq":
+        N = _n(re.search(rf"equal to ((?:{NUM}))", first).group(1))
+        P["D"] = 4 if N >= 100 else 3 if cards and cards[0].count("+") == 2 else 2
+    elif kind == "gt":
+        m = re.search(rf"(greater|less) than ((?:{NUM}))", first)
+        P["D"] = len(str(_n(m.group(2))))
+        if m.group(1) == "less":
+            P["dir"] = "less"
+    elif kind == "cmp":
+        P["D"] = len(str(_n(re.search(rf"greater than ((?:{NUM}))", first).group(1))))
+        if first.startswith("Circle all with"):
+            P["short"] = 1
+    else:
+        P["D"] = max(firsts)
+    return P
+
+
+def wp2_params(text, answer):
+    """addsub_wp2 (round 3, regen-80): two-step word problems. The kind from the story's shape, the operations in
+    order, the lesson's working lines (frame), steps of ones/tens/hundreds (u), round numbers, money, a place, and
+    the size (k) from the largest number in the story and the answer."""
+    P = {}
+    story, _, body = text.partition(" | ")
+    body = body.strip()
+    nums = [int(x.replace(",", "")) for x in re.findall(NUM, story)]
+    s = story
+    if re.search(r"\b(?:QR|dh|riyals)\b", s):
+        P["money"] = 1
+    if re.search(r"Two numbers have a total of|The rest are|\d+ are (?:girls|boys|adults|children)\. Find how many more", s):
+        P["kind"] = "diff"
+        if not s.startswith("Two numbers"):
+            P["ctx"] = "people"
+    elif re.search(r"my number|from a number\. \w+ gets|to a number\. \w+ gets", s):
+        P["kind"] = "think"
+        m = re.search(r"I (add|subtract) [\d,]+ (?:to|from) my number|([\d,]+) (more|less) than my number|(adds|subtracts) [\d,]+ (?:to|from) a number", s)
+        P["form"] = {"subtract": "sub"}.get(m.group(1), m.group(1)) or m.group(3) or m.group(4)
+        if m.group(2) and int(m.group(2).replace(",", "")) <= 2:
+            P["small"] = 1
+    elif re.search(r"^(\w+) has (?:QR )?\d+[^.]*\. \w+ has (?:QR )?\d+ more (?:\w+ )?than \1\. \w+ has (?:QR )?\d+ (?:less|fewer \w+) than \1\.", s):
+        P["kind"] = "cmp2"
+        dd = re.findall(r"has (?:QR )?(\d+) (?:more|less|fewer)", s)
+        if len(set(dd)) == 1 and dd[0] in ("10", "100"):
+            P["d"] = int(dd[0])
+    elif re.search(r"has \d+ (?:less|more) than \w+\. \w+ has \d+ (?:more|less) than \w+\.", s):
+        P["kind"], P["ctx"] = "chain", "cmp"
+        w = re.findall(r"has \d+ (less|more) than", s)
+        P["ops"] = "".join("+" if x == "more" else MINUS for x in w[:2])
+    elif re.search(r"\bneeds \d+", s):
+        P["kind"] = "need"
+    elif re.search(r"^(\w+) has \d+ \w+\. \1 has \d+ more than (\w+)\. How many", s):
+        P["kind"], P["ask"], P["frame"] = "cmp1", "start", "labels"
+    elif re.search(r"^\w+ has \d+ \w+\. \w+ has \d+ \w+\. (?:How many (?:more|fewer) does|Find the difference)", s):
+        P["kind"], P["ask"] = "cmp1", "diff"
+        if "How many fewer" in s:
+            P["op"] = MINUS
+        if "Find the difference" in s:
+            P["find"] = 1
+        dif, has = "The difference between" in body, re.search(r"(?:more|fewer) than", body)
+        P["_f"] = "both" if dif and has else "diff" if dif else "has" if has else "short"
+    elif re.search(r"^\w+ has \d+ \w+\. \w+ has \d+ (?:more|fewer)(?: than \w+)?\. Find how many \w+ has\.", s):
+        P["kind"], P["ask"] = "cmp1", "res"
+        P["op"] = MINUS if "fewer" in s else "+"
+        if not re.search(r"(?:more|fewer) than", s):
+            P["short"] = 1
+        if int(re.findall(r"\d+", s)[1]) <= 2:
+            P["small"] = 1
+    elif re.search(r"(?:more|fewer|less)(?: \w+)? than |visit the museum|\d+ (?:\w+ )?(?:more|fewer)\.|\d+ (?:\w+ )?less\.|more than that", s) and not re.search(r"\bThen\b", s):
+        P["kind"] = "cmp"
+        P["op"] = MINUS if re.search(r"\b(?:fewer|less)\b", s) else "+"
+        if re.search(r"on Monday\. On Tuesday|Tuesday \d+ fewer|visit the museum on Monday", s):
+            P["days"] = 1
+    elif re.search(r"\d+ \w+(?: \w+)?, \d+ \w+(?: \w+)? and \d+ \w+|\d+ red \w+ and \d+ blue \w+\. Then|\d+ red and \d+ yellow|3 matches|packs \d+\. B packs", s):
+        P["kind"] = "three"
+    else:
+        P["kind"] = "chain"
+        steps = re.findall(r"(gets|buys|bakes|gives? (?:her )?\d+ more|pours in|more|eats|gives|sells|spends|lent|lost|pop|uses|reads|buys a)", s)
+        signs = []
+        for sent in re.split(r"(?<=[.?]) ", s)[1:]:
+            if re.search(r"\?|^Find|^Write|^\d\.", sent):
+                continue
+            if re.search(r"\b(?:gets|bakes|pours in|more cakes|gives her \d+ more|buys \d+ books)\b", sent):
+                signs.append("+")
+            elif re.search(r"\b(?:eats|gives|sells|spends|lent|lost|pops?|uses|reads|buys a)\b|\bin the morning\b", sent):
+                signs.append(MINUS)
+        if re.search(r" on Monday and \d+ \w+ on Tuesday| \d+ on Monday and \d+ on Tuesday", s):
+            P["sold"] = 1
+        elif re.search(r"in the morning and \d+ in the afternoon", s):
+            P["ops"] = MINUS + MINUS
+        elif len(signs) == 2:
+            P["ops"] = "".join(signs)
+        elif re.search(r"reads \d+ pages, then \d+ pages", s):
+            P["ops"] = MINUS + MINUS
+        if re.search(r"fewer \w+ \w+ than \w+ and \w+ together", s):
+            P["ops"] = "+" + MINUS
+        if re.match(r"(?:A|The) (?:shop|school|farm|library|bakery)", s):
+            P["place"] = 1
+        give = [int(x.replace(",", "")) for x in re.findall(NUM, s)]
+        if len(give) >= 3 and not P.get("sold"):
+            a, b = give[1], give[2]
+            if a <= 2 and b <= 2 and max(nums) <= 20:
+                P["small"] = 1
+            for u in (100, 10, 1):
+                if a % u == 0 and b % u == 0 and a // u <= 9 and b // u <= 9 and give[0] >= (10 if u == 1 else u) and (u == 1 or give[0] % u) and max(nums) > 20:
+                    P["u"] = u
+                    break
+    vals = [int(x.replace(",", "")) for x in re.findall(NUM, story)]
+    if vals and "u" not in P:
+        for rd in (100, 10):
+            if all(v % rd == 0 for v in vals if v > 9) and len([v for v in vals if v > 9]) >= 2 and all(v > 9 for v in vals[:2]):
+                P["round"] = rd
+                break
+    # the size: the largest number in the story or found on the way (not the final total of a "more than" story)
+    big = max(nums) if nums else 0
+    if P["kind"] == "three" and len(nums) >= 3:
+        big = max(big, nums[-3] + nums[-2] + nums[-1])
+    elif P["kind"] == "cmp" and len(nums) >= 2:
+        a, d = nums[-2], nums[-1]
+        big = max(big, a + d if P.get("op") == "+" else a)
+    elif P["kind"] == "chain" and len(nums) >= 3 and P.get("ops"):
+        v = nums[0]
+        for o, x in zip(P["ops"], nums[1:3]):
+            v = v + x if o == "+" else v - x
+            big = max(big, v)
+    P["k"] = "w10" if big <= 10 else "w20" if big <= 20 else "2d" if big <= 99 else "3d" if big <= 999 else "4d" if big <= 9999 else "5d"
+    if not body or re.fullmatch(r"(?:[a-z ]+|QR|\w+ left|in all)", body):
+        P["frame"] = "none"
+    elif re.fullmatch(r"\d+ − =", body):
+        P["frame"] = "none"
+    elif re.search(r" = [A-Za-z]| =$|^\w+: Total:$", body) and not re.search(r"\d+ [+−] \d+ =", body):
+        P["frame"] = "labels"
+    elif re.fullmatch(r"\d+ − =", body):
+        P["frame"] = "none"
+    else:
+        P["frame"] = "steps"
+    if P["kind"] == "diff":
+        P["frame"] = "labels"
+    if P["kind"] == "think":
+        P["frame"] = "eq" if re.search(r"^\[?\]? ?[+−] [\d,]+ = [\d,]+$|^[+−] [\d,]+ = [\d,]+$", body) else "labels" if body.startswith("Start:") else "none"
+        nums2 = [int(x.replace(",", "")) for x in re.findall(NUM, s)]
+        if len(nums2) >= 2:
+            a, b = nums2[-2], nums2[-1]
+            x = b - a if P["form"] in ("add", "more", "adds") else b + a
+            big = max(a, b, x)
+            P["k"] = "w10" if big <= 10 else "w20" if big <= 20 else "2d" if big <= 99 else "3d" if big <= 999 else "4d" if big <= 9999 else "5d"
+    if P["kind"] == "cmp1":
+        if P["ask"] == "start":
+            P["frame"] = "labels"
+        elif P["ask"] == "diff":
+            P["frame"] = P["_f"]
+        else:
+            P["frame"] = "steps" if re.search(r"\d+ [+−] \d+ =", body) else "none"
+        P.pop("_f", None)
+        if P["k"] == "w10" and big <= 5:
+            P["k"] = "w5"
+    return P
+
+
+def xone_params(text):
+    """addsub_xone (round 3, regen-80): which card has the exchange, how many exchanges, a claim about exchanges, does it
+    need one; the operation, the number of cards and the digits (D)."""
+    P = {}
+    nums = [int(x.replace(",", "")) for x in re.findall(NUM, text)]
+    big = max([x for x in nums if x > 2] or [100])
+    P["D"] = max(2, min(4, len(str(big))))
+    if MINUS in text:
+        P["op"] = MINUS
+    if text.startswith("Which"):
+        P["form"] = "which"
+        P["cond"] = "two" if "2 exchanges" in text else "ones" if re.search(r"in the ones|Look at the ones", text) else "none" if "no exchange" in text else "tens"
+        body = text.split(" | ", 1)[1] if " | " in text else ""
+        P["n"] = max(2, len(re.findall(rf"(?:{NUM}) [+−] (?:{NUM})", body)) - (1 if re.search(r"= *$", body) else 0))
+        if re.search(r"\ba\) ", body):
+            P["letters"] = 1
+        if "Circle it." in text:
+            P["it"] = 1
+    elif text.startswith("How many exchanges"):
+        P["form"] = "count"
+    elif re.search(r"^Does .* need an exchange", text):
+        P["form"] = "need"
+        if re.search(r"\| yes no", text):
+            P["lower"] = 1
+    else:
+        P["form"] = "claim"
+        P["claim"] = "onesonly" if "only has an exchange in the ones" in text else "notens" if "no exchange in the tens" in text else "one"
+        if text.startswith("True or false?"):
+            P["who"] = "none"
     return P

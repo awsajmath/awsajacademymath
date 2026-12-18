@@ -19,6 +19,13 @@ main{max-width:1200px;margin:0 auto;padding:16px}
 .banner{border-radius:10px;padding:12px 14px;margin:0 0 14px;border:1px solid}
 .banner.warn{background:var(--warnbg);border-color:#e8b46a;color:#5a3300}
 .banner.err{background:#fdecea;border-color:#e6a39b;color:#7a1d14}
+/* sign-in on this page (Tim 18 Dec: the My Teaching sign-in went on 16 Dec; reading the notes still needs one) */
+.si{display:flex;flex-wrap:wrap;align-items:flex-end;gap:10px;background:#fff;border:2px solid #1F4E8C;border-radius:12px;padding:14px 16px;margin:0 0 14px}
+.si h2{flex-basis:100%;margin:0 0 2px;font-size:18px;color:#1F4E8C}.si p{flex-basis:100%;margin:0 0 4px;color:#555;font-size:14px}
+.si label{display:flex;flex-direction:column;gap:4px;font-size:13px;font-weight:600}
+.si select,.si input{font-size:17px;padding:8px 10px;border:1.5px solid #999;border-radius:8px;min-height:44px;box-sizing:border-box}
+.si input{width:110px;letter-spacing:4px}.si button{min-height:44px;padding:0 20px;border-radius:8px;border:0;background:#1F4E8C;color:#fff;font-size:16px;font-weight:700;cursor:pointer}
+.si .m{flex-basis:100%;color:#7a1d14;font-size:14px;min-height:1em}.who button{margin-left:8px;font-size:13px;padding:3px 10px;border-radius:12px;border:1px solid #888;background:#fff;cursor:pointer}
 .banner.ok{background:#eaf4ec;border-color:#a9d3b1;color:#1d4d27}
 .banner code{background:rgba(0,0,0,.06);padding:1px 4px;border-radius:4px}
 .filters{display:flex;flex-wrap:wrap;gap:8px 10px;align-items:flex-end;background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin-bottom:12px}
@@ -60,6 +67,7 @@ h2.sec{font-size:16px;margin:20px 0 8px}
 <header><h1>💬 Lesson feedback</h1><a href="../index.html">← Home</a><span class="who" id="who"></span></header>
 <main>
   <div id="banner"></div>
+  <div id="signin"></div>
   <div class="filters" id="filters">
     <label>Type<select id="fType"><option value="">All</option><option value="problem">Problem</option><option value="tool">Tool</option><option value="slide">Slide / page</option><option value="general">General</option></select></label>
     <label>Grade<select id="fGrade"><option value="">All</option></select></label>
@@ -98,7 +106,35 @@ h2.sec{font-size:16px;margin:20px 0 8px}
   const auth = () => { try { return JSON.parse(localStorage.getItem('awsaj_trk') || 'null') || {}; } catch (e) { return {}; } };
   const queue = () => { try { const q = JSON.parse(localStorage.getItem(QKEY) || '[]'); return Array.isArray(q) ? q : []; } catch (e) { return []; } };
   const A = auth();
-  $('who').innerHTML = A.teacher ? 'Signed in as <b>' + esc(A.teacher.name || A.teacher.email || 'teacher') + '</b>' : 'Not signed in: sign in on the <a href="../index.html">home page</a> (My Teaching) to mark notes done.';
+  $('who').innerHTML = A.teacher ? 'Signed in as <b>' + esc(A.teacher.name || A.teacher.email || 'teacher') + '</b><button type="button" id="signOut">Sign out</button>' : 'Not signed in';
+  if ($('signOut')) $('signOut').onclick = () => { try { localStorage.removeItem('awsaj_trk'); } catch (e) { } location.reload(); };
+  /* Sign in here (Tim 18 Dec). The home page lost its My Teaching sign-in on 16 Dec, but the tracker still asks for one
+     before it lists the notes. Same tracker calls as the old sign-in: GET /api/roster, POST /api/signin {teacherId, pin};
+     the token is kept as before (localStorage awsaj_trk), so Mark done works too. No student data. */
+  async function showSignIn() {
+    const box = $('signin'); if (A.token || box.dataset.on) return; box.dataset.on = '1';
+    box.innerHTML = '<div class="si"><h2>Sign in to read the feedback</h2><p>Pick your name and type your 4-digit PIN (the same one as the old My Teaching sign-in).</p>' +
+      '<label>Your name<select id="siWho"><option value="">Loading…</option></select></label><label>PIN<input id="siPin" type="password" inputmode="numeric" maxlength="4" autocomplete="off"></label>' +
+      '<button type="button" id="siGo">Sign in</button><div class="m" id="siMsg"></div></div>';
+    try {
+      const r = await fetch(TRACKER + '/api/roster'); const d = await r.json(); const order = ['PK', 'K', 'G1', 'G2', 'G3', 'G4', 'G5'];
+      const ts = (d.teachers || []).slice().sort((a, b) => (order.indexOf(a.grade) - order.indexOf(b.grade)) || String(a.name).localeCompare(b.name));
+      $('siWho').innerHTML = '<option value="">Choose…</option>' + ts.map(t => `<option value="${esc(t.id)}">${esc(t.name)}${t.grade ? ' · ' + esc(t.grade) : ''}</option>`).join('');
+    } catch (e) { $('siMsg').textContent = 'Could not load the names. Check the connection and reload the page.'; }
+    const go = async () => {
+      const id = $('siWho').value, pin = $('siPin').value.trim();
+      if (!id) { $('siMsg').textContent = 'Please choose your name.'; return; }
+      if (!/^\d{4}$/.test(pin)) { $('siMsg').textContent = 'Please type a 4-digit PIN.'; return; }
+      $('siGo').disabled = true; $('siMsg').textContent = '';
+      try {
+        const r = await fetch(TRACKER + '/api/signin', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ teacherId: +id, pin }) });
+        const d = await r.json().catch(() => ({}));
+        if (!r.ok || !d.token) throw new Error(d.error || ('error ' + r.status));
+        localStorage.setItem('awsaj_trk', JSON.stringify({ token: d.token, teacher: d.teacher })); location.reload();
+      } catch (e) { $('siMsg').textContent = 'Sign-in did not work: ' + e.message; $('siGo').disabled = false; }
+    };
+    $('siGo').onclick = go; $('siPin').addEventListener('keydown', e => { if (e.key === 'Enter') go(); });
+  }
 
   const parseJ = (v, d) => { if (v == null || v === '') return d; if (typeof v !== 'string') return v; try { return JSON.parse(v); } catch (e) { return d; } };
   // one shape for a tracker row (snake_case columns) and a waiting note (the player's camelCase keys)
@@ -221,7 +257,7 @@ ${r.reply ? `<div class="ptext">Reply: ${esc(r.reply)}</div>` : ''}
         banner('warn', '<b>The tracker has not been set up for feedback yet</b> – see <a href="https://github.com/timjmills/awsajacademymath/blob/drafts-w09/lessons/_kit/TRACKER_FEEDBACK.md" target="_blank" rel="noopener">TRACKER_FEEDBACK.md</a> (steps for the Cloudflare dashboard). ' +
           (localRows.length ? `Until then, notes wait in each teacher's browser. This browser has <b>${localRows.length}</b>, shown below.` : 'Until then, notes wait in each teacher\'s browser. This browser has none waiting.'));
       } else if (r.status === 401 || r.status === 403) {
-        state = 'auth'; banner('err', 'Please sign in first: open the <a href="../index.html">home page</a>, then My Teaching, and come back to this page.');
+        state = 'auth'; banner('', ''); if (A.token) { try { localStorage.removeItem('awsaj_trk'); } catch (e) { } A.token = null; A.teacher = null; } showSignIn();
       } else if (!r.ok) {
         state = 'error'; banner('err', 'The tracker answered with an error (' + r.status + '). Try again later.');
       } else {

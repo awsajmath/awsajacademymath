@@ -243,20 +243,20 @@
   "answer": "The missing part is 4."
  },
  "youdo-3": {
-  "goal": "We find: Kim's number. 2 more than it is 9.",
+  "goal": "We find: Khadija's number. 2 more than it is 9.",
   "steps": [
-   "Kim says: 2 more than my number is 9.",
+   "Khadija says: 2 more than my number is 9.",
    "The whole is 9. One part is 2.",
    "Take away 2 from 9. Count back: 8, 7.",
-   "So Kim's number is 7. 7 + 2 = 9."
+   "So Khadija's number is 7. 7 + 2 = 9."
   ],
   "why": "7 and 2 make 9, so 2 more than 7 is 9.",
   "say": [
    "9 is the whole.",
    "2 is a part.",
-   "Kim's number is 7."
+   "Khadija's number is 7."
   ],
-  "answer": "Kim's number is 7."
+  "answer": "Khadija's number is 7."
  },
  "youdo-4": {
   "goal": "We decide: the whole is 9, one part is 3. Is the other part 5?",

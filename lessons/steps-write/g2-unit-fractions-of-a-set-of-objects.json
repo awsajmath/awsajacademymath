@@ -2,7 +2,7 @@
  "ido-0": {
   "goal": "We find: 1 fourth of the 12 cars.",
   "steps": [
-   "Eva has 12 cars. The bottom number, 4, tells 4 equal parts.",
+   "Eman has 12 cars. The bottom number, 4, tells 4 equal parts.",
    "Draw a bar for 12 in 4 equal parts.",
    "1 fourth is 1 part. Find 12 ÷ 4 = 3.",
    "So 12 ÷ 4 = 3. 1 fourth of 12 is 3."
@@ -80,7 +80,7 @@
   "note": "Card text shows only 'Complete the table'; the row 1 fourth of 8 is from the key and guide."
  },
  "wedo-2": {
-  "goal": "We decide: does Dexter find 1 half by dividing by 2?",
+  "goal": "We decide: does Dhiyab find 1 half by dividing by 2?",
   "steps": [
    "1 half means 2 equal parts.",
    "Try 6: share 6 onto 2 plates. 3 on each plate.",
@@ -91,7 +91,7 @@
   "say": [
    "Half means 2 equal parts.",
    "Divide by 2.",
-   "Dexter is right."
+   "Dhiyab is right."
   ],
   "answer": "Yes. Half means 2 equal parts, so divide by 2."
  },

@@ -40,9 +40,11 @@ def fix_cell(c, w, key):
         if v2 != m.group(0): c = c.replace(m.group(0), v2); done.append('clock')
     tc = 'atxt' if key else 'wtxt'
     t = re.search(r'<div class="' + tc + r'">(.*?)</div>', c, re.S)
-    if t and '<' not in t.group(1).replace('<br>', ''):             # plain text only
-        line = html.unescape(t.group(1))
+    GDP = '<b class="gdp">.</b>'                                    # a bold decimal point (decimals on slides) counts as plain text
+    if t and '<' not in t.group(1).replace('<br>', '').replace(GDP, '.'):             # plain text only
+        line = html.unescape(t.group(1).replace(GDP, '.'))
         ins, pr = R.slide_text(line, False)
+        if GDP in t.group(1) and pr: pr = re.sub(r'(?<=\d)\.(?=\d)', GDP, pr)
         if pr and 'class="sch"' in pr and '___' not in line:
             new = (f'<div class="{tc}">{ins}</div><div class="{tc}">{pr}</div>' if not key
                    else f'<div class="{tc}">{ins} {pr}</div>')

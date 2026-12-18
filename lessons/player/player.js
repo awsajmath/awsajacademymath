@@ -2722,9 +2722,29 @@
   };
   const toolSwap = c => { if (!c || TOOLS[c.k] || !SWAP[c.k]) return c; let o = null; try { o = SWAP[c.k](c); } catch (e) { o = null; }
     if (!o || !TOOLS[o.k]) return c; if (c.label) o.label = c.label; o.swapped = c.k; return o; };
+  /* The problem's picture is a circle cut into parts (a pie): the fraction tools open as circles too (Tim's feedback #7,
+     18 Dec: "the fraction bar tool for this problem does not have circles"). The picture is found from the problem's own
+     box on the slide or sheet: the nearest box around its [data-q] marker that holds a picture and no other problem.
+     A pie = an svg path with an arc (" A ") and a circle. Only for the Guide of the problem on screen (not Whole guide). */
+  function picIsPie(key) {
+    if (!key) return false;
+    return [...document.querySelectorAll(`[data-q="${CSS.escape(key)}"]`)].some(m => {
+      for (let n = m.parentElement; n && n !== document.body; n = n.parentElement) {
+        if ([...n.querySelectorAll('[data-q]')].some(o => o.dataset.q !== key)) return false;   // another problem shares this box
+        const sv = n.querySelector('svg path[d*=" A "]'); if (sv) return !!sv.closest('svg').querySelector('circle');
+        if (n.tagName === 'SECTION') return false;
+      }
+      return false; });
+  }
+  const pieSwap = c => {
+    if (c.k === 'fractionbar' && !c.models && !(c.bars > 1) && TOOLS.fractioncircles) return Object.assign({ k: 'fractioncircles', den: c.den, shaded: c.shaded != null ? c.shaded : 0 }, c.label ? { label: c.label } : {}, { swapped: 'fractionbar' });
+    if (c.k === 'partition' && (!c.shape || c.shape === 'rectangle')) return Object.assign({}, c, { shape: 'circle' });
+    return c; };
   const bestParse = el => { let list = [], meta = {}; try { list = JSON.parse(el.dataset.best || '[]'); } catch (e) { }
     try { meta = JSON.parse(el.dataset.meta || '{}') || {}; } catch (e) { }
     list = Array.isArray(list) ? list.filter(c => c && typeof c.k === 'string').map(toolSwap) : [];
+    if (!guideWhole && el.closest('#guideBody, #guide') && list.some(c => c.k === 'fractionbar' || c.k === 'partition')) {
+      const cp = currentProblem(); if (cp && picIsPie(cp.key)) list = list.map(pieSwap); }
     // a swapped chip that repeats a tool already in the row adds nothing
     list = list.filter((c, i) => !c.swapped || !list.some((d, j) => j !== i && d.k === c.k && (!d.swapped || j < i)));
     return { list, meta, src: el.dataset.src || 'best' }; };

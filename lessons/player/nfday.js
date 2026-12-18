@@ -70,6 +70,8 @@
     }
     return s + '</svg>';
   }
+  // the number in words, grey to trace on the student sheet (Tim 18 Dec: they trace the words), red on the key
+  const traceWords = (t, w, h, key) => hw(w, h, [{ x: 2, t, red: key, fs: Math.min((h / 2) / XH, (w - 4) / (em(t, WB) + String(t).length * .02)) }], 'x');
   const trW = (t, fs) => (em(t, WA) + String(t).length * .02) * fs;   // width (mm) of trace text
 
   // digit skeletons in a 100 x 140 box, for the big hollow trace numeral
@@ -347,19 +349,19 @@
     const tenUp = Math.ceil(n / 10) * 10;
     const nt = `<div style="display:flex;align-items:center;gap:3mm;font:700 16pt Lexend;white-space:nowrap"><span>${n} +</span>${ab(24, 15, key ? A.nextten : null)}<span>= ${tenUp}</span></div>`;
     const job5 = L3 ? bx(5, 'Make the next ten.', nt) : bx(5, 'Odd or even? Circle.', oe);
-    const wordsHW = w => hw(w, 10, key ? [{ x: 2, t: A.words, red: true, fs: Math.min(8, (w - 4) / (em(A.words, WB) + A.words.length * .02)) }] : [], 'x');
+    const wordsHW = w => traceWords(A.words, w, 10, key);
     if (half) {
       const head = `<div style="display:flex;align-items:center;gap:5mm;flex:none;height:11mm"><div style="width:82mm">${title([['Number ', false], ['of the', true], [' Day', false]], 82, 11, 7.6, 'start')}</div><div class="top" style="flex:1;align-self:center">${key ? keyHead : 'Name<i></i>'}<span class="pill">${lv}</span></div></div>`;
       const r1 = row('1fr', 'height:49mm;flex:none', ringBand(n, 1, 34.5, 32, 13, [['10 less'], ['10 more']], 'Find 10 less and 10 more.', A, key));
       const r2 = row(L3 ? '66mm 1fr' : '76mm 1fr', 'height:33mm;flex:none', bx(2, 'Write the digits.', pv(11)) + bx(3, 'Write it in expanded form.', exp(13)));
-      const r3 = row(L3 ? '1fr 76mm' : '1fr 64mm', 'flex:1;grid-template-rows:1fr', bx(4, 'Write it in words.', wordsHW(L3 ? 98 : 112)) + job5);
+      const r3 = row(L3 ? '1fr 76mm' : '1fr 64mm', 'flex:1;grid-template-rows:1fr', bx(4, 'Trace the words.', wordsHW(L3 ? 98 : 112)) + job5);
       return `<div class="pg half">${head}${r1}${r2}${r3}${foot(lv, 'Number of the Day', code, key)}</div>`;
     }
     const head = topline(lv, key) + title([['Number ', false], ['of the', true], [' Day', false]], 190, 18, 15.5);
     const r1 = row('1fr', 'height:66mm;flex:none', L3 ? ringBand(n, 1, 54, 34, 14, [['1 less', '10 less'], ['1 more', '10 more']], 'Find 1 and 10 more or less.', A, key)
       : ringBand(n, 1, 54, 34, 14, [['10 less', '100 less'], ['10 more', '100 more']], 'Find 10 and 100 more or less.', A, key));
     const r2 = row(L3 ? '70mm 1fr' : '84mm 1fr', 'height:37mm;flex:none', bx(2, 'Write the digits.', pv(15)) + bx(3, 'Write it in expanded form.', exp(15)));
-    const r3 = row(L3 ? '1fr 76mm' : '1fr 66mm', 'height:30mm;flex:none', bx(4, 'Write it in words.', wordsHW(L3 ? 100 : 112)) + job5);
+    const r3 = row(L3 ? '1fr 76mm' : '1fr 66mm', 'height:30mm;flex:none', bx(4, 'Trace the words.', wordsHW(L3 ? 100 : 112)) + job5);
     const lo = L3 ? Math.floor(n / 10) * 10 : Math.floor(n / 100) * 100;
     const r4 = row('1fr', 'height:33mm;flex:none', bx(6, 'Draw an arrow to show where it goes.', L3 ? numline(lo, lo + 10, 1, 1, 172, key ? n : null) : numline(lo, lo + 100, 10, 5, 172, key ? n : null)));
     const cmp = A.cmp.map(c => `<div style="display:grid;grid-template-columns:15mm 11mm 1fr;align-items:center;gap:3mm;font:700 14pt Lexend;white-space:nowrap"><span style="text-align:right">${fmt(n)}</span><span class="cc">${key ? `<b class="k" style="font-size:17pt">${esc(c.s)}</b>` : ''}</span><span>${c.b}</span></div>`).join('');
@@ -427,7 +429,7 @@
     const oe = `<div style="display:flex;align-items:center;gap:2mm">${badge(1)}${ov('odd', key && A.parity === 'odd', 'font-size:11pt;padding:1.4mm 4mm')}${ov('even', key && A.parity === 'even', 'font-size:11pt;padding:1.4mm 4mm')}</div>`;
     const head = detHead(fmt(n), lv, 'Find out everything about today’s number.', oe, key);
     const r1 = row('1fr', 'height:23mm;flex:none', bx(2, 'Expanded form', line('fill', '', null, 12, key ? A.expanded : null, 170)));
-    const r2 = row('1fr', 'height:23mm;flex:none', bx(3, 'Word form', line('fill', '', null, 12, key ? A.words : null, 170)));
+    const r2 = row('1fr', 'height:27mm;flex:none', bx(3, 'Word form: trace it', traceWords(A.words, 168, 10, key)));
     const rk = L6 ? [['10', A.r10], ['100', A.r100], ['1,000', A.r1000]] : [['10', A.r10], ['100', A.r100]];
     const rnd = `<div style="display:flex;flex-direction:column;gap:${L6 ? 3 : 6}mm;width:100%">` + rk.map(([k, v]) => line('fill', `to the nearest ${k}`, 46, 12, key ? fmt(v) : null, 30)).join('') + '</div>';
     const tbl = `<table class="t" style="width:100%"><tr><th style="width:30%"></th><th>less</th><th>more</th></tr>`
@@ -484,7 +486,7 @@
   function styleD(P, key, code) {
     const { A } = P, num = A.s, lv = 'Level ' + P.level, [w, t, hh] = A.digits, f2s = String(A.shade).padStart(2, '0');
     const head = detHead(num, lv, 'Find out everything about today’s decimal.', '', key);
-    const r1 = row('1fr', 'height:22mm;flex:none', bx(1, 'Word form', line('fill', '', null, 12, key ? A.words : null, 170)));
+    const r1 = row('1fr', 'height:27mm;flex:none', bx(1, 'Word form: trace it', traceWords(A.words, 168, 10, key)));
     const exf = fr => `<span style="display:inline-flex;flex-direction:column;align-items:center;font:700 14pt Lexend;line-height:1.05"><span>1</span><span style="border-top:1.6px solid ${INK};padding:0 .8mm">${fr}</span></span>`;
     const BX = v => ab(24, 17, key ? v : null);
     const exp = `<div style="display:flex;align-items:center;gap:2.4mm;font:700 18pt Lexend">(${BX(w)} × 1) + (${BX(t)} × ${exf(10)}) + (${BX(hh)} × ${exf(100)})</div>`;
