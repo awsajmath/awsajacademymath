@@ -76,7 +76,7 @@
    "Ring groups of 4.",
    "Count the rings.",
    "Count the dots left.",
-   "26 ÷ 4 = 6 r 2."
+   "7 cars are needed."
   ],
   "answer": "26 ÷ 4 = 6 r 2. Round up: 7 cars."
  },
@@ -94,7 +94,7 @@
    "Ring groups of 6.",
    "Count the rings.",
    "Count the dots left.",
-   "32 ÷ 6 = 5 r 2."
+   "5 full boxes."
   ],
   "answer": "32 ÷ 6 = 5 r 2. Drop it: 5 full boxes."
  },
@@ -110,9 +110,9 @@
   "why": "Each round gives every row 1 more. The dots that cannot go round are the remainder.",
   "say": [
    "Deal into 4 rows.",
-   "Stop when not all get one.",
+   "Stop when a round cannot finish.",
    "Count the dots left.",
-   "30 ÷ 4 = 7 r 2."
+   "2 stickers are left over."
   ],
   "answer": "30 ÷ 4 = 7 r 2. The remainder is the answer: 2 stickers."
  },
@@ -130,7 +130,7 @@
    "Ring groups of 6.",
    "Count the rings.",
    "Count the dots left.",
-   "22 ÷ 6 = 3 r 4."
+   "3 full boxes."
   ],
   "answer": "22 ÷ 6 = 3 r 4. Drop it: 3 full boxes."
  },
@@ -148,7 +148,7 @@
    "Ring groups of 3.",
    "Count the rings.",
    "Count the dots left.",
-   "17 ÷ 3 = 5 r 2."
+   "6 tents are needed."
   ],
   "answer": "17 ÷ 3 = 5 r 2. Round up: 6 tents."
  },
@@ -166,7 +166,7 @@
    "Ring groups of 6.",
    "Count the rings.",
    "Count the dots left.",
-   "51 ÷ 6 = 8 r 3."
+   "9 tables are needed."
   ],
   "answer": "51 ÷ 6 = 8 r 3. Round up: 9 tables.",
   "note": "The Exit key is empty; the answer is worked out from the card's numbers."
@@ -183,9 +183,9 @@
   "why": "Each round gives every row 1 more. The dots that cannot go round are the remainder.",
   "say": [
    "Deal into 4 rows.",
-   "Stop when not all get one.",
+   "Stop when a round cannot finish.",
    "Count the dots left.",
-   "25 ÷ 4 = 6 r 1."
+   "1 pencil is left over."
   ],
   "answer": "25 ÷ 4 = 6 r 1. The remainder is the answer: 1 pencil."
  },
@@ -203,7 +203,7 @@
    "Jump 8 at a time.",
    "Stop before you pass 60.",
    "Count the jumps.",
-   "60 ÷ 8 = 7 r 4."
+   "8 trips are needed."
   ],
   "answer": "60 ÷ 8 = 7 r 4. Round up: 8 trips."
  }

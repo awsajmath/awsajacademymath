@@ -135,7 +135,7 @@
   "steps": [
    "Write 6 on the side and 158 inside.",
    "Tens of 6: count in 60s: 60, 120. Take 120 away. 38 is left.",
-   "Count in 6s to 36: 6, 12, 18, 24, 30, 36. 2 is left.",
+   "Count in 6s up to 38: 6, 12, 18, 24, 30, 36. 2 is left.",
    "So 20 + 6 = 26. 158 ÷ 6 = 26 r 2."
   ],
   "why": "We take away the biggest groups of 6 first. The parts on top add to the answer. What is left at the end is the remainder.",

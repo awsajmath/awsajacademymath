@@ -78,7 +78,7 @@
    "800 is 8 hundreds. Count in 4s to 8: 4, 8.",
    "40 is 4 tens. Share them into 4 groups.",
    "4 ones: share them into 4 groups.",
-   "So 800 ÷ 4 = 200, 40 ÷ 4 = 10, 4 ÷ 4 = 1. 200 + 10 + 1 = 211. 844 ÷ 4 = 211."
+   "So 800 ÷ 4 = 200, 40 ÷ 4 = 10, 4 ÷ 4 = 1. 844 ÷ 4 = 200 + 10 + 1 = 211."
   ],
   "why": "We split 844 into parts that 4 divides. We divide each part, then add the answers.",
   "say": [
@@ -95,7 +95,7 @@
    "400 is 4 hundreds. Share them into 4 groups.",
    "160 is 16 tens. Count in 4s to 16: 4, 8, 12, 16.",
    "16 ÷ 4: count in 4s to 16: 4, 8, 12, 16.",
-   "So 400 ÷ 4 = 100, 160 ÷ 4 = 40, 16 ÷ 4 = 4. 100 + 40 + 4 = 144. 576 ÷ 4 = 144."
+   "So 400 ÷ 4 = 100, 160 ÷ 4 = 40, 16 ÷ 4 = 4. 576 ÷ 4 = 100 + 40 + 4 = 144."
   ],
   "why": "We split 576 into parts that 4 divides. We divide each part, then add the answers.",
   "say": [
@@ -113,7 +113,7 @@
    "600 is 6 hundreds. Count in 3s to 6: 3, 6.",
    "30 is 3 tens. Share them into 3 groups.",
    "9 ÷ 3: count in 3s to 9: 3, 6, 9.",
-   "So 600 ÷ 3 = 200, 30 ÷ 3 = 10, 9 ÷ 3 = 3. 200 + 10 + 3 = 213. 639 ÷ 3 = 213."
+   "So 600 ÷ 3 = 200, 30 ÷ 3 = 10, 9 ÷ 3 = 3. 639 ÷ 3 = 200 + 10 + 3 = 213."
   ],
   "why": "We split 639 into parts that 3 divides. We divide each part, then add the answers.",
   "say": [
@@ -130,7 +130,7 @@
    "300 is 3 hundreds. Share them into 3 groups.",
    "150 is 15 tens. Count in 3s to 15: 3, 6, 9, 12, 15.",
    "6 ÷ 3: count in 3s to 6: 3, 6.",
-   "So 300 ÷ 3 = 100, 150 ÷ 3 = 50, 6 ÷ 3 = 2. 100 + 50 + 2 = 152. 456 ÷ 3 = 152."
+   "So 300 ÷ 3 = 100, 150 ÷ 3 = 50, 6 ÷ 3 = 2. 456 ÷ 3 = 100 + 50 + 2 = 152."
   ],
   "why": "We split 456 into parts that 3 divides. We divide each part, then add the answers.",
   "say": [
@@ -147,7 +147,7 @@
    "600 is 6 hundreds. Count in 3s to 6: 3, 6.",
    "30 is 3 tens. Share them into 3 groups.",
    "8 ÷ 3: count in 3s: 3, 6. The rest is left over.",
-   "So 600 ÷ 3 = 200, 30 ÷ 3 = 10, 8 ÷ 3 = 2 r 2. 200 + 10 + 2 = 212, with 2 left. 638 ÷ 3 = 212 r 2."
+   "So 600 ÷ 3 = 200, 30 ÷ 3 = 10, 8 ÷ 3 = 2 r 2. 638 ÷ 3 = 212 r 2."
   ],
   "why": "We split 638 into parts. We divide each part and add. The last part leaves the remainder.",
   "say": [
@@ -165,7 +165,7 @@
    "400 is 4 hundreds. Count in 2s to 4: 2, 4.",
    "80 is 8 tens. Count in 2s to 8: 2, 4, 6, 8.",
    "6 ÷ 2: count in 2s to 6: 2, 4, 6.",
-   "So 400 ÷ 2 = 200, 80 ÷ 2 = 40, 6 ÷ 2 = 3. 200 + 40 + 3 = 243. 486 ÷ 2 = 243."
+   "So 400 ÷ 2 = 200, 80 ÷ 2 = 40, 6 ÷ 2 = 3. 486 ÷ 2 = 200 + 40 + 3 = 243."
   ],
   "why": "We split 486 into parts that 2 divides. We divide each part, then add the answers.",
   "say": [
@@ -181,7 +181,7 @@
   "steps": [
    "500 is 5 hundreds. Share them into 5 groups.",
    "25 ÷ 5: count in 5s to 25: 5, 10, 15, 20, 25.",
-   "So 500 ÷ 5 = 100 and 25 ÷ 5 = 5. 100 + 5 = 105. 525 ÷ 5 = 105."
+   "So 500 ÷ 5 = 100 and 25 ÷ 5 = 5. 525 ÷ 5 = 100 + 5 = 105."
   ],
   "why": "We split 525 into parts that 5 divides. We divide each part, then add the answers.",
   "say": [
@@ -197,7 +197,7 @@
   "steps": [
    "600 is 6 hundreds. Share them into 6 groups.",
    "36 ÷ 6: count in 6s to 36: 6, 12, 18, 24, 30, 36.",
-   "So 600 ÷ 6 = 100 and 36 ÷ 6 = 6. 100 + 6 = 106. 636 ÷ 6 = 106."
+   "So 600 ÷ 6 = 100 and 36 ÷ 6 = 6. 636 ÷ 6 = 100 + 6 = 106."
   ],
   "why": "We split 636 into parts that 6 divides. We divide each part, then add the answers.",
   "say": [
@@ -216,7 +216,7 @@
    "800 is 8 hundreds. Count in 4s to 8: 4, 8.",
    "40 is 4 tens. Share them into 4 groups.",
    "8 ÷ 4: count in 4s to 8: 4, 8.",
-   "So 800 ÷ 4 = 200, 40 ÷ 4 = 10, 8 ÷ 4 = 2. 200 + 10 + 2 = 212. 848 ÷ 4 = 212. 1 piece is 212 cm long."
+   "So 800 ÷ 4 = 200, 40 ÷ 4 = 10, 8 ÷ 4 = 2. 848 ÷ 4 = 200 + 10 + 2 = 212. 1 piece is 212 cm long."
   ],
   "why": "We split 848 into parts that 4 divides. We divide each part, then add the answers.",
   "say": [
@@ -234,7 +234,7 @@
    "300 is 3 hundreds. Share them into 3 groups.",
    "60 is 6 tens. Count in 3s to 6: 3, 6.",
    "15 ÷ 3: count in 3s to 15: 3, 6, 9, 12, 15.",
-   "So 300 ÷ 3 = 100, 60 ÷ 3 = 20, 15 ÷ 3 = 5. 100 + 20 + 5 = 125. 375 ÷ 3 = 125."
+   "So 300 ÷ 3 = 100, 60 ÷ 3 = 20, 15 ÷ 3 = 5. 375 ÷ 3 = 100 + 20 + 5 = 125."
   ],
   "why": "We split 375 into parts that 3 divides. We divide each part, then add the answers.",
   "say": [

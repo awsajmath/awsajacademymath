@@ -64,7 +64,7 @@
    "84 is 80 and 4.",
    "80 is 8 tens. Count in 4s to 8: 4, 8.",
    "4 ones: share them into 4 groups.",
-   "So 80 ÷ 4 = 20 and 4 ÷ 4 = 1. 20 + 1 = 21. 84 ÷ 4 = 21."
+   "So 80 ÷ 4 = 20 and 4 ÷ 4 = 1. 84 ÷ 4 = 20 + 1 = 21."
   ],
   "why": "We split 84 into parts that 4 divides. We divide each part, then add the answers.",
   "say": [
@@ -96,7 +96,7 @@
    "66 is 60 and 6.",
    "60 is 6 tens. Count in 2s to 6: 2, 4, 6.",
    "6 ÷ 2: count in 2s to 6: 2, 4, 6.",
-   "So 60 ÷ 2 = 30 and 6 ÷ 2 = 3. 30 + 3 = 33. 66 ÷ 2 = 33."
+   "So 60 ÷ 2 = 30 and 6 ÷ 2 = 3. 66 ÷ 2 = 30 + 3 = 33."
   ],
   "why": "We split 66 into parts that 2 divides. We divide each part, then add the answers.",
   "say": [
@@ -128,7 +128,7 @@
    "69 is 60 and 9.",
    "60 is 6 tens. Count in 3s to 6: 3, 6.",
    "9 ÷ 3: count in 3s to 9: 3, 6, 9.",
-   "So 60 ÷ 3 = 20 and 9 ÷ 3 = 3. 20 + 3 = 23. 69 ÷ 3 = 23."
+   "So 60 ÷ 3 = 20 and 9 ÷ 3 = 3. 69 ÷ 3 = 20 + 3 = 23."
   ],
   "why": "We split 69 into parts that 3 divides. We divide each part, then add the answers.",
   "say": [
@@ -176,7 +176,7 @@
    "64 is 60 and 4.",
    "60 is 6 tens. Count in 2s to 6: 2, 4, 6.",
    "4 ÷ 2: count in 2s to 4: 2, 4.",
-   "So 60 ÷ 2 = 30 and 4 ÷ 2 = 2. 30 + 2 = 32. 64 ÷ 2 = 32."
+   "So 60 ÷ 2 = 30 and 4 ÷ 2 = 2. 64 ÷ 2 = 30 + 2 = 32."
   ],
   "why": "We split 64 into parts that 2 divides. We divide each part, then add the answers.",
   "say": [
@@ -194,7 +194,7 @@
    "86 is 80 and 6.",
    "80 is 8 tens. Count in 2s to 8: 2, 4, 6, 8.",
    "6 ÷ 2: count in 2s to 6: 2, 4, 6.",
-   "So 80 ÷ 2 = 40 and 6 ÷ 2 = 3. 40 + 3 = 43. 86 ÷ 2 = 43."
+   "So 80 ÷ 2 = 40 and 6 ÷ 2 = 3. 86 ÷ 2 = 40 + 3 = 43."
   ],
   "why": "We split 86 into parts that 2 divides. We divide each part, then add the answers.",
   "say": [

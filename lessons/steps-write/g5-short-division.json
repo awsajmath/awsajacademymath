@@ -66,7 +66,7 @@
  "ido-2": {
   "goal": "We find: 24,642 ÷ 6 = ?",
   "steps": [
-   "Write 24,642 under the bar, 6 in front. 2 is less than 6.",
+   "Write 24,642 under the bar, 6 in front. 2 is less than 6. Start with 24.",
    "Thousands: 24 ÷ 6 = 4. Write 4 above.",
    "Hundreds: 6 ÷ 6 = 1. Write 1 above.",
    "Tens: 4 ÷ 6 = 0 r 4. Write 0 above. Exchange: 4 small before the next digit.",
@@ -103,7 +103,7 @@
   "goal": "We find: 262 ÷ 3 = ? r ?",
   "steps": [
    "Write 262 under the bar and 3 in front.",
-   "Hundreds: 2 is less than 3. Leave its box empty.",
+   "Hundreds: 2 is less than 3. Leave its box empty. Start with 26.",
    "Tens: 26 ÷ 3 = 8 r 2. Write 8 above. Exchange: 2 small before the next digit.",
    "Ones: 22 ÷ 3 = 7 r 1. Write 7 above. 1 is left: write r 1.",
    "So 262 ÷ 3 = 87 r 1."
@@ -190,12 +190,12 @@
  "youdo-5": {
   "goal": "We find: how many full boxes 18,451 strawberries make.",
   "steps": [
-   "Ten thousands: 1 is less than 8. Leave its box empty.",
+   "Ten thousands: 1 is less than 8. Leave its box empty. Start with 18.",
    "Thousands: 18 ÷ 8 = 2 r 2. Write 2 above. Exchange: 2 small before the next digit.",
    "Hundreds: 24 ÷ 8 = 3. Write 3 above.",
    "Tens: 5 ÷ 8 = 0 r 5. Write 0 above. Exchange: 5 small before the next digit.",
-   "Ones: 51 ÷ 8 = 6 r 3. Write 6 above. Do the 3 left fill a box? No.",
-   "So 18,451 ÷ 8 = 2,306 r 3. 2,306 full boxes."
+   "Ones: 51 ÷ 8 = 6 r 3. Write 6 above. 3 is left: write r 3.",
+   "So 18,451 ÷ 8 = 2,306 r 3. The 3 left do not fill a box: 2,306 full boxes."
   ],
   "why": "We divide each place from the left. What is left is exchanged into the next place. What is left at the ones is the remainder.",
   "say": [
@@ -208,7 +208,7 @@
  "youdo-6": {
   "goal": "We find: how many rides so all 1,136 visitors go once.",
   "steps": [
-   "Write 1,136 under the bar, 7 in front. 1 is less than 7.",
+   "Write 1,136 under the bar, 7 in front. 1 is less than 7. Start with 11.",
    "Hundreds: 11 ÷ 7 = 1 r 4. Write 1 above. Exchange: 4 small before the next digit.",
    "Tens: 43 ÷ 7 = 6 r 1. Write 6 above. Exchange: 1 small before the next digit.",
    "Ones: 16 ÷ 7 = 2 r 2. Write 2 above. 2 is left: write r 2.",
@@ -246,7 +246,7 @@
   "goal": "We find: how many tables are needed for 349 guests.",
   "steps": [
    "Write 349 under the bar and 8 in front.",
-   "Hundreds: 3 is less than 8. Leave its box empty.",
+   "Hundreds: 3 is less than 8. Leave its box empty. Start with 34.",
    "Tens: 34 ÷ 8 = 4 r 2. Write 4 above. Exchange: 2 small before the next digit.",
    "Ones: 29 ÷ 8 = 3 r 5. Write 3 above. 5 is left: write r 5.",
    "Do the guests left over need a table? Yes. Add 1 more table.",

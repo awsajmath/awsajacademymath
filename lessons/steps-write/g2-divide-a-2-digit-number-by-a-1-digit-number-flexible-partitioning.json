@@ -50,7 +50,7 @@
   "steps": [
    "30 is 3 tens. Share them into 3 groups.",
    "12 ÷ 3: count in 3s to 12: 3, 6, 9, 12.",
-   "So 30 ÷ 3 = 10 and 12 ÷ 3 = 4. 10 + 4 = 14. 42 ÷ 3 = 14."
+   "So 30 ÷ 3 = 10 and 12 ÷ 3 = 4. 42 ÷ 3 = 10 + 4 = 14."
   ],
   "why": "We split 42 into parts that 3 divides. We divide each part, then add the answers.",
   "say": [
@@ -66,7 +66,7 @@
   "steps": [
    "30 is 3 tens. Share them into 3 groups.",
    "21 ÷ 3: count in 3s to 21: 3, 6, 9, 12, 15, 18, 21.",
-   "So 30 ÷ 3 = 10 and 21 ÷ 3 = 7. 10 + 7 = 17. 51 ÷ 3 = 17."
+   "So 30 ÷ 3 = 10 and 21 ÷ 3 = 7. 51 ÷ 3 = 10 + 7 = 17."
   ],
   "why": "We split 51 into parts that 3 divides. We divide each part, then add the answers.",
   "say": [
@@ -82,7 +82,7 @@
   "steps": [
    "80 is 8 tens. Count in 4s to 8: 4, 8.",
    "16 ÷ 4: count in 4s to 16: 4, 8, 12, 16.",
-   "So 80 ÷ 4 = 20 and 16 ÷ 4 = 4. 20 + 4 = 24. 96 ÷ 4 = 24."
+   "So 80 ÷ 4 = 20 and 16 ÷ 4 = 4. 96 ÷ 4 = 20 + 4 = 24."
   ],
   "why": "We split 96 into parts that 4 divides. We divide each part, then add the answers.",
   "say": [
@@ -98,7 +98,7 @@
   "steps": [
    "30 is 3 tens. Share them into 3 groups.",
    "18 ÷ 3: count in 3s to 18: 3, 6, 9, 12, 15, 18.",
-   "So 30 ÷ 3 = 10 and 18 ÷ 3 = 6. 10 + 6 = 16. 48 ÷ 3 = 16."
+   "So 30 ÷ 3 = 10 and 18 ÷ 3 = 6. 48 ÷ 3 = 10 + 6 = 16."
   ],
   "why": "We split 48 into parts that 3 divides. We divide each part, then add the answers.",
   "say": [
@@ -116,7 +116,7 @@
    "The last part is 72 − 40 = 32.",
    "40 is 4 tens. Share them into 4 groups.",
    "32 ÷ 4: count in 4s to 32: 4, 8, 12 ... 32.",
-   "So 40 ÷ 4 = 10 and 32 ÷ 4 = 8. 10 + 8 = 18. 72 ÷ 4 = 18."
+   "So 40 ÷ 4 = 10 and 32 ÷ 4 = 8. 72 ÷ 4 = 10 + 8 = 18."
   ],
   "why": "We split 72 into parts that 4 divides. We divide each part, then add the answers.",
   "say": [
@@ -132,7 +132,7 @@
   "steps": [
    "30 is 3 tens. Share them into 3 groups.",
    "15 ÷ 3: count in 3s to 15: 3, 6, 9, 12, 15.",
-   "So 30 ÷ 3 = 10 and 15 ÷ 3 = 5. 10 + 5 = 15. 45 ÷ 3 = 15."
+   "So 30 ÷ 3 = 10 and 15 ÷ 3 = 5. 45 ÷ 3 = 10 + 5 = 15."
   ],
   "why": "We split 45 into parts that 3 divides. We divide each part, then add the answers.",
   "say": [
@@ -148,7 +148,7 @@
   "steps": [
    "40 is 4 tens. Share them into 4 groups.",
    "16 ÷ 4: count in 4s to 16: 4, 8, 12, 16.",
-   "So 40 ÷ 4 = 10 and 16 ÷ 4 = 4. 10 + 4 = 14. 56 ÷ 4 = 14."
+   "So 40 ÷ 4 = 10 and 16 ÷ 4 = 4. 56 ÷ 4 = 10 + 4 = 14."
   ],
   "why": "We split 56 into parts that 4 divides. We divide each part, then add the answers.",
   "say": [
@@ -167,7 +167,7 @@
    "The last part is 92 − 80 = 12.",
    "80 is 8 tens. Count in 4s to 8: 4, 8.",
    "12 ÷ 4: count in 4s to 12: 4, 8, 12.",
-   "So 80 ÷ 4 = 20 and 12 ÷ 4 = 3. 20 + 3 = 23. 92 ÷ 4 = 23. Each girl gets 23 beads."
+   "So 80 ÷ 4 = 20 and 12 ÷ 4 = 3. 92 ÷ 4 = 20 + 3 = 23. Each girl gets 23 beads."
   ],
   "why": "We split 92 into parts that 4 divides. We divide each part, then add the answers.",
   "say": [
@@ -185,7 +185,7 @@
    "The last part is 81 − 60 = 21.",
    "60 is 6 tens. Count in 3s to 6: 3, 6.",
    "21 ÷ 3: count in 3s to 21: 3, 6, 9, 12, 15, 18, 21.",
-   "So 60 ÷ 3 = 20 and 21 ÷ 3 = 7. 20 + 7 = 27. 81 ÷ 3 = 27."
+   "So 60 ÷ 3 = 20 and 21 ÷ 3 = 7. 81 ÷ 3 = 20 + 7 = 27."
   ],
   "why": "We split 81 into parts that 3 divides. We divide each part, then add the answers.",
   "say": [
@@ -204,7 +204,7 @@
    "The last part is 38 − 20 = 18.",
    "20 is 2 tens. Share them into 2 groups.",
    "18 ÷ 2: count in 2s to 18: 2, 4, 6 ... 18.",
-   "So 20 ÷ 2 = 10 and 18 ÷ 2 = 9. 10 + 9 = 19. 38 ÷ 2 = 19."
+   "So 20 ÷ 2 = 10 and 18 ÷ 2 = 9. 38 ÷ 2 = 10 + 9 = 19."
   ],
   "why": "We split 38 into parts that 2 divides. We divide each part, then add the answers.",
   "say": [
@@ -222,7 +222,7 @@
    "The last part is 57 − 30 = 27.",
    "30 is 3 tens. Share them into 3 groups.",
    "27 ÷ 3: count in 3s to 27: 3, 6, 9 ... 27.",
-   "So 30 ÷ 3 = 10 and 27 ÷ 3 = 9. 10 + 9 = 19. 57 ÷ 3 = 19."
+   "So 30 ÷ 3 = 10 and 27 ÷ 3 = 9. 57 ÷ 3 = 10 + 9 = 19."
   ],
   "why": "We split 57 into parts that 3 divides. We divide each part, then add the answers.",
   "say": [
@@ -240,7 +240,7 @@
    "The last part is 75 − 50 = 25.",
    "50 is 5 tens. Share them into 5 groups.",
    "25 ÷ 5: count in 5s to 25: 5, 10, 15, 20, 25.",
-   "So 50 ÷ 5 = 10 and 25 ÷ 5 = 5. 10 + 5 = 15. 75 ÷ 5 = 15. There are 15 crayons in each box."
+   "So 50 ÷ 5 = 10 and 25 ÷ 5 = 5. 75 ÷ 5 = 10 + 5 = 15. There are 15 crayons in each box."
   ],
   "why": "We split 75 into parts that 5 divides. We divide each part, then add the answers.",
   "say": [

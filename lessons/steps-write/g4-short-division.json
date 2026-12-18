@@ -130,7 +130,7 @@
   "goal": "We find: 296 ÷ 4 = ?",
   "steps": [
    "Write 296 under the bar and 4 in front.",
-   "Hundreds: 2 is less than 4. Leave its box empty.",
+   "Hundreds: 2 is less than 4. Leave its box empty. Start with 29.",
    "Tens: 29 ÷ 4 = 7 r 1. Write 7 above. Exchange: 1 small before the next digit.",
    "Ones: 16 ÷ 4 = 4. Write 4 above.",
    "So 296 ÷ 4 = 74."
@@ -198,7 +198,7 @@
   "steps": [
    "Ali and 3 friends is 4 people.",
    "Write 236 under the bar and 4 in front.",
-   "Hundreds: 2 is less than 4. Leave its box empty.",
+   "Hundreds: 2 is less than 4. Leave its box empty. Start with 23.",
    "Tens: 23 ÷ 4 = 5 r 3. Write 5 above. Exchange: 3 small before the next digit.",
    "Ones: 36 ÷ 4 = 9. Write 9 above.",
    "So 236 ÷ 4 = 59. Each person gets 59 marbles."
@@ -234,7 +234,7 @@
   "steps": [
    "Noor and 4 friends is 5 people.",
    "Write 145 under the bar and 5 in front.",
-   "Hundreds: 1 is less than 5. Leave its box empty.",
+   "Hundreds: 1 is less than 5. Leave its box empty. Start with 14.",
    "Tens: 14 ÷ 5 = 2 r 4. Write 2 above. Exchange: 4 small before the next digit.",
    "Ones: 45 ÷ 5 = 9. Write 9 above.",
    "So 145 ÷ 5 = 29. Each person gets 29 stickers."

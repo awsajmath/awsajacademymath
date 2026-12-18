@@ -69,7 +69,7 @@
   "goal": "We find: how many tables are needed for 150 people.",
   "steps": [
    "Write 150 under the bar and 8 in front.",
-   "Hundreds: 1 is less than 8. Leave its box empty.",
+   "Hundreds: 1 is less than 8. Leave its box empty. Start with 15.",
    "Tens: 15 ÷ 8 = 1 r 7. Write 1 above. Exchange: 7 small before the next digit.",
    "Ones: 70 ÷ 8 = 8 r 6. Write 8 above. 6 is left: write r 6.",
    "Do the people left over need a table? Yes. Add 1 more table.",
@@ -139,7 +139,7 @@
   "goal": "We find: how many packs are needed for 243 notebooks.",
   "steps": [
    "Write 243 under the bar and 5 in front.",
-   "Hundreds: 2 is less than 5. Leave its box empty.",
+   "Hundreds: 2 is less than 5. Leave its box empty. Start with 24.",
    "Tens: 24 ÷ 5 = 4 r 4. Write 4 above. Exchange: 4 small before the next digit.",
    "Ones: 43 ÷ 5 = 8 r 3. Write 8 above. 3 is left: write r 3.",
    "Do the notebooks left over need a pack? Yes. Add 1 more pack.",

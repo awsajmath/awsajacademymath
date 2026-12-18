@@ -195,7 +195,7 @@
   "goal": "We find: 4,914 ÷ 7 = ?",
   "steps": [
    "Write 4,914 under the bar and 7 in front.",
-   "Thousands: 4 is less than 7. Leave its box empty.",
+   "Thousands: 4 is less than 7. Leave its box empty. Start with 49.",
    "Hundreds: 49 ÷ 7 = 7. Write 7 above.",
    "Tens: 1 ÷ 7 = 0 r 1. Write 0 above. Exchange: 1 small before the next digit.",
    "Ones: 14 ÷ 7 = 2. Write 2 above.",
@@ -212,7 +212,7 @@
  "youdo-5": {
   "goal": "We find: one part of 7,365 in 5 equal parts.",
   "steps": [
-   "Write 7,365 under the bar and 5 in front.",
+   "Write 7,365 under the division bar and 5 in front.",
    "Thousands: 7 ÷ 5 = 1 r 2. Write 1 above. Exchange: 2 small before the next digit.",
    "Hundreds: 23 ÷ 5 = 4 r 3. Write 4 above. Exchange: 3 small before the next digit.",
    "Tens: 36 ÷ 5 = 7 r 1. Write 7 above. Exchange: 1 small before the next digit.",
