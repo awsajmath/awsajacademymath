@@ -1145,3 +1145,60 @@ ROUND8_RULES += [
     {"type": "fractions_order", "grades": "G4", "note": "round 8: order three fractions (in the picture)", "pattern": ORD8_WORDS, "pic": ORD8_PIC},
     {"type": "fractions_order", "grades": "G4", "note": "round 8: mark three fractions, write them in ascending order", "pattern": ORD8_TEXT},
 ]
+
+
+# ---- round 8, part 3: more two-step stories for fractions_story2 (rest: a fraction of a part or of what is left;
+# whole: find the whole from what is left; perim: the perimeter of a rectangle or a triangle)
+_F9 = r"\d+/\d+"
+STORY9 = [
+    (r"^A class has \d+ children\. %s of the children are boys\. %s of the boys wear glasses\. How many boys wear glasses\? \|\s*$" % (_F9, _F9), "G5", {"kind": "rest", "tier": 0}),
+    (r"^%s has QR \d+\. (?:She|He) spends 1/\d+ of it\. Then (?:she|he) spends 1/\d+ of what is left\. How much does %s have now\? \|\s*$" % (_NAME, _NAME), "G5", {"kind": "rest", "tier": 1}),
+    (r"^A school has \d+ students\. %s of them are girls\. %s of the boys play football\. How many boys play football\? \|\s*$" % (_F9, _F9), "G5", {"kind": "rest", "tier": 2}),
+    (r"^A shop has \d+ boxes of \w+\. It sells %s of the boxes on \w+ and %s of the boxes on \w+\. How many boxes are left\? \|\s*$" % (_F9, _F9), "G4", {"kind": "rest", "tier": 3}),
+    (r"^%s drinks %s of a bottle of juice\. There is \d+ ml left\. How much juice was in the full bottle\? \|\s*$" % (_NAME, _F9), "G4", {"kind": "whole", "tier": 0}),
+    (r"^A school spends %s of its money on books\. It spends QR [\d,]+ on books\. How much money does the school have\? How much is left\? \|\s*$" % _F9, "G4", {"kind": "whole", "tier": 1}),
+    (r"^%s spends %s of (?:her|his) money on a book\. (?:She|He) has QR \d+ left\. Find the cost of the book\. \|\s*$" % (_NAME, _F9), "G5", {"kind": "whole", "tier": 2}),
+    (r"^A rectangle is (?:\d+ )?%s m long and %s m wide\. Find the perimeter\. \| Perimeter = m$" % (_F9, _F9), "G5", {"kind": "perim", "tier": 1}),
+    (r"^A triangle has sides \d+ %s cm, \d+ %s cm and \d+ %s cm\. Find the perimeter\. \|\s*$" % (_F9, _F9, _F9), "G5", {"kind": "perim", "tier": 3}),
+]
+PERIM9_WORDS = r"^Find the perimeter of the rectangle\. \| (?:Perimeter = cm|\d+ \d+/\d+ \+ \d+ \d+/\d+ = m Perimeter = m)$"
+PERIM9_PIC = r"^(?:\d+\.\d cm \d+\.\d cm|\d+ \d+ \d+ m \d+ \d+ \d+ m)$"
+
+
+def story9_params(text, answer, pic, P):
+    for pat, grades, base in STORY9:
+        if re.match(pat, text):
+            return dict(base, key=None)
+    if re.match(PERIM9_WORDS, text):
+        s = _pic_text(pic)
+        if re.match(PERIM9_PIC, s):
+            return {"kind": "perim", "tier": 0 if "." in s else 2, "key": None}
+    return {}
+
+
+def _story2_all(text, answer, pic, P):
+    return story2_params(text, answer, pic, P) or story9_params(text, answer, pic, P)
+
+
+ROUND5_PARAMS["fractions_story2"] = _story2_all
+for _pat, _g, _b in STORY9:
+    ROUND8_RULES.append({"type": "fractions_story2", "grades": _g, "note": "round 8: two-step story (" + _b["kind"] + ")", "pattern": _pat})
+ROUND8_RULES.append({"type": "fractions_story2", "grades": "G4 G5", "note": "round 8: perimeter of a rectangle (in the picture)", "pattern": PERIM9_WORDS, "pic": PERIM9_PIC})
+
+
+# fractions_addsub: same-denominator sums in the picture (G4 Add and subtract fractions, same denominator)
+ADD9_WORDS = r"^(?:Use the bars\. Add|Add or subtract the numerators|Find the answers\. Write answers greater than 1 as mixed numbers)\. \|\s*$"
+ADD9_PIC = r"^(\d+) (\d+) \+ (\d+) \2 = (?:\2 =|\d+ \d+ − \d+ \d+ =|\2 = \d+ (\d+) − \d+ \4 = \4 =)$"
+
+
+def addsub9_params(text, answer, pic, P):
+    if not re.match(ADD9_WORDS, text):
+        return {}
+    m = re.match(ADD9_PIC, _pic_text(pic))
+    if not m:
+        return {}
+    return {"op": "+", "tier": 2 if int(m.group(1)) + int(m.group(3)) > int(m.group(2)) else 1, "key": None}
+
+
+ROUND5_PARAMS["fractions_addsub"] = addsub9_params
+ROUND8_RULES.append({"type": "fractions_addsub", "grades": "G4", "note": "round 8: add fractions with the same denominator (in the picture)", "pattern": ADD9_WORDS, "pic": ADD9_PIC})

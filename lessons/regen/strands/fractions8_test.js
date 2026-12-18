@@ -33,6 +33,7 @@ function decOut(a) {
 const money = (a) => { const h = a[0] * 100 / a[1], s = String(Math.round(h)).padStart(3, '0'); return s.slice(0, -2) + '.' + s.slice(-2); };
 const FR = '(\\d+ \\d+\\/\\d+|\\d+\\/\\d+|\\d+)';
 const D = '(\\d+(?:\\.\\d+)?)';
+const fmtN = (n) => String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ',');
 
 const ADD_IDS = ['sp', 'si', 'rp', 'th', 'rm', 'ma', 'ws', 'wr', 'nm', 'nw'], SUB_IDS = ['sp', 'si', 'rp', 'rn'];
 
@@ -148,6 +149,48 @@ const solve = {
       const t = +m[1] + +m[2];
       return { answer: [decOut(Q(t, 10))], score: [t < 10 ? 0 : 1] };
     }
+    const FQ = '(\\d+)/(\\d+)', of = (n, a, b) => { H.ok((n * a) % b === 0, 'fractions_story2: a whole number of ' + n); return n * a / b; };
+    if ((m = new RegExp('^\\w+\'s (?:class|farm) has (\\d+) \\w+\\. ' + FQ + ' of the \\w+ are \\w+\\. ' + FQ + ' of the \\w+ (?:wear glasses|are white)\\.$').exec(s))) {
+      return { answer: [fmtN(of(of(+m[1], +m[2], +m[3]), +m[4], +m[5]))], score: [0] };
+    }
+    if ((m = new RegExp('^\\w+ has QR (\\d+)\\. \\w+ spends ' + FQ + ' of it\\. Then \\w+ spends ' + FQ + ' of what is left\\.$').exec(s))) {
+      const L = +m[1] - of(+m[1], +m[2], +m[3]);
+      return { answer: [fmtN(L - of(L, +m[4], +m[5]))], score: [1] };
+    }
+    if ((m = new RegExp('^\\w+\'s school has ([\\d,]+) students\\. ' + FQ + ' of them are girls\\. The rest are boys\\. ' + FQ + ' of the boys play football\\.$').exec(s))) {
+      const N = +m[1].replace(/,/g, ''), b = N - of(N, +m[2], +m[3]);
+      return { answer: [fmtN(of(b, +m[4], +m[5]))], score: [2] };
+    }
+    if ((m = new RegExp('^\\w+\'s shop has (\\d+) boxes of dates\\. \\w+ sells ' + FQ + ' of the boxes on Monday and ' + FQ + ' of the boxes on Tuesday\\.$').exec(s))) {
+      const N = +m[1], L = N - of(N, +m[2], +m[3]) - of(N, +m[4], +m[5]);
+      H.ok(L > 0 && L !== N - L, 'fractions_story2: some boxes are left, not as many as were sold');
+      return { answer: [fmtN(L)], score: [3] };
+    }
+    if ((m = new RegExp('^\\w+ drinks ' + FQ + ' of a bottle of juice\\. There is ([\\d,]+) ml left\\.$').exec(s))) {
+      const a = +m[1], b = +m[2], L = +m[3].replace(/,/g, '');
+      H.ok((L % (b - a)) === 0, 'fractions_story2: equal parts');
+      return { answer: [fmtN(L / (b - a) * b)], score: [0] };
+    }
+    if ((m = new RegExp('^\\w+\'s school spends ' + FQ + ' of its money on books\\. It spends QR ([\\d,]+) on books\\.$').exec(s))) {
+      const a = +m[1], b = +m[2], X = +m[3].replace(/,/g, ''), T = X / a * b;
+      H.ok(X % a === 0, 'fractions_story2: equal parts');
+      return { answer: [fmtN(T), fmtN(T - X)], score: [1] };
+    }
+    if ((m = new RegExp('^\\w+ has some money\\. \\w+ spends ' + FQ + ' of it on a book\\. \\w+ has QR ([\\d,]+) left\\.$').exec(s))) {
+      const a = +m[1], b = +m[2], X = +m[3].replace(/,/g, '');
+      H.ok(X % (b - a) === 0, 'fractions_story2: equal parts');
+      return { answer: [fmtN(X / (b - a) * a)], score: [2] };
+    }
+    if ((m = /^\w+ draws a rectangle\. It is (\d+\.\d) cm long and (\d+\.\d) cm wide\.$/.exec(s))) {
+      return { answer: [decOut(qmul(qadd(num(m[1]), num(m[2])), Q(2)))], score: [0] };
+    }
+    if ((m = new RegExp('^\\w+ has a garden in the shape of a rectangle\\. It is ' + FR + ' m long and ' + FR + ' m wide\\.$').exec(s))) {
+      const x = parts(m[1]), y = parts(m[2]);
+      return { answer: fracOut(qmul(qadd(num(m[1]), num(m[2])), Q(2))), score: [x.w && y.w ? 2 : 1] };
+    }
+    if ((m = new RegExp('^\\w+ draws a triangle\\. Its sides are ' + FR + ' cm, ' + FR + ' cm and ' + FR + ' cm\\.$').exec(s))) {
+      return { answer: fracOut(qadd(qadd(num(m[1]), num(m[2])), num(m[3]))), score: [3] };
+    }
     m = /has (\d+) dh\. \w+ has (\d+) dh\. 100 dh = QR 1\./.exec(s);
     H.ok(!!m, 'fractions_story2: a story the solver knows: ' + s);
     const t = +m[1] + +m[2];
@@ -163,10 +206,11 @@ const params = {
   fractions_twoways: [{}].concat(range(4).map((i) => ({ tier: i, grades: ['G4'] }))),
   fractions_three: [{}].concat(range(5).map((i) => ({ tier: i, grades: ['G5'] }))),
   fractions_story2: [{ kind: 'take', num: 'tenths', grades: ['G3'] }, { kind: 'take', num: 'cm', grades: ['G3'] }, { kind: 'take', num: 'dec', grades: ['G4'] }, { kind: 'take', num: 'frac', grades: ['G4', 'G5'] },
-    { kind: 'change', grades: ['G4', 'G5'] }, { kind: 'addsplit', grades: ['G3'] }]
+    { kind: 'change', grades: ['G4', 'G5'] }, { kind: 'addsplit', grades: ['G3'] }, { kind: 'rest', grades: ['G5'] }, { kind: 'whole', grades: ['G4'] }, { kind: 'perim', grades: ['G5'] }]
     .concat(range(3).map((i) => ({ kind: 'take', num: 'tenths', tier: i, grades: ['G3'] })), range(3).map((i) => ({ kind: 'take', num: 'cm', tier: i, grades: ['G3'] })),
       range(4).map((i) => ({ kind: 'take', num: 'dec', tier: i, grades: ['G4'] })), range(5).map((i) => ({ kind: 'take', num: 'frac', tier: i, grades: ['G4'] })),
-      range(3).map((i) => ({ kind: 'change', tier: i, grades: ['G5'] })), range(3).map((i) => ({ kind: 'addsplit', tier: i, grades: ['G3'] })))
+      range(3).map((i) => ({ kind: 'change', tier: i, grades: ['G5'] })), range(3).map((i) => ({ kind: 'addsplit', tier: i, grades: ['G3'] })),
+      range(4).map((i) => ({ kind: 'rest', tier: i, grades: ['G4', 'G5'] })), range(3).map((i) => ({ kind: 'whole', tier: i, grades: ['G4', 'G5'] })), range(4).map((i) => ({ kind: 'perim', tier: i, grades: ['G4', 'G5'] })))
 };
 const pages = [
   [[{ type: 'fractions_missing', params: { grade: 'G4', tier: 2 } }], { count: 8, level: 'mixed' }],

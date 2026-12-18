@@ -3532,7 +3532,9 @@
   //                      3 colors, n/d = []/d + []/d ("Look at the colors. Complete the sum.").
   //   fractions_three    three fractions added and subtracted (a + b + c, a − b + c, a − b − c); the answer in lowest terms.
   //   fractions_story2   two-step stories (params.kind): take (two or three amounts used or given away), change (buy, pay, find
-  //                      the change), addsplit (put two amounts together, then share into 10 or 100 equal parts).
+  //                      the change), addsplit (put two amounts together, then share into 10 or 100 equal parts), rest (a fraction
+  //                      of a part, of what is left, of the rest, or two fractions of one amount), whole (find the whole from
+  //                      what is left), perim (the perimeter of a rectangle or a triangle with decimal or fraction sides).
   // Solvers: strands/fractions8_test.js (they read the frame, the picture's colors and the story only).
   function fr8(o) { return M(o.w, o.n, o.d); }
   function val8(o) { return q5(o.w * o.d + o.n, o.d); }
@@ -3733,11 +3735,14 @@
     dec: [{ c: 'w1' }, { c: 'w2' }, { c: 'x1' }, { c: 'x2' }],
     frac: [{ c: 'f0' }, { c: 'f1' }, { c: 'f2' }, { c: 'f3' }, { c: 'f4' }],
     change: [{ c: 'two' }, { c: 'each' }, { c: 'per' }],
-    addsplit: [{ c: 's0' }, { c: 's1' }, { c: 's2' }]
+    addsplit: [{ c: 's0' }, { c: 's1' }, { c: 's2' }],
+    rest: [{ c: 'part' }, { c: 'rest' }, { c: 'other' }, { c: 'both' }],
+    whole: [{ c: 'w0' }, { c: 'w1' }, { c: 'w2' }],
+    perim: [{ c: 'p0' }, { c: 'p1' }, { c: 'p2' }, { c: 'p3' }]
   };
   Object.keys(T8S).forEach(function (k) { T8S[k].forEach(function (t) { t.simple = 1; }); });
   function s8key(P) { return P.kind === 'take' ? (T8S[P.num] ? P.num : 'frac') : T8S[P.kind] ? P.kind : 'change'; }
-  var DEF8 = { tenths: 1, cm: 1, dec: 1, frac: 2, change: 1, addsplit: 1 };
+  var DEF8 = { tenths: 1, cm: 1, dec: 1, frac: 2, change: 1, addsplit: 1, rest: 1, whole: 1, perim: 1 };
   var OBJ8 = ['straws', 'pencils', 'stickers', 'dates', 'cards', 'shells'];
   function names8(r, k) { var out = []; while (out.length < k) { var n = pick(r, K.NAMES); if (out.indexOf(n) < 0) out.push(n); } return out; }
   function pickStory8(r, t, P) {
@@ -3787,6 +3792,39 @@
         else { var pp = ri(r, 12, 48) * 10, ln = pick(r, [15, 25, 5, 35]); cost = pp * ln / 10; if (cost !== Math.round(cost) || pp % 100 === 0) continue; items = [pp, ln]; }
         var note = notes.filter(function (q) { return q * 100 > cost; })[0]; if (!note || note * 100 - cost < 20 || note * 100 === 2 * cost) continue;
         v.c = t.c; v.items = items; v.cost = cost; v.note = note; return v;
+      }
+      if (key === 'rest') {
+        var fb, fd, fa, fc, N;
+        if (t.c === 'rest') { fb = ri(r, 2, 4); fa = 1; fd = ri(r, 2, 5); fc = 1; N = ri(r, 4, 20) * 10; if ((N % fb) || ((N - N / fb) % fd)) continue; }
+        else if (t.c === 'part') { fb = ri(r, 3, 6); fa = coprimeIn8(r, 2, fb - 1, fb); fd = ri(r, 2, 5); fc = ri(r, 1, fd - 1); if (fa == null || gcd(fc, fd) !== 1) continue; N = fb * ri(r, 2, 12); if ((N / fb * fa) % fd) continue; }
+        else if (t.c === 'other') { fb = ri(r, 3, 9); fa = coprimeIn8(r, 2, fb - 1, fb); fd = ri(r, 2, 5); fc = ri(r, 1, fd - 1); if (fa == null || gcd(fc, fd) !== 1) continue; N = fb * ri(r, 10, 70); if (N > 600 || ((N - N / fb * fa) % fd) || (N - N / fb * fa) / fd * fc < 10) continue; }
+        else { var D9 = [2, 3, 4, 5, 6, 8, 10]; fb = pick(r, D9); fd = pick(r, D9); if (fb === fd) continue; fa = coprimeIn8(r, 1, fb - 1, fb); fc = coprimeIn8(r, 1, fd - 1, fd); if (fa == null || fc == null || fa * fd + fc * fb >= fb * fd) continue; var L9 = lcm(fb, fd); N = L9 * ri(r, 2, Math.floor(200 / L9)); if (N < 30 || 2 * (N / fb * fa + N / fd * fc) === N) continue; }
+        if (fa === fb || fc === fd) continue;
+        v.c = t.c; v.N = N; v.f1 = [fa, fb]; v.f2 = [fc, fd]; return v;
+      }
+      if (key === 'whole') {
+        var wb = ri(r, 3, 8), wa = t.c === 'w0' ? wb - 1 : coprimeIn8(r, 2, wb - 1, wb), unit9;
+        if (wa == null || wa < 1 || gcd(wa, wb) !== 1) continue;
+        if (t.c === 'w0') unit9 = ri(r, 2, 30) * 10; else unit9 = t.c === 'w1' ? ri(r, 2, 8) * 50 : ri(r, 3, 40);
+        if (t.c !== 'w2' && unit9 * wb > (t.c === 'w0' ? 1000 : 2000)) continue;
+        if (t.c === 'w2' && (wb - wa) * unit9 < 20) continue;
+        if (t.c === 'w2' && (wb - wa) * unit9 > 200) continue;
+        if (t.c === 'w2' && wa === wb - wa) continue;
+        v.c = t.c; v.a = wa; v.b = wb; v.u = unit9; return v;
+      }
+      if (key === 'perim') {
+        if (t.c === 'p0') { var L0 = ri(r, 21, 129), W0 = ri(r, 11, L0 - 5); if (L0 % 10 === 0 || W0 % 10 === 0) continue; v.c = t.c; v.s = [L0, W0]; return v; }
+        var ss = [], dd;
+        if (t.c === 'p3') { var D7 = [2, 3, 4, 5, 6, 8]; var ds = [pick(r, D7), pick(r, D7), pick(r, D7)]; if (ds[0] === ds[1] || ds[1] === ds[2] || ds[0] === ds[2] || lcm(lcm(ds[0], ds[1]), ds[2]) > 24) continue; dd = ds; }
+        else { var rd = relDen8(r); dd = [rd[0], rd[0] * rd[1]]; if (dd[1] > 12) continue; if (r() < 0.5) dd.reverse(); }
+        var bad = false;
+        dd.forEach(function (d, j) { var n = coprimeIn8(r, 1, d - 1, d); if (n == null) bad = true; var w = t.c === 'p1' ? (j === 0 ? ri(r, 1, 3) : 0) : ri(r, 1, 4); ss.push({ w: w, n: n || 1, d: d }); });
+        if (bad) continue;
+        if (t.c === 'p1' && r() < 0.5) ss.reverse();
+        var tot = ss.reduce(function (p, q) { return qa5(p, val8(q)); }, q5(0));
+        if (t.c !== 'p3') tot = qm5(tot, q5(2));
+        if (tot.d === 1 && r() < 0.8) continue;
+        v.c = t.c; v.s = ss; v.R = tot; return v;
       }
       // addsplit
       var a = t.c === 's0' ? ri(r, 1, 6) : t.c === 's1' ? ri(r, 11, 49) : ri(r, 11, 49), b = t.c === 's0' ? ri(r, 1, 9 - a) : ri(r, 11, 49);
@@ -3872,6 +3910,88 @@
         return { story: st5, prompt: '1. Find the cost. 2. Find the change.', frame: 'Cost: QR []   Change: QR []', picture: '', ans: [cost, chg], join: ', ',
           steps: s, mistake: 'Added the money paid to the cost.', meta: { format: 'number', answerText: 'QR ' + cost + ', QR ' + chg, key: key } };
       }
+      if (key === 'rest') {
+        var f1 = F(v.f1[0], v.f1[1]), f2 = F(v.f2[0], v.f2[1]), N9 = v.N, p1 = N9 / v.f1[1] * v.f1[0], st9, q9, fr9, ans9, mk9;
+        var ofStep = function (f, whole, part, what) { return { text: 'Find ' + f + ' of ' + K.fmt(whole) + '.', change: K.fmt(whole) + ' ÷ ' + f.split('/')[1] + (f.split('/')[0] === '1' ? '' : ' × ' + f.split('/')[0]) + ' = ' + K.fmt(part), say: f.split('/')[0] === '1' ? 'Divide by the denominator.' : 'Divide by the denominator. Multiply by the numerator.' + (what ? ' ' + what : '') }; };
+        if (v.c === 'part') {
+          var cx = pick(r, [['{A}\'s class has {N} children.', 'of the children are boys.', 'of the boys wear glasses.', 'How many boys wear glasses?', 'boys'],
+            ['{A}\'s farm has {N} animals.', 'of the animals are sheep.', 'of the sheep are white.', 'How many sheep are white?', 'sheep']]);
+          ans9 = p1 / v.f2[1] * v.f2[0];
+          st9 = cx[0].replace('{N}', K.fmt(N9)).replace('{A}', A) + ' ' + f1 + ' ' + cx[1] + ' ' + f2 + ' ' + cx[2]; q9 = cx[3]; fr9 = '[] ' + cx[4];
+          s.push(ofStep(f1, N9, p1, 'There are ' + K.fmt(p1) + ' ' + cx[4] + '.'));
+          s.push(ofStep(f2, p1, ans9, ''));
+          mk9 = K.fmt(N9 / v.f2[1] * v.f2[0]) + ' = found ' + f2 + ' of all ' + K.fmt(N9) + '.';
+        } else if (v.c === 'rest') {
+          var left9 = N9 - p1; ans9 = left9 - left9 / v.f2[1] * v.f2[0];
+          st9 = A + ' has QR ' + K.fmt(N9) + '. ' + A + ' spends ' + f1 + ' of it. Then ' + A + ' spends ' + f2 + ' of what is left.'; q9 = 'How much money does ' + A + ' have now?'; fr9 = 'QR []';
+          s.push(ofStep(f1, N9, p1, ''));
+          s.push({ text: 'Find what is left.', change: K.fmt(N9) + ' − ' + K.fmt(p1) + ' = ' + K.fmt(left9), say: 'QR ' + K.fmt(left9) + ' is left.' });
+          s.push(ofStep(f2, left9, left9 / v.f2[1] * v.f2[0], ''));
+          s.push({ text: 'Take it away.', change: K.fmt(left9) + ' − ' + K.fmt(left9 / v.f2[1] * v.f2[0]) + ' = ' + K.fmt(ans9), say: A + ' has QR ' + K.fmt(ans9) + ' now.' });
+          mk9 = K.fmt(N9 - p1 - N9 / v.f2[1] * v.f2[0]) + ' = found ' + f2 + ' of QR ' + K.fmt(N9) + ', not of what is left.';
+        } else if (v.c === 'other') {
+          var oth = N9 - p1; ans9 = oth / v.f2[1] * v.f2[0];
+          st9 = A + '\'s school has ' + K.fmt(N9) + ' students. ' + f1 + ' of them are girls. The rest are boys. ' + f2 + ' of the boys play football.'; q9 = 'How many boys play football?'; fr9 = '[] boys';
+          s.push(ofStep(f1, N9, p1, 'There are ' + K.fmt(p1) + ' girls.'));
+          s.push({ text: 'Find the number of boys.', change: K.fmt(N9) + ' − ' + K.fmt(p1) + ' = ' + K.fmt(oth), say: 'The rest are boys.' });
+          s.push(ofStep(f2, oth, ans9, ''));
+          mk9 = K.fmt(p1 / v.f2[1] * v.f2[0]) + ' = found ' + f2 + ' of the girls.';
+        } else {
+          var s1 = N9 / v.f1[1] * v.f1[0], s2 = N9 / v.f2[1] * v.f2[0]; ans9 = N9 - s1 - s2;
+          st9 = A + '\'s shop has ' + K.fmt(N9) + ' boxes of dates. ' + A + ' sells ' + f1 + ' of the boxes on Monday and ' + f2 + ' of the boxes on Tuesday.'; q9 = 'How many boxes are left?'; fr9 = '[] boxes';
+          s.push(ofStep(f1, N9, s1, ''));
+          s.push(ofStep(f2, N9, s2, ''));
+          s.push({ text: 'Find the boxes sold.', change: K.fmt(s1) + ' + ' + K.fmt(s2) + ' = ' + K.fmt(s1 + s2), say: 'Add the two days.' });
+          s.push({ text: 'Find the boxes left.', change: K.fmt(N9) + ' − ' + K.fmt(s1 + s2) + ' = ' + K.fmt(ans9), say: K.fmt(ans9) + ' boxes are left.' });
+          mk9 = K.fmt(s1 + s2) + ' = found the boxes sold, not the boxes left.';
+        }
+        return out({ story: st9, prompt: q9, frame: fr9, picture: '', steps: s, mistake: mk9 }, ansNum(K.fmt(ans9)), { key: key });
+      }
+      if (key === 'whole') {
+        var fw = F(v.a, v.b), left = v.b - v.a, tot9 = v.u * v.b;
+        if (v.c === 'w0') {
+          s.push({ text: 'Find the fraction that is left.', change: '1 − ' + fw + ' = ' + F(left, v.b), say: 'The part left is 1 ' + (v.b === 2 ? 'half' : 'part') + ' of ' + v.b + '.' });
+          s.push({ text: 'That part is ' + K.fmt(v.u) + ' ml. Multiply by ' + v.b + '.', change: K.fmt(v.u) + ' × ' + v.b + ' = ' + K.fmt(tot9), say: 'There are ' + v.b + ' equal parts in the whole bottle.' });
+          return out({ story: A + ' drinks ' + fw + ' of a bottle of juice. There is ' + K.fmt(v.u) + ' ml left.', prompt: 'How much juice was in the full bottle?', frame: '[] ml', picture: '', steps: s,
+            mistake: K.fmt(v.u * v.a) + ' ml = found the part ' + A + ' drinks.' }, ansNum(K.fmt(tot9)), { key: key });
+        }
+        if (v.c === 'w1') {
+          var spent = v.u * v.a, lf9 = tot9 - spent;
+          s.push({ text: 'Find 1 part: divide by ' + v.a + '.', change: K.fmt(spent) + ' ÷ ' + v.a + ' = ' + K.fmt(v.u), say: 'QR ' + K.fmt(spent) + ' is ' + v.a + ' parts.' });
+          s.push({ text: 'The whole is ' + v.b + ' parts.', change: K.fmt(v.u) + ' × ' + v.b + ' = ' + K.fmt(tot9), say: 'Multiply by the denominator.' });
+          s.push({ text: 'Find what is left.', change: K.fmt(tot9) + ' − ' + K.fmt(spent) + ' = ' + K.fmt(lf9), say: 'Take away the money for books.' });
+          return { story: A + '\'s school spends ' + fw + ' of its money on books. It spends QR ' + K.fmt(spent) + ' on books.', prompt: '1. How much money does the school have? 2. How much is left?',
+            frame: 'Total: QR []   Left: QR []', picture: '', ans: [K.fmt(tot9), K.fmt(lf9)], join: ', ', steps: s, mistake: 'Multiplied QR ' + K.fmt(spent) + ' by ' + v.b + '.',
+            meta: { format: 'number', answerText: 'QR ' + K.fmt(tot9) + ', QR ' + K.fmt(lf9), key: key } };
+        }
+        var have = v.u * left, cost9 = v.u * v.a;
+        s.push({ text: 'Find the fraction that is left.', change: '1 − ' + fw + ' = ' + F(left, v.b), say: 'QR ' + K.fmt(have) + ' is ' + left + ' part' + (left > 1 ? 's.' : '.') });
+        s.push({ text: 'Find 1 part: divide by ' + left + '.', change: K.fmt(have) + ' ÷ ' + left + ' = ' + K.fmt(v.u), say: 'Each part is QR ' + K.fmt(v.u) + '.' });
+        s.push({ text: 'The book is ' + v.a + ' parts.', change: K.fmt(v.u) + ' × ' + v.a + ' = ' + K.fmt(cost9), say: 'Multiply by the numerator.' });
+        return out({ story: A + ' has some money. ' + A + ' spends ' + fw + ' of it on a book. ' + A + ' has QR ' + K.fmt(have) + ' left.', prompt: 'Find the cost of the book.', frame: 'QR []', picture: '', steps: s,
+          mistake: 'Used QR ' + K.fmt(have) + ' as the whole.' }, ansNum(K.fmt(cost9)), { key: key });
+      }
+      if (key === 'perim') {
+        if (v.c === 'p0') {
+          var Ls = trim0(dstr(v.s[0], 1)), Ws = trim0(dstr(v.s[1], 1)), half = trim0(dstr(v.s[0] + v.s[1], 1)), P0 = trim0(dstr(2 * (v.s[0] + v.s[1]), 1));
+          s.push({ text: 'Add the length and the width.', change: Ls + ' + ' + Ws + ' = ' + half, say: 'Line up the decimal points.' });
+          s.push({ text: 'A rectangle has 2 of each side.', change: half + ' × 2 = ' + P0, say: 'Double it.' });
+          return out({ story: A + ' draws a rectangle. It is ' + Ls + ' cm long and ' + Ws + ' cm wide.', prompt: 'Find the perimeter.', frame: 'Perimeter = [] cm', picture: '', steps: s,
+            mistake: half + ' cm = added only 2 sides.' }, ansNum(P0), { key: key });
+        }
+        var sides = v.s.map(fr8), sum9 = v.s.reduce(function (p, q) { return qa5(p, val8(q)); }, q5(0)), Rm = mixOf5(v.R);
+        if (v.c === 'p3') {
+          var L3 = lcm(lcm(v.s[0].d, v.s[1].d), v.s[2].d);
+          s.push({ text: 'Use ' + L3 + ' as the common denominator.', change: v.s.map(function (q) { return q.w + ' ' + (q.n * L3 / q.d) + '/' + L3; }).join(' + '), say: 'Make the denominators the same.' });
+          s.push({ text: 'Add the wholes and the fractions.', change: sides.join(' + ') + ' = ' + Rm, say: 'Exchange if the fraction is more than 1.' });
+          return out({ story: A + ' draws a triangle. Its sides are ' + sides[0] + ' cm, ' + sides[1] + ' cm and ' + sides[2] + ' cm.', prompt: 'Find the perimeter.', frame: '[] cm', picture: '', steps: s,
+            mistake: 'Added the denominators too.' }, ansQ6(v.R), { key: key });
+        }
+        s.push({ text: 'Add the length and the width.', change: sides[0] + ' + ' + sides[1] + ' = ' + mixOf5(sum9), say: 'Make the denominators the same first.' });
+        s.push({ text: 'A rectangle has 2 of each side.', change: mixOf5(sum9) + ' × 2 = ' + Rm, say: 'Double it.' });
+        return out({ story: A + ' has a garden in the shape of a rectangle. It is ' + sides[0] + ' m long and ' + sides[1] + ' m wide.', prompt: 'Find the perimeter.', frame: 'Perimeter = [] m', picture: '', steps: s,
+          mistake: mixOf5(sum9) + ' m = added only 2 sides.' }, ansQ6(v.R), { key: key });
+      }
       var tot8 = v.a + v.b;
       if (v.c === 's2') {
         var qr = dstr(tot8, 2);
@@ -3947,6 +4067,15 @@
         steps: s, mistake: F(v.n * v.k, v.d * v.k) + ' = multiplied the denominator too.', meta: { format: 'number', answerText: F(N, v.d) + ' = ' + M(W, R, v.d) } };
     }
   });
+  // ---- round 8 demos (the lesson's own problems)
+  demo('fractions_missing', [{ label: 'G4, the missing numerator, total more than 1', params: { grade: 'G4', tier: 4 }, values: { form: 'sum', op: '+', id: 'rm', a: { w: 0, n: 2, d: 3 }, x: { w: 0, n: 5, d: 9 }, c: { w: 1, n: 2, d: 9 } }, src: 'G4 Add fractions with a total greater than 1 · You Do 7 (exact)' }]);
+  demo('fractions_three', [{ label: 'G5, three fractions, related denominators', params: { grade: 'G5', tier: 1 }, values: { fs: [{ w: 0, n: 2, d: 3 }, { w: 0, n: 1, d: 6 }, { w: 0, n: 1, d: 12 }], ops: ['+', '+'], k: 'rel' }, src: 'G5 Multi-step problems · You Do 0 (exact)' }]);
+  demo('fractions_family', [{ label: 'G3, a family of equivalent fractions', params: { grade: 'G3', tier: 2 }, values: { down: 0, a: 2, b: 5, c: 10, e: 15 }, src: 'G3 Equivalent fraction families · You Do 5 (exact)' }]);
+  demo('fractions_twoways', [{ label: 'G4, a whole number × a fraction, 2 ways', params: { grade: 'G4', tier: 2 }, values: { w: 0, n: 5, d: 8, k: 3, first: true }, src: 'G4 Multiply a unit fraction by an integer · We Do 2 (exact)' }]);
+  demo('fractions_story2', [
+    { label: 'G5, spend a fraction, then a fraction of what is left', params: { grade: 'G5', kind: 'rest', tier: 1 }, values: { key: 'rest', ctx: 358918060, c: 'rest', N: 120, f1: [1, 2], f2: [1, 4] }, src: 'G5 Fraction of an amount · We Do 3 (exact numbers)' },
+    { label: 'G4, find the whole, then what is left', params: { grade: 'G4', kind: 'whole', tier: 1 }, values: { key: 'whole', ctx: 989762418, c: 'w1', a: 2, b: 5, u: 300 }, src: 'G4 Find the whole · You Do 7 (exact numbers)' },
+    { label: 'G5, the perimeter of a triangle', params: { grade: 'G5', kind: 'perim', tier: 3 }, values: { key: 'perim', ctx: 395857559, c: 'p3', s: [{ w: 2, n: 1, d: 2 }, { w: 1, n: 2, d: 3 }, { w: 3, n: 1, d: 4 }], R: { n: 89, d: 12 } }, src: 'G5 Add mixed numbers · You Do 6 (exact numbers)' }]);
   // ======================================================================== END ROUND 8
 
   Regen.fractions = { gcd: gcd, lcm: lcm, low: low, toMixed: toMixed, dstr: dstr, types: Object.keys(DEFS) };
