@@ -33,6 +33,7 @@ import charts_params  # noqa: E402  (the chart types' params, read from the less
 import balance_params  # noqa: E402  (the balance types: the lesson's own balance, read from its picture; heavier / lighter, cubes)
 import timetable_params  # noqa: E402  (the timetable types: the lesson's own timetable or time line, its question and answer form)
 import heavy_params  # noqa: E402  (heavier / lighter without a balance: two pictures or a child's hands; the lesson's look and words)
+import addsub_params  # noqa: E402  (the Addition and Subtraction round 3 types: the lesson's operation, form, kind and its own instruction)
 
 GRADE_ORDER = ["PK", "K", "G1", "G2", "G3", "G4", "G5"]
 
@@ -497,6 +498,8 @@ def params_for(t, text, grade, answer="", pic=()):
     if t in ("cmp_length", "cmp_height", "cmp_capacity"):
         P.update(compare_params.wording(t, text, answer, pic, grade))  # the lesson's words, objects, K letters, Harder kind (tier)
     P.update(cpv.strand_words(t, text, P))  # a yesno rule's own params, the lesson's own instruction (L2 round 2)
+    if t.startswith("addsub_") or t == "check_addsub":
+        P.update(addsub_params.wording(t, text, answer))  # op, form, kind (tier field k) and the lesson's own instruction
     if t in ("fractions_compare", "fractions_order"):
         k = frac_kind(t, _fracs(text) if len(_fracs(text)) >= 2 else _fracs(answer or ""))
         if k:
