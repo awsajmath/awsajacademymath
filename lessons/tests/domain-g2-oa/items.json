@@ -45,7 +45,7 @@
     {
      "id": "G2_Apply_number_bonds_within_10",
      "title": "Apply number bonds within 10",
-     "week": "W27",
+     "week": "W28",
      "codes": [
       "2.OA.B.2"
      ],
@@ -59,7 +59,7 @@
     {
      "id": "G2_Multiplication_equal_groups",
      "title": "Multiplication - equal groups",
-     "week": "W27",
+     "week": "W28",
      "codes": [
       "2.OA.C.4",
       "3.OA.A.1"
@@ -74,7 +74,7 @@
     {
      "id": "G1_Make_equal_groups",
      "title": "Make equal groups",
-     "week": "W27",
+     "week": "W29",
      "codes": [
       "2.OA.C.4"
      ],
@@ -88,7 +88,7 @@
     {
      "id": "G1_Add_equal_groups",
      "title": "Add equal groups",
-     "week": "W28",
+     "week": "W29",
      "codes": [
       "2.OA.C.4"
      ],
@@ -102,7 +102,7 @@
     {
      "id": "K_Make_arrays",
      "title": "Make arrays",
-     "week": "W28",
+     "week": "W29",
      "codes": [
       "2.OA.C.4"
      ],
@@ -116,7 +116,7 @@
     {
      "id": "G2_Odd_and_even_numbers",
      "title": "Odd and even numbers",
-     "week": "W28",
+     "week": "W29",
      "codes": [
       "2.OA.C.3"
      ],
@@ -130,7 +130,7 @@
     {
      "id": "G2_One_step_word_problems_bar_models",
      "title": "Solve one-step word problems using bar models",
-     "week": "W29",
+     "week": "W30",
      "codes": [
       "2.OA.A.1"
      ],
@@ -144,7 +144,7 @@
     {
      "id": "G2_Two_step_word_problems",
      "title": "Solve two-step word problems identifying both operations",
-     "week": "W29",
+     "week": "W31",
      "codes": [
       "2.OA.A.1"
      ],
@@ -248,19 +248,19 @@
       "level": "WARN",
       "where": "DOMAIN.G2.OA Domain",
       "rule": "sampled",
-      "msg": "\"Apply number bonds within 10\" (G2_Apply_number_bonds_within_10, W27) has no problem that makes an assessment item"
+      "msg": "\"Apply number bonds within 10\" (G2_Apply_number_bonds_within_10, W28) has no problem that makes an assessment item"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G2.OA Domain",
       "rule": "sampled",
-      "msg": "\"Multiplication - equal groups\" (G2_Multiplication_equal_groups, W27) has no item: the exam samples the lessons"
+      "msg": "\"Multiplication - equal groups\" (G2_Multiplication_equal_groups, W28) has no item: the exam samples the lessons"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "domain-g2-oa/domain-pre.pdf",
      "key": "domain-g2-oa/domain-pre-key.pdf",
      "pages": 3,
@@ -316,7 +316,7 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W27-W30"
+         "weeks": "W28-W31"
         }
        ]
       },
@@ -351,7 +351,7 @@
         "id": "G1_Make_equal_groups",
         "title": "Make equal groups",
         "url": "/lessons/g1-make-equal-groups/",
-        "week": "W27",
+        "week": "W29",
         "problem": "Exit ticket 2",
         "helper": "plates",
         "slug": "g1-make-equal-groups"
@@ -369,7 +369,7 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W27-W30"
+         "weeks": "W28-W31"
         }
        ]
       },
@@ -405,7 +405,7 @@
         "id": "G1_Add_equal_groups",
         "title": "Add equal groups",
         "url": "/lessons/g1-add-equal-groups/",
-        "week": "W28",
+        "week": "W29",
         "problem": "Exit ticket 2",
         "helper": "grp",
         "slug": "g1-add-equal-groups"
@@ -420,7 +420,7 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W27-W30"
+         "weeks": "W28-W31"
         }
        ]
       },
@@ -455,7 +455,7 @@
         "id": "K_Make_arrays",
         "title": "Make arrays",
         "url": "/lessons/k-make-arrays/",
-        "week": "W28",
+        "week": "W29",
         "problem": "You Do 1",
         "helper": "objarr",
         "slug": "k-make-arrays"
@@ -473,7 +473,7 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W27-W30"
+         "weeks": "W28-W31"
         }
        ]
       },
@@ -509,7 +509,7 @@
         "id": "G2_Odd_and_even_numbers",
         "title": "Odd and even numbers",
         "url": "/lessons/g2-odd-and-even-numbers/",
-        "week": "W28",
+        "week": "W29",
         "problem": "Exit ticket 1",
         "helper": "pairs",
         "slug": "g2-odd-and-even-numbers"
@@ -524,7 +524,7 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W27-W30"
+         "weeks": "W28-W31"
         }
        ]
       },
@@ -560,7 +560,7 @@
         "id": "G2_Odd_and_even_numbers",
         "title": "Odd and even numbers",
         "url": "/lessons/g2-odd-and-even-numbers/",
-        "week": "W28",
+        "week": "W29",
         "problem": "You Do 1",
         "helper": "pairs",
         "slug": "g2-odd-and-even-numbers"
@@ -575,7 +575,7 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W27-W30"
+         "weeks": "W28-W31"
         }
        ]
       },
@@ -610,7 +610,7 @@
         "id": "G2_One_step_word_problems_bar_models",
         "title": "Solve one-step word problems using bar models",
         "url": "/lessons/g2-solve-one-step-word-problems-using-bar-models/",
-        "week": "W29",
+        "week": "W30",
         "problem": "You Do 1",
         "helper": "bm",
         "slug": "g2-solve-one-step-word-problems-using-bar-models"
@@ -629,7 +629,7 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W27-W30"
+         "weeks": "W28-W31"
         }
        ]
       },
@@ -664,7 +664,7 @@
         "id": "G2_Two_step_word_problems",
         "title": "Solve two-step word problems identifying both operations",
         "url": "/lessons/g2-solve-two-step-word-problems-identifying-both-operations/",
-        "week": "W29",
+        "week": "W31",
         "problem": "You Do 1",
         "helper": "steps2",
         "slug": "g2-solve-two-step-word-problems-identifying-both-operations"
@@ -679,15 +679,15 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W27-W30"
+         "weeks": "W28-W31"
         }
        ]
       }
      ],
-     "week": "W27"
+     "week": "W31"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "domain-g2-oa/domain-post.pdf",
      "key": "domain-g2-oa/domain-post-key.pdf",
      "pages": 3,
@@ -743,7 +743,7 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W27-W30"
+         "weeks": "W28-W31"
         }
        ]
       },
@@ -778,7 +778,7 @@
         "id": "G1_Make_equal_groups",
         "title": "Make equal groups",
         "url": "/lessons/g1-make-equal-groups/",
-        "week": "W27",
+        "week": "W29",
         "problem": "Exit ticket 2",
         "helper": "plates",
         "slug": "g1-make-equal-groups"
@@ -796,7 +796,7 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W27-W30"
+         "weeks": "W28-W31"
         }
        ]
       },
@@ -832,7 +832,7 @@
         "id": "G1_Add_equal_groups",
         "title": "Add equal groups",
         "url": "/lessons/g1-add-equal-groups/",
-        "week": "W28",
+        "week": "W29",
         "problem": "You Do 1",
         "helper": "grp",
         "slug": "g1-add-equal-groups"
@@ -847,7 +847,7 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W27-W30"
+         "weeks": "W28-W31"
         }
        ]
       },
@@ -882,7 +882,7 @@
         "id": "K_Make_arrays",
         "title": "Make arrays",
         "url": "/lessons/k-make-arrays/",
-        "week": "W28",
+        "week": "W29",
         "problem": "You Do 1",
         "helper": "objarr",
         "slug": "k-make-arrays"
@@ -900,7 +900,7 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W27-W30"
+         "weeks": "W28-W31"
         }
        ]
       },
@@ -936,7 +936,7 @@
         "id": "G2_Odd_and_even_numbers",
         "title": "Odd and even numbers",
         "url": "/lessons/g2-odd-and-even-numbers/",
-        "week": "W28",
+        "week": "W29",
         "problem": "You Do 2",
         "helper": "tower",
         "slug": "g2-odd-and-even-numbers"
@@ -951,7 +951,7 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W27-W30"
+         "weeks": "W28-W31"
         }
        ]
       },
@@ -987,7 +987,7 @@
         "id": "G2_Odd_and_even_numbers",
         "title": "Odd and even numbers",
         "url": "/lessons/g2-odd-and-even-numbers/",
-        "week": "W28",
+        "week": "W29",
         "problem": "Exit ticket 2",
         "helper": "",
         "slug": "g2-odd-and-even-numbers"
@@ -1002,7 +1002,7 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W27-W30"
+         "weeks": "W28-W31"
         }
        ]
       },
@@ -1037,7 +1037,7 @@
         "id": "G2_One_step_word_problems_bar_models",
         "title": "Solve one-step word problems using bar models",
         "url": "/lessons/g2-solve-one-step-word-problems-using-bar-models/",
-        "week": "W29",
+        "week": "W30",
         "problem": "You Do 1",
         "helper": "bm",
         "slug": "g2-solve-one-step-word-problems-using-bar-models"
@@ -1055,7 +1055,7 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W27-W30"
+         "weeks": "W28-W31"
         }
        ]
       },
@@ -1090,7 +1090,7 @@
         "id": "G2_Two_step_word_problems",
         "title": "Solve two-step word problems identifying both operations",
         "url": "/lessons/g2-solve-two-step-word-problems-identifying-both-operations/",
-        "week": "W29",
+        "week": "W31",
         "problem": "You Do 3",
         "helper": "cmp",
         "slug": "g2-solve-two-step-word-problems-identifying-both-operations"
@@ -1105,12 +1105,12 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W27-W30"
+         "weeks": "W28-W31"
         }
        ]
       }
      ],
-     "week": "W30"
+     "week": "W31"
     }
    }
   }
@@ -1121,11 +1121,11 @@
  "blocks": [
   {
    "id": "2",
-   "weeks": "W27-W30"
+   "weeks": "W28-W31"
   }
  ],
- "pre_week": "W27",
- "post_week": "W30",
+ "pre_week": "W28",
+ "post_week": "W31",
  "standards_taught": [
   "2.OA.A.1",
   "2.OA.B.2",
