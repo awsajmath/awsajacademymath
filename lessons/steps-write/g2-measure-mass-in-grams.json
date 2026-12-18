@@ -175,5 +175,40 @@
   ],
   "answer": "1 interval = 10 g. The mass is 60 g.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-4": {
+  "goal": "We find: how many grams of dates are left.",
+  "steps": [
+   "Draw a bar model. The whole is 164 g. One part is 96 g.",
+   "Ones: 4 − 6? Exchange 1 ten for 10 ones: 14 − 6 = 8.",
+   "Tens: 5 − 9? Exchange 1 hundred for 10 tens: 15 − 9 = 6.",
+   "Hundreds: 0 are left.",
+   "So 164 g − 96 g = 68 g are left."
+  ],
+  "why": "She eats some, so we subtract; a column with too few needs an exchange.",
+  "say": [
+   "She eats some: subtract.",
+   "Exchange 1 ten, then 1 hundred.",
+   "164 − 96 = 68 g."
+  ],
+  "answer": "68 g."
+ },
+ "youdo-7": {
+  "goal": "We find: how much rice Sara has left.",
+  "steps": [
+   "Draw a bar model. First put 250 g and 140 g together.",
+   "250 + 140 = 390 g.",
+   "Then take away 90 g from the total.",
+   "390 − 90 = 300 g.",
+   "So 300 g of rice is left."
+  ],
+  "why": "She buys more, so we add; she uses some, so then we take away.",
+  "say": [
+   "Buy more: add.",
+   "250 + 140 = 390 g.",
+   "Use some: subtract.",
+   "390 − 90 = 300 g."
+  ],
+  "answer": "250 + 140 = 390 g; 390 − 90 = 300 g. 300 g is left."
  }
 }

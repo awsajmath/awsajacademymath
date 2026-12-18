@@ -291,5 +291,21 @@
    "It is sometimes true."
   ],
   "answer": "B) sometimes true. 31 days + 30 days = 61 days."
+ },
+ "warm-1": {
+  "goal": "We find: 450 g + 300 g.",
+  "steps": [
+   "Draw a bar model. The parts are 450 g and 300 g.",
+   "Add the hundreds: 400 + 300 = 700.",
+   "Add the 50: 700 + 50 = 750.",
+   "So 450 g + 300 g = 750 g."
+  ],
+  "why": "We add masses like numbers, and the unit g stays the same.",
+  "say": [
+   "300 is 3 hundreds.",
+   "4 hundreds + 3 hundreds.",
+   "The total is 750 g."
+  ],
+  "answer": "450 g + 300 g = 750 g."
  }
 }

@@ -81,5 +81,39 @@
    "Write each answer on top."
   ],
   "answer": "1,704 ÷ 4 = 426."
+ },
+ "youdo-0": {
+  "goal": "We find: how much rice is left, in g.",
+  "steps": [
+   "Change 3 kg to g: 1 kg is 1,000 g. 3 kg = 3,000 g.",
+   "Draw a bar model. The whole is 3,000 g. One part is 500 g.",
+   "Take away: 3,000 − 500 = 2,500.",
+   "So 2,500 g of rice is left."
+  ],
+  "why": "We change to the same unit before we subtract.",
+  "say": [
+   "Same unit first.",
+   "3 kg = 3,000 g.",
+   "3,000 − 500 = 2,500.",
+   "2,500 g is left."
+  ],
+  "answer": "3 kg = 3,000 g. 3,000 − 500 = 2,500 g."
+ },
+ "youdo-2": {
+  "goal": "We find: how far Sara swims, in m.",
+  "steps": [
+   "Draw a bar with 8 equal parts. Each part is 25 m.",
+   "Find 8 × 25.",
+   "4 × 25 = 100.",
+   "Double it: 100 + 100 = 200.",
+   "So Sara swims 8 × 25 = 200 m."
+  ],
+  "why": "Each length is the same, so we multiply.",
+  "say": [
+   "8 equal parts of 25 m.",
+   "4 × 25 = 100.",
+   "8 × 25 = 200 m."
+  ],
+  "answer": "8 × 25 = 200 m."
  }
 }

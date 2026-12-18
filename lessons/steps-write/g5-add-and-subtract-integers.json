@@ -30,5 +30,22 @@
    "It is worth 400,000."
   ],
   "answer": "The 4 in 3,460,821 is worth 400,000."
+ },
+ "youdo-2": {
+  "goal": "We find: 56,307 + 21,452 = .",
+  "steps": [
+   "Write 56,307 and 21,452 in columns, ones under ones.",
+   "Ones: 7 + 2 = 9. Tens: 0 + 5 = 5.",
+   "Hundreds: 3 + 4 = 7. Thousands: 6 + 1 = 7.",
+   "Ten thousands: 5 + 2 = 7.",
+   "So 56,307 + 21,452 = 77,759."
+  ],
+  "why": "We add in each place on its own, ones first.",
+  "say": [
+   "Ones under ones.",
+   "Ones first, then each place.",
+   "56,307 + 21,452 = 77,759."
+  ],
+  "answer": "56,307 + 21,452 = 77,759."
  }
 }

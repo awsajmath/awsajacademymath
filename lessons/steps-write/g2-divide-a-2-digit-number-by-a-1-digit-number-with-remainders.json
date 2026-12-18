@@ -46,5 +46,22 @@
    "26 ÷ 5 = 5 r 1."
   ],
   "answer": "26 ÷ 5 = 5 r 1."
+ },
+ "warm-2": {
+  "goal": "We find: 35 + 24 = .",
+  "steps": [
+   "Write 35 and 24 in columns, ones under ones.",
+   "Ones: 5 + 4 = 9.",
+   "Tens: 3 + 2 = 5. That is 50.",
+   "So 35 + 24 = 59."
+  ],
+  "why": "We add ones to ones and tens to tens; each column makes 9 or less.",
+  "say": [
+   "Ones first, then tens.",
+   "5 + 4 = 9 ones.",
+   "3 + 2 = 5 tens.",
+   "35 + 24 = 59."
+  ],
+  "answer": "35 + 24 = 59."
  }
 }

@@ -42,5 +42,23 @@
    "1 L = 1,000 mL."
   ],
   "answer": "1 L = 1,000 mL. Circle c) 1,000."
+ },
+ "youdo-6": {
+  "goal": "We find: how much water is left in the bottle.",
+  "steps": [
+   "Change 1 L to mL: 1 L is 1,000 mL.",
+   "Draw a bar model. Put 3 equal parts of 200 mL in it.",
+   "3 × 200 = 600 mL.",
+   "Take that away: 1,000 − 600 = 400 mL.",
+   "So 400 mL is left in the bottle."
+  ],
+  "why": "We use the same unit, find what she pours, then take it away.",
+  "say": [
+   "1 L = 1,000 mL.",
+   "3 × 200 = 600.",
+   "1,000 − 600 = 400.",
+   "400 mL is left."
+  ],
+  "answer": "3 × 200 = 600 mL; 1,000 − 600 = 400 mL."
  }
 }

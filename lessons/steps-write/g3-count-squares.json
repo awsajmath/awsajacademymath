@@ -162,5 +162,22 @@
    "2 halves make 1 whole"
   ],
   "answer": "1"
+ },
+ "warm-3": {
+  "goal": "We find: 456 − 120 = .",
+  "steps": [
+   "Write 456 and 120 in columns, ones under ones.",
+   "Ones: 6 − 0 = 6.",
+   "Tens: 5 − 2 = 3.",
+   "Hundreds: 4 − 1 = 3.",
+   "So 456 − 120 = 336."
+  ],
+  "why": "We take each place from the same place, starting with the ones.",
+  "say": [
+   "Ones under ones.",
+   "Start with the ones.",
+   "456 − 120 = 336."
+  ],
+  "answer": "456 − 120 = 336."
  }
 }

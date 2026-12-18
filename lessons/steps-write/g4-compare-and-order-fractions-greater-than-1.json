@@ -28,5 +28,20 @@
    "1 m = 100 cm."
   ],
   "answer": "1 m = 100 cm."
+ },
+ "pre-0": {
+  "goal": "We find: 7/5 = ?/10.",
+  "steps": [
+   "Look at the denominators: 5 × 2 = 10.",
+   "Do the same to the numerator: 7 × 2 = 14.",
+   "So 7/5 = 14/10."
+  ],
+  "why": "Multiplying the top and bottom by the same number keeps the same amount.",
+  "say": [
+   "5 × 2 = 10.",
+   "7 × 2 = 14.",
+   "7 fifths = 14 tenths."
+  ],
+  "answer": "7/5 = 14/10."
  }
 }

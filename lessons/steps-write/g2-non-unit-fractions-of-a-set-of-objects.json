@@ -305,5 +305,22 @@
   ],
   "answer": "7:30",
   "note": "The time is only in the card's picture; it is taken from the key and guide."
+ },
+ "warm-2": {
+  "goal": "We find: 45 + 32 = .",
+  "steps": [
+   "Write 45 and 32 in columns, ones under ones.",
+   "Ones: 5 + 2 = 7.",
+   "Tens: 4 + 3 = 7. That is 70.",
+   "So 45 + 32 = 77."
+  ],
+  "why": "We add ones to ones and tens to tens; each column makes 9 or less.",
+  "say": [
+   "Ones first, then tens.",
+   "5 + 2 = 7 ones.",
+   "4 + 3 = 7 tens.",
+   "45 + 32 = 77."
+  ],
+  "answer": "45 + 32 = 77."
  }
 }

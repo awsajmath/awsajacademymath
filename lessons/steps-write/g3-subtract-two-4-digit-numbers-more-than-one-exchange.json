@@ -14,5 +14,23 @@
    "It is worth 40."
   ],
   "answer": "The 4 in 347 is worth 40."
+ },
+ "youdo-6": {
+  "goal": "We find: how much juice is left in the jug.",
+  "steps": [
+   "Draw a bar model. The whole is 900 ml.",
+   "Put 2 equal parts of 258 ml in it.",
+   "2 × 258 = 516 ml. That is 258 + 258.",
+   "Take that away: 900 − 516 = 384 ml.",
+   "So 384 ml is left in the jug."
+  ],
+  "why": "First we find the juice Mo pours, then we take it away from the whole.",
+  "say": [
+   "Two steps.",
+   "258 + 258 = 516.",
+   "900 − 516 = 384.",
+   "384 ml is left."
+  ],
+  "answer": "384 ml (258 + 258 = 516; 900 − 516 = 384)."
  }
 }

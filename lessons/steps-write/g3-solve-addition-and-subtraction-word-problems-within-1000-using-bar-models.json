@@ -210,5 +210,24 @@
    "187 pens are left."
   ],
   "answer": "450 − 128 − 135 = 187. 187 pens are left."
+ },
+ "wedo-2": {
+  "goal": "We find: the difference between 625 cm and 390 cm.",
+  "steps": [
+   "Draw 2 bars from the same start: 625 cm and 390 cm.",
+   "The extra part of the longer bar is the difference.",
+   "Count up from 390 to 400: 10.",
+   "Count up from 400 to 625: 225.",
+   "10 + 225 = 235.",
+   "So 625 cm − 390 cm = 235 cm."
+  ],
+  "why": "The difference is the gap between the 2 bars, so we count up.",
+  "say": [
+   "The difference is the gap.",
+   "390 to 400 is 10.",
+   "400 to 625 is 225.",
+   "625 − 390 = 235 cm."
+  ],
+  "answer": "625 − 390 = 235 cm."
  }
 }

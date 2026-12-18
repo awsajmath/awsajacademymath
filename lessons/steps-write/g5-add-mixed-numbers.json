@@ -14,5 +14,20 @@
    "0.66 is the greatest."
   ],
   "answer": "0.66 is the greatest number."
+ },
+ "pre-1": {
+  "goal": "We find: the missing numerator in 2/3 = ?/12.",
+  "steps": [
+   "Look at the denominators: 3 × 4 = 12.",
+   "Do the same to the numerator: 2 × 4 = 8.",
+   "So 2/3 = 8/12."
+  ],
+  "why": "Multiplying the numerator and the denominator by the same number keeps the same value.",
+  "say": [
+   "Top and bottom, same number.",
+   "3 × 4 = 12.",
+   "2 × 4 = 8."
+  ],
+  "answer": "2/3 = 8/12. The missing numerator is 8."
  }
 }

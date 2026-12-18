@@ -1,0 +1,32 @@
+{
+ "pre-1": {
+  "goal": "We find: the missing numerator in 1/5 = ?/20.",
+  "steps": [
+   "Look at the denominators: 5 × 4 = 20.",
+   "Do the same to the numerator: 1 × 4 = 4.",
+   "So 1/5 = 4/20."
+  ],
+  "why": "Multiplying the numerator and the denominator by the same number keeps the same value.",
+  "say": [
+   "Top and bottom, same number.",
+   "5 × 4 = 20.",
+   "1 × 4 = 4."
+  ],
+  "answer": "1/5 = 4/20. The missing numerator is 4."
+ },
+ "warm-1": {
+  "goal": "We find: the missing numerator in 1/4 = ?/12.",
+  "steps": [
+   "Look at the denominators: 4 × 3 = 12.",
+   "Do the same to the numerator: 1 × 3 = 3.",
+   "So 1/4 = 3/12."
+  ],
+  "why": "Multiplying the numerator and the denominator by the same number keeps the same value.",
+  "say": [
+   "Top and bottom, same number.",
+   "4 × 3 = 12.",
+   "1 × 3 = 3."
+  ],
+  "answer": "1/4 = 3/12. The missing numerator is 3."
+ }
+}

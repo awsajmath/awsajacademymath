@@ -1,0 +1,17 @@
+{
+ "pre-0": {
+  "goal": "We find: the missing numerator in 2/5 = ?/20.",
+  "steps": [
+   "Look at the denominators: 5 × 4 = 20.",
+   "Do the same to the numerator: 2 × 4 = 8.",
+   "So 2/5 = 8/20."
+  ],
+  "why": "Multiplying top and bottom by the same number splits each part, so the amount stays the same.",
+  "say": [
+   "5 × 4 = 20.",
+   "Multiply the top by 4 too.",
+   "2/5 = 8/20."
+  ],
+  "answer": "2/5 = 8/20"
+ }
+}

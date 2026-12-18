@@ -304,5 +304,22 @@
    "It is 4:25."
   ],
   "answer": "4:25"
+ },
+ "pre-2": {
+  "goal": "We find: 24 + 24 = .",
+  "steps": [
+   "Write 24 and 24 in columns, ones under ones.",
+   "Ones: 4 + 4 = 8.",
+   "Tens: 2 + 2 = 4. That is 40.",
+   "So 24 + 24 = 48."
+  ],
+  "why": "We add ones to ones and tens to tens, so each place is right.",
+  "say": [
+   "Ones under ones.",
+   "4 + 4 = 8.",
+   "2 + 2 = 4 tens.",
+   "24 + 24 = 48."
+  ],
+  "answer": "24 + 24 = 48."
  }
 }

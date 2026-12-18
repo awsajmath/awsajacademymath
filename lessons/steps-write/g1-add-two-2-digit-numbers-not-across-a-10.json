@@ -92,5 +92,91 @@
    "46 + 23 = 69."
   ],
   "answer": "46 + 23 = 69 pencils."
+ },
+ "exit-0": {
+  "goal": "We find: 43 + 25 = .",
+  "steps": [
+   "Write 43 and 25 in a place value chart, ones under ones.",
+   "Ones: 3 + 5 = 8.",
+   "Tens: 4 + 2 = 6. That is 60.",
+   "So 43 + 25 = 68."
+  ],
+  "why": "We add ones to ones and tens to tens; each column makes 9 or less.",
+  "say": [
+   "Ones first, then tens.",
+   "3 + 5 = 8 ones.",
+   "4 + 2 = 6 tens.",
+   "43 + 25 = 68."
+  ],
+  "answer": "43 + 25 = 68.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: 34 + 25 = .",
+  "steps": [
+   "Write 34 and 25 in a place value chart, ones under ones.",
+   "Ones: 4 + 5 = 9.",
+   "Tens: 3 + 2 = 5. That is 50.",
+   "So 34 + 25 = 59."
+  ],
+  "why": "We add ones to ones and tens to tens; each column makes 9 or less.",
+  "say": [
+   "Ones first, then tens.",
+   "4 + 5 = 9 ones.",
+   "3 + 2 = 5 tens.",
+   "34 + 25 = 59."
+  ],
+  "answer": "34 + 25 = 59."
+ },
+ "wedo-0": {
+  "goal": "We find: 41 + 35 = .",
+  "steps": [
+   "Write 41 and 35 in a place value chart, ones under ones.",
+   "Ones: 1 + 5 = 6.",
+   "Tens: 4 + 3 = 7. That is 70.",
+   "So 41 + 35 = 76."
+  ],
+  "why": "We add ones to ones and tens to tens; each column makes 9 or less.",
+  "say": [
+   "Ones first, then tens.",
+   "1 + 5 = 6 ones.",
+   "4 + 3 = 7 tens.",
+   "41 + 35 = 76."
+  ],
+  "answer": "41 + 35 = 76."
+ },
+ "youdo-0": {
+  "goal": "We find: 32 + 15 = .",
+  "steps": [
+   "Write 32 and 15 in a place value chart, ones under ones.",
+   "Ones: 2 + 5 = 7.",
+   "Tens: 3 + 1 = 4. That is 40.",
+   "So 32 + 15 = 47."
+  ],
+  "why": "We add ones to ones and tens to tens; each column makes 9 or less.",
+  "say": [
+   "Ones first, then tens.",
+   "2 + 5 = 7 ones.",
+   "3 + 1 = 4 tens.",
+   "32 + 15 = 47."
+  ],
+  "answer": "32 + 15 = 47."
+ },
+ "youdo-1": {
+  "goal": "We find: 21 + 13 = ? and 17 + 32 = .",
+  "steps": [
+   "Write each pair in columns, ones under ones.",
+   "21 + 13: ones 1 + 3 = 4. Tens 2 + 1 = 3.",
+   "17 + 32: ones 7 + 2 = 9. Tens 1 + 3 = 4.",
+   "So 21 + 13 = 34 and 17 + 32 = 49."
+  ],
+  "why": "We add ones to ones and tens to tens; each column makes 9 or less.",
+  "say": [
+   "Ones with ones,",
+   "tens with tens.",
+   "21 + 13 = 34.",
+   "17 + 32 = 49."
+  ],
+  "answer": "21 + 13 = 34 and 17 + 32 = 49."
  }
 }

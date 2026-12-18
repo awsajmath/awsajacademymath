@@ -61,5 +61,38 @@
    "14 = 10 + 4."
   ],
   "answer": "14 = 10 + 4."
+ },
+ "pre-2": {
+  "goal": "We find: 23 + 14 = .",
+  "steps": [
+   "Write 23 and 14 in columns, ones under ones.",
+   "Ones: 3 + 4 = 7.",
+   "Tens: 2 + 1 = 3. That is 30.",
+   "So 23 + 14 = 37."
+  ],
+  "why": "We add ones with ones and tens with tens.",
+  "say": [
+   "Ones under ones.",
+   "Ones first, then tens.",
+   "23 + 14 = 37."
+  ],
+  "answer": "23 + 14 = 37."
+ },
+ "youdo-1": {
+  "goal": "We find: the total mass of the rice and dates.",
+  "steps": [
+   "Draw a bar model. The parts are 526 g and 239 g.",
+   "Ones: 6 + 9 = 15. Exchange 10 ones for 1 ten.",
+   "Tens: 2 + 3 + 1 = 6.",
+   "Hundreds: 5 + 2 = 7.",
+   "So the total is 526 g + 239 g = 765 g."
+  ],
+  "why": "The total is both parts together, so we add.",
+  "say": [
+   "The total is both parts.",
+   "6 + 9 = 15: exchange.",
+   "526 + 239 = 765 g."
+  ],
+  "answer": "765 g (526 + 239)."
  }
 }

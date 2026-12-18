@@ -77,5 +77,39 @@
    "253 chairs are not there."
   ],
   "answer": "300 − 47 = 253. 253 chairs are not in the hall."
+ },
+ "warm-3": {
+  "goal": "We find: 45 + 32 = .",
+  "steps": [
+   "Write 45 and 32 in columns, ones under ones.",
+   "Ones: 5 + 2 = 7.",
+   "Tens: 4 + 3 = 7. That is 70.",
+   "So 45 + 32 = 77."
+  ],
+  "why": "We add ones with ones and tens with tens.",
+  "say": [
+   "Ones under ones.",
+   "Ones first, then tens.",
+   "45 + 32 = 77."
+  ],
+  "answer": "45 + 32 = 77."
+ },
+ "youdo-3": {
+  "goal": "We find: 212 cm − 42 cm = ? cm",
+  "steps": [
+   "Draw a bar model. The whole is 212 cm. One part is 42 cm.",
+   "Ones: 2 − 2 = 0.",
+   "Tens: 1 − 4? Exchange 1 hundred for 10 tens.",
+   "11 − 4 = 7.",
+   "Hundreds: 1 is left.",
+   "So 212 cm − 42 cm = 170 cm."
+  ],
+  "why": "Cut off means take away; we exchange 1 hundred when there are too few tens.",
+  "say": [
+   "Cut off means subtract.",
+   "Exchange 1 hundred for 10 tens.",
+   "212 − 42 = 170 cm."
+  ],
+  "answer": "212 − 42 = 170 cm."
  }
 }

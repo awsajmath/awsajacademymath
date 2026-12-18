@@ -327,5 +327,22 @@
    "Then compare the numbers."
   ],
   "answer": "The red ribbon is 55 cm longer."
+ },
+ "warm-3": {
+  "goal": "We find: 47 − 25 = .",
+  "steps": [
+   "Write 47 and 25 in columns, ones under ones.",
+   "Ones: 7 − 5 = 2.",
+   "Tens: 4 − 2 = 2. That is 20.",
+   "So 47 − 25 = 22."
+  ],
+  "why": "We take ones from ones and tens from tens, so each place is right.",
+  "say": [
+   "Ones under ones.",
+   "7 − 5 = 2.",
+   "4 − 2 = 2 tens.",
+   "47 − 25 = 22."
+  ],
+  "answer": "47 − 25 = 22."
  }
 }

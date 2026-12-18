@@ -1,0 +1,18 @@
+{
+ "pre-1": {
+  "goal": "We find: 35 − 12 = .",
+  "steps": [
+   "Write 35 and 12 in columns, ones under ones.",
+   "Ones: 5 − 2 = 3.",
+   "Tens: 3 − 1 = 2. That is 20.",
+   "So 35 − 12 = 23."
+  ],
+  "why": "We take away ones from ones and tens from tens.",
+  "say": [
+   "Ones under ones.",
+   "Ones first, then tens.",
+   "35 − 12 = 23."
+  ],
+  "answer": "35 − 12 = 23."
+ }
+}

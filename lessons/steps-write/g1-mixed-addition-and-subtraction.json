@@ -45,5 +45,55 @@
   ],
   "answer": "3 o'clock",
   "note": "The time is only in the card's picture; it is taken from the key and guide."
+ },
+ "pre-1": {
+  "goal": "We find: 31 + 26 = .",
+  "steps": [
+   "Write 31 and 26 in columns, ones under ones.",
+   "Ones: 1 + 6 = 7.",
+   "Tens: 3 + 2 = 5. That is 50.",
+   "So 31 + 26 = 57."
+  ],
+  "why": "We add ones with ones and tens with tens.",
+  "say": [
+   "Ones under ones.",
+   "Ones first, then tens.",
+   "31 + 26 = 57."
+  ],
+  "answer": "31 + 26 = 57."
+ },
+ "wedo-1": {
+  "goal": "We find: 45 + 23 and 45 − 23.",
+  "steps": [
+   "Write each pair in columns, ones under ones.",
+   "45 + 23: ones 5 + 3 = 8, tens 4 + 2 = 6.",
+   "45 − 23: ones 5 − 3 = 2, tens 4 − 2 = 2.",
+   "So 45 + 23 = 68 and 45 − 23 = 22."
+  ],
+  "why": "Same numbers, but the symbol tells us to add or take away.",
+  "say": [
+   "Read the symbol first.",
+   "Ones first, then tens.",
+   "45 + 23 = 68.",
+   "45 − 23 = 22."
+  ],
+  "answer": "45 + 23 = 68 and 45 − 23 = 22."
+ },
+ "youdo-1": {
+  "goal": "We find: 36 + 21 and 36 − 21.",
+  "steps": [
+   "Write each pair in columns, ones under ones.",
+   "36 + 21: ones 6 + 1 = 7, tens 3 + 2 = 5.",
+   "36 − 21: ones 6 − 1 = 5, tens 3 − 2 = 1.",
+   "So 36 + 21 = 57 and 36 − 21 = 15."
+  ],
+  "why": "Same numbers, but the symbol tells us to add or take away.",
+  "say": [
+   "Read the symbol first.",
+   "Ones first, then tens.",
+   "36 + 21 = 57.",
+   "36 − 21 = 15."
+  ],
+  "answer": "36 + 21 = 57 and 36 − 21 = 15."
  }
 }

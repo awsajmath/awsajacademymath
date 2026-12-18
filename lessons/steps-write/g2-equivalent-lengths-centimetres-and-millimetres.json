@@ -287,5 +287,22 @@
    "25 mm longer."
   ],
   "answer": "The pencil is 25 mm longer."
+ },
+ "warm-2": {
+  "goal": "We find: 86 − 43 = .",
+  "steps": [
+   "Write 86 and 43 in columns, ones under ones.",
+   "Ones: 6 − 3 = 3.",
+   "Tens: 8 − 4 = 4. That is 40.",
+   "So 86 − 43 = 43."
+  ],
+  "why": "We take ones from ones and tens from tens, so each place is right.",
+  "say": [
+   "Ones under ones.",
+   "6 − 3 = 3.",
+   "8 − 4 = 4 tens.",
+   "86 − 43 = 43."
+  ],
+  "answer": "86 − 43 = 43."
  }
 }

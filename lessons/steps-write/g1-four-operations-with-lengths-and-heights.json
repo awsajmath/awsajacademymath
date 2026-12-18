@@ -59,5 +59,165 @@
    "B is the shortest."
   ],
   "answer": "B is the shortest."
+ },
+ "warm-3": {
+  "goal": "We find: 37 − 12 = .",
+  "steps": [
+   "Write 37 and 12 in columns, ones under ones.",
+   "Ones: 7 − 2 = 5.",
+   "Tens: 3 − 1 = 2. That is 20.",
+   "So 37 − 12 = 25."
+  ],
+  "why": "We take away ones from ones and tens from tens.",
+  "say": [
+   "Ones under ones.",
+   "Ones first, then tens.",
+   "37 − 12 = 25."
+  ],
+  "answer": "37 − 12 = 25."
+ },
+ "exit-0": {
+  "goal": "We find: 45 cm + 30 cm = ? cm",
+  "steps": [
+   "Draw a bar. The parts are 45 cm and 30 cm.",
+   "The whole is the total.",
+   "Ones: 5 + 0 = 5.",
+   "Tens: 4 + 3 = 7. That is 70.",
+   "So 45 cm + 30 cm = 75 cm."
+  ],
+  "why": "Altogether means we join the parts to make the whole.",
+  "say": [
+   "Altogether means add.",
+   "Ones: 5 + 0 = 5.",
+   "Tens: 4 + 3 = 7.",
+   "It is 75 cm."
+  ],
+  "answer": "45 + 30 = 75 cm.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: how much taller tower A is.",
+  "steps": [
+   "Draw 2 bars from the same start: 20 cm and 14 cm.",
+   "The extra part of the longer bar is the difference.",
+   "Count up from 14 to 20: 6.",
+   "Check: 14 + 6 = 20.",
+   "So A is 6 cm taller."
+  ],
+  "why": "The gap between the bars is how much taller A is.",
+  "say": [
+   "How much taller means subtract.",
+   "20 − 14 = 6.",
+   "A is 6 cm taller."
+  ],
+  "answer": "20 − 14 = 6 cm. A is 6 cm taller."
+ },
+ "ido-0": {
+  "goal": "We find: how long the ribbon was.",
+  "steps": [
+   "Draw a bar. The parts are 50 cm and 30 cm.",
+   "The whole is the total.",
+   "Think in tens: 5 tens and 3 tens.",
+   "5 + 3 = 8. 8 tens is 80.",
+   "So 50 cm + 30 cm = 80 cm."
+  ],
+  "why": "The 2 pieces are the parts; the whole ribbon is both together.",
+  "say": [
+   "Join the parts.",
+   "5 tens and 3 tens.",
+   "That is 8 tens.",
+   "The ribbon was 80 cm."
+  ],
+  "answer": "50 + 30 = 80 cm."
+ },
+ "ido-1": {
+  "goal": "We find: how much taller tower A is.",
+  "steps": [
+   "Draw 2 bars from the same start: 7 cm and 3 cm.",
+   "The extra part of the longer bar is the difference.",
+   "Count up from 3 to 7: 4.",
+   "Check: 3 + 4 = 7.",
+   "So 7 cm − 3 cm = 4 cm."
+  ],
+  "why": "The gap above B is the difference.",
+  "say": [
+   "Line up the towers.",
+   "Find the gap.",
+   "7 − 3 = 4.",
+   "A is 4 cm taller."
+  ],
+  "answer": "7 − 3 = 4 cm."
+ },
+ "wedo-0": {
+  "goal": "We find: how much longer brick A is.",
+  "steps": [
+   "Draw 2 bars from the same start: 10 cm and 6 cm.",
+   "The extra part of the longer bar is the difference.",
+   "Count up from 6 to 10: 4.",
+   "Check: 6 + 4 = 10.",
+   "So A is 4 cm longer."
+  ],
+  "why": "The gap between the bars is the difference.",
+  "say": [
+   "How much longer means subtract.",
+   "I find the gap.",
+   "10 − 6 = 4.",
+   "A is 4 cm longer."
+  ],
+  "answer": "10 − 6 = 4 cm."
+ },
+ "youdo-0": {
+  "goal": "We find: 20 cm + 40 cm = ? cm",
+  "steps": [
+   "Draw a bar. The parts are 20 cm and 40 cm.",
+   "The whole is the total.",
+   "Think in tens: 2 tens and 4 tens.",
+   "2 + 4 = 6. 6 tens is 60.",
+   "So 20 cm + 40 cm = 60 cm."
+  ],
+  "why": "Altogether means we join the parts to make the whole.",
+  "say": [
+   "Altogether means add.",
+   "2 tens and 4 tens.",
+   "That is 6 tens.",
+   "It is 60 cm."
+  ],
+  "answer": "20 + 40 = 60 cm."
+ },
+ "youdo-1": {
+  "goal": "We find: 15 cm − 9 cm = ? cm",
+  "steps": [
+   "Draw 2 bars from the same start: 15 cm and 9 cm.",
+   "The extra part of the longer bar is the difference.",
+   "Count up from 9 to 10: 1. Then 10 to 15: 5.",
+   "1 + 5 = 6.",
+   "So 15 cm − 9 cm = 6 cm."
+  ],
+  "why": "The gap between the bars is the difference. Check: 9 + 6 = 15.",
+  "say": [
+   "Difference means subtract.",
+   "Count up from 9.",
+   "15 − 9 = 6.",
+   "It is 6 cm."
+  ],
+  "answer": "15 − 9 = 6 cm."
+ },
+ "youdo-7": {
+  "goal": "We find: how long the other ribbon is.",
+  "steps": [
+   "Change 1 m to cm: 1 m = 100 cm.",
+   "Draw a bar. The whole is 100 cm. One part is 38 cm.",
+   "Find the other part: 100 − 38.",
+   "100 is 9 tens and 10 ones.",
+   "Ones: 10 − 8 = 2. Tens: 9 − 3 = 6.",
+   "So the other ribbon is 62 cm."
+  ],
+  "why": "The whole take away one part gives the other part. Check: 38 + 62 = 100.",
+  "say": [
+   "1 m is 100 cm.",
+   "100 − 38 = 62.",
+   "It is 62 cm."
+  ],
+  "answer": "1 m = 100 cm. 100 − 38 = 62 cm."
  }
 }

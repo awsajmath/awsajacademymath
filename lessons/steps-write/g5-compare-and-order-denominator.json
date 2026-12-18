@@ -14,5 +14,20 @@
   ],
   "answer": "(5, 1)",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "pre-0": {
+  "goal": "We find: 2/5 = ?/20.",
+  "steps": [
+   "Look at the denominators: 5 × 4 = 20.",
+   "Do the same to the numerator: 2 × 4 = 8.",
+   "So 2/5 = 8/20."
+  ],
+  "why": "Multiplying the top and bottom by the same number keeps the same amount.",
+  "say": [
+   "5 × 4 = 20.",
+   "2 × 4 = 8.",
+   "2 fifths = 8 twentieths."
+  ],
+  "answer": "2/5 = 8/20."
  }
 }

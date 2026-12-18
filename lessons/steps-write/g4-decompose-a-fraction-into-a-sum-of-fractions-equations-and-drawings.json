@@ -146,5 +146,20 @@
    "Then I add 3 fifths."
   ],
   "answer": "2 3/5 = 5/5 + 5/5 + 3/5"
+ },
+ "warm-1": {
+  "goal": "We find: 3/4 = ?/8.",
+  "steps": [
+   "Look at the denominators: 4 × 2 = 8.",
+   "Do the same to the numerator: 3 × 2 = 6.",
+   "So 3/4 = 6/8."
+  ],
+  "why": "Multiplying the top and bottom by the same number keeps the same amount.",
+  "say": [
+   "4 × 2 = 8.",
+   "3 × 2 = 6.",
+   "3 fourths = 6 eighths."
+  ],
+  "answer": "3/4 = 6/8."
  }
 }

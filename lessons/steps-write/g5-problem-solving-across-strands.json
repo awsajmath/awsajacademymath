@@ -78,5 +78,24 @@
    "QR 15.25 is left."
   ],
   "answer": "QR 15.25"
+ },
+ "exit-1": {
+  "goal": "We find: how much ribbon is left in cm.",
+  "steps": [
+   "Change 2 m to cm: 2 m = 200 cm.",
+   "Draw a bar. The whole is 200 cm. One part is 35 cm.",
+   "Take away: 200 − 35 = 165.",
+   "Check: 35 + 165 = 200.",
+   "So 165 cm is left."
+  ],
+  "why": "We make the units the same before we subtract.",
+  "say": [
+   "Make the units the same.",
+   "2 m is 200 cm.",
+   "200 − 35 = 165.",
+   "165 cm is left."
+  ],
+  "answer": "2 m = 200 cm. 200 − 35 = 165 cm.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
  }
 }

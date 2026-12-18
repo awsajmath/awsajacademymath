@@ -46,5 +46,22 @@
   ],
   "answer": "There are 3 tens and 6 ones: 36.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "pre-1": {
+  "goal": "We find: 14 + 25 = .",
+  "steps": [
+   "Write 14 and 25 in columns, ones under ones.",
+   "Ones: 4 + 5 = 9.",
+   "Tens: 1 + 2 = 3. That is 30.",
+   "So 14 + 25 = 39."
+  ],
+  "why": "We add ones to ones and tens to tens, so each place is right.",
+  "say": [
+   "Ones under ones.",
+   "4 + 5 = 9.",
+   "1 + 2 = 3 tens.",
+   "14 + 25 = 39."
+  ],
+  "answer": "14 + 25 = 39."
  }
 }

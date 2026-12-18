@@ -14,5 +14,20 @@
    "Multiply."
   ],
   "answer": "The area is 24 square units."
+ },
+ "pre-2": {
+  "goal": "We find: the missing numerator in 1/5 = ?/10.",
+  "steps": [
+   "Look at the denominators: 5 × 2 = 10.",
+   "Do the same to the numerator: 1 × 2 = 2.",
+   "So 1/5 = 2/10."
+  ],
+  "why": "Multiplying top and bottom by the same number splits each part, so the amount stays the same.",
+  "say": [
+   "5 × 2 = 10.",
+   "Multiply the top by 2 too.",
+   "1 fifth = 2 tenths."
+  ],
+  "answer": "1/5 = 2/10"
  }
 }

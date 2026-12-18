@@ -67,5 +67,22 @@
   ],
   "answer": "4:25",
   "note": "The time is only in the card's picture; it is taken from the key and guide."
+ },
+ "warm-1": {
+  "goal": "We find: 485 − 142 = .",
+  "steps": [
+   "Write 485 and 142 in columns, ones under ones.",
+   "Ones: 5 − 2 = 3.",
+   "Tens: 8 − 4 = 4.",
+   "Hundreds: 4 − 1 = 3.",
+   "So 485 − 142 = 343."
+  ],
+  "why": "We take each place from the same place, starting with the ones.",
+  "say": [
+   "Ones under ones.",
+   "Start with the ones.",
+   "485 − 142 = 343."
+  ],
+  "answer": "485 − 142 = 343."
  }
 }

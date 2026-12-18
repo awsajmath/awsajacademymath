@@ -165,5 +165,57 @@
   ],
   "answer": "750 g",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-3": {
+  "goal": "We find: the total mass of the 2 bags.",
+  "steps": [
+   "Draw a bar model. The parts are 5 kg and 3 kg.",
+   "The whole is the total.",
+   "Both are in kg, so we add: 5 + 3 = 8.",
+   "So 5 kg + 3 kg = 8 kg."
+  ],
+  "why": "Both masses are in kg, so we can add them.",
+  "say": [
+   "Both are in kg.",
+   "5 + 3 = 8.",
+   "The total is 8 kg."
+  ],
+  "answer": "5 + 3 = 8. The total mass is 8 kg."
+ },
+ "youdo-5": {
+  "goal": "We find: how much juice is left.",
+  "steps": [
+   "Draw a bar model. The whole is 900 mL. One part is 350 mL.",
+   "The other part is what is left.",
+   "Ones: 0 − 0 = 0.",
+   "Tens: 0 − 5? Exchange 1 hundred for 10 tens. 10 − 5 = 5.",
+   "Hundreds: 8 − 3 = 5.",
+   "So 900 mL − 350 mL = 550 mL."
+  ],
+  "why": "The juice poured out is a part of the whole, so we take it away.",
+  "say": [
+   "Poured out is a part.",
+   "900 − 350 = 550.",
+   "550 mL is left."
+  ],
+  "answer": "900 mL − 350 mL = 550 mL. 550 mL is left."
+ },
+ "youdo-6": {
+  "goal": "We find: how much flour is left.",
+  "steps": [
+   "Draw a bar with 4 equal parts. Each part is 2 kg.",
+   "Count in 2s: 2, 4, 6, 8. Or find 4 × 2 = 8.",
+   "The total is 8 kg.",
+   "Then take away 3 kg: 8 − 3 = 5.",
+   "So 5 kg of flour is left."
+  ],
+  "why": "Equal bags make a total, then using some leaves less.",
+  "say": [
+   "Equal bags: I multiply.",
+   "4 × 2 = 8.",
+   "Uses some: I take away.",
+   "8 − 3 = 5 kg."
+  ],
+  "answer": "4 × 2 = 8 kg. 8 − 3 = 5 kg. 5 kg of flour is left."
  }
 }

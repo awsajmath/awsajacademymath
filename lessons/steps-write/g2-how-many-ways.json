@@ -243,5 +243,21 @@
    "2, 4, 6."
   ],
   "answer": "2 + 2 + 2 = 6"
+ },
+ "warm-0": {
+  "goal": "We find: 34 + 25 = .",
+  "steps": [
+   "Write 34 and 25 in columns, ones under ones.",
+   "Ones: 4 + 5 = 9.",
+   "Tens: 3 + 2 = 5. That is 50.",
+   "So 34 + 25 = 59."
+  ],
+  "why": "We add ones with ones and tens with tens.",
+  "say": [
+   "Ones under ones.",
+   "Ones first, then tens.",
+   "34 + 25 = 59."
+  ],
+  "answer": "34 + 25 = 59."
  }
 }

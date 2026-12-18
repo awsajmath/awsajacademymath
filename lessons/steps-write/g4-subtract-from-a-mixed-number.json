@@ -13,5 +13,20 @@
    "7 is a factor of 42."
   ],
   "answer": "Yes, 7 is a factor of 42. 7 × 6 = 42."
+ },
+ "pre-2": {
+  "goal": "We find: the missing numerator in 1/4 = ?/8.",
+  "steps": [
+   "Look at the denominators: 4 × 2 = 8.",
+   "Do the same to the numerator: 1 × 2 = 2.",
+   "So 1/4 = 2/8."
+  ],
+  "why": "Multiplying the numerator and the denominator by the same number keeps the same value.",
+  "say": [
+   "Top and bottom, same number.",
+   "4 × 2 = 8.",
+   "1 × 2 = 2."
+  ],
+  "answer": "1/4 = 2/8. The missing numerator is 2."
  }
 }

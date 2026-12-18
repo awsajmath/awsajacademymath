@@ -33,5 +33,22 @@
    "QR 12.49, then QR 7.51."
   ],
   "answer": "1. QR 12.49 2. QR 7.51"
+ },
+ "warm-1": {
+  "goal": "We find: 845 − 321 = .",
+  "steps": [
+   "Write 845 and 321 in columns, ones under ones.",
+   "Ones: 5 − 1 = 4.",
+   "Tens: 4 − 2 = 2.",
+   "Hundreds: 8 − 3 = 5.",
+   "So 845 − 321 = 524."
+  ],
+  "why": "We take away in each place on its own, ones first.",
+  "say": [
+   "Ones under ones.",
+   "Ones first, then each place.",
+   "845 − 321 = 524."
+  ],
+  "answer": "845 − 321 = 524."
  }
 }

@@ -203,5 +203,21 @@
   ],
   "answer": "30 g",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "warm-3": {
+  "goal": "We find: 36 + 22 = .",
+  "steps": [
+   "Write 36 and 22 in columns, ones under ones.",
+   "Ones: 6 + 2 = 8.",
+   "Tens: 3 + 2 = 5. That is 50.",
+   "So 36 + 22 = 58."
+  ],
+  "why": "We add ones with ones and tens with tens.",
+  "say": [
+   "Ones under ones.",
+   "Ones first, then tens.",
+   "36 + 22 = 58."
+  ],
+  "answer": "36 + 22 = 58."
  }
 }

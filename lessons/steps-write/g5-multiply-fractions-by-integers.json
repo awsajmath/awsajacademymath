@@ -1,0 +1,17 @@
+{
+ "warm-1": {
+  "goal": "We find: 9 twelfths in simplest form.",
+  "steps": [
+   "The biggest number that divides 9 and 12 is 3.",
+   "9 ÷ 3 = 3 and 12 ÷ 3 = 4.",
+   "So 9/12 = 3/4 in simplest form."
+  ],
+  "why": "Dividing top and bottom by the same number makes bigger parts, so the amount stays the same.",
+  "say": [
+   "Divide top and bottom by 3.",
+   "Same amount, bigger parts.",
+   "9 twelfths = 3 fourths."
+  ],
+  "answer": "9/12 = 3/4 (3 fourths)"
+ }
+}

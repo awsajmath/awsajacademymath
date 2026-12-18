@@ -197,5 +197,39 @@
    "1 + 2 = 3 right angles."
   ],
   "answer": "1 + 2 = 3. Saad turned 3 right angles."
+ },
+ "warm-2": {
+  "goal": "We find: 54 − 23 = .",
+  "steps": [
+   "Write 54 and 23 in columns, ones under ones.",
+   "Ones: 4 − 3 = 1.",
+   "Tens: 5 − 2 = 3. That is 30.",
+   "So 54 − 23 = 31."
+  ],
+  "why": "We take ones from ones and tens from tens, so each place is right.",
+  "say": [
+   "Ones under ones.",
+   "4 − 3 = 1.",
+   "5 − 2 = 3 tens.",
+   "54 − 23 = 31."
+  ],
+  "answer": "54 − 23 = 31."
+ },
+ "warm-3": {
+  "goal": "We find: 36 + 42 = .",
+  "steps": [
+   "Write 36 and 42 in columns, ones under ones.",
+   "Ones: 6 + 2 = 8.",
+   "Tens: 3 + 4 = 7. That is 70.",
+   "So 36 + 42 = 78."
+  ],
+  "why": "We add ones to ones and tens to tens, so each place is right.",
+  "say": [
+   "Ones under ones.",
+   "6 + 2 = 8.",
+   "3 + 4 = 7 tens.",
+   "36 + 42 = 78."
+  ],
+  "answer": "36 + 42 = 78."
  }
 }

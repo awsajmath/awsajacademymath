@@ -29,5 +29,184 @@
    "300 cm = 3 m."
   ],
   "answer": "300 cm = 3 m."
+ },
+ "exit-0": {
+  "goal": "We find: the difference between the desk and the table.",
+  "steps": [
+   "Change to cm: 3 m 60 cm = 360 cm.",
+   "Draw 2 bars from the same start: 360 cm and 125 cm.",
+   "Count up from 125 to 130: 5. Then 130 to 360: 230.",
+   "5 + 230 = 235.",
+   "Check: 125 + 235 = 360.",
+   "So the difference is 235 cm."
+  ],
+  "why": "We make the units the same, then find the gap.",
+  "say": [
+   "Convert first.",
+   "3 m 60 cm is 360 cm.",
+   "360 − 125 = 235.",
+   "The difference is 235 cm."
+  ],
+  "answer": "3 m 60 cm = 360 cm. 360 cm − 125 cm = 235 cm.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: 5 cm − 20 mm = ? cm",
+  "steps": [
+   "Change 20 mm to cm: 10 mm make 1 cm.",
+   "20 mm is 2 cm.",
+   "Draw a bar. The whole is 5 cm. One part is 2 cm.",
+   "Take away: 5 − 2 = 3.",
+   "So 5 cm − 20 mm = 3 cm."
+  ],
+  "why": "We make the units the same before we subtract.",
+  "say": [
+   "Convert first.",
+   "20 mm is 2 cm.",
+   "5 − 2 = 3 cm."
+  ],
+  "answer": "20 mm = 2 cm. 5 cm − 2 cm = 3 cm.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-1": {
+  "goal": "We find: the difference between the 2 cars.",
+  "steps": [
+   "Change to cm: 4 m 50 cm = 450 cm.",
+   "Draw 2 bars from the same start: 450 cm and 145 cm.",
+   "Count up from 145 to 150: 5. Then 150 to 450: 300.",
+   "5 + 300 = 305.",
+   "Check: 145 + 305 = 450.",
+   "So the difference is 305 cm. That is 3 m and 5 cm."
+  ],
+  "why": "We make the units the same, then find the gap.",
+  "say": [
+   "Same unit first.",
+   "4 m 50 cm is 450 cm.",
+   "450 − 145 = 305.",
+   "It is 305 cm."
+  ],
+  "answer": "4 m 50 cm = 450 cm. 450 cm − 145 cm = 305 cm = 3 m and 5 cm."
+ },
+ "ido-2": {
+  "goal": "We find: 10 mm = ? cm and 3 cm − 10 mm = ? cm",
+  "steps": [
+   "Change 10 mm to cm: 10 mm = 1 cm.",
+   "Draw a bar. The whole is 3 cm. One part is 1 cm.",
+   "Take away: 3 − 1 = 2.",
+   "So 10 mm = 1 cm and 3 cm − 10 mm = 2 cm."
+  ],
+  "why": "We make the units the same before we subtract.",
+  "say": [
+   "Convert first.",
+   "10 mm is 1 cm.",
+   "3 − 1 = 2 cm."
+  ],
+  "answer": "10 mm = 1 cm. 3 cm − 10 mm = 2 cm."
+ },
+ "warm-3": {
+  "goal": "We find: 45 cm + 30 cm = ? cm",
+  "steps": [
+   "Draw a bar. The parts are 45 cm and 30 cm.",
+   "30 is 3 tens. Add 3 tens to 45.",
+   "45, 55, 65, 75.",
+   "So 45 cm + 30 cm = 75 cm."
+  ],
+  "why": "Both lengths are in cm, so we can add them.",
+  "say": [
+   "Both are cm.",
+   "30 is 3 tens.",
+   "It is 75 cm."
+  ],
+  "answer": "45 cm + 30 cm = 75 cm."
+ },
+ "wedo-0": {
+  "goal": "We find: how much longer the rope is.",
+  "steps": [
+   "Draw 2 bars from the same start: 74 cm and 38 cm.",
+   "The extra part of the longer bar is the difference.",
+   "Count up from 38 to 40: 2. Then 40 to 74: 34.",
+   "2 + 34 = 36.",
+   "Check: 38 + 36 = 74.",
+   "So the rope is 36 cm longer."
+  ],
+  "why": "The gap between the bars is how much longer.",
+  "say": [
+   "How much longer: subtract.",
+   "Count up from 38.",
+   "74 − 38 = 36.",
+   "It is 36 cm longer."
+  ],
+  "answer": "74 cm − 38 cm = 36 cm."
+ },
+ "wedo-2": {
+  "goal": "We find: 82 cm − 36 cm = ? cm",
+  "steps": [
+   "Draw a bar. The whole is 82 cm. One part is 36 cm.",
+   "Write the numbers in columns, ones under ones.",
+   "Ones: 2 − 6? Not enough. Exchange 1 ten for 10 ones.",
+   "Ones: 12 − 6 = 6.",
+   "Tens: 7 − 3 = 4.",
+   "So 82 cm − 36 cm = 46 cm."
+  ],
+  "why": "Exchanging 1 ten for 10 ones does not change the number.",
+  "say": [
+   "Exchange 1 ten.",
+   "12 − 6 = 6.",
+   "7 − 3 = 4.",
+   "It is 46 cm."
+  ],
+  "answer": "82 cm − 36 cm = 46 cm."
+ },
+ "youdo-1": {
+  "goal": "We find: 65 cm − 23 cm = ? cm",
+  "steps": [
+   "Draw a bar. The whole is 65 cm. One part is 23 cm.",
+   "Ones: 5 − 3 = 2.",
+   "Tens: 6 − 2 = 4.",
+   "So 65 cm − 23 cm = 42 cm."
+  ],
+  "why": "Both are in cm, so we can subtract.",
+  "say": [
+   "Both are cm.",
+   "5 − 3 = 2.",
+   "6 − 2 = 4.",
+   "It is 42 cm."
+  ],
+  "answer": "65 cm − 23 cm = 42 cm."
+ },
+ "youdo-3": {
+  "goal": "We find: how much rope is left.",
+  "steps": [
+   "Change 2 m to cm: 2 m = 200 cm.",
+   "Draw a bar. The parts are 65 cm, 40 cm and what is left.",
+   "First cut: 200 − 65 = 135.",
+   "Second cut: 135 − 40 = 95.",
+   "So 95 cm of rope is left."
+  ],
+  "why": "Each cut takes a part away from the whole rope.",
+  "say": [
+   "2 m is 200 cm.",
+   "200 − 65 = 135.",
+   "135 − 40 = 95.",
+   "95 cm is left."
+  ],
+  "answer": "2 m = 200 cm. 200 − 65 = 135 cm. 135 − 40 = 95 cm."
+ },
+ "youdo-4": {
+  "goal": "We find: 30 mm = ? cm and 8 cm − 30 mm = ? cm",
+  "steps": [
+   "Change 30 mm to cm: 10 mm make 1 cm.",
+   "30 mm = 3 cm.",
+   "Draw a bar. The whole is 8 cm. One part is 3 cm.",
+   "Take away: 8 − 3 = 5.",
+   "So 30 mm = 3 cm and 8 cm − 30 mm = 5 cm."
+  ],
+  "why": "We make the units the same before we subtract.",
+  "say": [
+   "Convert first.",
+   "30 mm is 3 cm.",
+   "8 − 3 = 5 cm."
+  ],
+  "answer": "30 mm = 3 cm. 8 cm − 30 mm = 5 cm."
  }
 }

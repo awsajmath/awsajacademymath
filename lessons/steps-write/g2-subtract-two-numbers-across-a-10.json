@@ -30,5 +30,42 @@
    "One half is shaded."
   ],
   "answer": "One half (1/2) is shaded."
+ },
+ "youdo-5": {
+  "goal": "We find: the difference between the 2 ribbons.",
+  "steps": [
+   "Draw 2 bars from the same start: 262 cm and 129 cm.",
+   "The extra part of the longer bar is the difference.",
+   "Ones: 2 − 9? Not enough. Exchange 1 ten for 10 ones.",
+   "12 − 9 = 3.",
+   "Tens: 5 − 2 = 3. Hundreds: 2 − 1 = 1.",
+   "So 262 cm − 129 cm = 133 cm."
+  ],
+  "why": "The difference is the gap between the bars, so we subtract.",
+  "say": [
+   "Difference means subtract.",
+   "2 − 9: I exchange.",
+   "262 − 129 = 133.",
+   "The difference is 133 cm."
+  ],
+  "answer": "262 cm − 129 cm = 133 cm. The difference is 133 cm."
+ },
+ "pre-2": {
+  "goal": "We find: 234 − 123 = .",
+  "steps": [
+   "Write 234 and 123 in columns, ones under ones.",
+   "Ones: 4 − 3 = 1.",
+   "Tens: 3 − 2 = 1.",
+   "Hundreds: 2 − 1 = 1.",
+   "So 234 − 123 = 111."
+  ],
+  "why": "We take away each place from the same place. Check: 111 + 123 = 234.",
+  "say": [
+   "Ones under ones.",
+   "Start with the ones.",
+   "Then tens, then hundreds.",
+   "234 − 123 = 111."
+  ],
+  "answer": "234 − 123 = 111."
  }
 }

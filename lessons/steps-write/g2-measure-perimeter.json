@@ -44,5 +44,38 @@
    "The perimeter is 20."
   ],
   "answer": "The perimeter is 20."
+ },
+ "pre-1": {
+  "goal": "We find: 22 + 22 = .",
+  "steps": [
+   "Write 22 and 22 in columns, ones under ones.",
+   "Ones: 2 + 2 = 4.",
+   "Tens: 2 + 2 = 4. That is 40.",
+   "So 22 + 22 = 44."
+  ],
+  "why": "We add ones with ones and tens with tens.",
+  "say": [
+   "Ones under ones.",
+   "Ones first, then tens.",
+   "22 + 22 = 44."
+  ],
+  "answer": "22 + 22 = 44."
+ },
+ "warm-1": {
+  "goal": "We find: 36 cm + 20 cm = ? cm",
+  "steps": [
+   "Draw a bar. The parts are 36 cm and 20 cm.",
+   "Both are cm, so we add.",
+   "Ones: 6 + 0 = 6.",
+   "Tens: 3 + 2 = 5. That is 50.",
+   "So 36 cm + 20 cm = 56 cm."
+  ],
+  "why": "Both lengths are in cm, so we can add them.",
+  "say": [
+   "Same unit, so add.",
+   "Add 2 tens to 36.",
+   "It is 56 cm."
+  ],
+  "answer": "36 cm + 20 cm = 56 cm."
  }
 }

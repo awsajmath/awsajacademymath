@@ -1,0 +1,17 @@
+{
+ "warm-1": {
+  "goal": "We find: 6 eighths in simplest form.",
+  "steps": [
+   "The biggest number that divides 6 and 8 is 2.",
+   "6 ÷ 2 = 3 and 8 ÷ 2 = 4.",
+   "So 6/8 = 3/4 in simplest form."
+  ],
+  "why": "Dividing top and bottom by the same number makes bigger parts, so the amount stays the same.",
+  "say": [
+   "Divide top and bottom by 2.",
+   "Same amount, bigger parts.",
+   "6 eighths = 3 fourths."
+  ],
+  "answer": "6/8 = 3/4 (3 fourths)"
+ }
+}

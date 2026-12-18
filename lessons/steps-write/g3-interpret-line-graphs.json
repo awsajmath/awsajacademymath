@@ -13,5 +13,22 @@
    "1 fourth of 20 is 5."
   ],
   "answer": "1 fourth of 20 is 5."
+ },
+ "warm-3": {
+  "goal": "We find: 342 + 157 = .",
+  "steps": [
+   "Write 342 and 157 in columns, ones under ones.",
+   "Ones: 2 + 7 = 9.",
+   "Tens: 4 + 5 = 9.",
+   "Hundreds: 3 + 1 = 4.",
+   "So 342 + 157 = 499."
+  ],
+  "why": "We add each place to the same place, starting with the ones.",
+  "say": [
+   "Ones under ones.",
+   "Start with the ones.",
+   "342 + 157 = 499."
+  ],
+  "answer": "342 + 157 = 499."
  }
 }

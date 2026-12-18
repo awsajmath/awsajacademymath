@@ -70,5 +70,207 @@
    "100 is greater than 90."
   ],
   "answer": "1 m is longer than 90 cm."
+ },
+ "exit-0": {
+  "goal": "We find: the total length in cm, then in m and cm.",
+  "steps": [
+   "Draw a bar model. The parts are 54 cm and 72 cm.",
+   "Ones: 4 + 2 = 6.",
+   "Tens: 5 + 7 = 12. 12 tens is 120.",
+   "54 cm + 72 cm = 126 cm.",
+   "100 cm make 1 m. 126 cm is 100 cm and 26 cm.",
+   "So the total is 126 cm = 1 m and 26 cm."
+  ],
+  "why": "100 cm make 1 m, so the 100 cm in 126 cm become 1 m.",
+  "say": [
+   "I add, then split.",
+   "100 cm is 1 m.",
+   "54 + 72 = 126.",
+   "1 m and 26 cm."
+  ],
+  "answer": "54 cm + 72 cm = 126 cm. 126 cm = 1 m and 26 cm.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: 50 mm + 8 cm in cm.",
+  "steps": [
+   "The units are different. Change 50 mm to cm first.",
+   "10 mm make 1 cm, so 50 mm = 5 cm.",
+   "Draw a bar model. The parts are 5 cm and 8 cm.",
+   "5 + 8 = 13.",
+   "So 50 mm + 8 cm = 13 cm."
+  ],
+  "why": "We can only add lengths in the same unit, so we change mm to cm first.",
+  "say": [
+   "Convert first.",
+   "50 mm = 5 cm.",
+   "5 + 8 = 13.",
+   "The total is 13 cm."
+  ],
+  "answer": "50 mm = 5 cm. 5 cm + 8 cm = 13 cm.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: the total height of the 2 boxes.",
+  "steps": [
+   "Draw a bar model. The parts are 53 cm and 18 cm.",
+   "Ones: 3 + 8 = 11. Exchange 10 ones for 1 ten.",
+   "Write 1 in the ones.",
+   "Tens: 5 + 1 + 1 = 7. That is 70.",
+   "So 53 cm + 18 cm = 71 cm."
+  ],
+  "why": "Both heights are in cm, so we can add them.",
+  "say": [
+   "Same unit, so add.",
+   "3 + 8 = 11: exchange.",
+   "53 + 18 = 71.",
+   "The total is 71 cm."
+  ],
+  "answer": "53 cm + 18 cm = 71 cm. The total height is 71 cm."
+ },
+ "ido-1": {
+  "goal": "We find: 20 mm + 10 cm in cm.",
+  "steps": [
+   "The units are different. Change 20 mm to cm first.",
+   "10 mm make 1 cm, so 20 mm = 2 cm.",
+   "Draw a bar model. The parts are 2 cm and 10 cm.",
+   "2 + 10 = 12.",
+   "So 20 mm + 10 cm = 12 cm."
+  ],
+  "why": "We can only add lengths in the same unit, so we change mm to cm first.",
+  "say": [
+   "Convert first.",
+   "20 mm = 2 cm.",
+   "2 + 10 = 12.",
+   "The total is 12 cm."
+  ],
+  "answer": "20 mm = 2 cm. 2 cm + 10 cm = 12 cm."
+ },
+ "ido-2": {
+  "goal": "We find: the total length in cm, then in m and cm.",
+  "steps": [
+   "Draw a bar model. The parts are 45 cm and 63 cm.",
+   "Ones: 5 + 3 = 8.",
+   "Tens: 4 + 6 = 10. 10 tens is 100.",
+   "45 cm + 63 cm = 108 cm.",
+   "100 cm make 1 m. 108 cm is 100 cm and 8 cm.",
+   "So the total is 108 cm = 1 m and 8 cm."
+  ],
+  "why": "100 cm make 1 m, so the 100 cm in 108 cm become 1 m.",
+  "say": [
+   "I add, then split.",
+   "100 cm is 1 m.",
+   "45 + 63 = 108.",
+   "1 m and 8 cm."
+  ],
+  "answer": "45 cm + 63 cm = 108 cm. 108 cm = 1 m and 8 cm."
+ },
+ "wedo-0": {
+  "goal": "We find: 36 cm + 47 cm.",
+  "steps": [
+   "Draw a bar model. The parts are 36 cm and 47 cm.",
+   "Write 36 and 47 in columns, ones under ones.",
+   "Ones: 6 + 7 = 13. Exchange 10 ones for 1 ten.",
+   "Write 3 in the ones.",
+   "Tens: 3 + 4 + 1 = 8. That is 80.",
+   "So 36 cm + 47 cm = 83 cm."
+  ],
+  "why": "Ones go under ones, so we add the same places together.",
+  "say": [
+   "Ones under ones.",
+   "6 + 7 = 13: exchange.",
+   "36 + 47 = 83.",
+   "The total is 83 cm."
+  ],
+  "answer": "36 cm + 47 cm = 83 cm."
+ },
+ "wedo-1": {
+  "goal": "We find: the total length of 3 pieces.",
+  "steps": [
+   "Draw a bar model. The parts are 23 cm, 17 cm and 12 cm.",
+   "The ones 3 and 7 make 10. Add 23 and 17 first.",
+   "23 + 17 = 40.",
+   "40 + 12 = 52.",
+   "So 23 cm + 17 cm + 12 cm = 52 cm."
+  ],
+  "why": "Adding numbers that make 10 first gives an easy tens number.",
+  "say": [
+   "3 and 7 make 10.",
+   "23 + 17 = 40.",
+   "40 + 12 = 52.",
+   "The total is 52 cm."
+  ],
+  "answer": "23 + 17 = 40. 40 + 12 = 52. The total length is 52 cm."
+ },
+ "youdo-0": {
+  "goal": "We find: 34 cm + 25 cm.",
+  "steps": [
+   "Draw a bar model. The parts are 34 cm and 25 cm.",
+   "Ones: 4 + 5 = 9.",
+   "Tens: 3 + 2 = 5. That is 50.",
+   "So 34 cm + 25 cm = 59 cm."
+  ],
+  "why": "Both lengths are in cm, so we can add them.",
+  "say": [
+   "Same unit, so add.",
+   "Ones, then tens.",
+   "The total is 59 cm."
+  ],
+  "answer": "34 cm + 25 cm = 59 cm."
+ },
+ "youdo-2": {
+  "goal": "We find: the total length of the 2 ribbons.",
+  "steps": [
+   "Draw a bar model. The parts are 26 cm and 14 cm.",
+   "Ones: 6 + 4 = 10. Exchange 10 ones for 1 ten.",
+   "Write 0 in the ones.",
+   "Tens: 2 + 1 + 1 = 4. That is 40.",
+   "So 26 cm + 14 cm = 40 cm."
+  ],
+  "why": "The whole is both ribbons, so we add the parts.",
+  "say": [
+   "The whole is both ribbons.",
+   "6 and 4 make 10.",
+   "26 + 14 = 40.",
+   "The total is 40 cm."
+  ],
+  "answer": "26 cm + 14 cm = 40 cm. The total length is 40 cm."
+ },
+ "youdo-3": {
+  "goal": "We find: the total length in m and cm.",
+  "steps": [
+   "Draw a bar model. The parts are 85 cm and 47 cm.",
+   "Ones: 5 + 7 = 12. Exchange 10 ones for 1 ten.",
+   "Tens: 8 + 4 + 1 = 13. 13 tens is 130.",
+   "85 cm + 47 cm = 132 cm.",
+   "100 cm make 1 m. 132 cm is 100 cm and 32 cm.",
+   "So the total is 132 cm = 1 m and 32 cm."
+  ],
+  "why": "100 cm make 1 m, so the 100 cm in 132 cm become 1 m.",
+  "say": [
+   "I add, then split.",
+   "85 + 47 = 132.",
+   "100 cm is 1 m.",
+   "1 m and 32 cm."
+  ],
+  "answer": "85 cm + 47 cm = 132 cm. 132 cm = 1 m and 32 cm."
+ },
+ "youdo-4": {
+  "goal": "We find: 40 mm in cm, then 40 mm + 5 cm.",
+  "steps": [
+   "The units are different. Change 40 mm to cm first.",
+   "10 mm make 1 cm, so 40 mm = 4 cm.",
+   "Draw a bar model. The parts are 4 cm and 5 cm.",
+   "4 + 5 = 9.",
+   "So 40 mm = 4 cm, and 40 mm + 5 cm = 9 cm."
+  ],
+  "why": "We can only add lengths in the same unit, so we change mm to cm first.",
+  "say": [
+   "Convert first.",
+   "40 mm = 4 cm.",
+   "4 + 5 = 9.",
+   "The total is 9 cm."
+  ],
+  "answer": "40 mm = 4 cm. 4 cm + 5 cm = 9 cm."
  }
 }

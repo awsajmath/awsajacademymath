@@ -1,0 +1,17 @@
+{
+ "pre-1": {
+  "goal": "We find: the missing numerator in 2/5 = ?/10.",
+  "steps": [
+   "Look at the denominators: 5 × 2 = 10.",
+   "Do the same to the numerator: 2 × 2 = 4.",
+   "So 2/5 = 4/10."
+  ],
+  "why": "Multiplying top and bottom by the same number splits each part, so the amount stays the same.",
+  "say": [
+   "5 × 2 = 10.",
+   "Multiply the top by 2 too.",
+   "2 fifths = 4 tenths."
+  ],
+  "answer": "2/5 = 4/10"
+ }
+}

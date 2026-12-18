@@ -301,5 +301,22 @@
   ],
   "answer": "300 mL",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "warm-1": {
+  "goal": "We find: 56 + 32 = .",
+  "steps": [
+   "Write 56 and 32 in columns, ones under ones.",
+   "Ones: 6 + 2 = 8.",
+   "Tens: 5 + 3 = 8. That is 80.",
+   "So 56 + 32 = 88."
+  ],
+  "why": "We add ones to ones and tens to tens, so each place is right.",
+  "say": [
+   "Ones under ones.",
+   "6 + 2 = 8.",
+   "5 + 3 = 8 tens.",
+   "56 + 32 = 88."
+  ],
+  "answer": "56 + 32 = 88."
  }
 }

@@ -248,5 +248,37 @@
    "5 + 2 = 7."
   ],
   "answer": "7/8 (1/4 = 2/8)"
+ },
+ "pre-1": {
+  "goal": "We find: 1/3 = ?/12.",
+  "steps": [
+   "Look at the denominators: 3 × 4 = 12.",
+   "Do the same to the numerator: 1 × 4 = 4.",
+   "So 1/3 = 4/12."
+  ],
+  "why": "Multiplying the top and bottom by the same number keeps the same amount.",
+  "say": [
+   "3 × 4 = 12.",
+   "1 × 4 = 4.",
+   "1 third = 4 twelfths."
+  ],
+  "answer": "1/3 = 4/12."
+ },
+ "warm-1": {
+  "goal": "We find: 8/12 in simplest form.",
+  "steps": [
+   "List the factors of 8: 1, 2, 4, 8.",
+   "List the factors of 12: 1, 2, 3, 4, 6, 12.",
+   "The biggest common factor is 4.",
+   "8 ÷ 4 = 2 and 12 ÷ 4 = 3.",
+   "So 8/12 = 2/3."
+  ],
+  "why": "Dividing the top and bottom by the same number keeps the same amount.",
+  "say": [
+   "4 goes into 8 and 12.",
+   "Divide top and bottom by 4.",
+   "8/12 = 2/3."
+  ],
+  "answer": "8/12 = 2/3."
  }
 }

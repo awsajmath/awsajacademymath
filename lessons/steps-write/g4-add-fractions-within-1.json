@@ -272,5 +272,20 @@
    "7 eighths in all"
   ],
   "answer": "7/8 liter"
+ },
+ "pre-0": {
+  "goal": "We find: the missing numerator in 1/3 = ?/6.",
+  "steps": [
+   "Look at the denominators: 3 × 2 = 6.",
+   "Do the same to the numerator: 1 × 2 = 2.",
+   "So 1/3 = 2/6."
+  ],
+  "why": "Multiplying top and bottom by the same number splits each part, so the amount stays the same.",
+  "say": [
+   "3 × 2 = 6.",
+   "Multiply the top by 2 too.",
+   "1 third = 2 sixths."
+  ],
+  "answer": "1/3 = 2/6"
  }
 }
