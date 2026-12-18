@@ -3888,6 +3888,65 @@
         mistake: tot8 + ' = forgot to divide by 10.' }, ansNum(each), { key: key });
     }
   });
+
+  // ---- fractions_family: a family of equivalent fractions, a/b = []/c = []/e (two missing numerators), with bars
+  var T8FAM = [{ unit: 1, fs: [2, 3] }, { unit: 1, fs: [2, 4] }, { unit: 0, fs: [2, 3] }, { unit: 0, fs: [2, 4] }, { down: 1 }].map(function (t) { t.simple = 1; return t; });
+  reg5('fractions_family', {
+    label: 'Complete a family of equivalent fractions', grades: ['G3', 'G4'], defaults: { G3: 1, G4: 2 },
+    tiers: function () { return T8FAM; },
+    pick: function (r, t) {
+      for (var tries = 0; tries < 400; tries++) {
+        if (t.down) { var b0 = ri(r, 2, 4), a0 = ri(r, 1, b0 - 1); if (gcd(a0, b0) !== 1) continue; var f = pick(r, [[4, 2], [6, 2], [6, 3]]); return { down: 1, a: a0 * f[0], b: b0 * f[0], c: b0 * f[1], e: b0 }; }
+        var b = ri(r, t.unit ? 2 : 3, 6), a = t.unit ? 1 : ri(r, 2, b - 1);
+        if (gcd(a, b) !== 1) continue;
+        return { down: 0, a: a, b: b, c: b * t.fs[0], e: b * t.fs[1] };
+      }
+      throw new Error('fractions_family');
+    },
+    build: function (v) {
+      var a = v.a, b = v.b, n1 = a * v.c / b, n2 = a * v.e / b, s = [], h = 76, W = 480, g = '';
+      [b, v.c, v.e].forEach(function (d, i) { g += barG('bar' + i, 4, 4 + i * (h + 12), W, h, d, i === 0 ? fillsK(d, a) : []); });
+      var pic = svgWrap(W + 8, 3 * (h + 12) - 4, g, 'fraction bars');
+      if (v.down) {
+        s.push({ text: 'Divide the top and the bottom by the same number.', change: v.b + ' ÷ ' + v.b / v.c + ' = ' + v.c + ', ' + a + ' ÷ ' + v.b / v.c + ' = ' + n1, say: 'The parts get bigger. The amount stays the same.' });
+        s.push({ text: 'Do it again for the last fraction.', change: v.b + ' ÷ ' + v.b / v.e + ' = ' + v.e + ', ' + a + ' ÷ ' + v.b / v.e + ' = ' + n2, say: 'Read straight across the bars.' });
+      } else {
+        s.push({ text: 'Split each part into ' + v.c / b + '.', change: a + ' × ' + v.c / b + ' = ' + n1, say: 'Multiply the top and the bottom by ' + v.c / b + '.' });
+        s.push({ text: 'Split each part into ' + v.e / b + '.', change: a + ' × ' + v.e / b + ' = ' + n2, say: 'Multiply the top and the bottom by ' + v.e / b + '.' });
+      }
+      s.push({ text: 'Write the family.', change: F(a, b) + ' = ' + F(n1, v.c) + ' = ' + F(n2, v.e), say: 'All the fractions show the same amount.' });
+      return { prompt: 'Complete the family. Use the bars.', frame: F(a, b) + ' = []/' + v.c + ' = []/' + v.e, picture: pic, ans: [String(n1), String(n2)], join: ', ', leak: 'joined',
+        steps: s, mistake: v.down ? 'Subtracted, not divided.' : 'Added, not multiplied.', meta: { format: 'number', answerText: F(n1, v.c) + ', ' + F(n2, v.e) } };
+    }
+  });
+
+  // ---- fractions_twoways: a fraction times a whole number, written two ways (an improper fraction and a mixed number)
+  var T8TW = [{ k: 'unit', small: 1 }, { k: 'unit' }, { k: 'non' }, { k: 'mixed' }].map(function (t) { t.simple = 1; return t; });
+  reg5('fractions_twoways', {
+    label: 'Multiply a fraction by a whole number: write the answer 2 ways', grades: ['G4', 'G5'], defaults: { G4: 1, G5: 2 },
+    tiers: function () { return T8TW; },
+    pick: function (r, t) {
+      for (var tries = 0; tries < 1000; tries++) {
+        var d = t.small ? 2 : ri(r, 2, 8), n = t.k === 'unit' ? 1 : ri(r, 2, d - 1), k = t.small ? ri(r, 3, 5) : ri(r, 3, t.k === 'mixed' ? 5 : 9), w = t.k === 'mixed' ? ri(r, 1, 3) : 0;
+        if (t.k === 'non' && d < 3) continue;
+        if (gcd(n, d) !== 1) continue;
+        if (!t.small && t.k === 'unit' && d === 2 && k <= 5) continue;
+        var N = (w * d + n) * k;
+        if (N <= d || N % d === 0) continue;
+        return { w: w, n: n, d: d, k: k, first: r() < 0.5 };
+      }
+      throw new Error('fractions_twoways');
+    },
+    build: function (v) {
+      var x = M(v.w, v.n, v.d), N = (v.w * v.d + v.n) * v.k, W = Math.floor(N / v.d), R = N % v.d, expr = v.first ? v.k + ' × ' + x : x + ' × ' + v.k, s = [];
+      if (v.w) s.push({ text: 'Change ' + x + ' to an improper fraction.', change: x + ' = ' + F(v.w * v.d + v.n, v.d), say: v.w + ' wholes are ' + v.w * v.d + ' ' + denWord(v.d) + '.' });
+      s.push({ text: 'Multiply the numerator by ' + v.k + '.', change: (v.w * v.d + v.n) + ' × ' + v.k + ' = ' + N, say: 'The denominator stays ' + v.d + '.' });
+      s.push({ text: 'Find the wholes.', change: N + ' ÷ ' + v.d + ' = ' + W + ' r ' + R, say: v.d + ' ' + denWord(v.d) + ' make 1 whole.' });
+      s.push({ text: 'Write it 2 ways.', change: expr + ' = ' + F(N, v.d) + ' = ' + M(W, R, v.d), say: 'An improper fraction and a mixed number.' });
+      return { prompt: 'Find ' + expr + '. Write the answer 2 ways.', frame: expr + ' = []/' + v.d + ' = [] []/' + v.d, picture: '', ans: [String(N), String(W), String(R)], join: ' ', leak: 'joined',
+        steps: s, mistake: F(v.n * v.k, v.d * v.k) + ' = multiplied the denominator too.', meta: { format: 'number', answerText: F(N, v.d) + ' = ' + M(W, R, v.d) } };
+    }
+  });
   // ======================================================================== END ROUND 8
 
   Regen.fractions = { gcd: gcd, lcm: lcm, low: low, toMixed: toMixed, dstr: dstr, types: Object.keys(DEFS) };

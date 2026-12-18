@@ -1034,3 +1034,114 @@ ROUND8_RULES += [
 ]
 for _pat, _g, _b in STORY8:
     ROUND8_RULES.append({"type": "fractions_story2", "grades": _g, "note": "round 8: two-step story (" + _b["kind"] + ")", "pattern": _pat})
+
+
+# ---- round 8, part 2: equivalent fractions, compare and order, × a whole number written 2 ways (the problem is in the picture)
+FAM8_WORDS = (r"^(?:Split each part\. Complete the family|Use the fraction wall\. Read straight (?:down|up)|Use the fraction wall to complete the family|"
+              r"Complete the family|Now split each \w+ into \d equal parts|Use the fraction wall\. Complete the equivalent fractions)\. \|\s*$")
+FAM8_PIC = r"(?:^|.* )(\d+) (\d+) = (?:\d+ )?(\d+) = (\d+)$"
+
+
+def family_params(text, answer, pic, P):
+    s = re.match(FAM8_PIC, _pic_text(pic))
+    if not re.match(FAM8_WORDS, text) or not s:
+        return {}
+    a, b, c, e = (int(x) for x in s.groups())
+    if c < b:
+        return {"tier": 4, "key": None}
+    return {"tier": (0 if a == 1 else 2) + (1 if e // b == 4 else 0), "key": None}
+
+
+TW8_WORDS = r"^(?:Use the (?:bars|number line)\. )?Write the answer 2 ways\. \|(?: \[PIC\])?\s*$"
+TW8_PIC = r"(?:^|.* )((?:\d+ ){1,2}\d+ × \d+|\d+ × (?:\d+ ){1,2}\d+) = =$"
+
+
+def twoways_params(text, answer, pic, P):
+    s = re.match(TW8_PIC, _pic_text(pic))
+    if not re.match(TW8_WORDS, text) or not s:
+        return {}
+    left, right = s.group(1).split(" × ")
+    fr, k = (left, int(right)) if len(left.split()) > 1 else (right, int(left))
+    t = [int(x) for x in fr.split()]
+    if len(t) == 3:
+        return {"tier": 3, "key": None}
+    n, d = t
+    return {"tier": 2 if n > 1 else 0 if d == 2 and k <= 5 else 1, "key": None}
+
+
+EQUIV8_WORDS = (r"^(?:Split each (?:half|third|quarter|fifth) into \d(?: equal parts)?\.(?: Find a fraction equivalent to \d+/\d+\.| Complete\.)?|Use the number line\. Complete\.|"
+                r"Look at the fraction wall\. Find a fraction equivalent to \d+/\d+\.|The denominator is \d+ times the numerator\. Complete\.) \|\s*$")
+EQUIV8_PIC = r"(?:(?:^|.* )(\d+) (\d+) = (\d+)|^× × (\d+) (\d+) (\d+) =)$"
+
+
+def equiv8_params(text, answer, pic, P):
+    s = re.match(EQUIV8_PIC, _pic_text(pic))
+    if not re.match(EQUIV8_WORDS, text) or not s:
+        return {}
+    if s.group(4):
+        return {"tier": 6, "key": None}
+    a, b, B = int(s.group(1)), int(s.group(2)), int(s.group(3))
+    if B % b:
+        return {}
+    return {"tier": (0 if a == 1 else 2) + (0 if B // b == 2 else 1), "key": None}
+
+
+CMP8_WORDS = r"^(?:Shade the bars\. (?:Then write <, > or =|Write < or >)|Make the denominators the same\. Then compare)\. \|\s*$"
+CMP8_PIC = r"^(?:(\d+) (\d+) (\d+) (\d+) \1 \2 \3 \4|(\d+) (\d+) = (\d+) \5 \6 (\d+) \7)$"
+CMP8_TEXT = r"^Which is greater: (\d+)/(\d+) or (\d+)/(\d+)\? Write <, > or =\. \|"
+
+
+def compare8_params(text, answer, pic, P):
+    m = re.match(CMP8_TEXT, text)
+    if m:
+        a, b, c, d = (int(x) for x in m.groups())
+        if (a > b or c > d) and max(b, d) % min(b, d) == 0 and b != d:
+            return {"tier": 6, "kind": "big", "key": None}
+        return {}
+    s = re.match(CMP8_PIC, _pic_text(pic))
+    if not re.match(CMP8_WORDS, text) or not s:
+        return {}
+    if s.group(5):
+        b, d = int(s.group(6)), int(s.group(7))
+        return {"tier": 4 if max(b, d) % min(b, d) == 0 else 5, "kind": "rel" if max(b, d) % min(b, d) == 0 else "any", "key": None}
+    a, b, c, d = (int(x) for x in s.groups()[:4])
+    if b == d:
+        return {"tier": 0, "kind": "den", "key": None}
+    if a == c:
+        return {"tier": 2, "kind": "num", "key": None}
+    return {"tier": 4 if max(b, d) % min(b, d) == 0 else 5, "kind": "rel" if max(b, d) % min(b, d) == 0 else "any", "key": None}
+
+
+ORD8_TEXT = r"^(?:Mark|Circle) (\d+)/(\d+), (\d+)/(\d+) and (\d+)/(\d+) on the line\. Write them in ascending order\. \|\s*$"
+ORD8_WORDS = r"^Shade the bars\. Write the fractions in order, smallest first\. \|\s*$"
+ORD8_PIC = r"^(\d+) (\d+) (\d+) (\d+) (\d+) (\d+) smallest → greatest < <$"
+
+
+def order8_params(text, answer, pic, P):
+    m = re.match(ORD8_TEXT, text)
+    word = {"word": "order"} if m else {}
+    if not m and re.match(ORD8_WORDS, text):
+        m = re.match(ORD8_PIC, _pic_text(pic))
+    if not m:
+        return {}
+    g = [int(x) for x in m.groups()]
+    ns, ds = g[0::2], g[1::2]
+    tier = 0 if len(set(ds)) == 1 else 2 if len(set(ns)) == 1 else 4
+    return dict(word, tier=tier, dir="up", kind=["den", "", "num", "", "rel"][tier], key=None)
+
+
+ROUND5_PARAMS["fractions_family"] = family_params
+ROUND5_PARAMS["fractions_twoways"] = twoways_params
+ROUND5_PARAMS["fractions_equiv"] = equiv8_params
+ROUND5_PARAMS["fractions_compare"] = compare8_params
+ROUND5_PARAMS["fractions_order"] = order8_params
+NO_CHOICES.update({"fractions_family", "fractions_twoways"})
+ROUND8_RULES += [
+    {"type": "fractions_family", "grades": "G3 G4", "note": "round 8: complete a family of equivalent fractions (in the picture)", "pattern": FAM8_WORDS, "pic": FAM8_PIC},
+    {"type": "fractions_twoways", "grades": "G4 G5", "note": "round 8: a fraction × a whole number, the answer 2 ways (in the picture)", "pattern": TW8_WORDS, "pic": TW8_PIC},
+    {"type": "fractions_equiv", "grades": "G3 G4", "note": "round 8: an equivalent fraction (in the picture)", "pattern": EQUIV8_WORDS, "pic": EQUIV8_PIC},
+    {"type": "fractions_compare", "grades": "G3 G4", "note": "round 8: compare two fractions (in the picture)", "pattern": CMP8_WORDS, "pic": CMP8_PIC},
+    {"type": "fractions_compare", "grades": "G4", "note": "round 8: which is greater, two improper fractions", "pattern": CMP8_TEXT},
+    {"type": "fractions_order", "grades": "G4", "note": "round 8: order three fractions (in the picture)", "pattern": ORD8_WORDS, "pic": ORD8_PIC},
+    {"type": "fractions_order", "grades": "G4", "note": "round 8: mark three fractions, write them in ascending order", "pattern": ORD8_TEXT},
+]

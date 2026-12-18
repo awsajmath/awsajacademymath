@@ -87,6 +87,22 @@ const solve = {
     else sc = ops.join('') === '−−' ? 4 : 3;
     return { answer: fracOut(t), score: [sc] };
   },
+  fractions_family(p, H) {
+    const m = /^(\d+)\/(\d+) = \[\]\/(\d+) = \[\]\/(\d+)$/.exec(p.frame), a = +m[1], b = +m[2], c = +m[3], e = +m[4];
+    const bars = [0, 1, 2].map((i) => [...H.part(p.picture, 'bar' + i).matchAll(/<rect [^>]*fill="([^"]+)"/g)].map((x) => x[1]));
+    H.ok(bars[0].length === b && bars[1].length === c && bars[2].length === e, 'fractions_family: the bars have ' + [b, c, e].join(', ') + ' parts');
+    H.ok(bars[0].filter((f) => f !== '#fff').length === a, 'fractions_family: the top bar shows ' + a + '/' + b);
+    H.ok((a * c) % b === 0 && (a * e) % b === 0, 'fractions_family: whole-number numerators');
+    const down = c < b, unit = gcd(a, b) === 1 && a === 1, f2 = e / b;
+    return { answer: [String(a * c / b), String(a * e / b)], score: [down ? 4 : (unit ? 0 : 2) + (f2 === 4 ? 1 : 0)] };
+  },
+  fractions_twoways(p, H) {
+    const m = new RegExp('^(?:' + FR + ' × (\\d+)|(\\d+) × ' + FR + ') = \\[\\]\\/(\\d+) = \\[\\] \\[\\]\\/(\\d+)$').exec(p.frame);
+    H.ok(!!m && m[5] === m[6], 'fractions_twoways: frame ' + p.frame);
+    const x = parts(m[1] || m[4]), k = +(m[2] || m[3]), N = (x.w * x.d + x.n) * k, d = +m[5];
+    H.ok(d === x.d && N > d && N % d !== 0, 'fractions_twoways: more than 1, not a whole number');
+    return { answer: [String(N), String(Math.floor(N / d)), String(N % d)], score: [x.w ? 3 : x.n > 1 ? 2 : d === 2 && k <= 5 ? 0 : 1] };
+  },
   fractions_story2(p, H) {
     const s = p.story;
     let m;
@@ -143,6 +159,8 @@ const range = (n) => Array.from({ length: n }, (x, i) => i);
 const params = {
   fractions_missing: [{}, { op: '−' }, { form: 'colors' }]
     .concat(range(10).map((i) => ({ tier: i, grades: ['G4'] })), range(4).map((i) => ({ op: '−', tier: i, grades: ['G4'] })), range(3).map((i) => ({ form: 'colors', tier: i, grades: ['G4'] }))),
+  fractions_family: [{}].concat(range(5).map((i) => ({ tier: i, grades: ['G3'] }))),
+  fractions_twoways: [{}].concat(range(4).map((i) => ({ tier: i, grades: ['G4'] }))),
   fractions_three: [{}].concat(range(5).map((i) => ({ tier: i, grades: ['G5'] }))),
   fractions_story2: [{ kind: 'take', num: 'tenths', grades: ['G3'] }, { kind: 'take', num: 'cm', grades: ['G3'] }, { kind: 'take', num: 'dec', grades: ['G4'] }, { kind: 'take', num: 'frac', grades: ['G4', 'G5'] },
     { kind: 'change', grades: ['G4', 'G5'] }, { kind: 'addsplit', grades: ['G3'] }]
