@@ -1,6 +1,6 @@
 # place-value-3-4-digit: the problems (L6 type 21)
 
-258 problems in 87 lessons (G1 1, G2 116, G3 106, G4 32, G5 3; quick 111, line 94, full 38, pill 15). Kinds: pic 48, compose 45, part 41, value 30, units 28, flex 22, fromExp 16, digit 13, draw 8, w2n 3, units13 2, n2w 2. Built 18 Dec by the L6 builder on top of compare-multi-digit (fb954c9aa1). 169 of them are in the 13 place value lessons (g2-hundreds ... g4-numbers-to-10000); the other 89 are Warm-ups, Checks and a few lesson problems in other lessons. Catalog estimate 331: it also counted the items left out below and problems other live types already hold (tens-ones, add-sub-one-place, quick-fact, count-money, powers-of-10). No problem changed type and no other type's steps changed (each grade dumped on its own and diffed against /tmp/golive/all-after.json, all 19,798 problems: the only changes are None to compare-multi-digit 237 and None to place-value-3-4-digit 258). No times-table-array problem is claimed.
+272 problems in 87 lessons (G1 1, G2 123, G3 113, G4 32, G5 3), after the Fable design check fixes (18 Dec: 258 built, 14 claimed in the fixes). Kinds: pic 48, compose 45, part 43, value 30, units 33, flex 22, fromExp 17, digit 13, draw 8, w2n 4, units13 4, has 3, n2w 2. Built 18 Dec by the L6 builder on top of compare-multi-digit (fb954c9aa1). 169 of them are in the 13 place value lessons (g2-hundreds ... g4-numbers-to-10000); the other 89 are Warm-ups, Checks and a few lesson problems in other lessons. Catalog estimate 331: it also counted the items left out below and problems other live types already hold (tens-ones, add-sub-one-place, quick-fact, count-money, powers-of-10). No problem changed type and no other type's steps changed (each grade dumped on its own and diffed against /tmp/golive/all-after.json, all 19,798 problems: the only changes are None to compare-multi-digit 237 and None to place-value-3-4-digit 258). No times-table-array problem is claimed.
 
 ## Rules
 - Make it (line and full): base ten blocks (hundred flats, ten rods, cubes) for K-G3 numbers under 1,000; place value counters (1, 10, 100, 1,000) for G4-G5 and any number of 1,000 or more, on a Th H T O place value chart. When the card shows thousand cubes, the steps name them.
@@ -19,16 +19,32 @@
 - Never the answer before the last step. Unit facts are worded so the steps never say the number asked for: "Split 1 hundred into tens. Count the tens." (not "1 hundred is 10 tens"), "Count 10 hundreds in 100s. Write the number you reach.", "Ring a group of 10 tens. Count the rings, then the tens left." No step starts with "So" (See it has no So line in this type, like tens-ones).
 - The numbers come from the problem text or the card's own picture, never the answer key. Every pic problem's read was checked against its key (46 of 46 match; the 2 with no key, Exit tickets 528 and 258, were checked against the card picture and the card's own steps).
 
+## Fable design check fixes (18 Dec, from /tmp/review-pv/REPORT.md)
+- Draw counters for 1,025: "Draw counters in each column: the digit tells how many." (was "Draw 1 counter in each column").
+- Flexible partition, exchange into a column: "Add them to the 1 ten." (count-aware), or "Put them in the tens column." when that column was empty.
+- Two 0 digits: "The hundreds digit and the ones digit are 0. There is no hundreds part and no ones part."
+- Number words step names only the places that are there (6,054: "say the thousands, then the last 2 digits as one number").
+- "Put a hyphen between a tens word and a ones word." only when the tens digit is 2 or more and the ones digit is not 0 (not for 317 or 560).
+- Number words to numerals (G1 one hundred twelve / twenty / five): a word from ten to nineteen sits over the Tens and Ones together, with a bracket, and its own step says so; "A column with no part gets a 0." when any item has an empty column; "Write the digits for each part in the boxes."
+- Digit chart on the card: Make it now builds the number ("Read the chart on the card. Make the number with base ten blocks: each digit tells how many go in its column.").
+- Hundred flats only (g2-hundreds youdo-1, youdo-2, pre-2): "Take hundred flats. Make the same as the card." / "Count the flats in 100s."; quick "Count the flats in 100s. Write 0 for no tens and ones."
+- Counter names: "7 thousand counters", "30 hundred counters", "ten counters", "a hundred counter"; a compose card that says counters: "Take 3 hundred counters and 6 one counters."
+- Pictures: every counter in the unit pictures (13, 16 and 10 tens; 30 and 10 hundreds; rings) is labeled with its value (10, 100); thousands split into hundreds (7,000) get a "1,000" caption on each square and "100" over one strip; new ten rods in an exchange are drawn thinner with a gap between them (pvPic option sep, passed only by this type, so other types' pictures are unchanged).
+- Loose labeled counters: "Count each kind of counter. Write the count in its box." (quick: "Count each kind of counter. Write the counts in order ...").
+- Long steps split: mixed-up pieces ("Take hundred flats, ten rods and cubes. Make the same as the card." / "The pieces are mixed up. Put each kind in its own column."), mixed-order parts (40 + 7 + 900: "Put each one in its own column, biggest on the left." on its own), the teen word step.
+- 14 claimed: g3-partition-numbers-to-1000 exit-1, youdo-5, youdo-9 (the equations are read from the card's SVG text and answer boxes, a row ending in = or + going on in the next row: 250 = 200 + _, 405 = 400 + _; 328 = _ + 20 + 8, 249 = 200 + _ + 9, 804 = _ + 4; _ = 900 + 40, _ = 700 + 5, _ = 60 + 3 + 200; the first is worked, the rest "Do the same for ..."); g2-read-and-write exit-0 and youdo-8 and g3-partition-numbers-to-10000 youdo-3 (new kind has: "325 has _ hundreds, _ tens, _ ones", "2,348 is 2 thousands, _ hundreds, _ tens and _ ones": read the digits in the chart); g3-thousands youdo-5 (three facts: hundreds in 6,000, 8,000 = _ hundreds, _ = 50 hundreds), ido-2 and wedo-2 (counts read from the card's 100 counters in a grid); g2-hundreds youdo-9 (Tiny: 10 hundreds =) and exit-1 (Mo counts 8, 9, 10 hundred), youdo-4 and youdo-6 (15 ten rods on the card: units13 with no count printed); g2-read-and-write wedo-4 (circle the numeral for six hundred fifty: the chips 615, 650, 6050 read one by one).
+- Left on purpose (borderline, per the check): g3-partition-numbers-to-10000 exit-1 (Which is equal to 9,108?), g3-thousands ido-1 and youdo-0 (thousand cubes), g3-represent-numbers-to-10000 ido-2 and g2-hundreds-tens-and-ones exit-1 (Tiny cards), g4-numbers-to-10000 youdo-5.
+- For Tim (card wording, not template): "832 has _ tens" (g2-hundreds-tens-and-ones youdo-4, youdo-5) keys the digit 3, but 832 has 83 tens; "What digit is in the tens place?" would fix it.
+
 ## Left out (declined) and why
-- Reasoning cards: Tiny / says / is it right / true or false / explain / circle all that are equal / circle the 2 that make 315 / "Partition 352 in 2 new ways" (open answers).
+- Reasoning cards: Tiny / says (except the plain "Tiny says: I have ten hundreds. 10 hundreds =") / is it right / true or false / explain / circle all that are equal / circle the 2 that make 315 / "Partition 352 in 2 new ways" (open answers).
 - Missing pieces or counters ("Some pieces are hidden", "What counters are missing?"), "Sara has 7 place value counters ..." puzzles, digit cards.
-- "832 has tens" when the place is not the top place (the keys read the digit, 3, but "how many tens" is 83: ambiguous), "Circle the value of 18 tens" (choice chips run together), "Circle the numeral for six hundred fifty".
+- "832 has tens" when the place is not the top place (the keys read the digit, 3, but "how many tens" is 83: ambiguous), "Circle the value of 18 tens" (choice chips run together).
 - Pictures the reader can't count safely: "Count the candies" (bags and boxes), dates boxes, thousand jars and cubes ("Each jar holds 1,000"), Gattegno chart, "Which pictures show 4,000?", non-canonical counter pictures with "What is the number?" (flex We Do 3, You Do 4).
 - 2-digit place value ("What is the 3 worth in 38?", "47 = + 40": tens-ones territory), money, measures, stories ("100 balloons in each bag"), counting in 100s or 1,000s (count-sequence), 1, 10, 100 more or less (add-sub-one-place), "30 ones = tens" (2-digit result), "12 tens =" (not a whole number of hundreds).
 - Problems other live types already hold stay with them.
 
 ## Doubtful (for Tim or Fable)
-- Hundreds and thousands counters in the unit pictures (30 hundreds, ringed in 10s) are plain green or gold dots without a 100 label; the column or step names them.
 - G3 lessons up to 1,000 use base ten blocks (K-G3 rule) even where the card's own Make it says counters; G3 4-digit numbers use counters, and a card's thousand cubes are named.
 - "10 tens = hundred" (answer 1) says "Each ring is a hundred": it names the unit, not the count.
 - 15 claimed problems have no answer key on the card (mostly Exit tickets), so the key check could not run on them; their steps were read by hand.
@@ -36,6 +52,7 @@
 
 ## Checks
 dump.js per grade (K-G5, one at a time), diff against all-after.json (no type changes, no other steps changed); a script read every claimed problem (258): no em dashes, no swap/regroup/trade/borrow/carry, no "So" before the last step, no answer number in a step before the last (5 flags, all false positives: the whole of a part-whole model, and Omar's 210 from the card's own text); every pic read checked against the key; every step read by hand. node --check; publish.py --check OK. Mockups: wrm-l6-l5/mockups/place-value-3-4-digit/ (10 PNGs, G2-G4).
+Fixes (18 Dec): each grade dumped on its own (jsdom) and diffed against the state at 601f402405 (/tmp/cmdfix/): all 19,798 problems, the only changes are 28 place-value-3-4-digit problems with new steps and 14 new claims (None to place-value-3-4-digit); no other type's steps changed, no problem lost. Rule script on all 272: no em dashes, no swap/regroup/trade/borrow/carry, no "So" start, no he/she, no step over 23 words. Every changed step read. 23 more mockups (fixed and claimed cases) in the same folder.
 
 | lesson | slide | part | mode | kind | problem |
 |---|---|---|---|---|---|
@@ -75,6 +92,10 @@ dump.js per grade (K-G5, one at a time), diff against all-after.json (no type ch
 | g2-hundreds | 16 | You Do 2 ★ | line | pic | ★ What number is shown? |
 | g2-hundreds | 18 | Exit 1 | pill | units | Complete. 100 = tens 600 = tens |
 | g2-hundreds | 19 | Extra Practice 1 ★ | line | pic | ★ What number is shown? |
+| g2-hundreds | 21 | Extra Practice 3 ★★ | line | units13 | ★★ Count the tens. How many groups of 100 can you make? tens group of  |
+| g2-hundreds | 23 | Extra Practice 5 ★★ | line | units13 | ★★ Count the tens. Make groups of 100. Complete. hundred tens left |
+| g2-hundreds | 26 | Extra Practice 8 | line | units | Mo counts: 8 hundred, 9 hundred, 10 hundred. What is 10 hundred? 10 hu |
+| g2-hundreds | 29 | Extra Practice 11 ★★★ | line | units | ★★★ Tiny says: “I have ten hundreds.” Write the number another way. 10 |
 | g2-hundreds-tens-and-ones | 5 | Check 5 | quick | fromExp | 200 + 50 = |
 | g2-hundreds-tens-and-ones | 5 | Check 6 | quick | value | What is the 8 in 384 worth? |
 | g2-hundreds-tens-and-ones | 5 | Check 7 | quick | digit | How many hundreds are in 500? |
@@ -124,15 +145,18 @@ dump.js per grade (K-G5, one at a time), diff against all-after.json (no type ch
 | g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form | 12 | Extra Practice 1 | line | w2n | Write the numeral for four hundred twenty-three. |
 | g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form | 13 | Extra Practice 2 | line | part | Write 762 in expanded form. + + |
 | g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form | 14 | Extra Practice 12 | line | fromExp | Write the numeral for 600 + 5. |
+| g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form | 15 | Extra Practice 11 | line | w2n | Circle the numeral for six hundred fifty. 6156506050 |
 | g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form | 16 | You Do 1 ★ | line | pic | ★ Write the numeral. |
 | g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form | 17 | You Do 2 ★ | line | pic | ★ Write the numeral. |
 | g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form | 18 | You Do 3 ★ | line | pic | ★ Write the numeral. |
 | g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form | 20 | Exit 2 | pill | part | 1. Write 359 in expanded form. 2. Write it in words. + + |
+| g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form | 20 | Exit 1 | pill | has | 325 = 300 + 20 + 5. Complete the sentences. 325 has hundreds, tens and |
 | g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form | 23 | Extra Practice 3 ★ | line | part | ★ Write 482 in expanded form. + + |
 | g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form | 24 | Extra Practice 4 ★ | line | w2n | ★ Write the numeral for two hundred thirty-nine. |
 | g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form | 25 | Extra Practice 5 ★★ | line | n2w | ★★ Write 560 in words. |
 | g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form | 26 | Extra Practice 6 ★★ | line | fromExp | ★★ Write the numeral for 40 + 7 + 900. |
 | g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form | 27 | Extra Practice 7 ★★ | line | part | ★★ Write 805 in expanded form. + |
+| g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form | 28 | Extra Practice 8 ★★ | line | has | ★★ 325 = 300 + 20 + 5. Complete. 325 has hundreds tens ones |
 | g2-related-calculations | 2 | Warm-up 3 | quick | units | Place value10 tens = |
 | g2-represent-numbers-to-1000 | 5 | Check 6 | quick | compose | 4 hundreds. How many? |
 | g2-represent-numbers-to-1000 | 5 | Check 7 | quick | units | 10 tens = |
@@ -203,9 +227,12 @@ dump.js per grade (K-G5, one at a time), diff against all-after.json (no type ch
 | g3-partition-numbers-to-1000 | 17 | You Do 2 ★ | line | part | ★ Partition 452. |
 | g3-partition-numbers-to-1000 | 18 | You Do 3 ★ | line | part | ★ Partition 173. |
 | g3-partition-numbers-to-1000 | 20 | Exit 1 | pill | part | Partition 486. |
+| g3-partition-numbers-to-1000 | 20 | Exit 2 | pill | part | Complete. (equations read from the card picture) |
 | g3-partition-numbers-to-1000 | 23 | Extra Practice 3 ★ | line | part | ★ Complete the part-whole model. |
 | g3-partition-numbers-to-1000 | 24 | Extra Practice 4 ★ | line | pic | ★ Write the number shown. Partition it. |
+| g3-partition-numbers-to-1000 | 25 | Extra Practice 5 ★★ | line | part | ★★ Complete. (equations read from the card picture) |
 | g3-partition-numbers-to-1000 | 26 | Extra Practice 6 ★★ | line | pic | ★★ Write the number shown. Partition it. |
+| g3-partition-numbers-to-1000 | 29 | Extra Practice 9 ★★★ | line | fromExp | ★★★ Find the missing numbers. (equations read from the card picture) |
 | g3-partition-numbers-to-10000 | 5 | Check 5 | quick | digit | 342 = 300 + + 2 |
 | g3-partition-numbers-to-10000 | 5 | Check 6 | quick | value | What is the 2 in 2,401 worth? 2, 200 or 2,000? |
 | g3-partition-numbers-to-10000 | 5 | Check 7 | quick | compose | 4 thousands, 3 hundreds, 1 ten and 5 ones. What is the number? |
@@ -217,6 +244,7 @@ dump.js per grade (K-G5, one at a time), diff against all-after.json (no type ch
 | g3-partition-numbers-to-10000 | 13 | We Do 3 | line | part | Write 3,472 in expanded form. Then write it in words. 3,472 = + + + |
 | g3-partition-numbers-to-10000 | 14 | We Do 4 | line | fromExp | Write the number in standard form. 8,000 + 200 + 60 + 3 = |
 | g3-partition-numbers-to-10000 | 15 | You Do 1 ★ | line | part | ★ Complete. 2,156 = 2,000 + + + |
+| g3-partition-numbers-to-10000 | 16 | You Do 2 ★★ | line | has | ★★ Complete. 2,348 is equal to 2 thousands, hundreds, tens and ones. |
 | g3-partition-numbers-to-10000 | 17 | You Do 3 ★★★ | line | part | ★★★ Write 6,054 in expanded form. Then write it in words. 6,054 = + + |
 | g3-partition-numbers-to-10000 | 19 | Exit 1 | pill | part | Write 8,294 in expanded form. 8,294 = + + + |
 | g3-partition-numbers-to-10000 | 20 | Extra Practice 1 ★ | line | part | ★ Complete the part-whole model. |
@@ -259,8 +287,11 @@ dump.js per grade (K-G5, one at a time), diff against all-after.json (no type ch
 | g3-subtract-two-4-digit-numbers-one-exchange | 21 | Exit 2 | pill | units | Complete. 1 hundred = tens |
 | g3-thousands | 5 | Check 5 | quick | units | How many tens make 100? |
 | g3-thousands | 5 | Check 7 | quick | digit | How many hundreds in 400? |
+| g3-thousands | 10 | I Do 3 | full | units | Count the 100-counters. Complete. There are hundreds. 10 hundreds = th |
+| g3-thousands | 13 | Extra Practice 6 | line | units | Count the hundreds. Complete. hundreds = thousands |
 | g3-thousands | 19 | Exit 2 | pill | units | Complete. There are hundreds in 7,000. |
 | g3-thousands | 22 | Extra Practice 3 ★★ | line | units | ★★ How many thousands? 30 hundreds = thousands The number is |
+| g3-thousands | 26 | Extra Practice 7 ★★ | line | units | ★★ Complete. There are hundreds in 6,000. 8,000 = hundreds = 50 hundre |
 | g3-understand-the-numerators-of-non-unit-fractions | 2 | Warm-up 3 | quick | value | Place valueWhat is the 3 worth in 836? 3, 30 or 300? |
 | g4-divide-a-4-digit-number-by-a-1-digit-number | 5 | Check 7 | quick | units | 1 thousand = hundreds |
 | g4-divide-by-10-100-and-1000 | 5 | Check 6 | quick | units | 1 hundred = tens |
