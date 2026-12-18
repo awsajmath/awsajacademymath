@@ -457,6 +457,28 @@
   },
   {
    "type": "pk_parts",
+   "match": "^\\|? ?How many frogs are on the log\\? How many are in the pool\\?(?: \\|)?$",
+   "grades": "PK K",
+   "params": {
+    "ask": "both",
+    "scene": "pond"
+   },
+   "number": "The whole is (\\d+)",
+   "nparam": "d"
+  },
+  {
+   "type": "pk_parts",
+   "match": "^\\|? ?(?:(\\d+) beanbags\\.|Throw again\\.) How many are inside(?: the hoop)?\\? How many are outside\\?(?: \\|)?$",
+   "grades": "PK K",
+   "params": {
+    "ask": "both",
+    "scene": "hoop"
+   },
+   "number": "^(\\d+) beanbags",
+   "nparam": "d"
+  },
+  {
+   "type": "pk_parts",
    "match": "^\\|? ?Count the frogs on the log\\. Circle the number\\.(?: \\|)?$",
    "grades": "PK K",
    "params": {

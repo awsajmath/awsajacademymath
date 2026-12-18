@@ -379,6 +379,7 @@
   // ======================================================================== pk_parts (part-whole scenes)
   // params.scene: pond (frogs on the log and in the pool) | hoop (beanbags inside and outside) | bug (spots on the 2 wings) |
   // plates (dots on 2 plates); params.ask: count (Count the frogs in the pool. Circle the number.; params.part a | b) |
+  // both (How many frogs are on the log? How many are in the pool? | On the log: [] In the pool: []) |
   // missing (There are 5 frogs. 2 are on the log. How many are in the pool? Circle the number. / The whole is 6. How many
   // spots on the other wing? | The other wing: []) | draw (The whole is 4. Draw the frogs in the pool. / Draw 3 spots on the
   // other wing. Make 6. (params.q 'make') / The whole is 7. Draw the other part.); params.form circle | box.
@@ -433,7 +434,7 @@
         var w = ri(r, t.wlo, t.whi), a = ri(r, 1, w - 1), b = w - a;
         if ((P.scene === 'bug' || P.scene === 'plates') && (a > 10 || b > 10)) continue;
         if (P.ask === 'count' && ((P.part === 'a' ? a : b) < Math.ceil(w / 2) || (w >= 4 && (P.part === 'a' ? a : b) === w - 1 && r() < 0.6))) continue;
-        if (P.ask === 'missing' && b === a && P.form !== 'box') continue;
+        if ((P.ask === 'missing' && P.form !== 'box') || P.ask === 'both') { if (b === a && r() < (P.ask === 'both' ? 0.5 : 1)) continue; }
         return { w: w, a: a, b: b };
       }
       throw new Error('pk_parts');
@@ -441,7 +442,10 @@
     build: function (v, P) {
       var sc = SCENE[P.scene || 'pond'], ask = P.ask || 'count', w = v.w, a = v.a, b = v.b, thing = sc.whole, prompt, frameT = '', target = b, txt;
       var one = thing.replace(/s$/, ''), isAre = function (n) { return n === 1 ? 'is' : 'are'; };
-      if (ask === 'count') {
+      if (ask === 'both') {   // both parts: On the log: [] In the pool: []
+        prompt = P.scene === 'hoop' ? w + ' ' + thing + '. How many are inside? How many are outside?' : 'How many ' + thing + ' are ' + sc.a + '? How many are ' + sc.b + '?';
+        frameT = P.scene === 'hoop' ? 'Inside: [] Outside: []' : 'On the log: [] In the pool: []';
+      } else if (ask === 'count') {
         target = P.part === 'a' ? a : b;
         prompt = 'Count the ' + thing + ' ' + (P.part === 'a' ? sc.a : sc.b) + '. Circle the number.';
       } else if (ask === 'missing') {
@@ -457,7 +461,13 @@
       var steps = ask === 'count' ? [{ text: 'Find the ' + thing + ' ' + (P.part === 'a' ? sc.a : sc.b) + '.', change: 'one part', say: 'Look at one part only.' }, { text: 'Touch and count them.', change: String(target), say: 'There are ' + target + '.' }]
         : [{ text: 'The whole is ' + w + '.', change: String(w), say: w + ' in all.' }, { text: 'One part is ' + a + '.', change: String(a), say: a + ' ' + sc.a + '.' }, { text: 'Count on from ' + a + ' to ' + w + '.', change: a + ' and ' + b + ' make ' + w, say: a + ' is a part and ' + b + ' is a part. The whole is ' + w + '.' }];
       var core = { prompt: prompt, frame: frameT, picture: ptPic(v, P, false), ans: [String(target)], steps: steps, mistake: '', meta: { keyPicture: ptPic(v, P, true), w: w, a: a, b: b, max: w } };
-      if (ask === 'draw') {
+      if (ask === 'both') {
+        core.ans = [String(a), String(b)];
+        core.steps = [{ text: 'Count the ' + thing + ' ' + sc.a + '.', change: String(a), say: a + ' ' + sc.a + '.' },
+          { text: 'Count the ' + thing + ' ' + sc.b + '.', change: String(b), say: b + ' ' + sc.b + '.' },
+          { text: 'Check: ' + a + ' and ' + b + ' make ' + w + '.', change: a + ' and ' + b, say: a + ' is a part and ' + b + ' is a part. The whole is ' + w + '.' }];
+        core.mistake = w + ' = the whole, not a part.';
+      } else if (ask === 'draw') {
         txt = b + ' ' + (b === 1 ? one : thing) + ' ' + sc.b;
         core.ans = []; core.meta.check = 'teacher'; core.meta.answerText = txt; core.meta.checkNote = 'Teacher check: ' + txt + '.';
         steps.push({ text: 'Draw ' + b + '.', change: txt, say: 'Count all: ' + w + '.' });

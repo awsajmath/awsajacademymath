@@ -115,6 +115,10 @@ module.exports = {
       const W = /(?:The whole is|There are|Make) (\d+)\b|^(\d+) (?:beanbags|frogs)\./.exec(pr), whole = W ? +(W[1] || W[2]) : a + b;
       const where = { 'on the log': 'a', 'in the pool': 'b', inside: 'a', outside: 'b', 'on this wing': 'a', 'on the other wing': 'b', 'on the other plate': 'b' };
       let m, out;
+      if (/How many are (in the pool|outside)\?$/.test(pr) && p.frame) {
+        H.ok(a + b === whole, 'pk_parts: both parts make the whole');
+        return { answer: [String(a), String(b)], score: [whole] };
+      }
       if ((m = /^Count the (\w+) (on the log|in the pool|inside|outside)\. Circle the number\.$/.exec(pr))) {
         const t = where[m[2]] === 'a' ? a : b;
         out = { answer: [String(t)] };
@@ -227,7 +231,7 @@ module.exports = {
     pk_draw: [{}, { holder: 'plate' }, { holder: 'frame5' }, { holder: 'frame10', top: 1 }, { word: 1, grades: 'K' }, { obj: 'spoons' }, { ask: 'color', obj: 'circles' }, { ask: 'color', holder: 'frame10' },
       { ask: 'each', obj: 'bird' }, { ask: 'each', box: 1, grades: 'K' }, { ask: 'more', obj: 'date' }, { ask: 'more', box: 1, grades: 'K' }, { ask: 'less' }, { ask: 'same' },
       { ask: 'make10' }, { ask: 'make10', box: 1, grades: 'K' }, { ask: 'makeN' }, { ask: 'teen' }, { ask: 'teen', box: 1, grades: 'K' }],
-    pk_parts: [{}, { part: 'a' }, { scene: 'hoop' }, { scene: 'hoop', part: 'a' }, { ask: 'missing' }, { ask: 'missing', scene: 'hoop' }, { ask: 'missing', scene: 'bug' },
+    pk_parts: [{ ask: 'both' }, { ask: 'both', scene: 'hoop' }, {}, { part: 'a' }, { scene: 'hoop' }, { scene: 'hoop', part: 'a' }, { ask: 'missing' }, { ask: 'missing', scene: 'hoop' }, { ask: 'missing', scene: 'bug' },
       { ask: 'draw' }, { ask: 'draw', scene: 'hoop' }, { ask: 'draw', scene: 'bug', q: 'make' }, { ask: 'draw', scene: 'plates', q: 'other' }, { ask: 'draw', scene: 'bug', q: 'other' }],
     pk_double: [{ ask: 'is' }, { ask: 'is', look: 'bug' }, { ask: 'pick' }, { ask: 'find' }, { ask: 'find', q: 'count', look: 'domino' }, { ask: 'find', q: 'pot' },
       { ask: 'draw' }, { ask: 'draw', q: 'wing', look: 'bug' }, { ask: 'draw', q: 'more' }, { ask: 'draw', q: 'side', look: 'domino' }],

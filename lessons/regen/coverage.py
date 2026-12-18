@@ -261,6 +261,9 @@ def key_number(t, text, answer):
             m = re.search(r["number"], text + " | " + (answer or ""), re.I)  # the text first, then the lesson's answer
             if m:
                 return int(m.group(1).replace(",", ""))
+    if t == "sequence":  # the track's own numbers, not the step ("Count back in 10s." is sized by its track, the answer)
+        n = _ints(re.sub(r"\bin [\d,]+s\b", " ", text) + " " + (answer or ""))
+        return max(n) if n else None
     if t == "moreless":
         m = re.search(r"than ([\d,]+)", text)
     elif t == "round":
@@ -344,7 +347,11 @@ def _wording_params(t, text, answer=None):
             P.update(op="×", power=len(m.group(1).replace(",", "")) - 1 if m else 1)
     elif t == "sequence":
         m = re.search(r"in ([\d,]+)s\b", text)
-        P["step"] = int(m.group(1).replace(",", "")) if m else 1
+        w = re.search(r"\bin (twos|threes|fours|fives|tens|fifties|hundreds|thousands)\b", text, re.I)
+        P["step"] = int(m.group(1).replace(",", "")) if m else STEP_WORDS[w.group(1).lower()] if w else 1
+        # "Count back in tens. 150, 140, 130," counts back (not "Count on, then back" or "on and back": both ways)
+        if re.search(r"\b(?:count|counts|counting) back(?:wards)?\b|\bbackwards\b", text, re.I) and not re.search(r"\bon,? (?:then|and) back|\b(?:count|counts) on\b", text, re.I):
+            P["dir"] = "back"
     elif t == "order":
         P["dir"] = "down" if re.search(r"greatest to smallest|greatest first|most to least|heaviest|tallest", text, re.I) else "up"
     if t in CIRCLE_TYPES and CIRCLE.search(text) and not CIRCLE_NOT.search(text):
@@ -353,6 +360,9 @@ def _wording_params(t, text, answer=None):
         if t == "compare":
             P["which"] = "smaller" if re.search(r"smaller|less|fewer", text, re.I) else "greater"
     return P
+
+
+STEP_WORDS = {"twos": 2, "threes": 3, "fours": 4, "fives": 5, "tens": 10, "fifties": 50, "hundreds": 100, "thousands": 1000}
 
 
 def wording_params(t, text, answer=None):
