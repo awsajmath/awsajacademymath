@@ -4,6 +4,8 @@
 
 Added 18 Dec (approved by Tim's coordinator): conversions, 22 problems. "How many dirhams make QR 1?" (a QR 1 note beside 2 coins of 50 dh), "Convert QR 3 and 65 dh to dirhams" (QR 1 notes and the coins, count in 100s then on; See it a hundreds, tens and ones chart with the riyals in the hundreds and empty boxes), "Convert 645 dh to riyals and dirhams" (piles of 100 dh exchanged for QR 1 notes; See it the chart with the hundreds marked "QR 1 each").
 
+Changed 18 Dec (design check fixes, same 225 problems): "Circle coins that make 35 dh" takes the card's own coins ("Look at the coins on the card. Take the same play coins."); "Use 3 coins" / "has 4 coins" ends "Count your coins. Too few? Exchange one coin for two smaller coins that make the same."; the money in a list ("QR 1, QR 1 and 50 dh", "QR 1 note, 50 dh") and coins written in riyals on the card ("0.25") are read; g3-write-money-using-decimals ends "Then write it with a point".
+
 | lesson | slide | part | mode | problem |
 |---|---|---|---|---|
 | k-count-in-coins | 8 | I Do 1 | full | Count the 5 dh coins in 5s. Find the total. dirhams |
