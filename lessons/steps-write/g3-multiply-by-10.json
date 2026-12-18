@@ -311,5 +311,21 @@
    "5 tens is 50."
   ],
   "answer": "5 tens is 50."
+ },
+ "pre-2": {
+  "goal": "We find: the value of the 4 in 142.",
+  "steps": [
+   "Write 142 in a place value chart.",
+   "The 4 is in the tens place.",
+   "4 tens is 40.",
+   "So the 4 is worth 40."
+  ],
+  "why": "The 4 is in the tens place, so it is worth 4 tens.",
+  "say": [
+   "Find the 4.",
+   "It is in the tens.",
+   "It is worth 40."
+  ],
+  "answer": "The 4 in 142 is worth 40."
  }
 }

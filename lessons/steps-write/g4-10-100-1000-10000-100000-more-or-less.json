@@ -345,5 +345,21 @@
    "It is False."
   ],
   "answer": "False. 10 more than 312,368 is 312,378."
+ },
+ "warm-1": {
+  "goal": "We find: the value of the 5 in 352,410.",
+  "steps": [
+   "Write 352,410 in a place value chart.",
+   "The 5 is in the ten thousands place.",
+   "5 ten thousands is 50,000.",
+   "So the 5 is worth 50,000."
+  ],
+  "why": "The 5 is in the ten thousands place, so it is worth 5 ten thousands.",
+  "say": [
+   "Find the 5.",
+   "It is in the ten thousands.",
+   "It is worth 50,000."
+  ],
+  "answer": "The 5 in 352,410 is worth 50,000."
  }
 }

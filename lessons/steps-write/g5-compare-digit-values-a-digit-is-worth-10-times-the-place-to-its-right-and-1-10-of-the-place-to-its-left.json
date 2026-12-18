@@ -68,5 +68,36 @@
    "10 × 40 = 400."
   ],
   "answer": "10 × 40 = 400."
+ },
+ "pre-0": {
+  "goal": "We find: the value of the 4 in 3,456.",
+  "steps": [
+   "Write 3,456 in a place value chart.",
+   "The 4 is in the hundreds place.",
+   "4 hundreds is 400.",
+   "So the 4 is worth 400."
+  ],
+  "why": "The 4 is in the hundreds place, so it is worth 4 hundreds.",
+  "say": [
+   "Find the 4.",
+   "It is in the hundreds.",
+   "It is worth 400."
+  ],
+  "answer": "The 4 in 3,456 is worth 400."
+ },
+ "warm-1": {
+  "goal": "We find: 84 ÷ 4.",
+  "steps": [
+   "Tens: 8 ÷ 4 = 2.",
+   "Ones: 4 ÷ 4 = 1.",
+   "So 84 ÷ 4 = 21."
+  ],
+  "why": "Share one place at a time from the left; any left over is exchanged for 10 of the next place.",
+  "say": [
+   "Start at the left.",
+   "Exchange what is left over.",
+   "Write each answer on top."
+  ],
+  "answer": "84 ÷ 4 = 21."
  }
 }

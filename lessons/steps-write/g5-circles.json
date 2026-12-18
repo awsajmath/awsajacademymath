@@ -290,5 +290,20 @@
    "1 fifth of 40 is 8."
   ],
   "answer": "1 fifth of 40 = 8."
+ },
+ "pre-1": {
+  "goal": "We find: 74 ÷ 2.",
+  "steps": [
+   "Tens: 7 ÷ 2 = 3 r 1. Exchange 1 ten for 10 ones.",
+   "Ones: 14 ÷ 2 = 7.",
+   "So 74 ÷ 2 = 37."
+  ],
+  "why": "Share one place at a time from the left; any left over is exchanged for 10 of the next place.",
+  "say": [
+   "Start at the left.",
+   "Exchange what is left over.",
+   "Write each answer on top."
+  ],
+  "answer": "74 ÷ 2 = 37."
  }
 }

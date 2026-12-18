@@ -32,5 +32,294 @@
    "The arrow points to 47,000."
   ],
   "answer": "The arrow points to 47,000."
+ },
+ "exit-0": {
+  "goal": "We find: 58,036 in words and the value of the 5.",
+  "steps": [
+   "The 5 is in the ten thousands: it is worth 50,000.",
+   "Split 58,036 at the comma: 58 and 036.",
+   "58 is fifty-eight: say thousand.",
+   "036 is thirty-six.",
+   "So 58,036 is fifty-eight thousand, thirty-six."
+  ],
+  "why": "Read each group of 3, then say its name.",
+  "say": [
+   "Split at the comma.",
+   "Read each group.",
+   "Say thousand."
+  ],
+  "answer": "fifty-eight thousand, thirty-six. The 5 is worth 50,000.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: 70,300 in parts by place.",
+  "steps": [
+   "Write 70,300 in a place value chart.",
+   "7 ten thousands is 70,000. 3 hundreds is 300.",
+   "A 0 digit gets no part: thousands, tens and ones.",
+   "So 70,300 = 70,000 + 300."
+  ],
+  "why": "Each digit is worth its place, so the parts add up to 70,300.",
+  "say": [
+   "Find each digit.",
+   "Say what it is worth.",
+   "70,300 = 70,000 + 300."
+  ],
+  "answer": "70,300 = 70,000 + 300.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: the number shown and its name in words.",
+  "steps": [
+   "Count each place: 3 ten thousands, 6 thousands, 8 hundreds, 4 tens, 7 ones.",
+   "Write 36,847.",
+   "Read 36, say thousand, then read 847.",
+   "So 36,847 is thirty-six thousand, eight hundred forty-seven."
+  ],
+  "why": "The comma splits the thousands from the ones.",
+  "say": [
+   "Count each place.",
+   "Read 36 thousand.",
+   "Then read 847."
+  ],
+  "answer": "36,847; thirty-six thousand, eight hundred forty-seven",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "ido-1": {
+  "goal": "We find: 36,847 + 30 and 36,847 + 300.",
+  "steps": [
+   "36,847 + 30: 4 tens and 3 more make 7 tens: 36,877.",
+   "36,847 + 300: 8 hundreds and 3 more make 11 hundreds.",
+   "Exchange 10 hundreds for 1 thousand: 37 thousands, 1 hundred.",
+   "So 36,847 + 30 = 36,877 and 36,847 + 300 = 37,147."
+  ],
+  "why": "10 hundreds make 1 thousand.",
+  "say": [
+   "Add 3 tens: 36,877.",
+   "11 hundreds: exchange 10.",
+   "37,147."
+  ],
+  "answer": "36,877; 37,147"
+ },
+ "pre-1": {
+  "goal": "We find: the value of the 5 in 5,402.",
+  "steps": [
+   "Write 5,402 in a place value chart.",
+   "The 5 is in the thousands place.",
+   "5 thousands is 5,000.",
+   "So the 5 is worth 5,000."
+  ],
+  "why": "The 5 is in the thousands place, so it is worth 5 thousands.",
+  "say": [
+   "Find the 5.",
+   "It is in the thousands.",
+   "It is worth 5,000."
+  ],
+  "answer": "The 5 in 5,402 is worth 5,000."
+ },
+ "wedo-0": {
+  "goal": "We find: the number for 2 ten thousands, 1 thousand, 3 hundreds, 1 ten, 4 ones.",
+  "steps": [
+   "Write each count in its place in a place value chart.",
+   "Ten thousands: 2. Thousands: 1. Hundreds: 3.",
+   "Tens: 1. Ones: 4.",
+   "So the number is 21,314."
+  ],
+  "why": "Each digit sits in its own place.",
+  "say": [
+   "One digit for each place.",
+   "Biggest place on the left.",
+   "The number is 21,314."
+  ],
+  "answer": "The number is 21,314."
+ },
+ "wedo-1": {
+  "goal": "We find: the missing part of 65,048.",
+  "steps": [
+   "Write 65,048 in a place value chart.",
+   "The 5 is in the thousands: 5 thousands is 5,000.",
+   "So 65,048 = 60,000 + 5,000 + 40 + 8."
+  ],
+  "why": "Each digit is worth its place: 5 thousands.",
+  "say": [
+   "Find each digit.",
+   "Say its place.",
+   "Write what it is worth."
+  ],
+  "answer": "The missing part is 5,000."
+ },
+ "wedo-2": {
+  "goal": "We decide: which number has a 6 in the thousands place?",
+  "steps": [
+   "16,520: 4th from the right is 6: yes.",
+   "61,520: 1. 15,620: 5. 15,260: 5.",
+   "So circle 16,520."
+  ],
+  "why": "The thousands place is the 4th digit from the right.",
+  "say": [
+   "Count 4 from the right.",
+   "Is it a 6?",
+   "Circle 16,520."
+  ],
+  "answer": "16,520",
+  "note": "The card's number list runs together in the lesson text; read with the key and guide."
+ },
+ "wedo-4": {
+  "goal": "We decide: is 40,020 the same as 4,020?",
+  "steps": [
+   "40,020 is 4 ten thousands, 0 thousands, 0 hundreds, 2 tens, 0 ones.",
+   "40,020 = 40,000 + 20.",
+   "The 0s hold the thousands and hundreds.",
+   "So Tariq is wrong: circle False."
+  ],
+  "why": "4,020 has only 4 thousands; 40,020 has 4 ten thousands.",
+  "say": [
+   "The 4 is 40,000.",
+   "The 0s hold places.",
+   "Circle False."
+  ],
+  "answer": "False. 40,020 = 40,000 + 20: the 0s hold the thousands and hundreds."
+ },
+ "youdo-0": {
+  "goal": "We find: the number shown in the chart.",
+  "steps": [
+   "Ten thousands: 2. Thousands: 4.",
+   "Hundreds: 1. Tens: 5. Ones: 3.",
+   "So the number is 24,153."
+  ],
+  "why": "Each count goes in its own place; a comma follows the thousands.",
+  "say": [
+   "Count each place.",
+   "Comma after thousands.",
+   "The number is 24,153."
+  ],
+  "answer": "24,153",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-1": {
+  "goal": "We find: the number shown in the chart.",
+  "steps": [
+   "Ten thousands: 3. Thousands: 1.",
+   "Hundreds: 2. Tens: none, write 0. Ones: 5.",
+   "So the number is 31,205."
+  ],
+  "why": "The 0 holds the empty tens place.",
+  "say": [
+   "Count each place.",
+   "Empty tens: write 0.",
+   "The number is 31,205."
+  ],
+  "answer": "31,205",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-2": {
+  "goal": "We find: the number shown in the chart.",
+  "steps": [
+   "Ten thousands: 4. Thousands: 2.",
+   "Hundreds: 1. Tens: 6. Ones: 3.",
+   "So the number is 42,163."
+  ],
+  "why": "Each count goes in its own place.",
+  "say": [
+   "Count each place.",
+   "Comma after thousands.",
+   "The number is 42,163."
+  ],
+  "answer": "42,163",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-3": {
+  "goal": "We find: the value of the 3 in 83,145.",
+  "steps": [
+   "Write 83,145 in a place value chart.",
+   "The 3 is in the thousands place.",
+   "3 thousands is 3,000.",
+   "So circle c) 3,000."
+  ],
+  "why": "The 3 is in the thousands place, so it is worth 3 thousands.",
+  "say": [
+   "Find the 3.",
+   "It is in the thousands.",
+   "It is worth 3,000."
+  ],
+  "answer": "The 3 in 83,145 is worth 3,000."
+ },
+ "youdo-4": {
+  "goal": "We find: the missing part of 52,306.",
+  "steps": [
+   "Write 52,306 in a place value chart.",
+   "The 3 is in the hundreds: 3 hundreds is 300.",
+   "So 52,306 = 50,000 + 2,000 + 300 + 6."
+  ],
+  "why": "Each digit is worth its place: 3 hundreds.",
+  "say": [
+   "Find each digit.",
+   "Say its place.",
+   "Write what it is worth."
+  ],
+  "answer": "The missing part is 300."
+ },
+ "youdo-5": {
+  "goal": "We decide: which numbers have a 7 in the ten thousands place?",
+  "steps": [
+   "71,035: 5th from the right is 7: yes.",
+   "17,350: 1. 7,350 has only 4 digits.",
+   "70,503: 7: yes.",
+   "So circle 71,035 and 70,503."
+  ],
+  "why": "The ten thousands place is the 5th digit from the right.",
+  "say": [
+   "Count 5 from the right.",
+   "Is it a 7?",
+   "71,035 and 70,503."
+  ],
+  "answer": "71,035 and 70,503",
+  "note": "The card's number list runs together in the lesson text; read with the key and guide."
+ },
+ "youdo-6": {
+  "goal": "We find: the numeral for forty-one thousand, two hundred six.",
+  "steps": [
+   "Forty-one thousand: write 41 before the comma.",
+   "Two hundred six needs 3 digits: 2, 0, 6.",
+   "So the numeral is 41,206."
+  ],
+  "why": "After the comma there are always 3 digits; 0 holds the tens.",
+  "say": [
+   "41 before the comma.",
+   "206 after it.",
+   "41,206."
+  ],
+  "answer": "41,206"
+ },
+ "youdo-8": {
+  "goal": "We find: 28,950 + 300.",
+  "steps": [
+   "Add 3 hundreds: 9 hundreds and 3 more make 12 hundreds.",
+   "Exchange 10 hundreds for 1 thousand: 8 thousands become 9.",
+   "2 hundreds are left: 29,250.",
+   "So 28,950 + 300 = 29,250."
+  ],
+  "why": "10 hundreds make 1 thousand.",
+  "say": [
+   "12 hundreds.",
+   "Exchange 10 for 1 thousand.",
+   "29,250."
+  ],
+  "answer": "29,250"
+ },
+ "youdo-9": {
+  "goal": "We decide: why are 30,500 and 3,500 not the same?",
+  "steps": [
+   "In 30,500 the 3 is in the ten thousands: 30,000.",
+   "In 3,500 the 3 is in the thousands: 3,000.",
+   "So they differ: the 0 holds the thousands place in 30,500."
+  ],
+  "why": "A digit is worth its place, and the 0 moves the 3 up a place.",
+  "say": [
+   "Find the 3.",
+   "30,000 and 3,000.",
+   "The 0 holds a place."
+  ],
+  "answer": "30,000. In 3,500 the 3 is worth 3,000. The 0 holds the thousands place."
  }
 }

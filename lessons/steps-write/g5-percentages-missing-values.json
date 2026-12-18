@@ -316,5 +316,21 @@
    "70 × 10 = 700."
   ],
   "answer": "70 × 10 = 700."
+ },
+ "warm-0": {
+  "goal": "We find: 720 ÷ 6.",
+  "steps": [
+   "Hundreds: 7 ÷ 6 = 1 r 1. Exchange 1 hundred for 10 tens.",
+   "Tens: 12 ÷ 6 = 2.",
+   "Ones: 0 ÷ 6 = 0.",
+   "So 720 ÷ 6 = 120."
+  ],
+  "why": "Share one place at a time from the left; any left over is exchanged for 10 of the next place.",
+  "say": [
+   "Start at the left.",
+   "Exchange what is left over.",
+   "Write each answer on top."
+  ],
+  "answer": "720 ÷ 6 = 120."
  }
 }

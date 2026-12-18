@@ -1,0 +1,18 @@
+{
+ "warm-3": {
+  "goal": "We find: the value of the 3 in 6,305.",
+  "steps": [
+   "Write 6,305 in a place value chart.",
+   "The 3 is in the hundreds place.",
+   "3 hundreds is 300.",
+   "So the 3 is worth 300."
+  ],
+  "why": "The 3 is in the hundreds place, so it is worth 3 hundreds.",
+  "say": [
+   "Find the 3.",
+   "It is in the hundreds.",
+   "It is worth 300."
+  ],
+  "answer": "The 3 in 6,305 is worth 300."
+ }
+}

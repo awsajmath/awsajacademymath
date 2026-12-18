@@ -300,5 +300,20 @@
    "It is 6 coins."
   ],
   "answer": "6 coins of 50 dh make QR 3. 2 coins make QR 1, and 3 × 2 = 6."
+ },
+ "warm-2": {
+  "goal": "We find: the number for 3 hundreds, 4 tens, 5 ones.",
+  "steps": [
+   "Write each count in its place in a place value chart.",
+   "Hundreds: 3. Tens: 4. Ones: 5.",
+   "So the number is 345."
+  ],
+  "why": "Each digit sits in its own place.",
+  "say": [
+   "One digit for each place.",
+   "Biggest place on the left.",
+   "The number is 345."
+  ],
+  "answer": "The number is 345."
  }
 }

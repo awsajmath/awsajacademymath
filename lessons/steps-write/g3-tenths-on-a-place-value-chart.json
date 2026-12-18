@@ -1,0 +1,51 @@
+{
+ "warm-3": {
+  "goal": "We find: the perimeter of the shape.",
+  "steps": [
+   "Touch each side once: 8, 3, 8 and 3.",
+   "8 + 3 = 11. 11 + 8 = 19. 19 + 3 = 22.",
+   "So the perimeter is 22."
+  ],
+  "why": "Perimeter is the distance all the way around, so add every side once.",
+  "say": [
+   "Label every side.",
+   "Add each side once.",
+   "The perimeter is 22."
+  ],
+  "answer": "The perimeter is 22.",
+  "note": "The side lengths are only in the card's picture; they are taken from the guide and key."
+ },
+ "pre-0": {
+  "goal": "We find: the number for 7 tenths.",
+  "steps": [
+   "Write each count in its place in a place value chart.",
+   "Ones: 0.",
+   "Tenths: 7.",
+   "So the number is 0.7: the point goes after the ones."
+  ],
+  "why": "Each digit sits in its own place; a 0 holds the empty ones.",
+  "say": [
+   "Ones, then the point.",
+   "Write 0 in an empty place.",
+   "The number is 0.7."
+  ],
+  "answer": "The number is 0.7."
+ },
+ "youdo-1": {
+  "goal": "We find: the number shown on the place value chart.",
+  "steps": [
+   "Write each count in its place in a place value chart.",
+   "Ones: 5.",
+   "Tenths: 2.",
+   "So the number is 5.2: the point goes after the ones."
+  ],
+  "why": "Each digit sits in its own place.",
+  "say": [
+   "Ones, then the point.",
+   "Then tenths, hundredths.",
+   "The number is 5.2."
+  ],
+  "answer": "The number is 5.2.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ }
+}

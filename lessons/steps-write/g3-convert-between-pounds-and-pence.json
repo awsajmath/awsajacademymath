@@ -278,5 +278,20 @@
    "QR 1 is 100 dh."
   ],
   "answer": "QR 1 = 100 dh."
+ },
+ "pre-0": {
+  "goal": "We find: the missing part of 522.",
+  "steps": [
+   "522 is 500 and 22 more.",
+   "Take 500 from 522: 22.",
+   "So 522 = 500 + 22."
+  ],
+  "why": "500 + 22 = 522.",
+  "say": [
+   "522 is the whole.",
+   "Find the part that is left.",
+   "It is 22."
+  ],
+  "answer": "The missing part is 22."
  }
 }

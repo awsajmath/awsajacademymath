@@ -1,0 +1,77 @@
+{
+ "warm-3": {
+  "goal": "We find: the area of the rectangle.",
+  "steps": [
+   "6 cm along the top, 4 cm down the side.",
+   "That is 4 rows of 6 square cm.",
+   "6 × 4 = 24.",
+   "So the area is 24 cm²."
+  ],
+  "why": "Each row has 6 squares and there are 4 rows, so multiply.",
+  "say": [
+   "Length times width.",
+   "6 × 4 = 24.",
+   "Say the square units."
+  ],
+  "answer": "The area is 24 cm²."
+ },
+ "pre-1": {
+  "goal": "We find: the value of the 4 in 3.45.",
+  "steps": [
+   "Write 3.45 in a place value chart.",
+   "The 4 is in the tenths place.",
+   "So the 4 is worth 4 tenths, 0.4."
+  ],
+  "why": "A digit is worth its place.",
+  "say": [
+   "Find the 4.",
+   "Name its place.",
+   "It is worth 0.4."
+  ],
+  "answer": "The 4 in 3.45 is worth 0.4 (4 tenths)."
+ },
+ "ido-2": {
+  "goal": "We find: 5 + 0.3 + 0.008 = ?",
+  "steps": [
+   "5 is 5 ones. 0.3 is 3 tenths. 0.008 is 8 thousandths.",
+   "No hundredths: write 0 there.",
+   "So 5 + 0.3 + 0.008 = 5.308."
+  ],
+  "why": "Each part fills one place; 0 holds the hundredths.",
+  "say": [
+   "Each part fills one place.",
+   "Write 0 in an empty place.",
+   "5.308."
+  ],
+  "answer": "5 + 0.3 + 0.008 = 5.308."
+ },
+ "wedo-3": {
+  "goal": "We find: 6 + 0.04 + 0.009 = ?",
+  "steps": [
+   "6 is 6 ones. 0.04 is 4 hundredths. 0.009 is 9 thousandths.",
+   "No tenths: write 0 there.",
+   "So 6 + 0.04 + 0.009 = 6.049."
+  ],
+  "why": "Each part fills one place; 0 holds the tenths.",
+  "say": [
+   "Each part fills one place.",
+   "Write 0 in an empty place.",
+   "6.049."
+  ],
+  "answer": "6 + 0.04 + 0.009 = 6.049."
+ },
+ "youdo-2": {
+  "goal": "We find: 3 + 0.4 + 0.06 = ?",
+  "steps": [
+   "3 is 3 ones. 0.4 is 4 tenths. 0.06 is 6 hundredths.",
+   "So 3 + 0.4 + 0.06 = 3.46."
+  ],
+  "why": "Each part fills one place.",
+  "say": [
+   "Each part fills one place.",
+   "Put the point after the ones.",
+   "3.46."
+  ],
+  "answer": "3 + 0.4 + 0.06 = 3.46."
+ }
+}

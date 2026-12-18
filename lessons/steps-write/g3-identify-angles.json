@@ -1,0 +1,17 @@
+{
+ "warm-2": {
+  "goal": "We find: 72 ÷ 3.",
+  "steps": [
+   "Split 72 into parts that 3 shares: 60 and 12.",
+   "60 ÷ 3 = 20. 12 ÷ 3 = 4.",
+   "So 72 ÷ 3 = 20 + 4 = 24."
+  ],
+  "why": "Each part is shared by 3, so the part answers add up to 72 ÷ 3.",
+  "say": [
+   "Split into parts 3 shares.",
+   "Divide each part.",
+   "Add the answers."
+  ],
+  "answer": "72 ÷ 3 = 24."
+ }
+}

@@ -29,5 +29,21 @@
    "It is QR 6 and 50 dh."
   ],
   "answer": "The total is QR 6 and 50 dh."
+ },
+ "warm-3": {
+  "goal": "We find: the area of the rectangle.",
+  "steps": [
+   "Count the squares in the top row: 8.",
+   "Count the rows: 3. Every row has 8 squares.",
+   "3 × 8 = 24.",
+   "So the area is 24 square units."
+  ],
+  "why": "Every row has the same number of squares, so rows × squares in a row gives the area.",
+  "say": [
+   "Count one row.",
+   "Count the rows.",
+   "Multiply."
+  ],
+  "answer": "The area is 24 square units."
  }
 }

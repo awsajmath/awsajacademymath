@@ -1,0 +1,34 @@
+{
+ "ido-0": {
+  "goal": "We find: the perimeter of the regular triangle.",
+  "steps": [
+   "All 3 sides are 5 cm.",
+   "3 × 5 = 15.",
+   "So the perimeter is 15 cm."
+  ],
+  "why": "A regular shape has equal sides, so multiply the side by the number of sides.",
+  "say": [
+   "Label every side.",
+   "Multiply the side.",
+   "The perimeter is 15 cm."
+  ],
+  "answer": "The perimeter is 15 cm.",
+  "note": "The side lengths are only in the card's picture; they are taken from the guide and key."
+ },
+ "youdo-0": {
+  "goal": "We find: the perimeter of the regular triangle.",
+  "steps": [
+   "All 3 sides are 7 cm.",
+   "3 × 7 = 21.",
+   "So the perimeter is 21 cm."
+  ],
+  "why": "A regular shape has equal sides, so multiply the side by the number of sides.",
+  "say": [
+   "Label every side.",
+   "Multiply the side.",
+   "The perimeter is 21 cm."
+  ],
+  "answer": "The perimeter is 21 cm.",
+  "note": "The side lengths are only in the card's picture; they are taken from the guide and key."
+ }
+}

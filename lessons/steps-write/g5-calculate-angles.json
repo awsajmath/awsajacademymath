@@ -14,5 +14,21 @@
    "3/4 of 28 is 21."
   ],
   "answer": "3/4 of 28 = 21."
+ },
+ "warm-2": {
+  "goal": "We find: the area of the rectangle.",
+  "steps": [
+   "8 cm along the top, 5 cm down the side.",
+   "That is 5 rows of 8 square cm.",
+   "8 × 5 = 40.",
+   "So the area is 40 square cm."
+  ],
+  "why": "Each row has 8 squares and there are 5 rows, so multiply.",
+  "say": [
+   "Length times width.",
+   "8 × 5 = 40.",
+   "Say the square units."
+  ],
+  "answer": "The area is 40 square cm."
  }
 }

@@ -16,5 +16,38 @@
   ],
   "answer": "0.45 is the greater number.",
   "note": "The card's number list runs together in the lesson text; read with the key and guide. The guide's teaching point talks about 0.45 and 45%, not this card; the Write it follows the card and key."
+ },
+ "youdo-3": {
+  "goal": "We find: 864 ÷ 4.",
+  "steps": [
+   "Hundreds: 8 ÷ 4 = 2.",
+   "Tens: 6 ÷ 4 = 1 r 2. Exchange 2 tens for 20 ones.",
+   "Ones: 24 ÷ 4 = 6.",
+   "So 864 ÷ 4 = 216."
+  ],
+  "why": "Share one place at a time from the left; any left over is exchanged for 10 of the next place.",
+  "say": [
+   "Start at the left.",
+   "Exchange what is left over.",
+   "Write each answer on top."
+  ],
+  "answer": "864 ÷ 4 = 216."
+ },
+ "youdo-7": {
+  "goal": "We find: 1,296 ÷ 6.",
+  "steps": [
+   "Thousands: 1 ÷ 6 = 0 r 1. Exchange 1 thousand for 10 hundreds.",
+   "Hundreds: 12 ÷ 6 = 2.",
+   "Tens: 9 ÷ 6 = 1 r 3. Exchange 3 tens for 30 ones.",
+   "Ones: 36 ÷ 6 = 6.",
+   "So 1,296 ÷ 6 = 216."
+  ],
+  "why": "Share one place at a time from the left; any left over is exchanged for 10 of the next place.",
+  "say": [
+   "Start at the left.",
+   "Exchange what is left over.",
+   "Write each answer on top."
+  ],
+  "answer": "1,296 ÷ 6 = 216."
  }
 }

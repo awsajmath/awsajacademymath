@@ -1,0 +1,33 @@
+{
+ "pre-1": {
+  "goal": "We find: 84 ÷ 4.",
+  "steps": [
+   "Tens: 8 ÷ 4 = 2.",
+   "Ones: 4 ÷ 4 = 1.",
+   "So 84 ÷ 4 = 21."
+  ],
+  "why": "Share one place at a time from the left; any left over is exchanged for 10 of the next place.",
+  "say": [
+   "Start at the left.",
+   "Exchange what is left over.",
+   "Write each answer on top."
+  ],
+  "answer": "84 ÷ 4 = 21."
+ },
+ "pre-2": {
+  "goal": "We find: 26 ÷ 4.",
+  "steps": [
+   "Tens: 2 ÷ 4 = 0 r 2. Exchange 2 tens for 20 ones.",
+   "Ones: 26 ÷ 4 = 6 r 2.",
+   "So 26 ÷ 4 = 6 r 2."
+  ],
+  "why": "Share one place at a time from the left; any left over is exchanged for 10 of the next place. What cannot be shared at the end is the remainder.",
+  "say": [
+   "Start at the left.",
+   "Exchange what is left over.",
+   "Write each answer on top.",
+   "The rest is the remainder."
+  ],
+  "answer": "26 ÷ 4 = 6 r 2."
+ }
+}

@@ -44,5 +44,110 @@
    "10 ones make 1 ten."
   ],
   "answer": "1 ten = 10 ones."
+ },
+ "warm-1": {
+  "goal": "We find: the number for 3 hundreds, 4 tens, 2 ones.",
+  "steps": [
+   "Write each count in its place in a place value chart.",
+   "Hundreds: 3. Tens: 4. Ones: 2.",
+   "So the number is 342."
+  ],
+  "why": "Each digit sits in its own place.",
+  "say": [
+   "One digit for each place.",
+   "Biggest place on the left.",
+   "The number is 342."
+  ],
+  "answer": "The number is 342."
+ },
+ "exit-1": {
+  "goal": "We find: 54 ÷ 3.",
+  "steps": [
+   "Split 54 into parts that 3 shares: 30 and 24.",
+   "30 ÷ 3 = 10. 24 ÷ 3 = 8.",
+   "So 54 ÷ 3 = 10 + 8 = 18."
+  ],
+  "why": "Each part is shared by 3, so the part answers add up to 54 ÷ 3.",
+  "say": [
+   "Split into parts 3 shares.",
+   "Divide each part.",
+   "Add the answers."
+  ],
+  "answer": "54 ÷ 3 = 18."
+ },
+ "ido-1": {
+  "goal": "We find: 96 ÷ 4.",
+  "steps": [
+   "Split 96 into parts that 4 shares: 80 and 16.",
+   "80 ÷ 4 = 20. 16 ÷ 4 = 4.",
+   "So 96 ÷ 4 = 20 + 4 = 24."
+  ],
+  "why": "Each part is shared by 4, so the part answers add up to 96 ÷ 4.",
+  "say": [
+   "Split into parts 4 shares.",
+   "Divide each part.",
+   "Add the answers."
+  ],
+  "answer": "96 ÷ 4 = 24."
+ },
+ "ido-2": {
+  "goal": "We find: 51 ÷ 3.",
+  "steps": [
+   "Split 51 into parts that 3 shares: 30 and 21.",
+   "30 ÷ 3 = 10. 21 ÷ 3 = 7.",
+   "So 51 ÷ 3 = 10 + 7 = 17."
+  ],
+  "why": "Each part is shared by 3, so the part answers add up to 51 ÷ 3.",
+  "say": [
+   "Split into parts 3 shares.",
+   "Divide each part.",
+   "Add the answers."
+  ],
+  "answer": "51 ÷ 3 = 17."
+ },
+ "pre-1": {
+  "goal": "We find: 80 ÷ 4.",
+  "steps": [
+   "80 is 8 tens.",
+   "8 tens ÷ 4 = 2 tens.",
+   "So 80 ÷ 4 = 20."
+  ],
+  "why": "Share the tens like ones: 8 ÷ 4 = 2.",
+  "say": [
+   "Count in tens.",
+   "Share them into 4 groups.",
+   "20 in each."
+  ],
+  "answer": "80 ÷ 4 = 20."
+ },
+ "youdo-0": {
+  "goal": "We find: 86 ÷ 2.",
+  "steps": [
+   "Split 86 into parts that 2 shares: 80 and 6.",
+   "80 ÷ 2 = 40. 6 ÷ 2 = 3.",
+   "So 86 ÷ 2 = 40 + 3 = 43."
+  ],
+  "why": "Each part is shared by 2, so the part answers add up to 86 ÷ 2.",
+  "say": [
+   "Split into parts 2 shares.",
+   "Divide each part.",
+   "Add the answers."
+  ],
+  "answer": "86 ÷ 2 = 43."
+ },
+ "youdo-3": {
+  "goal": "We find: 72 ÷ 3.",
+  "steps": [
+   "Split 72 into parts that 3 shares: 60 and 12.",
+   "60 ÷ 3 = 20. 12 ÷ 3 = 4.",
+   "So 72 ÷ 3 = 20 + 4 = 24."
+  ],
+  "why": "Each part is shared by 3, so the part answers add up to 72 ÷ 3.",
+  "say": [
+   "Split into parts 3 shares.",
+   "Divide each part.",
+   "Add the answers."
+  ],
+  "answer": "72 ÷ 3 = 24."
  }
 }

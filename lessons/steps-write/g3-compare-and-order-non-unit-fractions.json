@@ -329,5 +329,21 @@
    "It is 65 dirhams."
   ],
   "answer": "The total is 65 dirhams."
+ },
+ "warm-2": {
+  "goal": "We find: the value of the 4 in 247.",
+  "steps": [
+   "Write 247 in a place value chart.",
+   "The 4 is in the tens place.",
+   "4 tens is 40.",
+   "So the 4 is worth 40."
+  ],
+  "why": "The 4 is in the tens place, so it is worth 4 tens.",
+  "say": [
+   "Find the 4.",
+   "It is in the tens.",
+   "It is worth 40."
+  ],
+  "answer": "The 4 in 247 is worth 40."
  }
 }

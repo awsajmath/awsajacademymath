@@ -13,5 +13,286 @@
    "Half of 16 is 8."
   ],
   "answer": "Half of 16 = 8."
+ },
+ "exit-0": {
+  "goal": "We find: the number for 3 thousands, 0 hundreds, 4 tens, 2 ones.",
+  "steps": [
+   "Write each count in its place in a place value chart.",
+   "Thousands: 3. Hundreds: 0. Tens: 4. Ones: 2.",
+   "So the number is 3,042."
+  ],
+  "why": "Each digit sits in its own place; a 0 holds the empty hundreds.",
+  "say": [
+   "One digit for each place.",
+   "Write 0 in an empty place.",
+   "The number is 3,042."
+  ],
+  "answer": "The number is 3,042.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: the value of the 6 in 4,672.",
+  "steps": [
+   "Write 4,672 in a place value chart.",
+   "The 6 is in the hundreds place.",
+   "6 hundreds is 600.",
+   "So the 6 is worth 600."
+  ],
+  "why": "The 6 is in the hundreds place, so it is worth 6 hundreds.",
+  "say": [
+   "Find the 6.",
+   "It is in the hundreds.",
+   "It is worth 600."
+  ],
+  "answer": "The 6 in 4,672 is worth 600.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: the number shown in the chart.",
+  "steps": [
+   "Thousands: 3.",
+   "Hundreds: 2.",
+   "Tens: 3. Ones: 5.",
+   "So the number is 3,235."
+  ],
+  "why": "Each count goes in its own place.",
+  "say": [
+   "Count each column.",
+   "Comma after thousands.",
+   "The number is 3,235."
+  ],
+  "answer": "3 thousands, 2 hundreds, 3 tens, 5 ones. The number is 3,235.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "ido-1": {
+  "goal": "We find: the number shown in the chart.",
+  "steps": [
+   "Thousands: 2.",
+   "Hundreds: empty, write 0.",
+   "Tens: 6. Ones: 4.",
+   "So the number is 2,064."
+  ],
+  "why": "The 0 holds the hundreds place.",
+  "say": [
+   "Count each column.",
+   "Empty: write 0.",
+   "The number is 2,064."
+  ],
+  "answer": "2 thousands, 0 hundreds, 6 tens, 4 ones. The number is 2,064.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "ido-2": {
+  "goal": "We find: the number shown, which Badr reads as 134.",
+  "steps": [
+   "Count the places: 4.",
+   "Thousands 1, hundreds 3, tens 4.",
+   "Ones: empty, write 0.",
+   "So the number is 1,340, not 134."
+  ],
+  "why": "The 0 holds the ones place, so each digit stays in its place.",
+  "say": [
+   "Count the places.",
+   "Empty ones: write 0.",
+   "The number is 1,340."
+  ],
+  "answer": "1 thousand, 3 hundreds, 4 tens, 0 ones. The number is 1,340.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-0": {
+  "goal": "We find: the counters to draw for 1,025.",
+  "steps": [
+   "1,025 is 1 thousand, 0 hundreds, 2 tens, 5 ones.",
+   "Draw 1 counter in thousands. Leave hundreds empty.",
+   "So draw 2 counters in tens and 5 in ones."
+  ],
+  "why": "The 0 means the hundreds column stays empty.",
+  "say": [
+   "Read each digit.",
+   "Leave hundreds empty.",
+   "1, 0, 2 and 5."
+  ],
+  "answer": "1 counter in thousands, 0 in hundreds, 2 in tens, 5 in ones."
+ },
+ "wedo-1": {
+  "goal": "We find: the number shown by the gray counters.",
+  "steps": [
+   "Thousands: 5.",
+   "Hundreds: 7.",
+   "Tens: 4. Ones: 0.",
+   "So the number is 5,740."
+  ],
+  "why": "The column tells the value when the counters are all gray.",
+  "say": [
+   "Count each column.",
+   "Empty ones: write 0.",
+   "The number is 5,740."
+  ],
+  "answer": "5,740",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-2": {
+  "goal": "We find: the number shown in the chart.",
+  "steps": [
+   "Thousands: 2.",
+   "Hundreds: 3.",
+   "Tens: 0. Ones: 4.",
+   "So the number is 2,304."
+  ],
+  "why": "The 0 holds the tens place.",
+  "say": [
+   "Count each column.",
+   "Empty tens: write 0.",
+   "The number is 2,304."
+  ],
+  "answer": "2,304",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-3": {
+  "goal": "We find: the number for each set of counts.",
+  "steps": [
+   "Write each count in its place in a place value chart.",
+   "Thousands 4, hundreds 2, tens 7, ones 1.",
+   "Thousands 6, hundreds 9, tens 5, ones 2.",
+   "So the numbers are 4,271 and 6,952."
+  ],
+  "why": "Each count is one digit, biggest place on the left.",
+  "say": [
+   "One digit for each place.",
+   "Biggest place on the left.",
+   "4,271 and 6,952."
+  ],
+  "answer": "The numbers are 4,271 and 6,952."
+ },
+ "youdo-0": {
+  "goal": "We find: the number shown in the chart.",
+  "steps": [
+   "Thousands: 1.",
+   "Hundreds: 6.",
+   "Tens: 5. Ones: 2.",
+   "So the number is 1,652."
+  ],
+  "why": "Each count goes in its own place.",
+  "say": [
+   "Count each column.",
+   "Comma after thousands.",
+   "The number is 1,652."
+  ],
+  "answer": "1,652",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-1": {
+  "goal": "We find: the number shown in the chart.",
+  "steps": [
+   "Thousands: 2.",
+   "Hundreds: 3.",
+   "Tens: 6. Ones: 5.",
+   "So the number is 2,365."
+  ],
+  "why": "Each count goes in its own place.",
+  "say": [
+   "Count each column.",
+   "Comma after thousands.",
+   "The number is 2,365."
+  ],
+  "answer": "2,365",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-2": {
+  "goal": "We find: the counters to draw for 3,142.",
+  "steps": [
+   "3,142 is 3 thousands, 1 hundred, 4 tens, 2 ones.",
+   "Draw 3 counters in thousands and 1 in hundreds.",
+   "So draw 4 in tens and 2 in ones."
+  ],
+  "why": "Each digit tells how many counters go in that place.",
+  "say": [
+   "Read each digit.",
+   "Draw that many counters.",
+   "3, 1, 4 and 2."
+  ],
+  "answer": "3 thousands, 1 hundred, 4 tens, 2 ones."
+ },
+ "youdo-3": {
+  "goal": "We find: the number shown in the chart.",
+  "steps": [
+   "Thousands: 5.",
+   "Hundreds: none, write 0.",
+   "Tens: 1. Ones: 6.",
+   "So the number is 5,016."
+  ],
+  "why": "The 0 holds the hundreds place.",
+  "say": [
+   "Count each column.",
+   "Empty: write 0.",
+   "The number is 5,016."
+  ],
+  "answer": "5,016",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-4": {
+  "goal": "We decide: did Mo make 3,250?",
+  "steps": [
+   "Read Mo’s chart: 3 thousands, 2 hundreds, 0 tens, 5 ones.",
+   "Mo made 3,205.",
+   "3,250 has 5 tens and 0 ones.",
+   "So Mo is not correct: the 5 should be in the tens."
+  ],
+  "why": "Each counter must sit in the place it stands for.",
+  "say": [
+   "Read Mo’s chart.",
+   "Mo made 3,205.",
+   "The 5 goes in tens."
+  ],
+  "answer": "No. Mo made 3,205. The 5 should be in the tens place.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-5": {
+  "goal": "We find: the number for each set of counts.",
+  "steps": [
+   "Write each count in its place in a place value chart.",
+   "Thousands 6, hundreds 0, tens 3, ones 7.",
+   "9 thousands, 5 tens: no hundreds and no ones. Write 0 there.",
+   "So the numbers are 6,037 and 9,050."
+  ],
+  "why": "A 0 holds each empty place, so every digit stays in its place.",
+  "say": [
+   "One digit for each place.",
+   "Write 0 in an empty place.",
+   "6,037 and 9,050."
+  ],
+  "answer": "The numbers are 6,037 and 9,050."
+ },
+ "youdo-6": {
+  "goal": "We find: the number shown on the Gattegno chart.",
+  "steps": [
+   "Find the shaded thousands: 3,000.",
+   "Hundreds: 600.",
+   "Tens: 40. Ones: 2.",
+   "So 3,000 + 600 + 40 + 2 = 3,642."
+  ],
+  "why": "Each shaded cell is one part; add the parts.",
+  "say": [
+   "Read each row.",
+   "Add the parts.",
+   "The number is 3,642."
+  ],
+  "answer": "3,642",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-7": {
+  "goal": "We find: two 4-digit numbers from the cards 2, 0, 5 and 3.",
+  "steps": [
+   "The first card cannot be 0.",
+   "Put 2 first: 2,053.",
+   "Change the order, 5 first: 5,320.",
+   "So two numbers are 2,053 and 5,320 (others work too)."
+  ],
+  "why": "A 4-digit number needs a digit that is not 0 in the thousands.",
+  "say": [
+   "Do not start with 0.",
+   "Make 2,053.",
+   "Then make 5,320."
+  ],
+  "answer": "e.g. 2,053 and 5,320 (any order, but 0 cannot go first)."
  }
 }

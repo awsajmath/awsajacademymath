@@ -289,5 +289,21 @@
    "About 135 cm."
   ],
   "answer": "Ali is 54 inches tall. That is about 135 cm."
+ },
+ "warm-1": {
+  "goal": "We find: the perimeter of a 5 cm by 2 cm rectangle.",
+  "steps": [
+   "Opposite sides are equal: 5, 2, 5 and 2 cm.",
+   "Add the length and the width: 5 + 2 = 7.",
+   "Double it: 2 × 7 = 14.",
+   "So the perimeter is 14 cm."
+  ],
+  "why": "Perimeter is the distance all the way around; opposite sides of a rectangle are equal.",
+  "say": [
+   "Label every side.",
+   "Add each side once.",
+   "The perimeter is 14 cm."
+  ],
+  "answer": "The perimeter is 14 cm."
  }
 }

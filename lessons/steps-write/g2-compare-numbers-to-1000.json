@@ -306,5 +306,20 @@
    "38 < 83."
   ],
   "answer": "38 < 83: 38 is less than 83."
+ },
+ "pre-1": {
+  "goal": "We find: the number for 3 hundreds, 0 tens, 5 ones.",
+  "steps": [
+   "Write each count in its place in a place value chart.",
+   "Hundreds: 3. Tens: 0. Ones: 5.",
+   "So the number is 305."
+  ],
+  "why": "Each digit sits in its own place; a 0 holds the empty tens.",
+  "say": [
+   "One digit for each place.",
+   "Write 0 in an empty place.",
+   "The number is 305."
+  ],
+  "answer": "The number is 305."
  }
 }

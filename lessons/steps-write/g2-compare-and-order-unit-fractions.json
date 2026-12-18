@@ -339,5 +339,20 @@
    "5 kg > 2 kg."
   ],
   "answer": "5 kg > 2 kg."
+ },
+ "warm-2": {
+  "goal": "We find: the number for 3 hundreds, 5 tens, 2 ones.",
+  "steps": [
+   "Write each count in its place in a place value chart.",
+   "Hundreds: 3. Tens: 5. Ones: 2.",
+   "So the number is 352."
+  ],
+  "why": "Each digit sits in its own place.",
+  "say": [
+   "One digit for each place.",
+   "Biggest place on the left.",
+   "The number is 352."
+  ],
+  "answer": "The number is 352."
  }
 }

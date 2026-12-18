@@ -12,5 +12,20 @@
    "1 m = 100 cm."
   ],
   "answer": "1 m = 100 cm."
+ },
+ "warm-2": {
+  "goal": "We find: the number for 4 thousands, 0 hundreds, 6 tens, 2 ones.",
+  "steps": [
+   "Write each count in its place in a place value chart.",
+   "Thousands: 4. Hundreds: 0. Tens: 6. Ones: 2.",
+   "So the number is 4,062."
+  ],
+  "why": "Each digit sits in its own place; a 0 holds the empty hundreds.",
+  "say": [
+   "One digit for each place.",
+   "Write 0 in an empty place.",
+   "The number is 4,062."
+  ],
+  "answer": "The number is 4,062."
  }
 }

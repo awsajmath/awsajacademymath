@@ -29,5 +29,190 @@
    "435 < 453."
   ],
   "answer": "435 < 453: 435 is less than 453."
+ },
+ "pre-2": {
+  "goal": "We find: 844 in parts by place.",
+  "steps": [
+   "Write 844 in a place value chart.",
+   "8 hundreds is 800. 4 tens is 40. 4 ones is 4.",
+   "So 844 = 800 + 40 + 4."
+  ],
+  "why": "Each digit is worth its place, so the parts add up to 844.",
+  "say": [
+   "Find each digit.",
+   "Say what it is worth.",
+   "844 = 800 + 40 + 4."
+  ],
+  "answer": "844 = 800 + 40 + 4."
+ },
+ "exit-0": {
+  "goal": "We find: 636 ÷ 6.",
+  "steps": [
+   "Split 636 into parts that 6 shares: 600 and 36.",
+   "600 ÷ 6 = 100. 36 ÷ 6 = 6.",
+   "So 636 ÷ 6 = 100 + 6 = 106."
+  ],
+  "why": "Each part is shared by 6, so the part answers add up to 636 ÷ 6.",
+  "say": [
+   "Split into parts 6 shares.",
+   "Divide each part.",
+   "Add the answers."
+  ],
+  "answer": "636 ÷ 6 = 106.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: 844 ÷ 4.",
+  "steps": [
+   "Split 844 into parts that 4 shares: 800, 40 and 4.",
+   "800 ÷ 4 = 200. 40 ÷ 4 = 10. 4 ÷ 4 = 1.",
+   "So 844 ÷ 4 = 200 + 10 + 1 = 211."
+  ],
+  "why": "Each part is shared by 4, so the part answers add up to 844 ÷ 4.",
+  "say": [
+   "Split into parts 4 shares.",
+   "Divide each part.",
+   "Add the answers."
+  ],
+  "answer": "844 ÷ 4 = 211."
+ },
+ "pre-0": {
+  "goal": "We find: 80 ÷ 4.",
+  "steps": [
+   "80 is 8 tens.",
+   "8 tens ÷ 4 = 2 tens.",
+   "So 80 ÷ 4 = 20."
+  ],
+  "why": "Share the tens like ones: 8 ÷ 4 = 2.",
+  "say": [
+   "Count in tens.",
+   "Share them into 4 groups.",
+   "20 in each."
+  ],
+  "answer": "80 ÷ 4 = 20."
+ },
+ "pre-1": {
+  "goal": "We find: 600 ÷ 3.",
+  "steps": [
+   "600 is 6 hundreds.",
+   "6 hundreds ÷ 3 = 2 hundreds.",
+   "So 600 ÷ 3 = 200."
+  ],
+  "why": "Share the hundreds like ones: 6 ÷ 3 = 2.",
+  "say": [
+   "Count in hundreds.",
+   "Share them into 3 groups.",
+   "200 in each."
+  ],
+  "answer": "600 ÷ 3 = 200."
+ },
+ "wedo-0": {
+  "goal": "We find: 639 ÷ 3.",
+  "steps": [
+   "Split 639 into parts that 3 shares: 600, 30 and 9.",
+   "600 ÷ 3 = 200. 30 ÷ 3 = 10. 9 ÷ 3 = 3.",
+   "So 639 ÷ 3 = 200 + 10 + 3 = 213."
+  ],
+  "why": "Each part is shared by 3, so the part answers add up to 639 ÷ 3.",
+  "say": [
+   "Split into parts 3 shares.",
+   "Divide each part.",
+   "Add the answers."
+  ],
+  "answer": "639 ÷ 3 = 213."
+ },
+ "wedo-1": {
+  "goal": "We find: 456 ÷ 3.",
+  "steps": [
+   "Split 456 into parts that 3 shares: 300, 150 and 6.",
+   "300 ÷ 3 = 100. 150 ÷ 3 = 50. 6 ÷ 3 = 2.",
+   "So 456 ÷ 3 = 100 + 50 + 2 = 152."
+  ],
+  "why": "Each part is shared by 3, so the part answers add up to 456 ÷ 3.",
+  "say": [
+   "Split into parts 3 shares.",
+   "Divide each part.",
+   "Add the answers."
+  ],
+  "answer": "456 ÷ 3 = 152."
+ },
+ "wedo-2": {
+  "goal": "We find: 638 ÷ 3.",
+  "steps": [
+   "Split 638 into parts: 600, 30 and 8.",
+   "600 ÷ 3 = 200. 30 ÷ 3 = 10.",
+   "8 ÷ 3 = 2 r 2.",
+   "So 638 ÷ 3 = 212 r 2."
+  ],
+  "why": "Each part is shared by 3, so the part answers add up to 638 ÷ 3. What is left over is the remainder.",
+  "say": [
+   "Split into parts 3 shares.",
+   "Divide each part.",
+   "Add the answers.",
+   "Write what is left as r."
+  ],
+  "answer": "638 ÷ 3 = 212 r 2."
+ },
+ "youdo-0": {
+  "goal": "We find: 486 ÷ 2.",
+  "steps": [
+   "Split 486 into parts that 2 shares: 400, 80 and 6.",
+   "400 ÷ 2 = 200. 80 ÷ 2 = 40. 6 ÷ 2 = 3.",
+   "So 486 ÷ 2 = 200 + 40 + 3 = 243."
+  ],
+  "why": "Each part is shared by 2, so the part answers add up to 486 ÷ 2.",
+  "say": [
+   "Split into parts 2 shares.",
+   "Divide each part.",
+   "Add the answers."
+  ],
+  "answer": "486 ÷ 2 = 243."
+ },
+ "youdo-1": {
+  "goal": "We find: 963 ÷ 3 and 884 ÷ 4.",
+  "steps": [
+   "963 is 900, 60 and 3.",
+   "900 ÷ 3 = 300. 60 ÷ 3 = 20. 3 ÷ 3 = 1.",
+   "884 is 800, 80 and 4.",
+   "800 ÷ 4 = 200. 80 ÷ 4 = 20. 4 ÷ 4 = 1.",
+   "So 963 ÷ 3 = 321 and 884 ÷ 4 = 221."
+  ],
+  "why": "Each part is shared, so the part answers add up to the whole answer.",
+  "say": [
+   "Split into parts.",
+   "Divide each part.",
+   "Add the answers."
+  ],
+  "answer": "963 ÷ 3 = 321. 884 ÷ 4 = 221."
+ },
+ "youdo-2": {
+  "goal": "We find: 525 ÷ 5.",
+  "steps": [
+   "Split 525 into parts that 5 shares: 500 and 25.",
+   "500 ÷ 5 = 100. 25 ÷ 5 = 5.",
+   "So 525 ÷ 5 = 100 + 5 = 105."
+  ],
+  "why": "Each part is shared by 5, so the part answers add up to 525 ÷ 5.",
+  "say": [
+   "Split into parts 5 shares.",
+   "Divide each part.",
+   "Add the answers."
+  ],
+  "answer": "525 ÷ 5 = 105."
+ },
+ "youdo-5": {
+  "goal": "We find: 375 ÷ 3.",
+  "steps": [
+   "Split 375 into parts that 3 shares: 300, 60 and 15.",
+   "300 ÷ 3 = 100. 60 ÷ 3 = 20. 15 ÷ 3 = 5.",
+   "So 375 ÷ 3 = 100 + 20 + 5 = 125."
+  ],
+  "why": "Each part is shared by 3, so the part answers add up to 375 ÷ 3.",
+  "say": [
+   "Split into parts 3 shares.",
+   "Divide each part.",
+   "Add the answers."
+  ],
+  "answer": "375 ÷ 3 = 125."
  }
 }

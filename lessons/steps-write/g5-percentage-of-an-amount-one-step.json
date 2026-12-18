@@ -282,5 +282,37 @@
    "4 L = 4,000 mL."
   ],
   "answer": "4 L = 4,000 mL."
+ },
+ "pre-0": {
+  "goal": "We find: 624 ÷ 2.",
+  "steps": [
+   "Hundreds: 6 ÷ 2 = 3.",
+   "Tens: 2 ÷ 2 = 1.",
+   "Ones: 4 ÷ 2 = 2.",
+   "So 624 ÷ 2 = 312."
+  ],
+  "why": "Share one place at a time from the left; any left over is exchanged for 10 of the next place.",
+  "say": [
+   "Start at the left.",
+   "Exchange what is left over.",
+   "Write each answer on top."
+  ],
+  "answer": "624 ÷ 2 = 312."
+ },
+ "warm-0": {
+  "goal": "We find: 480 ÷ 4.",
+  "steps": [
+   "Hundreds: 4 ÷ 4 = 1.",
+   "Tens: 8 ÷ 4 = 2.",
+   "Ones: 0 ÷ 4 = 0.",
+   "So 480 ÷ 4 = 120."
+  ],
+  "why": "Share one place at a time from the left; any left over is exchanged for 10 of the next place.",
+  "say": [
+   "Start at the left.",
+   "Exchange what is left over.",
+   "Write each answer on top."
+  ],
+  "answer": "480 ÷ 4 = 120."
  }
 }

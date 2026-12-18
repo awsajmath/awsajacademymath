@@ -350,5 +350,21 @@
    "7,345 is the greatest."
   ],
   "answer": "7,345 is the greatest number."
+ },
+ "pre-2": {
+  "goal": "We find: the value of the 5 in 45,302.",
+  "steps": [
+   "Write 45,302 in a place value chart.",
+   "The 5 is in the thousands place.",
+   "5 thousands is 5,000.",
+   "So the 5 is worth 5,000."
+  ],
+  "why": "The 5 is in the thousands place, so it is worth 5 thousands.",
+  "say": [
+   "Find the 5.",
+   "It is in the thousands.",
+   "It is worth 5,000."
+  ],
+  "answer": "The 5 in 45,302 is worth 5,000."
  }
 }

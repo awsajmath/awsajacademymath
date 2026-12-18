@@ -1,0 +1,129 @@
+{
+ "exit-0": {
+  "goal": "We find: 8,407 ÷ 4.",
+  "steps": [
+   "Thousands: 8 ÷ 4 = 2.",
+   "Hundreds: 4 ÷ 4 = 1.",
+   "Tens: 0 ÷ 4 = 0.",
+   "Ones: 7 ÷ 4 = 1 r 3.",
+   "So 8,407 ÷ 4 = 2,101 r 3."
+  ],
+  "why": "Share one place at a time from the left; any left over is exchanged for 10 of the next place. What cannot be shared at the end is the remainder.",
+  "say": [
+   "Start at the left.",
+   "Exchange what is left over.",
+   "Write each answer on top.",
+   "The rest is the remainder."
+  ],
+  "answer": "8,407 ÷ 4 = 2,101 r 3.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-1": {
+  "goal": "We find: 6,253 ÷ 4.",
+  "steps": [
+   "Thousands: 6 ÷ 4 = 1 r 2. Exchange 2 thousands for 20 hundreds.",
+   "Hundreds: 22 ÷ 4 = 5 r 2. Exchange 2 hundreds for 20 tens.",
+   "Tens: 25 ÷ 4 = 6 r 1. Exchange 1 ten for 10 ones.",
+   "Ones: 13 ÷ 4 = 3 r 1.",
+   "So 6,253 ÷ 4 = 1,563 r 1."
+  ],
+  "why": "Share one place at a time from the left; any left over is exchanged for 10 of the next place. What cannot be shared at the end is the remainder.",
+  "say": [
+   "Start at the left.",
+   "Exchange what is left over.",
+   "Write each answer on top.",
+   "The rest is the remainder."
+  ],
+  "answer": "6,253 ÷ 4 = 1,563 r 1."
+ },
+ "wedo-0": {
+  "goal": "We find: 2,357 ÷ 3.",
+  "steps": [
+   "Thousands: 2 ÷ 3 = 0 r 2. Exchange 2 thousands for 20 hundreds.",
+   "Hundreds: 23 ÷ 3 = 7 r 2. Exchange 2 hundreds for 20 tens.",
+   "Tens: 25 ÷ 3 = 8 r 1. Exchange 1 ten for 10 ones.",
+   "Ones: 17 ÷ 3 = 5 r 2.",
+   "So 2,357 ÷ 3 = 785 r 2."
+  ],
+  "why": "Share one place at a time from the left; any left over is exchanged for 10 of the next place. What cannot be shared at the end is the remainder.",
+  "say": [
+   "Start at the left.",
+   "Exchange what is left over.",
+   "Write each answer on top.",
+   "The rest is the remainder."
+  ],
+  "answer": "2,357 ÷ 3 = 785 r 2."
+ },
+ "wedo-1": {
+  "goal": "We find: 9,743 ÷ 6.",
+  "steps": [
+   "Thousands: 9 ÷ 6 = 1 r 3. Exchange 3 thousands for 30 hundreds.",
+   "Hundreds: 37 ÷ 6 = 6 r 1. Exchange 1 hundred for 10 tens.",
+   "Tens: 14 ÷ 6 = 2 r 2. Exchange 2 tens for 20 ones.",
+   "Ones: 23 ÷ 6 = 3 r 5.",
+   "So 9,743 ÷ 6 = 1,623 r 5."
+  ],
+  "why": "Share one place at a time from the left; any left over is exchanged for 10 of the next place. What cannot be shared at the end is the remainder.",
+  "say": [
+   "Start at the left.",
+   "Exchange what is left over.",
+   "Write each answer on top.",
+   "The rest is the remainder."
+  ],
+  "answer": "9,743 ÷ 6 = 1,623 r 5."
+ },
+ "youdo-1": {
+  "goal": "We find: 3,947 ÷ 3.",
+  "steps": [
+   "Thousands: 3 ÷ 3 = 1.",
+   "Hundreds: 9 ÷ 3 = 3.",
+   "Tens: 4 ÷ 3 = 1 r 1. Exchange 1 ten for 10 ones.",
+   "Ones: 17 ÷ 3 = 5 r 2.",
+   "So 3,947 ÷ 3 = 1,315 r 2."
+  ],
+  "why": "Share one place at a time from the left; any left over is exchanged for 10 of the next place. What cannot be shared at the end is the remainder.",
+  "say": [
+   "Start at the left.",
+   "Exchange what is left over.",
+   "Write each answer on top.",
+   "The rest is the remainder."
+  ],
+  "answer": "3,947 ÷ 3 = 1,315 r 2."
+ },
+ "youdo-2": {
+  "goal": "We find: 5,862 ÷ 5.",
+  "steps": [
+   "Thousands: 5 ÷ 5 = 1.",
+   "Hundreds: 8 ÷ 5 = 1 r 3. Exchange 3 hundreds for 30 tens.",
+   "Tens: 36 ÷ 5 = 7 r 1. Exchange 1 ten for 10 ones.",
+   "Ones: 12 ÷ 5 = 2 r 2.",
+   "So 5,862 ÷ 5 = 1,172 r 2."
+  ],
+  "why": "Share one place at a time from the left; any left over is exchanged for 10 of the next place. What cannot be shared at the end is the remainder.",
+  "say": [
+   "Start at the left.",
+   "Exchange what is left over.",
+   "Write each answer on top.",
+   "The rest is the remainder."
+  ],
+  "answer": "5,862 ÷ 5 = 1,172 r 2."
+ },
+ "youdo-3": {
+  "goal": "We find: 7,415 ÷ 8.",
+  "steps": [
+   "Thousands: 7 ÷ 8 = 0 r 7. Exchange 7 thousands for 70 hundreds.",
+   "Hundreds: 74 ÷ 8 = 9 r 2. Exchange 2 hundreds for 20 tens.",
+   "Tens: 21 ÷ 8 = 2 r 5. Exchange 5 tens for 50 ones.",
+   "Ones: 55 ÷ 8 = 6 r 7.",
+   "So 7,415 ÷ 8 = 926 r 7."
+  ],
+  "why": "Share one place at a time from the left; any left over is exchanged for 10 of the next place. What cannot be shared at the end is the remainder.",
+  "say": [
+   "Start at the left.",
+   "Exchange what is left over.",
+   "Write each answer on top.",
+   "The rest is the remainder."
+  ],
+  "answer": "7,415 ÷ 8 = 926 r 7."
+ }
+}

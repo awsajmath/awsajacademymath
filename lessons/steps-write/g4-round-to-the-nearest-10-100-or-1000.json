@@ -295,5 +295,21 @@
    "8,500 rounds to 9,000."
   ],
   "answer": "8,500 rounds to 9,000. Circle c) 9,000."
+ },
+ "warm-1": {
+  "goal": "We find: the value of the 6 in 46,213.",
+  "steps": [
+   "Write 46,213 in a place value chart.",
+   "The 6 is in the thousands place.",
+   "6 thousands is 6,000.",
+   "So the 6 is worth 6,000."
+  ],
+  "why": "The 6 is in the thousands place, so it is worth 6 thousands.",
+  "say": [
+   "Find the 6.",
+   "It is in the thousands.",
+   "It is worth 6,000."
+  ],
+  "answer": "The 6 in 46,213 is worth 6,000."
  }
 }

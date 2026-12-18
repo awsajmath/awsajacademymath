@@ -1,0 +1,18 @@
+{
+ "youdo-2": {
+  "goal": "We find: the area of the shape.",
+  "steps": [
+   "Count the squares row by row. Put a dot on each one as you count.",
+   "Count every square once: 8 squares.",
+   "So the area is 8 square units."
+  ],
+  "why": "Area is the number of squares that cover the shape; count each one once.",
+  "say": [
+   "Dot each square.",
+   "Count each one once.",
+   "The area is 8 square units."
+  ],
+  "answer": "The area is 8 square units.",
+  "note": "The squares are only in the card's picture; the counts are taken from the guide and key."
+ }
+}

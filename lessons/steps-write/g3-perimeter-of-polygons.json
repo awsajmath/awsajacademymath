@@ -28,5 +28,86 @@
    "6 + 7 + 4 = 17."
   ],
   "answer": "6 + 7 + 4 = 17."
+ },
+ "ido-1": {
+  "goal": "We find: the perimeter of the shape.",
+  "steps": [
+   "Touch each side once: 3, 6, 10 and 10 cm.",
+   "3 + 6 = 9. 9 + 10 = 19. 19 + 10 = 29.",
+   "So the perimeter is 29 cm."
+  ],
+  "why": "Perimeter is the distance all the way around, so add every side once.",
+  "say": [
+   "Label every side.",
+   "Add each side once.",
+   "The perimeter is 29 cm."
+  ],
+  "answer": "The perimeter is 29 cm.",
+  "note": "The side lengths are only in the card's picture; they are taken from the guide and key."
+ },
+ "wedo-0": {
+  "goal": "We find: the perimeter of the pentagon.",
+  "steps": [
+   "Touch each side once: 8, 6, 6, 4 and 4 cm.",
+   "8 + 6 = 14. 14 + 6 = 20. 20 + 4 = 24.",
+   "24 + 4 = 28.",
+   "So the perimeter is 28 cm."
+  ],
+  "why": "Perimeter is the distance all the way around, so add every side once.",
+  "say": [
+   "Label every side.",
+   "Add each side once.",
+   "The perimeter is 28 cm."
+  ],
+  "answer": "The perimeter is 28 cm.",
+  "note": "The side lengths are only in the card's picture; they are taken from the guide and key."
+ },
+ "youdo-0": {
+  "goal": "We find: the perimeter of the triangle.",
+  "steps": [
+   "Touch each side once: 5, 7 and 7 cm.",
+   "5 + 7 = 12. 12 + 7 = 19.",
+   "So the perimeter is 19 cm."
+  ],
+  "why": "Perimeter is the distance all the way around, so add every side once.",
+  "say": [
+   "Label every side.",
+   "Add each side once.",
+   "The perimeter is 19 cm."
+  ],
+  "answer": "The perimeter is 19 cm.",
+  "note": "The side lengths are only in the card's picture; they are taken from the guide and key."
+ },
+ "exit-0": {
+  "goal": "We find: the perimeter of the triangle.",
+  "steps": [
+   "Touch each side once: 6, 8 and 8 cm.",
+   "6 + 8 = 14. 14 + 8 = 22.",
+   "So the perimeter is 22 cm."
+  ],
+  "why": "Perimeter is the distance all the way around, so add every side once.",
+  "say": [
+   "Label every side.",
+   "Add each side once.",
+   "The perimeter is 22 cm."
+  ],
+  "answer": "The perimeter is 22 cm.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "youdo-4": {
+  "goal": "We find: the perimeter of a 47 cm by 28 cm rectangle.",
+  "steps": [
+   "Opposite sides are equal: 47, 28, 47 and 28 cm.",
+   "Add the length and the width: 47 + 28 = 75.",
+   "Double it: 75 + 75 = 150.",
+   "So the perimeter is 150 cm."
+  ],
+  "why": "Perimeter is the distance all the way around; opposite sides of a rectangle are equal.",
+  "say": [
+   "Label every side.",
+   "Add each side once.",
+   "The perimeter is 150 cm."
+  ],
+  "answer": "The perimeter is 150 cm."
  }
 }

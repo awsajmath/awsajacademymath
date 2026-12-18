@@ -29,5 +29,288 @@
    "The shape has 6 sides."
   ],
   "answer": "The shape has 6 sides."
+ },
+ "exit-0": {
+  "goal": "We find: the missing part of 345.",
+  "steps": [
+   "Add the parts you know: 105.",
+   "Take 105 from 345: 240.",
+   "So 345 = 100 + 240 + 5."
+  ],
+  "why": "105 + 240 = 345.",
+  "say": [
+   "345 is the whole.",
+   "Find the part that is left.",
+   "It is 240."
+  ],
+  "answer": "The missing part is 240.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We decide: is 400 + 50 + 4 = 300 + 150 + 4 true or false?",
+  "steps": [
+   "Add the left side: 400 + 50 + 4 = 454.",
+   "Add the right side: 300 + 150 + 4 = 454.",
+   "So both sides are 454: circle True."
+  ],
+  "why": "150 is 1 hundred and 5 tens, so 300 + 150 is the same as 400 + 50.",
+  "say": [
+   "Add each side.",
+   "Both are 454.",
+   "Circle True."
+  ],
+  "answer": "True. Both sides are 454.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: the parts of 234 after we exchange 1 hundred for 10 tens.",
+  "steps": [
+   "234 = 200 + 30 + 4.",
+   "Exchange 1 hundred for 10 tens: 1 hundred is left, 100.",
+   "3 tens and 10 more tens make 13 tens: 130.",
+   "So 234 = 100 + 130 + 4."
+  ],
+  "why": "1 hundred is 10 tens, so the number is still 234.",
+  "say": [
+   "1 hundred is 10 tens.",
+   "13 tens is 130.",
+   "234 = 100 + 130 + 4."
+  ],
+  "answer": "234 = 100 + 130 + 4"
+ },
+ "ido-1": {
+  "goal": "We find: the missing part of 226 = 200 + 10 + ?",
+  "steps": [
+   "226 is 200 + 20 + 6.",
+   "Exchange 1 ten for 10 ones: 1 ten is left.",
+   "6 ones and 10 more ones make 16 ones.",
+   "So 226 = 200 + 10 + 16."
+  ],
+  "why": "1 ten is 10 ones, so the number is still 226.",
+  "say": [
+   "1 ten is 10 ones.",
+   "6 ones become 16 ones.",
+   "226 = 200 + 10 + 16."
+  ],
+  "answer": "The missing part is 16."
+ },
+ "ido-2": {
+  "goal": "We find: the value of 18 tens.",
+  "steps": [
+   "10 tens is 100.",
+   "8 tens is 80.",
+   "So 18 tens is 100 + 80 = 180: circle 180."
+  ],
+  "why": "18 tens is 10 tens and 8 tens.",
+  "say": [
+   "10 tens is 100.",
+   "8 tens is 80.",
+   "18 tens is 180."
+  ],
+  "answer": "18 tens is 180."
+ },
+ "wedo-0": {
+  "goal": "We find: the missing part of 461.",
+  "steps": [
+   "Add the parts you know: 301.",
+   "Take 301 from 461: 160.",
+   "So 461 = 300 + 160 + 1."
+  ],
+  "why": "301 + 160 = 461.",
+  "say": [
+   "461 is the whole.",
+   "Find the part that is left.",
+   "It is 160."
+  ],
+  "answer": "The missing part is 160."
+ },
+ "wedo-1": {
+  "goal": "We find: the missing part when 352 has parts 200 and 2.",
+  "steps": [
+   "200 and 2 are parts. 352 is the whole.",
+   "Take 200 and 2 from 352: 150 is left.",
+   "So the missing part is 150."
+  ],
+  "why": "200 + 150 + 2 = 352.",
+  "say": [
+   "352 is the whole.",
+   "Take away 200 and 2.",
+   "150 is left."
+  ],
+  "answer": "The missing part is 150.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-2": {
+  "goal": "We find: the number shown by 1 flat, 12 rods and 3 cubes.",
+  "steps": [
+   "The flat is 100.",
+   "12 rods are 12 tens: 120.",
+   "3 cubes are 3.",
+   "So the number is 100 + 120 + 3 = 223."
+  ],
+  "why": "12 tens is 1 hundred and 2 tens, so there are 2 hundreds, 2 tens and 3 ones.",
+  "say": [
+   "The flat is 100.",
+   "12 rods are 120.",
+   "The number is 223."
+  ],
+  "answer": "The number is 223.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-3": {
+  "goal": "We decide: which 2 make 315?",
+  "steps": [
+   "300 + 10 + 5 = 315.",
+   "200 + 110 + 5 = 315.",
+   "200 + 10 + 5 = 215.",
+   "So circle 300 + 10 + 5 and 200 + 110 + 5."
+  ],
+  "why": "110 is 1 hundred and 1 ten, so 200 + 110 is 310.",
+  "say": [
+   "Add each one.",
+   "Two make 315.",
+   "Circle those 2."
+  ],
+  "answer": "300 + 10 + 5 and 200 + 110 + 5 make 315.",
+  "note": "The card's number list runs together in the lesson text; read with the key and guide."
+ },
+ "youdo-0": {
+  "goal": "We find: the missing part of 274.",
+  "steps": [
+   "Add the parts you know: 104.",
+   "Take 104 from 274: 170.",
+   "So 274 = 100 + 170 + 4."
+  ],
+  "why": "104 + 170 = 274.",
+  "say": [
+   "274 is the whole.",
+   "Find the part that is left.",
+   "It is 170."
+  ],
+  "answer": "The missing part is 170."
+ },
+ "youdo-1": {
+  "goal": "We find: the missing part of 538.",
+  "steps": [
+   "Add the parts you know: 408.",
+   "Take 408 from 538: 130.",
+   "So 538 = 400 + 130 + 8."
+  ],
+  "why": "408 + 130 = 538.",
+  "say": [
+   "538 is the whole.",
+   "Find the part that is left.",
+   "It is 130."
+  ],
+  "answer": "The missing part is 130."
+ },
+ "youdo-2": {
+  "goal": "We find: the missing part of 365.",
+  "steps": [
+   "Add the parts you know: 205.",
+   "Take 205 from 365: 160.",
+   "So 365 = 200 + 160 + 5."
+  ],
+  "why": "205 + 160 = 365.",
+  "say": [
+   "365 is the whole.",
+   "Find the part that is left.",
+   "It is 160."
+  ],
+  "answer": "The missing part is 160."
+ },
+ "youdo-3": {
+  "goal": "We find: the missing part when 243 has parts 100 and 3.",
+  "steps": [
+   "100 and 3 are parts. 243 is the whole.",
+   "Take 100 and 3 from 243: 140 is left.",
+   "So the missing part is 140."
+  ],
+  "why": "100 + 140 + 3 = 243. 1 hundred was exchanged for 10 tens.",
+  "say": [
+   "243 is the whole.",
+   "Take away 100 and 3.",
+   "140 is left."
+  ],
+  "answer": "The missing part is 140.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-4": {
+  "goal": "We find: the number shown by 1 flat, 15 rods and 7 cubes.",
+  "steps": [
+   "The flat is 100.",
+   "15 rods are 15 tens: 150.",
+   "7 cubes are 7.",
+   "So the number is 100 + 150 + 7 = 257."
+  ],
+  "why": "15 tens is 1 hundred and 5 tens, so there are 2 hundreds, 5 tens and 7 ones.",
+  "say": [
+   "The flat is 100.",
+   "15 rods are 150.",
+   "The number is 257."
+  ],
+  "answer": "The number is 257.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-5": {
+  "goal": "We find: the missing part of 427.",
+  "steps": [
+   "Add the parts you know: 410.",
+   "Take 410 from 427: 17.",
+   "So 427 = 400 + 10 + 17."
+  ],
+  "why": "410 + 17 = 427.",
+  "say": [
+   "427 is the whole.",
+   "Find the part that is left.",
+   "It is 17."
+  ],
+  "answer": "The missing part is 17."
+ },
+ "youdo-6": {
+  "goal": "We find: the value of 25 tens.",
+  "steps": [
+   "20 tens is 200.",
+   "5 tens is 50.",
+   "So 25 tens is 200 + 50 = 250: circle 250."
+  ],
+  "why": "25 tens is 20 tens and 5 tens.",
+  "say": [
+   "20 tens is 200.",
+   "5 tens is 50.",
+   "25 tens is 250."
+  ],
+  "answer": "25 tens is 250."
+ },
+ "youdo-7": {
+  "goal": "We decide: is 180 the same as 18 ones?",
+  "steps": [
+   "18 ones is only 18.",
+   "18 tens is 180.",
+   "So Bilal is not right: circle No. 180 = 18 tens."
+  ],
+  "why": "180 has 18 tens, not 18 ones.",
+  "say": [
+   "18 ones is 18.",
+   "18 tens is 180.",
+   "Circle No."
+  ],
+  "answer": "No. 180 = 18 tens."
+ },
+ "youdo-8": {
+  "goal": "We find: 2 new ways to partition 352.",
+  "steps": [
+   "Start: 352 = 300 + 50 + 2.",
+   "Exchange 1 hundred for 10 tens: 200 + 150 + 2.",
+   "Or exchange 1 ten for 10 ones: 300 + 40 + 12.",
+   "So 352 = 200 + 150 + 2 and 352 = 300 + 40 + 12."
+  ],
+  "why": "An exchange moves value to a smaller place; the whole stays 352.",
+  "say": [
+   "Exchange 1 hundred.",
+   "Or exchange 1 ten.",
+   "Both still make 352."
+  ],
+  "answer": "For example 200 + 150 + 2 · 300 + 40 + 12"
  }
 }

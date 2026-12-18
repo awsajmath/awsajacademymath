@@ -76,5 +76,20 @@
    "40 + 4 = 44."
   ],
   "answer": "36 + 4 = 40. 40 + 4 = 44. 36 + 8 = 44."
+ },
+ "warm-2": {
+  "goal": "We find: 300 + 40 + 2 = ?",
+  "steps": [
+   "Write each part in its place in a place value chart.",
+   "300 is 3 hundreds. 40 is 4 tens. 2 is 2 ones.",
+   "So 300 + 40 + 2 = 342."
+  ],
+  "why": "Each part fills one place.",
+  "say": [
+   "Each part fills one place.",
+   "Read the digits in order.",
+   "342."
+  ],
+  "answer": "300 + 40 + 2 = 342."
  }
 }

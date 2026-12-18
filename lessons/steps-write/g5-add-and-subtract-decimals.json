@@ -16,5 +16,21 @@
   ],
   "answer": "0.5 is the greater number.",
   "note": "The card's number list runs together in the lesson text; read with the key and guide."
+ },
+ "warm-3": {
+  "goal": "We find: the area of the rectangle.",
+  "steps": [
+   "9 m along the top, 7 m down the side.",
+   "That is 7 rows of 9 square m.",
+   "9 × 7 = 63.",
+   "So the area is 63 m²."
+  ],
+  "why": "Each row has 9 squares and there are 7 rows, so multiply.",
+  "say": [
+   "Length times width.",
+   "9 × 7 = 63.",
+   "Say the square units."
+  ],
+  "answer": "The area is 63 m²."
  }
 }

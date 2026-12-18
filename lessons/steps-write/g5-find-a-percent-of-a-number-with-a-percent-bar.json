@@ -314,5 +314,20 @@
    "450 ÷ 10 = 45."
   ],
   "answer": "450 ÷ 10 = 45."
+ },
+ "pre-2": {
+  "goal": "We find: 80 ÷ 4.",
+  "steps": [
+   "Tens: 8 ÷ 4 = 2.",
+   "Ones: 0 ÷ 4 = 0.",
+   "So 80 ÷ 4 = 20."
+  ],
+  "why": "Share one place at a time from the left; any left over is exchanged for 10 of the next place.",
+  "say": [
+   "Start at the left.",
+   "Exchange what is left over.",
+   "Write each answer on top."
+  ],
+  "answer": "80 ÷ 4 = 20."
  }
 }

@@ -1,0 +1,18 @@
+{
+ "warm-2": {
+  "goal": "We find: the area of the rectangle.",
+  "steps": [
+   "Count the squares in the top row: 6.",
+   "Count the rows: 4. Every row has 6 squares.",
+   "4 × 6 = 24.",
+   "So the area is 24 square units."
+  ],
+  "why": "Every row has the same number of squares, so rows × squares in a row gives the area.",
+  "say": [
+   "Count one row.",
+   "Count the rows.",
+   "Multiply."
+  ],
+  "answer": "The area is 24 square units."
+ }
+}

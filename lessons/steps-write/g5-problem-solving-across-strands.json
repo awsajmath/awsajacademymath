@@ -29,5 +29,37 @@
    "Kilo means 1,000."
   ],
   "answer": "1 kg = 1,000 g."
+ },
+ "warm-2": {
+  "goal": "We find: 250 ÷ 5.",
+  "steps": [
+   "Hundreds: 2 ÷ 5 = 0 r 2. Exchange 2 hundreds for 20 tens.",
+   "Tens: 25 ÷ 5 = 5.",
+   "Ones: 0 ÷ 5 = 0.",
+   "So 250 ÷ 5 = 50."
+  ],
+  "why": "Share one place at a time from the left; any left over is exchanged for 10 of the next place.",
+  "say": [
+   "Start at the left.",
+   "Exchange what is left over.",
+   "Write each answer on top."
+  ],
+  "answer": "250 ÷ 5 = 50."
+ },
+ "pre-2": {
+  "goal": "We find: the perimeter of a 5 cm by 3 cm rectangle.",
+  "steps": [
+   "Opposite sides are equal: 5, 3, 5 and 3 cm.",
+   "Add the length and the width: 5 + 3 = 8.",
+   "Double it: 2 × 8 = 16.",
+   "So the perimeter is 16 cm."
+  ],
+  "why": "Perimeter is the distance all the way around; opposite sides of a rectangle are equal.",
+  "say": [
+   "Label every side.",
+   "Add each side once.",
+   "The perimeter is 16 cm."
+  ],
+  "answer": "The perimeter is 16 cm."
  }
 }

@@ -1,0 +1,17 @@
+{
+ "pre-1": {
+  "goal": "We find: 90 ÷ 2.",
+  "steps": [
+   "Tens: 9 ÷ 2 = 4 r 1. Exchange 1 ten for 10 ones.",
+   "Ones: 10 ÷ 2 = 5.",
+   "So 90 ÷ 2 = 45."
+  ],
+  "why": "Share one place at a time from the left; any left over is exchanged for 10 of the next place.",
+  "say": [
+   "Start at the left.",
+   "Exchange what is left over.",
+   "Write each answer on top."
+  ],
+  "answer": "90 ÷ 2 = 45."
+ }
+}

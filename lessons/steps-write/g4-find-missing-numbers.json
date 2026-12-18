@@ -1,0 +1,18 @@
+{
+ "warm-2": {
+  "goal": "We find: the perimeter of a 13 cm by 6 cm rectangle.",
+  "steps": [
+   "Opposite sides are equal: 13, 6, 13 and 6 cm.",
+   "Add the length and the width: 13 + 6 = 19.",
+   "Double it: 2 × 19 = 38.",
+   "So the perimeter is 38 cm."
+  ],
+  "why": "Perimeter is the distance all the way around; opposite sides of a rectangle are equal.",
+  "say": [
+   "Label every side.",
+   "Add each side once.",
+   "The perimeter is 38 cm."
+  ],
+  "answer": "The perimeter is 38 cm."
+ }
+}

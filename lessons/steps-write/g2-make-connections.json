@@ -61,5 +61,20 @@
    "2 m is 200 cm."
   ],
   "answer": "2 m is longer than 150 cm."
+ },
+ "pre-2": {
+  "goal": "We find: the missing part of 120.",
+  "steps": [
+   "Write 120 in a place value chart.",
+   "The 2 is in the tens: 2 tens is 20.",
+   "So 120 = 100 + 20."
+  ],
+  "why": "Each digit is worth its place: 2 tens.",
+  "say": [
+   "Find each digit.",
+   "Say its place.",
+   "Write what it is worth."
+  ],
+  "answer": "The missing part is 20."
  }
 }

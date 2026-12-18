@@ -26,5 +26,38 @@
    "0.6 is 60 hundredths."
   ],
   "answer": "0.6 = 60 hundredths."
+ },
+ "exit-0": {
+  "goal": "We find: the area of the rectangle.",
+  "steps": [
+   "7 cm along the top, 3 cm down the side.",
+   "That is 3 rows of 7 square cm.",
+   "7 × 3 = 21.",
+   "So the area is 21 cm²."
+  ],
+  "why": "Each row has 7 squares and there are 3 rows, so multiply.",
+  "say": [
+   "Length times width.",
+   "7 × 3 = 21.",
+   "Say the square units."
+  ],
+  "answer": "The area is 21 cm².",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "youdo-4": {
+  "goal": "We find: the area of the shape.",
+  "steps": [
+   "Count the squares row by row. Put a dot on each one as you count.",
+   "Row by row: 3 + 6 + 6 = 15.",
+   "So the area is 15 cm²."
+  ],
+  "why": "Area is the number of squares that cover the shape; count each one once.",
+  "say": [
+   "Dot each square.",
+   "Count each one once.",
+   "The area is 15 cm²."
+  ],
+  "answer": "The area is 15 cm².",
+  "note": "The squares are only in the card's picture; the counts are taken from the guide and key."
  }
 }

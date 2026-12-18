@@ -1,0 +1,51 @@
+{
+ "youdo-1": {
+  "goal": "We find: the perimeter of the rectangle.",
+  "steps": [
+   "Opposite sides are equal: 6, 4, 6 and 4 m.",
+   "Add the length and the width: 6 + 4 = 10.",
+   "Double it: 2 × 10 = 20.",
+   "So the perimeter is 20 m."
+  ],
+  "why": "Perimeter is the distance all the way around; opposite sides of a rectangle are equal.",
+  "say": [
+   "Label every side.",
+   "Add each side once.",
+   "The perimeter is 20 m."
+  ],
+  "answer": "The perimeter is 20 m.",
+  "note": "The side lengths are only in the card's picture; they are taken from the guide and key."
+ },
+ "pre-1": {
+  "goal": "We find: the area of the rectangle.",
+  "steps": [
+   "5 m along the top, 3 m down the side.",
+   "That is 3 rows of 5 square m.",
+   "5 × 3 = 15.",
+   "So the area is 15 square m."
+  ],
+  "why": "Each row has 5 squares and there are 3 rows, so multiply.",
+  "say": [
+   "Length times width.",
+   "5 × 3 = 15.",
+   "Say the square units."
+  ],
+  "answer": "The area is 15 square m."
+ },
+ "youdo-0": {
+  "goal": "We find: the area of the garden bed.",
+  "steps": [
+   "6 m along the top, 4 m down the side.",
+   "That is 4 rows of 6 square m.",
+   "6 × 4 = 24.",
+   "So the area is 24 m²."
+  ],
+  "why": "Each row has 6 squares and there are 4 rows, so multiply.",
+  "say": [
+   "Length times width.",
+   "6 × 4 = 24.",
+   "Say the square units."
+  ],
+  "answer": "The area is 24 m²."
+ }
+}

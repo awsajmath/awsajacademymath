@@ -13,5 +13,22 @@
    "Half of 16 is 8."
   ],
   "answer": "Half of 16 is 8."
+ },
+ "warm-3": {
+  "goal": "We find: 1,248 ÷ 4.",
+  "steps": [
+   "Thousands: 1 ÷ 4 = 0 r 1. Exchange 1 thousand for 10 hundreds.",
+   "Hundreds: 12 ÷ 4 = 3.",
+   "Tens: 4 ÷ 4 = 1.",
+   "Ones: 8 ÷ 4 = 2.",
+   "So 1,248 ÷ 4 = 312."
+  ],
+  "why": "Share one place at a time from the left; any left over is exchanged for 10 of the next place.",
+  "say": [
+   "Start at the left.",
+   "Exchange what is left over.",
+   "Write each answer on top."
+  ],
+  "answer": "1,248 ÷ 4 = 312."
  }
 }

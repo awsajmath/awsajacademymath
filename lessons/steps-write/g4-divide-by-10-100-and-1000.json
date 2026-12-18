@@ -293,5 +293,21 @@
   ],
   "answer": "7,005 is the smaller number.",
   "note": "The card's number list runs together in the lesson text; read with the key and guide."
+ },
+ "pre-2": {
+  "goal": "We find: the value of the 5 in 2,050.",
+  "steps": [
+   "Write 2,050 in a place value chart.",
+   "The 5 is in the tens place.",
+   "5 tens is 50.",
+   "So the 5 is worth 50."
+  ],
+  "why": "The 5 is in the tens place, so it is worth 5 tens.",
+  "say": [
+   "Find the 5.",
+   "It is in the tens.",
+   "It is worth 50."
+  ],
+  "answer": "The 5 in 2,050 is worth 50."
  }
 }

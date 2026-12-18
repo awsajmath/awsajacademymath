@@ -13,5 +13,21 @@
    "1 hour is 60 minutes."
   ],
   "answer": "1 hour = 60 minutes."
+ },
+ "warm-2": {
+  "goal": "We find: the perimeter of a 6 cm by 4 cm rectangle.",
+  "steps": [
+   "Opposite sides are equal: 6, 4, 6 and 4 cm.",
+   "Add the length and the width: 6 + 4 = 10.",
+   "Double it: 2 × 10 = 20.",
+   "So the perimeter is 20 cm."
+  ],
+  "why": "Perimeter is the distance all the way around; opposite sides of a rectangle are equal.",
+  "say": [
+   "Label every side.",
+   "Add each side once.",
+   "The perimeter is 20 cm."
+  ],
+  "answer": "The perimeter is 20 cm."
  }
 }

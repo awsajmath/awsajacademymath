@@ -14,5 +14,35 @@
    "10 and 4 is 14."
   ],
   "answer": "7 + 7 = 14."
+ },
+ "youdo-3": {
+  "goal": "We find: the perimeter of an 8 cm by 5 cm rectangle.",
+  "steps": [
+   "Opposite sides are equal: 8, 5, 8 and 5 cm.",
+   "8 + 5 = 13. 13 + 8 = 21. 21 + 5 = 26.",
+   "So the perimeter is 26 cm."
+  ],
+  "why": "Perimeter is the distance all the way around; opposite sides of a rectangle are equal.",
+  "say": [
+   "Label every side.",
+   "Add each side once.",
+   "The perimeter is 26 cm."
+  ],
+  "answer": "The perimeter is 26 cm."
+ },
+ "youdo-2": {
+  "goal": "We find: 7 + 3 + 7 + 3, the perimeter.",
+  "steps": [
+   "Opposite sides are equal: 7, 3, 7 and 3.",
+   "7 + 3 = 10. 10 + 7 = 17. 17 + 3 = 20.",
+   "So the perimeter is 20."
+  ],
+  "why": "Perimeter is the distance all the way around; opposite sides of a rectangle are equal.",
+  "say": [
+   "Label every side.",
+   "Add each side once.",
+   "The perimeter is 20."
+  ],
+  "answer": "The perimeter is 20."
  }
 }

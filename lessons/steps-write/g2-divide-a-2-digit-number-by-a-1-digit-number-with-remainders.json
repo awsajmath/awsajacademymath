@@ -13,5 +13,38 @@
    "Half of 16 is 8."
   ],
   "answer": "Half of 16 = 8."
+ },
+ "exit-0": {
+  "goal": "We find: 26 ÷ 4.",
+  "steps": [
+   "Count in fours: 4, 8, 12 ... 24. That is 6 fours.",
+   "26 − 24 = 2 left over.",
+   "So 26 ÷ 4 = 6 r 2."
+  ],
+  "why": "Make as many groups of 4 as you can; what is left is the remainder.",
+  "say": [
+   "Count in fours.",
+   "Stop before you pass 26.",
+   "The rest is the remainder.",
+   "26 ÷ 4 = 6 r 2."
+  ],
+  "answer": "26 ÷ 4 = 6 r 2.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "youdo-3": {
+  "goal": "We find: 26 ÷ 5.",
+  "steps": [
+   "Count in fives: 5, 10, 15 ... 25. That is 5 fives.",
+   "26 − 25 = 1 left over.",
+   "So 26 ÷ 5 = 5 r 1."
+  ],
+  "why": "Make as many groups of 5 as you can; what is left is the remainder.",
+  "say": [
+   "Count in fives.",
+   "Stop before you pass 26.",
+   "The rest is the remainder.",
+   "26 ÷ 5 = 5 r 1."
+  ],
+  "answer": "26 ÷ 5 = 5 r 1."
  }
 }

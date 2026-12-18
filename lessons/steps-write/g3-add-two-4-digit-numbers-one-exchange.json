@@ -14,5 +14,21 @@
    "It is QR 1 and 80 dh."
   ],
   "answer": "The total is QR 1 and 80 dh."
+ },
+ "warm-3": {
+  "goal": "We find: the value of the 6 in 682.",
+  "steps": [
+   "Write 682 in a place value chart.",
+   "The 6 is in the hundreds place.",
+   "6 hundreds is 600.",
+   "So the 6 is worth 600."
+  ],
+  "why": "The 6 is in the hundreds place, so it is worth 6 hundreds.",
+  "say": [
+   "Find the 6.",
+   "It is in the hundreds.",
+   "It is worth 600."
+  ],
+  "answer": "The 6 in 682 is worth 600."
  }
 }

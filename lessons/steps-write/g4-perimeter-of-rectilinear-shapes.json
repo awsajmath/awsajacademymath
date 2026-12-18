@@ -1,0 +1,52 @@
+{
+ "pre-0": {
+  "goal": "We find: the perimeter of a 6 cm by 4 cm rectangle.",
+  "steps": [
+   "Opposite sides are equal: 6, 4, 6 and 4 cm.",
+   "Add the length and the width: 6 + 4 = 10.",
+   "Double it: 2 × 10 = 20.",
+   "So the perimeter is 20 cm."
+  ],
+  "why": "Perimeter is the distance all the way around; opposite sides of a rectangle are equal.",
+  "say": [
+   "Label every side.",
+   "Add each side once.",
+   "The perimeter is 20 cm."
+  ],
+  "answer": "The perimeter is 20 cm."
+ },
+ "exit-0": {
+  "goal": "We find: the perimeter of the shape.",
+  "steps": [
+   "Touch each side once: 4, 3, 7, 5, 3 and 8 cm.",
+   "4 + 3 = 7. 7 + 7 = 14. 14 + 5 = 19.",
+   "19 + 3 = 22. 22 + 8 = 30.",
+   "So the perimeter is 30 cm."
+  ],
+  "why": "Perimeter is the distance all the way around, so add every side once.",
+  "say": [
+   "Label every side.",
+   "Add each side once.",
+   "The perimeter is 30 cm."
+  ],
+  "answer": "The perimeter is 30 cm.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "youdo-1": {
+  "goal": "We find: the perimeter of the shape.",
+  "steps": [
+   "Touch each side once: 6, 3, 3, 2, 4 and 6 m.",
+   "6 + 3 = 9. 9 + 3 = 12. 12 + 2 = 14.",
+   "14 + 4 = 18. 18 + 6 = 24.",
+   "So the perimeter is 24 m."
+  ],
+  "why": "Perimeter is the distance all the way around, so add every side once.",
+  "say": [
+   "Label every side.",
+   "Add each side once.",
+   "The perimeter is 24 m."
+  ],
+  "answer": "The perimeter is 24 m.",
+  "note": "The side lengths are only in the card's picture; they are taken from the guide and key."
+ }
+}

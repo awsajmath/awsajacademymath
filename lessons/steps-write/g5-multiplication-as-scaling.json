@@ -1,0 +1,18 @@
+{
+ "warm-3": {
+  "goal": "We find: the area of the rectangle.",
+  "steps": [
+   "8 cm along the top, 3 cm down the side.",
+   "That is 3 rows of 8 square cm.",
+   "8 × 3 = 24.",
+   "So the area is 24 cm²."
+  ],
+  "why": "Each row has 8 squares and there are 3 rows, so multiply.",
+  "say": [
+   "Length times width.",
+   "8 × 3 = 24.",
+   "Say the square units."
+  ],
+  "answer": "The area is 24 cm²."
+ }
+}

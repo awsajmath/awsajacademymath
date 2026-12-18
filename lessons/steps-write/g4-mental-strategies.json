@@ -45,5 +45,38 @@
    "1 km = 1,000 m."
   ],
   "answer": "1 km = 1,000 m."
+ },
+ "warm-1": {
+  "goal": "We find: the value of the 7 in 47,215.",
+  "steps": [
+   "Write 47,215 in a place value chart.",
+   "The 7 is in the thousands place.",
+   "7 thousands is 7,000.",
+   "So the 7 is worth 7,000."
+  ],
+  "why": "The 7 is in the thousands place, so it is worth 7 thousands.",
+  "say": [
+   "Find the 7.",
+   "It is in the thousands.",
+   "It is worth 7,000."
+  ],
+  "answer": "The 7 in 47,215 is worth 7,000."
+ },
+ "warm-3": {
+  "goal": "We find: the area of the rectangle.",
+  "steps": [
+   "Count the squares in the top row: 6.",
+   "Count the rows: 3. Every row has 6 squares.",
+   "3 × 6 = 18.",
+   "So the area is 18 squares."
+  ],
+  "why": "Every row has the same number of squares, so rows × squares in a row gives the area.",
+  "say": [
+   "Count one row.",
+   "Count the rows.",
+   "Multiply."
+  ],
+  "answer": "The area is 18 squares.",
+  "note": "The squares are only in the card's picture; the counts are taken from the guide and key."
  }
 }

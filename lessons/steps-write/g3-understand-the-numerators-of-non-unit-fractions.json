@@ -341,5 +341,21 @@
    "It is 75 dirhams."
   ],
   "answer": "The total is 75 dirhams."
+ },
+ "warm-2": {
+  "goal": "We find: the value of the 3 in 836.",
+  "steps": [
+   "Write 836 in a place value chart.",
+   "The 3 is in the tens place.",
+   "3 tens is 30.",
+   "So the 3 is worth 30."
+  ],
+  "why": "The 3 is in the tens place, so it is worth 3 tens.",
+  "say": [
+   "Find the 3.",
+   "It is in the tens.",
+   "It is worth 30."
+  ],
+  "answer": "The 3 in 836 is worth 30."
  }
 }

@@ -1,0 +1,85 @@
+{
+ "pre-2": {
+  "goal": "We find: the number for 7 tenths.",
+  "steps": [
+   "Write each count in its place in a place value chart.",
+   "Ones: 0.",
+   "Tenths: 7.",
+   "So the number is 0.7: the point goes after the ones."
+  ],
+  "why": "Each digit sits in its own place; a 0 holds the empty ones.",
+  "say": [
+   "Ones, then the point.",
+   "Write 0 in an empty place.",
+   "The number is 0.7."
+  ],
+  "answer": "The number is 0.7."
+ },
+ "ido-1": {
+  "goal": "We find: the number shown on the place value chart.",
+  "steps": [
+   "Write each count in its place in a place value chart.",
+   "Ones: 4.",
+   "Tenths: 0. Hundredths: 6.",
+   "So the number is 4.06: the point goes after the ones."
+  ],
+  "why": "Each digit sits in its own place; a 0 holds the empty tenths.",
+  "say": [
+   "Ones, then the point.",
+   "Write 0 in an empty place.",
+   "The number is 4.06."
+  ],
+  "answer": "The number is 4.06.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-0": {
+  "goal": "We find: the number shown on the place value chart.",
+  "steps": [
+   "Write each count in its place in a place value chart.",
+   "Ones: 0.",
+   "Tenths: 2. Hundredths: 3.",
+   "So the number is 0.23: the point goes after the ones."
+  ],
+  "why": "Each digit sits in its own place; a 0 holds the empty ones.",
+  "say": [
+   "Ones, then the point.",
+   "Write 0 in an empty place.",
+   "The number is 0.23."
+  ],
+  "answer": "The number is 0.23.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "exit-0": {
+  "goal": "We find: the number for 0 ones, 5 tenths, 6 hundredths.",
+  "steps": [
+   "Write each count in its place in a place value chart.",
+   "Ones: 0.",
+   "Tenths: 5. Hundredths: 6.",
+   "So the number is 0.56: the point goes after the ones."
+  ],
+  "why": "Each digit sits in its own place; a 0 holds the empty ones.",
+  "say": [
+   "Ones, then the point.",
+   "Write 0 in an empty place.",
+   "The number is 0.56."
+  ],
+  "answer": "The number is 0.56.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: the value of the 7 in 3.07.",
+  "steps": [
+   "Write 3.07 in a place value chart.",
+   "The 7 is in the hundredths place.",
+   "So the 7 is worth 7 hundredths, 0.07."
+  ],
+  "why": "A digit is worth its place.",
+  "say": [
+   "Find the 7.",
+   "Name its place.",
+   "It is worth 0.07."
+  ],
+  "answer": "The 7 in 3.07 is worth 0.07 (7 hundredths).",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ }
+}

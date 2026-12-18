@@ -12,5 +12,21 @@
    "B, the melon, is heavier."
   ],
   "answer": "B, the melon, is heavier."
+ },
+ "warm-2": {
+  "goal": "We find: the perimeter of a 6 cm by 2 cm rectangle.",
+  "steps": [
+   "Opposite sides are equal: 6, 2, 6 and 2 cm.",
+   "Add the length and the width: 6 + 2 = 8.",
+   "Double it: 2 × 8 = 16.",
+   "So the perimeter is 16 cm."
+  ],
+  "why": "Perimeter is the distance all the way around; opposite sides of a rectangle are equal.",
+  "say": [
+   "Label every side.",
+   "Add each side once.",
+   "The perimeter is 16 cm."
+  ],
+  "answer": "The perimeter is 16 cm."
  }
 }

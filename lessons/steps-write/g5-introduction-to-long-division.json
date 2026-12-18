@@ -1,0 +1,50 @@
+{
+ "pre-2": {
+  "goal": "We find: 846 ÷ 3.",
+  "steps": [
+   "Hundreds: 8 ÷ 3 = 2 r 2. Exchange 2 hundreds for 20 tens.",
+   "Tens: 24 ÷ 3 = 8.",
+   "Ones: 6 ÷ 3 = 2.",
+   "So 846 ÷ 3 = 282."
+  ],
+  "why": "Share one place at a time from the left; any left over is exchanged for 10 of the next place.",
+  "say": [
+   "Start at the left.",
+   "Exchange what is left over.",
+   "Write each answer on top."
+  ],
+  "answer": "846 ÷ 3 = 282."
+ },
+ "warm-1": {
+  "goal": "We find: 848 ÷ 4.",
+  "steps": [
+   "Hundreds: 8 ÷ 4 = 2.",
+   "Tens: 4 ÷ 4 = 1.",
+   "Ones: 8 ÷ 4 = 2.",
+   "So 848 ÷ 4 = 212."
+  ],
+  "why": "Share one place at a time from the left; any left over is exchanged for 10 of the next place.",
+  "say": [
+   "Start at the left.",
+   "Exchange what is left over.",
+   "Write each answer on top."
+  ],
+  "answer": "848 ÷ 4 = 212."
+ },
+ "warm-3": {
+  "goal": "We find: the area of the rectangle.",
+  "steps": [
+   "9 cm along the top, 6 cm down the side.",
+   "That is 6 rows of 9 square cm.",
+   "9 × 6 = 54.",
+   "So the area is 54 cm²."
+  ],
+  "why": "Each row has 9 squares and there are 6 rows, so multiply.",
+  "say": [
+   "Length times width.",
+   "9 × 6 = 54.",
+   "Say the square units."
+  ],
+  "answer": "The area is 54 cm²."
+ }
+}

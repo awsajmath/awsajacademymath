@@ -14,5 +14,21 @@
    "10 ones make 1 ten."
   ],
   "answer": "10 ones = 1 ten."
+ },
+ "warm-1": {
+  "goal": "We find: the value of the 4 in 3,460,821.",
+  "steps": [
+   "Write 3,460,821 in a place value chart.",
+   "The 4 is in the hundred thousands place.",
+   "4 hundred thousands is 400,000.",
+   "So the 4 is worth 400,000."
+  ],
+  "why": "The 4 is in the hundred thousands place, so it is worth 4 hundred thousands.",
+  "say": [
+   "Find the 4.",
+   "It is in the hundred thousands.",
+   "It is worth 400,000."
+  ],
+  "answer": "The 4 in 3,460,821 is worth 400,000."
  }
 }

@@ -12,5 +12,86 @@
    "47 hundredths is 0.47."
   ],
   "answer": "47 hundredths = 0.47."
+ },
+ "pre-2": {
+  "goal": "We find: the value of the 4 in 0.34.",
+  "steps": [
+   "Write 0.34 in a place value chart.",
+   "The 4 is in the hundredths place.",
+   "So the 4 is worth 4 hundredths, 0.04."
+  ],
+  "why": "A digit is worth its place.",
+  "say": [
+   "Find the 4.",
+   "Name its place.",
+   "It is worth 0.04."
+  ],
+  "answer": "The 4 in 0.34 is worth 0.04 (4 hundredths)."
+ },
+ "ido-0": {
+  "goal": "We find: the number shown on the place value chart.",
+  "steps": [
+   "Write each count in its place in a place value chart.",
+   "Ones: 0.",
+   "Tenths: 4. Hundredths: 3. Thousandths: 4.",
+   "So the number is 0.434: the point goes after the ones."
+  ],
+  "why": "Each digit sits in its own place; a 0 holds the empty ones.",
+  "say": [
+   "Ones, then the point.",
+   "Write 0 in an empty place.",
+   "The number is 0.434."
+  ],
+  "answer": "The number is 0.434.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-0": {
+  "goal": "We find: 0.137 in parts by place.",
+  "steps": [
+   "Write 0.137 in a place value chart.",
+   "1 tenth 3 hundredths 7 thousandths: 0.1, 0.03, 0.007.",
+   "So 0.137 = 0.1 + 0.03 + 0.007."
+  ],
+  "why": "Each digit is worth its place, so the parts add up to 0.137.",
+  "say": [
+   "Find each digit.",
+   "Say what it is worth.",
+   "Add the parts to check."
+  ],
+  "answer": "The missing parts are 0.03 and 0.007."
+ },
+ "youdo-0": {
+  "goal": "We find: the number shown on the place value chart.",
+  "steps": [
+   "Write each count in its place in a place value chart.",
+   "Ones: 0.",
+   "Tenths: 2. Hundredths: 1. Thousandths: 6.",
+   "So the number is 0.216: the point goes after the ones."
+  ],
+  "why": "Each digit sits in its own place; a 0 holds the empty ones.",
+  "say": [
+   "Ones, then the point.",
+   "Write 0 in an empty place.",
+   "The number is 0.216."
+  ],
+  "answer": "The number is 0.216.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "exit-1": {
+  "goal": "We find: the number for 2 ones, 4 tenths, 2 thousandths.",
+  "steps": [
+   "Write each count in its place in a place value chart.",
+   "Ones: 2.",
+   "Tenths: 4. Hundredths: 0. Thousandths: 2.",
+   "So the number is 2.402: the point goes after the ones."
+  ],
+  "why": "Each digit sits in its own place; a 0 holds the empty hundredths.",
+  "say": [
+   "Ones, then the point.",
+   "Write 0 in an empty place.",
+   "The number is 2.402."
+  ],
+  "answer": "The number is 2.402.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
  }
 }

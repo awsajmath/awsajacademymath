@@ -1,0 +1,19 @@
+{
+ "warm-1": {
+  "goal": "We find: 4,236 ÷ 6.",
+  "steps": [
+   "Thousands: 4 ÷ 6 = 0 r 4. Exchange 4 thousands for 40 hundreds.",
+   "Hundreds: 42 ÷ 6 = 7.",
+   "Tens: 3 ÷ 6 = 0 r 3. Exchange 3 tens for 30 ones.",
+   "Ones: 36 ÷ 6 = 6.",
+   "So 4,236 ÷ 6 = 706."
+  ],
+  "why": "Share one place at a time from the left; any left over is exchanged for 10 of the next place.",
+  "say": [
+   "Start at the left.",
+   "Exchange what is left over.",
+   "Write each answer on top."
+  ],
+  "answer": "4,236 ÷ 6 = 706."
+ }
+}

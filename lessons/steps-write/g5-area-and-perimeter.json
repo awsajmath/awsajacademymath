@@ -13,5 +13,37 @@
    "3 feet = 36 inches."
   ],
   "answer": "3 feet = 36 inches."
+ },
+ "pre-1": {
+  "goal": "We find: the perimeter of a 5 cm by 4 cm rectangle.",
+  "steps": [
+   "Opposite sides are equal: 5, 4, 5 and 4 cm.",
+   "Add the length and the width: 5 + 4 = 9.",
+   "Double it: 2 × 9 = 18.",
+   "So the perimeter is 18 cm."
+  ],
+  "why": "Perimeter is the distance all the way around; opposite sides of a rectangle are equal.",
+  "say": [
+   "Label every side.",
+   "Add each side once.",
+   "The perimeter is 18 cm."
+  ],
+  "answer": "The perimeter is 18 cm."
+ },
+ "pre-0": {
+  "goal": "We find: the area of the rectangle.",
+  "steps": [
+   "5 cm along the top, 4 cm down the side.",
+   "That is 4 rows of 5 square cm.",
+   "5 × 4 = 20.",
+   "So the area is 20 square cm."
+  ],
+  "why": "Each row has 5 squares and there are 4 rows, so multiply.",
+  "say": [
+   "Length times width.",
+   "5 × 4 = 20.",
+   "Say the square units."
+  ],
+  "answer": "The area is 20 square cm."
  }
 }

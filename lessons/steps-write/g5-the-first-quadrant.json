@@ -1,0 +1,17 @@
+{
+ "warm-3": {
+  "goal": "We find: the value of the 6 in 3.164.",
+  "steps": [
+   "Write 3.164 in a place value chart.",
+   "The 6 is in the hundredths place.",
+   "So the 6 is worth 6 hundredths, 0.06."
+  ],
+  "why": "A digit is worth its place.",
+  "say": [
+   "Find the 6.",
+   "Name its place.",
+   "It is worth 0.06."
+  ],
+  "answer": "The 6 in 3.164 is worth 0.06 (6 hundredths)."
+ }
+}

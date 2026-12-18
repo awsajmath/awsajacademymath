@@ -75,5 +75,117 @@
    "30 mm = 3 cm."
   ],
   "answer": "30 mm = 3 cm."
+ },
+ "ido-0": {
+  "goal": "We find: the perimeter of a 7 cm by 3 cm rectangle.",
+  "steps": [
+   "Opposite sides are equal: 7, 3, 7 and 3 cm.",
+   "7 + 3 = 10. 10 + 7 = 17. 17 + 3 = 20.",
+   "So the perimeter is 20 cm."
+  ],
+  "why": "Perimeter is the distance all the way around; opposite sides of a rectangle are equal.",
+  "say": [
+   "Label every side.",
+   "Add each side once.",
+   "The perimeter is 20 cm."
+  ],
+  "answer": "The perimeter is 20 cm."
+ },
+ "ido-2": {
+  "goal": "We find: the perimeter of the shape.",
+  "steps": [
+   "Touch each side once: 2, 3, 4, 2, 6 and 5 cm.",
+   "2 + 3 = 5. 5 + 4 = 9. 9 + 2 = 11.",
+   "11 + 6 = 17. 17 + 5 = 22.",
+   "So the perimeter is 22 cm."
+  ],
+  "why": "Perimeter is the distance all the way around, so add every side once.",
+  "say": [
+   "Label every side.",
+   "Add each side once.",
+   "The perimeter is 22 cm."
+  ],
+  "answer": "The perimeter is 22 cm.",
+  "note": "The side lengths are only in the card's picture; they are taken from the guide and key."
+ },
+ "wedo-0": {
+  "goal": "We find: the perimeter of the rectangle.",
+  "steps": [
+   "Opposite sides are equal: 6, 2, 6 and 2 cm.",
+   "6 + 2 = 8. 8 + 6 = 14. 14 + 2 = 16.",
+   "So the perimeter is 16 cm."
+  ],
+  "why": "Perimeter is the distance all the way around; opposite sides of a rectangle are equal.",
+  "say": [
+   "Label every side.",
+   "Add each side once.",
+   "The perimeter is 16 cm."
+  ],
+  "answer": "The perimeter is 16 cm.",
+  "note": "The side lengths are only in the card's picture; they are taken from the guide and key."
+ },
+ "youdo-0": {
+  "goal": "We find: the perimeter of the rectangle.",
+  "steps": [
+   "Opposite sides are equal: 5, 3, 5 and 3 cm.",
+   "5 + 3 = 8. 8 + 5 = 13. 13 + 3 = 16.",
+   "So the perimeter is 16 cm."
+  ],
+  "why": "Perimeter is the distance all the way around; opposite sides of a rectangle are equal.",
+  "say": [
+   "Label every side.",
+   "Add each side once.",
+   "The perimeter is 16 cm."
+  ],
+  "answer": "The perimeter is 16 cm.",
+  "note": "The side lengths are only in the card's picture; they are taken from the guide and key."
+ },
+ "youdo-1": {
+  "goal": "We find: 4 + 9 + 4 + 9, the perimeter.",
+  "steps": [
+   "Opposite sides are equal: 4, 9, 4 and 9.",
+   "4 + 9 = 13. 13 + 4 = 17. 17 + 9 = 26.",
+   "So the perimeter is 26."
+  ],
+  "why": "Perimeter is the distance all the way around; opposite sides of a rectangle are equal.",
+  "say": [
+   "Label every side.",
+   "Add each side once.",
+   "The perimeter is 26."
+  ],
+  "answer": "The perimeter is 26."
+ },
+ "youdo-3": {
+  "goal": "We find: the perimeter of the shape.",
+  "steps": [
+   "Touch each side once: 3, 3, 4, 2, 7 and 5 cm.",
+   "3 + 3 = 6. 6 + 4 = 10. 10 + 2 = 12.",
+   "12 + 7 = 19. 19 + 5 = 24.",
+   "So the perimeter is 24 cm."
+  ],
+  "why": "Perimeter is the distance all the way around, so add every side once.",
+  "say": [
+   "Label every side.",
+   "Add each side once.",
+   "The perimeter is 24 cm."
+  ],
+  "answer": "The perimeter is 24 cm.",
+  "note": "The side lengths are only in the card's picture; they are taken from the guide and key."
+ },
+ "exit-0": {
+  "goal": "We find: the perimeter of a 7 cm by 4 cm rectangle.",
+  "steps": [
+   "Opposite sides are equal: 7, 4, 7 and 4 cm.",
+   "7 + 4 = 11. 11 + 7 = 18. 18 + 4 = 22.",
+   "So the perimeter is 22 cm."
+  ],
+  "why": "Perimeter is the distance all the way around; opposite sides of a rectangle are equal.",
+  "say": [
+   "Label every side.",
+   "Add each side once.",
+   "The perimeter is 22 cm."
+  ],
+  "answer": "The perimeter is 22 cm.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
  }
 }

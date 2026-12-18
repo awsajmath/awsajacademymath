@@ -1,0 +1,84 @@
+{
+ "ido-0": {
+  "goal": "We find: the area of the shape.",
+  "steps": [
+   "Count the squares row by row. Put a dot on each one as you count.",
+   "Count every square once: 7 squares.",
+   "So the area is 7 square units."
+  ],
+  "why": "Area is the number of squares that cover the shape; count each one once.",
+  "say": [
+   "Dot each square.",
+   "Count each one once.",
+   "The area is 7 square units."
+  ],
+  "answer": "The area is 7 square units.",
+  "note": "The squares are only in the card's picture; the counts are taken from the guide and key."
+ },
+ "wedo-0": {
+  "goal": "We find: the area of the rectangle.",
+  "steps": [
+   "Count the squares in the top row: 5.",
+   "Count the rows: 3. Every row has 5 squares.",
+   "3 × 5 = 15.",
+   "So the area is 15 square units."
+  ],
+  "why": "Every row has the same number of squares, so rows × squares in a row gives the area.",
+  "say": [
+   "Count one row.",
+   "Count the rows.",
+   "Multiply."
+  ],
+  "answer": "The area is 15 square units.",
+  "note": "The squares are only in the card's picture; the counts are taken from the guide and key."
+ },
+ "youdo-0": {
+  "goal": "We find: the area of the shape.",
+  "steps": [
+   "Count the squares row by row. Put a dot on each one as you count.",
+   "Count every square once: 9 squares.",
+   "So the area is 9 square units."
+  ],
+  "why": "Area is the number of squares that cover the shape; count each one once.",
+  "say": [
+   "Dot each square.",
+   "Count each one once.",
+   "The area is 9 square units."
+  ],
+  "answer": "The area is 9 square units.",
+  "note": "The squares are only in the card's picture; the counts are taken from the guide and key."
+ },
+ "youdo-1": {
+  "goal": "We find: the area of the rectangle.",
+  "steps": [
+   "Count the squares in the top row: 6.",
+   "Count the rows: 2. Every row has 6 squares.",
+   "2 × 6 = 12.",
+   "So the area is 12 square units."
+  ],
+  "why": "Every row has the same number of squares, so rows × squares in a row gives the area.",
+  "say": [
+   "Count one row.",
+   "Count the rows.",
+   "Multiply."
+  ],
+  "answer": "The area is 12 square units.",
+  "note": "The squares are only in the card's picture; the counts are taken from the guide and key."
+ },
+ "exit-0": {
+  "goal": "We find: the area of the shape.",
+  "steps": [
+   "Count the squares row by row. Put a dot on each one as you count.",
+   "Row by row: 3 + 4 + 1 = 8.",
+   "So the area is 8 square units."
+  ],
+  "why": "Area is the number of squares that cover the shape; count each one once.",
+  "say": [
+   "Dot each square.",
+   "Count each one once.",
+   "The area is 8 square units."
+  ],
+  "answer": "The area is 8 square units.",
+  "note": "The Exit key is empty and the squares are only in the card's picture; the answer is worked out from the guide."
+ }
+}

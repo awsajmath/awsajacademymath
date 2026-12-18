@@ -14,5 +14,21 @@
    "2 fifths of 30 is 12."
   ],
   "answer": "2 fifths of 30 is 12."
+ },
+ "warm-1": {
+  "goal": "We find: the perimeter of an 8 cm by 5 cm rectangle.",
+  "steps": [
+   "Opposite sides are equal: 8, 5, 8 and 5 cm.",
+   "Add the length and the width: 8 + 5 = 13.",
+   "Double it: 2 × 13 = 26.",
+   "So the perimeter is 26 cm."
+  ],
+  "why": "Perimeter is the distance all the way around; opposite sides of a rectangle are equal.",
+  "say": [
+   "Label every side.",
+   "Add each side once.",
+   "The perimeter is 26 cm."
+  ],
+  "answer": "The perimeter is 26 cm."
  }
 }

@@ -14,5 +14,21 @@
    "It is 120 minutes."
   ],
   "answer": "2 hours = 120 minutes."
+ },
+ "warm-2": {
+  "goal": "We find: the area of the rectangle.",
+  "steps": [
+   "5 cm along the top, 3 cm down the side.",
+   "That is 3 rows of 5 square cm.",
+   "5 × 3 = 15.",
+   "So the area is 15 square cm."
+  ],
+  "why": "Each row has 5 squares and there are 3 rows, so multiply.",
+  "say": [
+   "Length times width.",
+   "5 × 3 = 15.",
+   "Say the square units."
+  ],
+  "answer": "The area is 15 square cm."
  }
 }

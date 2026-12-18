@@ -86,5 +86,195 @@
    "5,000, 6,000."
   ],
   "answer": "The missing numbers are 4,000 and 5,000."
+ },
+ "exit-1": {
+  "goal": "We find: how many hundreds are in 7,000.",
+  "steps": [
+   "Each thousand is 10 hundreds.",
+   "7 thousands is 7 groups of 10 hundreds.",
+   "So there are 70 hundreds in 7,000."
+  ],
+  "why": "10 hundreds make 1 thousand.",
+  "say": [
+   "1 thousand is 10 hundreds.",
+   "7 thousands is 70 hundreds.",
+   "Write 70."
+  ],
+  "answer": "There are 70 hundreds in 7,000.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: how many candies are in the jars of 1,000.",
+  "steps": [
+   "Each jar is 1,000.",
+   "Count in 1,000s: 1,000, 2,000 ... 7,000.",
+   "So there are 7,000 candies: seven thousand."
+  ],
+  "why": "7 jars of 1,000 is 7 thousands.",
+  "say": [
+   "Each jar is 1,000.",
+   "Count in thousands.",
+   "Seven thousand."
+  ],
+  "answer": "7,000 candies · seven thousand",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "ido-1": {
+  "goal": "We find: the number shown by the 1,000 cubes and the next multiple of 1,000.",
+  "steps": [
+   "Each cube is 1,000.",
+   "Count: 1,000 ... 5,000. That is five thousand.",
+   "So one more thousand is 6,000."
+  ],
+  "why": "Counting in 1,000s adds 1 to the thousands digit.",
+  "say": [
+   "Count in thousands.",
+   "5,000 is five thousand.",
+   "Next is 6,000."
+  ],
+  "answer": "5,000 = five thousand · next is 6,000",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "ido-2": {
+  "goal": "We find: how many hundreds there are and how many thousands that makes.",
+  "steps": [
+   "Count the 100 counters: 100, 200 ... 1,000.",
+   "There are 10 hundreds.",
+   "So 10 hundreds = 1 thousand."
+  ],
+  "why": "10 hundreds make 1 thousand.",
+  "say": [
+   "Count in hundreds.",
+   "10 hundreds is 1,000.",
+   "1 thousand."
+  ],
+  "answer": "10 hundreds · 10 hundreds = 1 thousand",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-2": {
+  "goal": "We find: how many hundreds there are and how many thousands.",
+  "steps": [
+   "1 frame is 10 hundreds.",
+   "Count the frames in 10s: 10, 20, 30, 40.",
+   "So 40 hundreds = 4 thousands."
+  ],
+  "why": "Each 10 hundreds is 1 thousand.",
+  "say": [
+   "A frame is 10 hundreds.",
+   "Count 4 frames.",
+   "4 thousands."
+  ],
+  "answer": "40 hundreds = 4 thousands",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-3": {
+  "goal": "We decide: which pictures show 4,000?",
+  "steps": [
+   "A: 4 hundreds = 400.",
+   "B: 4 thousand cubes = 4,000.",
+   "C: 4 thousand counters = 4,000.",
+   "So circle B and C."
+  ],
+  "why": "Read the value on each piece, not just how many there are.",
+  "say": [
+   "Read each value.",
+   "A is 400.",
+   "Circle B and C."
+  ],
+  "answer": "B and C (A is only 400).",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-0": {
+  "goal": "We find: the number shown by the 1,000 cubes.",
+  "steps": [
+   "Each cube is 1,000.",
+   "Touch each cube: 1,000, 2,000, 3,000.",
+   "So the number is 3,000."
+  ],
+  "why": "3 cubes of 1,000 is 3 thousands.",
+  "say": [
+   "Each cube is 1,000.",
+   "Count in thousands.",
+   "3,000."
+  ],
+  "answer": "3,000",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-1": {
+  "goal": "We find: how many beads are in the jars of 1,000.",
+  "steps": [
+   "Each jar is 1,000.",
+   "Count the jars in thousands: 1,000 ... 6,000.",
+   "So there are 6,000 beads: six thousand."
+  ],
+  "why": "6 jars of 1,000 is 6 thousands.",
+  "say": [
+   "Each jar is 1,000.",
+   "Count in thousands.",
+   "Six thousand."
+  ],
+  "answer": "6,000 · six thousand",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-4": {
+  "goal": "We find: how many thousands are in 30 hundreds.",
+  "steps": [
+   "Each frame is 10 hundreds.",
+   "Count the frames: 3.",
+   "So 30 hundreds = 3 thousands: the number is 3,000."
+  ],
+  "why": "10 hundreds make 1 thousand.",
+  "say": [
+   "A frame is 10 hundreds.",
+   "3 frames.",
+   "3 thousands is 3,000."
+  ],
+  "answer": "3 thousands · 3,000",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-5": {
+  "goal": "We find: the hundreds in 6,000 and 8,000, and the number for 50 hundreds.",
+  "steps": [
+   "Each thousand is 10 hundreds.",
+   "6 thousands = 60 hundreds. 8 thousands = 80 hundreds.",
+   "So 50 hundreds = 5 thousands = 5,000."
+  ],
+  "why": "10 hundreds make 1 thousand.",
+  "say": [
+   "1 thousand is 10 hundreds.",
+   "60 and 80 hundreds.",
+   "50 hundreds is 5,000."
+  ],
+  "answer": "60 · 80 · 5,000"
+ },
+ "youdo-6": {
+  "goal": "We decide: are all of Reem’s numbers, counting in thousands from 0, even?",
+  "steps": [
+   "Count in thousands: 1,000, 2,000, 3,000.",
+   "Look at the ones digit of each: 0.",
+   "So every multiple of 1,000 ends in 0, and is even."
+  ],
+  "why": "A number that ends in 0 is even.",
+  "say": [
+   "Count in thousands.",
+   "Each ends in 0.",
+   "They are even."
+  ],
+  "answer": "Yes. Every multiple of 1,000 ends in 0, so it is even."
+ },
+ "youdo-7": {
+  "goal": "We find: the points for Dhiyab’s 9 stickers and for Amir, who has 4 fewer.",
+  "steps": [
+   "Dhiyab: 9 stickers = 9,000 points.",
+   "Amir: 9 − 4 = 5 stickers.",
+   "So Amir has 5 stickers = 5,000 points."
+  ],
+  "why": "Each sticker is 1,000, so count stickers in thousands.",
+  "say": [
+   "9 stickers is 9,000.",
+   "Amir has 5 stickers.",
+   "5,000 points."
+  ],
+  "answer": "9,000 points · 5,000 points"
  }
 }

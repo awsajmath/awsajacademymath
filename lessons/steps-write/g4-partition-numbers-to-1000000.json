@@ -1,0 +1,363 @@
+{
+ "exit-0": {
+  "goal": "We find: 438,390 in parts by place.",
+  "steps": [
+   "Write 438,390 in a place value chart.",
+   "4 hundred thousands is 400,000. 3 ten thousands is 30,000.",
+   "8 thousands is 8,000. 3 hundreds is 300.",
+   "9 tens is 90.",
+   "A 0 digit gets no part: ones.",
+   "So 438,390 = 400,000 + 30,000 + 8,000 + 300 + 90."
+  ],
+  "why": "Each digit is worth its place, so the parts add up to 438,390.",
+  "say": [
+   "Find each digit.",
+   "Say what it is worth.",
+   "Add the parts to check."
+  ],
+  "answer": "438,390 = 400,000 + 30,000 + 8,000 + 300 + 90.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: 70,000 + 500 + 9 = ?",
+  "steps": [
+   "70,000 is 7 ten thousands. 500 is 5 hundreds. 9 is 9 ones.",
+   "No thousands and tens: write 0 there.",
+   "So 70,000 + 500 + 9 = 70,509."
+  ],
+  "why": "Each part fills one place; 0 holds the thousands and tens.",
+  "say": [
+   "Each part fills one place.",
+   "Write 0 in an empty place.",
+   "70,509."
+  ],
+  "answer": "70,000 + 500 + 9 = 70,509.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: 21,067 in parts by place.",
+  "steps": [
+   "Write 21,067 in a place value chart.",
+   "2 ten thousands is 20,000. 1 thousand is 1,000.",
+   "6 tens is 60. 7 ones is 7.",
+   "A 0 digit gets no part: hundreds.",
+   "So 21,067 = 20,000 + 1,000 + 60 + 7."
+  ],
+  "why": "Each digit is worth its place, so the parts add up to 21,067.",
+  "say": [
+   "Find each digit.",
+   "Say what it is worth.",
+   "Add the parts to check."
+  ],
+  "answer": "21,067 = 20,000 + 1,000 + 60 + 7."
+ },
+ "ido-1": {
+  "goal": "We find: the parts of 204,539.",
+  "steps": [
+   "Hundred thousands: 200,000. Ten thousands: 0, skip.",
+   "Thousands: 4,000. Hundreds: 500.",
+   "Tens: 30. Ones: 9.",
+   "So 204,539 = 200,000 + 4,000 + 500 + 30 + 9."
+  ],
+  "why": "A 0 digit gets no part.",
+  "say": [
+   "Find each digit.",
+   "Skip the 0.",
+   "Add the parts to check."
+  ],
+  "answer": "200,000, 4,000, 500, 30, 9",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "ido-2": {
+  "goal": "We find: the missing part of 4,326 = 3,000 + ? + 20 + 6",
+  "steps": [
+   "4,326 = 4,000 + 300 + 20 + 6.",
+   "Exchange 1 thousand for 10 hundreds: 3,000 is left.",
+   "3 hundreds and 10 more hundreds make 13 hundreds: 1,300.",
+   "So 4,326 = 3,000 + 1,300 + 20 + 6."
+  ],
+  "why": "1 thousand is 10 hundreds, so the number is still 4,326.",
+  "say": [
+   "1 thousand is 10 hundreds.",
+   "13 hundreds is 1,300.",
+   "Check: still 4,326."
+  ],
+  "answer": "1,300"
+ },
+ "pre-0": {
+  "goal": "We find: the value of the 3 in 231,465.",
+  "steps": [
+   "Write 231,465 in a place value chart.",
+   "The 3 is in the ten thousands place.",
+   "3 ten thousands is 30,000.",
+   "So the 3 is worth 30,000."
+  ],
+  "why": "The 3 is in the ten thousands place, so it is worth 3 ten thousands.",
+  "say": [
+   "Find the 3.",
+   "It is in the ten thousands.",
+   "It is worth 30,000."
+  ],
+  "answer": "The 3 in 231,465 is worth 30,000."
+ },
+ "pre-1": {
+  "goal": "We find: 700 + 80 + 9 = ?",
+  "steps": [
+   "Write each part in its place in a place value chart.",
+   "700 is 7 hundreds. 80 is 8 tens. 9 is 9 ones.",
+   "So 700 + 80 + 9 = 789."
+  ],
+  "why": "Each part fills one place.",
+  "say": [
+   "Each part fills one place.",
+   "Read the digits in order.",
+   "789."
+  ],
+  "answer": "700 + 80 + 9 = 789."
+ },
+ "wedo-0": {
+  "goal": "We find: the missing parts of 37,254.",
+  "steps": [
+   "Write 37,254 in a place value chart.",
+   "The 5 is in the tens: 5 tens is 50.",
+   "The 4 is in the ones: 4 ones is 4.",
+   "So 37,254 = 30,000 + 7,000 + 200 + 50 + 4."
+  ],
+  "why": "Each digit is worth its place: 5 tens, 4 ones.",
+  "say": [
+   "Find each digit.",
+   "Say its place.",
+   "Write what it is worth."
+  ],
+  "answer": "The missing parts are 50 and 4."
+ },
+ "wedo-1": {
+  "goal": "We find: 134,923 in parts by place.",
+  "steps": [
+   "Write 134,923 in a place value chart.",
+   "1 hundred thousand is 100,000. 3 ten thousands is 30,000.",
+   "4 thousands is 4,000. 9 hundreds is 900.",
+   "2 tens is 20. 3 ones is 3.",
+   "So 134,923 = 100,000 + 30,000 + 4,000 + 900 + 20 + 3."
+  ],
+  "why": "Each digit is worth its place, so the parts add up to 134,923.",
+  "say": [
+   "Find each digit.",
+   "Say what it is worth.",
+   "Add the parts to check."
+  ],
+  "answer": "134,923 = 100,000 + 30,000 + 4,000 + 900 + 20 + 3."
+ },
+ "wedo-2": {
+  "goal": "We find: 134,923 in words.",
+  "steps": [
+   "Split 134,923 at the comma: 134 and 923.",
+   "134 is one hundred thirty-four: say thousand.",
+   "923 is nine hundred twenty-three.",
+   "So 134,923 is one hundred thirty-four thousand, nine hundred twenty-three."
+  ],
+  "why": "Read each group of 3, then say its name.",
+  "say": [
+   "Split at the comma.",
+   "Read each group.",
+   "Say thousand."
+  ],
+  "answer": "one hundred thirty-four thousand, nine hundred twenty-three"
+ },
+ "wedo-3": {
+  "goal": "We find: 80,000 + 2,000 + 100 + 60 + 3 = ?",
+  "steps": [
+   "80,000 is 8 ten thousands. 2,000 is 2 thousands.",
+   "100 is 1 hundred. 60 is 6 tens.",
+   "3 is 3 ones.",
+   "So 80,000 + 2,000 + 100 + 60 + 3 = 82,163."
+  ],
+  "why": "Each part fills one place.",
+  "say": [
+   "Each part fills one place.",
+   "Read the digits in order.",
+   "82,163."
+  ],
+  "answer": "80,000 + 2,000 + 100 + 60 + 3 = 82,163."
+ },
+ "wedo-4": {
+  "goal": "We decide: is 45,627 = 40 + 50,000 + 600 + 2 + 7,000?",
+  "steps": [
+   "45,627: the 4 is 40,000 and the 5 is 5,000.",
+   "The 6 is 600, the 2 is 20, the 7 is 7.",
+   "Aisha has 40, 50,000, 2 and 7,000.",
+   "So circle False: 45,627 = 40,000 + 5,000 + 600 + 20 + 7."
+  ],
+  "why": "Each part must match the place of its digit.",
+  "say": [
+   "Find each column.",
+   "Aisha mixed them up.",
+   "Circle False."
+  ],
+  "answer": "False. 40,000 + 5,000 + 600 + 20 + 7"
+ },
+ "youdo-0": {
+  "goal": "We find: 74,182 in parts by place.",
+  "steps": [
+   "Write 74,182 in a place value chart.",
+   "7 ten thousands is 70,000. 4 thousands is 4,000.",
+   "1 hundred is 100. 8 tens is 80.",
+   "2 ones is 2.",
+   "So 74,182 = 70,000 + 4,000 + 100 + 80 + 2."
+  ],
+  "why": "Each digit is worth its place, so the parts add up to 74,182.",
+  "say": [
+   "Find each digit.",
+   "Say what it is worth.",
+   "Add the parts to check."
+  ],
+  "answer": "74,182 = 70,000 + 4,000 + 100 + 80 + 2."
+ },
+ "youdo-1": {
+  "goal": "We find: 351,640 in parts by place.",
+  "steps": [
+   "Write 351,640 in a place value chart.",
+   "3 hundred thousands is 300,000. 5 ten thousands is 50,000.",
+   "1 thousand is 1,000. 6 hundreds is 600.",
+   "4 tens is 40.",
+   "A 0 digit gets no part: ones.",
+   "So 351,640 = 300,000 + 50,000 + 1,000 + 600 + 40."
+  ],
+  "why": "Each digit is worth its place, so the parts add up to 351,640.",
+  "say": [
+   "Find each digit.",
+   "Say what it is worth.",
+   "Add the parts to check."
+  ],
+  "answer": "351,640 = 300,000 + 50,000 + 1,000 + 600 + 40."
+ },
+ "youdo-2": {
+  "goal": "We find: the missing parts of 52,318.",
+  "steps": [
+   "Write 52,318 in a place value chart.",
+   "The 2 is in the thousands: 2 thousands is 2,000.",
+   "The 1 is in the tens: 1 ten is 10.",
+   "So 52,318 = 50,000 + 2,000 + 300 + 10 + 8."
+  ],
+  "why": "Each digit is worth its place: 2 thousands, 1 ten.",
+  "say": [
+   "Find each digit.",
+   "Say its place.",
+   "Write what it is worth."
+  ],
+  "answer": "The missing parts are 2,000 and 10."
+ },
+ "youdo-3": {
+  "goal": "We find: 600,000 + 40,000 + 5,000 + 200 + 7 = ?",
+  "steps": [
+   "600,000 is 6 hundred thousands. 40,000 is 4 ten thousands.",
+   "5,000 is 5 thousands. 200 is 2 hundreds.",
+   "7 is 7 ones.",
+   "No tens: write 0 there.",
+   "So 600,000 + 40,000 + 5,000 + 200 + 7 = 645,207."
+  ],
+  "why": "Each part fills one place; 0 holds the tens.",
+  "say": [
+   "Each part fills one place.",
+   "Write 0 in an empty place.",
+   "645,207."
+  ],
+  "answer": "600,000 + 40,000 + 5,000 + 200 + 7 = 645,207."
+ },
+ "youdo-4": {
+  "goal": "We find: the value of the 4 in 45,627.",
+  "steps": [
+   "Write 45,627 in a place value chart.",
+   "The 4 is in the ten thousands.",
+   "So the 4 is worth 40,000."
+  ],
+  "why": "A digit is worth its place.",
+  "say": [
+   "Find the column.",
+   "Ten thousands.",
+   "40,000."
+  ],
+  "answer": "40,000"
+ },
+ "youdo-5": {
+  "goal": "We find: the missing part of 674,000 = 500,000 + ? + 4,000",
+  "steps": [
+   "Add the parts you know: 500,000 + 4,000 = 504,000.",
+   "Find what is left: 674,000 − 504,000 = 170,000.",
+   "So the missing part is 170,000."
+  ],
+  "why": "1 hundred thousand went into the ten thousands: 17 ten thousands.",
+  "say": [
+   "Add the parts you know.",
+   "Find what is left.",
+   "170,000."
+  ],
+  "answer": "170,000",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-6": {
+  "goal": "We find: the missing part of 35,462.",
+  "steps": [
+   "Add the parts you know: 34,062.",
+   "Take 34,062 from 35,462: 1,400.",
+   "So 35,462 = 30,000 + 4,000 + 1,400 + 60 + 2."
+  ],
+  "why": "34,062 + 1,400 = 35,462.",
+  "say": [
+   "35,462 is the whole.",
+   "Find the part that is left.",
+   "It is 1,400."
+  ],
+  "answer": "The missing part is 1,400."
+ },
+ "youdo-7": {
+  "goal": "We find: 408,056 in parts by place.",
+  "steps": [
+   "Write 408,056 in a place value chart.",
+   "4 hundred thousands is 400,000. 8 thousands is 8,000.",
+   "5 tens is 50. 6 ones is 6.",
+   "A 0 digit gets no part: ten thousands and hundreds.",
+   "So 408,056 = 400,000 + 8,000 + 50 + 6."
+  ],
+  "why": "Each digit is worth its place, so the parts add up to 408,056.",
+  "say": [
+   "Find each digit.",
+   "Say what it is worth.",
+   "Add the parts to check."
+  ],
+  "answer": "408,056 = 400,000 + 8,000 + 50 + 6."
+ },
+ "youdo-8": {
+  "goal": "We decide: which is equal to 63,205?",
+  "steps": [
+   "63,205 = 60,000 + 3,000 + 200 + 5.",
+   "a) matches. b) has 300 + 20.",
+   "c) has 6,000.",
+   "So circle a) 60,000 + 3,000 + 200 + 5."
+  ],
+  "why": "A 0 digit gets no part.",
+  "say": [
+   "Write each value.",
+   "a) matches.",
+   "b) and c) are smaller."
+  ],
+  "answer": "a) 60,000 + 3,000 + 200 + 5",
+  "note": "The card's number list runs together in the lesson text; read with the key and guide."
+ },
+ "youdo-9": {
+  "goal": "We find: 26,045 in words.",
+  "steps": [
+   "Split 26,045 at the comma: 26 and 045.",
+   "26 is twenty-six: say thousand.",
+   "045 is forty-five.",
+   "So 26,045 is twenty-six thousand, forty-five."
+  ],
+  "why": "Read each group of 3, then say its name.",
+  "say": [
+   "Split at the comma.",
+   "Read each group.",
+   "Say thousand."
+  ],
+  "answer": "twenty-six thousand, forty-five"
+ }
+}

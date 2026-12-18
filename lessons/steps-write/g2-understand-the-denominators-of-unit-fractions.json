@@ -329,5 +329,20 @@
    "It is 85 dirhams."
   ],
   "answer": "The total is 85 dirhams."
+ },
+ "warm-0": {
+  "goal": "We find: 300 + 40 + 6 = ?",
+  "steps": [
+   "Write each part in its place in a place value chart.",
+   "300 is 3 hundreds. 40 is 4 tens. 6 is 6 ones.",
+   "So 300 + 40 + 6 = 346."
+  ],
+  "why": "Each part fills one place.",
+  "say": [
+   "Each part fills one place.",
+   "Read the digits in order.",
+   "346."
+  ],
+  "answer": "300 + 40 + 6 = 346."
  }
 }

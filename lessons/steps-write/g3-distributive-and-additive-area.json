@@ -1,0 +1,210 @@
+{
+ "pre-1": {
+  "goal": "We find: the area of the rectangle.",
+  "steps": [
+   "Count the squares in the top row: 4.",
+   "Count the rows: 2. Every row has 4 squares.",
+   "2 × 4 = 8.",
+   "So the area is 8 square units."
+  ],
+  "why": "Every row has the same number of squares, so rows × squares in a row gives the area.",
+  "say": [
+   "Count one row.",
+   "Count the rows.",
+   "Multiply."
+  ],
+  "answer": "The area is 8 square units."
+ },
+ "ido-0": {
+  "goal": "We find: the area of the shape.",
+  "steps": [
+   "Split the shape into 2 rectangles, A and B.",
+   "A: 4 × 4 = 16. B: 3 × 4 = 12.",
+   "So the area is 16 + 12 = 28 square units."
+  ],
+  "why": "The area of the whole shape is the area of A + the area of B.",
+  "say": [
+   "Split into rectangles.",
+   "Find each area.",
+   "Add them."
+  ],
+  "answer": "The area is 28 square units.",
+  "note": "The side lengths are only in the card's picture; they are taken from the guide and key."
+ },
+ "ido-2": {
+  "goal": "We find: the area of the L shape.",
+  "steps": [
+   "Split the shape into 2 rectangles, A and B.",
+   "A: 6 × 2 = 12. B: 3 × 3 = 9.",
+   "So the area is 12 + 9 = 21 square units."
+  ],
+  "why": "The area of the whole shape is the area of A + the area of B.",
+  "say": [
+   "Split into rectangles.",
+   "Find each area.",
+   "Add them."
+  ],
+  "answer": "The area is 21 square units.",
+  "note": "The side lengths are only in the card's picture; they are taken from the guide and key."
+ },
+ "wedo-1": {
+  "goal": "We find: the area of the L shape.",
+  "steps": [
+   "Split the shape into 2 rectangles, A and B.",
+   "A: 5 × 2 = 10. B: 2 × 3 = 6.",
+   "So the area is 10 + 6 = 16 square units."
+  ],
+  "why": "The area of the whole shape is the area of A + the area of B.",
+  "say": [
+   "Split into rectangles.",
+   "Find each area.",
+   "Add them."
+  ],
+  "answer": "The area is 16 square units.",
+  "note": "The side lengths are only in the card's picture; they are taken from the guide and key."
+ },
+ "wedo-2": {
+  "goal": "We find: the area of the L shape.",
+  "steps": [
+   "Split the shape into 2 rectangles, A and B.",
+   "A: 7 × 3 = 21. B: 4 × 2 = 8.",
+   "So the area is 21 + 8 = 29 square m."
+  ],
+  "why": "The area of the whole shape is the area of A + the area of B.",
+  "say": [
+   "Split into rectangles.",
+   "Find each area.",
+   "Add them."
+  ],
+  "answer": "The area is 29 square m.",
+  "note": "The side lengths are only in the card's picture; they are taken from the guide and key."
+ },
+ "youdo-0": {
+  "goal": "We find: the area of the shape.",
+  "steps": [
+   "Split the shape into 2 rectangles, A and B.",
+   "A: 4 × 3 = 12. B: 2 × 3 = 6.",
+   "So the area is 12 + 6 = 18 square units."
+  ],
+  "why": "The area of the whole shape is the area of A + the area of B.",
+  "say": [
+   "Split into rectangles.",
+   "Find each area.",
+   "Add them."
+  ],
+  "answer": "The area is 18 square units.",
+  "note": "The side lengths are only in the card's picture; they are taken from the guide and key."
+ },
+ "youdo-1": {
+  "goal": "We find: the area of the L shape.",
+  "steps": [
+   "Split the shape into 2 rectangles, A and B.",
+   "A: 4 × 2 = 8. B: 2 × 2 = 4.",
+   "So the area is 8 + 4 = 12 square units."
+  ],
+  "why": "The area of the whole shape is the area of A + the area of B.",
+  "say": [
+   "Split into rectangles.",
+   "Find each area.",
+   "Add them."
+  ],
+  "answer": "The area is 12 square units.",
+  "note": "The side lengths are only in the card's picture; they are taken from the guide and key."
+ },
+ "youdo-3": {
+  "goal": "We find: the area of the L shape.",
+  "steps": [
+   "Split the shape into 2 rectangles, A and B.",
+   "A: 6 × 3 = 18. B: 3 × 2 = 6.",
+   "So the area is 18 + 6 = 24 square cm."
+  ],
+  "why": "The area of the whole shape is the area of A + the area of B.",
+  "say": [
+   "Split into rectangles.",
+   "Find each area.",
+   "Add them."
+  ],
+  "answer": "The area is 24 square cm.",
+  "note": "The side lengths are only in the card's picture; they are taken from the guide and key."
+ },
+ "exit-0": {
+  "goal": "We find: the area of the shape.",
+  "steps": [
+   "Split the shape into 2 rectangles, A and B.",
+   "A: 5 × 4 = 20. B: 3 × 4 = 12.",
+   "So the area is 20 + 12 = 32 squares."
+  ],
+  "why": "The area of the whole shape is the area of A + the area of B.",
+  "say": [
+   "Split into rectangles.",
+   "Find each area.",
+   "Add them."
+  ],
+  "answer": "The area is 32 squares.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: the area of the L shape.",
+  "steps": [
+   "Split the shape into 2 rectangles, A and B.",
+   "A: 6 × 2 = 12. B: 4 × 3 = 12.",
+   "So the area is 12 + 12 = 24 square cm."
+  ],
+  "why": "The area of the whole shape is the area of A + the area of B.",
+  "say": [
+   "Split into rectangles.",
+   "Find each area.",
+   "Add them."
+  ],
+  "answer": "The area is 24 square cm.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "youdo-2": {
+  "goal": "We find: the area of the shape.",
+  "steps": [
+   "Split the shape into 2 rectangles, A and B.",
+   "A: 5 × 2 = 10. B: 4 × 2 = 8.",
+   "So the area is 10 + 8 = 18 square units."
+  ],
+  "why": "The area of the whole shape is the area of A + the area of B.",
+  "say": [
+   "Split into rectangles.",
+   "Find each area.",
+   "Add them."
+  ],
+  "answer": "The area is 18 square units.",
+  "note": "The side lengths are only in the card's picture; they are taken from the guide and key."
+ },
+ "youdo-5": {
+  "goal": "We find: the area of the L shape.",
+  "steps": [
+   "Split the shape into 2 rectangles, A and B.",
+   "A: 8 × 2 = 16. B: 3 × 4 = 12.",
+   "So the area is 16 + 12 = 28 square m."
+  ],
+  "why": "The area of the whole shape is the area of A + the area of B.",
+  "say": [
+   "Split into rectangles.",
+   "Find each area.",
+   "Add them."
+  ],
+  "answer": "The area is 28 square m.",
+  "note": "The side lengths are only in the card's picture; they are taken from the guide and key."
+ },
+ "youdo-7": {
+  "goal": "We find: the area of the L shape.",
+  "steps": [
+   "Split the shape into 2 rectangles, A and B.",
+   "A: 9 × 4 = 36. B: 5 × 3 = 15.",
+   "So the area is 36 + 15 = 51 square m."
+  ],
+  "why": "The area of the whole shape is the area of A + the area of B.",
+  "say": [
+   "Split into rectangles.",
+   "Find each area.",
+   "Add them."
+  ],
+  "answer": "The area is 51 square m.",
+  "note": "The side lengths are only in the card's picture; they are taken from the guide and key."
+ }
+}

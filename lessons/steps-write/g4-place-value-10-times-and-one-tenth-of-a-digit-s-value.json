@@ -51,5 +51,37 @@
    "900 ÷ 10 = 90."
   ],
   "answer": "900 ÷ 10 = 90."
+ },
+ "pre-0": {
+  "goal": "We find: the value of the 4 in 3,482.",
+  "steps": [
+   "Write 3,482 in a place value chart.",
+   "The 4 is in the hundreds place.",
+   "4 hundreds is 400.",
+   "So the 4 is worth 400."
+  ],
+  "why": "The 4 is in the hundreds place, so it is worth 4 hundreds.",
+  "say": [
+   "Find the 4.",
+   "It is in the hundreds.",
+   "It is worth 400."
+  ],
+  "answer": "The 4 in 3,482 is worth 400."
+ },
+ "warm-3": {
+  "goal": "We find: the perimeter of the shape.",
+  "steps": [
+   "Touch each side once: 9, 4, 9 and 4.",
+   "9 + 4 = 13. 13 + 9 = 22. 22 + 4 = 26.",
+   "So the perimeter is 26."
+  ],
+  "why": "Perimeter is the distance all the way around, so add every side once.",
+  "say": [
+   "Label every side.",
+   "Add each side once.",
+   "The perimeter is 26."
+  ],
+  "answer": "The perimeter is 26.",
+  "note": "The side lengths are only in the card's picture; they are taken from the guide and key."
  }
 }

@@ -308,5 +308,21 @@
    "10 tenths make 1 whole."
   ],
   "answer": "10 tenths make 1 whole."
+ },
+ "warm-1": {
+  "goal": "We find: the value of the 7 in 572.",
+  "steps": [
+   "Write 572 in a place value chart.",
+   "The 7 is in the tens place.",
+   "7 tens is 70.",
+   "So the 7 is worth 70."
+  ],
+  "why": "The 7 is in the tens place, so it is worth 7 tens.",
+  "say": [
+   "Find the 7.",
+   "It is in the tens.",
+   "It is worth 70."
+  ],
+  "answer": "The 7 in 572 is worth 70."
  }
 }

@@ -273,5 +273,20 @@
    "4,070 m."
   ],
   "answer": "4 km 70 m = 4,070 m. Badr used 400 m for 4 km."
+ },
+ "pre-2": {
+  "goal": "We find: the number for 3 thousands, 4 hundreds.",
+  "steps": [
+   "Write each count in its place in a place value chart.",
+   "Thousands: 3. Hundreds: 4. Tens: 0 (write 0). Ones: 0 (write 0).",
+   "So the number is 3,400."
+  ],
+  "why": "Each digit sits in its own place; a 0 holds the empty ones and tens.",
+  "say": [
+   "One digit for each place.",
+   "Write 0 in an empty place.",
+   "The number is 3,400."
+  ],
+  "answer": "The number is 3,400."
  }
 }

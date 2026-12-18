@@ -14,5 +14,224 @@
    "It is 3/4."
   ],
   "answer": "3/4 is shaded."
+ },
+ "ido-0": {
+  "goal": "We find: the area of the rectangle.",
+  "steps": [
+   "Count the squares in the top row: 5.",
+   "Count the rows: 3. Every row has 5 squares.",
+   "3 × 5 = 15.",
+   "So the area is 15 square units."
+  ],
+  "why": "Every row has the same number of squares, so rows × squares in a row gives the area.",
+  "say": [
+   "Count one row.",
+   "Count the rows.",
+   "Multiply."
+  ],
+  "answer": "The area is 15 square units.",
+  "note": "The squares are only in the card's picture; the counts are taken from the guide and key."
+ },
+ "ido-1": {
+  "goal": "We find: the area of the rectangle.",
+  "steps": [
+   "6 cm along the top, 4 cm down the side.",
+   "That is 4 rows of 6 square cm.",
+   "6 × 4 = 24.",
+   "So the area is 24 square cm."
+  ],
+  "why": "Each row has 6 squares and there are 4 rows, so multiply.",
+  "say": [
+   "Length times width.",
+   "6 × 4 = 24.",
+   "Say the square units."
+  ],
+  "answer": "The area is 24 square cm.",
+  "note": "The side lengths are only in the card's picture; they are taken from the guide and key."
+ },
+ "ido-2": {
+  "goal": "We find: the area of the rectangle.",
+  "steps": [
+   "7 m along the top, 3 m down the side.",
+   "That is 3 rows of 7 square m.",
+   "7 × 3 = 21.",
+   "So the area is 21 square m."
+  ],
+  "why": "Each row has 7 squares and there are 3 rows, so multiply.",
+  "say": [
+   "Length times width.",
+   "7 × 3 = 21.",
+   "Say the square units."
+  ],
+  "answer": "The area is 21 square m.",
+  "note": "The side lengths are only in the card's picture; they are taken from the guide and key."
+ },
+ "wedo-0": {
+  "goal": "We find: the area of the rectangle.",
+  "steps": [
+   "Count the squares in the top row: 4.",
+   "Count the rows: 5. Every row has 4 squares.",
+   "5 × 4 = 20.",
+   "So the area is 20 square units."
+  ],
+  "why": "Every row has the same number of squares, so rows × squares in a row gives the area.",
+  "say": [
+   "Count one row.",
+   "Count the rows.",
+   "Multiply."
+  ],
+  "answer": "The area is 20 square units.",
+  "note": "The squares are only in the card's picture; the counts are taken from the guide and key."
+ },
+ "wedo-1": {
+  "goal": "We find: the area of the rectangle.",
+  "steps": [
+   "8 cm along the top, 2 cm down the side.",
+   "That is 2 rows of 8 square cm.",
+   "8 × 2 = 16.",
+   "So the area is 16 square cm."
+  ],
+  "why": "Each row has 8 squares and there are 2 rows, so multiply.",
+  "say": [
+   "Length times width.",
+   "8 × 2 = 16.",
+   "Say the square units."
+  ],
+  "answer": "The area is 16 square cm.",
+  "note": "The side lengths are only in the card's picture; they are taken from the guide and key."
+ },
+ "wedo-3": {
+  "goal": "We find: the area of the rug.",
+  "steps": [
+   "5 m along the top, 4 m down the side.",
+   "That is 4 rows of 5 square m.",
+   "5 × 4 = 20.",
+   "So the area is 20 square m."
+  ],
+  "why": "Each row has 5 squares and there are 4 rows, so multiply.",
+  "say": [
+   "Length times width.",
+   "5 × 4 = 20.",
+   "Say the square units."
+  ],
+  "answer": "The area is 20 square m."
+ },
+ "youdo-0": {
+  "goal": "We find: the area of the rectangle.",
+  "steps": [
+   "Count the squares in the top row: 5.",
+   "Count the rows: 2. Every row has 5 squares.",
+   "2 × 5 = 10.",
+   "So the area is 10 square units."
+  ],
+  "why": "Every row has the same number of squares, so rows × squares in a row gives the area.",
+  "say": [
+   "Count one row.",
+   "Count the rows.",
+   "Multiply."
+  ],
+  "answer": "The area is 10 square units.",
+  "note": "The squares are only in the card's picture; the counts are taken from the guide and key."
+ },
+ "youdo-1": {
+  "goal": "We find: the area of the rectangle.",
+  "steps": [
+   "4 cm along the top, 3 cm down the side.",
+   "That is 3 rows of 4 square cm.",
+   "4 × 3 = 12.",
+   "So the area is 12 square cm."
+  ],
+  "why": "Each row has 4 squares and there are 3 rows, so multiply.",
+  "say": [
+   "Length times width.",
+   "4 × 3 = 12.",
+   "Say the square units."
+  ],
+  "answer": "The area is 12 square cm.",
+  "note": "The side lengths are only in the card's picture; they are taken from the guide and key."
+ },
+ "youdo-3": {
+  "goal": "We find: the area of the rectangle.",
+  "steps": [
+   "7 cm along the top, 2 cm down the side.",
+   "That is 2 rows of 7 square cm.",
+   "7 × 2 = 14.",
+   "So the area is 14 square cm."
+  ],
+  "why": "Each row has 7 squares and there are 2 rows, so multiply.",
+  "say": [
+   "Length times width.",
+   "7 × 2 = 14.",
+   "Say the square units."
+  ],
+  "answer": "The area is 14 square cm.",
+  "note": "The side lengths are only in the card's picture; they are taken from the guide and key."
+ },
+ "exit-0": {
+  "goal": "We find: the area of the rectangle.",
+  "steps": [
+   "Count the squares in the top row: 6.",
+   "Count the rows: 5. Every row has 6 squares.",
+   "5 × 6 = 30.",
+   "So the area is 30 square units."
+  ],
+  "why": "Every row has the same number of squares, so rows × squares in a row gives the area.",
+  "say": [
+   "Count one row.",
+   "Count the rows.",
+   "Multiply."
+  ],
+  "answer": "The area is 30 square units.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: the area of the rug.",
+  "steps": [
+   "8 feet along the top, 9 feet down the side.",
+   "That is 9 rows of 8 square feet.",
+   "8 × 9 = 72.",
+   "So the area is 72 square feet."
+  ],
+  "why": "Each row has 8 squares and there are 9 rows, so multiply.",
+  "say": [
+   "Length times width.",
+   "8 × 9 = 72.",
+   "Say the square units."
+  ],
+  "answer": "The area is 72 square feet.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "youdo-2": {
+  "goal": "We find: the area of the square.",
+  "steps": [
+   "Count the squares in the top row: 4.",
+   "Count the rows: 4. Every row has 4 squares.",
+   "4 × 4 = 16.",
+   "So the area is 16 square units."
+  ],
+  "why": "Every row has the same number of squares, so rows × squares in a row gives the area.",
+  "say": [
+   "Count one row.",
+   "Count the rows.",
+   "Multiply."
+  ],
+  "answer": "The area is 16 square units.",
+  "note": "The squares are only in the card's picture; the counts are taken from the guide and key."
+ },
+ "youdo-4": {
+  "goal": "We find: the area of the garden.",
+  "steps": [
+   "7 m along the top, 5 m down the side.",
+   "That is 5 rows of 7 square m.",
+   "7 × 5 = 35.",
+   "So the area is 35 square m."
+  ],
+  "why": "Each row has 7 squares and there are 5 rows, so multiply.",
+  "say": [
+   "Length times width.",
+   "7 × 5 = 35.",
+   "Say the square units."
+  ],
+  "answer": "The area is 35 square m."
  }
 }

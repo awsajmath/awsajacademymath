@@ -1,0 +1,160 @@
+{
+ "warm-1": {
+  "goal": "We find: the value of the 6 in 4,682.",
+  "steps": [
+   "Write 4,682 in a place value chart.",
+   "The 6 is in the hundreds place.",
+   "6 hundreds is 600.",
+   "So the 6 is worth 600."
+  ],
+  "why": "The 6 is in the hundreds place, so it is worth 6 hundreds.",
+  "say": [
+   "Find the 6.",
+   "It is in the hundreds.",
+   "It is worth 600."
+  ],
+  "answer": "The 6 in 4,682 is worth 600."
+ },
+ "ido-0": {
+  "goal": "We find: 69 ÷ 3.",
+  "steps": [
+   "Tens: 6 ÷ 3 = 2.",
+   "Ones: 9 ÷ 3 = 3.",
+   "So 69 ÷ 3 = 23."
+  ],
+  "why": "Share one place at a time from the left; any left over is exchanged for 10 of the next place.",
+  "say": [
+   "Start at the left.",
+   "Exchange what is left over.",
+   "Write each answer on top."
+  ],
+  "answer": "69 ÷ 3 = 23."
+ },
+ "ido-1": {
+  "goal": "We find: 742 ÷ 2.",
+  "steps": [
+   "Hundreds: 7 ÷ 2 = 3 r 1. Exchange 1 hundred for 10 tens.",
+   "Tens: 14 ÷ 2 = 7.",
+   "Ones: 2 ÷ 2 = 1.",
+   "So 742 ÷ 2 = 371."
+  ],
+  "why": "Share one place at a time from the left; any left over is exchanged for 10 of the next place.",
+  "say": [
+   "Start at the left.",
+   "Exchange what is left over.",
+   "Write each answer on top."
+  ],
+  "answer": "742 ÷ 2 = 371."
+ },
+ "ido-2": {
+  "goal": "We find: 624 ÷ 6.",
+  "steps": [
+   "Hundreds: 6 ÷ 6 = 1.",
+   "Tens: 2 ÷ 6 = 0 r 2. Exchange 2 tens for 20 ones.",
+   "Ones: 24 ÷ 6 = 4.",
+   "So 624 ÷ 6 = 104."
+  ],
+  "why": "Share one place at a time from the left; any left over is exchanged for 10 of the next place.",
+  "say": [
+   "Start at the left.",
+   "Exchange what is left over.",
+   "Write each answer on top."
+  ],
+  "answer": "624 ÷ 6 = 104."
+ },
+ "pre-2": {
+  "goal": "We find: 93 ÷ 3.",
+  "steps": [
+   "Tens: 9 ÷ 3 = 3.",
+   "Ones: 3 ÷ 3 = 1.",
+   "So 93 ÷ 3 = 31."
+  ],
+  "why": "Share one place at a time from the left; any left over is exchanged for 10 of the next place.",
+  "say": [
+   "Start at the left.",
+   "Exchange what is left over.",
+   "Write each answer on top."
+  ],
+  "answer": "93 ÷ 3 = 31."
+ },
+ "wedo-1": {
+  "goal": "We find: 756 ÷ 6.",
+  "steps": [
+   "Hundreds: 7 ÷ 6 = 1 r 1. Exchange 1 hundred for 10 tens.",
+   "Tens: 15 ÷ 6 = 2 r 3. Exchange 3 tens for 30 ones.",
+   "Ones: 36 ÷ 6 = 6.",
+   "So 756 ÷ 6 = 126."
+  ],
+  "why": "Share one place at a time from the left; any left over is exchanged for 10 of the next place.",
+  "say": [
+   "Start at the left.",
+   "Exchange what is left over.",
+   "Write each answer on top."
+  ],
+  "answer": "756 ÷ 6 = 126."
+ },
+ "wedo-2": {
+  "goal": "We find: 296 ÷ 4.",
+  "steps": [
+   "Hundreds: 2 ÷ 4 = 0 r 2. Exchange 2 hundreds for 20 tens.",
+   "Tens: 29 ÷ 4 = 7 r 1. Exchange 1 ten for 10 ones.",
+   "Ones: 16 ÷ 4 = 4.",
+   "So 296 ÷ 4 = 74."
+  ],
+  "why": "Share one place at a time from the left; any left over is exchanged for 10 of the next place.",
+  "say": [
+   "Start at the left.",
+   "Exchange what is left over.",
+   "Write each answer on top."
+  ],
+  "answer": "296 ÷ 4 = 74."
+ },
+ "youdo-2": {
+  "goal": "We find: 484 ÷ 4.",
+  "steps": [
+   "Hundreds: 4 ÷ 4 = 1.",
+   "Tens: 8 ÷ 4 = 2.",
+   "Ones: 4 ÷ 4 = 1.",
+   "So 484 ÷ 4 = 121."
+  ],
+  "why": "Share one place at a time from the left; any left over is exchanged for 10 of the next place.",
+  "say": [
+   "Start at the left.",
+   "Exchange what is left over.",
+   "Write each answer on top."
+  ],
+  "answer": "484 ÷ 4 = 121."
+ },
+ "youdo-3": {
+  "goal": "We find: 672 ÷ 4.",
+  "steps": [
+   "Hundreds: 6 ÷ 4 = 1 r 2. Exchange 2 hundreds for 20 tens.",
+   "Tens: 27 ÷ 4 = 6 r 3. Exchange 3 tens for 30 ones.",
+   "Ones: 32 ÷ 4 = 8.",
+   "So 672 ÷ 4 = 168."
+  ],
+  "why": "Share one place at a time from the left; any left over is exchanged for 10 of the next place.",
+  "say": [
+   "Start at the left.",
+   "Exchange what is left over.",
+   "Write each answer on top."
+  ],
+  "answer": "672 ÷ 4 = 168."
+ },
+ "youdo-4": {
+  "goal": "We find: 927 ÷ 9.",
+  "steps": [
+   "Hundreds: 9 ÷ 9 = 1.",
+   "Tens: 2 ÷ 9 = 0 r 2. Exchange 2 tens for 20 ones.",
+   "Ones: 27 ÷ 9 = 3.",
+   "So 927 ÷ 9 = 103."
+  ],
+  "why": "Share one place at a time from the left; any left over is exchanged for 10 of the next place.",
+  "say": [
+   "Start at the left.",
+   "Exchange what is left over.",
+   "Write each answer on top."
+  ],
+  "answer": "927 ÷ 9 = 103."
+ }
+}

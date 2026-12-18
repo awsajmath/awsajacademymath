@@ -12,5 +12,329 @@
    "1 meter = 100 centimeters."
   ],
   "answer": "1 meter = 100 centimeters."
+ },
+ "exit-0": {
+  "goal": "We find: 207,045 in expanded form and in words.",
+  "steps": [
+   "207,045 = 200,000 + 7,000 + 40 + 5.",
+   "Split 207,045 at the comma: 207 and 045.",
+   "207 is two hundred seven: say thousand.",
+   "045 is forty-five.",
+   "So 207,045 is two hundred seven thousand, forty-five."
+  ],
+  "why": "Read each group of 3, then say its name.",
+  "say": [
+   "Split at the comma.",
+   "Read each group.",
+   "Say thousand."
+  ],
+  "answer": "200,000 + 7,000 + 40 + 5. two hundred seven thousand, forty-five",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: three hundred six thousand, fifteen in standard form.",
+  "steps": [
+   "Three hundred six thousand: 306 before the comma.",
+   "Fifteen needs 3 digits after the comma: 0, 1, 5.",
+   "So the number is 306,015."
+  ],
+  "why": "After the comma there are always 3 digits; 0 holds the hundreds.",
+  "say": [
+   "306 before the comma.",
+   "015 after it.",
+   "306,015."
+  ],
+  "answer": "306,015",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: 481,384 in words.",
+  "steps": [
+   "Split 481,384 at the comma: 481 and 384.",
+   "481 is four hundred eighty-one: say thousand.",
+   "384 is three hundred eighty-four.",
+   "So 481,384 is four hundred eighty-one thousand, three hundred eighty-four."
+  ],
+  "why": "Read each group of 3, then say its name.",
+  "say": [
+   "Split at the comma.",
+   "Read each group.",
+   "Say thousand."
+  ],
+  "answer": "four hundred eighty-one thousand, three hundred eighty-four"
+ },
+ "ido-1": {
+  "goal": "We find: 506,101 in words and the missing part of 506,101 = 500,000 + ? + 100 + 1.",
+  "steps": [
+   "The 6 is in the thousands: the missing part is 6,000.",
+   "Split 506,101 at the comma: 506 and 101.",
+   "506 is five hundred six: say thousand.",
+   "101 is one hundred one.",
+   "So 506,101 is five hundred six thousand, one hundred one."
+  ],
+  "why": "Read each group of 3, then say its name.",
+  "say": [
+   "Split at the comma.",
+   "Read each group.",
+   "Say thousand."
+  ],
+  "answer": "five hundred six thousand, one hundred one; 6,000"
+ },
+ "pre-2": {
+  "goal": "We find: 4,000 + 10 = ?",
+  "steps": [
+   "4,000 is 4 thousands. 10 is 1 ten.",
+   "No hundreds and ones: write 0 there.",
+   "So 4,000 + 10 = 4,010."
+  ],
+  "why": "Each part fills one place; 0 holds the hundreds and ones.",
+  "say": [
+   "Each part fills one place.",
+   "Write 0 in an empty place.",
+   "4,010."
+  ],
+  "answer": "4,000 + 10 = 4,010."
+ },
+ "wedo-0": {
+  "goal": "We find: 352,619 in words.",
+  "steps": [
+   "Split 352,619 at the comma: 352 and 619.",
+   "352 is three hundred fifty-two: say thousand.",
+   "619 is six hundred nineteen.",
+   "So 352,619 is three hundred fifty-two thousand, six hundred nineteen."
+  ],
+  "why": "Read each group of 3, then say its name.",
+  "say": [
+   "Split at the comma.",
+   "Read each group.",
+   "Say thousand."
+  ],
+  "answer": "three hundred fifty-two thousand, six hundred nineteen"
+ },
+ "wedo-1": {
+  "goal": "We find: 134,923 in parts by place.",
+  "steps": [
+   "Write 134,923 in a place value chart.",
+   "1 hundred thousand is 100,000. 3 ten thousands is 30,000.",
+   "4 thousands is 4,000. 9 hundreds is 900.",
+   "2 tens is 20. 3 ones is 3.",
+   "So 134,923 = 100,000 + 30,000 + 4,000 + 900 + 20 + 3."
+  ],
+  "why": "Each digit is worth its place, so the parts add up to 134,923.",
+  "say": [
+   "Find each digit.",
+   "Say what it is worth.",
+   "Add the parts to check."
+  ],
+  "answer": "134,923 = 100,000 + 30,000 + 4,000 + 900 + 20 + 3."
+ },
+ "wedo-2": {
+  "goal": "We find: the standard form of 8 ten thousands, 2 thousands, 1 hundred, 6 tens, 3 ones.",
+  "steps": [
+   "Put each part in its place: 8, 2, 1, 6, 3.",
+   "Write the comma after the thousands.",
+   "So the number is 82,163."
+  ],
+  "why": "Each part fills one place.",
+  "say": [
+   "Put each part in place.",
+   "Comma after thousands.",
+   "82,163."
+  ],
+  "answer": "82,163",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-3": {
+  "goal": "We find: seventeen thousand in standard form.",
+  "steps": [
+   "Seventeen thousand: 17 before the comma.",
+   "000 after the comma.",
+   "So seventeen thousand is 17,000, not 70,000."
+  ],
+  "why": "Seventeen is 1 ten and 7 ones, so it is 17 thousands.",
+  "say": [
+   "17 before the comma.",
+   "000 after it.",
+   "17,000."
+  ],
+  "answer": "17,000"
+ },
+ "wedo-4": {
+  "goal": "We find: three hundred seventeen thousand, four hundred thirteen in standard form.",
+  "steps": [
+   "Three hundred seventeen thousand: write 317.",
+   "Seventeen is a teen: 1 ten, 7 ones.",
+   "Four hundred thirteen: 413 after the comma.",
+   "So the number is 317,413."
+  ],
+  "why": "The comma splits the thousands from the ones.",
+  "say": [
+   "317 thousand.",
+   "Then 413.",
+   "317,413."
+  ],
+  "answer": "317,413"
+ },
+ "youdo-0": {
+  "goal": "We find: 426,281 in words.",
+  "steps": [
+   "Split 426,281 at the comma: 426 and 281.",
+   "426 is four hundred twenty-six: say thousand.",
+   "281 is two hundred eighty-one.",
+   "So 426,281 is four hundred twenty-six thousand, two hundred eighty-one."
+  ],
+  "why": "Read each group of 3, then say its name.",
+  "say": [
+   "Split at the comma.",
+   "Read each group.",
+   "Say thousand."
+  ],
+  "answer": "four hundred twenty-six thousand, two hundred eighty-one"
+ },
+ "youdo-1": {
+  "goal": "We find: 735,148 in words.",
+  "steps": [
+   "Split 735,148 at the comma: 735 and 148.",
+   "735 is seven hundred thirty-five: say thousand.",
+   "148 is one hundred forty-eight.",
+   "So 735,148 is seven hundred thirty-five thousand, one hundred forty-eight."
+  ],
+  "why": "Read each group of 3, then say its name.",
+  "say": [
+   "Split at the comma.",
+   "Read each group.",
+   "Say thousand."
+  ],
+  "answer": "seven hundred thirty-five thousand, one hundred forty-eight"
+ },
+ "youdo-2": {
+  "goal": "We find: 219,563 in words.",
+  "steps": [
+   "Split 219,563 at the comma: 219 and 563.",
+   "219 is two hundred nineteen: say thousand.",
+   "563 is five hundred sixty-three.",
+   "So 219,563 is two hundred nineteen thousand, five hundred sixty-three."
+  ],
+  "why": "Read each group of 3, then say its name.",
+  "say": [
+   "Split at the comma.",
+   "Read each group.",
+   "Say thousand."
+  ],
+  "answer": "two hundred nineteen thousand, five hundred sixty-three"
+ },
+ "youdo-3": {
+  "goal": "We find: the standard form of the parts shown.",
+  "steps": [
+   "Put each part in its place: 2, 5, 3, 4, 7, 1.",
+   "Write the comma after the thousands.",
+   "So the number is 253,471."
+  ],
+  "why": "Each part fills one place.",
+  "say": [
+   "Put each part in place.",
+   "Comma after thousands.",
+   "253,471."
+  ],
+  "answer": "253,471",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-4": {
+  "goal": "We find: 362,519 in parts by place.",
+  "steps": [
+   "Write 362,519 in a place value chart.",
+   "3 hundred thousands is 300,000. 6 ten thousands is 60,000.",
+   "2 thousands is 2,000. 5 hundreds is 500.",
+   "1 ten is 10. 9 ones is 9.",
+   "So 362,519 = 300,000 + 60,000 + 2,000 + 500 + 10 + 9."
+  ],
+  "why": "Each digit is worth its place, so the parts add up to 362,519.",
+  "say": [
+   "Find each digit.",
+   "Say what it is worth.",
+   "Add the parts to check."
+  ],
+  "answer": "362,519 = 300,000 + 60,000 + 2,000 + 500 + 10 + 9."
+ },
+ "youdo-5": {
+  "goal": "We decide: which is seven hundred thousand, eleven?",
+  "steps": [
+   "Seven hundred thousand: 700 before the comma.",
+   "Eleven needs 3 digits after the comma: 011.",
+   "So circle b) 700,011."
+  ],
+  "why": "After the comma there are always 3 digits.",
+  "say": [
+   "700 before the comma.",
+   "011 after it.",
+   "Circle b)."
+  ],
+  "answer": "b) 700,011",
+  "note": "The card's number list runs together in the lesson text; read with the key and guide."
+ },
+ "youdo-6": {
+  "goal": "We decide: which ways show 45,060?",
+  "steps": [
+   "40,000 + 5,000 + 60 = 45,060: yes.",
+   "forty-five thousand, sixty = 45,060: yes.",
+   "4,000 + 500 + 60 = 4,560: no.",
+   "45 thousands, 6 tens = 45,060: yes.",
+   "So circle all but 4,000 + 500 + 60."
+  ],
+  "why": "Make each card a number, then match it to 45,060.",
+  "say": [
+   "Check each card.",
+   "Three are 45,060.",
+   "4,560 is not."
+  ],
+  "answer": "40,000 + 5,000 + 60; forty-five thousand, sixty; 45 thousands, 6 tens",
+  "note": "The card's number list runs together in the lesson text; read with the key and guide."
+ },
+ "youdo-7": {
+  "goal": "We find: 608,030 in words.",
+  "steps": [
+   "Split 608,030 at the comma: 608 and 030.",
+   "608 is six hundred eight: say thousand.",
+   "030 is thirty.",
+   "So 608,030 is six hundred eight thousand, thirty."
+  ],
+  "why": "Read each group of 3, then say its name.",
+  "say": [
+   "Split at the comma.",
+   "Read each group.",
+   "Say thousand."
+  ],
+  "answer": "six hundred eight thousand, thirty"
+ },
+ "youdo-8": {
+  "goal": "We decide: is 900,000 + 4,000 + 6 = 904,600?",
+  "steps": [
+   "Put each part in its place: 900,000, 4,000, 6.",
+   "No ten thousands, hundreds or tens: write 0 there.",
+   "So the number is 904,006: circle False."
+  ],
+  "why": "Each part fills its own place; the 6 is 6 ones, not 6 hundreds.",
+  "say": [
+   "Put each part in place.",
+   "Write 0 in empty places.",
+   "904,006: circle False."
+  ],
+  "answer": "False. There are no hundreds or tens: 904,006."
+ },
+ "youdo-9": {
+  "goal": "We decide: how does the comma help you read 213,640?",
+  "steps": [
+   "Find the comma.",
+   "Before the comma is 213: two hundred thirteen thousand.",
+   "After it is 640: six hundred forty.",
+   "So the comma splits the thousands from the ones."
+  ],
+  "why": "Read each group of 3, then say its name.",
+  "say": [
+   "Find the comma.",
+   "213 thousand.",
+   "Then 640."
+  ],
+  "answer": "213. The comma splits the thousands from the ones: two hundred thirteen thousand, six hundred forty."
  }
 }

@@ -13,5 +13,38 @@
    "4 tens is 40."
   ],
   "answer": "4 tens is 40."
+ },
+ "exit-1": {
+  "goal": "We find: the number for 6 tens, 1 one, 0 tenths, 5 hundredths, 9 thousandths.",
+  "steps": [
+   "Write each count in its place in a place value chart.",
+   "Tens: 6. Ones: 1.",
+   "Tenths: 0. Hundredths: 5. Thousandths: 9.",
+   "So the number is 61.059: the point goes after the ones."
+  ],
+  "why": "Each digit sits in its own place; a 0 holds the empty tenths.",
+  "say": [
+   "Ones, then the point.",
+   "Write 0 in an empty place.",
+   "The number is 61.059."
+  ],
+  "answer": "The number is 61.059.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "youdo-1": {
+  "goal": "We find: the number for 5 tens, 0 ones, 3 tenths, 8 hundredths.",
+  "steps": [
+   "Write each count in its place in a place value chart.",
+   "Tens: 5. Ones: 0.",
+   "Tenths: 3. Hundredths: 8.",
+   "So the number is 50.38: the point goes after the ones."
+  ],
+  "why": "Each digit sits in its own place; a 0 holds the empty ones.",
+  "say": [
+   "Ones, then the point.",
+   "Write 0 in an empty place.",
+   "The number is 50.38."
+  ],
+  "answer": "The number is 50.38."
  }
 }

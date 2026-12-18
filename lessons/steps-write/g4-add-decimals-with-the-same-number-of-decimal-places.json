@@ -1,0 +1,18 @@
+{
+ "warm-3": {
+  "goal": "We find: the area of the rectangle.",
+  "steps": [
+   "8 cm along the top, 6 cm down the side.",
+   "That is 6 rows of 8 square cm.",
+   "8 × 6 = 48.",
+   "So the area is 48 cm²."
+  ],
+  "why": "Each row has 8 squares and there are 6 rows, so multiply.",
+  "say": [
+   "Length times width.",
+   "8 × 6 = 48.",
+   "Say the square units."
+  ],
+  "answer": "The area is 48 cm²."
+ }
+}

@@ -27,5 +27,152 @@
    "7 tenths is 0.7."
   ],
   "answer": "7 tenths = 0.7."
+ },
+ "pre-1": {
+  "goal": "We find: the value of the 6 in 0.06.",
+  "steps": [
+   "Write 0.06 in a place value chart.",
+   "The 6 is in the hundredths place.",
+   "So the 6 is worth 6 hundredths, 0.06."
+  ],
+  "why": "A digit is worth its place.",
+  "say": [
+   "Find the 6.",
+   "Name its place.",
+   "It is worth 0.06."
+  ],
+  "answer": "The 6 in 0.06 is worth 0.06 (6 hundredths)."
+ },
+ "ido-0": {
+  "goal": "We find: the number shown on the place value chart.",
+  "steps": [
+   "Write each count in its place in a place value chart.",
+   "Ones: 2.",
+   "Tenths: 3. Hundredths: 5.",
+   "So the number is 2.35: the point goes after the ones."
+  ],
+  "why": "Each digit sits in its own place.",
+  "say": [
+   "Ones, then the point.",
+   "Then tenths, hundredths.",
+   "The number is 2.35."
+  ],
+  "answer": "The number is 2.35.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "ido-1": {
+  "goal": "We find: the number shown on the place value chart.",
+  "steps": [
+   "Write each count in its place in a place value chart.",
+   "Ones: 4.",
+   "Tenths: 2.",
+   "So the number is 4.2: the point goes after the ones."
+  ],
+  "why": "Each digit sits in its own place.",
+  "say": [
+   "Ones, then the point.",
+   "Then tenths, hundredths.",
+   "The number is 4.2."
+  ],
+  "answer": "The number is 4.2.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-1": {
+  "goal": "We find: the number shown on the place value chart.",
+  "steps": [
+   "Write each count in its place in a place value chart.",
+   "Ones: 3.",
+   "Tenths: 0. Hundredths: 4.",
+   "So the number is 3.04: the point goes after the ones."
+  ],
+  "why": "Each digit sits in its own place; a 0 holds the empty tenths.",
+  "say": [
+   "Ones, then the point.",
+   "Write 0 in an empty place.",
+   "The number is 3.04."
+  ],
+  "answer": "The number is 3.04.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-0": {
+  "goal": "We find: the number shown on the place value chart.",
+  "steps": [
+   "Write each count in its place in a place value chart.",
+   "Ones: 1.",
+   "Tenths: 4. Hundredths: 2.",
+   "So the number is 1.42: the point goes after the ones."
+  ],
+  "why": "Each digit sits in its own place.",
+  "say": [
+   "Ones, then the point.",
+   "Then tenths, hundredths.",
+   "The number is 1.42."
+  ],
+  "answer": "The number is 1.42.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "exit-0": {
+  "goal": "We find: 3.45 in parts by place.",
+  "steps": [
+   "Write 3.45 in a place value chart.",
+   "3 ones 4 tenths 5 hundredths: 3, 0.4, 0.05.",
+   "So 3.45 = 3 + 0.4 + 0.05."
+  ],
+  "why": "Each digit is worth its place, so the parts add up to 3.45.",
+  "say": [
+   "Find each digit.",
+   "Say what it is worth.",
+   "Add the parts to check."
+  ],
+  "answer": "3.45 = 3 + 0.4 + 0.05.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "youdo-1": {
+  "goal": "We find: the number shown on the place value chart.",
+  "steps": [
+   "Write each count in its place in a place value chart.",
+   "Ones: 0.",
+   "Tenths: 5. Hundredths: 3.",
+   "So the number is 0.53: the point goes after the ones."
+  ],
+  "why": "Each digit sits in its own place; a 0 holds the empty ones.",
+  "say": [
+   "Ones, then the point.",
+   "Write 0 in an empty place.",
+   "The number is 0.53."
+  ],
+  "answer": "The number is 0.53.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-2": {
+  "goal": "We find: the value of the 3 in 6.31.",
+  "steps": [
+   "Write 6.31 in a place value chart.",
+   "The 3 is in the tenths place.",
+   "So the 3 is worth 3 tenths, 0.3."
+  ],
+  "why": "A digit is worth its place.",
+  "say": [
+   "Find the 3.",
+   "Name its place.",
+   "It is worth 0.3."
+  ],
+  "answer": "The 3 in 6.31 is worth 0.3 (3 tenths)."
+ },
+ "exit-1": {
+  "goal": "We find: the number for 3 ones, 0 tenths, 4 hundredths.",
+  "steps": [
+   "Write each count in its place in a place value chart.",
+   "Ones: 3.",
+   "Tenths: 0. Hundredths: 4.",
+   "So the number is 3.04: the point goes after the ones."
+  ],
+  "why": "Each digit sits in its own place; a 0 holds the empty tenths.",
+  "say": [
+   "Ones, then the point.",
+   "Write 0 in an empty place.",
+   "The number is 3.04."
+  ],
+  "answer": "The number is 3.04."
  }
 }

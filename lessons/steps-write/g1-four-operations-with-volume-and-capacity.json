@@ -31,5 +31,20 @@
    "60 − 30 = 30."
   ],
   "answer": "60 − 30 = 30."
+ },
+ "pre-2": {
+  "goal": "We find: 30 ÷ 2.",
+  "steps": [
+   "Split 30 into parts that 2 shares: 20 and 10.",
+   "20 ÷ 2 = 10. 10 ÷ 2 = 5.",
+   "So 30 ÷ 2 = 10 + 5 = 15."
+  ],
+  "why": "Each part is shared by 2, so the part answers add up to 30 ÷ 2.",
+  "say": [
+   "Split into parts 2 shares.",
+   "Divide each part.",
+   "Add the answers."
+  ],
+  "answer": "30 ÷ 2 = 15."
  }
 }

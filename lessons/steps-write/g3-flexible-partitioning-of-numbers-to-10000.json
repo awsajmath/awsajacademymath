@@ -1,0 +1,275 @@
+{
+ "exit-0": {
+  "goal": "We find: the missing part of 2,339.",
+  "steps": [
+   "Add the parts you know: 2,319.",
+   "Take 2,319 from 2,339: 20.",
+   "So 2,339 = 2,000 + 300 + 20 + 19."
+  ],
+  "why": "2,319 + 20 = 2,339.",
+  "say": [
+   "2,339 is the whole.",
+   "Find the part that is left.",
+   "It is 20."
+  ],
+  "answer": "The missing part is 20.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We decide: is 50 tens = 5,000 true or false?",
+  "steps": [
+   "10 tens is 100.",
+   "50 tens is 5 groups of 10 tens: 500.",
+   "So 50 tens is 500, not 5,000: circle False."
+  ],
+  "why": "5,000 is 500 tens, so 50 tens is too small.",
+  "say": [
+   "10 tens is 100.",
+   "50 tens is 500.",
+   "Circle False."
+  ],
+  "answer": "False. 50 tens = 500.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: the missing part of 2,239 = 2,000 + 100 + ? + 9",
+  "steps": [
+   "Start: 2,239 = 2,000 + 200 + 30 + 9.",
+   "Exchange 1 hundred for 10 tens: 1 hundred is left.",
+   "3 tens and 10 more tens make 13 tens: 130.",
+   "So 2,239 = 2,000 + 100 + 130 + 9."
+  ],
+  "why": "1 hundred is 10 tens, so the number is still 2,239.",
+  "say": [
+   "1 hundred is 10 tens.",
+   "13 tens is 130.",
+   "Add back to check."
+  ],
+  "answer": "The missing part is 130."
+ },
+ "ido-1": {
+  "goal": "We find: the missing part of 2,239 = 1,000 + ? + 30 + 9",
+  "steps": [
+   "Start: 2,239 = 2,000 + 200 + 30 + 9.",
+   "Exchange 1 thousand for 10 hundreds: 1,000 is left.",
+   "2 hundreds and 10 more hundreds make 12 hundreds: 1,200.",
+   "So 2,239 = 1,000 + 1,200 + 30 + 9."
+  ],
+  "why": "1 thousand is 10 hundreds, so the number is still 2,239.",
+  "say": [
+   "1 thousand is 10 hundreds.",
+   "12 hundreds is 1,200.",
+   "Add back to check."
+  ],
+  "answer": "The missing part is 1,200."
+ },
+ "ido-2": {
+  "goal": "We find: the value of 20 hundreds.",
+  "steps": [
+   "10 hundreds is 1,000.",
+   "10 more hundreds is 1,000 more.",
+   "So 20 hundreds is 2,000: circle 2,000."
+  ],
+  "why": "20 hundreds is 2 groups of 10 hundreds.",
+  "say": [
+   "10 hundreds is 1,000.",
+   "20 hundreds is 2,000.",
+   "Circle 2,000."
+  ],
+  "answer": "20 hundreds is 2,000."
+ },
+ "wedo-0": {
+  "goal": "We find: the missing part of 9,572 = 9,000 + 300 + ? + 2",
+  "steps": [
+   "Add the parts you have: 9,000 + 300 + 2 = 9,302.",
+   "Find what is left to 9,572: 9,572 − 9,302 = 270.",
+   "So the missing part is 270."
+  ],
+  "why": "1 hundred went into the tens: 27 tens is 270.",
+  "say": [
+   "Add the parts you have.",
+   "Find what is left.",
+   "It is 270."
+  ],
+  "answer": "The missing part is 270.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-1": {
+  "goal": "We find: the missing part of 6,405 = 4,000 + ? + 5",
+  "steps": [
+   "Add the parts you have: 4,000 + 5 = 4,005.",
+   "Find what is left to 6,405: 6,405 − 4,005 = 2,400.",
+   "So the missing part is 2,400."
+  ],
+  "why": "2 thousands went into the hundreds: 24 hundreds is 2,400.",
+  "say": [
+   "Add the parts you have.",
+   "Find what is left.",
+   "It is 2,400."
+  ],
+  "answer": "The missing part is 2,400.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-2": {
+  "goal": "We find: the missing parts of 2,315 after Dalal exchanges 1 hundred for 10 tens.",
+  "steps": [
+   "Start: 2,315 = 2,000 + 300 + 10 + 5.",
+   "Exchange 1 hundred for 10 tens: 2 hundreds are left, 200.",
+   "1 ten and 10 more tens make 11 tens: 110.",
+   "So 2,315 = 2,000 + 200 + 110 + 5."
+  ],
+  "why": "1 hundred is 10 tens, so the number is still 2,315.",
+  "say": [
+   "2 hundreds is 200.",
+   "11 tens is 110.",
+   "Add back to check."
+  ],
+  "answer": "200 and 110."
+ },
+ "wedo-3": {
+  "goal": "We decide: <, > or = for 32 hundreds and 3,200, then 30 tens + 2 ones and 32.",
+  "steps": [
+   "32 hundreds = 3,200. 3,200 = 3,200.",
+   "30 tens + 2 ones = 300 + 2 = 302.",
+   "302 is greater than 32.",
+   "So 32 hundreds = 3,200 and 30 tens + 2 ones > 32."
+  ],
+  "why": "Find the value of each side, then compare.",
+  "say": [
+   "Find each value.",
+   "3,200 = 3,200.",
+   "302 > 32."
+  ],
+  "answer": "=, >"
+ },
+ "youdo-0": {
+  "goal": "We find: the missing part of 3,472 = 3,000 + 400 + ? + 12",
+  "steps": [
+   "Add the parts you have: 3,000 + 400 + 12 = 3,412.",
+   "Find what is left to 3,472: 3,472 − 3,412 = 60.",
+   "So the missing part is 60."
+  ],
+  "why": "1 ten became 10 ones, so 6 tens are left: 60.",
+  "say": [
+   "Add the parts you have.",
+   "Find what is left.",
+   "It is 60."
+  ],
+  "answer": "The missing part is 60.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-1": {
+  "goal": "We find: the missing part of 5,263 = 5,000 + 100 + ? + 13",
+  "steps": [
+   "Add the parts you have: 5,000 + 100 + 13 = 5,113.",
+   "Find what is left to 5,263: 5,263 − 5,113 = 150.",
+   "So the missing part is 150."
+  ],
+  "why": "15 tens is 150: 1 hundred went into the tens and 1 ten into the ones.",
+  "say": [
+   "Add the parts you have.",
+   "Find what is left.",
+   "It is 150."
+  ],
+  "answer": "The missing part is 150.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-2": {
+  "goal": "We find: the number for 1,000 + 1,300 + 40 + 2.",
+  "steps": [
+   "1,300 is 1 thousand and 3 hundreds.",
+   "Thousands: 1,000 + 1,000 = 2,000.",
+   "Hundreds: 300. Tens: 40. Ones: 2.",
+   "So 1,000 + 1,300 + 40 + 2 = 2,342."
+  ],
+  "why": "Split a part that covers 2 places, then add place by place.",
+  "say": [
+   "1,300 is 1,000 and 300.",
+   "2 thousands, 3 hundreds.",
+   "The number is 2,342."
+  ],
+  "answer": "2,342"
+ },
+ "youdo-3": {
+  "goal": "We find: the missing part of 4,136 = 3,000 + ? + 30 + 6",
+  "steps": [
+   "Start: 4,136 = 4,000 + 100 + 30 + 6.",
+   "Exchange 1 thousand for 10 hundreds: 3,000 is left.",
+   "1 hundred and 10 more hundreds make 11 hundreds: 1,100.",
+   "So 4,136 = 3,000 + 1,100 + 30 + 6."
+  ],
+  "why": "1 thousand is 10 hundreds, so the number is still 4,136.",
+  "say": [
+   "1 thousand is 10 hundreds.",
+   "11 hundreds is 1,100.",
+   "Add back to check."
+  ],
+  "answer": "The missing part is 1,100."
+ },
+ "youdo-4": {
+  "goal": "We decide: which are equal to 4,600?",
+  "steps": [
+   "46 hundreds = 4,600: yes.",
+   "4,000 + 600 = 4,600: yes.",
+   "3 thousands and 16 hundreds = 3,000 + 1,600 = 4,600: yes.",
+   "460 ones = 460: no.",
+   "So circle the first 3 cards."
+  ],
+  "why": "Find the value of each card, then match it to 4,600.",
+  "say": [
+   "Find each value.",
+   "Three make 4,600.",
+   "460 ones is 460."
+  ],
+  "answer": "46 hundreds, 4,000 + 600, 3 thousands and 16 hundreds (460 ones is only 460).",
+  "note": "The card's number list runs together in the lesson text; read with the key and guide."
+ },
+ "youdo-5": {
+  "goal": "We decide: true or false for each one.",
+  "steps": [
+   "20 hundreds = 2,000: True.",
+   "32 tens = 320, not 32: False.",
+   "6,000 + 1,500 = 7,500: True.",
+   "So True, False, True."
+  ],
+  "why": "Find the value of each side; the same value is True.",
+  "say": [
+   "Find each value.",
+   "Same value is True.",
+   "True, False, True."
+  ],
+  "answer": "True. False (32 tens = 320). True."
+ },
+ "youdo-6": {
+  "goal": "We find: 2 new ways to partition 3,472.",
+  "steps": [
+   "Start: 3,472 = 3,000 + 400 + 70 + 2.",
+   "Join 70 and 2: 3,000 + 400 + 72.",
+   "Exchange 1 thousand for 10 hundreds: 2,000 + 1,400 + 72.",
+   "So 3,472 = 3,000 + 400 + 72 and 3,472 = 2,000 + 1,400 + 72."
+  ],
+  "why": "Joining parts or exchanging keeps the whole at 3,472.",
+  "say": [
+   "Join two parts.",
+   "Or exchange 1 thousand.",
+   "Both still make 3,472."
+  ],
+  "answer": "For example 3,000 + 400 + 72 and 2,000 + 1,400 + 72"
+ },
+ "youdo-7": {
+  "goal": "We decide: is 5,000 + 1,400 + 20 + 9 = 51,429?",
+  "steps": [
+   "5,000 + 1,400 = 6,400.",
+   "6,400 + 20 + 9 = 6,429.",
+   "1,400 is 1 thousand and 4 hundreds, not 14 thousands.",
+   "So the total is 6,429: Esraa is not right."
+  ],
+  "why": "Add the parts by value; do not just write the digits side by side.",
+  "say": [
+   "1,400 is 1 thousand, 4 hundreds.",
+   "Add: 6,429.",
+   "Esraa is not right."
+  ],
+  "answer": "5,000 + 1,400 = 6,400. 6,400 + 29 = 6,429. Esraa is not right: 1,400 is 1 thousand and 4 hundreds, so the total is 6,429."
+ }
+}

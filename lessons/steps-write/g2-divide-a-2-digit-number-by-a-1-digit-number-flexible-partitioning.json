@@ -30,5 +30,65 @@
    "Circle 12, 18 and 30."
   ],
   "answer": "12, 18 and 30 are multiples of 3."
+ },
+ "pre-2": {
+  "goal": "We find: 63 ÷ 3.",
+  "steps": [
+   "Split 63 into parts that 3 shares: 60 and 3.",
+   "60 ÷ 3 = 20. 3 ÷ 3 = 1.",
+   "So 63 ÷ 3 = 20 + 1 = 21."
+  ],
+  "why": "Each part is shared by 3, so the part answers add up to 63 ÷ 3.",
+  "say": [
+   "Split into parts 3 shares.",
+   "Divide each part.",
+   "Add the answers."
+  ],
+  "answer": "63 ÷ 3 = 21."
+ },
+ "wedo-1": {
+  "goal": "We find: 72 ÷ 4.",
+  "steps": [
+   "The parts are 40 and 32: the missing part is 32.",
+   "40 ÷ 4 = 10. 32 ÷ 4 = 8.",
+   "So 72 ÷ 4 = 10 + 8 = 18."
+  ],
+  "why": "Each part is shared by 4, so the part answers add up to 72 ÷ 4.",
+  "say": [
+   "Split into parts 4 shares.",
+   "Divide each part.",
+   "Add the answers."
+  ],
+  "answer": "72 ÷ 4 = 18."
+ },
+ "youdo-2": {
+  "goal": "We find: 38 ÷ 2.",
+  "steps": [
+   "The parts are 20 and 18: the missing part is 18.",
+   "20 ÷ 2 = 10. 18 ÷ 2 = 9.",
+   "So 38 ÷ 2 = 10 + 9 = 19."
+  ],
+  "why": "Each part is shared by 2, so the part answers add up to 38 ÷ 2.",
+  "say": [
+   "Split into parts 2 shares.",
+   "Divide each part.",
+   "Add the answers."
+  ],
+  "answer": "38 ÷ 2 = 19."
+ },
+ "youdo-4": {
+  "goal": "We find: 57 ÷ 3.",
+  "steps": [
+   "Split 57 into parts that 3 shares: 30 and 27.",
+   "30 ÷ 3 = 10. 27 ÷ 3 = 9.",
+   "So 57 ÷ 3 = 10 + 9 = 19."
+  ],
+  "why": "Each part is shared by 3, so the part answers add up to 57 ÷ 3.",
+  "say": [
+   "Split into parts 3 shares.",
+   "Divide each part.",
+   "Add the answers."
+  ],
+  "answer": "57 ÷ 3 = 19."
  }
 }

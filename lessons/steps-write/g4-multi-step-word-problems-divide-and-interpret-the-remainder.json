@@ -13,5 +13,36 @@
    "7 is a factor of 42."
   ],
   "answer": "Yes, 7 is a factor of 42. 7 × 6 = 42."
+ },
+ "warm-2": {
+  "goal": "We find: the number for 3 thousands, 4 hundreds, 0 tens, 5 ones.",
+  "steps": [
+   "Write each count in its place in a place value chart.",
+   "Thousands: 3. Hundreds: 4. Tens: 0. Ones: 5.",
+   "So the number is 3,405."
+  ],
+  "why": "Each digit sits in its own place; a 0 holds the empty tens.",
+  "say": [
+   "One digit for each place.",
+   "Write 0 in an empty place.",
+   "The number is 3,405."
+  ],
+  "answer": "The number is 3,405."
+ },
+ "pre-1": {
+  "goal": "We find: 29 ÷ 6.",
+  "steps": [
+   "Tens: 2 ÷ 6 = 0 r 2. Exchange 2 tens for 20 ones.",
+   "Ones: 29 ÷ 6 = 4 r 5.",
+   "So 29 ÷ 6 = 4 r 5."
+  ],
+  "why": "Share one place at a time from the left; any left over is exchanged for 10 of the next place. What cannot be shared at the end is the remainder.",
+  "say": [
+   "Start at the left.",
+   "Exchange what is left over.",
+   "Write each answer on top.",
+   "The rest is the remainder."
+  ],
+  "answer": "29 ÷ 6 = 4 r 5."
  }
 }

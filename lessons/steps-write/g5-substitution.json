@@ -12,5 +12,21 @@
    "35 hundredths is 0.35."
   ],
   "answer": "35 hundredths = 0.35."
+ },
+ "warm-2": {
+  "goal": "We find: the area of the rectangle.",
+  "steps": [
+   "7 cm along the top, 5 cm down the side.",
+   "That is 5 rows of 7 square cm.",
+   "7 × 5 = 35.",
+   "So the area is 35 cm²."
+  ],
+  "why": "Each row has 7 squares and there are 5 rows, so multiply.",
+  "say": [
+   "Length times width.",
+   "7 × 5 = 35.",
+   "Say the square units."
+  ],
+  "answer": "The area is 35 cm²."
  }
 }

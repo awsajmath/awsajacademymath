@@ -1,0 +1,19 @@
+{
+ "warm-1": {
+  "goal": "We find: 2,436 ÷ 6.",
+  "steps": [
+   "Thousands: 2 ÷ 6 = 0 r 2. Exchange 2 thousands for 20 hundreds.",
+   "Hundreds: 24 ÷ 6 = 4.",
+   "Tens: 3 ÷ 6 = 0 r 3. Exchange 3 tens for 30 ones.",
+   "Ones: 36 ÷ 6 = 6.",
+   "So 2,436 ÷ 6 = 406."
+  ],
+  "why": "Share one place at a time from the left; any left over is exchanged for 10 of the next place.",
+  "say": [
+   "Start at the left.",
+   "Exchange what is left over.",
+   "Write each answer on top."
+  ],
+  "answer": "2,436 ÷ 6 = 406."
+ }
+}

@@ -1,0 +1,127 @@
+{
+ "exit-0": {
+  "goal": "We find: 868 ÷ 4.",
+  "steps": [
+   "Split 868 into parts that 4 shares: 800 and 68.",
+   "800 ÷ 4 = 200. 68 ÷ 4 = 17.",
+   "So 868 ÷ 4 = 200 + 17 = 217."
+  ],
+  "why": "Each part is shared by 4, so the part answers add up to 868 ÷ 4.",
+  "say": [
+   "Split into parts 4 shares.",
+   "Divide each part.",
+   "Add the answers."
+  ],
+  "answer": "868 ÷ 4 = 217.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: 560 ÷ 4.",
+  "steps": [
+   "Split 560 into parts that 4 shares: 400 and 160.",
+   "400 ÷ 4 = 100. 160 ÷ 4 = 40.",
+   "So 560 ÷ 4 = 100 + 40 = 140."
+  ],
+  "why": "Each part is shared by 4, so the part answers add up to 560 ÷ 4.",
+  "say": [
+   "Split into parts 4 shares.",
+   "Divide each part.",
+   "Add the answers."
+  ],
+  "answer": "560 ÷ 4 = 140."
+ },
+ "pre-0": {
+  "goal": "We find: 600 ÷ 6.",
+  "steps": [
+   "Hundreds: 6 ÷ 6 = 1.",
+   "Tens: 0 ÷ 6 = 0.",
+   "Ones: 0 ÷ 6 = 0.",
+   "So 600 ÷ 6 = 100."
+  ],
+  "why": "Share one place at a time from the left; any left over is exchanged for 10 of the next place.",
+  "say": [
+   "Start at the left.",
+   "Exchange what is left over.",
+   "Write each answer on top."
+  ],
+  "answer": "600 ÷ 6 = 100."
+ },
+ "pre-1": {
+  "goal": "We find: 180 ÷ 6.",
+  "steps": [
+   "Hundreds: 1 ÷ 6 = 0 r 1. Exchange 1 hundred for 10 tens.",
+   "Tens: 18 ÷ 6 = 3.",
+   "Ones: 0 ÷ 6 = 0.",
+   "So 180 ÷ 6 = 30."
+  ],
+  "why": "Share one place at a time from the left; any left over is exchanged for 10 of the next place.",
+  "say": [
+   "Start at the left.",
+   "Exchange what is left over.",
+   "Write each answer on top."
+  ],
+  "answer": "180 ÷ 6 = 30."
+ },
+ "pre-2": {
+  "goal": "We find: 84 ÷ 4.",
+  "steps": [
+   "Tens: 8 ÷ 4 = 2.",
+   "Ones: 4 ÷ 4 = 1.",
+   "So 84 ÷ 4 = 21."
+  ],
+  "why": "Share one place at a time from the left; any left over is exchanged for 10 of the next place.",
+  "say": [
+   "Start at the left.",
+   "Exchange what is left over.",
+   "Write each answer on top."
+  ],
+  "answer": "84 ÷ 4 = 21."
+ },
+ "warm-1": {
+  "goal": "We find: 1,368 ÷ 4.",
+  "steps": [
+   "Thousands: 1 ÷ 4 = 0 r 1. Exchange 1 thousand for 10 hundreds.",
+   "Hundreds: 13 ÷ 4 = 3 r 1. Exchange 1 hundred for 10 tens.",
+   "Tens: 16 ÷ 4 = 4.",
+   "Ones: 8 ÷ 4 = 2.",
+   "So 1,368 ÷ 4 = 342."
+  ],
+  "why": "Share one place at a time from the left; any left over is exchanged for 10 of the next place.",
+  "say": [
+   "Start at the left.",
+   "Exchange what is left over.",
+   "Write each answer on top."
+  ],
+  "answer": "1,368 ÷ 4 = 342."
+ },
+ "youdo-0": {
+  "goal": "We find: 840 ÷ 4.",
+  "steps": [
+   "Split 840 into parts that 4 shares: 800 and 40.",
+   "800 ÷ 4 = 200. 40 ÷ 4 = 10.",
+   "So 840 ÷ 4 = 200 + 10 = 210."
+  ],
+  "why": "Each part is shared by 4, so the part answers add up to 840 ÷ 4.",
+  "say": [
+   "Split into parts 4 shares.",
+   "Divide each part.",
+   "Add the answers."
+  ],
+  "answer": "840 ÷ 4 = 210."
+ },
+ "youdo-1": {
+  "goal": "We find: 636 ÷ 6.",
+  "steps": [
+   "Split 636 into parts that 6 shares: 600 and 36.",
+   "600 ÷ 6 = 100. 36 ÷ 6 = 6.",
+   "So 636 ÷ 6 = 100 + 6 = 106."
+  ],
+  "why": "Each part is shared by 6, so the part answers add up to 636 ÷ 6.",
+  "say": [
+   "Split into parts 6 shares.",
+   "Divide each part.",
+   "Add the answers."
+  ],
+  "answer": "636 ÷ 6 = 106."
+ }
+}

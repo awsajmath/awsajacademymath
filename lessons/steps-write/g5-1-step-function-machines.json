@@ -1,0 +1,18 @@
+{
+ "warm-3": {
+  "goal": "We find: 672 ÷ 4.",
+  "steps": [
+   "Hundreds: 6 ÷ 4 = 1 r 2. Exchange 2 hundreds for 20 tens.",
+   "Tens: 27 ÷ 4 = 6 r 3. Exchange 3 tens for 30 ones.",
+   "Ones: 32 ÷ 4 = 8.",
+   "So 672 ÷ 4 = 168."
+  ],
+  "why": "Share one place at a time from the left; any left over is exchanged for 10 of the next place.",
+  "say": [
+   "Start at the left.",
+   "Exchange what is left over.",
+   "Write each answer on top."
+  ],
+  "answer": "672 ÷ 4 = 168."
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "warm-1": {
+  "goal": "We find: the area of the rectangle.",
+  "steps": [
+   "6 cm along the top, 4 cm down the side.",
+   "That is 4 rows of 6 square cm.",
+   "6 × 4 = 24.",
+   "So the area is 24 square cm."
+  ],
+  "why": "Each row has 6 squares and there are 4 rows, so multiply.",
+  "say": [
+   "Length times width.",
+   "6 × 4 = 24.",
+   "Say the square units."
+  ],
+  "answer": "The area is 24 square cm."
+ }
+}

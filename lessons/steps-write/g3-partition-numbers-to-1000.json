@@ -43,5 +43,322 @@
    "The other part is 3."
   ],
   "answer": "93 = 90 + 3."
+ },
+ "exit-0": {
+  "goal": "We find: 486 in parts by place.",
+  "steps": [
+   "Write 486 in a place value chart.",
+   "4 hundreds is 400. 8 tens is 80. 6 ones is 6.",
+   "So 486 = 400 + 80 + 6."
+  ],
+  "why": "Each digit is worth its place, so the parts add up to 486.",
+  "say": [
+   "Find each digit.",
+   "Say what it is worth.",
+   "486 = 400 + 80 + 6."
+  ],
+  "answer": "486 = 400 + 80 + 6.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: 250 and 405 in 2 parts.",
+  "steps": [
+   "250 is 2 hundreds and 5 tens: 200 + 50.",
+   "405 is 4 hundreds and 5 ones: 400 + 5.",
+   "So 250 = 200 + 50 and 405 = 400 + 5."
+  ],
+  "why": "A 0 digit gets no part.",
+  "say": [
+   "Find each digit.",
+   "Skip the 0.",
+   "200 + 50 and 400 + 5."
+  ],
+  "answer": "250 = 200 + 50. 405 = 400 + 5.",
+  "note": "The Exit key is empty and the numbers are only in the card's picture; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: 259 in parts by place.",
+  "steps": [
+   "Write 259 in a place value chart.",
+   "2 hundreds is 200. 5 tens is 50. 9 ones is 9.",
+   "So 259 = 200 + 50 + 9."
+  ],
+  "why": "Each digit is worth its place, so the parts add up to 259.",
+  "say": [
+   "Find each digit.",
+   "Say what it is worth.",
+   "259 = 200 + 50 + 9."
+  ],
+  "answer": "259 = 200 + 50 + 9."
+ },
+ "ido-1": {
+  "goal": "We find: 182 in parts by place.",
+  "steps": [
+   "Write 182 in a place value chart.",
+   "1 hundred is 100. 8 tens is 80. 2 ones is 2.",
+   "So 182 = 100 + 80 + 2."
+  ],
+  "why": "Each digit is worth its place, so the parts add up to 182.",
+  "say": [
+   "Find each digit.",
+   "Say what it is worth.",
+   "182 = 100 + 80 + 2."
+  ],
+  "answer": "182 = 100 + 80 + 2."
+ },
+ "ido-2": {
+  "goal": "We find: 609 in parts by place.",
+  "steps": [
+   "Write 609 in a place value chart.",
+   "6 hundreds is 600. 9 ones is 9.",
+   "A 0 digit gets no part: tens.",
+   "So 609 = 600 + 9."
+  ],
+  "why": "Each digit is worth its place, so the parts add up to 609.",
+  "say": [
+   "Find each digit.",
+   "Say what it is worth.",
+   "609 = 600 + 9."
+  ],
+  "answer": "609 = 600 + 9."
+ },
+ "wedo-0": {
+  "goal": "We find: 538 in parts from 5 hundreds, 3 tens, 8 ones.",
+  "steps": [
+   "5 hundreds is 500.",
+   "3 tens is 30.",
+   "8 ones is 8.",
+   "So 538 = 500 + 30 + 8."
+  ],
+  "why": "Each digit is worth its place, so the parts add to 538.",
+  "say": [
+   "Find each digit.",
+   "Say what it is worth.",
+   "538 = 500 + 30 + 8."
+  ],
+  "answer": "538 = 500 + 30 + 8"
+ },
+ "wedo-1": {
+  "goal": "We find: 425 in parts by place.",
+  "steps": [
+   "Write 425 in a place value chart.",
+   "4 hundreds is 400. 2 tens is 20. 5 ones is 5.",
+   "So 425 = 400 + 20 + 5."
+  ],
+  "why": "Each digit is worth its place, so the parts add up to 425.",
+  "say": [
+   "Find each digit.",
+   "Say what it is worth.",
+   "425 = 400 + 20 + 5."
+  ],
+  "answer": "425 = 400 + 20 + 5."
+ },
+ "wedo-2": {
+  "goal": "We find: the missing parts of 735.",
+  "steps": [
+   "The 7 is worth 700.",
+   "The 3 is worth 30.",
+   "So the 5 is worth 5: 735 = 700 + 30 + 5."
+  ],
+  "why": "Each digit is worth its place.",
+  "say": [
+   "Find each digit.",
+   "Say what it is worth.",
+   "735 = 700 + 30 + 5."
+  ],
+  "answer": "30 and 5. 735 = 700 + 30 + 5.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-3": {
+  "goal": "We find: the number shown and its parts.",
+  "steps": [
+   "Count each column: 6 hundreds, 3 tens, 1 one.",
+   "The number is 631.",
+   "So 631 = 600 + 30 + 1."
+  ],
+  "why": "Each count is worth its place.",
+  "say": [
+   "Count each column.",
+   "The number is 631.",
+   "600 + 30 + 1."
+  ],
+  "answer": "6 hundreds, 3 tens, 1 one. 631 = 600 + 30 + 1.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-4": {
+  "goal": "We find: 283 in parts by place.",
+  "steps": [
+   "Write 283 in a place value chart.",
+   "2 hundreds is 200. 8 tens is 80. 3 ones is 3.",
+   "So 283 = 200 + 80 + 3."
+  ],
+  "why": "Each digit is worth its place, so the parts add up to 283.",
+  "say": [
+   "Find each digit.",
+   "Say what it is worth.",
+   "283 = 200 + 80 + 3."
+  ],
+  "answer": "283 = 200 + 80 + 3."
+ },
+ "youdo-0": {
+  "goal": "We find: 364 in parts by place.",
+  "steps": [
+   "Write 364 in a place value chart.",
+   "3 hundreds is 300. 6 tens is 60. 4 ones is 4.",
+   "So 364 = 300 + 60 + 4."
+  ],
+  "why": "Each digit is worth its place, so the parts add up to 364.",
+  "say": [
+   "Find each digit.",
+   "Say what it is worth.",
+   "364 = 300 + 60 + 4."
+  ],
+  "answer": "364 = 300 + 60 + 4."
+ },
+ "youdo-1": {
+  "goal": "We find: 452 in parts by place.",
+  "steps": [
+   "Write 452 in a place value chart.",
+   "4 hundreds is 400. 5 tens is 50. 2 ones is 2.",
+   "So 452 = 400 + 50 + 2."
+  ],
+  "why": "Each digit is worth its place, so the parts add up to 452.",
+  "say": [
+   "Find each digit.",
+   "Say what it is worth.",
+   "452 = 400 + 50 + 2."
+  ],
+  "answer": "452 = 400 + 50 + 2."
+ },
+ "youdo-2": {
+  "goal": "We find: 173 in parts by place.",
+  "steps": [
+   "Write 173 in a place value chart.",
+   "1 hundred is 100. 7 tens is 70. 3 ones is 3.",
+   "So 173 = 100 + 70 + 3."
+  ],
+  "why": "Each digit is worth its place, so the parts add up to 173.",
+  "say": [
+   "Find each digit.",
+   "Say what it is worth.",
+   "173 = 100 + 70 + 3."
+  ],
+  "answer": "173 = 100 + 70 + 3."
+ },
+ "youdo-3": {
+  "goal": "We find: the missing parts of 491.",
+  "steps": [
+   "The whole is 491. The hundreds part is 400.",
+   "The 9 is in the tens place: 90.",
+   "So the ones part is 1: 491 = 400 + 90 + 1."
+  ],
+  "why": "Each digit is worth its place.",
+  "say": [
+   "Find each digit.",
+   "The 9 is 90.",
+   "491 = 400 + 90 + 1."
+  ],
+  "answer": "491 = 400 + 90 + 1.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-4": {
+  "goal": "We find: the number shown and its parts.",
+  "steps": [
+   "Count the 100 counters: 200.",
+   "Count the 10 counters: 10.",
+   "Count the 1 counters: 6.",
+   "So 216 = 200 + 10 + 6."
+  ],
+  "why": "Each counter is worth its label.",
+  "say": [
+   "Count each kind.",
+   "Add the values.",
+   "216 = 200 + 10 + 6."
+  ],
+  "answer": "216 = 200 + 10 + 6.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-5": {
+  "goal": "We find: the missing parts of 328, 249 and 804.",
+  "steps": [
+   "328 has 20 and 8: the 3 hundreds part is missing, 300.",
+   "249 has 200 and 9: the 4 tens part is missing, 40.",
+   "804 has 4: the 8 hundreds part is missing, 800.",
+   "So the missing parts are 300, 40 and 800."
+  ],
+  "why": "Find the place with no part, then write that digit’s value.",
+  "say": [
+   "Read the whole.",
+   "Find the missing place.",
+   "Write its value."
+  ],
+  "answer": "300 · 40 · 800",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-6": {
+  "goal": "We find: the number shown and its parts.",
+  "steps": [
+   "Count the hundreds: 500.",
+   "Count the tens: none, so 0.",
+   "Count the ones: 7.",
+   "So 507 = 500 + 7."
+  ],
+  "why": "The 0 holds the tens place; there is no tens part.",
+  "say": [
+   "Count each column.",
+   "No tens: write 0.",
+   "507 = 500 + 7."
+  ],
+  "answer": "507 = 500 + 7.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-7": {
+  "goal": "We decide: is 435 = 4 + 3 + 5?",
+  "steps": [
+   "Add Nasser’s parts: 4 + 3 + 5 = 12.",
+   "12 is not 435.",
+   "Each digit is worth its place: 400, 30, 5.",
+   "So Nasser is not correct: 435 = 400 + 30 + 5."
+  ],
+  "why": "The 4 is 4 hundreds and the 3 is 3 tens.",
+  "say": [
+   "4 + 3 + 5 is 12.",
+   "Use each value.",
+   "435 = 400 + 30 + 5."
+  ],
+  "answer": "No. 435 = 400 + 30 + 5."
+ },
+ "youdo-8": {
+  "goal": "We find: a number greater than 500 from the 3 cards, and its parts.",
+  "steps": [
+   "The hundreds digit must be more than 5: use 6 or 8.",
+   "Put 6 first, then 3 and 8: 638.",
+   "So 638 = 600 + 30 + 8 (683, 836 or 863 work too)."
+  ],
+  "why": "A 3-digit number is greater than 500 when its hundreds digit is more than 5.",
+  "say": [
+   "Put 6 or 8 first.",
+   "Make 638.",
+   "638 = 600 + 30 + 8."
+  ],
+  "answer": "e.g. 638 = 600 + 30 + 8 (or 683, 836, 863).",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-9": {
+  "goal": "We find: the numbers made by the parts.",
+  "steps": [
+   "900 + 40: 9 hundreds, 4 tens, 0 ones: 940.",
+   "700 + 5: 7 hundreds, 0 tens, 5 ones: 705.",
+   "200 + 60 + 3, in any order: 263.",
+   "So the numbers are 940, 705 and 263."
+  ],
+  "why": "Each part fills its place, even out of order; 0 holds an empty place.",
+  "say": [
+   "Find the hundreds first.",
+   "Write 0 in an empty place.",
+   "940, 705 and 263."
+  ],
+  "answer": "940 · 705 · 263",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  }
 }
