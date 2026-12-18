@@ -3,7 +3,7 @@
    steps, each with its own picture. A problem no template reads keeps the lines from its Concrete/visual card.
    Look: Tim's approved /mnt/project-files/large/L6/q/steps-make-see-write.png (given numbers in colored boxes: the first
    red, the second blue; moves in gold; the answer is never shaded).
-   Types built: make-10-to-add, number-bonds, times-table-array, count-sequence, shapes-2d, fraction-of-shape, add-sub-one-place, rounding, quick-fact, time-durations, fraction-of-set, count-money, powers-of-10, number-line-position, count-objects, factors-multiples-primes, convert-units, compare-measures, tens-ones, fraction-decimal-percent, compare-multi-digit, place-value-3-4-digit, divide-by-1-digit, perimeter. */
+   Types built: make-10-to-add, number-bonds, times-table-array, count-sequence, shapes-2d, fraction-of-shape, add-sub-one-place, rounding, quick-fact, time-durations, fraction-of-set, count-money, powers-of-10, number-line-position, count-objects, factors-multiples-primes, convert-units, compare-measures, tens-ones, fraction-decimal-percent, compare-multi-digit, place-value-3-4-digit, divide-by-1-digit, perimeter, area-rectangles. */
 (function () {
   'use strict';
   if (window.AwsajCPATypes) return;
@@ -6463,6 +6463,537 @@
       return { type: 'perimeter', kind, make: [], see: [qk || last], full: true };
     }
     return { type: 'perimeter', kind, make, see, full: true };
+  } });
+
+  /* ---------------------------------------------------------------- area-rectangles: area by counting squares, of rectangles and
+     rectilinear shapes (G3-G5). Count the squares of a shape on a grid (row by row; half squares paired), a rectangle as rows of
+     squares (skip count in the row size, or the times fact the card writes, on a number line), a missing side from the area (the
+     inverse: count up in the known side to the area and count the jumps), rectilinear shapes split into rectangles as the card
+     splits them (its split line, its colors, or its own A and B sizes) or a whole rectangle take away the cut-out, area stories,
+     comparing areas, and area with the perimeter of a rectangle. The shape is read from the card's picture (grid cells, half
+     cells, an outline drawn to scale with its side labels, split lines) or built from the words. Make it (always): square tiles,
+     rows of tiles, tiles pushed together or taken away. See it: the shape drawn big on a grid, rows counted. Quick: See it only.
+     Left out: triangles, parallelograms, fractions of a unit, estimates, drawing, reasoning (says, true or false, explain),
+     which calculation, factor pairs, square numbers, the area model for multiplying. Times facts the card writes as a bare fact
+     stay with times-table-array (held). */
+  const AR_LEN = '(cm|mm|km|m|feet|foot|ft|inches|inch|in|yards?|yd|units?)';
+  const arWhite = f => /^(white|#fff|#ffffff|none|)$/i.test(f || '');
+  const arDark = s => /^(#222|#222222|#000|#000000|black)$/i.test(s || '');
+  const arRed = s => /^#c0392b$/i.test(s || '');
+  function arRead(el) {
+    if (!el || !el.querySelectorAll) return null;
+    const svgs = [...el.querySelectorAll('svg')].filter(x => !(x.parentElement && x.parentElement.closest('svg')) && !x.closest('.answer'));
+    if (!svgs.length) return { none: true };
+    if (svgs.length > 1) return null;
+    const S = svgs[0], A = (n, k) => parseFloat(n.getAttribute(k));
+    let bad = false;
+    const off = n => { let x = 0, y = 0; for (let p = n.parentElement; p && p !== S; p = p.parentElement) { const tf = (p.getAttribute('transform') || '').trim(); if (!tf) continue;
+      const m = /^translate\(\s*([-\d.]+)[ ,]+([-\d.]+)\s*\)$/.exec(tf); if (!m) { bad = true; return [0, 0]; } x += +m[1]; y += +m[2]; } return [x, y]; };
+    const sq = [], outl = [], halves = [], tris = [], glines = [], rlines = [], texts = [];
+    S.querySelectorAll('rect').forEach(r => { const o = off(r), x = A(r, 'x') + o[0], y = A(r, 'y') + o[1], w = A(r, 'width'), h = A(r, 'height'), f = (r.getAttribute('fill') || '').toLowerCase(), st = (r.getAttribute('stroke') || '').toLowerCase(), sw = A(r, 'stroke-width') || 0;
+      if (!(w > 0 && h > 0)) return;
+      if (Math.abs(w - h) < .6 && w >= 12 && w <= 80 && !(arDark(st) && sw >= 2.5 && arWhite(f))) sq.push({ x, y, s: w, fill: arWhite(f) ? '' : f });
+      else if (arDark(st) && sw >= 2.5) outl.push([[x, y], [x + w, y], [x + w, y + h], [x, y + h]]);
+      else bad = bad || !arWhite(f); });
+    S.querySelectorAll('polygon').forEach(p => { const o = off(p), st = (p.getAttribute('stroke') || '').toLowerCase(), sw = A(p, 'stroke-width') || 0, f = (p.getAttribute('fill') || '').toLowerCase();
+      const pts = (p.getAttribute('points') || '').trim().split(/\s+/).map(q => q.split(',').map(Number)).map(([x, y]) => [x + o[0], y + o[1]]);
+      if (!(pts.length >= 3 && pts.every(q => q.length === 2 && q.every(isFinite)))) return;
+      if (pts.length === 3 && arDark(st) && !arWhite(f)) tris.push({ pts, fill: f });
+      else if (arDark(st) && sw >= 2.5) outl.push(pts);
+      else if (!arDark(st) && !st && /^#222$/i.test(f)) {}   // arrow heads
+      else bad = true; });
+    S.querySelectorAll('path').forEach(p => { const st = (p.getAttribute('stroke') || '').toLowerCase(), sw = A(p, 'stroke-width') || 0, d = (p.getAttribute('d') || '').trim(), f = (p.getAttribute('fill') || '').toLowerCase();
+      if (/^M[\d.,\s-]+(?:L[\d.,\s-]+)+Z$/i.test(d) && arDark(st) && sw >= 2.5) { const o = off(p); outl.push([...d.matchAll(/[ML]\s*([-\d.]+)[ ,]\s*([-\d.]+)/gi)].map(m => [+m[1] + o[0], +m[2] + o[1]])); return; }
+      if (/^M[\d.,\s-]+(?:L[\d.,\s-]+){2}$/i.test(d) && arDark(st) && sw < 2.5 && arWhite(f)) return;   // right angle marks
+      bad = true; });
+    S.querySelectorAll('line').forEach(l => { const o = off(l), st = (l.getAttribute('stroke') || '').toLowerCase(), q = [A(l, 'x1') + o[0], A(l, 'y1') + o[1], A(l, 'x2') + o[0], A(l, 'y2') + o[1]];
+      if (arRed(st)) rlines.push(q); else if (arDark(st)) { /* dimension lines */ } else glines.push(q); });
+    if (S.querySelector('circle, ellipse, image')) return null;
+    S.querySelectorAll('text').forEach(t => { const o = off(t), s = t.textContent.replace(/\s+/g, ' ').trim(); if (s) texts.push({ s, x: A(t, 'x') + o[0], y: A(t, 'y') + o[1], f: A(t, 'font-size') || 20, a: t.getAttribute('text-anchor') || 'start' }); });
+    if (bad) return null;
+    // dedupe outlines (a filled copy and an unfilled copy)
+    const key = p => p.map(q => q.map(v => Math.round(v)).join(',')).join(' '), seen = new Set();
+    const ol = outl.filter(p => { const k = key(p); if (seen.has(k)) return false; seen.add(k); return true; });
+    return { sq, outl: ol, tris, glines, rlines, texts };
+  }
+  const arTxtC = t => { const w = .55 * t.f * t.s.length; return [t.x + (t.a === 'start' ? w / 2 : t.a === 'end' ? -w / 2 : 0), t.y - .33 * t.f]; };
+  const arPip = (x, y, P) => { let c = false; for (let j = 0, k = P.length - 1; j < P.length; k = j++) { const [xi, yi] = P[j], [xk, yk] = P[k]; if ((yi > y) !== (yk > y) && x < (xk - xi) * (y - yi) / (yk - yi) + xi) c = !c; } return c; };
+  // the picture as unit shapes: comps [{cells: Set 'i,j', halves: [{i, j, c}], fill: {'i,j': color}, px: {x0, y0, u}, name}], plus labels on the outline sides
+  function arModel(R) {
+    if (!R || R.none) return null;
+    const out = { comps: [], grid: false, labels: [], names: [], keyUnit: '' };
+    // texts: the key ("= 1 square unit"), side labels ("6 cm", "4", "?"), names (A, B, a ... d)
+    const lab = [], names = [];
+    for (const t of R.texts) { let m;
+      if (/^=\s*1\s*(square units?|cm²|m²|square cm|square m)$/.test(t.s)) { out.keyUnit = t.s.replace(/^=\s*1\s*/, ''); out.key = t; continue; }
+      if ((m = new RegExp(`^(\\d+(?:\\.\\d+)?)\\s*${AR_LEN}?$`).exec(t.s))) { lab.push({ v: +m[1], u: m[2] || '', t }); continue; }
+      if (t.s === '?') { lab.push({ sym: '?', t }); continue; }
+      if (/^[A-Da-d]$/.test(t.s)) { names.push(t); continue; }
+      return null; }
+    const filled = R.sq.filter(c => c.fill), white = R.sq.filter(c => !c.fill);
+    // the key square: a filled square on the line of the key text
+    let cells = filled;
+    if (out.key) { const kc = out.key; cells = filled.filter(c => !(Math.abs(c.y + c.s / 2 - (kc.y - .33 * kc.f)) < c.s && kc.x - (c.x + c.s) < c.s * 1.5 && kc.x > c.x)); if (filled.length - cells.length !== 1) return null; }
+    const sizes = cells.concat(white).map(c => c.s);
+    let u = sizes.length ? sizes.sort((a, b) => a - b)[Math.floor(sizes.length / 2)] : 0;
+    if (!u && R.glines.length >= 3) { const xs = [...new Set(R.glines.filter(l => Math.abs(l[0] - l[2]) < .5).map(l => Math.round(l[0] * 10) / 10))].sort((a, b) => a - b);
+      const gs = xs.slice(1).map((x, i) => x - xs[i]).filter(g => g > 4); if (gs.length) { const g = Math.min(...gs); if (gs.every(x => Math.abs(x / g - Math.round(x / g)) < .05)) u = g; } }
+    out.grid = !!(white.length || R.glines.length >= 3);
+    const lat = (v, o) => { const k = (v - o) / u; return Math.abs(k - Math.round(k)) < .08 ? Math.round(k) : null; };
+    if (cells.length) {
+      if (cells.some(c => Math.abs(c.s - u) > 1.2)) return null;
+      // shapes drawn side by side, each on its own lattice: move each group left or right onto the first one's lattice (a gap of at least 1 square kept)
+      { const gx0 = Math.min(...cells.map(c => c.x));
+        if (cells.some(c => lat(c.x, gx0) == null)) {
+          if (lab.length || R.tris.length || white.length) return null;
+          const grp = [], gi = new Map();
+          cells.forEach(c => { if (gi.has(c)) return; const g = [c], st = [c]; gi.set(c, g);
+            while (st.length) { const a = st.pop(); cells.forEach(b => { if (gi.has(b)) return; const dx = Math.abs(b.x - a.x), dy = Math.abs(b.y - a.y); if ((dx < u * 1.1 && dy < 1.2) || (dy < u * 1.1 && dx < 1.2)) { gi.set(b, g); g.push(b); st.push(b); } }); }
+            grp.push(g); });
+          grp.forEach(g => { g.x0 = Math.min(...g.map(c => c.x)); g.x1 = Math.max(...g.map(c => c.x + c.s)); });
+          grp.sort((a, b) => a.x0 - b.x0); let edge = null;
+          for (const g of grp) { if (g.some(c => lat(c.x, g.x0) == null)) return null;
+            let k = Math.round((g.x0 - gx0) / u); if (edge != null && k < edge + 1) k = edge + 1; g.dx = gx0 + k * u - g.x0; edge = k + Math.round((g.x1 - g.x0) / u); }
+          const sh = x => { let best = grp[0], bd = 1e9; grp.forEach(g => { const d = Math.max(g.x0 - x, 0, x - g.x1); if (d < bd) { bd = d; best = g; } }); return best.dx; };
+          cells = grp.flatMap(g => g.map(c => Object.assign({}, c, { x: c.x + g.dx })));
+          names.forEach((t, k) => { const [cx] = arTxtC(t); names[k] = Object.assign({}, t, { x: t.x + sh(cx) }); }); } }
+      const x0 = Math.min(...cells.map(c => c.x)), y0 = Math.min(...cells.map(c => c.y)), at = new Map();
+      for (const c of cells) { const i = lat(c.x, x0), j = lat(c.y, y0); if (i == null || j == null) return null; at.set(i + ',' + j, c.fill); }
+      // half cells: right triangles one cell big (c: the corner with the right angle)
+      const hs = [];
+      for (const tr of R.tris) { const xs = tr.pts.map(p => p[0]), ys = tr.pts.map(p => p[1]), bx = Math.min(...xs), by = Math.min(...ys);
+        if (Math.abs(Math.max(...xs) - bx - u) > 1.2 || Math.abs(Math.max(...ys) - by - u) > 1.2) return null;
+        const i = lat(bx, x0), j = lat(by, y0); if (i == null || j == null) return null;
+        const rc = tr.pts.find(p => tr.pts.filter(q => q !== p).some(q => Math.abs(q[0] - p[0]) < .5) && tr.pts.filter(q => q !== p).some(q => Math.abs(q[1] - p[1]) < .5)); if (!rc) return null;
+        hs.push({ i, j, c: (rc[1] - by < u / 2 ? 't' : 'b') + (rc[0] - bx < u / 2 ? 'l' : 'r') }); }
+      // components: cells that share a side (a half cell joins the cell its legs touch)
+      const keys = [...at.keys()], seenK = new Set();
+      for (const k0 of keys) { if (seenK.has(k0)) continue; const comp = new Set([k0]), st = [k0]; seenK.add(k0);
+        while (st.length) { const [i, j] = st.pop().split(',').map(Number); [[1, 0], [-1, 0], [0, 1], [0, -1]].forEach(([a, b]) => { const k = (i + a) + ',' + (j + b); if (at.has(k) && !seenK.has(k)) { seenK.add(k); comp.add(k); st.push(k); } }); }
+        const fill = {}; comp.forEach(k => { fill[k] = at.get(k); });
+        out.comps.push({ cells: comp, halves: [], fill }); }
+      for (const h of hs) { const legs = [[h.c[1] === 'l' ? -1 : 1, 0], [0, h.c[0] === 't' ? -1 : 1]];
+        const cs = out.comps.filter(c => legs.some(([a, b]) => c.cells.has((h.i + a) + ',' + (h.j + b)))); if (cs.length !== 1) return null; cs[0].halves.push(h); }
+      out.comps.forEach(c => { c.px = { x0, y0, u }; });
+      // a drawn outline with the cells (an L with colored parts): it must hold every cell
+      if (R.outl.length > 1) return null;
+      if (R.outl.length === 1) { const P = R.outl[0]; for (const c of cells) if (!arPip(c.x + c.s / 2, c.y + c.s / 2, P)) return null; out.outline = P; }
+    } else {
+      if (R.outl.length !== 1 || R.tris.length) return null;
+      let P = peTidy(R.outl[0].slice()); if (P.length < 4 || P.length > 12) return null;
+      const n = P.length, sides = P.map((a, i) => { const b = P[(i + 1) % n]; return { a, b, px: Math.hypot(b[0] - a[0], b[1] - a[1]), ax: Math.abs(a[1] - b[1]) < 1 ? 'h' : Math.abs(a[0] - b[0]) < 1 ? 'v' : '' }; });
+      if (sides.some(s => !s.ax)) return null;   // rectilinear only (a parallelogram or a triangle is left out)
+      if (!u) {
+        // no grid: the scale from the side labels (the picture is drawn to scale): one scale makes every side a whole number and every label a side
+        const nums = lab.filter(l => l.v != null); if (!nums.length) return null; const fits = [];
+        for (const s of sides) for (const l of nums) { const k = s.px / l.v; if (!(k > 4)) continue; const vs = sides.map(q => q.px / k);
+          if (vs.every(v => Math.abs(v - Math.round(v)) < .04 * Math.max(1, v) && Math.round(v) >= 1) && nums.every(x => vs.some(v => Math.round(v) === x.v)) && !fits.some(f => Math.abs(f / k - 1) < .03)) fits.push(k); }
+        if (fits.length !== 1) return null; u = fits[0];
+      }
+      const bx = Math.min(...P.map(p => p[0])), by = Math.min(...P.map(p => p[1]));
+      const V = P.map(p => [(p[0] - bx) / u, (p[1] - by) / u]); if (V.some(p => p.some(v => Math.abs(v - Math.round(v)) > .08))) return null;
+      const W = Math.round(Math.max(...V.map(p => p[0]))), H = Math.round(Math.max(...V.map(p => p[1]))); if (W > 14 || H > 14) return null;
+      const cs = new Set(); for (let i = 0; i < W; i++) for (let j = 0; j < H; j++) if (arPip(bx + (i + .5) * u, by + (j + .5) * u, P)) cs.add(i + ',' + j);
+      out.comps.push({ cells: cs, halves: [], fill: {}, px: { x0: bx, y0: by, u } }); out.outline = P;
+    }
+    if (!out.comps.length || !u) return null;
+    out.u = u;
+    // the outline sides in unit coordinates and the labels on them
+    const comp0 = out.comps[0], X = x => (x - comp0.px.x0) / u, Y = y => (y - comp0.px.y0) / u;
+    for (const l of lab) { const [cx, cy] = arTxtC(l.t); l.ux = X(cx); l.uy = Y(cy); l.f = l.t.f / u; }
+    out.labels = lab;
+    // names: each name to the nearest comp (shapes A and B) or to the region it sits in (parts A and B of one shape)
+    out.names = names.map(t => { const [cx, cy] = arTxtC(t); return { s: t.s, x: (cx - comp0.px.x0) / u, y: (cy - comp0.px.y0) / u }; });
+    out.rlines = R.rlines.map(q => [X(q[0]), Y(q[1]), X(q[2]), Y(q[3])]);
+    return out;
+  }
+  const arKeys = s => [...s].map(k => k.split(',').map(Number));
+  function arBox(cells) { const ks = arKeys(cells); const i0 = Math.min(...ks.map(k => k[0])), j0 = Math.min(...ks.map(k => k[1])), i1 = Math.max(...ks.map(k => k[0])) + 1, j1 = Math.max(...ks.map(k => k[1])) + 1; return { i0, j0, w: i1 - i0, h: j1 - j0, n: ks.length, full: ks.length === (i1 - i0) * (j1 - j0) }; }
+  // the boundary edges of a set of cells: [[x1, y1, x2, y2]] in units, merged into whole sides
+  function arEdges(cells) {
+    const E = []; arKeys(cells).forEach(([i, j]) => { const H = (a, b) => cells.has(a + ',' + b);
+      if (!H(i, j - 1)) E.push([i, j, i + 1, j]); if (!H(i, j + 1)) E.push([i, j + 1, i + 1, j + 1]); if (!H(i - 1, j)) E.push([i, j, i, j + 1]); if (!H(i + 1, j)) E.push([i + 1, j, i + 1, j + 1]); });
+    return E;
+  }
+  // the outline's sides (merged), each with its length in units
+  function arSides(cells) {
+    const E = arEdges(cells), hz = {}, vt = {};
+    E.forEach(e => { if (e[1] === e[3]) (hz[e[1]] = hz[e[1]] || []).push(e[0]); else (vt[e[0]] = vt[e[0]] || []).push(e[1]); });
+    const S = [];
+    const run = (obj, h) => Object.keys(obj).forEach(k => { const a = obj[k].sort((x, y) => x - y); let s0 = a[0], p = a[0];
+      for (let q = 1; q <= a.length; q++) { if (q < a.length && a[q] === p + 1) { p = a[q]; continue; } S.push(h ? { ax: 'h', c: +k, lo: s0, hi: p + 1, len: p + 1 - s0 } : { ax: 'v', c: +k, lo: s0, hi: p + 1, len: p + 1 - s0 }); if (q < a.length) { s0 = a[q]; p = a[q]; } } });
+    run(hz, true); run(vt, false); return S;
+  }
+  const arSegD = (x, y, s) => s.ax === 'h' ? Math.hypot(Math.max(s.lo - x, 0, x - s.hi), y - s.c) : Math.hypot(Math.max(s.lo - y, 0, y - s.hi), x - s.c);
+
+  /* ---- pictures */
+  const AR_COL = ['#BFE0F5', '#FFD9A8', '#CDEBC0', '#F3D1F0'];
+  // the shapes drawn big. o: grid (grid paper round the shape), inner (lines of the squares inside), tiles (square tiles),
+  // rows ('count' | 'run' | 'box'), labs [{ax, c, lo, hi, text, col, box}], names, split [x1, y1, x2, y2], regions [{i0, j0, w, h, name, col}],
+  // cut {i0, j0, w, h} (the cut-out, dashed), gray (cells drawn gray: the comp index list), title per comp
+  function arPic(comps, o) {
+    o = o || {}; const W = 600;
+    const boxes = comps.map(c => { const ks = arKeys(c.cells).concat((c.halves || []).map(h => [h.i, h.j])), b = { i0: Math.min(...ks.map(k => k[0])), j0: Math.min(...ks.map(k => k[1])) }; b.i1 = Math.max(...ks.map(k => k[0])) + 1; b.j1 = Math.max(...ks.map(k => k[1])) + 1;
+      if (c.cut) { b.i0 = Math.min(b.i0, c.cut.i0); b.j0 = Math.min(b.j0, c.cut.j0); b.i1 = Math.max(b.i1, c.cut.i0 + c.cut.w); b.j1 = Math.max(b.j1, c.cut.j0 + c.cut.h); } return b; });
+    const padL = o.labs && o.labs.length ? 1.6 : .6, padR = o.rows ? 2.2 : (o.labs && o.labs.length ? 1.6 : .6), padT = (comps.length > 1 || o.title ? 1.2 : .4) + (o.labs && o.labs.length ? 1 : 0), padB = o.labs && o.labs.length ? 1.2 : .5, gap = comps.length > 1 ? 1.4 : 0;
+    const totW = boxes.reduce((a, b) => a + (b.i1 - b.i0), 0) + gap * (comps.length - 1) + padL + padR, totH = Math.max(...boxes.map(b => b.j1 - b.j0)) + padT + padB;
+    const s = Math.min(64, (W - 20) / totW, 420 / totH), H = Math.round(totH * s + 10);
+    let out = '', cx = (W - totW * s) / 2 + padL * s;
+    comps.forEach((c, ci) => { const b = boxes[ci], ox = cx - b.i0 * s, oy = 5 + padT * s - b.j0 * s, X = i => ox + i * s, Y = j => oy + j * s, gray = o.gray && o.gray.includes(ci);
+      if (o.grid) { const gi0 = b.i0 - (comps.length > 1 ? 0 : .5), gi1 = b.i1 + (comps.length > 1 ? 0 : .5), gj0 = b.j0 - .5, gj1 = b.j1 + .5;
+        for (let i = Math.ceil(gi0); i <= gi1; i++) out += `<line x1="${X(i)}" y1="${Y(gj0)}" x2="${X(i)}" y2="${Y(gj1)}" stroke="#C5CFDA" stroke-width="1.3"/>`;
+        for (let j = Math.ceil(gj0); j <= gj1; j++) out += `<line x1="${X(gi0)}" y1="${Y(j)}" x2="${X(gi1)}" y2="${Y(j)}" stroke="#C5CFDA" stroke-width="1.3"/>`; }
+      if (c.cut) out += `<rect x="${X(c.cut.i0)}" y="${Y(c.cut.j0)}" width="${c.cut.w * s}" height="${c.cut.h * s}" fill="#FFF3D6" stroke="${GOLD}" stroke-width="3" stroke-dasharray="9 6"/>` + (o.cross ? `<path d="M${X(c.cut.i0) + 8} ${Y(c.cut.j0) + 8}L${X(c.cut.i0 + c.cut.w) - 8} ${Y(c.cut.j0 + c.cut.h) - 8}M${X(c.cut.i0 + c.cut.w) - 8} ${Y(c.cut.j0) + 8}L${X(c.cut.i0) + 8} ${Y(c.cut.j0 + c.cut.h) - 8}" stroke="${GOLD}" stroke-width="4" stroke-linecap="round"/>` : '');
+      const regOf = (i, j) => (c.regions || []).findIndex(r => i >= r.i0 && i < r.i0 + r.w && j >= r.j0 && j < r.j0 + r.h);
+      arKeys(c.cells).forEach(([i, j]) => { const r = regOf(i, j), col = gray ? '#E6E9EE' : r >= 0 ? AR_COL[r % 4] : AR_COL[0];
+        if (o.tiles) out += `<rect x="${X(i) + 3}" y="${Y(j) + 3}" width="${s - 6}" height="${s - 6}" rx="4" fill="${r >= 0 ? (r ? '#FFB74D' : '#F2B705') : '#F2B705'}" stroke="${INK}" stroke-width="1.6"/>`;
+        else out += `<rect x="${X(i)}" y="${Y(j)}" width="${s}" height="${s}" fill="${col}" stroke="${o.inner === false ? 'none' : '#8FA3B8'}" stroke-width="1.2"/>`; });
+      (c.halves || []).forEach(h => { const xa = X(h.i), ya = Y(h.j), xb = X(h.i + 1), yb = Y(h.j + 1), cxp = h.c[1] === 'l' ? xa : xb, cyp = h.c[0] === 't' ? ya : yb, ox2 = h.c[1] === 'l' ? xb : xa, oy2 = h.c[0] === 't' ? yb : ya;
+        out += `<polygon points="${cxp},${cyp} ${ox2},${cyp} ${cxp},${oy2}" fill="${o.halfCol || (o.tiles ? '#FFE08A' : '#DCEFFB')}" stroke="${INK}" stroke-width="2"/>`; });
+      // outline: every cell side not shared with another cell of the shape (half cells share their legs)
+      const occ = new Set(c.cells); (c.halves || []).forEach(h => occ.add(h.i + ',' + h.j));
+      const legs = new Set(); (c.halves || []).forEach(h => { legs.add(`${h.i},${h.j},${h.c[0] === 't' ? 'T' : 'B'}`); legs.add(`${h.i},${h.j},${h.c[1] === 'l' ? 'L' : 'R'}`); });
+      const solid = (i, j, side) => c.cells.has(i + ',' + j) || legs.has(`${i},${j},${side}`);
+      arKeys(occ).forEach(([i, j]) => { [['T', 0, -1, 'B'], ['B', 0, 1, 'T'], ['L', -1, 0, 'R'], ['R', 1, 0, 'L']].forEach(([sd, a, bb, opp]) => { if (!solid(i, j, sd)) return; if (solid(i + a, j + bb, opp)) return;
+        const seg = { T: [X(i), Y(j), X(i + 1), Y(j)], B: [X(i), Y(j + 1), X(i + 1), Y(j + 1)], L: [X(i), Y(j), X(i), Y(j + 1)], R: [X(i + 1), Y(j), X(i + 1), Y(j + 1)] }[sd];
+        out += `<line x1="${seg[0]}" y1="${seg[1]}" x2="${seg[2]}" y2="${seg[3]}" stroke="${gray ? MUTE : INK}" stroke-width="3.5" stroke-linecap="round"/>`; }); });
+      if (c.split) out += `<line x1="${X(c.split[0])}" y1="${Y(c.split[1])}" x2="${X(c.split[2])}" y2="${Y(c.split[3])}" stroke="${RED}" stroke-width="4" stroke-dasharray="10 7"/>`;
+      (o.names !== false ? (c.regions || []) : []).forEach((r, ri) => { if (r.name) out += txt(X(r.i0 + r.w / 2), Y(r.j0 + r.h / 2) + 2, r.name, { size: Math.min(40, s * .9), fill: '#1f4e8c', w: 800 }); });
+      if (c.name) out += txt(X((b.i0 + b.i1) / 2), Y(b.j0) - s * .55, c.name, { size: 28, fill: gray ? MUTE : '#1f4e8c', w: 800 });
+      // rows: the number of squares at the end of each row (count), the running total (run: the last one a box), or a box on each row
+      if (o.rows && !gray) { const rws = {}; arKeys(c.cells).forEach(([i, j]) => { rws[j] = rws[j] || { n: 0, i1: 0 }; rws[j].n++; rws[j].i1 = Math.max(rws[j].i1, i + 1); });
+        const js = Object.keys(rws).map(Number).sort((x, y) => x - y); let run = 0;
+        js.forEach((j, k) => { run += rws[j].n; const x = X(b.i1) + s * .9, y = Y(j + .5), last = k === js.length - 1;
+          if (o.rows === 'box' || (o.rows === 'run' && last)) out += `<rect x="${x - 24}" y="${y - 19}" width="48" height="38" rx="6" fill="#FFF8E1" stroke="${GOLD}" stroke-width="3"/>` + txt(x, y + 1, '?', { size: 22, fill: GOLD, w: 800 });
+          else out += txt(x, y + 1, o.rows === 'run' ? run : rws[j].n, { size: Math.min(26, s * .55), fill: o.rows === 'run' ? '#6E4300' : '#5F6B7A' }); }); }
+      // side labels: [{ax, c, lo, hi, text, col, box, out: -1 | 1}] in units of this comp
+      (o.labs || []).filter(l => (l.comp || 0) === ci).forEach(l => { const mid = (l.lo + l.hi) / 2, side = l.out || 1;
+        const [lx, ly] = l.ax === 'h' ? [X(mid), Y(l.c) + side * s * .62] : [X(l.c) + side * s * (.45 + .12 * String(l.text).length), Y(mid)];
+        if (l.box) out += `<rect x="${lx - 30}" y="${ly - 20}" width="60" height="40" rx="7" fill="#FFF8E1" stroke="${GOLD}" stroke-width="3"/>` + txt(lx, ly + 1, l.text, { size: 24, fill: GOLD, w: 800 });
+        else out += txt(lx, ly + 1, l.text, { size: Math.min(26, Math.max(18, s * .5)), fill: l.col || INK }); });
+      cx += (b.i1 - b.i0 + gap) * s; });
+    return svg(W, H, out);
+  }
+  // count up in jumps of b on a number line: n jumps (o.end: the end number shown, else a box), no jump numbers when o.count
+  function arJumps(n, b, o) {
+    o = o || {}; const end = n * b, W = 600, x0 = 34, X = v => x0 + v * (W - 74) / end, Y = 140; let s = defs + `<line x1="${x0 - 12}" x2="${W - 22}" y1="${Y}" y2="${Y}" stroke="${INK}" stroke-width="3"/>`;
+    for (let k = 0; k <= n; k++) { const v = k * b, x = X(v); s += `<line x1="${x}" x2="${x}" y1="${Y - 9}" y2="${Y + 9}" stroke="${INK}" stroke-width="2"/>`;
+      if (k === n) s += o.end ? box(x, Y + 36, o.end, RED, 22) : `<rect x="${x - 24}" y="${Y + 16}" width="48" height="38" rx="6" fill="#FFF8E1" stroke="${GOLD}" stroke-width="3"/>` + txt(x, Y + 35, '?', { size: 22, fill: GOLD, w: 800 });
+      else if (!o.count || k === 0) s += txt(x, Y + 32, v, { size: n > 9 ? 16 : 20, w: 500, fill: '#444' }); }
+    for (let k = 0; k < n; k++) { const a = X(k * b), c = X((k + 1) * b), mx = (a + c) / 2, h = Math.min(34, (c - a) * .5);
+      s += `<path d="M${a} ${Y - 6}Q${mx} ${Y - 6 - h * 2} ${c} ${Y - 6}" fill="none" stroke="${GOLD}" stroke-width="3"/>` + (o.count ? '' : txt(mx, Y - 14 - h, `+${b}`, { size: n > 9 ? 14 : 18, fill: '#6E4300' })); }
+    return svg(W, 200, s);
+  }
+  // square tiles: n rows of k (o.rowsOf: lay tiles in rows of k, the number of rows unknown: shown with a ? at the side)
+  function arTiles(rows, k, o) {
+    o = o || {}; const s = Math.min(48, 520 / Math.max(k, 1), 300 / Math.max(rows, 1)), W = 600, x0 = (W - k * s) / 2 - (o.q ? 30 : 0); let out = '';
+    for (let j = 0; j < rows; j++) for (let i = 0; i < k; i++) out += `<rect x="${x0 + i * s + 2}" y="${10 + j * s + 2}" width="${s - 4}" height="${s - 4}" rx="4" fill="#F2B705" stroke="${INK}" stroke-width="1.6"/>`;
+    if (o.q) out += `<path d="M${x0 + k * s + 16} 12v${rows * s - 4}" stroke="${GOLD}" stroke-width="3"/>` + `<rect x="${x0 + k * s + 30}" y="${10 + rows * s / 2 - 19}" width="56" height="38" rx="6" fill="#FFF8E1" stroke="${GOLD}" stroke-width="3"/>` + txt(x0 + k * s + 58, 10 + rows * s / 2 + 1, '?', { size: 22, fill: GOLD, w: 800 }) + txt(x0 + k * s + 58, 10 + rows * s / 2 + 36, 'rows', { size: 18, fill: GOLD });
+    return svg(W, rows * s + (o.q ? 50 : 22), out);
+  }
+  T.push({ id: 'area-rectangles', match(t, ctx) {
+    ctx = ctx || {}; const card = ctx.card || {};
+    const G = String(ctx.grade || (window.LESSON || {}).grade || '').toUpperCase().replace(/^G/, ''); if (!/^[3-5]$/.test(G)) return null;
+    const gn = +G, quick = ctx.mode === 'quick', el = ctx.el && ctx.el.querySelectorAll ? ctx.el : null;
+    const lid = String((window.LESSON || {}).id || '').toLowerCase().replace(/_/g, '-');
+    const tagEl = el ? el.querySelector('.wtag') : null, tag = tagEl ? tagEl.textContent.trim() : '';
+    if (tag && t.startsWith(tag)) t = t.slice(tag.length).trim();
+    t = t.replace(/^[★\s]+/, '').replace(/[“”]/g, '"').replace(/’/g, "'").replace(/\s+/g, ' ').trim();
+    if (/area-model|square-numbers|square-and-cube|volume|cubic|coordinates|equations|substitution|formulae|scaling|powers-of-10|fraction/.test(lid) && !(tag && /^area/i.test(tag))) return null;
+    const areaL = /area|count-squares|make-shapes|shapes-same-area/.test(lid);
+    const areaW = /\barea\b|square (?:units?|cm|m|mm|feet|ft|inches|meters?|centimeters?)\b|²|squares? (?:are shaded|cover)|count the squares|how many squares|shade more squares/i.test(t);
+    if (!areaW && !(areaL && /\bsquares?\b|rows? of/i.test(t))) return null;
+    // left out: other shapes, fractions, estimates, reasoning, drawing, choosing a calculation, factor pairs, letters for numbers
+    if (/triangle|parallelogram|slant|perpendicular|height|\bbase\b|estimate|\babout\b|circle|curved|island|lake|field|park|map/i.test(t) && !/^Circle (?:all )?the (?:shapes?|rectangles?)|^Which (?:shape|rectangles?)|Circle\.?(?: [a-d])*$|Circle all that apply/i.test(t)) return null;
+    if (/\b(?:says?|said|true|false|explain|why|draw|tiny|who is right|right\?|wrong|mistake|calculation|number sentence|factor|ways?|another way|is the area the same|different|odd|make a square|same area|playing|difference|shortest|could|pattern|both|packets?|strip|seeds?|already|parts?|equal|fraction)\b/i.test(t)) return null;
+    if (/\d\s*\/\s*\d|[¹²³](?=\s*=)|\b[A-Za-z]\s*=\s*\d|\bA = lw|\b[xXyY]\b|cm³|volume|\d+\.\d/.test(t.replace(/(?:cm|m|mm|ft|in)²/g, ''))) return null;
+    if (/perimeter/i.test(t) && !/area and the perimeter|area AND a perimeter|find the perimeter|find its perimeter/i.test(t)) return null;
+    const wantP = /perimeter/i.test(t);
+    // ---- units: the area unit the card writes (its blank), the length unit
+    const auOf = s => { const c = [...String(s).matchAll(/\bsquare (?:units?|centimeters?|cm|meters?|m|millimeters?|mm|feet|foot|ft|inches|in|yards?|km)\b|\b(?:cm|mm|m|km|ft|in)²|(?:\bis|=|are)\s+(squares)\b|=\s*(tiles)\b/g)].map(m => m[1] || m[2] || m[0]); return c.length ? c[c.length - 1].replace(/^(\w+)\s+(?=squares|tiles)/, '') : ''; };
+    let AU = auOf(t); if (/^square unit$/.test(AU)) AU = 'square units';
+    if (!AU) { const k = auOf(card.tp || ''); if (k && k !== 'squares' && k !== 'tiles') AU = k; }
+    const auS = AU ? ' ' + AU : '', BXA = `☐${auS}`;
+    const NUM = '(\\d+)', RU = `\\s*${AR_LEN}?`;
+    let LU = '';
+    const luSet = u => { u = ({ foot: 'feet', ft: 'feet', inch: 'inches', in: 'inches', yd: 'yards', yard: 'yards', unit: 'units' })[u] || u || ''; if (u && LU && u !== LU) return false; if (u) LU = u; return true; };
+    // ---- the words
+    let m, rectW = null, cutW = null, missW = null, rowsW = null, items = null;
+    { const cands = [[new RegExp(`${NUM}${RU}\\s+(?:long\\s+)?by\\s+${NUM}${RU}`, 'i'), 0], [new RegExp(`${NUM}${RU} long and ${NUM}${RU} wide`, 'i'), 0], [new RegExp(`${NUM}${RU} wide and ${NUM}${RU} long`, 'i'), 1]]
+        .map(([rx, wl]) => { const q = rx.exec(t); return q ? { q, wl } : null; }).filter(Boolean).sort((x, y) => x.q.index - y.q.index);
+      if (cands.length) { const q = cands[0].q; if (!luSet(q[2]) || !luSet(q[4])) return null; rectW = { a: +q[1], b: +q[3], i: q.index, wl: !!cands[0].wl }; }
+      else if ((m = new RegExp(`square (?:has|with) sides of ${NUM}${RU}`, 'i').exec(t))) { if (!luSet(m[2])) return null; rectW = { a: +m[1], b: +m[1], sq: true, i: m.index }; } }
+    if ((m = /\b(\d+) rows? of (\d+)(?: squares)?\b/i.exec(t)) && !/counters|dots/i.test(t)) rowsW = { h: +m[1], w: +m[2] };
+    if (rectW && (m = new RegExp(`(?:A|An) ${NUM}${RU}\\s+by\\s+${NUM}${RU} corner is cut out|(pond|pool|sandpit|rug) in it is ${NUM}${RU}\\s+by\\s+${NUM}${RU}`, 'i').exec(t.slice(rectW.i + 4)))) {
+      cutW = m[1] ? { a: +m[1], b: +m[3], noun: 'the cut-out corner', corner: true } : { a: +m[6], b: +m[8], noun: `the ${m[5].toLowerCase()}` }; if (!luSet(m[2] || m[7]) || !luSet(m[4] || m[9])) return null; }
+    { const a1 = /area (?:is|of) (\d+)\s*(square \w+|\w+²)/i.exec(t); if (a1) { const k1 = new RegExp(`(?:It is|is|base is|one side is) ${NUM}${RU} (long|wide)`, 'i').exec(t.slice(a1.index)) || /\b(\d+) × = \1?\d*/.exec('');
+      missW = { A: +a1[1], au: a1[2], k: k1 ? +k1[1] : null, dir: k1 ? k1[3] : '' }; if (k1 && !luSet(k1[2])) return null; } }
+    // lists: a) 6 cm by 4 cm ...
+    const lx = [...t.matchAll(new RegExp(`([a-d])\\)\\s*${NUM}${RU} by ${NUM}${RU}`, 'g'))];
+    if (lx.length >= 2) { if (!/which|circle all/i.test(t)) return null; items = lx.map(x => ({ k: x[1] + ')', a: +x[2], b: +x[4] })); if (!lx.every(x => luSet(x[3]) && luSet(x[5]))) return null; rectW = null; rowsW = null; }
+    const factOrd = (a, b) => { for (const s of [t, card.tp || '']) { const q = [...String(s).matchAll(/(\d+) × (\d+)/g)].find(x => (+x[1] === a && +x[2] === b) || (+x[1] === b && +x[2] === a)); if (q) return [+q[1], +q[2]]; } return null; };
+    const rowsOf = (h, w) => `${h} row${h === 1 ? '' : 's'} of ${w}`;
+    // ---- the picture
+    const R = arRead(el); if (R === null) return null;
+    const hasPic = R && !R.none;
+    let M = null; if (hasPic) { M = arModel(R); if (!M) return null; }
+    if (M && M.labels.some(l => l.u) && !M.labels.every(l => !l.u || luSet(l.u))) return null;
+    if (!hasPic && !rectW && !rowsW && !items && !missW) return null;
+    const lw = v => LU ? `${v} ${v === 1 ? peOne(LU) : LU}` : String(v);
+    const realT = !LU || /^(cm|units|inches)$/.test(LU);
+    const auOne = AU.replace(/^square (\w+?)s?$/, (q, w) => `square ${w === 'feet' ? 'foot' : w === 'inches' ? 'inch' : w}`).replace(/^squares$/, 'square').replace(/^tiles$/, 'tile');
+    const tileNote = !AU || /^(squares|tiles|square units?)$/.test(AU) ? '' : realT ? ` Each tile is 1 ${auOne}.` : ` Each tile stands for 1 ${auOne}.`;
+    const tiles = n => `${n} square tile${n === 1 ? '' : 's'}`;
+    const out = (kind, make, see) => {
+      if (!see.length) return null;
+      if (quick) { if (kind !== 'count' && kind !== 'rect') return null; return { type: 'area-rectangles', kind, make: [], see: [see[see.length - 1].q || see[see.length - 1]], full: true }; }
+      return { type: 'area-rectangles', kind, make, see, full: true }; };
+    const rectComp = (w, h) => { const cs = new Set(); for (let i = 0; i < w; i++) for (let j = 0; j < h; j++) cs.add(i + ',' + j); return { cells: cs, halves: [], fill: {} }; };
+    // the times fact for w squares in each of h rows: the card's own order, else rows of (G3) or length × width
+    const fact = (w, h) => { const o = factOrd(w, h); return o ? `${o[0]} × ${o[1]}` : gn === 3 && !LU ? `${h} × ${w}` : `${w} × ${h}`; };
+    const timesOK = (w, h) => w >= 1 && h >= 1 && w <= 12 && h <= 12;
+    const useTimes = /×/.test(t) || /×/.test(card.tp || '') || gn >= 4 || !!LU;
+    // ---- lists of rectangles
+    if (items) {
+      if (items.some(x => !timesOK(x.a, x.b))) return null;
+      const tgt = /area of (\d+)/i.exec(t), ptg = /perimeter of (\d+)/i.exec(t); if (!tgt) return null; if (wantP && !ptg) return null;
+      const f = items[0], make = [{ text: `Make rectangle ${f.k} with square tiles: ${rowsOf(f.b, f.a)}.${tileNote}`, pic: () => arTiles(f.b, f.a) }, { text: `Count the tiles. Do the same for the other rectangles.` }];
+      const see = items.map(x => ({ text: `${x.k} ${lw(x.a)} by ${lw(x.b)}: ${fact(x.a, x.b)} = ${BXA}${wantP ? `, and ${x.a} + ${x.b} + ${x.a} + ${x.b} = ☐${LU ? ' ' + LU : ''}` : ''}.`, pic: () => arPic([rectComp(x.a, x.b)], { inner: true, labs: [{ ax: 'h', c: 0, lo: 0, hi: x.a, text: lw(x.a), out: -1 }, { ax: 'v', c: 0, lo: 0, hi: x.b, text: lw(x.b), out: -1 }] }) }));
+      see.push({ text: `Which ones are ${tgt[1]}${auS}${wantP ? ` and ${ptg[1]}${LU ? ' ' + LU : ''} around` : ''}? Circle them.` });
+      if (quick) return null;
+      return { type: 'area-rectangles', kind: 'list', make, see, full: true };
+    }
+    // ---- one shape (or several to compare)
+    let comps;
+    if (M) comps = M.comps;
+    else if (rectW) { const [a, b] = rectW.wl ? [rectW.b, rectW.a] : [rectW.a, rectW.b]; comps = [rectComp(a, b)]; }
+    else if (rowsW) comps = [rectComp(rowsW.w, rowsW.h)];
+    else if (missW && missW.k) comps = null;
+    else return null;
+    // ---- a missing side from the area
+    if (missW) {
+      if (wantP && !/find the perimeter|find its perimeter/i.test(t)) return null;
+      let k = missW.k, kAx = missW.dir === 'wide' ? 'v' : 'h';
+      if (M) { if (comps.length !== 1) return null; const bx = arBox(comps[0].cells); if (!bx.full) return null;
+        const q = M.labels.find(l => l.sym), kl = M.labels.filter(l => l.v != null && l.v !== missW.A);
+        if (!q || kl.length !== 1) return null; if (k != null && kl[0].v !== k) return null; k = kl[0].v;
+        // which side holds the known label: the one nearest it
+        const dh = Math.min(Math.abs(kl[0].uy), Math.abs(kl[0].uy - bx.h)), dv = Math.min(Math.abs(kl[0].ux), Math.abs(kl[0].ux - bx.w)); kAx = dh < dv ? 'h' : 'v'; }
+      if (!k || missW.A % k || !timesOK(k, missW.A / k)) return null;
+      const n = missW.A / k, au = AU || missW.au, aus = au ? ' ' + au : '';
+      const blankFirst = new RegExp(`(?:^|\\s)× ${k} = ${missW.A}`).test(t);
+      const w = kAx === 'h' ? k : n, h = kAx === 'h' ? n : k, c = rectComp(w, h);
+      const labs = [{ ax: 'h', c: 0, lo: 0, hi: w, text: kAx === 'h' ? lw(k) : '?', box: kAx !== 'h', out: -1 }, { ax: 'v', c: 0, lo: 0, hi: h, text: kAx === 'v' ? lw(k) : '?', box: kAx !== 'v', out: -1 }];
+      const make = [{ text: `Count out ${tiles(missW.A)}.${tileNote.replace(/^ /, ' ')} Lay them in rows of ${k} to make a rectangle.`, pic: () => arTiles(n, k, { q: true }) }, { text: `Count the rows. That is the length of the other side.` }];
+      const see = [{ text: `Draw the rectangle. One side is ${lw(k)}. The area is ${missW.A}${aus}. The other side is ?.`, pic: () => arPic([c], { labs, names: false, inner: false }) },
+        { text: `${blankFirst ? `☐ × ${k}` : `${k} × ☐`} = ${missW.A}. Count up in ${k}s to ${missW.A}. Count the jumps: ☐${LU ? ' ' + LU : ''}.`, pic: () => arJumps(n, k, { end: missW.A, count: true }) }];
+      if (wantP) { make.push({ text: `Lay a string along the edge of the rectangle, all the way around.` });
+        see.push({ text: `Now the perimeter. Add the 4 sides: ${k} + ☐ + ${k} + ☐ = ☐${LU ? ' ' + LU : ''}.`, pic: () => arPic([c], { labs, inner: false }) }); }
+      if (quick) return null;
+      return { type: 'area-rectangles', kind: wantP ? 'miss-perimeter' : 'miss', make, see, full: true };
+    }
+    if (!comps || !comps.length) return null;
+    // words and picture must agree
+    if (M && rectW) { if (comps.length !== 1) return null; const bx = arBox(comps[0].cells); if (!bx.full || [bx.w, bx.h].sort().join() !== [rectW.a, rectW.b].sort().join()) return null; }
+    if (M && rowsW) { if (comps.length !== 1) return null; const bx = arBox(comps[0].cells); if (!bx.full || bx.w !== rowsW.w || bx.h !== rowsW.h) return null; }
+    const labsOf = (comp, ci) => {
+      // the card's numeric labels on the sides of the shape or of its parts (each label on the nearest segment of the same length)
+      if (!M || !M.labels.length) return [];
+      const segs = arSides(comp.cells).map(s => Object.assign({ outer: true }, s));
+      (comp.regions || []).forEach(r => { segs.push({ ax: 'h', c: r.j0, lo: r.i0, hi: r.i0 + r.w, len: r.w }, { ax: 'h', c: r.j0 + r.h, lo: r.i0, hi: r.i0 + r.w, len: r.w }, { ax: 'v', c: r.i0, lo: r.j0, hi: r.j0 + r.h, len: r.h }, { ax: 'v', c: r.i0 + r.w, lo: r.j0, hi: r.j0 + r.h, len: r.h }); });
+      const res = [];
+      for (const l of M.labels) { const cand = segs.filter(s => l.sym ? true : s.len === l.v).map(s => ({ s, d: arSegD(l.ux, l.uy, s) })).sort((a, b) => a.d - b.d);
+        if (!cand.length || cand[0].d > 2.4 + l.f) return null; const s = cand[0].s;
+        const outS = s.ax === 'h' ? (comp.cells.has(Math.floor((s.lo + s.hi) / 2) + ',' + (s.c - 1)) ? 1 : -1) : (comp.cells.has((s.c - 1) + ',' + Math.floor((s.lo + s.hi) / 2)) ? 1 : -1);
+        res.push({ ax: s.ax, c: s.c, lo: s.lo, hi: s.hi, v: l.v, sym: l.sym, text: l.sym ? '?' : (l.u ? `${l.v} ${l.u}` : String(l.v)), box: !!l.sym, out: l.ux != null && ((s.ax === 'h' && l.uy < s.c) || (s.ax === 'v' && l.ux < s.c)) ? -1 : 1, comp: ci }); }
+      return res; };
+    // ---- several shapes: compare, find the one(s) with an area, order
+    if (comps.length > 1) {
+      if (comps.length > 4 || !M) return null;
+      if (comps.some(c => c.halves.length || Object.values(c.fill).length && new Set(Object.values(c.fill)).size > 1)) return null;
+      // each shape its name: the nearest name text
+      const used = new Set();
+      for (const c of comps) { const b = arBox(c.cells); let best = null, bd = 1e9; M.names.forEach(nm => { const d = Math.hypot(Math.max(b.i0 - nm.x, 0, nm.x - b.i0 - b.w), Math.max(b.j0 - nm.y, 0, nm.y - b.j0 - b.h)); if (d < bd) { bd = d; best = nm; } }); if (!best || used.has(best) || bd > 4.5) return null; used.add(best); c.name = best.s; }
+      if (M.names.length !== comps.length) return null;
+      if (M.labels.length) return null;
+      const order = comps.slice().sort((a, b) => a.name.localeCompare(b.name)); comps.forEach(c => { c.name = c.name; });
+      const nmW = c => /^[a-d]$/.test(c.name) ? c.name : `shape ${c.name}`, NmW = c => /^[a-d]$/.test(c.name) ? c.name : `Shape ${c.name}`;
+      let last;
+      if ((m = /(?:circle )?(?:all )?the shapes? (?:with|that have) an area of (\d+)/i.exec(t))) last = /\ball\b/i.test(t) ? `Which ones are ${m[1]}${auS}? Circle them.` : `Which one is ${m[1]}${auS}? Circle it.`;
+      else if ((m = /does NOT have an area of (\d+)/i.exec(t))) last = `Which one is not ${m[1]}${auS}? Circle it.`;
+      else if (/greatest area/i.test(t)) last = `Compare the areas. Circle the shape with the greatest area.`;
+      else if (/greater area/i.test(t)) last = `Compare the 2 areas. Circle the shape with the greater area.`;
+      else if (/smaller area/i.test(t)) last = `Compare the 2 areas. Circle the shape with the smaller area.`;
+      else if (/<, > or =/.test(t)) last = `Compare the 2 areas. Write <, > or =.`;
+      else if (/order the shapes by area/i.test(t) && /smallest/i.test(t)) last = `Order the areas. Start with the smallest.`;
+      else if (/find each area/i.test(t) && comps.length === 2) last = null;
+      else return null;
+      const make = [{ text: `Cover each shape with square tiles. No gaps, no overlaps.`, pic: () => arPic(order, { tiles: true }) }, { text: `Count the tiles in each shape.` }];
+      const see = order.map((c, ci) => { const b = arBox(c.cells), rows = {}; arKeys(c.cells).forEach(([i, j]) => { rows[j] = (rows[j] || 0) + 1; }); const rs = Object.keys(rows).sort((x, y) => x - y).map(j => rows[j]);
+        const tx = b.full && b.h > 1 ? `${NmW(c)}: ${rowsOf(b.h, b.w)}. Count in ${b.w}s: ${Array.from({ length: b.h - 1 }, (_, k) => (k + 1) * b.w).join(', ')}, ☐.` : rs.length > 1 ? `${NmW(c)}: count the squares in each row: ${rs.join(' + ')} = ${BXA}.` : `${NmW(c)}: count the squares: ${BXA}.`;
+        return { text: tx.replace(/: ☐\.$/, `: ${BXA}.`).replace(/, ☐\.$/, `, ☐${auS}.`), pic: () => arPic(order, { grid: M.grid, rows: 'count', gray: order.map((_, k) => k).filter(k => k !== ci) }) }; });
+      if (last) see.push({ text: last });
+      if (quick) return null;
+      return { type: 'area-rectangles', kind: 'compare', make, see, full: true };
+    }
+    const c = comps[0], bx = arBox(c.cells);
+    if (bx.n + c.halves.length > 120) return null;
+    // ---- shade more squares to make an area
+    if ((m = /Shade more squares\. Make the area (\d+)/i.exec(t))) {
+      if (c.halves.length || !M) return null; const N = +m[1]; if (!(N > bx.n)) return null;
+      const rows = {}; arKeys(c.cells).forEach(([i, j]) => { rows[j] = (rows[j] || 0) + 1; }); const rs = Object.keys(rows).sort((x, y) => x - y).map(j => rows[j]);
+      const make = [{ text: `Put a tile on each shaded square.`, pic: () => arPic([c], { tiles: true, grid: true }) }, { text: `Add more tiles, side to side, until there are ${N} tiles. Count the tiles you add.` }];
+      const see = [{ text: rs.length > 1 ? `Count the shaded squares in each row: ${rs.join(' + ')} = ☐.` : `Count the shaded squares: ☐.`, pic: () => arPic([c], { grid: true, rows: 'count' }) },
+        { text: `${N} − ☐ = ☐. Shade that many more squares, side to side.` }];
+      if (quick) return null;
+      return { type: 'area-rectangles', kind: 'more', make, see, full: true };
+    }
+    if (/\bshade\b|make a shape|draw/i.test(t)) return null;
+    // ---- regions: the card's split line, its colors, a cut-out, or the card's own sizes for A and B
+    const full = bx.full && !c.halves.length;
+    const regFrom = (pred) => { const A = new Set(), B = new Set(); c.cells.forEach(k => (pred(...k.split(',').map(Number)) ? A : B).add(k)); if (!A.size || !B.size) return null; const a = arBox(A), b = arBox(B); if (!a.full || !b.full) return null; return [a, b]; };
+    let regs = null, cut = null, how = '';
+    const tp = card.tp || '';
+    if (!full && !c.halves.length) {
+      const inner = (M ? M.rlines : []).filter(q => { const mx = (q[0] + q[2]) / 2, my = (q[1] + q[3]) / 2; return c.cells.has(Math.floor(mx + (Math.abs(q[0] - q[2]) < .01 ? -.5 : 0)) + ',' + Math.floor(my + (Math.abs(q[1] - q[3]) < .01 ? -.5 : 0))) || c.cells.has(Math.floor(mx + (Math.abs(q[0] - q[2]) < .01 ? .5 : 0)) + ',' + Math.floor(my + (Math.abs(q[1] - q[3]) < .01 ? .5 : 0))); });
+      const fills = new Set(Object.values(c.fill).filter(Boolean));
+      if (/whole|cut-out|cut out/i.test(t) || (M && M.rlines.length === 2 && !inner.length)) {
+        const cs = new Set(); for (let i = bx.i0; i < bx.i0 + bx.w; i++) for (let j = bx.j0; j < bx.j0 + bx.h; j++) if (!c.cells.has(i + ',' + j)) cs.add(i + ',' + j);
+        const cb = arBox(cs); if (!cb.full) return null; cut = cb; how = 'cut'; }
+      else if (inner.length === 1) { const q = inner[0]; if (Math.abs(q[0] - q[2]) < .01) { const x = Math.round(q[0]); regs = regFrom(i => i < x); c.split = [x, Math.min(q[1], q[3]), x, Math.max(q[1], q[3])]; } else { const y = Math.round(q[1]); regs = regFrom((i, j) => j < y); c.split = [Math.min(q[0], q[2]), y, Math.max(q[0], q[2]), y]; } how = 'line'; if (!regs) return null; }
+      else if (fills.size === 2) { const f1 = [...fills][0]; regs = regFrom((i, j) => c.fill[i + ',' + j] === f1); how = 'color'; if (!regs) return null; }
+      else if (inner.length) return null;
+      else {
+        // the card's own sizes ("A: 3 × 7", "4 by 6 and 4 by 3", "Split down at 4 m: A 4 by 9"): try every straight cut
+        const pairs = [...tp.matchAll(/(\d+)\s*(?:×|by)\s*(\d+)/g)].map(x => [+x[1], +x[2]].sort((p, q) => p - q).join());
+        const cands = [];
+        for (let x = bx.i0 + 1; x < bx.i0 + bx.w; x++) { const r = regFrom(i => i < x); if (r) cands.push({ r, line: [x, bx.j0, x, bx.j0 + bx.h] }); }
+        for (let y = bx.j0 + 1; y < bx.j0 + bx.h; y++) { const r = regFrom((i, j) => j < y); if (r) cands.push({ r, line: [bx.i0, y, bx.i0 + bx.w, y] }); }
+        const fit = cands.filter(q => q.r.every(r => pairs.includes([r.w, r.h].sort((p, s) => p - s).join())));
+        if (fit.length >= 1 && new Set(fit.map(q => q.r.map(r => r.w + 'x' + r.h).join())).size === 1) { regs = fit[0].r; how = 'tp'; const L = fit[0].line;
+          // the line only where it is inside the shape
+          if (L[0] === L[2]) { const js = arKeys(c.cells).filter(([i]) => i === L[0]).map(k => k[1]); c.split = [L[0], Math.min(...js), L[0], Math.max(...js) + 1]; } else { const is = arKeys(c.cells).filter(([, j]) => j === L[1]).map(k => k[0]); c.split = [Math.min(...is), L[1], Math.max(...is) + 1, L[1]]; } }
+      }
+    }
+    // names of the parts
+    if (regs) { regs.forEach(r => { const nm = M ? M.names.find(q => q.x >= r.i0 && q.x <= r.i0 + r.w && q.y >= r.j0 && q.y <= r.j0 + r.h) : null; r.name = nm ? nm.s : ''; });
+      if (regs.some(r => !r.name)) { if (regs.some(r => r.name)) return null; const o = regs.slice().sort((a, b) => a.j0 - b.j0 || a.i0 - b.i0); o[0].name = 'A'; o[1].name = 'B'; }
+      regs.sort((a, b) => a.name.localeCompare(b.name)); c.regions = regs; }
+    if (M && M.names.length && !regs) return null;
+    // labels on the sides
+    const labs = labsOf(c, 0); if (labs === null) return null;
+    const lab = labs.filter(l => !l.sym), qlab = labs.filter(l => l.sym);
+    const noGrid = !(M && M.grid) && !(M && !M.labels.length);   // a shape with side lengths and no squares drawn
+    // the length of one side of a part: given (a label on that very side), or found from 2 labels (difference or sum), or counted on the grid
+    const spanOf = (ax, lo, hi, cc) => { const g = lab.find(l => l.ax === ax && l.lo === lo && l.hi === hi && (cc == null || cc.includes(l.c))); if (g) return { v: g.v, given: true };
+      for (const p of lab) for (const q of lab) { if (p === q || p.ax !== ax || q.ax !== ax) continue;
+        if (p.lo <= lo && p.hi >= hi && ((q.lo === p.lo && q.hi === lo && hi === p.hi) || (q.lo === hi && q.hi === p.hi && lo === p.lo))) return { v: p.v - q.v, from: `${p.v} − ${q.v}`, p, q };
+        if (p.lo === lo && q.hi === hi && p.hi === q.lo && p.v + q.v === hi - lo) return { v: p.v + q.v, from: `${p.v} + ${q.v}`, p, q }; }
+      return null; };
+    const dimOf = (r, ax) => { const lo = ax === 'h' ? r.i0 : r.j0, hi = lo + (ax === 'h' ? r.w : r.h), cc = ax === 'h' ? [r.j0, r.j0 + r.h] : [r.i0, r.i0 + r.w];
+      const s = spanOf(ax, lo, hi, cc); if (s) { if (s.v !== hi - lo) return null; return s; }
+      if (M && (M.grid || !M.labels.length) && !LU) return { v: hi - lo, count: true };
+      return null; };
+    // a "?" side asked: found from the labels (a rectilinear step)
+    if (qlab.length > 1) return null;
+    let askQ = null;
+    if (qlab.length) { const q = qlab[0], s = spanOf(q.ax, q.lo, q.hi, null); if (!s || !s.from || s.v !== q.hi - q.lo) return null; askQ = { q, s }; if (!/missing length/i.test(t)) return null; }
+    const unitL = v => LU ? `${v} ${LU === 'units' ? 'units' : v === 1 ? peOne(LU) : LU}` : String(v);
+    const tileLine = (h, w, nm) => `${nm ? `Make ${nm} with square tiles: ` : 'Make '}${rowsOf(h, w)}${nm ? '' : ' square tiles'}.`;
+    const factLine = (r, lead) => { const w = dimOf(r, 'h'), h = dimOf(r, 'v'); if (!w || !h) return null; if (!timesOK(w.v, h.v)) return null;
+      const wt = w.from ? '☐' : String(w.v), ht = h.from ? '☐' : String(h.v); const fo = factOrd(w.v, h.v), fx = fo && !w.from && !h.from ? `${fo[0]} × ${fo[1]}` : (fo && fo[0] === h.v && !h.from && !w.from) ? `${ht} × ${wt}` : gn === 3 && !LU ? `${ht} × ${wt}` : `${wt} × ${ht}`;
+      return { text: `${lead}${rowsOf(ht, wt).replace(/^1 rows/, '1 row')}: ${fx} = ${BXA}.`, w, h }; };
+    // ---- a whole rectangle
+    if (full && !c.regions && !cutW) {
+      if (askQ) return null;
+      const w = bx.w, h = bx.h; if (!timesOK(w, h)) return null;
+      const wl = lab.find(l => l.ax === 'h' && l.hi - l.lo === w), hl = lab.find(l => l.ax === 'v' && l.hi - l.lo === h);
+      const sideLabs = M ? labs : rectW ? (rectW.sq ? [{ ax: 'h', c: 0, lo: 0, hi: w, text: lw(w), out: -1 }, { ax: 'v', c: 0, lo: 0, hi: h, text: lw(h), out: -1 }] : [{ ax: 'h', c: 0, lo: 0, hi: w, text: lw(w), out: -1 }, { ax: 'v', c: 0, lo: 0, hi: h, text: lw(h), out: -1 }]) : [];
+      if (M && LU && !(wl && hl)) return null;
+      const grid = M ? (M.grid || !M.labels.length) : !LU && !rectW;
+      const askRows = /rows of squares|rows\. ×|rows of ☐/.test(t) && !rowsW;
+      const make = [{ text: askRows ? `Cover the rectangle with square tiles, one row at a time.` : `${tileLine(h, w)}${tileNote}`, pic: () => arTiles(h, w) }, { text: `Count the tiles, one row at a time.` }];
+      const see = [];
+      const drawTx = sideLabs.length ? (w === h && rectW && rectW.sq ? `Draw the square. Write ${lw(w)} on the sides.` : `Draw the rectangle. Write ${lw(w)} and ${lw(h)} on the sides.`) : `Look at the rectangle on the grid.`;
+      const pic1 = () => arPic([c], { grid: grid && !!M, inner: true, labs: sideLabs, rows: askRows ? 'box' : undefined });
+      if (askRows) see.push({ text: `${drawTx} Count the rows. Count the squares in one row.`, pic: pic1 });
+      else see.push({ text: `${drawTx} ${sideLabs.length && !grid ? 'Draw the squares inside: ' : 'It has '}${rowsOf(h, w)} squares.`, pic: () => arPic([c], { grid: grid && !!M, inner: true, labs: sideLabs }) });
+      if (useTimes) see.push({ text: `${rowsOf(h, w)} squares: ${fact(w, h)} = ${BXA}. Count in ${w}s on the number line, one jump for each row.`, pic: () => arJumps(h, w),
+        q: { text: `${rowsOf(h, w)} squares: ${fact(w, h)} = ${BXA}. Count in ${w}s, one jump for each row.`, pic: () => arJumps(h, w) } });
+      else see.push({ text: h === 1 ? `Count the squares: ${BXA}.` : `Count in ${w}s, one row at a time. Write the total at the end of each row: ${Array.from({ length: h - 1 }, (_, k) => (k + 1) * w).join(', ')}, ${BXA}.`, pic: () => arPic([c], { grid: grid && !!M, inner: true, rows: 'run', labs: sideLabs }) });
+      if (wantP) {
+        if (!LU || !/area and the perimeter|find the perimeter/i.test(t)) return null;
+        const V = [[0, 0], [w, 0], [w, h], [0, h]], gR = { V, sides: V.map((p, i) => ({ a: p, b: V[(i + 1) % 4], v: i % 2 ? h : w, how: i < 2 ? 'lab' : 'opp', marks: 0, ax: i % 2 ? 'v' : 'h' })), rect: true, ulab: ({ inches: 'in', feet: 'ft' })[LU] || LU };
+        const pt = /(\d+) \+ (\d+) \+ \1 \+ \2/.exec(tp), ps = pt && [+pt[1], +pt[2]].sort().join() === [w, h].sort().join() ? `${pt[1]} + ${pt[2]} + ${pt[1]} + ${pt[2]}` : `${w} + ${h} + ${w} + ${h}`;
+        const sq4 = w === h && new RegExp(`4 × ${w}\\b`).test(tp);
+        make.push({ text: `Lay a string along the edge of the ${w === h ? 'square' : 'rectangle'}, all the way around. That is the perimeter.` });
+        see.push({ text: sq4 ? `Now the perimeter. 4 sides of ${unitL(w)}: 4 × ${w} = ☐ ${LU}.` : `Now the perimeter. Start at the dot. Tick each side as you add it: ${ps} = ☐ ${LU}.`, pic: () => peShape(gR, { show: 'all', done: sq4 ? 0 : 4, start: !sq4 }) });
+      }
+      return out(wantP ? 'rect-perimeter' : 'rect', make, see);
+    }
+    if (wantP) return null;
+    // ---- whole rectangle take away the cut-out
+    if (how === 'cut' || cutW) {
+      if (askQ) return null;
+      let whole, cr, cc;
+      if (cutW) { if (M) return null; const W0 = c, Wd = bx.w, Hd = bx.h; const cw = cutW.a, ch = cutW.b; if (!(cw < Wd && ch < Hd) || !timesOK(Wd, Hd) || !timesOK(cw, ch)) return null;
+        const ci0 = cutW.corner ? Wd - cw : Math.floor((Wd - cw) / 2), cj0 = cutW.corner ? 0 : Math.floor((Hd - ch) / 2); cr = { i0: ci0, j0: cj0, w: cw, h: ch };
+        const cs = new Set([...W0.cells].filter(k => { const [i, j] = k.split(',').map(Number); return !(i >= ci0 && i < ci0 + cw && j >= cj0 && j < cj0 + ch); })); cc = { cells: cs, halves: [], fill: {}, cut: cr };
+        whole = { w: { v: Wd, given: true }, h: { v: Hd, given: true } }; cr.dw = { v: cw, given: true }; cr.dh = { v: ch, given: true }; }
+      else { cr = cut; cc = Object.assign({}, c, { cut: cr });
+        const ww = spanOf('h', bx.i0, bx.i0 + bx.w, null), wh = spanOf('v', bx.j0, bx.j0 + bx.h, null); if (!ww || !wh || ww.v !== bx.w || wh.v !== bx.h) return null; whole = { w: ww, h: wh };
+        cr.dw = spanOf('h', cr.i0, cr.i0 + cr.w, null); cr.dh = spanOf('v', cr.j0, cr.j0 + cr.h, null); if (!cr.dw || !cr.dh || cr.dw.v !== cr.w || cr.dh.v !== cr.h) return null; }
+      const W = whole.w.v, H = whole.h.v; if (!timesOK(W, H) || !timesOK(cr.w, cr.h)) return null;
+      const noun = cutW ? cutW.noun : 'the cut-out', Noun = noun.replace(/^the /, ''); const NN = Noun.charAt(0).toUpperCase() + Noun.slice(1);
+      const wholeC = rectComp(bx.w, bx.h); wholeC.cells = new Set([...rectComp(bx.w, bx.h).cells].map(k => { const [i, j] = k.split(',').map(Number); return (i + bx.i0) + ',' + (j + bx.j0); }));
+      const plabs = M ? labs : [{ ax: 'h', c: 0, lo: 0, hi: W, text: lw(W), out: -1 }, { ax: 'v', c: 0, lo: 0, hi: H, text: lw(H), out: -1 }];
+      const make = [{ text: `Make the whole rectangle with square tiles: ${rowsOf(H, W)}.${tileNote}`, pic: () => arTiles(H, W) },
+        { text: `Take away the tiles in ${noun}: ${rowsOf(cr.h, cr.w)}. Count the tiles that are left.` }];
+      const see = [{ text: `Draw the whole rectangle, ${lw(W)} by ${lw(H)}. Mark ${noun}.`, pic: () => arPic([cc], { labs: plabs, inner: false }) }];
+      [cr.dw, cr.dh].forEach((d, k) => { if (d.from) see.push({ text: `Find the ${k ? 'height' : 'width'} of ${noun}: ${d.from} = ☐${LU ? ' ' + LU : ''}.`, pic: () => arPic([cc], { labs: plabs.concat([k ? { ax: 'v', c: cr.i0 + cr.w, lo: cr.j0, hi: cr.j0 + cr.h, text: '?', box: true, out: 1 } : { ax: 'h', c: cr.j0 + cr.h, lo: cr.i0, hi: cr.i0 + cr.w, text: '?', box: true, out: 1 }]), inner: false }) }); });
+      const fW = factOrd(W, H), fC = factOrd(cr.w, cr.h);
+      see.push({ text: `The whole rectangle: ${rowsOf(H, W)}: ${fW ? fW.join(' × ') : `${W} × ${H}`} = ${BXA}.`, pic: () => arJumps(H, W) });
+      see.push({ text: `${NN}: ${rowsOf(cr.dh.from ? '☐' : cr.h, cr.dw.from ? '☐' : cr.w)}: ${cr.dw.from || cr.dh.from ? '☐ × ☐' : fC ? fC.join(' × ') : `${cr.w} × ${cr.h}`} = ${BXA}.`, pic: () => arPic([cc], { labs: plabs, inner: false }) });
+      see.push({ text: `Take ${noun} away: ☐ − ☐ = ${BXA}.`, pic: () => arPic([cc], { labs: plabs, inner: false, cross: true }) });
+      if (quick) return null;
+      return { type: 'area-rectangles', kind: 'cut', make, see, full: true };
+    }
+    // ---- 2 rectangles: A + B
+    if (c.regions) {
+      const [ra, rb] = c.regions; const fa = factLine(ra, `${ra.name}: `), fb = factLine(rb, `${rb.name}: `); if (!fa || !fb) return null;
+      const make = [{ text: askQ ? `Cover the shape with square tiles. No gaps, no overlaps.${tileNote}` : `${tileLine(ra.h, ra.w, ra.name)} Make ${rb.name}: ${rowsOf(rb.h, rb.w)}.${tileNote}`, pic: () => arPic([c], { tiles: true }) },
+        { text: `Push ${ra.name} and ${rb.name} together to make the shape. Count the tiles in ${ra.name}, then in ${rb.name}. Add.` }];
+      const lead = how === 'line' ? `The red line splits it into 2 rectangles, ${ra.name} and ${rb.name}.` : how === 'color' ? `The 2 colors are 2 rectangles, ${ra.name} and ${rb.name}.` : `Draw a line to split it into 2 rectangles, ${ra.name} and ${rb.name}.`;
+      const see = [{ text: `Draw the shape. ${lead}`, pic: () => arPic([c], { labs, grid: M && M.grid, inner: !noGrid || true }) }];
+      const found = []; [fa, fb].forEach(f => [f.w, f.h].forEach(d => { if (d.from && !found.includes(d.from)) found.push(d.from); }));
+      if (askQ && !found.includes(askQ.s.from)) found.unshift(askQ.s.from);
+      found.forEach(fr => { const sameAsQ = askQ && askQ.s.from === fr; see.push({ text: `${sameAsQ ? 'Find the missing length' : 'Find the missing side'}: ${fr} = ☐${LU ? ' ' + LU : ''}.`, pic: () => arPic([c], { labs, inner: true }) }); });
+      see.push({ text: fa.text, pic: () => fa.w.from || fa.h.from ? arPic([c], { labs, inner: true }) : arJumps(fa.h.v, fa.w.v) });
+      see.push({ text: fb.text, pic: () => fb.w.from || fb.h.from ? arPic([c], { labs, inner: true }) : arJumps(fb.h.v, fb.w.v) });
+      see.push({ text: `Add the 2 areas: ☐ + ☐ = ${BXA}.`, pic: () => arPic([c], { labs, inner: true }) });
+      if (quick) return null;
+      return { type: 'area-rectangles', kind: 'split', make, see, full: true };
+    }
+    // ---- count the squares (a shape on a grid), with half squares
+    if (!M || !(M.grid || !M.labels.length) || labs.length) return null;
+    const rows = {}; arKeys(c.cells).forEach(([i, j]) => { rows[j] = (rows[j] || 0) + 1; }); const rs = Object.keys(rows).sort((x, y) => x - y).map(j => rows[j]);
+    const nh = c.halves.length;
+    if (nh) {
+      if (nh % 2 || !/half squares?/i.test(t)) return null;
+      const make = [{ text: `Cover the shape with square tiles. Cut a tile in half for each half square.`, pic: () => arPic([c], { tiles: true, grid: M.grid }) }, { text: `Put 2 halves together to make 1 whole tile. Count the tiles.` }];
+      const see = [{ text: rs.length > 1 ? `Count the whole squares in each row: ${rs.join(' + ')} = ☐.` : `Count the whole squares: ☐.`, pic: () => arPic([c], { grid: M.grid, rows: 'count' }) },
+        { text: `Count the half squares: ☐. 2 half squares make 1 whole square. Pair them up: ☐ whole squares.`, pic: () => arPic([c], { grid: M.grid, halfCol: '#FFE08A' }) },
+        { text: `Add the whole squares and the pairs: ☐ + ☐ = ${BXA}.` }];
+      if (quick) return null;
+      return { type: 'area-rectangles', kind: 'halves', make, see, full: true };
+    }
+    if (c.regions) return null;
+    if (!/find the area|count the squares|how many squares|area of the (?:shaded )?shape|the area is|write the area/i.test(t)) return null;
+    const make = [{ text: `Cover the shape with square tiles. No gaps, no overlaps.`, pic: () => arPic([c], { tiles: true, grid: M.grid }) }, { text: `Move each tile off as you count it. Count the tiles.` }];
+    const see = [{ text: `Count the squares in each row. Write the number at the end of the row.`, pic: () => arPic([c], { grid: M.grid, rows: 'count' }) },
+      { text: rs.length > 1 ? `Add the rows: ${rs.join(' + ')} = ${BXA}.` : `Count the squares: ${BXA}.`, pic: () => arPic([c], { grid: M.grid, rows: 'count' }),
+        q: { text: rs.length > 1 ? `Count the squares in each row. Add the rows: ${rs.join(' + ')} = ${BXA}.` : `Count the squares: ${BXA}.`, pic: () => arPic([c], { grid: M.grid, rows: 'count' }) } }];
+    return out('count', make, see);
   } });
 
   /* ---------------------------------------------------------------- API */
