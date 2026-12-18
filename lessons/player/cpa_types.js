@@ -3,7 +3,7 @@
    steps, each with its own picture. A problem no template reads keeps the lines from its Concrete/visual card.
    Look: Tim's approved /mnt/project-files/large/L6/q/steps-make-see-write.png (given numbers in colored boxes: the first
    red, the second blue; moves in gold; the answer is never shaded).
-   Types built: make-10-to-add, number-bonds, times-table-array, count-sequence, shapes-2d, fraction-of-shape, add-sub-one-place, rounding, quick-fact, time-durations, fraction-of-set, count-money, powers-of-10, number-line-position, count-objects, factors-multiples-primes, convert-units, compare-measures, tens-ones, fraction-decimal-percent. */
+   Types built: make-10-to-add, number-bonds, times-table-array, count-sequence, shapes-2d, fraction-of-shape, add-sub-one-place, rounding, quick-fact, time-durations, fraction-of-set, count-money, powers-of-10, number-line-position, count-objects, factors-multiples-primes, convert-units, compare-measures, tens-ones, fraction-decimal-percent, compare-multi-digit. */
 (function () {
   'use strict';
   if (window.AwsajCPATypes) return;
@@ -4532,6 +4532,271 @@
       return { type: 'fraction-decimal-percent', kind, make: [], see: [{ text: [...new Set(txt2.filter(Boolean).map(x => x.text))].join(' '), pic: q && q.pic }] };
     }
     return { type: 'fraction-decimal-percent', kind, make: objs ? make : [], see };
+  } });
+
+  /* ---------------------------------------------------------------- compare-multi-digit: compare and order numbers past 20 and decimals (K-G5)
+     "Write <, > or =. 65 25", "Compare. Write < or >. 0.814 0.816", "41 is less than greater than equal to 38", "Circle the greater
+     number." (the card's choice chips), "Order from smallest to greatest. 435 348 438 84", "Circle all the numbers greater than 450",
+     "4,512 > 4,521 True False". Make it: both numbers in base ten (K-G3, whole numbers to 999) or place value counters (4 digits and
+     more, decimals, G4-G5), one under the other, then compare from the biggest column. See it: the digits in a place value chart,
+     one number under the other (decimal points lined up, 0 written in empty places at the end), the columns that are the same
+     grayed, the first different column circled; then one So line. No step names the sign, the greater number or the order.
+     Left out: numbers to 20 (compare-small), number lines, expressions (60 + 7, 5 tens 1 one), units and money, fractions,
+     negative numbers, missing digits, "a number between", digit cards, claims with a reason (Tiny says ... because). */
+  const CMD_B = { 0: ['cube', 'cubes'], 1: ['ten rod', 'ten rods'], 2: ['hundred flat', 'hundred flats'] };
+  const cmdList = a => a.length > 1 ? `${a.slice(0, -1).join(', ')} and ${a[a.length - 1]}` : a[0];
+  const CMD_NUM = /(?<!\d|\d[.,])(?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?(?!\d|[.,]\d)/g;
+  // a number as written on the card: digits by place, its places, its value
+  function cmdNum(s) {
+    s = String(s).trim(); if (!/^(?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?$/.test(s)) return null;
+    const i = s.replace(/,/g, '').split('.')[0]; if (i.length > 1 && i[0] === '0') return null;
+    const d = p10Dig(s), ks = Object.keys(d).map(Number);
+    return { s, d, hi: Math.max(...ks), lo: Math.min(0, ...ks), v: +s.replace(/,/g, ''), dec: s.includes('.') };
+  }
+  const cmdDig = (n, k) => n.d[k] != null ? n.d[k] : 0;
+  const cmdName = k => P10_W[k][1];
+  // the first column (from hi) where the numbers differ, or null when they are the same
+  function cmdFirst(ns, hi, lo) { for (let k = hi; k >= lo; k--) if (new Set(ns.map(n => cmdDig(n, k))).size > 1) return k; return null; }
+  // the place value chart: one row per number (digits), o.ring k: the column circled; o.same [k]: columns grayed; o.zeros: 0 in the
+  // empty places at the end of a decimal (gray); o.dim [i]: rows grayed; o.cols {i: color}
+  function cmdChart(ns, hi, lo, o) {
+    o = o || {}; const nc = hi - lo + 1, X0 = 130, CW = Math.min(96, Math.floor(450 / nc)), head = 40, rh = ns.length > 3 ? 54 : 66, Y0 = 14;
+    const W = X0 + nc * CW + 20, H = Y0 + head + ns.length * rh + (o.same && o.same.length ? 30 : 12), xk = k => X0 + (hi - k) * CW;
+    const col = i => o.dim && o.dim.includes(i) ? MUTE : o.cols && o.cols[i] ? o.cols[i] : ns.length === 2 ? (i ? BLUE : RED) : INK;
+    let s = '';
+    for (let k = hi; k >= lo; k--) { const x = xk(k), same = o.same && o.same.includes(k);
+      s += `<rect x="${x}" y="${Y0}" width="${CW}" height="${head - 6}" fill="#F1F4F8" stroke="${INK}" stroke-width="2"/>` + txt(x + CW / 2, Y0 + 17, P10_HD[k], { size: 18, fill: P10_COL[k] });
+      ns.forEach((n, i) => { const y = Y0 + head - 6 + i * rh, dg = n.d[k];
+        s += `<rect x="${x}" y="${y}" width="${CW}" height="${rh}" fill="${same ? '#EEF1F5' : '#fff'}" stroke="${INK}" stroke-width="2"/>`;
+        if (dg != null) s += txt(x + CW / 2, y + rh / 2 + 2, dg, { size: rh > 60 ? 40 : 34, w: 800, fill: same ? '#8893A0' : col(i) });
+        else if (o.zeros && k < 0 && k >= lo) s += txt(x + CW / 2, y + rh / 2 + 2, 0, { size: rh > 60 ? 40 : 34, w: 800, fill: GOLD }); });
+      if (same) s += txt(x + CW / 2, Y0 + head - 6 + ns.length * rh + 16, 'same', { size: 15, w: 600, fill: '#5F6B7A' }); }
+    if (lo < 0) ns.forEach((n, i) => { s += `<circle cx="${xk(0) + CW}" cy="${Y0 + head - 6 + (i + 1) * rh - 12}" r="5" fill="${INK}"/>`; });
+    ns.forEach((n, i) => { s += txt(X0 - 14, Y0 + head - 6 + i * rh + rh / 2 + 1, n.s, { size: n.s.length > 7 ? 18 : 22, anchor: 'end', fill: col(i) }); });
+    if (o.ring != null) s += `<rect x="${xk(o.ring) + 3}" y="${Y0 + 2}" width="${CW - 6}" height="${head - 6 + ns.length * rh - 2}" rx="14" fill="none" stroke="${GOLD}" stroke-width="5"/>`;
+    return svg(W, H, s);
+  }
+  // the numbers built on a place value chart: base ten blocks (o.blocks) or place value counters, one row per number
+  function cmdBuild(ns, hi, lo, o) {
+    o = o || {}; const blk = !!o.blocks, nc = hi - lo + 1, X0 = 130, CW = blk ? 150 : Math.min(120, Math.floor(450 / nc)), head = 40, Y0 = 14, xk = k => X0 + (hi - k) * CW;
+    const per = blk ? 3 : nc >= 5 ? 2 : 3, cr = blk ? 0 : Math.min(17, Math.floor((CW - 8) / per / 2) - 2), cg = 2 * cr + 4;
+    const rh = blk ? 112 : Math.max(60, Math.ceil(9 / per) * cg + 12), W = X0 + nc * CW + 20, H = Y0 + head + ns.length * rh + 12;
+    const col = i => ns.length <= 2 ? (i ? BLUE : RED) : INK;
+    let s = '';
+    for (let k = hi; k >= lo; k--) { const x = xk(k), same = o.same && o.same.includes(k);
+      s += `<rect x="${x}" y="${Y0}" width="${CW}" height="${head - 6}" fill="#F1F4F8" stroke="${INK}" stroke-width="2"/>` + txt(x + CW / 2, Y0 + 17, P10_HD[k], { size: 18, fill: P10_COL[k] });
+      ns.forEach((n, i) => { const y = Y0 + head - 6 + i * rh, m = cmdDig(n, k);
+        s += `<rect x="${x}" y="${y}" width="${CW}" height="${rh}" fill="${same ? '#EEF1F5' : '#fff'}" stroke="${INK}" stroke-width="2"/>`;
+        if (blk) {
+          if (k === 1) for (let j = 0; j < m; j++) { const rx = x + (CW - (m * 14 - 4)) / 2 + j * 14, ry = y + 8;
+            s += `<rect x="${rx}" y="${ry}" width="10" height="${rh - 16}" fill="#7FB2E5" stroke="${INK}" stroke-width="1.4"/>`;
+            for (let c = 1; c < 10; c++) s += `<line x1="${rx}" x2="${rx + 10}" y1="${ry + c * (rh - 16) / 10}" y2="${ry + c * (rh - 16) / 10}" stroke="#0D3C78" stroke-width="0.7"/>`; }
+          else { const sz = k === 2 ? 30 : 22, gp = k === 2 ? 4 : 6, cols = 3, rows = Math.ceil(m / cols), gx = x + (CW - (Math.min(m, cols) * (sz + gp) - gp)) / 2, gy = y + (rh - (rows * (sz + gp) - gp)) / 2;
+            for (let j = 0; j < m; j++) { const bx = gx + (j % cols) * (sz + gp), by = gy + Math.floor(j / cols) * (sz + gp);
+              s += `<rect x="${bx}" y="${by}" width="${sz}" height="${sz}" fill="#7FB2E5" stroke="${INK}" stroke-width="1.4"/>`;
+              if (k === 2) for (let c = 1; c < 10; c++) s += `<path d="M${bx + c * 3} ${by}V${by + sz}M${bx} ${by + c * 3}H${bx + sz}" stroke="#0D3C78" stroke-width="0.5"/>`; } }
+        } else { const lab = P10_V(k), fit = Math.floor((2 * cr - 2) / (0.58 * lab.length)), fs = Math.min(lab.length <= 2 ? 14 : lab.length <= 3 ? 12 : 10, fit);   // too small to read: the column heading names the counters
+          for (let j = 0; j < m; j++) { const cx = x + CW / 2 + ((j % per) - (per - 1) / 2) * cg, cy = y + 6 + cr + Math.floor(j / per) * cg;
+            s += `<circle cx="${cx}" cy="${cy}" r="${cr}" fill="${P10_COL[k]}" stroke="${INK}" stroke-width="1.2"/>` + (fit >= 8 ? txt(cx, cy + 1, lab, { size: fs, fill: '#fff' }) : ''); } } }); }
+    if (lo < 0) ns.forEach((n, i) => { s += `<circle cx="${xk(0) + CW}" cy="${Y0 + head - 6 + (i + 1) * rh - 10}" r="5" fill="${INK}"/>`; });
+    ns.forEach((n, i) => { s += txt(X0 - 14, Y0 + head - 6 + i * rh + rh / 2 + 1, n.s, { size: n.s.length > 7 ? 18 : 22, anchor: 'end', fill: col(i) }); });
+    if (o.ring != null) s += `<rect x="${xk(o.ring) + 3}" y="${Y0 + 2}" width="${CW - 6}" height="${head - 6 + ns.length * rh - 2}" rx="14" fill="none" stroke="${GOLD}" stroke-width="5"/>`;
+    return svg(W, H, s);
+  }
+  // the numbers in the card's own picture: number cards (every text a different number), or place value charts read row by row
+  // (headings H, T, O ... then the digits, or each heading with its digit); null when the picture is anything else
+  function cmdSvgNums(el) {
+    if (!el || !el.querySelectorAll) return null;
+    const tx = [...el.querySelectorAll('svg text')].map(x => x.textContent.trim()).filter(Boolean); if (!tx.length) return null;
+    const isN = x => /^(?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?$/.test(x);
+    if (tx.every(isN)) return tx.length >= 2 && tx.length <= 6 && new Set(tx).size === tx.length ? tx : null;
+    const HD = { HTh: 5, TTh: 4, Th: 3, H: 2, T: 1, O: 0, Hundreds: 2, Tens: 1, Ones: 0, Tenths: -1, Hundredths: -2, Thousandths: -3 };
+    if (tx.length >= 4 && HD[tx[0]] != null && /^\d$/.test(tx[1])) {   // each heading with its digit: H 4 T 0 O 1 H 4 T 2 O 6
+      const pairs = []; for (let j = 0; j + 1 < tx.length; j += 2) { if (HD[tx[j]] == null || !/^\d$/.test(tx[j + 1])) return null; pairs.push([HD[tx[j]], tx[j + 1]]); }
+      if (pairs.length * 2 !== tx.length) return null;
+      const rows = []; pairs.forEach(([k, d]) => { if (!rows.length || k >= rows[rows.length - 1].last) rows.push({ ks: [], ds: [], last: k }); const r = rows[rows.length - 1]; r.ks.push(k); r.ds.push(d); r.last = k; });
+      if (rows.length < 2 || rows.length > 6 || rows.some(r => r.ks.some((k, j) => j && k !== r.ks[j - 1] - 1) || r.ks[r.ks.length - 1] !== 0)) return null;
+      return rows.map(r => r.ds.join('').replace(/^0+(?=\d)/, '')).map(a => +a >= 1000 ? (+a).toLocaleString('en-US') : a);
+    }
+    const head = []; let i = 0; while (i < tx.length && HD[tx[i]] != null) head.push(HD[tx[i++]]);
+    const mk = ds => { const pl = head.slice(0, ds.length); let a = '', f = ''; ds.forEach((d, j) => { if (pl[j] >= 0) a += d; else f += d; }); a = a.replace(/^0+(?=\d)/, ''); const n = a + (f ? '.' + f : ''); return cmdNum(Number(a) >= 1000 ? Number(a).toLocaleString('en-US') + (f ? '.' + f : '') : n) ? (Number(a) >= 1000 ? Number(a).toLocaleString('en-US') + (f ? '.' + f : '') : n) : null; };
+    if (head.length >= 2 && head.every((k, j) => !j || k === head[j - 1] - 1)) {
+      const rest = tx.slice(i); if (!rest.length || rest.length % head.length || !rest.every(x => /^\d$/.test(x))) return null;
+      const out = []; for (let j = 0; j < rest.length; j += head.length) { const n = mk(rest.slice(j, j + head.length)); if (!n) return null; out.push(n); }
+      return out.length >= 2 && out.length <= 6 ? out : null;
+    }
+    return null;
+  }
+  T.push({ id: 'compare-multi-digit', match(t, ctx) {
+    ctx = ctx || {};
+    const tagEl = ctx.el && ctx.el.querySelector ? ctx.el.querySelector('.wtag') : null, tag = tagEl ? tagEl.textContent.trim() : '';
+    if (tag && t.startsWith(tag)) t = t.slice(tag.length).trim();
+    t = t.replace(/^[★\s]+/, '').replace(/\s+/g, ' ').trim();
+    const G = String(ctx.grade || (window.LESSON || {}).grade || '').toUpperCase(), gn = G === 'K' ? 0 : +G.replace(/^G/, '');
+    if (!(gn >= 0 && gn <= 5)) return null;
+    const quick = ctx.mode === 'quick', el = ctx.el && ctx.el.querySelectorAll ? ctx.el : null;
+    t = t.replace(/\s*\bExplain(?: how you know| why)?\.\s*/, ' ').replace(/\s*\bbecause\s*$/, '').trim();   // the reason is said in the So line
+    if (/^compare numbers$/i.test(tag) && /^(?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)? (?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?$/.test(t)) t = 'Write <, > or =. ' + t;   // the Warm-up tag is the task
+    { const m = /^((?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?) ((?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?)\. Write <,? > or =\.?$/.exec(t); if (m) t = `Write <, > or =. ${m[1]} ${m[2]}`; }
+    { const m = /^“((?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?) ([<>=]) ((?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?)\.?” Circle True or False\.? ?True ?False$/.exec(t); if (m) t = `Circle True or False. ${m[1]} ${m[2]} ${m[3]} True False`; }
+    { const m = /^Circle the words that make it true:? ((?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?) ((?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?) \1 \2 is less than ?is greater than$/.exec(t); if (m) t = `Circle the words that make it true. ${m[1]} is less than is greater than ${m[2]}`; }
+    // a different task: number lines, stories with units or money, expressions, place words, fractions, negatives, missing digits, claims
+    if (/\b(?:cm|m|km|mm|kg|g|mL|L)\b|\b[AB]\b/.test(t)) return null;   // units; letters that name pictures
+    if (/number line|\bdigits?\b(?<!Count the digits)|\bcards?\b|between|[+×÷*\/°−]|(?<!\w)-|\bsays?\b|\bthinks?\b|\bright\?|agree|\bTiny\b|\bwhy\b|riyals?|\bQR\b|\bdh\b|minutes?|seconds?|hours?|\bcosts?\b|price|mass|height|length|distance|\btimes\b|round|estimate|nearest|\bmake\b(?! (?:it|each one) true)|\bcould\b|\bany\b|missing (?!words)|\bnumbers? (?:to|that) make|Write a number|letters?|Count each|picture|group|tall|long|heav|light|Then circle|ascending order\?|in order\?|list|\bdecimal places\b/i.test(t)) return null;
+    if (/(?:^|[.?] )[1-9]\. [A-Z]/.test(t)) return null;   // numbered parts "1. Write ... 2. Compare"
+    const chips = el ? [...el.querySelectorAll('.sch')].map(x => x.textContent.replace(/\s+/g, '').replace(/^[a-d]\)/, '').trim()).filter(Boolean) : [];
+    const N = arr => { const r = arr.map(cmdNum); return r.every(Boolean) ? r : null; };
+    const svgN = cmdSvgNums(el);
+    let kind = '', pairs = [], set = null, dir = 0, target = null, last = '';
+    const symInst = /^(?:Count(?: the digits)?\. )?(?:Compare\. )?(?:Write|Circle) (?:<, > or =|< or >|>, < or =|> or <|the sign)\.?/;
+    // ---- a sign between 2 numbers (1 to 3 pairs): the numbers after the instruction, in pairs
+    const sm = symInst.exec(t) || (/^(?:Count the digits\. )?Compare\.?/.exec(t));
+    const tf = /(?:^True or false\?|^Circle True or False\.?(?: for each one\.)?)/i.exec(t);
+    const wordsM = [...t.matchAll(/((?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?) (?:is less than ?(?:is )?greater than(?: ?equal to)?|is greater than ?(?:is )?less than(?: ?equal to)?) ((?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?)/g)];
+    if (wordsM.length && /^Circle the (?:missing )?words|^Compare them|^(?:\d|Circle)/.test(t)) {
+      pairs = wordsM.map(m => N([m[1], m[2]])); if (pairs.some(p => !p)) return null; kind = 'words';
+      last = `So circle the words that make ${pairs.length > 1 ? 'each one' : 'it'} true.`;
+    } else if (tf) {
+      const rest = t.slice(tf[0].length), ms = [...rest.matchAll(/((?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?) ([<>=]) ((?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?)\.? ?True ?False/g)];
+      if (!ms.length || rest.replace(/((?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?) ([<>=]) ((?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?)\.? ?True ?False/g, '').replace(/[\s.]/g, '')) {
+        // "True or false? 0.5 < 0.72. 0.5 < 0.72 True False": the statement written twice
+        const m2 = /^ ?((?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?) ([<>=]) ((?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?)\. \1 \2 \3 ?True ?False$/.exec(rest);
+        if (!m2) return null; pairs = [N([m2[1], m2[3]])];
+      } else pairs = ms.map(m => N([m[1], m[3]]));
+      if (pairs.some(p => !p)) return null; kind = 'tf'; last = `So circle True or False${pairs.length > 1 ? ' for each one' : ''}.`;
+    } else if (sm && !/greater|smaller|smallest|greatest|less|order/i.test(t.replace(/\b\d+ (?:\w+ )?is (?:less|more)\./g, ''))) {
+      let rest = t.slice(sm[0].length).trim();
+      const cm = /^Compare ((?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?) and ((?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?)\.\s*\1 \2$/.exec(t);
+      if (cm) rest = `${cm[1]} ${cm[2]}`;
+      else if (!/\d\d|\d[.,]\d/.test(rest) && !/(?:^|[.?] )\d+$/.test(rest) && svgN && svgN.length === 2) { if (rest && (/\?/.test(rest) || rest.length > 90)) return null; rest = svgN.join(' '); }
+      else { const run = /(?:^|[.?] )((?:(?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?(?: ○)? ?)+)$/.exec(rest); if (!run) return null;
+        const before = rest.slice(0, rest.length - run[1].length);
+        if (before && (/\d\d|\?/.test(before) || before.length > 90)) return null;   // only the card's own hints (single digits) may come before the numbers
+        rest = run[1]; }
+      const toks = rest.replace(/○/g, ' ').trim().split(/\s+/);
+      if (!toks.length || toks.length % 2 || toks.length > 6) return null;
+      for (let i = 0; i < toks.length; i += 2) pairs.push(N([toks[i], toks[i + 1]]));
+      if (pairs.some(p => !p)) return null;
+      kind = 'sym';
+      const signs = /the sign/.test(sm[0]) ? 'the sign' : /=/.test(sm[0]) || cm ? '<, > or =' : '< or >';
+      last = signs === 'the sign' ? 'So circle the sign. The open side faces the greater number.' : `So write ${signs}${pairs.length > 1 ? ' in each box' : ''}. The open side faces the greater number.${signs.includes('=') ? ' Equal numbers get =.' : ''}`;
+    } else {
+      // ---- pick, order or filter: numbers from the card's chips, its a) b) list, or the text
+      const opt = [...t.matchAll(/(?<![A-Za-z])[a-d]\) ?((?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?)(?=[a-d]\)|$| )/g)].map(m => m[1]);
+      const cmpTwo = /^(?:Compare ((?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?) and ((?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?)\. Which is (greater|smaller)\?|Which is (greater|smaller), ((?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?) or ((?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?)\?|Which is (greater|smaller): ((?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?) or ((?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?)\?)/.exec(t);
+      let raw = null;
+      if (cmpTwo) raw = cmpTwo[1] ? [cmpTwo[1], cmpTwo[2]] : cmpTwo[5] ? [cmpTwo[5], cmpTwo[6]] : [cmpTwo[8], cmpTwo[9]];
+      else if (chips.length) raw = chips;
+      else if (opt.length >= 2) raw = opt;
+      else if (/: ?((?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?) or ((?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?)\.?$/.test(t)) { const m = /: ?((?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?) or ((?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?)\.?$/.exec(t); raw = [m[1], m[2]]; }
+      else { const lm = /[:.?] ?((?:(?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?(?:,| ·| and| or)? ?){3,6})(?:[ ,?<>]*)$/.exec(t) || /^Write ((?:(?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?(?:,| and)? ){2,5})in order\./.exec(t);
+        if (lm) raw = lm[1].split(/,? and |,? or | · |, /).map(x => x.replace(/[\s,]+$/, '').trim()).filter(Boolean); }
+      let fromSvg = false;
+      if (!raw && svgN && !/\d/.test(t.replace(/^Circle all the numbers (?:greater|less) than [\d.,]+/, ''))) { raw = svgN; fromSvg = true; }
+      if (!raw) return null;
+      set = N(raw); if (!set || set.length < 2 || set.length > 6) return null;
+      const ord = /\bOrder\b|in order|from (?:smallest|greatest|largest|least)|Greatest first|Smallest first|Start with the (?:greatest|smallest)|ascending|descending/i;
+      const fil = /^Circle all the numbers (greater|less) than ((?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?)\.?/.exec(t);
+      const pk = /\b(greatest|greater|largest|biggest|smallest|smaller|least)\b/i.exec(t) || /\bnumber that is (less)\b/.exec(t);
+      if (fil) { kind = 'filter'; target = cmdNum(fil[2]); dir = fil[1] === 'greater' ? 1 : -1; if (!target) return null;
+        if (fil[0].length < t.length && !chips.length && !opt.length) { const tail = t.slice(fil[0].length).trim(); if (tail.split(/[\s,]+/).length !== set.length) return null; }
+        last = `So circle all the numbers ${fil[1]} than ${target.s}.`;
+      } else if (ord.test(t)) {
+        if (set.length < 3) return null; kind = 'order';
+        dir = /from (?:greatest|largest)|Greatest first|Start with the greatest|descending|> >/i.test(t) ? -1 : /from (?:smallest|least)|Smallest first|Start with the smallest|ascending|< </i.test(t) ? 1 : 0;
+        if (!dir) return null;
+        last = dir > 0 ? 'So write the numbers from smallest to greatest.' : 'So write the numbers from greatest to smallest.';
+      } else if (pk) {
+        kind = 'pick'; dir = /great|larg|big/i.test(pk[1]) ? -1 : 1;
+        if (!/^(?:Which (?:number )?is (?:the )?(?:greatest|greater|smaller|smallest|less)\b|Circle the (?:greatest|greater|smallest|smaller)(?: number)?\b|Circle the number that is less|Compare|Which is|Greatest:|Smallest:)/i.test(t)) return null;
+        const w = dir < 0 ? (set.length === 2 ? 'greater' : 'greatest') : (set.length === 2 ? 'smaller' : 'smallest');
+        last = /circle/i.test(t) ? `So circle the ${w} number.` : /^Compare/.test(t) ? `So write the ${w} number.` : /^Which is (?:greater|smaller)[:,]/.test(t) ? `So write the ${w} number. Say which column tells you.` : `So say the ${w} number.`;
+      } else return null;
+      // the text holds nothing but the instruction and the numbers
+      if (!chips.length && !opt.length && !cmpTwo && !fromSvg || fromSvg) { const left = t.replace(CMD_NUM, ' ').replace(/[,·?.:<>]/g, ' ').replace(/\b(?:Order|Write|the|numbers?|from|smallest|greatest|largest|to|in|ascending|descending|order|Circle|all|greater|less|than|Greatest|Smallest|first|and|or|Which|is|Start|with|Compare|Write|first|Circle it|it)\b/gi, ' ').trim(); if (left) return null; }
+    }
+    const all = pairs.length ? pairs.flat() : set.concat(target ? [target] : []);
+    if (!all.some(n => n.v >= 21 || n.dec)) return null;   // to 20: compare-small
+    if (all.some(n => n.hi > 6 || n.lo < -3) || all.some(n => n.dec) && all.some(n => n.hi > 3)) return null;
+    const blocks = gn <= 3 && all.every(n => !n.dec && n.v < 1000);
+    const tool = blocks ? 'base ten' : 'place value counters';
+    const make = [], see = [];
+    const range = ns => [Math.max(...ns.map(n => n.hi)), Math.min(...ns.map(n => n.lo))];
+    const builtAs = n => blocks ? cmdList(Object.keys(n.d).map(Number).filter(k => n.d[k]).sort((a, b) => b - a).map(k => `${n.d[k]} ${CMD_B[k][n.d[k] === 1 ? 0 : 1]}`)) : p10Parts(n.d);
+    const dp = n => -n.lo, padStep = (ns, hi, lo, pre) => ns.some(n => n.dec) && new Set(ns.map(dp)).size > 1 ? { text: `${pre || ''}Write 0 in the empty places at the end. Now each number has ${-lo} decimal places.`, pic: () => cmdChart(ns, hi, lo, { zeros: true }) } : null;
+    const zz = ns => ns.some(n => n.dec) && new Set(ns.map(dp)).size > 1;
+    // ---- one pair: Make it and See it
+    const pairSteps = (p, first) => {
+      const [hi, lo] = range(p), k = cmdFirst(p, hi, lo), same = []; for (let q = hi; q > (k == null ? lo - 1 : k); q--) same.push(q);
+      const names = cmdList(same.map(cmdName)), z = zz(p);
+      const miss = k != null ? p.filter(n => n.d[k] == null && k > 0) : [];
+      const cmpQ = k == null ? 'Compare each column, from the biggest. Is any column different?' : `${miss.map(n => `${n.s} has no ${cmdName(k)}. `).join('')}Compare the ${cmdName(k)}: ${cmdDig(p[0], k)} and ${cmdDig(p[1], k)}. Which is greater?`;
+      const mk = [], sv = [];
+      if (first) {
+        mk.push({ text: `Make ${p[0].s} with ${tool}: ${builtAs(p[0])}.`, pic: () => cmdBuild([p[0]], hi, lo, { blocks }) });
+        mk.push({ text: `Make ${p[1].s} under it: ${builtAs(p[1])}. Line up the columns.`, pic: () => cmdBuild(p, hi, lo, { blocks }) });
+        if (same.length && k != null) mk.push({ text: `Start with the biggest column. The ${names} are the same. Go to the next column.`, pic: () => cmdBuild(p, hi, lo, { blocks, same }) });
+        mk.push({ text: k == null ? cmpQ : `${same.length ? '' : 'Start with the biggest column. '}${cmpQ.replace('Which is greater?', blocks ? 'Which has more?' : 'Which has more counters?')}`, pic: k == null ? undefined : () => cmdBuild(p, hi, lo, { blocks, same, ring: k }) });
+        sv.push({ text: `Write ${p[0].s} and ${p[1].s} in a ${hi <= 1 && lo === 0 ? 'tens and ones' : 'place value'} chart, one under the other.${lo < 0 ? ' Line up the decimal points.' : ''}`, pic: () => cmdChart(p, hi, lo) });
+        if (z) sv.push(padStep(p, hi, lo));
+        if (same.length && k != null) sv.push({ text: `Start with the biggest column. The ${names} are the same.`, pic: () => cmdChart(p, hi, lo, { same, zeros: z }) });
+        sv.push(k == null ? { text: cmpQ, pic: () => cmdChart(p, hi, lo, { zeros: z }) } : { text: `The first different column is the ${cmdName(k)}. Circle it. ${miss.map(n => `${n.s} has no ${cmdName(k)}. `).join('')}Compare ${cmdDig(p[0], k)} and ${cmdDig(p[1], k)}. Which is greater?`, pic: () => cmdChart(p, hi, lo, { same, ring: k, zeros: z }) });
+      } else {
+        sv.push({ text: `${p[0].s} and ${p[1].s}: line them up.${z ? ' Write 0 in the empty places at the end.' : ''} ${k == null ? 'Is any column different?' : `The first different column is the ${cmdName(k)}. ${miss.map(n => `${n.s} has no ${cmdName(k)}. `).join('')}Compare ${cmdDig(p[0], k)} and ${cmdDig(p[1], k)}.`}`, pic: () => cmdChart(p, hi, lo, { same, ring: k == null ? undefined : k, zeros: z }) });
+      }
+      return { mk, sv, k };
+    };
+    if (pairs.length) {
+      const r0 = pairSteps(pairs[0], true); make.push(...r0.mk); see.push(...r0.sv);
+      pairs.slice(1).forEach(p => { make.push({ text: `Do the same for ${p[0].s} and ${p[1].s}.` }); see.push(...pairSteps(p, false).sv); });
+      if (quick) { const pq = pairs[0], [hi, lo] = range(pq), k = cmdFirst(pq, hi, lo);
+        return { type: 'compare-multi-digit', kind, make: [], see: [{ text: `Line up ${pairs.length > 1 ? 'each pair' : `${pq[0].s} and ${pq[1].s}`} in a place value chart.${zz(pq) ? ' Write 0 in the empty places at the end.' : ''} Find the first column that is different. Compare those digits.`, pic: () => cmdChart(pq, hi, lo, { ring: k == null ? undefined : k, zeros: zz(pq) }) }] }; }
+      see.push({ text: last });
+      return { type: 'compare-multi-digit', kind, make, see };
+    }
+    // ---- 2 to 6 numbers: pick, order, filter
+    if (kind === 'pick' && set.length === 2) {
+      const r0 = pairSteps(set, true);
+      if (quick) { const [hi, lo] = range(set), k = r0.k; return { type: 'compare-multi-digit', kind, make: [], see: [{ text: `Line up ${set[0].s} and ${set[1].s} in a place value chart.${zz(set) ? ' Write 0 in the empty places at the end.' : ''} Find the first column that is different. Compare those digits.`, pic: () => cmdChart(set, hi, lo, { ring: k == null ? undefined : k, zeros: zz(set) }) }] }; }
+      return { type: 'compare-multi-digit', kind, make: r0.mk, see: r0.sv.concat({ text: last }) };
+    }
+    const rows = kind === 'filter' ? [target].concat(set) : set, [hi, lo] = range(rows), z = zz(rows);
+    const cols = kind === 'filter' ? { 0: RED } : null;
+    const digs = (ns, k) => cmdList(ns.map(n => cmdDig(n, k)).map(String));
+    if (kind === 'filter') {
+      const th = target.hi, big = set.filter(n => n.hi > th), small = set.filter(n => n.hi < th);
+      make.push({ text: `Make ${target.s} with ${tool}: ${builtAs(target)}.`, pic: () => cmdBuild([target], hi, lo, { blocks }) });
+      make.push({ text: `Make each number under it, one at a time. Compare it with ${target.s}, column by column. Start with the biggest column.` });
+      see.push({ text: `Write ${target.s} at the top of a place value chart. Write each number under it.${lo < 0 ? ' Line up the decimal points.' : ''}`, pic: () => cmdChart(rows, hi, lo, { cols }) });
+      if (z) see.push(padStep(rows, hi, lo));
+      if (big.length) see.push({ text: `${cmdList(big.map(n => n.s))} ${big.length > 1 ? 'have' : 'has'} ${cmdName(big.length > 1 ? Math.max(...big.map(n => n.hi)) : big[0].hi)}. ${target.s} has none. Is ${big.length > 1 ? 'each one' : 'it'} greater or less than ${target.s}?`, pic: () => cmdChart(rows, hi, lo, { cols, ring: hi, zeros: z }) });
+      see.push({ text: `Look at the ${cmdName(th)}. Circle the column. ${small.length ? `${cmdList(small.map(n => n.s))} ${small.length > 1 ? 'have' : 'has'} no ${cmdName(th)}. ` : ''}${dir > 0 ? `More ${cmdName(th)} than ${target.s}: the number is greater.` : `Fewer ${cmdName(th)} than ${target.s}: the number is less.`}`, pic: () => cmdChart(rows, hi, lo, { cols, ring: th, zeros: z }) });
+      see.push({ text: `The same ${cmdName(th)} as ${target.s}? Compare the next column. Go on until a column is different.` });
+      if (quick) return { type: 'compare-multi-digit', kind, make: [], see: [{ text: `Line up each number under ${target.s}. Compare from the biggest column.`, pic: () => cmdChart(rows, hi, lo, { cols, ring: th, zeros: z }) }] };
+      see.push({ text: last });
+      return { type: 'compare-multi-digit', kind, make, see };
+    }
+    // order or pick from 3 or more: the first column that is not the same for all, then each group with the same digits
+    const k0 = cmdFirst(rows, hi, lo); if (k0 == null) return null;
+    const top = []; for (let q = hi; q > k0; q--) top.push(q);
+    const miss0 = rows.filter(n => n.d[k0] == null && k0 > 0);
+    const ties = [];
+    const rec = (grp, k) => { if (ties.length > 4) return; const by = {}; grp.forEach(n => { const g = cmdDig(n, k); (by[g] = by[g] || []).push(n); });
+      Object.values(by).forEach(g => { if (g.length < 2) return; const k2 = cmdFirst(g, k - 1, lo); if (k2 == null) return;
+        const sm = []; for (let q = k; q > k2; q--) sm.push(q);
+        ties.push({ g, k2, text: `${cmdList(g.map(n => n.s))} have the same ${cmdList(sm.map(cmdName))}. Compare the ${cmdName(k2)}: ${digs(g, k2)}.` }); rec(g, k2); }); };
+    rec(rows, k0);
+    if (ties.length > 4) return null;
+    make.push({ text: `Make each number with ${tool}, one under the other. Line up the columns.`, pic: () => cmdBuild(rows, hi, lo, { blocks }) });
+    make.push({ text: `Start with the biggest column.${top.length ? ` The ${cmdList(top.map(cmdName))} are the same. Look at the ${cmdName(k0)}.` : ` Look at the ${cmdName(k0)}.`} Which has the ${dir > 0 ? 'fewest' : 'most'}${blocks ? '' : ' counters'}?`, pic: () => cmdBuild(rows, hi, lo, { blocks, same: top, ring: k0 }) });
+    if (ties.length) make.push({ text: 'The same number there? Compare the next column.' });
+    see.push({ text: `Write the numbers in a place value chart, one under the other.${lo < 0 ? ' Line up the decimal points.' : ''}`, pic: () => cmdChart(rows, hi, lo) });
+    if (z) see.push(padStep(rows, hi, lo));
+    see.push({ text: `Start with the biggest column.${top.length ? ` The ${cmdList(top.map(cmdName))} are the same.` : ''} Circle the ${cmdName(k0)}. ${miss0.length ? `${cmdList(miss0.map(n => n.s))} ${miss0.length > 1 ? 'have' : 'has'} no ${cmdName(k0)}. ` : ''}Compare ${digs(rows, k0)}.`, pic: () => cmdChart(rows, hi, lo, { same: top, ring: k0, zeros: z }) });
+    ties.forEach(x => see.push({ text: x.text, pic: () => cmdChart(rows, hi, lo, { ring: x.k2, zeros: z, dim: rows.map((n, i) => x.g.includes(n) ? -1 : i).filter(i => i >= 0) }) }));
+    if (quick) return { type: 'compare-multi-digit', kind, make: [], see: [{ text: `Line up the numbers in a place value chart.${z ? ' Write 0 in the empty places at the end.' : ''} Compare from the biggest column.${ties.length ? ' The same digit? Compare the next column.' : ''}`, pic: () => cmdChart(rows, hi, lo, { same: top, ring: k0, zeros: z }) }] };
+    see.push({ text: last });
+    return { type: 'compare-multi-digit', kind, make, see };
   } });
 
   /* ---------------------------------------------------------------- API */
