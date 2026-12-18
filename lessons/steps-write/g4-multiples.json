@@ -270,12 +270,12 @@
   "note": "The card's choice list runs together in the lesson text (856616). The numbers 8, 56, 6, 16 are read from the guide and key."
  },
  "youdo-7": {
-  "goal": "We decide: could Rosie and Jack think of the same number?",
+  "goal": "We decide: could Reem and Jack think of the same number?",
   "steps": [
    "The number must work for both clues.",
    "List the multiples of 10: 10, 20, 30, 40 ...",
    "Test each one for the other clues: 30 is in the 3s and the 5s.",
-   "30 works for Rosie and for Jack.",
+   "30 works for Reem and for Jack.",
    "So circle Yes. They could both be thinking of 30."
   ],
   "why": "30 = 3 × 10 = 5 × 6 = 10 × 3. 60 and 90 work too.",

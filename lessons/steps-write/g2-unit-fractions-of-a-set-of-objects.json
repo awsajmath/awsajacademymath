@@ -237,16 +237,16 @@
   "answer": "1/2 of 60 = 30."
  },
  "youdo-7": {
-  "goal": "We find: how many counters Rosie and Amir have in total.",
+  "goal": "We find: how many counters Reem and Amir have in total.",
   "steps": [
-   "Rosie: 1 third of 24. 24 ÷ 3 = 8.",
+   "Reem: 1 third of 24. 24 ÷ 3 = 8.",
    "Amir: 1 fourth of 24. 24 ÷ 4 = 6.",
    "Add: 8 + 6 = 14.",
    "So they have 14 counters in total."
   ],
-  "why": "Rosie has 8 and Amir has 6, and 8 + 6 = 14.",
+  "why": "Reem has 8 and Amir has 6, and 8 + 6 = 14.",
   "say": [
-   "Rosie has 8.",
+   "Reem has 8.",
    "Amir has 6.",
    "14 counters in total."
   ],

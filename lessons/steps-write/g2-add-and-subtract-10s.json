@@ -238,8 +238,8 @@
   "goal": "We find: how many riyals Mona has now.",
   "steps": [
    "Mona has 257 riyals.",
-   "She gets 20: 257 + 20 = 277.",
-   "Then she spends 40: 277 − 40 = 237.",
+   "Mona gets 20: 257 + 20 = 277.",
+   "Then Mona spends 40: 277 − 40 = 237.",
    "So Mona has 237 riyals now."
   ],
   "why": "Add 2 tens, then take 4 tens: only the tens digit changes.",

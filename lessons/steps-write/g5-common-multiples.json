@@ -100,21 +100,21 @@
   "answer": "The common multiple of 5 and 7 is 35."
  },
  "wedo-2": {
-  "goal": "We decide: who is right, Jack or Rosie?",
+  "goal": "We decide: who is right, Jack or Reem?",
   "steps": [
    "Count in 6s: 6, 12, 18, 24, 30, 36.",
    "Count in 4s: 4, 8, 12 ... 24 ... 36.",
    "12 and 36 are in both lists too.",
    "Adding on 24 skips 12 and 36.",
-   "So circle Rosie."
+   "So circle Reem."
   ],
   "why": "12 and 36 are common multiples of 4 and 6 that Jack misses.",
   "say": [
    "Adding on the product",
    "can miss common multiples.",
-   "Rosie is right."
+   "Reem is right."
   ],
-  "answer": "Rosie is right. 12 and 36 are common multiples too."
+  "answer": "Reem is right. 12 and 36 are common multiples too."
  },
  "wedo-3": {
   "goal": "We find: the first common multiple of 6 and 8.",

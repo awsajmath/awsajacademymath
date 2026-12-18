@@ -49,7 +49,7 @@
  "warm-3": {
   "goal": "We find: how many stickers Ali has now.",
   "steps": [
-   "Ali has 34 stickers. He gets 25 more.",
+   "Ali has 34 stickers. Ali gets 25 more.",
    "Gets more means add: 34 + 25.",
    "Ones: 4 + 5 = 9. Tens: 3 + 2 = 5.",
    "So Ali has 59 stickers now."

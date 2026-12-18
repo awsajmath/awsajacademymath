@@ -271,7 +271,7 @@
  "youdo-7": {
   "goal": "We find: 2 arrays Mo can make with all of the counters.",
   "steps": [
-   "Mo has 8 counters. He gets 10 more.",
+   "Mo has 8 counters. Mo gets 10 more.",
    "Gets more means add: 8 + 10 = 18.",
    "Try 2 rows: 2 rows of 9 make 18. It works.",
    "Try 3 rows: 3 rows of 6 make 18. It works.",

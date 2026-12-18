@@ -263,7 +263,7 @@
  "youdo-5": {
   "goal": "We decide: Ms Huda needs 30 liters. Are 7 bottles of 4 liters enough?",
   "steps": [
-   "Each bottle holds 4 liters. She has 7 bottles.",
+   "Each bottle holds 4 liters. Ms Huda has 7 bottles.",
    "7 bottles of 4 is 7 × 4.",
    "Count in 4s, 7 times: 4, 8, 12, 16, 20, 24, 28.",
    "Compare: 28 is less than 30.",

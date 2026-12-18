@@ -322,21 +322,21 @@
   "answer": "3/8 is shaded."
  },
  "youdo-7": {
-  "goal": "We find: Rosie's mistake when she says 3/5 is shaded.",
+  "goal": "We find: Reem's mistake when Reem says 3/5 is shaded.",
   "steps": [
    "Count all the parts: 8.",
    "Count the shaded parts: 3. Count the white parts: 5.",
-   "Rosie wrote 5, the white parts, as the denominator.",
-   "The denominator is all 8 parts. It is 3/8. Rosie is not right.",
-   "So Rosie counted the parts not shaded. Circle that sentence."
+   "Reem wrote 5, the white parts, as the denominator.",
+   "The denominator is all 8 parts. It is 3/8. Reem is not right.",
+   "So Reem counted the parts not shaded. Circle that sentence."
   ],
-  "why": "The bar has 8 parts, but Rosie used the 5 white parts as the denominator instead of all 8.",
+  "why": "The bar has 8 parts, but Reem used the 5 white parts as the denominator instead of all 8.",
   "say": [
    "The denominator counts all the parts.",
-   "Rosie counted the parts not shaded.",
+   "Reem counted the parts not shaded.",
    "It is 3/8."
   ],
-  "answer": "Rosie counted the parts not shaded; the denominator is all 8 parts, so it is 3/8."
+  "answer": "Reem counted the parts not shaded; the denominator is all 8 parts, so it is 3/8."
  },
  "warm-2": {
   "goal": "We find: the total of 25 dh, 10 dh, 10 dh and 5 dh.",

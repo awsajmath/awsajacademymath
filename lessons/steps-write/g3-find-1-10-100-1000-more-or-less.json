@@ -206,7 +206,7 @@
    "Build 8,950. Add 1 hundred: 9 + 1 = 10 hundreds.",
    "A place holds only 1 digit. Exchange 10 hundreds for 1 thousand.",
    "Now 9 thousands, 0 hundreds, 5 tens, 0 ones.",
-   "Rosie wrote 10 in the hundreds place.",
+   "Reem wrote 10 in the hundreds place.",
    "So circle No. 100 more than 8,950 is 9,050."
   ],
   "why": "10 hundreds make 1 thousand, so the thousands go up by 1 and the hundreds are 0.",
@@ -214,7 +214,7 @@
    "10 hundreds make 1 thousand.",
    "A place holds 1 digit.",
    "100 more is 9,050.",
-   "Rosie is not right."
+   "Reem is not right."
   ],
   "answer": "No. 100 more than 8,950 is 9,050."
  },
