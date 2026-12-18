@@ -3141,7 +3141,8 @@
   D.multdiv_estimate = {
     label: 'Estimate: circle the closest, round and work it out', grades: ['G4', 'G5'],
     defaults: { G4: 1, G5: 1 },
-    tiers: function (P) { return ES_TIERS[P.kind] || ES_TIERS.mul; },
+    // kind then at G4: the top tier (4-digit × 2-digit) is Grade 5, so a G4 lesson below it gets no Harder step past c1
+    tiers: function (P) { var ts = ES_TIERS[P.kind] || ES_TIERS.mul; return P.kind === 'then' && P.grade === 'G4' && !(P.c >= 2) ? ts.slice(0, 2) : ts; },
     defaultTier: function (P) { return P.kind === 'sub' || P.kind === 'div' ? 0 : 1; },
     pick: function (r, t, P) {
       var kind = ES_TIERS[P.kind] ? P.kind : 'mul', c = t.c;
