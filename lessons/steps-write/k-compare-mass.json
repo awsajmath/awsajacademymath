@@ -47,8 +47,8 @@
  "ido-0": {
   "goal": "We decide: is the apple heavier or lighter than the orange?",
   "steps": [
-   "The apple balances 5 cubes.",
-   "The orange balances 7 cubes.",
+   "Count the apple cubes: 5.",
+   "Count the orange cubes: 7.",
    "5 is fewer than 7.",
    "So circle lighter. The apple is lighter than the orange."
   ],
@@ -63,8 +63,8 @@
  "ido-1": {
   "goal": "We decide: which is heavier?",
   "steps": [
-   "The pear balances 4 cubes.",
-   "The crayon balances 1 cubes.",
+   "Count the pear cubes: 4.",
+   "Count the crayon cubes: 1.",
    "4 is more than 1.",
    "So circle the pear. It is heavier."
   ],
@@ -79,8 +79,8 @@
  "wedo-0": {
   "goal": "We decide: which is heavier?",
   "steps": [
-   "The car balances 8 cubes.",
-   "The ball balances 3 cubes.",
+   "Count the car cubes: 8.",
+   "Count the ball cubes: 3.",
    "8 is more than 3.",
    "So circle the car. It is heavier."
   ],
@@ -95,9 +95,9 @@
  "wedo-2": {
   "goal": "We find: the things in order, lightest to heaviest.",
   "steps": [
-   "C, the crayon, balances 2 cubes.",
-   "A, the pear, balances 4 cubes.",
-   "B, the apple, balances 5 cubes.",
+   "Count the cubes for C, the crayon: 2.",
+   "Count the cubes for A, the pear: 4.",
+   "Count the cubes for B, the apple: 5.",
    "Fewest cubes is lightest: 2, then 4, then 5.",
    "So the order is C, A, B."
   ],
@@ -112,8 +112,8 @@
  "youdo-0": {
   "goal": "We decide: which is heavier?",
   "steps": [
-   "The apple balances 6 cubes.",
-   "The pear balances 2 cubes.",
+   "Count the apple cubes: 6.",
+   "Count the pear cubes: 2.",
    "6 is more than 2.",
    "So circle the apple. It is heavier."
   ],
@@ -128,8 +128,8 @@
  "youdo-1": {
   "goal": "We decide: which is lighter?",
   "steps": [
-   "The book balances 8 cubes.",
-   "The crayon balances 1 cubes.",
+   "Count the book cubes: 8.",
+   "Count the crayon cubes: 1.",
    "1 is fewer than 8.",
    "So circle the crayon. It is lighter."
   ],
@@ -144,8 +144,8 @@
  "youdo-3": {
   "goal": "We decide: is the can heavier or lighter than the bottle?",
   "steps": [
-   "The can balances 3 cubes.",
-   "The bottle balances 6 cubes.",
+   "Count the can cubes: 3.",
+   "Count the bottle cubes: 6.",
    "3 is fewer than 6.",
    "So circle lighter. The can is lighter than the bottle."
   ],
@@ -160,8 +160,8 @@
  "exit-0": {
   "goal": "We decide: is the ball heavier or lighter than the book?",
   "steps": [
-   "The ball balances 4 cubes.",
-   "The book balances 8 cubes.",
+   "Count the ball cubes: 4.",
+   "Count the book cubes: 8.",
    "4 is fewer than 8.",
    "So circle lighter. The ball is lighter than the book."
   ],
@@ -176,8 +176,8 @@
  "ido-2": {
   "goal": "We find: how much heavier the book is.",
   "steps": [
-   "The book balances 9 cubes.",
-   "The ball balances 3 cubes.",
+   "Count the book cubes: 9.",
+   "Count the ball cubes: 3.",
    "Line up the towers. Count the extra cubes.",
    "So the book is 6 cubes heavier: 9 − 3 = 6."
   ],
@@ -192,8 +192,8 @@
  "wedo-1": {
   "goal": "We decide: is Tiny right that the balloon is heavier?",
   "steps": [
-   "The balloon balances 2 cubes.",
-   "The apple balances 5 cubes.",
+   "The balloon is 2 cubes.",
+   "The apple is 5 cubes.",
    "2 is fewer than 5.",
    "So circle False. The balloon is lighter, even though it is bigger."
   ],
@@ -208,7 +208,7 @@
  "wedo-3": {
   "goal": "We find: how many cubes to draw for the ball.",
   "steps": [
-   "The apple balances 4 cubes.",
+   "The apple is 4 cubes.",
    "The ball is heavier than the apple.",
    "Heavier than 4 cubes means more than 4 cubes.",
    "So draw 5 cubes (or more) for the ball."
@@ -239,8 +239,8 @@
  "youdo-4": {
   "goal": "We find: how much heavier the melon is.",
   "steps": [
-   "The melon balances 7 cubes.",
-   "The ball balances 2 cubes.",
+   "Count the melon cubes: 7.",
+   "Count the ball cubes: 2.",
    "Line up the towers. Count the extra cubes.",
    "So the melon is 5 cubes heavier: 7 − 2 = 5."
   ],
@@ -255,8 +255,8 @@
  "youdo-5": {
   "goal": "We decide: is Tiny right that the balloon is heavier?",
   "steps": [
-   "The balloon balances 1 cube.",
-   "The ball balances 4 cubes.",
+   "The balloon is 1 cube.",
+   "The ball is 4 cubes.",
    "1 is fewer than 4.",
    "So circle False. The balloon is lighter, even though it is bigger."
   ],
@@ -271,7 +271,7 @@
  "youdo-6": {
   "goal": "We find: how many cubes to draw for the pear.",
   "steps": [
-   "The orange balances 6 cubes.",
+   "The orange is 6 cubes.",
    "The pear is lighter than the orange.",
    "Lighter than 6 cubes means fewer than 6 cubes.",
    "So draw 1, 2, 3, 4 or 5 cubes for the pear."
@@ -302,8 +302,8 @@
  "exit-1": {
   "goal": "We find: how much heavier the book is.",
   "steps": [
-   "The book balances 8 cubes.",
-   "The ball balances 4 cubes.",
+   "Count the book cubes: 8.",
+   "Count the ball cubes: 4.",
    "Line up the towers. Count the extra cubes.",
    "So the book is 4 cubes heavier: 8 − 4 = 4."
   ],

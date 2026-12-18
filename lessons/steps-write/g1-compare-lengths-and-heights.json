@@ -79,9 +79,9 @@
  "ido-2": {
   "goal": "We find: <, > or = for 3 m and 3 cm.",
   "steps": [
-   "1 m = 100 cm.",
-   "3 m is 3 groups of 100 cm: 300 cm.",
-   "300 has more digits than 3, so 300 is greater.",
+   "The numbers are the same: 3 and 3.",
+   "Look at the units: m and cm.",
+   "1 m is much longer than 1 cm.",
    "So write >: 3 m > 3 cm."
   ],
   "why": "The open side of the sign faces the longer amount.",
@@ -249,8 +249,8 @@
   "steps": [
    "Tiny compares 15 and 2, but the units are not the same.",
    "1 m = 100 cm.",
-   "2 m is 2 groups of 100 cm: 200 cm.",
-   "200 cm is longer than 15 cm.",
+   "15 cm is less than 100 cm, so it is less than 1 m.",
+   "2 m is more than 1 m.",
    "So circle False. 2 m is longer than 15 cm."
   ],
   "why": "Look at the units first. A meter is much longer than a centimeter.",
@@ -264,18 +264,18 @@
  "youdo-0": {
   "goal": "We decide: which word fits?",
   "steps": [
-   "Both are in cm, from the same start.",
-   "Read the length of each one on the card.",
-   "The one with less length is shorter.",
-   "So circle shorter."
+   "Both are in cm.",
+   "A is 6 cm. B is 11 cm.",
+   "6 is less than 11.",
+   "So circle shorter. A is shorter than B."
   ],
   "why": "Same unit: less length is shorter.",
   "say": [
    "Same unit.",
    "Less length is shorter."
   ],
-  "answer": "Shorter.",
-  "note": "The card text shows only \"Circle the word.\"; the lengths and the sentence are in the picture, and the guide's teaching point is cut off. The answer \"shorter\" is from the key."
+  "answer": "A is shorter than B.",
+  "note": "The card text shows only \"Circle the word.\"; the lengths (6 cm and 11 cm) and the sentence are in the picture, taken from the guide. The answer \"shorter\" is from the key."
  },
  "youdo-3": {
   "goal": "We find: <, > or = for the two lengths.",
@@ -298,8 +298,8 @@
   "steps": [
    "Tiny compares 8 and 10, but the units are not the same.",
    "1 m = 100 cm. A meter is longer than a centimeter.",
-   "8 m is 8 groups of 100 cm: 800 cm.",
-   "800 cm is longer than 10 cm.",
+   "10 cm is less than 100 cm, so it is less than 1 m.",
+   "8 m is more than 1 m.",
    "So write longer, then longer: 8 m is longer than 10 cm."
   ],
   "why": "Look at the units first. A meter is much longer than a centimeter.",

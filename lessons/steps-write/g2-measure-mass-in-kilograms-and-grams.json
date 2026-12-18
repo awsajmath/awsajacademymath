@@ -26,5 +26,22 @@
    "1,000 is greater than 900."
   ],
   "answer": "1 kg is heavier than 900 g."
+ },
+ "exit-1": {
+  "goal": "We find: the heavier mass, 900 g or 1 kg, and 1 kg = ? g.",
+  "steps": [
+   "Use the same unit. Change 1 kg to g.",
+   "1 kg is ten groups of 100 g.",
+   "900 g is nine groups of 100 g.",
+   "Ten groups is more than nine groups.",
+   "So 1 kg = 1,000 g. Circle 1 kg. It is heavier."
+  ],
+  "why": "Use the same unit first. 1,000 g is more than 900 g.",
+  "say": [
+   "1 kg is 1,000 g.",
+   "1,000 is greater than 900.",
+   "1 kg is heavier."
+  ],
+  "answer": "1 kg = 1,000 g, so 1 kg is heavier than 900 g."
  }
 }

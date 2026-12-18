@@ -80,7 +80,7 @@
   ],
   "why": "The bucket holds the most water.",
   "say": [
-   "The bucket holds the most.",
+   "A bucket is bigger than a cup.",
    "The bucket holds the most."
   ],
   "answer": "B, the bucket, can hold the most water.",

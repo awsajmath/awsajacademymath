@@ -72,18 +72,20 @@
   "answer": "2 m is longer than 120 cm."
  },
  "ido-1": {
-  "goal": "We find: <, > or = for 100 mm and 1 m.",
+  "goal": "We find: 100 mm = ? cm, and <, > or = for 100 mm and 1 m.",
   "steps": [
-   "1 m = 1,000 mm.",
-   "1,000 has more digits than 100, so 1,000 is greater.",
-   "So write <: 100 mm < 1 m."
+   "10 mm = 1 cm.",
+   "100 mm is 10 groups of 10 mm: 10 cm.",
+   "1 m = 100 cm.",
+   "10 is less than 100.",
+   "So write 10 cm and <: 100 mm < 1 m."
   ],
   "why": "The open side of the sign faces the longer amount.",
   "say": [
    "Same unit first.",
    "Then compare the numbers."
   ],
-  "answer": "100 mm < 1 m."
+  "answer": "100 mm = 10 cm, and 100 mm < 1 m."
  },
  "ido-2": {
   "goal": "We find: the heights in order, shortest first.",

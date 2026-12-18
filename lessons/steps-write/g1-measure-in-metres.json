@@ -106,5 +106,22 @@
    "I compare the tops."
   ],
   "answer": "The bookcase is taller than 1 m."
+ },
+ "youdo-1": {
+  "goal": "We decide: is the school bag taller or shorter than 1 m?",
+  "steps": [
+   "Both stand on the same floor.",
+   "Put your finger on the top of each one.",
+   "The top of the bag is below the top of the stick.",
+   "So circle shorter. The school bag is shorter than 1 m."
+  ],
+  "why": "Same start on the floor: the lower top is shorter.",
+  "say": [
+   "Both start on the floor.",
+   "I compare the tops.",
+   "The bag is shorter than 1 meter."
+  ],
+  "answer": "The school bag is shorter than 1 m.",
+  "note": "The bag and the meter stick are only in the picture; the steps follow the guide and the key (shorter). The card's teaching point in the dump is for another problem (a rug and meter sticks)."
  }
 }

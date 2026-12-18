@@ -295,8 +295,7 @@
   "steps": [
    "The glasses are the same. Find each water line.",
    "A < B: the water in A is lower than in B. True.",
-   "A = C: the water in A and C is at the same height.",
-   "True.",
+   "A = C: the water in A and C is level. True.",
    "So circle True, then True."
   ],
   "why": "In the same glasses, a lower water line is less.",

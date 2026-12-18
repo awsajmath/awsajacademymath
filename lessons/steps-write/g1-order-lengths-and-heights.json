@@ -127,9 +127,8 @@
   "goal": "We decide: which is the longest: 9 cm, 12 cm or 2 m?",
   "steps": [
    "1 m = 100 cm.",
-   "2 m is 2 groups of 100 cm: 200 cm.",
-   "In cm: 9, 12, 200.",
-   "200 is the greatest.",
+   "9 cm and 12 cm are both less than 1 m.",
+   "2 m is more than 1 m.",
    "So circle 2 m. It is the longest."
   ],
   "why": "Use the same unit first. Then compare the numbers.",

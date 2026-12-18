@@ -153,7 +153,7 @@
    "Count 1 layer: 3 by 2.",
    "1 layer is 6 cubes.",
    "Count the layers: 2. Every layer is the same.",
-   "So 1 layer = 6 cubes, and the volume is 6 × 2 = 12 cm³."
+   "So 1 layer = 6 cubes. The volume is 6 × 2 = 12 cm³."
   ],
   "why": "Every layer has the same cubes, so 2 layers of 6 is 6 × 2.",
   "say": [
@@ -200,7 +200,7 @@
    "Count 1 layer: 4 by 2.",
    "1 layer is 8 cubes.",
    "Count the layers: 2. Every layer is the same.",
-   "So 1 layer = 8 cubes, and the volume is 8 × 2 = 16 cm³."
+   "So 1 layer = 8 cubes. The volume is 8 × 2 = 16 cm³."
   ],
   "why": "Every layer has the same cubes, so 2 layers of 8 is 8 × 2.",
   "say": [

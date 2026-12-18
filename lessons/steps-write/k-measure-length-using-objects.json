@@ -77,8 +77,8 @@
   "goal": "We decide: which is longer, the crayon or the straw?",
   "steps": [
    "They start at the same line.",
-   "Count the cubes in the crayon: 3.",
-   "Count the cubes in the straw: 6.",
+   "Count the cubes under the crayon: 3.",
+   "Count the cubes under the straw: 6.",
    "6 cubes is more than 3.",
    "So circle the straw. It is longer."
   ],

@@ -72,9 +72,9 @@
  "ido-2": {
   "goal": "We find: <, > or = for 100 g and 100 kg.",
   "steps": [
-   "1 kg = 1,000 g.",
-   "100 kg is 100 groups of 1,000 g: 100,000 g.",
-   "100,000 has more digits than 100, so 100,000 is greater.",
+   "The numbers are the same: 100 and 100.",
+   "Look at the units: g and kg.",
+   "1 kg is heavier than 1 g.",
    "So write <: 100 g < 100 kg."
   ],
   "why": "The open side of the sign faces the heavier amount.",
@@ -89,8 +89,8 @@
   "goal": "We find: <, > or = for 750 g and 50 kg.",
   "steps": [
    "1 kg = 1,000 g.",
-   "50 kg is 50 groups of 1,000 g: 50,000 g.",
-   "50,000 has more digits than 750, so 50,000 is greater.",
+   "750 g is less than 1,000 g, so it is less than 1 kg.",
+   "50 kg is more than 1 kg.",
    "So write <: 750 g < 50 kg."
   ],
   "why": "The open side of the sign faces the heavier amount.",
@@ -287,8 +287,8 @@
   "steps": [
    "Tiny compares 750 and 50, but the units are not the same.",
    "1 kg = 1,000 g. Kilograms are heavier than grams.",
-   "50 kg is 50 groups of 1,000 g: 50,000 g.",
-   "50,000 g is more than 750 g.",
+   "750 g is less than 1 kg.",
+   "50 kg is much more than 1 kg.",
    "So write heavier, then heavier: 50 kg is heavier than 750 g."
   ],
   "why": "Look at the unit first: 1 kg is 1,000 g.",

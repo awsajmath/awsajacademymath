@@ -60,8 +60,8 @@
  "wedo-3": {
   "goal": "We decide: which is heavier?",
   "steps": [
-   "The pencil balances 2 cubes.",
-   "The book balances 7 cubes.",
+   "The pencil is 2 cubes.",
+   "The book is 7 cubes.",
    "7 is more than 2.",
    "So circle the book. It is heavier."
   ],
@@ -76,8 +76,8 @@
  "youdo-5": {
   "goal": "We decide: which is heavier?",
   "steps": [
-   "The apple balances 3 cubes.",
-   "The can balances 6 cubes.",
+   "The apple is 3 cubes.",
+   "The can is 6 cubes.",
    "6 is more than 3.",
    "So circle the can. It is heavier."
   ],
