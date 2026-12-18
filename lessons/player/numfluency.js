@@ -203,6 +203,22 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:non
 .nf .sk{flex:none;width:46px;height:60px;overflow:hidden;background:#fff;border:1.5px solid #9DB4D6;border-radius:4px;padding:4px;display:flex;flex-wrap:wrap;gap:3px;align-content:flex-start}
 .nf .sk i{width:15px;height:6px;background:#c9d6ea;border-radius:2px}.nf .sk i.v{width:7px;height:11px}.nf .sk i.p{width:15px;height:15px;background:#F3C1C1;border-radius:3px}
 .nf .sk b{width:100%;height:4px;background:#1F4E8C;border-radius:2px}
+.nf .pq3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.nf .mcode{font:700 34px Lexend;letter-spacing:.04em;text-transform:uppercase;border:3px solid #1F4E8C;border-radius:14px;padding:8px 18px;background:#F4F8FF;color:#1C2733;width:470px;max-width:100%;font-size:30px}
+.nf .mfound{flex:1;min-width:260px;border:2px solid #c9d6ea;border-radius:14px;padding:10px 16px;display:flex;flex-direction:column;justify-content:center;gap:2px;background:#fff}.nf .mfound b{font:700 19px Lexend;display:flex;align-items:center;gap:6px}.nf .mfound span{font:400 16px Lexend;color:#38424D}
+.nf .mfound.ok{background:#E9F5EC;border-color:#9CCBA8}.nf .mfound.ok b{color:#1B5E20}.nf .mfound.bad{background:#FDECEC;border-color:#E8A5A5}.nf .mfound.bad b{color:#A01818}
+.nf .mchip{font:700 16px Lexend;background:#FFF4DC;border:2px solid #E8D2A8;border-radius:999px;padding:5px 14px;color:#5A3D00;white-space:nowrap}
+.nf .mprog{display:flex;flex-direction:column;gap:6px;width:260px;font:700 18px Lexend}.nf .mprog .tbar{flex:none;width:100%;height:10px;background:#E6EEF8;border-radius:5px;overflow:hidden;display:block}.nf .mprog .tbar i{display:block;height:100%;background:#1F4E8C}
+.nf .mrow{display:flex;align-items:center;gap:26px;max-width:100%;padding:0 20px}
+.nf .sup{display:flex;align-items:center;gap:30px;background:#F4F8FF;border:2px solid #c9d6ea;border-radius:18px;padding:14px 26px;max-width:100%}
+.nf .spw{display:flex;flex-direction:column;align-items:center;gap:6px}.nf .spw small{font:400 17px Lexend;color:#38557A}
+.nf .stx{display:flex;flex-direction:column;gap:6px;min-width:0}.nf .sst{font:400 26px Lexend;color:#1C2733}.nf .secho{font:400 24px Lexend;color:#0D47A1;display:flex;align-items:center;gap:8px;flex-wrap:wrap}.nf .secho b{font-weight:700}
+.nf .stf{display:inline-grid;grid-template-columns:repeat(5,26px);border:3px solid #1C2733;background:#1C2733;gap:2px}.nf .stf i{width:26px;height:26px;background:#fff;display:flex;align-items:center;justify-content:center;position:relative}
+.nf .stf b{width:19px;height:19px;border-radius:50%;display:block}.nf .stf b.r{background:#D62828}.nf .stf b.u{background:#1F4E8C}.nf .stf b.x:after{content:'';position:absolute;left:50%;top:1px;bottom:1px;width:3px;background:#1C2733;transform:rotate(45deg)}
+.nf .supbar{flex:none;display:flex;align-items:center;gap:14px}.nf .supbar>.n{width:44px;height:44px;font-size:20px}.nf .supbar .sup{flex:1;padding:8px 20px}.nf .supbar .sst{font-size:22px}.nf .supbar .secho{font-size:20px}
+.nf .grid.dense{gap:8px}.nf .grid.dense .box{padding:4px 6px 4px 36px;border-radius:10px}.nf .grid.dense .box>.n{left:6px;top:50%;transform:translateY(-50%);width:28px;height:28px;font-size:14px}.nf .grid.dense .box small{display:none}
+.nf .box.sel{outline:4px solid #F6C96A;outline-offset:-2px}
+.nf .mk1 .bigf{line-height:1.1;white-space:nowrap}
 @media (max-width:1100px){.nf .side{width:330px}.nf .t{min-width:0;padding:0 12px}.nf .t small{display:none}}
 `;
 
@@ -315,8 +331,13 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:non
     root = sr.querySelector('.nf');
     root.addEventListener('click', onClick);
     // the set code box: typing stays in the box (the lesson player must not take the keys); 4 digits = that set
-    root.addEventListener('keydown', e => { if (e.target.classList && e.target.classList.contains('pcode')) { e.stopPropagation(); if (e.key === 'Enter') e.target.blur(); } });
-    root.addEventListener('change', e => { const t = e.target; if (t.classList && t.classList.contains('pcode') && /^\d{4}$/.test(t.value.trim())) { pcode = +t.value.trim(); render(); } });
+    root.addEventListener('keydown', e => { if (e.target.classList && (e.target.classList.contains('pcode') || e.target.classList.contains('mcode'))) { e.stopPropagation(); if (e.key === 'Enter') e.target.blur(); } });
+    root.addEventListener('change', e => { const t = e.target; if (!t.classList) return;
+      if (t.classList.contains('mcode')) { findSheet(t.value.trim()).then(render); return; }
+      if (t.classList.contains('pcode')) { const v = t.value.trim(), c = decCode(v);
+        if (c) { pcode = c.seed; SET.ptype = c.type; SET.pcount = c.count; SET.ptimer = c.timer; SET.psets = c.sets; save();   // a full code sets the sheet up again
+          return Promise.all(c.ps.map(p => loadV(p.g))).then(() => { picks = c.ps.map(p => p.k === 'L' ? { g: p.g, k: 'L', id: p.n + 1 } : { g: p.g, k: 'S', id: ((cache[p.g].v.skills || [])[p.n] || {}).id }).filter(p => p.id); render(); }); }
+        if (/^\d{4}$/.test(v)) { pcode = Math.min(9989, +v); render(); } } });
     return root;
   }
   function headerBottom() { const h = $('aphdr') || $('navbar'); return h ? Math.round(h.getBoundingClientRect().bottom) : 64; }
@@ -348,7 +369,7 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:non
     if (!root || root.classList.contains('full')) return;
     savePicks();
     let h = nav();
-    if (tab === 'mix') h += mixView(); else if (tab === 'pick') h += pickView(); else if (tab === 'print') h += printView(); else if (tab === 'set') h += setView();
+    if (tab === 'mix') h += mixView(); else if (tab === 'pick') h += pickView(); else if (tab === 'print') h += printView(); else if (tab === 'set') h += setView(); else if (tab === 'mark') h += markView();
     root.innerHTML = h;
   }
 
@@ -377,6 +398,7 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:non
       <button class="big w" data-tab="set">${I('timer')}<span><b>Settings</b><small>Time, problems, how students answer, sounds</small></span></button></div>
       <div class="printbox"><div class="gh">${I('printer')} Print</div>
       <button class="big w" style="margin-top:0" data-tab="print" data-psub="sheets">${I('file')}<span><b>Practice sheets</b><small>${esc(title())} · 6 kinds of page, with answer keys</small></span></button>
+      <button class="big w" data-act="markopen">${I('check')}<span><b>Mark a sheet with the class</b><small>Type the sheet’s code · answers on the board</small></span></button>
       ${recQuick()}
       ${GID && cache[GID].v ? `<button class="big w" data-act="flupage">${I('file')}<span><b>Fluency page and answer card</b><small>${GNAME(GID)} · Level ${lessonLevel} · 40 facts on paper</small></span></button>` : ''}</div>
       <div class="card" style="display:flex;gap:12px;align-items:center">${TILE(44)}<div class="sub" style="color:#1C2733"><b>Nothing about students is saved.</b> Scores stay on the recording paper. Only your settings are kept on this device.</div></div></div>`;
@@ -454,7 +476,7 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:non
 
   /* --- Print: recording paper */
   const RECS = [['10x4', 10, 4], ['10x5', 10, 5], ['15x3', 15, 3], ['20x2', 20, 2], ['30x1', 30, 1]];
-  let psub = 'sheets', pcode = 1000 + Math.floor(Math.random() * 9000);
+  let psub = 'sheets', pcode = 1000 + Math.floor(Math.random() * 8990);
   const psubTabs = () => `<div class="tabs" style="margin-bottom:12px"><button class="tb${psub === 'sheets' ? ' on' : ''}" data-psub="sheets">Practice sheets <small>problems on paper</small></button><button class="tb${psub === 'rec' ? ' on' : ''}" data-psub="rec">Recording paper <small>for the board rounds</small></button></div>`;
   function printView() {
     if (psub === 'sheets') return sheetsView();
@@ -470,6 +492,8 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:non
   const PLEVEL = p => p.k === 'L' ? p.id : 0;   // a skill spans levels: its pill names it, no level pill
   const printPicks = () => picks.map(p => ({ name: PNAME(p), level: PLEVEL(p), facts: pool(p) })).filter(p => p.facts.length);
   const pOpt = () => ({ count: SET.pcount, timer: +SET.ptimer || 0, key: !!SET.pkey, sets: +SET.psets || 1, code: pcode, fonts: new URL(DIR + 'fonts/', location.href).href });
+  // the sheet code holds the whole sheet; a page each gives every pick its own code
+  const codeOpt = type => { const ps = picks.filter(p => pool(p).length); return type === 'each' ? { codeEach: ps.map((p, i) => encCode('across', [p], pOpt(), pcode + i)) } : { codeStr: encCode(type, ps, pOpt(), pcode) }; };
   const PSKETCH = {   // a tiny drawing of each page
     across: '<i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>', stacked: '<i class="v"></i><i class="v"></i><i class="v"></i><i class="v"></i><i class="v"></i><i class="v"></i><i class="v"></i><i class="v"></i>',
     runs: '<i class="v"></i><i class="v"></i><i class="v"></i><i class="v"></i><b></b><i class="v"></i><i class="v"></i><i class="v"></i><i class="v"></i>',
@@ -497,7 +521,7 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:non
        <div class="lab">Problems${fixed ? ' <small style="font-weight:400">· this page always has ' + (D ? D.n : '') + '</small>' : ''}</div>${fixed ? '' : seg('pcount', [[20, '20'], [30, '30'], [40, '40'], ['fit', 'Fill the page']])}
        <div class="lab">Timer</div>${seg('ptimer', [[0, 'None'], [30, '30 s'], [60, '1 min'], [120, '2 min'], [180, '3 min'], [300, '5 min']])}
        <div style="margin-top:6px">${sw('pkey', 'Answer key', 'The answers in red, after each sheet.')}${sw('psets2', 'Twin sets', 'Set 1 and Set 2: same skills, new numbers.')}</div>
-       <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:8px"><span class="sub" style="color:#1C2733"><b>Set code</b></span><span class="chip pcodechip" style="font:700 17px Lexend;background:#FFF4DC;border:1.5px solid #E8D2A8">NF-${pcode}</span><button class="b sm" data-act="pnew">${I('redo')} New problems</button><input class="pcode" inputmode="numeric" maxlength="4" placeholder="Type a code" aria-label="Print a set code again" style="width:118px;font:700 15px Lexend;padding:7px 8px;border:2px solid #c9d6ea;border-radius:10px"></div>
+       <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:8px"><span class="sub" style="color:#1C2733"><b>Set code</b></span><span class="chip pcodechip" style="font:700 17px Lexend;background:#FFF4DC;border:1.5px solid #E8D2A8">${esc(D ? codeNow(SET.ptype) : 'NF-' + pcode)}</span><button class="b sm" data-act="pnew">${I('redo')} New problems</button><button class="b sm" data-act="markopen" ${D ? '' : 'disabled'}>${I('check')} Mark with the class</button><input class="pcode" inputmode="numeric" maxlength="4" placeholder="Type a code" aria-label="Print a set code again" style="width:118px;font:700 15px Lexend;padding:7px 8px;border:2px solid #c9d6ea;border-radius:10px"></div>
        ${note ? `<div class="sub" style="margin-top:8px;color:#7A4A00">${esc(note)}</div>` : ''}<span class="sp"></span>
        <button class="go" style="margin-top:12px" data-act="printsheet" ${D ? '' : 'disabled'}><span>${I('printer')} Print the practice sheet</span><small>${D ? D.n + ' problems · ' + D.pages + ' A4 ' + (D.pages > 1 ? 'pages' : 'page') + ' · same code, same problems' : 'Pick a skill first'}</small></button>
       </div></div>`;
@@ -641,9 +665,10 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
   function boxes(all) {
     const n = G.list.length, cols = 5, rows = Math.ceil(n / cols);
     G.shown = G.shown || G.list.map(() => all);
-    const cells = G.list.map((f, i) => `<button class="box${G.shown[i] ? ' on' : ''}" data-act="flip" data-i="${i}"><span class="n">${i + 1}</span><span class="bf fact">${factHTML(f, G.shown[i])}</span><small>${G.shown[i] ? '' : 'Tap to show the answer'}</small></button>`).join('');
+    const cells = G.list.map((f, i) => `<button class="box${G.shown[i] ? ' on' : ''}${G.last === i ? ' sel' : ''}" data-act="flip" data-i="${i}"><span class="n">${i + 1}</span><span class="bf fact">${factHTML(f, G.shown[i])}</span><small>${G.shown[i] ? '' : 'Tap to show the answer'}</small></button>`).join('');
     root.innerHTML = top('Time is up · mark your paper') + `<div class="stage"><div style="display:flex;align-items:center;gap:14px;flex:none"><span class="h1">Mark your recording paper</span><span class="sub">Tap a box to show its answer. Tick it if you got it right, cross it if not.</span><span class="sp"></span><button class="b" data-act="showall">${I('eye')} Show all</button></div>
       <div class="grid" style="grid-template-columns:repeat(${cols},1fr);grid-template-rows:repeat(${rows},1fr)">${cells}</div>
+      ${G.last != null && G.shown[G.last] && supHTML(G.list[G.last]) ? `<div class="supbar"><span class="n">${G.last + 1}</span>${supHTML(G.list[G.last])}</div>` : ''}
       <div style="display:flex;gap:12px;flex:none"><button class="b" style="flex:1;min-height:68px" data-act="again">${I('redo')} Same skills, new problems</button><button class="b" style="flex:1;min-height:68px" data-act="score">Score: count hands for ${n}, ${n - 1}, ${n - 2}…</button><button class="go" style="flex:1" data-act="done">Done</button></div></div>`;
     // shrink a long fact to fit its box; words ("Round 629 to the nearest 100") wrap onto two lines before they get small
     const fs = rows > 3 ? 34 : rows > 2 ? 40 : 46; root.querySelectorAll('.bf').forEach(e => { e.style.fontSize = fs + 'px'; let s = fs; const w = () => e.scrollWidth > e.parentNode.clientWidth - 16;
@@ -668,6 +693,160 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
     keyFn = e => { if (e.key === 'Escape') stopToPanel(); };
   }
   function stopToPanel() { stopPlay(); root.classList.remove('full'); root.style.top = headerBottom() + 'px'; render(); }
+
+  /* ---------------------------------------------------------------- sheet codes (Tim 18 Dec: the code holds the whole sheet)
+     NF-<4-digit seed>-<letters>[-set]. The letters carry the page type, problems, timer, twin sets and the picks, so the
+     same sheet can be rebuilt on any computer to mark it on the board. Nothing is stored anywhere. */
+  const B32 = '0123456789ABCDEFGHJKMNPQRSTVWXYZ';
+  const C_TYPES = ['across', 'stacked', 'runs', 'sections', 'div3', 'pics'], C_COUNT = ['fit', 20, 30, 40], C_TIMER = [0, 30, 60, 120, 180, 300];
+  const ck = (bits, seed) => (bits.reduce((s, b, i) => s + b * (i % 7 + 1), 0) + seed) % 32;
+  function encCode(type, ps, opt, seed) {
+    const bits = [], put = (v, n) => { for (let i = n - 1; i >= 0; i--) bits.push(v >> i & 1); };
+    put(1, 2); put(Math.max(0, C_TYPES.indexOf(type)), 3); put(Math.max(0, C_COUNT.indexOf(opt.count === 'fit' ? 'fit' : +opt.count)), 2);
+    put(Math.max(0, C_TIMER.indexOf(+opt.timer || 0)), 3); put(opt.sets > 1 ? 1 : 0, 1); put(ps.length - 1, 3);
+    for (const p of ps) { const D = cache[p.g] && cache[p.g].v; put(GRADES.indexOf(p.g), 3); put(p.k === 'L' ? 0 : 1, 1); put(p.k === 'L' ? p.id - 1 : Math.max(0, (D.skills || []).findIndex(s => s.id === p.id)), 5); }
+    while (bits.length % 5) bits.push(0); put(ck(bits, seed), 5);   // the last letter is the check
+    let s = ''; for (let i = 0; i < bits.length; i += 5) s += B32[bits.slice(i, i + 5).reduce((v, b) => v * 2 + b, 0)];
+    return 'NF-' + seed + '-' + s;
+  }
+  function decCode(str) {
+    const m = /^(?:NF)?-?(\d{4})-?([0-9A-Z]{5,})(?:-([12]))?$/.exec(String(str).toUpperCase().replace(/\s+/g, '').replace(/[IL]/g, '1').replace(/O/g, '0'));
+    if (!m) return null;
+    const seed = +m[1], bits = [];
+    for (const c of m[2]) { const v = B32.indexOf(c); if (v < 0) return null; for (let i = 4; i >= 0; i--) bits.push(v >> i & 1); }
+    let at = 0; const get = n => { let v = 0; for (let i = 0; i < n; i++) v = v * 2 + (bits[at++] || 0); return v; };
+    if (get(2) !== 1) return null;
+    const type = C_TYPES[get(3)], count = C_COUNT[get(2)], timer = C_TIMER[get(3)], sets = get(1) ? 2 : 1, np = get(3) + 1, ps = [];
+    for (let i = 0; i < np; i++) { const g = GRADES[get(3)], k = get(1) ? 'S' : 'L', id = get(5); if (!g) return null; ps.push({ g, k, n: id }); }
+    const body = bits.slice(0, bits.length - 5); if (at > body.length || body.slice(at).some(x => x)) return null;
+    at = body.length; const c = get(5);
+    if (!type || count == null || timer == null || c !== ck(body, seed)) return null;
+    return { seed, type, count, timer, sets, set: +(m[3] || 1), ps, code: 'NF-' + seed + '-' + m[2] };
+  }
+  // the code for what is set up now (same seed, same picks, same page): printed on the sheet
+  const codeNow = (type, ps) => encCode(type || SET.ptype, (ps || picks).filter(p => pool(p).length), pOpt(), pcode);
+
+  /* ---------------------------------------------------------------- supports when an answer shows (board rounds and marking) */
+  function opOf(f) {
+    if (f.x && (f.f === 'bar' || f.f === 'bracket')) return { a: num(f.x[0]), o: '÷', b: num(f.x[1]) };
+    const m = /^([\d,]+) ([+−×÷]) ([\d,]+)$/.exec(f.t || ''); return m ? { a: num(m[1]), o: m[2], b: num(m[3]) } : null;
+  }
+  const num = s => +String(s).replace(/,/g, '');
+  const dot = c => `<i style="width:var(--d);height:var(--d);border-radius:50%;background:${c};display:block"></i>`;
+  function arrayPic(rows, cols) {
+    const d = Math.max(7, Math.min(22, Math.floor(150 / Math.max(rows, cols))));
+    return `<span class="spic" style="--d:${d}px;display:inline-flex;flex-direction:column;gap:${Math.max(2, d / 3)}px">` + Array.from({ length: rows }, () => `<span style="display:flex;gap:${Math.max(2, d / 3)}px">${dot('#D62828').repeat(cols)}</span>`).join('') + '</span>';
+  }
+  function framesPic(red, blue, cross) {   // ten frames: red counters, then blue; cross = red crossed out from the end
+    let h = '', k = 0; const fr = Math.max(1, Math.ceil((red + blue) / 10));
+    for (let f = 0; f < fr; f++) { h += '<span class="stf">'; for (let i = 0; i < 10; i++, k++) h += `<i>${k < red ? `<b class="r${k >= red - cross ? ' x' : ''}"></b>` : k < red + blue ? '<b class="u"></b>' : ''}</i>`; h += '</span>'; }
+    return `<span class="spic" style="display:inline-flex;gap:10px">${h}</span>`;
+  }
+  function support(f) {
+    const ans = num(f.a), p = opOf(f), say = echoOf(f);
+    let pic = '', cap = '', strat = '';
+    if (p && /^\d+$/.test(String(f.a).replace(/,/g, ''))) {
+      const { a, o, b } = p;
+      if (o === '×' && a <= 12 && b <= 12) { pic = arrayPic(a, b); cap = a + (a === 1 ? ' row' : ' rows') + ' of ' + b;
+        strat = b === 2 || a === 2 ? 'Double ' + (a === 2 ? b : a) + '.' : b === 10 || a === 10 ? (a === 10 ? b : a) + ' tens is ' + ans + '.' : b === 9 ? a + ' × 10 = ' + a * 10 + '. Take away one ' + a + ': ' + ans + '.' : a === 9 ? b + ' × 10 = ' + b * 10 + '. Take away one ' + b + ': ' + ans + '.' : b === 5 || a === 5 ? 'Count in 5s: ' + (a === 5 ? b : a) + ' fives.' : b > 2 && b % 2 === 0 && a * (b / 2) <= 72 ? 'Double ' + a + ' × ' + b / 2 + '. ' + a * b / 2 + ' + ' + a * b / 2 + ' = ' + ans + '.' : ''; }
+      else if (o === '÷' && b >= 1 && b <= 12 && ans <= 12 && ans * b === a) { pic = arrayPic(ans, b); cap = ans + (ans === 1 ? ' row' : ' rows') + ' of ' + b; strat = 'Think: ' + b + ' times what is ' + a + '? ' + b + ' × ' + ans + ' = ' + a + '.'; }
+      else if (o === '+' && a + b <= 20 && a + b === ans) { pic = framesPic(a, b, 0); cap = a + ' and ' + b;
+        const big = Math.max(a, b), sm = Math.min(a, b);
+        strat = a === b ? 'Double ' + a + '.' : Math.abs(a - b) === 1 ? 'Double ' + sm + ' is ' + sm * 2 + '. One more is ' + ans + '.' : big >= 7 && big < 10 && ans > 10 ? 'Make 10: ' + big + ' + ' + (10 - big) + ' = 10. Then 10 + ' + (ans - 10) + ' = ' + ans + '.' : ''; }
+      else if (o === '+' && a + b === ans && Math.min(a, b) <= 10) { const big = Math.max(a, b), sm = Math.min(a, b), up = 10 - big % 10;
+        strat = sm === 10 ? 'Add one ten: ' + big + ' + 10 = ' + ans + '.' : sm === 9 ? 'Add 10, then take away 1: ' + big + ' + 10 = ' + (big + 10) + ', ' + (big + 10) + ' − 1 = ' + ans + '.' : up < 10 && sm > up ? 'Make the next ten: ' + big + ' + ' + up + ' = ' + (big + up) + '. Then ' + (big + up) + ' + ' + (sm - up) + ' = ' + ans + '.' : ''; }
+      else if (o === '−' && a > 20 && a - b === ans && b <= 10) { const down = a % 10;
+        strat = b === 10 ? 'Take away one ten: ' + a + ' − 10 = ' + ans + '.' : b === 9 ? 'Take away 10, then add 1 back: ' + a + ' − 10 = ' + (a - 10) + ', ' + (a - 10) + ' + 1 = ' + ans + '.' : down > 0 && b > down ? 'Back to the ten: ' + a + ' − ' + down + ' = ' + (a - down) + '. Then ' + (a - down) + ' − ' + (b - down) + ' = ' + ans + '.' : ''; }
+      else if (o === '−' && a <= 20 && a - b === ans && b >= 0) { pic = framesPic(a, 0, b); cap = a + ', take away ' + b;
+        strat = a > 10 && ans < 10 ? 'Take away to 10 first: ' + a + ' − ' + (a - 10) + ' = 10. Then 10 − ' + (b - (a - 10)) + ' = ' + ans + '.' : ''; }
+    }
+    return { pic, cap, strat, say };
+  }
+  // Class echo line: the fact said in words, the answer last (Class echo rules: short chunks)
+  function echoOf(f) {
+    if (f.d || f.p) return 'There are / <b>' + esc(f.a) + '</b>.';
+    const W = { '+': 'plus', '−': 'take away', '×': 'times', '÷': 'divided by' };
+    const p = opOf(f); if (p) return esc(p.a.toLocaleString('en-US')) + ' ' + W[p.o] + ' ' + esc(p.b.toLocaleString('en-US')) + ' / is <b>' + esc(f.a) + '</b>.';
+    if (/^[<>=]$/.test(f.a)) return esc(plain(f).replace(/ = [<>=]$/, '')) + ': <b>' + ({ '<': 'less than', '>': 'greater than', '=': 'equal to' })[f.a] + '</b>.';
+    return '';
+  }
+  function supHTML(f) {
+    const s = support(f); if (!s.pic && !s.strat && !s.say) return '';
+    return `<div class="sup">${s.pic ? `<div class="spw">${s.pic}${s.cap ? `<small>${esc(s.cap)}</small>` : ''}</div>` : ''}<div class="stx">${s.strat ? `<div class="kick">Strategy</div><div class="sst">${esc(s.strat)}</div>` : ''}${s.say ? `<div class="secho">${I('vol')}<span>Class echo: ${s.say}</span></div>` : ''}</div></div>`;
+  }
+
+  /* ---------------------------------------------------------------- mark a sheet with the class */
+  let MK = { txt: '', err: '', found: null };   // found: {title, list, secs, code, info}
+  function findSheet(txt) {
+    MK.txt = txt; MK.err = ''; MK.found = null;
+    const c = decCode(txt);
+    if (!c) { MK.err = /^\s*(NF-?)?\d{4}\s*$/i.test(txt) ? 'That is an older 4-digit code. Codes now have letters after the number, like NF-4821-3K7Q.' : 'That code does not look right. Check each letter and number.'; return Promise.resolve(); }
+    const NPgo = () => Promise.all(c.ps.map(p => loadV(p.g))).then(() => {
+      const ps = c.ps.map(p => { const D = cache[p.g].v; return p.k === 'L' ? { g: p.g, k: 'L', id: p.n + 1 } : { g: p.g, k: 'S', id: ((D.skills || [])[p.n] || {}).id }; });
+      if (ps.some(p => p.k === 'S' && !p.id)) { MK.err = 'That code names a skill this site does not have.'; return; }
+      const P = ps.map(p => ({ name: PNAME(p), level: PLEVEL(p), facts: pool(p) })).filter(p => p.facts.length);
+      const D = window.AwsajNFPrint.doc(c.type, P, { count: c.count, timer: c.timer, sets: c.sets, key: false, code: c.seed, codeStr: c.code });
+      const it = D && D.items[c.set - 1]; if (!it) { MK.err = 'That sheet could not be made again.'; return; }
+      const tname = (window.AwsajNFPrint.TYPES.find(t => t.id === c.type) || {}).name || 'Sheet';
+      MK.found = { title: it.title, list: it.list, secs: it.secs, code: it.code, info: tname + ' · ' + it.list.length + ' problems · ' + pickList(ps) + (c.sets > 1 ? ' · Set ' + c.set : '') };
+    });
+    return window.AwsajNFPrint ? NPgo() : new Promise(res => { const sc = document.createElement('script'); sc.src = DIR + 'nfprint.js'; sc.onload = () => NPgo().then(res); document.body.appendChild(sc); });
+  }
+  // "Grade 3 · Levels 2, 5 and 9" rather than a long list
+  function pickList(ps) {
+    const and = a => a.length > 1 ? a.slice(0, -1).join(', ') + ' and ' + a[a.length - 1] : a[0] || '';
+    const out = [], byG = {};
+    ps.forEach(p => { if (p.k === 'L') (byG[p.g] = byG[p.g] || []).push(p.id); else out.push(pickName(p).t); });
+    return Object.keys(byG).map(g => GNAME(g) + ' · Level' + (byG[g].length > 1 ? 's ' : ' ') + and(byG[g])).concat(out).join(' · ');
+  }
+  function markView() {
+    const F = MK.found, mb = (m, b, s, pri) => `<button class="big${pri ? '' : ' w'}" style="margin:0" data-act="mstart" data-m="${m}" ${F ? '' : 'disabled'}><span><b>${b}</b><small>${s}</small></span></button>`;
+    return `<div class="body"><div class="card" style="flex:1;overflow:auto">
+      <div style="display:flex;align-items:center;gap:12px">${TILE(56)}<div><div class="kick">Mark together</div><h2 class="h1">Mark a sheet with the class</h2></div></div>
+      <div class="sub" style="margin-top:8px">Type the code from the top of the sheet. The same problems come up on the board with their answers, pictures and Class echo. Students tick or circle on their own sheet. Nothing about students is saved.</div>
+      <div style="display:flex;gap:14px;align-items:stretch;margin-top:16px;flex-wrap:wrap"><input class="mcode" value="${esc(MK.txt)}" placeholder="NF-4821-3K7Q" aria-label="Sheet code" autocomplete="off" spellcheck="false">
+      <div class="mfound ${F ? 'ok' : MK.err ? 'bad' : ''}">${F ? `<b>${I('check')} Sheet found</b><span>${esc(F.info)}</span>` : MK.err ? `<b>Not found</b><span>${esc(MK.err)}</span>` : '<b>Type or paste the code</b><span>It is at the top of every practice sheet, next to Number Fluency.</span>'}</div></div>
+      <div class="lab" style="margin-top:18px">How do you want to mark it?</div>
+      <div class="pq3">${mb('one', 'Problem by problem', 'One answer at a time, with its picture', 1)}${mb('sec', 'Section by section', F && F.secs ? F.secs.map(s => s.L).join(', ') + ' · tap a box to show it' : 'Groups of 10 · tap a box to show it')}${mb('all', 'All answers', 'Every box at once · tap to show')}</div>
+      </div>${side()}</div>`;
+  }
+  let M = null;   // marking: {list, secs, code, mode, i, sec, shown[], last}
+  function markStart(mode) {
+    const F = MK.found; if (!F) return;
+    const secs = F.secs || (mode === 'sec' ? Array.from({ length: Math.ceil(F.list.length / 10) }, (_, i) => ({ L: 'ABCDEF'[i] || String(i + 1), name: 'Problems ' + (i * 10 + 1) + ' to ' + Math.min(F.list.length, i * 10 + 10), from: i * 10, to: Math.min(F.list.length, i * 10 + 10) })) : null);
+    M = { list: F.list, secs, code: F.code, mode, i: 0, sec: 0, shown: F.list.map(() => false), last: null };
+    root.classList.add('full'); root.style.top = '0px'; drawMark();
+  }
+  function mtop() {
+    return `<div class="top"><button class="b" data-act="mstop">${I('x')} Stop</button>${TILE(40)}<div class="ttl" style="flex:none"><b>Mark a sheet</b><small>Tick your own sheet</small></div><span class="mchip">Sheet ${esc(M.code)}</span><span class="sp"></span>
+      ${M.mode === 'one' ? `<span class="mprog"><b>Problem ${M.i + 1} of ${M.list.length}</b><span class="tbar"><i style="width:${(M.i + 1) / M.list.length * 100}%"></i></span></span>` : ''}</div>`;
+  }
+  function drawMark() {
+    if (!M) return;
+    if (M.mode === 'one') {
+      const f = M.list[M.i], last = M.i >= M.list.length - 1;
+      root.innerHTML = mtop() + `<div class="stage"><div class="pc mk1" style="flex-direction:column;gap:18px"><div class="mrow"><span class="n s84">${M.i + 1}</span><div class="bigf fact">${factHTML(f, true)}</div></div>${supHTML(f)}</div>
+        <div style="display:flex;gap:12px;flex:none;justify-content:center"><button class="b" style="min-height:68px;padding:0 30px" data-act="mprev" ${M.i ? '' : 'disabled'}>${I('left')} Back</button><button class="go" style="width:auto;padding:0 50px" data-act="${last ? 'mstop' : 'mnext'}"><span>${last ? 'Done' : 'Next problem'}</span><small>${last ? 'All ' + M.list.length + ' marked' : 'Problem ' + (M.i + 2) + ' of ' + M.list.length}</small></button></div></div>`;
+      const el = root.querySelector('.bigf'), box = root.querySelector('.mrow');
+      if (el && box) { let fs = root.querySelector('.sup') ? 120 : 190; el.style.fontSize = fs + 'px'; for (let k = 0; k < 40 && el.scrollWidth > box.clientWidth - 130; k++) { fs *= 0.92; el.style.fontSize = fs + 'px'; } }
+      keyFn = e => { const k = e.key; if (k === 'Escape') return markStop(); if (k === 'ArrowRight' || k === 'Enter' || k === ' ') return last ? markStop() : (M.i++, drawMark()); if (k === 'ArrowLeft' && M.i) { M.i--; drawMark(); } };
+      return;
+    }
+    const S = M.mode === 'sec' && M.secs ? M.secs[M.sec] : { from: 0, to: M.list.length }, idx = []; for (let i = S.from; i < S.to; i++) idx.push(i);
+    const n = idx.length, cols = n <= 4 ? n : n <= 6 ? 3 : n <= 12 ? 4 : n <= 25 ? 5 : n <= 36 ? 6 : 8, rows = Math.ceil(n / cols), dense = rows > 4;
+    const cells = idx.map(i => `<button class="box${M.shown[i] ? ' on' : ''}${M.last === i ? ' sel' : ''}" data-act="mflip" data-i="${i}"><span class="n">${i + 1}</span><span class="bf fact">${factHTML(M.list[i], M.shown[i])}</span><small>${M.shown[i] ? '' : 'Tap to show the answer'}</small></button>`).join('');
+    const tabs = M.mode === 'sec' && M.secs ? M.secs.map((s, j) => `<button class="b${j === M.sec ? ' pri' : ''}" data-act="msec" data-j="${j}">Section ${esc(s.L)}</button>`).join('') : '';
+    const nextSec = M.mode === 'sec' && M.secs && M.sec < M.secs.length - 1 ? M.secs[M.sec + 1] : null;
+    const lastF = M.last != null && M.shown[M.last] ? M.list[M.last] : null;
+    root.innerHTML = mtop() + `<div class="stage"><div style="display:flex;align-items:center;gap:12px;flex:none;flex-wrap:wrap"><span class="h1">${M.mode === 'sec' && M.secs ? 'Section ' + esc(S.L) + ' · ' + esc(S.name) : 'All the answers'}</span><span class="sub">Tap a box to show its answer.</span><span class="sp"></span>${tabs}</div>
+      <div class="grid${dense ? ' dense' : ''}" style="grid-template-columns:repeat(${cols},1fr);grid-template-rows:repeat(${rows},minmax(0,1fr))">${cells}</div>
+      ${lastF ? `<div class="supbar"><span class="n">${M.last + 1}</span>${supHTML(lastF) || `<div class="sup"><div class="stx"><div class="sst">${esc(plain(lastF))}</div></div></div>`}</div>` : ''}
+      <div style="display:flex;gap:12px;flex:none"><button class="b" style="flex:1;min-height:64px" data-act="mall">${I('eye')} Show all${M.mode === 'sec' && M.secs ? ' in ' + esc(S.L) : ''}</button>${nextSec ? `<button class="go" style="flex:1" data-act="msec" data-j="${M.sec + 1}"><span>Section ${esc(nextSec.L)}</span><small>${esc(nextSec.name)} · problems ${nextSec.from + 1} to ${nextSec.to}</small></button>` : `<button class="go" style="flex:1" data-act="mstop"><span>Done</span><small>Back to Number Fluency</small></button>`}</div></div>`;
+    const fs = rows > 5 ? 26 : rows > 3 ? 32 : rows > 2 ? 38 : 46; root.querySelectorAll('.bf').forEach(e => { e.style.fontSize = fs + 'px'; let s = fs; const w = () => e.scrollWidth > e.parentNode.clientWidth - 16 - (dense ? 36 : 0);
+      while (w() && s > (dense ? 16 : 24)) { s -= 2; e.style.fontSize = s + 'px'; } if (w()) { e.style.whiteSpace = 'normal'; e.style.textAlign = 'center'; while ((w() || e.scrollHeight > e.parentNode.clientHeight - (dense ? 8 : 56)) && s > 14) { s -= 2; e.style.fontSize = s + 'px'; } } });
+    keyFn = e => { if (e.key === 'Escape') markStop(); };
+  }
+  function markStop() { M = null; keyFn = null; root.classList.remove('full'); root.style.top = headerBottom() + 'px'; render(); }
 
   /* ---------------------------------------------------------------- clicks */
   function onClick(e) {
@@ -695,15 +874,23 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
     if (a === 'play') { SET.who = d.who; save(); return startPlay(d.who); }
     if (a === 'printrec') return printRec();
     if (a === 'recq') { SET.rec = d.v; save(); return printRec(); }
-    if (a === 'printsheet') { const NP = window.AwsajNFPrint; if (NP) NP.open(SET.ptype, printPicks(), pOpt()); return; }
+    if (a === 'printsheet') { const NP = window.AwsajNFPrint; if (NP) NP.open(SET.ptype, printPicks(), Object.assign(pOpt(), codeOpt(SET.ptype))); return; }
+    if (a === 'markopen') { tab = 'mark'; if (picks.length && window.AwsajNFPrint) return findSheet(codeNow()).then(render); return render(); }
+    if (a === 'mstart') return markStart(d.m);
+    if (a === 'mstop') return markStop();
+    if (a === 'mnext') { M.i = Math.min(M.list.length - 1, M.i + 1); return drawMark(); }
+    if (a === 'mprev') { M.i = Math.max(0, M.i - 1); return drawMark(); }
+    if (a === 'mflip') { const i = +d.i; M.shown[i] = !M.shown[i]; M.last = M.shown[i] ? i : null; return drawMark(); }
+    if (a === 'mall') { const S = M.mode === 'sec' && M.secs ? M.secs[M.sec] : { from: 0, to: M.list.length }; for (let i = S.from; i < S.to; i++) M.shown[i] = true; return drawMark(); }
+    if (a === 'msec') { M.sec = +d.j; M.last = null; return drawMark(); }
     if (a === 'pquick') {   // Pick skills: print the selected skills (Tim 18 Dec)
       const win = window.open('', '_blank');   // opened now, while it is still the click, so the browser lets it through
       if (win) win.document.write('<p style="font:18px system-ui;padding:20px">Making the sheet…</p>');
-      const go = () => Promise.all(picks.map(p => loadV(p.g))).then(() => window.AwsajNFPrint.open(d.t, printPicks(), Object.assign(pOpt(), { key: true, win })));
+      const go = () => Promise.all(picks.map(p => loadV(p.g))).then(() => window.AwsajNFPrint.open(d.t, printPicks(), Object.assign(pOpt(), codeOpt(d.t), { key: true, win })));
       if (window.AwsajNFPrint) go(); else { const sc = document.createElement('script'); sc.src = DIR + 'nfprint.js'; sc.onload = go; document.body.appendChild(sc); }
       return;
     }
-    if (a === 'pnew') { pcode = 1000 + Math.floor(Math.random() * 9000); return render(); }
+    if (a === 'pnew') { pcode = 1000 + Math.floor(Math.random() * 8990); return render(); }
     if (a === 'flupage') { const go = () => window.AwsajFluencyPage.open(GID, slug, L.title || '', '../../'); if (window.AwsajFluencyPage) go(); else { const s = document.createElement('script'); s.src = DIR + 'fluencypage.js'; s.onload = go; document.body.appendChild(s); } return; }
     // in play
     if (a === 'stop') return stopToPanel();
@@ -712,7 +899,7 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
     if (a === 'mark') return mark(d.m);
     if (a === 'next') return next();
     if (a === 'hideans') { G.showAns = !G.showAns; const f = G.list[G.i]; b.innerHTML = `Answer <b>${G.showAns ? esc(f.a) : '•••'}</b> · tap to ${G.showAns ? 'hide' : 'show'}`; return; }
-    if (a === 'flip') { G.shown[+d.i] = !G.shown[+d.i]; return boxes(); }
+    if (a === 'flip') { G.shown[+d.i] = !G.shown[+d.i]; G.last = G.shown[+d.i] ? +d.i : null; return boxes(); }
     if (a === 'showall') { G.shown = G.list.map(() => true); return boxes(); }
     if (a === 'score') { b.textContent = 'Hands up: ' + G.list.length + ' right? ' + (G.list.length - 1) + '? ' + (G.list.length - 2) + '?…'; return; }
     if (a === 'again') { const who = G.who; return startPlay(who); }
