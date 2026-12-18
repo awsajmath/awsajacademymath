@@ -14,5 +14,89 @@
    "12, 15, 18."
   ],
   "answer": "The missing numbers are 12, 15 and 18."
+ },
+ "pre-1": {
+  "goal": "We find: 1 more than 15.",
+  "steps": [
+   "Say 15.",
+   "Say the next number.",
+   "So 1 more than 15 is 16."
+  ],
+  "why": "16 comes just after 15.",
+  "say": [
+   "1 more is the next number.",
+   "1 more than 15 is 16."
+  ],
+  "answer": "1 more than 15 is 16."
+ },
+ "pre-2": {
+  "goal": "We find: 1 less than 15.",
+  "steps": [
+   "Say 15.",
+   "Say the number before.",
+   "So 1 less than 15 is 14."
+  ],
+  "why": "14 comes just before 15.",
+  "say": [
+   "1 less is the number before.",
+   "1 less than 15 is 14."
+  ],
+  "answer": "1 less than 15 is 14."
+ },
+ "ido-1": {
+  "goal": "We find: 1 more than 12.",
+  "steps": [
+   "Find 12.",
+   "Jump 1 forward.",
+   "So 1 more than 12 is 13."
+  ],
+  "why": "1 jump forward from 12 lands on 13.",
+  "say": [
+   "1 more is 1 jump forward.",
+   "1 more than 12 is 13."
+  ],
+  "answer": "1 more than 12 is 13."
+ },
+ "wedo-1": {
+  "goal": "We find: 1 less than 12.",
+  "steps": [
+   "Find 12.",
+   "Jump 1 back.",
+   "So 1 less than 12 is 11."
+  ],
+  "why": "1 jump back from 12 lands on 11.",
+  "say": [
+   "1 less is 1 jump back.",
+   "1 less than 12 is 11."
+  ],
+  "answer": "1 less than 12 is 11."
+ },
+ "youdo-4": {
+  "goal": "We find: 1 more than 16.",
+  "steps": [
+   "Find 16.",
+   "Jump forward 1.",
+   "So 1 more than 16 is 17."
+  ],
+  "why": "1 jump forward from 16 lands on 17.",
+  "say": [
+   "1 more is 1 jump forward.",
+   "1 more than 16 is 17."
+  ],
+  "answer": "1 more than 16 is 17."
+ },
+ "youdo-7": {
+  "goal": "We find: 1 less than 19.",
+  "steps": [
+   "Find 19.",
+   "Jump back 1.",
+   "So 1 less than 19 is 18."
+  ],
+  "why": "1 jump back from 19 lands on 18.",
+  "say": [
+   "1 less is 1 jump back.",
+   "1 less than 19 is 18."
+  ],
+  "answer": "1 less than 19 is 18."
  }
 }

@@ -1,0 +1,216 @@
+{
+ "pre-2": {
+  "goal": "We find: 10 less than 76. Circle 66, 75 or 86.",
+  "steps": [
+   "Find 76 on the hundred square.",
+   "Go up 1 row. That is 10 less.",
+   "75 is 1 less. 86 is 10 more.",
+   "So circle 66."
+  ],
+  "why": "10 less takes 1 ten: 7 tens become 6 tens. The ones stay 6.",
+  "say": [
+   "10 less takes 1 ten.",
+   "10 less than 76 is 66."
+  ],
+  "answer": "10 less than 76 is 66."
+ },
+ "ido-0": {
+  "goal": "We find: 42 + 20 with base 10.",
+  "steps": [
+   "Build 42: 4 rods and 2 cubes.",
+   "20 is 2 tens. Add 2 rods.",
+   "Count: 6 tens and 2 ones.",
+   "So 42 + 20 = 62."
+  ],
+  "why": "Adding 2 tens changes only the tens: 4 tens become 6 tens.",
+  "say": [
+   "20 is 2 tens.",
+   "The ones stay 2.",
+   "42 + 20 = 62."
+  ],
+  "answer": "42 + 20 = 62."
+ },
+ "ido-1": {
+  "goal": "We find: 42 − 20 with base 10.",
+  "steps": [
+   "Build 42: 4 rods and 2 cubes.",
+   "20 is 2 tens. Take away 2 rods.",
+   "Count: 2 tens and 2 ones.",
+   "So 42 − 20 = 22."
+  ],
+  "why": "4 tens take away 2 tens is 2 tens. The ones stay 2.",
+  "say": [
+   "20 is 2 tens.",
+   "The ones stay 2.",
+   "42 − 20 = 22."
+  ],
+  "answer": "42 − 20 = 22."
+ },
+ "wedo-0": {
+  "goal": "We find: 93 − 30 and 13 + 50, and why they are the same.",
+  "steps": [
+   "93 − 30: take away 3 rods. 9 tens become 6 tens.",
+   "13 + 50: add 5 rods. 1 ten becomes 6 tens.",
+   "Both have 3 ones.",
+   "So both are 63: 6 tens and 3 ones."
+  ],
+  "why": "Both answers have 6 tens and 3 ones, so both are 63.",
+  "say": [
+   "Only the tens change.",
+   "93 − 30 = 63.",
+   "13 + 50 = 63."
+  ],
+  "answer": "93 − 30 = 63 and 13 + 50 = 63. Both are 6 tens and 3 ones."
+ },
+ "wedo-1": {
+  "goal": "We find: 60 − 40 and 80 − 30 in columns.",
+  "steps": [
+   "Tens under tens, ones under ones.",
+   "60 − 40: ones 0 − 0 = 0. Tens 6 − 4 = 2.",
+   "80 − 30: ones 0 − 0 = 0. Tens 8 − 3 = 5.",
+   "So 60 − 40 = 20 and 80 − 30 = 50."
+  ],
+  "why": "Only the tens change: 6 tens − 4 tens is 2 tens, and 8 tens − 3 tens is 5 tens.",
+  "say": [
+   "Tens under tens.",
+   "60 − 40 = 20.",
+   "80 − 30 = 50."
+  ],
+  "answer": "60 − 40 = 20 and 80 − 30 = 50.",
+  "note": "Card text shows only the instruction; the sums 60 − 40 and 80 − 30 come from the key."
+ },
+ "wedo-2": {
+  "goal": "We find: 50 more than 23. Jump in 10s.",
+  "steps": [
+   "50 is 5 tens.",
+   "Start at 23.",
+   "Jump 10 five times: 33, 43, 53, 63, 73.",
+   "So 23 + 50 = 73."
+  ],
+  "why": "5 jumps of 10 add 5 tens: 2 tens become 7 tens.",
+  "say": [
+   "50 is 5 tens.",
+   "5 jumps of 10.",
+   "23 + 50 = 73."
+  ],
+  "answer": "23 + 50 = 73."
+ },
+ "youdo-0": {
+  "goal": "We find: 90 − 60 and 75 − 30 in columns.",
+  "steps": [
+   "Ones first: 0 − 0 = 0 and 5 − 0 = 5.",
+   "Tens: 9 − 6 = 3 and 7 − 3 = 4.",
+   "Read each answer: tens, then ones.",
+   "So 90 − 60 = 30 and 75 − 30 = 45."
+  ],
+  "why": "Only the tens change. The ones stay the same.",
+  "say": [
+   "Ones first, then tens.",
+   "90 − 60 = 30.",
+   "75 − 30 = 45."
+  ],
+  "answer": "90 − 60 = 30 and 75 − 30 = 45.",
+  "note": "Card text shows only the instruction; the sums come from the key."
+ },
+ "youdo-2": {
+  "goal": "We find: 31 + 20 and 17 + 50 in columns.",
+  "steps": [
+   "Ones first: 1 + 0 = 1 and 7 + 0 = 7.",
+   "Tens: 3 + 2 = 5 and 1 + 5 = 6.",
+   "Read each answer: tens, then ones.",
+   "So 31 + 20 = 51 and 17 + 50 = 67."
+  ],
+  "why": "Only the tens change. The ones stay the same.",
+  "say": [
+   "Ones first, then tens.",
+   "31 + 20 = 51.",
+   "17 + 50 = 67."
+  ],
+  "answer": "31 + 20 = 51 and 17 + 50 = 67.",
+  "note": "Card text shows only the instruction; the sums come from the key."
+ },
+ "youdo-3": {
+  "goal": "We find: how many balloons now, and how many are left.",
+  "steps": [
+   "4 packs of 10 is 40.",
+   "Alex buys 2 packs: 40 + 20 = 60.",
+   "Alex uses 3 packs: 60 − 30 = 30.",
+   "So Alex has 60 balloons, then 30 are left."
+  ],
+  "why": "We add 2 tens, then take away 3 tens: 4 + 2 − 3 = 3 tens.",
+  "say": [
+   "4 packs is 40.",
+   "40 + 20 = 60.",
+   "60 − 30 = 30."
+  ],
+  "answer": "Alex has 60 balloons, then 30 balloons are left."
+ },
+ "exit-0": {
+  "goal": "We find: 24 + 20 and 57 − 20.",
+  "steps": [
+   "24 + 20: 20 is 2 tens. Add 2 rods.",
+   "2 tens become 4 tens. The ones stay 4.",
+   "57 − 20: take away 2 rods.",
+   "5 tens become 3 tens. The ones stay 7.",
+   "So 24 + 20 = 44 and 57 − 20 = 37."
+  ],
+  "why": "Only the tens change by 2. The ones stay the same.",
+  "say": [
+   "20 is 2 tens.",
+   "24 + 20 = 44.",
+   "57 − 20 = 37."
+  ],
+  "answer": "24 + 20 = 44 and 57 − 20 = 37.",
+  "note": "Exit answer key is empty; 44 and 37 are from the guide."
+ },
+ "youdo-1": {
+  "goal": "We find: how many marbles Kim has now.",
+  "steps": [
+   "Count the boxes in tens: 10, 20, 30, 40.",
+   "Kim buys 3 more boxes. Count on 3 tens: 50, 60, 70.",
+   "So 40 + 30 = 70. Kim has 70 marbles."
+  ],
+  "why": "4 tens and 3 tens make 7 tens.",
+  "say": [
+   "4 tens and 3 tens.",
+   "40 + 30 = 70.",
+   "Kim has 70 marbles."
+  ],
+  "answer": "Kim has 70 marbles."
+ },
+ "youdo-4": {
+  "goal": "We find: the answers with the shape values.",
+  "steps": [
+   "Write the value under each shape: triangle 30, circle 10, square 40.",
+   "Triangle + square: 3 + 4 = 7, so 30 + 40 = 70.",
+   "Triangle − circle: 3 − 1 = 2, so 30 − 10 = 20.",
+   "Square − triangle: 4 − 3 = 1, so 40 − 30 = 10.",
+   "So the answers are 70, 20 and 10."
+  ],
+  "why": "Tens add and take away like ones: 3 + 4 = 7, so 30 + 40 = 70.",
+  "say": [
+   "Tens add like ones.",
+   "30 + 40 = 70.",
+   "30 − 10 = 20.",
+   "40 − 30 = 10."
+  ],
+  "answer": "Triangle + square = 70, triangle − circle = 20, square − triangle = 10.",
+  "note": "The shape values (triangle 30, circle 10, square 40) are not in the card text; they come from the card's Make it and See it."
+ },
+ "exit-1": {
+  "goal": "We decide: is 77 − 20 = 37 + 20 true?",
+  "steps": [
+   "77 − 20: take 2 tens. 7 tens become 5 tens. 57.",
+   "37 + 20: add 2 tens. 3 tens become 5 tens. 57.",
+   "Both sides are 57.",
+   "So circle True."
+  ],
+  "why": "Both sides are 5 tens and 7 ones, so they are equal.",
+  "say": [
+   "77 − 20 = 57.",
+   "37 + 20 = 57.",
+   "It is True."
+  ],
+  "answer": "True. Both are 57."
+ }
+}

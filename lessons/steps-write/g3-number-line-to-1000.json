@@ -1,0 +1,17 @@
+{
+ "pre-0": {
+  "goal": "We find: 100 less than 700.",
+  "steps": [
+   "Find 700 on the number line.",
+   "Jump back 100.",
+   "7 hundreds become 6 hundreds.",
+   "So 100 less than 700 is 600."
+  ],
+  "why": "100 less changes only the hundreds digit.",
+  "say": [
+   "100 less: the hundreds change.",
+   "100 less than 700 is 600."
+  ],
+  "answer": "100 less than 700 is 600."
+ }
+}

@@ -128,5 +128,19 @@
    "in the middle."
   ],
   "answer": "The circle is in the middle."
+ },
+ "pre-1": {
+  "goal": "We find: 1 less than 13.",
+  "steps": [
+   "Find 13.",
+   "Step back 1.",
+   "So 1 less than 13 is 12."
+  ],
+  "why": "12 comes just before 13.",
+  "say": [
+   "1 less is the number before.",
+   "1 less than 13 is 12."
+  ],
+  "answer": "1 less than 13 is 12."
  }
 }

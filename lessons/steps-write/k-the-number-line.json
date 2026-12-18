@@ -78,5 +78,76 @@
    "in the middle."
   ],
   "answer": "The circle is in the middle."
+ },
+ "pre-1": {
+  "goal": "We find: 1 more than 8.",
+  "steps": [
+   "Say 8.",
+   "Count on 1.",
+   "So 1 more than 8 is 9."
+  ],
+  "why": "9 comes just after 8.",
+  "say": [
+   "1 more is the next number.",
+   "1 more than 8 is 9."
+  ],
+  "answer": "1 more than 8 is 9."
+ },
+ "pre-2": {
+  "goal": "We find: 1 less than 3.",
+  "steps": [
+   "Say 3.",
+   "Count back 1.",
+   "So 1 less than 3 is 2."
+  ],
+  "why": "2 comes just before 3.",
+  "say": [
+   "1 less is the number before.",
+   "1 less than 3 is 2."
+  ],
+  "answer": "1 less than 3 is 2."
+ },
+ "ido-1": {
+  "goal": "We find: 1 more than 6 on the number line.",
+  "steps": [
+   "Find 6.",
+   "Make 1 jump to the right.",
+   "So 1 more than 6 is 7."
+  ],
+  "why": "1 jump right from 6 lands on 7.",
+  "say": [
+   "1 more is 1 jump right.",
+   "1 more than 6 is 7."
+  ],
+  "answer": "1 more than 6 is 7."
+ },
+ "wedo-2": {
+  "goal": "We find: 1 less than 5. Circle it.",
+  "steps": [
+   "Find 5.",
+   "Make 1 jump back.",
+   "So circle 4."
+  ],
+  "why": "1 jump back from 5 lands on 4.",
+  "say": [
+   "1 less is 1 jump back.",
+   "1 less than 5 is 4."
+  ],
+  "answer": "1 less than 5 is 4."
+ },
+ "youdo-9": {
+  "goal": "We find: 1 more than 9. Circle 1 answer.",
+  "steps": [
+   "Find 9.",
+   "Make 1 jump to the right.",
+   "Look at 8, 10 and 1.",
+   "So circle 10."
+  ],
+  "why": "1 jump right from 9 lands on 10.",
+  "say": [
+   "1 more is 1 jump right.",
+   "1 more than 9 is 10."
+  ],
+  "answer": "1 more than 9 is 10."
  }
 }

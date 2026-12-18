@@ -1,0 +1,16 @@
+{
+ "youdo-8": {
+  "goal": "We find: 1 more than 12.",
+  "steps": [
+   "Start at 12.",
+   "Count on 1.",
+   "So 1 more than 12 is 13."
+  ],
+  "why": "13 comes just after 12.",
+  "say": [
+   "1 more is the next number.",
+   "1 more than 12 is 13."
+  ],
+  "answer": "1 more than 12 is 13."
+ }
+}

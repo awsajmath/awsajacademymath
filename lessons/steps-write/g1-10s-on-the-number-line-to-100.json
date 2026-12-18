@@ -28,5 +28,19 @@
    "I circle the hexagon."
   ],
   "answer": "The hexagon has 6 sides."
+ },
+ "pre-1": {
+  "goal": "We find: 10 more than 60.",
+  "steps": [
+   "60 is 6 tens.",
+   "Add 1 more ten.",
+   "So 10 more than 60 is 70."
+  ],
+  "why": "6 tens and 1 more ten make 7 tens.",
+  "say": [
+   "10 more adds 1 ten.",
+   "10 more than 60 is 70."
+  ],
+  "answer": "10 more than 60 is 70."
  }
 }

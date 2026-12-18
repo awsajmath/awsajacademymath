@@ -1,0 +1,17 @@
+{
+ "pre-1": {
+  "goal": "We find: 1 less than 1,000.",
+  "steps": [
+   "Start at 1,000.",
+   "Count back 1.",
+   "The number just before 1,000 is 9 hundreds, 9 tens, 9 ones.",
+   "So 1 less than 1,000 is 999."
+  ],
+  "why": "999 comes just before 1,000.",
+  "say": [
+   "1 less is 1 step back.",
+   "1 less than 1,000 is 999."
+  ],
+  "answer": "1 less than 1,000 is 999."
+ }
+}

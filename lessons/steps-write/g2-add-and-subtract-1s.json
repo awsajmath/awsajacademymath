@@ -1,0 +1,346 @@
+{
+ "warm-1": {
+  "goal": "We find: 400 + 70 + 3.",
+  "steps": [
+   "400 is 4 hundreds.",
+   "70 is 7 tens.",
+   "3 is 3 ones.",
+   "So 400 + 70 + 3 = 473."
+  ],
+  "why": "Each part fills its own place: 4 hundreds, 7 tens, 3 ones.",
+  "say": [
+   "Each digit has a place.",
+   "400 + 70 + 3 = 473."
+  ],
+  "answer": "400 + 70 + 3 = 473."
+ },
+ "warm-3": {
+  "goal": "We find: where we end if we start at 12 and count on 5.",
+  "steps": [
+   "Start at 12.",
+   "Jump on 1 each time, 5 times.",
+   "13, 14, 15, 16, 17.",
+   "So I end on 17. 12 + 5 = 17."
+  ],
+  "why": "5 jumps of 1 from 12 land on 17.",
+  "say": [
+   "Each jump is 1 more.",
+   "12 + 5 = 17.",
+   "I end on 17."
+  ],
+  "answer": "I end on 17."
+ },
+ "pre-0": {
+  "goal": "We find: 34 + 2.",
+  "steps": [
+   "Add the ones: 4 + 2 = 6.",
+   "The 3 tens stay.",
+   "So 34 + 2 = 36."
+  ],
+  "why": "Only the ones change: 4 ones and 2 ones make 6 ones.",
+  "say": [
+   "Add ones to ones.",
+   "The tens stay.",
+   "34 + 2 = 36."
+  ],
+  "answer": "34 + 2 = 36."
+ },
+ "pre-1": {
+  "goal": "We find: 46 − 3.",
+  "steps": [
+   "Take away the ones: 6 − 3 = 3.",
+   "The 4 tens stay.",
+   "So 46 − 3 = 43."
+  ],
+  "why": "Only the ones change: 6 ones take 3 is 3 ones.",
+  "say": [
+   "Take ones from ones.",
+   "The tens stay.",
+   "46 − 3 = 43."
+  ],
+  "answer": "46 − 3 = 43."
+ },
+ "ido-0": {
+  "goal": "We find: 25 + 2 and 125 + 2. Use 5 + 2 = 7.",
+  "steps": [
+   "I know 5 + 2 = 7.",
+   "25 + 2: the ones become 7. The 2 tens stay.",
+   "125 + 2: the ones become 7. The hundred and tens stay.",
+   "So 25 + 2 = 27 and 125 + 2 = 127."
+  ],
+  "why": "Only the ones change, using 5 + 2 = 7.",
+  "say": [
+   "I know 5 + 2 = 7.",
+   "Only the ones change.",
+   "25 + 2 = 27.",
+   "125 + 2 = 127."
+  ],
+  "answer": "25 + 2 = 27 and 125 + 2 = 127."
+ },
+ "ido-1": {
+  "goal": "We find: 421 + 3, and which column changes.",
+  "steps": [
+   "Build 421.",
+   "Add 3 ones.",
+   "1 one + 3 ones = 4 ones.",
+   "The hundreds and tens stay.",
+   "So 421 + 3 = 424. The ones column changes."
+  ],
+  "why": "We add ones, so only the ones column changes.",
+  "say": [
+   "1 one and 3 ones.",
+   "Only the ones change.",
+   "421 + 3 = 424."
+  ],
+  "answer": "421 + 3 = 424. The ones column changes."
+ },
+ "ido-2": {
+  "goal": "We find: 344 − 2, and which column changes.",
+  "steps": [
+   "Build 344.",
+   "Cross out 2 ones.",
+   "4 ones − 2 ones = 2 ones.",
+   "The hundreds and tens stay.",
+   "So 344 − 2 = 342. The ones column changes."
+  ],
+  "why": "We take away ones, so only the ones column changes.",
+  "say": [
+   "4 ones take away 2 ones.",
+   "Only the ones change.",
+   "344 − 2 = 342."
+  ],
+  "answer": "344 − 2 = 342. The ones column changes."
+ },
+ "wedo-0": {
+  "goal": "We decide: is 532 − 2 = 53 true?",
+  "steps": [
+   "Ones: 2 − 2 = 0.",
+   "Write 0 in the ones place.",
+   "5 hundreds, 3 tens, 0 ones.",
+   "Tiny lost the 0 that holds the ones place.",
+   "So circle False. 532 − 2 = 530."
+  ],
+  "why": "0 ones still fills the ones place, so the answer is 530.",
+  "say": [
+   "2 − 2 = 0 ones.",
+   "0 holds the ones place.",
+   "532 − 2 = 530."
+  ],
+  "answer": "False. 532 − 2 = 530."
+ },
+ "wedo-1": {
+  "goal": "We find: where we end if we start at 475 and count on 4.",
+  "steps": [
+   "Start at 475.",
+   "Count on 4: 476, 477, 478, 479.",
+   "Only the ones change.",
+   "So I end on 479."
+  ],
+  "why": "4 jumps of 1 from 475 land on 479.",
+  "say": [
+   "Each jump is 1 more.",
+   "475 + 4 = 479.",
+   "I end on 479."
+  ],
+  "answer": "I end on 479."
+ },
+ "wedo-2": {
+  "goal": "We find: 243 + 5 with the column method.",
+  "steps": [
+   "Ones under ones, tens under tens.",
+   "Ones: 3 + 5 = 8.",
+   "Tens: 4. Hundreds: 2.",
+   "So 243 + 5 = 248."
+  ],
+  "why": "5 is ones, so only the ones change: 3 + 5 = 8.",
+  "say": [
+   "Ones under ones.",
+   "3 + 5 = 8.",
+   "243 + 5 = 248."
+  ],
+  "answer": "243 + 5 = 248.",
+  "note": "Card text shows only the instruction; the sum 243 + 5 comes from the guide."
+ },
+ "wedo-3": {
+  "goal": "We find: the missing numbers in 645 − ? = 641 and 143 + ? = 148.",
+  "steps": [
+   "Look at the ones digits.",
+   "645 to 641: 5 − ? = 1. 5 − 4 = 1.",
+   "143 to 148: 3 + ? = 8. 3 + 5 = 8.",
+   "So 645 − 4 = 641 and 143 + 5 = 148."
+  ],
+  "why": "Only the ones digits change, so the missing numbers are ones.",
+  "say": [
+   "Look at the ones digits.",
+   "645 − 4 = 641.",
+   "143 + 5 = 148."
+  ],
+  "answer": "The missing numbers are 4 and 5."
+ },
+ "youdo-0": {
+  "goal": "We find: 352 + 4.",
+  "steps": [
+   "Count the ones: 2.",
+   "Add 4 ones: 2 + 4 = 6.",
+   "The hundreds and tens stay.",
+   "So 352 + 4 = 356."
+  ],
+  "why": "Only the ones change: 2 ones and 4 ones make 6 ones.",
+  "say": [
+   "2 ones and 4 ones.",
+   "Only the ones change.",
+   "352 + 4 = 356."
+  ],
+  "answer": "352 + 4 = 356."
+ },
+ "youdo-1": {
+  "goal": "We find: 768 − 3.",
+  "steps": [
+   "Count the ones: 8.",
+   "3 ones are crossed out: 8 − 3 = 5.",
+   "The hundreds and tens stay.",
+   "So 768 − 3 = 765."
+  ],
+  "why": "Only the ones change: 8 ones take 3 is 5 ones.",
+  "say": [
+   "8 ones take away 3 ones.",
+   "Only the ones change.",
+   "768 − 3 = 765."
+  ],
+  "answer": "768 − 3 = 765."
+ },
+ "youdo-3": {
+  "goal": "We find: 276 + 3, 311 − 1 and 625 + 3.",
+  "steps": [
+   "276 + 3: 6 + 3 = 9.",
+   "311 − 1: 1 − 1 = 0. The 0 holds the ones place.",
+   "625 + 3: 5 + 3 = 8.",
+   "Copy the tens and hundreds each time.",
+   "So the answers are 279, 310 and 628."
+  ],
+  "why": "Each time only the ones digit changes, using a ones fact.",
+  "say": [
+   "Use the ones fact.",
+   "Copy the tens and hundreds.",
+   "279, 310, 628."
+  ],
+  "answer": "276 + 3 = 279, 311 − 1 = 310, and 625 + 3 = 628."
+ },
+ "youdo-6": {
+  "goal": "We find: how many books the school has now.",
+  "steps": [
+   "The school has 526 books.",
+   "It gets 3 more: 526 + 3 = 529.",
+   "Then 2 are lost: 529 − 2 = 527.",
+   "So the school has 527 books now."
+  ],
+  "why": "Add 3 ones, then take 2 ones: only the ones digit changes.",
+  "say": [
+   "Gets more: I add.",
+   "Lost: I subtract.",
+   "There are 527 books."
+  ],
+  "answer": "The school has 527 books now."
+ },
+ "exit-0": {
+  "goal": "We find: 632 + 4 and 857 − 5.",
+  "steps": [
+   "632 + 4: ones 2 + 4 = 6.",
+   "857 − 5: ones 7 − 5 = 2.",
+   "Copy the tens and hundreds.",
+   "So 632 + 4 = 636 and 857 − 5 = 852."
+  ],
+  "why": "Only the ones digit changes each time.",
+  "say": [
+   "Only the ones change.",
+   "632 + 4 = 636.",
+   "857 − 5 = 852."
+  ],
+  "answer": "632 + 4 = 636 and 857 − 5 = 852.",
+  "note": "Exit answer key is empty; 636 and 852 are from the guide."
+ },
+ "youdo-2": {
+  "goal": "We find: 589 − 6 with the column method.",
+  "steps": [
+   "Ones under ones, tens under tens.",
+   "Ones: 9 − 6 = 3.",
+   "Tens: 8. Hundreds: 5.",
+   "So 589 − 6 = 583."
+  ],
+  "why": "6 is ones, so only the ones change: 9 − 6 = 3.",
+  "say": [
+   "Ones under ones.",
+   "9 − 6 = 3.",
+   "589 − 6 = 583."
+  ],
+  "answer": "589 − 6 = 583.",
+  "note": "Card text shows only the instruction; the sum 589 − 6 comes from the guide."
+ },
+ "youdo-4": {
+  "goal": "We find: where we end if we start at 486 and count back 5.",
+  "steps": [
+   "Start at 486.",
+   "Count back 5: 485, 484, 483, 482, 481.",
+   "Only the ones change.",
+   "So I end on 481."
+  ],
+  "why": "5 jumps back from 486 land on 481.",
+  "say": [
+   "Each jump back is 1 less.",
+   "486 − 5 = 481.",
+   "I end on 481."
+  ],
+  "answer": "I end on 481."
+ },
+ "youdo-5": {
+  "goal": "We decide: which number sentences are true.",
+  "steps": [
+   "a) 253 + 3: 3 + 3 = 6, so 256. True.",
+   "b) 253 + 3 = 283 changed the tens. False.",
+   "c) 647 − 4: 7 − 4 = 3, so 643. True.",
+   "d) 532 − 2 = 530, not 53. False.",
+   "So circle a) and c)."
+  ],
+  "why": "Only the ones digit should change. b changed the tens, and d lost the 0.",
+  "say": [
+   "Only the ones digit changes.",
+   "a and c are true.",
+   "I circle a and c."
+  ],
+  "answer": "a) and c) are true."
+ },
+ "youdo-7": {
+  "goal": "We decide: was Omar's number odd or even?",
+  "steps": [
+   "Omar adds 5. The answer ends in 5.",
+   "Work back: 5 − 5 = 0.",
+   "So Omar's number ends in 0.",
+   "A number that ends in 0 is even.",
+   "So Omar's number was even."
+  ],
+  "why": "0 + 5 = 5, so the number ended in 0, and numbers that end in 0 are even.",
+  "say": [
+   "I work back.",
+   "5 − 5 = 0.",
+   "It ends in 0.",
+   "It is even."
+  ],
+  "answer": "Omar's number was even. It ends in 0."
+ },
+ "exit-1": {
+  "goal": "We find: 461 − 1. Circle the answer.",
+  "steps": [
+   "Ones: 1 − 1 = 0.",
+   "Write 0 in the ones place. Keep 4 hundreds and 6 tens.",
+   "Look at a) 46, b) 460, c) 406.",
+   "So circle b) 460."
+  ],
+  "why": "0 ones holds the ones place: 4 hundreds, 6 tens, 0 ones.",
+  "say": [
+   "1 − 1 = 0 ones.",
+   "0 holds the ones place.",
+   "461 − 1 = 460."
+  ],
+  "answer": "461 − 1 = 460. Circle b."
+ }
+}

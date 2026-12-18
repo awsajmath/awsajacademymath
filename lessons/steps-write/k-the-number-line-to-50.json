@@ -48,5 +48,20 @@
    "the 3rd shape."
   ],
   "answer": "The triangle is the 3rd shape."
+ },
+ "pre-2": {
+  "goal": "We find: 1 more than 27. Is it 26 or 28?",
+  "steps": [
+   "Find 27.",
+   "Count on 1.",
+   "26 is 1 less. Look at the other number.",
+   "So 1 more than 27 is 28."
+  ],
+  "why": "28 comes just after 27.",
+  "say": [
+   "1 more is the next number.",
+   "1 more than 27 is 28."
+  ],
+  "answer": "1 more than 27 is 28."
  }
 }

@@ -1,0 +1,286 @@
+{
+ "pre-1": {
+  "goal": "We find: 45 + 20.",
+  "steps": [
+   "20 is 2 tens.",
+   "Count on in tens from 45: 55, then 1 more ten.",
+   "So 45 + 20 = 65."
+  ],
+  "why": "2 tens added to 4 tens make 6 tens. The ones stay 5.",
+  "say": [
+   "20 is 2 tens.",
+   "45, 55, 65.",
+   "45 + 20 = 65."
+  ],
+  "answer": "45 + 20 = 65."
+ },
+ "ido-0": {
+  "goal": "We find: 342 + 20 with base 10.",
+  "steps": [
+   "Build 342.",
+   "20 is 2 tens. Add 2 rods.",
+   "4 tens + 2 tens = 6 tens.",
+   "The hundreds and ones stay.",
+   "So 342 + 20 = 362."
+  ],
+  "why": "Only the tens change: 4 tens become 6 tens.",
+  "say": [
+   "20 is 2 tens.",
+   "Only the tens change.",
+   "342 + 20 = 362."
+  ],
+  "answer": "342 + 20 = 362."
+ },
+ "ido-1": {
+  "goal": "We find: 275 − 30 with base 10.",
+  "steps": [
+   "Build 275.",
+   "30 is 3 tens. Take away 3 rods.",
+   "7 tens − 3 tens = 4 tens.",
+   "The hundreds and ones stay.",
+   "So 275 − 30 = 245."
+  ],
+  "why": "Only the tens change: 7 tens become 4 tens.",
+  "say": [
+   "30 is 3 tens.",
+   "Only the tens change.",
+   "275 − 30 = 245."
+  ],
+  "answer": "275 − 30 = 245."
+ },
+ "wedo-0": {
+  "goal": "We decide: is 153 − 50 = 13 correct?",
+  "steps": [
+   "Build 153. 50 is 5 tens. Take away 5 rods.",
+   "5 tens − 5 tens = 0 tens.",
+   "Read each place: 1 hundred, 0 tens, 3 ones.",
+   "A 0 holds the tens place.",
+   "So circle No. 153 − 50 = 103."
+  ],
+  "why": "The hundred stays, and 0 holds the tens place: 103, not 13.",
+  "say": [
+   "A 0 holds the tens place.",
+   "153 − 50 = 103.",
+   "Tiny is not right."
+  ],
+  "answer": "No. 153 − 50 = 103."
+ },
+ "wedo-1": {
+  "goal": "We find: 687 − 60, and if the tens increase or decrease.",
+  "steps": [
+   "We subtract, so the tens decrease.",
+   "60 is 6 tens.",
+   "8 tens − 6 tens = 2 tens.",
+   "The hundreds and ones stay.",
+   "So 687 − 60 = 627. Circle decrease."
+  ],
+  "why": "Taking away 6 tens makes the tens digit 6 less: 8 becomes 2.",
+  "say": [
+   "60 is 6 tens.",
+   "687 − 60 = 627.",
+   "The tens decrease."
+  ],
+  "answer": "687 − 60 = 627. The tens decrease."
+ },
+ "wedo-2": {
+  "goal": "We find: 504 + 90, and if the tens increase or decrease.",
+  "steps": [
+   "We add, so the tens increase.",
+   "90 is 9 tens.",
+   "0 tens + 9 tens = 9 tens.",
+   "The hundreds and ones stay.",
+   "So 504 + 90 = 594. Circle increase."
+  ],
+  "why": "Adding 9 tens makes the tens digit go from 0 to 9.",
+  "say": [
+   "90 is 9 tens.",
+   "504 + 90 = 594.",
+   "The tens increase."
+  ],
+  "answer": "504 + 90 = 594. The tens increase."
+ },
+ "wedo-3": {
+  "goal": "We find: 742 + 30 and 742 − 20.",
+  "steps": [
+   "742 + 30: 30 is 3 tens. Add 3 ten counters.",
+   "4 tens + 3 tens = 7 tens.",
+   "742 − 20: 20 is 2 tens. Take 2 ten counters.",
+   "4 tens − 2 tens = 2 tens.",
+   "So 742 + 30 = 772 and 742 − 20 = 722."
+  ],
+  "why": "Only the tens digit changes. The 7 hundreds and 2 ones stay.",
+  "say": [
+   "Only the tens digit changes.",
+   "742 + 30 = 772.",
+   "742 − 20 = 722."
+  ],
+  "answer": "742 + 30 = 772 and 742 − 20 = 722."
+ },
+ "youdo-0": {
+  "goal": "We find: 146 + 30 with base 10.",
+  "steps": [
+   "30 is 3 tens. Count the new rods: 3.",
+   "4 tens + 3 tens = 7 tens.",
+   "The hundreds and ones stay.",
+   "So 146 + 30 = 176."
+  ],
+  "why": "Only the tens change: 4 tens become 7 tens.",
+  "say": [
+   "3 rods are 3 tens.",
+   "Only the tens change.",
+   "146 + 30 = 176."
+  ],
+  "answer": "146 + 30 = 176."
+ },
+ "youdo-3": {
+  "goal": "We decide: is 487 − 50 = 482 correct?",
+  "steps": [
+   "50 is 5 tens, not 5 ones.",
+   "8 tens − 5 tens = 3 tens.",
+   "The hundreds and ones stay.",
+   "Tiny took away 5 ones.",
+   "So circle No. 487 − 50 = 437."
+  ],
+  "why": "50 is 5 tens, so the tens digit changes, not the ones.",
+  "say": [
+   "50 is 5 tens.",
+   "487 − 50 = 437.",
+   "Tiny is not right."
+  ],
+  "answer": "No. 487 − 50 = 437."
+ },
+ "youdo-6": {
+  "goal": "We find: 736 − 30 and 60 + 927.",
+  "steps": [
+   "736 − 30: 3 tens − 3 tens = 0 tens.",
+   "Write 0 in the tens place. The 0 holds the place.",
+   "60 + 927: 2 tens + 6 tens = 8 tens.",
+   "The hundreds and ones stay.",
+   "So 736 − 30 = 706 and 60 + 927 = 987."
+  ],
+  "why": "Only the tens change. 0 tens is written as 0 in the tens place.",
+  "say": [
+   "0 holds the tens place.",
+   "736 − 30 = 706.",
+   "60 + 927 = 987."
+  ],
+  "answer": "736 − 30 = 706 and 60 + 927 = 987."
+ },
+ "exit-0": {
+  "goal": "We find: 523 + 40 and 368 − 50.",
+  "steps": [
+   "523 + 40: 2 tens + 4 tens = 6 tens.",
+   "The hundreds and ones stay.",
+   "368 − 50: 6 tens − 5 tens = 1 ten.",
+   "The hundreds and ones stay.",
+   "So 523 + 40 = 563 and 368 − 50 = 318."
+  ],
+  "why": "Only the tens digit changes each time.",
+  "say": [
+   "Only the tens change.",
+   "523 + 40 = 563.",
+   "368 − 50 = 318."
+  ],
+  "answer": "523 + 40 = 563 and 368 − 50 = 318.",
+  "note": "Exit answer key is empty; 563 and 318 are from the guide."
+ },
+ "youdo-1": {
+  "goal": "We find: 412 + 40 and 412 − 10.",
+  "steps": [
+   "412 + 40: 1 ten + 4 tens = 5 tens.",
+   "412 − 10: 1 ten − 1 ten = 0 tens.",
+   "Write 0 in the tens place.",
+   "So 412 + 40 = 452 and 412 − 10 = 402."
+  ],
+  "why": "Only the tens digit changes. 0 tens holds the tens place.",
+  "say": [
+   "Only the tens change.",
+   "412 + 40 = 452.",
+   "412 − 10 = 402."
+  ],
+  "answer": "412 + 40 = 452 and 412 − 10 = 402."
+ },
+ "youdo-2": {
+  "goal": "We find: Eva's number take away 4 tens.",
+  "steps": [
+   "Count the model: 4 hundreds, 6 tens, 3 ones.",
+   "Eva's number is 463.",
+   "40 is 4 tens. 6 tens − 4 tens = 2 tens.",
+   "So 463 − 40 = 423."
+  ],
+  "why": "Only the tens change: 6 tens become 2 tens.",
+  "say": [
+   "40 is 4 tens.",
+   "Only the tens change.",
+   "463 − 40 = 423."
+  ],
+  "answer": "463 − 40 = 423.",
+  "note": "Eva's number (463) is in the picture, not the card text; it comes from the guide."
+ },
+ "youdo-4": {
+  "goal": "We find: the missing numbers in ? − 40 = 255 and 487 − ? = 417.",
+  "steps": [
+   "? − 40 = 255: add back 4 tens to 255.",
+   "Check: 295 − 40 = 255.",
+   "487 − ? = 417: the tens go from 8 to 1.",
+   "8 − 1 = 7, so we take 7 tens.",
+   "So 295 − 40 = 255 and 487 − 70 = 417."
+  ],
+  "why": "Add undoes subtract, and only the tens digit changes.",
+  "say": [
+   "Add undoes subtract.",
+   "295 − 40 = 255.",
+   "487 − 70 = 417."
+  ],
+  "answer": "The missing numbers are 295 and 70."
+ },
+ "youdo-7": {
+  "goal": "We find: how many riyals Mona has now.",
+  "steps": [
+   "Mona has 257 riyals.",
+   "She gets 20: 257 + 20 = 277.",
+   "Then she spends 40: 277 − 40 = 237.",
+   "So Mona has 237 riyals now."
+  ],
+  "why": "Add 2 tens, then take 4 tens: only the tens digit changes.",
+  "say": [
+   "257 + 20 = 277.",
+   "277 − 40 = 237.",
+   "Mona has 237 riyals."
+  ],
+  "answer": "Mona has 237 riyals now."
+ },
+ "exit-1": {
+  "goal": "We find: 694 − 70, and the digits that stay the same.",
+  "steps": [
+   "70 is 7 tens.",
+   "9 tens − 7 tens = 2 tens.",
+   "The hundreds and ones do not change.",
+   "So 694 − 70 = 624. Circle hundreds and ones."
+  ],
+  "why": "Only the tens digit changes, so the 6 hundreds and 4 ones stay.",
+  "say": [
+   "70 is 7 tens.",
+   "694 − 70 = 624.",
+   "Hundreds and ones stay the same."
+  ],
+  "answer": "694 − 70 = 624. The hundreds and ones stay the same."
+ },
+ "youdo-5": {
+  "goal": "We find: 282 − 30. Circle the answer.",
+  "steps": [
+   "30 is 3 tens.",
+   "8 tens − 3 tens = 5 tens.",
+   "The hundreds and ones stay: 2 and 2.",
+   "Look at 279, 252 and 182.",
+   "So circle 252."
+  ],
+  "why": "Only the tens digit should change: 8 becomes 5.",
+  "say": [
+   "30 is 3 tens.",
+   "Only the tens digit changes.",
+   "282 − 30 = 252."
+  ],
+  "answer": "282 − 30 = 252."
+ }
+}

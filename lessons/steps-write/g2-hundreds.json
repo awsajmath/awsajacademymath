@@ -104,5 +104,21 @@
    "A pentagon has 5 sides."
   ],
   "answer": "The pentagon has 5 sides."
+ },
+ "pre-1": {
+  "goal": "We find: 10 more than 90.",
+  "steps": [
+   "Show 9 rods: 9 tens.",
+   "Add 1 more rod: 10 tens.",
+   "10 tens make 1 hundred.",
+   "So 10 more than 90 is 100."
+  ],
+  "why": "9 tens and 1 ten make 10 tens, which is 1 hundred.",
+  "say": [
+   "9 tens and 1 ten.",
+   "10 tens make 1 hundred.",
+   "10 more than 90 is 100."
+  ],
+  "answer": "10 more than 90 is 100."
  }
 }

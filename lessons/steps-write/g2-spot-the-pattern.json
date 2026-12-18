@@ -1,0 +1,35 @@
+{
+ "pre-2": {
+  "goal": "We find: 20 more than 50.",
+  "steps": [
+   "50 is 5 tens. 20 is 2 tens.",
+   "Count on 2 tens: 60, 70.",
+   "So 20 more than 50 is 70."
+  ],
+  "why": "5 tens and 2 tens make 7 tens.",
+  "say": [
+   "20 more is 2 more tens.",
+   "50, 60, 70.",
+   "20 more than 50 is 70."
+  ],
+  "answer": "20 more than 50 is 70."
+ },
+ "youdo-3": {
+  "goal": "We find: the missing numbers in 3 sentences.",
+  "steps": [
+   "500 more than 238: hundreds 2 + 5 = 7. That is 738.",
+   "727 is ? less than 729: ones 9 − 7 = 2.",
+   "429 is 20 more than ?: take 2 tens from 429. That is 409.",
+   "Check: only one digit changes each time.",
+   "So 738, 2 and 409."
+  ],
+  "why": "Each time only one place changes: hundreds, then ones, then tens.",
+  "say": [
+   "Change only one digit.",
+   "238 + 500 = 738.",
+   "729 − 2 = 727.",
+   "409 + 20 = 429."
+  ],
+  "answer": "500 more than 238 is 738, 727 is 2 less than 729, and 429 is 20 more than 409."
+ }
+}

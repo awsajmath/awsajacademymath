@@ -1,0 +1,16 @@
+{
+ "warm-1": {
+  "goal": "We find: 10 less than 40.",
+  "steps": [
+   "40 is 4 tens.",
+   "Take away 1 ten.",
+   "So 10 less than 40 is 30."
+  ],
+  "why": "4 tens take away 1 ten is 3 tens.",
+  "say": [
+   "10 less takes 1 ten.",
+   "10 less than 40 is 30."
+  ],
+  "answer": "10 less than 40 is 30."
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "warm-1": {
+  "goal": "We find: 1 more than 46.",
+  "steps": [
+   "Find 46.",
+   "Step 1 to the right.",
+   "So 1 more than 46 is 47."
+  ],
+  "why": "47 comes just after 46.",
+  "say": [
+   "1 more is 1 step right.",
+   "1 more than 46 is 47."
+  ],
+  "answer": "1 more than 46 is 47."
+ }
+}
