@@ -203,7 +203,7 @@
     const time = o.time ? `<div class="bx time"><span class="lb">Time</span><span class="tv"><i class="ic">${WATCH}</i>${o.time}</span><span class="tn">Stop when the timer stops.</span></div>` : '';
     const score = `<div class="bx score"><span class="lb">Score</span><span class="sv">${key ? `<u class="kv">${o.total}</u>` : '<u></u>'} / ${o.total}</span></div>`;
     return `<div class="top"><div class="nd">${key ? '<b class="fort">For the teacher</b>' : '<span>Name:</span><i class="ln" style="width:74mm"></i><span class="dt">Date:</span><i class="ln" style="width:30mm"></i>'}</div><div class="pg">${o.pg}</div></div>
-<div class="head"><div class="hl"><div class="brand"><i class="mark">${BOLT}</i>Number Fluency</div>
+<div class="head"><div class="hl"><div class="brand"><i class="mark">${BOLT}</i>Number Fluency<span class="cd">Code ${esc(o.code)}</span></div>
 <h1>${esc(o.title)}${key ? '<span class="keytag">Answer key</span>' : ''}</h1>
 <div class="tags">${o.tags.map(t => `<span class="tag${/^Levels? /.test(t) ? ' lv' : /^Set /.test(t) ? ' set' : ''}">${esc(t)}</span>`).join('')}</div></div>
 <div class="hr">${time}${score}</div></div>
@@ -286,7 +286,7 @@
   /* ---------------------------------------------------------------- build the sheets */
   function build(type, picks, opt, setNo, avoid) {
     const pl = plan(type, picks, opt); if (!pl.ok) return null;
-    const code = 'NF-' + String(opt.code || 1000) + (opt.sets > 1 ? '-' + setNo : '');
+    const code = (opt.codeStr || 'NF-' + String(opt.code || 1000)) + (opt.sets > 1 ? '-' + setNo : '');
     const r = rng((opt.code || 1000) * 7919 + setNo * 104729 + type.length * 31);
     const names = picks.map(p => p.name), one = picks.length === 1;
     const sk = names.filter(n => !/^Level \d+$/.test(n));   // a ladder level is told by the level pill
@@ -298,7 +298,7 @@
     const sprint = opt.timer ? '<div class="sprintbar"><span>I got to number <i class="ln"></i></span><span>Right: <i class="ln"></i></span><span>My best so far: <i class="ln"></i></span></div>' : '';
     const go = opt.timer ? ' Start at 1. Go across each row.' : '';
     const used = [];
-    let o, mk, shape = null;
+    let o, mk, shape = null, secs = null;   // secs: [{L, name, from, to}] for marking on the board
     if (type === 'across') {
       const pools = picks.map(p => p.facts || []);
       const mixed = !one;
@@ -326,6 +326,7 @@
       const list = []; pl.byOp.forEach(p => list.push(...draw([p], pl.per * pl.cols, r, avoid)));
       used.push(...list);
       const rows = pl.per * pl.ops.length, rh = rowsH(space, rows, 31);
+      secs = pl.ops.map((op, i) => ({ L: 'ABCDEF'[i], name: 'Runs: ' + op, from: i * pl.per * pl.cols, to: (i + 1) * pl.per * pl.cols }));
       o = { title: 'Runs: ' + pl.ops.join(' ') , instr: 'Look at the sign. Solve.' + go, foot: 'Runs ' + pl.ops.join(' ') };
       mk = key => grid(pl.cols, list.map((f, i) => cell(i + 1, vf(f, key), i % (pl.per * pl.cols) < pl.cols && i >= pl.cols ? 'runtop' : '')), rh.h, space / rows < 40 ? 'v7' : '', rh.flex);
     } else if (type === 'sections') {
@@ -337,6 +338,7 @@
         shape.push(rw.map(row => { const m = rowH(row); return row.map(x => ({ k: 0, s: x.s, m })); }));
         const cells = rw.flat(), list = cells.map(x => x.f); used.push(...list); const start = n0; n0 += list.length; return { s, rw, list, cells, start }; });
       const mins = parts.map(p => p.rw.map(rowH)), all_ = mins.flat().reduce((t, x) => t + x, 0), k = Math.min(1.9, (space - parts.length * 11.5) / all_);
+      secs = parts.map((p, i) => ({ L: 'ABCDEF'[i], name: names[i], from: p.start, to: p.start + p.list.length }));
       o = { title: 'Sections', instr: 'Do one section at a time. Read the line at the top of each section.' + go, foot: 'Sections · ' + names.join(', ') };
       mk = key => parts.map((p, i) => { const h = k >= 1.9 ? mins[i].map(x => x * 1.9) : mins[i].map(x => x + 'fr');
         return sec('ABCDEF'[i], names[i], 'Solve.', p.list.length, k >= 1.9 ? 0 : mins[i].reduce((a, b) => a + b, 0) + 9, grid(p.s.cols, p.cells.map((x, j) => cell(p.start + j + 1, inner(x.f, key), '', x.s)), h, 'insec' + (p.s.cols <= 2 ? ' wide' : ''), false)); }).join('');
@@ -344,7 +346,8 @@
       const pool = shuffle(pl.div, r), take = k => Array.from({ length: 10 }, (_, i) => pool[(k * 10 + i) % pool.length]);
       const A = take(0), B = take(pool.length >= 20 ? 1 : 0), C = take(pool.length >= 30 ? 2 : 0);
       if (pool.length < 20) { shuffle(B, r); shuffle(C, r); }
-      [A, B, C].forEach(s => s.forEach(x => used.push({ t: x[0] + ' ÷ ' + x[1], a: x[2] })));
+      [A, B, C].forEach((s, j) => s.forEach(x => used.push(Object.assign({ t: x[0] + ' ÷ ' + x[1], a: x[2] }, j ? { f: j === 1 ? 'bracket' : 'bar', x: [x[0], x[1]] } : {}))));
+      secs = [['A', 'With the ÷ sign'], ['B', 'With the bracket'], ['C', 'With the fraction bar']].map((x, j) => ({ L: x[0], name: x[1], from: j * 10, to: j * 10 + 10 }));
       o = { title: 'Division three ways', instr: 'Every problem is a division. It can be written three ways.' + go, foot: 'Division three ways' };
       const h = ['1fr', '1fr'], lg = [A, B, C].flat().some(x => String(x[0]).length > 4) ? ' long' : '';
       mk = key => sec('A', 'With the ÷ sign', 'Divide.', 10, 1, grid(5, A.map((x, i) => cell(i + 1, `<div class="h stk">${esc(x[0])} ÷ ${esc(x[1])} =<br>${box(x[2], key)}</div>`)), h, 'insec' + lg, false))
@@ -354,39 +357,40 @@
       let n0 = 0;
       const parts = pl.kinds.map((k, i) => { const list = draw([pl.by[k[0]]], pl.rows[i] * 4, r, avoid); used.push(...list); const st = n0; n0 += list.length; return { k, list, st, rows: pl.rows[i] }; });
       const h = r_ => Array(r_).fill('1fr');
+      secs = parts.map((p, i) => ({ L: 'ABC'[i], name: p.k[1], from: p.st, to: p.st + p.list.length }));
       o = { title: 'Picture facts', instr: 'Look at the picture. Then write the number.' + go, foot: 'Picture facts' };
       tags.push('Support');
       mk = key => parts.map((p, i) => sec('ABC'[i], p.k[1], p.k[2], p.list.length, p.rows, grid(4, p.list.map((f, j) => cell(p.st + j + 1, picFact(f, key))), h(p.rows), 'insec bigp', false))).join('');
     }
     o.total = used.length; o.tags = tags; o.time = time; o.code = code;
-    return { o, mk, sprint, used, n: used.length, shape };
+    return { o, mk, sprint, used, n: used.length, shape, secs };
   }
 
   function doc(type, picks, opt) {
     opt = Object.assign({ count: 'fit', timer: 0, key: true, sets: 1, code: 1000 }, opt || {});
     // a page for each pick (Tim 18 Dec): each skill on its own across page, each with its key; pages numbered on
     if (type === 'each') {
-      const parts = picks.map((p, i) => doc('across', [p], Object.assign({}, opt, { code: (opt.code || 1000) + i }))).filter(Boolean);
+      const parts = picks.map((p, i) => doc('across', [p], Object.assign({}, opt, { code: (opt.code || 1000) + i, codeStr: opt.codeEach ? opt.codeEach[i] : null }))).filter(Boolean);
       if (!parts.length) return null;
       let pg = 0;
       const pages = parts.map(d => d.html.match(/<\/div>(<section[\s\S]*)<\/body>/)[1]).join('').replace(/<div class="pg">\d+<\/div>/g, m => { return m; });
       // number the student sheets 1, 2, 3 and give each key the number of its sheet
       const out = pages.split('<section class="sheet').slice(1).map(sec => { const key = /^ key/.test(sec); if (!key) pg++; return '<section class="sheet' + sec.replace(/<div class="pg">\d+<\/div>/, '<div class="pg">' + pg + '</div>'); }).join('');
       const n = parts.reduce((t, d) => t + d.n, 0), np = parts.reduce((t, d) => t + d.pages, 0);
-      return { n, pages: np, html: parts[0].html.replace(/<div class="tools">[\s\S]*<\/body>/, `<div class="tools"><button onclick="print()">Print or save as PDF</button> &nbsp; ${np} A4 pages: a page for each skill${opt.key ? ', each followed by its answer key' : ''}.</div>${out}</body>`) };
+      return { n, items: parts.flatMap(d => d.items), pages: np, html: parts[0].html.replace(/<div class="tools">[\s\S]*<\/body>/, `<div class="tools"><button onclick="print()">Print or save as PDF</button> &nbsp; ${np} A4 pages: a page for each skill${opt.key ? ', each followed by its answer key' : ''}.</div>${out}</body>`) };
     }
-    const out = []; let avoid = [], pg = 1, order = null, shape = null, n = 0;
+    const out = [], items = []; let avoid = [], pg = 1, order = null, shape = null, n = 0;
     for (let s = 1; s <= (opt.sets || 1); s++) {
       const B = build(type, picks, Object.assign({}, opt, { order, shape }), s, avoid);
       if (!B) return null;
       // twin sets: set 2 takes the same skill at each place, new numbers
       order = B.used.map(f => f.k || 0); shape = B.shape; avoid = avoid.concat(B.used.map(keyOf)); if (s === 1) n = B.n;
-      B.o.pg = pg++;
+      B.o.pg = pg++; items.push({ code: B.o.code, title: B.o.title, list: B.used, secs: B.secs });
       out.push(sheet(B.o, B.sprint + B.mk(false), false));
       if (opt.key) out.push(sheet(Object.assign({}, B.o, { pg: B.o.pg }), B.sprint.replace(/<i class="ln"><\/i>/g, '<i class="ln"></i>') + B.mk(true), true));
     }
     const pages = out.join('');
-    return { n, pages: out.length, html: `<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Number Fluency practice sheet</title><style>${css(opt.fonts || '')}</style></head><body><div class="tools"><button onclick="print()">Print or save as PDF</button> &nbsp; ${out.length} A4 ${out.length > 1 ? 'pages' : 'page'}${opt.key ? ': each sheet, then its answer key' : ''}.</div>${pages}</body></html>` };
+    return { n, items, pages: out.length, html: `<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Number Fluency practice sheet</title><style>${css(opt.fonts || '')}</style></head><body><div class="tools"><button onclick="print()">Print or save as PDF</button> &nbsp; ${out.length} A4 ${out.length > 1 ? 'pages' : 'page'}${opt.key ? ': each sheet, then its answer key' : ''}.</div>${pages}</body></html>` };
   }
   function open(type, picks, opt) {
     const D = doc(type, picks, opt); if (!D) { if (opt && opt.win) opt.win.close(); return null; }
@@ -415,6 +419,7 @@ body{font-family:Andika,'DejaVu Sans',sans-serif;color:var(--ink);-webkit-print-
 .pg{width:11mm;height:11mm;border-radius:50%;background:var(--blue);color:#fff;font:700 15pt/11mm Lexend;text-align:center;flex:none}
 .head{display:flex;justify-content:space-between;align-items:flex-end;gap:5mm;border-bottom:2.4px solid var(--ink);padding:1.5mm 0 2.5mm}
 .brand{font:700 8.5pt Lexend;letter-spacing:.09em;text-transform:uppercase;color:var(--blue);display:flex;align-items:center;gap:1.6mm}
+.brand .cd{margin-left:3mm;font:700 9pt Lexend;letter-spacing:.02em;text-transform:none;color:var(--ink);border:1.2px dashed var(--blue);border-radius:1.4mm;padding:.4mm 2mm;white-space:nowrap}
 .mark{width:5mm;height:5mm;background:var(--ink);border-radius:1.2mm;display:inline-block;padding:.6mm}
 h1{font:700 19pt/1.15 Lexend;margin:1mm 0 1.6mm;display:flex;align-items:center;gap:3mm;flex-wrap:wrap}
 .keytag{font:700 9pt Lexend;letter-spacing:.09em;text-transform:uppercase;background:var(--red);color:#fff;border-radius:1.3mm;padding:1mm 2.4mm}
