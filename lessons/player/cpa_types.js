@@ -3,7 +3,7 @@
    steps, each with its own picture. A problem no template reads keeps the lines from its Concrete/visual card.
    Look: Tim's approved /mnt/project-files/large/L6/q/steps-make-see-write.png (given numbers in colored boxes: the first
    red, the second blue; moves in gold; the answer is never shaded).
-   Types built: make-10-to-add, number-bonds, times-table-array, count-sequence, shapes-2d, fraction-of-shape, add-sub-one-place, rounding, quick-fact, time-durations, fraction-of-set, count-money, powers-of-10, number-line-position, count-objects, factors-multiples-primes, convert-units, compare-measures, tens-ones, fraction-decimal-percent, compare-multi-digit, place-value-3-4-digit, divide-by-1-digit, perimeter, area-rectangles, decimal-place-value, tell-time, money-calculation, coordinates, add-sub-fractions, read-scales, bar-model-word-problem, missing-angles. */
+   Types built: make-10-to-add, number-bonds, times-table-array, count-sequence, shapes-2d, fraction-of-shape, add-sub-one-place, rounding, quick-fact, time-durations, fraction-of-set, count-money, powers-of-10, number-line-position, count-objects, factors-multiples-primes, convert-units, compare-measures, tens-ones, fraction-decimal-percent, compare-multi-digit, place-value-3-4-digit, divide-by-1-digit, perimeter, area-rectangles, decimal-place-value, tell-time, money-calculation, coordinates, add-sub-fractions, read-scales, bar-model-word-problem, missing-angles, measure-length, shapes-3d, pictogram-tally. */
 (function () {
   'use strict';
   if (window.AwsajCPATypes) return;
@@ -7257,6 +7257,774 @@
     const c = 180 - a - b;
     return maDraw({ segs, secs: [at(P[0], 0, a, `${a}°`, BLUE), at(P[1], 180 - b, b, `${b}°`, BLUE), at(P[2], 180 + a, c, name, RED)], cap: 'the 3 angles: 180°' });
   }
+
+  /* ---------------------------------------------------------------- measure-length: measure an object with a ruler or with cubes or paper clips (K-G3)
+     The card's own picture is read from its SVG: a straight ruler (a row of evenly spaced number labels, the marks under them,
+     maybe small marks between) with 2 red guide lines at the ends of the object; or a row of cubes or paper clips under an
+     object. Kinds: zero (the object starts at 0, count the jumps of 1 unit), not-zero (it starts at another number: count
+     the jumps from there), nearest (the end is between 2 whole marks: look at the halfway point), mm (a cm ruler, the length
+     in mm), cm-mm (the length in cm and mm), mm-labels (a mm ruler labeled in 10s), inch-fraction (half and quarter inches),
+     units (count the cubes or paper clips under the object). The length is never given before the So line.
+     Make it: the object on a real ruler (one end at 0, or at the number on the card), or cubes or paper clips laid end to end.
+     See it: the ruler drawn again with the object, its start ringed, gold jumps from the start to the end.
+     Left out: claims (says, Is it right, True or False), circle, draw, more than one object, arrows, towers and heights,
+     meter sticks, estimates, compare, and anything not read for sure. */
+  const ML_RED = new Set(['#d12f2f', '#d62828', '#c0392b']);
+  const mlNear = (a, b, t) => Math.abs(a - b) <= t;
+  // the card's one picture: {kind: 'ruler', labs, dv, per, unit, s, e} or {kind: 'units', unit, row, a, b, first, n}; null when unsure
+  function mlRead(el) {
+    if (!el || !el.querySelectorAll) return null;
+    const tops = [...el.querySelectorAll('svg')].filter(x => !(x.parentElement && x.parentElement.closest && x.parentElement.closest('svg')) && !(x.closest && x.closest('.answer, .cpa-pill, .ps-layer')));
+    if (tops.length !== 1 || tops[0].querySelector('svg, [transform]')) return null;
+    const S = tops[0], A = (e, k) => +e.getAttribute(k), col = e => String(e.getAttribute('stroke') || '').toLowerCase();
+    const own = sel => [...S.querySelectorAll(sel)].filter(e => !e.closest('defs'));
+    const lines = own('line').map(e => ({ x1: A(e, 'x1'), y1: A(e, 'y1'), x2: A(e, 'x2'), y2: A(e, 'y2'), c: col(e) }));
+    const texts = own('text').map(e => ({ s: e.textContent.trim(), x: A(e, 'x'), y: A(e, 'y') })).filter(t => t.s);
+    const reds = lines.filter(l => ML_RED.has(l.c) && mlNear(l.x1, l.x2, .3) && Math.abs(l.y2 - l.y1) > 8).map(l => ({ x: l.x1, lo: Math.max(l.y1, l.y2) })).sort((a, b) => a.x - b.x);
+    if (lines.some(l => isNaN(l.x1 + l.x2 + l.y1 + l.y2)) || texts.some(t => isNaN(t.x + t.y))) return null;
+    // a ruler: one row of number labels, evenly spaced, going up in equal steps
+    const labs = texts.map(t => { const m = /^(\d+)(?:\s*(cm|mm|m|in))?$/.exec(t.s); return m ? Object.assign({}, t, { v: +m[1], u: m[2] || '' }) : null; }).filter(Boolean);
+    const rows = []; labs.forEach(l => { const r = rows.find(r => mlNear(r[0].y, l.y, 1)); if (r) r.push(l); else rows.push([l]); });
+    const big = rows.filter(r => r.length >= 3);
+    if (big.length > 1) return null;
+    if (big.length === 1) {
+      const row = big[0].sort((a, b) => a.x - b.x), dx = row[1].x - row[0].x, dv = row[1].v - row[0].v;
+      if (!(dx > 5) || !(dv > 0) || row.some((l, i) => i && (!mlNear(l.x - row[i - 1].x, dx, .6) || l.v - row[i - 1].v !== dv))) return null;
+      const us = new Set(row.map(l => l.u)); if (us.size > 1) return null;
+      const unitT = texts.filter(t => /^(cm|mm|m|in|inch|inches)$/.test(t.s)).map(t => t.s === 'inch' || t.s === 'inches' ? 'in' : t.s);
+      if (texts.some(t => !row.some(l => l.s === t.s && l.x === t.x && l.y === t.y) && !/^(cm|mm|m|in|inch|inches)$/.test(t.s))) return null;   // other words or numbers: letters for 2 objects, a write box
+      let unit = [...us][0]; if (new Set(unitT).size > 1 || unit && unitT.length && unitT[0] !== unit) return null; unit = unit || unitT[0] || '';
+      const dark = lines.filter(l => (l.c === '#222' || l.c === '#000' || l.c === 'black') && mlNear(l.x1, l.x2, .3));
+      if (!dark.length) return null;
+      const top = Math.min(...dark.map(l => Math.min(l.y1, l.y2))), ticks = dark.filter(l => mlNear(Math.min(l.y1, l.y2), top, 1)).map(l => l.x1);
+      const X0 = row[0].x, XN = row[row.length - 1].x, P = [...new Set(ticks.map(x => Math.round(x * 10) / 10))].sort((a, b) => a - b);
+      if (row.some(l => !P.some(x => mlNear(x, l.x, .8)))) return null;   // a mark under every label
+      const dmin = Math.min(...P.slice(1).map((x, i) => x - P[i])), per = Math.round(dx / dmin);
+      if (![1, 2, 4, 10].includes(per) || !mlNear(dx / dmin, per, .05) || P.some(x => { const k = (x - X0) / dmin; return Math.abs(k - Math.round(k)) > .08; })) return null;
+      if (P[0] < X0 - 1 || P[P.length - 1] > XN + 1 || P.length !== Math.round((XN - X0) / dmin) + 1) return null;   // every small mark there, none past the ends
+      if (reds.length !== 2 || reds.some(r => r.x < X0 - 1 || r.x > XN + 1 || r.lo < top - 4) || reds[1].x - reds[0].x < dmin) return null;
+      const val = x => row[0].v + (x - X0) / dx * dv;
+      return { kind: 'ruler', labs: row.map(l => l.v), dv, per, unit, s: val(reds[0].x), e: val(reds[1].x) };
+    }
+    // cubes or paper clips: one row of equal pieces, end to end, under the object
+    if (labs.length) return null;
+    if (texts.some(t => !/^(It is|cubes?|cubes long\.?|paper clips long\.?)$/.test(t.s))) return null;
+    const rects = own('rect').map(e => ({ x: A(e, 'x'), y: A(e, 'y'), w: A(e, 'width'), h: A(e, 'height'), rx: A(e, 'rx') || 0, f: String(e.getAttribute('fill') || '').toLowerCase() }));
+    const groups = []; rects.forEach(r => { if (!(r.w > 8 && r.h > 8)) return; const g = groups.find(g => mlNear(g[0].y, r.y, .5) && mlNear(g[0].w, r.w, .5) && mlNear(g[0].h, r.h, .5)); if (g) g.push(r); else groups.push([r]); });
+    const cube = g => mlNear(g[0].w, g[0].h, 1) && g[0].rx < 2 && g[0].f !== 'white', clip = g => g[0].w > 2.5 * g[0].h && mlNear(g[0].rx, g[0].h / 2, .6) && g[0].f === 'none';
+    let cand = groups.filter(g => g.length >= 2 && (cube(g) || clip(g))).map(g => g.sort((a, b) => a.x - b.x)).filter(g => {
+      const p = g[1].x - g[0].x; return g.every((r, i) => !i || mlNear(r.x - g[i - 1].x, p, .6)) && p - g[0].w > -.6 && p - g[0].w < 8; });
+    cand = cand.filter(g => !cand.some(o => o !== g && o.length === g.length && o[0].w > g[0].w && g.every((r, i) => r.x > o[i].x && r.x + r.w < o[i].x + o[i].w)));   // the inner loop of a paper clip
+    if (cand.length !== 1) return null;
+    const row = cand[0], ry = row[0].y, isClip = clip(row);
+    let a, b, noObj = false;
+    if (reds.length === 2) { a = reds[0].x; b = reds[1].x; }
+    else if (reds.length) return null;
+    else {
+      const ex = []; rects.filter(r => !row.includes(r) && r.y + r.h <= ry + .5 && r.f !== 'white').forEach(r => ex.push(r.x, r.x + r.w));
+      own('polygon').forEach(p => { const v = String(p.getAttribute('points') || '').trim().split(/[\s,]+/).map(Number); for (let i = 0; i + 1 < v.length; i += 2) if (v[i + 1] <= ry + .5) ex.push(v[i]); else return; });
+      if (own('path, circle, ellipse').some(e => e.tagName.toLowerCase() !== 'circle' || +e.getAttribute('cy') < ry)) return null;
+      if (!ex.length) { a = row[0].x; b = row[row.length - 1].x + row[0].w; noObj = true; }   // a cube train alone
+      else { a = Math.min(...ex); b = Math.max(...ex); }
+    }
+    if (isNaN(a + b) || !(b > a)) return null;
+    const ins = row.filter(r => r.x >= a - 3 && r.x + r.w <= b + 4);
+    if (!ins.length || !mlNear(ins[0].x, a, 3) || !mlNear(ins[ins.length - 1].x + ins[ins.length - 1].w, b, 4)) return null;   // the ends line up with the pieces
+    return { kind: 'units', unit: isClip ? 'paper clip' : 'cube', row, a, b, first: row.indexOf(ins[0]), n: ins.length, noObj };
+  }
+  // a fraction of an inch: 2.25 -> '2 1/4'
+  const mlF = v => { const w = Math.floor(v + 1e-9), q = Math.round((v - w) * 4); return q === 0 ? String(w) : `${w ? w + ' ' : ''}${q === 2 ? '1/2' : q + '/4'}`; };
+  // the ruler drawn again: labels, marks, the object (o.obj false: none), o.ring: values to circle, o.jumps [a, b, step] (gold jumps), o.half: a dashed mark
+  function mlPic(R, o) {
+    o = o || {}; const zm = o.zoom, lo = zm ? Math.max(R.labs[0], zm[0]) : R.labs[0], hi = zm ? Math.min(R.labs[R.labs.length - 1], zm[1]) : R.labs[R.labs.length - 1];
+    const k = Math.min(zm ? 160 : 110, 600 / (hi - lo)), X = v => 30 + (v - lo) * k, W = X(hi) + 74, fine = R.dv / R.per, labs = R.labs.filter(v => v >= lo - 1e-9 && v <= hi + 1e-9);
+    const yr = 112, ring = o.ring || [];
+    let s = defs + `<rect x="${X(lo) - 14}" y="${yr}" width="${X(hi) - X(lo) + 40}" height="62" rx="4" fill="#fdf3c4" stroke="${INK}" stroke-width="2"/>`;
+    const n = Math.round((hi - lo) / fine), i0 = Math.round((lo - R.labs[0]) / fine);
+    for (let i = 0; i <= n; i++) { const v = lo + i * fine, lab = (i + i0) % R.per === 0, mid = !lab && R.per % 2 === 0 && (i + i0) % (R.per / 2) === 0;
+      s += `<line x1="${X(v).toFixed(1)}" x2="${X(v).toFixed(1)}" y1="${yr}" y2="${yr + (lab ? 24 : mid ? 17 : 11)}" stroke="${INK}" stroke-width="${lab ? 2.4 : 1.4}"/>`; }
+    labs.forEach(v => { const t = String(v), x = X(v);
+      if (ring.some(r => mlNear(r, v, 1e-6))) s += `<circle cx="${x}" cy="${yr + 42}" r="${t.length > 2 ? 22 : 17}" fill="#FFE08A" stroke="${GOLD}" stroke-width="3"/>`;
+      s += txt(x, yr + 43, t, { size: t.length > 2 || k < 30 ? 17 : 21 }); });
+    ring.filter(r => !labs.some(v => mlNear(r, v, 1e-6))).forEach(r => { s += `<circle cx="${X(r)}" cy="${yr + 6}" r="7" fill="#FFE08A" stroke="${GOLD}" stroke-width="3"/>`; });
+    if (R.unit) s += txt(X(hi) + 48, yr + 43, R.unit, { size: 18, fill: '#555' });
+    const xs = R.s < lo ? X(lo) - 14 : X(R.s), xe = R.e > hi ? X(hi) + 26 : X(R.e);
+    if (o.obj !== false) s += `<rect x="${xs}" y="26" width="${xe - xs}" height="26" rx="6" fill="#F6C945" stroke="${INK}" stroke-width="2"/>`
+      + [R.s, R.e].filter(v => v >= lo - 1e-9 && v <= hi + 1e-9).map(v => `<line x1="${X(v)}" x2="${X(v)}" y1="39" y2="${yr}" stroke="${RED}" stroke-width="2" stroke-dasharray="5 4"/>`).join('');
+    if (o.half != null) s += `<line x1="${X(o.half)}" x2="${X(o.half)}" y1="${yr - 40}" y2="${yr + 26}" stroke="${GOLD}" stroke-width="3.5" stroke-dasharray="6 4"/>` + txt(X(o.half), yr - 50, 'halfway', { size: 15, fill: GOLD });
+    if (o.jumps) { const [a, b, st] = o.jumps; for (let v = a; v < b - 1e-9; v += st) { const e = Math.min(b, v + st), xa = X(v), xb = X(e), hgt = Math.min(30, (xb - xa) * .8 + 4);
+      s += `<path d="M${(xa + 1.5).toFixed(1)} ${yr - 2}Q${((xa + xb) / 2).toFixed(1)} ${(yr - 2 - hgt).toFixed(1)} ${(xb - 1.5).toFixed(1)} ${yr - 2}" fill="none" stroke="${GOLD}" stroke-width="3" marker-end="url(#cpaAh)"/>`; } }
+    return svg(Math.round(W), yr + 74, s);
+  }
+  // cubes or paper clips drawn again under the object: o.ring: the first piece under the object in gold; o.jumps: a gold jump over each piece under it
+  function mlUnits(U, o) {
+    o = o || {}; const N = U.row.length, g = Math.min(56, 560 / N), x0 = 24, X = i => x0 + i * g, a = X(U.first), b = X(U.first + U.n);
+    let s = defs + `<rect x="${a}" y="16" width="${b - a}" height="30" rx="6" fill="#F6C945" stroke="${INK}" stroke-width="2"/>`
+      + [a, b].map(x => `<line x1="${x}" x2="${x}" y1="31" y2="${U.unit === 'cube' ? 96 : 104}" stroke="${RED}" stroke-width="2" stroke-dasharray="5 4"/>`).join('');
+    U.row.forEach((r, i) => { const inn = i >= U.first && i < U.first + U.n, rg = o.ring && i === U.first, x = X(i);
+      if (U.unit === 'cube') s += `<rect x="${x}" y="96" width="${g}" height="${g}" fill="${inn ? '#7cc16b' : '#ececec'}" stroke="${rg ? GOLD : INK}" stroke-width="${rg ? 4 : 1.8}"/>`;
+      else s += `<rect x="${x + 2}" y="${104}" width="${g - 4}" height="${g * .26}" rx="${g * .13}" fill="none" stroke="${rg ? GOLD : '#6b7480'}" stroke-width="${rg ? 4.5 : 3.5}"/><rect x="${x + 9}" y="${104 + g * .07}" width="${g - 18}" height="${g * .12}" rx="${g * .06}" fill="none" stroke="#6b7480" stroke-width="2.5"/>`; });
+    if (o.jumps) for (let i = 0; i < U.n; i++) { const xa = X(U.first + i), xb = xa + g; s += `<path d="M${xa + 3} 90Q${xa + g / 2} ${90 - Math.min(26, g * .5)} ${xb - 3} 90" fill="none" stroke="${GOLD}" stroke-width="3" marker-end="url(#cpaAh)"/>`; }
+    return svg(Math.round(X(N) + 24), U.unit === 'cube' ? 96 + g + 12 : 104 + g * .26 + 16, s);
+  }
+  T.push({ id: 'measure-length', match(t, ctx) {
+    ctx = ctx || {};
+    const G = String(ctx.grade || (window.LESSON || {}).grade || '').toUpperCase(), quick = ctx.mode === 'quick';
+    if (!/^(K|G[1-5])$/.test(G) || !ctx.el) return null;
+    let w = cmdWords(ctx.el) || t;
+    w = w.replace(/^[^\w★]*(\d{1,2}\.\s+)?★*\s*/, '').replace(/\s+([.,?:])/g, '$1').replace(/\s+/g, ' ').trim();
+    if (/says|True|False|Circle|\bYes\b|\bNo\b|right\?|Draw|each|both|\bA\b|\bB\b|arrows?|longer|shorter|Explain|estimate|[Ww]hy|different|tall|height|1\/2|Which|compare|order/.test(w)) return null;
+    const NM = String.raw`([a-z]+(?: [a-z]+)?)`, UNIT = String.raw`(?:cm|mm|m|inches|in|cubes|paper clips)`;
+    const NEAR = String.raw`(?: to the nearest (half inch|quarter inch|inch|centimeter|cm|meter))?`;
+    let name = null, near = null, inMM = false, cubesQ = false, notZero = false, startAt = null, between = false;
+    const ok = [
+      [String.raw`(?:Find|Measure) the length of the ${NM}(?: in (millimeters))?${NEAR}\.`, m => { name = m[1]; inMM = !!m[2]; near = m[3] || null; }],
+      [String.raw`Measure the ${NM}${NEAR}\.`, m => { name = m[1]; near = m[2] || null; }],
+      [String.raw`How long is (?:the ${NM}|it)${NEAR}\?`, m => { name = m[1] || name; near = m[2] || near; }],
+      [String.raw`How many (cubes|paper clips) long is (?:the ${NM}|it)\?`, m => { cubesQ = m[1]; name = m[2] || name; }],
+      [String.raw`Count the (cubes|paper clips)\.`, m => { cubesQ = m[1]; }],
+      [String.raw`Now measure the same ${NM} with paper clips\.`, m => { name = m[1]; cubesQ = 'paper clips'; }],
+      [String.raw`Count the (?:inches|centimeters)\.`, () => {}],
+      [String.raw`The ${NM} does not start at (?:0|the first cube)\.`, m => { name = m[1]; notZero = true; }],
+      [String.raw`The ${NM} starts at (\d+)\.`, m => { name = m[1]; notZero = true; startAt = +m[2]; }],
+      [String.raw`The end is between 2 marks\.`, () => { between = true; }],
+      [String.raw`Find its length${NEAR}\.`, m => { near = m[1] || near; }],
+      [String.raw`(?:The ${NM}|It) is (?:about )?${UNIT}(?: long)?\.`, () => {}]];
+    let rest = w;
+    for (const [r, f] of ok) rest = rest.replace(new RegExp(r, 'g'), (...m) => { f(m); return ' '; });
+    if (rest === w || !/^[\s.]*(?:(?:about|and|cm|mm|m|inches|in|cubes|paper clips)[\s.]*)*$/.test(rest)) return null;
+    const wantCMM = /\bcm and mm\b/.test(rest), wantMM = inMM || /^\s*mm[\s.]*$/.test(rest), tU = (/\b(cm|mm|m|inches|in)\b/.exec(rest.replace(/cm and mm/, '')) || [])[1];
+    const M = mlRead(ctx.el); if (!M) return null;
+    if (name === 'same') return null;
+    const nm = name ? `the ${name}` : 'the object', Nm = nm.charAt(0).toUpperCase() + nm.slice(1);
+    let kind, make, see, qk;
+    if (M.kind === 'units') {
+      if (!cubesQ && !/cubes|paper clips/.test(rest)) return null;
+      const one = M.unit, many = one + 's';
+      if ((cubesQ || (/cubes|paper clips/.exec(rest) || [])[0]) !== many || near || between || startAt != null || inMM || wantCMM) return null;
+      if (M.noObj && name !== 'cube train') return null;
+      if (notZero !== (M.first > 0) || !name && M.first === 0 && !/cube train/.test(w) && !/\bit\b/.test(w)) return null;
+      kind = 'units';
+      const pic = o => () => mlUnits(M, o);
+      make = [{ text: `Put ${many} in a line along ${nm}. Start at one end. Leave no gaps.`, pic: pic({}) }, { text: `Touch each ${one} under ${nm} and count.` }];
+      const s1 = M.first ? { text: `${Nm} does not start at the first ${one}. Find the ${one} under the start of ${nm}.`, pic: pic({ ring: true }) }
+        : { text: `The ${many} start at one end of ${nm}. There are no gaps.`, pic: pic({ ring: true }) };
+      const s2 = { text: `Count ${M.first ? 'only ' : ''}the ${many} under ${nm}, from one end to the other. Touch each one once.`, pic: pic({ jumps: true }) };
+      see = [s1, s2, { text: `So write how many ${many} long it is.` }];
+      qk = [{ text: `${M.first ? `${Nm} does not start at the first ${one}. ` : ''}Count the ${many} under ${nm}, from one end to the other.`, pic: pic({ jumps: true }) }];
+    } else {
+      if (cubesQ || /cubes|paper clips/.test(rest)) return null;
+      const R = M, s = R.s, e = R.e, fine = R.dv / R.per, onG = (v, st) => Math.abs(v / st - Math.round(v / st)) < .06;
+      const unit = R.unit || (tU === 'inches' ? 'in' : tU) || ''; if (!unit) return null;
+      if (tU && (tU === 'inches' ? 'in' : tU) !== unit && !(tU === 'mm' && unit === 'cm')) return null;
+      if (wantMM && unit !== 'cm' && unit !== 'mm' || wantCMM && unit !== 'cm') return null;
+      if (near && !{ 'half inch': 'in', 'quarter inch': 'in', inch: 'in', centimeter: 'cm', cm: 'cm', meter: 'm' }[near].includes(unit)) return null;
+      const U1 = unit === 'in' ? 'inch' : unit;
+      if (!onG(s, R.dv === 1 ? 1 : R.dv) || !(e > s) || startAt != null && Math.abs(startAt - s) > 1e-6 || notZero !== (s > 0)) return null;
+      const pic = o => () => mlPic(R, o), start = s === 0 ? `One end of ${nm} is lined up with 0.` : `${Nm} does not start at 0. It starts at ${s}.`;
+      const mkLine = s === 0 ? `Put a ruler along ${nm}. Line up 0 with one end.` : `Put a ruler along ${nm}. Look: one end is at ${s}, not at 0.`;
+      const nearWhole = near && !/half|quarter/.test(near) || between;
+      if (R.dv !== 1 && !(unit === 'mm' && R.dv === 10 && R.per === 10)) return null;
+      if (nearWhole) {
+        if (R.dv !== 1 || onG(e, 1) || onG(e - .5, 1) || wantMM || wantCMM) return null;
+        kind = 'nearest'; const a = Math.floor(e), b = a + 1;
+        make = [{ text: mkLine, pic: pic({}) }, { text: `Look at the other end. Find the 2 whole numbers it is between.` }];
+        see = [{ text: `${start} The other end is between ${a} and ${b}.`, pic: pic({ ring: s ? [s, a, b] : [a, b] }) },
+          { text: `The halfway mark is ${a} and a half. Before it, the end is nearer to ${a}. Past it, the end is nearer to ${b}.`, pic: pic({ ring: [a, b], half: a + .5 }) }];
+        if (s) see.push({ text: `${Nm} starts at ${s}, not 0. Take ${s} away from the nearer number.` });
+        see.push({ text: `So write the length to the nearest ${unit === 'in' ? 'inch' : unit === 'cm' ? 'centimeter' : 'meter'}.` });
+        qk = [{ text: `The end is between ${a} and ${b}. Is it before or past the halfway mark?${s ? ` Then take away ${s}.` : ''}`, pic: pic({ ring: [a, b], half: a + .5 }) }];
+      } else if (unit === 'mm') {   // a mm ruler labeled 0, 10, 20 ...
+        if (s !== 0 || !onG(e, 1) || wantCMM || tU && tU !== 'mm') return null;
+        kind = 'mm-labels'; const k0 = Math.floor(e / 10 + 1e-9) * 10, r = Math.round(e - k0);
+        make = [{ text: mkLine, pic: pic({}) }, { text: 'Find the labeled mark just before the other end. Touch each small mark after it, up to the end, and count.' }];
+        see = [{ text: `The labels go up in 10s. Between 2 labels there are 10 small steps. Each step is 1 mm.`, pic: pic({ ring: [0, 10], jumps: [0, 10, 1], obj: false, zoom: [0, 20] }) },
+          r ? { text: `${start} The last labeled mark before the other end is ${k0} mm.`, pic: pic({ ring: [k0] }) } : { text: `${start} The other end is right on a labeled mark. Read the label.`, pic: pic({}) }];
+        if (r) see.push({ text: `Count on the small marks from ${k0} mm to the end, 1 mm each.`, pic: pic({ ring: [k0], jumps: [k0, e, 1], zoom: [k0 - 10, k0 + 20] }) });
+        see.push({ text: 'So write the length.' });
+        qk = [{ text: r ? `Start at ${k0} mm, the last labeled mark before the end. Count on the small marks, 1 mm each.` : 'The end is right on a labeled mark. Read the label.', pic: pic(r ? { ring: [k0], jumps: [k0, e, 1], zoom: [k0 - 10, k0 + 20] } : {}) }];
+      } else if (wantMM || wantCMM) {   // a cm ruler with mm marks
+        if (R.per !== 10 || s !== 0 || !onG(e, .1) || tU && tU !== 'mm' && !wantCMM) return null;
+        const ec = Math.floor(e + 1e-9), r = Math.round((e - ec) * 10);
+        if (wantCMM && (!r || !ec)) return null;
+        kind = wantCMM ? 'cm-mm' : 'mm';
+        make = [{ text: mkLine, pic: pic({}) }, { text: 'Count the cm first. Then count the small marks after the last cm. Each small mark is 1 mm.' }];
+        see = [{ text: wantCMM ? 'Each cm has 10 small steps. Each step is 1 mm.' : 'Each cm has 10 small steps. Each step is 1 mm, and 1 cm = 10 mm.', pic: pic({ ring: [0, 1], jumps: [0, 1, .1], obj: false, zoom: [0, 2] }) }];
+        if (!r) see.push({ text: `${start} The other end is right on a cm mark. Jump 10 mm for each cm, from 0 to the end.`, pic: pic({ jumps: [0, e, 1] }) });
+        else see.push({ text: `${start} The last cm mark before the other end is ${ec} cm.${wantMM && ec ? ` ${ec} cm = ${ec * 10} mm.` : ''}`, pic: pic({ ring: [ec] }) },
+          { text: `Count the small marks from ${ec} cm to the end, 1 mm each.`, pic: pic({ ring: [ec], jumps: [ec, e, .1], zoom: [ec - 1, ec + 2] }) });
+        see.push({ text: wantCMM ? 'So write the cm and the mm.' : r && ec ? 'So add the mm and write the length in mm.' : 'So write the length in mm.' });
+        qk = [{ text: r ? `Find the last cm mark before the end. Then count the small marks after it, 1 mm each.` : 'Jump 10 mm for each cm, from 0 to the end.', pic: pic(r ? { ring: [ec], jumps: [ec, e, .1], zoom: [ec - 1, ec + 2] } : { jumps: [0, e, 1] }) }];
+      } else if (!onG(e, 1) || !onG(s, 1)) {   // half and quarter inches
+        if (unit !== 'in' || R.per === 10 || near === 'inch') return null;
+        const half = near === 'half inch' || R.per === 2, st = half ? .5 : .25, pp = half ? 2 : 4;
+        if (!onG(e, st) || !onG(s, 1) || R.per % pp) return null;
+        kind = 'inch-fraction'; const ew = Math.floor(e + 1e-9);
+        make = [{ text: mkLine, pic: pic({}) }, { text: `Count the whole inches. Then count the small ${half ? 'half' : 'quarter'} inch steps after the last whole inch.` }];
+        see = [{ text: `Each inch has ${pp} equal parts. Each small step is 1/${pp} inch.`, pic: pic({ ring: [s, s + 1], jumps: [s, s + 1, st], obj: false, zoom: [s, s + 2] }) },
+          { text: s ? `${start} Jump 1 inch at a time from ${s} to ${ew}, the last whole inch before the other end.` : `${start} The last whole inch before the other end is ${ew}.`, pic: pic(s ? { ring: [s, ew], jumps: [s, ew, 1] } : { ring: [ew] }) },
+          { text: `Count on the small steps from ${ew} to the end, 1/${pp} inch each.`, pic: pic({ ring: [ew], jumps: [ew, e, st], zoom: [ew - 1, ew + 2] }) },
+          { text: s ? 'So write how long it is from the start to the end, as a mixed number.' : 'So write the length as a mixed number.' }];
+        qk = [{ text: `Each small step is 1/${pp} inch. ${s ? `Start at ${s}. ` : ''}Count the whole inches, then the small steps to the end.`, pic: pic({ ring: [ew], jumps: [ew, e, st], zoom: [ew - 1, ew + 2] }) }];
+      } else {   // whole units
+        if (R.dv !== 1 || tU === 'mm') return null;
+        kind = s ? 'not-zero' : 'zero';
+        make = [{ text: mkLine, pic: pic({}) }, { text: `Put a finger on ${s}. Jump along the ruler 1 ${U1} at a time to the other end, and count.` }];
+        see = [{ text: start, pic: pic({ ring: [s] }) },
+          { text: `Jump 1 ${U1} at a time from ${s} to the other end of ${nm}. Count the jumps.${s ? ` Do not start from 0. You can also take ${s} away from the number at the other end.` : ''}`, pic: pic({ ring: [s], jumps: [s, e, 1] }) },
+          { text: 'So write the length.' }];
+        qk = [{ text: `${s ? `${Nm} starts at ${s}, not 0. ` : `${Nm} starts at 0. `}Jump 1 ${U1} at a time to the other end, and count.`, pic: pic({ ring: [s], jumps: [s, e, 1] }) }];
+      }
+    }
+    if (!see || see.some(x => /undefined|NaN/.test(x.text)) || make.some(x => /undefined|NaN/.test(x.text))) return null;
+    if (quick) return { type: 'measure-length', kind, make: [], see: qk };
+    return { type: 'measure-length', kind, make, see };
+  } });
+
+  /* ---------------------------------------------------------------- shapes-3d: faces, edges and vertices of a named 3D shape (G1-G5)
+     The words name the solid: "How many edges does a cuboid have?", "Count the vertices of a triangular prism.",
+     "Count the faces, edges and vertices of the square-based pyramid.", "A rectangular prism has faces, edges and
+     vertices.", "How many straws and clay balls make a square-based pyramid?", "Look at the sphere. How many edges? How
+     many vertices?", "Count the flat faces of the cylinder.", "What shape is each face of a cube?", "How many squares are
+     in the net of a cube?", the rectangles and triangles in the net of a triangular prism. Solids: cube, cuboid
+     (rectangular prism), triangular prism, square-based and triangle-based pyramid, cylinder (flat faces, edges), sphere
+     (edges, vertices). A bare "pyramid", a cone, the card's picture alone, claims, choices, circle, sort, order, match
+     and stories are left out.
+     Make it: a real solid with a sticker on each face; the solid built from straws (edges) and clay balls (vertices).
+     See it: the solid drawn (oblique, hidden parts dashed) with its faces shaded, edges and vertices marked; then one
+     picture per group to count (the top and the bottom, then around the sides; the front triangle, the back triangle,
+     then the edges that join them; the base, then up to the top), each group in its own color. No step says a count or
+     the name of a face's shape; the last step says what to write. */
+  const S3_COL = [RED, BLUE, '#2E7D32'], S3_CN = ['red', 'blue', 'green'], S3_TINT = ['#F4A9A9', '#9EC2EE', '#A3D3AB'];
+  const S3_A = 0.42, S3_B = 0.3;   // oblique: depth z goes up and to the right
+  const s3Box = (w, h, d) => ({ v: [[0, 0, 0], [w, 0, 0], [w, h, 0], [0, h, 0], [0, 0, d], [w, 0, d], [w, h, d], [0, h, d]],
+    f: [[0, 1, 2, 3], [4, 5, 6, 7], [0, 1, 5, 4], [3, 2, 6, 7], [0, 3, 7, 4], [1, 2, 6, 5]],
+    fg: (n) => Math.abs(n[1]) > .5 ? 0 : 1, eg: (p, q) => p[1] > 0 && q[1] > 0 ? 0 : p[1] === 0 && q[1] === 0 ? 1 : 2, vg: p => p[1] > 0 ? 0 : 1,
+    F: ['the top and the bottom', 'the faces around the sides'], E: ['the edges around the top', 'the edges around the bottom', 'the edges that go up the sides'],
+    V: ['the vertices on the top', 'the vertices on the bottom'] });
+  const S3 = {
+    cube: s3Box(1, 1, 1), cuboid: s3Box(1.7, 1, 1),
+    tprism: { v: [[0, 0, 0], [1.3, 0, 0], [.65, 1.05, 0], [0, 0, 1.9], [1.3, 0, 1.9], [.65, 1.05, 1.9]], f: [[0, 1, 2], [3, 4, 5], [0, 1, 4, 3], [1, 2, 5, 4], [2, 0, 3, 5]],
+      fg: n => Math.abs(n[2]) > .5 ? 0 : 1, eg: (p, q) => p[2] === 0 && q[2] === 0 ? 0 : p[2] > 0 && q[2] > 0 ? 1 : 2, vg: p => p[2] === 0 ? 0 : 1,
+      F: ['the triangle faces at the ends', 'the rectangle faces around the sides'], E: ['the edges of the front triangle', 'the edges of the back triangle', 'the edges that join the 2 triangles'],
+      V: ['the vertices of the front triangle', 'the vertices of the back triangle'] },
+    spyr: { v: [[0, 0, 0], [1.4, 0, 0], [1.4, 0, 1.4], [0, 0, 1.4], [.7, 1.35, .7]], f: [[0, 1, 2, 3], [0, 1, 4], [1, 2, 4], [2, 3, 4], [3, 0, 4]],
+      fg: n => n[1] < -.5 ? 0 : 1, eg: (p, q) => p[1] === 0 && q[1] === 0 ? 0 : 1, vg: p => p[1] === 0 ? 0 : 1,
+      F: ['the square face on the bottom', 'the triangle faces around the sides'], E: ['the edges around the bottom', 'the edges that go up to the top'], V: ['the vertices around the bottom', 'the vertex at the top'] },
+    tpyr: { v: [[0, 0, 0], [1.6, 0, 0], [.5, 0, 1.3], [.7, 1.35, .43]], f: [[0, 1, 2], [0, 1, 3], [1, 2, 3], [2, 0, 3]],
+      fg: n => n[1] < -.5 ? 0 : 1, eg: (p, q) => p[1] === 0 && q[1] === 0 ? 0 : 1, vg: p => p[1] === 0 ? 0 : 1,
+      F: ['the face on the bottom', 'the faces that go up to the top'], E: ['the edges around the bottom', 'the edges that go up to the top'], V: ['the vertices around the bottom', 'the vertex at the top'] },
+    cylinder: { curved: true, F: ['the flat face on the top', 'the flat face on the bottom'], E: ['the curved edge around the top', 'the curved edge around the bottom'] },
+    sphere: { curved: true } };
+  const s3Sub = (p, q) => [p[0] - q[0], p[1] - q[1], p[2] - q[2]], s3X = (a, b) => [a[1] * b[2] - a[2] * b[1], a[2] * b[0] - a[0] * b[2], a[0] * b[1] - a[1] * b[0]];
+  // the solid drawn; hl = {a: 'F'|'E'|'V', g: group index or -1 for every group in its color}; straws: the straws and clay model
+  function s3Draw(id, hl, opt) {
+    hl = hl || {}; opt = opt || {};
+    const S = S3[id]; if (!S) return '';
+    if (S.curved) return s3Curved(id, hl);
+    const sc = 120, P = v => [sc * (v[0] + S3_A * v[2]), -sc * (v[1] + S3_B * v[2])], pts = S.v.map(P);
+    const xs = pts.map(p => p[0]), ys = pts.map(p => p[1]), x0 = Math.min(...xs) - 30, y0 = Math.min(...ys) - 30, W = Math.max(...xs) - x0 + 30, H = Math.max(...ys) - y0 + 30;
+    const X = p => (p[0] - x0).toFixed(1), Y = p => (p[1] - y0).toFixed(1);
+    const cen = [0, 1, 2].map(k => S.v.reduce((a, v) => a + v[k], 0) / S.v.length);
+    let faceI = 0;
+    const faces = S.f.map(ix => { let n = s3X(s3Sub(S.v[ix[1]], S.v[ix[0]]), s3Sub(S.v[ix[2]], S.v[ix[0]]));
+      const c = [0, 1, 2].map(k => ix.reduce((a, i) => a + S.v[i][k], 0) / ix.length), L = Math.hypot(...n); n = n.map(x => x / L);
+      if (n[0] * (c[0] - cen[0]) + n[1] * (c[1] - cen[1]) + n[2] * (c[2] - cen[2]) < 0) n = n.map(x => -x);
+      return { i: faceI++, ix, n, vis: n[0] * S3_A + n[1] * S3_B - n[2] > 1e-6, g: S.fg(n) }; });
+    const edges = []; faces.forEach(F => F.ix.forEach((a, k) => { const b = F.ix[(k + 1) % F.ix.length], key = Math.min(a, b) + '-' + Math.max(a, b);
+      let e = edges.find(x => x.key === key); if (!e) edges.push(e = { key, a, b, vis: false, g: S.eg(S.v[a], S.v[b]) }); if (F.vis) e.vis = true; }));
+    const vvis = S.v.map((_, i) => faces.some(F => F.vis && F.ix.includes(i)));
+    const on = (a, g, fi) => hl.a === a && (hl.fi != null ? fi === hl.fi : hl.g === -1 || hl.g === g);
+    const poly = (F, fill, extra) => `<polygon points="${F.ix.map(i => X(pts[i]) + ',' + Y(pts[i])).join(' ')}" fill="${fill}" ${extra || ''}/>`;
+    let s = '';
+    if (!opt.straws) {
+      faces.filter(F => F.vis).forEach(F => { const lt = .55 + .45 * Math.max(0, F.n[1] * .8 - F.n[0] * .3 - F.n[2] * .4);
+        const base = `rgb(${Math.round(196 + 40 * lt)},${Math.round(214 + 30 * lt)},${Math.round(236 + 16 * lt)})`;
+        s += poly(F, on('F', F.g, F.i) ? S3_TINT[hl.fi != null ? 0 : F.g] : base); });
+      faces.filter(F => !F.vis && on('F', F.g, F.i)).forEach(F => { s += poly(F, S3_TINT[F.g], `fill-opacity=".3" stroke="${S3_COL[F.g]}" stroke-width="3" stroke-dasharray="8 6"`); });
+    }
+    const eLine = (e, col, wd, dash) => `<line x1="${X(pts[e.a])}" y1="${Y(pts[e.a])}" x2="${X(pts[e.b])}" y2="${Y(pts[e.b])}" stroke="${col}" stroke-width="${wd}" stroke-linecap="round"${dash ? ' stroke-dasharray="7 7"' : ''}/>`;
+    edges.filter(e => !e.vis).forEach(e => { s += opt.straws ? eLine(e, '#C9A227', 7, false) : eLine(e, on('E', e.g) ? S3_COL[e.g] : '#556', on('E', e.g) ? 6 : 2.6, true); });
+    edges.filter(e => e.vis).forEach(e => { s += opt.straws ? eLine(e, '#E0B93A', 8, false) : eLine(e, on('E', e.g) ? S3_COL[e.g] : INK, on('E', e.g) ? 7 : 3.4, false); });
+    S.v.forEach((v, i) => { const p = pts[i], g = S.vg(v), h = on('V', g), vis = vvis[i];
+      if (opt.straws) s += `<circle cx="${X(p)}" cy="${Y(p)}" r="12" fill="#EF6C00" stroke="#8A3D00" stroke-width="2"/>`;
+      else if (h) s += `<circle cx="${X(p)}" cy="${Y(p)}" r="${vis ? 11 : 10}" fill="${vis ? S3_COL[g] : '#fff'}" stroke="${S3_COL[g]}" stroke-width="3.5"/>`;
+      else s += `<circle cx="${X(p)}" cy="${Y(p)}" r="${vis ? 5.5 : 4.5}" fill="${vis ? INK : '#fff'}" stroke="${INK}" stroke-width="2"/>`; });
+    const note = opt.straws ? 'straws are edges, clay balls are vertices' : 'dashed lines: the back, hidden';
+    s += txt(W / 2, H + 14, note, { size: 19, w: 500, fill: '#5F6B7A' });
+    const FW = Math.max(W, note.length * 10 + 20);
+    return svg(FW, H + 34, `<g transform="translate(${((FW - W) / 2).toFixed(1)},0)">${s}</g>`);
+  }
+  function s3Curved(id, hl) {
+    const on = (a, g) => hl.a === a && (hl.g === -1 || hl.g === g);
+    let s = '', W = 300, H = 300;
+    if (id === 'sphere') {
+      s += `<circle cx="150" cy="140" r="110" fill="#CFE0F3" stroke="${INK}" stroke-width="3.4"/><ellipse cx="112" cy="98" rx="34" ry="20" fill="#fff" fill-opacity=".7" transform="rotate(-30 112 98)"/>`;
+    } else {
+      const cx = 150, rx = 95, ry = 28, yt = 50, yb = 230;
+      const topC = on('F', 0) ? S3_TINT[0] : '#EAF2FB';
+      s += `<path d="M${cx - rx} ${yt}L${cx - rx} ${yb}A${rx} ${ry} 0 0 0 ${cx + rx} ${yb}L${cx + rx} ${yt}Z" fill="#CFE0F3"/>`;
+      if (on('F', 1)) s += `<ellipse cx="${cx}" cy="${yb}" rx="${rx}" ry="${ry}" fill="${S3_TINT[1]}" fill-opacity=".85" stroke="${S3_COL[1]}" stroke-width="3" stroke-dasharray="8 6"/>`;
+      s += `<ellipse cx="${cx}" cy="${yt}" rx="${rx}" ry="${ry}" fill="${topC}"/>`;
+      const eb = on('E', 1), et = on('E', 0);
+      s += `<path d="M${cx - rx} ${yb}A${rx} ${ry} 0 0 1 ${cx + rx} ${yb}" fill="none" stroke="${eb ? S3_COL[1] : '#556'}" stroke-width="${eb ? 6 : 2.6}" stroke-dasharray="7 7"/>`;
+      s += `<path d="M${cx - rx} ${yb}A${rx} ${ry} 0 0 0 ${cx + rx} ${yb}" fill="none" stroke="${eb ? S3_COL[1] : INK}" stroke-width="${eb ? 7 : 3.4}"/>`;
+      s += `<line x1="${cx - rx}" y1="${yt}" x2="${cx - rx}" y2="${yb}" stroke="${INK}" stroke-width="3.4"/><line x1="${cx + rx}" y1="${yt}" x2="${cx + rx}" y2="${yb}" stroke="${INK}" stroke-width="3.4"/>`;
+      s += `<ellipse cx="${cx}" cy="${yt}" rx="${rx}" ry="${ry}" fill="none" stroke="${et ? S3_COL[0] : INK}" stroke-width="${et ? 7 : 3.4}"/>`;
+    }
+    s += txt(150, H - 16, id === 'sphere' ? 'one curved surface' : 'dashed lines: the back, hidden', { size: 19, w: 500, fill: '#5F6B7A' });
+    return svg(W, H, s);
+  }
+  // a face lifted off the cube, drawn flat beside it (no name)
+  function s3Face() {
+    const c = s3Draw('cube', { a: 'F', fi: 0 }).replace(/^<svg[^>]*>/, '').replace(/<\/svg>$/, '');
+    return svg(460, 260, `<g>${c}</g><path d="M232 120L300 120" stroke="${GOLD}" stroke-width="4" marker-end="url(#cpaAh)"/>${defs}<rect x="318" y="60" width="120" height="120" fill="${S3_TINT[0]}" stroke="${RED}" stroke-width="4"/>`);
+  }
+  const S3_NAME = String.raw`(cube|cuboid|rectangular prism|triangular prism|square-based pyramid|square pyramid|triangle-based pyramid|triangular-based pyramid|triangular pyramid|cylinder|sphere)`;
+  const s3Id = nm => ({ cube: 'cube', cuboid: 'cuboid', 'rectangular prism': 'cuboid', 'triangular prism': 'tprism', 'square-based pyramid': 'spyr', 'square pyramid': 'spyr',
+    'triangle-based pyramid': 'tpyr', 'triangular-based pyramid': 'tpyr', 'triangular pyramid': 'tpyr', cylinder: 'cylinder', sphere: 'sphere' })[nm];
+  T.push({ id: 'shapes-3d', match(t, ctx) {
+    ctx = ctx || {};
+    const G = String(ctx.grade || (window.LESSON || {}).grade || '').toUpperCase(), quick = ctx.mode === 'quick';
+    if (!/^G[1-5]$/.test(G)) return null;
+    let w = (ctx.el ? cmdWords(ctx.el) : t) || t;
+    w = w.replace(/^[^\w★]*/, '').replace(/^(3D shapes|Shapes?|Geometry)(?=[A-Z★])/, '').replace(/^[★\s]+/, '').replace(/\s+([.,?:])/g, '$1').replace(/\s+/g, ' ').trim();
+    if (/\b(?:True|False|says?|Explain|Circle|Which|choose|Agree|Order|Match|Sort|Tick|odd one|wrong|times|prisms|cubes)\b/i.test(w)) return null;
+    const N = S3_NAME, AT = '(flat faces|faces|edges|vertices)', AR = '(?:a|an|the)';
+    let m, nm = null, attrs = null, kind = null, last = null;
+    const one = a => a === 'flat faces' ? ['FF'] : [{ faces: 'F', edges: 'E', vertices: 'V' }[a]];
+    if ((m = new RegExp(`^How many ${AT} does ${AR} ${N} have\\?(?: (?:A|An) \\2 has (?:curved )?\\1\\.)?$`).exec(w))) { nm = m[2]; attrs = one(m[1]); }
+    else if ((m = new RegExp(`^How many ${AT}\\? (?:A|An) ${N} has \\1\\.$`).exec(w))) { nm = m[2]; attrs = one(m[1]); }
+    else if ((m = new RegExp(`^Count the ${AT} of ${AR} ${N}(: the top, the bottom, then the sides)?\\.(?: \\1)?(?: \\+ =)?$`).exec(w))) { nm = m[2]; attrs = one(m[1]); if (m[3] && !/^(cube|cuboid|rectangular prism)$/.test(nm)) return null; }
+    else if ((m = new RegExp(`^Put a sticker on each (edge|face|vertex)\\. Count the stickers\\. (?:A|An) ${N} has (edges|faces|vertices)\\.$`).exec(w))) {
+      if ({ edge: 'edges', face: 'faces', vertex: 'vertices' }[m[1]] !== m[3]) return null; nm = m[2]; attrs = one(m[3]); kind = 'sticker'; }
+    else if ((m = new RegExp(`^Count the faces, edges and vertices of ${AR} ${N}\\.(?: Count the hidden ones too\\.)? faces edges vertices$`).exec(w))) { nm = m[1]; attrs = ['F', 'E', 'V']; }
+    else if ((m = new RegExp(`^(?:Complete\\. )?(?:A|An) ${N} has faces, edges and vertices\\.$`).exec(w))) { nm = m[1]; attrs = ['F', 'E', 'V']; }
+    else if ((m = new RegExp(`^(?:A|An) ${N} has ${AT}\\.$`).exec(w))) { nm = m[1]; attrs = one(m[2]); }
+    else if ((m = new RegExp(`^Look at the ${N}\\. How many edges\\? How many vertices\\? edges: vertices:$`).exec(w))) { nm = m[1]; attrs = ['E', 'V']; }
+    else if ((m = new RegExp(`^How many straws and clay balls make ${AR} ${N}\\? straws clay balls$`).exec(w))) { nm = m[1]; attrs = ['E', 'V']; kind = 'straws'; if (/cylinder|sphere/.test(nm)) return null; }
+    else if (/^What shape (?:is each face|are the faces) of a cube\?$/.test(w)) { nm = 'cube'; kind = 'face-shape'; }
+    else if (/^How many squares are in the net of a cube\?(?: squares)?$/.test(w)) { nm = 'cube'; attrs = ['F']; kind = 'net-squares'; }
+    else if (/^Complete the sentence about the net of a triangular prism\. rectangles and triangles$/.test(w)) { nm = 'triangular prism'; attrs = ['F']; kind = 'net-faces'; }
+    else return null;
+    const id = s3Id(nm), S = S3[id]; if (!S) return null;
+    if (attrs) {
+      // a curved solid: only the flat faces and edges of a cylinder, the edges and vertices of a sphere
+      if (id === 'cylinder' && attrs.some(a => a !== 'FF' && a !== 'E')) return null;
+      if (id === 'sphere' && attrs.some(a => a !== 'E' && a !== 'V')) return null;
+      if (attrs.includes('FF') && id !== 'cylinder') { if (S.curved) return null; attrs = ['F']; }
+    }
+    const an = /^[aeiou]/.test(nm) ? 'an' : 'a', A = `${an} ${nm}`, The = `the ${nm}`;
+    const word = { F: 'faces', FF: 'flat faces', E: 'edges', V: 'vertices' };
+    const grp = a => a === 'FF' ? S.F : S[a];
+    const pic = (a, g) => () => s3Draw(id, a ? { a: a === 'FF' ? 'F' : a, g } : null);
+    const solidPic = pic(null);
+    let make = [], see = [];
+    const built = () => [{ text: `Build ${A} from straws and clay balls.`, pic: () => s3Draw(id, null, { straws: true }) }, { text: 'Each straw is an edge. Each clay ball is a vertex.' }];
+    if (kind === 'face-shape') {
+      make = [{ text: 'Hold a real cube. Press one face on paper and draw around it.' }, { text: 'Look at the shape you drew. Count its sides and corners.' }];
+      see = [{ text: 'Look at one face of the cube. Lift it off and lay it flat.', pic: s3Face }, { text: 'Count its sides. Count its corners.' },
+        { text: 'Check the sides: are they all the same length? Check the corners: are they all right angles?' }, { text: 'Every face of a cube is the same as this one.' },
+        { text: 'So write the name of the shape.' }];
+      if (quick) see = [{ text: 'Look at one face of the cube. Count its sides. Check: are the sides all the same length, and the corners all right angles?', pic: s3Face }];
+      return { type: 'shapes-3d', kind, make: quick ? [] : make, see: quick ? [see[0]] : see };
+    }
+    const sphereLook = { E: 'look all over the sphere for an edge: a line where 2 faces meet.', V: 'look all over the sphere for a vertex: a corner or a point.' };
+    const lead = { F: `The faces of ${The} are its flat sides.`, FF: `A cylinder has a curved surface and flat faces. Count only the flat faces.`,
+      E: `An edge is a line where 2 faces meet.`, V: `A vertex is a corner where edges meet.` };
+    if (attrs.length === 1) {
+      const a = attrs[0], gs = id === 'sphere' ? [] : grp(a);
+      if (kind === 'net-squares' || kind === 'net-faces') {
+        make = [{ text: `Cut out a net of ${A}. Fold it up.` }, { text: `Each shape in the net is now one face of the ${nm}.` }];
+        see = [{ text: `The net folds up to make ${A}. Each shape in the net becomes one face.`, pic: solidPic }];
+      } else if (id === 'sphere') {
+        make = [{ text: 'Hold a ball.' }, { text: 'Run your finger all over it. Feel for a line where 2 faces meet, or a corner.' }];
+        see = [{ text: `Look at the sphere. ${lead[a]}`, pic: solidPic }, { text: `Run your finger all over a ball. Then ${sphereLook[a]}` }];
+      } else if (id === 'cylinder') {
+        make = a === 'E' ? [{ text: 'Hold a real cylinder, like a can.' }, { text: 'Run your finger around the rim at the top, then at the bottom.' }]
+          : [{ text: 'Hold a real cylinder, like a can.' }, { text: 'Press each flat face on paper and draw around it. The curved side does not lie flat.' }];
+        see = [{ text: `Look at the cylinder. ${a === 'E' ? 'An edge is where 2 surfaces meet. Here the edges are curved.' : lead.FF}`, pic: solidPic }];
+      } else {
+        if (a === 'F') make = [{ text: `Hold a real ${nm}.` }, { text: 'Put a sticker on each face as you count it. Turn it to find the faces at the back and the bottom.' }, { text: 'A face with a sticker is counted. Do not count it again.' }];
+        else if (kind === 'sticker') make = [{ text: `Hold a real ${nm}.` }, { text: `Put a small sticker on each ${a === 'E' ? 'edge' : 'vertex'} as you count it. Turn it to find the back.` }, { text: 'Do not count a sticker twice.' }];
+        else make = built().concat({ text: a === 'E' ? 'Count the straws.' : 'Count the clay balls.' });
+        see = [{ text: `Look at ${The}. ${lead[a]} Dashed lines show the back.`, pic: solidPic }];
+      }
+      if (kind === 'net-faces') see.push({ text: `Count ${gs[1]} (blue).`, pic: pic(a, 1) }, { text: `Count ${gs[0]} (red).`, pic: pic(a, 0) });
+      else { gs.forEach((p, i) => see.push({ text: `Count ${p} (${S3_CN[i]}).`, pic: pic(a, i) })); if (gs.length > 1) see.push({ text: `Add the ${gs.length} numbers.` }); }
+      last = kind === 'net-squares' ? 'So write the number of squares.' : kind === 'net-faces' ? 'So write how many rectangles and how many triangles.' : `So write the number of ${word[a]}.`;
+      if (quick) see = [id === 'sphere' ? { text: `${lead[a]} Look all over the sphere for one.`, pic: solidPic }
+        : { text: `Count ${gs.map((p, i) => `${p} (${S3_CN[i]})`).join(', then ')}.${gs.length > 1 && kind !== 'net-faces' ? ' Add the numbers.' : ''}`, pic: pic(a, -1) }];
+    } else {
+      make = kind === 'straws' || id === 'sphere' ? (id === 'sphere' ? [{ text: 'Hold a ball.' }, { text: 'Run your finger all over it. Feel for a line where 2 faces meet. Feel for a corner.' }] : built().concat({ text: 'Count the straws. Count the clay balls.' }))
+        : built().concat({ text: 'Count the straws and the clay balls. Then put a sticker on each face of a real one and count them.' });
+      see = [{ text: kind === 'straws' ? `Each straw is an edge of ${The}. Each clay ball is a vertex. Dashed lines show the back.` : id === 'sphere' ? 'Look at the sphere. It has one curved surface.' : `Look at ${The}. Dashed lines show the back.`, pic: solidPic }];
+      const cap = { F: 'Faces', E: 'Edges', V: 'Vertices' }, sw = { E: 'Straws (edges)', V: 'Clay balls (vertices)' };
+      attrs.forEach(a => { if (id === 'sphere') { see.push({ text: `${cap[a]}: ${sphereLook[a]}` }); return; }
+        const gs = grp(a), lst = gs.map((p, i) => `${p} (${S3_CN[i]})`);
+        see.push({ text: `${kind === 'straws' ? sw[a] : cap[a]}: count ${lst.length > 1 ? lst.slice(0, -1).join(', ') + ', then ' + lst[lst.length - 1] : lst[0]}. Add the numbers.`, pic: pic(a, -1) }); });
+      last = kind === 'straws' ? 'So write the number of straws and clay balls.' : `So write the number of ${attrs.map(a => word[a]).join(attrs.length > 2 ? ', ' : ' and ').replace(/, (?=[a-z]+$)/, ' and ')}.`;
+      if (quick) see = [see[1]];
+    }
+    see.push({ text: last });
+    if (see.some(x => !x || /undefined|NaN/.test(x.text))) return null;
+    if (quick) return { type: 'shapes-3d', kind: kind || 'count-' + attrs.join(''), make: [], see: [see[0]] };
+    return { type: 'shapes-3d', kind: kind || 'count-' + attrs.join(''), make, see };
+  } });
+
+  /* ---------------------------------------------------------------- pictogram-tally: tally charts, pictograms, block diagrams, line plots (G1-G5)
+     Reads the card's own chart from its SVG: tally marks (4 marks and 1 across in each group of 5, alone or in a table with
+     row names), a pictogram table (row names, whole and half symbols, "Key: (symbol) = 10 ice creams"), a block diagram
+     (shaded blocks in columns over their names) or a line plot (X marks over the numbers of a number line).
+     Kinds: tally (count the tally marks; "Write the totals" for every row), read (how many in one row or column), more
+     (how many more or fewer: 2 rows), total (some rows or all of them), plot-count (the Xs over one number, over the
+     numbers longer than n, or all the Xs), plot-more, plot-most (the length with the most Xs), key-count ("1 circle = 5.
+     How many circles show 15?"), key-find ("5 squares show 50 children. Write the key.").
+     Left out: complete, draw or shade a chart, make a tally chart, circle, which, true or false, says, two questions,
+     fractions on the card (line plot values like 1 3/4), tables of numbers (tables-data), keys of 1 in key-count,
+     a half symbol in key-count, anything the chart reader is not sure of.
+     Make it: craft sticks for tally marks; a counter (key of 1) or a cube tower of the key on each symbol; cubes in
+     columns for blocks; a paper number line with a cube for each X.
+     See it: the card's chart drawn again with the key and the rows or numbers ringed in gold; the value of each row in
+     a 2-step question; the value the child writes is never shown. */
+  // the card's chart: {kind: 'tally'|'picto'|'block'|'plot', ...}; null when not sure
+  function ptRead(el) {
+    if (!el || !el.querySelectorAll) return null;
+    const tops = [...el.querySelectorAll('svg')].filter(x => !(x.parentElement && x.parentElement.closest && x.parentElement.closest('svg')) && !(x.closest && x.closest('.answer, .cpa-pill, .ps-layer')));
+    if (tops.length !== 1) return null;
+    const A = (e, k) => +e.getAttribute(k) || 0, low = (e, k) => String(e.getAttribute(k) || '').toLowerCase().trim();
+    const own = (S, sel) => [...S.querySelectorAll(sel)].filter(e => e.closest('svg') === S && !e.closest('defs'));
+    const off = (S, e) => { let dx = 0, dy = 0, p = e.parentElement;   // translate() of the groups between e and its svg
+      while (p && p !== S) { const m = /translate\(\s*([-\d.]+)[ ,]*([-\d.]+)?/.exec(p.getAttribute && p.getAttribute('transform') || ''); if (m) { dx += +m[1]; dy += +(m[2] || 0); } else if (p.getAttribute && p.getAttribute('transform')) return null; p = p.parentElement; }
+      return [dx, dy]; };
+    const bbox = (S, e) => { const o = off(S, e); if (!o) return null; const [dx, dy] = o, t = e.tagName.toLowerCase();
+      if (t === 'circle') { const r = A(e, 'r'); return { x: A(e, 'cx') - r + dx, y: A(e, 'cy') - r + dy, w: 2 * r, h: 2 * r }; }
+      if (t === 'ellipse') { const rx = A(e, 'rx'), ry = A(e, 'ry'); return { x: A(e, 'cx') - rx + dx, y: A(e, 'cy') - ry + dy, w: 2 * rx, h: 2 * ry }; }
+      if (t === 'rect') return { x: A(e, 'x') + dx, y: A(e, 'y') + dy, w: A(e, 'width'), h: A(e, 'height') };
+      if (t === 'polygon') { const p = String(e.getAttribute('points') || '').trim().split(/[\s,]+/).map(Number); if (p.length < 6 || p.some(isNaN)) return null;
+        const xs = p.filter((_, i) => !(i % 2)), ys = p.filter((_, i) => i % 2); return { x: Math.min(...xs) + dx, y: Math.min(...ys) + dy, w: Math.max(...xs) - Math.min(...xs), h: Math.max(...ys) - Math.min(...ys) }; }
+      return null; };
+    const all = [tops[0], ...tops[0].querySelectorAll('svg')];
+    const found = [];
+    for (const S of all) {
+      const texts = own(S, 'text').map(e => { const o = off(S, e) || [0, 0]; return { s: e.textContent.replace(/\s+/g, ' ').trim(), x: A(e, 'x') + o[0], y: A(e, 'y') + o[1], fs: A(e, 'font-size') || 24, fill: low(e, 'fill') }; }).filter(t => t.s);
+      const lines = own(S, 'line').map(e => { const o = off(S, e) || [0, 0]; return { x1: A(e, 'x1') + o[0], y1: A(e, 'y1') + o[1], x2: A(e, 'x2') + o[0], y2: A(e, 'y2') + o[1], c: low(e, 'stroke') }; });
+      const rects = own(S, 'rect').map(e => Object.assign(bbox(S, e) || {}, { f: low(e, 'fill'), st: low(e, 'stroke'), op: e.getAttribute('fill-opacity'), e }));
+      // a line plot: one long axis, ticks across it with a number under each, X marks over the ticks
+      const Xs = texts.filter(t => /^[Xx×]$/.test(t.s));
+      if (Xs.length) {
+        const ax = lines.filter(l => Math.abs(l.y1 - l.y2) < .5 && Math.abs(l.x2 - l.x1) > 150).sort((a, b) => Math.abs(b.x2 - b.x1) - Math.abs(a.x2 - a.x1))[0];
+        if (!ax) return null; const Y = ax.y1;
+        const ticks = lines.filter(l => Math.abs(l.x1 - l.x2) < .5 && Math.min(l.y1, l.y2) < Y && Math.max(l.y1, l.y2) > Y).map(l => l.x1).sort((a, b) => a - b);
+        if (ticks.length < 3) return null;
+        // the number under a tick: one whole number right under it (mixed numbers and fractions: a label we do not read)
+        const tk = ticks.map(x => { const under = texts.filter(t => t.y > Y && t.y < Y + 70 && Math.abs(t.x - x) < 16 && /^\d+$/.test(t.s));
+          const whole = under.length === 1 && Math.abs(under[0].x - x) < 1.5 ? +under[0].s : null;
+          return { x, v: whole, lab: under.slice().sort((a, b) => a.x - b.x || a.y - b.y).map(t => t.s), n: 0 }; });
+        for (const X of Xs) { if (X.y > Y) return null; const t = tk.find(t => Math.abs(t.x - X.x) < 1.5); if (!t) return null; t.n++; }
+        const unit = (texts.find(t => /^[A-Z][a-z]+ \(([a-z]+)\)$/.test(t.s)) || {}).s;
+        found.push({ kind: 'plot', ticks: tk, unit: unit ? /\(([a-z]+)\)/.exec(unit)[1] : null, title: unit || '' });
+        continue;
+      }
+      // tally marks: dark vertical marks and diagonal gates across 4 of them
+      const dk = lines.filter(l => l.c === '#222' || l.c === '#000' || l.c === 'black');
+      const vt = dk.filter(l => Math.abs(l.x1 - l.x2) < .5 && Math.abs(l.y2 - l.y1) > 15 && Math.abs(l.y2 - l.y1) < 90), dg = dk.filter(l => Math.abs(l.x1 - l.x2) > 20 && Math.abs(l.y1 - l.y2) > 8);
+      const touch = l => rects.some(r => Math.abs(Math.min(l.y1, l.y2) - r.y) < 1.5 && Math.abs(Math.max(l.y1, l.y2) - r.y - r.h) < 1.5);   // a cell border, not a mark
+      if (vt.length && vt.length + dg.length === dk.length && !vt.some(touch) && !own(S, 'circle, ellipse, polygon, path').length && new Set(vt.map(l => Math.round(Math.abs(l.y2 - l.y1)))).size === 1) {
+        const ys = [...new Set(vt.map(l => Math.round((l.y1 + l.y2) / 2)))].sort((a, b) => a - b), rows = [];
+        for (const y of ys) { if (rows.length && y - rows[rows.length - 1].y < 6) continue; rows.push({ y, v: vt.filter(l => Math.abs((l.y1 + l.y2) / 2 - y) < 6).map(l => l.x1).sort((a, b) => a - b) }); }
+        let ok = true;
+        for (const r of rows) {
+          const g = dg.filter(l => Math.abs((l.y1 + l.y2) / 2 - r.y) < 10).map(l => [Math.min(l.x1, l.x2), Math.max(l.x1, l.x2)]).sort((a, b) => a[0] - b[0]);
+          const used = new Set(); g.forEach(([a, b]) => { const c = r.v.filter(x => x > a && x < b); if (c.length !== 4) ok = false; c.forEach(x => used.add(x)); });
+          const ones = r.v.filter(x => !used.has(x)); if (used.size !== 4 * g.length) ok = false;
+          if (g.length && ones.some(x => x < g[g.length - 1][1])) ok = false;   // the single marks come after the gates
+          r.gates = g.length; r.ones = ones.length; r.n = 5 * g.length + ones.length; r.g = g; r.x0 = r.v[0];
+        }
+        if (!ok || dg.filter(l => !rows.some(r => Math.abs((l.y1 + l.y2) / 2 - r.y) < 10)).length) return null;
+        // a table: the row name is the text in the first column at the height of the marks
+        const names = rows.map(r => { const c = texts.filter(t => Math.abs(t.y - 8 - r.y) < 16 && t.x < r.x0); return c.length === 1 ? c[0].s : null; });
+        if (rows.length > 1 && names.some(n => !n)) return null;
+        if (rows.length === 1 && names[0] == null && texts.length) return null;
+        found.push({ kind: 'tally', rows: rows.map((r, i) => ({ lab: names[i], n: r.n, gates: r.gates, ones: r.ones })) });
+        continue;
+      }
+      if (dk.some(l => !(Math.hypot(l.x2 - l.x1, l.y2 - l.y1) > 150 && (Math.abs(l.x1 - l.x2) < .5 || Math.abs(l.y1 - l.y2) < .5)))) continue;   // only axes may be drawn
+      // a block diagram: shaded blocks of one size in columns, empty blocks above them, the name under each column
+      const bl = rects.filter(r => r.w >= 30 && r.h >= 14 && r.h <= 40 && r.w > r.h);
+      const head = rects.filter(r => r.f === '#dcebfa');
+      if (bl.length >= 6 && !head.length && !texts.some(t => /^Key/.test(t.s))) {
+        const h0 = bl[0].h, w0 = bl[0].w; if (bl.some(r => Math.abs(r.h - h0) > .5 || Math.abs(r.w - w0) > .5)) return null;
+        const cols = [...new Set(bl.map(r => Math.round(r.x)))].sort((a, b) => a - b);
+        const out = [];
+        for (const x of cols) { const c = bl.filter(r => Math.abs(r.x - x) < 1).sort((a, b) => b.y - a.y);
+          const shaded = c.filter(r => r.f && r.f !== 'white' && r.f !== '#fff' && r.f !== '#ffffff' && r.f !== 'none');
+          if (shaded.some((r, i) => r !== c[i])) return null;   // shaded from the bottom, no gaps
+          const nm = texts.filter(t => t.y > c[0].y + c[0].h && Math.abs(t.x - (x + w0 / 2)) < w0 / 2);
+          if (nm.length !== 1) return null;
+          out.push({ lab: nm[0].s, n: shaded.length, col: shaded.length ? shaded[0].f : '#ccc', cap: c.length }); }
+        // a scale of numbers left of the blocks: one number at the top of each block (0 at the bottom), else not blocks to count
+        const bot = Math.max(...bl.map(r => r.y + r.h));
+        if (texts.some(t => /^\d+$/.test(t.s) && !(t.x < cols[0] && Math.abs(bot - +t.s * h0 - (t.y - 8)) < 4))) return null;
+        if (texts.some(t => /\d/.test(t.s) && !/^\d+$/.test(t.s))) return null;
+        found.push({ kind: 'block', rows: out });
+        continue;
+      }
+      // a pictogram: a table with a header row, a name in the first column, symbols in the second, maybe a key
+      if (head.length >= 2) {
+        const cells = rects.filter(r => r.f === 'white' && r.op == null && r.st !== 'none' && r.w >= 60);
+        const left = Math.min(...cells.map(r => r.x));
+        const nameC = cells.filter(r => Math.abs(r.x - left) < 1).sort((a, b) => a.y - b.y);
+        const rows = [];
+        const syms = [...own(S, 'circle'), ...own(S, 'ellipse'), ...own(S, 'polygon'), ...own(S, 'rect')].map(e => Object.assign({ e, f: low(e, 'fill') }, bbox(S, e) || {}))
+          .filter(b => b.w != null && b.w < 50 && b.h < 50 && b.w > 3 && b.f && b.f !== 'none' && b.f !== 'white');
+        const keyT = texts.find(t => /^Key:?$/.test(t.s)), keyV = texts.find(t => /^=\s*\d+\s+[a-z]/i.test(t.s));
+        let key = null, KW = 0, KH = 0;
+        if (keyT || keyV) {
+          if (!keyT || !keyV || Math.abs(keyT.y - keyV.y) > 2) return null;
+          const m = /^=\s*(\d+)\s+(.+)$/.exec(keyV.s), ks = syms.filter(b => b.y < keyT.y && b.y + b.h > keyT.y - 20 && b.x > keyT.x && b.x < keyV.x);
+          if (!m || ks.length !== 1) return null;
+          key = { k: +m[1], noun: m[2].trim(), sym: ks[0] }; KW = ks[0].w; KH = ks[0].h;
+        }
+        for (const nc of nameC) {
+          const nm = texts.filter(t => t.x > nc.x && t.x < nc.x + nc.w && t.y > nc.y && t.y < nc.y + nc.h);
+          if (nm.length !== 1) return null;
+          const rc = cells.find(r => r !== nc && Math.abs(r.y - nc.y) < 1 && Math.abs(r.x - (nc.x + nc.w)) < 2); if (!rc) return null;
+          const in_ = syms.filter(b => b.x >= rc.x - 1 && b.x + b.w <= rc.x + rc.w + 1 && b.y >= rc.y - 1 && b.y + b.h <= rc.y + rc.h + 1);
+          rows.push({ lab: nm[0].s, s: in_.sort((a, b) => a.x - b.x), y: nc.y, h: nc.h });
+        }
+        if (rows.length < 2) return null;
+        const ss = rows.flatMap(r => r.s); if (!ss.length) return null;
+        if (!KW) { KW = Math.max(...ss.map(b => b.w)); KH = Math.max(...ss.map(b => b.h)); }
+        let bad = false;
+        rows.forEach(r => { r.full = 0; r.half = 0;
+          r.s.forEach((b, i) => { if (Math.abs(b.h - KH) > 2) bad = true;
+            if (Math.abs(b.w - KW) <= 2) { if (r.half) bad = true; r.full++; }
+            else if (Math.abs(b.w - KW / 2) <= 2 && i === r.s.length - 1) r.half++;
+            else bad = true; }); });
+        if (bad) return null;
+        const sh = ss.find(b => Math.abs(b.w - KW) <= 2) || key.sym, tg = sh.e.tagName.toLowerCase(), np = tg === 'polygon' ? String(sh.e.getAttribute('points')).trim().split(/[\s,]+/).length / 2 : 0;
+        const shape = tg === 'circle' ? 'circle' : tg === 'rect' ? 'square' : np === 10 || np === 11 ? 'star' : np === 3 || np === 4 && /^(\S+)[\s,]+(\S+)\s.*\s\1[\s,]+\2$/.test(String(sh.e.getAttribute('points')).trim()) ? 'triangle' : null;
+        const so = off(S, sh.e) || [0, 0], mark = { html: sh.e.outerHTML.replace(/\sdata-[a-z-]+="[^"]*"/g, ''), x: sh.x - so[0], y: sh.y - so[1], w: sh.w, h: sh.h };
+        found.push({ kind: 'picto', key, shape, mark, col: sh.f, rows: rows.map(r => ({ lab: r.lab, full: r.full, half: r.half })), head: (texts.find(t => t.fs && head[1] && t.x > head[1].x && t.x < head[1].x + head[1].w && t.y > head[1].y && t.y < head[1].y + head[1].h) || {}).s || '' });
+      }
+    }
+    return found.length === 1 ? found[0] : null;
+  }
+  const PT_SYM = { circle: 'circle', square: 'square', star: 'star', triangle: 'triangle' };
+  const ptS = (n, w) => `${n} ${w}${n === 1 ? '' : 's'}`;
+  // a row of symbols (full, then one half) at x, y; o.cube: a cube tower of k on each symbol
+  let ptId = 0;
+  function ptSyms(x, y, r, shape, col, o) {
+    o = o || {}; let s = '';
+    const one = (cx, half) => { if (o.mark) { const M = o.mark, sc = 32 / Math.max(M.w, M.h), id = `ptH${++ptId}`;
+        const g = `<g transform="translate(${(cx - (M.x + M.w / 2) * sc).toFixed(2)},${(y - (M.y + M.h / 2) * sc).toFixed(2)}) scale(${sc.toFixed(4)})">${M.html}</g>`;
+        return half ? `<clipPath id="${id}"><rect x="${cx - 18}" y="${y - 18}" width="18" height="36"/></clipPath><g clip-path="url(#${id})">${g}</g>` : g; } const clip = half ? `<clipPath id="ptH${Math.round(cx)}_${Math.round(y)}"><rect x="${cx - 17}" y="${y - 17}" width="17" height="34"/></clipPath>` : '';
+      const cp = half ? ` clip-path="url(#ptH${Math.round(cx)}_${Math.round(y)})"` : '';
+      if (shape === 'square') return clip + `<rect x="${cx - 16}" y="${y - 16}" width="32" height="32" fill="${col}" stroke="${INK}" stroke-width="2"${cp}/>`;
+      if (shape === 'star') { const p = []; for (let i = 0; i < 10; i++) { const a = Math.PI / 5 * i - Math.PI / 2, rr = i % 2 ? 8 : 18; p.push(`${(cx + rr * Math.cos(a)).toFixed(1)},${(y + 1 + rr * Math.sin(a)).toFixed(1)}`); }
+        return clip + `<polygon points="${p.join(' ')}" fill="${col}" stroke="${INK}" stroke-width="2"${cp}/>`; }
+      return clip + `<circle cx="${cx}" cy="${y}" r="16" fill="${col}" stroke="${INK}" stroke-width="2"${cp}/>`; };
+    for (let i = 0; i < r.full + r.half; i++) { const cx = x + 22 + i * 44, half = i >= r.full; s += one(cx, half);
+      if (o.cube && o.k) { const kk = half ? o.k / 2 : o.k, ch = Math.min(6, 60 / o.k); for (let q = 0; q < kk; q++) s += `<rect x="${cx - (half ? 14 : 6)}" y="${y - 20 - (q + 1) * ch}" width="12" height="${ch}" fill="#FFE08A" stroke="${GOLD}" stroke-width="1"/>`; }
+      if (o.ctr) s += `<circle cx="${cx}" cy="${y}" r="9" fill="#FFE08A" stroke="${GOLD}" stroke-width="2.5"/>`; }
+    return s;
+  }
+  // the pictogram drawn again: o.ring: row names ringed in gold; o.val: {name: value} written in a box right of the row;
+  // o.key: ring the key; o.cube / o.ctr: cube towers or counters on the symbols of the ringed rows
+  function ptPicto(C, o) {
+    o = o || {}; const ring = new Set(o.ring || []), shape = C.shape || (C.key && /star/.test(C.key.noun) ? 'star' : 'circle');
+    const NW = Math.max(110, ...C.rows.map(r => r.lab.length * 14 + 24)), maxS = Math.max(...C.rows.map(r => r.full + r.half), 3);
+    const kk = C.key ? C.key.k : 1, tallH = o.cube ? Math.min(6, 60 / kk) * kk + 16 : 0, RHs = C.rows.map(r => 56 + (ring.has(r.lab) ? tallH : 0)), Ys = RHs.map((h, i) => RHs.slice(0, i).reduce((a, b) => a + b, 0));
+    const keyW = C.key ? 150 + (`= ${C.key.k} ${C.key.noun}`).length * 13 : 0, top = C.key ? 62 : 12, SW = 44 * maxS + 20, VW = o.val ? 80 : 10, W = Math.max(NW + SW + VW + 20, keyW + 16);
+    let s = '';
+    if (C.key) { s += txt(14, 32, 'Key:', { size: 24, anchor: 'start' }) + ptSyms(76, 30, { full: 1, half: 0 }, shape, C.col, { mark: C.mark }) + txt(130, 32, `= ${C.key.k} ${C.key.noun}`, { size: 24, anchor: 'start' });
+      if (o.key) s += `<rect x="6" y="6" width="${keyW}" height="50" rx="10" fill="none" stroke="${GOLD}" stroke-width="4"/>`; }
+    C.rows.forEach((r, i) => { const RH = RHs[i], y = top + Ys[i], on = ring.has(r.lab), cy = y + RH - 28;
+      s += `<rect x="10" y="${y}" width="${NW}" height="${RH}" fill="${on ? '#FFF4CC' : '#fff'}" stroke="${INK}" stroke-width="2"/><rect x="${10 + NW}" y="${y}" width="${SW}" height="${RH}" fill="${on ? '#FFF4CC' : '#fff'}" stroke="${INK}" stroke-width="2"/>`;
+      s += txt(10 + NW / 2, cy + 1, r.lab, { size: 22 }) + ptSyms(10 + NW + 4, cy, r, shape, C.col, on ? { cube: o.cube, k: C.key ? C.key.k : 1, ctr: o.ctr, mark: C.mark } : { mark: C.mark });
+      if (o.val && o.val[r.lab] != null) s += box(10 + NW + SW + 44, cy, o.val[r.lab], o.vcol && o.vcol[r.lab] || INK, 24); });
+    C.rows.forEach((r, i) => { if (ring.has(r.lab)) s += `<rect x="6" y="${top + Ys[i] - 4}" width="${NW + SW + 8}" height="${RHs[i] + 8}" rx="8" fill="none" stroke="${GOLD}" stroke-width="4"/>`; });
+    return svg(W, top + RHs.reduce((a, b) => a + b, 0) + 12, s);
+  }
+  // a block diagram drawn again: o.ring: column names ringed; o.val: values written over the columns
+  function ptBlock(C, o) {
+    o = o || {}; const ring = new Set(o.ring || []), cap = Math.max(...C.rows.map(r => r.cap)), bh = 24, cw = Math.max(80, ...C.rows.map(r => r.lab.length * 12 + 16)), top = o.val ? 50 : 16;
+    let s = '';
+    C.rows.forEach((r, i) => { const x = 20 + i * cw;
+      for (let q = 0; q < cap; q++) { const sh = q < r.n; s += `<rect x="${x + 6}" y="${top + (cap - q - 1) * bh}" width="${cw - 12}" height="${bh}" fill="${sh ? r.col : '#fff'}" stroke="${sh ? INK : '#bbb'}" stroke-width="${sh ? 1.6 : 1.2}"/>`; }
+      s += txt(x + cw / 2, top + cap * bh + 22, r.lab, { size: 20 });
+      if (ring.has(r.lab)) s += `<rect x="${x + 1}" y="${top - 5}" width="${cw - 2}" height="${cap * bh + 44}" rx="8" fill="none" stroke="${GOLD}" stroke-width="4"/>`;
+      if (o.val && o.val[r.lab] != null) s += box(x + cw / 2, 24, o.val[r.lab], o.vcol && o.vcol[r.lab] || INK, 22); });
+    return svg(40 + C.rows.length * cw, top + cap * bh + 50, s);
+  }
+  // tally marks drawn again (sticks for Make it): one row per line; gates ringed in gold with "5" under each when o.five
+  function ptTally(C, o) {
+    o = o || {}; const NW = C.rows.some(r => r.lab) ? Math.max(90, ...C.rows.map(r => String(r.lab).length * 13 + 20)) : 10, RH = o.five ? 92 : 70;
+    const maxW = Math.max(...C.rows.map(r => r.gates * 70 + r.ones * 16), 60), W = NW + maxW + 40; let s = '';
+    const col = o.stick ? '#B5651D' : INK, sw = o.stick ? 6 : 3.4;
+    C.rows.forEach((r, i) => { const y = 12 + i * RH; let x = NW + 20;
+      if (r.lab) s += txt(NW / 2 + 4, y + 26, r.lab, { size: 22 });
+      for (let g = 0; g < r.gates; g++) { for (let q = 0; q < 4; q++) s += `<line x1="${x + 6 + q * 13}" x2="${x + 6 + q * 13}" y1="${y + 4}" y2="${y + 50}" stroke="${col}" stroke-width="${sw}" stroke-linecap="round"/>`;
+        s += `<line x1="${x}" x2="${x + 52}" y1="${y + 42}" y2="${y + 12}" stroke="${col}" stroke-width="${sw}" stroke-linecap="round"/>`;
+        if (o.five) s += `<rect x="${x - 6}" y="${y}" width="64" height="56" rx="8" fill="none" stroke="${GOLD}" stroke-width="3.5"/>` + txt(x + 26, y + 74, '5', { size: 20, fill: GOLD });
+        x += 70; }
+      for (let q = 0; q < r.ones; q++) { s += `<line x1="${x + 6}" x2="${x + 6}" y1="${y + 4}" y2="${y + 50}" stroke="${col}" stroke-width="${sw}" stroke-linecap="round"/>`; if (o.five) s += txt(x + 6, y + 74, '1', { size: 18, fill: BLUE }); x += 16; } });
+    return svg(W, 12 + C.rows.length * RH, s);
+  }
+  // a line plot drawn again: o.ring: tick values ringed in gold; o.cube: cubes for Xs; o.val: {value: count} over a column
+  function ptPlot(C, o) {
+    o = o || {}; const ring = new Set(o.ring || []), n = C.ticks.length, sp = Math.max(52, Math.min(80, 560 / n)), x0 = 40, mx = Math.max(...C.ticks.map(t => t.n), 1);
+    const Y = 40 + mx * 30 + (o.val ? 40 : 0); let s = `<line x1="${x0 - 20}" x2="${x0 + (n - 1) * sp + 20}" y1="${Y}" y2="${Y}" stroke="${INK}" stroke-width="3"/>`;
+    C.ticks.forEach((t, i) => { const x = x0 + i * sp, on = ring.has(t.v);
+      s += `<line x1="${x}" x2="${x}" y1="${Y - 9}" y2="${Y + 9}" stroke="${INK}" stroke-width="2.4"/>`;
+      const lab = t.v != null ? String(t.v) : t.lab.length === 3 ? `${t.lab[0]} ${t.lab[1]}/${t.lab[2]}` : t.lab.length === 2 ? `${t.lab[0]}/${t.lab[1]}` : '';
+      if (on) s += `<rect x="${x - 22}" y="${Y + 14}" width="44" height="34" rx="8" fill="#FFE08A" stroke="${GOLD}" stroke-width="3"/>`;
+      s += txt(x, Y + 32, lab, { size: lab.length > 3 ? 15 : 21 });
+      for (let q = 0; q < t.n; q++) s += o.cube ? `<rect x="${x - 12}" y="${Y - 6 - (q + 1) * 26}" width="24" height="24" fill="#E8F0FB" stroke="${BLUE}" stroke-width="2"/>` : txt(x, Y - 18 - q * 28, 'X', { size: 24, fill: '#2a5db0' });
+      if (on && t.n) s += `<rect x="${x - 20}" y="${Y - 10 - t.n * 28}" width="40" height="${t.n * 28 + 4}" rx="8" fill="none" stroke="${GOLD}" stroke-width="3.5"/>`;
+      if (o.val && o.val[t.v] != null) s += box(x, 26, o.val[t.v], o.vcol && o.vcol[t.v] || INK, 22); });
+    return svg(x0 + (n - 1) * sp + 44, Y + 56, s);
+  }
+  T.push({ id: 'pictogram-tally', match(t, ctx) {
+    ctx = ctx || {};
+    const G = String(ctx.grade || (window.LESSON || {}).grade || '').toUpperCase(), quick = ctx.mode === 'quick';
+    if (!/^G[1-5]$/.test(G) || !ctx.el) return null;
+    let w = cmdWords(ctx.el) || t;
+    w = w.replace(/^[^\w★]*/, '').replace(/^(Data|Tally|Pictograms?|Charts?)(?=[A-Z★])/, '').replace(/^[^\w]*★*\s*/, '').replace(/\s+([.,?:])/g, '$1').replace(/\s+/g, ' ').trim();
+    if (/\b(True|False|Circle|Explain|Which|Draw|Shade|Colou?r|Complete|Make a|Show|Choose)\b/.test(w) || /\bsays?\b|\bright\b|better|best|\b1\.|\//i.test(w)) return null;
+    const ret = (kind, make, see) => quick ? { type: 'pictogram-tally', kind, make: [], see: [see[0]] } : { type: 'pictogram-tally', kind, make, see };
+    const plural = (n, nn) => n === 1 ? nn.replace(/ren$/, '').replace(/s$/, '') : nn;
+    // the keys with no chart: "1 circle = 5. How many circles show 15?", "5 squares show 50 children. Write the key."
+    let m = /^(?:In a (?:picture graph|pictogram), )?1 (circle|square|star|triangle) (?:=|stands for) (\d+)(?: ([a-z]+(?: [a-z]+)?))?\. (?:([A-Z][a-z]+) has (\d+)(?: \3)?\. )?How many \1s (?:show|do you draw for|does \4 need(?: to show)?)(?: (\d+))?(?: \3)?\?(?: \1s)?$/.exec(w);
+    if (m) {
+      const sym = m[1], k = +m[2], nn = m[3] || '', N = +(m[6] || m[5]); if (!N || k < 2 || N % k || N / k > 12 || (m[4] && m[6])) return null;
+      const tower = k === 10 ? 'ten rod' : `tower of ${k} cubes`;
+      return ret('key-count', [{ text: `Count out ${N} cubes. Make them into ${k === 10 ? 'ten rods' : `towers of ${k}`}.` }, { text: `Each ${tower} is 1 ${sym}. Count the ${k === 10 ? 'rods' : 'towers'}.` }],
+        [{ text: `The key says 1 ${sym} = ${k}${nn ? ' ' + nn : ''}. Count in ${k}s up to ${N}.` }, { text: `Draw 1 ${sym} for each ${k} you say.` }, { text: `So write how many ${sym}s.` }]);
+    }
+    m = /^(?:([A-Z][a-z]+) drew )?(\d+) (circle|square|star|triangle)s (?:show|for) (\d+) ([a-z]+(?: [a-z]+)?)\. Write the key\.(?: 1 \3 = \5)?$/.exec(w);
+    if (m) {
+      const n = +m[2], sym = m[3], N = +m[4], nn = m[5]; if (n < 2 || N % n || N / n < 2) return null;
+      return ret('key-find', [{ text: `Count out ${N} cubes. Share them into ${n} equal groups, 1 group for each ${sym}.` }, { text: 'Count the cubes in 1 group.' }],
+        [{ text: `${n} ${sym}s show ${N} ${nn}. Each ${sym} shows the same number.` }, { text: `Share ${N} into ${n} equal groups: ${N} ÷ ${n}.` }, { text: `So write the key: 1 ${sym} = the number in 1 group.` }]);
+    }
+    const C = ptRead(ctx.el); if (!C) return null;
+    // the question: the first sentence asks; a title before it ("Pencil lengths.") and the answer words after it are allowed
+    const sents = w.match(/[^.?]+[.?]?/g).map(s => s.trim()).filter(Boolean);
+    const qi = sents.findIndex(s => /^(Find|How many|Count)\b/.test(s)); if (qi < 0) return null;
+    const q = sents[qi], before = sents.slice(0, qi), after = sents.slice(qi + 1);
+    if (before.some(s => !/^[A-Z][a-z]+(?: [a-z]+)? (lengths|heights)\.$/.test(s))) return null;
+    let numSent = false;
+    for (const s of after) { if (/^Write the number sentence\.$/.test(s)) numSent = true; else if (!/^(Write the (number|totals|number of [a-z]+)\.|(?:[a-z]+ ?){1,2})$/.test(s)) return null; }
+    const ql = q.toLowerCase();
+    // tally marks
+    if (C.kind === 'tally') {
+      if (!/^Count the tally marks\.$/.test(q)) return null;
+      const many = C.rows.length > 1; if (many && !/Write the totals/.test(w)) return null;
+      if (!many && C.rows[0].lab) return null;
+      const r0 = C.rows[0], gw = r => r.gates ? `${ptS(r.gates, 'gate')}${r.ones ? ` and ${ptS(r.ones, 'single mark')}` : ''}` : r.ones ? ptS(r.ones, 'single mark') : 'no marks', cap = x => x[0].toUpperCase() + x.slice(1);
+      const make = [{ text: `Lay out craft sticks like the tally: 1 stick for each mark. 4 sticks stand up and the 5th lies across them. That is a gate of 5.`, pic: () => ptTally(C, { stick: true }) },
+        { text: 'Count the gates in 5s. Then count on the single sticks in 1s.' }];
+      if (!many) {
+        if (!r0.gates) return ret('tally', [{ text: 'Lay out 1 craft stick for each tally mark.', pic: () => ptTally(C, { stick: true }) }, { text: 'Touch each stick and count.' }],
+          [{ text: 'There is no gate yet: every mark is a single mark. Count them in 1s.', pic: () => ptTally(C, { five: true }) }, { text: 'So write how many tally marks.' }]);
+        const cnt = r0.ones ? `Count the gates in 5s. Then count on ${r0.ones} in 1s.` : 'Count the gates in 5s.';
+        return ret('tally', make, [{ text: `Each gate is 5 marks: 4 marks and 1 across. There ${r0.gates === 1 ? 'is' : 'are'} ${gw(r0)}.`, pic: () => ptTally(C, { five: true }) },
+          { text: cnt }, { text: 'So write how many tally marks.' }]);
+      }
+      return ret('tally', make, [{ text: `Each gate is 5 marks: 4 marks and 1 across. ${C.rows.map(r => `${cap(r.lab)}: ${gw(r)}.`).join(' ')}`, pic: () => ptTally(C, { five: true }) },
+        { text: 'For each row, count the gates in 5s. Then count on the single marks in 1s.' }, { text: 'So write the total for each row.' }]);
+    }
+    // a line plot
+    if (C.kind === 'plot') {
+      const unit = C.unit || 'inches', ws = Math.max(...C.ticks.map(t => t.n));
+      const mk = [{ text: 'Draw the number line on a paper strip. Put 1 cube above its number for each X, in a stack.', pic: () => ptPlot(C, { cube: true }) }];
+      const tick = v => C.ticks.find(t => t.v === v);
+      if ((m = /^(?:Count the|Find how many) ((?!that )[a-z]+(?: (?!that )[a-z]+)?) (?:that )?are (\d+) (inch|inches|cm|feet|foot) long\.$/.exec(q))) {
+        const v = +m[2], T0 = tick(v); if (!T0) return null;
+        return ret('plot-count', mk.concat([{ text: `Find the stack above ${v}. Touch each cube and count.` }]),
+          [{ text: `Each X is 1 of the ${m[1]}. Find ${v} on the number line.`, pic: () => ptPlot(C, { ring: [v] }) }, { text: `Touch each X above ${v} and count.` }, { text: `So write how many ${m[1]} are ${v} ${v === 1 ? m[3].replace(/inches/, 'inch').replace(/feet/, 'foot') : m[3]} long.` }]);
+      }
+      if ((m = /^Count (?:the ([a-z]+) that are|how many ([a-z]+) are) longer than (\d+) (inch|inches)\.$/.exec(q))) {
+        const v = +m[3], nn = m[1] || m[2], vs = C.ticks.filter(t => t.v != null && t.v > v && t.n).map(t => t.v);
+        if (!tick(v) || C.ticks.some(t => t.v == null) || vs.length < 2) return null;
+        const val = {}; vs.forEach(x => { val[x] = tick(x).n; });
+        return ret('plot-count', mk.concat([{ text: `Find the stacks to the right of ${v}. Count all their cubes.` }]),
+          [{ text: `Longer than ${v} ${m[4]} means the numbers to the right of ${v}: ${cmdList(vs.map(String))}.`, pic: () => ptPlot(C, { ring: vs }) },
+            { text: `Count the Xs above each one: ${cmdList(vs.map(x => `${x} has ${val[x]}`))}.`, pic: () => ptPlot(C, { ring: vs, val }) },
+            { text: `So add ${vs.map(x => val[x]).join(' + ')} and write how many ${nn}.` }]);
+      }
+      if ((m = /^Count all the (?:([a-z]+)|X's|Xs)\.$/.exec(q))) {
+        const nn = m[1] || (/number of ([a-z]+)/.exec(w) || [])[1] || 'Xs', vs = C.ticks.filter(t => t.n).map(t => t.v); if (vs.some(v => v == null) || vs.length < 2) return null;
+        const val = {}; vs.forEach(x => { val[x] = tick(x).n; });
+        return ret('plot-count', mk.concat([{ text: 'Count all the cubes, stack by stack.' }]),
+          [{ text: `Each X is 1 of the ${nn}. Count the Xs above each number: ${cmdList(vs.map(x => `${x} has ${val[x]}`))}.`, pic: () => ptPlot(C, { val }) },
+            { text: `So add ${vs.map(x => val[x]).join(' + ')} and write how many ${nn}.` }]);
+      }
+      if ((m = /^Find how many more ([a-z]+) are (\d+) (?:inch|inches) than (\d+) (?:inch|inches)\.$/.exec(q))) {
+        const a = +m[2], b = +m[3], A0 = tick(a), B0 = tick(b); if (!A0 || !B0 || A0.n <= B0.n) return null;
+        const val = { [a]: A0.n, [b]: B0.n }, vcol = { [a]: RED, [b]: BLUE };
+        return ret('plot-more', mk.concat([{ text: `Put the stack above ${a} next to the stack above ${b}. Count the extra cubes.` }]),
+          [{ text: `Find ${a} and ${b} on the number line.`, pic: () => ptPlot(C, { ring: [a, b] }) },
+            { text: `Count the Xs: ${a} has ${A0.n} and ${b} has ${B0.n}.`, pic: () => ptPlot(C, { ring: [a, b], val, vcol }) },
+            { text: `So subtract ${A0.n} − ${B0.n} and write how many more.` }]);
+      }
+      if (/^Find the (?:length with the most Xs|most common length)\.$/.test(q)) {
+        if (C.ticks.filter(t => t.n === ws).length !== 1) return null;
+        const tt = C.ticks.find(t => t.n === ws); if (tt.v == null) return null;
+        return ret('plot-most', mk.concat([{ text: 'Find the tallest stack of cubes.' }]),
+          [{ text: 'Each X is 1 thing. Look at the stacks of Xs.', pic: () => ptPlot(C, {}) }, { text: 'Find the tallest stack. Look at the number under it.' }, { text: `So write that length in ${unit}.` }]);
+      }
+      return null;
+    }
+    // a pictogram or a block diagram: the rows the question names
+    const k = C.kind === 'picto' ? (C.key ? C.key.k : 1) : 1;
+    if (C.kind === 'picto' && !C.key && C.rows.some(r => r.half)) return null;
+    if (C.rows.some(r => r.half && k % 2)) return null;
+    const val = r => C.kind === 'block' ? r.n : r.full * k + r.half * k / 2;
+    if (!/^(?:Find )?how many\b/i.test(q)) return null;
+    const esc = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    const hits = C.rows.map(r => ({ r, i: ql.search(new RegExp(`(?:^|[^a-z])${esc(r.lab.toLowerCase())}(?![a-z])`)) })).filter(h => h.i >= 0).sort((a, b) => a.i - b.i);
+    const names = new Set(C.rows.map(r => r.lab.toLowerCase())); if (names.size !== C.rows.length) return null;
+    const isMore = /\b(more|fewer)\b.*\bthan\b/.test(ql), allWord = /altogether|in total|in all|in the class|\bvoted\b(?! for)|there are in all/.test(ql);
+    const thing = C.kind === 'block' ? 'column' : 'row', Thing = thing[0].toUpperCase() + thing.slice(1), sym = C.kind === 'block' ? 'block' : C.shape || 'symbol';
+    const keyTxt = C.kind === 'block' ? 'Each shaded block is 1.' : k === 1 ? `The key: 1 ${sym} = ${C.key ? `1 ${C.key.noun}` : '1'}.` : `The key: 1 ${sym} = ${k}${C.rows.some(r => r.half) ? `, so half a ${sym} = ${k / 2}` : ''}.`;
+    const pic = o => () => C.kind === 'block' ? ptBlock(C, o) : ptPicto(C, Object.assign({ key: o.ring && o.ring.length && !o.val }, o));
+    const howRead = r => C.kind === 'block' ? `Count the shaded blocks in the ${r.lab} column.`
+      : k === 1 ? `Count the ${sym}s in the ${r.lab} row, 1 for each ${sym}.`
+      : `The ${r.lab} row has ${ptS(r.full, 'whole ' + sym)}${r.half ? ` and half a ${sym}` : ''}. Count in ${k}s, 1 count for each whole ${sym}.${r.half ? ` Then add ${k / 2} for the half.` : ''}`;
+    const inR = rs => rs.length === C.rows.length && rs.length > 2 ? `in every ${thing}` : `in the ${cmdList(rs.map(r => r.lab))} ${thing}${rs.length > 1 ? 's' : ''}`;
+    const mkOn = rs => C.kind === 'block' ? [{ text: `Build a cube tower for ${rs.length === C.rows.length && rs.length > 2 ? 'every column' : `the ${cmdList(rs.map(r => r.lab))} column${rs.length > 1 ? 's' : ''}`}: 1 cube for each shaded block.`, pic: pic({ ring: rs.map(r => r.lab) }) }]
+      : k === 1 ? [{ text: `Put a counter on each ${sym} ${inR(rs)}.`, pic: pic({ ring: rs.map(r => r.lab), ctr: true }) }]
+      : [{ text: `Each ${sym} stands for ${k}. Put a ${k === 10 ? 'ten rod' : `tower of ${k} cubes`} on each whole ${sym}${rs.some(r => r.half) ? ` and ${ptS(k / 2, 'cube')} on each half` : ''} ${inR(rs)}.`, pic: pic({ ring: rs.map(r => r.lab), cube: true }) }];
+    const soQ = q.replace(/^(?:Find )?how many/i, 'how many').replace(/[.?]$/, '');
+    if (isMore) {
+      if (hits.length !== 2) return null;
+      const fewer = /\bfewer\b/.test(ql), [a, b] = hits.map(h => h.r), va = val(a), vb = val(b);
+      if (fewer ? va >= vb : va <= vb) return null;
+      const big = fewer ? b : a, sm = fewer ? a : b, vv = { [a.lab]: va, [b.lab]: vb }, vcol = { [big.lab]: RED, [sm.lab]: BLUE };
+      return ret('more', mkOn([a, b]).concat([{ text: `Count each ${C.kind === 'block' ? 'tower' : k === 1 ? 'row of counters' : 'set of cubes'}. Take away the smaller number from the bigger one.` }]),
+        [{ text: `Find the ${a.lab} ${thing} and the ${b.lab} ${thing}. ${keyTxt}`, pic: pic({ ring: [a.lab, b.lab] }) },
+          { text: `${a.lab[0].toUpperCase() + a.lab.slice(1)} is ${va} and ${b.lab} is ${vb}.`, pic: pic({ ring: [a.lab, b.lab], val: vv, vcol }) },
+          { text: `So subtract ${val(big)} − ${val(sm)} and write how many ${fewer ? 'fewer' : 'more'}.` }]);
+    }
+    if (hits.length >= 2 || (allWord && !hits.length)) {
+      if (hits.length >= 2 && !/\bor\b|\band\b/.test(ql)) return null;
+      if (hits.length >= 2 && /how many [a-z ]*\band how many\b/.test(ql)) return null;
+      const rs = hits.length ? hits.map(h => h.r) : C.rows, vv = {}; rs.forEach(r => { vv[r.lab] = val(r); });
+      if (rs.length < 2) return null;
+      const all = rs.length === C.rows.length;
+      return ret('total', mkOn(rs).concat([{ text: `Count all the ${C.kind === 'block' || k > 1 ? 'cubes' : 'counters'} together.` }]),
+        [{ text: `${all ? `Look at every ${thing}.` : `Find the ${cmdList(rs.map(r => r.lab))} ${thing}s.`} ${keyTxt}`, pic: pic({ ring: rs.map(r => r.lab) }) },
+          { text: `Find the number for each ${thing}: ${cmdList(rs.map(r => `${r.lab} ${vv[r.lab]}`))}.`, pic: pic({ ring: rs.map(r => r.lab), val: vv }) },
+          { text: `So add ${rs.map(r => vv[r.lab]).join(' + ')} and write the ${numSent ? 'number sentence' : 'total'}.` }]);
+    }
+    if (hits.length !== 1 || allWord || /\b(and|or)\b/.test(ql)) return null;
+    const r = hits[0].r;
+    return ret('read', mkOn([r]).concat([{ text: C.kind === 'block' ? 'Count the cubes.' : k === 1 ? 'Count the counters.' : `Count the cubes in ${k}s, 1 count for each ${k === 10 ? 'rod' : 'tower'}.` }]),
+      [{ text: `Find the ${r.lab} ${thing}. ${keyTxt}`, pic: pic({ ring: [r.lab] }) }, { text: howRead(r) }, { text: `So write ${soQ}.` }]);
+  } });
 
   function words(el) {
     const c = el.cloneNode(true); c.querySelectorAll('.ps-layer, .cpa-pill, .cpa-chips, .answer, .kd, .bar, .badge, button, svg, .pm, style, script').forEach(x => x.remove());
