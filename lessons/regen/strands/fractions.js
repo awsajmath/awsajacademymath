@@ -2737,6 +2737,156 @@
       };
     }
   });
+  // ================================================================ 5e. fractions_scale: multiplication as scaling (G5)
+  // Do not multiply: is f × n greater or less than n? params.form:
+  //   'gl'   Circle. Is 1/2 × 6 greater or less than 6? (greater / less)
+  //   'cmp'  Compare. Do not multiply. Circle <, > or =.  3/4 × 8 ○ 8
+  //   'one'  Circle. Is 5/4 greater or less than 1? (the factor alone)
+  //   'prod' Circle the product that is greater than 15.  3/4 × 15   5/3 × 15   1/10 × 15
+  // Tiers (the factor): a whole number, a unit fraction, a non-unit fraction less than 1, a fraction equal to or more than 1.
+  var SC5 = [{ f: 'whole' }, { f: 'unit' }, { f: 'proper' }, { f: 'big' }];
+  var SC5_PROD = [{ f: 'whole' }, { f: 'big' }];
+  SC5.concat(SC5_PROD).forEach(function (t) { t.simple = 1; });
+  function scFactor5(r, f, P) {
+    for (var i = 0; i < 100; i++) {
+      var d = ri(r, 2, 10), n;
+      if (f === 'whole') return { s: String(ri(r, 2, 5)), q: q5(ri(r, 2, 5), 1) };
+      if (f === 'unit') n = 1;
+      else if (f === 'proper') { n = ri(r, 2, d - 1); if (gcd(n, d) > 1) continue; }
+      else { n = P.form === 'cmp' && r() < 0.25 ? d : ri(r, d + 1, 2 * d - 1); if (n !== d && gcd(n, d) > 1) continue; if (d > 6) continue; }
+      return { s: n + '/' + d, q: q5(n, d) };
+    }
+    throw new Error('fractions_scale: factor');
+  }
+  reg('fractions_scale', {
+    label: 'Multiplication as scaling: greater or less without multiplying', grades: ['G5'],
+    tiers: function (P) { var f = P.form || 'gl'; return f === 'prod' ? SC5_PROD : f === 'one' ? SC5.slice(1) : SC5; },
+    defaultTier: function (P) { return (P.form || 'gl') === 'prod' ? 1 : 1; },
+    pick: function (r, t, P) {
+      var form = P.form || 'gl';
+      for (var tries = 0; tries < 300; tries++) {
+        if (form === 'prod') {
+          var N = 3 * ri(r, 2, 8), right = scFactor5(r, t.f, P), w1 = scFactor5(r, 'unit', P), w2 = scFactor5(r, 'proper', P);
+          if (t.f === 'whole') { w2 = scFactor5(r, 'unit', P); if (w2.s === w1.s) continue; }
+          if (right.q.n === right.q.d || w1.s === w2.s) continue;
+          return { form: form, n: N, fs: shuffle(r, [right, w1, w2]), right: right.s };
+        }
+        var fa = scFactor5(r, t.f, P), n = form === 'one' ? 1 : ri(r, 2, 12) * (fa.q.d > 1 ? fa.q.d : 1);
+        if (form === 'gl' && fa.q.n === fa.q.d) continue;
+        if (form === 'one' && t.f === 'big' && fa.q.n === fa.q.d) continue;
+        if (n > 60) continue;
+        return { form: form, f: fa, n: n };
+      }
+      throw new Error('fractions_scale');
+    },
+    build: function (v, P) {
+      if (v.form === 'prod') {
+        var items = v.fs.map(function (f) { return f.s + ' × ' + v.n; }), ri0 = v.fs.map(function (f) { return f.s; }).indexOf(v.right);
+        return {
+          prompt: 'Circle the product that is greater than ' + v.n + '.', ans: [items[ri0]], picture: '',
+          choices: { style: 'circle', items: items, right: ri0, why: v.fs.map(function (f, i) { return i === ri0 ? '' : f.s + ' is less than 1, so the product is less than ' + v.n + '.'; }) },
+          steps: [{ text: 'Is each number more than 1?', change: v.fs.map(function (f) { return f.s + (qcmp5(f.q, q5(1, 1)) > 0 ? ' > 1' : ' < 1'); }).join(', '), say: 'Compare each number with 1.' },
+            { text: 'More than 1 makes ' + v.n + ' greater.', change: items[ri0], say: 'Circle ' + items[ri0] + '.' }],
+          mistake: 'Picking the biggest denominator.', meta: { form: v.form }
+        };
+      }
+      var c = qcmp5(v.f.q, q5(1, 1)), rel = c > 0 ? 'greater' : c < 0 ? 'less' : 'equal', ex = v.f.s + ' × ' + v.n;
+      var why1 = v.f.s + (c > 0 ? ' is more than 1' : c < 0 ? ' is less than 1' : ' is equal to 1');
+      var steps = [{ text: 'Compare ' + v.f.s + ' with 1.', change: v.f.s + (c > 0 ? ' > 1' : c < 0 ? ' < 1' : ' = 1'), say: why1 + '.' }];
+      if (v.form === 'cmp') {
+        var sym = c > 0 ? '>' : c < 0 ? '<' : '=', it = ['<', '>', '='];
+        steps.push({ text: 'So the product is ' + (c ? rel + ' than ' : 'equal to ') + v.n + '.', change: ex + ' ' + sym + ' ' + v.n, say: 'Circle ' + sym + '.' });
+        return {
+          prompt: 'Compare. Do not multiply. Circle <, > or =.', frame: ex + ' ○ ' + v.n, ans: [sym], picture: '',
+          choices: { style: 'circle', items: it, right: it.indexOf(sym), why: it.map(function (s) { return s === sym ? '' : why1 + ', so the product is ' + (c ? rel + ' than ' : 'equal to ') + v.n + '.'; }) },
+          steps: steps, mistake: 'Thinking multiplying always makes a number greater.', meta: { form: v.form }
+        };
+      }
+      var subj = v.form === 'one' ? v.f.s : ex, gl = ['greater', 'less'];
+      steps.push({ text: v.form === 'one' ? 'So it is ' + rel + ' than 1.' : 'So the product is ' + rel + ' than ' + v.n + '.', change: rel, say: 'Circle ' + rel + '.' });
+      return {
+        prompt: 'Circle. Is ' + subj + ' greater or less than ' + v.n + '?', ans: [rel], picture: '',
+        choices: { style: 'circle', items: gl, right: gl.indexOf(rel), why: gl.map(function (s) { return s === rel ? '' : why1 + '.'; }) },
+        steps: steps, mistake: 'Thinking multiplying always makes a number greater.', meta: { form: v.form }
+      };
+    }
+  });
+
+  // ================================================================ 5f. fractions_grid: rows and columns of squares (G2)
+  // A rectangle cut into rows and columns of same-size squares. params.form:
+  //   'count' Count the rows. Count the squares in one row. Count all the squares.  [] rows  [] in each row  [] squares
+  //   'all'   Count the squares. (one box)
+  //   'draw'  1. Draw lines to make 2 rows and 3 columns. 2. Count the squares. (an empty rectangle; params.part 'across'
+  //           or 'down': the lines one way are drawn, the student draws the rows or the columns)
+  //   'same'  Are these same-size squares? Circle. (Yes / No: one row or column is a little wider)
+  // Tiers: 4 to 6 squares, 8 to 12, 15 to 20.
+  var GR5 = [{ lo: 4, hi: 6 }, { lo: 8, hi: 12 }, { lo: 15, hi: 20 }];
+  GR5.forEach(function (t) { t.simple = 1; });
+  // the rectangle: xs, ys are the line positions (equal steps, or one step wider); lines: which inner lines are drawn
+  function gridPic5(xs, ys, inner) {
+    var s = '<g data-part="grid">', W = xs[xs.length - 1], H = ys[ys.length - 1], i;
+    if (inner) {
+      for (i = 1; i < xs.length - 1; i++) if (inner.down) s += '<line data-line="down" x1="' + f2(10 + xs[i]) + '" y1="10" x2="' + f2(10 + xs[i]) + '" y2="' + f2(10 + H) + '" stroke="' + INK + '" stroke-width="2.5"/>';
+      for (i = 1; i < ys.length - 1; i++) if (inner.across) s += '<line data-line="across" x1="10" y1="' + f2(10 + ys[i]) + '" x2="' + f2(10 + W) + '" y2="' + f2(10 + ys[i]) + '" stroke="' + INK + '" stroke-width="2.5"/>';
+    }
+    s += '<rect x="10" y="10" width="' + f2(W) + '" height="' + f2(H) + '" fill="none" stroke="' + INK + '" stroke-width="3"/></g>';
+    return svgWrap(W + 20, H + 20, s, 'a rectangle');
+  }
+  function steps5(n, c) { var a = [0]; for (var i = 1; i <= n; i++) a.push(i * c); return a; }
+  reg('fractions_grid', {
+    label: 'Rows and columns of same-size squares', grades: ['G2'],
+    tiers: function () { return GR5; },
+    defaultTier: function () { return 1; },
+    pick: function (r, t, P) {
+      for (var tries = 0; tries < 300; tries++) {
+        var rows = ri(r, 2, 5), cols = ri(r, 2, 5);
+        if (rows * cols < t.lo || rows * cols > t.hi) continue;
+        var wide = (P.form === 'same' && r() < 0.5) ? { dir: pick(r, ['col', 'row']), at: 0 } : null;
+        if (wide) wide.at = ri(r, 0, (wide.dir === 'col' ? cols : rows) - 1);
+        return { form: P.form || 'count', rows: rows, cols: cols, wide: wide, part: P.part || '' };
+      }
+      throw new Error('fractions_grid');
+    },
+    build: function (v, P) {
+      var c = Math.min(70, Math.floor(380 / Math.max(v.rows, v.cols))), xs = steps5(v.cols, c), ys = steps5(v.rows, c), N = v.rows * v.cols;
+      var full = gridPic5(xs, ys, { down: 1, across: 1 });
+      var count = [{ text: 'Count the rows.', change: v.rows + ' rows', say: 'There are ' + v.rows + ' rows.' },
+        { text: 'Count the squares in one row.', change: v.cols + ' in each row', say: v.cols + ' squares in each row.' },
+        { text: 'Count all the squares.', change: v.rows + ' × ' + v.cols + ' = ' + N, say: v.rows + ' rows of ' + v.cols + ' is ' + N + '.' }];
+      if (v.form === 'same') {
+        if (v.wide) {
+          var add = Math.round(c * 0.45), shift = function (a, k) { return a.map(function (x, i) { return i > k ? x + add : x; }); };
+          if (v.wide.dir === 'col') xs = shift(xs, v.wide.at); else ys = shift(ys, v.wide.at);
+        }
+        var eq = !v.wide, it = ['Yes', 'No'];
+        return {
+          prompt: 'Are these same-size squares? Circle.', ans: [eq ? 'Yes' : 'No'], picture: gridPic5(xs, ys, { down: 1, across: 1 }),
+          choices: { style: 'circle', items: it, right: eq ? 0 : 1, why: eq ? ['', 'all the squares are the same size.'] : ['one ' + (v.wide.dir === 'col' ? 'column' : 'row') + ' is wider.', ''] },
+          steps: [{ text: 'Look at each row and each column.', change: eq ? 'all the same width' : 'one ' + (v.wide.dir === 'col' ? 'column' : 'row') + ' is wider', say: 'Check the sizes.' },
+            { text: 'Circle Yes or No.', change: eq ? 'Yes' : 'No', say: eq ? 'They are the same size.' : 'They are not the same size.' }],
+          mistake: 'Saying yes because the shape is cut into parts.', meta: { form: v.form, n: N }
+        };
+      }
+      if (v.form === 'draw') {
+        var pr = v.part === 'across' ? '1. Draw the lines across to make ' + v.rows + ' rows. 2. Count the squares.' : v.part === 'down' ? '1. Draw the lines down to make ' + v.cols + ' columns. 2. Count the squares.'
+          : '1. Draw lines to make ' + v.rows + ' rows and ' + v.cols + ' columns. 2. Count the squares.';
+        var pic = gridPic5(xs, ys, v.part === 'across' ? { down: 1 } : v.part === 'down' ? { across: 1 } : null);
+        return {
+          prompt: pr, frame: '[] squares', ans: [String(N)], picture: pic,
+          steps: [{ text: 'Draw the lines. Make same-size squares.', change: v.rows + ' rows, ' + v.cols + ' columns', say: 'Space the lines evenly.' }, count[2]],
+          mistake: (v.rows + v.cols) + ' = added the rows and columns.', meta: { form: v.form, keyPicture: full, n: N }
+        };
+      }
+      if (v.form === 'all') {
+        return { prompt: 'Count the squares.', frame: '[] squares', ans: [String(N)], picture: full, steps: count,
+          mistake: (v.rows + v.cols) + ' = counted one row and one column.', meta: { form: v.form, n: N } };
+      }
+      return {
+        prompt: 'Count the rows. Count the squares in one row. Count all the squares.', frame: '[] rows   [] in each row   [] squares', ans: [String(v.rows), String(v.cols), String(N)], picture: full,
+        steps: count, mistake: (v.rows + v.cols) + ' = added the rows and columns.', meta: { form: v.form, n: N }
+      };
+    }
+  });
   // ======================================================================== END ROUND 5
 
   Regen.fractions = { gcd: gcd, lcm: lcm, low: low, toMixed: toMixed, dstr: dstr, types: Object.keys(DEFS) };

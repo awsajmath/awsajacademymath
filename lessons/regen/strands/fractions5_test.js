@@ -272,6 +272,59 @@ solve.fractions_circleall = function (p, H) {
   return { answer: [L.join(', ')], value: (a) => a.replace(/ and /g, ', ') === L.join(', '), score };
 };
 
+// ---------------------------------------------------------- scaling (fractions_scale) and rows and columns (fractions_grid)
+const scTier = (f) => { const q = num(f); return !/\//.test(f) ? 0 : /^1\//.test(f) && q[0] === 1 && f.split('/')[0] === '1' ? 1 : qcmp(q, Q(1)) < 0 ? 2 : 3; };
+solve.fractions_scale = function (p, H) {
+  let m;
+  const it = p.choices.items;
+  if ((m = /^Circle the product that is greater than (\d+)\.$/.exec(p.prompt))) {
+    const n = +m[1], fs = it.map((s) => /^(\S+) × (\d+)$/.exec(s));
+    H.ok(fs.every((f) => f && +f[2] === n), 'fractions_scale: each product has ' + n);
+    const right = fs.map((f, i) => [f, i]).filter(([f]) => qcmp(num(f[1]), Q(1)) > 0).map(([, i]) => i);
+    H.ok(right.length === 1, 'fractions_scale: one product is greater');
+    return { answer: [it[right[0]]], right: right[0], score: [/\//.test(fs[right[0]][1]) ? 1 : 0] };
+  }
+  let f, n;
+  if ((m = /^Circle\. Is (\S+) × (\d+) greater or less than (\d+)\?$/.exec(p.prompt))) { H.ok(m[2] === m[3], 'fractions_scale: the same number'); f = m[1]; n = m[3]; }
+  else if ((m = /^Circle\. Is (\S+) greater or less than 1\?$/.exec(p.prompt))) { f = m[1]; n = '1'; }
+  else { m = /^(\S+) × (\d+) ○ (\d+)$/.exec(p.frame); H.ok(!!m && m[2] === m[3] && /^Compare\. Do not multiply\./.test(p.prompt), 'fractions_scale: a compare frame'); f = m[1]; n = m[3]; }
+  const c = qcmp(num(f), Q(1)), want = p.frame ? (c > 0 ? '>' : c < 0 ? '<' : '=') : c > 0 ? 'greater' : 'less';
+  const i = it.indexOf(want);
+  H.ok(i >= 0, 'fractions_scale: the answer is a choice');
+  return { answer: [want], right: i, score: [scTier(f)] };
+};
+function readGrid(H, svg) {
+  const g = H.part(svg, 'grid'), r = /<rect x="([\d.]+)" y="([\d.]+)" width="([\d.]+)" height="([\d.]+)"/.exec(g);
+  const xs = [...g.matchAll(/data-line="down" x1="([\d.]+)"/g)].map((x) => +x[1]), ys = [...g.matchAll(/data-line="across" x1="[\d.]+" y1="([\d.]+)"/g)].map((x) => +x[1]);
+  const X = [+r[1], ...xs, +r[1] + +r[3]], Y = [+r[2], ...ys, +r[2] + +r[4]];
+  const w = X.slice(1).map((x, i) => x - X[i]), h = Y.slice(1).map((y, i) => y - Y[i]);
+  const all = w.concat(h), same = Math.max(...all) - Math.min(...all) < 0.05;
+  return { cols: xs.length + 1, rows: ys.length + 1, down: xs.length, across: ys.length, same, W: +r[3], H: +r[4] };
+}
+const grBand = (n) => (n <= 6 ? 0 : n <= 12 ? 1 : 2);
+solve.fractions_grid = function (p, H) {
+  const G = readGrid(H, p.picture);
+  if (/^Are these same-size squares\?/.test(p.prompt)) {
+    H.ok(G.down > 0 && G.across > 0, 'fractions_grid: the rectangle is cut both ways');
+    const i = G.same ? 0 : 1;
+    return { answer: [p.choices.items[i]], right: i, score: [grBand(G.rows * G.cols)] };
+  }
+  let m, rows = G.rows, cols = G.cols;
+  if ((m = /^1\. Draw (?:lines to make (\d+) rows and (\d+) columns|the lines across to make (\d+) rows|the lines down to make (\d+) columns)\. 2\. Count the squares\.$/.exec(p.prompt))) {
+    if (m[1]) { H.ok(G.down === 0 && G.across === 0, 'fractions_grid: draw: an empty rectangle'); rows = +m[1]; cols = +m[2]; }
+    else if (m[3]) { H.ok(G.across === 0 && G.down > 0, 'fractions_grid: draw across: the columns are there'); rows = +m[3]; }
+    else { H.ok(G.down === 0 && G.across > 0, 'fractions_grid: draw down: the rows are there'); cols = +m[4]; }
+    H.ok(Math.abs(G.W / cols - G.H / rows) < 0.05, 'fractions_grid: the rows and columns make squares');
+    const k = readGrid(H, p.meta.keyPicture);
+    H.ok(k.rows === rows && k.cols === cols && k.same, 'fractions_grid: the key shows the squares');
+    return { answer: [String(rows * cols)], score: [grBand(rows * cols)] };
+  }
+  H.ok(G.same, 'fractions_grid: same-size squares');
+  if (/^Count the squares\.$/.test(p.prompt)) return { answer: [String(rows * cols)], score: [grBand(rows * cols)] };
+  H.ok(/^Count the rows\. Count the squares in one row\. Count all the squares\.$/.test(p.prompt), 'fractions_grid: a known question');
+  return { answer: [String(rows), String(cols), String(rows * cols)], score: [grBand(rows * cols)] };
+};
+
 const params = {
   fractions_claim: ['fracof', 'unit', 'whole', 'cmpfrac', 'cmpdec', 'next', 'round', 'fracdec', 'pvw', 'mixsum', 'decsum', 'equiv'].map((k, i) => ({ kind: k, ask: ['tf', 'yesno', 'agree'][i % 3] }))
     .concat([].concat(...Object.entries({ fracof: 5, unit: 3, whole: 3, cmpfrac: 6, cmpdec: 4, next: 4, round: 6, fracdec: 4, pvw: 4, mixsum: 5, finished: 4, decsum: 4, equiv: 3 })
@@ -290,12 +343,15 @@ const params = {
       { kind: 'max', vals: 'frac' }, { kind: 'min', vals: 'frac' }, { kind: 'roundto', one: 1 }, { kind: 'divten', one: 1 }, { kind: 'sum', bond: 1, one: 1 },
       { kind: 'same', lead: 'Circle all the ways to show {x}.', tform: 'words' }, { kind: 'whole', grades: ['G2'] },
       { kind: 'digit', lead: 'Circle all that have {x}.' }, { kind: 'sum', bond: 1, lead: 'Circle the 2 bonds that make {x}.' }, { kind: 'sum', lead: 'Circle all the additions that make {x}.' },
-      { kind: 'eqdec', one: 1, lead: 'Circle the one equal to {x}.' }])
+      { kind: 'eqdec', one: 1, lead: 'Circle the one equal to {x}.' }]),
+  fractions_scale: ['gl', 'cmp', 'one', 'prod'].map((f) => ({ form: f })),
+  fractions_grid: ['count', 'all', 'draw', 'same'].map((f) => ({ form: f })).concat([{ form: 'draw', part: 'across' }, { form: 'draw', part: 'down' }])
 };
 
 const pages = [
   [[{ type: 'fractions_claim', params: { grade: 'G4', kind: 'round', ask: 'tf' } }], { count: 8, level: 'mixed' }],
   [[{ type: 'fractions_claim', params: { grade: 'G3', kind: 'cmpdec', ask: 'yesno' } }], { count: 8, level: 'same' }],
+  [[{ type: 'fractions_scale', params: { grade: 'G5', form: 'cmp' } }, { type: 'fractions_grid', params: { grade: 'G2', form: 'count' } }], { count: 6, level: 'mixed' }],
   [[{ type: 'fractions_shapepick', params: { grade: 'G1', ask: 'half' } }, { type: 'fractions_shade', params: { grade: 'G1', form: 'write' } }], { count: 8, level: 'mixed' }]
 ];
 

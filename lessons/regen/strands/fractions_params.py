@@ -455,3 +455,59 @@ def circleall_params(text, answer, pic, P):
 ROUND5_PARAMS["fractions_circleall"] = circleall_params
 ROUND5_RULES.append({"type": "fractions_circleall", "grades": "G1 G2 G3 G4 G5", "note": "round 5: circle all (or the one): numbers between, greater, round to, equal, equivalent, sums",
                      "pattern": CIRCLEALL_PATTERN})
+
+
+# ---------------------------------------------------------------- round 5e: scaling (fractions_scale), 5f: rows and columns (fractions_grid)
+SCALE_PATTERN = (r"^(?:\| )?(?:Circle\. Is (\S+) × \d+ greater or less than \d+\?|Circle\. Is (\d+/\d+) greater or less than 1\?"
+                 r"|Compare\.(?: Do not multiply\.)? Circle >, (\S+) × \d+ ○ \d+ < > =|Circle the product that is greater than \d+\.)(?: ?\|.*| .*)?$")
+
+
+def _sc_tier(f):
+    if "/" not in f:
+        return 0
+    n, d = (int(x) for x in f.split("/"))
+    return 1 if n == 1 else 2 if n < d else 3
+
+
+def scale_params(text, answer, pic, P):
+    m = re.match(SCALE_PATTERN, text)
+    if not m:
+        return {}
+    if m.group(1):
+        return {"key": None, "form": "gl", "tier": _sc_tier(m.group(1))}
+    if m.group(2):
+        return {"key": None, "form": "one", "tier": _sc_tier(m.group(2)) - 1}
+    if m.group(3):
+        return {"key": None, "form": "cmp", "tier": _sc_tier(m.group(3))}
+    return {"key": None, "form": "prod", "tier": 1 if re.search(r"\d/\d+ ×", text) else 0}
+
+
+GRID_PATTERN = (r"^(?:\| )?(?:Count the rows\. Count the squares in one row\. Count all the squares\."
+                r"|1\. Draw lines to make (\d) rows and (\d) columns\. 2\. Count the squares\."
+                r"|1\. Draw the lines (?:across|down) to make \d (?:rows|columns)\. 2\. Count the squares\."
+                r"|Are these same-size squares\? Circle\.|Count the squares\. \[PIC\])(?: ?\|.*)?$")
+
+
+def grid_params(text, answer, pic, P):
+    m = re.match(GRID_PATTERN, text)
+    if not m:
+        return {}
+    t, Q = re.sub(r"^\| ", "", text), {"key": None, "tier": 1}
+    if m.group(1):
+        n = int(m.group(1)) * int(m.group(2))
+        return dict(Q, form="draw", tier=0 if n <= 6 else 1 if n <= 12 else 2)
+    d = re.match(r"1\. Draw the lines (across|down)", t)
+    if d:
+        return dict(Q, form="draw", part=d.group(1))
+    if t.startswith("Are these"):
+        return dict(Q, form="same")
+    if t.startswith("Count the squares"):
+        return dict(Q, form="all")
+    return dict(Q, form="count")
+
+
+ROUND5_PARAMS.update(fractions_scale=scale_params, fractions_grid=grid_params)
+ROUND5_RULES += [
+    {"type": "fractions_scale", "grades": "G5", "note": "round 5: multiplication as scaling: greater or less, compare without multiplying", "pattern": SCALE_PATTERN},
+    {"type": "fractions_grid", "grades": "G2", "note": "round 5: rows and columns of same-size squares: count, draw, same size", "pattern": GRID_PATTERN},
+]
