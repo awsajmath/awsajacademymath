@@ -488,8 +488,10 @@ def main():
     rs, skipped = rows()
     by_type, by_grade, total_grade, lessons = Counter(), defaultdict(Counter), Counter(), defaultdict(set)
     samples = defaultdict(list)
+    wp = {k: v["type"] for k, v in json.loads((Path(__file__).resolve().parent / "banks" / "wp_tags.json").read_text(encoding="utf-8"))["tags"].items()}
     for r in rs:
-        t = classify(r["text"], r["grade"], r["answer"])
+        # a word problem tagged by hand (banks/wp_tags.json) counts once, under its bank type
+        t = wp.get(f"{r['lesson']}|{r['part']}|{r['n']}") or classify(r["text"], r["grade"], r["answer"])
         total_grade[r["grade"]] += 1
         key = t or "not yet"
         by_type[key] += 1

@@ -574,13 +574,21 @@ def tiers_for(items):
     return res
 
 
+def wp_tags():
+    """lessonId|part|n -> the word-problem bank type of its hand tag (lessons/regen/banks/wp_tags.json)"""
+    tags = json.loads((HERE / "banks" / "wp_tags.json").read_text(encoding="utf-8"))["tags"]
+    return {k: v["type"] for k, v in tags.items()}
+
+
 def run(f, nsamples):
     strand, nyet, rules = load_rules(f)
     rs, skipped = strand_rows(strand)
     by_type, by_grade, total_grade, lessons = Counter(), defaultdict(Counter), Counter(), defaultdict(set)
     samples = defaultdict(list)
+    wp = wp_tags()
     for r in rs:
-        t = classify(r["text"], r["grade"], nyet, rules, r.get("pictext", ""))
+        # a word problem tagged by hand (banks/wp_tags.json) counts once, under its bank type, before the strand's rules
+        t = wp.get(f"{r['lesson']}|{r['part']}|{r['n']}") or classify(r["text"], r["grade"], nyet, rules, r.get("pictext", ""))
         key = t or "not yet"
         total_grade[r["grade"]] += 1
         by_type[key] += 1
