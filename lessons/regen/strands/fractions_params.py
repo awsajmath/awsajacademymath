@@ -19,6 +19,13 @@ import re
 CHOICES = re.compile(r"\ba\) (.+?) b\) (.+?)(?: c\) (.+?))?(?: d\) (.+?))?\s*$")
 
 
+# the types that answer with words or letters of their own (their build makes the choices): never the number choices form
+NO_CHOICES = {"fractions_equal_shape"}
+
+
+ROUND5_PARAMS = {}  # round 5 types' own params readers (filled at the end of this file)
+
+
 def _pic_text(pic):
     svg = getattr(pic, "svg", "") or ""
     if not svg:
@@ -31,7 +38,7 @@ def wording(t, text, answer="", pic=(), P=None):
     import coverage_strands as cs  # noqa: E402
     Q = {}
     m = CHOICES.search(text)
-    if m:
+    if m and t not in NO_CHOICES:
         Q["form"] = "choices"
         n = sum(1 for g in m.groups() if g)
         if n == 3:
@@ -81,6 +88,10 @@ def wording(t, text, answer="", pic=(), P=None):
         if Q["ask"] != "groups" and Q["yn"] != "yesno" and Q["ask"] != "equal":
             Q.pop("yn")
         Q["key"] = None
+    if t == "fractions_claim":
+        Q.update(claim_params(text))
+    if t in ROUND5_PARAMS:
+        Q.update(ROUND5_PARAMS[t](text, answer, pic, P or {}))
     if t == "fractions_addsub" and "op" not in (P or {}):
         # the sum is in the picture ("3 1 4 − 1 1 2 =" is 3 1/4 − 1 1/2): its sign, mixed numbers and denominators
         f = re.match(r"^(?:(\d+) )?(\d+) (\d+) ([+−]) (?:(\d+) )?(\d+) (\d+) =", _pic_text(pic))
@@ -117,3 +128,124 @@ def wording(t, text, answer="", pic=(), P=None):
             else:
                 Q.update(order="kx", kind="mixed")
     return Q
+
+
+# ---------------------------------------------------------------- round 5 (18 Dec): fractions_claim (Tiny says ...)
+# The claim sentences the type makes, each with its kind; the lesson's own sentence gives the kind and its tier (Same).
+_F5 = r"(?:\d+ )?\d+/\d+"
+_D5 = r"\d[\d,]*\.\d+|\d[\d,]*"
+CLAIM_SENTS = [
+    ("fracof", r"(?:Half|A quarter|\d+/\d+) of \d+ (?:is|=) \d+"),
+    ("unit", r"\d+/\d+ is a unit fraction"),
+    ("whole", r"(?:\d+/\d+|\d+ (?:halves|thirds|quarters|fifths|sixths)) is (?:less than|equal to|more than) 1 whole"),
+    ("cmpfrac", r"\d+/\d+ (?:is (?:greater|less) than|[<>]) \d+/\d+"),
+    ("cmpdec", r"\d+\.\d+ (?:is (?:greater|less) than|[<>]) \d+\.\d+"),
+    ("next", r"After \d+\.\d+ comes \d+\.\d+|\d+\.\d+, \d+\.\d+, \d+\.\d+"),
+    ("round", r"\d+\.\d+ rounds (?:down |up )?to \d+(?:\.\d+)?(?: to 1 decimal place| to the nearest tenth)?|\d+\.\d+ rounded to the nearest whole number is \d+"),
+    ("fracdec", r"\d+/\d+ = 0\.\d+"),
+    ("pvw", r"\d ones, \d tenths and \d thousandths? is \d+\.\d+|\d ones and \d (?:tenths|hundredths) is \d+\.\d+|\d+ thousandths (?:is|as) 0\.\d+"),
+    ("equiv", r"\d+/\d+ (?:=|is equal to|is equivalent to) \d+/\d+"),
+    ("mixsum", _F5 + r" [+−] " + _F5 + r" = (?:" + _F5 + r"|\d+)|\d+ \d+/\d+ × \d+ = \d+ \d+/\d+"),
+    ("decsum", r"0\.\d \+ 0\.\d = [\d.]+|\d\.\d − \d\.\d\d = [\d.]+|\d+\.\d × \d = [\d,.]+|\d ÷ 0\.\d = [\d.]+"),
+]
+CLAIM_SENT_RX = "(?:" + "|".join("(?:" + rx + ")" for k, rx in CLAIM_SENTS) + ")"
+CLAIM_LEAD = r"(?:(?:Tiny|[A-Z][a-z]+) (?:says|counts|writes)(?::|,)? “?|True or false\? )"
+CLAIM_TAIL = r"(?:,? because [^|]*?|\. [A-Z][^|]*?)?\.?”?\.?"
+CLAIM_ASK = (r"(?: (?:Is \w+ (?:right|correct|finished)\?|Is the answer finished\?|Circle (?:True or False|Yes or No|yes or no|Agree or Disagree)\.|"
+             r"Do you agree\?|True or false\?|Explain(?: why)?\.|Write the next number\.))+")
+CLAIM_PATTERN = "^" + CLAIM_LEAD + "(" + CLAIM_SENT_RX + ")" + CLAIM_TAIL + CLAIM_ASK + r" \| (?:True False|Yes No|Agree Disagree)\b(?!.*(?:True False|Yes No).*(?:True False|Yes No))"
+
+
+def _q(s):
+    from fractions import Fraction
+    s = s.replace(",", "")
+    m = re.match(r"^(\d+) (\d+)/(\d+)$", s)
+    if m:
+        return Fraction(int(m.group(1)) * int(m.group(3)) + int(m.group(2)), int(m.group(3)))
+    return Fraction(s) if "/" in s else Fraction(s)
+
+
+def claim_params(text):
+    """kind, tier, ask, who, exp, sym, eq, form of a lesson's claim ("Tiny says 4 2/9 + 5/9 = 7/9. Is Tiny right?"); {} when
+    the sentence is not one the type makes"""
+    m = re.match(CLAIM_PATTERN, text)
+    if not m:
+        return {}
+    s = m.group(1)
+    s = re.sub(r"^(\d+) thousandths as ", r"\1 thousandths is ", s)
+    kind = next(k for k, rx in CLAIM_SENTS if re.fullmatch(rx, s))
+    Q = {"kind": kind}
+    head = text.split(" | ")[0]
+    Q["ask"] = "finished" if "finished" in head else "tf" if re.search(r"True or False|True or false", head) else "agree" if re.search(r"agree", head, re.I) else "yesno"
+    if kind == "mixsum" and Q["ask"] == "finished":
+        Q["kind"] = kind = "finished"
+    if head.startswith("True or false?"):
+        Q["who"] = "none"
+    if "Explain" in head:
+        Q["exp"] = 1
+    if re.search(r" [<>] ", s):
+        Q["sym"] = 1
+    if kind == "next" and "," in s:
+        Q["form"] = "count"
+    t = 0
+    if kind == "fracof":
+        f = re.match(r"(Half|A quarter|(\d+)/(\d+)) of (\d+) (is|=)", s)
+        if f.group(5) == "=":
+            Q["eq"] = 1
+        t = 0 if f.group(1) == "Half" else 1 if f.group(1) == "A quarter" else 2 if f.group(2) == "1" else 4 if int(f.group(4)) > 60 else 3
+    elif kind == "unit":
+        d = int(re.match(r"\d+/(\d+)", s).group(1))
+        t = 0 if d <= 4 else 1 if d <= 10 else 2
+    elif kind == "whole":
+        f = re.match(r"(\d+)/(\d+)", s)
+        t = 0 if not f else 2 if int(f.group(1)) > int(f.group(2)) else 1
+    elif kind == "cmpfrac":
+        a, b = re.findall(r"(\d+)/(\d+)", s)
+        ds = {int(a[1]), int(b[1])}
+        t = 0 if a[1] == b[1] else 1 if a[0] == b[0] == "1" else 2 if a[0] == b[0] else 4 if ds == {10, 100} else 5 if ds == {100, 1000} else 3
+    elif kind == "cmpdec":
+        dps = [len(x) for x in re.findall(r"\.(\d+)", s)]
+        mx, mix = max(dps), len(set(dps)) > 1
+        t = 0 if mx == 1 else 1 if mx == 2 else 3 if mix else 2
+    elif kind == "next":
+        x = re.findall(r"\d+\.\d+", s)[-2]
+        dp = len(x.split(".")[1])
+        t = (0 if dp == 1 else 2) + (1 if int(x.split(".")[0]) > 0 or x.endswith(".99") else 0)
+    elif kind == "round":
+        x, y = re.findall(r"\d+(?:\.\d+)?", s)[:2]
+        frm = len(x.split(".")[1])
+        to = 1 if re.search(r"decimal place|tenth", s) or "." in y else 0
+        nd = int(x.replace(".", "")[-1]) if frm - to == 1 else int(x.split(".")[1][to])
+        if to == 1:
+            t = 5 if x.split(".")[1][0] == "9" and int(x[-1]) >= 5 else 4
+        elif frm == 2:
+            t = 3
+        else:
+            t = 1 if nd == 5 else 2 if float(x) >= 10 else 0
+    elif kind == "fracdec":
+        d = int(re.match(r"\d+/(\d+)", s).group(1))
+        t = 0 if d == 10 else 1 if d == 100 else 2 if d <= 5 else 3
+    elif kind == "pvw":
+        t = 2 if "thousandth" in s and "ones" in s else 3 if "thousandths" in s else 0 if "tenths" in s else 1
+    elif kind == "equiv":
+        a, b = re.findall(r"(\d+)/(\d+)", s)
+        t = 0 if a[0] == "1" else 2 if int(a[1]) > int(b[1]) else 1
+    elif kind in ("mixsum", "finished"):
+        f = re.match("(" + _F5 + ") ([+−×]) (" + _F5 + r"|\d+) =", s)
+        A, op, B = f.group(1), f.group(2), f.group(3)
+        da, db = int(A.split("/")[1]), int(B.split("/")[1]) if "/" in B else 0
+        ma, mb = " " in A, " " in B
+        if kind == "finished":
+            t = 2 if op == "×" else 0 if da == db else 1 if (da % db == 0 or db % da == 0) else 3
+        else:
+            t = 0 if not ma and not mb and da == db else 1 if ma and not mb and op == "+" else 2 if ma and not mb else 3 if not ma and not mb else 4
+    elif kind == "decsum":
+        t = "+−×÷".index(re.search(r" ([+−×÷]) ", s).group(1))
+    Q["tier"] = t
+    Q["key"] = None
+    return Q
+
+
+# ---------------------------------------------------------------- round 5: the other types' rules and params
+ROUND5_RULES = []
+ROUND5_SKIP = []

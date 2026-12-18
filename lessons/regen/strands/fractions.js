@@ -799,10 +799,11 @@
   // ================================================================ 13. fraction × whole number
   reg('fractions_times_whole', {
     label: 'Multiply a fraction by a whole number', grades: ['G4', 'G5'], defaults: { G4: 1, G5: 3 },
-    tiers: function () { return [{ kind: 'unit', big: 0, pic: 1, simple: 1 }, { kind: 'unit', big: 0, pic: 0, simple: 1 }, { kind: 'non', big: 0, pic: 0 }, { kind: 'non', big: 1, pic: 0 }, { kind: 'mixed', big: 1, pic: 0 }]; },
+    tiers: function () { return [{ kind: 'unit', big: 0, pic: 1, simple: 1 }, { kind: 'unit', big: 0, pic: 0, simple: 1 }, { kind: 'non', big: 0, pic: 0 }, { kind: 'non', big: 1, pic: 0 }, { kind: 'mixed', big: 1, pic: 0, small: 1 }, { kind: 'mixed', big: 1, pic: 0 }]; },
     pick: function (r, t, P) {
       for (var tries = 0; tries < 1000; tries++) {
-        var d = ri(r, 3, 12), n = t.kind === 'unit' ? 1 : ri(r, 2, d - 1), k = ri(r, 2, t.big ? 9 : 6), w = t.kind === 'mixed' ? ri(r, 1, 4) : 0;
+        // small (18 Dec): a mixed number of small numbers (2 1/5 × 3: all 5 or less), the lesson's own size
+        var d = t.small ? ri(r, 3, 5) : ri(r, 3, 12), n = t.kind === 'unit' ? 1 : ri(r, t.small ? 1 : 2, d - 1), k = t.small ? ri(r, 2, 5) : ri(r, 2, t.big ? 9 : 6), w = t.kind === 'mixed' ? ri(r, 1, t.small ? 3 : 4) : 0;
         if (gcd(n, d) !== 1) continue;
         var N = (w * d + n) * k;
         if (N % d === 0 || gcd(N % d, d) !== 1) continue;
@@ -1113,8 +1114,9 @@
 
   // ================================================================ 22. round decimals
   reg('fractions_dec_round', {
-    label: 'Round decimals', grades: ['G3', 'G4', 'G5'], defaults: { G3: 1, G4: 3, G5: 3 },
-    tiers: function () { return [{ from: 1, to: 0, kind: 'clear', simple: 1 }, { from: 1, to: 0, kind: 'half' }, { from: 2, to: 0, kind: 'clear', simple: 1 }, { from: 2, to: 1, kind: 'clear', simple: 1 }, { from: 2, to: 1, kind: 'bridge' }, { from: 3, to: 2, kind: 'clear' },
+    label: 'Round decimals', grades: ['G3', 'G4', 'G5'], defaults: { G3: 1, G4: 4, G5: 4 },
+    // { from: 1, to: 0, big: 1 } (18 Dec): a whole part 20 to 99 (21.8 to the nearest whole number), the G3 lessons' own size
+    tiers: function () { return [{ from: 1, to: 0, kind: 'clear', simple: 1 }, { from: 1, to: 0, kind: 'half' }, { from: 1, to: 0, kind: 'clear', big: 1 }, { from: 2, to: 0, kind: 'clear', simple: 1 }, { from: 2, to: 1, kind: 'clear', simple: 1 }, { from: 2, to: 1, kind: 'bridge' }, { from: 3, to: 2, kind: 'clear' },
       { from: 3, to: 2, kind: 'clear', big: 1 }]; }, // the last (11 Dec): a whole part 20 to 99 (22.745 to the nearest hundredth)
     pick: function (r, t) {
       for (var tries = 0; tries < 2000; tries++) {
@@ -2052,6 +2054,231 @@
     { label: 'G5, 3/8 by short division', params: { grade: 'G5', tier: 4 }, values: { form: 'dec', a: 3, b: 8 }, src: 'G5 Fractions as division · You Do 4 (exact)' }]);
   demo('fractions_dec_div_dec', [{ label: 'G5, how many 0.2s in 1', params: { grade: 'G5', tier: 0 }, values: { A: 10, k: 2, dp: 1, pic: 1, kind: 0 }, src: 'G5 Divide by a decimal · I Do 1 (exact)' },
     { label: 'G5, 1.2 ÷ 0.3', params: { grade: 'G5', tier: 2 }, values: { A: 12, k: 3, dp: 1, pic: 0, kind: 1 }, src: 'G5 Divide by a decimal · I Do 2 (exact)' }]);
+
+  // ======================================================================== ROUND 5 (18 Dec): Tiny checks, circle the
+  // shape, shade it, circle all, lettered picks, grids, scaling. Sections 5a ... 5h.
+  // ---- rationals (exact): {n, d}
+  function q5(n, d) { d = d == null ? 1 : d; if (d < 0) { n = -n; d = -d; } var g = gcd(n, d) || 1; return { n: n / g, d: d / g }; }
+  function qa5(a, b) { return q5(a.n * b.d + b.n * a.d, a.d * b.d); }
+  function qs5(a, b) { return q5(a.n * b.d - b.n * a.d, a.d * b.d); }
+  function qm5(a, b) { return q5(a.n * b.n, a.d * b.d); }
+  function qd5(a, b) { return q5(a.n * b.d, a.d * b.n); }
+  function qeq5(a, b) { return a.n * b.d === b.n * a.d; }
+  function qcmp5(a, b) { return a.n * b.d - b.n * a.d; }
+  function qdec5(s) { s = String(s).replace(/,/g, ''); var p = s.split('.'); return q5(Number(p[0] + (p[1] || '')), Math.pow(10, (p[1] || '').length)); }
+  // a decimal string of a rational with a terminating decimal (dp places at least)
+  function decOf5(a, dp) { var f = 1, k = 0; while ((a.n * f) % a.d && k < 8) { f *= 10; k++; } k = Math.max(k, dp || 0); var u = a.n * Math.pow(10, k) / a.d; var s = dstr(Math.round(u), k); var p = s.split('.'); p[0] = K.fmt(Number(p[0])); return p.join('.'); }
+  // a mixed number string: "2 3/5", "3/5", "4"
+  function mixOf5(a) { var w = Math.floor(a.n / a.d), n = a.n % a.d; return n === 0 ? String(w) : (w ? w + ' ' + n + '/' + a.d : n + '/' + a.d); }
+  var TF5 = ['True', 'False'], YN5 = ['Yes', 'No'], AG5 = ['Agree', 'Disagree'];
+  var PLW5 = { 2: ['half', 'halves'], 3: ['third', 'thirds'], 4: ['quarter', 'quarters'], 5: ['fifth', 'fifths'], 6: ['sixth', 'sixths'], 8: ['eighth', 'eighths'], 10: ['tenth', 'tenths'] };
+  function partWord5(n, d) { return n + ' ' + PLW5[d][n === 1 ? 0 : 1]; }
+
+  // ================================================================ 5a. fractions_claim: Tiny says ... True or False / Yes or No
+  // One claim, said by Tiny (the engine gives the problem's own name) or by no one; right about half the time, and when it
+  // is wrong it is the real mistake of its kind. params.kind (the claim's kind), params.ask: tf (Circle True or False),
+  // yesno (Is Tiny right? Circle Yes or No), agree (Do you agree?), finished (Is Tiny finished?); params.who 'none' (no
+  // speaker: "True or false? ..."); params.exp (the lesson also asks Explain.); params.sym (compare with < >, not words);
+  // params.eq ("=" instead of "is" in a fraction of an amount); params.form 'count' (next: "Tiny counts: 0.8, 0.9, 0.10.").
+  // The tiers of each kind go from small to big numbers (every tier is a step: simple).
+  var CL5 = {
+    fracof: [{ f: 'half', hi: 10 }, { f: 'quarter', hi: 20 }, { f: 'unit', hi: 50 }, { f: 'non', hi: 60 }, { f: 'non', lo: 61, hi: 240 }],
+    unit: [{ lo: 2, hi: 4 }, { lo: 5, hi: 10 }, { lo: 11, hi: 20 }],
+    whole: [{ words: 1 }, { words: 0 }, { words: 0, imp: 1 }],
+    cmpfrac: [{ k: 'den' }, { k: 'unit' }, { k: 'num' }, { k: 'rel' }, { k: 'th' }, { k: 'ht' }],
+    cmpdec: [{ m: 1 }, { m: 2, mix: 1 }, { m: 3 }, { m: 3, mix: 1 }],
+    next: [{ dp: 1, w: 0 }, { dp: 1, w: 1 }, { dp: 2, w: 0 }, { dp: 2, w: 1 }],
+    round: [{ from: 1, to: 0, k: 'clear' }, { from: 1, to: 0, k: 'half' }, { from: 1, to: 0, k: 'big' }, { from: 2, to: 0, k: 'clear' }, { from: 2, to: 1, k: 'clear' }, { from: 2, to: 1, k: 'bridge' }],
+    fracdec: [{ ds: [10] }, { ds: [100] }, { ds: [2, 4, 5] }, { ds: [20, 25, 50] }],
+    pvw: [{ k: 'ot' }, { k: 'oh' }, { k: 'oth' }, { k: 'th' }],
+    mixsum: [{ k: 'ff' }, { k: 'mf' }, { k: 'mfsub' }, { k: 'rel' }, { k: 'mmsub' }],
+    finished: [{ k: 'same' }, { k: 'rel' }, { k: 'times' }, { k: 'any' }],
+    decsum: [{ k: 'tadd' }, { k: 'sub' }, { k: 'mul' }, { k: 'div' }],
+    equiv: [{ k: 'unit' }, { k: 'non' }, { k: 'big' }]
+  };
+  Object.keys(CL5).forEach(function (k) { CL5[k].forEach(function (t) { t.simple = 1; }); });
+  function fstr5(n, d) { return n + '/' + d; }
+  function claimPick5(kind, r, t, P) {
+    var truth = r() < 0.5;
+    for (var tries = 0; tries < 3000; tries++) {
+      var s, right, why, work, d, n, a, b, x, y, A, B;
+      if (kind === 'fracof') {
+        var dd = t.f === 'half' ? 2 : t.f === 'quarter' ? 4 : ri(r, t.f === 'unit' ? 2 : 3, 10), aa = t.f === 'non' ? ri(r, 2, dd - 1) : 1;
+        if (gcd(aa, dd) > 1 && t.f === 'non') continue;
+        var tot = dd * ri(r, 1, Math.floor(t.hi / dd)); if (tot < (t.lo || 4) || tot > t.hi) continue;
+        var C = tot / dd * aa, W, F = t.f === 'half' ? 'Half' : t.f === 'quarter' ? 'A quarter' : fstr5(aa, dd);
+        if (t.f === 'half') { W = C + (r() < 0.5 ? 1 : -1); why = 'it is one off. Half of ' + tot + ' is ' + C + '.'; }
+        else if (t.f === 'quarter') { W = tot / 2; why = 'that is half, not a quarter.'; }
+        else if (t.f === 'unit') { W = tot - tot / dd; why = 'that takes 1/' + dd + ' away.'; }
+        else if (tot % aa === 0 && r() < 0.5) { W = tot / aa; why = 'that divides by the numerator.'; }
+        else { W = tot / dd; why = 'that is only one part, 1/' + dd + '.'; }
+        if (W === C || W <= 0) continue;
+        s = F + ' of ' + tot + (P.eq ? ' = ' : ' is ') + (truth ? C : W);
+        right = F.replace('A quarter', 'a quarter').replace('Half', 'half') + ' of ' + tot + ' is ' + C; work = tot + ' ÷ ' + dd + ' = ' + (tot / dd) + (aa > 1 ? ', × ' + aa + ' = ' + C : '');
+      } else if (kind === 'unit') {
+        d = ri(r, t.lo, t.hi); n = truth ? 1 : ri(r, 2, d - 1); if (n >= d) continue;
+        s = fstr5(n, d) + ' is a unit fraction'; right = n === 1 ? fstr5(n, d) + ' has 1 on top' : fstr5(n, d) + ' has ' + n + ' on top, not 1';
+        why = 'a unit fraction has 1 on top.'; work = 'Look at the numerator.';
+      } else if (kind === 'whole') {
+        d = t.words ? pick(r, [2, 3, 4]) : ri(r, 2, t.imp ? 12 : 6);
+        n = t.imp ? d + ri(r, 1, d) : d + ri(r, -1, 0); if (n < 1) continue;
+        var rel = n < d ? 'less than' : n === d ? 'equal to' : 'more than', rels = ['less than', 'equal to', 'more than'];
+        var said = truth ? rel : pick(r, rels.filter(function (q) { return q !== rel; }));
+        var nm = t.words ? partWord5(n, d) : fstr5(n, d);
+        s = nm + ' is ' + said + ' 1 whole'; right = nm + ' is ' + rel + ' 1 whole';
+        why = n === d ? d + ' parts out of ' + d + ' make 1 whole.' : 'there are ' + d + ' parts in 1 whole.'; work = d + ' ' + (t.words ? PLW5[d][1] : 'parts') + ' make 1 whole.';
+      } else if (kind === 'cmpfrac') {
+        if (t.k === 'den') { d = ri(r, 4, 12); a = ri(r, 1, d - 1); b = ri(r, 1, d - 1); A = q5(a, d); B = q5(b, d); x = fstr5(a, d); y = fstr5(b, d); }
+        else if (t.k === 'unit') { a = ri(r, 2, 12); b = ri(r, 2, 12); A = q5(1, a); B = q5(1, b); x = fstr5(1, a); y = fstr5(1, b); }
+        else if (t.k === 'num') { n = ri(r, 2, 7); a = ri(r, n + 1, 12); b = ri(r, n + 1, 12); A = q5(n, a); B = q5(n, b); x = fstr5(n, a); y = fstr5(n, b); }
+        else if (t.k === 'rel') { var d1 = ri(r, 2, 6), m = ri(r, 2, 3), d2 = d1 * m, a1 = ri(r, 1, d1 - 1), a2 = ri(r, 1, d2 - 1); if (a1 === a2) continue; A = q5(a2, d2); B = q5(a1, d1); x = fstr5(a2, d2); y = fstr5(a1, d1); }
+        else if (t.k === 'th') { a = ri(r, 1, 9); b = ri(r, 11, 99); if (b % 10 === 0) continue; A = q5(b, 100); B = q5(a, 10); x = fstr5(b, 100); y = fstr5(a, 10); }
+        else { a = ri(r, 1, 9); b = ri(r, 2, 99); if (b % 10 === 0 || a === b) continue; A = q5(b, 1000); B = q5(a, 100); x = fstr5(b, 1000); y = fstr5(a, 100); }
+        if (x === y || qeq5(A, B)) continue;
+        if (r() < 0.5) { var tx = x; x = y; y = tx; var tA = A; A = B; B = tA; }
+        var gt = qcmp5(A, B) > 0, saysGt = truth ? gt : !gt;
+        s = P.sym ? x + (saysGt ? ' > ' : ' < ') + y : x + ' is ' + (saysGt ? 'greater' : 'less') + ' than ' + y;
+        right = x + (gt ? ' > ' : ' < ') + y; why = t.k === 'unit' || t.k === 'num' ? 'a bigger denominator makes smaller parts.' : 'compare the same size parts.';
+        work = t.k === 'den' ? 'Same denominator. Compare the numerators.' : t.k === 'unit' || t.k === 'num' ? 'Same numerator. Compare the size of the parts.' : 'Make the denominators the same.';
+      } else if (kind === 'cmpdec') {
+        var M = Math.pow(10, t.m), N = Math.pow(10, t.mix ? t.m - 1 : t.m), w = ri(r, 0, 9), ua = ri(r, 1, N - 1), ub = ri(r, 1, M - 1);
+        if (ua % 10 === 0 && N > 10 || ub % 10 === 0) continue;
+        if (t.mix && !(String(ub).length > String(ua).length && ub * N < ua * M)) continue;   // the longer one is the smaller (0.16 and 0.3)
+        if (!t.mix && Math.floor(ua * 10 / N) === Math.floor(ub * 10 / M)) continue;
+        x = dstr(w * N + ua, t.mix ? t.m - 1 : t.m); y = dstr(w * M + ub, t.m);
+        if (r() < 0.5) { var t2 = x; x = y; y = t2; }
+        var gt2 = qcmp5(qdec5(x), qdec5(y)) > 0, sg = truth ? gt2 : !gt2;
+        s = P.sym ? x + (sg ? ' > ' : ' < ') + y : x + ' is ' + (sg ? 'greater' : 'less') + ' than ' + y;
+        right = x + (gt2 ? ' > ' : ' < ') + y; why = 'more digits does not mean bigger. Compare the tenths first.'; work = 'Line up the decimal points. Compare the tenths.';
+      } else if (kind === 'next') {
+        var st = t.dp === 1 ? 10 : 100, w3 = t.w ? ri(r, 1, 9) : 0, u = w3 * st + (t.dp === 1 ? 9 : 10 * ri(r, 0, 8) + 9);
+        if (t.dp === 2 && t.w) u = w3 * st + 99;
+        x = dstr(u, t.dp); var nx = trim0(dstr(u + 1, t.dp)), bad = t.dp === 1 ? w3 + '.10' : t.w ? w3 + '.100' : dstr(Math.floor(u / 10), 1) + '10';
+        if (P.form === 'count') { var pr = dstr(u - 1, t.dp); s = pr + ', ' + x + ', ' + (truth ? nx : bad); right = 'after ' + x + ' comes ' + nx; }
+        else { s = 'After ' + x + ' comes ' + (truth ? nx : bad); right = 'after ' + x + ' comes ' + nx; }
+        why = '10 ' + (t.dp === 1 ? 'tenths make 1 whole.' : 'hundredths make 1 tenth.'); work = 'Add 1 ' + (t.dp === 1 ? 'tenth' : 'hundredth') + ' to ' + x + '.';
+      } else if (kind === 'round') {
+        var sh = Math.pow(10, t.from - t.to), U = t.k === 'big' ? ri(r, 10 * Math.pow(10, t.from), 100 * Math.pow(10, t.from) - 1) : ri(r, Math.pow(10, t.from), 10 * Math.pow(10, t.from) - 1);
+        var nd = Math.floor(U / (sh / 10)) % 10, kept = Math.floor(U / sh) % 10, rem = U % sh;
+        if (U % 10 === 0 || rem === 0) continue;
+        if (t.k === 'half' && (nd !== 5 || rem !== 5 * sh / 10)) continue;
+        if (t.k !== 'half' && nd === 5) continue;
+        if (t.k === 'bridge' && !(kept === 9 && nd > 5)) continue;
+        if (t.k !== 'bridge' && kept === 9 && nd >= 5) continue;
+        var dn = Math.floor(U / sh), res = rem * 2 >= sh ? dn + 1 : dn, wrong = res === dn ? dn + 1 : dn;
+        var fm = function (v) { return t.to ? dstr(v, 1) : String(v); };
+        var badS = t.k === 'bridge' ? Math.floor(dn / 10) + '.10' : fm(wrong);
+        x = dstr(U, t.from); var place = t.to ? (P.grade === 'G5' ? ' to the nearest tenth' : ' to 1 decimal place') : '';
+        s = x + ' rounds to ' + (truth ? fm(res) : badS) + place; right = x + ' rounds to ' + fm(res);
+        why = t.k === 'half' ? '5 or more rounds up.' : t.k === 'bridge' ? '10 tenths make 1 whole.' : 'look at the next digit: ' + nd + (nd >= 5 ? ' rounds up.' : ' rounds down.');
+        work = 'Find the two numbers ' + x + ' is between.';
+      } else if (kind === 'fracdec') {
+        d = pick(r, t.ds); n = ri(r, 1, d - 1); if (gcd(n, d) > 1 && d > 10 || (d === 100 && n % 10 === 0)) continue;
+        var val = q5(n, d), C2 = decOf5(val), W2;
+        if (d === 10) W2 = '0.0' + n; else if (d === 100) W2 = n < 10 ? '0.' + n : '0.0' + n;
+        else if (d <= 5) W2 = n === 1 ? '0.' + d : '0.' + n + d;   // the denominator after the point (1/4 = 0.4, 3/4 = 0.34)
+        else W2 = '0.' + n;   // the numerator after the point (3/20 = 0.3)
+        if (qeq5(qdec5(W2), val)) continue;
+        s = fstr5(n, d) + ' = ' + (truth ? C2 : W2); right = fstr5(n, d) + ' = ' + C2;
+        why = d === 10 || d === 100 ? 'the digits are in the wrong place.' : 'make the denominator 10 or 100 first.'; work = d === 10 || d === 100 ? fstr5(n, d) + ' is ' + n + ' ' + (d === 10 ? 'tenths' : 'hundredths') + '.' : 'Make the denominator 10 or 100.';
+      } else if (kind === 'pvw') {
+        var o = ri(r, 2, 9), t1 = ri(r, 2, 9), h1 = ri(r, 1, 9), ws, C3, W3;
+        if (t.k === 'ot') { ws = o + ' ones and ' + t1 + ' tenths'; C3 = o + '.' + t1; W3 = o + '.0' + t1; }
+        else if (t.k === 'oh') { ws = o + ' ones and ' + h1 + ' hundredths'; C3 = o + '.0' + h1; W3 = o + '.' + h1; }
+        else if (t.k === 'oth') { ws = o + ' ones, ' + t1 + ' tenths and ' + h1 + ' thousandths'; C3 = o + '.' + t1 + '0' + h1; W3 = o + '.' + t1 + h1; }
+        else { var th = ri(r, 11, 99); if (th % 10 === 0) continue; ws = th + ' thousandths'; C3 = '0.0' + th; W3 = '0.00' + th; }
+        s = ws + ' is ' + (truth ? C3 : W3); right = ws + ' is ' + C3; why = 'a digit is in the wrong place. Use a 0 for the empty place.'; work = 'Write each digit in a place value chart.';
+      } else if (kind === 'mixsum' || kind === 'finished') {
+        var e, val2, L2, Wv;
+        d = ri(r, 3, 9);
+        if (t.k === 'ff') { a = ri(r, 1, d - 1); b = ri(r, d - a + 1, d - 1); if (b < 1 || b >= d) continue; e = fstr5(a, d) + ' + ' + fstr5(b, d); val2 = q5(a + b, d); Wv = fstr5(a + b, 2 * d); why = 'that adds the denominators too.'; }
+        else if (t.k === 'mf' || t.k === 'same') { var w4 = ri(r, 1, 5); a = ri(r, 1, d - 1); b = ri(r, 1, d - 1); if (t.k === 'same' && a + b <= d) continue; if (t.k === 'mf' && a + b >= d) continue;
+          e = w4 + ' ' + fstr5(a, d) + ' + ' + (t.k === 'same' ? ri(r, 1, 3) + ' ' : '') + fstr5(b, d); }
+        else if (t.k === 'mfsub') { var w5 = ri(r, 2, 6); a = ri(r, 1, d - 2); b = ri(r, a + 1, d - 1); e = w5 + ' ' + fstr5(a, d) + ' − ' + fstr5(b, d); Wv = w5 + ' ' + fstr5(b - a, d); why = 'that takes the smaller numerator from the bigger one.'; }
+        else if (t.k === 'rel' || t.k === 'any') {
+          var dA = ri(r, 2, 6), mm = ri(r, 2, 3), dB = t.k === 'rel' ? dA * mm : ri(r, 2, 6); if (dA === dB) continue;
+          var aA = ri(r, 1, dA - 1), aB = ri(r, 1, dB - 1); if (gcd(aA, dA) > 1 || gcd(aB, dB) > 1 || (t.k === 'any' && (dA % dB === 0 || dB % dA === 0))) continue;
+          var wa = kind === 'finished' ? ri(r, 1, 4) : 0, wb = kind === 'finished' ? ri(r, 1, 3) : 0;
+          if (kind === 'finished' && qcmp5(qa5(q5(aA, dA), q5(aB, dB)), q5(1)) <= 0) continue;
+          if (kind === 'mixsum' && qcmp5(qa5(q5(aA, dA), q5(aB, dB)), q5(1)) <= 0) continue;
+          e = (wa ? wa + ' ' : '') + fstr5(aA, dA) + ' + ' + (wb ? wb + ' ' : '') + fstr5(aB, dB); Wv = fstr5(aA + aB, dA + dB); why = 'that adds the tops and the bottoms.';
+        } else if (t.k === 'mmsub') {
+          var dC = ri(r, 2, 7), m2 = 2, dE = dC * m2, wC = ri(r, 3, 6), wE = ri(r, 1, wC - 1), aC = ri(r, 1, dC - 1), aE = ri(r, aC * m2 + 1, dE - 1);
+          if (aE >= dE || gcd(aE, dE) > 1) continue;
+          e = wC + ' ' + fstr5(aC, dC) + ' − ' + wE + ' ' + fstr5(aE, dE); Wv = (wC - wE) + ' ' + fstr5(aE - aC * m2, dE); why = 'that takes the smaller fraction from the bigger one.';
+        } else { var w6 = ri(r, 1, 4), k6 = ri(r, 2, 5); a = ri(r, 1, d - 1); if (a * k6 <= d || gcd(a, d) > 1) continue; e = w6 + ' ' + fstr5(a, d) + ' × ' + k6; }
+        val2 = (function (ex) {
+          var m3 = /^(?:(\d+) )?(\d+)\/(\d+) ([+−×]) (?:(\d+) )?(\d+)(?:\/(\d+))?$/.exec(ex), p1 = q5((+m3[1] || 0) * +m3[3] + +m3[2], +m3[3]);
+          var p2 = m3[7] ? q5((+m3[5] || 0) * +m3[7] + +m3[6], +m3[7]) : q5(+m3[6]);
+          return m3[4] === '+' ? qa5(p1, p2) : m3[4] === '−' ? qs5(p1, p2) : qm5(p1, p2);
+        })(e);
+        if (val2.n <= 0) continue;
+        if (kind === 'mixsum') {
+          if (t.k === 'mf' && !Wv) { Wv = fstr5(a + b, d); why = 'that leaves out the whole number.'; }
+          var ok = mixOf5(val2);
+          if (!Wv || qeq5(qdec5frac5(Wv), val2)) continue;
+          s = e + ' = ' + (truth ? ok : Wv); right = e + ' = ' + ok; work = 'Work out ' + e + '.';
+        } else {
+          // the right value; finished = the fraction part is less than 1 (and the whole is written)
+          var LD = t.k === 'rel' || t.k === 'any' ? lcm(+/\/(\d+) [+−]/.exec(e)[1], +/\/(\d+)$/.exec(e)[1]) : d, wsum = Math.floor(val2.n / val2.d);
+          var fn = (val2.n - wsum * val2.d) * (LD / val2.d);
+          if (fn % 1) continue;
+          var wUn = wsum - 1, fUn = fn + LD;   // not finished: a whole left in the fraction
+          if (wUn < 1 || fn === 0 || gcd(fn, LD) > 1) continue;
+          var shown = truth ? wsum + ' ' + fstr5(fn, LD) : wUn + ' ' + fstr5(fUn, LD);
+          s = e + ' = ' + shown; right = e + ' = ' + mixOf5(val2); why = fstr5(fUn, LD) + ' is more than 1 whole. Change it.'; work = 'Is the fraction part less than 1?';
+        }
+      } else if (kind === 'decsum') {
+        if (t.k === 'tadd') { a = ri(r, 2, 9); b = ri(r, 10 - a + 1, 9); if (b > 9) continue; x = '0.' + a + ' + 0.' + b; var C4 = dstr(a + b, 1), W4 = '0.' + (a + b); s = x + ' = ' + (truth ? C4 : W4); right = x + ' = ' + C4; why = '10 tenths make 1 whole.'; }
+        else if (t.k === 'sub') { var A5 = ri(r, 21, 99), B5 = ri(r, 101, A5 * 10 - 1); if (A5 % 10 === 0 || B5 % 10 === 0) continue; var C5 = A5 * 10 - B5; if (C5 <= 0) continue; var W5 = Math.abs(A5 - Math.floor(B5 / 10)) * 10 + (B5 % 10); x = dstr(A5, 1) + ' − ' + dstr(B5, 2); var c5 = dstr(C5, 2), w5s = dstr(W5, 2); if (c5 === w5s) continue; s = x + ' = ' + (truth ? c5 : w5s); right = x + ' = ' + c5; why = 'the empty hundredths place needs a 0 (' + dstr(A5 * 10, 2) + ').'; }
+        else if (t.k === 'mul') { var A6 = ri(r, 11, 99), k7 = ri(r, 2, 9); if (A6 % 10 === 0 || (A6 * k7) % 10 === 0) continue; x = dstr(A6, 1) + ' × ' + k7; var c6 = decOf5(q5(A6 * k7, 10)), w6s = K.fmt(A6 * k7 * (r() < 0.5 ? 1 : 10)); s = x + ' = ' + (truth ? c6 : w6s); right = x + ' = ' + c6; why = 'the answer needs the decimal point: ' + A6 + ' × ' + k7 + ' = ' + (A6 * k7) + ', then ÷ 10.'; }
+        else { var A7 = ri(r, 2, 9), dv = pick(r, ['0.5', '0.2', '0.1']), c7 = A7 / Number(dv); x = A7 + ' ÷ ' + dv; var w7 = decOf5(qm5(q5(A7), qdec5(dv))); s = x + ' = ' + (truth ? K.fmt(Math.round(c7)) : w7); right = x + ' = ' + K.fmt(Math.round(c7)); why = 'that multiplies by ' + dv + '. How many ' + dv + 's are in ' + A7 + '?'; }
+        work = 'Work out ' + x + '.';
+      } else if (kind === 'equiv') {
+        var n0, d0, f0;
+        if (t.k === 'unit') { n0 = 1; d0 = ri(r, 2, 6); f0 = ri(r, 2, 4); } else if (t.k === 'non') { d0 = ri(r, 3, 9); n0 = ri(r, 2, d0 - 1); f0 = ri(r, 2, 4); if (gcd(n0, d0) > 1) continue; }
+        else { d0 = ri(r, 3, 12); n0 = ri(r, 2, d0 - 1); f0 = ri(r, 4, 9); if (gcd(n0, d0) > 1) continue; }
+        var nb = n0 * f0, db = d0 * f0, add = nb - n0, wrongD = d0 + add;
+        var big = t.k === 'big';
+        var L = big ? fstr5(nb, db) : fstr5(n0, d0), Rt = big ? fstr5(n0, d0) : fstr5(nb, db), Rw = big ? fstr5(n0, d0 + ri(r, 1, 3)) : fstr5(nb, wrongD);
+        s = L + ' = ' + (truth ? Rt : Rw); right = L + ' = ' + Rt; why = big ? 'divide the top and the bottom by the same number.' : 'that adds ' + add + ' to the top and the bottom. Multiply both instead.';
+        work = big ? 'Divide the top and the bottom by ' + f0 + '.' : 'Multiply the top and the bottom by ' + f0 + '.';
+        if (!truth && qeq5(q5(+Rw.split('/')[0], +Rw.split('/')[1]), q5(n0, d0))) continue;
+      }
+      return { kind: kind, s: s, truth: truth, right: right, why: why, work: work, ctx: ri(r, 1, 1e9) };
+    }
+    throw new Error('fractions_claim: no claim (' + kind + ')');
+  }
+  function qdec5frac5(s) { var m = /^(?:(\d+) )?(\d+)\/(\d+)$/.exec(s); return m ? q5((+m[1] || 0) * +m[3] + +m[2], +m[3]) : qdec5(s); }
+  reg('fractions_claim', {
+    label: 'Tiny says: True or False (fractions and decimals)', grades: ['G1', 'G2', 'G3', 'G4', 'G5'],
+    tiers: function (P) { return CL5[P.kind] || CL5.fracof; },
+    defaultTier: function (P, list) { return Math.min(1, list.length - 1); },
+    pick: function (r, t, P) { return claimPick5(CL5[P.kind] ? P.kind : 'fracof', r, t, P); },
+    build: function (v, P) {
+      var ask = P.ask || 'tf', who = P.who === 'none' ? '' : 'Tiny';
+      var items = ask === 'agree' ? AG5 : ask === 'tf' ? TF5 : YN5, right = v.truth ? 0 : 1;
+      if (ask === 'finished') items = YN5;
+      var it = items[right], why = ['', ''];
+      why[1 - right] = v.truth ? 'checking too fast: ' + v.right + '.' : v.why;
+      var prompt = ask === 'yesno' ? (who ? 'Is ' + who + ' right? Circle Yes or No.' : 'Is it right? Circle Yes or No.') : ask === 'agree' ? 'Do you agree? Circle Agree or Disagree.'
+        : ask === 'finished' ? 'Is ' + (who || 'it') + ' finished? Circle Yes or No.' : 'Circle True or False.';
+      if (P.exp) prompt += ' Explain.';
+      var lastT = ask === 'finished' ? (v.truth ? 'The answer is finished.' : 'The answer is not finished.') : ask === 'agree' ? (v.truth ? 'So we agree.' : 'So we disagree.')
+        : ask === 'yesno' && who ? (v.truth ? 'So ' + who + ' is right.' : who + ' is not right.') : (v.truth ? 'So it is true.' : 'So it is false.');
+      var frame = (P.form === 'count' ? '' : '') + v.s + '.';
+      return {
+        story: who ? who + (P.form === 'count' ? ' counts:' : ' says:') : '', frame: frame, prompt: prompt, picture: '', ans: [it],
+        choices: { style: 'circle', items: items.slice(), right: right, why: why },
+        steps: [{ text: v.work, change: v.right, say: 'Work it out first. Then compare.' },
+          { text: who ? 'Compare with what ' + who + ' says.' : 'Compare with the sentence.', change: v.truth ? 'the same' : 'not the same', say: v.truth ? 'It matches.' : 'It does not match.' },
+          { text: lastT, change: it, say: 'Circle ' + it + '.' }],
+        mistake: v.truth ? it + '. ' + v.right + '.' : it + '. ' + v.right + '. ' + (who ? who + ': ' : '') + v.why,
+        meta: { kind: v.kind, truth: v.truth }
+      };
+    }
+  });
+  // ======================================================================== END ROUND 5
 
   Regen.fractions = { gcd: gcd, lcm: lcm, low: low, toMixed: toMixed, dstr: dstr, types: Object.keys(DEFS) };
   if (typeof module !== 'undefined' && module.exports) module.exports = { strand: 'fractions' };
