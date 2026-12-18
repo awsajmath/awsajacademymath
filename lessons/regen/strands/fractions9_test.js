@@ -86,11 +86,21 @@ const solve = {
     const k = crossed || cells.filter((f) => f !== '#fff').length;
     H.ok(!crossed || cells.every((f) => f === '#fff'), 'fractions_morewhole: crossed parts are not shaded');
     const text = (p.story + ' ' + p.prompt + ' ' + p.frame);
+    const c10 = /^(?:(\d+) (?:(parts?)|(half|halves|quarters?|thirds?)) (?:is|are) shaded\. How much is not shaded\? Circle it\.|How much is shaded\? Circle it\.)$/.exec(p.prompt);
+    if (c10) {
+      if (c10[1]) H.ok(+c10[1] === k && (!c10[3] || PL[c10[3]] === d), 'fractions_morewhole: the words say how many are shaded');
+      const NW = { one: 1, two: 2, three: 3, four: 4, five: 5 }, want = c10[1] ? d - k : k;
+      const valOf = (x) => { if (x === 'one whole') return 1; const q = /^(\w+) (\w+)$/.exec(x); return q ? (NW[q[1]] || +q[1]) / PL[q[2]] : NaN; };
+      const hit = p.choices.items.map((x, i) => [x, i]).filter(([x]) => Math.abs(valOf(x) - want / d) < 1e-9);
+      H.ok(hit.length === 1 && p.choices.items.every((x) => !isNaN(valOf(x))), 'fractions_morewhole: exactly one choice has the value');
+      const i = hit.length ? hit[0][1] : 0;
+      return { answer: [p.choices.style === 'circle' ? p.choices.items[i] : 'ABCD'[i]], right: i, score: [d === 5 || d === 8 ? 2 : k === 1 ? 0 : 1, d >= 4 ? 1 : 0] };
+    }
     const den = [...text.matchAll(/\b(halves|thirds|quarters|fifths|sixths|eighths|half|third|quarter|fifth|sixth|eighth)\b/g)].map((x) => PL[x[1]]);
     H.ok(den.length > 0 && den.every((x) => x === d), 'fractions_morewhole: the words name the parts the picture has (' + d + ')');
     const said = /(\d+) (half|halves|third|thirds|quarter|quarters|fifth|fifths|sixth|sixths|eighth|eighths) (?:is|are) shaded|eats (\d+) |(\d+) \w+ ha(?:s|ve) olives/.exec(text);
     if (said) H.ok(+(said[1] || said[3] || said[4]) === k, 'fractions_morewhole: the words say how many are shaded or eaten');
-    const m = d - k, score = [d === 5 || d === 8 ? 2 : k === 1 ? 0 : 1];
+    const m = d - k, score = [d === 5 || d === 8 ? 2 : k === 1 ? 0 : 1, d >= 4 ? 1 : 0];
     if (p.choices) {
       const want = words(m, d);
       H.ok(p.choices.items.filter((x) => { const q = /^(\d+) (\w+)$/.exec(x); return q && +q[1] * d === m * PL[q[2]]; }).length === 1, 'fractions_morewhole: exactly one choice has the value');
@@ -144,7 +154,7 @@ const range = (n) => Array.from({ length: n }, (x, i) => i);
 const params = {
   fractions_partwhole: [{}, { model: 'bar' }, { ask: 'circle' }, { ask: 'both', model: 'bar' }, { ask: 'greater', model: 'bar' }, { ask: 'claim', model: 'bar' }]
     .concat(range(4).map((i) => ({ tier: i, model: 'bar', ask: 'greater', grades: ['G1'] })), range(4).map((i) => ({ tier: i, ask: 'claim', grades: ['G1'] }))),
-  fractions_morewhole: [{}, { ask: 'and' }, { ask: 'not' }, { ask: 'olives' }, { ask: 'more' }, { ask: 'eat' }]
+  fractions_morewhole: [{}, { ask: 'and' }, { ask: 'not' }, { ask: 'olives' }, { ask: 'more' }, { ask: 'eat' }, { ask: 'notc' }, { ask: 'howc' }, { ask: 'notc', q: 'parts', words: 1, letters: 1, grades: ['G1'] }, { ask: 'notc', words: 1, letters: 1, tier: 2, grades: ['G1'] }, { ask: 'howc', words: 1, nch: 4, grades: ['G1'] }]
     .concat(range(3).map((i) => ({ tier: i, ask: 'not', grades: ['G2'] })), range(2).map((i) => ({ tier: i, ask: 'eat', grades: ['G2'] }))),
   fractions_exprows: [{}, { op: '÷' }, { form: 'mixed' }, { exp: 1, op: '÷' }]
     .concat(range(4).map((i) => ({ tier: i, grades: ['G5'] })), range(4).map((i) => ({ tier: i, op: '÷', grades: ['G5'] })), range(4).map((i) => ({ tier: i, op: '÷', exp: 1, grades: ['G5'] })), range(3).map((i) => ({ tier: i, form: 'mixed', grades: ['G5'] }))),

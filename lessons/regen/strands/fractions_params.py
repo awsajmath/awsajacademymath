@@ -1776,3 +1776,208 @@ def _nobackref(rx):
 ROUND10_PARAMS["fractions_inwholes"] = inwholes10_params
 ROUND10_RULES.append({"type": "fractions_inwholes", "grades": "G3 G4 G5", "note": "round 10: how many halves (thirds ...) in some wholes",
                       "pattern": "|".join("(?:" + _nobackref(rx) + ")" for rx, b in IW10_RULES)})
+
+
+# ---- round 10: fractions_tfrows (Circle True or False for each sentence)
+_TF_F = r"\d+[ /]\d+"
+_TF_D = r"\d[\d,]*(?:\.\d+)?"
+_TF_W = r"\d (?:one|ones|tenths?|hundredths?|thousandths?)"
+_TF_ROW = {
+    "frac": rf"{_TF_F} (?:=|>|<|is greater than) {_TF_F}(?: \+ {_TF_F})*",
+    "dec": rf"(?:\d+/\d+ = \d\.\d+|\d+\.\d+ = \d+\.\d+|\d+\.\d+ = {_TF_W}(?:(?:, | and ){_TF_W})*)",
+    "pow": rf"{_TF_D} [×÷] 10[¹²³] = {_TF_D}",
+    "divdec": rf"{_TF_D} ÷ 0\.\d+ = {_TF_D}",
+    "subdec": rf"(?:1 (?:one|tenth|hundredth) = 1?0?0 (?:tenths|hundredths|thousandths)|\d\.\d+ − \d\.\d+ = \d\.\d+)",
+}
+TF10_PROMPT = r"(?:Circle True or False(?: for each one)?\.|True or false\? Circle\.)"
+TF10 = {k: rf"^{TF10_PROMPT} \| (?:{row} True False ?){{2,3}}$" for k, row in _TF_ROW.items()}
+
+
+def tfrows10_params(text, answer, pic, P):
+    for kind, rx in TF10.items():
+        if not re.match(rx, text):
+            continue
+        head, body = text.split(" | ", 1)
+        rows = [x.strip() for x in body.split("True False") if x.strip()]
+        q = "circle" if head.startswith("True or false") else "each" if "each one" in head else "tf"
+        Q = {"kind": kind, "rows": len(rows), "q": q, "key": None}
+        dps = [len(x.split(".")[1]) for x in re.findall(r"\d+\.\d+", body)]
+        if kind == "frac":
+            Q["tier"] = 1 if re.search(r"[ /]1000\b", body) else 0
+        elif kind == "dec":
+            words = [x for x in rows if re.search(r"[a-z]", x)]
+            fr = any(re.match(r"^\d+/\d+ =", x) for x in rows)
+            Q["mix"] = "zp" if words and not fr else "fz"
+            if words:
+                Q["tier"] = min(2, max(len(x.split(".")[1]) for x in re.findall(r"\d+\.\d+", words[0])) - 1)
+            else:
+                Q["tier"] = max(0, min(2, max(dps or [2]) - 2))
+        elif kind == "pow":
+            mul, div = "×" in body, "÷" in body
+            Q["tier"] = 1 if mul and div else 0 if mul else 2
+        elif kind == "divdec":
+            Q["tier"] = 2 if re.search(r"÷ 0\.\d\d", body) else 1 if any(re.match(r"^\d+ ÷", x) for x in rows) else 0
+        else:
+            subs = [re.match(r"^(\d)\.(\d+) − (\d)\.(\d+)", x) for x in rows]
+            subs = [m for m in subs if m]
+            if not subs:
+                return {}
+            dp = max(len(m.group(2)) for m in subs)
+            ex = any(any(int(a) < int(b) for a, b in zip(m.group(1) + m.group(2), m.group(3) + m.group(4))) for m in subs)
+            Q["tier"] = 2 if dp >= 2 else 1 if ex else 0
+        return Q
+    return {}
+
+
+ROUND10_PARAMS["fractions_tfrows"] = tfrows10_params
+NO_CHOICES.add("fractions_tfrows")
+ROUND10_RULES.append({"type": "fractions_tfrows", "grades": "G3 G4 G5", "note": "round 10: circle True or False for each sentence (fractions, decimals, powers of 10, divide and subtract decimals)",
+                      "pattern": "|".join("(?:" + rx + ")" for rx in TF10.values())})
+
+
+# ---- round 10 (part 3): fractions_which next / ivworth / gt, fractions_morewhole notc / howc (G1)
+_W10B = [
+    (r"^\| Count in tenths: (\d+\.\d), \d+\.\d, (\d+\.\d)\. What comes next\? Circle it\. a\) [\d.]+ b\) [\d.]+ c\) [\d.]+$", {"kind": "next", "letters": 1}),
+    (r"^\| What comes after (\d+\.\d+)\? Circle it\. a\) [\d.]+ b\) [\d.]+ c\) [\d.]+$", {"kind": "next", "q": "after", "letters": 1}),
+    (r"^A number line goes from (\d+) to \d+ in (\d+) equal intervals\. What is each interval worth\? Circle it\. \| a\) [\d.]+ b\) [\d.]+ c\) [\d.]+ d\) [\d.]+$", {"kind": "ivworth", "letters": 1}),
+    (r"^Which is greater than (\d+)/(\d+)\? Circle\. \| a\) \d+/\d+ b\) \d+/\d+ c\) \d+/\d+ d\) \d+/\d+$", {"kind": "gt", "letters": 1}),
+    (r"^\| Which is greater\? Circle\. (\d+)/(\d+) (\d+)/(\d+)$", {"kind": "gt", "q": "pair"}),
+]
+
+
+def which10b_params(text, answer, pic, P):
+    for rx, base in _W10B:
+        m = re.match(rx, text)
+        if not m:
+            continue
+        Q = dict(base, key=None)
+        k = base["kind"]
+        if k == "next":
+            last = m.group(2) if base.get("q") != "after" else m.group(1)
+            dp = len(last.split(".")[1])
+            Q["tier"] = 2 if dp == 2 else 1 if last.endswith("9") else 0
+        elif k == "ivworth":
+            n = int(m.group(2))
+            Q["tier"] = 0 if n == 10 else 2 if n == 4 else 1
+        elif k == "gt":
+            if base.get("q") == "pair":
+                a, b = (int(m.group(1)), int(m.group(2))), (int(m.group(3)), int(m.group(4)))
+                maxd = max(a[1], b[1])
+                Q["tier"] = 0 if maxd == 100 and a[0] == b[0] else 1 if a[0] == b[0] else 2
+            else:
+                Q["tier"] = 0 if int(m.group(2)) == 10 else 1 if int(m.group(1)) == 1 else 2
+        return Q
+    return {}
+
+
+_which10a = ROUND10_PARAMS["fractions_which"]
+ROUND10_PARAMS["fractions_which"] = lambda text, answer, pic, P: _which10a(text, answer, pic, P) or which10b_params(text, answer, pic, P)
+ROUND10_RULES.append({"type": "fractions_which", "grades": "G3 G4", "note": "round 10: circle what comes next, what each interval is worth, the greater fraction",
+                      "pattern": "|".join("(?:" + rx + ")" for rx, b in _W10B)})
+
+MW10 = [
+    (r"^(\d) (quarters|parts) are shaded\. How much is not shaded\? Circle it\. \| a\) (one|two|three) (?:quarters?|half|whole) b\) (?:one|two|three) (?:quarters?|half|whole) c\) (?:one|two|three) (?:quarters?|half|whole)$", {"ask": "notc", "words": 1, "letters": 1}),
+    (r"^How much is shaded\? Circle it\. \| one quarter two quarters one half one whole$", {"ask": "howc", "words": 1, "nch": 4, "tier": 0}),
+]
+
+
+def morewhole10_params(text, answer, pic, P):
+    for rx, base in MW10:
+        m = re.match(rx, text)
+        if not m:
+            continue
+        Q = dict(base, key=None)
+        if base["ask"] == "notc":
+            k = int(m.group(1))
+            if m.group(2) == "parts":
+                Q["q"] = "parts"
+            Q["tier"] = 0 if "half" in text and k == 1 and "quarter" not in text else 1 if k == 1 else 2
+        return Q
+    return {}
+
+
+ROUND10_PARAMS["fractions_morewhole"] = morewhole10_params
+ROUND10_RULES.append({"type": "fractions_morewhole", "grades": "G1", "note": "round 10: how much is (not) shaded? Circle the words",
+                      "pattern": "|".join("(?:" + rx + ")" for rx, b in MW10)})
+
+
+CA10_HINT = r"^\| (A unit fraction has 1 on top\. Circle the unit fractions\.|A non-unit fraction has more than 1 on top\. Circle them\.) (\d+/\d+(?: \d+/\d+){2,4})$"
+
+
+def circleall10_params(text, answer, pic, P):
+    m = re.match(CA10_HINT, text)
+    if not m:
+        return {}
+    ds = [int(x.split("/")[1]) for x in m.group(2).split()]
+    return {"kind": "ftype", "what": "unit" if m.group(1).startswith("A unit") else "nonunit", "hint": 1, "tier": 0 if max(ds) <= 4 else 1 if max(ds) <= 10 else 2, "key": None}
+
+
+ROUND10_PARAMS["fractions_circleall"] = circleall10_params
+ROUND10_RULES.append({"type": "fractions_circleall", "grades": "G3 G4", "note": "round 10: a unit (non-unit) fraction has ... on top: circle them", "pattern": CA10_HINT})
+
+
+_W10C = [
+    (r"^\| Is (\d+)\.(\d+) the same as \d+\.\d+\? Circle (it|Yes or No)\. Yes No$", {"kind": "same0"}),
+    (r"^\| Is (\d+)/(\d+) (less|greater) than 1/2\?( Circle\.)? Yes No$", {"kind": "half"}),
+    (r"^\| Circle a factor of (\d+)\. \d+ \d+ \d+ \d+$", {"kind": "factor"}),
+    (r"^\| Circle a common factor of (\d+) and (\d+)\. \d+ \d+ \d+ \d+$", {"kind": "common"}),
+    (r"^\| Circle the first common multiple of (\d+) and (\d+)\. \d+ \d+ \d+ \d+$", {"kind": "lcm"}),
+    (r"^\| ([\d,]+) ([×÷]) (\d) = \? Circle\. [\d,]+ [\d,]+ [\d,]+$", {"kind": "calc"}),
+    (r"^\| Which column is worth (0\.0*1)\? Ones Tenths Hundredths$", {"kind": "col"}),
+    (r"^\| Wholes in (\d+)/(\d+)\? \d+ \d+ \d+$", {"kind": "wholes"}),
+    (r"^\| Circle the (smallest|greatest)\. (\d+) \d+ \d+ \d+$", {"kind": "smallest"}),
+    (r"^\| 10 (tenths|hundredths|thousandths) = 1 ___ [a-z]+ [a-z]+ [a-z]+$", {"kind": "exch", "q": "is"}),
+]
+
+
+def which10c_params(text, answer, pic, P):
+    for rx, base in _W10C:
+        m = re.match(rx, text)
+        if not m:
+            continue
+        Q = dict(base, key=None)
+        k = base["kind"]
+        if k == "same0":
+            sh = min(re.findall(r"\d+\.\d+", text), key=len)
+            Q["tier"] = 2 if len(sh.split(".")[1]) >= 2 else 1 if len(sh.split(".")[0]) >= 2 else 0
+            if m.group(3) == "Yes or No":
+                Q["tail"] = "yn"
+        elif k == "half":
+            d = int(m.group(2))
+            Q.update(rel=m.group(3), tier=0 if d <= 8 and d % 2 == 0 else 1 if d <= 9 else 2)
+            if m.group(4):
+                Q["tail"] = "circle"
+        elif k == "factor":
+            a = int(m.group(1))
+            Q["tier"] = 0 if a <= 12 else 1 if a <= 30 else 2
+        elif k == "common":
+            b = max(int(m.group(1)), int(m.group(2)))
+            Q["tier"] = 0 if b <= 10 else 1 if b <= 20 else 2
+        elif k == "lcm":
+            b = max(int(m.group(1)), int(m.group(2)))
+            Q["tier"] = 0 if b <= 5 else 1 if b <= 8 else 2
+        elif k == "calc":
+            a, b = int(m.group(1).replace(",", "")), int(m.group(3))
+            if m.group(2) == "×":
+                Q.update(kind="mul", tier=2 if a >= 100 else 1 if b >= 6 else 0)
+            else:
+                Q.update(kind="div", tier=min(2, max(0, len(str(a // b)) - 2)))
+        elif k == "col":
+            Q["tier"] = len(m.group(1)) - 3
+        elif k == "wholes":
+            d = int(m.group(2))
+            Q["tier"] = 0 if d <= 4 else 1 if d <= 8 else 2
+        elif k == "smallest":
+            Q["tier"] = min(2, max(0, len(m.group(2)) - 2))
+            if m.group(1) == "greatest":
+                Q["q"] = "greatest"
+        elif k == "exch":
+            Q["tier"] = {"tenths": 1, "hundredths": 2, "thousandths": 3}[m.group(1)]
+        return Q
+    return {}
+
+
+_which10ab = ROUND10_PARAMS["fractions_which"]
+ROUND10_PARAMS["fractions_which"] = lambda text, answer, pic, P: _which10ab(text, answer, pic, P) or which10c_params(text, answer, pic, P)
+ROUND10_RULES.append({"type": "fractions_which", "grades": "G3 G4 G5", "note": "round 10: prerequisite circle-one (the same decimal, less than 1/2, a factor, the first common multiple, × and ÷ tens, the column, wholes, the smallest)",
+                      "pattern": "|".join("(?:" + rx + ")" for rx, b in _W10C)})

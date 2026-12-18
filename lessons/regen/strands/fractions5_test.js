@@ -269,6 +269,7 @@ function caRule(lead) {
 solve.fractions_circleall = function (p, H) {
   const one = !!p.choices;
   let lead = one ? p.prompt : p.prompt.replace(/ Write the letters\.$/, '');
+  lead = lead.replace(/^A unit fraction has 1 on top\. Circle the unit fractions\.$/, 'Circle all the unit fractions.').replace(/^A non-unit fraction has more than 1 on top\. Circle them\.$/, 'Circle all the non-unit fractions.');
   // "Which ..." asks the same as "Circle ..."
   lead = lead.replace(/^Which (number|fraction) is (?:the )?(greater|smaller|greatest|smallest)\? Circle it\.$/, 'Circle the $2 $1.')
     .replace(/^Which number is (greater|less) than (.+)\? Circle it\.$/, 'Circle the number $1 than $2.').replace(/^Which number has (.+)\? Circle it\.$/, 'Circle the number with $1.')
@@ -374,6 +375,7 @@ const params = {
     .concat(['unit', 'nonunit', 'improper'].map((w) => ({ kind: 'ftype', what: w })))
     .concat([{ kind: 'ftype', what: 'mixed', one: 1 }, { kind: 'ftype', what: 'simplest', one: 1 }, { kind: 'ftype', what: 'unit', one: 1, grades: ['G3'] }, { kind: 'greater', rel: 'less' },
       { kind: 'sum', op: '−' }, { kind: 'sum', bond: 1 }, { kind: 'sum', rel: 'gt' }, { kind: 'same', tform: 'words' }, { kind: 'same', tform: 'frac', one: 1 }, { kind: 'eqdec', one: 1 },
+      { kind: 'ftype', what: 'unit', hint: 1, tier: 1, grades: ['G4'] }, { kind: 'ftype', what: 'nonunit', hint: 1, tier: 1, grades: ['G4'] }, { kind: 'ftype', what: 'nonunit', hint: 1 },
       { kind: 'max', vals: 'frac' }, { kind: 'min', vals: 'frac' }, { kind: 'roundto', one: 1 }, { kind: 'divten', one: 1 }, { kind: 'sum', bond: 1, one: 1 },
       { kind: 'same', lead: 'Circle all the ways to show {x}.', tform: 'words' }, { kind: 'whole', grades: ['G2'] },
       { kind: 'digit', lead: 'Circle all that have {x}.' }, { kind: 'sum', bond: 1, lead: 'Circle the 2 bonds that make {x}.' }, { kind: 'sum', lead: 'Circle all the additions that make {x}.' },

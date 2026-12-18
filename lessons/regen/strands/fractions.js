@@ -2718,6 +2718,9 @@
       }
       var W5 = { unit: 'unit fraction', nonunit: 'non-unit fraction', improper: 'improper fraction', mixed: 'mixed number', simplest: 'fraction in its simplest form' };
       lead = P.one ? 'Circle the ' + W5[what] + '.' : 'Circle all the ' + W5[what].replace('fraction in its simplest form', 'fractions in their simplest form').replace(/(fraction|number)$/, '$1s') + '.';
+      // round 10: params.hint (the prerequisite says what it is first): A unit fraction has 1 on top. Circle the unit fractions.
+      if (P.hint && what === 'unit' && !P.one) lead = 'A unit fraction has 1 on top. Circle the unit fractions.';
+      if (P.hint && what === 'nonunit' && !P.one) lead = 'A non-unit fraction has more than 1 on top. Circle them.';
       rule = { unit: 'Is the numerator 1?', nonunit: 'Is the numerator more than 1?', improper: 'Is the numerator equal to or more than the denominator?', mixed: 'Is there a whole number and a fraction?', simplest: 'Is 1 the only common factor?' }[what];
       x = what;
     } else if (kind === 'sum') {
@@ -4263,9 +4266,13 @@
   var PL9 = { 2: ['half', 'halves'], 3: ['third', 'thirds'], 4: ['quarter', 'quarters'], 5: ['fifth', 'fifths'], 6: ['sixth', 'sixths'], 8: ['eighth', 'eighths'] };
   function pw9(k, d) { return k + ' ' + PL9[d][k === 1 ? 0 : 1]; }
   var T9MW = [{ ds: [2, 3, 4], k1: 1 }, { ds: [3, 4, 6], k1: 0 }, { ds: [5, 8], k1: 0 }].map(function (t) { t.simple = 1; return t; });
+  // round 10 (G1): params.ask 'notc' (3 quarters are shaded. How much is not shaded? Circle it.; params.q 'parts': 3 parts are
+  // shaded.) and 'howc' (How much is shaded? Circle it.); params.words: one quarter, three quarters, one whole; params.letters:
+  // a) b) c); params.nch 4. G1 tiers: one half, one quarter, two or three quarters.
+  var T10MW1 = [{ ds: [2], k1: 1 }, { ds: [4], k1: 1 }, { ds: [4], k1: 0 }].map(function (t) { t.simple = 1; return t; });
   reg5('fractions_morewhole', {
-    label: 'How much more makes 1 whole?', grades: ['G2'], defaults: { G2: 1 },
-    tiers: function (P) { return P.ask === 'more' || P.ask === 'eat' ? T9MW.slice(0, 2) : T9MW; },
+    label: 'How much more makes 1 whole?', grades: ['G1', 'G2'], defaults: { G1: 2, G2: 1 },
+    tiers: function (P) { return P.grade === 'G1' && (P.ask === 'notc' || P.ask === 'howc') ? T10MW1 : P.ask === 'more' || P.ask === 'eat' ? T9MW.slice(0, 2) : T9MW; },
     pick: function (r, t, P) {
       for (var tries = 0; tries < 300; tries++) {
         var d = pick(r, t.ds), k = t.k1 ? 1 : ri(r, d === 5 || d === 8 ? 1 : 2, d - 1);
@@ -4293,6 +4300,21 @@
         else { var nm = K.storyName(r); story = nm + "'s pizza is cut into " + pl + '. ' + pw9(k, d) + (k === 1 ? ' has' : ' have') + ' olives.'; prompt = 'How many ' + pl + ' have no olives?'; }
         return { story: story, prompt: prompt, frame: frame, picture: pic, ans: [String(m)], steps: [s1, s2, s3],
           mistake: (m === d ? k + 1 : d) + ' = counted all the parts, not the rest.', meta: { format: 'number', answerText: m + ' ' + PL9[d][m === 1 ? 0 : 1] } };
+      }
+      if (ask === 'notc' || ask === 'howc') {
+        var NW10 = ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight'];
+        var wd = function (kk, dd) { return kk === dd ? 'one whole' : (P.words ? NW10[kk] : kk) + ' ' + PL9[dd][kk === 1 ? 0 : 1]; };
+        var R0 = ask === 'notc' ? m : k, rt = wd(R0, d), od2 = d === 2 ? 4 : 2, its = [rt], wys = [''], seen = [R0 / d];
+        var cands = [[d - R0, d, ask === 'notc' ? 'that is the shaded part' : 'that is the part not shaded'], [R0 + 1 < d ? R0 + 1 : R0 - 1, d, 'count the parts again'], [d, d, 'that is all of it'], [R0, od2, 'the parts are ' + pl]];
+        cands.forEach(function (c) { if (its.length < (P.nch === 4 ? 4 : 3) && c[0] > 0 && seen.indexOf(c[0] / c[1]) < 0) { its.push(wd(c[0], c[1])); wys.push(c[2]); seen.push(c[0] / c[1]); } });
+        var ord = shuffle(r, its.map(function (x, i) { return i; }));
+        its = ord.map(function (i) { return its[i]; }); wys = ord.map(function (i) { return wys[i]; });
+        var pr = ask === 'howc' ? 'How much is shaded? Circle it.' : (P.q === 'parts' ? k + (k === 1 ? ' part is' : ' parts are') : pw9(k, d) + (k === 1 ? ' is' : ' are')) + ' shaded. How much is not shaded? Circle it.';
+        var ch = { items: its, right: its.indexOf(rt), why: wys }; if (!P.letters) ch.style = 'circle';
+        return { prompt: pr, frame: '', picture: pic, ans: [rt], choices: ch,
+          steps: ask === 'howc' ? [s1, s2, { text: 'Circle the words.', change: rt, say: rt + (k === 1 ? ' is' : ' are') + ' shaded.' }]
+            : [s1, s2, { text: 'Count the parts not shaded.', change: d + ' − ' + k + ' = ' + m, say: rt + ' is not shaded.' }, { text: 'Circle the words.', change: rt, say: 'Circle ' + rt + '.' }],
+          mistake: its.filter(function (x) { return x !== rt; })[0] + ' = ' + wys[its.indexOf(its.filter(function (x) { return x !== rt; })[0])] + '.', meta: { format: 'number' } };
       }
       // more / eat: circle how much is left, from 3 choices
       var od = d === 3 ? 4 : 3, right = pw9(m, d), cand = [pw9(m, od), pw9(d, d), pw9(m + 1 < d ? m + 1 : m - 1, d)], items = [right];
@@ -4588,7 +4610,20 @@
     closer: [{ dp: 1 }, { dp: 2 }, { dp: 3 }],
     exch: [{ s: 0 }, { s: -1 }, { s: -2 }, { s: -3 }],
     pow: [{ n: 2 }, { n: 3 }, { n: 4 }, { n: 5 }],
-    moves: [{ p: 1 }, { p: 2 }, { p: 3 }]
+    moves: [{ p: 1 }, { p: 2 }, { p: 3 }],
+    next: [{ c: 0 }, { c: 1 }, { c: 2 }],
+    ivworth: [{ ns: [10] }, { ns: [2, 5] }, { ns: [4] }],
+    gt: [{ D: 10 }, { D: 100 }, { D: 100, r: 1 }],
+    same0: [{ dp: 1, w: 1 }, { dp: 1, w: 2 }, { dp: 2, w: 1 }],
+    half: [{ ds: [4, 6, 8] }, { ds: [5, 7, 9] }, { ds: [10, 12] }],
+    factor: [{ lo: 8, hi: 12 }, { lo: 14, hi: 30 }, { lo: 32, hi: 60 }],
+    common: [{ hi: 10 }, { hi: 20 }, { hi: 40 }],
+    lcm: [{ hi: 5 }, { hi: 8 }, { hi: 12 }],
+    mul: [{ b: [2, 5], h: 0 }, { b: [6, 9], h: 0 }, { b: [2, 9], h: 1 }],
+    div: [{ z: 1 }, { z: 2 }, { z: 3 }],
+    col: [{ dp: 1 }, { dp: 2 }, { dp: 3 }],
+    wholes: [{ lo: 2, hi: 4 }, { lo: 5, hi: 8 }, { lo: 9, hi: 12 }],
+    smallest: [{ n: 2 }, { n: 3 }, { n: 4 }]
   };
   Object.keys(WH10).forEach(function (k) { WH10[k].forEach(function (t) { t.simple = 1; }); });
   var PL10 = { 2: ['hundred', 'hundreds'], 1: ['ten', 'tens'], 0: ['one', 'ones'], '-1': ['tenth', 'tenths'], '-2': ['hundredth', 'hundredths'], '-3': ['thousandth', 'thousandths'] };
@@ -4614,6 +4649,66 @@
         if (kind === 'exch') return { s: t.s, ord: shuffle(r, [0, 1, 2]) };
         if (kind === 'pow') return { n: t.n, ord: shuffle(r, P.q === 'exp' ? [0, 1, 2, 3] : [0, 1, 2]) };
         if (kind === 'moves') return { p: t.p, op: r() < 0.5 ? '×' : '÷', ord: shuffle(r, P.q === 'way' ? [0, 1] : [0, 1, 2]) };
+        if (kind === 'next') {
+          // c 0: tenths in a whole; c 1: tenths over a whole (0.9 to 1); c 2: hundredths over a tenth (0.29 to 0.3)
+          var w9 = t.c === 0 ? 0 : ri(r, 0, 3), lt9 = t.c === 0 ? ri(r, 3, 8) : 9, h9 = t.c === 2 ? ri(r, 0, 8) : -1;
+          return { w: w9, t: lt9, h: h9, ord: shuffle(r, [0, 1, 2]) };
+        }
+        if (kind === 'ivworth') return { n: pick(r, t.ns), a: ri(r, 0, 6), ord: shuffle(r, [0, 1, 2, 3]) };
+        if (kind === 'gt') {
+          var D = t.D;
+          if (P.q === 'pair') {
+            var kk2 = ri(r, 2, 9), mm = t.r ? (r() < 0.5 ? ri(r, kk2 + 1, 10 * kk2 - 1) : ri(r, 10 * kk2 + 1, 99)) : kk2;
+            if (mm % 10 === 0 || mm === kk2 && t.r) continue;
+            return { D: D, a: kk2, b: mm, ord: shuffle(r, [0, 1]) };
+          }
+          var rr = t.r ? ri(r, 2, 5) : 1, good = ri(r, 10 * rr + 1, 10 * rr + 9), bad = [];
+          var pool = t.r ? [ri(r, rr + 1, 9), ri(r, 10 * (rr - 1) + 1, 10 * rr - 1), ri(r, 1, rr)] : shuffle(r, [1, 2, 3, 4, 5, 6, 7, 8, 9]).slice(0, 3);
+          pool.forEach(function (x) { if (bad.indexOf(x) < 0 && x !== good && x * 1 < 10 * rr) bad.push(x); });
+          if (bad.length < 3) continue;
+          return { D: D, rr: rr, good: good, bad: bad, ord: shuffle(r, [0, 1, 2, 3]) };
+        }
+        if (kind === 'same0') {
+          var wh0 = t.w === 1 ? ri(r, 1, 9) : ri(r, 10, 99), fr0 = t.dp === 1 ? String(ri(r, 1, 9)) : ri(r, 1, 9) + '' + ri(r, 1, 9), yes0 = r() < 0.5;
+          var short0 = wh0 + '.' + fr0, long0 = yes0 ? short0 + '0' : wh0 + '.0' + fr0;
+          return { a: r() < 0.5 ? short0 : long0, b: 0, s0: short0, l0: long0, yes: yes0, ord: [0, 1] };
+        }
+        if (kind === 'half') {
+          var dh = pick(r, t.ds), nh = ri(r, 1, dh - 1); if (nh * 2 === dh) continue;
+          var rel = P.rel === 'less' || P.rel === 'greater' ? P.rel : r() < 0.5 ? 'less' : 'greater';
+          return { n: nh, d: dh, rel: rel, ord: [0, 1] };
+        }
+        if (kind === 'factor' || kind === 'common') {
+          var A, B, fs;
+          if (kind === 'factor') { A = ri(r, t.lo, t.hi); fs = []; for (var f = 2; f < A; f++) if (A % f === 0) fs.push(f); }
+          else { var g0 = ri(r, 2, 5); A = g0 * ri(r, 2, Math.floor(t.hi / g0)); B = g0 * ri(r, 2, Math.floor(t.hi / g0)); if (A === B || Math.max(A, B) <= t.hi / 2 && t.hi > 10) continue; fs = []; for (f = 2; f <= Math.min(A, B); f++) if (A % f === 0 && B % f === 0) fs.push(f); }
+          if (!fs.length) continue;
+          var st = ri(r, 2, Math.max(2, (kind === 'factor' ? A : Math.min(A, B)) - 3)), run = [st, st + 1, st + 2, st + 3];
+          var hits = run.filter(function (x) { return fs.indexOf(x) >= 0; });
+          if (hits.length !== 1) continue;
+          return { A: A, B: B, run: run, f: hits[0], ord: shuffle(r, [0, 1, 2, 3]).sort(function (a, b) { return a - b; }) };
+        }
+        if (kind === 'lcm') {
+          var b1 = ri(r, t.hi === 5 ? 3 : t.hi === 8 ? 6 : 9, t.hi), a1 = ri(r, 2, b1 - 1); if (b1 % a1 === 0) continue;
+          var L1 = a1 * b1 / gcd(a1, b1), onlyB = 0; for (var mb = b1; mb < 3 * L1; mb += b1) if (mb % a1 !== 0 && mb > L1) { onlyB = mb; break; }
+          var c4 = [L1, a1 * b1 === L1 ? 2 * L1 : a1 * b1, onlyB, a1 + b1].filter(function (x, i, arr) { return x && arr.indexOf(x) === i; });
+          if (c4.length < 4 || (a1 + b1) % a1 === 0 && (a1 + b1) % b1 === 0) continue;
+          return { a: a1, b: b1, L: L1, items: c4, ord: shuffle(r, [0, 1, 2, 3]) };
+        }
+        if (kind === 'mul') {
+          var bm = ri(r, t.b[0], t.b[1]), am = t.h ? ri(r, 1, 9) * 100 : ri(r, 1, 9) * 10; if (am % bm !== 0 && r() < 0.6) continue;
+          return { a: am, b: bm, ord: shuffle(r, [0, 1, 2]) };
+        }
+        if (kind === 'div') { var bd = ri(r, 2, 9), qd = ri(r, 2, 9); return { b: bd, q: qd * Math.pow(10, t.z), ord: shuffle(r, [0, 1, 2]) }; }
+        if (kind === 'col') return { dp: t.dp, ord: shuffle(r, [0, 1, 2]) };
+        if (kind === 'wholes') { var dw = ri(r, t.lo, t.hi), nw = ri(r, dw + 1, Math.min(dw * dw - 1, 4 * dw)); if (nw % dw === 0 || Math.floor(nw / dw) === dw) continue; return { n: nw, d: dw, ord: [0, 1, 2] }; }
+        if (kind === 'smallest') {
+          var dg = []; for (var j = 0; j < t.n; j++) dg.push(ri(r, j === 0 ? 1 : 0, 9));
+          var base = Number(dg.join('')), set = [base];
+          for (var tr2 = 0; tr2 < 40 && set.length < 4; tr2++) { var c2 = dg.slice(), i1 = ri(r, 0, t.n - 1), i2 = ri(r, 0, t.n - 1), tmp = c2[i1]; c2[i1] = c2[i2]; c2[i2] = tmp; if (r() < 0.4) c2[ri(r, 1, t.n - 1)] = ri(r, 0, 9); if (c2[0] === 0) continue; var nv = Number(c2.join('')); if (set.indexOf(nv) < 0) set.push(nv); }
+          if (set.length < 4) continue;
+          return { items: set, big: P.q === 'greatest' };
+        }
         if (kind === 'closer') { var u = ri(r, 1, 19) * Math.pow(10, t.dp) + ri(r, 1, Math.pow(10, t.dp) - 1); if ((u % Math.pow(10, t.dp)) * 2 === Math.pow(10, t.dp)) continue; if (t.dp > 1 && u % 10 === 0) continue; return { s: dstr(u, t.dp), dp: t.dp }; }
         var s = randNum10(r, kind === 'digit' && t.dp === 1 ? 1 : t.dp, kind === 'worth' && t.dp >= 2 && r() < 0.4), ds = digs10(s);
         if (kind === 'digit') {
@@ -4668,6 +4763,7 @@
         var others = [sm + 2, sm - 1].filter(function (x) { return x <= 2 && x >= -3; });
         if (others.length < 2) others = [sm + 2, sm + 3];
         if (P.q === 'eq') { items = ['1 ' + one10(sm + 1), '10 ' + PL10[sm + 1][1], '1 ' + one10(sm + 2)]; right = 0; why = ['', 'that is 100 ' + PL10[sm][1], 'that is 100 ' + PL10[sm][1]]; prompt = '10 ' + PL10[sm][1] + ' = ? Circle.'; }
+        else if (P.q === 'is') { var up3 = [sm + 2, sm + 3].filter(function (x) { return x <= 2; }); if (up3.length < 2) up3 = [sm + 2, sm - 1]; items = [PL10[sm + 1][0]].concat(up3.map(function (x) { return PL10[x][0]; })); right = 0; why = ['', 'it takes ' + K.fmt(Math.pow(10, up3[0] - sm)) + ' ' + PL10[sm][1] + ' to make 1 ' + PL10[up3[0]][0], up3[1] > sm ? 'it takes ' + K.fmt(Math.pow(10, up3[1] - sm)) + ' ' + PL10[sm][1] + ' to make 1 ' + PL10[up3[1]][0] : 'a ' + PL10[up3[1]][0] + ' is smaller than a ' + PL10[sm][0]]; prompt = '10 ' + PL10[sm][1] + ' = 1 ___. Circle.'; }
         else { items = [PL10[sm + 1][0]].concat(others.map(function (x) { return PL10[x][0]; })); right = 0; why = ['', 'it takes 100 ' + PL10[sm][1] + ' to make 1 ' + PL10[others[0]][0], 'a ' + PL10[others[1]][0] + ' is smaller than ' + (sm === 0 ? 'one' : 'a ' + PL10[sm][0])]; prompt = '10 ' + PL10[sm][1] + ' make 1 ___. Circle.'; }
         steps = [{ text: 'Ten of a place make 1 of the next place.', change: '10 ' + PL10[sm][1] + ' = 1 ' + PL10[sm + 1][0], say: 'Exchange 10 for 1.' }, { text: 'Circle it.', change: items[right], say: 'Circle ' + items[right] + '.' }];
       } else if (kind === 'pow') {
@@ -4687,6 +4783,104 @@
         else { items = ['1', '2', '3']; right = v.p - 1; why = items.map(function (x) { return +x === v.p ? '' : 'that is for ' + K.fmt(Math.pow(10, +x)); }); prompt = 'Circle how many places the digits move for ' + v.op + ' ' + pf + '.'; }
         steps = [{ text: pf + ' has ' + v.p + (v.p === 1 ? ' zero.' : ' zeros.'), change: v.p + (v.p === 1 ? ' place ' : ' places ') + (v.op === '×' ? 'left' : 'right'), say: v.op === '×' ? 'Multiply: the digits move left.' : 'Divide: the digits move right.' },
           { text: 'Circle it.', change: items[right], say: 'Circle ' + items[right] + '.' }];
+      } else if (kind === 'next') {
+        var hund = v.h >= 0, last = hund ? v.w + '.' + v.h + '9' : v.w + '.' + v.t, nx = hund ? v.w + '.' + (v.h + 1) : v.t === 9 ? String(v.w + 1) : v.w + '.' + (v.t + 1);
+        var slip = hund ? v.w + '.' + v.h + '10' : v.w + '.10', plus = hund ? v.w + '.' + (v.h + 1) + '9' : (v.w + 1) + '.' + v.t;
+        items = [nx, slip, plus]; right = 0;
+        why = ['', hund ? 'ten hundredths make 1 tenth, not ' + slip : 'ten tenths make 1 whole, not ' + slip, hund ? 'that adds 1 tenth, not 1 hundredth' : 'that adds 1, not 1 tenth'];
+        var stepU = hund ? '0.01' : '0.1', seq = hund ? [v.w + '.' + v.h + '7', v.w + '.' + v.h + '8', last] : [dstr(v.w * 10 + v.t - 2, 1), dstr(v.w * 10 + v.t - 1, 1), last];
+        prompt = P.q === 'after' ? 'What comes after ' + last + '? Circle it.' : 'Count in ' + (hund ? 'hundredths' : 'tenths') + ': ' + seq.join(', ') + '. What comes next? Circle it.';
+        steps = [{ text: 'Add 1 ' + (hund ? 'hundredth' : 'tenth') + ' to ' + last + '.', change: last + ' + ' + stepU, say: 'Count on 1 ' + (hund ? 'hundredth.' : 'tenth.') },
+          { text: hund ? '10 hundredths make 1 tenth.' : (v.t === 9 ? '10 tenths make 1 whole.' : 'The tenths digit goes up 1.'), change: nx, say: 'Circle ' + nx + '.' }];
+      } else if (kind === 'ivworth') {
+        var each = dstr(100 / v.n, 2).replace(/0$/, ''), b0 = v.a, b1 = v.a + 1;
+        items = [each, v.n === 10 ? '0.01' : '0.' + v.n, v.n === 10 ? '1' : '0.1', String(v.n)]; right = 0;
+        why = ['', v.n === 10 ? 'that is for 100 intervals' : 'that is ' + v.n + ' tenths, not 1 of ' + v.n + ' parts', v.n === 10 ? 'that is the whole jump' : 'that is for 10 intervals', 'that is the number of intervals'];
+        prompt = 'A number line goes from ' + b0 + ' to ' + b1 + ' in ' + v.n + ' equal intervals. What is each interval worth? Circle it.';
+        steps = [{ text: 'The line goes 1 whole: ' + b0 + ' to ' + b1 + '.', change: '1 whole', say: 'Split 1 whole into ' + v.n + ' equal parts.' },
+          { text: '1 ÷ ' + v.n + ' = ' + each + '.', change: each, say: 'Each interval is ' + each + '.' }];
+      } else if (kind === 'gt') {
+        var DD = v.D, D10 = DD * 10;
+        if (P.q === 'pair') {
+          var fa = v.a + '/' + DD, fb = v.b + '/' + D10, aBig = v.a * 10 > v.b;
+          items = [fa, fb]; right = aBig ? 0 : 1;
+          why = aBig ? ['', v.b + '/' + D10 + ' is less than ' + v.a * 10 + '/' + D10] : [fa + ' = ' + v.a * 10 + '/' + D10 + ', less than ' + fb, ''];
+          prompt = 'Which is greater? Circle.';
+          steps = [{ text: 'Make the denominators the same.', change: fa + ' = ' + v.a * 10 + '/' + D10, say: '1/' + DD + ' = 10/' + D10 + '.' },
+            { text: 'Compare the numerators.', change: (aBig ? v.a * 10 + ' > ' + v.b : v.b + ' > ' + v.a * 10) + ', so ' + items[right], say: 'Circle ' + items[right] + '.' }];
+        } else {
+          var ref = v.rr + '/' + DD;
+          items = [v.good + '/' + D10].concat(v.bad.map(function (x) { return x + '/' + D10; })); right = 0;
+          why = ['', ].concat(v.bad.map(function (x) { return x + '/' + D10 + ' is less than ' + v.rr * 10 + '/' + D10; }));
+          prompt = 'Which is greater than ' + ref + '? Circle.';
+          steps = [{ text: 'Write ' + ref + ' in ' + (D10 === 1000 ? 'thousandths' : 'hundredths') + '.', change: ref + ' = ' + v.rr * 10 + '/' + D10, say: '1/' + DD + ' = 10/' + D10 + '.' },
+            { text: 'Find the numerator greater than ' + v.rr * 10 + '.', change: items[0], say: 'Circle ' + items[0] + '.' }];
+        }
+      } else if (kind === 'same0') {
+        var A0 = v.a, B0 = v.a === v.s0 ? v.l0 : v.s0;
+        items = YN5.slice(); right = v.yes ? 0 : 1;
+        why = v.yes ? ['', 'a 0 at the end does not change the value'] : ['the 0 moves the digits: ' + v.l0 + ' is not ' + v.s0, ''];
+        prompt = 'Is ' + A0 + ' the same as ' + B0 + '? ' + (P.tail === 'yn' ? 'Circle Yes or No.' : P.tail === 'none' ? '' : 'Circle it.');
+        prompt = prompt.trim();
+        steps = [{ text: 'Compare the digits place by place.', change: v.yes ? 'a 0 at the end' : 'a 0 after the point', say: v.yes ? 'Zeros at the end do not change it.' : 'The 0 moves the digits.' },
+          { text: v.yes ? 'They have the same value.' : 'They are not the same.', change: items[right], say: 'Circle ' + items[right] + '.' }];
+      } else if (kind === 'half') {
+        var lessH = v.n * 2 < v.d, yesH = v.rel === 'less' ? lessH : !lessH, fh = v.n + '/' + v.d;
+        items = YN5.slice(); right = yesH ? 0 : 1;
+        why = yesH ? ['', fh + (lessH ? ' is less than 1/2' : ' is greater than 1/2')] : [fh + (lessH ? ' is less than 1/2' : ' is greater than 1/2'), ''];
+        prompt = 'Is ' + fh + ' ' + v.rel + ' than 1/2?' + (P.tail === 'circle' ? ' Circle.' : '');
+        var hd = v.d / 2;
+        steps = [{ text: 'Half of ' + v.d + ' is ' + (v.d % 2 ? dstr(v.d * 5, 1) : hd) + '.', change: '1/2 = ' + (v.d % 2 ? dstr(v.d * 5, 1) : hd) + '/' + v.d, say: 'Compare the numerator with half the denominator.' },
+          { text: v.n + (lessH ? ' is less than ' : ' is more than ') + 'half of ' + v.d + '.', change: items[right], say: 'Circle ' + items[right] + '.' }];
+      } else if (kind === 'factor' || kind === 'common') {
+        items = v.run.map(String); right = v.run.indexOf(v.f);
+        why = v.run.map(function (x) { return x === v.f ? '' : kind === 'factor' ? v.A + ' ÷ ' + x + ' has a remainder' : (v.A % x ? v.A : v.B) + ' ÷ ' + x + ' has a remainder'; });
+        prompt = kind === 'factor' ? 'Circle a factor of ' + v.A + '.' : 'Circle a common factor of ' + v.A + ' and ' + v.B + '.';
+        steps = [{ text: 'Divide by each number.', change: kind === 'factor' ? v.A + ' ÷ ' + v.f + ' = ' + v.A / v.f : v.A + ' ÷ ' + v.f + ' = ' + v.A / v.f + ', ' + v.B + ' ÷ ' + v.f + ' = ' + v.B / v.f, say: 'A factor divides with none left over.' },
+          { text: 'Circle the factor.', change: String(v.f), say: 'Circle ' + v.f + '.' }];
+      } else if (kind === 'lcm') {
+        items = v.items.map(String); right = 0;
+        why = v.items.map(function (x) { return x === v.L ? '' : x % v.a === 0 && x % v.b === 0 ? 'it is a common multiple, but not the first' : x % v.b === 0 ? 'it is not a multiple of ' + v.a : x % v.a === 0 ? 'it is not a multiple of ' + v.b : 'it is not a multiple of ' + v.a + ' or ' + v.b; });
+        prompt = 'Circle the first common multiple of ' + v.a + ' and ' + v.b + '.';
+        var la = [], lb = []; for (var q1 = 1; q1 * v.a <= v.L; q1++) la.push(q1 * v.a); for (q1 = 1; q1 * v.b <= v.L; q1++) lb.push(q1 * v.b);
+        steps = [{ text: 'Count in ' + v.a + 's and in ' + v.b + 's.', change: la.slice(-4).join(', ') + '; ' + lb.slice(-4).join(', '), say: 'Find the first number in both lists.' },
+          { text: 'Circle the first one in both.', change: String(v.L), say: 'Circle ' + v.L + '.' }];
+      } else if (kind === 'mul') {
+        var pm = v.a * v.b, alt = v.a % v.b === 0 ? v.a / v.b : v.a - v.b;
+        items = [K.fmt(pm), K.fmt(v.a + v.b), K.fmt(alt)]; right = 0;
+        why = ['', 'that is ' + K.fmt(v.a) + ' + ' + v.b, v.a % v.b === 0 ? 'that is ' + K.fmt(v.a) + ' ÷ ' + v.b : 'that is ' + K.fmt(v.a) + ' − ' + v.b];
+        prompt = K.fmt(v.a) + ' × ' + v.b + ' = ? Circle.';
+        steps = [{ text: 'Use the fact ' + v.a / (v.a >= 100 ? 100 : 10) + ' × ' + v.b + '.', change: v.a / (v.a >= 100 ? 100 : 10) + ' × ' + v.b + ' = ' + pm / (v.a >= 100 ? 100 : 10), say: 'Then put back the ' + (v.a >= 100 ? 'zeros.' : 'zero.') },
+          { text: 'Make it ' + (v.a >= 100 ? '100' : '10') + ' times greater.', change: K.fmt(pm), say: 'Circle ' + K.fmt(pm) + '.' }];
+      } else if (kind === 'div') {
+        var dv0 = v.q * v.b, z = String(v.q).length - 1;
+        items = [K.fmt(v.q / 10), K.fmt(v.q), K.fmt(v.q * 10)]; right = 1;
+        why = ['one zero too few', '', 'one zero too many'];
+        prompt = K.fmt(dv0) + ' ÷ ' + v.b + ' = ? Circle.';
+        var f0 = dv0 / Math.pow(10, z);
+        steps = [{ text: 'Use the fact ' + f0 + ' ÷ ' + v.b + '.', change: f0 + ' ÷ ' + v.b + ' = ' + f0 / v.b, say: K.fmt(dv0) + ' is ' + f0 + ' ' + (z === 1 ? 'tens' : z === 2 ? 'hundreds' : 'thousands') + '.' },
+          { text: 'So it is ' + f0 / v.b + ' ' + (z === 1 ? 'tens' : z === 2 ? 'hundreds' : 'thousands') + '.', change: K.fmt(v.q), say: 'Circle ' + K.fmt(v.q) + '.' }];
+      } else if (kind === 'col') {
+        var cols = v.dp === 3 ? ['Tenths', 'Hundredths', 'Thousandths'] : ['Ones', 'Tenths', 'Hundredths'], wv = dstr(1, v.dp), want = ['Tenths', 'Hundredths', 'Thousandths'][v.dp - 1];
+        items = cols; right = cols.indexOf(want);
+        why = cols.map(function (c) { return c === want ? '' : 'that column is worth ' + { Ones: '1', Tenths: '0.1', Hundredths: '0.01', Thousandths: '0.001' }[c]; });
+        prompt = 'Which column is worth ' + wv + '? Circle it.';
+        steps = [{ text: wv + ' has ' + v.dp + (v.dp === 1 ? ' place' : ' places') + ' after the point.', change: wv + ' = 1 ' + want.toLowerCase().replace(/s$/, ''), say: 'Count the places after the point.' },
+          { text: 'Circle the column.', change: want, say: 'Circle ' + want + '.' }];
+      } else if (kind === 'wholes') {
+        var ww = Math.floor(v.n / v.d), rr2 = v.n - ww * v.d;
+        items = [String(ww), String(v.d), String(v.n)].sort(function (a, b) { return a - b; }); right = items.indexOf(String(ww));
+        why = items.map(function (x) { return +x === ww ? '' : +x === v.d ? 'that is the number of parts in 1 whole' : 'that is the number of parts in all'; });
+        prompt = 'Wholes in ' + v.n + '/' + v.d + '? Circle.';
+        steps = [{ text: v.d + '/' + v.d + ' make 1 whole.', change: v.n + ' ÷ ' + v.d + ' = ' + ww + ' r ' + rr2, say: 'Count how many groups of ' + v.d + '.' },
+          { text: ww + ' wholes and ' + rr2 + '/' + v.d + '.', change: String(ww), say: 'Circle ' + ww + '.' }];
+      } else if (kind === 'smallest') {
+        var best = v.items.reduce(function (b, x) { return v.big ? Math.max(b, x) : Math.min(b, x); }, v.items[0]);
+        items = v.items.map(function (x) { return K.fmt(x); }); right = v.items.indexOf(best);
+        why = v.items.map(function (x) { return x === best ? '' : K.fmt(x) + (v.big ? ' is less than ' : ' is more than ') + K.fmt(best); });
+        prompt = v.big ? 'Circle the greatest.' : 'Circle the smallest.';
+        steps = [{ text: 'Compare the digits from the left.', change: items.join(', '), say: 'The first different digit decides.' },
+          { text: 'Circle the ' + (v.big ? 'greatest.' : 'smallest.'), change: K.fmt(best), say: 'Circle ' + K.fmt(best) + '.' }];
       } else if (kind === 'digit') {
         var dd = digs10(v.s).map(function (x) { return x.d; }).filter(function (x, i, a) { return a.indexOf(x) === i && x !== v.d; });
         var others = shuffle(mulberry(K.fnv(v.s)), dd).slice(0, 2);
@@ -4838,6 +5032,137 @@
     }
   });
   demo10('fractions_inwholes', [{ label: 'G3, the thirds in 4 wholes', params: { grade: 'G3', ask: 'there', tier: 1 }, values: { d: 3, n: 4, ctx: 1 }, src: 'G3 Understand improper fractions · We Do 0 (exact)' }]);
+  //   fractions_tfrows     Circle True or False for each one (2 or 3 sentences; choices style 'rows'). params.kind:
+  //     frac    4/10 = 40/100; 1/100 is greater than 1/10; 25/100 = 2/10 + 5/100 (tiers: tenths and hundredths; thousandths)
+  //     dec     1/5 = 0.5; 2.50 = 2.5; 0.12 = 1 tenth and 2 hundredths (params.mix 'fz' or 'zp'; tiers: tenths, hundredths, thousandths)
+  //     pow     5.82 × 10² = 582; 149.3 ÷ 10¹ = 1,493 (tiers: × 10¹ 10²; × and ÷ 10¹ to 10³; ÷ to thousandths)
+  //     divdec  5.6 ÷ 0.7 = 8; 4 ÷ 0.2 = 20 (tiers: tenths; and wholes; hundredths)
+  //     subdec  1 tenth = 10 hundredths; 4.6 − 1.9 = 3.3 (tiers: tenths with no exchange; with an exchange; hundredths)
+  //   A false sentence is a real mistake (wrong zeros, digits swapped, the wrong way, smaller from bigger); the key gives the fact.
+  //   params.rows 2 or 3 (default 3); params.q 'tf' (Circle True or False.) | 'each' (Circle True or False for each one.) | 'circle' (True or false? Circle.)
+  var TFR10 = {
+    frac: [{ u: 2 }, { u: 3 }],
+    dec: [{ dp: 1 }, { dp: 2 }, { dp: 3 }],
+    pow: [{ es: [1, 2], ops: ['×'], dp: 1 }, { es: [1, 2, 3], ops: ['×', '÷'], dp: 2 }, { es: [2, 3], ops: ['÷'], dp: 1 }],
+    divdec: [{ k: ['t'] }, { k: ['t', 'w'] }, { k: ['h', 'w'] }],
+    subdec: [{ dp: 1, ex: 0 }, { dp: 1, ex: 1 }, { dp: 2, ex: 1 }]
+  };
+  Object.keys(TFR10).forEach(function (k) { TFR10[k].forEach(function (t) { t.simple = 1; }); });
+  var SUP10 = { 1: '¹', 2: '²', 3: '³' };
+  function dd10(u, dp) { var s = dstr(u, dp), p = s.split('.'); p[0] = K.fmt(Number(p[0])); return p.join('.'); }
+  // one sentence: { s, truth, fact }
+  function tfRow10(kind, sub, r, t, truth) {
+    var a, b, c, k, x, u;
+    if (kind === 'frac') {
+      var D1 = t.u === 2 ? 10 : 100, D2 = D1 * 10, sym = t.u === 3;
+      if (sub === 0) { a = ri(r, 1, 9); var right = a * 10; return { s: a + '/' + D1 + ' = ' + (truth ? right : a) + '/' + D2, truth: truth, fact: a + '/' + D1 + ' = ' + right + '/' + D2 }; }
+      if (sub === 1) {
+        k = ri(r, 1, 9); var big = k + '/' + D1, sm = k + '/' + D2;
+        if (sym && r() < 0.6) { var n2 = truth ? ri(r, 11, 99) : ri(r, 2, 9); if (n2 % 10 === 0) n2++; return { s: n2 + '/' + D2 + ' > 1/' + D1, truth: n2 > 10, fact: n2 + '/' + D2 + (n2 > 10 ? ' > ' : ' < ') + '1/' + D1 }; }
+        return { s: (truth ? big : sm) + (sym ? ' > ' : ' is greater than ') + (truth ? sm : big), truth: truth, fact: big + (sym ? ' > ' : ' is greater than ') + sm };
+      }
+      var ds = t.u === 2 ? [ri(r, 1, 9), ri(r, 1, 9)] : [ri(r, 1, 9), ri(r, 1, 9), ri(r, 1, 9)];
+      if (ds[0] === ds[ds.length - 1]) ds[0] = ds[0] % 9 + 1;
+      var tot = Number(ds.join('')), dens = t.u === 2 ? [10, 100] : [10, 100, 1000], use = truth ? ds : ds.slice().reverse();
+      var rhs = use.map(function (d, i) { return d + '/' + dens[i]; }).join(' + ');
+      return { s: tot + '/' + dens[dens.length - 1] + ' = ' + rhs, truth: truth, fact: tot + '/' + dens[dens.length - 1] + ' = ' + ds.map(function (d, i) { return d + '/' + dens[i]; }).join(' + ') };
+    }
+    if (kind === 'dec') {
+      var dp = t.dp;
+      if (sub === 0) {
+        var FD = dp === 1 ? [[1, 2], [1, 5], [2, 5], [3, 5], [4, 5], [0, 10]] : dp === 2 ? [[1, 4], [3, 4], [1, 20], [1, 25], [0, 100]] : [[1, 8], [3, 8], [0, 1000]];
+        var fd = pick(r, FD), n = fd[0] || ri(r, 1, fd[1] === 1000 ? 9 : fd[1] === 100 ? 9 : 9), d = fd[1], val = dstr(n * Math.pow(10, dp) / d, dp).replace(/^\./, '0.');
+        var wrong = fd[0] ? '0.' + d : dstr(n, dp + 1);
+        if (wrong === val) wrong = dstr(n, dp + 1);
+        return { s: n + '/' + d + ' = ' + (truth ? val : wrong), truth: truth, fact: n + '/' + d + ' = ' + val };
+      }
+      if (sub === 1) {
+        u = ri(r, 1, 9) * Math.pow(10, dp) + ri(r, 1, Math.pow(10, dp) - 1); if (u % 10 === 0) u++;
+        x = dstr(u, dp); var w0 = x.split('.')[0], f0 = x.split('.')[1], wrongZ = w0 + '.0' + f0;
+        return { s: (truth ? x + '0' : wrongZ) + ' = ' + x, truth: truth, fact: (truth ? x + '0 = ' + x : wrongZ + ' is not ' + x + ': the 0 moves the digits') };
+      }
+      var dgs = []; for (var i = 0; i < dp + 1; i++) dgs.push(ri(r, 1, 9));
+      var whole = dp === 1 ? dgs[0] : 0, fr = dgs.slice(1), PN = ['tenth', 'hundredth', 'thousandth'];
+      var prs = fr.map(function (g, j) { return [g, PN[j]]; }); if (whole) prs.unshift([whole, 'one']);
+      if (prs[0][0] === prs[prs.length - 1][0]) prs[0][0] = prs[0][0] % 9 + 1;
+      var num = (whole ? prs[0][0] : 0) + '.' + prs.slice(whole ? 1 : 0).map(function (x) { return x[0]; }).join('');
+      var said = function (arr) { var ps = arr.map(function (x) { return x[0] + ' ' + x[1] + (x[0] === 1 ? '' : 's'); }); return ps.length === 2 ? ps.join(' and ') : ps.slice(0, -1).join(', ') + ' and ' + ps[ps.length - 1]; };
+      var swp = prs.map(function (x) { return x.slice(); }); var tmp = swp[0][0]; swp[0][0] = swp[swp.length - 1][0]; swp[swp.length - 1][0] = tmp;
+      return { s: num + ' = ' + said(truth ? prs : swp), truth: truth, fact: num + ' = ' + said(prs) };
+    }
+    if (kind === 'pow') {
+      var e = pick(r, t.es), op = pick(r, t.ops), sdp = op === '×' ? t.dp : t.dp - 1;
+      u = ri(r, 11, 99) * 10 + ri(r, 1, 9); if (sdp === 0 && r() < 0.5) u = ri(r, 11, 99);
+      var mv = function (ee, o) { var k2 = o === '×' ? sdp - ee : sdp + ee; return k2 >= 0 ? dd10(u, k2) : dd10(u * Math.pow(10, -k2), 0); };
+      var xs = dd10(u, sdp), res = mv(e, op), shown = res;
+      if (!truth) shown = r() < 0.5 ? mv(e, op === '×' ? '÷' : '×') : mv(e > 1 && r() < 0.5 ? e - 1 : e + 1, op);
+      if (!truth && shown === res) return null;
+      return { s: xs + ' ' + op + ' 10' + SUP10[e] + ' = ' + shown, truth: truth, fact: xs + ' ' + op + ' 10' + SUP10[e] + ' = ' + res, op: op, e: e };
+    }
+    if (kind === 'divdec') {
+      var kk = pick(r, t.k), dv, q;
+      if (kk === 'w') { dv = pick(r, [1, 2, 5]); var W = ri(r, 1, 9); q = W * 10 / dv; a = String(W); b = '0.' + dv; c = String(q); }
+      else { dv = ri(r, 2, 9); q = ri(r, 2, 9); if ((dv * q) % 10 === 0) return null; a = dstr(dv * q, kk === 'h' ? 2 : 1); b = (kk === 'h' ? '0.0' : '0.') + dv; c = String(q); }
+      var cw = truth ? c : (r() < 0.5 ? dstr(Number(c), 1).replace(/\.0$/, '') : String(Number(c) * 10));
+      if (!truth && cw === c) return null;
+      return { s: a + ' ÷ ' + b + ' = ' + cw, truth: truth, fact: a + ' ÷ ' + b + ' = ' + c, kk: kk };
+    }
+    // subdec
+    if (sub === 0) {
+      var facts = t.dp === 1 ? [['1 tenth', '10 hundredths', '100 hundredths'], ['1 one', '10 tenths', '100 tenths']] : [['1 hundredth', '10 thousandths', '100 thousandths'], ['1 tenth', '10 hundredths', '100 hundredths']];
+      var f = pick(r, facts);
+      return { s: f[0] + ' = ' + (truth ? f[1] : f[2]), truth: truth, fact: f[0] + ' = ' + f[1] };
+    }
+    var P10 = Math.pow(10, t.dp);
+    for (var tr = 0; tr < 200; tr++) {
+      var A = ri(r, 2 * P10, 9 * P10 + P10 - 1), B = ri(r, P10, A - P10);
+      var ex = (A % 10) < (B % 10) || (t.dp === 2 && Math.floor(A / 10) % 10 < Math.floor(B / 10) % 10);
+      if (!!ex !== !!t.ex || A % 10 === 0 && t.dp === 2) continue;
+      var sfb = 0, pp = 1, aa = A, bb = B; while (aa > 0 || bb > 0) { sfb += Math.abs(aa % 10 - bb % 10) * pp; aa = Math.floor(aa / 10); bb = Math.floor(bb / 10); pp *= 10; }
+      var good = A - B, show = truth ? good : (t.ex ? sfb : good + (r() < 0.5 ? 1 : -1));
+      if (!truth && (show === good || show <= 0)) continue;
+      return { s: dstr(A, t.dp) + ' − ' + dstr(B, t.dp) + ' = ' + dstr(show, t.dp), truth: truth, fact: dstr(A, t.dp) + ' − ' + dstr(B, t.dp) + ' = ' + dstr(good, t.dp) };
+    }
+    return null;
+  }
+  reg5('fractions_tfrows', {
+    label: 'True or False for each one (fractions and decimals)', grades: ['G3', 'G4', 'G5'],
+    tiers: function (P) { return TFR10[P.kind] || TFR10.dec; },
+    defaultTier: function (P) { return P.kind === 'frac' ? 0 : 1; },
+    pick: function (r, t, P) {
+      var kind = TFR10[P.kind] ? P.kind : 'dec', n = P.rows === 2 ? 2 : 3;
+      var subs = kind === 'frac' ? [0, 1, 2] : kind === 'dec' ? (P.mix === 'zp' ? [1, 2, 0] : P.mix === 'fz' ? [0, 1, 2] : [0, 1, 2]) : kind === 'subdec' ? [0, 1, 1] : [0, 0, 0];
+      for (var tries = 0; tries < 300; tries++) {
+        var ts = []; for (var i = 0; i < n; i++) ts.push(r() < 0.55);
+        if (ts.every(function (x) { return x === ts[0]; })) continue;
+        var rows = ts.map(function (x, i) { return tfRow10(kind, subs[i], r, t, x); });
+        if (rows.some(function (x) { return !x; })) continue;
+        if (rows.some(function (x, i) { return rows.some(function (y, j) { return j !== i && y.s === x.s; }); })) continue;
+        var has = function (f) { return rows.some(f); }, all = function (f) { return rows.every(f); };
+        if (kind === 'pow' && t.ops.length > 1 && !(has(function (x) { return x.op === '÷'; }) && has(function (x) { return x.op === '×'; }))) continue;
+        if (kind === 'pow' && t.ops[0] === '÷' && !has(function (x) { return x.e === 3; })) continue;
+        if (kind === 'divdec' && t.k.length > 1 && !(has(function (x) { return x.kk === t.k[0]; }) && has(function (x) { return x.kk === 'w'; }))) continue;
+        if (kind === 'divdec' && !all(function (x) { return t.k.indexOf(x.kk) >= 0; })) continue;
+        if (rows.some(function (x, i) { return x.truth !== ts[i]; })) { ts = rows.map(function (x) { return x.truth; }); if (ts.every(function (x) { return x === ts[0]; })) continue; }
+        return { kind: kind, rows: rows };
+      }
+      throw new Error('fractions_tfrows');
+    },
+    build: function (v, P) {
+      var q = P.q || 'each', prompt = q === 'tf' ? 'Circle True or False.' : q === 'circle' ? 'True or false? Circle.' : 'Circle True or False for each one.';
+      var tf = v.rows.map(function (x) { return x.truth ? 'True' : 'False'; }), bad = v.rows.filter(function (x) { return !x.truth; });
+      return { prompt: prompt, picture: '', ans: tf,
+        choices: { style: 'rows', items: TF5.slice(), rows: v.rows.map(function (x) { return { text: x.s, right: x.truth ? 0 : 1, why: x.truth ? '' : 'The right fact: ' + x.fact + '.' }; }) },
+        steps: [{ text: 'Check each sentence on its own.', change: v.rows.map(function (x) { return x.fact; }).join('; '), say: 'Work it out first. Then compare.' },
+          { text: 'Circle True or False each time.', change: tf.join(', '), say: 'True if it matches. False if not.' }],
+        mistake: bad.map(function (x) { return x.s + ' is false: ' + x.fact + '.'; }).join(' '), meta: { kind: v.kind } };
+    }
+  });
+  demo10('fractions_tfrows', [{ label: 'G4, 1 tenth = 10 hundredths; subtract', params: { grade: 'G4', kind: 'subdec', tier: 1 }, values: { kind: 'subdec', rows: [{ s: '1 tenth = 10 hundredths', truth: true, fact: '1 tenth = 10 hundredths' }, { s: '4.6 − 1.9 = 3.3', truth: false, fact: '4.6 − 1.9 = 2.7' }, { s: '5.0 − 2.4 = 2.6', truth: true, fact: '5.0 − 2.4 = 2.6' }] }, src: 'G4 Subtract decimals with the same number of decimal places · You Do 5 (exact)' }]);
+  demo10('fractions_which', [
+    { label: 'G3, count in tenths: what comes next?', params: { grade: 'G3', kind: 'next', letters: 1, tier: 0 }, values: { w: 0, t: 8, h: -1, ord: [0, 1, 2] }, src: 'G3 Tenths on a number line · Prereq 0 (exact)' },
+    { label: 'G5, the first common multiple of 4 and 6', params: { grade: 'G5', kind: 'lcm', tier: 1 }, values: { a: 4, b: 6, L: 12, items: [12, 24, 18, 10], ord: [3, 0, 2, 1] }, src: 'G5 Compare and order (denominator) · Prereq 1 (exact)' }]);
+  demo10('fractions_morewhole', [{ label: 'G1, 3 quarters are shaded: how much is not?', params: { grade: 'G1', ask: 'notc', words: 1, letters: 1, tier: 2 }, values: { d: 4, k: 3, shape: 'pie', ctx: 1 }, src: 'G1 Recognise three quarters · You Do 6 (exact)' }]);
   // ======================================================================== END ROUND 10
 
   Regen.fractions = { gcd: gcd, lcm: lcm, low: low, toMixed: toMixed, dstr: dstr, types: Object.keys(DEFS) };
