@@ -58,6 +58,7 @@ for (const slug of dirs) {
     const guide = ((GP[q] || {}).html || '').replace(/<h4>/g, ' | ').replace(/<[^>]+>/g, ' ').replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/\s+/g, ' ').trim();
     const o = { slug, ans, guide, card, grade: L.grade, q, slide: i + 1, sec: sec.dataset.sec, label: (GP[q] || {}).label || '', mode: md, text, type: ty ? ty.type : null };
     if (ty) { o.make = ty.make.map(x => x.text); o.see = ty.see.map(x => x.text); if (PICS) o.pics = ty.make.concat(ty.see).map(x => x.pic ? x.pic() : ""); }
+    if (PICS) o.cardsvg = [...el.querySelectorAll('svg')].filter(x => !(x.parentElement && x.parentElement.closest('svg')) && !x.closest('.answer')).map(x => x.outerHTML);   // the card's own pictures, for render.js
     out.push(o); }
   w.close();
 }
