@@ -2991,7 +2991,8 @@
     if (shape === 'bag') s += `<path d="M${x + w * .18} ${y + 10}Q${x + w / 2} ${y - 4} ${x + w * .82} ${y + 10}L${x + w} ${y + h}L${x} ${y + h}Z" fill="${o.dash ? '#fff' : '#F3E3C3'}" stroke="${st}" stroke-width="2.2"${dash}/>`;
     else if (shape === 'bottle') s += `<path d="M${x + w * .36} ${y}h${w * .28}v${h * .16}l${w * .3} ${h * .14}v${h * .7}h${-w * .88}v${-h * .7}l${w * .3} ${-h * .14}z" fill="${o.dash ? '#fff' : '#DCEBFA'}" stroke="${st}" stroke-width="2.2"${dash}/>`;
     else { s += `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${shape === 'card' ? 8 : 3}" fill="${shape === 'card' ? (o.dash ? '#fff' : '#E8F0FB') : fill}" stroke="${st}" stroke-width="2.2"${dash}/>`;
-      if ((shape === 'stick' || shape === 'rod') && !o.dash) for (let k = 1; k < 10; k++) s += `<line x1="${x + k * w / 10}" x2="${x + k * w / 10}" y1="${y}" y2="${y + (k === 5 ? 12 : 7)}" stroke="${INK}" stroke-width="1.3"/>`; }
+      if ((shape === 'stick' || shape === 'rod') && !o.dash && !o.noTicks) { const sp = o.ticks || 10, mj = o.major || 5;   // sp spaces: a foot ruler 12, a yardstick 36, else 10
+        for (let k = 1; k < sp; k++) s += `<line x1="${x + k * w / sp}" x2="${x + k * w / sp}" y1="${y}" y2="${y + (k % mj ? 7 : 12)}" stroke="${INK}" stroke-width="${sp > 20 ? 1 : 1.3}"/>`; } }
     const ty = shape === 'bag' || shape === 'bottle' ? y + h * .62 : y + h / 2 + 1;
     if (top) s += txt(x + w / 2, ty, top, { size: o.fs || 17, fill: o.dash ? MUTE : INK });
     if (low != null) s += txt(x + w / 2, y + h + 18, low, { size: o.fs2 || 15, w: 600, fill: o.dash ? MUTE : '#5F6B7A' });
@@ -3000,34 +3001,67 @@
   // a row of n objects for 1 big unit each (o.extra: a last smaller piece {top, low, frac}; o.totals: [labels] under each, '' = empty box; o.dashFrom)
   function cuObjs(n, big, small, F, o) {
     o = o || {}; const [, , shape] = CU_OBJ[big] || ['', '', 'card'], long = shape === 'stick' || shape === 'card';
-    const all = n + (o.extra ? 1 : 0), per = long ? Math.min(all, 4) : Math.min(all, 6), w = long ? (per <= 3 ? 150 : 128) : shape === 'rod' ? 92 : 84, h = long ? 46 : shape === 'rod' ? 34 : 78, gx = long ? 8 : 16;
+    const all = n + (o.extra ? 1 : 0) + (o.dots ? 1 : 0), per = long ? Math.min(all, 4) : Math.min(all, 6), w = long ? (per <= 3 ? 150 : 128) : shape === 'rod' ? 92 : 84, h = long ? 46 : shape === 'rod' ? 34 : 78, gx = long ? 8 : 16;
     const rows = Math.ceil(all / per), rh = h + (o.totals ? 84 : 40), W = Math.max(300, 20 + per * (w + gx)), H = 18 + rows * rh;
+    const tk = big === 'foot' ? { ticks: 12, major: 6 } : big === 'yard' ? { ticks: 36, major: 12 } : {};
     let s = '';
     for (let i = 0; i < all; i++) { const r = Math.floor(i / per), c = i % per, x = 10 + c * (w + gx), y = 14 + r * rh, ex = o.extra && i === n;
+      if (o.dots && i === all - 1) { s += txt(x + 34, y + h / 2, '...', { size: 30, fill: MUTE }); continue; }
       const ww = ex ? Math.max(56, w * Math.min(1, o.extra.frac || .5)) : w;
-      s += cuObj(shape, x, y, ww, h, ex ? o.extra.top : cuLab(1, big), ex ? o.extra.low : o.ask ? `? ${cuU(small, 2)}` : cuLab(F, small), { dash: o.dashFrom != null && i >= o.dashFrom, fill: ex ? '#FDECEC' : null, fs: Math.max(11, Math.min(17, Math.floor((ww - (shape === 'bag' ? 22 : 10)) / (0.6 * String(ex ? o.extra.top : cuLab(1, big)).length)))) });
+      let top = ex ? o.extra.top : cuLab(1, big), low = ex ? o.extra.low : o.ask ? `? ${cuU(small, 2)}` : cuLab(F, small);
+      const fs = Math.floor((ww - (shape === 'bag' ? 22 : 10)) / (0.6 * String(top).length));
+      if (ex && fs < 14) { low = top; top = ''; }   // a small last piece: its label goes under it
+      s += cuObj(shape, x, y, ww, h, top, low, Object.assign({ dash: o.dashFrom != null && i >= o.dashFrom, fill: ex ? '#FDECEC' : null, fs: Math.max(13, Math.min(17, fs)), noTicks: !!ex }, tk));
       if (o.totals && i < o.totals.length) { const v = o.totals[i], need = Math.max(76, String(v).length * 13 + 22), bw = Math.min(need, w + gx - 6), tfs = need > bw ? 15 : 18, bx = x + ww / 2 - bw / 2, by = y + h + 32;
         s += `<rect x="${bx}" y="${by}" width="${bw}" height="38" rx="6" fill="#fff" stroke="${v ? GOLD : INK}" stroke-width="${v ? 2.8 : 2.2}"${v ? '' : ' stroke-dasharray="6 4"'}/>`;
         if (v) s += txt(x + ww / 2, by + 20, v, { size: tfs, fill: '#6E4300' }); } }
     return svg(W, H, s);
   }
+  // the fact picture: 1 big unit with the small units to count. A ruler has its true spaces (a foot 12, 1 cm 10, a yardstick 36);
+  // foot rulers under a yardstick; or 2 small weights (cups, jugs) and "..." filling 1 big one
+  function cuFactPic(big, small, F) {
+    const rul = (x, y, w, h, sp, mj, lab) => `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3" fill="#FFF3D6" stroke="${INK}" stroke-width="2.2"/>`
+      + Array.from({ length: sp - 1 }, (_, k) => `<line x1="${x + (k + 1) * w / sp}" x2="${x + (k + 1) * w / sp}" y1="${y}" y2="${y + ((k + 1) % mj ? 12 : 22)}" stroke="${INK}" stroke-width="1.6"/>`).join('')
+      + (lab ? txt(x + w / 2, y + h - 14, lab, { size: 18 }) : '');
+    if (big === 'foot' && small === 'inch') return svg(580, 90, rul(20, 14, 540, 64, 12, 6, '1 foot'));
+    if (big === 'cm' && small === 'mm') return svg(480, 96, rul(40, 14, 400, 64, 10, 5, '1 cm') + txt(240, 92, 'a close look at 1 cm', { size: 14, fill: MUTE }));
+    if (big === 'yard' && small === 'inch') return svg(600, 90, rul(20, 14, 560, 64, 36, 12, '1 yard'));
+    if (big === 'yard' && small === 'foot') return svg(600, 160, rul(20, 14, 558, 56, 3, 1, '1 yard') + [0, 1, 2].map(i => rul(20 + i * 186, 86, 186, 56, 12, 6, '1 foot')).join(''));
+    const kinds = { kg: ['weight', 'bag'], lb: ['weight', 'bag'], L: ['cup', 'bottle'], gallon: ['bottle', 'bottle'], quart: ['bottle', 'bottle'], pint: ['cup', 'bottle'] }[big];
+    if (!kinds) return null;
+    if (small === 'cup') kinds[0] = 'cup';
+    const one = (kind, x, y, w, h, lab) => kind === 'weight' ? `<path d="M${x + w * .2} ${y + 14}h${w * .6}l${w * .2} ${h - 14}h${-w}z" fill="#C9CED6" stroke="${INK}" stroke-width="2.2"/><rect x="${x + w * .38}" y="${y}" width="${w * .24}" height="14" rx="4" fill="#C9CED6" stroke="${INK}" stroke-width="2"/>` + txt(x + w / 2, y + h * .66, lab, { size: 15 })
+      : kind === 'cup' ? `<path d="M${x} ${y + 10}h${w}l${-w * .12} ${h - 10}h${-w * .76}z" fill="#DCEBFA" stroke="${INK}" stroke-width="2.2"/>` + txt(x + w / 2, y + h * .62, lab, { size: 15 })
+      : cuObj(kind, x, y, w, h, lab, null, { fs: 15 });
+    const sl = big === 'kg' || big === 'L' ? cuLab(100, small) : cuLab(1, small), bl = cuLab(1, big), sw = kinds[0] === 'bottle' ? 80 : 76, sh = kinds[0] === 'bottle' ? 96 : 66;
+    let s = defs + one(kinds[0], 14, 120 - sh, sw, sh, sl) + one(kinds[0], 14 + sw + 14, 120 - sh, sw, sh, sl) + txt(14 + 2 * sw + 52, 96, '...', { size: 30, fill: MUTE });
+    s += `<path d="M${2 * sw + 96} 86H${2 * sw + 150}" stroke="${GOLD}" stroke-width="3.5" marker-end="url(#cpaAh)"/>`;
+    s += one(kinds[1], 2 * sw + 166, 14, 104, 110, bl);
+    return svg(2 * sw + 300, 140, s);
+  }
   // a bar in parts: parts [{lab, w, shade, dash, q}] (w: share of the width), o.top: the bracket label over the whole ('' none), o.under: [label | '' box | null] under each part
   function cuBar(parts, o) {
     o = o || {}; const W = 600, x0 = 20, BW = W - 40, y = o.top ? 70 : 20, bh = 60, tw = parts.reduce((a, p) => a + (p.w || 1), 0); let s = '', x = x0;
+    const lowY = y + bh + (o.under ? 60 : 0);   // where a label too big for its part goes, under the bar on a short leader line
+    let low = false;
     if (o.top) s += `<path d="M${x0} ${y - 10}V${y - 26}H${x0 + BW}V${y - 10}" fill="none" stroke="${INK}" stroke-width="2.2"/>` + txt(x0 + BW / 2, y - 44, o.top, { size: 21, fill: o.top.startsWith('?') ? '#6E4300' : INK });
     parts.forEach((p, i) => { const w = BW * (p.w || 1) / tw;
       s += `<rect x="${x}" y="${y}" width="${w}" height="${bh}" fill="${p.shade ? '#FFE08A' : p.dash ? '#fff' : p.fill || '#E8F0FB'}" stroke="${p.dash ? MUTE : INK}" stroke-width="2.4"${p.dash ? ' stroke-dasharray="7 5"' : ''}/>`;
-      const fsz = Math.min(20, Math.max(11, (w - 8) / (0.6 * Math.max(3, String(p.lab || '').length))));
-      if (p.lab) s += txt(x + w / 2, y + bh / 2 + 1, p.lab, { size: fsz, fill: p.q ? '#6E4300' : INK });
+      const fsz = Math.min(20, (w - 8) / (0.6 * Math.max(3, String(p.lab || '').length)));
+      if (p.lab && fsz >= 16) s += txt(x + w / 2, y + bh / 2 + 1, p.lab, { size: fsz, fill: p.q ? '#6E4300' : INK });
+      else if (p.lab) { low = true; s += `<line x1="${x + w / 2}" x2="${x + w / 2}" y1="${o.under ? lowY - 10 : y + bh}" y2="${lowY + 14}" stroke="${MUTE}" stroke-width="1.6"/>` + txt(x + w / 2, lowY + 30, p.lab, { size: 16, fill: p.q ? '#6E4300' : INK, anchor: i === parts.length - 1 && x + w / 2 > W - 60 ? 'end' : 'middle' }); }
       if (o.under && o.under[i] != null) { const v = o.under[i], bw = Math.max(Math.min(w - 6, 90), 54);
         s += `<rect x="${x + w / 2 - bw / 2}" y="${y + bh + 12}" width="${bw}" height="36" rx="6" fill="#fff" stroke="${v ? GOLD : INK}" stroke-width="2.4"${v ? '' : ' stroke-dasharray="6 4"'}/>`;
-        if (v) s += txt(x + w / 2, y + bh + 31, v, { size: Math.min(18, fsz), fill: '#6E4300' }); }
+        if (v) s += txt(x + w / 2, y + bh + 31, v, { size: Math.max(14, Math.min(18, fsz)), fill: '#6E4300' }); }
       x += w; });
-    return svg(W, y + bh + (o.under ? 60 : 16), s);
+    let H = y + bh + (o.under ? 60 : 16);
+    if (low) H = lowY + 44;
+    if (o.note) { s += txt(x0 + BW / 2, H + 8, o.note, { size: 18, fill: '#5F6B7A' }); H += 30; }
+    return svg(W, H, s);
   }
   // a double number line: n + 1 ticks, top[i] / bot[i] labels (null: none, '': an empty box), units at the left; o.jump: a gold arc on the top line from 0 to that tick
   function cuDNL(n, top, bot, uT, uB, o) {
-    o = o || {}; const W = 620, x0 = 96, x1 = W - 52, X = i => x0 + (x1 - x0) * i / n, yT = 70, yB = 150; let s = defs;
+    o = o || {}; const W = 620, x0 = 96, x1 = W - 62, X = i => x0 + (x1 - x0) * i / n, yT = 70, yB = 150; let s = defs;
     s += txt(x0 - 22, yT, uT, { size: 18, anchor: 'end', fill: BLUE }) + txt(x0 - 22, yB, uB, { size: 18, anchor: 'end', fill: RED });
     s += `<line x1="${x0}" x2="${x1 + 14}" y1="${yT}" y2="${yT}" stroke="${INK}" stroke-width="3"/><line x1="${x0}" x2="${x1 + 14}" y1="${yB}" y2="${yB}" stroke="${INK}" stroke-width="3"/>`;
     const fs = n > 10 ? 14 : n > 6 ? 16 : 19;
@@ -3039,15 +3073,15 @@
     if (o.jump) s += `<path d="M${X(0)} ${yT - 44}Q${(X(0) + X(o.jump)) / 2} ${yT - 74} ${X(o.jump)} ${yT - 44}" fill="none" stroke="${GOLD}" stroke-width="3.5" marker-end="url(#cpaAh)"/>`;
     return svgV(W, o.jump ? -12 : 20, o.jump ? 222 : 186, s);
   }
-  // a two-row table: [a1, b1] → [a2, b2] with a × k arrow on each side; null b2 = empty box
-  function cuTable(a1, b1, a2, b2, uA, uB, kl) {
-    const W = 520, cx = [150, 370], y1 = 70, y2 = 170; let s = defs;
+  // a two-row table: [a1, b1] then [a2, b2] (null: an empty box) with a × k arrow on a side; arr: 'both' (default), 'left', 'right' or 'none'
+  function cuTable(a1, b1, a2, b2, uA, uB, kl, arr) {
+    arr = arr || 'both'; const cx = [200, 420], y1 = 70, y2 = 170; let s = defs;
+    const cell = (x, y, v, c) => v == null ? `<rect x="${x - 44}" y="${y - 24}" width="88" height="48" rx="6" fill="#fff" stroke="${INK}" stroke-width="2.6"/>` : box(x, y, v, c, 24);
     s += txt(cx[0], 24, uA, { size: 19, fill: BLUE }) + txt(cx[1], 24, uB, { size: 19, fill: RED });
-    [[a1, b1, y1], [a2, b2, y2]].forEach(([a, b, y]) => { s += box(cx[0], y, a, BLUE, 24);
-      s += b == null ? `<rect x="${cx[1] - 44}" y="${y - 24}" width="88" height="48" rx="6" fill="#fff" stroke="${INK}" stroke-width="2.6"/>` : box(cx[1], y, b, RED, 24); });
-    s += `<path d="M${cx[0] - 70} ${y1 + 6}Q${cx[0] - 112} ${(y1 + y2) / 2} ${cx[0] - 70} ${y2 - 6}" fill="none" stroke="${GOLD}" stroke-width="3.5" marker-end="url(#cpaAh)"/>` + txt(cx[0] - 118, (y1 + y2) / 2, kl, { size: 19, fill: '#6E4300', anchor: 'end' });
-    s += `<path d="M${cx[1] + 70} ${y1 + 6}Q${cx[1] + 112} ${(y1 + y2) / 2} ${cx[1] + 70} ${y2 - 6}" fill="none" stroke="${GOLD}" stroke-width="3.5" marker-end="url(#cpaAh)"/>` + txt(cx[1] + 118, (y1 + y2) / 2, kl, { size: 19, fill: '#6E4300', anchor: 'start' });
-    return svg(W + 20, 210, s);
+    [[a1, b1, y1], [a2, b2, y2]].forEach(([a, b, y]) => { s += cell(cx[0], y, a, BLUE) + cell(cx[1], y, b, RED); });
+    if (arr === 'both' || arr === 'left') s += `<path d="M${cx[0] - 70} ${y1 + 6}Q${cx[0] - 112} ${(y1 + y2) / 2} ${cx[0] - 70} ${y2 - 6}" fill="none" stroke="${GOLD}" stroke-width="3.5" marker-end="url(#cpaAh)"/>` + txt(cx[0] - 118, (y1 + y2) / 2, kl, { size: 19, fill: '#6E4300', anchor: 'end' });
+    if (arr === 'both' || arr === 'right') s += `<path d="M${cx[1] + 70} ${y1 + 6}Q${cx[1] + 112} ${(y1 + y2) / 2} ${cx[1] + 70} ${y2 - 6}" fill="none" stroke="${GOLD}" stroke-width="3.5" marker-end="url(#cpaAh)"/>` + txt(cx[1] + 118, (y1 + y2) / 2, kl, { size: 19, fill: '#6E4300', anchor: 'start' });
+    return svg(620, 210, s);
   }
   // a measuring jug (or scale bowl) for 1 big unit with A small units in it
   function cuJug(A, F, small, big) {
@@ -3068,6 +3102,13 @@
     if (tag && t.startsWith(tag)) t = t.slice(tag.length).trim();
     t = t.replace(/^[★\s]+/, '').replace(/\s+/g, ' ').replace(/\bis about\b/gi, '≈').replace(/\s*≈\s*/g, ' ≈ ');
     t = t.replace(/\bSay: big to small, multiply\. Small to big, divide\. ?/, '');   // a chant, not a problem
+    // the same conversions in other words: "1 foot is 12 inches. How many inches are 2 feet? 2 feet =", "1 km = ? m", "Omar is 4 feet 8 inches tall. Find Omar's height in inches.", "A rope is 900 cm long. ... How long is it in m? m"
+    t = t.replace(/^1 (foot|yard|meter|kilogram|liter) is ([\d,]+) (\w+)\. How many \3 are ([\d,]+) (\w+)\? \4 \5 =$/, '1 $1 = $2 $3. $4 $5 = $3')
+      .replace(/= \? ([a-zA-Z])/g, '= $1')
+      .replace(/^[A-Z][a-z]+ is (\d+ feet \d+ inch(?:es)?) tall\. Find [A-Z][a-z]+'s height in inches\. (Use the fact: 1 foot = 12 inches\. )?inches$/, '$2$1 = inches')
+      .replace(/^A [a-z]+ is ([\d,]+ (?:cm|m|mm)) long\. ((?:100 cm = 1 m|1 m = 100 cm)\. )?How long is it in (cm|m|mm)\? \3$/, '$2$1 = $3');
+    if (/^Complete the table\.(?: [\d,.]+ [a-z]+ = [a-z]+)?$/i.test(t)) { const tb = cuCardTable(ctx.el), r = tb && cuRel(tb.uT, tb.uB);
+      if (r && r.big === tb.uT && tb.bot.every((v, i) => v == null || v === tb.top[i] * r.F) && tb.top.every(v => Number.isInteger(v) && v <= 12)) return cuRowSteps(tb, r.F, ctx); }
     t = t.replace(/:\s*[\d,.]+\s*,\s*[\d,.]+\s*,?\s*or\s*[\d,.]+\s*\?/g, '.');   // "1 m = cm: 10, 100 or 1,000?" (the choices are not numbers to read)
     if (/true|false|\bsays?\b|correct|explain|wrong|mistake|\bcircle\b|compare|[<>]|greater|greatest|\bless\b|least|longer|shorter|heavier|lighter|farther|taller|\bwhich\b|\bwho\b|\border\b|estimate|measure|perimeter|\barea\b|speed|per hour|recipe|how far|how long|\bleft\b|in all|total|altogether|\bbuys?\b|\bcuts?\b|\bpours?\b|\blaps?\b|\bdraw\b|interval|\bmore than|\bminutes?\b|\bhours?\b|\bdays?\b|dirham|riyal|\bdh\b|\bQR\b|[+−-]\s*\d|\d\s*[+−]|\bunder\b/i.test(t) || /\buses?\b/.test(t)) {
       if (!/^(?:[A-Z][^.]*\. )?(?:[\d,]+ (?:mL|g|m|cm|mm|ml)) \+ (?:mL|g|m|cm|mm|ml) = 1 (?:L|kg|m|cm|km)\b/.test(t.replace(/^Complete\. /, ''))) return null; }
@@ -3127,6 +3168,51 @@
       if (u1 === s && u2 === p) return { kind: 'apx', a, u1: p, u2: s, s1: g[0], s2: g[1], fwd: false, b: a }; }
     return null;
   }
+  // the metric ladder: the units as rungs (big at the top), the two units of the task ringed, a gold hop with × or ÷ the factor
+  function cuLadder(u1, u2, big2s, P) {
+    const fam = [['km', 'm', 'cm', 'mm'], ['kg', 'g'], ['L', 'mL']].find(f => f.includes(u1) && f.includes(u2)); if (!fam) return null;
+    const gap = 70, y0 = 40, X = 170, Y = i => y0 + i * gap; let s = defs;
+    s += `<line x1="${X - 60}" x2="${X - 60}" y1="${Y(0) - 26}" y2="${Y(fam.length - 1) + 26}" stroke="${INK}" stroke-width="3"/><line x1="${X + 60}" x2="${X + 60}" y1="${Y(0) - 26}" y2="${Y(fam.length - 1) + 26}" stroke="${INK}" stroke-width="3"/>`;
+    fam.forEach((u, i) => { const on = u === u1 || u === u2; s += `<rect x="${X - 60}" y="${Y(i) - 20}" width="120" height="40" fill="${on ? '#FFF3D6' : '#fff'}" stroke="${on ? GOLD : INK}" stroke-width="${on ? 3 : 2}"/>` + txt(X, Y(i) + 1, u, { size: 20, fill: on ? '#6E4300' : INK }); });
+    const a = fam.indexOf(big2s ? u1 : u2), b = fam.indexOf(big2s ? u2 : u1), ya = Y(a), yb = Y(b), mid = (ya + yb) / 2, dx = 60 + 30 * Math.abs(b - a);
+    s += `<path d="M${X + 66} ${ya}Q${X + 60 + dx} ${mid} ${X + 66} ${yb}" fill="none" stroke="${GOLD}" stroke-width="3.5" marker-end="url(#cpaAh)"/>` + txt(X + 70 + dx * .6, mid, `${big2s ? '×' : '÷'} ${fmt(P)}`, { size: 19, fill: '#6E4300', anchor: 'start' });
+    return svg(400, Y(fam.length - 1) + 40, s);
+  }
+  // the card's own two-row table (unit | 1 | 2 | 3 over unit | 12 | 24 | _): {uT, uB, top: [numbers], bot: [number | null]}
+  function cuCardTable(el) {
+    const sv = el && el.querySelector ? el.querySelector('.pvis svg, .ymini svg') : null; if (!sv) return null;
+    const rects = [...sv.querySelectorAll('rect')], tx = [...sv.querySelectorAll('text')]; if (rects.length < 4 || rects.length > 16) return null;
+    const ys = [...new Set(rects.map(r => r.getAttribute('y')))]; if (ys.length !== 2) return null;
+    const row = y => rects.filter(r => r.getAttribute('y') === y).sort((p, q) => +p.getAttribute('x') - +q.getAttribute('x')).map(r => { const x = +r.getAttribute('x'), w = +r.getAttribute('width'), yy = +y, h = +r.getAttribute('height');
+      const t0 = tx.find(t => +t.getAttribute('x') > x && +t.getAttribute('x') < x + w && +t.getAttribute('y') > yy && +t.getAttribute('y') < yy + h); return t0 ? t0.textContent.trim() : null; });
+    const [r1, r2] = ys.sort((p, q) => +p - +q).map(row); if (r1.length !== r2.length || r1.length < 3) return null;
+    const uT = r1[0] && cuId(r1[0]), uB = r2[0] && cuId(r2[0]); if (!uT || !uB) return null;
+    const top = r1.slice(1).map(v => v == null ? NaN : cuNum(v)), bot = r2.slice(1).map(v => v == null ? null : cuNum(v));
+    if (top.some(v => !(v > 0)) || bot.some(v => v != null && !(v > 0)) || !bot.some(v => v == null)) return null;
+    return { uT, uB, top, bot };
+  }
+  // our own copy of the card's table: unit labels, given numbers, empty boxes; o.arcs: +1 over the top row, +F under the bottom row where the top goes up by 1
+  function cuRow(tb, F, o) {
+    o = o || {}; const n = tb.top.length, cw = Math.min(96, Math.floor(440 / n)), x0 = 140, yT = o.arcs ? 64 : 30, yB = yT + 70; let s = defs;
+    [[tb.uT, yT, BLUE, '#E8F0FB'], [tb.uB, yB, RED, '#FDECEC']].forEach(([u, y, c, f]) => { s += `<rect x="8" y="${y - 24}" width="124" height="48" rx="6" fill="${f}" stroke="${c}" stroke-width="3"/>` + txt(70, y + 1, cuU(u, 2), { size: 18, fill: c }); });
+    tb.top.forEach((v, i) => { const x = x0 + i * cw + cw / 2; s += box(x, yT, fmt(v), BLUE, 24);
+      s += tb.bot[i] == null ? `<rect x="${x - cw / 2 + 6}" y="${yB - 24}" width="${cw - 12}" height="48" rx="6" fill="#fff" stroke="${INK}" stroke-width="2.6"/>` : box(x, yB, fmt(tb.bot[i]), RED, 24);
+      if (o.arcs && i && tb.top[i] - tb.top[i - 1] === 1) { const xa = x - cw + 10, xb = x - 10;
+        s += `<path d="M${xa} ${yT - 30}Q${(xa + xb) / 2} ${yT - 56} ${xb} ${yT - 30}" fill="none" stroke="${GOLD}" stroke-width="3" marker-end="url(#cpaAh)"/>` + txt((xa + xb) / 2, yT - 58, '+1', { size: 16, fill: '#6E4300' });
+        s += `<path d="M${xa} ${yB + 30}Q${(xa + xb) / 2} ${yB + 56} ${xb} ${yB + 30}" fill="none" stroke="${GOLD}" stroke-width="3" marker-end="url(#cpaAh)"/>` + txt((xa + xb) / 2, yB + 62, `+${fmt(F)}`, { size: 16, fill: '#6E4300' }); } });
+    return svg(x0 + n * cw + 20, yB + (o.arcs ? 80 : 40), s);
+  }
+  // a card table to complete (feet 1 2 3 4 over inches 12 24 _ _): count on along the row
+  function cuRowSteps(tb, F, ctx) {
+    const big = tb.uT, small = tb.uB, o = CU_OBJ[big] || ['card', 'cards', 'card', 1], quick = ctx.mode === 'quick';
+    const ph = tb.top.map((v, i) => tb.bot[i] != null ? null : i && tb.top[i] - tb.top[i - 1] === 1 ? 'add' : `Under ${fmt(v)}: ${fmt(F)} × ${fmt(v)}.`).filter(Boolean);
+    const allAdd = ph.every(x => x === 'add'), fact = `1 ${cuU(big, 1)} = ${cuLab(F, small)}.`;
+    const go = allAdd ? `Each step on top is 1 more ${cuU(big, 1)}. Add ${fmt(F)} ${cuU(small, 2)} each time. Fill each empty box.` : ph.map(x => x === 'add' ? `Next: add ${fmt(F)}.` : x).join(' ');
+    const make = [{ text: `Take 1 ${o[0]}${o[3] ? ` of ${cuLab(1, big)}` : ''}. It is ${cuLab(F, small)}.`, pic: () => cuObjs(1, big, small, F) },
+      { text: `Add 1 more ${o[0]} each time. Count on ${fmt(F)} for each one.` }];
+    const see = [{ text: `Look at the table. ${fact}`, pic: () => cuRow(tb, F) }, { text: go, pic: () => cuRow(tb, F, { arcs: true }) }];
+    return { type: 'convert-units', make: quick ? [] : make, see: quick ? [{ text: `${fact} ${go}`, pic: see[1].pic }] : see, full: true };
+  }
   function cuSteps(tasks, t, ctx, G, lid) {
     const quick = ctx.mode === 'quick', k0 = tasks[0], gi = +G;
     const W = u => CU_WORD[u];
@@ -3150,10 +3236,10 @@
         { text: `${big2s ? 'Multiply' : 'Divide'} by ${fmt(P)}. Exchange each counter for one ${fmt(P)} times ${big2s ? 'bigger' : 'smaller'}.`, pic: () => p10Chart(hi, lo, { cnt, arrows: sh, newCols }) },
         { text: `Count the new counters. That is the number of ${W(k.u2)}.` }],
         qk: { text: `${fact} Each digit moves ${pl} to the ${dir}.`, pic: () => p10Chart(hi, lo, { digits: d, arrows: sh, boxes: true, label: `${op} ${fmt(P)}`, from: mv.from, bx: p10Bx(d, sh) }) },
-        see: [{ text: fact },
+        see: (/convert-metric|ladder/.test(lid + ' ' + t.toLowerCase()) && cuLadder(k.u1, k.u2, big2s, P) ? [{ text: `Find ${big} and ${small} on the ladder. ${big2s ? `${big} to ${small} is × ${fmt(P)}` : `${small} to ${big} is ÷ ${fmt(P)}`}.`, pic: () => cuLadder(k.u1, k.u2, big2s, P) }] : []).concat([{ text: fact },
           { text: `Draw a place value chart. Write ${cuFmt(k.a)}.`, pic: () => p10Chart(hi, lo, { digits: d }) },
           { text: `${big2s ? 'Multiply' : 'Divide'} by ${fmt(P)}. Each digit moves ${pl} to the ${dir}.`, pic: () => p10Chart(hi, lo, { digits: d, arrows: sh, boxes: true, label: `${op} ${fmt(P)}`, from: mv.from, bx: p10Bx(d, sh) }) }]
-          .concat(mv.zero ? [{ text: 'Write 0 in each empty box.' }] : []) };
+          .concat(mv.zero ? [{ text: 'Write 0 in each empty box.' }] : [])) };
     };
     // ---- one task's own steps
     const steps = k => {
@@ -3163,36 +3249,38 @@
         if (chartOK(k) && (!whole || k.a > 10 || /convert-metric|ladder/.test(lid + ' ' + t.toLowerCase()))) return chart(k);
         if (!whole || k.a > 12) return null;
         const n = k.a, run = [cuLab(F, small)].concat(n > 2 ? [cuLab(2 * F, small)] : []);
+        const odd = F > 100 && ![1000, 10000].includes(F), cnt = odd ? (n === 2 ? `Add ${fmt(F)} and ${fmt(F)}` : `Add ${fmt(F)} for each ${o1}`) : `Count in ${fmt(F)}s`;   // 5,280: add, not count
         const make = [{ text: `Take ${take(n, big)}. Each one is ${cuLab(F, small)}.`, pic: () => cuObjs(n, big, small, F) },
-          { text: `Count in ${fmt(F)}s, 1 ${o1} at a time.`, pic: () => cuObjs(n, big, small, F, { totals: run.concat(Array(n - run.length).fill('')) }) }];
+          { text: odd ? `${cnt}.` : `Count in ${fmt(F)}s, 1 ${o1} at a time.`, pic: () => cuObjs(n, big, small, F, { totals: run.concat(Array(n - run.length).fill('')) }) }];
         const dnl = /double number line/i.test(t) && n <= 10, tbl = !dnl && /\btable\b/i.test(t);
-        const tpic = () => cuTable('1', cuFmt(F), fmt(n), null, cuU(big, 2), cuU(small, 2), `× ${fmt(n)}`);
-        const see = tbl ? [{ text: `${cuLab(1, big)} = ${cuLab(F, small)}. ${cuLab(n, big)} is ${cuLab(1, big)} × ${fmt(n)}.`, pic: tpic }, { text: `Do the same to the other side: ${fmt(F)} × ${fmt(n)}.`, pic: tpic }]
+        const tpic = arr => () => cuTable('1', cuFmt(F), fmt(n), null, cuU(big, 2), cuU(small, 2), `× ${fmt(n)}`, arr);
+        const see = tbl ? [{ text: `${cuLab(1, big)} = ${cuLab(F, small)}. ${cuLab(n, big)} is ${cuLab(1, big)} × ${fmt(n)}.`, pic: tpic('left') }, { text: `Do the same to the other side: ${fmt(F)} × ${fmt(n)}.`, pic: tpic('both') }]
           : dnl ? [{ text: `Draw a double number line: ${W(big)} on top, ${W(small)} below.`, pic: () => cuDNL(n, Array.from({ length: n + 1 }, (_, i) => fmt(i)), [fmt(0), cuFmt(F)].concat(Array(n - 1).fill(null)), cuU(big, 2), cuU(small, 2)) },
-            { text: `Count on in ${fmt(F)}s under 1, 2, 3 ... Stop under ${fmt(n)}.`, pic: () => cuDNL(n, Array.from({ length: n + 1 }, (_, i) => fmt(i)), Array.from({ length: n + 1 }, (_, i) => i === n ? '' : i <= Math.min(2, n - 1) ? cuFmt(i * F) : null), cuU(big, 2), cuU(small, 2)) }]
+            { text: `Count on in ${fmt(F)}s under each number. Stop under ${fmt(n)}.`, pic: () => cuDNL(n, Array.from({ length: n + 1 }, (_, i) => fmt(i)), Array.from({ length: n + 1 }, (_, i) => i === n ? '' : i <= Math.min(2, n - 1) ? cuFmt(i * F) : null), cuU(big, 2), cuU(small, 2)) }]
           : [{ text: `1 ${cuU(big, 1)} = ${cuLab(F, small)}. Draw a bar of ${n} parts. Write ${cuLab(F, small)} in each part.`, pic: () => cuBar(Array.from({ length: n }, () => ({ lab: cuLab(F, small) })), { top: `? ${cuU(small, 2)}` }) },
-            { text: `Count in ${fmt(F)}s along the bar.`, pic: () => cuBar(Array.from({ length: n }, () => ({ lab: cuLab(F, small) })), { top: `? ${cuU(small, 2)}`, under: run.map(x => x.replace(/\u00a0.*/, '')).concat(Array(n - run.length).fill('')) }) }];
-        return { make, see, qk: { text: `1 ${cuU(big, 1)} = ${cuLab(F, small)}. Count in ${fmt(F)}s ${n} times.`, pic: see[0].pic } };
+            { text: odd ? `${cnt}.` : `Count in ${fmt(F)}s along the bar.`, pic: () => cuBar(Array.from({ length: n }, () => ({ lab: cuLab(F, small) })), { top: `? ${cuU(small, 2)}`, under: run.map(x => x.replace(/\u00a0.*/, '')).concat(Array(n - run.length).fill('')) }) }];
+        return { make, see, qk: { text: `1 ${cuU(big, 1)} = ${cuLab(F, small)}. ${odd ? cnt : `Count in ${fmt(F)}s ${n} times`}.`, pic: see[0].pic } };
       }
       if (k.kind === 'fact') {
         const parts = F === 1000 || F === 100 ? 10 : F === 36 ? 3 : F <= 16 ? F : 0, pv = parts ? F / parts : 0; if (!parts) return null;
-        const how = { m: `Look at a meter stick. Count the centimeters in ${small === 'mm' ? '100s' : '10s'}.`, cm: 'Look at 1 cm on a ruler. Count the small marks.', km: 'Walk 1 km: 10 laps of 100 m. Count the meters in 100s.',
+        const how = { m: `Look at a meter stick. Count the centimeters in ${small === 'mm' ? '100s' : '10s'}.`, cm: 'Look at 1 cm on a ruler. Count the small spaces. Each space is 1 mm.', km: 'Walk 1 km: 10 laps of 100 m. Count the meters in 100s.',
           kg: 'Put 100 g weights on a scale, 1 at a time, until it shows 1 kg. Count in 100s.', L: 'Pour 100 mL cups into a 1 L jug until it is full. Count in 100s.',
-          foot: 'Look at a foot ruler. Count the inch marks.', yard: small === 'foot' ? 'Lay foot rulers along a yardstick. Count them.' : 'Look at a yardstick. Count the inches, 12 in each foot.',
+          foot: 'Look at a foot ruler. Count the spaces. Each space is 1 inch.', yard: small === 'foot' ? 'Lay foot rulers along a yardstick. Count them.' : 'Look at a yardstick. Count the inch spaces, 1 foot at a time.',
           lb: 'Put 1 ounce weights on a scale until it shows 1 pound. Count them.', gallon: `Fill ${small}s and pour them into a gallon jug until it is full. Count them.`, quart: `Fill ${small}s and pour them into a quart jug until it is full. Count them.`, pint: 'Fill cups and pour them into a pint jug until it is full. Count them.' }[big];
         if (!how) return null;
-        const bar = shade => cuBar(Array.from({ length: parts }, (_, i) => ({ lab: cuLab(pv, small), shade: shade && i < shade })), { top: `${cuLab(1, big)} = ? ${cuU(small, 2)}` });
+        const bar = shade => cuBar(Array.from({ length: parts }, (_, i) => ({ lab: parts > 10 ? '' : cuLab(pv, small), shade: shade && i < shade })), { top: `${cuLab(1, big)} = ? ${cuU(small, 2)}`, note: parts > 10 ? `each part = ${cuLab(pv, small)}` : '' });
         const see = [{ text: pv === 1 ? `Draw a bar for 1 ${cuU(big, 1)}. Split it into parts of 1 ${cuU(small, 1)} each.` : `Draw a bar for 1 ${cuU(big, 1)}. Split it into ${parts} equal parts of ${cuLab(pv, small)}.`, pic: () => bar(0) },
           { text: `Count the ${W(small)} in the whole bar${pv > 1 ? `: count in ${fmt(pv)}s` : ''}.`, pic: () => bar(Math.min(2, parts - 1)) }];
-        return { make: [{ text: how, pic: shape === 'stick' || shape === 'rod' || shape === 'bottle' || shape === 'bag' ? () => cuObjs(1, big, small, F, { ask: true }) : undefined }], see,
+        const fp = cuFactPic(big, small, F) ? () => cuFactPic(big, small, F) : big === 'm' ? () => cuObjs(1, big, small, F, { ask: true }) : undefined;
+        return { make: [{ text: how, pic: fp }], see,
           qk: { text: pv === 1 ? `Think of 1 ${cuU(big, 1)} in parts of 1 ${cuU(small, 1)}. Count them.` : `Think of 1 ${cuU(big, 1)} in ${parts} equal parts of ${cuLab(pv, small)}. Count them in ${fmt(pv)}s.`, pic: () => bar(0) } };
       }
       if (k.kind === 's2b') {
         if (chartOK(k) && (!Number.isInteger(k.q) || k.q > 10 || /convert-metric|ladder/.test(lid + ' ' + t.toLowerCase()))) return chart(k);
         if (!Number.isInteger(k.q) || k.q > 10 || k.q < 1) return null;
         const q = k.q, N = k.a;
-        const make = [{ text: `${cuLab(N, small)}: make groups of ${cuLab(F, small)}. Each group is 1 ${cuU(big, 1)}.`, pic: () => cuObjs(q, big, small, F, { dashFrom: 1 }) },
-          { text: `How many groups? Count them.` }];
+        const make = [{ text: `${cuLab(N, small)}: make groups of ${cuLab(F, small)}. Each group is 1 ${cuU(big, 1)}.`, pic: () => cuObjs(2, big, small, F, { dashFrom: 1, dots: true }) },
+          { text: `How many groups? Count them.`, pic: () => cuObjs(q, big, small, F) }];
         const topL = Array.from({ length: q + 1 }, (_, i) => i === q ? '' : i <= 1 ? fmt(i) : null), botL = Array.from({ length: q + 1 }, (_, i) => cuFmt(i * F));
         const see = [{ text: `Draw a double number line: ${W(big)} on top, ${W(small)} below. 1 ${cuU(big, 1)} is over ${cuLab(F, small)}.`, pic: () => cuDNL(q, [fmt(0), fmt(1)].concat(Array(q - 1).fill(null)), [fmt(0), cuFmt(F)].concat(Array(q - 1).fill(null)), cuU(big, 2), cuU(small, 2)) },
           { text: `Count in ${fmt(F)}s below to ${cuFmt(N)}. Count the jumps on top. Write that number in the box.`, pic: () => cuDNL(q, topL, botL, cuU(big, 2), cuU(small, 2)) }];
@@ -3210,8 +3298,10 @@
       }
       if (k.kind === 's2m') {
         const N = k.a, q = Math.floor(N / F); if (!Number.isInteger(N) || q < 1 || q > 9 || N % F === 0) return null;
-        const make = [{ text: `Take ${cuLab(N, small)}. Make groups of ${cuLab(F, small)}, 1 group at a time.`, pic: () => cuObjs(2, big, small, F, { dashFrom: 1 }) },
-          { text: `How many groups? How many ${W(small)} are left over?` }];
+        const len = ['mm', 'cm', 'm', 'inch', 'foot', 'yard'].includes(small), ons = obj(big)[3] ? `${cuLab(1, big)} ${oN}` : oN, mass = ['g', 'oz', 'lb'].includes(small);
+        const make = [{ text: small === 'm' && big === 'km' ? `Make a path ${cuLab(N, small)} long with ${ons}, 1 at a time.` : len ? `Draw a line ${cuLab(N, small)} long. Lay ${ons} along it, 1 at a time.`
+            : mass ? `Take ${cuLab(N, small)} of sand. Fill ${ons}, 1 at a time.` : `Take ${cuLab(N, small)} of water. Fill ${ons}, 1 at a time.`, pic: () => cuObjs(2, big, small, F, { dashFrom: 1 }) },
+          { text: len ? `How many ${ons} fit? How many ${W(small)} are left over?` : `How many full ${ons}? How many ${W(small)} are left over?` }];
         const see = [{ text: `Split ${cuLab(N, small)} into ${cuLab(F, small)} parts and the rest.`, pic: () => cuBar([{ lab: `${fmt(F)}s`, w: q }, { lab: 'the rest', fill: '#FDECEC', w: Math.max(.6, (N - q * F) / F) }], { top: cuLab(N, small), under: ['', ''] }) },
           { text: `Each ${cuLab(F, small)} is 1 ${cuU(big, 1)}. The rest stays in ${W(small)}.` }];
         return { make, see, qk: { text: `Split ${cuLab(N, small)} into ${cuLab(F, small)} parts and the rest. Each ${cuLab(F, small)} is 1 ${cuU(big, 1)}.`, pic: see[0].pic } };
@@ -3227,7 +3317,8 @@
       }
       if (k.kind === 'one') {
         const A = k.a, rest = F - A, step = F >= 1000 ? 100 : F >= 100 ? 10 : 1;
-        const mk = big === 'L' ? [{ text: `Pour ${cuLab(A, small)} into a 1 L jug.`, pic: () => cuJug(A, F, small, big) }, { text: `Add 100 mL cups until it reaches 1 L. Count the milliliters you add.` }]
+        const cup = [100, 50, 25, 10, 5, 1].find(c => rest % c === 0);
+        const mk = big === 'L' ? [{ text: `Pour ${cuLab(A, small)} into a 1 L jug.`, pic: () => cuJug(A, F, small, big) }, { text: `Add ${cup} mL cups until it reaches 1 L. Count the milliliters you add.` }]
           : big === 'kg' ? [{ text: `Put ${cuLab(A, small)} on a scale.` }, { text: `Add more until it shows 1,000 g. Count the grams you add.` }]
           : [{ text: `Lay ${cuLab(A, small)} along a ${o1}.` }, { text: `Count on to the end of it.` }];
         const see = [{ text: `Draw a bar for 1 ${cuU(big, 1)} = ${cuLab(F, small)}. Shade ${cuLab(A, small)}.`, pic: () => cuBar([{ lab: cuLab(A, small), shade: true, w: A }, { lab: '?', q: true, dash: true, w: Math.max(rest, F * .18) }], { top: cuLab(F, small) }) },
@@ -3237,15 +3328,19 @@
       if (k.kind === 'apx') {
         const s1 = k.s1, s2 = k.s2, giv = k.fwd ? k.a : k.b, sg = k.fwd ? s1 : s2, j = giv / sg; if (!(j > 0) || j === 1 || Math.abs(j - Math.round(j * 2) / 2) > 1e-9) return null;
         const uT = cuU(k.u1, 2), uB = cuU(k.u2, 2), fact = `${cuLab(s1, k.u1)} ≈ ${cuLab(s2, k.u2)}.`;
-        const make = [{ text: `Make a paper strip: ${W(k.u1)} on top, ${W(k.u2)} below. Mark ${cuLab(s1, k.u1)} over ${cuLab(s2, k.u2)}.`, pic: () => cuDNL(1, [fmt(0), cuFmt(s1)], [fmt(0), cuFmt(s2)], uT, uB) },
+        const strip = () => cuDNL(1, [fmt(0), cuFmt(s1)], [fmt(0), cuFmt(s2)], uT, uB);
+        const make = j > 10 ? [{ text: `Make 1 strip: ${cuLab(s1, k.u1)} over ${cuLab(s2, k.u2)}.`, pic: strip },
+            { text: `How many strips make ${cuLab(giv, k.fwd ? k.u1 : k.u2)}? Count in ${cuFmt(sg)}s, or divide. Each strip is ${cuLab(k.fwd ? s2 : s1, k.fwd ? k.u2 : k.u1)}.` }]
+          : [{ text: `Make a paper strip: ${W(k.u1)} on top, ${W(k.u2)} below. Mark ${cuLab(s1, k.u1)} over ${cuLab(s2, k.u2)}.`, pic: strip },
           { text: j === .5 ? `Fold the strip in half. Read both sides at the fold.` : `Step along the strip until you reach ${cuLab(giv, k.fwd ? k.u1 : k.u2)}. Read the other side.` }];
-        if (j > 10 || !Number.isInteger(j) || (/\btable\b/i.test(t) && j > 1)) {
+        if (j > 10 || !Number.isInteger(j) || !Number.isInteger(s1) || !Number.isInteger(s2) || (/\btable\b/i.test(t) && j > 1)) {
           if (!Number.isInteger(j) && j !== .5) return null;
           const half = j === .5, kl = half ? '÷ 2' : `× ${cuFmt(j)}`, other = k.fwd ? s2 : s1;
-          const pic = () => k.fwd ? cuTable(cuFmt(s1), cuFmt(s2), cuFmt(giv), null, uT, uB, kl) : cuTable(cuFmt(s2), cuFmt(s1), cuFmt(giv), null, uB, uT, kl);
-          const see = [{ text: half ? `${fact} ${cuFmt(giv)} is half of ${cuFmt(sg)}.` : `${fact} ${cuFmt(giv)} is ${cuFmt(sg)} × ${cuFmt(j)}.`, pic },
-            { text: half ? `Do the same to the other side: find half of ${cuFmt(other)}.` : `Do the same to the other side: ${cuFmt(other)} × ${cuFmt(j)}.` }];
-          return { make, see, qk: { text: `${see[0].text} ${see[1].text}`, pic } };
+          // the first unit (miles, inches, kilograms) on the left, as on the strip and the cards
+          const pic = arr => () => k.fwd ? cuTable(cuFmt(s1), cuFmt(s2), cuFmt(giv), null, uT, uB, kl, arr) : cuTable(cuFmt(s1), cuFmt(s2), null, cuFmt(giv), uT, uB, kl, arr);
+          const see = [{ text: half ? `${fact} ${cuFmt(giv)} is half of ${cuFmt(sg)}.` : sg === 1 ? `${fact} ${cuLab(giv, k.fwd ? k.u1 : k.u2)} is ${cuFmt(j)} times ${cuLab(1, k.fwd ? k.u1 : k.u2)}.` : `${fact} ${cuFmt(giv)} is ${cuFmt(sg)} × ${cuFmt(j)}.`, pic: pic(k.fwd ? 'left' : 'right') },
+            { text: half ? `Do the same to the other side: find half of ${cuFmt(other)}.` : `Do the same to the other side: ${cuFmt(other)} × ${cuFmt(j)}.`, pic: pic('both') }];
+          return { make, see, qk: { text: `${see[0].text} ${see[1].text}`, pic: pic('both') } };
         }
         const n = j, top = Array.from({ length: n + 1 }, (_, i) => k.fwd ? cuFmt(i * s1) : i === n ? '' : i <= 1 ? cuFmt(i * s1) : null), bot = Array.from({ length: n + 1 }, (_, i) => k.fwd ? (i === n ? '' : i <= 1 ? cuFmt(i * s2) : null) : cuFmt(i * s2));
         const see = [{ text: `Draw a double number line: ${W(k.u1)} on top, ${W(k.u2)} below. ${fact}`, pic: () => cuDNL(n, [fmt(0), cuFmt(s1)].concat(Array(n - 1).fill(null)), [fmt(0), cuFmt(s2)].concat(Array(n - 1).fill(null)), uT, uB) },
@@ -3319,7 +3414,7 @@
     return svg(W, H, s);
   }
   // a 2-column chart (big unit | small unit) for 2 mixed amounts, one under the other
-  function cmChart(qs, labs) {
+  function cmUnitChart(qs, labs) {
     const W = 460, rh = 56, H = 70 + qs.length * rh; let s = '';
     s += `<rect x="150" y="14" width="280" height="${H - 24}" rx="6" fill="#fff" stroke="${INK}" stroke-width="2"/><line x1="290" x2="290" y1="14" y2="${H - 10}" stroke="${INK}" stroke-width="2"/><line x1="150" x2="430" y1="56" y2="56" stroke="${INK}" stroke-width="2"/>`;
     s += txt(220, 36, qs[0].big.u, { size: 20 }) + txt(360, 36, qs[0].small.u, { size: 20 });
@@ -3464,7 +3559,7 @@
       const see = facts.length ? [{ text: `Use the same unit. ${facts.join('. ')}.` }].concat(need.map(q => ({ text: `Write ${inU(q).replace(/ = ☐/, ' in ' + unit + ': ☐')}.`.replace(/ in (\w+): ☐ \1\./, ` in $1: ☐ $1.`) }))) : [];
       const W2 = { mass: ['heavier', 'lighter'], length: ['longer', 'shorter'], height: ['taller', 'shorter'], cap: ['more', 'less'], vol: ['more', 'less'], cube: ['more', 'fewer'] }[attr === 'height' && /tall|height/i.test(t) ? 'height' : qAttr] || ['more', 'less'];
       if (sym) {
-        if (sameBig) see.push({ text: `Write both in a ${qs[0].big.u} | ${qs[0].small.u} chart, one under the other.`, pic: () => cmChart(qs, labs) });
+        if (sameBig) see.push({ text: `Write both in a ${qs[0].big.u} | ${qs[0].small.u} chart, one under the other.`, pic: () => cmUnitChart(qs, labs) });
         else see.push({ text: `Draw a bar for each from the same start.`, pic: base ? bars : undefined });
         if (sameBig) see.push({ text: `The ${qs[0].big.u} are the same: ${cmNb(qs[0].big.raw)}. Compare the ${qs[0].small.u}: ${cmNb(qs[0].small.raw)} and ${cmNb(qs[1].small.raw)}.` });
         else see.push({ text: `Compare ${who(qs[0])} and ${who(qs[1])}${facts.length ? ' in ' + unit : ''}. Which is ${W2[0]}? Or are they the same?` });
