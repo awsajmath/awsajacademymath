@@ -9,3 +9,12 @@ Built (branch claude/project-thread-set5ph):
 - No student or class data: only settings in localStorage awsajNF:set; picks in sessionStorage per lesson.
 
 Not in Phase 1: new skills beyond the ladders (time, money, measures), the 22 print page types, the pathway card.
+
+## Part 2: practice sheets (18 Dec)
+- lessons/player/nfprint.js (window.AwsajNFPrint), loaded by numfluency.js when Print > Practice sheets opens.
+- Page types: across (one skill; mixed review when several picks), stacked, runs, sections, division three ways, picture facts. Options: 20/30/40/fill the page, timer (sprint strip), answer key page, twin sets, set code NF-#### (same picks + page + code = same problems).
+- Long facts take 2+ columns (pack() keeps numbers in reading order); full pages share space by fr rows.
+- Paper shows levels only; skill picks show the skill pill, no level pill.
+- Checks: node lessons/_kit/check_nfprint.js (pictures, stacked, division, numbering, no grade on paper). Fit sweep: every grade x level x page x options, no cell spills (script was /tmp/nf2/sweep.js, scratch).
+- Pictures: /mnt/project-files/number-fluency/print-built/.
+- Not built (catalog, later): homework half page, ladder 20, eight-up, four-box cards/work, chains, step practice, level map, progress chart (no student data), answer-only templates beyond the recording paper.
