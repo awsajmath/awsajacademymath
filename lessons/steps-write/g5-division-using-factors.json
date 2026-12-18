@@ -1,0 +1,18 @@
+{
+ "pre-1": {
+  "goal": "We find: 390 ÷ 10.",
+  "steps": [
+   "Write 390 in a place value chart: 3 hundreds and 9 tens.",
+   "÷ 10: every digit moves 1 place to the right.",
+   "3 hundreds become 3 tens. 9 tens become 9 ones.",
+   "So 390 ÷ 10 = 39."
+  ],
+  "why": "Every digit moves 1 place right, so the number is 10 times smaller. Check: 39 × 10 = 390.",
+  "say": [
+   "÷ 10: 1 place right.",
+   "The digits move.",
+   "390 ÷ 10 = 39."
+  ],
+  "answer": "390 ÷ 10 = 39."
+ }
+}

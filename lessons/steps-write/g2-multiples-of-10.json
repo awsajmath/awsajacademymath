@@ -69,5 +69,38 @@
    "An octagon has 8 vertices."
   ],
   "answer": "An octagon has 8 vertices."
+ },
+ "exit-0": {
+  "goal": "We find: 24 × 10.",
+  "steps": [
+   "Write 24 in a place value chart: 2 tens and 4 ones.",
+   "× 10: every digit moves 1 place to the left.",
+   "2 tens become 2 hundreds. 4 ones become 4 tens.",
+   "Write 0 in the empty ones place.",
+   "So 24 × 10 = 240."
+  ],
+  "why": "Every digit moves 1 place left, so the number is 10 times bigger. Check: 240 ÷ 10 = 24.",
+  "say": [
+   "× 10: 1 place left.",
+   "Write 0 in the ones.",
+   "24 × 10 = 240."
+  ],
+  "answer": "24 × 10 = 240."
+ },
+ "youdo-6": {
+  "goal": "We find: the missing numbers.",
+  "steps": [
+   "? × 10 = 230. Undo × 10 with ÷ 10.",
+   "÷ 10: each digit moves 1 place right. 23.",
+   "10 × ? = 580. Undo with ÷ 10: 58.",
+   "So 23 × 10 = 230 and 10 × 58 = 580."
+  ],
+  "why": "Check: 23 × 10 = 230 and 58 × 10 = 580.",
+  "say": [
+   "Undo × 10 with ÷ 10.",
+   "230 ÷ 10 = 23.",
+   "580 ÷ 10 = 58."
+  ],
+  "answer": "23 and 58."
  }
 }

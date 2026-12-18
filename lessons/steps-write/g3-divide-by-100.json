@@ -13,5 +13,279 @@
    "A pentagon has 5 sides."
   ],
   "answer": "A pentagon has 5 sides."
+ },
+ "pre-1": {
+  "goal": "We find: 300 ÷ 10.",
+  "steps": [
+   "Write 300 in a place value chart: 3 hundreds.",
+   "÷ 10: every digit moves 1 place to the right.",
+   "3 hundreds become 3 tens.",
+   "Write 0 in the empty ones place.",
+   "So 300 ÷ 10 = 30."
+  ],
+  "why": "Every digit moves 1 place right, so the number is 10 times smaller. Check: 30 × 10 = 300.",
+  "say": [
+   "÷ 10: 1 place right.",
+   "Write 0 in the ones.",
+   "300 ÷ 10 = 30."
+  ],
+  "answer": "300 ÷ 10 = 30."
+ },
+ "ido-0": {
+  "goal": "We find: 700 ÷ 100.",
+  "steps": [
+   "Write 700 in a place value chart: 7 hundreds.",
+   "÷ 100: every digit moves 2 places to the right.",
+   "7 hundreds become 7 ones.",
+   "So 700 ÷ 100 = 7."
+  ],
+  "why": "Every digit moves 2 places right, so the number is 100 times smaller. Check: 7 × 100 = 700.",
+  "say": [
+   "÷ 100: 2 places right.",
+   "The digits move.",
+   "700 ÷ 100 = 7."
+  ],
+  "answer": "700 ÷ 100 = 7."
+ },
+ "ido-1": {
+  "goal": "We find: 2,100 ÷ 100.",
+  "steps": [
+   "Write 2,100 in a place value chart: 2 thousands and 1 hundred.",
+   "÷ 100: every digit moves 2 places to the right.",
+   "2 thousands become 2 tens. 1 hundred becomes 1 one.",
+   "So 2,100 ÷ 100 = 21."
+  ],
+  "why": "Every digit moves 2 places right, so the number is 100 times smaller. Check: 21 × 100 = 2,100.",
+  "say": [
+   "÷ 100: 2 places right.",
+   "The digits move.",
+   "2,100 ÷ 100 = 21."
+  ],
+  "answer": "2,100 ÷ 100 = 21."
+ },
+ "ido-2": {
+  "goal": "We find: 4,300 ÷ 100.",
+  "steps": [
+   "Write 4,300 in a place value chart: 4 thousands and 3 hundreds.",
+   "÷ 100: every digit moves 2 places to the right.",
+   "4 thousands become 4 tens. 3 hundreds become 3 ones.",
+   "So 4,300 ÷ 100 = 43."
+  ],
+  "why": "Every digit moves 2 places right, so the number is 100 times smaller. Check: 43 × 100 = 4,300.",
+  "say": [
+   "÷ 100: 2 places right.",
+   "The digits move.",
+   "4,300 ÷ 100 = 43."
+  ],
+  "answer": "4,300 ÷ 100 = 43."
+ },
+ "wedo-0": {
+  "goal": "We find: 900 ÷ 100.",
+  "steps": [
+   "Write 900 in a place value chart: 9 hundreds.",
+   "÷ 100: every digit moves 2 places to the right.",
+   "9 hundreds become 9 ones.",
+   "So 900 ÷ 100 = 9."
+  ],
+  "why": "Every digit moves 2 places right, so the number is 100 times smaller. Check: 9 × 100 = 900.",
+  "say": [
+   "÷ 100: 2 places right.",
+   "The digits move.",
+   "900 ÷ 100 = 9."
+  ],
+  "answer": "900 ÷ 100 = 9."
+ },
+ "wedo-1": {
+  "goal": "We find: 600 ÷ 100.",
+  "steps": [
+   "Write 600 in a place value chart: 6 hundreds.",
+   "÷ 100: every digit moves 2 places to the right.",
+   "6 hundreds become 6 ones.",
+   "So 600 ÷ 100 = 6."
+  ],
+  "why": "Every digit moves 2 places right, so the number is 100 times smaller. Check: 6 × 100 = 600.",
+  "say": [
+   "÷ 100: 2 places right.",
+   "The digits move.",
+   "600 ÷ 100 = 6."
+  ],
+  "answer": "600 ÷ 100 = 6."
+ },
+ "wedo-2": {
+  "goal": "We find: 1,600 ÷ 100.",
+  "steps": [
+   "Write 1,600 in a place value chart: 1 thousand and 6 hundreds.",
+   "÷ 100: every digit moves 2 places to the right.",
+   "1 thousand becomes 1 ten. 6 hundreds become 6 ones.",
+   "So 1,600 ÷ 100 = 16."
+  ],
+  "why": "Every digit moves 2 places right, so the number is 100 times smaller. Check: 16 × 100 = 1,600.",
+  "say": [
+   "÷ 100: 2 places right.",
+   "The digits move.",
+   "1,600 ÷ 100 = 16."
+  ],
+  "answer": "1,600 ÷ 100 = 16."
+ },
+ "youdo-0": {
+  "goal": "We find: 500 ÷ 100.",
+  "steps": [
+   "Write 500 in a place value chart: 5 hundreds.",
+   "÷ 100: every digit moves 2 places to the right.",
+   "5 hundreds become 5 ones.",
+   "So 500 ÷ 100 = 5."
+  ],
+  "why": "Every digit moves 2 places right, so the number is 100 times smaller. Check: 5 × 100 = 500.",
+  "say": [
+   "÷ 100: 2 places right.",
+   "The digits move.",
+   "500 ÷ 100 = 5."
+  ],
+  "answer": "500 ÷ 100 = 5."
+ },
+ "youdo-2": {
+  "goal": "We find: 1,300 ÷ 100.",
+  "steps": [
+   "Write 1,300 in a place value chart: 1 thousand and 3 hundreds.",
+   "÷ 100: every digit moves 2 places to the right.",
+   "1 thousand becomes 1 ten. 3 hundreds become 3 ones.",
+   "So 1,300 ÷ 100 = 13."
+  ],
+  "why": "Every digit moves 2 places right, so the number is 100 times smaller. Check: 13 × 100 = 1,300.",
+  "say": [
+   "÷ 100: 2 places right.",
+   "The digits move.",
+   "1,300 ÷ 100 = 13."
+  ],
+  "answer": "1,300 ÷ 100 = 13."
+ },
+ "youdo-6": {
+  "goal": "We find: 7,000 ÷ 100.",
+  "steps": [
+   "Write 7,000 in a place value chart: 7 thousands.",
+   "÷ 100: every digit moves 2 places to the right.",
+   "7 thousands become 7 tens.",
+   "Write 0 in the empty ones place.",
+   "So 7,000 ÷ 100 = 70."
+  ],
+  "why": "Every digit moves 2 places right, so the number is 100 times smaller. Check: 70 × 100 = 7,000.",
+  "say": [
+   "÷ 100: 2 places right.",
+   "Write 0 in the ones.",
+   "7,000 ÷ 100 = 70."
+  ],
+  "answer": "7,000 ÷ 100 = 70."
+ },
+ "exit-0": {
+  "goal": "We find: 2,300 ÷ 100.",
+  "steps": [
+   "Write 2,300 in a place value chart: 2 thousands and 3 hundreds.",
+   "÷ 100: every digit moves 2 places to the right.",
+   "2 thousands become 2 tens. 3 hundreds become 3 ones.",
+   "So 2,300 ÷ 100 = 23."
+  ],
+  "why": "Every digit moves 2 places right, so the number is 100 times smaller. Check: 23 × 100 = 2,300.",
+  "say": [
+   "÷ 100: 2 places right.",
+   "The digits move.",
+   "2,300 ÷ 100 = 23."
+  ],
+  "answer": "2,300 ÷ 100 = 23."
+ },
+ "exit-1": {
+  "goal": "We find: 600 ÷ 10 and 600 ÷ 100.",
+  "steps": [
+   "Write 600 in a place value chart.",
+   "600 ÷ 10: digits move 1 place right. 600 ÷ 10 = 60.",
+   "600 ÷ 100: digits move 2 places right. 600 ÷ 100 = 6.",
+   "So 600 ÷ 10 = 60 and 600 ÷ 100 = 6."
+  ],
+  "why": "× moves the digits left and ÷ moves them right: 1, 2 or 3 places for 10, 100 or 1,000.",
+  "say": [
+   "× moves left. ÷ moves right.",
+   "10: 1 place. 100: 2 places.",
+   "60, 6."
+  ],
+  "answer": "600 ÷ 10 = 60 and 600 ÷ 100 = 6."
+ },
+ "youdo-4": {
+  "goal": "We find: 2,500 ÷ 100.",
+  "steps": [
+   "Write 2,500 in a place value chart: 2 thousands and 5 hundreds.",
+   "÷ 100: every digit moves 2 places to the right.",
+   "2 thousands become 2 tens. 5 hundreds become 5 ones.",
+   "So 2,500 ÷ 100 = 25."
+  ],
+  "why": "Every digit moves 2 places right, so the number is 100 times smaller. Check: 25 × 100 = 2,500.",
+  "say": [
+   "÷ 100: 2 places right.",
+   "The digits move.",
+   "2,500 ÷ 100 = 25."
+  ],
+  "answer": "2,500 ÷ 100 = 25."
+ },
+ "youdo-1": {
+  "goal": "We find: the one equal to 8,000 ÷ 100.",
+  "steps": [
+   "÷ 100: every digit moves 2 places right.",
+   "8 thousands become 8 tens: 80.",
+   "So circle b) 80."
+  ],
+  "why": "Check: 80 × 100 = 8,000.",
+  "say": [
+   "÷ 100: 2 places right.",
+   "8 thousands become 8 tens.",
+   "Circle 80."
+  ],
+  "answer": "Circle b) 80."
+ },
+ "youdo-3": {
+  "goal": "We decide: true or false for each one.",
+  "steps": [
+   "600 ÷ 100: digits move 2 places right. 6. True.",
+   "3,000 ÷ 100 = 30, not 300. False.",
+   "4,700 ÷ 100 = 47. True.",
+   "So True, False, True."
+  ],
+  "why": "÷ 100 moves every digit 2 places right: 6, 30, 47.",
+  "say": [
+   "÷ 100: 2 places right.",
+   "3,000 ÷ 100 = 30.",
+   "True, false, true."
+  ],
+  "answer": "True. False (3,000 ÷ 100 = 30). True."
+ },
+ "youdo-5": {
+  "goal": "We find: the missing numbers.",
+  "steps": [
+   "? ÷ 100 = 52. Use the inverse: 52 × 100 = 5,200.",
+   "100 × ? = 1,800. Use the inverse: 1,800 ÷ 100.",
+   "÷ 100: digits move 2 places right. 18.",
+   "So 5,200 ÷ 100 = 52 and 100 × 18 = 1,800."
+  ],
+  "why": "Check: 52 × 100 = 5,200 and 18 × 100 = 1,800.",
+  "say": [
+   "Use the inverse.",
+   "52 × 100 = 5,200.",
+   "1,800 ÷ 100 = 18."
+  ],
+  "answer": "5,200 and 18."
+ },
+ "youdo-7": {
+  "goal": "We find: how many gems they have in total.",
+  "steps": [
+   "Each gem is 100 points, so divide by 100.",
+   "Sara: 4,300 ÷ 100 = 43 gems.",
+   "Yousef: 800 ÷ 100 = 8 gems.",
+   "Add: 43 + 8 = 51.",
+   "So they have 51 gems in total."
+  ],
+  "why": "43 gems and 8 gems make 51 gems.",
+  "say": [
+   "Divide by 100.",
+   "43 and 8 gems.",
+   "51 gems in total."
+  ],
+  "answer": "Sara: 43 gems. Yousef: 8 gems. They have 51 gems in total."
  }
 }

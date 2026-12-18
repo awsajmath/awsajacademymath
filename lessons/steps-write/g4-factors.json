@@ -1,0 +1,19 @@
+{
+ "warm-1": {
+  "goal": "We find: 47 × 10.",
+  "steps": [
+   "Write 47 in a place value chart: 4 tens and 7 ones.",
+   "× 10: every digit moves 1 place to the left.",
+   "4 tens become 4 hundreds. 7 ones become 7 tens.",
+   "Write 0 in the empty ones place.",
+   "So 47 × 10 = 470."
+  ],
+  "why": "Every digit moves 1 place left, so the number is 10 times bigger. Check: 470 ÷ 10 = 47.",
+  "say": [
+   "× 10: 1 place left.",
+   "Write 0 in the ones.",
+   "47 × 10 = 470."
+  ],
+  "answer": "47 × 10 = 470."
+ }
+}

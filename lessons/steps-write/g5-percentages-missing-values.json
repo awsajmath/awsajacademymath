@@ -299,5 +299,22 @@
    "Hamad is not right."
   ],
   "answer": "The number is 50, because 10% = 30 ÷ 6 = 5 and 100% = 50."
+ },
+ "pre-2": {
+  "goal": "We find: 70 × 10.",
+  "steps": [
+   "Write 70 in a place value chart: 7 tens.",
+   "× 10: every digit moves 1 place to the left.",
+   "7 tens become 7 hundreds.",
+   "Write 0 in each empty place up to the ones.",
+   "So 70 × 10 = 700."
+  ],
+  "why": "Every digit moves 1 place left, so the number is 10 times bigger. Check: 700 ÷ 10 = 70.",
+  "say": [
+   "× 10: 1 place left.",
+   "Write 0 in the ones.",
+   "70 × 10 = 700."
+  ],
+  "answer": "70 × 10 = 700."
  }
 }

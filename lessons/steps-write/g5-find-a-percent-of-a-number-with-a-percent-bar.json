@@ -298,5 +298,21 @@
    "Tiny is not right."
   ],
   "answer": "False. 10% of 50 = 5."
+ },
+ "warm-2": {
+  "goal": "We find: 450 ÷ 10.",
+  "steps": [
+   "Write 450 in a place value chart: 4 hundreds and 5 tens.",
+   "÷ 10: every digit moves 1 place to the right.",
+   "4 hundreds become 4 tens. 5 tens become 5 ones.",
+   "So 450 ÷ 10 = 45."
+  ],
+  "why": "Every digit moves 1 place right, so the number is 10 times smaller. Check: 45 × 10 = 450.",
+  "say": [
+   "÷ 10: 1 place right.",
+   "The digits move.",
+   "450 ÷ 10 = 45."
+  ],
+  "answer": "450 ÷ 10 = 45."
  }
 }

@@ -13,5 +13,21 @@
    "1 half of 8 is 4."
   ],
   "answer": "1 half of 8 = 4."
+ },
+ "warm-2": {
+  "goal": "We find: 4,500 ÷ 100.",
+  "steps": [
+   "Write 4,500 in a place value chart: 4 thousands and 5 hundreds.",
+   "÷ 100: every digit moves 2 places to the right.",
+   "4 thousands become 4 tens. 5 hundreds become 5 ones.",
+   "So 4,500 ÷ 100 = 45."
+  ],
+  "why": "Every digit moves 2 places right, so the number is 100 times smaller. Check: 45 × 100 = 4,500.",
+  "say": [
+   "÷ 100: 2 places right.",
+   "The digits move.",
+   "4,500 ÷ 100 = 45."
+  ],
+  "answer": "4,500 ÷ 100 = 45."
  }
 }

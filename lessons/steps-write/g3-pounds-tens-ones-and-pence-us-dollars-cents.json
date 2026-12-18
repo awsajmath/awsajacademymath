@@ -245,5 +245,20 @@
    "50, 75, 100, 110."
   ],
   "answer": "Draw 50 dh, 25 dh, 25 dh and 10 dh."
+ },
+ "pre-0": {
+  "goal": "We find: how many dirhams make QR 1.",
+  "steps": [
+   "QR 1 is worth the same as 2 coins of 50 dh.",
+   "Count the coins: 50, 100.",
+   "So 100 dirhams make QR 1."
+  ],
+  "why": "2 coins of 50 dh make 100 dh, and that is 1 riyal.",
+  "say": [
+   "2 coins of 50 dh.",
+   "50, 100.",
+   "QR 1 is 100 dh."
+  ],
+  "answer": "100 dirhams make QR 1."
  }
 }

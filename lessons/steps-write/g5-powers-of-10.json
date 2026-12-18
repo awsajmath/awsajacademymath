@@ -29,5 +29,336 @@
    "1 third of 18 is 6."
   ],
   "answer": "1 third of 18 = 6."
+ },
+ "pre-0": {
+  "goal": "We find: 34 × 10.",
+  "steps": [
+   "Write 34 in a place value chart: 3 tens and 4 ones.",
+   "× 10: every digit moves 1 place to the left.",
+   "3 tens become 3 hundreds. 4 ones become 4 tens.",
+   "Write 0 in the empty ones place.",
+   "So 34 × 10 = 340."
+  ],
+  "why": "Every digit moves 1 place left, so the number is 10 times bigger. Check: 340 ÷ 10 = 34.",
+  "say": [
+   "× 10: 1 place left.",
+   "Write 0 in the ones.",
+   "34 × 10 = 340."
+  ],
+  "answer": "34 × 10 = 340."
+ },
+ "pre-1": {
+  "goal": "We find: 500 ÷ 10.",
+  "steps": [
+   "Write 500 in a place value chart: 5 hundreds.",
+   "÷ 10: every digit moves 1 place to the right.",
+   "5 hundreds become 5 tens.",
+   "Write 0 in the empty ones place.",
+   "So 500 ÷ 10 = 50."
+  ],
+  "why": "Every digit moves 1 place right, so the number is 10 times smaller. Check: 50 × 10 = 500.",
+  "say": [
+   "÷ 10: 1 place right.",
+   "Write 0 in the ones.",
+   "500 ÷ 10 = 50."
+  ],
+  "answer": "500 ÷ 10 = 50."
+ },
+ "ido-0": {
+  "goal": "We find: 256 × 100 and 256 × 1,000.",
+  "steps": [
+   "Write 256 in a place value chart.",
+   "256 × 100: digits move 2 places left. 256 × 100 = 25,600.",
+   "256 × 1,000: digits move 3 places left. 256 × 1,000 = 256,000.",
+   "So 256 × 100 = 25,600 and 256 × 1,000 = 256,000."
+  ],
+  "why": "× moves the digits left and ÷ moves them right: 1, 2 or 3 places for 10, 100 or 1,000.",
+  "say": [
+   "× moves left. ÷ moves right.",
+   "10: 1 place. 100: 2 places.",
+   "1,000: 3 places.",
+   "25,600, 256,000."
+  ],
+  "answer": "256 × 100 = 25,600 and 256 × 1,000 = 256,000."
+ },
+ "ido-1": {
+  "goal": "We find: one-tenth the size of 48,310.",
+  "steps": [
+   "One-tenth the size means ÷ 10.",
+   "Write 48,310 in a place value chart.",
+   "÷ 10: every digit moves 1 place to the right.",
+   "So one-tenth the size of 48,310 is 4,831."
+  ],
+  "why": "Every digit moves 1 place right, so the number is 10 times smaller. Check: 4,831 × 10 = 48,310.",
+  "say": [
+   "÷ 10: 1 place right.",
+   "The digits move.",
+   "48,310 ÷ 10 = 4,831."
+  ],
+  "answer": "One-tenth the size of 48,310 is 4,831."
+ },
+ "wedo-1": {
+  "goal": "We find: 78,500 ÷ 100.",
+  "steps": [
+   "Write 78,500 in a place value chart: 7 ten thousands and 8 thousands and 5 hundreds.",
+   "÷ 100: every digit moves 2 places to the right.",
+   "So 78,500 ÷ 100 = 785."
+  ],
+  "why": "Every digit moves 2 places right, so the number is 100 times smaller. Check: 785 × 100 = 78,500.",
+  "say": [
+   "÷ 100: 2 places right.",
+   "The digits move.",
+   "78,500 ÷ 100 = 785."
+  ],
+  "answer": "78,500 ÷ 100 = 785."
+ },
+ "wedo-3": {
+  "goal": "We find: 24 × 1,000.",
+  "steps": [
+   "Write 24 in a place value chart: 2 tens and 4 ones.",
+   "× 1,000: every digit moves 3 places to the left.",
+   "2 tens become 2 ten thousands. 4 ones become 4 thousands.",
+   "Write 0 in each empty place up to the ones.",
+   "So 24 × 1,000 = 24,000."
+  ],
+  "why": "Every digit moves 3 places left, so the number is 1,000 times bigger. Check: 24,000 ÷ 1,000 = 24.",
+  "say": [
+   "× 1,000: 3 places left.",
+   "Write 0 in the ones.",
+   "24 × 1,000 = 24,000."
+  ],
+  "answer": "24 × 1,000 = 24,000."
+ },
+ "wedo-4": {
+  "goal": "We find: 10 × 10.",
+  "steps": [
+   "Write 10 in a place value chart: 1 ten.",
+   "× 10: every digit moves 1 place to the left.",
+   "1 ten becomes 1 hundred.",
+   "Write 0 in each empty place up to the ones.",
+   "So 10 × 10 = 100."
+  ],
+  "why": "Every digit moves 1 place left, so the number is 10 times bigger. Check: 100 ÷ 10 = 10.",
+  "say": [
+   "× 10: 1 place left.",
+   "Write 0 in the ones.",
+   "10 × 10 = 100."
+  ],
+  "answer": "10 × 10 = 100."
+ },
+ "youdo-1": {
+  "goal": "We find: 612 × 10 and 612 × 100.",
+  "steps": [
+   "Write 612 in a place value chart.",
+   "612 × 10: digits move 1 place left. 612 × 10 = 6,120.",
+   "612 × 100: digits move 2 places left. 612 × 100 = 61,200.",
+   "So 612 × 10 = 6,120 and 612 × 100 = 61,200."
+  ],
+  "why": "× moves the digits left and ÷ moves them right: 1, 2 or 3 places for 10, 100 or 1,000.",
+  "say": [
+   "× moves left. ÷ moves right.",
+   "10: 1 place. 100: 2 places.",
+   "6,120, 61,200."
+  ],
+  "answer": "612 × 10 = 6,120 and 612 × 100 = 61,200."
+ },
+ "youdo-2": {
+  "goal": "We find: 58 × 100.",
+  "steps": [
+   "Write 58 in a place value chart: 5 tens and 8 ones.",
+   "× 100: every digit moves 2 places to the left.",
+   "5 tens become 5 thousands. 8 ones become 8 hundreds.",
+   "Write 0 in each empty place up to the ones.",
+   "So 58 × 100 = 5,800."
+  ],
+  "why": "Every digit moves 2 places left, so the number is 100 times bigger. Check: 5,800 ÷ 100 = 58.",
+  "say": [
+   "× 100: 2 places left.",
+   "Write 0 in the ones.",
+   "58 × 100 = 5,800."
+  ],
+  "answer": "58 × 100 = 5,800."
+ },
+ "exit-0": {
+  "goal": "We find: one-tenth the size of 5,241.",
+  "steps": [
+   "One-tenth the size means ÷ 10.",
+   "Write 5,241 in a place value chart.",
+   "× 100: every digit moves 2 places to the left.",
+   "Write 0 in each empty place up to the ones.",
+   "So one-tenth the size of 5,241 is 524,100."
+  ],
+  "why": "Every digit moves 2 places left, so the number is 100 times bigger. Check: 524,100 ÷ 100 = 5,241.",
+  "say": [
+   "× 100: 2 places left.",
+   "Write 0 in the ones.",
+   "5,241 × 100 = 524,100."
+  ],
+  "answer": "One-tenth the size of 5,241 is 524,100."
+ },
+ "exit-1": {
+  "goal": "We find: 10 × 10.",
+  "steps": [
+   "Write 10 in a place value chart: 1 ten.",
+   "× 10: every digit moves 1 place to the left.",
+   "1 ten becomes 1 hundred.",
+   "Write 0 in each empty place up to the ones.",
+   "So 10 × 10 = 100."
+  ],
+  "why": "Every digit moves 1 place left, so the number is 10 times bigger. Check: 100 ÷ 10 = 10.",
+  "say": [
+   "× 10: 1 place left.",
+   "Write 0 in the ones.",
+   "10 × 10 = 100."
+  ],
+  "answer": "10 × 10 = 100."
+ },
+ "youdo-3": {
+  "goal": "We find: 39,000 ÷ 100.",
+  "steps": [
+   "Write 39,000 in a place value chart: 3 ten thousands and 9 thousands.",
+   "÷ 100: every digit moves 2 places to the right.",
+   "3 ten thousands become 3 hundreds. 9 thousands become 9 tens.",
+   "Write 0 in the empty ones place.",
+   "So 39,000 ÷ 100 = 390."
+  ],
+  "why": "Every digit moves 2 places right, so the number is 100 times smaller. Check: 390 × 100 = 39,000.",
+  "say": [
+   "÷ 100: 2 places right.",
+   "Write 0 in the ones.",
+   "39,000 ÷ 100 = 390."
+  ],
+  "answer": "39,000 ÷ 100 = 390."
+ },
+ "youdo-4": {
+  "goal": "We find: 1,000 times the size of 85.",
+  "steps": [
+   "1,000 times the size means × 1,000.",
+   "Write 85 in a place value chart: 8 tens and 5 ones.",
+   "× 1,000: every digit moves 3 places to the left.",
+   "8 tens become 8 ten thousands. 5 ones become 5 thousands.",
+   "Write 0 in each empty place up to the ones.",
+   "So 1,000 times the size of 85 is 85,000."
+  ],
+  "why": "Every digit moves 3 places left, so the number is 1,000 times bigger. Check: 85,000 ÷ 1,000 = 85.",
+  "say": [
+   "× 1,000: 3 places left.",
+   "Write 0 in the ones.",
+   "85 × 1,000 = 85,000."
+  ],
+  "answer": "1,000 times the size of 85 is 85,000."
+ },
+ "wedo-0": {
+  "goal": "We find: 314 × 1,000.",
+  "steps": [
+   "314 × 100 = 31,400: the digits moved 2 places left.",
+   "× 1,000: every digit moves 3 places left.",
+   "Write 0 in each empty place up to the ones.",
+   "So 314 × 1,000 = 314,000."
+  ],
+  "why": "Check: 314,000 ÷ 1,000 = 314.",
+  "say": [
+   "× 1,000: 3 places left.",
+   "Write 0 in the ones.",
+   "It is 314,000."
+  ],
+  "answer": "314 × 1,000 = 314,000."
+ },
+ "wedo-2": {
+  "goal": "We find: the missing numbers.",
+  "steps": [
+   "63 × ? = 6,300: the digits moved 2 places left. × 100.",
+   "9,000 ÷ ? = 9: the 9 moved 3 places right. ÷ 1,000.",
+   "So 63 × 100 = 6,300 and 9,000 ÷ 1,000 = 9."
+  ],
+  "why": "1 place is 10, 2 places is 100, 3 places is 1,000.",
+  "say": [
+   "Count the places.",
+   "2 places: 100.",
+   "3 places: 1,000."
+  ],
+  "answer": "100; 1,000."
+ },
+ "youdo-0": {
+  "goal": "We find: 47 × 1,000.",
+  "steps": [
+   "Write 47 in a place value chart: 4 tens and 7 ones.",
+   "× 1,000: every digit moves 3 places to the left.",
+   "4 tens become 4 ten thousands. 7 ones become 7 thousands.",
+   "Write 0 in each empty place up to the ones.",
+   "So 47 × 1,000 = 47,000."
+  ],
+  "why": "Every digit moves 3 places left, so the number is 1,000 times bigger. Check: 47,000 ÷ 1,000 = 47.",
+  "say": [
+   "× 1,000: 3 places left.",
+   "Write 0 in the ones.",
+   "47 × 1,000 = 47,000."
+  ],
+  "answer": "47 × 1,000 = 47,000."
+ },
+ "youdo-5": {
+  "goal": "We find: all the ways to make 4,700 from 47.",
+  "steps": [
+   "× 100: 2 places left. 4,700. Yes.",
+   "× 10 × 10 is × 100. Yes.",
+   "× 20 = 940. No.",
+   "× 1,000 ÷ 10: 47,000 ÷ 10 = 4,700. Yes.",
+   "So circle × 100, × 10 × 10 and × 1,000 ÷ 10."
+  ],
+  "why": "Each way moves the digits 2 places left in all.",
+  "say": [
+   "4,700 is 47 × 100.",
+   "× 10 × 10 is × 100.",
+   "Three ways work."
+  ],
+  "answer": "× 100, × 10 × 10, × 1,000 ÷ 10."
+ },
+ "youdo-6": {
+  "goal": "We find: the missing numbers.",
+  "steps": [
+   "? × 100 = 52,000. Use the inverse: 52,000 ÷ 100 = 520.",
+   "? ÷ 10 = 306. Use the inverse: 306 × 10 = 3,060.",
+   "So 520 × 100 = 52,000 and 3,060 ÷ 10 = 306."
+  ],
+  "why": "Check: 520 × 100 = 52,000 and 3,060 ÷ 10 = 306.",
+  "say": [
+   "Use the inverse.",
+   "52,000 ÷ 100 = 520.",
+   "306 × 10 = 3,060."
+  ],
+  "answer": "520; 3,060."
+ },
+ "youdo-7": {
+  "goal": "We find: why the 6 moves one more place each time.",
+  "steps": [
+   "6 × 10: the 6 moves 1 place left. 60.",
+   "6 × 100 is 6 × 10 × 10: 2 places. 600.",
+   "6 × 1,000 is 3 places. 6,000.",
+   "Each × 10 moves the 6 one more place. 0 holds each empty place.",
+   "So each time the 6 moves 1 more place left."
+  ],
+  "why": "Each extra × 10 makes the number 10 times the size.",
+  "say": [
+   "Each × 10 is 1 place.",
+   "60, 600, 6,000.",
+   "0 holds the empty places."
+  ],
+  "answer": "× 10 again makes it 10 times the size: the 6 moves 1 more place, and 0 holds each empty place."
+ },
+ "youdo-8": {
+  "goal": "We find: how far the bus drives in 1 week and in 100 weeks.",
+  "steps": [
+   "1 week: 1,200 ÷ 10. Digits move 1 place right. 120 km.",
+   "100 weeks: 120 × 100. Digits move 2 places left.",
+   "Write 0 in each empty place up to the ones: 12,000.",
+   "So 1 week: 120 km. 100 weeks: 12,000 km."
+  ],
+  "why": "Check: 120 × 10 = 1,200 km in 10 weeks.",
+  "say": [
+   "1,200 ÷ 10 = 120.",
+   "120 × 100 = 12,000.",
+   "120 km. 12,000 km."
+  ],
+  "answer": "1 week: 120 km. 100 weeks: 12,000 km."
  }
 }

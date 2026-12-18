@@ -32,5 +32,20 @@
    "100 − 40 = 60."
   ],
   "answer": "100 − 40 = 60."
+ },
+ "pre-1": {
+  "goal": "We find: how many dirhams make QR 1.",
+  "steps": [
+   "QR 1 is worth the same as 2 coins of 50 dh.",
+   "Count the coins: 50, 100.",
+   "So QR 1 = 100 dh."
+  ],
+  "why": "2 coins of 50 dh make 100 dh, and that is 1 riyal.",
+  "say": [
+   "2 coins of 50 dh.",
+   "50, 100.",
+   "QR 1 is 100 dh."
+  ],
+  "answer": "QR 1 = 100 dh."
  }
 }

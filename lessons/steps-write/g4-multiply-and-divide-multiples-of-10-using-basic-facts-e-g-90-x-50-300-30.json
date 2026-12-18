@@ -1,0 +1,20 @@
+{
+ "pre-1": {
+  "goal": "We find: 10 × 45.",
+  "steps": [
+   "10 × 45 is the same as 45 × 10.",
+   "Write 45 in a place value chart: 4 tens and 5 ones.",
+   "× 10: every digit moves 1 place to the left.",
+   "4 tens become 4 hundreds. 5 ones become 5 tens.",
+   "Write 0 in the empty ones place.",
+   "So 10 × 45 = 450."
+  ],
+  "why": "Every digit moves 1 place left, so the number is 10 times bigger. Check: 450 ÷ 10 = 45.",
+  "say": [
+   "× 10: 1 place left.",
+   "Write 0 in the ones.",
+   "10 × 45 = 450."
+  ],
+  "answer": "10 × 45 = 450."
+ }
+}

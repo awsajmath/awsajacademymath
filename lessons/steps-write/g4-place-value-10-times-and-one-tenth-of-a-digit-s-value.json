@@ -1,0 +1,55 @@
+{
+ "wedo-2": {
+  "goal": "We find: 10 × 600.",
+  "steps": [
+   "10 × 600 is the same as 600 × 10.",
+   "Write 600 in a place value chart: 6 hundreds.",
+   "× 10: every digit moves 1 place to the left.",
+   "6 hundreds become 6 thousands.",
+   "Write 0 in each empty place up to the ones.",
+   "So 10 × 600 = 6,000."
+  ],
+  "why": "Every digit moves 1 place left, so the number is 10 times bigger. Check: 6,000 ÷ 10 = 600.",
+  "say": [
+   "× 10: 1 place left.",
+   "Write 0 in the ones.",
+   "10 × 600 = 6,000."
+  ],
+  "answer": "10 × 600 = 6,000."
+ },
+ "youdo-3": {
+  "goal": "We find: 10 × 80.",
+  "steps": [
+   "10 × 80 is the same as 80 × 10.",
+   "Write 80 in a place value chart: 8 tens.",
+   "× 10: every digit moves 1 place to the left.",
+   "8 tens become 8 hundreds.",
+   "Write 0 in each empty place up to the ones.",
+   "So 10 × 80 = 800."
+  ],
+  "why": "Every digit moves 1 place left, so the number is 10 times bigger. Check: 800 ÷ 10 = 80.",
+  "say": [
+   "× 10: 1 place left.",
+   "Write 0 in the ones.",
+   "10 × 80 = 800."
+  ],
+  "answer": "10 × 80 = 800."
+ },
+ "youdo-4": {
+  "goal": "We find: 900 ÷ 10.",
+  "steps": [
+   "Write 900 in a place value chart: 9 hundreds.",
+   "÷ 10: every digit moves 1 place to the right.",
+   "9 hundreds become 9 tens.",
+   "Write 0 in the empty ones place.",
+   "So 900 ÷ 10 = 90."
+  ],
+  "why": "Every digit moves 1 place right, so the number is 10 times smaller. Check: 90 × 10 = 900.",
+  "say": [
+   "÷ 10: 1 place right.",
+   "Write 0 in the ones.",
+   "900 ÷ 10 = 90."
+  ],
+  "answer": "900 ÷ 10 = 90."
+ }
+}

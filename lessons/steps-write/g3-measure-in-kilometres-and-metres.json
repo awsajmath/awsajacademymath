@@ -31,5 +31,21 @@
    "1,000 − 300 = 700."
   ],
   "answer": "1,000 − 300 = 700."
+ },
+ "warm-1": {
+  "goal": "We find: 460 ÷ 10.",
+  "steps": [
+   "Write 460 in a place value chart: 4 hundreds and 6 tens.",
+   "÷ 10: every digit moves 1 place to the right.",
+   "4 hundreds become 4 tens. 6 tens become 6 ones.",
+   "So 460 ÷ 10 = 46."
+  ],
+  "why": "Every digit moves 1 place right, so the number is 10 times smaller. Check: 46 × 10 = 460.",
+  "say": [
+   "÷ 10: 1 place right.",
+   "The digits move.",
+   "460 ÷ 10 = 46."
+  ],
+  "answer": "460 ÷ 10 = 46."
  }
 }

@@ -1,0 +1,19 @@
+{
+ "warm-3": {
+  "goal": "We find: 4.7 × 100.",
+  "steps": [
+   "Write 4.7 in a place value chart: 4 ones and 7 tenths.",
+   "× 100: every digit moves 2 places to the left.",
+   "4 ones become 4 hundreds. 7 tenths become 7 tens.",
+   "Write 0 in the empty ones place.",
+   "So 4.7 × 100 = 470."
+  ],
+  "why": "Every digit moves 2 places left, so the number is 100 times bigger. Check: 470 ÷ 100 = 4.7.",
+  "say": [
+   "× 100: 2 places left.",
+   "Write 0 in the ones.",
+   "4.7 × 100 = 470."
+  ],
+  "answer": "4.7 × 100 = 470."
+ }
+}

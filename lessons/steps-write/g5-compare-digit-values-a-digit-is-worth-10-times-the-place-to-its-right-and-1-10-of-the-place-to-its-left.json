@@ -1,0 +1,72 @@
+{
+ "pre-1": {
+  "goal": "We find: 30 × 10.",
+  "steps": [
+   "Write 30 in a place value chart: 3 tens.",
+   "× 10: every digit moves 1 place to the left.",
+   "3 tens become 3 hundreds.",
+   "Write 0 in each empty place up to the ones.",
+   "So 30 × 10 = 300."
+  ],
+  "why": "Every digit moves 1 place left, so the number is 10 times bigger. Check: 300 ÷ 10 = 30.",
+  "say": [
+   "× 10: 1 place left.",
+   "Write 0 in the ones.",
+   "30 × 10 = 300."
+  ],
+  "answer": "30 × 10 = 300."
+ },
+ "pre-2": {
+  "goal": "We find: 500 ÷ 10.",
+  "steps": [
+   "Write 500 in a place value chart: 5 hundreds.",
+   "÷ 10: every digit moves 1 place to the right.",
+   "5 hundreds become 5 tens.",
+   "Write 0 in the empty ones place.",
+   "So 500 ÷ 10 = 50."
+  ],
+  "why": "Every digit moves 1 place right, so the number is 10 times smaller. Check: 50 × 10 = 500.",
+  "say": [
+   "÷ 10: 1 place right.",
+   "Write 0 in the ones.",
+   "500 ÷ 10 = 50."
+  ],
+  "answer": "500 ÷ 10 = 50."
+ },
+ "wedo-2": {
+  "goal": "We find: 10 × 0.07.",
+  "steps": [
+   "10 × 0.07 is the same as 0.07 × 10.",
+   "Write 0.07 in a place value chart: 7 hundredths.",
+   "× 10: every digit moves 1 place to the left.",
+   "7 hundredths become 7 tenths.",
+   "Write 0 in the ones.",
+   "So 10 × 0.07 = 0.7."
+  ],
+  "why": "Every digit moves 1 place left, so the number is 10 times bigger. Check: 0.7 ÷ 10 = 0.07.",
+  "say": [
+   "× 10: 1 place left.",
+   "Write 0 in the ones.",
+   "10 × 0.07 = 0.7."
+  ],
+  "answer": "10 × 0.07 = 0.7."
+ },
+ "youdo-1": {
+  "goal": "We find: 10 × 40.",
+  "steps": [
+   "10 × 40 is the same as 40 × 10.",
+   "Write 40 in a place value chart: 4 tens.",
+   "× 10: every digit moves 1 place to the left.",
+   "4 tens become 4 hundreds.",
+   "Write 0 in each empty place up to the ones.",
+   "So 10 × 40 = 400."
+  ],
+  "why": "Every digit moves 1 place left, so the number is 10 times bigger. Check: 400 ÷ 10 = 40.",
+  "say": [
+   "× 10: 1 place left.",
+   "Write 0 in the ones.",
+   "10 × 40 = 400."
+  ],
+  "answer": "10 × 40 = 400."
+ }
+}

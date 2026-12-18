@@ -1,0 +1,18 @@
+{
+ "pre-0": {
+  "goal": "We find: 200 ÷ 100.",
+  "steps": [
+   "Write 200 in a place value chart: 2 hundreds.",
+   "÷ 100: every digit moves 2 places to the right.",
+   "2 hundreds become 2 ones.",
+   "So 200 ÷ 100 = 2."
+  ],
+  "why": "Every digit moves 2 places right, so the number is 100 times smaller. Check: 2 × 100 = 200.",
+  "say": [
+   "÷ 100: 2 places right.",
+   "The digits move.",
+   "200 ÷ 100 = 2."
+  ],
+  "answer": "200 ÷ 100 = 2."
+ }
+}
