@@ -215,5 +215,23 @@
    "Times 4: 4 twelfths."
   ],
   "answer": "For example, 2/6, 3/9 and 4/12."
+ },
+ "warm-0": {
+  "goal": "We find: 732 − 458 = .",
+  "steps": [
+   "Write 732 over 458, ones under ones.",
+   "Ones: 2 − 8? Exchange 1 ten for 10 ones. 12 − 8 = 4.",
+   "Tens: 2 − 5? Exchange 1 hundred for 10 tens. 12 − 5 = 7.",
+   "Hundreds: 6 − 4 = 2.",
+   "So 732 − 458 = 274."
+  ],
+  "why": "Exchanging keeps the number the same, so each column has enough to take away.",
+  "say": [
+   "Ones under ones.",
+   "Not enough? Exchange.",
+   "Top take away bottom.",
+   "732 − 458 = 274."
+  ],
+  "answer": "732 − 458 = 274."
  }
 }

@@ -30,5 +30,21 @@
    "She faces S."
   ],
   "answer": "Sara faces S."
+ },
+ "warm-3": {
+  "goal": "We find: 28 + 46 = .",
+  "steps": [
+   "Write 28 over 46, ones under ones.",
+   "Ones: 8 + 6 = 14. Exchange 10 ones for 1 ten: 4 ones left.",
+   "Tens: 2 + 4 + the exchanged 1 = 7.",
+   "So 28 + 46 = 74."
+  ],
+  "why": "10 ones make 1 ten. The exchanged 1 is added in the next column.",
+  "say": [
+   "Ones under ones.",
+   "Ones: 14. Exchange 10.",
+   "28 + 46 = 74."
+  ],
+  "answer": "28 + 46 = 74."
  }
 }

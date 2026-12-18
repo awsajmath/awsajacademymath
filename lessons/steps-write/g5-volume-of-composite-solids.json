@@ -14,5 +14,23 @@
    "3/4 of 20 is 15."
   ],
   "answer": "3/4 of 20 = 15."
+ },
+ "warm-3": {
+  "goal": "We find: 6,003 − 2,478 = .",
+  "steps": [
+   "Write 6,003 over 2,478, ones under ones.",
+   "Ones: 3 is less than 8. No tens or hundreds, so exchange 1 thousand.",
+   "Then exchange 1 hundred and 1 ten: 5 thousands, 9 hundreds, 9 tens, 13 ones.",
+   "Ones: 13 − 8 = 5. Tens: 9 − 7 = 2.",
+   "Hundreds: 9 − 4 = 5. Thousands: 5 − 2 = 3.",
+   "So 6,003 − 2,478 = 3,525."
+  ],
+  "why": "Each exchange gives 10 of the next place down, so the number stays the same.",
+  "say": [
+   "Ones under ones.",
+   "I exchange 1 thousand first.",
+   "6,003 − 2,478 = 3,525."
+  ],
+  "answer": "6,003 − 2,478 = 3,525."
  }
 }

@@ -14,5 +14,24 @@
    "It is 35 minutes."
   ],
   "answer": "From 9:35 to 10:10 is 35 minutes."
+ },
+ "warm-1": {
+  "goal": "We find: 702 − 348 = .",
+  "steps": [
+   "Write 702 over 348, ones under ones.",
+   "Ones: 2 − 8? There are no tens to exchange.",
+   "Exchange 1 hundred for 10 tens, then 1 ten for 10 ones.",
+   "Now 6 hundreds, 9 tens, 12 ones. Ones: 12 − 8 = 4.",
+   "Tens: 9 − 4 = 5. Hundreds: 6 − 3 = 3.",
+   "So 702 − 348 = 354."
+  ],
+  "why": "Exchanging keeps the number the same: 702 is also 6 hundreds, 9 tens, 12 ones.",
+  "say": [
+   "No tens, so exchange",
+   "1 hundred, then 1 ten.",
+   "Top take away bottom.",
+   "702 − 348 = 354."
+  ],
+  "answer": "702 − 348 = 354."
  }
 }

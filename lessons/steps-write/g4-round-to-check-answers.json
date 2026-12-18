@@ -334,5 +334,24 @@
    "Circle 12 and 21."
   ],
   "answer": "12 and 21 are multiples of 3."
+ },
+ "warm-2": {
+  "goal": "We find: 538 + 274 = .",
+  "steps": [
+   "Write 538 over 274, ones under ones.",
+   "Ones: 8 + 4 = 12. Exchange 10 ones for 1 ten. 2 ones left.",
+   "Tens: 3 + 7 + the exchanged 1 = 11.",
+   "Exchange 10 tens for 1 hundred. 1 ten left.",
+   "Hundreds: 5 + 2 + the exchanged 1 = 8.",
+   "So 538 + 274 = 812."
+  ],
+  "why": "10 ones make 1 ten and 10 tens make 1 hundred, so we exchange twice.",
+  "say": [
+   "Ones, then tens, then hundreds.",
+   "Exchange 10 ones for 1 ten.",
+   "Exchange 10 tens for 1 hundred.",
+   "538 + 274 = 812."
+  ],
+  "answer": "538 + 274 = 812."
  }
 }

@@ -127,5 +127,22 @@
   ],
   "answer": "There are 4 equal groups of 5.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "warm-1": {
+  "goal": "We find: 57 + 36 = .",
+  "steps": [
+   "Write 57 over 36, ones under ones.",
+   "Ones: 7 + 6 = 13. Exchange 10 ones for 1 ten. 3 ones left.",
+   "Tens: 5 + 3 + the exchanged 1 = 9.",
+   "So 57 + 36 = 93."
+  ],
+  "why": "10 in one column make 1 in the next column, so we exchange and add it there.",
+  "say": [
+   "7 + 6 = 13 ones.",
+   "Exchange 10 ones for 1 ten.",
+   "5 + 3 + 1 = 9.",
+   "57 + 36 = 93."
+  ],
+  "answer": "57 + 36 = 93."
  }
 }

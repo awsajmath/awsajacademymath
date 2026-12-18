@@ -45,5 +45,24 @@
    "It is 2 thirds."
   ],
   "answer": "2/3 is shaded."
+ },
+ "warm-1": {
+  "goal": "We find: 703 − 256 = .",
+  "steps": [
+   "Write 703 over 256, ones under ones.",
+   "Ones: 3 − 6? There are no tens to exchange.",
+   "Exchange 1 hundred for 10 tens, then 1 ten for 10 ones.",
+   "Now 6 hundreds, 9 tens, 13 ones. Ones: 13 − 6 = 7.",
+   "Tens: 9 − 5 = 4. Hundreds: 6 − 2 = 4.",
+   "So 703 − 256 = 447."
+  ],
+  "why": "Exchanging keeps the number the same: 703 is also 6 hundreds, 9 tens, 13 ones.",
+  "say": [
+   "No tens, so exchange",
+   "1 hundred, then 1 ten.",
+   "Top take away bottom.",
+   "703 − 256 = 447."
+  ],
+  "answer": "703 − 256 = 447."
  }
 }

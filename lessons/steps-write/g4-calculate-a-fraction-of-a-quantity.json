@@ -285,5 +285,23 @@
    "The perimeter is 16 cm."
   ],
   "answer": "The perimeter is 16 cm."
+ },
+ "warm-3": {
+  "goal": "We find: 426 + 357 = .",
+  "steps": [
+   "Write 426 over 357, ones under ones.",
+   "Ones: 6 + 7 = 13. Exchange 10 ones for 1 ten. 3 ones left.",
+   "Tens: 2 + 5 + the exchanged 1 = 8.",
+   "Hundreds: 4 + 3 = 7.",
+   "So 426 + 357 = 783."
+  ],
+  "why": "10 ones make 1 ten, so we exchange them and add the ten to the tens.",
+  "say": [
+   "Add the ones first.",
+   "6 + 7 = 13.",
+   "Exchange 10 ones for 1 ten.",
+   "426 + 357 = 783."
+  ],
+  "answer": "426 + 357 = 783."
  }
 }

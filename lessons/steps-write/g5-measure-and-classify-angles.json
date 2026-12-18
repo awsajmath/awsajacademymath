@@ -78,5 +78,22 @@
    "360 − 70 = 290."
   ],
   "answer": "360° − 70° = 290°."
+ },
+ "pre-2": {
+  "goal": "We find: 180 − 146 = .",
+  "steps": [
+   "Write 180 over 146, ones under ones.",
+   "Ones: 0 is less than 6. Exchange 1 ten for 10 ones.",
+   "Ones: 10 − 6 = 4. Tens: 7 − 4 = 3.",
+   "Hundreds: 1 − 1 = 0.",
+   "So 180 − 146 = 34."
+  ],
+  "why": "When a top digit is too small, we exchange 1 from the next place; the value stays the same.",
+  "say": [
+   "Ones under ones.",
+   "Not enough? Exchange 1.",
+   "180 − 146 = 34."
+  ],
+  "answer": "180 − 146 = 34."
  }
 }

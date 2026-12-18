@@ -78,5 +78,40 @@
    "89 is acute. 91 is obtuse."
   ],
   "answer": "Acute: 12° and 89°. Obtuse: 91°. Reflex: 199°."
+ },
+ "warm-3": {
+  "goal": "We find: 756 − 389 = .",
+  "steps": [
+   "Write 756 over 389, ones under ones.",
+   "Ones: 6 is less than 9. Exchange 1 ten: 16 − 9 = 7.",
+   "Tens: 4 is less than 8. Exchange 1 hundred: 14 − 8 = 6.",
+   "Hundreds: 6 − 3 = 3.",
+   "So 756 − 389 = 367."
+  ],
+  "why": "When a top digit is too small, we exchange 1 from the next place for 10. The number keeps its value.",
+  "say": [
+   "Start with the ones.",
+   "Not enough? I exchange.",
+   "Take away in each column.",
+   "756 − 389 = 367."
+  ],
+  "answer": "756 − 389 = 367."
+ },
+ "warm-0": {
+  "goal": "We find: 4 × 25 = .",
+  "steps": [
+   "Write 25 with 4 under the ones.",
+   "Ones: 5 × 4 = 20. Write 0, exchange 2 tens.",
+   "Tens: 2 × 4 = 8. 8 + 2 = 10.",
+   "So 4 × 25 = 100."
+  ],
+  "why": "We multiply each place by 4, and 10 of one place make 1 of the next place.",
+  "say": [
+   "Multiply each place by 4.",
+   "Start with the ones.",
+   "10 or more: exchange.",
+   "4 × 25 = 100."
+  ],
+  "answer": "4 × 25 = 100."
  }
 }

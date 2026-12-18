@@ -102,5 +102,22 @@
    "x is 150°."
   ],
   "answer": "360° − 210° = 150°, so x = 150°."
+ },
+ "pre-2": {
+  "goal": "We find: 180 × 3.",
+  "steps": [
+   "Write 180 with 3 under the ones.",
+   "Ones: 0 × 3 = 0. Write 0.",
+   "Tens: 8 × 3 = 24. Write 4, exchange 2 hundreds.",
+   "Hundreds: 1 × 3 = 3. Add 2: 5.",
+   "So 180 × 3 = 540."
+  ],
+  "why": "Each place is multiplied by 3, and 10 of one place make 1 of the next.",
+  "say": [
+   "Start with the ones.",
+   "10 or more: exchange.",
+   "Add the exchanged digit."
+  ],
+  "answer": "180 × 3 = 540."
  }
 }

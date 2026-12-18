@@ -96,5 +96,106 @@
    "252 + 23 = 275."
   ],
   "answer": "252 + 23 = 275."
+ },
+ "exit-0": {
+  "goal": "We find: 156 + 63 = .",
+  "steps": [
+   "Write 156 over 63, ones under ones.",
+   "Ones: 6 + 3 = 9.",
+   "Tens: 5 + 6 = 11. Exchange 10 tens for 1 hundred: 1 ten left.",
+   "Hundreds: 1 + the exchanged 1 = 2. 63 has no hundreds.",
+   "So 156 + 63 = 219."
+  ],
+  "why": "10 tens make 1 hundred. The exchanged 1 is added in the next column.",
+  "say": [
+   "Ones under ones.",
+   "Tens: 11. Exchange 10.",
+   "156 + 63 = 219."
+  ],
+  "answer": "156 + 63 = 219.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "pre-2": {
+  "goal": "We find: 156 + 263 = .",
+  "steps": [
+   "Write 156 over 263, ones under ones.",
+   "Ones: 6 + 3 = 9.",
+   "Tens: 5 + 6 = 11. Exchange 10 tens for 1 hundred: 1 ten left.",
+   "Hundreds: 1 + 2 + the exchanged 1 = 4.",
+   "So 156 + 263 = 419."
+  ],
+  "why": "10 tens make 1 hundred. The exchanged 1 is added in the next column.",
+  "say": [
+   "Ones under ones.",
+   "Tens: 11. Exchange 10.",
+   "156 + 263 = 419."
+  ],
+  "answer": "156 + 263 = 419."
+ },
+ "wedo-1": {
+  "goal": "We find: 328 + 36 = .",
+  "steps": [
+   "Write 328 over 36, ones under ones.",
+   "Ones: 8 + 6 = 14. Exchange 10 ones for 1 ten: 4 ones left.",
+   "Tens: 2 + 3 + the exchanged 1 = 6.",
+   "Hundreds: 3. 36 has no hundreds.",
+   "So 328 + 36 = 364."
+  ],
+  "why": "10 ones make 1 ten. The exchanged 1 is added in the next column.",
+  "say": [
+   "Ones under ones.",
+   "Ones: 14. Exchange 10.",
+   "328 + 36 = 364."
+  ],
+  "answer": "328 + 36 = 364."
+ },
+ "wedo-3": {
+  "goal": "We find: 234 + 57 = .",
+  "steps": [
+   "57 is 50 and 7.",
+   "Start at 234. Jump on the tens: 234 + 50 = 284.",
+   "So jump on the ones: 284 + 7 = 291."
+  ],
+  "why": "57 is 5 tens and 7 ones, so we add the tens, then the ones.",
+  "say": [
+   "57 is 50 and 7.",
+   "234 + 50 = 284.",
+   "284 + 7 = 291."
+  ],
+  "answer": "234 + 50 = 284. 284 + 7 = 291. So 234 + 57 = 291."
+ },
+ "youdo-1": {
+  "goal": "We find: 147 + 38 = .",
+  "steps": [
+   "Write 147 over 38, ones under ones.",
+   "Ones: 7 + 8 = 15. Exchange 10 ones for 1 ten: 5 ones left.",
+   "Tens: 4 + 3 + the exchanged 1 = 8.",
+   "Hundreds: 1. 38 has no hundreds.",
+   "So 147 + 38 = 185."
+  ],
+  "why": "10 ones make 1 ten. The exchanged 1 is added in the next column.",
+  "say": [
+   "Ones under ones.",
+   "Ones: 15. Exchange 10.",
+   "147 + 38 = 185."
+  ],
+  "answer": "147 + 38 = 185."
+ },
+ "youdo-2": {
+  "goal": "We find: 845 + 72 = .",
+  "steps": [
+   "Write 845 over 72, ones under ones.",
+   "Ones: 5 + 2 = 7.",
+   "Tens: 4 + 7 = 11. Exchange 10 tens for 1 hundred: 1 ten left.",
+   "Hundreds: 8 + the exchanged 1 = 9. 72 has no hundreds.",
+   "So 845 + 72 = 917."
+  ],
+  "why": "10 tens make 1 hundred. The exchanged 1 is added in the next column.",
+  "say": [
+   "Ones under ones.",
+   "Tens: 11. Exchange 10.",
+   "845 + 72 = 917."
+  ],
+  "answer": "845 + 72 = 917."
  }
 }

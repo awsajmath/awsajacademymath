@@ -31,5 +31,22 @@
    "5, 6, 7."
   ],
   "answer": "There are 7 tally marks."
+ },
+ "warm-3": {
+  "goal": "We find: 45 + 38 = .",
+  "steps": [
+   "Write 45 over 38, ones under ones.",
+   "Ones: 5 + 8 = 13. Exchange 10 ones for 1 ten. 3 ones left.",
+   "Tens: 4 + 3 + the exchanged 1 = 8.",
+   "So 45 + 38 = 83."
+  ],
+  "why": "10 in one column make 1 in the next column, so we exchange and add it there.",
+  "say": [
+   "5 + 8 = 13 ones.",
+   "Exchange 10 ones for 1 ten.",
+   "4 + 3 + 1 = 8.",
+   "45 + 38 = 83."
+  ],
+  "answer": "45 + 38 = 83."
  }
 }

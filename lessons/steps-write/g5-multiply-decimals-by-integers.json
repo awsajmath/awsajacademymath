@@ -1,0 +1,19 @@
+{
+ "pre-0": {
+  "goal": "We find: 28 × 3 = .",
+  "steps": [
+   "Write 28 with 3 under the ones.",
+   "Ones: 8 × 3 = 24. Write 4, exchange 2 tens.",
+   "Tens: 2 × 3 = 6. 6 + 2 = 8.",
+   "So 28 × 3 = 84."
+  ],
+  "why": "We multiply each place by 3, and 10 of one place make 1 of the next place.",
+  "say": [
+   "Multiply each place by 3.",
+   "Start with the ones.",
+   "10 or more: exchange.",
+   "28 × 3 = 84."
+  ],
+  "answer": "28 × 3 = 84."
+ }
+}

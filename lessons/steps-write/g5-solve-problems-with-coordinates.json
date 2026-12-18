@@ -15,5 +15,22 @@
   ],
   "answer": "P = (−3, 2)",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "warm-0": {
+  "goal": "We find: 7 × 13.",
+  "steps": [
+   "7 × 13 is the same as 13 × 7.",
+   "Write 13 with 7 under the ones.",
+   "Ones: 3 × 7 = 21. Write 1, exchange 2 tens.",
+   "Tens: 1 × 7 = 7. Add 2: 9.",
+   "So 7 × 13 = 91."
+  ],
+  "why": "Each place is multiplied by 7, and 10 of one place make 1 of the next.",
+  "say": [
+   "Start with the ones.",
+   "10 or more: exchange.",
+   "Add the exchanged digit."
+  ],
+  "answer": "7 × 13 = 91."
  }
 }

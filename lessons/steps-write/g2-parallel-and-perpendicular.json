@@ -327,5 +327,21 @@
    "1 minute is 60 seconds."
   ],
   "answer": "1 minute = 60 seconds."
+ },
+ "warm-0": {
+  "goal": "We find: 36 + 25 = .",
+  "steps": [
+   "Write 36 over 25, ones under ones.",
+   "Ones: 6 + 5 = 11. Exchange 10 ones for 1 ten: 1 one left.",
+   "Tens: 3 + 2 + the exchanged 1 = 6.",
+   "So 36 + 25 = 61."
+  ],
+  "why": "10 ones make 1 ten. The exchanged 1 is added in the next column.",
+  "say": [
+   "Ones under ones.",
+   "Ones: 11. Exchange 10.",
+   "36 + 25 = 61."
+  ],
+  "answer": "36 + 25 = 61."
  }
 }

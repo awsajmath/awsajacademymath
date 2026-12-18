@@ -306,5 +306,22 @@
    "10 cubed is 1,000."
   ],
   "answer": "The missing number is 10."
+ },
+ "pre-2": {
+  "goal": "We find: 16 × 4 = .",
+  "steps": [
+   "Write 16 with 4 under the ones.",
+   "Ones: 6 × 4 = 24. Write 4, exchange 2 tens.",
+   "Tens: 1 × 4 = 4. 4 + 2 = 6.",
+   "So 16 × 4 = 64."
+  ],
+  "why": "We multiply each place by 4, and 10 of one place make 1 of the next place.",
+  "say": [
+   "Multiply each place by 4.",
+   "Start with the ones.",
+   "10 or more: exchange.",
+   "16 × 4 = 64."
+  ],
+  "answer": "16 × 4 = 64."
  }
 }

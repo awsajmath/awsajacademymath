@@ -81,5 +81,41 @@
   ],
   "answer": "The 7 in 3.07 is worth 0.07 (7 hundredths).",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "warm-3": {
+  "goal": "We find: 406 − 258 = .",
+  "steps": [
+   "Write 406 over 258, ones under ones.",
+   "Ones: 6 is less than 8, and there are no tens.",
+   "Exchange 1 hundred for 10 tens, then 1 ten for 10 ones.",
+   "Now 3 hundreds, 9 tens, 16 ones. 16 − 8 = 8.",
+   "Tens: 9 − 5 = 4. Hundreds: 3 − 2 = 1.",
+   "So 406 − 258 = 148."
+  ],
+  "why": "There are no tens, so we exchange from the next place first. The number keeps its value.",
+  "say": [
+   "No tens? Exchange a hundred first.",
+   "Then exchange 1 ten.",
+   "Take away in each column.",
+   "406 − 258 = 148."
+  ],
+  "answer": "406 − 258 = 148."
+ },
+ "warm-2": {
+  "goal": "We find: 35 × 4 = .",
+  "steps": [
+   "Write 35 with 4 under the ones.",
+   "Ones: 5 × 4 = 20. Write 0, exchange 2 tens.",
+   "Tens: 3 × 4 = 12. 12 + 2 = 14.",
+   "So 35 × 4 = 140."
+  ],
+  "why": "We multiply each place by 4, and 10 of one place make 1 of the next place.",
+  "say": [
+   "Multiply each place by 4.",
+   "Start with the ones.",
+   "10 or more: exchange.",
+   "35 × 4 = 140."
+  ],
+  "answer": "35 × 4 = 140."
  }
 }

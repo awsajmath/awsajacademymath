@@ -1,0 +1,21 @@
+{
+ "warm-3": {
+  "goal": "We find: 504 − 238 = .",
+  "steps": [
+   "Write 504 over 238, ones under ones.",
+   "Ones: 4 is less than 8, and there are no tens.",
+   "Exchange 1 hundred for 10 tens, then 1 ten for 10 ones.",
+   "Now 4 hundreds, 9 tens, 14 ones. 14 − 8 = 6.",
+   "Tens: 9 − 3 = 6. Hundreds: 4 − 2 = 2.",
+   "So 504 − 238 = 266."
+  ],
+  "why": "There are no tens, so we exchange from the next place first. The number keeps its value.",
+  "say": [
+   "No tens? Exchange a hundred first.",
+   "Then exchange 1 ten.",
+   "Take away in each column.",
+   "504 − 238 = 266."
+  ],
+  "answer": "504 − 238 = 266."
+ }
+}

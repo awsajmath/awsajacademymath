@@ -28,5 +28,23 @@
    "1 × 2 = 2."
   ],
   "answer": "1/4 = 2/8. The missing numerator is 2."
+ },
+ "warm-3": {
+  "goal": "We find: 723 − 458 = .",
+  "steps": [
+   "Write 723 over 458, ones under ones.",
+   "Ones: 3 is less than 8. Exchange 1 ten: 13 − 8 = 5.",
+   "Tens: 1 is less than 5. Exchange 1 hundred: 11 − 5 = 6.",
+   "Hundreds: 6 − 4 = 2.",
+   "So 723 − 458 = 265."
+  ],
+  "why": "When a top digit is too small, we exchange 1 from the next place for 10. The number keeps its value.",
+  "say": [
+   "Start with the ones.",
+   "Not enough? I exchange.",
+   "Take away in each column.",
+   "723 − 458 = 265."
+  ],
+  "answer": "723 − 458 = 265."
  }
 }

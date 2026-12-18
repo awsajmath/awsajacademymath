@@ -272,5 +272,22 @@
    "The total is 9 cm."
   ],
   "answer": "40 mm = 4 cm. 4 cm + 5 cm = 9 cm."
+ },
+ "pre-2": {
+  "goal": "We find: 53 + 18 = .",
+  "steps": [
+   "Write 53 over 18, ones under ones.",
+   "Ones: 3 + 8 = 11. Exchange 10 ones for 1 ten. 1 one left.",
+   "Tens: 5 + 1 + the exchanged 1 = 7.",
+   "So 53 + 18 = 71."
+  ],
+  "why": "10 ones make 1 ten, so we exchange them and add the ten to the tens.",
+  "say": [
+   "Add the ones first.",
+   "3 + 8 = 11.",
+   "Exchange 10 ones for 1 ten.",
+   "53 + 18 = 71."
+  ],
+  "answer": "53 + 18 = 71."
  }
 }

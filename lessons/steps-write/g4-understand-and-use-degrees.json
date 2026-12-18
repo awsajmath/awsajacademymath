@@ -238,5 +238,24 @@
    "A three-quarter turn."
   ],
   "answer": "90° + 180° = 270°. That is a three-quarter turn."
+ },
+ "warm-3": {
+  "goal": "We find: 456 + 375 = .",
+  "steps": [
+   "Write 456 over 375, ones under ones.",
+   "Ones: 6 + 5 = 11. Exchange 10 ones for 1 ten. 1 one left.",
+   "Tens: 5 + 7 + the exchanged 1 = 13.",
+   "Exchange 10 tens for 1 hundred. 3 tens left.",
+   "Hundreds: 4 + 3 + the exchanged 1 = 8.",
+   "So 456 + 375 = 831."
+  ],
+  "why": "10 ones make 1 ten and 10 tens make 1 hundred, so we exchange twice.",
+  "say": [
+   "Ones, then tens, then hundreds.",
+   "Exchange 10 ones for 1 ten.",
+   "Exchange 10 tens for 1 hundred.",
+   "456 + 375 = 831."
+  ],
+  "answer": "456 + 375 = 831."
  }
 }

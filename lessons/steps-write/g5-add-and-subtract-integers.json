@@ -47,5 +47,118 @@
    "56,307 + 21,452 = 77,759."
   ],
   "answer": "56,307 + 21,452 = 77,759."
+ },
+ "pre-0": {
+  "goal": "We find: 623 + 358 = .",
+  "steps": [
+   "Write 623 over 358, ones under ones.",
+   "Ones: 3 + 8 = 11. Exchange 10 ones for 1 ten. 1 one left.",
+   "Tens: 2 + 5 + the exchanged 1 = 8.",
+   "Hundreds: 6 + 3 = 9.",
+   "So 623 + 358 = 981."
+  ],
+  "why": "10 in one column make 1 in the next column, so we exchange and add it there.",
+  "say": [
+   "Ones: 3 + 8 = 11.",
+   "2 + 5 + 1 = 8.",
+   "6 + 3 = 9.",
+   "623 + 358 = 981."
+  ],
+  "answer": "623 + 358 = 981."
+ },
+ "ido-2": {
+  "goal": "We find: 52,316 − 18,245 = .",
+  "steps": [
+   "Write 52,316 over 18,245, ones under ones.",
+   "Ones: 6 − 5 = 1. Tens: 1 − 4? Exchange 1 hundred.",
+   "Tens: 11 − 4 = 7. Hundreds: 2 − 2 = 0.",
+   "Thousands: 2 − 8? Exchange 1 ten thousand. 12 − 8 = 4.",
+   "Ten thousands: 4 − 1 = 3.",
+   "So 52,316 − 18,245 = 34,071."
+  ],
+  "why": "Exchanging keeps the number the same, so each column has enough to take away.",
+  "say": [
+   "Ones under ones.",
+   "Not enough? Exchange.",
+   "Top take away bottom.",
+   "52,316 − 18,245 = 34,071."
+  ],
+  "answer": "52,316 − 18,245 = 34,071.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "warm-0": {
+  "goal": "We find: 6,000 − 2,500 = .",
+  "steps": [
+   "Write 6,000 over 2,500, ones under ones.",
+   "Ones: 0 − 0 = 0. Tens: 0 − 0 = 0.",
+   "Hundreds: 0 − 5? Exchange 1 thousand for 10 hundreds. 10 − 5 = 5.",
+   "Thousands: 5 − 2 = 3.",
+   "So 6,000 − 2,500 = 3,500."
+  ],
+  "why": "Exchanging keeps the number the same, so each column has enough to take away.",
+  "say": [
+   "Ones under ones.",
+   "Not enough? Exchange.",
+   "Top take away bottom.",
+   "6,000 − 2,500 = 3,500."
+  ],
+  "answer": "6,000 − 2,500 = 3,500."
+ },
+ "wedo-2": {
+  "goal": "We find: 703,450 − 268,125 = .",
+  "steps": [
+   "Write 703,450 over 268,125. Exchange 1 ten: ones 10 − 5 = 5.",
+   "Tens: 4 − 2 = 2. Hundreds: 4 − 1 = 3.",
+   "Thousands: 3 − 8? No ten thousands, so exchange 1 hundred thousand.",
+   "Then 1 ten thousand for 10 thousands. Thousands: 13 − 8 = 5.",
+   "Ten thousands: 9 − 6 = 3. Hundred thousands: 6 − 2 = 4.",
+   "So 703,450 − 268,125 = 435,325."
+  ],
+  "why": "Exchanging keeps the number the same, so each column has enough to take away.",
+  "say": [
+   "0 − 5? Exchange 1 ten.",
+   "No ten thousands? Exchange first.",
+   "Top take away bottom.",
+   "703,450 − 268,125 = 435,325."
+  ],
+  "answer": "703,450 − 268,125 = 435,325."
+ },
+ "youdo-1": {
+  "goal": "We find: 4,214 − 2,539 = .",
+  "steps": [
+   "Write 4,214 over 2,539, ones under ones.",
+   "Ones: 4 − 9? Exchange 1 ten for 10 ones. 14 − 9 = 5.",
+   "Tens: 0 − 3? Exchange 1 hundred for 10 tens. 10 − 3 = 7.",
+   "Hundreds: 1 − 5? Exchange 1 thousand for 10 hundreds. 11 − 5 = 6.",
+   "Thousands: 3 − 2 = 1.",
+   "So 4,214 − 2,539 = 1,675."
+  ],
+  "why": "Exchanging keeps the number the same, so each column has enough to take away.",
+  "say": [
+   "Ones under ones.",
+   "Not enough? Exchange.",
+   "Top take away bottom.",
+   "4,214 − 2,539 = 1,675."
+  ],
+  "answer": "4,214 − 2,539 = 1,675."
+ },
+ "youdo-3": {
+  "goal": "We find: 640,215 − 312,108 = .",
+  "steps": [
+   "Write 640,215 over 312,108, ones under ones.",
+   "Ones: 5 − 8? Exchange 1 ten for 10 ones. 15 − 8 = 7.",
+   "Tens: 0 − 0 = 0. Hundreds: 2 − 1 = 1.",
+   "Thousands: 0 − 2? Exchange 1 ten thousand. 10 − 2 = 8.",
+   "Ten thousands: 3 − 1 = 2. Hundred thousands: 6 − 3 = 3.",
+   "So 640,215 − 312,108 = 328,107."
+  ],
+  "why": "Exchanging keeps the number the same, so each column has enough to take away.",
+  "say": [
+   "Ones under ones.",
+   "Not enough? Exchange.",
+   "Top take away bottom.",
+   "640,215 − 312,108 = 328,107."
+  ],
+  "answer": "640,215 − 312,108 = 328,107."
  }
 }

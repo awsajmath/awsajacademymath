@@ -14,5 +14,22 @@
    "The other part is 6."
   ],
   "answer": "26 = 20 + 6."
+ },
+ "warm-1": {
+  "goal": "We find: 46 × 3 = .",
+  "steps": [
+   "Write 46 with 3 under the ones.",
+   "Ones: 6 × 3 = 18. Write 8, exchange 1 ten.",
+   "Tens: 4 × 3 = 12. 12 + 1 = 13.",
+   "So 46 × 3 = 138."
+  ],
+  "why": "We multiply each place by 3, and 10 of one place make 1 of the next place.",
+  "say": [
+   "Multiply each place by 3.",
+   "Start with the ones.",
+   "10 or more: exchange.",
+   "46 × 3 = 138."
+  ],
+  "answer": "46 × 3 = 138."
  }
 }

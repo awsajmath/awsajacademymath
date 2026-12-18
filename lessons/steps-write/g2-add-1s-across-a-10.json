@@ -91,5 +91,91 @@
    "342."
   ],
   "answer": "300 + 40 + 2 = 342."
+ },
+ "exit-0": {
+  "goal": "We find: 348 + 7 with 2 jumps.",
+  "steps": [
+   "Start at 348. The next ten is 350.",
+   "Jump 1: 348 + 2 = 350.",
+   "7 is 2 and 5, so 5 is left.",
+   "Jump 2: 350 + 5 = 355.",
+   "So 348 + 7 = 355."
+  ],
+  "why": "348 needs 2 to make 350, so we split 7 into 2 and 5.",
+  "say": [
+   "348 needs 2 to make 350.",
+   "7 is 2 and 5.",
+   "350 + 5 = 355."
+  ],
+  "answer": "+2 to 350, +5 to 355. 348 + 7 = 355.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-1": {
+  "goal": "We find: 418 + 7 with 2 jumps.",
+  "steps": [
+   "Start at 418. The next ten is 420.",
+   "Jump 1: 418 + 2 = 420.",
+   "7 is 2 and 5, so 5 is left.",
+   "Jump 2: 420 + 5 = 425.",
+   "So 418 + 7 = 425."
+  ],
+  "why": "418 needs 2 to make 420, so we split 7 into 2 and 5.",
+  "say": [
+   "418 needs 2 to make 420.",
+   "7 is 2 and 5.",
+   "420 + 5 = 425."
+  ],
+  "answer": "+2 to 420, +5 to 425. 418 + 7 = 425."
+ },
+ "wedo-1": {
+  "goal": "We find: 536 + 6 with 2 jumps.",
+  "steps": [
+   "Start at 536. The next ten is 540.",
+   "Jump 1: 536 + 4 = 540.",
+   "6 is 4 and 2, so 2 is left.",
+   "Jump 2: 540 + 2 = 542.",
+   "So 536 + 6 = 542."
+  ],
+  "why": "536 needs 4 to make 540, so we split 6 into 4 and 2.",
+  "say": [
+   "536 needs 4 to make 540.",
+   "6 is 4 and 2.",
+   "540 + 2 = 542."
+  ],
+  "answer": "+4 to 540, +2 to 542. 536 + 6 = 542."
+ },
+ "youdo-2": {
+  "goal": "We find: 73 + 9 with 2 jumps.",
+  "steps": [
+   "Start at 73. The next ten is 80.",
+   "Jump 1: 73 + 7 = 80.",
+   "9 is 7 and 2, so 2 is left.",
+   "Jump 2: 80 + 2 = 82.",
+   "So 73 + 9 = 82."
+  ],
+  "why": "73 needs 7 to make 80, so we split 9 into 7 and 2.",
+  "say": [
+   "73 needs 7 to make 80.",
+   "9 is 7 and 2.",
+   "80 + 2 = 82."
+  ],
+  "answer": "+7 to 80, +2 to 82. 73 + 9 = 82."
+ },
+ "youdo-3": {
+  "goal": "We find: 645 + 7 with 2 jumps.",
+  "steps": [
+   "Start at 645. The next ten is 650.",
+   "Jump 1: 645 + 5 = 650.",
+   "7 is 5 and 2, so 2 is left.",
+   "Jump 2: 650 + 2 = 652.",
+   "So 645 + 7 = 652."
+  ],
+  "why": "645 needs 5 to make 650, so we split 7 into 5 and 2.",
+  "say": [
+   "645 needs 5 to make 650.",
+   "7 is 5 and 2.",
+   "650 + 2 = 652."
+  ],
+  "answer": "+5 to 650, +2 to 652. 645 + 7 = 652."
  }
 }

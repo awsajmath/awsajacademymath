@@ -46,5 +46,23 @@
    "It is obtuse."
   ],
   "answer": "The angle is obtuse."
+ },
+ "warm-3": {
+  "goal": "We find: 500 − 125 = .",
+  "steps": [
+   "Write 500 over 125, ones under ones.",
+   "Ones: 0 is less than 5, and there are no tens.",
+   "Exchange 1 hundred for 10 tens, then 1 ten for 10 ones.",
+   "Now 4 hundreds, 9 tens, 10 ones. Ones: 10 − 5 = 5.",
+   "Tens: 9 − 2 = 7. Hundreds: 4 − 1 = 3.",
+   "So 500 − 125 = 375."
+  ],
+  "why": "A 0 has nothing to give, so we exchange from the next place that has some; the value stays the same.",
+  "say": [
+   "Ones under ones.",
+   "A 0? Exchange from the next place.",
+   "500 − 125 = 375."
+  ],
+  "answer": "500 − 125 = 375."
  }
 }

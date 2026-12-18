@@ -310,5 +310,24 @@
   ],
   "answer": "7:45",
   "note": "The time is only in the card's picture; it is taken from the key and guide."
+ },
+ "warm-3": {
+  "goal": "We find: 435 + 287 = .",
+  "steps": [
+   "Write 435 over 287, ones under ones.",
+   "Ones: 5 + 7 = 12. Exchange 10 ones for 1 ten: 2 ones left.",
+   "Tens: 3 + 8 + the exchanged 1 = 12.",
+   "Exchange 10 tens for 1 hundred: 2 tens left.",
+   "Hundreds: 4 + 2 + the exchanged 1 = 7.",
+   "So 435 + 287 = 722."
+  ],
+  "why": "10 ones make 1 ten, and 10 tens make 1 hundred. The exchanged 1 is added in the next column.",
+  "say": [
+   "Ones under ones.",
+   "Ones: 12. Exchange 10.",
+   "Tens: 12. Exchange 10.",
+   "435 + 287 = 722."
+  ],
+  "answer": "435 + 287 = 722."
  }
 }

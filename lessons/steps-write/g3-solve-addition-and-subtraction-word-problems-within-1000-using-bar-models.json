@@ -229,5 +229,23 @@
    "625 − 390 = 235 cm."
   ],
   "answer": "625 − 390 = 235 cm."
+ },
+ "youdo-4": {
+  "goal": "We find: 837 − 659 = .",
+  "steps": [
+   "Write 837 over 659, ones under ones.",
+   "Ones: 7 is less than 9. Exchange 1 ten: 17 − 9 = 8.",
+   "Tens: 2 is less than 5. Exchange 1 hundred: 12 − 5 = 7.",
+   "Hundreds: 7 − 6 = 1.",
+   "So 837 − 659 = 178."
+  ],
+  "why": "When a top digit is too small, we exchange 1 from the next place for 10. The number keeps its value.",
+  "say": [
+   "Start with the ones.",
+   "Not enough? I exchange.",
+   "Take away in each column.",
+   "837 − 659 = 178."
+  ],
+  "answer": "837 − 659 = 178."
  }
 }

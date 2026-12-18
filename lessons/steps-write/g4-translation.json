@@ -220,5 +220,24 @@
   ],
   "answer": "2 squares left; 3 squares down",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "warm-3": {
+  "goal": "We find: 456 + 378 = .",
+  "steps": [
+   "Write 456 over 378, ones under ones.",
+   "Ones: 6 + 8 = 14. Exchange 10 ones for 1 ten: 4 ones left.",
+   "Tens: 5 + 7 + the exchanged 1 = 13.",
+   "Exchange 10 tens for 1 hundred: 3 tens left.",
+   "Hundreds: 4 + 3 + the exchanged 1 = 8.",
+   "So 456 + 378 = 834."
+  ],
+  "why": "10 ones make 1 ten, and 10 tens make 1 hundred. The exchanged 1 is added in the next column.",
+  "say": [
+   "Ones under ones.",
+   "Ones: 14. Exchange 10.",
+   "Tens: 13. Exchange 10.",
+   "456 + 378 = 834."
+  ],
+  "answer": "456 + 378 = 834."
  }
 }

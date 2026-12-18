@@ -51,5 +51,23 @@
    "12 > 8."
   ],
   "answer": "12 > 8 (12 is greater than 8). Circle >."
+ },
+ "warm-3": {
+  "goal": "We find: 503 − 276 = .",
+  "steps": [
+   "Write 503 over 276, ones under ones.",
+   "Ones: 3 is less than 6. No tens: exchange 1 hundred for 10 tens.",
+   "Then 1 ten for 10 ones: 4 hundreds, 9 tens, 13 ones.",
+   "Ones: 13 − 6 = 7. Tens: 9 − 7 = 2.",
+   "Hundreds: 4 − 2 = 2.",
+   "So 503 − 276 = 227."
+  ],
+  "why": "1 hundred is 10 tens and 1 ten is 10 ones, so the number stays the same.",
+  "say": [
+   "Ones under ones.",
+   "No tens: I exchange 1 hundred.",
+   "503 − 276 = 227."
+  ],
+  "answer": "503 − 276 = 227."
  }
 }

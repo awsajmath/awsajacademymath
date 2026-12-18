@@ -305,5 +305,24 @@
    "4,307 < 4,370."
   ],
   "answer": "4,307 < 4,370: 4,307 is less than 4,370."
+ },
+ "warm-3": {
+  "goal": "We find: 345 + 278 = .",
+  "steps": [
+   "Write 345 over 278, ones under ones.",
+   "Ones: 5 + 8 = 13. Exchange 10 ones for 1 ten: 3 ones left.",
+   "Tens: 4 + 7 + the exchanged 1 = 12.",
+   "Exchange 10 tens for 1 hundred: 2 tens left.",
+   "Hundreds: 3 + 2 + the exchanged 1 = 6.",
+   "So 345 + 278 = 623."
+  ],
+  "why": "10 ones make 1 ten, and 10 tens make 1 hundred. The exchanged 1 is added in the next column.",
+  "say": [
+   "Ones under ones.",
+   "Ones: 13. Exchange 10.",
+   "Tens: 12. Exchange 10.",
+   "345 + 278 = 623."
+  ],
+  "answer": "345 + 278 = 623."
  }
 }

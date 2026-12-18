@@ -316,5 +316,21 @@
    "b is 3."
   ],
   "answer": "b = 3."
+ },
+ "warm-3": {
+  "goal": "We find: 46 + 38 = .",
+  "steps": [
+   "Write 46 over 38, ones under ones.",
+   "Ones: 6 + 8 = 14. Exchange 10 ones for 1 ten: 4 ones left.",
+   "Tens: 4 + 3 + the exchanged 1 = 8.",
+   "So 46 + 38 = 84."
+  ],
+  "why": "10 ones make 1 ten. The exchanged 1 is added in the next column.",
+  "say": [
+   "Ones under ones.",
+   "Ones: 14. Exchange 10.",
+   "46 + 38 = 84."
+  ],
+  "answer": "46 + 38 = 84."
  }
 }

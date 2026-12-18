@@ -14,5 +14,40 @@
   ],
   "answer": "The area is 8 square units.",
   "note": "The squares are only in the card's picture; the counts are taken from the guide and key."
+ },
+ "warm-3": {
+  "goal": "We find: 406 − 158 = .",
+  "steps": [
+   "Write 406 over 158, ones under ones.",
+   "Ones: 6 is less than 8, and there are no tens.",
+   "Exchange 1 hundred for 10 tens, then 1 ten for 10 ones.",
+   "Now 3 hundreds, 9 tens, 16 ones. 16 − 8 = 8.",
+   "Tens: 9 − 5 = 4. Hundreds: 3 − 1 = 2.",
+   "So 406 − 158 = 248."
+  ],
+  "why": "There are no tens, so we exchange from the next place first. The number keeps its value.",
+  "say": [
+   "No tens? Exchange a hundred first.",
+   "Then exchange 1 ten.",
+   "Take away in each column.",
+   "406 − 158 = 248."
+  ],
+  "answer": "406 − 158 = 248."
+ },
+ "warm-1": {
+  "goal": "We find: 34 × 2 = .",
+  "steps": [
+   "Partition 34: 30 + 4.",
+   "30 × 2 = 60. 4 × 2 = 8.",
+   "60 + 8 = 68.",
+   "So 34 × 2 = 68."
+  ],
+  "why": "Multiplying each part by 2 and adding gives the same as multiplying all of 34.",
+  "say": [
+   "Partition 34: 30 + 4.",
+   "Multiply each part by 2.",
+   "Add the parts: 68."
+  ],
+  "answer": "34 × 2 = 68."
  }
 }

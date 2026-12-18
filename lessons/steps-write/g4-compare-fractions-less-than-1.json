@@ -13,5 +13,23 @@
    "2/5 = 8/20."
   ],
   "answer": "2/5 = 8/20"
+ },
+ "warm-1": {
+  "goal": "We find: 800 − 250 = .",
+  "steps": [
+   "Write 800 over 250, ones under ones.",
+   "Ones: 0 − 0 = 0.",
+   "Tens: 0 is less than 5. Exchange 1 hundred: 10 − 5 = 5.",
+   "Hundreds: 7 − 2 = 5.",
+   "So 800 − 250 = 550."
+  ],
+  "why": "When a top digit is too small, we exchange 1 from the next place for 10. The number keeps its value.",
+  "say": [
+   "Start with the ones.",
+   "Not enough? I exchange.",
+   "Take away in each column.",
+   "800 − 250 = 550."
+  ],
+  "answer": "800 − 250 = 550."
  }
 }

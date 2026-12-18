@@ -245,5 +245,21 @@
    "500 mL is left."
   ],
   "answer": "1,000 − 300 = 700; 700 − 200 = 500. 500 mL is left."
+ },
+ "warm-3": {
+  "goal": "We find: 45 + 26 = .",
+  "steps": [
+   "Write 45 over 26, ones under ones.",
+   "Ones: 5 + 6 = 11. Exchange 10 ones for 1 ten: 1 one left.",
+   "Tens: 4 + 2 + the exchanged 1 = 7.",
+   "So 45 + 26 = 71."
+  ],
+  "why": "10 ones make 1 ten. The exchanged 1 is added in the next column.",
+  "say": [
+   "Ones under ones.",
+   "Ones: 11. Exchange 10.",
+   "45 + 26 = 71."
+  ],
+  "answer": "45 + 26 = 71."
  }
 }

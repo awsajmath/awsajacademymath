@@ -15,5 +15,194 @@
    "Add the parts to check."
   ],
   "answer": "34,605 = 30,000 + 4,000 + 600 + 5."
+ },
+ "exit-0": {
+  "goal": "We find: 1,430 × 6 = .",
+  "steps": [
+   "Write 1,430 with 6 under the ones.",
+   "Ones: 0 × 6 = 0. Write 0.",
+   "Tens: 3 × 6 = 18. Write 8, exchange 1 hundred.",
+   "Hundreds: 4 × 6 = 24. 24 + 1 = 25. Write 5, exchange 2.",
+   "Thousands: 1 × 6 = 6. 6 + 2 = 8.",
+   "So 1,430 × 6 = 8,580."
+  ],
+  "why": "We multiply each place by 6, and 10 of one place make 1 of the next place.",
+  "say": [
+   "Multiply each place by 6.",
+   "Start with the ones.",
+   "10 or more: exchange.",
+   "1,430 × 6 = 8,580."
+  ],
+  "answer": "1,430 × 6 = 8,580.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "pre-0": {
+  "goal": "We find: 243 × 3 = .",
+  "steps": [
+   "Write 243 with 3 under the ones.",
+   "Ones: 3 × 3 = 9.",
+   "Tens: 4 × 3 = 12. Write 2, exchange 1 hundred.",
+   "Hundreds: 2 × 3 = 6. 6 + 1 = 7.",
+   "So 243 × 3 = 729."
+  ],
+  "why": "We multiply each place by 3, and 10 of one place make 1 of the next place.",
+  "say": [
+   "Multiply each place by 3.",
+   "Start with the ones.",
+   "10 or more: exchange.",
+   "243 × 3 = 729."
+  ],
+  "answer": "243 × 3 = 729."
+ },
+ "warm-1": {
+  "goal": "We find: 56 × 3 = .",
+  "steps": [
+   "Write 56 with 3 under the ones.",
+   "Ones: 6 × 3 = 18. Write 8, exchange 1 ten.",
+   "Tens: 5 × 3 = 15. 15 + 1 = 16.",
+   "So 56 × 3 = 168."
+  ],
+  "why": "We multiply each place by 3, and 10 of one place make 1 of the next place.",
+  "say": [
+   "Multiply each place by 3.",
+   "Start with the ones.",
+   "10 or more: exchange.",
+   "56 × 3 = 168."
+  ],
+  "answer": "56 × 3 = 168."
+ },
+ "wedo-0": {
+  "goal": "We find: 2,420 × 4 = .",
+  "steps": [
+   "Write 2,420 with 4 under the ones.",
+   "Ones: 0 × 4 = 0. Write 0.",
+   "Tens: 2 × 4 = 8.",
+   "Hundreds: 4 × 4 = 16. Write 6, exchange 1 thousand.",
+   "Thousands: 2 × 4 = 8. 8 + 1 = 9.",
+   "So 2,420 × 4 = 9,680."
+  ],
+  "why": "We multiply each place by 4, and 10 of one place make 1 of the next place.",
+  "say": [
+   "Multiply each place by 4.",
+   "Start with the ones.",
+   "10 or more: exchange.",
+   "2,420 × 4 = 9,680."
+  ],
+  "answer": "2,420 × 4 = 9,680."
+ },
+ "wedo-3": {
+  "goal": "We find: 5,193 × 4 = .",
+  "steps": [
+   "Write 5,193 with 4 under the ones.",
+   "Ones: 3 × 4 = 12. Write 2, exchange 1 ten.",
+   "Tens: 9 × 4 = 36. 36 + 1 = 37. Write 7, exchange 3.",
+   "Hundreds: 1 × 4 = 4. 4 + 3 = 7.",
+   "Thousands: 5 × 4 = 20.",
+   "So 5,193 × 4 = 20,772."
+  ],
+  "why": "We multiply each place by 4, and 10 of one place make 1 of the next place.",
+  "say": [
+   "Multiply each place by 4.",
+   "Start with the ones.",
+   "10 or more: exchange.",
+   "5,193 × 4 = 20,772."
+  ],
+  "answer": "5,193 × 4 = 20,772."
+ },
+ "youdo-0": {
+  "goal": "We find: 3,126 × 3 = .",
+  "steps": [
+   "Write 3,126 with 3 under the ones.",
+   "Ones: 6 × 3 = 18. Write 8, exchange 1 ten.",
+   "Tens: 2 × 3 = 6. 6 + 1 = 7.",
+   "Hundreds: 1 × 3 = 3.",
+   "Thousands: 3 × 3 = 9.",
+   "So 3,126 × 3 = 9,378."
+  ],
+  "why": "We multiply each place by 3, and 10 of one place make 1 of the next place.",
+  "say": [
+   "Multiply each place by 3.",
+   "Start with the ones.",
+   "10 or more: exchange.",
+   "3,126 × 3 = 9,378."
+  ],
+  "answer": "3,126 × 3 = 9,378.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-1": {
+  "goal": "We find: 1,502 × 5 = .",
+  "steps": [
+   "Write 1,502 with 5 under the ones.",
+   "Ones: 2 × 5 = 10. Write 0, exchange 1 ten.",
+   "Tens: 0 × 5 = 0. 0 + 1 = 1.",
+   "Hundreds: 5 × 5 = 25. Write 5, exchange 2 thousands.",
+   "Thousands: 1 × 5 = 5. 5 + 2 = 7.",
+   "So 1,502 × 5 = 7,510."
+  ],
+  "why": "We multiply each place by 5, and 10 of one place make 1 of the next place.",
+  "say": [
+   "Multiply each place by 5.",
+   "Start with the ones.",
+   "10 or more: exchange.",
+   "1,502 × 5 = 7,510."
+  ],
+  "answer": "1,502 × 5 = 7,510.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-3": {
+  "goal": "We find: 872 × 6 = .",
+  "steps": [
+   "Write 872 with 6 under the ones.",
+   "Ones: 2 × 6 = 12. Write 2, exchange 1 ten.",
+   "Tens: 7 × 6 = 42. 42 + 1 = 43. Write 3, exchange 4.",
+   "Hundreds: 8 × 6 = 48. 48 + 4 = 52.",
+   "So 872 × 6 = 5,232."
+  ],
+  "why": "We multiply each place by 6, and 10 of one place make 1 of the next place.",
+  "say": [
+   "Multiply each place by 6.",
+   "Start with the ones.",
+   "10 or more: exchange.",
+   "872 × 6 = 5,232."
+  ],
+  "answer": "872 × 6 = 5,232."
+ },
+ "youdo-4": {
+  "goal": "We find: 4,132 × 6 = .",
+  "steps": [
+   "Write 4,132 with 6 under the ones.",
+   "Ones: 2 × 6 = 12. Write 2, exchange 1 ten.",
+   "Tens: 3 × 6 = 18. 18 + 1 = 19. Write 9, exchange 1.",
+   "Hundreds: 1 × 6 = 6. 6 + 1 = 7.",
+   "Thousands: 4 × 6 = 24.",
+   "So 4,132 × 6 = 24,792."
+  ],
+  "why": "We multiply each place by 6, and 10 of one place make 1 of the next place.",
+  "say": [
+   "Multiply each place by 6.",
+   "Start with the ones.",
+   "10 or more: exchange.",
+   "4,132 × 6 = 24,792."
+  ],
+  "answer": "4,132 × 6 = 24,792."
+ },
+ "youdo-5": {
+  "goal": "We find: how many people come to 4 full matches of 2,214.",
+  "steps": [
+   "The story is 2,214 × 4. Write 4 under the ones.",
+   "Ones: 4 × 4 = 16. Write 6, exchange 1 ten.",
+   "Tens: 1 × 4 = 4. 4 + 1 = 5.",
+   "Hundreds: 2 × 4 = 8.",
+   "Thousands: 2 × 4 = 8.",
+   "So 8,856 people come in all."
+  ],
+  "why": "We multiply each place by 4, and 10 of one place make 1 of the next place.",
+  "say": [
+   "Multiply each place by 4.",
+   "Start with the ones.",
+   "10 or more: exchange.",
+   "2,214 × 4 = 8,856."
+  ],
+  "answer": "2,214 × 4 = 8,856. 8,856 people come in all."
  }
 }

@@ -1,0 +1,20 @@
+{
+ "warm-2": {
+  "goal": "We find: 1,236 × 4 = .",
+  "steps": [
+   "Write 1,236 with 4 under the ones.",
+   "Ones: 6 × 4 = 24. Write 4, exchange 2 tens.",
+   "Tens: 3 × 4 + 2 = 14. Write 4, exchange 1 hundred.",
+   "Hundreds: 2 × 4 + 1 = 9. Write 9.",
+   "Thousands: 1 × 4 = 4. Write 4.",
+   "So 1,236 × 4 = 4,944."
+  ],
+  "why": "We multiply each place, and 10 of one place is exchanged for 1 of the next place.",
+  "say": [
+   "Start with the ones.",
+   "Exchange 10 for 1 of the next.",
+   "1,236 × 4 = 4,944."
+  ],
+  "answer": "1,236 × 4 = 4,944."
+ }
+}

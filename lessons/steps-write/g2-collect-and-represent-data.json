@@ -64,5 +64,22 @@
    "Pear: 5 + 4 = 9."
   ],
   "answer": "Apple 6, Pear 9."
+ },
+ "warm-3": {
+  "goal": "We find: 46 + 27 = .",
+  "steps": [
+   "Write 46 over 27, ones under ones.",
+   "Ones: 6 + 7 = 13. Exchange 10 ones for 1 ten. 3 ones left.",
+   "Tens: 4 + 2 + the exchanged 1 = 7.",
+   "So 46 + 27 = 73."
+  ],
+  "why": "10 in one column make 1 in the next column, so we exchange and add it there.",
+  "say": [
+   "6 + 7 = 13 ones.",
+   "Exchange 10 ones for 1 ten.",
+   "4 + 2 + 1 = 7.",
+   "46 + 27 = 73."
+  ],
+  "answer": "46 + 27 = 73."
  }
 }

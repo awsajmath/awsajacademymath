@@ -133,5 +133,23 @@
    "4 faces, 6 edges, 4 vertices."
   ],
   "answer": "4 faces, 6 edges, 4 vertices."
+ },
+ "warm-3": {
+  "goal": "We find: 456 + 238 = .",
+  "steps": [
+   "Write 456 over 238, ones under ones.",
+   "Ones: 6 + 8 = 14. Exchange 10 ones for 1 ten. 4 ones left.",
+   "Tens: 5 + 3 + the exchanged 1 = 9.",
+   "Hundreds: 4 + 2 = 6.",
+   "So 456 + 238 = 694."
+  ],
+  "why": "10 in one column make 1 in the next column, so we exchange and add it there.",
+  "say": [
+   "Ones: 6 + 8 = 14.",
+   "5 + 3 + 1 = 9.",
+   "4 + 2 = 6.",
+   "456 + 238 = 694."
+  ],
+  "answer": "456 + 238 = 694."
  }
 }

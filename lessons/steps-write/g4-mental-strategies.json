@@ -78,5 +78,23 @@
   ],
   "answer": "The area is 18 squares.",
   "note": "The squares are only in the card's picture; the counts are taken from the guide and key."
+ },
+ "youdo-5": {
+  "goal": "We find: 6,254 − 2,138 = .",
+  "steps": [
+   "Write 6,254 over 2,138, ones under ones.",
+   "Ones: 4 − 8? Exchange 1 ten for 10 ones. 14 − 8 = 6.",
+   "Tens: 4 − 3 = 1. Hundreds: 2 − 1 = 1.",
+   "Thousands: 6 − 2 = 4.",
+   "So 6,254 − 2,138 = 4,116."
+  ],
+  "why": "Exchanging keeps the number the same, so each column has enough to take away.",
+  "say": [
+   "Ones under ones.",
+   "Not enough? Exchange.",
+   "Top take away bottom.",
+   "6,254 − 2,138 = 4,116."
+  ],
+  "answer": "6,254 − 2,138 = 4,116."
  }
 }

@@ -424,5 +424,23 @@
    "700 + 50 = 750 g."
   ],
   "answer": "350 g + 400 g = 750 g."
+ },
+ "warm-3": {
+  "goal": "We find: 425 + 138 = .",
+  "steps": [
+   "Write 425 over 138, ones under ones.",
+   "Ones: 5 + 8 = 13. Exchange 10 ones for 1 ten. 3 ones left.",
+   "Tens: 2 + 3 + the exchanged 1 = 6.",
+   "Hundreds: 4 + 1 = 5.",
+   "So 425 + 138 = 563."
+  ],
+  "why": "10 in one column make 1 in the next column, so we exchange and add it there.",
+  "say": [
+   "Ones: 5 + 8 = 13.",
+   "2 + 3 + 1 = 6.",
+   "4 + 1 = 5.",
+   "425 + 138 = 563."
+  ],
+  "answer": "425 + 138 = 563."
  }
 }

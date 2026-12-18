@@ -67,5 +67,23 @@
   ],
   "answer": "The pencil is 2 3/4 inches long.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "warm-2": {
+  "goal": "We find: 805 − 368 = .",
+  "steps": [
+   "Write 805 over 368, ones under ones.",
+   "Ones: 5 is less than 8. No tens: exchange 1 hundred for 10 tens.",
+   "Then 1 ten for 10 ones: 7 hundreds, 9 tens, 15 ones.",
+   "Ones: 15 − 8 = 7. Tens: 9 − 6 = 3.",
+   "Hundreds: 7 − 3 = 4.",
+   "So 805 − 368 = 437."
+  ],
+  "why": "1 hundred is 10 tens and 1 ten is 10 ones, so the number stays the same.",
+  "say": [
+   "Ones under ones.",
+   "No tens: I exchange 1 hundred.",
+   "805 − 368 = 437."
+  ],
+  "answer": "805 − 368 = 437."
  }
 }

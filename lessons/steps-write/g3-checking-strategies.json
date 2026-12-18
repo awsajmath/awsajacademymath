@@ -1,0 +1,20 @@
+{
+ "warm-2": {
+  "goal": "We find: 534 − 245 = .",
+  "steps": [
+   "Write 534 over 245, ones under ones.",
+   "Ones: 4 is less than 5. Exchange 1 ten: 14 − 5 = 9.",
+   "Tens: 2 is less than 4. Exchange 1 hundred: 12 − 4 = 8.",
+   "Hundreds: 4 − 2 = 2.",
+   "So 534 − 245 = 289."
+  ],
+  "why": "When a top digit is too small, we exchange 1 from the next place for 10. The number keeps its value.",
+  "say": [
+   "Start with the ones.",
+   "Not enough? I exchange.",
+   "Take away in each column.",
+   "534 − 245 = 289."
+  ],
+  "answer": "534 − 245 = 289."
+ }
+}

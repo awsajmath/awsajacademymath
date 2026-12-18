@@ -44,5 +44,22 @@
    "5 + 5 = 10."
   ],
   "answer": "5 + 5 = 10."
+ },
+ "warm-3": {
+  "goal": "We find: 47 + 38 = .",
+  "steps": [
+   "Write 47 over 38, ones under ones.",
+   "Ones: 7 + 8 = 15. Exchange 10 ones for 1 ten. 5 ones left.",
+   "Tens: 4 + 3 + the exchanged 1 = 8.",
+   "So 47 + 38 = 85."
+  ],
+  "why": "10 ones make 1 ten, so we exchange them and add the ten to the tens.",
+  "say": [
+   "Add the ones first.",
+   "7 + 8 = 15.",
+   "Exchange 10 ones for 1 ten.",
+   "47 + 38 = 85."
+  ],
+  "answer": "47 + 38 = 85."
  }
 }

@@ -79,5 +79,69 @@
    "7 + 3 = 10."
   ],
   "answer": "7 + 3 = 10."
+ },
+ "ido-1": {
+  "goal": "We find: 16 + 24 + 35 + 12 = .",
+  "steps": [
+   "Ones: 6 and 4 make 10.",
+   "10 + 5 + 2 = 17 ones.",
+   "Tens: 10 + 20 + 30 + 10 = 70.",
+   "So 70 + 17 = 87."
+  ],
+  "why": "17 ones is 1 ten and 7 ones, so the ones give a new ten.",
+  "say": [
+   "6 and 4 make 10.",
+   "Ones: 17. Tens: 70.",
+   "70 + 17 = 87."
+  ],
+  "answer": "Tens: 70. Ones: 17. 70 + 17 = 87."
+ },
+ "wedo-1": {
+  "goal": "We find: 14 + 26 + 33 = .",
+  "steps": [
+   "Ones: 4 + 6 = 10.",
+   "10 + 3 = 13 ones.",
+   "Tens: 10 + 20 + 30 = 60.",
+   "So 60 + 13 = 73."
+  ],
+  "why": "13 ones is 1 ten and 3 ones, so the new ten joins the tens.",
+  "say": [
+   "4 and 6 make 10.",
+   "Ones: 13. Tens: 60.",
+   "60 + 13 = 73."
+  ],
+  "answer": "Tens: 60. Ones: 13. 60 + 13 = 73."
+ },
+ "wedo-2": {
+  "goal": "We find: 25 + 13 + 32 + 18 = .",
+  "steps": [
+   "Write the 4 numbers in the chart, ones under ones.",
+   "Ones: 8 + 2 = 10. 10 + 5 + 3 = 18.",
+   "Tens: 2 + 1 + 3 + 1 = 7 tens = 70.",
+   "So 70 + 18 = 88."
+  ],
+  "why": "18 ones is 1 ten and 8 ones, so the new ten joins the tens.",
+  "say": [
+   "8 and 2 make 10.",
+   "Ones: 18. Tens: 70.",
+   "70 + 18 = 88."
+  ],
+  "answer": "Ones: 18. Tens: 70. 70 + 18 = 88."
+ },
+ "youdo-3": {
+  "goal": "We find: 17 + 13 + 25 = .",
+  "steps": [
+   "Ones: 7 + 3 = 10.",
+   "10 + 5 = 15 ones.",
+   "Tens: 10 + 10 + 20 = 40.",
+   "So 40 + 15 = 55."
+  ],
+  "why": "15 ones is 1 ten and 5 ones, so the new ten joins the tens.",
+  "say": [
+   "7 and 3 make 10.",
+   "Ones: 15. Tens: 40.",
+   "40 + 15 = 55."
+  ],
+  "answer": "Tens: 40. Ones: 15. 40 + 15 = 55."
  }
 }

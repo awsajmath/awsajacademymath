@@ -51,5 +51,41 @@
    "12 has 6 factors."
   ],
   "answer": "The factors of 12 are 1, 2, 3, 4, 6 and 12."
+ },
+ "youdo-2": {
+  "goal": "We find: the dinners in 5 days.",
+  "steps": [
+   "The story is 134 × 5.",
+   "Write 134 with 5 under the ones.",
+   "Ones: 4 × 5 = 20. Write 0, exchange 2 tens.",
+   "Tens: 3 × 5 = 15. Add 2: 17. Write 7, exchange 1 hundred.",
+   "Hundreds: 1 × 5 = 5. Add 1: 6.",
+   "So 134 × 5 = 670 dinners."
+  ],
+  "why": "Each place is multiplied by 5, and 10 of one place make 1 of the next.",
+  "say": [
+   "Start with the ones.",
+   "10 or more: exchange.",
+   "Add the exchanged digit."
+  ],
+  "answer": "134 × 5 = 670 dinners."
+ },
+ "warm-2": {
+  "goal": "We find: 470 + 299 = .",
+  "steps": [
+   "Write 470 over 299, ones under ones.",
+   "Ones: 0 + 9 = 9.",
+   "Tens: 7 + 9 = 16. Exchange 10 tens for 1 hundred. 6 tens left.",
+   "Hundreds: 4 + 2 + the exchanged 1 = 7.",
+   "So 470 + 299 = 769."
+  ],
+  "why": "10 tens make 1 hundred, so we exchange them and add the hundred to the hundreds.",
+  "say": [
+   "Add the ones, then the tens.",
+   "16 tens: exchange 10 tens.",
+   "10 tens make 1 hundred.",
+   "470 + 299 = 769."
+  ],
+  "answer": "470 + 299 = 769."
  }
 }

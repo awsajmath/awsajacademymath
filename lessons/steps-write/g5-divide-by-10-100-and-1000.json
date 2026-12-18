@@ -291,5 +291,24 @@
    "50.9 and 0.207."
   ],
   "answer": "1,000. 50.9. 0.207."
+ },
+ "warm-2": {
+  "goal": "We find: 1,000 − 368 = .",
+  "steps": [
+   "Write 1,000 over 368. Ones: 0 is less than 8.",
+   "There are no tens or hundreds. Exchange 1 thousand for 10 hundreds.",
+   "Exchange 1 hundred for 10 tens, then 1 ten for 10 ones.",
+   "Now 9 hundreds, 9 tens, 10 ones. 10 − 8 = 2.",
+   "Tens: 9 − 6 = 3. Hundreds: 9 − 3 = 6.",
+   "So 1,000 − 368 = 632."
+  ],
+  "why": "There are no tens or hundreds, so we exchange 1 thousand first. The number keeps its value.",
+  "say": [
+   "No tens or hundreds? Exchange first.",
+   "Then exchange 1 ten.",
+   "Take away in each column.",
+   "1,000 − 368 = 632."
+  ],
+  "answer": "1,000 − 368 = 632."
  }
 }

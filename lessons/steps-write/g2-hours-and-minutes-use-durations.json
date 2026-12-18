@@ -332,5 +332,21 @@
    "45 − 15 = 30."
   ],
   "answer": "45 − 15 = 30."
+ },
+ "warm-2": {
+  "goal": "We find: 56 + 37 = .",
+  "steps": [
+   "Write 56 over 37, ones under ones.",
+   "Ones: 6 + 7 = 13. Exchange 10 ones for 1 ten: 3 ones left.",
+   "Tens: 5 + 3 + the exchanged 1 = 9.",
+   "So 56 + 37 = 93."
+  ],
+  "why": "10 ones make 1 ten. The exchanged 1 is added in the next column.",
+  "say": [
+   "Ones under ones.",
+   "Ones: 13. Exchange 10.",
+   "56 + 37 = 93."
+  ],
+  "answer": "56 + 37 = 93."
  }
 }

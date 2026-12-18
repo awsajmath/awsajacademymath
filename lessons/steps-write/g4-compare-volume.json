@@ -288,5 +288,24 @@
    "Say the square units."
   ],
   "answer": "The area is 24 cm²."
+ },
+ "warm-2": {
+  "goal": "We find: 438 + 275 = .",
+  "steps": [
+   "Write 438 over 275, ones under ones.",
+   "Ones: 8 + 5 = 13. Exchange 10 ones for 1 ten: 3 ones left.",
+   "Tens: 3 + 7 + the exchanged 1 = 11.",
+   "Exchange 10 tens for 1 hundred: 1 ten left.",
+   "Hundreds: 4 + 2 + the exchanged 1 = 7.",
+   "So 438 + 275 = 713."
+  ],
+  "why": "10 ones make 1 ten, and 10 tens make 1 hundred. The exchanged 1 is added in the next column.",
+  "say": [
+   "Ones under ones.",
+   "Ones: 13. Exchange 10.",
+   "Tens: 11. Exchange 10.",
+   "438 + 275 = 713."
+  ],
+  "answer": "438 + 275 = 713."
  }
 }

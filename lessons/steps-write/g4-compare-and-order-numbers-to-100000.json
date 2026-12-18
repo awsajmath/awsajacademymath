@@ -366,5 +366,23 @@
    "It is worth 5,000."
   ],
   "answer": "The 5 in 45,302 is worth 5,000."
+ },
+ "warm-2": {
+  "goal": "We find: 700 − 250 = .",
+  "steps": [
+   "Write 700 over 250, ones under ones.",
+   "Ones: 0 − 0 = 0.",
+   "Tens: 0 is less than 5. Exchange 1 hundred: 10 − 5 = 5.",
+   "Hundreds: 6 − 2 = 4.",
+   "So 700 − 250 = 450."
+  ],
+  "why": "When a top digit is too small, we exchange 1 from the next place for 10. The number keeps its value.",
+  "say": [
+   "Start with the ones.",
+   "Not enough? I exchange.",
+   "Take away in each column.",
+   "700 − 250 = 450."
+  ],
+  "answer": "700 − 250 = 450."
  }
 }

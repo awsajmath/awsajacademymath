@@ -383,5 +383,21 @@
    "A right angle is 90°."
   ],
   "answer": "A right angle is 90 degrees."
+ },
+ "warm-0": {
+  "goal": "We find: 36 × 4 = .",
+  "steps": [
+   "Write 36 with 4 under the ones.",
+   "Ones: 6 × 4 = 24. Write 4, exchange 2 tens.",
+   "Tens: 3 × 4 + 2 = 14. Write 14.",
+   "So 36 × 4 = 144."
+  ],
+  "why": "We multiply each place, and 10 of one place is exchanged for 1 of the next place.",
+  "say": [
+   "Start with the ones.",
+   "Exchange 10 for 1 of the next.",
+   "36 × 4 = 144."
+  ],
+  "answer": "36 × 4 = 144."
  }
 }

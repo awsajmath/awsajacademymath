@@ -46,5 +46,22 @@
    "The answer is 350 dh."
   ],
   "answer": "350 dh"
+ },
+ "warm-3": {
+  "goal": "We find: 356 + 128 = .",
+  "steps": [
+   "Write 356 over 128, ones under ones.",
+   "Ones: 6 + 8 = 14. Exchange 10 ones for 1 ten: 4 ones left.",
+   "Tens: 5 + 2 + the exchanged 1 = 8.",
+   "Hundreds: 3 + 1 = 4.",
+   "So 356 + 128 = 484."
+  ],
+  "why": "10 ones make 1 ten. The exchanged 1 is added in the next column.",
+  "say": [
+   "Ones under ones.",
+   "Ones: 14. Exchange 10.",
+   "356 + 128 = 484."
+  ],
+  "answer": "356 + 128 = 484."
  }
 }

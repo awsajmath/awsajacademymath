@@ -205,5 +205,58 @@
    "600 mL is left."
   ],
   "answer": "1 L = 1,000 mL. 1,000 mL − 400 mL = 600 mL. 600 mL is left."
+ },
+ "wedo-3": {
+  "goal": "We find: the total minutes of practice in 4 days.",
+  "steps": [
+   "The story is 45 × 4.",
+   "Write 45 with 4 under the ones.",
+   "Ones: 5 × 4 = 20. Write 0, exchange 2 tens.",
+   "Tens: 4 × 4 = 16. Add 2: 18.",
+   "60 × 3 = 180, so 180 minutes is 3 hours.",
+   "So 45 × 4 = 180 minutes, which is 3 hours."
+  ],
+  "why": "Each place is multiplied by 4, and 10 of one place make 1 of the next.",
+  "say": [
+   "Start with the ones.",
+   "10 or more: exchange.",
+   "Add the exchanged digit."
+  ],
+  "answer": "45 × 4 = 180 minutes (3 hours)."
+ },
+ "warm-2": {
+  "goal": "We find: 500 − 365 = .",
+  "steps": [
+   "Write 500 over 365, ones under ones.",
+   "Ones: 0 is less than 5. No tens: exchange 1 hundred for 10 tens.",
+   "Then 1 ten for 10 ones: 4 hundreds, 9 tens, 10 ones.",
+   "Ones: 10 − 5 = 5. Tens: 9 − 6 = 3.",
+   "Hundreds: 4 − 3 = 1.",
+   "So 500 − 365 = 135."
+  ],
+  "why": "1 hundred is 10 tens and 1 ten is 10 ones, so the number stays the same.",
+  "say": [
+   "Ones under ones.",
+   "No tens: I exchange 1 hundred.",
+   "500 − 365 = 135."
+  ],
+  "answer": "500 − 365 = 135."
+ },
+ "pre-2": {
+  "goal": "We find: 350 + 475 = .",
+  "steps": [
+   "Write 350 over 475, ones under ones.",
+   "Ones: 0 + 5 = 5.",
+   "Tens: 5 + 7 = 12. Exchange 10 tens for 1 hundred: 2 tens left.",
+   "Hundreds: 3 + 4 + the exchanged 1 = 8.",
+   "So 350 + 475 = 825."
+  ],
+  "why": "10 tens make 1 hundred. The exchanged 1 is added in the next column.",
+  "say": [
+   "Ones under ones.",
+   "Tens: 12. Exchange 10.",
+   "350 + 475 = 825."
+  ],
+  "answer": "350 + 475 = 825."
  }
 }

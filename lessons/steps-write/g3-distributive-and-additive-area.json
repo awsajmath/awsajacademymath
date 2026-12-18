@@ -223,5 +223,39 @@
   ],
   "answer": "7:15 (quarter past 7)",
   "note": "The time is only in the card's picture; it is taken from the key and guide."
+ },
+ "pre-2": {
+  "goal": "We find: 24 + 18 = .",
+  "steps": [
+   "Write 24 over 18, ones under ones.",
+   "Ones: 4 + 8 = 12. Exchange 10 ones for 1 ten. 2 ones left.",
+   "Tens: 2 + 1 + the exchanged 1 = 4.",
+   "So 24 + 18 = 42."
+  ],
+  "why": "10 ones make 1 ten, so we exchange them and add the ten to the tens.",
+  "say": [
+   "Add the ones first.",
+   "4 + 8 = 12.",
+   "Exchange 10 ones for 1 ten.",
+   "24 + 18 = 42."
+  ],
+  "answer": "24 + 18 = 42."
+ },
+ "warm-0": {
+  "goal": "We find: 56 + 27 = .",
+  "steps": [
+   "Write 56 over 27, ones under ones.",
+   "Ones: 6 + 7 = 13. Exchange 10 ones for 1 ten. 3 ones left.",
+   "Tens: 5 + 2 + the exchanged 1 = 8.",
+   "So 56 + 27 = 83."
+  ],
+  "why": "10 ones make 1 ten, so we exchange them and add the ten to the tens.",
+  "say": [
+   "Add the ones first.",
+   "6 + 7 = 13.",
+   "Exchange 10 ones for 1 ten.",
+   "56 + 27 = 83."
+  ],
+  "answer": "56 + 27 = 83."
  }
 }

@@ -79,5 +79,114 @@
    "They have 638 stickers."
   ],
   "answer": "248 + 390 = 638 stickers altogether."
+ },
+ "exit-0": {
+  "goal": "We find: 284 + 135 = .",
+  "steps": [
+   "Write 284 and 135 in a place value chart. Line up the ones.",
+   "Ones: 4 + 5 = 9.",
+   "Tens: 8 + 3 = 11. Exchange 10 tens for 1 hundred. 1 ten left.",
+   "Hundreds: 2 + 1 + the exchanged 1 = 4.",
+   "So 284 + 135 = 419."
+  ],
+  "why": "10 tens make 1 hundred, so we exchange them and add the hundred to the hundreds.",
+  "say": [
+   "Add the ones, then the tens.",
+   "11 tens: exchange 10 tens.",
+   "10 tens make 1 hundred.",
+   "284 + 135 = 419."
+  ],
+  "answer": "284 + 135 = 419.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: 243 + 172 = .",
+  "steps": [
+   "Write 243 and 172 in a place value chart. Line up the ones.",
+   "Ones: 3 + 2 = 5.",
+   "Tens: 4 + 7 = 11. Exchange 10 tens for 1 hundred. 1 ten left.",
+   "Hundreds: 2 + 1 + the exchanged 1 = 4.",
+   "So 243 + 172 = 415."
+  ],
+  "why": "10 tens make 1 hundred, so we exchange them and add the hundred to the hundreds.",
+  "say": [
+   "Add the ones, then the tens.",
+   "11 tens: exchange 10 tens.",
+   "10 tens make 1 hundred.",
+   "243 + 172 = 415."
+  ],
+  "answer": "243 + 172 = 415."
+ },
+ "pre-2": {
+  "goal": "We find: 156 + 128 = .",
+  "steps": [
+   "Write 156 over 128, ones under ones.",
+   "Ones: 6 + 8 = 14. Exchange 10 ones for 1 ten. 4 ones left.",
+   "Tens: 5 + 2 + the exchanged 1 = 8.",
+   "Hundreds: 1 + 1 = 2.",
+   "So 156 + 128 = 284."
+  ],
+  "why": "10 ones make 1 ten, so we exchange them and add the ten to the tens.",
+  "say": [
+   "Add the ones first.",
+   "6 + 8 = 14.",
+   "Exchange 10 ones for 1 ten.",
+   "156 + 128 = 284."
+  ],
+  "answer": "156 + 128 = 284."
+ },
+ "wedo-0": {
+  "goal": "We find: 254 + 162 = .",
+  "steps": [
+   "Write 254 and 162 in a place value chart. Line up the ones.",
+   "Ones: 4 + 2 = 6.",
+   "Tens: 5 + 6 = 11. Exchange 10 tens for 1 hundred. 1 ten left.",
+   "Hundreds: 2 + 1 + the exchanged 1 = 4.",
+   "So 254 + 162 = 416."
+  ],
+  "why": "10 tens make 1 hundred, so we exchange them and add the hundred to the hundreds.",
+  "say": [
+   "Add the ones, then the tens.",
+   "11 tens: exchange 10 tens.",
+   "10 tens make 1 hundred.",
+   "254 + 162 = 416."
+  ],
+  "answer": "254 + 162 = 416."
+ },
+ "youdo-1": {
+  "goal": "We find: 187 + 471 = .",
+  "steps": [
+   "Write 187 and 471 in a place value chart. Line up the ones.",
+   "Ones: 7 + 1 = 8.",
+   "Tens: 8 + 7 = 15. Exchange 10 tens for 1 hundred. 5 tens left.",
+   "Hundreds: 1 + 4 + the exchanged 1 = 6.",
+   "So 187 + 471 = 658."
+  ],
+  "why": "10 tens make 1 hundred, so we exchange them and add the hundred to the hundreds.",
+  "say": [
+   "Add the ones, then the tens.",
+   "15 tens: exchange 10 tens.",
+   "10 tens make 1 hundred.",
+   "187 + 471 = 658."
+  ],
+  "answer": "187 + 471 = 658."
+ },
+ "youdo-2": {
+  "goal": "We find: 392 + 144 = .",
+  "steps": [
+   "Write 392 and 144 in a place value chart. Line up the ones.",
+   "Ones: 2 + 4 = 6.",
+   "Tens: 9 + 4 = 13. Exchange 10 tens for 1 hundred. 3 tens left.",
+   "Hundreds: 3 + 1 + the exchanged 1 = 5.",
+   "So 392 + 144 = 536."
+  ],
+  "why": "10 tens make 1 hundred, so we exchange them and add the hundred to the hundreds.",
+  "say": [
+   "Add the ones, then the tens.",
+   "13 tens: exchange 10 tens.",
+   "10 tens make 1 hundred.",
+   "392 + 144 = 536."
+  ],
+  "answer": "392 + 144 = 536."
  }
 }

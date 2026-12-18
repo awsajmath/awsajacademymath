@@ -1,0 +1,19 @@
+{
+ "warm-2": {
+  "goal": "We find: 48 + 27 = .",
+  "steps": [
+   "Write 48 over 27, ones under ones.",
+   "Ones: 8 + 7 = 15. Exchange 10 ones for 1 ten. 5 ones left.",
+   "Tens: 4 + 2 + the exchanged 1 = 7.",
+   "So 48 + 27 = 75."
+  ],
+  "why": "10 in one column make 1 in the next column, so we exchange and add it there.",
+  "say": [
+   "8 + 7 = 15 ones.",
+   "Exchange 10 ones for 1 ten.",
+   "4 + 2 + 1 = 7.",
+   "48 + 27 = 75."
+  ],
+  "answer": "48 + 27 = 75."
+ }
+}

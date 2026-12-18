@@ -28,5 +28,23 @@
    "346 = 300 + 40 + 6."
   ],
   "answer": "346 = 300 + 40 + 6."
+ },
+ "warm-3": {
+  "goal": "We find: 605 − 287 = .",
+  "steps": [
+   "Write 605 over 287, ones under ones.",
+   "Ones: 5 is less than 7, and there are no tens.",
+   "Exchange 1 hundred for 10 tens, then 1 ten for 10 ones.",
+   "Now 5 hundreds, 9 tens, 15 ones. Ones: 15 − 7 = 8.",
+   "Tens: 9 − 8 = 1. Hundreds: 5 − 2 = 3.",
+   "So 605 − 287 = 318."
+  ],
+  "why": "A 0 has nothing to give, so we exchange from the next place that has some; the value stays the same.",
+  "say": [
+   "Ones under ones.",
+   "A 0? Exchange from the next place.",
+   "605 − 287 = 318."
+  ],
+  "answer": "605 − 287 = 318."
  }
 }

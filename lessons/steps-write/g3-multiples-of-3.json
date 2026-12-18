@@ -84,5 +84,37 @@
    "485 − 142 = 343."
   ],
   "answer": "485 − 142 = 343."
+ },
+ "youdo-4": {
+  "goal": "We find: 15 × 3 = .",
+  "steps": [
+   "Partition 15: 10 + 5.",
+   "10 × 3 = 30. 5 × 3 = 15.",
+   "30 + 15 = 45.",
+   "So 15 × 3 = 45."
+  ],
+  "why": "Multiplying each part by 3 and adding gives the same as multiplying all of 15.",
+  "say": [
+   "Partition 15: 10 + 5.",
+   "Multiply each part by 3.",
+   "Add the parts: 45."
+  ],
+  "answer": "10 × 3 = 30. 5 × 3 = 15. 30 + 15 = 45. So 15 × 3 = 45."
+ },
+ "warm-0": {
+  "goal": "We find: 62 + 29 = .",
+  "steps": [
+   "Write 62 over 29, ones under ones.",
+   "Ones: 2 + 9 = 11. Exchange 10 ones for 1 ten: 1 one left.",
+   "Tens: 6 + 2 + the exchanged 1 = 9.",
+   "So 62 + 29 = 91."
+  ],
+  "why": "10 ones make 1 ten. The exchanged 1 is added in the next column.",
+  "say": [
+   "Ones under ones.",
+   "Ones: 11. Exchange 10.",
+   "62 + 29 = 91."
+  ],
+  "answer": "62 + 29 = 91."
  }
 }

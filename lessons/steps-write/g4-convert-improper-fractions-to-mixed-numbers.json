@@ -14,5 +14,23 @@
    "51 is not prime."
   ],
   "answer": "No, 51 is not prime. 3 × 17 = 51."
+ },
+ "warm-3": {
+  "goal": "We find: 567 − 289 = .",
+  "steps": [
+   "Write 567 over 289, ones under ones.",
+   "Ones: 7 is less than 9. Exchange 1 ten: 17 − 9 = 8.",
+   "Tens: 5 is less than 8. Exchange 1 hundred: 15 − 8 = 7.",
+   "Hundreds: 4 − 2 = 2.",
+   "So 567 − 289 = 278."
+  ],
+  "why": "When a top digit is too small, we exchange 1 from the next place for 10. The number keeps its value.",
+  "say": [
+   "Start with the ones.",
+   "Not enough? I exchange.",
+   "Take away in each column.",
+   "567 − 289 = 278."
+  ],
+  "answer": "567 − 289 = 278."
  }
 }

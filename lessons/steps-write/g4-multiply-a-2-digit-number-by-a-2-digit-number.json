@@ -14,5 +14,39 @@
    "It is 35 minutes."
   ],
   "answer": "From 3:40 to 4:15 is 35 minutes."
+ },
+ "pre-2": {
+  "goal": "We find: 84 + 560 = .",
+  "steps": [
+   "Write 84 over 560, ones under ones.",
+   "Ones: 4 + 0 = 4.",
+   "Tens: 8 + 6 = 14. Exchange 10 tens for 1 hundred. 4 tens left.",
+   "Hundreds: 5 + the exchanged 1 = 6.",
+   "So 84 + 560 = 644."
+  ],
+  "why": "10 tens make 1 hundred, so we exchange them and add the hundred to the hundreds.",
+  "say": [
+   "Add the ones, then the tens.",
+   "14 tens: exchange 10 tens.",
+   "10 tens make 1 hundred.",
+   "84 + 560 = 644."
+  ],
+  "answer": "84 + 560 = 644."
+ },
+ "pre-1": {
+  "goal": "We find: 47 × 3 = .",
+  "steps": [
+   "Write 47 with 3 under the ones.",
+   "Ones: 7 × 3 = 21. Write 1, exchange 2 tens.",
+   "Tens: 4 × 3 + 2 = 14. Write 14.",
+   "So 47 × 3 = 141."
+  ],
+  "why": "We multiply each place, and 10 of one place is exchanged for 1 of the next place.",
+  "say": [
+   "Start with the ones.",
+   "Exchange 10 for 1 of the next.",
+   "47 × 3 = 141."
+  ],
+  "answer": "47 × 3 = 141."
  }
 }

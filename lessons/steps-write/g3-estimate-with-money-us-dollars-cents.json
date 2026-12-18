@@ -188,5 +188,23 @@
    "It rounds to 150 dh."
   ],
   "answer": "146 dh is about 150 dh."
+ },
+ "warm-3": {
+  "goal": "We find: 1,000 − 350 = .",
+  "steps": [
+   "Write 1,000 over 350, ones under ones.",
+   "Ones: 0 − 0 = 0.",
+   "Tens: 0 is less than 5. No hundreds: exchange 1 thousand for 10 hundreds.",
+   "Then 1 hundred for 10 tens: 9 hundreds, 10 tens.",
+   "Tens: 10 − 5 = 5. Hundreds: 9 − 3 = 6.",
+   "So 1,000 − 350 = 650."
+  ],
+  "why": "1 thousand is 10 hundreds and 1 hundred is 10 tens, so the number stays the same.",
+  "say": [
+   "Ones under ones.",
+   "No hundreds: I exchange 1 thousand.",
+   "1,000 − 350 = 650."
+  ],
+  "answer": "1,000 − 350 = 650."
  }
 }

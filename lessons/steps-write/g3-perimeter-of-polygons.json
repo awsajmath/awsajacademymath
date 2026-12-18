@@ -109,5 +109,24 @@
    "The perimeter is 150 cm."
   ],
   "answer": "The perimeter is 150 cm."
+ },
+ "warm-3": {
+  "goal": "We find: 356 + 248 = .",
+  "steps": [
+   "Write 356 over 248, ones under ones.",
+   "Ones: 6 + 8 = 14. Exchange 10 ones for 1 ten. 4 ones left.",
+   "Tens: 5 + 4 + the exchanged 1 = 10.",
+   "Exchange 10 tens for 1 hundred. 0 tens left.",
+   "Hundreds: 3 + 2 + the exchanged 1 = 6.",
+   "So 356 + 248 = 604."
+  ],
+  "why": "10 ones make 1 ten and 10 tens make 1 hundred, so we exchange twice.",
+  "say": [
+   "Ones, then tens, then hundreds.",
+   "Exchange 10 ones for 1 ten.",
+   "Exchange 10 tens for 1 hundred.",
+   "356 + 248 = 604."
+  ],
+  "answer": "356 + 248 = 604."
  }
 }

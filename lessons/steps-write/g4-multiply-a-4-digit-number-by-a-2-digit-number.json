@@ -1,0 +1,36 @@
+{
+ "pre-0": {
+  "goal": "We find: 2,313 × 2 = .",
+  "steps": [
+   "Write 2,313 with 2 under the ones.",
+   "Ones: 3 × 2 = 6. Write 6.",
+   "Tens: 1 × 2 = 2. Write 2.",
+   "Hundreds: 3 × 2 = 6. Write 6.",
+   "Thousands: 2 × 2 = 4. Write 4.",
+   "So 2,313 × 2 = 4,626."
+  ],
+  "why": "We multiply each place by 2; no place gets to 10, so there is no exchange.",
+  "say": [
+   "Start with the ones.",
+   "Double each digit.",
+   "2,313 × 2 = 4,626."
+  ],
+  "answer": "2,313 × 2 = 4,626."
+ },
+ "warm-1": {
+  "goal": "We find: 37 × 4 = .",
+  "steps": [
+   "Write 37 with 4 under the ones.",
+   "Ones: 7 × 4 = 28. Write 8, exchange 2 tens.",
+   "Tens: 3 × 4 + 2 = 14. Write 14.",
+   "So 37 × 4 = 148."
+  ],
+  "why": "We multiply each place, and 10 of one place is exchanged for 1 of the next place.",
+  "say": [
+   "Start with the ones.",
+   "Exchange 10 for 1 of the next.",
+   "37 × 4 = 148."
+  ],
+  "answer": "37 × 4 = 148."
+ }
+}

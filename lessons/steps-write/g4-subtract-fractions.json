@@ -220,5 +220,23 @@
    "The denominator stays 10."
   ],
   "answer": "4/10"
+ },
+ "warm-3": {
+  "goal": "We find: 506 − 245 = .",
+  "steps": [
+   "Write 506 over 245, ones under ones.",
+   "Ones: 6 − 5 = 1.",
+   "Tens: 0 − 4? Exchange 1 hundred for 10 tens. 10 − 4 = 6.",
+   "Hundreds: 4 − 2 = 2.",
+   "So 506 − 245 = 261."
+  ],
+  "why": "Exchanging keeps the number the same, so each column has enough to take away.",
+  "say": [
+   "Ones under ones.",
+   "Not enough? Exchange.",
+   "Top take away bottom.",
+   "506 − 245 = 261."
+  ],
+  "answer": "506 − 245 = 261."
  }
 }

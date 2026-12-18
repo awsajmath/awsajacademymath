@@ -214,5 +214,22 @@
    "Say the square units."
   ],
   "answer": "The area is 72 square feet."
+ },
+ "warm-3": {
+  "goal": "We find: 36 × 4 = .",
+  "steps": [
+   "Write 36 with 4 under the ones.",
+   "Ones: 6 × 4 = 24. Write 4, exchange 2 tens.",
+   "Tens: 3 × 4 = 12. 12 + 2 = 14.",
+   "So 36 × 4 = 144."
+  ],
+  "why": "We multiply each place by 4, and 10 of one place make 1 of the next place.",
+  "say": [
+   "Multiply each place by 4.",
+   "Start with the ones.",
+   "10 or more: exchange.",
+   "36 × 4 = 144."
+  ],
+  "answer": "36 × 4 = 144."
  }
 }

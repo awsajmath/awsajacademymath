@@ -287,5 +287,23 @@
    "1 third = 2 sixths."
   ],
   "answer": "1/3 = 2/6"
+ },
+ "warm-3": {
+  "goal": "We find: 524 − 187 = .",
+  "steps": [
+   "Write 524 over 187, ones under ones.",
+   "Ones: 4 is less than 7. Exchange 1 ten: 14 − 7 = 7.",
+   "Tens: 1 is less than 8. Exchange 1 hundred: 11 − 8 = 3.",
+   "Hundreds: 4 − 1 = 3.",
+   "So 524 − 187 = 337."
+  ],
+  "why": "When a top digit is too small, we exchange 1 from the next place for 10. The number keeps its value.",
+  "say": [
+   "Start with the ones.",
+   "Not enough? I exchange.",
+   "Take away in each column.",
+   "524 − 187 = 337."
+  ],
+  "answer": "524 − 187 = 337."
  }
 }

@@ -120,5 +120,41 @@
   ],
   "answer": "About 150° (140° to 160° is fine).",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "warm-3": {
+  "goal": "We find: 800 − 375 = .",
+  "steps": [
+   "Write 800 over 375, ones under ones.",
+   "Ones: 0 is less than 5, and there are no tens.",
+   "Exchange 1 hundred for 10 tens, then 1 ten for 10 ones.",
+   "Now 7 hundreds, 9 tens, 10 ones. 10 − 5 = 5.",
+   "Tens: 9 − 7 = 2. Hundreds: 7 − 3 = 4.",
+   "So 800 − 375 = 425."
+  ],
+  "why": "There are no tens, so we exchange from the next place first. The number keeps its value.",
+  "say": [
+   "No tens? Exchange a hundred first.",
+   "Then exchange 1 ten.",
+   "Take away in each column.",
+   "800 − 375 = 425."
+  ],
+  "answer": "800 − 375 = 425."
+ },
+ "pre-2": {
+  "goal": "We find: 90 + 45 = .",
+  "steps": [
+   "Write 90 over 45, ones under ones.",
+   "Ones: 0 + 5 = 5.",
+   "Tens: 9 + 4 = 13. Exchange 10 tens for 1 hundred: 3 tens left.",
+   "Hundreds: just the exchanged 1. 45 has no hundreds.",
+   "So 90 + 45 = 135."
+  ],
+  "why": "10 tens make 1 hundred. The exchanged 1 is added in the next column.",
+  "say": [
+   "Ones under ones.",
+   "Tens: 13. Exchange 10.",
+   "90 + 45 = 135."
+  ],
+  "answer": "90 + 45 = 135."
  }
 }

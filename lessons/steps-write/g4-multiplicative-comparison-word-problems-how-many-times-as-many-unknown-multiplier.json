@@ -29,5 +29,23 @@
    "15 − 5 = 10."
   ],
   "answer": "15 − 5 = 10 more cards."
+ },
+ "warm-2": {
+  "goal": "We find: 603 − 257 = .",
+  "steps": [
+   "Write 603 over 257, ones under ones.",
+   "Ones: 3 is less than 7. No tens: exchange 1 hundred for 10 tens.",
+   "Then 1 ten for 10 ones: 5 hundreds, 9 tens, 13 ones.",
+   "Ones: 13 − 7 = 6. Tens: 9 − 5 = 4.",
+   "Hundreds: 5 − 2 = 3.",
+   "So 603 − 257 = 346."
+  ],
+  "why": "1 hundred is 10 tens and 1 ten is 10 ones, so the number stays the same.",
+  "say": [
+   "Ones under ones.",
+   "No tens: I exchange 1 hundred.",
+   "603 − 257 = 346."
+  ],
+  "answer": "603 − 257 = 346."
  }
 }

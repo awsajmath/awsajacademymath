@@ -31,5 +31,24 @@
    "Join: 2,080 m."
   ],
   "answer": "2 km 80 m = 2,080 m."
+ },
+ "warm-2": {
+  "goal": "We find: 3,000 − 1,275 = .",
+  "steps": [
+   "Write 3,000 over 1,275. Ones: 0 is less than 5.",
+   "There are no tens or hundreds. Exchange 1 thousand for 10 hundreds.",
+   "Exchange 1 hundred for 10 tens, then 1 ten for 10 ones.",
+   "Ones: 10 − 5 = 5. Tens: 9 − 7 = 2.",
+   "Hundreds: 9 − 2 = 7. Thousands: 2 − 1 = 1.",
+   "So 3,000 − 1,275 = 1,725."
+  ],
+  "why": "There are no tens or hundreds, so we exchange 1 thousand first. The number keeps its value.",
+  "say": [
+   "No tens or hundreds? Exchange first.",
+   "Then exchange 1 ten.",
+   "Take away in each column.",
+   "3,000 − 1,275 = 1,725."
+  ],
+  "answer": "3,000 − 1,275 = 1,725."
  }
 }

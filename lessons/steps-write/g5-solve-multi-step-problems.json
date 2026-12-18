@@ -44,5 +44,22 @@
    "0.3 is 30 hundredths."
   ],
   "answer": "0.3 = 30 hundredths."
+ },
+ "pre-0": {
+  "goal": "We find: 55 × 6 = .",
+  "steps": [
+   "Write 55 with 6 under the ones.",
+   "Ones: 5 × 6 = 30. Write 0, exchange 3 tens.",
+   "Tens: 5 × 6 = 30. 30 + 3 = 33.",
+   "So 55 × 6 = 330."
+  ],
+  "why": "We multiply each place by 6, and 10 of one place make 1 of the next place.",
+  "say": [
+   "Multiply each place by 6.",
+   "Start with the ones.",
+   "10 or more: exchange.",
+   "55 × 6 = 330."
+  ],
+  "answer": "55 × 6 = 330."
  }
 }

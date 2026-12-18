@@ -304,5 +304,24 @@
    "The perimeter is 26 cm."
   ],
   "answer": "The perimeter is 26 cm."
+ },
+ "warm-2": {
+  "goal": "We find: 6,203 − 2,875 = .",
+  "steps": [
+   "Write 6,203 over 2,875. Ones: 3 is less than 5. No tens.",
+   "Exchange 1 hundred for 10 tens, then 1 ten for 10 ones.",
+   "Ones: 13 − 5 = 8. Tens: 9 − 7 = 2.",
+   "Hundreds: 1 is less than 8. Exchange 1 thousand: 11 − 8 = 3.",
+   "Thousands: 5 − 2 = 3.",
+   "So 6,203 − 2,875 = 3,328."
+  ],
+  "why": "There are no tens, so we exchange from the next place first. The number keeps its value.",
+  "say": [
+   "No tens? Exchange a hundred first.",
+   "Then exchange 1 ten.",
+   "Take away in each column.",
+   "6,203 − 2,875 = 3,328."
+  ],
+  "answer": "6,203 − 2,875 = 3,328."
  }
 }

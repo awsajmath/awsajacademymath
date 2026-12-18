@@ -46,5 +46,21 @@
    "Say the square units."
   ],
   "answer": "The area is 21 square cm."
+ },
+ "warm-3": {
+  "goal": "We find: 58 × 4.",
+  "steps": [
+   "Write 58 with 4 under the ones.",
+   "Ones: 8 × 4 = 32. Write 2, exchange 3 tens.",
+   "Tens: 5 × 4 = 20. Add 3: 23.",
+   "So 58 × 4 = 232."
+  ],
+  "why": "Each place is multiplied by 4, and 10 of one place make 1 of the next.",
+  "say": [
+   "Start with the ones.",
+   "10 or more: exchange.",
+   "Add the exchanged digit."
+  ],
+  "answer": "58 × 4 = 232."
  }
 }

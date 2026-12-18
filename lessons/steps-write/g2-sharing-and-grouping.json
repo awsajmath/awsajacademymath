@@ -14,5 +14,22 @@
    "4, 6, 8, 10."
   ],
   "answer": "The missing numbers are 8 and 10."
+ },
+ "warm-3": {
+  "goal": "We find: 36 + 27 = .",
+  "steps": [
+   "Write 36 over 27, ones under ones.",
+   "Ones: 6 + 7 = 13. Exchange 10 ones for 1 ten. 3 ones left.",
+   "Tens: 3 + 2 + the exchanged 1 = 6.",
+   "So 36 + 27 = 63."
+  ],
+  "why": "10 in one column make 1 in the next column, so we exchange and add it there.",
+  "say": [
+   "6 + 7 = 13 ones.",
+   "Exchange 10 ones for 1 ten.",
+   "3 + 2 + 1 = 6.",
+   "36 + 27 = 63."
+  ],
+  "answer": "36 + 27 = 63."
  }
 }

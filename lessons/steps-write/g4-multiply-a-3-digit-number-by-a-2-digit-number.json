@@ -12,5 +12,22 @@
    "1 foot = 12 inches."
   ],
   "answer": "1 foot = 12 inches."
+ },
+ "pre-0": {
+  "goal": "We find: 123 × 3.",
+  "steps": [
+   "Write 123 with 3 under the ones.",
+   "Ones: 3 × 3 = 9. Write 9.",
+   "Tens: 2 × 3 = 6. Write 6.",
+   "Hundreds: 1 × 3 = 3.",
+   "So 123 × 3 = 369."
+  ],
+  "why": "Each place is multiplied by 3, and 10 of one place make 1 of the next.",
+  "say": [
+   "Start with the ones.",
+   "10 or more: exchange.",
+   "Add the exchanged digit."
+  ],
+  "answer": "123 × 3 = 369."
  }
 }

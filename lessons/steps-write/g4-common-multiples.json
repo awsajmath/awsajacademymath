@@ -347,5 +347,24 @@
    "The answer is 90."
   ],
   "answer": "90 is a common multiple of 5 and 9 between 60 and 100."
+ },
+ "warm-2": {
+  "goal": "We find: 347 + 586 = .",
+  "steps": [
+   "Write 347 over 586, ones under ones.",
+   "Ones: 7 + 6 = 13. Exchange 10 ones for 1 ten: 3 ones left.",
+   "Tens: 4 + 8 + the exchanged 1 = 13.",
+   "Exchange 10 tens for 1 hundred: 3 tens left.",
+   "Hundreds: 3 + 5 + the exchanged 1 = 9.",
+   "So 347 + 586 = 933."
+  ],
+  "why": "10 ones make 1 ten, and 10 tens make 1 hundred. The exchanged 1 is added in the next column.",
+  "say": [
+   "Ones under ones.",
+   "Ones: 13. Exchange 10.",
+   "Tens: 13. Exchange 10.",
+   "347 + 586 = 933."
+  ],
+  "answer": "347 + 586 = 933."
  }
 }

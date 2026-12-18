@@ -14,5 +14,23 @@
    "2/5 of 30 is 12."
   ],
   "answer": "2/5 of 30 is 12."
+ },
+ "warm-2": {
+  "goal": "We find: 3,456 × 3.",
+  "steps": [
+   "Write 3,456 with 3 under the ones.",
+   "Ones: 6 × 3 = 18. Write 8, exchange 1 ten.",
+   "Tens: 5 × 3 = 15. Add 1: 16. Write 6, exchange 1 hundred.",
+   "Hundreds: 4 × 3 = 12. Add 1: 13. Write 3, exchange 1 thousand.",
+   "Thousands: 3 × 3 = 9. Add 1: 10.",
+   "So 3,456 × 3 = 10,368."
+  ],
+  "why": "Each place is multiplied by 3, and 10 of one place make 1 of the next.",
+  "say": [
+   "Start with the ones.",
+   "10 or more: exchange.",
+   "Add the exchanged digit."
+  ],
+  "answer": "3,456 × 3 = 10,368."
  }
 }

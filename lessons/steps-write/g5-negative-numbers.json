@@ -1,0 +1,20 @@
+{
+ "warm-3": {
+  "goal": "We find: 6,000 − 1,250 = .",
+  "steps": [
+   "Write 6,000 over 1,250, ones under ones. Ones: 0 − 0 = 0.",
+   "Tens: 0 is less than 5. No hundreds: exchange 1 thousand for 10 hundreds.",
+   "Then 1 hundred for 10 tens: 5 thousands, 9 hundreds, 10 tens.",
+   "Tens: 10 − 5 = 5. Hundreds: 9 − 2 = 7.",
+   "Thousands: 5 − 1 = 4.",
+   "So 6,000 − 1,250 = 4,750."
+  ],
+  "why": "1 thousand is 10 hundreds and 1 hundred is 10 tens, so the number stays the same.",
+  "say": [
+   "Ones under ones.",
+   "No hundreds: I exchange 1 thousand.",
+   "6,000 − 1,250 = 4,750."
+  ],
+  "answer": "6,000 − 1,250 = 4,750."
+ }
+}

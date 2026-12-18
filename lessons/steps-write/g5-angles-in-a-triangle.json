@@ -211,5 +211,41 @@
    "a = 45°."
   ],
   "answer": "a = 45°."
+ },
+ "pre-0": {
+  "goal": "We find: 92 + 47 = .",
+  "steps": [
+   "Write 92 over 47, ones under ones.",
+   "Ones: 2 + 7 = 9.",
+   "Tens: 9 + 4 = 13. Exchange 10 tens for 1 hundred. 3 tens left.",
+   "Hundreds: just the exchanged 1. That is 1 hundred.",
+   "So 92 + 47 = 139."
+  ],
+  "why": "10 tens make 1 hundred, so we exchange them and add the hundred to the hundreds.",
+  "say": [
+   "Add the ones, then the tens.",
+   "13 tens: exchange 10 tens.",
+   "10 tens make 1 hundred.",
+   "92 + 47 = 139."
+  ],
+  "answer": "92 + 47 = 139."
+ },
+ "pre-1": {
+  "goal": "We find: 180 − 139 = .",
+  "steps": [
+   "Write 180 over 139, ones under ones.",
+   "Ones: 0 is less than 9.",
+   "Exchange 1 ten: 10 − 9 = 1.",
+   "Tens: 8 is now 7. 7 − 3 = 4.",
+   "Hundreds: 1 − 1 = 0.",
+   "So 180 − 139 = 41."
+  ],
+  "why": "1 ten is 10 ones, so the number stays the same.",
+  "say": [
+   "Ones under ones.",
+   "I exchange 1 ten for 10 ones.",
+   "180 − 139 = 41."
+  ],
+  "answer": "180 − 139 = 41."
  }
 }

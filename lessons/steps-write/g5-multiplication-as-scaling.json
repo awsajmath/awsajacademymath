@@ -14,5 +14,23 @@
    "Say the square units."
   ],
   "answer": "The area is 24 cm²."
+ },
+ "warm-2": {
+  "goal": "We find: 5,204 − 1,368 = .",
+  "steps": [
+   "Write 5,204 over 1,368, ones under ones.",
+   "Ones: 4 is less than 8. No tens: exchange 1 hundred for 10 tens.",
+   "Then 1 ten for 10 ones. Ones: 14 − 8 = 6.",
+   "Tens: 9 − 6 = 3. Hundreds: 1 is less than 3.",
+   "Exchange 1 thousand: 11 − 3 = 8. Thousands: 4 − 1 = 3.",
+   "So 5,204 − 1,368 = 3,836."
+  ],
+  "why": "Each exchange gives 10 of the next place down, so the number stays the same.",
+  "say": [
+   "Ones under ones.",
+   "No tens: I exchange 1 hundred.",
+   "5,204 − 1,368 = 3,836."
+  ],
+  "answer": "5,204 − 1,368 = 3,836."
  }
 }

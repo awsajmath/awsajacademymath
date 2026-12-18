@@ -31,5 +31,24 @@
    "The perimeter is 20 cm."
   ],
   "answer": "The perimeter is 20 cm."
+ },
+ "warm-3": {
+  "goal": "We find: 547 + 286 = .",
+  "steps": [
+   "Write 547 over 286, ones under ones.",
+   "Ones: 7 + 6 = 13. Exchange 10 ones for 1 ten. 3 ones left.",
+   "Tens: 4 + 8 + the exchanged 1 = 13.",
+   "Exchange 10 tens for 1 hundred. 3 tens left.",
+   "Hundreds: 5 + 2 + the exchanged 1 = 8.",
+   "So 547 + 286 = 833."
+  ],
+  "why": "10 in one column make 1 in the next column, so we exchange and add it there.",
+  "say": [
+   "Ones: 7 + 6 = 13.",
+   "4 + 8 + 1 = 13.",
+   "5 + 2 + 1 = 8.",
+   "547 + 286 = 833."
+  ],
+  "answer": "547 + 286 = 833."
  }
 }

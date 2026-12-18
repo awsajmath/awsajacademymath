@@ -14,5 +14,42 @@
    "14 + 5 = 19."
   ],
   "answer": "14 + 5 = 19."
+ },
+ "warm-3": {
+  "goal": "We find: 450 + 375 = .",
+  "steps": [
+   "Write 450 over 375, ones under ones.",
+   "Ones: 0 + 5 = 5.",
+   "Tens: 5 + 7 = 12. Exchange 10 tens for 1 hundred. 2 tens left.",
+   "Hundreds: 4 + 3 + the exchanged 1 = 8.",
+   "So 450 + 375 = 825."
+  ],
+  "why": "10 in one column make 1 in the next column, so we exchange and add it there.",
+  "say": [
+   "Ones: 0 + 5 = 5.",
+   "5 + 7 = 12.",
+   "4 + 3 + 1 = 8.",
+   "450 + 375 = 825."
+  ],
+  "answer": "450 + 375 = 825."
+ },
+ "pre-1": {
+  "goal": "We find: 100 − 66 = .",
+  "steps": [
+   "Write 100 over 66, ones under ones.",
+   "Ones: 0 − 6? There are no tens to exchange.",
+   "Exchange 1 hundred for 10 tens, then 1 ten for 10 ones.",
+   "Now 9 tens, 10 ones. Ones: 10 − 6 = 4.",
+   "Tens: 9 − 6 = 3.",
+   "So 100 − 66 = 34."
+  ],
+  "why": "Exchanging keeps the number the same: 100 is also 9 tens and 10 ones.",
+  "say": [
+   "No tens, so exchange",
+   "1 hundred, then 1 ten.",
+   "Top take away bottom.",
+   "100 − 66 = 34."
+  ],
+  "answer": "100 − 66 = 34."
  }
 }

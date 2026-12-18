@@ -275,5 +275,24 @@
    "121, 144, 169 and 196."
   ],
   "answer": "The square numbers between 100 and 200 are 121, 144, 169 and 196."
+ },
+ "warm-3": {
+  "goal": "We find: 1,250 × 4 = .",
+  "steps": [
+   "Write 1,250 with 4 under the ones.",
+   "Ones: 0 × 4 = 0. Write 0.",
+   "Tens: 5 × 4 = 20. Write 0, exchange 2 hundreds.",
+   "Hundreds: 2 × 4 = 8. 8 + 2 = 10. Write 0, exchange 1.",
+   "Thousands: 1 × 4 = 4. 4 + 1 = 5.",
+   "So 1,250 × 4 = 5,000."
+  ],
+  "why": "We multiply each place by 4, and 10 of one place make 1 of the next place.",
+  "say": [
+   "Multiply each place by 4.",
+   "Start with the ones.",
+   "10 or more: exchange.",
+   "1,250 × 4 = 5,000."
+  ],
+  "answer": "1,250 × 4 = 5,000."
  }
 }

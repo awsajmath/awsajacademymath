@@ -303,5 +303,22 @@
    "Circle 4 pounds."
   ],
   "answer": "Circle b) 4 pounds."
+ },
+ "pre-1": {
+  "goal": "We find: 2 × 16 = .",
+  "steps": [
+   "Write 16 with 2 under the ones.",
+   "Ones: 6 × 2 = 12. Write 2, exchange 1 ten.",
+   "Tens: 1 × 2 = 2. 2 + 1 = 3.",
+   "So 2 × 16 = 32."
+  ],
+  "why": "We multiply each place by 2, and 10 of one place make 1 of the next place.",
+  "say": [
+   "Multiply each place by 2.",
+   "Start with the ones.",
+   "10 or more: exchange.",
+   "2 × 16 = 32."
+  ],
+  "answer": "2 × 16 = 32."
  }
 }

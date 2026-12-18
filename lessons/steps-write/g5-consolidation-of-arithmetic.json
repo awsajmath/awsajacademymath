@@ -65,5 +65,58 @@
    "The denominator stays 4"
   ],
   "answer": "3/4"
+ },
+ "pre-1": {
+  "goal": "We find: 400 − 125 = .",
+  "steps": [
+   "Write 400 over 125, ones under ones.",
+   "Ones: 0 is less than 5. No tens: exchange 1 hundred for 10 tens.",
+   "Then 1 ten for 10 ones: 3 hundreds, 9 tens, 10 ones.",
+   "Ones: 10 − 5 = 5. Tens: 9 − 2 = 7.",
+   "Hundreds: 3 − 1 = 2.",
+   "So 400 − 125 = 275."
+  ],
+  "why": "1 hundred is 10 tens and 1 ten is 10 ones, so the number stays the same.",
+  "say": [
+   "Ones under ones.",
+   "No tens: I exchange 1 hundred.",
+   "400 − 125 = 275."
+  ],
+  "answer": "400 − 125 = 275."
+ },
+ "youdo-1": {
+  "goal": "We find: 4,503 − 2,178 = .",
+  "steps": [
+   "Write 4,503 over 2,178, ones under ones.",
+   "Ones: 3 is less than 8. No tens: exchange 1 hundred for 10 tens.",
+   "Then 1 ten for 10 ones: 4 hundreds, 9 tens, 13 ones.",
+   "Ones: 13 − 8 = 5. Tens: 9 − 7 = 2.",
+   "Hundreds: 4 − 1 = 3. Thousands: 4 − 2 = 2.",
+   "So 4,503 − 2,178 = 2,325."
+  ],
+  "why": "1 hundred is 10 tens and 1 ten is 10 ones, so the number stays the same.",
+  "say": [
+   "Ones under ones.",
+   "No tens: I exchange 1 hundred.",
+   "4,503 − 2,178 = 2,325."
+  ],
+  "answer": "4,503 − 2,178 = 2,325."
+ },
+ "youdo-2": {
+  "goal": "We find: 342 × 6 = .",
+  "steps": [
+   "Write 342 with 6 under the ones.",
+   "Ones: 2 × 6 = 12. Write 2, exchange 1 ten.",
+   "Tens: 4 × 6 + 1 = 25. Write 5, exchange 2 hundreds.",
+   "Hundreds: 3 × 6 + 2 = 20. Write 20.",
+   "So 342 × 6 = 2,052."
+  ],
+  "why": "We multiply each place, and 10 of one place is exchanged for 1 of the next place.",
+  "say": [
+   "Start with the ones.",
+   "Exchange 10 for 1 of the next.",
+   "342 × 6 = 2,052."
+  ],
+  "answer": "342 × 6 = 2,052."
  }
 }

@@ -44,5 +44,23 @@
    "8 tens is 80 dh."
   ],
   "answer": "80 dh"
+ },
+ "warm-3": {
+  "goal": "We find: 618 − 245 = .",
+  "steps": [
+   "Write 618 over 245, ones under ones.",
+   "Ones: 8 − 5 = 3.",
+   "Tens: 1 is less than 4.",
+   "Exchange 1 hundred: 11 − 4 = 7.",
+   "Hundreds: 6 is now 5. 5 − 2 = 3.",
+   "So 618 − 245 = 373."
+  ],
+  "why": "1 hundred is 10 tens, so the number stays the same.",
+  "say": [
+   "Ones under ones.",
+   "I exchange 1 hundred for 10 tens.",
+   "618 − 245 = 373."
+  ],
+  "answer": "618 − 245 = 373."
  }
 }

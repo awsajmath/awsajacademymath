@@ -14,5 +14,23 @@
    "Say the square units."
   ],
   "answer": "The area is 24 square cm."
+ },
+ "warm-1": {
+  "goal": "We find: 653 − 248 = .",
+  "steps": [
+   "Write 653 over 248, ones under ones.",
+   "Ones: 3 is less than 8.",
+   "Exchange 1 ten: 13 − 8 = 5.",
+   "Tens: 5 is now 4. 4 − 4 = 0.",
+   "Hundreds: 6 − 2 = 4.",
+   "So 653 − 248 = 405."
+  ],
+  "why": "1 ten is 10 ones, so the number stays the same.",
+  "say": [
+   "Ones under ones.",
+   "I exchange 1 ten for 10 ones.",
+   "653 − 248 = 405."
+  ],
+  "answer": "653 − 248 = 405."
  }
 }

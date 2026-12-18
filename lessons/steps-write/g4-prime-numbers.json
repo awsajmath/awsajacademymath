@@ -334,5 +334,22 @@
    "Kilo means 1,000."
   ],
   "answer": "1 kg = 1,000 g."
+ },
+ "warm-2": {
+  "goal": "We find: 527 + 346 = .",
+  "steps": [
+   "Write 527 over 346, ones under ones.",
+   "Ones: 7 + 6 = 13. Exchange 10 ones for 1 ten: 3 ones left.",
+   "Tens: 2 + 4 + the exchanged 1 = 7.",
+   "Hundreds: 5 + 3 = 8.",
+   "So 527 + 346 = 873."
+  ],
+  "why": "10 ones make 1 ten. The exchanged 1 is added in the next column.",
+  "say": [
+   "Ones under ones.",
+   "Ones: 13. Exchange 10.",
+   "527 + 346 = 873."
+  ],
+  "answer": "527 + 346 = 873."
  }
 }

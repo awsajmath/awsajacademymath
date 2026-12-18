@@ -48,5 +48,23 @@
    "QR 2.64 is left."
   ],
   "answer": "QR 2.64"
+ },
+ "warm-3": {
+  "goal": "We find: 425 − 168 = .",
+  "steps": [
+   "Write 425 over 168, ones under ones.",
+   "Ones: 5 is less than 8. Exchange 1 ten: 15 − 8 = 7.",
+   "Tens: 2 is now 1. 1 is less than 6.",
+   "Exchange 1 hundred: 11 − 6 = 5.",
+   "Hundreds: 4 is now 3. 3 − 1 = 2.",
+   "So 425 − 168 = 257."
+  ],
+  "why": "1 hundred is 10 tens and 1 ten is 10 ones, so the number stays the same.",
+  "say": [
+   "Ones under ones.",
+   "I exchange 1 ten for 10 ones.",
+   "425 − 168 = 257."
+  ],
+  "answer": "425 − 168 = 257."
  }
 }

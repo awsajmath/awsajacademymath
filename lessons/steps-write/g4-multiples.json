@@ -286,5 +286,23 @@
   ],
   "answer": "Yes. They could both be thinking of 30.",
   "note": "The children's clues are only in the picture; the steps follow the guide (multiples of 3, 5 and 10)."
+ },
+ "warm-1": {
+  "goal": "We find: 506 − 248 = .",
+  "steps": [
+   "Write 506 over 248, ones under ones.",
+   "Ones: 6 is less than 8, and there are no tens.",
+   "Exchange 1 hundred for 10 tens, then 1 ten for 10 ones.",
+   "Now 4 hundreds, 9 tens, 16 ones. Ones: 16 − 8 = 8.",
+   "Tens: 9 − 4 = 5. Hundreds: 4 − 2 = 2.",
+   "So 506 − 248 = 258."
+  ],
+  "why": "A 0 has nothing to give, so we exchange from the next place that has some; the value stays the same.",
+  "say": [
+   "Ones under ones.",
+   "A 0? Exchange from the next place.",
+   "506 − 248 = 258."
+  ],
+  "answer": "506 − 248 = 258."
  }
 }

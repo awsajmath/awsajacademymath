@@ -46,5 +46,23 @@
    "4/5 of 25 is 20."
   ],
   "answer": "4/5 of 25 = 20."
+ },
+ "warm-3": {
+  "goal": "We find: 400 − 165 = .",
+  "steps": [
+   "Write 400 over 165, ones under ones.",
+   "Ones: 0 is less than 5. No tens: exchange 1 hundred for 10 tens.",
+   "Then 1 ten for 10 ones: 3 hundreds, 9 tens, 10 ones.",
+   "Ones: 10 − 5 = 5. Tens: 9 − 6 = 3.",
+   "Hundreds: 3 − 1 = 2.",
+   "So 400 − 165 = 235."
+  ],
+  "why": "1 hundred is 10 tens and 1 ten is 10 ones, so the number stays the same.",
+  "say": [
+   "Ones under ones.",
+   "No tens: I exchange 1 hundred.",
+   "400 − 165 = 235."
+  ],
+  "answer": "400 − 165 = 235."
  }
 }

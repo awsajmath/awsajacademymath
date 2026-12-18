@@ -30,5 +30,42 @@
    "The total is QR 16.95."
   ],
   "answer": "QR 16.95"
+ },
+ "warm-1": {
+  "goal": "We find: 632 − 258 = .",
+  "steps": [
+   "Write 632 over 258, ones under ones.",
+   "Ones: 2 − 8? Exchange 1 ten for 10 ones. 12 − 8 = 4.",
+   "Tens: 2 − 5? Exchange 1 hundred for 10 tens. 12 − 5 = 7.",
+   "Hundreds: 5 − 2 = 3.",
+   "So 632 − 258 = 374."
+  ],
+  "why": "Exchanging keeps the number the same, so each column has enough to take away.",
+  "say": [
+   "Ones under ones.",
+   "Not enough? Exchange.",
+   "Top take away bottom.",
+   "632 − 258 = 374."
+  ],
+  "answer": "632 − 258 = 374."
+ },
+ "pre-0": {
+  "goal": "We find: 457 + 286 = .",
+  "steps": [
+   "Write 457 over 286, ones under ones.",
+   "Ones: 7 + 6 = 13. Exchange 10 ones for 1 ten. 3 ones left.",
+   "Tens: 5 + 8 + the exchanged 1 = 14.",
+   "Exchange 10 tens for 1 hundred. 4 tens left.",
+   "Hundreds: 4 + 2 + the exchanged 1 = 7.",
+   "So 457 + 286 = 743."
+  ],
+  "why": "10 ones make 1 ten and 10 tens make 1 hundred, so we exchange twice.",
+  "say": [
+   "Ones, then tens, then hundreds.",
+   "Exchange 10 ones for 1 ten.",
+   "Exchange 10 tens for 1 hundred.",
+   "457 + 286 = 743."
+  ],
+  "answer": "457 + 286 = 743."
  }
 }

@@ -299,5 +299,23 @@
    "0.25 is 25 hundredths."
   ],
   "answer": "0.25 = 25 hundredths."
+ },
+ "warm-3": {
+  "goal": "We find: 635 − 248 = .",
+  "steps": [
+   "Write 635 over 248, ones under ones.",
+   "Ones: 5 is less than 8. Exchange 1 ten: 15 − 8 = 7.",
+   "Tens: 2 is less than 4. Exchange 1 hundred: 12 − 4 = 8.",
+   "Hundreds: 5 − 2 = 3.",
+   "So 635 − 248 = 387."
+  ],
+  "why": "When a top digit is too small, we exchange 1 from the next place for 10. The number keeps its value.",
+  "say": [
+   "Start with the ones.",
+   "Not enough? I exchange.",
+   "Take away in each column.",
+   "635 − 248 = 387."
+  ],
+  "answer": "635 − 248 = 387."
  }
 }

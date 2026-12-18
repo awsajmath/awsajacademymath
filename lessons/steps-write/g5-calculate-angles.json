@@ -249,5 +249,40 @@
    "a = 40°."
   ],
   "answer": "a = 40°."
+ },
+ "pre-0": {
+  "goal": "We find: 180 − 98 = .",
+  "steps": [
+   "Write 180 over 98, ones under ones.",
+   "Ones: 0 is less than 8. Exchange 1 ten: 10 − 8 = 2.",
+   "Tens: 7 is less than 9. Exchange 1 hundred: 17 − 9 = 8.",
+   "So 180 − 98 = 82."
+  ],
+  "why": "When a top digit is too small, we exchange 1 from the next place for 10. The number keeps its value.",
+  "say": [
+   "Start with the ones.",
+   "Not enough? I exchange.",
+   "Take away in each column.",
+   "180 − 98 = 82."
+  ],
+  "answer": "180 − 98 = 82."
+ },
+ "pre-1": {
+  "goal": "We find: 360 − 275 = .",
+  "steps": [
+   "Write 360 over 275, ones under ones.",
+   "Ones: 0 is less than 5. Exchange 1 ten: 10 − 5 = 5.",
+   "Tens: 5 is less than 7. Exchange 1 hundred: 15 − 7 = 8.",
+   "Hundreds: 2 − 2 = 0.",
+   "So 360 − 275 = 85."
+  ],
+  "why": "When a top digit is too small, we exchange 1 from the next place for 10. The number keeps its value.",
+  "say": [
+   "Start with the ones.",
+   "Not enough? I exchange.",
+   "Take away in each column.",
+   "360 − 275 = 85."
+  ],
+  "answer": "360 − 275 = 85."
  }
 }
