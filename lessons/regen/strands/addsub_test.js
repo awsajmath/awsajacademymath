@@ -598,6 +598,19 @@ function tinyStatement(x, prompt) {
     m = /^([\d,]+) (\+|−) ([\d,]+)$/.exec(x); const a = n(m[1]), b = n(m[3]);
     return { truth: m[2] === '+' ? a % 10 + b % 10 >= 10 : a % 10 < b % 10, score: [nd(a) - 2] };
   }
+  if ((m = /^Double (\d+) is ([\d,]+)\.$/.exec(x))) {
+    const d = 2 * +m[1];
+    return { truth: n(m[2]) === d, score: [d <= 4 ? 0 : d <= 10 ? 1 : 2] };
+  }
+  if ((m = /^(1|10) (more|less) than ([\d,]+) is ([\d,]+)\.$/.exec(x))) {
+    const d = +m[1], a = n(m[3]), v = m[2] === 'more' ? a + d : a - d;
+    return { truth: n(m[4]) === v, score: [d === 1 ? 0 : Math.floor(a / 100) !== Math.floor(v / 100) ? 2 : 1] };
+  }
+  if ((m = /^(\d) \+ (\d) = (\d+), so ([\d,]+) \+ ([\d,]+) = ([\d,]+)\.$/.exec(x))) {
+    const A = n(m[4]), B = n(m[5]);
+    H0.ok(+m[1] + +m[2] === +m[3] && A % 10 === +m[1] % 10 && B % 10 === +m[2] % 10 || A === +m[1] * 10 && B === +m[2] * 10 || A === +m[1] * 100 && B === +m[2] * 100, 'addsub_tiny: the known fact is true and leads to the sum');
+    return { truth: A + B === n(m[6]), score: [A % 100 === 0 && B % 100 === 0 ? 2 : A % 10 === 0 && B % 10 === 0 ? 0 : 1] };
+  }
   if ((m = /^Do they make ([\d,]+)\?/.exec(prompt))) {
     const N = n(m[1]), s = /^([\d,]+) \+ ([\d,]+)$/.exec(x), a = n(s[1]), b = n(s[2]);
     return { truth: a + b === N, score: [N === 10 ? 0 : N === 100 ? (a % 10 === 0 ? 1 : 2) : 3] };
@@ -620,7 +633,9 @@ function tinyStatement(x, prompt) {
   const a = n(m[1]), b = n(m[3]), c = calc(a, m[2], b), top = Math.max(a, c);
   return { truth: c === n(m[4]), score: [b >= 10 && top > 20 ? 9 : top <= 10 ? 0 : top <= 20 && nd(a) <= 2 && a <= 20 ? 1 : nd(a)] };
 }
+let H0 = null;
 S.addsub_tiny = function (p, H) {
+  H0 = H;
   const c = p.choices, items = c.items;
   H.ok(JSON.stringify(items) === '["True","False"]' || JSON.stringify(items) === '["Yes","No"]', 'addsub_tiny: True / False or Yes / No');
   H.ok(/Circle True or False\.|Circle Yes or No/.test(p.prompt), 'addsub_tiny: the prompt says what to circle');
@@ -650,7 +665,9 @@ Object.assign(module.exports.params, {
     { kind: 'eq', lines: 2, op: '+', grades: ['G2'] }, { kind: 'eq', lines: 2, op: '−', grades: ['G2'] }, { kind: 'eq', lines: 2, grades: ['G1'] },
     { kind: 'exch', lines: 2, op: '+', grades: ['G1'] }, { kind: 'make', lines: 4, grades: ['G2'] },
     { kind: 'story', op: '−', who: 'tiny', grades: ['K'] }, { kind: 'story', op: '−', who: 'name', grades: ['K'] }, { kind: 'story', op: '+', who: 'tiny', ask: 'yesno', grades: ['K'] },
-    { kind: 'parts', who: 'tiny', ask: 'yesno', grades: ['K'] }, { kind: 'parts', pform: 'other', who: 'none', grades: ['K'] }]
+    { kind: 'parts', who: 'tiny', ask: 'yesno', grades: ['K'] }, { kind: 'parts', pform: 'other', who: 'none', grades: ['K'] },
+    { kind: 'dbl', who: 'tiny', grades: ['K', 'G1'] }, { kind: 'ml10', who: 'name', ask: 'yesno', grades: ['G1', 'G2'] }, { kind: 'ml10', op: '−', who: 'tiny', ask: 'yesno', grades: ['G1'] },
+    { kind: 'so', who: 'name', ask: 'yesno', grades: ['G1', 'G2'] }]
 });
 module.exports.pages.push([[{ type: 'addsub_tiny', params: { grade: 'G1', kind: 'two', who: 'none' } }], { count: 8, level: 'mixed' }]);
 
@@ -792,3 +809,97 @@ S.addsub_machine = function (p, H) {
 module.exports.leak = Object.assign(module.exports.leak || {}, { addsub_machine: () => false });
 Object.assign(module.exports.params, { addsub_machine: [{ form: 'out' }, { form: 'in' }, { form: 'steps' }, { form: 'out', op: '−' }, { form: 'in', op: '−' }, { form: 'steps', op: '−' }] });
 module.exports.pages.push([[{ type: 'addsub_machine', params: { grade: 'G2', form: 'out' } }, { type: 'addsub_machine', params: { grade: 'G2', form: 'in' } }], { count: 6, level: 'mixed' }]);
+
+// ------------------------------------------------------------ round 3 (regen-80, r3-as): fill in the frame
+S.addsub_fill = function (p, H) {
+  const P = p.prompt, F = p.frame, pic = p.picture || '';
+  const T = (pic.match(/<text[^>]*>[^<]*<\/text>/g) || []).map((x) => />([^<]*)</.exec(x)[1]);
+  let m;
+  if (/^Swap the parts\. Complete\.$/.test(P)) {
+    m = /^(\d+) \+ (\d+) = \[\]$/.exec(F); const b = +m[1], a = +m[2];
+    H.ok(/data-tool="1"/.test(pic) && T.includes(a + ' + ' + b + ' = ' + (a + b)), 'addsub_fill swap: the picture gives the fact with the parts the other way');
+    H.ok(H.countFill(pic, RED) === a && H.countFill(pic, YEL) === b, 'addsub_fill swap: the counters show the parts');
+    const w = a + b; return { answer: [String(w)], score: [w <= 4 ? 0 : w <= 5 ? 1 : w <= 10 ? 2 : 3] };
+  }
+  if (/^Find the difference\.$/.test(P)) {
+    m = /^The difference between (\d+) and (\d+) is \[\]\.\n(\d+) − (\d+) = \[\]$/.exec(F);
+    H.ok(m && m[1] === m[3] && m[2] === m[4] && +m[1] > +m[2], 'addsub_fill diff: the same two numbers, bigger first');
+    const a = +m[1], d = a - +m[2]; return { answer: [String(d), String(d)], score: [a <= 5 ? 0 : a <= 10 ? 1 : 2] };
+  }
+  if ((m = /^(?:Count the jumps from (\d+) to (\d+)\.|Draw the jumps from (\d+) back to (\d+)\. Count them\.) Complete\.$/.exec(P))) {
+    const a = +(m[1] || m[3]), b = +(m[2] || m[4]), d = a - b, hops = (pic.match(/data-part="hop"/g) || []).length;
+    H.ok(F === a + ' − [] = ' + b, 'addsub_fill jumps: the frame matches the words');
+    H.ok(m[1] ? hops === d : hops === 0, 'addsub_fill jumps: the hops to count are drawn (none when the student draws them)');
+    if (m[3]) H.ok((p.meta.keyPicture.match(/data-part="hop"/g) || []).length === d, 'addsub_fill jumps: the key shows the jumps');
+    return { answer: [String(d)], score: [a <= 5 ? 0 : a <= 10 ? 1 : 2] };
+  }
+  if (/^Find the missing number\. Make both sides the same\.$/.test(P)) {
+    m = /^(\d+) \+ (\d+) = (\d+) \+ \[\]$/.exec(F); const s0 = +m[1] + +m[2], d = s0 - +m[3];
+    H.ok(d > 0, 'addsub_fill sides: a positive missing number');
+    return { answer: [String(d)], score: [s0 <= 10 ? 0 : s0 <= 20 ? 1 : 2] };
+  }
+  if (/^Complete the sentences\.$/.test(P)) {
+    const ls = F.split('\n'), out = [], ks = [];
+    for (const l of ls) {
+      m = /^(1|10|100) (more|less) than (?:([\d,]+) is \[\]|\[\] is ([\d,]+))$/.exec(l); const d = +m[1], sg = m[2] === 'more' ? 1 : -1;
+      const x = m[3] ? n(m[3]) + sg * d : n(m[4]) - sg * d; out.push(H.fmt(x));
+      const pair = [x, m[3] ? n(m[3]) : n(m[4])];
+      ks.push(d === 1 ? 0 : d === 100 ? 3 : Math.floor(pair[0] / 100) !== Math.floor(pair[1] / 100) ? 2 : 1);
+    }
+    return { answer: out, score: [Math.max(...ks)] };
+  }
+  if ((m = /^Find ([\d,]+) \+ (\d)\.$/.exec(P))) {
+    const a = n(m[1]), b = +m[2], need = 10 - a % 10, T2 = a + need;
+    H.ok(F === m[1] + ' + [] = []\n[] + [] = []' && b > need, 'addsub_fill bridge: the frame, and the number crosses the next 10');
+    return { answer: [String(need), H.fmt(T2), H.fmt(T2), String(b - need), H.fmt(a + b)], score: [a < 10 ? 0 : a < 100 ? 1 : 2] };
+  }
+  const U = ['ones', 'tens', 'hundreds', 'thousands'], U1 = ['one', 'ten', 'hundred', 'thousand'], ui = (w) => Math.max(U.indexOf(w), U1.indexOf(w));
+  if ((m = /^How many (\w+) make (\d) (\w+)\?$/.exec(P)) || (m = /^(?:)/.exec('') && null)) {
+    const sm = ui(m[1]), bg = ui(m[3]); H.ok(bg === sm + 1 && F === '[] ' + m[1], 'addsub_fill unit: the next unit up');
+    return { answer: [H.fmt(+m[2] * 10)], score: [sm, sm === 0 && +m[2] >= 3 ? 1 : 0] };
+  }
+  if ((m = /^(\d) (\w+) = \[\] (\w+)$/.exec(F))) {
+    const bg = ui(m[2]), sm = ui(m[3]); H.ok(bg === sm + 1, 'addsub_fill unit: the next unit up');
+    return { answer: [H.fmt(+m[1] * 10)], score: [sm, sm === 0 && +m[1] >= 3 ? 1 : 0] };
+  }
+  if ((m = /^([\d,]+) = \[\] (tens|hundreds)$/.exec(F))) {
+    const v = n(m[1]), u = m[2] === 'tens' ? 10 : 100; H.ok(v % u === 0, 'addsub_fill unit: a whole number of ' + m[2]);
+    return { answer: [H.fmt(v / u)], score: [u === 100 ? 2 : v < 100 ? 0 : 1] };
+  }
+  if ((m = /^([\d,]+) has \[\] (\w+)$/.exec(F)) || (m = /^Write how many (\w+) are in ([\d,]+)\.$/.exec(P))) {
+    const num = /^\d/.test(m[1]) ? n(m[1]) : n(m[2]), place = ui(/^\d/.test(m[1]) ? m[2] : m[1]);
+    if (pic) H.ok(H.readBlocks(pic) === num, 'addsub_fill has: the blocks show the number');
+    return { answer: [String(Math.floor(num / 10 ** place) % 10)], score: [num < 20 ? 0 : String(num).length - 1] };
+  }
+  if ((m = /^(\d+) (\w+) (?:is 1 (\w+) and \[\] \w+|= \[\] (\w+) (?:and|\+) \[\] \w+)$/.exec(F))) {
+    const N = +m[1], sm = ui(m[2]), bg = ui(m[3] || m[4]); H.ok(bg === sm + 1 && N > 10 && N < 20, 'addsub_fill regroup: 10 of one unit make the next');
+    return { answer: m[3] ? [String(N - 10)] : ['1', String(N - 10)], score: [sm] };
+  }
+  if ((m = /^Count (back|on|)(?: ?in (tens|hundreds|10s|100s))?(?: from (\d+))?(?:\.|: ([\d, ]+)\. Circle the next number\.)$/.exec(P))) {
+    const nums = (m[4] ? m[4] : F.replace(', []', '')).split(', ').map(n), st = nums[1] - nums[0], nx = nums[2] + st;
+    H.ok(nums.length === 3 && nums[2] - nums[1] === st && Math.abs(st) === ({ tens: 10, '10s': 10, hundreds: 100, '100s': 100 }[m[2]] || 1) && (m[1] === 'back') === (st < 0) && (m[1] || m[2]), 'addsub_fill seq: the numbers count by the step');
+    if (m[3]) H.ok(+m[3] === nums[0], 'addsub_fill seq: counts on from the first number');
+    const a = Math.abs(st), top = Math.max(...nums, nx), k = a === 1 ? (top <= 5 ? 0 : top <= 10 ? 1 : 2) : a === 100 ? 5 : Math.floor(nums[2] / 100) !== Math.floor(nx / 100) ? 4 : 3;
+    if (p.choices) { const right = p.choices.items.indexOf(H.fmt(nx)); H.ok(right >= 0 && new Set(p.choices.items).size === 3, 'addsub_fill seq: three different numbers, one right'); return { right, answer: [H.fmt(nx)], score: [k] }; }
+    return { answer: [H.fmt(nx)], score: [k] };
+  }
+  throw new Error('addsub_fill: unknown form ' + P + ' | ' + F);
+};
+module.exports.leak = Object.assign(module.exports.leak || {}, {
+  // swap: the given fact is the tool in the picture (data-tool), its whole is the answer by design; everything else is checked
+  addsub_fill(p, text, H) {
+    const t = [p.story, p.prompt, p.frame.replace(/\[\]/g, ' '), p.picture.replace(/<text[^>]*data-(?:tool|scale)="1"[^>]*>[^<]*<\/text>/g, '').replace(/<[^>]+>/g, ' ')].join(' ');
+    const toks = (t.match(/\d[\d,]*/g) || []).map((x) => x.replace(/,/g, ''));
+    if (p.leak === 'joined') return t.replace(/\s+/g, ' ').indexOf(p.answer) >= 0;
+    return p.answerParts.some((x) => toks.includes(x.replace(/,/g, '')));
+  }
+});
+Object.assign(module.exports.params, {
+  addsub_fill: [{ form: 'swap', grades: ['K', 'G1'] }, { form: 'diff', grades: ['K', 'G1'] }, { form: 'jumps', grades: ['K', 'G1'] }, { form: 'jumps', draw: 1, grades: ['K'] },
+    { form: 'sides', grades: ['K', 'G1', 'G2'] }, { form: 'more10', grades: ['K', 'G1', 'G2'] }, { form: 'more10', lines: 4, grades: ['G1'] }, { form: 'bridge', grades: ['G1', 'G2'] },
+    { form: 'unit', ask: 'how', grades: ['G3'] }, { form: 'unit', ask: 'eq', grades: ['G1', 'G3', 'G4'] }, { form: 'unit', ask: 'num', grades: ['G2'] },
+    { form: 'has', place: 'tens', grades: ['G2'] }, { form: 'has', place: 'tens', pic: 1, grades: ['G2'] }, { form: 'has', place: 'hundreds', pic: 1, grades: ['G2'] }, { form: 'has', place: 'ones', ask: 'write', grades: ['G1'] },
+    { form: 'regroup', ask: 'and', grades: ['G3'] }, { form: 'regroup', ask: 'two', grades: ['G1', 'G4'] }, { form: 'regroup', ask: 'plus', grades: ['G2'] },
+    { form: 'seq', grades: ['K', 'G2'] }, { form: 'seq', dir: 'on', grades: ['K'] }, { form: 'seq', dir: 'on', circle: 1, grades: ['G2'] }]
+});
+module.exports.pages.push([[{ type: 'addsub_fill', params: { grade: 'G1', form: 'bridge' } }, { type: 'addsub_fill', params: { grade: 'G1', form: 'more10' } }], { count: 6, level: 'mixed' }]);

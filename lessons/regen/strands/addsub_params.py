@@ -213,6 +213,8 @@ def wording(t, text, answer="", svg=""):
         P.update(tiny_params(text))
     elif t == "addsub_digits":
         P.update(digits_params(text, answer, svg))
+    elif t == "addsub_fill":
+        P.update(fill_params(text))
     elif t == "addsub_kparts":
         P.update(kparts_params(text, svg))
         m = re.search(r"whole is (\d+)|(\d+) is the whole", answer)
@@ -228,7 +230,19 @@ def tiny_params(text):
     P, first = {}, _first(text)
     body = text.split(" | ", 1)[1] if " | " in text else ""
     nrows = max(len(re.findall(r"True False", body)), len(re.findall(r"Yes No", body)))
-    if re.search(r"exchange", text):
+    if re.search(r"\bdouble \d+ is \d+", text, re.I):
+        P["kind"] = "dbl"  # round 3: "Tiny says double 4 is 44."
+    elif re.search(r"\b(?:1|10) (?:more|less) than [\d,]+ is [\d,]+", text):
+        P["kind"] = "ml10"  # round 3: "10 more than 36 is 40."
+        m = re.search(r"\b(1|10) (more|less) than ([\d,]+) is", text)
+        P["k"] = "d1" if m.group(1) == "1" else "x100" if _n(m.group(3)) > 90 else "d10"
+        P["op"] = "+" if m.group(2) == "more" else MINUS
+    elif re.search(r"\d \+ \d = \d+, so [\d,]+ \+|If \d \+ \d = \d+, then [\d,]+ \+", text):
+        P["kind"] = "so"  # round 3: "2 + 8 = 10, so 72 + 8 = 80." "If 3 + 1 = 4, then 30 + 10 = 400"
+        m = re.search(r"(?:so|then) ([\d,]+) \+ ([\d,]+)", text)
+        a, b = _n(m.group(1)), _n(m.group(2))
+        P["k"] = "hund" if a % 100 == 0 and b % 100 == 0 else "tens" if a % 10 == 0 and b % 10 == 0 else "next"
+    elif re.search(r"exchange", text):
         P["kind"] = "exch"
     elif re.search(r"Do they make", text):
         P["kind"] = "make"
@@ -428,4 +442,85 @@ def machine_params(text, svg):
             P["k"] = [1, 10, 100][min(2, len(rules) - 1)]
         else:
             P["k"] = 100 if rules[0][1] >= 100 else 10 if rules[0][1] >= 10 else 1
+    return P
+
+
+UNITS = ["ones", "tens", "hundreds", "thousands"]
+UNIT1 = ["one", "ten", "hundred", "thousand"]
+
+
+def _ui(w):
+    return UNITS.index(w) if w in UNITS else UNIT1.index(w)
+
+
+def _wk(n):
+    return "w5" if n <= 5 else "w10" if n <= 10 else "w20"
+
+
+def fill_params(text):
+    """addsub_fill (round 3, regen-80): the form (swap, diff, jumps, sides, more10, bridge, unit, has, regroup, seq), the
+    lesson's own way of asking, and its own level (the tier field k), so Same is the lesson's level"""
+    P, first = {}, _first(text)
+    m = re.match(r"(\d+) \+ (\d+) = (\d+)\. Swap the parts", text)
+    if m:
+        w = int(m.group(3))
+        return dict(form="swap", k="w3" if w <= 4 else _wk(w))
+    m = re.search(r"The difference between (\d+) and (\d+) is", text)
+    if m and first == "Find the difference.":
+        return dict(form="diff", k=_wk(int(m.group(1))))
+    m = re.search(r"(Count|Draw) the jumps from (\d+) (?:back )?to (\d+)", text)
+    if m:
+        P = dict(form="jumps", k=_wk(int(m.group(2))))
+        if m.group(1) == "Draw":
+            P["draw"] = 1
+        return P
+    m = re.search(r"Make both sides the same\. \| (\d+) \+ (\d+) = (\d+) \+", text)
+    if m:
+        s0 = int(m.group(1)) + int(m.group(2))
+        return dict(form="sides", k="w10" if s0 <= 10 else "w20" if s0 <= 20 else "2d")
+    m = re.findall(r"\b(1|10|100) (?:more|less) than (?:([\d,]+) is|is ([\d,]+))", text)
+    if first == "Complete the sentences." and m:
+        d = m[0][0]
+        nums = [_n(x[1] or x[2]) for x in m]
+        P = dict(form="more10", k="d1" if d == "1" else "d100" if d == "100" else "x100" if max(nums) > 90 else "d10")
+        if len(m) == 4:
+            P["lines"] = 4
+        return P
+    m = re.match(r"Find ([\d,]+) \+ (\d)\. \|", text)
+    if m:
+        a = _n(m.group(1))
+        return dict(form="bridge", k="teen" if a < 10 else "2d" if a < 100 else "3d")
+    m = re.search(r"How many (\w+) make 1 (\w+)\?", text)
+    if m:
+        return dict(form="unit", ask="how", k=_ui(m.group(1)))
+    m = re.search(r"\b1 (ten|hundred|thousand) = (ones|tens|hundreds)\b", text)
+    if m:
+        return dict(form="unit", ask="eq", k=_ui(m.group(2)))
+    m = re.match(r"\| ([\d,]+) = (tens|hundreds)$", text)
+    if m:
+        v = _n(m.group(1))
+        return dict(form="unit", ask="num", k=2 if m.group(2) == "hundreds" else 0 if v < 100 else 1)
+    m = re.search(r"([\d,]+) has (ones|tens|hundreds)\b", text) or re.search(r"Write how many (ones|tens|hundreds) are in ([\d,]+)", text)
+    if m:
+        num, place = (m.group(1), m.group(2)) if m.group(1)[0].isdigit() else (m.group(2), m.group(1))
+        P = dict(form="has", place=place, k="teen" if 11 <= _n(num) <= 19 else str(len(str(_n(num)))) + "d")
+        if "[PIC]" in text:
+            P["pic"] = 1
+        if text.startswith("| Write how many"):
+            P["ask"] = "write"
+        return P
+    m = re.search(r"(\d+) (ones|tens|hundreds) (is 1 \w+ and|= \w+ and|= \w+ \+)", text)
+    if m:
+        return dict(form="regroup", ask="and" if m.group(3).startswith("is") else "plus" if "+" in m.group(3) else "two", k=_ui(m.group(2)))
+    m = re.search(r"Count (back|on|in 10s)(?: in (tens|10s))?(?: from \d+)?[.:] ([\d, ]+\d)", text)
+    if m:
+        nums = [_n(x) for x in m.group(3).split(", ")]
+        st = abs(nums[1] - nums[0])
+        P = dict(form="seq", dir="back" if nums[1] < nums[0] else "on")
+        top = max(nums) + (st if P["dir"] == "on" else 0)
+        cross = (nums[-1] // 100) != ((nums[-1] + (st if P["dir"] == "on" else -st)) // 100)
+        P["k"] = ("1w5" if top <= 5 else "1w10" if top <= 10 else "1w20") if st == 1 else "100" if st == 100 else "10x" if cross else "10"
+        if "Circle the next number" in text:
+            P["circle"] = 1
+        return P
     return P
