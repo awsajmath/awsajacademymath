@@ -287,5 +287,20 @@
    "The greatest is 54."
   ],
   "answer": "False. The greatest is 54."
+ },
+ "warm-3": {
+  "goal": "We find: the total of 50 dh, 25 dh, 10 dh and 10 dh.",
+  "steps": [
+   "Start with the biggest coin: 50 dh.",
+   "Count on: 75, 85, 95 dh.",
+   "So the total is 95 dh."
+  ],
+  "why": "50 + 25 + 10 + 10 = 95 dh.",
+  "say": [
+   "Biggest first.",
+   "Count on: 50, 75, 85, 95.",
+   "It is 95 dh."
+  ],
+  "answer": "The total is 95 dh."
  }
 }

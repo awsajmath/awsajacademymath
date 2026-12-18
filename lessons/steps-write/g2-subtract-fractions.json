@@ -31,5 +31,18 @@
    "1 hour is 60 minutes."
   ],
   "answer": "1 hour = 60 minutes."
+ },
+ "warm-2": {
+  "goal": "We find: the total of 25 dh, 25 dh and 25 dh.",
+  "steps": [
+   "Count the 25 dh coins in 25s: 25, 50, 75 dh.",
+   "So the total is 75 dirhams."
+  ],
+  "why": "25 + 25 + 25 = 75 dirhams.",
+  "say": [
+   "Count in 25s: 25, 50, 75.",
+   "It is 75 dirhams."
+  ],
+  "answer": "The total is 75 dirhams."
  }
 }

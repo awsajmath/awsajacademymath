@@ -293,5 +293,21 @@
    "It is not less than 1."
   ],
   "answer": "Eva is wrong because 4/4 is all 4 parts, which is 1 whole."
+ },
+ "warm-2": {
+  "goal": "We find: the total of QR 1, 25 dh and 10 dh.",
+  "steps": [
+   "Start with the note: QR 1.",
+   "Then count on the coins in dirhams: 25, 35 dh.",
+   "So the total is QR 1 and 35 dh."
+  ],
+  "why": "The note is QR 1 and the coins make 35 dh.",
+  "say": [
+   "Notes first.",
+   "The note is QR 1.",
+   "The coins make 35 dh.",
+   "It is QR 1 and 35 dh."
+  ],
+  "answer": "The total is QR 1 and 35 dh."
  }
 }

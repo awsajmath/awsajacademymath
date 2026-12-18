@@ -1,0 +1,16 @@
+{
+ "warm-3": {
+  "goal": "We find: the total of QR 5, QR 5, QR 1 and QR 1.",
+  "steps": [
+   "Count on the notes: QR 5, QR 10, QR 11, QR 12.",
+   "So the total is QR 12."
+  ],
+  "why": "QR 5 + QR 5 + QR 1 + QR 1 = QR 12.",
+  "say": [
+   "Biggest first.",
+   "Count on: 5, 10, 11, 12.",
+   "It is QR 12."
+  ],
+  "answer": "The total is QR 12."
+ }
+}

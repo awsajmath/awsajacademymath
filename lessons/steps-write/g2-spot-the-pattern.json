@@ -82,5 +82,20 @@
    "800 − 300 = 500."
   ],
   "answer": "800 − 300 = 500."
+ },
+ "warm-3": {
+  "goal": "We find: the total of 25 dh, 25 dh and 10 dh.",
+  "steps": [
+   "Start with the biggest coin: 25 dh.",
+   "Count on: 50, 60 dh.",
+   "So the total is 60 dirhams."
+  ],
+  "why": "25 + 25 + 10 = 60 dirhams.",
+  "say": [
+   "Biggest first.",
+   "Count on: 25, 50, 60.",
+   "It is 60 dirhams."
+  ],
+  "answer": "The total is 60 dirhams."
  }
 }

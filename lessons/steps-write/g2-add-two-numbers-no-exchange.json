@@ -13,5 +13,20 @@
    "6 + 3 = 9."
   ],
   "answer": "6 + 3 = 9."
+ },
+ "warm-1": {
+  "goal": "We find: the total of 10 dh, 10 dh, 5 dh and 1 dh.",
+  "steps": [
+   "Start with the biggest coin: 10 dh.",
+   "Count on: 20, 25, 26 dh.",
+   "So the total is 26 dirhams."
+  ],
+  "why": "10 + 10 + 5 + 1 = 26 dirhams.",
+  "say": [
+   "Biggest first.",
+   "Count on: 10, 20, 25, 26.",
+   "It is 26 dirhams."
+  ],
+  "answer": "The total is 26 dirhams."
  }
 }

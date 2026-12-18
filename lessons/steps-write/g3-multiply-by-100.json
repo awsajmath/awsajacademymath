@@ -1,0 +1,31 @@
+{
+ "warm-2": {
+  "goal": "We find: the total of QR 5, QR 5 and 50 dh.",
+  "steps": [
+   "Count the notes in 5s: QR 5, QR 10.",
+   "Then the coin: 50 dh.",
+   "So the total is QR 10 and 50 dh."
+  ],
+  "why": "The notes make QR 10 and the coins make 50 dh.",
+  "say": [
+   "Notes first.",
+   "The notes make QR 10.",
+   "The coins make 50 dh.",
+   "It is QR 10 and 50 dh."
+  ],
+  "answer": "The total is QR 10 and 50 dh."
+ },
+ "wedo-2": {
+  "goal": "We find: how much money in all.",
+  "steps": [
+   "Count the notes in 100s: QR 100, QR 200, QR 300, QR 400, QR 500, QR 600.",
+   "So the total is QR 600."
+  ],
+  "why": "6 notes of QR 100 make QR 600.",
+  "say": [
+   "Count in 100s to 600.",
+   "It is QR 600."
+  ],
+  "answer": "The total is QR 600."
+ }
+}

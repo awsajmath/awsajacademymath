@@ -30,5 +30,292 @@
    "10 and 6 is 16."
   ],
   "answer": "8 + 8 = 16."
+ },
+ "warm-1": {
+  "goal": "We find: the total of QR 10 and QR 5.",
+  "steps": [
+   "Count on the notes: QR 10, QR 15.",
+   "So the total is QR 15."
+  ],
+  "why": "QR 10 + QR 5 = QR 15.",
+  "say": [
+   "Biggest first.",
+   "Count on: 10, 15.",
+   "It is QR 15."
+  ],
+  "answer": "The total is QR 15."
+ },
+ "pre-1": {
+  "goal": "We find: the total of 10 dh, 10 dh and 5 dh.",
+  "steps": [
+   "Start with the biggest coin: 10 dh.",
+   "Count on: 20, 25 dh.",
+   "So the total is 25 dh."
+  ],
+  "why": "10 + 10 + 5 = 25 dh.",
+  "say": [
+   "Biggest first.",
+   "Count on: 10, 20, 25.",
+   "It is 25 dh."
+  ],
+  "answer": "The total is 25 dh."
+ },
+ "ido-0": {
+  "goal": "We decide: are A and B the same amount?",
+  "steps": [
+   "Count A in 10s: 10, 20, 30, 40, 50, 60. A is 60 dh.",
+   "Count B: 50, 60. B is 60 dh.",
+   "60 dh and 60 dh are the same.",
+   "So A is 60 dh and B is 60 dh: circle same."
+  ],
+  "why": "Different coins can make the same value: both are 60 dh.",
+  "say": [
+   "A is 60 dh.",
+   "B is 60 dh.",
+   "They are the same."
+  ],
+  "answer": "A is 60 dh and B is 60 dh: the same.",
+  "note": "The coins are only in the picture; the guide counts A and B."
+ },
+ "ido-1": {
+  "goal": "We find: how many 5 dh coins are worth one 25 dh coin.",
+  "steps": [
+   "Count in 5s to 25: 5, 10, 15, 20, 25.",
+   "That is 5 jumps of 5.",
+   "So one 25 dh coin is worth the same as 5 coins of 5 dh."
+  ],
+  "why": "5 × 5 = 25 dh.",
+  "say": [
+   "Count in 5s.",
+   "5 jumps make 25.",
+   "It is 5 coins."
+  ],
+  "answer": "One 25 dh coin is worth the same as 5 coins of 5 dh."
+ },
+ "wedo-0": {
+  "goal": "We find: the set worth 30 dh.",
+  "steps": [
+   "Count A: 25, 30. A is 30 dh.",
+   "Count B: 10, 20, 25. B is 25 dh.",
+   "Count C: 10, 20, 21. C is 21 dh.",
+   "So circle A."
+  ],
+  "why": "Only A counts on to 30 dh.",
+  "say": [
+   "A is 30.",
+   "B is 25. C is 21.",
+   "Circle A."
+  ],
+  "answer": "Circle A.",
+  "note": "The coins are only in the picture; the guide gives the counts."
+ },
+ "wedo-1": {
+  "goal": "We find: how many QR 5 notes are worth QR 10.",
+  "steps": [
+   "Count in 5s to 10: 5, 10.",
+   "That is 2 jumps of 5.",
+   "So QR 10 is worth the same as 2 notes of QR 5."
+  ],
+  "why": "2 × 5 = 10.",
+  "say": [
+   "Count in 5s.",
+   "2 jumps make 10.",
+   "It is 2 notes."
+  ],
+  "answer": "QR 10 is worth the same as 2 notes of QR 5."
+ },
+ "wedo-2": {
+  "goal": "We find: the missing coin.",
+  "steps": [
+   "The whole is 75 dh. The part we have is 50 dh.",
+   "Count on from 50 to 75: 25.",
+   "So the missing coin is 25 dh."
+  ],
+  "why": "50 + 25 = 75.",
+  "say": [
+   "The whole is 75.",
+   "50 and 25 make 75.",
+   "The coin is 25 dh."
+  ],
+  "answer": "The missing coin is 25 dh.",
+  "note": "The coins are only in the picture; the guide gives the whole 75 dh and the part 50 dh."
+ },
+ "wedo-3": {
+  "goal": "We decide: are 5 coins always more money than 2 coins?",
+  "steps": [
+   "A has 5 coins. Add their values: 5 dh.",
+   "B has 2 coins. Add their values: 50 dh.",
+   "50 dh is more than 5 dh.",
+   "So circle False. 2 coins can be worth more."
+  ],
+  "why": "We add the values, not count the coins: A is 5 dh and B is 50 dh.",
+  "say": [
+   "A is 5 dh.",
+   "B is 50 dh.",
+   "It is false."
+  ],
+  "answer": "False. A is 5 dh, B is 50 dh. 2 coins can be worth more.",
+  "note": "The coins are only in the picture; the key says A is 5 dh and B is 50 dh."
+ },
+ "youdo-0": {
+  "goal": "We find: how many 5 dh coins are worth one 10 dh coin.",
+  "steps": [
+   "Count in 5s to 10: 5, 10.",
+   "That is 2 jumps of 5.",
+   "So one 10 dh coin is worth the same as 2 coins of 5 dh."
+  ],
+  "why": "2 × 5 = 10 dh.",
+  "say": [
+   "Count in 5s.",
+   "2 jumps make 10.",
+   "It is 2 coins."
+  ],
+  "answer": "One 10 dh coin is worth the same as 2 coins of 5 dh."
+ },
+ "youdo-3": {
+  "goal": "We find: the missing coin.",
+  "steps": [
+   "The whole is 60 dh. The part we have is 50 dh.",
+   "Count on from 50 to 60: 10.",
+   "So the missing coin is 10 dh."
+  ],
+  "why": "50 + 10 = 60.",
+  "say": [
+   "The whole is 60.",
+   "50 and 10 make 60.",
+   "The coin is 10 dh."
+  ],
+  "answer": "The missing coin is 10 dh.",
+  "note": "The coins are only in the picture; the guide gives the whole 60 dh and the part 50 dh."
+ },
+ "youdo-6": {
+  "goal": "We find: how much money Mo has, then 3 coins for it.",
+  "steps": [
+   "Count the 25s: 25, 50. Count on the 10s: 60, 70, 80.",
+   "Mo has 80 dh.",
+   "3 coins: start with 50 dh. 30 dh more: 25 dh and 5 dh.",
+   "Check: 50, 75, 80.",
+   "So Mo has 80 dh. 50, 25 and 5 dh make 80 dh too."
+  ],
+  "why": "50 + 25 + 5 = 80, the same as 25 + 25 + 10 + 10 + 10.",
+  "say": [
+   "Mo has 80 dh.",
+   "50, 75, 80.",
+   "Three coins make 80."
+  ],
+  "answer": "Mo has 80 dh. 50 dh, 25 dh and 5 dh make the same amount."
+ },
+ "exit-0": {
+  "goal": "We find: another way to make 70 dh.",
+  "steps": [
+   "50 + 10 + 10 = 70 dh.",
+   "Try 25 dh coins: 25, 50. 20 dh more: 10 and 10.",
+   "Check: 25, 50, 60, 70.",
+   "So 25 dh, 25 dh, 10 dh and 10 dh also make 70 dh."
+  ],
+  "why": "25 + 25 + 10 + 10 = 70, a different set of coins.",
+  "say": [
+   "Count to 70.",
+   "25, 50, 60, 70.",
+   "That is 70 dh."
+  ],
+  "answer": "25 dh, 25 dh, 10 dh and 10 dh make 70 dh.",
+  "note": "Exit answer key is empty; any other set that makes 70 dh is right (for example 25 + 25 + 10 + 10)."
+ },
+ "youdo-1": {
+  "goal": "We find: the set worth 20 dh.",
+  "steps": [
+   "Count set A, the biggest coin first. It makes 20 dh.",
+   "Count sets B and C the same way. They do not make 20 dh.",
+   "So circle A."
+  ],
+  "why": "Only A counts on to 20 dh.",
+  "say": [
+   "Count each set.",
+   "A makes 20.",
+   "Circle A."
+  ],
+  "answer": "Circle A.",
+  "note": "The coins are only in the picture; the key says A."
+ },
+ "youdo-2": {
+  "goal": "We find: how many QR 10 notes are worth QR 50.",
+  "steps": [
+   "Count in 10s to 50: 10, 20, 30, 40, 50.",
+   "That is 5 jumps of 10.",
+   "So QR 50 is worth the same as 5 notes of QR 10."
+  ],
+  "why": "5 × 10 = 50.",
+  "say": [
+   "Count in 10s.",
+   "5 jumps make 50.",
+   "It is 5 notes."
+  ],
+  "answer": "QR 50 is worth the same as 5 notes of QR 10."
+ },
+ "youdo-4": {
+  "goal": "We find: the one that is NOT 40 dh.",
+  "steps": [
+   "a) 25 + 10 + 5 = 40.",
+   "b) 10 + 10 + 10 + 10 = 40.",
+   "c) 25 + 5 + 5 + 5 = 40.",
+   "d) 25 + 10 + 1 = 36. Not 40.",
+   "So circle d) 25 + 10 + 1."
+  ],
+  "why": "a, b and c each make 40, but d makes 36.",
+  "say": [
+   "a, b, c make 40.",
+   "d makes 36.",
+   "Circle d."
+  ],
+  "answer": "Circle d) 25 + 10 + 1. It is 36 dh."
+ },
+ "youdo-5": {
+  "goal": "We find: 2 ways to make QR 15.",
+  "steps": [
+   "Way 1: start with QR 10. 5 more: a QR 5 note.",
+   "Way 1 is QR 10 + QR 5.",
+   "Way 2: use QR 5 notes. Count in 5s: 5, 10, 15.",
+   "So Way 2 is QR 5 + QR 5 + QR 5."
+  ],
+  "why": "10 + 5 = 15 and 3 × 5 = 15.",
+  "say": [
+   "10 and 5.",
+   "5, 10, 15.",
+   "Both make QR 15."
+  ],
+  "answer": "Way 1: QR 10 + QR 5. Way 2: QR 5 + QR 5 + QR 5."
+ },
+ "youdo-7": {
+  "goal": "We find: how 5 coins and 2 coins can be the same amount.",
+  "steps": [
+   "Pick a total: 50 dh.",
+   "Ali: 5 coins of 10 dh. 10, 20, 30, 40, 50.",
+   "Sara: 2 coins of 25 dh. 25, 50.",
+   "So Ali's 5 coins and Sara's 2 coins are both 50 dh."
+  ],
+  "why": "Coins have different values, so fewer coins can make the same amount.",
+  "say": [
+   "Ali: five 10s.",
+   "Sara: two 25s.",
+   "Both are 50 dh."
+  ],
+  "answer": "Ali: 10, 10, 10, 10, 10 dh. Sara: 25, 25 dh. Both are 50 dh."
+ },
+ "exit-1": {
+  "goal": "We find: the set worth the same as 50 dh.",
+  "steps": [
+   "Count set A, the biggest coin first. It makes 50 dh.",
+   "Count sets B and C. They do not make 50 dh.",
+   "So circle A."
+  ],
+  "why": "Only A counts on to 50 dh.",
+  "say": [
+   "Count each set.",
+   "A makes 50.",
+   "Circle A."
+  ],
+  "answer": "Circle A.",
+  "note": "The coins are only in the picture; the key says A."
  }
 }

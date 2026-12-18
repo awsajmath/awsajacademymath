@@ -32,5 +32,20 @@
    "90 + 40 = 130."
   ],
   "answer": "90 + 40 = 130."
+ },
+ "warm-3": {
+  "goal": "We find: the total of 25 dh, 10 dh and 5 dh.",
+  "steps": [
+   "Start with the biggest coin: 25 dh.",
+   "Count on: 35, 40 dh.",
+   "So the total is 40 dh."
+  ],
+  "why": "25 + 10 + 5 = 40 dh.",
+  "say": [
+   "Biggest first.",
+   "Count on: 25, 35, 40.",
+   "It is 40 dh."
+  ],
+  "answer": "The total is 40 dh."
  }
 }

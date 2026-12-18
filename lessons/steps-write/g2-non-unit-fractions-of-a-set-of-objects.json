@@ -274,5 +274,20 @@
    "2/5 of 25 is 10."
   ],
   "answer": "2/5 of 25 = 10."
+ },
+ "warm-3": {
+  "goal": "We find: the total of 50 dh, 25 dh, 10 dh and 5 dh.",
+  "steps": [
+   "Start with the biggest coin: 50 dh.",
+   "Count on: 75, 85, 90 dh.",
+   "So the total is 90 dirhams."
+  ],
+  "why": "50 + 25 + 10 + 5 = 90 dirhams.",
+  "say": [
+   "Biggest first.",
+   "Count on: 50, 75, 85, 90.",
+   "It is 90 dirhams."
+  ],
+  "answer": "The total is 90 dirhams."
  }
 }

@@ -28,5 +28,20 @@
    "Half of 10 is 5."
   ],
   "answer": "Half of 10 = 5."
+ },
+ "warm-2": {
+  "goal": "We find: the total of 50 dh, 25 dh and 25 dh.",
+  "steps": [
+   "Start with the biggest coin: 50 dh.",
+   "Count on: 75, 100 dh.",
+   "So the total is 100 dirhams."
+  ],
+  "why": "50 + 25 + 25 = 100 dirhams.",
+  "say": [
+   "Biggest first.",
+   "Count on: 50, 75, 100.",
+   "It is 100 dirhams."
+  ],
+  "answer": "The total is 100 dirhams."
  }
 }

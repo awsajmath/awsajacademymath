@@ -314,5 +314,20 @@
    "The card is 4 or 5."
   ],
   "answer": "The missing numerator can be 4 or 5."
+ },
+ "warm-3": {
+  "goal": "We find: the total of 25 dh, 25 dh, 10 dh and 5 dh.",
+  "steps": [
+   "Start with the biggest coin: 25 dh.",
+   "Count on: 50, 60, 65 dh.",
+   "So the total is 65 dirhams."
+  ],
+  "why": "25 + 25 + 10 + 5 = 65 dirhams.",
+  "say": [
+   "Biggest first.",
+   "Count on: 25, 50, 60, 65.",
+   "It is 65 dirhams."
+  ],
+  "answer": "The total is 65 dirhams."
  }
 }

@@ -120,5 +120,20 @@
    "10 more than 90 is 100."
   ],
   "answer": "10 more than 90 is 100."
+ },
+ "warm-1": {
+  "goal": "We find: the total of 25 dh, 10 dh, 5 dh and 1 dh.",
+  "steps": [
+   "Start with the biggest coin: 25 dh.",
+   "Count on: 35, 40, 41 dh.",
+   "So the total is 41 dirhams."
+  ],
+  "why": "25 + 10 + 5 + 1 = 41 dirhams.",
+  "say": [
+   "Biggest first.",
+   "Count on: 25, 35, 40, 41.",
+   "It is 41 dirhams."
+  ],
+  "answer": "The total is 41 dirhams."
  }
 }

@@ -46,5 +46,291 @@
    "60 − 10 = 50."
   ],
   "answer": "60 − 10 = 50."
+ },
+ "ido-0": {
+  "goal": "We find: how much money in all.",
+  "steps": [
+   "Count on the notes: QR 5, QR 6.",
+   "Then count on the coins in dirhams: 50, 100 dh.",
+   "That is 100 dh. Exchange 100 dh for QR 1.",
+   "So the total is QR 7."
+  ],
+  "why": "The notes make QR 6 and the coins make 100 dh, and 100 dh is QR 1.",
+  "say": [
+   "Notes first.",
+   "The notes make QR 6.",
+   "The coins make 100 dh.",
+   "It is QR 7."
+  ],
+  "answer": "The total is QR 7."
+ },
+ "ido-1": {
+  "goal": "We find: how much money in all.",
+  "steps": [
+   "Count on the notes: QR 10, QR 15.",
+   "Then count on the coins in dirhams: 25, 50, 75, 100 dh.",
+   "That is 100 dh. Exchange 100 dh for QR 1.",
+   "So the total is QR 16."
+  ],
+  "why": "The notes make QR 15 and the coins make 100 dh, and 100 dh is QR 1.",
+  "say": [
+   "Notes first.",
+   "The notes make QR 15.",
+   "The coins make 100 dh.",
+   "It is QR 16."
+  ],
+  "answer": "The total is QR 16."
+ },
+ "wedo-0": {
+  "goal": "We find: how much money in all.",
+  "steps": [
+   "Count the notes in 10s: QR 10, QR 20.",
+   "Then count on the coins in dirhams: 50, 100 dh.",
+   "That is 100 dh. Exchange 100 dh for QR 1.",
+   "So the total is QR 21."
+  ],
+  "why": "The notes make QR 20 and the coins make 100 dh, and 100 dh is QR 1.",
+  "say": [
+   "Notes first.",
+   "The notes make QR 20.",
+   "The coins make 100 dh.",
+   "It is QR 21."
+  ],
+  "answer": "The total is QR 21."
+ },
+ "wedo-1": {
+  "goal": "We find: how much money in all.",
+  "steps": [
+   "Count on the notes: QR 10, QR 15.",
+   "Then count on the coins in dirhams: 50, 75, 100 dh.",
+   "That is 100 dh. Exchange 100 dh for QR 1.",
+   "So the total is QR 16."
+  ],
+  "why": "The notes make QR 15 and the coins make 100 dh, and 100 dh is QR 1.",
+  "say": [
+   "Notes first.",
+   "The notes make QR 15.",
+   "The coins make 100 dh.",
+   "It is QR 16."
+  ],
+  "answer": "The total is QR 16."
+ },
+ "youdo-0": {
+  "goal": "We find: how much money in all.",
+  "steps": [
+   "Start with the note: QR 5.",
+   "Then count on the coins in dirhams: 50, 100 dh.",
+   "That is 100 dh. Exchange 100 dh for QR 1.",
+   "So the total is QR 6."
+  ],
+  "why": "The note is QR 5 and the coins make 100 dh, and 100 dh is QR 1.",
+  "say": [
+   "Notes first.",
+   "The note is QR 5.",
+   "The coins make 100 dh.",
+   "It is QR 6."
+  ],
+  "answer": "The total is QR 6."
+ },
+ "youdo-1": {
+  "goal": "We find: how much money in all.",
+  "steps": [
+   "Count on the notes: QR 10, QR 11.",
+   "Then count on the coins in dirhams: 25, 50, 75, 100 dh.",
+   "That is 100 dh. Exchange 100 dh for QR 1.",
+   "So the total is QR 12."
+  ],
+  "why": "The notes make QR 11 and the coins make 100 dh, and 100 dh is QR 1.",
+  "say": [
+   "Notes first.",
+   "The notes make QR 11.",
+   "The coins make 100 dh.",
+   "It is QR 12."
+  ],
+  "answer": "The total is QR 12."
+ },
+ "youdo-3": {
+  "goal": "We find: how much money in all.",
+  "steps": [
+   "Count on the notes: QR 10, QR 15.",
+   "Then count on the coins in dirhams: 50, 100, 110, 115 dh.",
+   "That is 115 dh. Exchange 100 dh for QR 1: QR 1 and 15 dh.",
+   "So the total is QR 16 and 15 dh."
+  ],
+  "why": "The notes make QR 15 and the coins make 115 dh, and 100 dh is QR 1.",
+  "say": [
+   "Notes first.",
+   "The notes make QR 15.",
+   "The coins make 115 dh.",
+   "It is QR 16 and 15 dh."
+  ],
+  "answer": "The total is QR 16 and 15 dh."
+ },
+ "youdo-4": {
+  "goal": "We find: how much money in all.",
+  "steps": [
+   "Count on the notes: QR 50, QR 60.",
+   "Then count on the coins in dirhams: 50, 100, 125 dh.",
+   "That is 125 dh. Exchange 100 dh for QR 1: QR 1 and 25 dh.",
+   "So the total is QR 61 and 25 dh."
+  ],
+  "why": "The notes make QR 60 and the coins make 125 dh, and 100 dh is QR 1.",
+  "say": [
+   "Notes first.",
+   "The notes make QR 60.",
+   "The coins make 125 dh.",
+   "It is QR 61 and 25 dh."
+  ],
+  "answer": "The total is QR 61 and 25 dh."
+ },
+ "exit-1": {
+  "goal": "We find: how much money in all.",
+  "steps": [
+   "Count the notes in 10s: QR 10, QR 20.",
+   "Then count on the coins in dirhams: 50, 100, 125 dh.",
+   "That is 125 dh. Exchange 100 dh for QR 1: QR 1 and 25 dh.",
+   "So the total is QR 21 and 25 dh."
+  ],
+  "why": "The notes make QR 20 and the coins make 125 dh, and 100 dh is QR 1.",
+  "say": [
+   "Notes first.",
+   "The notes make QR 20.",
+   "The coins make 125 dh.",
+   "It is QR 21 and 25 dh."
+  ],
+  "answer": "The total is QR 21 and 25 dh."
+ },
+ "pre-0": {
+  "goal": "We find: how many 50 dh coins make QR 1.",
+  "steps": [
+   "QR 1 is 100 dh.",
+   "Count in 50s to 100: 50, 100.",
+   "That is 2 jumps of 50.",
+   "So 2 coins of 50 dh make QR 1."
+  ],
+  "why": "2 × 50 = 100 dh.",
+  "say": [
+   "Count in 50s.",
+   "2 jumps make 100.",
+   "It is 2 coins."
+  ],
+  "answer": "2 coins of 50 dh make QR 1."
+ },
+ "wedo-2": {
+  "goal": "We find: the total, and circle it.",
+  "steps": [
+   "Count the notes first: QR 5, QR 6.",
+   "Then the coins: they make 100 dh.",
+   "100 dh is QR 1. QR 6 + QR 1 = QR 7.",
+   "So circle b) QR 7."
+  ],
+  "why": "The notes make QR 6 and the coins make 100 dh, QR 1: QR 7.",
+  "say": [
+   "Notes: QR 6.",
+   "Coins: 100 dh, QR 1.",
+   "It is QR 7."
+  ],
+  "answer": "Circle b) QR 7.",
+  "note": "The money is only in the picture; the guide counts notes 5, 6 and coins making QR 1."
+ },
+ "wedo-3": {
+  "goal": "We decide: is QR 10 and 4 coins of 25 dh QR 14?",
+  "steps": [
+   "Count the coins in 25s: 25, 50, 75, 100 dh.",
+   "100 dh is QR 1.",
+   "QR 10 + QR 1 = QR 11.",
+   "So circle False. The total is QR 11."
+  ],
+  "why": "4 coins of 25 dh are 100 dh, which is QR 1, not QR 4.",
+  "say": [
+   "25, 50, 75, 100.",
+   "That is QR 1.",
+   "The total is QR 11."
+  ],
+  "answer": "False. The total is QR 11, because 4 coins of 25 dh make 100 dh, QR 1."
+ },
+ "youdo-2": {
+  "goal": "We find: all the sets that make QR 1.",
+  "steps": [
+   "QR 1 is 100 dh.",
+   "Count each set in dirhams, the biggest coin first.",
+   "Sets A and C make 100 dh. Set B does not.",
+   "So circle A and C."
+  ],
+  "why": "A and C each count on to 100 dh, and 100 dh is QR 1.",
+  "say": [
+   "QR 1 is 100 dh.",
+   "Count each set.",
+   "A and C make 100."
+  ],
+  "answer": "Circle A and C.",
+  "note": "The coins in the sets are only in the picture; the key says A and C."
+ },
+ "youdo-6": {
+  "goal": "We find: who has more money.",
+  "steps": [
+   "Count Sara's money: QR 6.",
+   "Count Omar's money: QR 4 and 50 dh.",
+   "Compare the riyals: 6 is more than 4.",
+   "So Sara has more money. She has QR 6."
+  ],
+  "why": "QR 6 is more than QR 4 and 50 dh, which is less than QR 5.",
+  "say": [
+   "Sara has QR 6.",
+   "Omar has QR 4 and 50 dh.",
+   "Sara has more."
+  ],
+  "answer": "Sara has more money: QR 6.",
+  "note": "The money is only in the picture; the amounts are from the key."
+ },
+ "exit-0": {
+  "goal": "We find: how much money in all.",
+  "steps": [
+   "Count on the notes: QR 10, QR 11, QR 12.",
+   "Then count on the coins in dirhams: 50, 75, 100 dh.",
+   "That is 100 dh. Exchange 100 dh for QR 1.",
+   "So the total is QR 13."
+  ],
+  "why": "The notes make QR 12 and the coins make 100 dh, and 100 dh is QR 1.",
+  "say": [
+   "Notes first.",
+   "The notes make QR 12.",
+   "The coins make 100 dh.",
+   "It is QR 13."
+  ],
+  "answer": "The total is QR 13.",
+  "note": "Exit answer key is empty; the guide counts notes 10, 11, 12 and coins 50 + 25 + 25 = QR 1: QR 13."
+ },
+ "youdo-5": {
+  "goal": "We find: how much money Amna and Ali have in all.",
+  "steps": [
+   "Write 36 + 27 in columns.",
+   "Ones: 6 + 7 = 13. Write 3. Exchange 10 ones for 1 ten.",
+   "Tens: 3 + 2 + 1 = 6.",
+   "So they have QR 63 in all."
+  ],
+  "why": "36 + 27 = 63; check: 63 − 27 = 36.",
+  "say": [
+   "Ones: 13. Exchange.",
+   "Tens: 6.",
+   "They have QR 63."
+  ],
+  "answer": "They have QR 63 in all."
+ },
+ "youdo-7": {
+  "goal": "We find: how much money Huda has now.",
+  "steps": [
+   "2 coins of 50 dh: 50 + 50 = 100 dh.",
+   "100 dh is QR 1. QR 10 + QR 1 = QR 11.",
+   "Her mom gives QR 5: 11 + 5 = 16.",
+   "So Huda has QR 16 now."
+  ],
+  "why": "QR 10 + QR 1 + QR 5 = QR 16.",
+  "say": [
+   "Two 50s make QR 1.",
+   "QR 11, then add 5.",
+   "Huda has QR 16."
+  ],
+  "answer": "Huda has QR 16 now."
  }
 }

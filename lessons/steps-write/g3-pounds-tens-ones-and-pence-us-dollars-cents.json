@@ -1,0 +1,249 @@
+{
+ "youdo-1": {
+  "goal": "We find: how much money in all.",
+  "steps": [
+   "Count the QR 1 notes: QR 1, QR 2, QR 3, QR 4, QR 5, QR 6.",
+   "Then count on the coins in dirhams: 10, 20, 30 dh.",
+   "So the total is QR 6 and 30 dh."
+  ],
+  "why": "The notes make QR 6 and the coins make 30 dh.",
+  "say": [
+   "Notes first.",
+   "The notes make QR 6.",
+   "The coins make 30 dh.",
+   "It is QR 6 and 30 dh."
+  ],
+  "answer": "The total is QR 6 and 30 dh."
+ },
+ "youdo-2": {
+  "goal": "We find: how much money in all.",
+  "steps": [
+   "Count on the notes: QR 10, QR 11.",
+   "Then count on the coins in dirhams: 50, 60, 70 dh.",
+   "So the total is QR 11 and 70 dh."
+  ],
+  "why": "The notes make QR 11 and the coins make 70 dh.",
+  "say": [
+   "Notes first.",
+   "The notes make QR 11.",
+   "The coins make 70 dh.",
+   "It is QR 11 and 70 dh."
+  ],
+  "answer": "The total is QR 11 and 70 dh."
+ },
+ "ido-0": {
+  "goal": "We find: the amount in riyals and dirhams, and in dirhams.",
+  "steps": [
+   "Count the full hundred squares: 2. That is QR 2.",
+   "Count the small squares left: 34. That is 34 dh.",
+   "All the small squares: 100, 200, 234.",
+   "So it is QR 2 and 34 dh = 234 dh in all."
+  ],
+  "why": "Each hundred square is 100 dh, QR 1: 200 + 34 = 234.",
+  "say": [
+   "2 full squares: QR 2.",
+   "34 small squares: 34 dh.",
+   "234 dh in all."
+  ],
+  "answer": "QR 2 and 34 dh = 234 dh in all.",
+  "note": "The squares are only in the picture; the guide gives 2 full squares and 34 small squares."
+ },
+ "ido-1": {
+  "goal": "We find: the coins in dirhams, then the amount.",
+  "steps": [
+   "The note is QR 5.",
+   "Count the coins, the biggest first: 50, 75, 85, 86, 87 dh.",
+   "The coins make 87 dh.",
+   "So the coins are 87 dh. The amount is QR 5 and 87 dh."
+  ],
+  "why": "50 + 25 + 10 + 1 + 1 = 87 dh, and the note is QR 5.",
+  "say": [
+   "The note is QR 5.",
+   "The coins are 87 dh.",
+   "QR 5 and 87 dh."
+  ],
+  "answer": "87 dh. The amount is QR 5 and 87 dh."
+ },
+ "ido-2": {
+  "goal": "We find: each amount.",
+  "steps": [
+   "A: a QR 1 note and a 10 dh coin. QR 1 and 10 dh.",
+   "B: a QR 1 note and a 1 dh coin. QR 1 and 1 dh.",
+   "10 dh is 1 ten. 1 dh is 1 one.",
+   "So A is QR 1 and 10 dh. B is QR 1 and 1 dh."
+  ],
+  "why": "The notes make the riyals and the coins make the dirhams.",
+  "say": [
+   "A: QR 1 and 10 dh.",
+   "B: QR 1 and 1 dh.",
+   "10 dh is more."
+  ],
+  "answer": "A: QR 1 and 10 dh. B: QR 1 and 1 dh."
+ },
+ "wedo-0": {
+  "goal": "We find: the amount, from the chart.",
+  "steps": [
+   "Riyals: 1 ten and 3 ones. That is QR 13.",
+   "Dirhams: 0 tens and 5 ones. That is 5 dh.",
+   "Write the riyals, then the dirhams.",
+   "So it is QR 13 and 5 dh."
+  ],
+  "why": "1 ten and 3 ones is 13 riyals; 0 tens and 5 ones is 5 dirhams.",
+  "say": [
+   "Riyals: 13.",
+   "Dirhams: 5.",
+   "QR 13 and 5 dh."
+  ],
+  "answer": "QR 13 and 5 dh.",
+  "note": "The money is only in the picture; the key gives riyals 1 ten, 3 ones and dirhams 0 tens, 5 ones."
+ },
+ "wedo-1": {
+  "goal": "We find: 41 dh split into tens and ones.",
+  "steps": [
+   "Sara has QR 7 and 41 dh. Look at the dirhams: 41.",
+   "41 is 4 tens and 1 one.",
+   "4 tens is 40 dh. 1 one is 1 dh.",
+   "So 41 dh = 40 dh + 1 dh."
+  ],
+  "why": "40 + 1 = 41.",
+  "say": [
+   "41 is 4 tens, 1 one.",
+   "40 dh and 1 dh.",
+   "40 + 1 = 41."
+  ],
+  "answer": "41 dh = 40 dh + 1 dh."
+ },
+ "youdo-0": {
+  "goal": "We find: how many dirhams.",
+  "steps": [
+   "Count the full columns in 10s: 10, 20, 30, 40, 50.",
+   "Count the single squares: 9.",
+   "50 + 9 = 59.",
+   "So there are 59 dh."
+  ],
+  "why": "5 tens and 9 ones is 59.",
+  "say": [
+   "Count in 10s to 50.",
+   "Add 9 more.",
+   "It is 59 dh."
+  ],
+  "answer": "There are 59 dh.",
+  "note": "The squares are only in the picture; the guide counts 5 columns and 9 squares."
+ },
+ "youdo-3": {
+  "goal": "We find: the one that is the same as QR 3 and 7 dh.",
+  "steps": [
+   "Riyals: 3.",
+   "Dirhams: 7 ones, not 7 tens.",
+   "a) has 70 dh. c) is QR 37. d) is QR 7.",
+   "So circle b) QR 3 + 7 dh."
+  ],
+  "why": "QR 3 and 7 dh is 3 riyals and 7 dirhams.",
+  "say": [
+   "3 riyals.",
+   "7 dirhams.",
+   "Circle b."
+  ],
+  "answer": "Circle b) QR 3 + 7 dh."
+ },
+ "youdo-4": {
+  "goal": "We find: all the amounts equal to QR 2 and 50 dh.",
+  "steps": [
+   "QR 2 + 50 dh: yes.",
+   "QR 2 and 5 dh: 5 dh, not 50 dh. No.",
+   "QR 1 + QR 1 + 50 dh: QR 2 and 50 dh. Yes.",
+   "QR 25: no.",
+   "So circle the first and the third."
+  ],
+  "why": "QR 1 + QR 1 is QR 2, so both show QR 2 and 50 dh.",
+  "say": [
+   "QR 2 and 50 dh.",
+   "QR 1 and QR 1: QR 2.",
+   "Two of them match."
+  ],
+  "answer": "Circle QR 2 + 50 dh and QR 1 + QR 1 + 50 dh."
+ },
+ "youdo-6": {
+  "goal": "We find: how much money Huda and Ali have altogether.",
+  "steps": [
+   "Huda: QR 5 and 3 coins of 25 dh: QR 5 and 75 dh.",
+   "Ali: QR 1 and 2 coins of 10 dh: QR 1 and 20 dh.",
+   "Riyals: 5 + 1 = 6. Dirhams: 75 + 20 = 95.",
+   "So they have QR 6 and 95 dh altogether."
+  ],
+  "why": "95 dh is less than 100, so the riyals stay QR 6.",
+  "say": [
+   "Huda: QR 5 and 75 dh.",
+   "Ali: QR 1 and 20 dh.",
+   "QR 6 and 95 dh."
+  ],
+  "answer": "They have QR 6 and 95 dh altogether."
+ },
+ "exit-0": {
+  "goal": "We find: how much money in all.",
+  "steps": [
+   "Count the QR 1 notes: QR 1, QR 2, QR 3.",
+   "Then count on the coins in dirhams: 10, 20 dh.",
+   "So the total is QR 3 and 20 dh."
+  ],
+  "why": "The notes make QR 3 and the coins make 20 dh.",
+  "say": [
+   "Notes first.",
+   "The notes make QR 3.",
+   "The coins make 20 dh.",
+   "It is QR 3 and 20 dh."
+  ],
+  "answer": "The total is QR 3 and 20 dh.",
+  "note": "Exit answer key is empty; the guide says riyals 3, dirhams 20."
+ },
+ "exit-1": {
+  "goal": "We find: how much money in all.",
+  "steps": [
+   "Count the QR 1 notes: QR 1, QR 2, QR 3, QR 4.",
+   "Then the coin: 5 dh.",
+   "So the total is QR 4 and 5 dh."
+  ],
+  "why": "The notes make QR 4 and the coins make 5 dh.",
+  "say": [
+   "Notes first.",
+   "The notes make QR 4.",
+   "The coins make 5 dh.",
+   "It is QR 4 and 5 dh."
+  ],
+  "answer": "The total is QR 4 and 5 dh.",
+  "note": "Exit answer key is empty; the guide says riyals 4, dirhams 5 ones."
+ },
+ "youdo-5": {
+  "goal": "We decide: is QR 1 and 10 dh the same as QR 1 and 1 dh?",
+  "steps": [
+   "The riyals are the same: QR 1.",
+   "10 dh is 1 ten. 1 dh is 1 one.",
+   "10 dh is more than 1 dh.",
+   "So circle False. 10 dh is more than 1 dh."
+  ],
+  "why": "10 dirhams is 9 more than 1 dirham.",
+  "say": [
+   "Both have QR 1.",
+   "10 dh is a ten.",
+   "1 dh is a one."
+  ],
+  "answer": "False. 10 dh is 1 ten of dirhams. 1 dh is 1 one. 10 dh is more."
+ },
+ "youdo-7": {
+  "goal": "We find: 4 coins that make QR 1 and 10 dh.",
+  "steps": [
+   "QR 1 and 10 dh is 110 dh.",
+   "Start with the biggest coin: 50 dh. 60 dh is left for 3 coins.",
+   "25 + 25 + 10 = 60.",
+   "Check: 50, 75, 100, 110. That is 4 coins.",
+   "So draw 50 dh, 25 dh, 25 dh and 10 dh."
+  ],
+  "why": "50 + 25 + 25 + 10 = 110 dh, with 4 coins.",
+  "say": [
+   "It is 110 dh.",
+   "Start with 50.",
+   "50, 75, 100, 110."
+  ],
+  "answer": "Draw 50 dh, 25 dh, 25 dh and 10 dh."
+ }
+}

@@ -44,5 +44,309 @@
    "Half of 8 is 4."
   ],
   "answer": "Half of 8 is 4."
+ },
+ "warm-1": {
+  "goal": "We find: the total of 10 dh, 10 dh and 5 dh.",
+  "steps": [
+   "Start with the biggest coin: 10 dh.",
+   "Count on: 20, 25 dh.",
+   "So the total is 25 dh."
+  ],
+  "why": "10 + 10 + 5 = 25 dh.",
+  "say": [
+   "Biggest first.",
+   "Count on: 10, 20, 25.",
+   "It is 25 dh."
+  ],
+  "answer": "The total is 25 dh."
+ },
+ "pre-1": {
+  "goal": "We find: the total of 10 dh, 10 dh, 5 dh and 1 dh.",
+  "steps": [
+   "Start with the biggest coin: 10 dh.",
+   "Count on: 20, 25, 26 dh.",
+   "So the total is 26 dh."
+  ],
+  "why": "10 + 10 + 5 + 1 = 26 dh.",
+  "say": [
+   "Biggest first.",
+   "Count on: 10, 20, 25, 26.",
+   "It is 26 dh."
+  ],
+  "answer": "The total is 26 dh."
+ },
+ "ido-0": {
+  "goal": "We find: the notes that make QR 15.",
+  "steps": [
+   "Start with the biggest note that fits: QR 10.",
+   "QR 15 is 5 more than QR 10.",
+   "QR 10 + QR 5 = QR 15.",
+   "So circle QR 10 and QR 5."
+  ],
+  "why": "10 + 5 = 15, so the 2 notes make QR 15.",
+  "say": [
+   "Biggest first: QR 10.",
+   "Count on 5.",
+   "QR 10 and QR 5."
+  ],
+  "answer": "Circle QR 10 and QR 5."
+ },
+ "ido-1": {
+  "goal": "We find: the coins that make 35 dh.",
+  "steps": [
+   "Start with the biggest coin that fits: 25 dh.",
+   "Count on 10 from 25: 35.",
+   "25 + 10 = 35.",
+   "So circle 25 dh and 10 dh."
+  ],
+  "why": "25 + 10 = 35, so the 2 coins make 35 dh.",
+  "say": [
+   "Biggest first: 25.",
+   "Count on 10.",
+   "25 and 10 make 35."
+  ],
+  "answer": "Circle 25 dh and 10 dh."
+ },
+ "ido-2": {
+  "goal": "We find: 2 ways to make 40 dh.",
+  "steps": [
+   "Way 1: start with 25 dh. Count on 10, then 5: 35, 40.",
+   "Way 1 is 25 + 10 + 5.",
+   "Way 2: use only 10 dh coins. Count in 10s: 10, 20, 30, 40.",
+   "So Way 2 is 10 + 10 + 10 + 10."
+  ],
+  "why": "Both ways make 40: 25 + 10 + 5 = 40 and 4 × 10 = 40.",
+  "say": [
+   "25, 35, 40.",
+   "10, 20, 30, 40.",
+   "Both make 40 dh."
+  ],
+  "answer": "Way 1: 25 + 10 + 5. Way 2: 10 + 10 + 10 + 10."
+ },
+ "wedo-0": {
+  "goal": "We find: coins that make 30 dh.",
+  "steps": [
+   "Start with the biggest coin that fits: 25 dh.",
+   "30 is 5 more: add a 5 dh coin.",
+   "Check: 25, 30.",
+   "So circle 25 dh and 5 dh. (10 + 10 + 10 works too.)"
+  ],
+  "why": "25 + 5 = 30. Three 10s also make 30.",
+  "say": [
+   "Biggest first: 25.",
+   "Count on 5.",
+   "25 and 5 make 30."
+  ],
+  "answer": "25 dh and 5 dh make 30 dh (or 10 + 10 + 10)."
+ },
+ "wedo-1": {
+  "goal": "We find: the notes that make QR 20.",
+  "steps": [
+   "Start with a QR 10 note.",
+   "Count on 10 more: 10, 20.",
+   "QR 10 + QR 10 = QR 20.",
+   "So circle 2 QR 10 notes."
+  ],
+  "why": "10 + 10 = 20, so 2 QR 10 notes make QR 20.",
+  "say": [
+   "Start at 10.",
+   "Count on 10.",
+   "Two QR 10 notes."
+  ],
+  "answer": "Circle 2 QR 10 notes."
+ },
+ "wedo-2": {
+  "goal": "We decide: do the 3 coins make 3 dh?",
+  "steps": [
+   "Read each value: 1 dh, 5 dh, 10 dh.",
+   "Start with the biggest: 10. Count on: 15, 16.",
+   "The coins make 16 dh, not 3 dh.",
+   "So circle False. The coins make 16 dh."
+  ],
+  "why": "We add the values, not count the coins: 10 + 5 + 1 = 16.",
+  "say": [
+   "Read each value.",
+   "10, 15, 16.",
+   "It is false."
+  ],
+  "answer": "False. The coins make 16 dh."
+ },
+ "wedo-3": {
+  "goal": "We find: all the sets that make 60 dh.",
+  "steps": [
+   "Count set A, the biggest coin first. It makes 60 dh.",
+   "Count set B the same way. It makes 60 dh.",
+   "Count set C. It makes 50 dh, not 60.",
+   "So circle A and B."
+  ],
+  "why": "A and B each count on to 60; C stops at 50.",
+  "say": [
+   "Count each set.",
+   "A is 60. B is 60.",
+   "C is 50."
+  ],
+  "answer": "Circle A and B.",
+  "note": "The coins in sets A, B and C are only in the picture; the totals are from the key (C makes 50 dh)."
+ },
+ "youdo-1": {
+  "goal": "We find: the notes that make QR 6.",
+  "steps": [
+   "Start with the biggest note that fits: QR 5.",
+   "Count on 1: QR 6.",
+   "QR 5 + QR 1 = QR 6.",
+   "So circle QR 5 and QR 1."
+  ],
+  "why": "5 + 1 = 6, so the 2 notes make QR 6.",
+  "say": [
+   "Biggest first: QR 5.",
+   "Count on 1.",
+   "QR 5 and QR 1."
+  ],
+  "answer": "Circle QR 5 and QR 1."
+ },
+ "youdo-3": {
+  "goal": "We find: all the sets that make 75 dh.",
+  "steps": [
+   "Count set A, the biggest coin first. It makes 75 dh.",
+   "Count set B. It makes 75 dh.",
+   "Count set C. It makes 70 dh, not 75.",
+   "So circle A and B."
+  ],
+  "why": "A and B each count on to 75; C stops at 70.",
+  "say": [
+   "Count each set.",
+   "A is 75. B is 75.",
+   "C is 70."
+  ],
+  "answer": "Circle A and B.",
+  "note": "The coins in sets A, B and C are only in the picture; the totals are from the key (C makes 70 dh)."
+ },
+ "youdo-6": {
+  "goal": "We find: 2 coins that pay 60 dh.",
+  "steps": [
+   "Start with the biggest coin that fits: 50 dh.",
+   "60 − 50 = 10. We need 10 dh more.",
+   "A 10 dh coin fits.",
+   "So the 2 coins are 50 dh and 10 dh."
+  ],
+  "why": "50 + 10 = 60, and that is 2 coins.",
+  "say": [
+   "Biggest first: 50.",
+   "10 more makes 60.",
+   "50 dh and 10 dh."
+  ],
+  "answer": "The 2 coins are 50 dh and 10 dh."
+ },
+ "youdo-5": {
+  "goal": "We decide: do the 3 coins make 3 dh?",
+  "steps": [
+   "Read each value: 25 dh, 5 dh, 1 dh.",
+   "Start with the biggest: 25. Count on: 30, 31.",
+   "The coins make 31 dh, not 3 dh.",
+   "So circle False. The coins make 31 dh."
+  ],
+  "why": "We add the values, not count the coins: 25 + 5 + 1 = 31.",
+  "say": [
+   "Read each value.",
+   "25, 30, 31.",
+   "It is false."
+  ],
+  "answer": "False. The coins make 31 dh."
+ },
+ "youdo-7": {
+  "goal": "We find: the note Sara still needs.",
+  "steps": [
+   "Sara has QR 10 and QR 5: 10 + 5 = 15.",
+   "Count on from 15 to 20: 5 more.",
+   "A QR 5 note is 5 more.",
+   "So Sara needs QR 5 more: a QR 5 note."
+  ],
+  "why": "15 + 5 = 20, so a QR 5 note makes QR 20.",
+  "say": [
+   "Sara has QR 15.",
+   "15 to 20 is 5.",
+   "She needs QR 5."
+  ],
+  "answer": "Sara needs QR 5 more: a QR 5 note."
+ },
+ "youdo-0": {
+  "goal": "We find: coins that make 15 dh.",
+  "steps": [
+   "Start with the biggest coin that fits: 10 dh.",
+   "15 is 5 more: add a 5 dh coin.",
+   "Check: 10, 15.",
+   "So circle 10 dh and 5 dh."
+  ],
+  "why": "10 + 5 = 15, so the 2 coins make 15 dh.",
+  "say": [
+   "Biggest first: 10.",
+   "Count on 5.",
+   "10 and 5 make 15."
+  ],
+  "answer": "Circle 10 dh and 5 dh."
+ },
+ "youdo-2": {
+  "goal": "We find: coins that make 50 dh.",
+  "steps": [
+   "Start with a 25 dh coin.",
+   "50 is 25 more: add another 25 dh coin.",
+   "Check: 25, 50.",
+   "So circle the 2 coins of 25 dh."
+  ],
+  "why": "25 + 25 = 50.",
+  "say": [
+   "Start at 25.",
+   "Count on 25.",
+   "Two 25 dh coins."
+  ],
+  "answer": "Circle the 2 coins of 25 dh."
+ },
+ "exit-0": {
+  "goal": "We find: coins that make 35 dh.",
+  "steps": [
+   "Start with the biggest coin that fits: 25 dh.",
+   "35 is 10 more: add a 10 dh coin.",
+   "Check: 25, 35.",
+   "So circle 25 dh and 10 dh."
+  ],
+  "why": "25 + 10 = 35, so the 2 coins make 35 dh.",
+  "say": [
+   "Biggest first: 25.",
+   "Count on 10.",
+   "25 and 10 make 35."
+  ],
+  "answer": "Circle 25 dh and 10 dh.",
+  "note": "Exit answer key is empty; the guide gives 25 + 10 (or 25 + 5 + 5)."
+ },
+ "youdo-4": {
+  "goal": "We find: 2 ways to make 20 dh.",
+  "steps": [
+   "Way 1: start with 10 dh. 10 more: another 10 dh.",
+   "Check: 10, 20.",
+   "Way 2: use 5 dh coins. Count in 5s: 5, 10, 15, 20.",
+   "So Way 1: 10 + 10. Way 2: 5 + 5 + 5 + 5."
+  ],
+  "why": "10 + 10 = 20 and 4 × 5 = 20.",
+  "say": [
+   "10, 20.",
+   "5, 10, 15, 20.",
+   "Both make 20 dh."
+  ],
+  "answer": "Way 1: 10 + 10. Way 2: 5 + 5 + 5 + 5."
+ },
+ "exit-1": {
+  "goal": "We find: 2 ways to make QR 10.",
+  "steps": [
+   "Way 1: one QR 10 note.",
+   "Way 2: use QR 5 notes. Count in 5s: 5, 10.",
+   "So Way 1: QR 10. Way 2: QR 5 + QR 5."
+  ],
+  "why": "A QR 10 note is QR 10, and 5 + 5 = 10.",
+  "say": [
+   "One QR 10 note.",
+   "Or 5 and 5.",
+   "Both make QR 10."
+  ],
+  "answer": "Way 1: QR 10. Way 2: QR 5 + QR 5."
  }
 }

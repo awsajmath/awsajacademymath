@@ -30,5 +30,20 @@
    "The square has 4 sides."
   ],
   "answer": "The square has 4 sides."
+ },
+ "warm-2": {
+  "goal": "We find: the total of 25 dh, 10 dh, 5 dh and 5 dh.",
+  "steps": [
+   "Start with the biggest coin: 25 dh.",
+   "Count on: 35, 40, 45 dh.",
+   "So the total is 45 dirhams."
+  ],
+  "why": "25 + 10 + 5 + 5 = 45 dirhams.",
+  "say": [
+   "Biggest first.",
+   "Count on: 25, 35, 40, 45.",
+   "It is 45 dirhams."
+  ],
+  "answer": "The total is 45 dirhams."
  }
 }

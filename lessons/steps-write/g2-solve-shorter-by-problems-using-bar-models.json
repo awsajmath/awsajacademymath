@@ -15,5 +15,20 @@
    "50 − 30 = 20."
   ],
   "answer": "50 − 30 = 20."
+ },
+ "warm-0": {
+  "goal": "We find: the total of 50 dh and 25 dh.",
+  "steps": [
+   "Start with the biggest coin: 50 dh.",
+   "Count on: 75 dh.",
+   "So the total is 75 dirhams."
+  ],
+  "why": "50 + 25 = 75 dirhams.",
+  "say": [
+   "Biggest first.",
+   "Count on: 50, 75.",
+   "It is 75 dirhams."
+  ],
+  "answer": "The total is 75 dirhams."
  }
 }

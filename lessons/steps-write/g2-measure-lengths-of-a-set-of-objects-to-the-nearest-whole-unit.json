@@ -14,5 +14,20 @@
    "A pentagon has 5 sides."
   ],
   "answer": "A pentagon has 5 sides."
+ },
+ "warm-0": {
+  "goal": "We find: the total of 10 dh, 10 dh, 5 dh and 5 dh.",
+  "steps": [
+   "Start with the biggest coin: 10 dh.",
+   "Count on: 20, 25, 30 dh.",
+   "So the total is 30 dirhams."
+  ],
+  "why": "10 + 10 + 5 + 5 = 30 dirhams.",
+  "say": [
+   "Biggest first.",
+   "Count on: 10, 20, 25, 30.",
+   "It is 30 dirhams."
+  ],
+  "answer": "The total is 30 dirhams."
  }
 }

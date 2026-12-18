@@ -1,0 +1,17 @@
+{
+ "warm-3": {
+  "goal": "We find: the total of 25 dh, 25 dh and 10 dh.",
+  "steps": [
+   "Start with the biggest coin: 25 dh.",
+   "Count on: 50, 60 dh.",
+   "So the total is 60 dh."
+  ],
+  "why": "25 + 25 + 10 = 60 dh.",
+  "say": [
+   "Biggest first.",
+   "Count on: 25, 50, 60.",
+   "It is 60 dh."
+  ],
+  "answer": "The total is 60 dh."
+ }
+}

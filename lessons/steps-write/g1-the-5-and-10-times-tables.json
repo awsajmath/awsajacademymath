@@ -12,5 +12,18 @@
    "6 + 4 = 10."
   ],
   "answer": "6 + 4 = 10."
+ },
+ "warm-1": {
+  "goal": "We find: the total of 5 dh, 5 dh and 5 dh.",
+  "steps": [
+   "Count the 5 dh coins in 5s: 5, 10, 15 dh.",
+   "So the total is 15 dirhams."
+  ],
+  "why": "5 + 5 + 5 = 15 dirhams.",
+  "say": [
+   "Count in 5s: 5, 10, 15.",
+   "It is 15 dirhams."
+  ],
+  "answer": "The total is 15 dirhams."
  }
 }

@@ -314,5 +314,20 @@
    "1 part is 1/4."
   ],
   "answer": "Each rectangle is split into 4 equal parts a different way, and 1 part is 1/4."
+ },
+ "warm-2": {
+  "goal": "We find: the total of 50 dh, 25 dh and 10 dh.",
+  "steps": [
+   "Start with the biggest coin: 50 dh.",
+   "Count on: 75, 85 dh.",
+   "So the total is 85 dirhams."
+  ],
+  "why": "50 + 25 + 10 = 85 dirhams.",
+  "say": [
+   "Biggest first.",
+   "Count on: 50, 75, 85.",
+   "It is 85 dirhams."
+  ],
+  "answer": "The total is 85 dirhams."
  }
 }

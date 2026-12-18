@@ -12,5 +12,20 @@
    "100 more than 450 is 550."
   ],
   "answer": "100 more than 450 is 550."
+ },
+ "warm-3": {
+  "goal": "We find: the total of 50 dh, 10 dh, 10 dh and 5 dh.",
+  "steps": [
+   "Start with the biggest coin: 50 dh.",
+   "Count on: 60, 70, 75 dh.",
+   "So the total is 75 dh."
+  ],
+  "why": "50 + 10 + 10 + 5 = 75 dh.",
+  "say": [
+   "Biggest first.",
+   "Count on: 50, 60, 70, 75.",
+   "It is 75 dh."
+  ],
+  "answer": "The total is 75 dh."
  }
 }

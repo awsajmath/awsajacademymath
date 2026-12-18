@@ -13,5 +13,23 @@
    "1 hour is 60 minutes."
   ],
   "answer": "1 hour = 60 minutes."
+ },
+ "wedo-3": {
+  "goal": "We find: how many dirhams in all.",
+  "steps": [
+   "The coins are 25, 25, 25 and 10 dh.",
+   "Ones first: 5 + 5 + 5 = 15.",
+   "Tens: 20 + 10 + 20 + 20 = 70.",
+   "70 + 15 = 85.",
+   "So the money is 85 dirhams."
+  ],
+  "why": "25 + 25 + 25 + 10 = 85.",
+  "say": [
+   "Ones: 15.",
+   "Tens: 70.",
+   "It is 85 dirhams."
+  ],
+  "answer": "The money is 85 dirhams.",
+  "note": "The coins are only in the picture; the key adds tens 20 + 10 + 20 + 20 and ones 5 + 5 + 5."
  }
 }

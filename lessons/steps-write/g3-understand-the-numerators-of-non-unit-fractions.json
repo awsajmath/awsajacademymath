@@ -326,5 +326,20 @@
    "It is 3 sixths and 3 fourths."
   ],
   "answer": "The fractions are 3/6 and 3/4: the numerator 3 is the same, and the denominators 6 and 4 are different."
+ },
+ "warm-3": {
+  "goal": "We find: the total of 50 dh, 10 dh, 10 dh and 5 dh.",
+  "steps": [
+   "Start with the biggest coin: 50 dh.",
+   "Count on: 60, 70, 75 dh.",
+   "So the total is 75 dirhams."
+  ],
+  "why": "50 + 10 + 10 + 5 = 75 dirhams.",
+  "say": [
+   "Biggest first.",
+   "Count on: 50, 60, 70, 75.",
+   "It is 75 dirhams."
+  ],
+  "answer": "The total is 75 dirhams."
  }
 }

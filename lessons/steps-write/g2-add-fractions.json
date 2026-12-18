@@ -34,5 +34,20 @@
    "I shade 3 of the 7 parts."
   ],
   "answer": "Any 3 of the 7 parts are shaded."
+ },
+ "warm-2": {
+  "goal": "We find: the total of 50 dh, 10 dh, 10 dh, 5 dh and 1 dh.",
+  "steps": [
+   "Start with the biggest coin: 50 dh.",
+   "Count on: 60, 70, 75, 76 dh.",
+   "So the total is 76 dirhams."
+  ],
+  "why": "50 + 10 + 10 + 5 + 1 = 76 dirhams.",
+  "say": [
+   "Biggest first.",
+   "Count on: 50, 60, 70, 75, 76.",
+   "It is 76 dirhams."
+  ],
+  "answer": "The total is 76 dirhams."
  }
 }

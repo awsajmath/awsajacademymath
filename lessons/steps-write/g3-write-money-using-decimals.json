@@ -1,0 +1,70 @@
+{
+ "ido-0": {
+  "goal": "We find: the amount in riyals and dirhams, then as a decimal.",
+  "steps": [
+   "Count the notes: QR 3.",
+   "Count the coins, the biggest first: 25, 35, 45 dh.",
+   "Write QR 3 and 45 dh.",
+   "The dirhams go after the point: 3.45.",
+   "So QR 3 and 45 dh = QR 3.45."
+  ],
+  "why": "Dirhams are hundredths of a riyal: 45 dh is 0.45 of a riyal.",
+  "say": [
+   "Notes: QR 3.",
+   "Coins: 45 dh.",
+   "QR 3.45."
+  ],
+  "answer": "QR 3 and 45 dh = QR 3.45.",
+  "note": "The coins are only in the picture; the guide counts 25, 35, 45 dh."
+ },
+ "wedo-0": {
+  "goal": "We find: the amount as a decimal.",
+  "steps": [
+   "Count the notes: QR 10, QR 15.",
+   "Count the coins, the biggest first: they make 90 dh.",
+   "QR 15 and 90 dh. The dirhams go after the point.",
+   "So the amount is QR 15.90."
+  ],
+  "why": "Dirhams are hundredths of a riyal: 90 dh is 0.90.",
+  "say": [
+   "Notes: QR 15.",
+   "Coins: 90 dh.",
+   "QR 15.90."
+  ],
+  "answer": "The amount is QR 15.90.",
+  "note": "The coins are only in the picture; the key gives QR 15.90."
+ },
+ "youdo-0": {
+  "goal": "We find: the amount as a decimal.",
+  "steps": [
+   "Count the notes: QR 5, QR 6.",
+   "Count the coins, the biggest first: they make 62 dh.",
+   "QR 6 and 62 dh. The dirhams go after the point.",
+   "So the amount is QR 6.62."
+  ],
+  "why": "Dirhams are hundredths of a riyal: 62 dh is 0.62.",
+  "say": [
+   "Notes: QR 6.",
+   "Coins: 62 dh.",
+   "QR 6.62."
+  ],
+  "answer": "The amount is QR 6.62.",
+  "note": "The coins are only in the picture; the key gives QR 6.62."
+ },
+ "youdo-5": {
+  "goal": "We find: notes and coins that show QR 6.46.",
+  "steps": [
+   "QR 6.46 is QR 6 and 46 dh.",
+   "Notes for QR 6: QR 5 and QR 1.",
+   "Coins for 46 dh: 25, 10, 10, 1. Count on: 25, 35, 45, 46.",
+   "So draw QR 5, QR 1, 25 dh, 10 dh, 10 dh and 1 dh."
+  ],
+  "why": "QR 5 + QR 1 = QR 6, and 25 + 10 + 10 + 1 = 46 dh.",
+  "say": [
+   "QR 6 and 46 dh.",
+   "Notes: QR 5, QR 1.",
+   "Coins make 46 dh."
+  ],
+  "answer": "Draw QR 5, QR 1, 25 dh, 10 dh, 10 dh and 1 dh."
+ }
+}
