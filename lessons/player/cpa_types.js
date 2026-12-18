@@ -3,7 +3,7 @@
    steps, each with its own picture. A problem no template reads keeps the lines from its Concrete/visual card.
    Look: Tim's approved /mnt/project-files/large/L6/q/steps-make-see-write.png (given numbers in colored boxes: the first
    red, the second blue; moves in gold; the answer is never shaded).
-   Types built: make-10-to-add, number-bonds, times-table-array, count-sequence, shapes-2d, fraction-of-shape, add-sub-one-place, rounding, quick-fact, time-durations, fraction-of-set, count-money, powers-of-10, number-line-position, count-objects, factors-multiples-primes, convert-units. */
+   Types built: make-10-to-add, number-bonds, times-table-array, count-sequence, shapes-2d, fraction-of-shape, add-sub-one-place, rounding, quick-fact, time-durations, fraction-of-set, count-money, powers-of-10, number-line-position, count-objects, factors-multiples-primes, convert-units, compare-measures. */
 (function () {
   'use strict';
   if (window.AwsajCPATypes) return;
@@ -3270,6 +3270,341 @@
     // conversions always get Make it, open (K-3 always; G4-G5 conversions, DECIDED)
     return { type: 'convert-units', make: quick ? [] : make, see: quick ? [tasks.length > 1 ? Object.assign({}, s0.qk, { text: `${s0.qk.text} Do the same for the others.` }) : s0.qk] : see, full: true };
   }
+
+
+  /* ---------------------------------------------------------------- compare-measures: compare and order lengths, heights, masses, capacities and volumes (K-G5)
+     Follows the cards: two things lined up from the same start line (lengths), stood on the same floor (heights), put on a
+     balance (mass: down is heavier, up is lighter), filled with cups or poured into the same size cups (capacity and
+     volume); amounts with units are made with cube trains, meter sticks, 1 kg bags, 100 g weights, 1 L bottles or a jug,
+     changed to the same unit first when the units differ (1 m = 100 cm, reusing convert-units' facts), drawn as bars from
+     one start line, then compared: one verdict for each thing, then "So ...". The words (heavier, longer, holds more ...)
+     and the symbols <, > and = are the card's own. No step or picture says which one it is: the card's picture is read by
+     the student (the scale's tilt, the water line, where each one ends). Claims, true or false, draw, describe words,
+     full / empty words, reading a scale for its own sake, differences and stories stay out. */
+  const CM_BASE = { mm: ['length', 1], cm: ['length', 10], m: ['length', 1000], km: ['length', 1e6], g: ['mass', 1], kg: ['mass', 1000], mL: ['cap', 1], L: ['cap', 1000], cup: ['cap', 0], cube: ['cube', 1] };
+  const CM_QRX = /(\d{1,3}(?:,\d{3})+|\d+)\s?(mm|cm|km|m|kg|g|mL|ml|L|cups?|cubes?)(?![\w²³])/g;
+  const cmU = u => u === 'ml' ? 'mL' : /^cups?$/.test(u) ? 'cup' : /^cubes?$/.test(u) ? 'cube' : u;
+  // the amounts in a piece of text: [{lab, v (in mm, g or mL), u, big, small}]; mixed: "12 kg 750 g" is one amount
+  function cmQty(s, mixed) {
+    const tk = [...String(s).matchAll(CM_QRX)].map(m => ({ n: +m[1].replace(/,/g, ''), u: cmU(m[2]), i: m.index, e: m.index + m[0].length, raw: m[0] }));
+    const out = [];
+    for (let k = 0; k < tk.length; k++) { const a = tk[k], b = tk[k + 1];
+      const rel = b && mixed && /^\s+$/.test(s.slice(a.e, b.i)) && CU_F[`${a.u}>${b.u}`] && b.n < CU_F[`${a.u}>${b.u}`];
+      if (rel) { out.push({ lab: `${a.raw} ${b.raw}`, v: a.n * CM_BASE[a.u][1] + b.n * CM_BASE[b.u][1], u: b.u, big: a, small: b, mixed: true }); k++; }
+      else out.push({ lab: a.raw, v: CM_BASE[a.u] ? a.n * (CM_BASE[a.u][1] || 1) : a.n, u: a.u, n: a.n }); }
+    return out;
+  }
+  const cmNb = s => String(s).replace(/(\d) (?=[a-zA-Z])/g, '$1\u00a0');
+  // a balance scale: o.tilt -1 left down, 0 level; o.l / o.r labels on the pans; o.rule: "down: heavier" / "up: lighter" under the pans
+  function cmBalance(o) {
+    o = o || {}; const W = 520, cx = W / 2, py = 120, dy = (o.tilt || 0) * 26, xl = cx - 160, xr = cx + 160, yl = py - dy, yr = py + dy;
+    let s = `<polygon points="${cx - 34},230 ${cx + 34},230 ${cx + 9},${py} ${cx - 9},${py}" fill="#9AA3AD" stroke="${INK}" stroke-width="2"/>`;
+    s += `<line x1="${xl}" y1="${yl}" x2="${xr}" y2="${yr}" stroke="${INK}" stroke-width="7" stroke-linecap="round"/><circle cx="${cx}" cy="${py}" r="9" fill="${INK}"/>`;
+    [[xl, yl, o.l, o.rule ? (o.tilt < 0 ? 'down: heavier' : 'up: lighter') : null], [xr, yr, o.r, o.rule ? (o.tilt < 0 ? 'up: lighter' : 'down: heavier') : null]].forEach(([x, y, lab, rl]) => {
+      s += `<line x1="${x}" y1="${y}" x2="${x}" y2="${y + 14}" stroke="${INK}" stroke-width="3"/><path d="M${x - 70},${y + 14} L${x + 70},${y + 14} Q${x},${y + 40} ${x - 70},${y + 14} Z" fill="#C9CCD1" stroke="${INK}" stroke-width="2"/>`;
+      if (lab) s += txt(x, y - 22, cmNb(lab), { size: Math.min(22, Math.floor(260 / Math.max(6, String(lab).length))), fill: BLUE });
+      if (rl) s += txt(x, y + 66, rl, { size: 20, fill: /heavier/.test(rl) ? RED : BLUE }); });
+    return svg(W, 250, s);
+  }
+  // things lined up from one start line (red, dashed); rows [{lab, f}] (f: share of the width, or null = the end not shown: "?")
+  function cmStrips(rows, o) {
+    o = o || {}; const W = 600, x0 = 150, BW = W - x0 - 40, rh = 62, H = 40 + rows.length * rh + (o.foot ? 40 : 6); let s = '';
+    s += `<line x1="${x0}" x2="${x0}" y1="18" y2="${30 + rows.length * rh}" stroke="${RED}" stroke-width="3" stroke-dasharray="7 5"/>` + txt(x0, H - 18, o.foot || '', { size: 16, w: 600, fill: RED });
+    const cols = [BLUE, '#2E7D32', '#EF6C00', '#6A1B9A'];
+    rows.forEach((r, i) => { const y = 30 + i * rh, col = cols[i % 4];
+      s += txt(x0 - 14, y + 20, cmNb(r.lab), { size: Math.min(20, Math.floor(230 / Math.max(5, String(r.lab).length))), anchor: 'end', fill: col });
+      if (r.f == null) { s += `<rect x="${x0}" y="${y}" width="${BW * .55}" height="40" rx="5" fill="${col}" fill-opacity=".85" stroke="${INK}" stroke-width="2"/>`;
+        s += `<rect x="${x0 + BW * .55}" y="${y}" width="${BW * .38}" height="40" rx="5" fill="#fff" stroke="${MUTE}" stroke-width="2" stroke-dasharray="6 5"/>` + txt(x0 + BW * .74, y + 21, '?', { size: 24, fill: '#6E4300' }); }
+      else s += `<rect x="${x0}" y="${y}" width="${Math.max(6, BW * r.f)}" height="40" rx="5" fill="${col}" fill-opacity=".85" stroke="${INK}" stroke-width="2"/>`; });
+    return svg(W, H, s);
+  }
+  // a 2-column chart (big unit | small unit) for 2 mixed amounts, one under the other
+  function cmChart(qs, labs) {
+    const W = 460, rh = 56, H = 70 + qs.length * rh; let s = '';
+    s += `<rect x="150" y="14" width="280" height="${H - 24}" rx="6" fill="#fff" stroke="${INK}" stroke-width="2"/><line x1="290" x2="290" y1="14" y2="${H - 10}" stroke="${INK}" stroke-width="2"/><line x1="150" x2="430" y1="56" y2="56" stroke="${INK}" stroke-width="2"/>`;
+    s += txt(220, 36, qs[0].big.u, { size: 20 }) + txt(360, 36, qs[0].small.u, { size: 20 });
+    qs.forEach((q, i) => { const y = 56 + rh / 2 + i * rh, col = i ? BLUE : RED;
+      s += txt(136, y, String(labs[i]).includes(':') ? String(labs[i]).split(':')[0] : '', { size: 18, anchor: 'end', fill: col }) + txt(220, y, fmt(q.big.n), { size: 24, fill: col }) + txt(360, y, fmt(q.small.n), { size: 24, fill: col }); });
+    return svg(W, H, s);
+  }
+  // things stood on one floor line: cols [{lab, f}] (f null: the top not shown)
+  function cmTall(cols, o) {
+    o = o || {}; const W = Math.max(360, 80 + cols.length * 130), Hb = 200, fy = 230; let s = `<line x1="20" x2="${W - 20}" y1="${fy}" y2="${fy}" stroke="${RED}" stroke-width="3" stroke-dasharray="7 5"/>` + txt(W - 24, fy + 50, 'the same floor', { size: 15, w: 600, fill: RED, anchor: 'end' });
+    const cl = [BLUE, '#2E7D32', '#EF6C00', '#6A1B9A'];
+    cols.forEach((c, i) => { const x = 60 + i * 130, col = cl[i % 4];
+      if (c.f == null) { s += `<rect x="${x}" y="${fy - Hb * .5}" width="60" height="${Hb * .5}" fill="${col}" fill-opacity=".85" stroke="${INK}" stroke-width="2"/>`;
+        s += `<rect x="${x}" y="${fy - Hb * .9}" width="60" height="${Hb * .4}" fill="#fff" stroke="${MUTE}" stroke-width="2" stroke-dasharray="6 5"/>` + txt(x + 30, fy - Hb * .7, '?', { size: 24, fill: '#6E4300' }); }
+      else s += `<rect x="${x}" y="${fy - Hb * c.f}" width="60" height="${Hb * c.f}" fill="${col}" fill-opacity=".85" stroke="${INK}" stroke-width="2"/>`;
+      s += txt(x + 30, fy + 22, cmNb(c.lab), { size: 18, fill: col }); });
+    return svg(W, fy + 66, s);
+  }
+  // cups the same size, side by side: the water line in each still to read ("?")
+  function cmCups(labs) {
+    const W = Math.max(360, 60 + labs.length * 150); let s = '';
+    labs.forEach((l, i) => { const x = 50 + i * 150, y = 40, w = 100, h = 150;
+      s += `<path d="M${x} ${y}L${x + 10} ${y + h}H${x + w - 10}L${x + w} ${y}" fill="none" stroke="${INK}" stroke-width="3"/>`;
+      s += `<line x1="${x + 4}" x2="${x + w - 4}" y1="${y + h * .45}" y2="${y + h * .45}" stroke="${BLUE}" stroke-width="2.4" stroke-dasharray="6 5"/>` + txt(x + w / 2, y + h * .45 - 16, '?', { size: 22, fill: '#6E4300' });
+      s += txt(x + w / 2, y + h + 26, cmNb(l), { size: 18, fill: BLUE }); });
+    return svg(W, 246, s);
+  }
+  const CM_WORDS = /^(heav(y|ier|iest)|light(er|est)?|long(er|est)?|short(er|est)?|tall(er|est)?|more|less|most|least|the same( mass)?|yes|no|true|false|[<>=]|bigger|smaller|greater|full|empty)$/i;
+  T.push({ id: 'compare-measures', match(t, ctx) {
+    ctx = ctx || {};
+    const tagEl = ctx.el && ctx.el.querySelector ? ctx.el.querySelector('.wtag') : null, tag = tagEl ? tagEl.textContent.trim() : '';
+    if (tag && t.startsWith(tag)) t = t.slice(tag.length).trim();
+    t = t.replace(/^[★\s]+/, '').replace(/\s+/g, ' ').trim();
+    const G = String(ctx.grade || (window.LESSON || {}).grade || '').toUpperCase(), gn = G === 'K' ? 0 : +G.replace(/^G/, '');
+    if (!(gn >= 0 && gn <= 5)) return null;
+    const lid = String((window.LESSON || {}).id || '').toLowerCase().replace(/_/g, '-');
+    if (/true|false|\bsays?\b|\bthinks?\b|explain|\bdraw\b|words? for|\bcould\b|how much|how many|difference|\bfind\b|read the|\bmeasure (?!both)|minutes?|hours?|seconds?|\bhands?\b|clock|\btime\b|riyals?|\bdh\b|\bQR\b|money|coins?|fraction|\d\/\d|can we|half|nearly|empty|\bfull\b|level|do not start|not the same|altogether|total|[+−×÷]|price|cost|number line|unit|inch|feet|foot|yards?|perimeter|area|angle|degree|°|\bcheck\b|bigger or smaller|\bstory\b|\bwhy\b|which word|how (?:long|tall|heavy)\b|\bwho is the|between 2 marks|than .+ and (?:shorter|taller|longer|heavier|lighter) than|picture that shows|\bname with\b|\d\.\d|cuts? off|\bnow\b|\brest\b|\bleft\b|in (?:mm|cm|m|km|g|kg|mL|L)\?|blocks?\b|cm³|times\b|scale factor|table|activity|takes|distance|\w+ is \d+ more than|\bbar in\b|(?:cm|m|g|kg|mL|L) or (?:cm|m|g|kg|mL|L)\b|\b(?:centi|milli|kilo)?(?:meters?|grams?|liters?)\b|less than ?greater than|greater than ?less than/i.test(t)) return null;
+    if (/^count the (?:cubes|cups)\.?$|balances cubes\.?$/i.test(t)) return null;
+    const quick = ctx.mode === 'quick', el = ctx.el && ctx.el.querySelectorAll ? ctx.el : null;
+    const choices = el ? [...el.querySelectorAll('.sch, .spick')].map(x => x.textContent.replace(/\s+/g, ' ').trim()).filter(Boolean) : [];
+    if (/inch|\d\/\d|[¼½¾⅓⅔⅛]|\d\.\d/i.test(choices.join(' '))) return null;
+    const svgt = el ? [...el.querySelectorAll('svg text')].map(x => x.textContent.trim()).filter(Boolean) : [];
+    const nsvg = el ? el.querySelectorAll('svg').length : 0;
+    const card = ctx.card || {}, cardTxt = [card.tp || ''].concat(card.make || [], card.see || []).join(' ');
+    const sym = /<, > or =|greater than or less than/.test(t);
+    const ordM = /^Order(?: the)?(?: (?!from\b|by\b)(\w+))?(?: by (\w+))?(?: from (?:the )?(\w+) to (?:the )?(\w+)(?: water)?)?\.?(?: Write the letters\.)?(?: (?:Start with(?: the)? (\w+)))?/i.exec(t);
+    const ordSt = ordM ? ((ordM[5] || ordM[3] || (/Least first/i.test(t) ? 'least' : '')) || '').toLowerCase() : '';
+    // ---- the question: which attribute and which way
+    const ASK = [[/heaviest/i, 'mass', 1, 'heaviest'], [/heavier|\bheavy\b/i, 'mass', 1, 'heavier'], [/lightest/i, 'mass', -1, 'lightest'], [/lighter|\blight\b/i, 'mass', -1, 'lighter'],
+      [/tallest/i, 'height', 1, 'tallest'], [/taller|\btall\b/i, 'height', 1, 'taller'], [/longest/i, 'length', 1, 'longest'], [/longer|\blong\b/i, 'length', 1, 'longer'],
+      [/shortest/i, 'len?', -1, 'shortest'], [/shorter|\bshort\b/i, 'len?', -1, 'shorter'],
+      [/greatest capacity|hold the most/i, 'cap', 1, 'greatest capacity'], [/greater capacity|holds? more|can hold more/i, 'cap', 1, 'greater capacity'], [/smallest capacity/i, 'cap', -1, 'smallest capacity'], [/smaller capacity|holds? less/i, 'cap', -1, 'smaller capacity'],
+      [/most (?:water|juice)/i, 'vol', 1, 'most water'], [/more (?:water|juice)|glass has more/i, 'vol', 1, 'more water'], [/least (?:water|juice)/i, 'vol', -1, 'least water'], [/less (?:water|juice)/i, 'vol', -1, 'less water'],
+      [/greatest volume/i, 'vol', 1, 'greatest volume'], [/greater volume/i, 'vol', 1, 'greater volume']];
+    const pairQ = /(heavier|longer|taller|more)\W*(?:or\W*)?(lighter|shorter|less)/i.test(t);
+    const ask = pairQ ? null : ASK.find(a => a[0].test(t));
+    const heightish = !/length|\blong|lines?\b|bars?\b|ribbons?|pencils?|trains?/i.test(t) && (/\btall|height|towers?\b|\btrees?\b|flowers?|plants?|buildings?|bookcase|chair|door/i.test(t) || /height/.test(lid) && !/length/.test(lid));
+    let attr = ask ? (ask[1] === 'len?' ? (heightish ? 'height' : 'length') : ask[1]) : null;
+    const wordCh = choices.filter(c => CM_WORDS.test(c) || /^(the same mass|taller|shorter)$/i.test(c));
+    if (!attr && wordCh.length >= 2) { const w = wordCh.join(' '); attr = /heav|light|same mass/i.test(w) ? 'mass' : /tall/i.test(w) ? 'height' : /long|short/i.test(w) ? 'length' : /more|less/i.test(w) && /volume|water|juice|glass|jug|bottle/i.test(t) ? 'vol' : null; }
+    if (!attr && /volume|water|juice|glass/i.test(t + ' ' + lid) && (sym || ordM)) attr = /g4|g5|cm³|cubes/i.test(G + t + cardTxt) && /volume/.test(lid) && gn >= 3 ? 'cubes' : 'vol';
+    if (!attr && /capacity/i.test(t + ' ' + lid) && (sym || ordM)) attr = 'cap';
+    if (!attr && /mass|heav/i.test(lid + t) && (sym || ordM)) attr = 'mass';
+    if (!attr && /length|height|long|tall/i.test(lid + t) && (sym || ordM)) attr = /height|tall/i.test(lid + t) ? 'height' : 'length';
+    if (ordM && !attr) { const w = (ordM[1] || '') + ' ' + (ordM[2] || '') + ' ' + t; attr = /mass/i.test(w) ? 'mass' : /height|tower|tall/i.test(w) ? 'height' : /length|line|bar|ribbon/i.test(w) ? 'length' : /volume|glass|water/i.test(w) ? 'vol' : /capacity/i.test(w) ? 'cap' : null; }
+    // amounts written in the words (not a helper fact "1 L = mL" or "100 mm = cm")
+    const tq = t.replace(/([a-zA-Z])([a-d]\))/g, '$1 $2').replace(/^Compare the .+? and 1 m\b/, '').replace(/\b\d[\d,]*\s?(?:mm|cm|km|m|kg|g|mL|ml|L) = (?:mm|cm|km|m|kg|g|mL|ml|L)\b/g, ' ').replace(/^.*?\?\s*(?=\d)/, m => /or \d/.test(m) ? ' ' : m);
+    let qs = sym ? (cmQty(tq, true).length === 2 ? cmQty(tq, true) : cmQty(tq, false)) : cmQty(tq, true);
+    if (choices.length >= 2 && choices.every(c => cmQty(c, true).length === 1 && cmQty(c, true)[0].lab.length >= c.length - 1)) qs = choices.map(c => cmQty(c, true)[0]);   // the card's own choice boxes
+    { const seen = new Set(); qs = qs.filter(q => { const k = q.lab; if (seen.has(k) && !sym) return false; seen.add(k); return true; }); }
+    if (sym && qs.length > 2) return null;
+    const helper = /\d\s?(?:mm|cm|km|m|kg|g|mL|ml|L) = (mm|cm|km|m|kg|g|mL|ml|L)\b/.exec(t);
+    // the things compared (names or letters)
+    let names = choices.filter(c => !CM_WORDS.test(c) && !wordCh.includes(c) && !cmQty(c).length && c.length <= 20 && !/^(A|B|C|D)$/.test(c) || /^(A|B|C|D)$/.test(c));
+    const letters = [...new Set(svgt.filter(x => /^[A-D]$/.test(x)))].sort();
+    if (!names.length) { let m;
+      const thanS = (t.replace(/\b(heavier lighter|longer shorter|taller shorter|more less)\b/g, ' ').replace(/\s+/g, ' ').split(/(?<=\.) /).find(x => / than /.test(x)) || '');
+      if ((m = /^(?:The )?(.+?) (?:is|has) (?:water )?(?:than|water than) (?:the )?(.+?)\.?$/i.exec(thanS.replace(/^(?:Complete|Circle the words?)\. /, '')))) names = [m[1].replace(/^(?:volume in|Circle the word\. )/i, '').trim(), m[2].replace(/\. .*$/, '').trim()];
+      else if ((m = /^(?:The )?([A-Z]?\w+(?: [A-D])?) and (?:the )?(\w+(?: [A-D])?) (?:start|stand)/.exec(t))) names = [m[1], m[2]];
+      else if ((m = /^Compare the (.+?) and (1 m)\b/i.exec(t))) names = [m[1], m[2]];
+      else if (letters.length >= 2) names = letters; }
+    names = names.map(n => n.replace(/^[a-d]\)\s*/, '').replace(/\s*\([^)]*\)\s*/g, ' ').trim().replace(/^(the|a)\s+/i, '').replace(/^volume in /i, '').replace(/^(Glass|Jug|Bottle|Tower) ([A-D])$/, (m0, a, b) => a.toLowerCase() + ' ' + b)).filter(n => n && n.length <= 24);
+    if (names.length === 1 || names.length > 4) names = [];
+    const the = n => /^[A-D]$/.test(n) ? n : /^(glass|jug|bottle|tower|bar|line) [A-D]$/i.test(n) ? n : /^[A-Z][a-z]+$/.test(n) && !/^(The)$/.test(n) ? n : /^\d/.test(n) ? n : `the ${n}`;
+    const cardMake = (card.make || []).filter(x => String(x).trim()).length > 0;
+    const out = (kind, make, see, qk) => ({ type: 'compare-measures', kind, make: quick || gn >= 4 && !cardMake ? [] : make, see: quick ? [qk || see[see.length - 1]] : see, full: gn <= 3 });
+    const glue = arr => arr.length <= 2 ? arr.join(' and ') : arr.slice(0, -1).join(', ') + ' and ' + arr[arr.length - 1];
+    const sameCh = choices.find(c => /\bthe same\b/i.test(c) && !/mass/i.test(c));
+    const orSame = sameCh ? ` If they are the same, circle "${sameCh.replace(/^the/, 'the')}".` : '';
+    const oneW = a => /^(more|less) /.test(a) ? `the one with ${a}` : /capacity|water|volume/.test(a) ? `the one with the ${a}` : `the ${a} one`;
+    // ---- amounts with units: write <, > or =, circle one, order, all longer than ...
+    const qAttr = qs.length && qs.every(q => CM_BASE[q.u]) ? CM_BASE[qs[0].u][0] : null;
+    const allThan = /^Circle all (?:the )?(\w+) (longer|shorter|heavier|lighter|taller) than (.+?)\.\s*(.+)$/i.exec(t);
+    if (allThan) {
+      const ref = cmQty(allThan[3], true)[0]; let list = choices.length >= 3 ? choices.map(c => cmQty(c, true)[0]).filter(Boolean) : cmQty(allThan[4], true);
+      if (!ref || list.length < 3 || list.some(q => CM_BASE[q.u][0] !== CM_BASE[ref.u][0])) return null;
+      const w = allThan[2].toLowerCase(), all = [ref].concat(list), us = [...new Set(all.flatMap(q => q.mixed ? [q.big.u, q.small.u] : [q.u]))];
+      const unit = us.reduce((a, u) => (CM_BASE[u][1] || 1) < (CM_BASE[a][1] || 1) ? u : a, us[0]);
+      const conv = [...new Set(all.filter(q => q.u !== unit || q.mixed).map(q => q.mixed ? (q.small.u === unit && CU_F[`${q.big.u}>${unit}`] ? `${q.big.u}>${unit}` : null) : CU_F[`${q.u}>${unit}`] ? `${q.u}>${unit}` : null))];
+      if (conv.includes(null)) return null;
+      const facts = conv.map(k => { const [a, b] = k.split('>'); return `1 ${a} = ${fmt(CU_F[k])} ${b}`; });
+      const inU = q => q.u === unit && !q.mixed ? cmNb(q.lab) : `${cmNb(q.lab)} (☐ ${unit})`;
+      const make = gn <= 3 ? [{ text: attr === 'mass' || qAttr === 'mass' ? `Put ${cmNb(ref.lab)} of weights on one side of a balance.` : `Cut a strip ${cmNb(ref.lab)} long. Lay it on the table.` },
+        { text: attr === 'mass' || qAttr === 'mass' ? `Put each mass on the other side, 1 at a time. Does that side go down?` : `Lay each length next to it from the same start. Does it go further?` }] : [];
+      const see = [];
+      if (facts.length) see.push({ text: `Use the same unit. ${facts.join('. ')}.${ref.u !== unit || ref.mixed ? ` Write ${cmNb(ref.lab)} in ${unit}: ☐ ${unit}.` : ''}` });
+      list.forEach(q => see.push({ text: `Is ${inU(q)} ${w} than ${cmNb(ref.lab)}?` }));
+      see.push({ text: `So circle each one that is ${w} than ${cmNb(ref.lab)}.` });
+      return out('all-than', make, see, { text: `${facts.length ? facts.join('. ') + '. ' : ''}Check each one: is it ${w} than ${cmNb(ref.lab)}? Circle it.` });
+    }
+    if (qs.length >= 2 && qs.length <= 4 && qAttr && qs.every(q => CM_BASE[q.u][0] === qAttr) && (sym ? qs.length === 2 : true) && (sym || ask || ordM)) {
+      const base = qAttr === 'cube' || qAttr === 'cap' && qs.every(q => q.u === 'cup') ? null : qAttr;
+      // the smallest unit among them is the one to compare in
+      const units = [...new Set(qs.flatMap(q => q.mixed ? [q.big.u, q.small.u] : [q.u]))];
+      let unit = units.reduce((a, u) => (CM_BASE[u][1] || 1) < (CM_BASE[a][1] || 1) ? u : a, units[0]);
+      const sameBig0 = qs.length === 2 && qs.every(q => q.mixed) && qs[0].big.n === qs[1].big.n && qs[0].big.u === qs[1].big.u;
+      const need = sameBig0 ? [] : qs.filter(q => q.mixed || q.u !== unit);
+      if (need.some(q => !(q.mixed ? CU_F[`${q.big.u}>${q.small.u}`] && q.small.u === unit : CU_F[`${q.u}>${unit}`]))) return null;
+      const facts = [...new Set(need.map(q => q.mixed ? `1 ${q.big.u} = ${fmt(CU_F[`${q.big.u}>${q.small.u}`])} ${q.small.u}` : `1 ${q.u} = ${fmt(CU_F[`${q.u}>${unit}`])} ${unit}`))];
+      const inU = q => q.u === unit && !q.mixed ? cmNb(q.lab) : `${cmNb(q.lab)} = ☐ ${unit}`;
+      const vals = qs.map(q => q.v), mx = Math.max(...vals);
+      const who = q => { const i = qs.indexOf(q); return names.length === qs.length && !/^[A-D]$/.test(names[i] || 'A') ? `${the(names[i])} (${cmNb(q.lab)})` : cmNb(q.lab); };
+      const labs = qs.map((q, i) => names.length === qs.length && /^[A-D]$/.test(names[i]) ? `${names[i]}: ${q.lab}` : names.length === qs.length ? `${names[i]}: ${q.lab}` : q.lab);
+      const bars = () => attr === 'height' && /tall|height/i.test(t) ? cmTall(qs.map((q, i) => ({ lab: labs[i], f: null }))) : cmStrips(qs.map((q, i) => ({ lab: labs[i], f: null })), { foot: 'start' });   // the ends are left for the child: no answer shown
+      const sameBig = qs.length === 2 && qs.every(q => q.mixed) && qs[0].big.n === qs[1].big.n && qs[0].big.u === qs[1].big.u;
+      // Make it (K-3 always)
+      const make = [];
+      const ex = qs.map(q => cmNb(q.lab));
+      if (facts.length) make.push({ text: qAttr === 'length' ? `${facts.join('. ')}. ${(need[0].mixed ? need[0].big.u : need[0].u) === 'km' ? '1 km is as long as 1,000 meter sticks end to end.' : `Lay a ${need[0].mixed ? need[0].big.u === 'm' ? 'meter stick' : 'ruler' : need[0].u === 'm' ? 'meter stick' : need[0].u === 'cm' ? '1 cm cube' : 'ruler'} next to a tape measure to see it.`}` : qAttr === 'mass' ? `${facts.join('. ')}. A 1 kg bag balances ten 100 g weights.` : `${facts.join('. ')}. A 1 L bottle fills a jug to 1,000 mL.` });
+      if (qAttr === 'cube' || qs.every(q => q.u === 'cube')) make.push({ text: names.length === qs.length ? `Put ${the(names[0])} on a balance. Add cubes to the other side until it is level.` : `Make a tower of cubes for each: ${glue(ex)}.` }, { text: names.length === qs.length ? `Do the same for ${glue(names.slice(1).map(the))}. Count the cubes each time.` : `Stand the towers side by side.` });
+      else if (qs.every(q => q.u === 'cup')) make.push({ text: `Put out the cups in 2 rows: ${glue(ex)}.` }, { text: `Match the cups 1 to 1. Does one row have cups left over?` });
+      else if (qAttr === 'length' && units.length === 1 && unit === 'cm' && mx <= 300) make.push({ text: `Make a cube train for each: ${glue(ex)}. 1 cube is 1 cm.` }, { text: `Line the trains up at the same start line.` }, { text: `Look at the other ends. Which goes further?` });
+      else if (qAttr === 'length' && units.length === 1 && unit === 'm' && Math.max(...qs.map(q => q.n)) <= 10) make.push({ text: `Lay meter sticks end to end for each: ${glue(ex)}.` }, { text: `Start both rows at the same line. Which row goes further?` });
+      else if (qAttr === 'length') make.push({ text: `Find each length on a tape measure: ${glue(ex)}.` }, { text: `Which one is further along the tape?` });
+      else if (qAttr === 'mass' && sameBig) make.push({ text: `Make 2 bags: ${cmNb(qs[0].big.raw)} and ${cmNb(qs[0].small.raw)} in one, ${cmNb(qs[1].big.raw)} and ${cmNb(qs[1].small.raw)} in the other. The ${qs[0].big.u} part is the same.` }, { text: `Put ${cmNb(qs[0].small.raw)} of weights on one side of a balance and ${cmNb(qs[1].small.raw)} on the other. Which side goes down?` });
+      else if (qAttr === 'mass' && units.length === 1 && unit === 'kg' && Math.max(...qs.map(q => q.n)) <= 10) make.push({ text: `Put 1 kg bags on a balance: ${glue(ex)}${qs.length === 2 ? ', one on each side' : ''}.` }, { text: `Which side goes down? Down is heavier.` });
+      else if (qAttr === 'mass' && qs.length === 2 && Math.max(...qs.map(q => q.v)) <= 5 * (CM_BASE.kg[1] || 1000) / (CM_BASE.g[1] || 1)) make.push({ text: `Put ${ex[0]} of weights on one side of a balance and ${ex[1]} on the other.` }, { text: `Which side goes down? Down is heavier.` });
+      else if (qAttr === 'mass') make.push({ text: `Find each mass on a scale: ${glue(ex)}.` }, { text: `Which one turns the pointer further?` });
+      else if (qAttr === 'cap' && units.length === 1 && unit === 'L' && Math.max(...qs.map(q => q.n)) <= 10) make.push({ text: `Fill 1 L bottles for each: ${glue(ex)}.` }, { text: `Pour each into a bucket the same size. Which water is higher?` });
+      else if (qAttr === 'cap') make.push({ text: `Fill a measuring jug to each amount: ${glue(ex)}. Use a jug for each.` }, { text: `Stand the jugs side by side. Which water is higher?` });
+      // See it
+      const see = facts.length ? [{ text: `Use the same unit. ${facts.join('. ')}.` }].concat(need.map(q => ({ text: `Write ${inU(q).replace(/ = ☐/, ' in ' + unit + ': ☐')}.`.replace(/ in (\w+): ☐ \1\./, ` in $1: ☐ $1.`) }))) : [];
+      const W2 = { mass: ['heavier', 'lighter'], length: ['longer', 'shorter'], height: ['taller', 'shorter'], cap: ['more', 'less'], vol: ['more', 'less'], cube: ['more', 'fewer'] }[attr === 'height' && /tall|height/i.test(t) ? 'height' : qAttr] || ['more', 'less'];
+      if (sym) {
+        if (sameBig) see.push({ text: `Write both in a ${qs[0].big.u} | ${qs[0].small.u} chart, one under the other.`, pic: () => cmChart(qs, labs) });
+        else see.push({ text: `Draw a bar for each from the same start.`, pic: base ? bars : undefined });
+        if (sameBig) see.push({ text: `The ${qs[0].big.u} are the same: ${cmNb(qs[0].big.raw)}. Compare the ${qs[0].small.u}: ${cmNb(qs[0].small.raw)} and ${cmNb(qs[1].small.raw)}.` });
+        else see.push({ text: `Compare ${who(qs[0])} and ${who(qs[1])}${facts.length ? ' in ' + unit : ''}. Which is ${W2[0]}? Or are they the same?` });
+        see.push({ text: `So write <, > or =. The open side faces the ${{ mass: 'heavier', length: 'longer', height: 'taller' }[qAttr] || 'greater'} one.` });
+        return out('symbol', make, see, { text: `${facts.length ? facts.join('. ') + '. ' : ''}Compare ${glue(qs.map(who))}. Write <, > or =.`, pic: base ? bars : undefined });
+      }
+      if (ordM) {
+        const st = ordSt, first = st || (ask ? ask[3] : '');
+        if (!first) return null;
+        const opp = { shortest: attr === 'height' ? 'tallest' : 'longest', longest: 'shortest', tallest: 'shortest', lightest: 'heaviest', heaviest: 'lightest', least: 'most', most: 'least', smallest: 'greatest', greatest: 'smallest' }[first] || 'last';
+        see.push({ text: `Draw a bar for each from the same start.`, pic: base ? bars : undefined },
+          { text: `Find the ${first}. Write it first.` }, { text: qs.length > 3 ? `Find the ${first} of the rest. Write it next. Keep going.` : `Find the ${first} of the other 2. Write it next.` },
+          { text: `So the one left is the ${opp}. Write it last.` });
+        return out('order', make, see, { text: `${facts.length ? facts.join('. ') + '. ' : ''}Compare ${glue(ex)}. Start with the ${first}.`, pic: base ? bars : undefined });
+      }
+      if (ask) {
+        see.push({ text: `Draw a bar for each from the same start.`, pic: base ? bars : undefined });
+        qs.forEach(q => see.push({ text: `Is ${who(q)} the ${ask[3].replace(/ capacity$/, '').replace(/ (water|volume)$/, '')} one?` }));
+        see.push({ text: `So circle ${oneW(ask[3])}.${orSame}` });
+        return out('pick-amount', make, see, { text: `${facts.length ? facts.join('. ') + '. ' : ''}Compare ${glue(qs.map(who))}. Which is ${ask[3].replace(/^greatest capacity/, 'the greatest')}?`, pic: base ? bars : undefined });
+      }
+      return null;
+    }
+    // ---- pictures: the card shows the things (no amounts in the words)
+    if (qs.length) return null;
+    if (!attr) return null;
+    if (sym && attr === 'cubes') {   // G4: shapes made of cubes
+      if (letters.length !== 2) return null;
+      const make = [{ text: 'Build shape A and shape B with cubes, like the card.' }, { text: 'Take each cube off as you count it. Put the 2 piles side by side.' }];
+      const see = [{ text: 'Count the cubes in A. Write the number under it.' }, { text: 'Count the cubes in B. Write the number under it.' }, { text: 'Compare the 2 numbers. Which volume is greater? Or are they the same?' }, { text: 'So write <, > or =. The open side faces the greater volume.' }];
+      return out('symbol-cubes', make, see, { text: 'Count the cubes in A and in B. Write <, > or =.' });
+    }
+    const two = names.length >= 2 ? names : null;
+    if (sym && !two) return null;
+    if (/\bmeans?\b/i.test(t)) return null;
+    let m1;
+    if ((m1 = /^Compare the (.+?) and 1 m\. Circle taller or shorter\.?/i.exec(t))) {
+      const n = the(m1[1]);
+      return out('meter', [{ text: `Stand a meter stick next to ${n} on the same floor.`, pic: () => cmTall([{ lab: m1[1], f: null }, { lab: '1 m stick', f: null }]) }, { text: `Look at the tops. Which one reaches higher?` }],
+        [{ text: `Look at the card. ${n.replace(/^the/, 'The')} and the 1 m stick stand on the same floor.`, pic: () => cmTall([{ lab: m1[1], f: null }, { lab: '1 m stick', f: null }]) }, { text: `Is the top of ${n} above or below the top of the meter stick?` },
+          { text: `So circle taller if it is above, shorter if it is below.` }], { text: `Is the top of ${n} above or below the top of the meter stick?` });
+    }
+    if ((m1 = /^Circle all the (\w+) with (more|less) (water|juice) than ([A-D])\.?\s*((?:[A-D]\s*){2,4})$/i.exec(t))) {
+      const ref = m1[4], others = m1[5].trim().split(/\s+/), hi = m1[2].toLowerCase() === 'more' ? 'higher' : 'lower';
+      return out('water-than', [{ text: `Pour the water from each glass into cups the same size.` }, { text: `Stand cup ${ref} next to each of the others. Is its water line ${hi}?` }],
+        [{ text: `Look at the water in glass ${ref}. Draw a line across at its water line.`, pic: () => cmCups([ref].concat(others)) }].concat(others.map(o => ({ text: `Is the water line in ${o} ${hi} than in ${ref}?` })), [{ text: `So circle each glass with ${m1[2].toLowerCase()} ${m1[3]} than ${ref}.` }]),
+        { text: `Compare each water line with ${ref}. Is it ${hi}?` });
+    }
+    if (!two && !(quick || ask || /match (?:the )?\w+/i.test(t) && (wordCh.length >= 2 || pairQ))) return null;
+    const wordQ = !ask && (wordCh.length >= 2 || pairQ);
+    let N = two ? two.map(the) : ['the 2 things'];
+    let matchTgt = false;
+    if (wordQ && !two) { const mt = /match (?:the )?(\w+)/i.exec(t); if (!mt) return null; N = [the(mt[1])]; matchTgt = true; }
+    const cubeLabs = svgt.filter(x => /^\d+ cubes?$/.test(x)), scaleU = svgt.filter(x => /^(g|mL|kg|L)$/.test(x)), cmLabs = svgt.filter(x => /^\d+ (cm|m)$/.test(x));
+    if (scaleU.length && svgt.length > 6) {   // a scale or a jug on the card for each one: read it first
+      if (!two || two.length < 2) return null;
+      const u = scaleU[0], make = [];
+      if (gn <= 3) make.push({ text: attr === 'mass' ? `Put ${N[0]} on a scale. Read the pointer.` : `Pour ${N[0]} into a measuring jug. Read the water line.` }, { text: `Do the same for ${glue(N.slice(1))}.` });
+      const see = N.map(n => ({ text: attr === 'mass' ? `Read the scale for ${n}: ☐ ${u}.` : `Read the water line in ${n}: ☐ ${u}.` }));
+      if (sym) see.push({ text: 'So write <, > or =. The open side faces the greater amount.' });
+      else if (ask) see.push({ text: `So circle ${oneW(ask[3])}: the ${ask[2] > 0 ? 'greater' : 'smaller'} number.` });
+      else return null;
+      return out('read-and-compare', make, see, { text: `Read each one in ${u}. Compare the numbers.` });
+    }
+    const sayAsk = ask ? ask[3] : '';
+    if (!sym && !ask && !wordQ && !ordM) return null;
+    const make = [], see = [];
+    const pair = two && two.length === 2;
+    if (attr === 'mass') {
+      if (cubeLabs.length && two && cubeLabs.length === two.length) {
+        make.push({ text: `Put ${N[0]} on a balance. Add cubes to the other side until it is level.` }, { text: `Do the same for ${glue(N.slice(1))}. Count the cubes each time.` });
+        N.forEach(n => see.push({ text: `How many cubes balance ${n}? Read the card.` }));
+        see.push({ text: ordM ? `So more cubes is heavier. Write the letters in order.` : wordQ ? `So more cubes is heavier, fewer cubes is lighter. Circle the word for ${N[0]}.` : `So more cubes is heavier. Circle the ${sayAsk} one.` });
+        return out('balance-cubes', make, see, { text: `Count the cubes for each one. More cubes is heavier.` });
+      }
+      const beam = el && el.querySelector('svg line[stroke-width="7"]');
+      if (!beam) {   // no scale on the card: think about lifting them
+        if (!quick && two && two.every(n => /^[A-D]$/.test(n))) return null;
+        make.push({ text: pair ? `Hold ${N[0]} in one hand and ${N[1]} in the other.` : 'Hold one in each hand.' }, { text: 'Which one pulls your hand down more? That one is heavier.' }, { text: 'Check: put them on a balance scale. Down is heavier.', pic: () => cmBalance({ l: pair ? two[0] : '', r: pair ? two[1] : '' }) });
+        if (two) N.forEach(n => see.push({ text: `Think about ${n}. Is it hard or easy to lift?` })); else see.push({ text: 'Think: which one is harder to lift? Harder to lift is heavier.' });
+        if (ordM || wordQ) return null;
+        see.push({ text: `So circle the ${sayAsk} one: it is ${ask && ask[2] > 0 ? 'harder' : 'easier'} to lift.` });
+        return out('lift', make, see, { text: ask && ask[2] > 0 ? 'Think: which one is harder to lift? Harder to lift is heavier.' : 'Think: which one is easier to lift? Easier to lift is lighter.' });
+      }
+      make.push({ text: pair ? `Put ${N[0]} on one side of a balance scale and ${N[1]} on the other.` : two ? `Put 2 of them on a balance scale. Then try another 2.` : `Put the 2 things on a balance scale, one on each side.`, pic: () => cmBalance({ l: pair ? two[0] : '', r: pair ? two[1] : '' }) },
+        { text: 'Let go. Which side goes down? Which side goes up?' }, { text: 'Down is heavier. Up is lighter.' });
+      see.push({ text: 'Look at the scale on the card. Down is heavier. Up is lighter.', pic: () => cmBalance({ tilt: -1, rule: true }) });
+      if (two) N.forEach(n => see.push({ text: `Is the side with ${n} down or up?` })); else if (matchTgt) see.push({ text: `Find the side with ${N[0]}. Is it down, up or level?` }); else see.push({ text: 'Which side is down? Which side is up?' });
+      see.push({ text: wordQ ? `So circle the ${matchTgt ? 'words' : 'word'} for ${N[0]}: down is heavier, up is lighter${wordCh.some(w => /same/i.test(w)) ? ', level is the same mass' : ''}.` : ordM ? 'So write the letters in order.' : `So circle the ${sayAsk} one: its side is ${ask && ask[2] > 0 ? 'down' : 'up'}.` });
+      return out(wordQ ? 'balance-word' : 'balance', make, see, { text: `Look at the scale. Down is heavier. Up is lighter. Which side is ${ask && ask[2] < 0 ? 'up' : 'down'}?`, pic: () => cmBalance({ tilt: -1, rule: true }) });
+    }
+    if ((attr === 'length' || attr === 'height') && gn >= 3) return null;
+    if (attr === 'length' || attr === 'height') {
+      const H = attr === 'height', end = H ? 'top' : 'end', fur = H ? 'reaches higher' : 'goes further';
+      const trains = /cube|train|tower/i.test(t + ' ' + cardTxt) && !/\bcm\b/.test(t);
+      const many = two && two.length > 2 || !two && !!ordM;
+      if (H) make.push({ text: pair ? `Stand ${N[0]} and ${N[1]} side by side on the same floor.` : many ? `Stand them side by side on the same floor.` : `Stand the 2 things side by side on the same floor.`, pic: () => cmTall((two || ['', '']).map(l => ({ lab: l, f: null }))) });
+      else make.push({ text: pair ? `Lay ${N[0]} and ${N[1]} side by side${trains ? '' : ' (or paper strips cut to the same lengths)'}.` : many ? `Lay them side by side.` : `Lay the 2 things side by side.` },
+        { text: 'Line up one end of each at the same start line.', pic: () => cmStrips((two || ['', '']).map(l => ({ lab: l, f: null })), { foot: 'start line' }) });
+      make.push({ text: `Look at the ${H ? 'tops' : 'other ends'}. Which one ${fur}?` });
+      const rule = () => H ? cmTall((two || ['', '']).map(l => ({ lab: l, f: null }))) : cmStrips((two || ['', '']).map(l => ({ lab: l, f: null })), { foot: 'start line' });
+      see.push({ text: H ? 'Look at the card. They stand on the same floor.' : 'Look at the card. They start at the same line.', pic: rule });
+      if (trains && two && !cmLabs.length) N.forEach(n => see.push({ text: `Count the cubes in ${n}.` }));
+      else if (cmLabs.length && two && cmLabs.length === two.length) N.forEach(n => see.push({ text: `Read the length of ${n} on the card.` }));
+      else if (two) N.forEach(n => see.push({ text: `Put your finger on the ${end} of ${n}.` }));
+      else see.push({ text: `Put your finger on the ${end} of each one.` });
+      if (ordM) { const st = ordSt; if (!st) return null;
+        see.push({ text: `Find the ${st}. Write its letter first.` }, { text: `So write the other letters in order after it.` });
+        return out('line-up-order', make, see, { text: `Look at where each one ends. Start with the ${st}.`, pic: rule }); }
+      see.push({ text: wordQ ? `So the one that ${fur} is ${H ? 'taller' : 'longer'}. Circle the word for ${N[0]}.` : `So circle the ${sayAsk} one: it ${ask && ask[2] > 0 ? fur : H ? 'has the lower top' : 'ends nearer the start'}.` });
+      return out(wordQ ? 'line-up-word' : 'line-up', make, see, { text: `They start at the same ${H ? 'floor' : 'line'}. Look at the ${H ? 'tops' : 'ends'}. Which one ${ask && ask[2] < 0 ? (H ? 'is lower' : 'ends first') : fur}?`, pic: rule });
+    }
+    if (attr === 'cap') {
+      const cups = /cups?/i.test(cardTxt + ' ' + t);
+      if (cups) { make.push({ text: `Fill ${pair ? N[0] : 'each one'} with small cups of water. Count each cup.` }, { text: pair ? `Do the same for ${N[1]}.` : 'Count the cups for each one.' }, { text: 'More cups means it holds more.' });
+        (two ? N : ['each one']).forEach(n => see.push({ text: `Count the cups that fill ${n}.` })); }
+      else { make.push({ text: pair ? `Fill ${N[0]} with water. Pour it into ${N[1]}.` : `Fill one with water. Pour it into the other.` }, { text: `Does it spill over? Then the first one holds more. Is there room left? Then the second one holds more.` });
+        see.push({ text: 'Look at the containers on the card. Which one is bigger inside?', pic: () => cmCups(two || ['', '']) }); if (pair) see.push({ text: `Think: fill ${N[0]} and pour it into ${N[1]}. Does it spill?` }); }
+      if (ordM) { const st = ordSt; if (!st) return null; see.push({ text: `So start with the ${st}. Write the letters in order.` }); }
+      else see.push({ text: sym ? 'So write <, > or =. The open side faces the one that holds more.' : `So circle the one with the ${sayAsk.replace(/^the /, '') || 'greater capacity'}.` });
+      return out('capacity', make, see, { text: cups ? 'Count the cups for each one. More cups holds more.' : 'Which one is bigger inside? Which one holds more?' });
+    }
+    if (attr === 'vol' && gn >= 3 && !/water|juice|glass|jug/i.test(t)) {   // G3-G5: solids made of cubes
+      if (!two || !two.every(n => /^[A-D]$/.test(n)) || !ask) return null;
+      const make = [{ text: `Build ${glue(two.map(n => 'shape ' + n))} with cubes, like the card.` }, { text: 'Count the cubes in each shape. More cubes is a greater volume.' }];
+      const see = two.map(n => ({ text: `Count the cubes in ${n}. Write ☐ cm³ under it.` }));
+      see.push({ text: `So circle the shape with the ${sayAsk}: it has ${two.length === 2 ? (ask[2] > 0 ? 'more' : 'fewer') : (ask[2] > 0 ? 'the most' : 'the fewest')} cubes.` });
+      return out('pick-cubes', make, see, { text: 'Count the cubes in each shape. More cubes is a greater volume.' });
+    }
+    if (attr === 'vol') {
+      const liq = /juice/i.test(t) ? 'juice' : 'water';
+      make.push({ text: pair ? `Pour the ${liq} from ${N[0]} into a cup. Pour the ${liq} from ${N[1]} into a cup the same size.` : `Pour the ${liq} from each one into cups the same size.` }, { text: 'Stand the cups side by side. Which water line is higher?' });
+      see.push({ text: 'Look at the water in each one on the card.', pic: () => cmCups(two || ['', '']) });
+      if (two) N.forEach(n => see.push({ text: `Where is the water line in ${n}?` }));
+      if (ordM) { const st = ordSt; if (!st) return null; see.push({ text: `So start with the ${st} water. Write the letters in order.` }); }
+      else see.push({ text: sym ? 'So write <, > or =. The open side faces the one with more water.' : wordQ ? `So the higher water line has more water. Circle the word for ${N[0]}.` : `So circle ${oneW(liq === 'juice' ? sayAsk.replace('water', 'juice') : sayAsk)}: its line is ${ask && ask[2] > 0 ? 'higher' : 'lower'}.${orSame}` });
+      return out('water', make, see, { text: 'Look at the water lines. The higher line has more water.', pic: () => cmCups(two || ['', '']) });
+    }
+    return null;
+  } });
 
   /* ---------------------------------------------------------------- API */
   // the problem's own words (no answers, no buttons), as text
