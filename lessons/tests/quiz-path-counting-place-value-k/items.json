@@ -419,7 +419,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 0
+      "layout_warn": 1
      },
      "items": [
       {
@@ -439,8 +439,8 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "3, 4, 5, 6",
-       "answer_full": "3, 4, 5, 6",
+       "paper_answer": "8, 9, 10",
+       "answer_full": "8, 9, 10",
        "points": 1,
        "help": "Complete the number track.",
        "read_aloud": "Complete the number track.",
@@ -459,7 +459,7 @@
         "url": "/lessons/k-count-on-from-any-number/",
         "slug": "k-count-on-from-any-number",
         "week": "Week 2",
-        "problem": "Exit ticket 1",
+        "problem": "You Do 2",
         "helper": "TRK"
        },
        "how": "as in the lesson, no number to change",
@@ -487,8 +487,8 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "7, 8, 9, 10",
-       "answer_full": "7, 8, 9, 10",
+       "paper_answer": "5, 6, 7, 8, 9, 10",
+       "answer_full": "5, 6, 7, 8, 9, 10",
        "points": 1,
        "help": "Complete the number track.",
        "read_aloud": "Complete the number track.",
@@ -507,7 +507,7 @@
         "url": "/lessons/k-count-on-from-any-number/",
         "slug": "k-count-on-from-any-number",
         "week": "Week 2",
-        "problem": "You Do 1",
+        "problem": "You Do 5",
         "helper": "TRK"
        },
        "how": "as in the lesson, no number to change",
@@ -526,22 +526,22 @@
        "ccss": [
         "K.CC.A.2"
        ],
-       "prompt": "Complete the number track.",
-       "form_prompt": "Complete the number track. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
+       "prompt": "Start at 2. Count on 5. Where do you end?",
+       "form_prompt": "Start at 2. Count on 5. Where do you end? I end at ___ .",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "7",
        "accept": [
-        "1"
+        "7"
        ],
-       "paper_answer": "8, 9, 10",
-       "answer_full": "8, 9, 10",
+       "paper_answer": "7",
+       "answer_full": "7",
        "points": 1,
-       "help": "Complete the number track.",
-       "read_aloud": "Complete the number track.",
+       "help": "Start at 2. Count on 5. Where do you end?",
+       "read_aloud": "Start at 2. Count on 5. Where do you end?",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "I end at ___ .",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -555,8 +555,8 @@
         "url": "/lessons/k-count-on-from-any-number/",
         "slug": "k-count-on-from-any-number",
         "week": "Week 2",
-        "problem": "You Do 2",
-        "helper": "TRK"
+        "problem": "You Do 6",
+        "helper": "T10"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -761,20 +761,8 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 4,
+      "warn": 2,
       "findings": [
-       {
-        "level": "WARN",
-        "where": "quiz-path-counting-place-value-k W03 3",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-counting-place-value-k W03 4",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
        {
         "level": "WARN",
         "where": "quiz-path-counting-place-value-k W03 5",
@@ -789,63 +777,12 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 0
+      "layout_warn": 3
      },
      "items": [
       {
        "id": "quiz-path-counting-place-value-k-w03-1",
        "n": 1,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "K.CC.B.4"
-       ],
-       "prompt": "Take 1 cube away.",
-       "form_prompt": "Take 1 cube away. 1 less than 3 is ___ .",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "2",
-       "accept": [
-        "2"
-       ],
-       "paper_answer": "2",
-       "answer_full": "2",
-       "points": 1,
-       "help": "Take 1 cube away. What is 1 less than 3?",
-       "read_aloud": "Take 1 cube away. What is 1 less than 3?",
-       "model_boxes": false,
-       "answer_line": "1 less than 3 is ___ .",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-counting-place-value-k/w03.html",
-        "cell": "youdo-0"
-       },
-       "source_lesson": {
-        "id": "K_1_less",
-        "title": "1 less",
-        "url": "/lessons/k-1-less/",
-        "slug": "k-1-less",
-        "week": "Week 3",
-        "problem": "You Do 1",
-        "helper": "tower_off"
-       },
-       "how": "numbers changed",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "5": "3",
-        "4": "2"
-       },
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-counting-place-value-k-w03-2",
-       "n": 2,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -892,6 +829,54 @@
        }
       },
       {
+       "id": "quiz-path-counting-place-value-k-w03-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.B.4"
+       ],
+       "prompt": "Find 1 less than 8.",
+       "form_prompt": "Find 1 less than 8. 1 less than 8 is ___ .",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "7",
+       "accept": [
+        "7"
+       ],
+       "paper_answer": "7",
+       "answer_full": "7",
+       "points": 1,
+       "help": "Find 1 less than 8. What is 1 less than 8?",
+       "read_aloud": "Find 1 less than 8. What is 1 less than 8?",
+       "model_boxes": false,
+       "answer_line": "1 less than 8 is ___ .",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "K_1_less",
+        "title": "1 less",
+        "url": "/lessons/k-1-less/",
+        "slug": "k-1-less",
+        "week": "Week 3",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "9": "8",
+        "8": "7"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
        "id": "quiz-path-counting-place-value-k-w03-3",
        "n": 3,
        "section": "week",
@@ -899,8 +884,8 @@
        "ccss": [
         "K.CC.C.6"
        ],
-       "prompt": "Draw lines. Can each bear have an apple?",
-       "form_prompt": "Draw lines. Can each bear have an apple? (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Draw 1 worm for each bird.",
+       "form_prompt": "Draw 1 worm for each bird. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -908,13 +893,13 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "No",
-       "answer_full": "No",
+       "paper_answer": "3 worms, 1 under each bird",
+       "answer_full": "3 worms, 1 under each bird",
        "points": 1,
-       "help": "Draw lines. Can each bear have an apple?",
-       "read_aloud": "Draw lines. Can each bear have an apple?",
+       "help": "Draw 1 worm for each bird.",
+       "read_aloud": "Draw 1 worm for each bird.",
        "model_boxes": false,
-       "answer_line": "Yes No",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -928,12 +913,14 @@
         "url": "/lessons/k-compare-groups-by-matching/",
         "slug": "k-compare-groups-by-matching",
         "week": "Week 3",
-        "problem": "Exit ticket 1",
+        "problem": "You Do 4",
         "helper": "match"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "numbers changed",
        "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
+       "numbers_changed": {
+        "4": "3"
+       },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -947,8 +934,8 @@
        "ccss": [
         "K.CC.C.6"
        ],
-       "prompt": "Draw lines. Can each frog have a cookie?",
-       "form_prompt": "Draw lines. Can each frog have a cookie? (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Draw 1 worm for each bird.",
+       "form_prompt": "Draw 1 worm for each bird. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -956,13 +943,13 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "Yes",
-       "answer_full": "Yes",
+       "paper_answer": "2 worms, 1 under each bird",
+       "answer_full": "2 worms, 1 under each bird",
        "points": 1,
-       "help": "Draw lines. Can each frog have a cookie?",
-       "read_aloud": "Draw lines. Can each frog have a cookie?",
+       "help": "Draw 1 worm for each bird.",
+       "read_aloud": "Draw 1 worm for each bird.",
        "model_boxes": false,
-       "answer_line": "Yes No",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -976,12 +963,14 @@
         "url": "/lessons/k-compare-groups-by-matching/",
         "slug": "k-compare-groups-by-matching",
         "week": "Week 3",
-        "problem": "Exit ticket 2",
+        "problem": "You Do 4",
         "helper": "match"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "numbers changed",
        "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
+       "numbers_changed": {
+        "4": "2"
+       },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -2265,64 +2254,12 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 2
+      "layout_warn": 1
      },
      "items": [
       {
        "id": "quiz-path-counting-place-value-k-w07-1",
        "n": 1,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "K.CC.B.4"
-       ],
-       "prompt": "Write 1 less and 1 more.",
-       "form_prompt": "Write 1 less and 1 more.",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "17 and 19",
-       "accept": [
-        "17 and 19"
-       ],
-       "paper_answer": "17 and 19",
-       "answer_full": "17 and 19",
-       "points": 1,
-       "help": "Write 1 less and 1 more.",
-       "read_aloud": "Write 1 less and 1 more.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-counting-place-value-k/w07.html",
-        "cell": "youdo-0"
-       },
-       "source_lesson": {
-        "id": "K_1_more_1_less",
-        "title": "1 more, 1 less",
-        "url": "/lessons/k-1-more-1-less/",
-        "slug": "k-1-more-1-less",
-        "week": "Week 7",
-        "problem": "You Do 7",
-        "helper": "ml3"
-       },
-       "how": "numbers changed",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "38": "18",
-        "37": "17",
-        "39": "19"
-       },
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-counting-place-value-k-w07-2",
-       "n": 2,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -2365,6 +2302,57 @@
         "41": "31",
         "37": "27",
         "40": "30"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-counting-place-value-k-w07-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.B.4"
+       ],
+       "prompt": "Make each number.",
+       "form_prompt": "Make each number. 1 more than 16: (a) ___ 1 less than 21: (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "17; 20",
+       "accept": [
+        "17; 20",
+        "17, 20"
+       ],
+       "paper_answer": "17",
+       "answer_full": "17 · 20",
+       "points": 1,
+       "help": "Make each number.",
+       "read_aloud": "Make each number.",
+       "model_boxes": false,
+       "answer_line": "1 more than 16: ___ 1 less than 21: ___",
+       "scoring": "teacher",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "K_1_more_1_less",
+        "title": "1 more, 1 less",
+        "url": "/lessons/k-1-more-1-less/",
+        "slug": "k-1-more-1-less",
+        "week": "Week 7",
+        "problem": "You Do 8",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "36": "16",
+        "41": "21",
+        "37": "17",
+        "40": "20"
        },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",

@@ -27,12 +27,12 @@
   "standard": {
    "name": "Standard pacing",
    "lessons_per_week": 4,
-   "test_week": "W32",
+   "test_week": "W36",
    "lessons": [
     {
      "id": "G4_Extend_growing_shape_patterns",
      "title": "Extend growing shape patterns",
-     "week": "W31",
+     "week": "W36",
      "codes": [
       "4.OA.C.5"
      ],
@@ -41,7 +41,7 @@
     {
      "id": "G4_Find_emergent_features",
      "title": "Find emergent features (e.g., units digit cycle)",
-     "week": "W31",
+     "week": "W36",
      "codes": [
       "4.OA.C.5"
      ],
@@ -50,7 +50,7 @@
     {
      "id": "G4_Follow_a_given_rule_to_extend_a_number_pattern",
      "title": "Follow a given rule to extend a number pattern",
-     "week": "W31",
+     "week": "W36",
      "codes": [
       "4.OA.C.5"
      ],
@@ -59,7 +59,7 @@
     {
      "id": "G4_Divide_and_interpret_the_remainder",
      "title": "Multi-step word problems: divide and interpret the remainder",
-     "week": "W32",
+     "week": "W36",
      "codes": [
       "4.OA.A.3",
       "5.NBT.B.6"
@@ -165,7 +165,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g4-operations-and-algebra/standard-pre.pdf",
      "key": "g4-operations-and-algebra/standard-pre-key.pdf",
      "pages": 7,
@@ -202,7 +202,7 @@
         "id": "G4_Extend_growing_shape_patterns",
         "title": "Extend growing shape patterns",
         "url": "/lessons/g4-extend-growing-shape-patterns/",
-        "week": "W31",
+        "week": "W36",
         "problem": "Exit ticket 1",
         "helper": "SR"
        },
@@ -240,7 +240,7 @@
         "id": "G4_Extend_growing_shape_patterns",
         "title": "Extend growing shape patterns",
         "url": "/lessons/g4-extend-growing-shape-patterns/",
-        "week": "W31",
+        "week": "W36",
         "problem": "Exit ticket 2",
         "helper": "step_table"
        },
@@ -280,7 +280,7 @@
         "id": "G4_Find_emergent_features",
         "title": "Find emergent features (e.g., units digit cycle)",
         "url": "/lessons/g4-find-emergent-features-e-g-units-digit-cycle/",
-        "week": "W31",
+        "week": "W36",
         "problem": "Exit ticket 1",
         "helper": "two"
        },
@@ -322,7 +322,7 @@
         "id": "G4_Find_emergent_features",
         "title": "Find emergent features (e.g., units digit cycle)",
         "url": "/lessons/g4-find-emergent-features-e-g-units-digit-cycle/",
-        "week": "W31",
+        "week": "W36",
         "problem": "Exit ticket 1",
         "helper": "two"
        },
@@ -364,7 +364,7 @@
         "id": "G4_Find_emergent_features",
         "title": "Find emergent features (e.g., units digit cycle)",
         "url": "/lessons/g4-find-emergent-features-e-g-units-digit-cycle/",
-        "week": "W31",
+        "week": "W36",
         "problem": "Exit ticket 2",
         "helper": "two"
        },
@@ -402,7 +402,7 @@
         "id": "G4_Follow_a_given_rule_to_extend_a_number_pattern",
         "title": "Follow a given rule to extend a number pattern",
         "url": "/lessons/g4-follow-a-given-rule-to-extend-a-number-pattern/",
-        "week": "W31",
+        "week": "W36",
         "problem": "Exit ticket 2",
         "helper": "T"
        },
@@ -447,7 +447,7 @@
         "id": "G4_Follow_a_given_rule_to_extend_a_number_pattern",
         "title": "Follow a given rule to extend a number pattern",
         "url": "/lessons/g4-follow-a-given-rule-to-extend-a-number-pattern/",
-        "week": "W31",
+        "week": "W36",
         "problem": "Exit ticket 1",
         "helper": "T"
        },
@@ -485,7 +485,7 @@
         "id": "G4_Divide_and_interpret_the_remainder",
         "title": "Multi-step word problems: divide and interpret the remainder",
         "url": "/lessons/g4-multi-step-word-problems-divide-and-interpret-the-remainder/",
-        "week": "W32",
+        "week": "W36",
         "problem": "You Do 1",
         "helper": "groups"
        },
@@ -523,7 +523,7 @@
         "id": "G4_Divide_and_interpret_the_remainder",
         "title": "Multi-step word problems: divide and interpret the remainder",
         "url": "/lessons/g4-multi-step-word-problems-divide-and-interpret-the-remainder/",
-        "week": "W32",
+        "week": "W36",
         "problem": "You Do 2",
         "helper": "groups"
        },
@@ -535,7 +535,7 @@
      "paper_numbers": "Part 1: 1 to 6; Part 2 (these items): 7 to 15"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g4-operations-and-algebra/standard-post.pdf",
      "key": "g4-operations-and-algebra/standard-post-key.pdf",
      "pages": 3,
@@ -572,7 +572,7 @@
         "id": "G4_Extend_growing_shape_patterns",
         "title": "Extend growing shape patterns",
         "url": "/lessons/g4-extend-growing-shape-patterns/",
-        "week": "W31",
+        "week": "W36",
         "problem": "You Do 1",
         "helper": "SR"
        },
@@ -610,7 +610,7 @@
         "id": "G4_Extend_growing_shape_patterns",
         "title": "Extend growing shape patterns",
         "url": "/lessons/g4-extend-growing-shape-patterns/",
-        "week": "W31",
+        "week": "W36",
         "problem": "You Do 3",
         "helper": "P"
        },
@@ -652,7 +652,7 @@
         "id": "G4_Find_emergent_features",
         "title": "Find emergent features (e.g., units digit cycle)",
         "url": "/lessons/g4-find-emergent-features-e-g-units-digit-cycle/",
-        "week": "W31",
+        "week": "W36",
         "problem": "You Do 1",
         "helper": "two"
        },
@@ -694,7 +694,7 @@
         "id": "G4_Find_emergent_features",
         "title": "Find emergent features (e.g., units digit cycle)",
         "url": "/lessons/g4-find-emergent-features-e-g-units-digit-cycle/",
-        "week": "W31",
+        "week": "W36",
         "problem": "You Do 4",
         "helper": "two"
        },
@@ -732,7 +732,7 @@
         "id": "G4_Follow_a_given_rule_to_extend_a_number_pattern",
         "title": "Follow a given rule to extend a number pattern",
         "url": "/lessons/g4-follow-a-given-rule-to-extend-a-number-pattern/",
-        "week": "W31",
+        "week": "W36",
         "problem": "Exit ticket 2",
         "helper": "T"
        },
@@ -777,7 +777,7 @@
         "id": "G4_Follow_a_given_rule_to_extend_a_number_pattern",
         "title": "Follow a given rule to extend a number pattern",
         "url": "/lessons/g4-follow-a-given-rule-to-extend-a-number-pattern/",
-        "week": "W31",
+        "week": "W36",
         "problem": "You Do 1",
         "helper": "T"
        },
@@ -815,7 +815,7 @@
         "id": "G4_Divide_and_interpret_the_remainder",
         "title": "Multi-step word problems: divide and interpret the remainder",
         "url": "/lessons/g4-multi-step-word-problems-divide-and-interpret-the-remainder/",
-        "week": "W32",
+        "week": "W36",
         "problem": "You Do 3",
         "helper": "groups"
        },
@@ -853,7 +853,7 @@
         "id": "G4_Divide_and_interpret_the_remainder",
         "title": "Multi-step word problems: divide and interpret the remainder",
         "url": "/lessons/g4-multi-step-word-problems-divide-and-interpret-the-remainder/",
-        "week": "W32",
+        "week": "W36",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -867,12 +867,12 @@
   "priority": {
    "name": "Priority pacing",
    "lessons_per_week": 3,
-   "test_week": "W32",
+   "test_week": "W37",
    "lessons": [
     {
      "id": "G4_Extend_growing_shape_patterns",
      "title": "Extend growing shape patterns",
-     "week": "W31",
+     "week": "W36",
      "codes": [
       "4.OA.C.5"
      ],
@@ -881,7 +881,7 @@
     {
      "id": "G4_Find_emergent_features",
      "title": "Find emergent features (e.g., units digit cycle)",
-     "week": "W32",
+     "week": "W36",
      "codes": [
       "4.OA.C.5"
      ],
@@ -890,7 +890,7 @@
     {
      "id": "G4_Follow_a_given_rule_to_extend_a_number_pattern",
      "title": "Follow a given rule to extend a number pattern",
-     "week": "W32",
+     "week": "W37",
      "codes": [
       "4.OA.C.5"
      ],
@@ -899,7 +899,7 @@
     {
      "id": "G4_Divide_and_interpret_the_remainder",
      "title": "Multi-step word problems: divide and interpret the remainder",
-     "week": "W32",
+     "week": "W37",
      "codes": [
       "4.OA.A.3",
       "5.NBT.B.6"
@@ -1005,7 +1005,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g4-operations-and-algebra/priority-pre.pdf",
      "key": "g4-operations-and-algebra/priority-pre-key.pdf",
      "pages": 7,
@@ -1042,7 +1042,7 @@
         "id": "G4_Extend_growing_shape_patterns",
         "title": "Extend growing shape patterns",
         "url": "/lessons/g4-extend-growing-shape-patterns/",
-        "week": "W31",
+        "week": "W36",
         "problem": "Exit ticket 1",
         "helper": "SR"
        },
@@ -1080,7 +1080,7 @@
         "id": "G4_Extend_growing_shape_patterns",
         "title": "Extend growing shape patterns",
         "url": "/lessons/g4-extend-growing-shape-patterns/",
-        "week": "W31",
+        "week": "W36",
         "problem": "Exit ticket 2",
         "helper": "step_table"
        },
@@ -1120,7 +1120,7 @@
         "id": "G4_Find_emergent_features",
         "title": "Find emergent features (e.g., units digit cycle)",
         "url": "/lessons/g4-find-emergent-features-e-g-units-digit-cycle/",
-        "week": "W32",
+        "week": "W36",
         "problem": "Exit ticket 1",
         "helper": "two"
        },
@@ -1162,7 +1162,7 @@
         "id": "G4_Find_emergent_features",
         "title": "Find emergent features (e.g., units digit cycle)",
         "url": "/lessons/g4-find-emergent-features-e-g-units-digit-cycle/",
-        "week": "W32",
+        "week": "W36",
         "problem": "Exit ticket 1",
         "helper": "two"
        },
@@ -1204,7 +1204,7 @@
         "id": "G4_Find_emergent_features",
         "title": "Find emergent features (e.g., units digit cycle)",
         "url": "/lessons/g4-find-emergent-features-e-g-units-digit-cycle/",
-        "week": "W32",
+        "week": "W36",
         "problem": "Exit ticket 2",
         "helper": "two"
        },
@@ -1242,7 +1242,7 @@
         "id": "G4_Follow_a_given_rule_to_extend_a_number_pattern",
         "title": "Follow a given rule to extend a number pattern",
         "url": "/lessons/g4-follow-a-given-rule-to-extend-a-number-pattern/",
-        "week": "W32",
+        "week": "W37",
         "problem": "Exit ticket 2",
         "helper": "T"
        },
@@ -1287,7 +1287,7 @@
         "id": "G4_Follow_a_given_rule_to_extend_a_number_pattern",
         "title": "Follow a given rule to extend a number pattern",
         "url": "/lessons/g4-follow-a-given-rule-to-extend-a-number-pattern/",
-        "week": "W32",
+        "week": "W37",
         "problem": "Exit ticket 1",
         "helper": "T"
        },
@@ -1325,7 +1325,7 @@
         "id": "G4_Divide_and_interpret_the_remainder",
         "title": "Multi-step word problems: divide and interpret the remainder",
         "url": "/lessons/g4-multi-step-word-problems-divide-and-interpret-the-remainder/",
-        "week": "W32",
+        "week": "W37",
         "problem": "You Do 1",
         "helper": "groups"
        },
@@ -1363,7 +1363,7 @@
         "id": "G4_Divide_and_interpret_the_remainder",
         "title": "Multi-step word problems: divide and interpret the remainder",
         "url": "/lessons/g4-multi-step-word-problems-divide-and-interpret-the-remainder/",
-        "week": "W32",
+        "week": "W37",
         "problem": "You Do 2",
         "helper": "groups"
        },
@@ -1375,7 +1375,7 @@
      "paper_numbers": "Part 1: 1 to 6; Part 2 (these items): 7 to 15"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g4-operations-and-algebra/priority-post.pdf",
      "key": "g4-operations-and-algebra/priority-post-key.pdf",
      "pages": 3,
@@ -1412,7 +1412,7 @@
         "id": "G4_Extend_growing_shape_patterns",
         "title": "Extend growing shape patterns",
         "url": "/lessons/g4-extend-growing-shape-patterns/",
-        "week": "W31",
+        "week": "W36",
         "problem": "You Do 1",
         "helper": "SR"
        },
@@ -1450,7 +1450,7 @@
         "id": "G4_Extend_growing_shape_patterns",
         "title": "Extend growing shape patterns",
         "url": "/lessons/g4-extend-growing-shape-patterns/",
-        "week": "W31",
+        "week": "W36",
         "problem": "You Do 3",
         "helper": "P"
        },
@@ -1492,7 +1492,7 @@
         "id": "G4_Find_emergent_features",
         "title": "Find emergent features (e.g., units digit cycle)",
         "url": "/lessons/g4-find-emergent-features-e-g-units-digit-cycle/",
-        "week": "W32",
+        "week": "W36",
         "problem": "You Do 1",
         "helper": "two"
        },
@@ -1534,7 +1534,7 @@
         "id": "G4_Find_emergent_features",
         "title": "Find emergent features (e.g., units digit cycle)",
         "url": "/lessons/g4-find-emergent-features-e-g-units-digit-cycle/",
-        "week": "W32",
+        "week": "W36",
         "problem": "You Do 4",
         "helper": "two"
        },
@@ -1572,7 +1572,7 @@
         "id": "G4_Follow_a_given_rule_to_extend_a_number_pattern",
         "title": "Follow a given rule to extend a number pattern",
         "url": "/lessons/g4-follow-a-given-rule-to-extend-a-number-pattern/",
-        "week": "W32",
+        "week": "W37",
         "problem": "Exit ticket 2",
         "helper": "T"
        },
@@ -1617,7 +1617,7 @@
         "id": "G4_Follow_a_given_rule_to_extend_a_number_pattern",
         "title": "Follow a given rule to extend a number pattern",
         "url": "/lessons/g4-follow-a-given-rule-to-extend-a-number-pattern/",
-        "week": "W32",
+        "week": "W37",
         "problem": "You Do 1",
         "helper": "T"
        },
@@ -1655,7 +1655,7 @@
         "id": "G4_Divide_and_interpret_the_remainder",
         "title": "Multi-step word problems: divide and interpret the remainder",
         "url": "/lessons/g4-multi-step-word-problems-divide-and-interpret-the-remainder/",
-        "week": "W32",
+        "week": "W37",
         "problem": "You Do 3",
         "helper": "groups"
        },
@@ -1693,7 +1693,7 @@
         "id": "G4_Divide_and_interpret_the_remainder",
         "title": "Multi-step word problems: divide and interpret the remainder",
         "url": "/lessons/g4-multi-step-word-problems-divide-and-interpret-the-remainder/",
-        "week": "W32",
+        "week": "W37",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -1707,12 +1707,12 @@
   "essential": {
    "name": "Essential pacing",
    "lessons_per_week": 2,
-   "test_week": "W32",
+   "test_week": "W37",
    "lessons": [
     {
      "id": "G4_Extend_growing_shape_patterns",
      "title": "Extend growing shape patterns",
-     "week": "W31",
+     "week": "W36",
      "codes": [
       "4.OA.C.5"
      ],
@@ -1721,7 +1721,7 @@
     {
      "id": "G4_Find_emergent_features",
      "title": "Find emergent features (e.g., units digit cycle)",
-     "week": "W32",
+     "week": "W36",
      "codes": [
       "4.OA.C.5"
      ],
@@ -1730,7 +1730,7 @@
     {
      "id": "G4_Follow_a_given_rule_to_extend_a_number_pattern",
      "title": "Follow a given rule to extend a number pattern",
-     "week": "W32",
+     "week": "W36",
      "codes": [
       "4.OA.C.5"
      ],
@@ -1739,7 +1739,7 @@
     {
      "id": "G4_Divide_and_interpret_the_remainder",
      "title": "Multi-step word problems: divide and interpret the remainder",
-     "week": "W32",
+     "week": "W37",
      "codes": [
       "4.OA.A.3",
       "5.NBT.B.6"
@@ -1845,7 +1845,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g4-operations-and-algebra/essential-pre.pdf",
      "key": "g4-operations-and-algebra/essential-pre-key.pdf",
      "pages": 7,
@@ -1882,7 +1882,7 @@
         "id": "G4_Extend_growing_shape_patterns",
         "title": "Extend growing shape patterns",
         "url": "/lessons/g4-extend-growing-shape-patterns/",
-        "week": "W31",
+        "week": "W36",
         "problem": "Exit ticket 1",
         "helper": "SR"
        },
@@ -1920,7 +1920,7 @@
         "id": "G4_Extend_growing_shape_patterns",
         "title": "Extend growing shape patterns",
         "url": "/lessons/g4-extend-growing-shape-patterns/",
-        "week": "W31",
+        "week": "W36",
         "problem": "Exit ticket 2",
         "helper": "step_table"
        },
@@ -1960,7 +1960,7 @@
         "id": "G4_Find_emergent_features",
         "title": "Find emergent features (e.g., units digit cycle)",
         "url": "/lessons/g4-find-emergent-features-e-g-units-digit-cycle/",
-        "week": "W32",
+        "week": "W36",
         "problem": "Exit ticket 1",
         "helper": "two"
        },
@@ -2002,7 +2002,7 @@
         "id": "G4_Find_emergent_features",
         "title": "Find emergent features (e.g., units digit cycle)",
         "url": "/lessons/g4-find-emergent-features-e-g-units-digit-cycle/",
-        "week": "W32",
+        "week": "W36",
         "problem": "Exit ticket 1",
         "helper": "two"
        },
@@ -2044,7 +2044,7 @@
         "id": "G4_Find_emergent_features",
         "title": "Find emergent features (e.g., units digit cycle)",
         "url": "/lessons/g4-find-emergent-features-e-g-units-digit-cycle/",
-        "week": "W32",
+        "week": "W36",
         "problem": "Exit ticket 2",
         "helper": "two"
        },
@@ -2082,7 +2082,7 @@
         "id": "G4_Follow_a_given_rule_to_extend_a_number_pattern",
         "title": "Follow a given rule to extend a number pattern",
         "url": "/lessons/g4-follow-a-given-rule-to-extend-a-number-pattern/",
-        "week": "W32",
+        "week": "W36",
         "problem": "Exit ticket 2",
         "helper": "T"
        },
@@ -2127,7 +2127,7 @@
         "id": "G4_Follow_a_given_rule_to_extend_a_number_pattern",
         "title": "Follow a given rule to extend a number pattern",
         "url": "/lessons/g4-follow-a-given-rule-to-extend-a-number-pattern/",
-        "week": "W32",
+        "week": "W36",
         "problem": "Exit ticket 1",
         "helper": "T"
        },
@@ -2165,7 +2165,7 @@
         "id": "G4_Divide_and_interpret_the_remainder",
         "title": "Multi-step word problems: divide and interpret the remainder",
         "url": "/lessons/g4-multi-step-word-problems-divide-and-interpret-the-remainder/",
-        "week": "W32",
+        "week": "W37",
         "problem": "You Do 1",
         "helper": "groups"
        },
@@ -2203,7 +2203,7 @@
         "id": "G4_Divide_and_interpret_the_remainder",
         "title": "Multi-step word problems: divide and interpret the remainder",
         "url": "/lessons/g4-multi-step-word-problems-divide-and-interpret-the-remainder/",
-        "week": "W32",
+        "week": "W37",
         "problem": "You Do 2",
         "helper": "groups"
        },
@@ -2215,7 +2215,7 @@
      "paper_numbers": "Part 1: 1 to 6; Part 2 (these items): 7 to 15"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g4-operations-and-algebra/essential-post.pdf",
      "key": "g4-operations-and-algebra/essential-post-key.pdf",
      "pages": 3,
@@ -2252,7 +2252,7 @@
         "id": "G4_Extend_growing_shape_patterns",
         "title": "Extend growing shape patterns",
         "url": "/lessons/g4-extend-growing-shape-patterns/",
-        "week": "W31",
+        "week": "W36",
         "problem": "You Do 1",
         "helper": "SR"
        },
@@ -2290,7 +2290,7 @@
         "id": "G4_Extend_growing_shape_patterns",
         "title": "Extend growing shape patterns",
         "url": "/lessons/g4-extend-growing-shape-patterns/",
-        "week": "W31",
+        "week": "W36",
         "problem": "You Do 3",
         "helper": "P"
        },
@@ -2332,7 +2332,7 @@
         "id": "G4_Find_emergent_features",
         "title": "Find emergent features (e.g., units digit cycle)",
         "url": "/lessons/g4-find-emergent-features-e-g-units-digit-cycle/",
-        "week": "W32",
+        "week": "W36",
         "problem": "You Do 1",
         "helper": "two"
        },
@@ -2374,7 +2374,7 @@
         "id": "G4_Find_emergent_features",
         "title": "Find emergent features (e.g., units digit cycle)",
         "url": "/lessons/g4-find-emergent-features-e-g-units-digit-cycle/",
-        "week": "W32",
+        "week": "W36",
         "problem": "You Do 4",
         "helper": "two"
        },
@@ -2412,7 +2412,7 @@
         "id": "G4_Follow_a_given_rule_to_extend_a_number_pattern",
         "title": "Follow a given rule to extend a number pattern",
         "url": "/lessons/g4-follow-a-given-rule-to-extend-a-number-pattern/",
-        "week": "W32",
+        "week": "W36",
         "problem": "Exit ticket 2",
         "helper": "T"
        },
@@ -2457,7 +2457,7 @@
         "id": "G4_Follow_a_given_rule_to_extend_a_number_pattern",
         "title": "Follow a given rule to extend a number pattern",
         "url": "/lessons/g4-follow-a-given-rule-to-extend-a-number-pattern/",
-        "week": "W32",
+        "week": "W36",
         "problem": "You Do 1",
         "helper": "T"
        },
@@ -2495,7 +2495,7 @@
         "id": "G4_Divide_and_interpret_the_remainder",
         "title": "Multi-step word problems: divide and interpret the remainder",
         "url": "/lessons/g4-multi-step-word-problems-divide-and-interpret-the-remainder/",
-        "week": "W32",
+        "week": "W37",
         "problem": "You Do 3",
         "helper": "groups"
        },
@@ -2533,7 +2533,7 @@
         "id": "G4_Divide_and_interpret_the_remainder",
         "title": "Multi-step word problems: divide and interpret the remainder",
         "url": "/lessons/g4-multi-step-word-problems-divide-and-interpret-the-remainder/",
-        "week": "W32",
+        "week": "W37",
         "problem": "Exit ticket 1",
         "helper": ""
        },

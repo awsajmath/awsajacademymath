@@ -102,7 +102,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 0
+      "layout_warn": 1
      },
      "items": [
       {
@@ -113,20 +113,20 @@
        "ccss": [
         "4.NF.A.1"
        ],
-       "prompt": "Complete. Show the × arrows.",
-       "form_prompt": "Complete. Show the × arrows. How many do you complete? Type the number.",
-       "form": "rephrased",
-       "kind": "number",
+       "prompt": "Use the bars. Complete.",
+       "form_prompt": "Use the bars. Complete.",
+       "form": "as on paper",
+       "kind": "text",
        "choices": [],
-       "answer": "3",
+       "answer": "1/4 = 4/16",
        "accept": [
-        "3"
+        "1/4 = 4/16"
        ],
-       "paper_answer": "× 3: 1/4 = 3/12",
-       "answer_full": "× 3: 1/4 = 3/12",
+       "paper_answer": "1/4 = 4/16",
+       "answer_full": "1/4 = 4/16",
        "points": 1,
-       "help": "Complete. Show the × arrows.",
-       "read_aloud": "Complete. Show the × arrows.",
+       "help": "Use the bars. Complete.",
+       "read_aloud": "Use the bars. Complete.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -142,8 +142,8 @@
         "url": "/lessons/g4-find-fractions-equivalent-to-a-unit-fraction/",
         "slug": "g4-find-fractions-equivalent-to-a-unit-fraction",
         "week": "Week 1",
-        "problem": "Exit ticket 1",
-        "helper": "arrows"
+        "problem": "You Do 1",
+        "helper": "col"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -161,20 +161,20 @@
        "ccss": [
         "4.NF.A.1"
        ],
-       "prompt": "Use the bars. Write a fraction equivalent to 1/3.",
-       "form_prompt": "Use the bars. Write a fraction equivalent to 1/3.",
+       "prompt": "Use the bars. Complete.",
+       "form_prompt": "Use the bars. Complete.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "1/3 = 4/12",
+       "answer": "1/5 = 2/10",
        "accept": [
-        "1/3 = 4/12"
+        "1/5 = 2/10"
        ],
-       "paper_answer": "1/3 = 4/12",
-       "answer_full": "1/3 = 4/12 (accept any equivalent, such as 2/6 or 3/9)",
+       "paper_answer": "1/5 = 2/10",
+       "answer_full": "1/5 = 2/10",
        "points": 1,
-       "help": "Use the bars. Write a fraction equivalent to 1/3.",
-       "read_aloud": "Use the bars. Write a fraction equivalent to 1/3.",
+       "help": "Use the bars. Complete.",
+       "read_aloud": "Use the bars. Complete.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -190,7 +190,7 @@
         "url": "/lessons/g4-find-fractions-equivalent-to-a-unit-fraction/",
         "slug": "g4-find-fractions-equivalent-to-a-unit-fraction",
         "week": "Week 1",
-        "problem": "Exit ticket 2",
+        "problem": "You Do 2",
         "helper": "col"
        },
        "how": "as in the lesson, no number to change",
@@ -306,54 +306,6 @@
        "ccss": [
         "4.NF.B.3"
        ],
-       "prompt": "Convert 7/4 to a mixed number.",
-       "form_prompt": "Convert 7/4 to a mixed number.",
-       "form": "as on paper",
-       "kind": "fraction",
-       "choices": [],
-       "answer": "1 3/4",
-       "accept": [
-        "1 3/4"
-       ],
-       "paper_answer": "1 3/4",
-       "answer_full": "1 3/4",
-       "points": 1,
-       "help": "Convert 7/4 to a mixed number.",
-       "read_aloud": "Convert 7/4 to a mixed number.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-fractions-decimals-percentages-g4/w01.html",
-        "cell": "youdo-4"
-       },
-       "source_lesson": {
-        "id": "G4_Convert_improper_fractions_to_mixed_numbers",
-        "title": "Convert improper fractions to mixed numbers",
-        "url": "/lessons/g4-convert-improper-fractions-to-mixed-numbers/",
-        "slug": "g4-convert-improper-fractions-to-mixed-numbers",
-        "week": "Week 1",
-        "problem": "You Do 1",
-        "helper": "col"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-fractions-decimals-percentages-g4-w01-6",
-       "n": 6,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "4.NF.B.3"
-       ],
        "prompt": "Write the improper fraction. Then convert it.",
        "form_prompt": "Write the improper fraction. Then convert it.",
        "form": "as on paper",
@@ -375,7 +327,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-path-fractions-decimals-percentages-g4/w01.html",
-        "cell": "youdo-5"
+        "cell": "youdo-4"
        },
        "source_lesson": {
         "id": "G4_Convert_improper_fractions_to_mixed_numbers",
@@ -384,6 +336,54 @@
         "slug": "g4-convert-improper-fractions-to-mixed-numbers",
         "week": "Week 1",
         "problem": "You Do 2",
+        "helper": "col"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-fractions-decimals-percentages-g4-w01-6",
+       "n": 6,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.NF.B.3"
+       ],
+       "prompt": "Shade 8/3 on the bars. Then convert.",
+       "form_prompt": "Shade 8/3 on the bars. Then convert. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "Shade 8 thirds: 2 full bars and 2 thirds",
+       "answer_full": "Shade 8 thirds: 2 full bars and 2 thirds. 8/3 = 2 2/3",
+       "points": 1,
+       "help": "Shade 8/3 on the bars. Then convert.",
+       "read_aloud": "Shade 8/3 on the bars. Then convert.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-fractions-decimals-percentages-g4/w01.html",
+        "cell": "youdo-5"
+       },
+       "source_lesson": {
+        "id": "G4_Convert_improper_fractions_to_mixed_numbers",
+        "title": "Convert improper fractions to mixed numbers",
+        "url": "/lessons/g4-convert-improper-fractions-to-mixed-numbers/",
+        "slug": "g4-convert-improper-fractions-to-mixed-numbers",
+        "week": "Week 1",
+        "problem": "You Do 3",
         "helper": "col"
        },
        "how": "as in the lesson, no number to change",
@@ -1239,7 +1239,7 @@
         "helper": "E"
        },
        "how": "as in the lesson, no number to change, choices in a new order",
-       "reuse": "same lesson problem as another assessment, as the lesson has it",
+       "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -1339,29 +1339,22 @@
        "ccss": [
         "4.NF.B.4"
        ],
-       "prompt": "Circle the answer.",
-       "form_prompt": "Circle the answer.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "a) 7/3",
-        "b) 7/21",
-        "c) 1/21",
-        "d) 8/3"
-       ],
-       "answer": "a) 7/3",
+       "prompt": "Complete.",
+       "form_prompt": "Complete. How many do you complete? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
        "accept": [
-        "a) 7/3",
-        "a",
-        "7/3"
+        "4"
        ],
-       "paper_answer": "a) 7/3",
-       "answer_full": "a) 7/3 (= 2 1/3)",
+       "paper_answer": "4",
+       "answer_full": "4",
        "points": 1,
-       "help": "Circle the answer. Is it a) 7/3, b) 7/21, c) 1/21 or d) 8/3?",
-       "read_aloud": "Circle the answer. Is it a) 7/3, b) 7/21, c) 1/21 or d) 8/3?",
+       "help": "Complete.",
+       "read_aloud": "Complete.",
        "model_boxes": false,
-       "answer_line": "a) 7/3 b) 7/21 c) 1/21 d) 8/3",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -1375,8 +1368,8 @@
         "url": "/lessons/g4-multiply-a-unit-fraction-by-an-integer/",
         "slug": "g4-multiply-a-unit-fraction-by-an-integer",
         "week": "Week 5",
-        "problem": "You Do 5",
-        "helper": "E"
+        "problem": "You Do 3",
+        "helper": "Constant"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -1394,20 +1387,20 @@
        "ccss": [
         "4.NF.B.4"
        ],
-       "prompt": "Find the product.",
-       "form_prompt": "Find the product.",
+       "prompt": "Write the answer 2 ways.",
+       "form_prompt": "Write the answer 2 ways.",
        "form": "as on paper",
-       "kind": "fraction",
+       "kind": "text",
        "choices": [],
-       "answer": "2/5",
+       "answer": "9/2 = 4 1/2",
        "accept": [
-        "2/5"
+        "9/2 = 4 1/2"
        ],
-       "paper_answer": "2/5",
-       "answer_full": "2/5",
+       "paper_answer": "9/2 = 4 1/2",
+       "answer_full": "9/2 = 4 1/2",
        "points": 1,
-       "help": "Find the product.",
-       "read_aloud": "Find the product.",
+       "help": "Write the answer 2 ways.",
+       "read_aloud": "Write the answer 2 ways.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1423,7 +1416,7 @@
         "url": "/lessons/g4-multiply-a-unit-fraction-by-an-integer/",
         "slug": "g4-multiply-a-unit-fraction-by-an-integer",
         "week": "Week 5",
-        "problem": "You Do 1",
+        "problem": "You Do 6",
         "helper": "Constant"
        },
        "how": "as in the lesson, no number to change",
@@ -1535,22 +1528,22 @@
        "ccss": [
         "4.NF.B.4"
        ],
-       "prompt": "Find 1/5 of 35.",
-       "form_prompt": "Find 1/5 of 35. 1/5 of 35 = ___",
+       "prompt": "1/5 of 15 = 3. Use this to find 2/5 of 15.",
+       "form_prompt": "1/5 of 15 = 3. Use this to find 2/5 of 15. 2/5 of 15 = ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "7",
+       "answer": "6",
        "accept": [
-        "7"
+        "6"
        ],
-       "paper_answer": "7",
-       "answer_full": "7",
+       "paper_answer": "6",
+       "answer_full": "6 (2 parts of 3)",
        "points": 1,
-       "help": "Find 1/5 of 35.",
-       "read_aloud": "Find 1/5 of 35.",
+       "help": "1/5 of 15 = 3. Use this to find 2/5 of 15.",
+       "read_aloud": "1/5 of 15 = 3. Use this to find 2/5 of 15.",
        "model_boxes": false,
-       "answer_line": "1/5 of 35 = ___",
+       "answer_line": "2/5 of 15 = ___",
        "scoring": "auto",
        "picture": false,
        "image": null,
@@ -1561,7 +1554,7 @@
         "url": "/lessons/g4-calculate-a-fraction-of-a-quantity/",
         "slug": "g4-calculate-a-fraction-of-a-quantity",
         "week": "Week 5",
-        "problem": "You Do 3",
+        "problem": "Exit ticket 1",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
@@ -1580,29 +1573,26 @@
        "ccss": [
         "4.NF.B.4"
        ],
-       "prompt": "What is 2/7 of 21? Circle it.",
-       "form_prompt": "What is 2/7 of 21? Circle it.",
+       "prompt": "True or false? 3/5 of 15 = 5. Circle. Then find 3/5 of 15.",
+       "form_prompt": "True or false? 3/5 of 15 = 5. Circle. Then find 3/5 of 15.",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
-        "a) 3",
-        "b) 6",
-        "c) 7",
-        "d) 14"
+        "False",
+        "True"
        ],
-       "answer": "b) 6",
+       "answer": "False",
        "accept": [
-        "b) 6",
-        "b",
-        "6"
+        "False",
+        "false"
        ],
-       "paper_answer": "b) 6",
-       "answer_full": "b) 6 (21 ÷ 7 = 3, 3 × 2 = 6)",
+       "paper_answer": "False",
+       "answer_full": "False. 15 ÷ 5 = 3, 3 × 3 = 9. 3/5 is more than half, so it must be more than 7.",
        "points": 1,
-       "help": "What is 2/7 of 21? Circle it. Is it a) 3, b) 6, c) 7 or d) 14?",
-       "read_aloud": "What is 2/7 of 21? Circle it. Is it a) 3, b) 6, c) 7 or d) 14?",
+       "help": "True or false? 3/5 of 15 = 5. Circle. Then find 3/5 of 15. Is it False or True?",
+       "read_aloud": "True or false? 3/5 of 15 = 5. Circle. Then find 3/5 of 15. Is it False or True?",
        "model_boxes": false,
-       "answer_line": "a) 3 b) 6 c) 7 d) 14",
+       "answer_line": "False True 3/5 of 15 = ___",
        "scoring": "auto",
        "picture": false,
        "image": null,
@@ -1613,10 +1603,10 @@
         "url": "/lessons/g4-calculate-a-fraction-of-a-quantity/",
         "slug": "g4-calculate-a-fraction-of-a-quantity",
         "week": "Week 5",
-        "problem": "You Do 5",
+        "problem": "Exit ticket 2",
         "helper": ""
        },
-       "how": "as in the lesson, no number to change",
+       "how": "as in the lesson, no number to change, choices in a new order",
        "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
@@ -1700,7 +1690,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 1
+      "layout_warn": 3
      },
      "items": [
       {
@@ -1711,29 +1701,23 @@
        "ccss": [
         "4.NF.B.4"
        ],
-       "prompt": "What is 5/6 of 48? Circle one.",
-       "form_prompt": "What is 5/6 of 48? Circle one.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "a) 8",
-        "b) 40",
-        "c) 30",
-        "d) 288"
-       ],
-       "answer": "b) 40",
+       "prompt": "Find 4/5 of 40.",
+       "form_prompt": "Find 4/5 of 40. 40 ÷ 5 = (a) ___ 4/5 of 40 = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "8; 32",
        "accept": [
-        "b) 40",
-        "b",
-        "40"
+        "8; 32",
+        "8, 32"
        ],
-       "paper_answer": "b) 40",
-       "answer_full": "b) 40 (48 ÷ 6 = 8, 8 × 5 = 40)",
+       "paper_answer": "32",
+       "answer_full": "8. 32.",
        "points": 1,
-       "help": "What is 5/6 of 48? Circle one. Is it a) 8, b) 40, c) 30 or d) 288?",
-       "read_aloud": "What is 5/6 of 48? Circle one. Is it a) 8, b) 40, c) 30 or d) 288?",
+       "help": "Find 4/5 of 40. What is 40 divided by 5?",
+       "read_aloud": "Find 4/5 of 40. What is 40 divided by 5?",
        "model_boxes": false,
-       "answer_line": "a) 8 b) 40 c) 30 d) 288",
+       "answer_line": "40 ÷ 5 = ___ 4/5 of 40 = ___",
        "scoring": "auto",
        "picture": false,
        "image": null,
@@ -1744,7 +1728,7 @@
         "url": "/lessons/g4-fraction-of-an-amount/",
         "slug": "g4-fraction-of-an-amount",
         "week": "Week 6",
-        "problem": "You Do 4",
+        "problem": "Exit ticket 1",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
@@ -1763,22 +1747,22 @@
        "ccss": [
         "4.NF.B.4"
        ],
-       "prompt": "Circle True or False for each one.",
-       "form_prompt": "Circle True or False for each one. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
+       "prompt": "3/8 of 40 =",
+       "form_prompt": "3/8 of 40 =",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "15",
        "accept": [
-        "1"
+        "15"
        ],
-       "paper_answer": "True",
-       "answer_full": "True. False (10). True.",
+       "paper_answer": "15",
+       "answer_full": "15 (40 ÷ 8 = 5, 5 × 3 = 15)",
        "points": 1,
-       "help": "Circle True or False for each one.",
-       "read_aloud": "Circle True or False for each one.",
+       "help": "3/8 of 40 =.",
+       "read_aloud": "3/8 of 40 =.",
        "model_boxes": false,
-       "answer_line": "1/3 of 33 = 11 True False 2/5 of 25 = 5 True False 3/4 of 76 = 57 True False",
+       "answer_line": null,
        "scoring": "auto",
        "picture": false,
        "image": null,
@@ -1789,7 +1773,7 @@
         "url": "/lessons/g4-fraction-of-an-amount/",
         "slug": "g4-fraction-of-an-amount",
         "week": "Week 6",
-        "problem": "You Do 5",
+        "problem": "You Do 3",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",

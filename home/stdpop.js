@@ -112,10 +112,10 @@
     if (!pop) return;
     const m = e.target.closest && e.target.closest('[data-sp-std]');
     if (m && goStd(m.dataset.spStd, m.dataset.spG)) { e.preventDefault(); close(); return; }
-    if (e.target.closest && e.target.closest('[data-sp-close]')) { const a = close(); if (a) a.focus(); return; }
+    if (e.target.closest && e.target.closest('[data-sp-close]')) { const a = close(); if (a) a.focus({ preventScroll: true }); return; }
     if (!pop.contains(e.target)) close();
   }, true);
-  window.addEventListener('keydown', e => { if (e.key === 'Escape' && pop) { e.stopPropagation(); const a = close(); if (a) a.focus(); } }, true);
+  window.addEventListener('keydown', e => { if (e.key === 'Escape' && pop) { e.stopPropagation(); const a = close(); if (a) a.focus({ preventScroll: true }); } }, true);
   window.addEventListener('scroll', () => { if (pop && at) place(at); }, { passive: true });
   // index.html#std=<code>&g=<grade>: open the home app on that grade's Standards page at the code
   const hm = location.hash.match(/(?:^#|&)std=([^&]+)&g=(\w+)/);

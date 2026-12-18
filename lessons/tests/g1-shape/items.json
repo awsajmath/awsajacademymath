@@ -27,7 +27,7 @@
   "standard": {
    "name": "Standard pacing",
    "lessons_per_week": 4,
-   "test_week": "W14",
+   "test_week": "W11",
    "lessons": [
     {
      "id": "G1_Count_sides_on_2D_shapes",
@@ -129,7 +129,7 @@
     {
      "id": "G1_Shape_patterns_with_turns",
      "title": "Shape patterns with turns",
-     "week": "W14",
+     "week": "W11",
      "codes": [
       "1.G.A.1"
      ],
@@ -264,7 +264,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g1-shape/standard-pre.pdf",
      "key": "g1-shape/standard-pre-key.pdf",
      "pages": 6,
@@ -630,7 +630,7 @@
         "id": "G1_Shape_patterns_with_turns",
         "title": "Shape patterns with turns",
         "url": "/lessons/g1-shape-patterns-with-turns/",
-        "week": "W14",
+        "week": "W11",
         "problem": "You Do 2",
         "helper": "side_by_side"
        },
@@ -642,7 +642,7 @@
      "paper_numbers": "Part 1: 1 to 4; Part 2 (these items): 5 to 13"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g1-shape/standard-post.pdf",
      "key": "g1-shape/standard-post-key.pdf",
      "pages": 3,
@@ -971,7 +971,7 @@
         "id": "G1_Shape_patterns_with_turns",
         "title": "Shape patterns with turns",
         "url": "/lessons/g1-shape-patterns-with-turns/",
-        "week": "W14",
+        "week": "W11",
         "problem": "You Do 8",
         "helper": "Name"
        },
@@ -985,7 +985,7 @@
   "priority": {
    "name": "Priority pacing",
    "lessons_per_week": 3,
-   "test_week": "W14",
+   "test_week": "W11",
    "lessons": [
     {
      "id": "G1_Count_sides_on_2D_shapes",
@@ -1029,7 +1029,7 @@
     {
      "id": "G1_Count_faces_on_3D_shapes",
      "title": "Count faces on 3D shapes",
-     "week": "W09",
+     "week": "W10",
      "codes": [
       "1.G.A.1",
       "2.G.A.1"
@@ -1047,15 +1047,6 @@
      "tested": true
     },
     {
-     "id": "G1_Recognise_2D_and_3D_shapes",
-     "title": "Recognize 2D and 3D shapes",
-     "week": "W10",
-     "codes": [
-      "1.G.A.1"
-     ],
-     "tested": false
-    },
-    {
      "id": "G1_Compose_and_recompose_shapes",
      "title": "Compose and recompose shapes",
      "week": "W10",
@@ -1063,6 +1054,15 @@
       "1.G.A.2"
      ],
      "tested": true
+    },
+    {
+     "id": "G1_Recognise_2D_and_3D_shapes",
+     "title": "Recognize 2D and 3D shapes",
+     "week": "W10",
+     "codes": [
+      "1.G.A.1"
+     ],
+     "tested": false
     }
    ],
    "gate": {
@@ -1169,7 +1169,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g1-shape/priority-pre.pdf",
      "key": "g1-shape/priority-pre-key.pdf",
      "pages": 5,
@@ -1360,7 +1360,7 @@
         "id": "G1_Count_faces_on_3D_shapes",
         "title": "Count faces on 3D shapes",
         "url": "/lessons/g1-count-faces-on-3d-shapes/",
-        "week": "W09",
+        "week": "W10",
         "problem": "Exit ticket 1",
         "helper": "solids"
        },
@@ -1505,7 +1505,7 @@
      "paper_numbers": "Part 1: 1 to 4; Part 2 (these items): 5 to 12"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g1-shape/priority-post.pdf",
      "key": "g1-shape/priority-post-key.pdf",
      "pages": 3,
@@ -1705,7 +1705,7 @@
         "id": "G1_Count_faces_on_3D_shapes",
         "title": "Count faces on 3D shapes",
         "url": "/lessons/g1-count-faces-on-3d-shapes/",
-        "week": "W09",
+        "week": "W10",
         "problem": "Exit ticket 2",
         "helper": "solid"
        },
@@ -1806,12 +1806,12 @@
   "essential": {
    "name": "Essential pacing",
    "lessons_per_week": 2,
-   "test_week": "W14",
+   "test_week": "W11",
    "lessons": [
     {
      "id": "G1_Count_sides_on_2D_shapes",
      "title": "Count sides on 2D shapes",
-     "week": "W08",
+     "week": "W07",
      "codes": [
       "1.G.A.1"
      ],
@@ -1820,7 +1820,7 @@
     {
      "id": "G1_Count_vertices_on_2D_shapes",
      "title": "Count vertices on 2D shapes",
-     "week": "W08",
+     "week": "W07",
      "codes": [
       "1.G.A.1"
      ],
@@ -1860,7 +1860,7 @@
     {
      "id": "G1_Recognise_2D_and_3D_shapes",
      "title": "Recognize 2D and 3D shapes",
-     "week": "W10",
+     "week": "W09",
      "codes": [
       "1.G.A.1"
      ],
@@ -1956,13 +1956,13 @@
       "level": "WARN",
       "where": "G1.G.1 Essential",
       "rule": "sampled",
-      "msg": "\"Recognize 2D and 3D shapes\" (G1_Recognise_2D_and_3D_shapes, W10) has no problem that makes an assessment item"
+      "msg": "\"Recognize 2D and 3D shapes\" (G1_Recognise_2D_and_3D_shapes, W09) has no problem that makes an assessment item"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g1-shape/essential-pre.pdf",
      "key": "g1-shape/essential-pre-key.pdf",
      "pages": 4,
@@ -1999,7 +1999,7 @@
         "id": "G1_Count_sides_on_2D_shapes",
         "title": "Count sides on 2D shapes",
         "url": "/lessons/g1-count-sides-on-2d-shapes/",
-        "week": "W08",
+        "week": "W07",
         "problem": "Exit ticket 1",
         "helper": "shape"
        },
@@ -2038,7 +2038,7 @@
         "id": "G1_Count_vertices_on_2D_shapes",
         "title": "Count vertices on 2D shapes",
         "url": "/lessons/g1-count-vertices-on-2d-shapes/",
-        "week": "W08",
+        "week": "W07",
         "problem": "Exit ticket 1",
         "helper": "replace"
        },
@@ -2206,7 +2206,7 @@
      "paper_numbers": "Part 1: 1 to 4; Part 2 (these items): 5 to 10"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g1-shape/essential-post.pdf",
      "key": "g1-shape/essential-post-key.pdf",
      "pages": 3,
@@ -2243,7 +2243,7 @@
         "id": "G1_Count_sides_on_2D_shapes",
         "title": "Count sides on 2D shapes",
         "url": "/lessons/g1-count-sides-on-2d-shapes/",
-        "week": "W08",
+        "week": "W07",
         "problem": "Exit ticket 2",
         "helper": "shape"
        },
@@ -2281,7 +2281,7 @@
         "id": "G1_Count_vertices_on_2D_shapes",
         "title": "Count vertices on 2D shapes",
         "url": "/lessons/g1-count-vertices-on-2d-shapes/",
-        "week": "W08",
+        "week": "W07",
         "problem": "Exit ticket 2",
         "helper": "pic"
        },

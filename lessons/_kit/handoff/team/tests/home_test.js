@@ -189,7 +189,7 @@ async function assessments(b) {
     kinds: [...new Set([...document.querySelectorAll('#maCalendar [data-assess-row]')].map(e => e.dataset.assessRow.replace(/ ·.*/, '')))] }));
   ok(K.weeks.length >= 36 && K.weeks[0] === 'W01' && K.now && K.now.calWeek === 'W12', `calendar: ${K.weeks.length} weeks, this week marked`);
   ok(K.nowTop < 200, 'calendar opens at this week');
-  ok(['grade:Strand placement test', 'grade:Unit pre-assessment', 'grade:Unit post-assessment', 'grade:CCSS domain assessment', 'grade:Weekly quiz', 'intervention:Strand placement test', 'intervention:Step check', 'intervention:Weekly quiz']   /* 13 Dec, v4 names */.every(k => K.kinds.includes(k)), 'calendar: every included type over the year ' + K.kinds.join(', '));
+  ok(['grade:Strand placement test', 'grade:Unit pre-assessment', 'grade:Unit post-assessment', 'grade:Domain test', 'grade:Weekly quiz', 'intervention:Strand placement test', 'intervention:Step check', 'intervention:Weekly quiz']   /* 13 Dec, v4 names; 17 Dec: Domain test */.every(k => K.kinds.includes(k)), 'calendar: every included type over the year ' + K.kinds.join(', '));
   await p.keyboard.press('Escape'); await p.waitForTimeout(150);
   ok(!(await p.$('#maCalendar')), 'Escape closes the calendar');
   await noErr(p, 'assessments'); await ctx.close();

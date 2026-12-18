@@ -137,6 +137,7 @@
      "tested": false,
      "pacings": [
       "S",
+      "P",
       "E"
      ]
     }
@@ -233,7 +234,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "domain-k-nbt/domain-pre.pdf",
      "key": "domain-k-nbt/domain-pre-key.pdf",
      "pages": 3,
@@ -652,10 +653,10 @@
        ]
       }
      ],
-     "week": "W11"
+     "week": "W13"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "domain-k-nbt/domain-post.pdf",
      "key": "domain-k-nbt/domain-post-key.pdf",
      "pages": 3,

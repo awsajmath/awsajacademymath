@@ -105,7 +105,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g5-shape/standard-pre.pdf",
      "key": "g5-shape/standard-pre-key.pdf",
      "pages": 4,
@@ -283,7 +283,7 @@
      "paper_numbers": "Part 1: 1 to 6; Part 2 (these items): 7 to 10"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g5-shape/standard-post.pdf",
      "key": "g5-shape/standard-post-key.pdf",
      "pages": 2,
@@ -466,7 +466,7 @@
     {
      "id": "G5_Line_graphs",
      "title": "Line graphs",
-     "week": "W23",
+     "week": "W24",
      "codes": [
       "5.G.A.2"
      ],
@@ -475,7 +475,7 @@
     {
      "id": "G5_Classify_two_dimensional_figures_in_a_hierarchy",
      "title": "Classify two-dimensional figures in a hierarchy",
-     "week": "W26",
+     "week": "W25",
      "codes": [
       "5.G.B.3",
       "5.G.B.4"
@@ -539,7 +539,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g5-shape/priority-pre.pdf",
      "key": "g5-shape/priority-pre-key.pdf",
      "pages": 4,
@@ -576,7 +576,7 @@
         "id": "G5_Line_graphs",
         "title": "Line graphs",
         "url": "/lessons/g5-line-graphs/",
-        "week": "W23",
+        "week": "W24",
         "problem": "Exit ticket 1",
         "helper": "BIKE"
        },
@@ -615,7 +615,7 @@
         "id": "G5_Line_graphs",
         "title": "Line graphs",
         "url": "/lessons/g5-line-graphs/",
-        "week": "W23",
+        "week": "W24",
         "problem": "Exit ticket 2",
         "helper": "Name"
        },
@@ -657,7 +657,7 @@
         "id": "G5_Classify_two_dimensional_figures_in_a_hierarchy",
         "title": "Classify two-dimensional figures in a hierarchy",
         "url": "/lessons/g5-classify-two-dimensional-figures-in-a-hierarchy/",
-        "week": "W26",
+        "week": "W25",
         "problem": "Exit ticket 2",
         "helper": "quads_row"
        },
@@ -702,7 +702,7 @@
         "id": "G5_Classify_two_dimensional_figures_in_a_hierarchy",
         "title": "Classify two-dimensional figures in a hierarchy",
         "url": "/lessons/g5-classify-two-dimensional-figures-in-a-hierarchy/",
-        "week": "W26",
+        "week": "W25",
         "problem": "You Do 2",
         "helper": "quads_row"
        },
@@ -717,7 +717,7 @@
      "paper_numbers": "Part 1: 1 to 6; Part 2 (these items): 7 to 10"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g5-shape/priority-post.pdf",
      "key": "g5-shape/priority-post-key.pdf",
      "pages": 2,
@@ -754,7 +754,7 @@
         "id": "G5_Line_graphs",
         "title": "Line graphs",
         "url": "/lessons/g5-line-graphs/",
-        "week": "W23",
+        "week": "W24",
         "problem": "You Do 1",
         "helper": "BIKE"
        },
@@ -792,7 +792,7 @@
         "id": "G5_Line_graphs",
         "title": "Line graphs",
         "url": "/lessons/g5-line-graphs/",
-        "week": "W23",
+        "week": "W24",
         "problem": "You Do 2",
         "helper": "PLANT"
        },
@@ -835,7 +835,7 @@
         "id": "G5_Classify_two_dimensional_figures_in_a_hierarchy",
         "title": "Classify two-dimensional figures in a hierarchy",
         "url": "/lessons/g5-classify-two-dimensional-figures-in-a-hierarchy/",
-        "week": "W26",
+        "week": "W25",
         "problem": "You Do 4",
         "helper": "quads_row"
        },
@@ -881,7 +881,7 @@
         "id": "G5_Classify_two_dimensional_figures_in_a_hierarchy",
         "title": "Classify two-dimensional figures in a hierarchy",
         "url": "/lessons/g5-classify-two-dimensional-figures-in-a-hierarchy/",
-        "week": "W26",
+        "week": "W25",
         "problem": "You Do 5",
         "helper": "quads_row"
        },
@@ -958,7 +958,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g5-shape/essential-pre.pdf",
      "key": "g5-shape/essential-pre-key.pdf",
      "pages": 3,
@@ -1102,7 +1102,7 @@
      "paper_numbers": "Part 1: 1 to 6; Part 2 (these items): 7 to 9"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g5-shape/essential-post.pdf",
      "key": "g5-shape/essential-post-key.pdf",
      "pages": 1,

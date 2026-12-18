@@ -31,7 +31,7 @@
     {
      "id": "G3_Partition_shapes_into_equal_areas",
      "title": "Partition shapes into equal areas",
-     "week": "W29",
+     "week": "W31",
      "codes": [
       "3.G.A.2"
      ],
@@ -45,7 +45,7 @@
     {
      "id": "G3_Polygons",
      "title": "Polygons",
-     "week": "W29",
+     "week": "W31",
      "codes": [
       "3.G.A.1"
      ],
@@ -59,7 +59,7 @@
     {
      "id": "G3_Triangles",
      "title": "Triangles",
-     "week": "W29",
+     "week": "W32",
      "codes": [
       "3.G.A.1"
      ],
@@ -73,7 +73,7 @@
     {
      "id": "G3_Quadrilaterals",
      "title": "Quadrilaterals",
-     "week": "W29",
+     "week": "W32",
      "codes": [
       "3.G.A.1",
       "5.G.B.3"
@@ -184,7 +184,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "domain-g3-g/domain-pre.pdf",
      "key": "domain-g3-g/domain-pre-key.pdf",
      "pages": 3,
@@ -221,7 +221,7 @@
         "id": "G3_Partition_shapes_into_equal_areas",
         "title": "Partition shapes into equal areas",
         "url": "/lessons/g3-partition-shapes-into-equal-areas/",
-        "week": "W29",
+        "week": "W31",
         "problem": "You Do 1",
         "helper": "rparts",
         "slug": "g3-partition-shapes-into-equal-areas"
@@ -236,7 +236,7 @@
        "blocks": [
         {
          "id": "5",
-         "weeks": "W29-W30"
+         "weeks": "W31-W33"
         }
        ]
       },
@@ -271,7 +271,7 @@
         "id": "G3_Partition_shapes_into_equal_areas",
         "title": "Partition shapes into equal areas",
         "url": "/lessons/g3-partition-shapes-into-equal-areas/",
-        "week": "W29",
+        "week": "W31",
         "problem": "You Do 2",
         "helper": "cparts",
         "slug": "g3-partition-shapes-into-equal-areas"
@@ -286,7 +286,7 @@
        "blocks": [
         {
          "id": "5",
-         "weeks": "W29-W30"
+         "weeks": "W31-W33"
         }
        ]
       },
@@ -322,7 +322,7 @@
         "id": "G3_Polygons",
         "title": "Polygons",
         "url": "/lessons/g3-polygons/",
-        "week": "W29",
+        "week": "W31",
         "problem": "Exit ticket 1",
         "helper": "pshape",
         "slug": "g3-polygons"
@@ -337,7 +337,7 @@
        "blocks": [
         {
          "id": "5",
-         "weeks": "W29-W30"
+         "weeks": "W31-W33"
         }
        ]
       },
@@ -372,7 +372,7 @@
         "id": "G3_Polygons",
         "title": "Polygons",
         "url": "/lessons/g3-polygons/",
-        "week": "W29",
+        "week": "W31",
         "problem": "You Do 1",
         "helper": "pshape",
         "slug": "g3-polygons"
@@ -387,7 +387,7 @@
        "blocks": [
         {
          "id": "5",
-         "weeks": "W29-W30"
+         "weeks": "W31-W33"
         }
        ]
       },
@@ -423,7 +423,7 @@
         "id": "G3_Triangles",
         "title": "Triangles",
         "url": "/lessons/g3-triangles/",
-        "week": "W29",
+        "week": "W32",
         "problem": "Exit ticket 2",
         "helper": "",
         "slug": "g3-triangles"
@@ -438,7 +438,7 @@
        "blocks": [
         {
          "id": "5",
-         "weeks": "W29-W30"
+         "weeks": "W31-W33"
         }
        ]
       },
@@ -474,7 +474,7 @@
         "id": "G3_Triangles",
         "title": "Triangles",
         "url": "/lessons/g3-triangles/",
-        "week": "W29",
+        "week": "W32",
         "problem": "You Do 4",
         "helper": "curvy",
         "slug": "g3-triangles"
@@ -489,7 +489,7 @@
        "blocks": [
         {
          "id": "5",
-         "weeks": "W29-W30"
+         "weeks": "W31-W33"
         }
        ]
       },
@@ -524,7 +524,7 @@
         "id": "G3_Quadrilaterals",
         "title": "Quadrilaterals",
         "url": "/lessons/g3-quadrilaterals/",
-        "week": "W29",
+        "week": "W32",
         "problem": "Exit ticket 1",
         "helper": "qgrid",
         "slug": "g3-quadrilaterals"
@@ -539,7 +539,7 @@
        "blocks": [
         {
          "id": "5",
-         "weeks": "W29-W30"
+         "weeks": "W31-W33"
         }
        ]
       },
@@ -574,7 +574,7 @@
         "id": "G3_Quadrilaterals",
         "title": "Quadrilaterals",
         "url": "/lessons/g3-quadrilaterals/",
-        "week": "W29",
+        "week": "W32",
         "problem": "You Do 1",
         "helper": "qshape",
         "slug": "g3-quadrilaterals"
@@ -589,15 +589,15 @@
        "blocks": [
         {
          "id": "5",
-         "weeks": "W29-W30"
+         "weeks": "W31-W33"
         }
        ]
       }
      ],
-     "week": "W29"
+     "week": "W33"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "domain-g3-g/domain-post.pdf",
      "key": "domain-g3-g/domain-post-key.pdf",
      "pages": 2,
@@ -640,7 +640,7 @@
         "id": "G3_Partition_shapes_into_equal_areas",
         "title": "Partition shapes into equal areas",
         "url": "/lessons/g3-partition-shapes-into-equal-areas/",
-        "week": "W29",
+        "week": "W31",
         "problem": "You Do 3",
         "helper": "row",
         "slug": "g3-partition-shapes-into-equal-areas"
@@ -655,7 +655,7 @@
        "blocks": [
         {
          "id": "5",
-         "weeks": "W29-W30"
+         "weeks": "W31-W33"
         }
        ]
       },
@@ -691,7 +691,7 @@
         "id": "G3_Partition_shapes_into_equal_areas",
         "title": "Partition shapes into equal areas",
         "url": "/lessons/g3-partition-shapes-into-equal-areas/",
-        "week": "W29",
+        "week": "W31",
         "problem": "You Do 5",
         "helper": "gshape",
         "slug": "g3-partition-shapes-into-equal-areas"
@@ -706,7 +706,7 @@
        "blocks": [
         {
          "id": "5",
-         "weeks": "W29-W30"
+         "weeks": "W31-W33"
         }
        ]
       },
@@ -742,7 +742,7 @@
         "id": "G3_Polygons",
         "title": "Polygons",
         "url": "/lessons/g3-polygons/",
-        "week": "W29",
+        "week": "W31",
         "problem": "You Do 2",
         "helper": "pshape",
         "slug": "g3-polygons"
@@ -757,7 +757,7 @@
        "blocks": [
         {
          "id": "5",
-         "weeks": "W29-W30"
+         "weeks": "W31-W33"
         }
        ]
       },
@@ -792,7 +792,7 @@
         "id": "G3_Polygons",
         "title": "Polygons",
         "url": "/lessons/g3-polygons/",
-        "week": "W29",
+        "week": "W31",
         "problem": "You Do 3",
         "helper": "pshape",
         "slug": "g3-polygons"
@@ -807,7 +807,7 @@
        "blocks": [
         {
          "id": "5",
-         "weeks": "W29-W30"
+         "weeks": "W31-W33"
         }
        ]
       },
@@ -843,7 +843,7 @@
         "id": "G3_Triangles",
         "title": "Triangles",
         "url": "/lessons/g3-triangles/",
-        "week": "W29",
+        "week": "W32",
         "problem": "You Do 6",
         "helper": "opened",
         "slug": "g3-triangles"
@@ -858,7 +858,7 @@
        "blocks": [
         {
          "id": "5",
-         "weeks": "W29-W30"
+         "weeks": "W31-W33"
         }
        ]
       },
@@ -893,7 +893,7 @@
         "id": "G3_Triangles",
         "title": "Triangles",
         "url": "/lessons/g3-triangles/",
-        "week": "W29",
+        "week": "W32",
         "problem": "You Do 7",
         "helper": "",
         "slug": "g3-triangles"
@@ -910,7 +910,7 @@
        "blocks": [
         {
          "id": "5",
-         "weeks": "W29-W30"
+         "weeks": "W31-W33"
         }
        ]
       },
@@ -945,7 +945,7 @@
         "id": "G3_Quadrilaterals",
         "title": "Quadrilaterals",
         "url": "/lessons/g3-quadrilaterals/",
-        "week": "W29",
+        "week": "W32",
         "problem": "You Do 2",
         "helper": "qshape",
         "slug": "g3-quadrilaterals"
@@ -960,7 +960,7 @@
        "blocks": [
         {
          "id": "5",
-         "weeks": "W29-W30"
+         "weeks": "W31-W33"
         }
        ]
       },
@@ -995,7 +995,7 @@
         "id": "G3_Quadrilaterals",
         "title": "Quadrilaterals",
         "url": "/lessons/g3-quadrilaterals/",
-        "week": "W29",
+        "week": "W32",
         "problem": "You Do 3",
         "helper": "qshape",
         "slug": "g3-quadrilaterals"
@@ -1010,12 +1010,12 @@
        "blocks": [
         {
          "id": "5",
-         "weeks": "W29-W30"
+         "weeks": "W31-W33"
         }
        ]
       }
      ],
-     "week": "W30"
+     "week": "W33"
     }
    }
   }
@@ -1026,11 +1026,11 @@
  "blocks": [
   {
    "id": "5",
-   "weeks": "W29-W30"
+   "weeks": "W31-W33"
   }
  ],
- "pre_week": "W29",
- "post_week": "W30",
+ "pre_week": "W31",
+ "post_week": "W33",
  "standards_taught": [
   "3.G.A.1",
   "3.G.A.2"

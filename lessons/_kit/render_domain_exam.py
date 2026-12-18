@@ -26,6 +26,9 @@ import os, re, sys, json, time, math, html as H
 B = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, B)
 import render_unit_test as RU
+# Tim 17 Dec: the domain test comes at the END of the domain in two versions: Version A for everyone, Version B to retake
+# (only students who missed Version A, after reteaching). The files keep their names (pre = Version A, post = Version B).
+RU.FORMS = (('pre', 'Version A', 'End of the domain'), ('post', 'Version B', 'Retake after reteaching'))
 import render_test as RT
 from tests import tracks as T
 
@@ -339,9 +342,9 @@ def notes_html(E, form, its, P):
             '<th style="width:20mm">CCSS</th><th style="width:13mm">Paced</th><th style="width:52mm">Source lesson (problem)</th><th>Read-aloud line</th></tr>')
     st = standards(E, P)
     weeks = ' and '.join(f'{b["frm"]} to {b["to"]}' for b in E['blocks'])
-    when = (f'Give it on day 1 of the block (W{E["pre_week"]:02d}), before the first lesson. The unit pre-assessment is on day 2.' if form == 'pre'
-            else f'Give it at the end of the block (W{E["post_week"]:02d}), after the last lesson' +
-                 (' of the last ' + E['domain'] + ' block.' if len(E['blocks']) > 1 else '.'))
+    when = (f'Give Version A to everyone at the end of the domain (W{E["post_week"]:02d}), after the last lesson' +
+            (' of the last ' + E['domain'] + ' block.' if len(E['blocks']) > 1 else '.') if form == 'pre'
+            else f'Version B is the retake: give it only to students who missed Version A, after reteaching (W{E["post_week"]:02d} or soon after).')
     ra = 'Read every question aloud. ' if g in RU.READ_ALOUD else 'Read any question aloud when a student asks. '
     miss = ''.join(f'<li><b>{c}</b>: {H.escape(why)}</li>' for c, why in st['uncovered'].items())
     lead = (f'<p class="lead"><b>One exam for all pacings.</b> {H.escape(DNAME[E["domain"]])}, {RU.GNAME[g]}, block weeks {weeks}. '
@@ -424,7 +427,7 @@ def write_items(E, P):
     for l in v['lessons']: l['pacings'] = sorted(P['info'][l['id']], key='SPE'.index)
     blocks = [dict(id=b['id'], weeks=f'{b["frm"]}-{b["to"]}') for b in E['blocks']]
     for form, x in v['forms'].items():
-        x['week'] = f'W{(E["pre_week"] if form == "pre" else E["post_week"]):02d}'
+        x['week'] = f'W{E["post_week"]:02d}'                       # Tim 17 Dec: both versions at the end of the domain
         x['minutes'] = round(len(x['items']) * MIN_PER[E['grade']])
         for it, src in zip(x['items'], P['forms'][form]):
             it['pacings'] = src['pacings']; it['blocks'] = blocks

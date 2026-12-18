@@ -154,7 +154,7 @@
     if (!L || !L.path) return;
     if (!host) { host = document.createElement("div"); host.id = "maStationsHost"; document.body.appendChild(host); root = ReactDOM.createRoot(host); }
     var back = document.activeElement; document.documentElement.classList.add("sx-open");
-    var close = function () { root.render(null); document.documentElement.classList.remove("sx-open"); try { history.replaceState(null, "", location.href.split("#")[0]); } catch (e) { } try { if (back && back.focus) back.focus(); } catch (e) { } };
+    var close = function () { root.render(null); document.documentElement.classList.remove("sx-open"); try { history.replaceState(null, "", location.href.split("#")[0]); } catch (e) { } try { if (back && back.focus) back.focus({ preventScroll: true }); } catch (e) { } };
     root.render(h(Stations, { key: L.path + Date.now(), L: L, onClose: close }));
   }
   // index.html#stations=lessons/<folder>/ opens a lesson's stations
