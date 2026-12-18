@@ -180,7 +180,6 @@ def extra(g):
         S.append(skill('G2-x-digit', 'Value of a digit (to 1,000)', 'pv', digit_facts('G2-x-digit', rng, 40, 100, 999, lambda p, L: True)))
         S.append(skill('G2-x-order', 'Put in order: smallest or greatest (to 1,000)', 'pv', order_facts('G2-x-order', rng, 40,
                        lambda: same_digits(rng, 3, 3), str)))
-        S.append(skill('G2-x-bond100', 'Bonds to 100 (65 + □ = 100)', 'addsub', bond_facts('G2-x-bond100', rng, 40, 100, 1, 11, 89)))
     if g == 'G3':
         # three-digit numbers, with zeros and teens that trip children up (six hundred five, four hundred twelve)
         tricky = [n for n in range(101, 1000) if n % 100 < 20 or n % 10 == 0]
