@@ -15,12 +15,13 @@ coverage_strands.params_for reads the shared wording (op, dir ...) and the size 
     wording(type, text, answer, pic, P) -> dict of params (empty when the words say nothing)
 """
 import re
+from math import gcd
 
 CHOICES = re.compile(r"\ba\) (.+?) b\) (.+?)(?: c\) (.+?))?(?: d\) (.+?))?\s*$")
 
 
 # the types that answer with words or letters of their own (their build makes the choices): never the number choices form
-NO_CHOICES = {"fractions_equal_shape"}
+NO_CHOICES = {"fractions_equal_shape", "fractions_circleall", "fractions_shapepick", "fractions_shade", "fractions_claim"}
 
 
 ROUND5_PARAMS = {}  # round 5 types' own params readers (filled at the end of this file)
@@ -335,3 +336,122 @@ ROUND5_RULES += [
     {"type": "fractions_shade", "grades": "G1 G2 G3 G4", "note": "round 5: color a fraction of a shape; split it; shade tenths or hundredths",
      "pattern": SHADE_PATTERN},
 ]
+
+
+# ---------------------------------------------------------------- round 5d: circle all (fractions_circleall)
+_N5 = r"\d+(?:\.\d+)?"
+CIRCLEALL_PATTERN = (r"^(?:\| )?(?:"
+                     r"Circle all the numbers between " + _N5 + r" and " + _N5 + r"\."
+                     r"|Circle all the numbers (?:greater|less) than \d+\.\d+\."
+                     r"|Circle all the numbers that round to " + _N5 + r"\."
+                     r"|Circle all (?:the numbers equal to|that are equal to) \d+\.\d+\.(?= \|.*\d\.\d)"
+                     r"|Circle all (?:the numbers with|that have) \d (?:tenths|hundredths|thousandths)\."
+                     r"|Circle the fractions equivalent to \d+/\d+\."
+                     r"|Circle (?:all )?the (?:unit|non-unit|improper) fractions\."
+                     r"|Circle the (?:unit fraction|mixed number|improper fraction)\. \d+(?: \d+)?(?:/| )\d+ \d+(?: \d+)?(?:/| )\d+"
+                     r"|Circle the fraction in its simplest form\."
+                     r"|Circle all the (?:sums that equal|pairs that make|additions that make|calculations with the answer) " + _N5 + r"\."
+                     r"|Circle all the sums that are more than 1\."
+                     r"|Circle the 2 bonds that make 1 whole\."
+                     r"|Circle all that are equal to (?:\d tenths|\d+/\d+)\."
+                     r"|Circle all the ways to show \d tenths\."
+                     r"|Circle all that equal \d+\.\d+\.(?= \|.*÷)"
+                     r"|Circle all the ones that are 1 whole\."
+                     r"|Circle the (?:greater|smaller) (?:number|fraction)\. " + _N5 + r"(?:/\d+)? " + _N5 + r"(?:/\d+)?$"
+                     r"|Circle the one equal to \d+\.\d+\."
+                     r")(?: ?\|.*| .*)?$")
+
+
+def _dps(s):
+    return max([len(m) for m in re.findall(r"\d\.(\d+)", s)] or [0])
+
+
+def circleall_params(text, answer, pic, P):
+    t = re.sub(r"^\| ", "", text)
+    if not re.match(CIRCLEALL_PATTERN, text):
+        return {}
+    head, _, tail = t.partition("|")
+    if not tail:  # a prerequisite row: the items follow the sentence
+        m = re.match(r"^(.*?\.)\s*(.*)$", t)
+        head, tail = m.group(1), m.group(2)
+    head, mx, Q = head.strip(), _dps(tail), {"key": None}
+    m = re.match(r"Circle all the numbers between (\S+) and (\S+)\.", head)
+    if m:
+        return dict(Q, kind="between", tier=2 if m.group(1).endswith(".5") else 1 if mx >= 2 else 0)
+    m = re.match(r"Circle all the numbers (greater|less) than (\S+)\.", head)
+    if m:
+        Q.update(kind="greater", tier=2 if _dps(m.group(2)) >= 2 else 1 if mx >= 2 else 0)
+        if m.group(1) == "less":
+            Q["rel"] = "less"
+        return Q
+    m = re.match(r"Circle all the numbers that round to (\S+)\.", head)
+    if m:
+        return dict(Q, kind="roundto", tier=2 if "." in m.group(1) else 1 if mx >= 2 else 0)
+    m = re.match(r"Circle all (the numbers equal to|that are equal to) (\d+\.\d+)\.", head)
+    if m:
+        words = 1 if re.search(r"tenths|hundredths", tail) else 0
+        return dict(Q, kind="eqdec", tier=2 if _dps(m.group(2)) >= 2 else words)
+    m = re.match(r"Circle all (the numbers with|that have) \d (tenths|hundredths|thousandths)\.", head)
+    if m:
+        Q.update(kind="digit", tier=["tenths", "hundredths", "thousandths"].index(m.group(2)))
+        if m.group(1) == "that have":
+            Q["lead"] = "Circle all that have {x}."
+        return Q
+    m = re.match(r"Circle the fractions equivalent to (\d+)/(\d+)\.", head)
+    if m:
+        a, b = int(m.group(1)), int(m.group(2))
+        return dict(Q, kind="equiv", tier=0 if a == 1 else 2 if gcd(a, b) > 1 else 1)
+    m = re.match(r"Circle (all )?the (unit|non-unit|improper) fractions\.", head)
+    if m:
+        return dict(Q, kind="ftype", what=m.group(2).replace("-", ""), tier=0 if P.get("grade") in ("G1", "G2") else 1)
+    m = re.match(r"Circle the (unit fraction|mixed number|improper fraction)\.", head)
+    if m:
+        ds = [int(x) for x in re.findall(r"(?:/| )(\d+)(?= |$)", tail)] or [4]
+        return dict(Q, kind="ftype", what=m.group(1).split()[0], one=1, tier=0 if max(ds) <= 4 else 1)
+    if head.startswith("Circle the fraction in its simplest form"):
+        ds = [int(x) for x in re.findall(r"/(\d+)", tail)] or [12]
+        return dict(Q, kind="ftype", what="simplest", one=1, tier=0 if max(ds) <= 6 else 1 if max(ds) <= 10 else 2)
+    m = re.match(r"Circle all the (sums that equal|pairs that make|additions that make|calculations with the answer) (\S+)\.", head)
+    if m:
+        x = float(m.group(2))
+        Q.update(kind="sum", tier=2 if x >= 2 else 1 if mx >= 2 else 0)
+        if m.group(1) == "pairs that make":
+            Q["bond"] = 1
+        if m.group(1) == "additions that make":
+            Q["lead"] = "Circle all the additions that make {x}."
+        if m.group(1) == "calculations with the answer":
+            Q["op"] = "−" if "−" in tail else "+"
+        return Q
+    if head.startswith("Circle all the sums that are more than 1"):
+        return dict(Q, kind="sum", rel="gt", tier=1 if mx >= 2 else 0)
+    if head.startswith("Circle the 2 bonds that make 1 whole"):
+        return dict(Q, kind="sum", bond=1, lead="Circle the 2 bonds that make {x}.", tier=1 if mx >= 2 else 0)
+    m = re.match(r"Circle all (?:that are equal to|the ways to show) (.+)\.", head)
+    if m:
+        x = m.group(1)
+        Q.update(kind="same", tform="words" if "tenths" in x else "frac", tier=0 if re.search(r"tenths|/10$", x) else 1 if re.search(r"/100$", x) else 2)
+        if head.startswith("Circle all the ways"):
+            Q["lead"] = "Circle all the ways to show {x}."
+        return Q
+    m = re.match(r"Circle all that equal (\d+\.\d+)\.", head)
+    if m:
+        return dict(Q, kind="divten", tier=2 if _dps(m.group(1)) >= 2 else 1 if float(m.group(1)) >= 1 else 0)
+    if head.startswith("Circle all the ones that are 1 whole"):
+        return dict(Q, kind="whole", tier=2 if re.search(r"fifth|sixth|eighth", tail) else 1 if "third" in tail else 0)
+    m = re.match(r"Circle the (greater|smaller) (number|fraction)\.", head)
+    if m:
+        Q.update(kind="max" if m.group(1) == "greater" else "min", one=1)
+        if m.group(2) == "fraction":
+            ds = re.findall(r"/(\d+)", tail)
+            Q.update(vals="frac", tier=1 if len(set(ds)) > 1 else 0)
+        else:
+            Q["tier"] = 1 if len({len(x) for x in re.findall(r"\.(\d+)", tail)}) > 1 else 0
+        return Q
+    if head.startswith("Circle the one equal to"):
+        return dict(Q, kind="eqdec", one=1, lead="Circle the one equal to {x}.", tier=0)
+    return {}
+
+
+ROUND5_PARAMS["fractions_circleall"] = circleall_params
+ROUND5_RULES.append({"type": "fractions_circleall", "grades": "G1 G2 G3 G4 G5", "note": "round 5: circle all (or the one): numbers between, greater, round to, equal, equivalent, sums",
+                     "pattern": CIRCLEALL_PATTERN})

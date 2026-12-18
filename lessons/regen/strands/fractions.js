@@ -2479,6 +2479,264 @@
         mistake: F(v.d - v.n, v.d) + ' = the parts not colored.' }, ansFrac(v.n, v.d), { keyPicture: key, d: v.d });
     }
   });
+  // ================================================================ 5d. fractions_circleall: circle all (or the one) that ...
+  // A row of numbers, fractions, sums or words. params.kind says what to look for; params.one: circle the one right item
+  // (a circle card, the items in place); else "Circle all": the items are lettered A, B, C ... in the frame and the
+  // answer is the right letters (a writing line: "A, C" or "A and C").
+  //   between (lo and hi), greater (params.rel 'less'), roundto, eqdec (numbers equal to 2.5), digit (numbers with
+  //   4 thousandths), equiv (fractions equivalent to 6/9), ftype (params.what unit, nonunit, improper, mixed, simplest),
+  //   sum (sums or differences that equal X; params.op '−'; params.rel 'gt': more than X; params.bond: pairs that make 1),
+  //   same (all that are equal to 6 tenths, 1/2, 0.35; params.tform dec, frac, words: how the number is said),
+  //   divten (all that equal 0.5: 5 ÷ 10, 50 ÷ 100, 5 tenths), whole (G2: the ones that are 1 whole: 4 quarters),
+  //   max / min (params.one: the greater or smaller number; params.vals 'frac' for fractions).
+  // params.lead: the lesson's own sentence, with {x} for the number ("Circle all the sums that equal {x}.").
+  // Every kind has 3 tiers (small to big numbers); the solver reads the tier from the items.
+  var CA5 = {
+    between: [{ half: 0, dp: [1] }, { half: 0, dp: [1, 2] }, { half: 1, dp: [2] }],
+    greater: [{ xdp: 1, dp: [1] }, { xdp: 1, dp: [1, 2] }, { xdp: 2, dp: [2, 3] }],
+    roundto: [{ to: 0, dp: [1] }, { to: 0, dp: [1, 2] }, { to: 1, dp: [2] }],
+    eqdec: [{ dp: 1, words: 0 }, { dp: 1, words: 1 }, { dp: 2, words: 1 }],
+    digit: [{ p: 1 }, { p: 2 }, { p: 3 }],
+    equiv: [{ k: 'unit' }, { k: 'non' }, { k: 'red' }],
+    ftype: [{ hi: 4 }, { hi: 10 }, { hi: 12 }],
+    sum: [{ ones: 0, dp: 1 }, { ones: 0, dp: 2 }, { ones: 1, dp: 2 }],
+    same: [{ k: 'tenths' }, { k: 'hundredths' }, { k: 'simple' }],
+    divten: [{ dp: 1, ones: 0 }, { dp: 1, ones: 1 }, { dp: 2, ones: 0 }],
+    whole: [{ ds: [2, 4] }, { ds: [2, 3, 4], need: 3 }, { ds: [3, 5, 6, 8], need: 5 }],
+    max: [{ n: 2, mix: 0 }, { n: 2, mix: 1 }, { n: 4, mix: 1 }]
+  };
+  CA5.min = CA5.max;
+  Object.keys(CA5).forEach(function (k) { CA5[k].forEach(function (t) { t.simple = 1; }); });
+  var CA5_DEF = { between: 0, greater: 1, roundto: 1, eqdec: 1, digit: 1, equiv: 1, ftype: 1, sum: 1, same: 0, divten: 0, whole: 1, max: 1, min: 1 };
+  var DIGP5 = ['ones', 'tenths', 'hundredths', 'thousandths'];
+  function dq5(u, dp) { return q5(u, Math.pow(10, dp)); }
+  function ds5(u, dp) { return dstr(u, dp); }
+  function roundU5(u, from, to) { var sh = Math.pow(10, from - to), rem = u % sh; return (u - rem) / sh + (rem * 2 >= sh ? 1 : 0); }
+  function wordsOf5(a) { // 2.5 -> "2 and 5 tenths", 0.35 -> "35 hundredths", 3.07 -> "3 and 7 hundredths"
+    var dp = a.d === 1 ? 0 : a.d <= 10 && 10 % a.d === 0 ? 1 : 2, u = a.n * Math.pow(10, dp) / a.d, w = Math.floor(u / Math.pow(10, dp)), f = u % Math.pow(10, dp);
+    var part = f + ' ' + (dp === 1 ? (f === 1 ? 'tenth' : 'tenths') : (f === 1 ? 'hundredth' : 'hundredths'));
+    return w ? w + ' and ' + part : part;
+  }
+  // the items of one kind: [{s, v (true: right), why}], the lead and the rule to check each item
+  function caItems5(kind, r, t, P, nRight, nAll) {
+    var good = [], bad = [], lead, rule, x, i, u, dp;
+    var add = function (list, s, why) { if (good.concat(bad).some(function (o) { return o.s === s; })) return; list.push({ s: s, why: why }); };
+    if (kind === 'between') {
+      var lo = ri(r, 1, 8), loU = t.half ? lo * 10 + 5 : lo * 10, hiU = t.half ? lo * 10 + 10 : lo * 10 + 10;
+      var L = ds5(loU, 1).replace(/\.0$/, ''), H = ds5(hiU, 1).replace(/\.0$/, '');
+      for (i = 0; i < 80; i++) {
+        dp = pick(r, t.dp); var sc = Math.pow(10, dp - 1);
+        u = ri(r, (loU - 6) * sc, (hiU + 6) * sc); if (u % 10 === 0 && dp > 1) continue;
+        var s = ds5(u, dp), q = dq5(u, dp), lq = dq5(loU, 1), hq = dq5(hiU, 1);
+        if (qeq5(q, lq) || qeq5(q, hq)) continue;
+        if (qcmp5(q, lq) > 0 && qcmp5(q, hq) < 0) add(good, s, ''); else add(bad, s, qcmp5(q, lq) < 0 ? s + ' is less than ' + L + '.' : s + ' is more than ' + H + '.');
+      }
+      lead = 'Circle all the numbers between ' + L + ' and ' + H + '.'; rule = 'Is it more than ' + L + ' and less than ' + H + '?';
+      x = L + ' and ' + H;
+    } else if (kind === 'greater') {
+      var less = P.rel === 'less', xu = t.xdp === 1 ? ri(r, 11, 89) : ri(r, 101, 899);
+      if (xu % 10 === 0) xu += 1;
+      x = ds5(xu, t.xdp); var xq = dq5(xu, t.xdp);
+      for (i = 0; i < 120; i++) {
+        dp = pick(r, t.dp); var f = Math.pow(10, dp - t.xdp), w = ri(r, -12, 12);
+        u = dp >= t.xdp ? xu * f + w * Math.max(1, f / 10 * ri(r, 1, 9)) : Math.round(xu / Math.pow(10, t.xdp - dp)) + ri(r, -2, 2);
+        if (u <= 0 || (dp > 0 && u % 10 === 0)) continue;
+        var s2 = ds5(u, dp), q2 = dq5(u, dp), c = qcmp5(q2, xq); if (c === 0) continue;
+        if ((c > 0) !== less) add(good, s2, ''); else add(bad, s2, s2 + ' is ' + (c > 0 ? 'greater' : 'less') + ' than ' + x + '.');
+      }
+      // the trap: a longer number that is not bigger (2.48 and 2.5) and a shorter one that is (2.6)
+      lead = 'Circle all the numbers ' + (less ? 'less' : 'greater') + ' than ' + x + '.'; rule = 'Compare the ones, then the tenths, then the hundredths.';
+    } else if (kind === 'roundto') {
+      var T = t.to === 0 ? ri(r, 2, 9) : ri(r, 11, 89), TU = T, sh = t.to === 0 ? 1 : 10;
+      x = t.to === 0 ? String(T) : ds5(T, 1);
+      for (i = 0; i < 120; i++) {
+        dp = pick(r, t.dp); var sc2 = Math.pow(10, dp - t.to);
+        u = ri(r, (TU - 1) * sc2 + 1, (TU + 1) * sc2 - 1); if (u % 10 === 0) continue;
+        if (r() < 0.3) u = TU * sc2 + (r() < 0.5 ? -1 : 1) * sc2 / 2 + (dp > 1 && t.to === 0 && r() < 0.5 ? -1 : 0);
+        if (u % 10 === 0 || u <= 0) continue;
+        var s3 = ds5(u, dp), ro = roundU5(u, dp, t.to);
+        if (ro === TU) add(good, s3, ''); else add(bad, s3, s3 + ' rounds to ' + (t.to === 0 ? String(ro) : ds5(ro, 1)) + '.');
+      }
+      lead = 'Circle all the numbers that round to ' + x + '.'; rule = t.to === 0 ? 'Look at the tenths digit. 5 or more rounds up.' : 'Look at the hundredths digit. 5 or more rounds up.';
+      void sh;
+    } else if (kind === 'eqdec') {
+      var wq = ri(r, 1, 9), fd = t.dp === 1 ? ri(r, 1, 9) : ri(r, 1, 9) + (r() < 0.5 ? 0 : 10 * ri(r, 1, 9));
+      var XU = wq * Math.pow(10, t.dp) + fd; x = ds5(XU, t.dp); var XQ = dq5(XU, t.dp);
+      add(good, ds5(XU * 10, t.dp + 1), ''); add(good, ds5(XU * 100, t.dp + 2), '');
+      if (t.words) add(good, wordsOf5(XQ), '');
+      var fs = String(fd);
+      [ds5(wq * Math.pow(10, t.dp + 1) + fd, t.dp + 1), ds5(wq * Math.pow(10, t.dp + 2) + fd, t.dp + 2), String(XU), ds5(XU, t.dp + 1), wq + fs.slice(0, 1) + '.' + fs.slice(1) + (fs.length === 1 ? '0' : '')]
+        .forEach(function (s, j) { var q = /^\d+(\.\d+)?$/.test(s) ? qdec5(s) : null; if (q && !qeq5(q, XQ)) add(bad, s, j < 2 ? 'a 0 moves the ' + fs + ' to a smaller place.' : s + ' is not ' + x + '.'); });
+      lead = 'Circle all the numbers equal to ' + x + '.'; rule = 'Zeros at the end change nothing. Check each place.';
+    } else if (kind === 'digit') {
+      var D = ri(r, 1, 9), pl = t.p;
+      for (i = 0; i < 120; i++) {
+        var ndp = Math.max(pl, ri(r, 1, 3)), digs = [];
+        for (var j = 0; j <= ndp; j++) digs.push(j === 0 ? (r() < 0.5 ? 0 : ri(r, 1, 9)) : ri(r, 0, 9));
+        var at = r() < 0.5 ? pl : ri(r, 1, ndp); if (at === pl && good.length >= nRight) at = (pl % ndp) + 1;
+        digs[at] = D; for (var j2 = 1; j2 <= ndp; j2++) if (j2 !== at && digs[j2] === D) digs[j2] = (D + 1) % 10;
+        if (digs[ndp] === 0 && r() < 0.7) continue;
+        var s4 = digs[0] + '.' + digs.slice(1).join('');
+        if (at === pl) add(good, s4, ''); else add(bad, s4, 'the ' + D + ' is in the ' + DIGP5[at] + ' place.');
+      }
+      x = D + ' ' + DIGP5[pl];
+      lead = 'Circle all the numbers with ' + x + '.'; rule = 'Find the ' + DIGP5[pl] + ' digit.';
+    } else if (kind === 'equiv') {
+      var a, b, k0 = 1;
+      if (t.k === 'unit') { a = 1; b = ri(r, 2, 6); } else { b = ri(r, 3, 7); a = ri(r, 2, b - 1); if (gcd(a, b) > 1) a = 1 + (a % (b - 1)); while (gcd(a, b) > 1) a = a % (b - 1) + 1; if (a === 1) a = b - 1; }
+      if (t.k === 'red') k0 = ri(r, 2, 3);
+      x = (a * k0) + '/' + (b * k0);
+      var ks = shuffle(r, [1, 2, 3, 4, 5].filter(function (k) { return k !== k0 && b * k <= 30; }));
+      ks.forEach(function (k) { add(good, (a * k) + '/' + (b * k), ''); });
+      var A0 = a * k0, B0 = b * k0;
+      [[A0 + 1, B0 + 1], [A0 + 2, B0 + 2], [A0 * 2, B0], [A0, B0 * 2], [A0 + 1, B0], [B0, A0 * 2 > B0 ? A0 * 3 : A0 * 2], [a * 2 + 1, b * 2]].forEach(function (p) {
+        if (p[0] > 0 && p[1] > 1 && p[0] * b !== p[1] * a) add(bad, p[0] + '/' + p[1], p[0] + '/' + p[1] + ' is not ' + a + '/' + b + ' in other parts.');
+      });
+      lead = 'Circle the fractions equivalent to ' + x + '.'; rule = 'Multiply or divide the top and bottom by the same number.';
+    } else if (kind === 'ftype') {
+      var what = P.what || 'unit';
+      for (i = 0; i < 200; i++) {
+        var hi = what === 'simplest' ? [6, 10, 12][CA5.ftype.indexOf(t)] : t.hi, dd = ri(r, 2, hi), nn = what === 'improper' ? ri(r, 1, 2 * dd) : what === 'mixed' ? ri(r, 1, dd - 1) : ri(r, 1, dd - 1);
+        if (r() < 0.25) dd = ri(r, Math.max(2, hi - 1), hi);
+        var s5 = nn + '/' + dd, isR;
+        if (what === 'mixed') { if (r() < 0.5) { var wm = ri(r, 1, 3); if (nn >= dd) continue; s5 = wm + ' ' + nn + '/' + dd; isR = true; } else { nn = ri(r, dd + 1, 3 * dd); if (nn % dd === 0) continue; s5 = nn + '/' + dd; isR = false; } }
+        else if (what === 'unit') { if (r() < 0.45) { nn = 1; s5 = '1/' + dd; } isR = nn === 1; }
+        else if (what === 'nonunit') { if (r() < 0.4) { nn = 1; s5 = '1/' + dd; } isR = nn > 1; }
+        else if (what === 'simplest') { if (nn >= dd) continue; if (r() < 0.6) { var km = ri(r, 2, 3); if (dd * km > hi) continue; nn *= km; dd *= km; s5 = nn + '/' + dd; } isR = gcd(nn, dd) === 1; }
+        else { if (nn === dd && r() < 0.5) continue; isR = nn >= dd; }
+        if (isR) add(good, s5, ''); else add(bad, s5, what === 'unit' ? 'the numerator is not 1.' : what === 'nonunit' ? 'the numerator is 1.' : what === 'improper' ? 'the numerator is less than the denominator.' : what === 'mixed' ? 'it is an improper fraction.' : nn + ' and ' + dd + ' can both be divided by ' + gcd(nn, dd) + '.');
+      }
+      var W5 = { unit: 'unit fraction', nonunit: 'non-unit fraction', improper: 'improper fraction', mixed: 'mixed number', simplest: 'fraction in its simplest form' };
+      lead = P.one ? 'Circle the ' + W5[what] + '.' : 'Circle all the ' + W5[what].replace('fraction in its simplest form', 'fractions in their simplest form').replace(/(fraction|number)$/, '$1s') + '.';
+      rule = { unit: 'Is the numerator 1?', nonunit: 'Is the numerator more than 1?', improper: 'Is the numerator equal to or more than the denominator?', mixed: 'Is there a whole number and a fraction?', simplest: 'Is 1 the only common factor?' }[what];
+      x = what;
+    } else if (kind === 'sum') {
+      var op = P.op === '−' ? '−' : '+', gt = P.rel === 'gt', bond = !!P.bond, sc5 = Math.pow(10, t.dp), XU5;
+      if (bond) XU5 = (t.ones ? 10 : 1) * sc5; else if (gt) XU5 = (t.ones ? ri(r, 2, 9) : 1) * sc5; else XU5 = t.ones ? ri(r, 2, 9) * sc5 + (t.dp === 2 ? 10 * ri(r, 1, 9) : ri(r, 1, 9)) : (t.dp === 2 ? 10 * ri(r, 3, 9) : ri(r, 3, 9));
+      if (op === '−' && !t.ones) XU5 = t.dp === 2 ? 10 * ri(r, 3, 9) : ri(r, 3, 9);
+      x = trim0(ds5(XU5, t.dp));
+      var XQ5 = dq5(XU5, t.dp), mk = function (p1, p2) { return op === '+' ? qa5(p1, p2) : qs5(p1, p2); };
+      for (i = 0; i < 200; i++) {
+        var da = pick(r, t.dp === 1 ? [1] : [1, 2]), db = pick(r, t.dp === 1 ? [1] : [1, 2]); if (t.dp === 2 && da === 1 && db === 1) da = 2;
+        var target = gt ? XU5 + (r() < 0.5 ? 1 : -1) * ri(r, 1, 3) * (sc5 / 10) : XU5, ua, ub;
+        if (op === '+') { ua = ri(r, 1, Math.floor(target * Math.pow(10, da - t.dp)) - 1); var rest = qs5(dq5(target, t.dp), dq5(ua, da)); if (rest.n <= 0) continue; ub = rest.n * Math.pow(10, db) / rest.d; if (ub % 1) continue; }
+        else { ub = ri(r, 1, Math.floor(target * Math.pow(10, db - t.dp)) * 2); var tot = qa5(dq5(target, t.dp), dq5(ub, db)); ua = tot.n * Math.pow(10, da) / tot.d; if (ua % 1) continue; }
+        // the real slips: one tenth (hundredth) off, or a digit in the wrong place (0.3 for 0.03)
+        if (r() < 0.5) { if (t.dp === 2 && db === 1 && r() < 0.5) db = 2; else ub += (r() < 0.5 ? 1 : -1) * (db === 2 && t.dp === 1 ? 10 : 1); }
+        if (ua <= 0 || ub <= 0 || ua % 10 === 0 || ub % 10 === 0) continue;
+        var e = ds5(ua, da) + ' ' + op + ' ' + ds5(ub, db), v = mk(dq5(ua, da), dq5(ub, db));
+        if (v.n <= 0) continue;
+        var ok5 = gt ? qcmp5(v, XQ5) > 0 : qeq5(v, XQ5), vs = trim0(decOf5(v, 0));
+        if (ok5) add(good, e, ''); else add(bad, e, e + ' = ' + vs + '.');
+      }
+      lead = bond ? 'Circle all the pairs that make ' + x + '.' : gt ? 'Circle all the sums that are more than ' + x + '.' : op === '−' ? 'Circle all the calculations with the answer ' + x + '.' : 'Circle all the sums that equal ' + x + '.';
+      rule = 'Work out each one. Line up the places.';
+    } else if (kind === 'same') {
+      var tf = P.tform || 'dec', V, rights = [], wrongs = [];
+      if (t.k === 'tenths') { var k1 = ri(r, 1, 9); V = q5(k1, 10); rights = [k1 + '/10', '0.' + k1, k1 + '0/100', k1 + (k1 === 1 ? ' tenth' : ' tenths'), k1 + '0 hundredths']; wrongs = [k1 + '/100', '0.0' + k1, k1 + (k1 === 1 ? ' hundredth' : ' hundredths'), String(k1), k1 + '0']; }
+      else if (t.k === 'hundredths') { var h1 = ri(r, 11, 99); if (h1 % 10 === 0) h1++; var hs = String(h1); V = q5(h1, 100); rights = [hs + '/100', '0.' + hs, hs + ' hundredths', '0.' + hs + '0']; wrongs = [hs + '/10', hs.charAt(0) + '.' + hs.charAt(1), '0.0' + hs, hs + ' tenths', hs]; }
+      else { var sv = pick(r, [[1, 2], [1, 4], [3, 4], [1, 5], [2, 5]]); V = q5(sv[0], sv[1]); var u2 = V.n * 100 / V.d, s2d = decOf5(V, 1); rights = [sv[0] + '/' + sv[1], s2d, u2 + '/100', (u2 % 10 ? '' : u2 / 10 + '/10')].filter(Boolean); wrongs = ['0.' + sv[1], '0.' + sv[0] + sv[1], sv[0] + '.' + sv[1], sv[1] + '/10', '0.' + sv[0]]; }
+      var own = tf === 'frac' || t.k === 'simple' ? rights[0] : tf === 'words' ? rights.filter(function (s) { return /tenth|hundredth/.test(s); })[0] || rights[0] : rights[1];
+      x = own;
+      rights.forEach(function (s) { if (s !== own) add(good, s, ''); });
+      wrongs.forEach(function (s) { add(bad, s, s + ' is a different number.'); });
+      lead = 'Circle all that are equal to ' + x + '.'; rule = 'Change each one to a decimal. Compare.';
+    } else if (kind === 'divten') {
+      var XU6 = t.dp === 1 ? (t.ones ? ri(r, 1, 9) * 10 + ri(r, 1, 9) : ri(r, 1, 9)) : ri(r, 11, 99), Xq6;
+      if (t.dp === 2 && XU6 % 10 === 0) XU6++;
+      x = ds5(XU6, t.dp); Xq6 = dq5(XU6, t.dp);
+      var w6 = Math.floor(XU6 / Math.pow(10, t.dp)), f6 = XU6 % Math.pow(10, t.dp);
+      add(good, XU6 + ' ÷ ' + Math.pow(10, t.dp), ''); add(good, XU6 * 10 + ' ÷ ' + Math.pow(10, t.dp + 1), '');
+      if (t.ones) add(good, w6 + ' + ' + ds5(f6, 1), ''); else add(good, wordsOf5(Xq6), '');
+      add(bad, XU6 + ' ÷ ' + Math.pow(10, t.dp + 1), XU6 + ' ÷ ' + Math.pow(10, t.dp + 1) + ' = ' + decOf5(dq5(XU6, t.dp + 1), 0) + '.');
+      add(bad, XU6 * 10 + ' ÷ ' + Math.pow(10, t.dp), XU6 * 10 + ' ÷ ' + Math.pow(10, t.dp) + ' = ' + decOf5(dq5(XU6 * 10, t.dp), 0) + '.');
+      add(bad, ds5(XU6, t.dp + 1), ds5(XU6, t.dp + 1) + ' is ten times smaller.');
+      var rev = String(XU6).split('').reverse().join(''); if (rev !== String(XU6) && rev.charAt(0) !== '0') add(bad, rev + ' ÷ ' + Math.pow(10, t.dp), 'the digits are swapped.');
+      lead = 'Circle all that equal ' + x + '.'; rule = '÷ 10 moves the digits 1 place right; ÷ 100 moves 2.';
+    } else if (kind === 'whole') {
+      for (i = 0; i < 100; i++) {
+        var d7 = pick(r, t.ds), n7 = r() < 0.5 ? d7 : ri(r, 1, d7 + 1);
+        if (n7 === 0) continue;
+        var s7 = partWord5(n7, d7);
+        if (n7 === d7) add(good, s7, ''); else add(bad, s7, n7 < d7 ? 'it needs ' + d7 + ' ' + PLW5[d7][1] + '.' : 'it is more than 1 whole.');
+      }
+      lead = 'Circle all the ones that are 1 whole.'; rule = 'Are all the parts there? The top and bottom match.'; x = '1';
+    } else { // max, min
+      var isMax = kind === 'max', fr = P.vals === 'frac', vals = [];
+      for (i = 0; i < 200 && vals.length < 8; i++) {
+        var item;
+        if (fr) { var dF = ri(r, 3, 12), nF = t.mix ? (r() < 0.5 ? 1 : ri(r, 1, dF - 1)) : ri(r, 1, dF - 1); if (!t.mix && vals.length) { dF = vals[0].d; nF = ri(r, 1, dF - 1); } if (t.mix && t.n === 2 && vals.length) { nF = vals[0].n; if (dF === vals[0].d) continue; } item = { s: nF + '/' + dF, q: q5(nF, dF), n: nF, d: dF }; }
+        else { var dpv = t.mix ? ri(r, 1, 2) : 2, base = vals.length ? vals[0].u0 : ri(r, 1, 9); var uu = base * Math.pow(10, dpv) + ri(r, 1, Math.pow(10, dpv) - 1); if (dpv > 1 && uu % 10 === 0) continue; item = { s: ds5(uu, dpv), q: dq5(uu, dpv), u0: base, dp: dpv }; }
+        if (vals.some(function (o) { return qeq5(o.q, item.q); })) continue;
+        vals.push(item);
+      }
+      if (t.mix && !fr && t.n === 2) { vals = vals.filter(function (o) { return o.dp === 1; }).slice(0, 1).concat(vals.filter(function (o) { return o.dp === 2; }).slice(0, 1)); }
+      vals = vals.slice(0, t.n);
+      var best = vals.slice().sort(function (p1, p2) { return isMax ? qcmp5(p2.q, p1.q) : qcmp5(p1.q, p2.q); })[0];
+      vals.forEach(function (o) { if (o === best) add(good, o.s, ''); else add(bad, o.s, o.s + ' is ' + (isMax ? 'less' : 'greater') + ' than ' + best.s + '.'); });
+      var noun = fr ? 'fraction' : 'number';
+      lead = t.n > 2 ? 'Circle the ' + (isMax ? 'greatest ' : 'smallest ') + noun + '.' : 'Circle the ' + (isMax ? 'greater ' : 'smaller ') + noun + '.';
+      rule = fr ? 'Compare the fractions.' : 'Compare the ones, then the tenths, then the hundredths.'; x = '';
+    }
+    return { good: good, bad: bad, lead: lead, rule: rule, x: x };
+  }
+  function caCheck5(kind, t, items, P) { // the tier's own mark is there (the solver reads the tier from it)
+    var ss = items.map(function (o) { return o.s; }), dps = ss.map(function (s) { return /\d\.(\d+)/.test(s) ? /\d\.(\d+)/.exec(s)[1].length : 0; });
+    var mx = Math.max.apply(null, dps);
+    if (kind === 'between' || kind === 'greater' || kind === 'roundto') return mx === t.dp[t.dp.length - 1] && (kind !== 'greater' || ss.some(function (s, i) { return dps[i] !== mx; }) || t.dp.length === 1);
+    if (kind === 'sum') return t.dp === 1 || ss.some(function (s) { return /\.\d\d/.test(s); });
+    if (kind === 'ftype') { var B5 = P.what === 'simplest' ? [6, 10, 12] : [4, 10, 12], ti = CA5.ftype.indexOf(t), den = function (s) { return +/\/(\d+)$/.exec(s)[1]; };
+      return ss.some(function (s) { return ti === 0 || den(s) > B5[ti - 1]; }) && ss.every(function (s) { return den(s) <= B5[ti]; }); }
+    if (kind === 'eqdec') return !t.words || ss.some(function (s) { return / and |tenth|hundredth/.test(s); });
+    if (kind === 'whole') return !t.need || ss.some(function (s) { return t.need === 3 ? /third/.test(s) : /fifth|sixth|eighth/.test(s); });
+    return true;
+  }
+  reg('fractions_circleall', {
+    label: 'Circle all (or the one): numbers, fractions, sums', grades: ['G1', 'G2', 'G3', 'G4', 'G5'],
+    tiers: function (P) { return CA5[P.kind] || CA5.between; },
+    defaultTier: function (P) { return CA5_DEF[P.kind] || 0; },
+    pick: function (r, t, P) {
+      var kind = CA5[P.kind] ? P.kind : 'between', one = !!P.one || kind === 'max' || kind === 'min';
+      for (var tries = 0; tries < 300; tries++) {
+        var nAll = one ? (kind === 'max' || kind === 'min' ? t.n : ri(r, 3, 4)) : ri(r, 4, 5), nRight = one ? 1 : ri(r, 2, Math.min(3, nAll - 2));
+        if (P.bond && !one) nRight = 2;
+        var c = caItems5(kind, r, t, P, nRight, nAll);
+        if (c.good.length < nRight || c.bad.length < nAll - nRight) continue;
+        var g = shuffle(r, c.good).slice(0, nRight), b = shuffle(r, c.bad).slice(0, nAll - nRight);
+        if (kind === 'max' || kind === 'min') { g = c.good; b = c.bad; }
+        var items = shuffle(r, g.concat(b));
+        if (!caCheck5(kind, t, items, P)) continue;
+        items.forEach(function (o) { o.ok = g.indexOf(o) >= 0; });
+        return { kind: kind, one: one, items: items, lead: c.lead, rule: c.rule, x: c.x };
+      }
+      throw new Error('fractions_circleall: ' + kind);
+    },
+    build: function (v, P) {
+      var lead = P.lead && v.x && P.lead.indexOf('{x}') >= 0 ? P.lead.replace('{x}', v.x) : v.lead;
+      if (v.one) lead = lead.replace(/^Circle all the numbers that round /, 'Circle the number that rounds ').replace(/^Circle all the numbers /, 'Circle the number ').replace(/^Circle all the calculations /, 'Circle the calculation ').replace(/^Circle the fractions /, 'Circle the fraction ').replace(/^Circle all that are /, 'Circle the one that is ').replace(/^Circle all that equal /, 'Circle the one that equals ').replace(/^Circle all the (sum|pair|calculation)s that (equal|make|are)/, function (m0, a, b) { return 'Circle the ' + a + ' that ' + { equal: 'equals', make: 'makes', are: 'is' }[b]; });
+      var right = [], L = 'ABCDE';
+      v.items.forEach(function (o, i) { if (o.ok) right.push(i); });
+      var whys = v.items.map(function (o) { return o.ok ? '' : o.why.charAt(0).toUpperCase() + o.why.slice(1); });
+      if (v.one) {
+        var it = v.items[right[0]].s;
+        return {
+          prompt: lead, ans: [it], picture: '',
+          choices: { style: 'circle', items: v.items.map(function (o) { return o.s; }), right: right[0], why: whys },
+          steps: [{ text: v.rule.split('. ')[0].replace(/\.?$/, '.'), change: v.items.map(function (o) { return o.s + (o.ok ? ' yes' : ' no'); }).join('; '), say: v.rule },
+            { text: 'Circle the right one.', change: it, say: 'Circle ' + it + '.' }],
+          mistake: whys.filter(Boolean)[0] || 'Circling the first one.', meta: { kind: v.kind }
+        };
+      }
+      var letters = right.map(function (i) { return L.charAt(i); });
+      return {
+        prompt: lead + ' Write the letters.', frame: v.items.map(function (o, i) { return L.charAt(i) + ')  ' + o.s; }).join('      '), picture: '',
+        ans: letters, join: ', ', leak: 'joined', line: [letters.join(', '), letters.slice(0, -1).join(', ') + ' and ' + letters[letters.length - 1]],
+        steps: [{ text: v.rule.split('. ')[0].replace(/\.?$/, '.'), change: v.items.map(function (o, i) { return L.charAt(i) + (o.ok ? ' yes' : ' no'); }).join(', '), say: v.rule },
+          { text: 'Write the letters of the right ones.', change: letters.join(', '), say: 'Circle ' + letters.join(' and ') + '.' }],
+        mistake: (function () { var w = v.items.filter(function (o) { return !o.ok; })[0]; return 'Circling ' + w.s + ': ' + w.why; })(), meta: { kind: v.kind }
+      };
+    }
+  });
   // ======================================================================== END ROUND 5
 
   Regen.fractions = { gcd: gcd, lcm: lcm, low: low, toMixed: toMixed, dstr: dstr, types: Object.keys(DEFS) };

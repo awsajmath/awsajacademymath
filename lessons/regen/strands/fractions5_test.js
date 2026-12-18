@@ -197,6 +197,81 @@ solve.fractions_shade = function (p, H) {
   return { answer: [], key: f[0] + ' of ' + f[1] + ' parts colored', score };
 };
 
+// ---------------------------------------------------------- circle all (fractions_circleall)
+const PARTW = { half: 2, halves: 2, third: 3, thirds: 3, quarter: 4, quarters: 4, fifth: 5, fifths: 5, sixth: 6, sixths: 6, eighth: 8, eighths: 8, tenth: 10, tenths: 10, hundredth: 100, hundredths: 100 };
+// an item's value: 2.5, 3/4, 2 1/3, "2 and 5 tenths", "35 hundredths", "4 quarters", "0.2 + 0.4", "45 ÷ 10", "4 + 0.5"
+function itemVal(s) {
+  let m;
+  if ((m = /^(.+) ([+−÷]) (.+)$/.exec(s))) {
+    const a = itemVal(m[1]), b = itemVal(m[3]);
+    if (!a || !b) return null;
+    return m[2] === '+' ? qadd(a, b) : m[2] === '−' ? qsub(a, b) : qdiv(a, b);
+  }
+  if ((m = /^(\d+) and (\d+) (tenths?|hundredths?)$/.exec(s))) return qadd(Q(+m[1]), Q(+m[2], PARTW[m[3]]));
+  if ((m = /^(\d+) (halves|half|thirds?|quarters?|fifths?|sixths?|eighths?|tenths?|hundredths?)$/.exec(s))) return Q(+m[1], PARTW[m[2]]);
+  return num(s);
+}
+const dpS = (s) => Math.max(0, ...(String(s).match(/\d\.(\d+)/g) || []).map((x) => x.split('.')[1].length));
+const PLACE = { tenths: 1, hundredths: 2, thousandths: 3 };
+function caRule(lead) {
+  let m;
+  const val = (x) => itemVal(x);
+  if ((m = /^Circle all the numbers between ([\d.]+) and ([\d.]+)\.$/.exec(lead))) { const a = num(m[1]), b = num(m[2]); return { kind: 'between', ok: (s) => qcmp(num(s), a) > 0 && qcmp(num(s), b) < 0, half: /\.5$/.test(m[1]) ? 1 : 0 }; }
+  if ((m = /^Circle (?:all the numbers|the number) (greater|less) than ([\d.]+)\.$/.exec(lead))) { const x = num(m[2]), g = m[1] === 'greater'; return { kind: 'greater', ok: (s) => (g ? qcmp(num(s), x) > 0 : qcmp(num(s), x) < 0), xdp: dpOf(m[2]) }; }
+  if ((m = /^Circle (?:all the numbers that round|the number that rounds) to ([\d.]+)\.$/.exec(lead))) {
+    const to = dpOf(m[1]);
+    return { kind: 'roundto', xdp: to, ok: (s) => { const f = dpOf(s), u = Number(s.replace('.', '')), sh = 10 ** (f - to), rem = u % sh, res = (u - rem) / sh + (rem * 2 >= sh ? 1 : 0); return qeq(Q(res, 10 ** to), num(m[1])); } };
+  }
+  if ((m = /^Circle (?:all the numbers|the number|the one) equal to ([\d.]+)\.$/.exec(lead))) { const x = num(m[1]); return { kind: 'eqdec', xdp: dpOf(m[1]), ok: (s) => qeq(itemVal(s), x) }; }
+  if ((m = /^Circle (?:all the numbers|the number|all that have) with (\d) (tenths|hundredths|thousandths)\.$/.exec(lead.replace('that have', 'that have with')))) { const p = PLACE[m[2]]; return { kind: 'digit', p, ok: (s) => (s.split('.')[1] || '').charAt(p - 1) === m[1] }; }
+  if ((m = /^Circle the fractions? equivalent to (\d+)\/(\d+)\.$/.exec(lead))) { const x = Q(+m[1], +m[2]); return { kind: 'equiv', ok: (s) => qeq(num(s), x), cls: [x[0] === 1 && +m[1] === 1 ? 0 : 1, +m[2] !== x[1] ? 1 : 0] }; }
+  if ((m = /^Circle (?:all )?the (unit|non-unit|improper|mixed|fractions? in (?:its|their) simplest)/.exec(lead))) {
+    const w = m[1];
+    const ok = (s) => { const f = /^(?:(\d+) )?(\d+)\/(\d+)$/.exec(s); const n = +f[2], d = +f[3]; return w === 'unit' ? !f[1] && n === 1 : w === 'non-unit' ? !f[1] && n > 1 : w === 'improper' ? !f[1] && n >= d : w === 'mixed' ? !!f[1] : gcd(n, d) === 1; };
+    return { kind: 'ftype', ok, bands: /simplest/.test(w) ? [6, 10] : [4, 10] };
+  }
+  if ((m = /^Circle (?:all the sums that equal|the sum that equals|all the pairs that make|the pair that makes|all the calculations with the answer|the calculation with the answer|all the additions that make|the 2 bonds that make) ([\d.]+)\.$/.exec(lead))) { const x = num(m[1]); return { kind: 'sum', x, ok: (s) => qeq(val(s), x) }; }
+  if ((m = /^Circle (?:all the sums that are|the sum that is) more than ([\d.]+)\.$/.exec(lead))) { const x = num(m[1]); return { kind: 'sum', x, ok: (s) => qcmp(val(s), x) > 0 }; }
+  if ((m = /^Circle (?:all that are|the one that is) equal to (.+)\.$|^Circle all the ways to show (.+)\.$/.exec(lead))) { m[1] = m[1] || m[2]; }
+  if (m && /equal to|ways to show/.test(lead)) { const x = val(m[1]); return { kind: 'same', ok: (s) => qeq(val(s), x), cls: [/tenth|\/10$|^0\.\d$/.test(m[1]) ? 0 : /hundredth|\/100$|^0\.\d\d$/.test(m[1]) ? 1 : 2] }; }
+  if ((m = /^Circle (?:all that equal|the one that equals) ([\d.]+)\.$/.exec(lead))) { const x = num(m[1]); return { kind: 'divten', ok: (s) => qeq(val(s), x), cls: [dpOf(m[1]), qcmp(x, Q(1)) >= 0 ? 1 : 0] }; }
+  if ((m = /^Circle (\d+ (?:tenths|hundredths))\.$/.exec(lead))) { const x = val(m[1]); return { kind: 'same', ok: (s) => qeq(val(s), x), cls: [/tenth/.test(m[1]) ? 0 : 1] }; }
+  if (/^Circle all the ones that are 1 whole\.$/.test(lead)) return { kind: 'whole', ok: (s) => qeq(val(s), Q(1)) };
+  if ((m = /^Circle the (greater|smaller|greatest|smallest) (number|fraction)\.$/.exec(lead))) return { kind: 'max', big: /^g/.test(m[1]), n: /est$/.test(m[1]) ? 4 : 2 };
+  return null;
+}
+solve.fractions_circleall = function (p, H) {
+  const one = !!p.choices, lead = one ? p.prompt : p.prompt.replace(/ Write the letters\.$/, '');
+  const items = one ? p.choices.items : p.frame.split(/ {6}/).map((x) => x.replace(/^[A-E]\) {2}/, ''));
+  if (!one) H.ok(p.frame.split(/ {6}/).every((x, i) => x.startsWith('ABCDE'[i] + ')  ')), 'fractions_circleall: the items are lettered A, B, C in order');
+  const R = caRule(lead);
+  H.ok(!!R, 'fractions_circleall: a known question: ' + lead);
+  if (!R) return { answer: ['?'], score: [0] };
+  H.ok(items.every((s) => !!itemVal(s)), 'fractions_circleall: every item is a number the solver reads');
+  let right;
+  if (R.kind === 'max') {
+    const vs = items.map(itemVal), best = vs.reduce((b, v, i) => (qcmp(v, vs[b]) * (R.big ? 1 : -1) > 0 ? i : b), 0);
+    H.ok(vs.filter((v) => qeq(v, vs[best])).length === 1 && items.length === R.n, 'fractions_circleall: one greatest (smallest), the count the words say');
+    right = [best];
+  } else right = items.map((s, i) => [s, i]).filter(([s]) => R.ok(s)).map(([, i]) => i);
+  H.ok(right.length >= 1 && right.length < items.length, 'fractions_circleall: some are right, some are not');
+  const mx = Math.max(...items.map(dpS)), dens = items.map((s) => +(/\/(\d+)$/.exec(s) || [0, 0])[1]);
+  const score = {
+    between: () => [R.half, mx], greater: () => [R.xdp, mx], roundto: () => [R.xdp, mx], digit: () => [R.p],
+    eqdec: () => [R.xdp, items.some((s) => / and |tenth|hundredth/.test(s)) ? 1 : 0], equiv: () => R.cls, same: () => R.cls, divten: () => R.cls,
+    ftype: () => { const d = Math.max(...dens); return [d <= R.bands[0] ? 0 : d <= R.bands[1] ? 1 : 2]; },
+    sum: () => [qcmp(R.x, Q(2)) >= 0 ? 1 : 0, mx],
+    whole: () => [items.some((s) => /fifth|sixth|eighth/.test(s)) ? 1 : 0, items.some((s) => /third/.test(s)) ? 1 : 0],
+    max: () => [items.length, /\//.test(items[0]) ? (new Set(dens).size > 1 ? 1 : 0) : (new Set(items.map(dpS)).size > 1 ? 1 : 0)]
+  }[R.kind]();
+  if (one) {
+    H.ok(right.length === 1, 'fractions_circleall: one is right');
+    return { answer: [items[right[0]]], right: right[0], score };
+  }
+  const L = right.map((i) => 'ABCDE'[i]);
+  return { answer: [L.join(', ')], value: (a) => a.replace(/ and /g, ', ') === L.join(', '), score };
+};
+
 const params = {
   fractions_claim: ['fracof', 'unit', 'whole', 'cmpfrac', 'cmpdec', 'next', 'round', 'fracdec', 'pvw', 'mixsum', 'decsum', 'equiv'].map((k, i) => ({ kind: k, ask: ['tf', 'yesno', 'agree'][i % 3] }))
     .concat([].concat(...Object.entries({ fracof: 5, unit: 3, whole: 3, cmpfrac: 6, cmpdec: 4, next: 4, round: 6, fracdec: 4, pvw: 4, mixsum: 5, finished: 4, decsum: 4, equiv: 3 })
@@ -207,7 +282,15 @@ const params = {
     .concat([{ ask: 'nparts', n: 3, noun: 'shape' }, { ask: 'half', words: 'with half shaded', all: 1 }, { ask: 'equal', all: 1, words: 'with equal parts', grades: ['K'] }]),
   fractions_shade: [{ form: 'color', grades: ['G1', 'G2'] }, { form: 'write', grades: ['G1', 'G3'] }, { form: 'split', grades: ['G1', 'G3'] }, { form: 'dec', grades: ['G4'] }, { form: 'same', grades: ['G3'] },
     { form: 'color', fw: 'digits', grades: ['G3'] }, { form: 'color', fw: 'dec', grades: ['G4'] }, { form: 'color', fw: 'tenths', verb: 'Shade', grades: ['G4'] }, { form: 'dec', fw: 'digits', grades: ['G4'] },
-    { form: 'color', fw: 'words', bar: 'rectangle', grades: ['G1'] }, { form: 'split', bar: 'rectangle', grades: ['G3'] }]
+    { form: 'color', fw: 'words', bar: 'rectangle', grades: ['G1'] }, { form: 'split', bar: 'rectangle', grades: ['G3'] }],
+  fractions_circleall: ['between', 'greater', 'roundto', 'eqdec', 'digit', 'equiv', 'sum', 'same', 'divten', 'whole', 'max', 'min'].map((k) => ({ kind: k }))
+    .concat(['unit', 'nonunit', 'improper'].map((w) => ({ kind: 'ftype', what: w })))
+    .concat([{ kind: 'ftype', what: 'mixed', one: 1 }, { kind: 'ftype', what: 'simplest', one: 1 }, { kind: 'ftype', what: 'unit', one: 1, grades: ['G3'] }, { kind: 'greater', rel: 'less' },
+      { kind: 'sum', op: '−' }, { kind: 'sum', bond: 1 }, { kind: 'sum', rel: 'gt' }, { kind: 'same', tform: 'words' }, { kind: 'same', tform: 'frac', one: 1 }, { kind: 'eqdec', one: 1 },
+      { kind: 'max', vals: 'frac' }, { kind: 'min', vals: 'frac' }, { kind: 'roundto', one: 1 }, { kind: 'divten', one: 1 }, { kind: 'sum', bond: 1, one: 1 },
+      { kind: 'same', lead: 'Circle all the ways to show {x}.', tform: 'words' }, { kind: 'whole', grades: ['G2'] },
+      { kind: 'digit', lead: 'Circle all that have {x}.' }, { kind: 'sum', bond: 1, lead: 'Circle the 2 bonds that make {x}.' }, { kind: 'sum', lead: 'Circle all the additions that make {x}.' },
+      { kind: 'eqdec', one: 1, lead: 'Circle the one equal to {x}.' }])
 };
 
 const pages = [
