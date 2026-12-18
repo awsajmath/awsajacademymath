@@ -117,7 +117,7 @@
    "Same numerator (top number): 5 parts each.",
    "The denominator (bottom number) names the size of the parts.",
    "Eighths are smaller parts. 5/8 is less than 5/6.",
-   "Dexter is not right.",
+   "Dhiyab is not right.",
    "So circle False."
   ],
   "why": "Both have 5 parts, but eighths are smaller parts than sixths, so 5/8 is less than 5/6.",
@@ -125,7 +125,7 @@
    "The denominator names",
    "the size of the parts.",
    "5/8 is less than 5/6.",
-   "Dexter is not right."
+   "Dhiyab is not right."
   ],
   "answer": "False: 5/8 < 5/6, because eighths are smaller parts than sixths."
  },

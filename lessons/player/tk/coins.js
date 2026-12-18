@@ -38,16 +38,24 @@
     });
   }
   const H = s => Math.max(TRAY + 240, ...s.it.map(it => it.y + dim(it.v)[1] / 2 + 24));
+  // Qatar's own money colors (Tim, 18 Dec: "match actual denominations"): fifth-series notes QR 1 green, 5 brown, 10 blue,
+  // 50 red, 100 teal, 200 orange, 500 violet; 1 / 5 / 10 dh coins copper, 25 / 50 dh silver. [fill, edge]; a Magic color wins.
+  const REAL = { 1: ['#E3A67C', '#9C5A2E'], 5: ['#E3A67C', '#9C5A2E'], 10: ['#E3A67C', '#9C5A2E'], 25: ['#DADEE3', '#7D858F'], 50: ['#DADEE3', '#7D858F'],
+    100: ['#CDE8C4', '#3E8E41'], 500: ['#E8D2B8', '#8B5A2B'], 1000: ['#C8DAF2', '#2F5FA8'], 5000: ['#F4C7C2', '#B83A32'],
+    10000: ['#BFE5E3', '#1F8A86'], 20000: ['#F9D3AC', '#D2691E'], 50000: ['#DDCCEE', '#6E4A9E'] };
+  const paint = (v, cc) => { const c = REAL[v]; return cc ? ` style="fill:${cc}"` : c ? ` style="fill:${c[0]};stroke:${c[1]}"` : ''; };
+  const edge = (v, cc) => { const c = REAL[v]; return !cc && c ? ` style="stroke:${c[1]}"` : ''; };
+  const ink = (v, cc) => !cc && REAL[v] ? ' style="fill:#1A1614"' : '';
   function coinSVG(ctx, v, x, y, attrs, cc) {
     const g = G(ctx);
-    if (isNote(v)) return `<g class="mo-note" ${attrs}><rect class="n" x="${x - NW / 2}" y="${y - NH / 2}" width="${NW}" height="${NH}" rx="8"${cc ? ` style="fill:${cc}"` : ''}/>` +
-      `<rect class="r" x="${x - NW / 2 + 7}" y="${y - NH / 2 + 7}" width="${NW - 14}" height="${NH - 14}" rx="5"/>` +
-      `<text class="mo-t" x="${x}" y="${y + 1}" font-size="${String(v / 100).length > 2 ? 28 : 32}" text-anchor="middle" dominant-baseline="middle">QR ${(v / 100).toLocaleString('en-US')}</text></g>`;
+    if (isNote(v)) return `<g class="mo-note" ${attrs}><rect class="n" x="${x - NW / 2}" y="${y - NH / 2}" width="${NW}" height="${NH}" rx="8"${paint(v, cc)}/>` +
+      `<rect class="r" x="${x - NW / 2 + 7}" y="${y - NH / 2 + 7}" width="${NW - 14}" height="${NH - 14}" rx="5"${edge(v, cc)}/>` +
+      `<text class="mo-t"${ink(v, cc)} x="${x}" y="${y + 1}" font-size="${String(v / 100).length > 2 ? 28 : 32}" text-anchor="middle" dominant-baseline="middle">QR ${(v / 100).toLocaleString('en-US')}</text></g>`;
     // every grade: a coin says its dirhams, "50" over "dh" (tool audit 18 Dec: Grade 4+ coins said 0.50 / 0.25 while
     // others said 50 dh; Qatar's coins are dirhams). The totals still follow the grade's money words.
     void g; const r = CR[v] || 40, t = String(v), fs = r * (t.length > 1 ? 0.78 : 0.9);
-    return `<g class="mo-coin" ${attrs}><circle class="c" cx="${x}" cy="${y}" r="${r}"${cc ? ` style="fill:${cc}"` : ''}/><circle class="r" cx="${x}" cy="${y}" r="${r - 6}"/>` +
-      `<text class="mo-t" x="${x}" y="${y - r * 0.12}" font-size="${fs}" text-anchor="middle" dominant-baseline="middle">${t}</text><text class="mo-t" x="${x}" y="${y + r * 0.5}" font-size="${r * 0.46}" text-anchor="middle" dominant-baseline="middle">dh</text>` + '</g>';
+    return `<g class="mo-coin" ${attrs}><circle class="c" cx="${x}" cy="${y}" r="${r}"${paint(v, cc)}/><circle class="r" cx="${x}" cy="${y}" r="${r - 6}"${edge(v, cc)}/>` +
+      `<text class="mo-t"${ink(v, cc)} x="${x}" y="${y - r * 0.12}" font-size="${fs}" text-anchor="middle" dominant-baseline="middle">${t}</text><text class="mo-t"${ink(v, cc)} x="${x}" y="${y + r * 0.5}" font-size="${r * 0.46}" text-anchor="middle" dominant-baseline="middle">dh</text>` + '</g>';
   }
   function bankPos(g) {        // coins in the top row, then 2 notes; the other notes in the second row
     const B = bank(g), out = {};

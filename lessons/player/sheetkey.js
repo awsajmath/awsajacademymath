@@ -52,4 +52,7 @@
     document.title = 'Answer key · ' + document.title;
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', go); else go();
+  // the key page is a teacher page: it gets the site Feedback pill (Tim 18 Dec); hidden when printed
+  var me = document.currentScript && document.currentScript.src;
+  if (me && !window.AwsajSiteFb) { var f = document.createElement('script'); f.src = new URL('sitefb.js', me).href; f.defer = true; document.head.appendChild(f); }
 })();

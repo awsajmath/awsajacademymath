@@ -1062,6 +1062,54 @@
    "unknown": "groups",
    "band": 1,
    "q": "A coach seats 24 people. 768 people travel. How many coaches are needed?"
+  },
+  "G1_Bonds_to_10|wedo|2": {
+   "type": "wp_puttogether",
+   "unknown": "part",
+   "band": 1,
+   "q": "Khadija needs 8 more counters to make 10. Find how many counters Khadija has."
+  },
+  "G1_Bonds_to_10|youdo|7": {
+   "type": "wp_takeaway",
+   "unknown": "change",
+   "band": 1,
+   "q": "Ali has 10 dates. Ali eats some. 3 are left. Find how many Ali ate."
+  },
+  "G2_Add_and_subtract_100s|youdo|0": {
+   "type": "wp_puttogether",
+   "unknown": "result",
+   "band": 1,
+   "q": "Omar has 351 stickers. Omar gets 300 more. Work out 351 + 300."
+  },
+  "G2_Complements_to_100|youdo|4": {
+   "type": "wp_puttogether",
+   "unknown": "part",
+   "band": 1,
+   "q": "A school bus trip has 100 seats. 73 seats are taken. How many seats are empty?"
+  },
+  "G2_Apply_number_bonds_within_10|wedo|2": {
+   "type": "wp_puttogether",
+   "unknown": "result",
+   "band": 1,
+   "q": "Khadija has 400 pencils. Khadija buys 500 more. Find how many pencils now."
+  },
+  "G2_Add_two_numbers_no_exchange|youdo|1": {
+   "type": "wp_puttogether",
+   "unknown": "result",
+   "band": 1,
+   "q": "A bus drives 230 km. Then it drives 169 km. Find the total."
+  },
+  "G3_Add_two_4digit_numbers_one_exchange|wedo|2": {
+   "type": "wp_puttogether",
+   "unknown": "result",
+   "band": 1,
+   "q": "Ali runs 351 m. Sara runs 263 m. How far do they run altogether?"
+  },
+  "G5_Solve_problems_with_multiplication|exit|1": {
+   "type": "wp_equalgroups",
+   "unknown": "product",
+   "band": 1,
+   "q": "A machine packs 1,010 boxes in 1 day. There are 32 machines. How many boxes in 1 day?"
   }
  }
 }

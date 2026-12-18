@@ -34,22 +34,22 @@
   "answer": "795 rounds to 800."
  },
  "ido-0": {
-  "goal": "We decide: can Ron buy the bike and the helmet with QR 900?",
+  "goal": "We decide: can Rashid buy the bike and the helmet with QR 900?",
   "steps": [
    "The bike is QR 437. QR 437 rounds to QR 400.",
    "The helmet is QR 266. QR 266 rounds to QR 300.",
    "QR 400 + QR 300 = QR 700.",
    "QR 700 is less than QR 900.",
-   "So yes: Ron can buy both. They cost about QR 700."
+   "So yes: Rashid can buy both. They cost about QR 700."
   ],
-  "why": "About QR 700 is less than QR 900, so Ron has enough riyals.",
+  "why": "About QR 700 is less than QR 900, so Rashid has enough riyals.",
   "say": [
    "Round each price.",
    "400 + 300 = 700.",
    "700 is less than 900.",
-   "Ron can buy both."
+   "Rashid can buy both."
   ],
-  "answer": "Yes: Ron can buy both. They cost about QR 700."
+  "answer": "Yes: Rashid can buy both. They cost about QR 700."
  },
  "ido-1": {
   "goal": "We find: an estimate of 5,867 − 2,134.",
@@ -119,19 +119,19 @@
  "wedo-2": {
   "goal": "We decide: whose estimate of 3,456 + 2,389 is closer to 5,845?",
   "steps": [
-   "Kim rounds to the nearest 100: 3,500 + 2,400 = 5,900.",
+   "Khadija rounds to the nearest 100: 3,500 + 2,400 = 5,900.",
    "Mo rounds to the nearest 1,000: 3,000 + 2,000 = 5,000.",
    "5,900 is 55 away from 5,845.",
    "5,000 is 845 away from 5,845.",
-   "So Kim's estimate is closer."
+   "So Khadija's estimate is closer."
   ],
   "why": "Rounding to the nearest 100 changes the numbers less, so 5,900 is closer to 5,845.",
   "say": [
-   "Kim gets 5,900.",
+   "Khadija gets 5,900.",
    "Mo gets 5,000.",
-   "Kim's estimate is closer."
+   "Khadija's estimate is closer."
   ],
-  "answer": "Kim's estimate, 5,900, is closer."
+  "answer": "Khadija's estimate, 5,900, is closer."
  },
  "wedo-3": {
   "goal": "We decide: is Ali right that 4,527 + 1,386 = 3,141?",
@@ -298,19 +298,19 @@
   "answer": "True: 615 + 287 is about 900. False: 3,812 − 1,490 is not about 1,000."
  },
  "youdo-7": {
-  "goal": "We decide: why is Sam wrong about 2,568 + 1,745?",
+  "goal": "We decide: why is Saad wrong about 2,568 + 1,745?",
   "steps": [
    "2,568 rounds to 2,600. 1,745 rounds to 1,700.",
    "2,600 + 1,700 = 4,300.",
    "3,213 is far from 4,300.",
-   "So 2,568 + 1,745 is about 4,300. Sam is wrong."
+   "So 2,568 + 1,745 is about 4,300. Saad is wrong."
   ],
   "why": "The answer must be near 4,300, and 3,213 is much smaller. The exact answer is 4,313.",
   "say": [
    "The estimate is 4,300.",
    "3,213 is far from it.",
-   "Sam is wrong."
+   "Saad is wrong."
   ],
-  "answer": "2,568 + 1,745 is about 4,300, so Sam is wrong."
+  "answer": "2,568 + 1,745 is about 4,300, so Saad is wrong."
  }
 }

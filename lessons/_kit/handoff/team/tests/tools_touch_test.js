@@ -18,6 +18,8 @@
 //  7. The setting "Open tools with this problem's numbers" stays off: opening a tool never loads the problem.
 //  8. Clear (Tim, 4 Dec: every tool has one, on the bottom bar, never behind the gear): after moves and a pen line,
 //     Clear wipes the drawing and the class's marks (the tool's own clear, or back to the start when that is the same).
+//  9. Bundles Show me plans; 10. Cube towers Show me plans and Try it; 11. Counting stick Show me plans and Try it; 12. Bar builder
+//     Show me plans and Try it (tools audit 18 Dec).
 'use strict';
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
@@ -445,6 +447,278 @@ async function bundlesDemo(b) {
   await ctx.close();
 }
 
+// ---------------------------------------------------------------- 10: Cube towers Show me plans and Try it (tools audit
+// 18 Dec, mockup 13-cube-rebuild): the set-up is only the towers, so the plan reads the problem's words. A compare (the
+// bottoms level, a dashed line across, the extra cubes ringed), 1 more (a cube drops on top), 1 less (a cube lifts off), odd
+// or even (pairs, 1 left over), a ten and more (count on 11 … 16), how many more on a block diagram, make a ten, and no plan
+// where the cubes do not fit (position, a sum that does not land on the answer, a block diagram's names). Try it: a dashed
+// box over each tower (tap: +1 cube), the counts "?" until tapped, no Difference / Total readings and no "new" label.
+async function cubeDemo(b) {
+  if (!KEYS.includes('cube')) return;
+  console.log('10. Cube towers Show me plans (problem words) and Try it');
+  const { ctx, p } = await open(b); await tool(p, 'cube');
+  // [text, answers, towers, want: { n steps, last words, eq answer, pic: what the last picture has } or null]
+  const CASES = [
+    ['Tiny says: “The balloon is heavier. It is bigger.” Circle True or False. 2 cubesA5 cubesB True False', [2], [2, 5], { n: 3, last: 'The red tower has 3 more cubes.', ans: '3', pic: 'ring3' }],
+    ['Circle the taller tower.', [], [5, 8], { n: 3, last: 'So 8 is taller.', ans: '8', pic: 'ring3' }],
+    ['There are 6 cubes. Add 1 more cube. How many now? 1 more than 6 is .', [7], [6, 7], { n: 2, last: '6 and 1 more is 7. 7 is the next number.', ans: '7', pic: 'drop' }],
+    ['Take 1 cube away. How many now? 1 less than 7 is .', [6], [7], { n: 2, last: '6 are left.', ans: '6', pic: 'off' }],
+    ['Is 17 odd or even?', [], [9, 8], { n: 3, last: '8 pairs, 1 left over. 17 is odd.', ans: 'odd', pic: 'pairs' }],
+    ['Count the cubes. Circle the number. 16 6 10', [], [10, 6], { n: 2, last: '10 and 6 more is 16.', ans: '16', pic: 'count16' }],
+    ['Find how many more like yellow than red. yellow orange red blue', [11, 5, 6], [11, 9, 5, 9], { n: 3, last: 'The blue tower has 6 more cubes.', ans: '6', pic: 'ring6' }],
+    ['Tiny says 6 + 7 = 12. Circle True or False. 6 + 7 =', [13], [6, 7], { n: 3, last: '6 + 7 = 13.', ans: '13', pic: 'ten' }],
+    ['The cup is the book. Circle the word. above below', [], [3], null],
+    ['8 + 5 =', [99], [8, 5], null],
+    ['Find how many children chose a dog. cat dog fish bird', [8], [6, 8, 2, 5], null],
+    ['Show the same tower.', [], [3], null],
+  ];
+  for (const [text, ans, towers, want] of CASES) {
+    const r = await p.evaluate(([text, ans, towers]) => {
+      const TK = window.AwsajTK, d = TK.defs.cube, P = { text, ex: TK.probExpr(text), ans, gives: [] };
+      const S0 = d.init({ k: 'cube', towers }, {}); S0.col = {};
+      const plan = d.demo({ start: JSON.stringify(S0) }, P); if (!plan) return { plan: null };
+      const S = JSON.parse(JSON.stringify(S0)), pics = [];
+      plan.steps.forEach(st => { st.run && st.run(S); pics.push(JSON.parse(JSON.stringify(S.dm || null))); });
+      const says = plan.steps.map(st => st.say.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').replace(/ ([.,])/g, '$1').trim());
+      const L = pics[pics.length - 1] || { T: [] }, cubes = L.T.flatMap(t => t.cs), lab = cubes.map(c => c.l).filter(Boolean);
+      const pic = {
+        ring3: !!(L.ring && L.ring.ids.length === 3 && L.ring.c === 'g' && L.line && L.more && /3 more/.test(L.more.t)),
+        ring6: !!(L.ring && L.ring.ids.length === 6 && L.line && L.T.filter(t => t.dim).length === 2),
+        drop: !!(L.from && cubes.some(c => c.s === 'new' && L.from[c.id] === '@above') && lab.join(',') === '1,2,3,4,5,6,7' && L.plus),
+        off: cubes.filter(c => c.s === 'off').length === 1 && cubes.length === 7 && !!L.plus,
+        pairs: !!L.pairs && cubes.length === 17 && cubes.filter(c => c.s === 'left').length === 1 && !!L.ring && /8 pairs and 1 left over/.test((L.note || {}).t || ''),
+        count16: L.T.length === 2 && L.T[0].cs.length === 10 && lab.join(',') === '11,12,13,14,15,16' && !!L.T[0].t,
+        ten: L.T.length === 2 && L.T[0].cs.length === 10 && L.T[1].cs.length === 3 && lab.join(',') === '11,12,13',
+      };
+      return { plan: true, n: says.length, says, last: says[says.length - 1], eq0: plan.eq(false), eq1: plan.eq(true), pic,
+        anim: plan.steps.slice(1).every(st => typeof st.anim === 'function') };
+    }, [text, ans, towers]);
+    const tag = `cube "${text.slice(0, 50)}"`;
+    if (!want) { ok(!r.plan, `${tag} (${ans}): no Show me plan`); continue; }
+    ok(r.plan, `${tag}: Show me has a plan`); if (!r.plan) continue;
+    ok(r.n === want.n, `${tag}: ${want.n} steps (${r.n}: ${r.says.join(' / ').slice(0, 200)})`);
+    ok(r.last.includes(want.last) && /Why\?/.test(r.last) && /Class echo/.test(r.last), `${tag}: the last step says "${want.last}" with Why and Class echo ("${r.last}")`);
+    ok(!/eq-a/.test(r.eq0) && r.eq1.includes(`<span class="eq-a">${want.ans}</span>`), `${tag}: the answer box is empty, then ${want.ans} in blue`);
+    ok(r.pic[want.pic], `${tag}: the last picture shows it (${want.pic})`);
+    ok(r.anim, `${tag}: each step after the first moves the picture from the step before`);
+  }
+  // Try it on the live tool: a dashed box over each tower adds a cube, the counts are "?" until tapped, no readings, no "new"
+  const t = await p.evaluate(async ([C]) => {
+    const c = eval(C)('cube'), sleep = ms => new Promise(r => setTimeout(r, ms)), out = {};
+    c.s.tw = [[{ id: 0, b: 0 }, { id: 1, b: 0 }], [{ id: 2, b: 1 }, { id: 3, b: 1 }, { id: 4, b: 1 }]]; c.s.nid = 5; c.s.rev = {}; c.draw(); await sleep(60);
+    out.adds = c.v.box.querySelectorAll('[data-add]').length;
+    out.q = [...c.v.box.querySelectorAll('[data-tower] text')].map(x => x.textContent);
+    out.reads = c.def.read(c).length; out.newLab = /\bnew\b/.test(c.v.box.textContent);
+    const a = c.v.box.querySelector('[data-add="0"]'); c.def.tap(c, a, a.getBoundingClientRect()); await sleep(60);
+    out.h0 = c.s.tw[0].length;
+    const q0 = c.v.box.querySelector('[data-tower="0"]'); c.def.tap(c, q0, q0.getBoundingClientRect()); await sleep(60);
+    out.q0 = c.v.box.querySelector('[data-tower="0"] text').textContent;
+    return out;
+  }, [C]);
+  ok(t.adds === 2, `cube Try it: a dashed box over each tower (${t.adds})`);
+  ok(t.q.join(',') === '?,?', `cube Try it: the counts are "?" until tapped (${t.q.join(',')})`);
+  ok(t.reads === 0 && !t.newLab, `cube Try it: no Difference / Total readings (${t.reads}) and no "new" place`);
+  ok(t.h0 === 3, `cube Try it: a tap on the dashed box puts 1 more cube on the tower (${t.h0})`);
+  ok(t.q0 === '3', `cube Try it: a tap on a "?" shows the count (${t.q0})`);
+  ok(!p.errs.length, `cube plans: no console errors (${p.errs.join(' | ').slice(0, 200)})`);
+  await ctx.close();
+}
+
+// ---------------------------------------------------------------- 11: Counting stick Show me plans and Try it (tools audit
+// 18 Dec, mockup 17-countingstick-rebuild): the set-up is only { step, from, ask }, so the plan reads the problem's words. A
+// times fact from a known fact (6 × 9: 10 jumps to 60, one 6 back in red), 4 hands of 5 (a stick of 4 sections), a count
+// back from 25 (from the high end, red jumps), a count in 10s (the sequence's numbers shown, the blank a "?"), a divide, and
+// no plan where the stick does not fit (a sum that is not the set-up's, an answer the plan does not land on, a box with 3
+// questions). The answer is a "?" (and the equation's box empty) until the last step. Try it: Jumps and Count in behind the
+// gear, a tap on the stick = one more jump, where it lands a "?" until tapped; with a plan, the plan's stick (a count back
+// jumps back from 25).
+async function stickDemo(b) {
+  if (!KEYS.includes('countingstick')) return;
+  console.log('11. Counting stick Show me plans (problem words) and Try it');
+  const { ctx, p } = await open(b); await tool(p, 'countingstick');
+  // [text, answers, set-up, want: { n steps, last words, eq answer, N sections, hops "a>b c" of the last picture, the
+  // answer's mark } or null]
+  const CASES = [
+    ['6 × 9 =', [54], { step: 6 }, { n: 3, last: '60 take away 6 is 54. So 6 × 9 = 54.', ans: '54', N: 10, hops: '10>9r', at: 9, b: 10 }],
+    ['7 × 9 =', [63], { step: 9, ask: [7] }, { n: 3, last: '70 take away 7 is 63.', ans: '63', N: 10, hops: '10>9r', at: 9, b: 10 }],
+    ['How many fingers on 4 hands?', [20], { step: 5, ask: [4] }, { n: 5, last: '5, 10, 15, 20. 4 hands is 20 fingers.', ans: '20', N: 4, hops: '0>1b 1>2b 2>3b 3>4b', at: 4 }],
+    ['Count back from 25. 202122232425', [25, 24, 23, 22, 21, 20], { step: 1, from: 20, ask: [1, 2, 3, 4] }, { n: 3, last: 'Before 21 comes 20.', ans: '20', N: 5, hops: '5>4r 4>3r 3>2r 2>1r 1>0r', at: 0, b: 5 }],
+    ['Count in 10s: 10, 20, 30,', [40], { step: 10, ask: [4], answer: 40 }, { n: 3, last: 'The missing number is 40.', ans: '40', N: 4, hops: '0>1b 1>2b 2>3b 3>4b', at: 4 }],
+    ['Count in 100s: 700, 800,', [900], { step: 100, ask: [9], answer: 900 }, { n: 3, last: 'The missing number is 900.', ans: '900', N: 2, at: 2 }],
+    ['72 ÷ 8 =', [9], { step: 8 }, { n: 6, last: '9 jumps of 8 make 72. So 72 ÷ 8 = 9.', ans: '9', N: 9 }],
+    ['8 × 2 =', [], { step: 11, ask: [2, 4], answer: 44 }, null],
+    ['6 × 9 =', [99], { step: 6 }, null],
+    ['Complete. × 3 = 27 18 ÷ 3 = 3 × = 30', [9, 6, 10], { step: 3, ask: [2, 3] }, null],
+    ['Circle the multiples of 5. 122540537085', [25, 40, 70, 85], { step: 5, ask: [5, 8] }, null],
+  ];
+  for (const [text, ans, cfg, want] of CASES) {
+    const r = await p.evaluate(([text, ans, cfg]) => {
+      const TK = window.AwsajTK, d = TK.defs.countingstick, P = { text, ex: TK.probExpr(text), ans, gives: [] };
+      const S0 = d.init(Object.assign({ k: 'countingstick' }, cfg), {}); S0.col = {}; S0.ink = [];
+      const plan = d.demo({ start: JSON.stringify(S0) }, P); if (!plan) return { plan: null };
+      const S = JSON.parse(JSON.stringify(S0)), pics = [];
+      plan.steps.forEach(st => { st.run && st.run(S); pics.push(JSON.parse(JSON.stringify(S.dm || null))); });
+      const says = plan.steps.map(st => st.say.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').replace(/ ([.,])/g, '$1').trim());
+      const F = pics[0], L = pics[pics.length - 1];
+      return { plan: true, n: says.length, says, last: says[says.length - 1], eq0: plan.eq(false), eq1: plan.eq(true), N: L.N, hops: L.H.map(h => `${h.a}>${h.b}${h.c}`).join(' '),
+        L: L.L, F: F.L, q0: F.L.filter(x => x === 'q').length, a0: F.L.filter(x => x === 'a').length, anim: plan.steps.slice(1).every(st => typeof st.anim === 'function'), stick: !!plan.stick };
+    }, [text, ans, cfg]);
+    const tag = `countingstick "${text.slice(0, 40)}"`;
+    if (!want) { ok(!r.plan, `${tag} (${ans}): no Show me plan`); continue; }
+    ok(r.plan, `${tag}: Show me has a plan`); if (!r.plan) continue;
+    ok(r.n === want.n, `${tag}: ${want.n} steps (${r.n}: ${r.says.join(' / ').slice(0, 220)})`);
+    ok(r.last.includes(want.last) && /Why\?/.test(r.last) && /Class echo/.test(r.last), `${tag}: the last step says "${want.last}" with Why and Class echo ("${r.last}")`);
+    ok(!/eq-a/.test(r.eq0) && r.eq1.includes(`<span class="eq-a">${want.ans}</span>`), `${tag}: the answer box is empty, then ${want.ans} in blue`);
+    ok(r.N === want.N, `${tag}: the stick is as long as the problem needs (${want.N} sections; ${r.N})`);
+    if (want.hops) ok(r.hops === want.hops, `${tag}: the jumps of the last picture are ${want.hops} (${r.hops})`);
+    if (want.at != null) ok(r.F[want.at] === 'q' && r.L[want.at] === 'a' && r.a0 === 0, `${tag}: the answer's mark is a "?" until the end, then blue (${r.F[want.at]} → ${r.L[want.at]})`);
+    if (want.b != null) ok(r.L[want.b] === 'b', `${tag}: the known number (the start of the count back, the known fact) is blue (${r.L[want.b]})`);
+    ok(r.anim && r.stick, `${tag}: each step after the first moves the picture from the step before; Try it gets the plan's stick`);
+  }
+  // Try it on the live tool: Jumps and Count in behind the gear, the stick fills the width, a tap on the stick jumps one more
+  // and where it lands is a "?" until tapped; with the count back plan, the plan's stick (20 to 25) and the jumps go back
+  const t = await p.evaluate(async ([C]) => {
+    const c = eval(C)('countingstick'), d = c.def, TK = window.AwsajTK, sleep = ms => new Promise(r => setTimeout(r, ms)), out = {};
+    if (c.mode === 'show') { const tb = c.v.mrow.querySelector('[data-mode="try"]'); if (tb) tb.click(); await sleep(60); }
+    const S = d.init({ k: 'countingstick', step: 7, hide: true }, {}); S.col = c.s.col || {}; S.ink = []; Object.keys(c.s).forEach(k => delete c.s[k]); Object.assign(c.s, S); c.s.rev = {}; c.draw(); await sleep(60);
+    out.gear = d.controls(c).filter(x => x.k === 'j' || x.k === 'st').map(x => !!x.opt).join(',');
+    const vb = c.svg().viewBox.baseVal, sec = [...c.v.box.querySelectorAll('.cs-sec')].map(r => r.getBBox()), x0 = Math.min(...sec.map(r => r.x)), x1 = Math.max(...sec.map(r => r.x + r.width));
+    out.fill = (x1 - x0) / vb.width;
+    const tapSec = async i => { const el = c.v.box.querySelector(`.cs-sec[data-sec="${i}"]`); d.tap(c, el, el.getBoundingClientRect()); await sleep(60); };
+    await tapSec(0); out.c1 = c.s.cnt; out.q1 = c.s.m[1] + ':' + (c.v.box.querySelector('[data-mk="1"] .w2-q') ? '?' : 'num');
+    await tapSec(5); out.c2 = c.s.cnt; out.m1 = c.s.m[1]; out.q2 = c.s.m[2];
+    const mk = c.v.box.querySelector('[data-mk="2"]'); d.tap(c, mk, mk.getBoundingClientRect()); await sleep(60);
+    out.shown2 = d.shows(c).includes('14');
+    out.cap = (c.v.box.querySelector('.cs-cap') || {}).textContent || '';
+    // the count back plan's stick in Try it
+    const P = { text: 'Count back from 25. 202122232425', ex: null, ans: [25, 24, 23, 22, 21, 20], gives: [] };
+    const S1 = d.init({ k: 'countingstick', step: 1, from: 20, ask: [1, 2, 3, 4] }, {}); S1.col = {}; S1.ink = [];
+    const plan = d.demo({ start: JSON.stringify(S1) }, P);
+    c.dplan = plan; c.stp = null; c.mode = 'try'; c.draw(); await sleep(60);
+    out.back = [c.s.N, c.s.k0, c.s.back, d.shows(c).includes('25'), c.s.m[0]].join(',');
+    await tapSec(4); out.bc = c.s.cnt + ':' + c.s.m[4] + ':' + (c.v.box.querySelector('.cs-hop path.cs-arc') || { getAttribute: () => '' }).getAttribute('stroke');
+    c.dplan = null; c.reset(); await sleep(60);
+    return out;
+  }, [C]);
+  ok(t.gear === 'true,true', `countingstick Try it: Jumps and Count in are behind the gear (${t.gear})`);
+  ok(t.fill > 0.8, `countingstick Try it: the stick fills the width (${t.fill.toFixed(2)})`);
+  ok(t.c1 === 1 && t.q1 === 'j:?', `countingstick Try it: a tap on the stick jumps once and where it lands is a "?" (${t.c1}, ${t.q1})`);
+  ok(t.c2 === 2 && t.m1 === 'on' && t.q2 === 'j', `countingstick Try it: a tap further on the stick jumps ONE more (${t.c2}); the mark before shows its number (${t.m1}), the new landing is the "?" (${t.q2})`);
+  ok(t.shown2 && /2 jumps of 7\. 14/.test(t.cap), `countingstick Try it: a tap on the "?" shows its number, the caption says "2 jumps of 7. 14" ("${t.cap}")`);
+  ok(t.back === '5,5,true,true,q', `countingstick Try it with a plan: the plan's stick (5 sections, the start at 25, backwards, 25 shown, 20 a "?") (${t.back})`);
+  ok(/^1:j:#c0392b$/.test(t.bc), `countingstick Try it with a count back plan: a tap jumps back from 25, red (${t.bc})`);
+  ok(!p.errs.length, `countingstick plans: no console errors (${p.errs.join(' | ').slice(0, 200)})`);
+  await ctx.close();
+}
+
+// ---------------------------------------------------------------- 12: Bar builder Show me plans and Try it (tools audit 18
+// Dec, mockup 19-barbuilder-rebuild): the set-up's target says the model, the story gives the names and units. Parts and
+// whole (45 + 32: two parts orange and green, the brace on top "?" then 77 in blue), compare (12 cm and 9 cm: the starts lined
+// up, a dashed line, the gap a dashed box, 3 in blue), equal parts (24 ÷ 6: the whole on a brace, parts of 6, the running
+// count 6, 12, 18, 24 under them, 4 parts), a fraction shared (6/10 ÷ 3: tenths, 6 shaded in 3 groups, "2/10" over each);
+// a wrong target read from the story ("The whole is 8. It has 4 equal parts. Find 1 part." with total "?": 8 ÷ 4 = 2) and no
+// plan where neither fits the problem's answer, or the story is two steps. Try it: 1 pick the bar (a wrong pick: a hint, no
+// red cross), 2 drop the chips (a wrong box sends the chip back with a hint), 3 tap the ? (the answer in blue).
+async function barBuilderDemo(b) {
+  if (!KEYS.includes('barbuilder')) return;
+  console.log('12. Bar builder Show me plans (target + story) and Try it');
+  const { ctx, p } = await open(b); await tool(p, 'barbuilder');
+  const MO = "Mo scores 45 points, then 32 points. Find Mo's total.";
+  // [text, answers, set-up, want: { n steps, last words, eq answer, pic: what the last picture has } or null]
+  const CASES = [
+    [MO, [77], { story: MO, target: { mode: 'partwhole', whole: 77, parts: [45, 32] } }, { n: 3, last: 'The parts join to make the whole: 45 + 32 = 77.', ans: '77', pic: 'pw' }],
+    ['Which is longer: 12 cm or 9 cm? By how much?', [3], { story: 'Which is longer: 12 cm or 9 cm? By how much?', target: { mode: 'compare', bars: [{ label: '12 cm', value: 12 }, { label: '9 cm', value: 9 }], diff: '?', unit: 'cm' } }, { n: 3, last: 'The gap is 3 cm. 12 cm is 3 cm longer.', ans: '3', pic: 'cmp' }],
+    ['How many 6s make 24?', [4], { story: '24 ÷ 6 =', target: { mode: 'group', total: 24, each: 6, groups: '?', unit: '', answer: 4 } }, { n: 3, last: '6, 12, 18, 24. That is 4 sixes. 24 ÷ 6 = 4.', ans: '4', pic: 'grp' }],
+    ['Share 6 tenths into 3 groups.', [0.2], { target: { mode: 'share', total: '6/10', groups: 3, each: '?', answer: '2/10' } }, { n: 3, last: 'Each group gets 2 tenths: 6/10 ÷ 3 = 2/10.', ans: '2/10', pic: 'fs' }],
+    ['The whole is 8. It has 4 equal parts. Find 1 part.', [2], { story: 'The whole is 8. It has 4 equal parts. Find 1 part.', target: { mode: 'equal', groups: 4, each: 2, total: '?', answer: 8 } }, { n: 3, last: '8 ÷ 4 = 2. Each part is 2.', ans: '2', pic: 'share' }],
+    ['Bilal has 10 cars. Saad has 4 more cars than Bilal. How many cars does Saad have?', [10, 4, 14], { target: { mode: 'compare', bars: [{ label: 'Bilal', value: 10 }, { label: 'Saad', value: '?' }], diff: 4 } }, { n: 3, last: '10 + 4 = 14. Saad has 14.', ans: '14', pic: 'cmpq' }],
+    // the lesson's own page: the target's "?" (8) is a number the story gives, the answers say 2: the story's reading
+    ['Find the whole The whole is 8. It has 4 equal parts. Find 1 part. 8 1/4 of 8 =', [2, 0.25, 8, 2], { story: 'The whole is 8. It has 4 equal parts. Find 1 part.', target: { mode: 'equal', groups: 4, each: 2, total: '?', answer: 8 } }, { n: 3, last: '8 ÷ 4 = 2. Each part is 2.', ans: '2', pic: 'share' }],
+    ['A bike costs QR 72. It costs 8 times as much as a ball. How much does the ball cost?', [72, 8, 72, 8, 9, 9], { story: 'A bike costs QR 72. It costs 8 times as much as a ball. How much does the ball cost?', target: { mode: 'compare', bars: [{ label: 'Ball', value: '?' }, { label: 'Bike', value: 72 }], answer: 9 } }, { n: 3, last: 'Ball costs QR 9.', ans: 'QR 9', pic: 'tm' }],
+    // two steps: 13 × 5 is only the first, the answer is the pots
+    ['Mrs Rose buys 13 packs of 5 crayons. Mrs Rose puts 8 crayons in each pot. How many pots does Mrs Rose need?', [13, 5, 65, 65, 8, 8, 1, 9], { story: 'Mrs Rose buys 13 packs of 5 crayons. Mrs Rose puts 8 crayons in each pot. How many pots does Mrs Rose need?', target: { mode: 'equal', groups: 13, each: 5, total: '?', unit: 'crayons', answer: 65 } }, null],
+    ['The whole is 8. It has 4 equal parts. Find 1 part.', [5], { story: 'The whole is 8. It has 4 equal parts. Find 1 part.', target: { mode: 'equal', groups: 4, each: 2, total: '?', answer: 8 } }, null],
+    ['5 bags of 4 oranges. 6 are eaten. Find how many are left.', [14], { story: '5 bags of 4 oranges. 6 are eaten. Find how many are left.', target: { mode: 'equal', groups: 5, each: 4, total: '?', answer: 20 } }, null],
+    ['Huda carries 2 boxes: 2 kg 400 g and 1 kg 300 g. She takes out 500 g of apples. How much is left?', [], { target: { mode: 'partwhole', whole: '3 kg 700 g', parts: ['500 g', '?'], unit: 'kg' } }, null],
+  ];
+  for (const [text, ans, cfg, want] of CASES) {
+    const r = await p.evaluate(([text, ans, cfg]) => {
+      const TK = window.AwsajTK, d = TK.defs.barbuilder, P = { text, ex: TK.probExpr(text), ans, gives: [] };
+      const S0 = d.init(Object.assign({ k: 'barbuilder' }, cfg), {}); S0.col = {}; S0.ink = [];
+      const c = { start: JSON.stringify(S0), s: S0, mode: 'show' }, plan = d.demo(c, P); if (!plan) return { plan: null };
+      const S = JSON.parse(JSON.stringify(S0)), pics = [];
+      plan.steps.forEach(st => { st.run && st.run(S); pics.push(JSON.parse(JSON.stringify(S.dm || null))); });
+      const says = plan.steps.map(st => st.say.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').replace(/ ([.,:])/g, '$1').trim());
+      const F = pics[0], L = pics[pics.length - 1], segs = L.rows.flatMap(x => x.segs), br = L.braces || [], un = (L.unders || []).map(u => u.t).join(',');
+      const ansIn = D => JSON.stringify(D).includes('"st":"a"');
+      const pic = {
+        pw: L.rows.length === 1 && segs.map(x => x.f + x.t).join(',') === 'o45,g32' && br.length === 1 && br[0].t === '77' && br[0].st === 'a' && (pics[1].braces || [])[0].st === 'q',
+        cmp: L.rows.length === 2 && L.rows[0].segs[0].f === 'o' && L.rows[1].segs[0].f === 'g' && L.rows[1].segs[1].dash && L.rows[1].segs[1].st === 'a' && L.rows[1].segs[1].t === '3 cm' && !!L.line,
+        grp: br[0] && br[0].t === '24' && segs.length === 4 && segs.every(x => x.t === '6') && segs.map(x => x.f).join('') === 'ogog' && un === '6,12,18,24' && /^4 parts/.test(L.note.t.map(x => x[0]).join('')) && L.note.t[0][1] === 'a',
+        fs: segs.length === 10 && segs.filter(x => x.f !== 'w').length === 6 && segs.slice(0, 6).map(x => x.f).join('') === 'oogg' + 'oo' && br.length === 3 && br.every(x => x.t === '2/10' && x.st === 'a'),
+        share: br[0] && br[0].t === '8' && segs.length === 4 && segs.every(x => x.t === '2'),
+        tm: L.rows.length === 2 && L.rows[1].segs.length === 8 && L.rows[0].segs[0].st === 'a' && L.rows[0].segs[0].f === 'g' && L.braces[0].t === 'QR 72',
+        cmpq: L.rows.length === 2 && L.rows[0].segs[0].t === '14' && L.rows[0].segs[0].st === 'a' && L.rows[1].segs[1].t === '4',
+      };
+      return { plan: true, n: says.length, says, last: says[says.length - 1], eq0: plan.eq(false), eq1: plan.eq(true), pic, firstNoAns: !ansIn(F),
+        anim: plan.steps.slice(1).every(st => typeof st.anim === 'function') };
+    }, [text, ans, cfg]);
+    const tag = `barbuilder "${text.slice(0, 44)}" (${ans})`;
+    if (!want) { ok(!r.plan, `${tag}: no Show me plan`); continue; }
+    ok(r.plan, `${tag}: Show me has a plan`); if (!r.plan) continue;
+    ok(r.n === want.n, `${tag}: ${want.n} steps (${r.n}: ${r.says.join(' / ').slice(0, 220)})`);
+    ok(r.last.includes(want.last) && /Why\?/.test(r.last) && /Class echo/.test(r.last), `${tag}: the last step says "${want.last}" with Why and Class echo ("${r.last}")`);
+    ok(!/eq-a/.test(r.eq0) && r.eq1.includes(`<span class="eq-a">${want.ans}</span>`) && r.firstNoAns, `${tag}: the answer is hidden (box empty) until the last step, then ${want.ans} in blue`);
+    ok(r.pic[want.pic], `${tag}: the last picture shows it (${want.pic})`);
+    ok(r.anim, `${tag}: each step after the first glides from the step before`);
+  }
+  // Try it on the live tool, 45 + 32: 1 pick the bar (a wrong pick: a hint), 2 drop the chips (a wrong box: the chip goes
+  // back with a hint; a real drag too), 3 tap the ? (77 in blue, the equation filled)
+  const t = await p.evaluate(async ([C, MO]) => {
+    const c = eval(C)('barbuilder'), d = c.def, sleep = ms => new Promise(r => setTimeout(r, ms)), out = {};
+    const S = d.init({ k: 'barbuilder', story: MO, target: { mode: 'partwhole', whole: 77, parts: [45, 32] } }, c); S.col = {}; S.ink = [];
+    Object.keys(c.s).forEach(k => delete c.s[k]); Object.assign(c.s, S); c.start = JSON.stringify(c.s);
+    c.dplan = d.demo(c, { text: MO, ans: [77], ex: null, gives: [] }); c.stp = null; c.mode = 'try'; c.draw(); await sleep(60);
+    const tap = async sel => { const el = c.v.box.querySelector(sel); if (el) d.tap(c, el, el.getBoundingClientRect()); await sleep(50); return !!el; };
+    out.cards = [...c.v.box.querySelectorAll('[data-pick]')].map(x => x.dataset.pick).join(',');
+    out.eqStory = /eq-g/.test(c.v.mrow.innerHTML) && !/eq-a/.test(c.v.mrow.innerHTML);
+    await tap('[data-pick="cmp"]'); out.wrong = [c.s.tr.st, c.s.tr.hint, !!c.v.box.querySelector('.bb-card.no'), /#c0392b|red/i.test(c.v.box.innerHTML)];
+    await tap('[data-pick="pw"]'); out.st2 = c.s.tr.st; out.slots = [...c.v.box.querySelectorAll('[data-slot]')].map(x => x.dataset.slot).join(',');
+    out.chips = d.chips(c).join(',');
+    const put = async (ci, k) => { await tap(`[data-chip="${ci}"]`); await tap(`[data-slot="${k}"]`); };
+    const ix = v => d.chips(c).indexOf(v);
+    await put(ix('45'), 'w'); await put(ix('32'), 'p0'); await put(ix('?'), 'p1');
+    out.bad = [c.s.tr.st, c.s.tr.hint, JSON.stringify(c.s.tr.put)];
+    // a real drag: 45 onto the second part
+    const box = el => { const r = el.getBoundingClientRect(); return [r.left + r.width / 2, r.top + r.height / 2]; };
+    const a = box(c.v.box.querySelector(`[data-chip="${ix('45')}"] rect`)), z = box(c.v.box.querySelector('[data-slot="p1"] rect'));
+    const ev = (type, x, y) => c.v.box.dispatchEvent(new PointerEvent(type, { bubbles: true, clientX: x, clientY: y, pointerId: 1, button: 0 }));
+    const tgt = c.v.box.querySelector(`[data-chip="${ix('45')}"] rect`);
+    tgt.dispatchEvent(new PointerEvent('pointerdown', { bubbles: true, clientX: a[0], clientY: a[1], pointerId: 1, button: 0 }));
+    for (let i = 1; i <= 6; i++) ev('pointermove', a[0] + (z[0] - a[0]) * i / 6, a[1] + (z[1] - a[1]) * i / 6);
+    ev('pointerup', z[0], z[1]); await sleep(60);
+    out.drag = c.s.tr.put.p1 === ix('45');
+    await put(ix('?'), 'w');
+    out.st3 = [c.s.tr.st, c.s.tr.done];
+    out.shows0 = d.shows(c).includes('77');
+    await tap('[data-slot="w"]');
+    out.done = [c.s.tr.done, (c.v.box.querySelector('[data-slot="w"]') || {}).textContent, !!c.v.box.querySelector('[data-slot="w"] .bb-ta'), c.v.mrow.innerHTML.includes('<span class="eq-a">77</span>'), d.shows(c).includes('77')];
+    c.dplan = null; c.reset(); await sleep(60);
+    return out;
+  }, [C, MO]);
+  ok(t.cards === 'pw,cmp,eq', `barbuilder Try it step 1: three picture buttons (${t.cards})`);
+  ok(t.eqStory, 'barbuilder Try it: the strip shows the story with its numbers yellow, no answer');
+  ok(t.wrong[0] === 1 && /Tap Parts and whole/.test(t.wrong[1]) && t.wrong[2] && !t.wrong[3], `barbuilder Try it: a wrong pick stays on step 1 with a hint and no red cross (${t.wrong.join(' | ')})`);
+  ok(t.st2 === 2 && t.slots === 'p0,p1,w', `barbuilder Try it step 2: the parts and the whole are boxes (${t.st2}: ${t.slots})`);
+  ok(t.chips === '45,32,?', `barbuilder Try it: the chips are the story's numbers and a ? (${t.chips})`);
+  ok(t.bad[0] === 2 && /45 is a part, not the whole/.test(t.bad[1]) && !/"w"/.test(t.bad[2]), `barbuilder Try it: a wrong box sends the chip back with a hint (${t.bad.join(' | ')})`);
+  ok(t.drag, 'barbuilder Try it: a chip dragged onto a box goes in');
+  ok(t.st3[0] === 3 && !t.st3[1] && !t.shows0, `barbuilder Try it step 3: all boxes right, the ? still hidden (${t.st3.join(',')}, 77 shows: ${t.shows0})`);
+  ok(t.done[0] && t.done[1] === '77' && t.done[2] && t.done[3] && t.done[4], `barbuilder Try it: a tap on the ? shows 77 in blue and fills the equation (${t.done.join(' | ')})`);
+  ok(!p.errs.length, `barbuilder plans: no console errors (${p.errs.join(' | ').slice(0, 200)})`);
+  await ctx.close();
+}
+
 // ---------------------------------------------------------------- screenshots for Tim (1366 x 768, normal and A+ x2)
 async function shots(b) {
   if (!SHOTS) return;
@@ -468,7 +742,7 @@ async function shots(b) {
 (async () => {
   const t0 = Date.now();
   const b = await chromium.launch();
-  try { await frame(b); await load(b); await steps(b); await clearBtn(b); await bundlesDemo(b); await shots(b); } finally { await b.close(); }
+  try { await frame(b); await load(b); await steps(b); await clearBtn(b); await bundlesDemo(b); await cubeDemo(b); await stickDemo(b); await barBuilderDemo(b); await shots(b); } finally { await b.close(); }
   console.log(`\n${passes} passed, ${fails} failed (${Math.round((Date.now() - t0) / 1000)} s)`);
   if (fails) { console.log(failList.map(x => ' - ' + x).join('\n')); process.exit(1); }
 })();
