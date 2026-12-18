@@ -41,6 +41,30 @@ function claim(s) {
     const a = +(m[1] || m[2]), b = +m[3], small = [2, 4, 5, 10];
     return { truth: a % b === 0, kind: 'allmult', cls: small.includes(a) && small.includes(b) ? 0 : Math.max(a, b) >= 12 ? 2 : 1 };
   }
+  // round 7 kinds (regen-80 round 5): dist, adj, pp, split3, combo, divby
+  const val7 = (e) => String(e).split(/ ([+−]) /).reduce((acc, tok, i, arr) => {
+    if (i % 2) return acc;
+    const v = tok.split(' × ').map(N).reduce((x, y) => x * y, 1);
+    return i === 0 ? v : arr[i - 1] === '+' ? acc + v : acc - v;
+  }, 0);
+  if ((m = /^(\d+) × (\d+) = (\d+) × (\d+) × (\d+)$/.exec(s))) {
+    const a = +m[1], b = +m[2], n = m[5] === m[2] ? a : b;
+    return { truth: +m[3] * +m[4] * +m[5] === a * b, kind: 'split3', cls: band(n, [9, 20]) };
+  }
+  if ((m = /^(\d+) × 9 = ([\d,]+) − (\d+)$/.exec(s))) return { truth: N(m[2]) - +m[3] === 9 * +m[1] && N(m[2]) === 10 * +m[1], kind: 'adj', cls: band(+m[1], [5, 12]) };
+  if ((m = /^(\d\d) × (\d\d) = (\d+ × \d+(?: \+ \d+ × \d+)+)$/.exec(s))) {
+    const a = +m[1], b = +m[2];
+    return { truth: val7(m[3]) === a * b, kind: 'pp', cls: band(Math.max(Math.floor(a / 10), Math.floor(b / 10)), [2, 5]) };
+  }
+  if ((m = /^(\d+) × (\d+) = (\d+ × \d+ \+ \d+(?: × \d+)?)(?: = (\d+))?$/.exec(s))) {
+    const a = +m[1], b = +m[2], v = val7(m[3]);
+    return { truth: v === a * b && (!m[4] || +m[4] === v), kind: 'dist', cls: b >= 11 ? 2 : b <= 3 ? 0 : 1 };
+  }
+  if ((m = /^(\d+) [a-z]+ and (\d+) [a-z]+ make (\d+) choices$/.exec(s))) return { truth: +m[1] * +m[2] === +m[3], kind: 'combo', cls: band(Math.max(+m[1], +m[2]), [3, 6]) };
+  if ((m = /^To find ([\d,]+) ÷ (\d+), I divide by (\d+), then by (\d+)$/.exec(s))) {
+    const n = N(m[1]), d = +m[2];
+    return { truth: +m[3] * +m[4] === d && n % d === 0, kind: 'divby', cls: band(n / d, [12, 99]) };
+  }
   return null;
 }
 
@@ -130,7 +154,8 @@ const solve = {
 const params = {
   multdiv_claim: [{ kind: 'zero' }, { kind: 'mul', ask: 'yesno', who: 'name' }, { kind: 'div', ask: 'correct' }, { kind: 'half', who: 'name', ask: 'correct' },
     { kind: 'double' }, { kind: 'even', ask: 'correct', who: 'name' }, { kind: 'multiple', ask: 'yesno' }, { kind: 'factor' }, { kind: 'factors3', ask: 'yesno', who: 'name' },
-    { kind: 'prime', ask: 'yesno' }, { kind: 'rem' }, { kind: 'allmult' }, { kind: 'allmult', phrase: 'div', ask: 'yesno', who: 'name' }, { kind: 'mul', ask: 'agree' }, { kind: 'zero', who: 'none' }, { kind: 'factor', rows: 1 }, { kind: 'prime', rows: 1 }, { kind: 'mul', rows: 1 }],
+    { kind: 'prime', ask: 'yesno' }, { kind: 'rem' }, { kind: 'allmult' }, { kind: 'allmult', phrase: 'div', ask: 'yesno', who: 'name' }, { kind: 'mul', ask: 'agree' }, { kind: 'zero', who: 'none' }, { kind: 'factor', rows: 1 }, { kind: 'prime', rows: 1 }, { kind: 'mul', rows: 1 },
+    { kind: 'dist' }, { kind: 'dist', res: 1, who: 'tiny' }, { kind: 'adj', who: 'name', ask: 'yesno' }, { kind: 'pp', who: 'name' }, { kind: 'split3', who: 'none' }, { kind: 'combo', who: 'name' }, { kind: 'divby', ask: 'yesno' }],
   multdiv_fairpic: [{}, { ask: 'fairyes', obj: 'shell' }, { ask: 'equal' }, { ask: 'double' }, { ask: 'same' }, { ask: 'parts' }, { ask: 'pickfair', obj: 'cookie' }, { ask: 'pickeq' }],
   multdiv_pkdraw: [{}, { holder: 'teddies', obj: 'cookie' }, { form: 'onplates', obj: 'apple' }, { form: 'counters', obj: 'counter' }, { ask: 'circle', holder: 'teddies' }, { ask: 'left', obj: 'cookie' },
     { form: 'equal', obj: 'counter' }, { form: 'put', obj: 'coin' }, { obj: 'button', holder: 'teddies' }],
