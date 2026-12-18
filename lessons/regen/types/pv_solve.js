@@ -252,8 +252,9 @@ module.exports = {
       const n = more ? objs.length - 1 : objs.length, m = more ? n + 1 : n - 1;
       const txt = p.prompt + ' ' + p.frame;
       const said = /^(?:There (?:are|is) )?(\d+) /.exec(p.prompt) || /than (\d+) is/.exec(p.frame);
-      H.ok(!!said && H.num(said[1]) === n, 'ml_now: the number in the words is the number drawn');
-      H.ok(more ? /\b1 more\b|Add 1 more/.test(txt) && !/less|away/.test(txt) : /taken away|Take 1|1 less/.test(txt) && !/more/.test(txt), 'ml_now: the words say 1 more or 1 less, as drawn');
+      const away = /^1 \w+ (?:swims|drives|flies|runs|hops|rolls|is taken) away\. How many \w+ now\?/.test(p.prompt);   // the picture shows how many
+      H.ok(away || (!!said && H.num(said[1]) === n), 'ml_now: the number in the words is the number drawn');
+      H.ok(more ? /\b1 more\b|Add 1 more/.test(txt) && !/less|away/.test(txt) : /taken away|Take 1|1 less| away\./.test(txt) && !/more/.test(txt), 'ml_now: the words say 1 more or 1 less, as drawn');
       H.ok(p.prompt.indexOf(H.OBJ[kind][n === 1 ? 'one' : 'many']) >= 0 || /^(Add|Take) 1/.test(p.prompt), 'ml_now: the words name the things drawn');
       const mx = Math.max(n, m), out = { answer: [String(m)], score: [mx <= 5 ? 0 : mx <= 9 ? 1 : mx === 10 ? 2 : mx <= 19 ? 3 : mx === 20 ? 4 : mx <= 29 ? 5 : 6] };
       if (p.choices) out.correct = p.choices.items.map((x, i) => (H.num(x) === m ? i : -1)).filter((i) => i >= 0);
@@ -341,7 +342,7 @@ module.exports = {
     pv_times: [{}, { q: 'size' }],
     pv_commas: [{}],
     pv_multtens: [{ form: 'ot' }, { form: 'to' }, { form: 'tt' }, { form: 'td' }, { form: 'hd' }, { form: 'dt' }, { form: 'ot', fill: 1 }, { form: 'ot', short: 1 }, { form: 'tt', short: 1 }],
-    ml_now: [{ dir: 'more' }, { dir: 'less' }, { dir: 'more', form: 'circle' }, { dir: 'less', form: 'circle' }, { dir: 'more', q: 'there', obj: 'cubes', grades: 'K' }, { dir: 'less', q: 'take', obj: 'cube', grades: 'K' }, { dir: 'more', q: 'cnt', grades: 'K' }, { dir: 'less', q: 'cnt', grades: 'K' }, { dir: 'more', obj: 'strawberries' }],
+    ml_now: [{ q: 'away', dir: 'less', obj: 'fish', form: 'circle', grades: 'PK' }, { q: 'away', dir: 'less', obj: 'cars', form: 'circle', grades: 'PK' }, { q: 'away', dir: 'less', obj: 'apples', form: 'circle', grades: 'PK' }, { dir: 'more' }, { dir: 'less' }, { dir: 'more', form: 'circle' }, { dir: 'less', form: 'circle' }, { dir: 'more', q: 'there', obj: 'cubes', grades: 'K' }, { dir: 'less', q: 'take', obj: 'cube', grades: 'K' }, { dir: 'more', q: 'cnt', grades: 'K' }, { dir: 'less', q: 'cnt', grades: 'K' }, { dir: 'more', obj: 'strawberries' }],
     nl_interval: [{}, { q: 'complete' }, { q: 'words', grades: 'G2 G3 G4 G5' }, { q: 'parts', grades: 'G4 G5' }, { ask: 'count' },
       { ask: 'label', q: 'missing', f: 'worth', end: 100, grades: 'G2' }, { ask: 'label', q: 'missing', f: 'worth', end: 100, off: 1, grades: 'G2' }, { ask: 'label', q: 'complete', f: 'worth', end: 100, grades: 'G2' },
       { ask: 'label', q: 'steps', f: 'is', grades: 'G2' }, { ask: 'label', q: 'write', nb: 2, grades: 'G2' }, { ask: 'label', q: 'missing', end: 100, grades: 'G2' }, { ask: 'label', q: 'steps2', f: 'is', nb: 2, grades: 'G2' }, { ask: 'label', q: 'complete', f: 'is', grades: 'G3' }, { ask: 'label', q: 'complete', f: 'is', off: 1, grades: 'G3' },

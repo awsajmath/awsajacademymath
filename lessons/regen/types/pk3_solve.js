@@ -73,6 +73,61 @@ module.exports = {
       };
       const key = nums.map(spot).join(' · ');
       return { answer: [], key, score };
+    },
+
+    pk_circlen(p, H) {
+      const objs = H.lessonObjs(p.picture), m = objs.length, kinds = new Set(objs.map((o) => o.kind));
+      H.ok(m >= 3 && objs.every((o) => o.real) && kinds.size === 1, 'pk_circlen: one kind of checked lesson object');
+      const many = H.OBJ[objs[0].kind].many, mm = /^Circle (\d+) (\w+)\./.exec(p.prompt), n = +mm[1];
+      H.ok(mm[2] === (n === 1 ? H.OBJ[objs[0].kind].one : many) && n < m, 'pk_circlen: the words name the things; fewer to circle than drawn');
+      const keyed = (p.meta.keyPicture.match(/<circle data-key="1"/g) || []).length;
+      H.ok(keyed === n, 'pk_circlen: the key circles the number asked');
+      const score = [n <= 2 ? 0 : n <= 4 ? 1 : n <= 6 ? 2 : 3];
+      if (p.frame === '[] are not circled.') { H.ok(new RegExp('How many ' + many + ' are not circled\\?$').test(p.prompt), 'pk_circlen: the question'); return { answer: [String(m - n)], score }; }
+      H.ok(p.frame === 'The last number I said was ___.', 'pk_circlen: the sentence');
+      const nn = n === 1 ? H.OBJ[objs[0].kind].one : many;
+      return { answer: [], key: n + ' ' + nn + ' circled; the last number said is ' + n, score };
+    },
+
+    pk_wordpair(p, H) {
+      const m = /^([a-z-]+) = \[\], ([a-z-]+) = \[\]\.$/.exec(p.frame);
+      H.ok(!!m && p.prompt === 'Write the numeral for each word.', 'pk_wordpair: 2 words, a box each');
+      const a = H.parseWords(m[1]), b = H.parseWords(m[2]);
+      H.ok(a !== b, 'pk_wordpair: 2 different numbers');
+      const mx = Math.max(a, b);
+      return { answer: [String(a), String(b)], score: [mx <= 5 ? 0 : mx <= 10 ? 1 : 2] };
+    },
+
+    ml_missing(p, H) {
+      const sent = [...p.frame.matchAll(/([\d,]+) (more|less) than \[\] is ([\d,]+)\./g)];
+      let ans, g, dl;
+      if (sent.length) {
+        ans = sent.map((x) => { dl = H.num(x[1]); const v = H.num(x[3]); return x[2] === 'more' ? v - dl : v + dl; });
+        g = H.num(sent[0][3]);
+      } else {
+        const m = /^(\w+) says: “([\d,]+) (more|less) than my number is ([\d,]+)\.” What is \1’s number\?$/.exec(p.prompt);
+        H.ok(!!m && p.frame === m[1] + '’s number is [].', 'pk_missing: the name and the sentence');
+        dl = H.num(m[2]); g = H.num(m[4]); ans = [m[3] === 'more' ? g - dl : g + dl];
+      }
+      H.ok(ans.every((x) => x >= 0), 'ml_missing: whole numbers');
+      const w = /what number is ([\d,]+)\?$/.exec(p.prompt);
+      if (w) H.ok(H.num(w[1]) === g, 'ml_missing: the question names the number');
+      const sz = g <= 5 ? 0 : g <= 10 ? 1 : g <= 20 ? 2 : g <= 99 ? 3 : String(g).length + 2;
+      const cross = ans.some((a, i) => Math.floor(a / (10 * dl)) !== Math.floor(H.num(sent.length ? sent[i][3] : String(g)) / (10 * dl))) ? 1 : 0;
+      return { answer: ans.map(H.fmt), score: [sz, cross] };
+    },
+
+    ml_plus(p, H) {
+      const eqs = [...p.frame.matchAll(/([\d,]+) \+ ([\d,]+) = \[\]/g)];
+      H.ok(eqs.length >= 1 && eqs.length <= 2, 'ml_plus: 1 or 2 sums');
+      const ans = eqs.map((e) => H.num(e[1]) + H.num(e[2]));
+      eqs.forEach((e) => H.ok(/^[1-9]0*$/.test(String(H.num(e[2]))), 'ml_plus: adds a digit times 10, 100 ...'));
+      const t = /^Add ([\d,]+) to ([\d,]+)\. Then add ([\d,]+) to ([\d,]+)\.$/.exec(p.prompt);
+      if (t) H.ok(H.num(t[1]) === H.num(eqs[0][2]) && H.num(t[3]) === H.num(eqs[1][2]) && t[2] === eqs[0][1] && t[4] === eqs[1][1], 'ml_plus: the words match the sums');
+      const f = /^Find ([\d,]+) \+ ([\d,]+)\.$/.exec(p.prompt);
+      if (f) H.ok(f[1] === eqs[0][1] && f[2] === eqs[0][2], 'ml_plus: the words match the sum');
+      const n = H.num(eqs[0][1]), d = H.num(eqs[0][2]), k = String(d).length - 1, cross = Math.floor(n / Math.pow(10, k)) % 10 + d / Math.pow(10, k) >= 10 ? 1 : 0;
+      return { answer: ans.map(H.fmt), score: [String(n).length, cross] };
     }
   },
   PARAMS: {
@@ -84,6 +139,10 @@ module.exports = {
       { ask: 'showwhere', k: 2, frame: 'worth', lv: 'm100', grades: 'G2' }, { ask: 'showwhere', k: 3, frame: 'worth', lv: 'm5', grades: 'G2' },
       { ask: 'where', k: 3, lv: 'e100b', grades: 'G2' }, { ask: 'estwhere', lv: 'e100b', grades: 'G2' }, { ask: 'to', lv: 'm1000', grades: 'G2 G3' }, { ask: 'to', lv: 'm400', grades: 'G2' },
       { ask: 'go', k: 3, lv: 'e1000h', grades: 'G2' }, { ask: 'where', k: 3, lv: 'e1000', grades: 'G2' }, { ask: 'where', k: 3, lv: 'e1000h', grades: 'G2' }, { ask: 'where', lv: 'e1000', grades: 'G2' },
-      { ask: 'to', k: 2, lv: 'e1000', grades: 'G3' }, { ask: 'at', lv: 'e1m', grades: 'G4' }, { ask: 'at', lv: 'e10m', grades: 'G5' }]
+      { ask: 'to', k: 2, lv: 'e1000', grades: 'G3' }, { ask: 'at', lv: 'e1m', grades: 'G4' }, { ask: 'at', lv: 'e10m', grades: 'G5' }],
+    pk_circlen: [{ q: 'last', obj: 'balls' }, { q: 'not', obj: 'apples' }, { q: 'last' }],
+    pk_wordpair: [{}],
+    ml_missing: [{ grades: 'K G1' }, { q: 'say', grades: 'K G1' }, { q: 'say', dir: 'less', grades: 'K G1' }, { dir: 'both', grades: 'K G1' }, { q: 'what', delta: 10, grades: 'G2' }],
+    ml_plus: [{ q: 'find' }, { q: 'find', m: 3, cross: 1 }, { q: 'two' }, { q: 'then', m: 3 }]
   }
 };

@@ -161,4 +161,167 @@
     out.meta.check = 'teacher'; out.meta.answerText = txt; out.meta.checkNote = 'Teacher check: ' + txt + '.';
     return out;
   }
+
+  // ======================================================================== pk_circlen (count out from a bigger group)
+  // params.q: 'last' (Circle 4 balls. | The last number I said was ___.: a drawing, the teacher checks the circled group)
+  // or 'not' (Circle 3 apples. How many apples are not circled? | [] are not circled.); params.obj the lesson's things;
+  // params.d the number to circle. The picture: a row (or 2 rows) of the things, more than the number to circle.
+  var CN_TIERS = [{ dlo: 1, dhi: 2, xlo: 2, xhi: 3 }, { dlo: 3, dhi: 4, xlo: 2, xhi: 5 }, { dlo: 5, dhi: 6, xlo: 2, xhi: 4 }, { dlo: 7, dhi: 9, xlo: 3, xhi: 6 }];
+  var CN_KINDS = ['ball', 'apple', 'car', 'frog', 'duck', 'star', 'fish', 'shell'];
+  function cnPic(m, n, kind, key) {
+    var s = 56, per = m > 8 ? Math.ceil(m / 2) : m, body = '';
+    for (var i = 0; i < m; i++) {
+      var cx = s / 2 + 6 + (i % per) * s, cy = s / 2 + 6 + Math.floor(i / per) * s;
+      body += Regen.drawObj(kind, cx, cy, s * 0.82);
+      if (key && i < n) body += '<circle data-key="1" cx="' + cx + '" cy="' + cy + '" r="' + (s * 0.46) + '" fill="none" stroke="' + KEYC + '" stroke-width="4"/>';
+    }
+    return svgWrap(per * s + 12, Math.ceil(m / per) * s + 12, body, Regen.objNoun(kind, 2));
+  }
+  Regen.register('pk_circlen', {
+    label: 'Count out a number from a group', grades: ['K'], defaults: {},
+    tiers: function () { return CN_TIERS; },
+    defaultTier: function (P, list) {
+      for (var i = 0; i < list.length; i++) if (P.d != null && list[i].dlo <= P.d && P.d <= list[i].dhi) return i;
+      return 1;
+    },
+    pick: function (r, t, P) {
+      for (var tries = 0; tries < 50; tries++) {
+        var n = ri(r, t.dlo, t.dhi), m = n + ri(r, t.xlo, t.xhi);
+        if (P.q === 'not' && m - n === n) continue;   // the answer is not the number in the words
+        var obj = String(P.obj || '').toLowerCase(), kind = CN_KINDS.filter(function (k) { return Regen.objNoun(k, 2) === obj || k === obj; })[0] || pick(r, CN_KINDS);
+        return { n: n, m: m, kind: kind };
+      }
+      throw new Error('pk_circlen');
+    },
+    build: function (v, P) {
+      var n = v.n, m = v.m, many = Regen.objNoun(v.kind, 2), nn = Regen.objNoun(v.kind, n), steps;
+      if (P.q === 'not') {
+        steps = [{ text: 'Count ' + n + ' ' + nn + '. Circle them.', change: n + ' circled', say: 'Stop at ' + n + '.' },
+          { text: 'Count the ' + many + ' not circled.', change: String(m - n), say: (m - n) + ' are not circled.' },
+          { text: 'Check: ' + n + ' and ' + (m - n) + ' make ' + m + '.', change: String(m - n), say: 'There are ' + m + ' in all.' }];
+        return { prompt: 'Circle ' + n + ' ' + nn + '. How many ' + many + ' are not circled?', frame: '[] are not circled.', picture: cnPic(m, n, v.kind, false), ans: [String(m - n)], steps: steps,
+          mistake: m + ' = counted them all, not only the ones not circled.', meta: { keyPicture: cnPic(m, n, v.kind, true), max: m } };
+      }
+      var txt = n + ' ' + nn + ' circled; the last number said is ' + n;
+      steps = [{ text: 'Touch and count: 1, 2, 3 ...', change: 'count', say: 'Say one number for each ' + Regen.objNoun(v.kind, 1) + '.' },
+        { text: 'Stop at ' + n + '. Circle them.', change: n + ' circled', say: 'The last number I said was ' + n + '.' },
+        { text: 'Check the group.', change: txt, say: 'There are ' + n + ' in the circle.' }];
+      return { prompt: 'Circle ' + n + ' ' + nn + '.', frame: 'The last number I said was ___.', picture: cnPic(m, n, v.kind, false), ans: [], steps: steps,
+        mistake: 'Circling all of them: count and stop at ' + n + '.', meta: { keyPicture: cnPic(m, n, v.kind, true), check: 'teacher', answerText: txt, checkNote: 'Teacher check: ' + txt + '.', max: m } };
+    }
+  });
+
+  // ======================================================================== pk_wordpair (a numeral for each word)
+  // Write the numeral for each word. | seven = [], zero = [] (2 words; 0 to 5, 0 to 10, 11 to 20)
+  var WP_TIERS = [{ lo: 0, hi: 5 }, { lo: 0, hi: 10 }, { lo: 11, hi: 20 }];
+  Regen.register('pk_wordpair', {
+    label: 'Write the numeral for each word', grades: ['K'], defaults: {},
+    tiers: function () { return WP_TIERS; },
+    defaultTier: function () { return 1; },
+    pick: function (r, t) {
+      var a = ri(r, t.lo, t.hi), b;
+      do { b = ri(r, t.lo, t.hi); } while (b === a);
+      if (t.lo === 0 && t.hi === 10 && a <= 5 && b <= 5) b = ri(r, 6, 10);   // one of 6 to 10 on the middle tier
+      return { a: a, b: b };
+    },
+    build: function (v) {
+      var wa = K.words(v.a), wb = K.words(v.b);
+      return { prompt: 'Write the numeral for each word.', frame: wa + ' = [], ' + wb + ' = [].', picture: '', ans: [String(v.a), String(v.b)], join: ', ',
+        steps: [{ text: 'Read the first word: ' + wa + '.', change: wa + ' = ' + v.a, say: wa + ' is ' + v.a + '.' }, { text: 'Read the next word: ' + wb + '.', change: v.a + ', ' + v.b, say: wb + ' is ' + v.b + '.' }],
+        mistake: 'Mixing up words that look alike (six and seven, four and five).', meta: { max: Math.max(v.a, v.b) } };
+    }
+  });
+
+  // ======================================================================== ml_missing (1 more than [] is 5)
+  // params.delta 1, 10 or 100; params.dir more | less | both (2 sentences: 1 more than [] is 24. 1 less than [] is 27.);
+  // params.q: the lesson's words: 'box' (params.lead: Use the track. Write the missing number in the box. ...), 'what'
+  // (10 more than what number is 297? | 10 more than [] is 297.), 'say' (Noor says: "1 more than my number is 14." What is
+  // Noor's number? | Noor's number is []). params.d: the number given.
+  var MM_TIERS = { 1: [{ lo: 2, hi: 5 }, { lo: 6, hi: 10 }, { lo: 11, hi: 19 }, { lo: 21, hi: 99 }, { lo: 101, hi: 999 }],
+    10: [{ lo: 20, hi: 99 }, { lo: 110, hi: 999, cross: 0 }, { lo: 110, hi: 999, cross: 1 }, { lo: 1010, hi: 9999, cross: 1 }],
+    100: [{ lo: 200, hi: 999 }, { lo: 1100, hi: 9999, cross: 0 }, { lo: 1100, hi: 9999, cross: 1 }] };
+  var MM_MAX = { K: 100, G1: 120, G2: 1000, G3: 1000, G4: 1000000, G5: 10000000 };
+  Regen.register('ml_missing', {
+    label: 'The missing number: 1 more than [] is 5', grades: ['K', 'G1', 'G2'], defaults: {},
+    tiers: function (P) { var mx = MM_MAX[P.grade] || 1000; return (MM_TIERS[P.delta || 1] || MM_TIERS[1]).filter(function (t) { return t.lo <= mx; }); },
+    defaultTier: function (P, list) {
+      for (var i = 0; i < list.length; i++) if (P.d != null && list[i].lo <= P.d && P.d <= list[i].hi) return i;
+      return 1;
+    },
+    pick: function (r, t, P) {
+      var dl = P.delta || 1, mx = MM_MAX[P.grade] || 1000;
+      for (var tries = 0; tries < 200; tries++) {
+        var g = ri(r, t.lo, Math.min(t.hi, mx)), g2 = ri(r, t.lo, Math.min(t.hi, mx));
+        var crosses = function (x, more) { var s = more ? x - dl : x + dl; return Math.floor(s / (10 * dl)) !== Math.floor(x / (10 * dl)); };
+        if (t.cross != null && crosses(g, P.dir !== 'less') !== !!t.cross) continue;
+        if (P.dir === 'both' && (g2 === g || g2 + dl > mx)) continue;
+        if (P.dir === 'less' && g + dl > mx) continue;
+        if (P.dir !== 'less' && g - dl < 0) continue;
+        return { g: g, g2: g2 };
+      }
+      throw new Error('ml_missing');
+    },
+    build: function (v, P) {
+      var dl = P.delta || 1, dir = P.dir || 'more', q = P.q || 'box', d = fmt(dl);
+      var start = function (g, more) { return more ? g - dl : g + dl; };
+      if (dir === 'both') {
+        var a1 = start(v.g, true), a2 = start(v.g2, false);
+        return { prompt: 'Fill in the missing numbers.', frame: d + ' more than [] is ' + fmt(v.g) + '. ' + d + ' less than [] is ' + fmt(v.g2) + '.', picture: '', ans: [fmt(a1), fmt(a2)], join: ', ',
+          steps: [{ text: d + ' more than what is ' + fmt(v.g) + '? Count back ' + d + '.', change: fmt(a1), say: d + ' more than ' + fmt(a1) + ' is ' + fmt(v.g) + '.' },
+            { text: d + ' less than what is ' + fmt(v.g2) + '? Count on ' + d + '.', change: fmt(a1) + ', ' + fmt(a2), say: d + ' less than ' + fmt(a2) + ' is ' + fmt(v.g2) + '.' }],
+          mistake: fmt(v.g + dl) + ' = counted on, not back.', meta: { g: v.g, max: Math.max(v.g, a2) } };
+      }
+      var more = dir !== 'less', a = start(v.g, more), word = more ? 'more' : 'less', prompt, frame;
+      if (q === 'say') {
+        var nm = K.storyName(K.mulberry(v.g * 31 + 7));
+        prompt = nm + ' says: “' + d + ' ' + word + ' than my number is ' + fmt(v.g) + '.” What is ' + nm + '\u2019s number?'; frame = nm + '\u2019s number is [].';
+      } else if (q === 'what') { prompt = d + ' ' + word + ' than what number is ' + fmt(v.g) + '?'; frame = d + ' ' + word + ' than [] is ' + fmt(v.g) + '.'; }
+      else { prompt = 'Write the missing number.'; frame = d + ' ' + word + ' than [] is ' + fmt(v.g) + '.'; }
+      var steps = [{ text: 'The missing number is ' + d + ' ' + (more ? 'less' : 'more') + ' than ' + fmt(v.g) + '.', change: more ? 'count back ' + d : 'count on ' + d, say: 'Go the other way.' },
+        { text: (more ? 'Count back ' : 'Count on ') + d + ' from ' + fmt(v.g) + '.', change: fmt(a), say: d + ' ' + word + ' than ' + fmt(a) + ' is ' + fmt(v.g) + '.' }];
+      return { prompt: prompt, frame: frame, picture: '', ans: [fmt(a)], steps: steps, mistake: fmt(more ? v.g + dl : v.g - dl) + ' = went the wrong way.', meta: { g: v.g, max: Math.max(v.g, a) } };
+    }
+  });
+
+  // ======================================================================== ml_plus (add or take away 10, 100, 1,000 ...)
+  // Find 2,950 + 100. | 2,950 + 100 = [] (params.q 'find'), Complete. | 4,382 + 1,000 = [] 4,382 + 10 = [] ('two'), Add 30 to
+  // 36,847. Then add 300 to 36,847. ('then'). params.m: 1 (100, 1,000 ...) or 3 (300, 30 ...: a digit times a power of 10).
+  // Tiers by the number of digits; the harder half of a tier changes the next place too (9 hundreds + 1 hundred).
+  var PL_TIERS = [{ D: 3, cross: 0 }, { D: 3, cross: 1 }, { D: 4, cross: 0 }, { D: 4, cross: 1 }, { D: 5, cross: 0 }, { D: 5, cross: 1 }, { D: 6, cross: 1 }];
+  Regen.register('ml_plus', {
+    label: 'Add 10, 100 or 1,000', grades: ['G4'], defaults: {},
+    tiers: function () { return PL_TIERS; },
+    defaultTier: function (P, list) {
+      var D = P.d != null ? String(P.d).length : 4;
+      for (var i = 0; i < list.length; i++) if (list[i].D === D && list[i].cross === (P.cross ? 1 : 0)) return i;
+      return 2;
+    },
+    pick: function (r, t, P) {
+      for (var tries = 0; tries < 300; tries++) {
+        var n = ri(r, Math.pow(10, t.D - 1), Math.pow(10, t.D) - 1), ks = [];
+        for (var k = 1; k <= t.D - 1; k++) ks.push(k);
+        k = pick(r, ks);
+        var mult = P.m === 3 ? ri(r, 2, 4) : 1, dlt = mult * Math.pow(10, k), m = n + dlt;
+        var cr = K.digitAt(n, k) + mult >= 10;
+        if (cr !== !!t.cross || String(m).length !== t.D) continue;
+        var k2 = pick(r, ks.filter(function (x) { return x !== k; }).concat(t.D > 2 ? [] : [k]));
+        var dlt2 = (P.m === 3 ? ri(r, 2, 4) : 1) * Math.pow(10, k2);
+        if (P.q !== 'find' && (dlt2 === dlt || String(n + dlt2).length !== t.D)) continue;
+        return { n: n, d: dlt, d2: dlt2 };
+      }
+      throw new Error('ml_plus');
+    },
+    build: function (v, P) {
+      var n = v.n, q = P.q || 'find', s1 = fmt(n) + ' + ' + fmt(v.d), a1 = fmt(n + v.d), a2 = fmt(n + v.d2), prompt, frame, ans;
+      if (q === 'two') { prompt = 'Complete.'; frame = s1 + ' = [] ' + fmt(n) + ' + ' + fmt(v.d2) + ' = []'; ans = [a1, a2]; }
+      else if (q === 'then') { prompt = 'Add ' + fmt(v.d) + ' to ' + fmt(n) + '. Then add ' + fmt(v.d2) + ' to ' + fmt(n) + '.'; frame = s1 + ' = [] ' + fmt(n) + ' + ' + fmt(v.d2) + ' = []'; ans = [a1, a2]; }
+      else { prompt = 'Find ' + s1 + '.'; frame = s1 + ' = []'; ans = [a1]; }
+      var place = function (dl) { return PLACE_W[String(dl).length - 1]; };
+      var steps = [{ text: 'Find the ' + place(v.d) + ' digit.', change: place(v.d) + ': ' + K.digitAt(n, String(v.d).length - 1), say: 'Adding ' + fmt(v.d) + ' changes the ' + place(v.d) + '.' },
+        { text: s1 + ' = ' + a1 + '.', change: a1, say: 'The other digits stay the same, unless the ' + place(v.d) + ' make 10.' }];
+      if (ans.length > 1) steps.push({ text: fmt(n) + ' + ' + fmt(v.d2) + ' = ' + a2 + '.', change: a1 + ', ' + a2, say: 'Now the ' + place(v.d2) + ' change.' });
+      return { prompt: prompt, frame: frame, picture: '', ans: ans, join: ', ', steps: steps, mistake: fmt(n + v.d / 10) + ' = added to the wrong place.', meta: { n: n, max: n + Math.max(v.d, v.d2) } };
+    }
+  });
+  var PLACE_W = ['ones', 'tens', 'hundreds', 'thousands', 'ten thousands', 'hundred thousands', 'millions'];
 })(typeof window !== 'undefined' ? window : this);

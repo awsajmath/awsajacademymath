@@ -586,6 +586,159 @@
     "q": "noe2"
    },
    "nparam": "d"
+  },
+  {
+   "type": "ml_now",
+   "match": "^1 (fish|car|apple|duck|bird|frog|ball) (?:swims|drives|flies|hops|rolls) away\\. How many \\w+ now\\? Circle the number\\. \\|$",
+   "grades": "PK",
+   "number": "\\| (\\d+)$",
+   "params": {
+    "q": "away",
+    "dir": "less",
+    "form": "circle",
+    "obj": [
+     "^1 (\\w+) ",
+     1,
+     "str"
+    ]
+   }
+  },
+  {
+   "type": "ml_now",
+   "match": "^1 (fish|car|apple|duck|bird|frog|ball) is taken away\\. How many \\w+ now\\? Circle the number\\. \\|$",
+   "grades": "PK",
+   "number": "\\| (\\d+)$",
+   "params": {
+    "q": "away",
+    "dir": "less",
+    "form": "circle",
+    "obj": [
+     "^1 (\\w+) ",
+     1,
+     "str"
+    ]
+   }
+  },
+  {
+   "type": "pk_circlen",
+   "match": "^Circle (\\d+) (cars|balls|apples|frogs)\\. \\| The last number I said was \\.$",
+   "grades": "K",
+   "number": "^Circle (\\d+)",
+   "nparam": "d",
+   "params": {
+    "q": "last",
+    "obj": [
+     "^Circle \\d+ (\\w+)",
+     1,
+     "str"
+    ]
+   }
+  },
+  {
+   "type": "pk_circlen",
+   "match": "^Circle (\\d+) (cars|balls|apples|frogs)\\. How many \\2 are not circled\\? \\| are not circled\\.$",
+   "grades": "K",
+   "number": "^Circle (\\d+)",
+   "nparam": "d",
+   "params": {
+    "q": "not",
+    "obj": [
+     "^Circle \\d+ (\\w+)",
+     1,
+     "str"
+    ]
+   }
+  },
+  {
+   "type": "pk_wordpair",
+   "match": "^Write the numeral for each word\\. \\| [a-z]+ [a-z]+$",
+   "grades": "K",
+   "nparam": "x",
+   "params": {}
+  },
+  {
+   "type": "ml_missing",
+   "match": "^(?:Use the track\\. Write the missing number in the box|Write the missing number)\\. \\| 1 more than is (\\d+)\\.$",
+   "grades": "K",
+   "number": "than is (\\d+)",
+   "nparam": "d",
+   "params": {
+    "dir": "more"
+   }
+  },
+  {
+   "type": "ml_missing",
+   "match": "^(\\w+) says: “1 (more|less) than my number is (\\d+)\\.” What is \\1['’]s number\\? \\| \\1['’]s number is \\.$",
+   "grades": "K",
+   "number": "my number is (\\d+)",
+   "nparam": "d",
+   "params": {
+    "q": "say",
+    "dir": [
+     "^\\w+ says: “1 (more|less)",
+     1,
+     "str"
+    ]
+   }
+  },
+  {
+   "type": "ml_missing",
+   "match": "^Fill in the missing numbers\\. \\| 1 more than is (\\d+)\\. 1 less than is (\\d+)\\.$",
+   "grades": "K",
+   "number": "more than is (\\d+)",
+   "nparam": "d",
+   "params": {
+    "dir": "both"
+   }
+  },
+  {
+   "type": "ml_missing",
+   "match": "^10 more than what number is (\\d+)\\? \\| 10 more than is \\d+$",
+   "grades": "G2",
+   "number": "number is (\\d+)",
+   "nparam": "d",
+   "params": {
+    "q": "what",
+    "delta": 10
+   }
+  },
+  {
+   "type": "ml_plus",
+   "match": "^Find ([\\d,]+) \\+ (?:100|300)\\. \\| [\\d,]+ \\+ [\\d,]+ =$",
+   "grades": "G4",
+   "number": "^Find ([\\d,]+)",
+   "nparam": "d",
+   "params": {
+    "q": "find",
+    "cross": 1,
+    "m": [
+     "\\+ (3)00\\.",
+     1,
+     "int"
+    ]
+   },
+   "note": "2,950 + 100, 6,904 + 100, 28,950 + 300: each changes the next place too (cross)"
+  },
+  {
+   "type": "ml_plus",
+   "match": "^Complete\\. \\| ([\\d,]+) \\+ ([\\d,]+) = \\1 \\+ ([\\d,]+) =$",
+   "grades": "G4",
+   "number": "\\| ([\\d,]+) \\+",
+   "nparam": "d",
+   "params": {
+    "q": "two"
+   }
+  },
+  {
+   "type": "ml_plus",
+   "match": "^Add (\\d+) to ([\\d,]+)\\. Then add (\\d+) to \\2\\. \\|",
+   "grades": "G4",
+   "number": "to ([\\d,]+)\\. Then",
+   "nparam": "d",
+   "params": {
+    "q": "then",
+    "m": 3
+   }
   }
  ]
 }

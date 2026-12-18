@@ -929,6 +929,10 @@
       if (q === 'there') { prompt = (n === 1 ? 'There is 1 ' : 'There are ' + n + ' ') + many + '. ' + (more ? 'Add 1 more ' + one + '.' : 'Take 1 ' + one + ' away.') + ' How many now?'; frame = '1 ' + word + ' than ' + n + ' is [].'; }
       else if (q === 'take') { prompt = more ? 'Add 1 more ' + one + '. How many now?' : 'Take 1 ' + one + ' away. How many now?'; frame = '1 ' + word + ' than ' + n + ' is [].'; }
       else if (q === 'cnt') { prompt = n + ' ' + many + '. ' + (more ? 'Add 1 more.' : 'Take 1 away.') + ' How many now?'; frame = '1 ' + word + ': []'; }
+      else if (q === 'away' && !more) {   // round 4: 1 fish swims away. How many fish now?
+        var verb = { fish: 'swims away', car: 'drives away', bird: 'flies away', duck: 'flies away', chick: 'runs away', frog: 'hops away', ball: 'rolls away' }[kind] || 'is taken away';
+        prompt = '1 ' + one + ' ' + verb + '. How many ' + Regen.objNoun(kind, 2) + ' now?';
+      }
       else prompt = n + ' ' + many + '. ' + (more ? '1 more.' : '1 is taken away.') + ' How many now?';
       var steps = [{ text: 'Count the ' + many + ': ' + n + '.', change: String(n), say: 'Touch and count. There are ' + n + '.' },
         more ? { text: '1 more: count on 1.', change: n + ', ' + m, say: n + ', then ' + m + '.' } : { text: '1 is taken away: count back 1.', change: n + ', ' + m, say: n + ', then back to ' + m + '.' },
