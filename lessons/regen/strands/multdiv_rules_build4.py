@@ -45,17 +45,38 @@ RULES = [
   "pattern": r"^(?:Circle (?:all )?the (?:multiples of (?:[2-9]|1[012])|factors of \d+|prime numbers(?: up to 20)?|numbers divisible by (?:[2-6]|9|10)|even numbers)(?:: [\d, ]+)?\.(?: \| (?:\[PIC\] and|(?:[a-d]\) )?\d+(?: (?:[a-d]\) )?\d+){3,}))?(?: \|)?$)"},
 ]
 
+# ---- number lines with boxes (multdiv_lines): a frame of only numbers, ×, ÷, +, −, = with at least one box,
+# after an instruction (never a story: word problems are tagged by the word-problem rules)
+LN_NUM = r"[\d,.]+"
+LN_EQ = r"\d+ [×÷] \d+ = \d+"
+LN_LEADS = (r"(?:Complete\.(?: What do you notice\?| Then explain (?:how|why) [a-z0-9 ]+\.)?|Complete the division\.|Complete the fact family for \d+\.|Write the fact family\."
+            r"|Work out\.|Work out \d+ × \d+(?: from \d+ × 10| in your head)?\.(?: Partition \d+ into \d+ and \d+\.| Use factors or double and halve\.)?"
+            r"|(?:Find|Write|Fill in) the missing numbers?\.|Use " + LN_EQ + r"(?: to work these out)?\.(?: Make it 10 times bigger\.| Add 1 row of \d+\.| Find \d+ × \d+\.)?|" + LN_EQ + r"\. Use it\."
+            r"|Use a factor pair of \d+\. Complete\.|Use the array\. Complete\.|Split \d+ into \d+ × \d+\. Complete\.|Write the multiplications for the arrays\."
+            r"|Find [\d,.]+ [×÷] [\d,.]+\.(?: Split \d+ into \d+ (?:× \d+|\+ \d+|and \d+)\.| Then divide\.| Multiply by \d+, then by [\d,]+\.| Divide by \d+, then by \d+\.| Look at the groups of \d+\.| Which columns? (?:is|are) empty\?)?"
+            r"|Find \d+ × 1 × \d+\. The 1 does not change the number\.|Use the tracks\. Find the facts for \d+\.|Use the \d+s to find the \d+s\. \d+ is double \d+\."
+            r"|Use the Gattegno chart\. What is [\d,.]+ ÷ [\d,]+\? What is [\d,.]+ ÷ [\d,]+\?|Draw counters to show half of \d+\.|Draw an array for \d+ × \d+\."
+            r"|Share \d+ into \d+ rows\. Draw the counters\.|Draw the counters after × 10\. Complete\.|Double it twice to find \d+ × \d+\.|Double, then double again\."
+            r"|\d+ ÷ \d+\. Choose how to split \d+\.|Choose the best method: \d+ × \d+ × \d+|Explain how \d+ × \d+ helps you find \d+ × \d+\."
+            r"|Tiny says: “\d+ × \d+ = \d+\.” Explain why Tiny is wrong\. Use \d+ × \d+\.)")
+LINES_RULES = [
+ {"type": "multdiv_lines", "grades": "G1 G2 G3 G4 G5", "note": "round 4b: number lines with boxes (chains, fact families, known facts, × and ÷ by 10, 100, 1,000); last, after every other rule",
+  "pattern": r"^(?:" + LN_LEADS + r" )?\| (?!(?:[\d,]+ [×÷] 1|1 × [\d,]+) =$)(?=[^|]*[×÷])(?=[^|]*(?:[×÷+−=] [×÷+−=]|=$)|[×÷=])(?:" + LN_NUM + r"|[×÷+−=])(?: (?:" + LN_NUM + r"|[×÷+−=]))*$"},
+]
+
 
 def main():
     p = Path(__file__).with_name("multdiv_rules.json")
     d = json.loads(p.read_text())
     d["rules"] = [r for r in d["rules"] if "round 4" not in r.get("note", "")]
-    d["rules"] = RULES + d["rules"]
     old = d["not_yet"]
     if old.startswith("(?#round4)"):
         old = old[old.index("(?#end4)") + len("(?#end4)"):]
-    d["not_yet"] = "(?#round4)^(?!(?:" + "|".join("(?:" + r["pattern"] + ")" for r in RULES) + "))(?#end4)" + old
-    for r in RULES:
+    # the lines rule takes only problems the older rules leave not yet (it goes before them, as a lookahead on the old not-yet)
+    lines = [dict(r, pattern="(?=.*?(?:" + old + "))" + r["pattern"]) for r in LINES_RULES]
+    d["rules"] = RULES + lines + d["rules"]
+    d["not_yet"] = "(?#round4)^(?!(?:" + "|".join("(?:" + r["pattern"] + ")" for r in RULES + LINES_RULES) + "))(?#end4)" + old
+    for r in RULES + LINES_RULES:
         re.compile(r["pattern"])
     re.compile(d["not_yet"])
     p.write_text(json.dumps(d, ensure_ascii=False, indent=1) + "\n")

@@ -463,3 +463,286 @@ def _circleall(text):
 
 ROUND4 = {"multdiv_claim": _claim, "multdiv_fairpic": _fairpic, "multdiv_pkdraw": _pkdraw, "multdiv_pkgroup": _pkgroup, "multdiv_oddeven": _oddeven, "multdiv_circleall": _circleall}
 ROUND3.update(ROUND4)
+
+
+# ---- round 4b: multdiv_lines (a frame of number lines with boxes; the lesson's numbers become a template) ----
+from fractions import Fraction as _F
+
+_NUM5 = r"\d{1,3}(?:,\d{3})+(?:\.\d+)?|\d+(?:\.\d+)?"
+_TOK5 = re.compile(r"\s*(" + _NUM5 + r"|[×÷+−=])")
+
+
+def _tok5(s):
+    out, i, s = [], 0, s.strip()
+    while i < len(s):
+        m = _TOK5.match(s, i)
+        if not m:
+            return None
+        g = m.group(1)
+        out.append(_F(g.replace(",", "")) if g[0].isdigit() else g)
+        i = m.end()
+        while i < len(s) and s[i] == " ":
+            i += 1
+    return out
+
+
+def _parses5(toks):
+    """Every way to read the flat frame as lines of segments; a box ("B") goes where a number is missing."""
+    res = []
+
+    def go(i, lines, segs, seg, expect):
+        if len(res) > 64:
+            return
+        if expect == "E":
+            if i < len(toks) and not isinstance(toks[i], str):
+                go(i + 1, lines, segs, seg + [toks[i]], "O")
+            else:
+                go(i, lines, segs, seg + ["B"], "O")
+            if seg == [] and segs and i < len(toks) and toks[i] != "=":  # "= 1 × 8" or "= × 3": a box here, then a new line
+                go(i, lines + [segs + [["B"]]], [], [], "E")
+            return
+        if i == len(toks):
+            res.append(lines + [segs + [seg]])
+            return
+        t = toks[i]
+        if not isinstance(t, str):
+            go(i, lines + [segs + [seg]], [], [], "E")
+        elif t == "=":
+            go(i + 1, lines, segs + [seg], [], "E")
+        else:
+            go(i + 1, lines, segs, seg + [t], "E")
+            if segs:  # "= 0.332 ÷ 10": the line may end at the number and the next one start with a box
+                go(i, lines + [segs + [seg]], [], [], "E")
+
+    go(0, [], [], [], "E")
+    return res
+
+
+def _ev5(seg):
+    """Value of a segment with no box (× ÷ before + −)."""
+    terms, ops, cur, op = [], [], seg[0], None
+    for j in range(1, len(seg), 2):
+        o, x = seg[j], seg[j + 1]
+        if o in "×÷":
+            if o == "÷" and x == 0:
+                return None
+            cur = cur * x if o == "×" else cur / x
+        else:
+            terms.append(cur)
+            ops.append(o)
+            cur = x
+    terms.append(cur)
+    v = terms[0]
+    for o, x in zip(ops, terms[1:]):
+        v = v + x if o == "+" else v - x
+    return v
+
+
+def _solve5(seg, V):
+    """The box value that makes the segment equal V (one box)."""
+    lo, hi = _F(0), _F(1)
+    a = _ev5([x if x != "B" else lo for x in seg]) if True else None
+    try:
+        a = _ev5([x if x != "B" else _F(0) for x in seg])
+        b = _ev5([x if x != "B" else _F(1) for x in seg])
+        c = _ev5([x if x != "B" else _F(2) for x in seg])
+    except ZeroDivisionError:
+        a = None
+    if a is not None and b is not None and c is not None and b - a == c - b and b != a:
+        return (V - a) / (b - a)  # linear in the box
+    # the box divides: seg = k / box (a ÷ box, possibly × or ÷ after)
+    try:
+        k = _ev5([x if x != "B" else _F(1) for x in seg])
+        k2 = _ev5([x if x != "B" else _F(2) for x in seg])
+    except ZeroDivisionError:
+        return None
+    if k is not None and k2 is not None and k2 * 2 == k and V != 0:
+        return k / V
+    return None
+
+
+def _term5(x):
+    return x.denominator & (x.denominator - 1) == 0 or all(p in (2, 5) for p in _pf5(x.denominator))
+
+
+def _pf5(n):
+    out, d = [], 2
+    while d * d <= n:
+        while n % d == 0:
+            out.append(d)
+            n //= d
+        d += 1
+    if n > 1:
+        out.append(n)
+    return out
+
+
+def _check5(lines):
+    """Solve a parse; None if it does not work. Returns (values of the boxes, line kinds)."""
+    vals, boxes, kinds = [], [], []
+    for segs in lines:
+        nb = sum(s.count("B") for s in segs)
+        if len(segs) < 2:
+            return None
+        if len(segs) == 2 and segs[0] in (["B", "+", "B"], ["B", "−", "B"]) and segs[1] == ["B"] and len(vals) >= 2:
+            r = vals[-2] + vals[-1] if segs[0][1] == "+" else vals[-2] - vals[-1]
+            if r < 0:
+                return None
+            boxes += [vals[-2], vals[-1], r]
+            vals.append(r)
+            kinds.append("sum")
+            continue
+        segs = [list(s) for s in segs]
+        kind = "line"
+        full = [s for s in segs if "B" not in s]
+        if not full and segs[0][0] == "B" and vals:
+            segs[0][0] = vals[-1]
+            boxes.append(vals[-1])
+            kind = "carry"
+            full = [s for s in segs if "B" not in s]
+        if not full or any(s.count("B") > 1 for s in segs):
+            return None
+        V = _ev5(full[0])
+        if V is None or V < 0 or any(_ev5(s) != V for s in full):
+            return None
+        for s in segs:
+            if "B" in s:
+                x = _solve5(s, V)
+                if x is None or x < 0 or not _term5(x):
+                    return None
+                boxes.append(x)
+        vals.append(V)
+        kinds.append(kind)
+    return boxes, kinds
+
+
+def _key5(lines, r):
+    """How likely a reading is the lesson's own. A line with 3 or more full sides is 3 lines run together (320 ÷ 10 = 3,200 ÷ 100 ...);
+    "2 × 5 = × 2 =" is a box that carries the line above (unless the box is the line above's answer: "9 × 5 = − 5" after 10 × 5 = 50);
+    a later line starting with a box is rare; then fewer lines, then fewer boxes."""
+    boxes, kinds = r
+    vals, pen, runs = [], 0, 0
+    for i, segs in enumerate(lines):
+        full = [s for s in segs if "B" not in s]
+        p10 = [f for f in full if len(f) == 3 and f[1] in "×÷" and f[2] in (10, 100, 1000)]
+        runs += len(full) >= 3 or (len(full) >= 2 and len(p10) == len(full))
+        if kinds[i] == "carry":
+            pen += 2
+        elif i and segs[0][0] == "B":
+            pen += 1
+        if kinds[i] == "line" and len(segs) > 2 and segs[1][0] == "B" and len(segs[1]) > 1:
+            V = _ev5(full[0]) if full else None
+            box = _solve5(segs[1], V) if V is not None else None
+            if box is None or box not in vals:
+                pen += 3
+        full = [s for s in segs if "B" not in s]
+        if kinds[i] == "line" and full:
+            vals.append(_ev5(full[0]))
+        elif kinds[i] == "sum":
+            vals.append(boxes[-1] if False else None)
+    return (-runs, -pen, -len(lines), -len(boxes))
+
+
+def _parse5(frame):
+    toks = _tok5(frame)
+    if not toks or not any(t in ("×", "÷") for t in toks if isinstance(t, str)):
+        return None
+    best = None
+    for lines in _parses5(toks):
+        r = _check5(lines)
+        if r is None or not r[0]:
+            continue
+        key = _key5(lines, r)
+        if best is None or key > best[0]:
+            best = (key, lines, r)
+    return best and (best[1], best[2])
+
+
+def _dstr5(x):
+    if x.denominator == 1:
+        return str(x.numerator)
+    s = "%.6f" % float(x)
+    return s.rstrip("0").rstrip(".")
+
+
+def _lvl5(x):
+    """(level, e): the number is m × 10^e, m not ending in 0; level sizes m."""
+    s = _dstr5(x)
+    e = -len(s.split(".")[1]) if "." in s else 0
+    m = int(s.replace(".", ""))
+    while m and m % 10 == 0:
+        m //= 10
+        e += 1
+    if m <= 1:
+        return None, e
+    lv = 0 if m <= 5 else 1 if m <= 9 else 2 if m <= 12 else 3 if m <= 99 else 4 if m <= 999 else 5 if m <= 9999 else 6
+    return lv, e
+
+
+LINES_LEADS = re.compile(r"^(?:Complete\.|Work out\.|Find the missing numbers?\.|Write the missing numbers?\.|Multiply\.|Divide\.|Complete the division\.|"
+                         r"Complete the multiplication\.|Use the array\. Complete\.|Use factors\. Complete\.|Write the multiplications for the arrays\.)?")
+
+
+def _lines(text):
+    head, frame = (text.split("|", 1) + [""])[:2]
+    head = head.strip()
+    got = _parse5(frame)
+    if not got:
+        return {}
+    lines, (boxes, kinds) = got
+    nums = [t for segs in lines for s in segs for t in s if not isinstance(t, str)]
+    hn = [_F(x.replace(",", "")) for x in re.findall(_NUM5, head)]
+    two = bool(re.search(r"\b(?:[Dd]ouble|[Hh]alve|[Hh]alf|twice)\b", head))
+    plus = any(t in ("+", "−") for segs in lines for s in segs for t in s) or bool(re.search(r"[+−]|[Pp]artition| and \d", head))
+
+    def const(x):
+        if x in (0, 1) or (two and x == 2):
+            return True
+        lv, e = _lvl5(x)
+        return lv is None
+    vs = sorted({x for x in nums + hn if not const(x)})
+    if len(vs) > 7:
+        return {}
+    name = {x: "abcdefg"[i] for i, x in enumerate(vs)}
+
+    def nm(x):
+        return name.get(x) or _dstr5(x)
+    tpl = " / ".join(" = ".join(" ".join(nm(t) if not isinstance(t, str) else t for t in s) for s in segs) for segs in lines)
+    lead = re.sub(_NUM5, lambda m: "{" + name[_F(m.group(0).replace(",", ""))] + "}" if _F(m.group(0).replace(",", "")) in name else m.group(0), head)
+    cls = []
+    for x in vs:
+        lv, e = _lvl5(x)
+        cls.append("%s:%d:%d" % (name[x], lv, e))
+    allv = vs + sorted({x for x in nums + hn if const(x) and x not in (0, 1)} | {_F(1), _F(10), _F(100), _F(1000)} | ({_F(2)} if two else set()))
+    cons = []
+    for x in vs:  # 6 is 2 × 3, 9 is 3 × 3 (the 3, 6 and 9 tables; 36 × 5 = 18 × 10)
+        for k in (2, 3):
+            if x >= 3 and x * k in name and _F(k) not in name:
+                cons.append("%d*%s=%s" % (k, name[x], name[x * k]))
+    for i, x in enumerate(allv):
+        for y in allv[i:]:
+            for op in ("*", "+"):
+                if op == "+" and not plus and not (x in name and y in name and max(_lvl5(x)[1], _lvl5(y)[1]) >= 1 and min(x, y) * 10 <= max(x, y)):
+                    continue
+                z = x * y if op == "*" else x + y
+                if op == "*" and x == y and x in (2, 3) and z in name and x in name:  # 3 × 3 = 9 on the 3, 6, 9 tracks: 9 is 3 times the 3
+                    cons.append("%d*%s=%s" % (x, name[x], name[z]))
+                    continue
+                if z in name and z != x and z != y and not (op == "*" and (x == 1 or y == 1 or (x == y and x < 3))):
+                    cons.append("%s%s%s=%s" % (nm(x), op, nm(y), name[z]))
+    made = {c.split("=")[1] for c in cons}
+    for i, x in enumerate(vs):  # 13 × 3 and 11 × 3 from 12 × 3: one more, one less
+        for z in vs[i + 1:]:
+            if x >= 10 and z - x in (1, 2, 3) and name[z] not in made:
+                cons.append("%s+%d=%s" % (name[x], z - x, name[z]))
+                made.add(name[z])
+    for x in vs:  # 9 × 5 next to 10 × 5: one less than 10
+        for p in (10, 100, 1000):
+            if 0 < p - x <= 2 and name[x] not in made and _F(p) in set(nums + hn):
+                cons.append("%d-%d=%s" % (p, p - x, name[x]))
+                made.add(name[x])
+    blk = ",".join(("i" if b.denominator == 1 else "d") + str(-1 if b == 0 or _lvl5(b)[0] is None else _lvl5(b)[0]) for b in boxes)
+    return {"tpl": tpl, "cls": ",".join(cls), "cons": ";".join(cons), "lead": lead, "blk": blk, "c": 0}
+
+
+ROUND3["multdiv_lines"] = _lines

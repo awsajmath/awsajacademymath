@@ -2265,6 +2265,194 @@
       };
     }
   };
+  // ------------------------------------------------------------------------ multdiv_lines (round 4b)
+  // A frame of number lines with boxes. The lesson's frame is a template (P.tpl): letters are the lesson's numbers,
+  // B is a box, " / " splits lines. P.cls gives each letter's size (level:e, the number is m x 10^e), P.cons the
+  // lesson's own links between numbers (a*b=c, c*10=d, c+e=f), P.blk whether each box is whole (i) or a decimal (d).
+  // A line with no full side that starts with a box carries the line above; "B + B = B" adds the two lines above.
+  function gcd5(a, b) { a = Math.abs(a); b = Math.abs(b); while (b) { var t = a % b; a = b; b = t; } return a || 1; }
+  function Q5(n, d) { d = d == null ? 1 : d; if (d < 0) { n = -n; d = -d; } var g = gcd5(n, d); return { n: n / g, d: d / g }; }
+  function qadd5(a, b) { return Q5(a.n * b.d + b.n * a.d, a.d * b.d); }
+  function qsub5(a, b) { return Q5(a.n * b.d - b.n * a.d, a.d * b.d); }
+  function qmul5(a, b) { return Q5(a.n * b.n, a.d * b.d); }
+  function qdiv5(a, b) { return b.n === 0 ? null : Q5(a.n * b.d, a.d * b.n); }
+  function qeq5(a, b) { return !!a && !!b && a.n === b.n && a.d === b.d; }
+  function qterm5(a) { var d = a.d; while (d % 2 === 0) d /= 2; while (d % 5 === 0) d /= 5; return d === 1 && a.d <= 10000; }
+  function qnum5(s) { s = String(s).replace(/,/g, ''); var p = s.split('.'); var dp = p[1] ? p[1].length : 0; return Q5(Number(p[0] + (p[1] || '')), Math.pow(10, dp)); }
+  function qstr5(a) {
+    if (a.d === 1) return fmt(a.n);
+    var dp = 0, f = 1; while (f % a.d && dp < 6) { f *= 10; dp++; }
+    var s = (a.n / a.d).toFixed(dp).replace(/0+$/, '').replace(/\.$/, '');
+    return Regen.kit.fmtDec ? Regen.kit.fmtDec(s) : s;
+  }
+  function qev5(seg) { // × ÷ before + −
+    var terms = [], ops = [], cur = seg[0];
+    for (var j = 1; j < seg.length; j += 2) {
+      var o = seg[j], x = seg[j + 1];
+      if (o === '×') cur = qmul5(cur, x); else if (o === '÷') { cur = qdiv5(cur, x); if (!cur) return null; }
+      else { terms.push(cur); ops.push(o); cur = x; }
+    }
+    terms.push(cur);
+    var v = terms[0];
+    for (var k = 0; k < ops.length; k++) v = ops[k] === '+' ? qadd5(v, terms[k + 1]) : qsub5(v, terms[k + 1]);
+    return v;
+  }
+  function qsolve5(seg, V) {
+    function at(x) { return qev5(seg.map(function (t) { return t === 'B' ? x : t; })); }
+    var a = at(Q5(0)), b = at(Q5(1)), c = at(Q5(2));
+    if (a && b && c && qeq5(qsub5(b, a), qsub5(c, b)) && !qeq5(a, b)) return qdiv5(qsub5(V, a), qsub5(b, a));
+    if (b && c && qeq5(qmul5(c, Q5(2)), b) && V.n !== 0) return qdiv5(b, V);
+    return null;
+  }
+  // lines: [[seg, seg...], ...]; a seg is a list of Q / op / 'B'. Returns {boxes, vals, kinds} or null.
+  function qlines5(lines) {
+    var vals = [], boxes = [], kinds = [];
+    for (var i = 0; i < lines.length; i++) {
+      var segs = lines[i].map(function (s) { return s.slice(); });
+      if (segs.length < 2) return null;
+      if (segs.length === 2 && segs[0].length === 3 && segs[0][0] === 'B' && segs[0][2] === 'B' && (segs[0][1] === '+' || segs[0][1] === '−') && segs[1].length === 1 && segs[1][0] === 'B' && vals.length >= 2) {
+        var r = segs[0][1] === '+' ? qadd5(vals[vals.length - 2], vals[vals.length - 1]) : qsub5(vals[vals.length - 2], vals[vals.length - 1]);
+        if (r.n < 0) return null;
+        boxes.push(vals[vals.length - 2], vals[vals.length - 1], r); vals.push(r); kinds.push('sum'); continue;
+      }
+      var hasB = function (s) { return s.indexOf('B') >= 0; }, kind = 'line';
+      var full = segs.filter(function (s) { return !hasB(s); });
+      if (!full.length && segs[0][0] === 'B' && vals.length) { segs[0][0] = vals[vals.length - 1]; boxes.push(vals[vals.length - 1]); kind = 'carry'; full = segs.filter(function (s) { return !hasB(s); }); }
+      if (!full.length || segs.some(function (s) { return s.filter(function (t) { return t === 'B'; }).length > 1; })) return null;
+      var V = qev5(full[0]);
+      if (!V || V.n < 0 || full.some(function (s) { return !qeq5(qev5(s), V); })) return null;
+      for (var k = 0; k < segs.length; k++) if (hasB(segs[k])) {
+        var x = qsolve5(segs[k], V);
+        if (!x || x.n < 0 || !qterm5(x)) return null;
+        boxes.push(x);
+      }
+      vals.push(V); kinds.push(kind);
+    }
+    return { boxes: boxes, vals: vals, kinds: kinds };
+  }
+  function lvl5(q) { // the size level of m, where the number is m x 10^e and m does not end in 0
+    var f = 1; while (f % q.d && f < 1e7) f *= 10;
+    var m = q.n * f / q.d; while (m && m % 10 === 0) m /= 10;
+    return m <= 1 ? -1 : m <= 5 ? 0 : m <= 9 ? 1 : m <= 12 ? 2 : m <= 99 ? 3 : m <= 999 ? 4 : m <= 9999 ? 5 : 6;
+  }
+  function e5(q) { // the power of ten: 320 is 32 x 10^1, 0.75 is 75 x 10^-2
+    var e = 0, f = 1; while (f % q.d && e > -8) { f *= 10; e--; }
+    var m = q.n * f / q.d; while (m && m % 10 === 0) { m /= 10; e++; }
+    return e;
+  }
+  var LN_RANGE = [[2, 5], [6, 9], [11, 12], [13, 99], [100, 999], [1000, 9999], [10000, 99999]];
+  var LN_DEF = {
+    G1: { tpl: 'a × 2 = B / 2 × a = B', cls: 'a:1:0', cons: '', lead: 'Complete.', blk: 'ii' },
+    G2: { tpl: 'a × 2 = B / a × 5 = B / a × 10 = B', cls: 'a:1:0', cons: '', lead: 'Complete.', blk: 'iii' },
+    G3: { tpl: 'a × b = B / b × a = B / c ÷ a = B', cls: 'a:1:0,b:1:0,c:3:0', cons: 'a*b=c', lead: 'Complete.', blk: 'iii' },
+    G4: { tpl: 'a × 100 = B / b ÷ 10 = B', cls: 'a:3:0,b:3:1', cons: 'a*10=b', lead: 'Complete.', blk: 'ii' },
+    G5: { tpl: 'a ÷ 10 = B / a ÷ 100 = B / a ÷ 1000 = B', cls: 'a:4:0', cons: '', lead: 'Complete.', blk: 'ddd' }
+  };
+  function lnSpec5(P) {
+    var S = P.tpl ? P : (LN_DEF[P.grade] || LN_DEF.G3);
+    var key = S.tpl + '|' + S.cls + '|' + S.cons + '|' + S.blk;
+    if (lnSpec5.cache[key]) return lnSpec5.cache[key];
+    var vars = String(S.cls).split(',').filter(Boolean).map(function (c) { var p = c.split(':'); return { name: p[0], lv: +p[1], e: +p[2] }; });
+    var cons = String(S.cons || '').split(';').filter(Boolean).map(function (c) { var m = /^([a-g]|[\d.]+)([*+-])([a-g]|[\d.]+)=([a-g])$/.exec(c); return m ? { x: m[1], op: m[2], y: m[3], z: m[4] } : null; }).filter(Boolean);
+    var lines = String(S.tpl).split(' / ').map(function (l) { return l.split(' = ').map(function (s) { return s.split(' '); }); });
+    // blk: one entry a box, "i" (whole) or "d" (decimal), then the box's size level in the lesson ("i3"); old "iid" has no level
+    var blk = /,|\d/.test(String(S.blk || '')) ? String(S.blk).split(',') : String(S.blk || '').split('');
+    var spec = { S: S, vars: vars, cons: cons, lines: lines, blk: blk.map(function (b) { return b.charAt(0); }), blv: blk.map(function (b) { return b.length > 1 ? +b.slice(1) : null; }), lead: S.lead || '', top: 0 };
+    vars.forEach(function (v) { v.free = !cons.some(function (c) { return c.z === v.name; }); if (v.free) spec.top = Math.max(spec.top, v.lv); });
+    spec.max = Math.max.apply(null, vars.map(function (v) { return v.lv; }).concat([0]));
+    lnSpec5.cache[key] = spec;
+    return spec;
+  }
+  lnSpec5.cache = {};
+  function lnTry5(r, spec, shift, strict) {
+    strict = strict || 0;
+    var val = {};
+    function get(t) { return /^[a-g]$/.test(t) ? val[t] : qnum5(t); }
+    for (var i = 0; i < spec.vars.length; i++) {
+      var v = spec.vars[i], got = null;
+      for (var j = 0; j < spec.cons.length && !got; j++) {
+        var c = spec.cons[j];
+        if (c.z !== v.name) continue;
+        var x = get(c.x), y = get(c.y);
+        if (x && y) got = c.op === '*' ? qmul5(x, y) : c.op === '-' ? qsub5(x, y) : qadd5(x, y);
+      }
+      if (!got) {
+        var lv = Math.max(0, Math.min(6, v.lv + (v.lv === spec.top ? shift : 0))), rg = LN_RANGE[lv], m = 0;
+        for (var t = 0; t < 30; t++) { m = ri(r, rg[0], rg[1]); if (m % 10) break; }
+        if (m % 10 === 0) return null;
+        got = v.e >= 0 ? Q5(m * Math.pow(10, v.e)) : Q5(m, Math.pow(10, -v.e));
+      }
+      if (got.n <= 0 || got.n > 1e8 || (v.e >= 0 && got.d !== 1) || !qterm5(got)) return null;
+      if (!v.free && (e5(got) !== v.e || Math.abs(lvl5(got) - v.lv) > 1)) return null; // a linked number keeps its zeros and stays near its size
+      val[v.name] = got;
+    }
+    var ok = spec.cons.every(function (c) { var x = get(c.x), y = get(c.y); return qeq5(c.op === '*' ? qmul5(x, y) : c.op === '-' ? qsub5(x, y) : qadd5(x, y), val[c.z]); });
+    if (!ok) return null;
+    var seen = {}, mx = -1;
+    for (var k0 in val) mx = Math.max(mx, lvl5(val[k0]));
+    if (spec.vars.length && (shift < 0 ? mx >= spec.max : shift > 0 ? mx <= spec.max : mx !== spec.max)) return null;
+    for (var k in val) { var s = val[k].n + '/' + val[k].d; if (seen[s] || (val[k].d === 1 && /^10*$/.test(String(val[k].n)))) return null; seen[s] = 1; }
+    var lines = spec.lines.map(function (l) { return l.map(function (sg) { return sg.map(function (t) { return t === 'B' || /^[×÷+−]$/.test(t) ? t : get(t); }); }); });
+    var res = qlines5(lines);
+    if (!res || res.boxes.length !== spec.blk.length) return null;
+    for (var b = 0; b < res.boxes.length; b++) {
+      var bx = res.boxes[b];
+      if ((spec.blk[b] === 'i') !== (bx.d === 1) || bx.n > 1e8) return null;
+      if (!shift && strict < 2 && spec.blv[b] != null && Math.abs((bx.n === 0 ? -1 : lvl5(bx)) - spec.blv[b]) > strict) return null; // Same: each box the lesson's size (then near it)
+    }
+    return { val: val, res: res };
+  }
+  function lnOk5(spec, shift) {
+    var k = 'ok' + shift;
+    if (spec[k] == null) {
+      var r = mulberry(12345 + shift), n = 0, sig = {};
+      for (var i = 0; i < 300; i++) { var g = lnTry5(r, spec, shift); if (g) { n++; sig[JSON.stringify(g.val)] = 1; } }
+      spec[k] = n >= 3 ? Object.keys(sig).length : 0;
+    }
+    return spec[k];
+  }
+  D.multdiv_lines = {
+    label: 'Number lines with boxes: chains, facts, ×/÷ 10, 100, 1,000', grades: ['G1', 'G2', 'G3', 'G4', 'G5'],
+    tiers: function (P) {
+      var spec = lnSpec5(P), out = [];
+      if (spec.top > 0 && lnOk5(spec, -1) >= 2) out.push({ c: -1, simple: 1 });
+      out.push({ c: 0 });
+      if (spec.top < 6 && lnOk5(spec, 1) >= 2) out.push({ c: 1 });
+      return out;
+    },
+    defaultTier: function (P) { return this.tiers(P).findIndex(function (t) { return t.c === 0; }); },
+    pick: function (r, t, P) {
+      var spec = lnSpec5(P);
+      for (var s = 0; s < 4; s++) {
+        var shift = s < 3 ? (t.c || 0) : 0;
+        for (var tries = 0; tries < 300; tries++) { var g = lnTry5(r, spec, shift, s < 3 ? s : 2); if (g) return { val: g.val, res: g.res, shift: shift }; }
+      }
+      throw new Error('multdiv_lines: no numbers for ' + spec.S.tpl);
+    },
+    build: function (v, P) {
+      var spec = lnSpec5(P), val = v.val, res = v.res;
+      function show(t) { return t === 'B' ? '[]' : /^[×÷+−]$/.test(t) ? t : qstr5(/^[a-g]$/.test(t) ? val[t] : qnum5(t)); }
+      var rows = spec.lines.map(function (l) { return l.map(function (sg) { return sg.map(show).join(' '); }).join(' = '); });
+      var ans = res.boxes.map(qstr5), bi = 0;
+      var filled = rows.map(function (row) { return row.replace(/\[\]/g, function () { return ans[bi++]; }); });
+      var lead = String(spec.lead).replace(/\{([a-g])\}/g, function (m0, k) { return val[k] ? qstr5(val[k]) : m0; }).trim();
+      var steps = [], per = Math.ceil(filled.length / 4);
+      for (var i = 0; i < filled.length; i += per) {
+        var kind = res.kinds[i], part = filled.slice(i, i + per).join('; ');
+        steps.push({ text: kind === 'carry' ? 'Start with the answer above.' : kind === 'sum' ? 'Put the two answers together.' : (per > 1 ? 'Work out these lines.' : 'Work out line ' + (i + 1) + '.'), change: part, say: part + '.' });
+      }
+      steps.push({ text: 'Write the numbers in the boxes.', change: ans.join(', '), say: 'The boxes are ' + ans.join(', ') + '.' });
+      var tens = /[×÷] 1(,000|00|0)\b/.test(rows.join(' '));
+      var mistake = tens ? 'Moving the digits the wrong way, or the wrong number of places (' + filled[0] + ').'
+        : res.kinds.indexOf('carry') >= 0 ? 'Starting the next line again instead of using the answer above.'
+        : 'Multiplying when the line divides, or the other way round (' + filled[0] + ').';
+      var max = 0; Object.keys(val).forEach(function (k) { max = Math.max(max, val[k].n / val[k].d); });
+      return {
+        prompt: lead || 'Complete.', frame: rows.join('\n'), picture: '', ans: ans, join: ', ', leak: 'joined',
+        steps: steps.slice(0, 6), mistake: mistake, meta: { max: max, lines: rows.length }
+      };
+    }
+  };
   // ======================================================================== ROUND 4 END
 
   Object.keys(D).forEach(function (k) { Regen.register(k, D[k]); });

@@ -151,3 +151,51 @@ const pages = [
 ];
 
 module.exports = { strand: 'multdiv4', solve, params, pages, names: ['Tiny'] };
+
+// ---- round 4b: multdiv_lines. Reads the frame's lines and works out every box (independent of the generator).
+{
+  const lv = (x) => { let s = String(+x.toFixed(6)).replace('.', '').replace(/^0+/, ''); s = s.replace(/0+$/, ''); const m = +s; return m <= 1 ? -1 : m <= 5 ? 0 : m <= 9 ? 1 : m <= 12 ? 2 : m <= 99 ? 3 : m <= 999 ? 4 : m <= 9999 ? 5 : 6; };
+  const ev = (seg) => { // × ÷ first
+    const terms = []; const ops = []; let cur = seg[0];
+    for (let j = 1; j < seg.length; j += 2) { const o = seg[j], x = seg[j + 1]; if (o === '×') cur *= x; else if (o === '÷') cur /= x; else { terms.push(cur); ops.push(o); cur = x; } }
+    terms.push(cur); let v = terms[0]; ops.forEach((o, k) => { v = o === '+' ? v + terms[k + 1] : v - terms[k + 1]; }); return v;
+  };
+  const near = (a, b) => Math.abs(a - b) < 1e-7 * Math.max(1, Math.abs(b));
+  const solveSeg = (seg, V) => { // try the box as an unknown: linear, or a divisor
+    const at = (x) => ev(seg.map((t) => (t === 'B' ? x : t)));
+    const a = at(0), b = at(1), c = at(2);
+    if (isFinite(a) && near(b - a, c - b) && !near(a, b)) return (V - a) / (b - a);
+    return at(1) / V;
+  };
+  const show = (x, H) => { const r = +x.toFixed(6); if (Number.isInteger(r)) return H.fmt(r); const [i, d] = String(r).split('.'); return H.fmt(+i) + '.' + d; };
+  module.exports.solve.multdiv_lines = function (p, H) {
+    const lines = String(p.frame).split('\n').map((l) => l.split(' = ').map((sg) => sg.split(' ').map((t) => (t === '[]' ? 'B' : /^[×÷+−]$/.test(t) ? t : N(t)))));
+    const vals = [], boxes = [];
+    for (const segs0 of lines) {
+      const segs = segs0.map((s) => s.slice());
+      if (segs.length === 2 && segs[0].length === 3 && segs[0][0] === 'B' && segs[0][2] === 'B' && segs[1].length === 1 && segs[1][0] === 'B') {
+        const x = vals[vals.length - 2], y = vals[vals.length - 1], r = segs[0][1] === '+' ? x + y : x - y;
+        boxes.push(x, y, r); vals.push(r); continue;
+      }
+      let full = segs.filter((s) => !s.includes('B'));
+      if (!full.length && segs[0][0] === 'B') { segs[0][0] = vals[vals.length - 1]; boxes.push(vals[vals.length - 1]); full = segs.filter((s) => !s.includes('B')); }
+      H.ok(full.length > 0, 'multdiv_lines: each line has a full side');
+      const V = ev(full[0]);
+      H.ok(full.every((s) => near(ev(s), V)), 'multdiv_lines: the full sides agree');
+      for (const s of segs) if (s.includes('B')) { H.ok(s.filter((t) => t === 'B').length === 1, 'multdiv_lines: one box a side'); boxes.push(solveSeg(s, V)); }
+      vals.push(V);
+    }
+    H.ok(boxes.every((b) => isFinite(b) && b >= 0), 'multdiv_lines: every box is a number');
+    const shown = (String(p.prompt) + ' ' + String(p.frame)).match(/\d[\d,]*(?:\.\d+)?/g) || [];
+    const score = [Math.max(-1, ...shown.map((x) => lv(N(x))))];
+    return { answer: boxes.map((b) => show(b, H)), score };
+  };
+  module.exports.params.multdiv_lines = [{},
+    { tpl: 'd × c = d × b × B = B × a = B', cls: 'a:0:0,b:0:0,c:1:0,d:3:0', cons: 'a*b=c', lead: 'Use a factor pair of {c}. Complete.', blk: 'iii', c: 0, grades: ['G3'] },
+    { tpl: 'd ÷ B = a / B ÷ 10 = b / c ÷ 100 = B', cls: 'a:4:-3,b:4:-2,c:4:-1,d:4:0', cons: 'a*1000=d', lead: 'Find the missing numbers.', blk: 'idd', c: 0, grades: ['G5'] },
+    { tpl: 'a × c = B / 1 × c = B / B + B = B', cls: 'a:0:0,b:1:0,c:1:0', cons: 'a+1=b', lead: 'Work out {b} × {c}. Partition {b} into {a} and 1.', blk: 'iiiii', c: 0, grades: ['G3'] },
+    { tpl: 'd ÷ b = B / e ÷ b = B / f ÷ b = B', cls: 'a:0:0,b:0:0,c:3:0,d:3:1,e:3:2,f:5:0', cons: 'a*b=c;c+e=f;c*10=d;c*100=e;d*10=e', lead: '{c} ÷ {b} = {a}. Use it.', blk: 'iii', c: 0, grades: ['G4'] },
+    { tpl: 'a × c = B / B × b = B', cls: 'a:0:0,b:0:0,c:0:0', cons: '', lead: 'Write the multiplications for the arrays.', blk: 'iii', c: 0, grades: ['G3'] },
+    { tpl: 'd ÷ b = B / d ÷ a = B', cls: 'a:1:0,b:1:0,c:3:0,d:3:1', cons: 'a*b=c;c*10=d', lead: 'Use {a} × {b} = {c}.', blk: 'ii', c: 0, grades: ['G5'] }];
+  module.exports.pages.push([[{ type: 'multdiv_lines', params: { grade: 'G4', tpl: 'a ÷ 10 = B / b ÷ 100 = B / c ÷ 1000 = B', cls: 'a:3:1,b:3:2,c:3:3', cons: 'a*10=b;a*100=c;b*10=c', lead: 'Complete.', blk: 'iii', c: 0 } }], { count: 6, level: 'mixed' }]);
+}
