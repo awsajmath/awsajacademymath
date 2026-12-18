@@ -15,7 +15,7 @@
   "26502c59d5": "Point: student points to each long mark from 0 as the class counts in 100s.",
   "22529f5558": "Give the fact: kg is heavier than g. Student says which is heavier, then writes the sign.",
   "73c0203e4d": "Smaller: compare 750 g and 600 g first. Then add 12 kg to both.",
-  "929d31ee6f": "Give the fact: 1 kg = 1,000 g is written. Ask, which is more, 900 or 1,000?",
+  "f8156cf8ef": "Give the fact: 1 kg = 1,000 g is written. Ask, which is more, 900 or 1,000?",
   "23e241e9c7": "Point: student points to the side that went up. Ask, heavier or lighter?",
   "6ccd9ea8e2": "Prerequisite first: compare 5 and 2. Then write the sign.",
   "91a434df89": "Give the fact: kg is heavier than g. Student says which is heavier.",
@@ -25,6 +25,6 @@
   "6ba5b4ec0b": "Point: student points to each long mark from 0 as the class counts in 100s.",
   "2e066b3001": "Fewer: read dial A only, then dial B. Then say which is heavier.",
   "73b9b67b12": "Smaller: compare 400 g and 900 g first. Then add 2 kg to both.",
-  "7dfbc8a101": "Say it first: kilograms are heavier than grams. Then fill both blanks."
+  "f1057fbaa9": "Say it first: kilograms are heavier than grams. Then fill both blanks."
  }
 }

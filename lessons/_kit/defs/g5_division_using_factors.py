@@ -131,7 +131,7 @@ L = dict(
     ],
     wedo=[
         dict(prompt="Complete. 20 = 10 × 2.", svg=chain(260, [10, 2]), work=big("260 ÷ 20 = {B}"), a="26, 13. 260 ÷ 20 = 13"),
-        dict(prompt="Tiny says: “To find 2,100 ÷ 14, I divide by 10, then by 4.” Circle True or False. Explain.",
+        dict(prompt="Joud says: “To find 2,100 ÷ 14, I divide by 10, then by 4.” Circle True or False. Explain.",
              work=TF + fr("14 = {B} × {B}") + fr("2,100 ÷ 14 = {B}"), a="False. 10 × 4 = 40, not 14. 14 = 2 × 7: 2,100 ÷ 2 = 1,050, 1,050 ÷ 7 = 150."),
         dict(prompt="Circle all the ways that find 5,440 ÷ 32.", work=choices(["5,440 ÷ 4 ÷ 8", "5,440 ÷ 16 ÷ 16", "5,440 ÷ 2 ÷ 4 ÷ 4", "5,440 ÷ 30 ÷ 2"]),
              a="5,440 ÷ 4 ÷ 8 and 5,440 ÷ 2 ÷ 4 ÷ 4 (4 × 8 = 32, 2 × 4 × 4 = 32). Answer 170."),
@@ -181,12 +181,12 @@ L["guide"] = guide(
     ido_watch=["<b>Partitions the divisor (14 = 10 + 4):</b> “Is 10 × 4 = 14? Use a factor pair: 2 × 7.”",
                "<b>Adds the 2 answers:</b> “Divide the answer again. It is one chain.”"],
     talk="Partner A names a factor pair of the divisor. Partner B says which factor to divide by first and why.",
-    wedo_watch=["<b>Agrees with Tiny:</b> “Multiply 10 × 4. Is it 14?”", "<b>Circles 5,440 ÷ 16 ÷ 16:</b> “16 × 16 is 256, not 32.”"],
+    wedo_watch=["<b>Agrees with Joud:</b> “Multiply 10 × 4. Is it 14?”", "<b>Circles 5,440 ÷ 16 ÷ 16:</b> “16 × 16 is 256, not 32.”"],
     stuck="List the factor pairs first with an array or a multiplication chart, then return to the chain.",
     indep="Check every student's first ★ problem within 2 minutes. Read each problem aloud. Word problems have a grid to work on.",
     skip="Protect: a factor pair, ÷ 1 factor, ÷ the other. Leave Mo and Dana (★★★) until the chain is secure.",
     exits=["864 ÷ 24 = 36 (÷ 4 ÷ 6, or ÷ 12 ÷ 2).", "Tamim is wrong: 5 × 10 = 50. Use 3 × 5."],
-    show="Show Tiny: “2,100 ÷ 14: divide by 10, then by 4.” “Do you agree? Is 10 × 4 = 14? Which factor pair should Tiny use?” (2 and 7.)",
+    show="Show Joud: “2,100 ÷ 14: divide by 10, then by 4.” “Do you agree? Is 10 × 4 = 14? Which factor pair should Joud use?” (2 and 7.)",
     stems="“The factor pairs of ___ are ___.” “___ = ___ × ___, so I divide by ___, then by ___.” “I divide by the easier factor first.” “It gives the same answer in either order.”",
     support="Counters for arrays, a multiplication chart, the column method tool, grid paper.",
 )
@@ -221,8 +221,8 @@ attach(L, {
     "wedo": [
         N("In this problem we divide 260 by 20.", "20 = 10 × 2. 260 ÷ 10 = 26, 26 ÷ 2 = 13.", ["÷ 10: 26.", "÷ 2: 13."], "Frame: “260 ÷ 20 = ___.”",
           "Place value chart for ÷ 10.", "Writing 26 as the answer. Response: “There is a second step: ÷ 2.”", tools=[COL(26, 2)]),
-        N("In this problem we test Tiny's method.", "10 × 4 = 40, not 14. Tiny split 14 into 10 + 4. Use 2 × 7: 2,100 ÷ 2 = 1,050, ÷ 7 = 150.",
-          ["Multiply Tiny's factors: 40.", "Circle False.", "Use 2 × 7.", "1,050, then 150."], "Frame: “Tiny is wrong because 10 × 4 = ___.”",
+        N("In this problem we test Joud's method.", "10 × 4 = 40, not 14. Joud split 14 into 10 + 4. Use 2 × 7: 2,100 ÷ 2 = 1,050, ÷ 7 = 150.",
+          ["Multiply Joud's factors: 40.", "Circle False.", "Use 2 × 7.", "1,050, then 150."], "Frame: “Joud is wrong because 10 × 4 = ___.”",
           "Write 10 + 4 and 10 × 4 side by side.", "Circling True. Response: “Do 10 and 4 multiply to 14?”", tools=[COL(1050, 7)]),
         N("In this problem we circle all the ways.", "4 × 8 = 32 and 2 × 4 × 4 = 32 work. 16 × 16 = 256 and 30 × 2 = 60 do not.",
           ["Multiply the divisors in each way.", "Is it 32?", "Circle every one that is."], "Read each way aloud.", "Multiplication chart.",
@@ -379,7 +379,7 @@ _sb(L, {
     ],
     "wedo": [
         [{"k": "array", "rows": 10, "cols": 2, "showTotal": True}, {"k": "column", "op": "÷", "a": 26, "b": 2, "mode": "steps", "layout": "short"}, {"k": "barmodel", "mode": "share", "total": 260, "groups": 10, "each": "?", "answer": 26}],
-        [{"k": "barbuilder", "story": "Tiny says: “To find 2,100 ÷ 14, I divide by 10, then by 4.” Circle True or False. Explain.", "target": {"mode": "share", "total": 2100, "groups": 2, "each": "?", "answer": 1050, "k": "barmodel"}}, {"k": "barmodel", "mode": "share", "total": 2100, "groups": 2, "each": "?", "answer": 1050}, {"k": "array", "rows": 2, "cols": 7, "showTotal": True}],
+        [{"k": "barbuilder", "story": "Joud says: “To find 2,100 ÷ 14, I divide by 10, then by 4.” Circle True or False. Explain.", "target": {"mode": "share", "total": 2100, "groups": 2, "each": "?", "answer": 1050, "k": "barmodel"}}, {"k": "barmodel", "mode": "share", "total": 2100, "groups": 2, "each": "?", "answer": 1050}, {"k": "array", "rows": 2, "cols": 7, "showTotal": True}],
         [{"k": "array", "rows": 4, "cols": 8, "showTotal": True}, {"k": "column", "op": "÷", "a": "5,440", "b": "32", "mode": "steps"}, {"k": "areamodel", "a": 4, "b": 8, "split": [[4], [5, 3]]}],
         [{"k": "array", "rows": 10, "cols": 4, "showTotal": True}, {"k": "column", "op": "÷", "a": 36, "b": 4, "mode": "steps", "layout": "short"}, {"k": "barmodel", "mode": "share", "total": 360, "groups": 10, "each": "?", "answer": 36}],
     ],

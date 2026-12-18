@@ -13,7 +13,7 @@
   {"n": 11, "say": "Let's count the quarter turns.", "ask": "How many quarter turns is it?", "look_for": {"right": "Three-quarter turn (clockwise)", "mistake": "Says a quarter turn: looks at the gap, not the turn."}},
   {"n": 12, "say": "Let's follow the arrow.", "ask": "Does it turn like clock hands?", "look_for": {"right": "Counterclockwise (a quarter turn)", "mistake": "Circles clockwise: mixes up the directions."}},
   {"n": 13, "say": "The minute hand turns from 12 to 6.", "ask": "How big is that turn?", "look_for": {"right": "b) half turn", "mistake": "Picks a) quarter turn: counts 12 to 3 only."}},
-  {"n": 14, "say": "Tiny says both half turns end in the same place.", "ask": "Is Tiny right?", "look_for": {"right": "True: both end facing the opposite way.", "mistake": "Says false: thinks different directions must end in different places."}},
+  {"n": 14, "say": "Saad says both half turns end in the same place.", "ask": "Is Saad right?", "look_for": {"right": "True: both end facing the opposite way.", "mistake": "Says false: thinks different directions must end in different places."}},
   {"n": 15, "say": "In this problem we describe a half turn.", "ask": "What do you do first?", "look_for": {"right": "half turn", "mistake": "Circles quarter."}},
   {"n": 16, "say": "In this problem Sara faces east.", "ask": "Which way does Sara face now?", "look_for": {"right": "west", "mistake": "Writes north or south."}},
   {"n": 17, "say": "In this problem Ali makes 2 turns.", "ask": "Which way does Ali face now?", "look_for": {"right": "east; west", "mistake": "Doing both turns from north."}},

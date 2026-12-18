@@ -120,7 +120,7 @@
   },
   {
    "n": 14,
-   "say": "Tiny says a and b are both 20.",
+   "say": "Khadija says a and b are both 20.",
    "ask": "What is 40 − 6?",
    "look_for": {
     "right": "False. The bars are not equal. 40 − 6 = 34, 34 ÷ 2 = 17: b = 17, a = 23.",

@@ -8,7 +8,7 @@
   {"n": 6, "say": "Tick each answer that matches.", "ask": "Which is greater, 14 or 20?", "look_for": {"right": "5: 4 tens 5 ones · 6: 33 · 7: 20", "mistake": "6: reads the arrow one mark off and writes 32 or 34."}},
   {"n": 7, "say": "Compare the tens first, then the ones.", "ask": "Which is greater, 63 or 36?", "look_for": {"right": "63. 6 tens is more than 3 tens.", "mistake": "Compares the ones and says 36."}},
   {"n": 8, "say": "6 tens is more than 2 tens.", "ask": "How many tens are in 65?", "look_for": {"right": "65 > 25", "mistake": "Writes =: sees 5 ones in both and stops."}},
-  {"n": 9, "say": "Compare the tens first.", "ask": "How many tens are in 81?", "look_for": {"right": "False. 81 has 8 tens, 18 has 1 ten. 81 > 18.", "mistake": "Agrees with Tiny and compares the ones."}},
+  {"n": 9, "say": "Compare the tens first.", "ask": "How many tens are in 81?", "look_for": {"right": "False. 81 has 8 tens, 18 has 1 ten. 81 > 18.", "mistake": "Agrees with Wafa and compares the ones."}},
   {"n": 10, "say": "7 tens is more than 3 tens.", "ask": "Which has more tens?", "look_for": {"right": "73 > 37", "mistake": "Writes < because 7 ones is more than 3 ones."}},
   {"n": 11, "say": "The one further along the line is greater.", "ask": "Which is further along, 41 or 38?", "look_for": {"right": "41 is greater than 38. 41 > 38", "mistake": "Says 38 is greater because 8 is more than 1."}},
   {"n": 12, "say": "Tens first, and if they match, the ones.", "ask": "Which is greater, 47 or 45?", "look_for": {"right": "47 < 91 · 47 > 39 · 47 > 45", "mistake": "Writes 47 > 91 because 7 is more than 1."}},

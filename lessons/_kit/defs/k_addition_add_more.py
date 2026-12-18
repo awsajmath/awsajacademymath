@@ -134,7 +134,7 @@ L = dict(
              work=add_sent(6, 3), a="9. 6 + 3 = 9"),
         dict(stars=3, prompt="Khadija has 3 coins. Mom gives Khadija some more. Now Khadija has 8. Draw more to make 8.", svg=tfs(3, write=True),
              work=f'<p class="frame">3 + {BOX} = 8</p>', a="5 more. 3 + 5 = 8"),
-        dict(stars=3, prompt="5 counters. 0 more. Tiny says now there are 6. Is Tiny right?", svg=tfs(5, write=True),
+        dict(stars=3, prompt="5 counters. 0 more. Esraa says now there are 6. Is Esraa right?", svg=tfs(5, write=True),
              work=yes_no() + add_sent(5, 0), a="No. 5 + 0 = 5. Adding 0 changes nothing"),
     ],
     exit=[
@@ -279,12 +279,12 @@ for p, g in zip(L["youdo"], [
         tools=[{"k": "tenframe", "count": 3}, NL(3, 8, extra=(8,))],
         tell="“Stop drawing when you reach 8. Then count only the new ones.”", ell="Point to “some more” and “now Khadija has 8”. Frame: “Mom gave Khadija ___ more.”",
         watch="Writing 8 in the box. Response: “8 is how many now. How many did Mom give? Count the new ones.”"),
-    _gd(intro="In this problem we add 0 more. We check what Tiny says.",
-        point="★★★ Adding 0 changes nothing: no new counters, so the group stays 5.", student="“Tiny is wrong. 5 + 0 = 5. None were added.”", reveals="Understands zero as no change. Skip if overloaded.",
+    _gd(intro="In this problem we add 0 more. We check what Esraa says.",
+        point="★★★ Adding 0 changes nothing: no new counters, so the group stays 5.", student="“Esraa is wrong. 5 + 0 = 5. None were added.”", reveals="Understands zero as no change. Skip if overloaded.",
         steps="1. Count the counters: 5. 2. How many more? 0, none. 3. So now there are still 5. 4. Circle No. Write 5.",
         tools=[{"k": "tenframe", "count": 5}, {"k": "counters", "n": 5, "color": "red"}],
-        tell="“0 more means you add nothing. Look: did the counters change?”", ell="Show an empty hand and say “zero, nothing”. Frame: “Tiny is wrong. Now there are ___.”",
-        tier2="Hold 5 cubes, pretend to add from an empty hand, count again: still 5.", watch="Agreeing with Tiny (thinking add always means 1 more). Response: “How many did we add? 0. Did it get bigger?”"),
+        tell="“0 more means you add nothing. Look: did the counters change?”", ell="Show an empty hand and say “zero, nothing”. Frame: “Esraa is wrong. Now there are ___.”",
+        tier2="Hold 5 cubes, pretend to add from an empty hand, count again: still 5.", watch="Agreeing with Esraa (thinking add always means 1 more). Response: “How many did we add? 0. Did it get bigger?”"),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
     _gd(intro="In this problem we add more. First 6, then 2 more.",
@@ -527,7 +527,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='fingers', prompt='Show how many coins with your fingers or a card.', choices=[8, 9, 10], answer=9, correct_when='Shows 9 (fingers or the 9 card): 9 coins. 4 + 5 = 9', tool={'k': 'coins', 'coins': [1, 1, 1, 1, 1, 1, 1, 1, 1]}),
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[8, 9, 10], answer=9, correct_when='Shows 9 (fingers or the 9 card): 9. 6 + 3 = 9', tool={'k': 'numberline', 'from': 0, 'to': 10, 'labels': 'all', 'marks': [6], 'jumps': [[6, 7, '1'], [7, 8, '2'], [8, 9, '3']]}),
         dict(mode='build', prompt='Put more counters to make 8.', correct_when='Builds it: 5 more. 3 + 5 = 8', tool={'k': 'tenframe', 'count': 3, 'count2': 5}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): No. 5 + 0 = 5. Adding 0 changes nothing', tool={'k': 'tenframe', 'count': 5}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Esraa right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): No. 5 + 0 = 5. Adding 0 changes nothing', tool={'k': 'tenframe', 'count': 5}),
     ],
     "exit": [
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[7, 8, 9], answer=8, correct_when='Shows 8 (fingers or the 8 card): 8. 6 + 2 = 8', tool={'k': 'tenframe', 'count': 6, 'count2': 2}),

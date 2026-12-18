@@ -54,7 +54,7 @@ L = dict(
         dict(prompt="Write in digits.", work=fr("five million, three hundred seventeen thousand, four hundred eighteen") + fr(bx("5,317,418")),
              a="5,317,418"),
         dict(prompt="Complete.", work=frs(f"half a million = {bx('', 8)}", f"three and a half million = {bx('', 9)}"), a="500,000; 3,500,000"),
-        dict(prompt="Tiny says: “7,010,005 is seven million, ten thousand, five.” Circle True or False.", work=TF, a="True"),
+        dict(prompt="Hamad says: “7,010,005 is seven million, ten thousand, five.” Circle True or False.", work=TF, a="True"),
     ],
     youdo=[
         dict(stars=1, prompt="Write 2,615,307 in words.", svg=pwl("2,615,307", ["2,000,000", "615,000", "307"], fs=36), work=WRD2,
@@ -96,7 +96,7 @@ L["guide"] = guide(
     words=["“What does each part between the commas tell you?”", "“Read the part, then say its label.”", "“Which places hold 0? We do not say them.”"],
     routine="Split at the commas, read each part, add its label, write it, check the 0s.",
     route=["1,250,341 in words.", "Words to digits: 2,046,143 (the 0 in 046).", "We Do 1, partly worked: 3,140,256 with the first 2 parts in words; students write the last part.", "4,326,509 with a part-whole model.",
-           "Teen words: 5,317,418.", "Half a million and three and a half million.", "Tiny: 7,010,005."],
+           "Teen words: 5,317,418.", "Half a million and three and a half million.", "Hamad: 7,010,005."],
     ido_watch=["<b>Writes 2,46,143:</b> “Each part has 3 digits. Forty-six is 046.”", "<b>Says “and”:</b> “No and. Say the label, then the next part.”"],
     talk="Partner A reads one part, partner B says its label; then swap and write the number.",
     wedo_watch=["<b>Writes 5,370,480:</b> “thir-TEEN or THIR-ty? Say it slowly.”", "<b>Writes 3,05,000 for 3 and a half million:</b> “Half a million is 500,000.”"],
@@ -143,7 +143,7 @@ attach(L, {
         N("In this problem we use half a million.", "1 million = 1,000,000. Half of it is 500,000. 3 and a half million = 3,000,000 + 500,000 = 3,500,000.",
           ["Half of 1,000,000: 500,000.", "3 million + half a million.", "3,500,000."], "Frame: “Half a million is ___.”", "Number line 0 to 1,000,000.",
           "Writing 3,050,000. Response: “Half a million is 500,000.”", tools=[{"k": "numberline", "from": 0, "to": 1000000, "step": 100000}]),
-        N("In this problem we check Tiny.", "7,010,005: 7 millions, 010 thousands = ten thousand, 005 = five. True.", ["Read each part.", "Say the labels.", "Circle True."],
+        N("In this problem we check Hamad.", "7,010,005: 7 millions, 010 thousands = ten thousand, 005 = five. True.", ["Read each part.", "Say the labels.", "Circle True."],
           "Frame: “It is true because ___.”", "Grouped chart.", "Circling False because of the 0s. Response: “Read each part.”", tools=[PVT(7010005, C7)]),
     ],
     "youdo": [

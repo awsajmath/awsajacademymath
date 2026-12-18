@@ -15,7 +15,7 @@
   "cefb52ba53": "Each tower is *3 more*. / The last tower / is 3 more. | 3, 6, 9, 12, 15, / [18].",
   "b01c0756d6": "Count in *3s*: / add 3 each time. | 3, 6, [9], [12], [15], / [18], [21], [24], 27.",
   "88b34b76f3": "Count *back* in 3s: / take away 3 each time. | 39, 36, [33], [30], [27], / [24], [21], [18], 15.",
-  "a557bb52f4": "Count in *3s*. / Each 3s number / is colored. | 12, 15, [18]. / Tiny misses [18].",
+  "f1f0470f3a": "Count in *3s*. / Each 3s number / is colored. | 12, 15, [18]. / Dalal misses [18].",
   "cde4c30ba4": "Each step must be *+3*. | 28 + 3 = [31]. / So [30] is wrong.",
   "c0b99d9779": "Each plate has *3*. / Count in 3s. | 3, [6], [9], / [12], [15].",
   "6910ff4778": "Each tower is *3 more*. / Count in 3s. | 3, [6], [9], [12].",

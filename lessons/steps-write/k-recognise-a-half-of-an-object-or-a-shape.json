@@ -62,12 +62,12 @@
   "answer": "Yes, the orange is cut in half."
  },
  "ido-1": {
-  "goal": "We decide: is Tiny right that the cake is cut in half?",
+  "goal": "We decide: is Eman right that the cake is cut in half?",
   "steps": [
    "Count the parts: 2.",
    "Check the size: one part is bigger.",
    "Parts that are not equal are not halves.",
-   "So Tiny is not right. Circle No and not equal."
+   "So Eman is not right. Circle No and not equal."
   ],
   "why": "One part of the cake is bigger, so the 2 parts are not halves.",
   "say": [
@@ -75,7 +75,7 @@
    "The parts are not equal.",
    "It is not a half."
   ],
-  "answer": "Tiny is not right, because the parts are not equal."
+  "answer": "Eman is not right, because the parts are not equal."
  },
  "wedo-0": {
   "goal": "We decide: which orange is cut in half?",
@@ -255,7 +255,7 @@
   "answer": "Yes, half of the shape is shaded."
  },
  "youdo-7": {
-  "goal": "We decide: is Tiny right that 2 parts is always a half?",
+  "goal": "We decide: is Ahmed right that 2 parts is always a half?",
   "steps": [
    "Count the parts in the picture: 2.",
    "Check the size: the parts are not equal.",

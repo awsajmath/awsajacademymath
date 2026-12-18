@@ -15,7 +15,7 @@
   "7542fa34bd": "Say it first: 12 at night is midnight, 12 in the day is noon. Then choose a) or b).",
   "a1722ce5a7": "Give the first step: 10 + 7 = 17 hours is written. Student does 24 − 17.",
   "84254a48de": "Choice of 2: hours or seconds only. Ask, is sleep long or short?",
-  "791c955c62": "Prerequisite first: 12 + 12 = 24. Then ask, true or false, a day is 12 hours?",
+  "889c858043": "Prerequisite first: 12 + 12 = 24. Then ask, true or false, a day is 12 hours?",
   "6fb01b2e5f": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "e726d72fcc": "Prerequisite first: double 2 is 4 and double 10 is 20. Then double 12.",
   "a1e7ca8a10": "Give the first step: 11 + 6 = 17 hours is written. Student does 24 − 17.",

@@ -153,22 +153,22 @@
   "answer": "Color any 1 of the 4 triangles."
  },
  "wedo-2": {
-  "goal": "We decide: is Tiny right that all 4 colored parts are a fourth?",
+  "goal": "We decide: is Hamad right that all 4 colored parts are a fourth?",
   "steps": [
    "Count the parts: 4.",
    "Count the colored parts: 4.",
    "A fourth is only 1 part.",
    "All 4 parts is the whole.",
-   "So circle False. Tiny colored the whole."
+   "So circle False. Hamad colored the whole."
   ],
-  "why": "Tiny colored all 4 parts, which is the whole, and a fourth is only 1 part.",
+  "why": "Hamad colored all 4 parts, which is the whole, and a fourth is only 1 part.",
   "say": [
    "One fourth is only",
    "1 of the 4 parts.",
-   "Tiny colored the whole.",
+   "Hamad colored the whole.",
    "I circle False."
   ],
-  "answer": "Circle False, because Tiny colored the whole, not a fourth."
+  "answer": "Circle False, because Hamad colored the whole, not a fourth."
  },
  "wedo-3": {
   "goal": "We decide: is a fourth colored, and are the parts equal?",

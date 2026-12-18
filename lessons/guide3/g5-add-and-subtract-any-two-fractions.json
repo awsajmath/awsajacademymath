@@ -111,11 +111,11 @@
   },
   {
    "n": 13,
-   "say": "Let's check Tiny's answer with twelfths.",
+   "say": "Let's check Bilal's answer with twelfths.",
    "ask": "Is 2/7 the right answer?",
    "look_for": {
     "right": "No. 3/12 + 4/12 = 7/12.",
-    "mistake": "Agreeing with Tiny because 1 + 1 = 2 and 4 + 3 = 7."
+    "mistake": "Agreeing with Bilal because 1 + 1 = 2 and 4 + 3 = 7."
    }
   },
   {

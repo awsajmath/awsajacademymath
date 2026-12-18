@@ -13,7 +13,7 @@
   {"n": 11, "say": "Shade 2 fourths and compare with 1 half.", "ask": "Is it the same amount?", "look_for": {"right": "Yes. 1/2 = 2/4", "mistake": "Shading 1 fourth: copying the 1."}},
   {"n": 12, "say": "Split each third into 2 equal parts.", "ask": "How many sixths are the same as 2 thirds?", "look_for": {"right": "2/3 = 4/6", "mistake": "Writes 2/6: keeps the 2 and does not count the shaded sixths."}},
   {"n": 13, "say": "Look straight down the fraction wall.", "ask": "Is 1 half equivalent to 3 fifths?", "look_for": {"right": "is not (3/5 is more than 1/2)", "mistake": "Saying is because the marks are close."}},
-  {"n": 14, "say": "Compare the shaded amounts, not the numbers.", "ask": "Do you agree with Tiny?", "look_for": {"right": "I do not agree. The shaded amounts are different.", "mistake": "Agreeing because both have 2."}},
+  {"n": 14, "say": "Compare the shaded amounts, not the numbers.", "ask": "Do you agree with Fatima?", "look_for": {"right": "I do not agree. The shaded amounts are different.", "mistake": "Agreeing because both have 2."}},
   {"n": 15, "say": "Start at the first star and go as far as you can.", "ask": "How many fourths show the same as 1 half?", "look_for": {"right": "2/4", "mistake": "Shading 1 fourth for 1 half."}},
   {"n": 16, "say": "Shade the same amount as 1 third.", "ask": "How many sixths show the same as 1 third?", "look_for": {"right": "2/6", "mistake": "Shades 1 sixth: keeps the numerator 1."}},
   {"n": 17, "say": "Each third is 3 ninths, so shade 2 thirds.", "ask": "How many ninths show the same as 2 thirds?", "look_for": {"right": "6/9", "mistake": "Writes 2/9: keeps the numerator 2."}},

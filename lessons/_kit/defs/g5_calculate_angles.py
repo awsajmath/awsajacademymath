@@ -4,7 +4,7 @@ guide (Curriculum Hub). Missing angles are calculated from facts, not measured: 
 angles on a straight line add to 180°, angles around a point add to 360°. Model: the whole is the fact, the parts are
 the angles; add the known parts, subtract from the whole. Simplified for Grade 5 (SPED / ELL); the ratio item is ★★★
 and the pie chart is left out. Test formats practised: an angle split into 2 parts with the whole given (CCSS 4.MD.C.7
-test item), circle the fact (multiple choice), True / False with "Explain" (Tiny's non-adjacent angles), 2-step
+test item), circle the fact (multiple choice), True / False with "Explain" (Saad's non-adjacent angles), 2-step
 problems with their own working grid (multistep=True). Year build yb58."""
 from defs._yb58 import (N, attach, finish_warm, guide, gd, big, fr, frs, TF, wq, Wm, calc, mc, choices, on_line, at_point,
                         parts_at, fig, ray)
@@ -79,7 +79,7 @@ L = dict(
              multistep=True),
         dict(stars=2, prompt="The whole angle is 70°. Find a.", svg=parts_at([0, 30, 70], ["30°", "a"], whole="70°", R=230), work=fr("a = " + DEG),
              a="a = 70° − 30° = 40°"),
-        dict(stars=3, prompt="Tiny says: “b = 116° because angles on a straight line add to 180°.” Circle True or False. Explain.",
+        dict(stars=3, prompt="Saad says: “b = 116° because angles on a straight line add to 180°.” Circle True or False. Explain.",
              svg=tiny_line(), work=TF + fr("The 2 angles are not at the same {B}."), multistep=False,
              a="False. The angles are not at the same point (not next to each other), so we cannot use 180°."),
         dict(stars=3, prompt="a and b are on a straight line. a is 3 times b. Find a and b.", svg=on_line([45], ["b", "a"]),
@@ -109,16 +109,16 @@ L["guide"] = guide(
     routine="Name the fact, add the known angles, subtract from the fact, check by adding back.",
     route=["Recap: 2 right angles make 180°, 4 make 360°.", "Right angle: a + 23 = 90.", "Straight line: a + 98 = 180.",
            "Around a point: add the known parts, then subtract from 360.", "A whole angle given: whole − part.",
-           "Then: Tiny's angles that are not at one point; a ratio on a line."],
+           "Then: Saad's angles that are not at one point; a ratio on a line."],
     ido_watch=["<b>Uses the wrong fact:</b> “Is it a square corner, a straight line or a full turn?”",
                "<b>Forgets the right-angle square:</b> “The square means 90°. Add it in.”"],
     talk="Partner A names the fact and points to it; partner B says the subtraction. Swap each problem.",
     wedo_watch=["<b>Subtracts only one angle:</b> “Add the angles you know first.”", "<b>Uses 180 for the 155° whole:</b> “What is the whole here?”"],
     stuck="Give the fact (“This is a straight line, so 180”), then let them subtract. Draw a bar model under the picture.",
     indep="Check every student's first ★ problem within 2 minutes. Read each problem aloud. 2-step problems have a grid to work on.",
-    skip="Protect: name the fact, then subtract. Leave Tiny's item and the ratio item until it is secure.",
+    skip="Protect: name the fact, then subtract. Leave Saad's item and the ratio item until it is secure.",
     exits=["a = 122°.", "a = 95°."],
-    show="Show Tiny's 2 angles on a line at different points. “Do you agree b = 116°? Why not?”",
+    show="Show Saad's 2 angles on a line at different points. “Do you agree b = 116°? Why not?”",
     stems="“These angles are on a ___, so they add to ___°.” “a = ___° − ___° = ___°.” “I check: ___ + ___ = ___.”",
     support="Paper right angles to fold, an angle maker, a bar model strip, a fact card: 90° · 180° · 360°.",
 )
@@ -184,9 +184,9 @@ attach(L, {
         N("In this problem the whole angle is 70°.", "The parts add to 70: a = 70 − 30 = 40°.", ["The whole is 70°.", "a = 70 − 30 = 40°."],
           "Frame: “The parts add to 70°.”", "Angle maker at 70° split at 30°.", "Writing 150 (used 180). Response: “Read the whole.”",
           tell="“The whole is written for you.”", tools=[ANG(70, 30)]),
-        N("In this problem we test Tiny's idea.", "180° works only for angles next to each other at one point. These are at 2 points, so b cannot be found this way.",
+        N("In this problem we test Saad's idea.", "180° works only for angles next to each other at one point. These are at 2 points, so b cannot be found this way.",
           ["Find the 2 angles.", "Do they meet at one point? No.", "Circle False and explain."], "Frame: “The angles are not at the same point, so ___.”",
-          "Put a finger on each angle's corner: 2 corners.", "Agreeing with Tiny. Response: “Point to where each angle starts.”",
+          "Put a finger on each angle's corner: 2 corners.", "Agreeing with Saad. Response: “Point to where each angle starts.”",
           tell="“Check: one point or two?”", reveals="Checks the fact's condition. Skip if overloaded."),
         N("In this problem a is 3 times b.", "a and b make 180° in 4 equal parts (3 for a, 1 for b): 180 ÷ 4 = 45, so b = 45°, a = 135°.",
           ["Draw a bar: b is 1 part, a is 3 parts.", "180 ÷ 4 = 45.", "b = 45°, a = 135°."], "Frame: “There are 4 equal parts, so one part is ___°.”",

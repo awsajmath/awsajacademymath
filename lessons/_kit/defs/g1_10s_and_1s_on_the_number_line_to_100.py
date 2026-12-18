@@ -63,9 +63,9 @@ L = dict(
     wedo=[
         dict(prompt="Write the numbers the arrows point to.", svg=nl(70, 80, 10, arrows=[(72, None), (78, None)], **W), work=eq("The arrows show {B} and {B}."), a="72 and 78",
              notes="Choral: start and end. ASK: 'Which 10 is 72 closer to?' (count on from 70). 'For 78, count back from 80: 79, 78.' Partners check."),
-        dict(prompt="Tiny says the arrow is on 58. Find the mistake.", svg=nl(28, 38, 10, arrows=[(31, "")], **W), work=eq("The arrow is on {B}.") + lines(1),
-             a="Tiny counted in 10s. Each interval is 1, so the arrow is on 31.",
-             notes="ASK: 'What are the start and end? So is each interval 10 or 1?' Count on from 28: 29, 30, 31. SAY: 'Tiny counted 38, 48, 58. That is counting in 10s.'"),
+        dict(prompt="Asma says the arrow is on 58. Find the mistake.", svg=nl(28, 38, 10, arrows=[(31, "")], **W), work=eq("The arrow is on {B}.") + lines(1),
+             a="Asma counted in 10s. Each interval is 1, so the arrow is on 31.",
+             notes="ASK: 'What are the start and end? So is each interval 10 or 1?' Count on from 28: 29, 30, 31. SAY: 'Asma counted 38, 48, 58. That is counting in 10s.'"),
         dict(prompt="Fill in the number line.", svg=nl(45, 55, 10, labels=[45, 46, 47, 50, 55], boxes=[48, 49, 51, 52, 53, 54], **W),
              a="48, 49 · 51, 52, 53, 54",
              notes="ASK: 'Where is the 10 on this line?' (50, in the middle). Partners: A counts on from 47, B writes. Swap after 50. Then show a 54 to 64 line: 'Why is 54 in a different place?' (The start is different.)"),
@@ -84,7 +84,7 @@ L = dict(
              a="25: 1 mark after 24. 29: 5 marks after 24. 30: 6 marks after 24."),
         dict(stars=2, prompt="Write the numbers the arrows point to.", svg=nl(90, 100, 10, arrows=[(91, None), (96, None)], **W), work=eq("The arrows show {B} and {B}."),
              a="91 and 96"),
-        dict(stars=3, prompt="Tiny says the arrow is on 45. Circle Yes or No.", svg=nl(15, 25, 10, arrows=[(18, "")], **W),
+        dict(stars=3, prompt="Dhiyab says the arrow is on 45. Circle Yes or No.", svg=nl(15, 25, 10, arrows=[(18, "")], **W),
              work=yes_no() + eq("The arrow is on {B}."), a="No. Each interval is 1, not 10. The arrow is on 18."),
         dict(stars=3, prompt="Draw arrows to show eighty, eighty-three and eighty-seven.", svg=nl(78, 88, 10, room=58, draw=True, **W),
              a="80: 2 marks after 78. 83: 5 marks after 78. 87: 1 mark before 88."),
@@ -113,11 +113,11 @@ L["guide"] = {
     "I Do": """<h4>Teaching route</h4><ol><li>Show 0 to 100 in 10s; ask what is inside 50 to 60.</li><li>Zoom in: ten 1s between two 10s.</li><li>Fill a line from 20 to 30.</li><li>Read an arrow: count on from the 10.</li><li>Say it: a line can start at any number (We Do: 28 to 38, 45 to 55).</li></ol>
 <h4>Watch for</h4><ul><li><b>Reads each mark as 10:</b> “Start and end are 40 and 50. So each interval is 1.”</li><li><b>Labels the gap, not the mark:</b> “The number lives on the mark. Touch it and say it.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A points to the start, the end and the arrow; partner B says the stem. Swap.</p>
-<h4>Watch for</h4><ul><li><b>Tiny counts in 10s (58):</b> “Check the start and end first. 28 to 38 is 10 jumps of 1.”</li><li><b>Thinks every line starts at 0:</b> “Read the labels. This line starts at 45.”</li></ul>
+<h4>Watch for</h4><ul><li><b>Asma counts in 10s (58):</b> “Check the start and end first. 28 to 38 is 10 jumps of 1.”</li><li><b>Thinks every line starts at 0:</b> “Read the labels. This line starts at 45.”</li></ul>
 <p>We Do 1 is partly worked: “It is between 60 and 70.” is written. Students count on and write 64.</p>
 <h4>If stuck</h4><p>Go back to a 0 to 10 line, then a line from one 10 to the next, then a line like 45 to 55.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep a 100 square and a long number line on the tables.</p>
-<h4>Skip if overloaded</h4><p>Protect: fill a 1s line and read an arrow on a marked 1. Leave the number words and Tiny until reading is secure.</p>""",
+<h4>Skip if overloaded</h4><p>Protect: fill a 1s line and read an arrow on a marked 1. Leave the number words and Dhiyab until reading is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>The arrow is on 53. Shows: reads a 1s arrow between two 10s.</li><li>Fifty-nine: 4 marks after 55. Shows: places a number word on a line that does not start at a 10.</li></ul>
 <h4>Show call</h4><p>Show a 60 to 70 line in 1s and a 0 to 100 line in 10s, each with an arrow on the 4th mark: “What is each interval worth? Read the start and end first.” (64 and 40)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
@@ -152,9 +152,9 @@ for p, g in zip(L["wedo"], [
     _gd(intro="In this problem we read 2 arrows between 70 and 80.", point="Read two arrows: count on from 70, or back from 80.", say="“Is 78 nearer to 70 or 80?”", student="“The arrows show 72 and 78.”",
         ell="Teach “count back” with a hand moving left.", tier2="Cover one arrow while reading the other.",
         watch="Writing 82 for 72. Response: “Count on from 70: 71, 72.”"),
-    _gd(intro="In this problem we check Tiny. Tiny says the arrow is on 58.", point="Tiny carries the 10s rule to a 1s line.", say="“Is each interval 10 or 1? How do you know?”", student="“Tiny is wrong. The arrow is on 31.”",
-        ell="Frame: “Tiny counted in 10s. Each interval is 1.”", tier2="Count on aloud with the class from 28.",
-        watch="Agreeing with Tiny. Response: “The line ends at 38. Can 58 be on it?”"),
+    _gd(intro="In this problem we check Asma. Asma says the arrow is on 58.", point="Asma carries the 10s rule to a 1s line.", say="“Is each interval 10 or 1? How do you know?”", student="“Asma is wrong. The arrow is on 31.”",
+        ell="Frame: “Asma counted in 10s. Each interval is 1.”", tier2="Count on aloud with the class from 28.",
+        watch="Agreeing with Asma. Response: “The line ends at 38. Can 58 be on it?”"),
     _gd(intro="In this problem we fill in a number line that crosses 50.", point="Fill a line that crosses a 10.", say="“Where is the 10 on this line?”", student="“After 49 comes 50.”",
         ell="Partners: A says, B writes.", tier2="Give a 100 square to copy from.",
         watch="Writing 410 after 49. Response: “49, then a new ten: 50.”"),
@@ -181,9 +181,9 @@ for p, g in zip(L["youdo"], [
     _gd(intro="In this problem we read 2 arrows between 90 and 100.", point="★★ Read two arrows near 100.", steps="1. Start 90, end 100. 2. First arrow: 1 jump, 91. 3. Second arrow: count back from 100, 99, 98, 97, 96.",
         tell="“Near 100? Count back.”", ell="Frame: “The arrows show ___ and ___.”", tier2="Cover one arrow at a time.",
         watch="Writing 910. Response: “Ninety-one: 9 tens and 1 one, 91.”"),
-    _gd(intro="In this problem we check Tiny. Tiny says the arrow is on 45.", point="★★★ Spot the 10s mistake.", steps="1. Start 15, end 25. 2. Each interval is 1. 3. Count on: 16, 17, 18.",
-        tell="“Can 45 be on a line that ends at 25?”", ell="Frame: “Tiny is not correct. The arrow is on ___.”", tier2="Count on aloud with a partner.",
-        watch="Agreeing with Tiny. Response: “Read the end. Is 45 more than 25?”", reveals="Checks the start and end before reading. Skip if overloaded."),
+    _gd(intro="In this problem we check Dhiyab. Dhiyab says the arrow is on 45.", point="★★★ Spot the 10s mistake.", steps="1. Start 15, end 25. 2. Each interval is 1. 3. Count on: 16, 17, 18.",
+        tell="“Can 45 be on a line that ends at 25?”", ell="Frame: “Dhiyab is not correct. The arrow is on ___.”", tier2="Count on aloud with a partner.",
+        watch="Agreeing with Dhiyab. Response: “Read the end. Is 45 more than 25?”", reveals="Checks the start and end before reading. Skip if overloaded."),
     _gd(intro="In this problem we draw arrows for 80, 83 and 87.", point="★★★ Place number words.", steps="1. Write the numerals: 80, 83, 87. 2. Start 78: 80 is 2 jumps. 3. 83 is 5 jumps. 4. 87 is 1 before 88.",
         tell="“Write the numerals before you draw.”", ell="Read the words together; underline “eighty”.", tier2="Label every mark first.",
         watch="Arrow for 83 on 88 (reads “eighty” as the end). Response: “Eighty-three: 8 tens 3 ones.”", reveals="Reads number words and places them. Skip if overloaded."),
@@ -269,7 +269,7 @@ _sup(L["wedo"][0], concrete=["Make a line of 10 cubes from 70 to 80.", "Count on
      say="“Each interval is worth 1. Near 80? Count back.”", tools=[_nl(70, 80, [72, 78], hide=True), {"k": "hundred", "window": [61, 80], "shade": [72, 78]}])
 _sup(L["wedo"][1], concrete=["Make a line of 10 cubes from 28 to 38.", "Count on from 28: 29, 30, 31.", "Can 58 be on a line that ends at 38?"],
      visual=["Label the marks 28 to 38.", "Read the mark under the arrow: 31."],
-     say="“Tiny counted in 10s. Each interval here is worth 1.”", tools=[_nl(28, 38, [31], hide=True, answer=31), {"k": "numbertrack", "from": 28, "to": 38, "marker": 28}])
+     say="“Asma counted in 10s. Each interval here is worth 1.”", tools=[_nl(28, 38, [31], hide=True, answer=31), {"k": "numbertrack", "from": 28, "to": 38, "marker": 28}])
 _sup(L["wedo"][2], **_fill(45, [48, 49, 51, 52, 53, 54]))
 _sup(L["wedo"][3], **_draw(60, [61, 68]))
 _sup(L["youdo"][0], **_fill(30, [33, 34, 36, 37, 38, 39]))
@@ -418,7 +418,7 @@ set_nopencil(L, {
     ],
     "wedo": [
         dict(mode='hold_up', card='number', prompt='Show each answer with number cards, one at a time.', steps=[{'prompt': 'The arrows show ___ and ....', 'choices': [71, 72, 73], 'answer': 72, 'card': 'number'}, {'prompt': 'The arrows show 72 and ___.', 'choices': [77, 78, 79], 'answer': 78, 'card': 'number'}], correct_when='Says 72 and 78 (or holds up the cards): 72 and 78', tool={'k': 'numberline', 'from': 70, 'to': 80, 'step': 1, 'labels': 'ends', 'marks': [{'at': 72, 'show': '?'}, {'at': 78, 'show': '?'}]}),
-        dict(mode='tap', card='number', prompt='Point to the right number.', choices=[30, 31, 32], answer=31, correct_when='Points to or taps 31: Tiny counted in 10s. Each interval is 1, so the arrow is on 31.', tool={'k': 'numberline', 'from': 28, 'to': 38, 'step': 1, 'labels': 'ends', 'marks': [{'at': 31, 'show': '?'}], 'answer': 31}),
+        dict(mode='tap', card='number', prompt='Point to the right number.', choices=[30, 31, 32], answer=31, correct_when='Points to or taps 31: Asma counted in 10s. Each interval is 1, so the arrow is on 31.', tool={'k': 'numberline', 'from': 28, 'to': 38, 'step': 1, 'labels': 'ends', 'marks': [{'at': 31, 'show': '?'}], 'answer': 31}),
         dict(mode='hold_up', card='number', prompt='Show each answer with number cards, one at a time.', steps=[{'prompt': 'Show the 1st missing number.', 'choices': [47, 48, 49], 'answer': 48, 'card': 'number'}, {'prompt': 'Show the 2nd missing number.', 'choices': [48, 49, 50], 'answer': 49, 'card': 'number'}, {'prompt': 'Show the 3rd missing number.', 'choices': [50, 51, 52], 'answer': 51, 'card': 'number'}, {'prompt': 'Show the 4th missing number.', 'choices': [51, 52, 53], 'answer': 52, 'card': 'number'}, {'prompt': 'Show the 5th missing number.', 'choices': [52, 53, 54], 'answer': 53, 'card': 'number'}, {'prompt': 'Show the 6th missing number.', 'choices': [53, 54, 55], 'answer': 54, 'card': 'number'}], correct_when='Says 48, 49 · 51, 52, 53, 54 (or holds up the cards): 48, 49 · 51, 52, 53, 54', tool={'k': 'numberline', 'from': 45, 'to': 55, 'step': 1, 'labels': 'ends', 'marks': [{'at': 48, 'show': '?'}, {'at': 49, 'show': '?'}, {'at': 51, 'show': '?'}, {'at': 52, 'show': '?'}, {'at': 53, 'show': '?'}, {'at': 54, 'show': '?'}]}),
         dict(mode='build', prompt='Put counters on the number line to show sixty-one and sixty-eight.', correct_when='Builds it: 61: 1 mark after 60. 68: 2 marks before 70.', tool={'k': 'numberline', 'from': 60, 'to': 70, 'step': 1, 'labels': 'ends'}),
     ],
@@ -429,7 +429,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='number', prompt='Show each answer with number cards, one at a time.', steps=[{'prompt': 'Show the 1st missing number.', 'choices': [35, 36, 37], 'answer': 36, 'card': 'number'}, {'prompt': 'Show the 2nd missing number.', 'choices': [36, 37, 38], 'answer': 37, 'card': 'number'}, {'prompt': 'Show the 3rd missing number.', 'choices': [37, 38, 39], 'answer': 38, 'card': 'number'}, {'prompt': 'Show the 4th missing number.', 'choices': [39, 40, 41], 'answer': 40, 'card': 'number'}, {'prompt': 'Show the 5th missing number.', 'choices': [40, 41, 42], 'answer': 41, 'card': 'number'}, {'prompt': 'Show the 6th missing number.', 'choices': [41, 42, 43], 'answer': 42, 'card': 'number'}, {'prompt': 'Show the 7th missing number.', 'choices': [42, 43, 44], 'answer': 43, 'card': 'number'}], correct_when='Says 36, 37, 38 · 40, 41, 42, 43 (or holds up the cards): 36, 37, 38 · 40, 41, 42, 43', tool={'k': 'numberline', 'from': 34, 'to': 44, 'step': 1, 'labels': 'ends', 'marks': [{'at': 36, 'show': '?'}, {'at': 37, 'show': '?'}, {'at': 38, 'show': '?'}, {'at': 40, 'show': '?'}, {'at': 41, 'show': '?'}, {'at': 42, 'show': '?'}, {'at': 43, 'show': '?'}]}),
         dict(mode='build', prompt='Put counters on the number line to show 25, 29 and 30.', correct_when='Builds it: 25: 1 mark after 24. 29: 5 marks after 24. 30: 6 marks after 24.', tool={'k': 'numberline', 'from': 24, 'to': 34, 'step': 1, 'labels': 'ends'}),
         dict(mode='hold_up', card='number', prompt='Show each answer with number cards, one at a time.', steps=[{'prompt': 'The arrows show ___ and ....', 'choices': [90, 91, 92], 'answer': 91, 'card': 'number'}, {'prompt': 'The arrows show 91 and ___.', 'choices': [95, 96, 97], 'answer': 96, 'card': 'number'}], correct_when='Says 91 and 96 (or holds up the cards): 91 and 96', tool={'k': 'numberline', 'from': 90, 'to': 100, 'step': 1, 'labels': 'ends', 'marks': [{'at': 91, 'show': '?'}, {'at': 96, 'show': '?'}]}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. Each interval is 1, not 10. The arrow is on 18.', tool={'k': 'numberline', 'from': 15, 'to': 25, 'step': 1, 'labels': 'ends', 'marks': [{'at': 18, 'show': '?'}], 'answer': 18}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Dhiyab right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. Each interval is 1, not 10. The arrow is on 18.', tool={'k': 'numberline', 'from': 15, 'to': 25, 'step': 1, 'labels': 'ends', 'marks': [{'at': 18, 'show': '?'}], 'answer': 18}),
         dict(mode='build', prompt='Put counters on the number line to show eighty, eighty-three and eighty-seven.', correct_when='Builds it: 80: 2 marks after 78. 83: 5 marks after 78. 87: 1 mark before 88.', tool={'k': 'numberline', 'from': 78, 'to': 88, 'step': 1, 'labels': 'ends'}),
     ],
     "exit": [

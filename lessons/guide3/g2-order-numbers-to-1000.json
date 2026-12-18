@@ -13,7 +13,7 @@
   {"n": 11, "say": "Compare the hundreds first, then the tens.", "ask": "What is the order, smallest first?", "look_for": {"right": "341, 413, 431", "mistake": "Writing 431 before 413."}},
   {"n": 12, "say": "Check the hundreds digit of each number first.", "ask": "What is the order, smallest first?", "look_for": {"right": "95, 509, 590", "mistake": "Putting 95 last."}},
   {"n": 13, "say": "Heaviest first means the biggest mass first.", "ask": "What is the order, heaviest first?", "look_for": {"right": "540 g, 450 g, 405 g", "mistake": "Putting the lightest first."}},
-  {"n": 14, "say": "Compare the hundreds, not the biggest digit.", "ask": "Is Tiny right?", "look_for": {"right": "No. 84 has no hundreds. 435 is the greatest.", "mistake": "Circles Yes: looks at the biggest digit, not its place."}},
+  {"n": 14, "say": "Compare the hundreds, not the biggest digit.", "ask": "Is Badr right?", "look_for": {"right": "No. 84 has no hundreds. 435 is the greatest.", "mistake": "Circles Yes: looks at the biggest digit, not its place."}},
   {"n": 15, "say": "Ascending means smallest to greatest.", "ask": "Which list is in ascending order?", "look_for": {"right": "a) 123, 132, 213", "mistake": "Circles b): mixes up ascending and descending."}},
   {"n": 16, "say": "Start at the first star and go as far as you can.", "ask": "Which number is smallest?", "look_for": {"right": "125, 152, 215", "mistake": "Puts 152 before 125: does not compare the tens."}},
   {"n": 17, "say": "Compare the hundreds first, then the tens.", "ask": "What is the order, smallest first?", "look_for": {"right": "607, 670, 760", "mistake": "Puts 670 before 607: forgets 0 tens is less than 7 tens."}},

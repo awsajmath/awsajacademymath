@@ -294,20 +294,20 @@
   "answer": "The number is b) 45."
  },
  "exit-1": {
-  "goal": "We decide: is Tiny right? How many in all?",
+  "goal": "We decide: is Reem right? How many in all?",
   "steps": [
    "The first frame has 8. It is not full.",
    "The second frame has 9. It is not full.",
-   "No frame is a ten. Tiny is wrong.",
+   "No frame is a ten. Reem is wrong.",
    "Start at 8. Count on 9: 17.",
    "Count on the last 4: 18, 19, 20, 21.",
-   "So Tiny is not right. There are 21 in all."
+   "So Reem is not right. There are 21 in all."
   ],
   "why": "A frame is a ten only when it is full. 8, 9 and 4 make 21.",
   "say": [
    "A ten must have 10.",
    "8 and 9 are not tens.",
-   "Tiny is not right.",
+   "Reem is not right.",
    "21 in all."
   ],
   "answer": "False: there are 21 in all, not 24."

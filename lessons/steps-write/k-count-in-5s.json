@@ -109,18 +109,18 @@
   "answer": "The missing numbers are 20 and 10."
  },
  "wedo-3": {
-  "goal": "We decide: is Tiny right? True or False.",
+  "goal": "We decide: is Jassim right? True or False.",
   "steps": [
    "Count in 5s: 5, 10, 15.",
    "5 more than 15 is 20.",
-   "Tiny says 21, not 20.",
-   "So Tiny is not right. Circle False."
+   "Jassim says 21, not 20.",
+   "So Jassim is not right. Circle False."
   ],
   "why": "After 15 comes 20. The 5s end in 5 or 0, and 21 ends in 1.",
   "say": [
    "The 5s end in 5 or 0.",
    "After 15 comes 20.",
-   "Tiny is not right."
+   "Jassim is not right."
   ],
   "answer": "False. After 15 comes 20."
  },

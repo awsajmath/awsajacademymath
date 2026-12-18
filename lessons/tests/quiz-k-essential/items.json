@@ -3049,8 +3049,8 @@
        "ccss": [
         "K.CC.A.1"
        ],
-       "prompt": "Tiny counts forwards from 57. Circle the numbers Tiny says.",
-       "form_prompt": "Tiny counts forwards from 57. Circle the numbers Tiny says.",
+       "prompt": "Asma counts forwards from 57. Circle the numbers Asma says.",
+       "form_prompt": "Asma counts forwards from 57. Circle the numbers Asma says.",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
@@ -3070,8 +3070,8 @@
        "paper_answer": "59, 84, 60, 100",
        "answer_full": "59, 84, 60, 100",
        "points": 1,
-       "help": "Tiny counts forwards from 57. Circle the numbers Tiny says.",
-       "read_aloud": "Tiny counts forwards from 57. Circle the numbers Tiny says.",
+       "help": "Asma counts forwards from 57. Circle the numbers Asma says.",
+       "read_aloud": "Asma counts forwards from 57. Circle the numbers Asma says.",
        "model_boxes": false,
        "answer_line": "50 59 16 84 48 60 56 100",
        "scoring": "auto",
@@ -3899,8 +3899,8 @@
        "ccss": [
         "K.MD.A.2"
        ],
-       "prompt": "Tiny says: “The balloon is heavier. It is bigger.” Circle True or False.",
-       "form_prompt": "Tiny says: “The balloon is heavier. It is bigger.” Circle True or False.",
+       "prompt": "Khawla says: “The balloon is heavier. It is bigger.” Circle True or False.",
+       "form_prompt": "Khawla says: “The balloon is heavier. It is bigger.” Circle True or False.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
@@ -3912,8 +3912,8 @@
        "paper_answer": "False",
        "answer_full": "False. The balloon is 1 cube; the ball is 3 cubes.",
        "points": 1,
-       "help": "Tiny says: “The balloon is heavier. It is bigger.” Circle True or False.",
-       "read_aloud": "Tiny says: “The balloon is heavier. It is bigger.” Circle True or False.",
+       "help": "Khawla says: “The balloon is heavier. It is bigger.” Circle True or False.",
+       "read_aloud": "Khawla says: “The balloon is heavier. It is bigger.” Circle True or False.",
        "model_boxes": false,
        "answer_line": "True False",
        "scoring": "auto",
@@ -5244,8 +5244,8 @@
        "ccss": [
         "K.MD.A.2"
        ],
-       "prompt": "Tiny says: “The balloon is heavier. It is bigger.” Circle True or False.",
-       "form_prompt": "Tiny says: “The balloon is heavier. It is bigger.” Circle True or False.",
+       "prompt": "Khawla says: “The balloon is heavier. It is bigger.” Circle True or False.",
+       "form_prompt": "Khawla says: “The balloon is heavier. It is bigger.” Circle True or False.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
@@ -5257,8 +5257,8 @@
        "paper_answer": "False",
        "answer_full": "False. The balloon is 1 cube; the ball is 2 cubes.",
        "points": 1,
-       "help": "Tiny says: “The balloon is heavier. It is bigger.” Circle True or False.",
-       "read_aloud": "Tiny says: “The balloon is heavier. It is bigger.” Circle True or False.",
+       "help": "Khawla says: “The balloon is heavier. It is bigger.” Circle True or False.",
+       "read_aloud": "Khawla says: “The balloon is heavier. It is bigger.” Circle True or False.",
        "model_boxes": false,
        "answer_line": "True False",
        "scoring": "auto",
@@ -5693,8 +5693,8 @@
        "ccss": [
         "K.OA.A.3"
        ],
-       "prompt": "Tiny says 3 + 1 is a bond to 3. Is Tiny right? Circle yes or no.",
-       "form_prompt": "Tiny says 3 + 1 is a bond to 3. Is Tiny right? Circle yes or no. Yes No 3 + 1 = ___",
+       "prompt": "Joud says 3 + 1 is a bond to 3. Is Joud right? Circle yes or no.",
+       "form_prompt": "Joud says 3 + 1 is a bond to 3. Is Joud right? Circle yes or no. Yes No 3 + 1 = ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
@@ -5705,8 +5705,8 @@
        "paper_answer": "No",
        "answer_full": "No. 3 + 1 = 4, not 3. A bond to 3 is e.g. 2 + 1",
        "points": 1,
-       "help": "Tiny says 3 + 1 is a bond to 3. Is Tiny right? Circle yes or no. What is 3 plus 1?",
-       "read_aloud": "Tiny says 3 + 1 is a bond to 3. Is Tiny right? Circle yes or no. What is 3 plus 1?",
+       "help": "Joud says 3 + 1 is a bond to 3. Is Joud right? Circle yes or no. What is 3 plus 1?",
+       "read_aloud": "Joud says 3 + 1 is a bond to 3. Is Joud right? Circle yes or no. What is 3 plus 1?",
        "model_boxes": false,
        "answer_line": "Yes No 3 + 1 = ___",
        "scoring": "auto",

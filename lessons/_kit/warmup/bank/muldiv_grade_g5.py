@@ -19,6 +19,8 @@ numbers, checks the picture against them.
 import ast
 import math
 import re
+
+import tiny_names as TN
 from fractions import Fraction
 
 from .. import items as I
@@ -674,8 +676,10 @@ def g_longdiv(grade, level, sup, rng):
         claim = rng.choice([q, q, q + 1, q - 1, q + 10])
         opts = ['True', 'False']
         ri = 0 if claim == q else 1
-        return mk('g5longdiv', grade, level, f'Tiny says {fmt(n)}{NBSP}÷{NBSP}{d}{NBSP}={NBSP}{claim}. True or false?', choice(opts, ri),
-                  read=f'Tiny says {fmt(n)} divided by {d} equals {claim}. Is Tiny right?',
+        q_ = f'Tiny says {fmt(n)}{NBSP}÷{NBSP}{d}{NBSP}={NBSP}{claim}. True or false?'
+        who = TN.name_for_text(q_)      # the find-the-mistake character: a local name from the problem's own text
+        return mk('g5longdiv', grade, level, q_.replace('Tiny', who), choice(opts, ri),
+                  read=f'{who} says {fmt(n)} divided by {d} equals {claim}. Is {who} right?',
                   mistakes='Guessed. Check with the inverse: multiply back.', say=f'Check: {claim} × {d}. Is it {fmt(n)}?',
                   stuck=f'Multiply {claim} × {d} with the column method and compare with {fmt(n)} (inverse operations).',
                   steps=[('Multiply back.', f'{claim} × {d} = {fmt(claim * d)}'), (f'Is it {fmt(n)}?', 'yes' if ri == 0 else 'no'), (f'Circle {opts[ri]}.', opts[ri])],

@@ -49,8 +49,8 @@ L = dict(
         dict(prompt="Partition 0.137. Complete.", svg=pvd([0, 1, 3, 7], cw=100, r=19), work=fr("0.137 = 0.1 + {B} + {B}"), a="0.03 + 0.007"),
         dict(prompt="Partition 0.137 another way. Complete.", work=fr("0.137 = 0.1 + 0.02 + {B}"), a="0.017"),
         dict(prompt="Write the sum as a decimal.", work=big(f'{sf(7, 10)} + {sf(3, 100)} + {sf(9, 1000)} = {{B}}'), a="0.739"),
-        dict(prompt="Tiny says: “3 ones, 5 tenths and 1 thousandth is 3.51.” Is Tiny right?",
-             svg=svg.speech("Tiny", "3 ones, 5 tenths and|1 thousandth is 3.51", 190), work=yes_no() + fr("The number is {B}"),
+        dict(prompt="Dawood says: “3 ones, 5 tenths and 1 thousandth is 3.51.” Is Dawood right?",
+             svg=svg.speech("Dawood", "3 ones, 5 tenths and|1 thousandth is 3.51", 190), work=yes_no() + fr("The number is {B}"),
              a="No. There are 0 hundredths: 3.501."),
     ],
     youdo=[
@@ -144,10 +144,10 @@ for p, g in zip(L["wedo"], [
     _gd(intro="In this problem we write a fraction sum as a decimal.", point="7 tenths, 3 hundredths, 9 thousandths: one digit in each column, 0.739.",
         say="“Which column does each fraction go in?”", ell="Read each fraction: “7 tenths, 3 hundredths, 9 thousandths.”",
         tier2="Write each digit in a blank chart.", watch="Writing 7.39. Response: “No ones. Tenths start after the point.”", tools=[PV("0.739")]),
-    _gd(intro="In this problem we check Tiny's number.", point="3 ones, 5 tenths, 0 hundredths, 1 thousandth = 3.501. 3.51 has 1 hundredth.",
-        say="“Is there a hundredths digit? What holds the place?”", student="“Tiny is not right. The number is 3.501.”",
-        ell="Frame: “Tiny is not right because ___.”", tier2="Build 3.51 and 3.501 on 2 charts.",
-        watch="Agreeing with Tiny. Response: “Where is the 1 in 3.51? Which column?”", tools=[PV("3.501")]),
+    _gd(intro="In this problem we check Dawood's number.", point="3 ones, 5 tenths, 0 hundredths, 1 thousandth = 3.501. 3.51 has 1 hundredth.",
+        say="“Is there a hundredths digit? What holds the place?”", student="“Dawood is not right. The number is 3.501.”",
+        ell="Frame: “Dawood is not right because ___.”", tier2="Build 3.51 and 3.501 on 2 charts.",
+        watch="Agreeing with Dawood. Response: “Where is the 1 in 3.51? Which column?”", tools=[PV("3.501")]),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
     _gd(intro="In this problem we write the number on the chart.", point="★ 2 tenths, 1 hundredth, 6 thousandths = 0.216.",

@@ -72,7 +72,7 @@ U["post"] = [
       wrong=[("c) or d)", "chose 10 times (6,000), not one tenth (60)")]),
     I("S9", "exam", "Fill in.", work=big("400 ÷ 40 = ", B(10)) + big("70 × 60 = ", B("4,200")), exam="G4 NBT Q1",
       ccss="4.NBT.B.5 4.NBT.B.6", wrong=[("420", "70 × 6"), ("100", "400 ÷ 4")]),
-    I("S10", "explain", "Tiny says this. Is Tiny right? Circle. Then fill in.", svg=speech("Tiny", "58,342 is greater than 58,432."),
+    I("S10", "explain", "Bilal says this. Is Bilal right? Circle. Then fill in.", svg=speech("Bilal", "58,342 is greater than 58,432."),
       work=ch("True", "False", right=1) + frame("Look at the ", BW("hundreds", 9), " first. ", B("58,432"), " is greater."), wide=True,
       rubric="2 = False, the hundreds and 58,432; 1 = False or the reason; 0 = neither."),
 ]

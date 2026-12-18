@@ -61,8 +61,8 @@ L = dict(
              notes="Partners: 1 line up and down, 1 line across, both through the middle. Count 4 equal parts."),
         dict(prompt="Color a quarter of the square.", svg=W(square_x(s=150)), a="color any 1 of the 4 triangles",
              notes="The parts are triangles, but they are 4 equal parts. Color 1: a quarter."),
-        dict(prompt="Tiny colors all 4 parts. Tiny says: “This is a quarter.” Circle True or False.",
-             svg=square_grid(2, 2, shaded=(0, 1, 2, 3), s=140), work=TF, a="False. A quarter is 1 part. Tiny colored the whole."),
+        dict(prompt="Hamad colors all 4 parts. Hamad says: “This is a quarter.” Circle True or False.",
+             svg=square_grid(2, 2, shaded=(0, 1, 2, 3), s=140), work=TF, a="False. A quarter is 1 part. Hamad colored the whole."),
         dict(prompt="Is a quarter colored? Circle Yes or No. Then circle equal or not equal.", svg=rect_parts([1, 2, 1, 3], shaded=(0,), w=240, h=100), work=YN + EQ,
              a="No. The parts are not equal."),
     ],
@@ -101,11 +101,11 @@ L["guide"] = {
     "I Do": """<h4>Teaching route</h4><ol><li>Name the whole: the circle.</li><li>Fold twice; draw on the folds: 4 equal parts.</li><li>Color 1 part: a quarter.</li><li>A rectangle in 4 strips: color 1.</li></ol>
 <h4>Watch for</h4><ul><li><b>Lines not through the middle:</b> “Are the 4 parts equal? Fold and check.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>A draws the lines; B checks: “Are the 4 parts equal?” Then B colors 1 part and says the stem. Swap.</p>
-<h4>Watch for</h4><ul><li><b>Agreeing with Tiny:</b> “How many parts is a quarter? 1.”</li><li><b>Saying yes to unequal parts:</b> “Is one part bigger?”</li></ul>""",
+<h4>Watch for</h4><ul><li><b>Agreeing with Hamad:</b> “How many parts is a quarter? 1.”</li><li><b>Saying yes to unequal parts:</b> “Is one part bigger?”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Paper shapes to fold and a ruler on the tables. Read each question aloud.</p>
 <h4>Skip if overloaded</h4><p>Protect: color 1 of 4 equal parts; split 1 food. Leave “2 different ways” and Majid (★★★) until 1 clean quarter is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Split a rectangle into 4 equal parts and color 1. Shows: makes a quarter.</li><li>Is a quarter colored? Yes. Shows: knows 1 of 4 equal parts.</li></ul>
-<h4>Show call</h4><p>Show Tiny's square with all 4 parts colored: “Is this a quarter? How do you know?” (No: a quarter is 1 of the 4 parts. This is the whole.)</p>""",
+<h4>Show call</h4><p>Show Hamad's square with all 4 parts colored: “Is this a quarter? How do you know?” (No: a quarter is 1 of the 4 parts. This is the whole.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“To show a quarter, I color 1 of the 4 equal parts.” “The parts are equal / not equal.”</p><h4>Support</h4><p>Paper shapes to fold, colored pencils, a ruler.</p>""",
 }
@@ -157,9 +157,9 @@ notes = {
         N("In this problem we color a quarter of the square.", ["Count the triangles: 4.", "Are they equal? Yes.", "Color 1 triangle."],
           "Triangles can be quarters too: 4 equal parts.", "Frame: “1 of 4 equal parts.”", "Fold a paper square corner to corner twice.",
           "Saying triangles cannot be quarters. Response: “Are the 4 parts equal?”", [SHP("square")]),
-        N("In this problem Tiny colors all 4 parts.", ["Count the colored parts: 4.", "A quarter is 1 part.", "Circle False."],
-          "Tiny colored the whole. A quarter is only 1 of the 4 parts.", "Thumbs down for false. Frame: “A quarter is 1 part.”", "Show 1 paper piece next to the whole.",
-          "Agreeing with Tiny. Response: “How many parts is a quarter?”", [SHP("square")]),
+        N("In this problem Hamad colors all 4 parts.", ["Count the colored parts: 4.", "A quarter is 1 part.", "Circle False."],
+          "Hamad colored the whole. A quarter is only 1 of the 4 parts.", "Thumbs down for false. Frame: “A quarter is 1 part.”", "Show 1 paper piece next to the whole.",
+          "Agreeing with Hamad. Response: “How many parts is a quarter?”", [SHP("square")]),
         N("In this problem we check if a quarter is colored.", ["Count the parts: 4.", "Are they equal? No.", "Circle No and not equal."],
           "4 parts, but not equal, so 1 part is not a quarter.", "Frame: “The parts are not equal.”", "Lay the parts on top of each other.",
           "Saying yes because there are 4 parts. Response: “Are they the same size?”", [SHP("rectangle")]),
@@ -243,7 +243,7 @@ _SUP = {
              dict(concrete=["Fold a paper square corner to corner, then the other corners.", "Open it: 4 triangles.", "Stack them: equal. Color 1."],
                   visual=["Count the 4 triangles in the picture.", "Color 1 triangle."], say="“4 equal triangles. 1 triangle is a quarter.”", tools=[SHP("square"), FB()]),
              dict(concrete=["Fold a paper square into 4 and color all 4 parts.", "Fold another and color 1 part.", "Compare: only 1 part is a quarter."],
-                  visual=["Count the colored parts: 4.", "A quarter is 1 part. 4 parts is the whole."], say="“Tiny colored the whole. A quarter is just 1 part.”",
+                  visual=["Count the colored parts: 4.", "A quarter is 1 part. 4 parts is the whole."], say="“Hamad colored the whole. A quarter is just 1 part.”",
                   tools=[FB(4), FB(1)]),
              _eq("rectangle", False)],
     "youdo": [_q("circle"), _q("square"), dict(_q("square", ask="split"), concrete=["Give a square of paper (the sandwich).", "Fold it in half, then in half again.", "Draw on the folds: 4 equal parts."]),
@@ -395,7 +395,7 @@ set_nopencil(L, {
     "wedo": [
         dict(mode='build', prompt='Use paper to split the pizza into quarters.', correct_when='Builds it: 2 lines through the middle: 4 equal parts', tool={'k': 'partition', 'shape': 'circle', 'parts': 4}),
         dict(mode='build', prompt='Use paper to show a quarter of the square.', correct_when='Builds it: color any 1 of the 4 triangles', tool={'k': 'partition', 'shape': 'square', 'parts': 4, 'shade': 1}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): False. A quarter is 1 part. Tiny colored the whole.', tool={'k': 'partition', 'shape': 'square', 'parts': 4, 'unequal': True, 'shade': 1}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Hamad right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): False. A quarter is 1 part. Hamad colored the whole.', tool={'k': 'partition', 'shape': 'square', 'parts': 4, 'unequal': True, 'shade': 1}),
         dict(mode='hold_up', card='yesno', prompt='Show yes or no: is a quarter colored?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): No. The parts are not equal.', tool={'k': 'partition', 'shape': 'rectangle', 'parts': 4, 'unequal': True, 'shade': 1}),
     ],
     "youdo": [

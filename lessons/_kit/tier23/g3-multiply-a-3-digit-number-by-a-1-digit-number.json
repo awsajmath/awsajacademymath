@@ -12,7 +12,7 @@
   "37395a4cf5": "Say it first: ones, then tens, then hundreds. Class repeats with 213 × 3 (no exchange).",
   "a94ea68ebc": "Smaller: 43 × 4 first (ones, then tens). Then 243 × 4.",
   "011a088fc0": "Give the first step: ones 1 × 3 = 3 is written. Student does tens, then hundreds.",
-  "5ecad85a9d": "Prerequisite first: 15 tens is 150. Then 150 × 3.",
+  "0aba5a4a2f": "Prerequisite first: 15 tens is 150. Then 150 × 3.",
   "503762b5d5": "Pattern first: 3 × 3, 10 × 3, 200 × 3. Then 213 × 3.",
   "3869794a65": "Give the first step: 6 × 4 = 24, write 4, exchange 2 is written. Student does tens, then hundreds.",
   "705aa14371": "Give the first step: ones and tens are done (60). Student does the hundreds and adds the 2.",
@@ -24,7 +24,7 @@
   "5e7bfa6e67": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "8d25084e85": "Give the first step: ones 2 × 4 = 8 is written. Student does tens, then hundreds.",
   "117e94168a": "Give the first step: 6 × 5 = 30, write 0, exchange 3 is written. Student does tens, then hundreds.",
-  "cc61b58169": "Prerequisite first: 0 × 3 = 0. Then check the tens of 301 × 3.",
+  "5cc22608ea": "Prerequisite first: 0 × 3 = 0. Then check the tens of 301 × 3.",
   "f0318b2b4f": "Fewer: check Rashid only (200 × 5 = 1,000). Then check Talal.",
   "457bd1a244": "Smaller: 12 × 7 first. Then 112 × 7."
  }

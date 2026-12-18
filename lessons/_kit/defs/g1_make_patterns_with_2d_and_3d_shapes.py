@@ -1,7 +1,7 @@
 """Grade 1 · Make patterns with 2D and 3D shapes.
 Sources: WRM Y2 Autumn Block 3 Step 12 (Make patterns with 2-D and 3-D shapes): teaching slides, worksheet, TA
 pre-teach, true or false, and its Guide D teaching guide (Curriculum Hub). Slides give the I Do / We Do (what repeats,
-the next shape, the shape in a position, draw a pattern, Tiny's mistake), the worksheet gives the You Do (draw the next
+the next shape, the shape in a position, draw a pattern, Laith's mistake), the worksheet gives the You Do (draw the next
 shape, the missing shape, the 10th shape, choose the row that shows a pattern), the Guide D exit ticket gives the Exit.
 Simplified for SPED / ELL: repeating patterns only (AB, AAB, ABB, ABC) with 2D shapes and 3D solids, and patterns that
 change color, size or turn. Symmetrical patterns (WRM slides 14 to 17) are left for later."""
@@ -70,10 +70,10 @@ L = dict(
         dict(prompt="Draw the next 2 shapes.", wide=True, svg=strip([S(RECT, "blue"), SQ_B, S(TRI, "blue"), S(RECT, "blue"), SQ_B, S(TRI, "blue"), S(RECT, "blue"), "?", "?"], size=66),
              a="square, triangle",
              notes="All shapes are blue, so look at the shape, not the color. Say the pattern together: “rectangle, square, triangle.” ASK: “What comes after a rectangle?”"),
-        dict(prompt="Tiny's pattern goes cube, cone, sphere, then repeats. Circle the mistake.", wide=True,
+        dict(prompt="Laith's pattern goes cube, cone, sphere, then repeats. Circle the mistake.", wide=True,
              svg=strip([("cube", "yellow"), ("cone", "pink"), ("sphere", "red"), ("cube", "yellow"), ("pyramid", "pink"), ("sphere", "red")], size=72, letters=True),
              work=choices(["A", "B", "C", "D", "E", "F"]), a="E: a pyramid, not a cone.",
-             notes="Say Tiny's pattern aloud. Touch each solid: “cube, cone, sphere, cube, ...” ASK: “Is that a cone?” (No, it is a pyramid.)"),
+             notes="Say Laith's pattern aloud. Touch each solid: “cube, cone, sphere, cube, ...” ASK: “Is that a cone?” (No, it is a pyramid.)"),
         dict(prompt="What is the next shape? Circle it.", wide=True,
              svg=strip([CIR_B, S("circle", "blue", s=0.5), S("circle", "blue", s=0.5), CIR_B, S("circle", "blue", s=0.5), S("circle", "blue", s=0.5), "?"], size=72),
              work=choices(["big circle", "small circle"]), a="big circle",
@@ -178,7 +178,7 @@ for p, g in zip(L["wedo"], [
         tools=[PM("ABC", "shape"), SH("rectangle", "square", "triangle")], point="Same color: look at the shape.", say="“What comes after a rectangle?”",
         student="“The next shapes are a square and a triangle.”", ell="Frame: “After a ___ comes a ___.”", tier2="Build it with blue tiles and add the next 2.",
         watch="Drawing a rectangle again. Response: “Say the repeating part. What comes after a rectangle?”"),
-    _gd(intro="In this problem we check Tiny's pattern.", steps=["Say Tiny's pattern: cube, cone, sphere.", "Check each solid.", "E is a pyramid, not a cone.", "Circle E."],
+    _gd(intro="In this problem we check Laith's pattern.", steps=["Say Laith's pattern: cube, cone, sphere.", "Check each solid.", "E is a pyramid, not a cone.", "Circle E."],
         tools=[S3("cube", "cone", "sphere", "square pyramid"), PM("ABC", mistake=5)], point="Check each shape against the repeating part.", say="“Is that a cone?”",
         student="“E is wrong. It should be a cone.”", ell="Frame: “___ is wrong. It should be a ___.”", tier2="Hold the real cone and pyramid side by side.",
         watch="Thinking the pattern is right (pink like the cone). Response: “Look at the shape, not the color.”"),
@@ -254,7 +254,7 @@ add_support(L, {
         S(["Lay out the solids: cube, sphere, cylinder, cube ...", "Touch and count: 1st, 2nd, 3rd, 4th.", "The 4th is a cube."], ["Number each shape in the picture.", "Point to number 4."],
           "“Count from the first. The 4th is a cube.”", [SH3(["cube", "sphere", "cylinder"]), {"k": "numbertrack", "from": 1, "to": 6}]),
         _pat("rectangle, square, triangle", "square, then a triangle", [_PM("ABC", "shape"), SH2(["rectangle", "square", "triangle"])]),
-        S(["Lay out the solids: cube, cone, sphere, cube, pyramid, sphere.", "Say Tiny's rule as you touch each one.", "The 5th does not match: a pyramid."], ["Write the rule under each shape: cube, cone, sphere ...", "Circle the one that does not match."],
+        S(["Lay out the solids: cube, cone, sphere, cube, pyramid, sphere.", "Say Laith's rule as you touch each one.", "The 5th does not match: a pyramid."], ["Write the rule under each shape: cube, cone, sphere ...", "Circle the one that does not match."],
           "“Say the rule. Find the one that breaks it.”", [SH3(["cube", "cone", "sphere", "square pyramid"]), _PM("ABC", mistake=5)]),
         _pat("big, small, small", "big circle", [_PM("ABB", "shape")], real="big and small paper circles"),
     ],

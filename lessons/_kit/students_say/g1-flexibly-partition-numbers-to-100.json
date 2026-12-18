@@ -15,17 +15,17 @@
   "3063ad11e4": "I exchange 1 ten / for 10 ones. / The number *stays the same*. | 3 tens and [17] ones. / 47 = 30 + [17].",
   "aa8f9d2e42": "3 tens and 12 ones. / *Tens and ones* together. | 42 = 30 + [12].",
   "081bdc09f2": "64 has 6 tens. / I use 5 tens. / 1 ten joins *the ones*. | 10 + 4 = 14. / 64 = 50 + [14].",
-  "5eb0c00f12": "40 + 6 is 46, / not 56. / *Check* the ones. | It is [false]. / 56 = 40 + [16].",
+  "5360b72254": "40 + 6 is 46, / not 56. / *Check* the ones. | It is [false]. / 56 = 40 + [16].",
   "1bd1880db5": "1 ten and 17 ones. / *Tens and ones* together. | 27 = 10 + [17].",
   "f6d31a8a75": "2 tens and 16 ones. / *Tens and ones* together. | 36 = 20 + [16].",
   "c468a62e4a": "I exchange 1 ten / for 10 ones. / The number *stays the same*. | 53 = 50 + [3]. / 53 = 40 + [13].",
-  "b55cad56ea": "3 tens and 4 tens / is *7 tens*. | 30 + 40 = [70], / not 74. / It is [false].",
+  "9f3f02a63a": "3 tens and 4 tens / is *7 tens*. | 30 + 40 = [70], / not 74. / It is [false].",
   "932ad1d499": "38 has 3 tens. / I use 2 tens. / 1 ten joins *the ones*. | 10 + 8 = 18. / 38 = 20 + [18].",
   "09adc4b683": "I exchange 1 ten / for 10 ones. / The number *stays the same*. | 45 = 40 + [5]. / 45 = 30 + [15].",
   "db27282bda": "I exchange 1 ten / for 10 ones. / The number *stays the same*. | 63 = 50 + [13]. / 63 = 40 + [23].",
   "dbd5a3ebe3": "Each way / must *make 52*. | I circle [40 + 12], / [30 + 22] and [20 + 32]. / 50 + 20 is [70].",
   "edf491c7e4": "2 tens and 15 ones. / *Tens and ones* together. | 20 + 15 = [35]. / I circle [b].",
   "bd646dad2a": "81 is 8 tens. / 21 uses 2 tens. / *6 tens* are left. | 81 = [60] + 21.",
-  "e7fd8d6ec4": "2 tens and 13 ones. / *Tens and ones* together. | 20 + 13 = [33], / not 213. / It is [false]."
+  "fb2326bb9d": "2 tens and 13 ones. / *Tens and ones* together. | 20 + 13 = [33], / not 213. / It is [false]."
  }
 }

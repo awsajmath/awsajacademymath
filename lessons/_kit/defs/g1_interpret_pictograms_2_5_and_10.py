@@ -68,7 +68,7 @@ L = dict(
         dict(stars=2, prompt="Circle all the sports chosen by more than 20 children.", svg=SPORT, work=choices(["football", "tennis", "golf", "rugby"]),
              a="football and rugby"),
         dict(stars=3, prompt="Find how many children voted in total. Write the number sentence.", svg=SPORT_S, work=True, a="30 + 20 + 15 + 25 = 90 children"),
-        dict(stars=3, prompt="Tiny says: “There are 4 tiger symbols, so there are 4 tigers.” Is Tiny right? Explain why.", svg=CATS,
+        dict(stars=3, prompt="Esraa says: “There are 4 tiger symbols, so there are 4 tigers.” Is Esraa right? Explain why.", svg=CATS,
              work=yes_no() + fr("4 symbols = {S} tigers"), a="No. 1 symbol = 2 big cats: 2, 4, 6, 8 tigers."),
     ],
     exit=[
@@ -162,8 +162,8 @@ attach(L, {
         N("In this problem we find the total.", "★★★ 30 + 20 + 15 + 25 = 90.", ["Write each row: 30, 20, 15, 25.", "30 + 20 = 50.", "15 + 25 = 40.", "50 + 40 = 90."],
           "Frame: “90 children voted.”", "Pair numbers that make 10s.", "Adding circles (9). Response: “Add children, not circles.”",
           tell="“Find each row first. Then add.”", reveals="Totals with a key. Skip if overloaded.", tools=[PT([30, 20, 15, 25])]),
-        N("In this problem we check Tiny's idea.", "★★★ 1 symbol = 2 big cats, so 4 symbols represent 8 tigers.", ["Read the key: 2.", "Count in 2s: 2, 4, 6, 8.", "Circle No."],
-          "Frame: “No. 4 symbols represent 8 tigers.”", "2 cubes on each star.", "Agreeing with Tiny. Response: “What does the key say?”",
+        N("In this problem we check Esraa's idea.", "★★★ 1 symbol = 2 big cats, so 4 symbols represent 8 tigers.", ["Read the key: 2.", "Count in 2s: 2, 4, 6, 8.", "Circle No."],
+          "Frame: “No. 4 symbols represent 8 tigers.”", "2 cubes on each star.", "Agreeing with Esraa. Response: “What does the key say?”",
           tell="“Always read the key.”", reveals="Uses the key, not the count of symbols. Skip if overloaded.", tools=[SC(2, 10)]),
     ],
     "exit": [
@@ -318,7 +318,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='fingers', prompt='Show the answer on your fingers or a card.', choices=[9, 10, 11], answer=10, correct_when='Shows 10 after the steps: 25 − 15 = 10 more', tool={'k': 'barmodel', 'mode': 'compare', 'bars': [{'label': 'rugby', 'value': 25}, {'label': 'golf', 'value': 15}], 'diff': '?', 'answer': 10}),
         dict(mode='tap', card='word', prompt='Point to all the sports chosen by more than 20 children.', choices=['football', 'tennis', 'golf', 'rugby'], answers=['football', 'rugby'], correct_when='Points to football and rugby', tool={'k': 'numberline', 'from': 0, 'to': 40, 'step': 10, 'labels': 'all', 'label': 'Count in 10s'}),
         dict(mode='hold_up', card='number', prompt='Show the number with your number cards.', choices=[89, 90, 91], answer=90, correct_when='Shows 90 after the steps: 30 + 20 + 15 + 25 = 90 children', tool={'k': 'barmodel', 'mode': 'partwhole', 'whole': '?', 'parts': [30, 20, 15, 25], 'answer': 90}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. 1 symbol = 2 big cats: 2, 4, 6, 8 tigers.', tool={'k': 'numberline', 'from': 0, 'to': 10, 'step': 2, 'labels': 'all', 'label': 'Count in 2s'}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Esraa right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. 1 symbol = 2 big cats: 2, 4, 6, 8 tigers.', tool={'k': 'numberline', 'from': 0, 'to': 10, 'step': 2, 'labels': 'all', 'label': 'Count in 2s'}),
     ],
     "exit": [
         dict(mode='hold_up', card='number', prompt='Show how many children chose cheese with your number cards.', choices=[19, 20, 21], answer=20, correct_when='Shows 20 (the number cards): 20 children', tool={'k': 'numberline', 'from': 0, 'to': 25, 'step': 5, 'labels': 'all', 'label': 'Count in 5s'}),

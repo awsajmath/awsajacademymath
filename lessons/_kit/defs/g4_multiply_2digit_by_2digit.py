@@ -11,7 +11,7 @@ from defs._g4_fractions import col
 from defs._w07_g4 import lmul, area
 
 M = lambda *a, **k: lmul(*a, xrow=True, **k)   # dashed strip under each partial product for exchanged digits
-TINY = lambda name, t: says_t(name, t, w=360, fs=24)
+SAYS = lambda name, t: says_t(name, t, w=360, fs=24)
 
 L = dict(
     id="G4_Multiply_2digit_by_2digit", warm_h=30, check_h=46,
@@ -50,7 +50,7 @@ L = dict(
              notes="SAY: 'Area model first: 600, 40, 30 and 2.' Then the column method: 32 × 1 = 32. SAY: 'Now the 2 tens. I write a placeholder 0 first.' 32 × 2 = 64 next to the 0: 640. Add: 672. Point: the two rows of the column method are the two rows of the area model."),
         dict(prompt="43 × 26", svg=M("43", "26"), a="43 × 6 = 258, 43 × 20 = 860, 258 + 860 = 1,118",
              notes="THINK ALOUD: '3 × 6 = 18. Write 8, exchange the 1 ten.' 4 × 6 = 24, + 1 = 25: 258. 'Placeholder 0 for the tens row.' 3 × 2 = 6, 4 × 2 = 8: 860. Add: 1,118. ASK: 'Estimate: 40 × 30 = 1,200. Is 1,118 sensible?'"),
-        dict(prompt="Saad says 28 × 41 = 140. Is Saad right?", svg=row(M("28", "41", "28", "112", "140", write=False), TINY("Saad", "28 × 41 = 140"), gap=30),
+        dict(prompt="Saad says 28 × 41 = 140. Is Saad right?", svg=row(M("28", "41", "28", "112", "140", write=False), SAYS("Saad", "28 × 41 = 140"), gap=30),
              work=yes_no() + f'<p class="frame">28 × 41 = {BOX}</p>', a="No. Estimate 30 × 40 = 1,200. Saad forgot the placeholder 0: 28 × 40 = 1,120, so 28 + 1,120 = 1,148",
              notes="ASK: 'Estimate first: 30 × 40 = 1,200. Can the answer be 140?' Point to the second row: 112. SAY: 'Saad multiplied by 4, not 40. The 4 is 4 tens.' Redo: 1,120. Total 1,148."),
     ],
@@ -73,9 +73,9 @@ L = dict(
         dict(stars=1, prompt="24 × 12", svg=M("24", "12"), a="48 + 240 = 288"),
         dict(stars=2, prompt="45 × 32", svg=M("45", "32"), a="90 + 1,350 = 1,440"),
         dict(stars=2, prompt="67 × 24", svg=M("67", "24"), a="268 + 1,340 = 1,608"),
-        dict(stars=2, prompt="Tiny says 36 × 24 = 844. Find the mistake.", svg=row(M("36", "24", "124", "720", "844", write=False), TINY("Tiny", "36 × 24 = 844"), gap=30),
+        dict(stars=2, prompt="Majid says 36 × 24 = 844. Find the mistake.", svg=row(M("36", "24", "124", "720", "844", write=False), SAYS("Majid", "36 × 24 = 844"), gap=30),
              work=f'<p class="frame">The mistake is {BOX}</p><p class="frame">36 × 24 = {BOX}</p>',
-             a="Tiny forgot to exchange: 36 × 4 = 144, not 124. 144 + 720 = 864"),
+             a="Majid forgot to exchange: 36 × 4 = 144, not 124. 144 + 720 = 864"),
         dict(stars=3, prompt="A school trip uses 28 buses. Each bus holds 52 students. How many students can go?", svg=M("52", "28"),
              work=f'<p class="frame">{BOX} students</p>', a="52 × 28 = 416 + 1,040 = 1,456 students"),
         dict(stars=3, prompt="A hall floor has 38 rows of tiles. There are 64 tiles in each row. How many tiles?", svg=M("64", "38"),
@@ -186,7 +186,7 @@ for p, g in zip(L["youdo"], [
         steps="1. Estimate 70 × 20 = 1,400. 2. 67 × 4 = 268. 3. 67 × 20 = 1,340. 4. Add: 1,608.",
         tell="“Check your answer against the estimate.”", ell="Frame: “67 times 4 is ___.”",
         tier2="Multiplication chart for 7 × 4 and 6 × 4.", watch="Forgetting the exchanged 2. Response: “6 × 4 = 24, plus 2.”"),
-    _gd(point="★★ Find the missing exchange.", student="“Tiny forgot to exchange. 36 × 4 is 144.”",
+    _gd(point="★★ Find the missing exchange.", student="“Majid forgot to exchange. 36 × 4 is 144.”",
         steps="1. Check each row. 2. 36 × 4 = 144, not 124. 3. 144 + 720 = 864.",
         tell="“Check each partial product.”", ell="Frame: “The mistake is ___.”",
         tier2="Area model: 30 × 4 = 120 and 6 × 4 = 24.", watch="Saying the tens row is wrong. Response: “Check 36 × 2 tens: 720 is right.”"),
@@ -253,7 +253,7 @@ intros(L,
           "In this problem we find the missing digits.", "In this problem we estimate, then multiply."],
     youdo=["In this problem we use facts we know.", "In this problem we use the area model.",
            "In this problem we multiply 24 by 12.", "In this problem we multiply 45 by 32.",
-           "In this problem we multiply 67 by 24.", "In this problem we find Tiny's mistake.",
+           "In this problem we multiply 67 by 24.", "In this problem we find Majid's mistake.",
            "In this problem we find how many students can go.", "In this problem we multiply a 3-digit number by 47."],
     exit=["In this problem we multiply 23 by 14.", "In this problem we explain why Khadija is wrong."])
 fit_boxes(L)
@@ -322,7 +322,7 @@ _add_support(L, {
              [{"k": "multchart", "hit": [8, 7]}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": "560"}]),
         _mul(31, 12), _mul(24, 12), _mul(45, 32), _mul(67, 24),
         _sup(["Build 36 × 4 with base 10: 12 tens and 24 ones.", "Swap 20 ones for 2 tens: 14 tens, 4 ones = 144, not 124.", "144 + 720 = 864."],
-             ["Area model: 30 × 4 = 120 and 6 × 4 = 24: 144.", "Ring the 124 in Tiny's working: the exchanged 2 is missing."], "“Check each partial product.”", [CX(36, 24), AR(4, 36)]),
+             ["Area model: 30 × 4 = 120 and 6 × 4 = 24: 144.", "Ring the 124 in Majid's working: the exchanged 2 is missing."], "“Check each partial product.”", [CX(36, 24), AR(4, 36)]),
         _mul(52, 28),
         _sup(["Estimate: 400 × 50 = 20,000.", "Ones row: 356 × 7 = 2,492.", "Tens row: placeholder 0, 356 × 4 tens = 14,240. Add: 16,732."],
              ["Area model: 300, 50 and 6 across; 40 and 7 down. 6 parts, then add."], "“Same method, one more digit: ones row, placeholder 0, tens row, add.”",

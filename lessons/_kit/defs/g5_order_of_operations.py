@@ -74,11 +74,11 @@ L = dict(
              notes="Partner A writes 1 and 2 in the circles (brackets first). Partner B works it out: 2 + 1 = 3, then 3 × 3 = 9. Say: 'Brackets come first, so I do 2 + 1.'"),
         dict(prompt="Number the steps. Then work it out.", svg=Q("20 − 12 ÷ 4"), work="", a="Step 1: 12 ÷ 4 = 3. Step 2: 20 − 3 = 17.",
              notes="ASK: '÷ or − first?' (÷ has greater priority). 12 ÷ 4 = 3, then 20 − 3 = 17. Watch for 20 − 12 = 8, 8 ÷ 4 = 2."),
-        dict(prompt="Tiny says 10 + 6 × 2 = 32. Is Tiny correct? Add brackets to make 32.",
+        dict(prompt="Lulwa says 10 + 6 × 2 = 32. Is Lulwa correct? Add brackets to make 32.",
              svg=_w(expr("10 + 6 × 2", step_nums=ops_blank("10 + 6 × 2"))),
              work=f'{choices(["Yes", "No"])}<p class="frame">10 + 6 × 2 = {SBOX}</p><p class="frame">Brackets: 10 + 6 × 2 = 32</p>',
              a="No. 10 + 6 × 2 = 22. (10 + 6) × 2 = 32.",
-             notes="ASK: 'Which is higher on the pyramid, + or ×?' Do 6 × 2 first: 12, then 10 + 12 = 22. Tiny worked left to right. 'Where do brackets make 32?' (10 + 6) × 2 = 16 × 2 = 32. Students draw the blue brackets."),
+             notes="ASK: 'Which is higher on the pyramid, + or ×?' Do 6 × 2 first: 12, then 10 + 12 = 22. Lulwa worked left to right. 'Where do brackets make 32?' (10 + 6) × 2 = 16 × 2 = 32. Students draw the blue brackets."),
         dict(prompt="+ and − are on the same level. Work left to right.", svg=Q("10 − 3 + 4"), work="", a="Step 1: 10 − 3 = 7. Step 2: 7 + 4 = 11.",
              notes="SAY: '+ and − share a level. Same level: left to right.' 10 − 3 = 7, then 7 + 4 = 11. Watch for 3 + 4 = 7 first, giving 3 (thinking + always comes before −)."),
     ],
@@ -123,12 +123,12 @@ L["guide"] = {
     "I Do": """<h4>Teaching route</h4><ol><li>Dhiyab's apples: 6 × 5 + 1 does not match “1 more in each bag”.</li><li>Brackets: 6 × (5 + 1) = 36 and 6 × 5 + 1 = 31.</li><li>Teach the priority pyramid as the reference.</li><li>Counters: do the highest-priority part first.</li><li>Contrast: 8 − 2 × 3 and (8 − 2) × 3.</li><li>Then insert brackets and word problems.</li></ol>
 <h4>Watch for</h4><ul><li><b>Left to right every time (2 + 5 × 2 = 14):</b> “Which is higher on the pyramid?”</li><li><b>Ignoring brackets:</b> “Brackets are at the top. Do inside first.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A numbers the steps, partner B works them out; swap. Stem: “The ___ has greater priority, so I do it first.”</p>
-<h4>Watch for</h4><ul><li><b>10 + 6 × 2 = 32 (Tiny):</b> do 6 × 2 first: 22.</li><li><b>10 − 3 + 4 = 3:</b> “+ and − share a level. Left to right: 7, then 11.”</li></ul>
+<h4>Watch for</h4><ul><li><b>10 + 6 × 2 = 32 (Lulwa):</b> do 6 × 2 first: 22.</li><li><b>10 − 3 + 4 = 3:</b> “+ and − share a level. Left to right: 7, then 11.”</li></ul>
 <h4>If stuck</h4><p>Forced choice with the pyramid: “× or + first?” Then explain.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Students write 1, 2 (3) in the orange circles before calculating.</p>
 <h4>Skip if overloaded</h4><p>Protect: × ÷ before + −, and brackets first, proven with counters. Reduce or skip: the ★★★ word problems until the core order is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>25 + 9 × 13 = 142 (× first). Shows: applies × before +.</li><li>(5 + 5) × 5 = 50. Shows: uses brackets to control the order.</li></ul>
-<h4>Show call</h4><p>Tiny: 4 + 6 × 3 = 30. “Do you agree? How do you make it correct?” (Add brackets: (4 + 6) × 3 = 30; without them = 22.)</p>""",
+<h4>Show call</h4><p>Lulwa: 4 + 6 × 3 = 30. “Do you agree? How do you make it correct?” (Add brackets: (4 + 6) × 3 = 30; without them = 22.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“The ___ has greater priority, so I do it first.” · “Brackets come first, so I do ___.”</p><h4>Support</h4><p>Keep a printed priority pyramid on every table. Brackets are always blue.</p>""",
 }
@@ -174,9 +174,9 @@ for p, g in zip(L["wedo"], [
         ell="Point to ÷ on the pyramid and say “divide is higher”. Frame: “The ÷ has greater priority.”",
         tier2="Ring 12 ÷ 4 and write 3 under it before the next step.",
         watch="20 − 12 = 8, 8 ÷ 4 = 2."),
-    _gd(point="Spot the left-to-right error and fix it with brackets.", say="“Do you agree with Tiny? How can we make 32?”", student="“Tiny is wrong. 6 × 2 is first, so it is 22.”",
-        ell="Frame: “Tiny is wrong because ___ is first.” Partners rehearse.",
-        watch="Agreeing with Tiny (working left to right too). Say: “Check the pyramid. + or × first?”",
+    _gd(point="Spot the left-to-right error and fix it with brackets.", say="“Do you agree with Lulwa? How can we make 32?”", student="“Lulwa is wrong. 6 × 2 is first, so it is 22.”",
+        ell="Frame: “Lulwa is wrong because ___ is first.” Partners rehearse.",
+        watch="Agreeing with Lulwa (working left to right too). Say: “Check the pyramid. + or × first?”",
         reveals="Uses brackets to control the order.", tier2="Counters: 10 blue and 6 × 2 red, then (10 + 6) × 2."),
     _gd(point="+ and − share a level: left to right.", say="“Same level: left to right.”",
         ell="Gesture: finger sweeps left to right. Frame: “+ and − are on the same level, so I go left to right.”",
@@ -295,7 +295,7 @@ upgrade(L, {
     "wedo": [
         dict(intro="In this problem we number the steps with brackets.", steps=["Brackets first: write 1 under +.", "2 + 1 = 3.", "Then 3 × 3 = 9."], tools=[ARR(3, 3)]),
         dict(intro="In this problem ÷ and − are in one calculation.", steps=["÷ is higher: write 1 under ÷.", "12 ÷ 4 = 3.", "Then 20 − 3 = 17."], tools=[NL(0, 20)]),
-        dict(intro="In this problem we check Tiny's answer.", steps=["× first: 6 × 2 = 12.", "10 + 12 = 22, not 32.", "Brackets: (10 + 6) × 2 = 32."], tools=[ARR(2, 16)]),
+        dict(intro="In this problem we check Lulwa's answer.", steps=["× first: 6 × 2 = 12.", "10 + 12 = 22, not 32.", "Brackets: (10 + 6) × 2 = 32."], tools=[ARR(2, 16)]),
         dict(intro="In this problem + and − are on one level.", steps=["Same level: left to right.", "10 − 3 = 7.", "7 + 4 = 11."], tools=[NL(0, 12)]),
     ],
     "youdo": [

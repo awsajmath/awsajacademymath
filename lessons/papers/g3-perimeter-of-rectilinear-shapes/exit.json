@@ -45,10 +45,10 @@
   {
    "id": "G3_Perimeter_of_rectilinear_shapes-exit-2",
    "n": 2,
-   "prompt": "Look at the shape in problem 1. Tiny adds 5 of its sides. Tiny says: “That is the perimeter.” Circle True or False.",
+   "prompt": "Look at the shape in problem 1. Lulwa adds 5 of its sides. Lulwa says: “That is the perimeter.” Circle True or False.",
    "kind": "text",
    "answer_line": "True False",
-   "read_aloud": "Say: \"Look at the shape in problem 1. Tiny adds 5 of its sides. Tiny says: “That is the perimeter.” Circle True or False.\"",
+   "read_aloud": "Say: \"Look at the shape in problem 1. Lulwa adds 5 of its sides. Lulwa says: “That is the perimeter.” Circle True or False.\"",
    "ccss": "3.MD.D.8",
    "source_lesson": {
     "title": "Perimeter of rectilinear shapes",
@@ -59,7 +59,7 @@
    "answer_full": "False. The shape has 6 sides: add all 6.",
    "work": "<p class=\"frame\"><span class=\"pick\">True</span> <span class=\"pick\">False</span></p>",
    "teacher": {
-    "introduce": "In this problem we check Tiny.",
+    "introduce": "In this problem we check Lulwa.",
     "ell": "Read the question aloud.",
     "tier2": "Read aloud."
    }

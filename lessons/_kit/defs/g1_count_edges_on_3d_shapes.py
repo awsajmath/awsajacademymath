@@ -68,9 +68,9 @@ L = dict(
              work=choices(["A", "B", "C"]), a="B. The red lines are the edges. A shows the vertices. C shows faces.",
              notes="ASK: 'What is an edge?' A: the circles are corners (vertices). B: the red lines are where 2 faces meet (edges). "
                    "C: the crosses are on faces. SAY: 'An edge is a line. A vertex is a point. A face is flat.'"),
-        dict(prompt="Tiny says a cube has 9 edges. Agree?", svg=mh(solid("cube", 160, "blue"), 30),
-             work=yes_no() + edges("cube"), a="No. Tiny did not count the 3 dashed edges at the back. A cube has 12 edges.",
-             notes="ASK: 'Do you agree with Tiny?' Count the solid lines together: 9. Point to the dashed lines: 'These edges are at the back.' "
+        dict(prompt="Luay says a cube has 9 edges. Agree?", svg=mh(solid("cube", 160, "blue"), 30),
+             work=yes_no() + edges("cube"), a="No. Luay did not count the 3 dashed edges at the back. A cube has 12 edges.",
+             notes="ASK: 'Do you agree with Luay?' Count the solid lines together: 9. Point to the dashed lines: 'These edges are at the back.' "
                    "9 + 3 = 12. Check on a real cube: top 4, bottom 4, sides 4."),
         dict(prompt="Count the edges of a triangle-based pyramid.",
              svg=mh(svg.side_by_side(edged("tetra", 170, "pale", "groups"), key3(("bottom", "sides"), (BLUE, GREEN)), gap=40), 32),
@@ -125,7 +125,7 @@ L["guide"] = {
 <h4>Routine</h4><p>Touch it, sticker it, say it, write it.</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>Recap faces: a cuboid has 6.</li><li>Define an edge: trace where 2 faces meet.</li><li>Count a cuboid top, bottom, sides: 12.</li><li>Sticker each edge of a pyramid: 8.</li><li>Then reason: dashed edges, curved edges, a sphere has 0.</li></ol>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A traces each edge, partner B puts on a sticker and counts aloud; swap.</p>
-<h4>Watch for</h4><ul><li><b>Only the edges in front (Tiny: 9):</b> “Count the dashed edges too.”</li><li><b>Counting an edge twice:</b> sticker each edge, or count top, bottom, sides.</li><li><b>The outline taken for an edge (“a cylinder has 4 edges”):</b> “Do 2 faces meet there?”</li><li><b>Edge, face, vertex mixed up:</b> “An edge is a line. A vertex is a point. A face is flat.”</li></ul>""",
+<h4>Watch for</h4><ul><li><b>Only the edges in front (Luay: 9):</b> “Count the dashed edges too.”</li><li><b>Counting an edge twice:</b> sticker each edge, or count top, bottom, sides.</li><li><b>The outline taken for an edge (“a cylinder has 4 edges”):</b> “Do 2 faces meet there?”</li><li><b>Edge, face, vertex mixed up:</b> “An edge is a line. A vertex is a point. A face is flat.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Real solids on every table: cube, cuboid, square-based and triangle-based pyramid, cylinder, cone, sphere. Stickers or small dots of play dough to mark edges.</p>
 <h4>Skip if overloaded</h4><p>Protect: count a cube and a cuboid with a system, the sphere (0) and Huda's cube and cuboid. Leave Yousef's rule and the ordering task until counting is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>A triangular prism has 9 edges. Shows: counts with a system, including the dashed edges.</li><li>“All 3D shapes have an even number of edges”: false, the prism has 9. Shows: reasons with an example.</li></ul>
@@ -169,9 +169,9 @@ for p, g in zip(L["wedo"], [
     _gd(intro="Find the cube that shows its edges.", point="Edges are lines, vertices are points, faces are flat.", say="“What is an edge? Is it a line, a point or a flat face?”",
         student="“B shows the edges. The red lines are where 2 faces meet.”", ell="Word cards: edge (line), vertex (point), face (flat). Match them to A, B, C.",
         tier2="Trace an edge, tap a vertex and press a face on a real cube.", watch="Choosing A (vertices). Response: “Is a circle on a corner a line?”"),
-    _gd(intro="Is Tiny right? Count all the edges.", point="The dashed edges are at the back: 9 + 3 = 12.", say="“Do you agree with Tiny? Count the dashed edges too.”",
-        student="“Tiny is wrong. A cube has 12 edges.”", ell="Teach “dashed” and “at the back”: trace a dashed line with a finger.",
-        tier2="Real cube: sticker each edge, turn it round.", watch="Agreeing with Tiny. Response: “Turn the real cube. Count the back edges.”",
+    _gd(intro="Is Luay right? Count all the edges.", point="The dashed edges are at the back: 9 + 3 = 12.", say="“Do you agree with Luay? Count the dashed edges too.”",
+        student="“Luay is wrong. A cube has 12 edges.”", ell="Teach “dashed” and “at the back”: trace a dashed line with a finger.",
+        tier2="Real cube: sticker each edge, turn it round.", watch="Agreeing with Luay. Response: “Turn the real cube. Count the back edges.”",
         reveals="Whether students count hidden edges."),
     _gd(intro="Count the bottom, then the sides.", point="A triangle-based pyramid has 3 + 3 = 6 edges.", say="“Count the bottom edges. Then the edges going up.”",
         student="“A triangle-based pyramid has 6 edges.”", ell="Frame: “___ on the bottom and ___ going up.”",
@@ -396,7 +396,7 @@ set_nopencil(L, {
     ],
     "wedo": [
         dict(mode='point', prompt='Point to the cube that shows its edges.', at=2, correct_when='Points to B. The red lines are the edges. A shows the vertices. C shows faces.', tool={'k': 'shapes3d', 'shapes': ['cube'], 'show': ['edges', 'vertices']}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. Tiny did not count the 3 dashed edges at the back. A cube has 12 edges.', tool={'k': 'shapes3d', 'shapes': ['cube'], 'show': ['edges']}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Luay right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. Luay did not count the 3 dashed edges at the back. A cube has 12 edges.', tool={'k': 'shapes3d', 'shapes': ['cube'], 'show': ['edges']}),
         dict(mode='hold_up', card='fingers', prompt='Show how many on your fingers or a card.', choices=[5, 6, 7], answer=6, correct_when='Shows 6 after the steps: bottom 3 + sides 3 = 6. A triangle-based pyramid has 6 edges.', tool={'k': 'shapes3d', 'shapes': ['triangular pyramid'], 'show': ['edges']}),
         dict(mode='hold_up', card='fingers', prompt='Show how many edges on your fingers or a card.', choices=[1, 2, 3], answer=2, correct_when='Shows 2 (fingers or the 2 card): 2 curved edges: one round the top, one round the bottom.', tool={'k': 'shapes3d', 'shapes': ['cylinder'], 'show': ['edges']}),
     ],

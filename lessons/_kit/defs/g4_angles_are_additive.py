@@ -84,7 +84,7 @@ L = dict(
         dict(prompt="Find the whole angle.", svg=A([50, 40], unknown="whole", whole="?"), work=EQ("50 + 40 = {B}"), a="90°"),
         dict(prompt="Find the missing angle.", svg=A([25, 65], unknown=1, whole="90°", right=True), work=EQ("90 − 25 = {B}"), a="65°"),
         dict(prompt="Find the missing angle.", svg=A([70, 70], unknown=1, whole="140°"), work=EQ("140 − 70 = {B}"), a="70°"),
-        dict(prompt="Tiny says the missing angle is 125°. Is Tiny right?", svg=A([35, 55], unknown=1, whole="90°", right=True),
+        dict(prompt="Dhiyab says the missing angle is 125°. Is Dhiyab right?", svg=A([35, 55], unknown=1, whole="90°", right=True),
              work=choices(["Yes", "No"]) + EQ("90 − 35 = {B}"), a="No. 90° − 35° = 55°."),
     ],
     youdo=[
@@ -168,7 +168,7 @@ _NOTES = {
              ell="Frame: “90° − ___° = ___°.”", tier2="Count on from 25 to 90.", watch="Writing 75°. Response: “Check: 25 + 75 = 100.”", tools=[AN(90)]),
         dict(intro="We find the missing part of 140°.", point="140° − 70° = 70°.", steps=["Whole: 140°.", "Part: 70°.", "Subtract: 70°."],
              ell="Frame: “The missing angle is ___°.”", tier2="Half of 140.", watch="Writing 210°. Response: “The ? is a part, not the whole.”", tools=[AN(140)]),
-        dict(intro="We check what Tiny says.", point="Tiny added. The ? is a part: 90° − 35° = 55°.", steps=["Find the whole: 90°.", "Part: 35°.", "Subtract: 55°. Circle No."],
+        dict(intro="We check what Dhiyab says.", point="Dhiyab added. The ? is a part: 90° − 35° = 55°.", steps=["Find the whole: 90°.", "Part: 35°.", "Subtract: 55°. Circle No."],
              say="“Can a part be bigger than the whole angle?”", student="“No. It is 55°.”",
              ell="Frame: “I do not agree because ___.”", tier2="Forced choice: “add or subtract?”", watch="Agreeing. Response: “125° is bigger than 90°.”", tools=[AN(90)]),
     ],
@@ -238,7 +238,7 @@ for sec, sups in VALS.items():
     for n, sp in zip(_NOTES[sec], sups):
         n["tools"] = list(sp["tools"])
         n["support"] = sp
-_NOTES["wedo"][3]["support"]["say"] = "“Tiny's 125° is bigger than the whole 90°. A part cannot be bigger than the whole.”"
+_NOTES["wedo"][3]["support"]["say"] = "“Dhiyab's 125° is bigger than the whole 90°. A part cannot be bigger than the whole.”"
 _NOTES["youdo"][7]["support"]["concrete"] = ["Stand and point an arm like a fan.", "Turn it 35°, then 40° more.", "The total turn is 35° + 40° = 75°."]
 _NOTES["prereq"][0]["support"] = _sup(["Make 90 with 9 ten rods. Take away 35: swap 1 ten rod for 10 ones first.", "55 is left."],
                                       ["Number line: count on from 35 to 40 (5), then to 90 (50).", "5 + 50 = 55."],

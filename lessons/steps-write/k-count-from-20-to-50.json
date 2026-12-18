@@ -81,22 +81,22 @@
   "answer": "The missing number is 42."
  },
  "wedo-1": {
-  "goal": "We decide: which numbers does Tiny say?",
+  "goal": "We decide: which numbers does Dawood say?",
   "steps": [
-   "Tiny starts at 24 and stops at 40.",
-   "49 is after 40. Tiny does not say it.",
-   "29 is between 24 and 40. Tiny says it.",
-   "19 is before 24. Tiny does not say it.",
-   "39 is between 24 and 40. Tiny says it.",
-   "So Tiny says 29 and 39. Circle them."
+   "Dawood starts at 24 and stops at 40.",
+   "49 is after 40. Dawood does not say it.",
+   "29 is between 24 and 40. Dawood says it.",
+   "19 is before 24. Dawood does not say it.",
+   "39 is between 24 and 40. Dawood says it.",
+   "So Dawood says 29 and 39. Circle them."
   ],
   "why": "29 and 39 are between 24 and 40. 49 and 19 are not.",
   "say": [
-   "Tiny starts at 24.",
-   "Tiny stops at 40.",
-   "Tiny says 29 and 39."
+   "Dawood starts at 24.",
+   "Dawood stops at 40.",
+   "Dawood says 29 and 39."
   ],
-  "answer": "Tiny says 29 and 39."
+  "answer": "Dawood says 29 and 39."
  },
  "wedo-2": {
   "goal": "We decide: which number is forty-one?",

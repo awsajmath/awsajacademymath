@@ -130,10 +130,10 @@
   {
    "n": 15,
    "say": "Find 5 × 4 first, then think about the place.",
-   "ask": "Is Tiny right?",
+   "ask": "Is Ebtisam right?",
    "look_for": {
     "right": "No. 20 hundreds = 2,000.",
-    "mistake": "Agrees with Tiny: forgets the 0 in 20."
+    "mistake": "Agrees with Ebtisam: forgets the 0 in 20."
    }
   },
   {
@@ -193,10 +193,10 @@
   {
    "n": 22,
    "say": "Find 5 × 4 first, then think about the place.",
-   "ask": "Is Tiny right?",
+   "ask": "Is Ebtisam right?",
    "look_for": {
     "right": "No. 20 hundreds = 2,000.",
-    "mistake": "Agrees with Tiny: forgets the 0 in 20."
+    "mistake": "Agrees with Ebtisam: forgets the 0 in 20."
    }
   },
   {

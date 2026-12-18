@@ -2,7 +2,7 @@
 Sources: WRM Y3 Summer Block 4 (Shape) Step 4 teaching slides, worksheet, answers, true or false, TA pre-teach and its
 Guide D teaching guide (Curriculum Hub). Measure lines with a ruler in centimeters and millimeters (line the end up
 with 0, or count the spaces when it does not start at 0), and draw lines and a rectangle to a given length with a real
-ruler. 1 cm = 10 mm. Test formats added (2.MD.A.1): explain why (Tiny starts at 1), multiple choice, compare 2 lengths
+ruler. 1 cm = 10 mm. Test formats added (2.MD.A.1): explain why (Badr starts at 1), multiple choice, compare 2 lengths
 (how much longer). Rulers on the sheet are pictures to read; drawing tasks use a real ruler in a large box.
 Year build yb52 (24 Nov)."""
 from lessons import yes_no
@@ -45,7 +45,7 @@ L = dict(
              notes="4 cm is 40 mm. Count the small marks after 4: 5 more mm. 40 + 5 = 45 mm."),
     ],
     wedo=[
-        dict(prompt="Tiny says: “The line is 8 cm long.” Is Tiny right? Explain why.", wide=True, svg=on_ruler(6, n=10, ppc=46, start=2),
+        dict(prompt="Badr says: “The line is 8 cm long.” Is Badr right? Explain why.", wide=True, svg=on_ruler(6, n=10, ppc=46, start=2),
              work=yes_no() + fr("The line is {S} cm long."), a="No. The line starts at 2, not 0. It is 6 cm long.",
              notes="Count the spaces from 2 to 8: 6. Or 8 − 2 = 6."),
         dict(prompt="How long is the line in millimeters?", wide=True, svg=on_ruler(6.3, n=9, ppc=56), work=big("{B} mm"), a="63 mm",
@@ -93,12 +93,12 @@ L["guide"] = guide(
            "Draw a line: dot, 0 on the dot, mark the length, join.", "Draw a line given in mm: change to cm first.", "Draw a rectangle; compare 2 lengths."],
     ido_watch=["<b>Starts at 1:</b> “Is the end of the line on 0?”", "<b>Writes 4.5 mm for 45 mm:</b> “4 cm is 40 mm, then 5 more.”"],
     talk="Partner A measures a line. Partner B checks with a real ruler and says “The line is ___ cm long.” Swap.",
-    wedo_watch=["<b>Agrees with Tiny:</b> “Where does the line start? Count the spaces.”", "<b>Draws 40 cm for 40 mm:</b> “40 mm is 4 cm.”"],
+    wedo_watch=["<b>Agrees with Badr:</b> “Where does the line start? Count the spaces.”", "<b>Draws 40 cm for 40 mm:</b> “40 mm is 4 cm.”"],
     stuck="Give a strip of paper the length of the line; lay it on the ruler from 0.",
     indep="Check every student's first ★ problem within 2 minutes. Real rulers and sharp pencils on the tables.",
     skip="Protect: line up with 0, read cm, draw a line in cm. Leave the rectangle and comparing cm and mm until measuring is secure.",
     exits=["7 cm: reads a ruler from 0.", "A 5 cm line: draws with a ruler."],
-    show="Show Tiny's line from 2 to 8. “Is it 8 cm? How do you know?” (No: count the spaces, 6 cm.)",
+    show="Show Badr's line from 2 to 8. “Is it 8 cm? How do you know?” (No: count the spaces, 6 cm.)",
     stems="“The line is ___ cm long.” “It is ___ mm long.” “The line starts at ___, so I count the spaces.”",
     support="Real 15 cm rulers, strips of paper, sharp pencils, a large ruler for the board.",
 )
@@ -128,7 +128,7 @@ attach(L, {
     ],
     "wedo": [
         N("In this problem the line starts at 2.", "From 2 to 8 is 6 spaces: 6 cm, not 8.", ["Find the start: 2.", "Find the end: 8.", "Count the spaces: 6.", "Circle No."],
-          "Frame: “No. The line starts at 2. It is 6 cm.”", "Count each cm space with a finger.", "Agreeing with Tiny. Response: “Where does it start?”",
+          "Frame: “No. The line starts at 2. It is 6 cm.”", "Count each cm space with a finger.", "Agreeing with Badr. Response: “Where does it start?”",
           tools=[RUL(2, 8)]),
         N("In this problem we measure in mm.", "6 cm is 60 mm and 3 more: 63 mm.", ["6 cm: 60 mm.", "3 small marks.", "63 mm."], "Partner checks with a real ruler.",
           "Count in 10s along the cm marks.", "Writing 6.3. Response: “Write mm.”", tools=[RUL(0, 6.3)]),
@@ -348,7 +348,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[44, 45, 46], answer=45, correct_when='Shows 45 mm (the number cards): 45 mm', tool={'k': 'ruler', 'unit': 'cm', 'length': 15, 'start': 0, 'end': 4.5, 'mm': True, 'object': 'stick'}),
     ],
     "wedo": [
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. The line starts at 2, not 0. It is 6 cm long.', tool={'k': 'ruler', 'unit': 'cm', 'length': 15, 'start': 2, 'end': 8, 'mm': True, 'object': 'stick'}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Badr right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. The line starts at 2, not 0. It is 6 cm long.', tool={'k': 'ruler', 'unit': 'cm', 'length': 15, 'start': 2, 'end': 8, 'mm': True, 'object': 'stick'}),
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[62, 63, 64], answer=63, correct_when='Shows 63 mm (the number cards): 63 mm', tool={'k': 'ruler', 'unit': 'cm', 'length': 15, 'start': 0, 'end': 6.3, 'mm': True, 'object': 'stick'}),
         dict(mode='build', prompt='Use the ruler to show a line 6 cm long.', correct_when='Builds it: a 6 cm line', tool={'k': 'ruler', 'unit': 'cm', 'length': 15, 'start': 0, 'end': 6, 'mm': True, 'object': 'stick'}),
         dict(mode='build', prompt='Use the ruler to show a line 40 mm long.', correct_when='Builds it: a 4 cm line (40 mm = 4 cm)', tool={'k': 'ruler', 'unit': 'cm', 'length': 15, 'start': 0, 'end': 4, 'mm': True, 'object': 'stick'}),

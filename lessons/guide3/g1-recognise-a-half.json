@@ -13,7 +13,7 @@
   {"n": 11, "say": "Check the parts are equal.", "ask": "Are both parts the same size?", "look_for": {"right": "A and B", "mistake": "Circles C too: 1 part is shaded, but C has 3 parts."}},
   {"n": 12, "say": "Color just 1 part.", "ask": "How many parts do you color?", "look_for": {"right": "color 1 of the 2 parts", "mistake": "Colors both parts."}},
   {"n": 13, "say": "The other half is a mirror.", "ask": "Is the other half the same size?", "look_for": {"right": "a matching half on the right of the red line", "mistake": "Draws a half that does not match."}},
-  {"n": 14, "say": "Compare the size of the 2 parts.", "ask": "Can one half be bigger?", "look_for": {"right": "False. Halves are equal. There is no bigger half.", "mistake": "Agrees with Tiny about the bigger half."}},
+  {"n": 14, "say": "Compare the size of the 2 parts.", "ask": "Can one half be bigger?", "look_for": {"right": "False. Halves are equal. There is no bigger half.", "mistake": "Agrees with Nouf about the bigger half."}},
   {"n": 15, "say": "A half is 1 of 2 equal parts.", "ask": "Are the 2 parts the same size?", "look_for": {"right": "Yes", "mistake": "Circles No: thinks the shaded part must be on the left."}},
   {"n": 16, "say": "Count the equal parts, then the shaded parts.", "ask": "How many equal parts are there?", "look_for": {"right": "one half", "mistake": "Circles one fourth (quarter): counts the shaded part only."}},
   {"n": 17, "say": "The other half is the same size and shape.", "ask": "Is your half the same size as this half?", "look_for": {"right": "a matching half on the right of the red line", "mistake": "Draws a half of a different size."}},

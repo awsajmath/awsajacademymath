@@ -95,14 +95,14 @@
   "answer": "3³ = 27."
  },
  "wedo-1": {
-  "goal": "We decide: is Tiny right that 5³ = 5 × 3 = 15?",
+  "goal": "We decide: is Maha right that 5³ = 5 × 3 = 15?",
   "steps": [
    "The small 3 means 3 fives multiplied.",
    "5³ is 5 × 5 × 5, not 5 × 3.",
    "5 × 5 = 25. Then 25 × 5.",
    "So circle False. 5³ = 125."
   ],
-  "why": "5 × 5 × 5 = 125. Tiny did 5 × 3.",
+  "why": "5 × 5 × 5 = 125. Maha did 5 × 3.",
   "say": [
    "The small 3 means",
    "3 fives multiplied.",

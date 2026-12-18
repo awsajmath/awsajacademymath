@@ -14,7 +14,7 @@
   "5f22732a24": "I jump the *hour* first. | 1 hour to 2:20. / 25 more to 2:45. / [1] hour and [25] minutes.",
   "e820e4e8cf": "I *count on* / from the start time. | 5:25 to 5:50 / is [25] minutes.",
   "07c7a02421": "I stop at / the *o'clock*. | 3:50 to 4:00 is 10. / 4:00 to 4:20 is 20. / 10 + 20 = [30] minutes.",
-  "dfde4ed36f": "An hour has / *60 minutes*, not 100. | 9:45 to 10:00 is 15. / 15 more: [30] minutes. / It is [false].",
+  "81fd9c9692": "An hour has / *60 minutes*, not 100. | 9:45 to 10:00 is 15. / 15 more: [30] minutes. / It is [false].",
   "10bc94534a": "I find / each *duration* first. | 40 minutes and 35 minutes. / 40 [>] 35.",
   "2a00908406": "*Half* an hour / is half way around. | 6:00 to 6:30 / is [30] minutes.",
   "837cee323e": "I *count on* in 5s / from the start time. | 1:05 to 1:50 / is [45] minutes.",

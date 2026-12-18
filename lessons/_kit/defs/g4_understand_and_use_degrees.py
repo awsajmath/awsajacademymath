@@ -53,8 +53,8 @@ L = dict(
     ],
     wedo=[
         dict(prompt="Find the degrees in a half turn.", svg=turn_deg(0.5, R=100), work=fr("A half turn = {B}°"), a="180°"),
-        dict(prompt="Tiny faces north. Tiny turns 90° clockwise. Which way does Tiny face now?", svg=compass4(face="N"),
-             work=fr("Tiny faces {B}."), a="east"),
+        dict(prompt="Talal faces north. Talal turns 90° clockwise. Which way does Talal face now?", svg=compass4(face="N"),
+             work=fr("Talal faces {B}."), a="east"),
         dict(prompt="The minute hand turns from 12 to 3. How many degrees does it turn?", svg=clock_turn(0, 3), work=fr("It turns {B}°."), a="90°"),
         dict(prompt="Circle the angle that is greater than 90° and less than 180°.", work=mc(["45°", "90°", "135°", "200°"]), a="c) 135°"),
     ],
@@ -71,7 +71,7 @@ L = dict(
              a="True, False, True"),
         dict(stars=3, prompt="Mo turns 90° clockwise. Then Mo turns 180° clockwise. How many degrees does Mo turn in all? What turn is that?",
              work=frs("90° + 180° = {B}°", "That is a {B} turn."), a="270°; three-quarter turn", multistep=True),
-        dict(stars=3, prompt="Tiny says: “A 360° turn is the same as a 300° turn.” Circle True or False. Explain.",
+        dict(stars=3, prompt="Amna says: “A 360° turn is the same as a 300° turn.” Circle True or False. Explain.",
              work=TF + fr("A 360° turn is a {B} turn."), a="False. 360° is a full turn; 300° stops 60° short.", multistep=True),
     ],
     exit=[
@@ -143,8 +143,8 @@ attach(L, {
     "wedo": [
         N("In this problem we find a half turn.", "2 quarter turns: 90 + 90 = 180°, a straight line.", ["2 quarters.", "90 + 90 = 180°."],
           "Frame: “A half turn is 180°.”", "Put 2 paper quarters together.", "Writing 50. Response: “Half of 360.”", tools=[PR(180)]),
-        N("In this problem Tiny turns 90°.", "90° is a quarter turn: north to east.", ["90° is a quarter turn.", "Clockwise from north: east."],
-          "Frame: “Tiny faces east.”", "Stand and turn.", "Writing west. Response: “Clockwise from north.”", tools=[TU]),
+        N("In this problem Talal turns 90°.", "90° is a quarter turn: north to east.", ["90° is a quarter turn.", "Clockwise from north: east."],
+          "Frame: “Talal faces east.”", "Stand and turn.", "Writing west. Response: “Clockwise from north.”", tools=[TU]),
         N("In this problem the minute hand turns.", "12 to 3 is a quarter turn: 90°.", ["12 to 3: a quarter.", "Write 90°."], "Frame: “It turns 90°.”",
           "Move a clock hand.", "Writing 3 or 15. Response: “How many degrees in a quarter turn?”", tools=[{"k": "clock", "time": "12:15"}]),
         N("In this problem we choose an obtuse angle.", "135° is between 90° and 180°.", ["Check each.", "Circle c)."], "Frame: “135° is between 90° and 180°.”",
@@ -168,8 +168,8 @@ attach(L, {
         N("In this problem Mo turns 2 times.", "90° + 180° = 270°, a three-quarter turn.", ["Add: 270°.", "270° is 3 quarters."],
           "Frame: “Mo turns 270° in all.”", "Act it out.", "Writing 180. Response: “Add both turns.”",
           tell="“Add the turns. Then name it.”", reveals="Adds turns. Skip if overloaded.", tools=[TU]),
-        N("In this problem we explain why Tiny is wrong.", "360° is a full turn; 300° is 60° less, so it stops short.", ["360° is a full turn.", "300° is less.", "Circle False."],
-          "Frame: “360° is a full turn, so Tiny is wrong.”", "Shade 300° and 360° on circles.", "Circling True. Response: “Are 360 and 300 equal?”",
+        N("In this problem we explain why Amna is wrong.", "360° is a full turn; 300° is 60° less, so it stops short.", ["360° is a full turn.", "300° is less.", "Circle False."],
+          "Frame: “360° is a full turn, so Amna is wrong.”", "Shade 300° and 360° on circles.", "Circling True. Response: “Are 360 and 300 equal?”",
           tell="“Think: what is a full turn?”", reveals="Knows 360° is a full turn. Skip if overloaded.", tools=[PR(180)]),
     ],
     "exit": [

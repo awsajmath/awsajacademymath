@@ -115,7 +115,7 @@
    "ask": "What is 3/20 as a decimal?",
    "look_for": {
     "right": "Disagree. × 5: 3/20 = 15/100 = 0.15.",
-    "mistake": "Agrees with Tiny: writes 0.3."
+    "mistake": "Agrees with Maha: writes 0.3."
    }
   },
   {

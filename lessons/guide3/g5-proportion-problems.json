@@ -103,9 +103,9 @@
   {
    "n": 12,
    "say": "Find the cost of 1 apple first.",
-   "ask": "Is Tiny right?",
+   "ask": "Is Khadija right?",
    "look_for": {
-    "right": "False. 1 apple costs QR 0.30, so 2 apples cost QR 0.60. Tiny halved the price.",
+    "right": "False. 1 apple costs QR 0.30, so 2 apples cost QR 0.60. Khadija halved the price.",
     "mistake": "Circles True: halves QR 1.50, but 2 apples are not half of 5 apples."
    }
   },

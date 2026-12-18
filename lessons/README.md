@@ -281,7 +281,8 @@ Format: **word**: short meaning. Avoid: words we do not use for it.
 
 #### Every lesson
 - Steps are imperative, one action, about 12 words or fewer: "Count the groups." Not "Now we are going to count...".
-- Name a character by name; Tiny is "they". No em dashes. No pig-related words (pig, hog, ham, pork, lard, sow, bacon).
+- Name a character by name. There is no "Tiny": each find-the-mistake problem has a local first name (one name all
+  through the problem; lessons/_kit/tiny_names.py and tiny_names.json, K.mistakeName in the regenerate engine). No em dashes. No pig-related words (pig, hog, ham, pork, lard, sow, bacon).
 
 ## Add or rebuild a lesson
     cd lessons/_kit
@@ -403,7 +404,7 @@ never shrink.
   You Do notes also have How to do it and Tell students. Key wording in curly quotes, short, specific to that problem.
 - Language: short plain sentences and sentence stems; contexts that fit a school in Qatar; generic money (¢ coins, $ or QR notes); no em dashes;
   no pig-related words (pig, hog, ham, pork, lard, sow, bacon) anywhere in classroom materials; named characters get no guessed
-  pronouns (use the name; Tiny is "they").
+  pronouns (use the name).
 - Teacher conventions: DMSB long division (Divide, Multiply, Subtract, Bring down); the multiplication chart is read down the
   columns; never "add a zero" or "move the decimal point" (the digits move, the point stays).
 - Pictures: drawn, uncluttered, big enough for SPED students, numbers matching the prompt; a picture never gives the answer away;

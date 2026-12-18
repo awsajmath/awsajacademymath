@@ -101,7 +101,7 @@ L = dict(
         dict(wide=True, prompt="Jassim says, “If 6/6 is 1, then 7/6 is 2.” Do you agree?", svg=nl(6, 0, 2, w=660, fs=24, marks={i: (i, 6) for i in range(1, 13) if i != 6}),
              work=choices(["Agree", "Disagree"]) + f'<p class="frame">7/6 = 1 and {BOX}</p>', a="Disagree. 7/6 is 1 and 1/6, not 2.",
              notes="Point to 6/6 (= 1), then 1 more jump: 7/6. ASK: 'Is that 2?' (No.) SAY: 'One more part is not one more whole.' 12/6 = 2."),
-        dict(prompt="Tiny says, “There are 2 improper fractions.” Is Tiny right?", svg=cards2([(8, 13), (7, 4), (1, 7), (26, 9), (5, 5)], fs=34, write=False, ch=100),
+        dict(prompt="Jaber says, “There are 2 improper fractions.” Is Jaber right?", svg=cards2([(8, 13), (7, 4), (1, 7), (26, 9), (5, 5)], fs=34, write=False, ch=100),
              work=choices(["Yes", "No"]) + f'<p class="frame">There are {BOX} improper fractions.</p>', a="No. There are 3: 7/4, 26/9 and 5/5.",
              notes="ASK for each card: 'Is the numerator the same as or greater than the denominator?' Stop at 5/5: 'Same as counts. 5/5 is 1 whole: improper.'"),
     ],
@@ -146,7 +146,7 @@ L["guide"] = {
     "I Do": """<h4>Teaching route</h4><ol><li>4/4 = 1, 8/4 = 2, 12/4 = 3.</li><li>Same wholes, different parts: 9/3, 15/5, 30/10.</li><li>Between wholes: the double number line (two lines lined up), 5/4 = 1 1/4.</li></ol>
 <h4>Watch for</h4><ul><li><b>“Fractions can't be bigger than 1”:</b> shade 2 wholes in thirds: “6/3 is more than 1.”</li><li><b>Denominator = number of wholes:</b> “Denominator = parts in ONE whole.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A counts the parts in 1 whole, partner B counts all the shaded parts; both say the stem.</p>
-<h4>Watch for</h4><ul><li><b>Jassim (7/6 = 2):</b> “One more part is not one more whole. Count on the line.”</li><li><b>Tiny (misses 5/5):</b> “Same as counts too.”</li></ul>
+<h4>Watch for</h4><ul><li><b>Jassim (7/6 = 2):</b> “One more part is not one more whole. Count on the line.”</li><li><b>Jaber (misses 5/5):</b> “Same as counts too.”</li></ul>
 <h4>If stuck</h4><p>Thirds only. Forced choice: “improper or not?” before “how do you know?”</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Fraction strips and a number line on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: count parts across wholes, name the improper fraction, n/n = 1 whole. Leave the ★★★ problems until thirds and quarters are secure.</p>""",
@@ -226,7 +226,7 @@ for p, g in zip(L["wedo"], [
         point="6/6 is 1 whole. 7/6 is only 1 more sixth, not 1 more whole. 2 wholes is 12/6.", say="“Is 7/6 at 2?”", student="“I disagree. 7/6 is 1 and 1/6.”",
         ell="Thumbs up or down. Frame: “I disagree because ___.”", tier2="Hop on the line from 6/6 one jump.",
         watch="Agreeing with Jassim. Response: “Count on the line: 7/6 is only 1 jump past 1.”"),
-    _gd(intro="In this problem we check Tiny. Tiny says there are 2 improper fractions.",
+    _gd(intro="In this problem we check Jaber. Jaber says there are 2 improper fractions.",
         steps=["Read each fraction.", "Is the numerator the same as or greater than the denominator?", "Yes: it is an improper fraction.", "Count them: 3. Circle No."],
         tools=[{"k": "fractionbar", "den": 4, "shaded": 7, "bars": 2, "label": "7/4"}, {"k": "fractionbar", "den": 5, "shaded": 5, "bars": 1, "label": "5/5"}],
         point="Improper means the numerator is the same as or greater than the denominator, so the fraction is 1 whole or more. 5/5 is 1 whole, so it is improper too.", say="“Is the numerator the same as or greater than the denominator?”", student="“There are 3: 7/4, 26/9 and 5/5.”",

@@ -65,7 +65,7 @@ L = dict(
         dict(prompt="Circle Yes or No: 4 is a factor of 12. Complete the sentence.",
              work=yes_no() + S("□ is a factor of □ because □ × □ = □."), a="Yes. 4 is a factor of 12 because 4 × 3 = 12.",
              notes="Partners say the stem. Then the ÷ stem: “4 is a factor of 12 because 12 ÷ 4 = 3.” Then: “4 is a factor of 12 because 12 is in the 4 times table.”"),
-        dict(prompt="Tiny says: “2.5 × 6 = 15, so 2.5 is a factor of 15.” Circle Yes or No. Explain.",
+        dict(prompt="Majid says: “2.5 × 6 = 15, so 2.5 is a factor of 15.” Circle Yes or No. Explain.",
              work=yes_no() + lines(1), a="No. Factors are whole numbers. The factors of 15 are 1, 3, 5 and 15.",
              notes="SAY: “2.5 × 6 is 15, that is true. But factors are whole numbers.” ASK: “What are the factors of 15?” 1, 3, 5 and 15."),
     ],
@@ -86,7 +86,7 @@ L = dict(
         dict(stars=2, prompt="List the factors of 64 and of 48. Circle the number with more factors.", multistep=True,
              work=lines(2) + S("64 has □ factors. 48 has □ factors.") + choices([64, 48]),
              a="64: 1, 2, 4, 8, 16, 32, 64 (7). 48: 1, 2, 3, 4, 6, 8, 12, 16, 24, 48 (10). 48 has more."),
-        dict(stars=3, prompt="Tiny says: “20, 30 and 40 are all factors of 10.” Explain the mistake.",
+        dict(stars=3, prompt="Maha says: “20, 30 and 40 are all factors of 10.” Explain the mistake.",
              work=lines(2), a="They are multiples of 10, not factors. The factors of 10 are 1, 2, 5 and 10."),
         dict(stars=3, prompt="Eman says: “My number is between 20 and 25. It has only two factors.” Find Eman's number.",
              work=S("Eman's number is □.") + lines(1), a="23 (factors 1 and 23)."),
@@ -118,9 +118,9 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>5 written twice for 25:</b> “Write each factor once.”</li><li><b>2.5 is a factor of 15:</b> “Factors are whole numbers.”</li></ul>
 <h4>If stuck</h4><p>Forced choice: “Is 4 a factor of 20: yes or no?” then “How do you know?”</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Counters and a multiplication chart on every desk.</p>
-<h4>Skip if overloaded</h4><p>Protect: build the array, list factors in order, say the stem. Leave ★★★ (Tiny, Eman) until listing is secure.</p>""",
+<h4>Skip if overloaded</h4><p>Protect: build the array, list factors in order, say the stem. Leave ★★★ (Maha, Eman) until listing is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Factors of 32: 1, 2, 4, 8, 16, 32. Shows: a systematic list with 1 and 32.</li><li>0.5 is not a factor of 11. Shows: factors are whole numbers.</li></ul>
-<h4>Show call</h4><p>Tiny's list for 36 with 5 crossed out: “Why the cross on 5? Why stop after 6?”</p>""",
+<h4>Show call</h4><p>Majid's list for 36 with 5 crossed out: “Why the cross on 5? Why stop after 6?”</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“___ is a factor of ___ because ___ × ___ = ___.” “The factors of ___ are ___.”</p><h4>Support</h4><p>Counters, squared paper, multiplication chart.</p>""",
 }
@@ -248,11 +248,11 @@ up(L,
    ido=["In this problem we find the factors of 6 with arrays.", "In this problem we find the factor pairs of 18 in order.",
         "In this problem we find all the factors of 24 with a rainbow."],
    wedo=["In this problem we complete the factor pairs of 20.", "In this problem we find the factors of 25.",
-         "In this problem we show that 4 is a factor of 12.", "In this problem we check what Tiny says about 2.5."],
+         "In this problem we show that 4 is a factor of 12.", "In this problem we check what Majid says about 2.5."],
    youdo=["In this problem we read a factor pair from an array.", "In this problem we complete the factor pairs of 12.",
           "In this problem we circle the factors of 30.", "In this problem we find all the factors of 40.",
           "In this problem we check what Amir says about 11.", "In this problem we compare the factors of 64 and 48.",
-          "In this problem we find Tiny's mistake.", "In this problem we find Eman's number."],
+          "In this problem we find Maha's mistake.", "In this problem we find Eman's number."],
    exit=["In this problem we list the factors of 32.", "In this problem we decide if 0.5 is a factor of 11."])
 
 

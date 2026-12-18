@@ -14,7 +14,7 @@
   "ab2568f756": "Give the first step: 1 part is 2 is written. Student finds 7 parts.",
   "655ad71e4e": "Smaller: 1 : 3 with 8 counters first (2 in each part). Then 24.",
   "9ec5022210": "Smaller: 2 apples first (6 oranges). Then 6 apples.",
-  "16ea505995": "Smaller: 2 apples first. Is it 6 oranges or 5? Then 10 apples.",
+  "21c41f924c": "Smaller: 2 apples first. Is it 6 oranges or 5? Then 10 apples.",
   "63b90993f7": "Give the first step: 1 part is 3 is written. Student finds 5 parts.",
   "5cdb53a3a7": "Choice of 2: show only a) 4 : 5 and b) 4 : 6. Ask, which is 2 : 3 × 2?",
   "deeb381b11": "Smaller: 2 teachers first (10 students). Then 4.",
@@ -26,6 +26,6 @@
   "64dbe220b1": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "c2a2af9d3b": "Fewer: test 2 : 8 and 3 : 7 only. Ask, is the second number 4 times the first?",
   "64b9bbaf20": "Give the first step: 2 + 3 = 5 parts, 30 ÷ 5 = 6 is written. Student finds blue.",
-  "11523f69e4": "Prerequisite first: build 2 : 3 and 4 : 6 (× 2). Then compare with 5 : 6."
+  "87d585ba70": "Prerequisite first: build 2 : 3 and 4 : 6 (× 2). Then compare with 5 : 6."
  }
 }

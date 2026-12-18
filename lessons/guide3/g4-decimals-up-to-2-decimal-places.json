@@ -106,7 +106,7 @@
    "ask": "What is 7 ones and 2 hundredths?",
    "look_for": {
     "right": "No. There are 0 tenths: 7.02.",
-    "mistake": "Agrees with Tiny: writes 7.2."
+    "mistake": "Agrees with Asma: writes 7.2."
    }
   },
   {

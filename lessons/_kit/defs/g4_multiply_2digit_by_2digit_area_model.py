@@ -138,7 +138,7 @@ L = dict(
     exit=[
         dict(prompt="Find 26 × 31. Complete the area model.", svg=agrid(26, 31, show=(), cw=200, rh=120, fs=54, hw=150), work=fr("Total: {B}"),
              a="600 + 180 + 20 + 6 = 806"),
-        dict(prompt="Tiny finds 34 × 26 with only 30 × 20 and 4 × 6. Circle what is missing.",
+        dict(prompt="Fatima finds 34 × 26 with only 30 × 20 and 4 × 6. Circle what is missing.",
              work=mc(["30 × 6 and 4 × 20", "Nothing", "34 + 26"]), a="a) 30 × 6 and 4 × 20"),
     ],
 )
@@ -170,7 +170,7 @@ L["guide"] = guide(
     stuck="Give a pre-drawn grid with the headings. Ask “Which part is 20 × 7?” before open work.",
     indep="Check every student's first ★ problem within 2 minutes. Read each problem aloud. Word problems have grid paper to work on.",
     skip="Protect: partition, 4 parts, add. Leave the ★★★ problems until the grid is secure.",
-    exits=["26 × 31 = 806.", "Tiny missed 30 × 6 and 4 × 20 (34 × 26)."],
+    exits=["26 × 31 = 806.", "Fatima missed 30 × 6 and 4 × 20 (34 × 26)."],
     show="Show Eman's 23 × 57 = 20 × 50 + 3 × 7. “What has Eman missed? Show it in the grid.”",
     stems="“I split ___ into ___ and ___.” “The partial products are ___, ___, ___ and ___.” “I add all 4 parts: ___.”",
     support="Pre-drawn area model grids, squared paper, base 10, a multiplication chart, the array tool.",
@@ -248,7 +248,7 @@ attach(L, {
     "exit": [
         N("In this problem we complete the area model.", "26 × 31: 600, 180, 20, 6. Total 806.", ["4 products.", "Add."], "Read the question aloud.",
           "Read aloud; no prompting.", "Only 2 parts. Note it.", reveals="Finds all 4 partial products."),
-        N("In this problem we find what is missing.", "34 × 26 has 4 parts: Tiny also needs 30 × 6 and 4 × 20.", ["Circle a)."], "Read the choices aloud.",
+        N("In this problem we find what is missing.", "34 × 26 has 4 parts: Fatima also needs 30 × 6 and 4 × 20.", ["Circle a)."], "Read the choices aloud.",
           "Read aloud.", "Circling b). Note it.", reveals="Knows the 4 parts."),
     ],
 })
@@ -310,7 +310,7 @@ add_support(L, {
               SP(["Count out 15 tickets of QR 24 with play notes: QR 360.", "Count 12 drinks of QR 18: QR 216.", "Put all the money together: QR 576."], ["Draw 2 area models: 15 × 24 and 12 × 18.", "Add the 2 totals."],
                  "“2 costs, then the total.”", [AREA(24, 15), AREA(18, 12)])],
     "exit": [AM(26, 31),
-             SP(["Draw 34 × 26 on squared paper; cut into 4 parts.", "Put a counter on Tiny's 2 parts.", "The 2 empty parts are missing."], ["Grid: 30 and 4 on top, 20 and 6 at the side.", "Shade 30 × 20 and 4 × 6.", "The other parts: 30 × 6, 4 × 20."],
+             SP(["Draw 34 × 26 on squared paper; cut into 4 parts.", "Put a counter on Fatima's 2 parts.", "The 2 empty parts are missing."], ["Grid: 30 and 4 on top, 20 and 6 at the side.", "Shade 30 × 20 and 4 × 6.", "The other parts: 30 × 6, 4 × 20."],
                 "“4 parts every time.”", [AREA(34, 26)])],
 })
 

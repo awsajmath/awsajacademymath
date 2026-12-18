@@ -28,7 +28,7 @@
   {"n": 26, "say": "Sort the parts into hundreds, tens and ones.", "ask": "What is the numeral for 40 + 7 + 900?", "look_for": {"right": "947", "mistake": "Writes 479: writes the parts in the order given, not by place."}},
   {"n": 27, "say": "Find what each digit in 805 is worth.", "ask": "What is 805 in expanded form?", "look_for": {"right": "800 + 5", "mistake": "Writes 800 + 50: thinks the 5 is in the tens place."}},
   {"n": 28, "say": "Look at each part of 300 + 20 + 5.", "ask": "How many hundreds does 325 have?", "look_for": {"right": "325 has 3 hundreds, 2 tens and 5 ones. 300 + 20 + 5 shows the same number.", "mistake": "Writing 300, 20 and 5 in the boxes."}},
-  {"n": 29, "say": "Think about how many tens three hundred four has.", "ask": "Is Tiny right?", "look_for": {"right": "No. Three hundred four is 304.", "mistake": "Circles Yes: writes 300 and 4 side by side."}},
+  {"n": 29, "say": "Think about how many tens three hundred four has.", "ask": "Is Khawla right?", "look_for": {"right": "No. Three hundred four is 304.", "mistake": "Circles Yes: writes 300 and 4 side by side."}},
   {"n": 30, "say": "Find what each digit in 470 is worth.", "ask": "Which 2 are the same as 470?", "look_for": {"right": "400 + 70 and four hundred seventy", "mistake": "Circles four hundred seven: hears seven, not seventy."}},
   {"n": 31, "say": "Listen for the tens word in six hundred fifty.", "ask": "Which numeral is six hundred fifty?", "look_for": {"right": "650", "mistake": "Circles 615: hears fifty as fifteen."}},
   {"n": 32, "say": "Put each part in its place: hundreds, tens and ones.", "ask": "What is the numeral for 600 + 5?", "look_for": {"right": "605", "mistake": "Writes 65: leaves out the 0 that holds the tens place."}}

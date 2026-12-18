@@ -121,7 +121,7 @@
   {
    "n": 14,
    "say": "Check if 8 boxes are enough.",
-   "ask": "Is Tiny right?",
+   "ask": "Is Laith right?",
    "look_for": {
     "right": "False. Amir needs 9 boxes.",
     "mistake": "Circles True: rounds 84 down to 80."
@@ -229,7 +229,7 @@
   {
    "n": 26,
    "say": "Check if 8 boxes are enough.",
-   "ask": "Is Tiny right?",
+   "ask": "Is Laith right?",
    "look_for": {
     "right": "False. Amir needs 9 boxes.",
     "mistake": "Circles True: rounds 84 down to 80."

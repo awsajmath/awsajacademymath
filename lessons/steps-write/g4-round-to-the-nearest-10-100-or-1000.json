@@ -100,7 +100,7 @@
   "answer": "The numbers that round to 650: 653, 645, 648."
  },
  "wedo-3": {
-  "goal": "We decide: is Tiny right that 4,725 rounds to 5,025?",
+  "goal": "We decide: is Fatima right that 4,725 rounds to 5,025?",
   "steps": [
    "To the nearest 1,000, the answer ends in 000.",
    "4,725 is between 4,000 and 5,000.",

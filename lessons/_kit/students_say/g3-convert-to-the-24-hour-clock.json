@@ -14,7 +14,7 @@
   "16cc2f1c19": "*Midnight* starts the day / at 00:00. | 12:41 a.m. is [00:41].",
   "e8268d80c7": "p.m.: I *add 12* / to the hour. / The minutes stay. | 3 + 12 = [15]. / 3:15 p.m. is [15:15].",
   "83c53d8ef5": "a.m.: the *hour stays*. / I write 4 digits. | 7:05 a.m. is [07:05].",
-  "f9ba6e8c1b": "*Hours first*, / then minutes. / a.m.: the hour stays. | 10:22 a.m. is [10:22], / not 22:10. / It is [false].",
+  "5336705c6c": "*Hours first*, / then minutes. / a.m.: the hour stays. | 10:22 a.m. is [10:22], / not 22:10. / It is [false].",
   "e2f4d7481a": "*Jump to* midnight first, / then the rest. | To midnight is [30] minutes. / 75 − 30 = [45]. / 12:45 a.m. is [00:45].",
   "11aff33e13": "p.m.: I *add 12* / to the hour. | 4 + 12 = [16]. / 4:00 p.m. is [16:00].",
   "0cad718ae6": "a.m.: the *hour stays*. / I write 4 digits. | 9:30 a.m. is [09:30].",

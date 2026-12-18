@@ -121,10 +121,10 @@
   {
    "n": 14,
    "say": "Think about which unit is small and which unit is big.",
-   "ask": "Is Tiny right?",
+   "ask": "Is Luay right?",
    "look_for": {
     "right": "False. Grams to kilograms: divide by 1,000.",
-    "mistake": "Agrees with Tiny: multiplies by 1,000."
+    "mistake": "Agrees with Luay: multiplies by 1,000."
    }
   },
   {
@@ -210,11 +210,11 @@
   },
   {
    "n": 24,
-   "say": "Let's check Tiny's work with 1 kg = 1,000 g.",
-   "ask": "Why is Tiny wrong?",
+   "say": "Let's check Rania's work with 1 kg = 1,000 g.",
+   "ask": "Why is Rania wrong?",
    "look_for": {
     "right": "500 g. 0.5 kg is half of 1 kg, and half of 1,000 g is 500 g.",
-    "mistake": "Agrees with Tiny: writes 50 g."
+    "mistake": "Agrees with Rania: writes 50 g."
    }
   }
  ]

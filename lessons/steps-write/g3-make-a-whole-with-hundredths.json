@@ -95,7 +95,7 @@
   "answer": "0.85 + 0.15 = 1."
  },
  "wedo-2": {
-  "goal": "We decide: is Tiny right that 0.6 + 0.94 = 1?",
+  "goal": "We decide: is Nasser right that 0.6 + 0.94 = 1?",
   "steps": [
    "0.6 is 6 tenths: 60 hundredths.",
    "60 + 94 is more than 100, so it is more than 1.",
@@ -268,7 +268,7 @@
   "answer": "0.25 + 0.25 + 0.5 = 1."
  },
  "exit-1": {
-  "goal": "We decide: is Tiny right that 0.8 + 0.92 = 1?",
+  "goal": "We decide: is Maha right that 0.8 + 0.92 = 1?",
   "steps": [
    "0.8 is 8 tenths: 80 hundredths.",
    "80 + 92 is more than 100, so it is more than 1.",

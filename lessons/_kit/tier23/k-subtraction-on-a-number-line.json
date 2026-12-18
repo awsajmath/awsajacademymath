@@ -23,7 +23,7 @@
   "42c51c013d": "Smaller: 10 − 2 first, then 10 − 8. Ask, what is the same?",
   "5ef3d1df69": "Pattern first: 3 − 3 = 0, 5 − 5 = 0. Then 7 − 7.",
   "63e2c32028": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
-  "8e7c42380f": "Prerequisite first: 6 − 1 lands on 5. Then ask, is 6 − 2 also 5?",
+  "4cbe81ce9b": "Prerequisite first: 6 − 1 lands on 5. Then ask, is 6 − 2 also 5?",
   "c2627d50fa": "Choice of 2: is the start 8 or 9? Try each: jump back 5, do you land on 4?",
   "ae6c115f69": "Smaller: 8 − 1 first (1 jump), then 8 − 3. Point to where the last jump lands."
  }

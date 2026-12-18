@@ -16,7 +16,7 @@
   "11efe95ba6": "384 is between / 300 and 400. / It is *closer* to 400. | 384 rounds to [400].",
   "96aa7d0f19": "650 is *halfway*. / Halfway goes / to the next hundred. | 650 rounds to [700].",
   "f0677d45f3": "31 is between 0 and 100. / It is *closer* to 0. | 31 rounds to [0].",
-  "7b7694d2c9": "520 does not end in 00. / 523 is *closer* to 500. | 523 rounds to [500]. / Tiny is [not right].",
+  "46f082d47d": "520 does not end in 00. / 523 is *closer* to 500. | 523 rounds to [500]. / Dhiyab is [not right].",
   "092b7f33dc": "230 is between / 200 and 300. / It is *closer* to 200. | 230 rounds to [200].",
   "af59dc7649": "580 is between / 500 and 600. / It is *closer* to 600. | 580 rounds to [600].",
   "6b6edcfa7d": "750 is *halfway*. / Halfway goes / to the next hundred. | 750 rounds to [800].",

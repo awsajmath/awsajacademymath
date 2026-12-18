@@ -44,10 +44,10 @@
   {
    "id": "G2_Scaling-exit-2",
    "n": 2,
-   "prompt": "Tiny says: “3 times as many as 4 is 7.” Is Tiny right? Explain why.",
+   "prompt": "Fatima says: “3 times as many as 4 is 7.” Is Fatima right? Explain why.",
    "kind": "text",
    "answer_line": "Yes No\n3 × 4 = ___",
-   "read_aloud": "Say: \"Tiny says: “3 times as many as 4 is 7.” Is Tiny right? Explain why.\"",
+   "read_aloud": "Say: \"Fatima says: “3 times as many as 4 is 7.” Is Fatima right? Explain why.\"",
    "ccss": "3.OA.A.1, 4.OA.A.1",
    "source_lesson": {
     "title": "Scaling",
@@ -58,7 +58,7 @@
    "answer_full": "No. 3 × 4 = 12. 7 is 3 more, not 3 times.",
    "work": "<p class=\"frame\"><span class=\"pick\">Yes</span> <span class=\"pick\">No</span></p><p class=\"frame\">3 × 4 = <span class=\"box sm\"></span></p>",
    "teacher": {
-    "introduce": "In this problem we check Tiny's idea.",
+    "introduce": "In this problem we check Fatima's idea.",
     "ell": "Read the question aloud.",
     "tier2": "Read aloud."
    }

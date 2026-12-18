@@ -46,7 +46,7 @@ L = dict(
     wedo=[
         dict(prompt="Complete.", svg=b10_groups(4, 3, tens=True, s=14, per_row=2), work=frs("4 × 3 = {B}", "4 × 30 = {B}"), a="12. 120."),
         dict(calc=False, prompt="Dana knows 5 × 7 = 35. Use it. Complete.", work=frs("5 × 70 = {B}", "350 ÷ 5 = {B}", "350 ÷ 7 = {B}"), a="350. 70. 50."),
-        dict(prompt="Tiny says: “3 × 20 = 6 because 3 × 2 = 6.” Is Tiny right? Explain.", work=yes_no() + lines(1),
+        dict(prompt="Saad says: “3 × 20 = 6 because 3 × 2 = 6.” Is Saad right? Explain.", work=yes_no() + lines(1),
              a="No. 3 × 2 tens = 6 tens = 60."),
     ],
     youdo=[
@@ -86,7 +86,7 @@ L["guide"] = guide(
            "Division: 14 ÷ 2 = 7, so 14 tens ÷ 2 = 7 tens.", "Use 1 fact for many related facts (5 × 7 = 35)."],
     ido_watch=["<b>Writes 6 for 3 × 20</b>: “How many tens? 6 tens is what number?”", "<b>Says “add a zero”</b>: “Say it with tens: 3 groups of 2 tens.”"],
     talk="Partner A says a ones fact (“4 × 3 = 12”). Partner B says the tens fact (“4 × 30 = 120: 12 tens”). Swap.",
-    wedo_watch=["<b>Agrees with Tiny</b>: “Build 3 groups of 2 ten rods. Count the tens.”", "<b>Mixes the divisions for 350</b>: “350 is 35 tens. 35 tens ÷ 5 = 7 tens.”"],
+    wedo_watch=["<b>Agrees with Saad</b>: “Build 3 groups of 2 ten rods. Count the tens.”", "<b>Mixes the divisions for 350</b>: “350 is 35 tens. 35 tens ÷ 5 = 7 tens.”"],
     stuck="Build the fact with cubes. Then swap every cube for a ten rod and count the rods.",
     indep="Check every student's first ★ problem within 2 minutes. Ten rods and cubes on the tables. Read each question aloud. The ★★★ word problem has grid paper.",
     skip="Protect: the ones fact, then the tens fact, said in tens. Leave the missing numbers, true or false and the 2-step problem until the pairs are secure.",
@@ -130,8 +130,8 @@ attach(L, {
         N("In this problem we use 1 fact for 3 facts.", "5 × 7 = 35, so 5 × 70 = 350; 350 is 35 tens, so 350 ÷ 5 = 70 and 350 ÷ 7 = 50.",
           ["5 × 7 tens = 35 tens = 350.", "35 tens ÷ 5 = 7 tens = 70.", "35 tens ÷ 7 = 5 tens = 50."], "Frame: “I know ___, so ___.”",
           "Fact family triangle 5, 7, 35.", "Writing 7 for 350 ÷ 5. Response: “7 tens.”", tools=[MC]),
-        N("In this problem we check Tiny's idea.", "3 × 20 is 3 groups of 2 tens: 6 tens = 60, not 6.", ["Build 3 groups of 2 ten rods.", "Count: 6 tens.", "60, so Tiny is not right."],
-          "Frame: “Tiny is not right because ___.”", "Ten rods.", "Agreeing. Response: “Is a rod 1 or 10?”", tools=[BU(6)]),
+        N("In this problem we check Saad's idea.", "3 × 20 is 3 groups of 2 tens: 6 tens = 60, not 6.", ["Build 3 groups of 2 ten rods.", "Count: 6 tens.", "60, so Saad is not right."],
+          "Frame: “Saad is not right because ___.”", "Ten rods.", "Agreeing. Response: “Is a rod 1 or 10?”", tools=[BU(6)]),
     ],
     "youdo": [
         N("In this problem we multiply 4 tens.", "★ 2 × 4 = 8, so 2 × 40 = 80.", ["1. 2 × 4 = 8.", "2. 8 tens = 80."], "Frame: “2 × 40 = 80.”", "Ten rods.",
@@ -261,7 +261,7 @@ set_nopencil(L, {
     "wedo": [
         dict(mode='hold_up', card='number', prompt='Show the answer to 4 × 3 with your number cards.', choices=[11, 12, 13], answer=12, correct_when='Shows 12 (the number cards): 12. 120.', tool={'k': 'bundles', 'tens': 12, 'ones': 0}),
         dict(mode='hold_up', card='number', prompt='Show the answer to 350 ÷ 7 with your number cards.', choices=[40, 50, 60], answer=50, correct_when='Shows 50 (the number cards): 350. 70. 50.', tool={'k': 'multchart'}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. 3 × 2 tens = 6 tens = 60.', tool={'k': 'bundles', 'tens': 6, 'ones': 0}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Saad right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. 3 × 2 tens = 6 tens = 60.', tool={'k': 'bundles', 'tens': 6, 'ones': 0}),
     ],
     "youdo": [
         dict(mode='hold_up', card='fingers', prompt='Show the answer to 2 × 4 on your fingers or a card.', choices=[7, 8, 9], answer=8, correct_when='Shows 8 (fingers or the 8 card): 8. 80.', tool={'k': 'bundles', 'tens': 8, 'ones': 0}),

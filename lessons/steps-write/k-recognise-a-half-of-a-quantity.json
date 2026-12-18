@@ -95,12 +95,12 @@
   "answer": "Yes, half of the stars are circled."
  },
  "wedo-3": {
-  "goal": "We decide: is Tiny right that each of the 2 groups is half?",
+  "goal": "We decide: is Jaber right that each of the 2 groups is half?",
   "steps": [
    "Count the groups: 2.",
    "Count each plate: 2 and 3.",
    "2 and 3 are not equal.",
-   "So Tiny is not right. Circle No."
+   "So Jaber is not right. Circle No."
   ],
   "why": "There are 2 groups, but 2 and 3 are not equal, so they are not halves.",
   "say": [
@@ -108,7 +108,7 @@
    "2 and 3 are not equal.",
    "I circle No."
   ],
-  "answer": "Tiny is not right, because 2 and 3 are not equal groups."
+  "answer": "Jaber is not right, because 2 and 3 are not equal groups."
  },
  "youdo-0": {
   "goal": "We decide: are the groups halves?",
@@ -205,11 +205,11 @@
   "answer": "No, half of the counters is not circled, because 4 and 2 are not equal."
  },
  "youdo-6": {
-  "goal": "We decide: is Tiny right that each plate is half?",
+  "goal": "We decide: is Dana right that each plate is half?",
   "steps": [
    "Count each plate: 3 and 4.",
    "3 and 4 are not the same.",
-   "So Tiny is not right. Circle No. Write 3 and 4."
+   "So Dana is not right. Circle No. Write 3 and 4."
   ],
   "why": "The plates have 3 and 4, which are not equal, so they are not halves.",
   "say": [
@@ -217,7 +217,7 @@
    "3 and 4 are not equal.",
    "I circle No."
   ],
-  "answer": "Tiny is not right, because 3 and 4 are not equal."
+  "answer": "Dana is not right, because 3 and 4 are not equal."
  },
  "youdo-7": {
   "goal": "We find: half of the counters, and circle it.",

@@ -11,7 +11,7 @@
   {"n": 9, "say": "Let's double 4: 2 rows of 4.", "ask": "What is double 4?", "look_for": {"right": "Double 4 is 8. (4 + 4 = 8)", "mistake": "Writes 44: writes 4 twice, not 4 + 4."}},
   {"n": 10, "say": "Let's show 2 fingers and 2 fingers.", "ask": "What is double 2?", "look_for": {"right": "Double 2 is 4. (2 + 2 = 4)", "mistake": "Writes 2: counts one hand only."}},
   {"n": 11, "say": "Let's look at a domino with 3 and 4.", "ask": "Is it a double?", "look_for": {"right": "No. 3 and 4 are not the same.", "mistake": "Circles yes: sees 2 sides and calls it a double."}},
-  {"n": 12, "say": "Tiny says double 4 is 44.", "ask": "Is Tiny right?", "look_for": {"right": "False. Double 4 is 8.", "mistake": "Circles True: thinks double means write the 4 twice."}},
+  {"n": 12, "say": "Badr says double 4 is 44.", "ask": "Is Badr right?", "look_for": {"right": "False. Double 4 is 8.", "mistake": "Circles True: thinks double means write the 4 twice."}},
   {"n": 13, "say": "Let's draw double 3.", "ask": "What is double 3?", "look_for": {"right": "Double 3 is 6.", "mistake": "Draws 4 below."}},
   {"n": 14, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "Double 1 is 2.", "mistake": "Guesses without looking at the picture."}},
   {"n": 15, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "the middle domino (4 and 4)", "mistake": "Guesses without looking at the picture."}},

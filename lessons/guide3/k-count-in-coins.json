@@ -18,6 +18,6 @@
   {"n": 16, "say": "Show me what you learned today.", "ask": "What is the total?", "look_for": {"right": "50 dirhams", "mistake": "Writes 5: counts the coins, not in 10s."}},
   {"n": 17, "say": "Let's pay 20 dirhams with 10 dh coins.", "ask": "How many 10 dh coins do you need?", "look_for": {"right": "2 (10, 20)", "mistake": "Writes 4: counts all the coins, not up to 20."}},
   {"n": 18, "say": "Let's find which is more money.", "ask": "Which is more?", "look_for": {"right": "20 dirhams (two 10 dh coins)", "mistake": "Circles 15 (3 coins is more coins)."}},
-  {"n": 19, "say": "Let's check Tiny's idea.", "ask": "Is Tiny right?", "look_for": {"right": "No.", "mistake": "Says yes: counts 6 coins, not 30 dirhams."}},
+  {"n": 19, "say": "Let's check Fatima's idea.", "ask": "Is Fatima right?", "look_for": {"right": "No.", "mistake": "Says yes: counts 6 coins, not 30 dirhams."}},
   {"n": 20, "say": "Let's find which is more money.", "ask": "Which is more?", "look_for": {"right": "10 dirhams", "mistake": "Circles 4 dirhams (more coins)."}}
  ]}

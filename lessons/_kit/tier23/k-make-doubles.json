@@ -13,7 +13,7 @@
   "1f089556ec": "Smaller: double 2 first: 2 + 2 = 4. Then double 4.",
   "54f3202fca": "Fewer: match double 2 only. Say: the same number twice. Then double 3.",
   "6268fe1a2f": "Choice of 2: show 3 and 3, and 4 and 3. Ask, which is a double?",
-  "887380113e": "Prerequisite first: show 3 and 3 and count all. Then ask, true or false, double 3 is 4?",
+  "66d1c9fd17": "Prerequisite first: show 3 and 3 and count all. Then ask, true or false, double 3 is 4?",
   "83af75c298": "Smaller: double 1 on fingers first. Then double 2.",
   "575e374018": "Smaller: double 2 with dice first. Then double 4.",
   "95ceb0dfda": "Fewer: match double 1 and double 4 only. Then double 6.",

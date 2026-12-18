@@ -102,8 +102,8 @@
   },
   {
    "n": 12,
-   "say": "Tiny says the next number after 4, 12 is 16.",
-   "ask": "Do you agree with Tiny?",
+   "say": "Amal says the next number after 4, 12 is 16.",
+   "ask": "Do you agree with Amal?",
    "look_for": {
     "right": "Disagree. + 8 gives 20; × 3 gives 36.",
     "mistake": "Agreeing that 4 + 12 = 16 is the next number."

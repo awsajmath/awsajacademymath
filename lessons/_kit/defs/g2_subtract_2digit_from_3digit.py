@@ -2,7 +2,7 @@
 Sources: WRM Y3 Autumn Block 2 Step 18 teaching slides, worksheet, TA pre-teach and its Guide D teaching guide
 (Curriculum Hub). Pictures are redrawn for SPED/ELL: only the 3-digit number is made; exchanged pieces stay as
 dashed, crossed-out ghosts and the 10 new pieces sit in a dashed ring. The column method lines the 2-digit number up
-under the tens and ones (defs/_w07_g2.py). Tiny's mistake shows the 2-digit number in the wrong columns."""
+under the tens and ones (defs/_w07_g2.py). Lulwa's mistake shows the 2-digit number in the wrong columns."""
 import svg
 from lessons import BOX, SBOX, choices, lines
 from defs._yb24 import gd as _gd, upgrade, calc as wcalc, Wm, wq, finish, COLT, PVT
@@ -40,10 +40,10 @@ L = dict(
         dict(prompt="Work out 201 − 37. There are no tens!", svg=colm("201", "37", "−", exch={0: "1", 1: "9"}, gets={2}),
              work="", a="Exchange 1 hundred for 10 tens, then 1 ten for 10 ones: 1 hundred, 9 tens, 11 ones · 11 − 7 = 4 · 9 − 3 = 6 · 1 · 164",
              notes="SAY: 'Ones: 1 − 7? Not enough. Can I exchange a ten? There are no tens!' 'First exchange 1 hundred for 10 tens. Now 1 hundred, 10 tens.' 'Then exchange 1 ten for 10 ones: 9 tens, 11 ones.' '11 − 7 = 4. 9 − 3 = 6. 1. 164.' ASK: 'Why is the 0 now a 9?'"),
-        dict(prompt="Tiny says 526 − 31 = 216. Is Tiny right?", svg=colm("526", "31 ", "−", ans="216"),
+        dict(prompt="Lulwa says 526 − 31 = 216. Is Lulwa right?", svg=colm("526", "31 ", "−", ans="216"),
              work=frame(pick("Yes", "No")),
-             a="No. Tiny put 31 under the hundreds and tens. 526 − 31 = 495",
-             notes="SAY: 'Look where Tiny wrote 31. The 3 is in the hundreds!' ASK: 'What is the value of the 3 in 31?' (30). Rewrite with 31 under the tens and ones: 6 − 1 = 5, 2 − 3: exchange, 12 − 3 = 9, 4. 495."),
+             a="No. Lulwa put 31 under the hundreds and tens. 526 − 31 = 495",
+             notes="SAY: 'Look where Lulwa wrote 31. The 3 is in the hundreds!' ASK: 'What is the value of the 3 in 31?' (30). Rewrite with 31 under the tens and ones: 6 − 1 = 5, 2 − 3: exchange, 12 − 3 = 9, 4. 495."),
     ],
     wedo=[
         dict(prompt="Use base 10. Work out 253 − 27.", svg=colm("253", "27", "−"),
@@ -97,8 +97,8 @@ L["guide"] = {
 <h4>Routine</h4><p>Line up, make the top number, check the ones, check the tens, exchange where needed, subtract, write the hundreds digit, read the answer back.</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>351 − 26: line up, one exchange.</li><li>201 − 37: no tens, so exchange a hundred and then a ten.</li></ol>
 <h4>Watch for</h4><ul><li><b>Hundreds digit left out (25 for 351 − 26):</b> “3 hundreds take away nothing is 3 hundreds.”</li><li><b>0 tens: student gets stuck:</b> “No tens? Exchange a hundred first.”</li></ul>""",
-    "We Do": """<h4>Partner talk</h4><p>We Do 2: partners find Tiny's mistake (31 written in the wrong columns). A lines up the 2-digit number and says “enough” or “not enough” for each column, B moves the base 10 and writes; swap.</p>
-<h4>Watch for</h4><ul><li><b>Agreeing with Tiny's 216:</b> “What is the value of the 3 in 31?”</li><li><b>True or false: circling before working it out:</b> “Work it out first.”</li><li><b>400 − 26 = 426 or 384:</b> “Exchange through the 0: a hundred, then a ten.”</li></ul>
+    "We Do": """<h4>Partner talk</h4><p>We Do 2: partners find Lulwa's mistake (31 written in the wrong columns). A lines up the 2-digit number and says “enough” or “not enough” for each column, B moves the base 10 and writes; swap.</p>
+<h4>Watch for</h4><ul><li><b>Agreeing with Lulwa's 216:</b> “What is the value of the 3 in 31?”</li><li><b>True or false: circling before working it out:</b> “Work it out first.”</li><li><b>400 − 26 = 426 or 384:</b> “Exchange through the 0: a hundred, then a ten.”</li></ul>
 <h4>If stuck</h4><p>Build the top number with base 10 and act out each exchange before writing anything.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep base 10 and a chart on the tables. Plain subtractions have grid paper: write the 2-digit number under the tens and ones.</p>
 <h4>Skip if overloaded</h4><p>Protect: line up, exchange, write the hundreds digit. Layla's ★ problem: 108, not 18 (“7 − 7 is 0 tens. Write the 0.”). Leave the ★★★ mistake and missing digits until one exchange is secure.</p>""",
@@ -138,9 +138,9 @@ for p, g in zip(L["ido"], [
         ell="Act out both swaps with base 10. Frame: “First I ___. Then I ___.”",
         tier2="Students build 201 and do both swaps.",
         watch="Writing 236 (smaller from bigger). Response: “1 − 7? Not enough. Exchange.”"),
-    _gd(point="Find the mistake: 31 was not lined up.", say="“Look where Tiny wrote 31.”",
-        student="“Tiny put the 3 in the hundreds, but it has a value of 30.”",
-        ell="Frame: “Tiny put ___ in the ___ column.”",
+    _gd(point="Find the mistake: 31 was not lined up.", say="“Look where Lulwa wrote 31.”",
+        student="“Lulwa put the 3 in the hundreds, but it has a value of 30.”",
+        ell="Frame: “Lulwa put ___ in the ___ column.”",
         tier2="Build 31 with base 10: no hundreds flats.",
         watch="Agreeing with 216. Response: “Is 31 more than 100? Can it take away 3 hundreds?”"),
 ]): p["guide"] = g
@@ -257,7 +257,7 @@ upgrade(L, {
              tools=[C(351, 26), P3(351)], point="An exchange does not change the number: 351 is still 3 hundreds, 4 tens and 11 ones, so we can now take 6 ones."),
         dict(intro="In this problem 201 has no tens.", steps=["Ones: 1 − 7? No tens to exchange.", "Exchange 1 hundred for 10 tens.", "Exchange 1 ten for 10 ones: 1 hundred, 9 tens, 11 ones.", "11 − 7 = 4. 9 − 3 = 6. 1. Write 164."],
              tools=[C(201, 37), P3(201)], point="We must go through the tens: 1 hundred is 10 tens, then 1 ten is 10 ones. That is why the 0 becomes a 9."),
-        dict(intro="In this problem we check Tiny's answer.", steps=["Look where Tiny wrote 31.", "The 3 is in the hundreds: wrong.", "Write 31 under the tens and ones.", "Work out 526 − 31 = 495."],
+        dict(intro="In this problem we check Lulwa's answer.", steps=["Look where Lulwa wrote 31.", "The 3 is in the hundreds: wrong.", "Write 31 under the tens and ones.", "Work out 526 − 31 = 495."],
              tools=[C(526, 31)]),
     ],
     "wedo": [
@@ -296,10 +296,10 @@ upgrade(L, {
    learn=dict(intro="In this part we learn 3 words: line up, exchange, no tens.",
               point="An exchange keeps the value the same: 1 ten is 10 ones. A 0 means there is nothing to exchange there, so we go to the next place first."))
 L["wedo"][2], L["wedo"][3] = L["wedo"][3], L["wedo"][2]     # the true or false test item before the long 400 − 26
-# page cap (5 + 2 Extra Practice): 2 I Do in one row; Tiny's mistake is done with partners; Layla's difference problem
+# page cap (5 + 2 Extra Practice): 2 I Do in one row; Lulwa's mistake is done with partners; Layla's difference problem
 # becomes the third ★ You Do (the plain 538 − 75 goes: the exit ticket has a plain column subtraction).
 _tiny, _layla = L["ido"].pop(2), L["wedo"][1]
-_tiny["guide"] = _gd(**dict(_tiny["guide"].kw, intro="In this problem we check Tiny's answer with a partner."))
+_tiny["guide"] = _gd(**dict(_tiny["guide"].kw, intro="In this problem we check Lulwa's answer with a partner."))
 L["wedo"][1] = _tiny
 _layla = dict(_layla, stars=1)
 _layla.pop("notes", None)
@@ -328,7 +328,7 @@ for p, s in zip(L["prereq"] + L["ido"] + L["wedo"] + L["youdo"] + L["exit"], [
     (B10(351, 26, "1 − 6: exchange 1 ten for 10 ones, 11 − 6 = 5."), VIS(351, 26), "“We need more ones, so 1 ten becomes 10 ones.”", [P3(351), NLB(351, 26)]),
     (["Build 201: 2 hundreds, 0 tens, 1 one.", "No tens: exchange 1 hundred for 10 tens.", "Exchange 1 ten for 10 ones: 1, 9, 11. Take 37."], VIS(201, 37), "“No tens, so we go to the hundreds first.”", [P3(201), NLB(201, 37)]),
     (B10(253, 27, "3 − 7: swap a rod for 10 cubes, 13 − 7 = 6."), VIS(253, 27), "“4 tens and 13 ones is still 253.”", [P3(253), NLB(253, 27)]),
-    (["Build 526 on the chart.", "Take 31: 1 one, 3 tens (not 3 hundreds).", "Read 495."], ["Write 31 under the T and O columns.", "Compare with Tiny's columns."], "“31 is 3 tens and 1 one. It goes under the tens and ones.”", [P3(526), C(526, 31)]),
+    (["Build 526 on the chart.", "Take 31: 1 one, 3 tens (not 3 hundreds).", "Read 495."], ["Write 31 under the T and O columns.", "Compare with Lulwa's columns."], "“31 is 3 tens and 1 one. It goes under the tens and ones.”", [P3(526), C(526, 31)]),
     (B10(531, 42, "1 − 2: exchange, 11 − 2 = 9.") + ["2 − 4 tens: exchange 1 hundred, 12 − 4 = 8."], VIS(531, 42), "“2 exchanges: 489, so it is true.”", [P3(531), NLB(531, 42)]),
     (["Build 400: 4 hundreds only.", "Exchange 1 hundred for 10 tens, then 1 ten for 10 ones.", "3 hundreds, 9 tens, 10 ones. Take 26: 374."], VIS(400, 26), "“No tens and no ones: start with the hundreds.”", [P3(400), NLB(400, 26)]),
     (B10(426, 82, "6 − 2 = 4.") + ["2 − 8 tens: exchange 1 hundred for 10 tens, 12 − 8 = 4."], VIS(426, 82), "“Not enough tens: exchange a hundred.”", [P3(426), NLB(426, 82)]),
@@ -475,7 +475,7 @@ set_nopencil(L, {
     ],
     "wedo": [
         dict(mode='hold_up', card='number', prompt='Show the answer to 253 − 27 with your number cards.', choices=[225, 226, 227], answer=226, correct_when='Shows 226 (number cards, arrow cards or base ten): 3 − 7: exchange, 4 tens 13 ones · 13 − 7 = 6 · 4 − 2 = 2 · 2 · 226', tool={'k': 'base10', 'a': 253, 'b': 27, 'op': '-'}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. Tiny put 31 under the hundreds and tens. 526 − 31 = 495', tool={'k': 'base10', 'a': 526, 'b': 31, 'op': '-'}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Lulwa right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. Lulwa put 31 under the hundreds and tens. 526 − 31 = 495', tool={'k': 'base10', 'a': 526, 'b': 31, 'op': '-'}),
         dict(mode='hold_up', card='word', prompt='Show true or false.', choices=['true', 'false'], answer='true', correct_when='Shows true: True. 1 − 2: exchange, 11 − 2 = 9 · 2 − 4: exchange, 12 − 4 = 8 · 4 · 489 (2 exchanges)', tool={'k': 'base10', 'a': 531, 'b': 42, 'op': '-'}),
         dict(mode='hold_up', card='number', prompt='Show the answer to 400 − 26 with your number cards.', choices=[373, 374, 375], answer=374, correct_when='Shows 374 (number cards, arrow cards or base ten): Exchange 1 hundred for 10 tens, then 1 ten for 10 ones: 3 hundreds, 9 tens, 10 ones · 10 ...', tool={'k': 'base10', 'a': 400, 'b': 26, 'op': '-'}),
     ],

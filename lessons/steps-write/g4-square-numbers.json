@@ -65,14 +65,14 @@
   "answer": "a) 16 and c) 25 are square numbers."
  },
  "wedo-2": {
-  "goal": "We decide: is Tiny right that 4² = 8?",
+  "goal": "We decide: is Khadija right that 4² = 8?",
   "steps": [
    "Squared means times itself, not times 2.",
    "4² means 4 × 4.",
    "4 rows of 4: 4, 8, 12, 16.",
    "So circle False. 4² = 4 × 4 = 16."
   ],
-  "why": "4 × 4 = 16. Tiny did 4 × 2.",
+  "why": "4 × 4 = 16. Khadija did 4 × 2.",
   "say": [
    "Squared means times itself.",
    "Not times 2.",
@@ -214,20 +214,20 @@
   "note": "Exit key is empty in the lesson data; the answer follows the guide."
  },
  "exit-1": {
-  "goal": "We decide: what is 6², and is Tiny right that it is 12?",
+  "goal": "We decide: what is 6², and is Nasser right that it is 12?",
   "steps": [
    "Squared means times itself, not times 2.",
    "6² means 6 × 6.",
    "Count in 6s: 6, 12, 18, 24, 30, 36.",
-   "So 6² = 6 × 6 = 36. Tiny is wrong: Tiny did 6 × 2."
+   "So 6² = 6 × 6 = 36. Nasser is wrong: Nasser did 6 × 2."
   ],
   "why": "6 rows of 6 make 36. 12 is 6 × 2.",
   "say": [
    "Squared means times itself.",
    "6 squared is 36.",
-   "Tiny did 6 × 2."
+   "Nasser did 6 × 2."
   ],
-  "answer": "6² = 6 × 6 = 36, so Tiny is wrong.",
+  "answer": "6² = 6 × 6 = 36, so Nasser is wrong.",
   "note": "Exit key is empty in the lesson data; the answer follows the guide."
  },
  "youdo-7": {

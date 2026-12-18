@@ -11,7 +11,7 @@
   {"n": 9, "say": "Let's find the squares.", "ask": "Which shapes are squares?", "look_for": {"right": "A and C", "mistake": "Leaves out C: thinks a turned square is not a square."}},
   {"n": 10, "say": "Let's find the circles.", "ask": "Which shapes are circles?", "look_for": {"right": "A and D", "mistake": "Circles B: thinks the oval is a circle."}},
   {"n": 11, "say": "Let's find the triangles.", "ask": "Which shapes are triangles?", "look_for": {"right": "A and C", "mistake": "Circles B or D: thinks any pointy shape is a triangle."}},
-  {"n": 12, "say": "Tiny says it is a triangle, so let's check.", "ask": "Is Tiny right?", "look_for": {"right": "False. It has 5 sides.", "mistake": "Says true: sees a point on top and does not count sides."}},
+  {"n": 12, "say": "Reem says it is a triangle, so let's check.", "ask": "Is Reem right?", "look_for": {"right": "False. It has 5 sides.", "mistake": "Says true: sees a point on top and does not count sides."}},
   {"n": 13, "say": "Let's find a flat shape on a can.", "ask": "What shape is on the end?", "look_for": {"right": "circle", "mistake": "Says cylinder: names the can, not the flat end."}},
   {"n": 14, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "circle", "mistake": "Guesses without looking at the picture."}},
   {"n": 15, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "rectangle", "mistake": "Guesses without looking at the picture."}},
@@ -22,7 +22,7 @@
   {"n": 20, "say": "Let's find the squares.", "ask": "Which shapes are squares?", "look_for": {"right": "B and C", "mistake": "Circles A or D: thinks any 4-sided shape is a square."}},
   {"n": 21, "say": "Let's color the shapes by their names.", "ask": "What color is each shape?", "look_for": {"right": "red: 2 triangles · blue: 2 squares · green: 2 rectangles · yellow: 2 circles", "mistake": "Colors the turned square green: thinks it is not a square."}},
   {"n": 22, "say": "Let's name a long thin shape.", "ask": "What is the name of this shape?", "look_for": {"right": "3 sides · triangle", "mistake": "Circles rectangle because it is long."}},
-  {"n": 23, "say": "Tiny says this shape is not a square.", "ask": "Is Tiny right?", "look_for": {"right": "False. It is a square. It has 4 sides, all the same.", "mistake": "Says true: thinks turning a square changes its name."}},
+  {"n": 23, "say": "Laith says this shape is not a square.", "ask": "Is Laith right?", "look_for": {"right": "False. It is a square. It has 4 sides, all the same.", "mistake": "Says true: thinks turning a square changes its name."}},
   {"n": 24, "say": "Let's find the triangles.", "ask": "Which shapes are triangles?", "look_for": {"right": "B and C", "mistake": "Circles A: thinks the pointy house is a triangle."}},
   {"n": 25, "say": "Let's find a flat shape on a can.", "ask": "What shape is on the end?", "look_for": {"right": "circle", "mistake": "Says cylinder: names the can, not the flat end."}},
   {"n": 26, "say": "Let's find a flat shape on a cube.", "ask": "What shape is on the cube?", "look_for": {"right": "square", "mistake": "Says cube: names the solid, not its flat face."}}

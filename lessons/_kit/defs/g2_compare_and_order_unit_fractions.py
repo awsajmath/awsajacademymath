@@ -44,9 +44,9 @@ L = dict(
              notes="Partner A points to the smaller shaded part; partner B writes the sign. Both say: '1 seventh is smaller than 1 fifth.'"),
         dict(prompt="Shade 1 part of each bar. Write &lt; or &gt;.", svg=pair((1, 2), (1, 4), write=True), work="", a="1/2 > 1/4",
              notes="Partners shade 1 part of each bar, then compare. ASK: 'Which part is bigger?' (1 half.) '1 half is greater than 1 quarter.'"),
-        dict(prompt="Tiny says 1/8 is greater than 1/3 because 8 is greater than 3. True or false?", svg=bars([(1, 8), (1, 3)], unit=300, h=48, big=True), work=TF,
+        dict(prompt="Esraa says 1/8 is greater than 1/3 because 8 is greater than 3. True or false?", svg=bars([(1, 8), (1, 3)], unit=300, h=48, big=True), work=TF,
              a="False. 1/8 < 1/3: eighths are smaller parts than thirds.",
-             notes="ASK: 'Look at the bars. Which shaded part is bigger?' (1 third.) SAY: 'Tiny looked at 8 and 3 like whole numbers. More parts make smaller parts.'"),
+             notes="ASK: 'Look at the bars. Which shaded part is bigger?' (1 third.) SAY: 'Esraa looked at 8 and 3 like whole numbers. More parts make smaller parts.'"),
         dict(prompt="Order from greatest to smallest.", svg=ordr([(1, 6), (1, 2), (1, 10), (1, 4)], asc=False), work="", a="1/2, 1/4, 1/6, 1/10",
              notes="ASK: 'Greatest first. Which unit fraction has the fewest parts?' (Halves.) Partners picture each bar, then write 1/2 > 1/4 > 1/6 > 1/10."),
     ],
@@ -93,12 +93,12 @@ L["guide"] = {
     "I Do": """<h4>Teaching route</h4><ol><li>1 sixth and 1 fifth: same whole, more parts, smaller part.</li><li>1 quarter and 1 third: build the rule together.</li><li>Order 3 unit fractions with the bars.</li></ol>
 <h4>Watch for</h4><ul><li><b>“1 sixth is bigger because 6 is bigger”:</b> “Line up the bars. Which shaded part is bigger?”</li><li><b>&lt; and &gt; mixed up:</b> “The open side faces the greater fraction.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A points to the smaller shaded part, partner B writes the sign; both say the stem.</p>
-<h4>Watch for</h4><ul><li><b>Agreeing with Tiny (1 eighth &gt; 1 third):</b> “Which shaded part is bigger?”</li><li><b>Ordering by the denominator:</b> “The greatest denominator is the smallest fraction.”</li></ul>
+<h4>Watch for</h4><ul><li><b>Agreeing with Esraa (1 eighth &gt; 1 third):</b> “Which shaded part is bigger?”</li><li><b>Ordering by the denominator:</b> “The greatest denominator is the smallest fraction.”</li></ul>
 <h4>If stuck</h4><p>Compare 1 half and 1 quarter first with folded strips, then come back.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Fraction strips of the same length on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: compare two unit fractions with bars and say the rule. Leave the missing denominator and the explain item (★★★) until comparing two is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>1/7 &gt; 1/8 and 1/10 &lt; 1/8. Shows: compares unit fractions.</li><li>1/9, 1/7, 1/3, 1/2. Shows: orders with the rule.</li></ul>
-<h4>Show call</h4><p>Show 1/8 and 1/3 as lined-up bars. “Tiny says 1/8 is greater. Prove Tiny wrong.”</p>""",
+<h4>Show call</h4><p>Show 1/8 and 1/3 as lined-up bars. “Esraa says 1/8 is greater. Prove Esraa wrong.”</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“___ is smaller than ___.” “The whole is split into more parts, so each part is smaller.”</p><h4>Support</h4><p>Paper strips of the same length to fold.</p>""",
 }
@@ -154,11 +154,11 @@ for p, g in zip(L["wedo"], [
         point="1 half is 2 quarters long, so 1 half is greater than 1 quarter.", student="“1/2 is greater than 1/4.”",
         ell="Frame: “1/2 is greater than 1/4.”", tier2="Fold one strip in half and one in quarters.",
         watch="Shading the whole bar. Response: “Shade 1 part only.”"),
-    _gd(intro="In this problem we check Tiny's idea.", steps=["Look at the shaded parts.", "1 third is bigger.", "Tiny is wrong: circle False."], tools=[FLT(3, 8)],
-        point="Tiny read 8 and 3 as whole numbers. The denominator tells the size of the parts, not how much we have.",
+    _gd(intro="In this problem we check Esraa's idea.", steps=["Look at the shaded parts.", "1 third is bigger.", "Esraa is wrong: circle False."], tools=[FLT(3, 8)],
+        point="Esraa read 8 and 3 as whole numbers. The denominator tells the size of the parts, not how much we have.",
         student="“False. 1/8 is smaller because eighths are smaller parts.”",
-        ell="Pre-teach “true” and “false” with a thumbs up and down. Frame: “Tiny is wrong because ___.”", tier2="Lay the 8 strip under the 3 strip.",
-        watch="Agreeing with Tiny. Response: “Which shaded part is bigger?”"),
+        ell="Pre-teach “true” and “false” with a thumbs up and down. Frame: “Esraa is wrong because ___.”", tier2="Lay the 8 strip under the 3 strip.",
+        watch="Agreeing with Esraa. Response: “Which shaded part is bigger?”"),
     _gd(intro="In this problem we order 4 unit fractions, greatest first.", steps=["Greatest: the fewest parts, 1 half.", "Then 1 quarter, 1 sixth.", "Smallest: 1 tenth.", "Write them with &gt;."],
         tools=[FLT(2, 4, 6, 10)], point="Fewer parts make bigger parts, so the smallest denominator is the greatest fraction.",
         student="“1/2 is the greatest.”", ell="Frame: “The greatest is ___.”", tier2="Picture strips; draw quick bars of the same length.",
@@ -252,7 +252,7 @@ _add_support(L, {
     ],
     "ido": [_two(6, 5), _two(4, 3)],
     "wedo": [_two(7, 5), _two(2, 4),
-             _S(["Fold one strip into 8 parts, one into 3.", "Shade 1 part of each.", "Lay them together: 1 third is longer.", "Tiny is wrong."],
+             _S(["Fold one strip into 8 parts, one into 3.", "Shade 1 part of each.", "Lay them together: 1 third is longer.", "Esraa is wrong."],
                 ["Draw 2 bars the same length: 8 parts and 3 parts.", "Shade 1 part each.", "The third is bigger."],
                 "“8 parts are smaller than 3 parts of the same whole.”", [FBT(8), FBT(3), FLT(3, 8)]),
              _ord([6, 2, 10, 4], big_first=False)],

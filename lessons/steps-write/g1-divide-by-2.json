@@ -307,21 +307,21 @@
   "answer": "10 ÷ 2 = 5 is true, 14 ÷ 2 = 6 is false, and 20 ÷ 2 = 10 is true."
  },
  "youdo-6": {
-  "goal": "We decide: is Tiny right?",
+  "goal": "We decide: is Wafa right?",
   "steps": [
-   "Tiny says 9 × 2 = 18, so 18 ÷ 2 = 9.",
+   "Wafa says 9 × 2 = 18, so 18 ÷ 2 = 9.",
    "Check: 9 jumps of 2 land on 18.",
    "18 in groups of 2 makes 9 groups.",
-   "So yes, Tiny is right. Circle Yes."
+   "So yes, Wafa is right. Circle Yes."
   ],
   "why": "9 groups of 2 make 18, so 18 in groups of 2 is 9 groups.",
   "say": [
    "Divide undoes multiply.",
    "9 × 2 = 18.",
    "So 18 ÷ 2 = 9.",
-   "Tiny is right."
+   "Wafa is right."
   ],
-  "answer": "Yes, Tiny is right."
+  "answer": "Yes, Wafa is right."
  },
  "youdo-7": {
   "goal": "We find: how many pairs?",

@@ -369,8 +369,8 @@
        "ccss": [
         "3.G.A.1"
        ],
-       "prompt": "Tiny says: “It has 4 equal sides, so it is a square.” Circle True or False. Explain.",
-       "form_prompt": "Tiny says: “It has 4 equal sides, so it is a square.” Circle True or False. Explain. True False It is a ___ . It has no right angles.",
+       "prompt": "Luay says: “It has 4 equal sides, so it is a square.” Circle True or False. Explain.",
+       "form_prompt": "Luay says: “It has 4 equal sides, so it is a square.” Circle True or False. Explain. True False It is a ___ . It has no right angles.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
@@ -382,8 +382,8 @@
        "paper_answer": "False",
        "answer_full": "False. It is a rhombus.",
        "points": 1,
-       "help": "Tiny says: “It has 4 equal sides, so it is a square.” Circle True or False. Explain.",
-       "read_aloud": "Tiny says: “It has 4 equal sides, so it is a square.” Circle True or False. Explain.",
+       "help": "Luay says: “It has 4 equal sides, so it is a square.” Circle True or False. Explain.",
+       "read_aloud": "Luay says: “It has 4 equal sides, so it is a square.” Circle True or False. Explain.",
        "model_boxes": false,
        "answer_line": "True False It is a ___ . It has no right angles.",
        "scoring": "auto",

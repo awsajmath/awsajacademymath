@@ -22,7 +22,7 @@
   {"n": 20, "say": "Do the exit ticket on your own.", "ask": "What is half of 260?", "look_for": {"right": "1: 40 + 28 = 68 · 2: 260, half is 130", "mistake": "Writes 40 + 7 = 47 for box 1: adds 7, not 7 × 4."}},
   {"n": 21, "say": "Halve one number and double the other.", "ask": "What are half of 12 and double 5?", "look_for": {"right": "12 × 5 = 6 × 10 = 60", "mistake": "Halves 12 but does not double 5: writes 6 × 5 = 30."}},
   {"n": 22, "say": "To multiply by 8, we double, double, double.", "ask": "What is double 28?", "look_for": {"right": "14, 28, 56, so 7 × 8 = 56", "mistake": "Doubles only twice and writes 28."}},
-  {"n": 23, "say": "Tiny starts from 20 × 3 to find 21 × 3.", "ask": "Is 21 groups more or less than 20 groups?", "look_for": {"right": "Add 3: 21 × 3 = 63", "mistake": "Takes away 3 and writes 57."}},
+  {"n": 23, "say": "Talal starts from 20 × 3 to find 21 × 3.", "ask": "Is 21 groups more or less than 20 groups?", "look_for": {"right": "Add 3: 21 × 3 = 63", "mistake": "Takes away 3 and writes 57."}},
   {"n": 24, "say": "Multiply 18 by 10, then halve.", "ask": "What is half of 180?", "look_for": {"right": "180, 90", "mistake": "Writes 180: multiplies by 10 but forgets to halve."}},
   {"n": 25, "say": "Work out 16 × 5 two ways, then pick one.", "ask": "Which way has fewer steps?", "look_for": {"right": "50 + 30 = 80 and 8 × 10 = 80; either, with a reason.", "mistake": "Picks a way but gives no reason."}}
  ]}

@@ -112,9 +112,9 @@
   {
    "n": 13,
    "say": "3 parts are 24.",
-   "ask": "Is Tiny right?",
+   "ask": "Is Dawood right?",
    "look_for": {
-    "right": "Disagree. 24 ÷ 3 = 8, 8 × 4 = 32. Tiny found 3/4 of 24.",
+    "right": "Disagree. 24 ÷ 3 = 8, 8 × 4 = 32. Dawood found 3/4 of 24.",
     "mistake": "Agrees: finds 3/4 of 24, but 24 is the part, not the whole."
    }
   },

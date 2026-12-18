@@ -192,7 +192,7 @@
   "answer": "4 × 5 = 20 and 20 ÷ 5 = 4."
  },
  "wedo-2": {
-  "goal": "We decide: is Tiny's 35 ÷ 5 = 6 true or false?",
+  "goal": "We decide: is Badr's 35 ÷ 5 = 6 true or false?",
   "steps": [
    "Start at 0. Count up in 5s to 35.",
    "5, 10, 15, 20, 25, 30, 35.",

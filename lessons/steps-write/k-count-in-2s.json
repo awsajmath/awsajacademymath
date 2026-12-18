@@ -96,11 +96,11 @@
   "answer": "The missing numbers are 16 and 12."
  },
  "wedo-3": {
-  "goal": "We find: Tiny's mistake.",
+  "goal": "We find: Esraa's mistake.",
   "steps": [
    "Count back in 2s: 20, 18, 16, 14.",
    "Jump back 2 from 14. We land on 12.",
-   "Tiny wrote 13, not 12.",
+   "Esraa wrote 13, not 12.",
    "So the mistake is 13. Circle 13. It should be 12."
   ],
   "why": "13 is only 1 less than 14. 2 less than 14 is 12.",
@@ -109,7 +109,7 @@
    "2 less than 14 is 12.",
    "I circle 13."
   ],
-  "answer": "Tiny's mistake is 13. It should be 12."
+  "answer": "Esraa's mistake is 13. It should be 12."
  },
  "youdo-0": {
   "goal": "We find: how many eyes?",

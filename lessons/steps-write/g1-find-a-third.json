@@ -244,21 +244,21 @@
   "answer": "A third of 21 is 7, so circle b."
  },
  "youdo-6": {
-  "goal": "We find: why Tiny is wrong that a third of 12 is 3.",
+  "goal": "We find: why Saad is wrong that a third of 12 is 3.",
   "steps": [
-   "Count Tiny's groups: 4 groups of 3.",
+   "Count Saad's groups: 4 groups of 3.",
    "A third needs 3 equal groups.",
    "Share 12 into 3 equal groups: 4 in each.",
-   "Tiny is not right: Tiny made 4 groups, not 3.",
-   "So Tiny made 4 groups. A third needs 3. 1/3 of 12 = 4."
+   "Saad is not right: Saad made 4 groups, not 3.",
+   "So Saad made 4 groups. A third needs 3. 1/3 of 12 = 4."
   ],
-  "why": "A third of 12 needs 3 equal groups of 4, but Tiny made 4 groups of 3.",
+  "why": "A third of 12 needs 3 equal groups of 4, but Saad made 4 groups of 3.",
   "say": [
    "A third needs 3 equal groups.",
-   "Tiny made 4 groups.",
+   "Saad made 4 groups.",
    "A third of 12 is 4."
   ],
-  "answer": "Tiny made 4 groups, but a third needs 3 groups, so a third of 12 is 4."
+  "answer": "Saad made 4 groups, but a third needs 3 groups, so a third of 12 is 4."
  },
  "youdo-7": {
   "goal": "We find: how many of the 18 balls are not red.",

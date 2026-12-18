@@ -11,7 +11,7 @@
   "19d4970490": "A digit's *place* / gives its value. | 3 thousands, 2 hundreds, / 3 tens, 5 ones / is [3,235].",
   "a1b49325bb": "*One digit* in each place. / Left to right. | 3 thousands, 2 hundreds, / 3 tens, 5 ones. / The number is [3,235].",
   "061212fd43": "The hundreds place is empty. / *0 is a place holder*. | 2 thousands, 0 hundreds, / 6 tens, 4 ones. / The number is [2,064].",
-  "a8ce727a6c": "The ones place is empty. / *0 is a place holder*. | 1 thousand, 3 hundreds, / 4 tens, 0 ones. / The number is [1,340].",
+  "8ded323c93": "The ones place is empty. / *0 is a place holder*. | 1 thousand, 3 hundreds, / 4 tens, 0 ones. / The number is [1,340].",
   "68f8e19a99": "1,025 has 0 hundreds. / I *leave it empty*. | I draw [1] thousand, / [0] hundreds, [2] tens / and [5] ones.",
   "8de1325145": "The *place* gives the value. / Not the color. | 5 thousands, 7 hundreds, / 4 tens, 0 ones. / The number is [5,740].",
   "7c47ea6ee3": "The tens place is empty. / *0 is a place holder*. | 2 thousands, 3 hundreds, / 0 tens, 4 ones. / The number is [2,304].",

@@ -26,7 +26,7 @@
   {"n": 24, "say": "Read the number on each counter.", "ask": "What is each counter worth?", "look_for": {"right": "216 = 200 + 10 + 6", "mistake": "Writes 9: counts the counters, not their values."}},
   {"n": 25, "say": "Find the value of each missing part.", "ask": "What is the 8 in 804 worth?", "look_for": {"right": "300 · 40 · 800", "mistake": "Writes 804 = 8 + 4: uses the digits."}},
   {"n": 26, "say": "Count the hundreds, tens and ones.", "ask": "How many tens are there?", "look_for": {"right": "507 = 500 + 7", "mistake": "Writes 57: leaves out the place holder."}},
-  {"n": 27, "say": "Tiny says 435 = 4 + 3 + 5.", "ask": "Is Tiny correct?", "look_for": {"right": "No: 435 = 400 + 30 + 5", "mistake": "Says yes: does not check that 4 + 3 + 5 is only 12."}},
+  {"n": 27, "say": "Nasser says 435 = 4 + 3 + 5.", "ask": "Is Nasser correct?", "look_for": {"right": "No: 435 = 400 + 30 + 5", "mistake": "Says yes: does not check that 4 + 3 + 5 is only 12."}},
   {"n": 28, "say": "Make a number greater than 500 first, then partition it.", "ask": "What is each digit worth?", "look_for": {"right": "638 = 600 + 30 + 8 (or 683, 836, 863)", "mistake": "Partitions the cards, 3 + 8 + 6, not the number."}},
   {"n": 29, "say": "Add the parts in value order.", "ask": "Which part is the hundreds?", "look_for": {"right": "940 · 705 · 263", "mistake": "Writes 632 for 263: puts the parts in the wrong order."}}
  ]}

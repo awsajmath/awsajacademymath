@@ -69,7 +69,7 @@ L = dict(
              notes="Partners: A puts a finger on 72 and counts on along the marks; B writes. ASK: 'Is it quicker to count back from 82 for 79 and 81?'"),
         dict(prompt="Complete the number line in 10s.", svg=tens(miss=(20, 40, 60, 80)), a="20, 40, 60, 80",
              notes="Choral count in 10s while pointing to each mark. ASK: 'What is in the middle?' (50)."),
-        dict(prompt="Tiny says: “21 is to the left of the midpoint.” Is Tiny right?", svg=nl(0, 100, 10, labels=[0, 50, 100], red=[50], arrows=[(21, "21")], W=600, fs=22),
+        dict(prompt="Asma says: “21 is to the left of the midpoint.” Is Asma right?", svg=nl(0, 100, 10, labels=[0, 50, 100], red=[50], arrows=[(21, "21")], W=600, fs=22),
              work=PICK("Yes", "No"), a="Yes. 21 is less than 50, so it is left of the middle.",
              notes="ASK: 'Where is 50? Is 21 more or less than 50?' SAY: 'Less than 50 goes on the left half. 21 is closer to 0.'"),
         dict(prompt="Where does 94 go? Circle the arrow.", svg=nl(0, 100, 10, labels=[0, 50, 100], red=[50], arrows=[(15, "A"), (55, "B"), (94, "C")], W=600, fs=22),
@@ -85,7 +85,7 @@ L = dict(
         dict(stars=2, prompt="Write the number at each arrow.", svg=nl(70, 80, 10, labels=[70, 80], arrows=[(72, None), (77, None)], W=600, fs=24), a="72, 77"),
         dict(stars=3, prompt="Match each number to an arrow.", svg=nl(0, 100, 10, labels=[0, 50, 100], red=[50], arrows=[(28, "C"), (65, "A"), (92, "B")], W=600, fs=22),
              work=frs("28 is at {S}", "65 is at {S}", "92 is at {S}"), a="28 at C, 65 at A, 92 at B"),
-        dict(stars=3, prompt="Tiny says: “59 is to the left of 50.” Is Tiny right?", svg=nl(0, 100, 10, labels=[0, 50, 100], red=[50], W=440, fs=22),
+        dict(stars=3, prompt="Dawood says: “59 is to the left of 50.” Is Dawood right?", svg=nl(0, 100, 10, labels=[0, 50, 100], red=[50], W=440, fs=22),
              work=PICK("Yes", "No"), a="No. 59 is more than 50, so it is to the right."),
     ],
     exit=[
@@ -169,7 +169,7 @@ for p, g in zip(L["youdo"], [
     _gd(point="★★★ Estimate with the middle.", ell="Frame: “___ is at ___.”", tier2="First mark 50. Then sort: less than 50, more than 50.", steps=["28 is less than 50: left.", "65 is a bit more than 50.", "92 is close to 100."],
         tell="“Find 50 first. Left or right?”", watch="Matching 28 to A (the first letter). Response: “Is 28 more or less than 50?”", reveals="Estimates with the midpoint. Skip if overloaded."),
     _gd(point="★★★ More than 50 is right of the middle.", ell="Frame: “59 is to the right of 50.”", tier2="Forced choice: left or right half.", steps=["Find 50.", "59 is more than 50.", "More goes right.", "Circle No."],
-        tell="“More than 50 goes on the right.”", watch="Agreeing with Tiny. Response: “Is 59 bigger than 50?”", reveals="Uses the midpoint to reason. Skip if overloaded."),
+        tell="“More than 50 goes on the right.”", watch="Agreeing with Dawood. Response: “Is 59 bigger than 50?”", reveals="Uses the midpoint to reason. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
     _gd(point="Each mark on 70 to 80 is 1 more; 75 is 5 marks on, the middle.", reveals="75. Students who write 74 or 76 need tomorrow's pre-teach.", ell="Read the question aloud.",
@@ -187,11 +187,11 @@ add_intros(L,
     prereq=["In this problem we count on from 68.", "In this problem we find the number after 79.", "In this problem we find the missing number."],
     ido=["In this problem we count on from 80 to 90.", "In this problem we count on from 53, past 60.", "In this problem the line goes up in 10s."],
     wedo=["In this problem we read 3 arrows on 72 to 82.", "In this problem we count in 10s to 100.",
-          "In this problem we check Tiny. Is 21 left of the midpoint?", "In this problem we find where 94 goes."],
+          "In this problem we check Asma. Is 21 left of the midpoint?", "In this problem we find where 94 goes."],
     youdo=["In this problem we count on from 0 to 10.", "In this problem we count on from 50 to 60.",
            "In this problem we count on from 90 to 100.", "In this problem we count on from 65.",
            "In this problem we count in 10s to 100.", "In this problem we read 2 arrows on 70 to 80.",
-           "In this problem we match 3 numbers to arrows.", "In this problem we check Tiny. Is 59 left of 50?"],
+           "In this problem we match 3 numbers to arrows.", "In this problem we check Dawood. Is 59 left of 50?"],
     exit=["In this problem we read an arrow.", "In this problem we find if 39 is before or after the middle."])
 add_tools(L, "prereq", [[{"k": "numbertrack", "from": 68, "to": 70, "hide": [70], "marker": 68}], [{"k": "numbertrack", "from": 77, "to": 81, "hide": [80]}],
                         [NL(26, 29, [28])]])
@@ -281,7 +281,7 @@ add_support(L, {
         S(*FLOOR(70, 80, [72, 77]), "“Start at 70. Touch the next mark: 71.”", [NL(70, 80, [72, 77])]),
         S(["Put a cone at 50 on a floor 0 to 100 line.", "28: less than 50, left side. 65 and 92: right side.", "92 is close to 100: the far right."], ["Draw the line with 50 in red.", "Write L or R next to 28, 65, 92.", "Match to the arrows."],
           "“Find 50 first. Left or right?”", [NL(0, 100, step=10, marks=[28, 65, 92], labels=[0, 50, 100])]),
-        S(*HALF(59), "“59 is more than 50, so it is right of the middle. Tiny is wrong.”", [NL(0, 100, step=10, marks=[50, 59], labels=[0, 50, 100])]),
+        S(*HALF(59), "“59 is more than 50, so it is right of the middle. Dawood is wrong.”", [NL(0, 100, step=10, marks=[50, 59], labels=[0, 50, 100])]),
     ],
     "exit": [
         S(FLOOR(70, 80, [75])[0] + ["(Reteach after the exit ticket.)"], FLOOR(70, 80, [75])[1], "“5 marks on from 70: 75.”", [NL(70, 80, [75])]),
@@ -379,7 +379,7 @@ set_nopencil(L, {
     "wedo": [
         dict(mode='say', prompt='Say the numbers.', frame='73, 79, ___', correct_when='Says it (or points while the adult says it): 73, 79, 81', tool={'k': 'numberline', 'from': 72, 'to': 82, 'step': 1, 'labels': 'all', 'marks': [{'at': 73, 'show': '?', 'answer': 73}, {'at': 79, 'show': '?', 'answer': 79}, {'at': 81, 'show': '?', 'answer': 81}]}),
         dict(mode='say', prompt='Say the numbers.', frame='20, 40, 60, ___', correct_when='Says it (or points while the adult says it): 20, 40, 60, 80', tool={'k': 'numberline', 'from': 0, 'to': 100, 'step': 10, 'labels': 'all', 'marks': [{'at': 20, 'show': '?', 'answer': 20}, {'at': 40, 'show': '?', 'answer': 40}, {'at': 60, 'show': '?', 'answer': 60}, {'at': 80, 'show': '?', 'answer': 80}]}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='yes', correct_when='Shows yes (card or thumb up): Yes. 21 is less than 50, so it is left of the middle.', tool={'k': 'numberline', 'from': 0, 'to': 100, 'step': 10, 'labels': [0, 50, 100], 'marks': [21, 50]}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Asma right?', choices=['yes', 'no'], answer='yes', correct_when='Shows yes (card or thumb up): Yes. 21 is less than 50, so it is left of the middle.', tool={'k': 'numberline', 'from': 0, 'to': 100, 'step': 10, 'labels': [0, 50, 100], 'marks': [21, 50]}),
         dict(mode='point', prompt='Point to the arrow.', at=3, correct_when='Points to C. 94 is very close to 100.', tool={'k': 'numberline', 'from': 0, 'to': 100, 'step': 10, 'labels': [0, 50, 100], 'marks': [94, 50]}),
     ],
     "youdo": [
@@ -390,7 +390,7 @@ set_nopencil(L, {
         dict(mode='say', prompt='Say the numbers.', frame='30, 50, 70, ___', correct_when='Says it (or points while the adult says it): 30, 50, 70, 90', tool={'k': 'numberline', 'from': 0, 'to': 100, 'step': 10, 'labels': 'all', 'marks': [{'at': 30, 'show': '?', 'answer': 30}, {'at': 50, 'show': '?', 'answer': 50}, {'at': 70, 'show': '?', 'answer': 70}, {'at': 90, 'show': '?', 'answer': 90}]}),
         dict(mode='say', prompt='Say the numbers.', frame='72, ___', correct_when='Says it (or points while the adult says it): 72, 77', tool={'k': 'numberline', 'from': 70, 'to': 80, 'step': 1, 'labels': 'all', 'marks': [{'at': 72, 'show': '?', 'answer': 72}, {'at': 77, 'show': '?', 'answer': 77}]}),
         dict(mode='point', prompt='Point to the arrow for each number.', correct_when='Points to 28 at C, 65 at A, 92 at B', tool={'k': 'numberline', 'from': 0, 'to': 100, 'step': 10, 'labels': [0, 50, 100], 'marks': [28, 65, 92]}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): No. 59 is more than 50, so it is to the right.', tool={'k': 'numberline', 'from': 0, 'to': 100, 'step': 10, 'labels': [0, 50, 100], 'marks': [50, 59]}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Dawood right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): No. 59 is more than 50, so it is to the right.', tool={'k': 'numberline', 'from': 0, 'to': 100, 'step': 10, 'labels': [0, 50, 100], 'marks': [50, 59]}),
     ],
     "exit": [
         dict(mode='tap', card='number', prompt='Point to the right number.', choices=[74, 75, 76], answer=75, correct_when='Points to or taps 75: 75', tool={'k': 'numberline', 'from': 70, 'to': 80, 'step': 1, 'labels': 'all', 'marks': [{'at': 75, 'show': '?', 'answer': 75}]}),

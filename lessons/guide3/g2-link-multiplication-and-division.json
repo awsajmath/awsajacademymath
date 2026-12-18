@@ -11,7 +11,7 @@
   {"n": 9, "say": "Each counter is a ten, so 3 × 4 tens = 12 tens.", "ask": "What is 3 × 40?", "look_for": {"right": "120; 40", "mistake": "Writing 12, not 120."}},
   {"n": 10, "say": "The array has 2 rows of 6.", "ask": "What is 12 ÷ 6?", "look_for": {"right": "12; 12; 6; 2", "mistake": "Writes 12 ÷ 6 = 6: mixes up the rows and the columns."}},
   {"n": 11, "say": "Use 6 ÷ 3 = 2 to help with 6 tens ÷ 3.", "ask": "What is 60 ÷ 3?", "look_for": {"right": "2; 20", "mistake": "Writing 2, not 20."}},
-  {"n": 12, "say": "Use 24 ÷ 8 to check what Tiny says.", "ask": "Is Tiny right?", "look_for": {"right": "False. 24 ÷ 8 = 3, so 240 ÷ 80 = 3.", "mistake": "Circles True: adds a zero to 3 because both numbers end in 0."}},
+  {"n": 12, "say": "Use 24 ÷ 8 to check what Amal says.", "ask": "Is Amal right?", "look_for": {"right": "False. 24 ÷ 8 = 3, so 240 ÷ 80 = 3.", "mistake": "Circles True: adds a zero to 3 because both numbers end in 0."}},
   {"n": 13, "say": "Start at the first star and go as far as you can.", "ask": "What is 20 ÷ 5?", "look_for": {"right": "20; 20; 4; 5", "mistake": "writes 20 ÷ 5 = 5: mixes up the rows and the columns."}},
   {"n": 14, "say": "5 × 4 = 20, so 10 times bigger gives 200.", "ask": "What is 5 × 40?", "look_for": {"right": "200; 200", "mistake": "Writes 20: forgets 40 is 4 tens."}},
   {"n": 15, "say": "Use the facts 2 × 4 = 8 and 6 ÷ 3 = 2.", "ask": "What times 4 makes 80?", "look_for": {"right": "20; 3", "mistake": "Writes 2: forgets 80 is 8 tens, so it is 20."}},

@@ -22,7 +22,7 @@
   "32f8a65973": "4 is *half*. / The whole is double 4. | 4 + 4 = [8]. / 4 is half of [8].",
   "91df8d780a": "2 rows of 8. / Each row is *half*. | Half of 16 / is [8].",
   "0c08a67148": "5 is *half*. / The whole is double 5. | 5 + 5 = [10]. / 5 is half of [10].",
-  "137eae310a": "2 rows of 4. / Each row is *half*. | Half of 8 is [4], / not 2. / It is [false].",
+  "1fa111bf0e": "2 rows of 4. / Each row is *half*. | Half of 8 is [4], / not 2. / It is [false].",
   "af01d9bca9": "6 is *half*. / The whole is double 6. | 6 + 6 = [12]. / 6 is half of [12]."
  }
 }

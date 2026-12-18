@@ -58,7 +58,7 @@ L = dict(
              work=HRS, a="7 hours", multistep=True),
         dict(prompt="Circle the unit.", svg=None, work=fr("Sleep at night: " + '<span class="pick">seconds</span> <span class="pick">minutes</span> <span class="pick">hours</span>'),
              a="hours"),
-        dict(prompt="Tiny says: “A day is 12 hours.” Circle True or False.", svg=None, work=TF + HRS, a="False. 24 hours."),
+        dict(prompt="Khadija says: “A day is 12 hours.” Circle True or False.", svg=None, work=TF + HRS, a="False. 24 hours."),
     ],
     youdo=[
         dict(stars=1, prompt="How many hours in 1 day?", svg=None, work=HRS, a="24 hours"),
@@ -145,8 +145,8 @@ attach(L, {
           tools=[{"k": "bar", "parts": [10, 7, 7]}]),
         N("In this problem we choose a unit.", "Sleep is long, so hours.", ["Think: long or short?", "Circle hours."], "Frame: “We sleep for hours.”",
           "Clap for a second, wait for a minute.", "Circling minutes. Response: “Is sleep short?”"),
-        N("In this problem we check Tiny.", "12 hours is one turn. The hour hand turns 2 times: 24.", ["Turn once: 12.", "Turn again.", "Circle False."],
-          "Frame: “False. A day is 24 hours.”", "Turn a real clock 2 times.", "Agreeing with Tiny. Response: “Does the day stop at 12?”", tools=[CL("12:00")]),
+        N("In this problem we check Khadija.", "12 hours is one turn. The hour hand turns 2 times: 24.", ["Turn once: 12.", "Turn again.", "Circle False."],
+          "Frame: “False. A day is 24 hours.”", "Turn a real clock 2 times.", "Agreeing with Khadija. Response: “Does the day stop at 12?”", tools=[CL("12:00")]),
     ],
     "youdo": [
         N("In this problem we write the fact.", "24 hours.", ["Write 24."], "Frame: “A day is 24 hours.”", "Use 24 cubes.",

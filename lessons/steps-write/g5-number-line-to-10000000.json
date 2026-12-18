@@ -119,7 +119,7 @@
    "3,000,000 + 500,000 = 3,500,000.",
    "So circle False. The midpoint is 3,500,000."
   ],
-  "why": "Tiny added 50,000, but half the difference is 500,000.",
+  "why": "Amna added 50,000, but half the difference is 500,000.",
   "say": [
    "The midpoint is halfway.",
    "Half is 500,000.",

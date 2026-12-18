@@ -112,9 +112,9 @@
   {
    "n": 13,
    "say": "Compare the angle with a right angle first.",
-   "ask": "Is Tiny right?",
+   "ask": "Is Faisal right?",
    "look_for": {
-    "right": "False. Tiny read the wrong scale. The angle is acute: 40°.",
+    "right": "False. Faisal read the wrong scale. The angle is acute: 40°.",
     "mistake": "Says true: reads the outer scale, not the one that starts at 0."
    }
   },

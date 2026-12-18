@@ -59,7 +59,7 @@ L = dict(
         dict(prompt="Complete.", svg=bar1000([250, 250, 250, 250], whole=LW), work=big("1/4 L = {B} mL"), a="250"),
         dict(prompt="Circle all that make 1 L.", svg=None, work=mc(["500 mL + 500 mL", "600 mL + 300 mL", "200 mL + 800 mL", "450 mL + 450 mL"]),
              a="a) and c)"),
-        dict(prompt="Tiny says: “100 mL = 1 L.” Circle True or False.", svg=None, work=TF + fr("1 L = {B} mL"), a="False; 1,000"),
+        dict(prompt="Tariq says: “100 mL = 1 L.” Circle True or False.", svg=None, work=TF + fr("1 L = {B} mL"), a="False; 1,000"),
     ],
     youdo=[
         dict(stars=1, prompt="Complete.", svg=bar1000([500, None], whole=LW), work=fr("500 mL + {B} mL = 1 L"), a="500"),
@@ -144,7 +144,7 @@ attach(L, {
           "Frame: “A quarter of a liter is 250 mL.”", "Fold a strip into 4.", "Writing 400. Response: “4 equal parts make 1,000.”", tools=[PW(1000, [250, 250, 250, 250])]),
         N("In this problem we circle all that fit.", "500 + 500 and 200 + 800 make 1,000; 900 and 900 do not.", ["Add each pair.", "Is it 1,000?", "Circle a) and c)."],
           "Frame: “It is equivalent to 1 L because it is 1,000 mL.”", "Check each with flats.", "Circling one only. Response: “Check every one.”", tools=[NL(0, 1000, 100)]),
-        N("In this problem we check Tiny's idea.", "1 L is 1,000 mL; 100 mL is only a cup.", ["Remember 1 L = 1,000 mL.", "Circle False.", "Write 1,000."],
+        N("In this problem we check Tariq's idea.", "1 L is 1,000 mL; 100 mL is only a cup.", ["Remember 1 L = 1,000 mL.", "Circle False.", "Write 1,000."],
           "Frame: “1 L is 1,000 mL, not 100 mL.”", "Pour one 100 mL cup into a 1 L jug.", "Circling True. Response: “Does 1 cup fill the jug?”", tools=[CV]),
     ],
     "youdo": [

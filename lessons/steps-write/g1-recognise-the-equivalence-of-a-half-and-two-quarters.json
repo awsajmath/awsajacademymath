@@ -191,21 +191,21 @@
   "answer": "2/4 of 16 = 8."
  },
  "wedo-3": {
-  "goal": "We decide: is Tiny right that 2/4 is more than 1/2?",
+  "goal": "We decide: is Dana right that 2/4 is more than 1/2?",
   "steps": [
    "Look at the 2 bars: same length.",
    "2/4 has more parts, but the parts are smaller.",
    "Compare: 2/4 and 1/2 end at the same place.",
-   "So circle No. Tiny is not right: 2/4 and 1/2 are the same amount."
+   "So circle No. Dana is not right: 2/4 and 1/2 are the same amount."
   ],
   "why": "Fourth parts are smaller, so 2 fourths cover the same amount as 1 half.",
   "say": [
    "More equal parts means",
    "smaller parts.",
    "2 fourths equals 1 half.",
-   "Tiny is not right."
+   "Dana is not right."
   ],
-  "answer": "No, Tiny is not right: 2/4 and 1/2 are the same amount."
+  "answer": "No, Dana is not right: 2/4 and 1/2 are the same amount."
  },
  "youdo-0": {
   "goal": "We find: the shapes that show 1/2 shaded.",

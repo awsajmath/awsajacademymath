@@ -272,16 +272,16 @@
    "Count the squares in each part: 2, 2, 4.",
    "The numbers are not the same.",
    "Thirds need 3 equal parts.",
-   "So Tiny is not right: circle No. The parts are not equal."
+   "So Rashid is not right: circle No. The parts are not equal."
   ],
   "why": "The parts have 2, 2 and 4 squares, so they are not equal and are not thirds.",
   "say": [
    "3 parts are thirds",
    "only if they are equal.",
    "2, 2 and 4 squares.",
-   "Tiny is not right."
+   "Rashid is not right."
   ],
-  "answer": "Tiny is not right: the parts have 2, 2 and 4 squares, so they are not thirds."
+  "answer": "Rashid is not right: the parts have 2, 2 and 4 squares, so they are not thirds."
  },
  "youdo-6": {
   "goal": "We decide: who shaded more, Amira or Omar?",

@@ -60,7 +60,7 @@ L = dict(
     wedo=[
         dict(prompt="Write < or >.", work=cq(-2, 1) + cq(-6, -9), a="−2 < 1 · −6 > −9",
              notes="A positive number is always greater than a negative number. −6 is further right than −9."),
-        dict(prompt=f"Tiny says: “{M}10 is greater than 5 because 10 is greater than 5.” Circle True or False.", work=TF,
+        dict(prompt=f"Luay says: “{M}10 is greater than 5 because 10 is greater than 5.” Circle True or False.", work=TF,
              a="False. −10 is left of 0, 5 is right of 0. −10 < 5.", notes="Any positive number is greater than any negative number."),
         dict(prompt="Order from greatest to smallest (descending).", svg=cards([-4, 6, -7, 0, 3]), work=order_line(5), a="6, 3, 0, −4, −7",
              notes="Descending: start at the right of the number line and move left."),
@@ -109,7 +109,7 @@ L["guide"] = guide(
            "Thermometer: higher is warmer is greater.", "Order a set: place on the line, read left to right; descending reverses it."],
     ido_watch=["<b>−7 > −4 “because 7 > 4”:</b> “Put both on the line. Which is further left?”", "<b>Reads < backwards:</b> “The open side faces the greater number.”"],
     talk="Partner A places the numbers on the line; partner B writes the sign and says the stem. Swap.",
-    wedo_watch=["<b>Agrees with Tiny:</b> “Where is −10? Where is 5? Which is further right?”", "<b>Circles −3 as less than −3:</b> “Is −3 less than itself?”"],
+    wedo_watch=["<b>Agrees with Luay:</b> “Where is −10? Where is 5? Which is further right?”", "<b>Circles −3 as less than −3:</b> “Is −3 less than itself?”"],
     stuck="Give a number line −10 to 10. Put a finger on each number; the right finger is greater.",
     indep="Check every student's first ★ problem within 2 minutes. Number lines on the table.",
     skip="Protect: compare 2 numbers on the line and order a small set ascending. Leave ★★★ until comparing is secure.",
@@ -148,8 +148,8 @@ attach(L, {
     "wedo": [
         N("In this problem we compare across 0.", "Positive numbers are right of 0, so −2 < 1. −6 is right of −9, so −6 > −9.", ["Place both.", "Choose the one further right.", "Write the sign."],
           "Partner A places, B writes.", "Number line.", "Writing −6 < −9. Response: “Which is further left?”", tools=[NL(-10, 2)]),
-        N("In this problem we check Tiny's idea.", "−10 is left of 0 and 5 is right of 0, so −10 < 5. Tiny is wrong.", ["Find −10.", "Find 5.", "Circle False."],
-          "Frame: “Tiny is wrong because −10 is further left.”", "Number line −10 to 10.", "Circling True. Response: “Where is −10?”", tools=[NL(-10, 10)]),
+        N("In this problem we check Luay's idea.", "−10 is left of 0 and 5 is right of 0, so −10 < 5. Luay is wrong.", ["Find −10.", "Find 5.", "Circle False."],
+          "Frame: “Luay is wrong because −10 is further left.”", "Number line −10 to 10.", "Circling True. Response: “Where is −10?”", tools=[NL(-10, 10)]),
         N("In this problem we order descending.", "Descending: start at the right and move left: 6, 3, 0, −4, −7.", ["Place the numbers.", "Start at the right.", "Write 6, 3, 0, −4, −7."],
           "Frame: “Descending means greatest to smallest.”", "Number cards.", "Writing −7 before −4. Response: “Which is further right?”", tools=[NL(-8, 7)]),
         N("In this problem we circle all that apply.", "Less than −3 means further left: −8 and −5.", ["Find −3.", "Look left of −3.", "Circle −8 and −5."],

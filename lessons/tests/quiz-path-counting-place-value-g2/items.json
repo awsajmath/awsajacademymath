@@ -872,8 +872,8 @@
        "ccss": [
         "2.NBT.A.1"
        ],
-       "prompt": "Tiny says: “2 tens, 6 ones and 3 hundreds is 263.” Is Tiny right? Circle Yes or No.",
-       "form_prompt": "Tiny says: “2 tens, 6 ones and 3 hundreds is 263.” Is Tiny right? Circle Yes or No. Yes No The number is ___ .",
+       "prompt": "Nouf says: “2 tens, 6 ones and 3 hundreds is 263.” Is Nouf right? Circle Yes or No.",
+       "form_prompt": "Nouf says: “2 tens, 6 ones and 3 hundreds is 263.” Is Nouf right? Circle Yes or No. Yes No The number is ___ .",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
@@ -884,8 +884,8 @@
        "paper_answer": "No",
        "answer_full": "No. The number is 326",
        "points": 1,
-       "help": "Tiny says: “2 tens, 6 ones and 3 hundreds is 263.” Is Tiny right? Circle Yes or No. What is the number?",
-       "read_aloud": "Tiny says: “2 tens, 6 ones and 3 hundreds is 263.” Is Tiny right? Circle Yes or No. What is the number?",
+       "help": "Nouf says: “2 tens, 6 ones and 3 hundreds is 263.” Is Nouf right? Circle Yes or No. What is the number?",
+       "read_aloud": "Nouf says: “2 tens, 6 ones and 3 hundreds is 263.” Is Nouf right? Circle Yes or No. What is the number?",
        "model_boxes": false,
        "answer_line": "Yes No The number is ___ .",
        "scoring": "auto",

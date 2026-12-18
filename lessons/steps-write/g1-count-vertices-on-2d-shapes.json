@@ -133,13 +133,13 @@
   "answer": "The numbers are the same: the triangle has 3 sides and 3 vertices, and the square has 4 and 4."
  },
  "wedo-2": {
-  "goal": "We decide: is Tiny right that it has 5 vertices?",
+  "goal": "We decide: is Dawood right that it has 5 vertices?",
   "steps": [
-   "Look at Tiny's red rings on the 5 points.",
+   "Look at Dawood's red rings on the 5 points.",
    "Find the inside vertices with no ring.",
    "Count them: 5 more.",
    "5 outside and 5 inside is 10.",
-   "So Tiny is not right. Circle No. It has 10 vertices."
+   "So Dawood is not right. Circle No. It has 10 vertices."
   ],
   "why": "2 sides meet at the 5 points and at 5 inside corners, so the star has 10 vertices.",
   "say": [
@@ -148,7 +148,7 @@
    "5 and 5 is 10.",
    "I circle No."
   ],
-  "answer": "No, Tiny is not right: the star has 10 vertices."
+  "answer": "No, Dawood is not right: the star has 10 vertices."
  },
  "wedo-3": {
   "goal": "We find: what a shape with 4 vertices could be.",

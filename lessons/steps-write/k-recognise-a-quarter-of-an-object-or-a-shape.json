@@ -62,21 +62,21 @@
   "answer": "Yes, the orange is split into fourths."
  },
  "ido-1": {
-  "goal": "We decide: is Tiny right that the cake is cut into fourths? Are the parts equal?",
+  "goal": "We decide: is Ahmed right that the cake is cut into fourths? Are the parts equal?",
   "steps": [
    "Count the parts of the cake: 4.",
    "Check: are the parts the same size?",
    "No. One part is bigger, so the parts are not equal.",
    "Not equal parts are not fourths.",
-   "So Tiny is not right: circle No. Circle not equal."
+   "So Ahmed is not right: circle No. Circle not equal."
   ],
   "why": "The cake has 4 parts, but one is bigger, so the parts are not fourths.",
   "say": [
    "Fourths must be equal parts.",
    "4 parts, but not equal.",
-   "Tiny is not right."
+   "Ahmed is not right."
   ],
-  "answer": "Tiny is not right, because the 4 parts are not equal."
+  "answer": "Ahmed is not right, because the 4 parts are not equal."
  },
  "pre-2": {
   "goal": "We decide: is the circle cut in half?",
@@ -240,21 +240,21 @@
   "answer": "There are 4 fourths."
  },
  "youdo-6": {
-  "goal": "We decide: is Tiny right that the triangle is not cut into fourths?",
+  "goal": "We decide: is Wafa right that the triangle is not cut into fourths?",
   "steps": [
    "Count the small triangles: 4.",
    "Turn the middle one in your mind. Is it the same?",
    "Yes. All 4 small triangles are the same size.",
    "4 equal parts are fourths.",
-   "So Tiny is not right: circle No."
+   "So Wafa is not right: circle No."
   ],
   "why": "The 4 small triangles are all equal, even the upside-down one, so they are fourths.",
   "say": [
    "4 equal small triangles are fourths.",
-   "Tiny is not right.",
+   "Wafa is not right.",
    "I circle No."
   ],
-  "answer": "Tiny is not right, because the triangle is cut into 4 equal parts."
+  "answer": "Wafa is not right, because the triangle is cut into 4 equal parts."
  },
  "youdo-7": {
   "goal": "We decide: true or false, the triangle is cut into fourths.",

@@ -102,8 +102,8 @@
   },
   {
    "n": 12,
-   "say": "Tiny wants to measure a desk in kilometers.",
-   "ask": "Is Tiny right?",
+   "say": "Esraa wants to measure a desk in kilometers.",
+   "ask": "Is Esraa right?",
    "look_for": {
     "right": "No. A km is far too long. Use cm or m (about 120 cm).",
     "mistake": "Says yes: thinks a long thing needs the biggest unit."

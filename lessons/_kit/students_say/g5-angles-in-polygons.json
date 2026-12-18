@@ -12,7 +12,7 @@
   "5f0cfe38d2": "Triangles = *sides − 2*. / Each triangle is 180°. | A hexagon has 6 sides. / 6 − 2 = [4] triangles. / 4 × 180° = [720°].",
   "d32be53289": "*Regular* means / all angles are equal. / The 5 angles share 540°. | 540 ÷ 5 = [108]. / a = [108°].",
   "2e6f403cd9": "Triangles = *sides − 2*. / Each triangle is 180°. | Heptagon: [5], 5 × 180° = [900°]. / Octagon: [6], 6 × 180° = [1,080°].",
-  "5a8a150105": "Lines from the center / add a *full turn*, 360°. | From 1 vertex: / [3] triangles, [540°]. / It is [false].",
+  "7dd85f386c": "Lines from the center / add a *full turn*, 360°. | From 1 vertex: / [3] triangles, [540°]. / It is [false].",
   "d021e4bc92": "A pentagon's angles / *add to 540°*. | The 4 angles sum to [468]. / 540 − 468 = [72]. / p = [72°].",
   "7913520c8c": "Triangles = *sides − 2*. / 6 − 2 = 4. | 4 × 180° = [720°]. / I circle [b].",
   "340bc82b07": "Lines from 1 vertex / make *triangles*. / Triangles = sides − 2. | 6 − 2 = [4]. / The hexagon makes [4] triangles.",

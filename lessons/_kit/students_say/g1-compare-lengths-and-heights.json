@@ -15,7 +15,7 @@
   "3a773ce890": "Same unit, / from 0. / Then I *compare*. | A is [8 cm]. / B is [5 cm]. / 8 cm [>] 5 cm.",
   "b434427b53": "Same unit. / The *greater number* is longer. | 12 cm is greater / than 9 cm. / A is [longer].",
   "b22b971135": "I find / the *shortest* first. | [B] 4 cm, / [A] 9 cm, / [C] 12 cm.",
-  "d6f1ae23c4": "Look at the *unit*. / A meter is much longer / than a centimeter. | 2 m is longer / than 15 cm. / It is [False].",
+  "749972677e": "Look at the *unit*. / A meter is much longer / than a centimeter. | 2 m is longer / than 15 cm. / It is [False].",
   "2b2189fc36": "Same unit. / Less length / is *shorter*. | 6 cm is less / than 11 cm. / A is [shorter].",
   "a49ea6df1a": "*Equal* means / the same amount. | 60 cm [=] 60 cm.",
   "ed8bf2ce93": "I find / the *tallest* first. | [B] 70 m, / [A] 50 m, / [C] 20 m.",
@@ -24,7 +24,7 @@
   "1904dcd5e1": "Same unit, / from 0. / Then I *compare*. | A is [9 cm]. / B is [6 cm]. / 9 cm [>] 6 cm.",
   "608980b2c8": "I compare / the *tens* first. | 5 tens is greater / than 2 tens. / 52 m [>] 25 m.",
   "a94b9dbc34": "*Longer than* 10 / means more than 10. / 10 is not longer than 10. | [12 cm] / and [21 cm] / are longer.",
-  "01d9f8b901": "A *meter* is much longer / than a centimeter. | A meter is [longer]. / 8 m is [longer] / than 10 cm.",
+  "0d5887f1f4": "A *meter* is much longer / than a centimeter. | A meter is [longer]. / 8 m is [longer] / than 10 cm.",
   "7e3c2d2731": "I find / the *shortest* first. | [C] 6 cm, / [A] 10 cm, / [B] 13 cm."
  }
 }

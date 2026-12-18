@@ -103,10 +103,10 @@
   {
    "n": 12,
    "say": "Line up the digits by place value.",
-   "ask": "Is Tiny right that 17,654 + 2,935 = 47,004?",
+   "ask": "Is Fatima right that 17,654 + 2,935 = 47,004?",
    "look_for": {
-    "right": "False. Tiny did not line up the digits. 17,654 + 2,935 = 20,589.",
-    "mistake": "Agrees with Tiny: does not line up the digits."
+    "right": "False. Fatima did not line up the digits. 17,654 + 2,935 = 20,589.",
+    "mistake": "Agrees with Fatima: does not line up the digits."
    }
   },
   {

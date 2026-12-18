@@ -104,7 +104,7 @@
   "answer": "3.75 rounds to 3.8."
  },
  "wedo-2": {
-  "goal": "We decide: is Tiny right that 34.04 rounds to 34 to 1 decimal place?",
+  "goal": "We decide: is Luay right that 34.04 rounds to 34 to 1 decimal place?",
   "steps": [
    "1 decimal place keeps a tenths digit.",
    "Count in tenths: 34.04 is between 34.0 and 34.1.",

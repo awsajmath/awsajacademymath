@@ -55,7 +55,7 @@ L = dict(
     wedo=[
         dict(wide=True, prompt="Circle all the right angles.", svg=BIG(angles((90, 0), (60, 10), (90, 45), (125, 0))), a="A and C"),
         dict(prompt="How many right angles does the shape have?", svg=BIG(shape_angles("house", s=130)), work=fr("{B}"), a="2 (the 2 bottom corners)"),
-        dict(prompt="Tiny says this is not a right angle because it is turned. Is Tiny right? Explain.", svg=BIG(angle(90, rot=45, L=140, arc=False, right_mark=False)), work=YN + lines(1),
+        dict(prompt="Eman says this is not a right angle because it is turned. Is Eman right? Explain.", svg=BIG(angle(90, rot=45, L=140, arc=False, right_mark=False)), work=YN + lines(1),
              a="No. It is still a quarter turn. The checker fits."),
     ],
     youdo=[
@@ -98,12 +98,12 @@ L["guide"] = guide(
            "Make and use the checker.", "Quarter, half, full turn = 1, 2, 4 right angles.", "Find right angles inside shapes."],
     ido_watch=["<b>Says a turned right angle is not one:</b> “Turn the paper. Does the checker still fit?”", "<b>Counts all corners as right angles:</b> “Test each corner with the checker.”"],
     talk="Partner A points to a corner. Partner B tests it with the checker and says “It is / is not a right angle because ___.” Swap.",
-    wedo_watch=["<b>Agrees with Tiny:</b> “Turn the page. Is it a square corner now?”", "<b>Says the roof corners are right angles:</b> “Test them. Does the checker fit?”"],
+    wedo_watch=["<b>Agrees with Eman:</b> “Turn the page. Is it a square corner now?”", "<b>Says the roof corners are right angles:</b> “Test them. Does the checker fit?”"],
     stuck="Give a checker. Put its corner on the vertex and line up 1 side first.",
     indep="Check every student's first ★ problem within 2 minutes. A checker for every student. Read each question aloud. The ★★★ turn problem has grid paper.",
     skip="Protect: right angle = quarter turn, square corner, checker. Leave drawing shapes and the ★★★ problems until finding right angles is secure.",
     exits=["Quarter turn 1, full turn 4: links turns and right angles.", "A turned right angle: recognizes it in any position."],
-    show="Show the Tiny angle. “Tiny says it is not a right angle. Test it. What do you notice?” (The checker fits.)",
+    show="Show Eman's angle. “Eman says it is not a right angle. Test it. What do you notice?” (The checker fits.)",
     stems="“This is a right angle because the checker fits.” “This is not a right angle because ___.” “The shape has ___ right angles.”",
     support="Paper right-angle checkers, the angle tool, plain shapes cut from card.",
 )
@@ -140,8 +140,8 @@ attach(L, {
           "Frame: “A and C are right angles.”", "Use the checker on each.", "Missing C. Response: “Turn the page. Test again.”", tools=[AN(90), AN(60)]),
         N("In this problem we find right angles in a shape.", "The 2 bottom corners are square; the roof corners are not.", ["Test each corner.", "Mark the right angles.", "Count: 2."],
           "Frame: “The shape has 2 right angles.”", "Test with the checker.", "Counting all 5. Response: “Does it fit at the roof?”", tools=[SH("pentagon")]),
-        N("In this problem we check what Tiny says.", "Turning an angle does not change the amount of turn: it is still a right angle.", ["Test with the checker.", "It fits.", "Tiny is not right."],
-          "Frame: “Tiny is not right because ___.”", "Turn the paper and test.", "Agreeing with Tiny. Response: “Does the checker fit?”", tools=[AN(90)]),
+        N("In this problem we check what Eman says.", "Turning an angle does not change the amount of turn: it is still a right angle.", ["Test with the checker.", "It fits.", "Eman is not right."],
+          "Frame: “Eman is not right because ___.”", "Turn the paper and test.", "Agreeing with Eman. Response: “Does the checker fit?”", tools=[AN(90)]),
     ],
     "youdo": [
         N("In this problem we test an angle.", "★ A square corner: yes.", ["Put the checker on.", "Does it fit?", "Circle Yes or No."], "Frame: “This is a right angle.”",
@@ -362,7 +362,7 @@ set_nopencil(L, {
     "wedo": [
         dict(mode='point', prompt='Point to all the right angles.', correct_when='Points to A and C', tool={'k': 'angle', 'deg': 90, 'hideDeg': True}),
         dict(mode='hold_up', card='fingers', prompt='Show how many right angles on your fingers or a card.', choices=[1, 2, 3], answer=2, correct_when='Shows 2 (fingers or the 2 card): 2 (the 2 bottom corners)', tool={'k': 'shapes2d', 'shape': 'pentagon', 'show': ['angles']}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. It is still a quarter turn. The checker fits.', tool={'k': 'angle', 'deg': 90, 'hideDeg': True}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Eman right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. It is still a quarter turn. The checker fits.', tool={'k': 'angle', 'deg': 90, 'hideDeg': True}),
     ],
     "youdo": [
         dict(mode='hold_up', card='yesno', prompt='Show yes or no: is this a right angle?', choices=['yes', 'no'], answer='yes', correct_when='Shows yes: Yes', tool={'k': 'angle', 'deg': 90, 'hideDeg': True}),

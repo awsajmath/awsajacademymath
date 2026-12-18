@@ -103,10 +103,10 @@
   {
    "n": 12,
    "say": "Let's count how many hundredths are in 0.6.",
-   "ask": "Is Tiny right?",
+   "ask": "Is Laith right?",
    "look_for": {
     "right": "No. 0.6 = 6 tenths = 60 hundredths = 60%.",
-    "mistake": "Agrees with Tiny: writes 6%."
+    "mistake": "Agrees with Laith: writes 6%."
    }
   },
   {
@@ -184,10 +184,10 @@
   {
    "n": 21,
    "say": "Let's count how many hundredths are in 0.6.",
-   "ask": "Is Tiny right?",
+   "ask": "Is Laith right?",
    "look_for": {
     "right": "No. 0.6 = 6 tenths = 60 hundredths = 60%.",
-    "mistake": "Agrees with Tiny: writes 6%."
+    "mistake": "Agrees with Laith: writes 6%."
    }
   },
   {

@@ -85,7 +85,7 @@ L = dict(
         dict(stars=2, prompt="The spoon does not start at 0. Count the inches.", svg=ruler(6, 60, 3, "spoon", start=2), work=IN, a="3 inches (from 2 to 5)"),
         dict(stars=2, prompt="About how long is a teacher's desk? Circle.", work=choices(["4 inches", "4 feet"]), a="4 feet"),
         dict(stars=2, prompt="About how long is a pencil? Circle.", work=choices(["6 inches", "6 feet"]), a="6 inches"),
-        dict(stars=3, prompt="Circle True or False. Tiny says the pencil is 6 inches long.", svg=ruler(6, 60, 5, "pencil", start=1), work=TF + IN, a="False. It goes from 1 to 6, so it is 5 inches."),
+        dict(stars=3, prompt="Circle True or False. Fatima says the pencil is 6 inches long.", svg=ruler(6, 60, 5, "pencil", start=1), work=TF + IN, a="False. It goes from 1 to 6, so it is 5 inches."),
         dict(stars=3, multistep=False, prompt="1 foot is 12 inches. How many inches are 2 feet?", work=fr("2 feet = {B}"), a="24 inches"),
     ],
     exit=[
@@ -114,7 +114,7 @@ L["guide"] = {
     "We Do": """<h4>Partner talk</h4><p>A picks an object. B estimates: “about ___ inches” or “about ___ feet”. A measures. Swap.</p>
 <h4>Watch for</h4><ul><li><b>Reads the start number when the object starts at 1:</b> “Count the spaces, or subtract.”</li><li><b>Says 7 inches for a door:</b> “Hold up 7 paper clips. Is the door that short?”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep rulers and paper clips on the tables. Read each question aloud.</p>
-<h4>Skip if overloaded</h4><p>Protect: measuring from 0 and choosing the unit. Leave Tiny and 2 feet until secure.</p>""",
+<h4>Skip if overloaded</h4><p>Protect: measuring from 0 and choosing the unit. Leave Fatima and 2 feet until secure.</p>""",
     "Exit": """<h4>Exit ticket (about 3 minutes)</h4><ul><li>4 inches. Shows: measures from 0.</li><li>3 feet (from 3 cm, 3 inches, 3 feet, 3 meters). Shows: estimates with the right unit.</li></ul>
 <h4>Show call</h4><p>Show a crayon lined up from 1 to 4. “Khadija says 4 inches. Is that right?” (No: 1 to 4 is 3 inches.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
@@ -175,9 +175,9 @@ for p, g in zip(L["youdo"], [
         point="★★ Estimate in feet: a desk is about 4 rulers long; 4 inches is only 4 paper clips.", tell="“Think: paper clips or rulers?”", ell="Read the choices aloud.", tier2="Lay 4 rulers along a desk.", watch="Circling 4 inches. Response: “4 inches is shorter than your hand.”"),
     _gd(intro="In this problem we estimate a pencil.", steps=["A pencil is small.", "About 6 paper clips.", "Circle 6 inches."], tools=[RU(6)],
         point="★★ Estimate in inches: a pencil is shorter than 1 ruler, so 6 inches, not 6 feet.", tell="“6 feet is taller than a person.”", ell="Read the choices aloud.", tier2="Hold a pencil by a ruler.", watch="Circling 6 feet. Response: “Is a pencil taller than you?”"),
-    _gd(intro="In this problem Tiny says the pencil is 6 inches.", steps=["The pencil starts at 1.", "It ends at 6.", "6 − 1 = 5 inches.", "Circle False."], tools=[RU(5, start=1), NL(1, 6)],
-        point="★★★ Spot Tiny's mistake: the pencil starts at 1, so the length is the spaces from 1 to 6: 5 inches.", tell="“Where does the pencil start?”", ell="Frame: “Tiny is wrong. It is 5 inches.”", tier2="Count the spaces with a finger.",
-        watch="Circling True. Response: “Tiny read the end only. Check the start.”", reveals="Measures when not at 0. Skip if overloaded."),
+    _gd(intro="In this problem Fatima says the pencil is 6 inches.", steps=["The pencil starts at 1.", "It ends at 6.", "6 − 1 = 5 inches.", "Circle False."], tools=[RU(5, start=1), NL(1, 6)],
+        point="★★★ Spot Fatima's mistake: the pencil starts at 1, so the length is the spaces from 1 to 6: 5 inches.", tell="“Where does the pencil start?”", ell="Frame: “Fatima is wrong. It is 5 inches.”", tier2="Count the spaces with a finger.",
+        watch="Circling True. Response: “Fatima read the end only. Check the start.”", reveals="Measures when not at 0. Skip if overloaded."),
     _gd(intro="In this problem we find how many inches are in 2 feet.", steps=["1 foot is 12 inches.", "2 feet: 12 + 12.", "Write 24."], tools=[{"k": "numberline", "from": 0, "to": 24, "step": 12, "labels": "all", "jumps": [[0, 12, "1 ft"], [12, 24, "1 ft"]]}],
         point="★★★ Feet to inches: each foot is 12 inches, so 2 feet is 12 + 12 = 24 inches.", tell="“Add 12 for each foot.”", ell="Frame: “2 feet is 24 inches.”", tier2="Lay 2 rulers end to end.", watch="Writing 14. Response: “Each foot is 12 inches.”",
         reveals="Links feet and inches. Skip if overloaded."),

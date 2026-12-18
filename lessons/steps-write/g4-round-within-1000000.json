@@ -120,7 +120,7 @@
   "answer": "82,519 rounds to 83,000. Circle b) 83,000."
  },
  "wedo-4": {
-  "goal": "We decide: is Tiny right that Amir needs 8 boxes?",
+  "goal": "We decide: is Laith right that Amir needs 8 boxes?",
   "steps": [
    "1 box has 10 tiles. 8 boxes have 80 tiles.",
    "80 tiles is less than 84. It is not enough.",

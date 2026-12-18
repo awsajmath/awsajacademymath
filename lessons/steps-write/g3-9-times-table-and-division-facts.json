@@ -347,12 +347,12 @@
   "answer": "There are 44 eggs left."
  },
  "youdo-7": {
-  "goal": "We decide: why is Tiny wrong about 9 × 5?",
+  "goal": "We decide: why is Reem wrong about 9 × 5?",
   "steps": [
    "10 × 5 = 50.",
    "9 × 5 is 1 group of 5 less.",
    "50 − 5 = 45.",
-   "45 is not 50, so Tiny is wrong.",
+   "45 is not 50, so Reem is wrong.",
    "So 10 × 5 = 50, and 9 × 5 = 50 − 5 = 45."
   ],
   "why": "9 × 5 is 1 group of 5 less than 10 × 5, so it is 45, not 50.",
@@ -360,7 +360,7 @@
    "10 × 5 = 50.",
    "Take away 1 group of 5.",
    "50 − 5 = 45.",
-   "Tiny is wrong."
+   "Reem is wrong."
   ],
   "answer": "10 × 5 = 50, and 9 × 5 = 50 − 5 = 45."
  },

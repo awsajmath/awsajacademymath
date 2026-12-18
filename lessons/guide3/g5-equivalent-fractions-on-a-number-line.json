@@ -120,8 +120,8 @@
   },
   {
    "n": 14,
-   "say": "Let's check Tiny's answer on the number line.",
-   "ask": "Is Tiny right?",
+   "say": "Let's check Amal's answer on the number line.",
+   "ask": "Is Amal right?",
    "look_for": {
     "right": "No. There are 5 intervals, not 6. The point is 3/5 .",
     "mistake": "Agreeing with 3/6 by counting the marks."

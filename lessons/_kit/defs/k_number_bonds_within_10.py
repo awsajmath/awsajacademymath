@@ -95,7 +95,7 @@ L = dict(
     exit=[
         dict(wide=True, prompt="The whole is 8. One part is 6. Find the other part.", svg=pw(8, [6, None]),
              work=add_sent(6, None, 8), a="2. 6 + 2 = 8"),
-        dict(wide=True, prompt="Tiny says 5 + 1 is a bond to 5. Is Tiny right? Circle yes or no.", svg=crow(5, 1, split=True),
+        dict(wide=True, prompt="Joud says 5 + 1 is a bond to 5. Is Joud right? Circle yes or no.", svg=crow(5, 1, split=True),
              work=yes_no() + add_sent(5, 1), a="No. 5 + 1 = 6, not 5. A bond to 5 is e.g. 4 + 1"),
     ],
 )
@@ -121,7 +121,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Use 4 double-sided counters: turn some over each time.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep counters, ten frames and cubes on the tables. Read each question aloud.</p>
 <h4>Skip if overloaded</h4><p>Protect: see 2 parts, write the bond, find more than one way. Leave the coloring grid and the ★★★ questions until bonds to 6 are secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Whole 8, one part 6: the other part is 2, 6 + 2 = 8. Shows: finds a missing part and writes the bond.</li><li>Tiny: 5 + 1 is a bond to 5? No, 5 + 1 = 6. Shows: checks the whole and explains.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Whole 8, one part 6: the other part is 2, 6 + 2 = 8. Shows: finds a missing part and writes the bond.</li><li>Joud: 5 + 1 is a bond to 5? No, 5 + 1 = 6. Shows: checks the whole and explains.</li></ul>
 <h4>Show call</h4><p>Show a part-whole model with whole 5: “Have we found all the bonds to 5? How do you know?” (0 + 5, 1 + 4, 2 + 3, 3 + 2, 4 + 1, 5 + 0)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (4 boxes) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“___ is a part. ___ is a part. The whole is ___.” “___ and ___ are a number bond to ___.”</p><h4>Support</h4><p>Double-sided counters, ten frames and cubes on the tables. Students can put counters on the printed circles.</p>""",
@@ -211,7 +211,7 @@ for p, g in zip(L["exit"], [
         point="Find a missing part and write the bond.", reveals="Finds 2: 6 + 2 = 8. Students who write 14 added 8 and 6.",
         ell="Read the question aloud; point to the whole and the part.", tier2="Read aloud; allow counters.",
         watch="Writing 14 (adding the whole and part). Note it; do not correct during the exit ticket."),
-    _gd(intro="In this problem we check Tiny: is 5 + 1 a bond to 5?", steps=['Count the counters: 5 and 1.', '5 + 1 = 6. The whole is 6, not 5.', 'Circle no.'], tools=[{"k": "counters", "n": 6}, {"k": "partwhole", "whole": 6, "parts": [5, 1]}],
+    _gd(intro="In this problem we check Joud: is 5 + 1 a bond to 5?", steps=['Count the counters: 5 and 1.', '5 + 1 = 6. The whole is 6, not 5.', 'Circle no.'], tools=[{"k": "counters", "n": 6}, {"k": "partwhole", "whole": 6, "parts": [5, 1]}],
         point="Check the whole and justify.", reveals="Says No, 5 + 1 = 6. Students who say Yes need part-whole work with counters.",
         ell="Read aloud; thumbs up or down before they circle.", tier2="Read aloud; let them touch-count the 6 counters.",
         watch="Saying Yes because 5 is in the sentence. Note it for tomorrow."),
@@ -414,6 +414,6 @@ set_nopencil(L, {
     ],
     "exit": [
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[1, 2, 3], answer=2, correct_when='Shows 2 (fingers or the 2 card): 2. 6 + 2 = 8', tool={'k': 'partwhole', 'whole': 8, 'parts': [6, '?'], 'answer': 2}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): No. 5 + 1 = 6, not 5. A bond to 5 is e.g. 4 + 1', tool={'k': 'partwhole', 'whole': 6, 'parts': [5, 1]}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Joud right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): No. 5 + 1 = 6, not 5. A bond to 5 is e.g. 4 + 1', tool={'k': 'partwhole', 'whole': 6, 'parts': [5, 1]}),
     ],
 })

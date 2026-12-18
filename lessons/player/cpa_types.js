@@ -2190,7 +2190,7 @@
      always, as the cards: a floor number line or a paper strip, a counter or a counting stick): the ends, the equal
      steps, the counter moved along. See it: its own number line with the card's labels, the intervals counted, each
      mark's value found; the unknown is an empty box and no step or picture gives the answer (an end that is a box on the
-     card is a box here too). K and G1 say "jumps" unless the card says "interval". Claims (Tiny says), choices, letters
+     card is a box here too). K and G1 say "jumps" unless the card says "interval". Claims (Saad says), choices, letters
      to match, "what could it be" and fractions stay out. Fable design check 18 Dec: 22 faults fixed. */
   const NL_WORD = { zero: 0, one: 1, two: 2, three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8, nine: 9, ten: 10, eleven: 11, twelve: 12, thirteen: 13, fourteen: 14, fifteen: 15, sixteen: 16, seventeen: 17, eighteen: 18, nineteen: 19, twenty: 20, thirty: 30, forty: 40, fifty: 50, sixty: 60, seventy: 70, eighty: 80, ninety: 90 };
   const nlWords = t => t.replace(/\b(twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety)(?:-(one|two|three|four|five|six|seven|eight|nine))?\b/gi, (q, a, b) => String(NL_WORD[a.toLowerCase()] + (b ? NL_WORD[b.toLowerCase()] : 0)))
@@ -4429,7 +4429,7 @@
         ch.forEach(v => see.push({ text: v.big ? `${wh(v)} Is it the same as ${fdpSay(T0)}?` : `${fdpSay(v)}: shade it too. Is it the same as ${fdpSay(T0)}?`, pic: () => fdpOne(v) }));
         see.push({ text: /circle all|all the|all that/i.test(w) ? 'So circle every one that matches.' : 'So circle the one that matches.' });
       } else if (isTF && !st.length && cardPic && /shaded|shows/i.test(w)) {
-        kind = 'read';   // "Tiny says: 6 parts are shaded. That is 6%.": read the card, then check
+        kind = 'read';   // "Saad says: 6 parts are shaded. That is 6%.": read the card, then check
       } else return null;
     } else if (/^(shade|colou?r)\b/i.test(w)) {   // shade a given amount
       const v = given[0] || all[0]; if (!v || new Set(all.map(u => u.h)).size > 2) return null;

@@ -113,13 +113,13 @@
   "answer": "The missing numbers are 62, 63 and 64, and after 59 is 60."
  },
  "wedo-1": {
-  "goal": "We decide: what should Tiny say after sixty-nine?",
+  "goal": "We decide: what should Saad say after sixty-nine?",
   "steps": [
    "Count on: 68, 69.",
    "1 more than 69 makes 7 tens.",
    "7 tens is 70: seventy.",
    "Seventeen is 17: 1 ten and 7 ones. It is too small.",
-   "So Tiny should say seventy, 70. Circle 70."
+   "So Saad should say seventy, 70. Circle 70."
   ],
   "why": "70 is 1 more than 69. Seventeen is 17, not 70.",
   "say": [
@@ -127,7 +127,7 @@
    "Seventy, not seventeen.",
    "After 69 comes 70."
   ],
-  "answer": "Tiny should say seventy, 70."
+  "answer": "Saad should say seventy, 70."
  },
  "wedo-2": {
   "goal": "We decide: which numbers does Aisha say?",
@@ -151,7 +151,7 @@
   "steps": [
    "Count on: 87, 88, 89.",
    "1 more than 89 makes a new ten: 90.",
-   "Tiny says 91 after 89. Tiny jumps over 90.",
+   "Wafa says 91 after 89. Wafa jumps over 90.",
    "So the missing number is 90."
   ],
   "why": "90 comes after 89 and before 91.",
@@ -275,21 +275,21 @@
   "answer": "The missing numbers are 92, 91 and 90."
  },
  "youdo-5": {
-  "goal": "We decide: which numbers does Tiny say?",
+  "goal": "We decide: which numbers does Asma say?",
   "steps": [
-   "Tiny starts at 57 and counts on. Tiny says bigger numbers only.",
+   "Asma starts at 57 and counts on. Asma says bigger numbers only.",
    "50 is before 57: no. 59 is after 57: circle.",
    "16 is before 57: no. 84 is after 57: circle.",
    "48 is before 57: no. 60 is after 57: circle.",
    "56 is before 57: no. 100 is after 57: circle.",
-   "So Tiny says 59, 84, 60 and 100."
+   "So Asma says 59, 84, 60 and 100."
   ],
   "why": "59, 84, 60 and 100 are all after 57.",
   "say": [
    "After 57 means bigger than 57.",
-   "Tiny says 59, 84, 60, 100."
+   "Asma says 59, 84, 60, 100."
   ],
-  "answer": "Tiny says 59, 84, 60 and 100."
+  "answer": "Asma says 59, 84, 60 and 100."
  },
  "youdo-6": {
   "goal": "We find: the missing numbers in the hundred square.",

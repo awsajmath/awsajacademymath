@@ -336,22 +336,22 @@
   "answer": "There are 57 pencils left."
  },
  "youdo-7": {
-  "goal": "We decide: why is Tiny wrong about 35 ÷ 7?",
+  "goal": "We decide: why is Dhiyab wrong about 35 ÷ 7?",
   "steps": [
-   "Tiny shared 5. We must share 35 into 7 groups.",
+   "Dhiyab shared 5. We must share 35 into 7 groups.",
    "Think: 7 × ? = 35.",
    "Count in 7s: 7, 14, 21, 28, 35. That is 5 jumps.",
    "7 × 5 = 35, so 35 ÷ 7 = 5.",
-   "So Tiny is wrong. 35 ÷ 7 = 5."
+   "So Dhiyab is wrong. 35 ÷ 7 = 5."
   ],
   "why": "7 × 5 = 35, so 35 shares into 7 groups of 5.",
   "say": [
    "Share 35 into 7 groups.",
    "7 × 5 = 35.",
    "35 ÷ 7 = 5.",
-   "Tiny is wrong."
+   "Dhiyab is wrong."
   ],
-  "answer": "Tiny is wrong, because 35 ÷ 7 = 5."
+  "answer": "Dhiyab is wrong, because 35 ÷ 7 = 5."
  },
  "exit-0": {
   "goal": "We find: the fact family for 6, 7 and 42.",

@@ -93,8 +93,8 @@
   },
   {
    "n": 11,
-   "say": "Tiny divides 8/16 by 4.",
-   "ask": "Is Tiny right?",
+   "say": "Asma divides 8/16 by 4.",
+   "ask": "Is Asma right?",
    "look_for": {
     "right": "No. The denominator stays the same: 8/16 ÷ 4 = 2/16 .",
     "mistake": "Says yes: divides the denominator 16 by 4 too."

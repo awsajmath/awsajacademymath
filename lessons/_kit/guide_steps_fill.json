@@ -153,7 +153,7 @@
    "list": true
   },
   "youdo-3": {
-   "intro": "In this problem we find Tiny's mistake.",
+   "intro": "In this problem we find Tamim's mistake.",
    "list": true
   }
  },
@@ -243,7 +243,7 @@
    "from": "written"
   },
   "wedo-2": {
-   "intro": "In this problem we find Tiny's mistake.",
+   "intro": "In this problem we find Ebtisam's mistake.",
    "steps": [
     "Both numbers must be tens.",
     "30 + 7 is not 100.",
@@ -364,11 +364,11 @@
    "from": "Students say"
   },
   "wedo-1": {
-   "intro": "Is Tiny right? Count all the edges.",
+   "intro": "Is Luay right? Count all the edges.",
    "steps": [
     "I count the dashed edges at the back too.",
     "9 + 3 = 12.",
-    "Tiny is wrong."
+    "Luay is wrong."
    ],
    "from": "Students say"
   },
@@ -460,10 +460,10 @@
    "from": "written"
   },
   "wedo-0": {
-   "intro": "In this problem we check if Tiny is right about a cube.",
+   "intro": "In this problem we check if Talal is right about a cube.",
    "steps": [
     "Some faces are hidden at the back.",
-    "Tiny is wrong.",
+    "Talal is wrong.",
     "A cube has 6 faces."
    ],
    "from": "Students say"
@@ -632,7 +632,7 @@
    "from": "written"
   },
   "wedo-1": {
-   "intro": "In this problem we check Tiny's triangle.",
+   "intro": "In this problem we check Nouf's triangle.",
    "steps": [
     "Sides must be straight.",
     "The sides are not straight.",
@@ -771,7 +771,7 @@
    "from": "written"
   },
   "wedo-0": {
-   "intro": "In this problem we check Tiny's line.",
+   "intro": "In this problem we check Faisal's line.",
    "steps": [
     "A line in the middle is not always a line of symmetry.",
     "No.",
@@ -867,7 +867,7 @@
    "from": "written"
   },
   "wedo-0": {
-   "intro": "In this problem we find Tiny's 2 mistakes.",
+   "intro": "In this problem we find Rashid's 2 mistakes.",
    "steps": [
     "I count every shape to check the sort.",
     "The rectangle is not a square.",
@@ -914,7 +914,7 @@
    "list": true
   },
   "youdo-4": {
-   "intro": "In this problem we check what Tiny says.",
+   "intro": "In this problem we check what Amna says.",
    "list": true
   }
  },
@@ -936,7 +936,7 @@
    "list": true
   },
   "youdo-3": {
-   "intro": "In this problem we find Tiny's mistake.",
+   "intro": "In this problem we find Amal's mistake.",
    "list": true
   },
   "youdo-4": {
@@ -1324,7 +1324,7 @@
  },
  "g2-complements-to-100": {
   "youdo-5": {
-   "intro": "In this problem we check Tiny's pair 42 and 68.",
+   "intro": "In this problem we check Saad's pair 42 and 68.",
    "list": true
   }
  },
@@ -1740,12 +1740,12 @@
    "from": "written"
   },
   "wedo-2": {
-   "intro": "In this problem we check Tiny's measuring.",
+   "intro": "In this problem we check Faisal's measuring.",
    "steps": [
     "The top and the bottom are opposite sides.",
     "Opposite sides of a rectangle are equal.",
     "8 cm and 6 cm are not equal.",
-    "No. Tiny needs to measure again."
+    "No. Faisal needs to measure again."
    ],
    "from": "written"
   },
@@ -2821,7 +2821,7 @@
    "from": "Students say"
   },
   "wedo-3": {
-   "intro": "In this problem we find Tiny's mistake.",
+   "intro": "In this problem we find Badr's mistake.",
    "steps": [
     "An array needs equal rows.",
     "The rows are not equal.",
@@ -3143,12 +3143,12 @@
    "from": "written"
   },
   "wedo-3": {
-   "intro": "In this problem we check Tiny's answer.",
+   "intro": "In this problem we check Tariq's answer.",
    "steps": [
     "The parts are still tenths.",
     "I add only the numerators.",
     "4 tenths + 5 tenths = 9 tenths, not 9 twentieths.",
-    "Tiny is not correct."
+    "Tariq is not correct."
    ],
    "from": "Students say"
   },
@@ -3321,13 +3321,13 @@
    "from": "written"
   },
   "wedo-3": {
-   "intro": "In this problem we check Tiny and explain.",
+   "intro": "In this problem we check Rashid and explain.",
    "steps": [
     "Longer does not mean a greater area.",
     "I count the squares.",
     "A is 7.",
     "B is 9.",
-    "Tiny is not right.",
+    "Rashid is not right.",
     "I circle No."
    ],
    "from": "Students say"
@@ -3899,12 +3899,12 @@
    "from": "written"
   },
   "wedo-1": {
-   "intro": "In this problem we check Tiny's shape.",
+   "intro": "In this problem we check Rashid's shape.",
    "steps": [
     "Squares must share a full side.",
     "Corners do not count.",
     "They only touch at the corners.",
-    "Tiny is wrong: No."
+    "Rashid is wrong: No."
    ],
    "from": "Students say"
   },
@@ -4261,13 +4261,13 @@
    "from": "written"
   },
   "wedo-2": {
-   "intro": "In this problem we check Tiny's idea.",
+   "intro": "In this problem we check Joud's idea.",
    "steps": [
     "12 ÷ 3 = 4.",
     "120 is 12 tens.",
     "120 ÷ 3 = 40.",
     "12 ÷ 30 is not 40.",
-    "Tiny is not right."
+    "Joud is not right."
    ],
    "from": "Students say"
   },
@@ -4424,11 +4424,11 @@
    "from": "written"
   },
   "wedo-3": {
-   "intro": "In this problem we check Tiny's answer and explain why.",
+   "intro": "In this problem we check Luay's answer and explain why.",
    "steps": [
     "The parts are still tenths.",
     "I do not subtract the denominators.",
-    "Tiny is not right.",
+    "Luay is not right.",
     "7 tenths − 4 tenths = 3 tenths."
    ],
    "from": "Students say"
@@ -4683,12 +4683,12 @@
    "from": "written"
   },
   "wedo-3": {
-   "intro": "We check what Tiny says.",
+   "intro": "We check what Majid says.",
    "steps": [
     "The denominator stays 4.",
     "I add only the numerators.",
     "3 fourths + 3 fourths = 6 fourths, not 6 eighths.",
-    "Tiny is wrong.",
+    "Majid is wrong.",
     "I circle No."
    ],
    "from": "Students say"
@@ -4926,13 +4926,13 @@
    "from": "Students say"
   },
   "wedo-2": {
-   "intro": "In this problem we check what Tiny says.",
+   "intro": "In this problem we check what Joud says.",
    "steps": [
     "The first common multiple can be less than 6 × 10.",
     "6 × 5 = 30.",
     "10 × 3 = 30.",
     "The first is 30.",
-    "Tiny is wrong."
+    "Joud is wrong."
    ],
    "from": "Students say"
   },
@@ -5145,7 +5145,7 @@
    "from": "written"
   },
   "wedo-2": {
-   "intro": "In this problem we check Tiny's number.",
+   "intro": "In this problem we check Asma's number.",
    "steps": [
     "There are 0 tenths.",
     "The 0 holds the place.",
@@ -5265,7 +5265,7 @@
    "from": "written"
   },
   "wedo-3": {
-   "intro": "In this problem we check what Tiny says.",
+   "intro": "In this problem we check what Amal says.",
    "steps": [
     "3 is less than 7, so I exchange 3 thousands for 30 hundreds.",
     "31 ÷ 7 = 4 r 3.",
@@ -5545,7 +5545,7 @@
    "list": true
   },
   "youdo-7": {
-   "intro": "In this problem we check Tiny's idea and explain.",
+   "intro": "In this problem we check Nouf's idea and explain.",
    "list": true
   }
  },
@@ -5620,12 +5620,12 @@
    "from": "Students say"
   },
   "wedo-3": {
-   "intro": "In this problem we check Tiny's idea about step 10.",
+   "intro": "In this problem we check Faisal's idea about step 10.",
    "steps": [
     "Each step adds 2.",
     "Step 10 is 2 rows of 10.",
     "Step 10 has 20, not 12.",
-    "Tiny is not right."
+    "Faisal is not right."
    ],
    "from": "Students say"
   },
@@ -5652,12 +5652,12 @@
  },
  "g4-factors": {
   "exit-1": {
-   "intro": "In this problem we check what Tiny says about 17.",
+   "intro": "In this problem we check what Amal says about 17.",
    "steps": [
     "Every number has 1 and itself as factors.",
     "1 × 17 = 17.",
     "1 and 17 are factors of 17.",
-    "No. Tiny is wrong."
+    "No. Amal is wrong."
    ],
    "from": "written"
   },
@@ -5808,12 +5808,12 @@
  },
  "g4-find-fractions-equivalent-to-a-non-unit-fraction": {
   "exit-1": {
-   "intro": "In this problem we check what Tiny says.",
+   "intro": "In this problem we check what Tamim says.",
    "steps": [
     "Equivalent fractions multiply or divide the top and bottom by the same number.",
-    "Tiny added 2 to both.",
+    "Tamim added 2 to both.",
     "8 twelfths = 2 thirds, but 10 fourteenths = 5 sevenths.",
-    "No. Tiny is wrong."
+    "No. Tamim is wrong."
    ],
    "from": "written"
   },
@@ -5963,7 +5963,7 @@
    "list": true
   },
   "youdo-6": {
-   "intro": "In this problem we find Tiny's mistake.",
+   "intro": "In this problem we find Ebtisam's mistake.",
    "list": true
   },
   "youdo-7": {
@@ -5982,11 +5982,11 @@
    "from": "written"
   },
   "wedo-3": {
-   "intro": "In this problem we check what Tiny says.",
+   "intro": "In this problem we check what Nasser says.",
    "steps": [
     "Same total: move the numbers opposite ways.",
     "46 + 73 = 119, not 121.",
-    "Tiny is wrong.",
+    "Nasser is wrong.",
     "It is 46 + 75."
    ],
    "from": "Students say"
@@ -6110,7 +6110,7 @@
    "from": "Students say"
   },
   "wedo-3": {
-   "intro": "In this problem we find Tiny's mistake.",
+   "intro": "In this problem we find Wafa's mistake.",
    "steps": [
     "I check every jump.",
     "The rule is add 5.",
@@ -6427,7 +6427,7 @@
    "list": true
   },
   "youdo-6": {
-   "intro": "In this problem we check what Tiny says.",
+   "intro": "In this problem we check what Asma says.",
    "list": true
   },
   "youdo-7": {
@@ -6493,7 +6493,7 @@
    "list": true
   },
   "youdo-6": {
-   "intro": "In this problem we check Tiny's sentence.",
+   "intro": "In this problem we check Saad's sentence.",
    "list": true
   },
   "youdo-7": {
@@ -6511,7 +6511,7 @@
    "list": true
   },
   "youdo-6": {
-   "intro": "In this problem we check Tiny's sentence.",
+   "intro": "In this problem we check Khawla's sentence.",
    "list": true
   },
   "youdo-7": {
@@ -6684,13 +6684,13 @@
  },
  "g4-order-and-compare-any-decimals-with-up-to-3-decimal-places": {
   "wedo-0": {
-   "intro": "In this problem we check Tiny.",
+   "intro": "In this problem we check Rashid.",
    "steps": [
     "More digits does not mean greater.",
     "I compare the tenths.",
     "2 tenths is more than 1 tenth.",
     "0.2 > 0.13.",
-    "Tiny is wrong."
+    "Rashid is wrong."
    ],
    "from": "Students say"
   },
@@ -6726,13 +6726,13 @@
    "from": "written"
   },
   "wedo-2": {
-   "intro": "In this problem we check Tiny.",
+   "intro": "In this problem we check Joud.",
    "steps": [
     "The tenths decide.",
     "The 9s do not matter.",
     "3 tenths is more than 2 tenths.",
     "0.312 is greater.",
-    "Tiny is wrong."
+    "Joud is wrong."
    ],
    "from": "Students say"
   }
@@ -7262,7 +7262,7 @@
    "from": "written"
   },
   "wedo-3": {
-   "intro": "In this problem we check Tiny's number.",
+   "intro": "In this problem we check Dawood's number.",
    "steps": [
     "0 hundredths is a placeholder zero.",
     "3.51 is not right.",
@@ -7332,7 +7332,7 @@
    "from": "written"
   },
   "wedo-2": {
-   "intro": "In this problem we check Tiny's number.",
+   "intro": "In this problem we check Ebtisam's number.",
    "steps": [
     "45 thousandths is 4 hundredths, 5 thousandths.",
     "0.0045 is not right.",
@@ -7518,7 +7518,7 @@
    "from": "Students say"
   },
   "wedo-3": {
-   "intro": "In this problem we check Tiny's rule. We look for another rule.",
+   "intro": "In this problem we check Lulwa's rule. We look for another rule.",
    "steps": [
     "One pair can fit more than one rule.",
     "5 + 10 = 15.",
@@ -7721,7 +7721,7 @@
    "from": "written"
   },
   "exit-1": {
-   "intro": "In this problem we fix Tiny's next number.",
+   "intro": "In this problem we fix Nasser's next number.",
    "steps": [
     "7 to 21: + 14 or × 3.",
     "Rule + 14: 21 + 14 = 35.",
@@ -7988,7 +7988,7 @@
    "from": "Students say"
   },
   "wedo-3": {
-   "intro": "In this problem we check Tiny's decimal.",
+   "intro": "In this problem we check Talal's decimal.",
    "steps": [
     "Hundredths go in the second place after the point.",
     "3 hundredths = 0.03, not 0.3.",
@@ -8026,12 +8026,12 @@
    "from": "written"
   },
   "wedo-1": {
-   "intro": "In this problem we check Tiny's answer.",
+   "intro": "In this problem we check Asma's answer.",
    "steps": [
     "I divide the numerator.",
     "The denominator stays 16.",
     "8 sixteenths ÷ 4 = 2 sixteenths.",
-    "Tiny is not right."
+    "Asma is not right."
    ],
    "from": "Students say"
   },
@@ -8348,12 +8348,12 @@
    "from": "written"
   },
   "wedo-3": {
-   "intro": "In this problem we check what Tiny says.",
+   "intro": "In this problem we check what Jaber says.",
    "steps": [
     "Parentheses first, then brackets.",
     "Parentheses 2, brackets 4.",
     "3 × 4 = 12, not 8.",
-    "Tiny is not correct."
+    "Jaber is not correct."
    ],
    "from": "Students say"
   },
@@ -8430,7 +8430,7 @@
    "from": "Students say"
   },
   "wedo-3": {
-   "intro": "In this problem we check what Tiny says about 2.5.",
+   "intro": "In this problem we check what Majid says about 2.5.",
    "steps": [
     "Factors are whole numbers.",
     "2.5 is not a factor.",
@@ -8592,11 +8592,11 @@
    "from": "Students say"
   },
   "wedo-1": {
-   "intro": "In this problem we check Tiny's pair.",
+   "intro": "In this problem we check Tamim's pair.",
    "steps": [
     "The order matters. x first, y second. x is 1 and y is 2.",
     "The pair is (1, 2).",
-    "Tiny is wrong.",
+    "Tamim is wrong.",
     "I circle No."
    ],
    "from": "Students say"
@@ -8716,11 +8716,11 @@
    "from": "written"
   },
   "wedo-3": {
-   "intro": "In this problem we check Tiny's division.",
+   "intro": "In this problem we check Amna's division.",
    "steps": [
     "A fraction is numerator ÷ denominator.",
     "3 fifths = 3 ÷ 5.",
-    "Tiny is not right."
+    "Amna is not right."
    ],
    "from": "Students say"
   }
@@ -9269,7 +9269,7 @@
    "list": true
   },
   "youdo-6": {
-   "intro": "In this problem we check Tiny's idea about 87.",
+   "intro": "In this problem we check Nouf's idea about 87.",
    "list": true
   },
   "youdo-7": {
@@ -9406,11 +9406,11 @@
    "from": "written"
   },
   "wedo-2": {
-   "intro": "In this problem we check Tiny's idea.",
+   "intro": "In this problem we check Wafa's idea.",
    "steps": [
     "Scale factor 3 means multiply by 3, not add 3.",
     "4 × 3 = 12 cm, not 7 cm.",
-    "Tiny is not right: No."
+    "Wafa is not right: No."
    ],
    "from": "Students say"
   },
@@ -9566,7 +9566,7 @@
    "from": "written"
   },
   "youdo-7": {
-   "intro": "In this problem we check what Tiny says.",
+   "intro": "In this problem we check what Nouf says.",
    "list": true
   }
  },
@@ -9631,7 +9631,7 @@
    "list": true
   },
   "youdo-7": {
-   "intro": "In this problem we add 0 more. We check what Tiny says.",
+   "intro": "In this problem we add 0 more. We check what Esraa says.",
    "list": true
   }
  },
@@ -9724,10 +9724,10 @@
    "from": "written"
   },
   "wedo-2": {
-   "intro": "In this problem we circle the numbers Tiny says.",
+   "intro": "In this problem we circle the numbers Ebtisam says.",
    "steps": [
     "In 10s from 50, the ones digit stays 0.",
-    "Tiny says 40, 30, 20, 10, 0."
+    "Ebtisam says 40, 30, 20, 10, 0."
    ],
    "from": "Students say"
   }
@@ -9870,12 +9870,12 @@
    "from": "written"
   },
   "wedo-4": {
-   "intro": "In this problem we check Tiny. Where does 28 go?",
+   "intro": "In this problem we check Reem. Where does 28 go?",
    "steps": [
     "Halfway is 25.",
     "28 is more than 25.",
     "28 goes right of 25.",
-    "Tiny is wrong."
+    "Reem is wrong."
    ],
    "from": "Students say"
   }
@@ -9902,7 +9902,7 @@
    "from": "written"
   },
   "wedo-1": {
-   "intro": "In this problem we fix Tiny's fact.",
+   "intro": "In this problem we fix Khawla's fact.",
    "steps": [
     "The whole is 5.",
     "The parts are 1 and 4.",
@@ -10303,12 +10303,12 @@
    "from": "written"
   },
   "wedo-3": {
-   "intro": "In this problem we check Tiny. Is 21 left of the midpoint?",
+   "intro": "In this problem we check Asma. Is 21 left of the midpoint?",
    "steps": [
     "Less goes left.",
     "21 is less than 50.",
     "21 is left of 50.",
-    "Tiny is right."
+    "Asma is right."
    ],
    "from": "Students say"
   }
@@ -10357,7 +10357,7 @@
    "list": true
   },
   "youdo-7": {
-   "intro": "In this problem we check Tiny's idea.",
+   "intro": "In this problem we check Lulwa's idea.",
    "list": true
   }
  }

@@ -130,7 +130,7 @@
   {
    "n": 15,
    "say": "Count the places the 3 moves.",
-   "ask": "Is Tiny right?",
+   "ask": "Is Rania right?",
    "look_for": {
     "right": "No. 3,000 is 10 times 300.",
     "mistake": "Says Yes: counts the zeros in 3,000, not the places the 3 moves."

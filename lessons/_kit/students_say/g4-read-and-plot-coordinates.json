@@ -15,7 +15,7 @@
   "c64e94fbaa": "The *y-coordinate* / stays the same. / It is a horizontal line. | y is [4] every time. / For example, [(7, 4)] / and [(9, 4)].",
   "2bca2692a1": "The *x-coordinate* / stays the same. / It is a vertical line. | A is [(2, 4)]. / B is [(2, 8)].",
   "4d8a18b351": "D is *above* A: x = 2. / D is level with C: / y = 7. | D is [(2, 7)].",
-  "a44be0c418": "*Across* first, then up. / The order matters. | P is 5 across, 4 up. / P is [(5, 4)]. / I write [No].",
+  "fdfd85a858": "*Across* first, then up. / The order matters. | P is 5 across, 4 up. / P is [(5, 4)]. / I write [No].",
   "4335b4ea67": "*Across* first, then up. | A is [(1, 7)]. / B is [(6, 9)]. / C is [(8, 2)].",
   "353c3c1e3f": "*Across* first, then up. / 0 across: on the y-axis. | D [(3, 8)], E [(6, 2)]. / F [(0, 4)] is / on the [y-axis].",
   "765787bd4e": "*Across* first, then up. | 7 across, 2 up / is point [Q].",

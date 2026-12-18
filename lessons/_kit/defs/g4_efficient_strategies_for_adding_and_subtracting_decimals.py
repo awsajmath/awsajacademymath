@@ -49,7 +49,7 @@ L = dict(
     wedo=[
         dict(prompt="Find 3.1 + 8. Start with the greater number.", svg=ejumps("8", [("+ 3", "11"), ("+ 0.1", "11.1")], ask=[1, 2]), work="",
              a="11, 11.1"),
-        dict(prompt="Tiny says: “8 − 2.7 = 6.3.” Is Tiny right? Explain why.", svg=ejumps("8", [("− 2", "6"), ("− 0.7", "5.3")], ask=[2], back=True),
+        dict(prompt="Dhiyab says: “8 − 2.7 = 6.3.” Is Dhiyab right? Explain why.", svg=ejumps("8", [("− 2", "6"), ("− 0.7", "5.3")], ask=[2], back=True),
              work=yes_no() + lines(1), a="No. 8 − 2 = 6, 6 − 0.7 = 5.3."),
         dict(prompt="Find 4.99 + 2.3. 4.99 is close to 5.", svg=None, work=big("5 + 2.3 = {B}") + big("{B} − 0.01 = {B}"),
              a="7.3. 7.3 − 0.01 = 7.29."),
@@ -95,7 +95,7 @@ L["guide"] = guide(
            "Start with the greater number when adding.", "Awkward numbers: the column method.", "Say which method and why."],
     ido_watch=["<b>Adds 0.7 as 7:</b> “What is the 7 worth in 1.76? 7 tenths.”", "<b>16 − 6.33 = 10.33:</b> “Subtract the 0.33 too: jump back.”"],
     talk="A says the method: “It is close to 5, so I round.” B works it out and checks with a different method. Swap.",
-    wedo_watch=["<b>Agrees with Tiny (6.3):</b> “8 − 2 = 6, then take 0.7 more: 5.3.”", "<b>Adds 0.01 instead of taking it away:</b> “5 is more than 4.99. Take the extra off.”",
+    wedo_watch=["<b>Agrees with Dhiyab (6.3):</b> “8 − 2 = 6, then take 0.7 more: 5.3.”", "<b>Adds 0.01 instead of taking it away:</b> “5 is more than 4.99. Take the extra off.”",
                 "<b>Picks “in my head” for 18.02 + 34.19:</b> “How many exchanges? Columns are safer.”"],
     stuck="Use a number line: jump the whole number first, then the tenths.",
     indep="Check every student's first ★ problem within 2 minutes. Blank number lines and place value charts on every desk.",
@@ -134,8 +134,8 @@ attach(L, {
     "wedo": [
         N("In this problem we start with the greater number.", "Adding can start with either number: 8 + 3 = 11, then + 0.1 = 11.1.", ["Start at 8.", "Jump 3: 11.", "Jump 0.1: 11.1."],
           "Frame: “I start at 8 because it is greater.”", "Use a number line.", "Writing 3.9 (3.1 + 0.8). Response: “8 is 8 ones, not 8 tenths.”", tools=[NL(8, 12, 1)]),
-        N("In this problem we check Tiny.", "8 − 2 = 6, then 6 − 0.7 = 5.3. Tiny took 0.7 from 7: 6.3 is not right.", ["Jump back 2: 6.", "Jump back 0.7: 5.3.", "Write why."],
-          "Frame: “Tiny is not right because ___.”", "Count back on a number line.", "Agreeing with Tiny. Response: “Check: 6.3 + 2.7 = 9. Is that 8?”", tools=[NL(5, 8, 0.1)]),
+        N("In this problem we check Dhiyab.", "8 − 2 = 6, then 6 − 0.7 = 5.3. Dhiyab took 0.7 from 7: 6.3 is not right.", ["Jump back 2: 6.", "Jump back 0.7: 5.3.", "Write why."],
+          "Frame: “Dhiyab is not right because ___.”", "Count back on a number line.", "Agreeing with Dhiyab. Response: “Check: 6.3 + 2.7 = 9. Is that 8?”", tools=[NL(5, 8, 0.1)]),
         N("In this problem we round and adjust.", "4.99 is 0.01 less than 5. 5 + 2.3 = 7.3, then take off the extra 0.01: 7.29.",
           ["Round 4.99 to 5.", "5 + 2.3 = 7.3.", "7.3 − 0.01 = 7.29."], "Frame: “4.99 is close to 5, so I add 5, then take 0.01.”",
           "Use dirham coins: QR 5 is QR 4.99 + 1 dh.", "Adding 0.01. Response: “We added 0.01 too much. Take it off.”", tools=[NL(7.2, 7.4, 0.01)]),

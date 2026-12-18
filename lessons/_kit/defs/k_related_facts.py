@@ -101,7 +101,7 @@ L = dict(
              work=add(eq_first=True) + sub(eq_first=True), a=f"19 = 4 + 15 (or 15 + 4), 15 = 19 {M} 4 (or 4 = 19 {M} 15)"),
         dict(stars=2, prompt="Circle the facts that match. Circle all that match.", svg=pwm(17, [10, 7], r=28),
              work=choices(["10 + 7 = 17", f"17 {M} 7 = 10", f"7 {M} 17 = 10", "7 + 10 = 17"]), a=f"10 + 7 = 17, 17 {M} 7 = 10, 7 + 10 = 17"),
-        dict(stars=3, prompt=f"Tiny says: “13 {M} 9 = 4, so 9 {M} 13 = 4.” Is Tiny right?", svg=pwm(13, [9, 4], r=28),
+        dict(stars=3, prompt=f"Saad says: “13 {M} 9 = 4, so 9 {M} 13 = 4.” Is Saad right?", svg=pwm(13, [9, 4], r=28),
              work=yes_no() + sub(13, 4), a=f"No. The whole comes first: 13 {M} 4 = 9."),
         dict(stars=3, wide=True, prompt="Make your own. The whole is 20.", svg=pwm(20, [None, None], r=28),
              work=two_col(add() + add(), sub() + sub()), a=f"Any 2 parts that make 20, e.g. 15 + 5 = 20, 5 + 15 = 20, 20 {M} 15 = 5, 20 {M} 5 = 15"),
@@ -131,7 +131,7 @@ L["guide"] = {
     "We Do": """<h4>Partner talk</h4><p>A points to the parts, B says the add facts. Swap for the subtract facts.</p>
 <h4>Watch for</h4><ul><li><b>Circles 15 − 3 = 18:</b> “In a subtract fact the answer is a part, smaller than the whole.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep ten frames, counters and a part-whole mat on the tables. Read each question aloud.</p>
-<h4>Skip if overloaded</h4><p>Protect: the fact family from a part-whole model. Leave the whole-first facts, Tiny and “make your own” until the 4 facts are secure.</p>""",
+<h4>Skip if overloaded</h4><p>Protect: the fact family from a part-whole model. Leave the whole-first facts, Saad and “make your own” until the 4 facts are secure.</p>""",
     "Exit": f"""<h4>Exit ticket (about 4 minutes)</h4><ul><li>15, 10, 5: all 4 facts. Shows: links add and subtract.</li><li>6 + 2 = 8: true, true, false. Shows: the whole comes first in a subtract fact.</li></ul>
 <h4>Show call</h4><p>“12 {M} 5 = 7. Write an add fact for the same family. How do you know?” (5 + 7 = 12: the same 3 numbers.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
@@ -196,8 +196,8 @@ for p, g in zip(L["youdo"], [
     _gd(intro="In this problem we circle all the facts that match. Assessments ask it this way.", steps=["Whole: 17. Parts: 10 and 7.", "Check each fact.", "Circle every one that matches."],
         tools=[PW(17, 10, 7)], point="★★ More than one can be right.", ell="Teach “all”: every one.", tier2="Read each fact; point to the numbers on the model.",
         tell="“There is more than one answer.”", watch=f"Circling 7 {M} 17 = 10. Response: “Whole first.”"),
-    _gd(intro=f"In this problem we check Tiny. Is 9 {M} 13 = 4?", steps=["The whole is 13.", "The whole comes first.", f"13 {M} 9 = 4, not 9 {M} 13.", "Circle No."],
-        tools=[PW(13, 9, 4)], point="★★★ The parts can swap in add facts, not in subtract facts.", ell="Frame: “Tiny is wrong because ___.”",
+    _gd(intro=f"In this problem we check Saad. Is 9 {M} 13 = 4?", steps=["The whole is 13.", "The whole comes first.", f"13 {M} 9 = 4, not 9 {M} 13.", "Circle No."],
+        tools=[PW(13, 9, 4)], point="★★★ The parts can swap in add facts, not in subtract facts.", ell="Frame: “Saad is wrong because ___.”",
         tier2="9 counters: can you take 13 away?", tell="“Can you take 13 away from 9?”", watch="Circling Yes. Response: “Try it with counters.”",
         reveals="Knows the whole comes first. Skip if overloaded."),
     _gd(intro="In this problem we choose 2 parts that make 20. Then we write 4 facts.", steps=["Choose 2 parts that make 20.", "Write them in the circles.", "Write 2 add and 2 subtract facts."],
@@ -294,7 +294,7 @@ _SUP = {
               dict(_fam(17, 10, 7), say="“10 and 7 make 17. Take away the 7: the 10 is left.”"),
               _fam(19, 4, 15, "bar"),
               dict(_fam(13, 9, 4), concrete=["Put 9 counters out.", "Try to take 13 away: you cannot.", "Start with the whole, 13. Take away 4: 9 left."],
-                   say="“The whole comes first: 13 − 4 = 9. Tiny is not right.”")],
+                   say="“The whole comes first: 13 − 4 = 9. Saad is not right.”")],
     "exit": [dict(_fam(8, 6, 2), visual=["Draw the part-whole model: 8, then 6 and 2.", "Check each fact: same numbers, whole first when we take away.", "6 − 8 starts with a part: False."],
                   say="“2 + 6 = 8 true. 8 − 6 = 2 true. 6 − 8 = 2 false: the whole comes first.”")],
 }
@@ -412,7 +412,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[5, 6, 7], answer=6, correct_when='Shows 6 (fingers or the 6 card): 6', tool={'k': 'factfamily', 'whole': 10, 'parts': [6, 4]}),
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[9, 10, 11], answer=10, correct_when='Shows 10 (fingers or the 10 card): 10', tool={'k': 'factfamily', 'whole': 17, 'parts': [10, 7]}),
         dict(mode='point', prompt='Point to the facts that match.', correct_when='Points to 10 + 7 = 17, 17 − 7 = 10, 7 + 10 = 17', tool={'k': 'factfamily', 'whole': 17, 'parts': [10, 7]}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): No. The whole comes first: 13 − 4 = 9.', tool={'k': 'factfamily', 'whole': 13, 'parts': [9, 4]}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Saad right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): No. The whole comes first: 13 − 4 = 9.', tool={'k': 'factfamily', 'whole': 13, 'parts': [9, 4]}),
     ],
     "exit": [
         dict(mode='hold_up', card='yesno', prompt='Show yes or no: is it true?', choices=['yes', 'no'], answer='yes', correct_when='Shows yes (card or thumb up): True · True · False', tool={'k': 'factfamily', 'whole': 8, 'parts': [6, 2]}),

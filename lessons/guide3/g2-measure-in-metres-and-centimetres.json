@@ -12,7 +12,7 @@
   {"n": 10, "say": "Find the 1 m mark, then count on in centimeters.", "ask": "How tall is the bookcase?", "look_for": {"right": "1 m and 60 cm", "mistake": "Writing 160 m or 1 m and 6 cm."}},
   {"n": 11, "say": "Read where the brush ends, not where it is thickest.", "ask": "How long is the paintbrush?", "look_for": {"right": "12 cm", "mistake": "Reading where the brush is thickest."}},
   {"n": 12, "say": "Put your pencil at 0 and draw to 9.", "ask": "How long is your line?", "look_for": {"right": "a line from 0 to 9 cm", "mistake": "Draws from 1 to 9: starts at 1, not 0, so the line is 8 cm."}},
-  {"n": 13, "say": "Look at where the eraser starts and where it ends.", "ask": "Is Tiny right?", "look_for": {"right": "No. It starts at 1, not 0. It is 5 cm long.", "mistake": "Says Yes: reads 6 at the end and forgets it starts at 1."}},
+  {"n": 13, "say": "Look at where the eraser starts and where it ends.", "ask": "Is Nasser right?", "look_for": {"right": "No. It starts at 1, not 0. It is 5 cm long.", "mistake": "Says Yes: reads 6 at the end and forgets it starts at 1."}},
   {"n": 14, "say": "Find the 1 m mark, then count on in centimeters.", "ask": "How tall is the plant?", "look_for": {"right": "1 m and 30 cm", "mistake": "Writes 1 m and 3 cm: reads the 30 mark as 3."}},
   {"n": 15, "say": "Start at the first star and go as far as you can.", "ask": "How long is the red line?", "look_for": {"right": "5 cm", "mistake": "Writes 8 cm for 1: reads the end of the ruler, not the line."}},
   {"n": 16, "say": "Line up the end of the marker with 0.", "ask": "How long is the marker?", "look_for": {"right": "11 cm", "mistake": "Writes 12: reads the next number after the end."}},

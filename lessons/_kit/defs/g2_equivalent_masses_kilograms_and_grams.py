@@ -57,7 +57,7 @@ L = dict(
         dict(prompt="Complete.", svg=bar1000([650, None], whole="1 kg = 1,000 g"), work=fr("650 g + {B} g = 1 kg"), a="350"),
         dict(prompt="Complete.", svg=bar1000([500, 500], whole="1 kg = 1,000 g"), work=big("1/2 kg = {B} g"), a="500"),
         dict(prompt="Complete.", svg=bar1000([250, 250, 250, 250], whole="1 kg = 1,000 g"), work=big("1/4 kg = {B} g"), a="250"),
-        dict(prompt="Tiny says: “1,000 kg = 1 g.” Circle True or False.", svg=None, work=TF + fr("1 kg = {B} g"), a="False; 1,000"),
+        dict(prompt="Faisal says: “1,000 kg = 1 g.” Circle True or False.", svg=None, work=TF + fr("1 kg = {B} g"), a="False; 1,000"),
     ],
     youdo=[
         dict(stars=1, prompt="Complete.", svg=None, work=big("1 kg = {B} g"), a="1,000"),
@@ -142,7 +142,7 @@ attach(L, {
           "Frame: “Half a kilogram is 500 g.”", "Fold a strip in half.", "Writing 2 or 50. Response: “Half of 1,000.”", tools=[PW(1000, [500, 500])]),
         N("In this problem we find a quarter of a kilogram.", "1,000 g in 4 equal parts: 250 g each (half of 500).", ["1,000 in 4 parts.", "Half of half.", "Write 250."],
           "Frame: “A quarter of a kilogram is 250 g.”", "Fold a strip in half, then half again.", "Writing 400. Response: “4 equal parts make 1,000.”", tools=[PW(1000, [250, 250, 250, 250])]),
-        N("In this problem we check Tiny's idea.", "The bigger unit takes the smaller number: 1 kg = 1,000 g.", ["Which unit is bigger? kg.", "So 1 kg = 1,000 g.", "Circle False."],
+        N("In this problem we check Faisal's idea.", "The bigger unit takes the smaller number: 1 kg = 1,000 g.", ["Which unit is bigger? kg.", "So 1 kg = 1,000 g.", "Circle False."],
           "Frame: “1 kg is 1,000 g.”", "Hold a 1 kg bag and a paper clip.", "Circling True. Response: “Is 1 gram heavy?”", tools=[CV]),
     ],
     "youdo": [

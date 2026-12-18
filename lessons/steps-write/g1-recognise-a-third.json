@@ -306,22 +306,22 @@
   "answer": "The whole is 3 of these pieces side by side: a rectangle in 3 equal parts."
  },
  "youdo-7": {
-  "goal": "We decide: is Tiny right that 1 third is bigger than 1 half?",
+  "goal": "We decide: is Amna right that 1 third is bigger than 1 half?",
   "steps": [
    "Look at the 2 bars: they are the same size.",
    "One bar is in 2 equal parts, one is in 3.",
    "More equal parts means smaller parts.",
    "Compare the shaded parts: 1 half is bigger than 1 third.",
-   "So circle No and circle bigger. Tiny is not right."
+   "So circle No and circle bigger. Amna is not right."
   ],
   "why": "The same whole split into 2 parts makes bigger parts than split into 3, so 1 half is bigger.",
   "say": [
    "More equal parts",
    "means smaller parts.",
    "1 half is bigger than 1 third.",
-   "Tiny is not right."
+   "Amna is not right."
   ],
-  "answer": "No, Tiny is not right: 1 half is bigger than 1 third."
+  "answer": "No, Amna is not right: 1 half is bigger than 1 third."
  },
  "warm-0": {
   "goal": "We find: 9 + 6 = ?",

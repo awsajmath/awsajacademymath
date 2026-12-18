@@ -121,10 +121,10 @@
   {
    "n": 14,
    "say": "Find both totals and compare them.",
-   "ask": "Is Tiny right?",
+   "ask": "Is Nasser right?",
    "look_for": {
     "right": "No. 46 + 73 = 119, not 121. It is 46 + 75.",
-    "mistake": "Agrees with Tiny: moves both numbers down 1."
+    "mistake": "Agrees with Nasser: moves both numbers down 1."
    }
   },
   {
@@ -175,10 +175,10 @@
   {
    "n": 20,
    "say": "Find both totals and compare them.",
-   "ask": "Is Tiny right?",
+   "ask": "Is Nasser right?",
    "look_for": {
     "right": "No. 46 + 73 = 119, not 121. It is 46 + 75.",
-    "mistake": "Agrees with Tiny: moves both numbers down 1."
+    "mistake": "Agrees with Nasser: moves both numbers down 1."
    }
   },
   {

@@ -94,7 +94,7 @@
   {
    "n": 11,
    "say": "Find the degrees for 1 child first.",
-   "ask": "Is Tiny right?",
+   "ask": "Is Bilal right?",
    "look_for": {
     "right": "False. 360 ÷ 30 = 12°. 17 × 12° = 204°.",
     "mistake": "Agreeing with 170° by using 10° for each child."

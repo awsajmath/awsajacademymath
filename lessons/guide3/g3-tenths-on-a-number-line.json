@@ -12,7 +12,7 @@
   {"n": 10, "say": "I count 5 intervals from 0 to 1.", "ask": "What is each interval worth?", "look_for": {"right": "0.2; 0.6", "mistake": "Writes 0.3 at the arrow: counts each jump as 0.1."}},
   {"n": 11, "say": "This line goes from 2 to 3 in tenths.", "ask": "How many jumps to the arrow?", "look_for": {"right": "2.4", "mistake": "Writes 0.4: forgets the 2 ones."}},
   {"n": 12, "say": "Let's count on in tenths past 1.8.", "ask": "What comes after 1.9?", "look_for": {"right": "1.9; 2; 2.1", "mistake": "Writes 1.10 after 1.9."}},
-  {"n": 13, "say": "Tiny says 1.10 comes after 1.9.", "ask": "What do 10 tenths make?", "look_for": {"right": "False: 10 tenths make 1 whole, so after 1.9 comes 2.", "mistake": "Says true: counts 8, 9, 10 after the point."}},
+  {"n": 13, "say": "Nouf says 1.10 comes after 1.9.", "ask": "What do 10 tenths make?", "look_for": {"right": "False: 10 tenths make 1 whole, so after 1.9 comes 2.", "mistake": "Says true: counts 8, 9, 10 after the point."}},
   {"n": 14, "say": "The line from 0 to 1 has 5 equal intervals.", "ask": "What is 1 ÷ 5?", "look_for": {"right": "b) 0.2", "mistake": "Picks a) 0.1: thinks every interval is a tenth."}},
   {"n": 15, "say": "In this problem we label a 0 to 1 line.", "ask": "What do you do first?", "look_for": {"right": "0.2; 0.5; 0.9", "mistake": "Writes 0.10 before 1."}},
   {"n": 16, "say": "In this problem we read an arrow.", "ask": "What do you do first?", "look_for": {"right": "0.7", "mistake": "Writes 0.6."}},

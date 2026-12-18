@@ -181,12 +181,12 @@
   "answer": "20 dirhams is more."
  },
  "youdo-4": {
-  "goal": "We decide: is Tiny right?",
+  "goal": "We decide: is Fatima right?",
   "steps": [
    "Read the coin: each coin is 5 dh.",
    "Count in 5s: 5, 10, 15, 20, 25, 30.",
    "The total is 30 dirhams, not 6.",
-   "So Tiny is not right. Circle No. Write 30."
+   "So Fatima is not right. Circle No. Write 30."
   ],
   "why": "Each coin is 5 dirhams, not 1. 6 coins of 5 dh make 30.",
   "say": [

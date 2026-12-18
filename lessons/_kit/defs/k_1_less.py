@@ -55,7 +55,7 @@ L = dict(
         dict(prompt="Roll the dice. Find 1 less.", svg=dice(5, s=40), work=fr("1 less than 5 is {B}."), a="4"),
         dict(prompt="Count the cubes. Write 1 less.", svg=stairs(6, 5, 4), work=fr("6, 5, 4. 1 less than 4 is {B}."), a="3"),
         dict(wide=True, prompt="Complete the table.", svg=lmt([(None, 8, 9)], cw=150), a="7"),
-        dict(prompt="Tiny says: “1 less than 6 is 7.” Circle True or False.", svg=TRK([5, 6, 7], ring=(6,)), work=TF,
+        dict(prompt="Jaber says: “1 less than 6 is 7.” Circle True or False.", svg=TRK([5, 6, 7], ring=(6,)), work=TF,
              a="False. 1 less than 6 is 5. 7 is 1 more."),
     ],
     youdo=[
@@ -65,7 +65,7 @@ L = dict(
         dict(stars=2, prompt="Circle 1 less than 10.", work=choices([11, 9, 8]), a="9"),
         dict(stars=2, wide=True, prompt="Complete the table.", svg=lmt([(None, 6, 7), (None, 2, 3)], cw=150), a="5; 1"),
         dict(stars=2, prompt="Find 1 less.", svg=dice(3, s=40), work=fr("{B} is 1 less than 3."), a="2"),
-        dict(stars=3, prompt="Tiny says: “1 less than 1 is 0.” Circle True or False.", svg=TRK([0, 1, 2], ring=(1,)), work=TF, a="True"),
+        dict(stars=3, prompt="Fatima says: “1 less than 1 is 0.” Circle True or False.", svg=TRK([0, 1, 2], ring=(1,)), work=TF, a="True"),
         dict(stars=3, wide=True, prompt="1 less each time. Write the numbers.", svg=TRK([10, 9, None, 7, None, None]), a="8, 6, 5"),
     ],
     exit=[
@@ -94,7 +94,7 @@ L["guide"] = guide(
            "Say both stems.", "Then ten frames and dice to practice."],
     ido_watch=["<b>Says 1 more (8):</b> “Less means smaller. The tower gets shorter.”", "<b>Counts all again from 1:</b> “Start at 7. Count back 1.”"],
     talk="Partner A builds a tower. Partner B lifts 1 cube off and says: “1 less than ___ is ___.” Swap.",
-    wedo_watch=["<b>Writes 9 in the table:</b> “1 less goes on the left. Step back 1.”", "<b>Agrees with Tiny:</b> “7 comes after 6. Is that more or less?”"],
+    wedo_watch=["<b>Writes 9 in the table:</b> “1 less goes on the left. Step back 1.”", "<b>Agrees with Jaber:</b> “7 comes after 6. Is that more or less?”"],
     stuck="Build the tower with real cubes and lift 1 off. Forced choice: “Is 1 less than 6 5 or 7?”",
     indep="Check every child's first ★ problem within 2 minutes. Cubes, ten frames and number tracks on every table. Read each question aloud.",
     skip="Protect: 1 less with cubes and on the track (★). Leave the table and the ★★★ track until the stem is secure.",
@@ -138,7 +138,7 @@ attach(L, {
           "Frame: “1 less than 4 is 3.”", "Build the stairs with cubes.", "Writing 5. Response: “The stairs go down.”", tools=[CUBE_T(4)]),
         N("In this problem we complete a table.", "The 1 less box is the number before 8: 7.", ["Read the number: 8.", "1 less is before: 7."],
           "Frame: “1 less than 8 is 7.”", "Use the number track.", "Writing 9 in the 1 less box. Response: “9 is 1 more.”", tools=[NT_T(5, 10)]),
-        N("In this problem we check Tiny.", "7 is 1 more than 6. 1 less than 6 is 5. False.", ["Find 6.", "Step back: 5.", "Circle False."],
+        N("In this problem we check Jaber.", "7 is 1 more than 6. 1 less than 6 is 5. False.", ["Find 6.", "Step back: 5.", "Circle False."],
           "Frame: “1 less than 6 is 5.”", "Tower of 6: lift 1 off.", "Circling True. Response: “Is 7 more or less than 6?”", tools=[NT_T(0, 10)]),
     ],
     "youdo": [
@@ -154,7 +154,7 @@ attach(L, {
           "Number track.", "Writing 7 and 3. Response: “Look at the heading: 1 less.”", tell="“The 1 less box is the number before.”", tools=[NT_T(0, 10)]),
         N("In this problem we say it the other way.", "3 dots. 2 is 1 less than 3.", ["Count 3 dots.", "1 less: 2."], "Frame: “2 is 1 less than 3.”",
           "Cover 1 dot.", "Writing 4. Response: “Less means smaller.”", tell="“Same idea, other order.”", tools=[{"k": "dice", "n": 1, "value": 3}]),
-        N("In this problem we check Tiny.", "1 cube, lift it off: none left, 0. True.", ["Find 1.", "Step back: 0.", "Circle True."], "Frame: “1 less than 1 is 0.”",
+        N("In this problem we check Fatima.", "1 cube, lift it off: none left, 0. True.", ["Find 1.", "Step back: 0.", "Circle True."], "Frame: “1 less than 1 is 0.”",
           "Take the last cube off a tower of 1.", "Circling False. Response: “No cubes left is 0.”", tell="“0 means none.”", reveals="Knows 0 is 1 less than 1.", tools=[NT_T(0, 2)]),
         N("In this problem we find 1 less again and again.", "10, 9, 8, 7, 6, 5: 1 less each time.", ["Say 10, 9.", "Write 8.", "Say 7, write 6 and 5."],
           "Frame: “1 less than ___ is ___.”", "Cube stairs or fingers.", "Writing 8, 9, 10. Response: “1 less each time: smaller.”",
@@ -208,7 +208,7 @@ add_support(L, {
         S(["Build a tower of 8 cubes.", "Lift 1 off. Count: 7.", "Add 1 back and 1 more: 9."], ["Draw a track 6 to 10.", "Ring 8. Hop back 1 to 7. Hop on 1 to 9."],
           "“1 less is 1 step back. 1 more is 1 step on.”", [NT_T(6, 10, marker=8, hide=[7])]),
         S(["Build a tower of 6 cubes.", "Lift 1 off. Count: 5, not 7."], ["Draw a track 5, 6, 7.", "Ring 6. Point back 1: 5. Point on 1: 7."],
-          "“7 is 1 more than 6. 1 less is 5. Tiny is wrong.”", [CUBE_T(6), NT_T(4, 8, marker=6)]),
+          "“7 is 1 more than 6. 1 less is 5. Jaber is wrong.”", [CUBE_T(6), NT_T(4, 8, marker=6)]),
     ],
     "youdo": [
         S(["Build a tower of 5 cubes.", "Lift 1 cube off.", "Count what is left: 4."], ["Draw 5 squares in a tower.", "Cross out the top one. Count: 4."],
@@ -357,7 +357,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[3, 4, 5], answer=4, correct_when='Shows 4 (fingers or the 4 card): 4', tool={'k': 'dice', 'n': 1, 'value': 5}),
         dict(mode='hold_up', card='fingers', prompt='Show how many cubes with your fingers or a card.', choices=[2, 3, 4], answer=3, correct_when='Shows 3 (fingers or the 3 card): 3', tool={'k': 'cube', 'n': 4}),
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[6, 7, 8], answer=7, correct_when='Shows 7 (fingers or the 7 card): 7', tool={'k': 'numbertrack', 'from': 5, 'to': 10}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): False. 1 less than 6 is 5. 7 is 1 more.', tool={'k': 'numbertrack', 'from': 2, 'to': 9, 'hide': [5], 'marker': 6}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Jaber right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): False. 1 less than 6 is 5. 7 is 1 more.', tool={'k': 'numbertrack', 'from': 2, 'to': 9, 'hide': [5], 'marker': 6}),
     ],
     "youdo": [
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[3, 4, 5], answer=4, correct_when='Shows 4 (fingers or the 4 card): 4', tool={'k': 'cube', 'n': 5}),
@@ -366,7 +366,7 @@ set_nopencil(L, {
         dict(mode='tap', card='number', prompt='Point to the right number.', choices=[8, 9, 10], answer=9, correct_when='Points to or taps 9: 9', tool={'k': 'fingers', 'n': 10}),
         dict(mode='say', prompt='Say the answer.', frame='5; ___', correct_when='Says it (or points while the adult says it): 5; 1', tool={'k': 'numbertrack', 'from': 0, 'to': 10}),
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[1, 2, 3], answer=2, correct_when='Shows 2 (fingers or the 2 card): 2', tool={'k': 'dice', 'n': 1, 'value': 3}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='yes', correct_when='Shows yes (card or thumb up): True', tool={'k': 'numbertrack', 'from': 0, 'to': 4, 'hide': [0], 'marker': 1}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Fatima right?', choices=['yes', 'no'], answer='yes', correct_when='Shows yes (card or thumb up): True', tool={'k': 'numbertrack', 'from': 0, 'to': 4, 'hide': [0], 'marker': 1}),
         dict(mode='say', prompt='Say the numbers.', frame='8, 6, ___', correct_when='Says it (or points while the adult says it): 8, 6, 5', tool={'k': 'numbertrack', 'from': 10, 'to': 5, 'hide': [8, 6, 5]}),
     ],
     "exit": [

@@ -115,7 +115,7 @@
   "answer": "Yes. 4 is a factor of 12 because 4 × 3 = 12."
  },
  "wedo-3": {
-  "goal": "We decide: is Tiny right that 2.5 is a factor of 15?",
+  "goal": "We decide: is Majid right that 2.5 is a factor of 15?",
   "steps": [
    "Factors are whole numbers.",
    "2.5 is not a whole number.",
@@ -165,7 +165,7 @@
   "answer": "The factors of 40 are 1, 2, 4, 5, 8, 10, 20 and 40."
  },
  "youdo-6": {
-  "goal": "We find: Tiny's mistake about the factors of 10.",
+  "goal": "We find: Maha's mistake about the factors of 10.",
   "steps": [
    "A factor divides 10 exactly. It is not bigger than 10.",
    "20, 30 and 40 are bigger than 10.",

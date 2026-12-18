@@ -10,7 +10,7 @@
   {"n": 8, "say": "Let's count each part, then write.", "ask": "What is the number sentence?", "look_for": {"right": "2 + 1 = 3", "mistake": "Writes 2 + 3 = 1: puts the whole in the wrong place."}},
   {"n": 9, "say": "Let's write the whole first.", "ask": "What is the number sentence?", "look_for": {"right": "9 = 5 + 4", "mistake": "Writes 5 + 4 = 9: does not put the whole first."}},
   {"n": 10, "say": "Let's find the whole, then write the sentence.", "ask": "What is the number sentence?", "look_for": {"right": "The whole is 5. 2 + 3 = 5", "mistake": "Writes 2 or 3 as the whole: counts one part only."}},
-  {"n": 11, "say": "Let's check Tiny's sentence: 1 = 6 + 7.", "ask": "Is Tiny right?", "look_for": {"right": "No. 7 = 1 + 6 (or 1 + 6 = 7)", "mistake": "Says yes: does not check which number is the whole."}},
+  {"n": 11, "say": "Let's check Saad's sentence: 1 = 6 + 7.", "ask": "Is Saad right?", "look_for": {"right": "No. 7 = 1 + 6 (or 1 + 6 = 7)", "mistake": "Says yes: does not check which number is the whole."}},
   {"n": 12, "say": "Let's find 2 ways to make 4.", "ask": "What are 2 ways to make 4?", "look_for": {"right": "Any 2, e.g. 3 + 1 = 4, 2 + 2 = 4, 4 + 0 = 4", "mistake": "Writes 3 + 1 = 4 twice: does not find a new way."}},
   {"n": 13, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "4 + 1 = 5", "mistake": "Guesses without looking at the picture."}},
   {"n": 14, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "9 = 6 + 3", "mistake": "Guesses without looking at the picture."}},

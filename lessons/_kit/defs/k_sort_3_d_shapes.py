@@ -69,7 +69,7 @@ L = dict(
         dict(prompt="What is the rule? Circle 1 answer.", svg=hoops3([[("cone", "red"), ("cone", "blue")], [("cylinder", "green"), ("cylinder", "yellow")]], ["", ""], w=230, h=220, size=84, write=False),
              work=mc(["by color", "by name", "by size"]), a="b) by name: cones and cylinders",
              notes="Colors are mixed in each hoop, so the rule is not color. All cones here, all cylinders there."),
-        dict(prompt="Tiny says: “The can is on its side, so it is not a cylinder.” Circle True or False.", svg=side_can(), work=TF,
+        dict(prompt="Khadija says: “The can is on its side, so it is not a cylinder.” Circle True or False.", svg=side_can(), work=TF,
              a="False. A turned cylinder is still a cylinder.", notes="Turn a real can. It has the same faces and the same curved surface."),
     ],
     youdo=[
@@ -111,7 +111,7 @@ L["guide"] = guide(
            "Odd one out: which breaks the rule?", "Guess my rule; sort another way (roll or stack)."],
     ido_watch=["<b>Puts the can with flat faces:</b> “Run your finger round the side. Curved?”", "<b>Sorts by color:</b> “Look at the shape, not the color.”"],
     talk="Partner A chooses a rule and sorts; partner B guesses the rule. Swap.",
-    wedo_watch=["<b>Agrees with Tiny:</b> “Turn it. Is it still a cylinder?”", "<b>Says the rule is color:</b> “Are all the colors the same in a hoop?”"],
+    wedo_watch=["<b>Agrees with Khadija:</b> “Turn it. Is it still a cylinder?”", "<b>Says the rule is color:</b> “Are all the colors the same in a hoop?”"],
     stuck="Give the rule (“curved surface”) and 4 real solids; then ask them to make a rule.",
     indep="Check every student's first ★ problem within 2 minutes. Real solids on the tables. Read each problem aloud.",
     skip="Protect: odd one out and roll or stack. Leave “guess my rule” and the spheres ring until sorting is secure.",
@@ -152,7 +152,7 @@ fin(L, {
           "Frame: “It stacks because it has flat faces.”", "Build a tower with real objects.", "Circling only one. Response: “Circle ALL.”", tools=[S3("cuboid", "sphere", "cube")]),
         N("In this problem we guess the rule.", "Each hoop has mixed colors but one shape: sorted by name.", ["Look in hoop 1: cones.", "Hoop 2: cylinders.", "Circle b)."],
           "Read each choice aloud.", "Real solids in hoops.", "Choosing color. Response: “Are the colors the same in a hoop?”", tools=[S3("cone", "cylinder")]),
-        N("In this problem we check Tiny.", "A cylinder on its side is still a cylinder: same faces, same curved surface.", ["Turn a real can.", "Still a cylinder.", "Circle False."],
+        N("In this problem we check Khadija.", "A cylinder on its side is still a cylinder: same faces, same curved surface.", ["Turn a real can.", "Still a cylinder.", "Circle False."],
           "Frame: “It is still a cylinder.”", "Turn a real can in your hands.", "Circling True. Response: “Did the shape change?”", tools=[S3("cylinder")]),
     ],
     "youdo": [
@@ -357,7 +357,7 @@ set_nopencil(L, {
         dict(mode='point', prompt='Point to the odd one out.', at=3, correct_when='Points to C, the sphere', tool={'k': 'sorter', 'items': ['cube', 'cube', 'sphere', 'cube'], 'groups': ['cubes', 'not a cube']}),
         dict(mode='point', prompt='Point to the objects that stack.', correct_when='Points to A and C', tool={'k': 'sorter', 'items': ['A box', 'B ball', 'C dice'], 'groups': ['stacks', 'does not stack']}),
         dict(mode='say', prompt='Tell me: what is the rule?', frame='by name: cones and ___.', correct_when='Says it (or points while the adult says it): b) by name: cones and cylinders', tool={'k': 'sorter', 'items': ['red cone', 'blue cone', 'red cylinder', 'blue cylinder'], 'groups': ['cones', 'cylinders']}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): False. A turned cylinder is still a cylinder.', tool={'k': 'shapes3d', 'shapes': ['cylinder'], 'show': ['faces']}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Khadija right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): False. A turned cylinder is still a cylinder.', tool={'k': 'shapes3d', 'shapes': ['cylinder'], 'show': ['faces']}),
     ],
     "youdo": [
         dict(mode='point', prompt='Point to the odd one out.', at=2, correct_when='Points to B, the cuboid', tool={'k': 'sorter', 'items': ['cylinder', 'cuboid', 'cylinder'], 'groups': ['cylinders', 'not a cylinder']}),

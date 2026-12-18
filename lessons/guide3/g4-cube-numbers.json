@@ -103,10 +103,10 @@
   {
    "n": 12,
    "say": "Think about what the small 3 in 5³ tells us to do.",
-   "ask": "Is Tiny right that 5³ = 15?",
+   "ask": "Is Maha right that 5³ = 15?",
    "look_for": {
     "right": "False. The small 3 means 3 fives multiplied: 5 × 5 × 5 = 125.",
-    "mistake": "Agrees with Tiny: writes 15."
+    "mistake": "Agrees with Maha: writes 15."
    }
   },
   {

@@ -82,7 +82,7 @@ L = dict(
         dict(prompt="Which number is the whole?", svg=svg.part_whole(15, [9, 6], r=36), work=fr(f"The whole is {BOX}."),
              a="The whole is 15. The parts are 9 and 6.",
              notes="ASK: “Which circle is the whole?” (the big one, 15). “Which are the parts?” (9 and 6)."),
-        dict(prompt="Tiny says 4 is the whole. Is Tiny right? Circle Yes or No.", svg=svg.bar_model([16, 4], whole=20, unit=14, h=56, fs=26),
+        dict(prompt="Badr says 4 is the whole. Is Badr right? Circle Yes or No.", svg=svg.bar_model([16, 4], whole=20, unit=14, h=56, fs=26),
              work=choices(["Yes", "No"]), a="No. 20 is the whole. 4 is a part.",
              notes="ASK: “Where is the whole on a bar model?” (on top). 20 is the whole. 4 and 16 are parts."),
     ],
@@ -125,7 +125,7 @@ L["guide"] = guide(
     route=["The house is the whole: part or not a part?", "Bar model: whole 12, parts 4 and 8.", "Build a 6-cube tower in 2 colors: snap it into parts and back."],
     ido_watch=["<b>Calls the tree a part</b>: “Is it in the house?”", "<b>Mixes up whole and part on the model</b>: “The whole is on top.”"],
     talk="Partner A points to the whole, partner B points to a part and says the stem. Swap.",
-    wedo_watch=["<b>Agrees with Tiny</b> (4 is the whole): “Where is the whole on a bar model?”", "<b>Calls the whole a part</b>: “Which bar holds all of it?”"],
+    wedo_watch=["<b>Agrees with Badr</b> (4 is the whole): “Where is the whole on a bar model?”", "<b>Calls the whole a part</b>: “Which bar holds all of it?”"],
     stuck="Use a real object (an orange and one slice), then go back to the picture.",
     indep="Check every student's first ★ problem within 2 minutes. Cubes and a part-whole mat on the tables.",
     skip="Protect: find the whole and the parts on a model. Leave the explain and tower problems for later.",
@@ -166,8 +166,8 @@ finish(L, {
           "Partners say the stem.", "Point to each part in the picture.", "Circling bird. Response: “Can it fly away? Then it is not a part.”", tools=[PW("tree", ["leaf", "trunk"])]),
         N("In this problem we read a part-whole model.", "The big circle is the whole (15); the small circles are the parts (9 and 6).", ["Whole: 15.", "Parts: 9 and 6.", "Write them."],
           "Frame: “The whole is ___.”", "Cubes: 9 and 6 make 15.", "Writing 9 as the whole. Response: “Which circle holds all of it?”", tools=[PW(15, [9, 6])]),
-        N("In this problem we check Tiny: 4 is the whole.", "The whole is on top of a bar model: 20. 4 and 16 are parts.", ["Find the top bar: 20.", "4 is under it: a part.", "Circle No."],
-          "Frame: “Tiny is not right because ___.”", "Build 20 with cubes: 16 and 4.", "Agreeing with Tiny. Response: “Is 4 all of it?”", tools=[BAR(20, [16, 4])]),
+        N("In this problem we check Badr: 4 is the whole.", "The whole is on top of a bar model: 20. 4 and 16 are parts.", ["Find the top bar: 20.", "4 is under it: a part.", "Circle No."],
+          "Frame: “Badr is not right because ___.”", "Build 20 with cubes: 16 and 4.", "Agreeing with Badr. Response: “Is 4 all of it?”", tools=[BAR(20, [16, 4])]),
     ],
     "youdo": [
         N("In this problem we find the parts of a car.", "Wheels, doors and windows are in the car; a house is not.", ["1. The car is the whole.", "2. Ask: is it in the car?", "3. Circle wheel, door, window."],
@@ -383,7 +383,7 @@ set_nopencil(L, {
     "wedo": [
         dict(mode='tap', card='word', prompt='Point to the parts of the tree.', choices=['leaf', 'trunk', 'bird', 'cloud'], answers=['leaf', 'trunk'], correct_when='Points to leaf, trunk', tool={'k': 'partwhole', 'whole': 'tree', 'parts': ['leaf', 'trunk']}),
         dict(mode='hold_up', card='fingers', prompt='Show the answer on your fingers or a card.', choices=[5, 6, 7], answer=6, correct_when='Shows 6 (fingers or the 6 card): The whole is 15. The parts are 9 and 6.', tool={'k': 'partwhole', 'whole': 15, 'parts': [9, 6]}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. 20 is the whole. 4 is a part.', tool={'k': 'partwhole', 'whole': 20, 'parts': [2, 18]}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Badr right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. 20 is the whole. 4 is a part.', tool={'k': 'partwhole', 'whole': 20, 'parts': [2, 18]}),
     ],
     "youdo": [
         dict(mode='tap', card='word', prompt='Point to the parts of the car.', choices=['wheel', 'door', 'house', 'window'], answers=['wheel', 'door', 'window'], correct_when='Points to wheel, door, window', tool={'k': 'partwhole', 'whole': 'car', 'parts': ['wheel', 'door']}),

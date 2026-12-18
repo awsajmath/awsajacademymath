@@ -352,7 +352,7 @@
    "Write 1 for the ten, then 8 for the ones.",
    "So circle False. It shows 18."
   ],
-  "why": "Tiny wrote 10 and then 8. The 1 already means the ten.",
+  "why": "Khawla wrote 10 and then 8. The 1 already means the ten.",
   "say": [
    "1 ten and 8 ones.",
    "Write 1, then 8.",

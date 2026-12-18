@@ -137,7 +137,7 @@
   "answer": "It is a quadrilateral."
  },
  "wedo-2": {
-  "goal": "We decide: if Tiny is right that only shape A is a hexagon.",
+  "goal": "We decide: if Esraa is right that only shape A is a hexagon.",
   "steps": [
    "Count the sides of A: 6.",
    "Count the sides of B: 6.",

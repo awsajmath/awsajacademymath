@@ -69,7 +69,7 @@ L = dict(
              a="Any 7 whole squares joined side to side, for example a row of 4 and a row of 3."),
         dict(prompt="Shade more squares. Make the area 11 square units.", svg=W(gmap(S_W2, cell=40)),
              work=fr("Shade {B} more squares."), a="5 more squares (6 + 5 = 11)"),
-        dict(prompt="Tiny says: “My 4 squares make 1 shape.” Is Tiny right? Explain.", svg=_diag(),
+        dict(prompt="Rashid says: “My 4 squares make 1 shape.” Is Rashid right? Explain.", svg=_diag(),
              work=yes_no() + lines(1), a="No. The squares only touch at the corners. Squares must join on a full side."),
         dict(wide=True, prompt="Circle all the shapes with an area of 10 square units.",
              svg=shapes(["#####", "#####"], ["##", "##", "##", "##"], ["####", "##  ", "####"], ["###", "###", "###"],
@@ -128,7 +128,7 @@ L["guide"] = {
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Square tiles and squared paper on every desk.</p>
 <h4>Skip if overloaded</h4><p>Protect: draw and finish shapes with a given area. Leave Tamim and Wafa (★★★) until making shapes is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>3 shaded, shade 5 more to make 8: counts on from what is there.</li><li>Draw an area of 5: makes a shape of whole squares.</li></ul>
-<h4>Show call</h4><p>Show Tiny's corner squares. “Is this 1 shape? How do you know?” (No: they must share a side.)</p>""",
+<h4>Show call</h4><p>Show Rashid's corner squares. “Is this 1 shape? How do you know?” (No: they must share a side.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“There are ___ squares inside the shape. The area of the shape is ___ square units.” “The shapes are different, but the area is the same.”</p><h4>Support</h4><p>Square tiles, squared paper, colored pencils.</p>""",
 }
@@ -168,10 +168,10 @@ for p, g in zip(L["wedo"], [
     _gd(intro="In this problem we shade more squares to make 11.", point="6 squares are shaded. 6 + 5 = 11, so shade 5 more.",
         say="“How many are shaded now? How many more to make 11?”", ell="Frame: “6 and ___ more make 11.”",
         tier2="Count on from 6 as you shade: 7, 8, 9, 10, 11.", watch="Shading 11 more. Response: “Count the shaded squares first.”", tools=[GR(7, 5)]),
-    _gd(intro="In this problem we check Tiny's shape.", point="Squares that touch only at a corner do not make 1 shape. Squares must share a full side.",
-        say="“Put your finger on a side. Is it shared?”", student="“Tiny is not right. The squares only touch at the corners.”",
+    _gd(intro="In this problem we check Rashid's shape.", point="Squares that touch only at a corner do not make 1 shape. Squares must share a full side.",
+        say="“Put your finger on a side. Is it shared?”", student="“Rashid is not right. The squares only touch at the corners.”",
         ell="Teach “corner” and “side”: point to each on a tile.", tier2="Try to slide 2 tiles that touch at a corner: they come apart.",
-        watch="Agreeing with Tiny. Response: “Can you trace the outline without lifting your pencil from a side?”", tools=[GR(4, 4)]),
+        watch="Agreeing with Rashid. Response: “Can you trace the outline without lifting your pencil from a side?”", tools=[GR(4, 4)]),
     _gd(intro="In this problem we find all the shapes with an area of 10.", point="a covers 10 and c covers 10. b covers 8, d covers 9.",
         say="“Count each shape. Circle every 10.”", ell="Teach “all”: there can be more than 1.", tier2="Write the count under each shape.",
         watch="Circling only a. Response: “Check every shape. Is there another 10?”", tools=[GR(5, 3)]),

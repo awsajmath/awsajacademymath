@@ -305,11 +305,11 @@
   "answer": "4 balls are circled. 5 are not circled."
  },
  "wedo-3": {
-  "goal": "We decide: is Tiny done after circling 1 frog?",
+  "goal": "We decide: is Ebtisam done after circling 1 frog?",
   "steps": [
    "Circle 5 means 5 frogs in one ring.",
    "Count 5 frogs: 1, 2, 3, 4, 5.",
-   "Tiny's ring has only 1 frog.",
+   "Ebtisam's ring has only 1 frog.",
    "So circle False. Draw 1 ring around 5 frogs."
   ],
   "why": "1 frog in the ring is not 5 frogs.",
@@ -318,7 +318,7 @@
    "Count 1 to 5.",
    "Circle False."
   ],
-  "answer": "False. Tiny circled only 1 frog. Circle a group of 5 frogs."
+  "answer": "False. Ebtisam circled only 1 frog. Circle a group of 5 frogs."
  },
  "youdo-7": {
   "goal": "We decide: is Noor right to say \"I have 4 cubes\"?",

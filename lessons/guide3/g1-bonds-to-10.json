@@ -10,7 +10,7 @@
   {"n": 8, "say": "Count the red, then count the yellow.", "ask": "How many red counters are there?", "look_for": {"right": "7 + 3 = 10", "mistake": "Counts one counter twice and writes 7 + 4."}},
   {"n": 9, "say": "One part goes down and the other goes up.", "ask": "What goes with 9 to make 10?", "look_for": {"right": "1, 2, 3 (then 6 + 4, 5 + 5 ...)", "mistake": "Writes 19, adding 9 and 10."}},
   {"n": 10, "say": "Find the number that makes each one 10.", "ask": "What goes with 8 to make 10?", "look_for": {"right": "2, 1, 5", "mistake": "Writes 18, adding 8 and 10."}},
-  {"n": 11, "say": "1 + 0 is only 1, not 10.", "ask": "What goes with 1 to make 10?", "look_for": {"right": "9. 1 + 0 is 1, not 10.", "mistake": "Writes 0 like Tiny."}},
+  {"n": 11, "say": "1 + 0 is only 1, not 10.", "ask": "What goes with 1 to make 10?", "look_for": {"right": "9. 1 + 0 is 1, not 10.", "mistake": "Writes 0 like Dalal."}},
   {"n": 12, "say": "10 is the whole, and 8 is one part.", "ask": "What goes with 8 to make 10?", "look_for": {"right": "2", "mistake": "Writes 18, adding 8 and 10."}},
   {"n": 13, "say": "Use the bond to 10 to help.", "ask": "What is the answer to each one?", "look_for": {"right": "10, 7", "mistake": "Writes 13 for 10 − 3: adds when the sign says take away."}},
   {"n": 14, "say": "Start at 1 star and go as far as you can.", "ask": "What goes with 6 to make 10?", "look_for": {"right": "1: 4 · 2: 8 · 3: 8, 3, 6", "mistake": "Draws too many counters and goes past 10."}},

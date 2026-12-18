@@ -12,7 +12,7 @@
   {"n": 10, "say": "Check each corner with the checker.", "ask": "How many right angles does the rectangle have?", "look_for": {"right": "4", "mistake": "Writes 2: counts only the bottom corners."}},
   {"n": 11, "say": "Check each angle with the checker.", "ask": "Which are right angles?", "look_for": {"right": "A and C", "mistake": "Misses C: thinks a turned angle is not a right angle."}},
   {"n": 12, "say": "Check each corner with the checker.", "ask": "How many right angles does the shape have?", "look_for": {"right": "2 (the 2 bottom corners)", "mistake": "Writes 5: counts every corner, not only the square ones."}},
-  {"n": 13, "say": "Put the checker on the corner of the turned angle.", "ask": "Is Tiny right?", "look_for": {"right": "No. It is still a quarter turn. The checker fits.", "mistake": "Circles Yes: thinks a turned angle is not a right angle."}},
+  {"n": 13, "say": "Put the checker on the corner of the turned angle.", "ask": "Is Eman right?", "look_for": {"right": "No. It is still a quarter turn. The checker fits.", "mistake": "Circles Yes: thinks a turned angle is not a right angle."}},
   {"n": 14, "say": "Start at the first star and go as far as you can.", "ask": "Is this a right angle?", "look_for": {"right": "Yes", "mistake": "Circles No: the angle is turned, so it does not look square."}},
   {"n": 15, "say": "Put the checker on the corner.", "ask": "Is this a right angle?", "look_for": {"right": "No. It is smaller than a right angle.", "mistake": "Circles Yes: does not check the angle with the checker."}},
   {"n": 16, "say": "Check each corner with the checker.", "ask": "How many right angles does the square have?", "look_for": {"right": "4", "mistake": "Writes 2: counts only the bottom corners."}},

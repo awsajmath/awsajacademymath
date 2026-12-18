@@ -423,6 +423,36 @@
   // ------------------------------------------------------------ context lines (checked lists)
   var NAMES = ['Omar', 'Noor', 'Mariam', 'Ali', 'Fatima', 'Hamad', 'Aisha', 'Yousef', 'Sara', 'Khalid', 'Maha', 'Saad'];
   function storyName(r) { return pick(r, NAMES); }
+  // The find-the-mistake character (Tim, 18 Dec: no more "Tiny"; a local first name). The same 36 names, in the same
+  // order, as lessons/_kit/tiny_names.py (boy, girl, boy, girl ...). The types still write "Tiny" in their text as a
+  // placeholder; mistakeName() picks the problem's name from its own numbers (no draw from the problem's random
+  // numbers, so every number and version code stays the same) and nameMistakes() writes it all through the problem
+  // (story, question, steps, key). Option A: set MISTAKE_FIXED = 'Hamad' (any name) for one fixed name everywhere.
+  var MISTAKE_NAMES = ['Ahmed', 'Amal', 'Badr', 'Amna', 'Bilal', 'Asma', 'Dawood', 'Dalal', 'Dhiyab', 'Dana', 'Faisal', 'Ebtisam',
+    'Hamad', 'Eman', 'Jaber', 'Esraa', 'Jassim', 'Fatima', 'Laith', 'Joud', 'Luay', 'Khadija', 'Majid', 'Khawla', 'Nasser', 'Lulwa',
+    'Rashid', 'Maha', 'Saad', 'Nouf', 'Talal', 'Rania', 'Tamim', 'Reem', 'Tariq', 'Wafa'];
+  var MISTAKE_FIXED = null;
+  function mistakeName(seedText, text) {
+    if (MISTAKE_FIXED) return MISTAKE_FIXED;
+    var i = fnv(String(seedText)) % MISTAKE_NAMES.length;
+    for (var k = 0; k < MISTAKE_NAMES.length; k++) {
+      var n = MISTAKE_NAMES[(i + k) % MISTAKE_NAMES.length];
+      if (!text || !new RegExp('\\b' + n + '\\b').test(text)) return n;   // never a name the problem already uses
+    }
+    return MISTAKE_NAMES[i];
+  }
+  function mapStrings(o, fn) {
+    if (typeof o === 'string') return fn(o);
+    if (Array.isArray(o)) return o.map(function (x) { return mapStrings(x, fn); });
+    if (o && typeof o === 'object') { var c = {}; Object.keys(o).forEach(function (k) { c[k] = mapStrings(o[k], fn); }); return c; }
+    return o;
+  }
+  function nameMistakes(type, core, values) {
+    var all = JSON.stringify(core);
+    if (!/\bTiny\b/.test(all)) return core;
+    var name = mistakeName(type + '|' + stable(values), all.replace(/\bTiny\b/g, ''));
+    return mapStrings(core, function (s) { return s.replace(/\bTiny\b/g, name); });
+  }
 
   // ------------------------------------------------------------ problem types
   var T = {};
@@ -1222,8 +1252,9 @@
     });
     return bad ? null : out;
   }
-  function finish(type, P, level, tierIdx, code, core) {
+  function finish(type, P, level, tierIdx, code, core, values) {
     if (P.lead) { var ld = leadText(P.lead, core.meta); if (ld) core = Object.assign({}, core, { prompt: ld }); }
+    core = nameMistakes(type, core, values);   // the lesson's lead may say "Tiny" too, so after it
     var a = answerFrom(core.ans, core.join);
     var p = {
       type: type, grade: P.grade, gradeLabel: (core.meta && core.meta.gradeLabel) || T[type].gradeLabel || GRADE_LABEL[P.grade], level: level, tier: tierIdx, code: code,
@@ -1314,7 +1345,7 @@
     var r = makeRng([type, stable(rk), level, code]);
     for (var tries = 0; tries < 60; tries++) {
       var v = T[type].pick(r, t, P), core = T[type].build(v, P);
-      var p = finish(type, P, level, lt.index, code, core);
+      var p = finish(type, P, level, lt.index, code, core, v);
       p.canEasier = lt.index > 0;
       if (P.avoid && P.avoid.indexOf(sig(p)) >= 0) continue;
       if (!leaks(p)) { p.values = v; p.canEasier = lt.index > 0; p.canHarder = lt.index < lt.list.length - 1; return p; }
@@ -1324,7 +1355,7 @@
   // The lesson's own problem, drawn by the same engine (Original).
   function build(type, params, values) {
     var P = norm(params); P.story = false;
-    var core = T[type].build(values, P), p = finish(type, P, 'original', P.tier != null ? P.tier : null, 'original', core);
+    var core = T[type].build(values, P), p = finish(type, P, 'original', P.tier != null ? P.tier : null, 'original', core, values);
     p.values = values; p.canEasier = canEasier(type, P); p.canHarder = canHarder(type, P);
     return p;
   }
@@ -1333,8 +1364,9 @@
     p.example = true; p.title = 'Example: watch first';
     return p;
   }
-  // a choice problem with no frame keeps its claim in the story (Tiny says: "..."), so the story counts there
-  function sig(p) { return p.type + '|' + p.prompt + '|' + p.frame + '|' + p.answer + (p.choices ? '|' + p.choices.items.join(';') + '|' + p.picture + (p.frame ? '' : '|' + p.story) : ''); }
+  // a choice problem with no frame keeps its claim in the story (Saad says: "..."), so the story counts there
+  // a rows card (True or False on each line) is told apart by its lines too: two cards with new sentences are new problems
+  function sig(p) { return p.type + '|' + p.prompt + '|' + p.frame + '|' + p.answer + (p.choices ? '|' + p.choices.items.join(';') + '|' + p.picture + (p.frame ? '' : '|' + p.story) + (p.choices.rows ? '|' + p.choices.rows.map(function (x) { return x.text; }).join(';') : '') : ''); }
 
   // items: [{type, params, level?}] ; opts: {count: 4..12, level: same|easier|harder|mixed, layout: mixed|sections}
   function practicePage(items, opts, seed) {
@@ -1390,7 +1422,7 @@
   // { label, grades, defaults, tiers(P), pick(r, tier, P), build(values, P), defaultTier?, demo? }.
   // build() returns { prompt, story?, frame?, picture?, focus?, ans: [strings], join?, leak?, steps, mistake, meta, choices? }.
   // demo: [{ label, params, values, src }] adds the type to demo.html (Original is Regen.build(type, params, values)).
-  // CPV problem families (true or false, Tiny's mistakes, matching, sorting, estimating, story banks) live in
+  // CPV problem families (true or false, find the mistake, matching, sorting, estimating, story banks) live in
   // lessons/regen/types/<family>.js, with their solvers in <family>_solve.js (run by regen_test.js).
   Regen.register = function (type, def) {
     if (T[type]) throw new Error('Type already registered: ' + type);
@@ -1399,7 +1431,8 @@
   Regen.kit = {
     ri: ri, pick: pick, shuffle: shuffle, mulberry: mulberry, fnv: fnv, fmt: fmt, fmtDec: fmtDec, words: words,
     nd: nd, digitAt: digitAt, randD: randD, gi: gi, PLACE: PLACE, PLACE1: PLACE1, PLACE_SHORT: PLACE_SHORT, PV_COLOR: PV_COLOR,
-    unitWord: unitWord, storyName: storyName, NAMES: NAMES, OBJECTS: OBJECTS, answerFrom: answerFrom, numBox: numBox,
+    unitWord: unitWord, storyName: storyName, NAMES: NAMES, MISTAKE_NAMES: MISTAKE_NAMES, mistakeName: mistakeName,
+    nameMistakes: nameMistakes, OBJECTS: OBJECTS, answerFrom: answerFrom, numBox: numBox,
     svgWrap: svgWrap, blocks: blocks, counters: counters, numPicture: numPicture, tenFrames: tenFrames, rowsOf: rowsOf,
     scatter: scatter, numberLine: numberLine, hopsChart: hopsChart, placeDigits: placeDigits, pvChart: pvChart,
     track: track, sideBySide: sideBySide, decStr: decStr, LETTERS: LETTERS, roundTo: roundTo, GRADE_LABEL: GRADE_LABEL

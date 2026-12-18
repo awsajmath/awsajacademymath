@@ -111,11 +111,11 @@
   },
   {
    "n": 13,
-   "say": "Let's check Tiny's denominator.",
-   "ask": "Is Tiny right?",
+   "say": "Let's check Maha's denominator.",
+   "ask": "Is Maha right?",
    "look_for": {
     "right": "No. 5 × 1/10 = 5/10 m. The denominator stays 10.",
-    "mistake": "Agrees with Tiny: multiplies the denominator too."
+    "mistake": "Agrees with Maha: multiplies the denominator too."
    }
   },
   {
