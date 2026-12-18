@@ -37,6 +37,8 @@ def wording(t, text, answer="", pic=(), P=None):
         if n == 3:
             Q["nch"] = 3
         Q["key"] = cs.size_key(text[:m.start()]) or (P or {}).get("key")
+    if t == "fractions_make_whole" and text.startswith("Shade more parts to make 1 whole."):
+        Q.update(tier=2, key=None)  # the bar with some parts shaded: n/d + []/d = 1
     if t == "fractions_line_fill":
         pt = _pic_text(pic)
         nums = pt.split()

@@ -531,7 +531,7 @@ const solve = {
     return { answer: [String(ans)], score: [0, terms.length, p.picture ? 0 : 1] };
   },
   fractions_make_whole(p, H) {
-    const DEN = { half: 2, halves: 2, third: 3, thirds: 3, quarter: 4, quarters: 4, fifth: 5, fifths: 5, sixth: 6, sixths: 6, seventh: 7, sevenths: 7, eighth: 8, eighths: 8 };
+    const DEN = { half: 2, halves: 2, third: 3, thirds: 3, quarter: 4, quarters: 4, fourth: 4, fourths: 4, fifth: 5, fifths: 5, sixth: 6, sixths: 6, seventh: 7, sevenths: 7, eighth: 8, eighths: 8 };
     let m = /^\[\] (\w+) = one whole$/.exec(p.frame);
     if (m) { const b = readBar(H, p.picture, 'bar0'); H.ok(b.d === DEN[m[1]] && b.blue === b.d, 'fractions_make_whole: all the parts are shaded'); return { answer: [String(b.d)], score: [0, 0] }; }
     m = /^(\d+) (\w+) \+ \[\] more = one whole$/.exec(p.frame);

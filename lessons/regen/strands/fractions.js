@@ -133,7 +133,7 @@
     return core;
   }
   function bandD(d) { return d <= 2 ? 0 : d <= 4 ? 1 : d <= 6 ? 2 : d <= 8 ? 3 : d <= 10 ? 4 : 5; }
-  var NAMES_DEN = { 2: 'halves', 3: 'thirds', 4: 'quarters', 5: 'fifths', 6: 'sixths', 7: 'sevenths', 8: 'eighths', 9: 'ninths', 10: 'tenths', 11: 'elevenths', 12: 'twelfths' };
+  var NAMES_DEN = { 2: 'halves', 3: 'thirds', 4: 'fourths', 5: 'fifths', 6: 'sixths', 7: 'sevenths', 8: 'eighths', 9: 'ninths', 10: 'tenths', 11: 'elevenths', 12: 'twelfths' };
   function denWord(d) { return NAMES_DEN[d] || 'parts'; }
   function properK(r, d, unit) { if (unit) return 1; for (var t = 0; t < 50; t++) { var k = ri(r, 2, d - 1); if (gcd(k, d) === 1 || t > 30) return k; } return d - 1; }
 
@@ -1700,7 +1700,7 @@
   });
 
   // ================================================================ 34. make 1 whole with fractions
-  function unitWords(k, d) { var w = denWord(d); return k === 1 ? { 2: 'half', 3: 'third', 4: 'quarter' }[d] || w.replace(/s$/, '') : w; }
+  function unitWords(k, d) { var w = denWord(d); return k === 1 ? { 2: 'half', 3: 'third', 4: 'fourth' }[d] || w.replace(/s$/, '') : w; }
   reg('fractions_make_whole', {
     label: 'Make 1 whole with fractions', grades: ['G2', 'G3', 'G4'], defaults: { G2: 1, G3: 2, G4: 3 },
     tiers: function () {
