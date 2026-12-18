@@ -3,7 +3,7 @@
 //  - order top to bottom: the strand assessment (1 Before the unit) first, then one card per grade from PK4 to Grade 5,
 //    each with 2 First day (rung pre-assessment), its lessons in chain order, then 3 Last day · STOP (rung post-assessment)
 //  - a grade marker on the left of each grade; every lesson row has the grade's colour as its side bar and a tinted card
-//  - every lesson row: the grade level row (Tim 16 Dec): PDF (when the lesson has one), Slides, Print, Group, HW, Extra Practice,
+//  - every lesson row: the grade level row (Tim 16 Dec): PDF (when the lesson has one), Slides, Print, Fluency (lessons with a fluency level), Group, HW, Extra Practice, Answer key,
 //    More resources (the big panel under the row); no Parts
 //  - every button is clicked: every link it opens resolves (local files exist on disk and answer 200 from the server;
 //    outside links are well-formed https URLs); every paperclip opens its pop-up, and every link in them is
@@ -81,7 +81,9 @@ async function linkOk(href) {
       bo: [...r.querySelectorAll('.pwl-bo a')].map(a => a.href) })));
     const built = rows.filter(r => !r.none);
     ok(built.length > 10, `${L}: ${built.length} lesson rows`);
-    const want = btns => { const x = btns.filter(t => t !== 'PDF'); return x.join(',') === 'Slides,Print,Group,HW,Extra Practice,More' && (btns[0] === 'PDF' ? btns.length === 7 : true); };
+    // Tim 17-18 Dec: Answer key (with the PDF) and the daily Fluency chip (on lessons with a fluency level, home/nf_index.json)
+    const want = btns => { const pdf = btns[0] === 'PDF', x = btns.filter(t => t !== 'PDF' && t !== 'Answer key' && t !== 'Fluency · 2 min');
+      return x.join(',') === 'Slides,Print,Group,HW,Extra Practice,More' && (pdf === btns.includes('Answer key')) && (!btns.includes('Fluency · 2 min') || btns[btns.indexOf('Print') + 1] === 'Fluency · 2 min'); };
     const badRows = built.filter(r => !want(r.btns));
     ok(!badRows.length, `${L}: every row has PDF, Slides, Print, Group, HW, Extra Practice and More resources, in that order (${badRows.slice(0, 2).map(r => r.id + ':' + r.btns.join('|')).join('; ')})`);
     // click every link button: a capturing listener records where it goes (and stops the new tab), then the link is checked

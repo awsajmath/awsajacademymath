@@ -1247,6 +1247,9 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
     let k = 0; const ft = setInterval(() => { fitTitle(); if (++k > 20) clearInterval(ft); }, 750);
     if (window.ResizeObserver) { const ro = new ResizeObserver(() => fitTitle()); const w = setInterval(() => { const h = $('aphdr'); if (h) { [...h.children].forEach(c => ro.observe(c)); clearInterval(w); } }, 500); }
     let n = 0; if (place()) return; const t = setInterval(() => { if (place() || ++n > 30) clearInterval(t); }, 300); }
+  // ?nf=1 (the site's lesson rows, the "Fluency · 2 min" chip): open on This lesson's mix once the header button is in
+  if (slug && /[?&]nf=1(&|$)/.test(location.search)) { let w = 0; const t = setInterval(() => { if (!($('apNF') || $('navNF')) && ++w < 40) return; clearInterval(t);
+    picks = []; open('mix'); try { history.replaceState(history.state, '', location.pathname + location.hash); } catch (e) { } }, 250); }
   window.AwsajNF = { open, close, facts: (ps, n) => facts(ps || picks, n || 10), loadV, factHTML, plain, notesSVG, fracSVG, gPic };
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
 })();
