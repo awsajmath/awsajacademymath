@@ -13,5 +13,66 @@
    "4 + 3 = 7."
   ],
   "answer": "4 + 3 = 7."
+ },
+ "warm-0": {
+  "goal": "We find: how many dots?",
+  "steps": [
+   "Touch each dot once.",
+   "Say 1 number for each: 1, 2, 3, 4, 5, 6.",
+   "Keep going: 7, 8, 9.",
+   "So there are 9 dots."
+  ],
+  "why": "One touch, one number. The last number we said was 9.",
+  "say": [
+   "Touch each dot once.",
+   "Say 1 number for each.",
+   "There are 9 dots."
+  ],
+  "answer": "There are 9 dots."
+ },
+ "pre-0": {
+  "goal": "We find: how many birds?",
+  "steps": [
+   "Touch each bird once.",
+   "Say 1 number for each: 1, 2, 3, 4, 5.",
+   "So there are 5 birds."
+  ],
+  "why": "One touch, one number. The last number we said was 5.",
+  "say": [
+   "Touch each bird once.",
+   "Say 1 number for each.",
+   "There are 5 birds."
+  ],
+  "answer": "There are 5 birds."
+ },
+ "pre-1": {
+  "goal": "We find: how many apples?",
+  "steps": [
+   "Touch each apple once.",
+   "Say 1 number for each: 1, 2, 3, 4.",
+   "So there are 4 apples."
+  ],
+  "why": "One touch, one number. The last number we said was 4.",
+  "say": [
+   "Touch each apple once.",
+   "Say 1 number for each.",
+   "There are 4 apples."
+  ],
+  "answer": "There are 4 apples."
+ },
+ "pre-2": {
+  "goal": "We find: how many dogs?",
+  "steps": [
+   "Touch each dog once.",
+   "Say 1 number for each: 1, 2, 3, 4, 5, 6.",
+   "So there are 6 dogs."
+  ],
+  "why": "One touch, one number. The last number we said was 6.",
+  "say": [
+   "Touch each dog once.",
+   "Say 1 number for each.",
+   "There are 6 dogs."
+  ],
+  "answer": "There are 6 dogs."
  }
 }

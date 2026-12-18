@@ -340,5 +340,20 @@
    "Back is 1 less."
   ],
   "answer": "1 more is 15. 1 less is 13."
+ },
+ "warm-0": {
+  "goal": "We find: how many counters?",
+  "steps": [
+   "The top row is full: 5.",
+   "Count on along the bottom row: 6, 7, 8, 9.",
+   "So there are 9 counters."
+  ],
+  "why": "5 on top and 4 more on the bottom make 9.",
+  "say": [
+   "The top row is 5.",
+   "Count on along the bottom.",
+   "There are 9 counters."
+  ],
+  "answer": "There are 9 counters."
  }
 }

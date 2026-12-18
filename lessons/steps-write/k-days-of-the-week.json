@@ -60,5 +60,36 @@
    "A week has 7 days."
   ],
   "answer": "There are 7 days in a week."
+ },
+ "warm-0": {
+  "goal": "We find: how many apples?",
+  "steps": [
+   "Touch each apple once.",
+   "Say 1 number for each: 1, 2, 3, 4, 5, 6.",
+   "Keep going: 7, 8, 9.",
+   "So there are 9 apples."
+  ],
+  "why": "One touch, one number. The last number we said was 9.",
+  "say": [
+   "Touch each apple once.",
+   "Say 1 number for each.",
+   "There are 9 apples."
+  ],
+  "answer": "There are 9 apples."
+ },
+ "pre-2": {
+  "goal": "We find: how many stars?",
+  "steps": [
+   "Touch each star once.",
+   "Say 1 number for each: 1, 2, 3, 4, 5, 6, 7.",
+   "So there are 7 stars."
+  ],
+  "why": "One touch, one number. The last number we said was 7.",
+  "say": [
+   "Touch each star once.",
+   "Say 1 number for each.",
+   "There are 7 stars."
+  ],
+  "answer": "There are 7 stars."
  }
 }

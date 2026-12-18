@@ -322,5 +322,20 @@
    "1 less than 41 is 40."
   ],
   "answer": "1 more than 36 is 37, and 1 less than 41 is 40."
+ },
+ "warm-0": {
+  "goal": "We find: how many cars?",
+  "steps": [
+   "Touch each car once.",
+   "Say 1 number for each: 1, 2, 3, 4, 5, 6.",
+   "So there are 6 cars."
+  ],
+  "why": "One touch, one number. The last number we said was 6.",
+  "say": [
+   "Touch each car once.",
+   "Say 1 number for each.",
+   "There are 6 cars."
+  ],
+  "answer": "There are 6 cars."
  }
 }

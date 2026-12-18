@@ -319,5 +319,35 @@
    "The circle is on the right."
   ],
   "answer": "The circle is on the right."
+ },
+ "warm-0": {
+  "goal": "We find: how many counters?",
+  "steps": [
+   "Touch each counter once.",
+   "Say 1 number for each: 1, 2, 3, 4, 5.",
+   "So there are 5 counters."
+  ],
+  "why": "One touch, one number. The last number we said was 5.",
+  "say": [
+   "Touch each counter once.",
+   "Say 1 number for each.",
+   "There are 5 counters."
+  ],
+  "answer": "There are 5 counters."
+ },
+ "pre-0": {
+  "goal": "We find: how many counters?",
+  "steps": [
+   "Touch each counter once.",
+   "Say 1 number for each: 1, 2, 3.",
+   "So there are 3 counters."
+  ],
+  "why": "One touch, one number. The last number we said was 3.",
+  "say": [
+   "Touch each counter once.",
+   "Say 1 number for each.",
+   "There are 3 counters."
+  ],
+  "answer": "There are 3 counters."
  }
 }

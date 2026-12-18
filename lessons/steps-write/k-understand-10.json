@@ -46,5 +46,22 @@
    "6 − 2 = 4."
   ],
   "answer": "6 − 2 = 4."
+ },
+ "youdo-3": {
+  "goal": "We find: how many apples?",
+  "steps": [
+   "Touch each apple once.",
+   "Say 1 number for each: 1, 2, 3, 4, 5, 6.",
+   "Keep going: 7, 8, 9, 10.",
+   "The last number you say is how many.",
+   "So there are 10 apples."
+  ],
+  "why": "One touch, one number. The last number we said was 10.",
+  "say": [
+   "Touch each apple once.",
+   "Say 1 number for each.",
+   "There are 10 apples."
+  ],
+  "answer": "There are 10 apples."
  }
 }

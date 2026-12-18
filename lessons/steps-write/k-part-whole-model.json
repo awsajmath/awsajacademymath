@@ -220,5 +220,20 @@
    "The other part is 4."
   ],
   "answer": "The other part is 4."
+ },
+ "pre-0": {
+  "goal": "We find: how many counters?",
+  "steps": [
+   "Touch each counter once.",
+   "Say 1 number for each: 1, 2, 3, 4, 5, 6.",
+   "So there are 6 counters."
+  ],
+  "why": "One touch, one number. The last number we said was 6.",
+  "say": [
+   "Touch each counter once.",
+   "Say 1 number for each.",
+   "There are 6 counters."
+  ],
+  "answer": "There are 6 counters."
  }
 }

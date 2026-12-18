@@ -14,5 +14,20 @@
    "The triangle is in the middle."
   ],
   "answer": "The triangle is in the middle."
+ },
+ "warm-0": {
+  "goal": "We find: how many dots?",
+  "steps": [
+   "Touch each dot once.",
+   "Say 1 number for each: 1, 2, 3, 4, 5, 6.",
+   "So there are 6 dots."
+  ],
+  "why": "One touch, one number. The last number we said was 6.",
+  "say": [
+   "Touch each dot once.",
+   "Say 1 number for each.",
+   "There are 6 dots."
+  ],
+  "answer": "There are 6 dots."
  }
 }

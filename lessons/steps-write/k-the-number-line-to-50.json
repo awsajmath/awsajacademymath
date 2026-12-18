@@ -298,5 +298,21 @@
    "20 and 30."
   ],
   "answer": "The missing numbers are 20 and 30. It goes up in 10s."
+ },
+ "warm-0": {
+  "goal": "We find: how many cars?",
+  "steps": [
+   "Touch each car once.",
+   "Say 1 number for each: 1, 2, 3, 4, 5, 6.",
+   "Keep going: 7, 8.",
+   "So there are 8 cars."
+  ],
+  "why": "One touch, one number. The last number we said was 8.",
+  "say": [
+   "Touch each car once.",
+   "Say 1 number for each.",
+   "There are 8 cars."
+  ],
+  "answer": "There are 8 cars."
  }
 }

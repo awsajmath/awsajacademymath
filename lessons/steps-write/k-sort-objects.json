@@ -32,5 +32,35 @@
    "The rule is shape."
   ],
   "answer": "The rule is shape: circles in one hoop, triangles in the other."
+ },
+ "warm-0": {
+  "goal": "We find: how many stars?",
+  "steps": [
+   "Touch each star once.",
+   "Say 1 number for each: 1, 2, 3, 4.",
+   "So there are 4 stars."
+  ],
+  "why": "One touch, one number. The last number we said was 4.",
+  "say": [
+   "Touch each star once.",
+   "Say 1 number for each.",
+   "There are 4 stars."
+  ],
+  "answer": "There are 4 stars."
+ },
+ "youdo-8": {
+  "goal": "We find: how many in each group.",
+  "steps": [
+   "Count the green leaves: 1, 2, 3, 4.",
+   "Count the orange leaves: 1, 2, 3.",
+   "So there are 4 green leaves and 3 orange leaves."
+  ],
+  "why": "We counted each group by itself, from 1.",
+  "say": [
+   "Count each group.",
+   "Start at 1 each time.",
+   "4 green leaves and 3 orange leaves."
+  ],
+  "answer": "There are 4 green leaves and 3 orange leaves."
  }
 }

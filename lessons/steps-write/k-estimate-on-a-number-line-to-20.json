@@ -349,5 +349,20 @@
    "It goes after halfway."
   ],
   "answer": "Draw the arrow between 15 and 20, close to 20."
+ },
+ "warm-1": {
+  "goal": "We find: how many counters?",
+  "steps": [
+   "The top row is full: 5.",
+   "Count on along the bottom row: 6, 7.",
+   "So there are 7 counters."
+  ],
+  "why": "5 on top and 2 more on the bottom make 7.",
+  "say": [
+   "The top row is 5.",
+   "Count on along the bottom.",
+   "There are 7 counters."
+  ],
+  "answer": "There are 7 counters."
  }
 }

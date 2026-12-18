@@ -30,5 +30,21 @@
    "The triangle is in the middle."
   ],
   "answer": "The triangle is in the middle."
+ },
+ "warm-0": {
+  "goal": "We find: how many balls?",
+  "steps": [
+   "Touch each ball once.",
+   "Say 1 number for each: 1, 2, 3, 4, 5, 6.",
+   "Keep going: 7, 8.",
+   "So there are 8 balls."
+  ],
+  "why": "One touch, one number. The last number we said was 8.",
+  "say": [
+   "Touch each ball once.",
+   "Say 1 number for each.",
+   "There are 8 balls."
+  ],
+  "answer": "There are 8 balls."
  }
 }

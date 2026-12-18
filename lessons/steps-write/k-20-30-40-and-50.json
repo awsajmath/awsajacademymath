@@ -13,5 +13,20 @@
    "10, 9, 8, 7."
   ],
   "answer": "The next number is 7."
+ },
+ "warm-0": {
+  "goal": "We find: how many dots?",
+  "steps": [
+   "Touch each dot once.",
+   "Say 1 number for each: 1, 2, 3, 4, 5.",
+   "So there are 5 dots."
+  ],
+  "why": "One touch, one number. The last number we said was 5.",
+  "say": [
+   "Touch each dot once.",
+   "Say 1 number for each.",
+   "There are 5 dots."
+  ],
+  "answer": "There are 5 dots."
  }
 }

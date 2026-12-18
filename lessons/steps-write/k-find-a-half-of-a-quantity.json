@@ -249,5 +249,20 @@
    "6 + 6 = 12."
   ],
   "answer": "6 is half of 12."
+ },
+ "pre-0": {
+  "goal": "We find: how many stars?",
+  "steps": [
+   "Touch each star once.",
+   "Say 1 number for each: 1, 2, 3, 4, 5, 6.",
+   "So there are 6 stars."
+  ],
+  "why": "One touch, one number. The last number we said was 6.",
+  "say": [
+   "Touch each star once.",
+   "Say 1 number for each.",
+   "There are 6 stars."
+  ],
+  "answer": "There are 6 stars."
  }
 }

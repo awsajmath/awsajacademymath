@@ -235,5 +235,20 @@
    "5 are left."
   ],
   "answer": "Circle 5 counters, because each group of 5 is half of 10."
+ },
+ "pre-0": {
+  "goal": "We find: how many apples?",
+  "steps": [
+   "Touch each apple once.",
+   "Say 1 number for each: 1, 2, 3, 4, 5.",
+   "So there are 5 apples."
+  ],
+  "why": "One touch, one number. The last number we said was 5.",
+  "say": [
+   "Touch each apple once.",
+   "Say 1 number for each.",
+   "There are 5 apples."
+  ],
+  "answer": "There are 5 apples."
  }
 }
