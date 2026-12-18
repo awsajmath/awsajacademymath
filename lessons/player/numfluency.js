@@ -236,6 +236,12 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:non
 .nf .sln{font:400 clamp(22px,3.3vh,30px) Lexend;color:#38424D;text-align:center}.nf .scard .go{width:auto;padding:10px 54px;min-height:72px}
 .nf .n.back{background:#FFF1C9;color:#8A5A00;box-shadow:inset 0 0 0 2px #F6C96A}.nf .n.back .ic{width:18px;height:18px;stroke-width:2.6;transform:scaleX(-1)}
 .nf .again{position:absolute;left:50%;transform:translateX(-50%);top:18px;display:flex;align-items:center;gap:10px;background:#FFF4DC;color:#5A3D00;border:2px solid #F0D59A;border-radius:999px;padding:8px 26px;font:700 clamp(20px,2.7vh,26px) Lexend;white-space:nowrap}.nf .again .ic{width:1.1em;height:1.1em;stroke-width:2.6;transform:scaleX(-1)}.nf .again.low{top:70px}
+.nf .bigov{position:absolute;inset:0;z-index:20;background:rgba(28,39,51,.35);display:flex;align-items:center;justify-content:center;cursor:pointer}
+.nf .bigc{position:relative;background:#fff;border:3px solid #F6C96A;border-radius:22px;box-shadow:0 18px 50px rgba(0,0,0,.25);padding:34px 56px 22px;max-width:88%;max-height:92%;overflow:auto;display:flex;flex-direction:column;align-items:center;gap:16px}
+.nf .bigc>.n{position:absolute;top:16px;left:16px;width:56px;height:56px;font-size:26px}
+.nf .bigq{font:700 120px/1.1 Lexend;text-align:center;white-space:nowrap}
+.nf .bigp{display:flex;flex-direction:column;align-items:center;gap:6px;flex:none}.nf .bigp small{font:400 14px Lexend;color:#1F4E8C}
+.nf .bigc .sup{max-width:900px}.nf .bign{display:flex;gap:12px;align-items:stretch;margin-top:6px;flex:none}.nf .bigc>*{flex:none}.nf .bign .go{min-width:300px}
 .nf .bpic{display:flex;flex-direction:column;align-items:center;gap:4px;flex:none}.nf .bpic small{font:400 16px Lexend;color:#1F4E8C}.nf .box.sel:has(.bpic){padding-top:40px}
 .nf .escrim{position:absolute;left:0;right:0;top:70px;bottom:0;display:flex;align-items:center;justify-content:center;padding:18px 9% 70px;z-index:5}
 .nf .echo{width:100%;height:100%;background:#fff;border:3px solid #1F4E8C;border-radius:22px;box-shadow:0 14px 44px rgba(0,0,0,.28);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:clamp(6px,1.8vh,20px);padding:16px}
@@ -246,7 +252,7 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:non
 `;
 
   /* ---------------------------------------------------------------- settings (no student data, settings only) */
-  const DEF = { sec: 7, count: 10, answer: 'paper', sound: 'loud', beeps3: true, beepEach: true, rw: true, end: 'boxes', who: 'class', seats: 10, rec: '10x4', ptype: 'across', pcount: 'fit', ptimer: 0, pkey: true, psets: 1, pnod: false, nodHalf: 0, round: 'one', csteps: 8, scard: true, echoEnd: true, psec: 'skill' };
+  const DEF = { sec: 7, count: 10, answer: 'paper', sound: 'loud', beeps3: true, beepEach: true, rw: true, end: 'boxes', who: 'class', seats: 10, rec: '10x4', ptype: 'across', pcount: 'fit', ptimer: 0, pkey: true, psets: 1, pnod: false, nodHalf: 0, round: 'one', csteps: 8, scard: true, echoEnd: true, psec: 'skill', reveal: 'box' };
   let SET = Object.assign({}, DEF);
   try { Object.assign(SET, JSON.parse(localStorage.getItem('awsajNF:set') || '{}')); } catch (e) { }
   const save = () => { try { localStorage.setItem('awsajNF:set', JSON.stringify(SET)); } catch (e) { } };
@@ -792,17 +798,18 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
   function boxes(all) {
     const n = G.list.length, cols = 5, rows = Math.ceil(n / cols);
     G.shown = G.shown || G.list.map(() => all);
-    const cells = G.list.map((f, i) => `<button class="box${G.shown[i] ? ' on' : ''}${G.last === i ? ' sel' : ''}" data-act="flip" data-i="${i}"><span class="n">${i + 1}</span><span class="bf fact">${factHTML(f, G.shown[i])}</span>${G.shown[i] && G.last === i ? bpic(f) : ''}<small>${G.shown[i] ? '' : 'Tap to show the answer'}</small></button>`).join('');
-    root.innerHTML = top('Time is up · mark your paper') + `<div class="stage"><div style="display:flex;align-items:center;gap:14px;flex:none"><span class="h1">Mark your recording paper</span><span class="sub">Tick it if you got it right, cross it if not.</span><span class="sp"></span><button class="b pri" data-act="shownext" ${G.shown.every(x => x) ? 'disabled' : ''}>${I('eye')} Show next answer</button><button class="b" data-act="showall">${I('eye')} Show all</button><button class="b" data-act="hideall" ${G.shown.some(x => x) ? '' : 'disabled'}>Hide all</button></div>
+    const cells = G.list.map((f, i) => `<button class="box${G.shown[i] ? ' on' : ''}${G.last === i ? ' sel' : ''}" data-act="flip" data-i="${i}"><span class="n">${i + 1}</span><span class="bf fact">${factHTML(f, G.shown[i])}</span>${G.shown[i] && G.last === i && !bigOn() ? bpic(f) : ''}<small>${G.shown[i] ? '' : 'Tap to show the answer'}</small></button>`).join('');
+    root.innerHTML = top('Time is up · mark your paper') + `<div class="stage"><div style="display:flex;align-items:center;gap:14px;flex:none"><span class="h1">Mark your recording paper</span><span class="sub">Tick it if you got it right, cross it if not.</span><span class="sp"></span>${revBtn()}<button class="b pri" data-act="shownext" ${G.shown.every(x => x) ? 'disabled' : ''}>${I('eye')} Show next answer</button><button class="b" data-act="showall">${I('eye')} Show all</button><button class="b" data-act="hideall" ${G.shown.some(x => x) ? '' : 'disabled'}>Hide all</button></div>
       <div class="grid" style="grid-template-columns:repeat(${cols},1fr);grid-template-rows:repeat(${rows},1fr)">${cells}</div>
-      ${G.last != null && G.shown[G.last] && supHTML(G.list[G.last], 1) ? `<div class="supbar"><span class="n">${G.last + 1}</span>${supHTML(G.list[G.last], 1)}</div>` : ''}
+      ${G.last != null && G.shown[G.last] && !bigOn() && supHTML(G.list[G.last], 1) ? `<div class="supbar"><span class="n">${G.last + 1}</span>${supHTML(G.list[G.last], 1)}</div>` : ''}
       <div style="display:flex;gap:12px;flex:none"><button class="b" style="flex:1;min-height:68px" data-act="again">${I('redo')} Same skills, new problems</button><button class="b" style="flex:1;min-height:68px" data-act="score">Score: count hands for ${n}, ${n - 1}, ${n - 2}…</button><button class="go" style="flex:1" data-act="done">Done</button></div></div>`;
     // shrink a long fact to fit its box; words ("Round 629 to the nearest 100") wrap onto two lines before they get small
     const fs = rows > 3 ? 34 : rows > 2 ? 40 : 46; root.querySelectorAll('.bf').forEach(e => { e.style.fontSize = fs + 'px'; let s = fs; const w = () => e.scrollWidth > e.parentNode.clientWidth - 16;
       const hasBox = !!e.querySelector('.ab');   // a long counting list (with its box) wraps after a comma instead of getting tiny
       while (w() && s > (hasBox ? 28 : 30)) { s -= 2; e.style.fontSize = s + 'px'; }
       if (w()) { e.style.whiteSpace = 'normal'; e.style.textAlign = 'center'; while ((w() || e.scrollHeight > e.parentNode.clientHeight - 96) && s > 16) { s -= 2; e.style.fontSize = s + 'px'; } } });
-    fitPics(); keyFn = e => { if (e.key === 'Escape') stopToPanel(); };
+    BIGX = { o: G, list: G.list, from: 0, to: n, redraw: () => boxes() };
+    fitPics(); addBig(); keyFn = e => { if (bigKey(e)) return; if (e.key === 'Escape') stopToPanel(); };
   }
   function result() {
     const O = G.list.map((f, i) => [f, G.marks[i], i]).filter(x => x[0].back == null);   // a fact that came back does not count twice
@@ -872,16 +879,16 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
     return `<div class="tstrip">${I('timer')}${timing() ? `<span class="left" id="nfLeft">${Math.ceil((G.left != null ? G.left : G.dur) / 1000)} s</span><div class="tbar"><i id="nfBar"></i></div>` : ''}<span class="meta" style="${timing() ? '' : 'flex:1;white-space:normal'}">${meta}</span>${btns}</div>`;
   }
   function boardKeys(more) {
-    keyFn = e => { const k = e.key.toLowerCase(); if (k === 'escape') return stopToPanel(); if (k === 'p' && timing()) return togglePause(); more(k, e); };
+    keyFn = e => { if (G && G.mode === 'four' && bigKey(e)) return; const k = e.key.toLowerCase(); if (k === 'escape') return stopToPanel(); if (k === 'p' && timing()) return togglePause(); more(k, e); };
   }
   function drawFour(noBeep) {
     if (!noBeep) SND.next();
     const S = G.list, last = G.set === 1; G.dur = SET.sec * 4000; G.onEnd = () => { G.up = true; SND.done(); drawFour(true); };
-    const cells = S.map((f, i) => `<button class="box fb${G.shown[i] ? ' on' : ''}${G.last === i ? ' sel' : ''}" data-act="fflip" data-i="${i}"><span class="n">${i + 1}</span><span class="bf fact">${factHTML(f, G.shown[i])}</span>${G.shown[i] && G.last === i ? bpic(f) : ''}</button>`).join('');
+    const cells = S.map((f, i) => `<button class="box fb${G.shown[i] ? ' on' : ''}${G.last === i ? ' sel' : ''}" data-act="fflip" data-i="${i}"><span class="n">${i + 1}</span><span class="bf fact">${factHTML(f, G.shown[i])}</span>${G.shown[i] && G.last === i && !bigOn() ? bpic(f) : ''}</button>`).join('');
     root.innerHTML = top(subOf()) + `<div class="stage" style="position:relative"><div class="grid" style="grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr">${cells}</div>
-      ${G.last != null && supHTML(S[G.last], 1) ? `<div class="supbar"><span class="n">${G.last + 1}</span>${supHTML(S[G.last], 1)}</div>` : ''}
-      ${strip(timing() ? SET.sec * 4 + ' seconds for all 4' : (G.up ? '<b>Time is up.</b> ' : '') + 'Tap a box (or press 1 to 4) to show its answer.', `<button class="b" data-act="fall">${I('eye')} Show all</button>${last ? `<button class="b" data-act="again">${I('redo')} New problems</button><button class="b pri" data-act="done">Done</button>` : `<button class="b pri" data-act="fnext">Next set ${I('right')}</button>`}`)}${pauseHTML()}</div>`;
-    fitBoard(); fitPics(); if (timing()) runTimer();
+      ${G.last != null && !bigOn() && supHTML(S[G.last], 1) ? `<div class="supbar"><span class="n">${G.last + 1}</span>${supHTML(S[G.last], 1)}</div>` : ''}
+      ${strip(timing() ? SET.sec * 4 + ' seconds for all 4' : (G.up ? '<b>Time is up.</b> ' : '') + 'Tap a box (or press 1 to 4) to show its answer.', `${revBtn()}<button class="b" data-act="fall">${I('eye')} Show all</button>${last ? `<button class="b" data-act="again">${I('redo')} New problems</button><button class="b pri" data-act="done">Done</button>` : `<button class="b pri" data-act="fnext">Next set ${I('right')}</button>`}`)}${pauseHTML()}</div>`;
+    fitBoard(); fitPics(); BIGX = { o: G, list: S, from: 0, to: S.length, redraw: () => G.draw(true) }; addBig(); if (timing()) runTimer();
     boardKeys((k, e) => { if (k >= '1' && k <= '4') root.querySelector(`[data-i="${+k - 1}"]`).click(); else if (k === 'a') root.querySelector('[data-act="fall"]').click(); else if (k === 'enter' || k === 'n' || k === 'arrowright') { const b = root.querySelector('[data-act="fnext"]'); if (b) b.click(); } else if (k === ' ' && timing()) togglePause(); });
   }
   const cf = n => n.toLocaleString('en-US');
@@ -892,6 +899,7 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
     G.k++; drawChain();
   }
   function drawChain(noBeep) {
+    BIGX = null;
     const C = G.chains[G.c];
     if (!C) { root.innerHTML = top(subOf()) + `<div class="stage"><div class="pc"><div class="csay" style="padding:30px">These skills have no whole-number steps for a chain.<br>Pick skills like 7 + 5, 6 × 4, double or half.<br><br><button class="b pri" data-act="stop">${I('left')} Back</button></div></div></div>`; return boardKeys(() => 0); }
     const len = C.steps.length, k = G.k, more = G.c < 2;
@@ -1010,6 +1018,42 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
   }
 
   // idea 2: the picture model in the box whose answer was just shown (the bar under the grid then keeps the words only)
+  /* a tapped box: its answer in the box (picture under it), or the problem big in the middle of the screen (Tim 18 Dec) */
+  const bigOn = () => SET.reveal === 'big';
+  const revBtn = () => `<button class="b" data-act="revmode" title="Where a tapped answer shows">${bigOn() ? 'Big in the middle' : 'In the box'}</button>`;
+  // big mode: one problem at a time in the middle; Show answer, then Next problem (Tim 18 Dec)
+  let BIGX = null;
+  function addBig() {
+    const X = BIGX, st = root.querySelector('.stage'); if (!X || !st || !bigOn() || X.o.last == null) return;
+    const i = X.o.last, f = X.list[i], on = !!X.o.shown[i], s = on ? support(f) : {}, el = document.createElement('div'); el.className = 'bigov';
+    el.innerHTML = `<div class="bigc"><span class="n">${i + 1}</span><div class="bigq fact">${factHTML(f, on)}</div>${on && s.pic ? `<div class="bigp">${s.pic}${s.cap ? `<small>${esc(s.cap)}</small>` : ''}</div>` : ''}${on ? supHTML(f, 1) || '' : ''}
+      <div class="bign"><button class="b" data-act="bigp" ${i <= X.from ? 'disabled' : ''}>${I('left')} Back</button>${on ? `<button class="go" data-act="bign" ${i >= X.to - 1 ? 'disabled' : ''}><span>Next problem</span><small>${i >= X.to - 1 ? 'That was the last one' : 'Problem ' + (i + 2)}</small></button>` : `<button class="go" data-act="biga"><span>${I('eye')} Show the answer</span><small>Problem ${i + 1}</small></button>`}<button class="b" data-act="bigclose">See all the boxes</button></div></div>`;
+    st.style.position = 'relative'; st.appendChild(el);
+    const c = el.querySelector('.bigc'), q = el.querySelector('.bigq'), pz = el.querySelector('.bigp');
+    let fs = on && (s.pic || s.strat) ? 96 : 120; q.style.fontSize = fs + 'px'; while (fs > 40 && q.scrollWidth > el.clientWidth * .84) { fs -= 6; q.style.fontSize = fs + 'px'; }
+    // everything (buttons too) fits the card: shrink the picture, then the problem
+    let z = 1.3; if (pz) pz.style.zoom = z;
+    while (c.scrollHeight > c.clientHeight + 1 && (z > .6 || fs > 48)) { if (pz && z > .6) { z -= .1; pz.style.zoom = z; } else { fs -= 6; q.style.fontSize = fs + 'px'; } }
+  }
+  function bigGo(a) {   // the big-mode buttons; true when handled
+    const X = BIGX; if (!X || !bigOn()) return false; const o = X.o;
+    if (a === 'biga') { o.shown[o.last] = true; }
+    else if (a === 'bign') { o.last = Math.min(X.to - 1, o.last + 1); }
+    else if (a === 'bigp') { o.last = Math.max(X.from, o.last - 1); }
+    else if (a === 'bigclose') { o.last = null; }
+    else if (a === 'bignext') { let j = o.shown.findIndex((v, k) => !v && k >= X.from && k < X.to); o.last = j >= 0 ? j : X.from; }
+    else return false;
+    X.redraw(); return true;
+  }
+  // keys in big mode: Space / Enter / right arrow = show the answer, then the next problem; left = back; Esc = all the boxes
+  function bigKey(e) {
+    if (!bigOn() || !BIGX || BIGX.o.last == null) return false;
+    const o = BIGX.o;
+    if (e.key === ' ' || e.key === 'Enter' || e.key === 'ArrowRight') { e.preventDefault(); bigGo(o.shown[o.last] ? 'bign' : 'biga'); return true; }
+    if (e.key === 'ArrowLeft') { bigGo('bigp'); return true; }
+    if (e.key === 'Escape') { bigGo('bigclose'); return true; }
+    return false;
+  }
   const bpic = f => { const s = support(f); return s.pic ? `<span class="bpic">${s.pic}${s.cap ? `<small>${esc(s.cap)}</small>` : ''}</span>` : ''; };
   function fitPics() {
     root.querySelectorAll('.bpic').forEach(q => { const p = q.firstElementChild, b = q.closest('.box'), kids = [...b.children].filter(c => !c.classList.contains('n')), cs_ = getComputedStyle(b);
@@ -1186,6 +1230,7 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
       ${M.mode === 'one' ? `<span class="mprog"><b>Problem ${M.i + 1} of ${M.list.length}</b><span class="tbar"><i style="width:${(M.i + 1) / M.list.length * 100}%"></i></span></span>` : ''}</div>`;
   }
   function drawMark() {
+    BIGX = null;
     if (!M) return;
     if (M.mode === 'page') return drawPage();
     if (M.mode === 'one') {
@@ -1201,17 +1246,18 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
     }
     const S = M.mode === 'sec' && M.secs ? M.secs[M.sec] : { from: 0, to: M.list.length }, idx = []; for (let i = S.from; i < S.to; i++) idx.push(i);
     const n = idx.length, cols = n <= 4 ? n : n <= 6 ? 3 : n <= 12 ? 4 : n <= 25 ? 5 : n <= 36 ? 6 : 8, rows = Math.ceil(n / cols), dense = rows > 4;
-    const cells = idx.map(i => `<button class="box${M.shown[i] ? ' on' : ''}${M.last === i ? ' sel' : ''}" data-act="mflip" data-i="${i}"><span class="n">${i + 1}</span><span class="bf fact">${factHTML(M.list[i], M.shown[i])}</span>${M.shown[i] && M.last === i && !dense ? bpic(M.list[i]) : ''}<small>${M.shown[i] ? '' : 'Tap to show the answer'}</small></button>`).join('');
+    const cells = idx.map(i => `<button class="box${M.shown[i] ? ' on' : ''}${M.last === i ? ' sel' : ''}" data-act="mflip" data-i="${i}"><span class="n">${i + 1}</span><span class="bf fact">${factHTML(M.list[i], M.shown[i])}</span>${M.shown[i] && M.last === i && !dense && !bigOn() ? bpic(M.list[i]) : ''}<small>${M.shown[i] ? '' : 'Tap to show the answer'}</small></button>`).join('');
     const tabs = M.mode === 'sec' && M.secs ? M.secs.map((s, j) => `<button class="b${j === M.sec ? ' pri' : ''}" data-act="msec" data-j="${j}">Section ${esc(s.L)}</button>`).join('') : '';
     const nextSec = M.mode === 'sec' && M.secs && M.sec < M.secs.length - 1 ? M.secs[M.sec + 1] : null;
     const lastF = M.last != null && M.shown[M.last] ? M.list[M.last] : null;
-    root.innerHTML = mtop() + `<div class="stage"><div style="display:flex;align-items:center;gap:12px;flex:none;flex-wrap:wrap"><span class="h1">${M.mode === 'sec' && M.secs ? 'Section ' + esc(S.L) + ' · ' + esc(S.name) : 'All the answers'}</span><span class="sub">Tap a box, or Show next answer, to show answers one at a time.</span><span class="sp"></span>${tabs}</div>
+    root.innerHTML = mtop() + `<div class="stage"><div style="display:flex;align-items:center;gap:12px;flex:none;flex-wrap:wrap"><span class="h1">${M.mode === 'sec' && M.secs ? 'Section ' + esc(S.L) + ' · ' + esc(S.name) : 'All the answers'}</span><span class="sub">Tap a box, or Show next answer, to show answers one at a time.</span><span class="sp"></span>${tabs}${revBtn()}</div>
       <div class="grid${dense ? ' dense' : ''}" style="grid-template-columns:repeat(${cols},1fr);grid-template-rows:repeat(${rows},minmax(0,1fr))">${cells}</div>
-      ${lastF ? `<div class="supbar"><span class="n">${M.last + 1}</span>${supHTML(lastF, !dense) || `<div class="sup"><div class="stx"><div class="sst">${esc(plain(lastF))}</div></div></div>`}</div>` : ''}
+      ${lastF && !bigOn() ? `<div class="supbar"><span class="n">${M.last + 1}</span>${supHTML(lastF, !dense) || `<div class="sup"><div class="stx"><div class="sst">${esc(plain(lastF))}</div></div></div>`}</div>` : ''}
       <div style="display:flex;gap:12px;flex:none"><button class="b pri" style="flex:1;min-height:64px" data-act="mnexta" ${idx.every(i => M.shown[i]) ? 'disabled' : ''}>${I('eye')} Show next answer</button><button class="b" style="flex:1;min-height:64px" data-act="mall">${I('eye')} Show all${M.mode === 'sec' && M.secs ? ' in ' + esc(S.L) : ''}</button><button class="b" style="flex:none;min-height:64px;padding:0 22px" data-act="mnone" ${idx.some(i => M.shown[i]) ? '' : 'disabled'}>Hide all</button>${nextSec ? `<button class="go" style="flex:1" data-act="msec" data-j="${M.sec + 1}"><span>Section ${esc(nextSec.L)}</span><small>${esc(nextSec.name)} · problems ${nextSec.from + 1} to ${nextSec.to}</small></button>` : `<button class="go" style="flex:1" data-act="mstop"><span>Done</span><small>Back to Number Fluency</small></button>`}</div></div>`;
     const fs = rows > 5 ? 26 : rows > 3 ? 32 : rows > 2 ? 38 : 46; root.querySelectorAll('.bf').forEach(e => { e.style.fontSize = fs + 'px'; let s = fs; const w = () => e.scrollWidth > e.parentNode.clientWidth - 16 - (dense ? 36 : 0);
       while (w() && s > (dense ? 16 : 24)) { s -= 2; e.style.fontSize = s + 'px'; } if (w()) { e.style.whiteSpace = 'normal'; e.style.textAlign = 'center'; while ((w() || e.scrollHeight > e.parentNode.clientHeight - (dense ? 8 : 70)) && s > (dense ? 14 : 22)) { s -= 2; e.style.fontSize = s + 'px'; } } });
-    fitPics(); keyFn = e => { if (e.key === 'Escape') markStop(); };
+    BIGX = { o: M, list: M.list, from: S.from, to: S.to, redraw: drawMark };
+    fitPics(); addBig(); keyFn = e => { if (bigKey(e)) return; if (e.key === 'Escape') markStop(); };
   }
   // the printed sheet on the board (Tim 18 Dec): one problem, a section or the whole page, zoomed in;
   // Show answer puts the key's answer into that box, one by one, a section or all together
@@ -1328,6 +1374,10 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
     if (a === 'mstop') return markStop();
     if (a === 'mnext') { M.i = Math.min(M.list.length - 1, M.i + 1); return drawMark(); }
     if (a === 'mprev') { M.i = Math.max(0, M.i - 1); return drawMark(); }
+    if (a === 'revmode') { SET.reveal = bigOn() ? 'box' : 'big'; save(); if (BIGX) { if (!bigOn()) BIGX.o.last = null; BIGX.redraw(); } return; }
+    if (bigGo(a)) return;
+    if (bigOn() && BIGX && (a === 'flip' || a === 'fflip' || a === 'mflip')) { BIGX.o.last = +d.i; return BIGX.redraw(); }
+    if (bigOn() && BIGX && (a === 'shownext' || a === 'mnexta' || a === 'fone')) return bigGo('bignext');
     if (a === 'mflip') { const i = +d.i; M.shown[i] = !M.shown[i]; M.last = M.shown[i] ? i : null; return drawMark(); }
     if (a === 'mshow1') { M.shown[M.i] = true; M.last = M.i; return drawMark(); }
     if (a === 'mhide1') { M.shown[M.i] = false; return drawMark(); }
