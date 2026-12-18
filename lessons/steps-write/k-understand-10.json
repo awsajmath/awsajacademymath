@@ -63,5 +63,69 @@
    "There are 10 apples."
   ],
   "answer": "There are 10 apples."
+ },
+ "pre-1": {
+  "goal": "We find: how many counters?",
+  "steps": [
+   "The top row is full: 5.",
+   "Count on along the bottom row: 6, 7, 8.",
+   "So there are 8 counters."
+  ],
+  "why": "5 on top and 3 more on the bottom make 8.",
+  "say": [
+   "The top row is 5.",
+   "Count on along the bottom.",
+   "There are 8 counters."
+  ],
+  "answer": "There are 8 counters."
+ },
+ "pre-2": {
+  "goal": "We find: how many stars?",
+  "steps": [
+   "Touch each star once.",
+   "Say 1 number for each: 1, 2, 3, 4, 5, 6.",
+   "Keep going: 7, 8, 9.",
+   "So there are 9 stars."
+  ],
+  "why": "One touch, one number. The last number we said was 9.",
+  "say": [
+   "Touch each star once.",
+   "Say 1 number for each.",
+   "There are 9 stars."
+  ],
+  "answer": "There are 9 stars."
+ },
+ "ido-2": {
+  "goal": "We find: how many counters?",
+  "steps": [
+   "Touch each counter and move it.",
+   "Say 1 number for each: 1, 2, 3, 4, 5, 6.",
+   "Keep going: 7, 8, 9, 10.",
+   "The last number you say is how many.",
+   "So there are 10 counters."
+  ],
+  "why": "One touch, one number. The last number we said was 10.",
+  "say": [
+   "Touch each counter once.",
+   "Say 1 number for each.",
+   "There are 10 counters."
+  ],
+  "answer": "There are 10 counters."
+ },
+ "wedo-0": {
+  "goal": "We find: is the ten frame full? How many?",
+  "steps": [
+   "Count the red counters: 1, 2, 3, 4, 5, 6, 7.",
+   "Keep counting the yellow counters: 8, 9, 10.",
+   "There are no empty spaces.",
+   "So yes, the ten frame is full. There are 10."
+  ],
+  "why": "7 and 3 make 10. A full ten frame is 10.",
+  "say": [
+   "No empty spaces.",
+   "A full ten frame is 10.",
+   "There are 10."
+  ],
+  "answer": "Yes, the ten frame is full. There are 10."
  }
 }

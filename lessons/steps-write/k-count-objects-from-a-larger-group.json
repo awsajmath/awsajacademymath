@@ -196,7 +196,7 @@
   "steps": [
    "Touch the first car: 1.",
    "Touch the next ones: 2, 3.",
-   "Stop at 3. Draw a ring round them.",
+   "Stop at 3. Draw a ring around them.",
    "So 3 cars are circled. The last number I said was 3."
   ],
   "why": "We stopped at 3, so the ring holds 3 cars.",
@@ -212,7 +212,7 @@
   "steps": [
    "Touch the first apple: 1.",
    "Touch the next ones: 2, 3, 4, 5.",
-   "Stop at 5. Draw a ring round them.",
+   "Stop at 5. Draw a ring around them.",
    "So 5 apples are circled. The last number I said was 5."
   ],
   "why": "We stopped at 5, so the ring holds 5 apples.",
@@ -229,7 +229,7 @@
   "steps": [
    "Touch the first ball: 1.",
    "Touch the next ones: 2, 3, 4.",
-   "Stop at 4. Draw a ring round them.",
+   "Stop at 4. Draw a ring around them.",
    "So 4 balls are circled. The last number I said was 4."
   ],
   "why": "We stopped at 4, so the ring holds 4 balls.",
@@ -245,7 +245,7 @@
   "steps": [
    "Touch the first car: 1.",
    "Touch the next ones: 2, 3, 4, 5, 6.",
-   "Stop at 6. Draw a ring round them.",
+   "Stop at 6. Draw a ring around them.",
    "So 6 cars are circled. The last number I said was 6."
   ],
   "why": "We stopped at 6, so the ring holds 6 cars.",
@@ -310,7 +310,7 @@
    "Circle 5 means 5 frogs in one ring.",
    "Count 5 frogs: 1, 2, 3, 4, 5.",
    "Tiny's ring has only 1 frog.",
-   "So circle False. Draw 1 ring round 5 frogs."
+   "So circle False. Draw 1 ring around 5 frogs."
   ],
   "why": "1 frog in the ring is not 5 frogs.",
   "say": [

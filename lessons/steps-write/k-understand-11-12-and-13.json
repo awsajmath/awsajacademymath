@@ -28,5 +28,20 @@
    "5 − 2 = 3."
   ],
   "answer": "5 − 2 = 3."
+ },
+ "pre-0": {
+  "goal": "We decide: is the ten frame full? How many?",
+  "steps": [
+   "Look for an empty space in the ten frame.",
+   "There are no empty spaces.",
+   "So the ten frame is full. There are 10 counters."
+  ],
+  "why": "A full ten frame has no empty spaces. A full frame is 10.",
+  "say": [
+   "No empty spaces.",
+   "A full frame is 10.",
+   "There are 10 counters."
+  ],
+  "answer": "Yes, the ten frame is full. There are 10 counters."
  }
 }

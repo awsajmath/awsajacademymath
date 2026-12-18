@@ -13,5 +13,20 @@
    "7 + 2 = 9."
   ],
   "answer": "7 + 2 = 9."
+ },
+ "warm-0": {
+  "goal": "We find: how many balls?",
+  "steps": [
+   "Touch each ball once.",
+   "Say 1 number for each: 1, 2, 3, 4, 5, 6, 7.",
+   "So there are 7 balls."
+  ],
+  "why": "One touch, one number. The last number we said was 7.",
+  "say": [
+   "Touch each ball once.",
+   "Say 1 number for each.",
+   "There are 7 balls."
+  ],
+  "answer": "There are 7 balls."
  }
 }

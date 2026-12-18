@@ -30,5 +30,20 @@
    "5 + 5 = 10."
   ],
   "answer": "5 + 5 = 10."
+ },
+ "warm-0": {
+  "goal": "We find: how many cars?",
+  "steps": [
+   "Touch each car once.",
+   "Say 1 number for each: 1, 2, 3, 4, 5, 6, 7.",
+   "So there are 7 cars."
+  ],
+  "why": "One touch, one number. The last number we said was 7.",
+  "say": [
+   "Touch each car once.",
+   "Say 1 number for each.",
+   "There are 7 cars."
+  ],
+  "answer": "There are 7 cars."
  }
 }

@@ -45,5 +45,65 @@
    "4 + 3 = 7."
   ],
   "answer": "4 + 3 = 7."
+ },
+ "warm-1": {
+  "goal": "We find: how many counters?",
+  "steps": [
+   "The top row is full: 5.",
+   "Count on along the bottom row: 6, 7, 8.",
+   "So there are 8 counters."
+  ],
+  "why": "5 on top and 3 more on the bottom make 8.",
+  "say": [
+   "The top row is 5.",
+   "Count on along the bottom.",
+   "There are 8 counters."
+  ],
+  "answer": "There are 8 counters."
+ },
+ "youdo-0": {
+  "goal": "We find: what number is shown?",
+  "steps": [
+   "The first frame is full: 10.",
+   "Count on along the second frame: 11, 12, 13.",
+   "So there are 13 counters."
+  ],
+  "why": "A full frame is 10. 10 and 3 more make 13.",
+  "say": [
+   "A full frame is 10.",
+   "Count on from 10.",
+   "There are 13 counters."
+  ],
+  "answer": "There are 13 counters."
+ },
+ "youdo-1": {
+  "goal": "We find: what number is shown?",
+  "steps": [
+   "The first frame is full: 10.",
+   "Count on along the second frame: 11, 12, 13, 14, 15, 16.",
+   "So there are 16 counters."
+  ],
+  "why": "A full frame is 10. 10 and 6 more make 16.",
+  "say": [
+   "A full frame is 10.",
+   "Count on from 10.",
+   "There are 16 counters."
+  ],
+  "answer": "There are 16 counters."
+ },
+ "youdo-2": {
+  "goal": "We find: what number is shown?",
+  "steps": [
+   "The first frame is full: 10.",
+   "Count on along the second frame: 11, 12, 13, 14, 15, 16, 17, 18, 19.",
+   "So there are 19 counters."
+  ],
+  "why": "A full frame is 10. 10 and 9 more make 19.",
+  "say": [
+   "A full frame is 10.",
+   "Count on from 10.",
+   "There are 19 counters."
+  ],
+  "answer": "There are 19 counters."
  }
 }

@@ -287,9 +287,9 @@
  "youdo-5": {
   "goal": "We find: the group with 7.",
   "steps": [
-   "Count group A: 6.",
-   "Count group B: 7.",
-   "Count group C: 8.",
+   "Count group A: 1, 2, 3, 4, 5, 6.",
+   "Count group B: 1, 2, 3, 4, 5, 6, 7.",
+   "Count group C: 1, 2, 3, 4, 5, 6, 7, 8.",
    "So circle B. It has 7."
   ],
   "why": "Group B is the only group that ends on 7.",

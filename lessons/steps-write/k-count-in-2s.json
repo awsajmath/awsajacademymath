@@ -289,5 +289,20 @@
    "5 + 5 = 10."
   ],
   "answer": "5 + 5 = 10."
+ },
+ "warm-1": {
+  "goal": "We find: how many counters?",
+  "steps": [
+   "The top row is full: 5.",
+   "Count on along the bottom row: 6, 7, 8, 9, 10.",
+   "So there are 10 counters. The frame is full."
+  ],
+  "why": "A full frame is 10.",
+  "say": [
+   "The top row is 5.",
+   "Count on along the bottom.",
+   "There are 10 counters."
+  ],
+  "answer": "There are 10 counters. The frame is full."
  }
 }

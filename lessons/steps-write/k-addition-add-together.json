@@ -1,0 +1,18 @@
+{
+ "pre-1": {
+  "goal": "We find: how many counters?",
+  "steps": [
+   "The top row is full: 5.",
+   "Count on along the bottom row: 6, 7, 8, 9.",
+   "1 space is empty.",
+   "So there are 9 counters."
+  ],
+  "why": "A full frame is 10. 1 space is empty, so it is 1 less.",
+  "say": [
+   "The top row is 5.",
+   "Count on along the bottom.",
+   "There are 9 counters."
+  ],
+  "answer": "There are 9 counters."
+ }
+}

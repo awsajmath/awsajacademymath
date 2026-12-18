@@ -45,5 +45,21 @@
    "18 − 6 = 12."
   ],
   "answer": "18 − 6 = 12."
+ },
+ "pre-1": {
+  "goal": "We find: how many counters?",
+  "steps": [
+   "Touch each counter once.",
+   "Say 1 number for each: 1, 2, 3, 4, 5, 6.",
+   "Keep going: 7, 8, 9, 10.",
+   "So there are 10 counters."
+  ],
+  "why": "One touch, one number. The last number we said was 10.",
+  "say": [
+   "Touch each counter once.",
+   "Say 1 number for each.",
+   "There are 10 counters."
+  ],
+  "answer": "There are 10 counters."
  }
 }

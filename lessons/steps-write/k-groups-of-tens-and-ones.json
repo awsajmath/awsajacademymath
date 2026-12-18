@@ -61,5 +61,35 @@
    "3 + 2 = 5."
   ],
   "answer": "3 + 2 = 5."
+ },
+ "warm-0": {
+  "goal": "We find: how many balls?",
+  "steps": [
+   "Touch each ball once.",
+   "Say 1 number for each: 1, 2, 3, 4, 5, 6.",
+   "So there are 6 balls."
+  ],
+  "why": "One touch, one number. The last number we said was 6.",
+  "say": [
+   "Touch each ball once.",
+   "Say 1 number for each.",
+   "There are 6 balls."
+  ],
+  "answer": "There are 6 balls."
+ },
+ "pre-0": {
+  "goal": "We find: how many counters?",
+  "steps": [
+   "The first frame is full: 10.",
+   "Count on along the second frame: 11, 12, 13, 14.",
+   "So there are 14 counters."
+  ],
+  "why": "A full frame is 10. 10 and 4 more make 14.",
+  "say": [
+   "A full frame is 10.",
+   "Count on from 10.",
+   "There are 14 counters."
+  ],
+  "answer": "There are 14 counters."
  }
 }
