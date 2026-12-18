@@ -400,7 +400,7 @@ for p, g in zip(L["exit"], [
 # last month W08 (1 more, 1 less), last term W07 (compare numbers to 20).
 L["warm_domains"] = ["Number", "Compare", "1 more", "Shape"]
 L["warm4"] = [
-    dict(q=f'How many dots?<div class="vis">{svg.dots(6, per_row=3, r=16, gap=44)}</div>', a="6", slide="How many dots?", strand="Number", when="fluency", calc=False),
+    dict(q=f'How many dots?<div class="vis">{svg.dots(6, per_row=3, r=16, gap=44)}</div><p class="big">{SBOX}</p>', a="6", slide="How many dots?", strand="Number", when="fluency", calc=False),
     dict(q=f'Circle the <b>greater</b> number.{choices([12, 17])}', a="17", slide="Circle the greater number: 12 or 17.", strand="Compare", when="last term", calc=False),
     dict(q=f'Write <b>1 more</b> than 46.<div class="vis">{_trk([44, 45, 46, None])}</div>', a="47", slide="Write 1 more than 46.", strand="1 more", when="last month", calc=False),
     dict(q=f'Circle the <b>triangle</b>.<div class="vis">{wshapes("circle", "tri", "square")}</div>', a="the triangle (2nd shape)", slide="Circle the triangle.", strand="Shape", when="last term", calc=False),
