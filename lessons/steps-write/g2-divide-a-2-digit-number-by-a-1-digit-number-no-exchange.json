@@ -49,13 +49,15 @@
  "warm-1": {
   "goal": "We find: 10 × 4 = ?",
   "steps": [
-   "Count in 4s, 10 times: 4, 8, 12, 16, 20, 24, 28, 32, 36, 40.",
-   "That is 10 jumps.",
+   "Turn it: 10 × 4 = 4 × 10.",
+   "Count in 10s, 4 times: 10, 20, 30, 40.",
+   "That is 4 jumps.",
    "So 10 × 4 = 40."
   ],
-  "why": "10 jumps of 4 land on 40.",
+  "why": "4 jumps of 10 land on 40.",
   "say": [
-   "Count in 4s, 10 times.",
+   "Count in 10s, 4 times.",
+   "10, 20, 30, 40.",
    "10 × 4 = 40."
   ],
   "answer": "10 × 4 = 40."

@@ -115,7 +115,7 @@
   "goal": "We find: 4 × 9. We use 4 × 10.",
   "steps": [
    "4 × 10 = 40.",
-   "10 columns is 1 column of 4 too many.",
+   "4 × 10 is 10 columns of 4. We need 9, so 1 column is extra.",
    "Take away 1 column of 4: 40 − 4 = 36.",
    "So 4 × 9 = 36."
   ],
@@ -163,7 +163,7 @@
   "goal": "We find: 7 × 9. We use 7 × 10.",
   "steps": [
    "7 × 10 = 70.",
-   "10 columns is 1 column of 7 too many.",
+   "7 × 10 is 10 columns of 7. We need 9, so 1 column is extra.",
    "Take away 1 column of 7: 70 − 7 = 63.",
    "So 7 × 9 = 63."
   ],
@@ -197,7 +197,7 @@
    "Partition: 16 is 10 and 6. 10 × 5 = 50. 6 × 5 = 30.",
    "50 + 30 = 80.",
    "Halve and double: halve 16 is 8. Double 5 is 10. 8 × 10 = 80.",
-   "So 50 + 30 = 80 and 8 × 10 = 80. Circle the way you like."
+   "So both make 80. I like halve and double: it is one easy step."
   ],
   "why": "Both ways give 80. Halve and double is one easy step.",
   "say": [
@@ -205,6 +205,6 @@
    "8 × 10 = 80.",
    "Same answer both ways."
   ],
-  "answer": "50 + 30 = 80 and 8 × 10 = 80. Either way, with a reason."
+  "answer": "50 + 30 = 80 and 8 × 10 = 80. I like halve and double because it is one easy step (either way, with a reason)."
  }
 }

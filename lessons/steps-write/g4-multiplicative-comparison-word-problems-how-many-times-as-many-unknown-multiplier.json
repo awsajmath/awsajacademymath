@@ -79,8 +79,8 @@
   "steps": [
    "8 copies of the ball make QR 72: 72 = 8 × b.",
    "Divide: b = 72 ÷ 8.",
-   "Count up in 8s to 72: 8, 16, 24, 32, 40, 48, 56, 64, 72.",
-   "That is 9 jumps.",
+   "Share QR 72 into 8 equal groups, 1 at a time.",
+   "Count 1 group: 9.",
    "So b = 9. The ball costs QR 9."
   ],
   "why": "8 × 9 = 72.",

@@ -82,7 +82,7 @@
   "goal": "We find: 12 counters shared equally into 3 groups.",
   "steps": [
    "There are 12 counters and 3 groups.",
-   "Draw 1 dot in each ring. Go round again until 12.",
+   "Draw 1 dot in each ring. Go around again until 12.",
    "Count 1 ring: 4.",
    "So 12 ÷ 3 = 4."
   ],
@@ -143,7 +143,7 @@
   "goal": "We find: 10 counters shared equally into 2 groups.",
   "steps": [
    "There are 10 counters and 2 groups.",
-   "Draw 1 in each ring. Go round again until 10.",
+   "Draw 1 in each ring. Go around again until 10.",
    "Count 1 ring: 5.",
    "So 10 ÷ 2 = 5."
   ],
