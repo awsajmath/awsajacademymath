@@ -161,7 +161,7 @@ solve.fractions_shapepick = function (p, H) {
   const L = right.map((i) => 'ABCD'[i]), subtle = opts.some((o) => !o.eq && o.ratio >= 0.57) ? 1 : 0;
   H.ok(opts.some((o) => !o.eq), 'fractions_shapepick: one wrong shape has parts that are not equal');
   if (m[1]) {
-    H.ok(right.length === 2, 'fractions_shapepick: two shapes are right');
+    H.ok(right.length >= 1 && right.length < opts.length, 'fractions_shapepick: some shapes are right, some are not');
     return { answer: [L.join(', ')], value: (a) => a.replace(/ and /g, ', ') === L.join(', '), score: [opts.length, subtle] };
   }
   H.ok(right.length === 1 && p.choices.items.join('') === 'ABCD'.slice(0, opts.length), 'fractions_shapepick: one shape is right');

@@ -2283,7 +2283,7 @@
   // Two to four lettered shapes, each cut into parts (bars, squares, circles, a square cut in 4). params.ask:
   //   'equal'  the shape with equal parts          'nparts' the shape with params.n equal parts
   //   'half', 'quarter', 'threeq', 'unit'           the shape with one half / 1 quarter / three quarters / 1 equal part shaded
-  // params.all: "Circle all the shapes ..." (2 shapes are right; the answer is the letters, written on a line).
+  // params.all: "Circle all the shapes ..." (1 to 3 shapes are right; the answer is the letters, written on a line).
   // params.words: the lesson's own words after "shape(s)" ("that show one half", "with half shaded"); params.noun ('square').
   // Wrong shapes are the real mistakes: parts not equal, the wrong number of parts, the wrong number shaded.
   // Tiers: 2 shapes, 3 shapes, 4 shapes with parts that are only a little unequal.
@@ -2346,7 +2346,8 @@
     tiers: function (P) { return P.all ? SP5_ALL : SP5; },
     defaultTier: function () { return 1; },
     pick: function (r, t, P) {
-      var ask = P.ask || 'equal', m = t.m, nr = P.all ? 2 : 1;
+      // circle all: 1 or 2 of 3 shapes are right, 2 or 3 of 4 (so a practice page has enough different problems)
+      var ask = P.ask || 'equal', m = t.m, nr = P.all ? (m === 3 ? ri(r, 1, 2) : ri(r, 2, 3)) : 1;
       var rights = shuffle(r, [0, 1, 2, 3].slice(0, m)).slice(0, nr), opts = [], firstWrong = -1;
       for (var i = 0; i < m; i++) { var ok = rights.indexOf(i) >= 0; if (!ok && firstWrong < 0) firstWrong = i; opts.push(spOption5(r, t, ask, P, ok, i === firstWrong)); }
       return { ask: ask, opts: opts };
@@ -2364,7 +2365,7 @@
         { text: 'Circle the right ' + (P.all ? noun + 's' : noun) + '.', change: L.join(', '), say: 'Circle ' + L.join(' and ') + '.' }];
       var core = { prompt: prompt, picture: optionsPic5(svgs), steps: steps, meta: { keyPicture: optionsPic5(svgs, right), ask: ask } };
       if (P.all) {
-        core.ans = L; core.join = ', '; core.leak = 'joined'; core.line = [L.join(', '), L.join(' and ')];
+        core.ans = L; core.join = ', '; core.leak = 'joined'; core.line = L.length === 1 ? [L[0]] : [L.join(', '), L.slice(0, -1).join(', ') + ' and ' + L[L.length - 1]];
         core.mistake = 'Circling a shape whose parts are not equal.';
       } else {
         core.ans = [L[0]];
