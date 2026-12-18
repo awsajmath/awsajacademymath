@@ -1,7 +1,7 @@
 # area-rectangles: the problems (L6 type 24)
 
-136 problems (built 18 Dec by the L6 builder from 48ed084002): G3 68, G4 42, G5 26. Modes: line 57, quick 40, full 25, pill 14.
-Kinds: rect 36 (+ rect-perimeter 8), compare 15, count 13, split 13, quick 40, cut 4, more 3, halves 2, list 1, miss-perimeter 1.
+156 problems after the Fable design check fixes (built 18 Dec by the L6 builder from 48ed084002 as 136; fixed 18 Dec from 54817816a6): G3 81, G4 44, G5 31. Modes: line 72, quick 40, full 28, pill 16.
+Kinds: quick 40, rect 36 (+ rect-perimeter 9), split 20, compare 16, count 12, pick 9, cut 4, more 3, miss-perimeter 3, halves 2, miss 1, list 1.
 CATALOG.md counted 295 area problems; the rest are declined (below) or wait on the times-table-array HOLD.
 
 The template is the last in the list, so it only sees problems no other type takes. Grades 3 to 5 only.
@@ -27,18 +27,35 @@ The template is the last in the list, so it only sees problems no other type tak
 - Partition into equal areas (g3-partition-shapes-into-equal-areas): fractions and equal parts, not area.
 - Reasoning and drawing: says, true or false, explain, Tiny, mistakes, "draw a shape with an area of", "make a shape", 2 different shapes with the same area, factor pairs / ways, "Split it another way. Is the area the same?", difference questions (High Street / Main Road playing fields), seed packets, tile strips.
 - Rectilinear area and perimeter together (g5-area-and-perimeter ido-1, wedo-1, youdo-3, exit-1) and two-part Square A / Rectangle B (g4-area-of-rectangles youdo-6).
-- Pictures the reader cannot read: g3-count-squares wedo-2 ("Circle the shape with an area of 6 squares", picture not on one lattice with labels), one warm-up whose cell holds other elements (g4-equivalent-fractions-and-decimals-hundredths warm-3).
+- Pictures the reader cannot read: one warm-up whose cell holds other elements (g4-equivalent-fractions-and-decimals-hundredths warm-3).
 
 ## Doubtful (kept)
 - Area-tag warm-ups in other lessons (about 25): plain rectangle facts, claimed as quick facts.
 - g4-extend-growing-shape-patterns pre-0 "How many squares?": a pattern lesson; the step only counts the rows.
-- g3-make-shapes ido-1: the card's point is "different shapes, the same area"; steps find each area and stop (no compare line, the card asks none).
+- g3-make-shapes ido-1: ruled 18 Dec: last step "Look at the 2 areas. Are they the same?".
 - Words "4 m wide and 5 m long" read as 4 rows of 5 (G3 cards write 4 × 5).
-- g4-area-of-compound-shapes youdo-4 (find the missing length): Make it covers the whole shape (so the tiles do not tell the missing length first).
+- g4-area-of-compound-shapes youdo-4 (find the missing length): fixed 18 Dec (fault 1).
+
+## Design check fixes (18 Dec, from /tmp/review-area/REPORT.md)
+Faults:
+1. g4-area-of-compound-shapes youdo-4 (and the new wedo-2), a missing length: Make it lays the 2 sides in tiles first ("Lay 9 tiles along the bottom side. Lay 5 tiles along the top side. How many more are on the bottom?", picture: the 2 rows only), then "Now cover the shape: A, then B. ... Add."; See it draws the shape with no squares inside until the missing length is found.
+2. g4-area-of-compound-shapes youdo-1: split kind (A 5 rows of 2: 2 × 5; B 2 rows of 3: 3 × 2). When 2 straight cuts both fit the card's sizes, the one the card writes in one order (width × height for both parts) wins.
+3. One row only: the number at the end of the row is a "?" box (count, halves, compare, shade more), so g3-compare-areas exit-1, g3-what-is-area youdo-2, g3-make-shapes exit-0, g3-count-squares ido-2 no longer show the count.
+4. The times fact follows the card's own order, also from its Make it and See it lines (g4-area-of-rectangles wedo-0: 2 × 7).
+5. Perimeter picture units as the card writes them (feet, not ft, unless the card writes ft).
+6. Cut-out from the words (g4-area-of-compound-shapes exit-1, youdo-6): the cut-out's 2 sides labeled, on the shape's side of them.
+7. 3 or 4 shapes are drawn 2 to a row, all at one size (g3-compare-areas youdo-4: row labels 20 px and more).
+8. Compare and pick: a rectangle counted in rows shows running totals ending in "?" (3, ?), in the shape's blue; more room between shapes.
+9. Rectangle + perimeter: the perimeter picture keeps the given labels on the card's sides (black), the others blue.
+Rulings: g3-make-shapes ido-1 ends "Look at the 2 areas. Are they the same?" (any "Find each area" card whose teaching point says Compare: also g3-what-is-area ido-1, 3 areas). Quick × warm-ups: a small labeled rectangle of the squares above the number line.
+Recommendations: count kind step 1 shows empty boxes at the row ends, step 2 the numbers; shade more draws the card's whole grid (step 2 has a picture); side labels at least 22 px (placed clear of the side); past 50 tiles Make it says "Use grid paper. Draw 8 rows of 9 squares." (rect, split, cut); "Count the rows. Count the squares in one row." shows a "?" on the top side and one on the left side.
+New claims (20): split g3-distributive-and-additive-area ido-0, youdo-0, youdo-2, exit-0 (a whole rectangle split by the card's red line into A and B), g4-area-of-compound-shapes wedo-2, exit-0 (the card's Make it sizes when the teaching point has none, never an "Or ..." line); miss g3-area-as-multiplication youdo-5; miss-perimeter g5-area-and-perimeter ido-2, youdo-4 (the area written inside the shape is read); rect-perimeter g5-area-and-perimeter youdo-1 (a square with one side label: "4 sides of 5 m: 4 × 5"); compare g3-what-is-area ido-1; new kind pick (9): g3-what-is-area wedo-2, youdo-4; g3-make-shapes wedo-2, youdo-3; g3-count-squares youdo-5, wedo-2; g3-area-as-multiplication youdo-6; g5-shapes-same-area wedo-1, youdo-3. Pick: each shape counted ("Shape A: 2 rows of 4. Count in 4s: 4, ☐. Is it 8?"), then "Circle all the shapes that are 8." / "Circle the shape that is 5 square units." / "Circle the shape that is not 8 square units." / "Circle the 2 rectangles that are 12 square units." Pictures of shapes each on their own grid, in nested pictures or groups are read by a second reader (arMulti) only for these pick cards.
+Left as they were: g5-shapes-same-area youdo-4 stays count (its teaching point is row by row; "Or split it" is a second way).
 
 ## Checks
 node --check; publish.py --check OK. Full dump one grade at a time (/tmp/area/{k,g1,g2,g3,g4,g5}.json) against /tmp/perfix (48ed084002): only untyped → area-rectangles (136); no other type's steps changed; K-G2 unchanged. Every claimed problem read; sums checked against the card answers. Rule script on every step: no undefined/NaN/null, em dash, he/she, swap/regroup/trade/borrow/carry, no So before the last step.
-Mockups (before/after): /mnt/project-files/wrm-l6-l5/mockups/area-rectangles/ (11). The resvg mockups draw step lines that hold ☐ in a serif fallback font; that is the mockup renderer only.
+Mockups (before/after): /mnt/project-files/wrm-l6-l5/mockups/area-rectangles/ (47 after the fixes: the first 11 re-rendered, plus the fixed and new cases).
+Fixes (18 Dec): per-grade dumps /tmp/areafix/{k,g1..g5}.json diffed against /tmp/dec (54817816a6), all 19,798: 20 untyped → area-rectangles, 12 area-rectangles problems' steps changed (more changed pictures only), 1 perimeter problem (g3-polygons youdo-7), nothing else. The resvg mockups draw step lines that hold ☐ in a serif fallback font; that is the mockup renderer only.
 Browser tests not run (no Chromium here).
 
 ## Notes for Tim

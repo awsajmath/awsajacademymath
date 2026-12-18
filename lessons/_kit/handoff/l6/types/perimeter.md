@@ -44,7 +44,7 @@ From /tmp/review-per/REPORT.md (commit 2276e94c1f). STATUS.md has the full list.
 - One ruler on a square: "Read the ruler. All the sides are equal. Write the length on every side."
 - "Find a / Find the missing side": found sides nobody asked for are drawn plain.
 - Pictures: labels kept clear of sides, rulers, the start dot and the add ticks; inner sides of a U label inside the arm; grid lines over the fill; equal marks mostly inside the outline; hexagon boxes centered on their sides; n × side steps show a plain shape; grid step 1 shows "?" boxes; list problems a strip row per line; 6+ strips show numbers only.
-- Strip wording: long lists say "Make each strip as long as its side."; m and feet "4 strips of 7 cm. Each cm stands for 1 meter."; "regular" only where the card says regular.
+- Strip wording: long lists say "Make each strip as long as its side."; m and feet "4 strips of 7 cm. Each cm stands for 1 meter."; "regular" only where the card says regular. Where the problem's own words say "N equal sides" (g3-polygons youdo-7, an octagon), only its own words count: the card's notes say "regular octagon", and the old rule read them too, so it said "the regular octagon" (fixed 18 Dec).
 - Claimed: g5-end-of-year-investigation-projects youdo-1, g3-perimeter-of-a-rectangle pre-0, g4-perimeter-of-polygons wedo-2 and youdo-3, g3-perimeter-of-rectilinear-shapes exit-0 (by geometry).
 
 ## Notes for Tim
