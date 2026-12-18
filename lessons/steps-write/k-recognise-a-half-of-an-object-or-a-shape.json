@@ -300,5 +300,22 @@
    "There are 9 counters."
   ],
   "answer": "There are 9 counters."
+ },
+ "warm-2": {
+  "goal": "We find: the triangle.",
+  "steps": [
+   "Look at each shape.",
+   "Count the sides of each shape.",
+   "Find the shape with 3 straight sides.",
+   "So the triangle is the 3rd shape. Circle it."
+  ],
+  "why": "The 3rd shape has 3 straight sides and 3 corners, so it is a triangle.",
+  "say": [
+   "A triangle has",
+   "3 straight sides.",
+   "The triangle is",
+   "the 3rd shape."
+  ],
+  "answer": "The triangle is the 3rd shape."
  }
 }

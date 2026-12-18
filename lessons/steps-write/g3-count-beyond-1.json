@@ -30,5 +30,20 @@
    "It is QR 2 and 50 dh."
   ],
   "answer": "The total is QR 2 and 50 dh."
+ },
+ "pre-2": {
+  "goal": "We find: what fraction is shaded.",
+  "steps": [
+   "Count all the equal parts: 3. That is the denominator.",
+   "Count the shaded parts: 2. That is the numerator.",
+   "So 2/3 is shaded."
+  ],
+  "why": "2 of the 3 equal parts are shaded, so it is 2/3.",
+  "say": [
+   "Denominator: all the equal parts.",
+   "Numerator: the shaded parts.",
+   "It is 2 thirds."
+  ],
+  "answer": "2/3 is shaded."
  }
 }

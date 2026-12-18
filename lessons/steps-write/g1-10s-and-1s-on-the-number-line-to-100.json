@@ -377,5 +377,22 @@
    "1 ten and 7 ones is 17."
   ],
   "answer": "1 ten and 7 ones is 17."
+ },
+ "pre-2": {
+  "goal": "We find: how many intervals from 30 to 40.",
+  "steps": [
+   "Count the gaps, not the marks.",
+   "Put your finger on 30.",
+   "Jump to the next mark, 31. That is 1 interval.",
+   "Keep jumping and counting to 40.",
+   "So there are 10 intervals from 30 to 40."
+  ],
+  "why": "Each interval is 1, and 40 − 30 = 10.",
+  "say": [
+   "Count the gaps, not the marks.",
+   "Count from 30 to 40.",
+   "There are 10 intervals."
+  ],
+  "answer": "There are 10 intervals from 30 to 40."
  }
 }

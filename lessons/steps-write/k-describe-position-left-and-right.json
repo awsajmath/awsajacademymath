@@ -44,5 +44,20 @@
    "10 and 5 more is 15."
   ],
   "answer": "10 and 5 more is 15."
+ },
+ "warm-1": {
+  "goal": "We find: how many corners a triangle has.",
+  "steps": [
+   "A corner is where 2 sides meet.",
+   "Draw a dot on each corner.",
+   "Count the dots: 1, 2, 3.",
+   "So a triangle has 3 corners."
+  ],
+  "why": "A triangle has 3 sides, and they meet at 3 corners.",
+  "say": [
+   "A corner is where sides meet.",
+   "A triangle has 3 corners."
+  ],
+  "answer": "A triangle has 3 corners."
  }
 }

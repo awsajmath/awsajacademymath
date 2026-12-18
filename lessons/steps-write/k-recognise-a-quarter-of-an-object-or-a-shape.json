@@ -287,5 +287,21 @@
    "There are 7 counters."
   ],
   "answer": "There are 7 counters."
+ },
+ "warm-1": {
+  "goal": "We find: which shape is the circle.",
+  "steps": [
+   "Look at each shape.",
+   "Look for straight sides and corners.",
+   "The 3rd shape is round. It has no corners.",
+   "So the circle is the 3rd shape. Circle it."
+  ],
+  "why": "A circle has no straight sides and no corners, and the 3rd shape is round.",
+  "say": [
+   "A circle is round.",
+   "It has no corners.",
+   "The circle is the 3rd shape."
+  ],
+  "answer": "The circle is the 3rd shape."
  }
 }

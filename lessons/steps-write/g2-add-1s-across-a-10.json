@@ -27,5 +27,54 @@
    "It is 40 dh."
   ],
   "answer": "The total is 40 dh."
+ },
+ "pre-1": {
+  "goal": "We find: 8 = 3 + ?",
+  "steps": [
+   "The whole is 8. One part is 3.",
+   "Start at 3. Count on to 8: 4, 5, 6, 7, 8.",
+   "That is 5.",
+   "So 8 = 3 + 5."
+  ],
+  "why": "3 and 5 make 8.",
+  "say": [
+   "The whole is 8.",
+   "One part is 3.",
+   "8 = 3 + 5."
+  ],
+  "answer": "8 = 3 + 5."
+ },
+ "ido-0": {
+  "goal": "We find: 25 + 7 = ?",
+  "steps": [
+   "25 is 2 tens and 5 ones.",
+   "25 needs 5 to make 30. 7 is 5 and 2.",
+   "25 + 5 = 30.",
+   "30 + 2 = 32.",
+   "So 25 + 5 = 30 and 25 + 7 = 32."
+  ],
+  "why": "The 5 ones and 5 new ones make a new ten, so 25 becomes 30. 2 more make 32.",
+  "say": [
+   "25 needs 5 to make 30.",
+   "7 is 5 and 2.",
+   "30 + 2 = 32."
+  ],
+  "answer": "25 + 5 = 30. 30 + 2 = 32. 25 + 7 = 32."
+ },
+ "wedo-0": {
+  "goal": "We find: 36 + 8 = ?",
+  "steps": [
+   "36 needs 4 to make 40. 8 is 4 and 4.",
+   "36 + 4 = 40.",
+   "40 + 4 = 44.",
+   "So 36 + 4 = 40 and 36 + 8 = 44."
+  ],
+  "why": "6 + 4 = 10 makes a new ten, so 36 + 4 = 40. 4 more make 44.",
+  "say": [
+   "36 needs 4 to make 40.",
+   "8 is 4 and 4.",
+   "40 + 4 = 44."
+  ],
+  "answer": "36 + 4 = 40. 40 + 4 = 44. 36 + 8 = 44."
  }
 }

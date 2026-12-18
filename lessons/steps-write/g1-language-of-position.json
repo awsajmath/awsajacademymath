@@ -29,5 +29,21 @@
    "10 and 5 is 15."
   ],
   "answer": "8 + 7 = 15."
+ },
+ "warm-3": {
+  "goal": "We find: the shape with 1 fourth (quarter) shaded.",
+  "steps": [
+   "Count the equal parts in A: 4. 1 is shaded.",
+   "Count the equal parts in B: 2. That is halves.",
+   "1 fourth is 1 of 4 equal parts, like A.",
+   "So A has 1 fourth (quarter) shaded. Circle A."
+  ],
+  "why": "A has 4 equal parts and 1 is shaded. B has only 2 parts.",
+  "say": [
+   "1 fourth is 1 of 4.",
+   "A has 4 equal parts.",
+   "Circle A."
+  ],
+  "answer": "A has 1 fourth (quarter) shaded."
  }
 }

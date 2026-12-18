@@ -14,5 +14,21 @@
    "13 − 6 = 7."
   ],
   "answer": "13 − 6 = 7."
+ },
+ "warm-1": {
+  "goal": "We decide: is the shaded part one half or one quarter?",
+  "steps": [
+   "Count the equal parts: 2.",
+   "Put a check on each shaded part. Count the checks: 1.",
+   "One half is 1 of 2 equal parts. One quarter is 1 of 4.",
+   "So one half (1/2) is shaded."
+  ],
+  "why": "The shape has 2 equal parts and 1 is shaded. That is one half.",
+  "say": [
+   "There are 2 equal parts.",
+   "1 part is shaded.",
+   "One half is shaded."
+  ],
+  "answer": "One half (1/2) is shaded."
  }
 }

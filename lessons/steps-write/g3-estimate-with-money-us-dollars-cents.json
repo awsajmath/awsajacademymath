@@ -15,5 +15,178 @@
    "46 rounds to 50."
   ],
   "answer": "46 rounds to 50."
+ },
+ "warm-1": {
+  "goal": "We find: QR 2 and 45 dh in dirhams.",
+  "steps": [
+   "QR 1 is 100 dh, so QR 2 is 200 dh.",
+   "Write 2 in the hundreds.",
+   "Write the 45 dh in the tens and ones: 4 tens, 5 ones.",
+   "200 + 45 = 245.",
+   "So QR 2 and 45 dh = 245 dh."
+  ],
+  "why": "Riyals are hundreds of dirhams: 200 dh and 45 dh make 245 dh.",
+  "say": [
+   "QR 1 is 100 dh.",
+   "QR 2 is 200 dh.",
+   "It is 245 dh."
+  ],
+  "answer": "QR 2 and 45 dh = 245 dh."
+ },
+ "pre-2": {
+  "goal": "We find: QR 3 and 40 dh in dirhams.",
+  "steps": [
+   "QR 1 is 100 dh, so QR 3 is 300 dh.",
+   "Write 3 in the hundreds.",
+   "Write the 40 dh in the tens and ones: 4 tens, 0 ones.",
+   "300 + 40 = 340.",
+   "So QR 3 and 40 dh = 340 dh."
+  ],
+  "why": "Riyals are hundreds of dirhams: 300 dh and 40 dh make 340 dh.",
+  "say": [
+   "QR 1 is 100 dh.",
+   "QR 3 is 300 dh.",
+   "It is 340 dh."
+  ],
+  "answer": "QR 3 and 40 dh = 340 dh."
+ },
+ "ido-0": {
+  "goal": "We find: QR 6 and 55 dh rounded to the nearest riyal.",
+  "steps": [
+   "QR 6 and 55 dh is between QR 6 and QR 7.",
+   "Mark halfway: QR 6 and 50 dh.",
+   "55 dh is more than 50 dh. It is after halfway.",
+   "QR 6 and 55 dh is closer to QR 7 than QR 6.",
+   "So QR 6 and 55 dh is about QR 7."
+  ],
+  "why": "QR 6 and 55 dh is after halfway, QR 6 and 50 dh, so it is closer to QR 7.",
+  "say": [
+   "Between QR 6 and QR 7.",
+   "It is after halfway.",
+   "It rounds to QR 7."
+  ],
+  "answer": "QR 6 and 55 dh is about QR 7."
+ },
+ "ido-1": {
+  "goal": "We find: 234 dh rounded to the nearest 10 dirhams.",
+  "steps": [
+   "234 dh is between 230 dh and 240 dh.",
+   "Mark halfway: 235 dh.",
+   "234 dh is before halfway.",
+   "234 dh is nearer 230 dh than 240 dh.",
+   "So 234 dh is about 230 dh."
+  ],
+  "why": "234 is before halfway, 235, so it is nearer 230 dh.",
+  "say": [
+   "234 is between 230 and 240.",
+   "It is before halfway.",
+   "It rounds to 230 dh."
+  ],
+  "answer": "234 dh is about 230 dh."
+ },
+ "wedo-0": {
+  "goal": "We find: QR 8 and 49 dh rounded to the nearest riyal.",
+  "steps": [
+   "QR 8 and 49 dh is between QR 8 and QR 9.",
+   "Mark halfway: QR 8 and 50 dh.",
+   "49 dh is less than 50 dh. It is before halfway.",
+   "QR 8 and 49 dh is nearer QR 8 than QR 9.",
+   "So QR 8 and 49 dh is about QR 8."
+  ],
+  "why": "QR 8 and 49 dh is before halfway, QR 8 and 50 dh, so it is nearer QR 8.",
+  "say": [
+   "Between QR 8 and QR 9.",
+   "It is before halfway.",
+   "It rounds to QR 8."
+  ],
+  "answer": "QR 8 and 49 dh is about QR 8."
+ },
+ "wedo-1": {
+  "goal": "We find: 395 dh rounded to the nearest 10 dirhams.",
+  "steps": [
+   "395 dh is between 390 dh and 400 dh.",
+   "Mark halfway: 395 dh.",
+   "395 dh is exactly halfway.",
+   "Halfway rounds up to 400 dh.",
+   "So 395 dh is about 400 dh."
+  ],
+  "why": "395 is exactly halfway between 390 and 400, and halfway rounds up.",
+  "say": [
+   "395 is between 390 and 400.",
+   "It is exactly halfway.",
+   "Halfway rounds up.",
+   "It rounds to 400 dh."
+  ],
+  "answer": "395 dh is about 400 dh.",
+  "note": "The card's own See it line says 395 is past halfway; 395 dh is exactly halfway between 390 dh and 400 dh, and halfway rounds up. The key (400 dh) is right."
+ },
+ "youdo-0": {
+  "goal": "We find: QR 5 and 20 dh rounded to the nearest riyal.",
+  "steps": [
+   "QR 5 and 20 dh is between QR 5 and QR 6.",
+   "Mark halfway: QR 5 and 50 dh.",
+   "20 dh is less than 50 dh. It is before halfway.",
+   "QR 5 and 20 dh is nearer QR 5 than QR 6.",
+   "So QR 5 and 20 dh is about QR 5."
+  ],
+  "why": "QR 5 and 20 dh is before halfway, QR 5 and 50 dh, so it is nearer QR 5.",
+  "say": [
+   "Between QR 5 and QR 6.",
+   "It is before halfway.",
+   "It rounds to QR 5."
+  ],
+  "answer": "QR 5 and 20 dh is about QR 5."
+ },
+ "exit-0": {
+  "goal": "We find: QR 6 and 55 dh rounded to the nearest riyal.",
+  "steps": [
+   "QR 6 and 55 dh is between QR 6 and QR 7.",
+   "Mark halfway: QR 6 and 50 dh.",
+   "55 dh is more than 50 dh. It is after halfway.",
+   "QR 6 and 55 dh is nearer QR 7 than QR 6.",
+   "So QR 6 and 55 dh is about QR 7."
+  ],
+  "why": "QR 6 and 55 dh is after halfway, QR 6 and 50 dh, so it is nearer QR 7.",
+  "say": [
+   "Between QR 6 and QR 7.",
+   "It is after halfway.",
+   "It rounds to QR 7."
+  ],
+  "answer": "QR 6 and 55 dh is about QR 7.",
+  "note": "The Exit key is empty in the lesson data; the answer (QR 7) is worked out and agrees with the card's teaching point."
+ },
+ "youdo-1": {
+  "goal": "We find: QR 7 and 80 dh rounded to the nearest riyal.",
+  "steps": [
+   "QR 7 and 80 dh is between QR 7 and QR 8.",
+   "Mark halfway: QR 7 and 50 dh.",
+   "80 dh is more than 50 dh. It is after halfway.",
+   "QR 7 and 80 dh is nearer QR 8 than QR 7.",
+   "So QR 7 and 80 dh is about QR 8."
+  ],
+  "why": "QR 7 and 80 dh is after halfway, QR 7 and 50 dh, so it is nearer QR 8.",
+  "say": [
+   "Between QR 7 and QR 8.",
+   "It is after halfway.",
+   "It rounds to QR 8."
+  ],
+  "answer": "QR 7 and 80 dh is about QR 8."
+ },
+ "youdo-2": {
+  "goal": "We find: 146 dh rounded to the nearest 10 dirhams.",
+  "steps": [
+   "146 dh is between 140 dh and 150 dh.",
+   "Mark halfway: 145 dh.",
+   "146 dh is after halfway.",
+   "146 dh is nearer 150 dh than 140 dh.",
+   "So 146 dh is about 150 dh."
+  ],
+  "why": "146 is after halfway, 145, so it is nearer 150 dh.",
+  "say": [
+   "146 is between 140 and 150.",
+   "It is after halfway.",
+   "It rounds to 150 dh."
+  ],
+  "answer": "146 dh is about 150 dh."
  }
 }

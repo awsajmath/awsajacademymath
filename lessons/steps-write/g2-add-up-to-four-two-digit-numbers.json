@@ -47,5 +47,37 @@
   ],
   "answer": "There are 2 tens and 3 ones.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "warm-2": {
+  "goal": "We decide: is each of the 3 equal parts a half, a third or a fourth?",
+  "steps": [
+   "Number the parts: 1, 2, 3.",
+   "They are all the same size.",
+   "2 equal parts are halves. 4 equal parts are fourths.",
+   "3 equal parts are thirds.",
+   "So each part is a third."
+  ],
+  "why": "The cake is cut into 3 equal parts, and 3 equal parts are thirds.",
+  "say": [
+   "3 equal parts are thirds.",
+   "Each part is a third."
+  ],
+  "answer": "Each part is a third (1/3)."
+ },
+ "pre-0": {
+  "goal": "We find: 7 + ? = 10",
+  "steps": [
+   "The whole is 10. One part is 7.",
+   "Start at 7. Count on to 10: 8, 9, 10.",
+   "That is 3 more.",
+   "So 7 + 3 = 10."
+  ],
+  "why": "7 and 3 are a bond to 10.",
+  "say": [
+   "The whole is 10.",
+   "One part is 7.",
+   "7 + 3 = 10."
+  ],
+  "answer": "7 + 3 = 10."
  }
 }

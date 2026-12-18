@@ -45,5 +45,21 @@
    "It is 30 minutes."
   ],
   "answer": "Half an hour = 30 minutes."
+ },
+ "pre-1": {
+  "goal": "We find: 14 = 10 + ?",
+  "steps": [
+   "The whole is 14. One part is 10.",
+   "14 is 1 ten and 4 ones.",
+   "The other part is the ones: 4.",
+   "So 14 = 10 + 4."
+  ],
+  "why": "1 ten and 4 ones make 14.",
+  "say": [
+   "The whole is 14.",
+   "One part is 10.",
+   "14 = 10 + 4."
+  ],
+  "answer": "14 = 10 + 4."
  }
 }

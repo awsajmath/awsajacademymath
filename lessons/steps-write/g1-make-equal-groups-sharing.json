@@ -45,5 +45,20 @@
    "10 ones make 1 ten."
   ],
   "answer": "1 ten = 10 ones."
+ },
+ "warm-2": {
+  "goal": "We decide: is 1 half shaded?",
+  "steps": [
+   "Count the equal parts: 2. They are halves.",
+   "Put a check on each shaded part. Count the checks: 1.",
+   "So yes, 1 half is shaded."
+  ],
+  "why": "1 of 2 equal parts is shaded, and that is 1 half.",
+  "say": [
+   "2 equal parts are halves.",
+   "1 part is shaded.",
+   "Yes, 1 half is shaded."
+  ],
+  "answer": "Yes, 1 half is shaded."
  }
 }

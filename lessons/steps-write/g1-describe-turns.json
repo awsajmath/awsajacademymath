@@ -29,5 +29,20 @@
    "3 tens and 4 ones is 34."
   ],
   "answer": "3 tens and 4 ones is 34."
+ },
+ "warm-2": {
+  "goal": "We decide: is 1 quarter or 3 quarters shaded?",
+  "steps": [
+   "Count the equal parts: 4. They are quarters.",
+   "Put a check on each shaded part. Count the checks: 3.",
+   "So 3 quarters is shaded. Circle 3 quarters."
+  ],
+  "why": "3 of the 4 equal parts are shaded, so it is 3 quarters.",
+  "say": [
+   "4 equal parts are quarters.",
+   "3 parts are shaded.",
+   "It is 3 quarters."
+  ],
+  "answer": "3 quarters is shaded."
  }
 }

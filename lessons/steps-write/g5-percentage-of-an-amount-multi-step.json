@@ -319,5 +319,21 @@
    "3 tenths is 0.3."
   ],
   "answer": "3 tenths = 0.3."
+ },
+ "pre-2": {
+  "goal": "We find: 20% of 500.",
+  "steps": [
+   "Draw a bar for 500 in 10 equal parts. Each part is 10%.",
+   "Find 10%: 500 ÷ 10 = 50.",
+   "20% is 2 parts: 2 × 50 = 100.",
+   "So 20% of 500 is 100."
+  ],
+  "why": "20% is 2 groups of 10%, and 10% of 500 is 50.",
+  "say": [
+   "10% of 500 is 50.",
+   "20% is 2 parts.",
+   "2 × 50 = 100."
+  ],
+  "answer": "20% of 500 is 100."
  }
 }

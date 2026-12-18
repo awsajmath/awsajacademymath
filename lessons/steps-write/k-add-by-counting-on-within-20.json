@@ -46,5 +46,21 @@
    "There are 8 balls."
   ],
   "answer": "There are 8 balls."
+ },
+ "youdo-7": {
+  "goal": "We find: 5 + ? = 8",
+  "steps": [
+   "The whole is 8. One part is 5.",
+   "Touch 5. Count on to 8: 6, 7, 8.",
+   "Count the jumps: 3.",
+   "So 5 + 3 = 8."
+  ],
+  "why": "From 5 to 8 is 3 jumps, so 5 and 3 make 8.",
+  "say": [
+   "Start at 5.",
+   "Count on: 6, 7, 8.",
+   "5 + 3 = 8."
+  ],
+  "answer": "5 + 3 = 8. The missing number is 3."
  }
 }

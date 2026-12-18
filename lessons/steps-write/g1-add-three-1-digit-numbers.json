@@ -57,5 +57,70 @@
    "3 tens and 4 ones is 34."
   ],
   "answer": "3 tens and 4 ones is 34."
+ },
+ "warm-1": {
+  "goal": "We find: what fraction is shaded?",
+  "steps": [
+   "Count the equal parts: 4.",
+   "Put a check on each shaded part. Count the checks: 1.",
+   "So 1 fourth (quarter) is shaded."
+  ],
+  "why": "1 of 4 equal parts is shaded. That is 1 fourth.",
+  "say": [
+   "4 equal parts.",
+   "1 part is shaded.",
+   "It is 1 fourth."
+  ],
+  "answer": "1 fourth (quarter) is shaded."
+ },
+ "exit-0": {
+  "goal": "We find: 8 + 5 + 2 = ?",
+  "steps": [
+   "Find 2 numbers that make 10: 8 and 2.",
+   "8 + 2 = 10.",
+   "10 + 5 = 15.",
+   "So 8 + 5 + 2 = 15."
+  ],
+  "why": "We made 10 first with 8 and 2. 10 and 5 make 15.",
+  "say": [
+   "8 and 2 make 10.",
+   "10 + 5 = 15.",
+   "8 + 5 + 2 = 15."
+  ],
+  "answer": "8 + 5 + 2 = 15.",
+  "note": "Exit key is empty on the card; the answer 15 is from the teaching point (8 and 2 make 10, 10 + 5 = 15)."
+ },
+ "exit-1": {
+  "goal": "We find: 8 + ? = 15",
+  "steps": [
+   "Draw a part-whole model. The whole is 15. One part is 8.",
+   "Count on from 8 to 15: 9, 10, 11, 12, 13, 14, 15.",
+   "That is 7.",
+   "So 8 + 7 = 15."
+  ],
+  "why": "8 and 7 make 15. Check: 15 − 8 = 7.",
+  "say": [
+   "The whole is 15.",
+   "One part is 8.",
+   "8 and 7 make 15."
+  ],
+  "answer": "8 + 7 = 15. The missing number is 7.",
+  "note": "Exit key is empty on the card; the answer 7 is from the teaching point (8 and 7 make 15)."
+ },
+ "youdo-4": {
+  "goal": "We find: 9 + ? = 14",
+  "steps": [
+   "Draw a part-whole model. The whole is 14. One part is 9.",
+   "Count on from 9 to 14: 10, 11, 12, 13, 14.",
+   "That is 5 jumps.",
+   "So 9 + 5 = 14."
+  ],
+  "why": "9 and 5 make 14. Check: 14 − 9 = 5.",
+  "say": [
+   "The whole is 14.",
+   "One part is 9.",
+   "9 and 5 make 14."
+  ],
+  "answer": "9 + 5 = 14. The missing number is 5."
  }
 }

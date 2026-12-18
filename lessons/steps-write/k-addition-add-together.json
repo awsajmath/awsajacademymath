@@ -44,5 +44,38 @@
   ],
   "answer": "4 tens and 2 ones is 42.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "pre-2": {
+  "goal": "We find: the other part when the whole is 7 and one part is 5.",
+  "steps": [
+   "Point to the whole: 7. Point to the part: 5.",
+   "Start at 5. Count on to 7: 6, 7.",
+   "That is 2.",
+   "So the other part is 2."
+  ],
+  "why": "5 and 2 make 7.",
+  "say": [
+   "The whole is 7.",
+   "One part is 5.",
+   "The other part is 2."
+  ],
+  "answer": "The other part is 2."
+ },
+ "exit-1": {
+  "goal": "We find: the whole when the parts are 4 and 5.",
+  "steps": [
+   "Point to the parts: 4 and 5.",
+   "The whole is both parts together.",
+   "Start at 5. Count on 4: 6, 7, 8, 9.",
+   "So the whole is 9. Write 9 in the top circle."
+  ],
+  "why": "4 and 5 make 9, so the whole is 9.",
+  "say": [
+   "The parts are 4 and 5.",
+   "Put them together.",
+   "The whole is 9."
+  ],
+  "answer": "The whole is 9.",
+  "note": "The Exit key is empty in the lesson data; the answer (9) is worked out and agrees with the card's teaching point."
  }
 }

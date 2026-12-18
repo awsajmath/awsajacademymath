@@ -30,5 +30,21 @@
    "It is 65 dirhams."
   ],
   "answer": "The total is 65 dirhams."
+ },
+ "pre-0": {
+  "goal": "We find: the other part when the whole is 10 and one part is 6.",
+  "steps": [
+   "The whole is 10. One part is 6.",
+   "Start at 6. Count on to 10: 7, 8, 9, 10.",
+   "That is 4.",
+   "So the other part is 4."
+  ],
+  "why": "6 + 4 = 10, so 10 − 6 = 4.",
+  "say": [
+   "The whole is 10.",
+   "One part is 6.",
+   "The other part is 4."
+  ],
+  "answer": "The other part is 4."
  }
 }

@@ -45,5 +45,21 @@
    "There are 9 balls."
   ],
   "answer": "There are 9 balls."
+ },
+ "pre-1": {
+  "goal": "We find: how many in all, 4 red and 3 yellow.",
+  "steps": [
+   "The parts are 4 red and 3 yellow.",
+   "Count the red: 1, 2, 3, 4.",
+   "Count on the yellow: 5, 6, 7.",
+   "So there are 7 in all."
+  ],
+  "why": "4 and 3 make 7. The whole is both colors.",
+  "say": [
+   "Count the red: 4.",
+   "Count on the yellow.",
+   "There are 7 in all."
+  ],
+  "answer": "There are 7 in all."
  }
 }

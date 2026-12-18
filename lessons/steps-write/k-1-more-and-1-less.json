@@ -361,5 +361,19 @@
    "There are 8 counters."
   ],
   "answer": "There are 8 counters."
+ },
+ "warm-3": {
+  "goal": "We find: 5 red and 3 yellow. How many in all?",
+  "steps": [
+   "Count the red: 5.",
+   "Keep counting the yellow: 6, 7, 8.",
+   "So there are 8 in all."
+  ],
+  "why": "5 and 3 make 8. The parts go together to make the whole.",
+  "say": [
+   "In all means both parts.",
+   "5 and 3 make 8."
+  ],
+  "answer": "There are 8 in all."
  }
 }

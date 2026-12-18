@@ -345,5 +345,20 @@
    "Draw the arrow there."
   ],
   "answer": "Draw the arrow halfway between 70 and 80."
+ },
+ "pre-2": {
+  "goal": "We find: how many intervals (spaces) from 0 to 20?",
+  "steps": [
+   "Touch each space from 0 to 20.",
+   "Count the spaces, not the marks: 1, 2, 3, 4.",
+   "So there are 4 intervals from 0 to 20."
+  ],
+  "why": "An interval is the space between 2 marks. There are 4 spaces from 0 to 20.",
+  "say": [
+   "Count the spaces.",
+   "Not the marks.",
+   "There are 4 intervals."
+  ],
+  "answer": "There are 4 intervals from 0 to 20."
  }
 }

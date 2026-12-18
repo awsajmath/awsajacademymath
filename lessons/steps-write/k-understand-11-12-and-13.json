@@ -334,5 +334,21 @@
   ],
   "answer": "A and B show 13 (C shows 12).",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "warm-2": {
+  "goal": "We find: the whole is 7, one part is 5. What is the other part?",
+  "steps": [
+   "The whole is 7.",
+   "One part is 5.",
+   "Count on from 5 to 7: 6, 7. That is 2.",
+   "So the other part is 2."
+  ],
+  "why": "5 and 2 make 7.",
+  "say": [
+   "The whole is 7.",
+   "One part is 5.",
+   "The other part is 2."
+  ],
+  "answer": "The other part is 2."
  }
 }

@@ -260,5 +260,20 @@
    "QR 1 is 100 dh."
   ],
   "answer": "100 dirhams make QR 1."
+ },
+ "warm-1": {
+  "goal": "We find: what fraction is shaded when 3 of 8 equal parts are shaded.",
+  "steps": [
+   "Count all the equal parts: 8. That is the denominator.",
+   "Count the shaded parts: 3. That is the numerator.",
+   "So 3/8 (3 eighths) is shaded."
+  ],
+  "why": "3 of the 8 equal parts are shaded, so it is 3 eighths.",
+  "say": [
+   "Denominator: all the equal parts.",
+   "Numerator: the shaded parts.",
+   "It is 3 eighths."
+  ],
+  "answer": "3 eighths (3/8) is shaded."
  }
 }
