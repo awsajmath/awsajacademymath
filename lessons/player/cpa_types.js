@@ -5040,7 +5040,7 @@
     if (tag && t.startsWith(tag)) t = t.slice(tag.length).trim();
     t = t.replace(/^[★\s]+/, '').replace(/\s+/g, ' ').replace(/[“”]/g, '"').replace(/’/g, "'").trim();
     { let q;   // two cards that are plain unit facts under the words: "Tiny says: I have ten hundreds. 10 hundreds =", "Mo counts: 8 hundred, 9 hundred, 10 hundred."
-      if ((q = /^Tiny says: "I have ten (hundreds|tens)\." Write the number another way\. (10 \1 =)$/.exec(t))) t = q[2];
+      if ((q = /^[A-Z][a-z]+ says: "I have ten (hundreds|tens)\." Write the number another way\. (10 \1 =)$/.exec(t))) t = q[2];
       else if ((q = /^[A-Z][a-z]+ counts: 8 hundred, 9 hundred, 10 hundred\. What is 10 hundred\? 10 hundred is \.$/.exec(t))) t = '10 hundreds ='; }
     if (/[<>×÷−]|\d\.\d|\b(?:true|false|tiny|says?|correct|right|wrong|explain|why|because|compare|greater|less|more|fewer|round|riyals?|dh|QR|cm|kg|ml|km|mm|missing digits?|cards?|odd|even|multiple)\b/i.test(t)) return null;
     const quick = ctx.mode === 'quick', cardTx = [card.tp || ''].concat(card.make || [], card.see || []).join(' ');
@@ -7311,7 +7311,7 @@
     // two items whose words trip the reasoning filter but are plain place value: "Tiny counts 87 hundredths one by one. Exchange ...",
     // "Write the number. Why do we write a 0?" (the 0 step answers the why)
     let tinyU = null, why = false, m0;
-    if ((m0 = /^Tiny counts (\d{2}) (tenths|hundredths|thousandths) one by one\. Exchange 10 \2 for 1 (one|tenth|hundredth)\. (?:ones?|tenths?|hundredths?) and (\d) \2 \1 \2 =$/.exec(t)) && +m0[1] % 10 === +m0[4]) { tinyU = m0; t = 'UNITS-UP'; }
+    if ((m0 = /^[A-Z][a-z]+ counts (\d{2}) (tenths|hundredths|thousandths) one by one\. Exchange 10 \2 for 1 (one|tenth|hundredth)\. (?:ones?|tenths?|hundredths?) and (\d) \2 \1 \2 =$/.exec(t)) && +m0[1] % 10 === +m0[4]) { tinyU = m0; t = 'UNITS-UP'; }
     if (/^Write the number\. Why do we write a 0\? The number is ?\.?$/.test(t)) { why = true; t = 'Write the number. The number is .'; }
     if (/\b(?:true|false|tiny|says?|said|thinks?|writes|correct|right|wrong|explain|why|because|agree|disagree|compare|greater|greatest|less|least|smallest|largest|order|ascending|descending|round|rounds|nearest|between|riyals?|dh|dirhams?|QR|cm|kg|km|mm|mL|number line|arrow|interval|cards?|sequence|rule|term|percent|halfway|fraction|shaded|count (?:on|back|in)|circle all|all that|different|estimate|money|coins?|equal to)\b/i.test(t)) return null;
     if (/[<>÷−%]/.test(t)) return null;
