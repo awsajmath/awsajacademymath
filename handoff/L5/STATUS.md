@@ -124,7 +124,7 @@ Started 14 Dec 2026 by the L6 + L5 thread. Branch claude/project-thread-ut1dxd (
 (rounding, time-durations, fraction-of-set, count-money, powers-of-10, number-line-position, count-objects, factors-multiples-primes, convert-units, compare-measures, tens-ones, fraction-decimal-percent and compare-multi-digit, place-value-3-4-digit, divide-by-1-digit, perimeter, area-rectangles and decimal-place-value, tell-time, money-calculation, coordinates and add-sub-fractions done 18 Dec.) Next: read-scales, bar-model-word-problem, missing-angles (L6 templates being written in PR 180). The rest of the L6 catalog. Then the Q4 D M S B strip for G4-G5.
 
 ## Tests (18 Dec 2026, money-calculation, coordinates, add-sub-fractions passes)
-steps_write_test on the 74 changed lessons: 4946 passed, 0 failed. chain.py: the 4 known errors on main. publish.py --check: up to date.
+steps_write_test on the 74 changed lessons: 4946 passed, 0 failed. chain.py: the 4 known errors on main plus 13 false positives on correct fraction lines (it reads 4/5 − 1/5 = 3/5 as whole numbers). publish.py --check: up to date.
 
 ## Tests (18 Dec 2026, tell-time pass)
 steps_write_test on the 71 tell-time lessons: 6220 passed, 0 failed. chain.py: the 4 known errors on main. publish.py --check: up to date.
