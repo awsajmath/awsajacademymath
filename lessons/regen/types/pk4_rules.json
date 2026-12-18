@@ -1,6 +1,10 @@
 {
  "note": "regen-80 round 5 (18 Dec): CPV rules for types/pk4.js (pv_pwm, pv_pick, pv_half) and more lesson wordings for older types. nparam x: no number sizes it.",
  "rules": [
+  {"type": "pv_ways", "match": "^Partition (\\d\\d) in 2 ways\\. \\| (\\d\\d) = \\d0 \\+ \\2 = \\d0 \\+$", "grades": "G1 G2", "params": {"say": "part", "ways": 2}, "number": "Partition (\\d+)", "nparam": "num", "answer": "^\\d · ", "note": "regen-80 round 6"},
+  {"type": "pv_ways", "match": "^Partition (\\d\\d) in 2 ways\\. \\| (\\d\\d) = \\d0 \\+ \\2 = \\d0 \\+$", "grades": "G1 G2", "params": {"say": "part", "ways": 2, "start": 1}, "number": "Partition (\\d+)", "nparam": "num", "answer": "^1\\d · "},
+  {"type": "pv_ways", "match": "^Find 3 ways to partition (\\d\\d)\\. \\| (\\d\\d) = \\d0 \\+ \\2 = \\d0 \\+ \\2 = \\d0 \\+$", "grades": "G1 G2", "params": {"say": "find", "ways": 3}, "number": "partition (\\d+)", "nparam": "num"},
+  {"type": "pv_ways", "match": "^Exchange 1 ten for 10 ones\\. Complete\\. \\| (\\d\\d) = \\d tens and ones? \\1 = \\d tens and ones$", "grades": "G1 G2", "params": {"say": "exch", "form": "tens", "ways": 2}, "number": "\\| (\\d+) =", "nparam": "num"},
   {
    "type": "pw_all",
    "match": "^(?:Find the small groups|Count the dots|Count the 10)\\. Explain what you see\\. \\|(?: I see \\d+ and \\d+\\. There are ___ in all\\.)?\\s*$",

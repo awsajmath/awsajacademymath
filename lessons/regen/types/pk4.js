@@ -331,4 +331,38 @@
 
   // the player draws pv_pwm the strand way (the answer boxes sit in the circles: meta.slots)
   if (root && root.AwsajRegenView && root.AwsajRegenView.strand) root.AwsajRegenView.strand('pv_pwm', true);
+
+  // ======================================================================== pv_ways (regen-80 round 6)
+  // A 2-digit number partitioned 2 or 3 ways, one ten moved each line: "Partition 45 in 2 ways. | 45 = 40 + [] / 45 = 30 + []"
+  // (params.say 'part'), "Find 3 ways to partition 45." (say 'find'), "Exchange 1 ten for 10 ones. Complete. | 47 = 4 tens and
+  // [] ones / 47 = 3 tens and [] ones" (say 'exch', params.form 'tens'). params.ways 2 | 3; params.num: the lesson's number;
+  // params.start 1: the first line has a ten moved already (63 = 50 + [] / 63 = 40 + []).
+  var WY_TIERS = [{ lo: 21, hi: 39 }, { lo: 41, hi: 69 }, { lo: 71, hi: 99 }];
+  Regen.register('pv_ways', {
+    label: 'Partition a number 2 or 3 ways (move a ten)', grades: ['G1', 'G2'], defaults: {},
+    tiers: function () { return WY_TIERS; },
+    defaultTier: function (P, list) { for (var i = 0; i < list.length; i++) if (P.num >= list[i].lo && P.num <= list[i].hi) return i; return 1; },
+    pick: function (r, t, P) {
+      var w = P.ways || 2;
+      for (var tries = 0; tries < 200; tries++) {
+        var n = ri(r, t.lo, t.hi);
+        if (n % 10 === 0 || Math.floor(n / 10) < w + (P.start || 0)) continue;
+        return { n: n };
+      }
+      throw new Error('pv_ways');
+    },
+    build: function (v, P) {
+      var n = v.n, w = P.ways || 2, t = Math.floor(n / 10), o = n % 10, lines = [], ans = [], tens = P.form === 'tens';
+      for (var i = P.start || 0; i < w + (P.start || 0); i++) {
+        lines.push(tens ? n + ' = ' + (t - i) + ' ' + (t - i === 1 ? 'ten' : 'tens') + ' and [] ' + (o + 10 * i === 1 ? 'one' : 'ones') : n + ' = ' + (10 * (t - i)) + ' + []');
+        ans.push(String(o + 10 * i));
+      }
+      var prompt = P.say === 'exch' ? 'Exchange 1 ten for 10 ones. Complete.' : P.say === 'find' ? 'Find ' + w + ' ways to partition ' + n + '.' : 'Partition ' + n + ' in ' + w + ' ways.';
+      var steps = [{ text: 'Partition by place first.', change: n + ' = ' + (10 * t) + ' + ' + o, say: n + ' is ' + t + ' tens and ' + o + ' ones.' },
+        { text: '1 ten less means 10 more ones.', change: (10 * (t - 1)) + ' + ' + (o + 10), say: 'Move 1 ten to the ones.' },
+        { text: 'Fill each line.', change: ans.join(', '), say: 'The parts still make ' + n + '.' }];
+      return { prompt: prompt, frame: lines.join('\n'), picture: '', ans: ans, steps: steps,
+        mistake: 'Writing ' + o + ' on every line: the ten that moved was not added to the ones.', meta: { n: n, max: n } };
+    }
+  });
 })(typeof window !== 'undefined' ? window : this);
