@@ -2349,5 +2349,84 @@
       { label: 'PK, Draw more ducks to make 7', params: { grade: 'PK', form: 'tomake', obj: 'duck', tier: 1 }, values: { w: 7, k: 3 }, src: 'PK4 · How many did I add? · You Do: "There are 4 ducks. Draw more ducks to make 7." (exact)' }]
   });
 
+
+  // ------------------------------------------------------------ 35. columns: write the answer under the line (K to G4)
+  // "Add or subtract. Write the answer under the line." (6 + 4, 10 − 3 in two columns), "Write the answer." (K: 2 + 3
+  // down a column), "Add in columns." (T O: 43 + 5), "Subtract. Write the answer under the line." (60 − 40, 80 − 30),
+  // "Add. Is there an exchange?" (5-digit). One to three small columns side by side, each with its answer box under the
+  // line (<foreignObject data-slot>). Tiers by the hardest kind of calculation (the addsub_pick kinds, with 5 and tens):
+  // w5, w10, w20, 2d1, 10s, 2d10, 2d2, 3d1, 3d10, 3d2, 3d3, 4d, 5d. P.op: + | − | mix; P.cols: 1 to 3; P.pv: place headers.
+  var COLS_K = ['w5', 'w10', 'w20', '2d1', '10s', '2d10', '2d2', '3d1', '3d10', '3d2', '3d3', '4d', '5d'];
+  function colsNums(r, k, op) {
+    if (k === 'w5') return calcPick(r, 'w5', op);
+    if (k === '10s') {
+      for (var tries = 0; tries < 500; tries++) {
+        var a = 10 * ri(r, 2, 9), b = 10 * ri(r, 1, 8);
+        if (op === '+' ? a + b > 90 || a + b <= 20 : b >= a || a <= 20) continue;
+        return { a: a, b: b };
+      }
+    }
+    return pickNums(r, k, op);
+  }
+  function colsPic(list, P) {
+    var maxD = 0;
+    list.forEach(function (c) { maxD = Math.max(maxD, nd(c.a), nd(c.b), nd(calc(c.a, c.op, c.b))); });
+    var cw = maxD > 3 ? 44 : 52, colW = 40 + maxD * cw, gap = 50, hy = P.pv ? 30 : 0, r1 = hy + 4, r2 = r1 + 56, ly = r2 + 64, body = '';
+    list.forEach(function (c, i) {
+      var x0 = 6 + i * (colW + gap) + 36, g = '<g data-part="col' + i + '">';
+      if (P.pv) for (var k = maxD - 1; k >= 0; k--) {
+        var hx = x0 + (maxD - 1 - k) * cw;
+        g += '<rect x="' + hx + '" y="0" width="' + cw + '" height="28" fill="' + K.PV_COLOR[k] + '" stroke="#555" stroke-width="1.5"/>' +
+          '<text x="' + (hx + cw / 2) + '" y="20" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">' + K.PLACE_SHORT[k] + '</text>';
+      }
+      [[c.a, r1, 'top'], [c.b, r2, 'bottom']].forEach(function (row) {
+        var str = String(row[0]);
+        for (var j = 0; j < str.length; j++) g += '<text data-row="' + row[2] + '" x="' + (x0 + (maxD - str.length + j) * cw + cw / 2) + '" y="' + (row[1] + 42) + '" text-anchor="middle" font-size="40" font-weight="700" ' + F + '>' + str[j] + '</text>';
+      });
+      g += '<text data-row="op" x="' + (x0 - 18) + '" y="' + (r2 + 42) + '" text-anchor="middle" font-size="40" font-weight="700" ' + F + '>' + sym(c.op) + '</text>';
+      g += '<line x1="' + (x0 - 34) + '" y1="' + ly + '" x2="' + (x0 + maxD * cw) + '" y2="' + ly + '" stroke="#222" stroke-width="3"/>';
+      g += '<foreignObject data-slot="' + i + '" x="' + (x0 - 4) + '" y="' + (ly + 8) + '" width="' + (maxD * cw + 8) + '" height="58"></foreignObject>';
+      body += g + '</g>';
+    });
+    return svgWrap(12 + list.length * colW + (list.length - 1) * gap, ly + 72, body, 'calculations in columns');
+  }
+  Regen.register('addsub_cols', {
+    label: 'Write the answer under the line (columns)', grades: ['K', 'G1', 'G2', 'G3', 'G4'],
+    defaults: { K: { k: 'w5' }, G1: { k: '2d1' }, G2: { k: '2d2' }, G3: { k: '3d3' }, G4: { k: '5d' } },
+    tiers: function () { return COLS_K.map(function (k) { return { k: k, simple: 1 }; }); },
+    pick: function (r, t, P) {
+      var n = Math.max(1, Math.min(3, P.cols || 2)), first = r() < 0.5 ? '+' : MINUS, list = [], seen = {};
+      for (var tries = 0; list.length < n && tries < 200; tries++) {
+        var op = P.op === 'mix' ? (list.length % 2 ? (first === '+' ? MINUS : '+') : first) : P.op || '+';
+        var c = colsNums(r, t.k, op), key = c.a + op + c.b;
+        if (seen[key]) continue;
+        seen[key] = 1; list.push({ a: c.a, b: c.b, op: op });
+      }
+      return { list: list };
+    },
+    build: function (v, P) {
+      var L = v.list, ops = L.map(function (c) { return c.op; }), res = L.map(function (c) { return calc(c.a, c.op, c.b); });
+      var word = ops.every(function (o) { return o === '+'; }) ? 'Add.' : ops.every(function (o) { return o === MINUS; }) ? 'Subtract.' : 'Add or subtract.';
+      var prompt = word + (P.under === 0 ? '' : L.length > 1 ? ' Write each answer under the line.' : ' Write the answer under the line.');
+      var steps = [{ text: 'Look at the sign in each column.', change: ops.join(' '), say: 'Plus means add. Minus means take away.' }];
+      L.forEach(function (c, i) {
+        var e = exchanges(c.a, c.b, c.op);
+        steps.push({ text: (c.a < 10 && c.b < 10 ? '' : 'Start with the ones. ') + fmt(c.a) + ' ' + sym(c.op) + ' ' + fmt(c.b) + ' = ' + fmt(res[i]) + '.', change: fmt(res[i]),
+          say: e ? 'Remember the exchange.' : c.a < 10 && c.b < 10 ? 'Count ' + (c.op === '+' ? 'on' : 'back') + '.' : 'No exchange this time.' });
+      });
+      steps.push({ text: 'Write each answer under the line.', change: res.map(fmt).join(', '), say: 'Check each answer.' });
+      var last = L[L.length - 1], lr = res[res.length - 1], e = exchanges(last.a, last.b, last.op), wrong = e ? noExchange(last.a, last.b, last.op) : calc(last.a, last.op === '+' ? MINUS : '+', last.b);
+      if (wrong === lr || wrong < 0) wrong = lr + 1;
+      return {
+        prompt: prompt, frame: '', picture: colsPic(L, P), ans: res.map(fmt), join: ', ', leak: 'joined', steps: steps,
+        mistake: fmt(wrong) + (e ? (last.op === '+' ? ' = an exchange was not carried.' : ' = took the smaller digit from the greater.') : wrong === lr + 1 ? ' = counted one too many.' : ' = used the wrong sign.'),
+        meta: { slots: L.length, max: Math.max.apply(null, L.map(function (c) { return Math.max(c.a, c.b); }).concat(res)), answerText: res.map(fmt).join(', ') }
+      };
+    },
+    demo: [
+      { label: 'G1, add or subtract', params: { grade: "G1", op: "mix", cols: 2, tier: 1 }, values: { list: [{ a: 6, b: 4, op: '+' }, { a: 10, b: 3, op: '−' }] }, src: 'Grade 1 · Bonds to 10 · "Add or subtract. Write the answer under the line." 6 + 4, 10 − 3 (exact)' },
+      { label: 'G1, subtract 10s', params: { grade: "G1", op: "−", cols: 2, tier: 4 }, values: { list: [{ a: 60, b: 40, op: '−' }, { a: 80, b: 30, op: '−' }] }, src: 'Grade 1 · Add and subtract 10s · "Subtract. Write the answer under the line." (exact)' }]
+  });
+
   if (typeof module !== 'undefined' && module.exports) module.exports = { strand: 'addsub' };
 })(typeof window !== 'undefined' ? window : this);

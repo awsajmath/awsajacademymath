@@ -90,6 +90,8 @@ def wording(t, text, answer="", svg=""):
             P["lead"] = _tmpl(first, ["a", "b"])
         elif not re.search(r"\d", first):
             P["lead"] = first.replace("Count the green.", "Count the yellow.")  # the counters are red and yellow
+    elif t == "addsub_cols":
+        P.update(cols_params(text, answer, svg))
     elif t == "addsub_pk":
         P.update(pk_params(text, svg))
     elif t == "addsub_takenow":
@@ -329,4 +331,62 @@ def pk_params(text, svg):
         w = max(nums + [x for x in cards if x <= 10] + [0])
     if w:
         P["lo"] = 3 if w <= 5 else 6 if w <= 8 else 9
+    return P
+
+
+COLS_K = ["w5", "w10", "w20", "2d1", "10s", "2d10", "2d2", "3d1", "3d10", "3d2", "3d3", "4d", "5d"]
+
+
+def cols_kind(a, op, b):
+    if (a + b <= 5) if op == "+" else (a <= 5):
+        return "w5"
+    k = calc_kind(a, op, b)
+    if k in ("2d10", "2d2") and (a % 10 == 0 or b % 10 == 0):
+        return "10s" if a % 10 == 0 and b % 10 == 0 else "2d10"
+    return k
+
+
+def _svg_tokens(svg):
+    out = [w for x in re.findall(r"<text[^>]*>([^<]*)</text>", svg or "") for w in x.split()]
+    return out[len(out) - out[::-1].index("="):] if "=" in out else out  # a sentence before the column: keep the column
+
+
+def cols_params(text, answer, svg):
+    """addsub_cols (round 4): the columns in the lesson picture (digits are drawn one by one, so each column's digits
+    are split into two numbers whose answer is in the key), their signs, place headers, and the hardest kind"""
+    P, toks = {}, _svg_tokens(svg)
+    P["pv"] = 1 if any(x in ("T", "O", "H", "Th", "TTh") for x in toks) else 0
+    toks = [x.replace(",", "") for x in toks if x not in ("T", "O", "H", "Th", "TTh", "=")]
+    segs, cur, signs = [], [], []
+    for x in toks:
+        if x in ("+", MINUS):
+            signs.append(x); segs.append(cur); cur = []
+        else:
+            cur.append(x)
+    if cur and segs:
+        if len(signs) == 1:
+            segs[0] = segs[0] + cur
+        # trailing digits after the last sign belong to that column (sign drawn between rows)
+        else:
+            segs[-1] = segs[-1] + cur
+    ansn = [int(x.replace(",", "")) for x in re.findall(r"\d[\d,]*", answer)]
+    kinds = []
+    for seg, op in zip(segs, signs):
+        best = None
+        if len(seg) == 2 and all(len(x) > 1 for x in seg):
+            cands = [(int(seg[0]), int(seg[1]))]
+        else:
+            dg = "".join(seg)
+            cands = [(int(dg[:i]), int(dg[i:])) for i in range(len(dg) - 1, 0, -1) if dg.isdigit() and not (dg[i] == "0" and i < len(dg) - 1)]
+        for a, b in sorted(cands, key=lambda c: -len(str(c[0]))):
+            r = a + b if op == "+" else a - b
+            if r >= 0 and r in ansn and len(str(a)) >= len(str(b)):
+                best = (a, b)
+                break
+        if best:
+            kinds.append(COLS_K.index(cols_kind(best[0], op, best[1])))
+    P["cols"] = max(1, min(3, len(signs)))
+    P["op"] = "mix" if len(set(signs)) > 1 else (signs[0] if signs else "+")
+    if kinds:
+        P["k"] = COLS_K[max(kinds)]
     return P

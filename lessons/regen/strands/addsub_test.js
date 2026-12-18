@@ -741,3 +741,31 @@ S.addsub_pk = function (p, H) {
 Object.assign(module.exports.params, { addsub_pk: [{ form: 'xleft', obj: 'fish' }, { form: 'xleft', obj: 'cookie' }, { form: 'more' }, { form: 'start' }, { form: 'added' }, { form: 'taken' }, { form: 'all' },
   { form: 'tomake', obj: 'duck' }, { form: 'tomake', obj: 'apple' }, { form: 'objmore', obj: 'apple' }, { form: 'color' }, { form: 'xtaken' }] });
 module.exports.pages.push([[{ type: 'addsub_pk', params: { grade: 'PK', form: 'xleft', obj: 'apple' } }, { type: 'addsub_pk', params: { grade: 'PK', form: 'taken' } }], { count: 6, level: 'mixed' }]);
+
+// columns: read each small column's digits (top, bottom) and its sign; the hardest kind is the level
+const COLS_K = ['w5', 'w10', 'w20', '2d1', '10s', '2d10', '2d2', '3d1', '3d10', '3d2', '3d3', '4d', '5d'];
+function colsKind(a, op, b) {
+  if (op === '+' ? a + b <= 5 : a <= 5) return 'w5';
+  const k = calcKind(a, op, b);
+  if ((k === '2d10' || k === '2d2') && (a % 10 === 0 || b % 10 === 0)) return a % 10 === 0 && b % 10 === 0 ? '10s' : '2d10';
+  return k;
+}
+S.addsub_cols = function (p, H) {
+  const pic = p.picture, out = [], kinds = [];
+  for (let i = 0; ; i++) {
+    const g = H.part(pic, 'col' + i);
+    if (!g) break;
+    const row = (name) => +[...g.matchAll(new RegExp('<text data-row="' + name + '"[^>]*>([^<]*)</text>', 'g'))].map((m) => m[1]).join('');
+    const a = row('top'), b = row('bottom'), op = [...g.matchAll(/<text data-row="op"[^>]*>([^<]*)<\/text>/g)][0][1];
+    H.ok(new RegExp('data-slot="' + i + '"').test(g), 'addsub_cols: an answer box under each line');
+    H.ok(op === '+' || calc(a, op, b) > 0, 'addsub_cols: a real subtraction');
+    out.push(H.fmt(calc(a, op, b))); kinds.push(COLS_K.indexOf(colsKind(a, op, b)));
+  }
+  H.ok(out.length >= 1 && out.length === p.meta.slots && p.frame === '', 'addsub_cols: one slot for each column');
+  const ops = texts(pic).filter((x) => x === '+' || x === '−');
+  H.ok(p.prompt.startsWith(ops.every((o) => o === '+') ? 'Add.' : ops.every((o) => o === '−') ? 'Subtract.' : 'Add or subtract.'), 'addsub_cols: the prompt names the signs');
+  return { answer: out, score: [Math.max(...kinds)] };
+};
+module.exports.leak = Object.assign(module.exports.leak || {}, { addsub_cols: () => false });  // digits are drawn one by one; an answer can match a number in another column
+Object.assign(module.exports.params, { addsub_cols: [{ op: 'mix', cols: 2 }, { op: 'mix', cols: 3 }, { op: '+', cols: 1 }, { op: '−', cols: 1, pv: 1 }, { op: '−', cols: 2 }, { op: '+', cols: 2, pv: 1 }] });
+module.exports.pages.push([[{ type: 'addsub_cols', params: { grade: 'G1', op: 'mix', cols: 2 } }], { count: 6, level: 'mixed' }]);
