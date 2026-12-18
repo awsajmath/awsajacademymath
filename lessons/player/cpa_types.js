@@ -3,7 +3,7 @@
    steps, each with its own picture. A problem no template reads keeps the lines from its Concrete/visual card.
    Look: Tim's approved /mnt/project-files/large/L6/q/steps-make-see-write.png (given numbers in colored boxes: the first
    red, the second blue; moves in gold; the answer is never shaded).
-   Types built: make-10-to-add, number-bonds, times-table-array, count-sequence, shapes-2d, fraction-of-shape, add-sub-one-place. */
+   Types built: make-10-to-add, number-bonds, times-table-array, count-sequence, shapes-2d, fraction-of-shape, add-sub-one-place, quick-fact. */
 (function () {
   'use strict';
   if (window.AwsajCPATypes) return;
@@ -905,6 +905,76 @@
     }
     if (ctx.mode === 'quick') return { type: 'add-sub-one-place', make: [], see: see.slice(-1) };
     return { type: 'add-sub-one-place', make, see };
+  } });
+
+  /* ---------------------------------------------------------------- quick-fact: one + or − fact in a Warm-up or Check box (K-G5)
+     Mode 'quick' only: See it + Write it, no Make it (Tim). Times and division facts are times-table-array (skip count).
+     Facts within 20: K points to the counters on ten frames; G1+ sees ten frames (no ten crossed), or a number line that
+     makes 10 or goes back to 10 (a ten crossed). Tens facts (40 + 30, 100 − 70, 3,000 + 1,000): counters of 10, 100 or
+     1,000 with "Think 4 + 3". The answer is never drawn or written; the end of a jump is an empty box. */
+  const QF_N = '(\\d{1,2}(?:,\\d{3})+|\\d{1,5})';
+  const QF = new RegExp(`^(.*?)${QF_N}\\s*([+−-])\\s*${QF_N}\\s*=\\s*(?:\\?|_+|\\[\\s*\\])?\\s*\\.?$`);
+  // the given numbers down the left of a picture: [[text, color]]; red and blue get a box, gold (take away) plain
+  const qfLW = labs => labs ? Math.max(...labs.map(([v]) => Math.max(44, String(v).length * 20 + 20))) : 0;   // the label column's width
+  const qfLabs = (labs, y0, dy) => { const cx = 14 + qfLW(labs) / 2; return labs.map(([v, c], i) => c === GOLD ? txt(cx, y0 + i * dy, v, { size: 28, fill: '#6E4300' }) : box(cx, y0 + i * dy, v, c, 28)).join(''); };
+  // n counters (up to 20) on one or two ten frames, col(i) -> {c} | {gone}; labs: the given numbers at the left
+  function qfFrames(n, col, labs) {
+    const fr = n > 10 ? 2 : 1, x0 = labs ? qfLW(labs) + 44 : 20; let s = labs ? qfLabs(labs, 20 + C / 2, C) : '';
+    for (let f = 0; f < fr; f++) s += frame(x0 + f * (5 * C + 30), 20, i => { const k = f * 10 + i; return k < n ? col(k) : null; });
+    return svg(x0 + 20 + fr * 5 * C + (fr - 1) * 30, 2 * C + 40, s);
+  }
+  // m place value counters of P (rows of 10); o.add n more in blue (gold ring) or o.gone the last n crossed out; labs as above
+  function qfCounters(P, m, o, labs) {
+    o = o || {}; const tot = m + (o.add || 0), r = 29, g = 68, per = 10, rows = Math.ceil(tot / per), x0 = labs ? qfLW(labs) + 36 : 20, W = x0 + 20 + Math.min(tot, per) * g, H = Math.max(30 + rows * g, labs ? 40 + labs.length * 60 : 0);
+    const lab = fmt(P), fs = lab.length <= 2 ? 22 : lab.length <= 3 ? 19 : lab.length <= 5 ? 14 : 11; let s = labs ? qfLabs(labs, 15 + g / 2, 60) : '';
+    for (let i = 0; i < tot; i++) { const cx = x0 + g / 2 + (i % per) * g, cy = 15 + g / 2 + Math.floor(i / per) * g, nw = i >= m, gone = o.gone && i >= m - o.gone;
+      s += `<circle cx="${cx}" cy="${cy}" r="${r}" fill="${gone ? '#fff' : nw ? BLUE : RED}" stroke="${gone ? MUTE : nw ? GOLD : INK}" stroke-width="${nw ? 4 : 1.6}" ${gone ? 'stroke-dasharray="4 3"' : ''}/>`;
+      s += gone ? `<path d="M${cx - 17} ${cy - 17}L${cx + 17} ${cy + 17}M${cx + 17} ${cy - 17}L${cx - 17} ${cy + 17}" stroke="${GOLD}" stroke-width="4.5" stroke-linecap="round"/>` : txt(cx, cy + 1, lab, { size: fs, fill: '#fff' }); }
+    return svg(Math.max(W, 200), H, s);
+  }
+  T.push({ id: 'quick-fact', match(t, ctx) {
+    ctx = ctx || {}; if (ctx.mode !== 'quick') return null;
+    const tagEl = ctx.el && ctx.el.querySelector ? ctx.el.querySelector('.wtag') : null, tag = tagEl ? tagEl.textContent.trim() : '';
+    if (tag && t.startsWith(tag)) t = t.slice(tag.length).trim();   // "Add facts8 + 7 =": the strand tag is glued on
+    if (/column|written|estimate|round|\d\s*\/\s*\d|\d\.\d|[×÷()%°]/i.test(t + ' ' + tag)) return null;
+    const m = QF.exec(t); if (!m) return null;
+    const pre = m[1], a = pnum(m[2]), op = m[3] === '+' ? '+' : '−', b = pnum(m[4]);
+    if (/[+−=<>]/.test(pre)) return null;
+    if ((pre.match(/\d[\d,]*/g) || []).some(x => pnum(x) !== a && pnum(x) !== b)) return null;   // other numbers in the words: not one fact
+    const G = String(ctx.grade || (window.LESSON || {}).grade || '').toUpperCase(), K = G === 'K';
+    const res = op === '+' ? a + b : a - b; if (res < 0) return null;
+    const see = (text, pic) => ({ type: 'quick-fact', make: [], see: [{ text, pic }] });
+    // tens facts: both numbers are whole tens (or hundreds, thousands) and the fact in those units is within 20
+    if (Math.max(a, b, res) > 20) {
+      let P = 10; while (a % (P * 10) === 0 && b % (P * 10) === 0 && P < 10000 && (a || b)) P *= 10;
+      if (a % P || b % P || !a || !b) return null;
+      const ma = a / P, mb = b / P; if (Math.max(ma, mb, res / P) > 20) return null;
+      const u = { 10: ['ten', 'tens'], 100: ['hundred', 'hundreds'], 1000: ['thousand', 'thousands'], 10000: ['ten thousand', 'ten thousands'] }[P], un = v => `${v} ${v === 1 ? u[0] : u[1]}`;
+      const tx = `${fmt(a)} is ${un(ma)}. ${fmt(b)} is ${un(mb)}. Think ${ma}\u00a0${op}\u00a0${mb}.`;
+      return see(tx, () => op === '+' ? qfCounters(P, ma, { add: mb }, [[fmt(a), RED], ['+' + fmt(b), BLUE]]) : qfCounters(P, ma, { gone: mb }, [[fmt(a), RED], ['−' + fmt(b), GOLD]]));
+    }
+    // facts within 20
+    if (op === '+') {
+      if (!a || !b) { const v = a || b; return see(`0 means none. ${K ? 'Point to the' : 'Look at the'} ${v}. Nothing joins.`, () => qfFrames(v, () => ({ c: RED }), [[v, RED], ['+0', BLUE]])); }
+      const both = () => qfFrames(a + b, i => ({ c: i < a ? RED : BLUE }), [[a, RED], ['+' + b, BLUE]]), bigFirst = () => qfFrames(a + b, i => ({ c: i < Math.max(a, b) ? RED : BLUE }), [[Math.max(a, b), RED], ['+' + Math.min(a, b), BLUE]]);   // G1+: the start number (the bigger) in red
+      if (K) return see(`Point to the ${a} red ${a === 1 ? 'counter' : 'counters'}. Point to the ${b} blue ${b === 1 ? 'counter' : 'counters'}. Count them all.`, both);
+      const big = Math.max(a, b), sm = Math.min(a, b), first = a >= b ? '' : `, the bigger number`;
+      if (a + b <= 10) return see(`Look at the ten frame. Start at ${big}${first}. Count on ${sm}.`, bigFirst);
+      if (big < 10) { const n = 10 - big, r = sm - n;   // make 10
+        return see(`Start at ${big}${first}. Jump ${n} to make 10. Then jump ${r} more.`, () => jumpLinePic(big, [[n, r]], { mid: [10] })); }
+      if (big === 10) return see(`One full ten and ${sm} more.`, bigFirst);
+      const uu = big - 10; return see(`${big} is 10 and ${uu}. Think ${uu}\u00a0+\u00a0${sm}.`, bigFirst);
+    }
+    if (!b) return see(`0 means none. ${K ? 'Point to the' : 'Look at the'} ${a}. Nothing is taken away.`, () => qfFrames(a, () => ({ c: RED }), [[a, RED], ['−0', GOLD]]));
+    const gone = () => qfFrames(a, i => i >= a - b ? { gone: true } : { c: RED }, [[a, RED], ['−' + b, GOLD]]);
+    if (K) return see(`Point to the ${a} ${a === 1 ? 'counter' : 'counters'}. ${b} ${b === 1 ? 'goes' : 'go'} away. Count the ones left.`, gone);
+    if (a <= 10) return see(`Look at the ten frame. Take away ${b}. Count what is left.`, gone);
+    const u = a - 10;
+    if (b > 10) return see(`Start at ${a}. Jump back 10. Then jump back ${b - 10} more.`, () => jumpLinePic(a, [[-10, -(b - 10)].filter(Boolean)], { mid: [a - 10] }));
+    if (b === 10) return see(`Take away the full ten.`, () => qfFrames(a, i => i < 10 ? { gone: true } : { c: RED }, [[a, RED], ['−10', GOLD]]));
+    if (b <= u) return see(`${a} is 10 and ${u}. Think ${u}\u00a0−\u00a0${b}.`, gone);
+    if (!u) return see(`Start at ${a}. Jump back ${b}.`, () => jumpLinePic(a, [[-b]]));
+    return see(`Start at ${a}. Jump back ${u} to 10. Then jump back ${b - u} more.`, () => jumpLinePic(a, [[-u, -(b - u)]], { mid: [10] }));
   } });
   /* ---------------------------------------------------------------- API */
   // the problem's own words (no answers, no buttons), as text
