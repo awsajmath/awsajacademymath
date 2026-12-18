@@ -27,12 +27,12 @@
   "standard": {
    "name": "Standard pacing",
    "lessons_per_week": 4,
-   "test_week": "W28",
+   "test_week": "W32",
    "lessons": [
     {
      "id": "G4_Kilograms_and_kilometres",
      "title": "Kilograms and kilometers",
-     "week": "W25",
+     "week": "W30",
      "codes": [
       "4.MD.A.1"
      ],
@@ -41,7 +41,7 @@
     {
      "id": "G4_Millimetres_and_millilitres",
      "title": "Millimeters and milliliters",
-     "week": "W26",
+     "week": "W30",
      "codes": [
       "4.MD.A.1"
      ],
@@ -50,7 +50,7 @@
     {
      "id": "G4_Convert_units_of_length",
      "title": "Convert units of length",
-     "week": "W26",
+     "week": "W30",
      "codes": [
       "4.MD.A.1",
       "5.MD.A.1"
@@ -60,7 +60,7 @@
     {
      "id": "G4_Convert_units_of_time",
      "title": "Convert units of time",
-     "week": "W26",
+     "week": "W30",
      "codes": [
       "4.MD.A.1"
      ],
@@ -69,7 +69,7 @@
     {
      "id": "G4_Convert_between_metric_and_imperial_units",
      "title": "Convert between metric and imperial units",
-     "week": "W27",
+     "week": "W31",
      "codes": [
       "4.MD.A.1",
       "4.MD.A.2"
@@ -79,7 +79,7 @@
     {
      "id": "G4_Calculate_with_timetables",
      "title": "Calculate with timetables",
-     "week": "W28",
+     "week": "W31",
      "codes": [
       "4.MD.A.2"
      ],
@@ -166,7 +166,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g4-converting-units/standard-pre.pdf",
      "key": "g4-converting-units/standard-pre-key.pdf",
      "pages": 4,
@@ -204,7 +204,7 @@
         "id": "G4_Kilograms_and_kilometres",
         "title": "Kilograms and kilometers",
         "url": "/lessons/g4-kilograms-and-kilometres/",
-        "week": "W25",
+        "week": "W30",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -243,7 +243,7 @@
         "id": "G4_Millimetres_and_millilitres",
         "title": "Millimeters and milliliters",
         "url": "/lessons/g4-millimetres-and-millilitres/",
-        "week": "W26",
+        "week": "W30",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -282,7 +282,7 @@
         "id": "G4_Convert_units_of_length",
         "title": "Convert units of length",
         "url": "/lessons/g4-convert-units-of-length/",
-        "week": "W26",
+        "week": "W30",
         "problem": "You Do 3",
         "helper": "ruler_mm"
        },
@@ -320,7 +320,7 @@
         "id": "G4_Convert_units_of_time",
         "title": "Convert units of time",
         "url": "/lessons/g4-convert-units-of-time/",
-        "week": "W26",
+        "week": "W30",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -359,7 +359,7 @@
         "id": "G4_Convert_between_metric_and_imperial_units",
         "title": "Convert between metric and imperial units",
         "url": "/lessons/g4-convert-between-metric-and-imperial-units/",
-        "week": "W27",
+        "week": "W31",
         "problem": "You Do 2",
         "helper": ""
        },
@@ -398,7 +398,7 @@
         "id": "G4_Calculate_with_timetables",
         "title": "Calculate with timetables",
         "url": "/lessons/g4-calculate-with-timetables/",
-        "week": "W28",
+        "week": "W31",
         "problem": "Exit ticket 1",
         "helper": "tline"
        },
@@ -410,7 +410,7 @@
      "paper_numbers": "Part 1: 1 to 5; Part 2 (these items): 6 to 11"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g4-converting-units/standard-post.pdf",
      "key": "g4-converting-units/standard-post-key.pdf",
      "pages": 2,
@@ -447,7 +447,7 @@
         "id": "G4_Kilograms_and_kilometres",
         "title": "Kilograms and kilometers",
         "url": "/lessons/g4-kilograms-and-kilometres/",
-        "week": "W25",
+        "week": "W30",
         "problem": "Exit ticket 2",
         "helper": ""
        },
@@ -485,7 +485,7 @@
         "id": "G4_Millimetres_and_millilitres",
         "title": "Millimeters and milliliters",
         "url": "/lessons/g4-millimetres-and-millilitres/",
-        "week": "W26",
+        "week": "W30",
         "problem": "Exit ticket 2",
         "helper": ""
        },
@@ -524,7 +524,7 @@
         "id": "G4_Convert_units_of_length",
         "title": "Convert units of length",
         "url": "/lessons/g4-convert-units-of-length/",
-        "week": "W26",
+        "week": "W30",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -563,7 +563,7 @@
         "id": "G4_Convert_units_of_time",
         "title": "Convert units of time",
         "url": "/lessons/g4-convert-units-of-time/",
-        "week": "W26",
+        "week": "W30",
         "problem": "Exit ticket 2",
         "helper": ""
        },
@@ -602,7 +602,7 @@
         "id": "G4_Convert_between_metric_and_imperial_units",
         "title": "Convert between metric and imperial units",
         "url": "/lessons/g4-convert-between-metric-and-imperial-units/",
-        "week": "W27",
+        "week": "W31",
         "problem": "You Do 3",
         "helper": ""
        },
@@ -640,7 +640,7 @@
         "id": "G4_Calculate_with_timetables",
         "title": "Calculate with timetables",
         "url": "/lessons/g4-calculate-with-timetables/",
-        "week": "W28",
+        "week": "W31",
         "problem": "You Do 1",
         "helper": "tline"
        },
@@ -654,12 +654,12 @@
   "priority": {
    "name": "Priority pacing",
    "lessons_per_week": 3,
-   "test_week": "W28",
+   "test_week": "W32",
    "lessons": [
     {
      "id": "G4_Kilograms_and_kilometres",
      "title": "Kilograms and kilometers",
-     "week": "W25",
+     "week": "W30",
      "codes": [
       "4.MD.A.1"
      ],
@@ -668,7 +668,7 @@
     {
      "id": "G4_Millimetres_and_millilitres",
      "title": "Millimeters and milliliters",
-     "week": "W25",
+     "week": "W30",
      "codes": [
       "4.MD.A.1"
      ],
@@ -677,7 +677,7 @@
     {
      "id": "G4_Convert_units_of_length",
      "title": "Convert units of length",
-     "week": "W26",
+     "week": "W30",
      "codes": [
       "4.MD.A.1",
       "5.MD.A.1"
@@ -687,7 +687,7 @@
     {
      "id": "G4_Convert_units_of_time",
      "title": "Convert units of time",
-     "week": "W26",
+     "week": "W31",
      "codes": [
       "4.MD.A.1"
      ],
@@ -696,7 +696,7 @@
     {
      "id": "G4_Convert_between_metric_and_imperial_units",
      "title": "Convert between metric and imperial units",
-     "week": "W27",
+     "week": "W31",
      "codes": [
       "4.MD.A.1",
       "4.MD.A.2"
@@ -706,7 +706,7 @@
     {
      "id": "G4_Calculate_with_timetables",
      "title": "Calculate with timetables",
-     "week": "W28",
+     "week": "W32",
      "codes": [
       "4.MD.A.2"
      ],
@@ -793,7 +793,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g4-converting-units/priority-pre.pdf",
      "key": "g4-converting-units/priority-pre-key.pdf",
      "pages": 4,
@@ -831,7 +831,7 @@
         "id": "G4_Kilograms_and_kilometres",
         "title": "Kilograms and kilometers",
         "url": "/lessons/g4-kilograms-and-kilometres/",
-        "week": "W25",
+        "week": "W30",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -870,7 +870,7 @@
         "id": "G4_Millimetres_and_millilitres",
         "title": "Millimeters and milliliters",
         "url": "/lessons/g4-millimetres-and-millilitres/",
-        "week": "W25",
+        "week": "W30",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -909,7 +909,7 @@
         "id": "G4_Convert_units_of_length",
         "title": "Convert units of length",
         "url": "/lessons/g4-convert-units-of-length/",
-        "week": "W26",
+        "week": "W30",
         "problem": "You Do 3",
         "helper": "ruler_mm"
        },
@@ -947,7 +947,7 @@
         "id": "G4_Convert_units_of_time",
         "title": "Convert units of time",
         "url": "/lessons/g4-convert-units-of-time/",
-        "week": "W26",
+        "week": "W31",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -986,7 +986,7 @@
         "id": "G4_Convert_between_metric_and_imperial_units",
         "title": "Convert between metric and imperial units",
         "url": "/lessons/g4-convert-between-metric-and-imperial-units/",
-        "week": "W27",
+        "week": "W31",
         "problem": "You Do 2",
         "helper": ""
        },
@@ -1025,7 +1025,7 @@
         "id": "G4_Calculate_with_timetables",
         "title": "Calculate with timetables",
         "url": "/lessons/g4-calculate-with-timetables/",
-        "week": "W28",
+        "week": "W32",
         "problem": "Exit ticket 1",
         "helper": "tline"
        },
@@ -1037,7 +1037,7 @@
      "paper_numbers": "Part 1: 1 to 5; Part 2 (these items): 6 to 11"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g4-converting-units/priority-post.pdf",
      "key": "g4-converting-units/priority-post-key.pdf",
      "pages": 2,
@@ -1074,7 +1074,7 @@
         "id": "G4_Kilograms_and_kilometres",
         "title": "Kilograms and kilometers",
         "url": "/lessons/g4-kilograms-and-kilometres/",
-        "week": "W25",
+        "week": "W30",
         "problem": "Exit ticket 2",
         "helper": ""
        },
@@ -1112,7 +1112,7 @@
         "id": "G4_Millimetres_and_millilitres",
         "title": "Millimeters and milliliters",
         "url": "/lessons/g4-millimetres-and-millilitres/",
-        "week": "W25",
+        "week": "W30",
         "problem": "Exit ticket 2",
         "helper": ""
        },
@@ -1151,7 +1151,7 @@
         "id": "G4_Convert_units_of_length",
         "title": "Convert units of length",
         "url": "/lessons/g4-convert-units-of-length/",
-        "week": "W26",
+        "week": "W30",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -1190,7 +1190,7 @@
         "id": "G4_Convert_units_of_time",
         "title": "Convert units of time",
         "url": "/lessons/g4-convert-units-of-time/",
-        "week": "W26",
+        "week": "W31",
         "problem": "Exit ticket 2",
         "helper": ""
        },
@@ -1229,7 +1229,7 @@
         "id": "G4_Convert_between_metric_and_imperial_units",
         "title": "Convert between metric and imperial units",
         "url": "/lessons/g4-convert-between-metric-and-imperial-units/",
-        "week": "W27",
+        "week": "W31",
         "problem": "You Do 3",
         "helper": ""
        },
@@ -1267,7 +1267,7 @@
         "id": "G4_Calculate_with_timetables",
         "title": "Calculate with timetables",
         "url": "/lessons/g4-calculate-with-timetables/",
-        "week": "W28",
+        "week": "W32",
         "problem": "You Do 1",
         "helper": "tline"
        },
@@ -1281,12 +1281,12 @@
   "essential": {
    "name": "Essential pacing",
    "lessons_per_week": 2,
-   "test_week": "W28",
+   "test_week": "W32",
    "lessons": [
     {
      "id": "G4_Kilograms_and_kilometres",
      "title": "Kilograms and kilometers",
-     "week": "W26",
+     "week": "W28",
      "codes": [
       "4.MD.A.1"
      ],
@@ -1295,7 +1295,7 @@
     {
      "id": "G4_Millimetres_and_millilitres",
      "title": "Millimeters and milliliters",
-     "week": "W26",
+     "week": "W29",
      "codes": [
       "4.MD.A.1"
      ],
@@ -1304,7 +1304,7 @@
     {
      "id": "G4_Convert_units_of_length",
      "title": "Convert units of length",
-     "week": "W27",
+     "week": "W29",
      "codes": [
       "4.MD.A.1",
       "5.MD.A.1"
@@ -1314,7 +1314,7 @@
     {
      "id": "G4_Convert_units_of_time",
      "title": "Convert units of time",
-     "week": "W28",
+     "week": "W30",
      "codes": [
       "4.MD.A.1"
      ],
@@ -1425,7 +1425,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g4-converting-units/essential-pre.pdf",
      "key": "g4-converting-units/essential-pre-key.pdf",
      "pages": 4,
@@ -1463,7 +1463,7 @@
         "id": "G4_Kilograms_and_kilometres",
         "title": "Kilograms and kilometers",
         "url": "/lessons/g4-kilograms-and-kilometres/",
-        "week": "W26",
+        "week": "W28",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -1501,7 +1501,7 @@
         "id": "G4_Kilograms_and_kilometres",
         "title": "Kilograms and kilometers",
         "url": "/lessons/g4-kilograms-and-kilometres/",
-        "week": "W26",
+        "week": "W28",
         "problem": "Exit ticket 2",
         "helper": ""
        },
@@ -1540,7 +1540,7 @@
         "id": "G4_Millimetres_and_millilitres",
         "title": "Millimeters and milliliters",
         "url": "/lessons/g4-millimetres-and-millilitres/",
-        "week": "W26",
+        "week": "W29",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -1578,7 +1578,7 @@
         "id": "G4_Millimetres_and_millilitres",
         "title": "Millimeters and milliliters",
         "url": "/lessons/g4-millimetres-and-millilitres/",
-        "week": "W26",
+        "week": "W29",
         "problem": "Exit ticket 2",
         "helper": ""
        },
@@ -1617,7 +1617,7 @@
         "id": "G4_Convert_units_of_length",
         "title": "Convert units of length",
         "url": "/lessons/g4-convert-units-of-length/",
-        "week": "W27",
+        "week": "W29",
         "problem": "You Do 3",
         "helper": "ruler_mm"
        },
@@ -1656,7 +1656,7 @@
         "id": "G4_Convert_units_of_length",
         "title": "Convert units of length",
         "url": "/lessons/g4-convert-units-of-length/",
-        "week": "W27",
+        "week": "W29",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -1694,7 +1694,7 @@
         "id": "G4_Convert_units_of_time",
         "title": "Convert units of time",
         "url": "/lessons/g4-convert-units-of-time/",
-        "week": "W28",
+        "week": "W30",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -1733,7 +1733,7 @@
         "id": "G4_Convert_units_of_time",
         "title": "Convert units of time",
         "url": "/lessons/g4-convert-units-of-time/",
-        "week": "W28",
+        "week": "W30",
         "problem": "Exit ticket 2",
         "helper": ""
        },
@@ -1745,7 +1745,7 @@
      "paper_numbers": "Part 1: 1 to 5; Part 2 (these items): 6 to 13"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g4-converting-units/essential-post.pdf",
      "key": "g4-converting-units/essential-post-key.pdf",
      "pages": 2,
@@ -1783,7 +1783,7 @@
         "id": "G4_Kilograms_and_kilometres",
         "title": "Kilograms and kilometers",
         "url": "/lessons/g4-kilograms-and-kilometres/",
-        "week": "W26",
+        "week": "W28",
         "problem": "You Do 1",
         "helper": ""
        },
@@ -1821,7 +1821,7 @@
         "id": "G4_Kilograms_and_kilometres",
         "title": "Kilograms and kilometers",
         "url": "/lessons/g4-kilograms-and-kilometres/",
-        "week": "W26",
+        "week": "W28",
         "problem": "You Do 2",
         "helper": ""
        },
@@ -1860,7 +1860,7 @@
         "id": "G4_Millimetres_and_millilitres",
         "title": "Millimeters and milliliters",
         "url": "/lessons/g4-millimetres-and-millilitres/",
-        "week": "W26",
+        "week": "W29",
         "problem": "You Do 1",
         "helper": ""
        },
@@ -1898,7 +1898,7 @@
         "id": "G4_Millimetres_and_millilitres",
         "title": "Millimeters and milliliters",
         "url": "/lessons/g4-millimetres-and-millilitres/",
-        "week": "W26",
+        "week": "W29",
         "problem": "You Do 2",
         "helper": ""
        },
@@ -1936,7 +1936,7 @@
         "id": "G4_Convert_units_of_length",
         "title": "Convert units of length",
         "url": "/lessons/g4-convert-units-of-length/",
-        "week": "W27",
+        "week": "W29",
         "problem": "Exit ticket 2",
         "helper": ""
        },
@@ -1974,7 +1974,7 @@
         "id": "G4_Convert_units_of_length",
         "title": "Convert units of length",
         "url": "/lessons/g4-convert-units-of-length/",
-        "week": "W27",
+        "week": "W29",
         "problem": "You Do 1",
         "helper": ""
        },
@@ -2013,7 +2013,7 @@
         "id": "G4_Convert_units_of_time",
         "title": "Convert units of time",
         "url": "/lessons/g4-convert-units-of-time/",
-        "week": "W28",
+        "week": "W30",
         "problem": "You Do 5",
         "helper": "uniq"
        },
@@ -2051,7 +2051,7 @@
         "id": "G4_Convert_units_of_time",
         "title": "Convert units of time",
         "url": "/lessons/g4-convert-units-of-time/",
-        "week": "W28",
+        "week": "W30",
         "problem": "You Do 1",
         "helper": ""
        },

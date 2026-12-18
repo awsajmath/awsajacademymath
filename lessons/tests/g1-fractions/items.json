@@ -32,7 +32,7 @@
     {
      "id": "G1_Introduction_to_parts_and_whole",
      "title": "Introduction to parts and whole",
-     "week": "W11",
+     "week": "W12",
      "codes": [
       "1.G.A.3"
      ],
@@ -50,7 +50,7 @@
     {
      "id": "G1_Recognise_a_half",
      "title": "Recognize a half",
-     "week": "W12",
+     "week": "W13",
      "codes": [
       "1.G.A.3"
      ],
@@ -59,7 +59,7 @@
     {
      "id": "G1_Find_a_half",
      "title": "Find a half",
-     "week": "W12",
+     "week": "W13",
      "codes": [
       "1.G.A.3"
      ],
@@ -95,7 +95,7 @@
     {
      "id": "G1_Unit_fractions",
      "title": "Unit fractions",
-     "week": "W13",
+     "week": "W14",
      "codes": [
       "1.G.A.3",
       "3.NF.A.1"
@@ -222,7 +222,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g1-fractions/standard-pre.pdf",
      "key": "g1-fractions/standard-pre-key.pdf",
      "pages": 5,
@@ -264,7 +264,7 @@
         "id": "G1_Introduction_to_parts_and_whole",
         "title": "Introduction to parts and whole",
         "url": "/lessons/g1-introduction-to-parts-and-whole/",
-        "week": "W11",
+        "week": "W12",
         "problem": "You Do 1",
         "helper": "car_pic"
        },
@@ -340,7 +340,7 @@
         "id": "G1_Recognise_a_half",
         "title": "Recognize a half",
         "url": "/lessons/g1-recognise-a-half/",
-        "week": "W12",
+        "week": "W13",
         "problem": "Exit ticket 1",
         "helper": "blank"
        },
@@ -378,7 +378,7 @@
         "id": "G1_Find_a_half",
         "title": "Find a half",
         "url": "/lessons/g1-find-a-half/",
-        "week": "W12",
+        "week": "W13",
         "problem": "Exit ticket 1",
         "helper": "plates"
        },
@@ -498,7 +498,7 @@
         "id": "G1_Unit_fractions",
         "title": "Unit fractions",
         "url": "/lessons/g1-unit-fractions/",
-        "week": "W13",
+        "week": "W14",
         "problem": "Exit ticket 1",
         "helper": "circle_parts"
        },
@@ -554,7 +554,7 @@
      "paper_numbers": "Part 1: 1 to 2; Part 2 (these items): 3 to 10"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g1-fractions/standard-post.pdf",
      "key": "g1-fractions/standard-post-key.pdf",
      "pages": 3,
@@ -595,7 +595,7 @@
         "id": "G1_Introduction_to_parts_and_whole",
         "title": "Introduction to parts and whole",
         "url": "/lessons/g1-introduction-to-parts-and-whole/",
-        "week": "W11",
+        "week": "W12",
         "problem": "You Do 4",
         "helper": ""
        },
@@ -675,7 +675,7 @@
         "id": "G1_Recognise_a_half",
         "title": "Recognize a half",
         "url": "/lessons/g1-recognise-a-half/",
-        "week": "W12",
+        "week": "W13",
         "problem": "You Do 1",
         "helper": "kite2"
        },
@@ -713,7 +713,7 @@
         "id": "G1_Find_a_half",
         "title": "Find a half",
         "url": "/lessons/g1-find-a-half/",
-        "week": "W12",
+        "week": "W13",
         "problem": "Exit ticket 2",
         "helper": "numbar"
        },
@@ -829,7 +829,7 @@
         "id": "G1_Unit_fractions",
         "title": "Unit fractions",
         "url": "/lessons/g1-unit-fractions/",
-        "week": "W13",
+        "week": "W14",
         "problem": "You Do 1",
         "helper": "kite2"
        },
@@ -886,7 +886,7 @@
     {
      "id": "G1_Introduction_to_parts_and_whole",
      "title": "Introduction to parts and whole",
-     "week": "W11",
+     "week": "W12",
      "codes": [
       "1.G.A.3"
      ],
@@ -895,7 +895,7 @@
     {
      "id": "G1_Equal_and_unequal_parts",
      "title": "Equal and unequal parts",
-     "week": "W11",
+     "week": "W12",
      "codes": [
       "1.G.A.3"
      ],
@@ -913,7 +913,7 @@
     {
      "id": "G1_Find_a_half",
      "title": "Find a half",
-     "week": "W12",
+     "week": "W13",
      "codes": [
       "1.G.A.3"
      ],
@@ -922,7 +922,7 @@
     {
      "id": "G1_Recognise_a_quarter",
      "title": "Recognize a quarter",
-     "week": "W12",
+     "week": "W13",
      "codes": [
       "1.G.A.3"
      ],
@@ -1040,7 +1040,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g1-fractions/priority-pre.pdf",
      "key": "g1-fractions/priority-pre-key.pdf",
      "pages": 5,
@@ -1082,7 +1082,7 @@
         "id": "G1_Introduction_to_parts_and_whole",
         "title": "Introduction to parts and whole",
         "url": "/lessons/g1-introduction-to-parts-and-whole/",
-        "week": "W11",
+        "week": "W12",
         "problem": "You Do 1",
         "helper": "car_pic"
        },
@@ -1120,7 +1120,7 @@
         "id": "G1_Equal_and_unequal_parts",
         "title": "Equal and unequal parts",
         "url": "/lessons/g1-equal-and-unequal-parts/",
-        "week": "W11",
+        "week": "W12",
         "problem": "Exit ticket 1",
         "helper": "blank"
        },
@@ -1196,7 +1196,7 @@
         "id": "G1_Find_a_half",
         "title": "Find a half",
         "url": "/lessons/g1-find-a-half/",
-        "week": "W12",
+        "week": "W13",
         "problem": "Exit ticket 1",
         "helper": "plates"
        },
@@ -1234,7 +1234,7 @@
         "id": "G1_Recognise_a_quarter",
         "title": "Recognize a quarter",
         "url": "/lessons/g1-recognise-a-quarter/",
-        "week": "W12",
+        "week": "W13",
         "problem": "Exit ticket 1",
         "helper": "bar_parts"
        },
@@ -1328,7 +1328,7 @@
      "paper_numbers": "Part 1: 1 to 2; Part 2 (these items): 3 to 9"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g1-fractions/priority-post.pdf",
      "key": "g1-fractions/priority-post-key.pdf",
      "pages": 3,
@@ -1369,7 +1369,7 @@
         "id": "G1_Introduction_to_parts_and_whole",
         "title": "Introduction to parts and whole",
         "url": "/lessons/g1-introduction-to-parts-and-whole/",
-        "week": "W11",
+        "week": "W12",
         "problem": "You Do 4",
         "helper": ""
        },
@@ -1407,7 +1407,7 @@
         "id": "G1_Equal_and_unequal_parts",
         "title": "Equal and unequal parts",
         "url": "/lessons/g1-equal-and-unequal-parts/",
-        "week": "W11",
+        "week": "W12",
         "problem": "Exit ticket 2",
         "helper": "rect_parts"
        },
@@ -1487,7 +1487,7 @@
         "id": "G1_Find_a_half",
         "title": "Find a half",
         "url": "/lessons/g1-find-a-half/",
-        "week": "W12",
+        "week": "W13",
         "problem": "Exit ticket 2",
         "helper": "numbar"
        },
@@ -1526,7 +1526,7 @@
         "id": "G1_Recognise_a_quarter",
         "title": "Recognize a quarter",
         "url": "/lessons/g1-recognise-a-quarter/",
-        "week": "W12",
+        "week": "W13",
         "problem": "Exit ticket 2",
         "helper": "rect_parts"
        },
@@ -1622,7 +1622,7 @@
     {
      "id": "G1_Introduction_to_parts_and_whole",
      "title": "Introduction to parts and whole",
-     "week": "W10",
+     "week": "W11",
      "codes": [
       "1.G.A.3"
      ],
@@ -1631,7 +1631,7 @@
     {
      "id": "G1_Equal_and_unequal_parts",
      "title": "Equal and unequal parts",
-     "week": "W11",
+     "week": "W12",
      "codes": [
       "1.G.A.3"
      ],
@@ -1640,7 +1640,7 @@
     {
      "id": "G1_Recognise_a_half",
      "title": "Recognize a half",
-     "week": "W11",
+     "week": "W12",
      "codes": [
       "1.G.A.3"
      ],
@@ -1649,7 +1649,7 @@
     {
      "id": "G1_Find_a_half",
      "title": "Find a half",
-     "week": "W12",
+     "week": "W13",
      "codes": [
       "1.G.A.3"
      ],
@@ -1658,7 +1658,7 @@
     {
      "id": "G1_Recognise_a_quarter",
      "title": "Recognize a quarter",
-     "week": "W12",
+     "week": "W13",
      "codes": [
       "1.G.A.3"
      ],
@@ -1676,7 +1676,7 @@
     {
      "id": "G1_Unit_fractions",
      "title": "Unit fractions",
-     "week": "W13",
+     "week": "W14",
      "codes": [
       "1.G.A.3",
       "3.NF.A.1"
@@ -1776,7 +1776,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g1-fractions/essential-pre.pdf",
      "key": "g1-fractions/essential-pre-key.pdf",
      "pages": 5,
@@ -1818,7 +1818,7 @@
         "id": "G1_Introduction_to_parts_and_whole",
         "title": "Introduction to parts and whole",
         "url": "/lessons/g1-introduction-to-parts-and-whole/",
-        "week": "W10",
+        "week": "W11",
         "problem": "You Do 1",
         "helper": "car_pic"
        },
@@ -1856,7 +1856,7 @@
         "id": "G1_Equal_and_unequal_parts",
         "title": "Equal and unequal parts",
         "url": "/lessons/g1-equal-and-unequal-parts/",
-        "week": "W11",
+        "week": "W12",
         "problem": "Exit ticket 1",
         "helper": "blank"
        },
@@ -1894,7 +1894,7 @@
         "id": "G1_Recognise_a_half",
         "title": "Recognize a half",
         "url": "/lessons/g1-recognise-a-half/",
-        "week": "W11",
+        "week": "W12",
         "problem": "Exit ticket 1",
         "helper": "blank"
        },
@@ -1932,7 +1932,7 @@
         "id": "G1_Find_a_half",
         "title": "Find a half",
         "url": "/lessons/g1-find-a-half/",
-        "week": "W12",
+        "week": "W13",
         "problem": "Exit ticket 1",
         "helper": "plates"
        },
@@ -1970,7 +1970,7 @@
         "id": "G1_Recognise_a_quarter",
         "title": "Recognize a quarter",
         "url": "/lessons/g1-recognise-a-quarter/",
-        "week": "W12",
+        "week": "W13",
         "problem": "Exit ticket 1",
         "helper": "bar_parts"
        },
@@ -2052,7 +2052,7 @@
         "id": "G1_Unit_fractions",
         "title": "Unit fractions",
         "url": "/lessons/g1-unit-fractions/",
-        "week": "W13",
+        "week": "W14",
         "problem": "Exit ticket 1",
         "helper": "circle_parts"
        },
@@ -2064,7 +2064,7 @@
      "paper_numbers": "Part 1: 1 to 2; Part 2 (these items): 3 to 9"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g1-fractions/essential-post.pdf",
      "key": "g1-fractions/essential-post-key.pdf",
      "pages": 3,
@@ -2105,7 +2105,7 @@
         "id": "G1_Introduction_to_parts_and_whole",
         "title": "Introduction to parts and whole",
         "url": "/lessons/g1-introduction-to-parts-and-whole/",
-        "week": "W10",
+        "week": "W11",
         "problem": "You Do 4",
         "helper": ""
        },
@@ -2143,7 +2143,7 @@
         "id": "G1_Equal_and_unequal_parts",
         "title": "Equal and unequal parts",
         "url": "/lessons/g1-equal-and-unequal-parts/",
-        "week": "W11",
+        "week": "W12",
         "problem": "Exit ticket 2",
         "helper": "rect_parts"
        },
@@ -2185,7 +2185,7 @@
         "id": "G1_Recognise_a_half",
         "title": "Recognize a half",
         "url": "/lessons/g1-recognise-a-half/",
-        "week": "W11",
+        "week": "W12",
         "problem": "You Do 1",
         "helper": "kite2"
        },
@@ -2223,7 +2223,7 @@
         "id": "G1_Find_a_half",
         "title": "Find a half",
         "url": "/lessons/g1-find-a-half/",
-        "week": "W12",
+        "week": "W13",
         "problem": "Exit ticket 2",
         "helper": "numbar"
        },
@@ -2262,7 +2262,7 @@
         "id": "G1_Recognise_a_quarter",
         "title": "Recognize a quarter",
         "url": "/lessons/g1-recognise-a-quarter/",
-        "week": "W12",
+        "week": "W13",
         "problem": "Exit ticket 2",
         "helper": "rect_parts"
        },
@@ -2339,7 +2339,7 @@
         "id": "G1_Unit_fractions",
         "title": "Unit fractions",
         "url": "/lessons/g1-unit-fractions/",
-        "week": "W13",
+        "week": "W14",
         "problem": "You Do 1",
         "helper": "kite2"
        },

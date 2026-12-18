@@ -29,6 +29,22 @@
    "lessons_per_week": null,
    "lessons": [
     {
+     "id": "G1_Draw_2D_shapes",
+     "title": "Draw 2D shapes",
+     "week": "W08",
+     "codes": [
+      "1.G.A.1",
+      "2.G.A.1",
+      "K.G.B.5"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
      "id": "G1_Count_sides_on_2D_shapes",
      "title": "Count sides on 2D shapes",
      "week": "W09",
@@ -64,22 +80,6 @@
       "1.G.A.1",
       "K.G.B.4"
      ],
-     "tested": false,
-     "pacings": [
-      "S",
-      "P",
-      "E"
-     ]
-    },
-    {
-     "id": "G1_Draw_2D_shapes",
-     "title": "Draw 2D shapes",
-     "week": "W09",
-     "codes": [
-      "1.G.A.1",
-      "2.G.A.1",
-      "K.G.B.5"
-     ],
      "tested": true,
      "pacings": [
       "S",
@@ -105,11 +105,25 @@
     {
      "id": "G1_Recognise_2D_and_3D_shapes",
      "title": "Recognize 2D and 3D shapes",
-     "week": "W10",
+     "week": "W09",
      "codes": [
       "1.G.A.1"
      ],
      "tested": false,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G1_Compose_and_recompose_shapes",
+     "title": "Compose and recompose shapes",
+     "week": "W10",
+     "codes": [
+      "1.G.A.2"
+     ],
+     "tested": true,
      "pacings": [
       "S",
       "P",
@@ -144,9 +158,48 @@
      ]
     },
     {
+     "id": "G1_Count_vertices_on_3D_shapes",
+     "title": "Count vertices on 3D shapes",
+     "week": "W10",
+     "codes": [
+      "1.G.A.1",
+      "2.G.A.1"
+     ],
+     "tested": false,
+     "pacings": [
+      "S"
+     ]
+    },
+    {
      "id": "G1_Introduction_to_parts_and_whole",
      "title": "Introduction to parts and whole",
-     "week": "W10",
+     "week": "W11",
+     "codes": [
+      "1.G.A.3"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G1_Shape_patterns_with_turns",
+     "title": "Shape patterns with turns",
+     "week": "W11",
+     "codes": [
+      "1.G.A.1"
+     ],
+     "tested": true,
+     "pacings": [
+      "S"
+     ]
+    },
+    {
+     "id": "G1_Equal_and_unequal_parts",
+     "title": "Equal and unequal parts",
+     "week": "W12",
      "codes": [
       "1.G.A.3"
      ],
@@ -158,50 +211,9 @@
      ]
     },
     {
-     "id": "G1_Count_vertices_on_3D_shapes",
-     "title": "Count vertices on 3D shapes",
-     "week": "W10",
-     "codes": [
-      "1.G.A.1",
-      "2.G.A.1"
-     ],
-     "tested": true,
-     "pacings": [
-      "S"
-     ]
-    },
-    {
-     "id": "G1_Compose_and_recompose_shapes",
-     "title": "Compose and recompose shapes",
-     "week": "W10",
-     "codes": [
-      "1.G.A.2"
-     ],
-     "tested": true,
-     "pacings": [
-      "S",
-      "P",
-      "E"
-     ]
-    },
-    {
-     "id": "G1_Equal_and_unequal_parts",
-     "title": "Equal and unequal parts",
-     "week": "W11",
-     "codes": [
-      "1.G.A.3"
-     ],
-     "tested": true,
-     "pacings": [
-      "S",
-      "P",
-      "E"
-     ]
-    },
-    {
      "id": "G1_Recognise_a_half",
      "title": "Recognize a half",
-     "week": "W11",
+     "week": "W12",
      "codes": [
       "1.G.A.3"
      ],
@@ -215,7 +227,7 @@
     {
      "id": "G1_Find_a_half",
      "title": "Find a half",
-     "week": "W12",
+     "week": "W13",
      "codes": [
       "1.G.A.3"
      ],
@@ -229,7 +241,7 @@
     {
      "id": "G1_Recognise_a_quarter",
      "title": "Recognize a quarter",
-     "week": "W12",
+     "week": "W13",
      "codes": [
       "1.G.A.3"
      ],
@@ -292,42 +304,17 @@
      "pacings": [
       "S"
      ]
-    },
-    {
-     "id": "K_Measure_length_using_objects",
-     "title": "Measure length using objects",
-     "week": "W14",
-     "codes": [
-      "K.MD.A.1",
-      "1.MD.A.2"
-     ],
-     "tested": false,
-     "pacings": [
-      "P"
-     ]
-    },
-    {
-     "id": "G1_Shape_patterns_with_turns",
-     "title": "Shape patterns with turns",
-     "week": "W14",
-     "codes": [
-      "1.G.A.1"
-     ],
-     "tested": false,
-     "pacings": [
-      "S"
-     ]
     }
    ],
    "gate": {
     "fail": 0,
-    "warn": 31,
+    "warn": 29,
     "findings": [
      {
       "level": "WARN",
       "where": "DOMAIN.G1.G Domain pre 1",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G1_Draw_2D_shapes as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of G1_Sort_2D_shapes as the lesson has it"
      },
      {
       "level": "WARN",
@@ -339,25 +326,25 @@
       "level": "WARN",
       "where": "DOMAIN.G1.G Domain pre 3",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G1_Count_vertices_on_3D_shapes as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of G1_Compose_and_recompose_shapes as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G1.G Domain pre 4",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G1_Compose_and_recompose_shapes as the lesson has it"
+      "msg": "no number to change: You Do 1 of G1_Compose_and_recompose_shapes as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G1.G Domain pre 5",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G1_Compose_and_recompose_shapes as the lesson has it"
+      "msg": "no number to change: You Do 1 of G1_Introduction_to_parts_and_whole as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G1.G Domain pre 6",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G1_Equal_and_unequal_parts as the lesson has it"
+      "msg": "no number to change: You Do 2 of G1_Shape_patterns_with_turns as the lesson has it"
      },
      {
       "level": "WARN",
@@ -373,15 +360,9 @@
      },
      {
       "level": "WARN",
-      "where": "DOMAIN.G1.G Domain",
-      "rule": "coverage",
-      "msg": "1.MD.A.2: no problem of its lessons truly tests it (item check 15 Dec) or makes an assessment item (not tested)"
-     },
-     {
-      "level": "WARN",
       "where": "DOMAIN.G1.G Domain post 1",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G1_Draw_2D_shapes as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of G1_Sort_2D_shapes as the lesson has it"
      },
      {
       "level": "WARN",
@@ -393,25 +374,25 @@
       "level": "WARN",
       "where": "DOMAIN.G1.G Domain post 3",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G1_Count_vertices_on_3D_shapes as the lesson has it"
+      "msg": "no number to change: You Do 2 of G1_Compose_and_recompose_shapes as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G1.G Domain post 4",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G1_Compose_and_recompose_shapes as the lesson has it"
+      "msg": "no number to change: You Do 4 of G1_Compose_and_recompose_shapes as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G1.G Domain post 5",
       "rule": "numbers",
-      "msg": "no number to change: You Do 4 of G1_Compose_and_recompose_shapes as the lesson has it"
+      "msg": "no number to change: You Do 4 of G1_Introduction_to_parts_and_whole as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G1.G Domain post 6",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G1_Equal_and_unequal_parts as the lesson has it"
+      "msg": "no number to change: You Do 8 of G1_Shape_patterns_with_turns as the lesson has it"
      },
      {
       "level": "WARN",
@@ -429,6 +410,12 @@
       "level": "WARN",
       "where": "DOMAIN.G1.G Domain",
       "rule": "sampled",
+      "msg": "\"Draw 2D shapes\" (G1_Draw_2D_shapes, W08) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G1.G Domain",
+      "rule": "sampled",
       "msg": "\"Count sides on 2D shapes\" (G1_Count_sides_on_2D_shapes, W09) has no item: the exam samples the lessons"
      },
      {
@@ -441,13 +428,7 @@
       "level": "WARN",
       "where": "DOMAIN.G1.G Domain",
       "rule": "sampled",
-      "msg": "\"Sort 2D shapes\" (G1_Sort_2D_shapes, W09) has no item: the exam samples the lessons"
-     },
-     {
-      "level": "WARN",
-      "where": "DOMAIN.G1.G Domain",
-      "rule": "sampled",
-      "msg": "\"Recognize 2D and 3D shapes\" (G1_Recognise_2D_and_3D_shapes, W10) has no problem that makes an assessment item"
+      "msg": "\"Recognize 2D and 3D shapes\" (G1_Recognise_2D_and_3D_shapes, W09) has no problem that makes an assessment item"
      },
      {
       "level": "WARN",
@@ -465,25 +446,31 @@
       "level": "WARN",
       "where": "DOMAIN.G1.G Domain",
       "rule": "sampled",
-      "msg": "\"Introduction to parts and whole\" (G1_Introduction_to_parts_and_whole, W10) has no item: the exam samples the lessons"
+      "msg": "\"Count vertices on 3D shapes\" (G1_Count_vertices_on_3D_shapes, W10) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G1.G Domain",
       "rule": "sampled",
-      "msg": "\"Recognize a half\" (G1_Recognise_a_half, W11) has no item: the exam samples the lessons"
+      "msg": "\"Equal and unequal parts\" (G1_Equal_and_unequal_parts, W12) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G1.G Domain",
       "rule": "sampled",
-      "msg": "\"Find a half\" (G1_Find_a_half, W12) has no item: the exam samples the lessons"
+      "msg": "\"Recognize a half\" (G1_Recognise_a_half, W12) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G1.G Domain",
       "rule": "sampled",
-      "msg": "\"Recognize a quarter\" (G1_Recognise_a_quarter, W12) has no item: the exam samples the lessons"
+      "msg": "\"Find a half\" (G1_Find_a_half, W13) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G1.G Domain",
+      "rule": "sampled",
+      "msg": "\"Recognize a quarter\" (G1_Recognise_a_quarter, W13) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",
@@ -496,24 +483,12 @@
       "where": "DOMAIN.G1.G Domain",
       "rule": "sampled",
       "msg": "\"Recognize three quarters\" (G1_Recognise_three_quarters, W14) has no item: the exam samples the lessons"
-     },
-     {
-      "level": "WARN",
-      "where": "DOMAIN.G1.G Domain",
-      "rule": "sampled",
-      "msg": "\"Measure length using objects\" (K_Measure_length_using_objects, W14) has no problem that makes an assessment item"
-     },
-     {
-      "level": "WARN",
-      "where": "DOMAIN.G1.G Domain",
-      "rule": "sampled",
-      "msg": "\"Shape patterns with turns\" (G1_Shape_patterns_with_turns, W14) has no item: the exam samples the lessons"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "domain-g1-g/domain-pre.pdf",
      "key": "domain-g1-g/domain-pre-key.pdf",
      "pages": 3,
@@ -527,33 +502,34 @@
        ],
        "review": false,
        "ccss_label": "1.G.A.1",
-       "prompt": "Draw a shape with 5 straight sides. Name it.",
-       "form_prompt": "Draw a shape with 5 straight sides. Name it. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "prompt": "Kay sorted these. Is Kay right? Circle.",
+       "form_prompt": "Kay sorted these. Is Kay right? Circle.",
+       "form": "as on paper",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "Yes",
        "accept": [
-        "1"
+        "Yes",
+        "yes"
        ],
-       "paper_answer": "pentagon",
-       "answer_full": "pentagon (5 sides and 5 vertices)",
+       "paper_answer": "Yes",
+       "answer_full": "Yes. The triangles have 3 sides. The hexagons have 6 sides.",
        "points": 1,
-       "help": "Say: \"Draw a shape with 5 straight sides. Name it.\" Point to the picture. Read the answer line: \"It is a blankblank__\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Draw a shape with 5 straight sides. Name it.\" Point to the picture. Read the answer line: \"It is a blankblank__\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Kay sorted these. Is Kay right? Circle.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Kay sorted these. Is Kay right? Circle.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "It is a ________",
+       "answer_line": "Yes No",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/domain-g1-g/img/DOMAIN_G1_G-domain-pre-1.png",
        "source_lesson": {
-        "id": "G1_Draw_2D_shapes",
-        "title": "Draw 2D shapes",
-        "url": "/lessons/g1-draw-2d-shapes/",
+        "id": "G1_Sort_2D_shapes",
+        "title": "Sort 2D shapes",
+        "url": "/lessons/g1-sort-2d-shapes/",
         "week": "W09",
-        "problem": "Exit ticket 1",
-        "helper": "paper",
-        "slug": "g1-draw-2d-shapes"
+        "problem": "Exit ticket 2",
+        "helper": "hp",
+        "slug": "g1-sort-2d-shapes"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
@@ -623,55 +599,6 @@
        "id": "DOMAIN_G1_G-domain-pre-3",
        "n": 3,
        "ccss": [
-        "1.G.A.1"
-       ],
-       "review": false,
-       "ccss_label": "1.G.A.1",
-       "prompt": "How many vertices?",
-       "form_prompt": "How many vertices? ___ vertices",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "A square-based pyramid has 5",
-       "accept": [
-        "A square-based pyramid has 5",
-        "a square-based pyramid has 5"
-       ],
-       "paper_answer": "A square-based pyramid has 5 vertices",
-       "answer_full": "A square-based pyramid has 5 vertices.",
-       "points": 1,
-       "help": "Say: \"How many vertices?\" Point to the picture. Read the answer line: \"blank vertices\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"How many vertices?\" Point to the picture. Read the answer line: \"blank vertices\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "___ vertices",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/domain-g1-g/img/DOMAIN_G1_G-domain-pre-3.png",
-       "source_lesson": {
-        "id": "G1_Count_vertices_on_3D_shapes",
-        "title": "Count vertices on 3D shapes",
-        "url": "/lessons/g1-count-vertices-on-3d-shapes/",
-        "week": "W10",
-        "problem": "Exit ticket 1",
-        "helper": "mh",
-        "slug": "g1-count-vertices-on-3d-shapes"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "pacings": [
-        "S"
-       ],
-       "blocks": [
-        {
-         "id": "3",
-         "weeks": "W09-W14"
-        }
-       ]
-      },
-      {
-       "id": "DOMAIN_G1_G-domain-pre-4",
-       "n": 4,
-       "ccss": [
         "1.G.A.2"
        ],
        "review": false,
@@ -697,7 +624,7 @@
        "answer_line": "circle square",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g1-g/img/DOMAIN_G1_G-domain-pre-4.png",
+       "image": "/lessons/tests/domain-g1-g/img/DOMAIN_G1_G-domain-pre-3.png",
        "source_lesson": {
         "id": "G1_Compose_and_recompose_shapes",
         "title": "Compose and recompose shapes",
@@ -722,8 +649,8 @@
        ]
       },
       {
-       "id": "DOMAIN_G1_G-domain-pre-5",
-       "n": 5,
+       "id": "DOMAIN_G1_G-domain-pre-4",
+       "n": 4,
        "ccss": [
         "1.G.A.2"
        ],
@@ -750,7 +677,7 @@
        "answer_line": "circle rectangle",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g1-g/img/DOMAIN_G1_G-domain-pre-5.png",
+       "image": "/lessons/tests/domain-g1-g/img/DOMAIN_G1_G-domain-pre-4.png",
        "source_lesson": {
         "id": "G1_Compose_and_recompose_shapes",
         "title": "Compose and recompose shapes",
@@ -775,47 +702,105 @@
        ]
       },
       {
-       "id": "DOMAIN_G1_G-domain-pre-6",
-       "n": 6,
+       "id": "DOMAIN_G1_G-domain-pre-5",
+       "n": 5,
        "ccss": [
         "1.G.A.3"
        ],
        "review": false,
        "ccss_label": "1.G.A.3",
-       "prompt": "Draw 1 line. Split the square into 2 equal parts.",
-       "form_prompt": "Draw 1 line. Split the square into 2 equal parts. Which one? Type left, middle or right.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "middle",
-       "accept": [
-        "middle"
+       "prompt": "The car is the whole. Circle the parts of the car.",
+       "form_prompt": "The car is the whole. Circle the parts of the car.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "house",
+        "door",
+        "wheel",
+        "window"
        ],
-       "paper_answer": "A line down the middle, across the middle or corner to corner",
-       "answer_full": "A line down the middle, across the middle or corner to corner.",
+       "answer": "wheel, door, window",
+       "accept": [
+        "wheel, door, window"
+       ],
+       "paper_answer": "wheel, door, window",
+       "answer_full": "wheel, door, window",
        "points": 1,
-       "help": "Say: \"Draw 1 line. Split the square into 2 equal parts.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Draw 1 line. Split the square into 2 equal parts.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"The car is the whole. Circle the parts of the car.\" Point to the picture. Read the choices: \"house\", \"door\", \"wheel\", \"window\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"The car is the whole. Circle the parts of the car.\" Point to the picture. Read the choices: \"house\", \"door\", \"wheel\", \"window\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "house door wheel window",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g1-g/img/DOMAIN_G1_G-domain-pre-6.png",
+       "image": "/lessons/tests/domain-g1-g/img/DOMAIN_G1_G-domain-pre-5.png",
        "source_lesson": {
-        "id": "G1_Equal_and_unequal_parts",
-        "title": "Equal and unequal parts",
-        "url": "/lessons/g1-equal-and-unequal-parts/",
+        "id": "G1_Introduction_to_parts_and_whole",
+        "title": "Introduction to parts and whole",
+        "url": "/lessons/g1-introduction-to-parts-and-whole/",
         "week": "W11",
-        "problem": "Exit ticket 1",
-        "helper": "blank",
-        "slug": "g1-equal-and-unequal-parts"
+        "problem": "You Do 1",
+        "helper": "car_pic",
+        "slug": "g1-introduction-to-parts-and-whole"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "as in the lesson, no number to change, choices in a new order",
        "numbers_changed": {},
        "pacings": [
         "S",
         "P",
         "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W09-W14"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G1_G-domain-pre-6",
+       "n": 6,
+       "ccss": [
+        "1.G.A.1"
+       ],
+       "review": false,
+       "ccss_label": "1.G.A.1",
+       "prompt": "Circle the shape that comes next.",
+       "form_prompt": "Circle the shape that comes next.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "A",
+        "B",
+        "C"
+       ],
+       "answer": "A",
+       "accept": [
+        "A",
+        "a"
+       ],
+       "paper_answer": "A",
+       "answer_full": "A",
+       "points": 1,
+       "help": "Say: \"Circle the shape that comes next.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the shape that comes next.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "A B C",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g1-g/img/DOMAIN_G1_G-domain-pre-6.png",
+       "source_lesson": {
+        "id": "G1_Shape_patterns_with_turns",
+        "title": "Shape patterns with turns",
+        "url": "/lessons/g1-shape-patterns-with-turns/",
+        "week": "W11",
+        "problem": "You Do 2",
+        "helper": "side_by_side",
+        "slug": "g1-shape-patterns-with-turns"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S"
        ],
        "blocks": [
         {
@@ -931,13 +916,13 @@
        ]
       }
      ],
-     "week": "W09"
+     "week": "W14"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "domain-g1-g/domain-post.pdf",
      "key": "domain-g1-g/domain-post-key.pdf",
-     "pages": 4,
+     "pages": 3,
      "minutes": 14,
      "items": [
       {
@@ -948,34 +933,39 @@
        ],
        "review": false,
        "ccss_label": "1.G.A.1",
-       "prompt": "Can you draw 2 rectangles that are the same?",
-       "form_prompt": "Can you draw 2 rectangles that are the same?",
+       "prompt": "Circle the word that names this shape.",
+       "form_prompt": "Circle the word that names this shape.",
        "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "Yes",
-       "accept": [
-        "Yes",
-        "yes"
+       "kind": "choice",
+       "choices": [
+        "a) triangle",
+        "b) trapezoid",
+        "c) square"
        ],
-       "paper_answer": "Yes",
-       "answer_full": "Yes (true): draw the same rectangle twice.",
+       "answer": "a) triangle",
+       "accept": [
+        "a) triangle",
+        "a",
+        "triangle"
+       ],
+       "paper_answer": "a) triangle",
+       "answer_full": "a) triangle (3 sides)",
        "points": 1,
-       "help": "Say: \"Can you draw 2 rectangles that are the same?\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Can you draw 2 rectangles that are the same?\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Circle the word that names this shape.\" Point to the picture. Read the choices: \"a) triangle\", \"b) trapezoid\", \"c) square\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the word that names this shape.\" Point to the picture. Read the choices: \"a) triangle\", \"b) trapezoid\", \"c) square\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "Yes No",
+       "answer_line": "a) triangle b) trapezoid c) square",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/domain-g1-g/img/DOMAIN_G1_G-domain-post-1.png",
        "source_lesson": {
-        "id": "G1_Draw_2D_shapes",
-        "title": "Draw 2D shapes",
-        "url": "/lessons/g1-draw-2d-shapes/",
+        "id": "G1_Sort_2D_shapes",
+        "title": "Sort 2D shapes",
+        "url": "/lessons/g1-sort-2d-shapes/",
         "week": "W09",
-        "problem": "Exit ticket 2",
-        "helper": "paper",
-        "slug": "g1-draw-2d-shapes"
+        "problem": "Exit ticket 1",
+        "helper": "pic",
+        "slug": "g1-sort-2d-shapes"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
@@ -1049,60 +1039,6 @@
        "id": "DOMAIN_G1_G-domain-post-3",
        "n": 3,
        "ccss": [
-        "1.G.A.1"
-       ],
-       "review": false,
-       "ccss_label": "1.G.A.1",
-       "prompt": "Choose a word. Complete the sentence.",
-       "form_prompt": "Choose a word. Complete the sentence.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "more",
-        "fewer"
-       ],
-       "answer": "fewer",
-       "accept": [
-        "fewer"
-       ],
-       "paper_answer": "fewer",
-       "answer_full": "fewer (more = counted the curved edges as corners)",
-       "points": 1,
-       "help": "Say: \"Choose a word. Complete the sentence.\" Point to the picture. Read the choices: \"more\", \"fewer\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Choose a word. Complete the sentence.\" Point to the picture. Read the choices: \"more\", \"fewer\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "A more B fewer A cylinder has ________ vertices than a cube.",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/domain-g1-g/img/DOMAIN_G1_G-domain-post-3.png",
-       "source_lesson": {
-        "id": "G1_Count_vertices_on_3D_shapes",
-        "title": "Count vertices on 3D shapes",
-        "url": "/lessons/g1-count-vertices-on-3d-shapes/",
-        "week": "W10",
-        "problem": "Exit ticket 2",
-        "helper": "mh",
-        "slug": "g1-count-vertices-on-3d-shapes"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "mistakes": {
-        "more": "counted the curved edges as corners"
-       },
-       "pacings": [
-        "S"
-       ],
-       "blocks": [
-        {
-         "id": "3",
-         "weeks": "W09-W14"
-        }
-       ]
-      },
-      {
-       "id": "DOMAIN_G1_G-domain-post-4",
-       "n": 4,
-       "ccss": [
         "1.G.A.2"
        ],
        "review": false,
@@ -1125,7 +1061,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g1-g/img/DOMAIN_G1_G-domain-post-4.png",
+       "image": "/lessons/tests/domain-g1-g/img/DOMAIN_G1_G-domain-post-3.png",
        "source_lesson": {
         "id": "G1_Compose_and_recompose_shapes",
         "title": "Compose and recompose shapes",
@@ -1150,8 +1086,8 @@
        ]
       },
       {
-       "id": "DOMAIN_G1_G-domain-post-5",
-       "n": 5,
+       "id": "DOMAIN_G1_G-domain-post-4",
+       "n": 4,
        "ccss": [
         "1.G.A.2"
        ],
@@ -1178,7 +1114,7 @@
        "answer_line": "square half circle",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g1-g/img/DOMAIN_G1_G-domain-post-5.png",
+       "image": "/lessons/tests/domain-g1-g/img/DOMAIN_G1_G-domain-post-4.png",
        "source_lesson": {
         "id": "G1_Compose_and_recompose_shapes",
         "title": "Compose and recompose shapes",
@@ -1203,40 +1139,44 @@
        ]
       },
       {
-       "id": "DOMAIN_G1_G-domain-post-6",
-       "n": 6,
+       "id": "DOMAIN_G1_G-domain-post-5",
+       "n": 5,
        "ccss": [
         "1.G.A.3"
        ],
        "review": false,
        "ccss_label": "1.G.A.3",
-       "prompt": "Circle equal or unequal.",
-       "form_prompt": "Circle equal or unequal. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
+       "prompt": "Circle True or False.",
+       "form_prompt": "Circle True or False.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "True",
+        "False"
        ],
-       "paper_answer": "Unequal",
-       "answer_full": "Unequal. The parts are different sizes.",
+       "answer": "True",
+       "accept": [
+        "True",
+        "true"
+       ],
+       "paper_answer": "True",
+       "answer_full": "True",
        "points": 1,
-       "help": "Say: \"Circle equal or unequal.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Circle equal or unequal.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Circle True or False.\" Read the choices: \"True\", \"False\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle True or False.\" Read the choices: \"True\", \"False\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "equal unequal",
+       "answer_line": "The whole is all of it. True False",
        "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/domain-g1-g/img/DOMAIN_G1_G-domain-post-6.png",
+       "picture": false,
+       "image": "/lessons/tests/domain-g1-g/img/DOMAIN_G1_G-domain-post-5.png",
        "source_lesson": {
-        "id": "G1_Equal_and_unequal_parts",
-        "title": "Equal and unequal parts",
-        "url": "/lessons/g1-equal-and-unequal-parts/",
+        "id": "G1_Introduction_to_parts_and_whole",
+        "title": "Introduction to parts and whole",
+        "url": "/lessons/g1-introduction-to-parts-and-whole/",
         "week": "W11",
-        "problem": "Exit ticket 2",
-        "helper": "rect_parts",
-        "slug": "g1-equal-and-unequal-parts"
+        "problem": "You Do 4",
+        "helper": "",
+        "slug": "g1-introduction-to-parts-and-whole"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
@@ -1244,6 +1184,54 @@
         "S",
         "P",
         "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W09-W14"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G1_G-domain-post-6",
+       "n": 6,
+       "ccss": [
+        "1.G.A.1"
+       ],
+       "review": false,
+       "ccss_label": "1.G.A.1",
+       "prompt": "Make your own pattern. Draw 4 shapes. Each shape makes a half turn.",
+       "form_prompt": "Make your own pattern. Draw 4 shapes. Each shape makes a half turn. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "any shape drawn up, down, up, down",
+       "answer_full": "any shape drawn up, down, up, down (a half turn each time)",
+       "points": 1,
+       "help": "Say: \"Make your own pattern. Draw 4 shapes. Each shape makes a half turn.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Make your own pattern. Draw 4 shapes. Each shape makes a half turn.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g1-g/img/DOMAIN_G1_G-domain-post-6.png",
+       "source_lesson": {
+        "id": "G1_Shape_patterns_with_turns",
+        "title": "Shape patterns with turns",
+        "url": "/lessons/g1-shape-patterns-with-turns/",
+        "week": "W11",
+        "problem": "You Do 8",
+        "helper": "Name",
+        "slug": "g1-shape-patterns-with-turns"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S"
        ],
        "blocks": [
         {

@@ -1,6 +1,6 @@
 /* The Assessments page, sorted by pathway (Tim, 16 Dec 2026; mockups handoff/assess-page/).
-   One page per grade (Standard, Priority, Essential tabs; each domain in teaching order: domain pre-assessment, unit
-   assessments, weekly quizzes, domain post-assessment) and one page per Intervention strand (placement test, then each
+   One page per grade (Standard, Priority, Essential tabs; each domain in teaching order: strand placement test before each strand's first
+   unit (Tim, 17 Dec), unit assessments, weekly quizzes, the domain test Versions A and B at the end) and one page per Intervention strand (placement test, then each
    grade step: step check Before, pathway quizzes, After A, After B). Reads the same files as assess.js (AwsajAssess.load):
    only assessments listed there are shown, so rebuilt files appear by themselves.
    Use: AwsajAssessLib.home(el, {onGrade, onStrand}), .grade(el, gradeId), .strand(el, slug). */
@@ -32,7 +32,8 @@
     const other = [];
     units.forEach(u => {
       const v = u.versions[pace], f = v.files || {}, dom = String(u.unit.split('.')[1] || '').toUpperCase();
-      const row = { name: u.name, week: wn(v.test_week), pre: f.pre && f.pre.paper, preKey: f.pre && f.pre.key, post: f.post && f.post.paper, postKey: f.post && f.post.key,
+      const sl = (((d.IU || {}).units || {})[u.unit] || {}).strand_slug;
+      const row = { name: u.name, strand: sl, week: wn(v.test_week), pre: f.pre && f.pre.paper, preKey: f.pre && f.pre.key, post: f.post && f.post.paper, postKey: f.post && f.post.key,
         items: (f.post && f.post.items) || (f.pre && f.pre.items) || 0 };
       const b = blocks.find(x => x.dom === dom);
       (b ? b.units : other).push(row);
@@ -47,7 +48,7 @@
       blocks.push({ dom: '', name: gname(g) + ' units, in teaching order', weeks: '', exam: null, units: other.splice(0), quizzes: loose.splice(0) });
     }
     if (other.length || loose.length) blocks.push({ dom: '', name: 'More units', weeks: '', exam: null, units: other, quizzes: loose });
-    blocks.forEach(b => b.units.sort((x, y) => x.week - y.week));
+    blocks.forEach(b => { b.units.sort((x, y) => x.week - y.week); b.strands = b.exam ? [...new Set(b.units.map(u => u.strand).filter(Boolean))] : []; });
     return blocks;
   }
 
@@ -63,19 +64,22 @@
   function gradeHtml(d, g, pace) {
     const AA = A(), blocks = gradeData(d, g, pace);
     const counts = PACE.map(([p, lab]) => { const B = gradeData(d, g, p), ex = B.filter(b => b.exam).length, u = B.reduce((n, b) => n + b.units.length, 0), q = B.reduce((n, b) => n + b.quizzes.length, 0);
-      return `<button type="button" class="al-pace${p === pace ? ' al-on' : ''}" data-al-pace="${p}"><b>${lab}</b><span>${ex ? plural(ex, 'domain exam') + ' · ' : ''}${plural(u, 'unit')} · ${plural(q, 'weekly quiz').replace('quizs', 'quizzes')}</span></button>`; }).join('');
+      return `<button type="button" class="al-pace${p === pace ? ' al-on' : ''}" data-al-pace="${p}"><b>${lab}</b><span>${ex ? plural(ex, 'domain test') + ' · ' : ''}${plural(u, 'unit')} · ${plural(q, 'weekly quiz').replace('quizs', 'quizzes')}</span></button>`; }).join('');
     let h = `<div class="al-lbl">${esc(gname(g).toUpperCase())} · PICK THE PATHWAY</div><div class="al-seg">${counts}</div>` +
-      `<div class="al-leg">${tag('al-red', 'DOMAIN')} CCSS domain exam, pre and post ${tag('al-blue', 'UNIT')} unit pre and post ${tag('al-teal', 'WEEKLY')} one quiz each week: tap a week</div>`;
+      `<div class="al-leg">${tag('al-violet', 'PLACEMENT')} strand placement test, at the start of each strand's first unit ${tag('al-red', 'DOMAIN')} domain test at the end, Version A and Version B ${tag('al-blue', 'UNIT')} unit pre and post ${tag('al-teal', 'WEEKLY')} one quiz each week: tap a week</div>`;
     blocks.forEach(b => {
       const col = (DOM[b.dom] || [0, '#E5DED1'])[1], e = b.exam;
       h += `<section class="al-blk"><div class="al-bh" style="background:${col}"><span class="al-bt">${esc(b.name)}</span><span class="al-bw">${esc(String(b.weeks).replace('-', ' to '))}</span></div>`;
-      if (e && e.pre) h += `<div class="al-row al-c-red"><span class="al-wk">${esc(e.preWeek || '')}</span>${tag('al-red', 'DOMAIN')}<span class="al-rt">Domain pre-assessment</span><span class="al-rs">Day 1 of the domain${b.items ? ' · ' + plural(b.items, 'question') : ''}</span><span class="al-bs">${AA.btn('Open', e.pre)}${AA.keys([['Key', e.preKey]])}${AA.printBtn('Print', e.pre)}</span></div>`;
+      const shown = {};
       b.units.forEach(u => {
+        if (b.exam && u.strand && !shown[u.strand]) { shown[u.strand] = 1; const f = AA.placement(d.T || {}, u.strand), nm = (ST.find(x => x[0] === u.strand) || [u.strand, u.strand])[1];
+          h += `<div class="al-row al-c-violet"><span class="al-wk"></span>${tag('al-violet', 'PLACEMENT')}<span class="al-rt">Strand placement test: ${esc(nm)}</span><span class="al-rs">Start of the unit below · Form A or Form B</span>` +
+            `<span class="al-bs">${AA.btn('Form A', f.A)}${AA.keys([['Key A', f.AKey]])}${AA.btn('Form B', f.B)}${AA.keys([['Key B', f.BKey]])}</span></div>`; }
         h += `<div class="al-row al-c-blue"><span class="al-wk">${u.week ? W2(u.week) : ''}</span>${tag('al-blue', 'UNIT')}<span class="al-rt">Unit: ${esc(u.name)}</span><span class="al-rs">Pre on the unit's first day · post on its last day${u.items ? ' · ' + plural(u.items, 'question') : ''}</span>` +
           `<span class="al-bs">${AA.btn('Pre', rel(u.pre))}${AA.keys([['Pre key', rel(u.preKey)]])}${AA.btn('Post', rel(u.post))}${AA.keys([['Post key', rel(u.postKey)]])}</span></div>`;
       });
       if (b.quizzes.length) h += `<div class="al-row al-c-teal"><span class="al-wk"></span>${tag('al-teal', 'WEEKLY')}<span class="al-rt al-rq">Weekly quizzes</span><div class="al-qw">${quizChips(b.quizzes)}</div></div>`;
-      if (e && e.post) h += `<div class="al-row al-c-red"><span class="al-wk">${esc(e.postWeek || '')}</span>${tag('al-red', 'DOMAIN')}<span class="al-rt">Domain post-assessment</span><span class="al-rs">After the last unit of the domain${b.items ? ' · ' + plural(b.items, 'question') : ''}</span><span class="al-bs">${AA.btn('Open', e.post)}${AA.keys([['Key', e.postKey]])}${AA.printBtn('Print', e.post)}</span></div>`;
+      if (e && (e.pre || e.post)) h += `<div class="al-row al-c-red"><span class="al-wk">${esc(e.postWeek || '')}</span>${tag('al-red', 'DOMAIN')}<span class="al-rt">Domain test</span><span class="al-rs">End of the domain · A for everyone, B to retake${b.items ? ' · ' + plural(b.items, 'question') : ''}</span><span class="al-bs">${AA.btn('Version A', e.pre)}${AA.keys([['Key A', e.preKey]])}${AA.btn('Version B', e.post)}${AA.keys([['Key B', e.postKey]])}</span></div>`;
       h += '</section>';
     });
     return h;
@@ -98,20 +102,40 @@
           (p.afterB ? `<span class="al-gap"></span><span class="al-bnote">Missed skills only:</span>${AA.btn('After B', p.afterB)}${AA.keys([['Key', p.afterBKey]])}` : '') + '</span></div>'; });
       h += '</section>';
     });
-    return h;
+    return h + trackerStrand(slug);
   }
 
   function homeHtml(d) {
     const T = d.T || {}, W = d.W || {};
     let h = `<div class="al-lbl al-sec">GRADE LEVEL PATHWAY · ONE PAGE PER GRADE</div><div class="al-cards">`;
     GR.forEach(([g, l, n, c, t]) => { const B = gradeData(d, g, 'standard'), ex = B.filter(b => b.exam).length, u = B.reduce((m, b) => m + b.units.length, 0), q = B.reduce((m, b) => m + b.quizzes.length, 0);
-      h += `<button type="button" class="al-gc" data-al-grade="${g}" style="background:${c};color:${t}"><span class="al-gn">${esc(l)}</span><span class="al-gnm">${esc(n)}</span><span class="al-gsm">${ex ? plural(ex, 'domain exam') + ' · ' : ''}${plural(u, 'unit assessment')} · ${q} weekly quizzes</span></button>`; });
+      h += `<button type="button" class="al-gc" data-al-grade="${g}" style="background:${c};color:${t}"><span class="al-gn">${esc(l)}</span><span class="al-gnm">${esc(n)}</span><span class="al-gsm">${ex ? plural(ex, 'domain test') + ' · ' : ''}${plural(u, 'unit assessment')} · ${q} weekly quizzes</span></button>`; });
     h += `<div class="al-gc al-gnote"><span class="al-gnm">Each grade page</span><span class="al-gsm">has three tabs: Standard, Priority and Essential. Pick the one your class or group follows.</span></div></div>`;
     h += `<div class="al-lbl al-sec">INTERVENTION PATHWAY · ONE PAGE PER STRAND</div><div class="al-cards">`;
     ST.forEach(([s, n, c]) => { const R = (((T.rung_tests || {}).rungs) || []).filter(r => r.strand === s), gs = GR.map(x => x[0]).filter(g => R.some(r => r.grade === g));
       const q = ((W.quizzes) || []).filter(x => x.kind === 'pathway' && x.strand === s).length;
       h += `<button type="button" class="al-sc" data-al-strand="${s}" style="border-left-color:${c}"><span class="al-gnm">${esc(n)}</span><span class="al-gsm">Placement test · ${plural(gs.length, 'step')}${gs.length ? ' (' + gname(gs[0]) + ' to ' + gname(gs[gs.length - 1]) + ')' : ''} · ${q} pathway quizzes</span></button>`; });
-    return h + '</div>';
+    return h + '</div>' + trackerHtml();
+  }
+
+  // Skills tracker (Tim 17 Dec): per-student record of skills done on my own, from the assessments. Paper books (CCSS, EE) and
+  // blank Excel workbooks the teacher keeps; nothing is saved on the site. Files: lessons/tests/skills-tracker/ (lessons/_kit/tracker/).
+  const TK = 'lessons/tests/skills-tracker/';
+  const xl = (label, f) => `<a class="as-b" href="${esc(A().url ? A().url(TK + f) : TK + f)}" download>${esc(label)}</a>`;
+  function trackerHtml() {
+    const AA = A();
+    return `<div class="al-lbl al-sec">SKILLS TRACKER · ONE PER STUDENT · WHICH SKILLS THEY DO ON THEIR OWN</div>` +
+      `<section class="al-blk"><div class="al-bh" style="background:#FFF4DC"><span class="al-bt">Skills I can do on my own</span><span class="al-bw">One page per strand, PK4 to Grade 5 · mark it from the codes on every assessment</span></div>` +
+      `<div class="al-row al-c-violet">${tag('al-violet', 'PAPER')}<span class="al-rt">CCSS book (PK4 to Grade 5)</span><span class="al-rs">3 dated checks + On my own date</span><span class="al-bs">${AA.btn('Open', TK + 'ccss-tracker.pdf')}${AA.printBtn('Print', TK + 'ccss-tracker.pdf')}</span></div>` +
+      `<div class="al-row al-c-violet">${tag('al-violet', 'PAPER')}<span class="al-rt">EE book (Essential Elements, K to Grade 5)</span><span class="al-rs">Same layout with EE codes</span><span class="al-bs">${AA.btn('Open', TK + 'ee-tracker.pdf')}${AA.printBtn('Print', TK + 'ee-tracker.pdf')}</span></div>` +
+      `<div class="al-row al-c-green">${tag('al-green', 'EXCEL')}<span class="al-rt">Class sheet</span><span class="al-rs">Standards down, students across · CCSS and EE tabs + Summary</span><span class="al-bs">${xl('Download', 'skills-tracker-class.xlsx')}</span></div>` +
+      `<div class="al-row al-c-green">${tag('al-green', 'EXCEL')}<span class="al-rt">One tab per student</span><span class="al-rs">Like the paper sheet, with dates + Summary</span><span class="al-bs">${xl('CCSS', 'skills-tracker-students-ccss.xlsx')}${xl('EE', 'skills-tracker-students-ee.xlsx')}</span></div></section>`;
+  }
+  function trackerStrand(slug) {
+    const AA = A();
+    return `<section class="al-blk"><div class="al-bh" style="background:#FFF4DC"><span class="al-bt">Skills tracker for this strand</span><span class="al-bw">One per student · which skills they do on their own</span></div>` +
+      `<div class="al-row al-c-violet">${tag('al-violet', 'PAPER')}<span class="al-rt">CCSS sheet</span><span class="al-rs">PK4 to Grade 5</span><span class="al-bs">${AA.btn('Open', TK + 'ccss-' + slug + '.pdf')}${AA.printBtn('Print', TK + 'ccss-' + slug + '.pdf')}</span></div>` +
+      `<div class="al-row al-c-violet">${tag('al-violet', 'PAPER')}<span class="al-rt">EE sheet</span><span class="al-rs">Essential Elements, K to Grade 5</span><span class="al-bs">${AA.btn('Open', TK + 'ee-' + slug + '.pdf')}${AA.printBtn('Print', TK + 'ee-' + slug + '.pdf')}</span></div></section>`;
   }
 
   const PK = 'awsaj_assess_pace';

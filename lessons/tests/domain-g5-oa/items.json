@@ -58,7 +58,7 @@
     {
      "id": "G5_Order_of_operations",
      "title": "Order of operations",
-     "week": "W27",
+     "week": "W28",
      "codes": [
       "5.OA.A.1"
      ],
@@ -72,23 +72,9 @@
     {
      "id": "G5_Evaluate_expressions_with_brackets",
      "title": "Evaluate expressions with parentheses, brackets and braces",
-     "week": "W27",
-     "codes": [
-      "5.OA.A.1"
-     ],
-     "tested": true,
-     "pacings": [
-      "S",
-      "P",
-      "E"
-     ]
-    },
-    {
-     "id": "G5_Write_and_interpret_numerical_expressions",
-     "title": "Write and interpret numerical expressions (words to expressions, expressions to words)",
      "week": "W28",
      "codes": [
-      "5.OA.A.2"
+      "5.OA.A.1"
      ],
      "tested": true,
      "pacings": [
@@ -112,9 +98,23 @@
      ]
     },
     {
+     "id": "G5_Write_and_interpret_numerical_expressions",
+     "title": "Write and interpret numerical expressions (words to expressions, expressions to words)",
+     "week": "W28",
+     "codes": [
+      "5.OA.A.2"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
      "id": "G5_Form_ordered_pairs",
      "title": "Form ordered pairs from corresponding terms",
-     "week": "W28",
+     "week": "W29",
      "codes": [
       "5.OA.B.3"
      ],
@@ -190,7 +190,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "domain-g5-oa/domain-pre.pdf",
      "key": "domain-g5-oa/domain-pre-key.pdf",
      "pages": 2,
@@ -334,7 +334,7 @@
         "id": "G5_Order_of_operations",
         "title": "Order of operations",
         "url": "/lessons/g5-order-of-operations/",
-        "week": "W27",
+        "week": "W28",
         "problem": "Exit ticket 1",
         "helper": "Q",
         "slug": "g5-order-of-operations"
@@ -386,7 +386,7 @@
         "id": "G5_Evaluate_expressions_with_brackets",
         "title": "Evaluate expressions with parentheses, brackets and braces",
         "url": "/lessons/g5-evaluate-expressions-with-parentheses-brackets-and-braces/",
-        "week": "W27",
+        "week": "W28",
         "problem": "You Do 1",
         "helper": "LAD",
         "slug": "g5-evaluate-expressions-with-parentheses-brackets-and-braces"
@@ -417,39 +417,40 @@
        ],
        "review": false,
        "ccss_label": "5.OA.A.2",
-       "prompt": "Write an expression: add 8 and 7, then multiply by 3.",
-       "form_prompt": "Write an expression: add 8 and 7, then multiply by 3. Expression: ___",
+       "prompt": "Find the input. Undo the last box first.",
+       "form_prompt": "Find the input. Undo the last box first.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "3",
+       "answer": "60 ÷ 6 = 10, 10 + 2 = 12",
        "accept": [
-        "3"
+        "60 ÷ 6 = 10, 10 + 2 = 12"
        ],
-       "paper_answer": "3 ×",
-       "answer_full": "3 × (8 + 7)",
+       "paper_answer": "60 ÷ 6 = 10, 10 + 2 = 12",
+       "answer_full": "60 ÷ 6 = 10, 10 + 2 = 12. The input is 12.",
        "points": 1,
-       "help": "Say: \"Write an expression: add 8 and 7, then multiply by 3.\" Point to the picture. Read the answer line: \"Expression: blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write an expression: add 8 and 7, then multiply by 3.\" Point to the picture. Read the answer line: \"Expression: blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find the input. Undo the last box first.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the input. Undo the last box first.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "Expression: ___",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/domain-g5-oa/img/DOMAIN_G5_OA-domain-pre-5.png",
        "source_lesson": {
-        "id": "G5_Write_and_interpret_numerical_expressions",
-        "title": "Write and interpret numerical expressions (words to expressions, expressions to words)",
-        "url": "/lessons/g5-write-and-interpret-numerical-expressions-words-to-expressions-expressions-to-words/",
+        "id": "G5_2_step_function_machines",
+        "title": "2-step function machines",
+        "url": "/lessons/g5-2-step-function-machines/",
         "week": "W28",
-        "problem": "Exit ticket 1",
-        "helper": "chunks_v",
-        "slug": "g5-write-and-interpret-numerical-expressions-words-to-expressions-expressions-to-words"
+        "problem": "You Do 5",
+        "helper": "machine",
+        "slug": "g5-2-step-function-machines"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "5": "3",
-        "6": "7",
-        "9": "8"
+        "3": "2",
+        "4": "6",
+        "40": "60",
+        "13": "12"
        },
        "pacings": [
         "S",
@@ -471,40 +472,39 @@
        ],
        "review": false,
        "ccss_label": "5.OA.A.2",
-       "prompt": "Find the input. Undo the last box first.",
-       "form_prompt": "Find the input. Undo the last box first.",
+       "prompt": "Write an expression: add 8 and 7, then multiply by 3.",
+       "form_prompt": "Write an expression: add 8 and 7, then multiply by 3. Expression: ___",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "60 ÷ 6 = 10, 10 + 2 = 12",
+       "answer": "3",
        "accept": [
-        "60 ÷ 6 = 10, 10 + 2 = 12"
+        "3"
        ],
-       "paper_answer": "60 ÷ 6 = 10, 10 + 2 = 12",
-       "answer_full": "60 ÷ 6 = 10, 10 + 2 = 12. The input is 12.",
+       "paper_answer": "3 ×",
+       "answer_full": "3 × (8 + 7)",
        "points": 1,
-       "help": "Say: \"Find the input. Undo the last box first.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the input. Undo the last box first.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Write an expression: add 8 and 7, then multiply by 3.\" Point to the picture. Read the answer line: \"Expression: blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write an expression: add 8 and 7, then multiply by 3.\" Point to the picture. Read the answer line: \"Expression: blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "Expression: ___",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/domain-g5-oa/img/DOMAIN_G5_OA-domain-pre-6.png",
        "source_lesson": {
-        "id": "G5_2_step_function_machines",
-        "title": "2-step function machines",
-        "url": "/lessons/g5-2-step-function-machines/",
+        "id": "G5_Write_and_interpret_numerical_expressions",
+        "title": "Write and interpret numerical expressions (words to expressions, expressions to words)",
+        "url": "/lessons/g5-write-and-interpret-numerical-expressions-words-to-expressions-expressions-to-words/",
         "week": "W28",
-        "problem": "You Do 5",
-        "helper": "machine",
-        "slug": "g5-2-step-function-machines"
+        "problem": "Exit ticket 1",
+        "helper": "chunks_v",
+        "slug": "g5-write-and-interpret-numerical-expressions-words-to-expressions-expressions-to-words"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "3": "2",
-        "4": "6",
-        "40": "60",
-        "13": "12"
+        "5": "3",
+        "6": "7",
+        "9": "8"
        },
        "pacings": [
         "S",
@@ -550,7 +550,7 @@
         "id": "G5_Form_ordered_pairs",
         "title": "Form ordered pairs from corresponding terms",
         "url": "/lessons/g5-form-ordered-pairs-from-corresponding-terms/",
-        "week": "W28",
+        "week": "W29",
         "problem": "Exit ticket 1",
         "helper": "big",
         "slug": "g5-form-ordered-pairs-from-corresponding-terms"
@@ -621,10 +621,10 @@
        ]
       }
      ],
-     "week": "W26"
+     "week": "W29"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "domain-g5-oa/domain-post.pdf",
      "key": "domain-g5-oa/domain-post-key.pdf",
      "pages": 2,
@@ -768,7 +768,7 @@
         "id": "G5_Order_of_operations",
         "title": "Order of operations",
         "url": "/lessons/g5-order-of-operations/",
-        "week": "W27",
+        "week": "W28",
         "problem": "You Do 1",
         "helper": "Q",
         "slug": "g5-order-of-operations"
@@ -820,7 +820,7 @@
         "id": "G5_Evaluate_expressions_with_brackets",
         "title": "Evaluate expressions with parentheses, brackets and braces",
         "url": "/lessons/g5-evaluate-expressions-with-parentheses-brackets-and-braces/",
-        "week": "W27",
+        "week": "W28",
         "problem": "You Do 1",
         "helper": "LAD",
         "slug": "g5-evaluate-expressions-with-parentheses-brackets-and-braces"
@@ -851,39 +851,40 @@
        ],
        "review": false,
        "ccss_label": "5.OA.A.2",
-       "prompt": "Write an expression: add 7 and 4, then multiply by 3.",
-       "form_prompt": "Write an expression: add 7 and 4, then multiply by 3. Expression: ___",
+       "prompt": "Find the input. Undo the last box first.",
+       "form_prompt": "Find the input. Undo the last box first.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "3",
+       "answer": "50 ÷ 5 = 10, 10 + 4 = 14",
        "accept": [
-        "3"
+        "50 ÷ 5 = 10, 10 + 4 = 14"
        ],
-       "paper_answer": "3 ×",
-       "answer_full": "3 × (7 + 4)",
+       "paper_answer": "50 ÷ 5 = 10, 10 + 4 = 14",
+       "answer_full": "50 ÷ 5 = 10, 10 + 4 = 14. The input is 14.",
        "points": 1,
-       "help": "Say: \"Write an expression: add 7 and 4, then multiply by 3.\" Point to the picture. Read the answer line: \"Expression: blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write an expression: add 7 and 4, then multiply by 3.\" Point to the picture. Read the answer line: \"Expression: blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find the input. Undo the last box first.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the input. Undo the last box first.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "Expression: ___",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/domain-g5-oa/img/DOMAIN_G5_OA-domain-post-5.png",
        "source_lesson": {
-        "id": "G5_Write_and_interpret_numerical_expressions",
-        "title": "Write and interpret numerical expressions (words to expressions, expressions to words)",
-        "url": "/lessons/g5-write-and-interpret-numerical-expressions-words-to-expressions-expressions-to-words/",
+        "id": "G5_2_step_function_machines",
+        "title": "2-step function machines",
+        "url": "/lessons/g5-2-step-function-machines/",
         "week": "W28",
-        "problem": "Exit ticket 1",
-        "helper": "chunks_v",
-        "slug": "g5-write-and-interpret-numerical-expressions-words-to-expressions-expressions-to-words"
+        "problem": "You Do 5",
+        "helper": "machine",
+        "slug": "g5-2-step-function-machines"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "5": "3",
-        "6": "4",
-        "9": "7"
+        "3": "4",
+        "4": "5",
+        "40": "50",
+        "13": "14"
        },
        "pacings": [
         "S",
@@ -905,40 +906,39 @@
        ],
        "review": false,
        "ccss_label": "5.OA.A.2",
-       "prompt": "Find the input. Undo the last box first.",
-       "form_prompt": "Find the input. Undo the last box first.",
+       "prompt": "Write an expression: add 7 and 4, then multiply by 3.",
+       "form_prompt": "Write an expression: add 7 and 4, then multiply by 3. Expression: ___",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "50 ÷ 5 = 10, 10 + 4 = 14",
+       "answer": "3",
        "accept": [
-        "50 ÷ 5 = 10, 10 + 4 = 14"
+        "3"
        ],
-       "paper_answer": "50 ÷ 5 = 10, 10 + 4 = 14",
-       "answer_full": "50 ÷ 5 = 10, 10 + 4 = 14. The input is 14.",
+       "paper_answer": "3 ×",
+       "answer_full": "3 × (7 + 4)",
        "points": 1,
-       "help": "Say: \"Find the input. Undo the last box first.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the input. Undo the last box first.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Write an expression: add 7 and 4, then multiply by 3.\" Point to the picture. Read the answer line: \"Expression: blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write an expression: add 7 and 4, then multiply by 3.\" Point to the picture. Read the answer line: \"Expression: blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "Expression: ___",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/domain-g5-oa/img/DOMAIN_G5_OA-domain-post-6.png",
        "source_lesson": {
-        "id": "G5_2_step_function_machines",
-        "title": "2-step function machines",
-        "url": "/lessons/g5-2-step-function-machines/",
+        "id": "G5_Write_and_interpret_numerical_expressions",
+        "title": "Write and interpret numerical expressions (words to expressions, expressions to words)",
+        "url": "/lessons/g5-write-and-interpret-numerical-expressions-words-to-expressions-expressions-to-words/",
         "week": "W28",
-        "problem": "You Do 5",
-        "helper": "machine",
-        "slug": "g5-2-step-function-machines"
+        "problem": "Exit ticket 1",
+        "helper": "chunks_v",
+        "slug": "g5-write-and-interpret-numerical-expressions-words-to-expressions-expressions-to-words"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "3": "4",
-        "4": "5",
-        "40": "50",
-        "13": "14"
+        "5": "3",
+        "6": "4",
+        "9": "7"
        },
        "pacings": [
         "S",
@@ -983,7 +983,7 @@
         "id": "G5_Form_ordered_pairs",
         "title": "Form ordered pairs from corresponding terms",
         "url": "/lessons/g5-form-ordered-pairs-from-corresponding-terms/",
-        "week": "W28",
+        "week": "W29",
         "problem": "Exit ticket 2",
         "helper": "big",
         "slug": "g5-form-ordered-pairs-from-corresponding-terms"

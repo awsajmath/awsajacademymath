@@ -44,36 +44,6 @@
      ]
     },
     {
-     "id": "G1_Draw_pictograms_1_1",
-     "title": "Draw pictograms (1-1)",
-     "week": "W19",
-     "codes": [
-      "1.MD.C.4",
-      "2.MD.D.10"
-     ],
-     "tested": false,
-     "pacings": [
-      "S",
-      "P",
-      "E"
-     ]
-    },
-    {
-     "id": "G1_Interpret_pictograms_1_1",
-     "title": "Interpret pictograms (1-1)",
-     "week": "W19",
-     "codes": [
-      "1.MD.C.4",
-      "2.MD.D.10"
-     ],
-     "tested": false,
-     "pacings": [
-      "S",
-      "P",
-      "E"
-     ]
-    },
-    {
      "id": "G1_Fact_families_addition_and_subtraction_bonds_within_20",
      "title": "Fact families - addition and subtraction bonds within 20",
      "week": "W20",
@@ -192,7 +162,7 @@
     {
      "id": "G1_Compare_number_sentences",
      "title": "Compare number sentences",
-     "week": "W23",
+     "week": "W22",
      "codes": [
       "1.OA.D.7"
      ],
@@ -234,7 +204,7 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 19,
+    "warn": 16,
     "findings": [
      {
       "level": "WARN",
@@ -271,12 +241,6 @@
       "where": "DOMAIN.G1.OA Domain pre 11",
       "rule": "numbers",
       "msg": "no number to change: You Do 1 of G1_Missing_number_problems as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "DOMAIN.G1.OA Domain",
-      "rule": "coverage",
-      "msg": "1.MD.C.4: no problem of its lessons truly tests it (item check 15 Dec) or makes an assessment item (not tested)"
      },
      {
       "level": "WARN",
@@ -324,18 +288,6 @@
       "level": "WARN",
       "where": "DOMAIN.G1.OA Domain",
       "rule": "sampled",
-      "msg": "\"Draw pictograms (1-1)\" (G1_Draw_pictograms_1_1, W19) has no problem that makes an assessment item"
-     },
-     {
-      "level": "WARN",
-      "where": "DOMAIN.G1.OA Domain",
-      "rule": "sampled",
-      "msg": "\"Interpret pictograms (1-1)\" (G1_Interpret_pictograms_1_1, W19) has no problem that makes an assessment item"
-     },
-     {
-      "level": "WARN",
-      "where": "DOMAIN.G1.OA Domain",
-      "rule": "sampled",
       "msg": "\"Related facts\" (G1_Related_facts, W20) has no item: the exam samples the lessons"
      },
      {
@@ -354,7 +306,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "domain-g1-oa/domain-pre.pdf",
      "key": "domain-g1-oa/domain-pre-key.pdf",
      "pages": 4,
@@ -812,7 +764,7 @@
         "id": "G1_Compare_number_sentences",
         "title": "Compare number sentences",
         "url": "/lessons/g1-compare-number-sentences/",
-        "week": "W23",
+        "week": "W22",
         "problem": "You Do 1",
         "helper": "two_bars",
         "slug": "g1-compare-number-sentences"
@@ -866,7 +818,7 @@
         "id": "G1_Compare_number_sentences",
         "title": "Compare number sentences",
         "url": "/lessons/g1-compare-number-sentences/",
-        "week": "W23",
+        "week": "W22",
         "problem": "You Do 2",
         "helper": "",
         "slug": "g1-compare-number-sentences"
@@ -994,10 +946,10 @@
        ]
       }
      ],
-     "week": "W19"
+     "week": "W25"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "domain-g1-oa/domain-post.pdf",
      "key": "domain-g1-oa/domain-post-key.pdf",
      "pages": 4,
@@ -1456,7 +1408,7 @@
         "id": "G1_Compare_number_sentences",
         "title": "Compare number sentences",
         "url": "/lessons/g1-compare-number-sentences/",
-        "week": "W23",
+        "week": "W22",
         "problem": "You Do 1",
         "helper": "two_bars",
         "slug": "g1-compare-number-sentences"
@@ -1510,7 +1462,7 @@
         "id": "G1_Compare_number_sentences",
         "title": "Compare number sentences",
         "url": "/lessons/g1-compare-number-sentences/",
-        "week": "W23",
+        "week": "W22",
         "problem": "You Do 2",
         "helper": "",
         "slug": "g1-compare-number-sentences"

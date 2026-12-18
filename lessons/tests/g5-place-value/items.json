@@ -62,7 +62,7 @@
     {
      "id": "G5_Powers_of_10",
      "title": "Powers of 10",
-     "week": "W01",
+     "week": "W02",
      "codes": [
       "5.NBT.A.2"
      ],
@@ -146,7 +146,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g5-place-value/standard-pre.pdf",
      "key": "g5-place-value/standard-pre-key.pdf",
      "pages": 4,
@@ -299,7 +299,7 @@
         "id": "G5_Powers_of_10",
         "title": "Powers of 10",
         "url": "/lessons/g5-powers-of-10/",
-        "week": "W01",
+        "week": "W02",
         "problem": "You Do 1",
         "helper": "shift"
        },
@@ -352,7 +352,7 @@
      "paper_numbers": "Part 1: 1 to 6; Part 2 (these items): 7 to 11"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g5-place-value/standard-post.pdf",
      "key": "g5-place-value/standard-post-key.pdf",
      "pages": 2,
@@ -509,7 +509,7 @@
         "id": "G5_Powers_of_10",
         "title": "Powers of 10",
         "url": "/lessons/g5-powers-of-10/",
-        "week": "W01",
+        "week": "W02",
         "problem": "You Do 1",
         "helper": "shift"
        },
@@ -591,7 +591,7 @@
     {
      "id": "G5_Read_and_write_numbers_to_10000000",
      "title": "Read and write numbers to 10,000,000",
-     "week": "W01",
+     "week": "W02",
      "codes": [
       "5.NBT.A.1",
       "4.NBT.A.2"
@@ -685,7 +685,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g5-place-value/priority-pre.pdf",
      "key": "g5-place-value/priority-pre-key.pdf",
      "pages": 4,
@@ -799,7 +799,7 @@
         "id": "G5_Read_and_write_numbers_to_10000000",
         "title": "Read and write numbers to 10,000,000",
         "url": "/lessons/g5-read-and-write-numbers-to-10000000/",
-        "week": "W01",
+        "week": "W02",
         "problem": "You Do 1",
         "helper": "pwl"
        },
@@ -891,7 +891,7 @@
      "paper_numbers": "Part 1: 1 to 6; Part 2 (these items): 7 to 11"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g5-place-value/priority-post.pdf",
      "key": "g5-place-value/priority-post-key.pdf",
      "pages": 2,
@@ -1009,7 +1009,7 @@
         "id": "G5_Read_and_write_numbers_to_10000000",
         "title": "Read and write numbers to 10,000,000",
         "url": "/lessons/g5-read-and-write-numbers-to-10000000/",
-        "week": "W01",
+        "week": "W02",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -1105,7 +1105,7 @@
   "essential": {
    "name": "Essential pacing",
    "lessons_per_week": 2,
-   "test_week": "W03",
+   "test_week": "W02",
    "lessons": [
     {
      "id": "G5_Numbers_to_1000000",
@@ -1149,7 +1149,7 @@
     {
      "id": "G5_Number_line_to_10000000",
      "title": "Number line to 10,000,000",
-     "week": "W03",
+     "week": "W02",
      "codes": [
       "5.NBT.A.1"
      ],
@@ -1224,7 +1224,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g5-place-value/essential-pre.pdf",
      "key": "g5-place-value/essential-pre-key.pdf",
      "pages": 4,
@@ -1418,7 +1418,7 @@
         "id": "G5_Number_line_to_10000000",
         "title": "Number line to 10,000,000",
         "url": "/lessons/g5-number-line-to-10000000/",
-        "week": "W03",
+        "week": "W02",
         "problem": "You Do 4",
         "helper": "nl"
        },
@@ -1430,7 +1430,7 @@
      "paper_numbers": "Part 1: 1 to 6; Part 2 (these items): 7 to 11"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g5-place-value/essential-post.pdf",
      "key": "g5-place-value/essential-post-key.pdf",
      "pages": 2,
@@ -1630,7 +1630,7 @@
         "id": "G5_Number_line_to_10000000",
         "title": "Number line to 10,000,000",
         "url": "/lessons/g5-number-line-to-10000000/",
-        "week": "W03",
+        "week": "W02",
         "problem": "You Do 5",
         "helper": "nl"
        },

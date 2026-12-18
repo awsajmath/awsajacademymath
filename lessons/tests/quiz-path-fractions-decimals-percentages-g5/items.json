@@ -813,7 +813,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 4,
+      "warn": 5,
       "findings": [
        {
         "level": "WARN",
@@ -838,10 +838,16 @@
         "where": "quiz-path-fractions-decimals-percentages-g5 W03 4",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-fractions-decimals-percentages-g5 W03 4",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 2
+      "layout_warn": 4
      },
      "items": [
       {
@@ -852,22 +858,22 @@
        "ccss": [
         "5.NBT.B.7"
        ],
-       "prompt": "How many 0.5s are in 1? 1 ÷ 0.5 = ?",
-       "form_prompt": "How many 0.5s are in 1? 1 ÷ 0.5 = ? 1 ÷ 0.5 = ___",
+       "prompt": "Each color group is 0.12. 0.36 ÷ 0.12 = ?",
+       "form_prompt": "Each color group is 0.12. 0.36 ÷ 0.12 = ? 0.36 ÷ 0.12 = ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "2",
+       "answer": "3",
        "accept": [
-        "2"
+        "3"
        ],
-       "paper_answer": "2",
-       "answer_full": "2",
+       "paper_answer": "3",
+       "answer_full": "3",
        "points": 1,
-       "help": "How many 0.5s are in 1? 1 ÷ 0.5 =? What is 1 divided by 0.5?",
-       "read_aloud": "How many 0.5s are in 1? 1 ÷ 0.5 =? What is 1 divided by 0.5?",
+       "help": "Each color group is 0.12. 0.36 ÷ 0.12 =? What is 0.36 divided by 0.12?",
+       "read_aloud": "Each color group is 0.12. 0.36 ÷ 0.12 =? What is 0.36 divided by 0.12?",
        "model_boxes": false,
-       "answer_line": "1 ÷ 0.5 = ___",
+       "answer_line": "0.36 ÷ 0.12 = ___",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -881,8 +887,8 @@
         "url": "/lessons/g5-divide-by-a-decimal/",
         "slug": "g5-divide-by-a-decimal",
         "week": "Week 3",
-        "problem": "You Do 1",
-        "helper": "strip_q"
+        "problem": "You Do 3",
+        "helper": "groups_grid"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -900,37 +906,35 @@
        "ccss": [
         "5.NBT.B.7"
        ],
-       "prompt": "How many 0.2s are in 0.8? 0.8 ÷ 0.2 = ?",
-       "form_prompt": "How many 0.2s are in 0.8? 0.8 ÷ 0.2 = ? 0.8 ÷ 0.2 = ___",
-       "form": "as on paper",
-       "kind": "number",
+       "prompt": "Work out 2.4 ÷ 0.3.",
+       "form_prompt": "Work out 2.4 ÷ 0.3. (a) ___ ÷ (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "4",
+       "answer": "24; 3; 8",
        "accept": [
-        "4"
+        "24; 3; 8",
+        "24, 3, 8"
        ],
-       "paper_answer": "4",
-       "answer_full": "4",
+       "paper_answer": "24 ÷ 3 = 8",
+       "answer_full": "24 ÷ 3 = 8",
        "points": 1,
-       "help": "How many 0.2s are in 0.8? 0.8 ÷ 0.2 =? What is 0.8 divided by 0.2?",
-       "read_aloud": "How many 0.2s are in 0.8? 0.8 ÷ 0.2 =? What is 0.8 divided by 0.2?",
+       "help": "Work out 2.4 ÷ 0.3. What numbers are missing in the number sentence?",
+       "read_aloud": "Work out 2.4 ÷ 0.3. What numbers are missing in the number sentence?",
        "model_boxes": false,
-       "answer_line": "0.8 ÷ 0.2 = ___",
+       "answer_line": null,
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": null,
-       "picture_ref": {
-        "html": "quiz-path-fractions-decimals-percentages-g5/w03.html",
-        "cell": "youdo-1"
-       },
+       "picture_ref": null,
        "source_lesson": {
         "id": "G5_Divide_by_a_decimal",
         "title": "Divide by a decimal",
         "url": "/lessons/g5-divide-by-a-decimal/",
         "slug": "g5-divide-by-a-decimal",
         "week": "Week 3",
-        "problem": "You Do 2",
-        "helper": "strip_q"
+        "problem": "Exit ticket 1",
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -943,6 +947,52 @@
       {
        "id": "quiz-path-fractions-decimals-percentages-g5-w03-3",
        "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "5.NBT.B.7"
+       ],
+       "prompt": "Work out 1.3 × 0.2.",
+       "form_prompt": "Work out 1.3 × 0.2. 13 × 2 = (a) ___ 1.3 × 0.2 = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "26; 0.26",
+       "accept": [
+        "26; 0.26",
+        "26, 0.26"
+       ],
+       "paper_answer": "0.26",
+       "answer_full": "26. 0.26.",
+       "points": 1,
+       "help": "Work out 1.3 × 0.2. What is 13 times 2? What is 1.3 times 0.2?",
+       "read_aloud": "Work out 1.3 × 0.2. What is 13 times 2? What is 1.3 times 0.2?",
+       "model_boxes": false,
+       "answer_line": "13 × 2 = ___ 1.3 × 0.2 = ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G5_Multiply_decimals_by_decimals",
+        "title": "Multiply decimals by decimals",
+        "url": "/lessons/g5-multiply-decimals-by-decimals/",
+        "slug": "g5-multiply-decimals-by-decimals",
+        "week": "Week 3",
+        "problem": "You Do 3",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-fractions-decimals-percentages-g5-w03-4",
+       "n": 4,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -969,7 +1019,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-path-fractions-decimals-percentages-g5/w03.html",
-        "cell": "youdo-2"
+        "cell": "youdo-3"
        },
        "source_lesson": {
         "id": "G5_Multiply_decimals_by_decimals",
@@ -981,53 +1031,7 @@
         "helper": "hgrid"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-fractions-decimals-percentages-g5-w03-4",
-       "n": 4,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "5.NBT.B.7"
-       ],
-       "prompt": "Work out 1.4 × 0.2.",
-       "form_prompt": "Work out 1.4 × 0.2. 14 × 2 = (a) ___ 1.4 × 0.2 = (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "28; 0.28",
-       "accept": [
-        "28; 0.28",
-        "28, 0.28"
-       ],
-       "paper_answer": "0.28",
-       "answer_full": "28. 0.28.",
-       "points": 1,
-       "help": "Work out 1.4 × 0.2. What is 14 times 2? What is 1.4 times 0.2?",
-       "read_aloud": "Work out 1.4 × 0.2. What is 14 times 2? What is 1.4 times 0.2?",
-       "model_boxes": false,
-       "answer_line": "14 × 2 = ___ 1.4 × 0.2 = ___",
-       "scoring": "auto",
-       "picture": false,
-       "image": null,
-       "picture_ref": null,
-       "source_lesson": {
-        "id": "G5_Multiply_decimals_by_decimals",
-        "title": "Multiply decimals by decimals",
-        "url": "/lessons/g5-multiply-decimals-by-decimals/",
-        "slug": "g5-multiply-decimals-by-decimals",
-        "week": "Week 3",
-        "problem": "Exit ticket 2",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same question as another assessment",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -2928,7 +2932,7 @@
      "key": "quiz-path-fractions-decimals-percentages-g5/w09-key.pdf",
      "html": "quiz-path-fractions-decimals-percentages-g5/w09.html",
      "key_html": "quiz-path-fractions-decimals-percentages-g5/w09-key.html",
-     "pages": 2,
+     "pages": 3,
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
@@ -2986,7 +2990,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 0
+      "layout_warn": 2
      },
      "items": [
       {
@@ -2997,20 +3001,20 @@
        "ccss": [
         "5.NF.B.4"
        ],
-       "prompt": "1/4 of a number is 9. Find the number.",
-       "form_prompt": "1/4 of a number is 9. Find the number. The whole is ___",
+       "prompt": "1/3 of an amount is 20. Find the whole.",
+       "form_prompt": "1/3 of an amount is 20. Find the whole. The whole is ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "36",
+       "answer": "60",
        "accept": [
-        "36"
+        "60"
        ],
-       "paper_answer": "36",
-       "answer_full": "36",
+       "paper_answer": "60",
+       "answer_full": "60",
        "points": 1,
-       "help": "1/4 of a number is 9. Find the number. What is the whole?",
-       "read_aloud": "1/4 of a number is 9. Find the number. What is the whole?",
+       "help": "1/3 of an amount is 20. Find the whole. What is the whole?",
+       "read_aloud": "1/3 of an amount is 20. Find the whole. What is the whole?",
        "model_boxes": false,
        "answer_line": "The whole is ___",
        "scoring": "auto",
@@ -3026,7 +3030,7 @@
         "url": "/lessons/g5-fraction-of-an-amount-find-the-whole/",
         "slug": "g5-fraction-of-an-amount-find-the-whole",
         "week": "Week 9",
-        "problem": "You Do 1",
+        "problem": "Exit ticket 1",
         "helper": "FW"
        },
        "how": "as in the lesson, no number to change",
@@ -3045,22 +3049,23 @@
        "ccss": [
         "5.NF.B.4"
        ],
-       "prompt": "1/5 of a number is 12. Find the number.",
-       "form_prompt": "1/5 of a number is 12. Find the number. The whole is ___",
-       "form": "as on paper",
-       "kind": "number",
+       "prompt": "4/5 of an amount is 20. Find one part. Then find the whole.",
+       "form_prompt": "4/5 of an amount is 20. Find one part. Then find the whole. One part is (a) ___ The whole is (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "60",
+       "answer": "5; 25",
        "accept": [
-        "60"
+        "5; 25",
+        "5, 25"
        ],
-       "paper_answer": "60",
-       "answer_full": "60",
+       "paper_answer": "5 and 25",
+       "answer_full": "5 and 25",
        "points": 1,
-       "help": "1/5 of a number is 12. Find the number. What is the whole?",
-       "read_aloud": "1/5 of a number is 12. Find the number. What is the whole?",
+       "help": "4/5 of an amount is 20. Find one part. Then find the whole. What is one part? What is the whole?",
+       "read_aloud": "4/5 of an amount is 20. Find one part. Then find the whole. What is one part? What is the whole?",
        "model_boxes": false,
-       "answer_line": "The whole is ___",
+       "answer_line": "One part is ___ The whole is ___",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -3074,7 +3079,7 @@
         "url": "/lessons/g5-fraction-of-an-amount-find-the-whole/",
         "slug": "g5-fraction-of-an-amount-find-the-whole",
         "week": "Week 9",
-        "problem": "You Do 2",
+        "problem": "Exit ticket 2",
         "helper": "FW"
        },
        "how": "as in the lesson, no number to change",

@@ -51,7 +51,7 @@
     {
      "id": "K_Represent_objects",
      "title": "Represent objects",
-     "week": "W01",
+     "week": "W02",
      "codes": [
       "K.CC.A.3",
       "K.CC.B.4"
@@ -218,7 +218,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "k-place-value-within-10/standard-pre.pdf",
      "key": "k-place-value-within-10/standard-pre-key.pdf",
      "pages": 5,
@@ -296,7 +296,7 @@
         "id": "K_Represent_objects",
         "title": "Represent objects",
         "url": "/lessons/k-represent-objects/",
-        "week": "W01",
+        "week": "W02",
         "problem": "Exit ticket 2",
         "helper": "TF_"
        },
@@ -555,7 +555,7 @@
      "paper_numbers": "Part 1: 1 to 4; Part 2 (these items): 5 to 12"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "k-place-value-within-10/standard-post.pdf",
      "key": "k-place-value-within-10/standard-post-key.pdf",
      "pages": 3,
@@ -633,7 +633,7 @@
         "id": "K_Represent_objects",
         "title": "Represent objects",
         "url": "/lessons/k-represent-objects/",
-        "week": "W01",
+        "week": "W02",
         "problem": "Exit ticket 2",
         "helper": "TF_"
        },
@@ -918,7 +918,7 @@
     {
      "id": "K_Represent_objects",
      "title": "Represent objects",
-     "week": "W01",
+     "week": "W02",
      "codes": [
       "K.CC.A.3",
       "K.CC.B.4"
@@ -947,7 +947,7 @@
     {
      "id": "K_1_more",
      "title": "1 more",
-     "week": "W02",
+     "week": "W03",
      "codes": [
       "K.CC.B.4"
      ],
@@ -1003,7 +1003,7 @@
     {
      "id": "K_Compare_numbers",
      "title": "Compare numbers",
-     "week": "W05",
+     "week": "W04",
      "codes": [
       "K.CC.C.7"
      ],
@@ -1073,7 +1073,7 @@
       "level": "WARN",
       "where": "K.CC.1 Priority",
       "rule": "sampled",
-      "msg": "\"Compare numbers\" (K_Compare_numbers, W05) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Compare numbers\" (K_Compare_numbers, W04) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
@@ -1085,7 +1085,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "k-place-value-within-10/priority-pre.pdf",
      "key": "k-place-value-within-10/priority-pre-key.pdf",
      "pages": 5,
@@ -1163,7 +1163,7 @@
         "id": "K_Represent_objects",
         "title": "Represent objects",
         "url": "/lessons/k-represent-objects/",
-        "week": "W01",
+        "week": "W02",
         "problem": "Exit ticket 2",
         "helper": "TF_"
        },
@@ -1244,7 +1244,7 @@
         "id": "K_1_more",
         "title": "1 more",
         "url": "/lessons/k-1-more/",
-        "week": "W02",
+        "week": "W03",
         "problem": "Exit ticket 1",
         "helper": "TEN"
        },
@@ -1422,7 +1422,7 @@
      "paper_numbers": "Part 1: 1 to 4; Part 2 (these items): 5 to 12"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "k-place-value-within-10/priority-post.pdf",
      "key": "k-place-value-within-10/priority-post-key.pdf",
      "pages": 3,
@@ -1500,7 +1500,7 @@
         "id": "K_Represent_objects",
         "title": "Represent objects",
         "url": "/lessons/k-represent-objects/",
-        "week": "W01",
+        "week": "W02",
         "problem": "Exit ticket 2",
         "helper": "TF_"
        },
@@ -1581,7 +1581,7 @@
         "id": "K_1_more",
         "title": "1 more",
         "url": "/lessons/k-1-more/",
-        "week": "W02",
+        "week": "W03",
         "problem": "Exit ticket 1",
         "helper": "TEN"
        },
@@ -1776,7 +1776,7 @@
     {
      "id": "K_Count_objects_from_a_larger_group",
      "title": "Count objects from a larger group",
-     "week": "W01",
+     "week": "W02",
      "codes": [
       "K.CC.B.5"
      ],
@@ -1795,7 +1795,7 @@
     {
      "id": "K_Recognise_numbers_as_words",
      "title": "Recognize numbers as words",
-     "week": "W02",
+     "week": "W03",
      "codes": [
       "K.CC.A.3",
       "2.NBT.A.3"
@@ -1878,7 +1878,7 @@
       "level": "WARN",
       "where": "K.CC.1 Essential",
       "rule": "sampled",
-      "msg": "\"Recognize numbers as words\" (K_Recognise_numbers_as_words, W02) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Recognize numbers as words\" (K_Recognise_numbers_as_words, W03) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
@@ -1890,7 +1890,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "k-place-value-within-10/essential-pre.pdf",
      "key": "k-place-value-within-10/essential-pre-key.pdf",
      "pages": 5,
@@ -1969,7 +1969,7 @@
         "id": "K_Count_objects_from_a_larger_group",
         "title": "Count objects from a larger group",
         "url": "/lessons/k-count-objects-from-a-larger-group/",
-        "week": "W01",
+        "week": "W02",
         "problem": "Exit ticket 1",
         "helper": "row"
        },
@@ -2227,7 +2227,7 @@
      "paper_numbers": "Part 1: 1 to 4; Part 2 (these items): 5 to 12"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "k-place-value-within-10/essential-post.pdf",
      "key": "k-place-value-within-10/essential-post-key.pdf",
      "pages": 3,
@@ -2306,7 +2306,7 @@
         "id": "K_Count_objects_from_a_larger_group",
         "title": "Count objects from a larger group",
         "url": "/lessons/k-count-objects-from-a-larger-group/",
-        "week": "W01",
+        "week": "W02",
         "problem": "Exit ticket 1",
         "helper": "row"
        },

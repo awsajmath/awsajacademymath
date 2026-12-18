@@ -266,7 +266,7 @@ L["warm4_guides"] = [
     _gd0(intro="Box 2: we count dirhams.", steps=["50.", "75.", "85."], point="Start with the coin worth the most, then count on.", ell="Frame: “There are ___ dh.”",
          tier2="Use play coins.", watch="Writing 3. Response: “What is each coin worth?”", tools=[{"k": "coins", "coins": [50, 25, 10]}],
          support=_S(["Lay out play coins 50, 25, 10.", "Count on: 50, 75, 85."], ["Write the count under each coin."], "“Start with the biggest coin.”", [{"k": "coins", "coins": [50, 25, 10]}])),
-    _gd0(intro="Box 3: we add 34 and 25.", steps=["Tens: 30 + 20 = 50.", "Ones: 4 + 5 = 9.", "59."], point="Tens with tens, ones with ones: 5 tens and 9 ones.", ell="Frame: “34 + 25 = ___.”",
+    _gd0(intro="Box 3: we add 34 and 25.", steps=["Ones: 4 + 5 = 9.", "Tens: 30 + 20 = 50.", "50 + 9 = 59."], point="Tens with tens, ones with ones: 5 tens and 9 ones.", ell="Frame: “34 + 25 = ___.”",
          tier2="Use base 10.", watch="Writing 95. Response: “Tens first, then ones.”", tools=[{"k": "column", "op": "+", "a": 34, "b": 25}],
          support=_S(["Make 34 and 25 with rods and cubes.", "Push the rods together: 5 tens. Cubes: 9. 59."], ["Number line: 34, jump 20 to 54, jump 5 to 59."], "“Tens with tens, ones with ones.”",
                     [{"k": "numberline", "from": 30, "to": 60, "step": 2, "labels": [30, 34, 54, 59, 60], "jumps": [[34, 54, "+20"], [54, 59, "+5"]]}])),

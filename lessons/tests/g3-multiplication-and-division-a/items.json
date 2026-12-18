@@ -27,12 +27,12 @@
   "standard": {
    "name": "Standard pacing",
    "lessons_per_week": 4,
-   "test_week": "W09",
+   "test_week": "W10",
    "lessons": [
     {
      "id": "G3_Multiples_of_3",
      "title": "Multiples of 3",
-     "week": "W06",
+     "week": "W08",
      "codes": [
       "3.OA.C.7",
       "4.OA.B.4"
@@ -42,7 +42,7 @@
     {
      "id": "G3_Multiply_and_divide_by_6",
      "title": "Multiply and divide by 6",
-     "week": "W07",
+     "week": "W09",
      "codes": [
       "3.OA.B.5",
       "3.OA.C.7"
@@ -52,7 +52,7 @@
     {
      "id": "G3_6_times_table_and_division_facts",
      "title": "6 times-table and division facts",
-     "week": "W07",
+     "week": "W09",
      "codes": [
       "3.OA.B.6",
       "3.OA.C.7"
@@ -62,7 +62,7 @@
     {
      "id": "G3_Multiply_and_divide_by_9",
      "title": "Multiply and divide by 9",
-     "week": "W07",
+     "week": "W09",
      "codes": [
       "3.OA.B.5",
       "3.OA.C.7"
@@ -72,7 +72,7 @@
     {
      "id": "G3_9_times_table_and_division_facts",
      "title": "9 times-table and division facts",
-     "week": "W08",
+     "week": "W09",
      "codes": [
       "3.OA.B.6",
       "3.OA.C.7"
@@ -82,7 +82,7 @@
     {
      "id": "G3_The_3_6_and_9_times_tables",
      "title": "The 3, 6 and 9 times-tables",
-     "week": "W08",
+     "week": "W09",
      "codes": [
       "3.OA.C.7",
       "3.OA.D.9"
@@ -92,7 +92,7 @@
     {
      "id": "G3_Multiply_and_divide_by_7",
      "title": "Multiply and divide by 7",
-     "week": "W08",
+     "week": "W10",
      "codes": [
       "3.OA.B.5",
       "3.OA.C.7"
@@ -102,7 +102,7 @@
     {
      "id": "G3_7_times_table_and_division_facts",
      "title": "7 times-table and division facts",
-     "week": "W08",
+     "week": "W10",
      "codes": [
       "3.OA.B.6",
       "3.OA.C.7"
@@ -112,7 +112,7 @@
     {
      "id": "G3_11_times_table_and_division_facts",
      "title": "11 times-table and division facts",
-     "week": "W08",
+     "week": "W10",
      "codes": [
       "3.OA.B.6",
       "3.OA.C.7"
@@ -122,7 +122,7 @@
     {
      "id": "G3_12_times_table_and_division_facts",
      "title": "12 times-table and division facts",
-     "week": "W09",
+     "week": "W10",
      "codes": [
       "3.OA.B.6",
       "3.OA.C.7"
@@ -132,7 +132,7 @@
     {
      "id": "G3_Multiply_three_numbers",
      "title": "Multiply three numbers",
-     "week": "W09",
+     "week": "W10",
      "codes": [
       "3.OA.B.5"
      ],
@@ -231,25 +231,25 @@
       "level": "WARN",
       "where": "G3.OA.1 Standard",
       "rule": "sampled",
-      "msg": "\"Multiply and divide by 6\" (G3_Multiply_and_divide_by_6, W07) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Multiply and divide by 6\" (G3_Multiply_and_divide_by_6, W09) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G3.OA.1 Standard",
       "rule": "sampled",
-      "msg": "\"11 times-table and division facts\" (G3_11_times_table_and_division_facts, W08) has no item: the 8-minute test samples the lessons"
+      "msg": "\"11 times-table and division facts\" (G3_11_times_table_and_division_facts, W10) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G3.OA.1 Standard",
       "rule": "sampled",
-      "msg": "\"12 times-table and division facts\" (G3_12_times_table_and_division_facts, W09) has no problem that makes an assessment item"
+      "msg": "\"12 times-table and division facts\" (G3_12_times_table_and_division_facts, W10) has no problem that makes an assessment item"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g3-multiplication-and-division-a/standard-pre.pdf",
      "key": "g3-multiplication-and-division-a/standard-pre-key.pdf",
      "pages": 5,
@@ -287,7 +287,7 @@
         "id": "G3_Multiples_of_3",
         "title": "Multiples of 3",
         "url": "/lessons/g3-multiples-of-3/",
-        "week": "W06",
+        "week": "W08",
         "problem": "You Do 2",
         "helper": "track"
        },
@@ -327,7 +327,7 @@
         "id": "G3_6_times_table_and_division_facts",
         "title": "6 times-table and division facts",
         "url": "/lessons/g3-6-times-table-and-division-facts/",
-        "week": "W07",
+        "week": "W09",
         "problem": "You Do 1",
         "helper": "track"
        },
@@ -366,7 +366,7 @@
         "id": "G3_Multiply_and_divide_by_9",
         "title": "Multiply and divide by 9",
         "url": "/lessons/g3-multiply-and-divide-by-9/",
-        "week": "W07",
+        "week": "W09",
         "problem": "You Do 2",
         "helper": ""
        },
@@ -409,7 +409,7 @@
         "id": "G3_9_times_table_and_division_facts",
         "title": "9 times-table and division facts",
         "url": "/lessons/g3-9-times-table-and-division-facts/",
-        "week": "W08",
+        "week": "W09",
         "problem": "You Do 3",
         "helper": "mtrack"
        },
@@ -449,7 +449,7 @@
         "id": "G3_The_3_6_and_9_times_tables",
         "title": "The 3, 6 and 9 times-tables",
         "url": "/lessons/g3-the-3-6-and-9-times-tables/",
-        "week": "W08",
+        "week": "W09",
         "problem": "You Do 3",
         "helper": "TRIO"
        },
@@ -489,7 +489,7 @@
         "id": "G3_Multiply_and_divide_by_7",
         "title": "Multiply and divide by 7",
         "url": "/lessons/g3-multiply-and-divide-by-7/",
-        "week": "W08",
+        "week": "W10",
         "problem": "You Do 3",
         "helper": "mtrack"
        },
@@ -528,7 +528,7 @@
         "id": "G3_7_times_table_and_division_facts",
         "title": "7 times-table and division facts",
         "url": "/lessons/g3-7-times-table-and-division-facts/",
-        "week": "W08",
+        "week": "W10",
         "problem": "You Do 2",
         "helper": "num_cards"
        },
@@ -566,7 +566,7 @@
         "id": "G3_Multiply_three_numbers",
         "title": "Multiply three numbers",
         "url": "/lessons/g3-multiply-three-numbers/",
-        "week": "W09",
+        "week": "W10",
         "problem": "Exit ticket 1",
         "helper": "eq"
        },
@@ -578,7 +578,7 @@
      "paper_numbers": "Part 1: 1 to 6; Part 2 (these items): 7 to 14"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g3-multiplication-and-division-a/standard-post.pdf",
      "key": "g3-multiplication-and-division-a/standard-post-key.pdf",
      "pages": 2,
@@ -615,7 +615,7 @@
         "id": "G3_Multiples_of_3",
         "title": "Multiples of 3",
         "url": "/lessons/g3-multiples-of-3/",
-        "week": "W06",
+        "week": "W08",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -655,7 +655,7 @@
         "id": "G3_6_times_table_and_division_facts",
         "title": "6 times-table and division facts",
         "url": "/lessons/g3-6-times-table-and-division-facts/",
-        "week": "W07",
+        "week": "W09",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -694,7 +694,7 @@
         "id": "G3_Multiply_and_divide_by_9",
         "title": "Multiply and divide by 9",
         "url": "/lessons/g3-multiply-and-divide-by-9/",
-        "week": "W07",
+        "week": "W09",
         "problem": "You Do 2",
         "helper": ""
        },
@@ -737,7 +737,7 @@
         "id": "G3_9_times_table_and_division_facts",
         "title": "9 times-table and division facts",
         "url": "/lessons/g3-9-times-table-and-division-facts/",
-        "week": "W08",
+        "week": "W09",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -777,7 +777,7 @@
         "id": "G3_The_3_6_and_9_times_tables",
         "title": "The 3, 6 and 9 times-tables",
         "url": "/lessons/g3-the-3-6-and-9-times-tables/",
-        "week": "W08",
+        "week": "W09",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -817,7 +817,7 @@
         "id": "G3_Multiply_and_divide_by_7",
         "title": "Multiply and divide by 7",
         "url": "/lessons/g3-multiply-and-divide-by-7/",
-        "week": "W08",
+        "week": "W10",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -856,7 +856,7 @@
         "id": "G3_7_times_table_and_division_facts",
         "title": "7 times-table and division facts",
         "url": "/lessons/g3-7-times-table-and-division-facts/",
-        "week": "W08",
+        "week": "W10",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -898,7 +898,7 @@
         "id": "G3_Multiply_three_numbers",
         "title": "Multiply three numbers",
         "url": "/lessons/g3-multiply-three-numbers/",
-        "week": "W09",
+        "week": "W10",
         "problem": "Exit ticket 2",
         "helper": "eq"
        },
@@ -912,12 +912,12 @@
   "priority": {
    "name": "Priority pacing",
    "lessons_per_week": 3,
-   "test_week": "W09",
+   "test_week": "W10",
    "lessons": [
     {
      "id": "G3_Multiples_of_3",
      "title": "Multiples of 3",
-     "week": "W06",
+     "week": "W07",
      "codes": [
       "3.OA.C.7",
       "4.OA.B.4"
@@ -927,7 +927,7 @@
     {
      "id": "G3_Multiply_and_divide_by_6",
      "title": "Multiply and divide by 6",
-     "week": "W06",
+     "week": "W08",
      "codes": [
       "3.OA.B.5",
       "3.OA.C.7"
@@ -937,7 +937,7 @@
     {
      "id": "G3_6_times_table_and_division_facts",
      "title": "6 times-table and division facts",
-     "week": "W07",
+     "week": "W08",
      "codes": [
       "3.OA.B.6",
       "3.OA.C.7"
@@ -947,7 +947,7 @@
     {
      "id": "G3_Multiply_and_divide_by_9",
      "title": "Multiply and divide by 9",
-     "week": "W07",
+     "week": "W08",
      "codes": [
       "3.OA.B.5",
       "3.OA.C.7"
@@ -957,7 +957,7 @@
     {
      "id": "G3_9_times_table_and_division_facts",
      "title": "9 times-table and division facts",
-     "week": "W07",
+     "week": "W09",
      "codes": [
       "3.OA.B.6",
       "3.OA.C.7"
@@ -967,7 +967,7 @@
     {
      "id": "G3_The_3_6_and_9_times_tables",
      "title": "The 3, 6 and 9 times-tables",
-     "week": "W08",
+     "week": "W09",
      "codes": [
       "3.OA.C.7",
       "3.OA.D.9"
@@ -977,7 +977,7 @@
     {
      "id": "G3_Multiply_and_divide_by_7",
      "title": "Multiply and divide by 7",
-     "week": "W08",
+     "week": "W09",
      "codes": [
       "3.OA.B.5",
       "3.OA.C.7"
@@ -987,7 +987,7 @@
     {
      "id": "G3_7_times_table_and_division_facts",
      "title": "7 times-table and division facts",
-     "week": "W08",
+     "week": "W10",
      "codes": [
       "3.OA.B.6",
       "3.OA.C.7"
@@ -997,7 +997,7 @@
     {
      "id": "G3_11_times_table_and_division_facts",
      "title": "11 times-table and division facts",
-     "week": "W09",
+     "week": "W10",
      "codes": [
       "3.OA.B.6",
       "3.OA.C.7"
@@ -1007,7 +1007,7 @@
     {
      "id": "G3_12_times_table_and_division_facts",
      "title": "12 times-table and division facts",
-     "week": "W09",
+     "week": "W10",
      "codes": [
       "3.OA.B.6",
       "3.OA.C.7"
@@ -1107,19 +1107,19 @@
       "level": "WARN",
       "where": "G3.OA.1 Priority",
       "rule": "sampled",
-      "msg": "\"6 times-table and division facts\" (G3_6_times_table_and_division_facts, W07) has no item: the 8-minute test samples the lessons"
+      "msg": "\"6 times-table and division facts\" (G3_6_times_table_and_division_facts, W08) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G3.OA.1 Priority",
       "rule": "sampled",
-      "msg": "\"12 times-table and division facts\" (G3_12_times_table_and_division_facts, W09) has no problem that makes an assessment item"
+      "msg": "\"12 times-table and division facts\" (G3_12_times_table_and_division_facts, W10) has no problem that makes an assessment item"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g3-multiplication-and-division-a/priority-pre.pdf",
      "key": "g3-multiplication-and-division-a/priority-pre-key.pdf",
      "pages": 5,
@@ -1157,7 +1157,7 @@
         "id": "G3_Multiples_of_3",
         "title": "Multiples of 3",
         "url": "/lessons/g3-multiples-of-3/",
-        "week": "W06",
+        "week": "W07",
         "problem": "You Do 2",
         "helper": "track"
        },
@@ -1196,7 +1196,7 @@
         "id": "G3_Multiply_and_divide_by_6",
         "title": "Multiply and divide by 6",
         "url": "/lessons/g3-multiply-and-divide-by-6/",
-        "week": "W06",
+        "week": "W08",
         "problem": "You Do 1",
         "helper": "groups"
        },
@@ -1235,7 +1235,7 @@
         "id": "G3_Multiply_and_divide_by_9",
         "title": "Multiply and divide by 9",
         "url": "/lessons/g3-multiply-and-divide-by-9/",
-        "week": "W07",
+        "week": "W08",
         "problem": "You Do 2",
         "helper": ""
        },
@@ -1278,7 +1278,7 @@
         "id": "G3_9_times_table_and_division_facts",
         "title": "9 times-table and division facts",
         "url": "/lessons/g3-9-times-table-and-division-facts/",
-        "week": "W07",
+        "week": "W09",
         "problem": "You Do 3",
         "helper": "mtrack"
        },
@@ -1318,7 +1318,7 @@
         "id": "G3_The_3_6_and_9_times_tables",
         "title": "The 3, 6 and 9 times-tables",
         "url": "/lessons/g3-the-3-6-and-9-times-tables/",
-        "week": "W08",
+        "week": "W09",
         "problem": "You Do 3",
         "helper": "TRIO"
        },
@@ -1358,7 +1358,7 @@
         "id": "G3_Multiply_and_divide_by_7",
         "title": "Multiply and divide by 7",
         "url": "/lessons/g3-multiply-and-divide-by-7/",
-        "week": "W08",
+        "week": "W09",
         "problem": "You Do 3",
         "helper": "mtrack"
        },
@@ -1397,7 +1397,7 @@
         "id": "G3_7_times_table_and_division_facts",
         "title": "7 times-table and division facts",
         "url": "/lessons/g3-7-times-table-and-division-facts/",
-        "week": "W08",
+        "week": "W10",
         "problem": "You Do 2",
         "helper": "num_cards"
        },
@@ -1437,7 +1437,7 @@
         "id": "G3_11_times_table_and_division_facts",
         "title": "11 times-table and division facts",
         "url": "/lessons/g3-11-times-table-and-division-facts/",
-        "week": "W09",
+        "week": "W10",
         "problem": "You Do 3",
         "helper": "mtrack"
        },
@@ -1449,7 +1449,7 @@
      "paper_numbers": "Part 1: 1 to 6; Part 2 (these items): 7 to 14"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g3-multiplication-and-division-a/priority-post.pdf",
      "key": "g3-multiplication-and-division-a/priority-post-key.pdf",
      "pages": 2,
@@ -1486,7 +1486,7 @@
         "id": "G3_Multiples_of_3",
         "title": "Multiples of 3",
         "url": "/lessons/g3-multiples-of-3/",
-        "week": "W06",
+        "week": "W07",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -1525,7 +1525,7 @@
         "id": "G3_Multiply_and_divide_by_6",
         "title": "Multiply and divide by 6",
         "url": "/lessons/g3-multiply-and-divide-by-6/",
-        "week": "W06",
+        "week": "W08",
         "problem": "You Do 2",
         "helper": "loose"
        },
@@ -1564,7 +1564,7 @@
         "id": "G3_Multiply_and_divide_by_9",
         "title": "Multiply and divide by 9",
         "url": "/lessons/g3-multiply-and-divide-by-9/",
-        "week": "W07",
+        "week": "W08",
         "problem": "You Do 2",
         "helper": ""
        },
@@ -1607,7 +1607,7 @@
         "id": "G3_9_times_table_and_division_facts",
         "title": "9 times-table and division facts",
         "url": "/lessons/g3-9-times-table-and-division-facts/",
-        "week": "W07",
+        "week": "W09",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -1647,7 +1647,7 @@
         "id": "G3_The_3_6_and_9_times_tables",
         "title": "The 3, 6 and 9 times-tables",
         "url": "/lessons/g3-the-3-6-and-9-times-tables/",
-        "week": "W08",
+        "week": "W09",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -1687,7 +1687,7 @@
         "id": "G3_Multiply_and_divide_by_7",
         "title": "Multiply and divide by 7",
         "url": "/lessons/g3-multiply-and-divide-by-7/",
-        "week": "W08",
+        "week": "W09",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -1726,7 +1726,7 @@
         "id": "G3_7_times_table_and_division_facts",
         "title": "7 times-table and division facts",
         "url": "/lessons/g3-7-times-table-and-division-facts/",
-        "week": "W08",
+        "week": "W10",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -1766,7 +1766,7 @@
         "id": "G3_11_times_table_and_division_facts",
         "title": "11 times-table and division facts",
         "url": "/lessons/g3-11-times-table-and-division-facts/",
-        "week": "W09",
+        "week": "W10",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -1785,7 +1785,7 @@
     {
      "id": "G3_Multiples_of_3",
      "title": "Multiples of 3",
-     "week": "W06",
+     "week": "W08",
      "codes": [
       "3.OA.C.7",
       "4.OA.B.4"
@@ -1795,7 +1795,7 @@
     {
      "id": "G3_Multiply_and_divide_by_6",
      "title": "Multiply and divide by 6",
-     "week": "W07",
+     "week": "W08",
      "codes": [
       "3.OA.B.5",
       "3.OA.C.7"
@@ -1805,7 +1805,7 @@
     {
      "id": "G3_6_times_table_and_division_facts",
      "title": "6 times-table and division facts",
-     "week": "W08",
+     "week": "W09",
      "codes": [
       "3.OA.B.6",
       "3.OA.C.7"
@@ -1815,7 +1815,7 @@
     {
      "id": "G3_Multiply_and_divide_by_9",
      "title": "Multiply and divide by 9",
-     "week": "W08",
+     "week": "W09",
      "codes": [
       "3.OA.B.5",
       "3.OA.C.7"
@@ -1825,7 +1825,7 @@
     {
      "id": "G3_9_times_table_and_division_facts",
      "title": "9 times-table and division facts",
-     "week": "W09",
+     "week": "W10",
      "codes": [
       "3.OA.B.6",
       "3.OA.C.7"
@@ -1835,7 +1835,7 @@
     {
      "id": "G3_Multiply_and_divide_by_7",
      "title": "Multiply and divide by 7",
-     "week": "W09",
+     "week": "W10",
      "codes": [
       "3.OA.B.5",
       "3.OA.C.7"
@@ -1855,7 +1855,7 @@
     {
      "id": "G3_11_times_table_and_division_facts",
      "title": "11 times-table and division facts",
-     "week": "W10",
+     "week": "W11",
      "codes": [
       "3.OA.B.6",
       "3.OA.C.7"
@@ -1971,7 +1971,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g3-multiplication-and-division-a/essential-pre.pdf",
      "key": "g3-multiplication-and-division-a/essential-pre-key.pdf",
      "pages": 5,
@@ -2009,7 +2009,7 @@
         "id": "G3_Multiples_of_3",
         "title": "Multiples of 3",
         "url": "/lessons/g3-multiples-of-3/",
-        "week": "W06",
+        "week": "W08",
         "problem": "You Do 2",
         "helper": "track"
        },
@@ -2048,7 +2048,7 @@
         "id": "G3_Multiply_and_divide_by_6",
         "title": "Multiply and divide by 6",
         "url": "/lessons/g3-multiply-and-divide-by-6/",
-        "week": "W07",
+        "week": "W08",
         "problem": "You Do 1",
         "helper": "groups"
        },
@@ -2088,7 +2088,7 @@
         "id": "G3_6_times_table_and_division_facts",
         "title": "6 times-table and division facts",
         "url": "/lessons/g3-6-times-table-and-division-facts/",
-        "week": "W08",
+        "week": "W09",
         "problem": "You Do 1",
         "helper": "track"
        },
@@ -2127,7 +2127,7 @@
         "id": "G3_Multiply_and_divide_by_9",
         "title": "Multiply and divide by 9",
         "url": "/lessons/g3-multiply-and-divide-by-9/",
-        "week": "W08",
+        "week": "W09",
         "problem": "You Do 2",
         "helper": ""
        },
@@ -2170,7 +2170,7 @@
         "id": "G3_9_times_table_and_division_facts",
         "title": "9 times-table and division facts",
         "url": "/lessons/g3-9-times-table-and-division-facts/",
-        "week": "W09",
+        "week": "W10",
         "problem": "You Do 3",
         "helper": "mtrack"
        },
@@ -2210,7 +2210,7 @@
         "id": "G3_Multiply_and_divide_by_7",
         "title": "Multiply and divide by 7",
         "url": "/lessons/g3-multiply-and-divide-by-7/",
-        "week": "W09",
+        "week": "W10",
         "problem": "You Do 3",
         "helper": "mtrack"
        },
@@ -2289,7 +2289,7 @@
         "id": "G3_11_times_table_and_division_facts",
         "title": "11 times-table and division facts",
         "url": "/lessons/g3-11-times-table-and-division-facts/",
-        "week": "W10",
+        "week": "W11",
         "problem": "You Do 3",
         "helper": "mtrack"
        },
@@ -2301,7 +2301,7 @@
      "paper_numbers": "Part 1: 1 to 6; Part 2 (these items): 7 to 14"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g3-multiplication-and-division-a/essential-post.pdf",
      "key": "g3-multiplication-and-division-a/essential-post-key.pdf",
      "pages": 2,
@@ -2338,7 +2338,7 @@
         "id": "G3_Multiples_of_3",
         "title": "Multiples of 3",
         "url": "/lessons/g3-multiples-of-3/",
-        "week": "W06",
+        "week": "W08",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -2377,7 +2377,7 @@
         "id": "G3_Multiply_and_divide_by_6",
         "title": "Multiply and divide by 6",
         "url": "/lessons/g3-multiply-and-divide-by-6/",
-        "week": "W07",
+        "week": "W08",
         "problem": "You Do 2",
         "helper": "loose"
        },
@@ -2417,7 +2417,7 @@
         "id": "G3_6_times_table_and_division_facts",
         "title": "6 times-table and division facts",
         "url": "/lessons/g3-6-times-table-and-division-facts/",
-        "week": "W08",
+        "week": "W09",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -2456,7 +2456,7 @@
         "id": "G3_Multiply_and_divide_by_9",
         "title": "Multiply and divide by 9",
         "url": "/lessons/g3-multiply-and-divide-by-9/",
-        "week": "W08",
+        "week": "W09",
         "problem": "You Do 2",
         "helper": ""
        },
@@ -2499,7 +2499,7 @@
         "id": "G3_9_times_table_and_division_facts",
         "title": "9 times-table and division facts",
         "url": "/lessons/g3-9-times-table-and-division-facts/",
-        "week": "W09",
+        "week": "W10",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -2539,7 +2539,7 @@
         "id": "G3_Multiply_and_divide_by_7",
         "title": "Multiply and divide by 7",
         "url": "/lessons/g3-multiply-and-divide-by-7/",
-        "week": "W09",
+        "week": "W10",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -2618,7 +2618,7 @@
         "id": "G3_11_times_table_and_division_facts",
         "title": "11 times-table and division facts",
         "url": "/lessons/g3-11-times-table-and-division-facts/",
-        "week": "W10",
+        "week": "W11",
         "problem": "Exit ticket 1",
         "helper": ""
        },

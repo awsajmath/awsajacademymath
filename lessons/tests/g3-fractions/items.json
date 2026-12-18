@@ -32,7 +32,7 @@
     {
      "id": "G3_Understand_the_whole",
      "title": "Understand the whole",
-     "week": "W16",
+     "week": "W17",
      "codes": [
       "3.NF.A.1"
      ],
@@ -161,7 +161,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g3-fractions/standard-pre.pdf",
      "key": "g3-fractions/standard-pre-key.pdf",
      "pages": 4,
@@ -198,7 +198,7 @@
         "id": "G3_Understand_the_whole",
         "title": "Understand the whole",
         "url": "/lessons/g3-understand-the-whole/",
-        "week": "W16",
+        "week": "W17",
         "problem": "You Do 1",
         "helper": "BAR"
        },
@@ -236,7 +236,7 @@
         "id": "G3_Understand_the_whole",
         "title": "Understand the whole",
         "url": "/lessons/g3-understand-the-whole/",
-        "week": "W16",
+        "week": "W17",
         "problem": "You Do 4",
         "helper": "BAR"
        },
@@ -442,7 +442,7 @@
      "paper_numbers": "Part 1: 1 to 3; Part 2 (these items): 4 to 10"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g3-fractions/standard-post.pdf",
      "key": "g3-fractions/standard-post-key.pdf",
      "pages": 2,
@@ -479,7 +479,7 @@
         "id": "G3_Understand_the_whole",
         "title": "Understand the whole",
         "url": "/lessons/g3-understand-the-whole/",
-        "week": "W16",
+        "week": "W17",
         "problem": "You Do 6",
         "helper": "pw"
        },
@@ -517,7 +517,7 @@
         "id": "G3_Understand_the_whole",
         "title": "Understand the whole",
         "url": "/lessons/g3-understand-the-whole/",
-        "week": "W16",
+        "week": "W17",
         "problem": "You Do 5",
         "helper": "Constant"
        },
@@ -826,7 +826,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g3-fractions/priority-pre.pdf",
      "key": "g3-fractions/priority-pre-key.pdf",
      "pages": 3,
@@ -1031,7 +1031,7 @@
      "paper_numbers": "Part 1: 1 to 3; Part 2 (these items): 4 to 8"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g3-fractions/priority-post.pdf",
      "key": "g3-fractions/priority-post-key.pdf",
      "pages": 2,
@@ -1238,7 +1238,7 @@
   "essential": {
    "name": "Essential pacing",
    "lessons_per_week": 2,
-   "test_week": "W18",
+   "test_week": "W19",
    "lessons": [
     {
      "id": "G3_Understand_improper_fractions",
@@ -1249,11 +1249,31 @@
       "3.NF.A.3.C"
      ],
      "tested": true
+    },
+    {
+     "id": "G3_Equivalent_fractions_on_a_number_line",
+     "title": "Equivalent fractions on a number line",
+     "week": "W18",
+     "codes": [
+      "3.NF.A.2",
+      "3.NF.A.3.A"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G3_Equivalent_fraction_families",
+     "title": "Equivalent fraction families",
+     "week": "W19",
+     "codes": [
+      "3.NF.A.3.B",
+      "4.NF.A.1"
+     ],
+     "tested": true
     }
    ],
    "gate": {
     "fail": 0,
-    "warn": 6,
+    "warn": 10,
     "findings": [
      {
       "level": "WARN",
@@ -1271,35 +1291,59 @@
       "level": "WARN",
       "where": "G3.NF.1 Essential pre 3",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G3_Understand_improper_fractions as the lesson has it"
+      "msg": "no number to change: You Do 1 of G3_Equivalent_fractions_on_a_number_line as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.NF.1 Essential pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G3_Equivalent_fraction_families as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.NF.1 Essential pre 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G3_Equivalent_fraction_families as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G3.NF.1 Essential post 1",
       "rule": "numbers",
-      "msg": "no number to change: You Do 4 of G3_Understand_improper_fractions as the lesson has it"
+      "msg": "no number to change: You Do 2 of G3_Understand_improper_fractions as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G3.NF.1 Essential post 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 5 of G3_Understand_improper_fractions as the lesson has it"
+      "msg": "no number to change: You Do 4 of G3_Understand_improper_fractions as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G3.NF.1 Essential post 3",
       "rule": "numbers",
-      "msg": "no number to change: You Do 6 of G3_Understand_improper_fractions as the lesson has it"
+      "msg": "no number to change: You Do 8 of G3_Equivalent_fractions_on_a_number_line as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.NF.1 Essential post 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G3_Equivalent_fraction_families as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.NF.1 Essential post 5",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G3_Equivalent_fraction_families as the lesson has it"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g3-fractions/essential-pre.pdf",
      "key": "g3-fractions/essential-pre-key.pdf",
-     "pages": 2,
-     "minutes": 3,
+     "pages": 3,
+     "minutes": 5,
      "items": [
       {
        "id": "G3_NF_1-essential-pre-1",
@@ -1383,6 +1427,133 @@
        "id": "G3_NF_1-essential-pre-3",
        "n": 3,
        "ccss": [
+        "3.NF.A.2",
+        "3.NF.A.3.A"
+       ],
+       "review": false,
+       "ccss_label": "3.NF.A.2 · 3.NF.A.3.A",
+       "prompt": "Complete the equivalent fractions.",
+       "form_prompt": "Complete the equivalent fractions. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "1/3 = 2/6 and 2/3 = 4/6",
+       "answer_full": "1/3 = 2/6 and 2/3 = 4/6",
+       "points": 1,
+       "help": "Say: \"Complete the equivalent fractions.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the equivalent fractions.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-essential-pre-3.png",
+       "source_lesson": {
+        "id": "G3_Equivalent_fractions_on_a_number_line",
+        "title": "Equivalent fractions on a number line",
+        "url": "/lessons/g3-equivalent-fractions-on-a-number-line/",
+        "week": "W18",
+        "problem": "You Do 1",
+        "helper": "nc"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_NF_1-essential-pre-4",
+       "n": 4,
+       "ccss": [
+        "3.NF.A.3.B"
+       ],
+       "review": false,
+       "ccss_label": "3.NF.A.3.B",
+       "prompt": "Split each third into 3 equal parts. Complete.",
+       "form_prompt": "Split each third into 3 equal parts. Complete.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "2/3 = 6/9",
+       "accept": [
+        "2/3 = 6/9"
+       ],
+       "paper_answer": "2/3 = 6/9",
+       "answer_full": "2/3 = 6/9",
+       "points": 1,
+       "help": "Say: \"Split each third into 3 equal parts. Complete.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Split each third into 3 equal parts. Complete.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-essential-pre-4.png",
+       "source_lesson": {
+        "id": "G3_Equivalent_fraction_families",
+        "title": "Equivalent fraction families",
+        "url": "/lessons/g3-equivalent-fraction-families/",
+        "week": "W19",
+        "problem": "Exit ticket 1",
+        "helper": "row"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_NF_1-essential-pre-5",
+       "n": 5,
+       "ccss": [
+        "3.NF.A.3.B"
+       ],
+       "review": false,
+       "ccss_label": "3.NF.A.3.B",
+       "prompt": "Write one fraction equal to 4/6.",
+       "form_prompt": "Write one fraction equal to 4/6. Type the 2 answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "2/3; 6/9",
+       "accept": [
+        "2/3; 6/9",
+        "2/3, 6/9"
+       ],
+       "paper_answer": "2/3 or 8/12",
+       "answer_full": "2/3 or 8/12 (any equal fraction, e.g. 6/9, 12/18)",
+       "points": 1,
+       "help": "Say: \"Write one fraction equal to 4/6.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write one fraction equal to 4/6.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-essential-pre-5.png",
+       "source_lesson": {
+        "id": "G3_Equivalent_fraction_families",
+        "title": "Equivalent fraction families",
+        "url": "/lessons/g3-equivalent-fraction-families/",
+        "week": "W19",
+        "problem": "Exit ticket 2",
+        "helper": "E"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ],
+     "part1_items": 3,
+     "paper_numbers": "Part 1: 1 to 3; Part 2 (these items): 4 to 8"
+    },
+    "post": {
+     "name": "Version B",
+     "paper": "g3-fractions/essential-post.pdf",
+     "key": "g3-fractions/essential-post-key.pdf",
+     "pages": 2,
+     "minutes": 5,
+     "items": [
+      {
+       "id": "G3_NF_1-essential-post-1",
+       "n": 1,
+       "ccss": [
         "3.NF.A.1",
         "3.NF.A.3.C"
        ],
@@ -1406,7 +1577,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-essential-pre-3.png",
+       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-essential-post-1.png",
        "source_lesson": {
         "id": "G3_Understand_improper_fractions",
         "title": "Understand improper fractions",
@@ -1417,21 +1588,10 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
-      }
-     ],
-     "part1_items": 3,
-     "paper_numbers": "Part 1: 1 to 3; Part 2 (these items): 4 to 6"
-    },
-    "post": {
-     "name": "Post-assessment",
-     "paper": "g3-fractions/essential-post.pdf",
-     "key": "g3-fractions/essential-post-key.pdf",
-     "pages": 1,
-     "minutes": 3,
-     "items": [
+      },
       {
-       "id": "G3_NF_1-essential-post-1",
-       "n": 1,
+       "id": "G3_NF_1-essential-post-2",
+       "n": 2,
        "ccss": [
         "3.NF.A.1",
         "3.NF.A.3.C"
@@ -1456,7 +1616,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-essential-post-1.png",
+       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-essential-post-2.png",
        "source_lesson": {
         "id": "G3_Understand_improper_fractions",
         "title": "Understand improper fractions",
@@ -1469,16 +1629,55 @@
        "numbers_changed": {}
       },
       {
-       "id": "G3_NF_1-essential-post-2",
-       "n": 2,
+       "id": "G3_NF_1-essential-post-3",
+       "n": 3,
        "ccss": [
-        "3.NF.A.1",
-        "3.NF.A.3.C"
+        "3.NF.A.2",
+        "3.NF.A.3.A"
        ],
        "review": false,
-       "ccss_label": "3.NF.A.1 · 3.NF.A.3.C",
-       "prompt": "Complete the number line.",
-       "form_prompt": "Complete the number line. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "ccss_label": "3.NF.A.2 · 3.NF.A.3.A",
+       "prompt": "Split each quarter into 2 equal parts. Complete.",
+       "form_prompt": "Split each quarter into 2 equal parts. Complete.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "Each quarter splits into 2 eighths",
+       "accept": [
+        "Each quarter splits into 2 eighths",
+        "each quarter splits into 2 eighths"
+       ],
+       "paper_answer": "Each quarter splits into 2 eighths",
+       "answer_full": "Each quarter splits into 2 eighths. 4 3/4 = 4 6/8",
+       "points": 1,
+       "help": "Say: \"Split each quarter into 2 equal parts. Complete.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Split each quarter into 2 equal parts. Complete.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-essential-post-3.png",
+       "source_lesson": {
+        "id": "G3_Equivalent_fractions_on_a_number_line",
+        "title": "Equivalent fractions on a number line",
+        "url": "/lessons/g3-equivalent-fractions-on-a-number-line/",
+        "week": "W18",
+        "problem": "You Do 8",
+        "helper": "P"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_NF_1-essential-post-4",
+       "n": 4,
+       "ccss": [
+        "3.NF.A.3.B"
+       ],
+       "review": false,
+       "ccss_label": "3.NF.A.3.B",
+       "prompt": "Shade the bottom bar to show the same amount.",
+       "form_prompt": "Shade the bottom bar to show the same amount. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -1486,62 +1685,61 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "3/3, 4/3, 6/3, 9/3",
-       "answer_full": "3/3, 4/3, 6/3, 9/3",
+       "paper_answer": "3/6",
+       "answer_full": "3/6",
        "points": 1,
-       "help": "Say: \"Complete the number line.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Complete the number line.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Shade the bottom bar to show the same amount.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Shade the bottom bar to show the same amount.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-essential-post-2.png",
+       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-essential-post-4.png",
        "source_lesson": {
-        "id": "G3_Understand_improper_fractions",
-        "title": "Understand improper fractions",
-        "url": "/lessons/g3-understand-improper-fractions/",
-        "week": "W18",
-        "problem": "You Do 5",
-        "helper": "nl"
+        "id": "G3_Equivalent_fraction_families",
+        "title": "Equivalent fraction families",
+        "url": "/lessons/g3-equivalent-fraction-families/",
+        "week": "W19",
+        "problem": "You Do 1",
+        "helper": "pic"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
       },
       {
-       "id": "G3_NF_1-essential-post-3",
-       "n": 3,
+       "id": "G3_NF_1-essential-post-5",
+       "n": 5,
        "ccss": [
-        "3.NF.A.1",
-        "3.NF.A.3.C"
+        "3.NF.A.3.B"
        ],
        "review": false,
-       "ccss_label": "3.NF.A.1 · 3.NF.A.3.C",
-       "prompt": "Find how many wholes.",
-       "form_prompt": "Find how many wholes.",
-       "form": "as on paper",
-       "kind": "text",
+       "ccss_label": "3.NF.A.3.B",
+       "prompt": "Shade the bottom bar to show the same amount.",
+       "form_prompt": "Shade the bottom bar to show the same amount. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "5, 3, 2",
+       "answer": "1",
        "accept": [
-        "5, 3, 2"
+        "1"
        ],
-       "paper_answer": "5, 3, 2",
-       "answer_full": "5, 3, 2",
+       "paper_answer": "4/8",
+       "answer_full": "4/8",
        "points": 1,
-       "help": "Say: \"Find how many wholes.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find how many wholes.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Shade the bottom bar to show the same amount.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Shade the bottom bar to show the same amount.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-essential-post-3.png",
+       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-essential-post-5.png",
        "source_lesson": {
-        "id": "G3_Understand_improper_fractions",
-        "title": "Understand improper fractions",
-        "url": "/lessons/g3-understand-improper-fractions/",
-        "week": "W18",
-        "problem": "You Do 6",
-        "helper": "col"
+        "id": "G3_Equivalent_fraction_families",
+        "title": "Equivalent fraction families",
+        "url": "/lessons/g3-equivalent-fraction-families/",
+        "week": "W19",
+        "problem": "You Do 2",
+        "helper": "pic"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}

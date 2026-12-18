@@ -282,7 +282,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g2-length-and-perimeter/standard-pre.pdf",
      "key": "g2-length-and-perimeter/standard-pre-key.pdf",
      "pages": 8,
@@ -614,7 +614,7 @@
      "paper_numbers": "Part 1: 1 to 12; Part 2 (these items): 13 to 20"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g2-length-and-perimeter/standard-post.pdf",
      "key": "g2-length-and-perimeter/standard-post-key.pdf",
      "pages": 3,
@@ -974,7 +974,7 @@
     {
      "id": "G2_Measure_in_millimetres",
      "title": "Measure in millimeters",
-     "week": "W12",
+     "week": "W11",
      "codes": [
       "2.MD.A.1"
      ],
@@ -983,7 +983,7 @@
     {
      "id": "G2_Measure_in_centimetres_and_millimetres",
      "title": "Measure in centimeters and millimeters",
-     "week": "W12",
+     "week": "W11",
      "codes": [
       "2.MD.A.1",
       "2.MD.A.2",
@@ -1003,7 +1003,7 @@
     {
      "id": "G2_Add_lengths",
      "title": "Add lengths",
-     "week": "W13",
+     "week": "W12",
      "codes": [
       "2.MD.B.5"
      ],
@@ -1021,7 +1021,7 @@
     {
      "id": "G2_Measure_estimate_inches_feet",
      "title": "Measure and estimate in inches and feet",
-     "week": "W14",
+     "week": "W13",
      "codes": [
       "2.MD.A.3"
      ],
@@ -1040,7 +1040,7 @@
     {
      "id": "G2_Measure_set_of_objects_nearest_unit",
      "title": "Measure lengths of a set of objects to the nearest whole unit",
-     "week": "W15",
+     "week": "W14",
      "codes": [
       "2.MD.D.9"
      ],
@@ -1049,7 +1049,7 @@
     {
      "id": "G2_Record_measurement_data_in_a_table",
      "title": "Record the measurement data in a table",
-     "week": "W15",
+     "week": "W14",
      "codes": [
       "2.MD.D.9"
      ],
@@ -1058,7 +1058,7 @@
     {
      "id": "G2_Show_measurement_data_on_a_line_plot",
      "title": "Show measurement data on a line plot",
-     "week": "W15",
+     "week": "W14",
      "codes": [
       "2.MD.D.9"
      ],
@@ -1067,7 +1067,7 @@
     {
      "id": "G2_Solve_longer_by_problems_bar_models",
      "title": "Solve 'longer by' problems using bar models",
-     "week": "W16",
+     "week": "W15",
      "codes": [
       "2.MD.B.5"
      ],
@@ -1076,7 +1076,7 @@
     {
      "id": "G2_Solve_shorter_by_problems_bar_models",
      "title": "Solve 'shorter by' problems using bar models",
-     "week": "W16",
+     "week": "W15",
      "codes": [
       "2.MD.B.5"
      ],
@@ -1157,37 +1157,37 @@
       "level": "WARN",
       "where": "G2.MD.1 Priority",
       "rule": "sampled",
-      "msg": "\"Measure in millimeters\" (G2_Measure_in_millimetres, W12) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Measure in millimeters\" (G2_Measure_in_millimetres, W11) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G2.MD.1 Priority",
       "rule": "sampled",
-      "msg": "\"Measure in centimeters and millimeters\" (G2_Measure_in_centimetres_and_millimetres, W12) has no problem that makes an assessment item"
+      "msg": "\"Measure in centimeters and millimeters\" (G2_Measure_in_centimetres_and_millimetres, W11) has no problem that makes an assessment item"
      },
      {
       "level": "WARN",
       "where": "G2.MD.1 Priority",
       "rule": "sampled",
-      "msg": "\"Measure and estimate in inches and feet\" (G2_Measure_estimate_inches_feet, W14) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Measure and estimate in inches and feet\" (G2_Measure_estimate_inches_feet, W13) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G2.MD.1 Priority",
       "rule": "sampled",
-      "msg": "\"Record the measurement data in a table\" (G2_Record_measurement_data_in_a_table, W15) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Record the measurement data in a table\" (G2_Record_measurement_data_in_a_table, W14) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G2.MD.1 Priority",
       "rule": "sampled",
-      "msg": "\"Solve 'shorter by' problems using bar models\" (G2_Solve_shorter_by_problems_bar_models, W16) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Solve 'shorter by' problems using bar models\" (G2_Solve_shorter_by_problems_bar_models, W15) has no item: the 8-minute test samples the lessons"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g2-length-and-perimeter/priority-pre.pdf",
      "key": "g2-length-and-perimeter/priority-pre-key.pdf",
      "pages": 8,
@@ -1302,7 +1302,7 @@
         "id": "G2_Add_lengths",
         "title": "Add lengths",
         "url": "/lessons/g2-add-lengths/",
-        "week": "W13",
+        "week": "W12",
         "problem": "You Do 2",
         "helper": "colc"
        },
@@ -1427,7 +1427,7 @@
         "id": "G2_Measure_set_of_objects_nearest_unit",
         "title": "Measure lengths of a set of objects to the nearest whole unit",
         "url": "/lessons/g2-measure-lengths-of-a-set-of-objects-to-the-nearest-whole-unit/",
-        "week": "W15",
+        "week": "W14",
         "problem": "Exit ticket 1",
         "helper": "measure"
        },
@@ -1465,7 +1465,7 @@
         "id": "G2_Show_measurement_data_on_a_line_plot",
         "title": "Show measurement data on a line plot",
         "url": "/lessons/g2-show-measurement-data-on-a-line-plot/",
-        "week": "W15",
+        "week": "W14",
         "problem": "You Do 1",
         "helper": "line_plot"
        },
@@ -1503,7 +1503,7 @@
         "id": "G2_Solve_longer_by_problems_bar_models",
         "title": "Solve 'longer by' problems using bar models",
         "url": "/lessons/g2-solve-longer-by-problems-using-bar-models/",
-        "week": "W16",
+        "week": "W15",
         "problem": "Exit ticket 2",
         "helper": "cmp"
        },
@@ -1519,7 +1519,7 @@
      "paper_numbers": "Part 1: 1 to 12; Part 2 (these items): 13 to 20"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g2-length-and-perimeter/priority-post.pdf",
      "key": "g2-length-and-perimeter/priority-post-key.pdf",
      "pages": 3,
@@ -1634,7 +1634,7 @@
         "id": "G2_Add_lengths",
         "title": "Add lengths",
         "url": "/lessons/g2-add-lengths/",
-        "week": "W13",
+        "week": "W12",
         "problem": "You Do 2",
         "helper": "colc"
        },
@@ -1759,7 +1759,7 @@
         "id": "G2_Measure_set_of_objects_nearest_unit",
         "title": "Measure lengths of a set of objects to the nearest whole unit",
         "url": "/lessons/g2-measure-lengths-of-a-set-of-objects-to-the-nearest-whole-unit/",
-        "week": "W15",
+        "week": "W14",
         "problem": "Exit ticket 2",
         "helper": "measure"
        },
@@ -1798,7 +1798,7 @@
         "id": "G2_Show_measurement_data_on_a_line_plot",
         "title": "Show measurement data on a line plot",
         "url": "/lessons/g2-show-measurement-data-on-a-line-plot/",
-        "week": "W15",
+        "week": "W14",
         "problem": "You Do 2",
         "helper": "line_plot"
        },
@@ -1836,7 +1836,7 @@
         "id": "G2_Solve_longer_by_problems_bar_models",
         "title": "Solve 'longer by' problems using bar models",
         "url": "/lessons/g2-solve-longer-by-problems-using-bar-models/",
-        "week": "W16",
+        "week": "W15",
         "problem": "Exit ticket 2",
         "helper": "cmp"
        },
@@ -1856,6 +1856,17 @@
    "test_week": "W16",
    "lessons": [
     {
+     "id": "G2_Measure_in_metres_and_centimetres",
+     "title": "Measure in meters and centimeters",
+     "week": "W09",
+     "codes": [
+      "2.MD.A.1",
+      "2.MD.A.2",
+      "4.MD.A.1"
+     ],
+     "tested": false
+    },
+    {
      "id": "G2_Add_and_subtract_on_a_number_line",
      "title": "Add and subtract within 100 on a number line (jumps of tens and ones)",
      "week": "W10",
@@ -1864,17 +1875,6 @@
       "2.NBT.B.5"
      ],
      "tested": true
-    },
-    {
-     "id": "G2_Measure_in_metres_and_centimetres",
-     "title": "Measure in meters and centimeters",
-     "week": "W10",
-     "codes": [
-      "2.MD.A.1",
-      "2.MD.A.2",
-      "4.MD.A.1"
-     ],
-     "tested": false
     },
     {
      "id": "G2_Measure_in_millimetres",
@@ -1888,7 +1888,7 @@
     {
      "id": "G2_Measure_in_centimetres_and_millimetres",
      "title": "Measure in centimeters and millimeters",
-     "week": "W12",
+     "week": "W11",
      "codes": [
       "2.MD.A.1",
       "2.MD.A.2",
@@ -1915,15 +1915,6 @@
      "tested": true
     },
     {
-     "id": "G2_Subtract_lengths",
-     "title": "Subtract lengths",
-     "week": "W13",
-     "codes": [
-      "2.MD.B.5"
-     ],
-     "tested": true
-    },
-    {
      "id": "G2_Measure_estimate_inches_feet",
      "title": "Measure and estimate in inches and feet",
      "week": "W13",
@@ -1933,9 +1924,18 @@
      "tested": false
     },
     {
+     "id": "G2_Subtract_lengths",
+     "title": "Subtract lengths",
+     "week": "W13",
+     "codes": [
+      "2.MD.B.5"
+     ],
+     "tested": true
+    },
+    {
      "id": "G2_Compare_units_inches_feet_yards_cm",
      "title": "Compare units: inches, feet, yards and centimeters",
-     "week": "W14",
+     "week": "W13",
      "codes": [
       "2.MD.A.2",
       "2.MD.A.3"
@@ -1945,7 +1945,7 @@
     {
      "id": "G2_Measure_set_of_objects_nearest_unit",
      "title": "Measure lengths of a set of objects to the nearest whole unit",
-     "week": "W15",
+     "week": "W14",
      "codes": [
       "2.MD.D.9"
      ],
@@ -1954,7 +1954,7 @@
     {
      "id": "G2_Record_measurement_data_in_a_table",
      "title": "Record the measurement data in a table",
-     "week": "W15",
+     "week": "W14",
      "codes": [
       "2.MD.D.9"
      ],
@@ -1972,7 +1972,7 @@
     {
      "id": "G2_Solve_longer_by_problems_bar_models",
      "title": "Solve 'longer by' problems using bar models",
-     "week": "W16",
+     "week": "W15",
      "codes": [
       "2.MD.B.5"
      ],
@@ -2056,7 +2056,7 @@
       "level": "WARN",
       "where": "G2.MD.1 Essential",
       "rule": "sampled",
-      "msg": "\"Measure in meters and centimeters\" (G2_Measure_in_metres_and_centimetres, W10) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Measure in meters and centimeters\" (G2_Measure_in_metres_and_centimetres, W09) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
@@ -2068,7 +2068,7 @@
       "level": "WARN",
       "where": "G2.MD.1 Essential",
       "rule": "sampled",
-      "msg": "\"Measure in centimeters and millimeters\" (G2_Measure_in_centimetres_and_millimetres, W12) has no problem that makes an assessment item"
+      "msg": "\"Measure in centimeters and millimeters\" (G2_Measure_in_centimetres_and_millimetres, W11) has no problem that makes an assessment item"
      },
      {
       "level": "WARN",
@@ -2080,7 +2080,7 @@
       "level": "WARN",
       "where": "G2.MD.1 Essential",
       "rule": "sampled",
-      "msg": "\"Record the measurement data in a table\" (G2_Record_measurement_data_in_a_table, W15) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Record the measurement data in a table\" (G2_Record_measurement_data_in_a_table, W14) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
@@ -2092,7 +2092,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g2-length-and-perimeter/essential-pre.pdf",
      "key": "g2-length-and-perimeter/essential-pre-key.pdf",
      "pages": 8,
@@ -2294,7 +2294,7 @@
         "id": "G2_Compare_units_inches_feet_yards_cm",
         "title": "Compare units: inches, feet, yards and centimeters",
         "url": "/lessons/g2-compare-units-inches-feet-yards-and-centimetres/",
-        "week": "W14",
+        "week": "W13",
         "problem": "You Do 1",
         "helper": "measure_two"
        },
@@ -2332,7 +2332,7 @@
         "id": "G2_Measure_set_of_objects_nearest_unit",
         "title": "Measure lengths of a set of objects to the nearest whole unit",
         "url": "/lessons/g2-measure-lengths-of-a-set-of-objects-to-the-nearest-whole-unit/",
-        "week": "W15",
+        "week": "W14",
         "problem": "Exit ticket 1",
         "helper": "measure"
        },
@@ -2408,7 +2408,7 @@
         "id": "G2_Solve_longer_by_problems_bar_models",
         "title": "Solve 'longer by' problems using bar models",
         "url": "/lessons/g2-solve-longer-by-problems-using-bar-models/",
-        "week": "W16",
+        "week": "W15",
         "problem": "Exit ticket 2",
         "helper": "cmp"
        },
@@ -2424,7 +2424,7 @@
      "paper_numbers": "Part 1: 1 to 12; Part 2 (these items): 13 to 20"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g2-length-and-perimeter/essential-post.pdf",
      "key": "g2-length-and-perimeter/essential-post-key.pdf",
      "pages": 3,
@@ -2626,7 +2626,7 @@
         "id": "G2_Compare_units_inches_feet_yards_cm",
         "title": "Compare units: inches, feet, yards and centimeters",
         "url": "/lessons/g2-compare-units-inches-feet-yards-and-centimetres/",
-        "week": "W14",
+        "week": "W13",
         "problem": "You Do 4",
         "helper": "measure_two"
        },
@@ -2664,7 +2664,7 @@
         "id": "G2_Measure_set_of_objects_nearest_unit",
         "title": "Measure lengths of a set of objects to the nearest whole unit",
         "url": "/lessons/g2-measure-lengths-of-a-set-of-objects-to-the-nearest-whole-unit/",
-        "week": "W15",
+        "week": "W14",
         "problem": "Exit ticket 2",
         "helper": "measure"
        },
@@ -2741,7 +2741,7 @@
         "id": "G2_Solve_longer_by_problems_bar_models",
         "title": "Solve 'longer by' problems using bar models",
         "url": "/lessons/g2-solve-longer-by-problems-using-bar-models/",
-        "week": "W16",
+        "week": "W15",
         "problem": "Exit ticket 2",
         "helper": "cmp"
        },
