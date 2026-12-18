@@ -46,19 +46,22 @@ def check(path):
         if o.get('slug') != r['slug'] or o.get('q') != r['q']: print(f'  row {i}: slug/q mismatch {o.get("slug")} {o.get("q")}'); err += 1; continue
         have = {c['k'] for c in r['current']}; add = o.get('add') or []
         good = []
+        BAD = {json.dumps(c, sort_keys=True) for c in json.load(open(os.path.join(KIT, 'best_topup_bad.json')))} if os.path.isfile(os.path.join(KIT, 'best_topup_bad.json')) else set()
         for c in add:
             k = c.get('k') if isinstance(c, dict) else None
             if k not in TC.CATALOG: print(f'  {tag}: unknown key {k}'); err += 1; continue
             if k in have: print(f'  {tag}: {k} already in the row'); err += 1; continue
             try: TC.validate_best([c])
             except Exception as e: print(f'  {tag}: {k} refused: {e}'); err += 1; continue
+            if json.dumps(c, sort_keys=True) in BAD: print(f'  {tag}: {k} opens as coming soon, dropped'); continue
             miss = [v for v in nums(c) if not in_text(v, r['text'])]
             if miss: print(f'  {tag}: warn {k} numbers not in text: {miss[:5]}'); warn += 1
             have.add(k); good.append(c)
         if len(r['current']) + len(good) < 3 and not o.get('short_because'): print(f'  {tag}: under 3 and no short_because'); warn += 1
         if good:
-            ent.append((r['slug'], {'q': r['q'], 'src': 'best' if r['src'] == 'best' else 'tools', 'old': r['old'],
-                                     'new': r['current'] + good, 'why': o.get('why') or [], 'by': 'helper'}))
+            import best_topup as BT
+            ent.append((r['slug'], {'q': r['q'], 'src': r['src'], 'ctx': BT.ctx_of(r['text']), 'old': r['old'],
+                                     'new': (r['current'] + good)[:3], 'why': o.get('why') or [], 'by': 'helper'}))
     print(f'{os.path.basename(path)}: {len(out)} rows, {sum(len(e[1]["new"]) - len(e[1]["old"]) for e in ent)} tools in {len(ent)} rows, {err} errors, {warn} warnings')
     return ent, err
 
@@ -71,7 +74,7 @@ if __name__ == '__main__':
         e, n = check(f); bad += n
         if e: allent += e
     if merge:
-        d = {}; key = lambda s, x: (s, x['src'], json.dumps(x['old'], sort_keys=True))
+        d = {}; key = lambda s, x: (s, x['src'], json.dumps(x['old'], sort_keys=True), json.dumps(x['ctx']))
         adds = {}
         for slug, x in allent: adds.setdefault(key(slug, x), set()).add(json.dumps(x['new'], sort_keys=True))
         clash = {k for k, v in adds.items() if len(v) > 1}     # same row copied onto problems that got different tools
@@ -79,7 +82,7 @@ if __name__ == '__main__':
         allent = [(s, x) for s, x in allent if key(s, x) not in clash]
         for slug, x in allent:
             L = d.setdefault(slug, [])
-            if not any(y['src'] == x['src'] and y['old'] == x['old'] for y in L): L.append(x)
+            if not any(y['src'] == x['src'] and y['old'] == x['old'] and y['ctx'] == x['ctx'] for y in L): L.append(x)
         json.dump(dict(sorted(d.items())), open(os.path.join(KIT, 'best_topup_helpers.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
         print('merged', sum(len(v) for v in d.values()), 'rows')
     sys.exit(1 if bad else 0)

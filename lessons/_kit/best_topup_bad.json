@@ -1,0 +1,30 @@
+[
+ {
+  "k": "numrods",
+  "lengths": [
+   9,
+   5
+  ],
+  "aligned": false
+ },
+ {
+  "k": "symmetry",
+  "line": "vertical",
+  "complete": true
+ },
+ {
+  "k": "numrods",
+  "lengths": [
+   4,
+   2,
+   1
+  ],
+  "trains": [
+   [
+    4,
+    2,
+    1
+   ]
+  ]
+ }
+]

@@ -290,6 +290,39 @@ GT_ESC = re.compile(r'<div class=\\"gtools\\" data-tools=\\"((?:[^"\\]|\\[^"])*)
 GQ = ('<div class="gq">', '<div class=\\"gq\\">')
 
 
+SAFE = re.compile(r"[A-Za-z0-9 ,.?!-]+")
+
+
+def ctx_of(text):
+    """Plain words that pick out one problem's note (helpers: rows copied onto several problems): its Introduce line
+    and the start of its Teaching point, cut at the first character that the built page might escape."""
+    m = re.search(r'Introduce (.*?)(?: Teaching point (.*?))?(?: How to do it| Teacher words| ELL access|$)', text or '')
+    if not m: return []
+    out = []
+    for part, n in ((m.group(1), 60), (m.group(2), 40)):
+        if part:
+            c = SAFE.match(part.strip())
+            if c and len(c.group(0).strip()) >= 8: out.append(c.group(0).strip()[:n].strip())
+    return out
+
+
+def _pick(cands, win):
+    """The entry for this row: one whose ctx words are all in its note, else one with no ctx."""
+    for f in cands:
+        if f.get('ctx') and all(c in win for c in f['ctx']): return f
+    for f in cands:
+        if not f.get('ctx'): return f
+    return None
+
+
+def _note_start(s, i):
+    return max(s.rfind(GQ[0], 0, i), s.rfind(GQ[1], 0, i), 0)
+
+
+def _note_end(s, i):
+    return min([j for j in (s.find(GQ[0], i), s.find(GQ[1], i)) if j >= 0] or [len(s)])
+
+
 def _sub(text, slug, esc):
     F = fixes().get(slug) or []
     if not F: return text, 0
@@ -297,31 +330,43 @@ def _sub(text, slug, esc):
         dec = lambda s: json.loads('"' + s + '"'); enc = lambda d: json.dumps(d, ensure_ascii=False)[1:-1]; GB, GT = GB_ESC, GT_ESC
     else:
         dec = lambda s: s; enc = lambda d: d; GB, GT = GB_RAW, GT_RAW
-    best = {json.dumps(f['old'], sort_keys=True): f for f in F if f['src'] == 'best'}
-    tools = {json.dumps(f['old'], sort_keys=True): f for f in F if f['src'] == 'tools'}
+    by = collections.defaultdict(list)
+    for f in F: by[(f['src'], json.dumps(f['old'], sort_keys=True))].insert(0, f)   # later files (helpers) first
     n = [0]
 
     def rb(m):
         try: cur = json.loads(H.unescape(dec(m.group(1))))
         except ValueError: return m.group(0)
-        f = best.get(json.dumps(cur, sort_keys=True))
+        s = m.string
+        f = _pick(by.get(('best', json.dumps(cur, sort_keys=True)), []), s[_note_start(s, m.start()):m.start()])
         if not f: return m.group(0)
         n[0] += 1; return enc(_div(f['new']))
     text = GB.sub(rb, text)
-    if not tools: return text, n[0]
 
+    import tools_catalog as TC
     def rt(m):
         s = m.string
-        if s[max(0, m.start() - 40):m.start()].endswith(('</summary>', '</summary>')): return m.group(0)   # Support card
+        if s[max(0, m.start() - 40):m.start()].endswith('</summary>'): return m.group(0)   # the Support card's tools
         try: cur = json.loads(H.unescape(dec(m.group(1))))
         except ValueError: return m.group(0)
-        import tools_catalog as TC
-        f = tools.get(json.dumps([c for c in cur if isinstance(c, dict) and c.get('k') in TC.CATALOG][:3], sort_keys=True))
+        key = json.dumps([c for c in cur if isinstance(c, dict) and c.get('k') in TC.CATALOG][:3], sort_keys=True)
+        end = _note_end(s, m.end())
+        if 'gbest' in s[m.end():end]: return m.group(0)                    # this problem already has a row
+        f = _pick(by.get(('tools', key), []), s[m.end():end])
         if not f: return m.group(0)
-        nxt = min([i for i in (s.find(GQ[0], m.end()), s.find(GQ[1], m.end())) if i >= 0] or [len(s)])
-        if 'gbest' in s[m.end():nxt]: return m.group(0)                    # this problem already has a row
         n[0] += 1; return m.group(0) + enc(_div(f['new']))
-    return GT.sub(rt, text), n[0]
+    if any(k[0] == 'tools' for k in by): text = GT.sub(rt, text)
+
+    # no tools at all: the new row goes in front of the note's Introduce heading
+    for f in [f for f in F if f['src'] == 'none' and f.get('ctx')]:
+        h = '<h4>Introduce</h4><p>'
+        i = text.find(h + f['ctx'][0])
+        while i >= 0:
+            st, en = _note_start(text, i), _note_end(text, i)
+            if 'gbest' not in text[st:en] and 'gtools' not in text[st:i] and all(c in text[i:en] for c in f['ctx']):
+                div = enc(_div(f['new'])); text = text[:i] + div + text[i:]; n[0] += 1; i += len(div)
+            i = text.find(h + f['ctx'][0], i + 1)
+    return text, n[0]
 
 
 def apply_text(text, slug):
