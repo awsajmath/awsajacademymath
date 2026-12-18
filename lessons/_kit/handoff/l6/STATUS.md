@@ -43,3 +43,20 @@ Looked at 24 before/after mockups (wrm-l6-l5/mockups/quick-fact/, K to G4, + and
 Scope: mode quick only, tried last, so it never takes a problem from another template. The Warm-up strand tag (span .wtag, e.g. "Number bonds to 10") is cut off the text first, so "Number bonds to 106 + 4" reads as 6 + 4. Left for other types: 2-digit sums (34 + 25), tens and ones (40 + 6, 46 − 20), 3 numbers (3 + 5 + 7), fractions, decimals, column method. The catalog's 973 included the 766 quick times and division facts that times-table-array already types.
 Full dump after this pass: times-table-array 1514, quick-fact 403, shapes-2d 350, count-sequence 278, add-sub-one-place 278, fraction-of-shape 275, number-bonds 121, make-10-to-add 45 (3264 of 19798 problems typed). No problem changed type (403 went from untyped to quick-fact).
 Browser tests (18 Dec, Chromium here): cpa 32/32, probsteps 279/279, guidefit 140/140, fractions 9/9 pass.
+
+## add-sub-one-place: Fable design check (18 Dec), all 13 points fixed
+1. Make it: one step per action, each with its own picture: add, then "Now there are 10 hundreds or more. Exchange 10 hundreds for 1 thousand." (ring), one step per further exchange (199,950 + 100 has 3); take away: "There are not enough tens. Exchange 1 hundred for 10 tens." (1 exchanged), one step per exchange, then "Take 7 ten rods away".
+2. Two-way See it is two steps: "On a number line, start at 32. Draw a jump of −10." (first leg), then "Go back to 32. Draw a jump of +10." (both legs). In quick mode it stays one step.
+3. The chart step names both operations: "Add 1 thousand or take away 1 thousand there." (±1); 742 + 30, 742 − 20 prints "+3, −2" with "Then take away 2 tens there."
+4. A 0 digit says "There are no ones" (Make it and chart), and "no ones and no tens" when the exchange skips a 0 column.
+5. Base ten names the pieces: "Exchange 1 hundred flat for 10 ten rods", "1 ten rod for 10 cubes".
+6. 5- and 6-column charts use bigger counters (50 px) with 12 px labels ("10,000") and 10 px for "100,000"; the player already scales the svg to the panel width (cpa.css .cpa-own svg width 100%).
+7. "Complete for 64,309. 10,000 more is . 10,000 less is ." is now typed (64,309 ± 10,000).
+8. Chained sums are skipped (400 + 70 + 3 =, 5,830 = 5,000 + 800 +).
+9. K has no digit chart step. K cards with a track (in the problem, or in the card when the problem names no cubes or counters) make it as a counter on the number track that moves on or back.
+10. A problem that says "number line" gets "Look at the number line." (K too: a number line, not the track).
+11. K past 10: "Make 14 cubes: a row of 10 and 4 more."
+12. Bigger pictures: digit chart cells 110 px, K track boxes 80 px with 22 px jump labels.
+13. Mixed sets (5,378 + 20, + 2,000, − 60, − 300) say "Do the other three the same way."; "Do the same in each of the other columns" stays for "1,000, 100, 10 and 1 more and less".
+Count: 277 (−2 chained sums, +1 the 64,309 card). Full dump (run by grade): times-table-array 1514, quick-fact 403, shapes-2d 350, count-sequence 278, add-sub-one-place 277, fraction-of-shape 275, number-bonds 121, make-10-to-add 45; no other problem changed type. Mockups redrawn in wrm-l6-l5/mockups/add-sub-one-place/.
+Note: port 8977 may be the L5 worktree's server; serve this worktree on its own port (8988 here) before running the browser tests.

@@ -1,6 +1,6 @@
 # add-sub-one-place: the problems (L6 type 6)
 
-278 problems in 40 lessons, typed by their own text: "N more/less than X" with N = 1, 10, 100 ... 100,000 (or 20, 300 ...) in any lesson; in the 17 core lessons also "X + Y" / "X − Y" with Y one digit in one place (342 + 20, 6,347 + 2,000, 8,039 − 30), "Start at X. Count on 4" and "26 counters. Add 1 more". Left out: missing-number forms (148 + [ ] = 648), tables and pictures with no numbers in the words, money and measures outside the core lessons, 2 to 9 ones that cross a ten (make 10), and facts under 10 after K. Slide numbers count from 1 (Title = 1). Mode: full = Make it + See it, line = See it first with Make it folded, quick = last See it step only, pill = Exit. Made by the L6 thread on 17 Dec from the l6 branch (main merged at 6eaae5d27).
+277 problems in 40 lessons, typed by their own text: "N more/less than X" with N = 1, 10, 100 ... 100,000 (or 20, 300 ...) in any lesson; in the 17 core lessons also "X + Y" / "X − Y" with Y one digit in one place (342 + 20, 6,347 + 2,000, 8,039 − 30), "Start at X. Count on 4" and "26 counters. Add 1 more". Left out: missing-number forms (148 + [ ] = 648), tables and pictures with no numbers in the words, money and measures outside the core lessons, 2 to 9 ones that cross a ten (make 10), and facts under 10 after K. Slide numbers count from 1 (Title = 1). Mode: full = Make it + See it, line = See it first with Make it folded, quick = last See it step only, pill = Exit. Made by the L6 thread on 17 Dec (list redone 18 Dec after the Fable design check) from the l6 branch (main merged at 6eaae5d27).
 
 | lesson | slide | part | mode | problem |
 |---|---|---|---|---|
@@ -76,7 +76,6 @@
 | g2-add-and-subtract-10s | 19 | Extra Practice 1 ★ | line | ★ Use the place value chart. Complete. 412 + 40 = 412 − 10 = |
 | g2-add-and-subtract-10s | 22 | Extra Practice 4 ★★★ | line | ★★★ Mona has 257 riyals. Mona gets 20 riyals. Then Mona spends 40 riyals. How many riyals now? 1. 257 + 20 = 2. − 40 = riyals |
 | g2-add-and-subtract-10s | 23 | Extra Practice 5 | line | 1. Complete. 2. Circle the digits that stay the same. 694 − 70 = hundreds and onestens |
-| g2-add-and-subtract-1s | 2 | Warm-up 2 | quick | Place value400 + 70 + 3 = |
 | g2-add-and-subtract-1s | 2 | Warm-up 4 | quick | Count on and backStart at 12. Count on 5. Where do you end? |
 | g2-add-and-subtract-1s | 5 | Check 5 | quick | 34 + 2 = |
 | g2-add-and-subtract-1s | 5 | Check 6 | quick | 46 − 3 = |
@@ -130,7 +129,6 @@
 | g2-subtract-10s-across-a-100 | 22 | Extra Practice 4 ★★ | line | ★★ True or false? 403 − 20 = 383 TrueFalse |
 | g2-subtract-10s-across-a-100 | 25 | Extra Practice 7 | line | 1. Complete. 2. Circle the digits that changed. 260 − 90 = only the tensthe tens and the hundreds |
 | g3-add-and-subtract-1s-10s-100s-and-1000s | 5 | Check 5 | quick | 627 + 30 = |
-| g3-add-and-subtract-1s-10s-100s-and-1000s | 5 | Check 7 | quick | 5,830 = 5,000 + 800 + |
 | g3-add-and-subtract-1s-10s-100s-and-1000s | 8 | I Do 1 | full | This is 6,347. Add 2 thousands. 6,347 + 2,000 = |
 | g3-add-and-subtract-1s-10s-100s-and-1000s | 9 | I Do 2 | full | Add 4,745 + 500. Split the jump. 4,745 + 500 = |
 | g3-add-and-subtract-1s-10s-100s-and-1000s | 10 | I Do 3 | full | This is 8,039. Subtract 3 tens. 8,039 − 30 = |
@@ -172,6 +170,7 @@
 | g4-10-100-1000-10000-100000-more-or-less | 17 | You Do 2 ★ | line | ★ Complete. 100 less than 83,950 is . |
 | g4-10-100-1000-10000-100000-more-or-less | 18 | You Do 3 ★ | line | ★ Complete. 1,000 more than 256,301 is . |
 | g4-10-100-1000-10000-100000-more-or-less | 20 | Exit 1 | pill | Complete. 1,000 less than 20,417 is . is 10 less than 20,417. |
+| g4-10-100-1000-10000-100000-more-or-less | 23 | Extra Practice 3 ★★ | line | ★★ Complete for 64,309. 10,000 more is . 10,000 less is . |
 | g4-10-100-1000-10000-100000-more-or-less | 24 | Extra Practice 4 ★★ | line | ★★ Complete. 100 more than 199,950 is . |
 | g4-10-100-1000-10000-100000-more-or-less | 27 | Extra Practice 7 ★★★ | line | ★★★ Omar says: “10 more than 312,368 is 3,123,680.” Circle True or False. Explain. True False 10 more is . |
 | g4-mental-strategies | 5 | Check 6 | quick | What is 1 less than 1,000? |
