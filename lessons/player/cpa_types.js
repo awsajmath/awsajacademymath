@@ -3,7 +3,7 @@
    steps, each with its own picture. A problem no template reads keeps the lines from its Concrete/visual card.
    Look: Tim's approved /mnt/project-files/large/L6/q/steps-make-see-write.png (given numbers in colored boxes: the first
    red, the second blue; moves in gold; the answer is never shaded).
-   Types built: make-10-to-add, number-bonds, times-table-array, count-sequence, shapes-2d, fraction-of-shape, add-sub-one-place, rounding, quick-fact, time-durations, fraction-of-set, count-money. */
+   Types built: make-10-to-add, number-bonds, times-table-array, count-sequence, shapes-2d, fraction-of-shape, add-sub-one-place, rounding, quick-fact, time-durations, fraction-of-set, count-money, powers-of-10. */
 (function () {
   'use strict';
   if (window.AwsajCPATypes) return;
@@ -1656,6 +1656,95 @@
     if (/2 ways/i.test(t)) see.push({ text: notes.length ? `Then write it all in dirhams. QR 1 is 100 dh.` : `Then write it in riyals and dirhams. 100 dh is QR 1.` });
     if (quick) return { type: 'count-money', make: [], see: see.slice(0, 1) };
     return { type: 'count-money', make: K || true ? make : [], see };
+  } });
+
+  /* ---------------------------------------------------------------- powers-of-10: multiply and divide by 10, 100, 1,000 (G1-G5)
+     One or two facts "35 × 10 =", "4,300 ÷ 100 =", "3.4 × 100 =", "Divide 220 by 10". Make it: the number in place value
+     counters on a place value chart, then each counter exchanged for one 10 (100, 1,000) times bigger or smaller: gold
+     arrows show where each column goes, the new places are dashed and empty. See it: a place value chart with the digits of
+     the number, arrows moving every digit 1, 2 or 3 places left (×) or right (÷), and empty boxes for the new digits. No step
+     or picture shows the answer. Missing numbers ("÷ 10 = 36"), claims, comparing and stories with no fact are left out. */
+  const P10_HD = { 6: 'M', 5: 'HTh', 4: 'TTh', 3: 'Th', 2: 'H', 1: 'T', 0: 'O', '-1': 't', '-2': 'h', '-3': 'th' };
+  const P10_COL = { 6: '#5D4037', 5: '#6A1B9A', 4: '#AD1457', 3: '#1565C0', 2: '#2E7D32', 1: '#C98A00', 0: '#d62828', '-1': '#C2185B', '-2': '#00838F', '-3': '#6D4C41' };
+  const P10_V = k => k >= 0 ? fmt(10 ** k) : '0.' + '0'.repeat(-k - 1) + '1';
+  const P10_W = { 6: ['million', 'millions'], 5: ['hundred thousand', 'hundred thousands'], 4: ['ten thousand', 'ten thousands'], 3: ['thousand', 'thousands'], 2: ['hundred', 'hundreds'], 1: ['ten', 'tens'], 0: ['one', 'ones'], '-1': ['tenth', 'tenths'], '-2': ['hundredth', 'hundredths'], '-3': ['thousandth', 'thousandths'] };
+  // digits of a number string by place: {k: digit}, and its places
+  function p10Dig(s) { s = s.replace(/,/g, ''); const [i, f = ''] = s.split('.'), d = {}; const ii = i.replace(/^0+(?=\d)/, '');
+    [...ii].forEach((c, j) => { d[ii.length - 1 - j] = +c; }); [...f].forEach((c, j) => { d[-1 - j] = +c; }); return d; }
+  // the chart: columns hi..lo; o.cnt {k: n} counters; o.arrows k shift (gold arrows from each counter column); o.digits {k: d} top row, o.boxes: an empty row under it with arrows
+  function p10Chart(hi, lo, o) {
+    const cols = []; for (let k = hi; k >= lo; k--) cols.push(k);
+    const CW = cols.length > 6 ? 92 : 108, X0 = 20, W = X0 * 2 + cols.length * CW, xk = k => X0 + (hi - k) * CW;
+    const head = 40, rowH = o.cnt ? 118 : 86, gap = o.boxes ? 90 : 0, H = head + rowH + (o.boxes ? gap + rowH : 0) + (o.arrows != null && !o.boxes ? 64 : 30);
+    let s = defs;
+    const rowAt = (y, fill) => cols.forEach(k => { s += `<rect x="${xk(k)}" y="${y}" width="${CW}" height="${rowH}" fill="${fill && fill(k) ? fill(k) : '#fff'}" stroke="${INK}" stroke-width="2"/>`; });
+    cols.forEach(k => { s += `<rect x="${xk(k)}" y="10" width="${CW}" height="${head - 10}" fill="#F1F4F8" stroke="${INK}" stroke-width="2"/>` + txt(xk(k) + CW / 2, 26, P10_HD[k], { size: 18, fill: P10_COL[k] }); });
+    rowAt(head, o.newCols ? k => o.newCols.includes(k) ? '#FFFBEA' : null : null);
+    if (lo < 0) s += `<circle cx="${xk(0) + CW}" cy="${head + rowH - 14}" r="6" fill="${INK}"/>`;   // the decimal point
+    if (o.newCols) o.newCols.forEach(k => { s += `<rect x="${xk(k) + 6}" y="${head + 6}" width="${CW - 12}" height="${rowH - 12}" fill="none" stroke="${GOLD}" stroke-width="2.4" stroke-dasharray="7 5"/>`; });
+    if (o.cnt) cols.forEach(k => { const n = o.cnt[k] || 0, lab = P10_V(k), r = 15, fs = lab.length <= 2 ? 13 : lab.length <= 3 ? 11 : lab.length <= 4 ? 9.5 : 8;
+      for (let i = 0; i < n; i++) { const cx = xk(k) + CW / 2 + ((i % 3) - 1) * 34, cy = head + 22 + Math.floor(i / 3) * 34;
+        s += `<circle cx="${cx}" cy="${cy}" r="${r}" fill="${P10_COL[k]}" stroke="${INK}" stroke-width="1.2"/>` + txt(cx, cy + 1, lab, { size: fs, fill: '#fff' }); } });
+    if (o.digits) cols.forEach(k => { if (o.digits[k] != null) s += txt(xk(k) + CW / 2, head + rowH / 2 + 2, o.digits[k], { size: 44, w: 800, fill: INK }); });
+    if (o.arrows != null) { const sh = o.arrows, y1 = o.boxes ? head + rowH - 8 : head + rowH + 6;
+      const src = o.digits || o.cnt, kk = Object.keys(src).map(Number).filter(k => src[k]), mx = Math.max(...kk), mn = Math.min(...kk);
+      if (o.boxes) { for (let k = mx; k >= mn; k--) { const a = xk(k) + CW / 2, b = xk(k + sh) + CW / 2;   // every digit from the first to the last non-zero one moves
+        s += `<path d="M${a} ${y1}L${b} ${head + rowH + gap + 4}" stroke="${GOLD}" stroke-width="4" marker-end="url(#cpaAh)"/>`; } }
+      else if (Math.abs(sh) === 1) kk.forEach(k => { const a = xk(k) + CW / 2, b = xk(k + sh) + CW / 2;
+        s += `<path d="M${a} ${y1}Q${(a + b) / 2} ${y1 + 26} ${b} ${y1}" fill="none" stroke="${GOLD}" stroke-width="3.5" marker-end="url(#cpaAh)"/>`; });
+      else { const k0 = sh > 0 ? mn : mx, a = xk(k0) + CW / 2, b = xk(k0 + sh) + CW / 2;   // one arrow for a jump of 2 or 3 places
+        s += `<path d="M${a} ${y1}Q${(a + b) / 2} ${y1 + 40} ${b} ${y1}" fill="none" stroke="${GOLD}" stroke-width="4" marker-end="url(#cpaAh)"/>` + txt((a + b) / 2, y1 + 44, `${Math.abs(sh)} places`, { size: 17, fill: '#6E4300' }); } }
+    if (o.boxes) { const y = head + rowH + gap; rowAt(y);
+      cols.forEach(k => { s += `<rect x="${xk(k) + CW / 2 - 24}" y="${y + rowH / 2 - 28}" width="48" height="56" rx="6" fill="#fff" stroke="#8893A0" stroke-width="2.4" stroke-dasharray="6 4"/>`; });
+      if (lo < 0) s += `<circle cx="${xk(0) + CW}" cy="${y + rowH - 14}" r="6" fill="${INK}"/>`;
+      s += txt(W - 14, head + rowH + gap / 2, o.label, { size: 24, fill: '#6E4300', anchor: 'end' }); }
+    return svg(W, H, s);
+  }
+  T.push({ id: 'powers-of-10', match(t, ctx) {
+    ctx = ctx || {};
+    const tagEl = ctx.el && ctx.el.querySelector ? ctx.el.querySelector('.wtag') : null, tag = tagEl ? tagEl.textContent.trim() : '';
+    if (tag && t.startsWith(tag)) t = t.slice(tag.length).trim();
+    t = t.replace(/^[★\s]+/, '');
+    if (/true|false|\bsays?\b|\bthinks?\b|correct\?|right\?|circle|compare|[<>]|explain|agree|missing|which|order|\bmethod|halve|half|then divide by [^1]|then multiply by [^1]|times as|of a|°/i.test(t)) return null;
+    const N = '(\\d{1,3}(?:,\\d{3})+(?:\\.\\d+)?|\\d+(?:\\.\\d+)?)', P = '(10|100|1,000|1000)';
+    const facts = [];
+    for (const m of t.matchAll(new RegExp(`(?<![\\d.,])${N}\\s*([×÷])\\s*${P}(?![\\d,])\\s*=`, 'g'))) facts.push({ a: m[1], op: m[2], p: m[3] });
+    for (const m of t.matchAll(new RegExp(`(?<![\\d.,])${P}\\s*×\\s*${N}(?![\\d,.])\\s*=`, 'g'))) facts.push({ a: m[2], op: '×', p: m[1] });
+    if (!facts.length) { const m = new RegExp(`\\b(Multiply|Divide) ${N} by ${P}\\b`, 'i').exec(t); if (m) facts.push({ a: m[2], op: /^m/i.test(m[1]) ? '×' : '÷', p: m[3] }); }
+    if (!facts.length) { let m = new RegExp(`\\b${P} times the size of ${N}(?![\\d,])`, 'i').exec(t); if (m) facts.push({ a: m[2], op: '×', p: m[1] });   // "What is 10 times the size of 274?"
+      else if ((m = new RegExp(`\\bone-tenth (?:the size )?of ${N}(?![\\d,])`, 'i').exec(t))) facts.push({ a: m[1], op: '÷', p: '10' }); }   // "What is one-tenth the size of 430?"
+    if (!facts.length || facts.length > 3 || (facts.length === 3 && facts.some(g => g.a !== facts[0].a))) return null;
+    // other numbers in the words (not the facts, the powers or a 1): a story or a 2-step: leave it out
+    const ok = new Set(facts.flatMap(f => [f.a.replace(/,/g, ''), f.p.replace(/,/g, '')]).concat(['1', '10', '100', '1000']));
+    if ((t.match(/\d[\d,]*(?:\.\d+)?/g) || []).some(x => !ok.has(x.replace(/,/g, '')))) return null;
+    if (facts.length === 2 && facts[0].a === facts[1].a && facts[0].op === facts[1].op && facts[0].p === facts[1].p) facts.pop();
+    if (facts.some(g => g.op === '×' && g.p === '10' && !g.a.includes('.') && +g.a <= 12)) return null;   // 8 × 10: a times-table fact
+    const f = facts[0], k = { '10': 1, '100': 2, '1,000': 3, '1000': 3 }[f.p], sh = f.op === '×' ? k : -k;
+    const d = p10Dig(f.a), ks = Object.keys(d).map(Number); if (!ks.length) return null;
+    const dmax = Math.max(...ks), dmin = Math.min(...ks), nzMin = Math.min(...ks.filter(q => d[q])), nzMax = Math.max(...ks.filter(q => d[q]));
+    if (!isFinite(nzMin)) return null;   // 0 × 10
+    const lo = Math.min(nzMin, nzMin + sh, 0), hi = Math.max(nzMax, nzMax + sh, 0); if (hi > 6 || lo < -3 || (sh < 0 ? hi - lo > 7 : hi - lo > 7)) return null;
+    const G = String(ctx.grade || (window.LESSON || {}).grade || '').toUpperCase(), quick = ctx.mode === 'quick';
+    const A = f.a, PP = f.p.replace('1000', '1,000'), opW = f.op === '×' ? 'bigger' : 'smaller', dir = f.op === '×' ? 'left' : 'right', pl = k === 1 ? '1 place' : `${k} places`;
+    const parts = []; for (let q = nzMax; q >= nzMin; q--) if (d[q]) parts.push(`${d[q]} ${P10_W[q][d[q] === 1 ? 0 : 1]}`);
+    const partS = parts.length > 1 ? `${parts.slice(0, -1).join(', ')} and ${parts[parts.length - 1]}` : parts[0];
+    const cnt = {}; ks.forEach(q => { if (d[q]) cnt[q] = d[q]; });
+    const big = Object.values(cnt).some(n => n > 9);
+    const exW = ks.filter(q => d[q]).sort((x, y) => y - x).map(q => `each ${P10_V(q)} for a ${P10_V(q + sh)}`);
+    const exS = exW.length > 1 ? `${exW.slice(0, -1).join(', ')} and ${exW[exW.length - 1]}` : exW[0];
+    const newCols = []; ks.filter(q => d[q]).forEach(q => { if (!cnt[q + sh]) newCols.push(q + sh); });
+    const make = [
+      { text: `Make ${A} with place value counters: ${partS}.`, pic: () => p10Chart(hi, lo, { cnt }) },
+      { text: `${f.op === '×' ? 'Multiply' : 'Divide'} by ${PP}: exchange each counter for one ${PP} times ${opW}: ${exS}.`, pic: () => p10Chart(hi, lo, { cnt, arrows: sh, newCols }) },
+      { text: `Each counter moves ${pl} to the ${dir}. Count the new counters. What number is it?` }];
+    const lead = /place value chart|on the chart/i.test(t) ? 'Look at the place value chart.' : 'Draw a place value chart.';
+    const see = [{ text: `${lead} Write ${A}. ${f.op} ${PP}: each digit moves ${pl} to the ${dir}.`, pic: () => p10Chart(hi, lo, { digits: d, arrows: sh, boxes: true, label: `${f.op} ${PP}` }) }];
+    const zeros = f.op === '×' && !A.includes('.') ? 'Write the digits in their new places. Write 0 in each empty place up to the ones.' : f.op === '÷' && nzMax + sh < 0 ? 'Write the digits in their new places. Write 0 in the ones.' : 'Write the digits in their new places.';
+    see.push({ text: zeros });
+    if (facts.length > 1) { const r = facts.slice(1).map(g => `${g.a} ${g.op} ${g.p.replace('1000', '1,000')}`), tx = `Do the same for ${r.join(' and ')}.`; make.push({ text: tx }); see.push({ text: tx }); }
+    if (big) return null;
+    if (quick) return { type: 'powers-of-10', make: [], see: [{ text: `${A} ${f.op} ${PP}: each digit moves ${pl} to the ${dir}.`, pic: see[0].pic }] };
+    return { type: 'powers-of-10', make, see };
   } });
 
   /* ---------------------------------------------------------------- API */
