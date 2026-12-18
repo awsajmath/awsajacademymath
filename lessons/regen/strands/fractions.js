@@ -2070,6 +2070,12 @@
   function decOf5(a, dp) { var f = 1, k = 0; while ((a.n * f) % a.d && k < 8) { f *= 10; k++; } k = Math.max(k, dp || 0); var u = a.n * Math.pow(10, k) / a.d; var s = dstr(Math.round(u), k); var p = s.split('.'); p[0] = K.fmt(Number(p[0])); return p.join('.'); }
   // a mixed number string: "2 3/5", "3/5", "4"
   function mixOf5(a) { var w = Math.floor(a.n / a.d), n = a.n % a.d; return n === 0 ? String(w) : (w ? w + ' ' + n + '/' + a.d : n + '/' + a.d); }
+  // round 5 types: a circled wrong item's reason has no full stop (regen.js adds one after the list)
+  function reg5(name, def) {
+    var b0 = def.build;
+    def.build = function (v, P) { var c = b0(v, P); if (c.choices && c.choices.why) c.choices.why = c.choices.why.map(function (w) { return String(w).replace(/\.+$/, ''); }); return c; };
+    reg(name, def);
+  }
   var TF5 = ['True', 'False'], YN5 = ['Yes', 'No'], AG5 = ['Agree', 'Disagree'];
   var PLW5 = { 2: ['half', 'halves'], 3: ['third', 'thirds'], 4: ['quarter', 'quarters'], 5: ['fifth', 'fifths'], 6: ['sixth', 'sixths'], 8: ['eighth', 'eighths'], 10: ['tenth', 'tenths'] };
   function partWord5(n, d) { return n + ' ' + PLW5[d][n === 1 ? 0 : 1]; }
@@ -2250,7 +2256,7 @@
     throw new Error('fractions_claim: no claim (' + kind + ')');
   }
   function qdec5frac5(s) { var m = /^(?:(\d+) )?(\d+)\/(\d+)$/.exec(s); return m ? q5((+m[1] || 0) * +m[3] + +m[2], +m[3]) : qdec5(s); }
-  reg('fractions_claim', {
+  reg5('fractions_claim', {
     label: 'Tiny says: True or False (fractions and decimals)', grades: ['G1', 'G2', 'G3', 'G4', 'G5'],
     tiers: function (P) { return CL5[P.kind] || CL5.fracof; },
     defaultTier: function (P, list) { return Math.min(1, list.length - 1); },
@@ -2341,7 +2347,7 @@
     }
     throw new Error('fractions_shapepick: no shape');
   }
-  reg('fractions_shapepick', {
+  reg5('fractions_shapepick', {
     label: 'Circle the shape: equal parts, one half, one quarter', grades: ['K', 'G1', 'G2', 'G3'],
     tiers: function (P) { return P.all ? SP5_ALL : SP5; },
     defaultTier: function () { return 1; },
@@ -2412,7 +2418,7 @@
     if (fw === 'dec') return decOf5(q5(n, d), d === 100 ? 2 : 1);
     return n + '/' + d;
   }
-  reg('fractions_shade', {
+  reg5('fractions_shade', {
     label: 'Draw it: color a fraction of a shape', grades: ['G1', 'G2', 'G3', 'G4'],
     tiers: function (P) { var f = P.form || 'color'; return f === 'split' ? SH5.split : f === 'dec' || P.fw === 'dec' || P.fw === 'tenths' ? SH5.dec : f === 'same' ? SH5.same : f === 'write' || P.fw === 'words' || (!P.fw && P.grade === 'G1') ? SH5.words : SH5.digits; },
     defaultTier: function () { return 1; },
@@ -2465,7 +2471,7 @@
       if (form === 'color') {
         return {
           prompt: (fw === 'dec' ? 'Shade the ' + noun + ' to show ' + what + '.' : (P.verb || 'Color') + ' ' + what + ' of the ' + noun + '.'), picture: pic, ans: [], steps: steps,
-          mistake: 'Coloring ' + (v.d - v.n) + ' parts: the parts left white, not the parts colored.',
+          mistake: 'Coloring ' + (v.d - v.n) + (v.d - v.n === 1 ? ' part' : ' parts') + ': the parts left white, not the parts colored.',
           meta: { keyPicture: key, check: 'teacher', answerText: v.n + ' of ' + v.d + ' parts colored', checkNote: 'Teacher check: ' + v.n + ' of the ' + v.d + ' equal parts colored.', d: v.d }
         };
       }
@@ -2477,7 +2483,7 @@
       }
       steps.push({ text: 'Write the fraction.', change: F(v.n, v.d), say: v.n + ' out of ' + v.d + ' equal parts.' });
       return out({ prompt: (P.verb || 'Color') + ' ' + what + ' of the ' + noun + '. Write the fraction.', picture: pic, frame: '[]', steps: steps,
-        mistake: F(v.d - v.n, v.d) + ' = the parts not colored.' }, ansFrac(v.n, v.d), { keyPicture: key, d: v.d });
+        mistake: v.d - v.n === v.n ? F(v.d, v.n) + ' = the fraction upside down.' : F(v.d - v.n, v.d) + ' = the parts not colored.' }, ansFrac(v.n, v.d), { keyPicture: key, d: v.d });
     }
   });
   // ================================================================ 5d. fractions_circleall: circle all (or the one) that ...
@@ -2702,7 +2708,7 @@
     if ((m = /^Circle all the numbers that round to (.+)\.$/.exec(lead))) return 'Which numbers round to ' + m[1] + '? Circle all that apply.';
     return lead;
   }
-  reg('fractions_circleall', {
+  reg5('fractions_circleall', {
     label: 'Circle all (or the one): numbers, fractions, sums', grades: ['G1', 'G2', 'G3', 'G4', 'G5'],
     tiers: function (P) { return CA5[P.kind] || CA5.between; },
     defaultTier: function (P) { return CA5_DEF[P.kind] || 0; },
@@ -2728,7 +2734,8 @@
       if (P.ask === 'which') lead = whichLead5(lead);
       var right = [], L = 'ABCDE';
       v.items.forEach(function (o, i) { if (o.ok) right.push(i); });
-      var whys = v.items.map(function (o) { return o.ok ? '' : o.why.charAt(0).toUpperCase() + o.why.slice(1); });
+      // a wrong item's reason, said about the item ("it is less than 7."): the key shows it after the item
+      var whys = v.items.map(function (o) { return o.ok ? '' : (o.why.indexOf(o.s + ' ') === 0 ? 'it ' + o.why.slice(o.s.length + 1) : o.why); });
       if (v.one) {
         var it = v.items[right[0]].s;
         return {
@@ -2741,11 +2748,11 @@
       }
       var letters = right.map(function (i) { return L.charAt(i); });
       return {
-        prompt: lead + ' Write the letters.', frame: v.items.map(function (o, i) { return L.charAt(i) + ')  ' + o.s; }).join('      '), picture: '',
+        prompt: lead + ' Write the letters.', frame: v.items.map(function (o, i) { return L.charAt(i) + ')  ' + o.s; }).join(';      '), picture: '',
         ans: letters, join: ', ', leak: 'joined', line: [letters.join(', '), letters.slice(0, -1).join(', ') + ' and ' + letters[letters.length - 1]],
         steps: [{ text: v.rule.split('. ')[0].replace(/\.?$/, '.'), change: v.items.map(function (o, i) { return L.charAt(i) + (o.ok ? ' yes' : ' no'); }).join(', '), say: v.rule },
           { text: 'Write the letters of the right ones.', change: letters.join(', '), say: 'Circle ' + letters.join(' and ') + '.' }],
-        mistake: (function () { var w = v.items.filter(function (o) { return !o.ok; })[0]; return 'Circling ' + w.s + ': ' + w.why; })(), meta: { kind: v.kind }
+        mistake: (function () { var w = v.items.filter(function (o) { return !o.ok; })[0]; return 'Circling ' + w.s + ': ' + whys[v.items.indexOf(w)]; })(), meta: { kind: v.kind }
       };
     }
   });
@@ -2770,7 +2777,7 @@
     }
     throw new Error('fractions_scale: factor');
   }
-  reg('fractions_scale', {
+  reg5('fractions_scale', {
     label: 'Multiplication as scaling: greater or less without multiplying', grades: ['G5'],
     tiers: function (P) { var f = P.form || 'gl'; return f === 'prod' ? SC5_PROD : f === 'one' ? SC5.slice(1) : SC5; },
     defaultTier: function (P) { return (P.form || 'gl') === 'prod' ? 1 : 1; },
@@ -2845,7 +2852,7 @@
     return svgWrap(W + 20, H + 20, s, 'a rectangle');
   }
   function steps5(n, c) { var a = [0]; for (var i = 1; i <= n; i++) a.push(i * c); return a; }
-  reg('fractions_grid', {
+  reg5('fractions_grid', {
     label: 'Rows and columns of same-size squares', grades: ['G2'],
     tiers: function () { return GR5; },
     defaultTier: function () { return 1; },
@@ -2886,16 +2893,16 @@
         return {
           prompt: pr, frame: '[] squares', ans: [String(N)], picture: pic,
           steps: [{ text: 'Draw the lines. Make same-size squares.', change: v.rows + ' rows, ' + v.cols + ' columns', say: 'Space the lines evenly.' }, count[2]],
-          mistake: (v.rows + v.cols) + ' = added the rows and columns.', meta: { form: v.form, keyPicture: full, n: N }
+          mistake: v.rows + v.cols === N ? v.cols + ' = counted only one row.' : (v.rows + v.cols) + ' = added the rows and columns.', meta: { form: v.form, keyPicture: full, n: N }
         };
       }
       if (v.form === 'all') {
         return { prompt: 'Count the squares.', frame: '[] squares', ans: [String(N)], picture: full, steps: count,
-          mistake: (v.rows + v.cols) + ' = counted one row and one column.', meta: { form: v.form, n: N } };
+          mistake: v.rows + v.cols === N ? v.cols + ' = counted only one row.' : (v.rows + v.cols - 1) + ' = counted one row and one column.', meta: { form: v.form, n: N } };
       }
       return {
         prompt: 'Count the rows. Count the squares in one row. Count all the squares.', frame: '[] rows   [] in each row   [] squares', ans: [String(v.rows), String(v.cols), String(N)], picture: full,
-        steps: count, mistake: (v.rows + v.cols) + ' = added the rows and columns.', meta: { form: v.form, n: N }
+        steps: count, mistake: v.rows + v.cols === N ? v.cols + ' = counted only one row.' : (v.rows + v.cols) + ' = added the rows and columns.', meta: { form: v.form, n: N }
       };
     }
   });

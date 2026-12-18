@@ -247,8 +247,8 @@ solve.fractions_circleall = function (p, H) {
   lead = lead.replace(/^Which (number|fraction) is (?:the )?(greater|smaller|greatest|smallest)\? Circle it\.$/, 'Circle the $2 $1.')
     .replace(/^Which number is (greater|less) than (.+)\? Circle it\.$/, 'Circle the number $1 than $2.').replace(/^Which number has (.+)\? Circle it\.$/, 'Circle the number with $1.')
     .replace(/^Which are equal to (.+)\? Circle all that apply\.$/, 'Circle all that are equal to $1.').replace(/^Which numbers round to (.+)\? Circle all that apply\.$/, 'Circle all the numbers that round to $1.');
-  const items = one ? p.choices.items : p.frame.split(/ {6}/).map((x) => x.replace(/^[A-E]\) {2}/, ''));
-  if (!one) H.ok(p.frame.split(/ {6}/).every((x, i) => x.startsWith('ABCDE'[i] + ')  ')), 'fractions_circleall: the items are lettered A, B, C in order');
+  const items = one ? p.choices.items : p.frame.split(/; {6}/).map((x) => x.replace(/^[A-E]\) {2}/, ''));
+  if (!one) H.ok(p.frame.split(/; {6}/).every((x, i) => x.startsWith('ABCDE'[i] + ')  ')), 'fractions_circleall: the items are lettered A, B, C in order');
   const R = caRule(lead);
   H.ok(!!R, 'fractions_circleall: a known question: ' + lead);
   if (!R) return { answer: ['?'], score: [0] };
