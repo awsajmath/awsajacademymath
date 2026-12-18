@@ -294,5 +294,19 @@
    "0.5 kg = 500 g."
   ],
   "answer": "0.5 kg = 500 g. Half of 1,000 g is 500 g."
+ },
+ "warm-1": {
+  "goal": "We find: 45/100 as a decimal.",
+  "steps": [
+   "45 hundredths is 4 tenths and 5 hundredths.",
+   "Place value chart: 0 ones, 4 tenths, 5 hundredths.",
+   "So 45/100 = 0.45."
+  ],
+  "why": "Hundredths are the second place after the decimal point.",
+  "say": [
+   "Tenths first, then hundredths.",
+   "45/100 is 0.45."
+  ],
+  "answer": "45/100 = 0.45."
  }
 }

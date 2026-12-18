@@ -1,0 +1,17 @@
+{
+ "warm-1": {
+  "goal": "We find: 2 fifths as a decimal.",
+  "steps": [
+   "2/5 is 2 fifths.",
+   "Make the denominator 10: 5 × 2 = 10.",
+   "Multiply the top by 2 too: 4 tenths.",
+   "So 2 fifths = 4/10 = 0.4."
+  ],
+  "why": "A fifth is 2 tenths, so 2 fifths is 4 tenths.",
+  "say": [
+   "1 fifth is 2 tenths.",
+   "2 fifths is 0.4."
+  ],
+  "answer": "2 fifths = 0.4."
+ }
+}

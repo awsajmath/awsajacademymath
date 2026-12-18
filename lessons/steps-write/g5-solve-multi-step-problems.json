@@ -30,5 +30,19 @@
    "4 m = 400 cm."
   ],
   "answer": "4 m = 400 cm."
+ },
+ "warm-2": {
+  "goal": "We find: 0.3 = ? hundredths.",
+  "steps": [
+   "0.3 is 3 tenths.",
+   "1 tenth = 10 hundredths.",
+   "So 0.3 = 30 hundredths."
+  ],
+  "why": "Each tenth is a column of 10 hundredths.",
+  "say": [
+   "1 tenth is 10 hundredths.",
+   "0.3 is 30 hundredths."
+  ],
+  "answer": "0.3 = 30 hundredths."
  }
 }

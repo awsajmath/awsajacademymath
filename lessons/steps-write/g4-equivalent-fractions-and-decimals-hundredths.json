@@ -13,5 +13,289 @@
    "7 is a factor of 42."
   ],
   "answer": "Yes, 7 is a factor of 42. 7 × 6 = 42."
+ },
+ "pre-0": {
+  "goal": "We decide: is 4/10 0.4, 4.10 or 0.04?",
+  "steps": [
+   "4/10 is 4 tenths.",
+   "Tenths go in the first place after the decimal point.",
+   "4.10 and 0.04 put the 4 in the wrong place.",
+   "So 4/10 = 0.4."
+  ],
+  "why": "4 tenths: the 4 goes in the tenths place.",
+  "say": [
+   "4 tenths.",
+   "Tenths come first after the point."
+  ],
+  "answer": "4/10 = 0.4."
+ },
+ "ido-0": {
+  "goal": "We find: the shaded fraction and decimal.",
+  "steps": [
+   "There are no full columns: no tenths.",
+   "Count the small squares in 1s.",
+   "The 0 holds the tenths place.",
+   "So 9/100 = 0.09."
+  ],
+  "why": "9 of 100 squares is 9 hundredths, in the hundredths place.",
+  "say": [
+   "No full columns.",
+   "9 hundredths is 0.09."
+  ],
+  "answer": "9/100 = 0.09.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "ido-1": {
+  "goal": "We find: the shaded fraction and decimal.",
+  "steps": [
+   "Count the full columns in 10s: 10, 20, 30, 40.",
+   "Count on the small squares in 1s.",
+   "Columns are tenths. Squares are hundredths.",
+   "So 41/100 = 0.41."
+  ],
+  "why": "4 columns are 4 tenths and 1 more square is 1 hundredth.",
+  "say": [
+   "Columns in 10s.",
+   "Squares in 1s.",
+   "41/100 is 0.41."
+  ],
+  "answer": "41/100 = 0.41 (4 tenths and 1 hundredth).",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "ido-2": {
+  "goal": "We find: 1 51/100 as a decimal.",
+  "steps": [
+   "Each hundred square is 1 whole.",
+   "The full square is 1 whole: 1 in the ones place.",
+   "51/100 is 5 tenths and 1 hundredth.",
+   "So 1 51/100 = 1.51."
+  ],
+  "why": "1 whole and 51 hundredths more is 1.51.",
+  "say": [
+   "1 whole.",
+   "51 hundredths more.",
+   "It is 1.51."
+  ],
+  "answer": "1 51/100 = 1.51."
+ },
+ "wedo-0": {
+  "goal": "We find: the fraction and the decimal.",
+  "steps": [
+   "Count the full columns in 10s: 10, 20.",
+   "Count on the small squares in 1s.",
+   "Columns are tenths. Squares are hundredths.",
+   "So 27/100 = 0.27."
+  ],
+  "why": "2 columns and 7 squares are 27 hundredths.",
+  "say": [
+   "Columns in 10s.",
+   "Squares in 1s.",
+   "27/100 is 0.27."
+  ],
+  "answer": "27/100 = 0.27.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "wedo-1": {
+  "goal": "We decide: is 7 shaded squares 0.7 or 0.07?",
+  "steps": [
+   "Each small square is 1 hundredth.",
+   "7 squares are 7 hundredths: no full column, no tenths.",
+   "0.7 would be 7 full columns.",
+   "So circle 0.07."
+  ],
+  "why": "7 squares is 7 hundredths; 0.7 would be 7 columns.",
+  "say": [
+   "Each square is 1 hundredth.",
+   "7 hundredths is 0.07."
+  ],
+  "answer": "7 squares show 0.07."
+ },
+ "wedo-2": {
+  "goal": "We find: the decimal at the arrow.",
+  "steps": [
+   "The line goes from 0.3 to 0.4.",
+   "There are 10 hundredths between 0.3 and 0.4.",
+   "The arrow is halfway: 5 hundredths after 0.3.",
+   "So the arrow points to 0.35."
+  ],
+  "why": "Halfway between 0.3 and 0.4 is 35 hundredths.",
+  "say": [
+   "Between 0.3 and 0.4.",
+   "Halfway is 0.35."
+  ],
+  "answer": "The arrow points to 0.35.",
+  "note": "The number line is only in the picture; the arrow's place is taken from the guide and key."
+ },
+ "wedo-3": {
+  "goal": "We decide: is 40/100 = 0.40 = 0.4 true?",
+  "steps": [
+   "40/100 is 40 hundredths.",
+   "40 hundredths fill 4 columns: 4 tenths.",
+   "0.40 and 0.4 are both 4 tenths.",
+   "So circle True. They are the same amount."
+  ],
+  "why": "40 hundredths fill 4 columns, which are 4 tenths.",
+  "say": [
+   "40 hundredths is 4 tenths.",
+   "All three are the same."
+  ],
+  "answer": "True. 40/100 = 0.40 = 0.4."
+ },
+ "youdo-0": {
+  "goal": "We find: the fraction and the decimal.",
+  "steps": [
+   "Count the full columns in 10s: 10 to 60.",
+   "Count on the small squares in 1s.",
+   "Columns are tenths. Squares are hundredths.",
+   "So 63/100 = 0.63."
+  ],
+  "why": "6 columns and 3 squares are 63 hundredths.",
+  "say": [
+   "Columns in 10s.",
+   "Squares in 1s.",
+   "63/100 is 0.63."
+  ],
+  "answer": "63/100 = 0.63.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "youdo-1": {
+  "goal": "We find: the fraction and the decimal.",
+  "steps": [
+   "There are no full columns: no tenths.",
+   "Count the small squares in 1s.",
+   "The 0 holds the tenths place.",
+   "So 5/100 = 0.05."
+  ],
+  "why": "5 squares and no columns are 5 hundredths.",
+  "say": [
+   "No full columns.",
+   "5 hundredths is 0.05."
+  ],
+  "answer": "5/100 = 0.05.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "youdo-3": {
+  "goal": "We find: 0.39 and 0.04 as fractions.",
+  "steps": [
+   "0.39 is 3 tenths and 9 hundredths: 39 hundredths.",
+   "0.04 is 0 tenths and 4 hundredths: 4 hundredths.",
+   "Hundredths have 100 as the bottom number.",
+   "So 0.39 = 39/100 and 0.04 = 4/100."
+  ],
+  "why": "Both decimals have two places, so both are hundredths.",
+  "say": [
+   "Two places: hundredths.",
+   "The bottom is 100."
+  ],
+  "answer": "0.39 = 39/100 and 0.04 = 4/100."
+ },
+ "youdo-6": {
+  "goal": "We decide: is each one true or false?",
+  "steps": [
+   "0.6 is 6 tenths: 6 columns, 60 hundredths. 0.6 = 60/100: True.",
+   "0.06 is 6 hundredths, not 6 tenths. 0.06 = 6/10: False.",
+   "So circle True, then False."
+  ],
+  "why": "0.6 is 60 hundredths, and 0.06 is 6 hundredths.",
+  "say": [
+   "0.6 is 60 hundredths.",
+   "0.06 is 6 hundredths."
+  ],
+  "answer": "0.6 = 60/100 is true; 0.06 = 6/10 is false (0.06 = 6/100)."
+ },
+ "exit-0": {
+  "goal": "We find: 3/100 as a decimal and 0.06 as a fraction.",
+  "steps": [
+   "3/100 is 3 hundredths: no tenths.",
+   "Write 0 in the ones and the tenths, then 3.",
+   "0.06 is 0 tenths and 6 hundredths: 6 hundredths.",
+   "So 3/100 = 0.03 and 0.06 = 6/100."
+  ],
+  "why": "Hundredths fill 2 places after the point.",
+  "say": [
+   "Hundredths fill 2 places.",
+   "3 hundredths is 0.03.",
+   "0.06 is 6/100."
+  ],
+  "answer": "3/100 = 0.03 and 0.06 = 6/100.",
+  "note": "Empty Exit key; the answer is worked out from the guide."
+ },
+ "youdo-2": {
+  "goal": "We find: 52/100 and 7/10 as decimals.",
+  "steps": [
+   "52/100 is 5 tenths and 2 hundredths.",
+   "7/10 is 7 tenths: one place after the point.",
+   "Write 0 in the ones place for each one.",
+   "So 52/100 = 0.52 and 7/10 = 0.7."
+  ],
+  "why": "Hundredths take 2 places and tenths take 1 place after the point.",
+  "say": [
+   "Hundredths: 2 places.",
+   "Tenths: 1 place."
+  ],
+  "answer": "52/100 = 0.52 and 7/10 = 0.7."
+ },
+ "youdo-4": {
+  "goal": "We find: the decimal the hundred squares show.",
+  "steps": [
+   "Each hundred square is 1 whole.",
+   "Count the full squares: they are the ones.",
+   "Count the shaded part of the last square in hundredths.",
+   "So the squares show 2.23."
+  ],
+  "why": "2 full squares and 23 hundredths make 2.23.",
+  "say": [
+   "Full squares are wholes.",
+   "Then the hundredths.",
+   "It is 2.23."
+  ],
+  "answer": "The squares show 2.23.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "youdo-5": {
+  "goal": "We decide: which decimal is 7/100?",
+  "steps": [
+   "7/100 is 7 hundredths: no tenths.",
+   "The 7 goes in the second place after the point.",
+   "0.7 is 7 tenths. 7.0 is 7. 0.17 is 17 hundredths.",
+   "So circle b) 0.07."
+  ],
+  "why": "7 hundredths has 0 tenths and 7 hundredths.",
+  "say": [
+   "No tenths.",
+   "7 hundredths is 0.07."
+  ],
+  "answer": "b) 0.07 is 7/100."
+ },
+ "youdo-7": {
+  "goal": "We find: 4.27 in ones, tenths and hundredths.",
+  "steps": [
+   "Put 4.27 in a place value chart.",
+   "The digit before the decimal point is the ones.",
+   "Then tenths, then hundredths.",
+   "So 4.27 is 4 ones, 2 tenths and 7 hundredths."
+  ],
+  "why": "4.27 = 4 + 0.2 + 0.07.",
+  "say": [
+   "Ones, then the point.",
+   "Then tenths and hundredths."
+  ],
+  "answer": "4.27 is 4 ones, 2 tenths and 7 hundredths."
+ },
+ "exit-1": {
+  "goal": "We find: 2 55/100 as a decimal.",
+  "steps": [
+   "2 wholes go in the ones place.",
+   "55/100 is 5 tenths and 5 hundredths.",
+   "Write them after the decimal point.",
+   "So 2 55/100 = 2.55."
+  ],
+  "why": "2 wholes and 55 hundredths make 2.55.",
+  "say": [
+   "2 wholes.",
+   "55 hundredths more.",
+   "It is 2.55."
+  ],
+  "answer": "2 55/100 = 2.55."
  }
 }

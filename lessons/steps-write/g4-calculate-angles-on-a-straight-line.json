@@ -15,5 +15,19 @@
    "180 − 60 = 120."
   ],
   "answer": "180 − 60 = 120."
+ },
+ "warm-3": {
+  "goal": "We find: 0.6 = ? tenths.",
+  "steps": [
+   "The first place after the decimal point is tenths.",
+   "Read the digit in the tenths place.",
+   "So 0.6 = 6 tenths."
+  ],
+  "why": "The digit 6 is in the tenths place.",
+  "say": [
+   "The first place is tenths.",
+   "0.6 is 6 tenths."
+  ],
+  "answer": "0.6 = 6 tenths."
  }
 }

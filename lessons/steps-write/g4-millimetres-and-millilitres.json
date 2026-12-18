@@ -285,5 +285,19 @@
    "4,500 mm = 4.5 m."
   ],
   "answer": "4,500 mm = 4.5 m. 4,500 ÷ 1,000 = 4.5, not 45."
+ },
+ "warm-1": {
+  "goal": "We find: 0.25 = ? hundredths.",
+  "steps": [
+   "0.25 is 2 tenths and 5 hundredths.",
+   "2 tenths = 20 hundredths. Add 5 more.",
+   "So 0.25 = 25 hundredths."
+  ],
+  "why": "Each tenth is a column of 10 hundredths.",
+  "say": [
+   "1 tenth is 10 hundredths.",
+   "0.25 is 25 hundredths."
+  ],
+  "answer": "0.25 = 25 hundredths."
  }
 }

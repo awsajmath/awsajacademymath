@@ -14,5 +14,288 @@
    "200 ÷ 100 = 2."
   ],
   "answer": "200 ÷ 100 = 2."
+ },
+ "pre-1": {
+  "goal": "We find: 23 out of 100 as a decimal.",
+  "steps": [
+   "23 out of 100 is 23 hundredths.",
+   "That is 2 tenths and 3 hundredths.",
+   "So 23 out of 100 = 0.23."
+  ],
+  "why": "2 columns and 3 squares are 23 hundredths.",
+  "say": [
+   "23 hundredths.",
+   "That is 0.23."
+  ],
+  "answer": "23 out of 100 = 0.23."
+ },
+ "pre-2": {
+  "goal": "We find: 6 tenths = ? hundredths.",
+  "steps": [
+   "Each tenth is 10 hundredths.",
+   "6 tenths is 6 columns. Count them in 10s.",
+   "So 6 tenths = 60 hundredths: 6/10 = 60/100."
+  ],
+  "why": "Multiply the top and the bottom by 10.",
+  "say": [
+   "1 tenth is 10 hundredths.",
+   "6 tenths is 60 hundredths."
+  ],
+  "answer": "6 tenths = 60 hundredths."
+ },
+ "ido-0": {
+  "goal": "We find: the percent that is shaded.",
+  "steps": [
+   "The order of the squares does not matter.",
+   "Count the full columns in 10s.",
+   "Count on the single squares in 1s.",
+   "So 49 parts out of 100 are shaded: 49%."
+  ],
+  "why": "49 out of 100 squares is 49%.",
+  "say": [
+   "Order does not matter.",
+   "49 out of 100 is 49%."
+  ],
+  "answer": "49 parts out of 100 are shaded: 49%.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "ido-1": {
+  "goal": "We find: each part of a bar of 4 equal parts.",
+  "steps": [
+   "The whole bar is 100%.",
+   "It has 4 equal parts.",
+   "Share 100% into 4 equal parts: 100% ÷ 4.",
+   "So each part is 25%."
+  ],
+  "why": "100 ÷ 4 = 25, and 4 × 25% = 100%.",
+  "say": [
+   "The bar is 100%.",
+   "4 equal parts.",
+   "Each part is 25%."
+  ],
+  "answer": "Each part is 25%."
+ },
+ "wedo-0": {
+  "goal": "We decide: is Tiny right that 6 parts is 6%?",
+  "steps": [
+   "The bar is 100%. It has 10 equal parts.",
+   "Each part is 10%.",
+   "Count the 6 shaded parts in 10s.",
+   "So circle No. Each part is 10%. The bar shows 60%."
+  ],
+  "why": "Each part of a 10-part bar is 10%, so 6 parts are 60%.",
+  "say": [
+   "Each part is 10%.",
+   "6 parts are 60%."
+  ],
+  "answer": "No. Each part is 10%, and the bar shows 60%."
+ },
+ "wedo-1": {
+  "goal": "We find: the percent shaded and the percent not shaded.",
+  "steps": [
+   "Count the shaded squares: columns in 10s, then 1s.",
+   "That is 38 out of 100.",
+   "The whole is 100%.",
+   "So shaded 38%. Not shaded: 100% − 38% = 62%."
+  ],
+  "why": "38% and 62% make 100%, the whole.",
+  "say": [
+   "The whole is 100%.",
+   "38% and 62% make 100%."
+  ],
+  "answer": "Shaded 38%. Not shaded 62%.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "wedo-2": {
+  "goal": "We decide: what percent is shaded?",
+  "steps": [
+   "The bar is 100%. It has 5 equal parts.",
+   "Each part is 100% ÷ 5 = 20%.",
+   "3 parts are 3 groups of 20%.",
+   "So circle d) 60%."
+  ],
+  "why": "Each part is 20%, so 3 parts are 60%.",
+  "say": [
+   "5 parts make 100%.",
+   "Each part is 20%.",
+   "3 parts are 60%."
+  ],
+  "answer": "d) 60% is shaded."
+ },
+ "wedo-3": {
+  "goal": "We decide: is each one true or false?",
+  "steps": [
+   "50% + 25% = 75%. True.",
+   "3 × 25% = 75%. True.",
+   "100% − 20% = 80%, not 75%. False.",
+   "So circle True, True, False."
+  ],
+  "why": "50% + 25% and 3 × 25% make 75%; 100% − 20% is 80%.",
+  "say": [
+   "75% is 50% and 25%.",
+   "75% is 3 × 25%."
+  ],
+  "answer": "75% = 50% + 25% is true; 75% = 3 × 25% is true; 75% = 100% − 20% is false."
+ },
+ "youdo-0": {
+  "goal": "We find: the percent that is shaded.",
+  "steps": [
+   "Count the full columns in 10s.",
+   "Count on the small squares in 1s.",
+   "Percent means out of 100.",
+   "So 81 parts out of 100 are shaded: 81%."
+  ],
+  "why": "8 columns and 1 square are 81 out of 100.",
+  "say": [
+   "Columns in 10s.",
+   "Squares in 1s.",
+   "81 out of 100 is 81%."
+  ],
+  "answer": "81 parts out of 100 are shaded: 81%.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "youdo-3": {
+  "goal": "We find: how to shade 36%, and the percent not shaded.",
+  "steps": [
+   "36% is 36 squares: 3 columns and 6 squares.",
+   "Shade 3 columns, then 6 more squares.",
+   "The whole is 100%. Take away the shaded part.",
+   "So not shaded: 100% − 36% = 64%."
+  ],
+  "why": "36% shaded and 64% not shaded make 100%.",
+  "say": [
+   "Shade 36 squares.",
+   "36% and 64% make 100%."
+  ],
+  "answer": "Shade 3 columns and 6 squares. 64% is not shaded."
+ },
+ "youdo-6": {
+  "goal": "We find: the percent of students who come by car.",
+  "steps": [
+   "The whole class is 100%.",
+   "Walk and bus: 45% + 30% = 75%.",
+   "The rest come by car.",
+   "So 100% − 75% = 25% come by car."
+  ],
+  "why": "Walk and bus are 75%, and the rest of 100% is 25%.",
+  "say": [
+   "The class is 100%.",
+   "45% and 30% is 75%.",
+   "The rest is 25%."
+  ],
+  "answer": "25% come by car."
+ },
+ "exit-0": {
+  "goal": "We find: the percent shaded and not shaded.",
+  "steps": [
+   "Percent means out of 100.",
+   "54 of 100 squares are shaded: 54%.",
+   "The whole is 100%. Take away the shaded part.",
+   "So shaded 54% and not shaded 100% − 54% = 46%."
+  ],
+  "why": "54% and 46% make 100%.",
+  "say": [
+   "54 out of 100 is 54%.",
+   "54% and 46% make 100%."
+  ],
+  "answer": "Shaded 54% and not shaded 46%.",
+  "note": "Empty Exit key; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: the percent shaded when 2 of 5 equal parts are shaded.",
+  "steps": [
+   "The bar is 100%. It has 5 equal parts.",
+   "Each part is 100% ÷ 5 = 20%.",
+   "Count the 2 shaded parts in 20s.",
+   "So 40% is shaded."
+  ],
+  "why": "Each part is 20%, so 2 parts are 40%.",
+  "say": [
+   "Each part is 20%.",
+   "2 parts are 40%."
+  ],
+  "answer": "40% is shaded.",
+  "note": "Empty Exit key; the answer is worked out from the guide."
+ },
+ "youdo-1": {
+  "goal": "We find: the percent that is shaded.",
+  "steps": [
+   "Each part is 10%.",
+   "Count the shaded parts.",
+   "Count them in 10s.",
+   "So 90% is shaded."
+  ],
+  "why": "9 parts of 10% each make 90%.",
+  "say": [
+   "Each part is 10%.",
+   "9 parts are 90%."
+  ],
+  "answer": "90% is shaded.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "youdo-2": {
+  "goal": "We find: how to shade 85% of the bar.",
+  "steps": [
+   "Each part is 10%.",
+   "80% is 8 parts. 5% is half of a part.",
+   "Shade 8 parts, then half of the next part.",
+   "So 85% = 8 parts and a half part."
+  ],
+  "why": "8 parts are 80%, and half a part is 5%.",
+  "say": [
+   "Each part is 10%.",
+   "Half a part is 5%."
+  ],
+  "answer": "85% = 8 parts and a half part."
+ },
+ "youdo-4": {
+  "goal": "We decide: is 1% of this bar shaded?",
+  "steps": [
+   "Count the equal parts of the bar.",
+   "The bar has 10 equal parts, so 1 part is 10%.",
+   "1% would be 1 part out of 100.",
+   "So circle No. 1 part is 10% because the bar has 10 parts."
+  ],
+  "why": "The bar has 10 equal parts, so 1 part is 10%, not 1%.",
+  "say": [
+   "10 equal parts.",
+   "1 part is 10%."
+  ],
+  "answer": "No. 1 part is 10% because the bar has 10 parts.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "youdo-5": {
+  "goal": "We decide: which ways make 80%?",
+  "steps": [
+   "4 × 20% = 80%. Yes.",
+   "100% − 20% = 80%. Yes.",
+   "50% + 30% = 80%. Yes.",
+   "8 × 1% = 8%. No.",
+   "So circle 4 × 20%, 100% − 20% and 50% + 30%."
+  ],
+  "why": "Three of the ways make 80%; 8 × 1% is only 8%.",
+  "say": [
+   "Work out each one.",
+   "8 × 1% is only 8%."
+  ],
+  "answer": "4 × 20%, 100% − 20% and 50% + 30% make 80%.",
+  "note": "The card's choice list runs together in the lesson text (\"4 × 20%100% − 20%50% + 30%8 × 1%\"); read with the key."
+ },
+ "youdo-7": {
+  "goal": "We find: 2 ways to make 65%.",
+  "steps": [
+   "A percentage can be made many ways.",
+   "Add: start at 50%. Count on to 65%.",
+   "Subtract: start at 100%. Count back to 65%.",
+   "So 65% = 50% + 15% and 65% = 100% − 35%."
+  ],
+  "why": "50 + 15 = 65 and 100 − 35 = 65.",
+  "say": [
+   "Many ways make 65%.",
+   "50% and 15%.",
+   "100% take away 35%."
+  ],
+  "answer": "For example 65% = 50% + 15% and 65% = 100% − 35%.",
+  "note": "Answers vary, for example 60% + 5% or 75% − 10%."
  }
 }

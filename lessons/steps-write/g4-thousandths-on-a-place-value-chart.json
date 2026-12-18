@@ -13,5 +13,19 @@
    "1 fifth of 30 is 6."
   ],
   "answer": "1 fifth of 30 is 6."
+ },
+ "warm-1": {
+  "goal": "We find: 3 hundredths as a decimal.",
+  "steps": [
+   "3 hundredths has no tenths.",
+   "Write 0 in the ones place and 0 in the tenths place.",
+   "So 3 hundredths = 0.03."
+  ],
+  "why": "Hundredths are the second place after the decimal point.",
+  "say": [
+   "Tenths first, then hundredths.",
+   "3 hundredths is 0.03."
+  ],
+  "answer": "3 hundredths = 0.03."
  }
 }

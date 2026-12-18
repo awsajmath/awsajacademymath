@@ -1,0 +1,297 @@
+{
+ "warm-1": {
+  "goal": "We find: 36 hundredths as a fraction.",
+  "steps": [
+   "Hundredths means 100 equal parts in the whole.",
+   "The bottom number is 100. The top number counts the parts.",
+   "So 36 hundredths = 36/100."
+  ],
+  "why": "36 of 100 equal parts is 36/100.",
+  "say": [
+   "Hundredths: the bottom is 100.",
+   "36 hundredths is 36/100."
+  ],
+  "answer": "36 hundredths = 36/100.",
+  "note": "The key reads \"36 hundredths\"; the fraction is 36/100."
+ },
+ "pre-0": {
+  "goal": "We find: 1 fourth as a fraction.",
+  "steps": [
+   "A fourth is 1 of 4 equal parts.",
+   "The bottom number is 4. The top number is 1.",
+   "So 1 fourth = 1/4."
+  ],
+  "why": "1 part of 4 equal parts is 1/4.",
+  "say": [
+   "4 equal parts.",
+   "1 part is 1/4."
+  ],
+  "answer": "1 fourth = 1/4."
+ },
+ "pre-1": {
+  "goal": "We find: 50 hundredths as a decimal.",
+  "steps": [
+   "50 hundredths fill 5 columns of 10.",
+   "5 columns are 5 tenths.",
+   "So 50 hundredths = 0.5."
+  ],
+  "why": "Hundredths are the second place after the decimal point.",
+  "say": [
+   "Tenths first, then hundredths.",
+   "50 hundredths is 0.5."
+  ],
+  "answer": "50 hundredths = 0.5."
+ },
+ "pre-2": {
+  "goal": "We find: 1 half = ? tenths.",
+  "steps": [
+   "Take a bar of 10 equal parts.",
+   "Half of the bar is half of the 10 parts.",
+   "So 1 half = 5 tenths."
+  ],
+  "why": "Half of 10 equal parts is 5 parts.",
+  "say": [
+   "Half of 10 is 5.",
+   "1 half is 5 tenths."
+  ],
+  "answer": "1 half = 5 tenths."
+ },
+ "ido-0": {
+  "goal": "We find: 1/2 and 1/4 as hundredths and decimals.",
+  "steps": [
+   "The hundred square is 1 whole: 100 small squares.",
+   "Half the square is 5 columns of 10. Count in 10s to 50.",
+   "A fourth of the square: 100 ÷ 4 = 25 squares.",
+   "So 1/2 = 50/100 = 0.5, and 1/4 = 25/100 = 0.25."
+  ],
+  "why": "Half of 100 squares is 50, and a fourth is 25.",
+  "say": [
+   "Half is 50 hundredths.",
+   "A fourth is 25 hundredths."
+  ],
+  "answer": "1/2 = 50/100 = 0.5 and 1/4 = 25/100 = 0.25."
+ },
+ "ido-1": {
+  "goal": "We find: 50/100 + 25/100, and 3/4 as a decimal.",
+  "steps": [
+   "3 fourths is 1 half and 1 fourth.",
+   "1 half is 50 hundredths. 1 fourth is 25 hundredths.",
+   "Add the hundredths: 50 + 25.",
+   "So 50/100 + 25/100 = 75/100, and 3/4 = 0.75."
+  ],
+  "why": "1 half and 1 fourth make 3 fourths: 75 squares are shaded.",
+  "say": [
+   "1 half and 1 fourth.",
+   "50 and 25 is 75.",
+   "3/4 is 0.75."
+  ],
+  "answer": "50/100 + 25/100 = 75/100, so 3/4 = 0.75."
+ },
+ "wedo-0": {
+  "goal": "We find: the decimal at each arrow, A, B and C.",
+  "steps": [
+   "The line goes from 0 to 1.",
+   "B is halfway from 0 to 1: half of 1 whole.",
+   "A is halfway from 0 to B. C is halfway from B to 1.",
+   "So A = 0.25, B = 0.5 and C = 0.75."
+  ],
+  "why": "The arrows split the line from 0 to 1 into 4 equal parts.",
+  "say": [
+   "Halfway is 0.5.",
+   "Half of a half is 0.25.",
+   "Then 0.75."
+  ],
+  "answer": "A = 0.25, B = 0.5 and C = 0.75.",
+  "note": "The arrows are only in the picture; their places are taken from the guide and key."
+ },
+ "wedo-1": {
+  "goal": "We decide: is Tiny right that 1/4 = 0.4?",
+  "steps": [
+   "1/4 is 1 of 4 equal parts.",
+   "Split 100 squares into 4 equal parts: 25 squares each.",
+   "0.4 is 4 tenths: 40 squares. 40 is not 25.",
+   "So circle No. 1/4 = 25/100 = 0.25, not 0.4."
+  ],
+  "why": "A fourth of 100 squares is 25 squares, so 1/4 = 0.25.",
+  "say": [
+   "1/4 is 25 squares.",
+   "1/4 is 0.25."
+  ],
+  "answer": "No. 1/4 is 25 hundredths: 0.25."
+ },
+ "wedo-2": {
+  "goal": "We decide: which decimal is equal to 3/4?",
+  "steps": [
+   "1/4 is 25 hundredths.",
+   "3/4 is 3 groups of 25 hundredths: 75 hundredths.",
+   "0.34 and 0.43 only copy the digits 3 and 4.",
+   "So circle b) 0.75."
+  ],
+  "why": "3 fourths is 75 hundredths.",
+  "say": [
+   "1/4 is 25 hundredths.",
+   "3/4 is 75 hundredths.",
+   "3/4 is 0.75."
+  ],
+  "answer": "b) 0.75 is equal to 3/4."
+ },
+ "youdo-0": {
+  "goal": "We find: 1/4 of the hundred square, as a decimal.",
+  "steps": [
+   "The hundred square has 100 small squares.",
+   "1/4 is 1 of 4 equal parts: 100 ÷ 4 = 25.",
+   "Shade 2 full columns and 5 more squares.",
+   "So shade 25 squares. 1/4 = 0.25."
+  ],
+  "why": "A fourth of 100 squares is 25 squares: 25 hundredths.",
+  "say": [
+   "4 equal parts of 100.",
+   "Each part is 25.",
+   "1/4 is 0.25."
+  ],
+  "answer": "Shade 25 squares: 1/4 = 0.25."
+ },
+ "youdo-1": {
+  "goal": "We find: 1/2 and 3/4 as decimals.",
+  "steps": [
+   "1/2 is half of 100 squares: 50 hundredths.",
+   "1/4 is 25 hundredths, so 3/4 is 3 groups of 25.",
+   "50 hundredths is 5 tenths.",
+   "So 1/2 = 0.5 and 3/4 = 0.75."
+  ],
+  "why": "1 half is 50 hundredths and 3 fourths is 75 hundredths.",
+  "say": [
+   "1/2 is 50 hundredths.",
+   "3/4 is 75 hundredths."
+  ],
+  "answer": "1/2 = 0.5 and 3/4 = 0.75."
+ },
+ "youdo-2": {
+  "goal": "We find: 52/100 as a decimal and 0.39 as a fraction.",
+  "steps": [
+   "52/100 is 52 hundredths: 5 tenths and 2 hundredths.",
+   "0.39 is 3 tenths and 9 hundredths: 39 hundredths.",
+   "Hundredths have 100 as the bottom number.",
+   "So 52/100 = 0.52 and 0.39 = 39/100."
+  ],
+  "why": "Both are hundredths: the digits name the same amount.",
+  "say": [
+   "Hundredths: two places after the point.",
+   "Hundredths: the bottom is 100."
+  ],
+  "answer": "52/100 = 0.52 and 0.39 = 39/100."
+ },
+ "youdo-3": {
+  "goal": "We find: 25/100 and 75/100 in fourths.",
+  "steps": [
+   "Split 100 squares into 4 equal parts: 25 squares each.",
+   "25 squares is 1 part. 75 squares is 3 groups of 25.",
+   "Each part is 1 fourth.",
+   "So 25/100 = 1/4 and 75/100 = 3/4."
+  ],
+  "why": "1 fourth of 100 is 25, so 75 is 3 fourths.",
+  "say": [
+   "1 fourth is 25 hundredths.",
+   "3 fourths is 75 hundredths."
+  ],
+  "answer": "25/100 = 1/4 and 75/100 = 3/4."
+ },
+ "youdo-6": {
+  "goal": "We find: how Amna knows 3/4 from 1/2 and 1/4.",
+  "steps": [
+   "3/4 is 1 half and 1 fourth.",
+   "1/2 = 50/100. 1/4 = 25/100.",
+   "Add the hundredths: 50 + 25.",
+   "So 50/100 + 25/100 = 75/100 = 0.75."
+  ],
+  "why": "1 half and 1 fourth make 3 fourths.",
+  "say": [
+   "1 half and 1 fourth.",
+   "50 and 25 is 75.",
+   "3/4 is 0.75."
+  ],
+  "answer": "3/4 = 1/2 + 1/4 = 50/100 + 25/100 = 75/100 = 0.75."
+ },
+ "exit-0": {
+  "goal": "We find: 1/2, 1/4 and 3/4 as decimals.",
+  "steps": [
+   "Use a hundred square: 100 small squares.",
+   "1/2 is 50 squares. 1/4 is 25 squares.",
+   "3/4 is 3 groups of 25 squares.",
+   "So 1/2 = 0.5, 1/4 = 0.25 and 3/4 = 0.75."
+  ],
+  "why": "Half, a fourth and 3 fourths of 100 squares are 50, 25 and 75.",
+  "say": [
+   "1/2 is 0.5.",
+   "1/4 is 0.25.",
+   "3/4 is 0.75."
+  ],
+  "answer": "1/2 = 0.5, 1/4 = 0.25 and 3/4 = 0.75.",
+  "note": "Empty Exit key; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: 0.25 as a fraction.",
+  "steps": [
+   "0.25 is 2 tenths and 5 hundredths: 25 hundredths.",
+   "Split 100 squares into 4 equal parts: 25 squares each.",
+   "25 squares is 1 of the 4 parts.",
+   "So 0.25 = 25/100 = 1/4."
+  ],
+  "why": "25 hundredths is 1 of 4 equal parts of 100.",
+  "say": [
+   "0.25 is 25 hundredths.",
+   "25 hundredths is 1/4."
+  ],
+  "answer": "0.25 = 25/100 = 1/4.",
+  "note": "Empty Exit key; the answer is worked out from the guide."
+ },
+ "youdo-4": {
+  "goal": "We decide: which are equal to 1/2?",
+  "steps": [
+   "1/2 is 50 hundredths, or 5 tenths.",
+   "0.5: 5 tenths. Yes. 0.2: 2 tenths. No.",
+   "50/100: 50 hundredths. Yes. 5/10: 5 tenths. Yes.",
+   "0.12: 12 hundredths. No.",
+   "So circle 0.5, 50/100 and 5/10."
+  ],
+  "why": "0.5, 50/100 and 5/10 are all half of 1 whole.",
+  "say": [
+   "1 half is 5 tenths.",
+   "1 half is 50 hundredths."
+  ],
+  "answer": "0.5, 50/100 and 5/10 are equal to 1/2.",
+  "note": "The card's choice list runs together in the lesson text (\"0.50.250100 510 0.12\"); read with the guide and key as 0.5, 0.2, 50/100, 5/10, 0.12."
+ },
+ "youdo-5": {
+  "goal": "We decide: is each one true or false?",
+  "steps": [
+   "1/4 is 25 hundredths, not 4 tenths. 1/4 = 0.4: False.",
+   "3/4 is 75 hundredths. 3/4 = 0.75: True.",
+   "0.5 is 5 tenths, half of 1. 0.5 = 1/2: True.",
+   "So circle False, True, True."
+  ],
+  "why": "1/4 is 0.25, 3/4 is 0.75 and 1/2 is 0.5.",
+  "say": [
+   "1/4 is 0.25.",
+   "3/4 is 0.75.",
+   "1/2 is 0.5."
+  ],
+  "answer": "1/4 = 0.4 is false (1/4 = 0.25); 3/4 = 0.75 is true; 0.5 = 1/2 is true."
+ },
+ "youdo-7": {
+  "goal": "We find: how much Omar spends and how much is left.",
+  "steps": [
+   "QR 1 is 100 dirhams.",
+   "1/4 of 100 dirhams: 100 ÷ 4 = 25 dirhams.",
+   "Take the part spent away from QR 1.",
+   "So Omar spends QR 0.25. QR 1 − QR 0.25 = QR 0.75 is left."
+  ],
+  "why": "A fourth of QR 1 is 25 dirhams, and 75 dirhams are left.",
+  "say": [
+   "QR 1 is 100 dirhams.",
+   "1/4 is QR 0.25.",
+   "QR 0.75 is left."
+  ],
+  "answer": "Omar spends QR 0.25, and QR 0.75 is left."
+ }
+}

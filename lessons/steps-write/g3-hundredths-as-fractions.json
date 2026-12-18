@@ -1,0 +1,265 @@
+{
+ "pre-1": {
+  "goal": "We find: the fraction when 4 of 10 equal parts are shaded.",
+  "steps": [
+   "10 equal parts: each part is 1 tenth.",
+   "The bottom number is 10. The top number counts the shaded parts.",
+   "So 4/10 is shaded."
+  ],
+  "why": "4 of 10 equal parts is 4 tenths.",
+  "say": [
+   "10 equal parts.",
+   "4 are shaded.",
+   "That is 4/10."
+  ],
+  "answer": "4/10 is shaded."
+ },
+ "pre-2": {
+  "goal": "We find: 7 tenths as a fraction.",
+  "steps": [
+   "Tenths are 10 equal parts.",
+   "The bottom number is 10. The top number is 7.",
+   "So 7 tenths = 7/10."
+  ],
+  "why": "7 of 10 equal parts is 7/10.",
+  "say": [
+   "10 equal parts.",
+   "7 tenths is 7/10."
+  ],
+  "answer": "7 tenths = 7/10."
+ },
+ "ido-0": {
+  "goal": "We find: 30/100 = ?/10.",
+  "steps": [
+   "1 column is 10 squares: 10/100 = 1/10.",
+   "30/100 is 30 squares.",
+   "Count the columns: 10, 20, 30.",
+   "So 30/100 = 3/10."
+  ],
+  "why": "3 columns are 30 hundredths and 3 tenths.",
+  "say": [
+   "10 hundredths is 1 tenth.",
+   "30 hundredths is 3 tenths."
+  ],
+  "answer": "30/100 = 3/10."
+ },
+ "ido-1": {
+  "goal": "We find: 32/100 as tenths and hundredths.",
+  "steps": [
+   "32/100 is 32 squares.",
+   "3 full columns are 3 tenths.",
+   "The squares left over are hundredths.",
+   "So 32/100 = 3/10 + 2/100."
+  ],
+  "why": "3 columns and 2 squares make 32 hundredths.",
+  "say": [
+   "3 columns are 3 tenths.",
+   "2 squares are 2 hundredths."
+  ],
+  "answer": "32/100 = 3/10 + 2/100."
+ },
+ "wedo-0": {
+  "goal": "We find: the fractions on the left and the right of the Rekenrek.",
+  "steps": [
+   "The Rekenrek has 100 beads: each bead is 1 hundredth.",
+   "Each row of 10 beads is 1 tenth.",
+   "Count the left in 10s: 10, 20, 30, 40.",
+   "So left 40/100 and right 60/100."
+  ],
+  "why": "4 rows on the left and 6 on the right make 100 hundredths.",
+  "say": [
+   "Each bead is 1 hundredth.",
+   "Left 40, right 60.",
+   "Together 100."
+  ],
+  "answer": "Left 40/100 and right 60/100.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "wedo-1": {
+  "goal": "We decide: is Tiny right that 1/100 is greater than 1/10?",
+  "steps": [
+   "More equal parts make each part smaller.",
+   "1/100 is 1 small square.",
+   "1/10 is a whole column of 10 squares.",
+   "So circle No. 1/10 is greater than 1/100."
+  ],
+  "why": "1 tenth is a whole column; 1 hundredth is 1 small square.",
+  "say": [
+   "More parts, smaller parts.",
+   "1/10 is greater."
+  ],
+  "answer": "No. 1/100 is 1 small square, 1/10 is a whole column, so 1/10 is greater."
+ },
+ "wedo-2": {
+  "goal": "We decide: which are equal to 6 tenths?",
+  "steps": [
+   "6 tenths is 6 columns: 60 small squares.",
+   "6/10: 6 tenths. Yes. 60/100: 60 squares. Yes.",
+   "6/100: only 6 squares. No.",
+   "60 hundredths: 60 squares. Yes.",
+   "So circle 6/10, 60/100 and 60 hundredths."
+  ],
+  "why": "6 tenths, 60/100 and 60 hundredths are all 6 columns.",
+  "say": [
+   "6 tenths is 6 columns.",
+   "6 columns is 60 hundredths."
+  ],
+  "answer": "6/10, 60/100 and 60 hundredths are equal to 6 tenths."
+ },
+ "youdo-0": {
+  "goal": "We find: the fraction that is shaded.",
+  "steps": [
+   "Count the full columns in 10s: 10, 20.",
+   "Count on the small squares in 1s: 21, 22, 23.",
+   "The whole has 100 squares.",
+   "So 23/100 is shaded."
+  ],
+  "why": "2 columns and 3 squares are 23 out of 100.",
+  "say": [
+   "Columns in 10s.",
+   "Squares in 1s.",
+   "23 out of 100."
+  ],
+  "answer": "23/100 is shaded.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "youdo-1": {
+  "goal": "We find: 45/100 on the hundred square.",
+  "steps": [
+   "45/100 is 45 small squares.",
+   "Shade full columns in 10s: 10, 20, 30, 40.",
+   "Then shade 5 more squares.",
+   "So shade 4 full columns and 5 more squares."
+  ],
+  "why": "4 columns are 40 squares; 5 more make 45.",
+  "say": [
+   "45 hundredths.",
+   "4 columns and 5 squares."
+  ],
+  "answer": "Shade 4 full columns and 5 more squares (45 squares)."
+ },
+ "youdo-3": {
+  "goal": "We find: 7/10 = ?/100 and 80/100 = ?/10.",
+  "steps": [
+   "1 tenth = 10 hundredths: 1 column is 10 squares.",
+   "7 tenths is 7 columns. Count in 10s to 70.",
+   "80 squares fill columns of 10. Count the columns.",
+   "So 7/10 = 70/100 and 80/100 = 8/10."
+  ],
+  "why": "Each tenth is 10 hundredths.",
+  "say": [
+   "1 tenth is 10 hundredths.",
+   "7 tenths is 70 hundredths.",
+   "80 hundredths is 8 tenths."
+  ],
+  "answer": "7/10 = 70/100 and 80/100 = 8/10."
+ },
+ "youdo-6": {
+  "goal": "We decide: is Eman right that 32/100 is greater than 4/10?",
+  "steps": [
+   "Use the same unit: hundredths.",
+   "4/10 is 4 columns: 40 hundredths.",
+   "40 hundredths is more than 32 hundredths.",
+   "So circle No. 4/10 = 40/100, more than 32/100."
+  ],
+  "why": "4 tenths is 40 hundredths, and 40 is more than 32.",
+  "say": [
+   "Same unit first.",
+   "4 tenths is 40 hundredths.",
+   "40 is more than 32."
+  ],
+  "answer": "No. 4/10 = 40/100, and 40 hundredths is more than 32 hundredths."
+ },
+ "exit-0": {
+  "goal": "We find: the fraction that is shaded.",
+  "steps": [
+   "There are no full columns.",
+   "Count the small squares in 1s.",
+   "The whole has 100 squares.",
+   "So 7/100 is shaded."
+  ],
+  "why": "7 small squares are 7 out of 100.",
+  "say": [
+   "Count the squares.",
+   "7 out of 100."
+  ],
+  "answer": "7/100 is shaded.",
+  "note": "Empty Exit key; the count is only in the picture and is taken from the guide."
+ },
+ "youdo-2": {
+  "goal": "We find: 8 hundredths and 65 hundredths as fractions.",
+  "steps": [
+   "Hundredths means the bottom number is 100.",
+   "The top number counts the hundredths.",
+   "So 8 hundredths = 8/100 and 65 hundredths = 65/100."
+  ],
+  "why": "Hundredths are out of 100.",
+  "say": [
+   "Hundredths: the bottom is 100.",
+   "8/100 and 65/100."
+  ],
+  "answer": "8 hundredths = 8/100 and 65 hundredths = 65/100."
+ },
+ "youdo-4": {
+  "goal": "We find: 57/100 as tenths and hundredths.",
+  "steps": [
+   "57/100 is 57 small squares.",
+   "5 full columns are 5 tenths.",
+   "The squares left over are hundredths.",
+   "So 57/100 = 5/10 + 7/100."
+  ],
+  "why": "5 columns and 7 squares make 57 hundredths.",
+  "say": [
+   "5 columns are 5 tenths.",
+   "7 squares are 7 hundredths."
+  ],
+  "answer": "57/100 = 5/10 + 7/100."
+ },
+ "youdo-5": {
+  "goal": "We decide: is each one true or false?",
+  "steps": [
+   "4/10 is 4 columns: 40 squares. 4/10 = 40/100: True.",
+   "1/100 is 1 square, 1/10 is a column. 1/100 greater: False.",
+   "2/10 + 5/100 is 20 + 5 = 25 squares. True.",
+   "So circle True, False, True."
+  ],
+  "why": "4 tenths is 40 hundredths, 1 tenth is greater, and 2 tenths and 5 hundredths is 25 hundredths.",
+  "say": [
+   "1 tenth is 10 hundredths.",
+   "1/10 is greater than 1/100."
+  ],
+  "answer": "4/10 = 40/100 is true; 1/100 is greater than 1/10 is false; 25/100 = 2/10 + 5/100 is true."
+ },
+ "youdo-7": {
+  "goal": "We find: how many more hundredths Sara shades than Ali.",
+  "steps": [
+   "Use the same unit: hundredths.",
+   "Ali shades 3/10: 3 columns, 30 hundredths.",
+   "Sara shades 45 hundredths. Take away 30.",
+   "So 45 − 30 = 15. Sara shades 15/100 more."
+  ],
+  "why": "3 tenths is 30 hundredths, and 45 − 30 = 15.",
+  "say": [
+   "Same unit first.",
+   "3 tenths is 30 hundredths.",
+   "45 take away 30 is 15."
+  ],
+  "answer": "Sara shades 15/100 more."
+ },
+ "exit-1": {
+  "goal": "We find: 3/10 = ?/100 and 20/100 = ?/10.",
+  "steps": [
+   "1 tenth = 10 hundredths: 1 column is 10 squares.",
+   "3 tenths is 3 columns. Count in 10s.",
+   "20 squares fill columns of 10. Count the columns.",
+   "So 3/10 = 30/100 and 20/100 = 2/10."
+  ],
+  "why": "Each tenth is 10 hundredths.",
+  "say": [
+   "1 tenth is 10 hundredths.",
+   "3 tenths is 30 hundredths.",
+   "20 hundredths is 2 tenths."
+  ],
+  "answer": "3/10 = 30/100 and 20/100 = 2/10."
+ }
+}

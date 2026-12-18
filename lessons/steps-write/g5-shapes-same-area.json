@@ -12,5 +12,19 @@
    "1 foot = 12 inches."
   ],
   "answer": "1 foot = 12 inches."
+ },
+ "warm-2": {
+  "goal": "We find: 0.6 = ? hundredths.",
+  "steps": [
+   "0.6 is 6 tenths.",
+   "1 tenth = 10 hundredths.",
+   "So 0.6 = 60 hundredths."
+  ],
+  "why": "Each tenth is a column of 10 hundredths.",
+  "say": [
+   "1 tenth is 10 hundredths.",
+   "0.6 is 60 hundredths."
+  ],
+  "answer": "0.6 = 60 hundredths."
  }
 }

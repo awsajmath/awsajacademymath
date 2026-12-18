@@ -298,5 +298,19 @@
    "× 100 is m to cm."
   ],
   "answer": "1 m = 1,000 mm, so multiply by 1,000. Multiply by 100 is m to cm."
+ },
+ "warm-1": {
+  "goal": "We find: 6/10 as a decimal.",
+  "steps": [
+   "Tenths go in the first place after the decimal point.",
+   "There are no ones, so write 0 in the ones place.",
+   "So 6/10 = 0.6."
+  ],
+  "why": "6 tenths is 6 of 10 equal parts, less than 1 whole.",
+  "say": [
+   "Tenths come first after the point.",
+   "6/10 is 0.6."
+  ],
+  "answer": "6/10 = 0.6."
  }
 }
