@@ -232,3 +232,5 @@ Last known results (17-18 Dec runs): cpa 32/0, probsteps about 277/3, probsteps2
 - Doubtful: picture items name each column's count before So ("Ones: 3. Tenths: 2."), as earlier place value entries do; choice items say Yes on the right choice before So (Q1 one verdict per item). Missing-part partitions name the given part from the card's key and teaching point (0.96 = 0.9 + ?, 0.47 = 0.07 + ?, 0.81 = 0.01 + ?).
 
 - decimal-place-value Write it Fable check (18 Dec): 1 fault (2 entries, place name in So line) fixed: g3-partition-decimals pre-1, g4-use-known-facts-to-add-and-subtract-decimals-within-1 pre-0. Ready to go live.
+
+- 18 Dec ~19:00 UTC: main d68169a35d merged (1 conflict, g3 km/m youdo-7, kept our pre-2 entry and the new name Badr). No Tiny left in steps-write. Coverage check: 5,732 typed, every one has Write it except the 127 rounding (waits on Q1). Go-live candidate for 6 types (compare, place value, short division, perimeter, area, decimals) is this head.
