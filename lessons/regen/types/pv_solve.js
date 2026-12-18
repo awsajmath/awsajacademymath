@@ -16,6 +16,21 @@ function plurals(list, vals, H, what) {
 function teenBand(n) { return n >= 11 && n <= 15 ? 0 : n >= 16 && n <= 19 ? 1 : 2; }
 function terms(side, H) { return side.split(' + ').map((x) => (x.trim() === '[]' ? null : H.num(x))); }
 
+// number words written here on their own (not regen.js words): 481,384 -> four hundred eighty-one thousand, three hundred eighty-four
+const ONE = 'zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen'.split(' ');
+const TEN = ',,twenty,thirty,forty,fifty,sixty,seventy,eighty,ninety'.split(',');
+function upTo999(n) {
+  const h = Math.floor(n / 100), r = n % 100, out = [];
+  if (h) out.push(ONE[h] + ' hundred');
+  if (r) out.push(r < 20 ? ONE[r] : TEN[Math.floor(r / 10)] + (r % 10 ? '-' + ONE[r % 10] : ''));
+  return out.join(' ');
+}
+function numberWords(n) {
+  const out = [];
+  [[1e6, ' million'], [1e3, ' thousand'], [1, '']].forEach(([u, name]) => { const q = Math.floor(n / u) % 1000; if (q) out.push(upTo999(q) + name); });
+  return out.join(', ');
+}
+
 module.exports = {
   solve: {
     pv_parts(p, H) {
@@ -191,6 +206,19 @@ module.exports = {
       return { answer: [H.fmt(f)], score: [Math.round(Math.log10(f)), D(big)] };
     },
 
+    pv_inwords(p, H) {
+      const m = /^Write ([\d,]+) in words\.$/.exec(p.prompt);
+      H.ok(!!m && !p.frame, 'pv_inwords: the prompt names the number');
+      const n = H.num(m[1]);
+      // the picture (when there is one) splits the number into parts that add up to it
+      if (p.picture) {
+        const t = H.svgTexts(p.picture).map(H.num);
+        H.ok(t[0] === n && t.length >= 3 && t.slice(1).reduce((a, b) => a + b, 0) === n, 'pv_inwords: the parts add up to the whole');
+      }
+      const w = numberWords(n);
+      return { answer: [w], value: (a) => H.parseWords(a) === n && /^[a-z ,-]+$/.test(a), score: [D(n), n < 100 ? (n < 20 ? 0 : n % 10 ? 2 : 1) : zeroInside(n) ? 1 : 0] };
+    },
+
     pv_commas(p, H) {
       const m = /^(\d+) = \[\]$/.exec(p.frame);
       H.ok(!!m && p.prompt === 'Write the number with commas.', 'pv_commas: a number with no commas');
@@ -210,7 +238,8 @@ module.exports = {
     tf_frame: [{}, { q: 'ten' }, { ask: 'shows' }, { ask: 'shows', yn: 1 }],
     round_range: [{ place: 10 }, { place: 100 }, { place: 1000 }, { place: 10000 }, { place: 100, ask: 'greatest' }],
     pv_times: [{}, { q: 'size' }],
-    pv_commas: [{}]
+    pv_commas: [{}],
+    pv_inwords: [{}, { kind: 'dec' }, { kind: 'n' }]
   },
   // Yes and No (True and False) come up about evenly on the statement cards
   extra(H, R) {

@@ -688,6 +688,110 @@
     }
   }, true);
 
+  // ======================================================================== pv_inwords: Write 83 in words.
+  // The answer is written on a line (regen.js lineAnswer): the usual way first, then the same words without the commas
+  // between the groups (four hundred eighty-one thousand three hundred eighty-four) when the number has them.
+  // The picture splits the number the way the lessons do: 83 = 80 and 3; 481,384 = 481,000 and 384 (none for 1 to 20,
+  // the tens and the hundreds).
+  function wordsSplit(n) {
+    if (n >= 1000) {
+      var out = [], g = [1000000, 1000, 1];
+      g.forEach(function (u) { var q = Math.floor(n / u) % 1000; if (q) out.push(q * u); });
+      return out.length > 1 ? out : null;
+    }
+    if (n > 20 && n < 100 && n % 10) return [n - n % 10, n % 10];
+    return null;
+  }
+  function splitPic(n, parts) {
+    var FS = 30, wOf = function (s) { var w = 0; for (var i = 0; i < s.length; i++) w += s[i] === ',' ? 0.32 : 0.62; return Math.ceil(w * FS + 34); };
+    var cw = parts.map(function (x) { return Math.max(96, wOf(fmt(x))); }), gap = 26, W = cw.reduce(function (a, b) { return a + b; }, 0) + gap * (parts.length - 1);
+    var tw = Math.max(120, wOf(fmt(n))), Wall = Math.max(W, tw) + 8, F = ' font-family="Andika,sans-serif" font-weight="700" font-size="' + FS + '" text-anchor="middle"';
+    var tx = (Wall - tw) / 2, body = '<rect x="' + tx + '" y="4" width="' + tw + '" height="56" rx="8" fill="#eef4fb" stroke="#222" stroke-width="2.5"/>' +
+      '<text x="' + Wall / 2 + '" y="43"' + F + '>' + fmt(n) + '</text>';
+    var x = (Wall - W) / 2;
+    parts.forEach(function (p, i) {
+      var cx = x + cw[i] / 2;
+      body += '<line x1="' + Wall / 2 + '" y1="60" x2="' + cx + '" y2="110" stroke="#222" stroke-width="2.5"/>' +
+        '<rect x="' + x + '" y="110" width="' + cw[i] + '" height="56" rx="8" fill="#fff" stroke="#222" stroke-width="2.5"/>' +
+        '<text x="' + cx + '" y="149"' + F + '>' + fmt(p) + '</text>';
+      x += cw[i] + gap;
+    });
+    return svgWrap(Wall, 170, body, 'part-whole model');
+  }
+  reg('pv_inwords', {
+    label: 'Write the number in words', grades: ['G1', 'G2', 'G3', 'G4', 'G5'], defaults: {},
+    // params.kind 'dec' (the lesson writes a ten: 70) sizes the lesson problem among the tens; 'n' among the rest
+    kindParam: 'kind',
+    tiers: function (P) {
+      // 1 to 9; the teens; the tens (20, 30 ...); 21 to 99; 3 digits (no 0 inside, then a 0); 4, 5, 6, 7 digits the same
+      var all = [{ D: 1, simple: 1, kind: 'n' }, { D: 2, teen: 1, simple: 1, kind: 'n' }, { D: 2, dec: 1, simple: 1, kind: 'dec' }, { D: 2, simple: 1, kind: 'n' }];
+      for (var D = 3; D <= 7; D++) { all.push({ D: D, simple: 1, kind: 'n' }); all.push({ D: D, z: 1, kind: 'n' }); }
+      return makeable('pv_inwords', all, P);
+    },
+    defaultTier: function (P, list) {
+      var D = { G1: 2, G2: 3, G3: 3, G4: 6, G5: 7 }[P.grade];
+      return firstAt(list, function (t) { return t.D === D && !t.teen && !t.dec && !t.z; });
+    },
+    pick: function (r, t, P) {
+      var max = GMAX[P.grade];
+      for (var tries = 0; tries < 300; tries++) {
+        var n;
+        if (t.D === 1) n = ri(r, 1, 9);
+        else if (t.teen) n = ri(r, 11, 19);
+        else if (t.dec) n = 10 * ri(r, 2, 9);
+        else if (t.D === 2) { n = ri(r, 21, 99); if (n % 10 === 0) continue; }
+        else {
+          n = randIn(r, P10(t.D - 1), Math.min(P10(t.D) - 1, max));
+          var z = /0/.test(String(n).slice(1));
+          if (!!t.z !== z) continue;
+          if (t.z && /^\d0+$/.test(String(n))) continue;   // 300, 5,000: one word group, too plain for this step
+        }
+        if (n > max) continue;
+        return { n: n };
+      }
+      throw new Error('pv_inwords: too big for the grade');
+    },
+    build: function (v) {
+      var n = v.n, w = K.words(n), parts = wordsSplit(n), steps = [], mistake;
+      if (n < 10) {
+        steps.push({ text: 'Say the number: ' + w + '.', change: w, say: 'Point and say ' + w + '.' });
+        steps.push({ text: 'Write the word.', change: w, say: n + ' is written ' + w + '.' });
+        mistake = 'Writing the digit ' + n + ', not the word.';
+      } else if (n < 20) {
+        steps.push({ text: n + ' is 1 ten and ' + (n - 10) + ' ones.', change: '1 ten, ' + (n - 10) + ' ones', say: n + ' is a teen number.' });
+        steps.push({ text: 'Write the teen word.', change: w, say: n + ' is written ' + w + '.' });
+        mistake = 'Writing ' + K.words(n - 10) + '-ten: the teens have their own word.';
+      } else if (n < 100) {
+        var t = Math.floor(n / 10), o = n % 10;
+        steps.push({ text: t + ' tens is ' + K.words(10 * t) + '.', change: K.words(10 * t), say: n + ' is ' + t + ' tens' + (o ? ' and ' + o + ' ones.' : '.') });
+        if (o) steps.push({ text: o + ' ones is ' + K.words(o) + '.', change: K.words(o), say: 'Then the ones.' });
+        steps.push({ text: o ? 'Join them with a hyphen.' : 'Write the word.', change: w, say: n + ' is written ' + w + '.' });
+        mistake = o ? K.words(t) + '-' + K.words(o) + ' = the tens said as ones.' : 'Writing ' + K.words(t) + ': the tens said as ones.';
+      } else if (n < 1000) {
+        var h = Math.floor(n / 100), rest = n % 100;
+        steps.push({ text: h + ' hundreds is ' + K.words(100 * h) + '.', change: K.words(100 * h), say: 'Start with the hundreds.' });
+        if (rest) steps.push({ text: rest + ' is ' + K.words(rest) + '.', change: K.words(rest), say: 'Then the tens and ones.' });
+        steps.push({ text: 'Write the words in order.', change: w, say: fmt(n) + ' is written ' + w + '.' });
+        mistake = /0/.test(String(n).slice(1)) ? 'Saying zero for the empty place.' : 'Saying the digits one by one.';
+      } else {
+        var gs = fmt(n).split(','), names = gs.length === 3 ? ['million', 'thousand', ''] : ['thousand', ''];
+        gs.forEach(function (g, i) {
+          var q = Number(g);
+          if (!q) return;
+          steps.push({ text: 'Read ' + g + (names[i] ? ', then say ' + names[i] : '') + '.', change: K.words(q) + (names[i] ? ' ' + names[i] : ''), say: names[i] ? 'The comma says ' + names[i] + '.' : 'Then the last 3 digits.' });
+        });
+        steps.push({ text: 'Write the words in order.', change: w, say: fmt(n) + ' is written ' + w + '.' });
+        mistake = 'Saying the digits one by one, or leaving out the word thousand.';
+      }
+      var accept = [w];
+      if (w.indexOf(',') >= 0) accept.push(w.replace(/,/g, ''));
+      return {
+        prompt: 'Write ' + fmt(n) + ' in words.', picture: parts ? splitPic(n, parts) : '', ans: [w], line: accept,
+        steps: steps, mistake: mistake, meta: { n: n, max: n }
+      };
+    }
+  });
+
   // the player draws the boxed types the strand way (boxes inside the sentence)
   if (root && root.AwsajRegenView && root.AwsajRegenView.strand) BOXED.forEach(function (t) { root.AwsajRegenView.strand(t, true); });
   if (typeof module !== 'undefined' && module.exports) module.exports = { BOXED: BOXED };
