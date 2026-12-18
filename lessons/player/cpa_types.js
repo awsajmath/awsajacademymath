@@ -3,7 +3,7 @@
    steps, each with its own picture. A problem no template reads keeps the lines from its Concrete/visual card.
    Look: Tim's approved /mnt/project-files/large/L6/q/steps-make-see-write.png (given numbers in colored boxes: the first
    red, the second blue; moves in gold; the answer is never shaded).
-   Types built: make-10-to-add, number-bonds, times-table-array, count-sequence, shapes-2d, fraction-of-shape, add-sub-one-place, rounding, quick-fact, time-durations. */
+   Types built: make-10-to-add, number-bonds, times-table-array, count-sequence, shapes-2d, fraction-of-shape, add-sub-one-place, rounding, quick-fact, time-durations, fraction-of-set. */
 (function () {
   'use strict';
   if (window.AwsajCPATypes) return;
@@ -1338,6 +1338,114 @@
       return out(mk, see);
     }
     return null;
+  } });
+  /* ---------------------------------------------------------------- fraction-of-set: a fraction or percent of an amount, and the whole from a part (K-G5)
+     Kinds: part ("Find 3/4 of 12", "A fourth of 16 is", "1/2 of 84", "25% of 80", "24 dates ... eats 3/8 of the dates")
+     and whole ("2/5 of a number is 6", "Half of a number is 5", "A fourth is 2. How many in all?", "1/3 of = 6",
+     "50% of a number is 250"). Make it: counters shared onto plates one at a time (one plate per part), the parts asked
+     ringed; big amounts in place value counters (the tens first, then the ones); 10 cups for 10% steps. See it: a bar for
+     the amount in equal parts, the parts asked shaded, "?" where the answer goes. The sharing is shown in progress
+     (1 on each plate and the rest still to share), so no picture gives the answer. */
+  const FS_W = { half: 2, halves: 2, third: 3, thirds: 3, fourth: 4, fourths: 4, quarter: 4, quarters: 4, fifth: 5, fifths: 5, sixth: 6, sixths: 6, seventh: 7, sevenths: 7, eighth: 8, eighths: 8, ninth: 9, ninths: 9, tenth: 10, tenths: 10, twelfth: 12, twelfths: 12 };
+  const FS_NUM = { a: 1, an: 1, one: 1, two: 2, three: 3, four: 4, five: 5 };
+  const FS_NAME = { 2: ['half', 'halves'], 3: ['third', 'thirds'], 4: ['fourth', 'fourths'], 5: ['fifth', 'fifths'], 6: ['sixth', 'sixths'], 7: ['seventh', 'sevenths'], 8: ['eighth', 'eighths'], 9: ['ninth', 'ninths'], 10: ['tenth', 'tenths'], 12: ['twelfth', 'twelfths'] };
+  const FS_F = '(?:(\\d+)\\s*/\\s*(\\d+)|(\\d+)\\s*%|(?:(a|an|one|two|three|four|five|\\d)\\s+)?(half|halves|thirds?|fourths?|quarters?|fifths?|sixths?|sevenths?|eighths?|ninths?|tenths?|twelfths?))';
+  // the fraction in a match from FS_F at index i: {a, b, pct, s (as printed)}
+  function fsFrac(m, i) {
+    if (m[i]) return { a: +m[i], b: +m[i + 1], s: `${m[i]}/${m[i + 1]}` };
+    if (m[i + 2]) { const p = +m[i + 2]; let a, b; if (100 % p === 0) { a = 1; b = 100 / p; } else if (p % 10 === 0) { a = p / 10; b = 10; } else if (p % 25 === 0) { a = p / 25; b = 4; } else return null; return { a, b, pct: p, s: `${p}%` }; }
+    const w = m[i + 4].toLowerCase(), b = FS_W[w], a = m[i + 3] ? (FS_NUM[m[i + 3].toLowerCase()] || +m[i + 3]) : 1; if (!b) return null;
+    return { a, b, s: `${m[i + 3] ? m[i + 3] + ' ' : ''}${w}`.replace(/^(a|an) /i, 'a ') };
+  }
+  const fsNm = f => f.pct ? `${f.pct}%` : f.a === 1 ? `1 ${FS_NAME[f.b][0]}` : `${f.a} ${FS_NAME[f.b][1]}`;
+  // b plates (2 rows past 5); o.n counters on each plate, o.pile counters still to share, o.ring the first k plates ringed, o.lab text on each plate
+  function fsPlates(b, o) {
+    o = o || {}; const per = Math.min(b, 5), rows = Math.ceil(b / 5), pw = 112, ph = 70, gx = 122, pileW = o.pile ? Math.min(o.pile, 8) * 26 + 30 : 0;
+    const W = Math.max(260, pileW + 20 + per * gx), y0 = 20; let s = '';
+    if (o.pile) { for (let i = 0; i < o.pile; i++) s += `<circle cx="${24 + (i % 8) * 26}" cy="${y0 + 20 + Math.floor(i / 8) * 26}" r="11" fill="${RED}" stroke="${INK}" stroke-width="1.4"/>`; }
+    const H = Math.max(y0 + rows * (ph + 26) + 10, o.pile ? y0 + 40 + Math.ceil(o.pile / 8) * 26 : 0);
+    for (let k = 0; k < b; k++) { const cx = pileW + 20 + (k % 5) * gx + pw / 2, cy = y0 + Math.floor(k / 5) * (ph + 26) + ph / 2, rg = o.ring && k < o.ring;
+      s += `<ellipse cx="${cx}" cy="${cy}" rx="${pw / 2}" ry="${ph / 2}" fill="#F3F5F8" stroke="${rg ? GOLD : '#9AA4B2'}" stroke-width="${rg ? 5 : 2.5}"/><ellipse cx="${cx}" cy="${cy}" rx="${pw / 2 - 12}" ry="${ph / 2 - 10}" fill="none" stroke="#C9D1DB" stroke-width="1.5"/>`;
+      const n = o.n || 0; for (let i = 0; i < n; i++) s += `<circle cx="${cx - (Math.min(n, 4) - 1) * 12 + (i % 4) * 24}" cy="${cy - (Math.ceil(n / 4) - 1) * 11 + Math.floor(i / 4) * 22}" r="10" fill="${RED}" stroke="${INK}" stroke-width="1.4"/>`;
+      if (o.lab) s += txt(cx, cy + 1, typeof o.lab === 'function' ? o.lab(k) : o.lab, { size: 24, fill: o.lab === '?' ? '#5F6B7A' : INK }); }
+    return qfBig(svg(W, H, s));
+  }
+  // a bar in b equal parts: o.shade the first k parts, o.top the label over the whole, o.over the label over the shaded parts, o.under(k) under each part, o.in(k) in each part
+  function fsBar(b, o) {
+    o = o || {}; const W = 640, x0 = 20, x1 = W - 20, pw = (x1 - x0) / b, top = o.over ? 96 : 60; let s = '';
+    s += `<path d="M${x0} ${top - 8}V${top - 20}H${x1}V${top - 8}" fill="none" stroke="${INK}" stroke-width="2.5"/>` + txt(W / 2, top - 38, o.top, { size: 24 });
+    if (o.over) { const xe = x0 + pw * o.shade; s += `<path d="M${x0} ${top + 4}V${top - 4}H${xe}V${top + 4}" fill="none" stroke="${GOLD}" stroke-width="3"/>`; }
+    const by = top + 12; if (o.over) { s = s.replace(/<path d="M20 (\d+)V(\d+)H620V\1"/, () => `<path d="M${x0} ${top - 56}V${top - 68}H${x1}V${top - 56}"`).replace(txt(W / 2, top - 38, o.top, { size: 24 }), txt(W / 2, top - 84, o.top, { size: 24 }));
+      s += txt(x0 + pw * o.shade / 2, top - 20, o.over, { size: 22, fill: '#6E4300' }); }
+    for (let k = 0; k < b; k++) { const x = x0 + k * pw, sh = o.shade && k < o.shade;
+      s += `<rect x="${x}" y="${by}" width="${pw}" height="64" fill="${sh ? '#FFE08A' : '#fff'}" stroke="${INK}" stroke-width="2.5"/>`;
+      const it = o.in ? o.in(k) : ''; if (it) s += txt(x + pw / 2, by + 33, it, { size: pw < 60 ? 16 : 22, fill: it === '?' ? '#5F6B7A' : INK });
+      const u = o.under ? o.under(k) : ''; if (u) s += txt(x + pw / 2, by + 88, u, { size: pw < 60 ? 13 : 18, w: 600, fill: '#5F6B7A' }); }
+    return svg(W, by + (o.under ? 104 : 80), s);
+  }
+  T.push({ id: 'fraction-of-set', match(t, ctx) {
+    ctx = ctx || {}; const quick = ctx.mode === 'quick', G = String(ctx.grade || (window.LESSON || {}).grade || '').toUpperCase(), low = /^(K|G?1)$/.test(G), cap = x => x.charAt(0).toUpperCase() + x.slice(1);
+    const lid = String((window.LESSON || {}).id || '').toLowerCase().replace(/_/g, '-');
+    if (/digit|place-value|powers-of-10|tenths|hundredths/.test(lid) && /\b(1\/10|one[- ]tenth|1 tenth)\b/i.test(t)) return null;   // 1 tenth of 600 in a place value lesson: powers of 10
+    if (/size of|halfway|arrow|of an? (liter|litre|meter|metre|kilogram|kilometer|mile|hour|day|week|year|pizza|cake)\b|\+|\d\s*\/\s*\d+\s*×|×\s*\d+\s*\/\s*\d|\bnot\b|true or false|\bcircle\b|explain|agree|\bsays?\b|which is (more|greater|less)|\bgreater\b|\bmore than\b|\bleft\b|\brest\b|\bremain|\bdecimal|\bshaded\b|\bshape\b|\bline\b|\bpie\b|\bchart\b|\btable\b|\d\.\d|\bratio\b|\bdiscount|\bincrease|\bdecrease|\bsale\b/i.test(t)) return null;
+    const fm = [...t.matchAll(new RegExp(FS_F + '\\s+(?:of|is)\\b', 'gi'))]; if (!fm.length) return null;
+    // one fraction; "Find 3/4 of 28. 1/4 of 28 = 3/4 of 28 =" (1 part first, same denominator) uses the biggest
+    const fr = fm.map(m => fsFrac(m, 1)); if (fr.some(g => !g || g.b !== fr[0].b || !g.pct !== !fr[0].pct)) return null;
+    const f0 = fr.reduce((p, q) => q.a > p.a ? q : p); if (f0.b < 2 || f0.a >= f0.b || f0.b > 10) return null;
+    if (fr.some(g => g.a !== f0.a && g.a !== 1)) return null;
+    const num = s => +String(s).replace(/,/g, ''), N_ = '(\\d{1,3}(?:,\\d{3})+|\\d+)', f = f0, fs = fsNm(f), fp = f.pct ? `${f.pct}%` : f.a === 1 && !/\//.test(f.s) ? f.s : `${f.a}/${f.b}`;
+    const nums = [...t.replace(/\bbase 10\b/gi, ' ').replace(new RegExp(FS_F, 'gi'), ' ').matchAll(/\d{1,3}(?:,\d{3})+|\d+/g)].map(x => num(x[0])).filter(v => v > 0);
+    const out = (make, see) => ({ type: 'fraction-of-set', make: quick ? [] : make, see: quick ? see.slice(0, 1) : see });
+    const partW = f.pct ? k => `${f.pct / f.a}%` : low ? () => '' : () => `1/${f.b}`;
+    function fsWhole(P) {
+      if (P % f.a) return null;
+      const make = [], see = [], big = P > 30 || f.b > 10 || !!f.pct;
+      if (f.a === 1) make.push({ text: big ? `Get ${f.b} ${f.pct ? 'cups' : 'plates'}. Make ${fmt(P)} on 1 ${f.pct ? 'cup' : 'plate'} with place value counters: that is ${fs}.` : `Get ${f.b} plates. Put ${P} ${P === 1 ? 'counter' : 'counters'} on 1 plate: that is ${fs}.`, pic: () => fsPlates(f.b, { ring: 1, lab: k => k ? '?' : fmt(P) }) });
+      else make.push({ text: big ? `Get ${f.b} ${f.pct ? 'cups' : 'plates'}. Share ${fmt(P)} onto ${f.a} of them with place value counters: that is ${fs}.` : `Get ${f.b} plates. Share ${P} counters onto ${f.a} plates: that is ${fs}.`, pic: () => fsPlates(f.b, { ring: f.a, lab: k => k < f.a ? '' : '?' }) });
+      const pl = f.pct ? ['cup', 'cups'] : ['plate', 'plates'], ot = f.b - f.a; make.push({ text: `Each ${pl[0]} holds the same. Fill the other ${ot === 1 ? pl[0] : `${ot} ${pl[1]}`} the same way.` }, { text: 'Count all of them. That is the whole.' });
+      see.push({ text: `Draw a bar in ${f.b} equal parts. ${f.a === 1 ? '1 part' : `${f.a} parts`} ${f.a === 1 ? 'is' : 'are'} ${fmt(P)}.`, pic: () => fsBar(f.b, { shade: f.a, over: fmt(P), top: '? the whole', under: partW, in: k => f.a === 1 && k === 0 ? fmt(P) : '' }) });
+      see.push({ text: f.a === 1 ? `Each part is ${fmt(P)}. How much ${f.b === 2 ? 'are both parts' : `are all ${f.b} parts`}?` : `Find 1 part: ${fmt(P)} ÷ ${f.a}. Then find all ${f.b} parts.` });
+      return out(make, see);
+    }
+    // ---- the whole from a part: "2/5 of a number is 6", "Half of a number is 5", "A fourth is 2. How many in all?", "1/3 of = 6", "50% of a number is 250"
+    let m = new RegExp(`${FS_F}\\s+(?:of (?:a number|the (?:number|whole|race|bottle|money)|=)\\s*(?:is|=)?|is)\\s*${N_}\\b`, 'i').exec(t);
+    if (m && (/\b(a number|whole|in all|how many in all|find the number|what is the number|of\s*=)/i.test(t) || /\bof\s*=\s*\d/.test(t))) {
+      if (new RegExp(`${FS_F}\\s+of\\s+${N_}(?![\\d,])`, 'i').test(t)) return null;   // a part and then a whole: two tasks
+      const P = num(m[6]); if (nums.some(v => ![P, 1, f.a, f.b, P / f.a, f.pct].includes(v))) return null;   // other numbers: only the steps (1 part: 6 ÷ 2, × 5)
+      return fsWhole(P);
+    }
+    // ---- a part of an amount: "Find 3/4 of 12", "A fourth of 16 is", "25% of 80", "eats 3/8 of the dates"
+    m = new RegExp(`${FS_F}\\s+of\\s+${N_}(?![\\d,])`, 'i').exec(t);
+    let N = m ? num(m[6]) : null;
+    if (!m) { if (!/\bof (the|them|it|her|his|their|a)\b/i.test(t)) return null; const u = [...new Set(nums)]; if (u.length !== 1) return null; N = u[0]; if (!/how many|how much|how long|how far|find|what is/i.test(t)) return null;
+      // "Sara has run 2/3 of a race. She has run 3,000 m. How long is the race?": the number is the part; find the whole
+      if (/how long is the|how much .* (full|whole)|how many .* there were|find the (whole|length)|in all|altogether/i.test(t) && !new RegExp(`\\b(?:has|have|had|is|are|holds?)\\s+${N_}\\b[^.]*\\.[^.]*${FS_F}\\s+of`, 'i').test(t)) return fsWhole(N); }
+    else if (new Set(nums.filter(v => v !== N)).size && !(new RegExp(`=\\s*${N_}?\\s*$`).test(t) && nums.filter(v => v !== N).every(v => v === N / f.b || v === N / f.b * f.a))) {
+      // "1/5 of 20 = 2/5 of 20 =" is fine; other numbers (12 ÷ 4 =, Each part holds tens) are fine when they come from N and b
+      if (nums.filter(v => v !== N).some(v => v !== f.b && v !== f.a && v !== N / f.b)) return null; }
+    if (!N || N % f.b || N > 100000) return null;
+    const each = N / f.b, small = N <= 30 && !f.pct, unit = f.a === 1, NN = fmt(N);
+    const make = [];
+    if (small) {
+      make.push({ text: `Take ${N} counters. Get ${f.b} plates: 1 plate for each ${f.pct ? 'part' : FS_NAME[f.b][0]}.`, pic: () => fsPlates(f.b, { pile: N }) });
+      make.push({ text: `Share the counters onto the plates, 1 at a time, until none are left.`, pic: () => fsPlates(f.b, { n: 1, pile: N - f.b }) });
+      make.push({ text: unit ? `Count the counters on 1 plate.` : `Ring ${f.a} plates. Count the counters on them.`, pic: unit ? null : () => fsPlates(f.b, { ring: f.a, lab: '' }) });
+    } else if (f.pct) {
+      make.push({ text: `Get ${f.b} cups: each cup is ${f.pct / f.a}%.`, pic: () => fsPlates(f.b, { lab: `${f.pct / f.a}%` }) });
+      make.push({ text: `Share ${NN} into the ${f.b} cups with place value counters. Exchange when you need to.` });
+      make.push({ text: unit ? `Count what is in 1 cup.` : `Ring ${f.a} cups. Count what is in them.` });
+    } else {
+      const b10 = /base 10/i.test(t) && N < 100;   // the card says base 10: ten rods and cubes
+      make.push({ text: b10 ? `Make ${NN} with ten rods and cubes. Get ${f.b} plates.` : `Make ${NN} with place value counters. Get ${f.b} plates.`, pic: () => fsPlates(f.b, {}) });
+      make.push({ text: b10 ? `Share the ten rods onto the plates first, then the cubes. Exchange 1 ten rod for 10 cubes when the rods do not share equally.` : `Share the counters onto the plates: the biggest place first. Exchange 1 for 10 of the next place when they do not share equally.` });
+      make.push({ text: unit ? `Count what is on 1 plate.` : `Ring ${f.a} plates. Count what is on them.` });
+    }
+    const see = [{ text: `Draw a bar for ${NN}. Split it into ${f.b} equal parts.`, pic: () => fsBar(f.b, { top: NN, under: partW }) }];
+    const dv = low ? `Share ${NN} into ${f.b} equal parts. How many in 1 part?` : `Find ${NN} ÷ ${f.b}.`;
+    if (unit) see.push({ text: `${cap(fp)} is 1 part. ${dv} Write it in each part.`, pic: () => fsBar(f.b, { top: NN, under: partW, shade: 1, in: k => k ? '' : '?' }) });
+    else see.push({ text: `${low ? `Find 1 part: share ${NN} into ${f.b} equal parts.` : `Find 1 part: ${NN} ÷ ${f.b}.`} ${cap(fp)} is ${f.a} parts: add ${f.a} parts.`, pic: () => fsBar(f.b, { top: NN, under: partW, shade: f.a, over: '?', in: k => k ? '' : '?' }) });
+    if (quick) return out([], [{ text: `Draw a bar for ${NN} in ${f.b} equal parts. ${cap(fp)} is ${unit ? '1 part' : `${f.a} parts`}. ${low ? 'How many in 1 part?' : `Find ${NN} ÷ ${f.b}${unit ? '' : ' first'}.`}`, pic: see[1].pic }]);
+    return out(make, see);
   } });
   /* ---------------------------------------------------------------- API */
   // the problem's own words (no answers, no buttons), as text
