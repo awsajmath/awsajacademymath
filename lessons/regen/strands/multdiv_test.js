@@ -394,29 +394,29 @@ const raw = {
     return { answer: [fmt(prod)], score: [c4(Math.max(...f))] };
   },
   multdiv_timesword(p) {
-    const cA = (a) => (a <= 5 ? 0 : a <= 10 ? 1 : a <= 25 ? 2 : 3), L = p.frame.split('\n'), ns = (p.prompt.match(/\d[\d,]*/g) || []).map(num);
+    const cB = (b) => (b <= 25 ? 0 : b <= 90 ? 1 : b <= 225 ? 2 : 3), L = p.frame.split('\n'), ns = (p.prompt.match(/\d[\d,]*/g) || []).map(num);
     let m;
     if ((m = /^([\d,]+) = n × ([\d,]+)$/.exec(L[0]))) {
       const B = num(m[1]), A = num(m[2]);
       check(L[1] === 'n = []' && /How many times as/.test(p.prompt) && ns.length === 2 && ns.includes(A) && ns.includes(B) && B % A === 0, 'multdiv_timesword: times: b = n × a');
-      return { answer: [String(B / A)], score: [cA(A)] };
+      return { answer: [String(B / A)], score: [cB(B)] };
     }
     if ((m = /^([\d,]+) = (\d+) × ([a-z])$/.exec(L[0]))) {
       const B = num(m[1]), M = +m[2];
       check(new RegExp('^' + m[3] + ' = ' + m[1] + ' ÷ ' + m[2] + ' = (QR \\[\\]|\\[\\]( [a-z]+)?)$').test(L[1]) && new RegExp('\\b' + M + ' times as').test(p.prompt) && ns[0] === B && B % M === 0, 'multdiv_timesword: smaller: b ÷ t');
-      return { answer: [fmt(B / M)], score: [cA(B / M)] };
+      return { answer: [fmt(B / M)], score: [cB(B)] };
     }
     if ((m = /^More: (?:QR )?([\d,]+) − (?:QR )?([\d,]+) = (?:QR )?\[\]$/.exec(L[0]))) {
       const B = num(m[1]), A = num(m[2]);
       check(L[1] === 'Times: ' + m[1] + ' ÷ ' + m[2] + ' = []' && ns[0] === B && ns[1] === A && B % A === 0, 'multdiv_timesword: more and times');
-      return { answer: [fmt(B - A), String(B / A)], score: [cA(A)] };
+      return { answer: [fmt(B - A), String(B / A)], score: [cB(B)] };
     }
     m = /^([a-z]) = \[\] × \[\]$/.exec(L[0]);
     const t = /\b(\d+) times as (?:many|much|long|tall)\b/.exec(p.prompt);
     check(m && t && ns.length === 2 && /\[\]/.test(L[1]), 'multdiv_timesword: bigger: t × a');
     if (!t) return { answer: [], score: [0] };
     const M = +t[1], A = ns[0] === M ? ns[1] : ns[0];
-    return { answer: [String(M), fmt(A), fmt(M * A)], score: [cA(A)] };
+    return { answer: [String(M), fmt(A), fmt(M * A)], score: [cB(M * A)] };
   },
   multdiv_twostep(p) {
     const L = p.frame.split('\n'), x = /^(\d+) × (\d+) = \[\]$/.exec(L[0]), y = /^\[\] − (\d+) = \[\]( [a-z]+)?$/.exec(L[1]);

@@ -236,13 +236,11 @@ def size_class(t, text):
         m = re.search(r"(\d+) times as", story)
         if len(ns) != 2:
             return {}
-        if m and re.search(r"(?:That is|It costs) \d+ times as much as", story):
-            a = max(ns) // int(m.group(1))
-        elif m:
-            a = [x for x in ns if x != int(m.group(1))][0] if len(set(ns)) == 2 else ns[0]
+        if m and not re.search(r"(?:That is|It costs) \d+ times as much as", story):
+            b = ns[0] * ns[1]  # bigger: the smaller amount and t (the answer is not in the story)
         else:
-            a = min(ns)
-        return {"c": 0 if a <= 5 else 1 if a <= 10 else 2 if a <= 25 else 3}
+            b = max(ns)  # how many times, smaller, more and times: the bigger amount is in the story
+        return {"c": 0 if b <= 25 else 1 if b <= 90 else 2 if b <= 225 else 3}
     if t == "multdiv_x5":
         g = nums(r"([\d,]+) × 5\b")
         return {"c": 0 if g[0] <= 9 else 1 if g[0] <= 30 else 2 if g[0] <= 99 else 3 if g[0] <= 999 else 4} if g else {}

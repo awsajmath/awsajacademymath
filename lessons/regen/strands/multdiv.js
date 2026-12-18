@@ -1345,14 +1345,15 @@
   // ---- 29. times as many in a story (G4 Multiplicative comparison: "A cat weighs 12 pounds. A dog weighs 4 times as much.")
   // params.kind: bigger (find the bigger amount: t × a), times (how many times as many: b = n × a), smaller (b is t times
   // as much as the smaller one: b ÷ t), moretimes (how many more? how many times as many?); params.ctx: count, money,
-  // length, height, weight (the lesson's own kind of amount). Tiers (c): the smaller amount a 2 to 5 (t up to 5), 6 to 10,
-  // 11 to 25, 26 to 99 (t 2 to 9). Story text: local names, riyals as QR beside the price, US customary units as the lessons.
+  // length, height, weight (the lesson's own kind of amount). Tiers (c), by the bigger amount b = t × a: up to 25 (a and t
+  // up to 5), 26 to 90 (times-table facts), 91 to 225 (a 11 to 25), 226 to 891 (a 26 to 99); t 2 to 9. Story text: local names, riyals as QR beside the price, US customary units as the lessons.
   var TW_COUNT = ['stickers', 'cards', 'marbles', 'shells', 'stamps', 'books', 'beads'];
   var TW_MONEY = [['pen', 'book'], ['ball', 'bike'], ['cup', 'lamp'], ['notebook', 'bag'], ['cap', 'jacket'], ['pencil', 'game']];
   var TW_LONG = { length: [['string', 'rope', 'feet', 'long'], ['ribbon', 'scarf', 'inches', 'long'], ['stick', 'pole', 'feet', 'long']],
     height: [['bush', 'tree', 'feet', 'tall'], ['box', 'shelf', 'inches', 'tall'], ['plant', 'wall', 'inches', 'tall']] };
   var TW_WEIGHT = [['cat', 'dog'], ['puppy', 'goat'], ['chick', 'lamb'], ['rabbit', 'sheep']];
-  var TW_TIERS = [{ c: 0, lo: 2, hi: 5, th: 5, simple: 1 }, { c: 1, lo: 6, hi: 10, th: 9, simple: 1 }, { c: 2, lo: 11, hi: 25, th: 9, simple: 1 }, { c: 3, lo: 26, hi: 99, th: 9, simple: 1 }];
+  var TW_TIERS = [{ c: 0, lo: 2, hi: 5, th: 5, blo: 4, bhi: 25, simple: 1 }, { c: 1, lo: 3, hi: 10, th: 9, blo: 26, bhi: 90, simple: 1 },
+    { c: 2, lo: 11, hi: 25, th: 9, blo: 91, bhi: 225, simple: 1 }, { c: 3, lo: 26, hi: 99, th: 9, blo: 226, bhi: 891, simple: 1 }];
   function an(w) { return /^[aeiou]/.test(w) ? 'an ' + w : 'a ' + w; }
   D.multdiv_timesword = {
     label: 'Times as many: word problem', grades: ['G4'],
@@ -1362,7 +1363,9 @@
       var kind = ['times', 'smaller', 'moretimes'].indexOf(P.kind) >= 0 ? P.kind : 'bigger';
       var ctx = ['money', 'length', 'height', 'weight'].indexOf(P.ctx) >= 0 ? P.ctx : 'count';
       if (kind === 'moretimes' && (ctx === 'length' || ctx === 'height')) ctx = 'count';
-      var a = ri(r, t.lo, t.hi), m = ri(r, 2, t.th), list = ctx === 'count' ? TW_COUNT : ctx === 'money' ? TW_MONEY : ctx === 'weight' ? TW_WEIGHT : TW_LONG[ctx];
+      var a, m;
+      do { a = ri(r, t.lo, t.hi); m = ri(r, 2, t.th); } while (a * m < t.blo || a * m > t.bhi);
+      var list = ctx === 'count' ? TW_COUNT : ctx === 'money' ? TW_MONEY : ctx === 'weight' ? TW_WEIGHT : TW_LONG[ctx];
       var n1 = storyName(r), n2 = storyName(r);
       while (n2 === n1) n2 = storyName(r);
       return { kind: kind, ctx: ctx, a: a, m: m, set: ri(r, 0, list.length - 1), n1: n1, n2: n2 };
