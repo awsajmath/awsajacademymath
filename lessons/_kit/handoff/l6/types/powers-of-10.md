@@ -147,3 +147,13 @@ Changed 18 Dec (design check fixes): G1-G2 are left out (no place value counter 
 | g5-solve-problems-with-multiplication | 5 | Check 5 | quick | 34 × 10 = |
 | g5-solve-problems-with-multiplication | 5 | Check 6 | quick | 6 × 100 = |
 | g5-understand-percentages | 5 | Check 5 | quick | 200 ÷ 100 = |
+
+Added 18 Dec (second design check): 5 missing-number problems (blanks-first facts in a row, "0.29 = ☐ ÷ 100", "☐ = 29 ÷ 10" after a missing start, "7 ÷ 10 = ☐, ☐ ÷ 10 = 0.8"). Count 144.
+
+| lesson | slide | part | mode | problem |
+|---|---|---|---|---|
+| g3-divide-a-1-digit-number-by-10 | 17 | You Do 3 ★★ | line | ★★ Find the missing numbers. 7 ÷ 10 = ÷ 10 = 0.8 |
+| g3-divide-a-1-digit-number-by-10 | 20 | Exit 1 | pill | Complete. 7 ÷ 10 = ÷ 10 = 0.8 |
+| g3-divide-a-1-or-2-digit-number-by-100 | 13 | You Do 2 ★★ | line | ★★ Find the missing numbers. ÷ 100 = 0.5 0.29 = ÷ 100 |
+| g3-divide-a-2-digit-number-by-10 | 23 | Extra Practice 3 ★★ | line | ★★ Find the missing numbers. ÷ 10 = 6.3 = 29 ÷ 10 |
+| g3-divide-by-10 | 24 | Extra Practice 6 ★★ | line | ★★ Find the missing number. ÷ 10 = 52 ÷ 10 = 9 |

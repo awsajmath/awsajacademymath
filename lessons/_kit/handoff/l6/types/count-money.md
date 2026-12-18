@@ -233,3 +233,14 @@ Changed 18 Dec (design check fixes, same 225 problems): "Circle coins that make 
 | g3-write-money-using-decimals | 23 | Extra Practice 3 ★★ | line | ★★ Draw notes and coins to show QR 6.46. |
 | g4-divide-by-10-100-and-1000 | 2 | Warm-up 4 | quick | MoneyFind the total: QR 5, QR 5, QR 1 and QR 1. |
 | g4-multiply-by-10-100-and-1000 | 2 | Warm-up 4 | quick | MoneyFind the total: QR 10, QR 5, QR 1 and QR 1. |
+
+Added 18 Dec (second design check): 6 problems, "QR 1 = dh" and "QR 5 and 8 dh = dh" (a conversion to dirhams). Count 231.
+
+| lesson | slide | part | mode | problem |
+|---|---|---|---|---|
+| g1-count-money-notes-and-coins-us-dollars-cents | 5 | Check 6 | quick | QR 1 = dh |
+| g1-find-change-us-dollars-cents | 5 | Check 5 | quick | QR 1 = dh |
+| g3-compare-amounts-of-money | 2 | Warm-up 2 | quick | MoneyQR 5 and 8 dh = dh |
+| g3-estimate-with-money-us-dollars-cents | 2 | Warm-up 2 | quick | MoneyQR 2 and 45 dh = dh |
+| g3-estimate-with-money-us-dollars-cents | 5 | Check 7 | quick | QR 3 and 40 dh = dh |
+| g3-lines-of-symmetry | 2 | Warm-up 3 | quick | MoneyQR 2 and 5 dh = dh |
