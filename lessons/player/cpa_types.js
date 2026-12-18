@@ -3,7 +3,7 @@
    steps, each with its own picture. A problem no template reads keeps the lines from its Concrete/visual card.
    Look: Tim's approved /mnt/project-files/large/L6/q/steps-make-see-write.png (given numbers in colored boxes: the first
    red, the second blue; moves in gold; the answer is never shaded).
-   Types built: make-10-to-add, number-bonds, times-table-array, count-sequence, shapes-2d, fraction-of-shape, add-sub-one-place, rounding, quick-fact, time-durations, fraction-of-set. */
+   Types built: make-10-to-add, number-bonds, times-table-array, count-sequence, shapes-2d, fraction-of-shape, add-sub-one-place, rounding, quick-fact, time-durations, fraction-of-set, count-money. */
 (function () {
   'use strict';
   if (window.AwsajCPATypes) return;
@@ -1487,6 +1487,177 @@
     if (quick) return out([], [{ text: `Draw a bar for ${NN} in ${f.b} equal parts. ${cap(fp)} is ${unit ? '1 part' : `${f.a} parts`}. ${low ? 'How many in 1 part?' : `Find ${NN} ÷ ${f.b}${unit ? '' : ' first'}.`}`, pic: see[1].pic }]);
     return out(make, see);
   } });
+  /* ---------------------------------------------------------------- count-money: count and make amounts of money (K-G5)
+     Qatari riyals: notes QR 1, 5, 10, 50, 100, 200, 500; coins 1, 5, 10, 25, 50 dh (100 dh = QR 1). The words say
+     "riyals" and "dirhams"; "QR" and "dh" stand only beside an amount. Kinds: total (how much money: the money is in the
+     words or in the card's picture), howmany (how many 25 dh coins make QR 1), make (coins or notes that make 35 dh).
+     Make it (always, K-G5: play money is the model): take the play money, put it in a row biggest first, touch and count
+     on (notes first, then the coins in dirhams). See it: the money drawn biggest first with a box under each one for the
+     total so far (only the first box filled); a number line of equal jumps for howmany; an empty bar to fill for make.
+     No step and no picture shows the total. */
+  const CM_NOTE = { 1: '#7B3FB5', 5: '#D9822B', 10: '#2E8B3E', 50: '#2F6DB5', 100: '#1D8A8A', 200: '#B8860B', 500: '#8E3B5A' };
+  const CM_W = { a: 1, an: 1, one: 1, two: 2, three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8, nine: 9, ten: 10 };
+  const cmN = s => CM_W[String(s).toLowerCase()] || +s;
+  const cmIsCoin = v => [1, 5, 10, 25, 50].includes(v), cmIsNote = q => !!CM_NOTE[q];
+  // an item: {dh: value in dirhams, note: bool}; label "QR 10" or "25 dh"
+  const cmLab = it => it.note ? `QR ${it.dh / 100}` : `${it.dh} dh`;
+  const cmWord = (it, n) => n > 10 ? `${n} ${it.note ? `notes of QR ${it.dh / 100}` : `coins of ${it.dh} dh`}` : it.note ? `${n === 1 ? 'a' : CM_NUMW(n)} QR ${it.dh / 100} note${n === 1 ? '' : 's'}` : `${n === 1 ? 'a' : CM_NUMW(n)} ${it.dh} dh coin${n === 1 ? '' : 's'}`;
+  const CM_NUMW = n => ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten'][n] || String(n);
+  // the money listed in the words, in order, or []
+  function cmFromText(t) {
+    const out = [], N = '(\\d+|a|an|one|two|three|four|five|six|seven|eight|nine|ten)';
+    const re = new RegExp(`\\b${N} (?:notes? of QR ?(\\d+)|coins? of (\\d+) ?dh|QR ?(\\d+) notes?|(\\d+) ?dh coins?)|QR ?(\\d+)(?! ?and \\d+ ?dh)(?! notes?)\\b|\\b(\\d+) ?dh\\b`, 'gi');
+    for (const m of t.matchAll(re)) {
+      if (m[1] != null) { const n = cmN(m[1]), q = +(m[2] || m[4] || 0), c = +(m[3] || m[5] || 0);
+        if (q) { if (!cmIsNote(q)) return []; for (let i = 0; i < n; i++) out.push({ dh: q * 100, note: true }); }
+        else { if (!cmIsCoin(c)) return []; for (let i = 0; i < n; i++) out.push({ dh: c, note: false }); } }
+      else if (m[6] != null) { const q = +m[6]; if (!cmIsNote(q)) return []; out.push({ dh: q * 100, note: true }); }
+      else { const c = +m[7]; if (!cmIsCoin(c)) return []; out.push({ dh: c, note: false }); } }
+    return out;
+  }
+  // the money in the card's own picture (notes are text "QR 10", coins a number then "dh"), or [] when there is none or more than one set
+  function cmFromPic(el) {
+    if (!el || !el.querySelectorAll) return [];
+    const svgs = [...el.querySelectorAll('svg')].filter(x => !(x.closest && x.closest('.cpa-pill, .cpa-chips, .ps-layer, .answer, button, .pm')) && !(x.parentElement && x.parentElement.closest && x.parentElement.closest('svg')));
+    if (svgs.length !== 1) return [];
+    const ts = [...svgs[0].querySelectorAll('text')].map(x => x.textContent.trim()), out = [];
+    for (let i = 0; i < ts.length; i++) {
+      let m = /^QR ?(\d+)$/.exec(ts[i]); if (m) { const q = +m[1]; if (!cmIsNote(q)) return []; out.push({ dh: q * 100, note: true }); continue; }
+      if (/^\d+$/.test(ts[i]) && ts[i + 1] === 'dh') { const c = +ts[i]; if (!cmIsCoin(c)) return []; out.push({ dh: c, note: false }); i++; continue; }
+      if (/^[A-D]$|^Box/.test(ts[i])) return [];   // two or more sets (A and B)
+    }
+    return out;
+  }
+  // one note or coin at (x, y) (its center); o.ring: gold ring (being counted)
+  function cmItem(it, x, y, o) {
+    o = o || {}; let s = '';
+    if (it.note) { const q = it.dh / 100, c = CM_NOTE[q] || '#555';
+      s += `<rect x="${x - 46}" y="${y - 28}" width="92" height="56" rx="6" fill="#fff" stroke="${o.ring ? GOLD : c}" stroke-width="${o.ring ? 5 : 3}"/><rect x="${x - 40}" y="${y - 22}" width="80" height="44" rx="4" fill="${c}" fill-opacity=".14"/>`;
+      s += txt(x, y - 4, String(q), { size: 26, w: 800, fill: c }) + txt(x, y + 17, q === 1 ? 'riyal' : 'riyals', { size: 13, w: 600, fill: c }); }
+    else { const r = it.dh >= 25 ? 32 : it.dh >= 5 ? 29 : 27;
+      s += `<circle cx="${x}" cy="${y}" r="${r}" fill="#eab98a" stroke="${o.ring ? GOLD : INK}" stroke-width="${o.ring ? 5 : 2.2}"/><circle cx="${x}" cy="${y}" r="${r - 7}" fill="#fff" fill-opacity=".4" stroke="${INK}" stroke-width="1"/>`;
+      s += txt(x, y - 4, String(it.dh), { size: it.dh >= 10 ? 21 : r < 28 ? 19 : 22, w: 800 }) + txt(x, y + 14, 'dh', { size: 11, w: 600 }); }
+    return s;
+  }
+  // a row of money; o.mixed: tilted and out of order (the play money before it is sorted); o.ring(i); o.boxes: a box under each
+  // for the total so far (o.first: the first box's text; o.restart: index where a new count starts, with its own first text)
+  function cmRow(items, o) {
+    o = o || {}; const per = Math.min(items.length, 8), gx = 112, rows = Math.ceil(items.length / per), rh = o.boxes ? 170 : 90, W = Math.max(300, per * gx + 30);
+    let s = defs;
+    items.forEach((it, i) => { const r = Math.floor(i / per), k = i % per, x = 30 + gx / 2 + k * gx, y = 50 + r * rh + (o.mixed ? [6, -8, 10, -4, 2, -10][i % 6] : 0);
+      const rot = o.mixed ? [-8, 6, -4, 9, -6, 4][i % 6] : 0;
+      s += `<g transform="rotate(${rot} ${x} ${y})">${cmItem(it, x, y, { ring: o.ring && o.ring(i) })}</g>`;
+      if (o.boxes) { const by = y + 100, first = i === 0 || i === o.restart, lab = i === 0 ? o.first : i === o.restart ? o.first2 : '';
+        s += `<rect x="${x - 37}" y="${by - 20}" width="74" height="40" rx="6" fill="#fff" stroke="${first ? INK : '#8893A0'}" stroke-width="2.4"/>` + (lab ? txt(x, by + 1, lab, { size: lab.length > 6 ? 17 : 21, w: 800 }) : '');
+        if (k > 0 && i !== o.restart) s += `<path d="M${x - gx + 20} ${by - 22}Q${x - gx / 2} ${by - 52} ${x - 20} ${by - 22}" fill="none" stroke="${GOLD}" stroke-width="3" marker-end="url(#cpaAh)"/>` + txt(x - gx / 2, by - 50, '+' + (it.note ? it.dh / 100 : it.dh), { size: 15, fill: '#6E4300' }); } });
+    return svg(W, 40 + rows * rh, s);
+  }
+  // a number line from 0 to top in jumps of st (units u: 'dh' or 'QR'); only the first jump drawn; tick labels empty but 0 and top
+  function cmJumps(top, st, u) {
+    const n = Math.round(top / st), W = 600, x0 = 50, X = i => x0 + i * (W - 2 * x0) / n, Y = 130, lb = v => u === 'QR' ? `QR ${v}` : `${v} dh`;
+    let s = defs + `<line x1="${x0 - 20}" x2="${W - x0 + 20}" y1="${Y}" y2="${Y}" stroke="${INK}" stroke-width="3"/>`;
+    for (let i = 0; i <= n; i++) s += `<line x1="${X(i)}" x2="${X(i)}" y1="${Y - 12}" y2="${Y + 12}" stroke="${INK}" stroke-width="${i === 0 || i === n ? 3.5 : 2.2}"/>`;
+    s += txt(X(0), Y + 38, lb(0), { size: 20 }) + txt(X(n), Y + 38, lb(top), { size: 20 });
+    const a = X(0), b = X(1), mx = (a + b) / 2;
+    s += `<path d="M${a} ${Y - 8}Q${mx} ${Y - 70} ${b} ${Y - 8}" fill="none" stroke="${GOLD}" stroke-width="4" marker-end="url(#cpaAh)"/>` + txt(mx, Y - 56, '+' + st, { size: 20, fill: '#6E4300' });
+    return svg(W, 200, s);
+  }
+  // an empty bar for an amount, with the coins (or notes) to choose from above it
+  function cmBar(total, kinds) {
+    const W = Math.max(520, kinds.length * 104 + 40); let s = '';
+    kinds.forEach((it, i) => { s += cmItem(it, 30 + 52 + i * 104, 50); });
+    s += `<rect x="30" y="110" width="${W - 60}" height="60" rx="6" fill="#fff" stroke="${INK}" stroke-width="3" stroke-dasharray="9 6"/>` + txt(W / 2, 140, total, { size: 26, w: 800 });
+    return svg(W, 190, s);
+  }
+  T.push({ id: 'count-money', match(t, ctx) {
+    ctx = ctx || {};
+    const tagEl = ctx.el && ctx.el.querySelector ? ctx.el.querySelector('.wtag') : null, tag = tagEl ? tagEl.textContent.trim() : '';
+    if (tag && t.startsWith(tag)) t = t.slice(tag.length).trim();   // "MoneyHow much money? ...": the Warm-up strand tag
+    t = t.replace(/^[★\s]+/, '');
+    if (!/\bQR\b|\bdh\b|riyal|dirham|coins?\b|notes?\b/i.test(t)) return null;
+    if (/\bbuys?\b|\bleft\b|\bspends?\b|\bpays?\b|how many dirhams|there are (?:QR|\d+ ?dh)|how many (?:coins|notes)\?/i.test(t)) return null;   // a fact (100 dh in QR 1), or how many notes there are (count-objects)
+    if (/true|false|\bsays?\b|who has|which|[<>]|missing|more to make|how much more|in columns|\bnow\b|gives?\b|altogether|in all\b|each box|\bconvert|costs?\b.*\bpay|change|spend|cheaper|\bcompare|order the|greater|greatest|smallest|worth (?:the )?most|worth more|worth less|odd one|is this|the value of|name each|hundred square|small square|decimal|chart|number line|=/i.test(t)) {
+      if (!/^(?:Count the money|How much money)\b[^=<>]*$/i.test(t) || /true|false|says|which/i.test(t)) return null; }
+    const G = String(ctx.grade || (window.LESSON || {}).grade || '').toUpperCase(), K = G === 'K', quick = ctx.mode === 'quick';
+    const fmtDh = v => v % 100 === 0 ? `QR ${v / 100}` : v > 100 ? `QR ${Math.floor(v / 100)} and ${v % 100} dh` : `${v} dh`;
+
+    // howmany: "How many 25 dh coins make QR 1?", "QR 10 is worth the same as how many QR 5 notes?", "One 25 dh coin is worth the same as how many 5 dh coins?", "A ticket costs 20 dirhams. How many 10 dh coins do you need?"
+    let hm = /how many (\d+) ?dh coins (?:make|do you need)|how many QR ?(\d+) notes/i.exec(t);
+    if (hm && /how many/i.test(t)) {
+      const small = hm[1] ? { dh: +hm[1], note: false } : { dh: +hm[2] * 100, note: true }; if (!(small.note ? cmIsNote(small.dh / 100) : cmIsCoin(small.dh))) return null;
+      const rest = t.replace(hm[0], ' '), tg = cmFromText(rest.replace(/\b(\d+) dirhams\b/i, '$1 dh'));
+      let top = null, topIt = null;
+      const tq = /make QR ?(\d+)\b/i.exec(t), tc = /costs? (\d+) (?:dirhams|dh)/i.exec(t);
+      if (tq) { top = +tq[1] * 100; topIt = cmIsNote(+tq[1]) ? { dh: top, note: true } : null; } else if (tc) { top = +tc[1]; topIt = null; }
+      else if (tg.length === 1) { top = tg[0].dh; topIt = tg[0]; }
+      if (!top || top <= small.dh || top % small.dh || top / small.dh > 20) return null;
+      const n = top / small.dh, u = small.note ? 'QR' : 'dh', st = small.note ? small.dh / 100 : small.dh, tp = small.note ? top / 100 : top;
+      const topW = topIt ? (topIt.note ? `a QR ${topIt.dh / 100} note` : `a ${topIt.dh} dh coin`) : `${top} dirhams`, topS = small.note ? `QR ${tp}` : `${tp} dh`;
+      const part = Array.from({ length: Math.min(2, n - 1) }, () => small);
+      const make = [
+        { text: topIt ? `Put ${topW} at the top.` : tq ? `QR ${tq[1]} is ${top} dh. Write ${top} dh at the top.` : `${topS} is the cost. Write ${topS} at the top.`, pic: () => topIt ? cmRow([topIt]) : svg(300, 90, box(150, 45, topS, INK, 28)) },
+        { text: `Under it, put ${small.note ? `QR ${st} notes` : `${st} dh coins`} one at a time. Count in ${st}s.`, pic: () => cmRow(part.concat([]), {}) },
+        { text: `Stop when you get to ${topS}. How many ${small.note ? 'notes' : 'coins'}?` }];
+      const see = [{ text: `Draw a number line from 0 to ${topS}. Draw jumps of ${st}. How many jumps make ${topS}?`, pic: () => cmJumps(tp, st, u) }];
+      return { type: 'count-money', make: quick ? [] : make, see };
+    }
+
+    // make: "Circle coins that make 35 dh", "Find 2 ways to make 40 dh", "Make QR 15 in 2 ways", "Draw coins to make QR 1. Use 3 coins.", "Show 70 dh a different way"
+    const mk = /\b(?:circle (?:the )?(coins|notes)(?: that)? (?:make|to make)|find (?:2|two) ways to make|make|draw (coins|notes|notes and coins) to (?:make|show)|show)\s+(QR ?\d+ and \d+ ?dh|QR ?\d+(?:\.\d\d)?|\d+ ?dh|\d+ dirhams)\b/i.exec(t);
+    if (mk && !/how much money|count the|find the total|write the amount/i.test(t)) {
+      if (/circle all|sets?\b/i.test(t)) return null;
+      const am = mk[3]; const qd = /^QR ?(\d+) and (\d+)/i.exec(am); let total = qd ? +qd[1] * 100 + +qd[2] : /^QR/i.test(am) ? Math.round(parseFloat(am.replace(/QR ?/i, '')) * 100) : parseInt(am, 10);
+      const what = (mk[1] || mk[2] || (total % 100 === 0 && total >= 100 && !/coins/i.test(t) ? 'notes' : 'coins')).toLowerCase();
+      const useN = /notes/.test(what), useC = /coins/.test(what) || !useN;
+      let kinds = [];
+      if (useN) [500, 200, 100, 50, 10, 5, 1].forEach(q => { if (q * 100 <= total) kinds.push({ dh: q * 100, note: true }); });
+      if (useC) [50, 25, 10, 5, 1].forEach(c => { if (c <= total) kinds.push({ dh: c, note: false }); });
+      kinds = kinds.slice(0, 8); if (!kinds.length || !total) return null;
+      const tot = fmtDh(total), two = /2 ways|two ways|different way/i.test(t), uc = /(?:use|circle|has|with) (\d+|two|three|four|five) (coins|notes)\b/i.exec(t);
+      const nm = useN && !useC ? 'notes' : useC && !useN ? 'coins' : 'notes and coins';
+      const make = [
+        { text: `Take play ${nm}: ${kinds.map(cmLab).join(', ')}.`, pic: () => cmRow(kinds) },
+        { text: `Start with the biggest one that is not more than ${tot}. Put it down.` },
+        { text: `How much more do you need to make ${tot}? Add the next ${useN && !useC ? 'note' : useC && !useN ? 'coin' : 'one'} that fits. Stop at ${tot}.` }];
+      if (uc) make.push({ text: `Count your ${uc[2]}. Use ${cmN(uc[1])} ${uc[2]} in all.` });
+      const see = [{ text: `Draw a bar for ${tot}. Fill it with ${nm}, the biggest first. Count on to check.`, pic: () => cmBar(tot, kinds) }];
+      if (two) see.push({ text: `Now find another way. Use smaller ${useN && !useC ? 'notes' : 'coins'} this time.` });
+      return { type: 'count-money', make: quick ? [] : make, see: quick ? see.slice(0, 1) : see };
+    }
+
+    // total: how much money
+    if (!/how much money|count the (?:money|coins|notes|\d+ ?dh coins|QR ?\d+ notes)|find the total|write the amount|count in \d+s\. find the total|count the coins in dirhams|count each/i.test(t)) return null;
+    if (/count each|\bsets?\b|circle|\bcosts?\b/i.test(t)) return null;
+    let items = cmFromText(t.replace(/\bQR\s*(?=and\b|$|\.|,)/g, ' '));
+    if (items.length < 2) { const pi = cmFromPic(ctx.el); if (pi.length >= 2 && (!items.length || pi.every(x => x.dh === items[0].dh && x.note === items[0].note))) items = pi; }   // "Count the 5 dh coins in 5s": the coins are in the picture
+    if (items.length < 2 || items.length > 12) return null;
+    const sorted = items.slice().sort((a, b) => b.dh - a.dh), notes = sorted.filter(x => x.note), coins = sorted.filter(x => !x.note);
+    const same = sorted.every(x => x.dh === sorted[0].dh), mixed = notes.length && coins.length, cdh = coins.reduce((a, x) => a + x.dh, 0);
+    // "a QR 10 note, a QR 5 note and four 25 dh coins"
+    const grp = []; sorted.forEach(it => { const g = grp[grp.length - 1]; if (g && g.it.dh === it.dh && g.it.note === it.note) g.n++; else grp.push({ it, n: 1 }); });
+    const list = grp.map(g => cmWord(g.it, g.n)), listS = list.length > 1 ? `${list.slice(0, -1).join(', ')} and ${list[list.length - 1]}` : list[0];
+    const inOrder = items.every((x, i) => x.dh === sorted[i].dh && x.note === sorted[i].note);
+    const make = [];
+    make.push({ text: `Take the play money: ${listS}.`, pic: () => cmRow(inOrder && !same ? items.slice().reverse() : items, { mixed: !same }) });   // play money comes mixed up
+    if (!same) make.push({ text: `Put them in a row, the biggest first.`, pic: () => cmRow(sorted) });
+    if (same) { const st = sorted[0].note ? sorted[0].dh / 100 : sorted[0].dh;
+      make.push({ text: st === 1 ? `Touch each ${sorted[0].note ? 'note' : 'coin'}. Count in 1s.` : `Touch each ${sorted[0].note ? 'note' : 'coin'}. Count in ${st}s.`, pic: () => cmRow(sorted, { ring: i => i === 0 }) }); }
+    else if (mixed) {
+      make.push({ text: `Count the notes first. Touch each note. Count on from QR ${notes[0].dh / 100}.`, pic: () => cmRow(sorted, { ring: i => i < notes.length }) });
+      make.push({ text: `Then count the coins in dirhams. Count on from ${coins[0].dh} dh.`, pic: () => cmRow(sorted, { ring: i => i >= notes.length }) });
+      if (cdh >= 100) make.push({ text: `100 dirhams make 1 riyal. Exchange 100 dh for QR 1.` });
+    } else make.push({ text: `Touch each one. Count on from ${cmLab(sorted[0])}.`, pic: () => cmRow(sorted, { ring: i => i === 0 }) });
+    const see = [];
+    if (mixed) see.push({ text: `Draw the notes, then the coins, the biggest first. Write the total so far under each. Start again at the coins.`,
+      pic: () => cmRow(sorted, { boxes: true, first: `QR ${notes[0].dh / 100}`, restart: notes.length, first2: `${coins[0].dh} dh` }) });
+    else see.push({ text: same ? `Draw the ${sorted[0].note ? 'notes' : 'coins'}. Count in ${sorted[0].note ? sorted[0].dh / 100 : sorted[0].dh}s. Write the total so far under each.` : `Draw the money, the biggest first. Write the total so far under each.`,
+      pic: () => cmRow(sorted, { boxes: true, first: cmLab(sorted[0]) }) });
+    if (mixed) see.push({ text: cdh >= 100 ? `Write the riyals and the dirhams. 100 dh is QR 1.` : `Write the riyals and the dirhams.` });
+    if (/2 ways/i.test(t)) see.push({ text: notes.length ? `Then write it all in dirhams. QR 1 is 100 dh.` : `Then write it in riyals and dirhams. 100 dh is QR 1.` });
+    if (quick) return { type: 'count-money', make: [], see: see.slice(0, 1) };
+    return { type: 'count-money', make: K || true ? make : [], see };
+  } });
+
   /* ---------------------------------------------------------------- API */
   // the problem's own words (no answers, no buttons), as text
   function words(el) {
