@@ -61,38 +61,37 @@
   "answer": "4 tens and 3 ones is 43."
  },
  "exit-0": {
-  "goal": "We find: the total cost of QR 4 and QR 5.",
+  "goal": "We find: QR 4 + QR 5 = ?",
   "steps": [
    "Draw a bar model. The parts are QR 4 and QR 5.",
-   "The whole is the total.",
-   "Start at the bigger amount, QR 5. Count on 4: 6, 7, 8, 9.",
-   "So the total cost is QR 9."
+   "The whole is the total cost.",
+   "Start at QR 5, the bigger price. Count on QR 4.",
+   "So QR 4 + QR 5 = QR 9. The total cost is QR 9."
   ],
-  "why": "Total cost means we put the 2 prices together, so we add.",
+  "why": "We put the prices together. That is adding.",
   "say": [
-   "Total cost means add.",
-   "Start at 5.",
-   "Count on 4: 9."
+   "Start at the bigger price.",
+   "Count on QR 4.",
+   "The total is QR 9."
   ],
   "answer": "QR 9",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the card's numbers."
  },
  "exit-1": {
-  "goal": "We find: how much more money Omar has than Sara.",
+  "goal": "We find: 30 dh − 22 dh = ?",
   "steps": [
-   "Draw a number line. Start at 22 dh.",
-   "Count up to 30 dh.",
-   "The jump is 8 dh. Check: 22 + 8 = 30.",
-   "So Omar has 8 dh more. 30 − 22 = 8."
+   "Draw a number line from 22 dh to 30 dh.",
+   "Jump from 22 dh to 30 dh. Count on: 23, 24, 25, 26, 27, 28, 29, 30.",
+   "So the jump is 8 dh. 30 − 22 = 8. Omar has 8 dh more."
   ],
-  "why": "How much more is the gap between the 2 amounts, so we count up from the smaller one.",
+  "why": "The difference is the gap from the smaller amount up to the bigger one.",
   "say": [
-   "How much more? Find the gap.",
-   "Count up from 22 to 30.",
+   "Start at 22 dh.",
+   "Count up to 30 dh.",
    "Omar has 8 dh more."
   ],
   "answer": "8 dh",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the card's numbers."
  },
  "pre-1": {
   "goal": "We find: how much money QR 5 and QR 2 make.",
@@ -111,52 +110,51 @@
   "answer": "QR 7"
  },
  "wedo-0": {
-  "goal": "We find: the total cost of QR 10 and QR 5.",
+  "goal": "We find: QR 10 + QR 5 = ?",
   "steps": [
    "Draw a bar model. The parts are QR 10 and QR 5.",
-   "The whole is the total.",
-   "Start at the bigger amount, QR 10.",
-   "Count on 5: 11, 12, 13, 14, 15.",
-   "So the total cost is QR 15."
+   "The whole is the total cost.",
+   "Start at QR 10, the bigger price. Count on QR 5.",
+   "So QR 10 + QR 5 = QR 15. The total cost is QR 15."
   ],
-  "why": "Total cost means we put the 2 prices together, so we add.",
+  "why": "We put the prices together. That is adding.",
   "say": [
-   "Total cost means add.",
-   "Start at 10.",
-   "10 and 5 is 15."
+   "Put the prices together.",
+   "Start at QR 10.",
+   "The total is QR 15."
   ],
   "answer": "QR 15"
  },
  "wedo-1": {
-  "goal": "We find: the total cost of 20 dh and 15 dh.",
+  "goal": "We find: 20 dh + 15 dh = ?",
   "steps": [
    "Draw a bar model. The parts are 20 dh and 15 dh.",
-   "The whole is the total.",
-   "Start at the bigger amount, 20 dh. 15 is 10 and 5.",
-   "Add 10: 20 + 10 = 30. Add 5: 30 + 5 = 35.",
-   "So the total cost is 35 dh."
+   "The whole is the total cost.",
+   "Start at 20 dh. 15 is 10 and 5.",
+   "Add the 10: 20 dh + 10 dh = 30 dh.",
+   "So 30 dh + 5 dh = 35 dh. The total cost is 35 dh."
   ],
-  "why": "Total cost means we put the 2 prices together, so we add.",
+  "why": "We add the tens, then the ones.",
   "say": [
-   "15 is 10 and 5.",
-   "20 and 10 is 30.",
-   "30 and 5 is 35."
+   "Start at 20 dh.",
+   "Add 10, then add 5.",
+   "The total is 35 dh."
   ],
   "answer": "35 dh"
  },
  "youdo-0": {
-  "goal": "We find: the total cost of QR 3 and QR 4.",
+  "goal": "We find: QR 3 + QR 4 = ?",
   "steps": [
    "Draw a bar model. The parts are QR 3 and QR 4.",
-   "The whole is the total.",
-   "Start at the bigger amount, QR 4. Count on 3: 5, 6, 7.",
-   "So the total cost is QR 7."
+   "The whole is the total cost.",
+   "Start at QR 4, the bigger price. Count on QR 3.",
+   "So QR 3 + QR 4 = QR 7. The total cost is QR 7."
   ],
-  "why": "Total cost means we put the 2 prices together, so we add.",
+  "why": "We put the prices together. That is adding.",
   "say": [
-   "Total cost means add.",
-   "Start at 4.",
-   "Count on 3: 7."
+   "Start at the bigger price.",
+   "Count on QR 3.",
+   "The total is QR 7."
   ],
   "answer": "QR 7"
  },
@@ -178,20 +176,69 @@
   "answer": "38 dh"
  },
  "youdo-6": {
-  "goal": "We find: how much money Huda has left.",
+  "goal": "We find: 20 dh + 15 dh, then 50 dh − that.",
   "steps": [
-   "Draw a bar model. The whole is 50 dh.",
-   "The parts are 20 dh, 15 dh and what is left.",
-   "First add the prices: 20 + 15 = 35. She spends 35 dh.",
-   "Count up from 35 dh to 50 dh: 15 dh. 50 − 35 = 15.",
-   "So Huda has 15 dh left."
+   "Draw a bar model. The whole is 50 dh, Huda's money.",
+   "The parts are the money spent and what is left.",
+   "Add the money spent: 20 dh + 15 dh = 35 dh.",
+   "Count up from 35 dh. Jump 5 dh to 40 dh.",
+   "Jump 10 dh from 40 dh to 50 dh.",
+   "So 5 dh + 10 dh = 15 dh. Huda has 15 dh left."
   ],
-  "why": "The 2 prices together are what she spends, and the rest of the 50 dh is left.",
+  "why": "First we find the money spent. Then we count up to the money at the start.",
   "say": [
-   "Step 1: add the prices.",
-   "Step 2: count up to 50.",
+   "Add the prices first.",
+   "Count up to 50 dh.",
    "15 dh is left."
   ],
-  "answer": "20 + 15 = 35 dh. 50 − 35 = 15 dh left."
+  "answer": "35 dh spent; 15 dh left"
+ },
+ "ido-0": {
+  "goal": "We find: QR 5 + QR 2 = ?",
+  "steps": [
+   "Draw a bar model. The parts are QR 5 and QR 2.",
+   "The whole is the total. It is the money Ali spends.",
+   "Start at QR 5, the bigger price. Count on QR 2.",
+   "So QR 5 + QR 2 = QR 7. Ali spends QR 7."
+  ],
+  "why": "We put the prices together. That is adding.",
+  "say": [
+   "Put the prices together.",
+   "Start at QR 5.",
+   "Ali spends QR 7."
+  ],
+  "answer": "QR 7"
+ },
+ "wedo-2": {
+  "goal": "We find: 50 dh − 20 dh = ?",
+  "steps": [
+   "Draw a number line. Write 50 dh at the end.",
+   "Huda spends 20 dh. Jump back 20 dh.",
+   "Jump back 10 dh to 40 dh, then 10 dh more.",
+   "So 50 dh − 20 dh = 30 dh. Huda has 30 dh left."
+  ],
+  "why": "Spending takes money away. We take the money spent away.",
+  "say": [
+   "Start at 50 dh.",
+   "Jump back 20 dh.",
+   "30 dh is left."
+  ],
+  "answer": "30 dh"
+ },
+ "youdo-4": {
+  "goal": "We find: QR 6 + QR 3 = ?",
+  "steps": [
+   "Draw a bar model. The parts are QR 6 and QR 3.",
+   "The whole is the total.",
+   "Start at QR 6, the bigger price. Count on QR 3.",
+   "So QR 6 + QR 3 = QR 9. Circle QR 9."
+  ],
+  "why": "We put the prices together. That is adding.",
+  "say": [
+   "Put the prices together.",
+   "Count on QR 3.",
+   "Circle QR 9."
+  ],
+  "answer": "QR 9"
  }
 }

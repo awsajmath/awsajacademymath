@@ -125,5 +125,21 @@
    "Double 18 is 36."
   ],
   "answer": "Double 18 is 36."
+ },
+ "youdo-3": {
+  "goal": "We find: QR 10 − QR 5.99 = ?",
+  "steps": [
+   "Draw a number line from QR 5.99 to QR 10.",
+   "Jump from QR 5.99 to QR 6: 1 dh. That is QR 0.01.",
+   "Jump from QR 6 to QR 10: QR 4.",
+   "So QR 0.01 + QR 4 = QR 4.01."
+  ],
+  "why": "QR 5.99 is close to QR 6. Counting up is quicker than taking away.",
+  "say": [
+   "Jump 1 dh to QR 6.",
+   "Then QR 4 to QR 10.",
+   "QR 4.01."
+  ],
+  "answer": "QR 0.01 + QR 4 = QR 4.01"
  }
 }

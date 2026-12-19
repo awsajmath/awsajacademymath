@@ -352,18 +352,17 @@
   "answer": "30,000. In 3,500 the 3 is worth 3,000. The 0 holds the thousands place."
  },
  "warm-1": {
-  "goal": "We find: the total of QR 25 and QR 12.",
+  "goal": "We find: QR 25 + QR 12 = ?",
   "steps": [
-   "Draw a bar model. The parts are QR 25 and QR 12.",
-   "The whole is the total.",
-   "Ones: 5 + 2 = 7. Tens: 20 + 10 = 30.",
-   "So the total is QR 37."
+   "Add the tens: QR 20 + QR 10 = QR 30.",
+   "Add the ones: QR 5 + QR 2 = QR 7.",
+   "So QR 30 + QR 7 = QR 37."
   ],
-  "why": "The parts together make the whole, so we add them.",
+  "why": "We add the tens, then the ones.",
   "say": [
-   "Add the ones.",
-   "Add the tens.",
-   "It is QR 37."
+   "Tens first.",
+   "Then the ones.",
+   "QR 37."
   ],
   "answer": "QR 37"
  },

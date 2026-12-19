@@ -341,5 +341,21 @@
    "500 − 125 = 375."
   ],
   "answer": "500 − 125 = 375."
+ },
+ "warm-2": {
+  "goal": "We find: the change from QR 5 for QR 3 and 40 dh.",
+  "steps": [
+   "Count up from QR 3 and 40 dh to QR 5.",
+   "Jump from QR 3 and 40 dh to QR 4: 60 dh.",
+   "Jump from QR 4 to QR 5: QR 1.",
+   "So the jumps make QR 1 and 60 dh. That is the change."
+  ],
+  "why": "Change is the gap from the price up to the money paid.",
+  "say": [
+   "Coins to the next riyal.",
+   "Then a note to QR 5.",
+   "QR 1 and 60 dh."
+  ],
+  "answer": "QR 1 and 60 dh"
  }
 }

@@ -135,5 +135,22 @@
    "QR 2.50 × 4 = QR 10."
   ],
   "answer": "QR 2.50 × 4 = QR 10."
+ },
+ "youdo-4": {
+  "goal": "We find: 8 × QR 4.50 = ?",
+  "steps": [
+   "Draw a bar model with 8 equal parts. Each part is QR 4.50.",
+   "Multiply the riyals: 8 × QR 4 = QR 32.",
+   "Multiply the dirhams: 8 × 50 dh = 400 dh.",
+   "Exchange each 100 dh for QR 1. 400 dh is QR 4.",
+   "So QR 32 + QR 4 = QR 36. 8 packets cost QR 36."
+  ],
+  "why": "Each one costs the same. Equal parts mean we multiply.",
+  "say": [
+   "8 equal parts.",
+   "400 dh make QR 4.",
+   "8 packets cost QR 36."
+  ],
+  "answer": "QR 36"
  }
 }

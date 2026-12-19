@@ -163,5 +163,19 @@
   ],
   "answer": "There are 2 equal groups of 5.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "warm-1": {
+  "goal": "We find: 10 dh + 10 dh + 5 dh = ?",
+  "steps": [
+   "Start at 10 dh. Count on 10 dh: 20 dh.",
+   "So 20 dh + 5 dh = 25 dh."
+  ],
+  "why": "We start with the biggest coin, then count on the rest.",
+  "say": [
+   "Start with the 10s.",
+   "10, 20.",
+   "25 dh."
+  ],
+  "answer": "25 dh"
  }
 }

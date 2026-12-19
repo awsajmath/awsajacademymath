@@ -249,5 +249,20 @@
    "6/5 = 1 1/5."
   ],
   "answer": "6/5 = 1 1/5."
+ },
+ "warm-3": {
+  "goal": "We find: 2 × QR 3, then the change from QR 10.",
+  "steps": [
+   "Find the total cost: 2 × QR 3 = QR 6.",
+   "Count up from QR 6 to QR 10: 7, 8, 9, 10.",
+   "So the jump is QR 4. The change is QR 4."
+  ],
+  "why": "First we find the total cost. Then we count up to the money paid.",
+  "say": [
+   "2 waters cost QR 6.",
+   "Count up to QR 10.",
+   "The change is QR 4."
+  ],
+  "answer": "QR 4"
  }
 }

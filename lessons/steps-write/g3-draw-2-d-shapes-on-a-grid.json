@@ -183,17 +183,17 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "warm-2": {
-  "goal": "We find: QR 5 − QR 1 and 50 dh.",
+  "goal": "We find: QR 5 − QR 1 and 50 dh = ?",
   "steps": [
-   "Draw a number line from QR 1 and 50 dh to QR 5.",
-   "Jump 50 dh to QR 2. Jump QR 3 from QR 2 to QR 5.",
-   "Add the jumps: QR 3 and 50 dh.",
-   "So QR 5 − QR 1 and 50 dh is QR 3 and 50 dh."
+   "Count up from QR 1 and 50 dh to QR 5.",
+   "Jump from QR 1 and 50 dh to QR 2: 50 dh.",
+   "Jump from QR 2 to QR 5: QR 3.",
+   "So the jumps make QR 3 and 50 dh."
   ],
-  "why": "Counting up from the smaller amount finds the difference.",
+  "why": "QR 1 is 100 dh. We count up to the next riyal, then in riyals.",
   "say": [
-   "I count up to QR 2.",
-   "Then I count to QR 5.",
+   "Coins to the next riyal.",
+   "Then notes to QR 5.",
    "QR 3 and 50 dh."
   ],
   "answer": "QR 3 and 50 dh"

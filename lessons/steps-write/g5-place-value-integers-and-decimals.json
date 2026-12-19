@@ -289,18 +289,17 @@
   "answer": "6,451,309 rounds to 6,450,000."
  },
  "warm-3": {
-  "goal": "We find: the total of QR 2.50 and QR 1.25.",
+  "goal": "We find: QR 2.50 + QR 1.25 = ?",
   "steps": [
-   "Write the amounts in a chart: riyals and dirhams.",
-   "Add the dirhams: 50 + 25 = 75 dh.",
-   "Add the riyals: 2 + 1 = 3 riyals.",
-   "So the total is QR 3.75."
+   "Add the riyals: QR 2 + QR 1 = QR 3.",
+   "Add the dirhams: 50 dh + 25 dh = 75 dh.",
+   "So the total is QR 3 and 75 dh: QR 3.75."
   ],
-  "why": "We add riyals to riyals and dirhams to dirhams.",
+  "why": "Riyals add to riyals. Dirhams add to dirhams.",
   "say": [
-   "Riyals to riyals.",
-   "Dirhams to dirhams.",
-   "The total is QR 3.75."
+   "Add the riyals.",
+   "Add the dirhams.",
+   "QR 3.75."
   ],
   "answer": "QR 3.75"
  }

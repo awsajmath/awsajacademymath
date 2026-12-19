@@ -307,19 +307,17 @@
   "answer": "(4, 4), (6, 4), (6, 6), (4, 6)"
  },
  "warm-3": {
-  "goal": "We find: the total of 35 dh and 50 dh.",
+  "goal": "We find: 35 dh + 50 dh = ?",
   "steps": [
-   "Draw a bar model. The parts are 35 dh and 50 dh.",
-   "The whole is the total.",
-   "Add the tens: 30 + 50 = 80.",
-   "Add the ones: 80 + 5 = 85.",
-   "So the total is 85 dh."
+   "Add the tens: 30 dh + 50 dh = 80 dh.",
+   "Add the ones: 5 dh.",
+   "So 80 dh + 5 dh = 85 dh."
   ],
-  "why": "We add the tens, then the ones, like any 2-digit numbers.",
+  "why": "We add the tens, then the ones.",
   "say": [
-   "Add the tens.",
-   "Then add the ones.",
-   "35 and 50 is 85."
+   "Tens first.",
+   "Then 5 more.",
+   "85 dh."
   ],
   "answer": "85 dh"
  }

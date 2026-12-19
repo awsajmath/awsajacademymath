@@ -114,18 +114,17 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "warm-2": {
-  "goal": "We find: the total of QR 25 and QR 50.",
+  "goal": "We find: QR 25 + QR 50 = ?",
   "steps": [
-   "Draw a bar model. The parts are QR 25 and QR 50.",
-   "The whole is the total.",
-   "Ones: 5. Tens: 20 + 50 = 70.",
-   "So the total is QR 75."
+   "Add the tens: QR 20 + QR 50 = QR 70.",
+   "Add the ones: QR 5.",
+   "So QR 70 + QR 5 = QR 75."
   ],
-  "why": "The parts together make the whole, so we add them.",
+  "why": "We add the tens, then the ones.",
   "say": [
-   "Add the ones.",
-   "Add the tens.",
-   "It is QR 75."
+   "2 tens and 5 tens.",
+   "Then 5 more.",
+   "QR 75."
   ],
   "answer": "QR 75"
  }

@@ -300,20 +300,21 @@
   "answer": "The missing note is QR 1."
  },
  "youdo-7": {
-  "goal": "We find: how much money Ahmed has now.",
+  "goal": "We find: QR 5 and 20 dh + QR 1 and 30 dh = ?",
   "steps": [
-   "Add the riyals: 5 + 1 = 6.",
-   "Add the dirhams: 20 + 30 = 50.",
-   "50 dh is less than 100, so no exchange.",
+   "Draw a bar model. One part is QR 5 and 20 dh.",
+   "The other part is QR 1 and 30 dh. The whole is the total.",
+   "Add the riyals: QR 5 + QR 1 = QR 6.",
+   "Add the dirhams: 20 dh + 30 dh = 50 dh.",
    "So Ahmed has QR 6 and 50 dh now."
   ],
-  "why": "QR 5 + QR 1 = QR 6, and 20 dh + 30 dh = 50 dh.",
+  "why": "Riyals add to riyals. Dirhams add to dirhams.",
   "say": [
-   "Riyals: 5 + 1 = 6.",
-   "Dirhams: 20 + 30 = 50.",
+   "Add the riyals.",
+   "Add the dirhams.",
    "QR 6 and 50 dh."
   ],
-  "answer": "Ahmed has QR 6 and 50 dh now."
+  "answer": "QR 6 and 50 dh"
  },
  "exit-1": {
   "goal": "We find: the missing note.",

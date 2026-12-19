@@ -16,17 +16,17 @@
   "answer": "9 + 6 = 15."
  },
  "warm-2": {
-  "goal": "We find: the total.",
+  "goal": "We find: 25 dh + 5 dh = ?",
   "steps": [
-   "The parts are 25 dh and 5 dh. The whole is the total.",
-   "Add the parts: 25 + 5 = 30.",
-   "So the total is 30 dh."
+   "Start at 25 dh, the bigger amount.",
+   "Count on 5 dh.",
+   "So 25 dh + 5 dh = 30 dh."
   ],
-  "why": "The whole is the two parts put together.",
+  "why": "We start at the bigger amount and count on.",
   "say": [
-   "Put the parts together.",
-   "25 + 5 = 30.",
-   "The total is 30 dh."
+   "Start at 25 dh.",
+   "Count on 5.",
+   "30 dh."
   ],
   "answer": "30 dh"
  },

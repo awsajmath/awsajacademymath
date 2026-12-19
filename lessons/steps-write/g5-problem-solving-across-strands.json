@@ -92,18 +92,17 @@
   "answer": "8 × 7 = 56."
  },
  "youdo-0": {
-  "goal": "We find: how much money Ali has left.",
+  "goal": "We find: QR 20 − QR 4.75 = ?",
   "steps": [
-   "The whole is QR 20. One part is QR 4.75.",
-   "Count up from QR 4.75. Jump QR 0.25 to QR 5.00.",
-   "Jump QR 15 from QR 5.00 to QR 20.",
-   "Add the jumps: QR 15 and QR 0.25 make QR 15.25.",
-   "So QR 15.25 is left."
+   "Draw a number line from QR 4.75 to QR 20.",
+   "Jump from QR 4.75 to QR 5: 25 dh.",
+   "Jump from QR 5 to QR 20: QR 15.",
+   "So the jumps make QR 15 and 25 dh. QR 15.25 is left."
   ],
-  "why": "Counting up from the price to QR 20 gives what is left.",
+  "why": "What is left is the gap from the money spent up to the money at the start.",
   "say": [
-   "Left means subtract.",
-   "I count up to QR 20.",
+   "Coins to the next riyal.",
+   "Then notes to QR 20.",
    "QR 15.25 is left."
   ],
   "answer": "QR 15.25"
@@ -212,5 +211,58 @@
    "24 ÷ 3 = 8."
   ],
   "answer": "The mean is 8 (24 ÷ 3 = 8)."
+ },
+ "ido-0": {
+  "goal": "We find: 3 × QR 12.50, then the change from QR 50.",
+  "steps": [
+   "Draw a bar model. The whole is QR 50, the money paid.",
+   "Find the cost: 3 × QR 12.50. Riyals: 3 × QR 12 = QR 36.",
+   "Dirhams: 3 × 50 dh = 150 dh, or QR 1.50. The cost is QR 37.50.",
+   "Count up. Jump from QR 37.50 to QR 38: 50 dh.",
+   "Jump from QR 38 to QR 50: QR 12.",
+   "So the jumps make QR 12 and 50 dh. Sara's change is QR 12.50."
+  ],
+  "why": "First we find the total cost. Then we count up to the money paid.",
+  "say": [
+   "3 books cost QR 37.50.",
+   "Count up to QR 50.",
+   "The change is QR 12.50."
+  ],
+  "answer": "QR 12.50"
+ },
+ "youdo-3": {
+  "goal": "We find: QR 50 ÷ 4 = ?",
+  "steps": [
+   "Draw a bar model: QR 50 in 4 equal parts.",
+   "Share the riyals: QR 50 ÷ 4 = QR 12, with QR 2 left over.",
+   "Exchange the QR 2 left over for 200 dh.",
+   "Share the dirhams: 200 dh ÷ 4 = 50 dh.",
+   "So each friend gets QR 12 and 50 dh: QR 12.50."
+  ],
+  "why": "Share equally means each part is the same. The riyals left over are exchanged for dirhams.",
+  "say": [
+   "Share the riyals.",
+   "Exchange QR 2 for 200 dh.",
+   "QR 12.50 each."
+  ],
+  "answer": "QR 12.50"
+ },
+ "exit-0": {
+  "goal": "We find: 3 × QR 7.50 = ?",
+  "steps": [
+   "Draw a bar model with 3 equal parts. Each part is QR 7.50.",
+   "Multiply the riyals: 3 × QR 7 = QR 21.",
+   "Multiply the dirhams: 3 × 50 dh = 150 dh.",
+   "150 dh is QR 1 and 50 dh. Exchange 100 dh for QR 1.",
+   "So QR 21 + QR 1 = QR 22. 3 tickets cost QR 22.50."
+  ],
+  "why": "Each one costs the same. Equal parts mean we multiply.",
+  "say": [
+   "3 equal parts.",
+   "Multiply riyals, then dirhams.",
+   "QR 22.50."
+  ],
+  "answer": "QR 22.50",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the card's numbers."
  }
 }

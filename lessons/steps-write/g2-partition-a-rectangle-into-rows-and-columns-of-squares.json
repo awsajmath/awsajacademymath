@@ -114,5 +114,20 @@
   ],
   "answer": "The area is 12 squares.",
   "note": "The squares are only in the card's picture; the counts are taken from the guide and key."
+ },
+ "warm-2": {
+  "goal": "We find: 10 dh + 10 dh + 5 dh + 1 dh = ?",
+  "steps": [
+   "Start at 10 dh. Count on 10 dh: 20 dh.",
+   "Count on 5 dh: 25 dh.",
+   "So 25 dh + 1 dh = 26 dh. That is 26 dirhams."
+  ],
+  "why": "We start with the biggest coin, then count on the rest.",
+  "say": [
+   "Start with the 10s.",
+   "20, then 25.",
+   "26 dirhams."
+  ],
+  "answer": "26 dirhams"
  }
 }

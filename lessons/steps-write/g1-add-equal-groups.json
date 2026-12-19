@@ -183,5 +183,20 @@
    "4 groups of 3."
   ],
   "answer": "4 equal groups of 3"
+ },
+ "warm-3": {
+  "goal": "We find: 10 dh + 5 dh + 1 dh = ?",
+  "steps": [
+   "Start at 10 dh, the biggest amount.",
+   "Count on 5 dh: 15 dh.",
+   "So 15 dh + 1 dh = 16 dh. That is 16 dirhams."
+  ],
+  "why": "We start with the biggest coin, then count on the rest.",
+  "say": [
+   "Start with the biggest coin.",
+   "10, then 15.",
+   "16 dirhams."
+  ],
+  "answer": "16 dirhams"
  }
 }

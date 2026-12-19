@@ -222,5 +222,19 @@
    "59 − 33 = 26."
   ],
   "answer": "59 − 33 = 26."
+ },
+ "warm-2": {
+  "goal": "We find: 10 dh + 10 dh + 5 dh = ?",
+  "steps": [
+   "Start at 10 dh. Count on 10 dh: 20 dh.",
+   "So 20 dh + 5 dh = 25 dh. That is 25 dirhams."
+  ],
+  "why": "We start with the biggest coin, then count on the rest.",
+  "say": [
+   "Count the 10s.",
+   "10, 20.",
+   "25 dirhams."
+  ],
+  "answer": "25 dirhams"
  }
 }

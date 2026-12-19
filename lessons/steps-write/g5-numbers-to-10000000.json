@@ -340,19 +340,18 @@
   "answer": "hundred thousands and ten thousands. Without the zeros the 2 moves to the wrong place (fifty-two thousand)."
  },
  "warm-3": {
-  "goal": "We find: the total of QR 4.75 and QR 2.50.",
+  "goal": "We find: QR 4.75 + QR 2.50 = ?",
   "steps": [
-   "Write the amounts in a chart: riyals and dirhams.",
-   "Add the dirhams: 75 + 50 = 125 dh.",
-   "125 dh is 1 riyal 25 dirhams. Make QR 1.",
-   "Add the riyals: 4 + 2 + 1 = 7 riyals.",
-   "So the total is QR 7.25."
+   "Add the riyals: QR 4 + QR 2 = QR 6.",
+   "Add the dirhams: 75 dh + 50 dh = 125 dh.",
+   "125 dh is QR 1 and 25 dh. Exchange 100 dh for QR 1.",
+   "So QR 6 + QR 1 = QR 7. The total is QR 7.25."
   ],
-  "why": "100 dirhams make 1 riyal, so we exchange 100 of the dirhams for QR 1.",
+  "why": "100 dh make QR 1. We exchange 100 dh for a QR 1 note.",
   "say": [
-   "100 dirhams make QR 1.",
-   "75 and 50 is 125.",
-   "The total is QR 7.25."
+   "Add the riyals.",
+   "125 dh is QR 1.25.",
+   "QR 7.25."
   ],
   "answer": "QR 7.25"
  },

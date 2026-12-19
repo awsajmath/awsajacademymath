@@ -31,5 +31,20 @@
    "356 + 248 = 604."
   ],
   "answer": "356 + 248 = 604."
+ },
+ "warm-0": {
+  "goal": "We find: QR 5 + QR 1 + QR 1 = ?",
+  "steps": [
+   "Start at QR 5, the biggest amount.",
+   "Count on QR 1: QR 6.",
+   "So QR 6 + QR 1 = QR 7."
+  ],
+  "why": "We start with the biggest note, then count on the rest.",
+  "say": [
+   "Start with QR 5.",
+   "Count on 1, then 1.",
+   "QR 7."
+  ],
+  "answer": "QR 7"
  }
 }

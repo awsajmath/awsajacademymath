@@ -46,17 +46,17 @@
   "answer": "5 × 4 = 20."
  },
  "warm-3": {
-  "goal": "We find: the total.",
+  "goal": "We find: 50 dh + 25 dh = ?",
   "steps": [
-   "The parts are 50 dh and 25 dh. The whole is the total.",
-   "Add the parts: 50 + 25 = 75.",
-   "So the total is 75 dh."
+   "Start at 50 dh, the bigger amount.",
+   "Count on 20 dh: 60, 70.",
+   "So 70 dh + 5 dh = 75 dh."
   ],
-  "why": "The whole is the two parts put together.",
+  "why": "We add the values of the coins, not how many coins there are.",
   "say": [
-   "Put the parts together.",
-   "50 + 25 = 75.",
-   "The total is 75 dh."
+   "Start at 50 dh.",
+   "60, 70, then 5 more.",
+   "75 dh."
   ],
   "answer": "75 dh"
  },

@@ -174,5 +174,21 @@
    "3 fourths = 6 eighths."
   ],
   "answer": "3/4 = 6/8."
+ },
+ "warm-3": {
+  "goal": "We find: the change from QR 50 for QR 37.",
+  "steps": [
+   "Count up from QR 37 to QR 50.",
+   "Jump from QR 37 to QR 40: QR 3.",
+   "Jump from QR 40 to QR 50: QR 10.",
+   "So QR 3 + QR 10 = QR 13. The change is QR 13."
+  ],
+  "why": "Change is the gap from the price up to the money paid.",
+  "say": [
+   "Count up to 40.",
+   "Then count up to 50.",
+   "The change is QR 13."
+  ],
+  "answer": "QR 13"
  }
 }

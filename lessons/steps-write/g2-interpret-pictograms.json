@@ -164,5 +164,19 @@
    "40 − 15 = 25."
   ],
   "answer": "40 − 15 = 25."
+ },
+ "warm-3": {
+  "goal": "We find: 25 dh + 25 dh + 10 dh = ?",
+  "steps": [
+   "Start at 25 dh. Count on 25 dh: 50 dh.",
+   "So 50 dh + 10 dh = 60 dh."
+  ],
+  "why": "We start with the biggest coin, then count on the rest.",
+  "say": [
+   "Two 25s make 50.",
+   "10 more.",
+   "60 dh."
+  ],
+  "answer": "60 dh"
  }
 }

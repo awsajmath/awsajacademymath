@@ -227,5 +227,19 @@
    "63 − 27 = 36."
   ],
   "answer": "63 − 27 = 36."
+ },
+ "warm-1": {
+  "goal": "We find: 25 dh + 25 dh + 10 dh = ?",
+  "steps": [
+   "Start at 25 dh. Count on 25 dh: 50 dh.",
+   "So 50 dh + 10 dh = 60 dh. That is 60 dirhams."
+  ],
+  "why": "We start with the biggest coin, then count on the rest.",
+  "say": [
+   "Two 25s make 50.",
+   "10 more.",
+   "60 dirhams."
+  ],
+  "answer": "60 dirhams"
  }
 }

@@ -133,5 +133,21 @@
    "612 − 347 = 265."
   ],
   "answer": "612 − 347 = 265."
+ },
+ "warm-0": {
+  "goal": "We find: QR 20 − QR 7 = ?",
+  "steps": [
+   "Count up from QR 7 to QR 20.",
+   "Jump from QR 7 to QR 10: QR 3.",
+   "Jump from QR 10 to QR 20: QR 10.",
+   "So QR 3 + QR 10 = QR 13. QR 13 is left."
+  ],
+  "why": "What is left is the gap from the money spent up to the money at the start.",
+  "say": [
+   "Count up to 10.",
+   "Then count up to 20.",
+   "QR 13 is left."
+  ],
+  "answer": "QR 13"
  }
 }

@@ -174,19 +174,21 @@
   "answer": "0.81 + 0.19 = 1 and 0.99 + 0.01 = 1."
  },
  "youdo-6": {
-  "goal": "We find: how much money Joud has left.",
+  "goal": "We find: QR 1 − QR 0.45 = ?",
   "steps": [
-   "QR 1 is 100 dirhams.",
-   "QR 0.45 is 45 dirhams.",
-   "Count on from 45 to 50, then in 10s to 100.",
-   "So QR 0.55 is left."
+   "QR 0.45 is 45 dh. QR 1 is 100 dh.",
+   "Draw a number line from QR 0.45 to QR 1.",
+   "Jump from QR 0.45 to QR 0.50: 5 dh.",
+   "Jump from QR 0.50 to QR 1: 50 dh.",
+   "So 5 dh + 50 dh = 55 dh. Joud has QR 0.55 left."
   ],
-  "why": "45 dirhams and 55 dirhams make QR 1.",
+  "why": "QR 1 is 100 dh. Money bonds to QR 1 are bonds to 100.",
   "say": [
-   "QR 1 is 100 dirhams.",
-   "45 and 55 make 100."
+   "QR 1 is 100 dh.",
+   "45 and 55 make 100.",
+   "QR 0.55 is left."
   ],
-  "answer": "Joud has QR 0.55 left."
+  "answer": "QR 0.55"
  },
  "exit-0": {
   "goal": "We find: 0.34 + ? = 1, as a decimal and as fractions.",

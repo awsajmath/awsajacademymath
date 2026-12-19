@@ -194,23 +194,21 @@
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
  },
  "exit-1": {
-  "goal": "We find: the cost of 5 bottles.",
+  "goal": "We find: 5 × QR 1.09 = ?",
   "steps": [
-   "Draw a bar: 5 equal parts. Each part is QR 1.09.",
-   "The parts are all the same: multiply 1.09 by 5.",
-   "Hundredths: 9 × 5 = 45. Write 5, exchange 4 tenths.",
-   "Tenths: 0 × 5 = 0. 0 + 4 = 4.",
-   "Ones: 1 × 5 = 5. Point under the point.",
-   "So 5 bottles cost QR 5.45."
+   "Draw a bar model with 5 equal parts. Each part is QR 1.09.",
+   "Multiply the riyals: 5 × QR 1 = QR 5.",
+   "Multiply the dirhams: 5 × 9 dh = 45 dh.",
+   "So 5 bottles cost QR 5 and 45 dh. With a point, that is QR 5.45."
   ],
-  "why": "We know one part and the whole is missing, so we multiply.",
+  "why": "Each one costs the same. Equal parts mean we multiply.",
   "say": [
-   "The whole is unknown.",
-   "So I multiply.",
-   "5 bottles cost QR 5.45."
+   "5 equal parts.",
+   "Multiply riyals, then dirhams.",
+   "QR 5.45."
   ],
-  "answer": "QR 1.09 × 5 = QR 5.45. 5 bottles cost QR 5.45.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "answer": "QR 5.45",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the card's numbers."
  },
  "youdo-2": {
   "goal": "We find: how much Hamad saved each week.",
@@ -229,5 +227,23 @@
    "Hamad saved QR 3.33."
   ],
   "answer": "QR 16.65 ÷ 5 = QR 3.33. Hamad saved QR 3.33 each week."
+ },
+ "wedo-2": {
+  "goal": "We find: 5 × QR 3.29, then the change from QR 20.",
+  "steps": [
+   "Draw a bar model. The whole is QR 20, the money paid.",
+   "Find the cost: 5 × QR 3.29. Riyals: 5 × QR 3 = QR 15.",
+   "Dirhams: 5 × 29 dh = 145 dh, or QR 1.45. The cost is QR 16.45.",
+   "Count up. Jump from QR 16.45 to QR 17: 55 dh.",
+   "Jump from QR 17 to QR 20: QR 3.",
+   "So the jumps make QR 3 and 55 dh. Saad gets QR 3.55 change."
+  ],
+  "why": "First we find the total cost. Then we count up to the money paid.",
+  "say": [
+   "5 comics cost QR 16.45.",
+   "Count up to QR 20.",
+   "The change is QR 3.55."
+  ],
+  "answer": "QR 16.45; QR 3.55"
  }
 }

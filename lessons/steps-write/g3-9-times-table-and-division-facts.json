@@ -32,18 +32,17 @@
  "warm-2": {
   "goal": "We find: QR 1 + 50 dh + 25 dh = ?",
   "steps": [
-   "The note is QR 1.",
-   "Add the coins: 50 dh + 25 dh = 75 dh.",
-   "75 dh is less than QR 1, so keep them apart.",
+   "The riyals: one note of QR 1.",
+   "Add the dirhams: 50 dh + 25 dh = 75 dh. That is less than 100 dh.",
    "So the total is QR 1 and 75 dh."
   ],
-  "why": "QR 1 is 100 dh. The coins add 75 dh more.",
+  "why": "We add the riyals, then the dirhams. 75 dh is less than QR 1.",
   "say": [
    "The note is QR 1.",
    "The coins make 75 dh.",
    "QR 1 and 75 dh."
   ],
-  "answer": "The total is QR 1 and 75 dh."
+  "answer": "QR 1 and 75 dh"
  },
  "warm-3": {
   "goal": "We find: the next number after 6, 12, 18.",

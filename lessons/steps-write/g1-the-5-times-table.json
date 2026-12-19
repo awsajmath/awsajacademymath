@@ -313,22 +313,20 @@
   "answer": "6 × 5 = 4 × 5 + 2 × 5. Both are 30."
  },
  "youdo-6": {
-  "goal": "We find: how much change Jassim gets.",
+  "goal": "We find: 4 × 5 dh, then the change from 50 dh.",
   "steps": [
-   "We know: 1 sandwich costs 5 dh. Jassim buys 4.",
-   "Find the cost: 4 × 5.",
-   "Count in 5s, 4 times: 5, 10, 15, 20. That is 20 dh.",
-   "Jassim pays 50 dh. Take away: 50 − 20 = 30.",
-   "So Jassim gets 30 dh change."
+   "Draw a bar model. The whole is 50 dh, the money paid.",
+   "Find the cost: 4 × 5 dh. Count in 5s: 5, 10, 15, 20.",
+   "The cost is 20 dh. Count up to 50 dh in jumps of 10 dh.",
+   "So 3 jumps of 10 dh make 30 dh. Jassim gets 30 dh change."
   ],
-  "why": "4 sandwiches cost 20 dh, and 50 − 20 = 30.",
+  "why": "First we find the total cost. Then we count up to the money paid.",
   "say": [
-   "Multiply, then take away.",
-   "4 × 5 = 20.",
-   "50 − 20 = 30.",
-   "Jassim gets 30 dirhams change."
+   "4 sandwiches cost 20 dh.",
+   "Count up to 50 dh.",
+   "The change is 30 dh."
   ],
-  "answer": "Jassim gets 30 dirhams change."
+  "answer": "30 dh"
  },
  "youdo-7": {
   "goal": "We decide: is Asma right that 5 × 7 = 30?",
