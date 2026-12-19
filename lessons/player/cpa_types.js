@@ -14274,6 +14274,68 @@
     }
     return true;
   }
+  // base ten in the site's colors (tk.css): ones red, tens yellow, hundreds blue, unit lines in the edge color
+  const SDE_B10 = [{ f: '#e8352e', e: '#6e1210' }, { f: '#ffd21f', e: '#7a5c00' }, { f: '#3d8be0', e: '#123e6e' }];
+  // this block's copy of pvPic (take away only): cnt[k] items in column k, base ten (o.blocks) or place value counters.
+  // o.gone {k, m, hide}: the last m crossed out ("take m", or "take" when hide); o.gave [places]: "1 exchanged"; o.shade k: that
+  // column in gold; o.fix {nc: [blocks of 10 per column], rows}: one chart size for every step of a problem. A crossed rod gets
+  // one X at its middle.
+  function sdePv(cnt, o) {
+    o = o || {}; const n = cnt.length, blk = !!o.blocks, fx = o.fix || {}, BR = '#6E4300';
+    const cw0 = n >= 5 ? 50 : 38, L = k => blk ? (k === 0 ? { w: 30, h: 30, c: 2 } : k === 1 ? { w: 20, h: 104, c: 5 } : { w: 44, h: 44, c: 2 }) : { w: cw0, h: cw0, c: 2 };
+    const bw = k => { const l = L(k); return l.c * l.w; };
+    const ncol = k => Math.max(1, (fx.nc || [])[k] || 1, Math.ceil(cnt[k] / 10)), CW = k => Math.max(112, ncol(k) * (bw(k) + 14) + 18);
+    const rowsH = k => { const l = L(k), c = Math.max(cnt[k], ((fx.rows || [])[k]) || 0), r = Math.min(Math.ceil(Math.min(c, 10) / l.c), Math.ceil(10 / l.c)); return Math.max(r, 1) * l.h; };
+    const top = 46, inner = Math.max(...cnt.map((_, k) => rowsH(k))) + 22 + 30, H = top + inner + 8;
+    const xs = []; let x = 10; for (let k = n - 1; k >= 0; k--) { xs[k] = x; x += CW(k); } const W = x + 10;
+    let s = defs;
+    for (let k = n - 1; k >= 0; k--) {
+      const x0 = xs[k], w = CW(k), l = L(k), cb = SDE_B10[Math.min(k, 2)];
+      s += `<rect x="${x0}" y="${top}" width="${w}" height="${inner}" fill="${o.shade === k ? '#FFF3C4' : '#fff'}" stroke="${o.shade === k ? GOLD : INK}" stroke-width="${o.shade === k ? 4 : 2}"/>` +
+        `<rect x="${x0}" y="${top - 38}" width="${w}" height="38" fill="${PBG[k]}" stroke="${INK}" stroke-width="2"/>` + txt(x0 + w / 2, top - 18, PHD[k], { size: 22, fill: PCOL[k] });
+      const used = Math.max(1, Math.ceil(cnt[k] / 10)), gx = x0 + (w - (used * bw(k) + (used - 1) * 14)) / 2;
+      for (let i = 0; i < cnt[k]; i++) {
+        const b = Math.floor(i / 10), j = i % 10, cx = gx + b * (bw(k) + 14) + (j % l.c) * l.w, cy = top + 12 + Math.floor(j / l.c) * l.h;
+        const gone = o.gone && o.gone.k === k && i >= cnt[k] - o.gone.m;
+        const fill = gone ? '#fff' : blk ? cb.f : PCOL[k], st = gone ? MUTE : blk ? cb.e : INK, sw = blk ? 2 : 1.6, dash = gone ? 'stroke-dasharray="4 3"' : '', ul = gone ? MUTE : cb.e;
+        if (blk) {
+          if (k === 0) s += `<rect x="${cx + 2}" y="${cy + 2}" width="${l.w - 4}" height="${l.h - 4}" fill="${fill}" stroke="${st}" stroke-width="${sw}" ${dash}/>`;
+          else if (k === 1) { s += `<rect x="${cx + 2}" y="${cy + 2}" width="${l.w - 4}" height="${l.h - 4}" fill="${fill}" stroke="${st}" stroke-width="${sw}" ${dash}/>`;
+            for (let c = 1; c < 10; c++) s += `<line x1="${cx + 2}" x2="${cx + l.w - 2}" y1="${cy + 2 + c * (l.h - 4) / 10}" y2="${cy + 2 + c * (l.h - 4) / 10}" stroke="${ul}" stroke-width="1"/>`; }
+          else { s += `<rect x="${cx + 2}" y="${cy + 2}" width="${l.w - 4}" height="${l.h - 4}" fill="${fill}" stroke="${st}" stroke-width="${sw}" ${dash}/>`;
+            for (let c = 1; c < 10; c++) s += `<path d="M${cx + 2 + c * 4} ${cy + 2}V${cy + l.h - 2}M${cx + 2} ${cy + 2 + c * 4}H${cx + l.w - 2}" stroke="${ul}" stroke-width="0.7"/>`; }
+        } else {
+          const r = l.w / 2 - 3, lab = fmt(10 ** k), fs = lab.length <= 2 ? 15 : lab.length <= 3 ? 12 : lab.length <= 5 ? (n >= 5 ? 12 : 9) : 10;
+          s += `<circle cx="${cx + l.w / 2}" cy="${cy + l.h / 2}" r="${r}" fill="${fill}" stroke="${st}" stroke-width="${sw}" ${dash}/>` + (gone ? '' : txt(cx + l.w / 2, cy + l.h / 2 + 1, lab, { size: fs, fill: '#fff' }));
+        }
+        if (gone) { const hx = l.w / 2 - 4, hy = blk && k === 1 ? 14 : l.h / 2 - 4, mx = cx + l.w / 2, my = cy + l.h / 2;
+          s += `<path d="M${mx - hx} ${my - hy}L${mx + hx} ${my + hy}M${mx + hx} ${my - hy}L${mx - hx} ${my + hy}" stroke="${GOLD}" stroke-width="4" stroke-linecap="round"/>`; }
+      }
+      if (o.gone && o.gone.k === k) s += txt(x0 + w / 2, top + inner - 14, o.gone.hide ? 'take' : `take ${o.gone.m}`, { size: 18, fill: BR });
+      if (o.gave && o.gave.includes(k)) s += txt(x0 + w / 2, top + inner - 14, '1 exchanged', { size: 15, fill: BR });
+    }
+    return svg(W, H, s);
+  }
+  // this block's copy of csChart, the column method in a place value chart (o.mk, o.hi, o.ask as there), with o.lead: the top
+  // columns where the answer has no digit get no answer box (and no new 0 above a crossed out leading 1)
+  function sdeChart(a, b, n, o) {
+    o = o || {}; const cw = n >= 6 ? 70 : 76, x0 = 64, W = x0 + n * cw + 20, hd = 12, r1 = 52, ch = 150, ln = r1 + ch, r3 = ln + 10, H = r3 + 66;
+    const da = dgt(a, n), db = dgt(b, n), la = ndig(a), lb = ndig(b), hi = o.hi || [], mk = o.mk || {}, BR = '#6E4300', ld = o.lead ? ndig(a - b) : n;
+    const cross = (x, y, w) => `<line x1="${x - w}" y1="${y + 16}" x2="${x + w}" y2="${y - 16}" stroke="${BR}" stroke-width="3.5" stroke-linecap="round"/>`;
+    let s = '';
+    for (let k = n - 1, c = 0; k >= 0; k--, c++) { const x = x0 + c * cw, on = hi.includes(k), cx = x + cw / 2, nv0 = mk[k] || [], nv = k >= ld && nv0[nv0.length - 1] === 0 ? nv0.slice(0, -1) : nv0, gone = nv0.length > 0;
+      s += `<rect x="${x}" y="${hd}" width="${cw}" height="40" fill="${PBG[k]}" stroke="${INK}" stroke-width="2"/>` + txt(cx, hd + 21, PHD[k], { size: 22, fill: PCOL[k] });
+      s += `<rect x="${x}" y="${r1}" width="${cw}" height="${ch}" fill="${on ? '#FFF3C4' : '#fff'}" stroke="${on ? GOLD : INK}" stroke-width="${on ? 4 : 2}"/>`;
+      if (k < la) { s += txt(cx, r1 + 72, da[k], { size: 38, w: 800, fill: gone ? '#C9A0A0' : RED }); if (gone) s += cross(cx, r1 + 72, 14); }
+      if (nv.length) { const parts = nv.map(String), tw = parts.reduce((p, q) => p + q.length * 13 + 8, -8); let px = cx - tw / 2;
+        parts.forEach((v, i) => { const w = v.length * 13; s += txt(px + w / 2, r1 + 26, v, { size: 24, w: 800, fill: i === parts.length - 1 ? BR : '#B89A70' });
+          if (i < parts.length - 1) s += cross(px + w / 2, r1 + 26, w / 2 + 2).replace(/stroke-width="3.5"/, 'stroke-width="2.5"'); px += w + 8; }); }
+      if (k < lb) s += txt(cx, r1 + 124, db[k], { size: 38, w: 800, fill: BLUE });
+      if (k < ld) { s += `<rect x="${x + 10}" y="${r3 + 4}" width="${cw - 20}" height="52" rx="6" fill="#fff" stroke="${INK}" stroke-width="2.4"/>`;
+        if (o.ask) s += txt(cx, r3 + 31, '?', { size: 32, w: 800, fill: GOLD }); } }
+    s += txt(x0 - 26, r1 + 124, '−', { size: 40, w: 800 }) + `<line x1="${x0 - 46}" x2="${x0 + n * cw}" y1="${ln}" y2="${ln}" stroke="${INK}" stroke-width="4"/>`;
+    return svg(W, H, s);
+  }
   T.push({ id: 'subtract-2-digit-exchange', match(t, ctx) {
     ctx = ctx || {};
     const G = String(ctx.grade || (window.LESSON || {}).grade || '').toUpperCase(), quick = ctx.mode === 'quick', L = String((window.LESSON || {}).id || '').toLowerCase().replace(/_/g, '-');
@@ -14284,6 +14346,9 @@
     const all = (ctx.el ? cmdWords(ctx.el) : t) || t;
     let w = all.replace(/★/g, ' ').replace(/[“”]/g, '"').replace(/\s+([.,?:!])/g, '$1').replace(/\s+/g, ' ').trim();
     w = w.replace(/^(Subtract \d-digit numbers|Subtraction \(\d-digit\)|Subtract 1s|Subtraction facts|Column subtraction|Add and subtract|Subtraction|Subtract)(?=\d)/, '');   // the Warm-up tag, run into the sum
+    // "Talal works out 23 − 7 with base 10. "I do not have enough ones!" Write the answer. 23 − 7 =": the same sum told twice
+    const works = /^[A-Z][a-z]+ works out (\d+) − (\d+) with base 10\. "I do not have enough ones!" Write the answer\. /.exec(w);
+    if (works) w = w.slice(works[0].length);
     if (/[×÷<>□"]|\d\.\d|\d\/\d/.test(w)) return null;
     const N = '(\\d{1,3}(?:,\\d{3})+|\\d+)', pn = s => +s.replace(/,/g, '');
     const SUB = new RegExp(`(^|[^\\d,.])${N} ?− ?${N}(?![\\d,]*\\d|\\.\\d)`, 'g');
@@ -14294,6 +14359,7 @@
     if (rd) { if (e && (e.a !== rd[0] || e.b !== rd[1])) return null; e = { a: rd[0], b: rd[1] }; }
     if (!e) return null;
     const { a, b } = e, u = a % 10, v1 = b % 10;
+    if (works && (+works[1] !== a || +works[2] !== b)) return null;
     // the scaffolds that only restate given numbers, each checked against the sum
     const cut = (re, ok) => { const m = re.exec(w); if (!m) return null; if (!ok(m)) return false; w = w.replace(m[0], ' '); return m; };
     const chain = cut(/(?:^|\s)(\d+) − (\d) = (\d*0) − (\d) =/, m => +m[1] === a && +m[2] === u && +m[3] === a - u && +m[4] === b - u && b < 10);   // 43 − 3 = 40 − 4 =
@@ -14326,11 +14392,13 @@
     if (uniq.length > 1 && (quick || chain || split || splitW || onesS || hide || only || diff || mk1 || rd)) return null;
     const lineCard = ctx.el && ctx.el.querySelectorAll ? csSvgs(ctx.el).some(S => [...S.querySelectorAll('text')].some(x => /^[−-]\d+$/.test(x.textContent.trim()) || +x.textContent.trim() === a - u)) : false;
     if (!sdePics(ctx.el, a, b)) return null;
-    const lineW = (uniq.length === 1 || (/1-?digit-from|1s-across/.test(L) && uniq.every(z => z.b < 10 && z.a % 10))) && (/jumps|number line|Take the ones first/.test(all) || chain || split || splitW || lineCard || (uniq.length > 1 && /1-?digit-from|1s-across/.test(L)));
-    if (lineW && (b > 9 || !u || /column|base 10|counters|place value chart/.test(all))) return null;
+    const qLine = quick && uniq.length === 1 && b < 10 && !/column/i.test(all);   // a quick fact with a 1-digit number: the card's jump back
+    const lineW = qLine || (uniq.length === 1 || (/1-?digit-from|1s-across/.test(L) && uniq.every(z => z.b < 10 && z.a % 10))) && (/jumps|number line|Take the ones first/.test(all) || chain || split || splitW || lineCard || (uniq.length > 1 && /1-?digit-from|1s-across/.test(L)));
+    if (lineW && !qLine && (b > 9 || !u || /column|base 10|counters|place value chart/.test(all))) return null;
     if (!lineW && b < 10 && !quick && !/^G[12]$/.test(G)) return null;
     const n = ndig(a), da = dgt(a, n), db = dgt(b, n), lb = ndig(b), A = fmt(a), B = fmt(b);
-    const blocks = /^G[12]$/.test(G) || /base (10|ten)/i.test(all), useB = blocks && !/counters|place value chart/i.test(all);
+    const cardMk = ((ctx.card || {}).make || []).join(' ');   // the card's own tool: place value counters stay counters unless the problem says base 10
+    const blocks = /^G[12]$/.test(G) || /base (10|ten)/i.test(all), useB = blocks && !/counters|place value chart/i.test(all) && !(/place value counters/i.test(cardMk) && !/base (10|ten)/i.test(all));
     const P1 = useB ? ['cube', 'ten rod', 'hundred flat'] : PL1, PC = useB ? ['cubes', 'ten rods', 'hundred flats'] : PLC;
     const tool = useB ? 'base ten' : 'place value counters', cap = x => x.charAt(0).toUpperCase() + x.slice(1);
     const unit = (k, m) => `${m} ${m === 1 ? P1[k] : PC[k]}`, orL = x => x.length > 1 ? `${x.slice(0, -1).join(', ')} or ${x[x.length - 1]}` : x[0];
@@ -14344,37 +14412,45 @@
     if (!exs.length) return null;
     const others = uniq.slice(1).map(z => `${fmt(z.a)} − ${fmt(z.b)}`), then = others.length ? ` Then do ${cmdList(others)} the same way.` : '';
     const kind = lineW ? 'line-ones' : exs.some(c => c.chain.length > 1) ? 'across-zero' : exs.length === 1 ? 'one-exchange' : 'more-exchanges';
-    // Make it: the first number only, then a column at a time
+    const show = !!(split || splitW || chain || lineCard) || !/Complete/.test(all);   // the number line: false when the card asks for the jump sizes
+    // Make it: the first number only, then a column at a time; every chart of the problem the same size
+    const fix = { nc: [], rows: [] }, shown = [], P = (cc, o) => { shown.push(cc.slice()); return () => sdePv(cc, Object.assign({ blocks: useB, fix }, o || {})); };
     const parts = []; for (let k = n - 1; k >= 0; k--) if (da[k]) parts.push(unit(k, da[k]));
-    const make = [{ text: `Make ${A} with ${tool}: ${cmdList(parts)}. Do not make ${B}.`, pic: () => pvPic(da.slice(), { blocks: useB }) }];
-    const cnt = da.slice(); let first = true;
-    work.filter(c => c.m > 0 || c.chain.length).forEach(c => {
-      const k = c.k, lead = first ? `Take away ${B}. Start with the ${PC[k]}. ` : ''; first = false;
-      if (c.chain.length) { const none = []; for (let z = k + 1; z < c.chain[0]; z++) none.push(PC[z]);
-        c.chain.forEach((g, z) => { cnt[g] -= 1; cnt[g - 1] += 10; const cc = cnt.slice();
-          const pre = !z ? `${lead}${c.top ? `There are not enough ${PC[k]} to take away ${c.m}.` : `There are no ${PC[k]}.`}${none.length ? ` There are no ${orL(none)} either.` : ''} ` : 'Then ';
-          make.push({ text: `${pre}${z ? 'e' : 'E'}xchange 1 ${P1[g]} for 10 ${PC[g - 1]}.`, pic: () => pvPic(cc, { blocks: useB, gave: [g] }) }); });
-        const cc = cnt.slice(); make.push({ text: `Take away ${unit(k, c.m)}.`, pic: () => pvPic(cc, { blocks: useB, gone: { k, m: c.m } }) }); }
-      else { const cc = cnt.slice(); make.push({ text: `${lead}Take away ${unit(k, c.m)}.`, pic: () => pvPic(cc, { blocks: useB, gone: { k, m: c.m } }) }); }
-      cnt[k] -= c.m; });
-    make.push({ text: `Count what is left in each column.${then}` });
+    const make = [{ text: `Make ${A} with ${tool}: ${cmdList(parts)}. Do not make ${B}.`, pic: P(da.slice()) }];
     if (lineW) {   // the number line way: take away the ones first, then exchange and take away the rest
-      const c0 = da.slice(), r = b - u, c1 = da.slice(); c1[0] = 0; c1[1] -= 1; const c2 = c1.slice(); c2[0] = 10;
-      make.splice(1, make.length - 1, { text: `Take away ${B}. Take away the ${unit(0, u)} first.`, pic: () => pvPic(c0, { blocks: useB, gone: { k: 0, m: u } }) },
-        { text: `There are no ${PC[0]} left. Exchange 1 ${P1[1]} for 10 ${PC[0]}.`, pic: () => pvPic(c2, { blocks: useB, gave: [1] }) },
-        { text: `Take away ${unit(0, r)} more.`, pic: () => pvPic(c2, { blocks: useB, gone: { k: 0, m: r } }) },
+      const r = b - u, c2 = da.slice(); c2[1] -= 1; c2[0] = 10;
+      make.push({ text: `Take away ${B}. Take away ${show ? `the ${unit(0, u)}` : u === 1 ? `the ${P1[0]}` : `the ${PC[0]}`} first.`, pic: P(da.slice(), { gone: { k: 0, m: u, hide: !show } }) },
+        { text: `There are no ${PC[0]} left. Exchange 1 ${P1[1]} for 10 ${PC[0]}.`, pic: P(c2, { gave: [1] }) },
+        { text: show ? `Take away ${unit(0, r)} more.` : `Take away the rest of the ${B}.`, pic: P(c2, { gone: { k: 0, m: r, hide: !show } }) },
         { text: `Count what is left in each column.${then}` });
+    } else {
+      const cnt = da.slice(); let first = true;
+      work.filter(c => c.m > 0 || c.chain.length).forEach(c => {
+        const k = c.k, isFirst = first, lead = first ? `Take away ${B}. Start with the ${PC[k]}. ` : ''; first = false;
+        if (c.chain.length) { const none = []; for (let z = k + 1; z < c.chain[0]; z++) none.push(PC[z]);
+          const why = `${c.top ? `There are not enough ${PC[k]} to take away ${c.m}.` : `There are no ${PC[k]}.`}${none.length ? ` There are no ${orL(none)} either.` : ''}`;
+          if (isFirst) make.push({ text: `${lead}${why}`, pic: P(cnt.slice(), { shade: k }) });   // the first exchange: why in its own step
+          c.chain.forEach((g, z) => { cnt[g] -= 1; cnt[g - 1] += 10;
+            make.push({ text: `${z ? 'Then e' : isFirst ? 'E' : `${why} E`}xchange 1 ${P1[g]} for 10 ${PC[g - 1]}.`, pic: P(cnt.slice(), { gave: [g] }) }); });
+          make.push({ text: `Take away ${unit(k, c.m)}.`, pic: P(cnt.slice(), { gone: { k, m: c.m } }) }); }
+        else make.push({ text: `${lead}Take away ${unit(k, c.m)}.`, pic: P(cnt.slice(), { gone: { k, m: c.m } }) });
+        cnt[k] -= c.m; });
+      make.push({ text: `Count what is left in each column.${then}` });
     }
+    shown.forEach(cc => cc.forEach((v, k) => { fix.nc[k] = Math.max(fix.nc[k] || 1, Math.ceil(v / 10)); fix.rows[k] = Math.max(fix.rows[k] || 0, Math.min(v, 10)); }));
     // See it
     let see;
     if (lineW) {
-      const r = b - u, show = !!(split || splitW || chain || lineCard) || !/Complete/.test(all);
+      const r = b - u;
+      if (quick) return { type: 'subtract-2-digit-exchange', kind, make: [], see: [!u
+        ? { text: `Start at ${A} on a number line. Jump back ${b}. Write where you land.`, pic: () => sdeHops(a, [{ d: b, lab: `−${b}` }]) }
+        : { text: `Start at ${A} on a number line. Jump back ${u} to the ten first. Then jump back the rest of the ${b}. Write where you land.`, pic: () => sdeHops(a, [{ d: u, lab: `−${u}` }, { d: r, lab: `−${r}` }]) }] };
       const h1 = { d: u, lab: show ? `−${u}` : '−?' }, h2 = { d: r, lab: show ? `−${r}` : '−?' };
-      see = [{ text: `Draw a number line. Start at ${A}. ${show ? `Take away the ${u} ones first: jump back ${u} to the ten.` : 'Take away the ones first: jump back to the ten.'}`, pic: () => sdeHops(a, [h1], b) },
+      see = [{ text: `Draw a number line. Start at ${A}. ${show ? `Take away the ${u} ${u === 1 ? 'one' : 'ones'} first: jump back ${u} to the ten.` : 'Take away the ones first: jump back to the ten.'}`, pic: () => sdeHops(a, [h1], b) },
         { text: show ? `So jump back the rest of the ${b}: ${r} more. Write where you land.${then}` : `So jump back the rest of the ${b}. Write the jumps and where you land.${then}`, pic: () => sdeHops(a, [h1, h2]) }];
       if (split || splitW) see[0].text = `Draw a number line. Start at ${A}. Split ${b} into ${u} and ${r}. Jump back ${u} to the ten.`;
-      if (quick) return { type: 'subtract-2-digit-exchange', kind, make: [], see: [{ text: `Start at ${A} on a number line. Jump back ${u} to the ten first. Then jump back the rest of the ${b}. Write where you land.`, pic: () => sdeHops(a, [{ d: u, lab: `−${u}` }, { d: r, lab: `−${r}` }]) }] };
     } else {
+      const ld = ndig(a - b);   // the top columns past ld have no answer digit: no answer box there
       const marks = upTo => { const mk = {}, d2 = da.slice();
         work.filter(c => c.k <= upTo).forEach(c => c.chain.forEach(i => { d2[i] -= 1; d2[i - 1] += 10; (mk[i] = mk[i] || []).push(d2[i]); (mk[i - 1] = mk[i - 1] || []).push(hide && i - 1 === 0 ? '?' : d2[i - 1]); }));
         return mk; };
@@ -14385,15 +14461,18 @@
         const did = links.length > 1 ? `${cap(links[0])}. Then ${links.slice(1).join('. Then ')}.` : `${cap(links[0])}.`;
         if (hide) return `${lead} ${did} Cross out the tens and write ${af[1]}. The ones go up by 10: write the new number of ones above them.`;
         return `${lead} ${did} Cross out and write the new numbers: ${cmdList(ks.map(i => `${PLC[i]} ${af[i]}`))}.`; };
-      see = [{ text: `Write ${A} over ${B} in a place value chart. Line up the ones. Start with the ones.`, pic: () => csChart(a, b, n, {}) }];
-      exs.forEach(c => { const hi = [...new Set([c.k, ...c.chain])]; see.push({ text: exSay(c), pic: () => csChart(a, b, n, { mk: marks(c.k), hi }) }); });
+      see = [{ text: `Write ${A} over ${B} in a place value chart. Line up the ones. Start with the ones.`, pic: () => sdeChart(a, b, n, { lead: true }) }];
+      exs.forEach(c => { const hi = [...new Set([c.k, ...c.chain])]; see.push({ text: exSay(c), pic: () => sdeChart(a, b, n, { mk: marks(c.k), hi, lead: true }) }); });
       const fin = work.map(c => { const v = c.after[c.k];
         if (c.k >= lb) return c.k === n - 1 && !v ? `${PLC[c.k]}: none left` : `${PLC[c.k]}: nothing to take away`;
-        return hide && !c.k ? `ones: the new number − ${c.m}` : `${PLC[c.k]} ${v} − ${c.m}`; });
-      see.push({ text: `So take away in each column: ${cmdList(fin)}. Write the answer in each column.${then}`, pic: () => csChart(a, b, n, { mk: allMk, ask: true }) });
+        if (hide && !c.k) return `ones: the new number − ${c.m}`;
+        if (!c.m) return `${PLC[c.k]}: nothing to take away`;
+        return `${PLC[c.k]} ${v} − ${c.m}${c.k >= ld ? ': none left' : ''}`; });
+      see.push({ text: `So take away in each column: ${cmdList(fin)}. Write the answer in each column.${then}`, pic: () => sdeChart(a, b, n, { mk: allMk, ask: true, lead: true }) });
       if (quick) { const c0 = exs[0], none = []; for (let z = c0.k + 1; z < c0.chain[0]; z++) none.push(PLC[z]);
-        const s0 = `In the ${PLC[c0.k]}, ${c0.top} is less than ${c0.m}${none.length ? ` and there are no ${orL(none)}` : ''}, so ${c0.chain.map(i => `exchange 1 ${PL1[i]} for 10 ${PLC[i - 1]}`).join(', then ')}.`;
-        return { type: 'subtract-2-digit-exchange', kind, make: [], see: [{ text: `Write ${A} over ${B}, ones under ones. Start with the ones. ${s0}${exs.length > 1 ? ' Exchange again when the top digit is too small.' : ''} Take away in each column.`, pic: () => csChart(a, b, n, { mk: allMk, ask: true }) }] };
+        const s0 = `${cap(PLC[c0.k])}: ${c0.top} is less than ${c0.m}${none.length ? `, and there are no ${orL(none)}` : ''}.`;
+        const s1 = c0.chain.length > 1 ? `Exchange ${c0.chain.map(i => `1 ${PL1[i]}`).join(', then ')}.` : `Exchange 1 ${PL1[c0.chain[0]]} for 10 ${PLC[c0.k]}.`;
+        return { type: 'subtract-2-digit-exchange', kind, make: [], see: [{ text: `Write ${A} over ${B}, ones under ones. ${s0} ${s1}${exs.length > 1 ? ' Exchange again when the top digit is too small.' : ''} Take away in each column.`, pic: () => sdeChart(a, b, n, { mk: allMk, ask: true, lead: true }) }] };
       }
     }
     return { type: 'subtract-2-digit-exchange', kind, make, see };
