@@ -220,6 +220,10 @@ T('timeline', 'Time line (elapsed time)', 'tk/timeline.js', 'A bold time line fr
   'elapsed time (how long), end time, start time (count back), crossing 12:00 and noon, 24-hour timetables, reading a clock', '2.MD.C.7, 3.MD.A.1, 4.MD.A.2', '1-4',
   'start ("9:40"), end ("11:15"), ticks (5|10|30), clock (true: small clocks), jumps (list of times to hop through)',
   {'start': '9:40', 'end': '11:15', 'ticks': 5})
+T('thermometer', 'Thermometer', 'tk/thermometer.js', 'An upright clip-art thermometer (°C): a glass tube with red liquid, chunky marks, bold labels, a blue band below 0; Show me finds what one mark is worth (count the jumps between two labels), counts up from a label, colours to a temperature, goes up for warmer and down for colder, counts on to the next ten for a difference, compares 2 or 3 thermometers with a level line; Try it: drag the top of the red line (it stops on each mark), pick the mark value and the temperature, tap the warmer one.',
+  'reading a scale whose marks are worth 1, 2, 5 or 10, temperature, warmer / colder (change), difference, comparing temperatures, below zero', '2.MD.B.6 (readiness), 3.MD (readiness), 6.NS.C (readiness)', '1-5',
+  'min, max, step (one mark), value, value2 (the change: + warmer, − colder; or the difference), lab (a label every lab degrees), unit ("°C")',
+  {'min': 0, 'max': 20, 'step': 2, 'value': 14, 'unit': '°C'})
 T('calendar', 'Calendar', T2, 'A month (or the year); tap 2 dates to count the days between.',
   'days, weeks, months; durations in days', '1.MD, 3.MD.A.1', 'K-3', 'month, start, days, year, highlight, from, to, mode ("year")',
   {'month': 'March', 'from': 3, 'to': 20})
@@ -432,14 +436,6 @@ P('linegraph', 'Line graph', 22, 60, '4-5', '5.G.A.2, 4.MD (readiness)',
   {'xs': ['9:00', '10:00', '11:00', '12:00'], 'ys': [18, 21, 25, 27], 'step': 5},
   'A real temperature reading each hour → plotted points → reading the change.',
   near='barchart, coordgrid')
-P('thermometer', 'Thermometer', 23, 50, '1-5', '2.MD.B.6 (readiness), 3.MD (readiness), 6.NS (readiness)',
-  'A vertical number line thermometer (°C) with intervals, negatives, and temperature change.',
-  'A thermometer from a min to a max with intervals of 1, 2, 5 or 10; drag the liquid; read the temperature; show the '
-  'change between two readings as a jump (including below zero).',
-  'min, max, step, value, value2 (change), unit ("°C")',
-  {'min': -10, 'max': 40, 'step': 5, 'value': 23},
-  'A real thermometer → the vertical number line → temperature differences as subtraction.',
-  near='numberline, scale (dial)')
 P('percentgrid', 'Percent grid', 24, 50, '5', '5.NBT (readiness), 6.RP.A.3c (readiness)',
   'A 100 grid read as percent, fraction and decimal at once.',
   'A 10 × 10 grid; shade n squares and read n% = n/100 = 0.n; common percents (50%, 25%, 10%) as quick buttons.',
@@ -633,7 +629,7 @@ PLACE = {
              'countmat', 'zoomline', 'shapes2d'],
     'split': ['base10', 'bundles', 'pvchart', 'areatiles', 'areamodel', 'array', 'hundred', 'multchart', 'decimalgrid', 'column', 'grid',
               'coordgrid', 'gridmap', 'patternblocks', 'tangram', 'volume', 'shapes3d', 'equalgroups', 'partmat', 'sharemat', 'geoboard', 'partition',
-              'calendar', 'jug', 'scale'],     # squarer drawings with small text in a tab (tool audit D15)
+              'calendar', 'jug', 'scale', 'thermometer'],     # squarer drawings with small text in a tab (tool audit D15)
     'overlay': ['ruler', 'protractor', 'angle'],
 }
 for _pl, _keys in PLACE.items():
