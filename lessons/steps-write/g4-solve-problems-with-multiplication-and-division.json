@@ -77,5 +77,23 @@
    "Both sides are 85."
   ],
   "answer": "47 + 38 = 50 + 35. The missing number is 35."
+ },
+ "ido-0": {
+  "goal": "We find: how many players there are altogether.",
+  "steps": [
+   "The story is 15 × 32. Write 15 with 32 under it.",
+   "Ones row: 15 × 2 = 30. Exchange 1 ten.",
+   "Tens row: write 0 first. 15 × 30 = 450.",
+   "Add the 2 rows: 30 + 450 = 480.",
+   "So there are 480 players altogether."
+  ],
+  "why": "32 teams of 15 players are equal groups, so we multiply.",
+  "say": [
+   "32 teams of 15.",
+   "Ones row, then tens row.",
+   "Add the 2 rows.",
+   "There are 480 players."
+  ],
+  "answer": "15 × 32 = 480. There are 480 players."
  }
 }

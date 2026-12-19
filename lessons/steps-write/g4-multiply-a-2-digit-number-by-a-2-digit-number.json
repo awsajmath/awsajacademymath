@@ -48,5 +48,152 @@
    "47 × 3 = 141."
   ],
   "answer": "47 × 3 = 141."
+ },
+ "exit-0": {
+  "goal": "We find: 23 × 14.",
+  "steps": [
+   "Write 23 with 14 under it. Line up the ones.",
+   "Ones row: 23 × 4 = 92. Exchange 1 ten.",
+   "Tens row: write 0 first. 23 × 10 = 230.",
+   "Add the 2 rows: 92 + 230 = 322.",
+   "So 23 × 14 = 322."
+  ],
+  "why": "14 is 10 and 4, so 23 × 14 is 23 × 4 plus 23 × 10.",
+  "say": [
+   "Ones row first.",
+   "Then a 0 and the tens.",
+   "Add the 2 rows.",
+   "23 × 14 = 322."
+  ],
+  "answer": "23 × 14 = 322.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: 32 × 21.",
+  "steps": [
+   "Write 32 with 21 under it. Line up the ones.",
+   "Ones row: 32 × 1 = 32.",
+   "Tens row: write 0 first. 32 × 20 = 640.",
+   "Add the 2 rows: 32 + 640 = 672.",
+   "So 32 × 21 = 672."
+  ],
+  "why": "21 is 20 and 1, so 32 × 21 is 32 × 1 plus 32 × 20.",
+  "say": [
+   "Ones row first.",
+   "Then a 0 and the tens.",
+   "Add the 2 rows.",
+   "32 × 21 = 672."
+  ],
+  "answer": "32 × 21 = 672."
+ },
+ "wedo-0": {
+  "goal": "We find: an estimate, then 35 × 23.",
+  "steps": [
+   "Estimate: 40 × 20 = 800.",
+   "Write 35 with 23 under it. Line up the ones.",
+   "Ones row: 35 × 3 = 105. Exchange 1 ten.",
+   "Tens row: write 0 first. 35 × 20 = 700.",
+   "Add the 2 rows: 105 + 700 = 805.",
+   "So 35 × 23 = 805. It is close to 800."
+  ],
+  "why": "23 is 20 and 3, so 35 × 23 is 35 × 3 plus 35 × 20.",
+  "say": [
+   "Estimate: 40 × 20 = 800.",
+   "Ones row, then tens row.",
+   "Add the 2 rows.",
+   "35 × 23 = 805."
+  ],
+  "answer": "Estimate: 40 × 20 = 800. 35 × 23 = 805."
+ },
+ "youdo-1": {
+  "goal": "We find: 31 × 12 with the area model.",
+  "steps": [
+   "Split 31 into 30 and 1. Split 12 into 10 and 2.",
+   "Draw a grid: 30 and 1 on top, 10 and 2 at the side.",
+   "Top row: 30 × 10 = 300. 1 × 10 = 10.",
+   "Bottom row: 30 × 2 = 60. 1 × 2 = 2.",
+   "Add the 4 parts: 300 + 10 + 60 + 2 = 372.",
+   "So 31 × 12 = 372."
+  ],
+  "why": "Each part of 31 is multiplied by each part of 12, so the 4 boxes make the whole.",
+  "say": [
+   "Split both numbers.",
+   "Multiply in each box.",
+   "Add the 4 parts.",
+   "31 × 12 = 372."
+  ],
+  "answer": "300 + 10 + 60 + 2 = 372, so 31 × 12 = 372."
+ },
+ "youdo-2": {
+  "goal": "We find: 24 × 12.",
+  "steps": [
+   "Write 24 with 12 under it. Line up the ones.",
+   "Ones row: 24 × 2 = 48.",
+   "Tens row: write 0 first. 24 × 10 = 240.",
+   "Add the 2 rows: 48 + 240 = 288.",
+   "So 24 × 12 = 288."
+  ],
+  "why": "12 is 10 and 2, so 24 × 12 is 24 × 2 plus 24 × 10.",
+  "say": [
+   "Ones row first.",
+   "Then a 0 and the tens.",
+   "Add the 2 rows.",
+   "24 × 12 = 288."
+  ],
+  "answer": "24 × 12 = 288."
+ },
+ "youdo-3": {
+  "goal": "We find: 45 × 32.",
+  "steps": [
+   "Write 45 with 32 under it. Line up the ones.",
+   "Ones row: 45 × 2 = 90. Exchange 1 ten.",
+   "Tens row: write 0 first. 45 × 30 = 1,350.",
+   "Add the 2 rows: 90 + 1,350 = 1,440.",
+   "So 45 × 32 = 1,440."
+  ],
+  "why": "32 is 30 and 2, so 45 × 32 is 45 × 2 plus 45 × 30.",
+  "say": [
+   "Ones row first.",
+   "Then a 0 and the tens.",
+   "Add the 2 rows.",
+   "45 × 32 = 1,440."
+  ],
+  "answer": "45 × 32 = 1,440."
+ },
+ "youdo-4": {
+  "goal": "We find: 67 × 24.",
+  "steps": [
+   "Write 67 with 24 under it. Line up the ones.",
+   "Ones row: 67 × 4 = 268. Exchange 2 tens.",
+   "Tens row: write 0 first. 67 × 20 = 1,340.",
+   "Add the 2 rows: 268 + 1,340 = 1,608.",
+   "So 67 × 24 = 1,608."
+  ],
+  "why": "24 is 20 and 4, so 67 × 24 is 67 × 4 plus 67 × 20.",
+  "say": [
+   "Ones row first.",
+   "Then a 0 and the tens.",
+   "Add the 2 rows.",
+   "67 × 24 = 1,608."
+  ],
+  "answer": "67 × 24 = 1,608."
+ },
+ "youdo-6": {
+  "goal": "We find: how many students can go.",
+  "steps": [
+   "The story is 52 × 28. Write 52 with 28 under it.",
+   "Ones row: 52 × 8 = 416. Exchange 1 ten.",
+   "Tens row: write 0 first. 52 × 20 = 1,040.",
+   "Add the 2 rows: 416 + 1,040 = 1,456.",
+   "So 1,456 students can go."
+  ],
+  "why": "28 buses of 52 students is 28 equal groups, so we multiply 52 × 28.",
+  "say": [
+   "28 groups of 52.",
+   "Ones row, then tens row.",
+   "Add the 2 rows.",
+   "1,456 students can go."
+  ],
+  "answer": "52 × 28 = 1,456. 1,456 students can go."
  }
 }

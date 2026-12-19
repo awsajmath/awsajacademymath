@@ -15,5 +15,75 @@
    "28 × 3 = 84."
   ],
   "answer": "28 × 3 = 84."
+ },
+ "warm-2": {
+  "goal": "We find: 47 × 36.",
+  "steps": [
+   "Write 47 with 36 under it. Line up the ones.",
+   "Ones row: 47 × 6 = 282. Exchange 4 tens.",
+   "Tens row: write 0 first. 47 × 30 = 1,410.",
+   "Add the 2 rows: 282 + 1,410 = 1,692.",
+   "So 47 × 36 = 1,692."
+  ],
+  "why": "36 is 30 and 6, so 47 × 36 is 47 × 6 plus 47 × 30.",
+  "say": [
+   "Ones row first.",
+   "Then a 0 and the tens.",
+   "Add the 2 rows.",
+   "47 × 36 = 1,692."
+  ],
+  "answer": "47 × 36 = 1,692."
+ },
+ "ido-2": {
+  "goal": "We find: 2.83 × 3 with the column method.",
+  "steps": [
+   "Write 2.83 with 3 under the ones.",
+   "Hundredths: 3 × 3 = 9. Less than 10: write 9.",
+   "Tenths: 8 × 3 = 24. Write 4, exchange 2 ones.",
+   "Ones: 2 × 3 = 6. 6 + 2 = 8.",
+   "Put the point in the answer, under the other point.",
+   "So 2.83 × 3 is 8.49."
+  ],
+  "why": "We multiply each place, and 10 of one place make 1 of the next place.",
+  "say": [
+   "Start with the hundredths.",
+   "10 or more: exchange.",
+   "2.83 × 3 is 8.49."
+  ],
+  "answer": "2.83 × 3 is 8.49."
+ },
+ "wedo-3": {
+  "goal": "We find: 21.3 × 4 and 2.13 × 4, using 213 × 4 = 852.",
+  "steps": [
+   "Use the fact 213 × 4 = 852.",
+   "21.3 × 4 is 852 ÷ 10. Each digit moves 1 place right: 85.2.",
+   "2.13 × 4 is 852 ÷ 100. Each digit moves 2 places right: 8.52.",
+   "So 21.3 × 4 is 85.2 and 2.13 × 4 is 8.52."
+  ],
+  "why": "21.3 is 213 ÷ 10 and 2.13 is 213 ÷ 100, so the answers are 10 and 100 times smaller than 852.",
+  "say": [
+   "213 × 4 = 852.",
+   "21.3 × 4 is 85.2.",
+   "2.13 × 4 is 8.52."
+  ],
+  "answer": "21.3 × 4 is 85.2 and 2.13 × 4 is 8.52."
+ },
+ "youdo-3": {
+  "goal": "We find: 4.86 × 4 with the column method.",
+  "steps": [
+   "Write 4.86 with 4 under the ones.",
+   "Hundredths: 6 × 4 = 24. Write 4, exchange 2 tenths.",
+   "Tenths: 8 × 4 + 2 = 34. Write 4, exchange 3 ones.",
+   "Ones: 4 × 4 = 16. 16 + 3 = 19.",
+   "Put the point in the answer, under the other point.",
+   "So 4.86 × 4 is 19.44."
+  ],
+  "why": "We multiply each place, and 10 of one place make 1 of the next place.",
+  "say": [
+   "Start with the hundredths.",
+   "Add each exchanged digit.",
+   "4.86 × 4 is 19.44."
+  ],
+  "answer": "4.86 × 4 is 19.44."
  }
 }

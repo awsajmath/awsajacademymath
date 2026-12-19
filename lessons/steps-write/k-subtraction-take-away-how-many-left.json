@@ -222,5 +222,70 @@
    "13 is smaller."
   ],
   "answer": "13 is smaller than 16. Circle 13."
+ },
+ "exit-0": {
+  "goal": "We find: the subtraction for 8 counters, cross out 2.",
+  "steps": [
+   "Start with 8.",
+   "Cross out 2.",
+   "Count the ones left: 1, 2, 3, 4, 5, 6.",
+   "So 8 − 2 = 6."
+  ],
+  "why": "The crossed out ones are gone, so we count only the 6 left.",
+  "say": [
+   "Start with 8.",
+   "Cross out 2.",
+   "8 − 2 = 6."
+  ],
+  "answer": "8 − 2 = 6.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "youdo-1": {
+  "goal": "We find: 5 − 4.",
+  "steps": [
+   "Start with 5.",
+   "Cross out 4.",
+   "Count the ones left: 1.",
+   "So 5 − 4 = 1."
+  ],
+  "why": "The crossed out ones are gone, so we count only the 1 left.",
+  "say": [
+   "Start with 5.",
+   "Cross out 4.",
+   "5 − 4 = 1."
+  ],
+  "answer": "5 − 4 = 1."
+ },
+ "youdo-2": {
+  "goal": "We find: 4 − 4.",
+  "steps": [
+   "Start with 4.",
+   "Cross out 4.",
+   "Count the ones left: there are none, 0.",
+   "So 4 − 4 = 0."
+  ],
+  "why": "We crossed out all 4, so none are left.",
+  "say": [
+   "Start with 4.",
+   "Cross out 4.",
+   "4 − 4 = 0."
+  ],
+  "answer": "4 − 4 = 0."
+ },
+ "youdo-4": {
+  "goal": "We find: ? = 7 − 4",
+  "steps": [
+   "Start with 7.",
+   "Cross out 4.",
+   "Count the ones left: 1, 2, 3.",
+   "So 3 = 7 − 4. Write 3 before the =."
+  ],
+  "why": "The crossed out ones are gone, so we count only the 3 left.",
+  "say": [
+   "Start with 7.",
+   "Cross out 4.",
+   "7 − 4 = 3."
+  ],
+  "answer": "3 = 7 − 4."
  }
 }

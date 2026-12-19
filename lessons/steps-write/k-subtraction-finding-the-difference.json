@@ -100,5 +100,69 @@
    "12 is smaller than 17."
   ],
   "answer": "12 is smaller than 17. Circle 12."
+ },
+ "ido-0": {
+  "goal": "We find: how many more apples Fatima has.",
+  "steps": [
+   "Make a row of 5 for Fatima. Make a row of 3 for Mo.",
+   "Match each of Mo's 3 apples to one of Fatima's.",
+   "2 of Fatima's apples have no match.",
+   "So Fatima has 2 more than Mo. The difference is 2."
+  ],
+  "why": "The apples with no match show how many more Fatima has: 5 − 3 = 2.",
+  "say": [
+   "Match one to one.",
+   "2 have no match.",
+   "Fatima has 2 more."
+  ],
+  "answer": "Fatima has 2 more than Mo. The difference between 5 and 3 is 2."
+ },
+ "wedo-1": {
+  "goal": "We find: the difference between 7 and 4.",
+  "steps": [
+   "Line up 7 cubes and 4 cubes.",
+   "Match each of the 4 cubes to one of the 7.",
+   "3 cubes have no match.",
+   "So the difference is 3. 7 − 4 = 3."
+  ],
+  "why": "The cubes with no match show how many more 7 is than 4.",
+  "say": [
+   "Match one to one.",
+   "Count the cubes with no match.",
+   "The difference is 3."
+  ],
+  "answer": "The difference between 7 and 4 is 3. 7 − 4 = 3."
+ },
+ "youdo-2": {
+  "goal": "We find: the difference between 6 and 3.",
+  "steps": [
+   "Line up 6 cubes and 3 cubes.",
+   "Match each of the 3 cubes to one of the 6.",
+   "3 cubes have no match.",
+   "So the difference is 3."
+  ],
+  "why": "The cubes with no match show how many more 6 is than 3.",
+  "say": [
+   "Match one to one.",
+   "Count the cubes with no match.",
+   "The difference is 3."
+  ],
+  "answer": "The difference between 6 and 3 is 3."
+ },
+ "youdo-4": {
+  "goal": "We find: the difference between 10 and 7.",
+  "steps": [
+   "Line up 10 cubes and 7 cubes.",
+   "Match each of the 7 cubes to one of the 10.",
+   "3 cubes have no match.",
+   "So the difference is 3. 10 − 7 = 3."
+  ],
+  "why": "The cubes with no match show how many more 10 is than 7.",
+  "say": [
+   "Match one to one.",
+   "Count the cubes with no match.",
+   "The difference is 3."
+  ],
+  "answer": "The difference between 10 and 7 is 3. 10 − 7 = 3."
  }
 }

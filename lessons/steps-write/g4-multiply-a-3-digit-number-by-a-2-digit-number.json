@@ -48,5 +48,151 @@
    "369 + 2,460 = 2,829."
   ],
   "answer": "369 + 2,460 = 2,829."
+ },
+ "exit-0": {
+  "goal": "We find: 231 × 13.",
+  "steps": [
+   "Write 231 with 13 under it. Line up the ones.",
+   "Ones row: 231 × 3 = 693.",
+   "Tens row: write 0 first. 231 × 10 = 2,310.",
+   "Add the 2 rows: 693 + 2,310 = 3,003.",
+   "So 231 × 13 = 3,003."
+  ],
+  "why": "13 is 10 and 3, so 231 × 13 is 231 × 3 plus 231 × 10.",
+  "say": [
+   "Ones row first.",
+   "Then a 0 and the tens.",
+   "Add the 2 rows.",
+   "231 × 13 = 3,003."
+  ],
+  "answer": "Ones row: 693. Tens row: 2,310. 231 × 13 = 3,003.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: 214 × 21.",
+  "steps": [
+   "Write 214 with 21 under it. Line up the ones.",
+   "Ones row: 214 × 1 = 214.",
+   "Tens row: write 0 first. 214 × 20 = 4,280.",
+   "Add the 2 rows: 214 + 4,280 = 4,494.",
+   "So 214 × 21 = 4,494."
+  ],
+  "why": "21 is 20 and 1, so 214 × 21 is 214 × 1 plus 214 × 20.",
+  "say": [
+   "Ones row first.",
+   "Then a 0 and the tens.",
+   "Add the 2 rows.",
+   "214 × 21 = 4,494."
+  ],
+  "answer": "214 × 21 = 4,494."
+ },
+ "ido-0": {
+  "goal": "We find: 123 × 23.",
+  "steps": [
+   "Write 123 with 23 under it. Line up the ones.",
+   "Ones row: 123 × 3 = 369.",
+   "Tens row: write 0 first. 123 × 20 = 2,460.",
+   "Add the 2 rows: 369 + 2,460 = 2,829.",
+   "So 123 × 23 = 2,829."
+  ],
+  "why": "23 is 20 and 3, so 123 × 23 is 123 × 3 plus 123 × 20.",
+  "say": [
+   "Ones row first.",
+   "Then a 0 and the tens.",
+   "Add the 2 rows.",
+   "123 × 23 = 2,829."
+  ],
+  "answer": "123 × 23 = 2,829."
+ },
+ "ido-1": {
+  "goal": "We find: an estimate, then 326 × 32.",
+  "steps": [
+   "Estimate: 300 × 30 = 9,000.",
+   "Write 326 with 32 under it. Line up the ones.",
+   "Ones row: 326 × 2 = 652. Exchange 1 ten.",
+   "Tens row: write 0 first. 326 × 30 = 9,780.",
+   "Add the 2 rows: 652 + 9,780 = 10,432.",
+   "So 326 × 32 = 10,432. It is close to 9,000."
+  ],
+  "why": "32 is 30 and 2, so 326 × 32 is 326 × 2 plus 326 × 30.",
+  "say": [
+   "Estimate: 300 × 30 = 9,000.",
+   "Ones row, then tens row.",
+   "Add the 2 rows.",
+   "326 × 32 = 10,432."
+  ],
+  "answer": "Estimate: 300 × 30 = 9,000. 652 + 9,780 = 10,432, so 326 × 32 = 10,432."
+ },
+ "wedo-0": {
+  "goal": "We find: 214 × 32.",
+  "steps": [
+   "Write 214 with 32 under it. Line up the ones.",
+   "Ones row: 214 × 2 = 428.",
+   "Tens row: write 0 first. 214 × 30 = 6,420.",
+   "Add the 2 rows: 428 + 6,420 = 6,848.",
+   "So 214 × 32 = 6,848."
+  ],
+  "why": "32 is 30 and 2, so 214 × 32 is 214 × 2 plus 214 × 30.",
+  "say": [
+   "Ones row first.",
+   "Then a 0 and the tens.",
+   "Add the 2 rows.",
+   "214 × 32 = 6,848."
+  ],
+  "answer": "Ones row: 428. Tens row: 6,420. 214 × 32 = 6,848."
+ },
+ "youdo-0": {
+  "goal": "We find: 112 × 23.",
+  "steps": [
+   "Write 112 with 23 under it. Line up the ones.",
+   "Ones row: 112 × 3 = 336.",
+   "Tens row: write 0 first. 112 × 20 = 2,240.",
+   "Add the 2 rows: 336 + 2,240 = 2,576.",
+   "So 112 × 23 = 2,576."
+  ],
+  "why": "23 is 20 and 3, so 112 × 23 is 112 × 3 plus 112 × 20.",
+  "say": [
+   "Ones row first.",
+   "Then a 0 and the tens.",
+   "Add the 2 rows.",
+   "112 × 23 = 2,576."
+  ],
+  "answer": "Ones row: 336. Tens row: 2,240. 112 × 23 = 2,576."
+ },
+ "youdo-1": {
+  "goal": "We find: 243 × 12.",
+  "steps": [
+   "Write 243 with 12 under it. Line up the ones.",
+   "Ones row: 243 × 2 = 486.",
+   "Tens row: write 0 first. 243 × 10 = 2,430.",
+   "Add the 2 rows: 486 + 2,430 = 2,916.",
+   "So 243 × 12 = 2,916."
+  ],
+  "why": "12 is 10 and 2, so 243 × 12 is 243 × 2 plus 243 × 10.",
+  "say": [
+   "Ones row first.",
+   "Then a 0 and the tens.",
+   "Add the 2 rows.",
+   "243 × 12 = 2,916."
+  ],
+  "answer": "Ones row: 486. Tens row: 2,430. 243 × 12 = 2,916."
+ },
+ "youdo-2": {
+  "goal": "We find: 321 × 13.",
+  "steps": [
+   "Write 321 with 13 under it. Line up the ones.",
+   "Ones row: 321 × 3 = 963.",
+   "Tens row: write 0 first. 321 × 10 = 3,210.",
+   "Add the 2 rows: 963 + 3,210 = 4,173.",
+   "So 321 × 13 = 4,173."
+  ],
+  "why": "13 is 10 and 3, so 321 × 13 is 321 × 3 plus 321 × 10.",
+  "say": [
+   "Ones row first.",
+   "Then a 0 and the tens.",
+   "Add the 2 rows.",
+   "321 × 13 = 4,173."
+  ],
+  "answer": "321 × 13 = 4,173."
  }
 }

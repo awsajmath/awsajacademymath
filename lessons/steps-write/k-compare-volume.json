@@ -289,5 +289,21 @@
    "7 is bigger than 4."
   ],
   "answer": "7 is bigger than 4. Circle 7."
+ },
+ "warm-3": {
+  "goal": "We find: the difference between 9 and 6.",
+  "steps": [
+   "Line up 9 cubes and 6 cubes.",
+   "Match each of the 6 cubes to one of the 9.",
+   "3 cubes have no match.",
+   "So the difference is 3."
+  ],
+  "why": "The cubes with no match show how many more 9 is than 6.",
+  "say": [
+   "Match one to one.",
+   "Count the cubes with no match.",
+   "The difference is 3."
+  ],
+  "answer": "The difference is 3."
  }
 }

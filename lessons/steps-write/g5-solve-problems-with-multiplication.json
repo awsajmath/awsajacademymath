@@ -83,5 +83,42 @@
    "4,508 + 2,795 = 7,303."
   ],
   "answer": "4,508 + 2,795 = 7,303."
+ },
+ "exit-1": {
+  "goal": "We find: how many boxes 32 machines pack in 1 day.",
+  "steps": [
+   "The story is 1,010 × 32. Write 1,010 with 32 under it.",
+   "Ones row: 1,010 × 2 = 2,020.",
+   "Tens row: write 0 first. 1,010 × 30 = 30,300.",
+   "Add the 2 rows: 2,020 + 30,300 = 32,320.",
+   "So the machines pack 32,320 boxes in 1 day."
+  ],
+  "why": "32 machines that each pack 1,010 boxes are equal groups, so we multiply.",
+  "say": [
+   "32 groups of 1,010.",
+   "Ones row, then tens row.",
+   "Add the 2 rows.",
+   "32,320 boxes in 1 day."
+  ],
+  "answer": "1,010 × 32 = 32,320. They pack 32,320 boxes in 1 day."
+ },
+ "ido-0": {
+  "goal": "We find: 342 × 12 by splitting 12.",
+  "steps": [
+   "Split 12 into 10 and 2.",
+   "Draw a grid: 342 on top, 10 and 2 at the side.",
+   "First box: 342 × 10 = 3,420.",
+   "Second box: 342 × 2 = 684.",
+   "Add the 2 parts: 3,420 + 684 = 4,104.",
+   "So 342 × 12 = 4,104."
+  ],
+  "why": "12 is 10 and 2, so 342 × 12 is 342 × 10 plus 342 × 2.",
+  "say": [
+   "12 is 10 and 2.",
+   "Multiply each part.",
+   "Then add.",
+   "342 × 12 = 4,104."
+  ],
+  "answer": "342 × 10 = 3,420. 342 × 2 = 684. 3,420 + 684 = 4,104."
  }
 }
