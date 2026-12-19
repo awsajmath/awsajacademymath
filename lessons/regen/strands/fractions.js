@@ -2467,7 +2467,7 @@
   // round 10 (r6): 'line' (Draw 1 line. Split the rectangle into 2 equal parts.: an uncut shape; the key draws the line),
   // 'bars' (Shade 8/3 on the bars. Then convert.: params.dir 'toimp' for a mixed number; full bars first), and
   // 'same' with params.ask 'find' (Shade the bottom bar. Find a fraction equivalent to 1/3.).
-  SH5.line = [{ ds: [2], sh: ['square', 'bar', 'pie'] }, { ds: [4], sh: ['grid2', 'bar', 'pie'] }];
+  SH5.line = [{ ds: [2], sh: ['square', 'bar', 'pie'] }, { ds: [4], sh: ['grid2', 'bar', 'pie'] }, { ds: [3], sh: ['bar', 'pie'] }, { ds: [8], sh: ['bar', 'pie'] }];
   SH5.bars = [{ ds: [2, 3, 4], nb: 2 }, { ds: [3, 4, 5, 6], nb: 3 }, { ds: [4, 5, 6, 8], nb: 4 }];
   Object.keys(SH5).forEach(function (k) { SH5[k].forEach(function (t) { t.simple = 1; }); });
   var SH5_NOUN = { square: 'square', grid2: 'square', bar: 'bar', pie: 'circle', h100: 'hundred square' };
@@ -2524,9 +2524,12 @@
       if (form === 'line') {
         var nounL = v.shape === 'bar' && P.bar ? P.bar : SH5_NOUN[v.shape], dL = v.d;
         var picL = v.shape === 'pie' ? svgWrap(248, 248, '<g data-part="shape0" data-shape="pie"><circle cx="124" cy="124" r="118" fill="#fff" stroke="' + INK + '" stroke-width="3"/></g>', 'a circle') : eqShape(v.shape === 'grid2' ? 'square' : v.shape, [1], []);
-        var promptL = P.k ? (dL === 2 ? 'Draw a line to make 2 equal parts.' : 'Draw lines to make 4 equal parts.')
-          : dL === 2 ? 'Draw 1 line. Split the ' + nounL + (P.half ? ' in half.' : ' into 2 equal parts.') : 'Draw lines. Split the ' + nounL + ' into 4 equal parts.';
-        var nLines = dL === 2 ? 1 : v.shape === 'bar' ? 3 : 2, ansL = 'For example, ' + nLines + (nLines === 1 ? ' line' : ' lines') + ' through the middle: ' + dL + ' equal parts';
+        var promptL = P.k ? (dL === 2 ? 'Draw a line to make 2 equal parts.' : 'Draw lines to make ' + dL + ' equal parts.')
+          : dL === 2 ? 'Draw 1 line. Split the ' + nounL + (P.half ? ' in half.' : ' into 2 equal parts.') : 'Draw lines. Split the ' + nounL + ' into ' + dL + ' equal parts.';
+        // the lines: a bar d − 1 across it; a circle d/2 through the middle (thirds: 3 from the center); a square 1 or 2 (a cross)
+        var nLines = dL === 2 ? 1 : v.shape === 'bar' ? dL - 1 : v.shape === 'pie' ? (dL % 2 ? dL : dL / 2) : 2;
+        var ansL = 'For example, ' + nLines + (nLines === 1 ? ' line' : ' lines') + (v.shape === 'pie' && dL % 2 ? ' from the center' : v.shape === 'bar' && dL > 2 ? ' across the bar' : ' through the middle') + ': ' + dL + ' equal parts';
+        picL = picL.replace(/aria-label="[^"]*"/, 'aria-label="a shape to split into equal parts"');
         return { prompt: promptL, frame: '', picture: picL, ans: [],
           steps: [{ text: 'Find the middle of the ' + nounL + '.', change: 'the middle', say: 'Equal parts are the same size.' },
             { text: 'Draw ' + (nLines === 1 ? 'the line.' : 'the lines.'), change: ansL, say: 'Check: are all the parts the same size?' }],
@@ -4311,7 +4314,7 @@
         its = ord.map(function (i) { return its[i]; }); wys = ord.map(function (i) { return wys[i]; });
         var pr = ask === 'howc' ? 'How much is shaded? Circle it.' : (P.q === 'parts' ? k + (k === 1 ? ' part is' : ' parts are') : pw9(k, d) + (k === 1 ? ' is' : ' are')) + ' shaded. How much is not shaded? Circle it.';
         var ch = { items: its, right: its.indexOf(rt), why: wys }; if (!P.letters) ch.style = 'circle';
-        return { prompt: pr, frame: '', picture: pic, ans: [rt], choices: ch,
+        return { prompt: pr, frame: '', picture: pic.replace(/aria-label="[^"]*"/, 'aria-label="a whole cut into equal parts"'), ans: [rt], choices: ch,
           steps: ask === 'howc' ? [s1, s2, { text: 'Circle the words.', change: rt, say: rt + (k === 1 ? ' is' : ' are') + ' shaded.' }]
             : [s1, s2, { text: 'Count the parts not shaded.', change: d + ' − ' + k + ' = ' + m, say: rt + ' is not shaded.' }, { text: 'Circle the words.', change: rt, say: 'Circle ' + rt + '.' }],
           mistake: its.filter(function (x) { return x !== rt; })[0] + ' = ' + wys[its.indexOf(its.filter(function (x) { return x !== rt; })[0])] + '.', meta: { format: 'number' } };
@@ -4548,16 +4551,19 @@
     },
     build: function (v, P) {
       var groups = P.kind === 'groups', n = v.n, cs = 0, s = '', RED = '#e63946', NAVY = '#1F4E8C';
-      var cell = groups ? 40 * v.m + 34 : (n > 6 ? 62 : 82), gap = 14, W = n * cell + (n - 1) * gap + 16, H = groups ? 110 : cell + 24;
+      // groups: more than 6 plates go in 2 rows (the picture prints full size on a practice page)
+      var cell = groups ? 30 * v.m + 24 : (n > 6 ? 62 : 82), gap = groups ? 8 : 14, perRow = groups && n > 6 ? Math.ceil(n / 2) : n;
+      var W = perRow * cell + (perRow - 1) * gap + 16, H = groups ? (perRow < n ? 224 : 110) : cell + 24;
       for (var i = 0; i < n; i++) {
-        var x = 8 + i * (cell + gap), g = '<g data-part="thing' + i + '">';
+        var row = Math.floor(i / perRow), y0 = row * 110, x = 8 + (i % perRow) * (cell + gap), g = '<g data-part="thing' + i + '">';
         if (groups) {
-          g += '<ellipse cx="' + f2(x + cell / 2) + '" cy="55" rx="' + f2(cell / 2) + '" ry="38" fill="#fff8e1" stroke="' + INK + '" stroke-width="2"/>';
-          for (var j = 0; j < v.m; j++) g += '<circle data-c="1" cx="' + f2(x + 17 + 20 + j * 40) + '" cy="55" r="15" fill="' + RED + '" stroke="' + INK + '" stroke-width="1.5"/>';
+          g += '<ellipse cx="' + f2(x + cell / 2) + '" cy="' + (55 + y0) + '" rx="' + f2(cell / 2) + '" ry="38" fill="#fff8e1" stroke="' + INK + '" stroke-width="2"/>';
+          for (var j = 0; j < v.m; j++) g += '<circle data-c="1" cx="' + f2(x + 27 + j * 30) + '" cy="' + (55 + y0) + '" r="12" fill="' + RED + '" stroke="' + INK + '" stroke-width="1.5"/>';
         } else g += '<circle data-c="1" cx="' + f2(x + cell / 2) + '" cy="' + f2(12 + cell / 2) + '" r="' + f2(cell / 2 - 12) + '" fill="' + RED + '" stroke="' + INK + '" stroke-width="2"/>';
         g += '</g>';
         s += g;
-        if (i === v.ring) s += '<g data-part="ring"><rect x="' + f2(x - 6) + '" y="2" width="' + f2(cell + 12) + '" height="' + (H - 4) + '" rx="' + f2(Math.min(cell, H) / 2) + '" fill="none" stroke="' + NAVY + '" stroke-width="5"/></g>';
+        var rh = groups ? 106 : H - 4;
+        if (i === v.ring) s += '<g data-part="ring"><rect x="' + f2(x - 6) + '" y="' + (2 + y0) + '" width="' + f2(cell + 12) + '" height="' + rh + '" rx="' + f2(Math.min(cell, rh + 4) / 2) + '" fill="none" stroke="' + NAVY + '" stroke-width="5"/></g>';
       }
       var word = groups ? 'groups' : 'parts';
       return { prompt: (groups ? '1 group is circled. ' : '') + 'Write the fraction that is circled.', frame: '[] ' + (groups ? 'equal groups' : 'equal parts') + '\n1/[]', picture: svgWrap(W, H, s, groups ? 'plates' : 'balls'),
@@ -4739,7 +4745,10 @@
         why = isN ? ['', 'that is the denominator: the number of equal parts'] : ['that is the numerator: the parts we count', ''];
         prompt = lead === 'in' ? 'In ' + fr + ', which number is the ' + w + '? Circle.' : lead === 'colon' ? fr + ': which number is the ' + w + '? Circle.'
           : lead === 'pic' ? 'Circle the ' + w + '.' : lead === 'picq' ? 'Which number is the ' + w + '?' : 'Circle the ' + w + ' of ' + fr + '.';
-        if (lead === 'pic' || lead === 'picq') pic = svgWrap(160, 150, sfrac(80, 70, v.n, v.d, 52), 'a fraction');
+        if (lead === 'pic' || lead === 'picq') {
+          var fw10 = Math.max(String(v.n).length, String(v.d).length) * 52 * 0.62 + 8;
+          pic = svgWrap(160, 170, '<g data-part="sfrac">' + txt(80, 62, v.n, 52) + '<line x1="' + f2(80 - fw10 / 2) + '" y1="80" x2="' + f2(80 + fw10 / 2) + '" y2="80" stroke="' + INK + '" stroke-width="2.5"/>' + txt(80, 146, v.d, 52) + '</g>', 'a fraction');
+        }
         steps = [{ text: 'The numerator is on top. The denominator is at the bottom.', change: v.n + ' on top, ' + v.d + ' at the bottom', say: 'Denominator: down at the bottom.' },
           { text: 'Circle the ' + w + '.', change: items[right], say: 'The ' + w + ' is ' + items[right] + '.' }];
       } else if (kind === 'worth') {
@@ -4769,9 +4778,9 @@
       } else if (kind === 'pow') {
         var tens = []; for (var q = 0; q < v.n; q++) tens.push('10');
         var pw = function (e) { return K.fmt(Math.pow(10, e)); }, prod = P.q === 'exp';
-        items = prod ? [K.fmt(10 * v.n), pw(v.n - 1), pw(v.n), pw(v.n + 1)] : [K.fmt(10 * v.n), pw(v.n - 1), pw(v.n)]; right = 2;
-        why = [prod ? 'that is 10 × ' + v.n : 'that is 10 + 10 ... added, not multiplied', 'one 10 too few', '', 'one 10 too many'];
-        if (!prod) why[0] = 'that is ' + v.n + ' tens added, not multiplied';
+        var first = v.n <= 3 ? K.fmt(10 * v.n) : pw(v.n - 2);
+        items = prod ? [first, pw(v.n - 1), pw(v.n), pw(v.n + 1)] : [first, pw(v.n - 1), pw(v.n)]; right = 2;
+        why = [v.n > 3 ? 'two 10s too few' : prod ? 'that is 10 × ' + v.n : 'that is ' + v.n + ' tens added, not multiplied', 'one 10 too few', '', 'one 10 too many'];
         var SUPX = { 2: '²', 3: '³', 4: '⁴', 5: '⁵' };
         prompt = prod ? 'Which is equal to 10' + SUPX[v.n] + '? Circle it.' : tens.join(' × ') + ' = ? Circle.';
         steps = [{ text: prod ? '10' + SUPX[v.n] + ' = ' + tens.join(' × ') + '.' : 'Multiply the 10s one at a time.', change: tens.join(' × '), say: v.n + ' tens multiplied.' },
@@ -4893,7 +4902,7 @@
       } else if (kind === 'find' || kind === 'wordform') {
         var target = dstr(v.d, v.pl), nm = plw10(v.d, -v.pl);
         if (kind === 'find') {
-          var opts = v.pl === 1 ? [String(v.d), dstr(v.d, 1), dstr(v.d, 2), String(v.d * 10)] : v.pl === 2 ? [dstr(v.d, 1), dstr(v.d, 2), dstr(v.d, 3), v.d + '.00'] : [dstr(v.d, 1), dstr(v.d, 2), dstr(v.d, 3), K.fmt(v.d * 1000)];
+          var opts = v.pl === 1 ? [String(v.d), dstr(v.d, 1), dstr(v.d, 2), String(v.d * 10)] : v.pl === 2 ? [dstr(v.d, 1), dstr(v.d, 2), dstr(v.d, 3), v.d + '.00'] : [dstr(v.d, 1), dstr(v.d, 2), dstr(v.d, 3), String(v.d)];
           if (P.nch === 3) opts = opts.slice(0, 3).indexOf(target) >= 0 ? opts.slice(0, 3) : opts.slice(1);
           items = opts; right = items.indexOf(target);
           why = items.map(function (x) { if (x === target) return ''; var m = /^(\d+)\.(\d+)$/.exec(x); return m && +m[1] === 0 ? 'that is ' + plw10(v.d, -m[2].length) : 'that is ' + (x === v.d + '.00' ? v.d + ' ' + (v.d === 1 ? 'one' : 'ones') : x === String(v.d) ? plw10(v.d, 0) : x === String(v.d * 10) ? plw10(v.d, 1) : v.d + ' thousand'); });
@@ -5014,7 +5023,7 @@
     },
     build: function (v, P) {
       var ask = P.ask || 'there', d = v.d, n = v.n, pl = IWN10[d][1], tot = n * d, prompt, frame = '[] ' + pl, pic = '', story = '';
-      if (ask === 'one') { prompt = P.q === 'count' ? 'Count the ' + pl + ' in 1 whole.' : 'How many ' + pl + ' make one whole?'; pic = v.bar ? bars(d, 0, 1) : pies(d, 0, 1, 100); }
+      if (ask === 'one') { prompt = P.q === 'count' ? 'Count the ' + pl + ' in 1 whole.' : 'How many ' + pl + ' make one whole?'; pic = (v.bar ? bars(d, 0, 1) : pies(d, 0, 1, 100)).replace(/aria-label="[^"]*"/, 'aria-label="a whole cut into equal parts"'); }
       else if (ask === 'there') { prompt = 'There are ' + d + ' ' + pl + ' in 1 whole. Find the ' + pl + ' in ' + n + ' wholes.'; pic = pies(d, 0, n, n > 4 ? 56 : 70); }
       else if (ask === 'pizzas') { prompt = 'The pizzas are cut into ' + pl + '. How many ' + pl + ' are there?'; pic = pies(d, 0, n, n > 4 ? 56 : 70); }
       else if (ask === 'parts') { prompt = n + ' wholes. Each whole is ' + d + ' parts. Find how many parts.'; frame = n + ' × ' + d + ' = []'; }

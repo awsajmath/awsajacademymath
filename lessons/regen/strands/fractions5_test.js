@@ -185,8 +185,9 @@ solve.fractions_shade = function (p, H) {
   if ((m = /^(?:Draw 1 line\. Split the [a-z ]+ (?:into 2 equal parts|in half)\.|Draw a line to make 2 equal parts\.|Draw lines\. Split the [a-z ]+ into (\d) equal parts\.|Draw lines to make (\d) equal parts\.)$/.exec(p.prompt))) {
     const d = +(m[1] || m[2] || 2), s = readParts(H, p.picture, 'fractions_shade'), k = readParts(H, key, 'fractions_shade');
     H.ok(s.n === 1 && k.n === d && k.eq && k.k === 0, 'fractions_shade: line: an uncut shape; the key cut in ' + d + ' equal parts');
-    const lines = d === 2 ? 1 : k.shape === 'bar' ? 3 : 2;
-    return { answer: [], key: 'For example, ' + lines + (lines === 1 ? ' line' : ' lines') + ' through the middle: ' + d + ' equal parts', score: [d === 2 ? 0 : 1] };
+    const lines = d === 2 ? 1 : k.shape === 'bar' ? d - 1 : k.shape === 'pie' ? (d % 2 ? d : d / 2) : 2;
+    const where = k.shape === 'pie' && d % 2 ? ' from the center' : k.shape === 'bar' && d > 2 ? ' across the bar' : ' through the middle';
+    return { answer: [], key: 'For example, ' + lines + (lines === 1 ? ' line' : ' lines') + where + ': ' + d + ' equal parts', score: [{ 2: 0, 4: 1, 3: 2, 8: 3 }[d]] };
   }
   // round 10: shade an improper fraction (or a mixed number) on the bars, then convert
   if ((m = /^Shade ((\d+) (\d+)\/(\d+)|(\d+)\/(\d+)) on the bars\. Then convert\.$/.exec(p.prompt))) {
