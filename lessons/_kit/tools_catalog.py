@@ -216,6 +216,10 @@ T('convert', 'Convert units', T2, 'Two-column conversion table ("1 gallon = 4 qu
 T('clock', 'Clock', T1, 'Analog clock with draggable hands; digital tap-to-show; start and end time with the time between.',
   'telling time to hour/half/5 min/1 min, elapsed time', '1.MD.B.3, 2.MD.C.7, 3.MD.A.1', '1-3',
   'time ("3:45"), to (end time), digital, hands', {'time': '9:20', 'to': '9:45'})
+T('timeline', 'Time line (elapsed time)', 'tk/timeline.js', 'A bold time line from the start time to the end time: jumps to the next o\'clock, then hours, then minutes (animated); a.m./p.m. and 24-hour labels, small clocks; Show me step by step and Try it (tap where each jump lands, pick the total).',
+  'elapsed time (how long), end time, start time (count back), crossing 12:00 and noon, 24-hour timetables, reading a clock', '2.MD.C.7, 3.MD.A.1, 4.MD.A.2', '1-4',
+  'start ("9:40"), end ("11:15"), ticks (5|10|30), clock (true: small clocks), jumps (list of times to hop through)',
+  {'start': '9:40', 'end': '11:15', 'ticks': 5})
 T('calendar', 'Calendar', T2, 'A month (or the year); tap 2 dates to count the days between.',
   'days, weeks, months; durations in days', '1.MD, 3.MD.A.1', 'K-3', 'month, start, days, year, highlight, from, to, mode ("year")',
   {'month': 'March', 'from': 3, 'to': 20})
@@ -350,16 +354,6 @@ P('equationbalance', 'Number balance (equations)', 11, 400, 'K-5', 'K.OA.A.3, 1.
   {'left': '8 + 4', 'right': '? + 5', 'answer': 7},
   'A real pan balance with cubes → the equation balance → the equals sign as "the same as", not "the answer is".',
   near='balance, scale, partwhole')
-P('timeline', 'Time number line (elapsed time)', 12, 400, '1-4', '2.MD.C.7, 3.MD.A.1, 4.MD.A.2',
-  'Hops along a time number line from a start time to an end time to find the time between.',
-  'A horizontal line labeled in hours with 5-minute (or 15-minute) ticks, from the start time to the end time, beside an '
-  'analog clock that moves as the hops are added. Jumps go to the next o\'clock first, then hours, then minutes '
-  '(9:40 → 10:00 is 20 min, → 11:00 is 1 h, → 11:15 is 15 min: 1 h 35 min). Unknown start, end or duration as "?". '
-  'a.m./p.m. and 24-hour labels optional.',
-  'start ("9:40"), end ("11:15"), duration, ticks (5|15|30), jumps (list of times to hop through), clock (true)',
-  {'start': '9:40', 'end': '11:15', 'ticks': 5},
-  'Moving the hands on a real clock → hops on a time line → elapsed time as an addition of hours and minutes.',
-  near='clock (to), numberline')
 P('perimeter', 'Area and perimeter explorer (rectilinear shapes)', 13, 320, '2-5', '3.MD.C.5-7, 3.MD.D.8, 4.MD.A.3, 5.MD.C (readiness)',
   'Rectilinear shapes on squares: count area inside and perimeter around, split into rectangles, missing sides.',
   'A shape on a square grid (or a sketch with side lengths, not to scale). Tap the inside to count squares (area), tap '
