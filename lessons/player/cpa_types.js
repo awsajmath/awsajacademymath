@@ -11008,9 +11008,11 @@
   } });
 
   /* ---------------------------------------------------------------- compare-small: compare and order numbers to 20 (more, fewer, same, <, >), K-G5
-     Make it follows the card: cube towers side by side (default), rows of cubes lined up from the left (the card says row), or
-     ten frames (the card says ten frame; a full frame is 1 ten). See it: two rows of dots lined up, a line from each dot to a
-     partner, the dots with no partner ringed in gold; or a number line when the card uses a line or a track ("further along").
+     Make it follows the card's tool: ten frames (a full frame is 1 ten), a floor line or track (counters on a number track),
+     counters on the pictures, rows of cubes lined up from the left, cube towers side by side (the fallback). Any number over 10:
+     ten rods and loose cubes (never one tall stack). See it: two rows of dots lined up, a line from each dot to a partner, the
+     dots with no partner ringed in gold; or a number line when the card uses a line or a track, and always past 10 (never a dot
+     row past 10; the line is cut to the fives round the numbers).
      Kinds: sym (<, > or =), words (circle the words), gtl (greater than or less than?), pick (circle the greater number),
      order (3 or 4 numbers), story (Noor has 6. Rami has 4. Circle the word.), groups (towers, rows or boxes on the card's own
      picture, counted from the picture), tf (“7 > 4.” True or False). The answer key is never read; the last step says the task. */
@@ -11030,7 +11032,7 @@
   // o.nums: number boxes under the towers; o.labs: names or letters under them; o.ten: cubes past 10 in a lighter shade
   function csTowers(vals, o) {
     o = o || {}; const mx = Math.max(1, ...vals), s = Math.min(34, Math.floor(300 / mx)), gap = vals.length > 2 ? 110 : 150, W = 60 + vals.length * gap;
-    const floor = 20 + mx * s + 6, H = floor + (o.nums ? 64 : 14) + (o.labs ? 34 : 0), mn = Math.min(...vals);
+    const floor = 20 + mx * s + 6, H = floor + (o.nums ? 64 : 14) + (o.labs ? 34 : 0) + 16, mn = Math.min(...vals);
     let sv = `<line x1="16" x2="${W - 16}" y1="${floor}" y2="${floor}" stroke="${INK}" stroke-width="3"/>`;
     vals.forEach((n, i) => { const x = 30 + gap / 2 + i * gap - s / 2, col = o.cols ? o.cols[i] : CS_COL[i];
       for (let k = 0; k < n; k++) { const y = floor - 3 - (k + 1) * s, lite = o.ten && k >= 10;
@@ -11044,7 +11046,7 @@
     return svg(W, H, sv);
   }
   // rows: dots (See it) or cubes (Make it, o.cubes), one row per number, lined up from the left, a gap after every 5.
-  // o.match: a line from each dot to its partner in the next row, the dots with no partner ringed; o.nums / o.labs at the left
+  // o.match: a line from each dot to its partner in the next row, the dots with no partner ringed (not with o.noRing); o.nums / o.labs at the left
   function csRows(vals, o) {
     o = o || {}; const mx = Math.max(1, ...vals), sp = mx > 15 ? 26 : 32, r = o.cubes ? sp / 2 - 2 : sp / 2 - 4, rh = 62;
     const X0 = (o.nums || o.labs) ? 110 : 24, xs = k => X0 + k * sp + Math.floor(k / 5) * 8 + sp / 2, W = xs(mx - 1) + sp / 2 + 30, H = 14 + vals.length * rh + 6;
@@ -11056,13 +11058,13 @@
         sv += o.cubes ? `<rect x="${cx - r}" y="${y - r}" width="${2 * r}" height="${2 * r}" fill="${col}" stroke="${INK}" stroke-width="1.6"/>`
           : `<circle cx="${cx}" cy="${y}" r="${r}" fill="${col}" stroke="${INK}" stroke-width="1.4"/>`; }
       if (o.match && i + 1 < vals.length) { const m = Math.min(n, vals[i + 1]); for (let k = 0; k < m; k++) sv += `<line x1="${xs(k)}" x2="${xs(k)}" y1="${y + r + 2}" y2="${y + rh - r - 2}" stroke="#5F6B7A" stroke-width="2.4"/>`; }
-      if (o.match && n > mn && vals.length === 2) { const x1 = xs(mn) - r - 6, x2 = xs(n - 1) + r + 6;
+      if (o.match && !o.noRing && n > mn && vals.length === 2) { const x1 = xs(mn) - r - 6, x2 = xs(n - 1) + r + 6;
         sv += `<rect x="${x1}" y="${y - r - 7}" width="${x2 - x1}" height="${2 * r + 14}" rx="${r + 7}" fill="none" stroke="${GOLD}" stroke-width="4"/>`; }
     });
     return svg(Math.max(W, 200), H, sv);
   }
   // ten frames: one line per number (1 or 2 frames), the number in a box at the left. o.ring 'tens' | 'ones': a gold ring round
-  // the full frames or the ones frames; o.match: the counters of the bigger number past the smaller one ringed (numbers to 10)
+  // every full frame (both for 20) or the ones frames; o.match: the counters of the bigger number past the smaller one ringed (numbers to 10)
   function csFrames(vals, o) {
     o = o || {}; const two = vals.some(v => v > 10), FX = 110, fw = 5 * C, gap = 24, rh = 2 * C + 22, W = FX + (two ? 2 * fw + gap : fw) + 20, H = 14 + vals.length * rh;
     const mn = Math.min(...vals); let sv = '';
@@ -11071,21 +11073,54 @@
       const nf = two ? 2 : 1;
       for (let f = 0; f < nf; f++) { const fx = FX + f * (fw + gap), base = f * 10;
         sv += frame(fx, y, k => base + k < n ? { c: col, ring: o.match && vals.length === 2 && !two && base + k >= mn } : null); }
-      if (o.ring === 'tens' && n >= 10) sv += `<rect x="${FX - 6}" y="${y - 6}" width="${fw + 12}" height="${2 * C + 12}" rx="12" fill="none" stroke="${GOLD}" stroke-width="4"/>`;
+      if (o.ring === 'tens' && n >= 10) sv += `<rect x="${FX - 6}" y="${y - 6}" width="${(n >= 20 ? 2 * fw + gap : fw) + 12}" height="${2 * C + 12}" rx="12" fill="none" stroke="${GOLD}" stroke-width="4"/>`;
       if (o.ring === 'ones' && two) { const fx = n >= 10 ? FX + fw + gap : FX; sv += `<rect x="${fx - 6}" y="${y - 6}" width="${fw + 12}" height="${2 * C + 12}" rx="12" fill="none" stroke="${GOLD}" stroke-width="4"/>`; }
     });
     return svg(W, H, sv);
   }
-  // a number line lo..hi, a tick for every number; the given numbers ringed in their colors, numbers big enough to read
-  function csLine(vals, lo, hi) {
-    const W = 660, x0 = 36, st = (W - 2 * x0) / (hi - lo), X = n => x0 + (n - lo) * st, Y = 30, fs = st >= 40 ? 24 : 19, rr = Math.min(st / 2 + 1, 19);
+  // a number line lo..hi, a tick for every number; the given numbers ringed in their colors (o.cols), numbers big enough to read.
+  // A line past 10 numbers labels only the fives and the ringed numbers; each ring is as big as the room to the next ring allows,
+  // and a five's label that would touch a ring is left out.
+  function csLine(vals, lo, hi, o) {
+    o = o || {}; const W = 660, x0 = 36, st = (W - 2 * x0) / (hi - lo), X = n => x0 + (n - lo) * st, Y = 30, wide = hi - lo > 10, fs = st >= 40 ? 24 : 18;
+    const rOf = n => { const d = vals.filter(v => v !== n).map(v => Math.abs(v - n) * st); return Math.min(19, d.length ? Math.min(...d) / 2 - 2 : 19); };
     let sv = `<line x1="${x0 - 18}" x2="${W - x0 + 18}" y1="${Y}" y2="${Y}" stroke="${INK}" stroke-width="3"/>`;
-    for (let n = lo; n <= hi; n++) { const i = vals.indexOf(n), col = i >= 0 ? CS_COL[i] : null;
+    for (let n = lo; n <= hi; n++) { const i = vals.indexOf(n), col = i >= 0 ? (o.cols ? o.cols[i] : CS_COL[i]) : null;
       sv += `<line x1="${X(n)}" x2="${X(n)}" y1="${Y - 9}" y2="${Y + 9}" stroke="${INK}" stroke-width="2"/>`;
-      if (col) sv += `<circle cx="${X(n)}" cy="${Y + 32}" r="${rr}" fill="${CS_TINT[col]}" stroke="${col}" stroke-width="3"/>`;
-      sv += txt(X(n), Y + 33, n, { size: col ? fs + 1 : fs, w: col ? 800 : 500, fill: col || '#444' }); }
-    return svg(W, Y + 60, sv);
+      if (col) { const rr = rOf(n); sv += `<circle cx="${X(n)}" cy="${Y + 32}" r="${rr}" fill="${CS_TINT[col]}" stroke="${col}" stroke-width="3"/>` + txt(X(n), Y + 33, n, { size: rr >= 17 ? fs + 1 : 17, w: 800, fill: col }); }
+      else if (!wide || (n % 5 === 0 && !vals.some(v => Math.abs(v - n) * st < rOf(v) + 14))) sv += txt(X(n), Y + 33, n, { size: fs, w: 500, fill: '#444' }); }
+    return svg(W, Y + 76, sv);
   }
+  // the line or track to draw: 0 to 10, 10 to 20, or cut to the fives round the numbers (9, 12, 15: 5 to 15)
+  const csmRange = vs => { const mn = Math.min(...vs), mx = Math.max(...vs); return mx <= 10 ? [0, 10] : mn >= 10 ? [10, 20] : [Math.floor(mn / 5) * 5, Math.ceil(mx / 5) * 5]; };
+  // a number track lo..hi: a box for each number, a counter in the number's color above each given number (2 counters for a pair the same)
+  function csmTrack(vals, lo, hi) {
+    const n = hi - lo + 1, bw = Math.min(56, Math.floor(620 / n)), W = 40 + n * bw, by = 54, fz = Math.min(24, Math.round(bw * .55)), r = Math.min(16, bw / 2 - 3);
+    let sv = ''; const X = k => 20 + (k - lo) * bw;
+    for (let k = lo; k <= hi; k++) if (!vals.includes(k)) sv += `<rect x="${X(k)}" y="${by}" width="${bw}" height="${bw}" fill="#fff" stroke="${INK}" stroke-width="2"/>` + txt(X(k) + bw / 2, by + bw / 2 + 1, k, { size: fz, w: 500, fill: '#444' });
+    for (let k = lo; k <= hi; k++) { const i = vals.indexOf(k); if (i < 0) continue; const col = CS_COL[i], two = vals.filter(v => v === k).length > 1, cx = X(k) + bw / 2;
+      sv += `<rect x="${X(k)}" y="${by}" width="${bw}" height="${bw}" fill="${CS_TINT[col]}" stroke="${col}" stroke-width="3"/>` + txt(cx, by + bw / 2 + 1, k, { size: fz, w: 800, fill: col });
+      (two ? [[cx - r * .7, CS_COL[i]], [cx + r * .7, CS_COL[vals.lastIndexOf(k)]]] : [[cx, col]]).forEach(([x, c]) => { sv += `<circle cx="${x}" cy="${by - r - 8}" r="${two ? r * .8 : r}" fill="${c}" stroke="${INK}" stroke-width="1.6"/>`; }); }
+    return svg(W, by + bw + 16, sv);
+  }
+  // numbers past 10 as ten rods and loose cubes standing on one floor (a ten rod is 10 cubes joined); o.ring 'tens' | 'ones': a gold
+  // ring round the rods or round the loose cubes; o.nums: number boxes under each build; o.labs: names under them
+  function csmRods(vals, o) {
+    o = o || {}; const s = 22, gap = vals.length > 2 ? 140 : 170, W = 40 + vals.length * gap, floor = 20 + 10 * s + 6, H = floor + (o.nums ? 64 : 14) + (o.labs ? 34 : 0) + 16;
+    let sv = `<line x1="16" x2="${W - 16}" y1="${floor}" y2="${floor}" stroke="${INK}" stroke-width="3"/>`;
+    vals.forEach((n, i) => { const col = o.cols ? o.cols[i] : CS_COL[i], tn = Math.floor(n / 10), on = n % 10, rw = tn ? tn * (s + 8) - 8 : 0;
+      const cw = rw + (tn && on ? 22 : 0) + (on ? s : 0), cx = 20 + gap / 2 + i * gap, x0 = cx - cw / 2, ox = x0 + rw + (tn ? 22 : 0);
+      for (let r = 0; r < tn; r++) { const rx = x0 + r * (s + 8); sv += `<rect x="${rx}" y="${floor - 3 - 10 * s}" width="${s}" height="${10 * s}" rx="3" fill="${col}" stroke="${INK}" stroke-width="2"/>`;
+        for (let k = 1; k < 10; k++) sv += `<line x1="${rx + 1}" x2="${rx + s - 1}" y1="${floor - 3 - k * s}" y2="${floor - 3 - k * s}" stroke="#fff" stroke-width="1.6"/>`; }
+      for (let k = 0; k < on; k++) sv += `<rect x="${ox}" y="${floor - 3 - (k + 1) * s + 2}" width="${s}" height="${s - 4}" rx="3" fill="${col}" stroke="${INK}" stroke-width="1.6"/>`;   // loose cubes: a small gap between each
+      if (o.ring === 'tens' && tn) sv += `<rect x="${x0 - 6}" y="${floor - 9 - 10 * s}" width="${rw + 12}" height="${10 * s + 12}" rx="10" fill="none" stroke="${GOLD}" stroke-width="4"/>`;
+      if (o.ring === 'ones' && on) sv += `<rect x="${ox - 6}" y="${floor - 9 - on * s}" width="${s + 12}" height="${on * s + 12}" rx="10" fill="none" stroke="${GOLD}" stroke-width="4"/>`;
+      if (o.nums) sv += box(cx, floor + 34, o.nums[i], col);
+      if (o.labs && o.labs[i]) sv += txt(cx, floor + (o.nums ? 64 : 14) + 16, o.labs[i], { size: 22, w: 700 });
+    });
+    return svg(W, H, sv);
+  }
+  const csmRodTxt = n => { const tn = Math.floor(n / 10), on = n % 10; return !n ? 'no cubes' : tn && on ? `${csPl(tn, 'ten rod')} and ${csPl(on, 'cube')}` : tn ? csPl(tn, 'ten rod') : csPl(on, 'cube'); };
   // every drawn shape of the card's one picture, in the outer svg's frame: {t, fill, b, w, h, cx, cy, rx}
   function csShapes(el) {
     const svgs = el && el.querySelectorAll ? [...el.querySelectorAll('svg')].filter(x => !(x.closest && x.closest('.cpa-pill, .cpa-chips, .ps-layer, .answer, button, .pm')) && !(x.parentElement && x.parentElement.closest && x.parentElement.closest('svg'))) : [];
@@ -11134,9 +11169,10 @@
           let n = Object.values(cnt).sort((p, q) => q - p)[0] || 0;
           const mine = cl ? cl.filter(o => inB(o, c.b) && o.w < c.w * .8) : [];
           if (mine.length) { const ws = mine.map(o => o.w * o.h).sort((p, q) => p - q), md = ws[ws.length >> 1]; if (ws.every(a => a < md * 1.6 && a > md / 1.6) && mine.length <= n) n = mine.length; }   // like objects: count them (shapes with repeated parts, wheels)
-          return { n, lab: labOf(c.b), b: c.b }; })
+          const top1 = Object.entries(cnt).sort((p, q) => q[1] - p[1])[0];
+          return { n, lab: labOf(c.b), b: c.b, circ: Object.keys(cnt).length === 1 && /^circle\|/.test(top1[0]) }; })   // circ: plain counters, only one kind of circle in the box
           .sort((p, q) => Math.abs(p.b[1] - q.b[1]) > 40 ? p.b[1] - q.b[1] : p.b[0] - q.b[0]);
-        if (gs.some(g => !g.n)) return null; gs.pic = 'set'; return done(gs);
+        if (gs.some(g => !g.n)) return null; gs.pic = 'set'; const res = done(gs); if (res) res.circ = gs.every(g => g.circ); return res;
       }
     }
     if (!r) return null;
@@ -11145,6 +11181,12 @@
       if (r.loose > (names ? names.length : 0) || r.frames.length < 2) return null;   // only the name tags may sit outside the frames
       if (names && r.frames.length === 2 * names.length) {   // 2 frames for each name: the first one full when the number is past 10
         const gs = names.map((nm, i) => ({ n: nf[2 * i] + nf[2 * i + 1], lab: nm })); if (names.some((_, i) => nf[2 * i + 1] && nf[2 * i] !== 10)) return null; gs.pic = 'frame'; return done(gs); }
+      if (names) {   // 1 or 2 frames under each name tag (8 under one name, 19 under the next): each counter goes to the name above it
+        const tags = names.map(nm => letters.find(z => z.s === nm)), dots = sh.filter(z => z.t === 'circle' && !coPlain(z.fill));
+        if (!tags.every(Boolean) || tags.some(z => Math.abs(z.y - tags[0].y) > 10) || dots.length !== nf.reduce((p, q) => p + q, 0)) return null;
+        const xs = tags.map(z => z.x), sp = Math.min(...xs.slice(1).map((x, i) => Math.abs(x - xs[i]))), cnt = names.map(() => 0); if (!(sp > 40)) return null;
+        for (const d of dots) { const k = xs.map((x, i) => [Math.abs(d.cx - x), i]).sort((p, q) => p[0] - q[0])[0]; if (k[0] > sp / 2 - 4 || d.cy < tags[0].y) return null; cnt[k[1]]++; }
+        const gs = names.map((nm, i) => ({ n: cnt[i], lab: nm })); gs.pic = 'frame'; return done(gs); }
       if (r.frames.length > 4) return null; const gs = nf.map(n => ({ n })); gs.pic = 'set'; return done(gs); }
     if (r.kind === 'hoops') { const gs = r.groups.map(g => ({ n: g.objs.length, lab: g.label })); gs.pic = 'set'; return done(gs); }
     const objs = r.objs || [];
@@ -11186,8 +11228,9 @@
     const chips = el ? [...el.querySelectorAll('.sch')].map(x => x.textContent.replace(/\s+/g, ' ').trim()).filter(Boolean) : [];
     const toks = arr => { const r = arr.map(csTok); return r.every(Boolean) ? r : null; };
     let kind = '', pairs = [], set = null, dir = 0, last = '', names = null, groups = null, gnoun = '', gobj = '', task = '';
-    const tool0 = /ten frame/i.test(cMake) ? 'frames' : /\brows? of\b|\ba row\b|lined up from the left/i.test(cMake) ? 'rows' : 'towers';
-    const lineSee = /number line|\bline (?:0|10) to|\btrack\b|on a (?:floor )?line|on the line|further along/i.test(cSee + ' ' + t);
+    // the card's own tool, in this order: ten frames, a floor line or track, counters on the pictures, rows, towers (the fallback)
+    const tool0 = /ten frame/i.test(cMake) ? 'frames' : /floor (?:number )?line|on a (?:number )?track|on a floor/i.test(cMake) ? 'track' : /counter on each|\bPair a\b/i.test(cMake) ? 'counters' : /\brows? of\b|\ba row\b|lined up from the left/i.test(cMake) ? 'rows' : 'towers';
+    const lineSee = /number line|\bline (?:0|10) to|\b\d+ to \d+ (?:number )?(?:line|track)\b|\btrack \d+ to \d+|\btrack\b|on a (?:floor )?line|on the line|further along/i.test(cSee + ' ' + t);
     let m;
     // ---- a sign between numbers
     const symRx = new RegExp(`^(?:Count(?: the \\w+)?\\. )?(?:Compare ${CS_N} and ${CS_N}\\. )?(?:Circle ${CS_NX} and ${CS_NX} on the line\\. )?(?:Count(?: the \\w+)?\\. )?(?:Compare\\. )?(Write|Circle) (<, > or =|< or >|>, < or =|the sign)\\.?:? ?(.*)$`, 'i');
@@ -11232,6 +11275,10 @@
     } else if (/^(?:Write the numbers in order\. Start with the (smallest|greatest)\.|(?:Do all the numbers have a ten\? )?Write them in order, (?:smallest|greatest) first\.|Order (?:the cube trains )?from (smallest|greatest) to (?:greatest|smallest)\.(?: , ,)?|Order the cube trains from (greatest|smallest) to (?:smallest|greatest)\.(?: , ,)?)$/i.test(t)) {
       const mm = /(smallest|greatest)/i.exec(t); dir = /small/i.test(mm[1]) ? 1 : -1;
       const sv = cmdSvgNums(el); if (sv) { set = toks(sv); }
+      const stx = el ? [...el.querySelectorAll('svg text')].map(x => x.textContent.trim()).filter(Boolean) : [];
+      if (!set && stx.length >= 3 && stx.length <= 4) set = toks(stx);   // number cards with words: nineteen, zero, fifteen
+      if (!set && !quick && stx.length >= 3 && stx.length <= 4 && stx.every(x => /^[A-Z][a-z]{2,}$/.test(x))) {   // name tags over ten frames, counted from the frames
+        const g = csGroups(el, { names: stx }); if (g && g.pic === 'frame' && g.labs) { set = g.vals.map(v => ({ v, s: String(v) })); groups = g; } }
       if (!set && /cube trains/.test(t)) { const g = el ? csGroups(el) : null; if (g && g.pic === 'train' && g.vals.length >= 3) { set = g.vals.map(v => ({ v, s: String(v) })); groups = g; } }
       if (!set) return null; kind = 'order';
     } else if ((m = new RegExp(`^(\\w+) has ${CS_N} (\\w+)\\. (\\w+) has ${CS_N} \\3\\. Circle the word\\.(.*)$`).exec(t))) {
@@ -11257,50 +11304,75 @@
     const all = pairs.length ? pairs.flat() : set ? set : groups.vals.map(v => ({ v }));
     if (all.some(n => n.v > 20)) return null;
     const make = [], see = [], hi20 = all.some(n => n.v > 10);
-    const tool = /cube trains/.test(t) ? 'rows' : groups && groups.pic === 'row' ? 'rows' : groups && groups.pic === 'train' ? 'rows' : groups ? (groups.pic === 'tower' ? 'towers' : 'rows') : tool0;
-    const nm = (n, i) => n.word ? `${n.s} (${n.v})` : n.s;
-    const lo = Math.min(...all.map(n => n.v)) >= 10 ? 10 : 0, hi = Math.max(...all.map(n => n.v)) > 10 ? 20 : 10;
+    let tool = /cube trains/.test(t) ? 'rows' : groups ? (groups.pic === 'tower' ? 'towers' : groups.pic === 'frame' ? 'frames' : 'rows') : tool0;
+    // past 10 there is never one tall stack or a long row: a ten rod and loose cubes, like the cards (and whenever the card builds rods)
+    if ((tool === 'towers' || tool === 'rows') && !groups && (hi20 || /\brods?\b|ten stick/i.test(cMake) && all.some(n => n.v >= 10))) tool = 'rods';
+    const [lo, hi] = csmRange(all.map(n => n.v));
     const ten = hi20;
-    // ---- word numbers first: "five is 5"
-    const wordStep = ns => { const w = ns.filter(n => n.word); return w.length ? { text: `${csList(w.map(n => n.s))} ${w.length > 1 ? 'are' : 'is'} ${csList(w.map(n => String(n.v)))}.` } : null; };
+    // See it: a number line when the card uses one, and for any number past 10 (never a dot row past 10); ten frames when the card draws them
+    const seeMode = lineSee ? 'line' : hi20 ? (tool === 'frames' && /frame/i.test(cSee) && pairs.length <= 1 && !quick ? 'frames' : 'line') : 'dots';
+    const noun = (/\bCount the (\w+?)s\b/.exec(t) || [])[1] || 'picture';
+    // ---- word numbers first: "Five is 5. Two is 2."
+    const wordStep = ns => { const w = ns.filter((n, i) => n.word && ns.findIndex(z => z.s === n.s) === i); return w.length ? { text: w.map(n => `${n.s[0].toUpperCase()}${n.s.slice(1)} is ${n.v}.`).join(' ') } : null; };
+    const eqQ = 'Is one number further along, or are they at the same place?';
     // ---- one pair (or the 2 numbers of a pick or story): Make it and See it
     const pairSteps = (p, labs) => {
-      const [a, b] = p.map(n => n.v), mk = [], sv = [], nums = p.map(n => String(n.v)), cube = csPl;
+      const [a, b] = p.map(n => n.v), mk = [], sv = [], nums = p.map(n => String(n.v)), cube = csPl, z = a === 0 || b === 0, mx = Math.max(a, b);
       const ws = wordStep(p); if (ws) mk.push(ws);
       const for2 = labs ? [` for ${labs[0]}`, ` for ${labs[1]}`] : ['', ''];
-      if (tool === 'frames') {
+      if (tool === 'track') {
+        mk.push({ text: a === b ? `Put 2 counters on ${a} on a number track from ${lo} to ${hi}.` : `Put a counter on ${a}${for2[0]} and on ${b}${for2[1]} on a number track from ${lo} to ${hi}.`, pic: () => csmTrack([a, b], lo, hi) });
+        mk.push({ text: a === b ? `Start at ${lo}. Walk along. Is one counter further along, or are they on the same number?` : `Start at ${lo}. Walk along. Which counter comes ${dir > 0 ? 'first' : 'last'}?` });
+      } else if (tool === 'rods') { const ta = Math.floor(a / 10), tb = Math.floor(b / 10);
+        mk.push({ text: a === b ? `Build ${a}: ${csmRodTxt(a)}. Build ${b} again.` : `Build ${a}${for2[0]}: ${csmRodTxt(a)}. Build ${b}${for2[1]}: ${csmRodTxt(b)}.`, pic: () => csmRods([a, b], { nums, labs }) });
+        mk.push(ta !== tb ? { text: `Count the ten rods first: ${ta} and ${tb}. Which has more?`, pic: () => csmRods([a, b], { nums, labs, ring: 'tens' }) }
+          : { text: `Line up the ten rods. Compare the cubes: ${a % 10} and ${b % 10}.`, pic: () => csmRods([a, b], { nums, labs, ring: 'ones' }) });
+      } else if (tool === 'counters') {
+        mk.push({ text: `Put a counter on each ${noun}. Make 2 rows, lined up from the left.`, pic: () => csRows([a, b], { nums }) });
+        mk.push({ text: 'Match each counter with a counter in the other row. Look for counters left over.', pic: () => csRows([a, b], { nums, match: true }) });
+      } else if (tool === 'frames') {
         if (!hi20) { mk.push({ text: a === 0 || b === 0 ? `Put ${cube(Math.max(a, b), 'counter')} on one ten frame. Leave the other frame empty for 0.` : `Put ${cube(a, 'counter')} on one ten frame${for2[0]} and ${b} on another${for2[1]}.`, pic: () => csFrames([a, b], { nums }) });
-          mk.push({ text: 'Match the counters row by row. Look for counters left over.', pic: () => csFrames([a, b], { nums, match: true }) }); }
+          mk.push({ text: z ? 'The other frame is empty. Look for counters left over.' : 'Match the counters row by row. Look for counters left over.', pic: () => csFrames([a, b], { nums, match: true }) }); }
         else { const ta = Math.floor(a / 10), tb = Math.floor(b / 10);
           mk.push({ text: `Build ${a}${for2[0]} and ${b}${for2[1]} on ten frames. A full frame is 1 ten.`, pic: () => csFrames([a, b], { nums }) });
           mk.push(ta !== tb ? { text: `Count the full frames first: ${ta} and ${tb}. Which has more?`, pic: () => csFrames([a, b], { nums, ring: 'tens' }) }
             : { text: `The full tens are the same. Compare the ones: ${a % 10} and ${b % 10}.`, pic: () => csFrames([a, b], { nums, ring: 'ones' }) }); }
       } else if (tool === 'rows') {
-        mk.push({ text: `Make a row of ${cube(a, 'cube')}${for2[0]}. Make a row of ${b}${for2[1]} under it, lined up from the left.`, pic: () => csRows([a, b], { cubes: true, nums }) });
-        mk.push({ text: 'Match each cube with a cube in the other row. Look for cubes left over.', pic: () => csRows([a, b], { cubes: true, nums, match: true }) });
+        mk.push({ text: z ? `Make a row of ${cube(mx, 'cube')}${for2[a ? 0 : 1]}. 0 is no cubes.` : `Make a row of ${cube(a, 'cube')}${for2[0]}. Make a row of ${b}${for2[1]} under it, lined up from the left.`, pic: () => csRows([a, b], { cubes: true, nums }) });
+        mk.push({ text: z ? '0 has no cubes to match. Look for cubes left over.' : 'Match each cube with a cube in the other row. Look for cubes left over.', pic: () => csRows([a, b], { cubes: true, nums, match: true }) });
       } else {
         mk.push({ text: a === 0 || b === 0 ? `Build a tower of ${cube(Math.max(a, b), 'cube')}${for2[a ? 0 : 1]}. 0 is no cubes.` : `Build a tower of ${cube(a, 'cube')}${for2[0]} and a tower of ${cube(b, 'cube')}${for2[1]}.`, pic: () => csTowers([a, b], { nums, ten, labs }) });
         mk.push({ text: a === 0 || b === 0 ? '0 has no cubes to match. Look for cubes left over.' : 'Stand them side by side. Match the cubes 1 to 1. Look for cubes left over.', pic: () => csTowers([a, b], { nums, ten, labs, match: true }) });
       }
-      if (lineSee) {
+      if (seeMode === 'line' && a === b) {   // one number: one ring
+        sv.push({ text: `Draw a number line from ${lo} to ${hi}. Ring ${a}.`, pic: () => csLine([a], lo, hi, { cols: [GOLD] }) });
+        sv.push({ text: eqQ });
+      } else if (seeMode === 'line') {
         sv.push({ text: `Draw a number line from ${lo} to ${hi}. Ring ${a} and ${b}.`, pic: () => csLine([a, b], lo, hi) });
         sv.push({ text: 'The number further along is greater. Which one is further along?' });
+      } else if (seeMode === 'frames') {
+        sv.push({ text: `Draw ten frames for ${a} and ${b}, like the build.`, pic: () => csFrames([a, b], { nums }) });
+        sv.push({ text: 'Compare the full frames first. Then compare the ones.', pic: () => csFrames([a, b], { nums, ring: 'tens' }) });
       } else {
-        sv.push({ text: a === 0 || b === 0 ? `Draw ${cube(Math.max(a, b), 'dot')} in one row. 0 is no dots.` : `Draw ${cube(a, 'dot')} in one row${for2[0]}. Draw ${b} under them${for2[1]}, lined up.`, pic: () => csRows([a, b], { nums }) });
-        sv.push({ text: 'Draw a line from each dot to a partner. Ring any dot with no partner.', pic: () => csRows([a, b], { nums, match: true }) });
+        sv.push({ text: z ? `Draw ${cube(mx, 'dot')} in one row. 0 is no dots.` : `Draw ${cube(a, 'dot')} in one row${for2[0]}. Draw ${b} under ${a === 1 ? 'it' : 'them'}${for2[1]}, lined up.`, pic: () => csRows([a, b], { nums }) });
+        sv.push({ text: z ? '0 has no dots to match. Ring the dots with no partner.' : 'Draw a line from each dot to a partner. Ring any dot with no partner.', pic: () => csRows([a, b], { nums, match: true }) });
       }
       return { mk, sv };
     };
-    const quickPair = p => { const [a, b] = p.map(n => n.v), nums = p.map(n => String(n.v));
-      return lineSee ? { text: `Ring ${a} and ${b} on a number line from ${lo} to ${hi}. ${dir > 0 ? 'The smaller number comes first.' : 'Which one is further along?'}`, pic: () => csLine([a, b], lo, hi) }
-        : { text: a === 0 || b === 0 ? `Draw ${cube(Math.max(a, b), 'dot')}. 0 is no dots. Ring any dot with no partner.` : `Draw ${a} dots and ${b} dots in 2 rows, lined up. Ring any dot with no partner.`, pic: () => csRows([a, b], { nums, match: true }) }; };
+    const quickPair = p => { const [a, b] = p.map(n => n.v), nums = p.map(n => String(n.v)), z = a === 0 || b === 0;
+      if (seeMode !== 'dots') return a === b ? { text: `Ring ${a} on a number line from ${lo} to ${hi}. ${eqQ}`, pic: () => csLine([a], lo, hi, { cols: [GOLD] }) }
+        : { text: `Ring ${a} and ${b} on a number line from ${lo} to ${hi}. ${dir > 0 ? 'The smaller number comes first.' : 'Which one is further along?'}`, pic: () => csLine([a, b], lo, hi) };
+      if (z) return { text: `Draw ${csPl(Math.max(a, b), 'dot')}. 0 is no dots. Ring any dot with no partner.`, pic: () => csRows([a, b], { nums, match: true }) };
+      // smaller: the row that runs out first, no gold ring on the bigger number
+      return dir > 0 ? { text: `Draw ${csPl(a, 'dot')} and ${csPl(b, 'dot')} in 2 rows, lined up. Which row runs out first?`, pic: () => csRows([a, b], { nums, match: true, noRing: true }) }
+        : { text: `Draw ${csPl(a, 'dot')} and ${csPl(b, 'dot')} in 2 rows, lined up. Ring any dot with no partner.`, pic: () => csRows([a, b], { nums, match: true }) }; };
     const out = (mk, sv) => ({ type: 'compare-small', kind, vals: all.map(n => n.v), make: quick ? [] : mk, see: sv });
     if (pairs.length) {
       if (quick) return out([], [quickPair(pairs[0])].concat(pairs.length > 1 ? [{ text: 'Do the same for the next pair.' }] : []));
       const r0 = pairSteps(pairs[0], names); make.push(...r0.mk); see.push(...r0.sv);
       pairs.slice(1).forEach(p => { const [c, d] = p.map(n => n.v), nums = p.map(n => String(n.v)), ws = wordStep(p);
         make.push({ text: `${ws ? ws.text + ' ' : ''}Do the same for ${c} and ${d}.` });
-        see.push(lineSee ? { text: `Now ring ${c} and ${d}. Which one is further along?`, pic: () => csLine([c, d], lo, hi) }
+        see.push(seeMode !== 'dots' ? (c === d ? { text: `Now ring ${c}. ${eqQ}`, pic: () => csLine([c], lo, hi, { cols: [GOLD] }) } : { text: `Now ring ${c} and ${d}. Which one is further along?`, pic: () => csLine([c, d], lo, hi) })
           : { text: `Now ${c} and ${d}: draw 2 rows, lined up. Ring any dot with no partner.`, pic: () => csRows([c, d], { nums, match: true }) }); });
       see.push({ text: last });
       return out(make, see);
@@ -11311,46 +11383,67 @@
     }
     // ---- 3 or 4 numbers: pick (greatest, smallest) or order
     if (set) {
-      const vs = set.map(n => n.v), nums = vs.map(String), L = csList(nums);
+      const vs = set.map(n => n.v), nums = vs.map(String), L = csList(nums), Lnz = csList(nums.filter(x => x !== '0')), z0 = vs.includes(0);
       const ws = wordStep(set);
-      if (quick) return out([], [lineSee ? { text: `Ring ${L} on a number line from ${lo} to ${hi}. The further along, the greater.`, pic: () => csLine(vs, lo, hi) }
+      if (quick) return out([], [seeMode !== 'dots' ? { text: `Ring ${L} on a number line from ${lo} to ${hi}. The further along, the greater.`, pic: () => csLine(vs, lo, hi) }
         : { text: `Draw a row of dots for each number, lined up. The longest row is the greatest.`, pic: () => csRows(vs, { nums }) }]);
       if (ws) make.push(ws);
-      if (tool === 'frames' && hi20) { const ts = vs.map(v => Math.floor(v / 10));
+      if (groups && groups.pic === 'frame') {   // name tags over ten frames: the numbers are counted from the frames, never told
+        const labs = groups.labs;
+        make.push({ text: 'Build each number on ten frames, like the card. A full frame is 1 ten.', pic: () => csFrames(vs, { labs }) });
+        make.push({ text: 'Count the full frames first. More full frames is greater. Then compare the ones.', pic: () => csFrames(vs, { labs, ring: 'tens' }) });
+        see.push({ text: `Write the number under each build. Find them on a number line from ${lo} to ${hi}.`, pic: () => csLine([], lo, hi) });
+        see.push({ text: 'The further along the line, the greater the number.' });
+        see.push({ text: last });
+        return out(make, see);
+      }
+      if (tool === 'track') {
+        make.push({ text: `Put a counter on ${L} on a number track from ${lo} to ${hi}.`, pic: () => csmTrack(vs, lo, hi) });
+        make.push({ text: kind === 'order' ? (dir > 0 ? `Start at ${lo}. Walk along. Read the counters in order.` : `Start at ${hi}. Walk back. Read the counters in order.`) : `Start at ${lo}. Walk along. Which counter comes ${dir > 0 ? 'first' : 'last'}?` });
+      } else if (tool === 'frames' && hi20) { const ts = vs.map(v => Math.floor(v / 10));
         make.push({ text: `Build ${L} on ten frames. A full frame is 1 ten.`, pic: () => csFrames(vs, { nums }) });
         make.push(new Set(ts).size === 1 ? { text: `They all have ${csPl(ts[0], 'full ten')}. Compare the ones: ${csList(vs.map(v => String(v % 10)))}.`, pic: () => csFrames(vs, { nums, ring: 'ones' }) }
           : { text: 'Count the full frames first. More full frames is greater. Then compare the ones.', pic: () => csFrames(vs, { nums, ring: 'tens' }) });
+      } else if (tool === 'rods') { const ts = vs.map(v => Math.floor(v / 10));
+        make.push({ text: `Build ${Lnz} with ten rods and cubes.${z0 ? ' 0 is no cubes.' : ''}`, pic: () => csmRods(vs, { nums }) });
+        make.push(new Set(ts).size === 1 ? { text: `They all have ${csPl(ts[0], 'ten rod')}. Compare the cubes: ${csList(vs.map(v => String(v % 10)))}.`, pic: () => csmRods(vs, { nums, ring: 'ones' }) }
+          : { text: 'Count the ten rods first. More ten rods is greater. Then compare the cubes.', pic: () => csmRods(vs, { nums, ring: 'tens' }) });
       } else if (tool === 'rows' || (groups && groups.pic === 'train')) {
-        make.push({ text: `Make a row of cubes for each number: ${L}. Line them up from the left.`, pic: () => csRows(vs, { cubes: true, nums }) });
+        make.push({ text: `Make a row of cubes for each number: ${Lnz}. Line them up from the left.${z0 ? ' 0 is no cubes.' : ''}`, pic: () => csRows(vs, { cubes: true, nums }) });
         make.push({ text: 'Compare the rows. The longest row is the greatest. The shortest row is the smallest.' });
       } else {
-        make.push({ text: `Build towers of ${L} cubes.`, pic: () => csTowers(vs, { nums, ten }) });
+        make.push({ text: `Build towers of ${Lnz} cubes.${z0 ? ' 0 is no cubes.' : ''}`, pic: () => csTowers(vs, { nums, ten }) });
         make.push({ text: 'Stand them side by side on the table. The tallest tower is the greatest. The shortest is the smallest.' });
       }
-      if (lineSee) { see.push({ text: `Draw a number line from ${lo} to ${hi}. Ring ${L}.`, pic: () => csLine(vs, lo, hi) }); see.push({ text: 'The further along the line, the greater the number.' }); }
-      else { see.push({ text: `Draw a row of dots for each number: ${L}. Line them up from the left.`, pic: () => csRows(vs, { nums }) }); see.push({ text: 'The longest row is the greatest. The shortest row is the smallest.' }); }
-      see.push({ text: kind === 'order' ? last : last });
+      if (seeMode !== 'dots') { see.push({ text: `Draw a number line from ${lo} to ${hi}. Ring ${L}.`, pic: () => csLine(vs, lo, hi) }); see.push({ text: 'The further along the line, the greater the number.' }); }
+      else { see.push({ text: `Draw a row of dots for each number: ${Lnz}. Line them up from the left.${z0 ? ' 0 is no dots.' : ''}`, pic: () => csRows(vs, { nums }) }); see.push({ text: 'The longest row is the greatest. The shortest row is the smallest.' }); }
+      see.push({ text: last });
       return out(make, see);
     }
     // ---- groups on the card's picture: counted, never told
-    const vs = groups.vals, labs = groups.labs, gw = gobj || (groups.pic === 'tower' || groups.pic === 'train' ? 'cubes' : 'things'), two = vs.length === 2;
-    const gN = gnoun === 'group' ? 'group' : gnoun, thing = gobj ? ({ candies: 'candy', cherries: 'cherry', strawberries: 'strawberry' }[gobj] || gobj.replace(/s$/, '')) : groups.pic === 'frame' ? 'counter' : 'thing';
+    const vs = groups.vals, labs = groups.labs, two = vs.length === 2, big = vs.some(v => v > 10);
+    const gN = gnoun === 'group' ? 'group' : gnoun, thing = gobj ? ({ candies: 'candy', cherries: 'cherry', strawberries: 'strawberry' }[gobj] || gobj.replace(/s$/, '')) : groups.pic === 'frame' || groups.circ ? 'counter' : 'picture';
     const rowsTxt = gN === 'row' ? `Draw the rows again as dots, lined up from the left.` : gN === 'name' ? `Draw a dot for each ${thing}: one row for each name, lined up.` : `Draw a dot for each ${thing}: one row for each ${gN}, lined up.`;
     if (quick) return out([], [groups.pic === 'tower' ? (two ? { text: 'Match the cubes 1 to 1. Ring the cubes with no partner.', pic: () => csTowers(vs, { labs, match: true }) } : { text: `Stand the towers on one floor. The shortest tower has the fewest cubes.`, pic: () => csTowers(vs, { labs }) })
-      : { text: `${rowsTxt}${two ? ' Ring any dot with no partner.' : ' The longest row has the most.'}`, pic: () => csRows(vs, { labs, match: two }) }]);
+      : { text: `${rowsTxt}${two ? (dir > 0 ? ' Which row runs out first?' : ' Ring any dot with no partner.') : ' The longest row has the most.'}`, pic: () => csRows(vs, { labs, match: two, noRing: dir > 0 }) }]);
     if (groups.pic === 'frame') {
       const ts = vs.map(v => Math.floor(v / 10));
       make.push({ text: 'Build each number on ten frames, like the card. A full frame is 1 ten.', pic: () => csFrames(vs, { labs }) });
       make.push(new Set(ts).size === 1 ? { text: `Both have ${csPl(ts[0], 'full frame')}. Compare the ones.`, pic: () => csFrames(vs, { labs, ring: 'ones' }) } : { text: 'Count the full frames first. Which has more?', pic: () => csFrames(vs, { labs, ring: 'tens' }) });
     } else if (groups.pic === 'tower' || /\btowers?\b/.test(cMake)) {
       make.push({ text: groups.pic === 'tower' ? `Build the ${vs.length} towers with cubes. Stand them side by side.` : `Make a tower of cubes for each ${gN}: 1 cube for each ${thing}. Stand them side by side.`, pic: () => csTowers(vs, { labs }) });
-      make.push(two ? { text: 'Match the cubes 1 to 1. Look for cubes left over.', pic: () => csTowers(vs, { labs, match: true }) } : { text: `Compare how tall they are. The tallest tower has the most.` });
+      make.push(two ? { text: 'Match the cubes 1 to 1. Look for cubes left over.', pic: () => csTowers(vs, { labs, match: true }) } : { text: dir > 0 ? 'Compare how tall they are. The shortest tower has the fewest.' : 'Compare how tall they are. The tallest tower has the most.' });
     } else {
       make.push({ text: gN === 'row' ? `Make each row with cubes: 1 cube for each ${thing}.` : `Make a row of cubes for each ${gN}: 1 cube for each ${thing}.`, pic: () => csRows(vs, { cubes: true, labs }) });
       make.push(two ? { text: 'Line up the rows from the left. Match the cubes 1 to 1. Look for cubes left over.', pic: () => csRows(vs, { cubes: true, labs, match: true }) } : { text: 'Line up the rows from the left. Compare how long they are.' });
     }
-    see.push({ text: rowsTxt, pic: () => csRows(vs, { labs }) });
-    see.push(two ? { text: 'Draw a line from each dot to a partner. Ring any dot with no partner.', pic: () => csRows(vs, { labs, match: true }) } : { text: 'The longest row has the most. The shortest row has the fewest.' });
+    if (big) {   // never a dot row past 10: the numbers on a line, not ringed (the counts stay unsaid)
+      see.push({ text: `Write the number under each ${gN}. Find ${two ? 'both' : 'them'} on a number line from ${lo} to ${hi}.`, pic: () => csLine([], lo, hi) });
+      see.push({ text: two ? 'The number further along is greater.' : 'The further along the line, the greater the number.' });
+    } else {
+      see.push({ text: rowsTxt, pic: () => csRows(vs, { labs }) });
+      see.push(two ? { text: 'Draw a line from each dot to a partner. Ring any dot with no partner.', pic: () => csRows(vs, { labs, match: true }) } : { text: 'The longest row has the most. The shortest row has the fewest.' });
+    }
     see.push({ text: last });
     return out(make, see);
   } });
