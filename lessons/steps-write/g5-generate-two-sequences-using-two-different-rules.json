@@ -14,5 +14,23 @@
    "2/5 of 35 is 14."
   ],
   "answer": "2/5 of 35 = 14."
+ },
+ "warm-3": {
+  "goal": "We find: 4,750 + 3,080.",
+  "steps": [
+   "Write 4,750 and 3,080 in columns, ones under ones.",
+   "Ones: 0 + 0 = 0.",
+   "Tens: 5 + 8 = 13. Exchange 10 tens for 1 hundred. Write 3.",
+   "Hundreds: 7 + 0 + the exchanged 1 = 8.",
+   "So thousands: 4 + 3 = 7. 4,750 + 3,080 = 7,830."
+  ],
+  "why": "10 in one column makes 1 in the next column, so we exchange.",
+  "say": [
+   "Ones under ones.",
+   "10 or more? I exchange.",
+   "1 exchange.",
+   "4,750 + 3,080 = 7,830."
+  ],
+  "answer": "4,750 + 3,080 = 7,830."
  }
 }

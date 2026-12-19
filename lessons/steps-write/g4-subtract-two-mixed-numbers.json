@@ -62,5 +62,230 @@
    "Add the exchanged digit."
   ],
   "answer": "58 × 4 = 232."
+ },
+ "exit-0": {
+  "goal": "We find: 3 3/5 − 1 8/15.",
+  "steps": [
+   "3 3/5 is 3 wholes and 3 fifths.",
+   "Split each fifth into 3 parts: 3/5 = 9/15.",
+   "Cross out 1 whole: 3 − 1 = 2.",
+   "Cross out 8 fifteenths: 9/15 − 8/15 = 1/15.",
+   "So 3 3/5 − 1 8/15 = 2 1/15."
+  ],
+  "why": "Once the parts are all fifteenths, we can take away 8 of them.",
+  "say": [
+   "Same-size parts first.",
+   "3 fifths = 9 fifteenths.",
+   "9 − 8 = 1 fifteenth."
+  ],
+  "answer": "3 3/5 − 1 8/15 = 2 1/15.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: 3 1/4 − 2 3/4.",
+  "steps": [
+   "3 1/4 is 3 wholes and 1 fourth.",
+   "1/4 is not enough to take away 3/4.",
+   "Exchange 1 whole for 4 fourths: 2 wholes and 5/4.",
+   "Cross out 2 wholes: 2 − 2 = 0.",
+   "Cross out 3 fourths: 5/4 − 3/4 = 2/4.",
+   "So 3 1/4 − 2 3/4 = 2/4."
+  ],
+  "why": "1 whole is 4 fourths, so 3 1/4 is the same as 2 5/4.",
+  "say": [
+   "1 fourth is less than 3 fourths.",
+   "I exchange 1 whole.",
+   "5 − 3 = 2 fourths."
+  ],
+  "answer": "3 1/4 − 2 3/4 = 2/4.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: 4 2/3 − 1 4/9.",
+  "steps": [
+   "4 2/3 is 4 wholes and 2 thirds.",
+   "Split each third into 3 parts: 2/3 = 6/9.",
+   "Cross out 1 whole: 4 − 1 = 3.",
+   "Cross out 4 ninths: 6/9 − 4/9 = 2/9.",
+   "So 4 2/3 − 1 4/9 = 3 2/9."
+  ],
+  "why": "Once the parts are all ninths, we can take away 4 of them.",
+  "say": [
+   "Same-size parts first.",
+   "2 thirds = 6 ninths.",
+   "6 − 4 = 2 ninths."
+  ],
+  "answer": "4 2/3 − 1 4/9 = 3 2/9."
+ },
+ "ido-1": {
+  "goal": "We find: 5 9/14 − 3 2/7.",
+  "steps": [
+   "5 9/14 is 5 wholes and 9 fourteenths.",
+   "Split each seventh into 2 parts: 2/7 = 4/14.",
+   "Cross out 3 wholes: 5 − 3 = 2.",
+   "Cross out 4 fourteenths: 9/14 − 4/14 = 5/14.",
+   "So 5 9/14 − 3 2/7 = 2 5/14."
+  ],
+  "why": "2/7 is the same as 4/14, so we take away 4 fourteenths.",
+  "say": [
+   "2 sevenths = 4 fourteenths.",
+   "5 − 3 = 2 wholes.",
+   "9 − 4 = 5 fourteenths."
+  ],
+  "answer": "5 9/14 − 3 2/7 = 2 5/14."
+ },
+ "ido-2": {
+  "goal": "We find: 3 1/4 − 1 5/8.",
+  "steps": [
+   "Split each fourth into 2 parts: 3 1/4 = 3 2/8.",
+   "2/8 is not enough to take away 5/8.",
+   "Exchange 1 whole for 8 eighths: 2 wholes and 10/8.",
+   "Cross out 1 whole: 2 − 1 = 1.",
+   "Cross out 5 eighths: 10/8 − 5/8 = 5/8.",
+   "So 3 1/4 − 1 5/8 = 1 5/8."
+  ],
+  "why": "1 whole is 8 eighths, so 3 2/8 is the same as 2 10/8.",
+  "say": [
+   "1 fourth = 2 eighths.",
+   "Not enough: exchange 1 whole.",
+   "10 − 5 = 5 eighths."
+  ],
+  "answer": "3 1/4 − 1 5/8 = 1 5/8."
+ },
+ "wedo-0": {
+  "goal": "We find: 4 5/6 − 2 1/6.",
+  "steps": [
+   "4 5/6 is 4 wholes and 5 sixths.",
+   "Cross out 2 wholes: 4 − 2 = 2.",
+   "Cross out 1 sixth: 5/6 − 1/6 = 4/6.",
+   "So 4 5/6 − 2 1/6 = 2 4/6."
+  ],
+  "why": "We take wholes from wholes and sixths from sixths.",
+  "say": [
+   "Take away the wholes.",
+   "Then take away the parts.",
+   "The answer is 2 4/6."
+  ],
+  "answer": "4 5/6 − 2 1/6 = 2 4/6."
+ },
+ "wedo-1": {
+  "goal": "We find: 2 1/2 − 1 1/6.",
+  "steps": [
+   "2 1/2 is 2 wholes and 1 half.",
+   "Split each half into 3 parts: 1/2 = 3/6.",
+   "Cross out 1 whole: 2 − 1 = 1.",
+   "Cross out 1 sixth: 3/6 − 1/6 = 2/6.",
+   "So 2 1/2 − 1 1/6 = 1 2/6."
+  ],
+  "why": "Once the parts are all sixths, we can take away 1 of them.",
+  "say": [
+   "Same-size parts first.",
+   "1 half = 3 sixths.",
+   "The answer is 1 2/6."
+  ],
+  "answer": "2 1/2 − 1 1/6 = 1 2/6."
+ },
+ "wedo-3": {
+  "goal": "We find: 3 1/3 − 1 2/3.",
+  "steps": [
+   "3 1/3 is 3 wholes and 1 third.",
+   "1/3 is not enough to take away 2/3.",
+   "Exchange 1 whole for 3 thirds: 2 wholes and 4/3.",
+   "Cross out 1 whole: 2 − 1 = 1.",
+   "Cross out 2 thirds: 4/3 − 2/3 = 2/3.",
+   "So 3 1/3 − 1 2/3 = 1 2/3."
+  ],
+  "why": "1 whole is 3 thirds, so 3 1/3 is the same as 2 4/3.",
+  "say": [
+   "1 third is less than 2 thirds.",
+   "I exchange 1 whole.",
+   "4 − 2 = 2 thirds."
+  ],
+  "answer": "3 1/3 − 1 2/3 = 1 2/3."
+ },
+ "youdo-0": {
+  "goal": "We find: 5 7/8 − 2 3/8.",
+  "steps": [
+   "5 7/8 is 5 wholes and 7 eighths.",
+   "Cross out 2 wholes: 5 − 2 = 3.",
+   "Cross out 3 eighths: 7/8 − 3/8 = 4/8.",
+   "So 5 7/8 − 2 3/8 = 3 4/8."
+  ],
+  "why": "We take wholes from wholes and eighths from eighths.",
+  "say": [
+   "Wholes with wholes.",
+   "Parts with parts.",
+   "The answer is 3 4/8."
+  ],
+  "answer": "5 7/8 − 2 3/8 = 3 4/8."
+ },
+ "youdo-1": {
+  "goal": "We find: 4 4/5 − 1 1/5.",
+  "steps": [
+   "4 4/5 is 4 wholes and 4 fifths.",
+   "Cross out 1 whole: 4 − 1 = 3.",
+   "Cross out 1 fifth: 4/5 − 1/5 = 3/5.",
+   "So 4 4/5 − 1 1/5 = 3 3/5."
+  ],
+  "why": "We take wholes from wholes and fifths from fifths.",
+  "say": [
+   "Wholes with wholes.",
+   "Parts with parts.",
+   "The answer is 3 3/5."
+  ],
+  "answer": "4 4/5 − 1 1/5 = 3 3/5."
+ },
+ "youdo-3": {
+  "goal": "We find: 6 3/4 − 2 1/8.",
+  "steps": [
+   "6 3/4 is 6 wholes and 3 fourths.",
+   "Split each fourth into 2 parts: 3/4 = 6/8.",
+   "Cross out 2 wholes: 6 − 2 = 4.",
+   "Cross out 1 eighth: 6/8 − 1/8 = 5/8.",
+   "So 6 3/4 − 2 1/8 = 4 5/8."
+  ],
+  "why": "Once the parts are all eighths, we can take away 1 of them.",
+  "say": [
+   "Same-size parts first.",
+   "3 fourths = 6 eighths.",
+   "6 − 1 = 5 eighths."
+  ],
+  "answer": "6 3/4 − 2 1/8 = 4 5/8."
+ },
+ "youdo-4": {
+  "goal": "We find: 2 1/4 − 1 5/8.",
+  "steps": [
+   "Split each fourth into 2 parts: 2 1/4 = 2 2/8.",
+   "2/8 is not enough to take away 5/8.",
+   "Exchange 1 whole for 8 eighths: 1 whole and 10/8.",
+   "Cross out 1 whole: 1 − 1 = 0.",
+   "Cross out 5 eighths: 10/8 − 5/8 = 5/8.",
+   "So 2 1/4 − 1 5/8 = 5/8."
+  ],
+  "why": "1 whole is 8 eighths, so 2 2/8 is the same as 1 10/8.",
+  "say": [
+   "1 fourth = 2 eighths.",
+   "Not enough: exchange 1 whole.",
+   "10 − 5 = 5 eighths."
+  ],
+  "answer": "2 1/4 − 1 5/8 = 5/8."
+ },
+ "youdo-5": {
+  "goal": "We find: how much dog food is left.",
+  "steps": [
+   "Take away: 4 1/3 − 1 2/3.",
+   "1/3 is not enough to take away 2/3.",
+   "Exchange 1 whole for 3 thirds: 3 wholes and 4/3.",
+   "Cross out 1 whole: 3 − 1 = 2.",
+   "Cross out 2 thirds: 4/3 − 2/3 = 2/3.",
+   "So 2 2/3 kg of dog food is left."
+  ],
+  "why": "Left means take away; 1 whole is 3 thirds, so 4 1/3 = 3 4/3.",
+  "say": [
+   "Can I take the parts?",
+   "No: exchange 1 whole.",
+   "2 2/3 kg is left."
+  ],
+  "answer": "2 2/3 kg of dog food is left."
  }
 }

@@ -30,5 +30,22 @@
    "34 + 15 = 49."
   ],
   "answer": "34 + 15 = 49."
+ },
+ "warm-3": {
+  "goal": "We find: 456 + 378.",
+  "steps": [
+   "Write 456 and 378 in columns, ones under ones.",
+   "Ones: 6 + 8 = 14. Exchange 10 ones for 1 ten. Write 4.",
+   "Tens: 5 + 7 + 1 = 13. Exchange 10 tens for 1 hundred.",
+   "So hundreds: 4 + 3 + the exchanged 1 = 8. 456 + 378 = 834."
+  ],
+  "why": "10 in one column makes 1 in the next column, so we exchange.",
+  "say": [
+   "Ones under ones.",
+   "10 or more? I exchange.",
+   "2 exchanges.",
+   "456 + 378 = 834."
+  ],
+  "answer": "456 + 378 = 834."
  }
 }

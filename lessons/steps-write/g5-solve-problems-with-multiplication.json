@@ -65,5 +65,23 @@
    "44 × 6 = 264."
   ],
   "answer": "44 × 6 = 264. There are 264 seats."
+ },
+ "warm-1": {
+  "goal": "We find: 4,508 + 2,795.",
+  "steps": [
+   "Write 4,508 and 2,795 in columns, ones under ones.",
+   "Ones: 8 + 5 = 13. Exchange 10 ones for 1 ten. Write 3.",
+   "Tens: 0 + 9 + 1 = 10. Exchange 10 tens for 1 hundred.",
+   "Hundreds: 5 + 7 + 1 = 13. Exchange 10 hundreds for 1 thousand.",
+   "So thousands: 4 + 2 + the exchanged 1 = 7. 4,508 + 2,795 = 7,303."
+  ],
+  "why": "10 in one column makes 1 in the next column, so we exchange.",
+  "say": [
+   "Ones under ones.",
+   "10 or more? I exchange.",
+   "3 exchanges.",
+   "4,508 + 2,795 = 7,303."
+  ],
+  "answer": "4,508 + 2,795 = 7,303."
  }
 }

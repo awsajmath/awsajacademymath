@@ -115,5 +115,24 @@
    "8 × 25 = 200 m."
   ],
   "answer": "8 × 25 = 200 m."
+ },
+ "warm-1": {
+  "goal": "We find: 3,265 + 1,948.",
+  "steps": [
+   "Write 3,265 and 1,948 in a chart, ones under ones.",
+   "Ones: 5 + 8 = 13. Write 3, exchange 10 ones for 1 ten.",
+   "Tens: 6 + 4 + the exchanged 1 = 11. Write 1, exchange 1 hundred.",
+   "Hundreds: 2 + 9 + the exchanged 1 = 12. Write 2, exchange 1 thousand.",
+   "Thousands: 3 + 1 + the exchanged 1 = 5.",
+   "So 3,265 + 1,948 = 5,213."
+  ],
+  "why": "10 in one column make 1 in the next column, so the total stays the same.",
+  "say": [
+   "Ones under ones.",
+   "10 ones make 1 ten.",
+   "I exchange three times.",
+   "3,265 + 1,948 = 5,213."
+  ],
+  "answer": "3,265 + 1,948 = 5,213."
  }
 }

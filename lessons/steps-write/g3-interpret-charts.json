@@ -45,5 +45,23 @@
    "5, 10, 11, 12, 13."
   ],
   "answer": "There are 13 tally marks."
+ },
+ "warm-3": {
+  "goal": "We find: 346 + 278.",
+  "steps": [
+   "Write 346 and 278 in a chart, ones under ones.",
+   "Ones: 6 + 8 = 14. Write 4, exchange 10 ones for 1 ten.",
+   "Tens: 4 + 7 + the exchanged 1 = 12. Write 2, exchange 1 hundred.",
+   "Hundreds: 3 + 2 + the exchanged 1 = 6.",
+   "So 346 + 278 = 624."
+  ],
+  "why": "10 in one column make 1 in the next column, so the total stays the same.",
+  "say": [
+   "Ones under ones.",
+   "10 ones make 1 ten.",
+   "I exchange two times.",
+   "346 + 278 = 624."
+  ],
+  "answer": "346 + 278 = 624."
  }
 }

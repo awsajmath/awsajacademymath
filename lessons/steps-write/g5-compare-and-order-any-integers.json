@@ -322,5 +322,24 @@
    "7, 8 or 9."
   ],
   "answer": "The digit can be 7, 8 or 9."
+ },
+ "warm-2": {
+  "goal": "We find: 8,113 + 3,926.",
+  "steps": [
+   "Write 8,113 and 3,926 in a chart, ones under ones.",
+   "Ones: 3 + 6 = 9.",
+   "Tens: 1 + 2 = 3.",
+   "Hundreds: 1 + 9 = 10. Write 0, exchange 10 hundreds for 1 thousand.",
+   "Thousands: 8 + 3 + the exchanged 1 = 12. Write 12.",
+   "So 8,113 + 3,926 = 12,039."
+  ],
+  "why": "10 hundreds make 1 thousand, so the exchange keeps the total the same.",
+  "say": [
+   "Ones under ones.",
+   "10 hundreds make 1 thousand.",
+   "I exchange.",
+   "8,113 + 3,926 = 12,039."
+  ],
+  "answer": "8,113 + 3,926 = 12,039."
  }
 }

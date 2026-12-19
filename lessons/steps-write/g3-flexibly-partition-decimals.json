@@ -14,5 +14,23 @@
    "The other part is 8."
   ],
   "answer": "68 = 60 + 8."
+ },
+ "warm-2": {
+  "goal": "We find: 456 + 238.",
+  "steps": [
+   "Write 456 and 238 in a chart, ones under ones.",
+   "Ones: 6 + 8 = 14. Write 4, exchange 10 ones for 1 ten.",
+   "Tens: 5 + 3 + the exchanged 1 = 9.",
+   "Hundreds: 4 + 2 = 6.",
+   "So 456 + 238 = 694."
+  ],
+  "why": "10 ones make 1 ten, so the exchange keeps the total the same.",
+  "say": [
+   "Ones under ones.",
+   "10 ones make 1 ten.",
+   "I exchange.",
+   "456 + 238 = 694."
+  ],
+  "answer": "456 + 238 = 694."
  }
 }

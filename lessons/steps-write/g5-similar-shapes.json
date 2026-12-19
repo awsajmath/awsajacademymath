@@ -1,0 +1,99 @@
+{
+ "exit-1": {
+  "goal": "We find: the length of the big rectangle.",
+  "steps": [
+   "Small: 4 cm wide, 6 cm long. Big: 12 cm wide.",
+   "Widths: 4 × 3 = 12. Write × 3 on the arrow.",
+   "Do the same to the length: 6 × 3 = 18.",
+   "So the big one is 18 cm long."
+  ],
+  "why": "Similar shapes have every side multiplied by the same number.",
+  "say": [
+   "4 to 12 is × 3.",
+   "Do the same to both.",
+   "6 × 3 = 18 cm."
+  ],
+  "answer": "18 cm",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-2": {
+  "goal": "We find: the width of B.",
+  "steps": [
+   "A: 10 cm long, 6 cm wide. B: 5 cm long.",
+   "Lengths: 10 ÷ 2 = 5. Write ÷ 2 on the arrow.",
+   "Do the same to the width: 6 ÷ 2 = 3.",
+   "So the width of B is 3 cm."
+  ],
+  "why": "Similar shapes have every side changed by the same number.",
+  "say": [
+   "10 to 5 is ÷ 2.",
+   "Do the same to both.",
+   "6 ÷ 2 = 3 cm."
+  ],
+  "answer": "3 cm"
+ },
+ "pre-0": {
+  "goal": "We find: the new length of 5 cm with scale factor 2.",
+  "steps": [
+   "Scale factor 2: the new length is 2 times as long.",
+   "So the new length is 5 × 2 = 10 cm."
+  ],
+  "why": "The scale factor is the number we multiply every length by.",
+  "say": [
+   "Scale factor 2: 2 times.",
+   "5 × 2 = 10.",
+   "The new length is 10 cm."
+  ],
+  "answer": "10 cm"
+ },
+ "pre-1": {
+  "goal": "We find: the scale factor from 3 cm to 6 cm.",
+  "steps": [
+   "The scale factor is the number we multiply by.",
+   "3 × ? = 6. Find 6 ÷ 3 = 2.",
+   "Check: 3 × 2 = 6.",
+   "So the scale factor is 2."
+  ],
+  "why": "The scale factor times the old length gives the new length.",
+  "say": [
+   "3 × ? = 6.",
+   "6 ÷ 3 = 2.",
+   "The scale factor is 2."
+  ],
+  "answer": "2"
+ },
+ "youdo-3": {
+  "goal": "We find: the length and width of B.",
+  "steps": [
+   "A is 4 cm by 2 cm. Scale factor 3.",
+   "Every side of B is 3 times as long. Write × 3.",
+   "Length: 4 × 3 = 12 cm.",
+   "Width: 2 × 3 = 6 cm.",
+   "So B has length 12 cm and width 6 cm."
+  ],
+  "why": "Similar shapes have every side multiplied by the same scale factor.",
+  "say": [
+   "Scale factor 3: × 3.",
+   "4 × 3 = 12.",
+   "2 × 3 = 6."
+  ],
+  "answer": "length = 12 cm, width = 6 cm"
+ },
+ "youdo-6": {
+  "goal": "We find: the perimeter of B.",
+  "steps": [
+   "A is 3 cm by 2 cm. Scale factor 4.",
+   "Length: 3 × 4 = 12 cm.",
+   "Width: 2 × 4 = 8 cm.",
+   "Add the 4 sides: 12 + 8 + 12 + 8 = 40.",
+   "So the perimeter of B is 40 cm."
+  ],
+  "why": "Every side of B is 4 times as long, so we find the sides, then add all 4.",
+  "say": [
+   "Every side × 4.",
+   "12 cm and 8 cm.",
+   "The perimeter is 40 cm."
+  ],
+  "answer": "40 cm (B is 12 cm by 8 cm)"
+ }
+}

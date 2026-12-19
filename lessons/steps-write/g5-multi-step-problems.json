@@ -68,5 +68,22 @@
    "1,236 × 4 = 4,944."
   ],
   "answer": "1,236 × 4 = 4,944."
+ },
+ "pre-1": {
+  "goal": "We find: 3 1/4 − 1 1/2.",
+  "steps": [
+   "Same-size parts: 1/2 = 2/4.",
+   "1 fourth is not enough to take away 2 fourths.",
+   "Exchange 1 whole: 3 1/4 is 2 wholes and 5 fourths.",
+   "Wholes: 2 − 1 = 1. Parts: 5 − 2 = 3 fourths.",
+   "So 3 1/4 − 1 1/2 = 1 3/4."
+  ],
+  "why": "We take away parts of the same size, and 1 whole is 4 fourths.",
+  "say": [
+   "1/2 = 2/4.",
+   "Exchange 1 whole for 4 fourths.",
+   "5 − 2 = 3 fourths."
+  ],
+  "answer": "1 3/4"
  }
 }

@@ -32,5 +32,23 @@
    "32 − 18 = 14."
   ],
   "answer": "32 − 18 = 14."
+ },
+ "warm-3": {
+  "goal": "We find: 2,476 + 3,859.",
+  "steps": [
+   "Write 2,476 and 3,859 in columns, ones under ones.",
+   "Ones: 6 + 9 = 15. Exchange 10 ones for 1 ten. Write 5.",
+   "Tens: 7 + 5 + 1 = 13. Exchange 10 tens for 1 hundred.",
+   "Hundreds: 4 + 8 + 1 = 13. Exchange 10 hundreds for 1 thousand.",
+   "So thousands: 2 + 3 + the exchanged 1 = 6. 2,476 + 3,859 = 6,335."
+  ],
+  "why": "10 in one column makes 1 in the next column, so we exchange.",
+  "say": [
+   "Ones under ones.",
+   "10 or more? I exchange.",
+   "3 exchanges.",
+   "2,476 + 3,859 = 6,335."
+  ],
+  "answer": "2,476 + 3,859 = 6,335."
  }
 }

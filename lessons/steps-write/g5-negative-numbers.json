@@ -16,5 +16,23 @@
    "6,000 − 1,250 = 4,750."
   ],
   "answer": "6,000 − 1,250 = 4,750."
+ },
+ "warm-2": {
+  "goal": "We find: 2,450 + 380.",
+  "steps": [
+   "Write 2,450 and 380 in columns, ones under ones.",
+   "Ones: 0 + 0 = 0.",
+   "Tens: 5 + 8 = 13. Exchange 10 tens for 1 hundred. Write 3.",
+   "Hundreds: 4 + 3 + the exchanged 1 = 8.",
+   "So thousands: 2, and 380 has none. 2,450 + 380 = 2,830."
+  ],
+  "why": "10 in one column makes 1 in the next column, so we exchange.",
+  "say": [
+   "Ones under ones.",
+   "10 or more? I exchange.",
+   "1 exchange.",
+   "2,450 + 380 = 2,830."
+  ],
+  "answer": "2,450 + 380 = 2,830."
  }
 }

@@ -32,5 +32,24 @@
    "Say the square units."
   ],
   "answer": "The area is 63 m²."
+ },
+ "warm-2": {
+  "goal": "We find: 3,406 + 2,875.",
+  "steps": [
+   "Write 3,406 and 2,875 in a chart, ones under ones.",
+   "Ones: 6 + 5 = 11. Write 1, exchange 10 ones for 1 ten.",
+   "Tens: 0 + 7 + the exchanged 1 = 8.",
+   "Hundreds: 4 + 8 = 12. Write 2, exchange 10 hundreds for 1 thousand.",
+   "Thousands: 3 + 2 + the exchanged 1 = 6.",
+   "So 3,406 + 2,875 = 6,281."
+  ],
+  "why": "10 in one column make 1 in the next column, so the total stays the same.",
+  "say": [
+   "Ones under ones.",
+   "10 ones make 1 ten.",
+   "I exchange two times.",
+   "3,406 + 2,875 = 6,281."
+  ],
+  "answer": "3,406 + 2,875 = 6,281."
  }
 }

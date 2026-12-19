@@ -73,5 +73,24 @@
    "3.46."
   ],
   "answer": "3 + 0.4 + 0.06 = 3.46."
+ },
+ "warm-2": {
+  "goal": "We find: 4,325 + 1,248.",
+  "steps": [
+   "Write 4,325 and 1,248 in a chart, ones under ones.",
+   "Ones: 5 + 8 = 13. Write 3, exchange 10 ones for 1 ten.",
+   "Tens: 2 + 4 + the exchanged 1 = 7.",
+   "Hundreds: 3 + 2 = 5.",
+   "Thousands: 4 + 1 = 5.",
+   "So 4,325 + 1,248 = 5,573."
+  ],
+  "why": "10 ones make 1 ten, so the exchange keeps the total the same.",
+  "say": [
+   "Ones under ones.",
+   "10 ones make 1 ten.",
+   "I exchange.",
+   "4,325 + 1,248 = 5,573."
+  ],
+  "answer": "4,325 + 1,248 = 5,573."
  }
 }

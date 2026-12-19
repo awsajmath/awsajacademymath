@@ -97,5 +97,24 @@
   ],
   "answer": "2 m = 200 cm. 200 − 35 = 165 cm.",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "warm-3": {
+  "goal": "We find: 3,600 + 2,750.",
+  "steps": [
+   "Write 3,600 and 2,750 in a chart, ones under ones.",
+   "Ones: 0 + 0 = 0.",
+   "Tens: 0 + 5 = 5.",
+   "Hundreds: 6 + 7 = 13. Write 3, exchange 10 hundreds for 1 thousand.",
+   "Thousands: 3 + 2 + the exchanged 1 = 6.",
+   "So 3,600 + 2,750 = 6,350."
+  ],
+  "why": "10 hundreds make 1 thousand, so the exchange keeps the total the same.",
+  "say": [
+   "Ones under ones.",
+   "10 hundreds make 1 thousand.",
+   "I exchange.",
+   "3,600 + 2,750 = 6,350."
+  ],
+  "answer": "3,600 + 2,750 = 6,350."
  }
 }

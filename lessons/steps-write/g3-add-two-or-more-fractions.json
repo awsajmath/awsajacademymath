@@ -169,5 +169,23 @@
    "8 eighths make 1 whole."
   ],
   "answer": "15/8 km = 1 7/8 km"
+ },
+ "warm-2": {
+  "goal": "We find: 475 + 238.",
+  "steps": [
+   "Write 475 and 238 in a chart, ones under ones.",
+   "Ones: 5 + 8 = 13. Write 3, exchange 10 ones for 1 ten.",
+   "Tens: 7 + 3 + the exchanged 1 = 11. Write 1, exchange 1 hundred.",
+   "Hundreds: 4 + 2 + the exchanged 1 = 7.",
+   "So 475 + 238 = 713."
+  ],
+  "why": "10 in one column make 1 in the next column, so the total stays the same.",
+  "say": [
+   "Ones under ones.",
+   "10 ones make 1 ten.",
+   "I exchange two times.",
+   "475 + 238 = 713."
+  ],
+  "answer": "475 + 238 = 713."
  }
 }

@@ -47,5 +47,43 @@
    "Add the exchanged digit."
   ],
   "answer": "147 × 6 = 882."
+ },
+ "pre-2": {
+  "goal": "We find: 7,242 + 36,210.",
+  "steps": [
+   "Write 7,242 and 36,210 in a chart, ones under ones.",
+   "Ones: 2 + 0 = 2. Tens: 4 + 1 = 5.",
+   "Hundreds: 2 + 2 = 4.",
+   "Thousands: 7 + 6 = 13. Write 3, exchange 10 thousands for 1 ten thousand.",
+   "Ten thousands: 3 + the exchanged 1 = 4.",
+   "So 7,242 + 36,210 = 43,452."
+  ],
+  "why": "10 thousands make 1 ten thousand, so the exchange keeps the total the same.",
+  "say": [
+   "Ones under ones.",
+   "10 thousands make 1 ten thousand.",
+   "I exchange.",
+   "7,242 + 36,210 = 43,452."
+  ],
+  "answer": "7,242 + 36,210 = 43,452."
+ },
+ "warm-3": {
+  "goal": "We find: 4,562 + 3,819.",
+  "steps": [
+   "Write 4,562 and 3,819 in a chart, ones under ones.",
+   "Ones: 2 + 9 = 11. Write 1, exchange 10 ones for 1 ten.",
+   "Tens: 6 + 1 + the exchanged 1 = 8.",
+   "Hundreds: 5 + 8 = 13. Write 3, exchange 10 hundreds for 1 thousand.",
+   "Thousands: 4 + 3 + the exchanged 1 = 8.",
+   "So 4,562 + 3,819 = 8,381."
+  ],
+  "why": "10 in one column make 1 in the next column, so the total stays the same.",
+  "say": [
+   "Ones under ones.",
+   "10 ones make 1 ten.",
+   "I exchange two times.",
+   "4,562 + 3,819 = 8,381."
+  ],
+  "answer": "4,562 + 3,819 = 8,381."
  }
 }

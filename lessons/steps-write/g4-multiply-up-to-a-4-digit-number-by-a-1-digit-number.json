@@ -204,5 +204,23 @@
    "2,214 × 4 = 8,856."
   ],
   "answer": "2,214 × 4 = 8,856. 8,856 people come in all."
+ },
+ "warm-3": {
+  "goal": "We find: 526 + 318.",
+  "steps": [
+   "Write 526 and 318 in a chart, ones under ones.",
+   "Ones: 6 + 8 = 14. Write 4, exchange 10 ones for 1 ten.",
+   "Tens: 2 + 1 + the exchanged 1 = 4.",
+   "Hundreds: 5 + 3 = 8.",
+   "So 526 + 318 = 844."
+  ],
+  "why": "10 ones make 1 ten, so the exchange keeps the total the same.",
+  "say": [
+   "Ones under ones.",
+   "10 ones make 1 ten.",
+   "I exchange.",
+   "526 + 318 = 844."
+  ],
+  "answer": "526 + 318 = 844."
  }
 }

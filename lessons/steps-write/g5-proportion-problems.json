@@ -28,5 +28,199 @@
    "The total is 3 fifths."
   ],
   "answer": "3 fifths (2/5 + 1/5 = 3/5)"
+ },
+ "exit-0": {
+  "goal": "We find: the cost of 5 juices.",
+  "steps": [
+   "Draw a ratio table: 3 juices, QR 2.40.",
+   "÷ 3 to get 1 juice: QR 2.40 ÷ 3 = QR 0.80.",
+   "× 5 to get 5 juices: QR 0.80 × 5 = QR 4.00.",
+   "So 5 juices cost QR 4.00."
+  ],
+  "why": "We do the same to both rows, so the price for each juice stays the same.",
+  "say": [
+   "Find 1 juice first.",
+   "1 juice is QR 0.80.",
+   "5 juices cost QR 4.00."
+  ],
+  "answer": "QR 4.00",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: the cost of 15 pencils.",
+  "steps": [
+   "Draw a ratio table: 5 pencils, QR 3.50.",
+   "Go from 5 pencils to 15 pencils: 5 × 3 = 15. × 3.",
+   "Do the same to the cost: QR 3.50 × 3 = QR 10.50.",
+   "So 15 pencils cost QR 10.50."
+  ],
+  "why": "We do the same to both rows, so the price for each pencil stays the same.",
+  "say": [
+   "5 to 15 is × 3.",
+   "The cost is × 3 too.",
+   "15 pencils cost QR 10.50."
+  ],
+  "answer": "QR 10.50",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: the cost of 12 pens.",
+  "steps": [
+   "Draw a ratio table: 4 pens, QR 2.68.",
+   "Go from 4 pens to 12 pens: 4 × 3 = 12. × 3.",
+   "Do the same to the cost: QR 2.68 × 3 = QR 8.04.",
+   "So 12 pens cost QR 8.04."
+  ],
+  "why": "We do the same to both rows, so the price for each pen stays the same.",
+  "say": [
+   "4 to 12 is × 3.",
+   "The cost is × 3 too.",
+   "12 pens cost QR 8.04."
+  ],
+  "answer": "QR 8.04"
+ },
+ "ido-1": {
+  "goal": "We find: the cost of 5 bread rolls.",
+  "steps": [
+   "Draw a ratio table: 3 bread rolls, QR 0.75.",
+   "÷ 3 to get 1 roll: QR 0.75 ÷ 3 = QR 0.25.",
+   "× 5 to get 5 rolls: QR 0.25 × 5 = QR 1.25.",
+   "So 5 bread rolls cost QR 1.25."
+  ],
+  "why": "3 to 5 has no easy jump, so we find 1 roll first and then multiply.",
+  "say": [
+   "Find 1 roll first.",
+   "1 roll is QR 0.25.",
+   "5 rolls cost QR 1.25."
+  ],
+  "answer": "QR 1.25"
+ },
+ "pre-0": {
+  "goal": "We find: the pens in 3 packs.",
+  "steps": [
+   "Draw a ratio table: 1 pack, 10 pens.",
+   "Go from 1 pack to 3 packs: × 3.",
+   "Do the same to the pens: 10 × 3 = 30.",
+   "So 3 packs have 30 pens."
+  ],
+  "why": "Each pack has 10 pens, so 3 packs have 3 times as many.",
+  "say": [
+   "1 pack is 10 pens.",
+   "1 to 3 is × 3.",
+   "3 packs is 30 pens."
+  ],
+  "answer": "30 pens"
+ },
+ "wedo-0": {
+  "goal": "We find: the cost of 6 books.",
+  "steps": [
+   "Draw a ratio table: 2 books, QR 18.",
+   "Go from 2 books to 6 books: 2 × 3 = 6. × 3.",
+   "Do the same to the cost: 18 × 3 = 54.",
+   "So 6 books cost QR 54."
+  ],
+  "why": "We do the same to both rows, so the price for each book stays the same.",
+  "say": [
+   "2 to 6 is × 3.",
+   "The cost is × 3 too.",
+   "6 books cost QR 54."
+  ],
+  "answer": "QR 54"
+ },
+ "wedo-2": {
+  "goal": "We find: the pencils in 7 boxes.",
+  "steps": [
+   "Draw a ratio table: 3 boxes, 36 pencils.",
+   "÷ 3 to get 1 box: 36 ÷ 3 = 12 pencils.",
+   "× 7 to get 7 boxes: 12 × 7 = 84 pencils.",
+   "So 7 boxes hold 84 pencils."
+  ],
+  "why": "3 to 7 has no easy jump, so we find 1 box first and then multiply.",
+  "say": [
+   "Find 1 box first.",
+   "1 box is 12 pencils.",
+   "7 boxes is 84 pencils."
+  ],
+  "answer": "84 pencils"
+ },
+ "youdo-0": {
+  "goal": "We find: the cost of 5 notebooks.",
+  "steps": [
+   "Draw a ratio table: 1 notebook, QR 3.",
+   "Go from 1 notebook to 5 notebooks: 1 × 5 = 5. × 5.",
+   "Do the same to the cost: 3 × 5 = 15.",
+   "So 5 notebooks cost QR 15."
+  ],
+  "why": "Each notebook costs QR 3, so 5 notebooks cost 5 times as much.",
+  "say": [
+   "1 to 5 is × 5.",
+   "The cost is × 5 too.",
+   "5 notebooks cost QR 15."
+  ],
+  "answer": "QR 15"
+ },
+ "youdo-1": {
+  "goal": "We find: the liters in 10 bottles.",
+  "steps": [
+   "Draw a ratio table: 2 bottles, 3 liters.",
+   "Go from 2 bottles to 10 bottles: 2 × 5 = 10. × 5.",
+   "Do the same to the liters: 3 × 5 = 15.",
+   "So 10 bottles hold 15 liters."
+  ],
+  "why": "We do the same to both rows, so the pairs stay together.",
+  "say": [
+   "2 to 10 is × 5.",
+   "The liters are × 5 too.",
+   "10 bottles hold 15 liters."
+  ],
+  "answer": "15 liters"
+ },
+ "youdo-2": {
+  "goal": "We find: the cost of 2 tickets.",
+  "steps": [
+   "Draw a ratio table: 4 tickets, QR 20.",
+   "Go from 4 tickets to 2 tickets: 4 ÷ 2 = 2. ÷ 2.",
+   "Do the same to the cost: 20 ÷ 2 = 10.",
+   "So 2 tickets cost QR 10."
+  ],
+  "why": "Fewer tickets cost less: we divide both rows by the same number.",
+  "say": [
+   "4 to 2 is ÷ 2.",
+   "The cost is ÷ 2 too.",
+   "2 tickets cost QR 10."
+  ],
+  "answer": "QR 10"
+ },
+ "youdo-3": {
+  "goal": "We find: the cost of 5 pizzas.",
+  "steps": [
+   "Draw a ratio table: 3 pizzas, QR 45.",
+   "÷ 3 to get 1 pizza: 45 ÷ 3 = 15.",
+   "× 5 to get 5 pizzas: 15 × 5 = 75.",
+   "So 5 pizzas cost QR 75."
+  ],
+  "why": "3 to 5 has no easy jump, so we find 1 pizza first and then multiply.",
+  "say": [
+   "Find 1 pizza first.",
+   "1 pizza is QR 15.",
+   "5 pizzas cost QR 75."
+  ],
+  "answer": "QR 75"
+ },
+ "youdo-5": {
+  "goal": "We find: the cost of 9 eggs.",
+  "steps": [
+   "Draw a ratio table: 6 eggs, QR 4.80.",
+   "÷ 2 to get 3 eggs: QR 4.80 ÷ 2 = QR 2.40.",
+   "× 3 to get 9 eggs: QR 2.40 × 3 = QR 7.20.",
+   "So 9 eggs cost QR 7.20."
+  ],
+  "why": "3 is a helpful number: 6 ÷ 2 = 3 and 3 × 3 = 9.",
+  "say": [
+   "Find 3 eggs first.",
+   "3 eggs cost QR 2.40.",
+   "9 eggs cost QR 7.20."
+  ],
+  "answer": "QR 7.20"
  }
 }

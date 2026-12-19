@@ -223,5 +223,23 @@
    "4 3/4 = 4 6/8."
   ],
   "answer": "Each fourth splits into 2 eighths: 4 3/4 = 4 6/8."
+ },
+ "warm-3": {
+  "goal": "We find: 648 + 275.",
+  "steps": [
+   "Write 648 and 275 in a chart, ones under ones.",
+   "Ones: 8 + 5 = 13. Write 3, exchange 10 ones for 1 ten.",
+   "Tens: 4 + 7 + the exchanged 1 = 12. Write 2, exchange 1 hundred.",
+   "Hundreds: 6 + 2 + the exchanged 1 = 9.",
+   "So 648 + 275 = 923."
+  ],
+  "why": "10 in one column make 1 in the next column, so the total stays the same.",
+  "say": [
+   "Ones under ones.",
+   "10 ones make 1 ten.",
+   "I exchange two times.",
+   "648 + 275 = 923."
+  ],
+  "answer": "648 + 275 = 923."
  }
 }

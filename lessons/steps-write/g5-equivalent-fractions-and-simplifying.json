@@ -306,5 +306,23 @@
    "Both equal 2 fifths."
   ],
   "answer": "For example, 4/10 and 6/15."
+ },
+ "warm-3": {
+  "goal": "We find: 4,527 + 1,386.",
+  "steps": [
+   "Write 4,527 and 1,386 in columns, ones under ones.",
+   "Ones: 7 + 6 = 13. Exchange 10 ones for 1 ten. Write 3.",
+   "Tens: 2 + 8 + 1 = 11. Exchange 10 tens for 1 hundred.",
+   "Hundreds: 5 + 3 + the exchanged 1 = 9.",
+   "So thousands: 4 + 1 = 5. 4,527 + 1,386 = 5,913."
+  ],
+  "why": "10 in one column makes 1 in the next column, so we exchange.",
+  "say": [
+   "Ones under ones.",
+   "10 or more? I exchange.",
+   "2 exchanges.",
+   "4,527 + 1,386 = 5,913."
+  ],
+  "answer": "4,527 + 1,386 = 5,913."
  }
 }

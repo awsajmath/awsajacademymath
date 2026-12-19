@@ -312,5 +312,23 @@
    "6/10 is 0.6."
   ],
   "answer": "6/10 = 0.6."
+ },
+ "warm-3": {
+  "goal": "We find: 508 + 294.",
+  "steps": [
+   "Write 508 and 294 in a chart, ones under ones.",
+   "Ones: 8 + 4 = 12. Write 2, exchange 10 ones for 1 ten.",
+   "Tens: 0 + 9 + the exchanged 1 = 10. Write 0, exchange 1 hundred.",
+   "Hundreds: 5 + 2 + the exchanged 1 = 8.",
+   "So 508 + 294 = 802."
+  ],
+  "why": "10 in one column make 1 in the next column, so the total stays the same.",
+  "say": [
+   "Ones under ones.",
+   "10 ones make 1 ten.",
+   "I exchange two times.",
+   "508 + 294 = 802."
+  ],
+  "answer": "508 + 294 = 802."
  }
 }

@@ -48,5 +48,249 @@
    "605 − 238 = 367."
   ],
   "answer": "605 − 238 = 367."
+ },
+ "ido-0": {
+  "goal": "We find: 2 3/5 + 5.",
+  "steps": [
+   "2 3/5 is 2 wholes and 3 fifths. 5 is 5 wholes.",
+   "Put the wholes together: 2 + 5 = 7.",
+   "Keep the 3 fifths.",
+   "So the total is 7 3/5."
+  ],
+  "why": "Wholes add to wholes, and the fraction part stays the same.",
+  "say": [
+   "Wholes with wholes.",
+   "2 + 5 = 7.",
+   "The fraction stays."
+  ],
+  "answer": "7 3/5"
+ },
+ "wedo-0": {
+  "goal": "We find: 3 2/5 + 4.",
+  "steps": [
+   "3 2/5 is 3 wholes and 2 fifths. 4 is 4 wholes.",
+   "Put the wholes together: 3 + 4 = 7.",
+   "Keep the 2 fifths.",
+   "So the total is 7 2/5."
+  ],
+  "why": "Wholes add to wholes, and the fraction part stays the same.",
+  "say": [
+   "Wholes with wholes.",
+   "3 + 4 = 7.",
+   "The fraction stays."
+  ],
+  "answer": "7 2/5"
+ },
+ "youdo-0": {
+  "goal": "We find: 1 1/4 + 2.",
+  "steps": [
+   "1 1/4 is 1 wholes and 1 fourth. 2 is 2 wholes.",
+   "Put the wholes together: 1 + 2 = 3.",
+   "Keep the 1 fourth.",
+   "So the total is 3 1/4."
+  ],
+  "why": "Wholes add to wholes, and the fraction part stays the same.",
+  "say": [
+   "Wholes with wholes.",
+   "1 + 2 = 3.",
+   "The fraction stays."
+  ],
+  "answer": "3 1/4"
+ },
+ "exit-0": {
+  "goal": "We find: 3 4/7 + 2/7.",
+  "steps": [
+   "3 4/7 is 3 wholes and 4 sevenths. 2/7 is 2 sevenths.",
+   "Keep the 3 wholes.",
+   "Put the sevenths together: 4 + 2 = 6 sevenths.",
+   "So 3 4/7 + 2/7 = 3 6/7."
+  ],
+  "why": "Parts of the same size add like whole numbers, and the wholes stay.",
+  "say": [
+   "Keep the 3 wholes.",
+   "4 + 2 = 6 sevenths.",
+   "The answer is 3 6/7."
+  ],
+  "answer": "3 6/7",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-1": {
+  "goal": "We find: 4 1/7 + 4/7.",
+  "steps": [
+   "4 1/7 is 4 wholes and 1 seventh. 4/7 is 4 sevenths.",
+   "Keep the 4 wholes.",
+   "Put the sevenths together: 1 + 4 = 5 sevenths.",
+   "So 4 1/7 + 4/7 = 4 5/7."
+  ],
+  "why": "Parts of the same size add like whole numbers, and the wholes stay.",
+  "say": [
+   "Keep the 4 wholes.",
+   "1 + 4 = 5 sevenths.",
+   "The answer is 4 5/7."
+  ],
+  "answer": "4 5/7"
+ },
+ "wedo-1": {
+  "goal": "We find: 1 3/8 + 4/8.",
+  "steps": [
+   "1 3/8 is 1 whole and 3 eighths. 4/8 is 4 eighths.",
+   "Keep the 1 whole.",
+   "Put the eighths together: 3 + 4 = 7 eighths.",
+   "So 1 3/8 + 4/8 = 1 7/8."
+  ],
+  "why": "Parts of the same size add like whole numbers, and the wholes stay.",
+  "say": [
+   "Keep the 1 whole.",
+   "3 + 4 = 7 eighths.",
+   "The answer is 1 7/8."
+  ],
+  "answer": "1 7/8"
+ },
+ "youdo-1": {
+  "goal": "We find: 2 2/6 + 3/6.",
+  "steps": [
+   "2 2/6 is 2 wholes and 2 sixths. 3/6 is 3 sixths.",
+   "Keep the 2 wholes.",
+   "Put the sixths together: 2 + 3 = 5 sixths.",
+   "So 2 2/6 + 3/6 = 2 5/6."
+  ],
+  "why": "Parts of the same size add like whole numbers, and the wholes stay.",
+  "say": [
+   "Keep the 2 wholes.",
+   "2 + 3 = 5 sixths.",
+   "The answer is 2 5/6."
+  ],
+  "answer": "2 5/6"
+ },
+ "youdo-2": {
+  "goal": "We find: 3 1/5 + 2/5.",
+  "steps": [
+   "3 1/5 is 3 wholes and 1 fifth. 2/5 is 2 fifths.",
+   "Keep the 3 wholes.",
+   "Put the fifths together: 1 + 2 = 3 fifths.",
+   "So 3 1/5 + 2/5 = 3 3/5."
+  ],
+  "why": "Parts of the same size add like whole numbers, and the wholes stay.",
+  "say": [
+   "Keep the 3 wholes.",
+   "1 + 2 = 3 fifths.",
+   "The answer is 3 3/5."
+  ],
+  "answer": "3 3/5"
+ },
+ "exit-1": {
+  "goal": "We find: 2 1/3 + 4/9.",
+  "steps": [
+   "Keep the 2 wholes.",
+   "The parts are not the same size. Split each third into 3: 1/3 = 3/9.",
+   "Put the ninths together: 3 + 4 = 7 ninths.",
+   "So 2 1/3 + 4/9 = 2 7/9."
+  ],
+  "why": "We can only add parts of the same size, so we change to one size first.",
+  "say": [
+   "Same-size parts first.",
+   "1/3 = 3/9.",
+   "3 + 4 = 7 ninths."
+  ],
+  "answer": "2 7/9",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-2": {
+  "goal": "We find: 2 1/3 + 5/9.",
+  "steps": [
+   "Keep the 2 wholes.",
+   "The parts are not the same size. Split each third into 3: 1/3 = 3/9.",
+   "Put the ninths together: 3 + 5 = 8 ninths.",
+   "So 2 1/3 + 5/9 = 2 8/9."
+  ],
+  "why": "We can only add parts of the same size, so we change to one size first.",
+  "say": [
+   "Same-size parts first.",
+   "1/3 = 3/9.",
+   "3 + 5 = 8 ninths."
+  ],
+  "answer": "2 8/9"
+ },
+ "wedo-2": {
+  "goal": "We find: 5 3/10 + 1/5.",
+  "steps": [
+   "Keep the 5 wholes.",
+   "The parts are not the same size. Split each fifth into 2: 1/5 = 2/10.",
+   "Put the tenths together: 3 + 2 = 5 tenths.",
+   "So 5 3/10 + 1/5 = 5 5/10."
+  ],
+  "why": "We can only add parts of the same size, so we change to one size first.",
+  "say": [
+   "Same-size parts first.",
+   "1/5 = 2/10.",
+   "3 + 2 = 5 tenths."
+  ],
+  "answer": "5 5/10"
+ },
+ "youdo-3": {
+  "goal": "We find: 1 1/4 + 3/8.",
+  "steps": [
+   "Keep the 1 whole.",
+   "The parts are not the same size. Split each fourth into 2: 1/4 = 2/8.",
+   "Put the eighths together: 2 + 3 = 5 eighths.",
+   "So 1 1/4 + 3/8 = 1 5/8."
+  ],
+  "why": "We can only add parts of the same size, so we change to one size first.",
+  "say": [
+   "Same-size parts first.",
+   "1/4 = 2/8.",
+   "2 + 3 = 5 eighths."
+  ],
+  "answer": "1 5/8"
+ },
+ "youdo-4": {
+  "goal": "We find: 6 1/3 + 1/6.",
+  "steps": [
+   "Keep the 6 wholes.",
+   "The parts are not the same size. Split each third into 2: 1/3 = 2/6.",
+   "Put the sixths together: 2 + 1 = 3 sixths.",
+   "So 6 1/3 + 1/6 = 6 3/6."
+  ],
+  "why": "We can only add parts of the same size, so we change to one size first.",
+  "say": [
+   "Same-size parts first.",
+   "1/3 = 2/6.",
+   "2 + 1 = 3 sixths."
+  ],
+  "answer": "6 3/6"
+ },
+ "youdo-5": {
+  "goal": "We find: how far Sara runs, 2 1/2 + 1/4 km.",
+  "steps": [
+   "Keep the 2 wholes.",
+   "The parts are not the same size. Split each half into 2: 1/2 = 2/4.",
+   "Put the fourths together: 2 + 1 = 3 fourths.",
+   "So Sara runs 2 3/4 km."
+  ],
+  "why": "We can only add parts of the same size, so we change to one size first.",
+  "say": [
+   "Same-size parts first.",
+   "1/2 = 2/4.",
+   "2 + 1 = 3 fourths."
+  ],
+  "answer": "2 3/4 km"
+ },
+ "youdo-6": {
+  "goal": "We find: 1 2/3 + 5/6.",
+  "steps": [
+   "1 2/3 is 1 whole and 2 thirds. 5/6 is 5 sixths.",
+   "The parts are not the same size. Split each third into 2: 2/3 = 4/6.",
+   "Put the sixths together: 4 + 5 = 9 sixths.",
+   "6 sixths make 1 whole: 9/6 is 1 whole and 3/6.",
+   "Wholes: 1 + 1 = 2.",
+   "So 1 2/3 + 5/6 = 2 3/6."
+  ],
+  "why": "We add parts of the same size, and 6 sixths make 1 whole.",
+  "say": [
+   "2/3 = 4/6.",
+   "4 + 5 = 9 sixths.",
+   "6 sixths make 1 whole."
+  ],
+  "answer": "2 3/6"
  }
 }

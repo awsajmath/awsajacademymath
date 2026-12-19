@@ -32,5 +32,200 @@
    "Circle 12 and 24."
   ],
   "answer": "12 and 24 are multiples of 6."
+ },
+ "exit-0": {
+  "goal": "We find: 3 1/5 − 4/5.",
+  "steps": [
+   "3 1/5 is 3 wholes and 1 fifth.",
+   "1 fifth is not enough to take away 4 fifths.",
+   "Exchange 1 whole for 5 fifths: 2 wholes and 6 fifths.",
+   "Cross out 4 fifths: 6 − 4 = 2 fifths left.",
+   "So 3 1/5 − 4/5 = 2 2/5."
+  ],
+  "why": "1 whole is the same as all its parts, so exchanging it gives enough parts.",
+  "say": [
+   "Not enough fifths?",
+   "Exchange 1 whole.",
+   "6 − 4 = 2 fifths."
+  ],
+  "answer": "2 2/5",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: how much sugar is left, 3 1/4 − 7/8.",
+  "steps": [
+   "3 1/4 is 3 wholes and 1 fourth.",
+   "Split each fourth into 2: 1/4 = 2/8.",
+   "2 eighths is not enough to take away 7 eighths.",
+   "Exchange 1 whole for 8 eighths: 2 wholes and 10 eighths.",
+   "Cross out 7 eighths: 10 − 7 = 3 eighths left.",
+   "So 2 3/8 bags of sugar are left."
+  ],
+  "why": "1 whole is the same as all its parts, so exchanging it gives enough parts.",
+  "say": [
+   "Not enough eighths?",
+   "Exchange 1 whole.",
+   "10 − 7 = 3 eighths."
+  ],
+  "answer": "2 3/8 bags",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-1": {
+  "goal": "We find: 2 1/5 − 7/10.",
+  "steps": [
+   "2 1/5 is 2 wholes and 1 fifth.",
+   "Split each fifth into 2: 1/5 = 2/10.",
+   "2 tenths is not enough to take away 7 tenths.",
+   "Exchange 1 whole for 10 tenths: 1 whole and 12 tenths.",
+   "Cross out 7 tenths: 12 − 7 = 5 tenths left.",
+   "So 2 1/5 − 7/10 = 1 5/10."
+  ],
+  "why": "1 whole is the same as all its parts, so exchanging it gives enough parts.",
+  "say": [
+   "Not enough tenths?",
+   "Exchange 1 whole.",
+   "12 − 7 = 5 tenths."
+  ],
+  "answer": "1 5/10"
+ },
+ "ido-2": {
+  "goal": "We find: 3 1/6 − 5/6.",
+  "steps": [
+   "3 1/6 is 3 wholes and 1 sixth.",
+   "1 sixth is not enough to take away 5 sixths.",
+   "Exchange 1 whole for 6 sixths: 2 wholes and 7 sixths.",
+   "Cross out 5 sixths: 7 − 5 = 2 sixths left.",
+   "So 3 1/6 − 5/6 = 2 2/6."
+  ],
+  "why": "1 whole is the same as all its parts, so exchanging it gives enough parts.",
+  "say": [
+   "Not enough sixths?",
+   "Exchange 1 whole.",
+   "7 − 5 = 2 sixths."
+  ],
+  "answer": "2 2/6"
+ },
+ "wedo-0": {
+  "goal": "We find: 2 1/6 − 2/3.",
+  "steps": [
+   "2 1/6 is 2 wholes and 1 sixth.",
+   "Split each third into 2: 2/3 = 4/6.",
+   "1 sixth is not enough to take away 4 sixths.",
+   "Exchange 1 whole for 6 sixths: 1 whole and 7 sixths.",
+   "Cross out 4 sixths: 7 − 4 = 3 sixths left.",
+   "So 2 1/6 − 2/3 = 1 3/6."
+  ],
+  "why": "1 whole is the same as all its parts, so exchanging it gives enough parts.",
+  "say": [
+   "Not enough sixths?",
+   "Exchange 1 whole.",
+   "7 − 4 = 3 sixths."
+  ],
+  "answer": "1 3/6"
+ },
+ "wedo-2": {
+  "goal": "We find: 4 1/3 − 5/6.",
+  "steps": [
+   "4 1/3 is 4 wholes and 1 third.",
+   "Split each third into 2: 1/3 = 2/6.",
+   "2 sixths is not enough to take away 5 sixths.",
+   "Exchange 1 whole for 6 sixths: 3 wholes and 8 sixths.",
+   "Cross out 5 sixths: 8 − 5 = 3 sixths left.",
+   "So 4 1/3 − 5/6 = 3 3/6."
+  ],
+  "why": "1 whole is the same as all its parts, so exchanging it gives enough parts.",
+  "say": [
+   "Not enough sixths?",
+   "Exchange 1 whole.",
+   "8 − 5 = 3 sixths."
+  ],
+  "answer": "3 3/6"
+ },
+ "youdo-0": {
+  "goal": "We find: 2 1/3 − 2/3.",
+  "steps": [
+   "2 1/3 is 2 wholes and 1 third.",
+   "1 third is not enough to take away 2 thirds.",
+   "Exchange 1 whole for 3 thirds: 1 whole and 4 thirds.",
+   "Cross out 2 thirds: 4 − 2 = 2 thirds left.",
+   "So 2 1/3 − 2/3 = 1 2/3."
+  ],
+  "why": "1 whole is the same as all its parts, so exchanging it gives enough parts.",
+  "say": [
+   "Not enough thirds?",
+   "Exchange 1 whole.",
+   "4 − 2 = 2 thirds."
+  ],
+  "answer": "1 2/3"
+ },
+ "youdo-1": {
+  "goal": "We find: 3 1/4 − 3/4.",
+  "steps": [
+   "3 1/4 is 3 wholes and 1 fourth.",
+   "1 fourth is not enough to take away 3 fourths.",
+   "Exchange 1 whole for 4 fourths: 2 wholes and 5 fourths.",
+   "Cross out 3 fourths: 5 − 3 = 2 fourths left.",
+   "So 3 1/4 − 3/4 = 2 2/4."
+  ],
+  "why": "1 whole is the same as all its parts, so exchanging it gives enough parts.",
+  "say": [
+   "Not enough fourths?",
+   "Exchange 1 whole.",
+   "5 − 3 = 2 fourths."
+  ],
+  "answer": "2 2/4"
+ },
+ "youdo-3": {
+  "goal": "We find: 5 1/10 − 8/10.",
+  "steps": [
+   "5 1/10 is 5 wholes and 1 tenth.",
+   "1 tenth is not enough to take away 8 tenths.",
+   "Exchange 1 whole for 10 tenths: 4 wholes and 11 tenths.",
+   "Cross out 8 tenths: 11 − 8 = 3 tenths left.",
+   "So 5 1/10 − 8/10 = 4 3/10."
+  ],
+  "why": "1 whole is the same as all its parts, so exchanging it gives enough parts.",
+  "say": [
+   "Not enough tenths?",
+   "Exchange 1 whole.",
+   "11 − 8 = 3 tenths."
+  ],
+  "answer": "4 3/10"
+ },
+ "youdo-4": {
+  "goal": "We find: how much juice is left, 2 3/10 − 4/5 l.",
+  "steps": [
+   "2 3/10 is 2 wholes and 3 tenths.",
+   "Split each fifth into 2: 4/5 = 8/10.",
+   "3 tenths is not enough to take away 8 tenths.",
+   "Exchange 1 whole for 10 tenths: 1 whole and 13 tenths.",
+   "Cross out 8 tenths: 13 − 8 = 5 tenths left.",
+   "So 1 5/10 l of juice is left."
+  ],
+  "why": "1 whole is the same as all its parts, so exchanging it gives enough parts.",
+  "say": [
+   "Not enough tenths?",
+   "Exchange 1 whole.",
+   "13 − 8 = 5 tenths."
+  ],
+  "answer": "1 5/10 l"
+ },
+ "youdo-5": {
+  "goal": "We find: 6 1/3 − 5/9.",
+  "steps": [
+   "6 1/3 is 6 wholes and 1 third.",
+   "Split each third into 3: 1/3 = 3/9.",
+   "3 ninths is not enough to take away 5 ninths.",
+   "Exchange 1 whole for 9 ninths: 5 wholes and 12 ninths.",
+   "Cross out 5 ninths: 12 − 5 = 7 ninths left.",
+   "So 6 1/3 − 5/9 = 5 7/9."
+  ],
+  "why": "1 whole is the same as all its parts, so exchanging it gives enough parts.",
+  "say": [
+   "Not enough ninths?",
+   "Exchange 1 whole.",
+   "12 − 5 = 7 ninths."
+  ],
+  "answer": "5 7/9"
  }
 }

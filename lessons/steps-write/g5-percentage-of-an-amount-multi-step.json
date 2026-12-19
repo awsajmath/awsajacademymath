@@ -351,5 +351,21 @@
    "6 × 45 = 270."
   ],
   "answer": "6 × 45 = 270."
+ },
+ "warm-2": {
+  "goal": "We find: the blue cubes for 10 red cubes.",
+  "steps": [
+   "Ratio table: 2 red cubes, 3 blue cubes.",
+   "10 is 5 groups of 2: 10 ÷ 2 = 5. Write × 5.",
+   "Do the same to the blue cubes: 3 × 5 = 15.",
+   "So there are 15 blue cubes."
+  ],
+  "why": "Each group keeps the same ratio, so both rows are multiplied by 5.",
+  "say": [
+   "For every 2 red, 3 blue.",
+   "10 ÷ 2 = 5 groups.",
+   "5 × 3 = 15 blue."
+  ],
+  "answer": "15 blue cubes."
  }
 }
