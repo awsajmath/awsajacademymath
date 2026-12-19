@@ -2,6 +2,13 @@
  "note": "regen-80 round 7 (19 Dec): CPV rules for types/pk5.js (pk_fingers, pk_drawcmp, pk_drawfor) and more wordings for older types.",
  "rules": [
  {
+  "type": "num_next",
+  "match": "^(1[1-8]) comes after ___ and before ___\\. \\|$",
+  "grades": "PK",
+  "params": {"dir": "both"},
+  "note": "regen-80 round 7: num_next dir both (the number before and after)"
+ },
+ {
   "type": "pk_lunch",
   "match": "^Circle the lunch box that is a set\\. \\|$",
   "grades": "PK",
