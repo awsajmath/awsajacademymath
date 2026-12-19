@@ -2,6 +2,11 @@
 fit a word or picture problem. Data: best_fixes.json = {slug: [{"q": problem id, "old": [setups], "new": [setups],
 "why": [...], "ctx": text just before the row, only when another problem has the same list}]}. A ★ row (<div class="gbest" data-best=...>) whose list equals "old" becomes "new"; anything else is
 left alone, so a def that already changed that problem is never overwritten.
+A note with no ★ row at all (older lessons: only the "Tools for this problem" row, <div class="gtools" data-tools=...>):
+an entry {"q", "tools": [that row's list], "after": text right after the row (the note's Introduce / Teaching point,
+told apart from other notes with the same list), "new": [...], "why"} adds a ★ row with "new" right after that
+gtools row. The gtools row inside the Support card (just after </summary>) is never used, and a row already followed
+by a ★ row is left alone, so running it twice adds nothing.
 
     python3 best_fixes.py            # patch the built lessons/<slug>/index.html in place (no re-render)
     python3 best_fixes.py --check    # count what would change
@@ -43,7 +48,7 @@ def _sub(text, slug, pat, dec, enc):
             if f.get('ctx'):                   # same list on another problem: match this problem's text before it
                 cs = {enc(f['ctx']), json.dumps(f['ctx'])[1:-1]} if enc is not _same else {f['ctx']}
                 if not any(m.string[max(0, m.start() - len(c)):m.start()] == c for c in cs): continue
-            if cur == f['old']:
+            if 'old' in f and cur == f['old']:
                 n[0] += 1; return enc(_div(f['new']))
         return m.group(0)
     return pat.sub(rep, text), n[0]
@@ -67,6 +72,27 @@ def _sub_gst(text, slug, pat, dec, enc):
     return pat.sub(rep, text), n[0]
 
 
+# notes without a ★ row: add one after the note's top "Tools for this problem" row (entries with "tools" + "after")
+GT_ESC = re.compile(r'<div class=\\"gtools\\" data-tools=\\"((?:[^"\\]|\\[^"])*)\\"></div>')
+GT_RAW = re.compile(r'<div class="gtools" data-tools="([^"]*)"></div>')
+
+
+def _add_best(text, slug, pat, dec, enc):
+    F = [f for f in fixes().get(slug) or [] if f.get('tools') is not None and f.get('after')]
+    if not F: return text, 0
+    n = [0]
+    def rep(m):
+        if m.string[max(0, m.start() - 10):m.start()] == '</summary>': return m.group(0)   # the Support card's row
+        if m.string.startswith(enc('<div class="gbest"'), m.end()): return m.group(0)        # already has a ★ row
+        try: cur = json.loads(H.unescape(dec(m.group(1))))
+        except ValueError: return m.group(0)
+        for f in F:
+            if cur == f['tools'] and m.string.startswith(enc(f['after']), m.end()):
+                n[0] += 1; return m.group(0) + enc(_div(f['new']))
+        return m.group(0)
+    return pat.sub(rep, text), n[0]
+
+
 def apply_text(text, slug):
     """Built index.html: guides sit in JSON strings (escaped quotes, ASCII only)."""
     dec = lambda s: json.loads('"' + s + '"')
@@ -75,7 +101,9 @@ def apply_text(text, slug):
     text, b = _sub(text, slug, RAW, lambda s: s, _same)
     text, c = _sub_gst(text, slug, GST_ESC, dec, lambda t: json.dumps(t, ensure_ascii=False)[1:-1])
     text, d = _sub_gst(text, slug, GST_RAW, lambda s: s, _same)
-    return text, a + b + c + d
+    text, e = _add_best(text, slug, GT_ESC, dec, enc)
+    text, f = _add_best(text, slug, GT_RAW, lambda s: s, _same)
+    return text, a + b + c + d + e + f
 
 
 def apply_lesson(L, slug):
@@ -84,9 +112,10 @@ def apply_lesson(L, slug):
     n = [0]
     def walk(o):
         if isinstance(o, str):
-            if 'gbest' not in o and 'gstool' not in o: return o
+            if 'gbest' not in o and 'gstool' not in o and 'gtools' not in o: return o
             t, k = _sub(o, slug, RAW, lambda s: s, _same); n[0] += k
             t, k = _sub_gst(t, slug, GST_RAW, lambda s: s, _same); n[0] += k
+            t, k = _add_best(t, slug, GT_RAW, lambda s: s, _same); n[0] += k
             return type(o)(t) if type(o) is not str else t
         if isinstance(o, list):
             for i, v in enumerate(o): o[i] = walk(v)

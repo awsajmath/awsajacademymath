@@ -1,7 +1,7 @@
 # Tool catalog (generated: do not edit by hand)
 
 Source: `lessons/_kit/tools_catalog.py` (edit there, then `cd lessons/_kit && python3 tools_catalog.py`).
-**88 tools the player opens today** (75 distinct, 13 variants/aliases) and **27 planned tools** to build.
+**89 tools the player opens today** (76 distinct, 13 variants/aliases) and **26 planned tools** to build.
 Each problem names its 2-3 best tools with `_gd(best=[...])` (brief: `BESTTOOLS.md`). Setup keys: full contract in `lessons/_kit/TOOLS_SPEC.md` and `lessons/README.md` "Tool setup keys". Any number may be `"?"` (tap to show).
 
 ## Planned tools (build priority)
@@ -32,9 +32,8 @@ Each problem names its 2-3 best tools with `_gd(best=[...])` (brief: `BESTTOOLS.
 | 22 | `expression` | Order of operations stepper | ~110 | 4-5 | Step through an expression with parentheses one operation at a time, underlining what is done next. | barmodel, array |
 | 23 | `shapehunt` | Shape hunt (everyday objects) | ~110 | PK-2 | Pictures of everyday things (tin, ball, box, party hat, clock, door, pizza slice) to sort by the shape inside them: tap one to see the 2D or 3D shape over it. | shapes3d, shapes2d, objects (sorting hoops) |
 | 24 | `sequence` | Sequence cards (first, then, next; day and night) | ~100 | PK-1 | Picture cards of a familiar sequence (seed, sprout, plant, flower; wake, eat, school, sleep; day and night) to put in order and say "first, then, next, last". | numcards (order), clock, calendar |
-| 25 | `symmetry` | Mirror and symmetry | ~90 | 1-5 | Draw or complete a shape across a mirror line; find lines of symmetry by folding. | shapes2d (show symmetry) |
-| 26 | `linegraph` | Line graph | ~60 | 4-5 | Plot points of change over time and join them; read between points. | barchart, coordgrid |
-| 27 | `percentgrid` | Percent grid | ~50 | 5 | A 100 grid read as percent, fraction and decimal at once. | decimalgrid |
+| 25 | `linegraph` | Line graph | ~60 | 4-5 | Plot points of change over time and join them; read between points. | barchart, coordgrid |
+| 26 | `percentgrid` | Percent grid | ~50 | 5 | A 100 grid read as percent, fraction and decimal at once. | decimalgrid |
 
 Estimates: title-keyword counts over the 935 lessons times the share of their problems the tool fits. Real counts once lessons have `best`: `python3 best_tools_report.py`.
 
@@ -278,17 +277,7 @@ Estimates: title-keyword counts over the 935 lessons times the share of their pr
 - **Bridges understanding:** Acting out a routine and ordering real photos -> dragging the cards into order -> telling it with first, then, next.
 - **Use today instead:** numcards (order), clock, calendar
 
-### 25. `symmetry`: Mirror and symmetry (planned, ~90 problems)
-
-- **Purpose:** Draw or complete a shape across a mirror line; find lines of symmetry by folding.
-- **Grades / CCSS:** 1-5 · 4.G.A.3, 1.G (readiness)
-- **Build spec:** A grid with a mirror line (vertical, horizontal or diagonal). Students shade squares on one side and the reflection appears (or they complete it and Check). Fold mode: a shape folds along a candidate line and shows whether the halves match.
-- **Setup keys:** line ("vertical"|"horizontal"|"diagonal"), cells [[x, y]], complete (true: students finish it), shape (fold mode)
-- **Example:** `{"k": "symmetry", "line": "vertical", "cells": [[1, 1], [2, 1], [2, 2]], "complete": true}`
-- **Bridges understanding:** Folding paper and mirrors → reflection on the grid → lines of symmetry named.
-- **Use today instead:** shapes2d (show symmetry)
-
-### 26. `linegraph`: Line graph (planned, ~60 problems)
+### 25. `linegraph`: Line graph (planned, ~60 problems)
 
 - **Purpose:** Plot points of change over time and join them; read between points.
 - **Grades / CCSS:** 4-5 · 5.G.A.2, 4.MD (readiness)
@@ -298,7 +287,7 @@ Estimates: title-keyword counts over the 935 lessons times the share of their pr
 - **Bridges understanding:** A real temperature reading each hour → plotted points → reading the change.
 - **Use today instead:** barchart, coordgrid
 
-### 27. `percentgrid`: Percent grid (planned, ~50 problems)
+### 26. `percentgrid`: Percent grid (planned, ~50 problems)
 
 - **Purpose:** A 100 grid read as percent, fraction and decimal at once.
 - **Grades / CCSS:** 5 · 5.NBT (readiness), 6.RP.A.3c (readiness)
@@ -390,6 +379,7 @@ Estimates: title-keyword counts over the 935 lessons times the share of their pr
 | `shapes3d` | 3D shapes | 3D shapes to turn; tap faces, edges, vertices; flat faces as 2D shapes; nets. | naming and describing 3D shapes, faces/edges/vertices, nets | K.G, 1.G.A.1, 2.G.A.1 | PK-5 | tools3d.js | split |
 | `sharemat` | Share and group (deal one by one) | A pile dealt one at a time onto plates (the shares stay equal; a remainder is left over), grouped into hoops of n, or an uneven share made fair; the words build "12 shared between 4 is 3 each". | sharing and grouping, division as equal shares, remainders, fair shares, halves and doubles | K.OA.A.1 (readiness), 1.OA, 2.OA.C.3-4, 3.OA.A.2 | PK-3 | tk/pb_sharemat.js | split |
 | `sorter` | Sorter | Cards to tap into labeled boxes (by ones digit, even/odd, any groups). | sorting and classifying numbers or shapes by a rule | 2.OA.C.3, 4.OA.B.4, K.MD.B.3 | K-5 | tools2.js | band |
+| `symmetry` | Symmetry (fold and grid) | Big bright shapes with thick outlines and a thick dashed mirror line; Show me folds the half over the line (it lifts, shows its paler back, then lands): a match turns green with a tick, a mismatch shows the corner that sticks out (solid orange) and the gap (orange stripes); counts lines of symmetry one by one with numbered chips and small trial folds (up-down, side to side, corner to corner), the circle (4 lines … and more), sorting 3-5 shapes (has a line, more than 1, a line on each); grid mode copies the given orange half square by square, counting from the line, for vertical, horizontal and diagonal lines. Try it: tap the line that folds into matching halves, tap the shapes, tap squares to complete the other half (a wrong square gets a hint counting from the line). | lines of symmetry, is this a line of symmetry, how many lines, drawing the line, completing a symmetric figure on squared paper, reflection in a mirror line | 4.G.A.3, 1.G (readiness), 3.G (readiness) | 1-5 | tk/symmetry.js | split |
 | `tally` | Tally chart | Kind / Tally / Total rows; gates of 5; count in 5s. | collecting and counting data | 1.MD.C.4, 2.MD.D.10 | K-3 | tools2.js | band |
 | `tangram` | Tangram (variant of `patternblocks`) | The 7 tangram pieces to turn, flip and fit. | composing and decomposing shapes | 1.G.A.2, K.G.B.6 | K-3 | tools2.js | split |
 | `tenframe` | Ten frame | Ten frame (five frame, double, or one frame per 10) filled with counters; tap to add. | numbers to 20 as 10 and some more, bonds to 10, make 10, teen numbers | K.CC, K.NBT.A.1, K.OA.A.4, 1.OA.C.6 | PK-2 | player.js | tab |
@@ -481,6 +471,7 @@ Estimates: title-keyword counts over the 935 lessons times the share of their pr
 - `shapes3d`: shape or shapes, show ["faces","edges","vertices","faces2d","net"], hideNames. Example: `{"k": "shapes3d", "shape": "cube", "show": ["faces"]}`
 - `sharemat`: total (alias n; "?": deal from a bag and count the whole), groups, each (alias size), mode ("share"|"group"|"groups"|"fair"), pairs (true: each share in one row), start ([6, 4]: uneven share), item (alias kind), plate ("plate"|"child"|"box"|"hoop"), answer. Example: `{"k": "sharemat", "total": 12, "groups": 4, "mode": "share", "answer": 3}`
 - `sorter`: items, groups, sort ("ones"|"even"), answers. Example: `{"k": "sorter", "items": [12, 15, 20, 7], "groups": ["even", "odd"], "sort": "even"}`
+- `symmetry`: shape ("square", "right triangle", "kite" …) and line ("vertical"|"horizontal"|"diagonal"|"slant"); or shapes (list, A, B, C …); or grid {cols, rows}, line ("v"|"h"|"d"), at (the line: columns or rows before it), cells [[col, row], …] (the given half). Example: `{"k": "symmetry", "grid": {"cols": 8, "rows": 6}, "line": "v", "at": 4, "cells": [[1, 1], [2, 1], [3, 2]]}`
 - `tally`: cats, counts (or n), hide, table. Example: `{"k": "tally", "cats": ["red", "blue", "green"], "counts": [7, 4, 9]}`
 - `tangram`: outline, pieces. Example: `{"k": "tangram"}`
 - `tenframe`: count (or n), count2 (second color), frames (2, or 3+), five (true: five frame). Example: `{"k": "tenframe", "count": 8, "count2": 5}`

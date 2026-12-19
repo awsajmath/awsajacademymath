@@ -224,6 +224,10 @@ T('thermometer', 'Thermometer', 'tk/thermometer.js', 'An upright clip-art thermo
   'reading a scale whose marks are worth 1, 2, 5 or 10, temperature, warmer / colder (change), difference, comparing temperatures, below zero', '2.MD.B.6 (readiness), 3.MD (readiness), 6.NS.C (readiness)', '1-5',
   'min, max, step (one mark), value, value2 (the change: + warmer, − colder; or the difference), lab (a label every lab degrees), unit ("°C")',
   {'min': 0, 'max': 20, 'step': 2, 'value': 14, 'unit': '°C'})
+T('symmetry', 'Symmetry (fold and grid)', 'tk/symmetry.js', 'Big bright shapes with thick outlines and a thick dashed mirror line; Show me folds the half over the line (it lifts, shows its paler back, then lands): a match turns green with a tick, a mismatch shows the corner that sticks out (solid orange) and the gap (orange stripes); counts lines of symmetry one by one with numbered chips and small trial folds (up-down, side to side, corner to corner), the circle (4 lines … and more), sorting 3-5 shapes (has a line, more than 1, a line on each); grid mode copies the given orange half square by square, counting from the line, for vertical, horizontal and diagonal lines. Try it: tap the line that folds into matching halves, tap the shapes, tap squares to complete the other half (a wrong square gets a hint counting from the line).',
+  'lines of symmetry, is this a line of symmetry, how many lines, drawing the line, completing a symmetric figure on squared paper, reflection in a mirror line', '4.G.A.3, 1.G (readiness), 3.G (readiness)', '1-5',
+  'shape ("square", "right triangle", "kite" …) and line ("vertical"|"horizontal"|"diagonal"|"slant"); or shapes (list, A, B, C …); or grid {cols, rows}, line ("v"|"h"|"d"), at (the line: columns or rows before it), cells [[col, row], …] (the given half)',
+  {'grid': {'cols': 8, 'rows': 6}, 'line': 'v', 'at': 4, 'cells': [[1, 1], [2, 1], [3, 2]]})
 T('calendar', 'Calendar', T2, 'A month (or the year); tap 2 dates to count the days between.',
   'days, weeks, months; durations in days', '1.MD, 3.MD.A.1', 'K-3', 'month, start, days, year, highlight, from, to, mode ("year")',
   {'month': 'March', 'from': 3, 'to': 20})
@@ -419,15 +423,6 @@ P('expression', 'Order of operations stepper', 20, 110, '4-5', '5.OA.A.1-2',
   {'expr': '3 × (4 + 2) − 5'},
   'Acting out "3 groups of 4 and 2" → a picture of the expression → evaluating it in order.',
   near='barmodel, array')
-P('symmetry', 'Mirror and symmetry', 21, 90, '1-5', '4.G.A.3, 1.G (readiness)',
-  'Draw or complete a shape across a mirror line; find lines of symmetry by folding.',
-  'A grid with a mirror line (vertical, horizontal or diagonal). Students shade squares on one side and the reflection '
-  'appears (or they complete it and Check). Fold mode: a shape folds along a candidate line and shows whether the halves '
-  'match.',
-  'line ("vertical"|"horizontal"|"diagonal"), cells [[x, y]], complete (true: students finish it), shape (fold mode)',
-  {'line': 'vertical', 'cells': [[1, 1], [2, 1], [2, 2]], 'complete': True},
-  'Folding paper and mirrors → reflection on the grid → lines of symmetry named.',
-  near='shapes2d (show symmetry)')
 P('linegraph', 'Line graph', 22, 60, '4-5', '5.G.A.2, 4.MD (readiness)',
   'Plot points of change over time and join them; read between points.',
   'Axes with a scale; points plotted from a table (or by students), joined with lines; tap two points for the change. '
@@ -629,7 +624,7 @@ PLACE = {
              'countmat', 'zoomline', 'shapes2d'],
     'split': ['base10', 'bundles', 'pvchart', 'areatiles', 'areamodel', 'array', 'hundred', 'multchart', 'decimalgrid', 'column', 'grid',
               'coordgrid', 'gridmap', 'patternblocks', 'tangram', 'volume', 'shapes3d', 'equalgroups', 'partmat', 'sharemat', 'geoboard', 'partition',
-              'calendar', 'jug', 'scale', 'thermometer'],     # squarer drawings with small text in a tab (tool audit D15)
+              'calendar', 'jug', 'scale', 'thermometer', 'symmetry'],     # squarer drawings with small text in a tab (tool audit D15)
     'overlay': ['ruler', 'protractor', 'angle'],
 }
 for _pl, _keys in PLACE.items():
