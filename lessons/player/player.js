@@ -1647,6 +1647,8 @@
   // full screen; inside an embed (Google Sites) the browser can refuse it, so the lesson then opens in its own tab
   const ownTab = () => { const w = window.open(location.href, '_blank', 'noopener'); if (!w) toast('Open the lesson in its own tab, then press F.'); };
   window.AwsajFullscreen = () => {
+    // inside PD mode (pd-mode.html) the PD mode page goes full screen, so its bar stays (fullscreen-link.js pdHost)
+    try { const t = window.top; if (t !== window && t.AwsajPD && typeof t.AwsajPD.fullscreen === 'function') return t.AwsajPD.fullscreen(); } catch (e) { }
     if (document.fullscreenElement) return document.exitFullscreen();
     const el = document.documentElement;
     if (!document.fullscreenEnabled || !el.requestFullscreen) return ownTab();
