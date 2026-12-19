@@ -11938,6 +11938,11 @@
      its own step ("Change 2 kg to g: 1 kg is 1,000 g."); a change the problem asks for is asked, never told.
      See it: a bar model with the unit on every part; the unknown is "?". Kinds: add, take, diff, more, less, times, share,
      to1 (how many more make 1 kg), parts (mixed units), and two-step chains of these. The answer key is never read. */
+  // mqBar: kept from main's earlier measure-calculation block, because the add-sub-decimals block draws its bar models with it
+  function mqBar(rows, top, topCol) {
+    const M = Math.max(...rows.map(r => r.reduce((p, q) => p + q.v, 0)));
+    return bmBars(rows.map(r => { const ws = bmW(r.map(g => g.v), M); return { segs: r.map((g, i) => ({ w: ws[i], lab: g.lab, col: g.col, dash: g.dash })) }; }), top != null ? { top, topCol } : {});
+  }
   const MC_UNITS = [['mm', 'mm|millimet(?:er|re)s?', 'len'], ['cm', 'cm|centimet(?:er|re)s?', 'len'], ['km', 'km|kilomet(?:er|re)s?', 'len'], ['m', 'm|met(?:er|re)s?', 'len'],
     ['kg', 'kg|kilograms?', 'mass'], ['g', 'g|grams?', 'mass'], ['mL', 'mL|ml|millilit(?:er|re)s?', 'cap'], ['L', 'L|l|lit(?:er|re)s?', 'cap'],
     ['inch', 'inch(?:es)?', 'len'], ['foot', 'feet|foot', 'len'], ['yard', 'yards?', 'len'], ['mile', 'miles?', 'len'], ['lb', 'pounds?|lb', 'mass'], ['oz', 'ounces?|oz', 'mass'],
