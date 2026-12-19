@@ -30,7 +30,7 @@ window.PD_GUIDES = [
           steps: ['Look at the site on the right. A new visit opens on <b>Today</b>, or on the <b>Welcome! Sign up</b> card if this laptop is new.',
             'Type your name, tap <b>every grade you teach</b>, then press <b>Start: today\'s lesson</b>.',
             'Already set up on this laptop? Press <b>change</b> on Today and add your name in <b>Your name</b>.'],
-          coach: 'Tell teachers: it saves on this device only. No password, no student data. On a new laptop they sign up again in 10 seconds.',
+          coach: 'Tell teachers: it saves on this device only. No password, no student data. On a new laptop they sign up again in 10 seconds. They do not pick a pathway here: every class starts on the Grade level pathway, and nobody knows who needs Intervention until the unit\'s strand assessment.',
           board: 'On the Promethean, tap the name box first so the on-screen keyboard opens.' },
         { id: 'today', title: 'Meet Today', go: S, guide: 4,
           steps: ['Find your name in the greeting (<b>Good morning, …</b>).',
@@ -42,7 +42,7 @@ window.PD_GUIDES = [
           board: 'The full screen button is at the bottom left of every page. On the board, press it once and tap the screen.' }
       ] },
     { id: 'paths', n: 2, title: 'Pathways: two ways through the year', short: 'Pathways', min: 5, color: '#9AB88B', badge: ['🧭', 'Pathfinder'],
-      why: 'Every student is on a pathway. Leaders help teachers choose the right one at each decision point.',
+      why: 'Nobody knows a student\'s pathway in advance. It is decided per unit and per strand: the strand assessment at the start of each unit recommends, and the teacher decides with you. A student can be Grade level in one strand and Intervention in another.',
       missions: [
         { id: 'grade', title: 'The grade level pathway', go: S, guide: 2,
           steps: ['Press the <b>3</b> tile (Grade 3). Its lessons open by domain: <b>D1, D2 …</b> and <b>E</b> for enrichment.',
