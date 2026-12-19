@@ -221,6 +221,7 @@
   const FACT = /(\d{1,3})\s*([×÷])\s*(\d{1,2})(?!\d)\s*=?/g;
   T.push({ id: 'times-table-array', match(t, ctx) {
     if (/\d\s*\/\s*\d/.test(t)) return null;   // a fraction (3/8 × 4) is not a times table fact
+    if (/\d\.\d/.test(t)) return null;   // a decimal (4.3 × 10, 2.4 ÷ 2) is not a times table fact
     if (/\b(?<!scale )factors?\b|common multiple/i.test(t)) return null;   // factor and common multiple problems are factors-multiples-primes
     const facts = [...t.matchAll(FACT)].map(m => ({ a: +m[1], op: m[2], b: +m[3], i: m.index, end: m.index + m[0].length }));
     if (!facts.length) return null;
