@@ -174,7 +174,9 @@
     // A+: a pinned No writing access goes up to the top bar, next to Print (its own button there)
     root.classList.toggle('sb-pin-np', pins.includes('np'));
     pins.map(byId).filter(it => it && !CORE.includes(it) && !(it.id === 'np' && AP())).forEach(it => { h += btnHtml(it, ' pinned'); });
-    h += `<button type="button" class="sb-b sb-more" id="sbMoreBtn" aria-haspopup="menu" aria-expanded="false" title="More buttons">${icon('ellipsis')}<span class="sb-w">More</span></button></div>`;
+    // the one-top-bar layout: More is the top bar's own button (same id), so the row leaves it out
+    if (!(ly && $('#aphdr #sbMoreBtn'))) h += `<button type="button" class="sb-b sb-more" id="sbMoreBtn" aria-haspopup="menu" aria-expanded="false" title="More buttons">${icon('ellipsis')}<span class="sb-w">More</span></button>`;
+    h += '</div>';
     bar.innerHTML = h;
     let m = '';
     GROUPS.forEach(g => {
@@ -237,12 +239,12 @@
   }
   function openMenu(on) {
     if (!menu) return;
-    menu.hidden = !on; [$('#sbMoreBtn'), $('#lyMore')].forEach(mb => { if (mb) { mb.setAttribute('aria-expanded', String(!!on)); mb.classList.toggle('on', !!on); } });
+    menu.hidden = !on; const mb = $('#sbMoreBtn'); if (mb) { mb.setAttribute('aria-expanded', String(!!on)); mb.classList.toggle('on', !!on); }
     if (on) { sync(); placeMenu(); }
   }
   function placeMenu() {
     // the one-top-bar layout: More is in the top bar's Tools; the menu opens under it
-    const tm = root.classList.contains('ly44') && $('#lyMore');
+    const tm = root.classList.contains('ly44') && $('#aphdr #sbMoreBtn');
     if (tm && tm.offsetWidth) { const r = tm.getBoundingClientRect(); menu.style.bottom = 'auto'; menu.style.top = (r.bottom + 8) + 'px';
       menu.style.right = Math.max(8, innerWidth - r.right) + 'px'; menu.style.maxHeight = Math.max(200, innerHeight - r.bottom - 16) + 'px'; return; }
     menu.style.top = '';
@@ -256,7 +258,7 @@
     menu.style.right = Math.max(8, innerWidth - r.right) + 'px';
     menu.style.maxHeight = Math.max(200, br.top - 16) + 'px';
   }
-  document.addEventListener('pointerdown', e => { if (menu && !menu.hidden && !menu.contains(e.target) && !e.target.closest('#sbMoreBtn, #lyMore')) openMenu(false); }, true);
+  document.addEventListener('pointerdown', e => { if (menu && !menu.hidden && !menu.contains(e.target) && !e.target.closest('#sbMoreBtn')) openMenu(false); }, true);
   document.addEventListener('keydown', e => { if (e.key === 'Escape' && menu && !menu.hidden) { openMenu(false); e.stopPropagation(); } }, true);
   document.addEventListener('keyup', () => later());
 

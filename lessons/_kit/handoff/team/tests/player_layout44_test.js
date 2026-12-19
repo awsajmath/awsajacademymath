@@ -41,10 +41,10 @@ const { chromium } = require(['/opt/node22/lib/node_modules/playwright','/opt/no
     await p.click('[data-lv=slides]'); await p.waitForTimeout(1500); v=await p.evaluate(()=>[AwsajAplus.view(), document.querySelector('[data-lv=slides]').classList.contains('on')]); ok(v[0]==='slides'&&v[1], 'Slides switch back '+v);
     await p.keyboard.press('s'); await p.waitForTimeout(1500); v=await p.evaluate(()=>[AwsajAplus.view(), document.querySelector('[data-lv=pdf]').classList.contains('on')]); ok(v[0]==='sheet'&&v[1], 'S key opens the sheet, the switch follows '+v);
     await p.click('[data-lv=slides]'); await p.waitForTimeout(1500);
-    await p.click('#lyMore'); await p.waitForTimeout(500);
+    await p.click('#aphdr #sbMoreBtn'); await p.waitForTimeout(500);
     v=await p.evaluate(()=>{const m=document.getElementById('sbMore');const r=m.getBoundingClientRect();return [!m.hidden, Math.round(r.top), !!m.querySelector('[data-sb=settings]'), !!m.querySelector('[data-sb=fb]'), r.bottom<=innerHeight]});
     ok(v[0]&&v[1]>60&&v[2]&&v[3]&&v[4], 'More opens under the top bar with Settings and Feedback '+v);
-    await p.click('#lyMore'); await p.waitForTimeout(300); v=await p.evaluate(()=>document.getElementById('sbMore').hidden); ok(v, 'More closes on a second tap');
+    await p.click('#aphdr #sbMoreBtn'); await p.waitForTimeout(300); v=await p.evaluate(()=>document.getElementById('sbMore').hidden); ok(v, 'More closes on a second tap');
     await p.click('#lyHow'); await p.waitForTimeout(500); v=await p.evaluate(()=>document.querySelectorAll('#lyMap .ly-ml').length); ok(v>=9, 'How this works map shows '+v+' labels');
     await p.keyboard.press('Escape'); await p.waitForTimeout(300); v=await p.evaluate(()=>document.getElementById('lyMap').hidden); ok(v, 'Esc closes the map');
     // Both: ring follows the slide
