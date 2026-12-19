@@ -665,8 +665,8 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:non
     const lad = D.levels.map(lv => { const p = { g: lgrade, k: 'L', id: lv.l }, on = picks.some(x => same(x, p)); const here = lgrade === GID && lv.l === lessonLevel;
       return `<button class="n ${on ? '' : 'todo'}${here ? ' now' : ''}" data-act="tog" data-g="${lgrade}" data-k="L" data-id="${lv.l}" aria-label="Level ${lv.l}">${lv.l}</button>`; }).join('');
     const rows = D.levels.map(lv => { const p = { g: lgrade, k: 'L', id: lv.l }, on = picks.some(x => same(x, p)), f = lv.facts[0];
-      return `<button class="row${on ? ' on' : ''}" data-act="tog" data-g="${lgrade}" data-k="L" data-id="${lv.l}"><span class="cb${on ? ' on' : ''}">${on ? I('check') : ''}</span><span class="n${lgrade === GID && lv.l === lessonLevel ? ' now' : ' todo'}" style="pointer-events:none">${lv.l}</span><span style="min-width:0"><b>Level ${lv.l}${lgrade === GID && lv.l === lessonLevel ? ' · this lesson' : ''}</b><small>${esc(lv.skills.map(id => skillOf(D, id).name).join(' · '))}</small></span><span class="ex fact">${factHTML(f, false)}</span></button>`; }).join('');
-    return gradeSeg(lgrade, 'lgrade') + `<div class="sub">Each grade has one ladder of ${D.levels.length} levels, two school weeks each. Every level mixes new facts with facts from earlier levels. The gold ring is this lesson’s level.</div><div class="lad">${lad}</div>` + rows;
+      return `<button class="row${on ? ' on' : ''}" data-act="tog" data-g="${lgrade}" data-k="L" data-id="${lv.l}"><span class="cb${on ? ' on' : ''}">${on ? I('check') : ''}</span><span class="n${lgrade === GID && lv.l === lessonLevel ? ' now' : ' todo'}" style="pointer-events:none">${lv.l}</span><span style="min-width:0"><b>Level ${lv.l}${lgrade === GID && lv.l === lessonLevel ? (HOME ? ' · chosen' : ' · this lesson') : ''}</b><small>${esc(lv.skills.map(id => skillOf(D, id).name).join(' · '))}</small></span><span class="ex fact">${factHTML(f, false)}</span></button>`; }).join('');
+    return gradeSeg(lgrade, 'lgrade') + `<div class="sub">Each grade has one ladder of ${D.levels.length} levels, two school weeks each. Every level mixes new facts with facts from earlier levels. The gold ring is ${HOME ? 'the level chosen on the page' : 'this lesson’s level'}.</div><div class="lad">${lad}</div>` + rows;
   }
   function skillRow(g, s) {
     const p = { g, k: 'S', id: s[0] }, on = picks.some(x => same(x, p)), col = (SCOL[s[2]] || SCOL.addsub)[0];
@@ -1138,7 +1138,7 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:non
     const lvBtns = ND.LEVELS.map(x => `<button class="${x.l === lv ? 'on' : ''}" data-act="nodlv" data-v="${x.l}" style="min-width:0;padding:0 4px">${x.l}</button>`).join('');
     const full = !nodHalf();
     return `<div class="card" style="flex:1;overflow:auto;display:flex;flex-direction:column;min-width:360px">
-       <div class="lab">Level <small style="font-weight:400">· ${esc(L.name)} · numbers ${esc(L.range)}${here ? ' · this lesson' : ''}</small></div><div class="seg">${lvBtns}</div>
+       <div class="lab">Level <small style="font-weight:400">· ${esc(L.name)} · numbers ${esc(L.range)}${here ? (HOME ? ' · your grade' : ' · this lesson') : ''}</small></div><div class="seg">${lvBtns}</div>
        <div class="lab">Page</div><div class="seg"><button class="${full ? 'on' : ''}" data-set="nodHalf" data-v="0">Full page</button><button class="${full ? '' : 'on'}" data-set="nodHalf" data-v="1" ${lv > 4 ? 'disabled style="opacity:.45"' : ''}>Half page</button></div>
        ${lv > 4 ? '<div class="sub" style="margin-top:6px">Levels 5 to 7 print a full page.</div>' : '<div class="sub" style="margin-top:6px">Half page: two copies on one A4, with a cut line.</div>'}
        <div style="margin-top:6px">${sw('pkey', 'Answer key', 'The answers in red, after the sheet.')}</div>
@@ -1917,6 +1917,7 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
       if (a === 'msmark') { tab = 'mark'; return findSheet(r.code).then(render); }
       if (a === 'mssave') { SV = { rec: r, name: r.title, folder: '', adding: false }; return render(); }
       if (MS.view === 'recent') S.recent = S.recent.filter(x => x !== r); else S.saved = S.saved.filter(x => x !== r); shelfPut(S); return render(); }
+    if (a === 'markcode') { tab = 'mark'; return findSheet(String(d.v || '').trim()).then(render); }   // the home page's code box
     if (a === 'markopen') { tab = 'mark'; if (picks.length && window.AwsajNFPrint) return findSheet(codeNow()).then(render); return render(); }
     if (a === 'mstart') return markStart();
     if (a === 'mopt') { MK[d.k] = d.v; return render(); }
@@ -2036,7 +2037,8 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
   // the home page: set the grade and level (kept on this device), and run a panel action as if its button was pressed
   function home(g, l) { GID = GRADES.includes(g) ? g : GID; HG = { g: GID, l: +l || 1 }; try { localStorage.setItem('awsajNF:home', JSON.stringify(HG)); } catch (e) { }
     lessonLevel = HG.l; picks = [{ g: GID, k: 'L', id: HG.l }]; lgrade = bgrade = GID; savePicks(); }
-  function act(d) { const b = document.createElement('button'); Object.assign(b.dataset, d); root.appendChild(b); b.style.display = 'none'; b.click(); b.remove(); }
-  window.AwsajNF = { open, close, home, act, isOpen, facts: (ps, n) => facts(ps || picks, n || 10), loadV, factHTML, plain, notesSVG, fracSVG, gPic };
+  function act(d) { ensureRoot(); const b = document.createElement('button'); Object.assign(b.dataset, d); root.appendChild(b); b.style.display = 'none'; b.click(); b.remove(); }
+  const state = () => ({ drill: drillOf(), name: DRILLS[drillOf()], line: drillLine(), sec: SET.sec });
+  window.AwsajNF = { open, close, home, act, isOpen, state, facts: (ps, n) => facts(ps || picks, n || 10), loadV, factHTML, plain, notesSVG, fracSVG, gPic };
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
 })();
