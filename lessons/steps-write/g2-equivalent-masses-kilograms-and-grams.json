@@ -341,5 +341,20 @@
    "It is 11:05."
   ],
   "answer": "The time is 11:05."
+ },
+ "warm-3": {
+  "goal": "We find: the mass the scale shows.",
+  "steps": [
+   "The labels go up in 100s: 0, 100, 200, and on.",
+   "The pointer is right on a labeled mark. Read the label.",
+   "So the scale shows 600 g."
+  ],
+  "why": "The pointer is on the 600 mark, so the mass is 600 g.",
+  "say": [
+   "I read the pointer number.",
+   "The mass is 600 g."
+  ],
+  "answer": "600 g",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  }
 }

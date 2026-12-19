@@ -120,5 +120,114 @@
    "Line 3 false."
   ],
   "answer": "True. True. False (0.7 × 8 = 5.6)."
+ },
+ "warm-2": {
+  "goal": "We find: 3,456 × 3.",
+  "steps": [
+   "Write 3,456 with 3 under the ones.",
+   "Ones: 6 × 3 = 18. Write 8, exchange 1 ten.",
+   "Tens: 5 × 3 = 15. Add 1: 16. Write 6, exchange 1 hundred.",
+   "Hundreds: 4 × 3 = 12. Add 1: 13. Write 3, exchange 1 thousand.",
+   "Thousands: 3 × 3 = 9. Add 1: 10.",
+   "So 3,456 × 3 = 10,368."
+  ],
+  "why": "Each place is multiplied by 3, and 10 of one place make 1 of the next.",
+  "say": [
+   "Start with the ones.",
+   "10 or more: exchange.",
+   "Add the exchanged digit."
+  ],
+  "answer": "3,456 × 3 = 10,368."
+ },
+ "ido-0": {
+  "goal": "We find: the mass of 7 bananas.",
+  "steps": [
+   "Draw a bar: 7 equal parts. Each part is 0.18 kg.",
+   "The whole is missing, so multiply. Write 0.18 with 7 under it.",
+   "Hundredths: 8 × 7 = 56. Write 6, exchange 5 tenths.",
+   "Tenths: 1 × 7 + 5 = 12. Write 2, exchange 1 one.",
+   "Ones: 0 × 7 = 0. 0 + 1 = 1. Point under the point.",
+   "So 7 bananas have a mass of 1.26 kg."
+  ],
+  "why": "We know one part and the whole is missing, so we multiply.",
+  "say": [
+   "The whole is unknown.",
+   "So I multiply.",
+   "The mass is 1.26 kg."
+  ],
+  "answer": "0.18 kg × 7 = 1.26 kg. The mass of 7 bananas is 1.26 kg."
+ },
+ "ido-1": {
+  "goal": "We find: how much Rashid got each time.",
+  "steps": [
+   "Draw a bar: QR 29.40 in 7 equal parts. One part is missing.",
+   "2 tens cannot be shared into 7 groups. Look at 29 ones.",
+   "Ones: 29 ÷ 7 = 4 r 1. Exchange 1 one for 10 tenths.",
+   "Tenths: 10 + 4 = 14. 14 ÷ 7 = 2.",
+   "Hundredths: 0 ÷ 7 = 0. Put the point on top.",
+   "So Rashid got QR 4.20 each time."
+  ],
+  "why": "We know the whole and one part is missing, so we divide.",
+  "say": [
+   "One part is unknown.",
+   "So I divide.",
+   "Rashid got QR 4.20."
+  ],
+  "answer": "QR 29.40 ÷ 7 = QR 4.20. Rashid got QR 4.20 each time."
+ },
+ "exit-0": {
+  "goal": "We find: the length of one rod.",
+  "steps": [
+   "Draw a bar: 0.84 m in 7 equal parts.",
+   "The whole is shared into equal parts: divide 0.84 by 7.",
+   "Ones: 0 ÷ 7 = 0. Tenths: 8 ÷ 7 = 1 r 1.",
+   "Exchange 1 tenth: 10 + 4 = 14 hundredths. 14 ÷ 7 = 2.",
+   "So one rod is 0.12 m long."
+  ],
+  "why": "We know the whole and one part is missing, so we divide.",
+  "say": [
+   "One part is unknown.",
+   "So I divide.",
+   "One rod is 0.12 m."
+  ],
+  "answer": "0.84 m ÷ 7 = 0.12 m. One rod is 0.12 m long.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: the cost of 5 bottles.",
+  "steps": [
+   "Draw a bar: 5 equal parts. Each part is QR 1.09.",
+   "The parts are all the same: multiply 1.09 by 5.",
+   "Hundredths: 9 × 5 = 45. Write 5, exchange 4 tenths.",
+   "Tenths: 0 × 5 = 0. 0 + 4 = 4.",
+   "Ones: 1 × 5 = 5. Point under the point.",
+   "So 5 bottles cost QR 5.45."
+  ],
+  "why": "We know one part and the whole is missing, so we multiply.",
+  "say": [
+   "The whole is unknown.",
+   "So I multiply.",
+   "5 bottles cost QR 5.45."
+  ],
+  "answer": "QR 1.09 × 5 = QR 5.45. 5 bottles cost QR 5.45.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "youdo-2": {
+  "goal": "We find: how much Hamad saved each week.",
+  "steps": [
+   "Draw a bar: QR 16.65 in 5 equal parts. One part is missing.",
+   "1 ten cannot be shared into 5 groups. Look at 16 ones.",
+   "Ones: 16 ÷ 5 = 3 r 1. Exchange: 10 + 6 = 16 tenths.",
+   "Tenths: 16 ÷ 5 = 3 r 1. Exchange: 10 + 5 = 15 hundredths.",
+   "Hundredths: 15 ÷ 5 = 3. Put the point on top.",
+   "So Hamad saved QR 3.33 each week."
+  ],
+  "why": "We know the whole and one part is missing, so we divide.",
+  "say": [
+   "One part is unknown.",
+   "So I divide.",
+   "Hamad saved QR 3.33."
+  ],
+  "answer": "QR 16.65 ÷ 5 = QR 3.33. Hamad saved QR 3.33 each week."
  }
 }

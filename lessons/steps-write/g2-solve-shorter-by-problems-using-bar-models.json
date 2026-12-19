@@ -59,5 +59,22 @@
    "10 × 6 = 60."
   ],
   "answer": "10 × 6 = 60."
+ },
+ "warm-3": {
+  "goal": "We find: 85 − 37.",
+  "steps": [
+   "Write 85 over 37, ones under ones.",
+   "Ones: 5 is less than 7. Exchange 1 ten: 15 − 7 = 8.",
+   "Tens: 8 is now 7. 7 − 3 = 4.",
+   "So 85 − 37 = 48."
+  ],
+  "why": "There were not enough ones, so we exchanged 1 ten for 10 ones. The number stays the same.",
+  "say": [
+   "Not enough ones.",
+   "Exchange 1 ten for 10 ones.",
+   "15 − 7 = 8.",
+   "85 − 37 = 48."
+  ],
+  "answer": "85 − 37 = 48."
  }
 }

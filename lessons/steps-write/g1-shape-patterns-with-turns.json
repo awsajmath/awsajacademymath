@@ -46,5 +46,175 @@
    "It is half past 9."
   ],
   "answer": "The time is half past 9."
+ },
+ "exit-0": {
+  "goal": "We find: the next shape and how far it turns each time.",
+  "steps": [
+   "Put a pencil on shape 1. Turn it to match shape 2.",
+   "It turns 1 quarter turn counterclockwise.",
+   "Check shape 2 to shape 3: the same turn.",
+   "Turn shape 3 one more quarter turn counterclockwise.",
+   "So draw the half circle turned once more. Write quarter."
+  ],
+  "why": "The shape makes the same turn each time, so we turn the last one once more.",
+  "say": [
+   "Same turn each time.",
+   "A quarter turn.",
+   "Counterclockwise."
+  ],
+  "answer": "quarter (draw the half circle turned 1 more quarter turn counterclockwise)",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: the next arrow and how far it turns each time.",
+  "steps": [
+   "Arrow 1 points up. Arrow 2 points right.",
+   "Up to right is a quarter turn clockwise.",
+   "Arrow 2 to arrow 3: right to down. The same turn.",
+   "Turn arrow 3 a quarter turn clockwise: down to left.",
+   "So draw the arrow pointing left. Write quarter."
+  ],
+  "why": "It is one arrow making the same quarter turn each time.",
+  "say": [
+   "Up, right, down.",
+   "A quarter turn each time.",
+   "Next it points left."
+  ],
+  "answer": "quarter; the next arrow points left"
+ },
+ "wedo-0": {
+  "goal": "We find: the next triangle and the turn.",
+  "steps": [
+   "Compare triangle 1 and triangle 2.",
+   "Triangle 2 is upside down: 2 quarter turns.",
+   "2 quarter turns is a half turn.",
+   "Check triangle 2 to triangle 3: the same turn.",
+   "So draw the next triangle upside down. Circle half."
+  ],
+  "why": "Upside down is 2 quarter turns, and 2 quarter turns make a half turn.",
+  "say": [
+   "It flips upside down.",
+   "2 quarters is a half turn.",
+   "Next is upside down."
+  ],
+  "answer": "half; the next triangle is upside down (like the 2nd)"
+ },
+ "wedo-2": {
+  "goal": "We find: how far and which way the flag turns each time.",
+  "steps": [
+   "Flag 1 points up. Flag 2 points left.",
+   "Up to left is 1 quarter turn.",
+   "Clock hands go the other way, so it is counterclockwise.",
+   "Check: left to down, then down to right. The same turn.",
+   "So the flag makes a quarter turn counterclockwise each time."
+  ],
+  "why": "Each flag is 1 quarter turn from the one before, against the clock hands.",
+  "say": [
+   "Up, left, down, right.",
+   "A quarter turn.",
+   "Counterclockwise."
+  ],
+  "answer": "quarter; counterclockwise (or three-quarter; clockwise)"
+ },
+ "wedo-3": {
+  "goal": "We find: the next 2 shapes.",
+  "steps": [
+   "The shapes go triangle, arrow, triangle, arrow.",
+   "Each triangle is a quarter turn clockwise from the last triangle.",
+   "Each arrow is a quarter turn clockwise: up, then right.",
+   "Next triangle: 1 more quarter turn, a half turn from the first.",
+   "Next arrow: right turns to down.",
+   "So draw a triangle, half turned from the first, then an arrow pointing down."
+  ],
+  "why": "The 2 shapes take turns, and each one makes a quarter turn clockwise.",
+  "say": [
+   "Triangle, arrow, triangle, arrow.",
+   "Each one turns a quarter.",
+   "Next: triangle, then arrow down."
+  ],
+  "answer": "a triangle turned a half turn from the first; an arrow pointing down"
+ },
+ "youdo-0": {
+  "goal": "We find: the next arrow.",
+  "steps": [
+   "The arrows go up, down, up, down.",
+   "Up to down is a half turn.",
+   "Each arrow is a half turn from the one before.",
+   "The last arrow points down. A half turn makes it point up.",
+   "So draw an arrow pointing up."
+  ],
+  "why": "The arrow makes a half turn each time, so down turns to up.",
+  "say": [
+   "Up, down, up, down.",
+   "A half turn each time.",
+   "Next it points up."
+  ],
+  "answer": "an arrow pointing up"
+ },
+ "youdo-2": {
+  "goal": "We decide: is it a quarter turn or a half turn.",
+  "steps": [
+   "Compare house 1 and house 2.",
+   "House 2 is upside down.",
+   "That is 2 quarter turns: a half turn.",
+   "So circle half turn."
+  ],
+  "why": "Upside down is 2 quarter turns, which is a half turn.",
+  "say": [
+   "Compare 2 houses.",
+   "It is upside down.",
+   "A half turn."
+  ],
+  "answer": "half turn"
+ },
+ "youdo-3": {
+  "goal": "We find: how far and which way the triangle turns each time.",
+  "steps": [
+   "Put a pencil on triangle 1. Turn it to match triangle 2.",
+   "It is 1 quarter turn.",
+   "It turns the way clock hands go: clockwise.",
+   "Check triangle 2 to triangle 3: the same turn.",
+   "So the triangle makes a quarter turn clockwise each time."
+  ],
+  "why": "Each triangle is 1 quarter turn from the one before, the way clock hands go.",
+  "say": [
+   "Compare 2 triangles.",
+   "A quarter turn.",
+   "Clockwise."
+  ],
+  "answer": "quarter; clockwise"
+ },
+ "youdo-4": {
+  "goal": "We find: the next 2 flags.",
+  "steps": [
+   "The flags point up, right, down.",
+   "Each flag is a quarter turn clockwise.",
+   "Turn the last flag 1 quarter turn clockwise: down to left.",
+   "Turn it 1 more quarter turn: left to up.",
+   "So draw a flag pointing left, then the first flag again, pointing up."
+  ],
+  "why": "4 quarter turns make a full turn, so the 5th flag is the same as the first.",
+  "say": [
+   "Up, right, down.",
+   "Next it points left.",
+   "Then up again."
+  ],
+  "answer": "a flag pointing left (a quarter turn more), then the first flag again (pointing up)"
+ },
+ "pre-2": {
+  "goal": "We find: the next shape in the pattern.",
+  "steps": [
+   "The part that repeats is triangle, arrow.",
+   "The last shape is a triangle.",
+   "After a triangle comes an arrow.",
+   "So an arrow comes next."
+  ],
+  "why": "The 2 shapes take turns, so an arrow always follows a triangle.",
+  "say": [
+   "The 2 shapes take turns.",
+   "Triangle, arrow, triangle,",
+   "then arrow."
+  ],
+  "answer": "an arrow"
  }
 }

@@ -252,5 +252,21 @@
    "6 bracelets."
   ],
   "answer": "b = 50. 50 ÷ 8 = 6 r 2. 6 bracelets."
+ },
+ "warm-3": {
+  "goal": "We find: the missing number in 47 + 38 = 50 + .",
+  "steps": [
+   "50 is 3 more than 47.",
+   "The missing number is 3 less than 38: 35.",
+   "Check: 47 + 38 = 85. 50 + 35 = 85.",
+   "So 47 + 38 = 50 + 35."
+  ],
+  "why": "One part goes up and the other goes down by the same, so the total stays the same.",
+  "say": [
+   "47 + 3 = 50.",
+   "38 − 3 = 35.",
+   "Both sides are 85."
+  ],
+  "answer": "47 + 38 = 50 + 35. The missing number is 35."
  }
 }

@@ -350,5 +350,21 @@
    "The other part is 2."
   ],
   "answer": "The other part is 2."
+ },
+ "warm-3": {
+  "goal": "We find: the difference between 6 and 4.",
+  "steps": [
+   "Line up 6 cubes and 4 cubes.",
+   "Match each of the 4 cubes to one of the 6.",
+   "2 cubes have no match.",
+   "So the difference is 2."
+  ],
+  "why": "The cubes with no match show how many more 6 is than 4.",
+  "say": [
+   "Match one to one.",
+   "Count the cubes with no match.",
+   "The difference is 2."
+  ],
+  "answer": "The difference is 2."
  }
 }

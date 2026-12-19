@@ -264,5 +264,39 @@
    "4,362 rounds to 4,400."
   ],
   "answer": "4,362 rounds to 4,400."
+ },
+ "pre-1": {
+  "goal": "We find: 2 × 14 = .",
+  "steps": [
+   "Partition 14: 10 + 4.",
+   "10 × 2 = 20.",
+   "4 × 2 = 8.",
+   "Add the parts: 20 + 8 = 28.",
+   "So 2 × 14 = 28."
+  ],
+  "why": "14 is 10 and 4, so 2 groups of 14 are 2 groups of 10 and 2 groups of 4.",
+  "say": [
+   "Partition 14 into 10 and 4.",
+   "Multiply each part by 2.",
+   "20 + 8 = 28."
+  ],
+  "answer": "2 × 14 = 28."
+ },
+ "warm-2": {
+  "goal": "We find: 43 × 3 = .",
+  "steps": [
+   "Partition 43: 40 + 3.",
+   "40 × 3 = 120.",
+   "3 × 3 = 9.",
+   "Add the parts: 120 + 9 = 129.",
+   "So 43 × 3 = 129."
+  ],
+  "why": "43 is 40 and 3, so 3 groups of 43 are 3 groups of 40 and 3 groups of 3.",
+  "say": [
+   "Partition 43 into 40 and 3.",
+   "Multiply each part by 3.",
+   "120 + 9 = 129."
+  ],
+  "answer": "43 × 3 = 129."
  }
 }

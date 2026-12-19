@@ -237,5 +237,22 @@
    "It is 3:10."
   ],
   "answer": "The time is 3:10."
+ },
+ "pre-1": {
+  "goal": "We find: double 16.",
+  "steps": [
+   "Split 16 into 10 and 6.",
+   "Double 10 is 20. Double 6 is 12.",
+   "20 + 12 = 32.",
+   "So double 16 is 32."
+  ],
+  "why": "We double the tens and the ones, then add the parts.",
+  "say": [
+   "16 is 10 and 6.",
+   "Double 10 is 20.",
+   "Double 6 is 12.",
+   "Double 16 is 32."
+  ],
+  "answer": "Double 16 is 32."
  }
 }

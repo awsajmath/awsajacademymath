@@ -303,5 +303,36 @@
    "Circle before."
   ],
   "answer": "Before. 39 is less than 50."
+ },
+ "warm-2": {
+  "goal": "We find: how many birds there are now.",
+  "steps": [
+   "Draw a bar. The parts are 5 and 2. The whole is ?.",
+   "Add the parts: 5 + 2 = 7.",
+   "So there are 7 birds now."
+  ],
+  "why": "The parts put together make the whole, so we add.",
+  "say": [
+   "The parts are 5 and 2.",
+   "The whole is missing. Add.",
+   "5 + 2 = 7."
+  ],
+  "answer": "5 + 2 = 7 birds."
+ },
+ "warm-1": {
+  "goal": "We find: the bigger number, 18 or 12.",
+  "steps": [
+   "Line up 18 dots and 12 dots, one under the other.",
+   "Match each dot with a partner.",
+   "6 of the 18 dots have no partner.",
+   "So 18 is bigger. Circle 18."
+  ],
+  "why": "The row with dots left over has more, so its number is bigger.",
+  "say": [
+   "Match each dot.",
+   "6 dots have no partner.",
+   "18 is bigger."
+  ],
+  "answer": "18 is bigger. Circle 18."
  }
 }

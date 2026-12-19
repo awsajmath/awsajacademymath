@@ -338,5 +338,23 @@
    "7 × 8 = 56."
   ],
   "answer": "7 × 8 = 56."
+ },
+ "warm-3": {
+  "goal": "We find: 532 − 164 = .",
+  "steps": [
+   "Write 532 over 164, ones under ones.",
+   "Ones: 2 − 4? Exchange 1 ten for 10 ones. 12 − 4 = 8.",
+   "Tens: 2 − 6? Exchange 1 hundred for 10 tens. 12 − 6 = 6.",
+   "Hundreds: 4 − 1 = 3.",
+   "So 532 − 164 = 368."
+  ],
+  "why": "Exchanging keeps the number the same, so each column has enough to take away.",
+  "say": [
+   "Ones under ones.",
+   "Not enough? Exchange.",
+   "Top take away bottom.",
+   "532 − 164 = 368."
+  ],
+  "answer": "532 − 164 = 368."
  }
 }

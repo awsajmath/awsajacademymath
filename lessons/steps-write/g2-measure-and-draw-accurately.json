@@ -45,5 +45,91 @@
    "10 × 6 = 60."
   ],
   "answer": "10 × 6 = 60."
+ },
+ "exit-0": {
+  "goal": "We find: how long the line is.",
+  "steps": [
+   "The line starts at 0.",
+   "Jump 1 cm at a time to the other end.",
+   "Count the jumps: 7. The other end is at 7.",
+   "So the line is 7 cm long."
+  ],
+  "why": "Each jump is 1 cm, and we started at 0, so 7 jumps is 7 cm.",
+  "say": [
+   "Start at 0.",
+   "Jump 1 cm at a time.",
+   "It is 7 cm long."
+  ],
+  "answer": "The line is 7 cm long.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide. The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "ido-0": {
+  "goal": "We find: how long the line is.",
+  "steps": [
+   "The line starts at 0.",
+   "Jump 1 cm at a time to the other end.",
+   "Count the jumps: 8. The other end is at 8.",
+   "So the line is 8 cm long."
+  ],
+  "why": "Each jump is 1 cm, and we started at 0, so 8 jumps is 8 cm.",
+  "say": [
+   "Start at 0.",
+   "Jump 1 cm at a time.",
+   "It is 8 cm long."
+  ],
+  "answer": "The line is 8 cm long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-0": {
+  "goal": "We find: how long the line is.",
+  "steps": [
+   "The line starts at 0.",
+   "Jump 1 cm at a time to the other end.",
+   "Count the jumps: 9. The other end is at 9.",
+   "So the line is 9 cm long."
+  ],
+  "why": "Each jump is 1 cm, and we started at 0, so 9 jumps is 9 cm.",
+  "say": [
+   "Start at 0.",
+   "Jump 1 cm at a time.",
+   "It is 9 cm long."
+  ],
+  "answer": "The line is 9 cm long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-1": {
+  "goal": "We find: how long the line is.",
+  "steps": [
+   "The line starts at 0.",
+   "Jump 1 cm at a time to the other end.",
+   "Count the jumps: 3. The other end is at 3.",
+   "So the line is 3 cm long."
+  ],
+  "why": "Each jump is 1 cm, and we started at 0, so 3 jumps is 3 cm.",
+  "say": [
+   "Start at 0.",
+   "Jump 1 cm at a time.",
+   "It is 3 cm long."
+  ],
+  "answer": "The line is 3 cm long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-4": {
+  "goal": "We find: how long the line is.",
+  "steps": [
+   "The line does not start at 0. It starts at 3.",
+   "The other end is at 7.",
+   "Jump 1 cm at a time from 3 to 7: 4 jumps.",
+   "Or take away the start: 7 − 3 = 4.",
+   "So the line is 4 cm long."
+  ],
+  "why": "The length is the jumps between the two ends, not the end number.",
+  "say": [
+   "It starts at 3.",
+   "It ends at 7.",
+   "7 − 3 = 4."
+  ],
+  "answer": "The line is 4 cm long (from 3 to 7).",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  }
 }

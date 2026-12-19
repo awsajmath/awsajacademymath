@@ -60,5 +60,73 @@
    "12 is smaller."
   ],
   "answer": "12 is the smaller number."
+ },
+ "exit-1": {
+  "goal": "We find: how many equal groups, and how many in each.",
+  "steps": [
+   "Count the rings: 2.",
+   "Count in 1 ring: 4.",
+   "Check: every ring has 4.",
+   "So there are 2 equal groups of 4."
+  ],
+  "why": "Each ring is 1 group, and every ring has the same number.",
+  "say": [
+   "The rings are the groups.",
+   "Every ring has 4.",
+   "2 equal groups of 4."
+  ],
+  "answer": "There are 2 equal groups of 4.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-0": {
+  "goal": "We find: how many equal groups, and how many in each.",
+  "steps": [
+   "Count the rings: 4.",
+   "Count in 1 ring: 2.",
+   "Check: every ring has 2.",
+   "So there are 4 equal groups of 2."
+  ],
+  "why": "Each ring is 1 group, and every ring has the same number.",
+  "say": [
+   "The rings are the groups.",
+   "Every ring has 2.",
+   "4 equal groups of 2."
+  ],
+  "answer": "There are 4 equal groups of 2.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-1": {
+  "goal": "We find: how many equal groups, and how many in each.",
+  "steps": [
+   "Count the rings: 3.",
+   "Count in 1 ring: 3.",
+   "Check: every ring has 3.",
+   "So there are 3 equal groups of 3."
+  ],
+  "why": "Each ring is 1 group, and every ring has the same number.",
+  "say": [
+   "The rings are the groups.",
+   "Every ring has 3.",
+   "3 equal groups of 3."
+  ],
+  "answer": "There are 3 equal groups of 3.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-3": {
+  "goal": "We find: how many equal groups, and how many in each.",
+  "steps": [
+   "Count the plates: 5.",
+   "Count in 1 plate: 4.",
+   "Check: every plate has 4.",
+   "So there are 5 equal groups of 4."
+  ],
+  "why": "Each plate is 1 group, and every plate has the same number.",
+  "say": [
+   "The plates are the groups.",
+   "Every plate has 4.",
+   "5 equal groups of 4."
+  ],
+  "answer": "There are 5 equal groups of 4.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  }
 }

@@ -355,5 +355,21 @@
    "1 ten and 6 ones is 16."
   ],
   "answer": "1 ten and 6 ones is 16."
+ },
+ "pre-2": {
+  "goal": "We find: how many on each plate when we share 8 onto 4.",
+  "steps": [
+   "Deal 8 counters onto 4 plates, 1 at a time.",
+   "Each plate has 2.",
+   "Check: 2 + 2 + 2 + 2 = 8. The groups are equal.",
+   "So 8 shared onto 4 plates is 2 on each plate."
+  ],
+  "why": "Dealing 1 at a time gives every plate the same number.",
+  "say": [
+   "1 for each plate.",
+   "Again until none are left.",
+   "2 on each plate."
+  ],
+  "answer": "2 on each plate."
  }
 }

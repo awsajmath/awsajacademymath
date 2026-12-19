@@ -26,5 +26,188 @@
    "8 × 12 = 96."
   ],
   "answer": "8 × 12 = 96."
+ },
+ "exit-0": {
+  "goal": "We find: the coordinates of T.",
+  "steps": [
+   "Start at 0. Go left 3 along the x-axis. Left of 0 is negative.",
+   "Now you are right above T. The x-coordinate is −3.",
+   "Then go down 4 to T. Down from 0 is negative. The y-coordinate is −4.",
+   "So T is (−3, −4): across first, then up or down."
+  ],
+  "why": "Along first, then up or down: the first number is always x.",
+  "say": [
+   "Across first, then up or down.",
+   "Left 3, down 4.",
+   "T is at (−3, −4)."
+  ],
+  "answer": "(−3, −4)",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: the coordinates of A.",
+  "steps": [
+   "Start at 0. Go right 3 along the x-axis.",
+   "Now you are right under A. The x-coordinate is 3.",
+   "Then go up 2 to A. The y-coordinate is 2.",
+   "So A is (3, 2): across first, then up or down."
+  ],
+  "why": "Along first, then up or down: the first number is always x.",
+  "say": [
+   "Across first, then up or down.",
+   "Right 3, up 2.",
+   "A is at (3, 2)."
+  ],
+  "answer": "(3, 2)",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "ido-1": {
+  "goal": "We find: the coordinates of B.",
+  "steps": [
+   "Start at 0. Go left 4 along the x-axis. Left of 0 is negative.",
+   "Now you are right under B. The x-coordinate is −4.",
+   "Then go up 2 to B. The y-coordinate is 2.",
+   "So B is (−4, 2): across first, then up or down."
+  ],
+  "why": "Along first, then up or down: the first number is always x.",
+  "say": [
+   "Across first, then up or down.",
+   "Left 4, up 2.",
+   "B is at (−4, 2)."
+  ],
+  "answer": "(−4, 2)",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "ido-2": {
+  "goal": "We find: the coordinates of C.",
+  "steps": [
+   "Start at 0. Go left 2 along the x-axis. Left of 0 is negative.",
+   "Now you are right above C. The x-coordinate is −2.",
+   "Then go down 3 to C. Down from 0 is negative. The y-coordinate is −3.",
+   "So C is (−2, −3): across first, then up or down."
+  ],
+  "why": "Along first, then up or down: the first number is always x.",
+  "say": [
+   "Across first, then up or down.",
+   "Left 2, down 3.",
+   "C is at (−2, −3)."
+  ],
+  "answer": "(−2, −3)",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "pre-1": {
+  "goal": "We find: the coordinates of A.",
+  "steps": [
+   "Start at 0. Go along the x-axis to 4, right under A.",
+   "Then go up to A. Count the squares: 2.",
+   "So A is (4, 2): along first, then up."
+  ],
+  "why": "Along first, then up: the first number is always the x-coordinate.",
+  "say": [
+   "Along first, then up.",
+   "Along 4, up 2.",
+   "A is at (4, 2)."
+  ],
+  "answer": "(4, 2)",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-0": {
+  "goal": "We find: the coordinates of D.",
+  "steps": [
+   "Start at 0. Go right 4 along the x-axis.",
+   "Now you are right above D. The x-coordinate is 4.",
+   "Then go down 1 to D. Down from 0 is negative. The y-coordinate is −1.",
+   "So D is (4, −1): across first, then up or down."
+  ],
+  "why": "Along first, then up or down: the first number is always x.",
+  "say": [
+   "Across first, then up or down.",
+   "Right 4, down 1.",
+   "D is at (4, −1)."
+  ],
+  "answer": "(4, −1)",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-0": {
+  "goal": "We find: the coordinates of F.",
+  "steps": [
+   "Start at 0. Go left 1 along the x-axis. Left of 0 is negative.",
+   "Now you are right under F. The x-coordinate is −1.",
+   "Then go up 3 to F. The y-coordinate is 3.",
+   "So F is (−1, 3): across first, then up or down."
+  ],
+  "why": "Along first, then up or down: the first number is always x.",
+  "say": [
+   "Across first, then up or down.",
+   "Left 1, up 3.",
+   "F is at (−1, 3)."
+  ],
+  "answer": "(−1, 3)",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-1": {
+  "goal": "We find: the coordinates of H.",
+  "steps": [
+   "Start at 0. Go right 2 along the x-axis.",
+   "Now you are right above H. The x-coordinate is 2.",
+   "Then go down 5 to H. Down from 0 is negative. The y-coordinate is −5.",
+   "So H is (2, −5): across first, then up or down."
+  ],
+  "why": "Along first, then up or down: the first number is always x.",
+  "say": [
+   "Across first, then up or down.",
+   "Right 2, down 5.",
+   "H is at (2, −5)."
+  ],
+  "answer": "(2, −5)",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-1": {
+  "goal": "We find: where to plot P and Q.",
+  "steps": [
+   "P (2, −4): start at 0. Go 2 right along the x-axis.",
+   "From there, go 4 down. Do not go down first.",
+   "Q (−3, −1): start at 0. Go 3 left, then 1 down.",
+   "So mark each point with a cross: P right 2, down 4; Q left 3, down 1."
+  ],
+  "why": "The first number tells how far right or left; the second tells how far up or down.",
+  "say": [
+   "Across first, then up or down.",
+   "P: right 2, down 4.",
+   "Q: left 3, down 1."
+  ],
+  "answer": "P: right 2, down 4. Q: left 3, down 1."
+ },
+ "youdo-3": {
+  "goal": "We find: where to plot J and K.",
+  "steps": [
+   "J (−4, −4): start at 0. Go 4 left along the x-axis.",
+   "From there, go 4 down. Do not go down first.",
+   "K (0, 3): x is 0, so do not move across. Go 3 up.",
+   "So mark each point: J left 4, down 4; K on the y-axis, up 3."
+  ],
+  "why": "The first number tells how far right or left; 0 means stay on the y-axis.",
+  "say": [
+   "Across first.",
+   "x is 0: stay at 0.",
+   "K is on the y-axis."
+  ],
+  "answer": "J: left 4, down 4. K: on the y-axis, up 3."
+ },
+ "youdo-5": {
+  "goal": "We find: the coordinates of M and N.",
+  "steps": [
+   "M: start at 0. Go 5 left, then 2 down. Left and down are negative.",
+   "N: start at 0. Go 4 right, then 4 up.",
+   "So M is (−5, −2) and N is (4, 4): across first, then up or down."
+  ],
+  "why": "Along first, then up or down: the first number is always x.",
+  "say": [
+   "Start at 0 each time.",
+   "M is at (−5, −2).",
+   "N is at (4, 4)."
+  ],
+  "answer": "M (−5, −2); N (4, 4)",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  }
 }

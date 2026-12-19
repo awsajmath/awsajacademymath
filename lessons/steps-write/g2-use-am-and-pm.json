@@ -108,5 +108,22 @@
    "It is 9:25 a.m."
   ],
   "answer": "The time is 9:25 a.m."
+ },
+ "warm-2": {
+  "goal": "We find: 46 + 37 = .",
+  "steps": [
+   "Write 46 over 37, ones under ones.",
+   "Ones: 6 + 7 = 13. Exchange 10 ones for 1 ten. 3 ones left.",
+   "Tens: 4 + 3 + the exchanged 1 = 8.",
+   "So 46 + 37 = 83."
+  ],
+  "why": "10 in one column make 1 in the next column, so we exchange and add it there.",
+  "say": [
+   "6 + 7 = 13 ones.",
+   "Exchange 10 ones for 1 ten.",
+   "4 + 3 + 1 = 8.",
+   "46 + 37 = 83."
+  ],
+  "answer": "46 + 37 = 83."
  }
 }

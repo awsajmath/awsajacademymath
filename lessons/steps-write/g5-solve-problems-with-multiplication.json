@@ -78,5 +78,93 @@
    "3,748,215 rounds to 3,700,000."
   ],
   "answer": "3,748,215 rounds to 3,700,000."
+ },
+ "youdo-2": {
+  "goal": "We find: 126 × 5 = .",
+  "steps": [
+   "Write 126 with 5 under the ones.",
+   "Ones: 6 × 5 = 30. Write 0, exchange 3 tens.",
+   "Tens: 2 × 5 + 3 = 13. Write 3, exchange 1 hundred.",
+   "Hundreds: 1 × 5 + 1 = 6. Write 6.",
+   "So 126 × 5 = 630."
+  ],
+  "why": "We multiply each place, and 10 of one place is exchanged for 1 of the next place.",
+  "say": [
+   "Start with the ones.",
+   "Exchange 10 for 1 of the next.",
+   "126 × 5 = 630."
+  ],
+  "answer": "126 × 5 = 630."
+ },
+ "youdo-5": {
+  "goal": "We find: how many seats are on 6 buses of 44.",
+  "steps": [
+   "The story is 44 × 6. Write 44 with 6 under the ones.",
+   "Ones: 4 × 6 = 24. Write 4, exchange 2 tens.",
+   "Tens: 4 × 6 + 2 = 26. Write 26.",
+   "So there are 264 seats in all."
+  ],
+  "why": "We multiply each place, and 10 of one place is exchanged for 1 of the next place.",
+  "say": [
+   "Start with the ones.",
+   "Exchange 10 for 1 of the next.",
+   "44 × 6 = 264."
+  ],
+  "answer": "44 × 6 = 264. There are 264 seats."
+ },
+ "warm-1": {
+  "goal": "We find: 4,508 + 2,795.",
+  "steps": [
+   "Write 4,508 and 2,795 in columns, ones under ones.",
+   "Ones: 8 + 5 = 13. Exchange 10 ones for 1 ten. Write 3.",
+   "Tens: 0 + 9 + 1 = 10. Exchange 10 tens for 1 hundred.",
+   "Hundreds: 5 + 7 + 1 = 13. Exchange 10 hundreds for 1 thousand.",
+   "So thousands: 4 + 2 + the exchanged 1 = 7. 4,508 + 2,795 = 7,303."
+  ],
+  "why": "10 in one column makes 1 in the next column, so we exchange.",
+  "say": [
+   "Ones under ones.",
+   "10 or more? I exchange.",
+   "3 exchanges.",
+   "4,508 + 2,795 = 7,303."
+  ],
+  "answer": "4,508 + 2,795 = 7,303."
+ },
+ "exit-1": {
+  "goal": "We find: how many boxes 32 machines pack in 1 day.",
+  "steps": [
+   "The story is 1,010 × 32. Write 1,010 with 32 under it.",
+   "Ones row: 1,010 × 2 = 2,020.",
+   "Tens row: write 0 first. 1,010 × 30 = 30,300.",
+   "Add the 2 rows: 2,020 + 30,300 = 32,320.",
+   "So the machines pack 32,320 boxes in 1 day."
+  ],
+  "why": "32 machines that each pack 1,010 boxes are equal groups, so we multiply.",
+  "say": [
+   "32 groups of 1,010.",
+   "Ones row, then tens row.",
+   "Add the 2 rows.",
+   "32,320 boxes in 1 day."
+  ],
+  "answer": "1,010 × 32 = 32,320. They pack 32,320 boxes in 1 day."
+ },
+ "ido-0": {
+  "goal": "We find: 342 × 12 by splitting 12.",
+  "steps": [
+   "Split 12 into 10 and 2.",
+   "Draw a grid: 342 on top, 10 and 2 at the side.",
+   "First box: 342 × 10 = 3,420.",
+   "Second box: 342 × 2 = 684.",
+   "Add the 2 parts: 3,420 + 684 = 4,104.",
+   "So 342 × 12 = 4,104."
+  ],
+  "why": "12 is 10 and 2, so 342 × 12 is 342 × 10 plus 342 × 2.",
+  "say": [
+   "12 is 10 and 2.",
+   "Multiply each part.",
+   "Then add.",
+   "342 × 12 = 4,104."
+  ],
+  "answer": "342 × 10 = 3,420. 342 × 2 = 684. 3,420 + 684 = 4,104."
  }
 }

@@ -141,5 +141,20 @@
    "The product is odd."
   ],
   "answer": "Odd, odd, so the product is odd (63)."
+ },
+ "pre-1": {
+  "goal": "We decide: is 14 odd or even.",
+  "steps": [
+   "Put 14 dots in pairs: 7 pairs.",
+   "No dot is left over.",
+   "So 14 is even."
+  ],
+  "why": "In an even number every dot has a partner. In an odd number 1 dot is left over.",
+  "say": [
+   "I make pairs.",
+   "Is one left over?",
+   "14 is even."
+  ],
+  "answer": "14 is even."
  }
 }

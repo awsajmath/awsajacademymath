@@ -29,5 +29,215 @@
    "3 × 6 = 18."
   ],
   "answer": "3 × 6 = 18."
+ },
+ "pre-1": {
+  "goal": "We find: 8 eighths − 2 eighths.",
+  "steps": [
+   "Shade 8 eighths on a bar of 8 equal parts.",
+   "Cross out 2 of the 8 eighths: 6 eighths are left.",
+   "The parts are the same size: 8 − 2 = 6.",
+   "So 8/8 − 2/8 = 6/8. The denominator stays 8."
+  ],
+  "why": "The parts are the same size, so we take away parts and the denominator stays the same.",
+  "say": [
+   "8 eighths take away 2 eighths",
+   "6 eighths are left"
+  ],
+  "answer": "6/8"
+ },
+ "exit-0": {
+  "goal": "We find: 2 − 5/8.",
+  "steps": [
+   "Draw 2 bars for 2 wholes. Split each bar into 8 equal parts.",
+   "2 wholes = 16/8: 16 eighths.",
+   "Cross out 5 of the 16 eighths, from the end.",
+   "16 − 5 = 11. 11 eighths are left.",
+   "11/8 is 1 whole and 3 eighths.",
+   "So 2 − 5/8 = 1 3/8."
+  ],
+  "why": "We change the wholes into eighths, so all the parts are the same size.",
+  "say": [
+   "2 wholes is 16 eighths",
+   "Cross out 5 eighths",
+   "11 eighths left"
+  ],
+  "answer": "1 3/8",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: 1 − 3/10.",
+  "steps": [
+   "Draw a bar for 1 whole. Split it into 10 equal parts.",
+   "1 whole = 10/10: 10 tenths.",
+   "Cross out 3 of the 10 tenths, from the end.",
+   "10 − 3 = 7. 7 tenths are left.",
+   "So 1 − 3/10 = 7/10."
+  ],
+  "why": "We change the whole into tenths, so all the parts are the same size.",
+  "say": [
+   "1 whole is 10 tenths",
+   "Cross out 3 tenths",
+   "7 tenths left"
+  ],
+  "answer": "7/10"
+ },
+ "ido-1": {
+  "goal": "We find: 2 − 3/5.",
+  "steps": [
+   "Draw 2 bars for 2 wholes. Split each bar into 5 equal parts.",
+   "2 wholes = 10/5: 10 fifths.",
+   "Cross out 3 of the 10 fifths, from the end.",
+   "10 − 3 = 7. 7 fifths are left.",
+   "7/5 is 1 whole and 2 fifths.",
+   "So 2 − 3/5 = 1 2/5."
+  ],
+  "why": "We change the wholes into fifths, so all the parts are the same size.",
+  "say": [
+   "2 wholes is 10 fifths",
+   "Cross out 3 fifths",
+   "7 fifths left"
+  ],
+  "answer": "1 2/5"
+ },
+ "wedo-0": {
+  "goal": "We find: 1 − 5/8.",
+  "steps": [
+   "Draw a bar for 1 whole. Split it into 8 equal parts.",
+   "1 whole = 8/8: 8 eighths.",
+   "Cross out 5 of the 8 eighths, from the end.",
+   "8 − 5 = 3. 3 eighths are left.",
+   "So 1 − 5/8 = 3/8."
+  ],
+  "why": "We change the whole into eighths, so all the parts are the same size.",
+  "say": [
+   "1 whole is 8 eighths",
+   "Cross out 5 eighths",
+   "3 eighths left"
+  ],
+  "answer": "3/8"
+ },
+ "wedo-1": {
+  "goal": "We find: 3 − 5/3.",
+  "steps": [
+   "Draw 3 bars for 3 wholes. Split each bar into 3 equal parts.",
+   "3 wholes = 9/3: 9 thirds.",
+   "Cross out 5 of the 9 thirds, from the end.",
+   "9 − 5 = 4. 4 thirds are left.",
+   "4/3 is 1 whole and 1 third.",
+   "So 3 − 5/3 = 1 1/3."
+  ],
+  "why": "We change the wholes into thirds, so all the parts are the same size.",
+  "say": [
+   "3 wholes is 9 thirds",
+   "Cross out 5 thirds",
+   "4 thirds left"
+  ],
+  "answer": "4/3 = 1 1/3"
+ },
+ "youdo-0": {
+  "goal": "We find: 1 − 2/3.",
+  "steps": [
+   "Draw a bar for 1 whole. Split it into 3 equal parts.",
+   "1 whole = 3/3: 3 thirds.",
+   "Cross out 2 of the 3 thirds, from the end.",
+   "3 − 2 = 1. 1 third is left.",
+   "So 1 − 2/3 = 1/3."
+  ],
+  "why": "We change the whole into thirds, so all the parts are the same size.",
+  "say": [
+   "1 whole is 3 thirds",
+   "Cross out 2 thirds",
+   "1 third left"
+  ],
+  "answer": "1/3"
+ },
+ "youdo-1": {
+  "goal": "We find: 2 − 2/3.",
+  "steps": [
+   "Draw 2 bars for 2 wholes. Split each bar into 3 equal parts.",
+   "2 wholes = 6/3: 6 thirds.",
+   "Cross out 2 of the 6 thirds, from the end.",
+   "6 − 2 = 4. 4 thirds are left.",
+   "4/3 is 1 whole and 1 third.",
+   "So 2 − 2/3 = 1 1/3."
+  ],
+  "why": "We change the wholes into thirds, so all the parts are the same size.",
+  "say": [
+   "2 wholes is 6 thirds",
+   "Cross out 2 thirds",
+   "4 thirds left"
+  ],
+  "answer": "1 1/3"
+ },
+ "youdo-2": {
+  "goal": "We find: 2 − 5/7.",
+  "steps": [
+   "Draw 2 bars for 2 wholes. Split each bar into 7 equal parts.",
+   "2 wholes = 14/7: 14 sevenths.",
+   "Cross out 5 of the 14 sevenths, from the end.",
+   "14 − 5 = 9. 9 sevenths are left.",
+   "9/7 is 1 whole and 2 sevenths.",
+   "So 2 − 5/7 = 1 2/7."
+  ],
+  "why": "We change the wholes into sevenths, so all the parts are the same size.",
+  "say": [
+   "2 wholes is 14 sevenths",
+   "Cross out 5 sevenths",
+   "9 sevenths left"
+  ],
+  "answer": "1 2/7"
+ },
+ "youdo-3": {
+  "goal": "We find: 4 − 5/7.",
+  "steps": [
+   "Draw 4 bars for 4 wholes. Split each bar into 7 equal parts.",
+   "4 wholes = 28/7: 28 sevenths.",
+   "Cross out 5 of the 28 sevenths, from the end.",
+   "28 − 5 = 23. 23 sevenths are left.",
+   "23/7 is 3 wholes and 2 sevenths.",
+   "So 4 − 5/7 = 3 2/7."
+  ],
+  "why": "We change the wholes into sevenths, so all the parts are the same size.",
+  "say": [
+   "4 wholes is 28 sevenths",
+   "Cross out 5 sevenths",
+   "23 sevenths left"
+  ],
+  "answer": "3 2/7"
+ },
+ "youdo-4": {
+  "goal": "We find: 3 − 8/5.",
+  "steps": [
+   "Draw 3 bars for 3 wholes. Split each bar into 5 equal parts.",
+   "3 wholes = 15/5: 15 fifths.",
+   "Cross out 8 of the 15 fifths, from the end.",
+   "15 − 8 = 7. 7 fifths are left.",
+   "7/5 is 1 whole and 2 fifths.",
+   "So 3 − 8/5 = 1 2/5."
+  ],
+  "why": "We change the wholes into fifths, so all the parts are the same size.",
+  "say": [
+   "3 wholes is 15 fifths",
+   "Cross out 8 fifths",
+   "7 fifths left"
+  ],
+  "answer": "7/5 = 1 2/5"
+ },
+ "warm-0": {
+  "goal": "We find: 81 − 46.",
+  "steps": [
+   "Write 81 over 46, ones under ones.",
+   "Ones: 1 is less than 6. Exchange 1 ten: 11 − 6 = 5.",
+   "Tens: 8 is now 7. 7 − 4 = 3.",
+   "So 81 − 46 = 35."
+  ],
+  "why": "There were not enough ones, so we exchanged 1 ten for 10 ones. The number stays the same.",
+  "say": [
+   "Not enough ones.",
+   "Exchange 1 ten for 10 ones.",
+   "11 − 6 = 5.",
+   "81 − 46 = 35."
+  ],
+  "answer": "81 − 46 = 35."
  }
 }

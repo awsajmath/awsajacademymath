@@ -375,5 +375,21 @@
    "5 and 3 make 8."
   ],
   "answer": "There are 8 in all."
+ },
+ "warm-2": {
+  "goal": "We find: the bigger number, 12 or 17.",
+  "steps": [
+   "Line up 12 dots and 17 dots, one under the other.",
+   "Match each dot with a partner. 5 of the 17 dots have no partner.",
+   "17 is more than 12.",
+   "So 17 is bigger. Circle 17."
+  ],
+  "why": "The row with dots left over has more, so its number is bigger.",
+  "say": [
+   "Match each dot.",
+   "5 dots have no partner.",
+   "17 is bigger."
+  ],
+  "answer": "17 is bigger than 12. Circle 17."
  }
 }

@@ -221,5 +221,38 @@
    "It is true."
   ],
   "answer": "True. 50 ÷ 10 = 5."
+ },
+ "exit-1": {
+  "goal": "We find: how many groups of 4 we can make from 20.",
+  "steps": [
+   "Draw a bar for 20.",
+   "Mark off parts of 4: 4, 8, 12, 16, 20.",
+   "Count the parts: 5.",
+   "20 ÷ 4 = 5.",
+   "So you can make 5 groups of 4 from 20."
+  ],
+  "why": "We know 4 go in each group, so we count how many 4s make 20.",
+  "say": [
+   "I count in 4s.",
+   "4, 8, 12, 16, 20.",
+   "There are 5 groups."
+  ],
+  "answer": "5 groups (20 ÷ 4 = 5)."
+ },
+ "youdo-0": {
+  "goal": "We find: how many groups of 2 in 12.",
+  "steps": [
+   "Draw a bar for 12.",
+   "Mark off parts of 2: 2, 4, 6, 8, 10, 12.",
+   "Count the parts: 6.",
+   "So there are 6 groups."
+  ],
+  "why": "We know 2 go in each group, so we count how many 2s make 12.",
+  "say": [
+   "I mark off 2 at a time.",
+   "2, 4, 6, 8, 10, 12.",
+   "There are 6 groups."
+  ],
+  "answer": "There are 6 groups."
  }
 }

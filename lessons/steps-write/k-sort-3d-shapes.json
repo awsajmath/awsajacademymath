@@ -28,5 +28,21 @@
    "There are 6 bears."
   ],
   "answer": "There are 6 bears."
+ },
+ "warm-2": {
+  "goal": "We find: the bigger number, 7 or 9.",
+  "steps": [
+   "Line up 7 dots and 9 dots, one under the other.",
+   "Match each dot with a partner.",
+   "2 of the 9 dots have no partner.",
+   "So 9 is bigger. Circle 9."
+  ],
+  "why": "The row with dots left over has more, so its number is bigger.",
+  "say": [
+   "Match each dot.",
+   "2 dots have no partner.",
+   "9 is bigger."
+  ],
+  "answer": "9 is bigger. Circle 9."
  }
 }

@@ -61,5 +61,174 @@
    "The number is 306."
   ],
   "answer": "The number is 306."
+ },
+ "youdo-7": {
+  "goal": "We find: how many books are left.",
+  "steps": [
+   "Draw a bar model. The whole is 486.",
+   "125 and 140 go away. The part that is left is the ? box.",
+   "Take away 125: 486 − 125 = 361.",
+   "Take away 140: 361 − 140 = 221.",
+   "So 221 books are left."
+  ],
+  "why": "Each day takes away a part, so we subtract two times.",
+  "say": [
+   "Take away 125 first.",
+   "Then take away 140.",
+   "221 books are left."
+  ],
+  "answer": "486 − 125 = 361, 361 − 140 = 221. 221 books are left."
+ },
+ "exit-0": {
+  "goal": "We find: 678 − 345 = .",
+  "steps": [
+   "Write 678 and 345 in columns, ones under ones.",
+   "Ones: 8 − 5 = 3.",
+   "Tens: 7 − 4 = 3.",
+   "Hundreds: 6 − 3 = 3.",
+   "So 678 − 345 = 333."
+  ],
+  "why": "We take away in each place on its own, ones first.",
+  "say": [
+   "Ones under ones.",
+   "Ones first, then each place.",
+   "678 − 345 = 333."
+  ],
+  "answer": "678 − 345 = 333.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: 438 − 325 = .",
+  "steps": [
+   "Write 438 and 325 in columns, ones under ones.",
+   "Ones: 8 − 5 = 3.",
+   "Tens: 3 − 2 = 1.",
+   "Hundreds: 4 − 3 = 1.",
+   "So 438 − 325 = 113."
+  ],
+  "why": "We take away in each place on its own, ones first.",
+  "say": [
+   "Ones under ones.",
+   "Ones first, then each place.",
+   "438 − 325 = 113."
+  ],
+  "answer": "438 − 325 = 113."
+ },
+ "ido-1": {
+  "goal": "We find: 652 − 340 = .",
+  "steps": [
+   "Write 652 and 340 in columns, ones under ones.",
+   "Ones: 2 − 0 = 2.",
+   "Tens: 5 − 4 = 1.",
+   "Hundreds: 6 − 3 = 3.",
+   "So 652 − 340 = 312."
+  ],
+  "why": "We take away in each place on its own, ones first.",
+  "say": [
+   "Ones under ones.",
+   "Ones first, then each place.",
+   "652 − 340 = 312."
+  ],
+  "answer": "652 − 340 = 312."
+ },
+ "pre-2": {
+  "goal": "We find: 79 − 24 = .",
+  "steps": [
+   "Write 79 and 24 in columns, ones under ones.",
+   "Ones: 9 − 4 = 5.",
+   "Tens: 7 − 2 = 5. That is 50.",
+   "So 79 − 24 = 55."
+  ],
+  "why": "We take away ones from ones and tens from tens.",
+  "say": [
+   "Ones under ones.",
+   "Ones first, then tens.",
+   "79 − 24 = 55."
+  ],
+  "answer": "79 − 24 = 55."
+ },
+ "warm-1": {
+  "goal": "We find: 41 + 36 = .",
+  "steps": [
+   "Write 41 and 36 in columns, ones under ones.",
+   "Ones: 1 + 6 = 7.",
+   "Tens: 4 + 3 = 7. That is 70.",
+   "So 41 + 36 = 77."
+  ],
+  "why": "We add ones with ones and tens with tens.",
+  "say": [
+   "Ones under ones.",
+   "Ones first, then tens.",
+   "41 + 36 = 77."
+  ],
+  "answer": "41 + 36 = 77."
+ },
+ "wedo-0": {
+  "goal": "We find: 586 − 243 = .",
+  "steps": [
+   "Write 586 and 243 in columns, ones under ones.",
+   "Ones: 6 − 3 = 3.",
+   "Tens: 8 − 4 = 4.",
+   "Hundreds: 5 − 2 = 3.",
+   "So 586 − 243 = 343."
+  ],
+  "why": "We take away in each place on its own, ones first.",
+  "say": [
+   "Ones under ones.",
+   "Ones first, then each place.",
+   "586 − 243 = 343."
+  ],
+  "answer": "586 − 243 = 343."
+ },
+ "wedo-3": {
+  "goal": "We find: the difference between 365 and 142.",
+  "steps": [
+   "Write 365 and 142 in columns, ones under ones.",
+   "Ones: 5 − 2 = 3.",
+   "Tens: 6 − 4 = 2.",
+   "Hundreds: 3 − 1 = 2.",
+   "So the difference is 223: 365 − 142 = 223."
+  ],
+  "why": "We take away in each place on its own, ones first.",
+  "say": [
+   "Ones under ones.",
+   "Ones first, then each place.",
+   "365 − 142 = 223."
+  ],
+  "answer": "The difference is 223. 365 − 142 = 223."
+ },
+ "youdo-1": {
+  "goal": "We find: 58 − 23 and 697 − 254.",
+  "steps": [
+   "Write each pair in columns, ones under ones.",
+   "58 − 23: ones 8 − 3 = 5, tens 5 − 2 = 3.",
+   "697 − 254: ones 3, tens 4, hundreds 4. That is 443.",
+   "So 58 − 23 = 35 and 697 − 254 = 443."
+  ],
+  "why": "We work in each place on its own, ones first.",
+  "say": [
+   "Ones under ones.",
+   "Ones first, then tens.",
+   "58 − 23 = 35.",
+   "697 − 254 = 443."
+  ],
+  "answer": "58 − 23 = 35 and 697 − 254 = 443."
+ },
+ "youdo-5": {
+  "goal": "We find: 386 cm − 154 cm = ? cm",
+  "steps": [
+   "Draw a bar model. The whole is 386 cm. One part is 154 cm.",
+   "Ones: 6 − 4 = 2.",
+   "Tens: 8 − 5 = 3.",
+   "Hundreds: 3 − 1 = 2.",
+   "So 386 cm − 154 cm = 232 cm."
+  ],
+  "why": "Cuts off means take away, so we subtract the part from the whole.",
+  "say": [
+   "Cuts off means take away.",
+   "386 − 154 = 232.",
+   "The rope is 232 cm."
+  ],
+  "answer": "386 − 154 = 232 cm."
  }
 }

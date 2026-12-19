@@ -342,5 +342,54 @@
    "Biggest place on the left."
   ],
   "answer": "940, 705 and 263."
+ },
+ "youdo-7": {
+  "goal": "We decide: is 435 = 4 + 3 + 5?",
+  "steps": [
+   "Add Nasser’s parts: 4 + 3 + 5 = 12.",
+   "12 is not 435.",
+   "Each digit is worth its place: 400, 30, 5.",
+   "So Nasser is not correct: 435 = 400 + 30 + 5."
+  ],
+  "why": "The 4 is 4 hundreds and the 3 is 3 tens.",
+  "say": [
+   "4 + 3 + 5 is 12.",
+   "Use each value.",
+   "435 = 400 + 30 + 5."
+  ],
+  "answer": "No. 435 = 400 + 30 + 5."
+ },
+ "youdo-8": {
+  "goal": "We find: a number greater than 500 from the 3 cards, and its parts.",
+  "steps": [
+   "The hundreds digit must be more than 5: use 6 or 8.",
+   "Put 6 first, then 3 and 8: 638.",
+   "So 638 = 600 + 30 + 8 (683, 836 or 863 work too)."
+  ],
+  "why": "A 3-digit number is greater than 500 when its hundreds digit is more than 5.",
+  "say": [
+   "Put 6 or 8 first.",
+   "Make 638.",
+   "638 = 600 + 30 + 8."
+  ],
+  "answer": "e.g. 638 = 600 + 30 + 8 (or 683, 836, 863).",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "warm-0": {
+  "goal": "We find: 63 − 28.",
+  "steps": [
+   "Write 63 over 28, ones under ones.",
+   "Ones: 3 is less than 8. Exchange 1 ten: 13 − 8 = 5.",
+   "Tens: 6 is now 5. 5 − 2 = 3.",
+   "So 63 − 28 = 35."
+  ],
+  "why": "There were not enough ones, so we exchanged 1 ten for 10 ones. The number stays the same.",
+  "say": [
+   "Not enough ones.",
+   "Exchange 1 ten for 10 ones.",
+   "13 − 8 = 5.",
+   "63 − 28 = 35."
+  ],
+  "answer": "63 − 28 = 35."
  }
 }

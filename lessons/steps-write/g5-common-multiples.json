@@ -314,5 +314,23 @@
    "7 × 9 = 63."
   ],
   "answer": "7 × 9 = 63."
+ },
+ "warm-2": {
+  "goal": "We find: 4,350 + 2,775.",
+  "steps": [
+   "Write 4,350 and 2,775 in columns, ones under ones.",
+   "Ones: 0 + 5 = 5.",
+   "Tens: 5 + 7 = 12. Exchange 10 tens for 1 hundred. Write 2.",
+   "Hundreds: 3 + 7 + 1 = 11. Exchange 10 hundreds for 1 thousand.",
+   "So thousands: 4 + 2 + the exchanged 1 = 7. 4,350 + 2,775 = 7,125."
+  ],
+  "why": "10 in one column makes 1 in the next column, so we exchange.",
+  "say": [
+   "Ones under ones.",
+   "10 or more? I exchange.",
+   "2 exchanges.",
+   "4,350 + 2,775 = 7,125."
+  ],
+  "answer": "4,350 + 2,775 = 7,125."
  }
 }

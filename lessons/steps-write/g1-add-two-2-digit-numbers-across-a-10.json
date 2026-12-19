@@ -95,5 +95,107 @@
    "14 ones is 1 ten, 4 ones."
   ],
   "answer": "14 ones = 1 ten and 4 ones."
+ },
+ "pre-2": {
+  "goal": "We find: 35 + 21 = .",
+  "steps": [
+   "Write 35 and 21 in columns, ones under ones.",
+   "Ones: 5 + 1 = 6.",
+   "Tens: 3 + 2 = 5. That is 50.",
+   "So 35 + 21 = 56."
+  ],
+  "why": "We add ones with ones and tens with tens.",
+  "say": [
+   "Ones under ones.",
+   "Ones first, then tens.",
+   "35 + 21 = 56."
+  ],
+  "answer": "35 + 21 = 56."
+ },
+ "exit-0": {
+  "goal": "We find: 35 + 26 = .",
+  "steps": [
+   "Write 35 over 26, ones under ones.",
+   "Ones: 5 + 6 = 11. Exchange 10 ones for 1 ten. 1 one left.",
+   "Tens: 3 + 2 + the exchanged 1 = 6.",
+   "So 35 + 26 = 61."
+  ],
+  "why": "10 in one column make 1 in the next column, so we exchange and add it there.",
+  "say": [
+   "5 + 6 = 11 ones.",
+   "Exchange 10 ones for 1 ten.",
+   "3 + 2 + 1 = 6.",
+   "35 + 26 = 61."
+  ],
+  "answer": "35 + 26 = 61.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-1": {
+  "goal": "We find: 45 + 37 = .",
+  "steps": [
+   "Write 45 over 37, ones under ones.",
+   "Ones: 5 + 7 = 12. Exchange 10 ones for 1 ten. 2 ones left.",
+   "Tens: 4 + 3 + the exchanged 1 = 8.",
+   "So 45 + 37 = 82."
+  ],
+  "why": "10 in one column make 1 in the next column, so we exchange and add it there.",
+  "say": [
+   "5 + 7 = 12 ones.",
+   "Exchange 10 ones for 1 ten.",
+   "4 + 3 + 1 = 8.",
+   "45 + 37 = 82."
+  ],
+  "answer": "5 + 7 = 12 ones = 1 ten 2 ones. 45 + 37 = 82."
+ },
+ "wedo-0": {
+  "goal": "We find: 38 + 24 = .",
+  "steps": [
+   "Write 38 over 24, ones under ones.",
+   "Ones: 8 + 4 = 12. Exchange 10 ones for 1 ten. 2 ones left.",
+   "Tens: 3 + 2 + the exchanged 1 = 6.",
+   "So 38 + 24 = 62."
+  ],
+  "why": "10 in one column make 1 in the next column, so we exchange and add it there.",
+  "say": [
+   "8 + 4 = 12 ones.",
+   "Exchange 10 ones for 1 ten.",
+   "3 + 2 + 1 = 6.",
+   "38 + 24 = 62."
+  ],
+  "answer": "8 + 4 = 12 ones = 1 ten 2 ones. 38 + 24 = 62."
+ },
+ "youdo-1": {
+  "goal": "We find: 47 + 15 = .",
+  "steps": [
+   "Write 47 over 15, ones under ones.",
+   "Ones: 7 + 5 = 12. Exchange 10 ones for 1 ten. 2 ones left.",
+   "Tens: 4 + 1 + the exchanged 1 = 6.",
+   "So 47 + 15 = 62."
+  ],
+  "why": "10 in one column make 1 in the next column, so we exchange and add it there.",
+  "say": [
+   "7 + 5 = 12 ones.",
+   "Exchange 10 ones for 1 ten.",
+   "4 + 1 + 1 = 6.",
+   "47 + 15 = 62."
+  ],
+  "answer": "7 + 5 = 12 ones = 1 ten 2 ones. 47 + 15 = 62."
+ },
+ "youdo-2": {
+  "goal": "We find: 18 + 64 = .",
+  "steps": [
+   "Write 18 over 64, ones under ones.",
+   "Ones: 8 + 4 = 12. Exchange 10 ones for 1 ten. 2 ones left.",
+   "Tens: 1 + 6 + the exchanged 1 = 8.",
+   "So 18 + 64 = 82."
+  ],
+  "why": "10 in one column make 1 in the next column, so we exchange and add it there.",
+  "say": [
+   "8 + 4 = 12 ones.",
+   "Exchange 10 ones for 1 ten.",
+   "1 + 6 + 1 = 8.",
+   "18 + 64 = 82."
+  ],
+  "answer": "18 + 64 = 82."
  }
 }

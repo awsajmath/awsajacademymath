@@ -123,5 +123,38 @@
    "6,482 rounds to 6,500."
   ],
   "answer": "6,482 rounds to 6,500."
+ },
+ "pre-2": {
+  "goal": "We find: 30 ÷ 2.",
+  "steps": [
+   "Tens: 3 ÷ 2 = 1 r 1. Exchange 1 ten for 10 ones.",
+   "Ones: 10 ÷ 2 = 5.",
+   "So 30 ÷ 2 = 15."
+  ],
+  "why": "Share one place at a time from the left; any left over is exchanged for 10 of the next place.",
+  "say": [
+   "Start at the left.",
+   "Exchange what is left over.",
+   "Write each answer on top."
+  ],
+  "answer": "30 ÷ 2 = 15."
+ },
+ "warm-2": {
+  "goal": "We find: 3,748 + 2,563.",
+  "steps": [
+   "Write 3,748 and 2,563 in columns, ones under ones.",
+   "Ones: 8 + 3 = 11. Exchange 10 ones for 1 ten. Write 1.",
+   "Tens: 4 + 6 + 1 = 11. Exchange 10 tens for 1 hundred.",
+   "Hundreds: 7 + 5 + 1 = 13. Exchange 10 hundreds for 1 thousand.",
+   "So thousands: 3 + 2 + the exchanged 1 = 6. 3,748 + 2,563 = 6,311."
+  ],
+  "why": "10 in one column makes 1 in the next column, so we exchange.",
+  "say": [
+   "Ones under ones.",
+   "10 or more? I exchange.",
+   "3 exchanges.",
+   "3,748 + 2,563 = 6,311."
+  ],
+  "answer": "3,748 + 2,563 = 6,311."
  }
 }

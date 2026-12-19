@@ -432,5 +432,21 @@
    "8.3 rounds to 8."
   ],
   "answer": "8.3 rounds to 8."
+ },
+ "warm-2": {
+  "goal": "We find: 34 × 6 = .",
+  "steps": [
+   "Write 34 with 6 under the ones.",
+   "Ones: 4 × 6 = 24. Write 4, exchange 2 tens.",
+   "Tens: 3 × 6 + 2 = 20. Write 20.",
+   "So 34 × 6 = 204."
+  ],
+  "why": "We multiply each place, and 10 of one place is exchanged for 1 of the next place.",
+  "say": [
+   "Start with the ones.",
+   "Exchange 10 for 1 of the next.",
+   "34 × 6 = 204."
+  ],
+  "answer": "34 × 6 = 204."
  }
 }

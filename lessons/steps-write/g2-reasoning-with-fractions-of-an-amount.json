@@ -312,5 +312,22 @@
    "It is 4:15."
   ],
   "answer": "The time is 4:15."
+ },
+ "warm-2": {
+  "goal": "We find: 56 − 23 = .",
+  "steps": [
+   "Write 56 and 23 in columns, ones under ones.",
+   "Ones: 6 − 3 = 3.",
+   "Tens: 5 − 2 = 3. That is 30.",
+   "So 56 − 23 = 33."
+  ],
+  "why": "We take away ones from ones and tens from tens. Check: 33 + 23 = 56.",
+  "say": [
+   "Ones first, then tens.",
+   "6 − 3 = 3 ones.",
+   "5 − 2 = 3 tens.",
+   "56 − 23 = 33."
+  ],
+  "answer": "56 − 23 = 33."
  }
 }

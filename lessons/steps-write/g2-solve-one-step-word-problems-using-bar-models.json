@@ -75,5 +75,120 @@
    "3 × 5 = 15."
   ],
   "answer": "3 × 5 = 15."
+ },
+ "exit-1": {
+  "goal": "We find: how many apples there were at first.",
+  "steps": [
+   "Draw a bar model. The whole is 61.",
+   "One part is 25. The part at first is the ? box.",
+   "Take the part from the whole: 61 − 25 = 36.",
+   "Check: 36 + 25 = 61.",
+   "So there were 36 apples at first."
+  ],
+  "why": "The whole take away one part leaves the other part.",
+  "say": [
+   "61 is the whole now.",
+   "The part at first is missing.",
+   "There were 36 apples."
+  ],
+  "answer": "? + 25 = 61, so ? = 36. There were 36 apples at first."
+ },
+ "ido-0": {
+  "goal": "We find: how many apples there are altogether.",
+  "steps": [
+   "Draw a bar model. The parts are 24 and 15.",
+   "The whole is the ? box.",
+   "Add the parts: 24 + 15 = 39.",
+   "So there are 39 apples altogether."
+  ],
+  "why": "The whole is all the parts together, so we add.",
+  "say": [
+   "The ? is the whole.",
+   "I add the parts.",
+   "There are 39 apples."
+  ],
+  "answer": "24 + 15 = 39. There are 39 apples."
+ },
+ "ido-1": {
+  "goal": "We find: how many balloons are left.",
+  "steps": [
+   "Draw a bar model. The whole is 48.",
+   "23 go away. The part that is left is the ? box.",
+   "Take the part from the whole: 48 − 23 = 25.",
+   "So 25 balloons are left."
+  ],
+  "why": "The whole take away one part leaves the other part.",
+  "say": [
+   "48 is the whole.",
+   "I take away the part.",
+   "25 balloons are left."
+  ],
+  "answer": "48 − 23 = 25. 25 balloons are left."
+ },
+ "ido-2": {
+  "goal": "We find: how many more stickers Asma has than Saad.",
+  "steps": [
+   "Draw 2 bars, one under the other.",
+   "Asma: 52. Saad: 36.",
+   "The extra piece of the long bar is the ? box.",
+   "Find the difference: 52 − 36 = 16.",
+   "So Asma has 16 more stickers."
+  ],
+  "why": "The difference is the extra piece of the longer bar.",
+  "say": [
+   "I compare the 2 bars.",
+   "I find the extra piece.",
+   "Asma has 16 more."
+  ],
+  "answer": "52 − 36 = 16. Asma has 16 more stickers."
+ },
+ "wedo-0": {
+  "goal": "We find: how many children are on the bus now.",
+  "steps": [
+   "Draw a bar model. The parts are 27 and 18.",
+   "The whole is the ? box.",
+   "Add the parts: 27 + 18 = 45.",
+   "So 45 children are on the bus now."
+  ],
+  "why": "The whole is all the parts together, so we add.",
+  "say": [
+   "The ? is the whole.",
+   "I add the parts.",
+   "45 children are on the bus."
+  ],
+  "answer": "27 + 18 = 45. 45 children are on the bus."
+ },
+ "wedo-3": {
+  "goal": "We find: how many birds were in the tree at first.",
+  "steps": [
+   "Draw a bar model. One part is 12: they went away.",
+   "One part is 25: they are left.",
+   "The whole at first is the ? box.",
+   "Add the parts: 12 + 25 = 37.",
+   "So there were 37 birds at first."
+  ],
+  "why": "The whole is all the parts together, so we add.",
+  "say": [
+   "The ? is the whole.",
+   "I add the parts.",
+   "There were 37 birds."
+  ],
+  "answer": "? − 12 = 25, so ? = 37. There were 37 birds at first."
+ },
+ "youdo-0": {
+  "goal": "We find: how many animals there are altogether.",
+  "steps": [
+   "Draw a bar model. The parts are 34 and 25.",
+   "The whole is the ? box.",
+   "Add the parts: 34 + 25 = 59.",
+   "So there are 59 animals altogether."
+  ],
+  "why": "The whole is all the parts together, so we add.",
+  "say": [
+   "The ? is the whole.",
+   "I add the parts.",
+   "There are 59 animals."
+  ],
+  "answer": "34 + 25 = 59. There are 59 animals."
  }
 }

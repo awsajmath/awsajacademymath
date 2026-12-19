@@ -336,5 +336,21 @@
    "There are 5 in all."
   ],
   "answer": "There are 5 balls in all."
+ },
+ "warm-1": {
+  "goal": "We find: the bigger number, 12 or 18.",
+  "steps": [
+   "Line up 12 dots and 18 dots, one under the other.",
+   "Match each dot with a partner. 6 of the 18 dots have no partner.",
+   "18 is more than 12.",
+   "So 18 is bigger. Circle 18."
+  ],
+  "why": "The row with dots left over has more, so its number is bigger.",
+  "say": [
+   "Match each dot.",
+   "6 dots have no partner.",
+   "18 is bigger."
+  ],
+  "answer": "18 is bigger than 12. Circle 18."
  }
 }

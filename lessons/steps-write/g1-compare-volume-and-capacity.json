@@ -321,5 +321,21 @@
    "I pour to check."
   ],
   "answer": "Asma can pour one into the other."
+ },
+ "pre-2": {
+  "goal": "We decide: is 7 greater than or less than 4.",
+  "steps": [
+   "Line up 7 dots and 4 dots, one under the other.",
+   "Match each dot with a partner. 3 of the 7 dots have no partner.",
+   "7 is more than 4.",
+   "So 7 is greater than 4: 7 > 4."
+  ],
+  "why": "The row with dots left over is the greater number.",
+  "say": [
+   "7 has dots left over.",
+   "7 is greater than 4.",
+   "7 > 4."
+  ],
+  "answer": "7 is greater than 4: 7 > 4."
  }
 }

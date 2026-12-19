@@ -302,5 +302,37 @@
    "5 × 3 = 15."
   ],
   "answer": "5 × 3 = 15."
+ },
+ "pre-2": {
+  "goal": "We find: how many milliliters are in the jug.",
+  "steps": [
+   "Each long mark is 100 mL.",
+   "The top of the water is right on a labeled mark. Read the label.",
+   "So the jug has 300 mL."
+  ],
+  "why": "The top of the water is on the 300 mL mark, so we read 300.",
+  "say": [
+   "I read the water line.",
+   "The jug has 300 mL."
+  ],
+  "answer": "300 mL",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "warm-1": {
+  "goal": "We find: 56 + 32 = .",
+  "steps": [
+   "Write 56 and 32 in columns, ones under ones.",
+   "Ones: 6 + 2 = 8.",
+   "Tens: 5 + 3 = 8. That is 80.",
+   "So 56 + 32 = 88."
+  ],
+  "why": "We add ones to ones and tens to tens, so each place is right.",
+  "say": [
+   "Ones under ones.",
+   "6 + 2 = 8.",
+   "5 + 3 = 8 tens.",
+   "56 + 32 = 88."
+  ],
+  "answer": "56 + 32 = 88."
  }
 }

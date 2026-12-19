@@ -60,5 +60,20 @@
    "3,452 rounds to 3,500."
   ],
   "answer": "3,452 rounds to 3,500."
+ },
+ "pre-1": {
+  "goal": "We find: the next number after 6.",
+  "steps": [
+   "The rule is add 3. Each number is 3 more.",
+   "Check: 0 + 3 = 3. 3 + 3 = 6.",
+   "6 + 3 = 9.",
+   "So the next number is 9."
+  ],
+  "why": "Each number is 3 more than the one before.",
+  "say": [
+   "The rule is add 3.",
+   "0, 3, 6, then 9."
+  ],
+  "answer": "The next number is 9."
  }
 }
