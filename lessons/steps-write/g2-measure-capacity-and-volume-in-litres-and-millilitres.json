@@ -76,7 +76,7 @@
  "exit-0": {
   "goal": "We find: what 1 interval is worth, then the volume.",
   "steps": [
-   "Find 0 at the bottom of the jug and the first labeled mark, 1 L. There are 4 small steps between them.",
+   "Find 0 at the bottom of the jug and the labeled mark 1 L. There are 4 small steps between them.",
    "From 0 to 1 L is 1,000 mL. Share 1,000 mL into 4 equal steps.",
    "Start at 500 mL. Count on 1 step.",
    "So 1 interval is 250 mL. 500 + 250 = 750. The volume is 750 mL."
@@ -179,7 +179,7 @@
  "ido-1": {
   "goal": "We find: the volume of water.",
   "steps": [
-   "Find 0 at the bottom of the jug and the first labeled mark, 1 L. There are 4 small steps between them.",
+   "Find 0 at the bottom of the jug and the labeled mark 1 L. There are 4 small steps between them.",
    "From 0 to 1 L is 1,000 mL. 1,000 ÷ 4 = 250. Each step is 250 mL.",
    "Start at 500 mL. Count on 1 step of 250 mL.",
    "So 500 + 250 = 750. The volume is 750 mL."
@@ -196,7 +196,7 @@
  "wedo-0": {
   "goal": "We find: the volume of water.",
   "steps": [
-   "Find 0 at the bottom of the jug and the first labeled mark, 1 L. There are 10 small steps between them.",
+   "Find 0 at the bottom of the jug and the labeled mark 1 L. There are 10 small steps between them.",
    "From 0 to 1 L is 1,000 mL. 1,000 ÷ 10 = 100. Each step is 100 mL.",
    "Start at 0, the bottom of the jug. Count on 4 steps of 100 mL.",
    "So 100, 200, 300, 400. The volume is 400 mL."
@@ -273,7 +273,7 @@
    "Halfway between 200 and 400 is 300.",
    "The volume is 300 mL."
   ],
-  "answer": "300 mL (halfway between 200 and 400)"
+  "answer": "300 mL"
  },
  "warm-2": {
   "goal": "We find: 64 + 29 = .",
@@ -295,7 +295,7 @@
  "youdo-2": {
   "goal": "We find: what each interval is worth.",
   "steps": [
-   "Find 0 at the bottom of the jug and the first labeled mark, 1 L. There are 4 small steps between them.",
+   "Find 0 at the bottom of the jug and the labeled mark 1 L. There are 4 small steps between them.",
    "From 0 to 1 L is 1,000 mL. The 4 steps are all the same size.",
    "So 1,000 ÷ 4 = 250. Each interval is worth 250 mL."
   ],

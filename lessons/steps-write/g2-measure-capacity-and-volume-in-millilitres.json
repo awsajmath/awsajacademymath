@@ -104,12 +104,12 @@
    "Then add half a step.",
    "The volume is 70 mL."
   ],
-  "answer": "70 mL (halfway between 60 and 80)"
+  "answer": "70 mL"
  },
  "ido-0": {
   "goal": "We find: what 1 interval is worth, then the volume.",
   "steps": [
-   "Find 0 at the bottom of the jug and the first labeled mark, 1,000 mL. There are 10 small steps between them.",
+   "Find 0 at the bottom of the jug and the labeled mark 1,000 mL. There are 10 small steps between them.",
    "Share 1,000 mL into 10 equal steps.",
    "Start at 500 mL. Count on 2 steps.",
    "So 1 interval is 100 mL. 600, 700. The volume is 700 mL."
@@ -126,7 +126,7 @@
  "ido-1": {
   "goal": "We find: what 1 interval is worth, then the volume.",
   "steps": [
-   "Find 0 at the bottom of the jug and the first labeled mark, 1,000 mL. There are 4 small steps between them.",
+   "Find 0 at the bottom of the jug and the labeled mark 1,000 mL. There are 4 small steps between them.",
    "Share 1,000 mL into 4 equal steps.",
    "Start at 500 mL. Count on 1 step.",
    "So 1 interval is 250 mL. 500 + 250 = 750. The volume is 750 mL."
@@ -147,7 +147,7 @@
    "5 steps make 500 mL. Count in 100s: 100, 200, 300, 400, 500. Each step is 100 mL.",
    "Start at 500 mL. Count on 1 step of 100 mL to the last mark.",
    "The top of the water is halfway to the next mark. Add half of 100 mL.",
-   "So 500 + 100 = 600. Half"
+   "So 500 + 100 = 600. Half of 100 is 50. 600 + 50 = 650. The volume is 650 mL."
   ],
   "why": "Halfway to the next mark is half of one step.",
   "say": [
@@ -177,7 +177,7 @@
  "wedo-1": {
   "goal": "We find: the volume of water.",
   "steps": [
-   "Find 0 at the bottom of the jug and the first labeled mark, 200 mL. There are 10 small steps between them.",
+   "Find 0 at the bottom of the jug and the labeled mark 200 mL. There are 10 small steps between them.",
    "200 ÷ 10 = 20. Each step is 20 mL.",
    "Start at 0, the bottom of the jug. Count on 4 steps of 20 mL.",
    "So 20, 40, 60, 80. The volume is 80 mL."
@@ -194,7 +194,7 @@
  "youdo-0": {
   "goal": "We find: the volume of water.",
   "steps": [
-   "Find 0 at the bottom of the jug and the first labeled mark, 1,000 mL. There are 10 small steps between them.",
+   "Find 0 at the bottom of the jug and the labeled mark 1,000 mL. There are 10 small steps between them.",
    "1,000 ÷ 10 = 100. Each step is 100 mL.",
    "Start at 0, the bottom of the jug. Count on 3 steps of 100 mL.",
    "So 100, 200, 300. The volume is 300 mL."
@@ -211,7 +211,7 @@
  "youdo-1": {
   "goal": "We find: the volume of water.",
   "steps": [
-   "Find 0 at the bottom of the jug and the first labeled mark, 1,000 mL. There are 10 small steps between them.",
+   "Find 0 at the bottom of the jug and the labeled mark 1,000 mL. There are 10 small steps between them.",
    "1,000 ÷ 10 = 100. Each step is 100 mL.",
    "Start at 500 mL. Count on 3 steps of 100 mL.",
    "So 600, 700, 800. The volume is 800 mL."
@@ -245,7 +245,7 @@
  "youdo-4": {
   "goal": "We find: the volume of water.",
   "steps": [
-   "Find 0 at the bottom of the jug and the first labeled mark, 200 mL. There are 10 small steps between them.",
+   "Find 0 at the bottom of the jug and the labeled mark 200 mL. There are 10 small steps between them.",
    "200 ÷ 10 = 20. Each step is 20 mL.",
    "Start at 100 mL. Count on 2 steps of 20 mL.",
    "So 120, 140. The volume is 140 mL."
@@ -274,7 +274,7 @@
    "Then add half a step.",
    "The volume is 500 mL."
   ],
-  "answer": "500 mL (halfway between 400 and 600)"
+  "answer": "500 mL"
  },
  "youdo-7": {
   "goal": "We find: how much water is left in the jug.",

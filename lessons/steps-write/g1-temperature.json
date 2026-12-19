@@ -79,7 +79,7 @@
   "goal": "We find: what 1 mark is worth, then the temperature.",
   "steps": [
    "Find 2 labeled marks: 10 °C and 20 °C. There are 5 small steps between them.",
-   "5 steps make 10 °C. Find the equal jump that lands on 10.",
+   "5 steps make 10 °C. Count in equal jumps until you land on 10.",
    "Start at 10 °C. Count on 1 step.",
    "So 1 mark is 2 °C. 10 + 2 = 12. The temperature is 12 °C."
   ],
@@ -97,7 +97,7 @@
   "goal": "We find: what 1 mark is worth, then the temperature.",
   "steps": [
    "Find 2 labeled marks: 10 °C and 20 °C. There are 5 small steps between them.",
-   "5 steps make 10 °C. Find the equal jump that lands on 10.",
+   "5 steps make 10 °C. Count in equal jumps until you land on 10.",
    "Start at 10 °C. Count on 2 steps.",
    "So 1 mark is 2 °C. 12, 14. The temperature is 14 °C."
   ],

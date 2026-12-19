@@ -65,16 +65,15 @@
  "exit-1": {
   "goal": "We find: the mass on the scale.",
   "steps": [
-   "Find 2 labeled marks: 600 g and 700 g. There are 2 small steps between them.",
-   "2 steps make 100 g. Count in 50s: 50, 100. Each step is 50 g.",
-   "Start at 600 g. Count on 1 step of 50 g.",
-   "So 600 + 50 = 650. The mass is 650 g."
+   "Find the pointer.",
+   "It is halfway between 600 g and 700 g.",
+   "From 600 g to 700 g is 100 g. Find half of 100 g.",
+   "So half of 100 g is 50 g. 600 + 50 = 650. The mass is 650 g."
   ],
-  "why": "The 2 equal steps share 100 g. We count on from the last label.",
+  "why": "Halfway between 2 marks is half the jump past the first mark.",
   "say": [
-   "Each step is 50 g.",
-   "I start at 600.",
-   "I count on 1 step.",
+   "It is halfway.",
+   "Halfway between 600 and 700 is 650.",
    "The mass is 650 g."
   ],
   "answer": "650 g"
@@ -97,16 +96,15 @@
  "ido-1": {
   "goal": "We find: the mass on the scale.",
   "steps": [
-   "Find 2 labeled marks: 600 g and 700 g. There are 2 small steps between them.",
-   "2 steps make 100 g. Count in 50s: 50, 100. Each step is 50 g.",
-   "Start at 600 g. Count on 1 step of 50 g.",
-   "So 600 + 50 = 650. The mass is 650 g."
+   "Find the pointer.",
+   "It is halfway between 600 g and 700 g.",
+   "From 600 g to 700 g is 100 g. Find half of 100 g.",
+   "So half of 100 g is 50 g. 600 + 50 = 650. The mass is 650 g."
   ],
-  "why": "The 2 equal steps share 100 g. We count on from the last label.",
+  "why": "Halfway between 2 marks is half the jump past the first mark.",
   "say": [
-   "Each step is 50 g.",
-   "I start at 600.",
-   "I count on 1 step.",
+   "It is halfway.",
+   "Halfway between 600 and 700 is 650.",
    "The mass is 650 g."
   ],
   "answer": "650 g"
@@ -176,16 +174,15 @@
  "youdo-1": {
   "goal": "We find: the mass on the scale.",
   "steps": [
-   "Find 2 labeled marks: 400 g and 500 g. There are 2 small steps between them.",
-   "2 steps make 100 g. Count in 50s: 50, 100. Each step is 50 g.",
-   "Start at 400 g. Count on 1 step of 50 g.",
-   "So 400 + 50 = 450. The mass is 450 g."
+   "Find the pointer.",
+   "It is halfway between 400 g and 500 g.",
+   "From 400 g to 500 g is 100 g. Find half of 100 g.",
+   "So half of 100 g is 50 g. 400 + 50 = 450. The mass is 450 g."
   ],
-  "why": "The 2 equal steps share 100 g. We count on from the last label.",
+  "why": "Halfway between 2 marks is half the jump past the first mark.",
   "say": [
-   "Each step is 50 g.",
-   "I start at 400.",
-   "I count on 1 step.",
+   "It is halfway.",
+   "Halfway between 400 and 500 is 450.",
    "The mass is 450 g."
   ],
   "answer": "450 g"

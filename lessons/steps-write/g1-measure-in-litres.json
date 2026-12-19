@@ -161,7 +161,7 @@
   "goal": "We find: what 1 line is worth, then the volume.",
   "steps": [
    "Find 2 labeled marks: 10 L and 20 L. There are 5 small steps between them.",
-   "5 steps make 10 L. Find the equal jump that lands on 10.",
+   "5 steps make 10 L. Count in equal jumps until you land on 10.",
    "Start at 10 L. Count on 2 steps.",
    "So 1 line is 2 L. 12, 14. The volume is 14 L."
   ],
@@ -188,7 +188,7 @@
    "Halfway between 30 and 40 is 35.",
    "The volume is 35 L."
   ],
-  "answer": "35 L (halfway between 30 and 40)"
+  "answer": "35 L"
  },
  "warm-1": {
   "goal": "We find: 30 g + 50 g = ? g",
