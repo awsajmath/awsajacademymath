@@ -74,6 +74,24 @@ module.exports = {
       return { answer: [p.choices.items[correct[0]]], correct, score: [boxes.length, Math.max.apply(null, kinds)] };
     },
 
+    pv_cmpexpr(p, H) {
+      H.ok(p.prompt === 'Write <, > or =.', 'pv_cmpexpr: the question');
+      const U = { one: 1, ones: 1, ten: 10, tens: 10, hundred: 100, hundreds: 100 };
+      const val = (side) => {
+        let v = 0, n = 0;
+        for (const m of side.matchAll(/(\d[\d,]*)(?: (ones?|tens?|hundreds?)\b)?/g)) { v += H.num(m[1]) * (m[2] ? U[m[2]] : 1); n++; }
+        H.ok(n >= 1 && /^[\d, +]+$|^(\d+ (ones?|tens?|hundreds?) ?)+$/.test(side.trim()), 'pv_cmpexpr: a side reads ' + side);
+        return v;
+      };
+      const lines = p.frame.split('\n').map((l) => l.split(' [] '));
+      H.ok(lines.length >= 1 && lines.length <= 3 && lines.every((x) => x.length === 2), 'pv_cmpexpr: 1 to 3 lines, one box each');
+      const signs = lines.map(([a, b]) => { const x = val(a), y = val(b); return x < y ? '<' : x > y ? '>' : '='; });
+      const big = Math.max(...lines.map(([a, b]) => Math.max(val(a), val(b))));
+      const near = lines.some(([a, b]) => Math.abs(val(a) - val(b)) === 1 && String(val(a)).length !== String(val(b)).length) ? 1 : 0;
+      const mid = lines.some(([a, b]) => { const x = Math.max(val(a), val(b)); return Math.abs(val(a) - val(b)) === 1 && x % 10 === 0 && String(x).replace(/0+$/, '').length >= 2; }) ? 1 : 0;
+      return { answer: signs, score: [String(big).length, big > 50 ? 1 : 0, near, mid, /0/.test(String(big).slice(1)) ? 1 : 0] };
+    },
+
     pk_drawcmp(p, H) {
       const pr = p.prompt, key = p.meta.keyPicture;
       const giv = part(p.picture, 'given'), n = cnt(giv, 'thing'), m = cnt(part(key, 'drawn'), 'thing');
@@ -121,6 +139,7 @@ module.exports = {
       { ask: 'count', form: 'circle' }, { ask: 'count', form: 'circle', q: 'all' }, { ask: 'count', form: 'circle', q: 'how' }, { ask: 'fold' }],
     pk_drawcmp: [{ q: 'more' }, { q: 'you' }, { q: 'fewer' }, { q: 'moredots' }, { q: 'same' }, { q: 'dice' }, { q: 'more', obj: 'cubes' }, { q: 'fewer', obj: 'counters' }],
     pk_lunch: [{ q: 'pick' }],
+    pv_cmpexpr: [{ kinds: 'sn uu', grades: 'G1' }, { kinds: 'ns sn ss', grades: 'G1' }, { kinds: 'ns', grades: 'G2' }, { kinds: 'sn' }, { kinds: 'nn sn', grades: 'G4' }, { kinds: 'nn sn', x: 1, grades: 'G4' }],
     pk_drawfor: [{ q: 'cake' }, { q: 'each', pair: 'bird' }, { q: 'each', pair: 'cat' }, { q: 'story', obj: 'cars' }, { q: 'story', obj: 'candies', lead2: 'has' }]
   }
 };

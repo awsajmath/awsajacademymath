@@ -13,6 +13,8 @@
  *                'dice' (Draw the same number of dots as the dice.).                                             PK K
  *   pk_lunch     A lunch set (a sandwich, an apple and a drink): params.q 'pick' (Circle the lunch box that is a set.,
  *                2 or 3 boxes) or 'is' (Is this a lunch set? Yes or No).                                          PK
+ *   pv_cmpexpr   Write <, > or =. with sums and units: 60 + 7 [] 87 / 5 tens 1 one [] 2 tens 8 ones / 600,000 [] 599,999 (1 to
+ *                3 lines; params.kinds).                                                                       G1 G2 G4
  *   pk_drawfor   Draw it for a set: params.q 'cake' (Draw 5 candles on the cake.), 'each' (Draw 1 worm for each bird.
  *                / Draw 1 ball for each cat.), 'story' (There are 7 cars. Draw 7 counters. A ten frame to fill.)  PK K
  *
@@ -22,7 +24,7 @@
 (function (root) {
   'use strict';
   var Regen = (typeof module !== 'undefined' && module.exports) ? require('../regen.js') : root.Regen;
-  var K = Regen.kit, ri = K.ri, pick = K.pick, shuffle = K.shuffle, svgWrap = K.svgWrap;
+  var K = Regen.kit, ri = K.ri, pick = K.pick, shuffle = K.shuffle, svgWrap = K.svgWrap, fmt = K.fmt;
   var RED = '#e04a3a', BLUE = '#2f6fbd', INK = '#222', SKIN = '#f4c59b', SKIN_LINE = '#8a5a3a';
   function r1(x) { return Math.round(x * 10) / 10; }
   function tierOfD(list, d, dflt) {
@@ -425,6 +427,92 @@
         choices: { style: 'picture', items: names, right: v.right, why: whys }, meta: { keyPicture: key, max: k } };
     }
   });
+
+
+  // ======================================================================== pv_cmpexpr (Write <, > or =. with sums and units)
+  // One to 3 lines, each "left [] right": params.kinds, one per line: 'ns' (a number and a place value sum: 392 [] 300 + 90
+  // + 2), 'sn' (the sum first: 60 + 7 [] 87; G4 mixed order: 4,000 + 10,000 [] 13,000), 'ss' (2 sums: 10 + 20 [] 10 + 16),
+  // 'uu' (units: 5 tens 1 one [] 2 tens 8 ones), 'nn' (2 numbers across a boundary: 600,000 [] 599,999; the top G4 tier 640,000 [] 639,999). The sign on each
+  // line is drawn (<, > or =; never = for nn); a wrong side differs in one place. params.num: the lesson's biggest number.
+  var CE_TIERS = [{ id: 's', lo: 11, hi: 50 }, { id: 'D2', lo: 21, hi: 99 }, { id: 'G1top', lo: 100, hi: 120 }, { id: 'D3', D: 3 }, { id: 'D3z', D: 3, z: 1 },
+    { id: 'D4', D: 4 }, { id: 'D5', D: 5 }, { id: 'D6', D: 6 }, { id: 'D6x', D: 6, x: 1 }, { id: 'D6xm', D: 6, x: 1, m: 1 }];
+  var CE_GR = { G1: 's D2 G1top', G2: 's D2 D3 D3z', G4: 'D3 D4 D5 D6 D6x D6xm' };
+  var UNITW = [['one', 'ones'], ['ten', 'tens'], ['hundred', 'hundreds']];
+  function pvAll(n) { var out = [], k = 0; while (n > 0) { var d = n % 10; if (d) out.unshift(d * Math.pow(10, k)); n = Math.floor(n / 10); k++; } return out; }
+  function ceNum(r, t, kd) {
+    if (t.x && kd === 'nn') return ri(r, 2, 9) * Math.pow(10, t.D - 1) + (t.m ? ri(r, 1, 9) * Math.pow(10, t.D - 2) : 0);   // 600,000 and 599,999 (m: 640,000 and 639,999)
+    for (var i = 0; i < 400; i++) {
+      var n = t.lo ? ri(r, t.lo, t.hi) : ri(r, Math.pow(10, t.D - 1), Math.pow(10, t.D) - 1);
+      if (n % 10 === 0 && !t.x && (t.lo || t.D <= 3)) continue;
+      if (t.D === 3 && !!t.z !== /0/.test(String(n).slice(1))) continue;
+      if (t.D >= 4 && pvAll(n).length > 3) continue;                   // 3 parts at most (40,000 + 6)
+      if ((kd === 'ns' || kd === 'sn') && pvAll(n).length < 2) continue;   // a sum has 2 parts at least
+      return n;
+    }
+    throw new Error('pv_cmpexpr: no number');
+  }
+  // the other side's value: = the same; < or > one place changed (a digit up or down by 1 to 3)
+  function ceOther(r, a, rel, t) {
+    if (rel === '=') return a;
+    var parts = String(a).length, max = t.lo ? Math.max(t.hi, 99) : Math.pow(10, t.D) - 1, min = t.lo ? 10 : Math.pow(10, t.D - 1);
+    for (var i = 0; i < 200; i++) {
+      var k = ri(r, 0, parts - 1), d = ri(r, 1, 3) * Math.pow(10, k) * (rel === '<' ? -1 : 1);
+      var b = a - d;   // rel is the sign of a [] b: a < b means b is bigger
+      if (rel === '<') b = a + Math.abs(d); else b = a - Math.abs(d);
+      if (b < min || b > max || b === a) continue;
+      if (t.D >= 4 && pvAll(b).length > 3) continue;
+      if (pvAll(b).length < 2) continue;
+      if (Math.floor(b / Math.pow(10, k + 1)) !== Math.floor(a / Math.pow(10, k + 1)) && k < parts - 1) continue;   // only that place changes
+      return b;
+    }
+    return rel === '<' ? a + 1 : a - 1;
+  }
+  function sumText(n, mix) { var p = pvAll(n); if (p.length === 1) p = [n - n % Math.pow(10, String(n).length - 1) || n]; if (mix && p.length > 1) p = p.slice(1).concat([p[0]]); return p.map(fmt).join(' + '); }
+  function unitsText2(n) {
+    var ds = String(n).split('').map(Number), L = ds.length, bits = [];
+    ds.forEach(function (d, i) { var k = L - 1 - i; if (d || k === 0) bits.push(d + ' ' + UNITW[k][d === 1 ? 0 : 1]); });
+    return bits.join(' ');
+  }
+  // 2 addends that are not the place value parts (10 + 16, 20 + 30): G1's sums of sums
+  function twoAdd(r, n) { var a = 10 * ri(r, 1, Math.max(1, Math.floor(n / 10) - 1)); return fmt(a) + ' + ' + fmt(n - a); }
+  Regen.register('pv_cmpexpr', {
+    label: 'Write <, > or =: numbers, sums and units', grades: ['G1', 'G2', 'G4'], defaults: {},
+    tiers: function (P) { var gr = (CE_GR[P.grade] || '').split(' '); return CE_TIERS.filter(function (t) { return gr.indexOf(t.id) >= 0; }); },
+    defaultTier: function (P, list) {
+      var n = P.num, id = n == null ? '' : n <= 50 ? 's' : n <= 99 ? 'D2' : n <= 120 && P.grade === 'G1' ? 'G1top' : 'D' + String(n).length + (P.x ? 'x' : String(n).length === 3 && /0/.test(String(n).slice(1)) ? 'z' : '');
+      for (var i = 0; i < list.length; i++) if (list[i].id === id) return i;
+      return 1;
+    },
+    pick: function (r, t, P) {
+      var kinds = String(P.kinds || 'sn').split(' '), lines = [];
+      kinds.forEach(function (kd) {
+        var a = ceNum(r, t, kd), rel = kd === 'nn' ? pick(r, ['<', '>']) : pick(r, ['<', '>', '=']);
+        if (kd === 'nn') { var b0 = t.x ? a - 1 : ceOther(r, a, rel === '<' ? '<' : '>', t); if (t.x && rel === '<') { lines.push({ k: kd, a: b0, b: a }); return; } lines.push({ k: kd, a: rel === '>' ? a : Math.min(a, b0), b: rel === '>' ? Math.min(a, b0) : Math.max(a, b0) }); return; }
+        lines.push({ k: kd, a: a, b: ceOther(r, a, rel, t), mix: r() < 0.5 });
+      });
+      return { lines: lines };
+    },
+    build: function (v, P) {
+      var mixOK = P.grade === 'G4', rr = K.mulberry(v.lines.reduce(function (x, l) { return x + l.a * 7 + l.b; }, 1));
+      var text = v.lines.map(function (l) {
+        if (l.k === 'ns') return [fmt(l.a), sumText(l.b, mixOK && l.mix)];
+        if (l.k === 'sn') return [sumText(l.a, mixOK && l.mix), fmt(l.b)];
+        if (l.k === 'ss') return [twoAdd(rr, l.a), twoAdd(rr, l.b)];
+        if (l.k === 'uu') return [unitsText2(l.a), unitsText2(l.b)];
+        return [fmt(l.a), fmt(l.b)];
+      });
+      var signs = v.lines.map(function (l) { return l.a < l.b ? '<' : l.a > l.b ? '>' : '='; });
+      var frame = text.map(function (x) { return x[0] + ' [] ' + x[1]; }).join('\n');
+      var vals = v.lines.map(function (l, i) { return fmt(l.a) + ' ' + signs[i] + ' ' + fmt(l.b); });
+      var steps = [{ text: 'Work out the value of each side.', change: v.lines.map(function (l) { return fmt(l.a) + ' and ' + fmt(l.b); }).join('; '), say: 'Add the parts. Read the units.' },
+        { text: 'Compare the values, biggest place first.', change: vals.join('; '), say: 'Which side is greater? Or are they equal?' },
+        { text: 'Write the signs.', change: signs.join(', '), say: 'The open side faces the greater number.' }];
+      var mistake = v.lines.some(function (l) { return l.k === 'uu'; }) ? 'Comparing the digits you see (5 and 2), not the value of the tens and ones.' :
+        v.lines.some(function (l) { return l.k === 'nn'; }) ? 'Comparing the digits (9 > 6), not the number of digits or the biggest place.' : 'Comparing the first numbers you see, not the value of each side.';
+      return { prompt: 'Write <, > or =.', frame: frame, picture: '', ans: signs, steps: steps, mistake: mistake, meta: { max: Math.max.apply(null, v.lines.map(function (l) { return Math.max(l.a, l.b); })) } };
+    }
+  });
+  if (root && root.AwsajRegenView && root.AwsajRegenView.strand) root.AwsajRegenView.strand('pv_cmpexpr', true);
 
   if (typeof module !== 'undefined' && module.exports) module.exports = {};
 })(typeof window !== 'undefined' ? window : this);

@@ -2,6 +2,46 @@
  "note": "regen-80 round 7 (19 Dec): CPV rules for types/pk5.js (pk_fingers, pk_drawcmp, pk_drawfor) and more wordings for older types.",
  "rules": [
  {
+  "type": "pv_cmpexpr",
+  "match": "^Write <, > or =\\. \\| (\\d\\d) \\+ (\\d) (\\d\\d) (\\d) tens? (\\d) ones? (\\d) tens? (\\d) ones?$",
+  "grades": "G1",
+  "params": {"kinds": "sn uu"},
+  "number": "\\| \\d+ \\+ \\d (\\d+)", "nparam": "num",
+  "note": "regen-80 round 7: Write <, > or = with sums, units and numbers"
+ },
+ {
+  "type": "pv_cmpexpr",
+  "match": "^Write <, > or =\\. \\| (\\d\\d) \\1 \\+ \\d (\\d\\d) \\+ \\d \\d\\d \\d\\d \\+ \\d\\d \\d\\d \\+ \\d\\d$",
+  "grades": "G1",
+  "params": {"kinds": "ns sn ss"},
+  "number": "^(?!)", "nparam": "num",
+  "note": "regen-80 round 7: Write <, > or = with sums, units and numbers"
+ },
+ {
+  "type": "pv_cmpexpr",
+  "match": "^Write <, > or =\\. \\| (\\d{3}) \\d00 \\+ \\d0 \\+ \\d$",
+  "grades": "G2",
+  "params": {"kinds": "ns"},
+  "number": "\\| (\\d{3}) ", "nparam": "num",
+  "note": "regen-80 round 7: Write <, > or = with sums, units and numbers"
+ },
+ {
+  "type": "pv_cmpexpr",
+  "match": "^Write <, > or =\\. \\| ([\\d,]+) \\+ ([\\d,]+) ([\\d,]+)$",
+  "grades": "G4",
+  "params": {"kinds": "sn"},
+  "number": "\\| [\\d,]+ \\+ [\\d,]+ ([\\d,]+)$", "nparam": "num",
+  "note": "regen-80 round 7: Write <, > or = with sums, units and numbers"
+ },
+ {
+  "type": "pv_cmpexpr",
+  "match": "^Write <, > or =\\. \\| (\\d00,000) (\\d99,999) ([\\d,]+) \\+ (\\d) ([\\d,]+)$",
+  "grades": "G4",
+  "params": {"kinds": "nn sn", "x": 1},
+  "number": "\\| ([\\d,]+) ", "nparam": "num",
+  "note": "regen-80 round 7: Write <, > or = with sums, units and numbers"
+ },
+ {
   "type": "num_next",
   "match": "^(1[1-8]) comes after ___ and before ___\\. \\|$",
   "grades": "PK",
