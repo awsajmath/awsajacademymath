@@ -292,3 +292,6 @@ html.ly44 #guide .g3besth .g3sech{background:transparent!important;border:0!impo
 html.ly44 #guide .g3besth .g3secn{color:#fff!important;font:800 13px/1 var(--ly-head)!important;letter-spacing:.08em;text-transform:uppercase}
 html.ly44 #guide .gbest-top{border:3px solid var(--ly-ink)!important;border-top:0!important;background:var(--ly-cream)!important;border-radius:0 0 4px 4px!important;margin-top:0!important}
 html.ly44.ly-both #guide .g3besth,html.ly44.ly-both #guide .gbest-top,html.ly44.ly-both #guide .g3t-stu{display:none!important}
+/* the steps pop-up and anything else that kept clear of the 48 px rail keeps clear of the 72 px one */
+html.aplus.ly44 #pspop{left:72px!important}
+html.aplus.ly44.ap-penR #pspop{left:0!important;right:72px!important}
