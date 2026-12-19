@@ -1,11 +1,35 @@
 # missing-angles: problem list for L5 (Write it pass)
 
-101 problems in 11 lessons (by grade: G4 45, G5 56). Template: lessons/player/cpa_types.js, missing-angles. Each line: lesson, problem id, mode, problem text, then the Make it (M) and See it (S) steps.
+104 problems in 11 lessons (by grade: G4 46, G5 58; was 101: 45, 56). Template: lessons/player/cpa_types.js, missing-angles (maRead, maDraw, maFan, maRect, maTri, maTriEq). Each line: lesson, problem id, mode, problem text, then the Make it (M) and See it (S) steps.
+
+## Rules
+- One unknown angle (or several equal ones) found from a total: a straight line 180°, a full turn 360°, a right angle 90° (a folded corner or a rectangle's corner), a whole angle the card gives, a triangle 180°, a quadrilateral 360°, a pentagon or hexagon by triangles; and the whole angle from its parts. Read from the card's own diagram (the drawing must agree with the numbers), or from the words alone ("70° and a are on a straight line", "A triangle has 50° and 70°. Find x.", "A triangle is equilateral. Find the size of each angle.").
+- One phrase for each total: "A straight line is 180°." "A full turn is 360°." "A right angle is 90°." "The angles in a triangle add to 180°." "The angles in a quadrilateral add to 360°." Captions: "a straight line: 180°", "all the way around: 360°", "a right angle: 90°", "the 3 angles: 180°", "the whole angle: 120°".
+- See it, one idea a step: the parts ("90°, 32° and a are on a straight line."), then the total in its own step in full mode (one step with both sentences in line and pill mode); "Add the angles you know: 90° + 32°." / "Take that from 180°." (one known: "Take 70° from 180°."); equal angles "3 equal angles a share 180°. Divide 180° by 3."; last step "So write a." (it names no answer; "So write d and the reason." where the card asks; "So find a in the list. Circle it." on circle cards). No sum is worked out in L6.
+- A square mark with no number gets its own first step: "The square mark shows a right angle: 90°." (2 marks: "The 2 square marks show right angles. Each one is 90°."). A "90°" the card writes is just a known angle.
+- Isosceles (all modes): "The triangle is isosceles. The marks show 2 equal sides." / "The 2 angles at the bottom are equal." / (top known) "The 3 angles add to 180°. Take 40° from 180°." / "The 2 bottom angles share what is left. Divide it by 2." or (bottom known) "The other bottom angle is 65° too." / "The 3 angles add to 180°. Take 65° and 65° from 180°."; a right angle at the top: "Take the right angle, 90°, from 180°." Equilateral: "The triangle is equilateral. Its 3 angles are equal." / "The angles in a triangle add to 180°." (2 steps in every mode).
+- Polygons: "A hexagon splits into 4 triangles." / "4 × 180° = 720°. The 6 angles add to 720°." with gray dashed lines from one corner and the triangles numbered 1, 2, 3, 4.
+- Make it gets its paper angles by tracing (Tim's option a in the design check, recommended: no protractor, works for 190°): "Trace the 70° angle on paper. Cut it out." / "Put its corner on the point, with one side on the line." (2 or more: "Put their corners on the point, side by side, along the line."); whole angle "Trace the whole angle on paper. Cut it out." / "Trace the 85° part on paper. Cut it out." / "Put it on the whole angle, on one side."; from the words alone "Cut out a paper angle of 70°." Equal angles with nothing known: "Cut out a paper circle (half a paper circle). Fold it into 3 equal parts. Open it." Triangles and quadrilaterals: tear off the corners (equilateral: put them on top of each other first; isosceles: fold it in half first); the square and 2 equilateral triangles card uses those paper shapes.
+- Pictures: around a point and the Make it fans are drawn again from the card's first line, the same way round, every arc the same size (radius 100), each known part its own light tint, labels inside their part (outside with a short line under 35°), the unknown red, the gold dashed circle 20 outside. A rectangle's corner is drawn with the diagonal at the labeled angle. The isosceles second bottom angle is labeled (red letter, or blue size in its own step). The whole angle's size is on its gold arc. Torn corners and folded parts are all tinted.
+- Quick (Warm-up, Check): See it only, one step ("A straight line is 180°. Take 70° from 180°.").
+- US spelling, no em dashes, no step starts with So but the last.
+
+## Left out (declined) and why
+- True/False, "says", Explain, Circle the fact, "Find the sum", sets of angles, "3 times", estimate and classify, two unknowns, vertically opposite angles (a later kind: about 9 problems), two-step "Find b. Then find c." (a later kind: about 10).
+- From the design check's possible list: g5-angles-in-a-triangle-special-cases youdo-0 (circle twin: its picture labels only one a, so the 3 equal angles would need the side marks read; new picture reading); g4-lengths-and-angles-in-shapes ido-0 and g5-angles-in-polygons ido-2, youdo-2, exit-1 (half a corner, regular polygons: a different method, equal parts of a given total); g4-calculate-angles-around-a-point youdo-7 (Explain) and g5-angles-in-quadrilaterals youdo-6 (kite, 3 steps); g4-calculate-angles-around-a-point youdo-2 (3 square marks around a point: the reader does not take it yet); g5-angles-in-a-triangle-missing-angles youdo-0 (its picture is declined by the reader).
+- Claimed from the check: the 2 clean twins (g5-angles-in-a-triangle-missing-angles pre-2, g5-angles-in-a-triangle-special-cases exit-1) and the circle twin g4-calculate-angles-on-a-straight-line youdo-2.
+
+## Card faults for Tim (lesson data, not fixed)
+- g5-angles-in-a-triangle-missing-angles exit-0 and wedo-3: "because angles on a straight add to 180°" (the word "line" is missing).
+- g4-lengths-and-angles-in-shapes ido-1, youdo-0, exit-0: the diagonal is drawn at about 30° whatever the label says (the template draws it to size).
+
+## Design check fixes (19 Dec)
+- From /tmp/review-ma/REPORT.md, all 11 L6 faults (7 to 17) fixed as in the Rules above. Mockups: wrm-l6-l5/mockups/missing-angles/.
 
 
 ## g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle
 - **ido-0** (full): Find the whole angle. 30 + 45 =
-  - M: Cut out paper angles of 30° and 45°.
+  - M: Trace the 30° and 45° angles on paper. Cut them out.
   - M: Put them side by side, corners together, with no gap.
   - M: Together they make the whole angle.
   - S: 30° and 45° make the whole angle.
@@ -13,20 +37,24 @@
   - S: So write the whole angle.
 - **ido-1** (full): Find the missing angle. 90 − 60 =
   - M: Fold a sheet of paper twice to make a square corner: a right angle.
-  - M: Cut out a paper angle of 60°. Put it in the corner, on one side.
+  - M: Trace the 60° angle on paper. Cut it out.
+  - M: Put it in the corner, on one side.
   - M: The part of the corner that is left is the missing angle.
-  - S: 60° and the missing angle make a right angle. A right angle is 90°.
+  - S: 60° and the missing angle make a right angle.
+  - S: A right angle is 90°.
   - S: Take 60° from 90°.
   - S: So write the missing angle.
 - **ido-2** (full): Find the missing angle. 85 + = 120
-  - M: Cut out a paper angle of 120°: the whole angle.
-  - M: Cut out a paper angle of 85°. Put it on the whole angle, on one side.
+  - M: Trace the whole angle on paper. Cut it out.
+  - M: Trace the 85° part on paper. Cut it out.
+  - M: Put it on the whole angle, on one side.
   - M: The part that is not covered is the missing angle.
-  - S: 85° and the missing angle make the whole angle. The whole angle is 120°.
+  - S: 85° and the missing angle make the whole angle.
+  - S: The whole angle is 120°.
   - S: Take 85° from 120°.
   - S: So write the missing angle.
 - **wedo-0** (full): Find the whole angle. 50 + 40 =
-  - M: Cut out paper angles of 50° and 40°.
+  - M: Trace the 50° and 40° angles on paper. Cut them out.
   - M: Put them side by side, corners together, with no gap.
   - M: Together they make the whole angle.
   - S: 50° and 40° make the whole angle.
@@ -34,20 +62,22 @@
   - S: So write the whole angle.
 - **wedo-1** (line): Find the missing angle. 90 − 25 =
   - M: Fold a sheet of paper twice to make a square corner: a right angle.
-  - M: Cut out a paper angle of 25°. Put it in the corner, on one side.
+  - M: Trace the 25° angle on paper. Cut it out.
+  - M: Put it in the corner, on one side.
   - M: The part of the corner that is left is the missing angle.
   - S: 25° and the missing angle make a right angle. A right angle is 90°.
   - S: Take 25° from 90°.
   - S: So write the missing angle.
 - **wedo-2** (line): Find the missing angle. 140 − 70 =
-  - M: Cut out a paper angle of 140°: the whole angle.
-  - M: Cut out a paper angle of 70°. Put it on the whole angle, on one side.
+  - M: Trace the whole angle on paper. Cut it out.
+  - M: Trace the 70° part on paper. Cut it out.
+  - M: Put it on the whole angle, on one side.
   - M: The part that is not covered is the missing angle.
   - S: 70° and the missing angle make the whole angle. The whole angle is 140°.
   - S: Take 70° from 140°.
   - S: So write the missing angle.
 - **youdo-0** (line): ★ Find the whole angle. 20 + 60 =
-  - M: Cut out paper angles of 20° and 60°.
+  - M: Trace the 20° and 60° angles on paper. Cut them out.
   - M: Put them side by side, corners together, with no gap.
   - M: Together they make the whole angle.
   - S: 20° and 60° make the whole angle.
@@ -55,42 +85,46 @@
   - S: So write the whole angle.
 - **youdo-1** (line): ★ Find the missing angle. 90 − 40 =
   - M: Fold a sheet of paper twice to make a square corner: a right angle.
-  - M: Cut out a paper angle of 40°. Put it in the corner, on one side.
+  - M: Trace the 40° angle on paper. Cut it out.
+  - M: Put it in the corner, on one side.
   - M: The part of the corner that is left is the missing angle.
   - S: 40° and the missing angle make a right angle. A right angle is 90°.
   - S: Take 40° from 90°.
   - S: So write the missing angle.
 - **youdo-2** (line): ★ Find the whole angle. 35 + 55 =
-  - M: Cut out paper angles of 35° and 55°.
+  - M: Trace the 35° and 55° angles on paper. Cut them out.
   - M: Put them side by side, corners together, with no gap.
   - M: Together they make the whole angle.
   - S: 35° and 55° make the whole angle.
   - S: Add them: 35° + 55°.
   - S: So write the whole angle.
 - **youdo-3** (line): ★★ Find the missing angle. 150 − 90 =
-  - M: Cut out a paper angle of 150°: the whole angle.
-  - M: Cut out a paper angle of 90°. Put it on the whole angle, on one side.
+  - M: Trace the whole angle on paper. Cut it out.
+  - M: Trace the 90° part on paper. Cut it out.
+  - M: Put it on the whole angle, on one side.
   - M: The part that is not covered is the missing angle.
   - S: 90° and the missing angle make the whole angle. The whole angle is 150°.
   - S: Take 90° from 150°.
   - S: So write the missing angle.
 - **youdo-4** (line): ★★ Find the missing angle. − =
-  - M: Cut out a paper angle of 110°: the whole angle.
-  - M: Cut out a paper angle of 45°. Put it on the whole angle, on one side.
+  - M: Trace the whole angle on paper. Cut it out.
+  - M: Trace the 45° part on paper. Cut it out.
+  - M: Put it on the whole angle, on one side.
   - M: The part that is not covered is the missing angle.
   - S: 45° and the missing angle make the whole angle. The whole angle is 110°.
   - S: Take 45° from 110°.
   - S: So write the missing angle.
 - **youdo-6** (line): ★★★ Find the missing angle. 25 + + 40 = 90
   - M: Fold a sheet of paper twice to make a square corner: a right angle.
-  - M: Cut out paper angles of 25° and 40°. Put them in the corner, side by side.
+  - M: Trace the 25° and 40° angles on paper. Cut them out.
+  - M: Put them in the corner, side by side.
   - M: The part of the corner that is left is the missing angle.
   - S: 25°, 40° and the missing angle make a right angle. A right angle is 90°.
   - S: Add the angles you know: 25° + 40°.
   - S: Take that from 90°.
   - S: So write the missing angle.
 - **exit-0** (pill): Find the whole angle. 45 + 25 =
-  - M: Cut out paper angles of 45° and 25°.
+  - M: Trace the 45° and 25° angles on paper. Cut them out.
   - M: Put them side by side, corners together, with no gap.
   - M: Together they make the whole angle.
   - S: 45° and 25° make the whole angle.
@@ -98,13 +132,14 @@
   - S: So write the whole angle.
 - **exit-1** (pill): Find the missing angle. 90 − 30 =
   - M: Fold a sheet of paper twice to make a square corner: a right angle.
-  - M: Cut out a paper angle of 30°. Put it in the corner, on one side.
+  - M: Trace the 30° angle on paper. Cut it out.
+  - M: Put it in the corner, on one side.
   - M: The part of the corner that is left is the missing angle.
   - S: 30° and the missing angle make a right angle. A right angle is 90°.
   - S: Take 30° from 90°.
   - S: So write the missing angle.
 - **youdo-5** (line): ★★ Find the whole angle. 30 + 30 + 30 =
-  - M: Cut out paper angles of 30°, 30° and 30°.
+  - M: Trace the 30°, 30° and 30° angles on paper. Cut them out.
   - M: Put them side by side, corners together, with no gap.
   - M: Together they make the whole angle.
   - S: 30°, 30° and 30° make the whole angle.
@@ -116,80 +151,94 @@
   - S: A straight line is 180°. Take 70° from 180°.
 - **ido-0** (full): Find angle x. x = °
   - M: Mark a point on paper.
-  - M: Cut out paper angles of 130°. Put their corners on the point, side by side.
+  - M: Trace the 130° angle on paper. Cut it out.
+  - M: Put its corner on the point.
   - M: The gap that is left, all the way around, is x.
-  - S: 130° and x go all the way around a point. A full turn is 360°.
+  - S: 130° and x go all the way around a point.
+  - S: A full turn is 360°.
   - S: Take 130° from 360°.
   - S: So write x.
 - **ido-1** (full): Find angle a. a = °
   - M: Mark a point on paper.
-  - M: Cut out paper angles of 157° and 137°. Put their corners on the point, side by side.
+  - M: Trace the 157° and 137° angles on paper. Cut them out.
+  - M: Put their corners on the point, side by side.
   - M: The gap that is left, all the way around, is a.
-  - S: 157°, 137° and a go all the way around a point. A full turn is 360°.
+  - S: 157°, 137° and a go all the way around a point.
+  - S: A full turn is 360°.
   - S: Add the angles you know: 157° + 137°.
   - S: Take that from 360°.
   - S: So write a.
 - **ido-2** (full): The 3 angles are equal. Find angle x. x = °
-  - M: Mark a point on paper.
-  - M: Cut out 3 paper angles, all the same size. Put their corners on the point, side by side.
-  - M: The 3 equal angles fill the space around the point. Each one is x.
-  - S: x, x and x go all the way around a point. A full turn is 360°.
+  - M: Cut out a paper circle.
+  - M: Fold it into 3 equal parts.
+  - M: Open it. The 3 equal angles fill the full turn. Each one is x.
+  - S: x, x and x go all the way around a point.
+  - S: A full turn is 360°.
   - S: 3 equal angles x share 360°. Divide 360° by 3.
   - S: So write x.
 - **wedo-0** (full): Find angle y. y = °
   - M: Mark a point on paper.
-  - M: Cut out paper angles of 75°. Put their corners on the point, side by side.
+  - M: Trace the 75° angle on paper. Cut it out.
+  - M: Put its corner on the point.
   - M: The gap that is left, all the way around, is y.
-  - S: 75° and y go all the way around a point. A full turn is 360°.
+  - S: 75° and y go all the way around a point.
+  - S: A full turn is 360°.
   - S: Take 75° from 360°.
   - S: So write y.
 - **wedo-1** (line): Find angle x. x = °
   - M: Mark a point on paper.
-  - M: Cut out paper angles of 110°, 80° and 100°. Put their corners on the point, side by side.
+  - M: Trace the 110°, 80° and 100° angles on paper. Cut them out.
+  - M: Put their corners on the point, side by side.
   - M: The gap that is left, all the way around, is x.
   - S: 110°, 80°, 100° and x go all the way around a point. A full turn is 360°.
   - S: Add the angles you know: 110° + 80° + 100°.
   - S: Take that from 360°.
   - S: So write x.
 - **wedo-2** (line): The whole angle is 155°. Find the missing angle. ? = °
-  - M: Cut out a paper angle of 155°: the whole angle.
-  - M: Cut out a paper angle of 75°. Put it on the whole angle, on one side.
+  - M: Trace the whole angle on paper. Cut it out.
+  - M: Trace the 75° part on paper. Cut it out.
+  - M: Put it on the whole angle, on one side.
   - M: The part that is not covered is the missing angle.
   - S: 75° and the missing angle make the whole angle. The whole angle is 155°.
   - S: Take 75° from 155°.
   - S: So write the missing angle.
 - **youdo-0** (line): ★ Find angle a. a = °
   - M: Mark a point on paper.
-  - M: Cut out paper angles of 60°. Put their corners on the point, side by side.
+  - M: Trace the 60° angle on paper. Cut it out.
+  - M: Put its corner on the point.
   - M: The gap that is left, all the way around, is a.
   - S: 60° and a go all the way around a point. A full turn is 360°.
   - S: Take 60° from 360°.
   - S: So write a.
 - **youdo-1** (line): ★ Find angle b. b = °
   - M: Mark a point on paper.
-  - M: Cut out paper angles of 170°. Put their corners on the point, side by side.
+  - M: Trace the 170° angle on paper. Cut it out.
+  - M: Put its corner on the point.
   - M: The gap that is left, all the way around, is b.
   - S: 170° and b go all the way around a point. A full turn is 360°.
   - S: Take 170° from 360°.
   - S: So write b.
 - **youdo-3** (line): ★★ Find angle w. w = °
   - M: Mark a point on paper.
-  - M: Cut out paper angles of 70° and 145°. Put their corners on the point, side by side.
+  - M: Trace the 70° and 145° angles on paper. Cut them out.
+  - M: Put their corners on the point, side by side.
   - M: The gap that is left, all the way around, is w.
   - S: 70°, 145° and w go all the way around a point. A full turn is 360°.
   - S: Add the angles you know: 70° + 145°.
   - S: Take that from 360°.
   - S: So write w.
 - **youdo-4** (line): ★★ The whole angle is 70°. Find the missing angle. ° − ° = °
-  - M: Cut out a paper angle of 70°: the whole angle.
-  - M: Cut out a paper angle of 30°. Put it on the whole angle, on one side.
+  - M: Trace the whole angle on paper. Cut it out.
+  - M: Trace the 30° part on paper. Cut it out.
+  - M: Put it on the whole angle, on one side.
   - M: The part that is not covered is the missing angle.
   - S: 30° and the missing angle make the whole angle. The whole angle is 70°.
   - S: Take 30° from 70°.
   - S: So write the missing angle.
 - **youdo-6** (line): ★★★ Find angle y.
   - M: Mark a point on paper.
-  - M: Cut out paper angles of 48°, 65° and 190°. Put their corners on the point, side by side.
+  - M: Trace the 48°, 65° and 190° angles on paper. Cut them out.
+  - M: Put their corners on the point, side by side.
   - M: The gap that is left, all the way around, is y.
   - S: 48°, 65°, 190° and y go all the way around a point. A full turn is 360°.
   - S: Add the angles you know: 48° + 65° + 190°.
@@ -197,7 +246,8 @@
   - S: So write y.
 - **exit-0** (pill): Find angle x. x = °
   - M: Mark a point on paper.
-  - M: Cut out paper angles of 90° and 90°. Put their corners on the point, side by side.
+  - M: Trace the 90° and 90° angles on paper. Cut them out.
+  - M: Put their corners on the point, side by side.
   - M: The gap that is left, all the way around, is x.
   - S: 90°, 90° and x go all the way around a point. A full turn is 360°.
   - S: Add the angles you know: 90° + 90°.
@@ -205,7 +255,8 @@
   - S: So write x.
 - **exit-1** (pill): Find angle x. x = °
   - M: Mark a point on paper.
-  - M: Cut out paper angles of 95° and 115°. Put their corners on the point, side by side.
+  - M: Trace the 95° and 115° angles on paper. Cut them out.
+  - M: Put their corners on the point, side by side.
   - M: The gap that is left, all the way around, is x.
   - S: 95°, 115° and x go all the way around a point. A full turn is 360°.
   - S: Add the angles you know: 95° + 115°.
@@ -215,97 +266,123 @@
 ## g4-calculate-angles-on-a-straight-line
 - **ido-0** (full): Find angle a. a = 180° − 70° = °
   - M: Draw a straight line on paper. Mark a point on it.
-  - M: Cut out paper angles of 70°. Put their corners on the point, side by side, along the line.
+  - M: Trace the 70° angle on paper. Cut it out.
+  - M: Put its corner on the point, with one side on the line.
   - M: The gap that is left is a.
-  - S: 70° and a are on a straight line. A straight line is 180°.
+  - S: 70° and a are on a straight line.
+  - S: A straight line is 180°.
   - S: Take 70° from 180°.
   - S: So write a.
 - **ido-1** (full): Find angle a. 90° + 32° = ° a = 180° − ° = °
   - M: Draw a straight line on paper. Mark a point on it.
-  - M: Cut out paper angles of 90° and 32°. Put their corners on the point, side by side, along the line.
+  - M: Trace the 90° and 32° angles on paper. Cut them out.
+  - M: Put their corners on the point, side by side, along the line.
   - M: The gap that is left is a.
-  - S: 90°, 32° and a are on a straight line. A straight line is 180°.
+  - S: The square mark shows a right angle: 90°.
+  - S: 90°, 32° and a are on a straight line.
+  - S: A straight line is 180°.
   - S: Add the angles you know: 90° + 32°.
   - S: Take that from 180°.
   - S: So write a.
 - **ido-2** (full): The 3 angles are equal. Find angle a. a = 180° ÷ 3 = °
-  - M: Draw a straight line on paper. Mark a point on it.
-  - M: Cut out 3 paper angles, all the same size. Put their corners on the point, side by side, along the line.
-  - M: The 3 equal angles fill the line. Each one is a.
-  - S: a, a and a are on a straight line. A straight line is 180°.
+  - M: Cut out half a paper circle.
+  - M: Fold it into 3 equal parts.
+  - M: Open it. The 3 equal angles fill the straight line. Each one is a.
+  - S: a, a and a are on a straight line.
+  - S: A straight line is 180°.
   - S: 3 equal angles a share 180°. Divide 180° by 3.
   - S: So write a.
 - **wedo-0** (full): Find angle a. a = 180° − 135° = °
   - M: Draw a straight line on paper. Mark a point on it.
-  - M: Cut out paper angles of 135°. Put their corners on the point, side by side, along the line.
+  - M: Trace the 135° angle on paper. Cut it out.
+  - M: Put its corner on the point, with one side on the line.
   - M: The gap that is left is a.
-  - S: 135° and a are on a straight line. A straight line is 180°.
+  - S: 135° and a are on a straight line.
+  - S: A straight line is 180°.
   - S: Take 135° from 180°.
   - S: So write a.
 - **wedo-1** (line): Find angle a. a = 180° − 90° − 40° = °
   - M: Draw a straight line on paper. Mark a point on it.
-  - M: Cut out paper angles of 40° and 90°. Put their corners on the point, side by side, along the line.
+  - M: Trace the 40° and 90° angles on paper. Cut them out.
+  - M: Put their corners on the point, side by side, along the line.
   - M: The gap that is left is a.
+  - S: The square mark shows a right angle: 90°.
   - S: 40°, 90° and a are on a straight line. A straight line is 180°.
   - S: Add the angles you know: 40° + 90°.
   - S: Take that from 180°.
   - S: So write a.
 - **wedo-3** (line): The 4 angles are equal. Find angle a. a = 180° ÷ 4 = °
-  - M: Draw a straight line on paper. Mark a point on it.
-  - M: Cut out 4 paper angles, all the same size. Put their corners on the point, side by side, along the line.
-  - M: The 4 equal angles fill the line. Each one is a.
+  - M: Cut out half a paper circle.
+  - M: Fold it into 4 equal parts.
+  - M: Open it. The 4 equal angles fill the straight line. Each one is a.
   - S: a, a, a and a are on a straight line. A straight line is 180°.
   - S: 4 equal angles a share 180°. Divide 180° by 4.
   - S: So write a.
 - **youdo-0** (line): ★ Find angle a. a = 180° − 50° = °
   - M: Draw a straight line on paper. Mark a point on it.
-  - M: Cut out paper angles of 50°. Put their corners on the point, side by side, along the line.
+  - M: Trace the 50° angle on paper. Cut it out.
+  - M: Put its corner on the point, with one side on the line.
   - M: The gap that is left is a.
   - S: 50° and a are on a straight line. A straight line is 180°.
   - S: Take 50° from 180°.
   - S: So write a.
 - **youdo-1** (line): ★ Find angle a. a = °
   - M: Draw a straight line on paper. Mark a point on it.
-  - M: Cut out paper angles of 75°. Put their corners on the point, side by side, along the line.
+  - M: Trace the 75° angle on paper. Cut it out.
+  - M: Put its corner on the point, with one side on the line.
   - M: The gap that is left is a.
   - S: 75° and a are on a straight line. A straight line is 180°.
   - S: Take 75° from 180°.
   - S: So write a.
 - **youdo-3** (line): ★★ Find angle a. a = °
   - M: Draw a straight line on paper. Mark a point on it.
-  - M: Cut out paper angles of 90° and 25°. Put their corners on the point, side by side, along the line.
+  - M: Trace the 90° and 25° angles on paper. Cut them out.
+  - M: Put their corners on the point, side by side, along the line.
   - M: The gap that is left is a.
+  - S: The square mark shows a right angle: 90°.
   - S: 90°, 25° and a are on a straight line. A straight line is 180°.
   - S: Add the angles you know: 90° + 25°.
   - S: Take that from 180°.
   - S: So write a.
 - **exit-0** (pill): Find angle a. a = °
   - M: Draw a straight line on paper. Mark a point on it.
-  - M: Cut out paper angles of 65°. Put their corners on the point, side by side, along the line.
+  - M: Trace the 65° angle on paper. Cut it out.
+  - M: Put its corner on the point, with one side on the line.
   - M: The gap that is left is a.
   - S: 65° and a are on a straight line. A straight line is 180°.
   - S: Take 65° from 180°.
   - S: So write a.
 - **exit-1** (pill): Find angle a. a = °
   - M: Draw a straight line on paper. Mark a point on it.
-  - M: Cut out paper angles of 90° and 42°. Put their corners on the point, side by side, along the line.
+  - M: Trace the 90° and 42° angles on paper. Cut them out.
+  - M: Put their corners on the point, side by side, along the line.
   - M: The gap that is left is a.
+  - S: The square mark shows a right angle: 90°.
   - S: 90°, 42° and a are on a straight line. A straight line is 180°.
   - S: Add the angles you know: 90° + 42°.
   - S: Take that from 180°.
   - S: So write a.
+- **youdo-2** (line): ★ Circle the size of angle a. a) 25°b) 155°c) 335°
+  - M: Draw a straight line on paper. Mark a point on it.
+  - M: Trace the 25° angle on paper. Cut it out.
+  - M: Put its corner on the point, with one side on the line.
+  - M: The gap that is left is a.
+  - S: 25° and a are on a straight line. A straight line is 180°.
+  - S: Take 25° from 180°.
+  - S: So find a in the list. Circle it.
 - **youdo-4** (line): ★★ Find angle a. 35° + 60° = ° a = 180° − ° = °
   - M: Draw a straight line on paper. Mark a point on it.
-  - M: Cut out paper angles of 35° and 60°. Put their corners on the point, side by side, along the line.
+  - M: Trace the 35° and 60° angles on paper. Cut them out.
+  - M: Put their corners on the point, side by side, along the line.
   - M: The gap that is left is a.
   - S: 35°, 60° and a are on a straight line. A straight line is 180°.
   - S: Add the angles you know: 35° + 60°.
   - S: Take that from 180°.
   - S: So write a.
 - **youdo-5** (line): ★★ The 5 angles are equal. Find angle a. a = °
-  - M: Draw a straight line on paper. Mark a point on it.
-  - M: Cut out 5 paper angles, all the same size. Put their corners on the point, side by side, along the line.
-  - M: The 5 equal angles fill the line. Each one is a.
+  - M: Cut out half a paper circle.
+  - M: Fold it into 5 equal parts.
+  - M: Open it. The 5 equal angles fill the straight line. Each one is a.
   - S: a, a, a, a and a are on a straight line. A straight line is 180°.
   - S: 5 equal angles a share 180°. Divide 180° by 5.
   - S: So write a.
@@ -313,21 +390,25 @@
 ## g4-lengths-and-angles-in-shapes
 - **ido-1** (full): Find angle a. a = 90° − 35° = °
   - M: Cut out a paper rectangle. Its corner is a right angle.
-  - M: Cut out a paper angle of 35°. Put it in the corner, on one side.
+  - M: Trace the 35° angle on paper. Cut it out.
+  - M: Put it in the corner, on one side.
   - M: The part of the corner that is left is a.
-  - S: 35° and a fill the corner of the rectangle. The corner is a right angle: 90°.
+  - S: 35° and a fill the corner of the rectangle.
+  - S: The corner is a right angle: 90°.
   - S: Take 35° from 90°.
   - S: So write a.
 - **youdo-0** (line): ★ Find angle a. a = 90° − 60° = °
   - M: Cut out a paper rectangle. Its corner is a right angle.
-  - M: Cut out a paper angle of 60°. Put it in the corner, on one side.
+  - M: Trace the 60° angle on paper. Cut it out.
+  - M: Put it in the corner, on one side.
   - M: The part of the corner that is left is a.
   - S: 60° and a fill the corner of the rectangle. The corner is a right angle: 90°.
   - S: Take 60° from 90°.
   - S: So write a.
 - **exit-0** (pill): Find angle a. a = °
   - M: Cut out a paper rectangle. Its corner is a right angle.
-  - M: Cut out a paper angle of 28°. Put it in the corner, on one side.
+  - M: Trace the 28° angle on paper. Cut it out.
+  - M: Put it in the corner, on one side.
   - M: The part of the corner that is left is a.
   - S: 28° and a fill the corner of the rectangle. The corner is a right angle: 90°.
   - S: Take 28° from 90°.
@@ -340,7 +421,8 @@
   - M: Cut out a paper triangle like this one. Write 92°, 47° and x in its corners.
   - M: Tear off the 3 corners. Put them side by side, with their points together.
   - M: They make a straight line: 180°.
-  - S: 92°, 47° and x are the 3 angles of a triangle. The angles in a triangle add to 180°.
+  - S: 92°, 47° and x are the 3 angles of a triangle.
+  - S: The angles in a triangle add to 180°.
   - S: Add the angles you know: 92° + 47°.
   - S: Take that from 180°.
   - S: So write x.
@@ -348,7 +430,9 @@
   - M: Cut out a paper triangle like this one. Write 90°, 32° and p in its corners.
   - M: Tear off the 3 corners. Put them side by side, with their points together.
   - M: They make a straight line: 180°.
-  - S: 90°, 32° and p are the 3 angles of a triangle. The angles in a triangle add to 180°.
+  - S: The square mark shows a right angle: 90°.
+  - S: 90°, 32° and p are the 3 angles of a triangle.
+  - S: The angles in a triangle add to 180°.
   - S: Add the angles you know: 90° + 32°.
   - S: Take that from 180°.
   - S: So write p.
@@ -356,7 +440,8 @@
   - M: Cut out a paper triangle like this one. Write 65°, 45° and x in its corners.
   - M: Tear off the 3 corners. Put them side by side, with their points together.
   - M: They make a straight line: 180°.
-  - S: 65°, 45° and x are the 3 angles of a triangle. The angles in a triangle add to 180°.
+  - S: 65°, 45° and x are the 3 angles of a triangle.
+  - S: The angles in a triangle add to 180°.
   - S: Add the angles you know: 65° + 45°.
   - S: Take that from 180°.
   - S: So write x.
@@ -364,6 +449,7 @@
   - M: Cut out a paper triangle like this one. Write 90°, 28° and y in its corners.
   - M: Tear off the 3 corners. Put them side by side, with their points together.
   - M: They make a straight line: 180°.
+  - S: The square mark shows a right angle: 90°.
   - S: 90°, 28° and y are the 3 angles of a triangle. The angles in a triangle add to 180°.
   - S: Add the angles you know: 90° + 28°.
   - S: Take that from 180°.
@@ -396,6 +482,7 @@
   - M: Cut out a paper triangle like this one. Write 90°, a and a in its corners.
   - M: Tear off the 3 corners. Put them side by side, with their points together.
   - M: They make a straight line: 180°.
+  - S: The square mark shows a right angle: 90°.
   - S: 90°, a and a are the 3 angles of a triangle. The angles in a triangle add to 180°.
   - S: Take 90° from 180°.
   - S: 2 equal angles a share what is left. Divide it by 2.
@@ -412,6 +499,7 @@
   - M: Cut out a paper triangle like this one. Write 90°, 45° and c in its corners.
   - M: Tear off the 3 corners. Put them side by side, with their points together.
   - M: They make a straight line: 180°.
+  - S: The square mark shows a right angle: 90°.
   - S: 90°, 45° and c are the 3 angles of a triangle. The angles in a triangle add to 180°.
   - S: Add the angles you know: 90° + 45°.
   - S: Take that from 180°.
@@ -420,6 +508,7 @@
   - M: Cut out a paper triangle like this one. Write 90°, 37° and p in its corners.
   - M: Tear off the 3 corners. Put them side by side, with their points together.
   - M: They make a straight line: 180°.
+  - S: The square mark shows a right angle: 90°.
   - S: 90°, 37° and p are the 3 angles of a triangle. The angles in a triangle add to 180°.
   - S: Add the angles you know: 90° + 37°.
   - S: Take that from 180°.
@@ -428,9 +517,12 @@
 ## g5-angles-in-a-triangle-missing-angles
 - **pre-0** (quick): 137° and d are on a straight line. Find d.
   - S: A straight line is 180°. Take 137° from 180°.
+- **pre-2** (quick): A triangle has 50° and 70°. Find x.
+  - S: The angles in a triangle add to 180°. Take 50° and 70° from 180°.
 - **exit-0** (pill): Find d. Write the reason. d = ° because angles on a straight add to 180°.
   - M: Draw a straight line on paper. Mark a point on it.
-  - M: Cut out paper angles of 137°. Put their corners on the point, side by side, along the line.
+  - M: Trace the 137° angle on paper. Cut it out.
+  - M: Put its corner on the point, with one side on the line.
   - M: The gap that is left is d.
   - S: 137° and d are on a straight line. A straight line is 180°.
   - S: Take 137° from 180°.
@@ -446,80 +538,121 @@
 
 ## g5-angles-in-a-triangle-special-cases
 - **ido-0** (full): The triangle is equilateral. Find angle a. a = 180° ÷ 3 = °
-  - M: Cut out a paper triangle like this one. Write a, a and a in its corners.
-  - M: Tear off the 3 corners. Put them side by side, with their points together.
+  - M: Cut out a paper triangle like this one.
+  - M: Tear off the 3 corners. Put them on top of each other. They are the same size.
+  - M: Put them side by side, with their points together.
   - M: They make a straight line: 180°.
-  - S: a, a and a are the 3 angles of a triangle. The angles in a triangle add to 180°.
+  - S: The triangle is equilateral. Its 3 angles are equal.
+  - S: The angles in a triangle add to 180°.
   - S: 3 equal angles a share 180°. Divide 180° by 3.
   - S: So write a.
 - **ido-1** (full): The triangle is isosceles. Find angle a. 180° − 40° = ° a = ° ÷ 2 = °
-  - M: Cut out a paper triangle like this one. Fold it in half: the 2 bottom angles fit on top of each other.
-  - M: Tear off the 3 corners. Put them side by side on a straight line: 180°.
-  - S: The triangle is isosceles: the marks show 2 equal sides. The 2 angles at the bottom are equal. The angles in a triangle add to 180°.
-  - S: Take 40° from 180°.
+  - M: Cut out a paper triangle like this one.
+  - M: Fold it in half. The 2 bottom angles fit on top of each other.
+  - M: Tear off the 3 corners. Put them side by side on a straight line.
+  - M: They make a straight line: 180°.
+  - S: The triangle is isosceles. The marks show 2 equal sides.
+  - S: The 2 angles at the bottom are equal.
+  - S: The 3 angles add to 180°. Take 40° from 180°.
   - S: The 2 bottom angles share what is left. Divide it by 2.
   - S: So write a.
 - **ido-2** (full): The triangle is isosceles. Find angle a. a = 180° − 65° − 65° = °
-  - M: Cut out a paper triangle like this one. Fold it in half: the 2 bottom angles fit on top of each other.
-  - M: Tear off the 3 corners. Put them side by side on a straight line: 180°.
-  - S: The triangle is isosceles: the marks show 2 equal sides. The 2 angles at the bottom are equal. The angles in a triangle add to 180°.
+  - M: Cut out a paper triangle like this one.
+  - M: Fold it in half. The 2 bottom angles fit on top of each other.
+  - M: Tear off the 3 corners. Put them side by side on a straight line.
+  - M: They make a straight line: 180°.
+  - S: The triangle is isosceles. The marks show 2 equal sides.
+  - S: The 2 angles at the bottom are equal.
   - S: The other bottom angle is 65° too.
-  - S: Take 65° and 65° from 180°.
+  - S: The 3 angles add to 180°. Take 65° and 65° from 180°.
   - S: So write a.
 - **wedo-0** (full): The triangle is isosceles. Find angle a. a = (180° − 100°) ÷ 2 = °
-  - M: Cut out a paper triangle like this one. Fold it in half: the 2 bottom angles fit on top of each other.
-  - M: Tear off the 3 corners. Put them side by side on a straight line: 180°.
-  - S: The triangle is isosceles: the marks show 2 equal sides. The 2 angles at the bottom are equal. The angles in a triangle add to 180°.
-  - S: Take 100° from 180°.
+  - M: Cut out a paper triangle like this one.
+  - M: Fold it in half. The 2 bottom angles fit on top of each other.
+  - M: Tear off the 3 corners. Put them side by side on a straight line.
+  - M: They make a straight line: 180°.
+  - S: The triangle is isosceles. The marks show 2 equal sides.
+  - S: The 2 angles at the bottom are equal.
+  - S: The 3 angles add to 180°. Take 100° from 180°.
   - S: The 2 bottom angles share what is left. Divide it by 2.
   - S: So write a.
 - **wedo-1** (line): The triangle is isosceles. Find angle a. a = °
-  - M: Cut out a paper triangle like this one. Fold it in half: the 2 bottom angles fit on top of each other.
-  - M: Tear off the 3 corners. Put them side by side on a straight line: 180°.
-  - S: The triangle is isosceles: the marks show 2 equal sides. The 2 angles at the bottom are equal. The angles in a triangle add to 180°.
+  - M: Cut out a paper triangle like this one.
+  - M: Fold it in half. The 2 bottom angles fit on top of each other.
+  - M: Tear off the 3 corners. Put them side by side on a straight line.
+  - M: They make a straight line: 180°.
+  - S: The triangle is isosceles. The marks show 2 equal sides.
+  - S: The 2 angles at the bottom are equal.
   - S: The other bottom angle is 75° too.
-  - S: Take 75° and 75° from 180°.
+  - S: The 3 angles add to 180°. Take 75° and 75° from 180°.
   - S: So write a.
 - **wedo-3** (line): The triangle is isosceles with a right angle. Find angle a. a = (180° − 90°) ÷ 2 = °
-  - M: Cut out a paper triangle like this one. Fold it in half: the 2 bottom angles fit on top of each other.
-  - M: Tear off the 3 corners. Put them side by side on a straight line: 180°.
-  - S: The triangle is isosceles: the marks show 2 equal sides. The 2 angles at the bottom are equal. The angles in a triangle add to 180°.
-  - S: Take 90° (the right angle) from 180°.
+  - M: Cut out a paper triangle like this one.
+  - M: Fold it in half. The 2 bottom angles fit on top of each other.
+  - M: Tear off the 3 corners. Put them side by side on a straight line.
+  - M: They make a straight line: 180°.
+  - S: The triangle is isosceles. The marks show 2 equal sides.
+  - S: The 2 angles at the bottom are equal.
+  - S: The 3 angles add to 180°. Take the right angle, 90°, from 180°.
   - S: The 2 bottom angles share what is left. Divide it by 2.
   - S: So write a.
 - **youdo-1** (line): ★ The triangle is isosceles. Find angle a. a = (180° − 20°) ÷ 2 = °
-  - M: Cut out a paper triangle like this one. Fold it in half: the 2 bottom angles fit on top of each other.
-  - M: Tear off the 3 corners. Put them side by side on a straight line: 180°.
-  - S: The triangle is isosceles: the marks show 2 equal sides. The 2 angles at the bottom are equal. The angles in a triangle add to 180°.
-  - S: Take 20° from 180°.
+  - M: Cut out a paper triangle like this one.
+  - M: Fold it in half. The 2 bottom angles fit on top of each other.
+  - M: Tear off the 3 corners. Put them side by side on a straight line.
+  - M: They make a straight line: 180°.
+  - S: The triangle is isosceles. The marks show 2 equal sides.
+  - S: The 2 angles at the bottom are equal.
+  - S: The 3 angles add to 180°. Take 20° from 180°.
   - S: The 2 bottom angles share what is left. Divide it by 2.
   - S: So write a.
 - **youdo-3** (line): ★★ The triangle is isosceles. Find angle a. a = °
-  - M: Cut out a paper triangle like this one. Fold it in half: the 2 bottom angles fit on top of each other.
-  - M: Tear off the 3 corners. Put them side by side on a straight line: 180°.
-  - S: The triangle is isosceles: the marks show 2 equal sides. The 2 angles at the bottom are equal. The angles in a triangle add to 180°.
-  - S: Take 56° from 180°.
+  - M: Cut out a paper triangle like this one.
+  - M: Fold it in half. The 2 bottom angles fit on top of each other.
+  - M: Tear off the 3 corners. Put them side by side on a straight line.
+  - M: They make a straight line: 180°.
+  - S: The triangle is isosceles. The marks show 2 equal sides.
+  - S: The 2 angles at the bottom are equal.
+  - S: The 3 angles add to 180°. Take 56° from 180°.
   - S: The 2 bottom angles share what is left. Divide it by 2.
   - S: So write a.
 - **exit-0** (pill): The triangle is isosceles. Find angle a. a = °
-  - M: Cut out a paper triangle like this one. Fold it in half: the 2 bottom angles fit on top of each other.
-  - M: Tear off the 3 corners. Put them side by side on a straight line: 180°.
-  - S: The triangle is isosceles: the marks show 2 equal sides. The 2 angles at the bottom are equal. The angles in a triangle add to 180°.
-  - S: Take 50° from 180°.
+  - M: Cut out a paper triangle like this one.
+  - M: Fold it in half. The 2 bottom angles fit on top of each other.
+  - M: Tear off the 3 corners. Put them side by side on a straight line.
+  - M: They make a straight line: 180°.
+  - S: The triangle is isosceles. The marks show 2 equal sides.
+  - S: The 2 angles at the bottom are equal.
+  - S: The 3 angles add to 180°. Take 50° from 180°.
   - S: The 2 bottom angles share what is left. Divide it by 2.
   - S: So write a.
+- **exit-1** (pill): A triangle is equilateral. Find the size of each angle. Each angle is °.
+  - M: Cut out a paper equilateral triangle.
+  - M: Tear off the 3 corners. Put them on top of each other. They are the same size.
+  - M: Put them side by side, with their points together.
+  - M: They make a straight line: 180°.
+  - S: The triangle is equilateral. Its 3 angles are equal.
+  - S: The angles in a triangle add to 180°.
+  - S: 3 equal angles share 180°. Divide 180° by 3.
+  - S: So write the size of each angle.
 - **youdo-2** (line): ★ The triangle is isosceles. Find angle a. a = 180° − 35° − 35° = °
-  - M: Cut out a paper triangle like this one. Fold it in half: the 2 bottom angles fit on top of each other.
-  - M: Tear off the 3 corners. Put them side by side on a straight line: 180°.
-  - S: The triangle is isosceles: the marks show 2 equal sides. The 2 angles at the bottom are equal. The angles in a triangle add to 180°.
+  - M: Cut out a paper triangle like this one.
+  - M: Fold it in half. The 2 bottom angles fit on top of each other.
+  - M: Tear off the 3 corners. Put them side by side on a straight line.
+  - M: They make a straight line: 180°.
+  - S: The triangle is isosceles. The marks show 2 equal sides.
+  - S: The 2 angles at the bottom are equal.
   - S: The other bottom angle is 35° too.
-  - S: Take 35° and 35° from 180°.
+  - S: The 3 angles add to 180°. Take 35° and 35° from 180°.
   - S: So write a.
 - **youdo-5** (line): ★★ The triangle is isosceles with a right angle. Find angle a. a = °
-  - M: Cut out a paper triangle like this one. Fold it in half: the 2 bottom angles fit on top of each other.
-  - M: Tear off the 3 corners. Put them side by side on a straight line: 180°.
-  - S: The triangle is isosceles: the marks show 2 equal sides. The 2 angles at the bottom are equal. The angles in a triangle add to 180°.
-  - S: Take 90° (the right angle) from 180°.
+  - M: Cut out a paper triangle like this one.
+  - M: Fold it in half. The 2 bottom angles fit on top of each other.
+  - M: Tear off the 3 corners. Put them side by side on a straight line.
+  - M: They make a straight line: 180°.
+  - S: The triangle is isosceles. The marks show 2 equal sides.
+  - S: The 2 angles at the bottom are equal.
+  - S: The 3 angles add to 180°. Take the right angle, 90°, from 180°.
   - S: The 2 bottom angles share what is left. Divide it by 2.
   - S: So write a.
 
@@ -528,14 +661,16 @@
   - S: The angles in a triangle add to 180°. Take 50° and 60° from 180°.
 - **wedo-2** (line): A pentagon has angles 96°, 128°, 135°, 109° and p. Find p. p = °
   - M: Draw the pentagon on paper. From one corner, draw lines to the other corners.
-  - M: Count the triangles: 3. Each triangle has 180°.
-  - S: A pentagon has 5 angles. It splits into 3 triangles. Its angles add to 3 × 180° = 540°.
+  - M: Count the triangles: 3. The angles in each triangle add to 180°.
+  - S: A pentagon splits into 3 triangles.
+  - S: 3 × 180° = 540°. The 5 angles add to 540°.
   - S: Add the angles you know: 96° + 128° + 135° + 109°.
   - S: Take that from 540°.
   - S: So write p.
 - **youdo-6** (line): ★★★ A square and 2 equilateral triangles meet at a point. Find angle x. 360° − ° = °
   - M: Mark a point on paper.
-  - M: Cut out paper angles of 60°, 90° and 60°. Put their corners on the point, side by side.
+  - M: Cut out a paper square and 2 paper equilateral triangles.
+  - M: Put a corner of each one on the point, side by side.
   - M: The gap that is left, all the way around, is x.
   - S: 60°, 90°, 60° and x go all the way around a point. A full turn is 360°.
   - S: Add the angles you know: 60° + 90° + 60°.
@@ -543,8 +678,9 @@
   - S: So write x.
 - **youdo-4** (line): ★★ Find angle q. The 5 angles sum to °. 720° − ° = °
   - M: Draw the hexagon on paper. From one corner, draw lines to the other corners.
-  - M: Count the triangles: 4. Each triangle has 180°.
-  - S: A hexagon has 6 angles. It splits into 4 triangles. Its angles add to 4 × 180° = 720°.
+  - M: Count the triangles: 4. The angles in each triangle add to 180°.
+  - S: A hexagon splits into 4 triangles.
+  - S: 4 × 180° = 720°. The 6 angles add to 720°.
   - S: Add the angles you know: 111° + 147° + 82° + 140° + 132°.
   - S: Take that from 720°.
   - S: So write q.
@@ -556,7 +692,8 @@
   - M: Cut out a paper quadrilateral like this one. Write 90°, 90°, 105° and x in its corners.
   - M: Tear off the 4 corners. Put them side by side, with their points together.
   - M: They go all the way around: 360°.
-  - S: 90°, 90°, 105° and x are the 4 angles of a quadrilateral. They add to 360°.
+  - S: 90°, 90°, 105° and x are the 4 angles of a quadrilateral.
+  - S: The angles in a quadrilateral add to 360°.
   - S: Add the angles you know: 90° + 90° + 105°.
   - S: Take that from 360°.
   - S: So write x.
@@ -564,7 +701,8 @@
   - M: Cut out a paper quadrilateral like this one. Write 87°, 113°, 91° and y in its corners.
   - M: Tear off the 4 corners. Put them side by side, with their points together.
   - M: They go all the way around: 360°.
-  - S: 87°, 113°, 91° and y are the 4 angles of a quadrilateral. They add to 360°.
+  - S: 87°, 113°, 91° and y are the 4 angles of a quadrilateral.
+  - S: The angles in a quadrilateral add to 360°.
   - S: Add the angles you know: 87° + 113° + 91°.
   - S: Take that from 360°.
   - S: So write y.
@@ -572,7 +710,7 @@
   - M: Cut out a paper quadrilateral like this one. Write 80°, 100°, 100° and x in its corners.
   - M: Tear off the 4 corners. Put them side by side, with their points together.
   - M: They go all the way around: 360°.
-  - S: 80°, 100°, 100° and x are the 4 angles of a quadrilateral. They add to 360°.
+  - S: 80°, 100°, 100° and x are the 4 angles of a quadrilateral. The angles in a quadrilateral add to 360°.
   - S: Add the angles you know: 80° + 100° + 100°.
   - S: Take that from 360°.
   - S: So write x.
@@ -580,7 +718,7 @@
   - M: Cut out a paper quadrilateral like this one. Write 90°, 63°, 90° and a in its corners.
   - M: Tear off the 4 corners. Put them side by side, with their points together.
   - M: They go all the way around: 360°.
-  - S: 90°, 63°, 90° and a are the 4 angles of a quadrilateral. They add to 360°.
+  - S: 90°, 63°, 90° and a are the 4 angles of a quadrilateral. The angles in a quadrilateral add to 360°.
   - S: Add the angles you know: 90° + 63° + 90°.
   - S: Take that from 360°.
   - S: So write a.
@@ -588,7 +726,7 @@
   - M: Cut out a paper quadrilateral like this one. Write 70°, 110°, 80° and x in its corners.
   - M: Tear off the 4 corners. Put them side by side, with their points together.
   - M: They go all the way around: 360°.
-  - S: 70°, 110°, 80° and x are the 4 angles of a quadrilateral. They add to 360°.
+  - S: 70°, 110°, 80° and x are the 4 angles of a quadrilateral. The angles in a quadrilateral add to 360°.
   - S: Add the angles you know: 70° + 110° + 80°.
   - S: Take that from 360°.
   - S: So write x.
@@ -596,7 +734,7 @@
   - M: Cut out a paper quadrilateral like this one. Write 57°, 123°, 123° and b in its corners.
   - M: Tear off the 4 corners. Put them side by side, with their points together.
   - M: They go all the way around: 360°.
-  - S: 57°, 123°, 123° and b are the 4 angles of a quadrilateral. They add to 360°.
+  - S: 57°, 123°, 123° and b are the 4 angles of a quadrilateral. The angles in a quadrilateral add to 360°.
   - S: Add the angles you know: 57° + 123° + 123°.
   - S: Take that from 360°.
   - S: So write b.
@@ -604,7 +742,7 @@
   - M: Cut out a paper quadrilateral like this one. Write 45°, 135°, 135° and c in its corners.
   - M: Tear off the 4 corners. Put them side by side, with their points together.
   - M: They go all the way around: 360°.
-  - S: 45°, 135°, 135° and c are the 4 angles of a quadrilateral. They add to 360°.
+  - S: 45°, 135°, 135° and c are the 4 angles of a quadrilateral. The angles in a quadrilateral add to 360°.
   - S: Add the angles you know: 45° + 135° + 135°.
   - S: Take that from 360°.
   - S: So write c.
@@ -612,7 +750,7 @@
   - M: Cut out a paper quadrilateral like this one. Write 156°, 64°, 43° and a in its corners.
   - M: Tear off the 4 corners. Put them side by side, with their points together.
   - M: They go all the way around: 360°.
-  - S: 156°, 64°, 43° and a are the 4 angles of a quadrilateral. They add to 360°.
+  - S: 156°, 64°, 43° and a are the 4 angles of a quadrilateral. The angles in a quadrilateral add to 360°.
   - S: Add the angles you know: 156° + 64° + 43°.
   - S: Take that from 360°.
   - S: So write a.
@@ -620,7 +758,7 @@
   - M: Cut out a paper quadrilateral like this one. Write 90°, 90°, 130° and x in its corners.
   - M: Tear off the 4 corners. Put them side by side, with their points together.
   - M: They go all the way around: 360°.
-  - S: 90°, 90°, 130° and x are the 4 angles of a quadrilateral. They add to 360°.
+  - S: 90°, 90°, 130° and x are the 4 angles of a quadrilateral. The angles in a quadrilateral add to 360°.
   - S: Add the angles you know: 90° + 90° + 130°.
   - S: Take that from 360°.
   - S: So write x.
@@ -628,7 +766,7 @@
   - M: Cut out a paper quadrilateral like this one. Write 85°, 95°, 120° and x in its corners.
   - M: Tear off the 4 corners. Put them side by side, with their points together.
   - M: They go all the way around: 360°.
-  - S: 85°, 95°, 120° and x are the 4 angles of a quadrilateral. They add to 360°.
+  - S: 85°, 95°, 120° and x are the 4 angles of a quadrilateral. The angles in a quadrilateral add to 360°.
   - S: Add the angles you know: 85° + 95° + 120°.
   - S: Take that from 360°.
   - S: So write x.
@@ -636,29 +774,36 @@
 ## g5-calculate-angles
 - **ido-0** (full): Find a. a = °
   - M: Fold a sheet of paper twice to make a square corner: a right angle.
-  - M: Cut out a paper angle of 23°. Put it in the corner, on one side.
+  - M: Trace the 23° angle on paper. Cut it out.
+  - M: Put it in the corner, on one side.
   - M: The part of the corner that is left is a.
-  - S: 23° and a make a right angle. A right angle is 90°.
+  - S: 23° and a make a right angle.
+  - S: A right angle is 90°.
   - S: Take 23° from 90°.
   - S: So write a.
 - **ido-1** (full): Find a. a = °
   - M: Draw a straight line on paper. Mark a point on it.
-  - M: Cut out paper angles of 98°. Put their corners on the point, side by side, along the line.
+  - M: Trace the 98° angle on paper. Cut it out.
+  - M: Put its corner on the point, with one side on the line.
   - M: The gap that is left is a.
-  - S: 98° and a are on a straight line. A straight line is 180°.
+  - S: 98° and a are on a straight line.
+  - S: A straight line is 180°.
   - S: Take 98° from 180°.
   - S: So write a.
 - **ido-2** (full): Find a. a = °
   - M: Mark a point on paper.
-  - M: Cut out paper angles of 162° and 113°. Put their corners on the point, side by side.
+  - M: Trace the 162° and 113° angles on paper. Cut them out.
+  - M: Put their corners on the point, side by side.
   - M: The gap that is left, all the way around, is a.
-  - S: 162°, 113° and a go all the way around a point. A full turn is 360°.
+  - S: 162°, 113° and a go all the way around a point.
+  - S: A full turn is 360°.
   - S: Add the angles you know: 162° + 113°.
   - S: Take that from 360°.
   - S: So write a.
 - **wedo-1** (line): Find a. a = °
   - M: Draw a straight line on paper. Mark a point on it.
-  - M: Cut out paper angles of 35° and 70°. Put their corners on the point, side by side, along the line.
+  - M: Trace the 35° and 70° angles on paper. Cut them out.
+  - M: Put their corners on the point, side by side, along the line.
   - M: The gap that is left is a.
   - S: 35°, 70° and a are on a straight line. A straight line is 180°.
   - S: Add the angles you know: 35° + 70°.
@@ -666,36 +811,42 @@
   - S: So write a.
 - **wedo-2** (line): Find a. a = °
   - M: Mark a point on paper.
-  - M: Cut out paper angles of 90° and 125°. Put their corners on the point, side by side.
+  - M: Trace the 90° and 125° angles on paper. Cut them out.
+  - M: Put their corners on the point, side by side.
   - M: The gap that is left, all the way around, is a.
+  - S: The square mark shows a right angle: 90°.
   - S: 90°, 125° and a go all the way around a point. A full turn is 360°.
   - S: Add the angles you know: 90° + 125°.
   - S: Take that from 360°.
   - S: So write a.
 - **wedo-3** (line): The whole angle is 155°. Find a. a = °
-  - M: Cut out a paper angle of 155°: the whole angle.
-  - M: Cut out a paper angle of 75°. Put it on the whole angle, on one side.
+  - M: Trace the whole angle on paper. Cut it out.
+  - M: Trace the 75° part on paper. Cut it out.
+  - M: Put it on the whole angle, on one side.
   - M: The part that is not covered is a.
   - S: 75° and a make the whole angle. The whole angle is 155°.
   - S: Take 75° from 155°.
   - S: So write a.
 - **youdo-0** (line): ★ Find a. a = °
   - M: Fold a sheet of paper twice to make a square corner: a right angle.
-  - M: Cut out a paper angle of 62°. Put it in the corner, on one side.
+  - M: Trace the 62° angle on paper. Cut it out.
+  - M: Put it in the corner, on one side.
   - M: The part of the corner that is left is a.
   - S: 62° and a make a right angle. A right angle is 90°.
   - S: Take 62° from 90°.
   - S: So write a.
 - **youdo-1** (line): ★ Find a. a = °
   - M: Draw a straight line on paper. Mark a point on it.
-  - M: Cut out paper angles of 47°. Put their corners on the point, side by side, along the line.
+  - M: Trace the 47° angle on paper. Cut it out.
+  - M: Put its corner on the point, with one side on the line.
   - M: The gap that is left is a.
   - S: 47° and a are on a straight line. A straight line is 180°.
   - S: Take 47° from 180°.
   - S: So write a.
 - **youdo-3** (line): ★★ Find a. a = °
   - M: Mark a point on paper.
-  - M: Cut out paper angles of 130° and 120°. Put their corners on the point, side by side.
+  - M: Trace the 130° and 120° angles on paper. Cut them out.
+  - M: Put their corners on the point, side by side.
   - M: The gap that is left, all the way around, is a.
   - S: 130°, 120° and a go all the way around a point. A full turn is 360°.
   - S: Add the angles you know: 130° + 120°.
@@ -703,29 +854,33 @@
   - S: So write a.
 - **exit-0** (pill): Find a. a = °
   - M: Draw a straight line on paper. Mark a point on it.
-  - M: Cut out paper angles of 58°. Put their corners on the point, side by side, along the line.
+  - M: Trace the 58° angle on paper. Cut it out.
+  - M: Put its corner on the point, with one side on the line.
   - M: The gap that is left is a.
   - S: 58° and a are on a straight line. A straight line is 180°.
   - S: Take 58° from 180°.
   - S: So write a.
 - **youdo-4** (line): ★★ Find a. a = °
   - M: Draw a straight line on paper. Mark a point on it.
-  - M: Cut out paper angles of 28° and 72°. Put their corners on the point, side by side, along the line.
+  - M: Trace the 28° and 72° angles on paper. Cut them out.
+  - M: Put their corners on the point, side by side, along the line.
   - M: The gap that is left is a.
   - S: 28°, 72° and a are on a straight line. A straight line is 180°.
   - S: Add the angles you know: 28° + 72°.
   - S: Take that from 180°.
   - S: So write a.
 - **youdo-5** (line): ★★ The whole angle is 70°. Find a. a = °
-  - M: Cut out a paper angle of 70°: the whole angle.
-  - M: Cut out a paper angle of 30°. Put it on the whole angle, on one side.
+  - M: Trace the whole angle on paper. Cut it out.
+  - M: Trace the 30° part on paper. Cut it out.
+  - M: Put it on the whole angle, on one side.
   - M: The part that is not covered is a.
   - S: 30° and a make the whole angle. The whole angle is 70°.
   - S: Take 30° from 70°.
   - S: So write a.
 - **exit-1** (line): Find a. a = °
   - M: Mark a point on paper.
-  - M: Cut out paper angles of 150° and 115°. Put their corners on the point, side by side.
+  - M: Trace the 150° and 115° angles on paper. Cut them out.
+  - M: Put their corners on the point, side by side.
   - M: The gap that is left, all the way around, is a.
   - S: 150°, 115° and a go all the way around a point. A full turn is 360°.
   - S: Add the angles you know: 150° + 115°.
@@ -737,7 +892,8 @@
   - S: A straight line is 180°. Take 70° from 180°.
 - **youdo-2** (line): ★ Find a. a = °
   - M: Draw a straight line on paper. Mark a point on it.
-  - M: Cut out paper angles of 30°. Put their corners on the point, side by side, along the line.
+  - M: Trace the 30° angle on paper. Cut it out.
+  - M: Put its corner on the point, with one side on the line.
   - M: The gap that is left is a.
   - S: 30° and a are on a straight line. A straight line is 180°.
   - S: Take 30° from 180°.

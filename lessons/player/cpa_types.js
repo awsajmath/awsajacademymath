@@ -9540,7 +9540,7 @@
         if (S.unit) b += txt(tx, Yt(n) - 44, S.unit, { size: 22, fill: '#555' });
         return svg(300, yB + 40, defs + b);
       }
-      const sp = Math.max(24, Math.min(48, 400 / n)), H = n * sp, x0 = 160, y0 = 34 + H, W = 220, Y = k => y0 - k * sp, dots = sp < 34;
+      const sp = Math.max(24, Math.min(48, 400 / n)), H = n * sp, x0 = 160, y0 = 34 + H, W = 220, Y = k => y0 - k * sp, dots = sp < 34 || !!jumps && jumps[1] - jumps[0] >= 6;
       if (S.f != null && !o.hide) s += `<rect x="${x0}" y="${Y(S.f)}" width="${W}" height="${S.f * sp}" fill="#9fd0f2"/><line x1="${x0}" x2="${x0 + W}" y1="${Y(S.f)}" y2="${Y(S.f)}" stroke="#2f7fc0" stroke-width="3"/>`;
       s += `<path d="M${x0 - 8} ${Y(n) - 22}L${x0} ${Y(n) - 8}L${x0} ${y0}L${x0 + W} ${y0}L${x0 + W} ${Y(n) - 14}" fill="none" stroke="${INK}" stroke-width="4"/>`;
       for (let k = S.zero ? 1 : 0; k <= n; k++) s += `<line x1="${x0}" x2="${x0 + (big(k) ? 40 : 22)}" y1="${Y(k)}" y2="${Y(k)}" stroke="${INK}" stroke-width="${big(k) ? 3 : 2}"/>`;
@@ -9637,7 +9637,7 @@
     const units = new Set(Object.values(S.labs).filter(l => !l.virt).map(l => l.u || S.unit)), kgS = units.has('kg'), massS = kgS || units.has('g');
     const thing = S.orient === 'dial' || (S.orient === 'h' && !S.thermo && massS) ? 'kitchen scale' : S.orient === 'v' ? (/beaker/i.test(w) ? 'beaker' : 'measuring jug') : S.thermo ? 'thermometer' : 'scale';
     const ptrW = { pointer: 'the pointer', water: 'the top of the water', bar: 'the end of the red bar', arrow: 'the arrow' }[S.ptr], PtrW = ptrW.charAt(0).toUpperCase() + ptrW.slice(1);
-    const virt = !!S.labs[ka].virt, pairTxt = virt ? `Find 0 at the bottom of the jug and the first labeled mark, ${lab(kb)}.` : `Find 2 labeled marks: ${lab(ka)} and ${lab(kb)}.`;
+    const virt = !!S.labs[ka].virt, pairTxt = virt ? (ks.some(k => k > ka && k < kb) ? `Find 0 at the bottom of the jug and the labeled mark ${lab(kb)}.` : `Find 0 at the bottom of the jug and the first labeled mark, ${lab(kb)}.`) : `Find 2 labeled marks: ${lab(ka)} and ${lab(kb)}.`;
     const stepTxt = gap === 1 ? `Every mark has a label. 1 step goes from ${lab(ka)} to ${lab(kb)}.` : `From ${lab(ka)} to ${lab(kb)} there are ${gap} small steps.`;
     const pairPic = hide => () => rsPic(S, { hide, ring: [ka, kb] }), stepPic = hide => () => rsPic(S, { hide, ring: [ka, kb], jumps: [ka, kb] });
     // step 1: the 2 labeled marks, then the small steps between them (2 steps in full mode)
@@ -9669,7 +9669,8 @@
     const soTxt = circ ? `Find the ${what} in the list. Circle it.` : blankInt ? `Write what 1 ${iw} is worth. Then write the ${what}.` : blanks ? `Write the ${what} in ${/kg/.test(blanks) ? 'kilograms and grams' : 'liters and milliliters'}.` : `Write the ${what}.`;
     // halfway: between 2 labeled marks next to each other (form a), or past the last mark counted (half a step)
     const nx0 = ks.find(k => k > k0), cHalf = /halfway between (\d[\d,]*)\D{0,4} and (\d[\d,]*)/i.exec(cardT), cv = x => +String(x).replace(/,/g, '') * (V.k > 1 && !/\d{3}/.test(x) ? V.k : 1);
-    const formA = !back && halfStep && !blankInt && nx0 != null && S.f * 2 === k0 + nx0 && !S.labs[k0].virt && (nx0 - k0 === 1 || (!!cHalf && cv(cHalf[1]) === V.v[k0] && cv(cHalf[2]) === V.v[nx0]));
+    const formA = !back && !blankInt && nx0 != null && S.f * 2 === k0 + nx0 && !S.labs[k0].virt && (halfStep && (nx0 - k0 === 1 || (!!cHalf && cv(cHalf[1]) === V.v[k0] && cv(cHalf[2]) === V.v[nx0]))
+      || !halfStep && nx0 - k0 === 2 && (half ? true : G !== 'G1' && /\bread halfway\b/i.test(card.tp || '')));   // on the middle mark between 2 labels: halfway when the card says so
     const stW = blankInt ? '1 step' : uu(F(st)), startW = S.labs[k0].virt ? '0, the bottom of the jug' : back ? (S.orient === 'h' ? `${lab(k0)}. ${PtrW} is to the left of ${lab(k0)}` : `${lab(k0)}, the labeled mark above ${ptrW}`) : `${lab(k0)}, the last labeled mark before ${ptrW}`;
     const after = !back && cnt > 0 && !ks.some(k => k > k0) ? ` The steps after ${lab(k0)} are the same size.` : '';
     const by = blankInt ? 'one step at a time' : `in steps of ${uu(F(st))}`;
@@ -10196,18 +10197,22 @@
   // the drawing: segments, angles [{V, s, sp, r, col, lab, lx, ly, right, fill, dash}], gold total {line:[p,q]} | {circle:{V,r}} | {arc:{V,s,sp,r}} | {mark:{V,s,r}}
   function maDraw(D) {
     const pts = D.segs.flatMap(g => [g.p, g.q]).concat(D.secs.filter(a => a.lx != null).map(a => [a.lx, a.ly]));
+    if (D.gold && D.gold.arc && D.gold.arc.lx != null) pts.push([D.gold.arc.lx, D.gold.arc.ly]);
     D.secs.forEach(a => { for (let k = 0; k <= 8; k++) { const t = (a.s + a.sp * k / 8) * Math.PI / 180; pts.push([a.V[0] + a.r * Math.cos(t), a.V[1] - a.r * Math.sin(t)]); } });
     if (D.gold && D.gold.circle) { const c = D.gold.circle; pts.push([c.V[0] - c.r, c.V[1] - c.r], [c.V[0] + c.r, c.V[1] + c.r]); }
     if (D.gold && D.gold.arc) { const c = D.gold.arc; for (let k = 0; k <= 12; k++) { const t = (c.s + c.sp * k / 12) * Math.PI / 180; pts.push([c.V[0] + c.r * Math.cos(t), c.V[1] - c.r * Math.sin(t)]); } }
     const x0 = Math.min(...pts.map(p => p[0])) - 34, x1 = Math.max(...pts.map(p => p[0])) + 34, y0 = Math.min(...pts.map(p => p[1])) - 30, y1 = Math.max(...pts.map(p => p[1])) + 30;
-    const k = Math.min(520 / (x1 - x0), 340 / (y1 - y0), 1.6), X = x => (x - x0) * k, Y = y => (y - y0) * k, W = Math.round((x1 - x0) * k), H0 = Math.round((y1 - y0) * k);
+    const k = Math.min(520 / (x1 - x0), 420 / (y1 - y0), 1.6), X = x => (x - x0) * k, Y = y => (y - y0) * k, W = Math.round((x1 - x0) * k), H0 = Math.round((y1 - y0) * k);
     const P = (V, r, a) => [X(V[0]) + r * k * Math.cos(a * Math.PI / 180), Y(V[1]) - r * k * Math.sin(a * Math.PI / 180)];
     const arcD = (V, r, s, sp) => { const a = P(V, r, s), b = P(V, r, s + sp); return `M${a[0].toFixed(1)} ${a[1].toFixed(1)}A${(r * k).toFixed(1)} ${(r * k).toFixed(1)} 0 ${sp > 180 ? 1 : 0} 0 ${b[0].toFixed(1)} ${b[1].toFixed(1)}`; };
     let s = '';
     D.secs.forEach(a => { if (!a.fill) return; const c = [X(a.V[0]), Y(a.V[1])];
       s += a.sp >= 359 ? `<circle cx="${c[0]}" cy="${c[1]}" r="${a.r * k}" fill="${a.fill}"/>` : `<path d="M${c[0].toFixed(1)} ${c[1].toFixed(1)}L${arcD(a.V, a.r, a.s, a.sp).slice(1)}Z" fill="${a.fill}" stroke="${a.dash ? MUTE : 'none'}" stroke-width="2" ${a.dash ? 'stroke-dasharray="6 4"' : ''}/>`; });
     if (D.gold && D.gold.circle) { const c = D.gold.circle; s += `<circle cx="${X(c.V[0])}" cy="${Y(c.V[1])}" r="${c.r * k}" fill="none" stroke="${GOLD}" stroke-width="4" stroke-dasharray="9 6"/>`; }
-    if (D.gold && D.gold.arc) { const c = D.gold.arc; s += `<path d="${arcD(c.V, c.r, c.s, c.sp)}" fill="none" stroke="${GOLD}" stroke-width="4" stroke-dasharray="9 6"/>`; }
+    if (D.gold && D.gold.arc) { const c = D.gold.arc; s += `<path d="${arcD(c.V, c.r, c.s, c.sp)}" fill="none" stroke="${GOLD}" stroke-width="4" stroke-dasharray="9 6"/>`;
+      if (c.lab && c.lx != null) s += txt(X(c.lx), Y(c.ly), c.lab, { size: 30, w: 800, fill: '#8A5A00' }); }
+    (D.diag || []).forEach(g => { s += `<line x1="${X(g.p[0]).toFixed(1)}" y1="${Y(g.p[1]).toFixed(1)}" x2="${X(g.q[0]).toFixed(1)}" y2="${Y(g.q[1]).toFixed(1)}" stroke="${MUTE}" stroke-width="3" stroke-dasharray="8 6"/>`; });
+    (D.nums || []).forEach(t => { s += `<circle cx="${X(t[0]).toFixed(1)}" cy="${Y(t[1]).toFixed(1)}" r="16" fill="#fff" stroke="${MUTE}" stroke-width="2"/>` + txt(X(t[0]).toFixed(1), Y(t[1]).toFixed(1), t[2], { size: 20, fill: '#555' }); });
     if (D.gold && D.gold.line) { const [p, q] = D.gold.line; s += `<line x1="${X(p[0])}" y1="${Y(p[1])}" x2="${X(q[0])}" y2="${Y(q[1])}" stroke="#FFE08A" stroke-width="14" stroke-linecap="round"/>`; }
     D.segs.forEach(g => { s += `<line x1="${X(g.p[0]).toFixed(1)}" y1="${Y(g.p[1]).toFixed(1)}" x2="${X(g.q[0]).toFixed(1)}" y2="${Y(g.q[1]).toFixed(1)}" stroke="${INK}" stroke-width="4" stroke-linecap="round"/>`; });
     (D.ticks || []).forEach(g => { s += `<line x1="${X(g.p[0]).toFixed(1)}" y1="${Y(g.p[1]).toFixed(1)}" x2="${X(g.q[0]).toFixed(1)}" y2="${Y(g.q[1]).toFixed(1)}" stroke="${INK}" stroke-width="3"/>`; });
@@ -10215,6 +10220,7 @@
       if (a.right) { const r = Math.min(a.r, 26 / k), p = P(a.V, r, a.s), q = P(a.V, r, a.s + 90), c = P(a.V, r * Math.SQRT2, a.s + 45);
         s += `<path d="M${p[0].toFixed(1)} ${p[1].toFixed(1)}L${c[0].toFixed(1)} ${c[1].toFixed(1)}L${q[0].toFixed(1)} ${q[1].toFixed(1)}" fill="none" stroke="${col}" stroke-width="3.4"/>`; }
       else if (!a.fill || a.sp < 359) s += `<path d="${arcD(a.V, a.r, a.s, a.sp)}" fill="none" stroke="${col}" stroke-width="3.4"/>`;
+      if (a.lead) s += `<line x1="${X(a.lead[0][0]).toFixed(1)}" y1="${Y(a.lead[0][1]).toFixed(1)}" x2="${X(a.lead[1][0]).toFixed(1)}" y2="${Y(a.lead[1][1]).toFixed(1)}" stroke="${col}" stroke-width="2.4"/>`;
       if (a.lab && a.lx != null) s += txt(X(a.lx), Y(a.ly), a.lab, { size: 30, w: 800, fill: col }); });
     if (D.gold && D.gold.mark) { const c = D.gold.mark, r = 30 / k, p = P(c.V, r, c.s), q = P(c.V, r, c.s + 90), m = P(c.V, r * Math.SQRT2, c.s + 45);
       s += `<path d="M${p[0].toFixed(1)} ${p[1].toFixed(1)}L${m[0].toFixed(1)} ${m[1].toFixed(1)}L${q[0].toFixed(1)} ${q[1].toFixed(1)}" fill="none" stroke="${GOLD}" stroke-width="5"/>`; }
@@ -10224,16 +10230,34 @@
     if (D.cap) s += `<rect x="${(FW - cw) / 2}" y="${H0 + 8}" width="${cw}" height="44" rx="10" fill="#FFF6DA" stroke="${GOLD}" stroke-width="2.6"/>` + txt(FW / 2, H0 + 31, D.cap, { size: 24, fill: '#6E4300' });
     return svg(FW, H0 + (D.cap ? 60 : 0), s);
   }
-  // angles side by side from 0° around V (a straight line or a point made of paper angles): vals [{v, lab, unk}]
-  function maFan(vals, kind) {
-    const V = [0, 0], R = 120, segs = [], secs = []; let a = 0;
-    if (kind === 'line') segs.push({ p: [-R * 1.35, 0], q: [R * 1.35, 0] });
-    vals.forEach((x, i) => { const r = R * (x.v < 30 ? 1 : .8);
-      if (kind !== 'line' || (i && a < 179.5)) segs.push({ p: V, q: [R * 1.2 * Math.cos(a * Math.PI / 180), -R * 1.2 * Math.sin(a * Math.PI / 180)] });
-      const m = (a + x.v / 2) * Math.PI / 180, lr = x.v < 40 ? r + 30 : r * .62;
-      secs.push({ V, s: a, sp: x.v, r, col: x.unk ? RED : BLUE, lab: x.lab, lx: lr * Math.cos(m), ly: -lr * Math.sin(m), fill: x.unk ? '#fff' : ['#E8F0FB', '#FCE9D2', '#E6F4EA', '#F3E8FB', '#FDECEC'][i % 5], dash: x.unk });
+  // angles side by side around V (a straight line or a point made of paper angles), from o.s0 (the card's first line) the same way round as the card:
+  // vals [{v, lab, unk, tint, right}]; every arc the same size, the label inside its part (outside with a short line when the part is under 35°);
+  // o.torn: the unknown is a torn paper corner too (tinted)
+  function maFan(vals, kind, o) {
+    o = o || {}; const V = [0, 0], R = 100, s0 = o.s0 || 0, segs = [], secs = [], pt = (r, a) => [r * Math.cos(a * Math.PI / 180), -r * Math.sin(a * Math.PI / 180)];
+    const tints = ['#E8F0FB', '#FCE9D2', '#E6F4EA', '#F3E8FB', '#FDECEC']; let a = s0;
+    if (kind === 'line') segs.push({ p: pt(R * 1.45, s0 + 180), q: pt(R * 1.45, s0) });
+    vals.forEach((x, i) => {
+      if (kind !== 'line' || (i && a - s0 < 179.5)) segs.push({ p: V, q: pt(R * 1.3, a) });
+      const m = a + x.v / 2, small = x.v < 35, lr = small ? R + 38 : R * .6, [lx, ly] = pt(lr, m), plain = x.unk && !o.torn;
+      secs.push({ V, s: a, sp: x.v, r: R, right: !!x.right && x.v === 90, col: x.unk ? RED : BLUE, lab: x.lab, lx, ly, lead: small ? [pt(R + 2, m), pt(R + 20, m)] : null, fill: plain ? '#fff' : x.tint || tints[i % 5], dash: plain });
       a += x.v; });
-    return maDraw({ segs, secs, dots: [V], gold: kind === 'line' ? { line: [[-R * 1.35, 0], [R * 1.35, 0]] } : { circle: { V, r: R * 1.05 } }, cap: kind === 'line' ? 'a straight line: 180°' : 'all the way around: 360°' });
+    return maDraw({ segs, secs, dots: [V], gold: kind === 'line' ? { line: [pt(R * 1.45, s0 + 180), pt(R * 1.45, s0)] } : { circle: { V, r: R + 20 } }, cap: kind === 'line' ? 'a straight line: 180°' : 'all the way around: 360°' });
+  }
+  // the corner of a rectangle drawn again with its diagonal at the labeled angle: parts [{v, lab, unk}] from the side at s0
+  function maRect(parts, s0) {
+    const ph = parts[0].v, rad = a => a * Math.PI / 180, u = a => [Math.cos(rad(a)), -Math.sin(rad(a))], t = Math.tan(rad(ph));
+    let L1 = 300, L2 = 300 * t; if (L2 > 300) { L2 = 300; L1 = 300 / t; }
+    const V = [0, 0], u1 = u(s0), u2 = u(s0 + 90), A = [L1 * u1[0], L1 * u1[1]], B = [L2 * u2[0], L2 * u2[1]], C = [A[0] + B[0], A[1] + B[1]];
+    const segs = [{ p: V, q: A }, { p: A, q: C }, { p: C, q: B }, { p: B, q: V }, { p: V, q: C }];
+    let a = s0; const secs = parts.map(x => { const m = a + x.v / 2, lr = x.v < 25 ? 118 : 92, sec = { V, s: a, sp: x.v, r: 58, col: x.unk ? RED : BLUE, lab: x.lab, lx: lr * Math.cos(rad(m)), ly: -lr * Math.sin(rad(m)) }; a += x.v; return sec; });
+    return { segs, secs, dots: [V], gold: { mark: { V, s: s0 } }, cap: 'a right angle: 90°' };
+  }
+  // an equilateral triangle (the words alone): 3 equal angles, each one ?
+  function maTriEq() {
+    const P = [[0, 0], [300, 0], [150, -259.8]], segs = [0, 1, 2].map(i => ({ p: P[i], q: P[(i + 1) % 3] }));
+    const at = (V, s) => { const m = (s + 30) * Math.PI / 180; return { V, s, sp: 60, r: 34, col: RED, lab: '?', lx: V[0] + 62 * Math.cos(m), ly: V[1] - 62 * Math.sin(m) }; };
+    return maDraw({ segs, secs: [at(P[0], 0), at(P[1], 120), at(P[2], 240)], cap: 'the 3 angles: 180°' });
   }
   T.push({ id: 'missing-angles', match(t, ctx) {
     ctx = ctx || {};
@@ -10241,19 +10265,24 @@
     if (!/^G[2-5]$/.test(G)) return null;
     let w = (ctx.el ? cmdWords(ctx.el) : t) || t;
     w = w.replace(/^[^\w★?]*/, '').replace(/^(Angles in a triangle|Angles on a straight line|Angles)(?=[A-Z])/, '').replace(/^[★\s]+/, '').replace(/\s+/g, ' ').trim();
+    // a list to circle from: "Circle the size of angle a. a) 25° b) 155° c) 335°" is read as "Find angle a.", with a last step to find it in the list
+    let circ = false;
+    w = w.replace(/Circle the size of angle ([a-z])\.\s*a\)\s?\d.*$/, (_, L) => { circ = true; return `Find angle ${L}.`; });
     if (/True|False|\bsays?\b|Explain|Circle|Which|choose|wrong|correct|times|Then find|\bthen\b|both|Estimate|Measure|Draw|Complete|table|vertically|opposite|cuts|half|diagonal|equilateral triangles make|made of|reason goes|Find [a-z],|Find [a-z] and [a-z]|Find (?:angles )?[a-z] and [a-z]|2 different/i.test(w.replace(/Find (?:angle )?[a-z]\. Write the reason\./, 'Find a.'))) return null;
     const LET = String.raw`([a-z]|\?)`;
     let kind = null, tot = 0, know = [], name = null, nU = 1, D = null, gold = null, iso = null, poly = 0, rect = false, fan = null, textOnly = false;
+    let sqN = 0, chainVals = null, s0Card = 0, isoD2 = null, eqTri = false;   // square marks with no number; the angles in the card's order; the card's first line
     // ---- the words alone
     let m;
     if ((m = /^(\d{1,3})° and ([a-z]) are on a straight line\. Find \2\.$/.exec(w)) || (m = /^Angles on a straight line: (\d{1,3})° and (\?)$/.exec(w))) { kind = 'line'; tot = 180; know = [+m[1]]; name = m[2]; textOnly = true; }
-    else if ((m = /^(?:A )?[Tt]riangle(?: has|:) (\d{1,3})°(?:,| and) (\d{1,3})° and ([a-z?])\.?(?: Find \3\.)?$/.exec(w))) { kind = 'triangle'; tot = 180; know = [+m[1], +m[2]]; name = m[3]; textOnly = true; poly = 3; }
+    else if ((m = /^(?:A )?[Tt]riangle(?: has|:) (\d{1,3})°(?:,| and) (\d{1,3})° and ([a-z?])\.?(?: Find \3\.)?$/.exec(w)) || (m = /^A triangle has (\d{1,3})° and (\d{1,3})°\. Find ([a-z])\.$/.exec(w))) { kind = 'triangle'; tot = 180; know = [+m[1], +m[2]]; name = m[3]; textOnly = true; poly = 3; }
+    else if (/^A triangle is equilateral\. Find the size of each angle\.(?: Each angle is °\.)?$/.test(w)) { kind = 'triangle'; tot = 180; nU = 3; name = '?'; textOnly = true; poly = 3; eqTri = true; }
     else if ((m = /^A (quadrilateral|pentagon|hexagon) has angles ((?:\d{1,3}°, )+)(\d{1,3})° and ([a-z])\. Find \4\.(?: \4 = °)?$/.exec(w))) {
       poly = { quadrilateral: 4, pentagon: 5, hexagon: 6 }[m[1]]; know = m[2].split(', ').filter(Boolean).map(x => parseInt(x, 10)).concat(+m[3]);
       if (know.length !== poly - 1) return null; kind = poly === 4 ? 'quadrilateral' : 'polygon'; tot = (poly - 2) * 180; name = m[4]; textOnly = true; }
     // the words give the angles, and the card may draw them too: then the drawing must say the same
     const tx = kind ? { kind, know: know.slice().sort((a, b) => a - b).join(','), name } : null;
-    if (tx && ctx.el && [...ctx.el.querySelectorAll('svg')].some(S => !(S.closest && S.closest('.answer')) && S.querySelector('line, polygon, path'))) { textOnly = false; kind = null; know = []; name = null; poly = 0; }
+    if (tx && ctx.el && [...ctx.el.querySelectorAll('svg')].some(S => !(S.closest && S.closest('.answer')) && S.querySelector('line, polygon, path'))) { textOnly = false; kind = null; know = []; name = null; poly = 0; nU = 1; eqTri = false; }
     if (!textOnly) {
       // ---- the words around the card's diagram
       const S1 = String.raw`(?:The whole angle is (\d{1,3})°\. |The (\d) angles are equal\. |The (\d) angles marked ([a-z]) are equal\. |The triangle is (isosceles|equilateral)(?: with a right angle)?\. |A triangle is (?:isosceles|equilateral)\. |This is a (?:parallelogram|kite|rhombus|trapezium|trapezoid|rectangle)\. |The triangle has a right angle\. The other 2 angles are equal\. |A square and \d equilateral triangles meet at a point\. |A pentagon has angles [\d°, ]+and [a-z]\. )?`;
@@ -10292,7 +10321,7 @@
           const gb = maM(z.x.s - c.s + 1) - 1, gf = maM(c.s + c.sp - z.x.s - z.x.sp + 1) - 1;
           if (gb > 12 || gf > 12 || z.x.sp > c.sp + 2.5) return 'bad'; z.x.s = c.s; z.x.sp = c.sp; return { c, l: z.l, x: z.x }; });
         if (at.includes('bad') || L.some(z => !shape.some(P => maD(P, z.x.V) < 2.5))) return null;
-        const missing = at.filter(c => !c.l);
+        const missing = at.filter(c => !c.l); let base = null;
         if (missing.length) {
           // an isosceles triangle: 2 sides marked equal, one base angle with no label
           if (isoW !== 'isosceles' || n !== 3 || missing.length !== 1 || R.ticks.length < 2) return null;
@@ -10302,7 +10331,7 @@
           const bs = tk.findIndex(x => !x), b1 = bs, b2 = (bs + 1) % 3, ap = (bs + 2) % 3;   // the base side, its 2 ends, the top
           if (Math.abs(shape[b1][1] - shape[b2][1]) > 1 || shape[ap][1] > shape[b1][1]) return null;   // the base at the bottom
           if (!at[ap].l || at[b1].l && at[b2].l) return null;
-          const base = at[b1].l ? at[b1] : at[b2];
+          base = at[b1].l ? at[b1] : at[b2];
           if (at[ap].l.u && base.l.v != null) iso = { top: 'unknown', b: base.l.v };
           else if (at[ap].l.v != null && base.l.u) iso = { top: at[ap].l.v, right: at[ap].l.right };
           else return null;
@@ -10317,6 +10346,20 @@
           const t2 = z.lab && R.texts.find(q => q.s === z.lab && maIn(maA(q.x - z.V[0], q.y - z.V[1]), z.s, z.sp, 1));
           return { V: z.V, s: z.s, sp: z.sp, r: Math.max(...z.rs), right: z.right, col: !c.l ? MUTE : c.l.u ? RED : BLUE, lab: z.lab, lx: t2 ? t2.x : null, ly: t2 ? t2.y : null }; }) };
         D.cap = kind === 'isosceles' || kind === 'triangle' ? 'the 3 angles: 180°' : `the ${n} angles: ${fmt(tot)}°`;
+        sqN = at.filter(c => c.x && c.x.lab == null && c.l && c.l.right).length;
+        if (kind === 'isosceles') {   // the other bottom angle: red with the letter when it is the unknown, blue with its size in its own step
+          const mi = at.findIndex(c => !c.x), bi = at.indexOf(base), mS = D.secs[mi], bS = D.secs[bi];
+          const dd = bS.lx != null ? Math.hypot(bS.lx - bS.V[0], bS.ly - bS.V[1]) : 60, mm = (mS.s + mS.sp / 2) * Math.PI / 180;
+          const lab2 = { r: bS.r, lx: mS.V[0] + dd * Math.cos(mm), ly: mS.V[1] - dd * Math.sin(mm) };
+          if (iso.top === 'unknown') { isoD2 = Object.assign({}, D, { secs: D.secs.slice() }); isoD2.secs[mi] = Object.assign({}, mS, lab2, { col: BLUE, lab: `${iso.b}°` }); }
+          else D.secs[mi] = Object.assign({}, mS, lab2, { col: RED, lab: name });
+        }
+        if (kind === 'polygon') {   // the triangles from one corner: gray dashed lines, numbered
+          D.diag = []; D.nums = [];
+          for (let i = 2; i < n - 1; i++) D.diag.push({ p: shape[0], q: shape[i] });
+          const gx = shape.reduce((t, q) => t + q[0], 0) / n, gy = shape.reduce((t, q) => t + q[1], 0) / n;   // a little in from each triangle's middle, away from the corner labels
+          for (let i = 1; i < n - 1; i++) { const c = [shape[0], shape[i], shape[i + 1]], mx = (c[0][0] + c[1][0] + c[2][0]) / 3, my = (c[0][1] + c[1][1] + c[2][1]) / 3; D.nums.push([mx + (gx - mx) * .35, my + (gy - my) * .35, String(i)]); }
+        }
         if (kind !== 'isosceles') {
           const drawnU = at.filter(c => c.l.u).map(c => c.c.sp), ans = (tot - know.reduce((a, b) => a + b, 0)) / nU;
           if (drawnU.some(sp => Math.abs(sp - ans) > 4)) return null; }
@@ -10358,7 +10401,10 @@
           if (wl.u) { if (lv.some(z => z.l.u) || ask === 'missing') return null; kind = 'sum'; know = lv.map(z => z.l.v); nU = 1; gold = { arc: { V, s: wh.s, sp: wh.sp, r: Math.max(...wh.rs) } }; }
           else { if (ask === 'whole') return null; tot = wl.v; kind = tot === 90 ? 'right' : 'whole';
             if (wholeGiven && +wholeGiven !== tot) return null;
-            gold = kind === 'right' && wh.right ? { mark: { V, s: wh.s } } : { arc: { V, s: wh.s, sp: wh.sp, r: Math.max(...wh.rs) } }; }
+            gold = kind === 'right' && wh.right ? { mark: { V, s: wh.s } } : { arc: { V, s: wh.s, sp: wh.sp, r: Math.max(...wh.rs) } };
+            if (kind === 'whole') {   // the whole angle's size on its gold arc, where the card writes it
+              const t3 = wh.lab && R.texts.find(q => q.s === wh.lab && maIn(maA(q.x - V[0], q.y - V[1]), wh.s, wh.sp, 1)), mm = (wh.s + wh.sp / 2) * Math.PI / 180, rr = Math.max(...wh.rs) + 30;
+              Object.assign(gold.arc, { lab: `${tot}°`, lx: t3 ? t3.x : V[0] + rr * Math.cos(mm), ly: t3 ? t3.y : V[1] - rr * Math.sin(mm) }); } }
         } else if (around) { kind = 'point'; tot = 360; gold = { circle: { V, r: Math.max(...chain.map(x => Math.max(...x.rs))) + 16 } }; }
         else if (Math.abs(span - 180) < 1.6) {
           const a = s0, b = s0 + 180, ln = R.segs.find(sg => { const dp = maD(sg.p, V), dq = maD(sg.q, V); return dp > 2.5 && dq > 2.5 && Math.abs(dp + dq - maD(sg.p, sg.q)) < 1.5 && [maA(sg.p[0] - V[0], sg.p[1] - V[1]), maA(sg.q[0] - V[0], sg.q[1] - V[1])].some(r => maNear(r, a, 2)); });
@@ -10380,6 +10426,9 @@
         D = { segs: R.segs, dots: [V], secs: here.filter(x => kind === 'sum' || leaves.includes(x)).map(x => { const l = maLab(x.lab, x.right), t2 = x.lab && R.texts.find(q => q.s === x.lab && maIn(maA(q.x - V[0], q.y - V[1]), x.s, x.sp, 1)), wh = wholes.includes(x);
           return { V, s: x.s, sp: x.sp, r: wh ? Math.max(...x.rs) : x.right ? Math.max(...x.rs) : Math.min(...x.rs), right: x.right, col: l.u ? RED : BLUE, lab: x.lab, lx: t2 ? t2.x : null, ly: t2 ? t2.y : null }; }) };
         D.cap = { line: 'a straight line: 180°', point: 'all the way around: 360°', right: 'a right angle: 90°', whole: `the whole angle: ${tot}°` }[kind] || null;
+        sqN = lv.filter(z => z.x.lab == null && z.l.right).length; s0Card = s0;
+        if (kind !== 'sum') chainVals = lv.map(z => z.l.u ? { v: ans, lab: name, unk: true } : { v: z.l.v, lab: z.x.lab || '90°', right: z.l.right && z.x.lab == null });
+        if (rect && chainVals && chainVals.length === 2 && nU === 1) { D = maRect(chainVals, s0); gold = D.gold; }   // drawn to its numbers
       }
       if (eqN && +eqN !== nU || mkN && (+mkN !== nU || mkL !== name)) return null;
       if (nU > 1 && !eqN && !mkN && !/equal|equilateral/.test(w)) return null;
@@ -10390,69 +10439,92 @@
     if (!kind) return null;
     if (know.some(v => !(v > 0 && v < 360)) || !tot && kind !== 'sum') return null;
     // ---- the steps
-    const deg = v => `${v}°`, kn = know.map(deg), un = name === '?' ? 'the missing angle' : name, unC = name === '?' ? 'The missing angle' : name;
+    const deg = v => `${v}°`, kn = know.map(deg), un = eqTri ? 'the size of each angle' : name === '?' ? 'the missing angle' : name;
     const sumK = know.reduce((a, b) => a + b, 0);
     if (kind !== 'sum' && kind !== 'isosceles' && (sumK >= tot || (tot - sumK) % nU)) return null;
     const allParts = (() => { const a = kn.slice(); for (let i = 0; i < nU; i++) a.push(un); return cmdList(a); })();
-    const pic = D ? () => maDraw(D) : null;
+    const pic = D ? () => maDraw(D) : null, full = ctx.mode === 'full';
     let make = [], see = [];
-    const TOT = deg(fmt(tot));
-    const take = () => know.length === 0 ? null : know.length === 1 ? { text: `Take ${kn[0]} from ${TOT}.` } : null;
-    const steps = (named) => {   // name the total, add the known angles, take them away, share
-      const out = [named];
+    const TOT = deg(fmt(tot)), nmU = eqTri ? '' : ` ${name}`;
+    // a square mark with no number: its own step first
+    const sq = sqN && kind !== 'right' ? { text: sqN === 1 ? 'The square mark shows a right angle: 90°.' : `The ${sqN} square marks show right angles. Each one is 90°.` } : null;
+    // the parts, then the total (2 steps in full mode, else 1); the picture on the first step
+    const named = (parts, total, p, split) => { const out = full || split ? [{ text: parts }, { text: total }] : [{ text: `${parts} ${total}` }]; if (sq) out.unshift(Object.assign({}, sq)); out[0].pic = p; return out; };
+    // add the known angles, take them away, share; one idea a step
+    const rest = () => { const out = [];
       if (know.length >= 2) out.push({ text: `Add the angles you know: ${kn.join(' + ')}.` }, { text: `Take that from ${TOT}.` });
-      else if (know.length === 1) out.push(take());
-      if (nU > 1) out.push({ text: know.length ? `${nU} equal angles ${name} share what is left. Divide it by ${nU}.` : `${nU} equal angles ${name} share ${TOT}. Divide ${TOT} by ${nU}.` });
-      out.push({ text: `So write ${un}.` });
-      return out; };
-    const papers = know.length ? `Cut out paper angles of ${cmdList(kn)}.` : `Cut out ${nU} paper angles, all the same size.`;
+      else if (know.length === 1) out.push({ text: `Take ${kn[0]} from ${TOT}.` });
+      if (nU > 1) out.push({ text: know.length ? `${nU} equal angles${nmU} share what is left. Divide it by ${nU}.` : `${nU} equal angles${nmU} share ${TOT}. Divide ${TOT} by ${nU}.` });
+      out.push({ text: `So write ${un}.` }); return out; };
+    // the paper angles: traced from the card's diagram and cut out (no protractor); from the words alone, cut to size
+    const traced = !textOnly && !!D;
+    const cutK = () => know.length === 1 ? (traced ? `Trace the ${kn[0]} angle on paper. Cut it out.` : `Cut out a paper angle of ${kn[0]}.`)
+      : traced ? `Trace the ${cmdList(kn)} angles on paper. Cut them out.` : `Cut out paper angles of ${cmdList(kn)}.`;
+    const ownVals = () => { const v = know.map(x => ({ v: x, lab: deg(x) })); for (let i = 0; i < nU; i++) v.push({ v: (tot - sumK) / nU, lab: eqTri ? '?' : name, unk: true }); return v; };
+    const quickTail = () => `${know.length ? `Take ${cmdList(kn)} from ${TOT}.` : `Divide ${TOT} by ${nU}.`}${know.length && nU > 1 ? ` Divide what is left by ${nU}.` : ''}`;
     if (kind === 'line' || kind === 'point') {
-      const ln = kind === 'line';
-      const vals = know.map(v => ({ v, lab: deg(v) })), rest = (tot - sumK) / nU; for (let i = 0; i < nU; i++) vals.push({ v: rest, lab: name, unk: true });
-      make = [{ text: ln ? 'Draw a straight line on paper. Mark a point on it.' : 'Mark a point on paper.' },
-        { text: `${papers} Put their corners on the point, side by side${ln ? ', along the line' : ''}.`, pic: () => maFan(vals, kind) },
-        { text: nU > 1 ? (know.length ? `${nU} equal angles fill the gap that is left. Each one is ${name}.` : `The ${nU} equal angles fill ${ln ? 'the line' : 'the space around the point'}. Each one is ${name}.`) : `The gap that is left${ln ? '' : ', all the way around,'} is ${un}.` }];
-      see = steps({ text: ln ? `${allParts} are on a straight line. A straight line is 180°.` : `${allParts} go all the way around a point. A full turn is 360°.`, pic });
-      if (textOnly) see[0] = { text: see[0].text, pic: () => maFan(vals, kind) };
-      if (quick) see = [{ text: `${ln ? 'A straight line is 180°' : 'A full turn is 360°'}. ${know.length ? `Take ${cmdList(kn)} from ${TOT}.` : `Divide ${TOT} by ${nU}.`}${know.length && nU > 1 ? ` Divide what is left by ${nU}.` : ''}`, pic: see[0].pic }];
+      const ln = kind === 'line', vals = chainVals || ownVals(), fan = () => maFan(vals, kind, { s0: s0Card, torn: !know.length });   // a folded paper circle: every part tinted
+      const sqTri = /A square and (\d) equilateral triangles meet at a point/.exec(w);
+      if (!know.length) make = [{ text: ln ? 'Cut out half a paper circle.' : 'Cut out a paper circle.' }, { text: `Fold it into ${nU} equal parts.` },
+        { text: `Open it. The ${nU} equal angles fill ${ln ? 'the straight line' : 'the full turn'}. Each one is ${name}.`, pic: fan }];
+      else make = [{ text: ln ? 'Draw a straight line on paper. Mark a point on it.' : 'Mark a point on paper.' },
+        { text: sqTri ? `Cut out a paper square and ${sqTri[1]} paper equilateral triangles.` : cutK() },
+        { text: sqTri ? 'Put a corner of each one on the point, side by side.' : know.length === 1 ? `Put its corner on the point${ln ? ', with one side on the line' : ''}.` : `Put their corners on the point, side by side${ln ? ', along the line' : ''}.`, pic: fan },
+        { text: nU > 1 ? `${nU} equal angles fill the gap that is left. Each one is ${name}.` : `The gap that is left${ln ? '' : ', all the way around,'} is ${un}.` }];
+      const total = ln ? 'A straight line is 180°.' : 'A full turn is 360°.';
+      see = [...named(ln ? `${allParts} are on a straight line.` : `${allParts} go all the way around a point.`, total, ln && pic && !textOnly ? pic : fan), ...rest()];
+      if (quick) see = [{ text: `${total} ${quickTail()}`, pic: see[0].pic }];
     } else if (kind === 'right') {
-      const where = rect ? `fill the corner of the ${rect}. The corner is a right angle: 90°.` : 'make a right angle. A right angle is 90°.';
+      const parts = rect ? `${allParts} fill the corner of the ${rect}.` : `${allParts} make a right angle.`, total = rect ? 'The corner is a right angle: 90°.' : 'A right angle is 90°.';
       make = [{ text: rect ? `Cut out a paper ${rect}. Its corner is a right angle.` : 'Fold a sheet of paper twice to make a square corner: a right angle.' },
-        { text: know.length === 1 ? `Cut out a paper angle of ${kn[0]}. Put it in the corner, on one side.` : know.length ? `${papers} Put them in the corner, side by side.` : `${papers} Fit them into the corner.` },
+        ...(know.length ? [{ text: cutK() }, { text: know.length === 1 ? 'Put it in the corner, on one side.' : 'Put them in the corner, side by side.' }] : [{ text: `Fold the corner into ${nU} equal parts.` }]),
         { text: nU > 1 ? `Each of the ${nU} equal angles is ${name}.` : `The part of the corner that is left is ${un}.` }];
-      see = steps({ text: `${allParts} ${where}`, pic });
+      see = [...named(parts, total, pic), ...rest()];
       if (quick) see = [{ text: `A right angle is 90°. ${know.length ? `Take ${cmdList(kn)} from 90°.` : `Divide 90° by ${nU}.`}`, pic }];
     } else if (kind === 'whole') {
-      make = [{ text: `Cut out a paper angle of ${TOT}: the whole angle.` }, { text: know.length === 1 ? `Cut out a paper angle of ${kn[0]}. Put it on the whole angle, on one side.` : `${papers} Put them on the whole angle, side by side.` }, { text: `The part that is not covered is ${un}.` }];
-      see = steps({ text: `${allParts} make the whole angle. The whole angle is ${TOT}.`, pic });
+      make = [{ text: traced ? 'Trace the whole angle on paper. Cut it out.' : `Cut out a paper angle of ${TOT}: the whole angle.` },
+        { text: know.length === 1 && traced ? `Trace the ${kn[0]} part on paper. Cut it out.` : cutK() },
+        { text: know.length === 1 ? 'Put it on the whole angle, on one side.' : 'Put them on the whole angle, side by side.', pic: full ? pic : null },
+        { text: `The part that is not covered is ${un}.` }];
+      see = [...named(`${allParts} make the whole angle.`, `The whole angle is ${TOT}.`, pic), ...rest()];
       if (quick) see = [{ text: `The whole angle is ${TOT}. Take ${cmdList(kn)} from ${TOT}.`, pic }];
     } else if (kind === 'sum') {
-      make = [{ text: papers }, { text: 'Put them side by side, corners together, with no gap.' }, { text: 'Together they make the whole angle.' }];
+      make = [{ text: cutK() }, { text: 'Put them side by side, corners together, with no gap.', pic: full ? pic : null }, { text: 'Together they make the whole angle.' }];
       see = [{ text: `${cmdList(kn)} make the whole angle.`, pic }, { text: `Add them: ${kn.join(' + ')}.` }, { text: 'So write the whole angle.' }];
       if (quick) see = [{ text: `The parts make the whole angle. Add ${kn.join(' + ')}.`, pic }];
     } else if (kind === 'triangle' || kind === 'quadrilateral') {
-      const tri = kind === 'triangle', n = tri ? 3 : 4, vals = know.map(v => ({ v, lab: deg(v) })), rest = (tot - sumK) / nU; for (let i = 0; i < nU; i++) vals.push({ v: rest, lab: name, unk: true });
-      make = [{ text: `Cut out a paper ${kind} like this one. Write ${allParts} in its corners.` },
-        { text: `Tear off the ${n} corners. Put them side by side, with their points together.`, pic: () => maFan(vals, tri ? 'line' : 'point') },
+      const tri = kind === 'triangle', n = tri ? 3 : 4, vals = ownVals(), eq = tri && (eqTri || /equilateral/.test(w)) && !know.length;
+      const torn = () => maFan(vals, tri ? 'line' : 'point', { torn: true });
+      if (eq) make = [{ text: eqTri ? 'Cut out a paper equilateral triangle.' : 'Cut out a paper triangle like this one.' }, { text: 'Tear off the 3 corners. Put them on top of each other. They are the same size.' },
+        { text: 'Put them side by side, with their points together.', pic: torn }, { text: 'They make a straight line: 180°.' }];
+      else make = [{ text: `Cut out a paper ${kind} like this one. Write ${allParts} in its corners.` },
+        { text: `Tear off the ${n} corners. Put them side by side, with their points together.`, pic: torn },
         { text: tri ? 'They make a straight line: 180°.' : 'They go all the way around: 360°.' }];
-      see = steps({ text: tri ? `${allParts} are the 3 angles of a triangle. The angles in a triangle add to 180°.` : `${allParts} are the 4 angles of a quadrilateral. They add to 360°.`, pic });
-      if (textOnly) see[0] = { text: see[0].text, pic: tri ? () => maTri(know, name) : null };
-      if (quick) see = [{ text: `${tri ? 'The angles in a triangle add to 180°' : 'The angles in a quadrilateral add to 360°'}. ${know.length ? `Take ${cmdList(kn)} from ${TOT}.` : `Divide ${TOT} by ${nU}.`}${know.length && nU > 1 ? ` Divide what is left by ${nU}.` : ''}`, pic: see[0].pic }];
+      const total = tri ? 'The angles in a triangle add to 180°.' : 'The angles in a quadrilateral add to 360°.';
+      const parts = eq ? 'The triangle is equilateral. Its 3 angles are equal.' : tri ? `${allParts} are the 3 angles of a triangle.` : `${allParts} are the 4 angles of a quadrilateral.`;
+      const p0 = textOnly ? (tri && know.length === 2 ? () => maTri(know, name) : eqTri ? () => maTriEq() : null) : pic;
+      see = [...named(parts, total, p0, eq), ...rest()];
+      if (quick) see = [{ text: `${total} ${quickTail()}`, pic: see[0].pic }];
     } else if (kind === 'polygon') {
       const nm = MA_POLY[poly];
-      make = [{ text: `Draw the ${nm} on paper. From one corner, draw lines to the other corners.` }, { text: `Count the triangles: ${poly - 2}. Each triangle has 180°.` }];
-      see = steps({ text: `A ${nm} has ${poly} angles. It splits into ${poly - 2} triangles, so its angles add to ${poly - 2} × 180° = ${TOT}.`.replace(', so its', '. Its'), pic });
+      make = [{ text: `Draw the ${nm} on paper. From one corner, draw lines to the other corners.`, pic }, { text: `Count the triangles: ${poly - 2}. The angles in each triangle add to 180°.` }];
+      see = [{ text: `A ${nm} splits into ${poly - 2} triangles.`, pic }, { text: `${poly - 2} × 180° = ${TOT}. The ${poly} angles add to ${TOT}.` }, ...rest()];
+      if (sq) see.unshift(Object.assign({}, sq));
       if (quick) see = [{ text: `The angles in a ${nm} add to ${poly - 2} × 180° = ${TOT}. Take ${cmdList(kn)} from ${TOT}.`, pic }];
     } else if (kind === 'isosceles') {
-      make = [{ text: 'Cut out a paper triangle like this one. Fold it in half: the 2 bottom angles fit on top of each other.' },
-        { text: 'Tear off the 3 corners. Put them side by side on a straight line: 180°.' }];
-      const first = { text: 'The triangle is isosceles: the marks show 2 equal sides. The 2 angles at the bottom are equal. The angles in a triangle add to 180°.', pic };
-      if (iso.top === 'unknown') see = [first, { text: `The other bottom angle is ${iso.b}° too.` }, { text: `Take ${iso.b}° and ${iso.b}° from 180°.` }, { text: `So write ${un}.` }];
-      else see = [first, { text: `Take ${iso.top}°${iso.right ? ' (the right angle)' : ''} from 180°.` }, { text: `The 2 bottom angles share what is left. Divide it by 2.` }, { text: `So write ${un}.` }];
-      if (quick) see = [{ text: first.text, pic }];
+      const eqV = iso.top === 'unknown' ? iso.b : (180 - iso.top) / 2;
+      const ivals = iso.top === 'unknown' ? [{ v: iso.b, lab: `${iso.b}°`, tint: '#E8F0FB' }, { v: 180 - 2 * iso.b, lab: name, unk: true, tint: '#FDECEC' }, { v: iso.b, lab: `${iso.b}°`, tint: '#E8F0FB' }]
+        : [{ v: eqV, lab: name, unk: true, tint: '#FCE9D2' }, { v: iso.top, lab: `${iso.top}°`, tint: '#E8F0FB', right: iso.right }, { v: eqV, lab: name, unk: true, tint: '#FCE9D2' }];
+      make = [{ text: 'Cut out a paper triangle like this one.' }, { text: 'Fold it in half. The 2 bottom angles fit on top of each other.' },
+        { text: 'Tear off the 3 corners. Put them side by side on a straight line.', pic: () => maFan(ivals, 'line', { torn: true }) }, { text: 'They make a straight line: 180°.' }];
+      const f1 = { text: 'The triangle is isosceles. The marks show 2 equal sides.', pic }, f2 = { text: 'The 2 angles at the bottom are equal.' };
+      if (iso.top === 'unknown') see = [f1, f2, { text: `The other bottom angle is ${iso.b}° too.`, pic: isoD2 ? () => maDraw(isoD2) : null }, { text: `The 3 angles add to 180°. Take ${iso.b}° and ${iso.b}° from 180°.` }, { text: `So write ${un}.` }];
+      else see = [f1, f2, { text: `The 3 angles add to 180°. Take ${iso.right ? 'the right angle, 90°,' : `${iso.top}°`} from 180°.` }, { text: 'The 2 bottom angles share what is left. Divide it by 2.' }, { text: `So write ${un}.` }];
+      if (quick) see = [{ text: `${f1.text} ${f2.text}`, pic }];
     }
-    if (!see.length || see.some(x => !x || /undefined|NaN/.test(x.text))) return null;
+    if (!see.length || see.some(x => !x || /undefined|NaN/.test(x.text)) || make.some(x => !x || /undefined|NaN/.test(x.text))) return null;
     if (/Write the reason/.test(w)) see[see.length - 1] = { text: `So write ${un} and the reason.` };
+    if (circ) see[see.length - 1] = { text: `So find ${un} in the list. Circle it.` };
     if (quick) return { type: 'missing-angles', kind, make: [], see: [see[0]] };
     return { type: 'missing-angles', kind, make, see };
   } });

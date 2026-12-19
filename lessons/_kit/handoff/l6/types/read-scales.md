@@ -4,16 +4,17 @@
 
 ## Rules
 - Only single-scale reading and "find what each interval is worth" problems, read from the card's own picture: a kitchen scale dial, a measuring jug or beaker (also an empty one, for the interval only), a thermometer (standing up or lying down, red bar or arrow), or a straight scale with an arrow (also the bare number scales of "Use scales"). 2 scales on one card are left to compare-measures (Tim's two-scale picture).
+- A jug's 0 is its bottom: "Find 0 at the bottom of the jug and the first labeled mark, 200 mL." says "first" only when no label is between; else "Find 0 at the bottom of the jug and the labeled mark 1,000 mL." (the card's own sum skips the 500 mL label).
 - Method: 2 labeled marks (the card's own sum where the card divides, e.g. 1,000 ÷ 4 from 0 to 1 L), the small steps between them, what 1 step is worth, then count on from the last labeled mark before the pointer. Full mode splits step 1: "Find 2 labeled marks ..." / "From 20 g to 30 g there are 5 small steps."
-- What 1 step is worth: Grade 1 never divides ("5 steps make 10 g. Count in 2s: 2, 4, 6, 8, 10. Each step is 2 g."); G2 divides only when the card's own text has ÷, else counts (more than 5 steps: "Count in 100s: 100, 200, 300 ... 1,000."; "Count in 5s up to 20." when the list would hold the reading, as in a count from 0 or the grams past a kilogram); G3-G4 "200 ÷ 4 = 50. Each step is 50 g."; a step of 1: "2 steps make 2 kg. Each step is 1 kg." (no 2 ÷ 2 = 1). kg/g and L/mL: "From 1 kg to 2 kg is 1,000 g." first.
+- What 1 step is worth: Grade 1 never divides ("5 steps make 10 g. Count in 2s: 2, 4, 6, 8, 10. Each step is 2 g."); G2 divides only when the card's own text (teaching point, Make or See) has ÷ (g2-measure-capacity-and-volume-in-millilitres youdo-0, youdo-1, exit-0 and g2-use-scales youdo-1 divide because their card's See or Make says "1,000 ÷ 10 = 100 mL"), else counts (more than 5 steps: "Count in 100s: 100, 200, 300 ... 1,000."; "Count in 5s up to 20." when the list would hold the reading, as in a count from 0 or the grams past a kilogram); G3-G4 "200 ÷ 4 = 50. Each step is 50 g."; a step of 1: "2 steps make 2 kg. Each step is 1 kg." (no 2 ÷ 2 = 1). kg/g and L/mL: "From 1 kg to 2 kg is 1,000 g." first.
 - When the card asks for the interval ("1 mark = °C", "Each interval is mL", "Line = L", "Find what each interval is worth"), its value is never said: "Share 1,000 mL into 5 equal steps. That is what 1 interval is worth." (G1: "5 steps make 10 °C. Count in equal jumps until you land on 10."); interval kind ends "Divide 200 by 5. Write what each interval is worth." (G1 counts in equal jumps).
-- Halfway is taught as halfway, never by counting past the level: between 2 labeled marks next to each other (or the 2 the card names) "The top of the water is halfway between 2 L and 4 L." / "From 2 L to 4 L is 2 L. Find half of 2 L. Add it to 2 L."; past whole steps "Count on in steps of 100 mL to the last mark before the top of the water." / "The top of the water stops halfway to the next mark. Add half of 100 mL." Picture: a gold bracket with a tick at its middle.
+- Halfway is taught as halfway, never by counting past the level: between 2 labeled marks next to each other (or the 2 the card names; in G2-G4 also a pointer on the middle mark between 2 labels when the card says "halfway between 600 g and 700 g" or its teaching point says "we read halfway": "The pointer is halfway between 600 g and 700 g." / "From 600 g to 700 g is 100 g. Find half of 100 g. Add it to 600 g."; Grade 1 keeps the count) "The top of the water is halfway between 2 L and 4 L." / "From 2 L to 4 L is 2 L. Find half of 2 L. Add it to 2 L."; past whole steps "Count on in steps of 100 mL to the last mark before the top of the water." / "The top of the water stops halfway to the next mark. Add half of 100 mL." Picture: a gold bracket with a tick at its middle.
 - Below 0 on a thermometer: "Start at 0. The end of the red bar is to the left of 0. Count back in steps of 1 °C to the end of the red bar." with back jumps from 0 ("above" only on a standing thermometer).
 - Past the last label: "The steps after 3 kg are the same size."
 - On a label: See it "The pointer is right on a labeled mark. Read the label."; Make it step 2 asks "Look where the pointer stops. Is it on a mark with a number?" (jug: the top of the water; thermometer: the end of the red bar). The Make it count step only when the pointer is between labels.
 - Make it objects: a toy (or the card's object) on a kitchen scale for g; "a heavy bag on a scale" for kg dials; straight mass scales with kg labels "Put 1 kg bags on a kitchen scale. Stop at the last whole kilogram." / "Add small weights one at a time. Watch the pointer move one mark each time."; the paper strip only for bare number scales.
 - Choices ("Circle the mass. a) ..."): the reading steps, then "Find the mass in the list. Circle it."
-- Pictures: dial with its pan on top; jumps under 15 degrees (dial) or 34 px are plain gold arcs with a dot on each mark and 1, 2, 3 ... beside them; jug 220 wide, 26 px labels; °C beside the end of a lying-down thermometer; the card's arrow color.
+- Pictures: dial with its pan on top; jumps under 15 degrees (dial), under 34 px, or 6 or more jumps up a jug are plain gold arcs with a dot on each mark and 1, 2, 3 ... beside them; jug 220 wide, 26 px labels; °C beside the end of a lying-down thermometer; the card's arrow color.
 - Last See step "Write the mass." / "Write what 1 interval is worth. Then write the mass." No step starts with So, no ", so"; no reading is given before Write it; US spelling (liter, labeled); no em dashes.
 - Quick (Warm-up, Check): See it only, one step ("Each step is 100 mL. Start at ...").
 
@@ -30,6 +31,10 @@
 
 
 
+
+
+## Spot-check fixes (19 Dec)
+- From /tmp/review-rs/SPOTCHECK.md: "first labeled mark" only when no label is below it (10 steps); the halfway form for the pointer on the middle mark when the card names halfway (g2-measure-mass-in-grams ido-1, youdo-1, exit-1); 6 or more jug jumps drawn as dots with 1, 2, 3 (g2-measure-capacity-and-volume-in-millilitres wedo-1, youdo-4); G2 division kept where the card's See or Make divides (Rules). The cut-off So line, the G1 "equal jumps" step and the answer notes were L5 only.
 
 
 ## g1-four-operations-with-mass
@@ -366,7 +371,7 @@
 - **ido-1** (full): Write the volume. mL
   - M: Pour water into a measuring jug. Look at the top of the water with your eyes level with it.
   - M: Find the labeled mark just below the water. Touch each small mark up to the top of the water, and count.
-  - S: Find 0 at the bottom of the jug and the first labeled mark, 1 L.
+  - S: Find 0 at the bottom of the jug and the labeled mark 1 L.
   - S: From 0 to 1 L there are 4 small steps.
   - S: From 0 to 1 L is 1,000 mL. 1,000 ÷ 4 = 250. Each step is 250 mL.
   - S: Start at 500 mL, the last labeled mark before the top of the water. Count on in steps of 250 mL to the top of the water.
@@ -382,7 +387,7 @@
 - **wedo-0** (full): Write the volume. mL
   - M: Pour water into a measuring jug. Look at the top of the water with your eyes level with it.
   - M: Find the labeled mark just below the water. Touch each small mark up to the top of the water, and count.
-  - S: Find 0 at the bottom of the jug and the first labeled mark, 1 L.
+  - S: Find 0 at the bottom of the jug and the labeled mark 1 L.
   - S: From 0 to 1 L there are 10 small steps.
   - S: From 0 to 1 L is 1,000 mL. 1,000 ÷ 10 = 100. Each step is 100 mL.
   - S: Start at 0, the bottom of the jug. Count on in steps of 100 mL to the top of the water.
@@ -415,7 +420,7 @@
 - **exit-0** (pill): Find the volume. Each interval is mL. The volume is mL.
   - M: Pour water into a measuring jug. Look at the top of the water with your eyes level with it.
   - M: Find the labeled mark just below the water. Touch each small mark up to the top of the water, and count.
-  - S: Find 0 at the bottom of the jug and the first labeled mark, 1 L. From 0 to 1 L there are 4 small steps.
+  - S: Find 0 at the bottom of the jug and the labeled mark 1 L. From 0 to 1 L there are 4 small steps.
   - S: From 0 to 1 L is 1,000 mL. Share 1,000 mL into 4 equal steps. That is what 1 interval is worth.
   - S: Start at 500 mL, the last labeled mark before the top of the water. Count on one step at a time to the top of the water.
   - S: Write what 1 interval is worth. Then write the volume.
@@ -429,7 +434,7 @@
 - **youdo-2** (line): ★ Find what each interval is worth. 1,000 mL ÷ 4 = mL
   - M: Look at a measuring jug. Find 0 and 1 L.
   - M: Put a finger on 0. Move it to 1 L, one small mark at a time. Count the steps.
-  - S: Find 0 at the bottom of the jug and the first labeled mark, 1 L. From 0 to 1 L there are 4 small steps.
+  - S: Find 0 at the bottom of the jug and the labeled mark 1 L. From 0 to 1 L there are 4 small steps.
   - S: From 0 to 1 L is 1,000 mL. The 4 steps are all the same size.
   - S: Divide 1,000 by 4. Write what each interval is worth.
 - **youdo-4** (line): ★★ Write the volume. L mL
@@ -451,7 +456,7 @@
 - **ido-0** (full): Read the volume. 1 interval = mL Volume = mL
   - M: Pour water into a measuring jug. Look at the top of the water with your eyes level with it.
   - M: Find the labeled mark just below the water. Touch each small mark up to the top of the water, and count.
-  - S: Find 0 at the bottom of the jug and the first labeled mark, 1,000 mL.
+  - S: Find 0 at the bottom of the jug and the labeled mark 1,000 mL.
   - S: From 0 to 1,000 mL there are 10 small steps.
   - S: Share 1,000 mL into 10 equal steps. That is what 1 interval is worth.
   - S: Start at 500 mL, the last labeled mark before the top of the water. Count on one step at a time to the top of the water.
@@ -459,7 +464,7 @@
 - **ido-1** (full): Read the volume. 1 interval = mL Volume = mL
   - M: Pour water into a measuring jug. Look at the top of the water with your eyes level with it.
   - M: Find the labeled mark just below the water. Touch each small mark up to the top of the water, and count.
-  - S: Find 0 at the bottom of the jug and the first labeled mark, 1,000 mL.
+  - S: Find 0 at the bottom of the jug and the labeled mark 1,000 mL.
   - S: From 0 to 1,000 mL there are 4 small steps.
   - S: Share 1,000 mL into 4 equal steps. That is what 1 interval is worth.
   - S: Start at 500 mL, the last labeled mark before the top of the water. Count on one step at a time to the top of the water.
@@ -484,21 +489,21 @@
 - **wedo-1** (line): Read the volume. mL
   - M: Pour water into a measuring jug. Look at the top of the water with your eyes level with it.
   - M: Find the labeled mark just below the water. Touch each small mark up to the top of the water, and count.
-  - S: Find 0 at the bottom of the jug and the first labeled mark, 200 mL. From 0 to 200 mL there are 10 small steps.
+  - S: Find 0 at the bottom of the jug and the labeled mark 200 mL. From 0 to 200 mL there are 10 small steps.
   - S: 200 ÷ 10 = 20. Each step is 20 mL.
   - S: Start at 0, the bottom of the jug. Count on in steps of 20 mL to the top of the water.
   - S: Write the volume.
 - **youdo-0** (line): ★ Read the volume. mL
   - M: Pour water into a measuring jug. Look at the top of the water with your eyes level with it.
   - M: Find the labeled mark just below the water. Touch each small mark up to the top of the water, and count.
-  - S: Find 0 at the bottom of the jug and the first labeled mark, 1,000 mL. From 0 to 1,000 mL there are 10 small steps.
+  - S: Find 0 at the bottom of the jug and the labeled mark 1,000 mL. From 0 to 1,000 mL there are 10 small steps.
   - S: 1,000 ÷ 10 = 100. Each step is 100 mL.
   - S: Start at 0, the bottom of the jug. Count on in steps of 100 mL to the top of the water.
   - S: Write the volume.
 - **youdo-1** (line): ★ Read the volume. mL
   - M: Pour water into a measuring jug. Look at the top of the water with your eyes level with it.
   - M: Find the labeled mark just below the water. Touch each small mark up to the top of the water, and count.
-  - S: Find 0 at the bottom of the jug and the first labeled mark, 1,000 mL. From 0 to 1,000 mL there are 10 small steps.
+  - S: Find 0 at the bottom of the jug and the labeled mark 1,000 mL. From 0 to 1,000 mL there are 10 small steps.
   - S: 1,000 ÷ 10 = 100. Each step is 100 mL.
   - S: Start at 500 mL, the last labeled mark before the top of the water. Count on in steps of 100 mL to the top of the water.
   - S: Write the volume.
@@ -533,7 +538,7 @@
 - **youdo-4** (line): ★★ Read the volume. mL
   - M: Pour water into a measuring jug. Look at the top of the water with your eyes level with it.
   - M: Find the labeled mark just below the water. Touch each small mark up to the top of the water, and count.
-  - S: Find 0 at the bottom of the jug and the first labeled mark, 200 mL. From 0 to 200 mL there are 10 small steps.
+  - S: Find 0 at the bottom of the jug and the labeled mark 200 mL. From 0 to 200 mL there are 10 small steps.
   - S: 200 ÷ 10 = 20. Each step is 20 mL.
   - S: Start at 100 mL, the last labeled mark before the top of the water. Count on in steps of 20 mL to the top of the water.
   - S: Write the volume.
@@ -558,11 +563,9 @@
   - S: Write the mass.
 - **ido-1** (full): What is the mass of the apples? g
   - M: Put the apples on a kitchen scale. Wait for the pointer to stop.
-  - M: Find the labeled mark just before the pointer. Touch each small mark after it, up to the pointer, and count.
-  - S: Find 2 labeled marks: 600 g and 700 g.
-  - S: From 600 g to 700 g there are 2 small steps.
-  - S: 2 steps make 100 g. Count in 50s: 50, 100. Each step is 50 g.
-  - S: Start at 600 g, the last labeled mark before the pointer. Count on in steps of 50 g to the pointer.
+  - M: Find the 2 labeled marks on each side of the pointer. Is it halfway between them?
+  - S: The pointer is halfway between 600 g and 700 g.
+  - S: From 600 g to 700 g is 100 g. Find half of 100 g. Add it to 600 g.
   - S: Write the mass.
 - **wedo-0** (full): What is the mass of the rice? g
   - M: Put the rice on a kitchen scale. Wait for the pointer to stop.
@@ -583,10 +586,9 @@
   - S: Write the mass.
 - **youdo-1** (line): ★ What is the mass of the bag? g
   - M: Put the bag on a kitchen scale. Wait for the pointer to stop.
-  - M: Find the labeled mark just before the pointer. Touch each small mark after it, up to the pointer, and count.
-  - S: Find 2 labeled marks: 400 g and 500 g. From 400 g to 500 g there are 2 small steps.
-  - S: 2 steps make 100 g. Count in 50s: 50, 100. Each step is 50 g.
-  - S: Start at 400 g, the last labeled mark before the pointer. Count on in steps of 50 g to the pointer.
+  - M: Find the 2 labeled marks on each side of the pointer. Is it halfway between them?
+  - S: The pointer is halfway between 400 g and 500 g.
+  - S: From 400 g to 500 g is 100 g. Find half of 100 g. Add it to 400 g.
   - S: Write the mass.
 - **youdo-2** (line): ★ What is the mass of the eraser? Find 1 interval first. 1 interval = g The mass is g
   - M: Put the eraser on a kitchen scale. Wait for the pointer to stop.
@@ -604,10 +606,9 @@
   - S: Write what 1 interval is worth. Then write the mass.
 - **exit-1** (line): The arrow is halfway between 600 g and 700 g. Find the mass. g
   - M: Put a toy on a kitchen scale. Wait for the pointer to stop.
-  - M: Find the labeled mark just before the pointer. Touch each small mark after it, up to the pointer, and count.
-  - S: Find 2 labeled marks: 600 g and 700 g. From 600 g to 700 g there are 2 small steps.
-  - S: 2 steps make 100 g. Count in 50s: 50, 100. Each step is 50 g.
-  - S: Start at 600 g, the last labeled mark before the pointer. Count on in steps of 50 g to the pointer.
+  - M: Find the 2 labeled marks on each side of the pointer. Is it halfway between them?
+  - S: The pointer is halfway between 600 g and 700 g.
+  - S: From 600 g to 700 g is 100 g. Find half of 100 g. Add it to 600 g.
   - S: Write the mass.
 
 ## g2-measure-mass-in-kilograms-and-grams
