@@ -28,5 +28,198 @@
    "The longest line goes furthest."
   ],
   "answer": "The bottom line is the longest."
+ },
+ "wedo-3": {
+  "goal": "We find: how many stickers Saad has left.",
+  "steps": [
+   "Draw a bar model. The whole is 4.",
+   "2 go away. The part that is left is the ? box.",
+   "Take the part from the whole: 4 − 2 = 2.",
+   "So Saad has 2 stickers left."
+  ],
+  "why": "The whole take away one part leaves the other part.",
+  "say": [
+   "4 is the whole.",
+   "I take away the part.",
+   "Saad has 2 left."
+  ],
+  "answer": "4 − 2 = 2. Saad has 2 stickers left."
+ },
+ "exit-0": {
+  "goal": "We find: 9 − 3.",
+  "steps": [
+   "Start at 9. Circle it.",
+   "Jump back 3: 8, 7, 6.",
+   "I land on 6.",
+   "So 9 − 3 = 6."
+  ],
+  "why": "Each jump back takes away 1. 3 jumps back from 9 lands on 6.",
+  "say": [
+   "Start at 9.",
+   "Jump back 3.",
+   "9 − 3 = 6."
+  ],
+  "answer": "9 − 3 = 6.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: 7 − 3 = ? and where we land.",
+  "steps": [
+   "Start at 7. Circle it.",
+   "Jump back 3: 6, 5, 4.",
+   "I land on 4.",
+   "So 7 − 3 = 4. I land on 4."
+  ],
+  "why": "Each jump back takes away 1. 3 jumps back from 7 lands on 4.",
+  "say": [
+   "Start at 7.",
+   "Jump back 3.",
+   "7 − 3 = 4."
+  ],
+  "answer": "7 − 3 = 4. I land on 4."
+ },
+ "ido-1": {
+  "goal": "We find: 8 − 5 = ? and where we land.",
+  "steps": [
+   "Start at 8. Circle it.",
+   "Jump back 5: 7, 6, 5, 4, 3.",
+   "I land on 3.",
+   "So 8 − 5 = 3. I land on 3."
+  ],
+  "why": "Each jump back takes away 1. 5 jumps back from 8 lands on 3.",
+  "say": [
+   "Start at 8.",
+   "Jump back 5.",
+   "8 − 5 = 3."
+  ],
+  "answer": "8 − 5 = 3. I land on 3."
+ },
+ "ido-2": {
+  "goal": "We find: 6 − 2.",
+  "steps": [
+   "Start at 6. Circle it.",
+   "Jump back 2: 5, 4.",
+   "I land on 4.",
+   "So 6 − 2 = 4."
+  ],
+  "why": "Each jump back takes away 1. 2 jumps back from 6 lands on 4.",
+  "say": [
+   "Start at 6.",
+   "Jump back 2.",
+   "6 − 2 = 4."
+  ],
+  "answer": "6 − 2 = 4."
+ },
+ "pre-2": {
+  "goal": "We find: how many are left.",
+  "steps": [
+   "Start with 7.",
+   "Cross out 2.",
+   "Count the ones left: 1, 2, 3, 4, 5.",
+   "So 5 are left."
+  ],
+  "why": "The crossed out ones are gone, so we count only the 5 left.",
+  "say": [
+   "Start with 7.",
+   "Cross out 2.",
+   "7 take away 2 is 5."
+  ],
+  "answer": "5 are left."
+ },
+ "wedo-0": {
+  "goal": "We find: 5 − 4.",
+  "steps": [
+   "Start at 5. Circle it.",
+   "Jump back 4: 4, 3, 2, 1.",
+   "I land on 1.",
+   "So 5 − 4 = 1."
+  ],
+  "why": "Each jump back takes away 1. 4 jumps back from 5 lands on 1.",
+  "say": [
+   "Start at 5.",
+   "Jump back 4.",
+   "5 − 4 = 1."
+  ],
+  "answer": "5 − 4 = 1."
+ },
+ "youdo-0": {
+  "goal": "We find: 6 − 4.",
+  "steps": [
+   "Start at 6. Circle it.",
+   "Jump back 4: 5, 4, 3, 2.",
+   "I land on 2.",
+   "So 6 − 4 = 2."
+  ],
+  "why": "Each jump back takes away 1. 4 jumps back from 6 lands on 2.",
+  "say": [
+   "Start at 6.",
+   "Jump back 4.",
+   "6 − 4 = 2."
+  ],
+  "answer": "6 − 4 = 2."
+ },
+ "youdo-1": {
+  "goal": "We find: 9 − 2.",
+  "steps": [
+   "Start at 9. Circle it.",
+   "Jump back 2: 8, 7.",
+   "I land on 7.",
+   "So 9 − 2 = 7."
+  ],
+  "why": "Each jump back takes away 1. 2 jumps back from 9 lands on 7.",
+  "say": [
+   "Start at 9.",
+   "Jump back 2.",
+   "9 − 2 = 7."
+  ],
+  "answer": "9 − 2 = 7."
+ },
+ "youdo-3": {
+  "goal": "We find: 6 − 3.",
+  "steps": [
+   "Start at 6. Circle it.",
+   "Jump back 3: 5, 4, 3.",
+   "I land on 3.",
+   "So 6 − 3 = 3."
+  ],
+  "why": "Each jump back takes away 1. 3 jumps back from 6 lands on 3.",
+  "say": [
+   "Start at 6.",
+   "Jump back 3.",
+   "6 − 3 = 3."
+  ],
+  "answer": "6 − 3 = 3."
+ },
+ "youdo-4": {
+  "goal": "We find: 10 − 8.",
+  "steps": [
+   "Start at 10. Circle it.",
+   "Jump back 8: 9, 8, 7, 6, 5, 4, 3, 2.",
+   "I land on 2.",
+   "So 10 − 8 = 2."
+  ],
+  "why": "Each jump back takes away 1. 8 jumps back from 10 lands on 2.",
+  "say": [
+   "Start at 10.",
+   "Jump back 8.",
+   "10 − 8 = 2."
+  ],
+  "answer": "10 − 8 = 2."
+ },
+ "youdo-5": {
+  "goal": "We find: 7 − 7.",
+  "steps": [
+   "Start at 7. Circle it.",
+   "Jump back 7: 6, 5, 4, 3, 2, 1, 0.",
+   "I land on 0.",
+   "So 7 − 7 = 0."
+  ],
+  "why": "Each jump back takes away 1. 7 jumps back from 7 lands on 0.",
+  "say": [
+   "Start at 7.",
+   "Jump back 7.",
+   "7 − 7 = 0."
+  ],
+  "answer": "7 − 7 = 0."
  }
 }

@@ -1,0 +1,684 @@
+# add-sub-decimals: problem list for L5 (Write it pass)
+
+107 problems in 17 lessons (by grade: G4 87, G5 20). Template: lessons/player/cpa_types.js, add-sub-decimals. Each line: lesson, problem id, mode, problem text, then the Make it (M) and See it (S) steps.
+
+
+## g4-add-and-subtract-decimals-across-1
+- **warm-1** (quick): Add decimals0.3 + 0.5 =
+  - S: 0.3 is 3 tenths. 0.5 is 5 tenths. Find 3 + 5 tenths, then write it as a decimal.
+- **ido-0** (full): Add 0.7 + 0.5. Fill the first ten frame first. 0.7 + 0.3 = 1 + 0.2 =
+  - M: Put 7 tenth counters on a ten frame. That is 0.7.
+  - M: Add 5 more tenth counters. Fill the frame first: a full frame is 10 tenths, 1 whole.
+  - M: Put the other counters on the next frame.
+  - S: Draw a number line. Start at 0.7. Jump to 1. That is a jump of 0.3.
+  - S: Then jump the rest of 0.5. That is 0.2.
+  - S: So write the number where you land.
+- **ido-1** (full): Add 0.8 + 0.7. Jump to 1, then add the rest. 0.8 + 0.7 =
+  - M: Put 8 tenth counters on a ten frame. That is 0.8.
+  - M: Add 7 more tenth counters. Fill the frame first: a full frame is 10 tenths, 1 whole.
+  - M: Put the other counters on the next frame.
+  - S: Draw a number line. Start at 0.8. Jump to 1. How far is it from 0.8 to 1?
+  - S: Then jump the rest of 0.7.
+  - S: So write the number where you land.
+- **ido-2** (full): Subtract 1.3 − 0.7. Jump back to 1, then take away the rest. 1.3 − 0.7 =
+  - M: Show 1.3 with tenth counters: 1 full ten frame and 3 on the next frame. A full frame is 10 tenths, 1 whole.
+  - M: Take away 7 tenth counters. Take the counters from the part frame first, then the rest from the full frame.
+  - S: Draw a number line. Start at 1.3. Jump back to 1. How far is it from 1.3 to 1?
+  - S: Then jump back the rest of 0.7.
+  - S: So write the number where you land.
+- **wedo-0** (full): Add 0.6 + 0.5 by making 1. 0.6 + 0.4 = 1 1 + =
+  - M: Put 6 tenth counters on a ten frame. That is 0.6.
+  - M: Add 5 more tenth counters. Fill the frame first: a full frame is 10 tenths, 1 whole.
+  - M: Put the other counters on the next frame.
+  - S: Draw a number line. Start at 0.6. Jump to 1. That is a jump of 0.4.
+  - S: Then jump the rest of 0.5.
+  - S: So write the number where you land.
+- **wedo-1** (line): Subtract 1.5 − 0.6. Write each jump. 1.5 − 0.6 =
+  - M: Show 1.5 with tenth counters: 1 full ten frame and 5 on the next frame. A full frame is 10 tenths, 1 whole.
+  - M: Take away 6 tenth counters. Take the counters from the part frame first, then the rest from the full frame.
+  - S: Draw a number line. Start at 1.5. Jump back to 1. How far is it from 1.5 to 1?
+  - S: Then jump back the rest of 0.6.
+  - S: So write the number where you land.
+- **wedo-3** (line): Add 0.78 + 0.47. Partition 0.47 to make 1. 0.78 + 0.22 = 1 1 + =
+  - M: Make 0.78 with place value counters (1, 0.1, 0.01).
+  - M: Add 0.47: first add just enough to make 1. Then add the rest.
+  - S: Draw a number line. Start at 0.78. Jump to 1. That is a jump of 0.22.
+  - S: Then jump the rest of 0.47.
+  - S: So write the number where you land.
+- **youdo-0** (line): ★ Add 0.9 + 0.3. 0.9 + 0.3 =
+  - M: Put 9 tenth counters on a ten frame. That is 0.9.
+  - M: Add 3 more tenth counters. Fill the frame first: a full frame is 10 tenths, 1 whole.
+  - M: Put the other counters on the next frame.
+  - S: Draw a number line. Start at 0.9. Jump to 1. How far is it from 0.9 to 1?
+  - S: Then jump the rest of 0.3.
+  - S: So write the number where you land.
+- **youdo-1** (line): ★ Add 0.7 + 0.6 by making 1. 0.7 + 0.3 = 1 1 + =
+  - M: Put 7 tenth counters on a ten frame. That is 0.7.
+  - M: Add 6 more tenth counters. Fill the frame first: a full frame is 10 tenths, 1 whole.
+  - M: Put the other counters on the next frame.
+  - S: Draw a number line. Start at 0.7. Jump to 1. That is a jump of 0.3.
+  - S: Then jump the rest of 0.6.
+  - S: So write the number where you land.
+- **youdo-3** (line): ★★ Sara runs 0.8 km. Then she runs 0.8 km more. How far does she run? km
+  - M: Make 0.8 with place value counters (1, 0.1).
+  - M: Add 0.8: put the same places together. Exchange 10 for 1 when you need to.
+  - S: Draw a bar model. The parts are 0.8 km and 0.8 km. The whole is what you find.
+  - S: Write the calculation: 0.8 + 0.8. Line up the decimal points.
+  - S: So work it out and write the answer in km.
+- **youdo-6** (line): ★★★ A ribbon is 1.4 m long. Sara cuts off 0.6 m. Then she cuts off 0.5 m. How long is the ribbon now? m
+  - M: Make 1.4 with place value counters (1, 0.1).
+  - M: Take away 0.6. When there are not enough in a place, exchange 1 from the next place for 10.
+  - M: Then take away 0.5. When there are not enough in a place, exchange 1 from the next place for 10.
+  - S: Draw a bar model. The whole is 1.4 m. Take away 0.6 m and 0.5 m. The last part is what is left.
+  - S: First work out 1.4 − 0.6. Line up the decimal points.
+  - S: Then take away 0.5 from what is left.
+  - S: So work it out and write the answer in m.
+- **exit-0** (pill): Add 0.8 + 0.5. Make 1 first. 0.8 + = 1 1 + =
+  - M: Put 8 tenth counters on a ten frame. That is 0.8.
+  - M: Add 5 more tenth counters. Fill the frame first: a full frame is 10 tenths, 1 whole.
+  - M: Put the other counters on the next frame.
+  - S: Draw a number line. Start at 0.8. Jump to 1. How far is it from 0.8 to 1?
+  - S: Then jump the rest of 0.5.
+  - S: So write the number where you land.
+- **exit-1** (pill): Subtract 1.4 − 0.9. Take away down to 1 first. 1.4 − = 1 1 − =
+  - M: Show 1.4 with tenth counters: 1 full ten frame and 4 on the next frame. A full frame is 10 tenths, 1 whole.
+  - M: Take away 9 tenth counters. Take the counters from the part frame first, then the rest from the full frame.
+  - S: Draw a number line. Start at 1.4. Jump back to 1. How far is it from 1.4 to 1?
+  - S: Then jump back the rest of 0.9.
+  - S: So write the number where you land.
+- **youdo-2** (line): ★ Subtract 1.2 − 0.5. 1.2 − 0.5 =
+  - M: Show 1.2 with tenth counters: 1 full ten frame and 2 on the next frame. A full frame is 10 tenths, 1 whole.
+  - M: Take away 5 tenth counters. Take the counters from the part frame first, then the rest from the full frame.
+  - S: Draw a number line. Start at 1.2. Jump back to 1. How far is it from 1.2 to 1?
+  - S: Then jump back the rest of 0.5.
+  - S: So write the number where you land.
+
+## g4-add-decimals-with-different-numbers-of-decimal-places
+- **warm-1** (quick): Subtract decimals across 11.2 − 0.5 =
+  - S: Start at 1.2 on a number line. Jump back to 1, then jump back the rest of 0.5.
+- **pre-1** (quick): 3.51 + 1.36 =
+  - S: Write 3.51 and 1.36 one under the other. Line up the decimal points. Add each column, from the hundredths.
+- **ido-0** (full): Add. Line up the decimal points. 1.4 + 2.53 =
+  - M: Make 1.4 and 2.53 with place value counters (1, 0.1, 0.01), one under the other. Ones under ones.
+  - M: Start with the smallest place. Put the hundredths, tenths and ones together.
+  - S: Write 1.4 and 2.53 in a place value chart, one under the other. Line up the decimal points. 1.4 has no hundredths: write 0 there.
+  - S: So add each column, from the hundredths. Write the decimal point in the answer, under the other points.
+- **ido-1** (full): Add. Write a placeholder 0. 1.6 + 5.32 =
+  - M: Make 1.6 and 5.32 with place value counters (1, 0.1, 0.01), one under the other. Ones under ones.
+  - M: Start with the smallest place. Put the hundredths, tenths and ones together.
+  - S: Write 1.6 and 5.32 in a place value chart, one under the other. Line up the decimal points. 1.6 has no hundredths: write 0 there.
+  - S: So add each column, from the hundredths. Write the decimal point in the answer, under the other points.
+- **ido-2** (full): Add. Exchange when a place has 10 or more. 8.95 + 4.1 =
+  - M: Make 8.95 and 4.1 with place value counters (1, 0.1, 0.01), one under the other. Ones under ones.
+  - M: Start with the smallest place. Put the hundredths together.
+  - M: Then put the tenths together. There are 10 or more: exchange 10 tenths for 1 one. Put it with the ones.
+  - M: Then put the ones together. There are 10 or more: exchange 10 ones for 1 ten. Put it with the tens.
+  - S: Write 8.95 and 4.1 in a place value chart, one under the other. Line up the decimal points. 4.1 has no hundredths: write 0 there.
+  - S: Tenths: 9 + 1 is 10 or more. Exchange 10 tenths for 1 one: write a small 1 at the top of the ones.
+  - S: Ones: 8 + 4 + the small 1 is 10 or more. Exchange 10 ones for 1 ten: write a small 1 at the top of the tens.
+  - S: So add each column, from the hundredths, with the small numbers. Write the decimal point in the answer, under the other points.
+- **wedo-0** (full): Add. Line up the decimal points. 3.02 + 1.6 =
+  - M: Make 3.02 and 1.6 with place value counters (1, 0.1, 0.01), one under the other. Ones under ones.
+  - M: Start with the smallest place. Put the hundredths, tenths and ones together.
+  - S: Write 3.02 and 1.6 in a place value chart, one under the other. Line up the decimal points. 1.6 has no hundredths: write 0 there.
+  - S: So add each column, from the hundredths. Write the decimal point in the answer, under the other points.
+- **wedo-2** (line): Add. Write a placeholder 0. 14.82 + 3.7 =
+  - M: Make 14.82 and 3.7 with place value counters (10, 1, 0.1, 0.01), one under the other. Ones under ones.
+  - M: Start with the smallest place. Put the hundredths together.
+  - M: Then put the tenths together. There are 10 or more: exchange 10 tenths for 1 one. Put it with the ones.
+  - M: Then put the ones and tens together.
+  - S: Write 14.82 and 3.7 in a place value chart, one under the other. Line up the decimal points. 3.7 has no hundredths: write 0 there.
+  - S: Tenths: 8 + 7 is 10 or more. Exchange 10 tenths for 1 one: write a small 1 at the top of the ones.
+  - S: So add each column, from the hundredths, with the small numbers. Write the decimal point in the answer, under the other points.
+- **youdo-0** (line): ★ Add. Line up the decimal points. 2.4 + 3.45 =
+  - M: Make 2.4 and 3.45 with place value counters (1, 0.1, 0.01), one under the other. Ones under ones.
+  - M: Start with the smallest place. Put the hundredths, tenths and ones together.
+  - S: Write 2.4 and 3.45 in a place value chart, one under the other. Line up the decimal points. 2.4 has no hundredths: write 0 there.
+  - S: So add each column, from the hundredths. Write the decimal point in the answer, under the other points.
+- **youdo-1** (line): ★ Add. Write a placeholder 0. 4.7 + 2.15 =
+  - M: Make 4.7 and 2.15 with place value counters (1, 0.1, 0.01), one under the other. Ones under ones.
+  - M: Start with the smallest place. Put the hundredths, tenths and ones together.
+  - S: Write 4.7 and 2.15 in a place value chart, one under the other. Line up the decimal points. 4.7 has no hundredths: write 0 there.
+  - S: So add each column, from the hundredths. Write the decimal point in the answer, under the other points.
+- **youdo-3** (line): ★★ Use the column method. 0.591 + 1.73 =
+  - M: Make 0.591 and 1.73 with place value counters (1, 0.1, 0.01, 0.001), one under the other. Ones under ones.
+  - M: Start with the smallest place. Put the thousandths together.
+  - M: Then put the hundredths together. There are 10 or more: exchange 10 hundredths for 1 tenth. Put it with the tenths.
+  - M: Then put the tenths together. There are 10 or more: exchange 10 tenths for 1 one. Put it with the ones.
+  - M: Then put the ones together.
+  - S: Write 0.591 and 1.73 in a place value chart, one under the other. Line up the decimal points. 1.73 has no thousandths: write 0 there.
+  - S: Hundredths: 9 + 3 is 10 or more. Exchange 10 hundredths for 1 tenth: write a small 1 at the top of the tenths.
+  - S: Tenths: 5 + 7 + the small 1 is 10 or more. Exchange 10 tenths for 1 one: write a small 1 at the top of the ones.
+  - S: So add each column, from the thousandths, with the small numbers. Write the decimal point in the answer, under the other points.
+- **exit-0** (pill): Add. Use the column method. 2.36 + 1.9 =
+  - M: Make 2.36 and 1.9 with place value counters (1, 0.1, 0.01), one under the other. Ones under ones.
+  - M: Start with the smallest place. Put the hundredths together.
+  - M: Then put the tenths together. There are 10 or more: exchange 10 tenths for 1 one. Put it with the ones.
+  - M: Then put the ones together.
+  - S: Write 2.36 and 1.9 in a place value chart, one under the other. Line up the decimal points. 1.9 has no hundredths: write 0 there.
+  - S: Tenths: 3 + 9 is 10 or more. Exchange 10 tenths for 1 one: write a small 1 at the top of the ones.
+  - S: So add each column, from the hundredths, with the small numbers. Write the decimal point in the answer, under the other points.
+- **exit-1** (pill): Add. Use the column method. 0.59 + 11.9 =
+  - M: Make 0.59 and 11.9 with place value counters (10, 1, 0.1, 0.01), one under the other. Ones under ones.
+  - M: Start with the smallest place. Put the hundredths together.
+  - M: Then put the tenths together. There are 10 or more: exchange 10 tenths for 1 one. Put it with the ones.
+  - M: Then put the ones and tens together.
+  - S: Write 0.59 and 11.9 in a place value chart, one under the other. Line up the decimal points. 11.9 has no hundredths: write 0 there.
+  - S: Tenths: 5 + 9 is 10 or more. Exchange 10 tenths for 1 one: write a small 1 at the top of the ones.
+  - S: So add each column, from the hundredths, with the small numbers. Write the decimal point in the answer, under the other points.
+- **youdo-2** (line): ★ Add. Write a placeholder 0. 6.15 + 13.8 =
+  - M: Make 6.15 and 13.8 with place value counters (10, 1, 0.1, 0.01), one under the other. Ones under ones.
+  - M: Start with the smallest place. Put the hundredths, tenths, ones and tens together.
+  - S: Write 6.15 and 13.8 in a place value chart, one under the other. Line up the decimal points. 13.8 has no hundredths: write 0 there.
+  - S: So add each column, from the hundredths. Write the decimal point in the answer, under the other points.
+- **youdo-4** (line): ★★ Use the column method. 3.2 + 1.84 + 0.931 =
+  - M: Make 3.2, 1.84 and 0.931 with place value counters (1, 0.1, 0.01, 0.001), one under the other. Ones under ones.
+  - M: Start with the smallest place. Put the thousandths and hundredths together.
+  - M: Then put the tenths together. There are 10 or more: exchange 10 tenths for 1 one. Put it with the ones.
+  - M: Then put the ones together.
+  - S: Write 3.2, 1.84 and 0.931 in a place value chart, one under the other. Line up the decimal points. 3.2 has no hundredths and thousandths: write 0 there. 1.84 has no thousandths: write 0 there.
+  - S: Tenths: 2 + 8 + 9 is 10 or more. Exchange 10 tenths for 1 one: write a small 1 at the top of the ones.
+  - S: So add each column, from the thousandths, with the small numbers. Write the decimal point in the answer, under the other points.
+- **youdo-5** (line): ★★ A bus drives 72.5 km. Then it drives 103.64 km. Find the total distance. km
+  - M: Make 72.5 with place value counters (100, 10, 1, 0.1, 0.01).
+  - M: Add 103.64: put the same places together. Exchange 10 for 1 when you need to.
+  - S: Draw a bar model. The parts are 72.5 km and 103.64 km. The whole is what you find.
+  - S: Write the calculation: 72.5 + 103.64. Line up the decimal points.
+  - S: So work it out and write the answer in km.
+
+## g4-add-decimals-with-the-same-number-of-decimal-places
+- **ido-0** (full): Add. Line up the decimal points. 4.45 + 3.21 =
+  - M: Make 4.45 and 3.21 with place value counters (1, 0.1, 0.01), one under the other. Ones under ones.
+  - M: Start with the smallest place. Put the hundredths, tenths and ones together.
+  - S: Write 4.45 and 3.21 in a place value chart, one under the other. Line up the decimal points.
+  - S: So add each column, from the hundredths. Write the decimal point in the answer, under the other points.
+- **ido-1** (full): Add. Exchange when a place has 10 or more. 0.85 + 0.26 =
+  - M: Make 0.85 and 0.26 with place value counters (1, 0.1, 0.01), one under the other. Ones under ones.
+  - M: Start with the smallest place. Put the hundredths together. There are 10 or more: exchange 10 hundredths for 1 tenth. Put it with the tenths.
+  - M: Then put the tenths together. There are 10 or more: exchange 10 tenths for 1 one. Put it with the ones.
+  - M: Then put the ones together.
+  - S: Write 0.85 and 0.26 in a place value chart, one under the other. Line up the decimal points.
+  - S: Hundredths: 5 + 6 is 10 or more. Exchange 10 hundredths for 1 tenth: write a small 1 at the top of the tenths.
+  - S: Tenths: 8 + 2 + the small 1 is 10 or more. Exchange 10 tenths for 1 one: write a small 1 at the top of the ones.
+  - S: So add each column, from the hundredths, with the small numbers. Write the decimal point in the answer, under the other points.
+- **ido-2** (full): Add. Exchange when a place has 10 or more. 7.75 + 2.46 =
+  - M: Make 7.75 and 2.46 with place value counters (1, 0.1, 0.01), one under the other. Ones under ones.
+  - M: Start with the smallest place. Put the hundredths together. There are 10 or more: exchange 10 hundredths for 1 tenth. Put it with the tenths.
+  - M: Then put the tenths together. There are 10 or more: exchange 10 tenths for 1 one. Put it with the ones.
+  - M: Then put the ones together. There are 10 or more: exchange 10 ones for 1 ten. Put it with the tens.
+  - S: Write 7.75 and 2.46 in a place value chart, one under the other. Line up the decimal points.
+  - S: Hundredths: 5 + 6 is 10 or more. Exchange 10 hundredths for 1 tenth: write a small 1 at the top of the tenths.
+  - S: Tenths: 7 + 4 + the small 1 is 10 or more. Exchange 10 tenths for 1 one: write a small 1 at the top of the ones.
+  - S: Ones: 7 + 2 + the small 1 is 10 or more. Exchange 10 ones for 1 ten: write a small 1 at the top of the tens.
+  - S: So add each column, from the hundredths, with the small numbers. Write the decimal point in the answer, under the other points.
+- **wedo-0** (full): Add. Line up the decimal points. 5.67 + 2.58 =
+  - M: Make 5.67 and 2.58 with place value counters (1, 0.1, 0.01), one under the other. Ones under ones.
+  - M: Start with the smallest place. Put the hundredths together. There are 10 or more: exchange 10 hundredths for 1 tenth. Put it with the tenths.
+  - M: Then put the tenths together. There are 10 or more: exchange 10 tenths for 1 one. Put it with the ones.
+  - M: Then put the ones together.
+  - S: Write 5.67 and 2.58 in a place value chart, one under the other. Line up the decimal points.
+  - S: Hundredths: 7 + 8 is 10 or more. Exchange 10 hundredths for 1 tenth: write a small 1 at the top of the tenths.
+  - S: Tenths: 6 + 5 + the small 1 is 10 or more. Exchange 10 tenths for 1 one: write a small 1 at the top of the ones.
+  - S: So add each column, from the hundredths, with the small numbers. Write the decimal point in the answer, under the other points.
+- **wedo-1** (line): Add. Line up the decimal points. 8.95 + 4.43 =
+  - M: Make 8.95 and 4.43 with place value counters (1, 0.1, 0.01), one under the other. Ones under ones.
+  - M: Start with the smallest place. Put the hundredths together.
+  - M: Then put the tenths together. There are 10 or more: exchange 10 tenths for 1 one. Put it with the ones.
+  - M: Then put the ones together. There are 10 or more: exchange 10 ones for 1 ten. Put it with the tens.
+  - S: Write 8.95 and 4.43 in a place value chart, one under the other. Line up the decimal points.
+  - S: Tenths: 9 + 4 is 10 or more. Exchange 10 tenths for 1 one: write a small 1 at the top of the ones.
+  - S: Ones: 8 + 4 + the small 1 is 10 or more. Exchange 10 ones for 1 ten: write a small 1 at the top of the tens.
+  - S: So add each column, from the hundredths, with the small numbers. Write the decimal point in the answer, under the other points.
+- **youdo-0** (line): ★ Add. Line up the decimal points. 5.3 + 2.5 =
+  - M: Make 5.3 and 2.5 with place value counters (1, 0.1), one under the other. Ones under ones.
+  - M: Start with the smallest place. Put the tenths and ones together.
+  - S: Write 5.3 and 2.5 in a place value chart, one under the other. Line up the decimal points.
+  - S: So add each column, from the tenths. Write the decimal point in the answer, under the other points.
+- **youdo-1** (line): ★ Add. Line up the decimal points. 6.03 + 3.91 =
+  - M: Make 6.03 and 3.91 with place value counters (1, 0.1, 0.01), one under the other. Ones under ones.
+  - M: Start with the smallest place. Put the hundredths, tenths and ones together.
+  - S: Write 6.03 and 3.91 in a place value chart, one under the other. Line up the decimal points.
+  - S: So add each column, from the hundredths. Write the decimal point in the answer, under the other points.
+- **youdo-3** (line): ★★ Use the column method. 6.37 + 6.26 =
+  - M: Make 6.37 and 6.26 with place value counters (1, 0.1, 0.01), one under the other. Ones under ones.
+  - M: Start with the smallest place. Put the hundredths together. There are 10 or more: exchange 10 hundredths for 1 tenth. Put it with the tenths.
+  - M: Then put the tenths together.
+  - M: Then put the ones together. There are 10 or more: exchange 10 ones for 1 ten. Put it with the tens.
+  - S: Write 6.37 and 6.26 in a place value chart, one under the other. Line up the decimal points.
+  - S: Hundredths: 7 + 6 is 10 or more. Exchange 10 hundredths for 1 tenth: write a small 1 at the top of the tenths.
+  - S: Ones: 6 + 6 is 10 or more. Exchange 10 ones for 1 ten: write a small 1 at the top of the tens.
+  - S: So add each column, from the hundredths, with the small numbers. Write the decimal point in the answer, under the other points.
+- **exit-0** (pill): Add. Use the column method. 4.45 + 3.78 =
+  - M: Make 4.45 and 3.78 with place value counters (1, 0.1, 0.01), one under the other. Ones under ones.
+  - M: Start with the smallest place. Put the hundredths together. There are 10 or more: exchange 10 hundredths for 1 tenth. Put it with the tenths.
+  - M: Then put the tenths together. There are 10 or more: exchange 10 tenths for 1 one. Put it with the ones.
+  - M: Then put the ones together.
+  - S: Write 4.45 and 3.78 in a place value chart, one under the other. Line up the decimal points.
+  - S: Hundredths: 5 + 8 is 10 or more. Exchange 10 hundredths for 1 tenth: write a small 1 at the top of the tenths.
+  - S: Tenths: 4 + 7 + the small 1 is 10 or more. Exchange 10 tenths for 1 one: write a small 1 at the top of the ones.
+  - S: So add each column, from the hundredths, with the small numbers. Write the decimal point in the answer, under the other points.
+- **youdo-2** (line): ★ Add. Exchange when you need to. 2.37 + 1.46 =
+  - M: Make 2.37 and 1.46 with place value counters (1, 0.1, 0.01), one under the other. Ones under ones.
+  - M: Start with the smallest place. Put the hundredths together. There are 10 or more: exchange 10 hundredths for 1 tenth. Put it with the tenths.
+  - M: Then put the tenths and ones together.
+  - S: Write 2.37 and 1.46 in a place value chart, one under the other. Line up the decimal points.
+  - S: Hundredths: 7 + 6 is 10 or more. Exchange 10 hundredths for 1 tenth: write a small 1 at the top of the tenths.
+  - S: So add each column, from the hundredths, with the small numbers. Write the decimal point in the answer, under the other points.
+- **youdo-4** (line): ★★ Use the column method. 3.14 + 5.78 =
+  - M: Make 3.14 and 5.78 with place value counters (1, 0.1, 0.01), one under the other. Ones under ones.
+  - M: Start with the smallest place. Put the hundredths together. There are 10 or more: exchange 10 hundredths for 1 tenth. Put it with the tenths.
+  - M: Then put the tenths and ones together.
+  - S: Write 3.14 and 5.78 in a place value chart, one under the other. Line up the decimal points.
+  - S: Hundredths: 4 + 8 is 10 or more. Exchange 10 hundredths for 1 tenth: write a small 1 at the top of the tenths.
+  - S: So add each column, from the hundredths, with the small numbers. Write the decimal point in the answer, under the other points.
+
+## g4-decimal-sequences
+- **pre-1** (quick): 8.9 + 0.4 =
+  - S: Start at 8.9 on a number line. Jump to 9, then jump the rest of 0.4.
+
+## g4-efficient-strategies-for-adding-and-subtracting-decimals
+- **pre-1** (quick): 6 + 3.4 =
+  - S: Start at 6 on a number line. Jump 3 and 0.4, one jump at a time.
+- **pre-2** (quick): 10 − 0.5 =
+  - S: Start at 10 on a number line. Jump back 0.5.
+- **ido-0** (full): Find 3 + 1.76. Jump the ones, then the tenths, then the hundredths.
+  - M: Make 3 with place value counters (1, 0.1, 0.01).
+  - M: Add 1.76: 1, 0.7 and 0.06. Put each part in its place.
+  - S: Draw a number line. Start at 3. Jump 1.
+  - S: Then jump 0.7.
+  - S: Then jump 0.06.
+  - S: So write the number where you land.
+- **ido-1** (full): Find 16 − 6.33. Subtract 6, then subtract 0.33.
+  - M: Make 16 with place value counters (10, 1, 0.1, 0.01).
+  - M: Take away 6.33: first 6, then 0.33. There are no tenths or hundredths: exchange 1 one for 10 tenths, then 1 tenth for 10 hundredths.
+  - S: Draw a number line. Start at 16. Jump back 6.
+  - S: Then jump back 0.33.
+  - S: So write the number where you land.
+- **wedo-0** (full): Find 3.1 + 8. Start with the greater number.
+  - M: Make 8 with place value counters (1, 0.1).
+  - M: Add 3.1: 3 and 0.1. Put each part in its place.
+  - S: Draw a number line. Start at 8. It is the greater number. Jump 3.
+  - S: Then jump 0.1.
+  - S: So write the number where you land.
+- **wedo-2** (line): Find 4.99 + 2.3. 4.99 is close to 5. 5 + 2.3 = − 0.01 =
+  - M: Make 5 and 2.3 with place value counters (1, 0.1, 0.01). 5 is a little more than 4.99.
+  - M: Put them together. Then take away 0.01. Exchange when you need to.
+  - S: 4.99 is close to 5. It is 0.01 less than 5.
+  - S: Add 5 instead: 5 + 2.3. That is 0.01 too much.
+  - S: So find 5 + 2.3. Then take away 0.01.
+- **youdo-0** (line): ★ Find 6 + 3.5. Jump 3, then jump 0.5.
+  - M: Make 6 with place value counters (1, 0.1).
+  - M: Add 3.5: 3 and 0.5. Put each part in its place.
+  - S: Draw a number line. Start at 6. Jump 3.
+  - S: Then jump 0.5.
+  - S: So write the number where you land.
+- **youdo-3** (line): ★★ Find 12 − 3.6. Subtract 3, then subtract 0.6.
+  - M: Make 12 with place value counters (10, 1, 0.1).
+  - M: Take away 3.6: first 3, then 0.6. There are no tenths: exchange 1 one for 10 tenths.
+  - S: Draw a number line. Start at 12. Jump back 3.
+  - S: Then jump back 0.6.
+  - S: So write the number where you land.
+- **exit-0** (pill): Find 15 − 4.25. 15 − 4.25 =
+  - M: Make 15 with place value counters (10, 1, 0.1, 0.01).
+  - M: Take away 4.25: first 4, then 0.25. There are no tenths or hundredths: exchange 1 one for 10 tenths, then 1 tenth for 10 hundredths.
+  - S: Draw a number line. Start at 15. Jump back 4.
+  - S: Then jump back 0.25.
+  - S: So write the number where you land.
+- **youdo-1** (line): ★ Find 7 − 0.5 on the number line.
+  - M: Make 7 with place value counters (1, 0.1).
+  - M: Take away 0.5. There are no tenths: exchange 1 one for 10 tenths.
+  - S: Draw a number line. Start at 7. Jump back 0.5.
+  - S: So write the number where you land.
+- **youdo-2** (line): ★ Find 4.2 + 3 on the number line.
+  - M: Make 4.2 with place value counters (1, 0.1).
+  - M: Add 3. Put it in its place.
+  - S: Draw a number line. Start at 4.2. Jump 3.
+  - S: So write the number where you land.
+- **youdo-4** (line): ★★ Find 5.99 + 3.2. 5.99 is close to 6. 6 + 3.2 = ___ − 0.01 =
+  - M: Make 6 and 3.2 with place value counters (1, 0.1, 0.01). 6 is a little more than 5.99.
+  - M: Put them together. Then take away 0.01. Exchange when you need to.
+  - S: 5.99 is close to 6. It is 0.01 less than 6.
+  - S: Add 6 instead: 6 + 3.2. That is 0.01 too much.
+  - S: So find 6 + 3.2. Then take away 0.01.
+- **youdo-5** (line): ★★ Add in columns.
+  - M: Make 27.46 and 15.87 with place value counters (10, 1, 0.1, 0.01), one under the other. Ones under ones.
+  - M: Start with the smallest place. Put the hundredths together. There are 10 or more: exchange 10 hundredths for 1 tenth. Put it with the tenths.
+  - M: Then put the tenths together. There are 10 or more: exchange 10 tenths for 1 one. Put it with the ones.
+  - M: Then put the ones together. There are 10 or more: exchange 10 ones for 1 ten. Put it with the tens.
+  - M: Then put the tens together.
+  - S: Write 27.46 and 15.87 in a place value chart, one under the other. Line up the decimal points.
+  - S: Hundredths: 6 + 7 is 10 or more. Exchange 10 hundredths for 1 tenth: write a small 1 at the top of the tenths.
+  - S: Tenths: 4 + 8 + the small 1 is 10 or more. Exchange 10 tenths for 1 one: write a small 1 at the top of the ones.
+  - S: Ones: 7 + 5 + the small 1 is 10 or more. Exchange 10 ones for 1 ten: write a small 1 at the top of the tens.
+  - S: So add each column, from the hundredths, with the small numbers. Write the decimal point in the answer, under the other points.
+- **exit-1** (line): Find 2.99 + 1.4. 2.99 is close to 3. 3 + 1.4 = ___ − 0.01 =
+  - M: Make 3 and 1.4 with place value counters (1, 0.1, 0.01). 3 is a little more than 2.99.
+  - M: Put them together. Then take away 0.01. Exchange when you need to.
+  - S: 2.99 is close to 3. It is 0.01 less than 3.
+  - S: Add 3 instead: 3 + 1.4. That is 0.01 too much.
+  - S: So find 3 + 1.4. Then take away 0.01.
+
+## g4-subtract-decimals-with-different-numbers-of-decimal-places
+- **pre-0** (quick): 8.6 − 4.3 =
+  - S: Write 8.6 over 4.3. Line up the decimal points. Take away in each column, from the tenths.
+- **ido-0** (full): Find 6.73 − 1.3. Write the placeholder 0 first.
+  - M: Make 6.73 with place value counters (1, 0.1, 0.01). Do not make 1.3.
+  - M: Take away 1.3: 1 one and 3 tenths.
+  - S: Write 6.73 over 1.3 in a place value chart. Line up the decimal points. 1.3 has no hundredths: write 0 there.
+  - S: So take away in each column, from the hundredths. Write the decimal point in the answer, under the other points.
+- **ido-1** (full): Find 3.18 − 1.6. Exchange 1 one for 10 tenths.
+  - M: Make 3.18 with place value counters (1, 0.1, 0.01). Do not make 1.6.
+  - M: There are not enough tenths to take away 6. Exchange 1 one for 10 tenths.
+  - M: Take away 1.6: 1 one and 6 tenths.
+  - S: Write 3.18 over 1.6 in a place value chart. Line up the decimal points. 1.6 has no hundredths: write 0 there.
+  - S: Tenths: 1 is less than 6. Exchange 1 one for 10 tenths. Cross out and write the new numbers: ones 2 and tenths 11.
+  - S: So take away in each column, from the hundredths. Write the decimal point in the answer, under the other points.
+- **wedo-0** (full): Find 5.36 − 1.2. Complete the column method.
+  - M: Make 5.36 with place value counters (1, 0.1, 0.01). Do not make 1.2.
+  - M: Take away 1.2: 1 one and 2 tenths.
+  - S: Write 5.36 over 1.2 in a place value chart. Line up the decimal points. 1.2 has no hundredths: write 0 there.
+  - S: So take away in each column, from the hundredths. Write the decimal point in the answer, under the other points.
+- **youdo-0** (line): ★ Find 5.36 − 3.5. Complete the column method.
+  - M: Make 5.36 with place value counters (1, 0.1, 0.01). Do not make 3.5.
+  - M: There are not enough tenths to take away 5. Exchange 1 one for 10 tenths.
+  - M: Take away 3.5: 3 ones and 5 tenths.
+  - S: Write 5.36 over 3.5 in a place value chart. Line up the decimal points. 3.5 has no hundredths: write 0 there.
+  - S: Tenths: 3 is less than 5. Exchange 1 one for 10 tenths. Cross out and write the new numbers: ones 4 and tenths 13.
+  - S: So take away in each column, from the hundredths. Write the decimal point in the answer, under the other points.
+- **exit-0** (pill): Find 8.4 − 2.15. Complete the column method.
+  - M: Make 8.4 with place value counters (1, 0.1, 0.01). 8.4 has no hundredths. Do not make 2.15.
+  - M: There are no hundredths. Exchange 1 tenth for 10 hundredths.
+  - M: Take away 2.15: 2 ones, 1 tenth and 5 hundredths.
+  - S: Write 8.4 over 2.15 in a place value chart. Line up the decimal points. 8.4 has no hundredths: write 0 there.
+  - S: Hundredths: 0 is less than 5. Exchange 1 tenth for 10 hundredths. Cross out and write the new numbers: tenths 3 and hundredths 10.
+  - S: So take away in each column, from the hundredths. Write the decimal point in the answer, under the other points.
+- **youdo-1** (line): ★ Find 4.7 − 1.35. Complete the column method.
+  - M: Make 4.7 with place value counters (1, 0.1, 0.01). 4.7 has no hundredths. Do not make 1.35.
+  - M: There are no hundredths. Exchange 1 tenth for 10 hundredths.
+  - M: Take away 1.35: 1 one, 3 tenths and 5 hundredths.
+  - S: Write 4.7 over 1.35 in a place value chart. Line up the decimal points. 4.7 has no hundredths: write 0 there.
+  - S: Hundredths: 0 is less than 5. Exchange 1 tenth for 10 hundredths. Cross out and write the new numbers: tenths 6 and hundredths 10.
+  - S: So take away in each column, from the hundredths. Write the decimal point in the answer, under the other points.
+- **youdo-2** (line): ★ Find 9.59 − 1.8. Complete the column method.
+  - M: Make 9.59 with place value counters (1, 0.1, 0.01). Do not make 1.8.
+  - M: There are not enough tenths to take away 8. Exchange 1 one for 10 tenths.
+  - M: Take away 1.8: 1 one and 8 tenths.
+  - S: Write 9.59 over 1.8 in a place value chart. Line up the decimal points. 1.8 has no hundredths: write 0 there.
+  - S: Tenths: 5 is less than 8. Exchange 1 one for 10 tenths. Cross out and write the new numbers: ones 8 and tenths 15.
+  - S: So take away in each column, from the hundredths. Write the decimal point in the answer, under the other points.
+- **youdo-5** (line): ★★ A plank is 2.6 m long. A worker cuts off 0.52 m. How long is the plank now? m
+  - M: Make 2.6 with place value counters (1, 0.1, 0.01).
+  - M: Take away 0.52. When there are not enough in a place, exchange 1 from the next place for 10.
+  - S: Draw a bar model. The whole is 2.6 m. Take away 0.52 m. The other part is what is left.
+  - S: Write the calculation: 2.6 − 0.52. Line up the decimal points.
+  - S: So work it out and write the answer in m.
+- **exit-1** (line): Find the answer. 9.5 − 3.82 =
+  - M: Make 9.5 with place value counters (1, 0.1, 0.01). 9.5 has no hundredths. Do not make 3.82.
+  - M: There are no hundredths. Exchange 1 tenth for 10 hundredths.
+  - M: There are not enough tenths to take away 8. Exchange 1 one for 10 tenths.
+  - M: Take away 3.82: 3 ones, 8 tenths and 2 hundredths.
+  - S: Write 9.5 over 3.82 in a place value chart. Line up the decimal points. 9.5 has no hundredths: write 0 there.
+  - S: Hundredths: 0 is less than 2. Exchange 1 tenth for 10 hundredths. Cross out and write the new numbers: tenths 4 and hundredths 10.
+  - S: Tenths: 4 is less than 8. Exchange 1 one for 10 tenths. Cross out and write the new numbers: ones 8 and tenths 14.
+  - S: So take away in each column, from the hundredths. Write the decimal point in the answer, under the other points.
+
+## g4-subtract-decimals-with-the-same-number-of-decimal-places
+- **pre-2** (quick): 6.4 − 3.1 in columns
+  - S: Write 6.4 over 3.1. Line up the decimal points. Take away in each column, from the tenths.
+- **ido-0** (full): Subtract in columns.
+  - M: Make 4.68 with place value counters (1, 0.1, 0.01). Do not make 2.45.
+  - M: Take away 2.45: 2 ones, 4 tenths and 5 hundredths.
+  - S: Write 4.68 over 2.45 in a place value chart. Line up the decimal points.
+  - S: So take away in each column, from the hundredths. Write the decimal point in the answer, under the other points.
+- **ido-1** (full): Subtract in columns. Exchange 1 tenth for 10 hundredths.
+  - M: Make 3.42 with place value counters (1, 0.1, 0.01). Do not make 1.27.
+  - M: There are not enough hundredths to take away 7. Exchange 1 tenth for 10 hundredths.
+  - M: Take away 1.27: 1 one, 2 tenths and 7 hundredths.
+  - S: Write 3.42 over 1.27 in a place value chart. Line up the decimal points.
+  - S: Hundredths: 2 is less than 7. Exchange 1 tenth for 10 hundredths. Cross out and write the new numbers: tenths 3 and hundredths 12.
+  - S: So take away in each column, from the hundredths. Write the decimal point in the answer, under the other points.
+- **wedo-0** (full): Subtract in columns. Exchange 1 one for 10 tenths.
+  - M: Make 7.5 with place value counters (1, 0.1). Do not make 2.8.
+  - M: There are not enough tenths to take away 8. Exchange 1 one for 10 tenths.
+  - M: Take away 2.8: 2 ones and 8 tenths.
+  - S: Write 7.5 over 2.8 in a place value chart. Line up the decimal points.
+  - S: Tenths: 5 is less than 8. Exchange 1 one for 10 tenths. Cross out and write the new numbers: ones 6 and tenths 15.
+  - S: So take away in each column, from the tenths. Write the decimal point in the answer, under the other points.
+- **youdo-0** (line): ★ Subtract in columns.
+  - M: Make 5.86 with place value counters (1, 0.1, 0.01). Do not make 3.42.
+  - M: Take away 3.42: 3 ones, 4 tenths and 2 hundredths.
+  - S: Write 5.86 over 3.42 in a place value chart. Line up the decimal points.
+  - S: So take away in each column, from the hundredths. Write the decimal point in the answer, under the other points.
+- **youdo-1** (line): ★ Subtract in columns.
+  - M: Make 9.7 with place value counters (1, 0.1). Do not make 4.3.
+  - M: Take away 4.3: 4 ones and 3 tenths.
+  - S: Write 9.7 over 4.3 in a place value chart. Line up the decimal points.
+  - S: So take away in each column, from the tenths. Write the decimal point in the answer, under the other points.
+- **youdo-2** (line): ★ 0.8 − 0.5 =
+  - M: Make 0.8 with place value counters (0.1). Do not make 0.5.
+  - M: Take away 0.5.
+  - S: Use a strip of 10 tenths. 0.8 is 8 tenths. 0.5 is 5 tenths.
+  - S: Think of the whole numbers: 8 − 5. Here they are tenths.
+  - S: So find 8 tenths − 5 tenths. Write the answer as a decimal.
+- **youdo-3** (line): ★★ Subtract in columns. Exchange when you need to.
+  - M: Make 6.32 with place value counters (1, 0.1, 0.01). Do not make 2.75.
+  - M: There are not enough hundredths to take away 5. Exchange 1 tenth for 10 hundredths.
+  - M: There are not enough tenths to take away 7. Exchange 1 one for 10 tenths.
+  - M: Take away 2.75: 2 ones, 7 tenths and 5 hundredths.
+  - S: Write 6.32 over 2.75 in a place value chart. Line up the decimal points.
+  - S: Hundredths: 2 is less than 5. Exchange 1 tenth for 10 hundredths. Cross out and write the new numbers: tenths 2 and hundredths 12.
+  - S: Tenths: 2 is less than 7. Exchange 1 one for 10 tenths. Cross out and write the new numbers: ones 5 and tenths 12.
+  - S: So take away in each column, from the hundredths. Write the decimal point in the answer, under the other points.
+- **youdo-4** (line): ★★ Subtract in columns. Exchange when you need to.
+  - M: Make 12.04 with place value counters (10, 1, 0.1, 0.01). Do not make 3.65.
+  - M: There are not enough hundredths to take away 5. There are no tenths either. Exchange 1 one for 10 tenths.
+  - M: Then exchange 1 tenth for 10 hundredths.
+  - M: There are not enough ones to take away 3. Exchange 1 ten for 10 ones.
+  - M: Take away 3.65: 3 ones, 6 tenths and 5 hundredths.
+  - S: Write 12.04 over 3.65 in a place value chart. Line up the decimal points.
+  - S: Hundredths: 4 is less than 5, and there are no tenths. Exchange 1 one for 10 tenths. Then exchange 1 tenth for 10 hundredths. Cross out and write the new numbers: ones 1, tenths 9 and hundredths 14.
+  - S: Ones: 1 is less than 3. Exchange 1 ten for 10 ones. Cross out and write the new numbers: tens 0 and ones 11.
+  - S: So take away in each column, from the hundredths. Write the decimal point in the answer, under the other points.
+- **exit-0** (pill): Subtract in columns.
+  - M: Make 7.43 with place value counters (1, 0.1, 0.01). Do not make 2.18.
+  - M: There are not enough hundredths to take away 8. Exchange 1 tenth for 10 hundredths.
+  - M: Take away 2.18: 2 ones, 1 tenth and 8 hundredths.
+  - S: Write 7.43 over 2.18 in a place value chart. Line up the decimal points.
+  - S: Hundredths: 3 is less than 8. Exchange 1 tenth for 10 hundredths. Cross out and write the new numbers: tenths 3 and hundredths 13.
+  - S: So take away in each column, from the hundredths. Write the decimal point in the answer, under the other points.
+
+## g4-use-known-facts-to-add-and-subtract-decimals-within-1
+- **ido-0** (full): I know 3 + 4 = 7. Use it to add. 3 tenths + 4 tenths = tenths 0.3 + 0.4 =
+  - M: Make 0.3 and 0.4 with place value counters (0.1), one under the other.
+  - M: Put the same places together.
+  - S: Use a strip of 10 tenths. 0.3 is 3 tenths. 0.4 is 4 tenths.
+  - S: Use the fact you know: 3 + 4 = 7. Here the numbers are tenths.
+  - S: So find 3 tenths + 4 tenths. Write the answer as a decimal.
+- **ido-1** (full): I know 34 + 15 = 49. Use it to add. 0.34 + 0.15 =
+  - M: Make 0.34 and 0.15 with place value counters (0.1, 0.01), one under the other.
+  - M: Put the same places together.
+  - S: Use a hundred square: each small square is 1 hundredth. 0.34 is 34 hundredths. 0.15 is 15 hundredths.
+  - S: Use the fact you know: 34 + 15 = 49. Here the numbers are hundredths.
+  - S: So find 34 hundredths + 15 hundredths. Write the answer as a decimal.
+- **ido-2** (full): I know 56 − 12 = 44. Use it to subtract. 0.56 − 0.12 =
+  - M: Make 0.56 with place value counters (0.1, 0.01). Do not make 0.12.
+  - M: Take away 0.12.
+  - S: Use a hundred square: each small square is 1 hundredth. 0.56 is 56 hundredths. 0.12 is 12 hundredths.
+  - S: Use the fact you know: 56 − 12 = 44. Here the numbers are hundredths.
+  - S: So find 56 hundredths − 12 hundredths. Write the answer as a decimal.
+- **wedo-0** (full): I know 2 + 6 = 8. Use it to add. 0.02 + 0.06 =
+  - M: Make 0.02 and 0.06 with place value counters (0.1, 0.01), one under the other.
+  - M: Put the same places together.
+  - S: Use a hundred square: each small square is 1 hundredth. 0.02 is 2 hundredths. 0.06 is 6 hundredths.
+  - S: Use the fact you know: 2 + 6 = 8. Here the numbers are hundredths.
+  - S: So find 2 hundredths + 6 hundredths. Write the answer as a decimal.
+- **wedo-3** (line): Add. Exchange 10 hundredths for 1 tenth. 0.14 + 0.36 =
+  - M: Make 0.14 and 0.36 with place value counters (0.1, 0.01), one under the other.
+  - M: Put the same places together. There are 10 or more hundredths: exchange 10 hundredths for 1 tenth.
+  - S: Use a hundred square: each small square is 1 hundredth. 0.14 is 14 hundredths. 0.36 is 36 hundredths.
+  - S: Think of the whole numbers: 14 + 36. Here they are hundredths.
+  - S: So find 14 hundredths + 36 hundredths. Write the answer as a decimal.
+- **youdo-0** (line): ★ I know 5 + 3 = 8. Use it to add. 5 tenths + 3 tenths = tenths 0.5 + 0.3 =
+  - M: Make 0.5 and 0.3 with place value counters (0.1), one under the other.
+  - M: Put the same places together.
+  - S: Use a strip of 10 tenths. 0.5 is 5 tenths. 0.3 is 3 tenths.
+  - S: Use the fact you know: 5 + 3 = 8. Here the numbers are tenths.
+  - S: So find 5 tenths + 3 tenths. Write the answer as a decimal.
+- **youdo-1** (line): ★ I know 23 + 41 = 64. Use it to add. 0.23 + 0.41 =
+  - M: Make 0.23 and 0.41 with place value counters (0.1, 0.01), one under the other.
+  - M: Put the same places together.
+  - S: Use a hundred square: each small square is 1 hundredth. 0.23 is 23 hundredths. 0.41 is 41 hundredths.
+  - S: Use the fact you know: 23 + 41 = 64. Here the numbers are hundredths.
+  - S: So find 23 hundredths + 41 hundredths. Write the answer as a decimal.
+- **youdo-3** (line): ★★ Subtract. 0.67 − 0.25 =
+  - M: Make 0.67 with place value counters (0.1, 0.01). Do not make 0.25.
+  - M: Take away 0.25.
+  - S: Use a hundred square: each small square is 1 hundredth. 0.67 is 67 hundredths. 0.25 is 25 hundredths.
+  - S: Think of the whole numbers: 67 − 25. Here they are hundredths.
+  - S: So find 67 hundredths − 25 hundredths. Write the answer as a decimal.
+- **youdo-6** (line): ★★★ A bottle has 0.75 L of juice. Sara drinks 0.2 L. Then Ali drinks 0.15 L. How much juice is left? L
+  - M: Make 0.75 with place value counters (1, 0.1, 0.01).
+  - M: Take away 0.2. When there are not enough in a place, exchange 1 from the next place for 10.
+  - M: Then take away 0.15. When there are not enough in a place, exchange 1 from the next place for 10.
+  - S: Draw a bar model. The whole is 0.75 L. Take away 0.2 L and 0.15 L. The last part is what is left.
+  - S: First work out 0.75 − 0.2. Line up the decimal points.
+  - S: Then take away 0.15 from what is left.
+  - S: So work it out and write the answer in L.
+- **exit-0** (pill): I know 56 + 12 = 68. Use it to add. 0.56 + 0.12 =
+  - M: Make 0.56 and 0.12 with place value counters (0.1, 0.01), one under the other.
+  - M: Put the same places together.
+  - S: Use a hundred square: each small square is 1 hundredth. 0.56 is 56 hundredths. 0.12 is 12 hundredths.
+  - S: Use the fact you know: 56 + 12 = 68. Here the numbers are hundredths.
+  - S: So find 56 hundredths + 12 hundredths. Write the answer as a decimal.
+- **youdo-2** (line): ★ I know 9 − 4 = 5. Use it to subtract. 9 hundredths − 4 hundredths = hundredths 0.09 − 0.04 =
+  - M: Make 0.09 with place value counters (0.1, 0.01). Do not make 0.04.
+  - M: Take away 0.04.
+  - S: Use a hundred square: each small square is 1 hundredth. 0.09 is 9 hundredths. 0.04 is 4 hundredths.
+  - S: Use the fact you know: 9 − 4 = 5. Here the numbers are hundredths.
+  - S: So find 9 hundredths − 4 hundredths. Write the answer as a decimal.
+- **exit-1** (line): Add. Think: tenths with tenths. 0.5 + 0.12 =
+  - M: Make 0.5 and 0.12 with place value counters (0.1, 0.01), one under the other.
+  - M: Put the same places together.
+  - S: Use a hundred square: each small square is 1 hundredth. 0.5 is 5 tenths, that is 50 hundredths. 0.12 is 12 hundredths.
+  - S: Think of the whole numbers: 50 + 12. Here they are hundredths.
+  - S: So find 50 hundredths + 12 hundredths. Write the answer as a decimal.
+
+## g5-add-and-subtract-decimals
+- **ido-0** (full): Find 2.5 + 3.16 on the place value chart. 2.5 + 3.16 =
+  - M: Make 2.5 and 3.16 with place value counters (1, 0.1, 0.01), one under the other. Ones under ones.
+  - M: Start with the smallest place. Put the hundredths, tenths and ones together.
+  - S: Write 2.5 and 3.16 in a place value chart, one under the other. Line up the decimal points. 2.5 has no hundredths: write 0 there.
+  - S: So add each column, from the hundredths. Write the decimal point in the answer, under the other points.
+- **ido-1** (full): Find 3.18 − 1.6. Exchange 1 one for 10 tenths. 3.18 − 1.6 =
+  - M: Make 3.18 with place value counters (1, 0.1, 0.01). Do not make 1.6.
+  - M: There are not enough tenths to take away 6. Exchange 1 one for 10 tenths.
+  - M: Take away 1.6: 1 one and 6 tenths.
+  - S: Write 3.18 over 1.6 in a place value chart. Line up the decimal points. 1.6 has no hundredths: write 0 there.
+  - S: Tenths: 1 is less than 6. Exchange 1 one for 10 tenths. Cross out and write the new numbers: ones 2 and tenths 11.
+  - S: So take away in each column, from the hundredths. Write the decimal point in the answer, under the other points.
+- **wedo-0** (full): Find 6.73 − 1.3 on the place value chart. 6.73 − 1.3 =
+  - M: Make 6.73 with place value counters (1, 0.1, 0.01). Do not make 1.3.
+  - M: Take away 1.3: 1 one and 3 tenths.
+  - S: Write 6.73 over 1.3 in a place value chart. Line up the decimal points. 1.3 has no hundredths: write 0 there.
+  - S: So take away in each column, from the hundredths. Write the decimal point in the answer, under the other points.
+- **wedo-1** (line): Line up the points. Find the sum. 15.027 + 9.58 =
+  - M: Make 15.027 and 9.58 with place value counters (10, 1, 0.1, 0.01, 0.001), one under the other. Ones under ones.
+  - M: Start with the smallest place. Put the thousandths together.
+  - M: Then put the hundredths together. There are 10 or more: exchange 10 hundredths for 1 tenth. Put it with the tenths.
+  - M: Then put the tenths together.
+  - M: Then put the ones together. There are 10 or more: exchange 10 ones for 1 ten. Put it with the tens.
+  - M: Then put the tens together.
+  - S: Write 15.027 and 9.58 in a place value chart, one under the other. Line up the decimal points. 9.58 has no thousandths: write 0 there.
+  - S: Hundredths: 2 + 8 is 10 or more. Exchange 10 hundredths for 1 tenth: write a small 1 at the top of the tenths.
+  - S: Ones: 5 + 9 is 10 or more. Exchange 10 ones for 1 ten: write a small 1 at the top of the tens.
+  - S: So add each column, from the thousandths, with the small numbers. Write the decimal point in the answer, under the other points.
+- **wedo-2** (line): A bottle holds 1.5 L of water. Sara drinks 0.65 L. How much water is left? 1.5 − 0.65 = L
+  - M: Make 1.5 with place value counters (1, 0.1, 0.01).
+  - M: Take away 0.65. When there are not enough in a place, exchange 1 from the next place for 10.
+  - S: Draw a bar model. The whole is 1.5 L. Take away 0.65 L. The other part is what is left.
+  - S: Write the calculation: 1.5 − 0.65. Line up the decimal points.
+  - S: So work it out and write the answer in L.
+- **youdo-0** (line): ★ Use the place value chart. 12.35 + 4.12 = ? 12.35 + 4.12 =
+  - M: Make 12.35 and 4.12 with place value counters (10, 1, 0.1, 0.01), one under the other. Ones under ones.
+  - M: Start with the smallest place. Put the hundredths, tenths, ones and tens together.
+  - S: Write 12.35 and 4.12 in a place value chart, one under the other. Line up the decimal points.
+  - S: So add each column, from the hundredths. Write the decimal point in the answer, under the other points.
+- **youdo-1** (line): ★ Use the place value chart. 18.62 − 4.31 = ? 18.62 − 4.31 =
+  - M: Make 18.62 with place value counters (10, 1, 0.1, 0.01). Do not make 4.31.
+  - M: Take away 4.31: 4 ones, 3 tenths and 1 hundredth.
+  - S: Write 18.62 over 4.31 in a place value chart. Line up the decimal points.
+  - S: So take away in each column, from the hundredths. Write the decimal point in the answer, under the other points.
+- **youdo-2** (line): ★ Use the place value chart. 6.48 + 2.35 = ? Make an exchange. 6.48 + 2.35 =
+  - M: Make 6.48 and 2.35 with place value counters (1, 0.1, 0.01), one under the other. Ones under ones.
+  - M: Start with the smallest place. Put the hundredths together. There are 10 or more: exchange 10 hundredths for 1 tenth. Put it with the tenths.
+  - M: Then put the tenths and ones together.
+  - S: Write 6.48 and 2.35 in a place value chart, one under the other. Line up the decimal points.
+  - S: Hundredths: 8 + 5 is 10 or more. Exchange 10 hundredths for 1 tenth: write a small 1 at the top of the tenths.
+  - S: So add each column, from the hundredths, with the small numbers. Write the decimal point in the answer, under the other points.
+- **youdo-4** (line): ★★ Work out 23.42 − 1.06. Line up the decimal points. 23.42 − 1.06 =
+  - M: Make 23.42 with place value counters (10, 1, 0.1, 0.01). Do not make 1.06.
+  - M: There are not enough hundredths to take away 6. Exchange 1 tenth for 10 hundredths.
+  - M: Take away 1.06: 1 one and 6 hundredths.
+  - S: Write 23.42 over 1.06 in a place value chart. Line up the decimal points.
+  - S: Hundredths: 2 is less than 6. Exchange 1 tenth for 10 hundredths. Cross out and write the new numbers: tenths 3 and hundredths 12.
+  - S: So take away in each column, from the hundredths. Write the decimal point in the answer, under the other points.
+- **exit-0** (pill): 12.25 + 3.09 =
+  - M: Make 12.25 and 3.09 with place value counters (10, 1, 0.1, 0.01), one under the other. Ones under ones.
+  - M: Start with the smallest place. Put the hundredths together. There are 10 or more: exchange 10 hundredths for 1 tenth. Put it with the tenths.
+  - M: Then put the tenths, ones and tens together.
+  - S: Write 12.25 and 3.09 in a place value chart, one under the other. Line up the decimal points.
+  - S: Hundredths: 5 + 9 is 10 or more. Exchange 10 hundredths for 1 tenth: write a small 1 at the top of the tenths.
+  - S: So add each column, from the hundredths, with the small numbers. Write the decimal point in the answer, under the other points.
+
+## g5-area-of-any-triangle
+- **warm-2** (quick): Decimals6.2 − 2.5 =
+  - S: Write 6.2 over 2.5. Line up the decimal points. Take away in each column, from the tenths. When the top digit is too small, exchange 1 from the next place for 10.
+
+## g5-consolidation-of-arithmetic
+- **wedo-1** (line): Find the value. 7.5 − 2.38 =
+  - M: Make 7.5 with place value counters (1, 0.1, 0.01). 7.5 has no hundredths. Do not make 2.38.
+  - M: There are no hundredths. Exchange 1 tenth for 10 hundredths.
+  - M: Take away 2.38: 2 ones, 3 tenths and 8 hundredths.
+  - S: Write 7.5 over 2.38 in a place value chart. Line up the decimal points. 7.5 has no hundredths: write 0 there.
+  - S: Hundredths: 0 is less than 8. Exchange 1 tenth for 10 hundredths. Cross out and write the new numbers: tenths 4 and hundredths 10.
+  - S: So take away in each column, from the hundredths. Write the decimal point in the answer, under the other points.
+- **youdo-6** (line): ★★ Find the value of 6.4 + 2.75. 6.4 + 2.75 =
+  - M: Make 6.4 and 2.75 with place value counters (1, 0.1, 0.01), one under the other. Ones under ones.
+  - M: Start with the smallest place. Put the hundredths together.
+  - M: Then put the tenths together. There are 10 or more: exchange 10 tenths for 1 one. Put it with the ones.
+  - M: Then put the ones together.
+  - S: Write 6.4 and 2.75 in a place value chart, one under the other. Line up the decimal points. 6.4 has no hundredths: write 0 there.
+  - S: Tenths: 4 + 7 is 10 or more. Exchange 10 tenths for 1 one: write a small 1 at the top of the ones.
+  - S: So add each column, from the hundredths, with the small numbers. Write the decimal point in the answer, under the other points.
+
+## g5-equivalent-fractions-decimals-and-percentages
+- **warm-3** (quick): Decimals5.2 − 1.7 =
+  - S: Write 5.2 over 1.7. Line up the decimal points. Take away in each column, from the tenths. When the top digit is too small, exchange 1 from the next place for 10.
+
+## g5-multiply-fractions-by-integers
+- **warm-2** (quick): Decimals3.45 + 1.2 =
+  - S: Write 3.45 and 1.2 one under the other. Line up the decimal points. 1.2 has no hundredths: write 0 there. Add each column, from the hundredths.
+
+## g5-place-value-within-1
+- **warm-3** (quick): Add decimals0.3 + 0.4 =
+  - S: 0.3 is 3 tenths. 0.4 is 4 tenths. Find 3 + 4 tenths, then write it as a decimal.
+
+## g5-problem-solving-across-strands
+- **pre-1** (quick): 5.00 − 1.75 =
+  - S: Write 5.00 over 1.75. Line up the decimal points. Take away in each column, from the hundredths. When the top digit is too small, exchange 1 from the next place for 10.
+- **youdo-6** (line): ★★★ A tank has 3.5 liters of water. 1.75 liters are used. Then 0.8 liters are added. How much water is in the tank now? liters
+  - M: Make 3.5 with place value counters (1, 0.1, 0.01).
+  - M: Take away 1.75. When there are not enough in a place, exchange 1 from the next place for 10.
+  - M: Then add 0.8: put the same places together. Exchange 10 for 1 when you need to.
+  - S: Draw a bar model. The whole is 3.5 liters. Take away 1.75 liters. Then put 0.8 liters with what is left.
+  - S: First work out 3.5 − 1.75. Line up the decimal points.
+  - S: Then add 0.8 to what is left.
+  - S: So work it out and write the answer in liters.
+
+## g5-reasoning-tasks
+- **pre-0** (quick): 0.5 + 0.25 =
+  - S: 0.5 is 5 tenths, that is 50 hundredths. 0.25 is 25 hundredths. Find 50 + 25 hundredths, then write it as a decimal.
+
+## g5-volume-of-a-cuboid
+- **warm-3** (quick): Decimals3.25 − 1.1 =
+  - S: Write 3.25 over 1.1. Line up the decimal points. 1.1 has no hundredths: write 0 there. Take away in each column, from the hundredths.

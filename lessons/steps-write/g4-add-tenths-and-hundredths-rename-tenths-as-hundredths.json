@@ -42,5 +42,24 @@
    "60 × 10 = 600."
   ],
   "answer": "6 × 10 = 60. 60 × 10 = 600."
+ },
+ "warm-2": {
+  "goal": "We find: 476 + 358 = .",
+  "steps": [
+   "Write 476 over 358, ones under ones.",
+   "Ones: 6 + 8 = 14. Exchange 10 ones for 1 ten: 4 ones left.",
+   "Tens: 7 + 5 + the exchanged 1 = 13.",
+   "Exchange 10 tens for 1 hundred: 3 tens left.",
+   "Hundreds: 4 + 3 + the exchanged 1 = 8.",
+   "So 476 + 358 = 834."
+  ],
+  "why": "10 ones make 1 ten, and 10 tens make 1 hundred. The exchanged 1 is added in the next column.",
+  "say": [
+   "Ones under ones.",
+   "Ones: 14. Exchange 10.",
+   "Tens: 13. Exchange 10.",
+   "476 + 358 = 834."
+  ],
+  "answer": "476 + 358 = 834."
  }
 }

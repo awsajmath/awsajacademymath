@@ -1,0 +1,447 @@
+# equal-groups: problem list for L5 (Write it pass)
+
+80 problems in 10 lessons (by grade: K 16, G1 41, G2 17, G3 6). Template: lessons/player/cpa_types.js, equal-groups. Each line: lesson, problem id, mode, problem text, then the Make it (M) and See it (S) steps.
+
+
+## k-add-equal-groups
+- **ido-0** (full): Count the groups. Add the groups. groups of 2 + 2 + 2 =
+  - M: Put out 1 plate for each 2 in the addition. Put 2 counters on each plate.
+  - M: Count in 2s, plate by plate.
+  - S: Draw a number line from 0. Make 1 jump of 2 for each 2 in the addition.
+  - S: So count in 2s with the jumps. Write the total. Write how many groups of 2.
+- **ido-1** (full): Add the groups. Count in 5s. 5 + 5 + 5 + 5 =
+  - M: Put out 1 plate for each 5 in the addition. Put 5 counters on each plate.
+  - M: Count in 5s, plate by plate.
+  - S: Draw a number line from 0. Make 1 jump of 5 for each 5 in the addition.
+  - S: So count in 5s with the jumps. Write the total.
+- **wedo-0** (full): Each rod is 10 cubes. Add the groups. 10 + 10 + 10 =
+  - M: Put out 1 ten rod for each 10 in the addition.
+  - M: Count the cubes in 10s, rod by rod.
+  - S: Draw a number line from 0. Make 1 jump of 10 for each 10 in the addition.
+  - S: So count in 10s with the jumps. Write the total.
+- **wedo-2** (line): Add the groups. Count in 2s. 2 + 2 + 2 + 2 + 2 =
+  - M: Put out 1 plate for each 2 in the addition. Put 2 counters on each plate.
+  - M: Count in 2s, plate by plate.
+  - S: Draw a number line from 0. Make 1 jump of 2 for each 2 in the addition.
+  - S: So count in 2s with the jumps. Write the total.
+- **youdo-0** (line): ★ Add the groups. 2 + 2 + 2 + 2 =
+  - M: Put out 1 plate for each 2 in the addition. Put 2 counters on each plate.
+  - M: Count in 2s, plate by plate.
+  - S: Draw a number line from 0. Make 1 jump of 2 for each 2 in the addition.
+  - S: So count in 2s with the jumps. Write the total.
+- **youdo-1** (line): ★ Add the groups. 5 + 5 =
+  - M: Put out 1 plate for each 5 in the addition. Put 5 counters on each plate.
+  - M: Count in 5s, plate by plate.
+  - S: Draw a number line from 0. Make 1 jump of 5 for each 5 in the addition.
+  - S: So count in 5s with the jumps. Write the total.
+- **youdo-2** (line): ★ Count the groups. Count in each group. groups of
+  - M: Put out 1 plate for each group in the picture.
+  - M: Put counters on each plate to match the picture. Check that each plate has the same number.
+  - S: Count the groups. Then count how many are in 1 group.
+  - S: So write the numbers in the sentence.
+- **youdo-3** (line): ★★ Add the groups. Count in 10s. 10 + 10 + 10 + 10 =
+  - M: Put out 1 ten rod for each 10 in the addition.
+  - M: Count the cubes in 10s, rod by rod.
+  - S: Draw a number line from 0. Make 1 jump of 10 for each 10 in the addition.
+  - S: So count in 10s with the jumps. Write the total.
+- **exit-0** (pill): Write the number sentence. + + =
+  - M: Put out 1 plate for each group in the picture.
+  - M: Put counters on each plate to match the picture. Check that each plate has the same number.
+  - S: Count the groups. Then count how many are in 1 group.
+  - S: Count in that number, group by group, to find how many in all.
+  - S: So write the addition: the number in 1 group, once for each group. Then write the total.
+- **youdo-4** (line): ★★ Write the number sentence. + + =
+  - M: Put out 1 plate for each group in the picture.
+  - M: Put counters on each plate to match the picture. Check that each plate has the same number.
+  - S: Count the groups. Then count how many are in 1 group.
+  - S: Count in that number, group by group, to find how many in all.
+  - S: So write the addition: the number in 1 group, once for each group. Then write the total.
+- **youdo-7** (line): ★★★ There are 7 equal groups of 5. How many in all? Count in 5s. in all
+  - M: Put out 7 plates. Put 5 counters on each plate.
+  - M: Count in 5s, plate by plate.
+  - S: Draw a number line from 0. Make 7 jumps of 5, 1 for each group.
+  - S: So count in 5s with the jumps. Write how many in all.
+- **exit-1** (line): Each hand has 5 fingers. How many fingers in all? 5 + 5 + 5 + 5 =
+  - M: Put out 1 plate for each 5 in the addition. Put 5 counters on each plate.
+  - M: Count in 5s, plate by plate.
+  - S: Draw a number line from 0. Make 1 jump of 5 for each 5 in the addition.
+  - S: So count in 5s with the jumps. Write the total.
+
+## k-recognise-equal-groups
+- **wedo-0** (full): Complete. equal groups of
+  - M: Put out 1 plate for each group in the picture.
+  - M: Put counters on each plate to match the picture. Check that each plate has the same number.
+  - S: Count the groups. Then count how many are in 1 group.
+  - S: So write the numbers in the sentence.
+- **youdo-1** (line): ★ Complete. equal groups of
+  - M: Put out 1 plate for each group in the picture.
+  - M: Put counters on each plate to match the picture. Check that each plate has the same number.
+  - S: Count the groups. Then count how many are in 1 group.
+  - S: So write the numbers in the sentence.
+- **youdo-3** (line): ★★ Complete. equal groups of
+  - M: Put out 1 plate for each group in the picture.
+  - M: Put counters on each plate to match the picture. Check that each plate has the same number.
+  - S: Count the groups. Then count how many are in 1 group.
+  - S: So write the numbers in the sentence.
+- **exit-1** (line): Complete. equal groups of
+  - M: Put out 1 plate for each group in the picture.
+  - M: Put counters on each plate to match the picture. Check that each plate has the same number.
+  - S: Count the groups. Then count how many are in 1 group.
+  - S: So write the numbers in the sentence.
+
+## g1-add-equal-groups
+- **ido-0** (full): Each box has 6 cakes. Complete the sentences. equal groups of + + =
+  - M: Put out 1 plate for each group in the picture.
+  - M: Put 6 counters on each plate.
+  - S: Each box has 6. Count the groups.
+  - S: Count in that number, group by group, to find how many in all.
+  - S: So write the addition: the number in 1 group, once for each group. Then write the total.
+- **wedo-0** (full): Each tower has 5 cubes. Complete the addition. + + + =
+  - M: Put out 1 plate for each group in the picture.
+  - M: Put 5 counters on each plate.
+  - S: Each tower has 5. Count the groups.
+  - S: Count in that number, group by group, to find how many in all.
+  - S: So write the addition: the number in 1 group, once for each group. Then write the total.
+- **wedo-1** (line): Count the fingers. Write the addition. + + =
+  - M: Put out 1 plate for each group in the picture.
+  - M: Put counters on each plate to match the picture. Check that each plate has the same number.
+  - S: Count the groups. Then count how many are in 1 group.
+  - S: Count in that number, group by group, to find how many in all.
+  - S: So write the addition: the number in 1 group, once for each group. Then write the total.
+- **wedo-2** (line): Majid has 5 coins. Each coin is 10 dh. Find how many dirhams. 10 + 10 + 10 + 10 + 10 =
+  - M: Put out 1 ten rod for each 10 in the addition.
+  - M: Count the cubes in 10s, rod by rod.
+  - S: Draw a number line from 0. Make 1 jump of 10 for each 10 in the addition.
+  - S: So count in 10s with the jumps. Write the total.
+- **youdo-0** (line): ★ Complete the sentences. equal groups of + + + =
+  - M: Put out 1 plate for each group in the picture.
+  - M: Put counters on each plate to match the picture. Check that each plate has the same number.
+  - S: Count the groups. Then count how many are in 1 group.
+  - S: Count in that number, group by group, to find how many in all.
+  - S: So write the addition: the number in 1 group, once for each group. Then write the total.
+- **exit-0** (pill): 3 equal groups. 6 in each group. Write the addition. + + =
+  - M: Put out 3 plates. Put 6 counters on each plate.
+  - M: Count in 6s, plate by plate.
+  - S: Draw a number line from 0. Make 3 jumps of 6, 1 for each group.
+  - S: So write the addition: 1 number for each group. Then write the total.
+- **exit-1** (pill): Write the addition. + + =
+  - M: Put out 1 plate for each group in the picture.
+  - M: Put counters on each plate to match the picture. Check that each plate has the same number.
+  - S: Count the groups. Then count how many are in 1 group.
+  - S: Count in that number, group by group, to find how many in all.
+  - S: So write the addition: the number in 1 group, once for each group. Then write the total.
+- **youdo-1** (line): ★ Write the addition. + =
+  - M: Put out 1 plate for each group in the picture.
+  - M: Put counters on each plate to match the picture. Check that each plate has the same number.
+  - S: Count the groups. Then count how many are in 1 group.
+  - S: Count in that number, group by group, to find how many in all.
+  - S: So write the addition: the number in 1 group, once for each group. Then write the total.
+- **youdo-2** (line): ★ Work it out. 10 + 10 + 10 =
+  - M: Put out 1 ten rod for each 10 in the addition.
+  - M: Count the cubes in 10s, rod by rod.
+  - S: Draw a number line from 0. Make 1 jump of 10 for each 10 in the addition.
+  - S: So count in 10s with the jumps. Write the total.
+- **youdo-4** (line): ★★ 3 + 3 + 3 + 3 = 12. Complete the sentence. equal groups of
+  - M: Put out 1 plate for each 3 in the addition. Put 3 counters on each plate.
+  - M: Count in 3s, plate by plate.
+  - S: Each 3 in the addition is 1 group of 3.
+  - S: So count the 3s. Write how many equal groups of 3.
+
+## g1-introduce-the-multiplication-symbol
+- **pre-1** (quick): Count the groups. Count in each group.
+  - S: Count the groups. Then count how many are in 1 group.
+- **pre-2** (quick): Add the 2s: 2 + 2 + 2 =
+  - S: Draw a number line from 0. Make 1 jump of 2 for each 2 in the addition.
+- **ido-0** (full): Complete the sentences. There are equal groups of . 3 + 3 + 3 + 3 = × =
+  - M: Put out 1 plate for each 3 in the addition. Put 3 counters on each plate.
+  - M: Count in 3s, plate by plate.
+  - S: Draw a number line from 0. Make 1 jump of 3 for each 3 in the addition.
+  - S: So count in 3s with the jumps. Write the total and the multiplication. Write how many groups of 3.
+- **ido-1** (full): Write the addition. Then write the multiplication. 4 + 4 + 4 + 4 + 4 = × 4 =
+  - M: Put out 1 plate for each 4 in the addition. Put 4 counters on each plate.
+  - M: Count in 4s, plate by plate.
+  - S: Draw a number line from 0. Make 1 jump of 4 for each 4 in the addition.
+  - S: So count in 4s with the jumps. Write the total and the multiplication.
+- **wedo-0** (full): Complete the sentences. There are equal groups of . × = 6 + = 6
+  - M: Put out 1 plate for each group in the picture.
+  - M: Put counters on each plate to match the picture. Check that each plate has the same number.
+  - S: Count the groups. Then count how many are in 1 group.
+  - S: Count in that number, group by group, to find how many in all.
+  - S: So write the groups sentence, the multiplication and the addition.
+- **wedo-1** (line): Complete the sentences. There are equal groups of . × = 18 + + = 18
+  - M: Put out 1 plate for each group in the picture.
+  - M: Put counters on each plate to match the picture. Check that each plate has the same number.
+  - S: Count the groups. Then count how many are in 1 group.
+  - S: Count in that number, group by group, to find how many in all.
+  - S: So write the groups sentence, the multiplication and the addition.
+- **wedo-2** (line): Write the addition as a multiplication. 5 + 5 + 5 = ×
+  - M: Put out 1 plate for each 5 in the addition. Put 5 counters on each plate.
+  - M: Count in 5s, plate by plate.
+  - S: Draw a number line from 0. Make 1 jump of 5 for each 5 in the addition.
+  - S: So write the multiplication: the number of jumps, then × 5.
+- **youdo-0** (line): ★ Complete the sentences. There are equal groups of . × = 20
+  - M: Put out 1 plate for each group in the picture.
+  - M: Put counters on each plate to match the picture. Check that each plate has the same number.
+  - S: Count the groups. Then count how many are in 1 group.
+  - S: Count in that number, group by group, to find how many in all.
+  - S: So write the sentences: groups of, then groups × in each = in all.
+- **youdo-1** (line): ★ Complete the sentences. + = 8 × = 8
+  - M: Put out 1 plate for each group in the picture.
+  - M: Put counters on each plate to match the picture. Check that each plate has the same number.
+  - S: Count the groups. Then count how many are in 1 group.
+  - S: Count in that number, group by group, to find how many in all.
+  - S: So write the addition and the multiplication.
+- **youdo-2** (line): ★ Write the addition as a multiplication. 2 + 2 + 2 + 2 = ×
+  - M: Put out 1 plate for each 2 in the addition. Put 2 counters on each plate.
+  - M: Count in 2s, plate by plate.
+  - S: Draw a number line from 0. Make 1 jump of 2 for each 2 in the addition.
+  - S: So write the multiplication: the number of jumps, then × 2.
+- **youdo-4** (line): ★★ Use counters. Find the missing number. 3 × = 12
+  - M: Count out 12 counters.
+  - M: Put out 3 plates. Put the counters on the plates, one at a time, until they are all used.
+  - S: 3 equal groups make 12. Draw a bar for 12. Split it into 3 equal parts.
+  - S: So write how many are in each part.
+- **youdo-5** (line): ★★ Use counters. Find the missing number. × 4 = 8
+  - M: Count out 8 counters.
+  - M: Make groups of 4 until they are all used.
+  - S: Count up in 4s to 8. Make 1 jump for each group of 4.
+  - S: So count the jumps. Write the missing number.
+- **exit-1** (line): Write the addition as a multiplication. 2 + 2 + 2 + 2 + 2 = ×
+  - M: Put out 1 plate for each 2 in the addition. Put 2 counters on each plate.
+  - M: Count in 2s, plate by plate.
+  - S: Draw a number line from 0. Make 1 jump of 2 for each 2 in the addition.
+  - S: So write the multiplication: the number of jumps, then × 2.
+
+## g1-make-equal-groups
+- **ido-0** (full): Complete the sentence. There are equal groups of .
+  - M: Put out 1 plate for each group in the picture.
+  - M: Put counters on each plate to match the picture. Check that each plate has the same number.
+  - S: Count the groups. Then count how many are in 1 group.
+  - S: So write the numbers in the sentence.
+- **wedo-0** (full): Look at the dice. Complete the sentence. There are equal groups of .
+  - M: Put out 1 plate for each group in the picture.
+  - M: Put counters on each plate to match the picture. Check that each plate has the same number.
+  - S: Count the groups. Then count how many are in 1 group.
+  - S: So write the numbers in the sentence.
+- **wedo-3** (line): Complete the sentence. There are equal groups of .
+  - M: Put out 1 plate for each group in the picture.
+  - M: Put counters on each plate to match the picture. Check that each plate has the same number.
+  - S: Count the groups. Then count how many are in 1 group.
+  - S: So write the numbers in the sentence.
+- **youdo-0** (line): ★ Complete the sentence. There are equal groups of .
+  - M: Put out 1 plate for each group in the picture.
+  - M: Put counters on each plate to match the picture. Check that each plate has the same number.
+  - S: Count the groups. Then count how many are in 1 group.
+  - S: So write the numbers in the sentence.
+- **exit-0** (pill): Complete the sentence. There are equal groups of .
+  - M: Put out 1 plate for each group in the picture.
+  - M: Put counters on each plate to match the picture. Check that each plate has the same number.
+  - S: Count the groups. Then count how many are in 1 group.
+  - S: So write the numbers in the sentence.
+- **youdo-1** (line): ★ Complete the sentence. There are equal groups of .
+  - M: Put out 1 plate for each group in the picture.
+  - M: Put counters on each plate to match the picture. Check that each plate has the same number.
+  - S: Count the groups. Then count how many are in 1 group.
+  - S: So write the numbers in the sentence.
+
+## g1-multiplication-sentences
+- **pre-2** (quick): Count the groups. Count in each group.
+  - S: Count the groups. Then count how many are in 1 group.
+- **ido-0** (full): Complete the sentences. groups of = × =
+  - M: Put out 1 plate for each group in the picture.
+  - M: Put counters on each plate to match the picture. Check that each plate has the same number.
+  - S: Count the groups. Then count how many are in 1 group.
+  - S: Count in that number, group by group, to find how many in all.
+  - S: So write the sentences: groups of, then groups × in each = in all.
+- **ido-1** (full): Count the shoes. Complete the sentences. groups of = × =
+  - M: Put out 1 plate for each group in the picture.
+  - M: Put counters on each plate to match the picture. Check that each plate has the same number.
+  - S: Count the groups. Then count how many are in 1 group.
+  - S: Count in that number, group by group, to find how many in all.
+  - S: So write the sentences: groups of, then groups × in each = in all.
+- **wedo-0** (full): Count the eggs. Complete the sentences. groups of = × =
+  - M: Put out 1 plate for each group in the picture.
+  - M: Put counters on each plate to match the picture. Check that each plate has the same number.
+  - S: Count the groups. Then count how many are in 1 group.
+  - S: Count in that number, group by group, to find how many in all.
+  - S: So write the sentences: groups of, then groups × in each = in all.
+- **wedo-3** (line): Write the multiplication. × =
+  - M: Put out 1 plate for each group in the picture.
+  - M: Put counters on each plate to match the picture. Check that each plate has the same number.
+  - S: Count the groups. Then count how many are in 1 group.
+  - S: Count in that number, group by group, to find how many in all.
+  - S: So write the multiplication: groups × in each = in all.
+- **youdo-0** (line): ★ Write the multiplication. × =
+  - M: Put out 1 plate for each group in the picture.
+  - M: Put counters on each plate to match the picture. Check that each plate has the same number.
+  - S: Count the groups. Then count how many are in 1 group.
+  - S: Count in that number, group by group, to find how many in all.
+  - S: So write the multiplication: groups × in each = in all.
+- **youdo-3** (line): ★★ Count the shoes. Write the multiplication. × =
+  - M: Put out 1 plate for each group in the picture.
+  - M: Put counters on each plate to match the picture. Check that each plate has the same number.
+  - S: Count the groups. Then count how many are in 1 group.
+  - S: Count in that number, group by group, to find how many in all.
+  - S: So write the multiplication: groups × in each = in all.
+- **exit-0** (pill): Write the multiplication. × =
+  - M: Put out 1 plate for each group in the picture.
+  - M: Put counters on each plate to match the picture. Check that each plate has the same number.
+  - S: Count the groups. Then count how many are in 1 group.
+  - S: Count in that number, group by group, to find how many in all.
+  - S: So write the multiplication: groups × in each = in all.
+- **youdo-1** (line): ★ Write the multiplication. × =
+  - M: Put out 1 plate for each group in the picture.
+  - M: Put counters on each plate to match the picture. Check that each plate has the same number.
+  - S: Count the groups. Then count how many are in 1 group.
+  - S: Count in that number, group by group, to find how many in all.
+  - S: So write the multiplication: groups × in each = in all.
+
+## g1-recognise-equal-groups
+- **ido-1** (full): Complete the sentences. equal groups of altogether
+  - M: Put out 1 plate for each group in the picture.
+  - M: Put counters on each plate to match the picture. Check that each plate has the same number.
+  - S: Count the groups. Then count how many are in 1 group.
+  - S: Count in that number, group by group, to find how many in all.
+  - S: So write the numbers in the sentence.
+- **youdo-0** (line): ★ Complete the sentences. equal groups of
+  - M: Put out 1 plate for each group in the picture.
+  - M: Put counters on each plate to match the picture. Check that each plate has the same number.
+  - S: Count the groups. Then count how many are in 1 group.
+  - S: So write the numbers in the sentence.
+- **youdo-1** (line): ★ Complete the sentences. equal groups of altogether
+  - M: Put out 1 plate for each group in the picture.
+  - M: Put counters on each plate to match the picture. Check that each plate has the same number.
+  - S: Count the groups. Then count how many are in 1 group.
+  - S: Count in that number, group by group, to find how many in all.
+  - S: So write the numbers in the sentence.
+
+## g2-how-many-ways
+- **pre-0** (quick): 2 + 2 + 2 =
+  - S: Draw a number line from 0. Make 1 jump of 2 for each 2 in the addition.
+- **ido-1** (full): 4 hats. 3 scarves. How many ways? For every hat, there are scarves. × =
+  - M: Take 4 red counters for the hats. Take 3 blue counters for the scarves.
+  - M: Put each red counter with every blue counter. Make a pair each time.
+  - S: Draw a table. Put the 4 hats down the side and the 3 scarves across the top.
+  - S: Each box is 1 way: 1 of the hats and 1 of the scarves. Each row has 3 ways.
+  - S: So count in 3s, row by row. Write 4 × 3 and how many ways.
+- **ido-2** (full): There are 8 flavors of ice cream. Dhiyab picks 1 flavor and 1 sauce. There are 24 ways. How many sauces? 8 × = 24
+  - M: Take 8 red counters for the flavors of ice cream. Put them in a column.
+  - M: Each one of the sauces makes 8 ways. Put a column of 8 blue counters next to them. Do it again until you have 24 blue counters.
+  - S: There are 24 ways in all. Each one of the sauces gives 8 ways. Count up in 8s to 24.
+  - S: So count the jumps. Write how many sauces.
+- **wedo-0** (full): 4 fruits. 2 drinks. Pick 1 fruit and 1 drink. How many ways? For every fruit, there are drinks. × =
+  - M: Take 4 red counters for the fruits. Take 2 blue counters for the drinks.
+  - M: Put each red counter with every blue counter. Make a pair each time.
+  - S: Draw a table. Put the 4 fruits down the side and the 2 drinks across the top.
+  - S: Each box is 1 way: 1 of the fruits and 1 of the drinks. Each row has 2 ways.
+  - S: So count in 2s, row by row. Write 4 × 2 and how many ways.
+- **wedo-1** (line): 3 shirts. 2 shorts. How many outfits? × =
+  - M: Take 3 red counters for the shirts. Take 2 blue counters for the shorts.
+  - M: Put each red counter with every blue counter. Make a pair each time.
+  - S: Draw a table. Put the 3 shirts down the side and the 2 shorts across the top.
+  - S: Each box is 1 way: 1 of the shirts and 1 of the shorts. Each row has 2 ways.
+  - S: So count in 2s, row by row. Write 3 × 2 and how many outfits.
+- **wedo-3** (line): There are 2 kinds of bread. There are 10 ways to make a sandwich with 1 bread and 1 filling. How many fillings? 2 × = 10
+  - M: Take 2 red counters for the kinds of bread. Put them in a column.
+  - M: Each one of the fillings makes 2 ways. Put a column of 2 blue counters next to them. Do it again until you have 10 blue counters.
+  - S: There are 10 ways in all. Each one of the fillings gives 2 ways. Count up in 2s to 10.
+  - S: So count the jumps. Write how many fillings.
+- **youdo-0** (line): ★ 2 hats. 2 scarves. How many ways? × =
+  - M: Take 2 red counters for the hats. Take 2 blue counters for the scarves.
+  - M: Put each red counter with every blue counter. Make a pair each time.
+  - S: Draw a table. Put the 2 hats down the side and the 2 scarves across the top.
+  - S: Each box is 1 way: 1 of the hats and 1 of the scarves. Each row has 2 ways.
+  - S: So count in 2s, row by row. Write 2 × 2 and how many ways.
+- **youdo-1** (line): ★ 3 fruits. 2 drinks. How many ways? × =
+  - M: Take 3 red counters for the fruits. Take 2 blue counters for the drinks.
+  - M: Put each red counter with every blue counter. Make a pair each time.
+  - S: Draw a table. Put the 3 fruits down the side and the 2 drinks across the top.
+  - S: Each box is 1 way: 1 of the fruits and 1 of the drinks. Each row has 2 ways.
+  - S: So count in 2s, row by row. Write 3 × 2 and how many ways.
+- **youdo-3** (line): ★★ 4 shirts. 2 shorts. How many outfits? × =
+  - M: Take 4 red counters for the shirts. Take 2 blue counters for the shorts.
+  - M: Put each red counter with every blue counter. Make a pair each time.
+  - S: Draw a table. Put the 4 shirts down the side and the 2 shorts across the top.
+  - S: Each box is 1 way: 1 of the shirts and 1 of the shorts. Each row has 2 ways.
+  - S: So count in 2s, row by row. Write 4 × 2 and how many outfits.
+- **exit-0** (pill): Rashid has 3 hats and 2 scarves. How many combinations? Write a multiplication. × =
+  - M: Take 3 red counters for the hats. Take 2 blue counters for the scarves.
+  - M: Put each red counter with every blue counter. Make a pair each time.
+  - S: Draw a table. Put the 3 hats down the side and the 2 scarves across the top.
+  - S: Each box is 1 way: 1 of the hats and 1 of the scarves. Each row has 2 ways.
+  - S: So count in 2s, row by row. Write 3 × 2 and how many combinations.
+- **youdo-4** (line): ★★ 5 sandwiches. 3 juices. Pick 1 of each. How many ways? × =
+  - M: Take 5 red counters for the sandwiches. Take 3 blue counters for the juices.
+  - M: Put each red counter with every blue counter. Make a pair each time.
+  - S: Draw a table. Put the 5 sandwiches down the side and the 3 juices across the top.
+  - S: Each box is 1 way: 1 of the sandwiches and 1 of the juices. Each row has 3 ways.
+  - S: So count in 3s, row by row. Write 5 × 3 and how many ways.
+- **youdo-5** (line): ★★ Khadija has 3 hats. There are 12 ways to pick 1 hat and 1 scarf. How many scarves? 3 × = 12
+  - M: Take 3 red counters for the hats. Put them in a column.
+  - M: Each one of the scarves makes 3 ways. Put a column of 3 blue counters next to them. Do it again until you have 12 blue counters.
+  - S: There are 12 ways in all. Each one of the scarves gives 3 ways. Count up in 3s to 12.
+  - S: So count the jumps. Write how many scarves.
+
+## g2-multiplication-equal-groups
+- **ido-0** (full): Describe the groups. There are equal groups of . There are altogether.
+  - M: Put out 1 plate for each group in the picture.
+  - M: Put counters on each plate to match the picture. Check that each plate has the same number.
+  - S: Count the groups. Then count how many are in 1 group.
+  - S: Count in that number, group by group, to find how many in all.
+  - S: So write the numbers in the sentence.
+- **ido-1** (full): Describe the dice. Then write it as an addition. There are equal groups of . 4 + 4 + 4 + 4 + 4 =
+  - M: Put out 1 plate for each 4 in the addition. Put 4 counters on each plate.
+  - M: Count in 4s, plate by plate.
+  - S: Draw a number line from 0. Make 1 jump of 4 for each 4 in the addition.
+  - S: So count in 4s with the jumps. Write the total. Write how many groups of 4.
+- **wedo-3** (line): Describe the bags. Then write it as an addition. There are equal groups of . 3 + 3 + 3 + 3 =
+  - M: Put out 1 plate for each 3 in the addition. Put 3 counters on each plate.
+  - M: Count in 3s, plate by plate.
+  - S: Draw a number line from 0. Make 1 jump of 3 for each 3 in the addition.
+  - S: So count in 3s with the jumps. Write the total. Write how many groups of 3.
+- **youdo-0** (line): ★ Complete the sentence. There are equal groups of .
+  - M: Put out 1 plate for each group in the picture.
+  - M: Put counters on each plate to match the picture. Check that each plate has the same number.
+  - S: Count the groups. Then count how many are in 1 group.
+  - S: So write the numbers in the sentence.
+- **youdo-1** (line): ★ Complete the sentence. There are equal groups of .
+  - M: Put out 1 plate for each group in the picture.
+  - M: Put counters on each plate to match the picture. Check that each plate has the same number.
+  - S: Count the groups. Then count how many are in 1 group.
+  - S: So write the numbers in the sentence.
+
+## g3-correspondence-problems
+- **wedo-3** (line): 5 shirts. 2 shorts. How many outfits? × =
+  - M: Take 5 red counters for the shirts. Take 2 blue counters for the shorts.
+  - M: Put each red counter with every blue counter. Make a pair each time.
+  - S: Draw a table. Put the 5 shirts down the side and the 2 shorts across the top.
+  - S: Each box is 1 way: 1 of the shirts and 1 of the shorts. Each row has 2 ways.
+  - S: So count in 2s, row by row. Write 5 × 2 and how many outfits.
+- **youdo-3** (line): ★★ 6 sandwiches. 2 drinks. How many meals? × =
+  - M: Take 6 red counters for the sandwiches. Take 2 blue counters for the drinks.
+  - M: Put each red counter with every blue counter. Make a pair each time.
+  - S: Draw a table. Put the 6 sandwiches down the side and the 2 drinks across the top.
+  - S: Each box is 1 way: 1 of the sandwiches and 1 of the drinks. Each row has 2 ways.
+  - S: So count in 2s, row by row. Write 6 × 2 and how many meals.
+- **youdo-4** (line): ★★ There are 12 combinations. There are 4 shirts. How many caps? 4 × = 12
+  - M: Take 4 red counters for the shirts. Put them in a column.
+  - M: Each one of the caps makes 4 ways. Put a column of 4 blue counters next to them. Do it again until you have 12 blue counters.
+  - S: There are 12 ways in all. Each one of the caps gives 4 ways. Count up in 4s to 12.
+  - S: So count the jumps. Write how many caps.
+- **exit-0** (pill): A menu has 4 breads and 5 fillings. How many sandwiches? × =
+  - M: Take 4 red counters for the breads. Take 5 blue counters for the fillings.
+  - M: Put each red counter with every blue counter. Make a pair each time.
+  - S: Draw a table. Put the 4 breads down the side and the 5 fillings across the top.
+  - S: Each box is 1 way: 1 of the breads and 1 of the fillings. Each row has 5 ways.
+  - S: So count in 5s, row by row. Write 4 × 5 and how many sandwiches.
+- **youdo-10** (line): ★★ 5 shirts. 3 caps. How many combinations? × =
+  - M: Take 5 red counters for the shirts. Take 3 blue counters for the caps.
+  - M: Put each red counter with every blue counter. Make a pair each time.
+  - S: Draw a table. Put the 5 shirts down the side and the 3 caps across the top.
+  - S: Each box is 1 way: 1 of the shirts and 1 of the caps. Each row has 3 ways.
+  - S: So count in 3s, row by row. Write 5 × 3 and how many combinations.
+- **youdo-11** (line): ★★ There are 10 combinations. There are 5 sandwiches. How many drinks? 5 × = 10
+  - M: Take 5 red counters for the sandwiches. Put them in a column.
+  - M: Each one of the drinks makes 5 ways. Put a column of 5 blue counters next to them. Do it again until you have 10 blue counters.
+  - S: There are 10 ways in all. Each one of the drinks gives 5 ways. Count up in 5s to 10.
+  - S: So count the jumps. Write how many drinks.

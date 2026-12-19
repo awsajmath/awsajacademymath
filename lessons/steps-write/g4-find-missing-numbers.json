@@ -41,5 +41,281 @@
    "36 ÷ 4 = 9."
   ],
   "answer": "36 ÷ 4 = 9."
+ },
+ "pre-2": {
+  "goal": "We find: 1,000 − 473 = .",
+  "steps": [
+   "Write 1,000 over 473. Ones: 0 is less than 3.",
+   "There are no tens or hundreds. Exchange 1 thousand for 10 hundreds.",
+   "Exchange 1 hundred for 10 tens, then 1 ten for 10 ones.",
+   "Now 9 hundreds, 9 tens, 10 ones. 10 − 3 = 7.",
+   "Tens: 9 − 7 = 2. Hundreds: 9 − 4 = 5.",
+   "So 1,000 − 473 = 527."
+  ],
+  "why": "There are no tens or hundreds, so we exchange 1 thousand first. The number keeps its value.",
+  "say": [
+   "No tens or hundreds? Exchange first.",
+   "Then exchange 1 ten.",
+   "Take away in each column.",
+   "1,000 − 473 = 527."
+  ],
+  "answer": "1,000 − 473 = 527."
+ },
+ "exit-0": {
+  "goal": "We find: 536 + 275 = 540 + .",
+  "steps": [
+   "Both sides must be the same. The scale is level.",
+   "540 is 4 more than 536.",
+   "To keep the total, ? is 4 less than 275: 275 − 4 = 271.",
+   "Check: 536 + 275 = 811. 540 + 271 = 811.",
+   "So 536 + 275 = 540 + 271."
+  ],
+  "why": "Both sides keep the same total: when one number goes up, the other goes down the same amount.",
+  "say": [
+   "Same total.",
+   "536 up 4, so 275 down 4.",
+   "The missing number is 271."
+  ],
+  "answer": "536 + 275 = 540 + 271.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-1": {
+  "goal": "We find: 47 + 74 = 46 + .",
+  "steps": [
+   "Both sides must be the same. The scale is level.",
+   "46 is 1 less than 47.",
+   "To keep the total, ? is 1 more than 74: 74 + 1 = 75.",
+   "Check: 47 + 74 = 121. 46 + 75 = 121.",
+   "So 47 + 74 = 46 + 75."
+  ],
+  "why": "Both sides keep the same total: when one number goes up, the other goes down the same amount.",
+  "say": [
+   "Same total.",
+   "47 down 1, so 74 up 1.",
+   "The missing number is 75."
+  ],
+  "answer": "47 + 74 = 46 + 75."
+ },
+ "wedo-0": {
+  "goal": "We find: 47 + 74 = 42 + .",
+  "steps": [
+   "Both sides must be the same. The scale is level.",
+   "42 is 5 less than 47.",
+   "To keep the total, ? is 5 more than 74: 74 + 5 = 79.",
+   "Check: 47 + 74 = 121. 42 + 79 = 121.",
+   "So 47 + 74 = 42 + 79."
+  ],
+  "why": "Both sides keep the same total: when one number goes up, the other goes down the same amount.",
+  "say": [
+   "Same total.",
+   "47 down 5, so 74 up 5.",
+   "The missing number is 79."
+  ],
+  "answer": "47 + 74 = 42 + 79."
+ },
+ "wedo-1": {
+  "goal": "We find: 98 + 72 = 100 + .",
+  "steps": [
+   "Both sides must be the same. The scale is level.",
+   "100 is 2 more than 98.",
+   "To keep the total, ? is 2 less than 72: 72 − 2 = 70.",
+   "Check: 98 + 72 = 170. 100 + 70 = 170.",
+   "So 98 + 72 = 100 + 70."
+  ],
+  "why": "Both sides keep the same total: when one number goes up, the other goes down the same amount.",
+  "say": [
+   "Same total.",
+   "98 up 2, so 72 down 2.",
+   "The missing number is 70."
+  ],
+  "answer": "98 + 72 = 100 + 70."
+ },
+ "youdo-0": {
+  "goal": "We find: 36 + 45 = 35 + .",
+  "steps": [
+   "Both sides must be the same. The scale is level.",
+   "35 is 1 less than 36.",
+   "To keep the total, ? is 1 more than 45: 45 + 1 = 46.",
+   "Check: 36 + 45 = 81. 35 + 46 = 81.",
+   "So 36 + 45 = 35 + 46."
+  ],
+  "why": "Both sides keep the same total: when one number goes up, the other goes down the same amount.",
+  "say": [
+   "Same total.",
+   "36 down 1, so 45 up 1.",
+   "The missing number is 46."
+  ],
+  "answer": "36 + 45 = 35 + 46."
+ },
+ "youdo-1": {
+  "goal": "We find: 53 + 28 = 50 + .",
+  "steps": [
+   "Both sides must be the same. The scale is level.",
+   "50 is 3 less than 53.",
+   "To keep the total, ? is 3 more than 28: 28 + 3 = 31.",
+   "Check: 53 + 28 = 81. 50 + 31 = 81.",
+   "So 53 + 28 = 50 + 31."
+  ],
+  "why": "Both sides keep the same total: when one number goes up, the other goes down the same amount.",
+  "say": [
+   "Same total.",
+   "53 down 3, so 28 up 3.",
+   "The missing number is 31."
+  ],
+  "answer": "53 + 28 = 50 + 31."
+ },
+ "youdo-3": {
+  "goal": "We find: 105 + 783 = 100 + .",
+  "steps": [
+   "Both sides must be the same. The scale is level.",
+   "100 is 5 less than 105.",
+   "To keep the total, ? is 5 more than 783: 783 + 5 = 788.",
+   "Check: 105 + 783 = 888. 100 + 788 = 888.",
+   "So 105 + 783 = 100 + 788."
+  ],
+  "why": "Both sides keep the same total: when one number goes up, the other goes down the same amount.",
+  "say": [
+   "Same total.",
+   "105 down 5, so 783 up 5.",
+   "The missing number is 788."
+  ],
+  "answer": "105 + 783 = 100 + 788."
+ },
+ "youdo-7": {
+  "goal": "We find: the number △ stands for in 23 + 48 = 25 + △.",
+  "steps": [
+   "Both sides must be the same. The scale is level.",
+   "25 is 2 more than 23.",
+   "To keep the total, △ is 2 less than 48: 48 − 2 = 46.",
+   "Check: 23 + 48 = 71. 25 + 46 = 71.",
+   "So △ = 46."
+  ],
+  "why": "Both sides keep the same total: when one number goes up, the other goes down the same amount.",
+  "say": [
+   "Same total.",
+   "23 up 2, so 48 down 2.",
+   "△ = 46."
+  ],
+  "answer": "△ = 46. 23 went up 2, so 48 goes down 2."
+ },
+ "exit-1": {
+  "goal": "We find: 3,000 − 513 = 2,999 − .",
+  "steps": [
+   "Both sides must be the same. The scale is level.",
+   "2,999 is 1 less than 3,000.",
+   "Take away 1 less too: 513 − 1 = 512.",
+   "Check: 3,000 − 513 = 2,487. 2,999 − 512 = 2,487.",
+   "So 3,000 − 513 = 2,999 − 512."
+  ],
+  "why": "Moving both numbers the same way keeps the difference the same.",
+  "say": [
+   "Same difference.",
+   "Both go down 1.",
+   "The missing number is 512."
+  ],
+  "answer": "3,000 − 513 = 2,999 − 512.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-2": {
+  "goal": "We find: 68 − 54 = 67 − .",
+  "steps": [
+   "Both sides must be the same. The scale is level.",
+   "67 is 1 less than 68.",
+   "Take away 1 less too: 54 − 1 = 53.",
+   "Check: 68 − 54 = 14. 67 − 53 = 14.",
+   "So 68 − 54 = 67 − 53."
+  ],
+  "why": "Moving both numbers the same way keeps the difference the same.",
+  "say": [
+   "Same difference.",
+   "Both go down 1.",
+   "The missing number is 53."
+  ],
+  "answer": "68 − 54 = 67 − 53."
+ },
+ "youdo-2": {
+  "goal": "We find: 75 − 39 = 76 − .",
+  "steps": [
+   "Both sides must be the same. The scale is level.",
+   "76 is 1 more than 75.",
+   "Take away 1 more too: 39 + 1 = 40.",
+   "Check: 75 − 39 = 36. 76 − 40 = 36.",
+   "So 75 − 39 = 76 − 40."
+  ],
+  "why": "Moving both numbers the same way keeps the difference the same.",
+  "say": [
+   "Same difference.",
+   "Both go up 1.",
+   "The missing number is 40."
+  ],
+  "answer": "75 − 39 = 76 − 40."
+ },
+ "youdo-4": {
+  "goal": "We find: 2,342 − 676 = 2,542 − .",
+  "steps": [
+   "Both sides must be the same. The scale is level.",
+   "2,542 is 200 more than 2,342.",
+   "Take away 200 more too: 676 + 200 = 876.",
+   "Check: 2,342 − 676 = 1,666. 2,542 − 876 = 1,666.",
+   "So 2,342 − 676 = 2,542 − 876."
+  ],
+  "why": "Moving both numbers the same way keeps the difference the same.",
+  "say": [
+   "Same difference.",
+   "Both go up 200.",
+   "The missing number is 876."
+  ],
+  "answer": "2,342 − 676 = 2,542 − 876."
+ },
+ "youdo-5": {
+  "goal": "We find: 9,996 − 5,016 = 10,000 − .",
+  "steps": [
+   "Both sides must be the same. The scale is level.",
+   "10,000 is 4 more than 9,996.",
+   "Take away 4 more too: 5,016 + 4 = 5,020.",
+   "Check: 9,996 − 5,016 = 4,980. 10,000 − 5,020 = 4,980.",
+   "So 9,996 − 5,016 = 10,000 − 5,020."
+  ],
+  "why": "Moving both numbers the same way keeps the difference the same.",
+  "say": [
+   "Same difference.",
+   "Both go up 4.",
+   "The missing number is 5,020."
+  ],
+  "answer": "9,996 − 5,016 = 10,000 − 5,020."
+ },
+ "wedo-2": {
+  "goal": "We find: 563 − 99 = ? − 100",
+  "steps": [
+   "Both sides must be the same. The scale is level.",
+   "100 is 1 more than 99.",
+   "The start number is 1 more too: 563 + 1 = 564.",
+   "Check: 563 − 99 = 464. 564 − 100 = 464.",
+   "So 563 − 99 = 564 − 100."
+  ],
+  "why": "Moving both numbers the same way keeps the difference the same.",
+  "say": [
+   "Same difference.",
+   "Both go up 1.",
+   "The missing number is 564."
+  ],
+  "answer": "563 − 99 = 564 − 100."
+ },
+ "warm-1": {
+  "goal": "We find: how many pens Sara has.",
+  "steps": [
+   "Ali: 1 bar of 4 pens.",
+   "Sara: 3 bars of 4 pens.",
+   "3 × 4 = 12.",
+   "So Sara has 12 pens."
+  ],
+  "why": "3 times as many means 3 equal bars of 4.",
+  "say": [
+   "3 times as many",
+   "is 3 equal bars.",
+   "3 × 4 = 12.",
+   "Sara has 12 pens."
+  ],
+  "answer": "3 × 4 = 12. Sara has 12 pens."
  }
 }

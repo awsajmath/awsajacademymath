@@ -75,5 +75,197 @@
    "There are 6 counters."
   ],
   "answer": "There are 6 counters."
+ },
+ "pre-2": {
+  "goal": "We decide: which number is smaller, 4 or 7.",
+  "steps": [
+   "Line up 4 dots and 7 dots, one under the other.",
+   "Match each dot with a partner.",
+   "3 of the 7 dots have no partner.",
+   "The 4 row runs out first. 4 is less than 7.",
+   "So 4 is the smaller number. Circle 4."
+  ],
+  "why": "The row that runs out first has fewer dots, so 4 is less.",
+  "say": [
+   "Match each dot.",
+   "4 runs out first.",
+   "4 is smaller than 7."
+  ],
+  "answer": "4 is smaller than 7. Circle 4."
+ },
+ "ido-1": {
+  "goal": "We find: the sign for 4 ○ 4.",
+  "steps": [
+   "Draw 4 dots in a row. Draw 4 dots under it.",
+   "Draw a line from each top dot to its partner.",
+   "Every dot has a partner. No dots are left.",
+   "They are equal: 4 is equal to 4.",
+   "So write =: 4 = 4."
+  ],
+  "why": "Every dot has a partner, so the two numbers are the same.",
+  "say": [
+   "Every dot has a partner.",
+   "They are equal.",
+   "4 is equal to 4."
+  ],
+  "answer": "4 = 4. 4 is equal to 4."
+ },
+ "wedo-1": {
+  "goal": "We find: the sign for 7 ○ 9.",
+  "steps": [
+   "Draw 7 dots in a row. Draw 9 dots under it.",
+   "Draw a line from each top dot to its partner.",
+   "2 of the 9 dots have no partner.",
+   "7 is less than 9.",
+   "The open side faces the bigger number: 7 < 9.",
+   "So write <: 7 < 9."
+  ],
+  "why": "The open side of the sign always faces the greater number.",
+  "say": [
+   "9 has dots left over.",
+   "7 is less than 9.",
+   "The open side faces 9."
+  ],
+  "answer": "7 < 9. 7 is less than 9."
+ },
+ "youdo-0": {
+  "goal": "We find: the sign for 5 ○ 3.",
+  "steps": [
+   "Draw 5 dots in a row. Draw 3 dots under it.",
+   "Draw a line from each top dot to its partner.",
+   "2 of the 5 dots have no partner.",
+   "5 is greater than 3.",
+   "The open side faces the bigger number: 5 > 3.",
+   "So write >: 5 > 3."
+  ],
+  "why": "The open side of the sign always faces the greater number.",
+  "say": [
+   "5 has dots left over.",
+   "5 is greater than 3.",
+   "The open side faces 5."
+  ],
+  "answer": "5 > 3. 5 is greater than 3."
+ },
+ "youdo-1": {
+  "goal": "We find: the sign for 6 ○ 6.",
+  "steps": [
+   "Draw 6 dots in a row. Draw 6 dots under it.",
+   "Draw a line from each top dot to its partner.",
+   "Every dot has a partner. No dots are left.",
+   "They are equal: 6 is equal to 6.",
+   "So write =: 6 = 6."
+  ],
+  "why": "Every dot has a partner, so the two numbers are the same.",
+  "say": [
+   "Every dot has a partner.",
+   "They are equal.",
+   "6 is equal to 6."
+  ],
+  "answer": "6 = 6. 6 is equal to 6."
+ },
+ "youdo-2": {
+  "goal": "We find: the sign for 2 ○ 4.",
+  "steps": [
+   "Draw 2 dots in a row. Draw 4 dots under it.",
+   "Draw a line from each top dot to its partner.",
+   "2 of the 4 dots have no partner.",
+   "2 is less than 4.",
+   "The open side faces the bigger number: 2 < 4.",
+   "So write <: 2 < 4."
+  ],
+  "why": "The open side of the sign always faces the greater number.",
+  "say": [
+   "4 has dots left over.",
+   "2 is less than 4.",
+   "The open side faces 4."
+  ],
+  "answer": "2 < 4. 2 is less than 4."
+ },
+ "exit-1": {
+  "goal": "We find: the sign for 5 is greater than 2.",
+  "steps": [
+   "Draw 5 dots in a row. Draw 2 dots under it.",
+   "Draw a line from each top dot to its partner.",
+   "3 of the 5 dots have no partner. 5 is greater.",
+   "Greater than is the sign >.",
+   "The open side faces the bigger number: 5 > 2.",
+   "So write >: 5 > 2."
+  ],
+  "why": "The open side of the sign always faces the greater number.",
+  "say": [
+   "5 has dots left over.",
+   "Greater than is >.",
+   "5 > 2."
+  ],
+  "answer": "5 > 2. 5 is greater than 2."
+ },
+ "ido-0": {
+  "goal": "We decide: is 2 less than or greater than 3.",
+  "steps": [
+   "Draw 2 dots in a row. Draw 3 dots under it.",
+   "Draw a line from each top dot to its partner.",
+   "1 of the 3 dots has no partner. 3 is more.",
+   "2 has fewer dots, so 2 is less than 3.",
+   "So circle less than: 2 is less than 3."
+  ],
+  "why": "The row that runs out first has fewer dots, so 2 is less.",
+  "say": [
+   "3 has a dot left over.",
+   "2 has fewer.",
+   "2 is less than 3."
+  ],
+  "answer": "2 is less than 3."
+ },
+ "youdo-3": {
+  "goal": "We decide: is 1 less than, greater than or equal to 4.",
+  "steps": [
+   "Draw 1 dot in a row. Draw 4 dots under it.",
+   "Draw a line from the top dot to its partner.",
+   "3 of the 4 dots have no partner. 4 is more.",
+   "1 has fewer dots, so 1 is less than 4.",
+   "So circle less than: 1 is less than 4."
+  ],
+  "why": "The row that runs out first has fewer dots, so 1 is less.",
+  "say": [
+   "4 has dots left over.",
+   "1 has fewer.",
+   "1 is less than 4."
+  ],
+  "answer": "1 is less than 4."
+ },
+ "exit-0": {
+  "goal": "We find: the sign for 4 ○ 4 and for 3 ○ 7.",
+  "steps": [
+   "Draw 4 dots and 4 dots. Match each dot with a partner.",
+   "Every dot has a partner. They are equal: 4 = 4.",
+   "Draw 3 dots and 7 dots. Match each dot with a partner.",
+   "4 of the 7 dots have no partner. 3 is less: 3 < 7.",
+   "So write 4 = 4 and 3 < 7."
+  ],
+  "why": "Equal rows get =. The open side faces the greater number.",
+  "say": [
+   "4 and 4 are equal.",
+   "3 is less than 7.",
+   "The open side faces 7."
+  ],
+  "answer": "4 = 4 and 3 < 7.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "youdo-5": {
+  "goal": "We find: the sign for 0 ○ 3 and for 9 ○ 10.",
+  "steps": [
+   "0 has no dots. Draw 3 dots.",
+   "All 3 dots have no partner. 0 is less: 0 < 3.",
+   "Draw 9 dots and 10 dots. Match each dot with a partner.",
+   "1 of the 10 dots has no partner. 9 is less: 9 < 10.",
+   "So write 0 < 3 and 9 < 10."
+  ],
+  "why": "The open side of the sign always faces the greater number.",
+  "say": [
+   "0 means none.",
+   "0 is less than 3.",
+   "9 is less than 10."
+  ],
+  "answer": "0 < 3 and 9 < 10."
  }
 }

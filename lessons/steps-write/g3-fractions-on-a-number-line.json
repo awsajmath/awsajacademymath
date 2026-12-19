@@ -45,5 +45,141 @@
    "It is 9:20."
   ],
   "answer": "The time is 9:20."
+ },
+ "exit-0": {
+  "goal": "We find: the fraction for each interval.",
+  "steps": [
+   "Draw a line from 0 to 1 with 7 equal intervals.",
+   "The 7 intervals are equal. Together they make 1 whole.",
+   "Each one is 1 out of 7.",
+   "So each interval is 1/7."
+  ],
+  "why": "The whole from 0 to 1 is split into 7 equal parts, so each part is 1 seventh.",
+  "say": [
+   "7 equal intervals.",
+   "They make the whole.",
+   "Each interval is 1/7."
+  ],
+  "answer": "1/7",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: how many equal intervals, and the fraction for each.",
+  "steps": [
+   "Count the intervals: the gaps from one mark to the next.",
+   "There are 4 equal intervals from 0 to 1.",
+   "They fill 1 whole. Each one is 1 out of 4.",
+   "So there are 4 equal intervals. Each interval is 1/4."
+  ],
+  "why": "The whole from 0 to 1 is split into 4 equal parts, so each part is 1 fourth.",
+  "say": [
+   "I count the spaces.",
+   "4 equal intervals.",
+   "Each interval is 1/4."
+  ],
+  "answer": "4 equal intervals. Each interval is 1/4.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-0": {
+  "goal": "We find: how many equal intervals, and the fraction for each.",
+  "steps": [
+   "Count the intervals: the gaps from one mark to the next.",
+   "There are 6 equal intervals from 0 to 1.",
+   "They fill 1 whole. Each one is 1 out of 6.",
+   "So there are 6 equal intervals. Each interval is 1/6."
+  ],
+  "why": "The whole from 0 to 1 is split into 6 equal parts, so each part is 1 sixth.",
+  "say": [
+   "I count the spaces.",
+   "6 equal intervals.",
+   "Each interval is 1/6."
+  ],
+  "answer": "6 equal intervals. Each interval is 1/6.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "ido-1": {
+  "goal": "We find: how many marks and how many intervals.",
+  "steps": [
+   "Count the marks between 0 and 1. Do not count 0 and 1.",
+   "There are 4 marks.",
+   "Count the gaps from one mark to the next: 5 intervals.",
+   "So there are 4 marks and 5 intervals. Each interval is 1/5."
+  ],
+  "why": "There is always 1 more interval than marks in between.",
+  "say": [
+   "1 more interval than marks.",
+   "4 marks, 5 intervals.",
+   "Each interval is 1/5."
+  ],
+  "answer": "4 marks. 5 intervals: each is 1/5.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "ido-2": {
+  "goal": "We find: the fraction at the arrow.",
+  "steps": [
+   "0 to 1 has 4 equal intervals. Each interval is 1 fourth.",
+   "Start at 0. Jump 3 intervals.",
+   "Count on: 1/4, 2/4, 3/4.",
+   "So the arrow is at 3/4."
+  ],
+  "why": "The top number counts the jumps of 1 fourth from 0.",
+  "say": [
+   "Each jump is 1 fourth.",
+   "1/4, 2/4, 3/4.",
+   "The arrow is at 3/4."
+  ],
+  "answer": "3/4",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-0": {
+  "goal": "We find: the fraction over each interval.",
+  "steps": [
+   "Count the intervals from 0 to 1: 3.",
+   "The intervals are equal and make 1 whole.",
+   "Each one is 1 out of 3.",
+   "So write 1/3 over each interval."
+  ],
+  "why": "Every interval is the same size, so every interval gets the same fraction.",
+  "say": [
+   "3 equal intervals.",
+   "Same size, same fraction.",
+   "Each interval is 1/3."
+  ],
+  "answer": "1/3 over each interval",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-1": {
+  "goal": "We find: the fraction over each interval.",
+  "steps": [
+   "Count the intervals from 0 to 1: 8.",
+   "The intervals are equal and make 1 whole.",
+   "Each one is 1 out of 8.",
+   "So write 1/8 over each interval."
+  ],
+  "why": "Every interval is the same size, so every interval gets the same fraction.",
+  "say": [
+   "8 equal intervals.",
+   "Same size, same fraction.",
+   "Each interval is 1/8."
+  ],
+  "answer": "1/8 over each interval",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-2": {
+  "goal": "We find: the fraction at the arrow.",
+  "steps": [
+   "0 to 1 has 5 equal intervals. Each interval is 1 fifth.",
+   "Start at 0. Count on to the arrow: 1/5, 2/5, 3/5.",
+   "The arrow is 3 jumps from 0.",
+   "So the arrow is at 3/5."
+  ],
+  "why": "The bottom number is all the intervals; the top number is the jumps from 0.",
+  "say": [
+   "Each interval is 1 fifth.",
+   "3 jumps from 0.",
+   "The arrow is at 3/5."
+  ],
+  "answer": "3/5",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  }
 }

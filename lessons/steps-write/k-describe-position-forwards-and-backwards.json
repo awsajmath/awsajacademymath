@@ -58,5 +58,242 @@
    "10 and 3 more is 13."
   ],
   "answer": "10 and 3 more is 13."
+ },
+ "exit-0": {
+  "goal": "We decide: does the car move forward or backward.",
+  "steps": [
+   "Put your finger on the car at the start.",
+   "The car faces right. Forward is right.",
+   "It moves 3 squares right, the way it faces.",
+   "So the car moves forward. Circle forwards."
+  ],
+  "why": "Forward is the way the car faces, and it moves that way.",
+  "say": [
+   "Look at the arrow.",
+   "It moves the way it faces.",
+   "That is forward."
+  ],
+  "answer": "forward (circle forwards)",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: where the bus stops after 2 squares forward.",
+  "steps": [
+   "The bus faces left. Forward is left.",
+   "Put your finger on the bus.",
+   "Move 2 squares left: 1, 2.",
+   "So draw a dot in the 3rd square."
+  ],
+  "why": "Forward is the way the bus faces, so we move left.",
+  "say": [
+   "The bus faces left.",
+   "Forward is left.",
+   "1, 2. Draw the dot."
+  ],
+  "answer": "a dot in the 3rd square",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "ido-0": {
+  "goal": "We find: does the car move forward or backward, and how many squares.",
+  "steps": [
+   "The car faces right. Forward is right.",
+   "The dot is to the right: the way it faces.",
+   "Put your finger on the car. Move to the dot: 1, 2, 3.",
+   "So circle forwards. Write 3 squares."
+  ],
+  "why": "The car moves the way it faces, so it moves forward.",
+  "say": [
+   "It faces right.",
+   "It moves forward.",
+   "1, 2, 3 squares."
+  ],
+  "answer": "forward (circle forwards); 3 squares",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "ido-1": {
+  "goal": "We find: does the bus move forward or backward, and how many squares.",
+  "steps": [
+   "The bus faces left. Forward is left.",
+   "The dot is to the right: the other way.",
+   "Put your finger on the bus. Move to the dot: 1, 2.",
+   "So circle backwards. Write 2 squares."
+  ],
+  "why": "The bus moves the other way from where it faces, so it moves backward.",
+  "say": [
+   "It faces left.",
+   "It moves right.",
+   "Backward, 2 squares."
+  ],
+  "answer": "backward (circle backwards); 2 squares",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "pre-0": {
+  "goal": "We decide: is the circle to the left or right of the square.",
+  "steps": [
+   "Find the square. Then look at the circle.",
+   "Left is the side of your left hand.",
+   "The circle is on the left-hand side.",
+   "So the circle is to the left of the square."
+  ],
+  "why": "Left is the side of your left hand, and the circle is on that side.",
+  "say": [
+   "Find the square.",
+   "Make an L with your left hand.",
+   "The circle is on the left."
+  ],
+  "answer": "left"
+ },
+ "wedo-0": {
+  "goal": "We find: does the car move forward or backward, and how many squares.",
+  "steps": [
+   "The car faces right. Forward is right.",
+   "The dot is to the left: the other way.",
+   "Put your finger on the car. Move to the dot: 1, 2.",
+   "So circle backwards. Write 2 squares."
+  ],
+  "why": "The car moves the other way from where it faces, so it moves backward.",
+  "say": [
+   "It faces right.",
+   "It moves left.",
+   "Backward, 2 squares."
+  ],
+  "answer": "backward (circle backwards); 2 squares",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-1": {
+  "goal": "We find: where the bus stops after 3 squares forward.",
+  "steps": [
+   "The bus faces left. Forward is left.",
+   "Put your finger on the bus.",
+   "Move 3 squares left: 1, 2, 3.",
+   "So draw a dot in the 3rd square."
+  ],
+  "why": "Forward is the way the bus faces, so we move left.",
+  "say": [
+   "The bus faces left.",
+   "Forward is left.",
+   "1, 2, 3. Draw the dot."
+  ],
+  "answer": "a dot in the 3rd square",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-2": {
+  "goal": "We find: where the car stops after 2 squares backward.",
+  "steps": [
+   "The car faces right. Backward is the other way: left.",
+   "Put your finger on the car.",
+   "Move 2 squares left: 1, 2.",
+   "So draw a dot in the 2nd square."
+  ],
+  "why": "Backward is the other way from where the car faces, so we move left.",
+  "say": [
+   "The car faces right.",
+   "Backward is left.",
+   "1, 2. Draw the dot."
+  ],
+  "answer": "a dot in the 2nd square",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-0": {
+  "goal": "We decide: does the car move forward or backward.",
+  "steps": [
+   "Put your finger on the car. Then find the dot.",
+   "The car faces right. Forward is right.",
+   "The dot is to the right: the way it faces.",
+   "So the car moves forward. Circle forwards."
+  ],
+  "why": "The car moves the way it faces, so it moves forward.",
+  "say": [
+   "Look at the arrow.",
+   "Same way as it faces.",
+   "That is forward."
+  ],
+  "answer": "forward (circle forwards)"
+ },
+ "youdo-1": {
+  "goal": "We decide: does the car move forward or backward.",
+  "steps": [
+   "Put your finger on the car. Then find the dot.",
+   "The car faces left. Forward is left.",
+   "The dot is to the right: the other way.",
+   "So the car moves backward. Circle backwards."
+  ],
+  "why": "The car moves the other way from where it faces, so it moves backward.",
+  "say": [
+   "Look at the arrow.",
+   "It moves the other way.",
+   "That is backward."
+  ],
+  "answer": "backward (circle backwards)"
+ },
+ "youdo-2": {
+  "goal": "We find: how many squares the car moves to the dot.",
+  "steps": [
+   "Put your finger on the car. Then find the dot.",
+   "Move to the dot, 1 square at a time.",
+   "Do not count the square you start on.",
+   "Count each square: 1, 2, 3.",
+   "So the car moves 3 squares."
+  ],
+  "why": "We count only the squares the car moves into.",
+  "say": [
+   "Finger on the car.",
+   "Count the new squares.",
+   "1, 2, 3 squares."
+  ],
+  "answer": "3 squares",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-3": {
+  "goal": "We find: where the bus stops after 2 squares forward.",
+  "steps": [
+   "The bus faces right. Forward is right.",
+   "Put your finger on the bus.",
+   "Move 2 squares right: 1, 2.",
+   "So draw a dot in the 4th square."
+  ],
+  "why": "Forward is the way the bus faces, so we move right.",
+  "say": [
+   "The bus faces right.",
+   "Forward is right.",
+   "1, 2. Draw the dot."
+  ],
+  "answer": "a dot in the 4th square",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-4": {
+  "goal": "We find: where the bus stops after 3 squares backward.",
+  "steps": [
+   "The bus faces left. Backward is the other way: right.",
+   "Put your finger on the bus.",
+   "Move 3 squares right: 1, 2, 3.",
+   "So draw a dot in the 6th square."
+  ],
+  "why": "Backward is the other way from where the bus faces, so we move right.",
+  "say": [
+   "The bus faces left.",
+   "Backward is right.",
+   "1, 2, 3. Draw the dot."
+  ],
+  "answer": "a dot in the 6th square",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-6": {
+  "goal": "We find: where the car stops after 2 moves.",
+  "steps": [
+   "The car faces right. Forward is right. Backward is left.",
+   "Put your finger on the car.",
+   "Move 4 squares right: 1, 2, 3, 4.",
+   "Then move 1 square left: 1.",
+   "So draw a dot in the 4th square, 3 squares right of the start."
+  ],
+  "why": "4 squares forward and 1 square back leaves the car 3 squares from the start.",
+  "say": [
+   "4 forward.",
+   "Then 1 backward.",
+   "3 squares from the start."
+  ],
+  "answer": "a dot in the 4th square (3 squares to the right of the start)",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  }
 }

@@ -1,0 +1,236 @@
+# mult-div-decimals: problem list for L5 (Write it pass)
+
+31 problems in 7 lessons (by grade: G5 31). Template: lessons/player/cpa_types.js, mult-div-decimals. Each line: lesson, problem id, mode, problem text, then the Make it (M) and See it (S) steps.
+
+
+## g5-divide-by-a-decimal
+- **ido-0** (full): How many 0.2s are in 1? 1 ÷ 0.2 = ? There are groups of 0.2 in 1. 1 ÷ 0.2 =
+  - M: Make 1 with 0.1 counters: 10 tenths.
+  - M: Put them in groups of 2 tenths. Each group is 0.2.
+  - M: Count the groups.
+  - S: How many 0.2s make 1? Jump 0.2 at a time from 0 to 1.
+  - S: 1 is 10 tenths. 0.2 is 2 tenths. So it is the same as 10 ÷ 2.
+  - S: So count the jumps to 1: work out 10 ÷ 2.
+- **ido-1** (full): How many 0.3s are in 1.2? 1.2 ÷ 0.3 = ? 12 tenths ÷ 3 tenths = 1.2 ÷ 0.3 =
+  - M: Make 1.2 with 0.1 counters: 12 tenths.
+  - M: Put them in groups of 3 tenths. Each group is 0.3.
+  - M: Count the groups.
+  - S: How many 0.3s make 1.2? Jump 0.3 at a time from 0 to 1.2.
+  - S: 1.2 is 12 tenths. 0.3 is 3 tenths. So it is the same as 12 ÷ 3.
+  - S: So count the jumps to 1.2: work out 12 ÷ 3.
+- **wedo-0** (full): Each color group is 0.12. How many groups? 0.48 ÷ 0.12 = ? 0.48 ÷ 0.12 =
+  - M: Make 0.48 with place value counters. Exchange them all for hundredths: 48 hundredths.
+  - M: Put them in groups of 12 hundredths. Each group is 0.12.
+  - M: Count the groups.
+  - S: How many 0.12s make 0.48? Jump 0.12 at a time from 0 to 0.48.
+  - S: 0.48 is 48 hundredths. 0.12 is 12 hundredths. So it is the same as 48 ÷ 12.
+  - S: So count the jumps to 0.48: work out 48 ÷ 12.
+- **wedo-1** (line): How many 0.5s are in 2? 2 ÷ 0.5 = ? 2 ÷ 0.5 =
+  - M: Make 2 with 0.1 counters: 20 tenths.
+  - M: Put them in groups of 5 tenths. Each group is 0.5.
+  - M: Count the groups.
+  - S: How many 0.5s make 2? Jump 0.5 at a time from 0 to 2.
+  - S: 2 is 20 tenths. 0.5 is 5 tenths. So it is the same as 20 ÷ 5.
+  - S: So count the jumps to 2: work out 20 ÷ 5.
+- **youdo-0** (line): ★ How many 0.5s are in 1? 1 ÷ 0.5 = ? 1 ÷ 0.5 =
+  - M: Make 1 with 0.1 counters: 10 tenths.
+  - M: Put them in groups of 5 tenths. Each group is 0.5.
+  - M: Count the groups.
+  - S: How many 0.5s make 1? Jump 0.5 at a time from 0 to 1.
+  - S: 1 is 10 tenths. 0.5 is 5 tenths. So it is the same as 10 ÷ 5.
+  - S: So count the jumps to 1: work out 10 ÷ 5.
+- **youdo-1** (line): ★ How many 0.2s are in 0.8? 0.8 ÷ 0.2 = ? 0.8 ÷ 0.2 =
+  - M: Make 0.8 with 0.1 counters: 8 tenths.
+  - M: Put them in groups of 2 tenths. Each group is 0.2.
+  - M: Count the groups.
+  - S: How many 0.2s make 0.8? Jump 0.2 at a time from 0 to 0.8.
+  - S: 0.8 is 8 tenths. 0.2 is 2 tenths. So it is the same as 8 ÷ 2.
+  - S: So count the jumps to 0.8: work out 8 ÷ 2.
+- **youdo-3** (line): ★★ Make the divisor a whole number: 2.7 ÷ 0.9 ÷ =
+  - M: Make 2.7 with 0.1 counters only.
+  - M: Put them in groups of 0.9.
+  - M: Count the groups.
+  - S: Make the divisor 0.9 a whole number: multiply it by 10. Multiply 2.7 by 10 too.
+  - S: Both numbers are 10 times bigger. The number of groups stays the same.
+  - S: So divide the new numbers. That is the answer.
+- **exit-0** (pill): Work out 2.4 ÷ 0.3. ÷ =
+  - M: Make 2.4 with 0.1 counters only.
+  - M: Put them in groups of 0.3.
+  - M: Count the groups.
+  - S: Make the divisor 0.3 a whole number: multiply it by 10. Multiply 2.4 by 10 too.
+  - S: Both numbers are 10 times bigger. The number of groups stays the same.
+  - S: So divide the new numbers. That is the answer.
+- **youdo-2** (line): ★ Each color group is 0.12. 0.36 ÷ 0.12 = ? 0.36 ÷ 0.12 =
+  - M: Make 0.36 with place value counters. Exchange them all for hundredths: 36 hundredths.
+  - M: Put them in groups of 12 hundredths. Each group is 0.12.
+  - M: Count the groups.
+  - S: How many 0.12s make 0.36? Jump 0.12 at a time from 0 to 0.36.
+  - S: 0.36 is 36 hundredths. 0.12 is 12 hundredths. So it is the same as 36 ÷ 12.
+  - S: So count the jumps to 0.36: work out 36 ÷ 12.
+
+## g5-divide-decimals-by-integers
+- **ido-1** (full): A plank is 3.96 m long. It is cut into 3 equal pieces. How long is each piece? 3.96 ÷ 3 = m
+  - M: Make 3.96 with place value counters: 3 ones, 9 tenths and 6 hundredths.
+  - M: Share the counters into 3 equal groups, 1 to each group at a time. Start with the biggest place.
+  - M: Some left over? Exchange each one for 10 of the next place. Then share again.
+  - M: Count the counters in 1 group.
+  - S: Draw a bar model: 3.96 m in 3 equal parts. One part is what you find.
+  - S: Write 3.96 ÷ 3 as short division: 3 outside, 3.96 inside.
+  - S: Start at the left. 3 ones ÷ 3: how many in each group? Write any left over small, in front of the next digit.
+  - S: So go on one place at a time. Write each answer on top. Put the decimal point on top, over the point inside. Write the answer in m.
+- **wedo-1** (line): Work out 6.45 ÷ 3 with short division. 6.45 ÷ 3 =
+  - M: Make 6.45 with place value counters: 6 ones, 4 tenths and 5 hundredths.
+  - M: Share the counters into 3 equal groups, 1 to each group at a time. Start with the biggest place.
+  - M: Some left over? Exchange each one for 10 of the next place. Then share again.
+  - M: Count the counters in 1 group.
+  - S: Write 6.45 ÷ 3 as short division: 3 outside, 6.45 inside.
+  - S: Start at the left. 6 ones ÷ 3: how many in each group? Write any left over small, in front of the next digit.
+  - S: So go on one place at a time. Write each answer on top. Put the decimal point on top, over the point inside.
+- **wedo-2** (line): Work out 4.2 ÷ 4. Exchange the tenths left over for hundredths. 4.2 ÷ 4 =
+  - M: Make 4.2 with place value counters: 4 ones and 2 tenths.
+  - M: Share the counters into 4 equal groups, 1 to each group at a time. Start with the biggest place.
+  - M: Some left over? Exchange each one for 10 of the next place. Then share again. At the end, exchange the tenths left over for hundredths.
+  - M: Count the counters in 1 group.
+  - S: Write 4.2 ÷ 4 as short division: 4 outside, 4.2 inside. Write 4.2 as 4.20. It is the same number.
+  - S: Start at the left. 4 ones ÷ 4: how many in each group? Write any left over small, in front of the next digit.
+  - S: So go on one place at a time. Write each answer on top. Put the decimal point on top, over the point inside.
+- **youdo-3** (line): ★★ Use short division: 13.2 ÷ 6 13.2 ÷ 6 =
+  - M: Make 13.2 with place value counters: 1 ten, 3 ones and 2 tenths.
+  - M: Share the counters into 6 equal groups, 1 to each group at a time. Start with the biggest place.
+  - M: Some left over? Exchange each one for 10 of the next place. Then share again.
+  - M: Count the counters in 1 group.
+  - S: Write 13.2 ÷ 6 as short division: 6 outside, 13.2 inside.
+  - S: Start at the left. Can 1 ten be shared into 6 groups? If not, look at 13 ones. Write any left over small, in front of the next digit.
+  - S: So go on one place at a time. Write each answer on top. Put the decimal point on top, over the point inside.
+- **exit-0** (pill): Work out 7.32 ÷ 3 using short division. 7.32 ÷ 3 =
+  - M: Make 7.32 with place value counters: 7 ones, 3 tenths and 2 hundredths.
+  - M: Share the counters into 3 equal groups, 1 to each group at a time. Start with the biggest place.
+  - M: Some left over? Exchange each one for 10 of the next place. Then share again.
+  - M: Count the counters in 1 group.
+  - S: Write 7.32 ÷ 3 as short division: 3 outside, 7.32 inside.
+  - S: Start at the left. 7 ones ÷ 3: how many in each group? Write any left over small, in front of the next digit.
+  - S: So go on one place at a time. Write each answer on top. Put the decimal point on top, over the point inside.
+- **youdo-4** (line): ★★ Use short division: 25.6 ÷ 8 25.6 ÷ 8 =
+  - M: Make 25.6 with place value counters: 2 tens, 5 ones and 6 tenths.
+  - M: Share the counters into 8 equal groups, 1 to each group at a time. Start with the biggest place.
+  - M: Some left over? Exchange each one for 10 of the next place. Then share again.
+  - M: Count the counters in 1 group.
+  - S: Write 25.6 ÷ 8 as short division: 8 outside, 25.6 inside.
+  - S: Start at the left. Can 2 tens be shared into 8 groups? If not, look at 25 ones. Write any left over small, in front of the next digit.
+  - S: So go on one place at a time. Write each answer on top. Put the decimal point on top, over the point inside.
+
+## g5-end-of-year-investigation-projects
+- **pre-0** (quick): QR 2.50 × 4 =
+  - S: Write 2.50 with 4 under the ones. Multiply each place, from the hundredths. Exchange when you get 10 or more. Put the decimal point in the answer under the other point.
+
+## g5-multiply-and-divide-decimals-in-context
+- **ido-0** (full): A banana has a mass of 0.18 kg. What is the mass of 7 bananas? 0.18 × 7 = kg
+  - M: Make 0.18 with place value counters: 1 tenth and 8 hundredths.
+  - M: Make 7 rows of 0.18, all the same. That is 0.18 × 7.
+  - M: Start with the hundredths. Push them together and count them. There are 10 or more: exchange each 10 hundredths for 1 tenth.
+  - M: Do the same with the tenths and ones. Exchange when there are 10 or more. Count what is in each place.
+  - S: Draw a bar model: 7 equal parts. Each part is 0.18 kg. The whole is what you find.
+  - S: Write 0.18 with 7 under the ones. Line up the places.
+  - S: Start with the hundredths: 8 × 7. It is 10 or more: write its ones digit in this place. Write the exchanged digit small, under the next place.
+  - S: So multiply the tenths and ones, one at a time. Add any exchanged digit. Put the decimal point in the answer, under the other point. Write the answer in kg.
+- **ido-1** (full): Rashid helped wash the car 7 times. Rashid earned QR 29.40 and got the same amount each time. How much did Rashid get each time? QR 29.40 ÷ 7 = QR
+  - M: Make 29.40 with place value counters: 2 tens, 9 ones and 4 tenths.
+  - M: Share the counters into 7 equal groups, 1 to each group at a time. Start with the biggest place.
+  - M: Some left over? Exchange each one for 10 of the next place. Then share again.
+  - M: Count the counters in 1 group.
+  - S: Draw a bar model: QR 29.40 in 7 equal parts. One part is what you find.
+  - S: Write 29.40 ÷ 7 as short division: 7 outside, 29.40 inside.
+  - S: Start at the left. Can 2 tens be shared into 7 groups? If not, look at 29 ones. Write any left over small, in front of the next digit.
+  - S: So go on one place at a time. Write each answer on top. Put the decimal point on top, over the point inside. Write the answer in QR.
+- **exit-0** (pill): 7 rods have a total length of 0.84 m. How long is one rod? ÷ = m
+  - M: Make 0.84 with place value counters. Share them into 7 equal groups.
+  - M: Exchange what is left over for 10 of the next place. Count 1 group.
+  - S: Draw a bar model: 0.84 m in 7 equal parts. One part is what you find.
+  - S: The whole is shared into equal parts: this is a division.
+  - S: So write the division. Use short division. Write the answer in m.
+- **exit-1** (pill): A bottle of milk costs QR 1.09. How much do 5 bottles cost? × = QR
+  - M: Make 1.09 with place value counters. Make 5 rows of it, all the same.
+  - M: Count each place. Exchange 10 for 1 of the next place when you can.
+  - S: Draw a bar model: 5 equal parts. Each part is QR 1.09. The whole is what you find.
+  - S: The parts are all the same: this is a multiplication.
+  - S: So write the multiplication. Use short multiplication. Write the answer in QR.
+- **youdo-2** (line): ★ Hamad saved the same amount each week for 5 weeks. Hamad saved QR 16.65 in all. How much did Hamad save each week? QR 16.65 ÷ 5 = QR
+  - M: Make 16.65 with place value counters: 1 ten, 6 ones, 6 tenths and 5 hundredths.
+  - M: Share the counters into 5 equal groups, 1 to each group at a time. Start with the biggest place.
+  - M: Some left over? Exchange each one for 10 of the next place. Then share again.
+  - M: Count the counters in 1 group.
+  - S: Draw a bar model: QR 16.65 in 5 equal parts. One part is what you find.
+  - S: Write 16.65 ÷ 5 as short division: 5 outside, 16.65 inside.
+  - S: Start at the left. Can 1 ten be shared into 5 groups? If not, look at 16 ones. Write any left over small, in front of the next digit.
+  - S: So go on one place at a time. Write each answer on top. Put the decimal point on top, over the point inside. Write the answer in QR.
+
+## g5-multiply-decimals-by-decimals
+- **ido-0** (full): Use the grid to find 0.3 × 0.4. 3 tenths × 4 tenths = hundredths 0.3 × 0.4 =
+  - M: Take a hundred square. It is 1 whole. Color 0.3 red: 3 columns of tenths.
+  - M: Now take 0.4 of it: color 4 rows across the red part.
+  - M: Count the small squares with both colors. Each small square is 1 hundredth.
+  - S: 0.3 is 3 tenths. 0.4 is 4 tenths. Use the whole-number fact 3 × 4.
+  - S: Tenths × tenths make hundredths. Each number is 10 times smaller, so the answer is 100 times smaller.
+  - S: So find 3 × 4. Divide it by 100. Write it as a decimal.
+- **ido-1** (full): Use a whole-number fact: 1.2 × 0.3 12 × 3 = 12 tenths × 3 tenths = hundredths 1.2 × 0.3 =
+  - M: Take 2 hundred squares. Each one is 1 whole. Color 1.2 red: 12 columns of tenths.
+  - M: Now take 0.3 of it: color 3 rows across the red part.
+  - M: Count the small squares with both colors. Each small square is 1 hundredth.
+  - S: 1.2 is 12 tenths. 0.3 is 3 tenths. Use the whole-number fact 12 × 3.
+  - S: Tenths × tenths make hundredths. Each number is 10 times smaller, so the answer is 100 times smaller.
+  - S: So find 12 × 3. Divide it by 100. Write it as a decimal.
+- **youdo-2** (line): ★★ Work out 1.3 × 0.2. 13 × 2 = 1.3 × 0.2 =
+  - M: Take 2 hundred squares. Each one is 1 whole. Color 1.3 red: 13 columns of tenths.
+  - M: Now take 0.2 of it: color 2 rows across the red part.
+  - M: Count the small squares with both colors. Each small square is 1 hundredth.
+  - S: 1.3 is 13 tenths. 0.2 is 2 tenths. Use the whole-number fact 13 × 2.
+  - S: Tenths × tenths make hundredths. Each number is 10 times smaller, so the answer is 100 times smaller.
+  - S: So find 13 × 2. Divide it by 100. Write it as a decimal.
+- **exit-0** (pill): Find 0.6 × 0.3. Use a fact. 6 × 3 = 0.6 × 0.3 =
+  - M: Take a hundred square. It is 1 whole. Color 0.6 red: 6 columns of tenths.
+  - M: Now take 0.3 of it: color 3 rows across the red part.
+  - M: Count the small squares with both colors. Each small square is 1 hundredth.
+  - S: 0.6 is 6 tenths. 0.3 is 3 tenths. Use the whole-number fact 6 × 3.
+  - S: Tenths × tenths make hundredths. Each number is 10 times smaller, so the answer is 100 times smaller.
+  - S: So find 6 × 3. Divide it by 100. Write it as a decimal.
+- **exit-1** (pill): Work out 1.4 × 0.2. 14 × 2 = 1.4 × 0.2 =
+  - M: Take 2 hundred squares. Each one is 1 whole. Color 1.4 red: 14 columns of tenths.
+  - M: Now take 0.2 of it: color 2 rows across the red part.
+  - M: Count the small squares with both colors. Each small square is 1 hundredth.
+  - S: 1.4 is 14 tenths. 0.2 is 2 tenths. Use the whole-number fact 14 × 2.
+  - S: Tenths × tenths make hundredths. Each number is 10 times smaller, so the answer is 100 times smaller.
+  - S: So find 14 × 2. Divide it by 100. Write it as a decimal.
+- **youdo-1** (line): ★ Use the grid. 0.2 × 0.3 = ? 0.2 × 0.3 =
+  - M: Take a hundred square. It is 1 whole. Color 0.2 red: 2 columns of tenths.
+  - M: Now take 0.3 of it: color 3 rows across the red part.
+  - M: Count the small squares with both colors. Each small square is 1 hundredth.
+  - S: 0.2 is 2 tenths. 0.3 is 3 tenths. Use the whole-number fact 2 × 3.
+  - S: Tenths × tenths make hundredths. Each number is 10 times smaller, so the answer is 100 times smaller.
+  - S: So find 2 × 3. Divide it by 100. Write it as a decimal.
+
+## g5-multiply-decimals-by-integers
+- **ido-2** (full): Use the column method. Work out 2.83 × 3. 2.83 × 3 =
+  - M: Make 2.83 with place value counters: 2 ones, 8 tenths and 3 hundredths.
+  - M: Make 3 rows of 2.83, all the same. That is 2.83 × 3.
+  - M: Start with the hundredths. Push them together and count them. There are fewer than 10: no exchange.
+  - M: Do the same with the tenths and ones. Exchange when there are 10 or more. Count what is in each place.
+  - S: Write 2.83 with 3 under the ones. Line up the places.
+  - S: Start with the hundredths: 3 × 3. It is less than 10: write it in this place.
+  - S: So multiply the tenths and ones, one at a time. Add any exchanged digit. Put the decimal point in the answer, under the other point.
+- **wedo-3** (line): 213 × 4 = 852. Use it to work out 21.3 × 4 and 2.13 × 4. 21.3 × 4 = 2.13 × 4 =
+  - M: Make 4 rows of 21.3 with place value counters: 2 tens, 1 one and 3 tenths in each row.
+  - M: Count each place. Exchange 10 tenths for 1 one when you can. Do 2.13 × 4 the same way.
+  - S: Use the fact 213 × 4 = 852. 21.3 is 213 ÷ 10.
+  - S: So 21.3 × 4 is 10 times smaller than 852. Move each digit of 852 1 place to the right. Do 2.13 × 4 the same way.
+- **youdo-3** (line): ★★ Use the column method. Work out 4.86 × 4. 4.86 × 4 =
+  - M: Make 4.86 with place value counters: 4 ones, 8 tenths and 6 hundredths.
+  - M: Make 4 rows of 4.86, all the same. That is 4.86 × 4.
+  - M: Start with the hundredths. Push them together and count them. There are 10 or more: exchange each 10 hundredths for 1 tenth.
+  - M: Do the same with the tenths and ones. Exchange when there are 10 or more. Count what is in each place.
+  - S: Write 4.86 with 4 under the ones. Line up the places.
+  - S: Start with the hundredths: 6 × 4. It is 10 or more: write its ones digit in this place. Write the exchanged digit small, under the next place.
+  - S: So multiply the tenths and ones, one at a time. Add any exchanged digit. Put the decimal point in the answer, under the other point.
+
+## g5-proportion-problems
+- **pre-2** (quick): 2.68 × 3 =
+  - S: Write 2.68 with 3 under the ones. Multiply each place, from the hundredths. Exchange when you get 10 or more. Put the decimal point in the answer under the other point.

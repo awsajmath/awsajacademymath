@@ -163,5 +163,24 @@
    "8 × 7 = 56."
   ],
   "answer": "8 × 7 = 56."
+ },
+ "warm-3": {
+  "goal": "We find: 604 − 275 = .",
+  "steps": [
+   "Write 604 over 275, ones under ones.",
+   "Ones: 4 − 5? There are no tens to exchange.",
+   "Exchange 1 hundred for 10 tens, then 1 ten for 10 ones.",
+   "Now 5 hundreds, 9 tens, 14 ones. Ones: 14 − 5 = 9.",
+   "Tens: 9 − 7 = 2. Hundreds: 5 − 2 = 3.",
+   "So 604 − 275 = 329."
+  ],
+  "why": "Exchanging keeps the number the same: 604 is also 5 hundreds, 9 tens, 14 ones.",
+  "say": [
+   "No tens, so exchange",
+   "1 hundred, then 1 ten.",
+   "Top take away bottom.",
+   "604 − 275 = 329."
+  ],
+  "answer": "604 − 275 = 329."
  }
 }

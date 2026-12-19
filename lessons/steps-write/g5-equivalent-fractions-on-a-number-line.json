@@ -43,5 +43,56 @@
    "63 ÷ 9 = 7."
   ],
   "answer": "63 ÷ 9 = 7."
+ },
+ "exit-1": {
+  "goal": "We find: 6/10 in its simplest form.",
+  "steps": [
+   "Factors of 6: 1, 2, 3, 6.",
+   "Factors of 10: 1, 2, 5, 10.",
+   "The biggest common factor is 2.",
+   "6 ÷ 2 = 3 and 10 ÷ 2 = 5.",
+   "So 6/10 in its simplest form is 3/5."
+  ],
+  "why": "Dividing the numerator and the denominator by the same number keeps the same value.",
+  "say": [
+   "The biggest common factor is 2.",
+   "Divide top and bottom.",
+   "6/10 = 3/5."
+  ],
+  "answer": "6/10 = 3/5 in its simplest form.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "pre-1": {
+  "goal": "We find: the missing numerator in 1/3 = ?/9.",
+  "steps": [
+   "Top line: 3 equal parts. Bottom line: 9 equal parts.",
+   "Mark 1/3. Go straight down. Count the ninths: 3.",
+   "Check: 1 × 3 = 3 and 3 × 3 = 9.",
+   "So 1/3 = 3/9."
+  ],
+  "why": "Fractions at the same point on lines of the same length are equivalent.",
+  "say": [
+   "The same point",
+   "is the same value.",
+   "1/3 = 3/9."
+  ],
+  "answer": "1/3 = 3/9."
+ },
+ "pre-2": {
+  "goal": "We find: 4/10 in its simplest form.",
+  "steps": [
+   "Factors of 4: 1, 2, 4.",
+   "Factors of 10: 1, 2, 5, 10.",
+   "The biggest common factor is 2.",
+   "4 ÷ 2 = 2 and 10 ÷ 2 = 5.",
+   "So 4/10 in its simplest form is 2/5."
+  ],
+  "why": "Dividing the numerator and the denominator by the same number keeps the same value.",
+  "say": [
+   "The biggest common factor is 2.",
+   "Divide top and bottom.",
+   "4/10 = 2/5."
+  ],
+  "answer": "4/10 = 2/5 in its simplest form."
  }
 }

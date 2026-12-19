@@ -97,5 +97,94 @@
    "It is 60 dirhams."
   ],
   "answer": "The total is 60 dirhams."
+ },
+ "exit-1": {
+  "goal": "We find: the number that went in.",
+  "steps": [
+   "The output is 495. Start at the output.",
+   "The machine did + 50.",
+   "The opposite of + 50 is − 50. 495 − 50 = 445.",
+   "Check: 445 + 50 = 495.",
+   "So 445 went in."
+  ],
+  "why": "Subtract undoes add, so − 50 takes us back to the input.",
+  "say": [
+   "To go back,",
+   "I subtract 50.",
+   "495 − 50 = 445."
+  ],
+  "answer": "445 went in. 495 − 50 = 445.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-2": {
+  "goal": "We find: what comes out when 231 goes in.",
+  "steps": [
+   "The input is 231.",
+   "The machine does + 50. 50 is 5 tens.",
+   "3 tens + 5 tens = 8 tens.",
+   "231 + 50 = 281.",
+   "So 281 comes out."
+  ],
+  "why": "The machine adds 50 to every input, so only the tens change.",
+  "say": [
+   "50 is 5 tens.",
+   "3 tens + 5 tens",
+   "= 8 tens.",
+   "231 + 50 = 281."
+  ],
+  "answer": "281 comes out. 231 + 50 = 281."
+ },
+ "wedo-1": {
+  "goal": "We find: what comes out when 317 goes in.",
+  "steps": [
+   "The input is 317.",
+   "The machine does + 50. 50 is 5 tens.",
+   "1 ten + 5 tens = 6 tens.",
+   "317 + 50 = 367.",
+   "So 367 comes out."
+  ],
+  "why": "The machine adds 50 to every input, so only the tens change.",
+  "say": [
+   "50 is 5 tens.",
+   "1 ten + 5 tens",
+   "= 6 tens.",
+   "317 + 50 = 367."
+  ],
+  "answer": "367 comes out. 317 + 50 = 367."
+ },
+ "wedo-2": {
+  "goal": "We find: the number that went in.",
+  "steps": [
+   "The output is 895. Start at the output.",
+   "The machine did + 50.",
+   "The opposite of + 50 is − 50. 895 − 50 = 845.",
+   "Check: 845 + 50 = 895.",
+   "So 845 went in."
+  ],
+  "why": "Subtract undoes add, so − 50 takes us back to the input.",
+  "say": [
+   "To go back,",
+   "I subtract 50.",
+   "895 − 50 = 845."
+  ],
+  "answer": "845 went in. 895 − 50 = 845."
+ },
+ "youdo-7": {
+  "goal": "We find: the number after each step and the output.",
+  "steps": [
+   "The input is 476.",
+   "First box: 476 + 200 = 676.",
+   "Next box: 676 + 20 = 696.",
+   "Last box: 696 + 2 = 698.",
+   "So the numbers are 676, 696 and 698. 698 comes out."
+  ],
+  "why": "Each box uses the number from the box before, in order.",
+  "say": [
+   "Each box changes one digit.",
+   "476 + 200 = 676.",
+   "676 + 20 = 696.",
+   "696 + 2 = 698."
+  ],
+  "answer": "676, then 696, then 698. 698 comes out."
  }
 }

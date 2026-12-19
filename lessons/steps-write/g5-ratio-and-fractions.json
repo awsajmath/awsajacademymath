@@ -27,5 +27,174 @@
    "56 ÷ 7 = 8."
   ],
   "answer": "56 ÷ 7 = 8."
+ },
+ "warm-2": {
+  "goal": "We find: how many edges a cube has.",
+  "steps": [
+   "An edge is where 2 faces meet.",
+   "Count the edges around the top: 4.",
+   "Count the edges around the bottom: 4.",
+   "Count the edges that go up the sides: 4.",
+   "4 + 4 + 4 = 12.",
+   "So a cube has 12 edges."
+  ],
+  "why": "We count top, bottom, then sides, so no edge is missed or counted twice.",
+  "say": [
+   "Top, bottom, sides:",
+   "4 + 4 + 4 = 12.",
+   "A cube has 12 edges."
+  ],
+  "answer": "A cube has 12 edges."
+ },
+ "exit-0": {
+  "goal": "We find: the parts altogether and the fraction that is blue.",
+  "steps": [
+   "Bar: 2 boxes for blue, 3 boxes for green.",
+   "Count all the boxes: 2 + 3 = 5.",
+   "Blue is 2 boxes out of 5.",
+   "So there are 5 parts altogether, and the fraction that is blue is 2/5."
+  ],
+  "why": "A fraction is a part over the whole, and the whole is all the parts.",
+  "say": [
+   "Add the parts: the whole.",
+   "2 + 3 = 5 parts.",
+   "Blue is 2/5."
+  ],
+  "answer": "There are 5 parts altogether. The fraction that is blue is 2/5.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: red : yellow, the parts altogether and the fractions.",
+  "steps": [
+   "Bar: 3 boxes for red, 4 boxes for yellow.",
+   "Red to yellow: 3 : 4.",
+   "Count all the boxes: 3 + 4 = 7 parts.",
+   "Red is 3 boxes out of 7: 3/7.",
+   "Yellow is 4 boxes out of 7: 4/7.",
+   "So red : yellow is 3 : 4, there are 7 parts, red is 3/7."
+  ],
+  "why": "A ratio compares part to part; a fraction compares a part to the whole.",
+  "say": [
+   "Ratio: part to part.",
+   "Fraction: part of the whole.",
+   "3 + 4 = 7.",
+   "Red is 3/7."
+  ],
+  "answer": "red : yellow = 3 : 4. There are 7 parts altogether. Red is 3/7 (yellow is 4/7)."
+ },
+ "ido-2": {
+  "goal": "We find: apples : pears.",
+  "steps": [
+   "Bar of 9 equal boxes: the whole.",
+   "Shade 4 boxes for the apples.",
+   "Pears are the rest: 9 − 4 = 5 boxes.",
+   "So apples : pears = 4 : 5."
+  ],
+  "why": "The whole is 9 parts, so the apples and pears together make 9.",
+  "say": [
+   "The whole is 9 parts.",
+   "Pears: 9 − 4 = 5.",
+   "Apples to pears: 4 : 5."
+  ],
+  "answer": "apples : pears = 4 : 5"
+ },
+ "pre-2": {
+  "goal": "We find: the parts altogether in 2 : 3.",
+  "steps": [
+   "Bar: 2 boxes, then 3 boxes.",
+   "Count all the boxes: 2 + 3 = 5.",
+   "So 2 : 3 has 5 parts altogether."
+  ],
+  "why": "The whole is all the parts added together.",
+  "say": [
+   "Add the parts.",
+   "2 + 3 = 5.",
+   "2 : 3 has 5 parts."
+  ],
+  "answer": "5 parts altogether."
+ },
+ "wedo-1": {
+  "goal": "We find: the fraction of the whole for A, B and C.",
+  "steps": [
+   "Bar: 1 box for A, 2 for B, 4 for C.",
+   "Count all the boxes: 1 + 2 + 4 = 7.",
+   "A is 1 box out of 7: 1/7.",
+   "B is 2 boxes out of 7: 2/7.",
+   "C is 4 boxes out of 7: 4/7.",
+   "So A = 1/7, B = 2/7, C = 4/7."
+  ],
+  "why": "Each fraction is a part over the whole, and the whole is all 7 parts.",
+  "say": [
+   "Add all the parts: 7.",
+   "A is 1/7.",
+   "B is 2/7.",
+   "C is 4/7."
+  ],
+  "answer": "A = 1/7, B = 2/7, C = 4/7"
+ },
+ "youdo-2": {
+  "goal": "We find: the parts altogether in green : purple.",
+  "steps": [
+   "Bar: 2 boxes for green, 5 boxes for purple.",
+   "Count all the boxes: 2 + 5 = 7.",
+   "So there are 7 parts altogether."
+  ],
+  "why": "The whole is all the parts added together.",
+  "say": [
+   "Add the parts.",
+   "2 + 5 = 7.",
+   "There are 7 parts."
+  ],
+  "answer": "There are 7 parts altogether."
+ },
+ "youdo-3": {
+  "goal": "We find: the fraction that is girls.",
+  "steps": [
+   "Bar: 4 boxes for boys, 5 boxes for girls.",
+   "Count all the boxes: 4 + 5 = 9.",
+   "Girls are 5 boxes out of 9.",
+   "So the fraction that is girls is 5/9."
+  ],
+  "why": "A fraction is a part over the whole, and the whole is all 9 parts.",
+  "say": [
+   "The whole: 4 + 5 = 9.",
+   "Girls are 5 of 9.",
+   "Girls are 5/9."
+  ],
+  "answer": "The fraction that is girls is 5/9."
+ },
+ "youdo-4": {
+  "goal": "We find: red : white.",
+  "steps": [
+   "Bar of 7 equal boxes: the whole.",
+   "Shade 2 boxes for the red cars.",
+   "White cars are the rest: 7 − 2 = 5 boxes.",
+   "So red : white = 2 : 5."
+  ],
+  "why": "The whole is 7 parts, so the red and white cars together make 7.",
+  "say": [
+   "The whole is 7 parts.",
+   "White: 7 − 2 = 5.",
+   "Red to white: 2 : 5."
+  ],
+  "answer": "red : white = 2 : 5"
+ },
+ "warm-3": {
+  "goal": "We find: 3,605 + 2,798.",
+  "steps": [
+   "Write 3,605 and 2,798 in columns, ones under ones.",
+   "Ones: 5 + 8 = 13. Exchange 10 ones for 1 ten. Write 3.",
+   "Tens: 0 + 9 + 1 = 10. Exchange 10 tens for 1 hundred.",
+   "Hundreds: 6 + 7 + 1 = 14. Exchange 10 hundreds for 1 thousand.",
+   "So thousands: 3 + 2 + the exchanged 1 = 6. 3,605 + 2,798 = 6,403."
+  ],
+  "why": "10 in one column makes 1 in the next column, so we exchange.",
+  "say": [
+   "Ones under ones.",
+   "10 or more? I exchange.",
+   "3 exchanges.",
+   "3,605 + 2,798 = 6,403."
+  ],
+  "answer": "3,605 + 2,798 = 6,403."
  }
 }

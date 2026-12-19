@@ -27,5 +27,255 @@
    "8 × 7 = 56."
   ],
   "answer": "8 × 7 = 56."
+ },
+ "pre-0": {
+  "goal": "We decide: is 100° bigger or smaller than a right angle.",
+  "steps": [
+   "A right angle is 90°.",
+   "Compare 100 with 90. 100 is more than 90.",
+   "So 100° is bigger than a right angle."
+  ],
+  "why": "A right angle is 90°, and 100 is more than 90.",
+  "say": [
+   "A right angle is 90°.",
+   "100 is more than 90.",
+   "100° is bigger."
+  ],
+  "answer": "Bigger. 100° is bigger than a right angle (90°)."
+ },
+ "warm-3": {
+  "goal": "We find: 456 + 287 = .",
+  "steps": [
+   "Write 456 over 287, ones under ones.",
+   "Ones: 6 + 7 = 13. Exchange 10 ones for 1 ten: 3 ones left.",
+   "Tens: 5 + 8 + the exchanged 1 = 14.",
+   "Exchange 10 tens for 1 hundred: 4 tens left.",
+   "Hundreds: 4 + 2 + the exchanged 1 = 7.",
+   "So 456 + 287 = 743."
+  ],
+  "why": "10 ones make 1 ten, and 10 tens make 1 hundred. The exchanged 1 is added in the next column.",
+  "say": [
+   "Ones under ones.",
+   "Ones: 13. Exchange 10.",
+   "Tens: 14. Exchange 10.",
+   "456 + 287 = 743."
+  ],
+  "answer": "456 + 287 = 743."
+ },
+ "pre-1": {
+  "goal": "We find: the angle shown on the protractor.",
+  "steps": [
+   "The arm sits on the 0 on the right. Use that scale.",
+   "Count up in 10s: 10, 20, 30, 40, 50.",
+   "The angle is smaller than a square corner: acute, less than 90°.",
+   "So the angle is 50°, not 130°."
+  ],
+  "why": "We read the scale that starts at 0 on the arm. Acute means the number is less than 90.",
+  "say": [
+   "Find the 0 on the arm.",
+   "Count up that scale.",
+   "The angle is 50°."
+  ],
+  "answer": "The angle is 50°."
+ },
+ "ido-1": {
+  "goal": "We find: how to draw a 100° angle at the red dot.",
+  "steps": [
+   "Put the middle of the protractor on the red dot: the vertex.",
+   "Lay its 0 line along the line. Find the 0 on the left.",
+   "Count up that scale in 10s to 100. Make a small mark at 100.",
+   "100° is more than 90°: the angle is bigger than a square corner.",
+   "So join the dot to the mark with a ruler: a 100° angle."
+  ],
+  "why": "The scale that starts at 0 on the line counts the turn from the line, so the mark is at the right size.",
+  "say": [
+   "Middle on the dot.",
+   "0 line along the line.",
+   "Count from that 0 to 100.",
+   "Join the dot to the mark."
+  ],
+  "answer": "Mark 100 on the scale that starts at the 0 on the line (the 0 on the left), then join the dot to the mark: an obtuse angle of 100°."
+ },
+ "ido-2": {
+  "goal": "We find: how to draw a 5 cm line with a 70° angle and a 3 cm arm.",
+  "steps": [
+   "Put the 0 of the ruler at the start. Draw a line to 5 cm.",
+   "Put the protractor's middle on the left end, its 0 line along the line.",
+   "Use the 0 on the right. Count up in 10s to 70. Mark it.",
+   "70° is less than 90°: smaller than a square corner.",
+   "Join the left end to the mark. Make the new line 3 cm long.",
+   "So the drawing is a 5 cm line, a 70° angle, and a 3 cm arm."
+  ],
+  "why": "A drawing is accurate when each length and the angle match: ruler from 0, then protractor from 0.",
+  "say": [
+   "Ruler, then protractor, then ruler.",
+   "A 5 cm line.",
+   "A 70° angle.",
+   "A 3 cm arm."
+  ],
+  "answer": "A 5 cm line, a 70° angle at its left end, and a 3 cm arm."
+ },
+ "wedo-0": {
+  "goal": "We find: how to draw a 40° angle at the red dot.",
+  "steps": [
+   "Put the middle of the protractor on the red dot: the vertex.",
+   "Lay its 0 line along the line. Find the 0 on the right.",
+   "Count up that scale in 10s to 40. Make a small mark at 40.",
+   "40° is less than 90°: the angle is smaller than a square corner.",
+   "So join the dot to the mark with a ruler: a 40° angle."
+  ],
+  "why": "The scale that starts at 0 on the line counts the turn from the line, so the mark is at the right size.",
+  "say": [
+   "Middle on the dot.",
+   "0 line along the line.",
+   "Count from that 0 to 40.",
+   "Join the dot to the mark."
+  ],
+  "answer": "Mark 40 on the scale that starts at the 0 on the line (the 0 on the right), then join the dot to the mark: an acute angle of 40°."
+ },
+ "wedo-2": {
+  "goal": "We find: how to draw a 120° angle at the red dot.",
+  "steps": [
+   "Put the middle of the protractor on the red dot: the vertex.",
+   "Lay its 0 line along the line. Find the 0 on the left.",
+   "Count up that scale in 10s to 120. Make a small mark at 120.",
+   "120° is more than 90°: the angle is bigger than a square corner.",
+   "So join the dot to the mark with a ruler: a 120° angle."
+  ],
+  "why": "The scale that starts at 0 on the line counts the turn from the line, so the mark is at the right size.",
+  "say": [
+   "Middle on the dot.",
+   "0 line along the line.",
+   "Count from that 0 to 120.",
+   "Join the dot to the mark."
+  ],
+  "answer": "Mark 120 on the scale that starts at the 0 on the line (the 0 on the left), then join the dot to the mark: an obtuse angle of 120°."
+ },
+ "youdo-0": {
+  "goal": "We find: how to draw a 60° angle at the red dot.",
+  "steps": [
+   "Put the middle of the protractor on the red dot: the vertex.",
+   "Lay its 0 line along the line. Find the 0 on the right.",
+   "Count up that scale in 10s to 60. Make a small mark at 60.",
+   "60° is less than 90°: the angle is smaller than a square corner.",
+   "So join the dot to the mark with a ruler: a 60° angle."
+  ],
+  "why": "The scale that starts at 0 on the line counts the turn from the line, so the mark is at the right size.",
+  "say": [
+   "Middle on the dot.",
+   "0 line along the line.",
+   "Count from that 0 to 60.",
+   "Join the dot to the mark."
+  ],
+  "answer": "Mark 60 on the scale that starts at the 0 on the line (the 0 on the right), then join the dot to the mark: an acute angle of 60°."
+ },
+ "youdo-1": {
+  "goal": "We find: how to draw a 90° angle at the red dot.",
+  "steps": [
+   "Put the middle of the protractor on the red dot: the vertex.",
+   "Lay its 0 line along the line. Find the 0 on the right.",
+   "Count up that scale in 10s to 90. Make a small mark at 90.",
+   "90° is a right angle: a square corner.",
+   "So join the dot to the mark with a ruler: a 90° angle."
+  ],
+  "why": "The scale that starts at 0 on the line counts the turn from the line, so the mark is at the right size.",
+  "say": [
+   "Middle on the dot.",
+   "0 line along the line.",
+   "Count from that 0 to 90.",
+   "Join the dot to the mark."
+  ],
+  "answer": "Mark 90 on the scale that starts at the 0 on the line (the 0 on the right), then join the dot to the mark: a right angle of 90°."
+ },
+ "youdo-3": {
+  "goal": "We find: how to draw a 65° angle at the red dot.",
+  "steps": [
+   "Put the middle of the protractor on the red dot: the vertex.",
+   "Lay its 0 line along the line. Find the 0 on the left.",
+   "Count up that scale in 10s to 60, then 5 more to 65. Mark 65.",
+   "65° is less than 90°: the angle is smaller than a square corner.",
+   "So join the dot to the mark with a ruler: a 65° angle."
+  ],
+  "why": "The scale that starts at 0 on the line counts the turn from the line, so the mark is at the right size.",
+  "say": [
+   "Middle on the dot.",
+   "0 line along the line.",
+   "Count from that 0 to 65.",
+   "Join the dot to the mark."
+  ],
+  "answer": "Mark 65 on the scale that starts at the 0 on the line (the 0 on the left), then join the dot to the mark: an acute angle of 65°."
+ },
+ "youdo-4": {
+  "goal": "We find: how to draw a 145° angle at the red dot.",
+  "steps": [
+   "Put the middle of the protractor on the red dot: the vertex.",
+   "Lay its 0 line along the line. Find the 0 on the right.",
+   "Count up that scale in 10s to 140, then 5 more to 145. Mark 145.",
+   "145° is more than 90°: the angle is bigger than a square corner.",
+   "So join the dot to the mark with a ruler: a 145° angle."
+  ],
+  "why": "The scale that starts at 0 on the line counts the turn from the line, so the mark is at the right size.",
+  "say": [
+   "Middle on the dot.",
+   "0 line along the line.",
+   "Count from that 0 to 145.",
+   "Join the dot to the mark."
+  ],
+  "answer": "Mark 145 on the scale that starts at the 0 on the line (the 0 on the right), then join the dot to the mark: an obtuse angle of 145°."
+ },
+ "youdo-6": {
+  "goal": "We find: how to draw a 6 cm line with a 50° angle and a 4 cm arm.",
+  "steps": [
+   "Put the 0 of the ruler at the start. Draw a line to 6 cm.",
+   "Put the protractor's middle on the right end, its 0 line along the line.",
+   "Use the 0 on the left. Count up in 10s to 50. Mark it.",
+   "50° is less than 90°: smaller than a square corner.",
+   "Join the right end to the mark. Make the new line 4 cm long.",
+   "So the drawing is a 6 cm line, a 50° angle, and a 4 cm arm."
+  ],
+  "why": "A drawing is accurate when each length and the angle match: ruler from 0, then protractor from 0.",
+  "say": [
+   "Ruler, then protractor, then ruler.",
+   "A 6 cm line.",
+   "A 50° angle.",
+   "A 4 cm arm."
+  ],
+  "answer": "A 6 cm line, a 50° angle at its right end, and a 4 cm arm."
+ },
+ "exit-0": {
+  "goal": "We find: how to draw a 75° angle at the red dot.",
+  "steps": [
+   "Put the middle of the protractor on the red dot: the vertex.",
+   "Lay its 0 line along the line. Find the 0 on the right.",
+   "Count up that scale in 10s to 70, then 5 more to 75. Mark 75.",
+   "75° is less than 90°: the angle is smaller than a square corner.",
+   "So join the dot to the mark with a ruler: a 75° angle."
+  ],
+  "why": "The scale that starts at 0 on the line counts the turn from the line, so the mark is at the right size.",
+  "say": [
+   "Middle on the dot.",
+   "0 line along the line.",
+   "Count from that 0 to 75.",
+   "Join the dot to the mark."
+  ],
+  "answer": "Mark 75 on the scale that starts at the 0 on the line (the 0 on the right), then join the dot to the mark: an acute angle of 75°.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "youdo-7": {
+  "goal": "We find: how to draw 3 angles of 55°, each turned a different way.",
+  "steps": [
+   "Draw 3 lines, each pointing a different way. Mark a dot at one end.",
+   "Put the protractor's middle on a dot, its 0 line along the line.",
+   "Use the scale from that 0. Count in 10s to 50, then 5 more: 55.",
+   "Mark 55 and join the dot to the mark. Do the same on each line.",
+   "So you have 3 acute angles of 55°, each turned a different way."
+  ],
+  "why": "Turning the paper does not change the size of an angle: 55° is 55° any way round.",
+  "say": [
+   "Turn the paper.",
+   "The angle does not change.",
+   "Each angle is 55°."
+  ],
+  "answer": "3 acute angles of 55°, each in a different position (turn the protractor with each line)."
  }
 }

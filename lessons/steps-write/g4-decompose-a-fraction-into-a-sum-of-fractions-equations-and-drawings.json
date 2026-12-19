@@ -43,5 +43,136 @@
    "36 ÷ 4 = 9."
   ],
   "answer": "36 ÷ 4 = 9."
+ },
+ "exit-0": {
+  "goal": "We find: 2 different sums that make 4/6.",
+  "steps": [
+   "Draw a bar in 6 equal parts. Shade 4 parts.",
+   "Color them in 2 colors: 1 part and 3 parts. 1 + 3 = 4.",
+   "4/6 = 1/6 + 3/6.",
+   "Color them another way: 1, 1 and 2. 1 + 1 + 2 = 4.",
+   "So 4/6 = 1/6 + 3/6 and 4/6 = 1/6 + 1/6 + 2/6."
+  ],
+  "why": "Splitting the numerator splits the shaded parts; the parts stay the same size, so the denominator stays.",
+  "say": [
+   "I split the numerator.",
+   "The denominator stays 6.",
+   "More than 1 way is right."
+  ],
+  "answer": "4/6 = 1/6 + 3/6 and 4/6 = 1/6 + 1/6 + 2/6 (other sums of sixths that make 4/6 are also right)",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: 2 different sums that make 3/8.",
+  "steps": [
+   "Draw a bar in 8 equal parts. Shade 3 parts.",
+   "Color each part a new color: 1 + 1 + 1 = 3.",
+   "3/8 = 1/8 + 1/8 + 1/8.",
+   "Color them a different way: 1 part and 2 parts. 1 + 2 = 3.",
+   "So 3/8 = 1/8 + 1/8 + 1/8 and 3/8 = 1/8 + 2/8."
+  ],
+  "why": "Splitting the numerator splits the shaded parts; the parts stay the same size, so the denominator stays.",
+  "say": [
+   "I split the numerator.",
+   "The denominator stays 8.",
+   "More than 1 way is right."
+  ],
+  "answer": "3/8 = 1/8 + 1/8 + 1/8 and 3/8 = 1/8 + 2/8"
+ },
+ "ido-2": {
+  "goal": "We find: 2 1/8 as a sum of wholes and eighths.",
+  "steps": [
+   "Draw 3 bars, each in 8 equal parts.",
+   "Shade 2 whole bars and 1 eighth of the third bar.",
+   "Each full bar is 1 whole: 8 eighths, so 1 = 8/8.",
+   "2 1/8 = 1 + 1 + 1/8.",
+   "So 2 1/8 = 1 + 1 + 1/8 = 8/8 + 8/8 + 1/8."
+  ],
+  "why": "Each whole bar has 8 eighths, so each whole can be written as 8/8.",
+  "say": [
+   "Each whole is 8 eighths.",
+   "Then I add 1 eighth."
+  ],
+  "answer": "2 1/8 = 1 + 1 + 1/8 = 8/8 + 8/8 + 1/8",
+  "note": "The guide has no worked answer for this problem; the answer is taken from the key."
+ },
+ "wedo-0": {
+  "goal": "We find: a sum of 2 parts that makes 5/6.",
+  "steps": [
+   "Draw a bar in 6 equal parts. Shade 5 parts.",
+   "Color 2 parts blue and 3 parts orange. 2 + 3 = 5.",
+   "Each color is one part of the sum. The denominator stays 6.",
+   "So 5/6 = 2/6 + 3/6."
+  ],
+  "why": "Splitting the numerator splits the shaded parts; the parts stay the same size, so the denominator stays.",
+  "say": [
+   "I color 2 and 3.",
+   "2 + 3 = 5.",
+   "The denominator stays 6."
+  ],
+  "answer": "For example 5/6 = 2/6 + 3/6 (or 1/6 + 4/6)"
+ },
+ "youdo-3": {
+  "goal": "We find: 4/5 as a sum of unit fractions.",
+  "steps": [
+   "Draw a bar in 5 equal parts. Shade 4 parts.",
+   "Each shaded part is 1 fifth: write 1/5 for each part.",
+   "Count the parts: 4. 1 + 1 + 1 + 1 = 4.",
+   "So 4/5 = 1/5 + 1/5 + 1/5 + 1/5."
+  ],
+  "why": "A unit fraction is 1 part, and 4 fifths is 4 parts of 1 fifth.",
+  "say": [
+   "Each part is 1 fifth.",
+   "I count 4 parts."
+  ],
+  "answer": "4/5 = 1/5 + 1/5 + 1/5 + 1/5"
+ },
+ "youdo-4": {
+  "goal": "We find: 2 different sums that make 5/7.",
+  "steps": [
+   "Draw a bar in 7 equal parts. Shade 5 parts.",
+   "Color them in 2 colors: 1 part and 4 parts. 1 + 4 = 5.",
+   "5/7 = 1/7 + 4/7.",
+   "Color them a different way: 2 parts and 3 parts. 2 + 3 = 5.",
+   "So 5/7 = 1/7 + 4/7 and 5/7 = 2/7 + 3/7."
+  ],
+  "why": "Splitting the numerator splits the shaded parts; the parts stay the same size, so the denominator stays.",
+  "say": [
+   "I split the numerator.",
+   "The denominator stays 7.",
+   "Both sums make 5."
+  ],
+  "answer": "For example 5/7 = 1/7 + 4/7 and 5/7 = 2/7 + 3/7"
+ },
+ "youdo-6": {
+  "goal": "We find: 2 3/5 as a sum of wholes and fifths.",
+  "steps": [
+   "Draw 3 bars, each in 5 equal parts.",
+   "Shade 2 whole bars and 3 fifths of the third bar.",
+   "Each full bar is 1 whole: 5 fifths, so write 5/5.",
+   "Then add the 3 fifths: 3/5.",
+   "So 2 3/5 = 5/5 + 5/5 + 3/5."
+  ],
+  "why": "Each whole bar has 5 fifths, so each whole can be written as 5/5.",
+  "say": [
+   "Each whole is 5 fifths.",
+   "Then I add 3 fifths."
+  ],
+  "answer": "2 3/5 = 5/5 + 5/5 + 3/5"
+ },
+ "warm-1": {
+  "goal": "We find: 3/4 = ?/8.",
+  "steps": [
+   "Look at the denominators: 4 × 2 = 8.",
+   "Do the same to the numerator: 3 × 2 = 6.",
+   "So 3/4 = 6/8."
+  ],
+  "why": "Multiplying the top and bottom by the same number keeps the same amount.",
+  "say": [
+   "4 × 2 = 8.",
+   "3 × 2 = 6.",
+   "3 fourths = 6 eighths."
+  ],
+  "answer": "3/4 = 6/8."
  }
 }

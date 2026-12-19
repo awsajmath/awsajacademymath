@@ -58,5 +58,215 @@
    "5 × 7 = 35."
   ],
   "answer": "5 × 7 = 35."
+ },
+ "warm-1": {
+  "goal": "We find: 92 − 47.",
+  "steps": [
+   "Write 92 over 47, ones under ones.",
+   "Ones: 2 is less than 7. Exchange 1 ten: 12 − 7 = 5.",
+   "Tens: 9 is now 8. 8 − 4 = 4.",
+   "So 92 − 47 = 45."
+  ],
+  "why": "There were not enough ones, so we exchanged 1 ten for 10 ones. The number stays the same.",
+  "say": [
+   "Not enough ones.",
+   "Exchange 1 ten for 10 ones.",
+   "12 − 7 = 5.",
+   "92 − 47 = 45."
+  ],
+  "answer": "92 − 47 = 45."
+ },
+ "exit-0": {
+  "goal": "We find: the missing fractions, counting on in fifths.",
+  "steps": [
+   "0 to 1 has 5 equal intervals. Each interval is 1/5.",
+   "Start at 2/5. Count on 1/5 each jump.",
+   "2/5, 3/5, 4/5. Then 5/5 is 1.",
+   "So the missing fractions are 3/5 and 4/5."
+  ],
+  "why": "Each jump adds 1 fifth, so the top number goes up by 1.",
+  "say": [
+   "Each jump is 1 fifth.",
+   "2 fifths, 3 fifths, 4 fifths.",
+   "5 fifths is 1."
+  ],
+  "answer": "The missing fractions are 3/5 and 4/5.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: the fraction the arrow points to.",
+  "steps": [
+   "0 to 1 has 6 equal intervals. Each interval is 1/6.",
+   "Start at 0. Count each jump to the arrow: 1/6, 2/6, 3/6, 4/6.",
+   "So the arrow points to 4/6."
+  ],
+  "why": "6 equal intervals make 1 whole, so each jump is 1 sixth.",
+  "say": [
+   "6 equal parts: sixths.",
+   "I count the jumps from 0.",
+   "The arrow is at 4 sixths."
+  ],
+  "answer": "The arrow points to 4/6.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "ido-0": {
+  "goal": "We find: the missing fractions, counting on in fourths.",
+  "steps": [
+   "0 to 1 has 4 equal intervals. Each interval is 1/4.",
+   "Start at 0. Count on 1/4 each jump.",
+   "1/4, 2/4, 3/4. Then 4/4 is 1.",
+   "So the missing fractions are 1/4, 2/4 and 3/4."
+  ],
+  "why": "Each jump adds 1 fourth, so the top number goes up by 1.",
+  "say": [
+   "4 equal parts: fourths.",
+   "1 fourth, 2 fourths, 3 fourths.",
+   "4 fourths is 1."
+  ],
+  "answer": "The missing fractions are 1/4, 2/4 and 3/4."
+ },
+ "ido-1": {
+  "goal": "We find: the fraction the arrow points to.",
+  "steps": [
+   "0 to 1 has 5 equal intervals. Each interval is 1/5.",
+   "Start at 0. Count each jump to the arrow: 1/5, 2/5, 3/5.",
+   "So the arrow points to 3/5."
+  ],
+  "why": "5 equal intervals make 1 whole, so each jump is 1 fifth.",
+  "say": [
+   "5 equal parts: fifths.",
+   "I count the jumps from 0.",
+   "The arrow is at 3 fifths."
+  ],
+  "answer": "The arrow points to 3/5.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-0": {
+  "goal": "We find: the missing fractions, counting on in sixths.",
+  "steps": [
+   "0 to 1 has 6 equal intervals. Each interval is 1/6.",
+   "Start at 2/6. Count on 1/6 each jump.",
+   "2/6, 3/6, 4/6, 5/6. Then 6/6 is 1.",
+   "So the missing fractions are 3/6, 4/6 and 5/6."
+  ],
+  "why": "Each jump adds 1 sixth, so the top number goes up by 1.",
+  "say": [
+   "Each jump is 1 sixth.",
+   "3 sixths, 4 sixths, 5 sixths.",
+   "6 sixths is 1."
+  ],
+  "answer": "The missing fractions are 3/6, 4/6 and 5/6."
+ },
+ "wedo-1": {
+  "goal": "We find: the missing fractions, counting back in sevenths.",
+  "steps": [
+   "0 to 1 has 7 equal intervals. Each interval is 1/7.",
+   "Start at 5/7. Count back 1/7 each jump.",
+   "5/7, 4/7, 3/7, 2/7.",
+   "So the missing fractions are 4/7, 3/7 and 2/7."
+  ],
+  "why": "Each jump back takes away 1 seventh, so the top number gets 1 smaller.",
+  "say": [
+   "Count back 1 seventh.",
+   "5 sevenths, 4 sevenths,",
+   "3 sevenths, 2 sevenths."
+  ],
+  "answer": "The missing fractions are 4/7, 3/7 and 2/7."
+ },
+ "wedo-2": {
+  "goal": "We find: the fraction the arrow points to.",
+  "steps": [
+   "0 to 1 has 10 equal intervals. Each interval is 1/10.",
+   "Start at 0. Count the jumps to the arrow: 7 jumps.",
+   "So the arrow points to 7/10."
+  ],
+  "why": "10 equal intervals make 1 whole, so each jump is 1 tenth.",
+  "say": [
+   "10 equal parts: tenths.",
+   "I count the jumps from 0.",
+   "The arrow is at 7 tenths."
+  ],
+  "answer": "The arrow points to 7/10.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-0": {
+  "goal": "We find: the missing fractions, counting on in fifths.",
+  "steps": [
+   "0 to 1 has 5 equal intervals. Each interval is 1/5.",
+   "Start at 2/5. Count on 1/5 each jump.",
+   "2/5, 3/5, 4/5. Then 5/5 is 1.",
+   "So the missing fractions are 3/5 and 4/5."
+  ],
+  "why": "Each jump adds 1 fifth, so the top number goes up by 1.",
+  "say": [
+   "Each jump is 1 fifth.",
+   "2 fifths, 3 fifths, 4 fifths.",
+   "5 fifths is 1."
+  ],
+  "answer": "The missing fractions are 3/5 and 4/5."
+ },
+ "youdo-1": {
+  "goal": "We find: the fraction the arrow points to.",
+  "steps": [
+   "0 to 1 has 4 equal intervals. Each interval is 1/4.",
+   "Start at 0. Count each jump to the arrow: 1/4, 2/4, 3/4.",
+   "So the arrow points to 3/4."
+  ],
+  "why": "4 equal intervals make 1 whole, so each jump is 1 fourth.",
+  "say": [
+   "4 equal parts: fourths.",
+   "I count the jumps from 0.",
+   "The arrow is at 3 fourths."
+  ],
+  "answer": "The arrow points to 3/4.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-2": {
+  "goal": "We find: the missing fractions, counting back in eighths.",
+  "steps": [
+   "0 to 1 has 8 equal intervals. Each interval is 1/8.",
+   "Start at 6/8. Count back 1/8 each jump.",
+   "6/8, 5/8, 4/8, 3/8.",
+   "So the missing fractions are 5/8, 4/8 and 3/8."
+  ],
+  "why": "Each jump back takes away 1 eighth, so the top number gets 1 smaller.",
+  "say": [
+   "Count back 1 eighth.",
+   "6 eighths, 5 eighths,",
+   "4 eighths, 3 eighths."
+  ],
+  "answer": "The missing fractions are 5/8, 4/8 and 3/8."
+ },
+ "youdo-4": {
+  "goal": "We find: the fraction the arrow points to.",
+  "steps": [
+   "0 to 1 has 9 equal intervals. Each interval is 1/9.",
+   "Start at 0. Count each jump to the arrow: 1/9, 2/9, 3/9, 4/9, 5/9.",
+   "So the arrow points to 5/9."
+  ],
+  "why": "9 equal intervals make 1 whole, so each jump is 1 ninth.",
+  "say": [
+   "9 equal parts: ninths.",
+   "I count the jumps from 0.",
+   "The arrow is at 5 ninths."
+  ],
+  "answer": "The arrow points to 5/9.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-7": {
+  "goal": "We find: the next 2 fractions, counting on in tenths.",
+  "steps": [
+   "Each jump is 1/10. The bottom number stays 10.",
+   "The last fraction is 5/10.",
+   "5/10 and 1/10 more is 6/10. Then 7/10.",
+   "So the next 2 fractions are 6/10 and 7/10."
+  ],
+  "why": "Each jump adds 1 tenth, so the top number goes up by 1.",
+  "say": [
+   "Each jump is 1 tenth.",
+   "5 tenths, 6 tenths,",
+   "7 tenths."
+  ],
+  "answer": "The next 2 fractions are 6/10 and 7/10."
  }
 }

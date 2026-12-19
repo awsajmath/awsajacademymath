@@ -42,5 +42,263 @@
    "7 × 7 = 49."
   ],
   "answer": "7 × 7 = 49."
+ },
+ "pre-0": {
+  "goal": "We find: 7/5 = ?/10.",
+  "steps": [
+   "Look at the denominators: 5 × 2 = 10.",
+   "Do the same to the numerator: 7 × 2 = 14.",
+   "So 7/5 = 14/10."
+  ],
+  "why": "Multiplying the top and bottom by the same number keeps the same amount.",
+  "say": [
+   "5 × 2 = 10.",
+   "7 × 2 = 14.",
+   "7 fifths = 14 tenths."
+  ],
+  "answer": "7/5 = 14/10."
+ },
+ "warm-3": {
+  "goal": "We find: 576 + 249 = .",
+  "steps": [
+   "Write 576 over 249, ones under ones.",
+   "Ones: 6 + 9 = 15. Exchange 10 ones for 1 ten. 5 ones left.",
+   "Tens: 7 + 4 + the exchanged 1 = 12.",
+   "Exchange 10 tens for 1 hundred. 2 tens left.",
+   "Hundreds: 5 + 2 + the exchanged 1 = 8.",
+   "So 576 + 249 = 825."
+  ],
+  "why": "10 in one column make 1 in the next column, so we exchange and add it there.",
+  "say": [
+   "Ones: 6 + 9 = 15.",
+   "7 + 4 + 1 = 12.",
+   "5 + 2 + 1 = 8.",
+   "576 + 249 = 825."
+  ],
+  "answer": "576 + 249 = 825."
+ },
+ "exit-0": {
+  "goal": "We decide: which is greater, 5/2 or 9/4, and the sign.",
+  "steps": [
+   "Draw 2 bars the same length, 3 wholes long.",
+   "Shade 5 halves on the top bar and 9 fourths below.",
+   "Make the denominators the same: split each half into 2 fourths.",
+   "5/2 = 10/4.",
+   "Compare the shaded fourths: 10 is more than 9.",
+   "So 5/2 > 9/4. 5/2 is greater."
+  ],
+  "why": "When the parts are the same size, the fraction with more parts is greater.",
+  "say": [
+   "Make the denominators the same.",
+   "5 halves is 10 fourths.",
+   "5/2 is greater than 9/4."
+  ],
+  "answer": "5/2 > 9/4 (5/2 = 10/4, and 10/4 > 9/4).",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We decide: <, > or = to compare 2 3/7 and 2 9/14.",
+  "steps": [
+   "The wholes are the same: 2. Compare only 3/7 and 9/14.",
+   "Make the denominators the same: split each seventh into 2 parts.",
+   "3/7 = 6/14.",
+   "Compare the shaded fourteenths: 6 is less than 9.",
+   "So 2 3/7 < 2 9/14."
+  ],
+  "why": "When the wholes are the same, the greater fraction part makes the greater number.",
+  "say": [
+   "The wholes are the same.",
+   "3/7 is 6/14.",
+   "2 3/7 is less than 2 9/14."
+  ],
+  "answer": "2 3/7 < 2 9/14 (3/7 = 6/14, and 6/14 < 9/14)."
+ },
+ "ido-0": {
+  "goal": "We decide: <, > or = to compare 11/7 and 9/7.",
+  "steps": [
+   "Draw 2 bars the same length, 2 wholes long, each whole in 7 parts.",
+   "Shade 11 parts on the top bar and 9 on the bottom bar.",
+   "All the parts are sevenths: the same size.",
+   "Compare the shaded sevenths: 11 is more than 9.",
+   "So 11/7 > 9/7."
+  ],
+  "why": "The parts are the same size, so the fraction with more parts is greater.",
+  "say": [
+   "Same denominator.",
+   "Compare the numerators.",
+   "11/7 is greater than 9/7."
+  ],
+  "answer": "11/7 > 9/7 (11/7 is greater than 9/7)."
+ },
+ "ido-1": {
+  "goal": "We decide: <, > or = to compare 7/5 and 13/10.",
+  "steps": [
+   "Draw 2 bars the same length, 2 wholes long.",
+   "Shade 7 fifths on the top bar and 13 tenths below.",
+   "Make the denominators the same: split each fifth into 2 tenths.",
+   "7/5 = 14/10.",
+   "Compare the shaded tenths: 14 is more than 13.",
+   "So 7/5 > 13/10."
+  ],
+  "why": "When the parts are the same size, the fraction with more parts is greater.",
+  "say": [
+   "Make the denominators the same.",
+   "7 fifths is 14 tenths.",
+   "7/5 is greater than 13/10."
+  ],
+  "answer": "7/5 > 13/10 (7/5 = 14/10, and 14/10 > 13/10)."
+ },
+ "ido-2": {
+  "goal": "We find: the order of 2 1/5, 1 7/8 and 4 3/4, smallest first.",
+  "steps": [
+   "Draw 3 bars the same length, 5 wholes long.",
+   "Shade 2 1/5, 1 7/8 and 4 3/4.",
+   "Look at the whole numbers first: 2, 1 and 4.",
+   "Order the wholes: 1, 2, 4.",
+   "So the order is 1 7/8, 2 1/5, 4 3/4."
+  ],
+  "why": "A number with fewer wholes is smaller, because each fraction part is less than 1.",
+  "say": [
+   "Compare the wholes first.",
+   "1, then 2, then 4.",
+   "1 7/8, 2 1/5, 4 3/4."
+  ],
+  "answer": "Smallest first: 1 7/8, 2 1/5, 4 3/4."
+ },
+ "pre-2": {
+  "goal": "We decide: <, > or = to compare 9/7 and 11/7.",
+  "steps": [
+   "Draw 2 bars the same length, 2 wholes long, each whole in 7 parts.",
+   "Shade 9 parts and 11 parts.",
+   "The parts are the same size (sevenths).",
+   "Compare the shaded parts: 9 is less than 11.",
+   "So 9/7 < 11/7."
+  ],
+  "why": "The parts are the same size, so the fraction with more parts is greater.",
+  "say": [
+   "Same-size parts.",
+   "More parts is greater.",
+   "9/7 is less than 11/7."
+  ],
+  "answer": "9/7 < 11/7 (9/7 is less than 11/7)."
+ },
+ "wedo-0": {
+  "goal": "We decide: <, > or = to compare 7/4 and 9/4.",
+  "steps": [
+   "Draw 2 bars the same length, 3 wholes long, each whole in 4 parts.",
+   "Shade 7 parts and 9 parts.",
+   "The parts are the same size (fourths).",
+   "Compare the shaded parts: 7 is less than 9.",
+   "So 7/4 < 9/4."
+  ],
+  "why": "The parts are the same size, so the fraction with more parts is greater.",
+  "say": [
+   "Same-size parts.",
+   "More parts is greater.",
+   "7/4 is less than 9/4."
+  ],
+  "answer": "7/4 < 9/4 (7/4 is less than 9/4)."
+ },
+ "wedo-1": {
+  "goal": "We decide: <, > or = to compare 5/3 and 15/9.",
+  "steps": [
+   "Draw 2 bars the same length, 2 wholes long.",
+   "Shade 5 thirds on the top bar and 15 ninths below.",
+   "Make the denominators the same: split each third into 3 ninths.",
+   "5/3 = 15/9.",
+   "Compare the shaded ninths: 15 and 15 are the same.",
+   "So 5/3 = 15/9."
+  ],
+  "why": "When the parts are the same size and the counts match, the fractions are equal.",
+  "say": [
+   "Make the denominators the same.",
+   "5 thirds is 15 ninths.",
+   "5/3 is equal to 15/9."
+  ],
+  "answer": "5/3 = 15/9 (5/3 is equal to 15/9)."
+ },
+ "wedo-2": {
+  "goal": "We decide: <, > or = to compare 2 3/4 and 2 7/12.",
+  "steps": [
+   "The wholes are the same: 2. Compare only 3/4 and 7/12.",
+   "Make the denominators the same: split each fourth into 3 parts.",
+   "3/4 = 9/12.",
+   "Compare the shaded twelfths: 9 is more than 7.",
+   "So 2 3/4 > 2 7/12."
+  ],
+  "why": "When the wholes are the same, the greater fraction part makes the greater number.",
+  "say": [
+   "The wholes are the same.",
+   "3/4 is 9/12.",
+   "2 3/4 is greater than 2 7/12."
+  ],
+  "answer": "2 3/4 > 2 7/12 (3/4 = 9/12, and 9/12 > 7/12)."
+ },
+ "youdo-0": {
+  "goal": "We decide: <, > or = to compare 5/3 and 9/6.",
+  "steps": [
+   "Draw 2 bars the same length, 2 wholes long.",
+   "Shade 5 thirds on the top bar and 9 sixths below.",
+   "Make the denominators the same: split each third into 2 sixths.",
+   "5/3 = 10/6.",
+   "Compare the shaded sixths: 10 is more than 9.",
+   "So 5/3 > 9/6."
+  ],
+  "why": "When the parts are the same size, the fraction with more parts is greater.",
+  "say": [
+   "Make the denominators the same.",
+   "5 thirds is 10 sixths.",
+   "5/3 is greater than 9/6."
+  ],
+  "answer": "5/3 > 9/6 (5/3 = 10/6, and 10/6 > 9/6)."
+ },
+ "youdo-1": {
+  "goal": "We decide: <, > or = for each pair.",
+  "steps": [
+   "Same denominator: the parts are the same size. Compare the numerators.",
+   "7/4 and 11/4: 7 is less than 11. 7/4 is less.",
+   "13/9 and 10/9: 13 is more than 10. 13/9 is greater.",
+   "So 7/4 < 11/4, and 13/9 > 10/9."
+  ],
+  "why": "When the parts are the same size, the fraction with more parts is greater.",
+  "say": [
+   "Same denominator.",
+   "Compare the numerators.",
+   "7/4 is less than 11/4.",
+   "13/9 is greater than 10/9."
+  ],
+  "answer": "7/4 < 11/4 and 13/9 > 10/9."
+ },
+ "youdo-3": {
+  "goal": "We decide: <, > or = for each pair.",
+  "steps": [
+   "7/4 and 22/12: split each fourth into 3. 7/4 = 21/12.",
+   "21 twelfths is less than 22 twelfths. 7/4 is less.",
+   "18/10 and 9/5: split each fifth into 2. 9/5 = 18/10.",
+   "18 tenths and 18 tenths are the same. They are equal.",
+   "So 7/4 < 22/12, and 18/10 = 9/5."
+  ],
+  "why": "When the parts are the same size, we compare the number of parts.",
+  "say": [
+   "Make the denominators the same.",
+   "7/4 is less than 22/12.",
+   "18/10 is equal to 9/5."
+  ],
+  "answer": "7/4 < 22/12 and 18/10 = 9/5."
+ },
+ "pre-1": {
+  "goal": "We find: how many wholes are in 9/4.",
+  "steps": [
+   "9 fourths: 4 fourths make 1 whole.",
+   "2 wholes use 8 fourths; 1 fourth is left.",
+   "So there are 2 wholes in 9/4 (9/4 = 2 1/4)."
+  ],
+  "why": "4 fourths make 1 whole, so we count the full groups of 4 fourths.",
+  "say": [
+   "4 fourths make 1 whole.",
+   "8 fourths make 2 wholes.",
+   "There are 2 wholes."
+  ],
+  "answer": "2 wholes (9/4 = 2 1/4)."
  }
 }

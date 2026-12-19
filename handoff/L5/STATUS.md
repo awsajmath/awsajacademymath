@@ -37,6 +37,65 @@ Started 14 Dec 2026 by the L6 + L5 thread. Branch claude/project-thread-ut1dxd (
 - Hour hand now matches the new L6 steps: half past says "It has gone past N" (no "just"); "just past" only for 1-10 minutes past; 11-29 minutes past say "The short hand is between N and N+1. It has gone past N." and draws "the short hand is between 4 and 5". 3 card keys still say "just past" (g1 quarter past 3 and past 6 draws, g2 2:17 draw); entries follow the L6 rule.
 - 118 entries in 63 files (117 tell-time, 1 rounding). Answers and So lines match the keys (script); chain.py only the 4 known false positives; publish --check clean. Browser tests not run (no Chromium here).
 
+| compare-multi-digit | 329 | 72 (2 new files, 70 files with added keys, no key clashes) | the non-quick problems of the 15 core compare and order lessons (257; K tens, G1 to 100, G2 to 1,000, G3 to 10,000 and decimals, G4 to 1,000,000 and decimals to 3 places, G5 any integers; k-compare-numbers, k-compare-numbers-to-20 and k-order-numbers-to-20 are within 20 and left to compare-small) plus the L6 template's problems with no entry (72 of its 211, mostly Warm-up and Check "Circle the greater number" boxes in other lessons; template on branch claude/project-thread-kjpzyq, PR 180, commit 5dc79c23b7). Brief: handoff/L5/briefs/compare-multi-digit-BRIEF.md (the cards' own lines: "Line up the places. Start at the greatest place." / "Hundreds: 5 and 5. The same." / "Tens: 3 and 1. 3 tens is more than 1 ten."; K counts the tens; G4-G5 count the digits where the card does; decimals "Line up the decimal points.", a 0 at the end keeps the value; one check per pair (Q1); order by the greatest place, then each tie). Entries built by script (lib.py: compare, several pairs, order, circle the greater) from the card numbers, claims and choices by hand; every sign and order recomputed by script, every key number and verdict in the So line or answer. cw.py and chain.py clean apart from the known chained-sum false positive. Notes on 162 entries (card lists run together, numbers only in the picture, empty Exit keys). probsteps.js: the picture's label keeps a written comparison ("401 < 426", was "426") and the step text cleaner keeps < and > signs (the Guide's Say line read "So 56 70 and 40 = 40."). |
+| place-value-3-4-digit | 418 | 78 (no key clashes) | the L6 template's problems with no entry (150, mostly Warm-up and Check boxes in other lessons) plus the non-quick problems of the core place value lessons (268: G2 hundreds/tens/ones, represent, partition, flexible partitioning, read and write; G3 thousands, represent and partition to 10,000; G4-G5 numbers to 1,000,000 and 10,000,000). Counts, value of a digit, expanded form and missing parts built by script; words with a number-to-words helper; picture cards, True/False, claims, hidden pieces, exchanges ("Exchange 1 hundred for 10 tens") and circle-all by hand (215). Every sum and key number rechecked by script. Notes on picture-only numbers and empty Exit keys. |
+| divide-by-1-digit | 107 | 38 | the L6 template's list. Method follows the template's See it: part-whole ("Split 96 into parts that 4 shares: 80 and 16."), short division one place at a time ("Hundreds: 13 ÷ 4 = 3 r 1. Exchange 1 hundred for 10 tens."), round numbers ("8 tens ÷ 4 = 2 tens"), small remainders by counting in fours. Every ÷ line rechecked (a = b × c + r). |
+| perimeter | 98 | 57 | the L6 template's list. G2 adds the 4 sides; G3+ adds length and width and doubles, unless the card shows a + b + a + b; polygons and rectilinear shapes add every side once (running sums); regular shapes multiply. Side lengths from the template where only the picture has them (note). |
+| area-rectangles | 91 | 32 | the L6 template's list (1 already had an entry). Rows × squares in a row (G2 adds the rows), length × width with the card's units (square cm, cm², square units), L shapes as A + B, cut-out shapes as whole − part, irregular shapes counted row by row. |
+| decimal-place-value | 42 | 9 | the L6 template's list (PR 180). Counts to a decimal (0 holds an empty place, the point after the ones), value of a digit, partition, expanded parts to a number. |
+| tell-time | 171 | 71 | the L6 template's list (173; 2 already had entries; template in PR 180, commit f35d237e41). Drafted by 4 agents in parallel from the brief handoff/L5/briefs/tell-time-BRIEF.md, then reviewed: long hand first, then short hand; draw the hands; digital to analog; claims. The time is only in the picture almost everywhere (note). Key and guide agreed on every problem; 7 empty Exit keys worked out from the guide. g1-tell-time-to-the-hour pre-0: the key and guide give only the minutes (20). g2-tell-the-time-to-the-minute wedo-3 and youdo-5: the card says only "Show the time."; times from the guide (note). |
+| money-calculation | 117 | | the L6 template's list (119; 2 had entries). Drafted by 3 agents from handoff/L5/briefs/round3-BRIEF.md, reviewed. Riyals and dirhams, totals, change by counting up, bar models. g3-complete-a-symmetric-figure warm-1: the guide reads QR 250 + QR 125 as dirhams (QR 3 and 75 dh); card and key say QR 375, followed. |
+| coordinates | 146 | | the L6 template's list. 4 agents. Read and plot (along first, then up), translate, describe a move, reflect. Starting vertices of some translations and reflections worked back from the key's new vertices (picture note). |
+| add-sub-fractions | 145 | | the L6 template's list. 4 agents. Same denominator, different denominators (split the parts to the See it's common denominator), crossing out to subtract. |
+| read-scales | 117 | | the L6 template's list. 3 agents. Step size from two labeled marks (difference ÷ small steps), then count steps from the label. |
+| bar-model-word-problem | 98 | | the L6 template's list. 2 agents. Parts and whole, add or take away. k-subtraction-take-away-how-many-left youdo-6: the card's See it step 2 adds 1 where it should take 1 away; the entry follows the key (9 − 3 = 6). The See it line needs fixing. |
+| missing-angles | 101 | | the L6 template's list. 3 agents. Add the known angles, take the total from 180° or 360°. |
+| measure-length | 97 | | the L6 template's list (1 already had an entry). 2 agents. Line up at 0, count units or read the end; not from 0: count the jumps, check by subtracting; nearest unit by the halfway mark. The g3 half and quarter inch keys lost their fraction slashes ("312 inches" is 3 1/2); the entries write them correctly. |
+| shapes-3d | 36 | | the L6 template's list. 1 agent. Count faces, edges and vertices in parts as the See it does, then add. g5-ratio-and-fractions warm-2: the guide belongs to another problem (3,605 + 2,798); the entry follows the card and key (a cube has 12 edges). |
+| pictogram-tally | 79 | | the L6 template's list. 2 agents. Find the row or column and the key, count, then subtract or add. g2-collect-and-represent-data wedo-0: the See it leaves out the Fish row (0); the entry follows the key. |
+| identify-angles | 60 | | the L6 template's list (1 already had an entry). 2 agents. Compare with a right angle; turns in quarter turns; compass points 1 letter per quarter turn. |
+| compare-small | 119 | | the L6 template's list (7 already had entries). 3 agents. Match one to one, then the word and the sign; ordering by the shortest and longest rows of dots. Run-together card numbers ("1218") split from the See it and key. |
+| equal-groups | 80 | | the L6 template's list. 2 agents. Name the groups, then repeated addition (one addend per group) or multiplication when the card uses it. |
+| add-sub-2-digit-no-exchange | 111 | | the L6 template's list. 3 agents. Columns, ones under ones; ones first, then each place; no exchange named. g1-add-two-2-digit-numbers-not-across-a-10 youdo-1: the guide's Introduce says 53 and 24, the card and key are 21 + 13 and 17 + 32; the entry follows the card. |
+| measure-calculation | 106 | | the L6 template's list (9 already had entries). 3 agents. Bar model, convert first when units differ, unit on every answer. g4 measurement word problems wedo-0 (2,000 g − 750 g) follows the guide's take-from-1,000 method rather than the See it's columns. |
+| equivalent-fractions | 116 | | the L6 template's list (1 already had an entry). 3 agents. Fraction bars or number lines as the See it does; multiply or divide top and bottom by the same number. Keys that lost their slash ("12 = 48") read as fractions. |
+| column-subtract | 154 | | the L6 template's list (2 already had entries). 4 agents. Write over, ones under ones; one line per column naming each exchange; zeros exchange down one place at a time with the new digits written. Long 5- and 6-digit problems pair columns to fit 6 steps. |
+| add-2-digit-exchange | 104 | | the L6 template's list (9 already had entries). 3 agents. Ones first; "Exchange 10 ones for 1 ten"; tens add the exchanged 1. Number line items (g2-add-1s-across-a-10) jump to the next ten as their See it does. |
+| multiply-by-1-digit | 122 | | the L6 template's list. 3 agents. Partition and grid, or the column method, as each See it does; exchanges named. Every product recomputed by script. |
+| subtract-2-digit-exchange | 98 | | the L6 template's list (6 already had entries). 2 agents. Columns with "exchange 1 ten for 10 ones", or a number line back to the ten, as each See it does. |
+| position-direction | 140 | | the L6 template's list. 4 agents. Finger on the counter, move 1 square at a time; forward and backward in the steps (cards print "forwards", so answers say "backward (circle backwards)"). Key faults: g1-shape-patterns-with-turns youdo-4: the key says the next flag points up, but the picture and guide turn it to point left (the entry follows the picture and guide); youdo-0: the guide's teaching point says down, its how-to, key and picture say up (entry: up). Several keys have card text glued in front ("1★Circle the turn.half"). |
+| compare-fractions | 100 | | the L6 template's list (34 already had entries). 2 agents. Fraction bars; same numerator, same denominator, or make them the same as the See it does; keys that lost their slash read as fractions. |
+| add-sub-mixed | 107 | | the L6 template's list. 3 agents. Wholes and parts, cross out or add the wholes then the parts; exchange 1 whole when there are not enough parts. "Mixed number ± whole" So lines say "is" (qc2 misreads "3 3/4 − 2 = 1 3/4"). Fractions kept as unsimplified as the keys. |
+| ratio-proportion | 79 | | the L6 template's list. 2 agents. Ratio order follows the words; ratio tables ÷ to 1 then ×, the same to both rows; money as QR. g5-recipes ido-2 and youdo-5: keys use the guide's 8 + 2 / 4 + 2 method, the steps follow the See it (÷ 2 then ×) and the answer gives the key's numbers too. |
+| column-add | 88 | | the L6 template's list (1 already had an entry). 2 agents. One line per column naming each exchange. g5-ratio-and-fractions warm-3: the guide is for another problem (a cube's 12 edges); the entry follows the card and key (3,605 + 2,798 = 6,403). |
+| place-value-large | 5 | | the L6 template's list (59 of 64 already had entries). Groups of 3 places, 0 in an empty place. |
+| doubles-halves | 82 | | the L6 template's list (12 already had entries). 2 agents. Double is n + n; half shares into 2 equal groups; near doubles; odd and even by pairs. |
+| teen-numbers | 21 | | the L6 template's list (5 already had entries). Full ten frame is 1 ten, count on the ones. |
+| add-sub-decimals | 106 | | the L6 template's list (1 already had an entry). 3 agents. Number line through 1, or columns with points lined up and placeholder 0s; every decimal sum recomputed with exact decimals (qc2 does not check them). g4-add-decimals-with-different-numbers-of-decimal-places warm-1: the card text reads "across 11.2 − 0.5" (the strand tag glued on); the problem is 1.2 − 0.5. |
+| share-group-divide | 44 | | the L6 template's list (4 already had entries). 1 agent. Deal 1 at a time and count 1 group, or make groups and count them. |
+| equation-balance | 96 | | the L6 template's list. 2 agents. Both sides the same; compensation as the See it does, then a check. g1-missing-number-problems youdo-4: the guide says 30 dirhams, the card and key 30 riyals (entry: riyals). |
+| mixed-improper | 47 | | the L6 template's list. 1 agent. Each whole is b parts; count the parts in the wholes, add the rest; improper to mixed by making wholes. g4-convert-mixed-numbers-to-improper-fractions exit-1: the key's "so 316" is 31/6 (5 1/6). |
+| expressions-order-ops | 56 | | the L6 template's list. 2 agents. Parentheses first, then × and ÷, then + and −; one line per operation. 16 g5 cards show the expression only in the picture (rebuilt from key, guide and See it, with the picture note). |
+| add-within-20 | 39 | | the L6 template's list (13 already had entries). 1 agent. Make 10 first, or count on, as the See it does. |
+| shape-patterns | 45 | | the L6 template's list (2 already had entries). 1 agent. Compose by matching sides and tracing the outside; repeating parts; growing patterns by the amount added. Repeating-pattern cards with shapes only in the picture carry "The shapes are only in the card's picture; they are taken from the key and guide." |
+| fraction-number-line | 72 | | the L6 template's list. 2 agents. Equal intervals, then count on 1 part at a time; beyond 1 as mixed numbers. Keys that lost their slash read as fractions. |
+| function-machine-rule | 102 | | the L6 template's list. 3 agents. Input to output with the rule; output to input with the opposite, then a check; find the rule on every pair. g4-follow-a-given-rule youdo-0, 3, 8, 9, 11: the guide starts at a different number from the card (entries follow the card and key). |
+| negative-numbers | 63 | | the L6 template's list. 2 agents. Vertical number line, higher is greater; count each step across 0. Lines with a leading negative say "is" (qc2 drops the minus). |
+| fraction-times-whole | 93 | | the L6 template's list. 2 agents. Groups of a fraction, 5 fifths make 1 whole; mixed numbers partitioned; fraction lines say "is" where qc2 misreads "=". Unsimplified forms kept as the keys write them. |
+| volume | 67 | | the L6 template's list (5 already had entries). 2 agents. Count each cube once, layers, length × width × height; cm³ / m³ as the card writes them. |
+| multiply-by-2-digit | 56 | | the L6 template's list. 2 agents. Column method (ones row, tens row with a 0 first, add the rows) or area model, as each See it does; every product recomputed by script. |
+| subtract-within-20 | 62 | | the L6 template's list (10 already had entries). 2 agents. Take away and cross out, line up for the difference, or jump back on a number line. |
+| mult-div-decimals | 31 | | the L6 template's list. 1 agent. Make the divisor whole (both × 10), tenths as whole numbers, short division; decimal lines say "is" where qc2 misreads "="; every decimal recomputed. |
+| symmetry | 67 | | the L6 template's list. 2 agents. Fold test, halves fit exactly; completing a figure by equal distance from the line. Keys like "7 squares shaded" kept as written (total or new squares is not said). |
+| tables-data | 54 | | the L6 template's list. 2 agents. Find the row and column, then subtract, add or compare; two-way tables follow the See it's route to each missing number. g4-read-and-interpret-tables ido-0: the guide and See it describe the table's rows and columns differently (the entry fits both). |
+| bar-chart | 80 | | the L6 template's list. 2 agents. Find the bar and the scale, read across; halfway between marks; g5 mean cards add then divide. "lots of" in two See it lines written as "groups of". |
+| line-graph | 26 | | the L6 template's list. Up from the bottom label to the line, across to the scale; halfway between marks. g5-line-graphs wedo-0 and youdo-1: the See it says the line lands on a labeled number, the guide says labels go up in 4s (9 and 14 are not labels); check the picture. |
+| times-as-many | 29 | | the L6 template's list (1 already had an entry). Bars of the same size, multiply; "how many times" by dividing. |
+| make-10-to-add | 16 | | make-10-to-add-full.md (41 of 57 already had entries). Jump to the next ten, then the rest. |
+| divide-fractions | 53 | | the L6 template's list. Share the shaded parts into equal groups; how many unit fractions in a whole. Fraction lines name the first fraction in words where qc2 misreads "6/7 ÷ 3". chain.py reads "4 ÷ 1/3 = 12" as whole numbers (9 false positives). |
+| roman-numerals | 28 | | the L6 template's list. Split into parts; smaller before bigger takes away. |
+| pie-chart | 29 | | the L6 template's list. 360° shared by the total; percent parts; "lots of" in See it lines written as "times" / "parts of". |
+| measure-angles | 36 | | the L6 template's list. Center on the vertex, 0 on one arm, the scale from that 0; estimate first. |
 ## Review fixes (18 Dec, fraction-decimal-percent, Fable spot-check of all 372; /tmp/review-w8/REPORT-l5fdp.md)
 - Math was right everywhere (1,812 conversion pairs and 254 sums recomputed by the reviewer). 7 fault groups fixed in 33 entries, the replacement text as the report gives it:
 - Fault 1 (counters read as squares): g3-hundredths-as-decimals wedo-0 now "The picture shows 6 counters. Each counter says 0.01." / "0.01 is 1 hundredth, a tiny part of 1."; note now "The counters are only in the picture; ...".
@@ -123,8 +182,98 @@ Started 14 Dec 2026 by the L6 + L5 thread. Branch claude/project-thread-ut1dxd (
 - convert-units: 35 Exit tickets with an empty answer key (drafts work the answer out from the guide, with a note). 21 core cards (one also an empty Exit key) show their numbers only in the picture: jugs (g2-equivalent-capacities wedo-0, youdo-4), weights and dials (g2-equivalent-masses youdo-1, youdo-3, youdo-6), tables (g4-customary-capacity ido-1, wedo-1, youdo-2, exit-1; g4-customary-length wedo-1, wedo-2, youdo-0, youdo-2, youdo-3, youdo-4, youdo-6), the double number line (g2-equivalent-lengths-metres youdo-0), the pencil rulers (g4-convert-units-of-length ido-0, youdo-2), the Park and Beach distances (g3-equivalent-lengths youdo-5) and the yard bars (g4-customary-length youdo-1); taken from the guide and key. Several guide lines are cut off mid-sentence (g2-metres-centimetres-and-millimetres exit-0, g4-customary-length youdo-5, g5-convert-customary-length youdo-5, g5-convert-metric-measures youdo-4). No key gives a wrong conversion.
 - compare-measures: 18 Exit tickets with an empty answer key (drafts use the guide, with a note). Many K-G2 cards show their cube, cup, gram, mL and cm counts only in the picture; the drafts take them from the guide's teaching point and the key, with a note. Guide text is cut off at each "<" sign (19 problems: g1-compare-lengths-and-heights ido-0, wedo-2, youdo-0, youdo-1; g1-compare-volume-and-capacity wedo-1, exit-0, youdo-7; g2-compare-capacity-and-volume ido-1, youdo-1, youdo-6, youdo-7; g2-compare-mass ido-1, ido-2, exit-0, exit-1, youdo-5; g4-compare-volume wedo-1, youdo-1, exit-0); g1-compare-lengths-and-heights wedo-2 has no lengths left to read, so its draft uses only the key's order B, A, C. 3 answer fields start with card text (g1-compare-lengths-and-heights youdo-0 "1★Circle the word.shorter", youdo-3, g1-compare-volume-and-capacity youdo-0); g1-compare-lengths-and-heights youdo-0 card text is only "Circle the word." (the sentence is in the picture).
 
+- compare-multi-digit: 29 Exit tickets with an empty answer key (drafts use the guide, with a note). Many cards run their number lists together in the text ("2662", "54394740"); read with the key and guide. g3-order-numbers-to-10000 youdo-6: the guide says the last number's hundreds digit can be 7 or more, but 3,758 < 3,760, so it must be 8 or 9 (note). g5-consolidation-of-arithmetic warm-2: the teaching point talks about 0.45 and 45%, not the card's 0.45 and 0.405. g5-compare-and-order-any-integers exit-1: the guide gives the numbers but not their letters (letters only in the picture). g1-compare-numbers youdo-2 and similar multi-pair cards: the card text fills the sign boxes with the right-hand numbers ("56 [65] 65"), before and after this pass; worth a look in the card sweep.
 ## Next
-(rounding, time-durations, fraction-of-set, count-money, powers-of-10, number-line-position, count-objects, factors-multiples-primes, convert-units, compare-measures, tens-ones and fraction-decimal-percent done 18 Dec.) The rest of the L6 catalog. Then the Q4 D M S B strip for G4-G5.
+(rounding, time-durations, fraction-of-set, count-money, powers-of-10, number-line-position, count-objects, factors-multiples-primes, convert-units, compare-measures, tens-ones, fraction-decimal-percent and compare-multi-digit, place-value-3-4-digit, divide-by-1-digit, perimeter, area-rectangles and decimal-place-value, tell-time, money-calculation, coordinates, add-sub-fractions, read-scales, bar-model-word-problem, missing-angles, measure-length, shapes-3d, pictogram-tally, identify-angles, compare-small, equal-groups, add-sub-2-digit-no-exchange, measure-calculation, equivalent-fractions, column-subtract, add-2-digit-exchange, multiply-by-1-digit, subtract-2-digit-exchange, position-direction, compare-fractions, add-sub-mixed, ratio-proportion, column-add, place-value-large, doubles-halves, teen-numbers, add-sub-decimals, share-group-divide, equation-balance, mixed-improper, expressions-order-ops, add-within-20, shape-patterns, fraction-number-line, function-machine-rule, negative-numbers, fraction-times-whole, volume, multiply-by-2-digit, subtract-within-20, mult-div-decimals, symmetry, tables-data, bar-chart, line-graph, times-as-many, make-10-to-add, divide-fractions, roman-numerals, pie-chart and measure-angles done 18-19 Dec: every CATALOG.md row.) Next: the next L6 types as their templates land in PR 180. PR 187 was closed as a duplicate of #192. Ana chose a new PR with only the entries main lacks: PR 201 (branch merged with main at 6afc87855; main's entries kept where both had one). The rest of the L6 catalog. Then the Q4 D M S B strip for G4-G5.
+
+## Tests (19 Dec 2026, PR 201: merge with main + last round)
+- After merging main: steps_write_test on all 642 changed lessons: 17702 + 18983 + 18263 + 18565 = 73,513 passed, 0 failed.
+- Last round (line-graph, times-as-many, make-10-to-add, divide-fractions, roman-numerals, pie-chart, measure-angles): 217 entries in 41 lessons, qc2 0 flagged; steps_write_test 2095 + 2030 passed, 0 failed.
+- chain.py: 27 = the 17 before plus 10 false positives (9 "whole ÷ unit fraction" lines, 1 "5 and 2/4 = 5 and 1/2"). Five "7 ÷ 3 = 2, 1 left" lines rewritten as "7 ÷ 3 = 2 r 1".
+- publish.py --check: up to date.
+
+## Tests (19 Dec 2026, symmetry, tables-data, bar-chart passes)
+- 201 entries in 27 lessons. qc2 on every part: 0 flagged.
+- steps_write_test on the 27 lessons: 1231 + 1190 passed, 0 failed.
+- chain.py: 17, unchanged. publish.py --check: up to date.
+
+## Tests (19 Dec 2026, multiply-by-2-digit, subtract-within-20, mult-div-decimals passes)
+- 149 entries in 30 lessons. qc2 on every part: 0 flagged.
+- steps_write_test on the 30 lessons: 1002 + 1793 passed, 0 failed.
+- chain.py: 17, unchanged. publish.py --check: up to date.
+
+## Tests (19 Dec 2026, negative-numbers, fraction-times-whole, volume passes)
+- 223 entries in 32 lessons. qc2 on every part: 0 flagged.
+- steps_write_test on the 32 lessons: 1276 + 1157 passed, 0 failed.
+- chain.py: 17, unchanged. publish.py --check: up to date.
+
+## Tests (19 Dec 2026, shape-patterns, fraction-number-line, function-machine-rule passes)
+- 219 entries in 32 lessons. qc2 on every part: 0 flagged.
+- steps_write_test on the 32 lessons: 1493 + 1510 passed, 0 failed.
+- chain.py: 17, unchanged. publish.py --check: up to date.
+
+## Tests (19 Dec 2026, mixed-improper, expressions-order-ops, add-within-20 passes)
+- 142 entries in 47 lessons. qc2 on every part: 0 flagged.
+- steps_write_test on the 47 lessons: 1955 + 2089 passed, 0 failed.
+- chain.py: 17, unchanged. publish.py --check: up to date.
+
+## Tests (19 Dec 2026, add-sub-decimals, share-group-divide, equation-balance passes)
+- 246 entries in 47 lessons. qc2 on every part: 0 flagged; decimal sums rechecked with exact decimals.
+- steps_write_test on the 47 lessons: 2266 + 2054 passed, 0 failed.
+- chain.py: 17, unchanged. publish.py --check: up to date.
+
+## Tests (19 Dec 2026, place-value-large, doubles-halves, teen-numbers passes)
+- 108 entries in 42 lessons. qc2 on every part: 0 flagged.
+- steps_write_test on the 42 lessons: 1715 + 2548 passed, 0 failed.
+- chain.py: 17, unchanged. publish.py --check: up to date.
+
+## Tests (19 Dec 2026, add-sub-mixed, ratio-proportion, column-add passes)
+- 274 entries in 80 lessons. qc2 on every part: 0 flagged.
+- steps_write_test on the 80 lessons: 3526 + 2888 passed, 0 failed.
+- chain.py: 17, unchanged. publish.py --check: up to date.
+
+## Tests (19 Dec 2026, subtract-2-digit-exchange, position-direction, compare-fractions passes)
+- 338 entries in 104 lessons. qc2 on every part: 0 flagged.
+- steps_write_test on the 104 lessons: 4931 + 4931 passed, 0 failed (two different halves).
+- chain.py: 17, unchanged (one new false positive, "7 = 3 and 4", reworded to "7 is 3 and 4"). publish.py --check: up to date.
+
+## Tests (18 Dec 2026, column-subtract, add-2-digit-exchange, multiply-by-1-digit passes)
+- 380 entries in 235 lessons. qc2 on every part: 0 flagged.
+- steps_write_test on the 235 lessons: 8905 + 8109 passed, 0 failed.
+- chain.py: 17, unchanged. publish.py --check: up to date.
+
+## Tests (18 Dec 2026, add-sub-2-digit-no-exchange, measure-calculation, equivalent-fractions passes)
+- 333 entries in 101 lessons. qc2 on every part: 0 flagged.
+- steps_write_test on the 101 lessons: 4491 + 3061 passed, 0 failed.
+- chain.py: 17, unchanged. publish.py --check: up to date.
+
+## Tests (18 Dec 2026, identify-angles, compare-small, equal-groups passes)
+- 259 entries in 91 lessons. qc2 on every part: 0 flagged.
+- steps_write_test on the 91 lessons: 3720 + 4680 passed, 0 failed.
+- chain.py: 17, unchanged. publish.py --check: up to date.
+
+## Tests (18 Dec 2026, measure-length, shapes-3d, pictogram-tally passes)
+- 212 entries in 46 lessons. qc2 on every part: 0 flagged.
+- steps_write_test on the 46 lessons: 1752 + 1374 passed, 0 failed.
+- chain.py: 17, unchanged. publish.py --check: up to date.
+
+## Tests (18 Dec 2026, read-scales, bar-model-word-problem, missing-angles passes)
+- 316 entries in 62 lessons (7 new files). qc2 on every part: 0 flagged (also with ° signs removed, so angle sums are checked).
+- steps_write_test on the 62 lessons: 1774 + 2285 passed, 0 failed.
+- chain.py: 17, the same as before (4 known on main plus the 13 fraction false positives).
+- publish.py --check: up to date.
+
+## Tests (18 Dec 2026, money-calculation, coordinates, add-sub-fractions passes)
+steps_write_test on the 74 changed lessons: 4946 passed, 0 failed. chain.py: the 4 known errors on main plus 13 false positives on correct fraction lines (it reads 4/5 − 1/5 = 3/5 as whole numbers). publish.py --check: up to date.
+
+## Tests (18 Dec 2026, tell-time pass)
+steps_write_test on the 71 tell-time lessons: 6220 passed, 0 failed. chain.py: the 4 known errors on main. publish.py --check: up to date.
+
+## Tests (18 Dec 2026, place value, division, perimeter, area and decimal place value passes)
+steps_write_test on the 78 place value lessons: 7120 passed, 0 failed; on the 125 lessons of the other four types: 6183 passed, 0 failed. chain.py: the 4 known errors on main. cw.py: only chained-sum and comma false positives. publish.py --check: up to date. No player code changed.
+
+## Tests (18 Dec 2026, compare-multi-digit pass)
+steps_write_test on the 15 core lessons: 2023 passed, 0 failed; on the 57 other lessons with new entries: 4674 passed, 0 failed (no Steps button yet, skipped: 2 in g4-order-and-compare-any-decimals-with-up-to-3-decimal-places and its pre-0 Check, g4-order-and-compare-decimals-same-number-of-decimal-places pre-0 and pre-2, g1-draw-2d-shapes warm-3). cpa 32/0, probsteps 275/5, probsteps2 64/4, probsteps3 63/1, probsteps_fractions 9/0, probsteps_guidefit 132/8, rounding_steps 301/10: the same failures, line for line, as main at d68169a35 run side by side (the probsteps.js changes add none). The all-in-one run_browser_tests.js stopped at its 30-minute limit here (steps_write over every file); the tests were run one at a time instead. publish.py --check: up to date.
 
 ## Tests (18 Dec 2026, fraction-decimal-percent pass + compare-measures review fixes)
 Browser tests could not run here: no Chromium (steps_write_test, cpa_test, probsteps tests not run). check_write.py and cw.py on the 372 fraction-decimal-percent drafts and the 12 compare-measures files: clean apart from the known comma-number (1,000), decimal (4.27 = 4 + 0.2) and chained-sum false positives. chain.py: 0 errors on the drafts, only the 4 known errors on main in lessons/steps-write. All steps-write JSON parses. Run steps_write_test on the 46 fraction-decimal-percent lessons and the 12 compare-measures lessons when Chromium is available.

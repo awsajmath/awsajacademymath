@@ -60,5 +60,58 @@
    "The hexagon has 6 sides."
   ],
   "answer": "The hexagon has 6 sides."
+ },
+ "ido-0": {
+  "goal": "We find: how many vertices a cube has.",
+  "steps": [
+   "A vertex is a corner where edges meet. Dashed lines show the back.",
+   "Count the vertices on the top: 4.",
+   "Count the vertices on the bottom: 4.",
+   "4 + 4 = 8.",
+   "So a cube has 8 vertices."
+  ],
+  "why": "Every vertex is on the top or the bottom, so we count each once.",
+  "say": [
+   "4 on the top,",
+   "4 on the bottom.",
+   "4 + 4 = 8.",
+   "A cube has 8 vertices."
+  ],
+  "answer": "A cube has 8 vertices."
+ },
+ "ido-1": {
+  "goal": "We find: how many vertices a triangular prism has.",
+  "steps": [
+   "A vertex is a corner where edges meet. Dashed lines show the back.",
+   "Count the vertices of the front triangle: 3.",
+   "Count the vertices of the back triangle: 3.",
+   "3 + 3 = 6.",
+   "So a triangular prism has 6 vertices."
+  ],
+  "why": "Every vertex is on the front or the back triangle, so we count each once.",
+  "say": [
+   "3 at the front,",
+   "3 at the back.",
+   "3 + 3 = 6."
+  ],
+  "answer": "3 at the front and 3 at the back: 3 + 3 = 6. A triangular prism has 6 vertices."
+ },
+ "pre-0": {
+  "goal": "We find: how many faces a cube has.",
+  "steps": [
+   "A face is a flat surface. Dashed lines show the back.",
+   "Count the top and the bottom: 2.",
+   "Count the faces around the sides: 4.",
+   "2 + 4 = 6.",
+   "So a cube has 6 faces."
+  ],
+  "why": "We count each part once, so every face is counted, hidden ones too.",
+  "say": [
+   "A face is flat.",
+   "Top and bottom: 2.",
+   "Around the sides: 4.",
+   "A cube has 6 faces."
+  ],
+  "answer": "A cube has 6 faces."
  }
 }

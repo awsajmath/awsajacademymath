@@ -28,5 +28,363 @@
    "56 ÷ 8 = 7."
   ],
   "answer": "56 ÷ 8 = 7."
+ },
+ "warm-3": {
+  "goal": "We find: 5,031 − 2,784 = .",
+  "steps": [
+   "Write 5,031 over 2,784. Ones: exchange 1 ten. 11 − 4 = 7.",
+   "Tens: 2 is less than 8, and there are no hundreds.",
+   "Exchange 1 thousand for 10 hundreds, then 1 hundred for 10 tens.",
+   "Tens: 12 − 8 = 4. Hundreds: 9 − 7 = 2.",
+   "Thousands: 4 − 2 = 2.",
+   "So 5,031 − 2,784 = 2,247."
+  ],
+  "why": "A 0 has nothing to give, so we exchange from the next place that has some; the value stays the same.",
+  "say": [
+   "Ones under ones.",
+   "A 0? Exchange from the next place.",
+   "5,031 − 2,784 = 2,247."
+  ],
+  "answer": "5,031 − 2,784 = 2,247."
+ },
+ "exit-0": {
+  "goal": "We find: y in y + 5 = 11",
+  "steps": [
+   "The scale is level: y + 5 on one side, 11 on the other.",
+   "Draw a bar. 11 is the whole. y and 5 are the parts.",
+   "Undo + 5: take 5 away from both sides.",
+   "11 − 5 = 6.",
+   "Check: 6 + 5 = 11.",
+   "So y = 6."
+  ],
+  "why": "Taking 5 off both sides keeps the scale level.",
+  "say": [
+   "Undo + 5.",
+   "Take 5 from both sides.",
+   "11 − 5 = 6.",
+   "So y = 6."
+  ],
+  "answer": "y = 6",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: x in 3x = 21",
+  "steps": [
+   "The scale is level: 3x on one side, 21 on the other.",
+   "Draw a bar. 21 is the whole. It is 3 equal parts.",
+   "Undo × 3: share 21 into 3 equal parts.",
+   "21 ÷ 3 = 7.",
+   "Check: 3 × 7 = 21.",
+   "So x = 7."
+  ],
+  "why": "3x means 3 × x. Sharing both sides into 3 keeps the scale level.",
+  "say": [
+   "3x means 3 × x.",
+   "Undo × 3.",
+   "21 ÷ 3 = 7.",
+   "So x = 7."
+  ],
+  "answer": "x = 7",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: x in x + 3 = 8",
+  "steps": [
+   "The scale is level: x + 3 on one side, 8 on the other.",
+   "Draw a bar. 8 is the whole. x and 3 are the parts.",
+   "Undo + 3: take 3 away from both sides.",
+   "8 − 3 = 5.",
+   "Check: 5 + 3 = 8.",
+   "So x = 5."
+  ],
+  "why": "Taking 3 off both sides keeps the scale level.",
+  "say": [
+   "Undo + 3.",
+   "Take 3 from both sides.",
+   "8 − 3 = 5.",
+   "So x = 5."
+  ],
+  "answer": "x = 5"
+ },
+ "ido-1": {
+  "goal": "We find: c in 3c = 9",
+  "steps": [
+   "The scale is level: 3c on one side, 9 on the other.",
+   "Draw a bar. 9 is the whole. It is 3 equal parts.",
+   "Undo × 3: share 9 into 3 equal parts.",
+   "9 ÷ 3 = 3.",
+   "Check: 3 × 3 = 9.",
+   "So c = 3."
+  ],
+  "why": "3c means 3 × c. Sharing both sides into 3 keeps the scale level.",
+  "say": [
+   "3c means 3 × c.",
+   "Undo × 3.",
+   "9 ÷ 3 = 3.",
+   "So c = 3."
+  ],
+  "answer": "c = 3"
+ },
+ "ido-2": {
+  "goal": "We find: q in q ÷ 4 = 5",
+  "steps": [
+   "Draw a bar. q is the whole. It is 4 equal parts.",
+   "Each part is 5.",
+   "Undo ÷ 4: multiply both sides by 4.",
+   "4 × 5 = 20.",
+   "Check: 20 ÷ 4 = 5.",
+   "So q = 20."
+  ],
+  "why": "q is the whole: 4 equal parts of 5.",
+  "say": [
+   "q is the whole.",
+   "Undo ÷ 4.",
+   "4 × 5 = 20.",
+   "So q = 20."
+  ],
+  "answer": "q = 20"
+ },
+ "pre-1": {
+  "goal": "We find: the missing number in ? + 5 = 12",
+  "steps": [
+   "Undo + 5: take 5 away from 12.",
+   "12 − 5 = 7.",
+   "Check: 7 + 5 = 12.",
+   "So 7 + 5 = 12."
+  ],
+  "why": "Subtracting undoes adding, so the missing number is 12 − 5.",
+  "say": [
+   "Subtract undoes add.",
+   "12 − 5 = 7.",
+   "7 + 5 = 12."
+  ],
+  "answer": "7 + 5 = 12. The missing number is 7."
+ },
+ "wedo-0": {
+  "goal": "We find: y in y + 6 = 13",
+  "steps": [
+   "The scale is level: y + 6 on one side, 13 on the other.",
+   "Draw a bar. 13 is the whole. y and 6 are the parts.",
+   "Undo + 6: take 6 away from both sides.",
+   "13 − 6 = 7.",
+   "Check: 7 + 6 = 13.",
+   "So y = 7."
+  ],
+  "why": "Taking 6 off both sides keeps the scale level.",
+  "say": [
+   "Undo + 6.",
+   "Take 6 from both sides.",
+   "13 − 6 = 7.",
+   "So y = 7."
+  ],
+  "answer": "y = 7"
+ },
+ "wedo-1": {
+  "goal": "We find: a in 4a = 20",
+  "steps": [
+   "The scale is level: 4a on one side, 20 on the other.",
+   "Draw a bar. 20 is the whole. It is 4 equal parts.",
+   "Undo × 4: share 20 into 4 equal parts.",
+   "20 ÷ 4 = 5.",
+   "Check: 4 × 5 = 20.",
+   "So a = 5."
+  ],
+  "why": "4a means 4 × a. Sharing both sides into 4 keeps the scale level.",
+  "say": [
+   "4a means 4 × a.",
+   "Undo × 4.",
+   "20 ÷ 4 = 5.",
+   "So a = 5."
+  ],
+  "answer": "a = 5"
+ },
+ "wedo-3": {
+  "goal": "We find: n in n + 9 = 20",
+  "steps": [
+   "The scale is level: n + 9 on one side, 20 on the other.",
+   "Draw a bar. 20 is the whole. n and 9 are the parts.",
+   "Undo + 9: take 9 away from both sides.",
+   "20 − 9 = 11.",
+   "Check: 11 + 9 = 20.",
+   "So n = 11."
+  ],
+  "why": "Taking 9 off both sides keeps the scale level.",
+  "say": [
+   "Undo + 9.",
+   "Take 9 from both sides.",
+   "20 − 9 = 11.",
+   "So n = 11."
+  ],
+  "answer": "n = 11"
+ },
+ "youdo-0": {
+  "goal": "We find: a in a + 7 = 15",
+  "steps": [
+   "The scale is level: a + 7 on one side, 15 on the other.",
+   "Draw a bar. 15 is the whole. a and 7 are the parts.",
+   "Undo + 7: take 7 away from both sides.",
+   "15 − 7 = 8.",
+   "Check: 8 + 7 = 15.",
+   "So a = 8."
+  ],
+  "why": "Taking 7 off both sides keeps the scale level.",
+  "say": [
+   "Undo + 7.",
+   "Take 7 from both sides.",
+   "15 − 7 = 8.",
+   "So a = 8."
+  ],
+  "answer": "a = 8"
+ },
+ "youdo-1": {
+  "goal": "We find: b in 5b = 35",
+  "steps": [
+   "The scale is level: 5b on one side, 35 on the other.",
+   "Draw a bar. 35 is the whole. It is 5 equal parts.",
+   "Undo × 5: share 35 into 5 equal parts.",
+   "35 ÷ 5 = 7.",
+   "Check: 5 × 7 = 35.",
+   "So b = 7."
+  ],
+  "why": "5b means 5 × b. Sharing both sides into 5 keeps the scale level.",
+  "say": [
+   "5b means 5 × b.",
+   "Undo × 5.",
+   "35 ÷ 5 = 7.",
+   "So b = 7."
+  ],
+  "answer": "b = 7"
+ },
+ "youdo-10": {
+  "goal": "We find: r in 30 = 5r",
+  "steps": [
+   "Read it the other way: 5r = 30.",
+   "Draw a bar. 30 is the whole. It is 5 equal parts.",
+   "Undo × 5: share 30 into 5 equal parts.",
+   "30 ÷ 5 = 6.",
+   "Check: 5 × 6 = 30.",
+   "So r = 6."
+  ],
+  "why": "5r means 5 × r. Sharing both sides into 5 keeps the scale level.",
+  "say": [
+   "5r means 5 × r.",
+   "Undo × 5.",
+   "30 ÷ 5 = 6.",
+   "So r = 6."
+  ],
+  "answer": "r = 6"
+ },
+ "youdo-11": {
+  "goal": "We find: h in h ÷ 6 = 4",
+  "steps": [
+   "Draw a bar. h is the whole. It is 6 equal parts.",
+   "Each part is 4.",
+   "Undo ÷ 6: multiply both sides by 6.",
+   "6 × 4 = 24.",
+   "Check: 24 ÷ 6 = 4.",
+   "So h = 24."
+  ],
+  "why": "h is the whole: 6 equal parts of 4.",
+  "say": [
+   "h is the whole.",
+   "Undo ÷ 6.",
+   "6 × 4 = 24.",
+   "So h = 24."
+  ],
+  "answer": "h = 24"
+ },
+ "youdo-2": {
+  "goal": "We find: m in m − 4 = 10",
+  "steps": [
+   "Draw a bar. m is the whole. Take 4 away and 10 is left.",
+   "Undo − 4: add 4 to both sides.",
+   "10 + 4 = 14.",
+   "Check: 14 − 4 = 10.",
+   "So m = 14."
+  ],
+  "why": "m is the whole: the 10 that is left and the 4 taken away.",
+  "say": [
+   "Undo − 4.",
+   "Add 4 to both sides.",
+   "10 + 4 = 14.",
+   "So m = 14."
+  ],
+  "answer": "m = 14"
+ },
+ "youdo-4": {
+  "goal": "We find: p in 12 = p − 6",
+  "steps": [
+   "Read it the other way: p − 6 = 12.",
+   "Draw a bar. p is the whole. Take 6 away and 12 is left.",
+   "Undo − 6: add 6 to both sides.",
+   "12 + 6 = 18.",
+   "Check: 18 − 6 = 12.",
+   "So p = 18."
+  ],
+  "why": "p is the whole: the 12 that is left and the 6 taken away.",
+  "say": [
+   "Undo − 6.",
+   "Add 6 to both sides.",
+   "12 + 6 = 18.",
+   "So p = 18."
+  ],
+  "answer": "p = 18"
+ },
+ "youdo-5": {
+  "goal": "We find: q in q ÷ 3 = 9",
+  "steps": [
+   "Draw a bar. q is the whole. It is 3 equal parts.",
+   "Each part is 9.",
+   "Undo ÷ 3: multiply both sides by 3.",
+   "3 × 9 = 27.",
+   "Check: 27 ÷ 3 = 9.",
+   "So q = 27."
+  ],
+  "why": "q is the whole: 3 equal parts of 9.",
+  "say": [
+   "q is the whole.",
+   "Undo ÷ 3.",
+   "3 × 9 = 27.",
+   "So q = 27."
+  ],
+  "answer": "q = 27"
+ },
+ "youdo-8": {
+  "goal": "We find: x in x + 4 = 13",
+  "steps": [
+   "The scale is level: x + 4 on one side, 13 on the other.",
+   "Draw a bar. 13 is the whole. x and 4 are the parts.",
+   "Undo + 4: take 4 away from both sides.",
+   "13 − 4 = 9.",
+   "Check: 9 + 4 = 13.",
+   "So x = 9."
+  ],
+  "why": "Taking 4 off both sides keeps the scale level.",
+  "say": [
+   "Undo + 4.",
+   "Take 4 from both sides.",
+   "13 − 4 = 9.",
+   "So x = 9."
+  ],
+  "answer": "x = 9"
+ },
+ "youdo-9": {
+  "goal": "We find: d in 4d = 24",
+  "steps": [
+   "The scale is level: 4d on one side, 24 on the other.",
+   "Draw a bar. 24 is the whole. It is 4 equal parts.",
+   "Undo × 4: share 24 into 4 equal parts.",
+   "24 ÷ 4 = 6.",
+   "Check: 4 × 6 = 24.",
+   "So d = 6."
+  ],
+  "why": "4d means 4 × d. Sharing both sides into 4 keeps the scale level.",
+  "say": [
+   "4d means 4 × d.",
+   "Undo × 4.",
+   "24 ÷ 4 = 6.",
+   "So d = 6."
+  ],
+  "answer": "d = 6"
  }
 }

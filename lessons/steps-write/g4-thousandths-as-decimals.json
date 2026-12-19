@@ -275,5 +275,23 @@
    "9 × 6 = 54."
   ],
   "answer": "9 × 6 = 54."
+ },
+ "warm-3": {
+  "goal": "We find: 624 + 758.",
+  "steps": [
+   "Write 624 and 758 in a chart, ones under ones.",
+   "Ones: 4 + 8 = 12. Write 2, exchange 10 ones for 1 ten.",
+   "Tens: 2 + 5 + the exchanged 1 = 8.",
+   "Hundreds: 6 + 7 = 13. Write 13.",
+   "So 624 + 758 = 1,382."
+  ],
+  "why": "10 ones make 1 ten, so the exchange keeps the total the same.",
+  "say": [
+   "Ones under ones.",
+   "10 ones make 1 ten.",
+   "I exchange.",
+   "624 + 758 = 1,382."
+  ],
+  "answer": "624 + 758 = 1,382."
  }
 }

@@ -59,5 +59,295 @@
    "7 × 4 = 28."
   ],
   "answer": "7 × 4 = 28."
+ },
+ "warm-1": {
+  "goal": "We find: 703 − 256 = .",
+  "steps": [
+   "Write 703 over 256, ones under ones.",
+   "Ones: 3 − 6? There are no tens to exchange.",
+   "Exchange 1 hundred for 10 tens, then 1 ten for 10 ones.",
+   "Now 6 hundreds, 9 tens, 13 ones. Ones: 13 − 6 = 7.",
+   "Tens: 9 − 5 = 4. Hundreds: 6 − 2 = 4.",
+   "So 703 − 256 = 447."
+  ],
+  "why": "Exchanging keeps the number the same: 703 is also 6 hundreds, 9 tens, 13 ones.",
+  "say": [
+   "No tens, so exchange",
+   "1 hundred, then 1 ten.",
+   "Top take away bottom.",
+   "703 − 256 = 447."
+  ],
+  "answer": "703 − 256 = 447."
+ },
+ "exit-0": {
+  "goal": "We find: the next 3 numbers, counting on in eighths.",
+  "steps": [
+   "Each jump is 1/8. 8/8 make 1 whole.",
+   "Count on: 6/8, 7/8, 8/8. 8/8 is 1.",
+   "Past 1, keep the 1: 1 1/8, 1 2/8, 1 3/8.",
+   "So the next 3 numbers are 1 1/8, 1 2/8 and 1 3/8."
+  ],
+  "why": "8 eighths make 1 whole, so after 1 we keep the 1 and count eighths again.",
+  "say": [
+   "After 1, keep the 1.",
+   "1 and 1 eighth,",
+   "1 and 2 eighths,",
+   "1 and 3 eighths."
+  ],
+  "answer": "The next 3 numbers are 1 1/8, 1 2/8 and 1 3/8.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: the next 2 numbers, counting on in 3/7.",
+  "steps": [
+   "Each jump is 3/7. 7/7 make 1 whole.",
+   "Start at 1 1/7. Jump 3/7: 1 4/7.",
+   "1 4/7 and 3/7 more is 1 7/7. That is 2.",
+   "2 and 3/7 more is 2 3/7.",
+   "So the next 2 numbers are 2 and 2 3/7."
+  ],
+  "why": "7 sevenths make 1 whole, so 1 and 7 sevenths is 2.",
+  "say": [
+   "Each jump is 3 sevenths.",
+   "7 sevenths make 1.",
+   "1 and 4 sevenths, 2,",
+   "then 2 and 3 sevenths."
+  ],
+  "answer": "The next 2 numbers are 2 and 2 3/7.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: the number the arrow points to.",
+  "steps": [
+   "0 to 1 has 5 equal intervals. Each interval is 1/5.",
+   "Start at 0. Count each jump to the arrow: 1/5, 2/5, 3/5.",
+   "So the arrow points to 3/5."
+  ],
+  "why": "5 equal intervals make 1 whole, so each jump is 1 fifth.",
+  "say": [
+   "5 equal parts: fifths.",
+   "I count the jumps from 0.",
+   "The arrow is at 3 fifths."
+  ],
+  "answer": "The arrow points to 3/5.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "ido-1": {
+  "goal": "We find: the numbers in the boxes, counting on in fourths.",
+  "steps": [
+   "0 to 1 has 4 equal intervals. Each interval is 1/4.",
+   "4/4 make 1 whole. Past 1, keep the 1.",
+   "Start at 1. Count on: 1 1/4, 1 2/4, 1 3/4.",
+   "Then 1 4/4 is 2.",
+   "So the boxes are 1 1/4, 1 2/4 and 1 3/4."
+  ],
+  "why": "After 1 we have 1 whole and some fourths, so we keep the 1.",
+  "say": [
+   "After 1, keep the 1.",
+   "1 and 1 fourth,",
+   "1 and 2 fourths,",
+   "1 and 3 fourths."
+  ],
+  "answer": "The boxes are 1 1/4, 1 2/4 and 1 3/4."
+ },
+ "ido-2": {
+  "goal": "We find: the next 2 numbers, counting on in 2/6.",
+  "steps": [
+   "Each jump is 2/6. 6/6 make 1 whole.",
+   "4/6 and 2/6 more is 6/6. That is 1.",
+   "1, then 1 2/6.",
+   "1 2/6 and 2/6 more is 1 4/6.",
+   "1 4/6 and 2/6 more is 1 6/6. That is 2.",
+   "So the next 2 numbers are 1 4/6 and 2."
+  ],
+  "why": "6 sixths make 1 whole, so 1 and 6 sixths is 2.",
+  "say": [
+   "Each jump is 2 sixths.",
+   "6 sixths make 1.",
+   "1 and 4 sixths, 2."
+  ],
+  "answer": "The next 2 numbers are 1 4/6 and 2."
+ },
+ "pre-0": {
+  "goal": "We find: the next number: 1 fifth, 2 fifths, .",
+  "steps": [
+   "Each jump is 1 fifth.",
+   "1 fifth, 2 fifths, then 1 more fifth.",
+   "So the next number is 3 fifths (3/5)."
+  ],
+  "why": "Each jump adds 1 fifth, so the top number goes up by 1.",
+  "say": [
+   "Each step is 1 fifth.",
+   "1 fifth, 2 fifths,",
+   "3 fifths."
+  ],
+  "answer": "The next number is 3 fifths (3/5)."
+ },
+ "wedo-0": {
+  "goal": "We find: the numbers in the boxes, counting on in thirds.",
+  "steps": [
+   "0 to 1 has 3 equal intervals. Each interval is 1/3.",
+   "1/3, 2/3, 3/3. 3/3 is 1.",
+   "Past 1, keep the 1: 1 1/3, 1 2/3.",
+   "So the boxes are 1 1/3 and 1 2/3."
+  ],
+  "why": "3 thirds make 1 whole, so after 1 we keep the 1 and count thirds again.",
+  "say": [
+   "After 1, keep the 1.",
+   "1 and 1 third,",
+   "1 and 2 thirds."
+  ],
+  "answer": "The boxes are 1 1/3 and 1 2/3."
+ },
+ "wedo-1": {
+  "goal": "We find: the number the arrow points to.",
+  "steps": [
+   "0 to 1 has 5 equal intervals. Each interval is 1/5.",
+   "The arrow is after 1. Start at 1.",
+   "Count on: 1 1/5, 1 2/5, 1 3/5.",
+   "So the arrow points to 1 3/5."
+  ],
+  "why": "The arrow is past 1, so the number is 1 whole and some fifths.",
+  "say": [
+   "5 steps make 1: fifths.",
+   "I start at 1.",
+   "It is 1 and 3 fifths."
+  ],
+  "answer": "The arrow points to 1 3/5.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-3": {
+  "goal": "We find: the next 2 numbers, counting back in fourths.",
+  "steps": [
+   "Each jump back is 1/4. 4/4 make 1 whole.",
+   "Start at 2. Count back: 1 3/4, 1 2/4.",
+   "Back 1/4 again: 1 1/4. Then 1.",
+   "So the next 2 numbers are 1 1/4 and 1."
+  ],
+  "why": "Counting back takes away 1 fourth each time, so the fraction part gets smaller.",
+  "say": [
+   "Back means smaller.",
+   "1 and 2 fourths,",
+   "1 and 1 fourth, 1."
+  ],
+  "answer": "The next 2 numbers are 1 1/4 and 1."
+ },
+ "youdo-0": {
+  "goal": "We find: the numbers in the boxes, counting on in fifths.",
+  "steps": [
+   "0 to 1 has 5 equal intervals. Each interval is 1/5.",
+   "5/5 make 1 whole. Past 1, keep the 1.",
+   "Start at 1. Count on: 1 1/5, 1 2/5, 1 3/5, 1 4/5.",
+   "So the boxes are 1 1/5, 1 2/5, 1 3/5 and 1 4/5."
+  ],
+  "why": "5 fifths make 1 whole, so after 1 we keep the 1 and count fifths again.",
+  "say": [
+   "After 1, keep the 1.",
+   "1 1/5, 1 2/5.",
+   "Then 1 3/5, 1 4/5."
+  ],
+  "answer": "The boxes are 1 1/5, 1 2/5, 1 3/5 and 1 4/5."
+ },
+ "youdo-1": {
+  "goal": "We find: the next 2 numbers, counting on in tenths.",
+  "steps": [
+   "Each jump is 1/10. 10/10 make 1 whole.",
+   "8/10, 9/10, then 10/10 is 1.",
+   "Past 1, keep the 1: 1 1/10, 1 2/10.",
+   "So the next 2 numbers are 1 1/10 and 1 2/10."
+  ],
+  "why": "10 tenths make 1 whole, so after 1 we keep the 1 and count tenths again.",
+  "say": [
+   "After 9 tenths comes 1.",
+   "Keep the 1.",
+   "1 and 1 tenth,",
+   "1 and 2 tenths."
+  ],
+  "answer": "The next 2 numbers are 1 1/10 and 1 2/10."
+ },
+ "youdo-2": {
+  "goal": "We find: the number the arrow points to.",
+  "steps": [
+   "0 to 1 has 6 equal intervals. Each interval is 1/6.",
+   "The arrow is after 1. Start at 1.",
+   "Count on: 1 1/6, 1 2/6, 1 3/6, 1 4/6, 1 5/6.",
+   "So the arrow points to 1 5/6."
+  ],
+  "why": "The arrow is past 1, so the number is 1 whole and some sixths.",
+  "say": [
+   "6 steps make 1: sixths.",
+   "I start at 1.",
+   "It is 1 and 5 sixths."
+  ],
+  "answer": "The arrow points to 1 5/6.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-3": {
+  "goal": "We find: the missing numbers, counting on in fifths.",
+  "steps": [
+   "Each jump is 1/5. 5/5 make 1 whole.",
+   "After 1 3/5 comes 1 4/5.",
+   "1 4/5 and 1/5 more is 1 5/5. That is 2.",
+   "After 2 comes 2 1/5.",
+   "So the missing numbers are 1 4/5 and 2 1/5."
+  ],
+  "why": "5 fifths make 1 whole, so 1 and 5 fifths is 2.",
+  "say": [
+   "After 1 and 4 fifths",
+   "comes 2,",
+   "then 2 and 1 fifth."
+  ],
+  "answer": "The missing numbers are 1 4/5 and 2 1/5."
+ },
+ "youdo-5": {
+  "goal": "We find: the next 2 numbers, counting back in eighths.",
+  "steps": [
+   "Each jump back is 1/8. 8/8 make 1 whole.",
+   "Start at 2 1/8. Back 1/8 is 2.",
+   "2 is 1 8/8. Back 1/8 is 1 7/8.",
+   "Back 1/8 again is 1 6/8.",
+   "So the next 2 numbers are 1 7/8 and 1 6/8."
+  ],
+  "why": "2 is the same as 1 and 8 eighths, so 1 eighth back from 2 is 1 and 7 eighths.",
+  "say": [
+   "Back 1 eighth each jump.",
+   "2 1/8, 2,",
+   "1 7/8, 1 6/8."
+  ],
+  "answer": "The next 2 numbers are 1 7/8 and 1 6/8."
+ },
+ "youdo-6": {
+  "goal": "We find: the size of each jump and the next 2 numbers.",
+  "steps": [
+   "Compare 1 2/8 and 1 4/8: 2/8 more.",
+   "Each jump is 2/8. 8/8 make 1 whole.",
+   "1 6/8 and 2/8 more is 1 8/8. That is 2.",
+   "2 and 2/8 more is 2 2/8.",
+   "So each jump is 2/8. The next 2 numbers are 2 and 2 2/8."
+  ],
+  "why": "8 eighths make 1 whole, so 1 and 8 eighths is 2.",
+  "say": [
+   "Find the jump first.",
+   "Each jump is 2 eighths.",
+   "Then 2, then 2 and 2 eighths."
+  ],
+  "answer": "Each jump is 2/8. The next 2 numbers are 2 and 2 2/8."
+ },
+ "youdo-7": {
+  "goal": "We find: the missing numbers, counting back in 2/5 from 2.",
+  "steps": [
+   "Each jump back is 2/5. 5/5 make 1 whole.",
+   "2, then 1 3/5, then 1 1/5.",
+   "1 1/5 is 6/5. Back 2/5 is 4/5.",
+   "4/5, back 2/5 is 2/5. Back 2/5 again is 0.",
+   "So the missing numbers are 4/5, 2/5 and 0."
+  ],
+  "why": "1 and 1 fifth is 6 fifths, so 2 fifths back is 4 fifths.",
+  "say": [
+   "1 and 1 fifth is 6 fifths.",
+   "Each jump back is 2 fifths.",
+   "4 fifths, 2 fifths, 0."
+  ],
+  "answer": "The missing numbers are 4/5, 2/5 and 0."
  }
 }

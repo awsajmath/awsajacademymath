@@ -13,5 +13,23 @@
    "6 × 8 = 48."
   ],
   "answer": "6 × 8 = 48."
+ },
+ "warm-2": {
+  "goal": "We find: 503 − 278 = .",
+  "steps": [
+   "Write 503 over 278, ones under ones.",
+   "Ones: 3 is less than 8, and there are no tens.",
+   "Exchange 1 hundred for 10 tens, then 1 ten for 10 ones.",
+   "Now 4 hundreds, 9 tens, 13 ones. Ones: 13 − 8 = 5.",
+   "Tens: 9 − 7 = 2. Hundreds: 4 − 2 = 2.",
+   "So 503 − 278 = 225."
+  ],
+  "why": "A 0 has nothing to give, so we exchange from the next place that has some; the value stays the same.",
+  "say": [
+   "Ones under ones.",
+   "A 0? Exchange from the next place.",
+   "503 − 278 = 225."
+  ],
+  "answer": "503 − 278 = 225."
  }
 }

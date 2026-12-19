@@ -44,5 +44,56 @@
    "9 × 8 = 72."
   ],
   "answer": "9 × 8 = 72."
+ },
+ "warm-3": {
+  "goal": "We find: 4,826 + 3,597.",
+  "steps": [
+   "Write 4,826 and 3,597 in a chart, ones under ones.",
+   "Ones: 6 + 7 = 13. Write 3, exchange 10 ones for 1 ten.",
+   "Tens: 2 + 9 + the exchanged 1 = 12. Write 2, exchange 1 hundred.",
+   "Hundreds: 8 + 5 + the exchanged 1 = 14. Write 4, exchange 1 thousand.",
+   "Thousands: 4 + 3 + the exchanged 1 = 8.",
+   "So 4,826 + 3,597 = 8,423."
+  ],
+  "why": "10 in one column make 1 in the next column, so the total stays the same.",
+  "say": [
+   "Ones under ones.",
+   "10 ones make 1 ten.",
+   "I exchange three times.",
+   "4,826 + 3,597 = 8,423."
+  ],
+  "answer": "4,826 + 3,597 = 8,423."
+ },
+ "exit-0": {
+  "goal": "We find: red : yellow, then yellow : red.",
+  "steps": [
+   "For every 4 red, there are 5 yellow. Draw 1 group.",
+   "red : yellow: write the red number first. 4 : 5.",
+   "yellow : red: write the yellow number first. 5 : 4.",
+   "So red : yellow = 4 : 5 and yellow : red = 5 : 4."
+  ],
+  "why": "The order of the words is the order of the numbers.",
+  "say": [
+   "4 red, 5 yellow.",
+   "Red first: 4 : 5.",
+   "Yellow first: 5 : 4."
+  ],
+  "answer": "red : yellow = 4 : 5; yellow : red = 5 : 4",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "pre-1": {
+  "goal": "We find: how many times as many 8 is as 4.",
+  "steps": [
+   "Draw a long bar for 8. Draw a bar for 4.",
+   "Count in 4s to 8: 4, 8. That is 2.",
+   "So 8 is 2 times as many as 4."
+  ],
+  "why": "4 × 2 = 8.",
+  "say": [
+   "Times as many means multiply.",
+   "4 × 2 = 8.",
+   "8 is 2 times as many."
+  ],
+  "answer": "8 is 2 times as many as 4."
  }
 }

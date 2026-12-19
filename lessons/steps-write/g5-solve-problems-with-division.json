@@ -224,5 +224,23 @@
    "4,567 rounds to 4,600."
   ],
   "answer": "4,567 rounds to 4,600."
+ },
+ "warm-2": {
+  "goal": "We find: 5,000 − 1,236 = .",
+  "steps": [
+   "Write 5,000 over 1,236, ones under ones.",
+   "Ones: 0 is less than 6. No tens or hundreds, so exchange 1 thousand.",
+   "Then exchange 1 hundred and 1 ten: 4 thousands, 9 hundreds, 9 tens, 10 ones.",
+   "Ones: 10 − 6 = 4. Tens: 9 − 3 = 6.",
+   "Hundreds: 9 − 2 = 7. Thousands: 4 − 1 = 3.",
+   "So 5,000 − 1,236 = 3,764."
+  ],
+  "why": "Each exchange gives 10 of the next place down, so the number stays the same.",
+  "say": [
+   "Ones under ones.",
+   "I exchange 1 thousand first.",
+   "5,000 − 1,236 = 3,764."
+  ],
+  "answer": "5,000 − 1,236 = 3,764."
  }
 }

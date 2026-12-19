@@ -61,5 +61,22 @@
    "4,862 rounds to 4,900."
   ],
   "answer": "4,862 rounds to 4,900."
+ },
+ "warm-3": {
+  "goal": "We find: 567 + 285.",
+  "steps": [
+   "Write 567 and 285 in columns, ones under ones.",
+   "Ones: 7 + 5 = 12. Exchange 10 ones for 1 ten. Write 2.",
+   "Tens: 6 + 8 + 1 = 15. Exchange 10 tens for 1 hundred.",
+   "So hundreds: 5 + 2 + the exchanged 1 = 8. 567 + 285 = 852."
+  ],
+  "why": "10 in one column makes 1 in the next column, so we exchange.",
+  "say": [
+   "Ones under ones.",
+   "10 or more? I exchange.",
+   "2 exchanges.",
+   "567 + 285 = 852."
+  ],
+  "answer": "567 + 285 = 852."
  }
 }

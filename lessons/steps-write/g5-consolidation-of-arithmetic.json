@@ -155,5 +155,229 @@
    "Without parentheses it is 17."
   ],
   "answer": "(5 + 3) × 4 = 32. Without parentheses it is 17."
+ },
+ "warm-3": {
+  "goal": "We find: 1 fourth + 2 fourths.",
+  "steps": [
+   "Shade 1 fourth on a bar of 4 equal parts.",
+   "Shade 2 fourths more.",
+   "The parts are the same size: add the numerators. 1 + 2 = 3.",
+   "So 1/4 + 2/4 = 3/4. The denominator stays 4."
+  ],
+  "why": "The parts are the same size, so we count them and the denominator stays the same.",
+  "say": [
+   "1 fourth plus 2 fourths",
+   "Add the numerators",
+   "The denominator stays 4"
+  ],
+  "answer": "3/4"
+ },
+ "pre-1": {
+  "goal": "We find: 400 − 125 = .",
+  "steps": [
+   "Write 400 over 125, ones under ones.",
+   "Ones: 0 is less than 5. No tens: exchange 1 hundred for 10 tens.",
+   "Then 1 ten for 10 ones: 3 hundreds, 9 tens, 10 ones.",
+   "Ones: 10 − 5 = 5. Tens: 9 − 2 = 7.",
+   "Hundreds: 3 − 1 = 2.",
+   "So 400 − 125 = 275."
+  ],
+  "why": "1 hundred is 10 tens and 1 ten is 10 ones, so the number stays the same.",
+  "say": [
+   "Ones under ones.",
+   "No tens: I exchange 1 hundred.",
+   "400 − 125 = 275."
+  ],
+  "answer": "400 − 125 = 275."
+ },
+ "youdo-1": {
+  "goal": "We find: 4,503 − 2,178 = .",
+  "steps": [
+   "Write 4,503 over 2,178, ones under ones.",
+   "Ones: 3 is less than 8. No tens: exchange 1 hundred for 10 tens.",
+   "Then 1 ten for 10 ones: 4 hundreds, 9 tens, 13 ones.",
+   "Ones: 13 − 8 = 5. Tens: 9 − 7 = 2.",
+   "Hundreds: 4 − 1 = 3. Thousands: 4 − 2 = 2.",
+   "So 4,503 − 2,178 = 2,325."
+  ],
+  "why": "1 hundred is 10 tens and 1 ten is 10 ones, so the number stays the same.",
+  "say": [
+   "Ones under ones.",
+   "No tens: I exchange 1 hundred.",
+   "4,503 − 2,178 = 2,325."
+  ],
+  "answer": "4,503 − 2,178 = 2,325."
+ },
+ "youdo-2": {
+  "goal": "We find: 342 × 6 = .",
+  "steps": [
+   "Write 342 with 6 under the ones.",
+   "Ones: 2 × 6 = 12. Write 2, exchange 1 ten.",
+   "Tens: 4 × 6 + 1 = 25. Write 5, exchange 2 hundreds.",
+   "Hundreds: 3 × 6 + 2 = 20. Write 20.",
+   "So 342 × 6 = 2,052."
+  ],
+  "why": "We multiply each place, and 10 of one place is exchanged for 1 of the next place.",
+  "say": [
+   "Start with the ones.",
+   "Exchange 10 for 1 of the next.",
+   "342 × 6 = 2,052."
+  ],
+  "answer": "342 × 6 = 2,052."
+ },
+ "ido-1": {
+  "goal": "We find: 2,345 + 1,786.",
+  "steps": [
+   "Write 2,345 and 1,786 in columns, ones under ones.",
+   "Ones: 5 + 6 = 11. Exchange 10 ones for 1 ten. Write 1.",
+   "Tens: 4 + 8 + 1 = 13. Exchange 10 tens for 1 hundred.",
+   "Hundreds: 3 + 7 + 1 = 11. Exchange 10 hundreds for 1 thousand.",
+   "So thousands: 2 + 1 + the exchanged 1 = 4. 2,345 + 1,786 = 4,131."
+  ],
+  "why": "10 in one column makes 1 in the next column, so we exchange.",
+  "say": [
+   "Ones under ones.",
+   "10 or more? I exchange.",
+   "3 exchanges.",
+   "2,345 + 1,786 = 4,131."
+  ],
+  "answer": "2,345 + 1,786 = 4,131."
+ },
+ "wedo-1": {
+  "goal": "We find: 7.5 − 2.38.",
+  "steps": [
+   "Write 7.5 over 2.38. Line up the decimal points.",
+   "7.5 is 7.50. Hundredths: 0 is less than 8.",
+   "Exchange 1 tenth for 10 hundredths: 4 tenths and 10 hundredths.",
+   "Hundredths: 10 − 8 = 2. Tenths: 4 − 3 = 1.",
+   "Ones: 7 − 2 = 5.",
+   "So 7.5 − 2.38 = 5.12."
+  ],
+  "why": "Writing 0 fills the empty place, and exchanging gives enough hundredths to take away.",
+  "say": [
+   "7.5 is 7.50.",
+   "Exchange 1 tenth.",
+   "7.5 − 2.38 = 5.12."
+  ],
+  "answer": "7.5 − 2.38 = 5.12."
+ },
+ "youdo-6": {
+  "goal": "We find: 6.4 + 2.75.",
+  "steps": [
+   "Write 6.4 over 2.75. Line up the decimal points.",
+   "6.4 is 6.40.",
+   "Hundredths: 0 + 5 = 5.",
+   "Tenths: 4 + 7 = 11. Exchange 10 tenths for 1 one.",
+   "Ones: 6 + 2 + 1 = 9.",
+   "So 6.4 + 2.75 = 9.15."
+  ],
+  "why": "Lining up the points keeps each place together, and 10 of one place make 1 of the next.",
+  "say": [
+   "Points under points.",
+   "Start with the smallest place.",
+   "Exchange at 10.",
+   "6.4 + 2.75 = 9.15."
+  ],
+  "answer": "6.4 + 2.75 = 9.15."
+ },
+ "exit-0": {
+  "goal": "We find: (6 + 9) ÷ 3.",
+  "steps": [
+   "Work out 6 + 9 first. It is inside the ( ): 15.",
+   "Then 15 ÷ 3 = 5.",
+   "So (6 + 9) ÷ 3 = 5."
+  ],
+  "why": "The ( ) tell us what to do first.",
+  "say": [
+   "Do the ( ) first.",
+   "6 + 9 = 15.",
+   "15 ÷ 3 = 5."
+  ],
+  "answer": "(6 + 9) ÷ 3 = 5.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: (8 + 4) × 3.",
+  "steps": [
+   "Work out 8 + 4 first. It is inside the ( ): 12.",
+   "Then 12 × 3 = 36.",
+   "So (8 + 4) × 3 = 36."
+  ],
+  "why": "The ( ) tell us what to do first.",
+  "say": [
+   "Do the ( ) first.",
+   "8 + 4 = 12.",
+   "12 × 3 = 36."
+  ],
+  "answer": "(8 + 4) × 3 = 36."
+ },
+ "wedo-0": {
+  "goal": "We find: 20 − (3 + 5) × 2.",
+  "steps": [
+   "Work out 3 + 5 first. It is inside the ( ): 8.",
+   "Then 8 × 2 = 16. × comes before −.",
+   "Then 20 − 16 = 4.",
+   "So 20 − (3 + 5) × 2 = 4."
+  ],
+  "why": "We do the ( ) first, then × before −.",
+  "say": [
+   "( ) first, then ×.",
+   "Then take away.",
+   "8 × 2 = 16.",
+   "20 − 16 = 4."
+  ],
+  "answer": "20 − (3 + 5) × 2 = 4."
+ },
+ "youdo-0": {
+  "goal": "We find: 3 × (5 + 2).",
+  "steps": [
+   "Work out 5 + 2 first. It is inside the ( ): 7.",
+   "Then 3 × 7 = 21.",
+   "So 3 × (5 + 2) = 21."
+  ],
+  "why": "The ( ) tell us what to do first.",
+  "say": [
+   "Do the ( ) first.",
+   "5 + 2 = 7.",
+   "3 × 7 = 21."
+  ],
+  "answer": "3 × (5 + 2) = 21."
+ },
+ "exit-1": {
+  "goal": "We find: 47 × 23.",
+  "steps": [
+   "Write 47 with 23 under it. Line up the ones.",
+   "Ones row: 47 × 3 = 141. Exchange 2 tens.",
+   "Tens row: write 0 first. 47 × 20 = 940.",
+   "Add the 2 rows: 141 + 940 = 1,081.",
+   "So 47 × 23 = 1,081."
+  ],
+  "why": "23 is 20 and 3, so 47 × 23 is 47 × 3 plus 47 × 20.",
+  "say": [
+   "Ones row first.",
+   "Then a 0 and the tens.",
+   "Add the 2 rows.",
+   "47 × 23 = 1,081."
+  ],
+  "answer": "47 × 23 = 1,081.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-2": {
+  "goal": "We find: 56 × 24.",
+  "steps": [
+   "Write 56 with 24 under it. Line up the ones.",
+   "Ones row: 56 × 4 = 224. Exchange 2 tens.",
+   "Tens row: write 0 first. 56 × 20 = 1,120.",
+   "Add the 2 rows: 224 + 1,120 = 1,344.",
+   "So 56 × 24 = 1,344."
+  ],
+  "why": "24 is 20 and 4, so 56 × 24 is 56 × 4 plus 56 × 20.",
+  "say": [
+   "Ones row first.",
+   "Then a 0 and the tens.",
+   "Add the 2 rows.",
+   "56 × 24 = 1,344."
+  ],
+  "answer": "56 × 24 = 1,344."
  }
 }

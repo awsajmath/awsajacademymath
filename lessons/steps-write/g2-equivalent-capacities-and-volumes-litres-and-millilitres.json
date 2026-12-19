@@ -347,5 +347,39 @@
    "It is 1:35."
   ],
   "answer": "The time is 1:35."
+ },
+ "warm-1": {
+  "goal": "We find: the mass the scale shows.",
+  "steps": [
+   "From 1 kg to 2 kg is 1,000 g. There are 10 small steps.",
+   "1,000 ÷ 10 = 100, so each step is 100 g.",
+   "Start at 1 kg, the last label before the arrow.",
+   "Count on 4 steps: 100, 200, 300, 400.",
+   "So the scale shows 1 kg 400 g."
+  ],
+  "why": "1 kg is 1,000 g, so 10 equal steps are 100 g each.",
+  "say": [
+   "Each step is 100 g.",
+   "I count on from 1 kg.",
+   "1 kg 400 g."
+  ],
+  "answer": "The scale shows 1 kg 400 g."
+ },
+ "warm-2": {
+  "goal": "We find: 93 − 48.",
+  "steps": [
+   "Write 93 over 48, ones under ones. Ones: 3 is less than 8.",
+   "Exchange 1 ten for 10 ones. Ones: 13 − 8 = 5.",
+   "Tens: 9 is now 8. 8 − 4 = 4.",
+   "So 93 − 48 = 45."
+  ],
+  "why": "Exchanging 1 ten for 10 ones keeps the number the same, so we can take away.",
+  "say": [
+   "Not enough ones: exchange.",
+   "Ones: 13 − 8 = 5.",
+   "Tens: 8 − 4 = 4.",
+   "93 − 48 = 45."
+  ],
+  "answer": "93 − 48 = 45."
  }
 }

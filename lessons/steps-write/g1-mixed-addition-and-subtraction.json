@@ -44,5 +44,103 @@
    "It is 3 o’clock."
   ],
   "answer": "The time is 3 o’clock."
+ },
+ "pre-1": {
+  "goal": "We find: 31 + 26 = .",
+  "steps": [
+   "Write 31 and 26 in columns, ones under ones.",
+   "Ones: 1 + 6 = 7.",
+   "Tens: 3 + 2 = 5. That is 50.",
+   "So 31 + 26 = 57."
+  ],
+  "why": "We add ones with ones and tens with tens.",
+  "say": [
+   "Ones under ones.",
+   "Ones first, then tens.",
+   "31 + 26 = 57."
+  ],
+  "answer": "31 + 26 = 57."
+ },
+ "wedo-1": {
+  "goal": "We find: 45 + 23 and 45 − 23.",
+  "steps": [
+   "Write each pair in columns, ones under ones.",
+   "45 + 23: ones 5 + 3 = 8, tens 4 + 2 = 6.",
+   "45 − 23: ones 5 − 3 = 2, tens 4 − 2 = 2.",
+   "So 45 + 23 = 68 and 45 − 23 = 22."
+  ],
+  "why": "Same numbers, but the symbol tells us to add or take away.",
+  "say": [
+   "Read the symbol first.",
+   "Ones first, then tens.",
+   "45 + 23 = 68.",
+   "45 − 23 = 22."
+  ],
+  "answer": "45 + 23 = 68 and 45 − 23 = 22."
+ },
+ "youdo-1": {
+  "goal": "We find: 36 + 21 and 36 − 21.",
+  "steps": [
+   "Write each pair in columns, ones under ones.",
+   "36 + 21: ones 6 + 1 = 7, tens 3 + 2 = 5.",
+   "36 − 21: ones 6 − 1 = 5, tens 3 − 2 = 1.",
+   "So 36 + 21 = 57 and 36 − 21 = 15."
+  ],
+  "why": "Same numbers, but the symbol tells us to add or take away.",
+  "say": [
+   "Read the symbol first.",
+   "Ones first, then tens.",
+   "36 + 21 = 57.",
+   "36 − 21 = 15."
+  ],
+  "answer": "36 + 21 = 57 and 36 − 21 = 15."
+ },
+ "ido-1": {
+  "goal": "We find: the difference between 72 and 46.",
+  "steps": [
+   "Write 72 over 46, ones under ones. Ones: 2 is less than 6.",
+   "Exchange 1 ten for 10 ones. Ones: 12 − 6 = 6.",
+   "Tens: 7 is now 6. 6 − 4 = 2.",
+   "So 72 − 46 = 26."
+  ],
+  "why": "Exchanging 1 ten for 10 ones keeps the number the same, so we can take away.",
+  "say": [
+   "Not enough ones: exchange.",
+   "Ones: 12 − 6 = 6.",
+   "Tens: 6 − 4 = 2.",
+   "72 − 46 = 26."
+  ],
+  "answer": "72 − 46 = 26."
+ },
+ "ido-0": {
+  "goal": "We find: 58 + 5 = ? and 61 − 6.",
+  "steps": [
+   "58 + 5: start at 58. Jump 2 to 60. Then jump 3 more: 63.",
+   "61 − 6: start at 61. Back 1 to 60. Then back 5 more: 55.",
+   "So 58 + 5 = 63 and 61 − 6 = 55."
+  ],
+  "why": "Adding makes more, so we jump on. Subtracting makes less, so we jump back.",
+  "say": [
+   "Add makes it more: jump on.",
+   "Subtract makes it less.",
+   "Jump back."
+  ],
+  "answer": "58 + 5 = 63. 61 − 6 = 55."
+ },
+ "wedo-0": {
+  "goal": "We find: 37 + 6 = ? and 44 − 7.",
+  "steps": [
+   "37 + 6: start at 37. Jump 3 to 40. Then jump 3 more: 43.",
+   "44 − 7: start at 44. Back 4 to 40. Then back 3 more: 37.",
+   "So 37 + 6 = 43 and 44 − 7 = 37."
+  ],
+  "why": "We read the symbol first: + means jump on, − means jump back.",
+  "say": [
+   "I read the symbol,",
+   "then I jump.",
+   "37 + 6 = 43.",
+   "44 − 7 = 37."
+  ],
+  "answer": "37 + 6 = 43. 44 − 7 = 37."
  }
 }

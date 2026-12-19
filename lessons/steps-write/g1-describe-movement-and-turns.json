@@ -30,5 +30,171 @@
    "12 − 5 = 7."
   ],
   "answer": "12 − 5 = 7."
+ },
+ "exit-0": {
+  "goal": "We decide: is a left turn a quarter turn clockwise or counterclockwise.",
+  "steps": [
+   "Clockwise is the way clock hands go.",
+   "Counterclockwise is the other way.",
+   "Stand up. Turn left: a quarter turn to your left-hand side.",
+   "From the top, clock hands go right, not left.",
+   "So a left turn is a quarter turn counterclockwise. Circle counterclockwise."
+  ],
+  "why": "Clock hands turn to the right, so a left turn goes the other way.",
+  "say": [
+   "Clock hands go right.",
+   "Left is the other way.",
+   "Circle counterclockwise."
+  ],
+  "answer": "counterclockwise (a left turn is a quarter turn counterclockwise)",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "pre-0": {
+  "goal": "We find: how many squares does the token move.",
+  "steps": [
+   "Put your finger on the token.",
+   "Move to the end, 1 square at a time.",
+   "Do not count the square you start on.",
+   "Count each square you move into: 1, 2, 3.",
+   "So the token moves 3 squares."
+  ],
+  "why": "We count only the squares the token moves into.",
+  "say": [
+   "Finger on the token.",
+   "Count the new squares.",
+   "1, 2, 3."
+  ],
+  "answer": "3 squares",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "pre-1": {
+  "goal": "We decide: is the turn from up to right a quarter turn or a half turn.",
+  "steps": [
+   "The arrow starts up. It ends right.",
+   "Go round clockwise, the way clock hands go.",
+   "Up to right is 1 quarter of the circle.",
+   "So it is a quarter turn."
+  ],
+  "why": "4 quarters make a full turn, and up to right is 1 quarter.",
+  "say": [
+   "Up to right.",
+   "1 quarter of the circle.",
+   "A quarter turn."
+  ],
+  "answer": "a quarter turn"
+ },
+ "warm-1": {
+  "goal": "We decide: is the star left of or right of the tree.",
+  "steps": [
+   "Find the tree. Then look at the star.",
+   "Left is the side of your left hand.",
+   "The star is on the left-hand side of the tree.",
+   "So the star is left of the tree."
+  ],
+  "why": "Left is the side of your left hand, and the star is on that side.",
+  "say": [
+   "Find the tree.",
+   "Make an L with your left hand.",
+   "The star is left of it."
+  ],
+  "answer": "left of"
+ },
+ "warm-3": {
+  "goal": "We decide: is up to down a quarter, half or full turn.",
+  "steps": [
+   "The arrow starts up. It ends down.",
+   "Go round the circle: 1 quarter, 2 quarters.",
+   "2 quarters is half of the circle.",
+   "So it is a half turn."
+  ],
+  "why": "Up to down faces the opposite way: 2 quarters, which is half a turn.",
+  "say": [
+   "Up to down.",
+   "2 quarters.",
+   "A half turn."
+  ],
+  "answer": "a half turn"
+ },
+ "wedo-0": {
+  "goal": "We decide: does the token move forward or backward.",
+  "steps": [
+   "The token faces up. Forward is up.",
+   "Backward is the other way: down.",
+   "It moves 1 square down. That is not the way it faces.",
+   "So it moves 1 square backward. Circle backwards."
+  ],
+  "why": "Forward is the way the token faces; it moved the other way.",
+  "say": [
+   "It faces up.",
+   "It moves down.",
+   "That is backward."
+  ],
+  "answer": "backward (circle backwards)"
+ },
+ "wedo-1": {
+  "goal": "We decide: is a quarter turn clockwise a left turn or a right turn.",
+  "steps": [
+   "Clockwise is the way clock hands go.",
+   "Stand up. Make a quarter turn clockwise.",
+   "You turn to the side of your right hand.",
+   "So a quarter turn clockwise is the same as turn right."
+  ],
+  "why": "Clock hands go to the right from the top, so clockwise is a right turn.",
+  "say": [
+   "Turn the way clock hands go.",
+   "You face right.",
+   "Circle turn right."
+  ],
+  "answer": "turn right"
+ },
+ "youdo-0": {
+  "goal": "We find: how many squares does the token move forward.",
+  "steps": [
+   "Put your finger on the token at the start.",
+   "Move to where it stops, 1 square at a time.",
+   "Do not count the square you start on.",
+   "Count each square: 1, 2, 3.",
+   "So it moves 3 squares forward."
+  ],
+  "why": "We count only the squares the token moves into.",
+  "say": [
+   "Finger on the token.",
+   "Count the new squares.",
+   "It moves 3 squares."
+  ],
+  "answer": "It moves 3 squares forward.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-1": {
+  "goal": "We decide: which token shows the turn to the right.",
+  "steps": [
+   "The token starts facing up.",
+   "A right turn is a quarter turn clockwise.",
+   "Move 1 quarter clockwise: up turns to right.",
+   "So circle B. It faces right."
+  ],
+  "why": "A right turn is a quarter turn the way clock hands go, so up becomes right.",
+  "say": [
+   "It faces up.",
+   "Turn right: 1 quarter.",
+   "Now it faces right."
+  ],
+  "answer": "B (it faces right)"
+ },
+ "youdo-2": {
+  "goal": "We decide: does the token move forward or backward.",
+  "steps": [
+   "The token faces left. Forward is left.",
+   "Backward is the other way: right.",
+   "It moves right. That is not the way it faces.",
+   "So it moves backward. Circle backwards."
+  ],
+  "why": "Forward is the way the token faces; it moved the other way.",
+  "say": [
+   "It faces left.",
+   "It moves right.",
+   "That is backward."
+  ],
+  "answer": "backward (circle backwards)"
  }
 }

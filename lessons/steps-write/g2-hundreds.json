@@ -313,5 +313,21 @@
    "It is half past 7."
   ],
   "answer": "The time is half past 7. Circle half past 7."
+ },
+ "warm-3": {
+  "goal": "We find: how many stickers Noor has left.",
+  "steps": [
+   "Draw a bar model. The whole is 26.",
+   "9 go away. The part that is left is the ? box.",
+   "Take away 6, then 3: 26 − 6 = 20, 20 − 3 = 17.",
+   "So Noor has 17 stickers left."
+  ],
+  "why": "The whole take away one part leaves the other part.",
+  "say": [
+   "26 is the whole.",
+   "Take away 6, then 3.",
+   "17 stickers are left."
+  ],
+  "answer": "26 − 9 = 17. Noor has 17 stickers left."
  }
 }

@@ -44,5 +44,237 @@
    "25 ÷ 5 = 5."
   ],
   "answer": "3 × 3 = 9 and 25 ÷ 5 = 5."
+ },
+ "exit-0": {
+  "goal": "We find: the missing numbers in 3/4 = ?/8 and 4/9 = 20/?.",
+  "steps": [
+   "3/4 = ?/8: 4 × 2 = 8, so 3 × 2 = 6.",
+   "4/9 = 20/?: 4 × 5 = 20, so 9 × 5 = 45.",
+   "So 3/4 = 6/8 and 4/9 = 20/45."
+  ],
+  "why": "Multiplying top and bottom by the same number keeps the amount the same.",
+  "say": [
+   "Whatever I do to the top,",
+   "I do to the bottom.",
+   "3/4 = 6/8, 4/9 = 20/45."
+  ],
+  "answer": "3/4 = 6/8 and 4/9 = 20/45",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: a fraction equal to 2/4, splitting each fourth into 2.",
+  "steps": [
+   "Draw 2 bars the same length.",
+   "Split the top bar into 4 equal parts. Shade 2.",
+   "Split each part of the bottom bar into 2: 8 parts.",
+   "Count up to the gold line: 4 eighths.",
+   "So 2/4 = 4/8."
+  ],
+  "why": "The shaded length stays the same; the parts are smaller and there are more of them.",
+  "say": [
+   "Each fourth splits into 2.",
+   "Same amount, more parts.",
+   "2 fourths = 4 eighths."
+  ],
+  "answer": "2/4 = 4/8"
+ },
+ "ido-1": {
+  "goal": "We find: the sixths in line with 2/3.",
+  "steps": [
+   "Draw 2 number lines from 0 to 1, the same length.",
+   "Split the top line into 3 equal parts. Mark 2/3.",
+   "Split the bottom line into 6 equal parts.",
+   "Go straight down from 2/3.",
+   "Count the parts from 0 on the bottom line: 4.",
+   "So 2/3 = 4/6."
+  ],
+  "why": "Points in line on the two number lines are the same distance from 0, so the fractions are equal.",
+  "say": [
+   "In line means the same amount.",
+   "2 thirds is equivalent",
+   "to 4 sixths."
+  ],
+  "answer": "2/3 = 4/6"
+ },
+ "ido-2": {
+  "goal": "We find: 3/5 with top and bottom multiplied by 3.",
+  "steps": [
+   "Multiply the numerator by 3: 3 × 3 = 9.",
+   "Multiply the denominator by 3 too: 5 × 3 = 15.",
+   "The parts are smaller, and there are more of them.",
+   "So 3/5 = 9/15."
+  ],
+  "why": "Multiplying top and bottom by the same number splits each part, so the amount stays the same.",
+  "say": [
+   "Multiply top and bottom by 3.",
+   "3 × 3 = 9.",
+   "5 × 3 = 15.",
+   "3 fifths = 9 fifteenths."
+  ],
+  "answer": "3/5 = 9/15"
+ },
+ "pre-1": {
+  "goal": "We find: the missing numerator in 1/2 = ?/4.",
+  "steps": [
+   "Look at the denominators: 2 × 2 = 4.",
+   "Do the same to the numerator: 1 × 2 = 2.",
+   "So 1/2 = 2/4."
+  ],
+  "why": "Multiplying top and bottom by the same number splits each part, so the amount stays the same.",
+  "say": [
+   "2 × 2 = 4.",
+   "Multiply the top by 2 too.",
+   "1 half = 2 fourths."
+  ],
+  "answer": "1/2 = 2/4"
+ },
+ "wedo-0": {
+  "goal": "We find: a fraction equal to 2/5, using the bars.",
+  "steps": [
+   "Draw 2 bars the same length.",
+   "Split the top bar into 5 equal parts. Shade 2.",
+   "Split each part of the bottom bar into 2: 10 parts.",
+   "Count up to the gold line: 4 tenths.",
+   "So 2/5 = 4/10."
+  ],
+  "why": "The shaded length stays the same; the parts are smaller and there are more of them.",
+  "say": [
+   "Each fifth splits into 2.",
+   "Same amount, more parts.",
+   "2 fifths = 4 tenths."
+  ],
+  "answer": "2/5 = 4/10"
+ },
+ "wedo-2": {
+  "goal": "We find: 18/21 with top and bottom divided by 3.",
+  "steps": [
+   "Divide the numerator by 3: 18 ÷ 3 = 6.",
+   "Divide the denominator by 3 too: 21 ÷ 3 = 7.",
+   "The parts are bigger, and there are fewer of them.",
+   "So 18/21 = 6/7."
+  ],
+  "why": "Dividing top and bottom by the same number makes bigger parts, so the amount stays the same.",
+  "say": [
+   "Divide top and bottom by 3.",
+   "18 ÷ 3 = 6.",
+   "21 ÷ 3 = 7.",
+   "18/21 = 6/7."
+  ],
+  "answer": "18/21 = 6/7"
+ },
+ "wedo-3": {
+  "goal": "We find: the missing numbers in 3/7 = 6/? and 5/8 = ?/48.",
+  "steps": [
+   "3/7 = 6/?: 3 × 2 = 6, so 7 × 2 = 14.",
+   "5/8 = ?/48: 8 × 6 = 48, so 5 × 6 = 30.",
+   "So 3/7 = 6/14 and 5/8 = 30/48."
+  ],
+  "why": "Multiplying top and bottom by the same number keeps the amount the same.",
+  "say": [
+   "Find the multiplier first.",
+   "Times 2, then times 6.",
+   "3/7 = 6/14, 5/8 = 30/48."
+  ],
+  "answer": "3/7 = 6/14 and 5/8 = 30/48"
+ },
+ "youdo-0": {
+  "goal": "We find: the missing numerator in 2/3 = ?/9.",
+  "steps": [
+   "Draw 2 bars the same length.",
+   "Split the top bar into 3 equal parts. Shade 2.",
+   "Split each part of the bottom bar into 3: 9 parts.",
+   "Count up to the gold line: 6 ninths.",
+   "So 2/3 = 6/9."
+  ],
+  "why": "The shaded length stays the same; the parts are smaller and there are more of them.",
+  "say": [
+   "Each third splits into 3.",
+   "Same amount, more parts.",
+   "2 thirds = 6 ninths."
+  ],
+  "answer": "2/3 = 6/9"
+ },
+ "youdo-1": {
+  "goal": "We find: the missing numerator in 4/5 = ?/10.",
+  "steps": [
+   "Draw 2 bars the same length.",
+   "Split the top bar into 5 equal parts. Shade 4.",
+   "Split each part of the bottom bar into 2: 10 parts.",
+   "Count up to the gold line: 8 tenths.",
+   "So 4/5 = 8/10."
+  ],
+  "why": "The shaded length stays the same; the parts are smaller and there are more of them.",
+  "say": [
+   "Each fifth splits into 2.",
+   "Same amount, more parts.",
+   "4 fifths = 8 tenths."
+  ],
+  "answer": "4/5 = 8/10"
+ },
+ "youdo-2": {
+  "goal": "We find: the missing numerator in 2/5 = ?/15.",
+  "steps": [
+   "Draw 2 number lines from 0 to 1, the same length.",
+   "Split the top line into 5 equal parts. Mark 2/5.",
+   "Split the bottom line into 15 equal parts.",
+   "Go straight down from 2/5.",
+   "Count the parts from 0 on the bottom line: 6.",
+   "So 2/5 = 6/15."
+  ],
+  "why": "Points in line on the two number lines are the same distance from 0, so the fractions are equal.",
+  "say": [
+   "In line means the same amount.",
+   "2 fifths is equivalent",
+   "to 6 fifteenths."
+  ],
+  "answer": "2/5 = 6/15"
+ },
+ "youdo-3": {
+  "goal": "We find: the multiplier and the missing numerator for 4/7 = ?/21.",
+  "steps": [
+   "Look at the denominators: 7 × 3 = 21.",
+   "The number is 3. Write × 3 on both arrows.",
+   "Do the same to the numerator: 4 × 3 = 12.",
+   "So × 3 on both arrows, and 4/7 = 12/21."
+  ],
+  "why": "Multiplying top and bottom by the same number splits each part, so the amount stays the same.",
+  "say": [
+   "7 × 3 = 21.",
+   "4 × 3 = 12.",
+   "4 sevenths = 12 twenty-firsts."
+  ],
+  "answer": "× 3 on both arrows: 4/7 = 12/21"
+ },
+ "youdo-4": {
+  "goal": "We find: the missing denominators in 4/5 = 12/? and 7/9 = 21/?.",
+  "steps": [
+   "4/5 = 12/?: 4 × 3 = 12, so 5 × 3 = 15.",
+   "7/9 = 21/?: 7 × 3 = 21, so 9 × 3 = 27.",
+   "So 4/5 = 12/15 and 7/9 = 21/27."
+  ],
+  "why": "Multiplying top and bottom by the same number keeps the amount the same.",
+  "say": [
+   "Look at the tops first.",
+   "Both are times 3.",
+   "4/5 = 12/15, 7/9 = 21/27."
+  ],
+  "answer": "4/5 = 12/15 and 7/9 = 21/27"
+ },
+ "youdo-5": {
+  "goal": "We find: three fractions equal to 4/7.",
+  "steps": [
+   "Draw a bar in 7 equal parts. Shade 4.",
+   "Times 2: 4 × 2 = 8 and 7 × 2 = 14.",
+   "Times 3: 4 × 3 = 12 and 7 × 3 = 21.",
+   "Times 4: 4 × 4 = 16 and 7 × 4 = 28.",
+   "So 4/7 = 8/14 = 12/21 = 16/28."
+  ],
+  "why": "Multiplying top and bottom by the same number splits each part, so the amount stays the same.",
+  "say": [
+   "Multiply top and bottom",
+   "by the same number.",
+   "8/14, 12/21, 16/28."
+  ],
+  "answer": "For example 8/14, 12/21, 16/28"
  }
 }

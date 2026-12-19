@@ -228,5 +228,20 @@
    "30 + 20 = 50 pens."
   ],
   "answer": "30 + 20 = 50. There are 50 pens altogether."
+ },
+ "warm-1": {
+  "goal": "We find: double 7.",
+  "steps": [
+   "Double 7 is 7 + 7.",
+   "Count 7 dots, then 7 more: 14.",
+   "So double 7 is 14."
+  ],
+  "why": "Double means the same number again: 7 and 7 more.",
+  "say": [
+   "Double 7 is 7 + 7.",
+   "7 and 7 more.",
+   "Double 7 is 14."
+  ],
+  "answer": "Double 7 is 14."
  }
 }

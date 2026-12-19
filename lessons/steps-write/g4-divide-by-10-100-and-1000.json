@@ -351,5 +351,22 @@
    "46 rounds to 50."
   ],
   "answer": "46 rounds to 50."
+ },
+ "warm-2": {
+  "goal": "We find: the smaller number, 7,050 or 7,005.",
+  "steps": [
+   "Line up the places. Start at the greatest place.",
+   "Thousands and hundreds: the same.",
+   "Tens: 5 and 0. 5 tens is more than 0 tens.",
+   "So circle 7,005."
+  ],
+  "why": "The tens decide: 5 tens is more than 0 tens, so 7,050 is greater.",
+  "say": [
+   "Start at the greatest place.",
+   "The first different place decides.",
+   "7,005 is the smaller."
+  ],
+  "answer": "7,005 is the smaller number.",
+  "note": "The card's number list runs together in the lesson text; read with the key and guide."
  }
 }

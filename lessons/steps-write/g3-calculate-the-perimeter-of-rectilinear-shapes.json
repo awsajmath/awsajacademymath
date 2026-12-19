@@ -300,5 +300,23 @@
    "It is 10:22."
   ],
   "answer": "The time is 10:22."
+ },
+ "warm-2": {
+  "goal": "We find: 468 + 357.",
+  "steps": [
+   "Write 468 and 357 in a chart, ones under ones.",
+   "Ones: 8 + 7 = 15. Write 5, exchange 10 ones for 1 ten.",
+   "Tens: 6 + 5 + the exchanged 1 = 12. Write 2, exchange 1 hundred.",
+   "Hundreds: 4 + 3 + the exchanged 1 = 8.",
+   "So 468 + 357 = 825."
+  ],
+  "why": "10 in one column make 1 in the next column, so the total stays the same.",
+  "say": [
+   "Ones under ones.",
+   "10 ones make 1 ten.",
+   "I exchange two times.",
+   "468 + 357 = 825."
+  ],
+  "answer": "468 + 357 = 825."
  }
 }

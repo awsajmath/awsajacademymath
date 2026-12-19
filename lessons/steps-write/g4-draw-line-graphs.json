@@ -30,5 +30,24 @@
    "734 rounds to 730."
   ],
   "answer": "734 rounds to 730."
+ },
+ "warm-0": {
+  "goal": "We find: 31 + 79 = .",
+  "steps": [
+   "Write 31 over 79, ones under ones.",
+   "Ones: 1 + 9 = 10. Exchange 10 ones for 1 ten. 0 ones left.",
+   "Tens: 3 + 7 + the exchanged 1 = 11.",
+   "Exchange 10 tens for 1 hundred. 1 ten left.",
+   "Hundreds: just the exchanged 1. That is 1 hundred.",
+   "So 31 + 79 = 110."
+  ],
+  "why": "10 ones make 1 ten and 10 tens make 1 hundred, so we exchange twice.",
+  "say": [
+   "Ones, then tens, then hundreds.",
+   "Exchange 10 ones for 1 ten.",
+   "Exchange 10 tens for 1 hundred.",
+   "31 + 79 = 110."
+  ],
+  "answer": "31 + 79 = 110."
  }
 }

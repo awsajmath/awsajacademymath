@@ -74,5 +74,104 @@
    "1 × 3 = 3 squares."
   ],
   "answer": "6 squares. 3 squares."
+ },
+ "warm-3": {
+  "goal": "We find: 324 × 6 = .",
+  "steps": [
+   "Write 324 with 6 under the ones.",
+   "Ones: 4 × 6 = 24. Write 4, exchange 2 tens.",
+   "Tens: 2 × 6 = 12. 12 + 2 = 14. Write 4, exchange 1.",
+   "Hundreds: 3 × 6 = 18. 18 + 1 = 19.",
+   "So 324 × 6 = 1,944."
+  ],
+  "why": "We multiply each place by 6, and 10 of one place make 1 of the next place.",
+  "say": [
+   "Multiply each place by 6.",
+   "Start with the ones.",
+   "10 or more: exchange.",
+   "324 × 6 = 1,944."
+  ],
+  "answer": "324 × 6 = 1,944."
+ },
+ "exit-0": {
+  "goal": "We find: the new sides with scale factor 4.",
+  "steps": [
+   "Draw the rectangle: 5 cm by 3 cm.",
+   "Scale factor 4: every side is 4 times as long. × 4.",
+   "5 × 4 = 20 cm. 3 × 4 = 12 cm.",
+   "So the new rectangle is 20 cm by 12 cm."
+  ],
+  "why": "A scale factor multiplies every side by the same number.",
+  "say": [
+   "Scale factor 4: × 4.",
+   "5 × 4 = 20.",
+   "3 × 4 = 12."
+  ],
+  "answer": "20 cm by 12 cm",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-2": {
+  "goal": "We find: the new sides with scale factor 4.",
+  "steps": [
+   "Draw the rectangle: 6 cm by 5 cm.",
+   "Scale factor 4: every side is 4 times as long. × 4.",
+   "6 × 4 = 24 cm. 5 × 4 = 20 cm.",
+   "So the new rectangle is 24 cm by 20 cm."
+  ],
+  "why": "A scale factor multiplies every side by the same number.",
+  "say": [
+   "Scale factor 4: × 4.",
+   "6 × 4 = 24.",
+   "5 × 4 = 20."
+  ],
+  "answer": "24 cm. 20 cm. (24 cm by 20 cm)"
+ },
+ "youdo-1": {
+  "goal": "We find: the new sides with scale factor 3.",
+  "steps": [
+   "Draw the rectangle: 7 cm by 2 cm.",
+   "Scale factor 3: every side is 3 times as long. × 3.",
+   "7 × 3 = 21 cm. 2 × 3 = 6 cm.",
+   "So the new rectangle is 21 cm by 6 cm."
+  ],
+  "why": "A scale factor multiplies every side by the same number.",
+  "say": [
+   "Scale factor 3: × 3.",
+   "7 × 3 = 21.",
+   "2 × 3 = 6."
+  ],
+  "answer": "21 cm. 6 cm. (21 cm by 6 cm)"
+ },
+ "youdo-6": {
+  "goal": "We find: the sides of the original rectangle.",
+  "steps": [
+   "The new rectangle is 30 cm by 15 cm.",
+   "Go back from new to original: ÷ 5.",
+   "30 ÷ 5 = 6 cm. 15 ÷ 5 = 3 cm.",
+   "So the original rectangle is 6 cm by 3 cm."
+  ],
+  "why": "Divide undoes multiply. Check: 6 × 5 = 30 and 3 × 5 = 15.",
+  "say": [
+   "Go back: divide.",
+   "30 ÷ 5 = 6.",
+   "15 ÷ 5 = 3."
+  ],
+  "answer": "6 cm by 3 cm (30 ÷ 5 = 6; 15 ÷ 5 = 3)"
+ },
+ "pre-0": {
+  "goal": "We find: the number 3 times as big as 5.",
+  "steps": [
+   "Draw a bar for 5. Under it, draw 3 bars of 5.",
+   "3 times as big means multiply by 3.",
+   "3 × 5 = 15.",
+   "So 15 is 3 times as big as 5."
+  ],
+  "why": "3 bars of 5 make 15.",
+  "say": [
+   "3 times as big",
+   "means multiply by 3.",
+   "3 × 5 = 15."
+  ],
+  "answer": "15 is 3 times as big as 5."
  }
 }

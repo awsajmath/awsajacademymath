@@ -1,0 +1,848 @@
+# position-direction: problem list for L5 (Write it pass)
+
+140 problems in 14 lessons (by grade: K 62, G1 59, G2 12, G3 7). Template: lessons/player/cpa_types.js, position-direction. Each line: lesson, problem id, mode, problem text, then the Make it (M) and See it (S) steps.
+
+
+## k-describe-position-above-and-below
+- **pre-1** (quick): Is the cat on or under the table?
+  - S: Find the table. Then look at the cat. On means on top, touching it. Under means lower down, below it.
+- **pre-2** (quick): The circle is to the left or right of the square?
+  - S: Find the square. Then look at the circle. Left is the side of your left hand. Right is the side of your right hand.
+- **ido-0** (full): The star is the square. Circle the word. above below
+  - M: Use 2 toys: one for the square and one for the star. Put them on the table like the picture.
+  - M: Point and say “The star is ... the square.”
+  - S: Put your finger on the square.
+  - S: Now look at the star. Above means higher up. Below means lower down. Which word fits the star?
+  - S: So circle the word.
+- **ido-1** (full): The circle is the heart. Circle the word. above below
+  - M: Use 2 toys: one for the heart and one for the circle. Put them on the table like the picture.
+  - M: Point and say “The circle is ... the heart.”
+  - S: Put your finger on the heart.
+  - S: Now look at the circle. Above means higher up. Below means lower down. Which word fits the circle?
+  - S: So circle the word.
+- **wedo-0** (full): The blue cube is the red cube. Circle the word. above below
+  - M: Use 2 toys: one for the red cube and one for the blue cube. Put them on the table like the picture.
+  - M: Point and say “The blue cube is ... the red cube.”
+  - S: Put your finger on the red cube.
+  - S: Now look at the blue cube. Above means higher up. Below means lower down. Which word fits the blue cube?
+  - S: So circle the word.
+- **wedo-1** (line): The cup is the book. Circle the word. above below
+  - M: Use 2 toys: one for the book and one for the cup. Put them on the table like the picture.
+  - M: Point and say “The cup is ... the book.”
+  - S: Put your finger on the book.
+  - S: Now look at the cup. Above means higher up. Below means lower down. Which word fits the cup?
+  - S: So circle the word.
+- **wedo-2** (line): Look at the cat. Circle the word. The cat is the table. below behind
+  - M: Use 2 toys: one for the table and one for the cat. Put them on the table like the picture.
+  - M: Point and say “The cat is ... the table.”
+  - S: Put your finger on the table.
+  - S: Now look at the cat. Below means lower down. Behind means at the back, partly hidden. Which word fits the cat?
+  - S: So circle the word.
+- **wedo-3** (line): Draw a circle below the square.
+  - M: Put a block for the square on the table.
+  - M: Put a counter for the circle below the block.
+  - S: Put your finger on the square.
+  - S: Below means lower down. Find the space below the square for the circle.
+  - S: So draw the circle.
+- **youdo-0** (line): ★ The triangle is the star. Circle the word. above below
+  - M: Use 2 toys: one for the star and one for the triangle. Put them on the table like the picture.
+  - M: Point and say “The triangle is ... the star.”
+  - S: Put your finger on the star.
+  - S: Now look at the triangle. Above means higher up. Below means lower down. Which word fits the triangle?
+  - S: So circle the word.
+- **youdo-1** (line): ★ The apple is the cup. Circle the word. above below
+  - M: Use 2 toys: one for the cup and one for the apple. Put them on the table like the picture.
+  - M: Point and say “The apple is ... the cup.”
+  - S: Put your finger on the cup.
+  - S: Now look at the apple. Above means higher up. Below means lower down. Which word fits the apple?
+  - S: So circle the word.
+- **exit-0** (pill): The heart is the star. Circle the word. above below
+  - M: Use 2 toys: one for the star and one for the heart. Put them on the table like the picture.
+  - M: Point and say “The heart is ... the star.”
+  - S: Put your finger on the star.
+  - S: Now look at the heart. Above means higher up. Below means lower down. Which word fits the heart?
+  - S: So circle the word.
+- **youdo-2** (line): ★ The yellow cube is the green cube. Circle the word. above below
+  - M: Use 2 toys: one for the green cube and one for the yellow cube. Put them on the table like the picture.
+  - M: Point and say “The yellow cube is ... the green cube.”
+  - S: Put your finger on the green cube.
+  - S: Now look at the yellow cube. Above means higher up. Below means lower down. Which word fits the yellow cube?
+  - S: So circle the word.
+- **youdo-4** (line): ★★ Draw a star above the circle.
+  - M: Put a block for the circle on the table.
+  - M: Put a counter for the star above the block.
+  - S: Put your finger on the circle.
+  - S: Above means higher up. Find the space above the circle for the star.
+  - S: So draw the star.
+- **youdo-5** (line): ★★ Look at the heart. Circle the word. The heart is the square. above behind
+  - M: Use 2 toys: one for the square and one for the heart. Put them on the table like the picture.
+  - M: Point and say “The heart is ... the square.”
+  - S: Put your finger on the square.
+  - S: Now look at the heart. Above means higher up. Behind means at the back, partly hidden. Which word fits the heart?
+  - S: So circle the word.
+- **youdo-7** (line): ★★★ Draw a circle below the star. Draw a heart above the star.
+  - M: Put a block for the star on the table.
+  - M: Put a counter for the circle below the block.
+  - M: Put a counter for the heart above the block.
+  - S: Put your finger on the star.
+  - S: Below means lower down. Find the space below the star for the circle.
+  - S: Above means higher up. Find the space above the star for the heart.
+  - S: So draw the circle and the heart.
+- **exit-1** (line): Draw a square below the triangle.
+  - M: Put a block for the triangle on the table.
+  - M: Put a counter for the square below the block.
+  - S: Put your finger on the triangle.
+  - S: Below means lower down. Find the space below the triangle for the square.
+  - S: So draw the square.
+
+## k-describe-position-forwards-and-backwards
+- **pre-0** (quick): The circle is to the left or right of the square?
+  - S: Find the square. Then look at the circle. Left is the side of your left hand. Right is the side of your right hand.
+- **ido-0** (full): The car moves to the dot. Circle the word. Write the squares. forwards backwards squares
+  - M: Stand like the car, facing the same way.
+  - M: Put a counter on a paper track like the picture, where the car is.
+  - M: Hop it to the dot, saying 1, 2, 3 ... for each square.
+  - S: Put your finger on the car. Then find the dot. Which way does the car face?
+  - S: Forwards is the way the car faces. Backwards is the other way. Is the dot the way it faces?
+  - S: Hop from the car to the dot, 1 square at a time. Count the hops. Do not count the square you start on.
+  - S: So circle the word and write the squares.
+- **ido-1** (full): The bus moves to the dot. Circle the word. Write the squares. forwards backwards squares
+  - M: Stand like the bus, facing the same way.
+  - M: Put a counter on a paper track like the picture, where the bus is.
+  - M: Hop it to the dot, saying 1, 2, 3 ... for each square.
+  - S: Put your finger on the bus. Then find the dot. Which way does the bus face?
+  - S: Forwards is the way the bus faces. Backwards is the other way. Is the dot the way it faces?
+  - S: Hop from the bus to the dot, 1 square at a time. Count the hops. Do not count the square you start on.
+  - S: So circle the word and write the squares.
+- **wedo-0** (full): The car moves to the dot. Circle the word. Write the squares. forwards backwards squares
+  - M: Stand like the car, facing the same way.
+  - M: Put a counter on a paper track like the picture, where the car is.
+  - M: Hop it to the dot, saying 1, 2, 3 ... for each square.
+  - S: Put your finger on the car. Then find the dot. Which way does the car face?
+  - S: Forwards is the way the car faces. Backwards is the other way. Is the dot the way it faces?
+  - S: Hop from the car to the dot, 1 square at a time. Count the hops. Do not count the square you start on.
+  - S: So circle the word and write the squares.
+- **wedo-1** (line): The bus moves 3 squares forwards. Draw a dot where it stops.
+  - M: Stand like the bus, facing the same way. Step forwards, then backwards.
+  - M: Put a counter on a paper track, where the bus is.
+  - M: Hop it 3 squares forwards, saying 1, 2, 3.
+  - S: Find which way the bus faces. Forwards is the way it faces. Backwards is the other way.
+  - S: Put your finger on the bus. Hop 3 squares forwards, 1 square at a time. Do not count the square you start on.
+  - S: So draw a dot where it stops.
+- **wedo-2** (line): The car moves 2 squares backwards. Draw a dot where it stops.
+  - M: Stand like the car, facing the same way. Step forwards, then backwards.
+  - M: Put a counter on a paper track, where the car is.
+  - M: Hop it 2 squares backwards, saying 1, 2.
+  - S: Find which way the car faces. Forwards is the way it faces. Backwards is the other way.
+  - S: Put your finger on the car. Hop 2 squares backwards, 1 square at a time. Do not count the square you start on.
+  - S: So draw a dot where it stops.
+- **youdo-0** (line): ★ The car moves to the dot. Circle the word. forwards backwards
+  - M: Stand like the car, facing the same way.
+  - M: Put a counter on a paper track like the picture, where the car is.
+  - M: Hop it to the dot, saying 1, 2, 3 ... for each square.
+  - S: Put your finger on the car. Then find the dot. Which way does the car face?
+  - S: Forwards is the way the car faces. Backwards is the other way. Is the dot the way it faces?
+  - S: So circle the word.
+- **youdo-1** (line): ★ The car moves to the dot. Circle the word. forwards backwards
+  - M: Stand like the car, facing the same way.
+  - M: Put a counter on a paper track like the picture, where the car is.
+  - M: Hop it to the dot, saying 1, 2, 3 ... for each square.
+  - S: Put your finger on the car. Then find the dot. Which way does the car face?
+  - S: Forwards is the way the car faces. Backwards is the other way. Is the dot the way it faces?
+  - S: So circle the word.
+- **youdo-3** (line): ★★ The bus moves 2 squares forwards. Draw a dot where it stops.
+  - M: Stand like the bus, facing the same way. Step forwards, then backwards.
+  - M: Put a counter on a paper track, where the bus is.
+  - M: Hop it 2 squares forwards, saying 1, 2.
+  - S: Find which way the bus faces. Forwards is the way it faces. Backwards is the other way.
+  - S: Put your finger on the bus. Hop 2 squares forwards, 1 square at a time. Do not count the square you start on.
+  - S: So draw a dot where it stops.
+- **exit-0** (pill): The car moves 3 squares. Circle the word. forwards backwards
+  - M: Stand like the car, facing the same way.
+  - M: Put a counter on a paper track like the picture, where the car is.
+  - M: Hop it to the end, saying 1, 2, 3 ... for each square.
+  - S: Put your finger on the car at the start. Which way does the car face?
+  - S: Forwards is the way the car faces. Backwards is the other way. Is the square where it stops the way it faces?
+  - S: So circle the word.
+- **youdo-2** (line): ★ The car moves forwards to the dot. How many squares? squares
+  - M: Put a counter on a paper track like the picture, where the car is.
+  - M: Hop it to the dot, saying 1, 2, 3 ... for each square.
+  - S: Put your finger on the car. Then find the dot.
+  - S: Hop from the car to the dot, 1 square at a time. Count the hops. Do not count the square you start on.
+  - S: So write the squares.
+- **youdo-4** (line): ★★ The bus moves 3 squares backwards. Draw a dot where it stops.
+  - M: Stand like the bus, facing the same way. Step forwards, then backwards.
+  - M: Put a counter on a paper track, where the bus is.
+  - M: Hop it 3 squares backwards, saying 1, 2, 3.
+  - S: Find which way the bus faces. Forwards is the way it faces. Backwards is the other way.
+  - S: Put your finger on the bus. Hop 3 squares backwards, 1 square at a time. Do not count the square you start on.
+  - S: So draw a dot where it stops.
+- **youdo-6** (line): ★★★ The car moves 4 squares forwards. Then it moves 1 square backwards. Draw a dot where it stops.
+  - M: Stand like the car, facing the same way. Step forwards, then backwards.
+  - M: Put a counter on a paper track, where the car is.
+  - M: Hop it 4 squares forwards, saying 1, 2, 3, 4.
+  - M: Then hop it 1 square backwards, saying 1.
+  - S: Find which way the car faces. Forwards is the way it faces. Backwards is the other way.
+  - S: Put your finger on the car. Hop 4 squares forwards, 1 square at a time. Do not count the square you start on.
+  - S: Then hop 1 square backwards, 1 square at a time. Do not count the square you start on.
+  - S: So draw a dot where it stops.
+- **exit-1** (line): The bus moves 2 squares forwards. Draw a dot where it stops.
+  - M: Stand like the bus, facing the same way. Step forwards, then backwards.
+  - M: Put a counter on a paper track, where the bus is.
+  - M: Hop it 2 squares forwards, saying 1, 2.
+  - S: Find which way the bus faces. Forwards is the way it faces. Backwards is the other way.
+  - S: Put your finger on the bus. Hop 2 squares forwards, 1 square at a time. Do not count the square you start on.
+  - S: So draw a dot where it stops.
+
+## k-describe-position-left-and-right
+- **ido-0** (full): The triangle is to the of the circle. Circle the word. left right
+  - M: Hold up your left hand. The thumb and first finger make an L: L for left.
+  - M: Use 2 toys: one for the circle and one for the triangle. Put them on the table like the picture.
+  - M: Point and say “The triangle is to the ... of the circle.”
+  - S: Put your finger on the circle. Look at the picture the way it is in front of you.
+  - S: Now look at the triangle. Left is the side of your left hand. Right is the side of your right hand. Which word fits the triangle?
+  - S: So circle the word.
+- **ido-1** (full): Move the star 3 squares to the right. Draw it.
+  - M: Put a counter on a paper track, where the star is.
+  - M: Hop it 3 squares right, saying 1, 2, 3.
+  - S: Put your finger on the star. Hop 3 squares right, 1 square at a time. Do not count the square you start on.
+  - S: So draw the star where it stops.
+- **wedo-0** (full): The heart is to the of the square. Circle the word. left right
+  - M: Hold up your left hand. The thumb and first finger make an L: L for left.
+  - M: Use 2 toys: one for the square and one for the heart. Put them on the table like the picture.
+  - M: Point and say “The heart is to the ... of the square.”
+  - S: Put your finger on the square. Look at the picture the way it is in front of you.
+  - S: Now look at the heart. Left is the side of your left hand. Right is the side of your right hand. Which word fits the heart?
+  - S: So circle the word.
+- **wedo-1** (line): Draw a circle to the left of the triangle.
+  - M: Put a block for the triangle on the table.
+  - M: Put a counter for the circle to the left of the block.
+  - S: Put your finger on the triangle.
+  - S: Left is the side of your left hand. Find the space to the left of the triangle for the circle.
+  - S: So draw the circle.
+- **wedo-2** (line): Move the square 2 squares to the left. Draw it.
+  - M: Put a counter on a paper track, where the square is.
+  - M: Hop it 2 squares left, saying 1, 2.
+  - S: Put your finger on the square. Hop 2 squares left, 1 square at a time. Do not count the square you start on.
+  - S: So draw the square where it stops.
+- **youdo-0** (line): ★ The star is to the of the circle. Circle the word. left right
+  - M: Hold up your left hand. The thumb and first finger make an L: L for left.
+  - M: Use 2 toys: one for the circle and one for the star. Put them on the table like the picture.
+  - M: Point and say “The star is to the ... of the circle.”
+  - S: Put your finger on the circle. Look at the picture the way it is in front of you.
+  - S: Now look at the star. Left is the side of your left hand. Right is the side of your right hand. Which word fits the star?
+  - S: So circle the word.
+- **youdo-1** (line): ★ The square is to the of the heart. Circle the word. left right
+  - M: Hold up your left hand. The thumb and first finger make an L: L for left.
+  - M: Use 2 toys: one for the heart and one for the square. Put them on the table like the picture.
+  - M: Point and say “The square is to the ... of the heart.”
+  - S: Put your finger on the heart. Look at the picture the way it is in front of you.
+  - S: Now look at the square. Left is the side of your left hand. Right is the side of your right hand. Which word fits the square?
+  - S: So circle the word.
+- **youdo-3** (line): ★★ Move the circle 4 squares to the right. Draw it.
+  - M: Put a counter on a paper track, where the circle is.
+  - M: Hop it 4 squares right, saying 1, 2, 3, 4.
+  - S: Put your finger on the circle. Hop 4 squares right, 1 square at a time. Do not count the square you start on.
+  - S: So draw the circle where it stops.
+- **exit-0** (pill): The circle is to the of the square. Circle the word. left right
+  - M: Hold up your left hand. The thumb and first finger make an L: L for left.
+  - M: Use 2 toys: one for the square and one for the circle. Put them on the table like the picture.
+  - M: Point and say “The circle is to the ... of the square.”
+  - S: Put your finger on the square. Look at the picture the way it is in front of you.
+  - S: Now look at the circle. Left is the side of your left hand. Right is the side of your right hand. Which word fits the circle?
+  - S: So circle the word.
+- **youdo-2** (line): ★ Draw a square to the right of the star.
+  - M: Put a block for the star on the table.
+  - M: Put a counter for the square to the right of the block.
+  - S: Put your finger on the star.
+  - S: Right is the side of your right hand. Find the space to the right of the star for the square.
+  - S: So draw the square.
+- **youdo-4** (line): ★★ Move the triangle 3 squares to the left. Draw it.
+  - M: Put a counter on a paper track, where the triangle is.
+  - M: Hop it 3 squares left, saying 1, 2, 3.
+  - S: Put your finger on the triangle. Hop 3 squares left, 1 square at a time. Do not count the square you start on.
+  - S: So draw the triangle where it stops.
+- **youdo-5** (line): ★★ The heart moves to the dot. How many squares does it move to the right? squares
+  - M: Put a counter on a paper track like the picture, where the heart is.
+  - M: Hop it to the dot, saying 1, 2, 3 ... for each square.
+  - S: Put your finger on the heart. Then find the dot.
+  - S: Hop from the heart to the dot, 1 square at a time. Count the hops. Do not count the square you start on.
+  - S: So write the squares.
+- **youdo-6** (line): ★★★ Move the star 3 squares to the right. Then move it 1 square to the left. Draw where it stops.
+  - M: Put a counter on a paper track, where the star is.
+  - M: Hop it 3 squares right, saying 1, 2, 3.
+  - M: Then hop it 1 square left, saying 1.
+  - S: Put your finger on the star. Hop 3 squares right, 1 square at a time. Do not count the square you start on.
+  - S: Then hop 1 square left, 1 square at a time. Do not count the square you start on.
+  - S: So draw the star where it stops.
+- **youdo-7** (line): ★★★ Circle all the shapes to the right of the heart.
+  - M: Hold up your left hand. The thumb and first finger make an L: L for left.
+  - M: Put toys in a row like the picture. Point to the heart, then to its right.
+  - S: Put your finger on the heart. Look at the picture the way it is in front of you.
+  - S: Right is the side of your right hand. Look at every shape on that side of the heart.
+  - S: So circle all the shapes.
+- **exit-1** (line): Move the triangle 2 squares to the right. Draw it.
+  - M: Put a counter on a paper track, where the triangle is.
+  - M: Hop it 2 squares right, saying 1, 2.
+  - S: Put your finger on the triangle. Hop 2 squares right, 1 square at a time. Do not count the square you start on.
+  - S: So draw the triangle where it stops.
+
+## k-describe-turns
+- **pre-2** (quick): Does the arrow point up or down?
+  - S: Look at the tip of the arrow. Up is to the top of the page. Down is to the bottom.
+- **ido-0** (full): Look at the start and the end. Circle the turn. quarter turn half turn
+  - M: Fold a paper circle in half, then in half again. Open it: 4 quarters. Each quarter is a quarter turn.
+  - M: Put a pencil on the circle like the arrow at the start. Turn it to the end, one quarter at a time.
+  - S: The gray arrow is the start. The red arrow is the end. The dashed lines cut the circle into 4 quarters.
+  - S: Follow the blue arrow from the start to the end. Count the quarters it goes round.
+  - S: So circle the turn.
+- **ido-1** (full): Look at the start and the end. Circle the turn. quarter turn half turn
+  - M: Fold a paper circle in half, then in half again. Open it: 4 quarters. Each quarter is a quarter turn.
+  - M: Put a pencil on the circle like the arrow at the start. Turn it to the end, one quarter at a time.
+  - S: The gray arrow is the start. The red arrow is the end. The dashed lines cut the circle into 4 quarters.
+  - S: Follow the blue arrow from the start to the end. Count the quarters it goes round.
+  - S: So circle the turn.
+- **wedo-0** (full): Circle the turn. quarter turn three-quarter turn
+  - M: Fold a paper circle in half, then in half again. Open it: 4 quarters. Each quarter is a quarter turn.
+  - M: Put a pencil on the circle like the arrow at the start. Turn it to the end, one quarter at a time.
+  - S: The gray arrow is the start. The red arrow is the end. The dashed lines cut the circle into 4 quarters.
+  - S: Follow the blue arrow from the start to the end. Count the quarters it goes round.
+  - S: So circle the turn.
+- **wedo-1** (line): Circle the turn. half turn full turn
+  - M: Fold a paper circle in half, then in half again. Open it: 4 quarters. Each quarter is a quarter turn.
+  - M: Put a pencil on the circle like the arrow at the start. Turn it to the end, one quarter at a time.
+  - S: The gray arrow is the start. The red arrow is the end. The dashed lines cut the circle into 4 quarters.
+  - S: Follow the blue arrow from the start to the end. Count the quarters it goes round.
+  - S: So circle the turn.
+- **wedo-2** (line): The arrow turns. What turn is it? a) quarter turnb) half turnc) full turn
+  - M: Fold a paper circle in half, then in half again. Open it: 4 quarters. Each quarter is a quarter turn.
+  - M: Put a pencil on the circle like the arrow at the start. Turn it to the end, one quarter at a time.
+  - S: Look at the start and the end of the turn. The dashed lines cut a full turn into 4 quarter turns.
+  - S: Turn your pencil from the start to the end, one quarter turn at a time. Count the quarter turns.
+  - S: So circle the turn.
+- **wedo-3** (line): The arrow makes a quarter turn clockwise. Draw the end arrow.
+  - M: Fold a paper circle into 4 quarters. Put a pencil on it like the picture at the start.
+  - M: Make a quarter turn clockwise with the pencil, one quarter at a time.
+  - S: Lay your pencil on the arrow in the picture, pointing the same way. Clockwise is the way clock hands go.
+  - S: Turn the pencil 1 quarter turn clockwise.
+  - S: So draw the arrow after.
+- **youdo-0** (line): ★ Circle the turn. quarter turn half turn
+  - M: Fold a paper circle in half, then in half again. Open it: 4 quarters. Each quarter is a quarter turn.
+  - M: Put a pencil on the circle like the arrow at the start. Turn it to the end, one quarter at a time.
+  - S: The gray arrow is the start. The red arrow is the end. The dashed lines cut the circle into 4 quarters.
+  - S: Follow the blue arrow from the start to the end. Count the quarters it goes round.
+  - S: So circle the turn.
+- **youdo-1** (line): ★ Circle the turn. quarter turn half turn
+  - M: Fold a paper circle in half, then in half again. Open it: 4 quarters. Each quarter is a quarter turn.
+  - M: Put a pencil on the circle like the arrow at the start. Turn it to the end, one quarter at a time.
+  - S: The gray arrow is the start. The red arrow is the end. The dashed lines cut the circle into 4 quarters.
+  - S: Follow the blue arrow from the start to the end. Count the quarters it goes round.
+  - S: So circle the turn.
+- **youdo-2** (line): ★ Circle the turn. half turn full turn
+  - M: Fold a paper circle in half, then in half again. Open it: 4 quarters. Each quarter is a quarter turn.
+  - M: Put a pencil on the circle like the arrow at the start. Turn it to the end, one quarter at a time.
+  - S: The gray arrow is the start. The red arrow is the end. The dashed lines cut the circle into 4 quarters.
+  - S: Follow the blue arrow from the start to the end. Count the quarters it goes round.
+  - S: So circle the turn.
+- **youdo-3** (line): ★★ What turn is it? a) quarter turnb) half turnc) three-quarter turn
+  - M: Fold a paper circle in half, then in half again. Open it: 4 quarters. Each quarter is a quarter turn.
+  - M: Put a pencil on the circle like the arrow at the start. Turn it to the end, one quarter at a time.
+  - S: The gray arrow is the start. The red arrow is the end. The dashed lines cut the circle into 4 quarters.
+  - S: Follow the blue arrow from the start to the end. Count the quarters it goes round.
+  - S: So circle the turn.
+- **exit-0** (pill): The arrow turns. What turn is it? a) quarter turnb) half turnc) full turn
+  - M: Fold a paper circle in half, then in half again. Open it: 4 quarters. Each quarter is a quarter turn.
+  - M: Put a pencil on the circle like the arrow at the start. Turn it to the end, one quarter at a time.
+  - S: Look at the start and the end of the turn. The dashed lines cut a full turn into 4 quarter turns.
+  - S: Turn your pencil from the start to the end, one quarter turn at a time. Count the quarter turns.
+  - S: So circle the turn.
+- **youdo-4** (line): ★★ The arrow turns. What turn is it? a) quarter turnb) half turnc) full turn
+  - M: Fold a paper circle in half, then in half again. Open it: 4 quarters. Each quarter is a quarter turn.
+  - M: Put a pencil on the circle like the arrow at the start. Turn it to the end, one quarter at a time.
+  - S: Look at the start and the end of the turn. The dashed lines cut a full turn into 4 quarter turns.
+  - S: Turn your pencil from the start to the end, one quarter turn at a time. Count the quarter turns.
+  - S: So circle the turn.
+- **youdo-5** (line): ★★ The arrow makes a half turn. Draw the end arrow.
+  - M: Fold a paper circle into 4 quarters. Put a pencil on it like the picture at the start.
+  - M: Make a half turn with the pencil, one quarter at a time.
+  - S: Lay your pencil on the arrow in the picture, pointing the same way.
+  - S: A half turn is 2 quarter turns. Turn the pencil 2 quarter turns, one at a time.
+  - S: So draw the arrow after.
+- **exit-1** (line): Complete the sentence. Circle the turn. This is a quarter turn half turn.
+  - M: Fold a paper circle in half, then in half again. Open it: 4 quarters. Each quarter is a quarter turn.
+  - M: Put a pencil on the circle like the arrow at the start. Turn it to the end, one quarter at a time.
+  - S: The gray arrow is the start. The red arrow is the end. The dashed lines cut the circle into 4 quarters.
+  - S: Follow the blue arrow from the start to the end. Count the quarters it goes round.
+  - S: So complete the sentence.
+
+## k-partition-into-tens-and-ones
+- **warm-2** (quick): PositionIs it a quarter turn or a half turn?
+  - S: Start at the gray arrow. Follow the blue arrow to the red arrow. Count the quarters it goes round.
+
+## k-tell-the-time-to-the-half-hour
+- **warm-1** (quick): PositionIs it a quarter turn or a half turn?
+  - S: Start at the gray arrow. Follow the blue arrow to the red arrow. Count the quarters it goes round.
+
+## g1-describe-movement
+- **pre-0** (quick): The circle is to the left or right of the square?
+  - S: Find the square. Then look at the circle. Left is the side of your left hand. Right is the side of your right hand.
+- **pre-2** (quick): Does the arrow point up or down?
+  - S: Look at the tip of the arrow. Up is to the top of the page. Down is to the bottom.
+- **ido-0** (full): The counter moves to the star. Write the squares. Circle the direction. squares left right
+  - M: Put a counter on a paper track like the picture, where the counter is.
+  - M: Hop it to the star, saying 1, 2, 3 ... for each square.
+  - S: Put your finger on the counter. Then find the star.
+  - S: Is the star to the left, to the right, up or down from the counter?
+  - S: Hop from the counter to the star, 1 square at a time. Count the hops. Do not count the square you start on.
+  - S: So circle the direction and write the squares.
+- **ido-1** (full): The counter faces up. It moves 2 squares forwards. Draw a dot where it stops.
+  - M: Put a counter on a paper track, where the counter is.
+  - M: Hop it 2 squares forwards, saying 1, 2.
+  - S: The counter faces up. Forwards is the way it faces. Backwards is the other way.
+  - S: Put your finger on the counter. Hop 2 squares forwards (up on the page), 1 square at a time. Do not count the square you start on.
+  - S: So draw a dot where it stops.
+- **wedo-0** (full): The counter moves to the star. Write the squares. Circle the direction. squares up down
+  - M: Put a counter on a paper grid like the picture, where the counter is.
+  - M: Hop it to the star, saying 1, 2, 3 ... for each square.
+  - S: Put your finger on the counter. Then find the star.
+  - S: Is the star to the left, to the right, up or down from the counter?
+  - S: Hop from the counter to the star, 1 square at a time. Count the hops. Do not count the square you start on.
+  - S: So circle the direction and write the squares.
+- **wedo-1** (line): The counter faces left. It moves 3 squares forwards. Draw a dot where it stops.
+  - M: Put a counter on a paper track, where the counter is.
+  - M: Hop it 3 squares forwards, saying 1, 2, 3.
+  - S: The counter faces left. Forwards is the way it faces. Backwards is the other way.
+  - S: Put your finger on the counter. Hop 3 squares forwards (left on the page), 1 square at a time. Do not count the square you start on.
+  - S: So draw a dot where it stops.
+- **wedo-3** (line): The counter moves to the star. Complete the moves. squares right squares up
+  - M: Put a counter on a paper grid like the picture, where the counter is.
+  - M: Hop it to the star, saying 1, 2, 3 ... for each square.
+  - S: Put your finger on the counter. Then find the star.
+  - S: Hop from the counter to the star. Count the squares right first. Then count the squares up.
+  - S: So write the 2 numbers.
+- **youdo-0** (line): ★The counter moves to the star. Circle the direction.
+  - M: Put a counter on a paper track like the picture, where the counter is.
+  - M: Hop it to the star, saying 1, 2, 3 ... for each square.
+  - S: Put your finger on the counter. Then find the star.
+  - S: Is the star to the left, to the right, up or down from the counter?
+  - S: So circle the direction.
+- **youdo-1** (line): ★The counter moves to the star. How many squares down?
+  - M: Put a counter on a paper track like the picture, where the counter is.
+  - M: Hop it to the star, saying 1, 2, 3 ... for each square.
+  - S: Put your finger on the counter. Then find the star.
+  - S: Hop from the counter to the star, 1 square at a time. Count the hops. Do not count the square you start on.
+  - S: So write the squares.
+- **youdo-2** (line): ★Move the counter 2 squares to the left. Draw a dot where it stops.
+  - M: Put a counter on a paper track, where the counter is.
+  - M: Hop it 2 squares left, saying 1, 2.
+  - S: Put your finger on the counter. Hop 2 squares left, 1 square at a time. Do not count the square you start on.
+  - S: So draw a dot where it stops.
+- **youdo-3** (line): ★★The counter faces right. It moves 3 squares forwards. Draw a dot where it stops.
+  - M: Put a counter on a paper track, where the counter is.
+  - M: Hop it 3 squares forwards, saying 1, 2, 3.
+  - S: The counter faces right. Forwards is the way it faces. Backwards is the other way.
+  - S: Put your finger on the counter. Hop 3 squares forwards (right on the page), 1 square at a time. Do not count the square you start on.
+  - S: So draw a dot where it stops.
+- **exit-0** (pill): The counter moves 2 squares to the left and 1 square up. Draw a dot where it stops.
+  - M: Put a counter on a paper grid, where the counter is.
+  - M: Hop it 2 squares left, saying 1, 2.
+  - M: Then hop it 1 square up, saying 1.
+  - S: Put your finger on the counter. Hop 2 squares left, 1 square at a time. Do not count the square you start on.
+  - S: Then hop 1 square up, 1 square at a time. Do not count the square you start on.
+  - S: So draw a dot where it stops.
+- **youdo-4** (line): ★★ The counter faces left. It moves 2 squares backwards. Draw a dot where it stops.
+  - M: Put a counter on a paper track, where the counter is.
+  - M: Hop it 2 squares backwards, saying 1, 2.
+  - S: The counter faces left. Forwards is the way it faces. Backwards is the other way.
+  - S: Put your finger on the counter. Hop 2 squares backwards (right on the page), 1 square at a time. Do not count the square you start on.
+  - S: So draw a dot where it stops.
+- **youdo-5** (line): ★★ The counter moves to the star. Complete the moves. squares up squares right
+  - M: Put a counter on a paper grid like the picture, where the counter is.
+  - M: Hop it to the star, saying 1, 2, 3 ... for each square.
+  - S: Put your finger on the counter. Then find the star.
+  - S: Hop from the counter to the star. Count the squares up first. Then count the squares right.
+  - S: So write the 2 numbers.
+- **youdo-7** (line): ★★★ Move the counter 1 square up. Then move it 3 squares to the right. Draw a dot where it stops.
+  - M: Put a counter on a paper grid, where the counter is.
+  - M: Hop it 1 square up, saying 1.
+  - M: Then hop it 3 squares right, saying 1, 2, 3.
+  - S: Put your finger on the counter. Hop 1 square up, 1 square at a time. Do not count the square you start on.
+  - S: Then hop 3 squares right, 1 square at a time. Do not count the square you start on.
+  - S: So draw a dot where it stops.
+
+## g1-describe-movement-and-turns
+- **warm-1** (quick): PositionIs the star left of or right of the tree?
+  - S: Find the tree. Then look at the star. Left is the side of your left hand. Right is the side of your right hand.
+- **warm-3** (quick): TurnsThe arrow turns from up to down. Quarter, half or full turn?
+  - S: The gray arrow points up: the start. The red arrow points down: the end. Go round the circle the short way from the start to the end. Count the quarters.
+- **pre-0** (quick): How many squares does the token move?
+  - S: Put your finger on the token. Hop to the end, 1 square at a time. Count the hops.
+- **pre-1** (quick): The arrow turns clockwise from up to right. Is it a quarter turn or a half turn?
+  - S: The gray arrow points up: the start. The red arrow points right: the end. It turns clockwise, the way clock hands go. Go round the circle clockwise from the start to the end. Count the quarters.
+- **wedo-0** (full): The token faces up. It moves 1 square down. Circle the word. It moves 1 square: forwardsbackwards
+  - M: Stand up and face the same way as the token: up.
+  - M: Step down. Did you walk the way you face?
+  - S: The token faces up. Forwards is the way it faces. Backwards is the other way.
+  - S: It moves down. Is that the way it faces?
+  - S: So circle the word.
+- **wedo-1** (line): The token does a quarter turn clockwise. Circle the same turn. turn leftturn right
+  - M: Stand up, facing a clock on the wall.
+  - M: Make a quarter turn clockwise.
+  - S: Clockwise is the way clock hands go. Counterclockwise is the other way.
+  - S: Stand up. Make a quarter turn clockwise. Do you turn to the side of your left hand or your right hand?
+  - S: So circle the word.
+- **youdo-0** (line): ★ How many squares does the token move forwards? It moves squares forwards.
+  - M: Put a counter on a paper track like the picture, where the token is.
+  - M: Hop it to the end, saying 1, 2, 3 ... for each square.
+  - S: Put your finger on the token at the start.
+  - S: Hop from the token to the square where it stops, 1 square at a time. Count the hops. Do not count the square you start on.
+  - S: So write the squares.
+- **exit-0** (pill): A left turn is the same as a quarter turn . Circle the word. clockwisecounterclockwise
+  - M: Stand up, facing a clock on the wall.
+  - M: Turn left.
+  - S: Clockwise is the way clock hands go. Counterclockwise is the other way.
+  - S: Stand up. Turn left: a quarter turn to the side of your left hand. Is that the way clock hands go, or the other way?
+  - S: So circle the word.
+- **youdo-1** (line): ★ The token faces up. It turns right. Circle the token after.
+  - M: Stand up. Point your arm up.
+  - M: Turn right, a quarter turn.
+  - S: The token starts facing up. The dashed lines cut the circle into 4 quarters.
+  - S: A right turn is a quarter turn clockwise, the way clock hands go. Move 1 quarter.
+  - S: So circle the token after.
+- **youdo-2** (line): ★ The token faces left. It moves to the right. Circle the word. It moves: forwardsbackwards
+  - M: Stand up and face the same way as the token: left.
+  - M: Step right. Did you walk the way you face?
+  - S: The token faces left. Forwards is the way it faces. Backwards is the other way.
+  - S: It moves right. Is that the way it faces?
+  - S: So circle the word.
+
+## g1-describe-turns
+- **pre-1** (quick): Is the pencil left of or right of the lollipop?
+  - S: Find the lollipop. Then look at the pencil. Left is the side of your left hand. Right is the side of your right hand.
+- **ido-0** (full): The arrow turns all the way round. Circle the turn. It is a turn. fullhalfquarter
+  - M: Fold a paper circle in half, then in half again. Open it: 4 quarters. Each quarter is a quarter turn.
+  - M: Put a pencil on the circle like the arrow at the start. Turn it to the end, one quarter at a time.
+  - S: Look at the start and the end of the turn. The dashed lines cut a full turn into 4 quarter turns.
+  - S: Turn your pencil from the start to the end, one quarter turn at a time. Count the quarter turns.
+  - S: So circle the turn.
+- **wedo-0** (full): The arrow does a half turn. Draw the arrow after.
+  - M: Fold a paper circle into 4 quarters. Put a pencil on it like the picture at the start.
+  - M: Make a half turn with the pencil, one quarter at a time.
+  - S: Lay your pencil on the arrow in the picture, pointing the same way.
+  - S: A half turn is 2 quarter turns. Turn the pencil 2 quarter turns, one at a time.
+  - S: So draw the arrow after.
+- **wedo-1** (line): Complete the sentence. half turn counterclockwisequarter turn counterclockwise
+  - M: Fold a paper circle in half, then in half again. Open it: 4 quarters. Each quarter is a quarter turn.
+  - M: Put a pencil on the circle like the arrow at the start. Turn it to the end, one quarter at a time.
+  - S: Look at the start and the end of the turn. The dashed lines cut a full turn into 4 quarter turns.
+  - S: Turn your pencil from the start to the end, one quarter turn at a time. Count the quarter turns.
+  - S: Clockwise is the way clock hands go. Counterclockwise is the other way. Which way does it turn?
+  - S: So complete the sentence.
+- **wedo-2** (line): The pencil does a quarter turn clockwise. Draw the pencil after.
+  - M: Fold a paper circle into 4 quarters. Put a pencil on it like the picture at the start.
+  - M: Make a quarter turn clockwise with the pencil, one quarter at a time.
+  - S: Lay your own pencil on the pencil in the picture, pointing the same way. Clockwise is the way clock hands go.
+  - S: Turn the pencil 1 quarter turn clockwise.
+  - S: So draw the pencil after.
+- **youdo-0** (line): ★Circle the turn.
+  - M: Fold a paper circle in half, then in half again. Open it: 4 quarters. Each quarter is a quarter turn.
+  - M: Put a pencil on the circle like the arrow at the start. Turn it to the end, one quarter at a time.
+  - S: Look at the start and the end of the turn. The dashed lines cut a full turn into 4 quarter turns.
+  - S: Turn your pencil from the start to the end, one quarter turn at a time. Count the quarter turns.
+  - S: So circle the turn.
+- **youdo-1** (line): ★Circle the way it turns.
+  - M: Fold a paper circle in half, then in half again. Open it: 4 quarters. Each quarter is a quarter turn.
+  - M: Put a pencil on the circle like the arrow at the start. Turn it to the end, one quarter at a time.
+  - S: Look at the start and the end of the turn. The dashed lines cut a full turn into 4 quarter turns.
+  - S: Clockwise is the way clock hands go. Counterclockwise is the other way. Which way does it turn?
+  - S: So circle the direction.
+- **youdo-2** (line): ★The arrow does a full turn. Draw the arrow after.
+  - M: Fold a paper circle into 4 quarters. Put a pencil on it like the picture at the start.
+  - M: Make a full turn with the pencil, one quarter at a time.
+  - S: Lay your pencil on the arrow in the picture, pointing the same way.
+  - S: A full turn is 4 quarter turns: all the way round. Turn the pencil 4 quarter turns.
+  - S: So draw the arrow after.
+- **exit-0** (pill): The arrow points up. It does a half turn. Circle the arrow after. ABCD
+  - M: Stand up. Point your arm up.
+  - M: Make a half turn, one quarter turn at a time.
+  - S: The arrow starts facing up. The dashed lines cut the circle into 4 quarters.
+  - S: A half turn is 2 quarter turns, either way. Move 2 quarters, one at a time.
+  - S: So circle the arrow after.
+- **youdo-4** (line): ★★ The pencil does a half turn counterclockwise. Draw the pencil after.
+  - M: Fold a paper circle into 4 quarters. Put a pencil on it like the picture at the start.
+  - M: Make a half turn counterclockwise with the pencil, one quarter at a time.
+  - S: Lay your own pencil on the pencil in the picture, pointing the same way. Counterclockwise is the other way from clock hands.
+  - S: A half turn is 2 quarter turns. Turn the pencil 2 quarter turns counterclockwise, one at a time.
+  - S: So draw the pencil after.
+- **youdo-5** (line): ★★ The arrow points right. It does a quarter turn clockwise. Circle the arrow after. A B C D
+  - M: Stand up. Point your arm right.
+  - M: Make a quarter turn clockwise, one quarter turn at a time.
+  - S: The arrow starts facing right. The dashed lines cut the circle into 4 quarters.
+  - S: A quarter turn clockwise goes the way clock hands go. Move 1 quarter.
+  - S: So circle the arrow after.
+
+## g1-language-of-position
+- **pre-1** (quick): Is the cat on or under the table?
+  - S: Find the table. Then look at the cat. On means on top, touching it. Under means lower down, below it.
+- **ido-0** (full): Circle the shape to the left of the square. A B C D
+  - M: Hold up your left hand. The thumb and first finger make an L: L for left.
+  - M: Put toys in a row like the picture. Point to the square, then to its left.
+  - S: Put your finger on the square. Look at the picture the way it is in front of you.
+  - S: Left is the side of your left hand. Look at the shape on that side of the square.
+  - S: So circle the shape.
+- **ido-1** (full): Circle the word. The triangle is above below the square.
+  - M: Use 2 toys: one for the square and one for the triangle. Put them on the table like the picture.
+  - M: Point and say “The triangle is ... the square.”
+  - S: Put your finger on the square.
+  - S: Now look at the triangle. Above means higher up. Below means lower down. Which word fits the triangle?
+  - S: So circle the word.
+- **ido-2** (full): Circle 2 words. The car is between the and the . cup car bucket
+  - M: Put 3 toys in a row like the picture.
+  - M: Point to the car. Touch the toy on each side of it.
+  - S: Put your finger on the car.
+  - S: Between means in the middle, with one thing on each side. Look at the thing on each side of the car.
+  - S: So circle the 2 words.
+- **wedo-0** (full): Circle the animal to the right of the frog. dog cat
+  - M: Hold up your left hand. The thumb and first finger make an L: L for left.
+  - M: Put toys in a row like the picture. Point to the frog, then to its right.
+  - S: Put your finger on the frog. Look at the picture the way it is in front of you.
+  - S: Right is the side of your right hand. Look at the animal on that side of the frog.
+  - S: So circle the animal.
+- **wedo-1** (line): Circle the word. The book is above below the ball.
+  - M: Use 2 toys: one for the ball and one for the book. Put them on the table like the picture.
+  - M: Point and say “The book is ... the ball.”
+  - S: Put your finger on the ball.
+  - S: Now look at the book. Above means higher up. Below means lower down. Which word fits the book?
+  - S: So circle the word.
+- **wedo-3** (line): Draw a star above the ball.
+  - M: Put a block for the ball on the table.
+  - M: Put a counter for the star above the block.
+  - S: Put your finger on the ball.
+  - S: Above means higher up. Find the space above the ball for the star.
+  - S: So draw the star.
+- **youdo-0** (line): ★Circle the thing to the left of the ball.
+  - M: Hold up your left hand. The thumb and first finger make an L: L for left.
+  - M: Put toys in a row like the picture. Point to the ball, then to its left.
+  - S: Put your finger on the ball. Look at the picture the way it is in front of you.
+  - S: Left is the side of your left hand. Look at the thing on that side of the ball.
+  - S: So circle the thing.
+- **youdo-2** (line): ★ Circle the animal between the cat and the frog. cat bird frog
+  - M: Put 3 toys in a row like the picture.
+  - M: Put your hands on the cat and the frog. Look at the toy between your hands.
+  - S: Put one finger on the cat and one finger on the frog.
+  - S: Between means in the middle, with one thing on each side. Look at the animal in the middle of your fingers.
+  - S: So circle the animal.
+- **youdo-4** (line): ★★ Look at the cat. Circle the word. The cat is below behind the table.
+  - M: Use 2 toys: one for the table and one for the cat. Put them on the table like the picture.
+  - M: Point and say “The cat is ... the table.”
+  - S: Put your finger on the table.
+  - S: Now look at the cat. Below means lower down. Behind means at the back, partly hidden. Which word fits the cat?
+  - S: So circle the word.
+- **youdo-5** (line): ★★ Draw a circle to the right of the car.
+  - M: Put a block for the car on the table.
+  - M: Put a counter for the circle to the right of the block.
+  - S: Put your finger on the car.
+  - S: Right is the side of your right hand. Find the space to the right of the car for the circle.
+  - S: So draw the circle.
+- **youdo-7** (line): ★★★ Find the shape. It is to the right of the circle. It is to the left of the star. ABCDE
+  - M: Put shape cards in a row like the picture.
+  - M: Put one hand to the right of the circle and one hand to the left of the star.
+  - S: Put your finger on the circle. The shape is on its right side.
+  - S: Now find the star. The shape is on its left side too. Look between them.
+  - S: So circle the letter of the shape.
+- **exit-1** (line): Circle 2 words. The ball is between the and the . book ball can
+  - M: Put 3 toys in a row like the picture.
+  - M: Point to the ball. Touch the toy on each side of it.
+  - S: Put your finger on the ball.
+  - S: Between means in the middle, with one thing on each side. Look at the thing on each side of the ball.
+  - S: So circle the 2 words.
+
+## g1-o-clock-and-half-past
+- **warm-2** (quick): PositionIs it a turn clockwise or counterclockwise?
+  - S: Follow the blue arrow from the gray arrow to the red arrow. Is that the way clock hands go, or the other way?
+
+## g1-shape-patterns-with-turns
+- **ido-0** (full): Draw the next shape. Complete the sentence. The arrow makes a turn clockwise each time.
+  - M: Cut out a paper shape like shape 1. Lay it on shape 1.
+  - M: Turn it, one quarter turn at a time, until it matches shape 2.
+  - S: Look at shape 1 and shape 2. Put a pencil on shape 1, pointing the same way. Turn it to match shape 2. Count the quarter turns.
+  - S: Check shape 2 to shape 3. It is the same turn each time.
+  - S: Turn the last shape the same turn once more.
+  - S: So draw the next shape and complete the sentence.
+- **wedo-0** (full): Draw the next shape. Circle the turn. quarter half three-quarter
+  - M: Cut out a paper shape like shape 1. Lay it on shape 1.
+  - M: Turn it, one quarter turn at a time, until it matches shape 2.
+  - S: Look at shape 1 and shape 2. Put a pencil on shape 1, pointing the same way. Turn it to match shape 2. Count the quarter turns.
+  - S: Check shape 2 to shape 3. It is the same turn each time.
+  - S: Turn the last shape the same turn once more.
+  - S: So draw the next shape and circle the turn.
+- **wedo-2** (line): Complete the sentence. The flag makes a turn each time.
+  - M: Cut out a paper shape like shape 1. Lay it on shape 1.
+  - M: Turn it, one quarter turn at a time, until it matches shape 2.
+  - S: Look at shape 1 and shape 2. Put a pencil on shape 1, pointing the same way. Turn it to match shape 2. Count the quarter turns.
+  - S: Clockwise is the way clock hands go. Counterclockwise is the other way. Which way did the pencil turn?
+  - S: Check shape 2 to shape 3. It is the same turn each time.
+  - S: So complete the sentence.
+- **wedo-3** (line): Draw the next 2 shapes. The triangles turn. The arrows turn.
+  - M: Cut out a paper shape like shape 1. Lay it on shape 1.
+  - M: Turn it, one quarter turn at a time, until it matches shape 2.
+  - S: Look at shape 1 and shape 2. Put a pencil on shape 1, pointing the same way. Turn it to match shape 2. Count the quarter turns.
+  - S: Check shape 2 to shape 3. It is the same turn each time.
+  - S: Turn the last shape the same turn once more, then once more again.
+  - S: So draw the next 2 shapes.
+- **youdo-0** (line): ★ Draw the next shape.
+  - M: Cut out a paper shape like shape 1. Lay it on shape 1.
+  - M: Turn it, one quarter turn at a time, until it matches shape 2.
+  - S: Look at shape 1 and shape 2. Put a pencil on shape 1, pointing the same way. Turn it to match shape 2. Count the quarter turns.
+  - S: Check shape 2 to shape 3. It is the same turn each time.
+  - S: Turn the last shape the same turn once more.
+  - S: So draw the next shape.
+- **youdo-3** (line): ★★ Complete the sentence. The triangle makes a turn each time.
+  - M: Cut out a paper shape like shape 1. Lay it on shape 1.
+  - M: Turn it, one quarter turn at a time, until it matches shape 2.
+  - S: Look at shape 1 and shape 2. Put a pencil on shape 1, pointing the same way. Turn it to match shape 2. Count the quarter turns.
+  - S: Clockwise is the way clock hands go. Counterclockwise is the other way. Which way did the pencil turn?
+  - S: Check shape 2 to shape 3. It is the same turn each time.
+  - S: So complete the sentence.
+- **exit-0** (pill): Draw the next shape. Complete the sentence. The shape makes a turn counterclockwise each time.
+  - M: Cut out a paper shape like shape 1. Lay it on shape 1.
+  - M: Turn it, one quarter turn at a time, until it matches shape 2.
+  - S: Look at shape 1 and shape 2. Put a pencil on shape 1, pointing the same way. Turn it to match shape 2. Count the quarter turns.
+  - S: Check shape 2 to shape 3. It is the same turn each time.
+  - S: Turn the last shape the same turn once more.
+  - S: So draw the next shape and complete the sentence.
+- **youdo-2** (line): ★ Circle the turn. quarter turn half turn
+  - M: Fold a paper circle in half, then in half again. Open it: 4 quarters. Each quarter is a quarter turn.
+  - M: Put a pencil on the circle like the arrow at the start. Turn it to the end, one quarter at a time.
+  - S: Look at the start and the end of the turn. The dashed lines cut a full turn into 4 quarter turns.
+  - S: Turn your pencil from the start to the end, one quarter turn at a time. Count the quarter turns.
+  - S: So circle the turn.
+- **youdo-4** (line): ★★ Draw the next 2 shapes.
+  - M: Cut out a paper shape like shape 1. Lay it on shape 1.
+  - M: Turn it, one quarter turn at a time, until it matches shape 2.
+  - S: Look at shape 1 and shape 2. Put a pencil on shape 1, pointing the same way. Turn it to match shape 2. Count the quarter turns.
+  - S: Check shape 2 to shape 3. It is the same turn each time.
+  - S: Turn the last shape the same turn once more, then once more again.
+  - S: So draw the next 2 shapes.
+
+## g2-turns-and-angles
+- **ido-0** (full): The arrow turns from N to E. Circle the turn. a) quarter turn clockwiseb) quarter turn counterclockwisec) half turn clockwise
+  - M: Fold a paper circle into 4 quarters. Put a pencil on it like the gray arrow.
+  - M: Turn the pencil to the red arrow, one quarter at a time. Count.
+  - S: The gray arrow points N: the start. The red arrow points E: the end.
+  - S: Go round the circle the short way from the start to the end. Count the quarters.
+  - S: Which way did you go: the way clock hands go (clockwise), or the other way?
+  - S: So circle the turn.
+- **ido-1** (full): Ali faces N. Ali makes a quarter turn counterclockwise. Circle where Ali faces now. a) Ali faces E nowb) Ali faces W nowc) Ali faces S now
+  - M: Put N, E, S and W cards on the floor around you. Stand up and face N.
+  - M: Make a quarter turn counterclockwise, one quarter turn at a time.
+  - S: Ali starts facing N. Each quarter turn moves 1 letter round the circle.
+  - S: A quarter turn counterclockwise goes the other way from clock hands. Move 1 letter.
+  - S: So circle where Ali faces now.
+- **wedo-0** (full): The arrow faces N. It makes a half turn clockwise. Circle where it faces now. NESW
+  - M: Put N, E, S and W cards on the floor around you. Stand up and face N.
+  - M: Make a half turn clockwise, one quarter turn at a time.
+  - S: The arrow starts facing N. Each quarter turn moves 1 letter round the circle.
+  - S: A half turn is 2 quarter turns, clockwise, the way clock hands go. Move 2 letters, one at a time.
+  - S: So circle where the arrow faces now.
+- **wedo-1** (line): The minute hand turns from 12 to 3. Circle the turn. a) quarter turn clockwiseb) quarter turn counterclockwisec) half turn clockwise
+  - M: Use a clock with hands that move. Put the minute hand on 12.
+  - M: Turn it to 3, a quarter of the clock at a time. Count the quarters.
+  - S: The minute hand starts at 12 and stops at 3. The clock has 4 quarters: 12 to 3, 3 to 6, 6 to 9 and 9 to 12.
+  - S: Count the quarters the hand turns.
+  - S: Clock hands always turn clockwise.
+  - S: So circle the turn.
+- **youdo-0** (line): ★ Circle the turn. a) quarter turn clockwiseb) quarter turn counterclockwisec) half turn clockwise
+  - M: Fold a paper circle in half, then in half again. Open it: 4 quarters. Each quarter is a quarter turn.
+  - M: Put a pencil on the circle like the arrow at the start. Turn it to the end, one quarter at a time.
+  - S: Look at the start and the end of the turn. The dashed lines cut a full turn into 4 quarter turns.
+  - S: Turn your pencil from the start to the end, one quarter turn at a time. Count the quarter turns.
+  - S: So circle the turn.
+- **youdo-3** (line): ★★ The arrow faces N. It makes a three-quarter turn counterclockwise. Circle where it faces now. NESW
+  - M: Put N, E, S and W cards on the floor around you. Stand up and face N.
+  - M: Make a three-quarter turn counterclockwise, one quarter turn at a time.
+  - S: The arrow starts facing N. Each quarter turn moves 1 letter round the circle.
+  - S: A three-quarter turn is 3 quarter turns, counterclockwise, the other way from clock hands. Move 3 letters, one at a time.
+  - S: So circle where the arrow faces now.
+- **exit-0** (pill): Aisha faces N. She makes a quarter turn clockwise. Circle where she faces now. NESW
+  - M: Put N, E, S and W cards on the floor around you. Stand up and face N.
+  - M: Make a quarter turn clockwise, one quarter turn at a time.
+  - S: Aisha starts facing N. Each quarter turn moves 1 letter round the circle.
+  - S: A quarter turn clockwise goes the way clock hands go. Move 1 letter.
+  - S: So circle where Aisha faces now.
+- **youdo-1** (line): ★ Circle the size of the turn. a) quarter turnb) half turnc) full turn
+  - M: Fold a paper circle in half, then in half again. Open it: 4 quarters. Each quarter is a quarter turn.
+  - M: Put a pencil on the circle like the arrow at the start. Turn it to the end, one quarter at a time.
+  - S: Look at the start and the end of the turn. The dashed lines cut a full turn into 4 quarter turns.
+  - S: Turn your pencil from the start to the end, one quarter turn at a time. Count the quarter turns.
+  - S: So circle the turn.
+- **youdo-2** (line): ★ The arrow faces E. It makes a quarter turn clockwise. Circle where it faces now. NESW
+  - M: Put N, E, S and W cards on the floor around you. Stand up and face E.
+  - M: Make a quarter turn clockwise, one quarter turn at a time.
+  - S: The arrow starts facing E. Each quarter turn moves 1 letter round the circle.
+  - S: A quarter turn clockwise goes the way clock hands go. Move 1 letter.
+  - S: So circle where the arrow faces now.
+- **youdo-4** (line): ★★ The minute hand turns from 12 to 6. Circle the turn. a) quarter turn clockwiseb) half turn clockwisec) full turn clockwise
+  - M: Use a clock with hands that move. Put the minute hand on 12.
+  - M: Turn it to 6, a quarter of the clock at a time. Count the quarters.
+  - S: The minute hand starts at 12 and stops at 6. The clock has 4 quarters: 12 to 3, 3 to 6, 6 to 9 and 9 to 12.
+  - S: Count the quarters the hand turns.
+  - S: Clock hands always turn clockwise.
+  - S: So circle the turn.
+- **youdo-7** (line): ★★★ The arrow faces N. Draw the arrow after a three-quarter turn clockwise.
+  - M: Put N, E, S and W cards on the floor around you. Stand up and face N.
+  - M: Make a three-quarter turn clockwise, one quarter turn at a time.
+  - S: The arrow starts facing N. Each quarter turn moves 1 letter round the circle.
+  - S: A three-quarter turn is 3 quarter turns, clockwise, the way clock hands go. Move 3 letters, one at a time.
+  - S: So draw the arrow after.
+- **exit-1** (line): The minute hand turns from 12 to 9. Circle the turn. a) quarter turn clockwiseb) half turn clockwisec) three-quarter turn clockwise
+  - M: Use a clock with hands that move. Put the minute hand on 12.
+  - M: Turn it to 9, a quarter of the clock at a time. Count the quarters.
+  - S: The minute hand starts at 12 and stops at 9. The clock has 4 quarters: 12 to 3, 3 to 6, 6 to 9 and 9 to 12.
+  - S: Count the quarters the hand turns.
+  - S: Clock hands always turn clockwise.
+  - S: So circle the turn.
+
+## g3-understand-angles-as-turns
+- **wedo-0** (full): Circle the size of the turn. quarter half three-quarter
+  - M: Fold a paper circle in half, then in half again. Open it: 4 quarters. Each quarter is a quarter turn.
+  - M: Put a pencil on the circle like the arrow at the start. Turn it to the end, one quarter at a time.
+  - S: The gray arrow is the start. The red arrow is the end. The dashed lines cut the circle into 4 quarters.
+  - S: Follow the blue arrow from the start to the end. Count the quarters it goes round.
+  - S: So circle the turn.
+- **wedo-1** (line): Circle the direction of the turn. clockwise counterclockwise
+  - M: Fold a paper circle in half, then in half again. Open it: 4 quarters. Each quarter is a quarter turn.
+  - M: Put a pencil on the circle like the arrow at the start. Turn it to the end, one quarter at a time.
+  - S: The gray arrow is the start. The red arrow is the end. The dashed lines cut the circle into 4 quarters.
+  - S: Clockwise is the way clock hands go. Counterclockwise is the other way. Which way does the blue arrow go?
+  - S: So circle the direction.
+- **wedo-2** (line): The minute hand turns from 12 to 6. Circle the turn. a) quarter turnb) half turnc) three-quarter turnd) full turn
+  - M: Use a clock with hands that move. Put the minute hand on 12.
+  - M: Turn it to 6, a quarter of the clock at a time. Count the quarters.
+  - S: The minute hand starts at 12 and stops at 6. The clock has 4 quarters: 12 to 3, 3 to 6, 6 to 9 and 9 to 12.
+  - S: Count the quarters the hand turns.
+  - S: So circle the turn.
+- **youdo-0** (line): ★ Circle the size of the turn. quarter half three-quarter
+  - M: Fold a paper circle in half, then in half again. Open it: 4 quarters. Each quarter is a quarter turn.
+  - M: Put a pencil on the circle like the arrow at the start. Turn it to the end, one quarter at a time.
+  - S: The gray arrow is the start. The red arrow is the end. The dashed lines cut the circle into 4 quarters.
+  - S: Follow the blue arrow from the start to the end. Count the quarters it goes round.
+  - S: So circle the turn.
+- **youdo-1** (line): ★ Circle the direction of the turn. clockwise counterclockwise
+  - M: Fold a paper circle in half, then in half again. Open it: 4 quarters. Each quarter is a quarter turn.
+  - M: Put a pencil on the circle like the arrow at the start. Turn it to the end, one quarter at a time.
+  - S: The gray arrow is the start. The red arrow is the end. The dashed lines cut the circle into 4 quarters.
+  - S: Clockwise is the way clock hands go. Counterclockwise is the other way. Which way does the blue arrow go?
+  - S: So circle the direction.
+- **youdo-2** (line): ★ Draw the arrow after a quarter turn clockwise.
+  - M: Fold a paper circle into 4 quarters. Put a pencil on it like the picture at the start.
+  - M: Make a quarter turn clockwise with the pencil, one quarter at a time.
+  - S: Lay your pencil on the arrow in the picture, pointing the same way. Clockwise is the way clock hands go.
+  - S: Turn the pencil 1 quarter turn clockwise.
+  - S: So draw the arrow after.
+- **youdo-5** (line): ★★ The minute hand turns from 12 to 9, clockwise. Circle the turn. a) quarter turnb) half turnc) three-quarter turnd) full turn
+  - M: Use a clock with hands that move. Put the minute hand on 12.
+  - M: Turn it to 9, a quarter of the clock at a time. Count the quarters.
+  - S: The minute hand starts at 12 and stops at 9. The clock has 4 quarters: 12 to 3, 3 to 6, 6 to 9 and 9 to 12.
+  - S: Count the quarters the hand turns.
+  - S: So circle the turn.

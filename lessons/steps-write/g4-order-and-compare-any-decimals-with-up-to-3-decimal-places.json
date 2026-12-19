@@ -228,5 +228,142 @@
    "8 × 9 = 72."
   ],
   "answer": "8 × 9 = 72."
+ },
+ "wedo-0": {
+  "goal": "We decide: is Rashid right that 0.13 is greater than 0.2?",
+  "steps": [
+   "Write 0.2 as 0.20. A 0 at the end keeps the value.",
+   "Tenths: 1 and 2. 1 tenth is less than 2 tenths.",
+   "More digits does not mean greater.",
+   "So No. 0.2 > 0.13."
+  ],
+  "why": "2 tenths are more than 1 tenth, so 0.2 is greater.",
+  "say": [
+   "More digits is not greater.",
+   "2 tenths is more.",
+   "Rashid is not right."
+  ],
+  "answer": "No. 0.2 > 0.13: 2 tenths are more than 1 tenth."
+ },
+ "wedo-1": {
+  "goal": "We find: 0.32 with 3 decimal places, then < or > for 0.32 and 0.302.",
+  "steps": [
+   "Write a 0 at the end of 0.32. The value stays the same.",
+   "Line up 0.320 and 0.302.",
+   "Tenths: 3 and 3. The same.",
+   "Hundredths: 2 and 0. 2 hundredths is more than 0 hundredths.",
+   "So 0.32 = 0.320, and 0.32 > 0.302."
+  ],
+  "why": "With 3 places each, the hundredths decide: 2 is more than 0.",
+  "say": [
+   "Add a 0 at the end.",
+   "2 hundredths is more.",
+   "0.32 > 0.302."
+  ],
+  "answer": "0.32 = 0.320, and 0.32 > 0.302."
+ },
+ "wedo-2": {
+  "goal": "We find: the heights in order, smallest first.",
+  "steps": [
+   "Give every number 3 places: 1.500, 1.450, 1.405, 1.540.",
+   "Ones: all 1. Tenths: 5, 4, 4 and 5.",
+   "1.450 and 1.405: hundredths 5 and 0.",
+   "1.500 and 1.540: hundredths 0 and 4.",
+   "So smallest first: 1.405 m, 1.45 m, 1.5 m, 1.54 m."
+  ],
+  "why": "The greatest place decides first. Same digit? The next place decides.",
+  "say": [
+   "Start at the greatest place.",
+   "Same digit? Move to the next place.",
+   "Smallest first."
+  ],
+  "answer": "Smallest first: 1.405 m, 1.45 m, 1.5 m, 1.54 m.",
+  "note": "The numbers are only in the card's picture; taken from the key and guide."
+ },
+ "wedo-3": {
+  "goal": "We find: all the numbers equal to 2.5.",
+  "steps": [
+   "2.5 is 2 ones and 5 tenths.",
+   "Zeros at the end keep the value: 2.50 and 2.500. Yes.",
+   "2.05 and 2.005 have 0 tenths. No.",
+   "2 and 5 tenths is 2.5. Yes.",
+   "So circle 2.50, 2.500 and 2 and 5 tenths."
+  ],
+  "why": "They all have 2 ones and 5 tenths. Zeros at the end add nothing.",
+  "say": [
+   "2.5 is 2 ones and 5 tenths.",
+   "Zeros at the end keep the value.",
+   "2.05 is not equal."
+  ],
+  "answer": "2.50, 2.500 and 2 and 5 tenths are equal to 2.5.",
+  "note": "The card's number list runs together in the lesson text; read with the key and guide."
+ },
+ "youdo-3": {
+  "goal": "We find: the masses in order, smallest first.",
+  "steps": [
+   "Give every number 3 places: 3.200, 3.020, 3.202, 3.022.",
+   "Ones: all 3. Tenths: 2, 0, 2 and 0.",
+   "3.020 and 3.022: thousandths 0 and 2.",
+   "3.200 and 3.202: thousandths 0 and 2.",
+   "So smallest first: 3.02 kg, 3.022 kg, 3.2 kg, 3.202 kg."
+  ],
+  "why": "The greatest place decides first. Same digit? The next place decides.",
+  "say": [
+   "Start at the greatest place.",
+   "Same digit? Move to the next place.",
+   "Smallest first."
+  ],
+  "answer": "Smallest first: 3.02 kg, 3.022 kg, 3.2 kg, 3.202 kg.",
+  "note": "The numbers are only in the card's picture; taken from the key and guide."
+ },
+ "youdo-6": {
+  "goal": "We find: a number greater than 0.4 and less than 0.41.",
+  "steps": [
+   "Write both with 3 places: 0.400 and 0.410.",
+   "Count on from 0.400 in thousandths.",
+   "Stop before 0.410.",
+   "So write any number from 0.401 to 0.409, like 0.405."
+  ],
+  "why": "0.405 is more than 0.400 and less than 0.410.",
+  "say": [
+   "Write both with 3 places.",
+   "Count on in thousandths.",
+   "Pick one."
+  ],
+  "answer": "Any number from 0.401 to 0.409, for example 0.4 < 0.405 < 0.41."
+ },
+ "youdo-7": {
+  "goal": "We decide: is Noor right that 0.8 is less than 0.75?",
+  "steps": [
+   "Write 0.8 as 0.80.",
+   "Tenths: 8 and 7. 8 tenths is more than 7 tenths.",
+   "8 and 75 are not the right things to compare.",
+   "So No. 0.8 > 0.75."
+  ],
+  "why": "0.8 = 0.80, and 8 tenths are more than 7 tenths.",
+  "say": [
+   "Write 0.8 as 0.80.",
+   "8 tenths is more.",
+   "Noor is not right."
+  ],
+  "answer": "No. 0.8 = 0.80. 8 tenths are more than 7 tenths, so 0.8 > 0.75."
+ },
+ "warm-3": {
+  "goal": "We find: 503 − 276 = .",
+  "steps": [
+   "Write 503 over 276, ones under ones.",
+   "Ones: 3 is less than 6, and there are no tens.",
+   "Exchange 1 hundred for 10 tens, then 1 ten for 10 ones.",
+   "Now 4 hundreds, 9 tens, 13 ones. Ones: 13 − 6 = 7.",
+   "Tens: 9 − 7 = 2. Hundreds: 4 − 2 = 2.",
+   "So 503 − 276 = 227."
+  ],
+  "why": "A 0 has nothing to give, so we exchange from the next place that has some; the value stays the same.",
+  "say": [
+   "Ones under ones.",
+   "A 0? Exchange from the next place.",
+   "503 − 276 = 227."
+  ],
+  "answer": "503 − 276 = 227."
  }
 }

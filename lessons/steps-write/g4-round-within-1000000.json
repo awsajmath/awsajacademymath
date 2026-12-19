@@ -377,5 +377,41 @@
    "The cafe needs 9 boxes."
   ],
   "answer": "96; 108. The cafe needs 9 boxes."
+ },
+ "warm-2": {
+  "goal": "We find: the greater number, 407,980 or 470,980.",
+  "steps": [
+   "Line up the places. Start at the greatest place.",
+   "Hundred thousands: 4 and 4. The same.",
+   "Ten thousands: 0 and 7. 0 ten thousands is less than 7 ten thousands.",
+   "So circle 470,980."
+  ],
+  "why": "The ten thousands decide: 7 ten thousands is more than 0 ten thousands, so 470,980 is greater.",
+  "say": [
+   "Start at the greatest place.",
+   "The first different place decides.",
+   "470,980 is the greater."
+  ],
+  "answer": "470,980 is the greater number.",
+  "note": "The card's number list runs together in the lesson text; read with the key and guide."
+ },
+ "warm-1": {
+  "goal": "We find: 245 + 368 = .",
+  "steps": [
+   "Write 245 over 368, ones under ones.",
+   "Ones: 5 + 8 = 13. Exchange 10 ones for 1 ten. 3 ones left.",
+   "Tens: 4 + 6 + the exchanged 1 = 11.",
+   "Exchange 10 tens for 1 hundred. 1 ten left.",
+   "Hundreds: 2 + 3 + the exchanged 1 = 6.",
+   "So 245 + 368 = 613."
+  ],
+  "why": "10 in one column make 1 in the next column, so we exchange and add it there.",
+  "say": [
+   "Ones: 5 + 8 = 13.",
+   "4 + 6 + 1 = 11.",
+   "2 + 3 + 1 = 6.",
+   "245 + 368 = 613."
+  ],
+  "answer": "245 + 368 = 613."
  }
 }
