@@ -64,9 +64,8 @@
   "goal": "We decide: what turn is it.",
   "steps": [
    "Look at the start: right. Look at the end: left.",
-   "Turn your pencil from the start to the end. Count: 1, 2.",
-   "2 quarter turns make a half turn.",
-   "So circle b) half turn."
+   "Turn your pencil from the start to the end. Count the quarter turns: 1, 2.",
+   "So 2 quarter turns make a half turn. Circle b) half turn."
   ],
   "why": "Right to left faces the other way, and that is halfway round.",
   "say": [
@@ -82,8 +81,7 @@
   "steps": [
    "The gray arrow is the start: left. The red arrow is the end: up.",
    "Follow the blue arrow. Count the quarters: 1.",
-   "1 quarter is a quarter turn.",
-   "So this is a quarter turn."
+   "So 1 quarter is a quarter turn. This is a quarter turn."
   ],
   "why": "Left to up goes 1 quarter of the way round.",
   "say": [
@@ -98,8 +96,7 @@
   "steps": [
    "The gray arrow is the start: up. The red arrow is the end: right.",
    "Follow the blue arrow. Count the quarters: 1.",
-   "1 quarter is a small turn: a quarter turn.",
-   "So circle quarter turn."
+   "So 1 quarter is a quarter turn. Circle quarter turn."
   ],
   "why": "Up to right goes 1 quarter of the way round.",
   "say": [
@@ -146,8 +143,7 @@
   "steps": [
    "The gray arrow is the start: right. The red arrow is the end.",
    "Follow the blue arrow. Count the quarters: 1, 2, 3.",
-   "3 quarters is a three-quarter turn.",
-   "So circle three-quarter turn."
+   "So 3 quarters is a three-quarter turn. Circle three-quarter turn."
   ],
   "why": "The blue arrow goes round 3 of the 4 quarters.",
   "say": [
@@ -160,7 +156,7 @@
  "wedo-1": {
   "goal": "We decide: is it a half turn or a full turn.",
   "steps": [
-   "The gray arrow is the start: up. The red arrow is the end: up.",
+   "The arrow starts pointing up. It ends pointing up too.",
    "Follow the blue arrow. Count the quarters: 1, 2, 3, 4.",
    "It ends where it started: all the way round.",
    "So circle full turn."
@@ -177,9 +173,8 @@
   "goal": "We decide: what turn is it.",
   "steps": [
    "Look at the start: up. Look at the end: down.",
-   "Turn your pencil from the start to the end. Count: 1, 2.",
-   "It faces the other way. 2 quarter turns make a half turn.",
-   "So circle b) half turn."
+   "Turn your pencil from the start to the end. Count the quarter turns: 1, 2.",
+   "So 2 quarter turns make a half turn. Circle b) half turn."
   ],
   "why": "Up to down faces the other way, and that is halfway round.",
   "say": [
@@ -226,8 +221,7 @@
   "steps": [
    "The gray arrow is the start: down. The red arrow is the end: left.",
    "Follow the blue arrow. Count the quarters: 1.",
-   "1 quarter is a small turn: a quarter turn.",
-   "So circle quarter turn."
+   "So 1 quarter is a quarter turn. Circle quarter turn."
   ],
   "why": "Down to left goes 1 quarter of the way round.",
   "say": [
@@ -240,7 +234,7 @@
  "youdo-2": {
   "goal": "We decide: is it a half turn or a full turn.",
   "steps": [
-   "The gray arrow is the start: right. The red arrow is the end: right.",
+   "The arrow starts pointing right. It ends pointing right too.",
    "Follow the blue arrow. Count the quarters: 1, 2, 3, 4.",
    "It ends where it started: all the way round.",
    "So circle full turn."
@@ -258,8 +252,7 @@
   "steps": [
    "The gray arrow is the start. The red arrow is the end.",
    "Follow the blue arrow. Count the quarters: 1, 2, 3.",
-   "3 quarters is a three-quarter turn.",
-   "So circle c) three-quarter turn."
+   "So 3 quarters is a three-quarter turn. Circle c) three-quarter turn."
   ],
   "why": "The blue arrow goes round 3 of the 4 quarters.",
   "say": [
@@ -273,9 +266,8 @@
   "goal": "We decide: what turn is it.",
   "steps": [
    "Look at the start: left. Look at the end: right.",
-   "Turn your pencil from the start to the end. Count: 1, 2.",
-   "It faces the other way. 2 quarter turns make a half turn.",
-   "So circle b) half turn."
+   "Turn your pencil from the start to the end. Count the quarter turns: 1, 2.",
+   "So 2 quarter turns make a half turn. Circle b) half turn."
   ],
   "why": "Left to right faces the other way, and that is halfway round.",
   "say": [

@@ -60,79 +60,82 @@
   "answer": "10 and 3 more is 13."
  },
  "exit-0": {
-  "goal": "We decide: does the car move forward or backward.",
+  "goal": "We decide: does the car move forwards or backwards.",
   "steps": [
-   "Put your finger on the car at the start.",
-   "The car faces right. Forward is right.",
-   "It moves 3 squares right, the way it faces.",
-   "So the car moves forward. Circle forwards."
+   "Put your finger on the car at the start. Look at the arrow. It shows which way the car faces.",
+   "Forwards is the way it faces. Backwards is the other way.",
+   "It moves 3 squares to the right. Is that the way the car faces?",
+   "So the car moves forwards. Circle forwards."
   ],
-  "why": "Forward is the way the car faces, and it moves that way.",
+  "why": "Forwards is the way the car faces, and it moves that way.",
   "say": [
    "Look at the arrow.",
    "It moves the way it faces.",
-   "That is forward."
+   "That is forwards."
   ],
-  "answer": "forward (circle forwards)",
+  "answer": "forwards",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
  },
  "exit-1": {
-  "goal": "We find: where the bus stops after 2 squares forward.",
+  "goal": "We find: where the bus stops after 2 squares forwards.",
   "steps": [
-   "The bus faces left. Forward is left.",
-   "Put your finger on the bus.",
-   "Move 2 squares left: 1, 2.",
+   "Look at the arrow. It shows which way the bus faces: left.",
+   "Forwards is the way it faces: left.",
+   "Put your finger on the bus. Do not count the square you start on.",
+   "Hop 2 squares left: 1, 2.",
    "So draw a dot in the 3rd square."
   ],
-  "why": "Forward is the way the bus faces, so we move left.",
+  "why": "Forwards is the way the bus faces, so we move left.",
   "say": [
    "The bus faces left.",
-   "Forward is left.",
+   "Forwards is left.",
    "1, 2. Draw the dot."
   ],
   "answer": "a dot in the 3rd square",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "ido-0": {
-  "goal": "We find: does the car move forward or backward, and how many squares.",
+  "goal": "We find: does the car move forwards or backwards, and how many squares.",
   "steps": [
-   "The car faces right. Forward is right.",
-   "The dot is to the right: the way it faces.",
-   "Put your finger on the car. Move to the dot: 1, 2, 3.",
+   "Put your finger on the car. Look at the arrow. It shows which way the car faces.",
+   "Forwards is the way it faces. Backwards is the other way.",
+   "Find the dot. Is it the way the car faces?",
+   "Hop from the car to the dot. Do not count the square you start on: 1, 2, 3.",
    "So circle forwards. Write 3 squares."
   ],
-  "why": "The car moves the way it faces, so it moves forward.",
+  "why": "The car moves the way it faces, so it moves forwards.",
   "say": [
    "It faces right.",
-   "It moves forward.",
-   "1, 2, 3 squares."
+   "It moves right.",
+   "Forwards, 3 squares."
   ],
-  "answer": "forward (circle forwards); 3 squares",
+  "answer": "forwards; 3 squares",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "ido-1": {
-  "goal": "We find: does the bus move forward or backward, and how many squares.",
+  "goal": "We find: does the bus move forwards or backwards, and how many squares.",
   "steps": [
-   "The bus faces left. Forward is left.",
-   "The dot is to the right: the other way.",
-   "Put your finger on the bus. Move to the dot: 1, 2.",
+   "Put your finger on the bus. Look at the arrow. It shows which way the bus faces.",
+   "Forwards is the way it faces. Backwards is the other way.",
+   "Find the dot. Is it the way the bus faces?",
+   "Hop from the bus to the dot. Do not count the square you start on: 1, 2.",
    "So circle backwards. Write 2 squares."
   ],
-  "why": "The bus moves the other way from where it faces, so it moves backward.",
+  "why": "The bus moves the other way from where it faces, so it moves backwards.",
   "say": [
    "It faces left.",
    "It moves right.",
-   "Backward, 2 squares."
+   "Backwards, 2 squares."
   ],
-  "answer": "backward (circle backwards); 2 squares",
+  "answer": "backwards; 2 squares",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "pre-0": {
   "goal": "We decide: is the circle to the left or right of the square.",
   "steps": [
    "Find the square. Then look at the circle.",
-   "Left is the side of your left hand.",
-   "The circle is on the left-hand side.",
+   "Left is the side of your L hand. Right is the side of your right hand.",
+   "Which hand is on the side of the circle?",
    "So the circle is to the left of the square."
   ],
   "why": "Left is the side of your left hand, and the circle is on that side.",
@@ -144,87 +147,90 @@
   "answer": "left"
  },
  "wedo-0": {
-  "goal": "We find: does the car move forward or backward, and how many squares.",
+  "goal": "We find: does the car move forwards or backwards, and how many squares.",
   "steps": [
-   "The car faces right. Forward is right.",
-   "The dot is to the left: the other way.",
-   "Put your finger on the car. Move to the dot: 1, 2.",
+   "Put your finger on the car. Look at the arrow. It shows which way the car faces.",
+   "Forwards is the way it faces. Backwards is the other way.",
+   "Find the dot. Is it the way the car faces?",
+   "Hop from the car to the dot. Do not count the square you start on: 1, 2.",
    "So circle backwards. Write 2 squares."
   ],
-  "why": "The car moves the other way from where it faces, so it moves backward.",
+  "why": "The car moves the other way from where it faces, so it moves backwards.",
   "say": [
    "It faces right.",
    "It moves left.",
-   "Backward, 2 squares."
+   "Backwards, 2 squares."
   ],
-  "answer": "backward (circle backwards); 2 squares",
+  "answer": "backwards; 2 squares",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "wedo-1": {
-  "goal": "We find: where the bus stops after 3 squares forward.",
+  "goal": "We find: where the bus stops after 3 squares forwards.",
   "steps": [
-   "The bus faces left. Forward is left.",
-   "Put your finger on the bus.",
-   "Move 3 squares left: 1, 2, 3.",
+   "Look at the arrow. It shows which way the bus faces: left.",
+   "Forwards is the way it faces: left.",
+   "Put your finger on the bus. Do not count the square you start on.",
+   "Hop 3 squares left: 1, 2, 3.",
    "So draw a dot in the 3rd square."
   ],
-  "why": "Forward is the way the bus faces, so we move left.",
+  "why": "Forwards is the way the bus faces, so we move left.",
   "say": [
    "The bus faces left.",
-   "Forward is left.",
+   "Forwards is left.",
    "1, 2, 3. Draw the dot."
   ],
   "answer": "a dot in the 3rd square",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "wedo-2": {
-  "goal": "We find: where the car stops after 2 squares backward.",
+  "goal": "We find: where the car stops after 2 squares backwards.",
   "steps": [
-   "The car faces right. Backward is the other way: left.",
-   "Put your finger on the car.",
-   "Move 2 squares left: 1, 2.",
+   "Look at the arrow. It shows which way the car faces: right.",
+   "Backwards is the other way: left.",
+   "Put your finger on the car. Do not count the square you start on.",
+   "Hop 2 squares left: 1, 2.",
    "So draw a dot in the 2nd square."
   ],
-  "why": "Backward is the other way from where the car faces, so we move left.",
+  "why": "Backwards is the other way from where the car faces, so we move left.",
   "say": [
    "The car faces right.",
-   "Backward is left.",
+   "Backwards is left.",
    "1, 2. Draw the dot."
   ],
   "answer": "a dot in the 2nd square",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-0": {
-  "goal": "We decide: does the car move forward or backward.",
+  "goal": "We decide: does the car move forwards or backwards.",
   "steps": [
-   "Put your finger on the car. Then find the dot.",
-   "The car faces right. Forward is right.",
-   "The dot is to the right: the way it faces.",
-   "So the car moves forward. Circle forwards."
+   "Put your finger on the car. Look at the arrow. It shows which way the car faces.",
+   "Forwards is the way it faces. Backwards is the other way.",
+   "Find the dot. Is it the way the car faces?",
+   "So the car moves forwards. Circle forwards."
   ],
-  "why": "The car moves the way it faces, so it moves forward.",
+  "why": "The car moves the way it faces, so it moves forwards.",
   "say": [
    "Look at the arrow.",
    "Same way as it faces.",
-   "That is forward."
+   "That is forwards."
   ],
-  "answer": "forward (circle forwards)"
+  "answer": "forwards"
  },
  "youdo-1": {
-  "goal": "We decide: does the car move forward or backward.",
+  "goal": "We decide: does the car move forwards or backwards.",
   "steps": [
-   "Put your finger on the car. Then find the dot.",
-   "The car faces left. Forward is left.",
-   "The dot is to the right: the other way.",
-   "So the car moves backward. Circle backwards."
+   "Put your finger on the car. Look at the arrow. It shows which way the car faces.",
+   "Forwards is the way it faces. Backwards is the other way.",
+   "Find the dot. Is it the way the car faces?",
+   "So the car moves backwards. Circle backwards."
   ],
-  "why": "The car moves the other way from where it faces, so it moves backward.",
+  "why": "The car moves the other way from where it faces, so it moves backwards.",
   "say": [
    "Look at the arrow.",
    "It moves the other way.",
-   "That is backward."
+   "That is backwards."
   ],
-  "answer": "backward (circle backwards)"
+  "answer": "backwards"
  },
  "youdo-2": {
   "goal": "We find: how many squares the car moves to the dot.",
@@ -245,34 +251,36 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-3": {
-  "goal": "We find: where the bus stops after 2 squares forward.",
+  "goal": "We find: where the bus stops after 2 squares forwards.",
   "steps": [
-   "The bus faces right. Forward is right.",
-   "Put your finger on the bus.",
-   "Move 2 squares right: 1, 2.",
+   "Look at the arrow. It shows which way the bus faces: right.",
+   "Forwards is the way it faces: right.",
+   "Put your finger on the bus. Do not count the square you start on.",
+   "Hop 2 squares right: 1, 2.",
    "So draw a dot in the 4th square."
   ],
-  "why": "Forward is the way the bus faces, so we move right.",
+  "why": "Forwards is the way the bus faces, so we move right.",
   "say": [
    "The bus faces right.",
-   "Forward is right.",
+   "Forwards is right.",
    "1, 2. Draw the dot."
   ],
   "answer": "a dot in the 4th square",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-4": {
-  "goal": "We find: where the bus stops after 3 squares backward.",
+  "goal": "We find: where the bus stops after 3 squares backwards.",
   "steps": [
-   "The bus faces left. Backward is the other way: right.",
-   "Put your finger on the bus.",
-   "Move 3 squares right: 1, 2, 3.",
+   "Look at the arrow. It shows which way the bus faces: left.",
+   "Backwards is the other way: right.",
+   "Put your finger on the bus. Do not count the square you start on.",
+   "Hop 3 squares right: 1, 2, 3.",
    "So draw a dot in the 6th square."
   ],
-  "why": "Backward is the other way from where the bus faces, so we move right.",
+  "why": "Backwards is the other way from where the bus faces, so we move right.",
   "say": [
    "The bus faces left.",
-   "Backward is right.",
+   "Backwards is right.",
    "1, 2, 3. Draw the dot."
   ],
   "answer": "a dot in the 6th square",
@@ -281,19 +289,37 @@
  "youdo-6": {
   "goal": "We find: where the car stops after 2 moves.",
   "steps": [
-   "The car faces right. Forward is right. Backward is left.",
-   "Put your finger on the car.",
-   "Move 4 squares right: 1, 2, 3, 4.",
-   "Then move 1 square left: 1.",
+   "Look at the arrow. It shows which way the car faces: right.",
+   "Forwards is right. Backwards is the other way: left.",
+   "Put your finger on the car. Do not count the square you start on.",
+   "Hop 4 squares right: 1, 2, 3, 4.",
+   "Then hop 1 square left: 1.",
    "So draw a dot in the 4th square, 3 squares right of the start."
   ],
-  "why": "4 squares forward and 1 square back leaves the car 3 squares from the start.",
+  "why": "4 squares forwards and 1 square back leaves the car 3 squares from the start.",
   "say": [
-   "4 forward.",
-   "Then 1 backward.",
+   "4 forwards.",
+   "Then 1 backwards.",
    "3 squares from the start."
   ],
   "answer": "a dot in the 4th square (3 squares to the right of the start)",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-5": {
+  "goal": "We find: which square the car stops on after 4 squares backwards.",
+  "steps": [
+   "Look at the front of the car. It faces right.",
+   "Backwards is the other way: left.",
+   "Put your finger on the car in square 6. Do not count the square you start on.",
+   "Hop 4 squares left: 5, 4, 3, 2.",
+   "So the car stops on square 2. Circle b) 2."
+  ],
+  "why": "Backwards is the other way from where the car faces, so we count back 4 from 6.",
+  "say": [
+   "Backwards is left.",
+   "I count back 4.",
+   "6, then 5, 4, 3, 2."
+  ],
+  "answer": "b) 2"
  }
 }

@@ -82,8 +82,8 @@
   "goal": "We find: how many squares, and which direction.",
   "steps": [
    "Put your finger on the counter. Find the star.",
-   "The star is to the right of the counter.",
-   "Move right to the star: 1, 2, 3.",
+   "Is the star to the left or to the right of the counter?",
+   "Hop to the star. Do not count the square you start on: 1, 2, 3.",
    "So write 3 and circle right: 3 squares right."
   ],
   "why": "We count the squares the counter moves into, not the start square.",
@@ -94,18 +94,19 @@
   "answer": "3 squares right."
  },
  "ido-1": {
-  "goal": "We find: where the counter stops after 2 squares forward.",
+  "goal": "We find: where the counter stops after 2 squares forwards.",
   "steps": [
-   "The counter faces up. Forward is the way it faces: up.",
-   "Put your finger on the counter.",
-   "Move 2 squares up: 1, 2.",
+   "The counter faces up. Forwards is the way it faces. Backwards is the other way.",
+   "Forwards here is up on the page.",
+   "Put your finger on the counter. Do not count the square you start on.",
+   "Hop 2 squares up: 1, 2.",
    "So draw a dot 2 squares above the counter."
   ],
-  "why": "Forward is the way the counter faces, so forward is up.",
+  "why": "Forwards is the way the counter faces, so forwards is up.",
   "say": [
-   "Forward is the way it faces.",
+   "Forwards is the way it faces.",
    "It faces up.",
-   "2 squares forward is 2 up."
+   "2 squares forwards is 2 up."
   ],
   "answer": "A dot 2 squares above the counter."
  },
@@ -113,8 +114,8 @@
   "goal": "We decide: is the circle to the left or right of the square.",
   "steps": [
    "Find the square. Then look at the circle.",
-   "Left is the side of your left hand.",
-   "The circle is on the left side of the square.",
+   "Left is the side of your L hand. Right is the side of your right hand.",
+   "Which hand is on the side of the circle?",
    "So the circle is to the left of the square."
   ],
   "why": "The circle is on the same side as our left hand.",
@@ -143,8 +144,8 @@
   "goal": "We find: how many squares, and which direction.",
   "steps": [
    "Put your finger on the counter. Find the star.",
-   "The star is up from the counter.",
-   "Move up to the star: 1, 2, 3.",
+   "Is the star up or down from the counter?",
+   "Hop to the star. Do not count the square you start on: 1, 2, 3.",
    "So write 3 and circle up: 3 squares up."
   ],
   "why": "We count the squares the counter moves into, not the start square.",
@@ -155,18 +156,19 @@
   "answer": "3 squares up."
  },
  "wedo-1": {
-  "goal": "We find: where the counter stops after 3 squares forward.",
+  "goal": "We find: where the counter stops after 3 squares forwards.",
   "steps": [
-   "The counter faces left. Forward is the way it faces: left.",
-   "Put your finger on the counter.",
-   "Move 3 squares left: 1, 2, 3.",
+   "The counter faces left. Forwards is the way it faces. Backwards is the other way.",
+   "Forwards here is left on the page.",
+   "Put your finger on the counter. Do not count the square you start on.",
+   "Hop 3 squares left: 1, 2, 3.",
    "So draw a dot 3 squares to the left of the counter."
   ],
-  "why": "Forward is the way the counter faces, so forward is left.",
+  "why": "Forwards is the way the counter faces, so forwards is left.",
   "say": [
-   "Forward is the way it faces.",
+   "Forwards is the way it faces.",
    "It faces left.",
-   "3 squares forward is 3 left."
+   "3 squares forwards is 3 left."
   ],
   "answer": "A dot 3 squares to the left of the counter."
  },
@@ -174,8 +176,8 @@
   "goal": "We find: the 2 moves from the counter to the star.",
   "steps": [
    "Put your finger on the counter. Find the star.",
-   "Move right first: 1, 2, 3.",
-   "Then move up: 1, 2.",
+   "Hop right from the counter until you are in line with the star: 1, 2, 3.",
+   "Then hop up to the star. Start at 1 again: 1, 2.",
    "So write 3 squares right, then 2 squares up."
   ],
   "why": "A route can have 2 moves. We count the squares in each move.",
@@ -190,8 +192,8 @@
   "goal": "We find: which direction the counter moves to the star.",
   "steps": [
    "Put your finger on the counter. Find the star.",
-   "Is the star left, right, up or down from the counter?",
-   "The star is on the right side of the counter.",
+   "Is the star to the left, to the right, up or down from the counter?",
+   "Look at the side of the counter the star is on.",
    "So circle right."
   ],
   "why": "The counter moves the way the star is: to the right.",
@@ -205,8 +207,8 @@
   "goal": "We find: how many squares down to the star.",
   "steps": [
    "Put your finger on the counter. Find the star.",
-   "Move down to the star: 1, 2, 3.",
    "Do not count the square you start on.",
+   "Hop down to the star: 1, 2, 3.",
    "So the counter moves 3 squares down."
   ],
   "why": "We count the squares the counter moves into, not the start square.",
@@ -220,8 +222,8 @@
   "goal": "We find: where the counter stops after 2 squares left.",
   "steps": [
    "Put your finger on the counter.",
-   "Move 2 squares left: 1, 2.",
    "Do not count the square you start on.",
+   "Hop 2 squares left: 1, 2.",
    "So draw a dot 2 squares to the left of the counter."
   ],
   "why": "We count the squares the counter moves into, not the start square.",
@@ -233,43 +235,45 @@
   "answer": "A dot 2 squares to the left of the counter."
  },
  "youdo-3": {
-  "goal": "We find: where the counter stops after 3 squares forward.",
+  "goal": "We find: where the counter stops after 3 squares forwards.",
   "steps": [
-   "The counter faces right. Forward is the way it faces: right.",
-   "Put your finger on the counter.",
-   "Move 3 squares right: 1, 2, 3.",
+   "The counter faces right. Forwards is the way it faces. Backwards is the other way.",
+   "Forwards here is right on the page.",
+   "Put your finger on the counter. Do not count the square you start on.",
+   "Hop 3 squares right: 1, 2, 3.",
    "So draw a dot 3 squares to the right of the counter."
   ],
-  "why": "Forward is the way the counter faces, so forward is right.",
+  "why": "Forwards is the way the counter faces, so forwards is right.",
   "say": [
-   "Forward is the way it faces.",
+   "Forwards is the way it faces.",
    "It faces right.",
-   "The dot is 3 squares right."
+   "3 squares forwards is 3 right."
   ],
   "answer": "A dot 3 squares to the right of the counter."
  },
  "youdo-4": {
-  "goal": "We find: where the counter stops after 2 squares backward.",
+  "goal": "We find: where the counter stops after 2 squares backwards.",
   "steps": [
-   "The counter faces left. Backward is the other way: right.",
-   "Put your finger on the counter.",
-   "Move 2 squares right: 1, 2.",
+   "The counter faces left. Forwards is the way it faces. Backwards is the other way.",
+   "Backwards here is right on the page.",
+   "Put your finger on the counter. Do not count the square you start on.",
+   "Hop 2 squares right: 1, 2.",
    "So draw a dot 2 squares to the right of the counter."
   ],
-  "why": "Backward is the other way from where the counter faces, so it is right.",
+  "why": "Backwards is the other way from where the counter faces, so it is right.",
   "say": [
-   "Backward is the other way.",
+   "Backwards is the other way.",
    "It faces left.",
-   "2 squares backward is 2 right."
+   "2 squares backwards is 2 right."
   ],
-  "answer": "A dot 2 squares to the right of the counter (backward is right)."
+  "answer": "A dot 2 squares to the right of the counter (backwards is right)."
  },
  "youdo-5": {
   "goal": "We find: the 2 moves from the counter to the star.",
   "steps": [
    "Put your finger on the counter. Find the star.",
-   "Move up first: 1, 2, 3.",
-   "Then move right: 1, 2.",
+   "Hop up from the counter until you are in line with the star: 1, 2, 3.",
+   "Then hop right to the star. Start at 1 again: 1, 2.",
    "So write 3 squares up, then 2 squares right."
   ],
   "why": "A route can have 2 moves. We count the squares in each move.",
@@ -295,5 +299,21 @@
    "The dot is 1 up, 3 right."
   ],
   "answer": "A dot 1 square up and 3 squares to the right of the start."
+ },
+ "exit-1": {
+  "goal": "We find: which way the counter goes on the page.",
+  "steps": [
+   "The counter faces down.",
+   "Forwards is the way it faces. Backwards is the other way.",
+   "It moves 1 square forwards. Which way on the page is that?",
+   "So it goes down. Circle b) down."
+  ],
+  "why": "Forwards is the way the counter faces, and it faces down.",
+  "say": [
+   "Forwards is the way it faces.",
+   "It faces down.",
+   "I circle b."
+  ],
+  "answer": "b) down"
  }
 }

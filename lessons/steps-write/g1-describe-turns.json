@@ -66,8 +66,8 @@
   "goal": "We decide: which arrow shows the half turn.",
   "steps": [
    "The arrow starts facing up. The circle has 4 quarters.",
-   "A half turn is 2 quarter turns.",
-   "Move 2 quarters: 1, 2. Up turns to down.",
+   "A half turn is 2 quarter turns. It can go either way.",
+   "Move 2 quarters, one at a time: 1, 2.",
    "So circle C. The arrow points down."
   ],
   "why": "A half turn goes halfway round, so the arrow faces the opposite way.",
@@ -99,8 +99,8 @@
   "goal": "We decide: is the pencil left of or right of the lollipop.",
   "steps": [
    "Find the lollipop. Then look at the pencil.",
-   "Left is the side of your left hand.",
-   "The pencil is on the left hand side.",
+   "Left is the side of your L hand. Right is the side of your right hand.",
+   "Which hand is on the side of the pencil?",
    "So the pencil is left of the lollipop."
   ],
   "why": "Your left hand makes an L, and the pencil is on that side.",
@@ -116,7 +116,7 @@
   "steps": [
    "Lay your pencil on the arrow. It points up.",
    "A half turn is 2 quarter turns.",
-   "Turn the pencil 1 quarter, then 2 quarters.",
+   "Turn the pencil 2 quarter turns: 1, 2.",
    "So draw the arrow pointing down."
   ],
   "why": "A half turn goes halfway round, so the arrow faces the opposite way.",
@@ -131,9 +131,9 @@
   "goal": "We decide: which turn completes the sentence.",
   "steps": [
    "Look at the start and the end. Up to down.",
-   "Count the quarter turns: 1, 2. That is a half turn.",
-   "The arrow goes the other way from clock hands: counterclockwise.",
-   "So it is a half turn counterclockwise."
+   "Turn your pencil from the start to the end. Count the quarter turns: 1, 2.",
+   "Clockwise is the way clock hands go. Counterclockwise is the other way. Which way does it turn?",
+   "So 2 quarter turns the other way from clock hands is a half turn counterclockwise."
   ],
   "why": "2 quarter turns make a half turn, and the other way from clock hands is counterclockwise.",
   "say": [
@@ -164,8 +164,7 @@
   "steps": [
    "Look at the start: up. Look at the end: down.",
    "Count the quarter turns: 1, 2.",
-   "2 quarter turns make a half turn.",
-   "So circle half. It is a half turn."
+   "So 2 quarter turns make a half turn. Circle half."
   ],
   "why": "Up to down is halfway round, and halfway round is a half turn.",
   "say": [
@@ -227,17 +226,33 @@
   "goal": "We decide: which arrow shows the turn.",
   "steps": [
    "The arrow starts facing right.",
-   "Clockwise is the way clock hands go: 3 to 6.",
-   "Move 1 quarter clockwise. Right turns to down.",
+   "A quarter turn clockwise goes the way clock hands go.",
+   "Move 1 quarter clockwise from right.",
    "So circle C. The arrow points down."
   ],
   "why": "On a clock, a quarter turn clockwise from 3 goes to 6, so right turns to down.",
   "say": [
    "Clockwise is the clock way.",
-   "3 to 6.",
+   "Move 1 quarter.",
    "Right turns to down.",
    "I circle C."
   ],
   "answer": "C: the arrow points down."
+ },
+ "ido-1": {
+  "goal": "We decide: which turn did the lollipop make.",
+  "steps": [
+   "Look at the lollipop before and after the turn. Before: up. After: left.",
+   "Lay a pencil like the lollipop before. Turn it to match the lollipop after. Count the quarter turns: 1.",
+   "Clockwise is the way clock hands go. Counterclockwise is the other way. Which way did the pencil turn?",
+   "So it is a quarter turn counterclockwise."
+  ],
+  "why": "Up to left is 1 quarter, and it goes the other way from clock hands.",
+  "say": [
+   "Up to left is a quarter.",
+   "It goes the other way.",
+   "A quarter turn counterclockwise."
+  ],
+  "answer": "a quarter turn counterclockwise"
  }
 }

@@ -254,8 +254,8 @@
   "goal": "We decide: is the circle to the left or right of the square.",
   "steps": [
    "Find the square. Then look at the circle.",
-   "Left is the side of your left hand.",
-   "The circle is on the left side of the square.",
+   "Left is the side of your L hand. Right is the side of your right hand.",
+   "Which hand is on the side of the circle?",
    "So the circle is to the left of the square."
   ],
   "why": "The circle is on the same side as our left hand.",

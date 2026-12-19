@@ -29,5 +29,21 @@
    "5 − 2 = 3."
   ],
   "answer": "5 − 2 = 3."
+ },
+ "warm-1": {
+  "goal": "We find: the shape above the circle.",
+  "steps": [
+   "Find the circle.",
+   "Above means higher up.",
+   "Look at the shape higher up than the circle.",
+   "So the star is above the circle."
+  ],
+  "why": "Above means higher up, and the star is higher up than the circle.",
+  "say": [
+   "Above means higher up.",
+   "Find the circle.",
+   "The star is above it."
+  ],
+  "answer": "the star"
  }
 }

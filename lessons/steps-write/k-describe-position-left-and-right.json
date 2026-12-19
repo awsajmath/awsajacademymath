@@ -63,9 +63,9 @@
  "exit-0": {
   "goal": "We decide: is the circle to the left or right of the square.",
   "steps": [
-   "Put your finger on the square. Look at the picture in front of you.",
-   "Left is your left hand side. Right is your right hand side.",
-   "Look at the circle. It is on the left hand side.",
+   "Put your finger on the square. Do not turn the page.",
+   "Left is the side of your L hand. Right is the side of your right hand.",
+   "Look at the circle. Which hand is on its side?",
    "So the circle is to the left of the square. Circle left."
   ],
   "why": "The circle is on the side of your left hand.",
@@ -80,9 +80,9 @@
  "ido-0": {
   "goal": "We decide: is the triangle to the left or right of the circle.",
   "steps": [
-   "Put your finger on the circle. Look at the picture in front of you.",
-   "Left is your left hand side. Right is your right hand side.",
-   "Look at the triangle. It is on the left hand side.",
+   "Put your finger on the circle. Do not turn the page.",
+   "Left is the side of your L hand. Right is the side of your right hand.",
+   "Look at the triangle. Which hand is on its side?",
    "So the triangle is to the left of the circle. Circle left."
   ],
   "why": "The triangle is on the side of your left hand.",
@@ -96,9 +96,9 @@
  "wedo-0": {
   "goal": "We decide: is the heart to the left or right of the square.",
   "steps": [
-   "Put your finger on the square. Look at the picture in front of you.",
-   "Left is your left hand side. Right is your right hand side.",
-   "Look at the heart. It is on the right hand side.",
+   "Put your finger on the square. Do not turn the page.",
+   "Left is the side of your L hand. Right is the side of your right hand.",
+   "Look at the heart. Which hand is on its side?",
    "So the heart is to the right of the square. Circle right."
   ],
   "why": "The heart is on the side of your right hand.",
@@ -112,9 +112,9 @@
  "youdo-0": {
   "goal": "We decide: is the star to the left or right of the circle.",
   "steps": [
-   "Put your finger on the circle. Look at the picture in front of you.",
-   "Left is your left hand side. Right is your right hand side.",
-   "Look at the star. It is on the left hand side.",
+   "Put your finger on the circle. Do not turn the page.",
+   "Left is the side of your L hand. Right is the side of your right hand.",
+   "Look at the star. Which hand is on its side?",
    "So the star is to the left of the circle. Circle left."
   ],
   "why": "The star is on the side of your left hand.",
@@ -128,9 +128,9 @@
  "youdo-1": {
   "goal": "We decide: is the square to the left or right of the heart.",
   "steps": [
-   "Put your finger on the heart. Look at the picture in front of you.",
-   "Left is your left hand side. Right is your right hand side.",
-   "Look at the square. It is on the right hand side.",
+   "Put your finger on the heart. Do not turn the page.",
+   "Left is the side of your L hand. Right is the side of your right hand.",
+   "Look at the square. Which hand is on its side?",
    "So the square is to the right of the heart. Circle right."
   ],
   "why": "The square is on the side of your right hand.",
@@ -288,9 +288,9 @@
  "youdo-7": {
   "goal": "We find: all the shapes to the right of the heart.",
   "steps": [
-   "Put your finger on the heart. Look at the picture in front of you.",
+   "Put your finger on the heart. Do not turn the page.",
    "Right is the side of your right hand.",
-   "Look at every shape on that side: the star and the triangle.",
+   "Look at every shape on that side of the heart.",
    "So circle the star and the triangle."
   ],
   "why": "Both shapes are on the right side of the heart.",

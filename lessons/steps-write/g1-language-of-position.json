@@ -51,8 +51,7 @@
   "steps": [
    "Put your finger on the ball.",
    "Between means in the middle, with one thing on each side.",
-   "Look left of the ball: the book.",
-   "Look right of the ball: the can.",
+   "Look at the thing on each side of the ball.",
    "So the ball is between the book and the can. Circle book and can."
   ],
   "why": "Between needs 2 things, one on each side.",
@@ -66,9 +65,9 @@
  "ido-0": {
   "goal": "We find: the shape to the left of the square.",
   "steps": [
-   "Put your finger on the square.",
+   "Put your finger on the square. Do not turn the page.",
    "Hold up your left hand. The L is for left.",
-   "Look at the shape on that side of the square: the triangle.",
+   "Look at the shape next to the square on that side.",
    "So circle B, the triangle."
   ],
   "why": "Left is the side of your left hand, and the triangle is there.",
@@ -100,8 +99,7 @@
   "steps": [
    "Put your finger on the car.",
    "Between means in the middle, with one thing on each side.",
-   "Look left of the car: the cup.",
-   "Look right of the car: the bucket.",
+   "Look at the thing on each side of the car.",
    "So the car is between the cup and the bucket. Circle cup and bucket."
   ],
   "why": "Between needs 2 things, one on each side.",
@@ -131,9 +129,9 @@
  "wedo-0": {
   "goal": "We find: the animal to the right of the frog.",
   "steps": [
-   "Put your finger on the frog.",
+   "Put your finger on the frog. Do not turn the page.",
    "Right is the side of your right hand.",
-   "Look at the animal on that side of the frog: the cat.",
+   "Look at the animal next to the frog on that side.",
    "So circle the cat."
   ],
   "why": "Right is the side of your right hand, and the cat is there.",
@@ -179,9 +177,9 @@
  "youdo-0": {
   "goal": "We find: the thing to the left of the ball.",
   "steps": [
-   "Put your finger on the ball.",
-   "Left is the side of your left hand.",
-   "Look at the thing on that side of the ball: the apple.",
+   "Put your finger on the ball. Do not turn the page.",
+   "Left is the side of your L hand.",
+   "Look at the thing next to the ball on that side.",
    "So circle the apple."
   ],
   "why": "Left is the side of your left hand, and the apple is there.",
@@ -197,7 +195,7 @@
   "steps": [
    "Put one finger on the cat and one on the frog.",
    "Between means in the middle, with one thing on each side.",
-   "Look at the animal in the middle: the bird.",
+   "Look at the animal in the middle of your fingers.",
    "So circle the bird."
   ],
   "why": "The bird has the cat on one side and the frog on the other.",
@@ -243,9 +241,9 @@
  "youdo-7": {
   "goal": "We find: the shape right of the circle and left of the star.",
   "steps": [
-   "Put your finger on the circle. Shapes to its right: C, D, E.",
-   "Now find the star. Shapes to its left: A, B, C.",
-   "Only C fits both clues: the square.",
+   "Put your finger on the circle. The shape is on its right side.",
+   "Now find the star. The shape is on its left side.",
+   "Look between the circle and the star. Which shape fits both clues?",
    "So circle C, the square."
   ],
   "why": "The shape must fit both clues, and only C does.",

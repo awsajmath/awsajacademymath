@@ -98,8 +98,8 @@
   "goal": "We find: where Aisha faces now.",
   "steps": [
    "Aisha starts facing N. Each quarter turn moves 1 letter.",
-   "Clockwise is the way clock hands go: N, E, S, W.",
-   "Move 1 letter clockwise: N to E.",
+   "Clockwise is the way clock hands go.",
+   "Move 1 letter clockwise from N.",
    "So Aisha faces E."
   ],
   "why": "N, E, S and W go round the circle, and each quarter turn moves 1 letter.",
@@ -115,9 +115,9 @@
   "goal": "We decide: which turn is 12 to 9.",
   "steps": [
    "The minute hand starts at 12 and stops at 9.",
-   "Count the quarters: 12 to 3, 3 to 6, 6 to 9.",
-   "That is 3 quarters. Clock hands always turn clockwise.",
-   "So circle c) three-quarter turn clockwise."
+   "Count the quarters: 12 to 3, 3 to 6, 6 to 9. That is 3.",
+   "Which way do clock hands turn?",
+   "So 3 quarters the way clock hands go is a three-quarter turn clockwise. Circle c)."
   ],
   "why": "The clock has 4 quarters, and the hand turned 3 of them the clock way.",
   "say": [
@@ -131,9 +131,9 @@
   "goal": "We decide: which turn is N to E.",
   "steps": [
    "The gray arrow points N: the start. The red arrow points E: the end.",
-   "Go round the short way: N to E. Count the quarters: 1.",
-   "It goes the way clock hands go: clockwise.",
-   "So circle a) quarter turn clockwise."
+   "Go round the short way from N to E. Count the quarters: 1.",
+   "Which way did you go: the way clock hands go, or the other way?",
+   "So 1 quarter the way clock hands go is a quarter turn clockwise. Circle a)."
   ],
   "why": "N to E is 1 quarter of a full turn, the way clock hands go.",
   "say": [
@@ -148,7 +148,7 @@
   "steps": [
    "Ali starts facing N. Each quarter turn moves 1 letter.",
    "Counterclockwise is the other way from clock hands.",
-   "Move 1 letter counterclockwise: N to W.",
+   "Move 1 letter counterclockwise from N.",
    "So circle b). Ali faces W now."
   ],
   "why": "Counterclockwise goes the other way from clock hands, so from N it goes to W.",
@@ -164,14 +164,14 @@
   "goal": "We find: where the arrow faces now.",
   "steps": [
    "The arrow starts facing N. Each quarter turn moves 1 letter.",
-   "A half turn is 2 quarter turns, clockwise.",
-   "Move 2 letters: 1 to E, 2 to S.",
+   "A half turn is 2 quarter turns. Go clockwise.",
+   "Move 2 letters clockwise from N: 1, 2.",
    "So the arrow faces S."
   ],
   "why": "N, E, S and W go round the circle, and a half turn moves 2 letters.",
   "say": [
    "A half turn is 2 quarters.",
-   "N to E to S.",
+   "Go the clock way.",
    "It faces S."
   ],
   "answer": "The arrow faces S."
@@ -181,8 +181,8 @@
   "steps": [
    "The minute hand starts at 12 and stops at 3.",
    "Count the quarters: 12 to 3 is 1 quarter.",
-   "Clock hands always turn clockwise.",
-   "So circle a) quarter turn clockwise."
+   "Which way do clock hands turn?",
+   "So 1 quarter the way clock hands go is a quarter turn clockwise. Circle a)."
   ],
   "why": "The clock has 4 quarters, and 12 to 3 is 1 of them, the clock way.",
   "say": [
@@ -197,8 +197,8 @@
   "steps": [
    "Look at the start: N. Look at the end: E.",
    "Turn your pencil from N to E. Count the quarter turns: 1.",
-   "It goes the way clock hands go: clockwise.",
-   "So circle a) quarter turn clockwise."
+   "Which way did the pencil go: the way clock hands go, or the other way?",
+   "So 1 quarter the way clock hands go is a quarter turn clockwise. Circle a)."
   ],
   "why": "N to E is 1 quarter of a full turn, the way clock hands go.",
   "say": [
@@ -213,8 +213,7 @@
   "steps": [
    "Look at the start: E. Look at the end: W.",
    "Turn your pencil from E to W. Count the quarter turns: 1, 2.",
-   "2 quarter turns make a half turn.",
-   "So circle b) half turn."
+   "So 2 quarter turns make a half turn. Circle b) half turn."
   ],
   "why": "A full turn has 4 quarters, and 2 quarters make a half turn.",
   "say": [
@@ -228,8 +227,8 @@
   "goal": "We find: where the arrow faces now.",
   "steps": [
    "The arrow starts facing E. Each quarter turn moves 1 letter.",
-   "Clockwise is the way clock hands go: N, E, S, W.",
-   "Move 1 letter clockwise: E to S.",
+   "Clockwise is the way clock hands go.",
+   "Move 1 letter clockwise from E.",
    "So the arrow faces S."
   ],
   "why": "N, E, S and W go round the circle, and each quarter turn moves 1 letter.",
@@ -245,16 +244,15 @@
   "steps": [
    "The arrow starts facing N. Each quarter turn moves 1 letter.",
    "Counterclockwise is the other way from clock hands.",
-   "A three-quarter turn is 3 quarter turns. Move 3 letters.",
-   "1 to W, 2 to S, 3 to E.",
+   "A three-quarter turn is 3 quarter turns.",
+   "Move 3 letters counterclockwise from N: 1, 2, 3.",
    "So the arrow faces E."
   ],
   "why": "Each quarter turn moves 1 letter, so 3 quarter turns move 3 letters.",
   "say": [
    "Start at N.",
    "Go the other way.",
-   "W, S, E.",
-   "It faces E."
+   "3 letters: it faces E."
   ],
   "answer": "The arrow faces E."
  },
@@ -263,12 +261,12 @@
   "steps": [
    "The minute hand starts at 12 and stops at 6.",
    "Count the quarters: 12 to 3, 3 to 6. That is 2.",
-   "2 quarters make a half turn. Clock hands always turn clockwise.",
-   "So circle b) half turn clockwise."
+   "Which way do clock hands turn?",
+   "So 2 quarters the way clock hands go is a half turn clockwise. Circle b)."
   ],
   "why": "The clock has 4 quarters, and 12 to 6 is 2 of them: halfway round.",
   "say": [
-   "12 to 3, 6.",
+   "12 to 3, 3 to 6.",
    "That is 2 quarters.",
    "A half turn clockwise."
   ],
@@ -279,16 +277,15 @@
   "steps": [
    "The arrow starts facing N. Each quarter turn moves 1 letter.",
    "Clockwise is the way clock hands go.",
-   "A three-quarter turn is 3 quarter turns. Move 3 letters.",
-   "1 to E, 2 to S, 3 to W.",
+   "A three-quarter turn is 3 quarter turns.",
+   "Move 3 letters clockwise from N: 1, 2, 3.",
    "So draw the arrow pointing to W."
   ],
   "why": "Each quarter turn moves 1 letter, so 3 quarter turns move 3 letters.",
   "say": [
    "Start at N.",
    "Go the clock way.",
-   "E, S, W.",
-   "It points to W."
+   "3 letters: it points to W."
   ],
   "answer": "The arrow points to W."
  }
