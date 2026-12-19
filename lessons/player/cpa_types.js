@@ -13878,24 +13878,30 @@
 
   /* ---------------------------------------------------------------- multiply-by-1-digit: a 2- to 4-digit number times 2 to 9 (G2-G5)
      "Work out 243 × 4 with place value counters.", "Find 24 × 2. Use the chart. 2 × 4 = 2 × 20 = 24 × 2 =", "Find 71 × 3 in
-     columns.", "Partition 21. Multiply each part by 4. Add the parts.", Warm-up and Check items ("56 × 3 ="), the card's own
-     column layout with no numbers in the words ("Multiply."), 2 sums in one problem (the first is modeled) and one-step
-     stories with just the 2 numbers ("A box has 46 pens. Find the pens in 3 boxes.", "A bus travels 156 km each day. Find
-     the km in 3 days. 156 × 3 = km"). The big number has 2 or more digits that are not 0 (30 × 3 and 200 × 4 are left out);
-     times table facts (up to 12) are left out. Claims (says, True or False, Yes or No, agree), Circle/Which, Explain,
-     estimates, missing numbers, the number line, factor pairs, ×10 then halve, other numbers and multi-step stories are
-     left out.
-     Make it (always open): the number in place value counters (base ten for "with base 10"), then n equal rows of it; push
-     each column together from the ones, and exchange 10 for 1 of the next place.
-     See it: G2-G3 (and partition, chart, part-whole, base 10): a grid (area model) with the parts on top and n at the side,
-     each cell "part × n", then add (? for the total); G2-G3 column method: the parts' rows under the line, then add; G4-G5
-     and "short method": the short multiplication layout with empty answer boxes and small exchange boxes, the ones column
-     first. No step or picture gives the answer or a part of it. */
+     columns.", "Partition 21. Multiply each part by 4. Add the parts.", "Find 19 × 3. Partition 19 into 10 and 9. 19 × 3 = 30 + 27 =",
+     "Find 2,114 × 3. 12 ones: exchange 10 ones for 1 ten.", Warm-up and Check items ("56 × 3 ="), the card's own column layout
+     with no numbers in the words ("Multiply."), 2 sums in one problem (the first is modeled) and one-step stories with just
+     the 2 numbers ("A box has 46 pens. Find the pens in 3 boxes."). The big number has 2 or more digits that are not 0 (30 × 3
+     and 200 × 4 are left out); times table facts (up to 12) are left out. Claims (says, True or False, Yes or No, agree),
+     Circle/Which, Explain, estimates, missing numbers, the number line, factor pairs, ×10 then halve, other numbers and
+     multi-step stories are left out. Left out too when the card doubles, halves, counts in steps (25, 50, 75), adds the number
+     to itself or uses factors (and does not partition), and the "Multiplication facts" / "Multiply facts" Warm-up tags.
+     The card decides the method (design check 19 Dec): its tp, Make it and See it are read.
+     Make it (always open): the number in place value counters (base ten rods and cubes when the problem or the card's Make it
+     says base 10, rods or cubes, G2-G3, under 100; base ten colors from tk.css), then n equal rows of it; then one step for
+     each place from the ones: push it together; 10 or more: ring each 10, cross it out, 1 new counter in the next place
+     (dashed gold); last step: count what is in each place.
+     See it: an area model (the parts on top, n at the side, each box "part × n", in the order and the way round of the card's
+     own facts) for partition, chart, bar and area model cards, and in G4-G5 when the card's tp partitions and does not
+     exchange in columns; a part-whole model where the problem or the card's See it says part-whole or "the partition";
+     G2-G3 column method: one row a step (ones first), then add; the short method (G4-G5 by default, "short method", columns
+     from 100, a card that exchanges in columns): one step for each place with its column ringed, then read the answer.
+     No step or picture gives the answer or a part of it. Only the last See it step starts with "So". */
   const MB_PW = (k, n) => P10_W[k][n === 1 ? 0 : 1];
   const mbParts = A => { const d = p10Dig(String(A)), hi = Math.max(...Object.keys(d).map(Number)), out = []; for (let k = hi; k >= 0; k--) if (+d[k]) out.push({ k, dg: +d[k], v: +d[k] * 10 ** k }); return out; };
   const mbCoin = (x, y, k, r) => { const lab = P10_V(k), fs = lab.length <= 1 ? 11 : lab.length <= 2 ? 10 : lab.length <= 3 ? 8 : 6.5;
     return `<circle cx="${x}" cy="${y}" r="${r}" fill="${P10_COL[k]}" stroke="${INK}" stroke-width="1.1"/>` + txt(x, y + 1, lab, { size: fs, fill: '#fff' }); };
-  // n rows of A on a place value mat: counters (or o.blocks: ten rods and cubes), up to 5 in a line; o.ring: a column in gold
+  // n rows of A on a place value mat (kept as it was: multiply-by-2-digit uses it)
   function mbRows(A, n, o) {
     o = o || {}; const d = p10Dig(String(A)), hi = Math.max(...Object.keys(d).map(Number)), cols = []; for (let k = hi; k >= 0; k--) cols.push(k);
     const r = 10, g = 22, CW = 5 * g + 14, LW = fmt(A).length * 13 + 24, head = 32, Y0 = 12;
@@ -13916,7 +13922,73 @@
     if (o.ring != null) { const i = cols.indexOf(o.ring); if (i >= 0) s += `<rect x="${LW + i * CW + 3}" y="${Y0 - 8}" width="${CW - 6}" height="${head + n * RH + 16}" rx="12" fill="none" stroke="${GOLD}" stroke-width="4.5"/>`; }
     return svg(W, H + (o.ring != null ? 4 : 0), s);
   }
-  // the grid (area model): A's parts across the top (red), n at the side (blue); o.ex: "part × n" in each cell; o.ask: "Add: ?" under it
+  // base ten colors (lessons/player/tk/tk.css): ones red, tens yellow, hundreds blue; unit lines in the edge color
+  const MB_B10 = { 0: ['#e8352e', '#6e1210'], 1: ['#ffd21f', '#7a5c00'], 2: ['#3d8be0', '#123e6e'], 3: ['#3d8be0', '#123e6e'] };
+  // one piece's slot on the mat: counters (radius 14, 17 for thousands, 20 above; 5 to a line) or base ten (cubes 5, rods 10, flats 3 to a line)
+  const mbSlot = (k, bl) => bl ? (k === 0 ? { w: 24, h: 24, per: 5 } : k === 1 ? { w: 19, h: 80, per: 10 } : { w: 80, h: 80, per: 3 })
+    : (r => ({ w: 2 * r + 5, h: 2 * r + 5, per: 5, r }))(k >= 4 ? 20 : k === 3 ? 17 : 14);
+  // a piece in the slot whose top left is (x, y); st: '' | 'fade' (exchanged away) | 'new' (the 1 made by an exchange)
+  function mbPiece(k, bl, x, y, st) {
+    const S = mbSlot(k, bl); let s = '';
+    if (!bl) { const cx = x + S.w / 2, cy = y + S.h / 2, lab = P10_V(k), fs = lab.length <= 1 ? 15 : lab.length <= 2 ? 13 : 11;
+      s = `<circle cx="${cx}" cy="${cy}" r="${S.r}" fill="${P10_COL[k]}" stroke="${st === 'new' ? GOLD : INK}" stroke-width="${st === 'new' ? 3 : 1.2}"${st === 'new' ? ' stroke-dasharray="5 3"' : ''}/>` + txt(cx, cy + 1, lab, { size: fs, fill: '#fff' }); }
+    else { const [f, e] = MB_B10[Math.min(k, 3)];
+      if (k === 0) s = `<rect x="${x + 2}" y="${y + 2}" width="20" height="20" fill="${f}" stroke="${e}" stroke-width="1.6"/>`;
+      else if (k === 1) { s = `<rect x="${x + 2}" y="${y + 3}" width="15" height="74" fill="${f}" stroke="${e}" stroke-width="1.6"/>`;
+        for (let q = 1; q < 10; q++) s += `<line x1="${x + 2}" x2="${x + 17}" y1="${y + 3 + q * 7.4}" y2="${y + 3 + q * 7.4}" stroke="${e}" stroke-width=".9"/>`; }
+      else { s = `<rect x="${x + 3}" y="${y + 3}" width="74" height="74" fill="${f}" stroke="${e}" stroke-width="1.6"/>`;
+        for (let q = 1; q < 10; q++) s += `<line x1="${x + 3 + q * 7.4}" x2="${x + 3 + q * 7.4}" y1="${y + 3}" y2="${y + 77}" stroke="${e}" stroke-width=".7"/><line x1="${x + 3}" x2="${x + 77}" y1="${y + 3 + q * 7.4}" y2="${y + 3 + q * 7.4}" stroke="${e}" stroke-width=".7"/>`; }
+      if (st === 'new') s += `<rect x="${x}" y="${y}" width="${S.w}" height="${S.h}" rx="4" fill="none" stroke="${GOLD}" stroke-width="3" stroke-dasharray="5 3"/>`; }
+    return st === 'fade' ? `<g opacity=".3">${s}</g>` : s;
+  }
+  // the exchange mat: n rows of A, then the places pushed together one at a time from the ones.
+  // o.upto = k: the places under k are done (what is left after the exchange), place k is pushed together (each 10 ringed);
+  // o.ex: place k's tens of pieces are crossed out and the new pieces wait at the foot of the next place; o.final: every place done.
+  function mbMat(A, n, o) {
+    o = o || {}; const bl = !!o.blocks, d = p10Dig(String(A)), hi = Math.max(...Object.keys(d).map(Number)), dg = k => +d[k] || 0;
+    const V = [], Cy = []; let c = 0; for (let k = 0; k <= hi + 1; k++) { V[k] = dg(k) * n + c; c = Math.floor(V[k] / 10); Cy[k] = c; }
+    const up = o.final ? hi + 2 : o.upto == null ? -1 : o.upto;
+    const top = (o.final || (up === hi && o.ex)) && Cy[hi] > 0 ? hi + 1 : hi, cols = []; for (let k = top; k >= 0; k--) cols.push(k);
+    const st = k => k < up ? 'done' : k === up ? 'pile' : 'rows';
+    const S = k => mbSlot(k, bl), CW = k => S(k).per * S(k).w + 18;
+    const lines = (m, k) => Math.ceil(m / S(k).per);
+    const grpH = k => (10 / S(k).per) * S(k).h + 10;   // a ringed group of 10 (cubes and counters: 2 lines of 5; rods: 1 line of 10)
+    const pileH = (v, k, grp) => grp ? Math.floor(v / 10) * grpH(k) + lines(v % 10, k) * S(k).h : lines(v, k) * S(k).h;
+    const RH = Math.max(...cols.filter(k => k <= hi).map(k => Math.max(1, lines(dg(k), k)) * S(k).h)) + 14;
+    const anyRows = cols.some(k => st(k) === 'rows'), bandK = o.ex && up >= 0 && up + 1 <= top ? up + 1 : null;
+    const bandH = bandK != null ? lines(Cy[up], bandK) * S(bandK).h + 18 : 0;
+    let bodyH = anyRows ? n * RH + bandH : 0;
+    cols.forEach(k => { if (st(k) === 'pile') bodyH = Math.max(bodyH, pileH(V[k], k, true) + 16); if (st(k) === 'done') bodyH = Math.max(bodyH, pileH(V[k] % 10, k) + 16); });
+    bodyH = Math.max(bodyH, S(0).h + 16);
+    const LW = anyRows ? fmt(A).length * 13 + 26 : 14, head = 34, Y0 = 12, Bt = Y0 + head;
+    const XS = {}; let xx = LW; cols.forEach(k => { XS[k] = xx; xx += CW(k); });
+    const W = xx + 14, HD = bl ? { 0: 'Ones', 1: 'Tens', 2: 'Hundreds' } : P10_HD; let s = defs;
+    cols.forEach(k => { const x = XS[k], w = CW(k);
+      s += `<rect x="${x}" y="${Y0}" width="${w}" height="${head}" fill="#F1F4F8" stroke="${INK}" stroke-width="2"/>` + txt(x + w / 2, Y0 + head / 2 + 1, HD[k], { size: 18, fill: bl ? MB_B10[Math.min(k, 3)][1] : P10_COL[k] });
+      s += `<rect x="${x}" y="${Bt}" width="${w}" height="${bodyH}" fill="#fff" stroke="${INK}" stroke-width="2"/>`; });
+    if (anyRows) for (let row = 0; row < n; row++) { const y = Bt + row * RH;
+      s += txt(LW - 10, y + RH / 2 + 1, fmt(A), { size: 18, anchor: 'end', fill: RED });
+      cols.forEach(k => { if (st(k) !== 'rows') return; const x = XS[k], P = S(k);
+        if (row) s += `<line x1="${x}" x2="${x + CW(k)}" y1="${y}" y2="${y}" stroke="${MUTE}" stroke-width="1.4" stroke-dasharray="5 4"/>`;
+        for (let j = 0; j < dg(k); j++) s += mbPiece(k, bl, x + 9 + (j % P.per) * P.w, y + 7 + Math.floor(j / P.per) * P.h, ''); }); }
+    let arrowFrom = null;
+    cols.forEach(k => { const x = XS[k], P = S(k);
+      if (st(k) === 'done') { for (let j = 0; j < V[k] % 10; j++) s += mbPiece(k, bl, x + 9 + (j % P.per) * P.w, Bt + 8 + Math.floor(j / P.per) * P.h, ''); }
+      if (st(k) === 'pile') { let y = Bt + 8; const G = Math.floor(V[k] / 10);
+        for (let gi = 0; gi < G; gi++) { const gh = (10 / P.per) * P.h;
+          for (let j = 0; j < 10; j++) s += mbPiece(k, bl, x + 9 + (j % P.per) * P.w, y + Math.floor(j / P.per) * P.h, o.ex ? 'fade' : '');
+          s += `<rect x="${x + 5}" y="${y - 3}" width="${CW(k) - 10}" height="${gh + 6}" rx="10" fill="none" stroke="${GOLD}" stroke-width="3.5"/>`;
+          if (o.ex) s += `<path d="M${x + 10} ${y + gh}L${x + CW(k) - 10} ${y}" stroke="${GOLD}" stroke-width="3"/>`;
+          if (o.ex && gi === 0) arrowFrom = [x + 4, y + gh / 2];
+          y += grpH(k); }
+        for (let j = 0; j < V[k] % 10; j++) s += mbPiece(k, bl, x + 9 + (j % P.per) * P.w, y + Math.floor(j / P.per) * P.h, ''); } });
+    if (bandK != null) { const x = XS[bandK], P = S(bandK), y = Bt + n * RH;
+      s += `<line x1="${x}" x2="${x + CW(bandK)}" y1="${y}" y2="${y}" stroke="${GOLD}" stroke-width="2" stroke-dasharray="6 4"/>`;
+      for (let j = 0; j < Cy[up]; j++) s += mbPiece(bandK, bl, x + 9 + (j % P.per) * P.w, y + 9 + Math.floor(j / P.per) * P.h, 'new');
+      if (arrowFrom) s += arrow(arrowFrom[0], arrowFrom[1], x + 9 + Math.min(Cy[up], P.per) * P.w + 6, y + 9 + P.h / 2); }
+    return svg(W, Bt + bodyH + 12, s);
+  }
+  // the area model: A's parts across the top (red), n at the side (blue); o.ex: each box "part × n" (o.nf: "n × part"); o.ask: "Add the parts: ?" under it
   function mbGrid(A, n, o) {
     o = o || {}; const P = mbParts(A), X0 = 70, Y0 = 50, H = 96, ws = P.map(p => Math.max(118, fmt(p.v).length * 15 + 70)), W = X0 + ws.reduce((a, b) => a + b, 0) + 20;
     let s = '', x = X0;
@@ -13924,17 +13996,30 @@
     P.forEach((p, i) => { const w = ws[i];
       s += txt(x + w / 2, Y0 - 22, fmt(p.v), { size: 26, w: 800, fill: RED });
       s += `<rect x="${x}" y="${Y0}" width="${w}" height="${H}" fill="${o.ex ? '#FFF8E1' : '#fff'}" stroke="${INK}" stroke-width="2.4"/>`;
-      if (o.ex) s += txt(x + w / 2, Y0 + H / 2, `${fmt(p.v)} × ${n}`, { size: 20, w: 700, fill: INK });
+      if (o.ex) s += txt(x + w / 2, Y0 + H / 2, o.nf ? `${n} × ${fmt(p.v)}` : `${fmt(p.v)} × ${n}`, { size: 20, w: 700, fill: INK });
       x += w; });
     let Ht = Y0 + H + 16;
-    if (o.ask) { s += txt(X0, Y0 + H + 34, `Add the ${P.length} parts: ${fmt(A)} × ${n} = ?`, { size: 20, w: 700, anchor: 'start', fill: GOLD }); Ht += 36; }
-    return svg(W, Ht, s);
+    if (o.ask) { const t = `Add the ${P.length} parts: ${fmt(A)} × ${n} = ?`; s += txt(X0, Y0 + H + 34, t, { size: 20, w: 700, anchor: 'start', fill: GOLD }); Ht += 36; }
+    return svg(Math.max(W, X0 + 340), Ht, s);
   }
-  // the column layout: A (red) over × n (blue) and a line, under a place value header. o.rows: the expanded method (one row per part,
-  // its "part × n" at the right, then a line and the total row); else the short method (one answer row, small exchange boxes under it).
-  // o.ring: a column (place) in gold; o.hi: rows in gold (expanded); o.ask: ? in the answer row
+  // the part-whole model: A on top, its parts under it; o.ex: "× n" and an empty box under each part; o.ask: "Add the parts: ?"
+  function mbPW(A, n, o) {
+    o = o || {}; const P = mbParts(A), bw = 112, gap = 30, rowW = P.length * bw + (P.length - 1) * gap, W = Math.max(rowW + 60, 380), x0 = (W - rowW) / 2, cx = W / 2;
+    let s = `<rect x="${cx - 70}" y="14" width="140" height="58" rx="10" fill="#FDECEC" stroke="${RED}" stroke-width="3"/>` + txt(cx, 44, fmt(A), { size: 30, w: 800, fill: RED });
+    P.forEach((p, i) => { const x = x0 + i * (bw + gap), mx = x + bw / 2;
+      s += `<line x1="${cx}" y1="72" x2="${mx}" y2="118" stroke="${INK}" stroke-width="2.4"/>`;
+      s += `<rect x="${x}" y="118" width="${bw}" height="54" rx="10" fill="#fff" stroke="${INK}" stroke-width="2.4"/>` + txt(mx, 146, fmt(p.v), { size: 26, w: 800, fill: RED });
+      if (o.ex) s += txt(mx, 196, `× ${n}`, { size: 24, w: 800, fill: BLUE }) + `<rect x="${x + 8}" y="214" width="${bw - 16}" height="48" rx="8" fill="#fff" stroke="${MUTE}" stroke-width="2.2" stroke-dasharray="6 4"/>`; });
+    let H = o.ex ? 276 : 186;
+    if (o.ask) { s += txt(x0, H + 18, `Add the ${P.length} parts: ${fmt(A)} × ${n} = ?`, { size: 20, w: 700, anchor: 'start', fill: GOLD }); H += 40; }
+    return svg(W, H, s);
+  }
+  // the column layout: A (red) over × n (blue) and a line, under a place value header, one column for each digit of the answer.
+  // o.rows: the expanded method (one row per part, its "part × n" at the right, then a line and the total row); else the short
+  // method (one answer row, small exchange boxes under it unless o.noEx). o.ring: a column (place) in gold; o.hi: rows in gold
+  // (expanded); o.ask: ? in the answer row; o.nf: "n × part"
   function mbCols(A, n, o) {
-    o = o || {}; const s0 = String(A).replace(/,/g, ''), nd = s0.length, nc = nd + 1, cw = 60, x0 = 64, P = mbParts(A).slice().reverse();
+    o = o || {}; const s0 = String(A).replace(/,/g, ''), nd = s0.length, nc = Math.max(nd, String(A * n).length), cw = 60, x0 = 64, P = mbParts(A).slice().reverse();
     const hd = 10, r1 = 46, r2 = 104, ln = 156, W = x0 + nc * cw + (o.rows ? 130 : 20); let s = '', y = ln + 10;
     const xc = k => x0 + (nc - 1 - k) * cw;   // the left of place k's column
     for (let k = nc - 1; k >= 0; k--) { const x = xc(k);
@@ -13947,14 +14032,14 @@
       P.forEach((p, i) => { const on = (o.hi || []).includes(i);
         if (on) s += `<rect x="${x0 - 6}" y="${y - 4}" width="${nc * cw + 124}" height="56" rx="8" fill="#FFF3C4" stroke="${GOLD}" stroke-width="3"/>`;
         for (let k = nc - 1; k >= 0; k--) s += ebox(xc(k) + 10, y + 2, cw - 20, 44);
-        s += txt(x0 + nc * cw + 12, y + 25, `${fmt(p.v)} × ${n}`, { size: 18, w: 700, anchor: 'start', fill: INK }); y += 58; });
+        s += txt(x0 + nc * cw + 12, y + 25, o.nf ? `${n} × ${fmt(p.v)}` : `${fmt(p.v)} × ${n}`, { size: 18, w: 700, anchor: 'start', fill: INK }); y += 58; });
       s += txt(x0 - 26, y + 22, '+', { size: 34, w: 800 }) + `<line x1="${x0 - 46}" x2="${x0 + nc * cw}" y1="${y + 50}" y2="${y + 50}" stroke="${INK}" stroke-width="4"/>`; y += 60;
       for (let k = nc - 1; k >= 0; k--) s += ebox(xc(k) + 8, y, cw - 16, 50, o.ask);
       y += 60;
     } else {
       for (let k = nc - 1; k >= 0; k--) s += ebox(xc(k) + 8, y, cw - 16, 50, o.ask);
-      y += 58; for (let k = nc - 1; k >= 1; k--) s += `<rect x="${xc(k) + cw / 2 - 12}" y="${y}" width="24" height="24" rx="4" fill="#fff" stroke="${MUTE}" stroke-width="1.6" stroke-dasharray="4 3"/>`;
-      y += 34;
+      y += 58; if (!o.noEx) for (let k = nd - 1; k >= 1; k--) s += `<rect x="${xc(k) + cw / 2 - 12}" y="${y}" width="24" height="24" rx="4" fill="#fff" stroke="${MUTE}" stroke-width="1.6" stroke-dasharray="4 3"/>`;
+      y += o.noEx ? 0 : 34;
     }
     if (o.ring != null) s += `<rect x="${xc(o.ring) + 3}" y="${hd - 6}" width="${cw - 6}" height="${y - hd}" rx="12" fill="none" stroke="${GOLD}" stroke-width="4.5"/>`;
     return svg(W, y + 6, s);
@@ -13986,7 +14071,8 @@
     if (!/^G[2-5]$/.test(G)) return null;
     let w = (ctx.el ? cmdWords(ctx.el) : t) || t;
     w = w.replace(/★/g, ' ').replace(/\s+([.,?:])/g, '$1').replace(/\s+/g, ' ').trim();
-    w = w.replace(/^(Multiply 2-digit by 1-digit|Multiply 3-digit by 1-digit|Multiplication facts|Multiplication|Multiply facts|Multiply)(?=\d)/, '');   // the Warm-up tag, run into the sum
+    if (/^(Multiplication facts|Multiply facts)/.test(w)) return null;   // a times facts Warm-up: the card counts or uses facts
+    w = w.replace(/^(Multiply 2-digit by 1-digit|Multiply 3-digit by 1-digit|Multiplication|Multiply)(?=\d)/, '');   // the Warm-up tag, run into the sum
     if (/\b(True|False|Circle|Explain|Which|says?|correct|agree|Agree|Disagree|mistake|Estimate|estimate|closest|number line|jumps?|factor|halve|Half|digit cards?|missing|Who|both|ways|fewer steps|method:|['’]s (method|way)|round|Draw|Ring|Choose)\b|Yes ?No|[a-d]\)|÷|−|\d\.\d|\d\s*\/\s*\d|<|>/.test(w)) return null;
     const N = '(\\d{1,3}(?:,\\d{3})+|\\d+)', pn = s => +String(s).replace(/,/g, '');
     if (new RegExp(`${N} ?× ?${N} ?×`).test(w)) return null;   // 3 numbers multiplied
@@ -14000,7 +14086,6 @@
       const isPart = v => mbParts(uniq[0].A).some(p => p.v === v || p.dg === v);
       if ((h.y === uniq[0].n && isPart(h.x)) || (h.x === uniq[0].n && isPart(h.y))) continue;
       if ((h.x >= 10 && h.x < 10000 && h.y >= 2 && h.y <= 9) || (h.y >= 10 && h.y < 10000 && h.x >= 2 && h.x <= 9)) { uniq.push({ A: Math.max(h.x, h.y), n: Math.min(h.x, h.y), s: h.s }); hints.splice(hints.indexOf(h), 1); } }
-    let blocks = /\bbase (10|ten)\b/i.test(w);
     // phrases that may stay; each is checked against the numbers below
     const said = [];
     w = w.replace(new RegExp(`\\bPartition ${N}(?: into ${N} and ${N})?(?: first)?\\.`, 'g'), (m, a, b, c) => { said.push(['part', pn(a), b ? [pn(b), pn(c)] : null]); return ' '; });
@@ -14009,6 +14094,8 @@
     w = w.replace(new RegExp(`\\b(\\d) rows of ${N}\\.`, 'g'), (m, a, b) => { said.push(['build', pn(b), +a]); return ' '; });
     w = w.replace(/\bNo exchange\./g, () => { said.push(['noex']); return ' '; });
     w = w.replace(/\bKeep the 0 in the ones\./g, () => { said.push(['zero']); return ' '; });
+    w = w.replace(/\b(\d+) ones: exchange 10 ones for 1 ten\./g, (m, a) => { said.push(['ones', +a]); return ' '; });
+    w = w.replace(new RegExp(`E\\s*=\\s*${N}\\s*\\+\\s*${N}(?:\\s*\\+\\s*${N})?\\s*=$`), (m, a, b, c) => { said.push(['tail', [a, b, c].filter(Boolean).map(pn)]); return 'E ='; });   // "19 × 3 = 30 + 27 =": the part products
     const OK = ['Use the partition to work out', 'Complete the column method.', 'Use the column method.', 'in the column method.', 'in columns.', 'with the short method.', 'with place value counters.',
       'with base 10.', 'with base ten.', 'with the part-whole model.', 'Use the chart.', 'Count each column.', 'thousands hundreds tens ones', 'Add the parts.', 'Partition.', 'Find the answers.', 'Find the answer.',
       'Find the value of', 'Work it out.', 'Work out.', 'Work out', 'Multiply.', 'Complete.', 'Find'];
@@ -14029,51 +14116,93 @@
       if (!/[?.]/.test(w) || !/\b(Find|How many|How much)\b/.test(t)) return null;
       kindS = 'story-';
     }
-    if (said.some(x => x[0] === 'part' && (x[1] !== A || (x[2] && (x[2][0] + x[2][1] !== A || !mbParts(A).some(p => p.v === x[2][0]))))) || said.some(x => x[0] === 'each' && x[1] !== n) || said.some(x => x[0] === 'build' && (x[1] !== A || x[2] !== n))) return null;
-    // the card's own part facts ("2 × 4 = 2 × 20 = 24 × 2 =") are hints: each is n times a part (or digit) of A
     const P = mbParts(A), D = p10Dig(String(A)), hiK = Math.max(...Object.keys(D).map(Number));
+    if (said.some(x => x[0] === 'part' && (x[1] !== A || (x[2] && (x[2][0] + x[2][1] !== A || !P.some(p => p.v === x[2][0]))))) || said.some(x => x[0] === 'each' && x[1] !== n) || said.some(x => x[0] === 'build' && (x[1] !== A || x[2] !== n))) return null;
+    if (said.some(x => x[0] === 'ones' && x[1] !== (+D[0] || 0) * n)) return null;
+    if (said.some(x => x[0] === 'tail' && (x[1].length !== P.length || x[1].slice().sort((a, b) => a - b).join() !== P.map(p => p.v * n).sort((a, b) => a - b).join()))) return null;
+    // the card's own part facts ("2 × 4 = 2 × 20 = 24 × 2 =") are hints: each is n times a part (or digit) of A
     if (hints.some(h => !((h.y === n && P.some(p => p.v === h.x || p.dg === h.x)) || (h.x === n && P.some(p => p.v === h.y || p.dg === h.y))))) return null;
     const e2 = uniq[1]; if (uniq.length > 2 || (e2 && kindS)) return null;
+    // the card: another strategy (double, halve, count in steps, add the number to itself, factors) and no partition: not this type
+    const cd = ctx.card || {}, cTp = String(cd.tp || ''), cMake = [].concat(cd.make || []).join(' '), cSee = [].concat(cd.see || []).join(' '), cardT = [cTp, cMake, cSee].join(' ');
+    if ((/\bdoubl|\bhalve|\bhalf\b|count in \d|factor|× 2 × 3/i.test(cardT) || cardT.includes(`${fmt(A)}, ${fmt(2 * A)}, ${fmt(3 * A)}`) || cardT.includes(`${fmt(A)} + ${fmt(A)}`)) && !/multiply each part|partition|area model|double each digit/i.test(cardT)) return null;
     // exchanges, place by place from the ones (no digit of the answer is said)
-    const exch = []; let c = 0; for (let k = 0; k <= hiK; k++) { const v = (+D[k] || 0) * n + c; exch[k] = v >= 10; c = Math.floor(v / 10); }
+    const exch = [], cin = []; let c = 0; for (let k = 0; k <= hiK; k++) { cin[k] = c; const v = (+D[k] || 0) * n + c; exch[k] = v >= 10; c = Math.floor(v / 10); }
+    const anyEx = exch.slice(0, hiK).some(Boolean);   // an exchange inside the number (the top place only writes its digits)
     if (said.some(x => x[0] === 'noex') && exch.some(Boolean)) return null;
     if (said.some(x => x[0] === 'zero') && +D[0] !== 0) return null;
     const all = (ctx.el ? cmdWords(ctx.el) : t) || t;
-    blocks = blocks && A < 100 && !/counters/i.test(all);
+    const blocks = (/\bbase (10|ten)\b/i.test(all) || /\bbase[- ](10|ten)\b|\brods?\b|\bcubes?\b/i.test(cMake)) && A < 100 && /^G[23]$/.test(G) && !/counters/i.test(all);
+    // the method: the problem's words first, then the card (G4-G5)
+    const tensDigitFact = hiK >= 1 && +D[1] > 0 && new RegExp(`(^|[^\\d,])${+D[1]} × ${n} =`).test(cTp) && !P.some(p => p.k === 0 && p.dg === +D[1]);
+    const cardShort = /\bexchange \d|\bwrite \d+,? (and )?exchange|column|exchanged digit|each digit/i.test(cTp) || tensDigitFact;
+    const cardPart = /area model|partition|\bsplit|each part|\d+ is \d+ and \d+|each place value, then add/i.test(cTp + (quick ? ' ' + cSee : '')) || P.some(p => p.k >= 1 && (cTp.includes(`${fmt(p.v)} × ${n} =`) || cTp.includes(`${n} × ${fmt(p.v)} =`)));
     const colW = /column/i.test(all) && !/partition|part-whole|chart/i.test(all);
-    const short = /short method/i.test(all) || (colW && A >= 100) || (/^G[45]$/.test(G) && !/partition|part-whole|chart|base (10|ten)|builds?|each part/i.test(all));
+    const textPart = /partition|part-whole|chart|base (10|ten)|builds?|each part/i.test(all);
+    const short = /short method/i.test(all) || (colW && A >= 100) || (/^G[45]$/.test(G) && !textPart && (colW || cardShort || !cardPart));
     const cols = !short && colW;
-    const kind = kindS + (short ? 'short' : cols ? 'columns' : 'grid');
+    const pw = !short && !cols && (/part-whole|the partition\b/i.test(all) || /part-whole/i.test(cSee));
+    const kind = kindS + (short ? 'short' : cols ? 'columns' : pw ? 'part-whole' : 'area');
     const As = fmt(A), tool = blocks ? 'base ten' : 'place value counters';
     const unit = (k, m) => blocks ? `${m} ${k ? (m === 1 ? 'ten rod' : 'ten rods') : (m === 1 ? 'cube' : 'cubes')}` : `${m} ${MB_PW(k, m)}`;
     const partsW = cmdList(P.map(p => unit(p.k, p.dg))), PL = k => P10_W[k][1];
     const placesUp = []; for (let k = 1; k <= hiK; k++) placesUp.push(PL(k));
     const then = e2 ? ` Do ${e2.s} the same way.` : '';
     const story = kindS ? `The story is ${As} × ${n}. ` : '';
-    // Make it
-    const make = [{ text: `Make ${As} with ${tool}: ${partsW}.`, pic: () => mbRows(A, 1, { blocks }) },
-      { text: `Make ${n} rows of ${As}, all the same. That is ${As} × ${n}.`, pic: () => mbRows(A, n, { blocks }) },
-      { text: +D[0] === 0 ? `Start with the ones. There are no ones.` : `Push the ones together and count them. ${exch[0] ? `There are 10 or more: exchange each 10 ${blocks ? 'cubes for 1 ten rod' : 'ones for 1 ten'}. Put ${blocks ? 'it' : 'the ten'} in the tens.` : 'There are fewer than 10 ones: no exchange.'}`, pic: () => mbRows(A, n, { blocks, ring: 0 }) },
-      { text: `Do the same in the ${cmdList(placesUp)}. Exchange when there are 10 or more. Count what is in each place.${then}` }];
+    // the card's facts: the way round ("2 × 20": n first) and the order (ones first) of the hints
+    const hintPart = h => { const o = h.x === n && h.y !== n ? h.y : h.y === n && h.x !== n ? h.x : null; return o == null ? null : P.find(p => p.v === o) || P.find(p => p.dg === o && p.k === 0) || null; };
+    const hasH = hints.some(h => hintPart(h)), tpHas = f => P.some(p => p.k >= 1 && cTp.includes(f(p)));
+    const nf = hasH ? hints.some(h => h.x === n && h.y !== n && hintPart(h)) && !hints.some(h => h.y === n && h.x !== n && hintPart(h))
+      : tpHas(p => `${n} × ${fmt(p.v)} =`) && !tpHas(p => `${fmt(p.v)} × ${n} =`);   // no hints: the way round of the card's own facts
+    const fact = p => nf ? `${n} × ${fmt(p.v)}` : `${fmt(p.v)} × ${n}`;
+    const hOrder = hints.map(hintPart).filter(Boolean), Pord = hOrder.filter((p, i) => hOrder.indexOf(p) === i).concat(P.filter(p => !hOrder.includes(p)));
+    // Make it: one step for each place, from the ones
+    const piece = (k, m) => blocks ? (k === 0 ? (m === 1 ? 'cube' : 'cubes') : k === 1 ? (m === 1 ? 'ten rod' : 'ten rods') : (m === 1 ? 'hundred flat' : 'hundred flats')) : P10_W[k][m === 1 ? 0 : 1];
+    const make = [{ text: `Make ${As} with ${tool}: ${partsW}.`, pic: () => mbMat(A, 1, { blocks }) },
+      { text: `Make ${n} rows of ${As}, all the same. That is ${As} × ${n}.`, pic: () => mbMat(A, n, { blocks }) }];
+    let saidNo = false;
+    for (let k = 0; k <= hiK; k++) {
+      const d = +D[k] || 0, Pk = PL(k), nm = piece(k, 2);
+      let tx = k === 0 ? (d === 0 ? `Start with the ones. There are no ${nm}.` : `Push the ${nm} together.`)
+        : d === 0 ? (cin[k] ? `Push the ${Pk} together. There are no ${nm} in the rows, only the new ${piece(k, cin[k])}.` : `There are no ${nm} in the rows.`)
+        : `Push the ${nm} together${cin[k] ? ', with the new ' + piece(k, cin[k]) : ''}.`;
+      if (exch[k]) tx += ` There are 10 or more: exchange each 10 ${nm} for 1 ${piece(k + 1, 1)}.`;
+      else if (d || cin[k]) { if (exch.some(Boolean) || !saidNo) tx += ' There are fewer than 10: no exchange.'; saidNo = true; }
+      make.push({ text: tx, pic: () => mbMat(A, n, { blocks, upto: k, ex: exch[k] }) });
+    }
+    make.push({ text: `Count what is in each place.${then}`, pic: () => mbMat(A, n, { blocks, final: true }) });
     // See it
     let see;
-    const sumP = P.map(p => fmt(p.v)).join(' + ');
-    if (kind.endsWith('grid')) {
-      see = [{ text: `${story}Partition ${As}: ${sumP}. Draw a grid: ${n} at the side, the parts on top.`, pic: () => mbGrid(A, n, {}) },
-        { text: `So multiply each part by ${n}: ${cmdList(P.map(p => `${fmt(p.v)} × ${n}`))}. Add the parts.${then}`, pic: () => mbGrid(A, n, { ex: true, ask: true }) }];
-      if (quick) return { type: 'multiply-by-1-digit', kind, make: [], see: [{ text: `Partition ${As}: ${sumP}. Multiply each part by ${n}. Add the parts.${then}`, pic: () => mbGrid(A, n, { ex: true, ask: true }) }] };
+    const sumP = P.map(p => fmt(p.v)).join(' + '), factsW = cmdList(Pord.map(fact));
+    if (kind.endsWith('area')) {
+      see = [{ text: `${story}Partition ${As}: ${sumP}. Draw an area model: ${n} at the side, the parts on top.`, pic: () => mbGrid(A, n, {}) },
+        { text: `Multiply each part by ${n}: ${factsW}. Write each in its box.`, pic: () => mbGrid(A, n, { ex: true, nf }) },
+        { text: `So add the parts.${then}`, pic: () => mbGrid(A, n, { ex: true, nf, ask: true }) }];
+      if (quick) return { type: 'multiply-by-1-digit', kind, make: [], see: [{ text: `Partition ${As}: ${sumP}. Multiply each part by ${n}: ${factsW}. Add the parts.${then}`, pic: () => mbGrid(A, n, { ex: true, nf, ask: true }) }] };
+    } else if (kind.endsWith('part-whole')) {
+      see = [{ text: `${story}Draw a part-whole model: ${As} is ${cmdList(P.map(p => fmt(p.v)))}.`, pic: () => mbPW(A, n, {}) },
+        { text: `Write × ${n} under each part: ${factsW}.`, pic: () => mbPW(A, n, { ex: true }) },
+        { text: `So add the parts.${then}`, pic: () => mbPW(A, n, { ex: true, ask: true }) }];
+      if (quick) return { type: 'multiply-by-1-digit', kind, make: [], see: [{ text: `Draw a part-whole model: ${As} is ${cmdList(P.map(p => fmt(p.v)))}. Multiply each part by ${n}: ${factsW}. Add the parts.${then}`, pic: () => mbPW(A, n, { ex: true, ask: true }) }] };
     } else if (kind.endsWith('columns')) {
-      const up = P.slice().reverse();
-      see = [{ text: `${story}Write ${As} with ${n} under the ones. Line up the digits.`, pic: () => mbCols(A, n, { rows: true }) },
-        { text: `Multiply each part by ${n}, from the ones: ${cmdList(up.map(p => `${fmt(p.v)} × ${n}`))}. Write each answer on its own row.`, pic: () => mbCols(A, n, { rows: true, hi: up.map((_, i) => i) }) },
-        { text: `So add the rows. Write the answer.${then}`, pic: () => mbCols(A, n, { rows: true, ask: true }) }];
-      if (quick) return { type: 'multiply-by-1-digit', kind, make: [], see: [{ text: `Write ${As} with ${n} under the ones. Multiply each part by ${n}, from the ones. Add the rows.${then}`, pic: () => mbCols(A, n, { rows: true, ask: true }) }] };
+      const upP = P.slice().reverse();
+      see = [{ text: `${story}Write ${As} with ${n} under the ones. Line up the digits.`, pic: () => mbCols(A, n, { rows: true, nf }) }];
+      upP.forEach((p, i) => see.push({ text: i === 0 ? `${p.k === 0 ? 'Ones first' : 'First the ' + PL(p.k)}: ${fact(p)}. Write it on the first row.` : `Then the ${PL(p.k)}: ${fact(p)}. Write it on the next row.`, pic: () => mbCols(A, n, { rows: true, nf, hi: [i] }) }));
+      see.push({ text: `So add the rows. Write the answer.${then}`, pic: () => mbCols(A, n, { rows: true, nf, ask: true }) });
+      if (quick) return { type: 'multiply-by-1-digit', kind, make: [], see: [{ text: `Write ${As} with ${n} under the ones. Multiply each part by ${n}, from the ones. Add the rows.${then}`, pic: () => mbCols(A, n, { rows: true, nf, ask: true }) }] };
     } else {
-      const o0 = +D[0], s1 = o0 === 0 ? `Start with the ones: 0 × ${n}. Write what you get in the ones.` : `Start with the ones: ${o0} × ${n}. ${exch[0] ? 'It is 10 or more: write the ones digit. Exchange the tens: write them small under the tens column.' : 'It is less than 10: write it in the ones.'}`;
-      see = [{ text: `${story}Write ${As} with ${n} under the ones. Line up the digits.`, pic: () => mbCols(A, n, {}) },
-        { text: s1, pic: () => mbCols(A, n, { ring: 0 }) },
-        { text: placesUp.length === 1 ? `So multiply the tens. Add any exchanged ten. Write the answer.${then}` : `So multiply the ${cmdList(placesUp)}, one at a time. Add any exchanged digit each time. Write the answer.${then}`, pic: () => mbCols(A, n, { ask: true }) }];
-      if (quick) return { type: 'multiply-by-1-digit', kind, make: [], see: [{ text: `Write ${As} with ${n} under the ones. Multiply the ones, then the ${cmdList(placesUp)}. Exchange when you get 10 or more.${then}`, pic: () => mbCols(A, n, { ask: true }) }] };
+      const noEx = !anyEx, o0 = +D[0];
+      const s1 = o0 === 0 ? `Start with the ones: 0 × ${n}. There are no ones. Write the digit for none in the ones.`
+        : `Start with the ones: ${o0} × ${n}. ${exch[0] ? 'It is 10 or more. Write the ones digit. Exchange each 10 ones for 1 ten: write the tens small under the tens.' : 'It is less than 10: write it in the ones.'}`;
+      see = [{ text: `${story}Write ${As} with ${n} under the ones. Line up the digits.`, pic: () => mbCols(A, n, { noEx }) },
+        { text: s1, pic: () => mbCols(A, n, { noEx, ring: 0 }) }];
+      for (let k = 1; k <= hiK; k++) { const d = +D[k] || 0;
+        let tx = `Now the ${PL(k)}: ${d} × ${n}.${d === 0 ? ` There are no ${PL(k)}.` : ''}${cin[k] ? ' Add the small digit.' : ''}`;
+        tx += k === hiK ? (exch[k] ? ' It is 10 or more. This is the last place: write both digits.' : ' Write it.')
+          : exch[k] ? ` It is 10 or more. Write the ones digit. Exchange for ${PL(k + 1)}: write the tens digit small under the ${PL(k + 1)}.` : ' It is less than 10: write it.';
+        see.push({ text: tx, pic: () => mbCols(A, n, { noEx, ring: k }) }); }
+      see.push({ text: `So read the digits you wrote. That is ${As} × ${n}.${then}`, pic: () => mbCols(A, n, { noEx, ask: true }) });
+      if (quick) return { type: 'multiply-by-1-digit', kind, make: [], see: [{ text: `Write ${As} with ${n} under the ones. Multiply the ones, then the ${cmdList(placesUp)}.${noEx ? ' No place gets to 10: no exchange.' : ' Exchange when you get 10 or more.'}${then}`, pic: () => mbCols(A, n, { noEx, ask: true }) }] };
     }
     return { type: 'multiply-by-1-digit', kind, make, see };
   } });
