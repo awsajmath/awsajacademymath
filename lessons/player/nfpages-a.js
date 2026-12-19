@@ -189,7 +189,9 @@
 .adult .ln{display:inline-block;border-bottom:1.2px solid var(--ink);width:55mm;height:5mm;vertical-align:bottom}.adult span{font-size:7.5pt;color:#6B7280}
 .cut{display:flex;align-items:center;gap:2mm;font-size:8.5pt;color:var(--mute);white-space:nowrap;padding:2.5mm 0;flex:none}
 .cut:before,.cut:after{content:'';flex:1;border-top:1.4px dashed #6B7280}
-.cut i{width:4.5mm;height:4.5mm;display:inline-block}`,
+.cut i{width:4.5mm;height:4.5mm;display:inline-block}
+.fold{flex:none;margin-top:1.5mm;border-top:1.4px dashed var(--blue);padding-top:.8mm}.fold .fl{display:block;font:700 7.5pt Lexend;color:var(--blue);letter-spacing:.04em;text-transform:uppercase}
+.fold .fa{display:flex;flex-wrap:wrap;gap:.6mm 4mm;font-size:9.5pt;transform:rotate(180deg);padding:.8mm 0;color:var(--ink)}.fold .fa b{font:700 7.5pt Lexend;color:#fff;background:var(--blue);border-radius:50%;width:4.2mm;height:4.2mm;display:inline-block;text-align:center;line-height:4.2mm;margin-right:.6mm}`,
     plan(picks, opt, K) {
       const ok = f => plainFact(f) && K.rowMin(f) <= 17;
       const all = poolsOf(picks, ok).flatMap(p => p.facts);
@@ -207,7 +209,7 @@
       const t = title1(ctx), rows = Math.ceil(pl.n / pl.cols);
       const o = { title: 'Homework mix', instr: 'Try all ' + pl.n + '. No timer. Write one digit in each space.', foot: 'Homework mix', time: '', tags: shortTags(ctx, 2), npages: 1 };
       if (t) o.title = 'Homework: ' + t;
-      const half = key => `<div class="half">${K.head(o, key)}${K.grid(pl.cols, list.map((f, i) => K.cell(i + 1, inn(f, key, K))), Array(rows).fill('1fr'), 'hw', true)}<div class="adult"><div>${key ? '' : 'An adult at home saw this: <i class="ln"></i>'}</div><span>Number Fluency · code ${K.esc(o.code)}${key ? ' · answer key' : ''}</span></div></div>`;
+      const half = key => `<div class="half">${K.head(o, key)}${K.grid(pl.cols, list.map((f, i) => K.cell(i + 1, inn(f, key, K))), Array(rows).fill('1fr'), 'hw', true)}${ctx.opt.fold && !key ? `<div class="fold"><span class="fl">Fold this strip under, then check your answers</span><div class="fa">${list.map((f, i) => `<span><b>${i + 1}</b> ${K.esc(f.a)}</span>`).join('')}</div></div>` : ''}<div class="adult"><div>${key ? '' : 'An adult at home saw this: <i class="ln"></i>'}</div><span>Number Fluency · code ${K.esc(o.code)}${key ? ' · answer key' : ''}</span></div></div>`;
       return {
         o, used: list, raw: true,
         mk: key => `<section class="sheet halves${key ? ' key' : ''}">${half(key)}<div class="cut"><i>${SCISSORS}</i>cut here · 2 students for each page</div>${half(key)}</section>`,

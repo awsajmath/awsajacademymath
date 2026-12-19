@@ -8,7 +8,8 @@
    same problems again. Paper shows levels, never grades. Nothing about students is kept.
    API: window.AwsajNFPrint = { TYPES, plan(type, picks, opt), doc(type, picks, opt), open(type, picks, opt) }
      picks: [{ name, level, facts: [{t, a, f, x, d, p}] }] (each pick's whole pool)
-     opt: { count: 'fit'|20|30|40, timer: 0|30|60|120|180|300 (seconds), key: bool, keys: 'each'|'end'|'none', sets: 1-10, code: number, fonts: url } */
+     opt: { count: 'fit'|20|30|40, timer: 0|30|60|120|180|300 (seconds), key: bool, keys: 'each'|'end'|'none', sets: 1-10, code: number, fonts: url,
+       week: bool (5 sets named Monday to Friday), beat: bool, secret: bool, fold: bool (homework half page), qrUrl: code => url } */
 (function () {
   'use strict';
   if (window.AwsajNFPrint) return;
@@ -227,8 +228,8 @@
     return `<div class="top"><div class="nd">${key ? '<b class="fort">For the teacher</b>' : '<span>Name:</span><i class="ln" style="width:74mm"></i><span class="dt">Date:</span><i class="ln" style="width:30mm"></i>'}</div><div class="pg">${o.pg}</div></div>
 <div class="head"><div class="hl"><div class="brand"><i class="mark">${BOLT}</i>Number Fluency<span class="cd">Code ${esc(o.code)}</span></div>
 <h1>${esc(o.title)}${key ? '<span class="keytag">Answer key</span>' : ''}</h1>
-<div class="tags">${o.tags.map(t => `<span class="tag${/^Levels? /.test(t) ? ' lv' : /^Set /.test(t) ? ' set' : ''}">${esc(t)}</span>`).join('')}</div></div>
-<div class="hr">${time}${score}</div></div>
+<div class="tags">${o.tags.map(t => `<span class="tag${/^Levels? /.test(t) ? ' lv' : /^Set |day$/.test(t) ? ' set' : ''}">${esc(t)}</span>`).join('')}</div></div>
+<div class="hr">${o.qr && !key ? `<div class="qr" title="Scan to mark this sheet on the board">${o.qr}<span>Mark it</span></div>` : ''}${time}${score}</div></div>
 <div class="instr">${key ? 'The same page with the answers in red.' : o.instr}</div>`;
   }
   const foot = (o, key) => `<div class="foot"><span>Number Fluency · ${esc(o.foot)} · code ${esc(o.code)}${key ? ' · answer key' : ''}</span><span>Awsaj Academy</span></div>`;
@@ -248,12 +249,42 @@
 
   /* ---------------------------------------------------------------- plan: what a page type can make from these picks */
   function want(opt, cap) { return opt.count === 'fit' || !opt.count ? cap : Math.min(+opt.count, cap); }
+  // paper options (Tim 19 Dec): a "Beat my score" strip and a Secret word strip take room from the problems
+  const SECRET_T = ['across', 'stacked', 'runs', 'sections'];
+  const DAYS = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'];
+  const STAR = '<svg viewBox="0 0 24 24" width="100%" height="100%" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg>';
+  const BEAT = `<div class="sprintbar beatbar"><span>Last time: <i class="ln"></i></span><span>Today: <i class="ln"></i></span><span class="bst"><i class="st">${STAR}</i>Color the star if you beat your score.</span></div>`;
+  // Secret word: some answers each give a letter; the letters spell a kind word (only the teacher's key shows it)
+  const WORDS = { 3: ['SUN', 'FUN', 'JOY', 'WIN', 'TOP', 'ACE', 'YES'], 4: ['STAR', 'COOL', 'HERO', 'GOAL', 'KIND', 'BEST', 'GLOW'], 5: ['SMILE', 'HAPPY', 'BRAVE', 'SUPER', 'GREAT', 'SHINE', 'PROUD', 'SMART'], 6: ['BRIGHT', 'STRONG', 'WINNER', 'LEADER', 'FRIEND', 'THINKS'] };
+  function secretPick(list, r) {
+    const ok = list.map((f, i) => ({ i, a: String(f.a) })).filter(x => x.a.length <= 6 && !/\s/.test(x.a));
+    const byA = new Map(); shuffle(ok, r).forEach(x => { if (!byA.has(x.a)) byA.set(x.a, x); });
+    const k = Math.min(6, byA.size); if (k < 3) return null;
+    const pick = [...byA.values()].slice(0, k).sort((a, b) => a.i - b.i), ws = WORDS[k], word = ws[Math.floor(r() * ws.length)];
+    const used = new Set(pick.map(x => x.a)), spare = 'BCDFGJKMPQVXZ'.split('').filter(c => !word.includes(c));
+    const fakes = [];
+    for (const x of pick) { const n = +x.a.replace(/,/g, ''); if (!isFinite(n) || /[^\d,]/.test(x.a)) continue; for (const d of [1, -1, 10, -10, 2]) { const v = (n + d).toLocaleString('en-US'); if (n + d >= 0 && !used.has(v) && fakes.length < 3) { used.add(v); fakes.push(v); break; } } }
+    const table = shuffle(pick.map((x, j) => ({ a: x.a, L: word[j] })).filter((e, j, A) => A.findIndex(y => y.a === e.a) === j).concat(fakes.map((v, j) => ({ a: v, L: spare[j % spare.length] }))), r);
+    return { word, idx: pick.map(x => x.i), table };
+  }
+  function secretHTML(sw, key) {
+    return `<div class="secret"><div class="swl"><div class="swh"><b class="swt">Secret word${key ? ': ' + esc(sw.word) : ''}</b><span class="swi">Find each answer in the table. Write its letter.</span></div>
+<div class="swb">${sw.idx.map((i, j) => `<span class="sb"><b class="n">${i + 1}</b><u>${key ? esc(sw.word[j]) : ''}</u></span>`).join('')}</div></div>
+<div class="swk">${sw.table.map(e => `<span><b>${esc(e.a)}</b><i>${esc(e.L)}</i></span>`).join('')}</div></div>`;
+  }
+  function qrSVG(url) {   // vendor/qrcode.min.js (MIT, Kazuhiko Arase), loaded by numfluency.js when the QR option is on
+    if (!window.qrcode || !url) return '';
+    try { const q = window.qrcode(0, 'L'); q.addData(url); q.make(); const n = q.getModuleCount(); let d = '';
+      for (let y = 0; y < n; y++) for (let x = 0; x < n; x++) if (q.isDark(y, x)) d += `M${x + 2} ${y + 2}h1v1h-1z`;
+      return `<svg viewBox="0 0 ${n + 4} ${n + 4}" xmlns="http://www.w3.org/2000/svg" shape-rendering="crispEdges"><rect width="${n + 4}" height="${n + 4}" fill="#fff"/><path d="${d}" fill="#111"/></svg>`; } catch (e) { return ''; }
+  }
+  const xH = (type, o) => ((o.timer || o.beat) ? 14 : 0) + (o.secret && SECRET_T.includes(type) ? 30 : 0);
   function plan(type, picks, opt) {
     opt = opt || {};
     if (EXT[type]) { if (!picks.some(p => (p.facts || []).length)) return { ok: false, why: 'Pick a skill first.' }; return EXT[type].plan(picks, opt, K); }
     if (type === 'each') { const ps = picks.map(p => plan('across', [p], opt)); return ps.some(x => x.ok) ? { ok: true } : ps[0] || { ok: false, why: 'Pick a skill first.' }; }
     const all = picks.flatMap(p => p.facts || []);
-    const space = BODY - (opt.timer ? 14 : 0);
+    const space = BODY - xH(type, opt);
     if (!all.length) return { ok: false, why: 'Pick a skill first.' };
     if (type === 'across') {
       const cols = colsFor(all), min = all.reduce((t, f) => t + rowMin(f), 0) / all.length + 1, maxRows = Math.floor(space / min), cap = Math.floor(maxRows * cols / units(all, cols));
@@ -315,10 +346,10 @@
     const sk = names.filter(n => !/^Level \d+$/.test(n));   // a ladder level is told by the level pill
     const tags = sk.slice(0, 4).concat(sk.length > 4 ? ['and ' + (sk.length - 4) + ' more'] : []);
     const lt = levelTag(picks); if (lt) tags.push(lt);
-    if (opt.sets > 1) tags.push('Set ' + setNo + ' of ' + opt.sets);
+    if (opt.sets > 1) tags.push(opt.week && opt.sets === 5 ? DAYS[setNo - 1] : 'Set ' + setNo + ' of ' + opt.sets);   // a week pack names the days
     const time = opt.timer ? TIMES[opt.timer] : '';
-    const space = BODY - (opt.timer ? 14 : 0);
-    const sprint = opt.timer ? '<div class="sprintbar"><span>I got to number <i class="ln"></i></span><span>Right: <i class="ln"></i></span><span>My best so far: <i class="ln"></i></span></div>' : '';
+    const space = BODY - xH(type, opt);
+    const sprint = opt.timer ? '<div class="sprintbar"><span>I got to number <i class="ln"></i></span><span>Right: <i class="ln"></i></span><span>My best so far: <i class="ln"></i></span></div>' : opt.beat ? BEAT : '';
     const go = opt.timer ? ' Start at 1. Go across each row.' : '';
     const used = [];
     if (EXT[type]) {
@@ -392,6 +423,7 @@
       tags.push('Support');
       mk = key => parts.map((p, i) => sec('ABC'[i], p.k[1], p.k[2], p.list.length, p.rows, grid(4, p.list.map((f, j) => cell(p.st + j + 1, picFact(f, key))), h(p.rows), 'insec bigp', false))).join('');
     }
+    if (opt.secret && SECRET_T.includes(type)) { const sw = secretPick(used, rng((opt.code || 1000) * 31 + setNo * 977)), base = mk; if (sw) mk = key => base(key) + secretHTML(sw, key); }
     o.total = used.length; o.tags = tags; o.time = time; o.code = code;
     return { o, mk, sprint, used, n: used.length, shape, secs };
   }
@@ -419,7 +451,7 @@
       if (!B) return null;
       // twin sets: set 2 takes the same skill at each place, new numbers
       order = B.used.map(f => f.k || 0); shape = B.shape; avoid = avoid.concat(B.used.map(keyOf)); if (s === 1) n = B.n;
-      B.o.pg = pg; pg += B.o.npages || 1; items.push({ code: B.o.code, title: B.o.title, list: B.used, secs: B.secs });
+      B.o.pg = pg; pg += B.o.npages || 1; if (opt.qrUrl) B.o.qr = qrSVG(opt.qrUrl(B.o.code)); items.push({ code: B.o.code, title: B.o.title, list: B.used, secs: B.secs });
       if (B.raw) { out.push(B.mk(false)); if (opt.key) K_.push(B.mk(true)); continue; }
       out.push(sheet(B.o, B.sprint + B.mk(false), false));
       if (opt.key) K_.push(sheet(Object.assign({}, B.o, { pg: B.o.pg }), B.sprint.replace(/<i class="ln"><\/i>/g, '<i class="ln"></i>') + B.mk(true), true));
@@ -475,6 +507,13 @@ h1{font:700 19pt/1.15 Lexend;margin:1mm 0 1.6mm;display:flex;align-items:center;
 .sv u.kv{color:var(--red);border:0}
 .instr{font-size:12.5pt;font-weight:700;padding:2.2mm 0}
 .body{flex:1;min-height:0;display:flex;flex-direction:column;gap:2.5mm}
+.qr{display:flex;flex-direction:column;align-items:center;justify-content:center;font:700 6.5pt Lexend;color:var(--blue);letter-spacing:.04em;text-transform:uppercase;gap:.4mm}.qr svg{width:17mm;height:17mm;display:block}
+.beatbar .bst{display:flex;align-items:center;gap:2mm;margin-left:auto;color:var(--mute);font-size:10.5pt}.beatbar .st{width:7mm;height:7mm;color:#C99A2E;display:inline-block}
+.secret{flex:none;height:27.5mm;display:flex;gap:4mm;align-items:stretch;border:1.6px solid var(--blue);border-radius:2.5mm;padding:2mm 3.5mm;background:#F7F9FC}
+.swl{display:flex;flex-direction:column;gap:1.2mm;min-width:0}.swh{display:flex;align-items:baseline;gap:3mm;white-space:nowrap}.swt{font:700 12pt Lexend;color:var(--blue)}.swi{font-size:9.5pt;color:var(--mute)}
+.swb{display:flex;gap:3mm;margin-top:auto}.sb{display:flex;flex-direction:column;align-items:center;gap:.8mm}.sb u{width:10mm;height:10mm;border:2px solid var(--ink);border-radius:1.6mm;background:#fff;text-decoration:none;font:700 16pt/9.6mm Lexend;text-align:center;color:var(--red)}
+.sb .n{position:static;width:6mm;height:6mm;line-height:6mm;font-size:8.5pt}
+.swk{margin-left:auto;display:grid;grid-template-columns:repeat(3,auto);gap:1.2mm 3mm;align-content:center;font-size:11pt}.swk span{display:flex;align-items:center;gap:1.5mm;white-space:nowrap}.swk b{font-weight:700;min-width:9mm;text-align:right}.swk i{font:700 12pt Lexend;font-style:normal;width:7mm;height:7mm;line-height:7mm;text-align:center;border-radius:1.4mm;background:var(--blue);color:#fff}
 .foot{display:flex;justify-content:space-between;font-size:7.5pt;color:#6B7280;padding-top:2mm;margin-top:auto}
 .g{display:grid;grid-template-columns:repeat(var(--c),minmax(0,1fr));background:#fff;border:1.4px solid var(--blue);border-radius:2.5mm;overflow:hidden;min-height:0}
 .c{background:#fff;outline:.5px solid var(--line);position:relative;display:flex;align-items:center;justify-content:center;min-width:0;min-height:0}
