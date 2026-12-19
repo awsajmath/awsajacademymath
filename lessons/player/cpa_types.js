@@ -11870,8 +11870,13 @@
      first number, then cross out in each column. See it: K-G2 2-digit numbers as sticks and dots (count the sticks and the dots,
      or cross out); a number line with jumps of 10 then 1 in a jumps lesson or when the words say jump or number line; 3 digits and
      more (or G3+) the digits in a place value chart, ones under ones, worked column by column from the ones. No step says a column
-     total or the answer; "Is Bilal correct?" and True or False items end with the check question. Quick: See it only, one step. */
-  const AS2_CORE = /^(add-two-2digit-not-across-10|subtract-two-2digit-not-across-10|add-two-numbers-no-exchange|subtract-two-numbers-no-exchange|add-and-subtract-on-a-number-line|add-2digit-and-3digit-numbers|subtract-2digit-from-3digit|add-up-to-four-two-digit-numbers|mixed-addition-and-subtraction|add-up-to-two-4-digit-numbers-no-exchange|subtract-two-4-digit-numbers-no-exchange|add-two-4digit-numbers-one-exchange|subtract-two-4digit-numbers-one-exchange|add-two-4digit-numbers-more-than-one-exchange|subtract-two-4-digit-numbers-more-than-one-exchange|add-whole-numbers-more-than-four-digits|subtract-whole-numbers-more-than-four-digits)$/;   // lesson ids (LESSON.id without the grade), not the folder names
+     total or the answer; "Is Bilal correct?" and True or False items end with the check question. Quick: See it only, one step.
+     Design check fixes (19 Dec): jumps lesson adding counts on (make the first number, add the rods, then the cubes) and draws its
+     own open number line (as2Jumps); "difference between" with a compare card matches the 2 rows column by column; the longer
+     number goes on the first row when adding; subtraction says which number goes on top; the column work is 2 steps (the ones,
+     then the other columns); "Does the order matter?" ends with "Are they the same?"; "Nouf gets N" and "writes it like this" end
+     with the check question. */
+  const AS2_CORE = /^(add-two-2digit-not-across-10|subtract-two-2digit-not-across-10|add-two-numbers-no-exchange|subtract-two-numbers-no-exchange|add-and-subtract-on-a-number-line|add-2digit-and-3digit-numbers|subtract-2digit-from-3digit|add-up-to-four-two-digit-numbers|mixed-addition-and-subtraction|add-up-to-two-4-digit-numbers-no-exchange|subtract-two-4-digit-numbers-no-exchange|add-two-4digit-numbers-one-exchange|subtract-two-4digit-numbers-one-exchange|add-two-4digit-numbers-more-than-one-exchange|subtract-two-4-digit-numbers-more-than-one-exchange|add-whole-numbers-more-than-four-digits|subtract-whole-numbers-more-than-four-digits|add-and-subtract-integers)$/;   // lesson ids (LESSON.id without the grade), not the folder names
   const AS2_ROW = [RED, BLUE, '#2E7D32', '#8A5A00'];
   const AS2_TINT = { [RED]: '#FDECEC', [BLUE]: '#E8F0FB', '#2E7D32': '#E7F4E8', '#8A5A00': '#FFF6DA' };
   const as2Places = v => dgt(v, ndig(v)).filter(x => x).length;
@@ -11887,34 +11892,43 @@
   const as2List = a => a.length > 1 ? `${a.slice(0, -1).join(', ')} and ${a[a.length - 1]}` : a[0];
   // the place value chart with base ten blocks or counters: one row per number (its number in a colored box at the left).
   // o.join: columns already pushed together (all the pieces in one group across the rows); o.ring: the column being pushed
-  // together now (gold ring); o.gone {k: m}: in a 1-row chart, the last m pieces of column k crossed out; o.now: the column crossed now
+  // together now (gold ring); o.gone {k: m}: in a 1-row chart, the last m pieces of column k crossed out; o.now: the column crossed
+  // now; o.extra {k: m}: in a 1-row chart, m more pieces added to column k (gold); o.gap {k: true}: in a 2-row chart, column k
+  // matched (the bottom row's pieces and as many top row pieces faded, the top row pieces with no match ringed)
   function as2Chart(nums, n, o) {
-    o = o || {}; const blk = !!o.blocks, rows = nums.length, ds = nums.map(v => dgt(v, n)), join = o.join || [], gone = o.gone || {};
-    const PER = k => blk ? (k === 1 ? 9 : 3) : 3;   // pieces on a line: rods side by side, cubes and flats 3 a line, counters 3 a line
-    const SZ = k => blk ? (k === 0 ? { w: 30, h: 30 } : k === 1 ? { w: 21, h: 100 } : { w: 42, h: 42 }) : { w: n >= 5 ? 32 : 36, h: n >= 5 ? 32 : 36 };
-    const most = k => Math.max(1, ...ds.map(d => d[k]), join.includes(k) ? ds.reduce((s, d) => s + d[k], 0) : 0);
+    o = o || {}; const blk = !!o.blocks, rows = nums.length, ds = nums.map(v => dgt(v, n)), join = o.join || [], gone = o.gone || {}, extra = o.extra || {}, gap = o.gap || {};
+    const PER = k => blk ? (k === 1 ? 9 : 3) : k >= 3 ? 2 : 3;   // pieces on a line: rods side by side, cubes and flats 3 a line, counters 3 a line (2 for 1,000 and up)
+    const SZ = k => blk ? (k === 0 ? { w: 30, h: 30 } : k === 1 ? { w: 21, h: 100 } : { w: 42, h: 42 }) : k >= 3 ? { w: fmt(10 ** k).length * 9 + 18, h: 36 } : { w: 36, h: 36 };
+    const cnt = (r, k) => ds[r][k] + (rows === 1 ? extra[k] || 0 : 0);
+    const most = k => Math.max(1, ...ds.map((d, r) => cnt(r, k)), join.includes(k) ? ds.reduce((s, d) => s + d[k], 0) : 0);
     const CW = k => Math.max(blk ? 96 : 104, Math.min(most(k), PER(k)) * SZ(k).w + 22);
     const areaH = (k, c) => Math.max(1, Math.ceil(c / PER(k))) * SZ(k).h;
-    const RH = Math.max(64, ...Array.from({ length: n }, (_, k) => areaH(k, Math.max(1, ...ds.map(d => d[k])))) ) + 20;
-    const LAB = rows === 1 && Object.keys(gone).length ? 30 : 0, LW = Math.max(96, ...nums.map(v => fmt(v).length * 17 + 36)), top = 50, H0 = rows * RH + LAB, W0 = LW + Array.from({ length: n }, (_, k) => CW(k)).reduce((s, w) => s + w, 0) + 12;
+    const RH = Math.max(64, ...Array.from({ length: n }, (_, k) => areaH(k, Math.max(1, ...ds.map((d, r) => cnt(r, k))))) ) + 20;
+    const LAB = rows === 1 && (Object.keys(gone).length || Object.keys(extra).length) ? 30 : 0, LW = Math.max(96, ...nums.map(v => fmt(v).length * 17 + 36)), top = 50, H0 = rows * RH + LAB, W0 = LW + Array.from({ length: n }, (_, k) => CW(k)).reduce((s, w) => s + w, 0) + 12;
     const joinH = Math.max(...join.map(k => areaH(k, ds.reduce((s, d) => s + d[k], 0))), 0) + 24, H = top + Math.max(H0, joinH) + 10;
     let s = '', x = LW;
     const xs = []; for (let k = n - 1; k >= 0; k--) { xs[k] = x; x += CW(k); }
-    const piece = (k, cx, cy, fill, crossed) => {
-      const l = SZ(k), st = crossed ? MUTE : INK, f = crossed ? '#fff' : fill, dash = crossed ? 'stroke-dasharray="4 3"' : '';
+    const piece = (k, cx, cy, fill, crossed, added) => {
+      const l = SZ(k), st = crossed ? MUTE : added ? GOLD : INK, f = crossed ? '#fff' : added ? '#FFD54F' : fill, dash = crossed ? 'stroke-dasharray="4 3"' : '', sw = added ? 2.6 : 1.6;
       let p = '';
-      if (blk && k === 1) { p += `<rect x="${cx + 2}" y="${cy + 2}" width="${l.w - 4}" height="${l.h - 4}" fill="${f}" stroke="${st}" stroke-width="1.6" ${dash}/>`;
-        for (let c = 1; c < 10; c++) p += `<line x1="${cx + 2}" x2="${cx + l.w - 2}" y1="${cy + 2 + c * (l.h - 4) / 10}" y2="${cy + 2 + c * (l.h - 4) / 10}" stroke="${crossed ? MUTE : '#0D3C78'}" stroke-width="0.8"/>`; }
-      else if (blk && k === 2) { p += `<rect x="${cx + 2}" y="${cy + 2}" width="${l.w - 4}" height="${l.h - 4}" fill="${f}" stroke="${st}" stroke-width="1.6" ${dash}/>`;
-        for (let c = 1; c < 10; c++) p += `<path d="M${cx + 2 + c * (l.w - 4) / 10} ${cy + 2}V${cy + l.h - 2}M${cx + 2} ${cy + 2 + c * (l.h - 4) / 10}H${cx + l.w - 2}" stroke="${crossed ? MUTE : '#0D3C78'}" stroke-width="0.6"/>`; }
-      else if (blk) p += `<rect x="${cx + 2}" y="${cy + 2}" width="${l.w - 4}" height="${l.h - 4}" fill="${f}" stroke="${st}" stroke-width="1.6" ${dash}/>`;
-      else { const lab = fmt(10 ** k), fs = lab.length <= 2 ? 15 : lab.length <= 3 ? 12 : lab.length <= 5 ? 9 : 8;
+      if (blk && k === 1) { p += `<rect x="${cx + 2}" y="${cy + 2}" width="${l.w - 4}" height="${l.h - 4}" fill="${f}" stroke="${st}" stroke-width="${sw}" ${dash}/>`;
+        for (let c = 1; c < 10; c++) p += `<line x1="${cx + 2}" x2="${cx + l.w - 2}" y1="${cy + 2 + c * (l.h - 4) / 10}" y2="${cy + 2 + c * (l.h - 4) / 10}" stroke="${crossed ? MUTE : added ? '#8A5A00' : '#0D3C78'}" stroke-width="0.8"/>`; }
+      else if (blk && k === 2) { p += `<rect x="${cx + 2}" y="${cy + 2}" width="${l.w - 4}" height="${l.h - 4}" fill="${f}" stroke="${st}" stroke-width="${sw}" ${dash}/>`;
+        for (let c = 1; c < 10; c++) p += `<path d="M${cx + 2 + c * (l.w - 4) / 10} ${cy + 2}V${cy + l.h - 2}M${cx + 2} ${cy + 2 + c * (l.h - 4) / 10}H${cx + l.w - 2}" stroke="${crossed ? MUTE : added ? '#8A5A00' : '#0D3C78'}" stroke-width="0.6"/>`; }
+      else if (blk) p += `<rect x="${cx + 2}" y="${cy + 2}" width="${l.w - 4}" height="${l.h - 4}" fill="${f}" stroke="${st}" stroke-width="${sw}" ${dash}/>`;
+      else if (k >= 3) { p += `<rect x="${cx + 3}" y="${cy + 3}" width="${l.w - 6}" height="${l.h - 6}" rx="${(l.h - 6) / 2}" fill="${f}" stroke="${st}" stroke-width="1.6" ${dash}/>` + (crossed ? '' : txt(cx + l.w / 2, cy + l.h / 2 + 1, fmt(10 ** k), { size: 15, fill: '#fff' })); }
+      else { const lab = fmt(10 ** k), fs = lab.length <= 2 ? 15 : 12;
         p += `<circle cx="${cx + l.w / 2}" cy="${cy + l.h / 2}" r="${l.w / 2 - 3}" fill="${f}" stroke="${st}" stroke-width="1.6" ${dash}/>` + (crossed ? '' : txt(cx + l.w / 2, cy + l.h / 2 + 1, lab, { size: fs, fill: '#fff' })); }
       if (crossed) p += `<path d="M${cx + 5} ${cy + 5}L${cx + l.w - 5} ${cy + l.h - 5}M${cx + l.w - 5} ${cy + 5}L${cx + 5} ${cy + l.h - 5}" stroke="${GOLD}" stroke-width="4" stroke-linecap="round"/>`;
       return p; };
-    const group = (k, c, x0, y0, w, h, cross) => {   // c pieces centered in the box; the last cross of them crossed out
+    // c pieces centered in the box; the last cross of them crossed out, the last add of them added (gold), the last dim of them faded; ring: the pieces before those ringed
+    const group = (k, c, x0, y0, w, h, cross, add, dim, ring) => {
       const l = SZ(k), per = PER(k), lines = Math.max(1, Math.ceil(c / per)), inLine = Math.min(c, per), gx = x0 + (w - inLine * l.w) / 2, gy = y0 + (h - lines * l.h) / 2;
-      let p = ''; for (let i = 0; i < c; i++) p += piece(k, gx + (i % per) * l.w, gy + Math.floor(i / per) * l.h, blk ? '#7FB2E5' : PCOL[k], i >= c - (cross || 0));
+      let p = '', bx = [Infinity, Infinity, -Infinity, -Infinity];
+      for (let i = 0; i < c; i++) { const px = gx + (i % per) * l.w, py = gy + Math.floor(i / per) * l.h, pc = piece(k, px, py, blk ? '#7FB2E5' : PCOL[k], i >= c - (cross || 0), i >= c - (add || 0));
+        p += i >= c - (dim || 0) ? `<g opacity="0.3">${pc}</g>` : pc;
+        if (i < c - (dim || 0)) bx = [Math.min(bx[0], px), Math.min(bx[1], py), Math.max(bx[2], px + l.w), Math.max(bx[3], py + l.h)]; }
+      if (ring && c > (dim || 0)) p += `<rect x="${bx[0] - 5}" y="${bx[1] - 5}" width="${bx[2] - bx[0] + 10}" height="${bx[3] - bx[1] + 10}" rx="10" fill="none" stroke="${GOLD}" stroke-width="4"/>`;
       return { p, box: [gx, gy, inLine * l.w, lines * l.h] }; };
     const HB = Math.max(H0, joinH);
     for (let k = n - 1; k >= 0; k--) {
@@ -11925,13 +11939,15 @@
         if (c) { const g = group(k, c, x0, top, w, HB); s += g.p;
           if (o.ring === k) s += `<rect x="${g.box[0] - 8}" y="${g.box[1] - 8}" width="${g.box[2] + 16}" height="${g.box[3] + 16}" rx="12" fill="none" stroke="${GOLD}" stroke-width="4"/>`; }
         else if (o.ring === k) s += txt(x0 + w / 2, top + HB / 2, 'none', { size: 20, w: 600, fill: '#6E4300' });
-      } else ds.forEach((d, r) => { const y0 = top + r * (HB / rows);
+      } else ds.forEach((d, r) => { const y0 = top + r * (HB / rows), c = cnt(r, k), g = gap[k] && rows === 2;
         if (r) s += `<line x1="${x0 + 6}" x2="${x0 + w - 6}" y1="${y0}" y2="${y0}" stroke="#B8C0CC" stroke-width="2" stroke-dasharray="6 5"/>`;
-        if (d[k]) s += group(k, d[k], x0, y0, w, (HB - LAB) / rows, rows === 1 ? (gone[k] || 0) : 0).p; });
+        if (c) s += group(k, c, x0, y0, w, (HB - LAB) / rows, rows === 1 ? (gone[k] || 0) : 0, rows === 1 ? (extra[k] || 0) : 0, g ? (r ? c : ds[1][k]) : 0, g && !r).p; });
       if (rows === 1 && gone[k] != null && o.now === k) s += txt(x0 + w / 2, top + HB - 15, `take ${gone[k]}`, { size: 18, fill: '#6E4300' });
+      if (rows === 1 && extra[k] && o.now === k) s += txt(x0 + w / 2, top + HB - 15, `add ${extra[k]}`, { size: 18, fill: '#6E4300' });
     }
-    nums.forEach((v, r) => { const yc = top + (r + .5) * (HB / rows), col = AS2_ROW[r % 4], bw = fmt(v).length * 17 + 24;
-      s += `<rect x="${LW / 2 - bw / 2}" y="${yc - 22}" width="${bw}" height="44" rx="6" fill="${AS2_TINT[col]}" stroke="${col}" stroke-width="3"/>` + txt(LW / 2, yc + 1, fmt(v), { fill: col, size: 26 }); });
+    const allIn = join.length >= n;   // every column pushed together: the rows are gone, so the number tags go gray
+    nums.forEach((v, r) => { const yc = top + (r + .5) * (HB / rows), col = allIn ? MUTE : AS2_ROW[r % 4], bw = fmt(v).length * 17 + 24;
+      s += `<rect x="${LW / 2 - bw / 2}" y="${yc - 22}" width="${bw}" height="44" rx="6" fill="${allIn ? '#F4F5F7' : AS2_TINT[col]}" stroke="${col}" stroke-width="3"/>` + txt(LW / 2, yc + 1, fmt(v), { fill: col, size: 26 }); });
     return svg(Math.max(W0, 260), H, s);
   }
   // sticks (tens) and dots (ones) sketch, K-G2 under 100: one row per number. o.ring: 'ones' | 'tens' | 'both' (gold ring round
@@ -11971,17 +11987,34 @@
     if (o.arrow) { const y = yLine + 96; s += `<path d="M${X(0) + cw - 10} ${y}L${X(n - 1) + 20} ${y}" stroke="${GOLD}" stroke-width="4" marker-end="url(#cpaAh)"/>` + txt(X(0) + cw / 2, y + 18, 'start', { size: 16, fill: '#6E4300' }); }
     return svg(Math.max(W, 240), H, s);
   }
+  // an open number line for the jumps lesson: start at a, tb jumps of 10 then ob jumps of 1 (sg 1: on, to the right; −1: back).
+  // Not to scale: each jump of 1 is at least 30 wide and has its own label. o.show: 0 the start only, 1 the jumps of 10, 2 all;
+  // o.box: an empty box where the last jump lands
+  function as2Jumps(a, tb, ob, sg, o) {
+    o = o || {}; const W = 600, Y = 150, w1 = Math.max(30, Math.min(44, (460 - tb * 90) / Math.max(ob, 1))), w10 = Math.min(150, (460 - ob * w1) / Math.max(tb, 1)), total = tb * w10 + ob * w1;
+    const xs = [sg > 0 ? (W - total) / 2 : (W + total) / 2]; for (let i = 0; i < tb + ob; i++) xs.push(xs[i] + sg * (i < tb ? w10 : w1));
+    let s = defs + `<line x1="20" x2="${W - 20}" y1="${Y}" y2="${Y}" stroke="${INK}" stroke-width="3"/>` + `<path d="M20 ${Y}l10 -8M20 ${Y}l10 8M${W - 20} ${Y}l-10 -8M${W - 20} ${Y}l-10 8" stroke="${INK}" stroke-width="3"/>`;
+    const upto = o.show === 2 ? tb + ob : o.show === 1 ? tb : 0, sgn = sg > 0 ? '+' : '−';
+    for (let i = 0; i < upto; i++) { const xa = xs[i], xb = xs[i + 1], mx = (xa + xb) / 2, ten = i < tb, h = ten ? 55 : 22;
+      s += `<line x1="${xb}" x2="${xb}" y1="${Y - 10}" y2="${Y + 10}" stroke="${INK}" stroke-width="2.4"/>`;
+      s += `<path d="M${xa} ${Y - 6}Q${mx} ${Y - 6 - h * 2} ${xb} ${Y - 6}" fill="none" stroke="${GOLD}" stroke-width="${ten ? 3.5 : 3}" marker-end="url(#cpaAh)"/>`;
+      if (ten) s += `<rect x="${mx - 30}" y="${Y - 6 - h - 32}" width="60" height="26" rx="7" fill="#FFE08A" stroke="${GOLD}" stroke-width="2"/>` + txt(mx, Y - 6 - h - 19, `${sgn}10`, { size: 17, fill: '#6E4300' });
+      else s += txt(mx, Y - 6 - h - 12, `${sgn}1`, { size: 15, fill: '#6E4300' }); }
+    if (o.box && upto) { const xb = xs[upto]; s += `<rect x="${xb - 32}" y="${Y + 18}" width="64" height="40" rx="6" fill="#fff" stroke="${INK}" stroke-width="2.6"/>`; }
+    s += `<line x1="${xs[0]}" x2="${xs[0]}" y1="${Y - 12}" y2="${Y + 12}" stroke="${INK}" stroke-width="3"/>` + box(xs[0], Y + 38, fmt(a), RED, 22);
+    return o.show ? svg(W, 222, s) : svgV(W, 100, 122, s);   // the start only: no jumps above the line, so crop the top
+  }
   T.push({ id: 'add-sub-2-digit-no-exchange', match(t, ctx) {
     ctx = ctx || {}; const mode = ctx.mode, quick = mode === 'quick', card = ctx.card || {};
     const lid = String((window.LESSON || {}).id || '').toLowerCase().replace(/_/g, '-').replace(/^(pk|k|g\d)-/, ''), core = AS2_CORE.test(lid);
     const G = String(ctx.grade || (window.LESSON || {}).grade || '').toUpperCase(), young = /^(K|G1|G2)$/.test(G);
     if (!quick && !core) return null;
-    if (G === 'K' || /angle|doubl|negative/.test(lid)) return null;
+    if (G === 'K' || /angles?-(around|on|in)|missing-angle|calculate-angle|doubl|negative/.test(lid)) return null;   // an angle sum (360 − 130) is not this type
     // not this type: other operations, fractions and decimals, money and measures (types 1-10 and measure-calculation),
     // missing numbers and digits, known facts scaled up, choice lists, bar models, estimates, two-step stories
     if (/[×÷%°<>*]|\d\s*\/\s*\d|\d\.\d|fraction|decimal|negative|round|estimat/i.test(t)) return null;
     if (/\b(dh|dirhams?|riyals?|QR|dollars?|cents?|pounds?|minutes?|hours?|seconds?|days?|weeks?|cm|mm|m|km|kg|g|ml|mL|l|L|liters?|litres?|meters?|metres?|grams?|kilograms?|points?)\b|[$¢£]/.test(t)) return null;
-    if (/missing(?! part)|pyramid|doubles?\b|add or subtract|circle (all|the answer|it)|which (fact|one|is)|a\)|bar model|I know|use it|use the fact|use the first|related|the same 3 numbers|inverse|check (by|with|using)|cards?\b|machine|what could|explain the mistake|what mistake|make only \.|shown|these jumps|more than|fewer than|less than|altogether\?.*altogether|(^|\s)1\.\s/i.test(t)) return null;
+    if (/missing(?! part)|pyramid|doubles?\b|add or subtract|circle (all|the answer|it)|which (fact|one|is)|a\)|bar model|I know|use it|use the fact|use the first|related|the same 3 numbers|inverse|check (by|with|using)|cards?\b|machine|what could|explain the mistake|what mistake|writes the \d of|make only \.|shown|these jumps|more than|fewer than|less than|altogether\?.*altogether|(^|\s)1\.\s/i.test(t)) return null;
     if (/(^|[^\d,])\d{5,}/.test(t.replace(/\d{1,3}(?:,\d{3})+/g, '0'))) return null;   // run-together numbers (a list printed with no gaps)
     const N = '(\\d{1,3}(?:,\\d{3})+|\\d+)';
     const FACT = new RegExp(`(?<![\\d,.])${N}((?:(?:\\s*[+−]\\s*|\\s+-\\s+)${N}(?![\\d,]*\\d))+)`, 'g');
@@ -12000,20 +12033,25 @@
     // the claimed result (Bilal says 21 + 46 = 58; True or false? 849 − 36 = 813)
     let claim = null;
     for (const f of facts) { const after = t.slice(f.at + f.s.length), r = new RegExp(`^\\s*=\\s*${N}(?![\\d,]*\\d)(?!\\s*[+−]\\s*\\d)`).exec(after);
-      if (r) { if (!/says|correct|right\?|true|false|agree|gets|works out|writes/i.test(t)) return null; claim = { f, v: pnum(r[1]) }; } }
+      if (r) { if (!/says|correct|right\?|true|false|agree|gets|works out|writes/i.test(t)) return null; claim = { f, v: pnum(r[1]) }; continue; }
+      const r2 = new RegExp(`^\\s*\\.?\\s*(?:[A-Z][a-z]+ )?(?:gets|says the answer is|writes)\\s+${N}(?![\\d,]*\\d)`).exec(after);   // Nouf adds 5,702 + 125. Nouf gets 6,952.
+      if (r2 && /correct|right\?|true|false|agree/i.test(t)) claim = { f, v: pnum(r2[1]) }; }
     for (const f of facts) {
       if (f.nums.some(v => v < 10)) return null;   // a 1-digit number: make 10, add-sub-one-place, a fact
       if (f.op === '−' && f.nums.length > 2) return null;
       if (!as2NoEx(f.nums, f.op)) return null;   // an exchange: a later type
       if (f.op === '+' ? f.nums.some(v => as2Places(v) < 2) : as2Places(f.nums[1]) < 2) return null;   // + 30, − 200: add-sub-one-place
-      if (Math.max(...f.nums) > 9999999 || new Set(f.nums).size < f.nums.length) return null;   // 12 + 12 is a double; 23 − 23 makes 0
+      if (Math.max(...f.nums) > 999999 || new Set(f.nums).size < f.nums.length) return null;   // 12 + 12 is a double; 23 − 23 makes 0
     }
-    const f0 = facts[0], f1 = facts[1], nums = f0.nums, op = f0.op, add = op === '+', n = Math.max(...nums.map(ndig)), big = Math.max(...nums) >= 100 || !young || /\bcolumns?\b/i.test(t);
+    const f0 = facts[0], f1 = facts[1], op = f0.op, add = op === '+';
+    // adding 2 numbers: the one with more digits goes on the first row (the card writes 1,032 first and 247 under it)
+    const swapRows = add && f0.nums.length === 2 && ndig(f0.nums[0]) < ndig(f0.nums[1]), nums = swapRows ? [f0.nums[1], f0.nums[0]] : f0.nums;
+    const n = Math.max(...nums.map(ndig)), big = Math.max(...nums) >= 100 || !young || /\bcolumns?(?![a-z])/i.test(t);
     const cue = t + ' ' + (card.tp || '') + ' ' + (card.make || []).join(' ');
-    const blocks = n < 4 && (/base ?(10|ten)|\brods?\b|\bcubes?\b/i.test(t) || (!/counters/i.test(t) && young && Math.max(...nums) < 1000 && !/counters/i.test((card.make || []).join(' '))));
-    const jumps = (core && /number-line|jumps/.test(lid)) || /\bjumps?\b|number line/i.test(t);
+    const blocks = n < 4 && (/base ?(10|ten)|\brods?(?![a-z])|\bcubes?(?![a-z])/i.test(t) || (!/counters/i.test(t) && young && Math.max(...nums) < 1000 && !/counters/i.test((card.make || []).join(' '))));
+    const jumps = (core && /number-line|jumps/.test(lid)) || /(?<![a-z])jumps?(?![a-z])|number line/i.test(t);
     if (jumps && Math.max(...nums) >= 100) return null;
-    const tensFirst = jumps || (n === 2 && (() => { const mk = (card.make || []).join(' '), a = mk.search(/\b(push|take away|cross out|add)( all)?( the)?( \d)? (rods|tens|sticks)\b/i), b = mk.search(/\b(push|take away|cross out|add)( all)?( the)?( \d)? (cubes|ones|dots)\b/i); return a >= 0 && b >= 0 && a < b && !/ones first|from the ones/i.test(cue); })());
+    const tensFirst = jumps || (n === 2 && (() => { const mk = (card.make || []).join(' '), a = mk.search(/\b(push|take away|cross out|add|count|ring|put)( all)?( the)?( \d)? (rods|tens|sticks)\b/i), b = mk.search(/\b(push|take away|cross out|add|count|ring|put)( all)?( the)?( \d)? (cubes|ones|dots)\b/i); return a >= 0 && b >= 0 && a < b && !/ones first|from the ones/i.test(cue); })());
     const ds = nums.map(v => dgt(v, n)), name = v => fmt(v), tool = blocks ? 'base ten' : 'place value counters';
     const order = Array.from({ length: n }, (_, k) => k); if (tensFirst) order.reverse();
     const piece = (k, c) => blocks ? (k === 0 ? `cube${c === 1 ? '' : 's'}` : k === 1 ? `ten rod${c === 1 ? '' : 's'}` : `hundred flat${c === 1 ? '' : 's'}`) : (c === 1 ? PL1[k] : PLC[k]);
@@ -12024,8 +12062,21 @@
     const nameList = as2List(nums.map(name));
     const shorter = nums.filter(v => ndig(v) < n);
     const lineUp = shorter.length ? ` ${as2List(shorter.map(name))} ${shorter.length > 1 ? 'have' : 'has'} no ${PLC[n - 1]}. ${shorter.length > 1 ? 'Their' : 'Its'} digits go under the ${as2List(Array.from({ length: ndig(shorter[0]) }, (_, k) => PLC[ndig(shorter[0]) - 1 - k]))}.` : '';
+    // "Find the difference between 365 and 142" when the card lines the 2 numbers up and finds the gap: match the rows, do not take away
+    const gapCard = !add && nums.length === 2 && /difference between/i.test(t) && /line (them )?up|gap|match|compare|bars?\b/i.test((card.make || []).join(' ') + ' ' + (card.see || []).join(' '));
+    // the same numbers in the other order (11 + 36 and 36 + 11): end with the question
+    const srt = a => a.slice().sort((x, y) => x - y).join();
+    const sameStep = f1 && add && f1.op === '+' && srt(f1.nums) === srt(f0.nums) ? { text: 'Look at both totals. Are they the same?' } : null;
+    // "Khadija writes 2,815 − 514 like this. Is Khadija correct?": ask where the shorter number's ones digit is
+    const wr = /\b([A-Z][a-z]+) writes .*like this/.exec(t), lineQ = wr && shorter.length === 1 && nums.length === 2 ? { text: `Look at how ${wr[1]} wrote it. Is the ${shorter[0] % 10} of ${name(shorter[0])} under the ones?` } : null;
     /* ---- Make it */
-    if (add) {
+    if (add && jumps && nums.length === 2) {   // the jumps lesson counts on: make the first number, add the rods, then the cubes
+      const [a, b] = nums, tb = Math.floor(b / 10), ob = b % 10;
+      make.push({ text: `Make ${name(a)} with ${tool}: ${as2Words(a, blocks)}.`, pic: () => as2Chart([a], n, { blocks }) });
+      make.push({ text: `Add ${tb} ${piece(1, tb)}, one at a time. Count on in tens.`, pic: () => as2Chart([a], n, { blocks, extra: { 1: tb }, now: 1 }) });
+      make.push({ text: `Add ${ob} ${piece(0, ob)}, one at a time. Count on in ones.`, pic: () => as2Chart([a], n, { blocks, extra: { 1: tb, 0: ob }, now: 0 }) });
+      make.push({ text: 'Read the number you made.' });
+    } else if (add) {
       make.push({ text: `Make ${name(nums[0])} with ${tool}: ${as2Words(nums[0], blocks)}.`, pic: () => as2Chart([nums[0]], n, { blocks }) });
       nums.slice(1).forEach((v, i) => { const sub = nums.slice(0, i + 2);
         make.push({ text: `Make ${name(v)} in the row under it: ${as2Words(v, blocks)}.`, pic: () => as2Chart(sub, n, { blocks }) }); });
@@ -12035,6 +12086,14 @@
           : blocks ? `Push all the ${piece(k, 2)} together. Count the ${PLC[k]}.` : `Push all the ${PLC[k]} together. Count them.`;
         make.push({ text: txt0, pic: () => as2Chart(nums, n, { blocks, join: j.slice(), ring: k }) }); });
       make.push({ text: 'Read the number you made.' });
+    } else if (gapCard) {
+      const [a, b] = nums, db = dgt(b, n), gp = {};
+      make.push({ text: `Make ${name(a)} with ${tool}: ${as2Words(a, blocks)}.`, pic: () => as2Chart([a], n, { blocks }) });
+      make.push({ text: `Make ${name(b)} in the row under it: ${as2Words(b, blocks)}.`, pic: () => as2Chart([a, b], n, { blocks }) });
+      order.forEach(k => { gp[k] = true; const g = Object.assign({}, gp);
+        make.push({ text: db[k] ? `Match the ${db[k]} ${piece(k, db[k])} of ${name(b)} with ${db[k]} ${piece(k, db[k])} of ${name(a)}. Count the ${piece(k, 2)} of ${name(a)} with no match.` : `${name(b)} has no ${PLC[k]}. Count the ${PLC[k]} of ${name(a)}.`,
+          pic: () => as2Chart([a, b], n, { blocks, gap: g, now: k }) }); });
+      make.push({ text: 'Read the number with no match. That is the difference.' });
     } else {
       const [a, b] = nums, db = dgt(b, n);
       make.push({ text: `Make only ${name(a)} with ${tool}: ${as2Words(a, blocks)}.`, pic: () => as2Chart([a], n, { blocks }) });
@@ -12046,38 +12105,53 @@
     }
     const f1Make = f1 && (f1.op === op ? `Now do ${f1.s} the same way.` : f1.op === '+' ? `Now do ${f1.s}: make both numbers, then push each column together.` : `Now do ${f1.s}: make only ${name(f1.nums[0])}, then take away ${name(f1.nums[1])}.`);
     const f1Big = f1 && (Math.max(...f1.nums) >= 100 || !young);
-    const f1See = f1 && (f1Big && !big && !jumps ? `Do ${f1.s} in a place value chart, ones under ones. ${f1.op === '+' ? 'Add' : 'Take away in'} each column, starting with the ones.` : f1.op === op ? `Do ${f1.s} the same way.` : jumps ? `Do ${f1.s} with jumps ${f1.op === '+' ? 'on' : 'back'}.` : !big ? (f1.op === '+' ? `Do ${f1.s}: draw both numbers, then count the sticks and the dots.` : `Do ${f1.s}: sketch ${name(f1.nums[0])}, then cross out ${name(f1.nums[1])}.`) : `Do ${f1.s} in a chart the same way.`);
+    const f1See = f1 && (f1Big && !big && !jumps ? `Do ${f1.s} in a place value chart, ones under ones. ${f1.op === '+' ? 'Add each column' : 'Take the bottom digit from the top digit in each column'}, starting with the ones.` : f1.op === op ? `Do ${f1.s} the same way.` : jumps ? `Do ${f1.s} with jumps ${f1.op === '+' ? 'on' : 'back'}.` : !big ? (f1.op === '+' ? `Do ${f1.s}: draw both numbers, then count the sticks and the dots.` : `Do ${f1.s}: sketch ${name(f1.nums[0])}, then cross out ${name(f1.nums[1])}.`) : `Do ${f1.s} in a chart the same way.`);
     if (f1) make.push({ text: f1Make });
+    if (sameStep) make.push(sameStep);
     /* ---- See it */
+    let quickText = null, quickPic = null;
     if (jumps) {
       const [a, b] = nums, tb = Math.floor(b / 10), ob = b % 10, sg = add ? 1 : -1, sgn = add ? '+' : '−';
-      const legT = Array(tb).fill(10 * sg), legAll = legT.concat(Array(ob).fill(sg));
-      see.push({ text: `Draw a number line. Start at ${a}. ${b} is ${tb} ten${tb > 1 ? 's' : ''} and ${ob} one${ob > 1 ? 's' : ''}.`, pic: () => jumpLinePic(a, [[]]).replace('viewBox="0 0 600 244"', 'viewBox="0 120 600 124"').replace('height="244"', 'height="124"') });
+      see.push({ text: `Draw a number line. Start at ${a}. ${b} is ${tb} ten${tb > 1 ? 's' : ''} and ${ob} one${ob > 1 ? 's' : ''}.`, pic: () => as2Jumps(a, tb, ob, sg, { show: 0 }) });
       const tw = c => `${['', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine'][c]} time${c === 1 ? '' : 's'}`;
-      see.push({ text: `Jump ${sgn}10 ${tw(tb)}.`, pic: () => jumpLinePic(a, [legT]) });
-      see.push({ text: `Then jump ${sgn}1 ${tw(ob)}. Write where you land.`, pic: () => jumpLinePic(a, [legAll]) });
+      see.push({ text: `Jump ${sgn}10 ${tw(tb)}.`, pic: () => as2Jumps(a, tb, ob, sg, { show: 1 }) });
+      see.push({ text: `Then jump ${sgn}1 ${tw(ob)}. Write where you land.`, pic: () => as2Jumps(a, tb, ob, sg, { show: 2, box: true }) });
     } else if (!big) {
       if (add) {
         see.push({ text: `Draw ${nameList} as sticks and dots. A stick is 1 ten. A dot is 1 one.`, pic: () => as2Sketch(nums) });
-        see.push({ text: 'Count all the sticks. Then count all the dots.', pic: () => as2Sketch(nums, { ring: 'both' }) });
+        see.push({ text: 'Count all the sticks. Write how many tens.', pic: () => as2Sketch(nums, { ring: 'tens' }) });
+        see.push({ text: 'Count all the dots. Write how many ones.', pic: () => as2Sketch(nums, { ring: 'ones' }) });
+        quickText = `Draw ${nameList} as sticks and dots. Count the sticks, then the dots.`; quickPic = () => as2Sketch(nums, { ring: 'both' });
       } else {
         const [a, b] = nums;
-        see.push({ text: `Sketch ${a}: ${Math.floor(a / 10)} sticks and ${a % 10} dot${a % 10 === 1 ? '' : 's'}.`.replace(/: 1 sticks/, ': 1 stick').replace(/ and 0 dots/, ''), pic: () => as2Sketch([a]) });
+        const s1 = `Sketch ${a}: ${Math.floor(a / 10)} sticks and ${a % 10} dot${a % 10 === 1 ? '' : 's'}.`.replace(/: 1 sticks/, ': 1 stick').replace(/ and 0 dots/, '');
+        see.push({ text: s1, pic: () => as2Sketch([a]) });
         const co = b % 10, ct = Math.floor(b / 10);
-        const dW = `${co} dot${co > 1 ? 's' : ''}`, sW = `${ct} stick${ct > 1 ? 's' : ''}`;
-        see.push({ text: `Cross out ${!co ? sW : tensFirst ? `${sW}, then ${dW}` : `${dW}, then ${sW}`}. Count what is not crossed out.`, pic: () => as2Sketch([a], { cross: { t: ct, o: co } }) });
+        const dW = `${co} dot${co > 1 ? 's' : ''}`, sW = `${ct} stick${ct > 1 ? 's' : ''}`, cr = `Cross out ${!co ? sW : tensFirst ? `${sW}, then ${dW}` : `${dW}, then ${sW}`}.`;
+        see.push({ text: cr, pic: () => as2Sketch([a], { cross: { t: ct, o: co } }) });
+        see.push({ text: 'Count what is not crossed out. Write the number.', pic: () => as2Sketch([a], { cross: { t: ct, o: co } }) });
+        quickText = `${s1} ${cr} Count what is left.`; quickPic = () => as2Sketch([a], { cross: { t: ct, o: co } });
       }
     } else {
-      const pairs = Array.from({ length: n }, (_, k) => k).map(k => add ? ds.map(d => d[k]).join(' + ') : `${ds[0][k]} − ${ds[1][k]}`);
-      see.push({ text: `Write ${nameList} in a place value chart, ones under ones.${lineUp}`, pic: () => as2Digits(nums, op, n) });
-      see.push({ text: `${add ? 'Add' : 'Take away in'} each column, starting with the ones: ${pairs.slice(0, -1).join(', ')}, then ${pairs[pairs.length - 1]}. Write 1 digit under each column.${!add && ds[0][n - 1] === ds[1][n - 1] ? ' A 0 at the far left is not written.' : ''}`, pic: () => as2Digits(nums, op, n, { hl: [0], arrow: true }) });
+      const pairs = Array.from({ length: n }, (_, k) => k).map(k => add ? ds.map(d => d[k]).join(' + ') : `${ds[0][k]} take away ${ds[1][k]}`);
+      const zero = !add && ds[0][n - 1] === ds[1][n - 1] ? ' A 0 at the far left is not written.' : '';
+      const w1 = add && !swapRows ? `Write ${nameList} in a place value chart, ones under ones.` : `Write ${name(nums[0])} in a place value chart. Write ${as2List(nums.slice(1).map(name))} under it, ones under ones.`;
+      see.push({ text: w1 + lineUp, pic: () => as2Digits(nums, op, n) });
+      see.push({ text: `Start with the ones: ${pairs[0]}. Write the digit under the ones.`, pic: () => as2Digits(nums, op, n, { hl: [0] }) });
+      const left = Array.from({ length: n - 1 }, (_, i) => i + 1);
+      see.push({ text: n === 2 ? `Go left to the tens: ${pairs[1]}. Write the digit under the tens.${zero}` : `Go left, one column at a time: ${pairs.slice(1, -1).join(', ')}, then ${pairs[n - 1]}. Write 1 digit under each.${zero}`, pic: () => as2Digits(nums, op, n, { hl: left, arrow: true }) });
+      quickText = add ? `${w1} Add each column, starting with the ones.` : `Write ${name(nums[1])} under ${name(nums[0])}, ones under ones. Take the bottom digit from the top digit in each column, starting with the ones.`;
+      quickPic = () => as2Digits(nums, op, n, { hl: [0], arrow: true });
     }
     if (f1) see.push({ text: f1See });
+    if (sameStep) see.push(sameStep);
     if (exStep) see.push(exStep);
+    if (lineQ) see.push(lineQ);
     if (checkStep) see.push(checkStep);
-    if (quick) { const pics = see.filter(x => x.pic);
-      return { type: 'add-sub-2-digit-no-exchange', kind: jumps ? 'jumps' : big ? 'columns' : 'sketch', make: [], see: [{ text: see.map(x => x.text).join(' '), pic: pics[pics.length - 1].pic }] }; }
-    return { type: 'add-sub-2-digit-no-exchange', kind: jumps ? 'jumps' : big ? 'columns' : 'sketch', make, see };
+    const kind = jumps ? 'jumps' : big ? 'columns' : 'sketch';
+    if (quick) { const pics = see.filter(x => x.pic), main = quickText ? [quickText].concat(see.filter(x => !x.pic).map(x => x.text)) : see.map(x => x.text);
+      return { type: 'add-sub-2-digit-no-exchange', kind, make: [], see: [{ text: main.join(' '), pic: quickPic || pics[pics.length - 1].pic }] }; }
+    return { type: 'add-sub-2-digit-no-exchange', kind, make, see };
   } });
 
   /* ---------------------------------------------------------------- measure-calculation: add, subtract, multiply or divide measures (length, mass, capacity), G1-G5
