@@ -393,5 +393,22 @@
   ],
   "answer": "10 and 8 more is 18.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "pre-1": {
+  "goal": "We decide: is the ten frame full.",
+  "steps": [
+   "Touch each space, 1 at a time.",
+   "Count: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10.",
+   "There are no empty spaces.",
+   "So yes, the ten frame is full."
+  ],
+  "why": "Every space has a counter, so it is 1 full ten.",
+  "say": [
+   "No empty spaces",
+   "means full.",
+   "I circle yes."
+  ],
+  "answer": "Yes, the ten frame is full.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  }
 }

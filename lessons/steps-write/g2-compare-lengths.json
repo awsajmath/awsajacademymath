@@ -342,5 +342,39 @@
    "450 is greater than 405."
   ],
   "answer": "405 < 450."
+ },
+ "warm-3": {
+  "goal": "We find: 47 − 25 = .",
+  "steps": [
+   "Write 47 and 25 in columns, ones under ones.",
+   "Ones: 7 − 5 = 2.",
+   "Tens: 4 − 2 = 2. That is 20.",
+   "So 47 − 25 = 22."
+  ],
+  "why": "We take ones from ones and tens from tens, so each place is right.",
+  "say": [
+   "Ones under ones.",
+   "7 − 5 = 2.",
+   "4 − 2 = 2 tens.",
+   "47 − 25 = 22."
+  ],
+  "answer": "47 − 25 = 22."
+ },
+ "warm-0": {
+  "goal": "We find: 90 − 45.",
+  "steps": [
+   "Write 90 over 45, ones under ones.",
+   "Ones: 0 is less than 5. Exchange 1 ten: 10 − 5 = 5.",
+   "Tens: 9 is now 8. 8 − 4 = 4.",
+   "So 90 − 45 = 45."
+  ],
+  "why": "There were not enough ones, so we exchanged 1 ten for 10 ones. The number stays the same.",
+  "say": [
+   "Not enough ones.",
+   "Exchange 1 ten for 10 ones.",
+   "10 − 5 = 5.",
+   "90 − 45 = 45."
+  ],
+  "answer": "90 − 45 = 45."
  }
 }

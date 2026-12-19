@@ -218,5 +218,114 @@
    "Joud is not correct."
   ],
   "answer": "No. 4.12 ÷ 2 = 2.06."
+ },
+ "exit-0": {
+  "goal": "We find: 7.32 ÷ 3 with short division.",
+  "steps": [
+   "Write 3 outside and 7.32 inside.",
+   "Ones: 7 ÷ 3 = 2 r 1. Exchange 1 one for 10 tenths.",
+   "Tenths: 10 + 3 = 13. 13 ÷ 3 = 4 r 1.",
+   "Exchange 1 tenth: 10 + 2 = 12 hundredths. 12 ÷ 3 = 4.",
+   "Put the point on top, over the point inside.",
+   "So 7.32 ÷ 3 is 2.44."
+  ],
+  "why": "We share each place in turn, and what is left becomes 10 of the next place.",
+  "say": [
+   "Share each place.",
+   "Exchange what is left.",
+   "7.32 ÷ 3 is 2.44."
+  ],
+  "answer": "7.32 ÷ 3 is 2.44.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-1": {
+  "goal": "We find: how long each piece is.",
+  "steps": [
+   "Draw a bar: 3.96 m in 3 equal parts.",
+   "Write 3 outside and 3.96 inside.",
+   "Ones: 3 ÷ 3 = 1. Tenths: 9 ÷ 3 = 3.",
+   "Hundredths: 6 ÷ 3 = 2.",
+   "Put the point on top, over the point inside.",
+   "So each piece is 1.32 m long."
+  ],
+  "why": "We share each place in turn, and what is left becomes 10 of the next place.",
+  "say": [
+   "Share each place into 3.",
+   "1 one, 3 tenths, 2 hundredths.",
+   "Each piece is 1.32 m."
+  ],
+  "answer": "3.96 m ÷ 3 = 1.32 m. Each piece is 1.32 m long."
+ },
+ "wedo-1": {
+  "goal": "We find: 6.45 ÷ 3 with short division.",
+  "steps": [
+   "Write 3 outside and 6.45 inside.",
+   "Ones: 6 ÷ 3 = 2.",
+   "Tenths: 4 ÷ 3 = 1 r 1. Exchange 1 tenth for 10 hundredths.",
+   "Hundredths: 10 + 5 = 15. 15 ÷ 3 = 5.",
+   "Put the point on top, over the point inside.",
+   "So 6.45 ÷ 3 is 2.15."
+  ],
+  "why": "We share each place in turn, and what is left becomes 10 of the next place.",
+  "say": [
+   "Share each place.",
+   "Exchange what is left.",
+   "6.45 ÷ 3 is 2.15."
+  ],
+  "answer": "6.45 ÷ 3 is 2.15."
+ },
+ "wedo-2": {
+  "goal": "We find: 4.2 ÷ 4 with short division.",
+  "steps": [
+   "Write 4.2 as 4.20. It is the same number.",
+   "Write 4 outside and 4.20 inside.",
+   "Ones: 4 ÷ 4 = 1.",
+   "Tenths: 2 ÷ 4 = 0 r 2. Exchange 2 tenths for 20 hundredths.",
+   "Hundredths: 20 ÷ 4 = 5. Put the point on top.",
+   "So 4.2 ÷ 4 is 1.05."
+  ],
+  "why": "4.2 is the same as 4.20, so the 2 tenths left can be shared as 20 hundredths.",
+  "say": [
+   "2 tenths are left.",
+   "Exchange for 20 hundredths.",
+   "4.2 ÷ 4 is 1.05."
+  ],
+  "answer": "4.2 ÷ 4 is 1.05."
+ },
+ "youdo-3": {
+  "goal": "We find: 13.2 ÷ 6 with short division.",
+  "steps": [
+   "Write 6 outside and 13.2 inside.",
+   "1 ten cannot be shared into 6 groups. Look at 13 ones.",
+   "Ones: 13 ÷ 6 = 2 r 1. Exchange 1 one for 10 tenths.",
+   "Tenths: 10 + 2 = 12. 12 ÷ 6 = 2.",
+   "Put the point on top, over the point inside.",
+   "So 13.2 ÷ 6 is 2.2."
+  ],
+  "why": "We share each place in turn, and what is left becomes 10 of the next place.",
+  "say": [
+   "Look at 13 ones.",
+   "Exchange 1 one for 10 tenths.",
+   "13.2 ÷ 6 is 2.2."
+  ],
+  "answer": "13.2 ÷ 6 is 2.2."
+ },
+ "youdo-4": {
+  "goal": "We find: 25.6 ÷ 8 with short division.",
+  "steps": [
+   "Write 8 outside and 25.6 inside.",
+   "2 tens cannot be shared into 8 groups. Look at 25 ones.",
+   "Ones: 25 ÷ 8 = 3 r 1. Exchange 1 one for 10 tenths.",
+   "Tenths: 10 + 6 = 16. 16 ÷ 8 = 2.",
+   "Put the point on top, over the point inside.",
+   "So 25.6 ÷ 8 is 3.2."
+  ],
+  "why": "We share each place in turn, and what is left becomes 10 of the next place.",
+  "say": [
+   "Look at 25 ones.",
+   "Exchange 1 one for 10 tenths.",
+   "25.6 ÷ 8 is 3.2."
+  ],
+  "answer": "25.6 ÷ 8 is 3.2."
  }
 }

@@ -283,5 +283,56 @@
    "That is 60%."
   ],
   "answer": "3/5 = 60/100 = 60%. I multiplied by 20."
+ },
+ "warm-0": {
+  "goal": "We find: 25 × 4.",
+  "steps": [
+   "Write 25 with 4 under the ones.",
+   "Ones: 5 × 4 = 20. Write 0, exchange 2 tens.",
+   "Tens: 2 × 4 = 8. Add 2: 10.",
+   "So 25 × 4 = 100."
+  ],
+  "why": "Each place is multiplied by 4, and 10 of one place make 1 of the next.",
+  "say": [
+   "Start with the ones.",
+   "10 or more: exchange.",
+   "Add the exchanged digit."
+  ],
+  "answer": "25 × 4 = 100."
+ },
+ "warm-3": {
+  "goal": "We find: 1,250 + 3,680.",
+  "steps": [
+   "Write 1,250 and 3,680 in a chart, ones under ones.",
+   "Ones: 0 + 0 = 0.",
+   "Tens: 5 + 8 = 13. Write 3, exchange 10 tens for 1 hundred.",
+   "Hundreds: 2 + 6 + the exchanged 1 = 9.",
+   "Thousands: 1 + 3 = 4.",
+   "So 1,250 + 3,680 = 4,930."
+  ],
+  "why": "10 tens make 1 hundred, so the exchange keeps the total the same.",
+  "say": [
+   "Ones under ones.",
+   "10 tens make 1 hundred.",
+   "I exchange.",
+   "1,250 + 3,680 = 4,930."
+  ],
+  "answer": "1,250 + 3,680 = 4,930."
+ },
+ "warm-2": {
+  "goal": "We find: b in 3b = 21.",
+  "steps": [
+   "3b means 3 groups of b.",
+   "Undo × 3: share 21 into 3 equal parts.",
+   "21 ÷ 3 = 7. Check: 3 × 7 = 21.",
+   "So b = 7."
+  ],
+  "why": "Dividing undoes multiplying, so b is 21 ÷ 3.",
+  "say": [
+   "Divide undoes multiply.",
+   "21 ÷ 3 = 7.",
+   "b = 7."
+  ],
+  "answer": "b = 7."
  }
 }

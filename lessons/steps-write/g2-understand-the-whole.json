@@ -363,5 +363,22 @@
    "7 tens is 70."
   ],
   "answer": "7 tens is 70."
+ },
+ "warm-1": {
+  "goal": "We find: 83 − 35.",
+  "steps": [
+   "Write 83 over 35, ones under ones.",
+   "Ones: 3 is less than 5. Exchange 1 ten: 13 − 5 = 8.",
+   "Tens: 8 is now 7. 7 − 3 = 4.",
+   "So 83 − 35 = 48."
+  ],
+  "why": "There were not enough ones, so we exchanged 1 ten for 10 ones. The number stays the same.",
+  "say": [
+   "Not enough ones.",
+   "Exchange 1 ten for 10 ones.",
+   "13 − 5 = 8.",
+   "83 − 35 = 48."
+  ],
+  "answer": "83 − 35 = 48."
  }
 }

@@ -325,5 +325,39 @@
    "It is 7:45."
   ],
   "answer": "The time is 7:45."
+ },
+ "pre-0": {
+  "goal": "We find: the missing part of 522.",
+  "steps": [
+   "522 is 500 and 22 more.",
+   "Take 500 from 522: 22.",
+   "So 522 = 500 + 22."
+  ],
+  "why": "500 + 22 = 522.",
+  "say": [
+   "522 is the whole.",
+   "Find the part that is left.",
+   "It is 22."
+  ],
+  "answer": "The missing part is 22."
+ },
+ "warm-3": {
+  "goal": "We find: 435 + 287 = .",
+  "steps": [
+   "Write 435 over 287, ones under ones.",
+   "Ones: 5 + 7 = 12. Exchange 10 ones for 1 ten: 2 ones left.",
+   "Tens: 3 + 8 + the exchanged 1 = 12.",
+   "Exchange 10 tens for 1 hundred: 2 tens left.",
+   "Hundreds: 4 + 2 + the exchanged 1 = 7.",
+   "So 435 + 287 = 722."
+  ],
+  "why": "10 ones make 1 ten, and 10 tens make 1 hundred. The exchanged 1 is added in the next column.",
+  "say": [
+   "Ones under ones.",
+   "Ones: 12. Exchange 10.",
+   "Tens: 12. Exchange 10.",
+   "435 + 287 = 722."
+  ],
+  "answer": "435 + 287 = 722."
  }
 }

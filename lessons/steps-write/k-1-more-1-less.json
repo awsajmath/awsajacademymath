@@ -353,5 +353,39 @@
    "34 has 3 tens."
   ],
   "answer": "34 has 3 tens (3 tens and 4 ones)."
+ },
+ "warm-2": {
+  "goal": "We decide: which number is greater, 6 or 9.",
+  "steps": [
+   "Line up 6 dots and 9 dots, one under the other.",
+   "Match each dot with a partner.",
+   "3 of the 9 dots have no partner.",
+   "9 is more than 6.",
+   "So 9 is the greater number. Circle 9."
+  ],
+  "why": "The row with dots left over has more, so 9 is greater.",
+  "say": [
+   "Match each dot.",
+   "9 has dots left over.",
+   "9 is greater than 6."
+  ],
+  "answer": "9 is greater than 6. Circle 9."
+ },
+ "warm-1": {
+  "goal": "We find: what comes next in the pattern.",
+  "steps": [
+   "Say the pattern: triangle, circle, triangle, circle.",
+   "The part that repeats is triangle, circle.",
+   "Say it again past the end: triangle.",
+   "So draw a triangle."
+  ],
+  "why": "The pattern repeats triangle, circle, so after a circle comes a triangle.",
+  "say": [
+   "A pattern repeats.",
+   "Triangle, circle, triangle, circle,",
+   "triangle."
+  ],
+  "answer": "a triangle",
+  "note": "The shapes are only in the card's picture; they are taken from the key and guide."
  }
 }

@@ -337,5 +337,38 @@
    "7 × 4 = 28."
   ],
   "answer": "7 × 4 = 28."
+ },
+ "warm-1": {
+  "goal": "We find: 450 g + 300 g.",
+  "steps": [
+   "Draw a bar model. The parts are 450 g and 300 g.",
+   "Add the hundreds: 400 + 300 = 700.",
+   "Add the 50: 700 + 50 = 750.",
+   "So 450 g + 300 g = 750 g."
+  ],
+  "why": "We add masses like numbers, and the unit g stays the same.",
+  "say": [
+   "300 is 3 hundreds.",
+   "4 hundreds + 3 hundreds.",
+   "The total is 750 g."
+  ],
+  "answer": "450 g + 300 g = 750 g."
+ },
+ "warm-3": {
+  "goal": "We find: 54 − 28.",
+  "steps": [
+   "Write 54 over 28, ones under ones.",
+   "Ones: 4 is less than 8. Exchange 1 ten: 14 − 8 = 6.",
+   "Tens: 5 is now 4. 4 − 2 = 2.",
+   "So 54 − 28 = 26."
+  ],
+  "why": "There were not enough ones, so we exchanged 1 ten for 10 ones. The number stays the same.",
+  "say": [
+   "Not enough ones.",
+   "Exchange 1 ten for 10 ones.",
+   "14 − 8 = 6.",
+   "54 − 28 = 26."
+  ],
+  "answer": "54 − 28 = 26."
  }
 }

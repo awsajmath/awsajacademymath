@@ -318,5 +318,21 @@
   ],
   "answer": "Any ribbon from the start line that goes further than the first one is longer.",
   "note": "Answers vary: any ribbon from the start line that goes further is right."
+ },
+ "warm-2": {
+  "goal": "We find: the greater number, 8 or 5.",
+  "steps": [
+   "Line up 8 dots and 5 dots, one under the other.",
+   "Match each dot with a partner. 3 of the 8 dots have no partner.",
+   "8 is more than 5.",
+   "So 8 is greater. Circle 8."
+  ],
+  "why": "The row with dots left over has more, so its number is greater.",
+  "say": [
+   "Match each dot.",
+   "3 dots have no partner.",
+   "8 is greater."
+  ],
+  "answer": "8 is greater than 5. Circle 8."
  }
 }

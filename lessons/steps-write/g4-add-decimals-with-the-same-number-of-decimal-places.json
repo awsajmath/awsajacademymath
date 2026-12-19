@@ -93,5 +93,256 @@
    "367 rounds to 370."
   ],
   "answer": "367 rounds to 370."
+ },
+ "wedo-3": {
+  "goal": "We find: the total cost of the book and the game.",
+  "steps": [
+   "Write QR 5.75 and QR 11.20 in a chart: riyals, then dirhams.",
+   "Add the dirhams: 75 + 20 = 95 dh.",
+   "Add the riyals: 5 + 11 = 16.",
+   "So the total cost is QR 16.95."
+  ],
+  "why": "Riyals add to riyals and dirhams add to dirhams, so lining up the points keeps each place right.",
+  "say": [
+   "Points under points.",
+   "Dirhams, then riyals.",
+   "The total is QR 16.95."
+  ],
+  "answer": "QR 16.95"
+ },
+ "warm-1": {
+  "goal": "We find: 632 − 258 = .",
+  "steps": [
+   "Write 632 over 258, ones under ones.",
+   "Ones: 2 − 8? Exchange 1 ten for 10 ones. 12 − 8 = 4.",
+   "Tens: 2 − 5? Exchange 1 hundred for 10 tens. 12 − 5 = 7.",
+   "Hundreds: 5 − 2 = 3.",
+   "So 632 − 258 = 374."
+  ],
+  "why": "Exchanging keeps the number the same, so each column has enough to take away.",
+  "say": [
+   "Ones under ones.",
+   "Not enough? Exchange.",
+   "Top take away bottom.",
+   "632 − 258 = 374."
+  ],
+  "answer": "632 − 258 = 374."
+ },
+ "pre-0": {
+  "goal": "We find: 457 + 286 = .",
+  "steps": [
+   "Write 457 over 286, ones under ones.",
+   "Ones: 7 + 6 = 13. Exchange 10 ones for 1 ten. 3 ones left.",
+   "Tens: 5 + 8 + the exchanged 1 = 14.",
+   "Exchange 10 tens for 1 hundred. 4 tens left.",
+   "Hundreds: 4 + 2 + the exchanged 1 = 7.",
+   "So 457 + 286 = 743."
+  ],
+  "why": "10 ones make 1 ten and 10 tens make 1 hundred, so we exchange twice.",
+  "say": [
+   "Ones, then tens, then hundreds.",
+   "Exchange 10 ones for 1 ten.",
+   "Exchange 10 tens for 1 hundred.",
+   "457 + 286 = 743."
+  ],
+  "answer": "457 + 286 = 743."
+ },
+ "exit-0": {
+  "goal": "We find: 4.45 + 3.78.",
+  "steps": [
+   "Write 4.45 over 3.78. Line up the decimal points.",
+   "Hundredths: 5 + 8 = 13. Exchange 10 hundredths for 1 tenth.",
+   "Tenths: 4 + 7 + 1 = 12. Exchange 10 tenths for 1 one.",
+   "Ones: 4 + 3 + 1 = 8.",
+   "So 4.45 + 3.78 = 8.23."
+  ],
+  "why": "Lining up the points keeps each place together, and 10 of one place make 1 of the next.",
+  "say": [
+   "Points under points.",
+   "Start with the smallest place.",
+   "Exchange at 10.",
+   "4.45 + 3.78 = 8.23."
+  ],
+  "answer": "4.45 + 3.78 = 8.23.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: 4.45 + 3.21.",
+  "steps": [
+   "Write 4.45 over 3.21. Line up the decimal points.",
+   "Hundredths: 5 + 1 = 6.",
+   "Tenths: 4 + 2 = 6.",
+   "Ones: 4 + 3 = 7.",
+   "So 4.45 + 3.21 = 7.66."
+  ],
+  "why": "Lining up the points puts each place under the same place, so we add like with like.",
+  "say": [
+   "Points under points.",
+   "Start with the smallest place.",
+   "Add each place.",
+   "4.45 + 3.21 = 7.66."
+  ],
+  "answer": "4.45 + 3.21 = 7.66."
+ },
+ "ido-1": {
+  "goal": "We find: 0.85 + 0.26.",
+  "steps": [
+   "Write 0.85 over 0.26. Line up the decimal points.",
+   "Hundredths: 5 + 6 = 11. Exchange 10 hundredths for 1 tenth.",
+   "Tenths: 8 + 2 + 1 = 11. Exchange 10 tenths for 1 one.",
+   "Ones: 0 + 0 + 1 = 1.",
+   "So 0.85 + 0.26 = 1.11."
+  ],
+  "why": "Lining up the points keeps each place together, and 10 of one place make 1 of the next.",
+  "say": [
+   "Points under points.",
+   "Start with the smallest place.",
+   "Exchange at 10.",
+   "0.85 + 0.26 = 1.11."
+  ],
+  "answer": "0.85 + 0.26 = 1.11."
+ },
+ "ido-2": {
+  "goal": "We find: 7.75 + 2.46.",
+  "steps": [
+   "Write 7.75 over 2.46. Line up the decimal points.",
+   "Hundredths: 5 + 6 = 11. Exchange 10 hundredths for 1 tenth.",
+   "Tenths: 7 + 4 + 1 = 12. Exchange 10 tenths for 1 one.",
+   "Ones: 7 + 2 + 1 = 10. Exchange 10 ones for 1 ten.",
+   "So 7.75 + 2.46 = 10.21."
+  ],
+  "why": "Lining up the points keeps each place together, and 10 of one place make 1 of the next.",
+  "say": [
+   "Points under points.",
+   "Start with the smallest place.",
+   "Exchange at 10.",
+   "7.75 + 2.46 = 10.21."
+  ],
+  "answer": "7.75 + 2.46 = 10.21."
+ },
+ "wedo-0": {
+  "goal": "We find: 5.67 + 2.58.",
+  "steps": [
+   "Write 5.67 over 2.58. Line up the decimal points.",
+   "Hundredths: 7 + 8 = 15. Exchange 10 hundredths for 1 tenth.",
+   "Tenths: 6 + 5 + 1 = 12. Exchange 10 tenths for 1 one.",
+   "Ones: 5 + 2 + 1 = 8.",
+   "So 5.67 + 2.58 = 8.25."
+  ],
+  "why": "Lining up the points keeps each place together, and 10 of one place make 1 of the next.",
+  "say": [
+   "Points under points.",
+   "Start with the smallest place.",
+   "Exchange at 10.",
+   "5.67 + 2.58 = 8.25."
+  ],
+  "answer": "5.67 + 2.58 = 8.25."
+ },
+ "wedo-1": {
+  "goal": "We find: 8.95 + 4.43.",
+  "steps": [
+   "Write 8.95 over 4.43. Line up the decimal points.",
+   "Hundredths: 5 + 3 = 8.",
+   "Tenths: 9 + 4 = 13. Exchange 10 tenths for 1 one.",
+   "Ones: 8 + 4 + 1 = 13. Exchange 10 ones for 1 ten.",
+   "So 8.95 + 4.43 = 13.38."
+  ],
+  "why": "Lining up the points keeps each place together, and 10 of one place make 1 of the next.",
+  "say": [
+   "Points under points.",
+   "Start with the smallest place.",
+   "Exchange at 10.",
+   "8.95 + 4.43 = 13.38."
+  ],
+  "answer": "8.95 + 4.43 = 13.38."
+ },
+ "youdo-0": {
+  "goal": "We find: 5.3 + 2.5.",
+  "steps": [
+   "Write 5.3 over 2.5. Line up the decimal points.",
+   "Tenths: 3 + 5 = 8.",
+   "Ones: 5 + 2 = 7.",
+   "So 5.3 + 2.5 = 7.8."
+  ],
+  "why": "Lining up the points puts each place under the same place, so we add like with like.",
+  "say": [
+   "Points under points.",
+   "Start with the smallest place.",
+   "Add each place.",
+   "5.3 + 2.5 = 7.8."
+  ],
+  "answer": "5.3 + 2.5 = 7.8."
+ },
+ "youdo-1": {
+  "goal": "We find: 6.03 + 3.91.",
+  "steps": [
+   "Write 6.03 over 3.91. Line up the decimal points.",
+   "Hundredths: 3 + 1 = 4.",
+   "Tenths: 0 + 9 = 9.",
+   "Ones: 6 + 3 = 9.",
+   "So 6.03 + 3.91 = 9.94."
+  ],
+  "why": "Lining up the points puts each place under the same place, so we add like with like.",
+  "say": [
+   "Points under points.",
+   "Start with the smallest place.",
+   "Add each place.",
+   "6.03 + 3.91 = 9.94."
+  ],
+  "answer": "6.03 + 3.91 = 9.94."
+ },
+ "youdo-2": {
+  "goal": "We find: 2.37 + 1.46.",
+  "steps": [
+   "Write 2.37 over 1.46. Line up the decimal points.",
+   "Hundredths: 7 + 6 = 13. Exchange 10 hundredths for 1 tenth.",
+   "Tenths: 3 + 4 + 1 = 8.",
+   "Ones: 2 + 1 = 3.",
+   "So 2.37 + 1.46 = 3.83."
+  ],
+  "why": "Lining up the points keeps each place together, and 10 of one place make 1 of the next.",
+  "say": [
+   "Points under points.",
+   "Start with the smallest place.",
+   "Exchange at 10.",
+   "2.37 + 1.46 = 3.83."
+  ],
+  "answer": "2.37 + 1.46 = 3.83."
+ },
+ "youdo-3": {
+  "goal": "We find: 6.37 + 6.26.",
+  "steps": [
+   "Write 6.37 over 6.26. Line up the decimal points.",
+   "Hundredths: 7 + 6 = 13. Exchange 10 hundredths for 1 tenth.",
+   "Tenths: 3 + 2 + 1 = 6.",
+   "Ones: 6 + 6 = 12. Exchange 10 ones for 1 ten.",
+   "So 6.37 + 6.26 = 12.63."
+  ],
+  "why": "Lining up the points keeps each place together, and 10 of one place make 1 of the next.",
+  "say": [
+   "Points under points.",
+   "Start with the smallest place.",
+   "Exchange at 10.",
+   "6.37 + 6.26 = 12.63."
+  ],
+  "answer": "6.37 + 6.26 = 12.63."
+ },
+ "youdo-4": {
+  "goal": "We find: 3.14 + 5.78.",
+  "steps": [
+   "Write 3.14 over 5.78. Line up the decimal points.",
+   "Hundredths: 4 + 8 = 12. Exchange 10 hundredths for 1 tenth.",
+   "Tenths: 1 + 7 + 1 = 9.",
+   "Ones: 3 + 5 = 8.",
+   "So 3.14 + 5.78 = 8.92."
+  ],
+  "why": "Lining up the points keeps each place together, and 10 of one place make 1 of the next.",
+  "say": [
+   "Points under points.",
+   "Start with the smallest place.",
+   "Exchange at 10.",
+   "3.14 + 5.78 = 8.92."
+  ],
+  "answer": "3.14 + 5.78 = 8.92."
  }
 }

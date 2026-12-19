@@ -299,5 +299,69 @@
    "61 is greater than 59."
   ],
   "answer": "61 > 59."
+ },
+ "wedo-2": {
+  "goal": "We decide: is Tamim right that 19 > 41?",
+  "steps": [
+   "Tamim compared the ones. Compare the tens first.",
+   "Count the tens: 1 ten and 4 tens.",
+   "1 ten is less than 4 tens.",
+   "So circle False. 19 < 41."
+  ],
+  "why": "The tens decide, not the ones: 4 tens is more than 1 ten.",
+  "say": [
+   "Compare the tens first.",
+   "1 ten is less than 4 tens.",
+   "It is False."
+  ],
+  "answer": "False. 1 ten is less than 4 tens, so 19 < 41."
+ },
+ "exit-0": {
+  "goal": "We find: <, > or = for each pair.",
+  "steps": [
+   "Compare the tens.",
+   "9 tens and 2 tens: 9 tens is more.",
+   "70 and 80: 7 tens is less than 8 tens.",
+   "So 9 tens > 2 tens and 70 < 80."
+  ],
+  "why": "In each pair, more tens is greater.",
+  "say": [
+   "Compare the tens.",
+   "More tens is greater.",
+   "Then write the sign."
+  ],
+  "answer": "9 tens > 2 tens and 70 < 80.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "youdo-6": {
+  "goal": "We find: a number greater than 50 made with the cards 2 and 6.",
+  "steps": [
+   "With 2 and 6 we can make 26 or 62.",
+   "26 has 2 tens. 2 tens is less than 5 tens.",
+   "62 has 6 tens. 6 tens is more than 5 tens.",
+   "So the number is 62."
+  ],
+  "why": "62 has 6 tens, and 6 tens is more than 5 tens.",
+  "say": [
+   "Make 26 and 62.",
+   "6 tens is more than 5 tens.",
+   "62 is greater than 50."
+  ],
+  "answer": "62 is greater than 50."
+ },
+ "youdo-7": {
+  "goal": "We find: a number greater than 48 and less than 61.",
+  "steps": [
+   "Find 48 and 61 on a hundred square.",
+   "The numbers after 48 and before 61 fit.",
+   "So any number from 49 to 60 works, for example 55."
+  ],
+  "why": "55 is after 48 and before 61, so 48 < 55 < 61.",
+  "say": [
+   "Start after 48.",
+   "Stop before 61.",
+   "Pick a number between."
+  ],
+  "answer": "Any number from 49 to 60 works, for example 48 < 55 < 61."
  }
 }

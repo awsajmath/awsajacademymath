@@ -139,5 +139,102 @@
    "6,482 rounds to 6,500."
   ],
   "answer": "6,482 rounds to 6,500."
+ },
+ "pre-0": {
+  "goal": "We find: 3a + b when a = 10 and b = 4.",
+  "steps": [
+   "3a means 3 × a.",
+   "Put in the numbers: 3a + b becomes 3 × 10 + 4.",
+   "× first: 3 × 10 = 30.",
+   "Then 30 + 4 = 34.",
+   "So 3a + b = 34."
+  ],
+  "why": "A number next to a letter means multiply, and × comes before +.",
+  "say": [
+   "3a means 3 × a.",
+   "3 × 10 = 30.",
+   "30 + 4 = 34."
+  ],
+  "answer": "3a + b = 34."
+ },
+ "wedo-0": {
+  "goal": "We find: P when t = 6 cm.",
+  "steps": [
+   "The formula is P = 4t. t is 6.",
+   "4t means 4 × t. It becomes 4 × 6.",
+   "4 × 6 = 24.",
+   "So P = 24 cm."
+  ],
+  "why": "A square has 4 equal sides, so P = 4 × the side length.",
+  "say": [
+   "4t means 4 × t.",
+   "4 × 6 = 24.",
+   "P = 24 cm."
+  ],
+  "answer": "P = 24 cm."
+ },
+ "youdo-0": {
+  "goal": "We find: l when s = 3.",
+  "steps": [
+   "The formula is l = 8s. s is 3.",
+   "8s means 8 × s. It becomes 8 × 3.",
+   "8 × 3 = 24.",
+   "So l = 24."
+  ],
+  "why": "A number next to a letter means multiply.",
+  "say": [
+   "8s means 8 × s.",
+   "8 × 3 = 24.",
+   "l = 24."
+  ],
+  "answer": "l = 24."
+ },
+ "youdo-8": {
+  "goal": "We find: w when c = 6.",
+  "steps": [
+   "The formula is w = 4c. c is 6.",
+   "4c means 4 × c. It becomes 4 × 6.",
+   "4 × 6 = 24.",
+   "So w = 24."
+  ],
+  "why": "Each car has 4 wheels, so w = 4 × the number of cars.",
+  "say": [
+   "4c means 4 × c.",
+   "4 × 6 = 24.",
+   "w = 24."
+  ],
+  "answer": "w = 24."
+ },
+ "youdo-9": {
+  "goal": "We find: P when t = 9 cm.",
+  "steps": [
+   "The formula is P = 4t. t is 9.",
+   "4t means 4 × t. It becomes 4 × 9.",
+   "4 × 9 = 36.",
+   "So P = 36 cm."
+  ],
+  "why": "A square has 4 equal sides, so P = 4 × the side length.",
+  "say": [
+   "4t means 4 × t.",
+   "4 × 9 = 36.",
+   "P = 36 cm."
+  ],
+  "answer": "P = 36 cm."
+ },
+ "youdo-1": {
+  "goal": "We find: A when l = 7 cm and w = 3 cm.",
+  "steps": [
+   "The formula is A = lw. l is 7 and w is 3.",
+   "lw means l × w. It becomes 7 × 3.",
+   "7 × 3 = 21.",
+   "So A = 21 cm²."
+  ],
+  "why": "Two letters next to each other mean multiply: area is length × width.",
+  "say": [
+   "lw means l × w.",
+   "7 × 3 = 21.",
+   "A = 21 cm²."
+  ],
+  "answer": "A = 21 cm²."
  }
 }

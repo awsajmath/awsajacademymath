@@ -14,5 +14,72 @@
    "10 and 5 is 15."
   ],
   "answer": "8 + 7 = 15."
+ },
+ "warm-2": {
+  "goal": "We find: the total.",
+  "steps": [
+   "The parts are 50 dh and 25 dh. The whole is the total.",
+   "Add the parts: 50 + 25 = 75.",
+   "So the total is 75 dh."
+  ],
+  "why": "The whole is the two parts put together.",
+  "say": [
+   "Put the parts together.",
+   "50 + 25 = 75.",
+   "The total is 75 dh."
+  ],
+  "answer": "75 dh"
+ },
+ "wedo-0": {
+  "goal": "We find: the total for each row.",
+  "steps": [
+   "Each gate is 5 marks. Count in 5s, then the ones.",
+   "Cat: 1 gate and 2 marks. 5, 6, 7.",
+   "Dog: 1 gate. 5.",
+   "Fish: no marks. 0.",
+   "Bird: 3 single marks. 1, 2, 3.",
+   "So Cat 7, Dog 5, Fish 0 and Bird 3."
+  ],
+  "why": "A gate is a group of 5, so we count in 5s, then count on the ones.",
+  "say": [
+   "Count in 5s, then ones.",
+   "No marks is 0.",
+   "Cat 7. Dog 5.",
+   "Fish 0. Bird 3."
+  ],
+  "answer": "Cat 7, Dog 5, Fish 0, Bird 3."
+ },
+ "youdo-1": {
+  "goal": "We find: the total for each row.",
+  "steps": [
+   "Each gate is 5 marks. Count in 5s, then the ones.",
+   "Apple: 1 gate and 1 mark. 5 + 1 = 6.",
+   "Pear: 1 gate and 4 marks. 5 + 4 = 9.",
+   "So Apple 6 and Pear 9."
+  ],
+  "why": "A gate is a group of 5, so we count in 5s, then count on the ones.",
+  "say": [
+   "Count in 5s, then ones.",
+   "Apple: 5 + 1 = 6.",
+   "Pear: 5 + 4 = 9."
+  ],
+  "answer": "Apple 6, Pear 9."
+ },
+ "warm-3": {
+  "goal": "We find: 46 + 27 = .",
+  "steps": [
+   "Write 46 over 27, ones under ones.",
+   "Ones: 6 + 7 = 13. Exchange 10 ones for 1 ten. 3 ones left.",
+   "Tens: 4 + 2 + the exchanged 1 = 7.",
+   "So 46 + 27 = 73."
+  ],
+  "why": "10 in one column make 1 in the next column, so we exchange and add it there.",
+  "say": [
+   "6 + 7 = 13 ones.",
+   "Exchange 10 ones for 1 ten.",
+   "4 + 2 + 1 = 7.",
+   "46 + 27 = 73."
+  ],
+  "answer": "46 + 27 = 73."
  }
 }

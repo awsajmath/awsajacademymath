@@ -30,5 +30,192 @@
    "16 − 5 = 11."
   ],
   "answer": "16 − 5 = 11."
+ },
+ "exit-0": {
+  "goal": "We find: the volume of water in liters.",
+  "steps": [
+   "Each line is worth 2 L.",
+   "Count in 2s up to the water: 2, 4.",
+   "The top of the water is right on a labeled mark. Read the label.",
+   "So the volume is 4 L."
+  ],
+  "why": "Each line is 2 L, and the water is on the second line: 2, 4.",
+  "say": [
+   "Each line is worth 2 L.",
+   "2, 4.",
+   "The volume is 4 L."
+  ],
+  "answer": "4 L",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: the volume of water in liters.",
+  "steps": [
+   "The lines go up in 1s: 1, 2, 3, 4, 5.",
+   "The top of the water is right on a labeled mark. Read the label.",
+   "So the volume is 2 L."
+  ],
+  "why": "The top of the water is on the 2 L mark, so we read 2.",
+  "say": [
+   "Each line is 1 liter.",
+   "1, 2.",
+   "The volume is 2 L."
+  ],
+  "answer": "2 L",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "ido-1": {
+  "goal": "We find: what 1 line is worth and the volume.",
+  "steps": [
+   "Find 2 labeled marks: 2 L and 4 L.",
+   "From 2 L to 4 L is 2 L. Each line is 2 L.",
+   "The water is right on a labeled mark. Read the label: 8 L.",
+   "So 1 line is 2 L, and the volume is 8 L."
+  ],
+  "why": "The labels go 2, 4, 6, 8, so each line is 2 L more.",
+  "say": [
+   "The numbers jump by 2.",
+   "Each line is 2 L.",
+   "The volume is 8 L."
+  ],
+  "answer": "1 line = 2 L; volume = 8 L",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "ido-2": {
+  "goal": "We find: the volume of water in liters.",
+  "steps": [
+   "Find 2 labeled marks: 2 L and 4 L. Each step is 2 L.",
+   "Start at 2 L, the last labeled mark below the water.",
+   "The water stops halfway to 4 L. Half of 2 L is 1 L.",
+   "2 + 1 = 3.",
+   "So the volume is 3 L."
+  ],
+  "why": "Halfway between 2 and 4 is half a step past 2, which is 3.",
+  "say": [
+   "Halfway between 2 and 4",
+   "is 3.",
+   "The volume is 3 L."
+  ],
+  "answer": "3 L",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "pre-0": {
+  "goal": "We find: the volume of water in milliliters.",
+  "steps": [
+   "The lines go up in 10s: 10, 20, 30, 40.",
+   "The top of the water is right on a labeled mark. Read the label.",
+   "So the volume is 40 mL."
+  ],
+  "why": "The top of the water is on the 40 mL mark, so we read 40.",
+  "say": [
+   "The lines go up in 10s.",
+   "10, 20, 30, 40.",
+   "The volume is 40 mL."
+  ],
+  "answer": "40 mL",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-0": {
+  "goal": "We find: what 1 line is worth and the volume.",
+  "steps": [
+   "Find 2 labeled marks: 5 L and 10 L.",
+   "From 5 L to 10 L is 5 L. Each line is 5 L.",
+   "The water is right on a labeled mark. Read the label: 15 L.",
+   "So 1 line is 5 L, and the volume is 15 L."
+  ],
+  "why": "The labels go 5, 10, 15, 20, so each line is 5 L more.",
+  "say": [
+   "The numbers jump by 5.",
+   "Each line is 5 L.",
+   "The volume is 15 L."
+  ],
+  "answer": "1 line = 5 L; volume = 15 L",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-0": {
+  "goal": "We find: the volume of water in liters.",
+  "steps": [
+   "The lines go up in 1s. Count up from 0: 1, 2, 3, 4.",
+   "The top of the water is right on a labeled mark. Read the label.",
+   "So the volume is 4 L."
+  ],
+  "why": "The top of the water is on the 4 L mark, so we read 4.",
+  "say": [
+   "Each line is 1 liter.",
+   "1, 2, 3, 4.",
+   "The volume is 4 L."
+  ],
+  "answer": "4 L",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-1": {
+  "goal": "We find: the volume of water in liters.",
+  "steps": [
+   "Find 2 labeled marks: 6 L and 8 L. There are 2 small steps.",
+   "2 ÷ 2 = 1, so each step is 1 L.",
+   "Start at 6 L, the last labeled mark below the water.",
+   "Count on: 6, 7. That is 1 step past 6.",
+   "So the volume is 7 L."
+  ],
+  "why": "Equal steps share the jump between 2 labeled marks. Here 2 steps share 2 L, so each step is 1 L.",
+  "say": [
+   "Each line is worth 1 L.",
+   "6, then 7.",
+   "The volume is 7 L."
+  ],
+  "answer": "7 L",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-3": {
+  "goal": "We find: what 1 line is worth and the volume.",
+  "steps": [
+   "Find 2 labeled marks: 10 L and 20 L. There are 5 small steps.",
+   "10 ÷ 5 = 2, so each line is 2 L.",
+   "Start at 10 L, the last labeled mark below the water.",
+   "Count on: 10, 12, 14. That is 2 steps past 10.",
+   "So 1 line is 2 L, and the volume is 14 L."
+  ],
+  "why": "Equal steps share the jump between 2 labeled marks. Here 5 steps share 10 L, so each step is 2 L.",
+  "say": [
+   "Each line is 2 L.",
+   "10, 12, 14.",
+   "The volume is 14 L."
+  ],
+  "answer": "1 line = 2 L; volume = 14 L",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-4": {
+  "goal": "We find: the volume of water in liters.",
+  "steps": [
+   "Find 2 labeled marks: 30 L and 40 L. Each step is 10 L.",
+   "Start at 30 L, the last labeled mark below the water.",
+   "The water stops halfway to 40 L. Half of 10 L is 5 L.",
+   "30 + 5 = 35.",
+   "So the volume is 35 L."
+  ],
+  "why": "Halfway between 30 and 40 is half a step past 30, which is 35.",
+  "say": [
+   "Halfway between 30 and 40",
+   "is 35.",
+   "The volume is 35 L."
+  ],
+  "answer": "35 L (halfway between 30 and 40)",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "warm-1": {
+  "goal": "We find: 30 g + 50 g = ? g",
+  "steps": [
+   "Draw a bar. The parts are 30 g and 50 g.",
+   "30 g is 3 tens. 50 g is 5 tens.",
+   "3 + 5 = 8. 8 tens is 80.",
+   "So 30 g + 50 g = 80 g."
+  ],
+  "why": "3 tens and 5 tens make 8 tens, just like 3 + 5 = 8.",
+  "say": [
+   "Add tens like ones.",
+   "3 + 5 = 8.",
+   "The total is 80 g."
+  ],
+  "answer": "30 g + 50 g = 80 g."
  }
 }

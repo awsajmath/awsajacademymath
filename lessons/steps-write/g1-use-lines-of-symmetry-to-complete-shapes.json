@@ -61,5 +61,241 @@
    "The shape has 6 sides."
   ],
   "answer": "The shape has 6 sides."
+ },
+ "exit-0": {
+  "goal": "We find: the other half of the house shape.",
+  "steps": [
+   "Find each vertex of the half. A vertex on the line stays.",
+   "The roof vertex is 2 squares from the line.",
+   "The bottom vertex is 2 squares from the line.",
+   "Count 2 squares on the other side for each. Mark the new vertices.",
+   "So join the new vertices to finish the house shape."
+  ],
+  "why": "Each vertex has a partner the same distance from the line, on the other side.",
+  "say": [
+   "2 squares this side,",
+   "2 squares on the other side.",
+   "Then I join."
+  ],
+  "answer": "A house shape: the new roof vertex and bottom vertex are each 2 squares from the line, on the other side.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: a line of symmetry on each shape.",
+  "steps": [
+   "Shape 1: picture folding the left half onto the right half.",
+   "The halves fit exactly, corner on corner. The fold goes straight down the middle.",
+   "Shape 2: picture folding the left half onto the right half.",
+   "The halves fit exactly, corner on corner. The fold goes straight down the middle.",
+   "So draw a vertical line down the middle of each shape."
+  ],
+  "why": "A line of symmetry is a fold line where the 2 halves match exactly.",
+  "say": [
+   "The line goes down the middle.",
+   "Both halves match.",
+   "I draw a vertical line."
+  ],
+  "answer": "A vertical line down the middle of each shape.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: the other half of the rectangle.",
+  "steps": [
+   "Find each vertex of the half. A vertex on the line stays.",
+   "Count from each gold vertex across to the line: 2 squares.",
+   "Count 2 squares on the other side of the line. Mark each new vertex.",
+   "So join the new vertices. The rectangle is 4 squares wide."
+  ],
+  "why": "Each vertex has a partner the same distance from the line, on the other side.",
+  "say": [
+   "2 squares this side,",
+   "2 squares on the other side.",
+   "Join with a ruler."
+  ],
+  "answer": "A rectangle 4 squares wide: the right side is 2 squares from the line.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "ido-1": {
+  "goal": "We find: the other half of the triangle.",
+  "steps": [
+   "The top vertex is on the line, so it stays.",
+   "The bottom vertex is 2 squares from the line.",
+   "Count 2 squares right of the line, on the bottom row. Mark the new vertex.",
+   "So join the new vertex to the top vertex to finish the triangle."
+  ],
+  "why": "Each vertex has a partner the same distance from the line, on the other side.",
+  "say": [
+   "Mark the vertex first.",
+   "2 squares this side,",
+   "2 squares on the other side.",
+   "Then join."
+  ],
+  "answer": "A triangle: the new vertex is 2 squares right of the line, on the bottom row, joined to the top vertex.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "pre-1": {
+  "goal": "We decide: do both halves match.",
+  "steps": [
+   "Picture folding the left half onto the right half.",
+   "The halves fit exactly, corner on corner.",
+   "So yes, both halves match."
+  ],
+  "why": "When the 2 halves fit exactly on a fold, the line is a line of symmetry.",
+  "say": [
+   "I fold on the line.",
+   "Both halves match.",
+   "I circle Yes."
+  ],
+  "answer": "Yes."
+ },
+ "pre-2": {
+  "goal": "We find: how many squares from the line to the dot.",
+  "steps": [
+   "Start at the line.",
+   "Count the squares straight across to the dot: 1, 2, 3.",
+   "So the dot is 3 squares from the line."
+  ],
+  "why": "We count the squares between the line and the dot, not the lines.",
+  "say": [
+   "I count the squares.",
+   "1, 2, 3.",
+   "The dot is 3 squares away."
+  ],
+  "answer": "3 squares.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-0": {
+  "goal": "We find: the other half of the shape.",
+  "steps": [
+   "Find each vertex of the half. A vertex on the line stays.",
+   "Count from each gold vertex across to the line: 1 or 2 squares.",
+   "Count the same number on the other side. Mark each new vertex.",
+   "So join the new vertices in order. The shape is a T shape."
+  ],
+  "why": "Every vertex has a partner the same number of squares from the line.",
+  "say": [
+   "Every vertex has a partner.",
+   "I mark each, then join.",
+   "It is a T shape."
+  ],
+  "answer": "The mirror image on the right: new vertices 1 and 2 squares right of the line. It is a T shape.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-3": {
+  "goal": "We find: a line of symmetry on each shape.",
+  "steps": [
+   "Take one shape. Picture folding the left half onto the right half.",
+   "The halves fit exactly, edge on edge.",
+   "The fold goes straight down the middle. Do the same for each shape.",
+   "So draw a vertical line down the middle of each shape."
+  ],
+  "why": "A line of symmetry is a fold line where the 2 halves match exactly.",
+  "say": [
+   "The line goes down the middle.",
+   "Both halves match.",
+   "I draw a vertical line."
+  ],
+  "answer": "A vertical line down the middle of each shape."
+ },
+ "youdo-0": {
+  "goal": "We find: the other half of the rectangle.",
+  "steps": [
+   "Find each vertex of the half. A vertex on the line stays.",
+   "Count from each gold vertex across to the line: 2 squares.",
+   "Count 2 squares on the other side. Mark each new vertex.",
+   "So join the new vertices. The rectangle is 4 squares wide, 2 squares tall."
+  ],
+  "why": "Each vertex has a partner the same distance from the line, on the other side.",
+  "say": [
+   "Start counting at the line.",
+   "2 squares this side,",
+   "2 squares on the other side."
+  ],
+  "answer": "A rectangle 4 squares wide and 2 squares tall.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-1": {
+  "goal": "We find: the other half of the triangle.",
+  "steps": [
+   "The top vertex is on the line, so it stays.",
+   "The bottom vertex is 1 square from the line.",
+   "Count 1 square on the other side. Mark the new vertex.",
+   "So join the new vertex to the top to finish the tall triangle."
+  ],
+  "why": "Each vertex has a partner the same distance from the line, on the other side.",
+  "say": [
+   "1 square this side,",
+   "1 square on the other side.",
+   "Then join to the top."
+  ],
+  "answer": "A tall triangle: the new vertex is 1 square right of the line.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-2": {
+  "goal": "We find: the other half of the shape.",
+  "steps": [
+   "The top vertex is 1 square from the line.",
+   "The bottom vertex is 2 squares from the line.",
+   "Count the same on the other side: 1 at the top, 2 at the bottom.",
+   "So join the new vertices. The shape is a trapezoid."
+  ],
+  "why": "Each vertex has a partner the same distance from the line, on the other side.",
+  "say": [
+   "The top is 1 square away.",
+   "The bottom is 2 squares away.",
+   "Each vertex has its own count."
+  ],
+  "answer": "A trapezoid: the new vertices are 1 and 2 squares right of the line.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-3": {
+  "goal": "We find: a line of symmetry on each shape.",
+  "steps": [
+   "Take one shape. Picture folding the left half onto the right half.",
+   "The halves fit exactly, corner on corner.",
+   "The fold goes straight down the middle. Do the same for all 4 shapes.",
+   "So draw a vertical line down the middle of each shape."
+  ],
+  "why": "A line of symmetry is a fold line where the 2 halves match exactly.",
+  "say": [
+   "The line goes down the middle.",
+   "Both halves match.",
+   "Use a ruler."
+  ],
+  "answer": "A vertical line down the middle of each shape."
+ },
+ "youdo-5": {
+  "goal": "We find: the other half of the shape.",
+  "steps": [
+   "Find every vertex of the half, the inside corners too.",
+   "Count from each gold vertex across to the line: 1 or 2 squares.",
+   "Count the same number on the other side. Mark each new vertex.",
+   "So join the new vertices in order. The shape is an I shape."
+  ],
+  "why": "Every vertex has a partner the same number of squares from the line.",
+  "say": [
+   "I count every corner,",
+   "the inside corners too.",
+   "It is an I shape."
+  ],
+  "answer": "The mirror image on the right: it is an I shape.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-6": {
+  "goal": "We find: the other half of the arrow.",
+  "steps": [
+   "The arrow tip is on the line, so it stays.",
+   "The other vertices are 2 and 1 squares from the line.",
+   "Count 2 and 1 squares on the other side. Mark each new vertex.",
+   "So join the new vertices to finish the arrow."
+  ],
+  "why": "Every vertex has a partner the same number of squares from the line.",
+  "say": [
+   "The tip is on the line.",
+   "The vertices are 2 and 1",
+   "squares from the line."
+  ],
+  "answer": "An arrow: the new vertices are 2 and 1 squares right of the line.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  }
 }

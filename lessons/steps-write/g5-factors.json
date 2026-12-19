@@ -333,5 +333,57 @@
    "3 × 8 = 24."
   ],
   "answer": "3 × 8 = 24."
+ },
+ "warm-1": {
+  "goal": "We find: 5,316 + 2,450 = .",
+  "steps": [
+   "Write 5,316 and 2,450 in columns, ones under ones.",
+   "Ones: 6 + 0 = 6.",
+   "Tens: 1 + 5 = 6.",
+   "Hundreds: 3 + 4 = 7.",
+   "Thousands: 5 + 2 = 7.",
+   "So 5,316 + 2,450 = 7,766."
+  ],
+  "why": "We add each place to the same place; each column makes 9 or less.",
+  "say": [
+   "Ones under ones.",
+   "Start with the ones.",
+   "Then tens, hundreds, thousands.",
+   "5,316 + 2,450 = 7,766."
+  ],
+  "answer": "5,316 + 2,450 = 7,766."
+ },
+ "warm-3": {
+  "goal": "We find: 1 L − 350 mL = ? mL",
+  "steps": [
+   "Change 1 L to mL: 1 L is 1,000 mL.",
+   "Draw a bar model. The whole is 1,000 mL. One part is 350 mL.",
+   "Take away: 1,000 − 350 = 650.",
+   "So 1 L − 350 mL = 650 mL."
+  ],
+  "why": "We change liters to milliliters so both amounts use the same unit.",
+  "say": [
+   "1 liter is 1,000 milliliters.",
+   "1,000 − 350 = 650.",
+   "650 mL is left."
+  ],
+  "answer": "1 L − 350 mL = 650 mL."
+ },
+ "warm-2": {
+  "goal": "We find: 3 − 1 1/8.",
+  "steps": [
+   "3 is 3 wholes.",
+   "Cross out 1 whole: 3 − 1 = 2 wholes left.",
+   "Exchange 1 whole for 8 eighths: 1 whole and 8 eighths.",
+   "Cross out 1 eighth: 8 − 1 = 7 eighths left.",
+   "So 3 − 1 1/8 = 1 7/8."
+  ],
+  "why": "1 whole is 8 eighths, so we can take 1 eighth from it.",
+  "say": [
+   "1 whole is 8 eighths.",
+   "3 − 1 = 2.",
+   "8 − 1 = 7 eighths."
+  ],
+  "answer": "1 7/8"
  }
 }

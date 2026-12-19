@@ -255,5 +255,141 @@
    "It is 6:30."
   ],
   "answer": "The time is 6:30."
+ },
+ "exit-1": {
+  "goal": "We find: the counters Rami still needs to make 634.",
+  "steps": [
+   "634 needs 6 hundreds, 3 tens, 4 ones.",
+   "Rami has 3 hundreds, 1 ten, 3 ones.",
+   "Take away in each column: 3 hundreds, 2 tens, 1 one.",
+   "So 3 hundreds, 2 tens and 1 one are missing."
+  ],
+  "why": "Missing = needed − has, in each place.",
+  "say": [
+   "634 needs 6, 3, 4.",
+   "Rami has 3, 1, 3.",
+   "3, 2 and 1 missing."
+  ],
+  "answer": "3 hundreds, 2 tens and 1 one are missing.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: how many candies there are.",
+  "steps": [
+   "Count the jars of 100: 3 hundreds.",
+   "Count the jars of 10: 6 tens.",
+   "Count the loose candies: 4 ones.",
+   "So there are 364 candies."
+  ],
+  "why": "Each jar size is worth its place.",
+  "say": [
+   "Jars of 100 first.",
+   "Then 10s, then ones.",
+   "364 candies."
+  ],
+  "answer": "3 hundreds, 6 tens, 4 ones. 364 candies.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-2": {
+  "goal": "We find: how many candies there are.",
+  "steps": [
+   "6 jars of 100: 6 hundreds.",
+   "5 bags of 10: 5 tens.",
+   "No loose candies: 0 ones.",
+   "So there are 650 candies."
+  ],
+  "why": "The 0 holds the ones place.",
+  "say": [
+   "Jars, then bags.",
+   "No loose: write 0.",
+   "650 candies."
+  ],
+  "answer": "6 hundreds, 5 tens, 0 ones. 650.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-0": {
+  "goal": "We find: how many candies there are.",
+  "steps": [
+   "Count the jars of 100: 100, 200.",
+   "Count on the jars of 10: 210 ... 240.",
+   "Count on the loose candies: 241 ... 243.",
+   "So there are 243 candies."
+  ],
+  "why": "Count the biggest jars first, then count on.",
+  "say": [
+   "Jars of 100 first.",
+   "Count on 10s, then ones.",
+   "243 candies."
+  ],
+  "answer": "243",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-1": {
+  "goal": "We find: how many candies there are.",
+  "steps": [
+   "Count the jars of 100: 100.",
+   "Count on the jars of 10: 110 ... 150.",
+   "Count on the loose candies: 151, 152.",
+   "So there are 152 candies."
+  ],
+  "why": "Count the biggest jars first, then count on.",
+  "say": [
+   "Jars of 100 first.",
+   "Count on 10s, then ones.",
+   "152 candies."
+  ],
+  "answer": "152",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-2": {
+  "goal": "We find: how many candies there are.",
+  "steps": [
+   "Count the jars of 100: 100 ... 300.",
+   "Count on the jars of 10: 310, 320.",
+   "Count on the loose candies: 321 ... 327.",
+   "So there are 327 candies."
+  ],
+  "why": "Count the biggest jars first, then count on.",
+  "say": [
+   "Jars of 100 first.",
+   "Count on 10s, then ones.",
+   "327 candies."
+  ],
+  "answer": "327",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-8": {
+  "goal": "We decide: who is right, Mona (64), Amir (406) or Noor (460)?",
+  "steps": [
+   "Count the 100s: 4.",
+   "Count the 10s: 0. Count the 1s: 6.",
+   "4 hundreds, 0 tens, 6 ones is 406.",
+   "So Amir is right."
+  ],
+  "why": "The 0 holds the tens place; Mona left it out and Noor put the ones in the tens.",
+  "say": [
+   "Count each kind.",
+   "No tens: write 0.",
+   "Amir is right."
+  ],
+  "answer": "Amir. 4 hundreds, 0 tens, 6 ones = 406.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-9": {
+  "goal": "We find: the counters Aisha still needs to make 452.",
+  "steps": [
+   "452 needs 4 hundreds, 5 tens, 2 ones.",
+   "Aisha has 2 hundreds, 5 tens, 1 one.",
+   "Take away in each column: 2 hundreds, 0 tens, 1 one.",
+   "So 2 hundreds, 0 tens and 1 one are missing."
+  ],
+  "why": "Missing = needed − has, in each place.",
+  "say": [
+   "452 needs 4, 5, 2.",
+   "Aisha has 2, 5, 1.",
+   "2, 0 and 1 missing."
+  ],
+  "answer": "2 hundreds, 0 tens, 1 one are missing.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  }
 }

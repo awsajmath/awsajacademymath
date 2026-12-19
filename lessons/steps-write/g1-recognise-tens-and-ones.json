@@ -321,5 +321,22 @@
   ],
   "answer": "The number is 86 (8 tens and 6 ones), not 14.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "pre-0": {
+  "goal": "We find: how many counters, and is it one ten.",
+  "steps": [
+   "Touch each counter and count: 1, 2, 3, 4, 5.",
+   "Keep going: 6, 7, 8, 9, 10.",
+   "There are no empty spaces. The frame is full.",
+   "So there are 10. It is one ten."
+  ],
+  "why": "A full ten frame always holds 10, and 10 ones make 1 ten.",
+  "say": [
+   "A full ten frame",
+   "is 1 ten.",
+   "It is 10."
+  ],
+  "answer": "10. Yes, it is one ten.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  }
 }

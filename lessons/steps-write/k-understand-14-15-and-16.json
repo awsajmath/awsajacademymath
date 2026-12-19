@@ -367,5 +367,37 @@
    "10 + 5 = 15."
   ],
   "answer": "10 + 5 = 15."
+ },
+ "warm-3": {
+  "goal": "We find: double 2.",
+  "steps": [
+   "Double 2 is 2 + 2.",
+   "Count 2 dots, then 2 more: 4.",
+   "So double 2 is 4."
+  ],
+  "why": "Double means the same number again: 2 and 2 more.",
+  "say": [
+   "Double 2 is 2 + 2.",
+   "2 and 2 more.",
+   "Double 2 is 4."
+  ],
+  "answer": "Double 2 is 4."
+ },
+ "pre-2": {
+  "goal": "We find: how many single cubes.",
+  "steps": [
+   "The rod is 1 ten.",
+   "Cover the rod. Look at the cubes not in the rod.",
+   "Count the single cubes: 1, 2.",
+   "So there are 2 single cubes."
+  ],
+  "why": "The single cubes are the ones, and 12 is 1 ten and 2 ones.",
+  "say": [
+   "A rod is 1 ten.",
+   "A cube is 1 one.",
+   "There are 2 ones."
+  ],
+  "answer": "There are 2 single cubes.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  }
 }

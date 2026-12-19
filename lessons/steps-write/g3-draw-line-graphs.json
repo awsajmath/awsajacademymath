@@ -27,5 +27,54 @@
    "7 × 3 = 21."
   ],
   "answer": "7 × 3 = 21."
+ },
+ "pre-2": {
+  "goal": "We find: 100 ÷ 2.",
+  "steps": [
+   "100 is 10 tens.",
+   "10 tens ÷ 2 = 5 tens.",
+   "So 100 ÷ 2 = 50."
+  ],
+  "why": "Share the tens like ones: 10 ÷ 2 = 5.",
+  "say": [
+   "Count in tens.",
+   "Share them into 2 groups.",
+   "50 in each."
+  ],
+  "answer": "100 ÷ 2 = 50."
+ },
+ "warm-2": {
+  "goal": "We find: the total of 50 dh and 30 dh.",
+  "steps": [
+   "Draw a bar model. The parts are 50 dh and 30 dh.",
+   "The whole is the total.",
+   "5 tens + 3 tens = 8 tens. 50 + 30 = 80.",
+   "So the total is 80 dh."
+  ],
+  "why": "50 and 30 are 5 tens and 3 tens, so we add the tens like ones.",
+  "say": [
+   "50 is 5 tens.",
+   "30 is 3 tens.",
+   "8 tens is 80 dh."
+  ],
+  "answer": "80 dh"
+ },
+ "warm-3": {
+  "goal": "We find: 618 − 245 = .",
+  "steps": [
+   "Write 618 over 245, ones under ones.",
+   "Ones: 8 − 5 = 3.",
+   "Tens: 1 is less than 4.",
+   "Exchange 1 hundred: 11 − 4 = 7.",
+   "Hundreds: 6 is now 5. 5 − 2 = 3.",
+   "So 618 − 245 = 373."
+  ],
+  "why": "1 hundred is 10 tens, so the number stays the same.",
+  "say": [
+   "Ones under ones.",
+   "I exchange 1 hundred for 10 tens.",
+   "618 − 245 = 373."
+  ],
+  "answer": "618 − 245 = 373."
  }
 }

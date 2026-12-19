@@ -45,5 +45,57 @@
    "2 × 6 = 12."
   ],
   "answer": "2 × 6 = 12."
+ },
+ "ido-0": {
+  "goal": "We find: how many children are on the bus now.",
+  "steps": [
+   "Step 1: the parts are 28 and 15.",
+   "Add: 28 + 15 = 43.",
+   "Step 2: the whole is 43. 9 get off.",
+   "Take away: 43 − 9 = 34.",
+   "So 34 children are on the bus now."
+  ],
+  "why": "Step 1 makes a new whole, and Step 2 takes 9 from it.",
+  "say": [
+   "Add: 28 + 15 = 43.",
+   "Subtract: 43 − 9 = 34.",
+   "34 are on the bus now."
+  ],
+  "answer": "Step 1: add, 28 + 15 = 43. Step 2: subtract, 43 − 9 = 34 children."
+ },
+ "youdo-0": {
+  "goal": "We find: how many children are left in the gym.",
+  "steps": [
+   "Step 1: the parts are 21 and 14.",
+   "Add: 21 + 14 = 35.",
+   "Step 2: the whole is 35. 10 leave.",
+   "Take away: 35 − 10 = 25.",
+   "So 25 children are left."
+  ],
+  "why": "The boys and girls make the whole, then we take away the 10 who leave.",
+  "say": [
+   "Boys and girls make the whole.",
+   "21 + 14 = 35.",
+   "35 − 10 = 25."
+  ],
+  "answer": "21 + 14 = 35. 35 − 10 = 25 children are left."
+ },
+ "youdo-2": {
+  "goal": "We find: how many marbles Tariq and Khadija have altogether.",
+  "steps": [
+   "Draw a bar for Tariq: 18.",
+   "Khadija's bar is the same and 9 more.",
+   "Step 1: add. Khadija has 18 + 9 = 27.",
+   "Step 2: add. 18 + 27 = 45.",
+   "So they have 45 marbles altogether."
+  ],
+  "why": "Khadija's bar is Tariq's 18 and 9 more, then both bars together make the whole.",
+  "say": [
+   "Find Khadija first: add.",
+   "18 + 9 = 27.",
+   "Then add both.",
+   "18 + 27 = 45."
+  ],
+  "answer": "Both steps add (+, +). 18 + 9 = 27. 18 + 27 = 45 marbles altogether."
  }
 }

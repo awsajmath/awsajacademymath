@@ -354,5 +354,22 @@
    "It is 4:15."
   ],
   "answer": "The time is 4:15."
+ },
+ "warm-3": {
+  "goal": "We find: 52 − 17.",
+  "steps": [
+   "Write 52 over 17, ones under ones.",
+   "Ones: 2 is less than 7. Exchange 1 ten: 12 − 7 = 5.",
+   "Tens: 5 is now 4. 4 − 1 = 3.",
+   "So 52 − 17 = 35."
+  ],
+  "why": "There were not enough ones, so we exchanged 1 ten for 10 ones. The number stays the same.",
+  "say": [
+   "Not enough ones.",
+   "Exchange 1 ten for 10 ones.",
+   "12 − 7 = 5.",
+   "52 − 17 = 35."
+  ],
+  "answer": "52 − 17 = 35."
  }
 }

@@ -314,5 +314,22 @@
    "There are 10 dots."
   ],
   "answer": "There are 10 dots. The frame is full."
+ },
+ "warm-2": {
+  "goal": "We decide: which number is greater, 17 or 13.",
+  "steps": [
+   "Line up 17 dots and 13 dots, one under the other.",
+   "Match each dot with a partner.",
+   "4 of the 17 dots have no partner.",
+   "17 is more than 13.",
+   "So 17 is the greater number. Circle 17."
+  ],
+  "why": "The row with dots left over has more, so 17 is greater.",
+  "say": [
+   "Match each dot.",
+   "17 has dots left over.",
+   "17 is greater than 13."
+  ],
+  "answer": "17 is greater than 13. Circle 17."
  }
 }

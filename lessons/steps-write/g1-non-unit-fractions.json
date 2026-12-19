@@ -369,5 +369,21 @@
    "10 − 4 = 6."
   ],
   "answer": "10 − 4 = 6."
+ },
+ "warm-1": {
+  "goal": "We find: the total of 10 dh and 5 dh.",
+  "steps": [
+   "Draw a bar model. The parts are 10 dh and 5 dh.",
+   "The whole is the total.",
+   "Start at 10. Count on 5: 10 + 5 = 15.",
+   "So the total is 15 dh."
+  ],
+  "why": "The parts together make the whole, so we add them.",
+  "say": [
+   "Count the value of each coin.",
+   "10 and 5 more",
+   "is 15 dirhams."
+  ],
+  "answer": "15 dh"
  }
 }

@@ -74,5 +74,221 @@
    "4 tens and 3 ones is 43."
   ],
   "answer": "4 tens and 3 ones is 43."
+ },
+ "exit-1": {
+  "goal": "We find: how many more teachers had rice than fish.",
+  "steps": [
+   "Find the rice row and the fish row.",
+   "The key: 1 triangle = 1 teacher.",
+   "Rice is 6 and fish is 3.",
+   "6 − 3 = 3.",
+   "So 3 more teachers had rice."
+  ],
+  "why": "The difference between the two values tells how many more.",
+  "say": [
+   "Rice is 6.",
+   "Fish is 3.",
+   "6 − 3 = 3.",
+   "3 more."
+  ],
+  "answer": "6 − 3 = 3 more."
+ },
+ "ido-0": {
+  "goal": "We find: how many children chose cheese.",
+  "steps": [
+   "Find the cheese row.",
+   "The key: 1 square = 1 child.",
+   "Count the squares: 7.",
+   "So 7 children chose cheese."
+  ],
+  "why": "1 square is 1 child, so 7 squares is 7 children.",
+  "say": [
+   "1 square is 1 child.",
+   "I count the row.",
+   "7 children chose cheese."
+  ],
+  "answer": "7 children chose cheese."
+ },
+ "ido-1": {
+  "goal": "We find: how many more children chose cheese than egg.",
+  "steps": [
+   "Find the cheese row and the egg row.",
+   "The key: 1 square = 1 child.",
+   "Cheese is 7 and egg is 5.",
+   "7 − 5 = 2.",
+   "So 2 more children chose cheese."
+  ],
+  "why": "The difference between the two values tells how many more.",
+  "say": [
+   "Cheese is 7.",
+   "Egg is 5.",
+   "7 − 5 = 2.",
+   "2 more."
+  ],
+  "answer": "7 − 5 = 2 more."
+ },
+ "wedo-1": {
+  "goal": "We find: how many children chose tuna.",
+  "steps": [
+   "Find the tuna row.",
+   "The key: 1 square = 1 child.",
+   "The tuna row has no squares. No squares means 0.",
+   "So 0 children chose tuna."
+  ],
+  "why": "No symbols in a row means 0.",
+  "say": [
+   "The tuna row is empty.",
+   "No squares means 0.",
+   "0 children chose tuna."
+  ],
+  "answer": "0 children chose tuna."
+ },
+ "wedo-2": {
+  "goal": "We find: how many children chose egg or chicken.",
+  "steps": [
+   "Find the egg and chicken rows.",
+   "The key: 1 square = 1 child.",
+   "Egg is 5 and chicken is 3.",
+   "So 5 + 3 = 8 children."
+  ],
+  "why": "Egg or chicken means we put both rows together, so we add.",
+  "say": [
+   "Egg or chicken means add.",
+   "Egg 5, chicken 3.",
+   "5 + 3 = 8 children."
+  ],
+  "answer": "5 + 3 = 8 children."
+ },
+ "wedo-3": {
+  "goal": "We find: how many insects they saw altogether.",
+  "steps": [
+   "Look at every row.",
+   "The key: 1 circle = 1 insect.",
+   "Butterfly is 5, ladybug is 2 and ant is 0.",
+   "So 5 + 2 + 0 = 7 insects."
+  ],
+  "why": "Altogether means we add every row, and an empty row adds 0.",
+  "say": [
+   "Altogether means add every row.",
+   "5 + 2 + 0 = 7.",
+   "They saw 7 insects."
+  ],
+  "answer": "5 + 2 + 0 = 7 insects."
+ },
+ "youdo-0": {
+  "goal": "We find: how many children chose yellow.",
+  "steps": [
+   "Find the yellow row.",
+   "The key: 1 circle = 1 child.",
+   "Count the circles: 6.",
+   "So 6 children chose yellow."
+  ],
+  "why": "1 circle is 1 child, so 6 circles is 6 children.",
+  "say": [
+   "1 circle is 1 child.",
+   "I count the row.",
+   "6 children chose yellow."
+  ],
+  "answer": "6 children chose yellow."
+ },
+ "youdo-2": {
+  "goal": "We find: how many children chose blue.",
+  "steps": [
+   "Find the blue row.",
+   "The key: 1 circle = 1 child.",
+   "Count the circles: 2.",
+   "So 2 children chose blue."
+  ],
+  "why": "1 circle is 1 child, so 2 circles is 2 children.",
+  "say": [
+   "1 circle is 1 child.",
+   "I count the row.",
+   "2 children chose blue."
+  ],
+  "answer": "2 children chose blue."
+ },
+ "youdo-3": {
+  "goal": "We find: how many more chose purple than blue.",
+  "steps": [
+   "Find the purple row and the blue row.",
+   "The key: 1 circle = 1 child.",
+   "Purple is 5 and blue is 2.",
+   "5 − 2 = 3.",
+   "So 3 more chose purple."
+  ],
+  "why": "The difference between the two values tells how many more.",
+  "say": [
+   "Purple is 5.",
+   "Blue is 2.",
+   "5 − 2 = 3.",
+   "3 more."
+  ],
+  "answer": "5 − 2 = 3 more."
+ },
+ "youdo-6": {
+  "goal": "We find: how many children are in the class.",
+  "steps": [
+   "Look at every row. The key: 1 circle = 1 child.",
+   "Yellow 6, green 1, blue 2 and purple 5.",
+   "6 + 1 = 7. 2 + 5 = 7. 7 + 7 = 14.",
+   "So 6 + 1 + 2 + 5 = 14 children."
+  ],
+  "why": "The whole class is every row, so we add all the rows.",
+  "say": [
+   "Add every row.",
+   "6 + 1 = 7.",
+   "2 + 5 = 7.",
+   "7 + 7 = 14 children."
+  ],
+  "answer": "6 + 1 + 2 + 5 = 14 children."
+ },
+ "youdo-7": {
+  "goal": "We find: how many children chose yellow or purple.",
+  "steps": [
+   "Find the yellow and purple rows.",
+   "The key: 1 circle = 1 child.",
+   "Yellow is 6 and purple is 5.",
+   "So 6 + 5 = 11 children."
+  ],
+  "why": "Yellow or purple means we put the 2 rows together, so we add.",
+  "say": [
+   "Add 2 rows.",
+   "Yellow 6, purple 5.",
+   "6 + 5 = 11 children."
+  ],
+  "answer": "6 + 5 = 11 children."
+ },
+ "pre-1": {
+  "goal": "We decide: which number is bigger, 9 or 6.",
+  "steps": [
+   "Line up 9 dots and 6 dots, one under the other.",
+   "Match each dot with a partner.",
+   "3 of the 9 dots have no partner.",
+   "9 is more than 6.",
+   "So 9 is the bigger number. Circle 9."
+  ],
+  "why": "The row with dots left over has more, so 9 is bigger.",
+  "say": [
+   "Match each dot.",
+   "9 has dots left over.",
+   "9 is bigger than 6."
+  ],
+  "answer": "9 is bigger than 6. Circle 9."
+ },
+ "warm-3": {
+  "goal": "We find: 3 + 5 + 7.",
+  "steps": [
+   "Find 2 numbers that make 10: 3 and 7.",
+   "3 + 7 = 10.",
+   "Add the 5 to 10: 10 + 5 = 15.",
+   "So 3 + 5 + 7 = 15."
+  ],
+  "why": "We can add in any order, so we make 10 first. Then 10 and 5 is 15.",
+  "say": [
+   "3 and 7 make 10.",
+   "Then add 5.",
+   "10 + 5 = 15."
+  ],
+  "answer": "3 + 5 + 7 = 15."
  }
 }

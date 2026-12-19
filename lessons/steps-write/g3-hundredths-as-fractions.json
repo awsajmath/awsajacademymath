@@ -303,5 +303,23 @@
    "36 ÷ 4 = 9."
   ],
   "answer": "36 ÷ 4 = 9."
+ },
+ "warm-2": {
+  "goal": "We find: 452 − 138 = .",
+  "steps": [
+   "Write 452 over 138, ones under ones.",
+   "Ones: 2 is less than 8.",
+   "Exchange 1 ten: 12 − 8 = 4.",
+   "Tens: 5 is now 4. 4 − 3 = 1.",
+   "Hundreds: 4 − 1 = 3.",
+   "So 452 − 138 = 314."
+  ],
+  "why": "1 ten is 10 ones, so the number stays the same.",
+  "say": [
+   "Ones under ones.",
+   "I exchange 1 ten for 10 ones.",
+   "452 − 138 = 314."
+  ],
+  "answer": "452 − 138 = 314."
  }
 }

@@ -29,5 +29,104 @@
    "567 rounds to 600."
   ],
   "answer": "567 rounds to 600."
+ },
+ "exit-0": {
+  "goal": "We find: the coordinates of A.",
+  "steps": [
+   "Start at 0. Go along the x-axis until you are right under A: 6.",
+   "Then go up to A. Count the squares: 3.",
+   "So A is (6, 3): along first, then up."
+  ],
+  "why": "Along first, then up, so every point has its own pair.",
+  "say": [
+   "Across first, then up.",
+   "6 across, 3 up.",
+   "A is (6, 3)."
+  ],
+  "answer": "A is at (6, 3).",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: where to plot B (0, 7).",
+  "steps": [
+   "B (0, 7): the x-coordinate is 0, so stay on the y-axis.",
+   "Go 7 up the y-axis.",
+   "So mark B with a cross on the y-axis at 7."
+  ],
+  "why": "A 0 means we do not move that way, so the point is on an axis.",
+  "say": [
+   "0 across: on the y-axis.",
+   "Go 7 up.",
+   "B is on the y-axis at 7."
+  ],
+  "answer": "B is on the y-axis at 7."
+ },
+ "ido-2": {
+  "goal": "We find: where to plot the 5 points.",
+  "steps": [
+   "(2, 4): start at 0. Go 2 right, then 4 up. Not up first.",
+   "(4, 2): 4 right, then 2 up. (5, 7): 5 right, then 7 up.",
+   "(0, 6): 0 across, so stay on the y-axis. Go 6 up.",
+   "(9, 0): go 9 right. 0 up, so it is on the x-axis.",
+   "So mark each point with a cross: (0, 6) on the y-axis, (9, 0) on the x-axis."
+  ],
+  "why": "Along first, then up, so each pair gives one point; a 0 puts it on an axis.",
+  "say": [
+   "Across first, then up.",
+   "0 across: on the y-axis.",
+   "0 up: on the x-axis."
+  ],
+  "answer": "(2, 4), (4, 2), (5, 7), (0, 6) on the y-axis, (9, 0) on the x-axis."
+ },
+ "youdo-0": {
+  "goal": "We find: the coordinates of A, B and C.",
+  "steps": [
+   "Start at 0 each time. Go along the x-axis, then up.",
+   "A: go along to 1, then up to 7. A is (1, 7).",
+   "B: go along to 6, then up to 9. B is (6, 9).",
+   "C: go along to 8, then up to 2. C is (8, 2).",
+   "So A is (1, 7), B is (6, 9) and C is (8, 2)."
+  ],
+  "why": "Along first, then up, so every point has its own pair.",
+  "say": [
+   "Across first, then up.",
+   "A (1, 7), B (6, 9),",
+   "C (8, 2)."
+  ],
+  "answer": "A (1, 7), B (6, 9), C (8, 2)",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-1": {
+  "goal": "We find: where to plot D, E and F.",
+  "steps": [
+   "D (3, 8): start at 0. Go 3 right, then 8 up. Not up first.",
+   "E (6, 2): go 6 right, then 2 up.",
+   "F (0, 4): 0 across, so stay on the y-axis. Go 4 up.",
+   "So mark each point with a cross and write its letter. F is on the y-axis."
+  ],
+  "why": "Along first, then up; a 0 means we do not move that way.",
+  "say": [
+   "Across first, then up.",
+   "0 across: on the y-axis.",
+   "Label every cross."
+  ],
+  "answer": "D (3, 8), E (6, 2), F (0, 4) on the y-axis.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "warm-2": {
+  "goal": "We find: the total of QR 25 and QR 50.",
+  "steps": [
+   "Draw a bar model. The parts are QR 25 and QR 50.",
+   "The whole is the total.",
+   "Ones: 5. Tens: 20 + 50 = 70.",
+   "So the total is QR 75."
+  ],
+  "why": "The parts together make the whole, so we add them.",
+  "say": [
+   "Add the ones.",
+   "Add the tens.",
+   "It is QR 75."
+  ],
+  "answer": "QR 75"
  }
 }

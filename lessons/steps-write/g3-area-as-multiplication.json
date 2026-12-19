@@ -330,5 +330,22 @@
    "3 × 5 = 15."
   ],
   "answer": "3 × 5 = 15."
+ },
+ "warm-3": {
+  "goal": "We find: 52 − 27.",
+  "steps": [
+   "Write 52 over 27, ones under ones. Ones: 2 is less than 7.",
+   "Exchange 1 ten for 10 ones. Ones: 12 − 7 = 5.",
+   "Tens: 5 is now 4. 4 − 2 = 2.",
+   "So 52 − 27 = 25."
+  ],
+  "why": "Exchanging 1 ten for 10 ones keeps the number the same, so we can take away.",
+  "say": [
+   "Not enough ones: exchange.",
+   "Ones: 12 − 7 = 5.",
+   "Tens: 4 − 2 = 2.",
+   "52 − 27 = 25."
+  ],
+  "answer": "52 − 27 = 25."
  }
 }

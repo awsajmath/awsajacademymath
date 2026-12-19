@@ -324,5 +324,39 @@
    "6 × 8 = 48."
   ],
   "answer": "6 × 8 = 48."
+ },
+ "warm-3": {
+  "goal": "We find: 34 × 3.",
+  "steps": [
+   "Write 34 with 3 under the ones.",
+   "Ones: 4 × 3 = 12. Write 2, exchange 1 ten.",
+   "Tens: 3 × 3 = 9. Add 1: 10.",
+   "So 34 × 3 = 102."
+  ],
+  "why": "Each place is multiplied by 3, and 10 of one place make 1 of the next.",
+  "say": [
+   "Start with the ones.",
+   "10 or more: exchange.",
+   "Add the exchanged digit."
+  ],
+  "answer": "34 × 3 = 102."
+ },
+ "warm-2": {
+  "goal": "We find: 460 + 350 = .",
+  "steps": [
+   "Write 460 over 350, ones under ones.",
+   "Ones: 0 + 0 = 0.",
+   "Tens: 6 + 5 = 11. Exchange 10 tens for 1 hundred. 1 ten left.",
+   "Hundreds: 4 + 3 + the exchanged 1 = 8.",
+   "So 460 + 350 = 810."
+  ],
+  "why": "10 in one column make 1 in the next column, so we exchange and add it there.",
+  "say": [
+   "Ones: 0 + 0 = 0.",
+   "6 + 5 = 11.",
+   "4 + 3 + 1 = 8.",
+   "460 + 350 = 810."
+  ],
+  "answer": "460 + 350 = 810."
  }
 }

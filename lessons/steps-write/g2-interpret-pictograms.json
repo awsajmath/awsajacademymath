@@ -29,5 +29,140 @@
    "10 × 4 = 40."
   ],
   "answer": "10 × 4 = 40."
+ },
+ "exit-0": {
+  "goal": "We find: how many ice creams were sold on Friday.",
+  "steps": [
+   "Find the Friday row. The key: 1 star = 10.",
+   "Half a star is 5.",
+   "The row has 2 whole stars and half a star.",
+   "Count in 10s: 10, 20. Add 5: 10 + 10 + 5 = 25.",
+   "So 25 ice creams were sold on Friday."
+  ],
+  "why": "Each star is 10, and half a star is half of 10.",
+  "say": [
+   "1 star is 10.",
+   "Half a star is 5.",
+   "10 + 10 + 5 = 25."
+  ],
+  "answer": "25 ice creams were sold on Friday.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: how many ice creams were sold on Wednesday.",
+  "steps": [
+   "Find the Wednesday row. The key: 1 star = 10.",
+   "The row has 4 whole stars.",
+   "Count in 10s: 10, 20, 30, 40.",
+   "So 40 ice creams were sold on Wednesday."
+  ],
+  "why": "Each star is 10, so we count in 10s, 1 count for each star.",
+  "say": [
+   "1 star is 10.",
+   "I count in 10s.",
+   "10, 20, 30, 40."
+  ],
+  "answer": "40 ice creams were sold on Wednesday."
+ },
+ "ido-1": {
+  "goal": "We find: how many ice creams were sold on Thursday.",
+  "steps": [
+   "Find the Thursday row. The key: 1 star = 10.",
+   "Half a star is 5.",
+   "The row has 1 whole star and half a star.",
+   "10 + 5 = 15.",
+   "So 15 ice creams were sold on Thursday."
+  ],
+  "why": "Each star is 10, and half a star is half of 10.",
+  "say": [
+   "1 star is 10.",
+   "Half a star is 5.",
+   "10 + 5 = 15."
+  ],
+  "answer": "15 ice creams were sold on Thursday."
+ },
+ "wedo-1": {
+  "goal": "We find: how many more were sold on Wednesday than on Tuesday.",
+  "steps": [
+   "Find the Wednesday row and the Tuesday row. The key: 1 star = 10.",
+   "Wednesday is 40 and Tuesday is 20.",
+   "40 − 20 = 20.",
+   "So 20 more were sold on Wednesday."
+  ],
+  "why": "How many more is the difference between the 2 numbers.",
+  "say": [
+   "More is the difference.",
+   "Wednesday 40, Tuesday 20.",
+   "40 − 20 = 20."
+  ],
+  "answer": "40 − 20 = 20 more."
+ },
+ "youdo-1": {
+  "goal": "We find: how many more white cars than red cars.",
+  "steps": [
+   "Find the white row and the red row. The key: 1 square = 2.",
+   "White is 12 and red is 10.",
+   "12 − 10 = 2.",
+   "So there are 2 more white cars than red cars."
+  ],
+  "why": "How many more is the difference between the 2 numbers.",
+  "say": [
+   "More is the difference.",
+   "White 12, red 10.",
+   "12 − 10 = 2."
+  ],
+  "answer": "12 − 10 = 2 more."
+ },
+ "wedo-3": {
+  "goal": "We find: how many ice creams were sold in total.",
+  "steps": [
+   "Look at every row. The key: 1 star = 10.",
+   "Monday 30, Tuesday 20, Wednesday 40, Thursday 15 and Friday 25.",
+   "30 + 20 + 40 = 90.",
+   "15 + 25 = 40.",
+   "So 30 + 20 + 40 + 15 + 25 = 130 ice creams."
+  ],
+  "why": "In total means every day added together.",
+  "say": [
+   "I add every day.",
+   "30 + 20 + 40 = 90.",
+   "15 + 25 = 40.",
+   "90 + 40 = 130."
+  ],
+  "answer": "30 + 20 + 40 + 15 + 25 = 130 ice creams."
+ },
+ "youdo-3": {
+  "goal": "We find: how many cars there are in total.",
+  "steps": [
+   "Look at every row. The key: 1 square = 2.",
+   "Red 10, blue 7, white 12 and yellow 3.",
+   "7 + 3 = 10.",
+   "10 + 10 + 12 = 32.",
+   "So 10 + 7 + 12 + 3 = 32 cars."
+  ],
+  "why": "In total means every row added together.",
+  "say": [
+   "I add every row.",
+   "7 and 3 make 10.",
+   "10 + 10 + 12 = 32."
+  ],
+  "answer": "10 + 7 + 12 + 3 = 32 cars."
+ },
+ "pre-2": {
+  "goal": "We find: 40 − 15.",
+  "steps": [
+   "Write 40 over 15, ones under ones. Ones: 0 is less than 5.",
+   "Exchange 1 ten for 10 ones. Ones: 10 − 5 = 5.",
+   "Tens: 4 is now 3. 3 − 1 = 2.",
+   "So 40 − 15 = 25."
+  ],
+  "why": "Exchanging 1 ten for 10 ones keeps the number the same, so we can take away.",
+  "say": [
+   "Not enough ones: exchange.",
+   "Ones: 10 − 5 = 5.",
+   "Tens: 3 − 1 = 2.",
+   "40 − 15 = 25."
+  ],
+  "answer": "40 − 15 = 25."
  }
 }

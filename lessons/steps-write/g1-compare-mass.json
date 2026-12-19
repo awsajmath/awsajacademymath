@@ -320,5 +320,21 @@
    "54 is greater than 45."
   ],
   "answer": "45 < 54."
+ },
+ "pre-0": {
+  "goal": "We find: the bigger number, 7 or 4.",
+  "steps": [
+   "Line up 7 dots and 4 dots, one under the other.",
+   "Match each dot with a partner. 3 of the 7 dots have no partner.",
+   "7 is more than 4.",
+   "So 7 is bigger. Circle 7."
+  ],
+  "why": "The row with dots left over has more, so its number is bigger.",
+  "say": [
+   "Match each dot.",
+   "3 dots have no partner.",
+   "7 is bigger."
+  ],
+  "answer": "7 is bigger than 4. Circle 7."
  }
 }

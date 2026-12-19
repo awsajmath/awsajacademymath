@@ -72,5 +72,222 @@
    "9 × 6 = 54."
   ],
   "answer": "9 × 6 = 54."
+ },
+ "youdo-6": {
+  "goal": "We find: how many eggs are left.",
+  "steps": [
+   "Draw a bar. The whole is 852.",
+   "226 and 315 go away. The rest is ?.",
+   "Monday: 852 − 226 = 626.",
+   "Tuesday: 626 − 315 = 311.",
+   "So 311 eggs are left."
+  ],
+  "why": "Both amounts sold are taken from the whole, one after the other.",
+  "say": [
+   "I take away two times.",
+   "852 − 226 = 626.",
+   "626 − 315 = 311."
+  ],
+  "answer": "852 − 226 = 626. 626 − 315 = 311 eggs."
+ },
+ "exit-0": {
+  "goal": "We find: 361 − 255 = .",
+  "steps": [
+   "Write 361 over 255, ones under ones.",
+   "Ones: 1 is less than 5.",
+   "Exchange 1 ten: 11 − 5 = 6.",
+   "Tens: 6 is now 5. 5 − 5 = 0.",
+   "Hundreds: 3 − 2 = 1.",
+   "So 361 − 255 = 106."
+  ],
+  "why": "1 ten is 10 ones, so the number stays the same.",
+  "say": [
+   "Ones under ones.",
+   "I exchange 1 ten for 10 ones.",
+   "361 − 255 = 106."
+  ],
+  "answer": "361 − 255 = 106.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: 454 − 182 = .",
+  "steps": [
+   "Write 454 over 182, ones under ones.",
+   "Ones: 4 − 2 = 2.",
+   "Tens: 5 is less than 8.",
+   "Exchange 1 hundred: 15 − 8 = 7.",
+   "Hundreds: 4 is now 3. 3 − 1 = 2.",
+   "So 454 − 182 = 272."
+  ],
+  "why": "1 hundred is 10 tens, so the number stays the same.",
+  "say": [
+   "Ones under ones.",
+   "I exchange 1 hundred for 10 tens.",
+   "454 − 182 = 272."
+  ],
+  "answer": "454 − 182 = 272."
+ },
+ "ido-1": {
+  "goal": "We find: 829 − 145 = .",
+  "steps": [
+   "Write 829 over 145, ones under ones.",
+   "Ones: 9 − 5 = 4.",
+   "Tens: 2 is less than 4.",
+   "Exchange 1 hundred: 12 − 4 = 8.",
+   "Hundreds: 8 is now 7. 7 − 1 = 6.",
+   "So 829 − 145 = 684."
+  ],
+  "why": "1 hundred is 10 tens, so the number stays the same.",
+  "say": [
+   "Ones under ones.",
+   "I exchange 1 hundred for 10 tens.",
+   "829 − 145 = 684."
+  ],
+  "answer": "829 − 145 = 684."
+ },
+ "ido-2": {
+  "goal": "We find: 472 − 238 = .",
+  "steps": [
+   "Write 472 over 238, ones under ones.",
+   "Ones: 2 is less than 8.",
+   "Exchange 1 ten: 12 − 8 = 4.",
+   "Tens: 7 is now 6. 6 − 3 = 3.",
+   "Hundreds: 4 − 2 = 2.",
+   "So 472 − 238 = 234."
+  ],
+  "why": "1 ten is 10 ones, so the number stays the same.",
+  "say": [
+   "Ones under ones.",
+   "I exchange 1 ten for 10 ones.",
+   "472 − 238 = 234."
+  ],
+  "answer": "472 − 238 = 234."
+ },
+ "wedo-1": {
+  "goal": "We find: 583 − 264 = .",
+  "steps": [
+   "Write 583 over 264, ones under ones.",
+   "Ones: 3 is less than 4.",
+   "Exchange 1 ten: 13 − 4 = 9.",
+   "Tens: 8 is now 7. 7 − 6 = 1.",
+   "Hundreds: 5 − 2 = 3.",
+   "So 583 − 264 = 319."
+  ],
+  "why": "1 ten is 10 ones, so the number stays the same.",
+  "say": [
+   "Ones under ones.",
+   "I exchange 1 ten for 10 ones.",
+   "583 − 264 = 319."
+  ],
+  "answer": "583 − 264 = 319."
+ },
+ "youdo-0": {
+  "goal": "We find: 476 − 158 = .",
+  "steps": [
+   "Write 476 over 158, ones under ones.",
+   "Ones: 6 is less than 8.",
+   "Exchange 1 ten: 16 − 8 = 8.",
+   "Tens: 7 is now 6. 6 − 5 = 1.",
+   "Hundreds: 4 − 1 = 3.",
+   "So 476 − 158 = 318."
+  ],
+  "why": "1 ten is 10 ones, so the number stays the same.",
+  "say": [
+   "Ones under ones.",
+   "I exchange 1 ten for 10 ones.",
+   "476 − 158 = 318."
+  ],
+  "answer": "476 − 158 = 318.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-1": {
+  "goal": "We find: 629 − 472 = .",
+  "steps": [
+   "Write 629 over 472, ones under ones.",
+   "Ones: 9 − 2 = 7.",
+   "Tens: 2 is less than 7.",
+   "Exchange 1 hundred: 12 − 7 = 5.",
+   "Hundreds: 6 is now 5. 5 − 4 = 1.",
+   "So 629 − 472 = 157."
+  ],
+  "why": "1 hundred is 10 tens, so the number stays the same.",
+  "say": [
+   "Ones under ones.",
+   "I exchange 1 hundred for 10 tens.",
+   "629 − 472 = 157."
+  ],
+  "answer": "629 − 472 = 157.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-2": {
+  "goal": "We find: 835 − 416 = .",
+  "steps": [
+   "Write 835 over 416, ones under ones.",
+   "Ones: 5 is less than 6.",
+   "Exchange 1 ten: 15 − 6 = 9.",
+   "Tens: 3 is now 2. 2 − 1 = 1.",
+   "Hundreds: 8 − 4 = 4.",
+   "So 835 − 416 = 419."
+  ],
+  "why": "1 ten is 10 ones, so the number stays the same.",
+  "say": [
+   "Ones under ones.",
+   "I exchange 1 ten for 10 ones.",
+   "835 − 416 = 419."
+  ],
+  "answer": "835 − 416 = 419."
+ },
+ "youdo-3": {
+  "goal": "We find: 527 − 62 = .",
+  "steps": [
+   "Write 527 over 62, ones under ones.",
+   "Ones: 7 − 2 = 5.",
+   "Tens: 2 is less than 6.",
+   "Exchange 1 hundred: 12 − 6 = 6.",
+   "Hundreds: 5 is now 4. Take away nothing.",
+   "So 527 − 62 = 465."
+  ],
+  "why": "1 hundred is 10 tens, so the number stays the same.",
+  "say": [
+   "Ones under ones.",
+   "I exchange 1 hundred for 10 tens.",
+   "527 − 62 = 465."
+  ],
+  "answer": "527 − 62 = 465."
+ },
+ "pre-0": {
+  "goal": "We find: 57 − 28.",
+  "steps": [
+   "Write 57 over 28, ones under ones.",
+   "Ones: 7 is less than 8. Exchange 1 ten: 17 − 8 = 9.",
+   "Tens: 5 is now 4. 4 − 2 = 2.",
+   "So 57 − 28 = 29."
+  ],
+  "why": "There were not enough ones, so we exchanged 1 ten for 10 ones. The number stays the same.",
+  "say": [
+   "Not enough ones.",
+   "Exchange 1 ten for 10 ones.",
+   "17 − 8 = 9.",
+   "57 − 28 = 29."
+  ],
+  "answer": "57 − 28 = 29."
+ },
+ "warm-3": {
+  "goal": "We find: 648 + 275.",
+  "steps": [
+   "Write 648 and 275 in a chart, ones under ones.",
+   "Ones: 8 + 5 = 13. Write 3, exchange 10 ones for 1 ten.",
+   "Tens: 4 + 7 + the exchanged 1 = 12. Write 2, exchange 1 hundred.",
+   "Hundreds: 6 + 2 + the exchanged 1 = 9.",
+   "So 648 + 275 = 923."
+  ],
+  "why": "10 in one column make 1 in the next column, so the total stays the same.",
+  "say": [
+   "Ones under ones.",
+   "10 ones make 1 ten.",
+   "I exchange two times.",
+   "648 + 275 = 923."
+  ],
+  "answer": "648 + 275 = 923."
  }
 }

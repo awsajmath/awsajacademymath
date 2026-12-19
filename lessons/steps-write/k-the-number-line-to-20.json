@@ -342,5 +342,20 @@
    "There are 8 stars."
   ],
   "answer": "There are 8 stars."
+ },
+ "warm-2": {
+  "goal": "We find: 5 and 2 more, how many.",
+  "steps": [
+   "Start at 5.",
+   "Count on 2: 6, 7.",
+   "So 5 and 2 more is 7. 5 + 2 = 7."
+  ],
+  "why": "Each jump is 1 more, so 2 jumps from 5 lands on 7.",
+  "say": [
+   "Start at 5.",
+   "Count on 2: 6, 7.",
+   "5 + 2 = 7."
+  ],
+  "answer": "5 + 2 = 7."
  }
 }
