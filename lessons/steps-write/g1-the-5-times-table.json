@@ -79,14 +79,13 @@
  "pre-1": {
   "goal": "We find: how many in 2 groups of 5?",
   "steps": [
-   "Each plate has 5.",
-   "Count in 5s, 2 times: 5, 10.",
+   "Draw 2 jumps of 5 from 0.",
    "So 2 groups of 5 make 10."
   ],
-  "why": "2 jumps of 5 land on 10.",
+  "why": "Each jump of 5 is one group. 2 jumps make 2 groups.",
   "say": [
-   "Each plate has 5.",
-   "Count in 5s: 5, 10.",
+   "2 groups of 5.",
+   "Count in 5s.",
    "2 groups of 5 is 10."
   ],
   "answer": "2 groups of 5 make 10."
@@ -94,17 +93,17 @@
  "pre-2": {
   "goal": "We find: 5 + 5 + 5 = ?",
   "steps": [
-   "5 + 5 = 10.",
-   "10 + 5 = 15.",
+   "Make 1 jump of 5 for each 5: 3 jumps from 0.",
+   "Count in 5s: 5, 10. 1 more jump.",
    "So 5 + 5 + 5 = 15."
   ],
-  "why": "3 fives make 15.",
+  "why": "Each 5 is one group. Counting in 5s adds the groups.",
   "say": [
-   "Add 5 three times.",
-   "5 + 5 = 10.",
-   "10 + 5 = 15."
+   "3 groups of 5.",
+   "Count in 5s.",
+   "3 groups of 5 is 15."
   ],
-  "answer": "5 + 5 + 5 = 15."
+  "answer": "5 + 5 + 5 = 15"
  },
  "ido-0": {
   "goal": "We find: how many fingers? We count in 5s.",

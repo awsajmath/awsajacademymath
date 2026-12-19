@@ -251,20 +251,20 @@
   "note": "The card says 'Draw lines', but 1 line is enough to make 2 parts that are not equal."
  },
  "youdo-7": {
-  "goal": "We decide: is Ahmed right that the groups are unequal because they look different?",
+  "goal": "We decide: is Ahmed right?",
   "steps": [
-   "Count the first group: 4.",
-   "Count the second group: 4.",
-   "Same number, so the groups are equal.",
-   "So Ahmed is not right. Circle No."
+   "Spread out or close, it does not matter. Only the number counts.",
+   "Write the number under each plate: 4, 4.",
+   "4 and 4 are the same number.",
+   "So Ahmed is not right. Circle No. Each group has 4."
   ],
-  "why": "Each group has 4, so the groups are equal even though they look different.",
+  "why": "Equal groups have the same number in each group.",
   "say": [
-   "Same number means equal.",
+   "They look different.",
    "Each group has 4.",
-   "I circle No."
+   "Ahmed is not right."
   ],
-  "answer": "Ahmed is not right: each group has 4, so the groups are equal."
+  "answer": "No. Each group has 4. The groups are equal."
  },
  "warm-0": {
   "goal": "We find: 9 + 4 = ?",
@@ -295,5 +295,21 @@
    "The one that goes further is longer."
   ],
   "answer": "The bottom pencil is longer."
+ },
+ "pre-0": {
+  "goal": "We decide: are the groups equal?",
+  "steps": [
+   "Write the number under each plate: 3, 3, 3.",
+   "All the numbers are the same: 3 in each.",
+   "So the groups are equal. Circle yes."
+  ],
+  "why": "Equal groups have the same number in each group.",
+  "say": [
+   "Count each plate.",
+   "Each plate has 3.",
+   "Equal. Circle yes."
+  ],
+  "answer": "yes (3 on each plate)",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  }
 }

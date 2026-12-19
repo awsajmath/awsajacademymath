@@ -49,13 +49,13 @@
   "steps": [
    "Count the plates: 3. There are 3 equal groups.",
    "Count 1 plate: 4 in each group.",
-   "Count in 4s: 4, 8, 12.",
-   "So 3 equal groups of 4. 12 altogether."
+   "Count in 4s: 4, 8. 1 more jump.",
+   "So 3 equal groups, 4 in each group, 12 altogether."
   ],
-  "why": "The groups are equal, so we can count in 4s to find all.",
+  "why": "Equal groups let us count in steps of 4.",
   "say": [
-   "Groups first, then in each.",
-   "3 equal groups of 4.",
+   "3 equal groups.",
+   "4 in each group.",
    "12 altogether."
   ],
   "answer": "3 equal groups · 4 in each group · 12 altogether",
@@ -82,16 +82,217 @@
   "steps": [
    "Count the plates: 3. There are 3 equal groups.",
    "Count 1 plate: 5 in each group.",
-   "Count in 5s: 5, 10, 15.",
+   "Count in 5s: 5, 10. 1 more jump.",
    "So 3 equal groups of 5. 15 altogether."
   ],
-  "why": "The groups are equal, so we can count in 5s to find all.",
+  "why": "Equal groups let us count in steps of 5.",
   "say": [
-   "3 groups, 5 in each.",
-   "Count in 5s: 5, 10, 15.",
+   "3 equal groups.",
+   "5 in each group.",
    "15 altogether."
   ],
   "answer": "3 equal groups of 5 · 15 altogether",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "pre-2": {
+  "goal": "We decide: do the plates have the same number?",
+  "steps": [
+   "Write the number under each plate: 4, 4.",
+   "All the numbers are the same: 4 in each.",
+   "So the plates have the same number. Circle Yes."
+  ],
+  "why": "Equal groups have the same number in each group.",
+  "say": [
+   "Count each plate.",
+   "4 and 4.",
+   "The same. Circle Yes."
+  ],
+  "answer": "Yes (4 and 4)",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "ido-0": {
+  "goal": "We decide: are the groups equal or unequal?",
+  "steps": [
+   "Write the number under each plate: 3, 3, 2, 3.",
+   "One plate has 2, not 3. They are not all the same.",
+   "So the groups are unequal. One group has 2."
+  ],
+  "why": "Equal groups have the same number in each group.",
+  "say": [
+   "Count each plate.",
+   "One plate has 2.",
+   "The groups are unequal."
+  ],
+  "answer": "Unequal. One group has 2.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-0": {
+  "goal": "We decide: are the groups equal or unequal?",
+  "steps": [
+   "Spread out or close, it does not matter. Only the number counts.",
+   "Write the number under each ring: 2, 2, 2, 2, 2.",
+   "All the numbers are the same.",
+   "So the groups are equal. There are 2 in each group."
+  ],
+  "why": "Equal groups have the same number in each group.",
+  "say": [
+   "They look different.",
+   "Each group has 2.",
+   "The groups are equal."
+  ],
+  "answer": "Equal. There are 2 in each group.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-1": {
+  "goal": "We find: the missing group, and the groups sentence.",
+  "steps": [
+   "Count a full plate: 3.",
+   "Draw 3 in the empty plate.",
+   "Count each plate to check: 3, 3, 3, 3.",
+   "So draw 3 in the empty plate. 4 groups with 3 in each group."
+  ],
+  "why": "Equal groups need the same number in every group.",
+  "say": [
+   "A full plate has 3.",
+   "Draw 3 more.",
+   "4 groups of 3."
+  ],
+  "answer": "Draw 3 in the empty plate · 4 groups with 3 in each group",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-3": {
+  "goal": "We decide: is Jassim right?",
+  "steps": [
+   "Count the plates: 2. That is the number of groups.",
+   "Count 1 plate: 5. That is how many in each.",
+   "The groups come first: 2 equal groups of 5.",
+   "So Jassim is wrong. Circle False. There are 2 equal groups of 5."
+  ],
+  "why": "The first number is the groups. The second is how many in each.",
+  "say": [
+   "2 plates.",
+   "5 on each plate.",
+   "2 groups of 5.",
+   "Circle False."
+  ],
+  "answer": "False. There are 2 equal groups of 5.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-6": {
+  "goal": "We decide: do 4 groups of 2 and 2 groups of 4 have the same number?",
+  "steps": [
+   "Draw 4 groups of 2 on a number line from 0: 4 jumps of 2.",
+   "Draw 2 groups of 4 under it: 2 jumps of 4.",
+   "Both land on 8.",
+   "So it is true. Circle True. Both have 8."
+  ],
+  "why": "Different equal groups can make the same number altogether.",
+  "say": [
+   "4 jumps of 2.",
+   "2 jumps of 4.",
+   "Both land on 8.",
+   "Circle True."
+  ],
+  "answer": "True. Both have 8 altogether."
+ },
+ "exit-0": {
+  "goal": "We find: 3 equal groups of 2, and how many altogether.",
+  "steps": [
+   "Draw 3 rings. Draw 2 dots in each ring.",
+   "Draw 3 jumps of 2 on a number line from 0.",
+   "Count in 2s: 2, 4. 1 more jump.",
+   "So 3 equal groups of 2. 6 altogether."
+  ],
+  "why": "3 groups means 3 rings. Counting in 2s adds the groups.",
+  "say": [
+   "3 rings of 2.",
+   "Count in 2s.",
+   "6 altogether."
+  ],
+  "answer": "3 equal groups of 2 · 6 altogether",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "youdo-2": {
+  "goal": "We find: the missing group, and the groups sentence.",
+  "steps": [
+   "Count a full plate: 2.",
+   "Draw 2 in the empty plate.",
+   "Count each plate to check: 2 in every plate.",
+   "So draw 2. 5 groups with 2 in each group."
+  ],
+  "why": "Equal groups need the same number in every group.",
+  "say": [
+   "A full plate has 2.",
+   "Draw 2 more.",
+   "5 groups of 2."
+  ],
+  "answer": "Draw 2 · 5 groups with 2 in each group",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-4": {
+  "goal": "We find: the picture with 2 equal groups and 4 in each group.",
+  "steps": [
+   "2 groups, 4 in each: 2 plates, 4 on each plate.",
+   "Picture A: 2 plates of 4. Yes.",
+   "Picture B: 4 plates of 2. No.",
+   "Picture C: 4 and 2. Not equal. No.",
+   "So circle A."
+  ],
+  "why": "The first number is the groups. The second is how many in each.",
+  "say": [
+   "2 groups, 4 in each.",
+   "A has 2 plates of 4.",
+   "Circle A."
+  ],
+  "answer": "A",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-5": {
+  "goal": "We find: 2 equal groups of 5, and how many altogether.",
+  "steps": [
+   "Draw 2 rings. Draw 5 dots in each ring.",
+   "Draw 2 jumps of 5 on a number line from 0.",
+   "So 2 circles with 5 in each. 10 altogether."
+  ],
+  "why": "2 groups means 2 rings. Counting in 5s adds the groups.",
+  "say": [
+   "2 rings of 5.",
+   "Count in 5s.",
+   "10 altogether."
+  ],
+  "answer": "2 circles with 5 in each · 10 altogether"
+ },
+ "youdo-7": {
+  "goal": "We decide: are the groups equal?",
+  "steps": [
+   "Write the number under each ring: 5, 5, 4.",
+   "One ring has 4, not 5. They are not all the same.",
+   "So circle No. One group has 4. The others have 5."
+  ],
+  "why": "Equal groups have the same number in each group.",
+  "say": [
+   "Count each group.",
+   "One group has 4.",
+   "Not equal. Circle No."
+  ],
+  "answer": "No. One group has 4. The others have 5.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "exit-1": {
+  "goal": "We decide: are the groups equal or unequal?",
+  "steps": [
+   "Spread out or close, it does not matter. Only the number counts.",
+   "Write the number under each ring: 3, 3.",
+   "3 and 3 are the same number.",
+   "So the groups are equal. There are 3 in each group."
+  ],
+  "why": "Equal groups have the same number in each group.",
+  "say": [
+   "One joined, one spread out.",
+   "Each has 3.",
+   "The groups are equal."
+  ],
+  "answer": "Equal. There are 3 in each group.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  }
 }

@@ -163,5 +163,120 @@
   ],
   "answer": "There are 2 equal groups of 5.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "pre-0": {
+  "goal": "We decide: are the groups equal?",
+  "steps": [
+   "Write the number under each ring: 3, 3, 3.",
+   "All the numbers are the same: 3 in each.",
+   "So the groups are equal. Circle yes."
+  ],
+  "why": "Equal groups have the same number in each group.",
+  "say": [
+   "Count each ring.",
+   "Each ring has 3.",
+   "Equal. Circle yes."
+  ],
+  "answer": "yes",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "ido-1": {
+  "goal": "We find: the picture that shows 5 groups of 3.",
+  "steps": [
+   "5 groups of 3 means 5 plates, 3 on each plate.",
+   "Picture A: 3 groups, 5 in each. No.",
+   "Picture B: 5 groups, 3 in each. Yes.",
+   "So circle B."
+  ],
+  "why": "The first number is the groups. The second is how many in each.",
+  "say": [
+   "5 groups, 3 in each.",
+   "A has 3 groups.",
+   "B has 5 groups.",
+   "Circle B."
+  ],
+  "answer": "B",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-1": {
+  "goal": "We find: how to draw 4 equal groups of 2.",
+  "steps": [
+   "Draw 4 rings, 1 for each group.",
+   "Draw 2 dots in each ring.",
+   "So draw 4 plates with 2 counters on each."
+  ],
+  "why": "4 groups means 4 rings. 2 in each means 2 dots in every ring.",
+  "say": [
+   "4 rings.",
+   "2 dots in each ring.",
+   "4 equal groups of 2."
+  ],
+  "answer": "4 plates with 2 counters on each"
+ },
+ "wedo-2": {
+  "goal": "We decide: is Lulwa right?",
+  "steps": [
+   "Count the plates: 3.",
+   "Write the number under each plate: 4, 4, 3.",
+   "One plate has 3, not 4. They are not all the same.",
+   "So Lulwa is wrong. Circle False."
+  ],
+  "why": "3 equal groups of 4 needs 4 on every plate.",
+  "say": [
+   "Count each plate.",
+   "One plate has 3.",
+   "Not equal. Circle False."
+  ],
+  "answer": "False. One group has 3. The groups are not equal.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-3": {
+  "goal": "We find: every picture with 4 equal groups of 3.",
+  "steps": [
+   "4 groups of 3 means 4 groups, 3 in each.",
+   "Picture A: 4 plates, 3 on each. Yes.",
+   "Picture B: 3 groups, 4 in each. No.",
+   "Picture C: 4 rings, 3 in each. Yes.",
+   "So circle A and C."
+  ],
+  "why": "The first number is the groups. The second is how many in each.",
+  "say": [
+   "4 groups, 3 in each.",
+   "A and C match.",
+   "B has 3 groups.",
+   "Circle A and C."
+  ],
+  "answer": "A and C",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-2": {
+  "goal": "We find: how to draw 3 equal groups of 4.",
+  "steps": [
+   "Draw 3 rings, 1 for each group.",
+   "Draw 4 dots in each ring.",
+   "So draw 3 plates with 4 counters on each."
+  ],
+  "why": "3 groups means 3 rings. 4 in each means 4 dots in every ring.",
+  "say": [
+   "3 rings.",
+   "4 dots in each ring.",
+   "3 equal groups of 4."
+  ],
+  "answer": "3 plates with 4 counters on each"
+ },
+ "exit-1": {
+  "goal": "We find: how to draw 2 equal groups of 6.",
+  "steps": [
+   "Draw 2 rings, 1 for each group.",
+   "Draw 6 dots in each ring.",
+   "So draw 2 plates with 6 counters on each."
+  ],
+  "why": "2 groups means 2 rings. 6 in each means 6 dots in every ring.",
+  "say": [
+   "2 rings.",
+   "6 dots in each ring.",
+   "2 equal groups of 6."
+  ],
+  "answer": "2 plates with 6 counters on each"
  }
 }

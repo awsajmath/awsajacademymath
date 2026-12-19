@@ -98,16 +98,17 @@
   "goal": "We find: how many groups of 3?",
   "steps": [
    "Each circle is one group of 3.",
-   "Count the circles: 1, 2, 3, 4.",
+   "Draw a ring for each group of 3. Count the rings.",
    "So there are 4 groups of 3."
   ],
-  "why": "There are 4 circles with 3 in each, so 4 groups of 3.",
+  "why": "Each ring is one group. The number of groups is not the total.",
   "say": [
-   "Each circle is 1 group of 3.",
-   "Count the circles.",
-   "There are 4 groups of 3."
+   "Each circle has 3.",
+   "Count the rings.",
+   "4 groups of 3."
   ],
-  "answer": "There are 4 groups of 3."
+  "answer": "There are 4 groups of 3.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "ido-0": {
   "goal": "We find: 4 facts for the array of 4 groups of 3.",
@@ -164,20 +165,21 @@
   "answer": "The missing numbers are 9, 15, 21, 24, 30, 36."
  },
  "wedo-1": {
-  "goal": "We find: how many counters? We write the × fact.",
+  "goal": "We find: how many counters, and the × fact.",
   "steps": [
-   "Count the groups: 7.",
-   "Each group has 3.",
-   "Count in 3s, 7 times: 3, 6, 9, 12, 15, 18, 21.",
-   "So there are 21 counters. 7 × 3 = 21."
+   "Count the groups: 7. Each group has 3.",
+   "Count in 3s: 3, 6, 9, 12, 15, 18. 1 more jump.",
+   "The groups come first in the ×.",
+   "So 7 groups of 3. 7 × 3 = 21."
   ],
-  "why": "7 jumps of 3 land on 21.",
+  "why": "7 equal groups with 3 in each is 7 × 3.",
   "say": [
-   "7 groups, 3 in each.",
+   "7 groups of 3.",
    "Count in 3s.",
    "7 × 3 = 21."
   ],
-  "answer": "There are 21 counters."
+  "answer": "7 groups of 3. 7 × 3 = 21",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "wedo-2": {
   "goal": "We decide: which numbers to shade for the 3 times table.",
@@ -215,20 +217,21 @@
   "answer": "9 × 3 = 27, 18 ÷ 3 = 6, and 3 × 10 = 30."
  },
  "youdo-0": {
-  "goal": "We find: how many groups of 3? We write the × fact.",
+  "goal": "We find: how many groups of 3, and the × fact.",
   "steps": [
-   "Count the groups: 5.",
-   "Each group has 3.",
-   "Count in 3s, 5 times: 3, 6, 9, 12, 15.",
-   "So 5 groups of 3 = 15. 5 × 3 = 15."
+   "Count the groups: 5. Each group has 3.",
+   "Count in 3s: 3, 6, 9, 12. 1 more jump.",
+   "The groups come first in the ×.",
+   "So 5 groups of 3. 5 × 3 = 15."
   ],
-  "why": "5 jumps of 3 land on 15.",
+  "why": "5 equal groups with 3 in each is 5 × 3.",
   "say": [
-   "5 groups, 3 in each.",
-   "3, 6, 9, 12, 15.",
+   "5 groups of 3.",
+   "Count in 3s.",
    "5 × 3 = 15."
   ],
-  "answer": "5 groups of 3 = 15, so 5 × 3 = 15."
+  "answer": "5 groups of 3. 5 × 3 = 15",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-1": {
   "goal": "We find: the missing numbers when we count in 3s from 0.",

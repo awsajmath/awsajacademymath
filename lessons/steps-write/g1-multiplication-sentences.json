@@ -125,139 +125,139 @@
   "answer": "2 × 3 = 3 × 2."
  },
  "exit-0": {
-  "goal": "We find: the multiplication for the groups.",
+  "goal": "We find: the × for the groups.",
   "steps": [
-   "Count the groups: 5.",
-   "Count in 1 group: 4.",
-   "Count in 4s: 4, 8, 12, 16, 20.",
-   "So 5 groups of 4: 5 × 4 = 20."
+   "Count the plates: 5. Each plate has 4.",
+   "Count in 4s: 4, 8, 12, 16. 1 more jump.",
+   "The groups come first in the ×.",
+   "So 5 × 4 = 20."
   ],
-  "why": "The first number is the groups, the second is how many in each.",
+  "why": "Each plate is one group of 4. Counting in 4s adds the groups.",
   "say": [
-   "5 groups.",
-   "4 in each.",
+   "5 groups of 4.",
+   "Count in 4s.",
    "5 × 4 = 20."
   ],
   "answer": "5 × 4 = 20.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide. The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
  },
  "ido-0": {
-  "goal": "We find: the groups sentence and the multiplication.",
+  "goal": "We find: the groups sentence and the ×.",
   "steps": [
-   "Count the groups: 5.",
-   "Count in 1 group: 3.",
-   "Count in 3s: 3, 6, 9, 12, 15.",
-   "So 5 groups of 3 = 15, and 5 × 3 = 15."
+   "Count the plates: 5. Each plate has 3.",
+   "Count in 3s: 3, 6, 9, 12. 1 more jump.",
+   "The groups come first in the ×.",
+   "So 5 groups of 3 = 15. 5 × 3 = 15."
   ],
-  "why": "The first number is the groups, the second is how many in each.",
+  "why": "Each plate is one group of 3. Counting in 3s adds the groups.",
   "say": [
-   "5 groups.",
-   "3 in each.",
+   "5 groups of 3.",
+   "Count in 3s.",
    "5 × 3 = 15."
   ],
   "answer": "5 groups of 3 = 15. 5 × 3 = 15.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "ido-1": {
-  "goal": "We find: the groups sentence and the multiplication.",
+  "goal": "We find: the groups sentence and the ×.",
   "steps": [
-   "A pair is 2 shoes, so each pair is 1 group.",
-   "Count the pairs: 6.",
-   "Count in 1 group: 2.",
-   "Count in 2s: 2, 4, 6, 8, 10, 12.",
-   "So 6 groups of 2 = 12, and 6 × 2 = 12."
+   "A pair is 2 shoes. Each pair is 1 group.",
+   "Count the pairs: 6. Each pair has 2.",
+   "Count in 2s: 2, 4, 6, 8, 10. 1 more jump.",
+   "The groups come first in the ×.",
+   "So 6 groups of 2 = 12. 6 × 2 = 12."
   ],
-  "why": "The first number is the groups, the second is how many in each.",
+  "why": "Each pair is one group of 2. Counting in 2s adds the groups.",
   "say": [
-   "6 groups.",
-   "2 in each.",
+   "6 groups of 2.",
+   "Count in 2s.",
    "6 × 2 = 12."
   ],
   "answer": "6 groups of 2 = 12. 6 × 2 = 12.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "wedo-0": {
-  "goal": "We find: the groups sentence and the multiplication.",
+  "goal": "We find: the groups sentence and the ×.",
   "steps": [
-   "Each box is 1 group.",
-   "Count the boxes: 2.",
-   "Count in 1 group: 6.",
-   "Count in 6s: 6, 12.",
-   "So 2 groups of 6 = 12, and 2 × 6 = 12."
+   "Each box of eggs is 1 group.",
+   "Count the boxes: 2. Each box has 6.",
+   "Jump 6 from 0. Then 1 more jump of 6.",
+   "The groups come first in the ×.",
+   "So 2 groups of 6 = 12. 2 × 6 = 12."
   ],
-  "why": "The first number is the groups, the second is how many in each.",
+  "why": "Each box is one group of 6. Counting in 6s adds the groups.",
   "say": [
-   "2 groups.",
-   "6 in each.",
+   "2 groups of 6.",
+   "Count in 6s.",
    "2 × 6 = 12."
   ],
   "answer": "2 groups of 6 = 12. 2 × 6 = 12.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "wedo-3": {
-  "goal": "We find: the multiplication for the groups.",
+  "goal": "We find: the × for the groups.",
   "steps": [
-   "Count the groups: 9.",
-   "Count in 1 group: 1.",
-   "Count in 1s: 1, 2, 3, 4, 5, 6, 7, 8, 9.",
-   "So 9 groups of 1: 9 × 1 = 9."
+   "Count the groups. Each group has 1.",
+   "Groups of 1: the total is the number of groups.",
+   "The groups come first in the ×.",
+   "So 9 × 1 = 9."
   ],
-  "why": "The first number is the groups, the second is how many in each.",
+  "why": "Each group has 1, so the total is the number of groups.",
   "say": [
-   "9 groups.",
-   "1 in each.",
+   "Each group has 1.",
+   "Count the groups.",
    "9 × 1 = 9."
   ],
   "answer": "9 × 1 = 9.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-0": {
-  "goal": "We find: the multiplication for the groups.",
+  "goal": "We find: the × for the groups.",
   "steps": [
-   "Count the groups: 4.",
-   "Count in 1 group: 3.",
-   "Count in 3s: 3, 6, 9, 12.",
-   "So 4 groups of 3: 4 × 3 = 12."
+   "Count the plates: 4. Each plate has 3.",
+   "Count in 3s: 3, 6, 9. 1 more jump.",
+   "The groups come first in the ×.",
+   "So 4 × 3 = 12."
   ],
-  "why": "The first number is the groups, the second is how many in each.",
+  "why": "Each plate is one group of 3. Counting in 3s adds the groups.",
   "say": [
-   "4 groups.",
-   "3 in each.",
+   "4 groups of 3.",
+   "Count in 3s.",
    "4 × 3 = 12."
   ],
   "answer": "4 × 3 = 12.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-1": {
-  "goal": "We find: the multiplication for the groups.",
+  "goal": "We find: the × for the groups.",
   "steps": [
-   "Count the groups: 6.",
-   "Count in 1 group: 5.",
-   "Count in 5s: 5, 10, 15, 20, 25, 30.",
-   "So 6 groups of 5: 6 × 5 = 30."
+   "Count the plates: 6. Each plate has 5.",
+   "Count in 5s: 5, 10, 15, 20, 25. 1 more jump.",
+   "The groups come first in the ×.",
+   "So 6 × 5 = 30."
   ],
-  "why": "The first number is the groups, the second is how many in each.",
+  "why": "Each plate is one group of 5. Counting in 5s adds the groups.",
   "say": [
-   "6 groups.",
-   "5 in each.",
+   "6 groups of 5.",
+   "Count in 5s.",
    "6 × 5 = 30."
   ],
   "answer": "6 × 5 = 30.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-3": {
-  "goal": "We find: the multiplication for the groups.",
+  "goal": "We find: the × for the groups.",
   "steps": [
-   "A pair is 2 shoes, so each pair is 1 group.",
-   "Count the pairs: 5.",
-   "Count in 1 group: 2.",
-   "Count in 2s: 2, 4, 6, 8, 10.",
-   "So 5 groups of 2: 5 × 2 = 10."
+   "A pair is 2 shoes. Each pair is 1 group.",
+   "Count the pairs: 5. Each pair has 2.",
+   "Count in 2s: 2, 4, 6, 8. 1 more jump.",
+   "The groups come first in the ×.",
+   "So 5 × 2 = 10."
   ],
-  "why": "The first number is the groups, the second is how many in each.",
+  "why": "Each pair is one group of 2. Counting in 2s adds the groups.",
   "say": [
-   "5 groups.",
-   "2 in each.",
+   "5 groups of 2.",
+   "Count in 2s.",
    "5 × 2 = 10."
   ],
   "answer": "5 × 2 = 10.",
@@ -278,5 +278,20 @@
   ],
   "answer": "3 groups of 4.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "pre-0": {
+  "goal": "We find: 3 + 3 + 3 + 3 with ×.",
+  "steps": [
+   "Draw a jump of 3 for each 3 in the addition.",
+   "Count the jumps. The number of jumps comes first in the ×.",
+   "So 3 + 3 + 3 + 3 is 4 × 3."
+  ],
+  "why": "Each 3 is one group of 3. The number of 3s is the number of groups.",
+  "say": [
+   "One jump for each 3.",
+   "Count the jumps.",
+   "4 groups of 3."
+  ],
+  "answer": "3 + 3 + 3 + 3 is 4 × 3."
  }
 }

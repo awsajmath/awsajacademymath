@@ -63,128 +63,122 @@
  "exit-0": {
   "goal": "We find: the number sentence for the groups in the picture.",
   "steps": [
-   "There are 3 plates. Each plate has 2.",
+   "Count the plates: 3. Each plate has 2.",
    "Write one 2 for each plate: 2 + 2 + 2.",
-   "Count in 2s: 2, 4, 6.",
+   "Count in 2s under the rings: 2, 4. 1 more ring.",
    "So 2 + 2 + 2 = 6."
   ],
-  "why": "Each 2 is one plate, so counting in 2s adds all the plates.",
+  "why": "Each 2 is one plate. Counting in 2s adds the plates.",
   "say": [
    "One 2 for each plate.",
-   "3 groups of 2.",
-   "Count in 2s: 2, 4, 6."
+   "Count in 2s.",
+   "3 groups of 2 is 6."
   ],
   "answer": "2 + 2 + 2 = 6",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
  },
  "exit-1": {
-  "goal": "We find: how many fingers on 4 hands.",
+  "goal": "We find: how many fingers on 4 hands?",
   "steps": [
-   "There are 4 hands. Each hand has 5 fingers.",
-   "Draw a number line from 0. Make 4 jumps of 5.",
-   "Count in 5s: 5, 10, 15, 20.",
+   "Draw 4 rings, 1 for each hand. Draw 5 dots in each ring.",
+   "Count in 5s under the rings: 5, 10, 15. 1 more ring.",
    "So 5 + 5 + 5 + 5 = 20 fingers."
   ],
-  "why": "Each 5 is one group, so counting in 5s adds all the groups.",
+  "why": "Each hand is one group of 5. Counting in 5s adds the hands.",
   "say": [
-   "One 5 for each group.",
-   "I count in 5s.",
-   "4 groups of 5 is 20."
+   "4 hands of 5.",
+   "Count in 5s.",
+   "There are 20 fingers."
   ],
   "answer": "5 + 5 + 5 + 5 = 20 fingers"
  },
  "ido-0": {
-  "goal": "We find: how many groups of 2, and 2 + 2 + 2.",
+  "goal": "We find: how many groups of 2, and 2 + 2 + 2 = ?",
   "steps": [
-   "There are 3 groups. Each group has 2.",
-   "Draw a number line from 0. Make 3 jumps of 2.",
-   "Count in 2s: 2, 4, 6.",
+   "Draw a ring for each 2. Draw 2 dots in each ring.",
+   "Count the rings: 3. That is 3 groups of 2.",
+   "Count in 2s under the rings: 2, 4. 1 more ring.",
    "So 3 groups of 2. 2 + 2 + 2 = 6."
   ],
-  "why": "Each 2 is one group, so counting in 2s adds all the groups.",
+  "why": "Each 2 is one group. Counting in 2s adds the groups.",
   "say": [
-   "One 2 for each plate.",
+   "One ring for each 2.",
    "3 groups of 2.",
-   "2 + 2 + 2 = 6."
+   "3 groups of 2 is 6."
   ],
   "answer": "3 groups of 2; 6"
  },
  "ido-1": {
-  "goal": "We find: 5 + 5 + 5 + 5 = .",
+  "goal": "We find: 5 + 5 + 5 + 5 = ?",
   "steps": [
-   "There are 4 groups of 5.",
-   "Draw a number line from 0. Make 4 jumps of 5.",
-   "Count in 5s: 5, 10, 15, 20.",
+   "Draw 4 rings. Draw 5 dots in each ring.",
+   "Count in 5s under the rings: 5, 10, 15. 1 more ring.",
    "So 5 + 5 + 5 + 5 = 20."
   ],
-  "why": "Each 5 is one group, so counting in 5s adds all the groups.",
+  "why": "Each 5 is one group. Counting in 5s adds the groups.",
   "say": [
-   "One 5 for each group.",
-   "I count in 5s.",
+   "4 groups of 5.",
+   "Count in 5s.",
    "4 groups of 5 is 20."
   ],
   "answer": "5 + 5 + 5 + 5 = 20"
  },
  "wedo-0": {
-  "goal": "We find: 10 + 10 + 10 = .",
+  "goal": "We find: 10 + 10 + 10 = ?",
   "steps": [
-   "Each rod is 10. There are 3 rods.",
-   "Draw a number line from 0. Make 3 jumps of 10.",
-   "Count in 10s: 10, 20, 30.",
+   "Draw 3 ten rods. Each rod is 10.",
+   "Count in 10s under the rods: 10, 20. 1 more rod.",
    "So 10 + 10 + 10 = 30."
   ],
-  "why": "Each 10 is one group, so counting in 10s adds all the groups.",
+  "why": "Each rod is one group of 10. Counting in 10s adds the rods.",
   "say": [
-   "One 10 for each group.",
-   "I count in 10s.",
+   "3 rods of 10.",
+   "Count in 10s.",
    "3 groups of 10 is 30."
   ],
   "answer": "10 + 10 + 10 = 30"
  },
  "wedo-2": {
-  "goal": "We find: 2 + 2 + 2 + 2 + 2 = .",
+  "goal": "We find: 2 + 2 + 2 + 2 + 2 = ?",
   "steps": [
-   "There are 5 groups of 2.",
-   "Draw a number line from 0. Make 5 jumps of 2.",
-   "Count in 2s: 2, 4, 6, 8, 10.",
+   "Draw 5 rings. Draw 2 dots in each ring.",
+   "Count in 2s under the rings: 2, 4, 6, 8. 1 more ring.",
    "So 2 + 2 + 2 + 2 + 2 = 10."
   ],
-  "why": "Each 2 is one group, so counting in 2s adds all the groups.",
+  "why": "Each 2 is one group. Counting in 2s adds the groups.",
   "say": [
-   "One 2 for each group.",
-   "I count in 2s.",
+   "5 groups of 2.",
+   "Count in 2s.",
    "5 groups of 2 is 10."
   ],
   "answer": "2 + 2 + 2 + 2 + 2 = 10"
  },
  "youdo-0": {
-  "goal": "We find: 2 + 2 + 2 + 2 = .",
+  "goal": "We find: 2 + 2 + 2 + 2 = ?",
   "steps": [
-   "There are 4 groups of 2.",
-   "Draw a number line from 0. Make 4 jumps of 2.",
-   "Count in 2s: 2, 4, 6, 8.",
+   "Draw 4 rings. Draw 2 dots in each ring.",
+   "Count in 2s under the rings: 2, 4, 6. 1 more ring.",
    "So 2 + 2 + 2 + 2 = 8."
   ],
-  "why": "Each 2 is one group, so counting in 2s adds all the groups.",
+  "why": "Each 2 is one group. Counting in 2s adds the groups.",
   "say": [
-   "One 2 for each group.",
-   "I count in 2s.",
+   "4 groups of 2.",
+   "Count in 2s.",
    "4 groups of 2 is 8."
   ],
   "answer": "2 + 2 + 2 + 2 = 8"
  },
  "youdo-1": {
-  "goal": "We find: 5 + 5 = .",
+  "goal": "We find: 5 + 5 = ?",
   "steps": [
-   "There are 2 groups of 5.",
-   "Draw a number line from 0. Make 2 jumps of 5.",
-   "Count in 5s: 5, 10.",
+   "Draw 2 rings. Draw 5 dots in each ring.",
+   "Write 5 under the first ring. 1 more ring.",
    "So 5 + 5 = 10."
   ],
-  "why": "Each 5 is one group, so counting in 5s adds all the groups.",
+  "why": "Each 5 is one group. Counting in 5s adds the groups.",
   "say": [
-   "One 5 for each group.",
-   "I count in 5s.",
+   "2 groups of 5.",
+   "Count in 5s.",
    "2 groups of 5 is 10."
   ],
   "answer": "5 + 5 = 10"
@@ -206,17 +200,16 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-3": {
-  "goal": "We find: 10 + 10 + 10 + 10 = .",
+  "goal": "We find: 10 + 10 + 10 + 10 = ?",
   "steps": [
-   "There are 4 groups of 10.",
-   "Draw a number line from 0. Make 4 jumps of 10.",
-   "Count in 10s: 10, 20, 30, 40.",
+   "Draw 4 ten rods. Each rod is 10.",
+   "Count in 10s under the rods: 10, 20, 30. 1 more rod.",
    "So 10 + 10 + 10 + 10 = 40."
   ],
-  "why": "Each 10 is one group, so counting in 10s adds all the groups.",
+  "why": "Each rod is one group of 10. Counting in 10s adds the rods.",
   "say": [
-   "One 10 for each group.",
-   "I count in 10s.",
+   "4 rods of 10.",
+   "Count in 10s.",
    "4 groups of 10 is 40."
   ],
   "answer": "10 + 10 + 10 + 10 = 40"
@@ -224,34 +217,68 @@
  "youdo-4": {
   "goal": "We find: the number sentence for the groups in the picture.",
   "steps": [
-   "There are 3 plates. Each plate has 5.",
+   "Count the plates: 3. Each plate has 5.",
    "Write one 5 for each plate: 5 + 5 + 5.",
-   "Count in 5s: 5, 10, 15.",
+   "Count in 5s under the rings: 5, 10. 1 more ring.",
    "So 5 + 5 + 5 = 15."
   ],
-  "why": "Each 5 is one plate, so counting in 5s adds all the plates.",
+  "why": "Each 5 is one plate. Counting in 5s adds the plates.",
   "say": [
    "One 5 for each plate.",
-   "3 groups of 5.",
-   "Count in 5s: 5, 10, 15."
+   "Count in 5s.",
+   "3 groups of 5 is 15."
   ],
   "answer": "5 + 5 + 5 = 15",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-7": {
-  "goal": "We find: how many in all in 7 groups of 5.",
+  "goal": "We find: 7 groups of 5 = ?",
   "steps": [
-   "There are 7 equal groups. Each group has 5.",
-   "Draw a number line from 0. Make 7 jumps of 5.",
-   "Count in 5s: 5, 10, 15, 20, 25, 30, 35.",
+   "Draw 7 rings. Draw 5 dots in each ring.",
+   "Count in 5s under the rings: 5, 10, 15, 20, 25, 30. 1 more ring.",
    "So 7 groups of 5 is 35 in all."
   ],
-  "why": "Each jump of 5 is one group, so 7 jumps count all 7 groups.",
+  "why": "Each ring is one group of 5. Counting in 5s adds the groups.",
   "say": [
-   "1 hand for each group.",
-   "I count in 5s.",
+   "7 rings of 5.",
+   "Count in 5s.",
    "7 groups of 5 is 35."
   ],
   "answer": "35 in all"
+ },
+ "wedo-3": {
+  "goal": "We decide: is Jassim right?",
+  "steps": [
+   "Write the number under each ring: 2, 3, 2, 2.",
+   "One ring has 3, not 2. They are not all the same.",
+   "Count all: 2 + 3 + 2 + 2 = 9. That is not 8.",
+   "So Jassim is wrong. Circle False."
+  ],
+  "why": "Equal groups have the same number in each group. One plate has 3.",
+  "say": [
+   "One plate has 3.",
+   "Not equal groups.",
+   "9 in all, not 8.",
+   "Circle False."
+  ],
+  "answer": "False. The groups are not equal. 2 + 3 + 2 + 2 = 9.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-6": {
+  "goal": "We decide: is Laith right?",
+  "steps": [
+   "Draw 10 + 10 on a number line from 0: 2 jumps of 10.",
+   "Draw 5 + 5 + 5 + 5 under it: 4 jumps of 5.",
+   "Both land on 20.",
+   "So Laith is right. Circle True."
+  ],
+  "why": "Different equal groups can make the same total.",
+  "say": [
+   "2 jumps of 10.",
+   "4 jumps of 5.",
+   "Both land on 20.",
+   "Circle True."
+  ],
+  "answer": "True. Both make 20."
  }
 }

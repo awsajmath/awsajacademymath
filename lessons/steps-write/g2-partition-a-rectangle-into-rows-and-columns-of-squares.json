@@ -2,16 +2,17 @@
  "pre-1": {
   "goal": "We find: 4 + 4 + 4 = ?",
   "steps": [
-   "Add three 4s.",
-   "Count in 4s, 3 times: 4, 8, 12.",
+   "Make 1 jump of 4 for each 4: 3 jumps from 0.",
+   "Count in 4s: 4, 8. 1 more jump.",
    "So 4 + 4 + 4 = 12."
   ],
-  "why": "3 groups of 4 is the same as 3 × 4, which is 12.",
+  "why": "Each 4 is one group. Counting in 4s adds the groups.",
   "say": [
    "3 groups of 4.",
-   "4, 8, 12."
+   "Count in 4s.",
+   "3 groups of 4 is 12."
   ],
-  "answer": "12"
+  "answer": "4 + 4 + 4 = 12"
  },
  "warm-0": {
   "goal": "We decide: which time the clock shows.",

@@ -272,5 +272,20 @@
    "16 ÷ 2 = 8."
   ],
   "answer": "16 ÷ 2 = 8. Each person gets 8 stickers."
+ },
+ "pre-1": {
+  "goal": "We decide: are the groups equal?",
+  "steps": [
+   "Draw 3 rings with 3, 3 and 2 dots.",
+   "One ring has 2, not 3. They are not all the same.",
+   "So the groups are not equal."
+  ],
+  "why": "Equal groups have the same number in each group.",
+  "say": [
+   "3, 3 and 2.",
+   "One ring has 2.",
+   "Not equal."
+  ],
+  "answer": "not equal"
  }
 }

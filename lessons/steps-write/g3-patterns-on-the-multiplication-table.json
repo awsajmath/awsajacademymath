@@ -156,5 +156,20 @@
    "14 is even."
   ],
   "answer": "14 is even."
+ },
+ "warm-1": {
+  "goal": "We find: 3 groups of 6 = ?",
+  "steps": [
+   "Draw 3 jumps of 6 from 0.",
+   "Count in 6s: 6, 12. 1 more jump.",
+   "So 3 groups of 6 = 18 dots."
+  ],
+  "why": "Each jump of 6 is one group. 3 jumps make 3 groups.",
+  "say": [
+   "3 groups of 6.",
+   "Count in 6s.",
+   "3 groups of 6 is 18."
+  ],
+  "answer": "3 groups of 6 = 18"
  }
 }

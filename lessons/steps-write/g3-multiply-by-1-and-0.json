@@ -167,16 +167,17 @@
   "steps": [
    "Count the plates: 6.",
    "There is 1 strawberry on each plate.",
-   "6 groups of 1 is 6.",
+   "Groups of 1: the total is the number of groups.",
    "So 6 × 1 = 6."
   ],
-  "why": "6 plates with 1 on each is 6 strawberries.",
+  "why": "Each plate has 1, so the total is the number of plates.",
   "say": [
-   "6 plates, 1 on each.",
-   "6 groups of 1.",
+   "6 plates.",
+   "1 on each plate.",
    "6 × 1 = 6."
   ],
-  "answer": "6 × 1 = 6."
+  "answer": "6 × 1 = 6.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "wedo-1": {
   "goal": "We find: a multiplication for the flowers.",
@@ -231,17 +232,18 @@
   "goal": "We find: a multiplication for the strawberries.",
   "steps": [
    "Count the plates: 5.",
-   "Count on 1 plate: 1 strawberry.",
-   "5 groups of 1 is 5.",
+   "There is 1 strawberry on each plate.",
+   "Groups of 1: the total is the number of groups.",
    "So 5 × 1 = 5."
   ],
-  "why": "5 plates with 1 on each is 5 strawberries.",
+  "why": "Each plate has 1, so the total is the number of plates.",
   "say": [
-   "5 plates, 1 on each.",
-   "5 groups of 1.",
+   "5 plates.",
+   "1 on each plate.",
    "5 × 1 = 5."
   ],
-  "answer": "5 × 1 = 5."
+  "answer": "5 × 1 = 5.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-1": {
   "goal": "We find: 3 × 1 = ?, 1 × 9 = ? and 7 × 0 = ?",

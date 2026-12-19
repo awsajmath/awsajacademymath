@@ -244,5 +244,21 @@
    "15 fourths is 3 3/4."
   ],
   "answer": "3/4 × 5 is 15/4 = 3 3/4 cups."
+ },
+ "pre-1": {
+  "goal": "We find: 2 + 2 + 2 is ? groups of 2.",
+  "steps": [
+   "Draw a jump of 2 for each 2.",
+   "Count the jumps. Each jump is one group of 2.",
+   "So write 3: 2 + 2 + 2 is 3 groups of 2."
+  ],
+  "why": "Each 2 is one group of 2. The number of 2s is the number of groups.",
+  "say": [
+   "One jump for each 2.",
+   "Count the jumps.",
+   "3 groups of 2."
+  ],
+  "answer": "3",
+  "note": "The card says \"lots of\"; the steps say \"groups of\" (the same idea)."
  }
 }
