@@ -1691,3 +1691,10 @@ Fixed the Fable design check (/tmp/review-subtract-2-digit-exchange/REPORT.md) i
 - Count 104 -> 105 (G1 14, G2 62, G3 23, G4 4, G5 2).
 - Checks: node --check; all 19,798 dumped one grade at a time with --pics to /tmp/subtract-2-digit-exchange-fix/ and diffed against /tmp/m4: 105 changed, all subtract-2-digit-exchange (104 steps or pictures, 1 untyped -> subtract-2-digit-exchange), no other type. Script checks clean (arithmetic, So rule, banned words, no leak, every picture draws).
 - Mockups: /mnt/project-files/l6-11-20/mockups/subtract-2-digit-exchange/ (after) and main-before/ (main's version), 15 problems.
+## position-direction: design check fixes (other account, 19 Dec)
+Fixed the Fable design check (/tmp/review-position-direction/REPORT.md) in the position-direction block of lessons/player/cpa_types.js only (local branch work/x20; new helpers inside the block: pdDialQ, pdClock, pdTurnRead; pdKey takes the card's words). Details in types/position-direction.md.
+- Fixed template faults T1-T16 and T18 as the report asks; T17 done another way ("quarter" in each part of the empty dial); T19 ruling: keep the card's "forwards / backwards".
+- Count 140 -> 146: all 5 missed fits claimed (6 problems).
+- Not this block's: iaClock draws hands through the numbers (identify-angles block): replaced in our block by pdClock; the block still calls iaTurnRead, iaDial, IA_Q, IA_LET, maM (unchanged).
+- Not done: route problems (new kind); track start square and dial hint length (recommendations).
+- Checks: node --check; all 19,798 dumped one grade at a time with --pics to /tmp/pdfix2/ and diffed against /tmp/m4: 106 changed, all position-direction (100 steps, 6 untyped -> position-direction), 0 other problems. Script checks: no em dash, no banned word, no he/she, no undefined/NaN, only the last step starts with So. 15 before/after mockups in /mnt/project-files/l6-11-20/mockups/position-direction/.

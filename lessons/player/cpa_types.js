@@ -14480,46 +14480,63 @@
 
   /* ---------------------------------------------------------------- position-direction: position, direction and turns (K-G3)
      Kinds: word ("The star is the square. Circle the word. above below", "The heart is to the of the square. left right",
-     "Circle the word. The cat is below behind the table.", Warm-up/Check "Is the cat on or under the table?"), draw ("Draw a
-     circle below the square."), find ("Circle the animal to the right of the frog. dog cat", "Circle the animal between the cat
-     and the frog.", "Circle 2 words. The car is between the and the ."), hop ("Move the star 3 squares to the right. Draw it.",
-     "The counter faces left. It moves 3 squares forwards. Draw a dot where it stops."), count ("The car moves to the dot.
-     Circle the word. Write the squares. forwards backwards", "The counter moves to the star. Complete the moves."), turn (the
-     card's own dial: "Circle the turn. quarter turn half turn", "Circle the direction of the turn."; the minute hand from 12;
-     from up to down, from N to E), after ("The arrow faces N. It makes a half turn clockwise. Circle where it faces now.",
-     "The arrow makes a half turn. Draw the end arrow."), turn-word ("A left turn is the same as a quarter turn ...") and
-     pattern ("Draw the next shape. The arrow makes a turn clockwise each time.").
-     Only in the lessons on position, movement and turns (any lesson for a Warm-up turn read from the card's own dial).
-     Left out: claims (True or False, says, Always, sometimes or never, Explain), Which/Who questions, routes (Trace the route,
-     Draw the route), coloring towers, "the same turn as" picks, "Circle the shape that comes next" and bare lines with no
-     words to read ("Circle the word.", "Complete the sentence.").
-     Make it: toys on the table, a counter hopped on a paper track, a pencil turned on a paper circle, N E S W cards.
-     See it: a key of the position words around the given thing, a track with the first hop, a forwards / backwards key,
-     the dial with the 4 quarters (start and end arrows when the card has them), clockwise and counterclockwise arrows,
-     the clock face. No step and no picture shows the answer (the word, the square where it stops, the turn, the end arrow). */
+     "Circle the word. The cat is below behind the table.", Warm-up/Check "Is the cat on or under the table?", "Which shape is
+     above the circle?"), draw ("Draw a circle below the square."), find ("Circle the animal to the right of the frog. dog cat",
+     "Circle the animal between the cat and the frog.", "Circle 2 words. The car is between the and the ."), hop ("Move the star
+     3 squares to the right. Draw it.", "The counter faces left. It moves 3 squares forwards. Draw a dot where it stops.", "The
+     car moves 4 squares backwards. Which square does it stop on?"), page ("The counter faces down. It moves 1 square forwards.
+     Which way does it go on the page?"), count ("The car moves to the dot. Circle the word. Write the squares. forwards
+     backwards", "The counter moves to the star. Complete the moves."), turn (the card's own dial: "Circle the turn. quarter
+     turn half turn", "Circle the direction of the turn."; the minute hand from 12; from up to down, from N to E; "Which way
+     did the lollipop turn? Complete the sentence."), after ("The arrow faces N. It makes a half turn clockwise. Circle where
+     it faces now.", "The arrow makes a half turn. Draw the end arrow."), turn-word ("A left turn is the same as a quarter
+     turn ...") and pattern ("Draw the next shape. The arrow makes a turn clockwise each time.", "The triangles turn. The
+     arrows turn.", a bare "Circle the turn." under a row of turned shapes).
+     Only in the lessons on position, movement and turns (any lesson for a Warm-up turn read from the card's own dial or a
+     Warm-up "Which shape is above the circle?").
+     Left out: claims (True or False, says, Always, sometimes or never, Explain), other Which/Who questions, routes (Trace the
+     route, Draw the route), coloring towers, "the same turn as" picks, "Circle the shape that comes next" and bare lines with
+     no words to read ("Circle the word.", "Complete the sentence.").
+     Make it: toys held higher or lower, toys in a row, a counter hopped on a paper track, a pencil turned on a paper circle
+     or a paper clock, N E S W cards.
+     See it: a key with only the card's position words around the given thing (on touches it, behind is half hidden), a track
+     with the first hop, a forwards / backwards key, the dial with the 4 quarters (start and end arrows when the card has
+     them; "quarter" in each part when it has not), clockwise and counterclockwise arrows, the clock face. No step and no
+     picture shows the answer (the word, the square where it stops, the turn, the end arrow).
+     Helpers from identify-angles (iaTurnRead, iaDial, IA_Q, IA_LET) are only called; pdTurnRead and pdClock are this block's
+     own versions (a looser dial reader, clock hands that stop short of the numbers). */
   const PD_DEF = { above: 'Above means higher up.', below: 'Below means lower down.', under: 'Under means lower down, below it.', on: 'On means on top, touching it.',
-    behind: 'Behind means at the back, partly hidden.', left: 'Left is the side of your left hand.', right: 'Right is the side of your right hand.', between: 'Between means in the middle, with one thing on each side.' };
+    behind: 'Behind means at the back, partly hidden.', left: 'Left is the side of your L hand.', right: 'Right is the side of your right hand.', between: 'Between means in the middle, with one thing on each side.' };
   const PD_OPP = { up: 'down', down: 'up', left: 'right', right: 'left' };
   const PD_UD = ['up', 'right', 'down', 'left'];
   const pdS = n => n === 1 ? '' : 's';
-  // a key of the position words around the given thing: axis 'v' (above / below) or 'h' (left / right)
-  function pdKey(axis, ref) {
-    const lab = String(ref).slice(0, 14), bw = Math.max(110, lab.length * 15 + 30);
+  // a key of the position words around the given thing: axis 'v' (up and down) or 'h' (left / right). words: the card's own
+  // choices; only their zones are drawn (on touches the box, behind is half hidden behind it). No words: above and below.
+  function pdKey(axis, ref, words) {
+    const lab = String(ref).slice(0, 14), bw = Math.max(130, lab.length * 17 + 36), bh = 72;
+    const has = k => (words && words.length ? words : ['above', 'below']).includes(k);
     let s = defs;
-    const zone = (x, y, w, h, word, col) => `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="12" fill="#FFF8E1" stroke="${col}" stroke-width="2.4" stroke-dasharray="8 6"/>` + txt(x + w / 2, y + h / 2, word, { size: 26, fill: '#6E4300' });
+    const zone = (x, y, w, h, word, tx, ty) => `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="12" fill="#FFF8E1" stroke="${GOLD}" stroke-width="2.6" stroke-dasharray="8 6"/>` + txt(tx == null ? x + w / 2 : tx, ty == null ? y + h / 2 : ty, word, { size: 28, fill: '#6E4300' });
+    const box = (x, y) => `<rect x="${x}" y="${y}" width="${bw}" height="${bh}" rx="10" fill="#E8F0FB" stroke="${BLUE}" stroke-width="3"/>` + txt(x + bw / 2, y + bh / 2, lab, { size: 26, fill: BLUE });
     if (axis === 'v') {
-      const W = Math.max(320, bw + 120), cx = W / 2;
-      s += zone(cx - 110, 12, 220, 70, 'above', GOLD) + zone(cx - 110, 218, 220, 70, 'below', GOLD);
-      s += `<rect x="${cx - bw / 2}" y="118" width="${bw}" height="64" rx="10" fill="#E8F0FB" stroke="${BLUE}" stroke-width="3"/>` + txt(cx, 151, lab, { size: 24, fill: BLUE });
-      s += arrow(cx, 114, cx, 88) + arrow(cx, 186, cx, 212);
-      return svg(W, 300, s);
+      const beh = has('behind'), top = has('above') ? 'above' : has('on') ? 'on' : null, bot = has('below') ? 'below' : has('under') ? 'under' : null;
+      const zw = Math.max(240, bw + 40), W = Math.max(zw + 40, beh ? bw + 400 : 0), cx = W / 2, y = 14;
+      let by;
+      if (top === 'above') { by = y + 76 + 40; s += zone(cx - zw / 2, y, zw, 76, 'above') + arrow(cx, by - 4, cx, y + 82); }
+      else if (top === 'on') { by = y + 70; s += zone(cx - zw / 2, y, zw, 70, 'on'); }
+      else by = y + 6;
+      if (beh) s += zone(cx + 10, by - 16, bw / 2 + 180, bh + 32, 'behind', cx + bw / 2 + 95, by + bh / 2);
+      s += box(cx - bw / 2, by);
+      let H = by + bh + 16;
+      if (bot) { const zy = by + bh + 40; s += arrow(cx, by + bh + 4, cx, zy - 6) + zone(cx - zw / 2, zy, zw, 76, bot); H = zy + 76 + 14; }
+      return svg(W, H, s);
     }
-    const W = bw + 2 * 190, cx = W / 2;
-    s += zone(10, 40, 150, 70, '← left', GOLD) + zone(W - 160, 40, 150, 70, 'right →', GOLD);
-    s += `<rect x="${cx - bw / 2}" y="43" width="${bw}" height="64" rx="10" fill="#E8F0FB" stroke="${BLUE}" stroke-width="3"/>` + txt(cx, 76, lab, { size: 24, fill: BLUE });
-    return svg(W, 150, s);
+    const zw = 180, W = bw + 2 * (zw + 36), cx = W / 2;
+    s += zone(12, 14, zw, 80, '← left') + zone(W - 12 - zw, 14, zw, 80, 'right →');
+    s += box(cx - bw / 2, 18);
+    return svg(W, 112, s);
   }
-  // a track with a red counter and the first hop (gold, numbered 1) the way dir goes; o.label: the word at the end
+  // a track with a red counter and the first hop (gold, numbered 1) the way dir goes
   function pdTrack(dir) {
     const c = 60, n = 5, horiz = dir === 'left' || dir === 'right';
     const st = dir === 'right' || dir === 'down' ? 0 : n - 1, nx = st + (dir === 'right' || dir === 'down' ? 1 : -1);
@@ -14537,30 +14554,77 @@
   }
   // forwards / backwards: a counter with a pointer the way it faces (face 0 up .. 3 left); face null: two counters, one facing right, one facing left
   function pdFace(face) {
-    const one = (cx, cy, f) => { const t = f * 90 * Math.PI / 180, ux = Math.sin(t), uy = -Math.cos(t), px = -uy, py = ux;
-      let s = `<circle cx="${cx}" cy="${cy}" r="24" fill="${RED}" stroke="${INK}" stroke-width="2"/>`;
-      s += `<polygon points="${(cx + ux * 18).toFixed(1)},${(cy + uy * 18).toFixed(1)} ${(cx - ux * 6 + px * 11).toFixed(1)},${(cy - uy * 6 + py * 11).toFixed(1)} ${(cx - ux * 6 - px * 11).toFixed(1)},${(cy - uy * 6 - py * 11).toFixed(1)}" fill="#fff"/>`;
-      s += `<path d="M${(cx + ux * 32).toFixed(1)} ${(cy + uy * 32).toFixed(1)}L${(cx + ux * 92).toFixed(1)} ${(cy + uy * 92).toFixed(1)}" stroke="${GOLD}" stroke-width="5" marker-end="url(#cpaAh)"/>`;
-      s += `<path d="M${(cx - ux * 32).toFixed(1)} ${(cy - uy * 32).toFixed(1)}L${(cx - ux * 92).toFixed(1)} ${(cy - uy * 92).toFixed(1)}" stroke="${MUTE}" stroke-width="5" marker-end="url(#pdAhG)"/>`;
-      const lf = [cx + ux * 112 + (f % 2 ? 0 : 0), cy + uy * 112], lb = [cx - ux * 112, cy - uy * 112];
-      s += txt(lf[0], f % 2 ? lf[1] + 34 : lf[1], 'forwards', { size: 20, fill: '#6E4300' }) + txt(lb[0], f % 2 ? lb[1] + 34 : lb[1], 'backwards', { size: 20, fill: '#5F6B7A' });
+    const one = (cx, cy, f) => { const t = f * Math.PI / 2, ux = Math.round(Math.sin(t)), uy = Math.round(-Math.cos(t)), px = -uy, py = ux;
+      const p = (k, j) => `${cx + ux * k + px * j},${cy + uy * k + py * j}`;
+      let s = `<circle cx="${cx}" cy="${cy}" r="30" fill="${RED}" stroke="${INK}" stroke-width="2.4"/>`;
+      s += `<polygon points="${p(22, 0)} ${p(-8, 14)} ${p(-8, -14)}" fill="#fff"/>`;
+      s += `<path d="M${cx + ux * 40} ${cy + uy * 40}L${cx + ux * 150} ${cy + uy * 150}" stroke="${GOLD}" stroke-width="6" marker-end="url(#cpaAh)"/>`;
+      s += `<path d="M${cx - ux * 40} ${cy - uy * 40}L${cx - ux * 150} ${cy - uy * 150}" stroke="${MUTE}" stroke-width="6" marker-end="url(#pdAhG)"/>`;
+      if (f % 2) s += txt(cx + ux * 104, cy + 46, 'forwards', { size: 26, fill: '#6E4300' }) + txt(cx - ux * 104, cy + 46, 'backwards', { size: 26, fill: '#5F6B7A' });
+      else s += txt(cx, cy + uy * 176, 'forwards', { size: 26, fill: '#6E4300' }) + txt(cx, cy - uy * 176, 'backwards', { size: 26, fill: '#5F6B7A' });
       return s; };
     const g = `<defs><marker id="pdAhG" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="${MUTE}"/></marker></defs>`;
-    if (face == null) return svg(560, 226, defs + g + one(280, 44, 1) + one(280, 168, 3));
-    return face % 2 ? svg(560, 110, defs + g + one(280, 40, face)) : svg(300, 300, defs + g + one(150, 150, face));
+    if (face == null) return svg(560, 240, defs + g + one(280, 44, 1) + one(280, 168, 3));
+    return face % 2 ? svg(560, 116, defs + g + one(280, 44, face)) : svg(320, 400, defs + g + one(160, 200, face));
   }
-  // clockwise (gold, the way clock hands go) and counterclockwise (blue) round a small clock face
+  // clockwise (gold, the way clock hands go) and counterclockwise (blue) round a small clock face, the words under each side
   function pdCw() {
-    const cx = 200, cy = 150, R = 78, P = (t, r) => [(cx + r * Math.sin(t * Math.PI / 180)).toFixed(1), (cy - r * Math.cos(t * Math.PI / 180)).toFixed(1)];
+    const cx = 280, cy = 120, R = 80, P = (t, r) => [(cx + r * Math.sin(t * Math.PI / 180)).toFixed(1), (cy - r * Math.cos(t * Math.PI / 180)).toFixed(1)];
     let s = defs + `<defs><marker id="pdAhB" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="${BLUE}"/></marker></defs>`;
     s += `<circle cx="${cx}" cy="${cy}" r="${R}" fill="#fff" stroke="${INK}" stroke-width="3"/>`;
     [[12, 0], [3, 90], [6, 180], [9, 270]].forEach(([n, t]) => { const p = P(t, R - 20); s += txt(p[0], p[1], n, { size: 20 }); });
-    s += `<line x1="${cx}" y1="${cy}" x2="${cx}" y2="${cy - R + 34}" stroke="${INK}" stroke-width="5" stroke-linecap="round"/><circle cx="${cx}" cy="${cy}" r="5" fill="${INK}"/>`;
-    const a = P(20, R + 16), b = P(100, R + 16), c = P(-20, R + 16), d = P(-100, R + 16);
-    s += `<path d="M${a[0]} ${a[1]}A${R + 16} ${R + 16} 0 0 1 ${b[0]} ${b[1]}" fill="none" stroke="${GOLD}" stroke-width="5" marker-end="url(#cpaAh)"/>`;
-    s += `<path d="M${c[0]} ${c[1]}A${R + 16} ${R + 16} 0 0 0 ${d[0]} ${d[1]}" fill="none" stroke="${BLUE}" stroke-width="5" marker-end="url(#pdAhB)"/>`;
-    s += txt(cx + R + 30, cy + 62, 'clockwise', { size: 20, fill: '#6E4300', anchor: 'start' }) + txt(cx - R - 30, cy + 62, 'counter-', { size: 20, fill: BLUE, anchor: 'end' }) + txt(cx - R - 30, cy + 86, 'clockwise', { size: 20, fill: BLUE, anchor: 'end' });
-    return svg(400, 260, s);
+    s += `<line x1="${cx}" y1="${cy}" x2="${cx}" y2="${cy - R + 36}" stroke="${INK}" stroke-width="5" stroke-linecap="round"/><circle cx="${cx}" cy="${cy}" r="5" fill="${INK}"/>`;
+    const a = P(20, R + 18), b = P(100, R + 18), c = P(-20, R + 18), d = P(-100, R + 18);
+    s += `<path d="M${a[0]} ${a[1]}A${R + 18} ${R + 18} 0 0 1 ${b[0]} ${b[1]}" fill="none" stroke="${GOLD}" stroke-width="6" marker-end="url(#cpaAh)"/>`;
+    s += `<path d="M${c[0]} ${c[1]}A${R + 18} ${R + 18} 0 0 0 ${d[0]} ${d[1]}" fill="none" stroke="${BLUE}" stroke-width="6" marker-end="url(#pdAhB)"/>`;
+    s += txt(cx + 150, cy + R + 40, 'clockwise', { size: 24, fill: '#6E4300' }) + txt(cx - 150, cy + R + 40, 'counterclockwise', { size: 24, fill: BLUE });
+    return svg(560, cy + R + 62, s);
+  }
+  // the circle cut into 4 quarters with "quarter" in each part (when the card shows no dial to read)
+  function pdDialQ() {
+    const cx = 150, cy = 150, R = 112, P = (t, r) => [(cx + r * Math.sin(t * Math.PI / 180)).toFixed(1), (cy - r * Math.cos(t * Math.PI / 180)).toFixed(1)];
+    let s = `<circle cx="${cx}" cy="${cy}" r="${R}" fill="#fff" stroke="#9aa3ad" stroke-width="3"/>`;
+    s += `<path d="M${cx} ${cy - R}V${cy + R}M${cx - R} ${cy}H${cx + R}" stroke="${MUTE}" stroke-width="2.4" stroke-dasharray="7 5"/>`;
+    for (let i = 0; i < 4; i++) { const m = P(i * 90 + 45, R * .6); s += txt(m[0], m[1], 'quarter', { size: 20, fill: BLUE, w: 600 }); }
+    s += `<circle cx="${cx}" cy="${cy}" r="6" fill="${INK}"/>`;
+    return svg(300, 300, s);
+  }
+  // a clock face: the minute hand at 12 (gray) and at h (red), the part between shaded; the hands and the shading stop short of the numbers
+  function pdClock(h) {
+    const cx = 140, cy = 140, R = 110, P = (t, r) => [(cx + r * Math.sin(t * Math.PI / 180)).toFixed(1), (cy - r * Math.cos(t * Math.PI / 180)).toFixed(1)];
+    let s = `<circle cx="${cx}" cy="${cy}" r="${R}" fill="#fff" stroke="${INK}" stroke-width="4"/>`;
+    const r = R - 44, e = P(h * 30, r); s += `<path d="M${cx} ${cy}L${cx} ${cy - r}A${r} ${r} 0 ${h > 6 ? 1 : 0} 1 ${e[0]} ${e[1]}Z" fill="#FFF6DA" stroke="${GOLD}" stroke-width="2.4"/>`;
+    for (let n = 1; n <= 12; n++) { const p = P(n * 30, R - 20); s += txt(p[0], p[1], n, { size: 22, w: n % 3 ? 500 : 800 }); }
+    const a = P(0, R - 56), b = P(h * 30, R - 56);
+    s += `<line x1="${cx}" y1="${cy}" x2="${a[0]}" y2="${a[1]}" stroke="#8a929b" stroke-width="7" stroke-linecap="round"/><line x1="${cx}" y1="${cy}" x2="${b[0]}" y2="${b[1]}" stroke="${RED}" stroke-width="7" stroke-linecap="round"/><circle cx="${cx}" cy="${cy}" r="7" fill="${INK}"/>`;
+    return svg(280, 280, s);
+  }
+  // the card's own dial -> {start, end, q}: identify-angles' reader first; if it gives up, the same read with the blue head's
+  // tip taken as its point farthest from the end of the blue path (a wide head can put a back corner farther out)
+  function pdTurnRead(el) {
+    const r = iaTurnRead(el); if (r || !el || !el.querySelectorAll) return r;
+    const svgs = [...el.querySelectorAll('svg')].filter(x => !(x.parentElement && x.parentElement.closest && x.parentElement.closest('svg')) && !(x.closest && x.closest('.answer, .cpa-pill, .ps-layer, .cpa-chips')));
+    if (svgs.length !== 1) return null;
+    const S = svgs[0]; if (S.querySelector('svg, text, line, path, rect, [transform]')) return null;
+    const big = [...S.querySelectorAll('circle')].filter(c => +c.getAttribute('r') > 40); if (big.length !== 1) return null;
+    const cx = +big[0].getAttribute('cx'), cy = +big[0].getAttribute('cy'), R = +big[0].getAttribute('r');
+    const ang = p => maM(Math.atan2(p[0] - cx, -(p[1] - cy)) * 180 / Math.PI);
+    const pts = e => { const n = String(e.getAttribute('points') || '').trim().split(/[\s,]+/).map(Number); const v = []; for (let i = 0; i + 1 < n.length; i += 2) v.push([n[i], n[i + 1]]); return v; };
+    const polys = [...S.querySelectorAll('polygon')], col = e => String(e.getAttribute('fill') || '').toLowerCase();
+    const gray = polys.filter(e => col(e) === '#d9dde2'), red = polys.filter(e => col(e) === '#d62828'), head = polys.filter(e => col(e) === '#2f6fd1');
+    const lines = [...S.querySelectorAll('polyline')];
+    if (gray.length !== 1 || red.length !== 1 || head.length !== 1 || lines.length !== 1 || polys.length !== 3) return null;
+    const far = (e, o) => { const v = pts(e); return v.reduce((m, p) => Math.hypot(p[0] - o[0], p[1] - o[1]) > Math.hypot(m[0] - o[0], m[1] - o[1]) ? p : m, v[0]); };
+    const q4 = a => { const k = Math.round(a / 90) % 4; return Math.abs(maM(a - k * 90 + 180) - 180) <= 6 ? k : -1; };
+    const st = q4(ang(far(gray[0], [cx, cy]))), en = q4(ang(far(red[0], [cx, cy]))); if (st < 0 || en < 0) return null;
+    const pl0 = pts(lines[0]); if (pl0.length < 3) return null;
+    const pl = pl0.concat([far(head[0], pl0[pl0.length - 1])]);
+    if (pl.some(p => Math.abs(Math.hypot(p[0] - cx, p[1] - cy) - R) > R * .25)) return null;
+    let cum = 0; for (let i = 1; i < pl.length; i++) cum += maM(ang(pl[i]) - ang(pl[i - 1]) + 180) - 180;
+    if (Math.abs(maM(ang(pl[0]) - st * 90 + 180) - 180) > 8) return null;
+    const sg = Math.sign(cum), q = sg > 0 ? (en - st + 4) % 4 || 4 : (st - en + 4) % 4 || 4;
+    if (!sg || Math.abs(Math.abs(cum) - q * 90) > 22) return null;
+    return { start: st, end: en, q: sg * q };
   }
   T.push({ id: 'position-direction', match(t, ctx) {
     ctx = ctx || {};
@@ -14570,39 +14634,53 @@
     const inL = /describe-position|describe-turns|describe-movement|language-of-position|shape-patterns-with-turns|turns-and-angles|understand-angles-as-turns/.test(L);
     let w = (ctx.el ? cmdWords(ctx.el) : t) || t;
     w = w.replace(/^[^\w★“]*/, '').replace(/^[★\s]+/, '').replace(/_+/g, ' ').replace(/\s+([.,?:])/g, '$1').replace(/\s+/g, ' ').trim();
+    let mw, who2 = null;
+    if (inL && (mw = /^Which way did the ([a-z]+) turn\? (Complete the sentence\.(?: [a-z-]+)+)$/.exec(w))) { who2 = mw[1]; w = mw[2]; }   // the turn sentence, the thing named
     if (/\b(True|False|Explain|says?|Always|always|sometimes|never|Who|wrong|Yes|No|Trace|route|Color|colou?r|own pattern|another turn|comes next|all the turns|clock that shows|tower)\b|[“”]/.test(w)) return null;
-    if (/^Which\b|\bWhich (way|arrow|shape|turn|angle|square)\b/.test(w)) return null;
+    const Up = s => s[0].toUpperCase() + s.slice(1);
+    // ---- Warm-up in any lesson: Which shape is above the circle?
+    if (quick && (mw = /^Which (shape|thing|animal) is (above|below|under) the ([a-z]+)\?$/.exec(w))) {
+      const [, kd, wd, Yq] = mw;
+      return { type: 'position-direction', kind: 'word', make: [], see: [{ text: `Find the ${Yq}. ${PD_DEF[wd]} Look at the ${kd} ${wd === 'above' ? 'higher up than' : 'lower down than'} the ${Yq}.`, pic: () => pdKey('v', Yq, [wd]) }] };
+    }
+    const stopQ = inL && /^The [a-z]+ moves \d+ squares? (?:forwards|backwards)\. Which square does it stop on\?(?: [a-d]\) \d+)+$/.test(w);
+    const pageQ = inL && /^The (counter|token) faces (up|down|left|right)\. It moves (\d+) squares? (forwards|backwards)\. Which way does it go on the page\?(?: [a-d]\) (?:up|down|left|right))+$/.exec(w);
+    if (!stopQ && !pageQ && /^Which\b|\bWhich (way|arrow|shape|turn|angle|square)\b/.test(w)) return null;
     const ret = (kind, make, see) => {
       if (!see.length || see.some(x => !x || /undefined|NaN/.test(x.text)) || make.some(x => /undefined|NaN/.test(x.text))) return null;
       return quick ? { type: 'position-direction', kind, make: [], see: [see[0]] } : { type: 'position-direction', kind, make, see }; };
-    const Up = s => s[0].toUpperCase() + s.slice(1);
     const N = '([a-z]+(?: [a-z]+)?)';
     let m;
     // ---- a turn read from the card's own dial (any lesson for a Warm-up or Check question)
-    const D = iaTurnRead(ctx.el);
+    const D = pdTurnRead(ctx.el);
     const TW = '(?:quarter|half|three-quarter|full)(?: turn)?(?: (?:clockwise|counterclockwise))?';
     const sizeQ = new RegExp(`^(?:(?:Look at the start and the end\\. |The arrow turns all the way round\\. )?Circle the (?:size of the )?turn\\.(?: It is a turn\\.)?|(?:The arrow turns\\. )?What turn is it\\?|Is it a quarter turn or a half turn\\?|Quarter, half or full turn\\?|Complete the sentence\\.(?: Circle the turn\\.)? This is a)(?: (?:[a-d]\\) )?${TW})*(?: ?\\.)?$`);
     const dirQ = /^(?:Circle the direction of the turn\.(?: clockwise counterclockwise)?|Circle the way it turns\.|Is it a turn clockwise or counterclockwise\?)$/;
     const bothQ = new RegExp(`^Complete the sentence\\.((?: ${TW}){2,4})$`);
-    if ((sizeQ.test(w) || dirQ.test(w) || bothQ.test(w)) && (inL || (quick && D))) {
+    const patL = /shape-patterns-with-turns/.test(L);
+    if ((sizeQ.test(w) || dirQ.test(w) || bothQ.test(w)) && (inL || (quick && D)) && !(patL && !D)) {
       const isDir = dirQ.test(w), both = bothQ.test(w) && /clockwise/.test(w);
-      const ask = isDir ? 'the direction of the turn' : both ? 'the size and the direction of the turn' : 'the turn';
       const so = /Complete the sentence/.test(w) ? 'So complete the sentence.' : /Is it|Quarter, half/.test(w) ? 'So say the turn.' : isDir ? 'So circle the direction.' : 'So circle the turn.';
-      const make = [{ text: 'Fold a paper circle in half, then in half again. Open it: 4 quarters. Each quarter is a quarter turn.' },
-        { text: 'Put a pencil on the circle like the arrow at the start. Turn it to the end, one quarter at a time.' }];
+      const cwStep = q => ({ text: `Clockwise is the way clock hands go. Counterclockwise is the other way. ${q}`, pic: () => pdCw() });
       if (D) {
+        const one = Math.abs(D.q) === 1, same = D.start === D.end;
+        const make = [{ text: 'Fold a paper circle in half, then in half again. Open it: 4 quarters. Each quarter is a quarter turn.' },
+          { text: `Put a pencil on the circle like the arrow at the start. Turn it to the end${one ? '' : ', one quarter at a time'}.` }];
         const pic = () => iaDial({ start: D.start, end: D.end, path: D.q });
-        const see = [{ text: 'The gray arrow is the start. The red arrow is the end. The dashed lines cut the circle into 4 quarters.', pic }];
+        const see = [{ text: same ? 'The arrow starts and ends pointing the same way. The dashed lines cut the circle into 4 quarters.' : 'The gray arrow is the start. The red arrow is the end. The dashed lines cut the circle into 4 quarters.', pic }];
         if (!isDir) see.push({ text: 'Follow the blue arrow from the start to the end. Count the quarters it goes round.' });
-        if (isDir || both) see.push({ text: 'Clockwise is the way clock hands go. Counterclockwise is the other way. Which way does the blue arrow go?', pic: () => pdCw() });
+        if (isDir || both) see.push(cwStep('Which way does the blue arrow go?'));
         see.push({ text: so });
         if (quick) return ret('turn', [], [{ text: isDir ? 'Follow the blue arrow from the gray arrow to the red arrow. Is that the way clock hands go, or the other way?' : 'Start at the gray arrow. Follow the blue arrow to the red arrow. Count the quarters it goes round.', pic }]);
         return ret('turn', make, see);
       }
       if (quick) return null;
-      const see = [{ text: 'Look at the start and the end of the turn. The dashed lines cut a full turn into 4 quarter turns.', pic: () => iaDial({}) }];
-      if (!isDir) see.push({ text: 'Turn your pencil from the start to the end, one quarter turn at a time. Count the quarter turns.' });
-      if (isDir || both) see.push({ text: 'Clockwise is the way clock hands go. Counterclockwise is the other way. Which way does it turn?', pic: () => pdCw() });
+      const th = who2 || 'arrow';
+      const make = who2 ? [{ text: `Put a paper ${th} on a paper clock, pointing like the ${th} before the turn.` }, { text: `Turn it to match the ${th} after the turn. Did it go the way clock hands go?` }]
+        : [{ text: 'Fold a paper circle in half, then in half again. Open it: 4 quarters. Each quarter is a quarter turn.' }, { text: 'Put a pencil on the circle like the arrow at the start. Turn it to the end, one quarter at a time.' }];
+      const see = [{ text: who2 ? `Look at the ${th} before and after the turn. Each part of the circle is a quarter turn.` : 'Look at the start and the end of the turn. Each part of the circle is a quarter turn.', pic: () => pdDialQ() }];
+      if (!isDir) see.push({ text: who2 ? `Lay a pencil like the ${th} before. Turn it to match the ${th} after, one quarter turn at a time. Count the quarter turns.` : 'Turn your pencil from the start to the end, one quarter turn at a time. Count the quarter turns.' });
+      if (isDir || both) see.push(cwStep(who2 ? 'Which way did the pencil turn?' : 'Which way does it turn?'));
       see.push({ text: so });
       return ret('turn', make, see);
     }
@@ -14610,24 +14688,24 @@
     // ---- the minute hand turns from 12
     if ((m = /^The minute hand turns from 12 to (3|6|9)(, clockwise)?\. Circle the turn\.((?: [a-d]\) (?:quarter|half|three-quarter|full) turn(?: clockwise| counterclockwise)?)+)$/.exec(w))) {
       const h = +m[1], dirs = /clockwise/.test(m[3]);
-      const see = [{ text: `The minute hand starts at 12 and stops at ${h}. The clock has 4 quarters: 12 to 3, 3 to 6, 6 to 9 and 9 to 12.`, pic: () => iaClock(h) },
+      const see = [{ text: `The minute hand starts at 12 and stops at ${h}. The clock has 4 quarters: 12 to 3, 3 to 6, 6 to 9 and 9 to 12.`, pic: () => pdClock(h) },
         { text: 'Count the quarters the hand turns.' }];
-      if (dirs) see.push({ text: 'Clock hands always turn clockwise.' });
+      if (dirs) see.push({ text: 'Which way do clock hands turn?' });
       see.push({ text: 'So circle the turn.' });
-      return ret('turn', [{ text: 'Use a clock with hands that move. Put the minute hand on 12.' }, { text: `Turn it to ${h}, a quarter of the clock at a time. Count the quarters.` }], see);
+      return ret('turn', [{ text: 'Use a clock with hands that move. Put the minute hand on 12.' }, { text: h === 3 ? 'Turn it to 3. Count the quarters.' : `Turn it to ${h}, a quarter of the clock at a time. Count the quarters.` }], see);
     }
     // ---- from one way to another: up to down, N to E
     const DW = '(up|down|left|right|N|E|S|W)', dI = s => s.length === 1 ? IA_LET.indexOf(s) : PD_UD.indexOf(s);
     if ((m = new RegExp(`^The arrow turns (clockwise )?from ${DW} to ${DW}\\. (?:Quarter, half or full turn\\?|Is it a quarter turn or a half turn\\?|Circle the turn\\.((?: [a-d]\\) (?:quarter|half|three-quarter|full) turn(?: clockwise| counterclockwise)?)+))$`).exec(w))) {
       const st = dI(m[2]), en = dI(m[3]); if (st < 0 || en < 0 || st === en || (m[2].length === 1) !== (m[3].length === 1)) return null;
-      const let_ = m[2].length === 1, dirs = /clockwise/.test(m[4] || '');
+      const let_ = m[2].length === 1, dirs = /clockwise/.test(m[4] || ''), d = (en - st + 4) % 4, half = d === 2, q = m[1] ? d : Math.min(d, 4 - d);
       const pic = () => iaDial({ letters: let_, start: st, end: en });
       const see = [{ text: `The gray arrow points ${m[2]}: the start. The red arrow points ${m[3]}: the end.${m[1] ? ' It turns clockwise, the way clock hands go.' : ''}`, pic },
-        { text: m[1] ? 'Go round the circle clockwise from the start to the end. Count the quarters.' : 'Go round the circle the short way from the start to the end. Count the quarters.' }];
+        { text: m[1] ? 'Go round the circle clockwise from the start to the end. Count the quarters.' : half ? 'Go round the circle from the start to the end. Count the quarters.' : 'Go round the circle the short way from the start to the end. Count the quarters.' }];
       if (dirs) see.push({ text: 'Which way did you go: the way clock hands go (clockwise), or the other way?', pic: () => pdCw() });
       see.push({ text: m[4] ? 'So circle the turn.' : 'So say the turn.' });
       if (quick) return ret('turn', [], [{ text: `${see[0].text} ${see[1].text}`, pic }]);
-      return ret('turn', [{ text: 'Fold a paper circle into 4 quarters. Put a pencil on it like the gray arrow.' }, { text: 'Turn the pencil to the red arrow, one quarter at a time. Count.' }], see);
+      return ret('turn', [{ text: 'Fold a paper circle into 4 quarters. Put a pencil on it like the gray arrow.' }, { text: q === 1 ? 'Turn the pencil to the red arrow. Count the quarters.' : 'Turn the pencil to the red arrow, one quarter at a time. Count.' }], see);
     }
     // ---- faces or points one way, makes a turn: where now?
     const TURN = '(?:does|makes|turns) a (quarter|half|three-quarter|full) turn( clockwise| counterclockwise)?';
@@ -14641,14 +14719,18 @@
       const cw = lr ? (lr === 'right' ? 1 : -1) : way === 'clockwise' ? 1 : way === 'counterclockwise' ? -1 : 0;
       const let_ = dir.length === 1, thing = who.toLowerCase().startsWith('the ') ? who.toLowerCase() : who;
       const pic = () => iaDial({ letters: let_, start: st, startCol: 'red', ring: let_ ? st : undefined, hint: q === 4 ? 0 : (cw || 1) });
-      const how = lr ? `A ${lr} turn is a quarter turn ${lr === 'right' ? 'clockwise, the way clock hands go' : 'counterclockwise, the other way from clock hands'}.`
-        : q === 4 ? 'A full turn goes all the way round: 4 quarter turns.' : `${q === 1 ? `A quarter turn ${way}` : `A ${nm} turn is ${q} quarter turns`}${cw ? `${q === 1 ? ' goes' : ','} ${q === 1 ? '' : way + ', '}${cw > 0 ? 'the way clock hands go' : 'the other way from clock hands'}` : ', either way'}.`;
-      const see = [{ text: `${Up(thing)} starts facing ${let_ ? dir : dir}. ${let_ ? 'Each quarter turn moves 1 letter round the circle.' : 'The dashed lines cut the circle into 4 quarters.'}`, pic },
+      const clk = c => c > 0 ? 'Clockwise is the way clock hands go.' : 'Counterclockwise is the other way from clock hands.';
+      const how = lr ? `A ${lr} turn is a quarter turn ${lr === 'right' ? 'clockwise' : 'counterclockwise'}. ${clk(cw)}`
+        : q === 4 ? 'A full turn goes all the way round: 4 quarter turns.'
+        : q === 1 ? `A quarter turn ${way} goes ${cw > 0 ? 'the way clock hands go' : 'the other way from clock hands'}.`
+        : `A ${nm} turn is ${q} quarter turns. ${cw ? clk(cw) : 'It can go either way.'}`;
+      const see = [{ text: `${Up(thing)} starts facing ${dir}. ${let_ ? 'Each quarter turn moves 1 letter round the circle.' : 'The dashed lines cut the circle into 4 quarters.'}`, pic },
         { text: `${how} Move ${q === 4 ? 'all the way round' : `${q} ${let_ ? 'letter' : 'quarter'}${pdS(q)}`}${q > 1 && q < 4 ? ', one at a time' : ''}.` }];
       const so = /^Circle where/.test(ask) ? `So circle where ${thing} faces now.` : /^Draw/.test(ask) ? 'So draw the arrow after.' : `So circle the ${/token/.test(ask) ? 'token' : 'arrow'} after.`;
       see.push({ text: so });
-      const make = let_ ? [{ text: `Put N, E, S and W cards on the floor around you. Stand up and face ${dir}.` }, { text: lr ? `Turn ${lr}.` : `Make a ${nm} turn${way ? ' ' + way : ''}, one quarter turn at a time.` }]
-        : [{ text: `Stand up. Point your arm ${dir}.` }, { text: lr ? `Turn ${lr}, a quarter turn.` : `Make a ${nm} turn${way ? ' ' + way : ''}, one quarter turn at a time.` }];
+      const tail = q > 1 ? ', one quarter turn at a time' : '';
+      const make = let_ ? [{ text: `Put N, E, S and W cards on the floor around you. Stand up and face ${dir}.` }, { text: lr ? `Turn ${lr}.` : `Make a ${nm} turn${way ? ' ' + way : ''}${tail}.` }]
+        : [{ text: `Lay a pencil on the table, pointing ${dir} like ${thing}.` }, { text: lr ? `Turn the pencil a quarter turn to the ${lr}.` : `Turn the pencil a ${nm} turn${way ? ' ' + way : ''}${tail}.` }];
       return ret('after', make, see);
     }
     // ---- a turn, then draw the end (the start is in the card's picture)
@@ -14657,31 +14739,38 @@
     if (m) {
       const th = m[1], nm = m[2], way = (m[3] || '').trim(), q = IA_Q[nm];
       if ((q === 1 || q === 3) && !way) return null;
-      const see = [{ text: `Lay your ${th === 'pencil' ? 'own ' : ''}pencil on the ${th} in the picture, pointing the same way.${way ? ` ${Up(way)} is ${way === 'clockwise' ? 'the way clock hands go' : 'the other way from clock hands'}.` : ''}`, pic: way ? () => pdCw() : () => iaDial({}) },
+      const see = [{ text: `Lay your ${th === 'pencil' ? 'own ' : ''}pencil on the ${th} in the picture, pointing the same way.${way ? ` ${Up(way)} is ${way === 'clockwise' ? 'the way clock hands go' : 'the other way from clock hands'}.` : ''}`, pic: way ? () => pdCw() : () => pdDialQ() },
         { text: q === 4 ? 'A full turn is 4 quarter turns: all the way round. Turn the pencil 4 quarter turns.' : q === 1 ? `Turn the pencil 1 quarter turn ${way}.` : `A ${nm} turn is ${q} quarter turns. Turn the pencil ${q} quarter turns${way ? ' ' + way : ''}, one at a time.` },
         { text: `So draw the ${th} after.` }];
-      return ret('after', [{ text: 'Fold a paper circle into 4 quarters. Put a pencil on it like the picture at the start.' }, { text: `Make a ${nm} turn${way ? ' ' + way : ''} with the pencil, one quarter at a time.` }], see);
+      return ret('after', [{ text: 'Fold a paper circle into 4 quarters. Put a pencil on it like the picture at the start.' }, { text: `Make a ${nm} turn${way ? ' ' + way : ''} with the pencil${q > 1 ? ', one quarter at a time' : ''}.` }], see);
     }
     // ---- left and right turns are quarter turns
     if (/^A (left|right) turn is the same as a quarter turn\. Circle the word\. clockwise counterclockwise$/.test(w) || /^The token does a quarter turn (clockwise|counterclockwise)\. Circle the same turn\. turn left turn right$/.test(w)) {
       const toLR = /token/.test(w), lr = (/A (left|right) turn/.exec(w) || [])[1], way = (/quarter turn (clockwise|counterclockwise)/.exec(w) || [])[1];
       const see = [{ text: 'Clockwise is the way clock hands go. Counterclockwise is the other way.', pic: () => pdCw() },
-        { text: toLR ? `Stand up. Make a quarter turn ${way}. Do you turn to the side of your left hand or your right hand?` : `Stand up. Turn ${lr}: a quarter turn to the side of your ${lr} hand. Is that the way clock hands go, or the other way?` },
+        { text: toLR ? `Look at the ${way === 'clockwise' ? 'gold' : 'blue'} arrow. It starts at the top. Does it go to the side of your left hand or your right hand?` : `Start at the top. A ${lr} turn goes to the side of your ${lr} hand. Is that the gold arrow or the blue arrow?` },
         { text: 'So circle the word.' }];
-      return ret('turn-word', [{ text: 'Stand up, facing a clock on the wall.' }, { text: toLR ? `Make a quarter turn ${way}.` : `Turn ${lr}.` }], see);
+      return ret('turn-word', [{ text: 'Lay a pencil on a paper clock, pointing to 12.' }, { text: toLR ? `Turn it a quarter turn ${way}. Which hand is on the side it went to?` : `Turn it a quarter turn to the ${lr}. Did it go the way clock hands go?` }], see);
     }
     if (/\bsame (as|turn)\b/.test(w)) return null;
     // ---- shape patterns with turns
-    if (/shape-patterns-with-turns/.test(L) && (m = /^(?:Draw the next (shape|2 shapes)\.)? ?(?:Complete the sentence\. The (?:arrow|flag|triangle|shape) makes a turn( clockwise| counterclockwise)? each time\.|Circle the turn\. quarter half three-quarter|The triangles turn\. The arrows turn\.)?$/.exec(w)) && w) {
-      const draw = m[1], sent = /Complete the sentence/.test(w), circ = /Circle the turn/.test(w), wayGiven = !!m[2];
-      if (!draw && !sent) return null;
-      const see = [{ text: 'Look at shape 1 and shape 2. Put a pencil on shape 1, pointing the same way. Turn it to match shape 2. Count the quarter turns.', pic: () => iaDial({}) }];
-      if (sent && !wayGiven) see.push({ text: 'Clockwise is the way clock hands go. Counterclockwise is the other way. Which way did the pencil turn?', pic: () => pdCw() });
-      see.push({ text: 'Check shape 2 to shape 3. It is the same turn each time.' });
-      if (draw) see.push({ text: `Turn the last shape the same turn once more${draw === '2 shapes' ? ', then once more again' : ''}.` });
+    if (patL && (m = /^(?:Draw the next (shape|2 shapes)\.)? ?(?:Complete the sentence\. The (arrow|flag|triangle|shape) makes a turn( clockwise| counterclockwise)? each time\.|Circle the turn\.(?: quarter half three-quarter| quarter turn half turn)|(The triangles turn\. The arrows turn\.))?$/.exec(w)) && w) {
+      const draw = m[1], sent = /Complete the sentence/.test(w), circ = /Circle the turn/.test(w), wayGiven = !!m[3], X = m[2] || 'shape';
+      if (!draw && !sent && !circ) return null;
       const parts = [draw ? `draw the next ${draw === '2 shapes' ? '2 shapes' : 'shape'}` : '', circ ? 'circle the turn' : '', sent ? 'complete the sentence' : ''].filter(Boolean);
-      see.push({ text: `So ${parts.length > 1 ? parts.slice(0, -1).join(', ') + ' and ' + parts[parts.length - 1] : parts[0]}.` });
-      return ret('pattern', [{ text: 'Cut out a paper shape like shape 1. Lay it on shape 1.' }, { text: 'Turn it, one quarter turn at a time, until it matches shape 2.' }], see);
+      const so = { text: `So ${parts.length > 1 ? parts.slice(0, -1).join(', ') + ' and ' + parts[parts.length - 1] : parts[0]}.` };
+      if (m[4]) {   // 2 kinds of shape, each turning on its own
+        return ret('pattern', [{ text: 'Cut out a paper triangle and a paper arrow.' }, { text: 'Lay the triangle on triangle 1. Turn it, one quarter turn at a time, until it matches triangle 2.' }, { text: 'Do the same with the arrow.' }],
+          [{ text: 'Cover the arrows. Look at the triangles only. Turn a pencil from triangle 1 to triangle 2. Count the quarter turns.', pic: () => pdDialQ() },
+            { text: 'Now cover the triangles. Look at the arrows only. Count the quarter turns from arrow 1 to arrow 2.' },
+            { text: 'Turn the last triangle the same turn. Then turn the last arrow the same turn.' }, so]);
+      }
+      const see = [{ text: `Look at ${X} 1 and ${X} 2. Lay a pencil on ${X} 1, pointing the same way. Turn it to match ${X} 2. Count the quarter turns.`, pic: () => pdDialQ() }];
+      if (sent && !wayGiven) see.push({ text: 'Clockwise is the way clock hands go. Counterclockwise is the other way. Which way did the pencil turn?', pic: () => pdCw() });
+      see.push({ text: `Check ${X} 2 to ${X} 3. It is the same turn each time.` });
+      if (draw) see.push({ text: `Turn the last ${X} the same turn once more${draw === '2 shapes' ? ', then once more again' : ''}.` });
+      see.push(so);
+      return ret('pattern', [{ text: `Cut out a paper ${X} like ${X} 1. Lay it on ${X} 1.` }, { text: `Turn it, one quarter turn at a time, until it matches ${X} 2.` }], see);
     }
     // ---- position words
     const PW = '(above|below|behind|under|on|left|right)';
@@ -14697,11 +14786,13 @@
       const hz = opts.some(o => o === 'left' || o === 'right');
       if (hz && !opts.every(o => o === 'left' || o === 'right')) return null;
       const defs2 = opts.map(o => PD_DEF[o]).join(' ');
-      const see = [{ text: `Put your finger on the ${Y}.${hz ? ' Look at the picture the way it is in front of you.' : ''}`, pic: () => pdKey(hz ? 'h' : 'v', Y) },
+      const see = [{ text: `Put your finger on the ${Y}.${hz ? ' Do not turn the page.' : ''}`, pic: () => pdKey(hz ? 'h' : 'v', Y, opts) },
         { text: `Now look at the ${X}. ${defs2} Which word fits the ${X}?` },
         { text: quick ? 'So say the word.' : 'So circle the word.' }];
-      const make = (hz ? [{ text: 'Hold up your left hand. The thumb and first finger make an L: L for left.' }] : [])
-        .concat([{ text: `Use 2 toys: one for the ${Y} and one for the ${X}. Put them on the table like the picture.` }, { text: `Point and say “The ${X} is ${hz ? 'to the ... of' : '...'} the ${Y}.”` }]);
+      const say = { text: `Point and say “The ${X} is ${hz ? 'to the ... of' : '...'} the ${Y}.”` };
+      const make = hz ? [{ text: 'Hold up your left hand. The thumb and first finger make an L: L for left.' }, { text: `Use 2 toys: one for the ${Y} and one for the ${X}. Put them on the table like the picture.` }, say]
+        : Y === 'table' ? [{ text: `Use a box for the table and a toy for the ${X}. Put the toy like the picture.` }, say]
+        : [{ text: `Hold a toy for the ${Y} still.` }, { text: `Hold a toy for the ${X} like the picture${opts.every(o => o === 'above' || o === 'below') ? ': higher or lower' : ''}.` }, say];
       if (quick) return ret('word', [], [{ text: `Find the ${Y}. Then look at the ${X}. ${defs2}`, pic: see[0].pic }]);
       return ret('word', make, see);
     }
@@ -14712,16 +14803,18 @@
       const hz = items.map(x => /left|right/.test(x[1]));
       const key = hz[0] && (hz.length === 1 || hz[1]) ? 'h' : !hz[0] && (hz.length === 1 || !hz[1]) ? 'v' : null; if (!key) return null;
       const wd = x => x.replace(/^to the (left|right) of$/, '$1');
-      const see = [{ text: `Put your finger on the ${Yr}.`, pic: () => pdKey(key, Yr) }]
+      const see = [{ text: `Put your finger on the ${Yr}.`, pic: () => pdKey(key, Yr, items.map(x => wd(x[1]))) }]
         .concat(items.map(x => ({ text: `${PD_DEF[wd(x[1])]} Find the space ${x[1]} the ${Yr} for the ${x[0]}.` })));
       see.push({ text: `So draw ${items.map(x => `the ${x[0]}`).join(' and ')}.` });
-      return ret('draw', [{ text: `Put a block for the ${Yr} on the table.` }].concat(items.map(x => ({ text: `Put a counter for the ${x[0]} ${x[1]} the block.` }))), see);
+      const make = key === 'v' ? [{ text: `Hold a block for the ${Yr} still.` }].concat(items.map(x => ({ text: `Hold a counter for the ${x[0]} ${x[1]} the block.` })))
+        : [{ text: `Put a block for the ${Yr} on the table.` }].concat(items.map(x => ({ text: `Put a counter for the ${x[0]} ${x[1]} the block.` })));
+      return ret('draw', make, see);
     }
     // ---- find a thing by its position
     if ((m = new RegExp(`^Circle (all )?the (shape|animal|thing)s? to the (left|right) of the ${N}\\.(?: [a-z]+(?: [a-z]+)*| A B C D(?: E)?)?$`).exec(w))) {
       const all = !!m[1], kind = m[2], side = m[3], Yr = m[4];
-      const see = [{ text: `Put your finger on the ${Yr}. Look at the picture the way it is in front of you.`, pic: () => pdKey('h', Yr) },
-        { text: `${PD_DEF[side]} Look at ${all ? `every ${kind}` : `the ${kind}`} on that side of the ${Yr}.` },
+      const see = [{ text: `Put your finger on the ${Yr}. Do not turn the page.`, pic: () => pdKey('h', Yr) },
+        { text: `${PD_DEF[side]} ${all ? `Look at every ${kind} on that side of the ${Yr}.` : `Look at the ${kind} next to the ${Yr} on that side.`}` },
         { text: `So circle ${all ? `all the ${kind}s` : `the ${kind}`}.` }];
       return ret('find', [{ text: 'Hold up your left hand. The thumb and first finger make an L: L for left.' }, { text: `Put toys in a row like the picture. Point to the ${Yr}, then to its ${side}.` }], see);
     }
@@ -14735,8 +14828,15 @@
     }
     if (/^Find the shape\. It is to the right of the (circle|square|triangle|star|heart)\. It is to the left of the (circle|square|triangle|star|heart)\. A B C D(?: E)?$/.test(w)) {
       const [, a, b] = /right of the (\w+)\. It is to the left of the (\w+)/.exec(w);
-      const see = [{ text: `Put your finger on the ${a}. The shape is on its right side.`, pic: () => pdKey('h', a) }, { text: `Now find the ${b}. The shape is on its left side too. Look between them.` }, { text: 'So circle the letter of the shape.' }];
+      const see = [{ text: `Put your finger on the ${a}. The shape is on its right side.`, pic: () => pdKey('h', a) }, { text: `Now find the ${b}. The shape is on its left side. Look between the ${a} and the ${b}.` }, { text: 'So circle the letter of the shape.' }];
       return ret('find', [{ text: 'Put shape cards in a row like the picture.' }, { text: `Put one hand to the right of the ${a} and one hand to the left of the ${b}.` }], see);
+    }
+    // ---- forwards on the page: which way does it go?
+    if (pageQ) {
+      const [, th, f, n, fb] = pageQ, sq = `${n} square${pdS(+n)}`;
+      return ret('page', [{ text: `Lay a pencil on the table, pointing ${f}${/up|down/.test(f) ? ' the page' : ''} like the ${th}.` }, { text: `Slide it ${sq} ${fb}.` }],
+        [{ text: `The ${th} faces ${f}. Forwards is the way it faces. Backwards is the other way.`, pic: () => pdFace(PD_UD.indexOf(f)) },
+          { text: `It moves ${sq} ${fb}. Which way on the page is that?` }, { text: 'So circle the way it goes.' }]);
     }
     // ---- hop on a track: a given number of squares
     const TH = '(counter|star|square|circle|triangle|heart|car|bus|token)';
@@ -14746,7 +14846,7 @@
       thing = m[1]; moves.push([+m[2], m[3]]); if (m[4]) moves.push([+m[4], m[5]]); end = m[6];
     } else if ((m = new RegExp(`^The ${TH} moves (\\d+) squares? (?:to the )?(left|right|up|down) and (\\d+) squares? (?:to the )?(left|right|up|down)\\. (Draw a dot where it stops\\.)$`).exec(w))) {
       thing = m[1]; moves.push([+m[2], m[3]], [+m[4], m[5]]); end = m[6];
-    } else if ((m = new RegExp(`^The ${TH} (?:faces (up|down|left|right)\\. It )?moves (\\d+) squares? (forwards|backwards)\\.(?: Then it moves (\\d+) squares? (forwards|backwards)\\.)? (Draw a dot where it stops\\.)$`).exec(w))) {
+    } else if ((m = new RegExp(`^The ${TH} (?:faces (up|down|left|right)\\. It )?moves (\\d+) squares? (forwards|backwards)\\.(?: Then it moves (\\d+) squares? (forwards|backwards)\\.)? (Draw a dot where it stops\\.|Which square does it stop on\\?(?: [a-d]\\) \\d+)+)$`).exec(w))) {
       thing = m[1]; face = m[2] || null; moves.push([+m[3], m[4]]); if (m[5]) moves.push([+m[5], m[6]]); end = m[7];
     }
     if (thing) {
@@ -14754,10 +14854,10 @@
       const fb = moves.some(x => /wards/.test(x[1]));
       const pdir = d => !fb ? d : face ? (d === 'forwards' ? face : PD_OPP[face]) : null;
       const see = [];
-      if (fb) see.push({ text: face ? `The ${thing} faces ${face}. Forwards is the way it faces. Backwards is the other way.` : `Find which way the ${thing} faces. Forwards is the way it faces. Backwards is the other way.`, pic: () => pdFace(face ? PD_UD.indexOf(face) : null) });
+      if (fb) see.push({ text: face ? `The ${thing} faces ${face}. Forwards is the way it faces. Backwards is the other way.` : `${/^Which square/.test(end) ? `Look at the front of the ${thing}. It shows which way the ${thing} faces.` : `Look at the arrow. It shows which way the ${thing} faces.`} Forwards is the way it faces. Backwards is the other way.`, pic: () => pdFace(face ? PD_UD.indexOf(face) : null) });
       moves.forEach((x, i) => { const pd = pdir(x[1]), sq = `${x[0]} square${pdS(x[0])}`;
-        see.push({ text: `${i ? 'Then hop' : `Put your finger on the ${thing}. Hop`} ${sq} ${x[1]}${pd && fb ? ` (${pd} on the page)` : ''}, 1 square at a time. Do not count the square you start on.`, pic: pd ? () => pdTrack(pd) : undefined }); });
-      see.push({ text: /Draw (it|where)/.test(end) ? `So draw the ${thing} where it stops.` : 'So draw a dot where it stops.' });
+        see.push({ text: `${i ? 'Then hop' : `Put your finger on the ${thing}. Hop`} ${sq} ${x[1]}${pd && fb ? ` (${pd} on the page)` : ''}${x[0] > 1 ? ', 1 square at a time' : ''}. Do not count the square you start on.`, pic: pd ? () => pdTrack(pd) : undefined }); });
+      see.push({ text: /Draw (it|where)/.test(end) ? `So draw the ${thing} where it stops.` : /^Which square/.test(end) ? 'So circle the number of the square where it stops.' : 'So draw a dot where it stops.' });
       if (see.some(x => x.pic === undefined)) see.forEach(x => { if (x.pic === undefined) delete x.pic; });
       const make = [{ text: `Put a counter on a paper ${moves.some(x => /up|down/.test(x[1])) ? 'grid' : 'track'}, where the ${thing} is.` }]
         .concat(moves.map((x, i) => ({ text: `${i ? 'Then hop' : 'Hop'} it ${x[0]} square${pdS(x[0])} ${x[1]}, saying ${Array.from({ length: x[0] }, (_, k) => k + 1).join(', ')}.` })));
@@ -14771,10 +14871,10 @@
     else if ((m = /^How many squares does the (token|counter|car) move( forwards)?\?(?: It moves squares forwards\.)?$/.exec(w))) cm = { th: m[1], fw: !!m[2], to: 'end', rest: 'How many squares?' };
     else if ((m = new RegExp(`^The ${TH} faces (up|down|left|right)\\. It moves (?:(\\d+) squares? )?(?:to the )?(up|down|left|right)\\. Circle the word\\. It moves(?: (\\d+) squares?)?: forwards backwards$`).exec(w))) {
       if (m[5] && m[3] !== m[5]) return null;
-      const f = m[2];
+      const f = m[2], to = m[4], pg = d => /up|down/.test(d) ? `${d} the page` : `to the ${d}`;
       const see = [{ text: `The ${m[1]} faces ${f}. Forwards is the way it faces. Backwards is the other way.`, pic: () => pdFace(PD_UD.indexOf(f)) },
-        { text: `It moves ${m[4]}. Is that the way it faces?` }, { text: 'So circle the word.' }];
-      return ret('count', [{ text: `Stand up and face the same way as the ${m[1]}: ${f}.` }, { text: `Step ${m[4]}. Did you walk the way you face?` }], see);
+        { text: `It moves ${to}. Is that the way it faces?` }, { text: 'So circle the word.' }];
+      return ret('count', [{ text: `Put a toy on the grid, facing ${/up|down/.test(f) ? `${f} the page` : f} like the ${m[1]}.` }, { text: `Slide it ${m[3] ? `${m[3]} square${pdS(+m[3])} ` : ''}${pg(to)}. Did it go the way it faces?` }], see);
     }
     if (cm) {
       const r = cm.rest;
@@ -14783,19 +14883,22 @@
       const okRest = /^(Circle the word\. (Write the squares\. )?forwards backwards( squares)?|How many squares\?( squares)?|How many squares (?:does it move (?:to the )?)?(left|right|up|down)\?( squares)?|Write the squares\. Circle the direction\. squares (left right|up down)|Circle the direction\.|Complete the moves\. squares (right|left|up|down) squares (right|left|up|down))$/.test(r);
       if (!okRest) return null;
       const to = cm.to === 'end' ? 'the square where it stops' : `the ${cm.to}`;
-      const see = [{ text: cm.to === 'end' ? `Put your finger on the ${cm.th} at the start.` : `Put your finger on the ${cm.th}. Then find the ${cm.to}.` }];
-      if (askW) { see[0].text += ` Which way does the ${cm.th} face?`; see[0].pic = () => pdFace(null);
-        see.push({ text: `Forwards is the way the ${cm.th} faces. Backwards is the other way. Is ${to} the way it faces?` }); }
-      if (dm) see.push({ text: `Is ${to} to the left, to the right, up or down from the ${cm.th}?` });
-      if (cmv) see.push({ text: `Hop from the ${cm.th} to ${to}. Count the squares ${cmv[1]} first. Then count the squares ${cmv[2]}.` });
+      const see = [];
+      if (askW) {
+        see.push({ text: `Put your finger on the ${cm.th}${cm.to === 'end' ? ' at the start' : ''}. Look at the arrow. It shows which way the ${cm.th} faces.` });
+        see.push({ text: `${cm.to === 'end' ? '' : `Find the ${cm.to}. `}Forwards is the way the ${cm.th} faces. Backwards is the other way. Is ${to} the way it faces?`, pic: () => pdFace(null) });
+      } else see.push({ text: cm.to === 'end' ? `Put your finger on the ${cm.th} at the start.` : `Put your finger on the ${cm.th}. Then find the ${cm.to}.` });
+      if (dm) see.push({ text: `Is ${to} ${dm[1] === 'left right' ? `to the left or to the right of the ${cm.th}` : dm[1] === 'up down' ? `up or down from the ${cm.th}` : `to the left, to the right, up or down from the ${cm.th}`}?` });
+      if (cmv) see.push({ text: `Hop ${cmv[1]} from the ${cm.th} until you are in line with ${to}. Do not count the square you start on. Count the hops.` }, { text: `Then hop ${cmv[2]} to ${to}. Start at 1 again. Count the hops.` });
       else if (askN || hmd || (dm && /Write the squares/.test(r))) see.push({ text: `Hop from the ${cm.th} to ${to}, 1 square at a time. Count the hops. Do not count the square you start on.`, pic: hmd ? () => pdTrack(hmd[1]) : undefined });
       const so = [askW ? 'circle the word' : dm ? 'circle the direction' : '', (askN || hmd || cmv) ? (cmv ? 'write the 2 numbers' : 'write the squares') : ''].filter(Boolean);
       if (!so.length) return null;
       see.push({ text: `So ${so.join(' and ')}.` });
       see.forEach(x => { if (x.pic === undefined) delete x.pic; });
-      const make = [{ text: `Put a counter on a paper ${cmv || (dm && /up down/.test(r)) ? 'grid' : 'track'} like the picture, where the ${cm.th} is.` }, { text: `Hop it to ${cm.to === 'end' ? 'the end' : to}, saying 1, 2, 3 ... for each square.` }];
+      const make = [{ text: `Put a counter on a paper ${cmv || (dm && /up down/.test(r)) ? 'grid' : 'track'} like the picture, where the ${cm.th} is.` },
+        { text: cmv ? `Hop it ${cmv[1]}, then ${cmv[2]} to ${to}. Start the count at 1 again when you turn.` : `Hop it to ${cm.to === 'end' ? 'the end' : to}, saying 1, 2, 3 ... for each square.` }];
       if (askW) make.unshift({ text: `Stand like the ${cm.th}, facing the same way.` });
-      if (quick) return ret('count', [], [{ text: `Put your finger on the ${cm.th}. Hop to the end, 1 square at a time. Count the hops.` }]);
+      if (quick) return ret('count', [], [{ text: `Put your finger on the ${cm.th}. Do not count the square you start on. Hop to the end, 1 square at a time. Count the hops.` }]);
       return ret('count', make, see);
     }
     // ---- which way does the arrow point (Warm-up, Check)
