@@ -254,7 +254,7 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:non
 .nf .el{font:400 clamp(32px,7vh,72px)/1.15 Andika,Lexend;color:#1C2733;padding:4px 36px;border:3px solid transparent;border-radius:18px;white-space:nowrap}.nf .el b{color:#1F4E8C;font-weight:700}.nf .el.on{background:#FFF4DC;border-color:#F6C96A}
 .nf .ebt{display:flex;gap:16px;margin-top:6px}.nf .ebt .go{width:auto;min-width:300px;padding:8px 40px}
 @media (max-width:1100px){.nf .side{width:330px}.nf .t{min-width:0;padding:0 12px}.nf .t small{display:none}}
-.srow{display:flex;align-items:center;gap:12px;margin-top:8px}.srow .sub{flex:1;min-width:0;margin:0}
+.psrow{display:flex;align-items:center;gap:12px;margin-top:8px}.psrow .sub{flex:1;min-width:0;margin:0}
 .step{display:flex;align-items:center;border:1.5px solid #c9d6ea;border-radius:12px;overflow:hidden;background:#fff}.step button{width:40px;height:36px;font:700 22px Lexend;border:0;background:#EEF2F7;color:#1F4E8C;cursor:pointer}.step button:disabled{opacity:.35;cursor:default}.step b{width:44px;text-align:center;font:700 20px Lexend}
 .kstrip{display:flex;gap:5px;align-items:center;margin-top:6px;padding:5px 12px;background:#F4F7FB;border:1.5px solid #D9E3F0;border-radius:12px}
 .kstrip small{font:13px Lexend;color:#55606C;margin-left:10px;line-height:1.3}
@@ -356,12 +356,18 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:non
     return '<span class="tf">' + h + '</span>';
   }
   // pictures for the time and money skills: the house clock (paper/clock.js) and plain riyal notes
-  const NOTE = { 1: '#E8E3D3', 5: '#D9E4CF', 10: '#D3DEEC', 50: '#EAD9C6', 100: '#D8EBDD', 200: '#E3D6E8', 500: '#D6E5E8' };
-  function notesSVG(v) {
-    const W = 66, H = 34, per = Math.min(4, v.length), rows = Math.ceil(v.length / per);
-    let h = `<svg class="notes" viewBox="0 0 ${per * (W + 6)} ${rows * (H + 6)}" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="riyal notes">`;
-    v.forEach((n, i) => { const x = (i % per) * (W + 6) + 2, y = Math.floor(i / per) * (H + 6) + 2;
-      h += `<rect x="${x}" y="${y}" width="${W}" height="${H}" rx="4" fill="${NOTE[n] || '#E5E5E5'}" stroke="#555" stroke-width="1.5"/><rect x="${x + 4}" y="${y + 4}" width="${W - 8}" height="${H - 8}" rx="2.5" fill="none" stroke="#888" stroke-width=".8"/><text x="${x + W / 2}" y="${y + H / 2 + 1}" text-anchor="middle" dominant-baseline="central" font-family="Andika, Lexend, sans-serif" font-weight="700" font-size="15" fill="#222">QR ${n}</text>`; });
+  // riyal notes and dirham coins in the colors of the real money (as the Money tool, coins.js REAL): notes by riyals, coins by dirhams
+  const NOTE = { 1: ['#CDE8C4', '#3E8E41'], 5: ['#E8D2B8', '#8B5A2B'], 10: ['#C8DAF2', '#2F5FA8'], 50: ['#F4C7C2', '#B83A32'], 100: ['#BFE5E3', '#1F8A86'], 200: ['#F9D3AC', '#D2691E'], 500: ['#DDCCEE', '#6E4A9E'] };
+  const COIN = { 1: ['#E3A67C', '#9C5A2E'], 5: ['#E3A67C', '#9C5A2E'], 10: ['#E3A67C', '#9C5A2E'], 25: ['#DADEE3', '#7D858F'], 50: ['#DADEE3', '#7D858F'] };
+  function notesSVG(v, c) {
+    v = v || []; c = c || [];
+    const W = 66, H = 34, R = 19, items = v.map(n => ({ n })).concat(c.map(n => ({ n, coin: 1 }))), per = Math.min(4, items.length), rows = Math.ceil(items.length / per);
+    let h = `<svg class="notes" viewBox="0 0 ${per * (W + 6)} ${rows * (H + 6)}" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="${c.length && !v.length ? 'dirham coins' : c.length ? 'riyal notes and dirham coins' : 'riyal notes'}">`;
+    items.forEach((it, i) => { const x = (i % per) * (W + 6) + 2, y = Math.floor(i / per) * (H + 6) + 2, n = it.n;
+      if (it.coin) { const k = COIN[n] || ['#E5E5E5', '#555'], cx = x + W / 2, cy = y + H / 2;
+        h += `<circle cx="${cx}" cy="${cy}" r="${R}" fill="${k[0]}" stroke="${k[1]}" stroke-width="1.6"/><circle cx="${cx}" cy="${cy}" r="${R - 3.5}" fill="none" stroke="${k[1]}" stroke-width=".8"/><text x="${cx}" y="${cy - 2}" text-anchor="middle" dominant-baseline="central" font-family="Andika, Lexend, sans-serif" font-weight="700" font-size="${n > 9 ? 14 : 16}" fill="#1A1614">${n}</text><text x="${cx}" y="${cy + 10}" text-anchor="middle" dominant-baseline="central" font-family="Andika, Lexend, sans-serif" font-weight="700" font-size="8" fill="#1A1614">dh</text>`; return; }
+      const k = NOTE[n] || ['#E5E5E5', '#555'];
+      h += `<rect x="${x}" y="${y}" width="${W}" height="${H}" rx="4" fill="${k[0]}" stroke="${k[1]}" stroke-width="1.5"/><rect x="${x + 4}" y="${y + 4}" width="${W - 8}" height="${H - 8}" rx="2.5" fill="none" stroke="${k[1]}" stroke-width=".8"/><text x="${x + W / 2}" y="${y + H / 2 + 1}" text-anchor="middle" dominant-baseline="central" font-family="Andika, Lexend, sans-serif" font-weight="700" font-size="15" fill="#1A1614">QR ${n}</text>`; });
     return h + '</svg>';
   }
   // pictures for the fraction skills: a bar, circle or rectangle cut into d equal parts, n shaded (one strong blue, dark lines)
@@ -385,7 +391,7 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:non
   }
   function gPic(g, size) {
     if (g.k === 'clock') return window.AwsajClock ? window.AwsajClock.clockSVG(g.h, g.m, { size: size || '4.5cm' }) : '<b>' + g.h + ':' + String(g.m).padStart(2, '0') + '</b>';
-    if (g.k === 'money') return notesSVG(g.v);
+    if (g.k === 'money') return notesSVG(g.v, g.c);
     if (g.k === 'frac') return fracSVG(g);
     return '';
   }
@@ -629,7 +635,7 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:non
   /* --- Print: sets and where the keys go (Tim 19 Dec) */
   function setsKeys(D) {
     const n = Math.max(1, Math.min(10, +SET.psets || 1)), k = pKeys();
-    return `<div class="srow"><div class="lab" style="margin:0">Sets</div><div class="step"><button data-act="psets" data-v="-1" ${n <= 1 ? 'disabled' : ''} aria-label="One set fewer">−</button><b>${n}</b><button data-act="psets" data-v="1" ${n >= 10 ? 'disabled' : ''} aria-label="One set more">+</button></div><span class="sub">${n > 1 ? 'new numbers in each set' : 'one set'} (up to 10)</span></div>
+    return `<div class="psrow"><div class="lab" style="margin:0">Sets</div><div class="step"><button data-act="psets" data-v="-1" ${n <= 1 ? 'disabled' : ''} aria-label="One set fewer">−</button><b>${n}</b><button data-act="psets" data-v="1" ${n >= 10 ? 'disabled' : ''} aria-label="One set more">+</button></div><span class="sub">${n > 1 ? 'new numbers in each set' : 'one set'} (up to 10)</span></div>
        <div class="lab">Answer keys</div>${seg('pkeys', [['each', n > 1 ? 'After each set' : 'After the sheet'], ['end', 'All at the end'], ['none', 'No keys']])}
        ${D ? keyStrip(n, k) : ''}`;
   }
@@ -1286,8 +1292,10 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
       if (!j || !ok || v[i] + (at - i) * j !== num(f.a)) return null;
       return { q: esc(f.t), w: (j > 0 ? 'Jump of ' + cs(j) : 'Jump back ' + cs(-j)) + ': ' + Bb(f.a), p: f.t + ': jump ' + (j > 0 ? 'of ' + cs(j) : 'back ' + cs(-j)) }; }],
     clock: ['Telling time', 'Short hand: the hour. Long hand: the minutes.', 'Short hand hour, long hand minutes.', 'Short hand: hour. Long hand: minutes.', f => ({ q: gPic(f.g, '120px'), w: 'It is ' + Bb(f.a), p: '' })],
-    money: ['Counting money', 'Start with the biggest note. Count on.', 'Start with the biggest note.', 'Biggest note first.', f => { const v = f.g.v.slice().sort((a, b) => b - a), s = v.map((n, i) => v.slice(0, i + 1).reduce((t, x) => t + x, 0));
-      return s[s.length - 1] !== num(f.a) ? null : { q: notesSVG(f.g.v), w: s.slice(0, -1).concat([Bb('QR ' + f.a)]).join(', '), p: '' }; }],
+    money: ['Counting money', 'Start with the biggest note or coin. Count on.', 'Start with the biggest one.', 'Biggest first.', f => {   // all in dirhams: notes first, then coins
+      const c = (f.g.c || []).slice().sort((a, b) => b - a), dh = f.g.v.slice().sort((a, b) => b - a).map(n => n * 100).concat(c), s = dh.map((n, i) => dh.slice(0, i + 1).reduce((t, x) => t + x, 0));
+      const onlyC = !f.g.v.length, fmt = x => onlyC ? x + ' dh' : x % 100 ? 'QR ' + (x / 100).toFixed(2) : 'QR ' + x / 100, want = onlyC ? num(f.a) : Math.round(num(f.a) * 100);
+      return s[s.length - 1] !== want ? null : { q: notesSVG(f.g.v, f.g.c), w: s.slice(0, -1).map(fmt).concat([Bb(fmt(want))]).join(', '), p: '' }; }],
     frac: ['Fractions', 'Count the shaded parts. Then count all the parts.', 'Shaded parts over all the parts.', 'Shaded parts over all parts.', f => ({ q: fracSVG(f.g), w: f.g.n + ' of ' + f.g.d + ' equal parts: ' + Bb(f.a), p: '' })],
   };
   Object.keys(ST).forEach(k => { const s = ST[k]; ST[k] = { name: s[0], line: s[1], echo: s[2], print: s[3], ex: f => { try { return s[4](f); } catch (e) { return null; } } }; });

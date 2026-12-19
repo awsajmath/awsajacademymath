@@ -88,23 +88,25 @@
   // time and money pictures: the house clock at its 4.5 cm paper size, riyal notes from the Number Fluency panel
   function gPic(g) {
     if (g.k === 'clock' && window.AwsajClock) return window.AwsajClock.clockSVG(g.h, g.m, { size: '45mm' });
-    if (g.k === 'money' && window.AwsajNF && window.AwsajNF.notesSVG) return window.AwsajNF.notesSVG(g.v);
+    if (g.k === 'money' && window.AwsajNF && window.AwsajNF.notesSVG) return window.AwsajNF.notesSVG(g.v, g.c);
     if (g.k === 'frac' && window.AwsajNF && window.AwsajNF.fracSVG) return window.AwsajNF.fracSVG(g);
     return '';
   }
   const gq = f => f.t.replace(/^[^?]*\?\s*/, '');
   function inner(f, key) {
-    if (f.g) return `<div class="pic gp ${f.g.k}"><div class="svg"${f.g.k === 'money' ? ` style="width:${Math.min(4, f.g.v.length) * 19 + 2}mm;max-width:100%"` : ''}>${gPic(f.g)}</div><div class="h">${gq(f).split('□').map(esc).join(box(f.a, key))}</div></div>`;
+    if (f.g) return `<div class="pic gp ${f.g.k}"><div class="svg"${f.g.k === 'money' ? ` style="width:${Math.min(4, mN(f.g)) * 19 + 2}mm;max-width:100%"` : ''}>${gPic(f.g)}</div><div class="h">${gq(f).split('□').map(esc).join(box(f.a, key))}</div></div>`;
     if (f.f === 'bracket' && f.x) return ldiv(f.x[0], f.x[1], f.a, key);
     if (f.p) return `<div class="pic"><div class="svg">${f.p}</div><div class="h">${box(f.a, key)}</div></div>`;
     if (f.d) return `<div class="pic">${dotsHTML(f.d)}<div class="h">${box(f.a, key)}</div></div>`;
     return `<div class="h">${across(f, key)}</div>`;
   }
-  const rowMin = f => f.g ? (f.g.k === 'clock' ? 62 : f.g.k === 'frac' ? 64 : 22 + 11 * Math.ceil(f.g.v.length / 4)) : f.f === 'bracket' ? 27 : (f.p || f.d) ? 36 : f.f === 'bar' ? 21 : isFrA(String(f.a)) ? 32 : /\d\/\d|□\/|\/□/.test(f.t) ? 24 : 17;
+  const mN = g => (g.v || []).length + (g.c || []).length;   // notes and coins in a money picture
+  // money: the picture on the left, the answer on the right (Tim 19 Dec), so a row is only as tall as the notes
+  const rowMin = f => f.g ? (f.g.k === 'clock' ? 62 : f.g.k === 'frac' ? 64 : 12 + 10.5 * Math.ceil(mN(f.g) / 4)) : f.f === 'bracket' ? 27 : (f.p || f.d) ? 36 : f.f === 'bar' ? 21 : isFrA(String(f.a)) ? 32 : /\d\/\d|□\/|\/□/.test(f.t) ? 24 : 17;
   // width (mm) of an across prompt at 13.5pt Andika (measured: digits and signs 2.79, space 1.28 + .3 word space)
   const CW = { ' ': 1.58, ',': 1.51, '.': 1.49, '½': 3.72 };
   function width(f) {
-    if (f.g) return f.g.k === 'clock' ? 52 : f.g.k === 'frac' ? 46 : 20 + 19 * Math.min(4, f.g.v.length);
+    if (f.g) return f.g.k === 'clock' ? 52 : f.g.k === 'frac' ? 46 : 19 * Math.min(4, mN(f.g)) + 8 + (/dh/.test(f.t) ? 6 : 9) + String(f.a).replace(/\D/g, '').length * 6.3 + 4;
     if (f.p || f.d || f.f === 'bracket') return 30;
     if (f.f === 'bar') return 28;
     const t = promptOf(f).replace(FRT, (m, n, d) => n === '□' || d === '□' ? '□' : n.length >= d.length ? n : d).replace('□', ''), fa = isFrA(String(f.a)) ? String(f.a).split('/').sort((x, y) => y.length - x.length)[0] : String(f.a), dig = isCmp(f) ? 0 : fa.replace(/,/g, '').length;
@@ -515,7 +517,7 @@ h1{font:700 19pt/1.15 Lexend;margin:1mm 0 1.6mm;display:flex;align-items:center;
 .pic{display:flex;flex-direction:column;align-items:center;gap:1.6mm;padding-top:5mm}
 .pic .h{padding:0}
 .pic .svg svg{width:auto;height:17mm;max-width:38mm;display:block}
-.pic.gp.clock .svg svg{width:45mm;height:45mm;max-width:none}.pic.gp.frac .svg svg{height:22mm;width:auto;max-width:40mm}.pic.gp.frac .svg svg.bar{height:auto;width:40mm}.fr.fx{font-size:1em}.fr.fb{font-size:1em;margin:0 1mm}.fr.fb b{padding:.6mm .8mm}.fr.fb .db{margin:0}.pic.gp.money .svg svg{height:auto;width:100%;max-width:80mm}.pic.gp{padding-top:4mm}.db b.co{font:700 15pt/9.4mm Andika;padding:0 .6mm;border-left:1.2px dashed #888}.db b.co+i{border-left:1.2px dashed #888}.pic.gp .h{padding:0}
+.pic.gp.clock .svg svg{width:45mm;height:45mm;max-width:none}.pic.gp.frac .svg svg{height:22mm;width:auto;max-width:40mm}.pic.gp.frac .svg svg.bar{height:auto;width:40mm}.fr.fx{font-size:1em}.fr.fb{font-size:1em;margin:0 1mm}.fr.fb b{padding:.6mm .8mm}.fr.fb .db{margin:0}.pic.gp.money{flex-direction:row;justify-content:center;gap:5mm;padding-top:3.5mm}.pic.gp.money .svg svg{height:auto;width:100%;max-width:80mm}.pic.gp.money .h{white-space:nowrap}.pic.gp{padding-top:4mm}.db b.co{font:700 15pt/9.4mm Andika;padding:0 .6mm;border-left:1.2px dashed #888}.db b.co+i{border-left:1.2px dashed #888}.pic.gp .h{padding:0}
 .tfs{display:flex;flex-direction:column;gap:1.2mm}
 .tf{display:grid;grid-template-columns:repeat(5,6.2mm);border:1.6px solid var(--ink);background:var(--ink);gap:1px}
 .tf i{width:6.2mm;height:6.2mm;background:#fff;position:relative}
