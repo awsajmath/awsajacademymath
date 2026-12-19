@@ -164,9 +164,9 @@
 
   // Tim, 13 Dec: the rebuilt types. The strand assessment before every unit is gone: the placement check is given once per strand.
   const WHEN = {
-    grade: ['Start of each strand\'s first unit in a domain: the strand placement test (Form A or Form B). The unit pre-assessment on the unit\'s first day (day 2 when the strand placement test is on day 1), in the version that matches the pacing (Standard, Priority or Essential).',
-            'End of each week: the weekly quiz. Last day of the unit: the unit post-assessment. End of the domain: the domain test, Version A for everyone and Version B to retake.'],
-    intervention: ['Once per strand, at the start: the strand placement test (Form A or Form B). It shows the grade where each student starts.',
+    grade: ['Start of each strand\'s first unit in a domain: the strand assessment (Form A or Form B). The unit pre-assessment on the unit\'s first day (day 2 when the strand assessment is on day 1), in the version that matches the pacing (Standard, Priority or Essential).',
+            'End of each week: the weekly quiz. Last day of the unit: the unit post-assessment. End of the domain: the domain assessment, Version A for everyone and Version B to retake.'],
+    intervention: ['Once per strand, at the start: the strand assessment (Form A or Form B). It shows the grade where each student starts.',
                    'Each grade: the step check Before on the first day, a weekly quiz on each review day, After A on the last day, and After B only for students who missed After A.']
   };
 
@@ -292,6 +292,59 @@
     const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = me.src.replace(/assess\.js(\?.*)?$/, 'assess.css'); l.dataset.assessCss = '1'; document.head.appendChild(l);
   })();
 
+  /* ---------- one name per assessment (Tim, 19 Dec, mockup 05 B): a coloured chip with a black hover tip (gold title),
+     and one "Assessment names" key card. Teacher words: "Strand assessment", never "strand test" or "placement test". */
+  const NAMES = {
+    strand: ['Strand assessment', 'STRAND ASSESSMENT', "First day of a strand's first unit. Form A or Form B.", 'Use the score to place each student on the right step.'],
+    unit: ['Unit pre/post', 'UNIT PRE/POST', "Pre on the unit's first day, post on its last day.", 'Reteach the gaps, then see the growth.'],
+    quiz: ['Weekly quiz', 'WEEKLY QUIZ', 'End of each week, 4 questions.', 'Catch gaps early.'],
+    domain: ['Domain assessment', 'DOMAIN ASSESSMENT', 'End of the domain. Version A for everyone, Version B to retake.', 'See what each student kept from the domain.'],
+    step: ['Step check', 'STEP CHECK', 'Before and after each Intervention step.', 'Move up a step, or repeat it.']
+  };
+  const chip = (kind, label) => { const n = NAMES[kind] || NAMES.unit;
+    return `<span class="an-chip an-${kind in NAMES ? kind : 'unit'}" tabindex="0" data-an="${esc(kind)}">${esc(label || n[1])}<span class="an-tip" role="tooltip"><b>${esc(n[0])}</b>` +
+      `<span><i>When:</i> ${esc(n[2])}</span><span><i>Then:</i> ${esc(n[3])}</span></span></span>`; };
+  const namesKey = () => `<details class="an-key"><summary>? Assessment names</summary><div class="an-card"><h3>Assessment names</h3>` +
+    Object.keys(NAMES).map(k => `<div class="an-kr">${chip(k)}<span><b>When:</b> ${esc(NAMES[k][2])} <b>Then:</b> ${esc(NAMES[k][3])}</span></div>`).join('') + '</div></details>';
+
+  /* ---------- the three-part "Poster block" button (Tim, 19 Dec, mockups 15c and 15d Design 3): one squared block with a thick
+     ink outline and a hard shadow, in three EQUAL parts: green PRINT Paper, black SHOW On the board, purple CHECK Key. A fixed
+     width Form switch (Form A | B, Pre | Post, Version A | B) sits before it, so the three parts line up on every row; a row
+     with one form leaves that space empty. Extras after the block: Print (no new tab) and Key on the board (key slides).
+     forms: [[label, paper, key], ...] (1 or 2; empty papers are dropped). Used by assess-lib.js (Assessments page) and
+     index.html (assessment rows in the grade page lesson list). */
+  const IC3 = {
+    paper: '<svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"><path d="M6 4l14 8-14 8z"/></svg>',
+    board: '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="1.5"/><path d="M12 16v4M8 20h8"/></svg>',
+    key: '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="7.5" cy="12" r="3.5"/><path d="M11 12h10M17 12v3M20 12v2"/></svg>'
+  };
+  function part3(kind, word, label, h, title) {
+    const inner = `<small>${esc(word)}</small><b>${IC3[kind]}${esc(label)}</b>`;
+    return h ? `<a class="ab3-p ab3-${kind}" href="${esc(url(h))}" target="_blank" rel="noreferrer" title="${esc(title)}" data-ab3-part="${kind}">${inner}</a>`
+      : `<span class="ab3-p ab3-${kind} ab3-off" aria-disabled="true" title="${esc(label)}: not ready yet" data-ab3-part="${kind}">${inner}</span>`;
+  }
+  function block3Inner(f) {
+    const sl = slidesHref(f[1]), ks = slidesHref(f[2]);
+    return `<span class="ab3-blk">${part3('paper', 'Print', 'Paper', f[1], 'The paper (PDF) to print for each student')}` +
+      `${part3('board', 'Show', 'On the board', sl, 'The questions on the board, one at a time, no answers')}${part3('key', 'Check', 'Key', f[2], 'The answer key (PDF)')}</span>` +
+      `<span class="ab3-x">${f[1] ? `<button type="button" class="ab3-xb" data-print-pdf="${esc(url(f[1]))}" title="Print the paper without leaving the page">Print</button>` : ''}` +
+      `${ks ? `<a class="ab3-xb ab3-ks" href="${esc(url(ks))}" target="_blank" rel="noreferrer" title="Go over the key one question at a time (Show answer, step by step)">Key on the board</a>` : ''}</span>`;
+  }
+  function block3(forms, attrs) {
+    forms = (forms || []).filter(f => f && f[1]);
+    if (!forms.length) return `<div class="ab3"${attrs || ''}><span class="ab3-sw"></span><span class="as-none">not built yet</span></div>`;
+    const sw = forms.length > 1 ? `<span class="ab3-sw" role="group" aria-label="Which form">${forms.map((f, i) => `<button type="button" class="ab3-f" data-ab3-i="${i}" aria-pressed="${i ? 'false' : 'true'}">${esc(f[0])}</button>`).join('')}</span>`
+      : `<span class="ab3-sw ab3-one"></span>`;
+    return `<div class="ab3" data-ab3-forms="${esc(JSON.stringify(forms))}"${attrs || ''}>${sw}<span class="ab3-in">${block3Inner(forms[0])}</span></div>`;
+  }
+  document.addEventListener('click', e => {
+    const b = e.target.closest && e.target.closest('.ab3-f'); if (!b) return;
+    const w = b.closest('.ab3'); let F = []; try { F = JSON.parse(w.dataset.ab3Forms || '[]'); } catch (er) { }
+    const f = F[+b.dataset.ab3I]; if (!f) return;
+    w.querySelectorAll('.ab3-f').forEach(x => x.setAttribute('aria-pressed', x === b ? 'true' : 'false'));
+    w.querySelector('.ab3-in').innerHTML = block3Inner(f);
+  });
+
   window.AwsajAssess = { load, weeklyQuiz, pathQuizzes, domainExam, placement, stepChecks, ccssOf, strandTest, unitIds, unitTests, rungTests, siteUnits, links, gname, WHEN,
-    pick, url, strip, strandPanel, strandStep, prePostSteps, ccssBtn, keys, btn, ckBtn, slidesHref, printBtn, printPdf, formOf, formBtn, setPrefix: p => { PREFIX = p || ''; } };
+    pick, url, strip, NAMES, chip, namesKey, block3, strandPanel, strandStep, prePostSteps, ccssBtn, keys, btn, ckBtn, slidesHref, printBtn, printPdf, formOf, formBtn, setPrefix: p => { PREFIX = p || ''; } };
 })();

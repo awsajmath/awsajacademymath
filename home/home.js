@@ -321,9 +321,9 @@
   var KEY = "awsaj_class", PACE_KEY = "awsajAssess:pace";
   var PACES = ["Standard", "Priority", "Essential"];
   var PACE_HELP = { Standard: "every lesson", Priority: "a shorter path", Essential: "the shortest path" };
-  var ASSESS = [["strand", "Strand placement tests", "At the start of each strand's first unit in a domain, Form A or Form B"], ["unit", "Unit assessments", "Pre-assessment on the first day, post-assessment on the last day"],
+  var ASSESS = [["strand", "Strand assessments", "At the start of each strand's first unit in a domain, Form A or Form B"], ["unit", "Unit assessments", "Pre-assessment on the first day, post-assessment on the last day"],
     ["intervention", "Step checks", "On the pathway: Before, After A and After B (only for students who missed After A)"], ["quiz", "Weekly quizzes", "One a week, for the pacing you teach (on the pathway: each review day)"],
-    ["ccss", "Domain tests", "At the end of each domain: Version A for everyone, Version B to retake"]];
+    ["ccss", "Domain assessments", "At the end of each domain: Version A for everyone, Version B to retake"]];
   var GRADE_IDS = ["PK", "K", "G1", "G2", "G3", "G4", "G5"];
   // groups in the class: the lesson Guide shows the support lines for these (simplify-player reads awsaj_class.groups)
   var GROUPS = [["ell", "ELL", "English language learners"], ["tier23", "Tier 2-3", "Students who need more support (Tier 2 and Tier 3)"]];
@@ -992,20 +992,20 @@
         var ex = A.domainExam ? A.domainExam(D, c.grade, dom) : null, b0 = bs[0], bE = bs.filter(function (b) { return typeof maBlockExam === "function" && maBlockExam(pg, plan.blocks[b].u); })[0] || bs[bs.length - 1];
         var nm = (ex && ex.name) || (typeof DOMAINS !== "undefined" && (DOMAINS[dom] || {}).name) || dom, p0 = at(b0, 0), rE = plan.blocks[bE].rows, p1 = at(bE, rE.length - 1);
         preAt[b0] = 1;
-        // Tim, 17 Dec: day 1 of the domain = the strand placement test of each strand the domain teaches; the domain test at the end
-        // Tim, 17 Dec (card): each strand's placement test at the start of its first unit in the domain; the domain test at the end
+        // Tim, 17 Dec: day 1 of the domain = the strand assessment of each strand the domain teaches; the domain assessment at the end
+        // Tim, 17 Dec (card): each strand's placement test at the start of its first unit in the domain; the domain assessment at the end
         if (inc.strand) { var seen = {};
           bs.forEach(function (b) { plan.blocks[b].rows.forEach(function (r, j) { var u = r.other || !r.id ? {} : UN[r.id] || {}, sl = u.strand_slug; if (!sl || seen[sl]) return; seen[sl] = 1;
             var sf = A.pick(A.strandTest(T, sl)), p = at(b, j); if (plan.unitInfo[r.id] && plan.unitInfo[r.id].first.b === b && plan.unitInfo[r.id].first.j === j) sDay[r.id] = 1;
-            add({ wk: p.wk, day: p.day, path: "grade", kind: "placement", type: "Strand placement test · start of the unit · Form A or Form B", name: u.strand || sl, order: 0, key: "strand:" + sl,
+            add({ wk: p.wk, day: p.day, path: "grade", kind: "placement", type: "Strand assessment · start of the unit · Form A or Form B", name: u.strand || sl, order: 0, key: "strand:" + sl,
               links: [{ label: "Form A", href: sf.A }, { label: "Form B", href: sf.B }, { label: "Key A", href: sf.AKey }, { label: "Key B", href: sf.BKey }] }); }); }); }
         if (!inc.ccss) return;
-        add({ wk: p1.wk, day: p1.day, path: "grade", kind: "exam", type: "Domain test · end of the domain · Version A for everyone, Version B to retake", name: nm, order: 5, key: "exam:" + c.grade + ":" + bE, ccss: ex ? ex.ccss : [],
+        add({ wk: p1.wk, day: p1.day, path: "grade", kind: "exam", type: "Domain assessment · end of the domain · Version A for everyone, Version B to retake", name: nm, order: 5, key: "exam:" + c.grade + ":" + bE, ccss: ex ? ex.ccss : [],
           links: ex ? [{ label: "Version A", href: ex.pre }, { label: "Key A", href: ex.preKey }, { label: "Version B", href: ex.post }, { label: "Key B", href: ex.postKey }] : [] });
       });
       Object.keys(plan.unitInfo).sort(function (x, y) { var X = plan.unitInfo[x].first, Y = plan.unitInfo[y].first; return X.wk < Y.wk ? -1 : X.wk > Y.wk ? 1 : plan.order.indexOf(X.b) - plan.order.indexOf(Y.b) || X.j - Y.j; }).forEach(function (id) {
         var I = plan.unitInfo[id], u = UN[id] || {}, nm = u.name || id, f = A.pick(((A.unitTests(T, id, pace)[0]) || {}).links || []);
-        var day2 = sDay[id] && plan.blocks[I.first.b].rows.length > I.first.j + 1;    // the strand placement test is on the unit's first day
+        var day2 = sDay[id] && plan.blocks[I.first.b].rows.length > I.first.j + 1;    // the strand assessment is on the unit's first day
         var s0 = at(I.first.b, I.first.j), s0b = day2 ? at(I.first.b, I.first.j + 1) : s0, s1 = at(I.end.b, I.end.j);
         if (s0b.wk === s0.wk && s0b.day === s0.day && day2) s0b = { wk: s0.wk, day: Math.min(weekInfo(s0.wk).days - 1, s0.day + 1) };
         if (inc.unit) {
@@ -1026,7 +1026,7 @@
       var wks = weeks(), i0 = Math.max(0, wks.indexOf(c.iv.start || curWeek())), nW = Math.max(1, Math.ceil(nSteps / RUNG_PER_WEEK)), gn = gradeOf(R.grade).name;
       var wEnd = wks[Math.min(wks.length - 1, i0 + nW - 1)], wB = wks[Math.min(wks.length - 1, i0 + nW)];
       if (inc.strand) { var sf2 = A.pick(A.strandTest(T, S.id));
-        add({ wk: wks[i0], day: 0, path: "intervention", kind: "placement", type: "Strand placement test · once per strand · Form A or Form B", name: S.name + " (where each student starts)", order: 0, key: "strand:" + S.id,
+        add({ wk: wks[i0], day: 0, path: "intervention", kind: "placement", type: "Strand assessment · once per strand · Form A or Form B", name: S.name + " (where each student starts)", order: 0, key: "strand:" + S.id,
           links: [{ label: "Form A", href: sf2.A }, { label: "Form B", href: sf2.B }, { label: "Key A", href: sf2.AKey }, { label: "Key B", href: sf2.BKey }] }); }
       if (inc.intervention) {
         var parts = A.stepChecks ? A.stepChecks(T, S.id, R.grade) : [];
