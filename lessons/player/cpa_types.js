@@ -8703,7 +8703,7 @@
       S.querySelectorAll('circle').forEach(e => { const o = off(e); if (!o) return; const px = A(e, 'cx') + o[0], py = A(e, 'cy') + o[1], r = A(e, 'r');
         if (r < 3.5 || r > step * .8 || !inG(px, py, 2)) { if (inG(px, py, 2) && r > step * .8) odd++; return; }
         const x = coSn(X(px)), y = coSn(Y(py)); if (x == null || y == null) { odd++; return; } pts.push({ x, y, px, py, mk: 'dot', r }); });
-      const dk = lines.filter(l => !l.dash && coLum(l.st) >= 0 && coLum(l.st) < .5 && Math.abs(Math.abs(l.x2 - l.x1) - Math.abs(l.y2 - l.y1)) < 1.5 && Math.abs(l.x2 - l.x1) > 3 && Math.abs(l.x2 - l.x1) < step * .7);
+      const dk = lines.filter(l => !l.dash && coLum(l.st) >= 0 && coLum(l.st) < .5 && Math.abs(Math.abs(l.x2 - l.x1) - Math.abs(l.y2 - l.y1)) < 1.5 && Math.abs(l.x2 - l.x1) > 3 && Math.abs(l.x2 - l.x1) < step * .95);
       const usedL = new Set();
       dk.forEach(l => { if (usedL.has(l)) return; const mx = (l.x1 + l.x2) / 2, my = (l.y1 + l.y2) / 2;
         const m = dk.find(k => k !== l && !usedL.has(k) && Math.abs((k.x1 + k.x2) / 2 - mx) < 1 && Math.abs((k.y1 + k.y2) / 2 - my) < 1 && Math.sign((k.x2 - k.x1) * (k.y2 - k.y1)) !== Math.sign((l.x2 - l.x1) * (l.y2 - l.y1)));
@@ -8711,12 +8711,14 @@
       const polys = [];
       S.querySelectorAll('polygon, path, rect').forEach(e => { const o = off(e); if (!o) return; const t = e.tagName.toLowerCase(); let v = null;
         if (t === 'polygon') { const n = String(e.getAttribute('points') || '').trim().split(/[\s,]+/).map(Number); if (n.length % 2 || n.some(isNaN)) { odd++; return; } v = []; for (let i = 0; i < n.length; i += 2) v.push([n[i], n[i + 1]]); }
-        else if (t === 'path') { const d = String(e.getAttribute('d') || '').trim(); if (!/^M[\d\s.,LZz-]+$/.test(d)) { if (inG(0, 0, 1e9)) odd++; return; }
-          v = [...d.matchAll(/[ML]\s*([-\d.]+)[\s,]+([-\d.]+)/g)].map(m => [+m[1], +m[2]]); }
+        else if (t === 'path') { const d = String(e.getAttribute('d') || '').trim(); if (!/^M[\d\s.,LlZz-]+$/.test(d)) { if (inG(0, 0, 1e9)) odd++; return; }
+          v = []; for (const m of d.matchAll(/([MLl])\s*([-\d.]+)[\s,]+([-\d.]+)/g)) { const q = v[v.length - 1]; v.push(m[1] === 'l' && q ? [q[0] + +m[2], q[1] + +m[3]] : [+m[2], +m[3]]); } }
         else { if (e.getAttribute('opacity') === '0' || coLum(e.getAttribute('fill')) === 1 && !e.getAttribute('stroke')) return; const x0 = A(e, 'x'), y0 = A(e, 'y'), w = A(e, 'width'), h = A(e, 'height');
           if (w > step * 1.3 && (Math.abs(x0 - gx0) < 1 && Math.abs(y0 - gy0) < 1 || coLum(e.getAttribute('fill')) === 1)) return; v = [[x0, y0], [x0 + w, y0], [x0 + w, y0 + h], [x0, y0 + h]]; }
         v = v.map(p => [p[0] + o[0], p[1] + o[1]]); if (v.length < 3) return;
         if (!v.some(p => inG(p[0], p[1], -1))) return;   // the axis arrow heads and the answer boxes are outside the grid
+        if (v.length === 3) { const f = String(e.getAttribute('fill') || '').toLowerCase(), cx = (v[0][0] + v[1][0] + v[2][0]) / 3, cy = (v[0][1] + v[1][1] + v[2][1]) / 3;   // the head of an arrow the card draws
+          if (lines.some(l => !l.dash && l.sw >= 3.5 && String(l.st || '').toLowerCase() === f && Math.min(Math.hypot(l.x1 - cx, l.y1 - cy), Math.hypot(l.x2 - cx, l.y2 - cy)) < step * .6)) return; }
         polys.push({ v, fill: e.getAttribute('fill') }); });
       for (const P of polys) { const g = P.v.map(p => [coSn(X(p[0])), coSn(Y(p[1]))]), xs = P.v.map(p => p[0]), ys = P.v.map(p => p[1]), bw = Math.max(...xs) - Math.min(...xs), bh = Math.max(...ys) - Math.min(...ys);
         if (g.every(p => p[0] != null && p[1] != null) && Math.max(bw, bh) > step * .9) { const vv = g.filter((p, i) => !i || p[0] !== g[i - 1][0] || p[1] !== g[i - 1][1]); if (vv.length > 1 && vv[0][0] === vv[vv.length - 1][0] && vv[0][1] === vv[vv.length - 1][1]) vv.pop();
@@ -8725,11 +8727,15 @@
           const mk = { 3: 'triangle', 4: 'square', 6: 'hexagon', 10: 'star' }[P.v.length];
           if (x != null && y != null && mk) { pts.push({ x, y, px: cx, py: cy, mk }); continue; } }
         odd++; }
+      // a dashed line from a point to an axis (the card's reading guide), not a mirror: it does not cross the whole grid
+      const guide = (x1, y1, x2, y2) => (Math.abs(x1 - x2) < .5 || Math.abs(y1 - y2) < .5) && [[x1, y1], [x2, y2]].some(p => Math.abs(p[0] - a) < 1.5 || Math.abs(p[1] - c) < 1.5);
+      const span = (x1, y1, x2, y2) => Math.abs(x1 - x2) < .5 ? Math.abs(y1 - y2) >= gy1 - gy0 - step * .6 : Math.abs(x1 - x2) >= gx1 - gx0 - step * .6;
       S.querySelectorAll('[stroke-dasharray]').forEach(e => { if (e.tagName.toLowerCase() !== 'line') { odd++; return; } const o = off(e); if (!o) return;
         const x1 = A(e, 'x1') + o[0], y1 = A(e, 'y1') + o[1], x2 = A(e, 'x2') + o[0], y2 = A(e, 'y2') + o[1];
+        if (!span(x1, y1, x2, y2) && guide(x1, y1, x2, y2)) return;
         if (Math.abs(x1 - x2) < .5 && Math.abs(y1 - y2) >= step * 2) { const at = coSn(X(x1)); if (at == null) { odd++; return; } mirrors.push({ dir: 'v', at }); }
         else if (Math.abs(y1 - y2) < .5 && Math.abs(x1 - x2) >= step * 2) { const at = coSn(Y(y1)); if (at == null) { odd++; return; } mirrors.push({ dir: 'h', at }); }
-        else odd++; });
+        else if (!guide(x1, y1, x2, y2)) odd++; });
       for (let i = pts.length - 1; i > 0; i--) if (pts.slice(0, i).some(p => p.x === pts[i].x && p.y === pts[i].y && p.mk === pts[i].mk)) pts.splice(i, 1);   // a marker drawn twice
       // the letters on the grid name the points (nearest) and the shapes (inside)
       let bad = false;
@@ -8762,9 +8768,10 @@
       b += `<line x1="${L}" y1="${py(ay)}" x2="${px(x1) + 18}" y2="${py(ay)}" stroke="${BLUE}" stroke-width="3.2"/><path d="M${px(x1) + 26} ${py(ay)}l-11 -6v12z" fill="${BLUE}"/>` + txt(px(x1) + 34, py(ay) - 14, 'x', { size: 20, fill: BLUE });
       b += `<line x1="${px(ax)}" y1="${py(y0)}" x2="${px(ax)}" y2="${T - 14}" stroke="${RED}" stroke-width="3.2"/><path d="M${px(ax)} ${T - 22}l-6 11h12z" fill="${RED}"/>` + txt(px(ax) + 16, T - 16, 'y', { size: 20, fill: RED });
       const fs = s < 28 ? 14 : 17, hl = t => t.replace('<text ', '<text stroke="#fff" stroke-width="4" paint-order="stroke" ');
-      for (let x = x0; x <= x1; x++) if (!(quad && x === 0)) labs += hl(txt(px(x) - (x === 0 ? 8 : 0), py(ay) + 18, coF(x), { size: fs, fill: x === 0 ? INK : BLUE }));
+      const c0 = (o.counters || []).some(p => p[0] === 0 && p[1] === 0);   // a counter on 0: the 0 moves down and left, clear of it
+      for (let x = x0; x <= x1; x++) if (!(quad && x === 0)) labs += hl(txt(px(x) - (x === 0 ? (c0 ? 20 : 8) : 0), py(ay) + (x === 0 && c0 ? 24 : 18), coF(x), { size: fs, fill: x === 0 ? INK : BLUE }));
       for (let y = y0; y <= y1; y++) if (y !== 0) labs += hl(txt(px(ax) - 8, py(y) + 1, coF(y), { size: fs, fill: RED, anchor: 'end' }));
-      if (quad) labs += hl(txt(px(0) - 8, py(0) + 16, '0', { size: fs - 2 })); }
+      if (quad) labs += hl(txt(px(0) - (c0 ? 20 : 8), py(0) + (c0 ? 22 : 16), '0', { size: fs - 2 })); }
     if (o.mirror) b += o.mirror.dir === 'v' ? `<line x1="${px(o.mirror.at)}" y1="${T - 6}" x2="${px(o.mirror.at)}" y2="${py(y0) + 6}" stroke="${CO_GREEN}" stroke-width="4.5" stroke-dasharray="12 8"/>`
       : `<line x1="${L - 6}" y1="${py(o.mirror.at)}" x2="${px(x1) + 6}" y2="${py(o.mirror.at)}" stroke="${CO_GREEN}" stroke-width="4.5" stroke-dasharray="12 8"/>`;
     (o.shapes || []).forEach(S => { b += `<polygon points="${S.v.map(p => `${px(p[0])},${py(p[1])}`).join(' ')}" fill="${S.fill || '#9ECBE8'}" fill-opacity=".8" stroke="${INK}" stroke-width="2.6" stroke-linejoin="round"/>`;
@@ -8777,11 +8784,32 @@
       b += `<line x1="${ax}" y1="${ay}" x2="${ex}" y2="${ey}" stroke="${A.c}" stroke-width="5" stroke-linecap="round"/><path d="M${bx} ${by}L${ex - uy * 9} ${ey + ux * 9}L${ex + uy * 9} ${ey - ux * 9}z" fill="${A.c}"/>`; });
     (o.counters || []).forEach(p => { b += `<circle cx="${px(p[0])}" cy="${py(p[1])}" r="${Math.min(15, s * .36)}" fill="${RED}" stroke="#7A1010" stroke-width="2"/>`; });
     b += labs;
-    (o.pts || []).forEach(p => { b += p.mk === 'cross' ? `<path d="M${px(p.x) - 7} ${py(p.y) - 7}l14 14M${px(p.x) + 7} ${py(p.y) - 7}l-14 14" stroke="${INK}" stroke-width="3.6" stroke-linecap="round"/>`
-      : `<circle cx="${px(p.x)}" cy="${py(p.y)}" r="7.5" fill="${p.c || CO_DOT}" stroke="#fff" stroke-width="2"/>`;
-      if (p.n) b += `<text x="${px(p.x) + 10}" y="${py(p.y) - 11}" font-family="Lexend,Andika,sans-serif" font-size="20" font-weight="700" fill="${p.c || CO_DOT}" stroke="#fff" stroke-width="4" paint-order="stroke">${p.n}</text>`; });
+    (o.pts || []).forEach(p => { b += coMk(px(p.x), py(p.y), p.mk, p.c);
+      const lx = p.x < 0 ? -10 : 10, ly = p.y < 0 ? 26 : -11;   // left of the y-axis and below the x-axis the label sits outward, clear of the axis numbers
+      if (p.n) b += `<text x="${px(p.x) + lx}" y="${py(p.y) + ly}"${p.x < 0 ? ' text-anchor="end"' : ''} font-family="Lexend,Andika,sans-serif" font-size="20" font-weight="700" fill="${p.c || CO_DOT}" stroke="#fff" stroke-width="4" paint-order="stroke">${p.n}</text>`; });
     (o.ring || []).forEach(p => { b += `<circle cx="${px(p[0])}" cy="${py(p[1])}" r="14" fill="none" stroke="${GOLD}" stroke-width="4"/>`; });
     return svg(W, H, b);
+  }
+  // a marker as the card draws it: a dot, a cross, or a small triangle, square, hexagon or star in its own color
+  function coMk(x, y, mk, c) {
+    const pg = (n, r, r2, f) => `<polygon points="${Array.from({ length: n }, (_, i) => { const t = -Math.PI / 2 + i * Math.PI * 2 / n, q = r2 && i % 2 ? r2 : r; return `${(x + q * Math.cos(t)).toFixed(1)},${(y + q * Math.sin(t)).toFixed(1)}`; }).join(' ')}" fill="${f}" stroke="${INK}" stroke-width="2" stroke-linejoin="round"/>`;
+    if (mk === 'cross') return `<path d="M${x - 8} ${y - 8}l16 16M${x + 8} ${y - 8}l-16 16" stroke="${INK}" stroke-width="4" stroke-linecap="round"/>`;
+    if (mk === 'triangle') return pg(3, 13, 0, '#F2A7C3');
+    if (mk === 'square') return `<rect x="${x - 10}" y="${y - 10}" width="20" height="20" fill="#F6B24A" stroke="${INK}" stroke-width="2"/>`;
+    if (mk === 'hexagon') return pg(6, 12, 0, '#B39DDB');
+    if (mk === 'star') return pg(10, 14, 6, '#A8D98B');
+    return `<circle cx="${x}" cy="${y}" r="7.5" fill="${c || CO_DOT}" stroke="#fff" stroke-width="2"/>`;
+  }
+  // a number line for one coordinate: a jump of d from v, the end in a gold ? box (a move too big for a grid)
+  function coJump(lab, v, d, col) {
+    const W = 560, x0 = 60, x1 = W - 40, y = 74, lo = Math.min(v, v + d), hi = Math.max(v, v + d), pad = Math.max(1, Math.round((hi - lo) / 5));
+    const a = lo - pad, z = hi + pad, X = n => x0 + (n - a) / (z - a) * (x1 - x0), e = v + d;
+    let b = txt(24, y, `${lab}`, { size: 26, fill: col }) + `<line x1="${x0 - 10}" y1="${y}" x2="${x1 + 12}" y2="${y}" stroke="${INK}" stroke-width="3"/>`;
+    b += `<line x1="${X(v)}" y1="${y - 10}" x2="${X(v)}" y2="${y + 10}" stroke="${INK}" stroke-width="3"/>` + txt(X(v), y + 28, coF(v), { size: 22 });
+    b += `<line x1="${X(e)}" y1="${y - 10}" x2="${X(e)}" y2="${y + 10}" stroke="${INK}" stroke-width="3"/><rect x="${X(e) - 17}" y="${y + 13}" width="34" height="30" rx="5" fill="#FFF3C4" stroke="${GOLD}" stroke-width="2.5"/>` + txt(X(e), y + 29, '?', { size: 22, fill: GOLD });
+    const mx = (X(v) + X(e)) / 2;
+    b += `<path d="M${X(v)} ${y - 6} Q${mx} ${y - 62} ${X(e)} ${y - 6}" fill="none" stroke="${col}" stroke-width="4"/><path d="M${X(e)} ${y - 4}l${d > 0 ? -12 : 12} -8l${d > 0 ? 2 : -2} 12z" fill="${col}"/>` + txt(mx, y - 46, `${d > 0 ? '+' : '−'}${Math.abs(d)}`, { size: 22, fill: col });
+    return svg(W, 124, b);
   }
   // a grid for points in the words: the first quadrant from 0, or 4 quadrants
   const coOwn = ps => { const xs = ps.map(p => p[0]), ys = ps.map(p => p[1]); const neg = xs.some(v => v < 0) || ys.some(v => v < 0);
@@ -8792,7 +8820,8 @@
   T.push({ id: 'coordinates', match(t, ctx) {
     ctx = ctx || {};
     const G0 = String(ctx.grade || (window.LESSON || {}).grade || '').toUpperCase(), L = String((window.LESSON || {}).id || '').toLowerCase().replace(/_/g, '-'), quick = ctx.mode === 'quick';
-    if (!/^G[3-5]$/.test(G0) || /line-plot|line-graph|perimeter|area|symmetr|pattern|ordered-pairs/.test(L)) return null;
+    // other lessons: only a quick translation fact ("Translation(2, 3) moves 3 right: new point?") or a bare plot fact ("Plot (3, 4): 3 across, 4 up.")
+    if (!/^G[3-5]$/.test(G0) || /line-plot|line-graph|perimeter|area|symmetr|pattern|ordered-pairs/.test(L) && !(quick && /^\W*(Translation\s*\(\d+, \d+\) moves \d+ (right|left|up|down): new point\?|Plot \(\d+, \d+\): \d+ across, \d+ up\.)\s*$/.test(String(t)))) return null;
     let w = (ctx.el ? cmdWords(ctx.el) : t) || t;
     w = w.replace(/^[^\w★(]*/, '').replace(/^(Coordinates|Translation|Position|Reflection|Reflections|Translations)(?=[A-Z(])/, '').replace(/^[^\w(]*(\d{1,2}\.\s+)?★*\s*/, '').replace(/\s+/g, ' ').trim();
     if (/\bCircle\b|\bWhich\b|\bWho\b/.test(w) || /True|False|\bsays?\b|right\?|correct\?|Explain|wrong|mistake|\bYes\b|quadrant|started|backwards|notice|same point|Name the shape|Label the x-axis/i.test(w)) return null;
@@ -8803,7 +8832,7 @@
     const MV = String.raw`(\d+) (?:squares? )?(right|left|up|down)(?:,? and (\d+) (?:squares? )?(right|left|up|down))?`;
     let gr = ctx.el ? coGrid(ctx.el) : null; const pick = n => gr && gr.pts.filter(p => p.n === n).length === 1 ? gr.pts.find(p => p.n === n) : null;
     const quad = g => g && (g.xr[0] < 0 || g.yr[0] < 0);
-    let kind = null, P = [], G = null, m = null, start = null, B = null, shape = null, mir = null, tail = '', sname = '', given = false;
+    let kind = null, P = [], G = null, m = null, start = null, B = null, shape = null, mir = null, tail = '', sname = '', given = false, pword = 'point', vshape = null;
     let r;
     if ((r = /^(?:Write|What are) the coordinates of (?:points? )?(.+?)[.?](?: (?:Go across first, then up|They are on an axis)\.)?$/.exec(w2)) || (r = /^([A-Z]) = $/.exec(w.replace(/\(\s*,\s*\)/, '').replace(/\s+$/, ' '))) || (r = /^These points are on an axis\. Write their coordinates\.$/.exec(w2))) {
       if (!gr || !gr.lab || gr.odd) return null;
@@ -8813,8 +8842,9 @@
       else if ((m = /^the (triangle|star|hexagon|circle|cross|square)(?: and the (triangle|star|hexagon|circle|cross|square))?$/.exec(tg))) {
         for (const k of [m[1], m[2]].filter(Boolean)) { const mk = k === 'circle' ? 'dot' : k, c = gr.pts.filter(p => p.mk === mk && !p.n); if (c.length !== 1) return null; P.push(Object.assign({}, c[0], { n: '', k })); } }
       else if ((m = /^the (\d) vertices of the (triangle|rectangle|square)$/.exec(tg))) { const sh = gr.shapes.filter(z => z.v.length === +m[1]); if (sh.length !== 1 || gr.pts.length || CO_SH[m[2]] !== +m[1]) return null;
-        P = sh[0].v.map(v => ({ x: v[0], y: v[1], n: '', k: 'vertex' })); gr = Object.assign({}, gr, { pts: P }); }
+        P = sh[0].v.map(v => ({ x: v[0], y: v[1], n: '', k: 'vertex' })); gr = Object.assign({}, gr, { pts: P }); vshape = sh[0]; }
       else return null;
+      pword = /vert/.test(tg) || P.some(p => p.k === 'vertex') ? 'vertex' : P.some(p => p.k) ? 'shape' : 'point';
       G = gr; kind = 'read';
     } else if ((r = new RegExp(String.raw`^Plot (?:and label )?(.+?)(?:: \d+ across,(?: then)? \d+ up)?\.(?: Label (?:it|them)(?: ([A-Z](?:(?:, [A-Z])* and [A-Z])?))?\.)?( Join them\.)?$`).exec(w))) {
       const items = [...r[1].matchAll(new RegExp(String.raw`(?:\b([A-Z]) )?${CO_PT}`, 'g'))];
@@ -8852,9 +8882,13 @@
       || (r = /^(?:Count the squares from|How many squares from) ([A-Z]) to ([A-Z])[.?]$/.exec(w2)) || (r = /^([A-Z]) moves (?:right|left|up|down) to ([A-Z])\. How many squares\?(?: squares)?$/.exec(w2))) {
       if (!gr || gr.odd) return null;
       const byShape = r[3] ? [r[4], r[5], r[3]] : !pick(r[1]) && !pick(r[2]) && gr.shapes.length === 2 && !gr.pts.some(p => p.n) ? [r[1], r[2], 'shape'] : null;
-      if (byShape) { const A0 = gr.shapes.find(s => s.n === byShape[0]), B0 = gr.shapes.find(s => s.n === byShape[1]); if (!A0 || !B0 || A0.v.length !== B0.v.length || gr.shapes.length !== 2) return null;
+      if (byShape) { const bare = gr.shapes.length === 2 && gr.shapes.every(s => !s.n) && !gr.pts.some(p => p.n);   // no letters on the card: A is drawn first (blue), B second
+        const A0 = bare ? gr.shapes[0] : gr.shapes.find(s => s.n === byShape[0]), B0 = bare ? gr.shapes[1] : gr.shapes.find(s => s.n === byShape[1]); if (!A0 || !B0 || A0.v.length !== B0.v.length || gr.shapes.length !== 2) return null;
         if (CO_SH[byShape[2]] && A0.v.length !== CO_SH[byShape[2]]) return null;
-        const lo = v => v.slice().sort((p, q) => p[1] - q[1] || p[0] - q[0])[0], a0 = lo(A0.v), b0 = lo(B0.v), dx = b0[0] - a0[0], dy = b0[1] - a0[1];
+        if (bare) { A0.n = byShape[0]; B0.n = byShape[1]; }
+        const tl = v => v.slice().sort((p, q) => q[1] - p[1] || p[0] - q[0])[0], c0 = gr.pts.length === 2 && gr.pts.every(p => !p.n && p.mk === 'dot') ? gr.pts : null;
+        const on = (S, p) => S.v.some(z => z[0] === p.x && z[1] === p.y);   // the card's own dots on 2 matching corners
+        const a0 = c0 && on(A0, c0[0]) && on(B0, c0[1]) ? [c0[0].x, c0[0].y] : tl(A0.v), b0 = c0 && on(A0, c0[0]) && on(B0, c0[1]) ? [c0[1].x, c0[1].y] : tl(B0.v), dx = b0[0] - a0[0], dy = b0[1] - a0[1];
         const key = v => v.map(p => p.join()).sort().join(';'); if (key(A0.v.map(p => [p[0] + dx, p[1] + dy])) !== key(B0.v)) return null;
         shape = { A: A0, B: B0, word: byShape[2] }; start = { x: a0[0], y: a0[1] }; B = { x: b0[0], y: b0[1] }; }
       else { start = pick(r[1]); B = pick(r[2]); if (!start || !B || gr.shapes.length > 1) return null; }
@@ -8894,66 +8928,87 @@
       G = gr;
     }
     if (!kind) return null;
-    const pic = o => G ? () => coDraw(G, o) : null, base = G ? Object.assign({}, G) : null;
+    const pic = o => G ? () => coDraw(G, o) : null;
     const nm = p => p.n || (p.k ? `the ${p.k}` : given ? coP(p.x, p.y) : 'the point'), q4 = quad(G) || [start, B].some(p => p && (p.x < 0 || p.y < 0));
     const ptsAll = G && G.pts ? G.pts : [];
-    const ways = 'right or left first, then up or down';
-    const say = z => `${z[0]} square${z[0] === 1 ? '' : 's'} ${z[1]}`;
-    let make = [], see = [];
+    const ways = 'right or left first, then up or down', upw = q4 ? 'up or down' : 'up', order = `across first, then ${upw}`;
+    const say = z => `${z[0]} square${z[0] === 1 ? '' : 's'} ${z[1]}`, lr = v => v < 0 ? 'left' : 'right', ud = v => v < 0 ? 'down' : 'up';
+    const cap = x => x.charAt(0).toUpperCase() + x.slice(1);
+    let make = [], see = [], qk = null;
     if (kind === 'read') {
-      const f = P.find(p => p.x && p.y) || null, arr = f ? [{ a: [0, 0], b: [f.x, 0], c: GOLD }] : [], arr2 = f ? arr.concat([{ a: [f.x, 0], b: [f.x, f.y], c: CO_GREEN }]) : [];
-      const who = P.length > 1 ? 'each point' : nm(P[0]);
-      make = [{ text: `Make a big grid on the floor. Put a counter on 0. Slide it ${q4 ? 'right or left along the x-axis, then up or down' : 'along the x-axis, then up'} to ${who === 'each point' ? 'a point' : who}. Count the squares each way.`, pic: pic({ pts: ptsAll, counters: [[0, 0]] }) },
-        { text: `Say the 2 counts in order: ${q4 ? 'across first, then up or down' : 'along first, then up'}.` }];
-      see = f ? [{ text: `Start at 0. Go along the x-axis until you are right ${f.y > 0 ? 'under' : 'above'} ${nm(f)}. That number is the x-coordinate.${q4 ? ' Left of 0 is negative.' : ''}`, pic: pic({ pts: ptsAll, arrows: arr }) },
-        { text: `Then go ${q4 ? 'up or down' : 'up'} to ${nm(f)}. Count the squares: that is the y-coordinate.${q4 ? ' Down from 0 is negative.' : ''}${P.length > 1 ? ` Do the same for each ${P[0].k === 'vertex' ? 'vertex' : 'point'}.` : ''}`, pic: pic({ pts: ptsAll, arrows: arr2 }) }]
-        : [{ text: `Start at 0. Go along the x-axis until you are under ${P.length > 1 ? 'a point' : nm(P[0])}, or on it. That number is the x-coordinate.`, pic: pic({ pts: ptsAll }) },
-        { text: `Then count the squares up to ${P.length > 1 ? 'the point' : nm(P[0])}: that is the y-coordinate. If you do not go along, or do not go up, that number is 0.${P.length > 1 ? ' Do the same for each point.' : ''}` }];
-      see.push(
-        { text: `So write ${P.length > 1 ? `each ${P[0].k === 'vertex' ? 'vertex' : 'point'}` : 'the coordinates'} as (x, y): ${q4 ? 'across' : 'along'} first, then ${q4 ? 'up or down' : 'up'}.` });
+      const many = P.length > 1, f = P.find(p => p.x && p.y) || null, word = pword;
+      const fn = f ? (f.k === 'vertex' ? 'the ringed vertex' : nm(f)) : '', sh = vshape ? [vshape] : [];
+      const o = z => pic(Object.assign({ pts: vshape ? [] : ptsAll, shapes: sh, dots: !!vshape, ring: f && f.k ? [[f.x, f.y]] : [] }, z));
+      const arr = f ? [{ a: [0, 0], b: [f.x, 0], c: GOLD }] : [], arr2 = f ? arr.concat([{ a: [f.x, 0], b: [f.x, f.y], c: CO_GREEN }]) : [];
+      const onY = P.find(p => !p.x && p.y), onX = P.find(p => p.x && !p.y);
+      if (P.some(p => !p.x && !p.y)) return null;
+      make = [{ text: `Make a big grid on the floor. Put a counter on 0. Slide it ${q4 ? 'right or left across the x-axis, then up or down' : 'across the x-axis, then up'} to ${many ? `a ${word}` : nm(P[0])}. Count the squares each way.`, pic: o({ counters: [[0, 0]] }) },
+        { text: `Say the 2 counts in order: ${order}.` }];
+      if (f) see.push({ text: `Start at 0. Go across the x-axis until you are right ${f.y > 0 ? 'under' : 'above'} ${fn}. That number is the x-coordinate.${q4 ? ' Left of 0 is negative.' : ''}`, pic: o({ arrows: arr }) },
+        { text: `Then go ${upw} to ${fn}. Count the squares: that is the y-coordinate.${q4 ? ' Down from 0 is negative.' : ''}${many ? ` Do the same for each ${word}${onX || onY ? ' that is not on an axis' : ''}.` : ''}`, pic: o({ arrows: arr2 }) });
+      const nz = p => p.n || (p.k ? `The ${p.k}` : 'The point');
+      if (onY) see.push({ text: `${nz(onY)} is on the y-axis. You do not go across: the x-coordinate is 0. Count ${ud(onY.y)} to ${nm(onY)}.`, pic: o({ arrows: [{ a: [0, 0], b: [0, onY.y], c: CO_GREEN }], ring: [] }) });
+      if (onX) see.push({ text: `${nz(onX)} is on the x-axis. Count across to ${nm(onX)}. You do not go ${upw}: the y-coordinate is 0.`, pic: o({ arrows: [{ a: [0, 0], b: [onX.x, 0], c: GOLD }], ring: [] }) });
+      see.push({ text: many ? `Write (x, y) for each ${word}: ${order}.` : `Write the coordinates as (x, y): ${order}.` });
+      qk = f ? { text: `Start at 0. Go across to ${f.y > 0 ? 'under' : 'above'} ${nm(f)}, then ${upw} to ${nm(f)}. Read the 2 numbers in that order.`, pic: o({ arrows: arr2 }) } : see[0];
     } else if (kind === 'plot') {
-      const f = P.find(p => p.x && p.y) || P.find(p => p.x) || P[0], X0 = G ? (G.xr[0] <= 0 && G.xr[1] >= 0 ? 0 : G.xr[0]) : 0, Y0 = G ? (G.yr[0] <= 0 && G.yr[1] >= 0 ? 0 : G.yr[0]) : 0;
-      if (X0 !== 0 || Y0 !== 0) return null;
-      const dir = v => v < 0 ? 'left' : 'right', vd = v => v < 0 ? 'down' : 'up';
-      make = [{ text: `Make a big grid on the floor. Put a counter on 0. ${f.x ? `Slide it ${Math.abs(f.x)} ${q4 ? dir(f.x) + ' ' : ''}along the x-axis${f.y ? `, then ${Math.abs(f.y)} ${vd(f.y)}` : ''}` : `Slide it ${Math.abs(f.y)} ${vd(f.y)} the y-axis`}. Put it down there.`, pic: pic({ counters: [[0, 0]] }) },
-        { text: `Check the order: along first, then ${q4 ? 'up or down' : 'up'}.${f.x !== f.y ? ` ${coP(f.x, f.y)} is not the same point as ${coP(f.y, f.x)}.` : ''}` }];
-      const fn = f.n ? `${f.n} ${coP(f.x, f.y)}` : coP(f.x, f.y);
-      see = [{ text: f.x ? `${fn}: start at 0. Go ${Math.abs(f.x)} ${dir(f.x)} along the x-axis.` : `${fn}: the x-coordinate is 0, so stay on the y-axis.`, pic: pic({ arrows: f.x ? [{ a: [0, 0], b: [f.x, 0], c: GOLD }] : [] }) },
-        { text: `${!f.x ? `Go ${Math.abs(f.y)} ${vd(f.y)} the y-axis.` : f.y ? `From there, go ${Math.abs(f.y)} ${vd(f.y)} along the dashed line. Do not go ${vd(f.y)} first.` : 'The y-coordinate is 0, so stay on the x-axis.'}${P.length > 1 ? ' Do the same for each point.' : ''}`, pic: pic({ arrows: f.x ? [{ a: [0, 0], b: [f.x, 0], c: GOLD }] : [], track: { col: f.x } }) },
-        { text: `So mark ${P.length > 1 ? 'each point' : 'the point'} with a cross${P.some(p => p.n) ? ' and write its letter' : ''}.${tail === 'join' ? ' Join the points with a ruler.' : ''}` }];
+      const many = P.length > 1, f = P.find(p => p.x && p.y) || null, X0 = G ? (G.xr[0] <= 0 && G.xr[1] >= 0 ? 0 : G.xr[0]) : 0, Y0 = G ? (G.yr[0] <= 0 && G.yr[1] >= 0 ? 0 : G.yr[0]) : 0;
+      if (X0 !== 0 || Y0 !== 0 || P.some(p => !p.x && !p.y)) return null;
+      const f0 = f || P[0], onY = P.find(p => !p.x && p.y), onX = P.find(p => p.x && !p.y), lab = p => p.n ? `${p.n} ${coP(p.x, p.y)}` : coP(p.x, p.y);
+      const acr = v => q4 ? `${Math.abs(v)} ${lr(v)}` : `${v} across`;
+      make = [{ text: `Make a big grid on the floor. Put a counter on 0. ${f0.x ? `Slide it ${Math.abs(f0.x)} square${Math.abs(f0.x) === 1 ? '' : 's'} ${q4 ? lr(f0.x) : 'across'} on the x-axis${f0.y ? `, then ${Math.abs(f0.y)} ${ud(f0.y)}` : ''}` : `Slide it ${Math.abs(f0.y)} ${ud(f0.y)} the y-axis`}. Leave it there.`, pic: pic({ counters: [[0, 0]] }) },
+        { text: `Check the order: across first, then ${upw}.${f0.x !== f0.y ? ` ${coP(f0.x, f0.y)} is not the same point as ${coP(f0.y, f0.x)}.` : ''}` }];
+      if (f) { const a1 = [{ a: [0, 0], b: [f.x, 0], c: GOLD }];
+        see.push({ text: `${lab(f)}: start at 0. Go ${acr(f.x)} on the x-axis.`, pic: pic({ arrows: a1 }) },
+          { text: `From there, go ${Math.abs(f.y)} ${ud(f.y)} along the dashed line.${many ? ` Do the same for each point${onX || onY ? ' that is not on an axis' : ''}.` : ''}`, pic: pic({ arrows: a1, track: { col: f.x } }) });
+        qk = { text: `${lab(f)}: start at 0. Go ${acr(f.x)}, then ${Math.abs(f.y)} ${ud(f.y)}.`, pic: pic({ arrows: a1.concat([{ a: [f.x, 0], b: [f.x, f.y], c: CO_GREEN }]) }) }; }
+      if (onY) see.push({ text: `${lab(onY)}: the x-coordinate is 0. Do not go across. Go ${Math.abs(onY.y)} ${ud(onY.y)} the y-axis.`, pic: pic({ arrows: [{ a: [0, 0], b: [0, onY.y], c: CO_GREEN }] }) });
+      if (onX) see.push({ text: `${lab(onX)}: go ${acr(onX.x)}. The y-coordinate is 0. Stay on the x-axis.`, pic: pic({ arrows: [{ a: [0, 0], b: [onX.x, 0], c: GOLD }] }) });
+      see.push({ text: `Mark ${many ? 'each point' : 'the point'} with a cross${P.some(p => p.n) ? ` and write ${many ? 'its letter' : 'the letter'}` : ''}.${tail === 'join' ? ' Join the points with a ruler.' : ''}` });
+      if (!qk) qk = see[0];
     } else if (kind === 'move' || kind === 'mark') {
-      const sp = { x: start.x, y: start.y, n: start.n || (given ? '' : start.n), mk: start.mk }, h = m.find(z => D[z[1]][0]), v = m.find(z => D[z[1]][1]), first = m[0];
+      const sp = { x: start.x, y: start.y, n: start.n || '', mk: start.mk }, h = m.find(z => D[z[1]][0]), v = m.find(z => D[z[1]][1]), first = m[0];
       const tr = D[first[1]][0] ? { row: sp.y } : { col: sp.x }, sn = start.n || (given ? coP(start.x, start.y) : 'the point');
       const moves = m.map(say).join(', then ');
-      make = [{ text: `Put a counter on ${sn} on a big grid. Slide it ${moves}.`, pic: pic({ pts: given ? [sp] : ptsAll, counters: [[sp.x, sp.y]] }) },
-        { text: 'Count each square as the counter moves. Look where it stops.' }];
+      const big = !G && given && kind === 'move';   // no grid: the 2 numbers on cards and number lines
+      make = big ? [{ text: `Write x = ${coF(start.x)} and y = ${coF(start.y)} on 2 cards.` },
+        { text: `${h ? `${cap(h[1])} changes the x card.` : ''}${h && v ? ' ' : ''}${v ? `${cap(v[1])} changes the y card.` : ''}` }]
+        : [{ text: `Put a counter on ${sn} on a big grid. Slide it ${moves}.`, pic: pic({ pts: given ? [sp] : ptsAll, counters: [[sp.x, sp.y]] }) },
+          { text: 'Count each square as the counter moves. Look where it stops.' }];
       if (kind === 'mark') {
         see = [{ text: `Start at ${sn}. Count ${say(first)}, along the dashed line.`, pic: pic({ pts: ptsAll, track: tr, ring: [[sp.x, sp.y]] }) },
           ...(m[1] ? [{ text: `From there, count ${say(m[1])}.` }] : []),
-          { text: 'So mark the new point.' }];
+          { text: 'Mark the new point.' }];
+        qk = see[0];
       } else {
-        const x = given ? start.x : null, y = given ? start.y : null;
+        const x = given ? start.x : null, y = given ? start.y : null, dx = h ? D[h[1]][0] * h[0] : 0, dy = v ? D[v[1]][1] * v[0] : 0;
         const hx = h ? (given ? `${coF(x)} ${h[1] === 'right' ? '+' : '−'} ${h[0]}` : `${h[1] === 'right' ? 'add' : 'take away'} ${h[0]}`) : '', vy = v ? (given ? `${coF(y)} ${v[1] === 'up' ? '+' : '−'} ${v[0]}` : `${v[1] === 'up' ? 'add' : 'take away'} ${v[0]}`) : '';
-        see = [{ text: given ? (q4 ? `Find ${coP(x, y)}: ${Math.abs(x)} ${x < 0 ? 'left' : 'right'}, ${Math.abs(y)} ${y < 0 ? 'down' : 'up'}. The move starts here.` : `Find ${coP(x, y)}: ${x} along, ${y} up. The move starts here.`) : `Find ${sn}. Read its coordinates: along the x-axis first, then up.`, pic: pic({ pts: given ? [sp] : ptsAll, track: tr }) },
-          { text: h ? `Right and left change the x-coordinate: ${hx}.` : 'There is no move right or left, so the x-coordinate does not change.' },
-          { text: v ? `Up and down change the y-coordinate: ${vy}.` : 'There is no move up or down, so the y-coordinate does not change.' },
-          { text: /Mark it/.test(w2) ? 'So mark the new point and write its coordinates.' : 'So write the new coordinates.' }];
+        const ah = h ? [{ a: [sp.x, sp.y], b: [sp.x + dx, sp.y], c: GOLD }] : [], av = v ? [{ a: [sp.x + dx, sp.y], b: [sp.x + dx, sp.y + dy], c: CO_GREEN }] : [];
+        const P0 = given ? [Object.assign({}, sp, { n: sp.n || coP(sp.x, sp.y) })] : ptsAll;
+        const nl = big ? [h ? coJump('x', x, dx, GOLD) : null, v ? coJump('y', y, dy, CO_GREEN) : null] : null;
+        see = [{ text: big ? `Start with ${coP(x, y)}: x is ${coF(x)} and y is ${coF(y)}.` : given ? (q4 ? `Find ${coP(x, y)}: ${Math.abs(x)} ${lr(x)}, ${Math.abs(y)} ${ud(y)}. The move starts here.` : `Find ${coP(x, y)}: ${x} across, ${y} up. The move starts here.`) : `Find ${sn}. Read its coordinates: across the x-axis first, then ${upw}.`, pic: big ? null : pic({ pts: P0, ring: [[sp.x, sp.y]] }) },
+          { text: h ? `Right and left change the x-coordinate: ${hx}.` : 'There is no move right or left, so the x-coordinate does not change.', pic: big ? (nl[0] ? () => nl[0] : null) : h ? pic({ pts: P0, arrows: ah }) : null },
+          { text: v ? `Up and down change the y-coordinate: ${vy}.` : 'There is no move up or down, so the y-coordinate does not change.', pic: big ? (nl[1] ? () => nl[1] : null) : v ? pic({ pts: P0, arrows: ah.concat(av) }) : null },
+          { text: /Mark it/.test(w2) ? 'Mark the new point and write its coordinates.' : 'Write the new coordinates.' }];
+        qk = { text: `Start at ${sn}.${h ? ` ${cap(h[1])} changes the x-coordinate: ${hx}.` : ''}${v ? ` ${cap(v[1])} changes the y-coordinate: ${vy}.` : ''}`, pic: big ? null : pic({ pts: P0, arrows: ah.concat(av) }) };
       }
     } else if (kind === 'describe') {
       const a = [start.x, start.y], b = [B.x, B.y], c = [B.x, start.y], arr = [{ a, b: c, c: GOLD }], arr2 = arr.concat([{ a: c, b, c: CO_GREEN }]);
-      const An = shape ? `the corner of ${shape.word} ${shape.A.n}` : start.n || coP(start.x, start.y), Bn = shape ? `the same corner of ${shape.word} ${shape.B.n}` : B.n || coP(B.x, B.y);
-      const draw = o => pic(Object.assign(shape ? { shapes: [shape.A, Object.assign({ fill: '#F6C38B' }, shape.B)], ring: [a, b] } : { pts: given ? [Object.assign({}, start), Object.assign({}, B)] : ptsAll }, o));
-      make = [{ text: `Put a counter on ${An}. Slide it to ${Bn}: ${ways}.`, pic: draw({ counters: [a] }) },
-        { text: 'Count the squares for each move. Say which way it went.' }];
-      const hs = start.x !== B.x, vs = start.y !== B.y;
-      see = [];
-      if (shape) see.push({ text: `Pick one corner of ${shape.word} ${shape.A.n}. Find the same corner of ${shape.word} ${shape.B.n}.`, pic: draw({}) });
-      if (given) see.push({ text: `${hs ? `Right or left: count along the x-axis from ${coF(start.x)} to ${coF(B.x)}.` : 'The x-coordinate does not change: no move right or left.'}`, pic: draw({ arrows: hs ? arr : [] }) },
+      const vx = /^G[45]$/.test(G0) ? 'vertex' : 'corner';
+      const An = shape ? `the ringed ${vx} of ${shape.word} ${shape.A.n}` : start.n || coP(start.x, start.y), Bn = shape ? `the ringed ${vx} of ${shape.word} ${shape.B.n}` : B.n || coP(B.x, B.y);
+      const lab = p => Object.assign({}, p, { n: p.n || coP(p.x, p.y) });
+      const draw = o => pic(Object.assign(shape ? { shapes: [shape.A, Object.assign({ fill: '#F6C38B' }, shape.B)], ring: [a, b] } : { pts: given ? [lab(start), lab(B)] : ptsAll }, o));
+      const hs = start.x !== B.x, vs = start.y !== B.y, one = !(hs && vs), oneWay = /moves (right|left|up|down) to/.exec(w2);
+      make = [{ text: one ? `Put a counter on ${An}. Slide it to ${Bn}.` : `Put a counter on ${An}. Slide it to ${Bn}: ${ways}.`, pic: draw({ counters: [a] }) },
+        { text: one ? (oneWay ? `Count the squares ${oneWay[1]}.` : 'Count the squares. Say which way it went.') : 'Count the squares for each move. Say which way it went.' }];
+      if (shape) see.push({ text: `Pick one ${vx} of ${shape.word} ${shape.A.n}. Find the same ${vx} of ${shape.word} ${shape.B.n}.`, pic: draw({}) });
+      if (given) see.push({ text: `${hs ? `Right or left: count across the x-axis from ${coF(start.x)} to ${coF(B.x)}.` : 'The x-coordinate does not change: no move right or left.'}`, pic: draw({ arrows: hs ? arr : [] }) },
         { text: `${vs ? `Up or down: count from ${coF(start.y)} to ${coF(B.y)}.` : 'The y-coordinate does not change: no move up or down.'}`, pic: vs ? draw({ arrows: hs ? arr2 : [{ a, b, c: CO_GREEN }] }) : null });
       else {
-        if (hs) see.push({ text: `Start at ${An}. Count the squares right or left until you ${vs ? `are right ${B.y > start.y ? 'under' : 'above'} ${Bn}` : `reach ${Bn}`}.`, pic: draw({ arrows: arr }) });
-        if (vs) see.push({ text: `${hs ? 'Then count' : `Start at ${An}. Count`} the squares up or down to ${Bn}.`, pic: draw({ arrows: hs ? arr2 : [{ a, b, c: CO_GREEN }] }) }); }
-      see.push({ text: `So write the number of squares and the way for each move${hs && vs ? ': right or left first, then up or down' : ''}.` });
+        if (hs) see.push({ text: `Start at ${An}. Count the squares ${oneWay ? oneWay[1] : 'right or left'} until you ${vs ? `are right ${B.y > start.y ? 'under' : 'above'} ${Bn}` : `reach ${Bn}`}.`, pic: draw({ arrows: arr }) });
+        if (vs) see.push({ text: `${hs ? 'Then count' : `Start at ${An}. Count`} the squares ${oneWay ? oneWay[1] : 'up or down'} to ${Bn}.`, pic: draw({ arrows: hs ? arr2 : [{ a, b, c: CO_GREEN }] }) }); }
+      see.push({ text: oneWay ? 'Write the number of squares.' : one ? 'Write the number of squares and the way.' : `Write the number of squares and the way for each move: ${ways}.` });
+      qk = shape ? see[1] : see[0];
     } else if (kind === 'shape' || kind === 'shape-co') {
       const S = shape.A, lo = S.v.slice().sort((p, q) => p[1] - q[1] || p[0] - q[0])[0], moves = m.map(say).join(', then '), first = m[0];
       const tr = D[first[1]][0] ? { row: lo[1] } : { col: lo[0] };
@@ -8964,28 +9019,34 @@
         see = [{ text: `The vertices are ${cmdList(S.v.map(p => coP(p[0], p[1])))}.`, pic: G ? pic({ shapes: [S], dots: true }) : null },
           { text: h ? `${h[0]} ${h[1]}: ${h[1] === 'right' ? 'add' : 'take away'} ${h[0]} ${h[1] === 'right' ? 'to' : 'from'} each x-coordinate.` : 'No move right or left: each x-coordinate stays the same.' },
           { text: v ? `${v[0]} ${v[1]}: ${v[1] === 'up' ? 'add' : 'take away'} ${v[0]} ${v[1] === 'up' ? 'to' : 'from'} each y-coordinate.` : 'No move up or down: each y-coordinate stays the same.' },
-          { text: `So write the ${S.v.length} new vertices.` }];
+          { text: `Write the ${S.v.length} new vertices.` }];
       } else {
         if (!G) return null;
         see = [{ text: `Put a dot on each vertex of the ${shape.word}.`, pic: pic({ shapes: [S], dots: true }) },
           { text: `Move one vertex: count ${moves}. Mark the new vertex.`, pic: pic({ shapes: [S], dots: true, ring: [lo], track: tr }) },
           { text: 'Do the same for each vertex. Count from the old vertex each time.' },
-          { text: `So join the new vertices with a ruler. The new ${shape.word} is the same size and faces the same way.` }];
+          { text: `Join the new vertices with a ruler. The new ${shape.word} is the same size and faces the same way.` }];
       }
+      qk = see[1];
     } else if (kind === 'reflect' || kind === 'reflect-shape') {
-      const p0 = kind === 'reflect' ? [start.x, start.y] : (() => { const sd = v => mir.dir === 'v' ? Math.abs(v[0] - mir.at) : Math.abs(v[1] - mir.at); return shape.A.v.filter(v => sd(v) > 0).sort((p, q) => sd(p) - sd(q))[0]; })();
-      const foot = mir.dir === 'v' ? [mir.at, p0[1]] : [p0[0], mir.at], arr = [{ a: p0, b: foot, c: GOLD }];
+      const sdv = v => mir.dir === 'v' ? Math.abs(v[0] - mir.at) : Math.abs(v[1] - mir.at);
+      const p0 = kind === 'reflect' ? [start.x, start.y] : shape.A.v.filter(v => sdv(v) > 0).sort((p, q) => sdv(p) - sdv(q))[0];
+      const foot = mir.dir === 'v' ? [mir.at, p0[1]] : [p0[0], mir.at], img = mir.dir === 'v' ? [2 * mir.at - p0[0], p0[1]] : [p0[0], 2 * mir.at - p0[1]];
+      const arr = [{ a: p0, b: foot, c: GOLD }], arr2 = arr.concat([{ a: foot, b: img, c: CO_GREEN }]);
       const line = /axis/.test(w2) ? (mir.dir === 'v' ? 'the y-axis' : 'the x-axis') : 'the line', o = kind === 'reflect' ? { pts: ptsAll, mirror: mir } : { shapes: [shape.A], dots: true, mirror: mir };
-      const who = kind === 'reflect' ? start.n : 'one vertex', stays = mir.dir === 'v' ? 'row' : 'column';
+      const who = kind === 'reflect' ? start.n : 'the ringed vertex', stays = mir.dir === 'v' ? 'row' : 'column';
+      const way = mir.dir === 'v' ? 'across' : p0[1] > mir.at ? 'down' : 'up', on = kind === 'reflect-shape' && shape.A.v.some(v => !sdv(v));
       make = [{ text: `Put a counter on ${kind === 'reflect' ? start.n : 'each vertex'}. Lay a ruler on ${line}: it is the mirror.`, pic: pic(Object.assign({}, o, { counters: kind === 'reflect' ? [p0] : shape.A.v })) },
         { text: `Count the squares from ${kind === 'reflect' ? 'the counter' : 'each counter'} to the ruler. Count the same number of squares on the other side. Put a new counter there.` }];
-      see = [{ text: `Count the squares from ${who} straight across to ${line}.`, pic: pic(Object.assign({}, o, { arrows: arr, ring: kind === 'reflect' ? [] : [p0] })) },
-        { text: `Count the same number of squares on the other side of ${line}. The ${kind === 'reflect' ? 'image' : 'new vertex'} stays in the same ${stays}.` }];
-      if (kind === 'reflect-shape') see.push({ text: 'Do the same for each vertex. A vertex on the line stays where it is.' });
-      see.push({ text: kind === 'reflect' ? (tail ? `So mark ${tail} there and write its coordinates.` : 'So mark the image and write its coordinates.') : tail === 'write' ? 'So write the new vertices.' : `So join the new vertices with a ruler. The new ${shape.word} is flipped, like in a mirror.` });
+      const ring = kind === 'reflect' ? [] : [p0];
+      see = [{ text: `Count the squares from ${who} straight ${way} to ${line}.`, pic: pic(Object.assign({}, o, { arrows: arr, ring })) },
+        { text: `Count the same number of squares on the other side of ${line}. The ${kind === 'reflect' ? 'image' : 'new vertex'} stays in the same ${stays}.`, pic: pic(Object.assign({}, o, { arrows: arr2, ring })) }];
+      if (kind === 'reflect-shape') see.push({ text: `Do the same for each vertex.${on ? ' A vertex on the line stays where it is.' : ''}` });
+      see.push({ text: kind === 'reflect' ? (tail ? `Mark ${tail} there and write its coordinates.` : 'Mark the image and write its coordinates.') : tail === 'write' ? 'Write the new vertices.' : `Join the new vertices with a ruler. The new ${shape.word} is flipped, like in a mirror.` });
+      qk = see[0];
     } else return null;
-    if (see.some(s => /undefined|NaN/.test(s.text)) || make.some(s => /undefined|NaN/.test(s.text))) return null;
-    if (quick) return { type: 'coordinates', kind, make: [], see: [see[0]] };
+    if (see.some(s => /undefined|NaN/.test(s.text) || /^So\b/.test(s.text)) || make.some(s => /undefined|NaN/.test(s.text))) return null;
+    if (quick) return { type: 'coordinates', kind, make: [], see: [qk || see[0]] };
     return { type: 'coordinates', kind, make, see };
   } });
 
