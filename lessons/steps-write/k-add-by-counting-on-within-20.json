@@ -66,76 +66,90 @@
  "ido-0": {
   "goal": "We find: how many cars there are now.",
   "steps": [
-   "Draw a bar. The parts are 5 and 3. The whole is ?.",
-   "Add the parts: 5 + 3 = 8.",
-   "So there are 8 cars now."
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 5 and 3.",
+   "Draw a Put together bar. The parts are 5 and 3. The whole is the ? box.",
+   "Add the parts: 5 + 3.",
+   "Start at 5. Count on 3.",
+   "So 5 + 3 = 8. There are 8 cars now."
   ],
-  "why": "The parts put together make the whole, so we add.",
+  "why": "The whole is missing. We add the parts. Check: 8 − 3 = 5.",
   "say": [
-   "The parts are 5 and 3.",
-   "The whole is missing. Add.",
-   "5 + 3 = 8."
+   "The whole is missing.",
+   "5 + 3 = 8.",
+   "There are 8 cars now."
   ],
   "answer": "5 + 3 = 8 cars."
  },
  "ido-1": {
   "goal": "We find: how many candies Sara has now.",
   "steps": [
-   "Draw a bar. The parts are 4 and 3. The whole is ?.",
-   "Count on from 4: 5, 6, 7.",
-   "Add the parts: 4 + 3 = 7.",
-   "So Sara has 7 candies now."
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 4 and 3.",
+   "Draw a Put together bar. The parts are 4 and 3. The whole is the ? box.",
+   "Add the parts: 4 + 3.",
+   "Start at 4. Count on 3.",
+   "So 4 + 3 = 7. Sara has 7 candies now."
   ],
-  "why": "The parts put together make the whole, so we add.",
+  "why": "The whole is missing. We add the parts. Check: 7 − 3 = 4.",
   "say": [
-   "The parts are 4 and 3.",
-   "The whole is missing. Add.",
-   "4 + 3 = 7."
+   "The whole is missing.",
+   "4 + 3 = 7.",
+   "Sara has 7 candies now."
   ],
   "answer": "I count on from 4. 4 + 3 = 7 candies."
  },
  "ido-2": {
   "goal": "We find: how many marbles Ali has now.",
   "steps": [
-   "Draw a bar. The parts are 6 and 3. The whole is ?.",
-   "Add the parts: 6 + 3 = 9.",
-   "So Ali has 9 marbles now."
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 6 and 3.",
+   "Draw a Put together bar. The parts are 6 and 3. The whole is the ? box.",
+   "Add the parts: 6 + 3.",
+   "Start at 6. Count on 3.",
+   "So 6 + 3 = 9. Ali has 9 marbles now."
   ],
-  "why": "The parts put together make the whole, so we add.",
+  "why": "The whole is missing. We add the parts. Check: 9 − 3 = 6.",
   "say": [
-   "The parts are 6 and 3.",
-   "The whole is missing. Add.",
-   "6 + 3 = 9."
+   "The whole is missing.",
+   "6 + 3 = 9.",
+   "Ali has 9 marbles now."
   ],
   "answer": "6 + 3 = 9 marbles."
  },
  "youdo-0": {
   "goal": "We find: how many children are on the bus now.",
   "steps": [
-   "Draw a bar. The parts are 6 and 2. The whole is ?.",
-   "Add the parts: 6 + 2 = 8.",
-   "So 8 children are on the bus now."
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 6 and 2.",
+   "Draw a Put together bar. The parts are 6 and 2. The whole is the ? box.",
+   "Add the parts: 6 + 2.",
+   "Start at 6. Count on 2.",
+   "So 6 + 2 = 8. 8 children are on the bus now."
   ],
-  "why": "The parts put together make the whole, so we add.",
+  "why": "The whole is missing. We add the parts. Check: 8 − 2 = 6.",
   "say": [
-   "The parts are 6 and 2.",
-   "The whole is missing. Add.",
-   "6 + 2 = 8."
+   "The whole is missing.",
+   "6 + 2 = 8.",
+   "8 children are on the bus now."
   ],
   "answer": "6 + 2 = 8 children."
  },
  "youdo-2": {
   "goal": "We find: how many shells Saad has now.",
   "steps": [
-   "Draw a bar. The parts are 5 and 2. The whole is ?.",
-   "Add the parts: 5 + 2 = 7.",
-   "So Saad has 7 shells now."
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 5 and 2.",
+   "Draw a Put together bar. The parts are 5 and 2. The whole is the ? box.",
+   "Add the parts: 5 + 2.",
+   "Start at 5. Count on 2.",
+   "So 5 + 2 = 7. Saad has 7 shells now."
   ],
-  "why": "The parts put together make the whole, so we add.",
+  "why": "The whole is missing. We add the parts. Check: 7 − 2 = 5.",
   "say": [
-   "The parts are 5 and 2.",
-   "The whole is missing. Add.",
-   "5 + 2 = 7."
+   "The whole is missing.",
+   "5 + 2 = 7.",
+   "Saad has 7 shells now."
   ],
   "answer": "5 + 2 = 7 shells."
  },

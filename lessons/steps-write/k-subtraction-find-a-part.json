@@ -109,19 +109,19 @@
   "answer": "There are 3 green cubes."
  },
  "ido-0": {
-  "goal": "We find: 6 balloons. 2 are red. How many are not red?",
+  "goal": "We find: how many balloons are not red.",
   "steps": [
-   "6 balloons is the whole.",
-   "2 red is one part.",
-   "Take away the red: 6 − 2.",
-   "Count back 2 from 6: 5, 4.",
-   "So 4 balloons are not red. 6 − 2 = 4."
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 6 and 2.",
+   "Draw a Put together bar. The whole is 6. One part is 2. The other part is the ? box.",
+   "Take the part from the whole: 6 − 2.",
+   "So 6 − 2 = 4. 4 balloons are not red."
   ],
-  "why": "2 and 4 make 6, so 6 − 2 = 4.",
+  "why": "A part is missing. We take the part we know from the whole. Check: 2 + 4 = 6.",
   "say": [
-   "Same picture, 2 sentences.",
-   "2 + 4 = 6.",
-   "6 − 2 = 4."
+   "A part is missing.",
+   "6 − 2 = 4.",
+   "4 balloons are not red."
   ],
   "answer": "4 balloons are not red."
  },
@@ -191,19 +191,19 @@
   "answer": "The other part is 4."
  },
  "wedo-3": {
-  "goal": "We find: 6 shirts. 4 are blue. How many are not blue?",
+  "goal": "We find: how many shirts are not blue.",
   "steps": [
-   "6 shirts is the whole.",
-   "4 blue is one part.",
-   "Take away 4 from 6: 6 − 4.",
-   "Count on from 4 to 6: 5, 6. That is 2.",
-   "So 2 shirts are not blue. 6 − 4 = 2."
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 6 and 4.",
+   "Draw a Put together bar. The whole is 6. One part is 4. The other part is the ? box.",
+   "Take the part from the whole: 6 − 4.",
+   "So 6 − 4 = 2. 2 shirts are not blue."
   ],
-  "why": "4 and 2 make 6, so 6 − 4 = 2.",
+  "why": "A part is missing. We take the part we know from the whole. Check: 4 + 2 = 6.",
   "say": [
-   "Not blue is the other part.",
-   "6 is 4 and 2.",
-   "6 − 4 = 2."
+   "A part is missing.",
+   "6 − 4 = 2.",
+   "2 shirts are not blue."
   ],
   "answer": "2 shirts are not blue."
  },

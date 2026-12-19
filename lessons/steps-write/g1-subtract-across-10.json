@@ -304,17 +304,16 @@
  "youdo-5": {
   "goal": "We find: how many birds fly away.",
   "steps": [
-   "15 birds. Now there are 7.",
-   "15 − 5 = 10.",
-   "10 − 3 = 7.",
-   "5 + 3 = 8.",
-   "So 8 birds fly away. 15 − 8 = 7."
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 15 and 7.",
+   "Draw a Take away bar. The whole is 15. One part is 7. The ? box is the part that went away.",
+   "Take the part from the whole: 15 − 7.",
+   "So 15 − 7 = 8. 8 birds fly away."
   ],
-  "why": "We took away 5, then 3. That is 8 in all.",
+  "why": "A part is missing. We take the part we know from the whole. Check: 7 + 8 = 15.",
   "say": [
-   "15 − 5 = 10.",
-   "10 − 3 = 7.",
-   "5 + 3 = 8.",
+   "A part is missing.",
+   "15 − 7 = 8.",
    "8 birds fly away."
   ],
   "answer": "8 birds fly away. 15 − 8 = 7."
@@ -339,16 +338,17 @@
  "youdo-7": {
   "goal": "We find: how many stickers are left.",
   "steps": [
-   "Sara has 12 stickers.",
-   "Sara gives 3 to Ali: 12 − 3 = 9.",
-   "Sara gives 5 to Mona: 9 − 5 = 4.",
-   "So 4 stickers are left."
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 12, 3 and 5.",
+   "Draw a Take away bar. The whole is 12. 3 and 5 go away. The part that is left is the ? box.",
+   "Step 1: take away 3: 12 − 3 = 9.",
+   "Step 2: take away 5 from 9.",
+   "So 9 − 5 = 4. 4 stickers are left."
   ],
-  "why": "Sara gave 3 + 5 = 8. 12 − 8 = 4.",
+  "why": "Each part that goes away comes off the whole, one at a time.",
   "say": [
-   "Sara has 12 stickers.",
-   "12 − 3 = 9.",
-   "9 − 5 = 4.",
+   "Step 1: 12 − 3 = 9.",
+   "Step 2: 9 − 5 = 4.",
    "4 stickers are left."
   ],
   "answer": "4 stickers are left."

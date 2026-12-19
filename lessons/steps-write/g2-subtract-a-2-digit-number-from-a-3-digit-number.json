@@ -49,33 +49,36 @@
  "youdo-2": {
   "goal": "We find: how many more stickers Layla has than Saad.",
   "steps": [
-   "Draw 2 bars, one under the other.",
-   "Layla: 180. Saad: 72.",
-   "The extra piece of the long bar is the ? box.",
-   "Find the difference: 180 − 72 = 108.",
-   "So Layla has 108 more stickers."
+   "Read the story two times.",
+   "Circle 180 and 72.",
+   "Draw a Compare bar: 2 bars that start together. Layla: 180. Saad: 72. The extra piece of the long bar is the ? box.",
+   "Find the difference: 180 − 72.",
+   "Write 180 − 72 in columns. Start with the ones. Exchange when you need to.",
+   "So 180 − 72 = 108. Layla has 108 more stickers."
   ],
-  "why": "The difference is the extra piece of the longer bar.",
+  "why": "The extra piece of the long bar is the difference. Check: 72 + 108 = 180.",
   "say": [
-   "I compare the 2 bars.",
-   "I find the extra piece.",
-   "Layla has 108 more."
+   "I find the gap.",
+   "180 − 72 = 108.",
+   "Layla has 108 more stickers."
   ],
   "answer": "180 − 72 = 108. Layla has 108 more stickers."
  },
  "youdo-4": {
   "goal": "We find: how many chairs are not in the hall.",
   "steps": [
-   "Draw a bar model. The whole is 300.",
-   "One part is 47. The other part is the ? box.",
-   "Take the part from the whole: 300 − 47 = 253.",
-   "So 253 chairs are not in the hall."
+   "Read the story two times.",
+   "Circle 300 and 47.",
+   "Draw a Put together bar. The whole is 300. One part is 47. The other part is the ? box.",
+   "Take the part from the whole: 300 − 47.",
+   "Write 300 − 47 in columns. Start with the ones. Exchange when you need to.",
+   "So 300 − 47 = 253. 253 chairs are not in the hall."
   ],
-  "why": "The whole take away one part leaves the other part.",
+  "why": "A part is missing. We take the part we know from the whole. Check: 47 + 253 = 300.",
   "say": [
-   "300 is the whole.",
-   "I take away the part.",
-   "253 chairs are not there."
+   "A part is missing.",
+   "300 − 47 = 253.",
+   "253 chairs are not in the hall."
   ],
   "answer": "300 − 47 = 253. 253 chairs are not in the hall."
  },

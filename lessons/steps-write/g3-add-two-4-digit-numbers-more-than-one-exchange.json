@@ -44,32 +44,36 @@
  "wedo-3": {
   "goal": "We find: how many birds there are altogether.",
   "steps": [
-   "Draw a bar. The parts are 368 and 456. The whole is ?.",
-   "Add the parts: 368 + 456 = 824.",
-   "So there are 824 birds altogether."
+   "Read the story two times.",
+   "Circle 368 and 456.",
+   "Draw a Put together bar. The parts are 368 and 456. The whole is the ? box.",
+   "Add the parts: 368 + 456.",
+   "Write 368 + 456 in columns. Start with the ones. Exchange when you need to.",
+   "So 368 + 456 = 824. There are 824 birds altogether."
   ],
-  "why": "The parts put together make the whole, so we add.",
+  "why": "The whole is missing. We add the parts. Check: 824 − 456 = 368.",
   "say": [
-   "The parts are 368 and 456.",
-   "The whole is missing. Add.",
-   "368 + 456 = 824."
+   "The whole is missing.",
+   "368 + 456 = 824.",
+   "There are 824 birds altogether."
   ],
   "answer": "368 + 456 = 824 birds."
  },
  "youdo-6": {
   "goal": "We find: how many books the library has now.",
   "steps": [
-   "Draw a bar. The parts are 285, 346 and 268.",
-   "The whole is ?.",
-   "Add 2 parts: 285 + 346 = 631.",
-   "Add the last part: 631 + 268 = 899.",
-   "So the library has 899 books now."
+   "Read the story two times.",
+   "Circle 285, 346 and 268.",
+   "Draw a Put together bar. The parts are 285, 346 and 268. The whole is the ? box.",
+   "Step 1: add 2 parts: 285 + 346 = 631.",
+   "Step 2: add 268 to 631.",
+   "So 631 + 268 = 899. The library has 899 books now."
   ],
-  "why": "The three parts put together make the whole, so we add them all.",
+  "why": "Each new part joins the whole, one at a time.",
   "say": [
-   "The whole is missing. Add.",
-   "285 + 346 = 631.",
-   "631 + 268 = 899."
+   "Step 1: 285 + 346 = 631.",
+   "Step 2: 631 + 268 = 899.",
+   "The library has 899 books now."
   ],
   "answer": "285 + 346 = 631. 631 + 268 = 899 books."
  },

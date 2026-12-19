@@ -76,17 +76,18 @@
  "youdo-6": {
   "goal": "We find: how many eggs are left.",
   "steps": [
-   "Draw a bar. The whole is 852.",
-   "226 and 315 go away. The rest is ?.",
-   "Monday: 852 − 226 = 626.",
-   "Tuesday: 626 − 315 = 311.",
-   "So 311 eggs are left."
+   "Read the story two times.",
+   "Circle 852, 226 and 315.",
+   "Draw a Take away bar. The whole is 852. 226 and 315 go away. The part that is left is the ? box.",
+   "Step 1: take away 226: 852 − 226 = 626.",
+   "Step 2: take away 315 from 626.",
+   "So 626 − 315 = 311. 311 eggs are left."
   ],
-  "why": "Both amounts sold are taken from the whole, one after the other.",
+  "why": "Each part that goes away comes off the whole, one at a time.",
   "say": [
-   "I take away two times.",
-   "852 − 226 = 626.",
-   "626 − 315 = 311."
+   "Step 1: 852 − 226 = 626.",
+   "Step 2: 626 − 315 = 311.",
+   "311 eggs are left."
   ],
   "answer": "852 − 226 = 626. 626 − 315 = 311 eggs."
  },

@@ -32,32 +32,35 @@
  "youdo-5": {
   "goal": "We find: how many books the school has now.",
   "steps": [
-   "Draw a bar. The parts are 1,550 and 1,302. The whole is ?.",
-   "Add the parts: 1,550 + 1,302 = 2,852.",
-   "So the school has 2,852 books now."
+   "Read the story two times.",
+   "Circle 1,550 and 1,302.",
+   "Draw a Put together bar. The parts are 1,550 and 1,302. The whole is the ? box.",
+   "Add the parts: 1,550 + 1,302.",
+   "Write 1,550 + 1,302 in columns. Start with the ones.",
+   "So 1,550 + 1,302 = 2,852. The school has 2,852 books now."
   ],
-  "why": "The parts put together make the whole, so we add.",
+  "why": "The whole is missing. We add the parts. Check: 2,852 − 1,302 = 1,550.",
   "say": [
-   "The parts are 1,550 and 1,302.",
-   "The whole is missing. Add.",
-   "1,550 + 1,302 = 2,852."
+   "The whole is missing.",
+   "1,550 + 1,302 = 2,852.",
+   "The school has 2,852 books now."
   ],
   "answer": "1,550 + 1,302 = 2,852 books."
  },
  "youdo-6": {
-  "goal": "We find: Yusuf's points, then how many points they score altogether.",
+  "goal": "We find: how many points Yusuf scores, then how many points they score altogether.",
   "steps": [
-   "Draw a bar for Mariam: 1,323.",
-   "Yusuf's bar is the same and 230 more.",
-   "Step 1: Yusuf: 1,323 + 230 = 1,553.",
-   "Step 2: altogether: 1,323 + 1,553 = 2,876.",
-   "So Yusuf scores 1,553 points. Altogether they score 2,876 points."
+   "Read the story two times.",
+   "Circle 1,323 and 230.",
+   "Draw a Compare bar. Mariam’s bar is 1,323. Yusuf’s bar is the same and 230 more. Both bars together are the ? box.",
+   "Step 1: Yusuf scores 230 more than Mariam: 1,323 + 230 = 1,553.",
+   "Step 2: add Mariam’s 1,323 and 1,553.",
+   "So 1,323 + 1,553 = 2,876. Yusuf scores 1,553 points. Altogether they score 2,876 points."
   ],
-  "why": "Yusuf's bar is Mariam's and 230 more, then both bars together make the whole.",
+  "why": "Step 1 finds the second bar. Both bars together make the whole.",
   "say": [
-   "Find Yusuf first: add 230.",
-   "1,323 + 230 = 1,553.",
-   "Then add both bars."
+   "Step 1: 1,323 + 230 = 1,553.",
+   "Step 2: 1,323 + 1,553 = 2,876."
   ],
   "answer": "Yusuf: 1,553 points. Altogether: 2,876 points."
  },

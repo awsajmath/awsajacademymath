@@ -64,16 +64,18 @@
  "exit-0": {
   "goal": "We find: how many books the school has now.",
   "steps": [
-   "Draw a bar model. The parts are 425 and 238.",
-   "The whole is the ? box.",
-   "Add the parts: 425 + 238 = 663.",
-   "So the school has 663 books now."
+   "Read the story two times.",
+   "Circle 425 and 238.",
+   "Draw a Put together bar. The parts are 425 and 238. The whole is the ? box.",
+   "Add the parts: 425 + 238.",
+   "Write 425 + 238 in columns. Start with the ones. Exchange when you need to.",
+   "So 425 + 238 = 663. The school has 663 books now."
   ],
-  "why": "The whole is all the parts together, so we add.",
+  "why": "The whole is missing. We add the parts. Check: 663 − 238 = 425.",
   "say": [
-   "Both numbers are parts.",
-   "I add the parts.",
-   "It has 663 books."
+   "The whole is missing.",
+   "425 + 238 = 663.",
+   "The school has 663 books now."
   ],
   "answer": "425 + 238 = 663. The school has 663 books.",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
@@ -81,15 +83,17 @@
  "ido-0": {
   "goal": "We find: how many children there are.",
   "steps": [
-   "Draw a bar model. The parts are 268 and 245.",
-   "The whole is the ? box.",
-   "Add the parts: 268 + 245 = 513.",
-   "So there are 513 children."
+   "Read the story two times.",
+   "Circle 268 and 245.",
+   "Draw a Put together bar. The parts are 268 and 245. The whole is the ? box.",
+   "Add the parts: 268 + 245.",
+   "Write 268 + 245 in columns. Start with the ones. Exchange when you need to.",
+   "So 268 + 245 = 513. There are 513 children."
   ],
-  "why": "The whole is all the parts together, so we add.",
+  "why": "The whole is missing. We add the parts. Check: 513 − 245 = 268.",
   "say": [
-   "The ? is the whole.",
-   "I add the parts.",
+   "The whole is missing.",
+   "268 + 245 = 513.",
    "There are 513 children."
   ],
   "answer": "268 + 245 = 513 children."
@@ -97,15 +101,17 @@
  "ido-1": {
   "goal": "We find: how many bottles are left.",
   "steps": [
-   "Draw a bar model. The whole is 520.",
-   "185 go away. The part that is left is the ? box.",
-   "Take the part from the whole: 520 − 185 = 335.",
-   "So 335 bottles are left."
+   "Read the story two times.",
+   "Circle 520 and 185.",
+   "Draw a Take away bar. The whole is 520. 185 go away. The part that is left is the ? box.",
+   "Take the part from the whole: 520 − 185.",
+   "Write 520 − 185 in columns. Start with the ones. Exchange when you need to.",
+   "So 520 − 185 = 335. 335 bottles are left."
   ],
-  "why": "The whole take away one part leaves the other part.",
+  "why": "A part is missing. We take the part we know from the whole. Check: 185 + 335 = 520.",
   "say": [
-   "520 is the whole.",
-   "I take away the part.",
+   "A part is missing.",
+   "520 − 185 = 335.",
    "335 bottles are left."
   ],
   "answer": "520 − 185 = 335. 335 bottles are left."
@@ -113,48 +119,53 @@
  "ido-2": {
   "goal": "We find: how many more pages Amal reads than Sara.",
   "steps": [
-   "Draw 2 bars, one under the other.",
-   "Amal: 450. Sara: 280.",
-   "The extra piece of the long bar is the ? box.",
-   "Find the difference: 450 − 280 = 170.",
-   "So Amal reads 170 more pages."
+   "Read the story two times.",
+   "Circle 450 and 280.",
+   "Draw a Compare bar: 2 bars that start together. Amal: 450. Sara: 280. The extra piece of the long bar is the ? box.",
+   "Find the difference: 450 − 280.",
+   "Write 450 − 280 in columns. Start with the ones. Exchange when you need to.",
+   "So 450 − 280 = 170. Amal reads 170 more pages."
   ],
-  "why": "The difference is the extra piece of the longer bar.",
+  "why": "The extra piece of the long bar is the difference. Check: 280 + 170 = 450.",
   "say": [
-   "I compare the 2 bars.",
-   "I find the extra piece.",
-   "Amal reads 170 more."
+   "I find the gap.",
+   "450 − 280 = 170.",
+   "Amal reads 170 more pages."
   ],
   "answer": "450 − 280 = 170. Amal reads 170 more pages."
  },
  "wedo-0": {
   "goal": "We find: how many books the library has now.",
   "steps": [
-   "Draw a bar model. The parts are 376 and 158.",
-   "The whole is the ? box.",
-   "Add the parts: 376 + 158 = 534.",
-   "So the library has 534 books now."
+   "Read the story two times.",
+   "Circle 376 and 158.",
+   "Draw a Put together bar. The parts are 376 and 158. The whole is the ? box.",
+   "Add the parts: 376 + 158.",
+   "Write 376 + 158 in columns. Start with the ones. Exchange when you need to.",
+   "So 376 + 158 = 534. The library has 534 books now."
   ],
-  "why": "The whole is all the parts together, so we add.",
+  "why": "The whole is missing. We add the parts. Check: 534 − 158 = 376.",
   "say": [
-   "The ? is the whole.",
-   "I add the parts.",
-   "The library has 534 books."
+   "The whole is missing.",
+   "376 + 158 = 534.",
+   "The library has 534 books now."
   ],
   "answer": "376 + 158 = 534. The library has 534 books."
  },
  "wedo-1": {
   "goal": "We find: how many chickens are white.",
   "steps": [
-   "Draw a bar model. The whole is 800.",
-   "One part is 345. The other part is the ? box.",
-   "Take the part from the whole: 800 − 345 = 455.",
-   "So 455 chickens are white."
+   "Read the story two times.",
+   "Circle 800 and 345.",
+   "Draw a Take away bar. The whole is 800. One part is 345. The other part is the ? box.",
+   "Take the part from the whole: 800 − 345.",
+   "Write 800 − 345 in columns. Start with the ones. Exchange when you need to.",
+   "So 800 − 345 = 455. 455 chickens are white."
   ],
-  "why": "The whole take away one part leaves the other part.",
+  "why": "A part is missing. We take the part we know from the whole. Check: 345 + 455 = 800.",
   "say": [
-   "800 is the whole.",
-   "I take away the part.",
+   "A part is missing.",
+   "800 − 345 = 455.",
    "455 chickens are white."
   ],
   "answer": "800 − 345 = 455. 455 chickens are white."
@@ -162,15 +173,17 @@
  "youdo-0": {
   "goal": "We find: how many cars there are.",
   "steps": [
-   "Draw a bar model. The parts are 135 and 242.",
-   "The whole is the ? box.",
-   "Add the parts: 135 + 242 = 377.",
-   "So there are 377 cars."
+   "Read the story two times.",
+   "Circle 135 and 242.",
+   "Draw a Put together bar. The parts are 135 and 242. The whole is the ? box.",
+   "Add the parts: 135 + 242.",
+   "Write 135 + 242 in columns. Start with the ones.",
+   "So 135 + 242 = 377. There are 377 cars."
   ],
-  "why": "The whole is all the parts together, so we add.",
+  "why": "The whole is missing. We add the parts. Check: 377 − 242 = 135.",
   "say": [
-   "The ? is the whole.",
-   "I add the parts.",
+   "The whole is missing.",
+   "135 + 242 = 377.",
    "There are 377 cars."
   ],
   "answer": "135 + 242 = 377. There are 377 cars."
@@ -178,15 +191,17 @@
  "youdo-1": {
   "goal": "We find: how many seats are empty.",
   "steps": [
-   "Draw a bar model. The whole is 690.",
-   "One part is 250. The other part is the ? box.",
-   "Take the part from the whole: 690 − 250 = 440.",
-   "So 440 seats are empty."
+   "Read the story two times.",
+   "Circle 690 and 250.",
+   "Draw a Take away bar. The whole is 690. One part is 250. The other part is the ? box.",
+   "Take the part from the whole: 690 − 250.",
+   "Write 690 − 250 in columns. Start with the ones.",
+   "So 690 − 250 = 440. 440 seats are empty."
   ],
-  "why": "The whole take away one part leaves the other part.",
+  "why": "A part is missing. We take the part we know from the whole. Check: 250 + 440 = 690.",
   "say": [
-   "690 is the whole.",
-   "I take away the part.",
+   "A part is missing.",
+   "690 − 250 = 440.",
    "440 seats are empty."
   ],
   "answer": "690 − 250 = 440. 440 seats are empty."
@@ -194,32 +209,35 @@
  "youdo-2": {
   "goal": "We find: how many more stickers Huda has than Noor.",
   "steps": [
-   "Draw 2 bars, one under the other.",
-   "Huda: 560. Noor: 340.",
-   "The extra piece of the long bar is the ? box.",
-   "Find the difference: 560 − 340 = 220.",
-   "So Huda has 220 more stickers."
+   "Read the story two times.",
+   "Circle 560 and 340.",
+   "Draw a Compare bar: 2 bars that start together. Huda: 560. Noor: 340. The extra piece of the long bar is the ? box.",
+   "Find the difference: 560 − 340.",
+   "Write 560 − 340 in columns. Start with the ones.",
+   "So 560 − 340 = 220. Huda has 220 more stickers."
   ],
-  "why": "The difference is the extra piece of the longer bar.",
+  "why": "The extra piece of the long bar is the difference. Check: 340 + 220 = 560.",
   "say": [
-   "I compare the 2 bars.",
-   "I find the extra piece.",
-   "Huda has 220 more."
+   "I find the gap.",
+   "560 − 340 = 220.",
+   "Huda has 220 more stickers."
   ],
   "answer": "560 − 340 = 220. Huda has 220 more."
  },
  "youdo-3": {
   "goal": "We find: how many seats are empty.",
   "steps": [
-   "Draw a bar model. The whole is 304.",
-   "One part is 178. The other part is the ? box.",
-   "Take the part from the whole: 304 − 178 = 126.",
-   "So 126 seats are empty."
+   "Read the story two times.",
+   "Circle 304 and 178.",
+   "Draw a Take away bar. The whole is 304. One part is 178. The other part is the ? box.",
+   "Take the part from the whole: 304 − 178.",
+   "Write 304 − 178 in columns. Start with the ones. Exchange when you need to.",
+   "So 304 − 178 = 126. 126 seats are empty."
   ],
-  "why": "The whole take away one part leaves the other part.",
+  "why": "A part is missing. We take the part we know from the whole. Check: 178 + 126 = 304.",
   "say": [
-   "304 is the whole.",
-   "I take away the part.",
+   "A part is missing.",
+   "304 − 178 = 126.",
    "126 seats are empty."
   ],
   "answer": "304 − 178 = 126. 126 seats are empty."
@@ -227,16 +245,17 @@
  "youdo-5": {
   "goal": "We find: how many marbles Khalid has.",
   "steps": [
-   "Draw a bar for Ali: 386.",
-   "Draw a bar for Khalid: the same and 147 more.",
-   "Khalid's bar is the ? box.",
-   "Khalid has 147 more: 386 + 147 = 533.",
-   "So Khalid has 533 marbles."
+   "Read the story two times.",
+   "Circle 386 and 147.",
+   "Draw a Compare bar. Ali’s bar is 386. Khalid’s bar is the same and 147 more. Khalid’s bar is the ? box.",
+   "Khalid has 147 more: 386 + 147.",
+   "Write 386 + 147 in columns. Start with the ones. Exchange when you need to.",
+   "So 386 + 147 = 533. Khalid has 533 marbles."
   ],
-  "why": "Khalid's bar is Ali's bar and 147 more, so we add.",
+  "why": "The bar we find is the other bar and some more. The whole bar is missing. Check: 533 − 147 = 386.",
   "say": [
-   "Khalid has 147 more.",
-   "I add 147 to 386.",
+   "The whole is missing.",
+   "386 + 147 = 533.",
    "Khalid has 533 marbles."
   ],
   "answer": "386 + 147 = 533. Khalid has 533 marbles."
@@ -244,19 +263,20 @@
  "youdo-6": {
   "goal": "We find: how many pens are left.",
   "steps": [
-   "Draw a bar model. The whole is 450.",
-   "128 and 135 go away. The part that is left is the ? box.",
-   "Take away 128: 450 − 128 = 322.",
-   "Take away 135: 322 − 135 = 187.",
-   "So 187 pens are left."
+   "Read the story two times.",
+   "Circle 450, 128 and 135.",
+   "Draw a Take away bar. The whole is 450. 128 and 135 go away. The part that is left is the ? box.",
+   "Step 1: add the 2 parts that go away: 128 + 135 = 263.",
+   "Step 2: take 263 from 450.",
+   "So 450 − 263 = 187. 187 pens are left."
   ],
-  "why": "Each day takes away a part, so we subtract two times.",
+  "why": "The parts that go away make one part. We take it from the whole.",
   "say": [
-   "Take away 128 first.",
-   "Then take away 135.",
+   "Step 1: 128 + 135 = 263.",
+   "Step 2: 450 − 263 = 187.",
    "187 pens are left."
   ],
-  "answer": "450 − 128 − 135 = 187. 187 pens are left."
+  "answer": "128 + 135 = 263. 450 − 263 = 187 pens."
  },
  "wedo-2": {
   "goal": "We find: the difference between 625 cm and 390 cm.",
@@ -310,5 +330,24 @@
    "4 × 4 = 16."
   ],
   "answer": "The rule is multiply by 4. The missing output is 16."
+ },
+ "exit-1": {
+  "goal": "We find: how many children are at the show.",
+  "steps": [
+   "Read the story two times.",
+   "Circle 760 and 385.",
+   "Draw a Take away bar. The whole is 760. One part is 385. The other part is the ? box.",
+   "Take the part from the whole: 760 − 385.",
+   "Write 760 − 385 in columns. Start with the ones. Exchange when you need to.",
+   "So 760 − 385 = 375. 375 people are children."
+  ],
+  "why": "A part is missing. We take the part we know from the whole. Check: 385 + 375 = 760.",
+  "say": [
+   "A part is missing.",
+   "760 − 385 = 375.",
+   "375 people are children."
+  ],
+  "answer": "760 − 385 = 375 children.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
  }
 }

@@ -174,17 +174,18 @@
  "wedo-2": {
   "goal": "We find: how many pencils Khadija has now.",
   "steps": [
-   "Khadija has 400 pencils. Khadija buys 500 more.",
-   "Khadija gets more, so we add: 400 + 500.",
-   "I know 4 + 5 = 9.",
-   "4 hundreds + 5 hundreds = 9 hundreds.",
-   "So Khadija has 900 pencils now."
+   "Read the story two times.",
+   "Circle 400 and 500.",
+   "Draw a Put together bar. The parts are 400 and 500. The whole is the ? box.",
+   "Add the parts: 400 + 500.",
+   "Add the hundreds: 4 hundreds + 5 hundreds.",
+   "So 400 + 500 = 900. Khadija has 900 pencils now."
   ],
-  "why": "4 + 5 = 9, so 400 + 500 = 900.",
+  "why": "The whole is missing. We add the parts. Check: 900 − 500 = 400.",
   "say": [
-   "Khadija gets more, so I add.",
-   "4 + 5 = 9.",
-   "400 + 500 = 900."
+   "The whole is missing.",
+   "400 + 500 = 900.",
+   "Khadija has 900 pencils now."
   ],
   "answer": "Khadija has 900 pencils."
  },

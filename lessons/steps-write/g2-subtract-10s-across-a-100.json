@@ -268,15 +268,17 @@
  "youdo-7": {
   "goal": "We find: how many pens are left.",
   "steps": [
-   "The shop has 325 pens.",
-   "It sells 40 on Sunday: 325 − 40 = 285.",
-   "It sells 50 on Monday: 285 − 50 = 235.",
-   "So 235 pens are left."
+   "Read the story two times.",
+   "Circle 325, 40 and 50.",
+   "Draw a Take away bar. The whole is 325. 40 and 50 go away. The part that is left is the ? box.",
+   "Step 1: take away 40: 325 − 40 = 285.",
+   "Step 2: take away 50 from 285.",
+   "So 285 − 50 = 235. 235 pens are left."
   ],
-  "why": "We take away 40, then 50, from 325: 325, 285, 235.",
+  "why": "Each part that goes away comes off the whole, one at a time.",
   "say": [
-   "325 − 40 = 285.",
-   "285 − 50 = 235.",
+   "Step 1: 325 − 40 = 285.",
+   "Step 2: 285 − 50 = 235.",
    "235 pens are left."
   ],
   "answer": "235 pens are left."

@@ -142,5 +142,41 @@
    "44 − 7 = 37."
   ],
   "answer": "37 + 6 = 43. 44 − 7 = 37."
+ },
+ "wedo-3": {
+  "goal": "We find: how many goals Omar scored.",
+  "steps": [
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 23 and 14.",
+   "Draw a Compare bar. Mariam’s bar is 23. Omar’s bar is the same and 14 more. Omar’s bar is the ? box.",
+   "Omar’s whole bar is missing. Find it from 23 and 14.",
+   "Start with the ones. Then do the tens.",
+   "So write + in the gap: 23 + 14 = 37. Omar scored 37 goals."
+  ],
+  "why": "Omar’s bar is Mariam’s bar and 14 more. The whole bar is missing. Check: 37 − 14 = 23.",
+  "say": [
+   "Omar’s bar is longer.",
+   "The whole is missing.",
+   "23 + 14 = 37."
+  ],
+  "answer": "23 + 14 = 37"
+ },
+ "youdo-5": {
+  "goal": "We find: how many counters are green.",
+  "steps": [
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 34 and 17.",
+   "Draw a Take away bar. The whole is 34. One part is 17. The other part is the ? box.",
+   "A part is missing. Find it from 34 and 17.",
+   "Start with the ones. Then do the tens.",
+   "So write − in the gap: 34 − 17 = 17. 17 counters are green."
+  ],
+  "why": "The whole is 34 and a part is missing. Check: 17 + 17 = 34.",
+  "say": [
+   "The whole is 34.",
+   "A part is missing.",
+   "34 − 17 = 17."
+  ],
+  "answer": "34 − 17 = 17 green"
  }
 }

@@ -32,18 +32,18 @@
   "answer": "The square is the middle shape."
  },
  "warm-2": {
-  "goal": "We find: 6 apples. 3 more come. How many apples now?",
+  "goal": "We find: how many apples there are now.",
   "steps": [
-   "We have 6 apples.",
-   "3 more come. We add.",
-   "Count on 3 from 6: 7, 8, 9.",
-   "So there are 9 apples now."
+   "Read it two times. Teacher reads, class says it back. Circle 6 and 3.",
+   "Draw a Put together bar. The parts are 6 and 3. The whole is the ? box.",
+   "Add the parts: 6 + 3.",
+   "So 6 + 3 = 9. There are 9 apples now."
   ],
-  "why": "6 and 3 more make 9.",
+  "why": "The whole is missing. We add the parts. Check: 9 − 3 = 6.",
   "say": [
-   "Add makes it more.",
-   "I count on from 6.",
-   "6 + 3 = 9."
+   "The whole is missing.",
+   "6 + 3 = 9.",
+   "There are 9 apples now."
   ],
   "answer": "There are 9 apples now."
  },

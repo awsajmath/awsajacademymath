@@ -49,53 +49,182 @@
  "ido-0": {
   "goal": "We find: how many children are on the bus now.",
   "steps": [
-   "Step 1: the parts are 28 and 15.",
-   "Add: 28 + 15 = 43.",
-   "Step 2: the whole is 43. 9 get off.",
-   "Take away: 43 − 9 = 34.",
-   "So 34 children are on the bus now."
+   "Read the story two times. Circle 28, 15 and 9.",
+   "Step 1: draw a Put together bar. The parts are 28 and 15. The whole is the ? box.",
+   "Add the parts: 28 + 15 = 43.",
+   "Step 2: draw a Take away bar. The whole is 43. 9 go away. The part that is left is the ? box.",
+   "Take away 9 from 43.",
+   "So 43 − 9 = 34. 34 children are on the bus now."
   ],
   "why": "Step 1 makes a new whole, and Step 2 takes 9 from it.",
   "say": [
-   "Add: 28 + 15 = 43.",
-   "Subtract: 43 − 9 = 34.",
-   "34 are on the bus now."
+   "Step 1: 28 + 15 = 43.",
+   "Step 2: 43 − 9 = 34.",
+   "34 children are on the bus now."
   ],
   "answer": "Step 1: add, 28 + 15 = 43. Step 2: subtract, 43 − 9 = 34 children."
  },
  "youdo-0": {
   "goal": "We find: how many children are left in the gym.",
   "steps": [
-   "Step 1: the parts are 21 and 14.",
-   "Add: 21 + 14 = 35.",
-   "Step 2: the whole is 35. 10 leave.",
-   "Take away: 35 − 10 = 25.",
-   "So 25 children are left."
+   "Read the story two times. Circle 21, 14 and 10.",
+   "Step 1: draw a Put together bar. The parts are 21 and 14. The whole is the ? box.",
+   "Add the parts: 21 + 14 = 35.",
+   "Step 2: draw a Take away bar. The whole is 35. 10 go away. The part that is left is the ? box.",
+   "Take away 10 from 35.",
+   "So 35 − 10 = 25. 25 children are left."
   ],
   "why": "The boys and girls make the whole, then we take away the 10 who leave.",
   "say": [
-   "Boys and girls make the whole.",
-   "21 + 14 = 35.",
-   "35 − 10 = 25."
+   "Step 1: 21 + 14 = 35.",
+   "Step 2: 35 − 10 = 25.",
+   "25 children are left."
   ],
   "answer": "21 + 14 = 35. 35 − 10 = 25 children are left."
  },
  "youdo-2": {
   "goal": "We find: how many marbles Tariq and Khadija have altogether.",
   "steps": [
-   "Draw a bar for Tariq: 18.",
-   "Khadija's bar is the same and 9 more.",
-   "Step 1: add. Khadija has 18 + 9 = 27.",
-   "Step 2: add. 18 + 27 = 45.",
-   "So they have 45 marbles altogether."
+   "Read the story two times.",
+   "Circle 18 and 9.",
+   "Draw a Compare bar. Tariq’s bar is 18. Khadija’s bar is the same and 9 more. Both bars together are the ? box.",
+   "Step 1: Khadija has 9 more than Tariq: 18 + 9 = 27.",
+   "Step 2: add Tariq’s 18 and 27.",
+   "So 18 + 27 = 45. They have 45 marbles altogether."
   ],
-  "why": "Khadija's bar is Tariq's 18 and 9 more, then both bars together make the whole.",
+  "why": "Step 1 finds the second bar. Both bars together make the whole.",
   "say": [
-   "Find Khadija first: add.",
-   "18 + 9 = 27.",
-   "Then add both.",
-   "18 + 27 = 45."
+   "Step 1: 18 + 9 = 27.",
+   "Step 2: 18 + 27 = 45.",
+   "They have 45 marbles altogether."
   ],
   "answer": "Both steps add (+, +). 18 + 9 = 27. 18 + 27 = 45 marbles altogether."
+ },
+ "wedo-0": {
+  "goal": "We find: how many apples are left.",
+  "steps": [
+   "Read the story two times.",
+   "Circle 45, 18 and 12.",
+   "Draw a Take away bar. The whole is 45. 18 and 12 go away. The part that is left is the ? box.",
+   "Step 1: 18 go away. A part is missing: subtract. 45 − 18 = 27.",
+   "Step 2: 12 go away from 27. A part is missing again.",
+   "So 27 − 12 = 15. Subtract, then subtract. 15 apples are left."
+  ],
+  "why": "Both parts go away from the whole. Check: 15 + 12 + 18 = 45.",
+  "say": [
+   "Step 1: 45 − 18 = 27.",
+   "Step 2: 27 − 12 = 15.",
+   "15 apples are left."
+  ],
+  "answer": "Subtract, subtract. 27. 15."
+ },
+ "wedo-1": {
+  "goal": "We find: how many beads are left.",
+  "steps": [
+   "Read the story two times. Circle 32, 26 and 20.",
+   "Step 1: draw a Put together bar. The parts are 32 and 26. The whole is the ? box.",
+   "The whole is missing: add. 32 + 26 = 58.",
+   "Step 2: draw a Take away bar. The whole is 58. 20 go away. The part that is left is the ? box.",
+   "A part is missing. Take 20 from 58.",
+   "So 58 − 20 = 38. Add, then subtract. 38 beads are left."
+  ],
+  "why": "The red and blue beads make the whole. Then 20 go away. Check: 38 + 20 = 58.",
+  "say": [
+   "Step 1: 32 + 26 = 58.",
+   "Step 2: 58 − 20 = 38.",
+   "38 beads are left."
+  ],
+  "answer": "+, −. 58. 38."
+ },
+ "wedo-2": {
+  "goal": "We find: how many cards Bilal and Saad have altogether.",
+  "steps": [
+   "Read the story two times.",
+   "Circle 24 and 13.",
+   "Draw a Compare bar. Bilal’s bar is 24. Saad’s bar is the same and 13 more. Both bars together are the ? box.",
+   "Step 1: Saad has 13 more than Bilal: 24 + 13 = 37.",
+   "Step 2: add Bilal’s 24 and 37.",
+   "So 24 + 37 = 61. They have 61 cards altogether."
+  ],
+  "why": "Step 1 finds the second bar. Both bars together make the whole.",
+  "say": [
+   "Step 1: 24 + 13 = 37.",
+   "Step 2: 24 + 37 = 61.",
+   "They have 61 cards altogether."
+  ],
+  "answer": "Step 1: add, Saad has 37. Step 2: add, 24 + 37 = 61."
+ },
+ "wedo-3": {
+  "goal": "We find: how many shells Joud has now.",
+  "steps": [
+   "Read the story two times. Circle 36, 17 and 20.",
+   "Step 1: draw a Put together bar. The parts are 36 and 17. The whole is the ? box.",
+   "The whole is missing: add. 36 + 17 = 53.",
+   "Step 2: draw a Take away bar. The whole is 53. 20 go away. The part that is left is the ? box.",
+   "A part is missing. Take 20 from 53.",
+   "So 53 − 20 = 33. Add, then subtract. Joud has 33 shells now."
+  ],
+  "why": "Joud finds more, then gives some away. Check: 33 + 20 = 53.",
+  "say": [
+   "Step 1: 36 + 17 = 53.",
+   "Step 2: 53 − 20 = 33.",
+   "Joud has 33 shells."
+  ],
+  "answer": "+, −. 36 + 17 = 53. 53 − 20 = 33."
+ },
+ "youdo-4": {
+  "goal": "We find: how many seats are empty.",
+  "steps": [
+   "Read the story two times.",
+   "Circle 90, 38 and 27.",
+   "Draw a Put together bar. The whole is 90. The parts you know are 38 and 27. The other part is the ? box.",
+   "Step 1: the full seats are one part. Add: 38 + 27 = 65.",
+   "Step 2: a part is missing. Take 65 from 90.",
+   "So 90 − 65 = 25. Add, then subtract. 25 seats are empty."
+  ],
+  "why": "The children and adults fill some seats. The empty seats are the part left. Check: 65 + 25 = 90.",
+  "say": [
+   "Step 1: 38 + 27 = 65.",
+   "Step 2: 90 − 65 = 25.",
+   "25 seats are empty."
+  ],
+  "answer": "+, −. 38 + 27 = 65. 90 − 65 = 25."
+ },
+ "exit-0": {
+  "goal": "We find: how many books are on the shelf now.",
+  "steps": [
+   "Read the story two times. Circle 46, 18 and 25.",
+   "Step 1: draw a Take away bar. The whole is 46. 18 go away. The part that is left is the ? box.",
+   "A part is missing: subtract. 46 − 18 = 28.",
+   "Step 2: draw a Put together bar. One part is 28. The other part is 25. The whole is the ? box.",
+   "The whole is missing. Add 25 to 28.",
+   "So 28 + 25 = 53. Subtract, then add. 53 books are on the shelf now."
+  ],
+  "why": "18 books go away, then 25 come back. Check: 53 − 25 = 28.",
+  "say": [
+   "Step 1: 46 − 18 = 28.",
+   "Step 2: 28 + 25 = 53.",
+   "53 books are on the shelf."
+  ],
+  "answer": "−, +. 46 − 18 = 28. 28 + 25 = 53 books.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: how many beads Sara and Amy have altogether.",
+  "steps": [
+   "Read the story two times.",
+   "Circle 34 and 15.",
+   "Draw a Compare bar. Sara’s bar is 34. Amy’s bar is the same and 15 more. Both bars together are the ? box.",
+   "Step 1: Amy’s bar is missing. It is 34 and 15 more: add. 34 + 15 = 49.",
+   "Step 2: both bars together are the whole. Add Sara’s 34 and Amy’s 49.",
+   "So 34 + 49 = 83. Add, then add. They have 83 beads altogether."
+  ],
+  "why": "Amy’s bar is Sara’s bar and 15 more. Then both bars make the whole. Check: 83 − 49 = 34.",
+  "say": [
+   "Step 1: 34 + 15 = 49.",
+   "Step 2: 34 + 49 = 83.",
+   "They have 83 beads."
+  ],
+  "answer": "+, +. 34 + 15 = 49. 34 + 49 = 83."
  }
 }

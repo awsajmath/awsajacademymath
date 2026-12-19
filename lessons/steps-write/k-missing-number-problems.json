@@ -103,19 +103,19 @@
   "answer": "The whole is 7."
  },
  "ido-0": {
-  "goal": "We find: 8 birds, now 6. How many flew away?",
+  "goal": "We find: how many birds flew away.",
   "steps": [
-   "First there are 8 birds. That is the whole.",
-   "Now there are 6. That is a part.",
-   "Count on from 6 to 8: 7, 8.",
-   "That is 2.",
-   "So 2 birds flew away. 8 − 2 = 6."
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 8 and 6.",
+   "Draw a Take away bar. The whole is 8. One part is 6. The ? box is the part that went away.",
+   "Take the part from the whole: 8 − 6.",
+   "So 8 − 6 = 2. 2 birds flew away."
   ],
-  "why": "6 and 2 make 8. Check: 8 − 2 = 6.",
+  "why": "A part is missing. We take the part we know from the whole. Check: 6 + 2 = 8.",
   "say": [
-   "8 is the whole.",
-   "6 are left.",
-   "2 flew away."
+   "A part is missing.",
+   "8 − 6 = 2.",
+   "2 birds flew away."
   ],
   "answer": "2 birds flew away."
  },
@@ -219,19 +219,19 @@
   "answer": "The missing part is 2."
  },
  "youdo-1": {
-  "goal": "We find: 6 apples, now 4. How many were eaten?",
+  "goal": "We find: how many apples were eaten.",
   "steps": [
-   "First there are 6 apples. That is the whole.",
-   "Now there are 4. That is a part.",
-   "Count on from 4 to 6: 5, 6.",
-   "That is 2.",
-   "So 2 apples were eaten. 6 − 2 = 4."
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 6 and 4.",
+   "Draw a Take away bar. The whole is 6. One part is 4. The ? box is the part that went away.",
+   "Take the part from the whole: 6 − 4.",
+   "So 6 − 4 = 2. 2 apples were eaten."
   ],
-  "why": "4 and 2 make 6. Check: 6 − 2 = 4.",
+  "why": "A part is missing. We take the part we know from the whole. Check: 4 + 2 = 6.",
   "say": [
-   "6 is the whole.",
-   "4 are left.",
-   "2 were eaten."
+   "A part is missing.",
+   "6 − 4 = 2.",
+   "2 apples were eaten."
   ],
   "answer": "2 apples were eaten."
  },
@@ -299,19 +299,19 @@
   "answer": "The missing number is 7."
  },
  "exit-1": {
-  "goal": "We find: 9 birds, now 7. How many flew away?",
+  "goal": "We find: how many birds flew away.",
   "steps": [
-   "First there are 9 birds. That is the whole.",
-   "Now there are 7. That is a part.",
-   "Count on from 7 to 9: 8, 9.",
-   "That is 2.",
-   "So 2 birds flew away. 9 − 2 = 7."
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 9 and 7.",
+   "Draw a Take away bar. The whole is 9. One part is 7. The ? box is the part that went away.",
+   "Take the part from the whole: 9 − 7.",
+   "So 9 − 7 = 2. 2 birds flew away."
   ],
-  "why": "7 and 2 make 9. Check: 9 − 2 = 7.",
+  "why": "A part is missing. We take the part we know from the whole. Check: 7 + 2 = 9.",
   "say": [
-   "9 is the whole.",
-   "7 are left.",
-   "2 flew away."
+   "A part is missing.",
+   "9 − 7 = 2.",
+   "2 birds flew away."
   ],
   "answer": "2 birds flew away."
  }

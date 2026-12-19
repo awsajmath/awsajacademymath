@@ -50,17 +50,16 @@
  "warm-3": {
   "goal": "We find: how many stickers Ali has now.",
   "steps": [
-   "Ali has 34 stickers. Ali gets 25 more.",
-   "Gets more means add: 34 + 25.",
-   "Ones: 4 + 5 = 9. Tens: 3 + 2 = 5.",
-   "So Ali has 59 stickers now."
+   "Read the story two times. Circle 34 and 25.",
+   "Draw a Put together bar. The parts are 34 and 25. The whole is the ? box.",
+   "Add the parts: 34 + 25.",
+   "So 34 + 25 = 59. Ali has 59 stickers now."
   ],
-  "why": "34 + 25 is 5 tens and 9 ones, which is 59.",
+  "why": "The whole is missing. We add the parts. Check: 59 − 25 = 34.",
   "say": [
-   "Gets more means add.",
-   "4 + 5 = 9.",
-   "30 + 20 = 50.",
-   "34 + 25 = 59."
+   "The whole is missing.",
+   "34 + 25 = 59.",
+   "Ali has 59 stickers now."
   ],
   "answer": "Ali has 59 stickers now."
  },

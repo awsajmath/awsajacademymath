@@ -81,15 +81,18 @@
  "wedo-1": {
   "goal": "We find: how many cars there are in all.",
   "steps": [
-   "Draw a bar. The parts are 3 and 6. The whole is ?.",
-   "Add the parts: 3 + 6 = 9.",
-   "So there are 9 cars in all."
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 3 and 6.",
+   "Draw a Put together bar. The parts are 3 and 6. The whole is the ? box.",
+   "Add the parts: 3 + 6.",
+   "Start at 6. Count on 3.",
+   "So 3 + 6 = 9. There are 9 cars in all."
   ],
-  "why": "The parts put together make the whole, so we add.",
+  "why": "The whole is missing. We add the parts. Check: 9 − 6 = 3.",
   "say": [
-   "The parts are 3 and 6.",
-   "The whole is missing. Add.",
-   "3 + 6 = 9."
+   "The whole is missing.",
+   "3 + 6 = 9.",
+   "There are 9 cars in all."
   ],
   "answer": "3 + 6 = 9 cars."
  },

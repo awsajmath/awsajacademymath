@@ -156,16 +156,17 @@
  "youdo-2": {
   "goal": "We find: how many more cards Ty has than Al.",
   "steps": [
-   "Draw 2 bars. Ty: 15. Al: 5. The extra bit is ?.",
-   "Find the difference: 15 − 5 = 10.",
-   "Check: 5 + 10 = 15.",
-   "So Ty has 10 more cards."
+   "Read the story two times.",
+   "Circle 15 and 5.",
+   "Draw a Compare bar: 2 bars that start together. Ty: 15. Al: 5. The extra piece of the long bar is the ? box.",
+   "Find the difference: 15 − 5.",
+   "So 15 − 5 = 10. Ty has 10 more cards."
   ],
-  "why": "The bars start together, so the extra bit of the long bar is the difference.",
+  "why": "The extra piece of the long bar is the difference. Check: 5 + 10 = 15.",
   "say": [
-   "The bars start together.",
-   "The extra bit is the difference.",
-   "15 − 5 = 10."
+   "I find the gap.",
+   "15 − 5 = 10.",
+   "Ty has 10 more cards."
   ],
   "answer": "15 − 5 = 10 more cards."
  },

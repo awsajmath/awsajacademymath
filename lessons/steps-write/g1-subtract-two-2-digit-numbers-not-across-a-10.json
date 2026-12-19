@@ -51,16 +51,18 @@
  "wedo-3": {
   "goal": "We find: how many stickers Tamim has now.",
   "steps": [
-   "Draw a bar model. The whole is 47.",
-   "16 go away. The part that is left is the ? box.",
-   "Take the part from the whole: 47 − 16 = 31.",
-   "So Tamim has 31 stickers now."
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 47 and 16.",
+   "Draw a Take away bar. The whole is 47. 16 go away. The part that is left is the ? box.",
+   "Take the part from the whole: 47 − 16.",
+   "Take away the ones. Then take away the tens.",
+   "So 47 − 16 = 31. Tamim has 31 stickers now."
   ],
-  "why": "The whole take away one part leaves the other part.",
+  "why": "A part is missing. We take the part we know from the whole. Check: 16 + 31 = 47.",
   "say": [
-   "47 is the whole.",
-   "I take away the part.",
-   "Tamim has 31 stickers."
+   "A part is missing.",
+   "47 − 16 = 31.",
+   "Tamim has 31 stickers now."
   ],
   "answer": "47 − 16 = 31. Tamim has 31 stickers."
  },
@@ -236,5 +238,22 @@
    "25 dirhams."
   ],
   "answer": "25 dirhams"
+ },
+ "youdo-5": {
+  "goal": "We find: how many balloons Tariq has, then how many altogether.",
+  "steps": [
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 25 and 11.",
+   "Draw a Compare bar. Joud’s bar is 25. Tariq’s bar is 11 shorter. Find Tariq’s bar first. Both bars together are the ? box.",
+   "Step 1: Tariq has 11 fewer than Joud: 25 − 11 = 14.",
+   "Step 2: add Joud’s 25 and 14.",
+   "So 25 + 14 = 39. Tariq has 14 balloons. They have 39 balloons altogether."
+  ],
+  "why": "Step 1 finds the second bar. Both bars together make the whole.",
+  "say": [
+   "Step 1: 25 − 11 = 14.",
+   "Step 2: 25 + 14 = 39."
+  ],
+  "answer": "Tariq has 14. Altogether 39."
  }
 }

@@ -64,34 +64,36 @@
  "youdo-3": {
   "goal": "We find: how many books are left.",
   "steps": [
-   "Draw a bar. The whole is 723. 157 go away.",
-   "Ones: 3 − 7? Exchange a ten. 13 − 7 = 6.",
-   "Tens: 1 − 5? Exchange a hundred. 11 − 5 = 6.",
-   "Hundreds: 6 − 1 = 5.",
-   "So 566 books are left."
+   "Read the story two times.",
+   "Circle 723 and 157.",
+   "Draw a Take away bar. The whole is 723. 157 go away. The part that is left is the ? box.",
+   "Take the part from the whole: 723 − 157.",
+   "Write 723 − 157 in columns. Start with the ones. Exchange when you need to.",
+   "So 723 − 157 = 566. 566 books are left."
   ],
-  "why": "The whole and one part are known, so we subtract, exchanging when a column is too small.",
+  "why": "A part is missing. We take the part we know from the whole. Check: 157 + 566 = 723.",
   "say": [
-   "Taken out means subtract.",
-   "I exchange two times.",
-   "723 − 157 = 566."
+   "A part is missing.",
+   "723 − 157 = 566.",
+   "566 books are left."
   ],
   "answer": "723 − 157 = 566 books."
  },
  "youdo-7": {
   "goal": "We find: how many dates are left.",
   "steps": [
-   "Draw a bar. The whole is 852.",
-   "167 and 245 go away. The rest is ?.",
-   "Morning: 852 − 167 = 685.",
-   "Afternoon: 685 − 245 = 440.",
-   "So 440 dates are left."
+   "Read the story two times.",
+   "Circle 852, 167 and 245.",
+   "Draw a Take away bar. The whole is 852. 167 and 245 go away. The part that is left is the ? box.",
+   "Step 1: take away 167: 852 − 167 = 685.",
+   "Step 2: take away 245 from 685.",
+   "So 685 − 245 = 440. 440 dates are left."
   ],
-  "why": "Both amounts sold are taken from the whole, one after the other.",
+  "why": "Each part that goes away comes off the whole, one at a time.",
   "say": [
-   "I take away two times.",
-   "852 − 167 = 685.",
-   "685 − 245 = 440."
+   "Step 1: 852 − 167 = 685.",
+   "Step 2: 685 − 245 = 440.",
+   "440 dates are left."
   ],
   "answer": "852 − 167 = 685. 685 − 245 = 440 dates left."
  },
@@ -264,5 +266,23 @@
    "836 − 396 = 440."
   ],
   "answer": "Exchange: 7 hundreds and 13 tens. 836 − 396 = 440."
+ },
+ "wedo-3": {
+  "goal": "We find: how many stickers Ali has.",
+  "steps": [
+   "Read the story two times.",
+   "Circle 528 and 163.",
+   "Draw a Compare bar. Hamad’s bar is 528. Ali’s bar is 163 shorter. Ali’s bar is the ? box.",
+   "Ali has 163 fewer: 528 − 163.",
+   "Write 528 − 163 in columns. Start with the ones. Exchange when you need to.",
+   "So 528 − 163 = 365. Ali has 365 stickers."
+  ],
+  "why": "The bar we find is shorter. A part of the long bar is missing. Check: 163 + 365 = 528.",
+  "say": [
+   "A part is missing.",
+   "528 − 163 = 365.",
+   "Ali has 365 stickers."
+  ],
+  "answer": "Ali has 365 stickers."
  }
 }

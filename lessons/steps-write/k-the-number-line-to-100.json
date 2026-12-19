@@ -307,15 +307,16 @@
  "warm-2": {
   "goal": "We find: how many birds there are now.",
   "steps": [
-   "Draw a bar. The parts are 5 and 2. The whole is ?.",
-   "Add the parts: 5 + 2 = 7.",
-   "So there are 7 birds now."
+   "Read it two times. Teacher reads, class says it back. Circle 5 and 2.",
+   "Draw a Put together bar. The parts are 5 and 2. The whole is the ? box.",
+   "Add the parts: 5 + 2.",
+   "So 5 + 2 = 7. There are 7 birds now."
   ],
-  "why": "The parts put together make the whole, so we add.",
+  "why": "The whole is missing. We add the parts. Check: 7 − 2 = 5.",
   "say": [
-   "The parts are 5 and 2.",
-   "The whole is missing. Add.",
-   "5 + 2 = 7."
+   "The whole is missing.",
+   "5 + 2 = 7.",
+   "There are 7 birds now."
   ],
   "answer": "5 + 2 = 7 birds."
  },

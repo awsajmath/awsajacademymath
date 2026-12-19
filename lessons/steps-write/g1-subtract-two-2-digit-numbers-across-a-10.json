@@ -80,16 +80,18 @@
  "wedo-3": {
   "goal": "We find: how many counters are orange.",
   "steps": [
-   "Draw a bar model. The whole is 56.",
-   "One part is 29. The other part is the ? box.",
-   "Take the part from the whole: 56 − 29 = 27.",
-   "So 27 counters are orange."
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 56 and 29.",
+   "Draw a Take away bar. The whole is 56. One part is 29. The other part is the ? box.",
+   "Take the part from the whole: 56 − 29.",
+   "Exchange 1 ten for 10 ones first. Take away the ones. Then take away the tens.",
+   "So 56 − 29 = 27. 27 counters are orange."
   ],
-  "why": "The whole take away one part leaves the other part.",
+  "why": "A part is missing. We take the part we know from the whole. Check: 29 + 27 = 56.",
   "say": [
-   "56 is the whole.",
-   "I take away the part.",
-   "27 are orange."
+   "A part is missing.",
+   "56 − 29 = 27.",
+   "27 counters are orange."
   ],
   "answer": "56 − 29 = 27. 27 counters are orange."
  },

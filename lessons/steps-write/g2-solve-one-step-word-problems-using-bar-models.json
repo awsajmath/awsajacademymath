@@ -79,48 +79,53 @@
  "exit-1": {
   "goal": "We find: how many apples there were at first.",
   "steps": [
-   "Draw a bar model. The whole is 61.",
-   "One part is 25. The part at first is the ? box.",
-   "Take the part from the whole: 61 − 25 = 36.",
-   "Check: 36 + 25 = 61.",
-   "So there were 36 apples at first."
+   "Read the story two times.",
+   "Circle 25 and 61.",
+   "Draw a Put together bar. The whole is 61. One part is 25. The ? box is the part at first.",
+   "Take the part from the whole: 61 − 25.",
+   "Write 61 − 25 in columns. Start with the ones. Exchange when you need to.",
+   "So 61 − 25 = 36. There were 36 apples at first."
   ],
-  "why": "The whole take away one part leaves the other part.",
+  "why": "A part is missing. We take the part we know from the whole. Check: 25 + 36 = 61.",
   "say": [
-   "61 is the whole now.",
-   "The part at first is missing.",
-   "There were 36 apples."
+   "A part is missing.",
+   "61 − 25 = 36.",
+   "There were 36 apples at first."
   ],
   "answer": "? + 25 = 61, so ? = 36. There were 36 apples at first."
  },
  "ido-0": {
   "goal": "We find: how many apples there are altogether.",
   "steps": [
-   "Draw a bar model. The parts are 24 and 15.",
-   "The whole is the ? box.",
-   "Add the parts: 24 + 15 = 39.",
-   "So there are 39 apples altogether."
+   "Read the story two times.",
+   "Circle 24 and 15.",
+   "Draw a Put together bar. The parts are 24 and 15. The whole is the ? box.",
+   "Add the parts: 24 + 15.",
+   "Write 24 + 15 in columns. Start with the ones.",
+   "So 24 + 15 = 39. There are 39 apples altogether."
   ],
-  "why": "The whole is all the parts together, so we add.",
+  "why": "The whole is missing. We add the parts. Check: 39 − 15 = 24.",
   "say": [
-   "The ? is the whole.",
-   "I add the parts.",
-   "There are 39 apples."
+   "The whole is missing.",
+   "24 + 15 = 39.",
+   "There are 39 apples altogether."
   ],
   "answer": "24 + 15 = 39. There are 39 apples."
  },
  "ido-1": {
   "goal": "We find: how many balloons are left.",
   "steps": [
-   "Draw a bar model. The whole is 48.",
-   "23 go away. The part that is left is the ? box.",
-   "Take the part from the whole: 48 − 23 = 25.",
-   "So 25 balloons are left."
+   "Read the story two times.",
+   "Circle 48 and 23.",
+   "Draw a Take away bar. The whole is 48. 23 go away. The part that is left is the ? box.",
+   "Take the part from the whole: 48 − 23.",
+   "Write 48 − 23 in columns. Start with the ones.",
+   "So 48 − 23 = 25. 25 balloons are left."
   ],
-  "why": "The whole take away one part leaves the other part.",
+  "why": "A part is missing. We take the part we know from the whole. Check: 23 + 25 = 48.",
   "say": [
-   "48 is the whole.",
-   "I take away the part.",
+   "A part is missing.",
+   "48 − 23 = 25.",
    "25 balloons are left."
   ],
   "answer": "48 − 23 = 25. 25 balloons are left."
@@ -128,67 +133,126 @@
  "ido-2": {
   "goal": "We find: how many more stickers Asma has than Saad.",
   "steps": [
-   "Draw 2 bars, one under the other.",
-   "Asma: 52. Saad: 36.",
-   "The extra piece of the long bar is the ? box.",
-   "Find the difference: 52 − 36 = 16.",
-   "So Asma has 16 more stickers."
+   "Read the story two times.",
+   "Circle 36 and 52.",
+   "Draw a Compare bar: 2 bars that start together. Asma: 52. Saad: 36. The extra piece of the long bar is the ? box.",
+   "Find the difference: 52 − 36.",
+   "Write 52 − 36 in columns. Start with the ones. Exchange when you need to.",
+   "So 52 − 36 = 16. Asma has 16 more stickers."
   ],
-  "why": "The difference is the extra piece of the longer bar.",
+  "why": "The extra piece of the long bar is the difference. Check: 36 + 16 = 52.",
   "say": [
-   "I compare the 2 bars.",
-   "I find the extra piece.",
-   "Asma has 16 more."
+   "I find the gap.",
+   "52 − 36 = 16.",
+   "Asma has 16 more stickers."
   ],
   "answer": "52 − 36 = 16. Asma has 16 more stickers."
  },
  "wedo-0": {
   "goal": "We find: how many children are on the bus now.",
   "steps": [
-   "Draw a bar model. The parts are 27 and 18.",
-   "The whole is the ? box.",
-   "Add the parts: 27 + 18 = 45.",
-   "So 45 children are on the bus now."
+   "Read the story two times.",
+   "Circle 27 and 18.",
+   "Draw a Put together bar. The parts are 27 and 18. The whole is the ? box.",
+   "Add the parts: 27 + 18.",
+   "Write 27 + 18 in columns. Start with the ones. Exchange when you need to.",
+   "So 27 + 18 = 45. 45 children are on the bus now."
   ],
-  "why": "The whole is all the parts together, so we add.",
+  "why": "The whole is missing. We add the parts. Check: 45 − 18 = 27.",
   "say": [
-   "The ? is the whole.",
-   "I add the parts.",
-   "45 children are on the bus."
+   "The whole is missing.",
+   "27 + 18 = 45.",
+   "45 children are on the bus now."
   ],
   "answer": "27 + 18 = 45. 45 children are on the bus."
  },
  "wedo-3": {
   "goal": "We find: how many birds were in the tree at first.",
   "steps": [
-   "Draw a bar model. One part is 12: they went away.",
-   "One part is 25: they are left.",
-   "The whole at first is the ? box.",
-   "Add the parts: 12 + 25 = 37.",
-   "So there were 37 birds at first."
+   "Read the story two times.",
+   "Circle 12 and 25.",
+   "Draw a Take away bar. One part is 12: they went away. One part is 25: they are left. The whole at first is the ? box.",
+   "Add the parts: 12 + 25.",
+   "Write 12 + 25 in columns. Start with the ones.",
+   "So 12 + 25 = 37. There were 37 birds at first."
   ],
-  "why": "The whole is all the parts together, so we add.",
+  "why": "The whole is missing. We add the parts. Check: 37 − 25 = 12.",
   "say": [
-   "The ? is the whole.",
-   "I add the parts.",
-   "There were 37 birds."
+   "The whole is missing.",
+   "12 + 25 = 37.",
+   "There were 37 birds at first."
   ],
   "answer": "? − 12 = 25, so ? = 37. There were 37 birds at first."
  },
  "youdo-0": {
   "goal": "We find: how many animals there are altogether.",
   "steps": [
-   "Draw a bar model. The parts are 34 and 25.",
-   "The whole is the ? box.",
-   "Add the parts: 34 + 25 = 59.",
-   "So there are 59 animals altogether."
+   "Read the story two times.",
+   "Circle 34 and 25.",
+   "Draw a Put together bar. The parts are 34 and 25. The whole is the ? box.",
+   "Add the parts: 34 + 25.",
+   "Write 34 + 25 in columns. Start with the ones.",
+   "So 34 + 25 = 59. There are 59 animals altogether."
   ],
-  "why": "The whole is all the parts together, so we add.",
+  "why": "The whole is missing. We add the parts. Check: 59 − 25 = 34.",
   "say": [
-   "The ? is the whole.",
-   "I add the parts.",
-   "There are 59 animals."
+   "The whole is missing.",
+   "34 + 25 = 59.",
+   "There are 59 animals altogether."
   ],
   "answer": "34 + 25 = 59. There are 59 animals."
+ },
+ "wedo-1": {
+  "goal": "We find: how many cards Joud got.",
+  "steps": [
+   "Read the story two times.",
+   "Circle 30 and 47.",
+   "Draw a Put together bar. The whole is 47. One part is 30. The ? box is the part that came.",
+   "Take the part from the whole: 47 − 30.",
+   "Write 47 − 30 in columns. Start with the ones.",
+   "So 47 − 30 = 17. Joud got 17 cards."
+  ],
+  "why": "A part is missing. We take the part we know from the whole. Check: 30 + 17 = 47.",
+  "say": [
+   "A part is missing.",
+   "47 − 30 = 17.",
+   "Joud got 17 cards."
+  ],
+  "answer": "30 + ? = 47. ? = 17."
+ },
+ "exit-0": {
+  "goal": "We find: how many fish are left.",
+  "steps": [
+   "Read the story two times.",
+   "Circle 63 and 28.",
+   "Draw a Take away bar. The whole is 63. 28 go away. The part that is left is the ? box.",
+   "Take the part from the whole: 63 − 28.",
+   "Write 63 − 28 in columns. Start with the ones. Exchange when you need to.",
+   "So 63 − 28 = 35. The bar shows 63, 28 and 35. 35 fish are left."
+  ],
+  "why": "A part is missing. We take the part we know from the whole. Check: 28 + 35 = 63.",
+  "say": [
+   "A part is missing.",
+   "63 − 28 = 35."
+  ],
+  "answer": "63 − 28 = ?. ? = 35 fish.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "youdo-2": {
+  "goal": "We find: how many children are in the class.",
+  "steps": [
+   "Read the story two times.",
+   "Circle 23 and 14.",
+   "Draw a Put together bar. The parts are 23 and 14. The whole is the ? box.",
+   "Add the parts: 23 + 14.",
+   "Write 23 + 14 in columns. Start with the ones.",
+   "So 23 + 14 = 37. The bar shows 23, 14 and 37. There are 37 children."
+  ],
+  "why": "The whole is missing. We add the parts. Check: 37 − 14 = 23.",
+  "say": [
+   "The whole is missing.",
+   "23 + 14 = 37."
+  ],
+  "answer": "Bar: ? on top, 23 and 14 below. 23 + 14 = ?. ? = 37."
  }
 }
