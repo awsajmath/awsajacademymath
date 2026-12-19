@@ -8077,6 +8077,388 @@
     return null;
   } });
 
+  /* ---------------------------------------------------------------- money-calculation: add, subtract and give change with money (G1-G5)
+     Qatari riyals (QR) and dirhams (dh): QR 1 = 100 dh. Kinds: total (add 2 to 4 prices or amounts), change (pay, then
+     count up from the price to the money paid), left (has, spends: count up from what is spent to what there was), diff
+     (the difference: count up from the smaller amount), total-change and total-left (add the prices first), gain-left (has,
+     gets more, spends), times (the cost of 2 to 8 things at one price), share (share an amount equally), and columns (the
+     card says "in columns": 1 dh, 10 dh coins and QR 1 notes stand for ones, tens and hundreds).
+     Make it (always: play money is the model): put down the money biggest first; to subtract, play shop: put down the
+     price and count up with coins to the next riyal, then with notes to the money paid; 100 dh is exchanged for QR 1.
+     See it: a bar model (the total on top, the prices as parts) or an empty number line counting up from the price to the
+     money paid, with an empty box over every jump. No step and no picture shows the answer. */
+  const MC_A = String.raw`(?:\bQR ?(\d{1,3}(?:,\d{3})+|\d+)(?:\.(\d\d))?(?: and (\d{1,2}) ?dh\b)?|\b(\d{1,3}(?:,\d{3})+|\d{1,4}) ?(?:dh|dirhams?)\b)`;
+  // the amounts in s, in order: {v: value in dh, lab: as written, dec: written with a point, at, end}
+  function mcAmts(s) {
+    const out = [];
+    for (const m of s.matchAll(new RegExp(MC_A, 'g'))) {
+      let v, lab, dec = false;
+      if (m[1] != null) { const r = +m[1].replace(/,/g, ''); v = r * 100 + (m[2] != null ? +m[2] : 0) + (m[3] != null ? +m[3] : 0); dec = m[2] != null;
+        lab = dec ? `QR ${m[1]}.${m[2]}` : m[3] != null ? `QR ${m[1]} and ${+m[3]} dh` : `QR ${m[1]}`; }
+      else { v = +m[4].replace(/,/g, ''); lab = `${m[4]} dh`; }
+      out.push({ v, lab, dec, at: m.index, end: m.index + m[0].length });
+    }
+    return out;
+  }
+  // play money for v dh, biggest first: notes QR 100, 50, 10, 5, 1; coins 50, 25, 10, 5, 1 dh
+  function mcItems(v) {
+    const out = []; let r = Math.floor(v / 100), c = v % 100;
+    [100, 50, 10, 5, 1].forEach(q => { while (r >= q) { out.push({ dh: q * 100, note: true }); r -= q; } });
+    [50, 25, 10, 5, 1].forEach(q => { while (c >= q) { out.push({ dh: q, note: false }); c -= q; } });
+    return out;
+  }
+  const mcSum = a => a.reduce((x, y) => x + y, 0);
+  // a bar model: o.whole (label, or '?'), o.parts [{v, lab}] (lab '?' for the unknown part); widths follow the values
+  function mcBar(o) {
+    const W = 600, x0 = 20, bw = W - 2 * x0, tot = o.wv || mcSum(o.parts.map(p => p.v)) || 1, n = o.parts.length;
+    let ws = o.parts.map(p => Math.max(p.lab && / and /.test(p.lab) ? 104 : Math.max(80, String(p.lab).length * 12 + 16), bw * p.v / tot)); const k = bw / mcSum(ws); ws = ws.map(w => w * k);
+    let s = '', y = 20;
+    if (o.whole != null) { const q = o.whole === '?';
+      s += `<rect x="${x0}" y="${y}" width="${bw}" height="56" rx="4" fill="${q ? '#FFF8E1' : '#E8F0FB'}" stroke="${q ? GOLD : BLUE}" stroke-width="3"/>` + txt(W / 2, y + 29, q ? '?' : cmNb(o.whole), { size: q ? 30 : 24, fill: q ? '#6E4300' : BLUE });
+      y += 66; }
+    let x = x0;
+    o.parts.forEach((p, i) => { const q = p.lab === '?', c = q ? GOLD : i === 0 && !o.same ? RED : o.same ? RED : BLUE;
+      s += `<rect x="${x}" y="${y}" width="${ws[i]}" height="56" rx="4" fill="${q ? '#FFF8E1' : c === RED ? '#FDECEC' : '#E8F0FB'}" stroke="${c}" stroke-width="3"/>`;
+      const lab = q ? '?' : String(p.lab), two = !q && / and /.test(lab) && ws[i] < lab.length * 12 + 16;
+      if (two) [lab.replace(/ and .*/, ' and'), lab.replace(/^.* and /, '')].forEach((r, k) => { s += txt(x + ws[i] / 2, y + 18 + k * 21, cmNb(r), { size: 17, fill: c }); });
+      else s += txt(x + ws[i] / 2, y + 29, q ? '?' : cmNb(lab), { size: q ? 30 : lab.length > 9 && ws[i] < 140 ? 16 : 21, fill: q ? '#6E4300' : c });
+      x += ws[i]; });
+    return svg(W, y + 76, s);
+  }
+  // an empty number line: stops (labels), equally spaced; jumps between them with empty boxes; cur: the jump being made (gold); back: jumps go left
+  function mcLine(labs, cur, back, jl) {
+    const n = labs.length - 1, W = 600, x0 = 70, X = i => back ? W - x0 - i * (W - 2 * x0) / n : x0 + i * (W - 2 * x0) / n, Y = 150;
+    let s = defs + `<line x1="${x0 - 40}" x2="${W - x0 + 40}" y1="${Y}" y2="${Y}" stroke="${INK}" stroke-width="3"/>`;
+    labs.forEach((l, i) => { const end = i === 0 || i === n, c = i === 0 ? RED : i === n ? BLUE : INK;
+      s += `<line x1="${X(i)}" x2="${X(i)}" y1="${Y - 12}" y2="${Y + 12}" stroke="${INK}" stroke-width="${end ? 3.5 : 2.4}"/>`;
+      if (l === '☐') { s += `<rect x="${X(i) - 40}" y="${Y + 18}" width="80" height="40" rx="6" fill="#fff" stroke="${INK}" stroke-width="2.4" stroke-dasharray="6 4"/>`; return; }   // where you land: an empty box
+      const two = l.length > 10 && / and /.test(l), fs = two ? 18 : l.length > 8 ? 17 : 20;
+      const rows = (two ? [l.replace(/ and .*/, ' and'), l.replace(/^.* and /, '')] : [l]).map(cmNb);
+      rows.forEach((r, k) => { s += txt(X(i), Y + 34 + k * 20, r, { size: fs, w: end ? 800 : 600, fill: c }); }); });
+    for (let i = 0; i < n; i++) { const a = X(i), b = X(i + 1), mx = (a + b) / 2, now = cur === i || cur === 'all', col = now ? GOLD : MUTE;
+      s += `<path d="M${a} ${Y - 8}Q${mx} ${Y - 80} ${b} ${Y - 8}" fill="none" stroke="${col}" stroke-width="${now ? 4 : 3}" ${now ? 'marker-end="url(#cpaAh)"' : ''}/>`;
+      if (jl) { const w = Math.max(68, jl[i].length * 12 + 16); s += `<rect x="${mx - w / 2}" y="${Y - 82}" width="${w}" height="34" rx="6" fill="${now ? '#FFE08A' : '#EEF1F5'}" stroke="${col}" stroke-width="2"/>` + txt(mx, Y - 64, cmNb(jl[i]), { size: 18, fill: now ? '#6E4300' : '#5F6B7A' }); }
+      else s += `<rect x="${mx - 34}" y="${Y - 82}" width="68" height="34" rx="6" fill="#fff" stroke="${col}" stroke-width="2.4" stroke-dasharray="6 4"/>`; }
+    return svg(W, 215, s);
+  }
+  // play money in columns: QR 1 notes, 10 dh coins and 1 dh coins (hundreds, tens, ones); counts [h, t, o]
+  function mcPV(cnt, k) {
+    const big = cnt[0] > 0, cw = 180, x0 = 20, hd = (k === 100 ? ['QR 100', 'QR 10', 'QR 1'] : ['QR 1', '10 dh', '1 dh']).slice(big ? 0 : 1), W = x0 * 2 + cw * hd.length, rows = Math.max(1, ...cnt.map(c => Math.ceil(c / 3)));
+    const H = 60 + rows * 46 + 20; let s = '';
+    hd.forEach((h, j) => { const x = x0 + j * cw, i = j + (big ? 0 : 1), note = k === 100 || i === 0, q = k === 100 ? [100, 10, 1][i] : 1;
+      s += `<rect x="${x}" y="10" width="${cw}" height="40" fill="#EEF1F5" stroke="${INK}" stroke-width="2.4"/>` + txt(x + cw / 2, 31, cmNb(h), { size: 19 });
+      s += `<rect x="${x}" y="50" width="${cw}" height="${H - 60}" fill="#fff" stroke="${INK}" stroke-width="2.4"/>`;
+      for (let n = 0; n < cnt[i]; n++) { const cx = x + 36 + (n % 3) * 54, cy = 74 + Math.floor(n / 3) * 46;
+        if (note) s += `<rect x="${cx - 24}" y="${cy - 16}" width="48" height="32" rx="4" fill="#fff" stroke="${CM_NOTE[q]}" stroke-width="2.4"/>` + txt(cx, cy + 1, String(q), { size: 18, fill: CM_NOTE[q] });
+        else s += `<circle cx="${cx}" cy="${cy}" r="19" fill="#eab98a" stroke="${INK}" stroke-width="1.8"/>` + txt(cx, cy + 1, i === 1 ? '10' : '1', { size: 15 }); } });
+    return svg(W, H, s);
+  }
+  // a column sum: rows of digits (dirhams), op, an empty answer row; heads H T O
+  function mcCols(a, b, op) {
+    const L = Math.max(String(a).length, String(b).length), cw = 74, x0 = 90, W = x0 + L * cw + 40, hd = ['H', 'T', 'O'].slice(3 - L);
+    let s = '';
+    hd.forEach((h, i) => { s += txt(x0 + i * cw + cw / 2, 26, h, { size: 20, fill: '#5F6B7A' }); });
+    const row = (v, y, c) => { const d = String(v).padStart(L, ' '); [...d].forEach((ch, i) => { if (ch !== ' ') s += txt(x0 + i * cw + cw / 2, y, ch, { size: 40, w: 800, fill: c }); }); };
+    row(a, 74, RED); row(b, 134, BLUE); s += txt(x0 - 40, 134, op, { size: 40, w: 800 });
+    s += `<line x1="${x0 - 60}" x2="${x0 + L * cw + 10}" y1="166" y2="166" stroke="${INK}" stroke-width="3"/>`;
+    for (let i = 0; i < L; i++) s += `<rect x="${x0 + i * cw + 12}" y="178" width="${cw - 24}" height="52" rx="6" fill="#fff" stroke="#8893A0" stroke-width="2.4" stroke-dasharray="6 4"/>`;
+    return svg(W, 250, s);
+  }
+  // copies of the same play money, one row each (the cost of n things at one price)
+  function mcCopies(items, n) {
+    const gx = 104, rh = 80, W = Math.max(300, items.length * gx + 40); let s = '';
+    for (let r = 0; r < n; r++) items.forEach((it, i) => { s += cmItem(it, 20 + gx / 2 + i * gx, 46 + r * rh); });
+    return svg(W, 12 + n * rh, s);
+  }
+  // the stops when counting up from a to b (dh): the next 10 dh (dirham problems only), the next riyal (100 dh), whole riyals, then the dirhams
+  function mcStops(a, b, unit) {
+    const st = [a]; let c = a; const u = unit || 1, push = v => { if (v > c && v <= b) { st.push(v); c = v; } };
+    if (u === 100) { push(Math.ceil(c / 1000) * 1000); push(Math.floor(b / 1000) * 1000); push(b); return st; }   // whole riyals: next QR 10, the tens of riyals, then on
+    if (u === 'dh') push(Math.ceil(c / 10) * 10);
+    push(Math.ceil(c / 100) * 100); push(Math.floor(b / 100) * 100);
+    if (u === 'dh') push(Math.floor(b / 10) * 10);
+    push(b); return st;
+  }
+  T.push({ id: 'money-calculation', match(t, ctx) {
+    const r = mcMatch(t, ctx || {}); if (r) r.make.concat(r.see).forEach(x => { x.text = x.text.replace(/\bQR (?=\d)/g, 'QR\u00a0').replace(/(\d) dh\b/g, '$1\u00a0dh'); });
+    return r;
+  } });
+  function mcMatch(t, ctx) {
+    const el = ctx.el && ctx.el.querySelector ? ctx.el : null, quick = ctx.mode === 'quick';
+    const tagEl = el ? el.querySelector('.wtag') : null, tag = tagEl ? tagEl.textContent.trim() : '';
+    if (tag && t.startsWith(tag)) t = t.slice(tag.length).trim();
+    t = t.replace(/^[★\s]+/, '').replace(/\s+/g, ' ').trim();
+    if (!/\bQR ?\d|\d ?dh\b|\d dirhams?\b|= ?(?:dh|QR)\b/.test(t)) return null;
+    // left out: claims, choices of things, estimates, fractions and percents, unknown prices, rates, savings, missing parts
+    if (/true|false|\bsays?\b|explain|\bright\b|\bwrong\b|which|enough|estimate|\bround|about QR|nearest|halfway|times as|\d ?\/ ?\d|%|percent|budget|profit|cheaper|formula|expression|equation|\bweeks?\b|\bsaves?\b|missing|complete|bar model|could buy|can buy|circle (?:\d|all|two|three|coins|notes)|how many|\bper\b|\bkg\b|\bmeters?\b|\bmean\b|half|double|off the total|more than QR|\bQR ?\d+ more than|than the|ticket.*student|calculation|profit|owes?|\bif\b|\bdelivery|\bjoin|a day|for each|in a box|money box|these|count each|circle who|circle the group|more money:|, or\b|same as|square|cost of each|\b\d+(?:\.\d+)? (?:m|kg|g|cm|L|ml)\b|gets? (?:QR|\d)[^.]*change|how much (?:does|do|did) (?:the|a|an) [a-z ]+ cost\?|\?.*\?.*\?/i.test(t)) return null;
+    if (/[×÷*]|\bx\b/.test(t) && !/each|how much do \d+ [a-z]+ cost/i.test(t)) return null;
+    if (/\bcoins?\b|\bnotes? of\b.*\bnotes? of\b|\b\d+ ?dh, \d|QR ?\d+, QR/i.test(t)) return null;   // counting coins and notes (count-money), lists of money
+    if (/\bnotes?\b/i.test(t.replace(/\b(?:with|pays?|pay with) (?:a |an )?QR ?\d+ note\b/gi, '').replace(/\b(?:\d+|two|three|four|five) notes of QR ?\d+/gi, ''))) return null;
+    const cols = /in columns/i.test(t), back = /count back/i.test(t);
+    if (/proportion/i.test(String((window.LESSON || {}).id || ''))) return null;   // proportion lessons: unit cost and scaling, a later type
+    const G = String(ctx.grade || (window.LESSON || {}).grade || '').toUpperCase();
+    // the words before the answer frame and the choices
+    let cut = t.length; const cm = /\bCircle the (?:answer|total|change)\b/i.exec(t); if (cm) cut = Math.min(cut, cm.index);
+    // an explicit sum in the words or the answer frame: "QR 5 + QR 2 =", "50 dh − 20 dh =", "30 − 22 = dh"; the story stops where it starts
+    const N = String.raw`(?:${MC_A}|(\d{1,4})(?![\d.,]))`;
+    const eqm = new RegExp(`${N}\\s*([+−-])\\s*${N}(?!\\s*[+−×÷-])`).exec(t);
+    const miss = new RegExp(`(${MC_A})\\s*\\+\\s*(?:QR|dh)?\\s*=\\s*(${MC_A})`).exec(t);   // "32 dh + dh = 100 dh", "QR 4 and 65 dh + QR = QR 7"
+    const chain = new RegExp(`^${MC_A}(?:\\s*\\+\\s*${MC_A}){2,3}\\s*=?`).exec(t);   // "QR 1 + 50 dh + 25 dh ="
+    const fr = [eqm, miss, chain].filter(Boolean).map(m => m.index); if (fr.length) cut = Math.min(cut, ...fr);
+    const qe = t.lastIndexOf('?') + 1; if (qe > 0 && qe < cut && /=/.test(t.slice(qe))) cut = qe;   // an answer frame after the question: "QR 3.29 × 5 = QR QR 20 − QR = QR"
+    const story = t.slice(0, cut).replace(/\b(\d+|two|three|four|five) notes of QR ?(\d+)\b/gi, (m, n, q) => `QR ${cmN(n) * +q}`);
+    const choose = !!cm, ask = story + (cm ? ' ' + cm[0] : '');
+    const A = mcAmts(story);
+    if (A.some(a => a.v > 10000 || a.v <= 0)) return null;   // past QR 100: a written method, not play money
+    const qr0 = A.length && A.every(a => a.v % 100 === 0 && !/dh/.test(a.lab)), dh0 = A.length && A.every(a => /dh$/.test(a.lab) && !/QR/.test(a.lab));
+    if (/\bneeds?\b|\bwants?\b/i.test(t) && !miss || /\b(?!dh\b)[a-z]{2,} = QR/.test(t)) return null;
+    let eq = null;
+    if (eqm) { const xa = mcAmts(eqm[0]); const op = eqm[6];
+      if (xa.length === 2) eq = { a: xa[0].v, b: xa[1].v, la: xa[0].lab, lb: xa[1].lab, op };
+      else if (eqm[5] && eqm[11]) { const u = /=\s*(dh|QR)\b/.exec(t.slice(eqm.index)); const k = u ? (u[1] === 'dh' ? 1 : 100) : (dh0 ? 1 : qr0 ? 100 : 0);
+        if (k) eq = { a: +eqm[5] * k, b: +eqm[11] * k, la: k === 1 ? `${eqm[5]} dh` : `QR ${eqm[5]}`, lb: k === 1 ? `${eqm[11]} dh` : `QR ${eqm[11]}`, op, bare: true }; } }
+    if (chain) { const xa = mcAmts(chain[0]); eq = { chain: xa.map(a => ({ v: a.v, lab: a.lab })), op: '+', a: xa[0].v, b: xa[1].v }; }
+    const mA = miss ? mcAmts(miss[0]) : [];
+    const picA = !A.length && !eq && !mA.length && el ? mcPicPrices(el) : [];
+    if (!A.length && !eq && !mA.length && !picA.length) return null;
+    const AL = A.concat(eq ? (eq.chain || [{ v: eq.a, lab: eq.la }, { v: eq.b, lab: eq.lb }]) : [], mA, picA);
+    if (AL.some(a => a.v > 10000 || a.v <= 0)) return null;
+    const dec = A.some(a => a.dec), allQR = AL.every(a => a.v % 100 === 0 && !/dh/.test(a.lab)), allDh = AL.every(a => /dh$/.test(a.lab) && !/QR/.test(a.lab));
+    const unitOf = L => L.every(a => a.v % 100 === 0 && !/dh/.test(a.lab)) ? 100 : L.every(a => /dh$/.test(a.lab) && !/QR/.test(a.lab)) || (L.every(a => a.v <= 100) && L.some(a => /dh/.test(a.lab))) ? 'dh' : 1;
+    let unit = unitOf(AL);
+    const withPic = pp => { unit = unitOf(AL.concat(pp)); return pp; };   // prices read from the picture change how to count up
+    const F = v => { if (unit === 'dh') return `${fmt(v)} dh`; if (dec) return v % 100 ? `QR ${Math.floor(v / 100)}.${String(v % 100).padStart(2, '0')}` : `QR ${v / 100}`;
+      return v % 100 === 0 ? `QR ${v / 100}` : v < 100 ? `${v} dh` : `QR ${Math.floor(v / 100)} and ${v % 100} dh`; };
+    const S = story;
+    // the price items: "for QR 2 each" twice for "2 drinks"; "costs QR 3"; "buys a ball for QR 6"
+    const W = '(?:\\d+|a|an|one|two|three|four|five|six|seven|eight)';
+    const isPay = a => new RegExp(`pa(?:y|ys|id)(?: with)?(?: a| an)? $`, 'i').test(S.slice(Math.max(0, a.at - 16), a.at)) || /^ (?:for|to pay)\b/.test(S.slice(a.end, a.end + 7)) && /\bPay $/i.test(S.slice(Math.max(0, a.at - 4), a.at));
+    const isHave = a => /\b(?:has|have|had|is)(?: a| an)? $/i.test(S.slice(Math.max(0, a.at - 8), a.at));
+    const isGet = a => /\b(?:gives \w+|gets|earns|is given|finds)(?: a| an)? $/i.test(S.slice(Math.max(0, a.at - 22), a.at)) && !/change/i.test(S.slice(a.end, a.end + 8));
+    const eachN = a => { const after = S.slice(a.end, a.end + 6); if (!/^ each\b/i.test(after)) return 1;
+      const m = new RegExp(`\\b(${W}) [a-z]+(?: [a-z]+)? (?:for|at|cost)? ?$`, 'i').exec(S.slice(Math.max(0, a.at - 40), a.at)); if (m) return cmN(m[1]);
+      const m2 = new RegExp(`^ each\\.? [^.?]*?\\b(?:buys|of|for) (${W}) [a-z]+`, 'i').exec(S.slice(a.end, a.end + 60)); return m2 ? cmN(m2[1]) : 0; };
+    const askChange = /\bchange\b/i.test(S) || cols && A.some(isPay), askLeft = /\bleft\b|\bnow\b/i.test(S), askTotal = /total|altogether|in all|how much (?:does|do|did) [A-Z]?\w+(?: \w+)? (?:spend|pay)\b|how much do they|add the money|find the cost of|how much do \d+ [a-z]+ cost|^add\b|\bspend\?/i.test(ask);
+    const askDiff = /difference|how much more|how much less|who has more|count on to find|count up to subtract|^subtract\b|subtract the money/i.test(ask);
+    const share = /\bshare\b.*\bequally|\bequally\b/i.exec(S);
+    const out = (kind, make, see, qk, key) => ({ type: 'money-calculation', kind, key, make: quick ? [] : make, see: quick ? [qk || see[0]] : choose ? see.concat([{ text: 'Find your answer in the list. Circle it.' }]) : see });
+    const row = v => () => cmRow(mcItems(v));
+    const tooMany = v => mcItems(v).length > 12;
+
+    // ---- count up from lo to hi: the Make it and See it steps (what: the change, what is left, the difference)
+    const countUp = (lo, hi, lLo, lHi, what, first) => {
+      if (!(hi > lo)) return null;
+      const st = mcStops(lo, hi, unit), labs = st.map((v, i) => i === 0 ? lLo : i === st.length - 1 ? lHi : F(v));
+      const make = [], see = [];
+      make.push(first || { text: `Play shop. Put down ${lLo} in play money.`, pic: row(lo) });
+      if (/change/.test(what)) make.push({ text: `The money paid is ${lHi}.`, pic: row(hi) });
+      for (let i = 1; i < st.length; i++) { const from = st[i - 1], to = st[i], L2 = i === st.length - 1 ? lHi : F(to);
+        if (unit === 'dh' && to % 100 === 0) make.push({ text: from % 10 ? `Add coins to make ${L2}.` : from % 100 ? `Add 10 dh coins to make ${L2}.` : `Add QR 1 notes to make ${L2}. Each is 100 dh.` });
+        else if (to % 100 === 0 && from % 100 && Math.ceil(from / 100) * 100 === to) make.push({ text: i === st.length - 1 ? `Add coins to make ${L2}.` : `Add coins to make the next riyal, ${L2}.` });
+        else if (to % 1000 === 0 && unit === 100 && Math.ceil(from / 1000) * 1000 === to && from % 1000) make.push({ text: `Add QR 1 notes to make ${L2}.` });
+        else if (to % 100 === 0) make.push({ text: `Add notes to make ${L2}.` });
+        else if (to % 10 === 0 && from % 10) make.push({ text: `Add 1 dh coins to make ${L2}.` });
+        else make.push({ text: `Add coins to make ${L2}.` }); }
+      make.push({ text: `Count the money you added. That is ${what}.` });
+      see.push({ text: `Draw a number line. Write ${lLo} at the start and ${lHi} at the end.`, pic: () => mcLine(labs, -1) });
+      for (let i = 1; i < st.length; i++) see.push({ text: `Jump from ${labs[i - 1]} to ${labs[i]}. Write the jump in the box.`, pic: () => mcLine(labs, i - 1) });
+      if (st.length > 2) see.push({ text: `Add the jumps.` });
+      const qk = { text: st.length > 2 ? `Count up from ${lLo} to ${lHi}: ${st.slice(1).map(v => F(v)).join(', then ')}. Add the jumps.` : `Count up from ${lLo} to ${lHi}. How big is the jump?`, pic: () => mcLine(labs, 'all') };
+      return { make, see, qk };
+    };
+    // ---- count back from hi by lo (the card says count back): riyals first, then the dirhams
+    const countBack = (hi, lo, lHi, lLo) => {
+      const r = Math.floor(lo / 100) * 100, d = lo % 100; if (!r || !d) return null;
+      const labs = [lHi, '☐', '☐'], jl = [`−${F(r)}`, `−${d} dh`];
+      const see = [{ text: `Draw a number line. Write ${lHi} at the end.`, pic: () => mcLine(labs, -1, true, jl) },
+        { text: `Jump back ${F(r)}. Write where you land.`, pic: () => mcLine(labs, 0, true, jl) },
+        { text: `Jump back ${d} dh more. Write where you land.`, pic: () => mcLine(labs, 1, true, jl) }];
+      const make = [{ text: `Put down ${lHi} in play money.`, pic: row(hi) }, { text: `Take away ${F(r)} in notes.` },
+        { text: `Exchange a QR 1 note for 100 dh in coins.` }, { text: `Take away ${d} dh.` }, { text: `Count what is left.` }].filter(x => hi % 100 < d || !/^Exchange/.test(x.text));
+      return { make, see };
+    };
+    // ---- add the parts: Make it and See it (parts [{v, lab}])
+    const addUp = (parts, wholeLab) => {
+      const make = [], see = [], all = [].concat(...parts.map(p => mcItems(p.v))).sort((x, y) => y.dh - x.dh);
+      const notes = all.filter(x => x.note), coins = all.filter(x => !x.note), cdh = mcSum(coins.map(x => x.dh));
+      const same = parts.every(p => p.v === parts[0].v) && parts.length > 2;
+      if (same) make.push({ text: `Put down ${parts[0].lab} in play money. Do it ${parts.length} times, one row each.`, pic: () => mcCopies(mcItems(parts[0].v), parts.length) });
+      else parts.forEach((p, i) => make.push({ text: i === 0 ? `Put down ${p.lab} in play money.` : `Put down ${p.lab} next to it.`, pic: row(p.v) }));
+      if (notes.length && coins.length) {
+        make.push({ text: `Put the notes together. Count the riyals.`, pic: () => cmRow(all, { ring: i => i < notes.length }) });
+        make.push({ text: `Put the coins together. Count the dirhams.`, pic: () => cmRow(all, { ring: i => i >= notes.length }) });
+        if (cdh >= 100) make.push({ text: cdh >= 200 ? `Exchange each 100 dh for a QR 1 note.` : `100 dh or more? Exchange 100 dh for a QR 1 note.` });
+      } else if (notes.length) make.push({ text: `Put the notes together, the biggest first. Count on.`, pic: () => cmRow(all) });
+      else { make.push({ text: `Put the coins together, the biggest first. Count on.`, pic: () => cmRow(all) });
+        if (cdh >= 100 && !allDh) make.push({ text: cdh >= 200 ? `Exchange each 100 dh for a QR 1 note.` : `100 dh or more? Exchange 100 dh for a QR 1 note.` }); }
+      see.push({ text: same ? `Draw a bar model with ${parts.length} equal parts of ${parts[0].lab}. The whole is the total.` : `Draw a bar model. The parts are ${parts.map(p => p.lab).join(parts.length > 2 ? ', ' : ' and ').replace(/, ([^,]*)$/, ' and $1')}. The whole is the total.`,
+        pic: () => mcBar({ whole: wholeLab || '?', parts: parts.map(p => ({ v: p.v, lab: p.lab })), same }) });
+      const rs = parts.map(p => allDh ? 0 : Math.floor(p.v / 100)), ds = parts.map(p => allDh ? p.v : p.v % 100);
+      if (same && parts.length > 2) {
+        if (rs[0]) see.push({ text: ds[0] ? `Multiply the riyals: ${parts.length} × QR ${rs[0]} = QR ☐.` : `Multiply: ${parts.length} × QR ${rs[0]} = QR ☐.` });
+        if (ds[0]) see.push({ text: `Multiply the dirhams: ${parts.length} × ${ds[0]} dh = ☐ dh.` });
+      } else if (rs.some(x => x) && ds.some(x => x)) {
+        see.push({ text: `Add the riyals: ${rs.map(x => `QR ${x}`).join(' + ')} = QR ☐.` });
+        see.push({ text: `Add the dirhams: ${ds.map(x => `${x} dh`).join(' + ')} = ☐ dh.` });
+      } else if (rs.some(x => x)) see.push({ text: `Add: ${rs.map(x => `QR ${x}`).join(' + ')} = QR ☐.` });
+      else see.push({ text: `Add: ${ds.map(x => `${x} dh`).join(' + ')} = ☐ dh.` });
+      const dsum = same ? ds[0] * parts.length : mcSum(ds);
+      if (rs.some(x => x) && dsum >= 100 && !allDh) see.push({ text: dsum >= 200 ? `Exchange each 100 dh for QR 1. Add them to the riyals.` : `Exchange 100 dh for QR 1. Add it to the riyals.` });
+      else if (!rs.some(x => x) && dsum >= 100 && !allDh) see.push({ text: `Exchange 100 dh for QR 1.` });
+      if (dec && dsum % 100) see.push({ text: `Write the total with a point: the riyals, a point, then the dirhams in 2 digits.` });
+      const big = parts.slice().sort((x, y) => y.v - x.v);
+      const qk = { text: rs.some(x => x) && ds.some(x => x) ? `Add the riyals, then the dirhams.${dsum >= 100 ? ' Exchange 100 dh for QR 1.' : ''}` : same ? see[see.length - 1].text : `Start at ${big[0].lab}, the bigger amount. Count on ${big.slice(1).map(p => p.lab).join(', then ')}.`, pic: see[0].pic };
+      return { make, see, qk };
+    };
+    // ---- columns: 1 dh, 10 dh and QR 1 stand for ones, tens and hundreds
+    const columns = (a, b, op, la, lb) => {
+      const k = allQR ? 100 : 1; a /= k; b /= k;
+      if (a >= 1000 || b >= 1000 || (op === '−' && b >= a)) return null;
+      const cnt = v => [Math.floor(v / 100), Math.floor(v / 10) % 10, v % 10], ca = cnt(a), cb = cnt(b), mix = /QR/.test(la + lb) && k === 1;
+      const [H, Tn, O] = k === 100 ? ['QR 100 notes', 'QR 10 notes', 'QR 1 notes'] : ['QR 1 notes', '10 dh coins', '1 dh coins'], one = x => 'a ' + x.replace(/s$/, '');
+      const big = Math.max(a, b) >= 100;
+      const make = [{ text: ca[1] || ca[2] ? `Make ${la} with ${big ? `${H}, ${Tn} and ${O}` : `${Tn} and ${O}`}.` : `Put down ${la}: ${ca[0] === 1 ? one(H) : `${ca[0]} ${H}`}.`, pic: () => mcPV(ca, k) }];
+      if (op === '+') { make.push({ text: `Make ${lb} the same way, under it.`, pic: () => mcPV(cb, k) });
+        make.push({ text: `Put the ${O} together. 10 or more? Exchange ten of them for ${one(Tn)}.` });
+        make.push({ text: `Put the ${Tn} together. 10 or more? Exchange ten of them for ${one(H)}.` });
+        make.push({ text: `Count the money.` }); }
+      else { make.push({ text: `Take away ${lb}. Start with the ${O}.` });
+        if (ca[2] < cb[2]) make.push({ text: ca[1] ? `Not enough ${O}? Exchange ${one(Tn)} for ten ${O}.` : `Not enough ${O}, and no ${Tn}? Exchange ${one(H)} for ten ${Tn} first. Then exchange ${one(Tn)} for ten ${O}.` });
+        if (ca[0] && (ca[1] - (ca[2] < cb[2] ? 1 : 0) + (ca[1] === 0 && ca[2] < cb[2] ? 10 : 0)) < cb[1]) make.push({ text: `Not enough ${Tn}? Exchange ${one(H)} for ten ${Tn}.` });
+        make.push({ text: cb[0] ? `Take away the ${Tn}, then the ${H}.` : `Take away the ${Tn}.` });
+        make.push({ text: `Count what is left.` }); }
+      const see = [];
+      if (mix) see.push({ text: `Write both amounts in dirhams: QR 1 is 100 dh.` });
+      see.push({ text: `Write ${a} above ${b}. Line up the ones.`, pic: () => mcCols(a, b, op) });
+      see.push({ text: op === '+' ? `Add the ones, then the tens${big ? ', then the hundreds' : ''}. 10 or more in a column? Exchange 10 for 1 in the next column.` : `Subtract the ones, then the tens${big ? ', then the hundreds' : ''}. Not enough on top? Exchange 1 from the next column for 10.` });
+      if (/QR and dh/.test(t)) see.push({ text: `Write the dirhams as riyals and dirhams: 100 dh is QR 1.` });
+      return { make, see, qk: { text: see[see.length - (/QR and dh/.test(t) ? 2 : 1)].text, pic: see.find(x => x.pic).pic } };
+    };
+
+    // ---- the missing amount: "32 dh + dh = 100 dh" (how much more makes QR 1), "QR 4 and 65 dh + QR = QR 7"
+    if (miss) {
+      if (mA.length !== 2 || A.some(a => a.v !== mA[0].v && a.v !== mA[1].v) || tooMany(mA[1].v)) return null;
+      const more = /how much more|still need/i.test(story);
+      const c = countUp(mA[0].v, mA[1].v, mA[0].lab, mA[1].lab, more ? 'how much more you need' : 'the missing amount', { text: `Put down ${mA[0].lab} in play money.`, pic: row(mA[0].v) });
+      if (!c) return null;
+      c.make.splice(1, 0, { text: `Count up to ${mA[1].lab}.` });
+      return out('missing', c.make, c.see, c.qk, mA[1].v - mA[0].v);
+    }
+    // ---- share: "5 friends share QR 15 and 50 dh equally"
+    if (share) {
+      const m = new RegExp(`\\b(${W}) [a-z]+(?: [a-z]+)? share\\b`, 'i').exec(S); if (!m || A.length !== 1) return null;
+      const n = cmN(m[1]), v = A[0].v; if (!(n >= 2 && n <= 10) || v % n || tooMany(v)) return null;
+      const r = Math.floor(v / 100), d = v % 100, rl = r % n;
+      const make = [{ text: `Put down ${A[0].lab} in play money.`, pic: row(v) }, { text: `Make ${n} piles. Share the notes into the piles, one at a time. A note does not share? Exchange it for smaller notes.` }];
+      if (rl) make.push({ text: `Riyals left over? Exchange each QR 1 note for 100 dh in coins.` });
+      make.push({ text: `Share the coins into the piles. Exchange a coin for smaller coins when it does not share.` });
+      make.push({ text: `Count the money in one pile.` });
+      const see = [{ text: `Draw a bar model: ${A[0].lab} in ${n} equal parts.`, pic: () => mcBar({ whole: A[0].lab, parts: Array.from({ length: n }, (_, i) => ({ v: 1, lab: i === 0 ? '?' : '' })), same: true }) }];
+      if (r) see.push({ text: rl ? `Share the riyals: QR ${r} ÷ ${n} = QR ☐, with QR ${rl} left over.` : `Share the riyals: QR ${r} ÷ ${n} = QR ☐.` });
+      if (rl) see.push({ text: `Exchange the QR ${rl} left over for ${rl * 100} dh.` });
+      if (d || rl) see.push({ text: `Share the dirhams: ${d + rl * 100} dh ÷ ${n} = ☐ dh.` });
+      return out('share', make, see, { text: see[1] ? see.slice(1).map(x => x.text).join(' ') : see[0].text, pic: see[0].pic }, v / n);
+    }
+    // ---- the prices and amounts in the story, by role
+    const pay = A.filter(isPay), have = A.filter(a => isHave(a) && !isPay(a)), gets = A.filter(a => isGet(a) && !isPay(a) && !isHave(a));
+    const used = new Set([...pay, ...have, ...gets]), rest = A.filter(a => !used.has(a));
+    const parts = []; for (const a of rest) { const k = eachN(a); if (!k || k > 8) return null; for (let i = 0; i < k; i++) parts.push({ v: a.v, lab: a.lab }); }
+    const nbuy = new RegExp(`\\bbuys? (${W})(?: [a-z]+)?\\b`, 'i').exec(S), nB = nbuy ? cmN(nbuy[1]) : 0;
+    if (nB >= 2 && parts.length === rest.length) { if (parts.length !== 1 || nB > 8) return null; for (let i = 1; i < nB; i++) parts.push({ v: parts[0].v, lab: parts[0].lab }); }
+    const cof = /\bcost of (\d+) [a-z]+|how much do (\d+) [a-z]+ cost/i.exec(S);
+    const cn = cof ? +(cof[1] || cof[2]) : 0;
+    if (cof && parts.length === 1 && /^(?:1|one|a|an) [a-z]+(?: [a-z]+){0,2} costs\b/i.test(S) && cn >= 2 && cn <= 8) for (let i = 1; i < cn; i++) parts.push({ v: parts[0].v, lab: parts[0].lab });
+    if (parts.some(p => tooMany(p.v))) return null;
+    const P = p => ({ v: p.v, lab: p.lab });
+
+    // ---- change: pay, then count up (one price, or add the prices first)
+    if (askChange && (!askTotal || pay.length || have.length === 1)) {
+      let paid = pay[0] || (have.length === 1 && askChange ? have[0] : null), prices = parts;
+      if (!paid && eq && eq.op !== '+') { paid = { v: eq.a, lab: eq.la }; prices = [{ v: eq.b, lab: eq.lb }]; }
+      if (!paid && !prices.length) return null;
+      if (!prices.length && el) { const pp = mcPicPrices(el); if (pp.length >= 1 && pp.length <= 3) prices = withPic(pp.map(P)); }
+      if (!paid || !prices.length || prices.length > 4 && !prices.every(p => p.v === prices[0].v) || prices.length > 8 || pay.length > 1 || gets.length) return null;
+      if (eq && eq.op !== '+' && !eq.bare && (eq.a !== paid.v || (prices.length === 1 && eq.b !== prices[0].v))) return null;
+      const cost = mcSum(prices.map(p => p.v)); if (cost >= paid.v || tooMany(paid.v)) return null;
+      if (prices.length === 1) {
+        if (cols) { const c = columns(paid.v, cost, '−', paid.lab, prices[0].lab); return c ? out('columns', c.make, c.see, c.qk, paid.v - cost) : null; }
+        const c = countUp(cost, paid.v, prices[0].lab, paid.lab, 'the change'); return c ? out('change', c.make, c.see, c.qk, paid.v - cost) : null; }
+      const a = addUp(prices), same = prices.every(p => p.v === prices[0].v);
+      const make = a.make.concat([{ text: `That is the total cost. Count up from it to ${paid.lab}, the money paid.` }, { text: `Use coins to the next riyal, then notes.` }, { text: `Count the money you added. That is the change.` }]);
+      const see = [{ text: `Draw a bar model. The whole is ${paid.lab}, the money paid. The parts are the ${same ? 'cost' : 'prices'} and the change.`, pic: () => mcBar({ whole: paid.lab, wv: paid.v, parts: prices.map(P).concat([{ v: Math.max(paid.v - cost, paid.v * .18), lab: '?' }]) }) },
+        { text: same ? `Find the total cost: ${prices.length} × ${prices[0].lab} = ☐.` : `Add the prices: ${prices.map(p => p.lab).join(' + ')} = ☐. That is the total cost.` },
+        { text: `Count up from the total cost to ${paid.lab}. That gap is the change.` }];
+      return out(same && prices.length > 1 ? 'times-change' : 'total-change', make, see, { text: `${see[1].text} ${see[2].text}`, pic: see[0].pic }, paid.v - cost);
+    }
+    // ---- left: has, spends (count up), or has, gets more, spends
+    if (askLeft && !have.length && !pay.length && eq && eq.op !== '+' && /has this money/i.test(S) && parts.length === 1 && parts[0].v === eq.b) have.push({ v: eq.a, lab: eq.la });
+    if (askLeft && have.length === 1 && !pay.length) {
+      const H = have[0]; let spent = parts;
+      if (!spent.length && eq && eq.op !== '+' && eq.a === H.v) spent = [{ v: eq.b, lab: eq.lb }];
+      if (!spent.length && gets.length && gets.length <= 3) { const a = addUp([P(H)].concat(gets.map(P))); return out('total', a.make, a.see, a.qk, H.v + mcSum(gets.map(g => g.v))); }   // "Amna has 57 dh. She gets 6 dh. Then she gets 5 dh."
+      if (!spent.length && el) { const pp = mcPicPrices(el); if (pp.length === 1) spent = withPic(pp.map(P)); }
+      if (!spent.length || spent.length > 3 && !spent.every(p => p.v === spent[0].v) || spent.length > 8 || gets.length > 1) return null;
+      const cost = mcSum(spent.map(p => p.v));
+      if (gets.length) {   // "Saad has QR 15. Mom gives Saad QR 12. Then Saad buys a ball for QR 17."
+        const G1 = gets[0]; if (spent.length !== 1 || cost >= H.v + G1.v) return null;
+        const a = addUp([P(H), P(G1)]);
+        const make = a.make.concat([{ text: `Take away ${spent[0].lab} from the money. Exchange a note for smaller money when you need to.` }, { text: `Count the money that is left.` }]);
+        const see = [{ text: `Draw a bar model. The parts are ${H.lab} and ${G1.lab}. The whole is all the money.`, pic: () => mcBar({ whole: '?', parts: [P(H), P(G1)] }) },
+          { text: `Add: ${H.lab} + ${G1.lab} = ☐.` }, { text: `Take away ${spent[0].lab}: ☐ − ${spent[0].lab} = ☐.` }];
+        return out('gain-left', make, see, { text: `${see[1].text} ${see[2].text}`, pic: see[0].pic }, H.v + G1.v - cost);
+      }
+      if (cost >= H.v || tooMany(H.v)) return null;
+      if (spent.length === 1) {
+        if (cols) { const c = columns(H.v, cost, '−', H.lab, spent[0].lab); return c ? out('columns', c.make, c.see, c.qk, H.v - cost) : null; }
+        const c = countUp(cost, H.v, spent[0].lab, H.lab, 'what is left', { text: `Put down ${spent[0].lab} in play money. That is the money spent.`, pic: row(cost) });
+        if (!c) return null;
+        c.make.splice(1, 0, { text: `Count up to ${H.lab}, the money there was at the start.` });
+        return out('left', c.make, c.see, c.qk, H.v - cost); }
+      const a = addUp(spent);
+      const make = a.make.concat([{ text: `That is the money spent. Count up from it to ${H.lab}.` }, { text: `Use coins to the next riyal, then notes.` }, { text: `Count the money you added. That is what is left.` }]);
+      const see = [{ text: `Draw a bar model. The whole is ${H.lab}. The parts are the money spent and what is left.`, pic: () => mcBar({ whole: H.lab, wv: H.v, parts: spent.map(P).concat([{ v: Math.max(H.v - cost, H.v * .18), lab: '?' }]) }) },
+        { text: spent.every(p => p.v === spent[0].v) ? `Find the money spent: ${spent.length} × ${spent[0].lab} = ☐.` : `Add the money spent: ${spent.map(p => p.lab).join(' + ')} = ☐.` }, { text: `Count up from that to ${H.lab}. That gap is what is left.` }];
+      return out(spent.every(p => p.v === spent[0].v) ? 'times-left' : 'total-left', make, see, { text: `${see[1].text} ${see[2].text}`, pic: see[0].pic }, H.v - cost);
+    }
+    if (pay.length || have.length > 2 || gets.length || askChange || askLeft) return null;
+    // ---- difference: count up from the smaller amount (or count back, or in columns)
+    if (askDiff || (eq && eq.op !== '+' && !askTotal)) {
+      let two = A.length === 2 ? A.map(P) : eq ? [{ v: eq.a, lab: eq.la }, { v: eq.b, lab: eq.lb }] : null;
+      if (!two && have.length === 2) two = have.map(P);
+      if (!two || two[0].v === two[1].v) return null;
+      if (eq && (eq.a !== Math.max(two[0].v, two[1].v) || eq.b !== Math.min(two[0].v, two[1].v))) return null;
+      two.sort((x, y) => y.v - x.v); const [hi, lo] = two; if (tooMany(hi.v)) return null;
+      if (cols) { const c = columns(hi.v, lo.v, '−', hi.lab, lo.lab); return c ? out('columns', c.make, c.see, c.qk, hi.v - lo.v) : null; }
+      const c = countUp(lo.v, hi.v, lo.lab, hi.lab, 'the difference', { text: `Put down ${lo.lab} in play money. It is the smaller amount.`, pic: row(lo.v) });
+      if (!c) return null;
+      c.make.splice(1, 0, { text: `Count up to ${hi.lab}, the bigger amount.` });
+      if (back) { const b = countBack(hi.v, lo.v, hi.lab, lo.lab); if (!b) return null; return out('diff-back', b.make, b.see, { text: `${b.see[1].text} ${b.see[2].text}`, pic: b.see[0].pic }, hi.v - lo.v); }
+      return out('diff', c.make, c.see, c.qk, hi.v - lo.v);
+    }
+    // ---- total: add 2 to 4 amounts
+    if (askTotal || (eq && eq.op === '+')) {
+      let ps = parts.length ? parts : have.length === 2 ? have.map(P) : [];
+      if (eq && eq.op === '+' && !eq.chain) { const e2 = [{ v: eq.a, lab: eq.la }, { v: eq.b, lab: eq.lb }];
+        if (!ps.length || (ps.length === 2 && mcSum(ps.map(p => p.v)) === eq.a + eq.b)) ps = e2; else if (ps.length !== 2 && !(ps.length > 2 && ps[0].v === eq.a && ps[1].v === eq.b)) return null; }
+      let fromPic = false;
+      if (!ps.length && el && !A.length) { const pp = mcPicPrices(el); if (pp.length >= 2 && pp.length <= 3) { ps = withPic(pp.map(P)); fromPic = true; } }
+      if (eq && eq.chain && !ps.length) ps = eq.chain;
+      if (ps.length < 2 || ps.length > 4 && !ps.every(p => p.v === ps[0].v) || ps.length > 8 || ps.length !== A.length + (parts.length - rest.length) && !eq && !fromPic) return null;
+      if (cols && ps.length === 2) { const c = columns(ps[0].v, ps[1].v, '+', ps[0].lab, ps[1].lab); return c ? out('columns', c.make, c.see, c.qk, ps[0].v + ps[1].v) : null; }
+      const a = addUp(ps); const same = ps.length > 2 && ps.every(p => p.v === ps[0].v);
+      return out(same ? 'times' : 'total', a.make, a.see, a.qk, mcSum(ps.map(p => p.v)));
+    }
+    return null;
+  }
+  // the prices on the card's own picture: price tags only ("QR 2" "and 20 dh", "63 dh", "QR 8 and 50 dh"), or []
+  function mcPicPrices(el) {
+    const svgs = [...el.querySelectorAll('svg')].filter(x => !(x.closest && x.closest('.cpa-pill, .cpa-chips, .ps-layer, .answer, button, .pm')) && !(x.parentElement && x.parentElement.closest && x.parentElement.closest('svg')));
+    if (svgs.length !== 1) return [];
+    const ts = [...svgs[0].querySelectorAll('text')].map(x => x.textContent.trim()).filter(Boolean);
+    if (!ts.length || ts.some(s => !/^(?:QR \d+(?: and)?|and \d+ dh|\d+ dh|QR \d+ and \d+ dh)$/.test(s))) return [];
+    return mcAmts(ts.join(' ').replace(/\band (\d+ dh)/g, 'and $1'));
+  }
+
   /* ==== TYPES 1-10 of the 19 Dec phase (Tim's main project): new T.push blocks go ABOVE this line ==== */
 
   /* ==== TYPES 11-20 of the 19 Dec phase (Tim's other account): new T.push blocks go ABOVE this line ==== */
