@@ -303,7 +303,7 @@
   "answer": "2 more children chose dates than pears."
  },
  "exit-0": {
-  "goal": "We find: how many children.",
+  "goal": "We find: how many children the Swim row shows.",
   "steps": [
    "Find the Swim row. The key: 1 circle = 2.",
    "The Swim row has 4 circles.",

@@ -61,7 +61,7 @@
   "answer": "75 dh"
  },
  "exit-1": {
-  "goal": "We find: the key: 1 square = ? children.",
+  "goal": "We find: the key for 1 square.",
   "steps": [
    "5 squares show 50 children.",
    "Each square shows the same number.",

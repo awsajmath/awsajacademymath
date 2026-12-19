@@ -102,8 +102,8 @@
   "goal": "We decide: which angle is acute.",
   "steps": [
    "Acute is less than 90°.",
-   "130° and 90° are not less than 90°.",
-   "So B, 50°, is acute."
+   "130° is more than 90°. 90° is a right angle.",
+   "So 50° is less than 90°. B is acute. Circle B."
   ],
   "why": "50° is less than a right angle, 90°.",
   "say": [

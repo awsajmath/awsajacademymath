@@ -231,8 +231,8 @@
    "Look at every row. The key: 1 circle = 1 child.",
    "Count the circles in each row.",
    "Yellow is 6, green is 1, blue is 2 and purple is 5.",
-   "Add 2 numbers first. Then add the next one.",
-   "So 6 + 1 = 7, 7 + 2 = 9 and 9 + 5 = 14. 6 + 1 + 2 + 5 = 14 children."
+   "Add 2 numbers at a time.",
+   "So 6 + 1 = 7 and 2 + 5 = 7. 7 + 7 = 14. 6 + 1 + 2 + 5 = 14 children."
   ],
   "why": "All the rows added together give the total.",
   "say": [

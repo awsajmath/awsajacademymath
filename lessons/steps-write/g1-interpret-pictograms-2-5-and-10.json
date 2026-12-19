@@ -319,8 +319,8 @@
    "Half a circle is half of 10. That is 5.",
    "Count each row in 10s, 1 count for each whole circle. Then add 5 for a half.",
    "Football is 30, tennis is 20, golf is 15 and rugby is 25.",
-   "Add 2 numbers first. Then add the next one.",
-   "So 30 + 20 = 50, 50 + 15 = 65 and 65 + 25 = 90. 30 + 20 + 15 + 25 = 90 children."
+   "Add 2 numbers at a time.",
+   "So 30 + 20 = 50 and 15 + 25 = 40. 50 + 40 = 90. 30 + 20 + 15 + 25 = 90 children."
   ],
   "why": "All the rows added together give the total.",
   "say": [
