@@ -53,14 +53,14 @@
  "warm-1": {
   "goal": "We find: the coordinates of A.",
   "steps": [
-   "Start at 0. Go along the x-axis to 3, right under A.",
+   "Start at 0. Go across the x-axis to 3, right under A.",
    "Then go up to A. Count the squares: 2.",
-   "So A is (3, 2): along first, then up."
+   "So A is (3, 2): across first, then up."
   ],
-  "why": "Along first, then up: the first number is always the x-coordinate.",
+  "why": "Across first, then up: the first number is always the x-coordinate.",
   "say": [
-   "Along first, then up.",
-   "Along 3, up 2.",
+   "Across first, then up.",
+   "Across 3, up 2.",
    "A is at (3, 2)."
   ],
   "answer": "(3, 2)",

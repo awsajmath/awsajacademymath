@@ -31,11 +31,11 @@
  "exit-0": {
   "goal": "We find: the coordinates of P.",
   "steps": [
-   "Start at 0. Go along the x-axis until you are right under P: 5.",
+   "Start at 0. Go across the x-axis until you are right under P: 5.",
    "Then go up to P. Count the squares: 3.",
-   "So P is (5, 3): along first, then up."
+   "So P is (5, 3): across first, then up."
   ],
-  "why": "Along first, then up, so every point has its own pair.",
+  "why": "Across first, then up, so every point has its own pair.",
   "say": [
    "Across first, then up.",
    "5 across, 3 up.",
@@ -47,13 +47,13 @@
  "wedo-1": {
   "goal": "We find: the coordinates of A, B and C.",
   "steps": [
-   "Start at 0 each time. Go along the x-axis, then up.",
-   "A: go along to 1, then up to 6. A is (1, 6).",
-   "B: go along to 5, then up to 4. B is (5, 4).",
-   "C: along to 3. It is on the x-axis: 0 up. C is (3, 0).",
+   "Start at 0 each time. Go across the x-axis, then up.",
+   "A: go across to 1, then up to 6.",
+   "B: go across to 5, then up to 4.",
+   "C: across to 3. It is on the x-axis: 0 up.",
    "So A is (1, 6), B is (5, 4) and C is (3, 0)."
   ],
-  "why": "Along first, then up, so every point has its own pair.",
+  "why": "Across first, then up, so every point has its own pair.",
   "say": [
    "Across first, then up.",
    "On the x-axis: 0 up.",
@@ -66,13 +66,13 @@
  "wedo-3": {
   "goal": "We find: the coordinates of each vertex.",
   "steps": [
-   "Start at 0 each time. Go along the x-axis, then up.",
-   "A: along to 4, up to 1. B: along to 2, up to 4.",
-   "C: along to 4, up to 7. D: along to 6, up to 4.",
+   "Start at 0 each time. Go across the x-axis, then up.",
+   "A: across to 4, up to 1. B: across to 2, up to 4.",
+   "C: across to 4, up to 7. D: across to 6, up to 4.",
    "A and C have the same x. B and D have the same y.",
    "So A (4, 1), B (2, 4), C (4, 7), D (6, 4)."
   ],
-  "why": "Along first, then up, so every point has its own pair.",
+  "why": "Across first, then up, so every point has its own pair.",
   "say": [
    "Across first, then up.",
    "A (4, 1), B (2, 4),",
@@ -84,11 +84,11 @@
  "youdo-0": {
   "goal": "We find: the coordinates of the circle.",
   "steps": [
-   "Start at 0. Go along the x-axis until you are right under the circle: 3.",
+   "Start at 0. Go across the x-axis until you are right under the circle: 3.",
    "Then go up to the circle. Count the squares: 5.",
-   "So the circle is at (3, 5): along first, then up."
+   "So the circle is at (3, 5): across first, then up."
   ],
-  "why": "Along first, then up, so every point has its own pair.",
+  "why": "Across first, then up, so every point has its own pair.",
   "say": [
    "Across first, then up.",
    "3 across, 5 up.",
@@ -100,12 +100,12 @@
  "youdo-1": {
   "goal": "We find: the coordinates of A and B.",
   "steps": [
-   "Start at 0 each time. Go along the x-axis, then up.",
-   "A: go along to 2, then up to 4. A is (2, 4).",
-   "B: go along to 5, then up to 1. B is (5, 1).",
+   "Start at 0 each time. Go across the x-axis, then up.",
+   "A: go across to 2, then up to 4.",
+   "B: go across to 5, then up to 1.",
    "So A is (2, 4) and B is (5, 1)."
   ],
-  "why": "Along first, then up, so every point has its own pair.",
+  "why": "Across first, then up, so every point has its own pair.",
   "say": [
    "Across first, then up.",
    "A is at (2, 4).",
@@ -117,13 +117,13 @@
  "youdo-3": {
   "goal": "We find: the coordinates of each point.",
   "steps": [
-   "Start at 0 each time. Go along the x-axis, then up.",
-   "A: along to 6, up to 9. B: along to 2, up to 7.",
-   "C: along to 2, up to 1. D: along to 8, up to 1.",
+   "Start at 0 each time. Go across the x-axis, then up.",
+   "A: across to 6, up to 9. B: across to 2, up to 7.",
+   "C: across to 2, up to 1. D: across to 8, up to 1.",
    "B and C have the same x-coordinate: 2.",
    "So A (6, 9), B (2, 7), C (2, 1), D (8, 1)."
   ],
-  "why": "Along first, then up, so every point has its own pair.",
+  "why": "Across first, then up, so every point has its own pair.",
   "say": [
    "Across first, then up.",
    "A (6, 9), B (2, 7),",
@@ -135,12 +135,11 @@
  "youdo-4": {
   "goal": "We find: the coordinates of G and H.",
   "steps": [
-   "Start at 0. Go along the x-axis, then up.",
-   "G is on the y-axis: 0 along, then up to 5. G is (0, 5).",
-   "H is on the x-axis: along to 4, then 0 up. H is (4, 0).",
+   "G is on the y-axis. Do not go across: 0 across. Go up to 5.",
+   "H is on the x-axis. Go across to 4. Do not go up: 0 up.",
    "So G is (0, 5) and H is (4, 0)."
   ],
-  "why": "If we do not go along or up, that number is 0.",
+  "why": "If we do not go across or up, that number is 0.",
   "say": [
    "On the y-axis, 0 across.",
    "On the x-axis, 0 up.",
@@ -153,11 +152,11 @@
   "goal": "We find: the coordinates of the square and the triangle.",
   "steps": [
    "Start at 0 each time. Look at the middle of the shape.",
-   "Square: go along to 7, then up to 9. It is (7, 9).",
-   "Triangle: go along to 3, then up to 4. It is (3, 4).",
+   "Square: go across to 7, then up to 9.",
+   "Triangle: go across to 3, then up to 4.",
    "So the square is (7, 9) and the triangle is (3, 4)."
   ],
-  "why": "Along first, then up, so every point has its own pair.",
+  "why": "Across first, then up, so every point has its own pair.",
   "say": [
    "Across first, then up.",
    "The square is at (7, 9).",
@@ -169,17 +168,16 @@
  "youdo-7": {
   "goal": "We find: the coordinates of the 3 vertices of the triangle.",
   "steps": [
-   "A vertex is a corner. Find the 3 corners of the triangle.",
-   "First vertex: along to 1, up to 6. It is (1, 6).",
-   "Second vertex: along to 3, up to 9. It is (3, 9).",
-   "Third vertex: along to 5, up to 6. It is (5, 6).",
+   "Start with the ringed vertex. Go across to 1, then up to 6.",
+   "Next vertex: across to 3, up to 9.",
+   "Last vertex: across to 5, up to 6.",
    "So the vertices are (1, 6), (3, 9) and (5, 6)."
   ],
-  "why": "Along first, then up, so every point has its own pair.",
+  "why": "Across first, then up, so every point has its own pair.",
   "say": [
    "A vertex is a corner.",
    "Across first, then up.",
-   "(1, 6), (3, 9), (5, 6)."
+   "Do each vertex."
   ],
   "answer": "(1, 6), (3, 9), (5, 6)",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -217,5 +215,53 @@
    "62 − 28 = 34."
   ],
   "answer": "62 − 28 = 34."
+ },
+ "ido-0": {
+  "goal": "We find: the coordinates of the triangle.",
+  "steps": [
+   "Start at 0. Go across the x-axis until you are right under the triangle: 4.",
+   "Then go up to the triangle. Count the squares: 1.",
+   "So the triangle is at (4, 1)."
+  ],
+  "why": "Across first, then up: the first number is how far across, the second how far up.",
+  "say": [
+   "Across first, then up.",
+   "4 across, 1 up."
+  ],
+  "answer": "(4, 1)",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "ido-2": {
+  "goal": "We find: the coordinates of the triangle.",
+  "steps": [
+   "The triangle is on the x-axis. Go across to it: 2.",
+   "Do not go up. The y-coordinate is 0.",
+   "0 is a number. We write it.",
+   "So the triangle is at (2, 0)."
+  ],
+  "why": "A point on the x-axis does not go up, so its y-coordinate is 0.",
+  "say": [
+   "On the x-axis: 0 up.",
+   "0 is a number.",
+   "We write the 0."
+  ],
+  "answer": "(2, 0). The y-coordinate is 0.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-2": {
+  "goal": "We find: the coordinates of the cross and the star.",
+  "steps": [
+   "Start at 0 each time. Go across the x-axis, then up.",
+   "Cross: go across to 2, then up to 6.",
+   "Star: go across to 5, then up to 4.",
+   "So the cross is at (2, 6) and the star is at (5, 4)."
+  ],
+  "why": "Across first, then up, so every shape has its own pair.",
+  "say": [
+   "Across first, then up.",
+   "Do the cross, then the star."
+  ],
+  "answer": "cross (2, 6), star (5, 4)",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  }
 }

@@ -31,7 +31,7 @@
  "exit-0": {
   "goal": "We find: the new coordinates after 2 right and 4 up.",
   "steps": [
-   "Find (5, 3): 5 along, 3 up. The move starts here.",
+   "Find (5, 3): 5 across, 3 up. The move starts here.",
    "2 right changes the x-coordinate: 5 + 2 = 7.",
    "4 up changes the y-coordinate: 3 + 4 = 7.",
    "So the new coordinates are (7, 7)."
@@ -47,7 +47,7 @@
  "exit-1": {
   "goal": "We find: the new coordinates after 3 left and 5 down.",
   "steps": [
-   "Find (8, 6): 8 along, 6 up. The move starts here.",
+   "Find (8, 6): 8 across, 6 up. The move starts here.",
    "3 left changes the x-coordinate: 8 − 3 = 5.",
    "5 down changes the y-coordinate: 6 − 5 = 1.",
    "So the new coordinates are (5, 1)."
@@ -63,9 +63,9 @@
  "ido-0": {
   "goal": "We find: the new coordinates after 4 squares right.",
   "steps": [
-   "Find A: 1 along, 4 up. A is (1, 4).",
+   "Find A: 1 across, 4 up. A is (1, 4).",
    "4 right changes the x-coordinate: 1 + 4 = 5.",
-   "There is no move up or down, so y stays 4.",
+   "There is no move up or down. Y stays 4.",
    "So the new coordinates are (5, 4)."
   ],
   "why": "Right and left change the x-coordinate; up and down change the y-coordinate.",
@@ -79,7 +79,7 @@
  "ido-1": {
   "goal": "We find: the new coordinates after 1 right and 2 up.",
   "steps": [
-   "Find B: 9 along, 6 up. B is (9, 6).",
+   "Find B: 9 across, 6 up. B is (9, 6).",
    "1 right changes the x-coordinate: 9 + 1 = 10.",
    "2 up changes the y-coordinate: 6 + 2 = 8.",
    "So the new coordinates are (10, 8)."
@@ -95,7 +95,7 @@
  "wedo-0": {
   "goal": "We find: the new coordinates after 1 left and 2 down.",
   "steps": [
-   "Find (9, 6): 9 along, 6 up. The move starts here.",
+   "Find (9, 6): 9 across, 6 up. The move starts here.",
    "1 left changes the x-coordinate: 9 − 1 = 8.",
    "2 down changes the y-coordinate: 6 − 2 = 4.",
    "So the new coordinates are (8, 4)."
@@ -110,7 +110,7 @@
  "wedo-1": {
   "goal": "We find: the new coordinates after 4 right and 3 down.",
   "steps": [
-   "Find (2, 7): 2 along, 7 up. The move starts here.",
+   "Find (2, 7): 2 across, 7 up. The move starts here.",
    "4 right changes the x-coordinate: 2 + 4 = 6.",
    "3 down changes the y-coordinate: 7 − 3 = 4.",
    "So the new coordinates are (6, 4)."
@@ -125,9 +125,9 @@
  "youdo-0": {
   "goal": "We find: the new coordinates after 3 squares right.",
   "steps": [
-   "Find (2, 3): 2 along, 3 up. The move starts here.",
+   "Find (2, 3): 2 across, 3 up. The move starts here.",
    "3 right changes the x-coordinate: 2 + 3 = 5.",
-   "There is no move up or down, so y stays 3.",
+   "There is no move up or down. Y stays 3.",
    "So the new coordinates are (5, 3)."
   ],
   "why": "Right and left change the x-coordinate; up and down change the y-coordinate.",
@@ -140,8 +140,8 @@
  "youdo-1": {
   "goal": "We find: the new coordinates after 2 squares down.",
   "steps": [
-   "Find (6, 7): 6 along, 7 up. The move starts here.",
-   "There is no move right or left, so x stays 6.",
+   "Find (6, 7): 6 across, 7 up. The move starts here.",
+   "There is no move right or left. X stays 6.",
    "2 down changes the y-coordinate: 7 − 2 = 5.",
    "So the new coordinates are (6, 5)."
   ],
@@ -155,7 +155,7 @@
  "youdo-4": {
   "goal": "We find: the new coordinates after 10 right and 5 down.",
   "steps": [
-   "Find (15, 20): 15 along, 20 up. The move starts here.",
+   "Start with (15, 20): x is 15 and y is 20.",
    "10 right changes the x-coordinate: 15 + 10 = 25.",
    "5 down changes the y-coordinate: 20 − 5 = 15.",
    "So the new coordinates are (25, 15)."
@@ -170,9 +170,9 @@
  "youdo-8": {
   "goal": "We find: the new coordinates after 5 squares right.",
   "steps": [
-   "Find (3, 4): 3 along, 4 up. The move starts here.",
+   "Find (3, 4): 3 across, 4 up. The move starts here.",
    "5 right changes the x-coordinate: 3 + 5 = 8.",
-   "There is no move up or down, so y stays 4.",
+   "There is no move up or down. Y stays 4.",
    "So the new coordinates are (8, 4)."
   ],
   "why": "Right and left change the x-coordinate; up and down change the y-coordinate.",
@@ -185,8 +185,8 @@
  "youdo-9": {
   "goal": "We find: the new coordinates after 3 squares down.",
   "steps": [
-   "Find (7, 9): 7 along, 9 up. The move starts here.",
-   "There is no move right or left, so x stays 7.",
+   "Find (7, 9): 7 across, 9 up. The move starts here.",
+   "There is no move right or left. X stays 7.",
    "3 down changes the y-coordinate: 9 − 3 = 6.",
    "So the new coordinates are (7, 6)."
   ],
@@ -200,13 +200,13 @@
  "pre-0": {
   "goal": "We find: the coordinates of A.",
   "steps": [
-   "Start at 0. Go along the x-axis to 4, right under A.",
+   "Start at 0. Go across the x-axis to 4, right under A.",
    "Then go up to A: 3 up.",
-   "So A is (4, 3): along first, then up."
+   "So A is (4, 3): across first, then up."
   ],
-  "why": "The first number tells how far along; the second tells how far up.",
+  "why": "The first number tells how far across; the second tells how far up.",
   "say": [
-   "Along first,",
+   "Across first,",
    "then up.",
    "A is (4, 3)."
   ],

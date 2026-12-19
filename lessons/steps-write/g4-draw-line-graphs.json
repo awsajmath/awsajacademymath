@@ -49,5 +49,19 @@
    "31 + 79 = 110."
   ],
   "answer": "31 + 79 = 110."
+ },
+ "pre-1": {
+  "goal": "We find: where to plot (3, 4).",
+  "steps": [
+   "Start at 0. Go 3 across on the x-axis.",
+   "From there, go 4 up.",
+   "So mark the point at 3 across, 4 up."
+  ],
+  "why": "The first number tells how far across; the second tells how far up.",
+  "say": [
+   "Across first, then up.",
+   "3 across, 4 up."
+  ],
+  "answer": "3 across, 4 up."
  }
 }

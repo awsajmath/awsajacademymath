@@ -47,12 +47,12 @@
  "exit-1": {
   "goal": "We find: how A moves to B.",
   "steps": [
-   "Pick one corner of shape A. Find the same corner of shape B.",
+   "Pick the top left vertex of shape A. Find the same vertex of shape B.",
    "Count the squares right or left: 3 squares right.",
    "Then count the squares up or down: 4 squares down.",
    "So A to B is 3 squares right and 4 squares down."
   ],
-  "why": "Every vertex moves the same, so one corner shows the whole move.",
+  "why": "Every vertex moves the same, so one vertex shows the whole move.",
   "say": [
    "I count from the same vertex.",
    "3 squares right,",
@@ -80,12 +80,12 @@
  "ido-2": {
   "goal": "We find: how A moves to B.",
   "steps": [
-   "Pick the top-left corner of shape A. Find the same corner of shape B.",
+   "Pick the top left vertex of shape A. Find the same vertex of shape B.",
    "Count the squares right: 4 squares right.",
    "Then count the squares down: 2 squares down.",
    "So A to B is 4 squares right and 2 squares down."
   ],
-  "why": "Every vertex moves the same, so one corner shows the whole move.",
+  "why": "Every vertex moves the same, so one vertex shows the whole move.",
   "say": [
    "I count from the same vertex.",
    "4 squares right,",
@@ -101,7 +101,7 @@
    "Count the jumps, not the dots: 1, 2, 3, 4, 5.",
    "So B is 5 squares from A."
   ],
-  "why": "Each jump along the grid line is 1 square.",
+  "why": "Each jump across the grid line is 1 square.",
   "say": [
    "I count the jumps,",
    "not the dots.",
@@ -158,12 +158,12 @@
  "wedo-2": {
   "goal": "We find: how A moves to B.",
   "steps": [
-   "Pick one corner of shape A. Find the same corner of shape B.",
+   "Pick the top left vertex of shape A. Find the same vertex of shape B.",
    "Count the squares right or left: 3 squares left.",
    "Then count the squares up or down: 1 square up.",
    "So A to B is 3 squares left and 1 square up."
   ],
-  "why": "Every vertex moves the same, so one corner shows the whole move.",
+  "why": "Every vertex moves the same, so one vertex shows the whole move.",
   "say": [
    "I count from the same vertex.",
    "3 squares left,",
@@ -204,11 +204,11 @@
  "youdo-2": {
   "goal": "We find: how many squares A moves right to B.",
   "steps": [
-   "Pick one corner of shape A. Find the same corner of shape B.",
-   "Count the squares right until you reach that corner: 5.",
+   "Pick the top left vertex of shape A. Find the same vertex of shape B.",
+   "Count the squares right until you reach that vertex: 5.",
    "So A moves 5 squares right to B."
   ],
-  "why": "Every vertex moves the same, so one corner shows the whole move.",
+  "why": "Every vertex moves the same, so one vertex shows the whole move.",
   "say": [
    "Count from the same vertex.",
    "5 squares right."
@@ -235,12 +235,12 @@
  "youdo-4": {
   "goal": "We find: how A moves to B.",
   "steps": [
-   "Pick one corner of shape A. Find the same corner of shape B.",
+   "Pick the top left vertex of shape A. Find the same vertex of shape B.",
    "Count the squares right or left: 2 squares left.",
    "Then count the squares up or down: 3 squares down.",
    "So A to B is 2 squares left and 3 squares down."
   ],
-  "why": "Every vertex moves the same, so one corner shows the whole move.",
+  "why": "Every vertex moves the same, so one vertex shows the whole move.",
   "say": [
    "I count from the same vertex.",
    "2 squares left,",
@@ -267,5 +267,20 @@
    "456 + 378 = 834."
   ],
   "answer": "456 + 378 = 834."
+ },
+ "ido-0": {
+  "goal": "We find: where the point lands after the move.",
+  "steps": [
+   "Start at A. Count 4 squares right, along the dashed line.",
+   "From there, count 2 squares up.",
+   "So mark the new point: 4 right and 2 up from A."
+  ],
+  "why": "A translation slides the point: we count the squares right, then up.",
+  "say": [
+   "4 squares right.",
+   "Then 2 squares up.",
+   "Mark the point."
+  ],
+  "answer": "the point at 4 right, 2 up from A"
  }
 }

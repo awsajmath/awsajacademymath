@@ -17,12 +17,12 @@
  "pre-0": {
   "goal": "We find: the coordinates of P.",
   "steps": [
-   "Start at 0. Go along the x-axis until you are right under P.",
+   "Start at 0. Go across the x-axis until you are right under P.",
    "P is 3 left of 0. Left of 0 is negative: −3.",
    "Then go up to P: 2.",
-   "So P is (−3, 2): along first, then up."
+   "So P is (−3, 2): across first, then up."
   ],
-  "why": "Along first, then up; left of 0 gives a negative number.",
+  "why": "Across first, then up; left of 0 gives a negative number.",
   "say": [
    "Left 3 is −3.",
    "Then up 2.",

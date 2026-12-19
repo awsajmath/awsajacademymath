@@ -138,14 +138,14 @@
  "pre-0": {
   "goal": "We find: where to plot (3, 5).",
   "steps": [
-   "(3, 5): start at 0. Go 3 right along the x-axis.",
-   "From there, go 5 up. Do not go up first.",
-   "So mark P with a cross at (3, 5): along first, then up."
+   "(3, 5): start at 0. Go 3 across on the x-axis.",
+   "From there, go 5 up.",
+   "So mark P with a cross at (3, 5): across first, then up."
   ],
-  "why": "The first number tells how far along and the second tells how far up.",
+  "why": "The first number tells how far across and the second tells how far up.",
   "say": [
-   "Along first, then up.",
-   "Along 3, up 5.",
+   "Across first, then up.",
+   "Across 3, up 5.",
    "P is at (3, 5)."
   ],
   "answer": "P at (3, 5)"
@@ -153,14 +153,14 @@
  "pre-1": {
   "goal": "We find: the coordinates of B.",
   "steps": [
-   "Start at 0. Go along the x-axis to 5, right under B.",
+   "Start at 0. Go across the x-axis to 5, right under B.",
    "Then go up to B. Count the squares: 2.",
-   "So B is (5, 2): along first, then up."
+   "So B is (5, 2): across first, then up."
   ],
-  "why": "Along first, then up: the first number is always the x-coordinate.",
+  "why": "Across first, then up: the first number is always the x-coordinate.",
   "say": [
-   "Along first, then up.",
-   "Along 5, up 2.",
+   "Across first, then up.",
+   "Across 5, up 2.",
    "B is at (5, 2)."
   ],
   "answer": "(5, 2)",
@@ -169,14 +169,14 @@
  "youdo-4": {
   "goal": "We find: the coordinates of each vertex.",
   "steps": [
-   "Start at 0. Go along the x-axis to 1, then up to 1.",
-   "A: along 1, up 1. B: along 4, up 1.",
-   "C: along 1, up 4.",
-   "So A (1, 1), B (4, 1), C (1, 4): along first, then up."
+   "Start at 0. Go across the x-axis to 1, then up to 1.",
+   "A: across 1, up 1. B: across 4, up 1.",
+   "C: across 1, up 4.",
+   "So A (1, 1), B (4, 1), C (1, 4): across first, then up."
   ],
-  "why": "Along first, then up: the first number is always the x-coordinate.",
+  "why": "Across first, then up: the first number is always the x-coordinate.",
   "say": [
-   "Along first, then up.",
+   "Across first, then up.",
    "Do the same for each point."
   ],
   "answer": "A (1, 1), B (4, 1), C (1, 4)",

@@ -120,7 +120,7 @@
  "wedo-0": {
   "goal": "We find: the new coordinates of C.",
   "steps": [
-   "Count the squares from C (−2, 4) straight across to the x-axis: 4.",
+   "Count the squares from C (−2, 4) straight down to the x-axis: 4.",
    "Count 4 squares below the x-axis. Stay in the same column.",
    "y changes sign. x stays −2.",
    "So the image of C is (−2, −4)."
@@ -147,7 +147,7 @@
   "say": [
    "In the x-axis, y changes sign.",
    "x stays.",
-   "4 in, 4 out."
+   "4 vertices, 4 new vertices."
   ],
   "answer": "(−3, −2) (1, −2) (0, −4) (−2, −4)",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -172,7 +172,7 @@
  "youdo-1": {
   "goal": "We find: the new coordinates of E.",
   "steps": [
-   "Count the squares from E (2, 5) straight across to the x-axis: 5.",
+   "Count the squares from E (2, 5) straight down to the x-axis: 5.",
    "Count 5 squares below the x-axis. Stay in the same column.",
    "y changes sign. x stays 2.",
    "So the image of E is (2, −5)."

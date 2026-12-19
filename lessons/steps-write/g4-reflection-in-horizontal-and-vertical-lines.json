@@ -86,14 +86,14 @@
  "pre-0": {
   "goal": "We find: the coordinates of A.",
   "steps": [
-   "Start at 0. Go along the x-axis to 3, right under A.",
+   "Start at 0. Go across the x-axis to 3, right under A.",
    "The x-coordinate is 3.",
    "Then go up to A: 2. The y-coordinate is 2.",
-   "So A is (3, 2): along first, then up."
+   "So A is (3, 2): across first, then up."
   ],
-  "why": "The first number tells how far along, and the second tells how far up.",
+  "why": "The first number tells how far across, and the second tells how far up.",
   "say": [
-   "Along first, then up.",
+   "Across first, then up.",
    "A is at (3, 2)."
   ],
   "answer": "(3, 2)",
@@ -102,7 +102,7 @@
  "warm-1": {
   "goal": "We find: the new point after (5, 2) moves 3 up.",
   "steps": [
-   "Find (5, 2): 5 along, 2 up. The move starts here.",
+   "Find (5, 2): 5 across, 2 up. The move starts here.",
    "Count 3 squares up. Up changes only y: 2 + 3 = 5.",
    "x does not change. x stays 5.",
    "So the new point is (5, 5)."
@@ -179,8 +179,7 @@
   "why": "A reflection is a flip: each vertex is the same distance from the mirror line on the other side.",
   "say": [
    "Same distance from the line.",
-   "On the other side.",
-   "Near the line stays near."
+   "Same distance, other side."
   ],
   "answer": "Image vertices (9, 3), (7, 3), (7, 7), (9, 7).",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."

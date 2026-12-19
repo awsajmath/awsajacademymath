@@ -48,7 +48,7 @@
  "exit-1": {
   "goal": "We find: how many squares right and down from (−1, 2) to (3, −1).",
   "steps": [
-   "Right or left: count along the x-axis from −1 to 3. That is 4 right.",
+   "Right or left: count across the x-axis from −1 to 3. That is 4 right.",
    "Up or down: count from 2 to −1. That is 3 down.",
    "So the move is 4 squares right and 3 squares down."
   ],
@@ -132,7 +132,7 @@
   "goal": "We find: the new coordinates of A after the move.",
   "steps": [
    "Find A: 1 right, 4 up. A is (1, 4).",
-   "There is no move right or left, so the x-coordinate stays 1.",
+   "There is no move right or left. The x-coordinate stays 1.",
    "Down changes the y-coordinate: 4 − 3 = 1.",
    "So the new coordinates are (1, 1)."
   ],
@@ -165,14 +165,14 @@
  "youdo-4": {
   "goal": "We find: the move from shape A to shape B.",
   "steps": [
-   "Pick one corner of shape A. Find the same corner of shape B.",
-   "Count the squares right until you are under that corner of B: 5.",
-   "Then count the squares up to the corner of B: 4.",
+   "Pick the top left vertex of shape A. Find the same vertex of shape B.",
+   "Count the squares right until you are under that vertex of B: 5.",
+   "Then count the squares up to the vertex of B: 4.",
    "So from A to B: 5 squares right and 4 squares up."
   ],
-  "why": "Every vertex moves the same way, so one pair of matching corners shows the whole move.",
+  "why": "Every vertex moves the same way, so one pair of matching vertices shows the whole move.",
   "say": [
-   "Use the same corner.",
+   "Use the same vertex.",
    "Count right, then up.",
    "5 right and 4 up."
   ],
@@ -214,5 +214,21 @@
    "4,750 + 2,368 = 7,118."
   ],
   "answer": "4,750 + 2,368 = 7,118."
+ },
+ "ido-0": {
+  "goal": "We find: how P moves to Q.",
+  "steps": [
+   "Start at P. Count the squares right until you are under Q: 5.",
+   "Then count the squares up to Q: 2.",
+   "So P moves 5 squares right and 2 squares up to Q."
+  ],
+  "why": "Right or left changes x and up or down changes y, so we count each way.",
+  "say": [
+   "Count right first.",
+   "Then count up.",
+   "5 right, 2 up."
+  ],
+  "answer": "5 squares right and 2 squares up",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  }
 }

@@ -232,5 +232,20 @@
    "Try the middle of sides."
   ],
   "answer": "8 lines of symmetry."
+ },
+ "warm-1": {
+  "goal": "We find: the new point when (2, 3) moves 3 right.",
+  "steps": [
+   "Start at (2, 3). Right changes the x-coordinate: 2 + 3 = 5.",
+   "Right does not change the y-coordinate. y stays 3.",
+   "So the new point is (5, 3)."
+  ],
+  "why": "A move right changes only how far across, so only the first number changes.",
+  "say": [
+   "Right changes x.",
+   "2 + 3 = 5.",
+   "y stays 3."
+  ],
+  "answer": "(5, 3)"
  }
 }
