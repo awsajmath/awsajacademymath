@@ -1,0 +1,855 @@
+# measure-calculation: problem list for L5 (Write it pass)
+
+115 problems in 39 lessons (by grade: G1 30, G2 62, G3 10, G4 9, G5 4). Template: lessons/player/cpa_types.js, measure-calculation. Each line: lesson, problem id, mode, problem text, then the Make it (M) and See it (S) steps.
+
+
+## g1-four-operations-with-lengths-and-heights
+- **ido-0** (full): A ribbon is cut into 2 pieces: 50 cm and 30 cm. How long was the ribbon? 50 + 30 = cm
+  - M: Cut a paper strip for each length: 50 cm and 30 cm.
+  - M: Put the strips end to end.
+  - M: Measure the whole strip with a ruler.
+  - S: Draw a bar model. The parts are 50 cm and 30 cm. The whole is the total.
+  - S: Think in tens: 5 tens and 3 tens.
+  - S: So write the total.
+- **ido-1** (full): Tower A is 7 cm tall. Tower B is 3 cm tall. How much taller is A? 7 − 3 = cm
+  - M: Cut a paper strip for each length: 7 cm and 3 cm.
+  - M: Put the strips side by side. Line up the ends at the start.
+  - M: Measure the extra part of the longer strip.
+  - S: Draw 2 bars from the same start: 7 cm and 3 cm. The extra part of the longer bar is the difference.
+  - S: Count up from 3 to 7. Or take 3 away from 7.
+  - S: So write how much taller.
+- **wedo-0** (full): Brick A is 10 cm long. Brick B is 6 cm long. How much longer is A? cm
+  - M: Cut a paper strip for each length: 10 cm and 6 cm.
+  - M: Put the strips side by side. Line up the ends at the start.
+  - M: Measure the extra part of the longer strip.
+  - S: Draw 2 bars from the same start: 10 cm and 6 cm. The extra part of the longer bar is the difference.
+  - S: Count up from 6 to 10. Or take 6 away from 10.
+  - S: So write how much longer.
+- **youdo-0** (line): ★ A rope is 20 cm and 40 cm. Find the length altogether. 20 + 40 = cm
+  - M: Cut a paper strip for each length: 20 cm and 40 cm.
+  - M: Put the strips end to end.
+  - M: Measure the whole strip with a ruler.
+  - S: Draw a bar model. The parts are 20 cm and 40 cm. The whole is the total.
+  - S: Think in tens: 2 tens and 4 tens.
+  - S: So write the total.
+- **exit-0** (pill): A ribbon is 45 cm. Another is 30 cm. Find the length altogether. 45 + 30 = cm
+  - M: Cut a paper strip for each length: 45 cm and 30 cm.
+  - M: Put the strips end to end.
+  - M: Measure the whole strip with a ruler.
+  - S: Draw a bar model. The parts are 45 cm and 30 cm. The whole is the total.
+  - S: Add the ones, then the tens.
+  - S: So write the total.
+- **youdo-1** (line): ★ Pencil A is 15 cm. Pencil B is 9 cm. Find the difference. 15 − 9 = cm
+  - M: Cut a paper strip for each length: 15 cm and 9 cm.
+  - M: Put the strips side by side. Line up the ends at the start.
+  - M: Measure the extra part of the longer strip.
+  - S: Draw 2 bars from the same start: 15 cm and 9 cm. The extra part of the longer bar is the difference.
+  - S: Count up from 9 to 15. Or take 9 away from 15.
+  - S: So write the difference.
+- **youdo-7** (line): ★★★ Two ribbons are 1 m long altogether. One ribbon is 38 cm. How long is the other ribbon?
+  - M: Cut a paper strip 1 m long.
+  - M: Cut off 38 cm.
+  - M: Measure the strip that is left.
+  - S: Change 1 m to cm: 1 m is 100 cm.
+  - S: Draw a bar model. The whole is 1 m. One part is 38 cm. The other part is the one you find.
+  - S: Take away the ones, then the tens, then the hundreds. Not enough? Change 1 from the next place into 10.
+  - S: So write how long the other ribbon is in cm.
+- **exit-1** (line): Tower A is 20 cm. Tower B is 14 cm. How much taller is A? cm
+  - M: Cut a paper strip for each length: 20 cm and 14 cm.
+  - M: Put the strips side by side. Line up the ends at the start.
+  - M: Measure the extra part of the longer strip.
+  - S: Draw 2 bars from the same start: 20 cm and 14 cm. The extra part of the longer bar is the difference.
+  - S: Count up from 14 to 20. Or take 14 away from 20.
+  - S: So write how much taller.
+
+## g1-four-operations-with-mass
+- **ido-0** (full): Find the total mass of the car and the eraser. 40 g + 20 g = g
+  - M: Find weights for 40 g and 20 g.
+  - M: Put them all on one scale.
+  - M: Read the scale.
+  - S: Draw a bar model. The parts are 40 g and 20 g. The whole is the total.
+  - S: Think in tens: 4 tens and 2 tens.
+  - S: So write the total.
+- **ido-1** (full): How much heavier is the car than the eraser? 40 g − 20 g = g
+  - M: Find weights for 40 g and 20 g.
+  - M: Put one amount on each side of a balance.
+  - M: Add weights to the lighter side until it balances. Count the weights you add.
+  - S: Draw 2 bars from the same start: 40 g and 20 g. The extra part of the longer bar is the difference.
+  - S: Think in tens: 4 tens and 2 tens. Find the difference.
+  - S: So write how much heavier.
+- **ido-2** (full): There are 4 bags of flour. Each bag is 5 kg. Find the total mass. 5, 10, 15, Total: kg
+  - M: Make 4 amounts of 5 kg: 4 bags of weights, each 5 kg.
+  - M: Count in 5 kg, one amount at a time.
+  - S: Draw a bar with 4 equal parts. Each part is 5 kg.
+  - S: Count in 5s, one part at a time. Or find 4 × 5.
+  - S: So write the total.
+- **wedo-0** (full): Find the total mass of the spoon and the cup. 30 g + 50 g = g
+  - M: Find weights for 30 g and 50 g.
+  - M: Put them all on one scale.
+  - M: Read the scale.
+  - S: Draw a bar model. The parts are 30 g and 50 g. The whole is the total.
+  - S: Think in tens: 3 tens and 5 tens.
+  - S: So write the total.
+- **wedo-1** (line): How much lighter is the spoon than the cup? 50 g − 30 g = g
+  - M: Find weights for 50 g and 30 g.
+  - M: Put one amount on each side of a balance.
+  - M: Add weights to the lighter side until it balances. Count the weights you add.
+  - S: Draw 2 bars from the same start: 50 g and 30 g. The extra part of the longer bar is the difference.
+  - S: Think in tens: 5 tens and 3 tens. Find the difference.
+  - S: So write how much lighter.
+- **wedo-3** (line): Noor has 64 g of dates. She eats 23 g. How many grams are left? Use the column method. 64 − 23
+  - M: Put weights for 64 g on a scale.
+  - M: Take off weights for 23 g.
+  - M: Read the scale again.
+  - S: Draw a bar model. The whole is 64 g. One part is 23 g. The other part is what is left.
+  - S: Write the numbers in columns, ones under ones. Take away the ones, then the tens. Not enough ones? Change 1 ten into 10 ones.
+  - S: So write how much is left.
+- **youdo-0** (line): ★ Find the total mass. 10 g + 70 g = g
+  - M: Find weights for 10 g and 70 g.
+  - M: Put them all on one scale.
+  - M: Read the scale.
+  - S: Draw a bar model. The parts are 10 g and 70 g. The whole is the total.
+  - S: Think in tens: 1 ten and 7 tens.
+  - S: So write the total.
+- **youdo-3** (line): ★★ Rice: 45 kg. Dates: 32 kg. Find the total mass. 45 + 32
+  - M: Make 45 and 32 with base 10 blocks.
+  - M: Put them together.
+  - M: Count the hundreds, tens and ones.
+  - S: Draw a bar model. The parts are 45 kg and 32 kg. The whole is the total.
+  - S: Add the ones, then the tens.
+  - S: So write the total.
+- **exit-0** (pill): A toy car is 40 g. A toy bus is 50 g. Find the total mass. g
+  - M: Find weights for 40 g and 50 g.
+  - M: Put them all on one scale.
+  - M: Read the scale.
+  - S: Draw a bar model. The parts are 40 g and 50 g. The whole is the total.
+  - S: Think in tens: 4 tens and 5 tens.
+  - S: So write the total.
+- **exit-1** (pill): There are 6 bags of flour. Each bag is 2 kg. Find the total mass. kg
+  - M: Make 6 amounts of 2 kg: 6 bags of weights, each 2 kg.
+  - M: Count in 2 kg, one amount at a time.
+  - S: Draw a bar with 6 equal parts. Each part is 2 kg.
+  - S: Count in 2s, one part at a time. Or find 6 × 2.
+  - S: So write the total.
+- **youdo-1** (line): ★ How much heavier is the car than the spoon? 50 g − 20 g = g
+  - M: Find weights for 50 g and 20 g.
+  - M: Put one amount on each side of a balance.
+  - M: Add weights to the lighter side until it balances. Count the weights you add.
+  - S: Draw 2 bars from the same start: 50 g and 20 g. The extra part of the longer bar is the difference.
+  - S: Think in tens: 5 tens and 2 tens. Find the difference.
+  - S: So write how much heavier.
+- **youdo-2** (line): ★ There are 5 bags. Each bag is 2 kg. Find the total mass. kg
+  - M: Make 5 amounts of 2 kg: 5 bags of weights, each 2 kg.
+  - M: Count in 2 kg, one amount at a time.
+  - S: Draw a bar with 5 equal parts. Each part is 2 kg.
+  - S: Count in 2s, one part at a time. Or find 5 × 2.
+  - S: So write the total.
+
+## g1-four-operations-with-volume-and-capacity
+- **ido-0** (full): Find the total volume of water. 40 mL + 25 mL = mL
+  - M: Pour 40 mL and 25 mL of water into 2 jugs.
+  - M: Pour them all into one measuring jug.
+  - M: Read the jug.
+  - S: Draw a bar model. The parts are 40 mL and 25 mL. The whole is the total.
+  - S: Add the ones, then the tens.
+  - S: So write the total.
+- **ido-1** (full): How much more water is in A than in B? 40 mL − 25 mL = mL
+  - M: Pour 40 mL and 25 mL of water into 2 jugs.
+  - M: Pour each amount into a jug the same size. Stand them side by side.
+  - M: Pour from the fuller jug until the jugs match. Measure what you pour.
+  - S: Draw 2 bars from the same start: 40 mL and 25 mL. The extra part of the longer bar is the difference.
+  - S: Count up from 25 to 40. Or take 25 away from 40.
+  - S: So write how much more.
+- **wedo-0** (full): Find the total volume of water. 60 mL + 30 mL = mL
+  - M: Pour 60 mL and 30 mL of water into 2 jugs.
+  - M: Pour them all into one measuring jug.
+  - M: Read the jug.
+  - S: Draw a bar model. The parts are 60 mL and 30 mL. The whole is the total.
+  - S: Think in tens: 6 tens and 3 tens.
+  - S: So write the total.
+- **wedo-2** (line): Rashid has 70 mL of water. He adds 15 mL of juice. He drinks 50 mL. How much is left? 70 + 15 = mL − 50 = mL
+  - M: Pour 70 mL and 15 mL of water into 2 jugs. Pour them all into one measuring jug.
+  - M: Pour out 50 mL.
+  - M: Read the jug again.
+  - S: Draw a bar model. First put 70 mL and 15 mL together.
+  - S: Then take away 50 mL from the total.
+  - S: So write how much is left.
+- **youdo-0** (line): ★ Find the total volume of water. 30 mL + 50 mL = mL
+  - M: Pour 30 mL and 50 mL of water into 2 jugs.
+  - M: Pour them all into one measuring jug.
+  - M: Read the jug.
+  - S: Draw a bar model. The parts are 30 mL and 50 mL. The whole is the total.
+  - S: Think in tens: 3 tens and 5 tens.
+  - S: So write the total.
+- **youdo-3** (line): ★★ A jug has 45 mL. Ali adds 32 mL. Add in columns.
+  - M: Pour 45 mL and 32 mL of water into 2 jugs.
+  - M: Pour them all into one measuring jug.
+  - M: Read the jug.
+  - S: Draw a bar model. The parts are 45 mL and 32 mL. The whole is the total.
+  - S: Write the numbers in columns, ones under ones. Add the ones, then the tens.
+  - S: So write the total.
+- **youdo-6** (line): ★★★ Majid uses 15 mL of juice and 68 mL of water. He drinks 34 mL. How much is left? 15 + 68 = mL − 34 = mL
+  - M: Pour 15 mL and 68 mL of water into 2 jugs. Pour them all into one measuring jug.
+  - M: Pour out 34 mL.
+  - M: Read the jug again.
+  - S: Draw a bar model. First put 15 mL and 68 mL together.
+  - S: Then take away 34 mL from the total.
+  - S: So write how much is left.
+- **exit-0** (pill): A has 50 mL. B has 35 mL. Find the total. Find the difference. Total: mL Difference: mL
+  - M: Pour 50 mL and 35 mL of water into 2 jugs.
+  - M: Pour each amount into a jug the same size. Stand them side by side.
+  - M: Pour from the fuller jug until the jugs match. Measure what you pour.
+  - S: Draw 2 bars from the same start: 50 mL and 35 mL. The extra part of the longer bar is the difference.
+  - S: Count up from 35 to 50. Or take 35 away from 50.
+  - S: So write the difference.
+- **youdo-1** (line): ★ How much more water is in A than in B? 70 mL − 20 mL = mL
+  - M: Pour 70 mL and 20 mL of water into 2 jugs.
+  - M: Pour each amount into a jug the same size. Stand them side by side.
+  - M: Pour from the fuller jug until the jugs match. Measure what you pour.
+  - S: Draw 2 bars from the same start: 70 mL and 20 mL. The extra part of the longer bar is the difference.
+  - S: Think in tens: 7 tens and 2 tens. Find the difference.
+  - S: So write how much more.
+
+## g1-measure-in-litres
+- **warm-1** (quick): MassA car is 30 g. A ball is 50 g. Total mass?
+  - S: Draw a bar model. The parts are 30 g and 50 g. The whole is the total.
+
+## g2-add-and-subtract-capacity-and-volume
+- **ido-0** (full): Jug A has 300 mL. Jug B has 600 mL. Pour A into B. Find the total. 300 mL + 600 mL = mL
+  - M: Pour 300 mL and 600 mL of water into 2 jugs.
+  - M: Pour them all into one measuring jug.
+  - M: Read the jug.
+  - S: Draw a bar model. The parts are 300 mL and 600 mL. The whole is the total.
+  - S: Think in hundreds: 3 hundreds and 6 hundreds.
+  - S: So write the total.
+- **ido-1** (full): Add 3 L 500 mL and 2 L 400 mL. Add the liters. Add the milliliters. 3 L + 2 L = L 500 mL + 400 mL = mL
+  - M: Make 3 L 500 mL and 2 L 400 mL with 1 L bottles and a measuring cup.
+  - M: Put the liters together. Put the milliliters together.
+  - M: Count the liters, then the milliliters.
+  - S: Write the amounts in a chart: L and mL.
+  - S: Add the milliliters. Then add the liters.
+  - S: So write the total in L and mL.
+- **ido-2** (full): A bottle has 1 L of water. Ali drinks 310 mL. How much water is left? mL
+  - M: Pour 1 L of water into a measuring jug.
+  - M: Pour out 310 mL.
+  - M: Read the jug again.
+  - S: Change 1 L to mL: 1 L is 1,000 mL.
+  - S: Draw a bar model. The whole is 1 L. One part is 310 mL. The other part is what is left.
+  - S: Take away the ones, then the tens, then the hundreds, then the thousands. Not enough? Change 1 from the next place into 10.
+  - S: So write how much is left in mL.
+- **wedo-0** (full): Jug A has 450 mL. Jug B has 250 mL. Pour A into B. Find the total. mL
+  - M: Pour 450 mL and 250 mL of water into 2 jugs.
+  - M: Pour them all into one measuring jug.
+  - M: Read the jug.
+  - S: Draw a bar model. The parts are 450 mL and 250 mL. The whole is the total.
+  - S: Add the ones, then the tens, then the hundreds.
+  - S: So write the total.
+- **wedo-1** (line): Add 2 L 300 mL and 4 L 200 mL. Add the liters. Add the milliliters. 2 L + 4 L = L 300 mL + 200 mL = mL
+  - M: Make 2 L 300 mL and 4 L 200 mL with 1 L bottles and a measuring cup.
+  - M: Put the liters together. Put the milliliters together.
+  - M: Count the liters, then the milliliters.
+  - S: Write the amounts in a chart: L and mL.
+  - S: Add the milliliters. Then add the liters.
+  - S: So write the total in L and mL.
+- **wedo-3** (line): Find 1 L − 400 mL. 1,000 mL − 400 mL = mL
+  - M: Pour 1 L of water into a measuring jug.
+  - M: Pour out 400 mL.
+  - M: Read the jug again.
+  - S: Change 1 L to mL: 1 L is 1,000 mL.
+  - S: Draw a bar model. The whole is 1 L. One part is 400 mL. The other part is what is left.
+  - S: Take away the ones, then the tens, then the hundreds, then the thousands. Not enough? Change 1 from the next place into 10.
+  - S: So write how much is left in mL.
+- **youdo-0** (line): ★ Add. 200 mL + 500 mL = mL
+  - M: Pour 200 mL and 500 mL of water into 2 jugs.
+  - M: Pour them all into one measuring jug.
+  - M: Read the jug.
+  - S: Draw a bar model. The parts are 200 mL and 500 mL. The whole is the total.
+  - S: Think in hundreds: 2 hundreds and 5 hundreds.
+  - S: So write the total.
+- **youdo-1** (line): ★ Subtract. 450 mL − 150 mL = mL
+  - M: Pour 450 mL of water into a measuring jug.
+  - M: Pour out 150 mL.
+  - M: Read the jug again.
+  - S: Draw a bar model. The whole is 450 mL. One part is 150 mL. The other part is what is left.
+  - S: Take away the ones, then the tens, then the hundreds. Not enough? Change 1 from the next place into 10.
+  - S: So write how much is left.
+- **youdo-3** (line): ★★ Subtract 2 L 400 mL from 3 L 600 mL. 3 L − 2 L = L 600 mL − 400 mL = mL
+  - M: Make 3 L 600 mL with 1 L bottles and a measuring cup.
+  - M: Take away 2 L 400 mL: the milliliters, then the liters. Pour a 1 L bottle into the measuring cup if you need more milliliters.
+  - M: Count what is left.
+  - S: Write the amounts in a chart: L and mL.
+  - S: Take away the milliliters. Then take away the liters.
+  - S: So write how much is left in L and mL.
+- **youdo-6** (line): ★★★ Jug M has 700 mL. Jug N has 300 mL. How much more is in jug M? mL more
+  - M: Pour 700 mL and 300 mL of water into 2 jugs.
+  - M: Pour each amount into a jug the same size. Stand them side by side.
+  - M: Pour from the fuller jug until the jugs match. Measure what you pour.
+  - S: Draw 2 bars from the same start: 700 mL and 300 mL. The extra part of the longer bar is the difference.
+  - S: Think in hundreds: 7 hundreds and 3 hundreds. Find the difference.
+  - S: So write how much more.
+- **exit-0** (pill): Add 2 L 600 mL and 1 L 300 mL. L mL
+  - M: Make 2 L 600 mL and 1 L 300 mL with 1 L bottles and a measuring cup.
+  - M: Put the liters together. Put the milliliters together.
+  - M: Count the liters, then the milliliters.
+  - S: Write the amounts in a chart: L and mL.
+  - S: Add the milliliters. Then add the liters.
+  - S: So write the total in L and mL.
+- **exit-1** (pill): Find 1 L − 450 mL. mL
+  - M: Pour 1 L of water into a measuring jug.
+  - M: Pour out 450 mL.
+  - M: Read the jug again.
+  - S: Change 1 L to mL: 1 L is 1,000 mL.
+  - S: Draw a bar model. The whole is 1 L. One part is 450 mL. The other part is what is left.
+  - S: Take away the ones, then the tens, then the hundreds, then the thousands. Not enough? Change 1 from the next place into 10.
+  - S: So write how much is left in mL.
+- **youdo-2** (line): ★ Add 1 L 200 mL and 3 L 500 mL. Add the liters. Add the milliliters. 1 L + 3 L = L 200 mL + 500 mL = mL
+  - M: Make 1 L 200 mL and 3 L 500 mL with 1 L bottles and a measuring cup.
+  - M: Put the liters together. Put the milliliters together.
+  - M: Count the liters, then the milliliters.
+  - S: Write the amounts in a chart: L and mL.
+  - S: Add the milliliters. Then add the liters.
+  - S: So write the total in L and mL.
+- **youdo-5** (line): ★★ A tank has 5 L 800 mL of water. Huda uses 2 L 300 mL. How much water is left? L mL
+  - M: Make 5 L 800 mL with 1 L bottles and a measuring cup.
+  - M: Take away 2 L 300 mL: the milliliters, then the liters. Pour a 1 L bottle into the measuring cup if you need more milliliters.
+  - M: Count what is left.
+  - S: Write the amounts in a chart: L and mL.
+  - S: Take away the milliliters. Then take away the liters.
+  - S: So write how much is left in L and mL.
+
+## g2-add-and-subtract-mass
+- **ido-2** (full): The glass is 200 g. The glass and juice are 500 g. Find the mass of the juice. g
+  - M: Put weights for 500 g on a scale.
+  - M: Take off weights for 200 g.
+  - M: Read the scale again.
+  - S: Draw a bar model. The whole is 500 g. One part is 200 g. The other part is the one you find.
+  - S: Think in hundreds: 5 hundreds take away 2 hundreds.
+  - S: So write the mass of the juice.
+- **wedo-1** (line): A melon is 2 kg 900 g. A bag is 1 kg 300 g. Find the difference. kg g
+  - M: Make 2 kg 900 g and 1 kg 300 g with 1 kg bags and gram weights, one under the other.
+  - M: Start at 1 kg 300 g. Add more until you reach 2 kg 900 g. Open a 1 kg bag when you need to.
+  - M: Count what you add, in kg and g.
+  - S: Write the amounts in a chart: kg and g.
+  - S: Take away the grams. Then take away the kilograms.
+  - S: So write the difference in kg and g.
+- **youdo-0** (line): ★ Find the total mass. 300 g + 500 g = g
+  - M: Find weights for 300 g and 500 g.
+  - M: Put them all on one scale.
+  - M: Read the scale.
+  - S: Draw a bar model. The parts are 300 g and 500 g. The whole is the total.
+  - S: Think in hundreds: 3 hundreds and 5 hundreds.
+  - S: So write the total.
+- **youdo-3** (line): ★★ Complete. 1 kg 250 g + 5 kg 300 g = kg g
+  - M: Make 1 kg 250 g and 5 kg 300 g with 1 kg bags and gram weights.
+  - M: Put the kilograms together. Put the grams together.
+  - M: Count the kilograms, then the grams.
+  - S: Write the amounts in a chart: kg and g.
+  - S: Add the grams. Then add the kilograms.
+  - S: So write the total in kg and g.
+- **exit-0** (pill): A book is 2 kg 300 g. A bag is 1 kg 500 g. Find the total mass. kg g
+  - M: Make 2 kg 300 g and 1 kg 500 g with 1 kg bags and gram weights.
+  - M: Put the kilograms together. Put the grams together.
+  - M: Count the kilograms, then the grams.
+  - S: Write the amounts in a chart: kg and g.
+  - S: Add the grams. Then add the kilograms.
+  - S: So write the total in kg and g.
+- **exit-1** (pill): Find the difference between 200 g and 500 g. g
+  - M: Find weights for 500 g and 200 g.
+  - M: Put one amount on each side of a balance.
+  - M: Add weights to the lighter side until it balances. Count the weights you add.
+  - S: Draw 2 bars from the same start: 500 g and 200 g. The extra part of the longer bar is the difference.
+  - S: Think in hundreds: 5 hundreds and 2 hundreds. Find the difference.
+  - S: So write the difference.
+- **youdo-2** (line): ★ Noor has 164 g of dates. She eats 96 g. How many grams are left? Subtract in columns.
+  - M: Put weights for 164 g on a scale.
+  - M: Take off weights for 96 g.
+  - M: Read the scale again.
+  - S: Draw a bar model. The whole is 164 g. One part is 96 g. The other part is what is left.
+  - S: Write the numbers in columns, ones under ones. Take away the ones, then the tens, then the hundreds. Not enough ones? Change 1 ten into 10 ones.
+  - S: So write how much is left.
+- **youdo-4** (line): ★★ Complete. 15 kg 960 g − 11 kg 260 g = kg g
+  - M: Make 15 kg 960 g with 1 kg bags and gram weights.
+  - M: Take away 11 kg 260 g: the grams, then the kilograms. Open a 1 kg bag if you need more grams.
+  - M: Count what is left.
+  - S: Write the amounts in a chart: kg and g.
+  - S: Take away the grams. Then take away the kilograms.
+  - S: So write how much is left in kg and g.
+
+## g2-add-lengths
+- **ido-0** (full): A box is 53 cm tall. A box on top is 18 cm tall. Find the total height. 53 cm + 18 cm = cm
+  - M: Cut a paper strip for each length: 53 cm and 18 cm.
+  - M: Put the strips end to end.
+  - M: Measure the whole strip with a ruler.
+  - S: Draw a bar model. The parts are 53 cm and 18 cm. The whole is the total.
+  - S: Add the ones, then the tens.
+  - S: So write the total.
+- **ido-1** (full): Add 20 mm and 10 cm. 20 mm = cm cm + 10 cm = cm
+  - M: Cut a paper strip for each length: 20 mm and 10 cm.
+  - M: Put the strips end to end.
+  - M: Measure the whole strip with a ruler.
+  - S: Change 20 mm to cm: 10 mm make 1 cm.
+  - S: Draw a bar model. The parts are 20 mm and 10 cm. The whole is the total.
+  - S: Add the ones, then the tens.
+  - S: So write the total in cm.
+- **ido-2** (full): A mat is 45 cm long. A rug is 63 cm long. Find the total length. 45 cm + 63 cm = cm ___ cm = m and cm
+  - M: Make 45 and 63 with base 10 blocks.
+  - M: Put them together.
+  - M: Count the hundreds, tens and ones.
+  - S: Draw a bar model. The parts are 45 cm and 63 cm. The whole is the total.
+  - S: Add the ones, then the tens.
+  - S: So write the total in cm. Then change it to m and cm: 100 cm make 1 m.
+- **wedo-0** (full): Add 36 cm and 47 cm. Use the column method. 36 cm + 47 cm = cm
+  - M: Cut a paper strip for each length: 36 cm and 47 cm.
+  - M: Put the strips end to end.
+  - M: Measure the whole strip with a ruler.
+  - S: Draw a bar model. The parts are 36 cm and 47 cm. The whole is the total.
+  - S: Write the numbers in columns, ones under ones. Add the ones, then the tens.
+  - S: So write the total.
+- **wedo-1** (line): Find the total length. Add 2 numbers that make 10 first. 23 cm + 17 cm + 12 cm = cm
+  - M: Cut a paper strip for each length: 23 cm, 17 cm and 12 cm.
+  - M: Put the strips end to end.
+  - M: Measure the whole strip with a ruler.
+  - S: Draw a bar model. The parts are 23 cm, 17 cm and 12 cm. The whole is the total.
+  - S: Add 23 cm and 17 cm first: their ones make 10. Then add 12 cm.
+  - S: So write the total.
+- **youdo-0** (line): ★ Add the lengths. 34 cm + 25 cm =
+  - M: Cut a paper strip for each length: 34 cm and 25 cm.
+  - M: Put the strips end to end.
+  - M: Measure the whole strip with a ruler.
+  - S: Draw a bar model. The parts are 34 cm and 25 cm. The whole is the total.
+  - S: Add the ones, then the tens.
+  - S: So write the total.
+- **youdo-3** (line): ★★ A table is 85 cm long. A desk is 47 cm long. They are end to end. Find the total length in m and cm.
+  - M: Make 85 and 47 with base 10 blocks.
+  - M: Put them together.
+  - M: Count the hundreds, tens and ones.
+  - S: Draw a bar model. The parts are 85 cm and 47 cm. The whole is the total.
+  - S: Add the ones, then the tens.
+  - S: So write the total in cm. Then change it to m and cm: 100 cm make 1 m.
+- **exit-0** (pill): A shelf is 54 cm long. A box is 72 cm long. Find the total length. Write it in m and cm. 54 cm + 72 cm = cm ___ cm = m and cm
+  - M: Make 54 and 72 with base 10 blocks.
+  - M: Put them together.
+  - M: Count the hundreds, tens and ones.
+  - S: Draw a bar model. The parts are 54 cm and 72 cm. The whole is the total.
+  - S: Add the ones, then the tens.
+  - S: So write the total in cm. Then change it to m and cm: 100 cm make 1 m.
+- **exit-1** (pill): Find the total. Convert first. 50 mm + 8 cm = cm
+  - M: Cut a paper strip for each length: 50 mm and 8 cm.
+  - M: Put the strips end to end.
+  - M: Measure the whole strip with a ruler.
+  - S: Change 50 mm to cm: 10 mm make 1 cm.
+  - S: Draw a bar model. The parts are 50 mm and 8 cm. The whole is the total.
+  - S: Add the ones, then the tens.
+  - S: So write the total in cm.
+- **youdo-2** (line): ★ A red ribbon is 26 cm. A blue ribbon is 14 cm. Find the total length. cm
+  - M: Cut a paper strip for each length: 26 cm and 14 cm.
+  - M: Put the strips end to end.
+  - M: Measure the whole strip with a ruler.
+  - S: Draw a bar model. The parts are 26 cm and 14 cm. The whole is the total.
+  - S: Add the ones, then the tens.
+  - S: So write the total.
+- **youdo-4** (line): ★★ Find the total. Convert first. 40 mm = cm 40 mm + 5 cm = cm
+  - M: Cut a paper strip for each length: 40 mm and 5 cm.
+  - M: Put the strips end to end.
+  - M: Measure the whole strip with a ruler.
+  - S: Change 40 mm to cm: 10 mm make 1 cm.
+  - S: Draw a bar model. The parts are 40 mm and 5 cm. The whole is the total.
+  - S: Add the ones, then the tens.
+  - S: So write the total in cm.
+
+## g2-add-two-numbers-across-a-10
+- **youdo-1** (line): ★ Rice: 526 g. Dates: 239 g. Find the total mass. Total: g
+  - M: Find weights for 526 g and 239 g.
+  - M: Put them all on one scale.
+  - M: Read the scale.
+  - S: Draw a bar model. The parts are 526 g and 239 g. The whole is the total.
+  - S: Add the ones, then the tens, then the hundreds.
+  - S: So write the total.
+
+## g2-add-two-numbers-no-exchange
+- **youdo-1** (line): ★ A bus drives 230 km. Then it drives 169 km. Find the total. 230 + 169 = km
+  - M: Make 230 and 169 with base 10 blocks.
+  - M: Put them together.
+  - M: Count the hundreds, tens and ones.
+  - S: Draw a bar model. The parts are 230 km and 169 km. The whole is the total.
+  - S: Add the ones, then the tens, then the hundreds.
+  - S: So write the total.
+
+## g2-calculate-perimeter
+- **warm-2** (quick): Subtract lengths100 cm − 30 cm = cm
+  - S: Draw a bar model. The whole is 100 cm. One part is 30 cm. The other part is what is left.
+
+## g2-compare-lengths
+- **youdo-7** (line): ★★★ A red ribbon is 2 m long. A blue ribbon is 145 cm long. How many cm longer is the red ribbon? cm
+  - M: Make 2 m and 145 cm with meter sticks and centimeter cubes, one under the other.
+  - M: Start at 145 cm. Add more until you reach 2 m. Change a meter stick for 100 centimeter cubes when you need to.
+  - M: Count what you add, in cm.
+  - S: Change 2 m to cm: 1 m is 100 cm.
+  - S: Draw 2 bars from the same start: 2 m and 145 cm. The extra part of the longer bar is the difference.
+  - S: Count up from the smaller amount to the bigger one, in cm.
+  - S: So write how much longer in cm.
+
+## g2-equivalent-capacities-and-volumes-litres-and-millilitres
+- **ido-0** (full): Complete. 5 × 200 mL = mL
+  - M: Make 5 amounts of 200 mL: 5 cups, each with 200 mL of water.
+  - M: Count in 200 mL, one amount at a time.
+  - S: Draw a bar with 5 equal parts. Each part is 200 mL.
+  - S: Find 5 × 200.
+  - S: So write the total.
+- **youdo-6** (line): ★★★ A bottle has 1 L of water. Sara pours out 200 mL. Then Sara pours out 300 mL. Find how much water is left. mL
+  - M: Pour 1 L of water into a measuring jug.
+  - M: Pour out 200 mL. Then pour out 300 mL.
+  - M: Read the jug again.
+  - S: Change 1 L to mL: 1 L is 1,000 mL.
+  - S: Draw a bar model. The whole is 1 L. The parts are 200 mL, 300 mL and what is left.
+  - S: Take away 200 mL first. Then take away 300 mL.
+  - S: So write how much is left in mL.
+- **youdo-2** (line): ★ Complete. 2 × 500 mL = mL
+  - M: Make 2 amounts of 500 mL: 2 cups, each with 500 mL of water.
+  - M: Count in 500 mL, one amount at a time.
+  - S: Draw a bar with 2 equal parts. Each part is 500 mL.
+  - S: Find 2 × 500.
+  - S: So write the total.
+
+## g2-equivalent-lengths-centimetres-and-millimetres
+- **youdo-7** (line): ★★★ A pencil is 9 cm long. A crayon is 65 mm long. How many mm longer is the pencil?
+  - M: Cut a paper strip for each length: 9 cm and 65 mm.
+  - M: Put the strips side by side. Line up the ends at the start.
+  - M: Measure the extra part of the longer strip.
+  - S: Change 9 cm to mm: 1 cm is 10 mm.
+  - S: Draw 2 bars from the same start: 9 cm and 65 mm. The extra part of the longer bar is the difference.
+  - S: Count up from the smaller amount to the bigger one, in mm.
+  - S: So write how much longer in mm.
+
+## g2-equivalent-lengths-metres-and-centimetres
+- **youdo-7** (line): ★★★ A rope is 3 m long. Ali cuts off 120 cm. Find how many cm are left.
+  - M: Make 3 m with meter sticks and centimeter cubes.
+  - M: Take away 120 cm. Change a meter stick for 100 centimeter cubes if you need more cm.
+  - M: Count what is left, in cm.
+  - S: Change 3 m to cm: 1 m is 100 cm.
+  - S: Draw a bar model. The whole is 3 m. One part is 120 cm. The other part is what is left.
+  - S: Take away the ones, then the tens, then the hundreds. Not enough? Change 1 from the next place into 10.
+  - S: So write how much is left in cm.
+
+## g2-equivalent-masses-kilograms-and-grams
+- **ido-1** (full): Complete. 10 × 100 g = g
+  - M: Make 10 amounts of 100 g: 10 bags of weights, each 100 g.
+  - M: Count in 100 g, one amount at a time.
+  - S: Draw a bar with 10 equal parts. Each part is 100 g.
+  - S: Count in 100s, one part at a time. Or find 10 × 100.
+  - S: So write the total.
+
+## g2-measure-capacity-and-volume-in-millilitres
+- **youdo-7** (line): ★★★ A jug has 1,000 mL of water. Ali pours 300 mL into a glass. Then he pours 200 mL into a cup. Find how much water is left. mL
+  - M: Pour 1,000 mL of water into a measuring jug.
+  - M: Pour out 300 mL. Then pour out 200 mL.
+  - M: Read the jug again.
+  - S: Draw a bar model. The whole is 1,000 mL. The parts are 300 mL, 200 mL and what is left.
+  - S: Take away 300 mL first. Then take away 200 mL.
+  - S: So write how much is left.
+
+## g2-measure-mass-in-grams
+- **youdo-4** (line): ★★ Noor has 164 g of dates. She eats 96 g. How many grams are left? g
+  - M: Put weights for 164 g on a scale.
+  - M: Take off weights for 96 g.
+  - M: Read the scale again.
+  - S: Draw a bar model. The whole is 164 g. One part is 96 g. The other part is what is left.
+  - S: Take away the ones, then the tens, then the hundreds. Not enough? Change 1 from the next place into 10.
+  - S: So write how much is left.
+- **youdo-7** (line): ★★★ Sara has 250 g of rice. She buys 140 g more. Then she uses 90 g. How much rice is left? 250 + 140 = g − 90 = g
+  - M: Find weights for 250 g and 140 g. Put them all on one scale.
+  - M: Take off weights for 90 g.
+  - M: Read the scale again.
+  - S: Draw a bar model. First put 250 g and 140 g together.
+  - S: Then take away 90 g from the total.
+  - S: So write how much is left.
+
+## g2-measure-perimeter
+- **warm-1** (quick): Add lengths36 cm + 20 cm = cm
+  - S: Draw a bar model. The parts are 36 cm and 20 cm. The whole is the total.
+
+## g2-represent-numbers-to-1000
+- **warm-3** (quick): LengthThe pencil is 14 cm. The crayon is 9 cm. How much longer is the pencil?
+  - S: Draw 2 bars from the same start: 14 cm and 9 cm. The extra part of the longer bar is the difference.
+
+## g2-subtract-a-2-digit-number-from-a-3-digit-number
+- **youdo-3** (line): ★★ A rope is 212 cm long. 42 cm is cut off. Find how long the rope is now. 212 − 42 = cm
+  - M: Make 212 with base 10 blocks.
+  - M: Take away 42. Change a block for 10 smaller ones when you need to.
+  - M: Count what is left.
+  - S: Draw a bar model. The whole is 212 cm. One part is 42 cm. The other part is what is left.
+  - S: Take away the ones, then the tens, then the hundreds. Not enough? Change 1 from the next place into 10.
+  - S: So write how much is left.
+
+## g2-subtract-lengths
+- **warm-3** (quick): Add lengths45 cm + 30 cm = cm
+  - S: Draw a bar model. The parts are 45 cm and 30 cm. The whole is the total.
+- **ido-1** (full): A red car is 4 m 50 cm long. A blue car is 145 cm long. Find the difference. 4 m 50 cm = cm 450 cm − 145 cm = cm
+  - M: Make 4 m 50 cm and 145 cm with meter sticks and centimeter cubes, one under the other.
+  - M: Start at 145 cm. Add more until you reach 4 m 50 cm. Change a meter stick for 100 centimeter cubes when you need to.
+  - M: Count what you add, in cm.
+  - S: Change 4 m 50 cm to cm: 1 m is 100 cm.
+  - S: Draw 2 bars from the same start: 4 m 50 cm and 145 cm. The extra part of the longer bar is the difference.
+  - S: Count up from the smaller amount to the bigger one, in cm.
+  - S: So write the difference in cm.
+- **ido-2** (full): Subtract. Convert first. 10 mm = cm 3 cm − 10 mm = cm
+  - M: Cut a paper strip 3 cm long.
+  - M: Cut off 10 mm.
+  - M: Measure the strip that is left.
+  - S: Change 10 mm to cm.
+  - S: Draw a bar model. The whole is 3 cm. One part is 10 mm. The other part is what is left.
+  - S: Take away the ones, then the tens.
+  - S: So write how much is left in cm.
+- **wedo-0** (full): A rope is 74 cm. A string is 38 cm. How much longer is the rope? 74 cm − 38 cm = cm
+  - M: Cut a paper strip for each length: 74 cm and 38 cm.
+  - M: Put the strips side by side. Line up the ends at the start.
+  - M: Measure the extra part of the longer strip.
+  - S: Draw 2 bars from the same start: 74 cm and 38 cm. The extra part of the longer bar is the difference.
+  - S: Count up from 38 to 74. Or take 38 away from 74.
+  - S: So write how much longer.
+- **wedo-2** (line): Subtract in columns. The lengths are in cm. 82 cm − 36 cm = cm
+  - M: Cut a paper strip 82 cm long.
+  - M: Cut off 36 cm.
+  - M: Measure the strip that is left.
+  - S: Draw a bar model. The whole is 82 cm. One part is 36 cm. The other part is what is left.
+  - S: Write the numbers in columns, ones under ones. Take away the ones, then the tens. Not enough ones? Change 1 ten into 10 ones.
+  - S: So write how much is left.
+- **youdo-3** (line): ★★ A rope is 2 m long. Saad cuts off 65 cm. Then he cuts off 40 cm. How much rope is left?
+  - M: Make 2 m with meter sticks and centimeter cubes.
+  - M: Take away 65 cm, then 40 cm. Change a meter stick for 100 centimeter cubes if you need more cm.
+  - M: Count what is left, in cm.
+  - S: Change 2 m to cm: 1 m is 100 cm.
+  - S: Draw a bar model. The whole is 2 m. The parts are 65 cm, 40 cm and what is left.
+  - S: Take away 65 cm first. Then take away 40 cm.
+  - S: So write how much is left in cm.
+- **exit-0** (pill): A desk is 3 m 60 cm long. A table is 125 cm long. Find the difference. 3 m 60 cm = cm cm − 125 cm = cm
+  - M: Make 3 m 60 cm and 125 cm with meter sticks and centimeter cubes, one under the other.
+  - M: Start at 125 cm. Add more until you reach 3 m 60 cm. Change a meter stick for 100 centimeter cubes when you need to.
+  - M: Count what you add, in cm.
+  - S: Change 3 m 60 cm to cm: 1 m is 100 cm.
+  - S: Draw 2 bars from the same start: 3 m 60 cm and 125 cm. The extra part of the longer bar is the difference.
+  - S: Count up from the smaller amount to the bigger one, in cm.
+  - S: So write the difference in cm.
+- **exit-1** (pill): Subtract. Convert first. 5 cm − 20 mm = cm
+  - M: Cut a paper strip 5 cm long.
+  - M: Cut off 20 mm.
+  - M: Measure the strip that is left.
+  - S: Change 20 mm to cm: 10 mm make 1 cm.
+  - S: Draw a bar model. The whole is 5 cm. One part is 20 mm. The other part is what is left.
+  - S: Take away the ones, then the tens.
+  - S: So write how much is left in cm.
+- **youdo-1** (line): ★ Subtract. 65 cm − 23 cm =
+  - M: Cut a paper strip 65 cm long.
+  - M: Cut off 23 cm.
+  - M: Measure the strip that is left.
+  - S: Draw a bar model. The whole is 65 cm. One part is 23 cm. The other part is what is left.
+  - S: Take away the ones, then the tens.
+  - S: So write how much is left.
+- **youdo-4** (line): ★★ Subtract. Convert first. 30 mm = cm 8 cm − 30 mm = cm
+  - M: Cut a paper strip 8 cm long.
+  - M: Cut off 30 mm.
+  - M: Measure the strip that is left.
+  - S: Change 30 mm to cm: 10 mm make 1 cm.
+  - S: Draw a bar model. The whole is 8 cm. One part is 30 mm. The other part is what is left.
+  - S: Take away the ones, then the tens.
+  - S: So write how much is left in cm.
+
+## g2-subtract-two-numbers-across-a-10
+- **youdo-5** (line): ★★ Ribbon A is 262 cm. Ribbon B is 129 cm. Find the difference. Difference: cm
+  - M: Make 262 and 129 with base 10 blocks, one under the other.
+  - M: Start at 129. Add blocks until you reach 262.
+  - M: Count the blocks you add.
+  - S: Draw 2 bars from the same start: 262 cm and 129 cm. The extra part of the longer bar is the difference.
+  - S: Count up from 129 to 262. Or take 129 away from 262.
+  - S: So write the difference.
+
+## g2-subtract-two-numbers-no-exchange
+- **youdo-5** (line): ★★ A rope is 386 cm. Ali cuts off 154 cm. How long is the rope now? 386 − 154 = cm
+  - M: Make 386 with base 10 blocks.
+  - M: Take away 154. Change a block for 10 smaller ones when you need to.
+  - M: Count what is left.
+  - S: Draw a bar model. The whole is 386 cm. One part is 154 cm. The other part is what is left.
+  - S: Take away the ones, then the tens, then the hundreds. Not enough? Change 1 from the next place into 10.
+  - S: So write how much is left.
+
+## g2-what-is-perimeter
+- **warm-3** (quick): Subtract lengths82 cm − 40 cm = cm
+  - S: Draw a bar model. The whole is 82 cm. One part is 40 cm. The other part is what is left.
+
+## g3-add-two-4-digit-numbers-one-exchange
+- **wedo-2** (line): Ali runs 351 m. Sara runs 263 m. How far do they run altogether? 351 + 263 = m
+  - M: Make 351 and 263 with base 10 blocks.
+  - M: Put them together.
+  - M: Count the hundreds, tens and ones.
+  - S: Draw a bar model. The parts are 351 m and 263 m. The whole is the total.
+  - S: Add the ones, then the tens, then the hundreds.
+  - S: So write the total.
+
+## g3-add-up-to-two-4-digit-numbers-no-exchange
+- **ido-2** (full): Omar runs 3,123 m on Monday. He runs 3,075 m on Tuesday. How far does he run in total? He runs m.
+  - M: Make 3,123 and 3,075 with place value counters.
+  - M: Put them together.
+  - M: Count the thousands, hundreds, tens and ones.
+  - S: Draw a bar model. The parts are 3,123 m and 3,075 m. The whole is the total.
+  - S: Add the ones, then the tens, then the hundreds, then the thousands.
+  - S: So write the total.
+
+## g3-convert-to-the-24-hour-clock
+- **warm-2** (quick): Mass350 g + 400 g = g
+  - S: Draw a bar model. The parts are 350 g and 400 g. The whole is the total.
+
+## g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l
+- **wedo-3** (line): A bag of rice is 5 kg. Another bag is 3 kg. Find the total mass. 5 + 3 = kg
+  - M: Find weights for 5 kg and 3 kg.
+  - M: Put them all on one scale.
+  - M: Read the scale.
+  - S: Draw a bar model. The parts are 5 kg and 3 kg. The whole is the total.
+  - S: Add the ones, then the tens.
+  - S: So write the total.
+- **youdo-6** (line): ★★★ Sara buys 4 bags of flour. Each bag is 2 kg. She uses 3 kg. How much flour is left? kg
+  - M: Make 4 amounts of 2 kg: 4 bags of weights, each 2 kg.
+  - M: Count in 2 kg, one amount at a time.
+  - M: Take off weights for 3 kg. Read the scale again.
+  - S: Draw a bar with 4 equal parts. Each part is 2 kg.
+  - S: Count in 2s, one part at a time. Or find 4 × 2.
+  - S: Then take away 3 kg from the total.
+  - S: So write how much is left.
+- **youdo-5** (line): ★★ A jug has 900 mL of juice. Huda pours out 350 mL. Find how much is left. mL
+  - M: Pour 900 mL of water into a measuring jug.
+  - M: Pour out 350 mL.
+  - M: Read the jug again.
+  - S: Draw a bar model. The whole is 900 mL. One part is 350 mL. The other part is what is left.
+  - S: Take away the ones, then the tens, then the hundreds. Not enough? Change 1 from the next place into 10.
+  - S: So write how much is left.
+
+## g3-round-to-the-nearest-100
+- **warm-3** (quick): LengthA desk is 76 cm. A mat is 48 cm. How much longer is the desk? cm
+  - S: Draw 2 bars from the same start: 76 cm and 48 cm. The extra part of the longer bar is the difference.
+
+## g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models
+- **wedo-2** (line): A red rope is 625 cm long. A blue rope is 390 cm long. Find the difference. cm
+  - M: Make 625 and 390 with base 10 blocks, one under the other.
+  - M: Start at 390. Add blocks until you reach 625.
+  - M: Count the blocks you add.
+  - S: Draw 2 bars from the same start: 625 cm and 390 cm. The extra part of the longer bar is the difference.
+  - S: Count up from 390 to 625. Or take 390 away from 625.
+  - S: So write the difference.
+
+## g3-subtract-two-4-digit-numbers-more-than-one-exchange
+- **youdo-6** (line): ★★★ A jug has 900 ml of juice. Mo fills 2 glasses. Each glass has 258 ml. How much juice is left in the jug? ml
+  - M: Pour 900 ml of water into a measuring jug.
+  - M: Pour out 258 ml, 2 times.
+  - M: Read the jug again.
+  - S: Draw a bar model. The whole is 900 ml. Put 2 equal parts of 258 ml in it. The last part is what is left.
+  - S: First find 2 × 258 ml. Then take that away from 900 ml.
+  - S: So write how much is left.
+
+## g3-years-months-weeks-and-days
+- **warm-1** (quick): Mass450 g + 300 g = g
+  - S: Draw a bar model. The parts are 450 g and 300 g. The whole is the total.
+
+## g4-estimate-capacity
+- **youdo-6** (line): ★★★ A bottle holds 1 L. Sara pours 3 glasses of 200 mL. How much water is left in the bottle? 3 × 200 = mL 1,000 − = mL
+  - M: Pour 1 L of water into a measuring jug.
+  - M: Pour out 200 mL, 3 times.
+  - M: Read the jug again.
+  - S: Change 1 L to mL: 1 L is 1,000 mL.
+  - S: Draw a bar model. The whole is 1 L. Put 3 equal parts of 200 mL in it. The last part is what is left.
+  - S: First find 3 × 200 mL. Then take that away from 1 L.
+  - S: So write how much is left in mL.
+
+## g4-kilograms-and-kilometres
+- **youdo-6** (line): ★★★ A bag of flour has a mass of 2 kg. Sara uses 750 g. How many grams are left? 2 kg = g g are left.
+  - M: Make 2 kg with 1 kg bags and gram weights.
+  - M: Take away 750 g. Open a 1 kg bag if you need more grams.
+  - M: Count what is left, in g.
+  - S: Change 2 kg to g: 1 kg is 1,000 g.
+  - S: Draw a bar model. The whole is 2 kg. One part is 750 g. The other part is what is left.
+  - S: Take away the ones, then the tens, then the hundreds, then the thousands. Not enough? Change 1 from the next place into 10.
+  - S: So write how much is left in g.
+
+## g4-measurement-word-problems-distance-time-mass-money-and-capacity
+- **ido-0** (full): Omar walks 650 m to school. Then Omar walks 650 m home. Find the total distance. 650 + 650 = m
+  - M: Make 650 and 650 with place value counters.
+  - M: Put them together.
+  - M: Count the thousands, hundreds, tens and ones.
+  - S: Draw a bar model. The parts are 650 m and 650 m. The whole is the total.
+  - S: Add the ones, then the tens, then the hundreds.
+  - S: So write the total.
+- **wedo-0** (full): A bag of flour has a mass of 2 kg. Sara uses 750 g. Find the mass left. 2,000 − 750 = g
+  - M: Make 2 kg with 1 kg bags and gram weights.
+  - M: Take away 750 g. Open a 1 kg bag if you need more grams.
+  - M: Count what is left, in g.
+  - S: Change 2 kg to g: 1 kg is 1,000 g.
+  - S: Draw a bar model. The whole is 2 kg. One part is 750 g. The other part is what is left.
+  - S: Take away the ones, then the tens, then the hundreds, then the thousands. Not enough? Change 1 from the next place into 10.
+  - S: So write how much is left in g.
+- **youdo-0** (line): ★ A bus goes 25 km to the museum. Then it goes 25 km back. Find the total distance. km
+  - M: Make 25 and 25 with base 10 blocks.
+  - M: Put them together.
+  - M: Count the hundreds, tens and ones.
+  - S: Draw a bar model. The parts are 25 km and 25 km. The whole is the total.
+  - S: Add the ones, then the tens.
+  - S: So write the total.
+- **youdo-1** (line): ★ 1 apple has a mass of 150 g. Find the mass of 4 apples. g
+  - M: Make 4 amounts of 150 g: 4 bags of weights, each 150 g.
+  - M: Count in 150 g, one amount at a time.
+  - S: Draw a bar with 4 equal parts. Each part is 150 g.
+  - S: Find 4 × 150.
+  - S: So write the total.
+- **exit-0** (pill): A jug has 1 L of juice. Sara pours 3 cups. Each cup is 200 mL. Find the juice left. mL
+  - M: Pour 1 L of water into a measuring jug.
+  - M: Pour out 200 mL, 3 times.
+  - M: Read the jug again.
+  - S: Change 1 L to mL: 1 L is 1,000 mL.
+  - S: Draw a bar model. The whole is 1 L. Put 3 equal parts of 200 mL in it. The last part is what is left.
+  - S: First find 3 × 200 mL. Then take that away from 1 L.
+  - S: So write how much is left in mL.
+- **youdo-2** (line): ★ A bottle holds 1 L of water. Hana drinks 400 mL. Find the water left. mL
+  - M: Pour 1 L of water into a measuring jug.
+  - M: Pour out 400 mL.
+  - M: Read the jug again.
+  - S: Change 1 L to mL: 1 L is 1,000 mL.
+  - S: Draw a bar model. The whole is 1 L. One part is 400 mL. The other part is what is left.
+  - S: Take away the ones, then the tens, then the hundreds, then the thousands. Not enough? Change 1 from the next place into 10.
+  - S: So write how much is left in mL.
+
+## g4-millimetres-and-millilitres
+- **youdo-6** (line): ★★★ A jug has 2 L of juice. Ali pours 3 glasses. Each glass holds 300 mL. Find how much juice is left. 3 × 300 = mL mL is left.
+  - M: Make 2 L with 1 L bottles and a measuring cup.
+  - M: Take away 300 mL, 3 times. Pour a 1 L bottle into the measuring cup if you need more milliliters.
+  - M: Count what is left.
+  - S: Change 2 L to mL: 1 L is 1,000 mL.
+  - S: Draw a bar model. The whole is 2 L. Put 3 equal parts of 300 mL in it. The last part is what is left.
+  - S: First find 3 × 300 mL. Then take that away from 2 L.
+  - S: So write how much is left in mL.
+
+## g5-calculate-with-metric-measures
+- **youdo-0** (line): ★ A bag has 3 kg of rice. Ali uses 500 g. How much rice is left? Write the answer in g. g
+  - M: Make 3 kg with 1 kg bags and gram weights.
+  - M: Take away 500 g. Open a 1 kg bag if you need more grams.
+  - M: Count what is left, in g.
+  - S: Change 3 kg to g: 1 kg is 1,000 g.
+  - S: Draw a bar model. The whole is 3 kg. One part is 500 g. The other part is what is left.
+  - S: Take away the ones, then the tens, then the hundreds, then the thousands. Not enough? Change 1 from the next place into 10.
+  - S: So write how much is left in g.
+- **youdo-2** (line): ★ A pool is 25 m long. Sara swims 8 lengths. How far does Sara swim in m? m
+  - M: Make 8 groups of 25 with base 10 blocks.
+  - M: Put the groups together and count.
+  - S: Draw a bar with 8 equal parts. Each part is 25 m.
+  - S: Find 8 × 25.
+  - S: So write the total.
+
+## g5-factors
+- **warm-3** (quick): Measurement1 L − 350 mL = mL
+  - S: Change 1 L to mL: 1 L is 1,000 mL. Draw a bar model. The whole is 1 L. One part is 350 mL. The other part is what is left.
+
+## g5-problem-solving-across-strands
+- **exit-1** (pill): A ribbon is 2 m long. 35 cm is cut off. How much is left in cm? cm
+  - M: Make 2 m with meter sticks and centimeter cubes.
+  - M: Take away 35 cm. Change a meter stick for 100 centimeter cubes if you need more cm.
+  - M: Count what is left, in cm.
+  - S: Change 2 m to cm: 1 m is 100 cm.
+  - S: Draw a bar model. The whole is 2 m. One part is 35 cm. The other part is what is left.
+  - S: Take away the ones, then the tens, then the hundreds. Not enough? Change 1 from the next place into 10.
+  - S: So write how much is left in cm.

@@ -1,0 +1,412 @@
+# symmetry: problem list for L5 (Write it pass)
+
+67 problems in 7 lessons (by grade: G1 25, G3 25, G4 15, G5 2). Template: lessons/player/cpa_types.js, symmetry. Each line: lesson, problem id, mode, problem text, then the Make it (M) and See it (S) steps.
+
+
+## g1-lines-of-symmetry-on-shapes
+- **pre-1** (quick): Are the two halves the same?
+  - S: Flip the left half over in your mind. Put it on the right half. Do they fit exactly?
+- **ido-0** (full): Fold on the line. Do both halves match? Circle Yes or No. Yes No Both sides are the
+  - M: Trace the shape on paper and cut it out. Draw the line on it too.
+  - M: Fold it on the line. Look: do the 2 parts fit exactly on top of each other?
+  - S: The dashed line cuts the shape into 2 parts.
+  - S: Picture the gold left part folding over the dashed line. Check all around the edge.
+  - S: So circle Yes if the 2 parts fit exactly. Circle No if they do not. Then finish the sentence.
+- **wedo-0** (full): Faisal drew this line. Is it a line of symmetry? Circle Yes or No. Yes No
+  - M: Trace the shape on paper and cut it out. Draw the line on it too.
+  - M: Fold it on the line. Look: do the 2 parts fit exactly on top of each other?
+  - S: The dashed line cuts the shape into 2 parts.
+  - S: Picture the gold left part folding over the dashed line. Check each corner and each edge.
+  - S: So circle Yes if the 2 parts fit exactly. Circle No if they do not.
+- **wedo-1** (line): Draw the vertical line of symmetry.
+  - M: Trace each shape on paper and cut it out.
+  - M: Fold each one from left to right, so the 2 halves fit exactly. Open it and draw on the fold.
+  - S: A vertical line goes straight down. Picture folding the left half of each shape onto the right half.
+  - S: Check: the 2 halves must fit exactly, corner on corner.
+  - S: So draw the line on each shape.
+- **youdo-1** (line): ★ Draw the vertical line of symmetry.
+  - M: Trace each shape on paper and cut it out.
+  - M: Fold each one from left to right, so the 2 halves fit exactly. Open it and draw on the fold.
+  - S: A vertical line goes straight down. Picture folding the left half of each shape onto the right half.
+  - S: Check: the 2 halves must fit exactly, corner on corner.
+  - S: So draw the line on each shape.
+- **youdo-2** (line): ★ Draw the vertical line of symmetry.
+  - M: Trace each shape on paper and cut it out.
+  - M: Fold each one from left to right, so the 2 halves fit exactly. Open it and draw on the fold.
+  - S: A vertical line goes straight down. Picture folding the left half of each shape onto the right half.
+  - S: Check: the 2 halves must fit exactly, corner on corner.
+  - S: So draw the line on each shape.
+- **youdo-6** (line): ★★★ Complete the shape. Count. sides and vertices
+  - M: Stand a small mirror on the dashed line. Look in the mirror: you see the other half.
+  - M: Or fold the paper on the line. Trace the half through the paper, then open it.
+  - S: Find each vertex (corner) of the half. A vertex on the line stays where it is.
+  - S: Count the squares from each gold vertex straight across to the line.
+  - S: Count the same number of squares on the other side of the line. Mark a new vertex there.
+  - S: So join the new vertices (corners) to finish the shape. Count its sides and vertices (corners).
+- **exit-0** (pill): Draw the vertical line of symmetry. Both sides are the
+  - M: Trace each shape on paper and cut it out.
+  - M: Fold each one from left to right, so the 2 halves fit exactly. Open it and draw on the fold.
+  - S: A vertical line goes straight down. Picture folding the left half of each shape onto the right half.
+  - S: Check: the 2 halves must fit exactly, corner on corner.
+  - S: So draw the line on each shape. Then finish the sentence.
+- **youdo-4** (line): ★★ Complete the shape. Count. sides and vertices
+  - M: Stand a small mirror on the dashed line. Look in the mirror: you see the other half.
+  - M: Or fold the paper on the line. Trace the half through the paper, then open it.
+  - S: Find each vertex (corner) of the half. A vertex on the line stays where it is.
+  - S: Count the squares from each gold vertex straight across to the line.
+  - S: Count the same number of squares on the other side of the line. Mark a new vertex there.
+  - S: So join the new vertices (corners) to finish the shape. Count its sides and vertices (corners).
+- **youdo-5** (line): ★★ Complete the shape. Count. sides and vertices
+  - M: Stand a small mirror on the dashed line. Look in the mirror: you see the other half.
+  - M: Or fold the paper on the line. Trace the half through the paper, then open it.
+  - S: Find each vertex (corner) of the half. A vertex on the line stays where it is.
+  - S: Count the squares from each gold vertex straight across to the line.
+  - S: Count the same number of squares on the other side of the line. Mark a new vertex there.
+  - S: So join the new vertices (corners) to finish the shape. Count its sides and vertices (corners).
+- **exit-1** (line): Does this triangle have a vertical line of symmetry? Circle Yes or No. Yes No When I fold it, the sides do not
+  - M: Trace the triangle on paper and cut it out. Fold it straight down the middle.
+  - M: Look: do the 2 parts fit exactly on top of each other?
+  - S: Picture a line straight down the middle of the triangle. It cuts the triangle into 2 parts.
+  - S: Picture the gold left part folding over that line. Check each corner and each edge.
+  - S: So circle Yes if the 2 parts fit exactly. Circle No if they do not. Then finish the sentence.
+
+## g1-use-lines-of-symmetry-to-complete-shapes
+- **pre-1** (quick): Fold on the line. Do both halves match?
+  - S: Fold the shape on the dashed line in your mind. Check each corner: do the 2 parts fit exactly?
+- **pre-2** (quick): How many squares from the line to the dot?
+  - S: Start at the line. Count the squares straight across to the dot.
+- **ido-0** (full): Complete the rectangle. Count the squares from the line.
+  - M: Stand a small mirror on the dashed line. Look in the mirror: you see the other half.
+  - M: Or fold the paper on the line. Trace the half through the paper, then open it.
+  - S: Find each vertex (corner) of the half. A vertex on the line stays where it is.
+  - S: Count the squares from each gold vertex straight across to the line.
+  - S: Count the same number of squares on the other side of the line. Mark a new vertex there.
+  - S: So join the new vertices (corners) to finish the rectangle.
+- **ido-1** (full): Complete the triangle. Mark the vertex. Then join.
+  - M: Stand a small mirror on the dashed line. Look in the mirror: you see the other half.
+  - M: Or fold the paper on the line. Trace the half through the paper, then open it.
+  - S: Find each vertex (corner) of the half. A vertex on the line stays where it is.
+  - S: Count the squares from each gold vertex straight across to the line.
+  - S: Count the same number of squares on the other side of the line. Mark a new vertex there.
+  - S: So mark the new vertex. Then join it to finish the triangle.
+- **wedo-0** (full): Complete the shape. Count the squares.
+  - M: Stand a small mirror on the dashed line. Look in the mirror: you see the other half.
+  - M: Or fold the paper on the line. Trace the half through the paper, then open it.
+  - S: Find each vertex (corner) of the half. A vertex on the line stays where it is.
+  - S: Count the squares from each gold vertex straight across to the line.
+  - S: Count the same number of squares on the other side of the line. Mark a new vertex there.
+  - S: So join the new vertices (corners) to finish the shape.
+- **wedo-3** (line): Draw a line of symmetry on each shape.
+  - M: Trace each shape on paper and cut it out.
+  - M: Fold each one in half, so the 2 halves fit exactly. Open it and draw on the fold.
+  - S: A line of symmetry can go straight down, straight across or from corner to corner. Try each fold on each shape in your mind.
+  - S: Check: the 2 halves must fit exactly, edge on edge.
+  - S: So draw the line on each shape.
+- **youdo-0** (line): ★Complete the rectangle.
+  - M: Stand a small mirror on the dashed line. Look in the mirror: you see the other half.
+  - M: Or fold the paper on the line. Trace the half through the paper, then open it.
+  - S: Find each vertex (corner) of the half. A vertex on the line stays where it is.
+  - S: Count the squares from each gold vertex straight across to the line.
+  - S: Count the same number of squares on the other side of the line. Mark a new vertex there.
+  - S: So join the new vertices (corners) to finish the rectangle.
+- **youdo-1** (line): ★Complete the triangle.
+  - M: Stand a small mirror on the dashed line. Look in the mirror: you see the other half.
+  - M: Or fold the paper on the line. Trace the half through the paper, then open it.
+  - S: Find each vertex (corner) of the half. A vertex on the line stays where it is.
+  - S: Count the squares from each gold vertex straight across to the line.
+  - S: Count the same number of squares on the other side of the line. Mark a new vertex there.
+  - S: So join the new vertices (corners) to finish the triangle.
+- **youdo-3** (line): ★★Draw a line of symmetry on each shape.
+  - M: Trace each shape on paper and cut it out.
+  - M: Fold each one in half, so the 2 halves fit exactly. Open it and draw on the fold.
+  - S: A line of symmetry can go straight down, straight across or from corner to corner. Try each fold on each shape in your mind.
+  - S: Check: the 2 halves must fit exactly, corner on corner.
+  - S: So draw the line on each shape.
+- **youdo-6** (line): ★★★Complete the arrow.
+  - M: Stand a small mirror on the dashed line. Look in the mirror: you see the other half.
+  - M: Or fold the paper on the line. Trace the half through the paper, then open it.
+  - S: Find each vertex (corner) of the half. A vertex on the line stays where it is.
+  - S: Count the squares from each gold vertex straight across to the line.
+  - S: Count the same number of squares on the other side of the line. Mark a new vertex there.
+  - S: So join the new vertices (corners) to finish the arrow.
+- **exit-0** (pill): Complete the shape.
+  - M: Stand a small mirror on the dashed line. Look in the mirror: you see the other half.
+  - M: Or fold the paper on the line. Trace the half through the paper, then open it.
+  - S: Find each vertex (corner) of the half. A vertex on the line stays where it is.
+  - S: Count the squares from each gold vertex straight across to the line.
+  - S: Count the same number of squares on the other side of the line. Mark a new vertex there.
+  - S: So join the new vertices (corners) to finish the shape.
+- **exit-1** (pill): Draw a line of symmetry on each shape.
+  - M: Trace each shape on paper and cut it out.
+  - M: Fold each one in half, so the 2 halves fit exactly. Open it and draw on the fold.
+  - S: A line of symmetry can go straight down, straight across or from corner to corner. Try each fold on each shape in your mind.
+  - S: Check: the 2 halves must fit exactly, corner on corner.
+  - S: So draw the line on each shape.
+- **youdo-2** (line): ★ Complete the shape.
+  - M: Stand a small mirror on the dashed line. Look in the mirror: you see the other half.
+  - M: Or fold the paper on the line. Trace the half through the paper, then open it.
+  - S: Find each vertex (corner) of the half. A vertex on the line stays where it is.
+  - S: Count the squares from each gold vertex straight across to the line.
+  - S: Count the same number of squares on the other side of the line. Mark a new vertex there.
+  - S: So join the new vertices (corners) to finish the shape.
+- **youdo-5** (line): ★★ Complete the shape.
+  - M: Stand a small mirror on the dashed line. Look in the mirror: you see the other half.
+  - M: Or fold the paper on the line. Trace the half through the paper, then open it.
+  - S: Find each vertex (corner) of the half. A vertex on the line stays where it is.
+  - S: Count the squares from each gold vertex straight across to the line.
+  - S: Count the same number of squares on the other side of the line. Mark a new vertex there.
+  - S: So join the new vertices (corners) to finish the shape.
+
+## g3-complete-a-symmetric-figure
+- **pre-0** (quick): Is the dashed line a line of symmetry?
+  - S: Fold the shape on the dashed line in your mind. Check each corner: do the 2 parts fit exactly?
+- **pre-1** (quick): How many squares from the dot to the line?
+  - S: Start at the dot. Count the squares straight across to the line.
+- **ido-0** (full): Shade squares to make the pattern symmetrical.
+  - M: Stand a small mirror on the dashed line. Look at the blue squares in the mirror.
+  - M: Or fold the paper on the line and press hard. Shade where each blue square lands.
+  - S: Take one blue square. Count the squares from it straight across to the line.
+  - S: On the other side, count the same number of squares from the line, in the same row. Shade that square.
+  - S: Do this for every blue square. A square next to the line gets a partner next to the line.
+  - S: So shade the new squares to finish the pattern.
+- **ido-1** (full): Complete the shape. Name it. It is a .
+  - M: Stand a small mirror on the dashed line. Look in the mirror: you see the other half.
+  - M: Or fold the paper on the line. Trace the half through the paper, then open it.
+  - S: Find each vertex of the half. A vertex on the line stays where it is.
+  - S: Count the squares from each gold vertex straight across to the line.
+  - S: Count the same number of squares on the other side of the line. Mark a new vertex there.
+  - S: So join the new vertices to finish the shape. Name it.
+- **ido-2** (full): Complete the shape. Name it. It is a .
+  - M: Stand a small mirror on the dashed line. Look in the mirror: you see the other half.
+  - M: Or fold the paper on the line. Trace the half through the paper, then open it.
+  - S: Find each vertex of the half. A vertex on the line stays where it is.
+  - S: Count the squares from each gold vertex straight down to the line.
+  - S: Count the same number of squares on the other side of the line. Mark a new vertex there.
+  - S: So join the new vertices to finish the shape. Name it.
+- **wedo-0** (full): Shade squares to make the pattern symmetrical.
+  - M: Stand a small mirror on the dashed line. Look at the blue squares in the mirror.
+  - M: Or fold the paper on the line and press hard. Shade where each blue square lands.
+  - S: Take one blue square. Count the squares from it straight down to the line.
+  - S: On the other side, count the same number of squares from the line, in the same column. Shade that square.
+  - S: Do this for every blue square. A square next to the line gets a partner next to the line.
+  - S: So shade the new squares to finish the pattern.
+- **wedo-1** (line): Complete the shape. Name it. It is a .
+  - M: Stand a small mirror on the dashed line. Look in the mirror: you see the other half.
+  - M: Or fold the paper on the line. Trace the half through the paper, then open it.
+  - S: Find each vertex of the half. A vertex on the line stays where it is.
+  - S: Count the squares from each gold vertex straight across to the line.
+  - S: Count the same number of squares on the other side of the line. Mark a new vertex there.
+  - S: So join the new vertices to finish the shape. Name it.
+- **wedo-3** (line): 1. Complete the shape. 2. Write the distances. A is squares from the mirror line. Its reflection is squares from the line.
+  - M: Stand a small mirror on the dashed line. Look in the mirror: you see the other half.
+  - M: Or fold the paper on the line. Trace the half through the paper, then open it.
+  - S: Find each vertex of the half. A vertex on the line stays where it is.
+  - S: Count the squares from each gold vertex straight across to the line.
+  - S: Count the same number of squares on the other side of the line. Mark a new vertex there.
+  - S: So finish the shape. Then write how many squares A and its reflection are from the line.
+- **youdo-0** (line): ★ Shade squares to make the pattern symmetrical.
+  - M: Stand a small mirror on the dashed line. Look at the blue squares in the mirror.
+  - M: Or fold the paper on the line and press hard. Shade where each blue square lands.
+  - S: Take one blue square. Count the squares from it straight across to the line.
+  - S: On the other side, count the same number of squares from the line, in the same row. Shade that square.
+  - S: Do this for every blue square. A square next to the line gets a partner next to the line.
+  - S: So shade the new squares to finish the pattern.
+- **youdo-3** (line): ★★ Shade squares to make the pattern symmetrical.
+  - M: Stand a small mirror on the dashed line. Look at the blue squares in the mirror.
+  - M: Or fold the paper on the line and press hard. Shade where each blue square lands.
+  - S: Take one blue square. Count the squares from it straight down to the line.
+  - S: On the other side, count the same number of squares from the line, in the same column. Shade that square.
+  - S: Do this for every blue square. A square next to the line gets a partner next to the line.
+  - S: So shade the new squares to finish the pattern.
+- **exit-0** (pill): Shade squares to make the pattern symmetrical.
+  - M: Stand a small mirror on the dashed line. Look at the blue squares in the mirror.
+  - M: Or fold the paper on the line and press hard. Shade where each blue square lands.
+  - S: Take one blue square. Count the squares from it straight across to the line.
+  - S: On the other side, count the same number of squares from the line, in the same row. Shade that square.
+  - S: Do this for every blue square. A square next to the line gets a partner next to the line.
+  - S: So shade the new squares to finish the pattern.
+- **youdo-1** (line): ★ Complete the shape. Name it. It is a .
+  - M: Stand a small mirror on the dashed line. Look in the mirror: you see the other half.
+  - M: Or fold the paper on the line. Trace the half through the paper, then open it.
+  - S: Find each vertex of the half. A vertex on the line stays where it is.
+  - S: Count the squares from each gold vertex straight across to the line.
+  - S: Count the same number of squares on the other side of the line. Mark a new vertex there.
+  - S: So join the new vertices to finish the shape. Name it.
+- **youdo-2** (line): ★ Complete the shape. Name it. It is a .
+  - M: Stand a small mirror on the dashed line. Look in the mirror: you see the other half.
+  - M: Or fold the paper on the line. Trace the half through the paper, then open it.
+  - S: Find each vertex of the half. A vertex on the line stays where it is.
+  - S: Count the squares from each gold vertex straight across to the line.
+  - S: Count the same number of squares on the other side of the line. Mark a new vertex there.
+  - S: So join the new vertices to finish the shape. Name it.
+- **exit-1** (line): Complete the shape. Name it. It is a .
+  - M: Stand a small mirror on the dashed line. Look in the mirror: you see the other half.
+  - M: Or fold the paper on the line. Trace the half through the paper, then open it.
+  - S: Find each vertex of the half. A vertex on the line stays where it is.
+  - S: Count the squares from each gold vertex straight across to the line.
+  - S: Count the same number of squares on the other side of the line. Mark a new vertex there.
+  - S: So join the new vertices to finish the shape. Name it.
+
+## g3-lines-of-symmetry
+- **pre-0** (quick): Is the dashed line a line of symmetry?
+  - S: Fold the shape on the dashed line in your mind. Check all around the edge: do the 2 parts fit exactly?
+- **ido-0** (full): Is the dashed line a line of symmetry? Circle Yes or No. YesNo
+  - M: Trace the shape on paper and cut it out. Draw the line on it too.
+  - M: Fold it on the line. Look: do the 2 parts fit exactly on top of each other?
+  - S: The dashed line cuts the shape into 2 parts.
+  - S: Picture the gold part folding over the dashed line. Check each corner and each edge.
+  - S: So circle Yes if the 2 parts fit exactly. Circle No if they do not.
+- **ido-1** (full): Is the dashed line a line of symmetry? Circle Yes or No. YesNo
+  - M: Trace the shape on paper and cut it out. Draw the line on it too.
+  - M: Fold it on the line. Look: do the 2 parts fit exactly on top of each other?
+  - S: The dashed line cuts the shape into 2 parts.
+  - S: Picture the gold part folding over the dashed line. Check each corner and each edge.
+  - S: So circle Yes if the 2 parts fit exactly. Circle No if they do not.
+- **ido-2** (full): Draw all the lines of symmetry on the square. Write how many. lines
+  - M: Trace the square on paper and cut it out.
+  - M: Fold it in half in as many ways as you can. Each fold where the 2 halves fit exactly is a line of symmetry. Draw along each fold.
+  - S: Find the center of the square. Every line of symmetry goes through the center.
+  - S: Mark each corner and the middle of each side. Try a line from each mark through the center. Check: do the 2 halves fit exactly?
+  - S: So draw each line that fits. Count the lines and write how many.
+- **wedo-1** (line): Draw a line of symmetry on each shape.
+  - M: Trace each shape on paper and cut it out.
+  - M: Fold each one in half, so the 2 halves fit exactly. Open it and draw on the fold.
+  - S: A line of symmetry can go straight down, straight across or from corner to corner. Try each fold on each shape in your mind.
+  - S: Check: the 2 halves must fit exactly, corner on corner.
+  - S: So draw the line on each shape.
+- **youdo-0** (line): ★ Draw the line of symmetry.
+  - M: Trace the shape on paper and cut it out.
+  - M: Fold it in half, so the 2 halves fit exactly. Open it and draw on the fold.
+  - S: A line of symmetry can go straight down, straight across or from corner to corner. Try each fold on the shape in your mind.
+  - S: Check: the 2 halves must fit exactly, corner on corner.
+  - S: So draw the line on the shape.
+- **youdo-1** (line): ★ Is the dashed line a line of symmetry? Circle Yes or No. YesNo
+  - M: Trace the shape on paper and cut it out. Draw the line on it too.
+  - M: Fold it on the line. Look: do the 2 parts fit exactly on top of each other?
+  - S: The dashed line cuts the shape into 2 parts.
+  - S: Picture the gold part folding over the dashed line. Check each corner and each edge.
+  - S: So circle Yes if the 2 parts fit exactly. Circle No if they do not.
+- **youdo-3** (line): ★★ Draw all the lines of symmetry. Write how many. lines
+  - M: Trace the shape on paper and cut it out.
+  - M: Fold it in half in as many ways as you can. Each fold where the 2 halves fit exactly is a line of symmetry. Draw along each fold.
+  - S: Find the center of the shape. Every line of symmetry goes through the center.
+  - S: Mark each corner and the middle of each side. Try a line from each mark through the center. Check: do the 2 halves fit exactly?
+  - S: So draw each line that fits. Count the lines and write how many.
+- **youdo-4** (line): ★★ Shade squares to make the pattern symmetrical.
+  - M: Stand a small mirror on the dashed line. Look at the blue squares in the mirror.
+  - M: Or fold the paper on the line and press hard. Shade where each blue square lands.
+  - S: Take one blue square. Count the squares from it straight across to the line.
+  - S: On the other side, count the same number of squares from the line, in the same row. Shade that square.
+  - S: Do this for every blue square. A square next to the line gets a partner next to the line.
+  - S: So shade the new squares to finish the pattern.
+- **youdo-7** (line): ★★★ A regular octagon has 8 sides. Draw its lines of symmetry. Write how many. lines
+  - M: Trace the octagon on paper and cut it out.
+  - M: Fold it in half in as many ways as you can. Each fold where the 2 halves fit exactly is a line of symmetry. Draw along each fold.
+  - S: Find the center of the octagon. Every line of symmetry goes through the center.
+  - S: Mark each corner and the middle of each side. Try a line from each mark through the center. Check: do the 2 halves fit exactly?
+  - S: So draw each line that fits. Count the lines and write how many.
+- **exit-1** (line): Draw a line of symmetry on each shape.
+  - M: Trace each shape on paper and cut it out.
+  - M: Fold each one in half, so the 2 halves fit exactly. Open it and draw on the fold.
+  - S: A line of symmetry can go straight down, straight across or from corner to corner. Try each fold on each shape in your mind.
+  - S: Check: the 2 halves must fit exactly, edge on edge.
+  - S: So draw the line on each shape.
+
+## g4-lines-of-symmetry
+- **pre-0** (quick): Is the dashed line a line of symmetry?
+  - S: Fold the shape on the dashed line in your mind. Check each corner: do the 2 parts fit exactly?
+- **ido-0** (full): Draw all the lines of symmetry. Write how many. lines
+  - M: Trace the shape on paper and cut it out.
+  - M: Fold it in half in as many ways as you can. Each fold where the 2 halves fit exactly is a line of symmetry. Draw along each fold.
+  - S: Find the center of the shape. Every line of symmetry goes through the center.
+  - S: Mark each corner and the middle of each side. Try a line from each mark through the center. Check: do the 2 halves fit exactly?
+  - S: So draw each line that fits. Count the lines and write how many.
+- **ido-1** (full): Nouf drew a line in the middle. Is it a line of symmetry? Circle Yes or No. YesNo
+  - M: Trace the shape on paper and cut it out. Draw the line on it too.
+  - M: Fold it on the line. Look: do the 2 parts fit exactly on top of each other?
+  - S: The dashed line cuts the shape into 2 parts.
+  - S: Picture the gold left part folding over the dashed line. Check each corner and each edge.
+  - S: So circle Yes if the 2 parts fit exactly. Circle No if they do not.
+- **ido-2** (full): Draw all the lines of symmetry. Write how many. lines
+  - M: Trace the shape on paper and cut it out.
+  - M: Fold it in half in as many ways as you can. Each fold where the 2 halves fit exactly is a line of symmetry. Draw along each fold.
+  - S: Find the center of the shape. Every line of symmetry goes through the center.
+  - S: Mark each corner and the middle of each side. Try a line from each mark through the center. Check: do the 2 halves fit exactly?
+  - S: So draw each line that fits. Count the lines and write how many.
+- **wedo-0** (full): Shade squares to make the shape symmetrical.
+  - M: Stand a small mirror on the dashed line. Look at the blue squares in the mirror.
+  - M: Or fold the paper on the line and press hard. Shade where each blue square lands.
+  - S: Take one blue square. Count the squares from it straight across to the line.
+  - S: On the other side, count the same number of squares from the line, in the same row. Shade that square.
+  - S: Do this for every blue square. A square next to the line gets a partner next to the line.
+  - S: So shade the new squares to finish the shape.
+- **wedo-2** (line): Draw a line of symmetry on each shape.
+  - M: Trace each shape on paper and cut it out.
+  - M: Fold each one in half, so the 2 halves fit exactly. Open it and draw on the fold.
+  - S: A line of symmetry can go straight down, straight across or from corner to corner. Try each fold on each shape in your mind.
+  - S: Check: the 2 halves must fit exactly, edge on edge.
+  - S: So draw the line on each shape.
+- **wedo-3** (line): Is the dashed line a line of symmetry? Circle Yes or No. YesNo
+  - M: Trace the shape on paper and cut it out. Draw the line on it too.
+  - M: Fold it on the line. Look: do the 2 parts fit exactly on top of each other?
+  - S: The dashed line cuts the shape into 2 parts.
+  - S: Picture the gold part folding over the dashed line. Check each corner and each edge.
+  - S: So circle Yes if the 2 parts fit exactly. Circle No if they do not.
+- **youdo-0** (line): ★ Draw the line of symmetry.
+  - M: Trace the shape on paper and cut it out.
+  - M: Fold it in half, so the 2 halves fit exactly. Open it and draw on the fold.
+  - S: A line of symmetry can go straight down, straight across or from corner to corner. Try each fold on the shape in your mind.
+  - S: Check: the 2 halves must fit exactly, corner on corner.
+  - S: So draw the line on the shape.
+- **youdo-1** (line): ★ Is the dashed line a line of symmetry? Circle Yes or No. YesNo
+  - M: Trace the shape on paper and cut it out. Draw the line on it too.
+  - M: Fold it on the line. Look: do the 2 parts fit exactly on top of each other?
+  - S: The dashed line cuts the shape into 2 parts.
+  - S: Picture the gold left part folding over the dashed line. Check all around the edge.
+  - S: So circle Yes if the 2 parts fit exactly. Circle No if they do not.
+- **youdo-3** (line): ★★ Draw all the lines of symmetry. Write how many. lines
+  - M: Trace the shape on paper and cut it out.
+  - M: Fold it in half in as many ways as you can. Each fold where the 2 halves fit exactly is a line of symmetry. Draw along each fold.
+  - S: Find the center of the shape. Every line of symmetry goes through the center.
+  - S: Mark each corner and the middle of each side. Try a line from each mark through the center. Check: do the 2 halves fit exactly?
+  - S: So draw each line that fits. Count the lines and write how many.
+- **exit-0** (pill): Draw all the lines of symmetry. Write how many. lines
+  - M: Trace the shape on paper and cut it out.
+  - M: Fold it in half in as many ways as you can. Each fold where the 2 halves fit exactly is a line of symmetry. Draw along each fold.
+  - S: Find the center of the shape. Every line of symmetry goes through the center.
+  - S: Mark each corner and the middle of each side. Try a line from each mark through the center. Check: do the 2 halves fit exactly?
+  - S: So draw each line that fits. Count the lines and write how many.
+- **youdo-2** (line): ★ Shade squares to make the shape symmetrical.
+  - M: Stand a small mirror on the dashed line. Look at the blue squares in the mirror.
+  - M: Or fold the paper on the line and press hard. Shade where each blue square lands.
+  - S: Take one blue square. Count the squares from it straight down to the line.
+  - S: On the other side, count the same number of squares from the line, in the same column. Shade that square.
+  - S: Do this for every blue square. A square next to the line gets a partner next to the line.
+  - S: So shade the new squares to finish the shape.
+- **exit-1** (line): Is the dashed line a line of symmetry? Circle Yes or No. YesNo
+  - M: Trace the shape on paper and cut it out. Draw the line on it too.
+  - M: Fold it on the line. Look: do the 2 parts fit exactly on top of each other?
+  - S: The dashed line cuts the shape into 2 parts.
+  - S: Picture the gold part folding over the dashed line. Check each corner and each edge.
+  - S: So circle Yes if the 2 parts fit exactly. Circle No if they do not.
+
+## g4-reflection-in-horizontal-and-vertical-lines
+- **pre-1** (quick): How many squares from A to the line?
+  - S: Start at A. Count the squares straight across to the line.
+- **pre-2** (quick): Is the dashed line a line of symmetry?
+  - S: Fold the shape on the dashed line in your mind. Check each corner: do the 2 parts fit exactly?
+
+## g5-reflections
+- **wedo-3** (line): A square has vertices (2, 1), (5, 1), (5, 4) and (2, 4). Reflect it in the y-axis. Write the new vertices.
+  - M: Draw axes on squared paper. Plot the square.
+  - M: Fold the paper on the y-axis. Mark where each vertex lands.
+  - S: In the y-axis, each vertex flips to the other side. It stays the same distance from the axis.
+  - S: The y-coordinate stays the same. The x-coordinate gets the opposite sign: 7 becomes −7, and −7 becomes 7.
+  - S: So write the new vertices, in the same order.
+- **youdo-7** (line): ★★★ A rectangle has vertices (1, 2), (4, 2), (4, 5) and (1, 5). Reflect it in the y-axis. Then reflect the new shape in the x-axis. Write the last vertices.
+  - M: Draw axes on squared paper. Plot the rectangle.
+  - M: Fold the paper on the y-axis. Mark where each vertex lands. Then fold on the x-axis.
+  - S: In the y-axis, each vertex flips to the other side. It stays the same distance from the axis.
+  - S: The y-coordinate stays the same. The x-coordinate gets the opposite sign: 7 becomes −7, and −7 becomes 7.
+  - S: Then reflect the new rectangle in the x-axis. Now the x-coordinate stays and the y-coordinate gets the opposite sign.
+  - S: So write the last vertices, in the same order.
