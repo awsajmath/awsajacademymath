@@ -5600,17 +5600,29 @@
   // short division: d in front, the digits of N under the bar, an empty box over every digit with its place label above (as the
   // cards draw it; the first box stays empty when the first digit cannot share); o.small {k: digit}: the exchanged amount written
   // small just left of digit k (gold); o.rem: "r [ ]" after the boxes
+  // the site's base 10 colours and heads (the tools' place value chart, lessons/player/tk/pvchart.js), ones to millions
+  const PV10_COL = ['#e04a3a', '#f2b705', '#3f9b3a', '#2f6fbd', '#8e44ad', '#d35400', '#16a085'], PV10_HD = ['O', 'T', 'H', 'Th', 'TTh', 'HTh', 'M'];
+  const PV10_DK = c => c === '#f2b705' ? '#9A6F00' : c;   // the tens gold as text: darker, so it reads on white
   function dvBus(N, d, o) {
     o = o || {}; const D = dvCols(N, d), n = D.hi + 1, cw = 62, x0 = 120, y = 186, W = x0 + n * cw + (o.rem ? 130 : 40);
     let s = txt(x0 - 40, y, d, { size: 40, w: 800, fill: BLUE });
     s += `<path d="M${x0 - 14} ${y + 30}Q${x0 + 2} ${y - 10} ${x0 - 6} ${y - 34}H${x0 + n * cw + 10}" fill="none" stroke="${INK}" stroke-width="3.5"/>`;
     D.cols.forEach((c, i) => { const x = x0 + 14 + i * cw + cw / 2;
-      s += txt(x, y, c.dig, { size: 40, w: 800, fill: RED });
+      s += txt(x, y, c.dig, { size: 40, w: 800, fill: PV10_DK(PV10_COL[c.k]) });
       if (o.small && o.small[c.k]) s += txt(x - 21, y - 4, o.small[c.k], { size: 19, w: 800, fill: GOLD });
-      s += txt(x, y - 112, PHD[c.k], { size: 18, w: 700, fill: PCOL[c.k] });
+      s += txt(x, y - 112, PV10_HD[c.k], { size: 18, w: 700, fill: PV10_DK(PV10_COL[c.k]) });
       s += `<rect x="${x - 21}" y="${y - 96}" width="42" height="48" rx="6" fill="#fff" stroke="${MUTE}" stroke-width="2.2" stroke-dasharray="6 4"/>`;
       if (n >= 4 && c.k === 3 && i < n - 1) s += txt(x + 17, y + 12, ',', { size: 36, w: 800, fill: INK }); });
     if (o.rem) { const x = x0 + n * cw + 34; s += txt(x, y - 72, 'r', { size: 32, w: 700 }) + `<rect x="${x + 18}" y="${y - 96}" width="42" height="48" rx="6" fill="#fff" stroke="${MUTE}" stroke-width="2.2" stroke-dasharray="6 4"/>`; }
+    return svg(W, 236, s);
+  }
+  // a double bar model in base 10 colours: the whole N on top (its biggest place's colour), the same length under it split into
+  // d equal parts (the next place's colour), a ? in each part: no part's value is written
+  function dvBar(N, d, note) {
+    const W = 640, x0 = 40, w = W - 80, pw = w / d, k = ndig(N) - 1, cT = PV10_COL[k], cP = PV10_COL[Math.max(0, k - 1)];
+    let s = `<rect x="${x0}" y="20" width="${w}" height="70" rx="6" fill="${cT}" stroke="${INK}" stroke-width="2.6"/>` + txt(x0 + w / 2, 56, fmt(N), { size: 34, w: 800, fill: '#fff' });
+    for (let i = 0; i < d; i++) s += `<rect x="${x0 + i * pw}" y="112" width="${pw}" height="70" rx="6" fill="${cP}" fill-opacity=".22" stroke="${INK}" stroke-width="2.6"/>` + txt(x0 + i * pw + pw / 2, 148, '?', { size: 34, w: 800, fill: GOLD });
+    s += txt(x0 + w / 2, 214, note || `${d} equal parts`, { size: 22, w: 600, fill: INK });
     return svg(W, 236, s);
   }
   // the area model: d on the side, N as the area; o.parts [w]: the widths the rectangle splits into (o.shown of them drawn so far,
@@ -5697,7 +5709,12 @@
       const main = divs[0];
       if (N != null && main.N !== N) return null;
       N = main.N; if (d != null && main.d !== d) return null; d = main.d;
-      if (N > 99999) return null;   // the charts and short division draw up to 5 digits (1,000,000 ÷ 2 showed undefined)
+      if (N > 9999999) return null;   // the charts and short division draw up to 7 digits (millions)
+      if (N > 999999) {   // millions (1,000,000 ÷ 2): a double bar model, never the answer
+        if (!quick || divs.length > 1) return null;
+        const big = N / 10 ** (ndig(N) - 2);   // in the next place down: 1,000,000 is 10 hundred thousands
+        return { type: 'divide-by-1-digit', kind: 'bar', mode: 'share', make: [], full: false, see: [{ text: `Draw a bar for ${fmt(N)}. Under it, the same bar in ${d} equal parts. Each part is ?`, pic: () => dvBar(N, d, Number.isInteger(big) ? `${big} ${PLC[ndig(N) - 2]} in ${d} equal parts` : '') }] };
+      }
       const others = divs.slice(1);
       if (others.some(x => x.d !== d)) return null;
       const sub = partsGiven ? [] : others.filter(x => x.N !== N);
