@@ -11639,9 +11639,12 @@
      What it reads: degree facts (a right angle, a straight line, a quarter, half, three-quarter or full turn), quarter turns
      that make a turn, "faces N, makes a quarter turn clockwise: which way now?", the minute hand from 12 to 3, 6 or 9,
      2 turns added, the size and the direction of a turn in the card's own dial (gray start arrow, red end arrow, blue path),
-     acute / right / obtuse / reflex for one angle in the card's own picture (Warm-up and Check, no word chips), estimate an
-     angle, a reflex angle from the small angle, sort angles by their degrees, right angles in a rectangle, compare an acute
-     and an obtuse angle. Left out: Circle / Which / choose, True or False, says, Explain, Draw, order, Measure, Yes or No.
+     acute / right / obtuse / reflex for one angle in the card's own picture (Warm-up and Check), the name of one drawn angle
+     with word chips or "Circle the name" (also the angle between a clock's hands), the name of an angle from its degrees (one
+     angle, several angles, or "Which angle is obtuse?" from a list), "Is this a right angle?", estimate an angle, a reflex
+     angle from the small angle, sort angles by their degrees, right angles in a rectangle or a square, compare an acute and
+     an obtuse angle. Left out: Circle all the angles, compare or order drawn angles, angles in a shape, True or False, says,
+     Explain, Draw, Measure, Yes or No (design check, 19 Dec: types/identify-angles.md).
      Make it: a paper corner (a sheet folded twice), a paper circle folded into 4 quarters, N E S W cards on the floor.
      See it: the angle with an arc and a gold paper corner, the dial with the 4 quarters, the clock face.
      No step names the answer (the direction, the size of the turn, the name of the angle, the degrees) before the So line. */
@@ -11650,7 +11653,7 @@
   const iaDir = s => { const k = IA_LET.indexOf(s); return k >= 0 ? k : IA_DIRS.indexOf(String(s).toLowerCase()); };
   const iaS = n => n === 1 ? '' : 's';
   // the card's one angle: 2 lines from one point and one arc between them -> {V, a, b, th (small angle), deg (the marked angle)}
-  function iaAngle(el) {
+  function iaAngle(el, loose) {
     if (!el || !el.querySelectorAll) return null;
     const svgs = [...el.querySelectorAll('svg')].filter(x => !(x.parentElement && x.parentElement.closest && x.parentElement.closest('svg')) && !(x.closest && x.closest('.answer, .cpa-pill, .ps-layer, .cpa-chips')));
     if (svgs.length !== 1) return null;
@@ -11663,7 +11666,9 @@
     for (const x of [ls[0].p, ls[0].q]) for (const y of [ls[1].p, ls[1].q]) if (maD(x, y) < 2.5) { V = x; a = x === ls[0].p ? ls[0].q : ls[0].p; b = y === ls[1].p ? ls[1].q : ls[1].p; }
     if (!V) return null;
     for (const c of S.querySelectorAll('circle')) if (!(A(c, 'r') <= 10) || maD([A(c, 'cx'), A(c, 'cy')], V) > 3) return null;   // only the dot on the vertex
-    const ps = [...S.querySelectorAll('path')]; if (ps.length !== 1) return null;
+    const ps = [...S.querySelectorAll('path')];
+    if (loose && ps.length < 2) { const r = iaAngleLoose(V, a, b, ps[0]); if (r !== undefined) return r; }
+    if (ps.length !== 1) return null;
     const m = /^M\s*([-\d.]+)[\s,]+([-\d.]+)\s*A\s*([\d.]+)[\s,]+([\d.]+)[\s,]+([-\d.]+)[\s,]+([01])[\s,]+([01])[\s,]+([-\d.]+)[\s,]+([-\d.]+)\s*$/.exec(String(ps[0].getAttribute('d') || '').trim());
     if (!m) return null;
     const p0 = [+m[1], +m[2]], p1 = [+m[8], +m[9]], r = +m[3], large = +m[6];
@@ -11674,8 +11679,31 @@
     if (th < 5 || th > 175) return null;
     return { V, a, b, aa, ab, th, deg: large ? 360 - th : th };
   }
+  // the name cards' other marks: no mark (the small angle), a square mark (a right angle), an arc drawn as short lines; undefined: an arc (A), read as before
+  function iaAngleLoose(V, a, b, p) {
+    const aa = maA(a[0] - V[0], a[1] - V[1]), ab = maA(b[0] - V[0], b[1] - V[1]);
+    let th = maM(ab - aa); if (th > 180) th = 360 - th;
+    if (th < 5 || th > 175) return null;
+    const out = deg => ({ V, a, b, aa, ab, th, deg });
+    if (!p) return out(th);
+    const d = String(p.getAttribute('d') || '').trim();
+    if (/A/i.test(d)) return undefined;
+    if (!/^M[-\d.,\sL]+$/.test(d)) return null;
+    const P = [...d.matchAll(/(-?[\d.]+)[\s,]+(-?[\d.]+)/g)].map(x => [+x[1], +x[2]]);
+    const onArm = q => { const t = maA(q[0] - V[0], q[1] - V[1]); return maNear(t, aa, 4) || maNear(t, ab, 4); };
+    if (P.length === 3) {   // a square mark
+      if (Math.abs(th - 90) > 3 || !onArm(P[0]) || !onArm(P[2]) || Math.abs(maD(P[0], V) - maD(P[2], V)) > 2.5 || Math.abs(maD(P[1], V) - maD(P[0], V) * Math.SQRT2) > 3) return null;
+      return out(90);
+    }
+    if (P.length < 6) return null;
+    const r = maD(P[0], V); if (P.some(q => Math.abs(maD(q, V) - r) > 2.5) || !onArm(P[0]) || !onArm(P[P.length - 1])) return null;
+    const mid = P[Math.floor(P.length / 2)], am = maA(mid[0] - V[0], mid[1] - V[1]), sw = maM(ab - aa);
+    const inside = sw <= 180 ? maM(am - aa) < sw : maM(am - ab) < 360 - sw;   // the arc runs inside the small angle
+    return out(inside ? th : 360 - th);
+  }
   // the angle again, the marked angle with a purple arc; o.corner: a gold paper corner on the flatter arm; o.line: that arm
-  // made into a straight line; o.labels: 90° in the corner, 180° on the line; o.lab: a letter under the vertex
+  // made into a straight line; o.labels: 90° in the corner, 180° on the line; o.lab: a letter under the vertex; o.bench: a thin
+  // gold dashed line at 45° or 135° from the flatter arm, with its label; o.cap: captions under the picture
   function iaAngleBody(R, o) {
     o = o || {};
     const dh = a => Math.min(maM(a), maM(180 - a), maM(a - 180), 360 - maM(a));   // how far from flat
@@ -11687,19 +11715,29 @@
     if (o.corner) pts.push(c1, c2, c3);
     const lineEnd = u(base + 180, maD(R.V, base === R.aa ? R.a : R.b));
     if (o.line) pts.push(lineEnd);
+    const benchEnd = o.bench ? u(base + md * o.bench, L * .95) : null;
+    if (benchEnd) pts.push(benchEnd);
     const x0 = Math.min(...pts.map(p => p[0])) - 40, x1 = Math.max(...pts.map(p => p[0])) + 40, y0 = Math.min(...pts.map(p => p[1])) - 34, y1 = Math.max(...pts.map(p => p[1])) + 34;
     const k = Math.min(440 / (x1 - x0), 280 / (y1 - y0), 1.8), X = p => [((p[0] - x0) * k).toFixed(1), ((p[1] - y0) * k).toFixed(1)];
-    const W = Math.round((x1 - x0) * k), H = Math.round((y1 - y0) * k);
+    const caps = o.cap || [];
+    const W = Math.max(Math.round((x1 - x0) * k), caps.length ? 330 : 0), H0 = Math.round((y1 - y0) * k), H = H0 + caps.length * 32;
     let s = '';
     if (o.corner) { const P = [R.V, c1, c2, c3].map(X); s += `<path d="M${P[0]}L${P[1]}L${P[2]}L${P[3]}Z" fill="#FFF6DA" stroke="${GOLD}" stroke-width="3.5" stroke-dasharray="8 5"/>`; }
     if (o.line) { const [p, q] = [X(R.V), X(lineEnd)]; s += `<line x1="${p[0]}" y1="${p[1]}" x2="${q[0]}" y2="${q[1]}" stroke="${GOLD}" stroke-width="4" stroke-dasharray="10 6"/>`; }
+    if (benchEnd) { const [p, q] = [X(R.V), X(benchEnd)], lb = X(u(base + md * o.bench, L * .95 + 26)); s += `<line x1="${p[0]}" y1="${p[1]}" x2="${q[0]}" y2="${q[1]}" stroke="${GOLD}" stroke-width="2.6" stroke-dasharray="6 5"/>` + txt(lb[0], lb[1], `${o.bench}°`, { size: 20, fill: '#6E4300' }); }
+    if (o.line && R.deg > 180) {   // a reflex angle: the part past the straight line tinted (design check, 19 Dec)
+      const rr = Math.min(60, L * .55), P0 = X(R.V), pp = [];
+      for (let i = 0; i <= 24; i++) pp.push(X(u(base + md * (180 + (R.deg - 180) * i / 24), rr)).join(' '));
+      s += `<path d="M${P0.join(' ')}L${pp.join('L')}Z" fill="#E6F4EA" stroke="none"/>`;
+    }
     const r = Math.min(34, L * .3) , st = md > 0 ? base : base - R.deg, a0 = X(u(st, r)), a1 = X(u(st + R.deg, r));
     s += `<path d="M${a0[0]} ${a0[1]}A${(r * k).toFixed(1)} ${(r * k).toFixed(1)} 0 ${R.deg > 180 ? 1 : 0} 0 ${a1[0]} ${a1[1]}" fill="none" stroke="${SEE}" stroke-width="4"/>`;
     [R.a, R.b].forEach(p => { const [q, v] = [X(p), X(R.V)]; s += `<line x1="${v[0]}" y1="${v[1]}" x2="${q[0]}" y2="${q[1]}" stroke="${INK}" stroke-width="5" stroke-linecap="round"/>`; });
     const v = X(R.V); s += `<circle cx="${v[0]}" cy="${v[1]}" r="6" fill="${INK}"/>`;
-    if (o.labels) { const lc = X(u(base + md * 45, CL * 1.05)); s += txt(lc[0], lc[1], '90°', { size: 20, fill: '#6E4300' });
+    if (o.labels) { const lc = X(u(base + md * (o.bench === 45 ? 68 : 45), CL * 1.05));   // the 90° label clear of the 45° line s += txt(lc[0], lc[1], '90°', { size: 20, fill: '#6E4300' });
       if (o.line) { const le = X(u(base + 180, maD(R.V, base === R.aa ? R.a : R.b) * .75)); s += txt(le[0], (+le[1] + 22).toFixed(1), '180°', { size: 20, fill: '#6E4300' }); } }
     if (o.lab) s += txt(v[0], (+v[1] + 26).toFixed(1), o.lab, { size: 26, w: 800 });
+    caps.forEach((c, i) => { s += txt(10, H0 + 16 + i * 32, c, { size: 20, w: 600, fill: '#6E4300', anchor: 'start' }); });
     return { s, W, H };
   }
   const iaAnglePic = (R, o) => { const b = iaAngleBody(R, o); return svg(b.W, b.H, b.s); };
@@ -11714,7 +11752,9 @@
     for (let i = 0; i < (o.fill || 0); i++) { const a = P(i * 90, R), b = P(i * 90 + 90, R);
       s += `<path d="M${cx} ${cy}L${a[0]} ${a[1]}A${R} ${R} 0 0 1 ${b[0]} ${b[1]}Z" fill="${['#E8F0FB', '#FCE9D2', '#E6F4EA', '#F3E8FB'][i]}" stroke="${BLUE}" stroke-width="2"/>`;
       const m = P(i * 90 + 45, R * .55); if (o.labs) s += txt(m[0], m[1], o.labs[i] || '', { size: 22, fill: BLUE });
-      const c1 = P(i * 90, 20), c3 = P(i * 90 + 90, 20), c2 = P(i * 90 + 45, 20 * Math.SQRT2); if (o.marks) s += `<path d="M${c1[0]} ${c1[1]}L${c2[0]} ${c2[1]}L${c3[0]} ${c3[1]}" fill="none" stroke="${INK}" stroke-width="2.4"/>`; }
+      if (o.marks) { const v = P(i * 90 + 45, 8), D = t => [Math.sin(t * Math.PI / 180), -Math.cos(t * Math.PI / 180)], d1 = D(i * 90), d2 = D(i * 90 + 90), z = 28;
+        const c1 = [+v[0] + z * d1[0], +v[1] + z * d1[1]], c3 = [+v[0] + z * d2[0], +v[1] + z * d2[1]], c2 = [c1[0] + z * d2[0], c1[1] + z * d2[1]], f = q => `${q[0].toFixed(1)} ${q[1].toFixed(1)}`;
+        s += `<path d="M${f(c1)}L${f(c2)}L${f(c3)}" fill="none" stroke="${[BLUE, '#B35C00', '#2E7D32', '#6A1B9A'][i]}" stroke-width="3.4"/>`; } }
     s += `<path d="M${cx} ${cy - R}V${cy + R}M${cx - R} ${cy}H${cx + R}" stroke="${MUTE}" stroke-width="2.4" stroke-dasharray="7 5"/>`;
     if (o.letters) IA_LET.forEach((L, i) => { const p = P(i * 90, R + 26);
       if (o.ring === i) s += `<circle cx="${p[0]}" cy="${p[1]}" r="20" fill="#FFF6DA" stroke="${GOLD}" stroke-width="3"/>`;
@@ -11740,8 +11780,21 @@
     let s = `<circle cx="${cx}" cy="${cy}" r="${R}" fill="#fff" stroke="${INK}" stroke-width="4"/>`;
     const e = P(h * 30, R - 4); s += `<path d="M${cx} ${cy}L${cx} ${cy - R + 4}A${R - 4} ${R - 4} 0 ${h > 6 ? 1 : 0} 1 ${e[0]} ${e[1]}Z" fill="#FFF6DA" stroke="${GOLD}" stroke-width="2.4"/>`;
     for (let n = 1; n <= 12; n++) { const p = P(n * 30, R - 22); s += txt(p[0], p[1], n, { size: 22, w: n % 3 ? 500 : 800 }); }
-    const a = P(0, R - 40), b = P(h * 30, R - 40);
+    const a = P(0, R - 56), b = P(h * 30, R - 56);   // the hands stop short of the numbers (design check, 19 Dec)
     s += `<line x1="${cx}" y1="${cy}" x2="${a[0]}" y2="${a[1]}" stroke="#8a929b" stroke-width="7" stroke-linecap="round"/><line x1="${cx}" y1="${cy}" x2="${b[0]}" y2="${b[1]}" stroke="${RED}" stroke-width="7" stroke-linecap="round"/><circle cx="${cx}" cy="${cy}" r="7" fill="${INK}"/>`;
+    return svg(280, 280, s);
+  }
+  // a clock at h o'clock: the minute hand on 12, the hour hand on h, a gold paper corner on the minute hand, a purple arc between the hands
+  function iaClockHands(h) {
+    const cx = 140, cy = 140, R = 110, P = (t, r) => [(cx + r * Math.sin(t * Math.PI / 180)).toFixed(1), (cy - r * Math.cos(t * Math.PI / 180)).toFixed(1)];
+    const hd = (h % 12) * 30, dir = hd <= 180 ? 1 : -1;
+    let s = `<circle cx="${cx}" cy="${cy}" r="${R}" fill="#fff" stroke="${INK}" stroke-width="4"/>`;
+    for (let n = 1; n <= 12; n++) { const p = P(n * 30, R - 22); s += txt(p[0], p[1], n, { size: 22, w: n % 3 ? 500 : 800 }); }
+    const c1 = P(0, 54), c2 = P(dir * 45, 54 * Math.SQRT2), c3 = P(dir * 90, 54);
+    s += `<path d="M${cx} ${cy}L${c1[0]} ${c1[1]}L${c2[0]} ${c2[1]}L${c3[0]} ${c3[1]}Z" fill="#FFF6DA" stroke="${GOLD}" stroke-width="3" stroke-dasharray="7 5"/>`;
+    const a0 = P(0, 30), a1 = P(hd, 30); s += `<path d="M${a0[0]} ${a0[1]}A30 30 0 0 ${dir > 0 ? 1 : 0} ${a1[0]} ${a1[1]}" fill="none" stroke="${SEE}" stroke-width="4"/>`;
+    const mn = P(0, R - 42), hr = P(hd, R - 60);
+    s += `<line x1="${cx}" y1="${cy}" x2="${mn[0]}" y2="${mn[1]}" stroke="${INK}" stroke-width="6" stroke-linecap="round"/><line x1="${cx}" y1="${cy}" x2="${hr[0]}" y2="${hr[1]}" stroke="${INK}" stroke-width="9" stroke-linecap="round"/><circle cx="${cx}" cy="${cy}" r="7" fill="${INK}"/>`;
     return svg(280, 280, s);
   }
   // turns one after the other from the top, clockwise: parts [{v, lab}]
@@ -11775,9 +11828,11 @@
     return svg(X(360) + 30, 150, s);
   }
   // a rectangle with a gold paper corner in one corner
-  function iaRect(sq) {
-    const w = sq ? 170 : 260, h = 170, x = 40, y = 30;
-    return svg(w + 80, h + 60, `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="#F7F9FC" stroke="${INK}" stroke-width="4"/><path d="M${x} ${y + h}V${y + h - 56}H${x + 56}V${y + h}Z" fill="#FFF6DA" stroke="${GOLD}" stroke-width="3.5" stroke-dasharray="8 5"/>`);
+  function iaRect(sq, all) {
+    const w = sq ? 170 : 260, h = 170, x = 40, y = 30, c = 50;
+    const cn = (px, py, sx, sy) => `<path d="M${px} ${py}V${py + sy * c}H${px + sx * c}V${py}Z" fill="#FFF6DA" stroke="${GOLD}" stroke-width="3.5" stroke-dasharray="8 5"/>`;
+    const corners = all ? cn(x, y + h, 1, -1) + cn(x + w, y + h, -1, -1) + cn(x + w, y, -1, 1) + cn(x, y, 1, 1) : cn(x, y + h, 1, -1);
+    return svg(w + 80, h + 60, `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="#F7F9FC" stroke="${INK}" stroke-width="4"/>${corners}`);
   }
   // the card's own dial: gray start arrow, red end arrow, blue path around the circle -> {start, end, q (quarters, signed)}
   function iaTurnRead(el) {
@@ -11804,12 +11859,109 @@
     if (!sg || Math.abs(Math.abs(cum) - q * 90) > 22) return null;
     return { start: st, end: en, q: sg * q };
   }
+  // the name of an angle (design check, 19 Dec): one drawn angle with word chips or "Circle the name", the angle between a clock's
+  // hands, an angle from its degrees (one angle, several, a pick from a list), "Is this a right angle?". undefined: other words
+  function iaNamed(w, ctx, quick, G) {
+    const el = ctx.el, full = ctx.mode === 'full';
+    const paper = { text: 'Fold a sheet of paper in half, then in half again. The folded corner is a square corner: a right angle.' };
+    const line2 = { text: 'Put 2 paper corners side by side: a straight line, 180°.' };
+    const out = (kind, make, see, qsee) => {
+      if (see.concat(make, qsee ? [qsee] : []).some(x => !x || /undefined|NaN/.test(x.text))) return null;
+      return quick ? { type: 'identify-angles', kind, make: [], see: [qsee || see[0]] } : { type: 'identify-angles', kind, make, see }; };
+    const NMS = 'acute|right|obtuse|reflex', NL = `((?:(?:[a-d]\\) ?)?(?:${NMS}) ?){2,4})`, D3 = '(\\d{1,3})°';
+    const namesOf = x => x.match(/acute|right|obtuse|reflex/g) || [];
+    const ok = ns => ns.length >= 2 && new Set(ns).size === ns.length;
+    const nameDeg = d => d > 0 && d < 90 ? 'acute' : d === 90 ? 'right' : d > 90 && d < 180 ? 'obtuse' : d > 180 && d < 360 ? 'reflex' : null;
+    const nameDef = ns => ns.includes('reflex') ? 'Acute is smaller than a right angle. Obtuse is between a right angle and a straight line. Reflex is bigger than a straight line.'
+      : 'An acute angle is smaller than a right angle. An obtuse angle is bigger.';
+    const ask = (ns, what) => ns.includes('reflex') ? `Is ${what} bigger than the paper corner? Is it bigger than the straight line?`
+      : ns.includes('right') ? `Is ${what} smaller than the corner, the same, or bigger?` : `Is ${what} smaller or bigger than the corner?`;
+    const CAPS = ['paper corner: a right angle', 'gold line: a straight line'];
+    let m;
+    // ---- one drawn angle: "Circle the name of the angle. acute right obtuse", "Name the marked angle. ...", "Is the angle acute or obtuse? acute obtuse"
+    if ((m = new RegExp(`^(Circle the name of the angle\\.|Name the (?:marked )?angle\\.|Circle the type of angle\\.|Is the angle acute or obtuse\\?(?: Circle one\\.)?) ${NL}$`).exec(w))) {
+      const ns = namesOf(m[2]); if (!ok(ns)) return null;
+      const R = iaAngle(el, true); if (!R) return null;
+      const d = R.deg, nm = Math.abs(d - 90) < 1 ? 'right' : d < 84 ? 'acute' : d > 96 && d < 172 ? 'obtuse' : d > 188 && d < 355 ? 'reflex' : null;
+      if (!nm || !ns.includes(nm)) return null;
+      const rx = ns.includes('reflex'), so = /acute or obtuse/.test(m[1]) ? 'So circle acute or obtuse.' : 'So circle the name.';
+      const pic = () => iaAnglePic(R, { corner: true, line: rx, labels: rx });
+      const see = [{ text: 'Put a paper corner on the angle, one side on a line.', pic }];
+      if (rx) see.push({ text: 'The gold line is a straight line: 2 right angles.' });
+      if (full) see.push(rx ? { text: nameDef(ns), pic: () => iaBands() } : { text: nameDef(ns) });
+      see.push({ text: ask(ns, 'the angle') }, { text: so });
+      return out('name-drawn', [paper, { text: 'Put the paper corner on the angle. Line up one side with one line.' }].concat(rx ? [line2] : []), see,
+        { text: `Put a paper corner on the angle, one side on a line. ${ask(ns, 'the angle')}`, pic: () => iaAnglePic(R, { corner: true, line: rx, labels: rx, cap: rx ? CAPS : null }) });
+    }
+    // ---- the angle between a clock's hands (the time from the clock's label or the words)
+    if ((m = new RegExp(`^(?:The clock shows (\\d{1,2}) o['’]clock\\. )?(Is the angle between the hands acute or obtuse\\?|Circle the name of the angle between the hands\\.) ${NL}$`).exec(w))) {
+      const ns = namesOf(m[3]); if (!ok(ns) || ns.includes('reflex')) return null;
+      let h = m[1] ? +m[1] : null;
+      const S = el && el.querySelector ? el.querySelector('svg[aria-label^="clock showing"]') : null;
+      if (S) { const t = /^clock showing (\d{1,2}):(\d\d)$/.exec(S.getAttribute('aria-label') || ''); if (!t || t[2] !== '00' || (h !== null && +t[1] !== h)) return null; h = +t[1]; }
+      if (h === null || !(h >= 1 && h <= 12) || h % 6 === 0) return null;
+      const nm = nameDeg(Math.min(h * 30, 360 - h * 30)); if (!ns.includes(nm)) return null;
+      const so = /acute or obtuse/.test(m[2]) ? 'So circle acute or obtuse.' : 'So circle the name.', pic = () => iaClockHands(h);
+      const see = [{ text: 'Put a paper corner at the middle of the clock, one side on the minute hand.', pic }];
+      if (full) see.push({ text: nameDef(ns) });
+      see.push({ text: ask(ns, 'the angle between the hands') }, { text: so });
+      return out('name-clock', [paper, { text: `Use a geared clock. Show ${h} o'clock.` }, { text: 'Put the paper corner between the hands, one side on the minute hand.' }], see,
+        { text: `Put a paper corner at the middle of the clock, one side on the minute hand. ${ask(ns, 'the angle between the hands')}`, pic });
+    }
+    // ---- one angle from its degrees
+    let v = null, ns = null, so = null, yes = null;
+    if ((m = new RegExp(`^${D3}: acute, right or obtuse\\?$`).exec(w))) { v = +m[1]; ns = ['acute', 'right', 'obtuse']; }
+    else if ((m = new RegExp(`^Is an? ${D3} angle acute or obtuse\\?$`).exec(w))) { v = +m[1]; ns = ['acute', 'obtuse']; }
+    else if ((m = new RegExp(`^Is an? ${D3} angle (acute|obtuse)\\?$`).exec(w))) { v = +m[1]; ns = ['acute', 'right', 'obtuse']; yes = m[2]; }
+    else if ((m = new RegExp(`^An angle is ${D3}\\. Circle the type\\.$`).exec(w))) { v = +m[1]; ns = ['acute', 'right', 'obtuse', 'reflex']; }
+    else if ((m = new RegExp(`^An angle measures ${D3}\\. Circle its type\\. ${NL}$`).exec(w))) { v = +m[1]; ns = namesOf(m[2]); so = 'So circle its type.'; }
+    else if ((m = new RegExp(`^(?:An? ${D3} angle is (?:smaller|bigger) than 90°\\.|You draw an? ${D3} angle\\.) Is it acute or obtuse\\? Circle one\\. acute ?obtuse$`).exec(w))) { v = +(m[1] || m[2]); ns = ['acute', 'obtuse']; so = 'So circle acute or obtuse.'; }
+    if (v !== null) {
+      const nm = nameDeg(v); if (!nm || !ok(ns) || !ns.includes(nm) || (!quick && !so)) return null;
+      const rx = ns.includes('reflex'), pic = () => iaBands();
+      const qtext = yes ? (yes === 'acute' ? `Acute is less than 90°. Is ${v}° less than 90°?` : `Obtuse is between 90° and 180°. Is ${v}° between 90° and 180°?`)
+        : rx ? `A right angle is 90°. A straight line is 180°. Compare ${v}° with 90° and 180°.`
+          : ns.includes('right') ? `A right angle is 90°. Is ${v}° less than, equal to or more than 90°?` : `A right angle is 90°. Is ${v}° less or more than 90°?`;
+      return out('name-degrees', rx ? [paper, line2] : [paper],
+        [{ text: rx ? 'A right angle is 90°. A straight line is 180°.' : 'A right angle is 90°.', pic }, { text: rx ? `Compare ${v}° with 90° and 180°.` : `Compare ${v}° with 90°.` }, { text: so || 'So write the name.' }], { text: qtext, pic });
+    }
+    // ---- several angles from their degrees, a name chip for each
+    if ((m = new RegExp(`^(?:Circle the name of each angle\\.|Circle acute, right or obtuse\\.|Circle acute, obtuse or right for each angle\\.) ((?:${D3}:? (?:(?:${NMS}) ?){2,4})+)$`).exec(w))) {
+      const items = [...m[1].matchAll(new RegExp(`${D3}:? ((?:(?:${NMS}) ?){2,4})`, 'g'))].map(x => ({ v: +x[1], ns: namesOf(x[2]) }));
+      if (items.length < 2 || items.some(x => !ok(x.ns) || !x.ns.includes(nameDeg(x.v)))) return null;
+      const ns0 = items[0].ns, vals = items.map(x => `${x.v}°`);
+      const def = ns0.includes('reflex') ? 'Acute is less than 90°. Obtuse is between 90° and 180°. Reflex is more than 180°.' : 'Acute is less than 90°. Right is 90°. Obtuse is between 90° and 180°.';
+      return out('name-degrees', [paper, line2], [{ text: def, pic: () => iaBands() }, { text: `Compare each angle with 90° and 180°: ${cmdList(vals)}.` }, { text: 'So circle the name of each angle.' }]);
+    }
+    // ---- pick the one angle with a name from a list of degrees
+    if ((m = new RegExp(`^(?:Which angle is (acute|obtuse|reflex)\\? Circle the answer\\.|Circle the (acute|obtuse|reflex) angle[.:]) ((?:(?:[A-D] )?${D3},? ?)+)\\.?$`).exec(w))) {
+      const nm = m[1] || m[2], vals = [...m[3].matchAll(/(\d{1,3})°/g)].map(x => +x[1]);
+      if (vals.length < 2 || vals.filter(x => nameDeg(x) === nm).length !== 1) return null;
+      const def = { acute: 'Acute is less than 90°.', obtuse: 'Obtuse is between 90° and 180°.', reflex: 'Reflex is more than 180°.' }[nm];
+      return out('pick-degrees', [paper, line2], [{ text: def, pic: () => iaBands() }, { text: `Compare each angle with 90° and 180°: ${cmdList(vals.map(x => x + '°'))}.` }, { text: `So circle the ${nm} angle.` }],
+        { text: `${def} Compare each angle with ${nm === 'acute' ? '90°' : '90° and 180°'}.`, pic: () => iaBands() });
+    }
+    // ---- the size of a right angle from a list (quick)
+    if ((m = new RegExp(`^Circle the size of a right angle\\. ((?:${D3} ?){2,4})$`).exec(w))) {
+      const vals = [...m[1].matchAll(/(\d{1,3})°/g)].map(x => +x[1]); if (!vals.includes(90) || !quick) return null;
+      return out('degrees', [], [{ text: 'A full turn is 360°. A right angle is 1 of 4 equal parts of a full turn. Share 360° into 4 equal parts: 360 ÷ 4.', pic: () => iaDial({ fill: 1, marks: true }) }]);
+    }
+    // ---- "Is this a right angle?" (quick)
+    if (/^Is this a right angle\?$/.test(w)) {
+      if (!quick) return null;
+      const R = iaAngle(el, true); if (!R) return null;
+      return out('right-check', [], [{ text: 'Put a paper corner on the angle, one side on a line. Does the other line fit along the corner?', pic: () => iaAnglePic(R, { corner: true }) }]);
+    }
+    return undefined;
+  }
   T.push({ id: 'identify-angles', match(t, ctx) {
     ctx = ctx || {};
     const G = String(ctx.grade || (window.LESSON || {}).grade || '').toUpperCase(), quick = ctx.mode === 'quick';
     if (!/^G[2-5]$/.test(G)) return null;
     let w = (ctx.el ? cmdWords(ctx.el) : t) || t;
     w = w.replace(/^[^\w★]*/, '').replace(/^[★\s]+/, '').replace(/_+/g, ' ').replace(/\s+([.,?:])/g, '$1').replace(/\s+/g, ' ').trim();
+    const named = iaNamed(w, ctx, quick, G);
+    if (named !== undefined) return named;
     if (/\b(True|False|Circle|circle|Explain|choose|Choose|Draw|draw|says?|wrong|Order|order|smallest|greatest|Label|Measure|protractor|checker|Yes|No|best|Shade|Tick)\b|\bWhich\b(?! way)/.test(w)) return null;
     if (ctx.el && ctx.el.querySelector && ctx.el.querySelector('.spick, .sch')) return null;   // word chips: the child circles one
     const ret = (kind, make, see) => {
@@ -11824,7 +11976,7 @@
       const q = FACT[nm], what = nm === 'Angles around a point' ? 'Angles around a point' : `A ${nm}`, labs = ['90°', '90°', '90°', '90°'];
       if (q === 1) return [{ text: `A full turn is 360°. ${what} is 1 of 4 equal parts of a full turn.`, pic: () => iaDial({ fill: 1, marks: true }) }, { text: 'Share 360° into 4 equal parts: 360 ÷ 4.' }];
       const desc = { 2: nm === 'straight line' ? 'A straight line is a half turn: 2 right angles.' : 'A half turn is 2 right angles.', 3: 'A three-quarter turn is 3 right angles.',
-        4: nm === 'full turn' ? 'A full turn goes all the way round: 4 right angles.' : 'Angles around a point go all the way round: a full turn, 4 right angles.' }[q];
+        4: nm === 'full turn' ? 'A full turn goes all the way around: 4 right angles.' : 'Angles around a point go all the way around: a full turn, 4 right angles.' }[q];
       return [{ text: `${desc} Each right angle is 90°.`, pic: () => iaDial({ fill: q, labs, marks: true }) }, { text: `Add: ${Array(q).fill('90°').join(' + ')}.` }];
     };
     const factMake = q => [circle4, { text: q === 1 ? 'One part has a square corner: a right angle.' : `Put your finger on one part. Count ${q} parts.` }];
@@ -11844,7 +11996,7 @@
     if ((m = /^Write the degrees\. A (quarter|half) turn = ° A (quarter|half|three-quarter|full) turn = °$/.exec(w)) && m[1] !== m[2]) {
       if (m[1] !== 'quarter') return null;
       const a = factSee('quarter turn'), q = IA_Q[m[2]];
-      return ret('degrees', factMake(q), [{ text: `${a[0].text} ${a[1].text}`, pic: a[0].pic }, { text: `A ${m[2]} turn is ${q} quarter turns. Add ${q} of your quarter turns.`, pic: () => iaDial({ fill: q, marks: true }) }, { text: 'So write the 2 numbers of degrees.' }]);
+      return ret('degrees', factMake(q), [{ text: 'A full turn is 360°. A quarter turn is 1 of 4 equal parts.', pic: a[0].pic }, { text: a[1].text }, { text: `A ${m[2]} turn is ${q} quarter turns. Add ${q} of your quarter turns.`, pic: () => iaDial({ fill: q, marks: true }) }, { text: 'So write the 2 numbers of degrees.' }]);
     }
     // ---- quarter turns that make a turn; right angles in a turn
     if ((m = /^([234]) quarter turns make a turn\.$/.exec(w))) {
@@ -11853,7 +12005,8 @@
         [{ text: `A quarter turn is 1 of 4 equal parts of a circle. Shade ${n} parts.`, pic: () => iaDial({ fill: n, marks: true }) }, { text: 'Look at the shaded part: is it half, three quarters or all of the circle?' }, { text: 'So write the turn.' }]);
     }
     if (/^Complete\. A quarter turn is right angle\. A full turn is right angles\.$/.test(w)) {
-      return ret('quarters', [paper, circle4], [{ text: 'A right angle is a square corner. Look at one quarter of the circle. Count its square corners.', pic: () => iaDial({ fill: 4, marks: true }) }, { text: 'A full turn goes all the way round the circle. Count the square corners in all 4 quarters.' }, { text: 'So write the 2 numbers.' }]);
+      return ret('quarters', [paper, circle4], [{ text: 'A right angle is a square corner.' }, { text: 'Look at one quarter of the circle. Count its square corners.', pic: () => iaDial({ fill: 1, marks: true }) },
+        { text: 'A full turn goes all the way around the circle.' }, { text: 'Count the square corners in all 4 quarters.', pic: () => iaDial({ fill: 4, marks: true }) }, { text: 'So write the 2 numbers.' }]);
     }
     // ---- faces north, turns: which way now?
     const DIR = '(N|E|S|W|north|east|south|west)', TURN = String.raw`(?:a (quarter|half|three-quarter|full) turn|(90|180|270|360)°)`, WAY = '(?: (clockwise|counterclockwise|anticlockwise))?';
@@ -11869,13 +12022,14 @@
       if (turns.some(x => !x)) return null;
       if (/After turn 1/.test(m[9]) && turns.length !== 2) return null;
       const L = m[2].length === 1, dn = L ? m[2] : IA_DIRS[st];
-      const stepOf = (x, first) => {
-        const how = x.q === 4 ? 'all the way round, 4 letters' : x.cw ? `${x.q} letter${iaS(x.q)} ${x.cw > 0 ? 'clockwise, the way clock hands go' : 'counterclockwise, the other way from clock hands'}` : `${x.q} letters, either way`;
+      const parts = (x, first) => {   // [the size of the turn (if it needs saying), the move]
+        const how = x.q === 4 ? 'all the way around, 4 letters' : x.cw ? `${x.q} letter${iaS(x.q)} ${x.cw > 0 ? 'clockwise' : 'counterclockwise'}${first ? (x.cw > 0 ? ', the way clock hands go' : ', the other way from clock hands') : ''}` : `${x.q} letters`;
         const nm = ['', 'quarter', 'half', 'three-quarter', 'full'][x.q];
         const isq = x.said.endsWith('°') ? `${x.said} is a ${nm} turn${x.q > 1 ? `: ${x.q} quarter turns` : ''}.` : x.q > 1 ? `A ${nm} turn is ${x.q} quarter turns.` : '';
-        return `${first ? '' : 'Then start again from there. '}${isq ? isq + ' ' : ''}Move ${how}.`; };
-      const see = [{ text: `${Who} start${who === 'you' ? '' : 's'} facing ${dn}. Each quarter turn moves 1 letter round the circle.`, pic: () => iaDial({ letters: true, start: st, startCol: 'red', ring: st, hint: turns[0].cw || 1 }) }]
-        .concat(turns.map((x, i) => ({ text: stepOf(x, !i) })));
+        return [isq, `${first ? '' : 'Start from the new letter. '}Move ${how}.`]; };
+      const stepOf = (x, first) => parts(x, first).filter(Boolean).join(' ');
+      const see = [{ text: `${Who} start${who === 'you' ? '' : 's'} facing ${dn}. Each quarter turn moves 1 letter around the circle.`, pic: () => iaDial({ letters: true, start: st, startCol: 'red', ring: st, hint: turns[0].cw || 1 }) }];
+      turns.forEach((x, i) => { const [isq, mv] = parts(x, !i); if (isq) see.push({ text: isq }); see.push(i ? { text: mv, pic: () => iaDial({ letters: true }) } : { text: mv }); });
       const so = turns.length === 2 && /After turn 1/.test(m[9]) ? `So write where ${who} face${who === 'you' ? '' : 's'} after each turn.` : `So write where ${who} face${who === 'you' ? '' : 's'} now.`;
       const make = [{ text: `Put N, E, S and W cards on the floor around you, like a compass. Stand up and face ${dn}.` }]
         .concat(turns.map((x, i) => ({ text: `${i ? 'Then ' : ''}${x.said.endsWith('°') ? 'turn' : 'make'} ${x.said}${x.wayW ? ' ' + x.wayW : ''}${x.q > 1 ? ', one quarter turn at a time' : ''}.`.replace(/^./, c => c.toUpperCase()) })));
@@ -11893,7 +12047,8 @@
     if ((m = /^The minute hand turns from 12 to (3|6|9)\. How many degrees does it turn\? It turns °\.$/.exec(w))) {
       const h = +m[1], q = h / 3, nm = ['', 'a quarter turn', 'a half turn', 'a three-quarter turn'][q];
       return ret('clock', [{ text: 'Use a geared clock. Put the minute hand on 12.' }, { text: `Turn it to ${h}, a quarter of the clock at a time. Count the quarter turns.` }],
-        [{ text: `From 12 to ${h} is ${nm}: ${q} right angle${iaS(q)}.`, pic: () => iaClock(h) }, { text: q === 1 ? 'A right angle is 90°.' : `Each right angle is 90°. Add: ${Array(q).fill('90°').join(' + ')}.` }, { text: 'So write the degrees.' }]);
+        (q === 1 ? [{ text: 'From 12 to 3 is a quarter of the clock: a quarter turn.', pic: () => iaClock(h) }, { text: 'A full turn is 360°. A quarter turn is 1 of 4 equal parts.' }, { text: 'Share 360° into 4 equal parts: 360 ÷ 4.' }]
+          : [{ text: `From 12 to ${h} is ${nm}: ${q} right angles.`, pic: () => iaClock(h) }, { text: 'Each right angle is 90°.' }, { text: `Add: ${Array(q).fill('90°').join(' + ')}.` }]).concat([{ text: 'So write the degrees.' }]));
     }
     // ---- 2 turns added
     m = /^([A-Z][a-z]+) turns (\d{1,3})° clockwise\. Then \1 turns (\d{1,3})° clockwise\. How many degrees does \1 turn in all\? What turn is that\? (\d{1,3})° \+ (\d{1,3})° = ° That is a turn\.$/.exec(w);
@@ -11922,29 +12077,29 @@
       if (m[1] && (UD.indexOf(m[1]) !== D.start || UD.indexOf(m[2]) !== D.end)) return null;
       if (m[4] && (m[4].trim() === 'clockwise') !== D.q > 0) return null;
       const both = !/makes a turn/.test(m[3]);
-      const see = [{ text: 'The gray arrow is the start. The red arrow is the end. The dashed lines cut the circle into 4 quarters.', pic: () => iaDial({ start: D.start, end: D.end, path: D.q }) },
-        { text: 'Follow the blue arrow from the start to the end. Count the quarters it goes round.' }];
-      if (both) see.push({ text: 'Clockwise is the way clock hands go. Counterclockwise is the other way. Which way does the blue arrow go?' });
+      const see = [{ text: 'The gray arrow is the start. The red arrow is the end.', pic: () => iaDial({ start: D.start, end: D.end, path: D.q }) }, { text: 'The dashed lines cut the circle into 4 quarters.' },
+        { text: 'Follow the blue arrow from the start to the end. Count the quarters it goes around.' }];
+      if (both) see.push({ text: 'Clockwise is the way clock hands go. Counterclockwise is the other way.' }, { text: 'Look at the blue arrow. Which way does it go?' });
       see.push({ text: both ? 'So write the size and the direction of the turn.' : 'So write the size of the turn.' });
       if (quick) return ret('turn-size', [], [{ text: `Start at the gray arrow. Follow the blue arrow to the red arrow. Count the quarters.${both ? ' Check: the way clock hands go, or the other way?' : ''}`, pic: see[0].pic }]);
       return ret('turn-size', [{ text: 'Hold a pencil like the gray arrow, on a paper circle folded into 4 quarters.' }, { text: 'Turn the pencil the way the blue arrow goes, to the red arrow. Count the quarter turns.' }], see);
     }
     // ---- right angles in a rectangle
-    if ((m = /^Count the right angles in (?:a|the) (rectangle|square)\.$/.exec(w))) {
-      const nm = m[1];
-      if (quick) return ret('count-right', [], [{ text: `Put a paper corner in each corner of the ${nm}. Count the corners where it fits.`, pic: () => iaRect(nm === 'square') }]);
+    if ((m = /^(?:Count the right angles in (?:a|the) (rectangle|square)\.|How many right angles does a (rectangle|square) have\?)$/.exec(w))) {
+      const nm = m[1] || m[2];
+      if (quick) return ret('count-right', [], [{ text: `Put a paper corner in each corner of the ${nm}. Count the corners where it fits.`, pic: () => iaRect(nm === 'square', true) }]);
       return ret('count-right', [paper, { text: `Put the paper corner in each corner of a paper ${nm}.` }],
-        [{ text: `Put the paper corner in one corner of the ${nm}. It fits: a right angle.`, pic: () => iaRect(nm === 'square') }, { text: 'Check each corner, one at a time.' }, { text: 'So count the right angles.' }]);
+        [{ text: `Put the paper corner in one corner of the ${nm}. It fits: a right angle.`, pic: () => iaRect(nm === 'square') }, { text: 'Check each corner, one at a time. Count the corners where it fits.', pic: () => iaRect(nm === 'square', true) }, { text: 'So write the number of right angles.' }]);
     }
     // ---- name one angle in the card's picture (Warm-up and Check)
     if ((m = /^(Is (?:this|the) angle acute, right or obtuse\?|Acute, obtuse or reflex\?|Is the angle less than or greater than a right angle\?)$/.exec(w))) {
       const R = iaAngle(ctx.el); if (!R) return null;
       const reflexQ = /reflex/.test(m[1]), lessQ = /less than/.test(m[1]);
       if (Math.abs(R.deg - 90) < 8 || (reflexQ && Math.abs(R.deg - 180) < 8) || (!reflexQ && R.deg > 180)) return null;   // too near to tell by eye, or a reflex angle the words do not name
-      const text = reflexQ ? 'Put a paper corner on the angle, one side on a line. The gold line is a straight line: 2 right angles. Is the angle smaller than the corner, between the corner and the straight line, or bigger than the straight line?'
+      const text = reflexQ ? 'Is the angle bigger than the paper corner? Is it bigger than the straight line?'
         : lessQ ? 'Put a paper corner on the angle, one side on a line. Is the other line inside the paper corner or outside it?'
           : 'Put a paper corner on the angle, one side on a line. Is the angle smaller than the corner, the same, or bigger?';
-      const pic = () => iaAnglePic(R, { corner: true, line: reflexQ, labels: reflexQ });
+      const pic = () => iaAnglePic(R, { corner: true, line: reflexQ, labels: reflexQ, cap: reflexQ ? ['paper corner: a right angle', 'gold line: a straight line'] : null });
       return ret('name-angle', [paper, { text: 'Put the paper corner on the angle. Line up one side with one line.' }], [{ text, pic }, { text: lessQ ? 'So write less than or greater than.' : 'So write the name of the angle.' }]);
     }
     // ---- estimate an angle in the card's picture
@@ -11952,15 +12107,16 @@
       const R = iaAngle(ctx.el); if (!R || R.deg > 172 || Math.abs(R.deg - 90) < 8) return null;
       const big = R.deg > 90;
       return ret('estimate', [paper, { text: 'Fold the corner in half again: half a right angle, 45°. Hold both corners next to the angle.' }],
-        [{ text: 'Put a paper corner (90°) on the angle, one side on a line. Is the angle smaller or bigger than 90°?', pic: () => iaAnglePic(R, { corner: true, line: true, labels: true }) },
-          { text: big ? 'A straight line is 180°. Halfway between 90° and 180° is 135°. Is the angle nearer 90°, 135° or 180°?' : 'Half a right angle is 45°. Is the angle nearer 0°, 45° or 90°?' },
+        [{ text: 'Put a paper corner (90°) on the angle, one side on a line. Is the angle smaller or bigger than 90°?', pic: () => iaAnglePic(R, { corner: true, line: big, labels: true }) },
+          { text: big ? 'A straight line is 180°. Halfway between 90° and 180° is 135°. Is the angle nearer 90°, 135° or 180°?' : 'Half a right angle is 45°. Is the angle nearer 0°, 45° or 90°?', pic: () => iaAnglePic(R, { corner: true, line: big, labels: true, bench: big ? 135 : 45 }) },
           { text: 'So write your estimate.' }]);
     }
     // ---- a reflex angle from the small angle
     if ((m = /^The small angle is (\d{1,3})°\. Find the reflex angle\.(?: 360° − (\d{1,3})° = °)?$/.exec(w))) {
       const v = +m[1]; if (!(v > 0 && v < 180) || (m[2] && m[2] !== m[1])) return null;
       return ret('reflex', [{ text: `Cut out a paper circle. Draw 2 lines from the middle to make a ${v}° angle.` }, { text: 'The rest of the circle is the reflex angle.' }],
-        [{ text: `The small angle and the reflex angle go all the way round: a full turn, 360°.`, pic: () => iaReflex(v) }, { text: `Take ${v}° from 360°.` }, { text: 'So write the reflex angle.' }]);
+        (ctx.mode === 'full' ? [{ text: 'The small angle and the reflex angle go all the way around.', pic: () => iaReflex(v) }, { text: 'A full turn is 360°.' }]
+          : [{ text: 'The small angle and the reflex angle go all the way around. A full turn is 360°.', pic: () => iaReflex(v) }]).concat([{ text: `Take ${v}° from 360°.` }, { text: 'So write the reflex angle.' }]));
     }
     // ---- sort angles by their degrees
     if ((m = /^Sort the angles: ((?:\d{1,3}°, )+\d{1,3}°)\. ((?:acute|right|obtuse|reflex|and|:|\s)+)$/.exec(w))) {
