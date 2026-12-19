@@ -18199,6 +18199,525 @@
  ],
  "g4-lines-of-symmetry": [
   {
+   "q": "symmetry-19dec wedo-11",
+   "old": [
+    {
+     "k": "grid",
+     "cols": 8,
+     "rows": 6
+    }
+   ],
+   "new": [
+    {
+     "k": "symmetry",
+     "grid": {
+      "cols": 8,
+      "rows": 6
+     },
+     "line": "v",
+     "at": 4,
+     "cells": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       3,
+       1
+      ],
+      [
+       3,
+       2
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       3
+      ],
+      [
+       3,
+       4
+      ]
+     ]
+    },
+    {
+     "k": "grid",
+     "cols": 8,
+     "rows": 6
+    }
+   ],
+   "why": [
+    "add the Symmetry tool (built 19 Dec): Show me copies the given half square by square, counting from the line."
+   ],
+   "ctx": "Close to the line stays close to the line. Far stays far.”</p></details>"
+  },
+  {
+   "q": "symmetry-19dec wedo-11",
+   "old": [
+    {
+     "k": "grid",
+     "cols": 8,
+     "rows": 6
+    },
+    {
+     "k": "symmetry",
+     "line": "vertical",
+     "complete": true
+    }
+   ],
+   "new": [
+    {
+     "k": "symmetry",
+     "grid": {
+      "cols": 8,
+      "rows": 6
+     },
+     "line": "v",
+     "at": 4,
+     "cells": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       3,
+       1
+      ],
+      [
+       3,
+       2
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       3
+      ],
+      [
+       3,
+       4
+      ]
+     ]
+    },
+    {
+     "k": "grid",
+     "cols": 8,
+     "rows": 6
+    }
+   ],
+   "why": [
+    "add the Symmetry tool (built 19 Dec): Show me copies the given half square by square, counting from the line."
+   ],
+   "ctx": "Close to the line stays close to the line. Far stays far.”</p></details>"
+  },
+  {
+   "q": "symmetry-19dec ep-21",
+   "old": [
+    {
+     "k": "grid",
+     "cols": 8,
+     "rows": 6
+    }
+   ],
+   "new": [
+    {
+     "k": "symmetry",
+     "grid": {
+      "cols": 8,
+      "rows": 6
+     },
+     "line": "h",
+     "at": 3,
+     "cells": [
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       4,
+       1
+      ],
+      [
+       5,
+       1
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       2
+      ],
+      [
+       4,
+       2
+      ]
+     ]
+    },
+    {
+     "k": "grid",
+     "cols": 8,
+     "rows": 6
+    }
+   ],
+   "why": [
+    "add the Symmetry tool (built 19 Dec): Show me copies the given half square by square, counting from the line."
+   ],
+   "ctx": "1 row above the line means 1 row below the line.”</p></details>"
+  },
+  {
+   "q": "symmetry-19dec ep-21",
+   "old": [
+    {
+     "k": "grid",
+     "cols": 8,
+     "rows": 6
+    },
+    {
+     "k": "symmetry",
+     "line": "vertical",
+     "complete": true
+    }
+   ],
+   "new": [
+    {
+     "k": "symmetry",
+     "grid": {
+      "cols": 8,
+      "rows": 6
+     },
+     "line": "h",
+     "at": 3,
+     "cells": [
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       4,
+       1
+      ],
+      [
+       5,
+       1
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       2
+      ],
+      [
+       4,
+       2
+      ]
+     ]
+    },
+    {
+     "k": "grid",
+     "cols": 8,
+     "rows": 6
+    }
+   ],
+   "why": [
+    "add the Symmetry tool (built 19 Dec): Show me copies the given half square by square, counting from the line."
+   ],
+   "ctx": "1 row above the line means 1 row below the line.”</p></details>"
+  },
+  {
+   "q": "symmetry-19dec wedo-12",
+   "old": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "right triangle",
+      "rectangle",
+      "parallelogram",
+      "octagon"
+     ],
+     "show": [
+      "symmetry"
+     ]
+    },
+    {
+     "k": "symmetry",
+     "shape": "right triangle",
+     "line": "vertical"
+    },
+    {
+     "k": "geoboard",
+     "size": 5
+    }
+   ],
+   "new": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "right triangle",
+      "rectangle",
+      "parallelogram",
+      "octagon"
+     ],
+     "show": [
+      "symmetry"
+     ]
+    },
+    {
+     "k": "symmetry",
+     "shapes": [
+      "right triangle",
+      "rectangle",
+      "arrow",
+      "parallelogram",
+      "octagon"
+     ]
+    },
+    {
+     "k": "geoboard",
+     "size": 5
+    }
+   ],
+   "why": [
+    "Symmetry set-up: all the shapes in the picture (A to E: right triangle, rectangle, arrow, parallelogram, octagon), so Show me folds each one."
+   ]
+  },
+  {
+   "q": "symmetry-19dec wedo-13",
+   "old": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "circle",
+      "trapezoid",
+      "octagon",
+      "rhombus"
+     ],
+     "show": [
+      "symmetry"
+     ]
+    },
+    {
+     "k": "symmetry",
+     "shape": "circle",
+     "line": "vertical"
+    },
+    {
+     "k": "geoboard",
+     "size": 5
+    }
+   ],
+   "new": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "circle",
+      "trapezoid",
+      "octagon",
+      "rhombus"
+     ],
+     "show": [
+      "symmetry"
+     ]
+    },
+    {
+     "k": "symmetry",
+     "shapes": [
+      "circle",
+      "trapezoid",
+      "octagon",
+      "rhombus"
+     ]
+    },
+    {
+     "k": "geoboard",
+     "size": 5
+    }
+   ],
+   "why": [
+    "Symmetry set-up: all the shapes in the picture (A to D), so Show me folds each one."
+   ]
+  },
+  {
+   "q": "symmetry-19dec ep-23",
+   "old": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "kite",
+      "square",
+      "hexagon"
+     ],
+     "show": [
+      "symmetry"
+     ]
+    },
+    {
+     "k": "symmetry",
+     "shape": "kite",
+     "line": "vertical"
+    },
+    {
+     "k": "geoboard",
+     "size": 5
+    }
+   ],
+   "new": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "kite",
+      "square",
+      "hexagon"
+     ],
+     "show": [
+      "symmetry"
+     ]
+    },
+    {
+     "k": "symmetry",
+     "shapes": [
+      "kite",
+      "square",
+      "arrow",
+      "hexagon"
+     ]
+    },
+    {
+     "k": "geoboard",
+     "size": 5
+    }
+   ],
+   "why": [
+    "Symmetry set-up: all the shapes in the picture (A to D: kite, square, arrow, hexagon), so Show me folds each one."
+   ]
+  },
+  {
+   "q": "symmetry-19dec wedo-14",
+   "old": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "rectangle"
+     ],
+     "show": [
+      "symmetry"
+     ]
+    },
+    {
+     "k": "symmetry",
+     "shape": "rectangle",
+     "line": "vertical"
+    },
+    {
+     "k": "geoboard",
+     "size": 5
+    }
+   ],
+   "new": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "rectangle"
+     ],
+     "show": [
+      "symmetry"
+     ]
+    },
+    {
+     "k": "symmetry",
+     "shape": "rectangle",
+     "line": "diagonal"
+    },
+    {
+     "k": "geoboard",
+     "size": 5
+    }
+   ],
+   "why": [
+    "Symmetry set-up: the dashed line in the picture is a diagonal, not vertical (the answer says so too)."
+   ],
+   "ctx": "2 equal triangles, but not a mirror image. Equal is not enough.”</p></details>"
+  },
+  {
+   "q": "symmetry-19dec ep-25",
+   "old": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "right triangle"
+     ],
+     "show": [
+      "symmetry"
+     ]
+    },
+    {
+     "k": "symmetry",
+     "shape": "right triangle",
+     "line": "vertical"
+    },
+    {
+     "k": "geoboard",
+     "size": 5
+    }
+   ],
+   "new": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "right triangle"
+     ],
+     "show": [
+      "symmetry"
+     ]
+    },
+    {
+     "k": "symmetry",
+     "shape": "right triangle",
+     "line": "slant"
+    },
+    {
+     "k": "geoboard",
+     "size": 5
+    }
+   ],
+   "why": [
+    "Symmetry set-up: the dashed line in the picture is slanted (from the right angle to the middle of the long side), not vertical (the answer says so too)."
+   ],
+   "ctx": "Fold it. Do the parts land on each other?”</p></details>"
+  },
+  {
    "q": "symmetry-18dec",
    "old": [
     {
@@ -42126,6 +42645,517 @@
     "Position word from the problem: under."
    ],
    "ctx": "uot;hide&quot;: true}]\"></div><h5>Teacher words</h5><p>“Under means below.”</p></details>"
+  }
+ ],
+ "g3-complete-a-symmetric-figure": [
+  {
+   "q": "symmetry-19dec ido-0",
+   "tools": [
+    {
+     "k": "grid",
+     "cols": 8,
+     "rows": 5
+    }
+   ],
+   "after": "<h4>Introduce</h4><p>In this problem we reflect squares.</p><h4>Teaching point</h4><p>Each square's partner is the same number",
+   "new": [
+    {
+     "k": "symmetry",
+     "grid": {
+      "cols": 8,
+      "rows": 5
+     },
+     "line": "v",
+     "at": 4,
+     "cells": [
+      [
+       3,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       3
+      ]
+     ]
+    },
+    {
+     "k": "grid",
+     "cols": 8,
+     "rows": 5
+    }
+   ],
+   "why": [
+    "add the Symmetry tool (built 19 Dec): Show me copies the given half square by square, counting from the line."
+   ]
+  },
+  {
+   "q": "symmetry-19dec wedo-0",
+   "tools": [
+    {
+     "k": "grid",
+     "cols": 6,
+     "rows": 6
+    }
+   ],
+   "after": "<h4>Introduce</h4><p>In this problem the line is horizontal.</p><h4>Teaching point</h4><p>Count down to the line, then the same",
+   "new": [
+    {
+     "k": "symmetry",
+     "grid": {
+      "cols": 6,
+      "rows": 6
+     },
+     "line": "h",
+     "at": 3,
+     "cells": [
+      [
+       1,
+       0
+      ],
+      [
+       3,
+       2
+      ],
+      [
+       4,
+       1
+      ],
+      [
+       2,
+       1
+      ]
+     ]
+    },
+    {
+     "k": "grid",
+     "cols": 6,
+     "rows": 6
+    }
+   ],
+   "why": [
+    "add the Symmetry tool (built 19 Dec): Show me copies the given half square by square, counting from the line."
+   ]
+  },
+  {
+   "q": "symmetry-19dec youdo-0",
+   "tools": [
+    {
+     "k": "grid",
+     "cols": 6,
+     "rows": 4
+    }
+   ],
+   "after": "<h4>Introduce</h4><p>In this problem we reflect squares.</p><h4>Teaching point</h4><p>Each square's partner is the same distance",
+   "new": [
+    {
+     "k": "symmetry",
+     "grid": {
+      "cols": 6,
+      "rows": 4
+     },
+     "line": "v",
+     "at": 3,
+     "cells": [
+      [
+       1,
+       1
+      ],
+      [
+       0,
+       3
+      ],
+      [
+       2,
+       0
+      ]
+     ]
+    },
+    {
+     "k": "grid",
+     "cols": 6,
+     "rows": 4
+    }
+   ],
+   "why": [
+    "add the Symmetry tool (built 19 Dec): Show me copies the given half square by square, counting from the line."
+   ]
+  },
+  {
+   "q": "symmetry-19dec youdo-3",
+   "tools": [
+    {
+     "k": "grid",
+     "cols": 7,
+     "rows": 6
+    }
+   ],
+   "after": "<h4>Introduce</h4><p>In this problem the line is horizontal.</p><h4>Teaching point</h4><p>Count up to the line, then the same down.",
+   "new": [
+    {
+     "k": "symmetry",
+     "grid": {
+      "cols": 7,
+      "rows": 6
+     },
+     "line": "h",
+     "at": 3,
+     "cells": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       5,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       3,
+       2
+      ]
+     ]
+    },
+    {
+     "k": "grid",
+     "cols": 7,
+     "rows": 6
+    }
+   ],
+   "why": [
+    "add the Symmetry tool (built 19 Dec): Show me copies the given half square by square, counting from the line."
+   ]
+  },
+  {
+   "q": "symmetry-19dec youdo-6",
+   "tools": [
+    {
+     "k": "grid",
+     "cols": 6,
+     "rows": 6
+    }
+   ],
+   "after": "<h4>Introduce</h4><p>In this problem the line is diagonal.</p><h4>Teaching point</h4><p>Count across to the line",
+   "new": [
+    {
+     "k": "symmetry",
+     "grid": {
+      "cols": 6,
+      "rows": 6
+     },
+     "line": "d",
+     "cells": [
+      [
+       3,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       5,
+       1
+      ],
+      [
+       4,
+       3
+      ]
+     ]
+    },
+    {
+     "k": "grid",
+     "cols": 6,
+     "rows": 6
+    }
+   ],
+   "why": [
+    "add the Symmetry tool (built 19 Dec): Show me copies the given half square by square, counting from the line."
+   ]
+  },
+  {
+   "q": "symmetry-19dec exit-0",
+   "tools": [
+    {
+     "k": "grid",
+     "cols": 8,
+     "rows": 4
+    }
+   ],
+   "after": "<h4>Introduce</h4><p>In this problem we reflect squares.</p><h4>Teaching point</h4><p>4 more squares, each the same distance",
+   "new": [
+    {
+     "k": "symmetry",
+     "grid": {
+      "cols": 8,
+      "rows": 4
+     },
+     "line": "v",
+     "at": 4,
+     "cells": [
+      [
+       3,
+       3
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       3,
+       0
+      ]
+     ]
+    },
+    {
+     "k": "grid",
+     "cols": 8,
+     "rows": 4
+    }
+   ],
+   "why": [
+    "add the Symmetry tool (built 19 Dec): Show me copies the given half square by square, counting from the line."
+   ]
+  }
+ ],
+ "g1-use-lines-of-symmetry-to-complete-shapes": [
+  {
+   "q": "symmetry-19dec ido-0",
+   "tools": [
+    {
+     "k": "grid",
+     "cols": 6,
+     "rows": 6
+    }
+   ],
+   "after": "<h4>Introduce</h4><p>In this problem we complete a rectangle.</p><h4>Teaching point</h4><p>Each vertex is 2 squares from the line, so each new vertex",
+   "new": [
+    {
+     "k": "symmetry",
+     "grid": {
+      "cols": 6,
+      "rows": 6
+     },
+     "line": "v",
+     "at": 3,
+     "cells": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       1,
+       4
+      ],
+      [
+       2,
+       4
+      ]
+     ]
+    },
+    {
+     "k": "grid",
+     "cols": 6,
+     "rows": 6
+    }
+   ],
+   "why": [
+    "add the Symmetry tool (built 19 Dec): Show me copies the given half square by square, counting from the line."
+   ]
+  },
+  {
+   "q": "symmetry-19dec wedo-0",
+   "tools": [
+    {
+     "k": "grid",
+     "cols": 6,
+     "rows": 6
+    }
+   ],
+   "after": "<h4>Introduce</h4><p>In this problem we complete an L shape.</p><h4>Teaching point</h4>",
+   "new": [
+    {
+     "k": "symmetry",
+     "grid": {
+      "cols": 6,
+      "rows": 6
+     },
+     "line": "v",
+     "at": 3,
+     "cells": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       2,
+       4
+      ]
+     ]
+    },
+    {
+     "k": "grid",
+     "cols": 6,
+     "rows": 6
+    }
+   ],
+   "why": [
+    "add the Symmetry tool (built 19 Dec): Show me copies the given half square by square, counting from the line."
+   ]
+  },
+  {
+   "q": "symmetry-19dec youdo-0",
+   "tools": [
+    {
+     "k": "grid",
+     "cols": 6,
+     "rows": 6
+    }
+   ],
+   "after": "<h4>Introduce</h4><p>In this problem we complete a rectangle.</p><h4>Teaching point</h4><p>Each vertex is 2 squares from the line: mark 2 squares",
+   "new": [
+    {
+     "k": "symmetry",
+     "grid": {
+      "cols": 6,
+      "rows": 6
+     },
+     "line": "v",
+     "at": 3,
+     "cells": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       2
+      ]
+     ]
+    },
+    {
+     "k": "grid",
+     "cols": 6,
+     "rows": 6
+    }
+   ],
+   "why": [
+    "add the Symmetry tool (built 19 Dec): Show me copies the given half square by square, counting from the line."
+   ]
+  },
+  {
+   "q": "symmetry-19dec youdo-6",
+   "tools": [
+    {
+     "k": "grid",
+     "cols": 6,
+     "rows": 6
+    }
+   ],
+   "after": "<h4>Introduce</h4><p>In this problem we complete an I shape.</p><h4>Teaching point</h4>",
+   "new": [
+    {
+     "k": "symmetry",
+     "grid": {
+      "cols": 6,
+      "rows": 6
+     },
+     "line": "v",
+     "at": 3,
+     "cells": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       1,
+       4
+      ],
+      [
+       2,
+       4
+      ]
+     ]
+    },
+    {
+     "k": "grid",
+     "cols": 6,
+     "rows": 6
+    }
+   ],
+   "why": [
+    "add the Symmetry tool (built 19 Dec): Show me copies the given half square by square, counting from the line."
+   ]
   }
  ]
 }

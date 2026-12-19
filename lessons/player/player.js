@@ -2717,7 +2717,7 @@
     nets: c => c.shape ? { k: 'shapes3d', shape: c.shape, show: ['net'] } : null,
     // rods alone: cube towers; rods with a train to match: Number rods (tk/rodtrain.js, Tim 18 Dec)
     numrods: c => !Array.isArray(c.rods) ? null : Array.isArray(c.trains) && c.trains.length ? Object.assign({}, c, { k: 'rodtrain' }) : { k: 'cube', towers: c.rods },
-    symmetry: c => c.shape && !c.complete && !c.cells ? { k: 'shapes2d', shape: c.shape, show: ['symmetry'] } : null,
+    // symmetry: the Symmetry tool now (tk/symmetry.js, tools audit 18 Dec), no longer 2D shapes with its overlay
   };
   const toolSwap = c => { if (!c || TOOLS[c.k] || !SWAP[c.k]) return c; let o = null; try { o = SWAP[c.k](c); } catch (e) { o = null; }
     if (!o || !TOOLS[o.k]) return c; if (c.label) o.label = c.label; o.swapped = c.k; return o; };

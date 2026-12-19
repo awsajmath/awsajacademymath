@@ -24,6 +24,9 @@
 //     line Show me plans (how long, end time, count back, a clock; 12:00, midnight, 24-hour), Try it, the jumps animated. 16. Side
 //     and top view. 17. Thermometer Show me plans (read by the mark value, colour to, warmer / colder, the difference, compare,
 //     below zero, a counting pattern), the no-plan guard, Try it (drag the red line, a gentle hint), the hops animated.
+//  18. Symmetry Show me plans (fold: match / no match; count the lines; draw the line; the circle; sort the shapes; copy
+//     the half on a grid: vertical, horizontal and diagonal lines), the no-plan guard, Try it (tap the line, tap the
+//     shapes, tap squares: a wrong square gets a hint), the fold animated (nothing moves with reduced motion).
 'use strict';
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
@@ -42,7 +45,7 @@ const TOOLS = ['fractionbar', 'numberline', 'pvchart', 'barmodel', 'tenframe', '
   'areamodel', 'sharemat', 'matchline', 'ruler', 'countmat', 'numcards', 'rekenrek', 'zoomline', 'angle', 'fingers', 'storymat', 'patternblocks', 'shapes3d', 'datatable', 'partmat', 'unitmeasure', 'partition',
   'jug', 'barchart', 'scale', 'sorter', 'ruletable', 'turns', 'tally', 'patternmaker', 'factorpairs', 'position', 'volume', 'dice',
   'functionmachine', 'calendar', 'lineplot', 'timer', 'sortcircles', 'walkedge', 'fracamount', 'rodtrain',
-  'ordercards', 'placescene', 'numeralwrite', 'expression', 'roman', 'pour', 'pourfill', 'shapehunt', 'topview', 'actionpattern', 'shapepicture', 'equationbalance', 'linegraph', 'pvslide', 'thermometer'];
+  'ordercards', 'placescene', 'numeralwrite', 'expression', 'roman', 'pour', 'pourfill', 'shapehunt', 'topview', 'actionpattern', 'shapepicture', 'equationbalance', 'linegraph', 'pvslide', 'thermometer', 'symmetry'];
 // a problem for each tool (Show steps, screenshots)
 const PROB = {
   fractionbar: { k: 'fractionbar', den: 4, shaded: '?', answer: 3 }, numberline: { k: 'numberline', from: 0, to: 10, jumps: [[2, 5, '?'], [5, 9, '?']], answer: 9 },
@@ -112,6 +115,7 @@ const PROB = {
   lineplot: {"k": "lineplot", "from": 0, "to": 2, "den": 4, "data": ["1/4", "1/2", "1/2", "3/4", "3/4", "3/4", "1", "1 1/4", "1 1/2"], "answer": "3/4"},
   timer: {"k": "timer", "minutes": 5, "left": 2, "answer": 3},
   thermometer: { k: 'thermometer', min: 0, max: 20, step: 2, unit: '°C', value: 14 },
+  symmetry: { k: 'symmetry', grid: { cols: 8, rows: 6 }, line: 'v', at: 4, cells: [[1, 1], [2, 1], [3, 2]] },
 };
 // TOOLS=key,key tests those tools (a tool being converted); PROB='{"key": {cfg}}' gives their problems
 if (process.env.TOOLS) process.env.TOOLS.split(',').forEach(k => { if (!TOOLS.includes(k)) TOOLS.push(k); });
@@ -1415,6 +1419,167 @@ async function thermometerDemo(b) {
   }
 }
 
+// ---------------------------------------------------------------- 18: Symmetry (tools audit 18-19 Dec)
+async function symmetryDemo(b) {
+  if (!KEYS.includes('symmetry')) return;
+  console.log('18. Symmetry: Show me plans (fold, count, draw, circle, sort, grid), the no-plan guard, Try it, the fold animated');
+  const { ctx, p } = await open(b); await tool(p, 'symmetry');
+  const SY = (shape, line) => ({ k: 'symmetry', shape, line: line || 'vertical' });
+  const SH = (...shapes) => ({ k: 'symmetry', shapes });
+  const GR = (cols, rows, line, at, cells) => ({ k: 'symmetry', grid: { cols, rows }, line, at, cells });
+  const G11 = GR(8, 6, 'v', 4, [[1, 1], [2, 1], [3, 1], [3, 2], [2, 3], [3, 3], [3, 4]]);
+  const CNT = 'Draw all the lines of symmetry. Write how many. lines';
+  const CASES = [
+    // the fold: Yes / No (g4 Check, Nouf's scalene right triangle, the rectangle's diagonal, the slanted line, Talal)
+    ['Is the dashed line a line of symmetry?', 'Yes', SY('square'), { kind: 'yn', n: 3, last: 'They match. It is a line of symmetry: Yes.', eq: ['Yes'] }],
+    ['Nouf drew a line in the middle. Is it a line of symmetry? Circle Yes or No. YesNo', 'Answer: No', SY('right triangle'), { kind: 'yn', n: 3, last: 'Not a match: No.', eq: ['No'] }],
+    ['Is the dashed line a line of symmetry? Circle Yes or No. YesNo', 'Answer: No. A diagonal of a rectangle is not a line of symmetry: the halves do not match when we fold.', SY('rectangle', 'diagonal'), { kind: 'yn', n: 3, last: 'a corner sticks out and a gap shows. Not a match: No.', eq: ['No'] }],
+    ['Is the dashed line a line of symmetry? Circle Yes or No. YesNo', 'Answer: No', SY('right triangle', 'slant'), { kind: 'yn', n: 3, last: 'Not a match: No.', eq: ['No'] }],
+    ['Talal says: “The line cuts the shape into 2 equal parts, so it is a line of symmetry.” Explain why Talal is wrong. When I fold, the 2 parts do not .', 'Answer: match', SY('parallelogram'), { kind: 'yn', n: 3, last: 'The 2 parts do not match.', eq: ['match'] }],
+    ['Does this triangle have a vertical line of symmetry? Circle Yes or No.', 'Yes', SY('triangle'), { kind: 'yn', n: 3, last: 'It is a line of symmetry: Yes.', eq: ['Yes'] }],
+    // count the lines (the required table: square 4, rectangle 2, pentagon 5, hexagon 6, kite 1, trapezoid 1, parallelogram 0, equilateral 3)
+    [CNT, 'Answer: 2 (1 vertical, 1 horizontal)', SY('rectangle'), { kind: 'count', n: 4, last: 'Fold corner to corner: corners stick out. In all, 2 lines.', eq: ['2'] }],
+    [CNT, 'Answer: 4', SY('square'), { kind: 'count', n: 4, last: 'Fold corner to corner: 2 ways match. In all, 4 lines.', eq: ['4'] }],
+    ['How many lines of symmetry does this pentagon have? Circle one. a) 1b) 2c) 4d) 5', 'Answer: d) 5', SY('pentagon'), { kind: 'count', n: 2, last: '5 lines.', eq: ['5'] }],
+    [CNT, 'Answer: 6', SY('hexagon'), { kind: 'count', n: 3, last: '6 lines.', eq: ['6'] }],
+    ['How many lines of symmetry does a kite have?', '1', SY('kite'), { kind: 'count', n: 3, last: '1 line.', eq: ['1'] }],
+    ['How many lines of symmetry does this trapezoid have?', '1', SY('trapezoid'), { kind: 'count', n: 3, last: '1 line.', eq: ['1'] }],
+    ['How many lines of symmetry does a parallelogram have?', '0', SY('parallelogram'), { kind: 'count', last: '0 lines.', eq: ['0'] }],
+    ['How many lines of symmetry does an equilateral triangle have?', '3', SY('equilateral'), { kind: 'count', last: '3 lines.', eq: ['3'] }],
+    ['How many lines of symmetry does a circle have?', 'so many', SY('circle'), { kind: 'count', n: 3, last: 'A circle has so many lines.', eq: ['so many'] }],
+    ['How many lines of symmetry does a circle have?', 'infinitely many', SY('circle'), { kind: 'count', n: 3, last: 'A circle has infinitely many lines.', eq: ['infinitely many'] }],
+    // draw the line
+    ['Draw the line of symmetry.', 'Answer: 1 vertical line from the top vertex.', SY('triangle'), { kind: 'draw', n: 3, last: 'Draw the line: up-down, from the top corner down.', eq: ['up-down'] }],
+    // sort the shapes: has a line, more than 1, a line on each
+    ['Circle the shapes that have a line of symmetry. ABCDE', 'Answer: B, C and E', SH('right triangle', 'rectangle', 'arrow', 'parallelogram', 'octagon'), { kind: 'sort', n: 3, last: 'B, C and E have a line of symmetry.', eq: ['B, C and E'] }],
+    ['Circle all the shapes with more than 1 line of symmetry. ABCD', 'Answer: B and D', SH('kite', 'square', 'arrow', 'hexagon'), { kind: 'sort', n: 3, last: 'B and D have more than 1.', eq: ['B and D'] }],
+    ['Draw a line of symmetry on each shape. ABCD', 'Answer: A: any line through the center. B: vertical. C: any of 8 lines. D: vertical or horizontal.', SH('circle', 'trapezoid', 'octagon', 'rhombus'), { kind: 'sort', n: 3, last: 'A line on each shape.', eq: ['✓'] }],
+    // the grid: copy the half, counting from the line (vertical, horizontal, diagonal), a shape's name
+    ['Shade squares to make the shape symmetrical.', 'Answer: The mirror image on the right: each shaded square has a partner the same number of squares from the line (7 squares shaded).', G11, { kind: 'grid', n: 4, last: '3 from the line, so 3 on the other side. 7 squares copied.', eq: ['7'] }],
+    ['Shade squares to make the pattern symmetrical.', 'Answer: The mirror image below the line: rows 5, 4, 4 and 3 (4 more squares).', GR(6, 6, 'h', 3, [[1, 0], [3, 2], [4, 1], [2, 1]]), { kind: 'grid', n: 4, last: '4 squares copied.', eq: ['4'] }],
+    ['The mirror line is diagonal. Shade squares to make the pattern symmetrical.', 'Answer: Swap across the diagonal: (0, 2), (1, 3), (1, 5), (3, 4). Count squares across to the line, then the same down.', { k: 'symmetry', grid: { cols: 6, rows: 6 }, line: 'd', cells: [[3, 1], [2, 0], [5, 1], [4, 3]] }, { kind: 'grid', n: 4, last: '4 across to the line, so 4 down from the line. 4 squares copied.', eq: ['4'] }],
+    ['Shade squares to make the pattern symmetrical.', 'Answer: (4, 1), (6, 2), (5, 3) counted from the left, top row 0: the same distance on the right of the line.', GR(8, 5, 'v', 4, [[3, 1], [1, 2], [2, 3]]), { kind: 'grid', n: 4, last: '3 squares copied.', eq: ['3'] }],
+    ['Complete the shape. Count the squares.', 'Answer: the mirror on the right: vertices 1 and 2 squares right of the line; a T shape', GR(6, 6, 'v', 3, [[1, 1], [2, 1], [1, 2], [2, 2], [2, 3], [2, 4]]), { kind: 'grid', n: 3, last: 'It makes a T shape.', eq: ['T shape'] }],
+    ['Complete the shape.', 'Answer: the mirror on the right: an I shape', GR(6, 6, 'v', 3, [[1, 1], [2, 1], [2, 2], [2, 3], [1, 4], [2, 4]]), { kind: 'grid', n: 3, last: 'It makes an I shape.', eq: ['I shape'] }],
+    // no plan: not a symmetry question, or the plan would not land on the problem's own answer
+    ['How many sides does a hexagon have?', '', SY('hexagon'), null],
+    ['Which line is vertical? Circle. ABC', '', SY('rectangle'), null],
+    ['Nouf drew a line in the middle. Is it a line of symmetry? Circle Yes or No.', 'Yes', SY('right triangle'), null],
+    ['Is the dashed line a line of symmetry?', 'Yes', SY('rectangle', 'diagonal'), null],
+    [CNT, 'Answer: 4', SY('rectangle'), null],
+    [CNT, 'Answer: 1', SY('right triangle'), null],
+    ['Circle the shapes that have a line of symmetry. ABCDE', 'Answer: A and D', SH('right triangle', 'rectangle', 'arrow', 'parallelogram', 'octagon'), null],
+    ['Shade squares to make the shape symmetrical.', 'Answer: 5 squares shaded.', G11, null],
+    ['Draw a picture of a butterfly.', '', SY('square'), null],
+  ];
+  for (const [text, answer, cfg, want] of CASES) {
+    const r = await p.evaluate(([text, answer, cfg]) => {
+      const TK = window.AwsajTK, d = TK.defs.symmetry, P = { text, ex: TK.probExpr(text), ans: (answer.match(/\d+/g) || []).map(Number), gives: [], answer };
+      const S0 = d.init(cfg, {}); S0.col = {}; S0.ink = [];
+      const c = { start: JSON.stringify(S0), s: S0, mode: 'show' }, plan = d.demo(c, P); if (!plan) return { plan: null };
+      const S = JSON.parse(JSON.stringify(S0)), pics = [];
+      plan.steps.forEach(st => { st.run && st.run(S); pics.push(JSON.parse(JSON.stringify(S.dm || null))); });
+      const txt = h => { const e = document.createElement('div'); e.innerHTML = h; return e.textContent.replace(/\s+/g, ' ').trim(); };
+      const says = plan.steps.map(st => txt(st.say)), L = pics[pics.length - 1];
+      const eqA = on => { const e = document.createElement('div'); e.innerHTML = plan.eq(on); return [...e.querySelectorAll('.eq-a')].map(x => x.textContent); };
+      const echo = (() => { const e = document.createElement('div'); e.innerHTML = plan.steps[plan.steps.length - 1].say; const x = e.querySelector('.dm-echo'); return x ? x.textContent.replace(/^\s*Class echo\s*/, '').trim() : ''; })();
+      // nothing gives the answer away before its step: no readout, no tick, no blue answer in the words
+      const early = pics.slice(0, -1).some(V => V.ro != null || V.done || V.res === 'match' && V.look !== 'one' || V.ring) || plan.steps.slice(0, -1).some(st => /dm-a/.test(st.say));
+      return { plan: true, kind: plan.kind, n: says.length, says, last: says[says.length - 1], eq0: eqA(false), eq1: eqA(true), early, echo,
+        rhyme: false, dots: says.some(x => /\.\./.test(x)), anim: plan.steps.slice(1).every(st => typeof st.anim === 'function'), roLast: L.ro != null };
+    }, [text, answer, cfg]);
+    const tag = `symmetry "${text.slice(0, 40)}" (${cfg.shape || (cfg.shapes || []).join('/') || (cfg.grid ? cfg.grid.cols + 'x' + cfg.grid.rows + ' ' + cfg.line : '')}${cfg.line && cfg.shape ? ' ' + cfg.line : ''}, "${answer.slice(0, 20)}")`;
+    if (!want) { ok(!r.plan, `${tag}: no Show me plan`); continue; }
+    ok(r.plan, `${tag}: Show me has a plan`); if (!r.plan) continue;
+    ok(r.kind === want.kind, `${tag}: ${want.kind} (${r.kind})`);
+    if (want.n) ok(r.n === want.n, `${tag}: ${want.n} steps (${r.n}: ${r.says.join(' / ').slice(0, 260)})`);
+    ok(r.last.includes(want.last) && /Why\?/.test(r.last) && /Class echo/.test(r.last), `${tag}: the last step says "${want.last}" with Why and Class echo ("${r.last}")`);
+    ok(r.echo && r.echo.split(/[.!?]/).every(ch => ch.trim().split(/\s+/).filter(Boolean).length <= 7), `${tag}: the Class echo is plain, at most 7 words a chunk ("${r.echo}")`);
+    ok(!r.dots, `${tag}: no double full stops`);
+    ok(!r.eq0.length && JSON.stringify(r.eq1) === JSON.stringify(want.eq), `${tag}: the strip's answer boxes are empty, then ${JSON.stringify(want.eq)} in blue (${JSON.stringify(r.eq0)} -> ${JSON.stringify(r.eq1)})`);
+    ok(!r.early && r.roLast, `${tag}: the answer shows only at the last step`);
+    ok(r.anim, `${tag}: each step after the first animates from the step before`);
+  }
+  // Try it on the live tool
+  const cfgP = async (cfg, P) => p.evaluate(async ([C, cfg, P]) => {
+    const c = eval(C)('symmetry'), d = c.def, sleep = ms => new Promise(r => setTimeout(r, ms));
+    const S = d.init(cfg, c); S.col = {}; S.ink = []; Object.keys(c.s).forEach(k => delete c.s[k]); Object.assign(c.s, S);
+    c.start = JSON.stringify(c.s); c.dplan = d.demo(c, P); c.stp = null; c.mode = 'try'; c.draw(); await sleep(80);
+    window.__syMsgs = []; if (!c.__t0) { c.__t0 = c.toast; c.toast = m => { window.__syMsgs.push(m); c.__t0(m); }; }
+    return d.summary(c);
+  }, [C, cfg, P]);
+  const state = () => p.evaluate(([C]) => { const c = eval(C)('symmetry'), d = c.def; return Object.assign(d.summary(c), { card: [...c.v.box.querySelectorAll('svg text')].map(x => x.textContent).join(' '), msgs: (window.__syMsgs || []).slice(), picks: [...c.root.querySelectorAll('[data-ck="pick"] button[data-cv]')].map(x => x.dataset.cv) }); }, [C]);
+  const tapSel = sel => p.evaluate(async ([C, sel]) => { const c = eval(C)('symmetry'), el = c.v.box.querySelector(sel); if (el) c.def.tap(c, el, el.getBoundingClientRect()); await new Promise(r => setTimeout(r, 80)); return !!el; }, [C, sel]);
+  const pick = v => p.evaluate(async ([C, v]) => { const c = eval(C)('symmetry'); const bt = [...c.root.querySelectorAll('[data-ck="pick"] button[data-cv]')].find(x => x.dataset.cv === String(v)); if (bt) bt.click(); await new Promise(r => setTimeout(r, 100)); return !!bt; }, [C, v]);
+  // a real tap (the mouse, through the tool's gestures): taps are not dead
+  const clickSel = async sel => { const r = await p.evaluate(([C, sel]) => { const el = eval(C)('symmetry').v.box.querySelector(sel); if (!el) return null; const b = el.getBoundingClientRect(); return [b.left + b.width / 2, b.top + b.height / 2]; }, [C, sel]); if (!r) return false; await p.mouse.click(r[0], r[1]); await p.waitForTimeout(150); return true; };
+  // the fold (yes / no): tap the dashed line, then pick
+  let s0 = await cfgP(SY('square'), { text: 'Is the dashed line a line of symmetry?', ans: [], gives: [], answer: 'Yes' });
+  const y0 = await state(); const yc = await clickSel('[data-ln="m"]'); const y1 = await state();
+  await pick('No'); const y2 = await state(); await pick('Yes'); const y3 = await state();
+  ok(s0.kind === 'yn' && y0.st === 1 && /Tap the dashed line/.test(y0.card) && !/Yes!/.test(y0.card), `symmetry Try it fold: step 1 asks to tap the dashed line, no answer shown (${y0.st}, "${y0.card.slice(0, 80)}")`);
+  ok(yc && y1.folded && y1.st === 2 && y1.picks.join() === 'Yes,No', `symmetry Try it fold: a real tap on the line folds it, step 2 picks Yes or No (${y1.folded}, ${y1.picks})`);
+  ok(!y2.done && y2.msgs.length > 0 && y3.done && /Yes!/.test(y3.card), `symmetry Try it fold: No gets a toast, Yes is right (${y2.msgs.join(' | ')} / ${y3.done})`);
+  // count the lines (rectangle): a corner-to-corner fold tints orange with the hint, the 2 folds that match turn green, then 2
+  s0 = await cfgP(SY('rectangle'), { text: CNT, ans: [2], gives: [], answer: 'Answer: 2 (1 vertical, 1 horizontal)' });
+  const ls = await p.evaluate(([C]) => { const c = eval(C)('symmetry'); return [...c.v.box.querySelectorAll('[data-ln]')].map(x => x.dataset.ln); }, [C]);
+  let l1 = null, found = 0;
+  for (const i of ls) { await tapSel(`[data-ln="${i}"]`); const st = await state(); if (st.tried.length && !l1) l1 = st; found = st.found.length; }
+  const l2 = await state(); await pick('3'); const l3 = await state(); await pick('2'); const l4 = await state();
+  ok(l1 && l1.hint === 'Fold in your head. Do the 2 sides meet?' && /Do the 2 sides meet\?/.test(l1.card), `symmetry Try it count: a fold that does not match tints orange and hints "Fold in your head. Do the 2 sides meet?" (${l1 && l1.hint})`);
+  ok(found === 2 && l2.st === 2 && l2.picks.includes('2'), `symmetry Try it count: the 2 folds that match turn green, then step 2 picks how many (${found}, ${l2.st}, ${l2.picks})`);
+  ok(!l3.done && l4.done && /Yes!/.test(l4.card), `symmetry Try it count: 3 is wrong, 2 is right (${l3.done} / ${l4.done})`);
+  // sort: A gets a hint, B, C and E are right
+  s0 = await cfgP(SH('right triangle', 'rectangle', 'arrow', 'parallelogram', 'octagon'), { text: 'Circle the shapes that have a line of symmetry. ABCDE', ans: [], gives: [], answer: 'Answer: B, C and E' });
+  await tapSel('[data-sh="0"]'); const o1 = await state();
+  for (const i of [1, 2, 4]) await tapSel(`[data-sh="${i}"]`); const o2 = await state();
+  ok(s0.kind === 'sort' && o1.bad.includes(0) && !!o1.hint && !o1.done && o2.done && /Yes!/.test(o2.card), `symmetry Try it sort: A gets a hint, B, C and E finish it (${o1.hint} / ${o2.done})`);
+  // the grid: a wrong square gets a dashed "?" and a hint counted from the line; the partners finish it (real taps)
+  s0 = await cfgP(G11, { text: 'Shade squares to make the shape symmetrical.', ans: [7], gives: [], answer: 'Answer: The mirror image on the right (7 squares shaded).' });
+  const g0 = await state(); await clickSel('[data-cell="6,4"]'); const g1 = await state();
+  const parts = await p.evaluate(([C]) => { const c = eval(C)('symmetry'), s = c.s; return s.cells.map(([x, y]) => `${2 * s.at - 1 - x},${y}`); }, [C]);
+  for (const k of parts) await clickSel(`[data-cell="${k}"]`); const g2 = await state();
+  ok(s0.kind === 'grid' && g0.st === 1 && /Tap squares to copy the left half right of the line/.test(g0.card), `symmetry Try it grid: step 1 of 3, copy the left half (${g0.st}, "${g0.card.slice(0, 90)}")`);
+  ok(g1.badCell === '6,4' && /^Count right from the line: 1(, \d)*\. Stop on \d\.$/.test(g1.hint) && g1.cells.length === 0, `symmetry Try it grid: a wrong square gets a dashed "?" and "${g1.hint}"`);
+  ok(g2.done && g2.cells.length === 7 && !g2.badCell && /Yes!/.test(g2.card), `symmetry Try it grid: the 7 partners finish it (${g2.cells.length}, ${g2.done})`);
+  // no plan: the free tool still folds (tap a line)
+  s0 = await cfgP(SY('hexagon'), { text: 'How many sides does a hexagon have?', ans: [6], gives: [], answer: '6' });
+  const f0 = await state(); await clickSel('[data-ln="0"]'); const f1 = await state();
+  ok(s0.free && f0.free && (f1.found.length + f1.tried.length) === 1, `symmetry no plan: the free tool, a tap on a line folds it (${f1.found.length + f1.tried.length})`);
+  ok(!p.errs.length, `symmetry plans and Try it: no console errors (${p.errs.join(' | ').slice(0, 200)})`);
+  await p.evaluate(([C]) => { const c = eval(C)('symmetry'); if (c.__t0) c.toast = c.__t0; c.dplan = null; c.reset(); }, [C]);
+  await ctx.close();
+  // the fold moves in Show me (Web Animations: the half lifts over the line); with reduced motion nothing moves
+  for (const rm of [false, true]) {
+    const o = await open(b, { rm }); await tool(o.p, 'symmetry');
+    const a = await o.p.evaluate(async ([C]) => {
+      const c = eval(C)('symmetry'), d = c.def, sleep = ms => new Promise(r => setTimeout(r, ms));
+      const S = d.init({ k: 'symmetry', shape: 'right triangle', line: 'vertical' }, c); S.col = {}; S.ink = []; Object.keys(c.s).forEach(k => delete c.s[k]); Object.assign(c.s, S);
+      c.start = JSON.stringify(c.s); c.dplan = d.demo(c, { text: 'Nouf drew a line in the middle. Is it a line of symmetry? Circle Yes or No.', ans: [], gives: [], answer: 'No' }); c.stp = null; c.mode = 'try'; c.draw(); await sleep(60);
+      const sw = c.v.mrow.querySelector('[data-mode="show"]'); if (sw) sw.click(); await sleep(120);
+      const nx = () => c.v.dm.querySelector('[data-dm="next"]');
+      if (nx()) nx().click(); await sleep(200);
+      const run = () => document.getAnimations().filter(x => x.playState === 'running');
+      const fl = c.v.box.querySelector('[data-fold] .sy-fl');
+      const mid = { anims: run().length, flap: !!(fl && fl.getAnimations().length), fold: !!c.v.box.querySelector('[data-fold]') };
+      await sleep(2600);
+      if (nx()) nx().click(); await sleep(250);
+      const land = { anims: run().length, res: !!c.s.all };
+      await sleep(3200);
+      const fin = { anims: run().length };
+      return { sw: !!sw, mid, land, fin };
+    }, [C]);
+    const tag = `symmetry Show me${rm ? ' (reduced motion)' : ''}`;
+    if (!rm) {
+      ok(a.sw && a.mid.anims > 0 && a.mid.flap && a.mid.fold, `${tag}: the half lifts over the line (${JSON.stringify(a.mid)})`);
+      ok(a.land.anims > 0 && a.land.res, `${tag}: then lands, the gap and the corner show (${JSON.stringify(a.land)})`);
+      ok(a.fin.anims === 0, `${tag}: then it rests (${JSON.stringify(a.fin)})`);
+    } else ok(a.sw && a.mid.anims === 0 && a.mid.fold && a.land.anims === 0 && a.land.res, `${tag}: nothing moves, each step shows at once (${JSON.stringify(a.mid)} ${JSON.stringify(a.land)})`);
+    ok(!o.p.errs.length, `${tag}: no console errors (${o.p.errs.join(' | ').slice(0, 200)})`);
+    await o.ctx.close();
+  }
+}
+
 // ---------------------------------------------------------------- screenshots for Tim (1366 x 768, normal and A+ x2)
 async function shots(b) {
   if (!SHOTS) return;
@@ -1438,7 +1603,7 @@ async function shots(b) {
 (async () => {
   const t0 = Date.now();
   const b = await chromium.launch();
-  try { await frame(b); await load(b); await steps(b); await clearBtn(b); await bundlesDemo(b); await cubeDemo(b); await stickDemo(b); await barBuilderDemo(b); await compareDemo(b); await mixedFracDemo(b); await timelineDemo(b); await topviewDemo(b); await thermometerDemo(b); await shots(b); } finally { await b.close(); }
+  try { await frame(b); await load(b); await steps(b); await clearBtn(b); await bundlesDemo(b); await cubeDemo(b); await stickDemo(b); await barBuilderDemo(b); await compareDemo(b); await mixedFracDemo(b); await timelineDemo(b); await topviewDemo(b); await thermometerDemo(b); await symmetryDemo(b); await shots(b); } finally { await b.close(); }
   console.log(`\n${passes} passed, ${fails} failed (${Math.round((Date.now() - t0) / 1000)} s)`);
   if (fails) { console.log(failList.map(x => ' - ' + x).join('\n')); process.exit(1); }
 })();
