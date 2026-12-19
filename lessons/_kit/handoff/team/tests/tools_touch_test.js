@@ -1103,6 +1103,165 @@ async function timelineDemo(b) {
   }
 }
 
+// ---------------------------------------------------------------- 16. Side and top view: Show me plans, Try it, the walk animated
+async function topviewDemo(b) {
+  if (!KEYS.includes('topview')) return;
+  console.log('16. Side and top view Show me plans (position words, in front / behind, maps, side vs top, plan vs model), Try it, the walk animated');
+  const { ctx, p } = await open(b); await tool(p, 'topview');
+  const T = (items, cols, rows, o = {}) => Object.assign({ k: 'topview', items, cols, rows, view: 'side' }, o);
+  const FARM = [[0, 1, 'fence'], [1, 1, 'hay'], [3, 2, 'tree'], [3, 1, 'cow'], [0, 1, 'sheep'], [1, 1, 'hen'], [2, 0, 'dog']];
+  const MAP = [[1, 4, 'parking lot'], [3, 4, 'garden'], [0, 3, 'road'], [3, 3, 'road'], [1, 2, 'school'], [2, 2, 'playground'], [2, 0, 'soccer field']];
+  const SHOP = T([[0, 2, 'house'], [2, 0, 'shop'], [4, 2, 'palms'], [6, 0, 'school']], 7, 3, { view: 'both', route: [[0, 1], [1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1]] });
+  // [text, hidden answer, set-up, want: { kind, look, n, word (the picture's word), last (the sentence), eq } or null (no plan)]
+  const CASES = [
+    // the three audit bugs: Show me used a word the problem does not (the grid said "in front of")
+    ['Circle the ball under the table.', '', T([[1, 1, 'table'], [1, 0, 'ball']], 3, 2, { words: true }), { kind: 'pos', look: 'A', n: 3, word: 'under', last: 'The ball is under the table.', eq: 'under' }],
+    ['Circle the cat under the table.', '', T([[1, 1, 'table'], [1, 1, 'cat']], 3, 3, { words: true }), { kind: 'pos', look: 'A', n: 3, word: 'under', last: 'The cat is under the table.', eq: 'under' }],
+    ['I DoVisualize from different positions Find the bird. Explain: can Sara see it? Ali seesSara sees', "Ali: The bird is next to the tree. Sara: I can't see the bird.", T([[1, 1, 'tree'], [1, 0, 'bird']], 3, 3, { from: 'front', words: true }), { kind: 'pos', look: 'A', n: 3, word: 'next to', last: 'The bird is next to the tree.', eq: 'next to' }],
+    ['Circle the tree next to the house.', '', T([[1, 1, 'house'], [2, 1, 'tree'], [0, 0, 'tree']], 3, 2, { words: true }), { kind: 'pos', look: 'A', n: 3, word: 'next to', last: 'The tree is next to the house.', eq: 'next to' }],
+    // the problem's own words: "inside", "on top of"
+    ['Show the sheep inside the fence.', '', T(FARM, 4, 3, { copy: true, words: true }), { kind: 'pos', look: 'A', n: 3, word: 'in', wd: 'inside', last: 'The sheep is inside the fence.', eq: 'inside' }],
+    ['Show the hen on top of the hay.', '', T(FARM, 4, 3, { copy: true, words: true }), { kind: 'pos', look: 'A', n: 3, word: 'on', wd: 'on top of', last: 'The hen is on top of the hay.', eq: 'on top of' }],
+    // B: in front of / behind, with the eye
+    ['Circle the teddy in front of the log.', '', T([[1, 1, 'log'], [1, 0, 'teddy']], 3, 3, { from: 'front', words: true }), { kind: 'pos', look: 'B', n: 3, word: 'in front of', last: 'The teddy is in front of the log.', eq: 'in front of', eye: true }],
+    ['Circle the cat behind the tree.', '', T([[1, 1, 'tree'], [1, 2, 'cat']], 3, 3, { words: true }), { kind: 'pos', look: 'B', n: 3, word: 'behind', last: 'The cat is behind the tree.', eq: 'behind', eye: true }],
+    // C: a route and a map from above
+    ['Start at the house. Find what you pass first.', '', SHOP, { kind: 'route', n: 3, last: 'The first place is the shop.', eq: 'shop', walk: true }],
+    ["Show the trees, ducks, wolf, then Grandma's house.", '', T([[0, 0, 'house'], [2, 0, 'forest'], [4, 0, 'ducks'], [6, 0, 'wolf'], [8, 0, 'Grandma']], 9, 1, { view: 'both', route: [[0, 0], [8, 0]] }), { kind: 'route', n: 5, last: "Stop at Grandma's house.", eq: 'Grandma', walk: true }],
+    ['Circle the place next to the parking lot, at its side.', '', T(MAP, 4, 5, { view: 'both', words: true }), { kind: 'map', n: 3, last: 'The garden is next to the parking lot.', eq: 'garden' }],
+    // D: from the side and from above
+    ['A bird looks down. Circle the table seen from above.', '', T([[1, 1, 'table'], [1, 1, 'plate'], [2, 1, 'plate']], 3, 3, { view: 'both' }), { kind: 'views', n: 2, last: 'We cannot see the legs.', eq: 'The table from above' }],
+    ['Match each thing to its top view.', '', T([[0, 0, 'box'], [1, 0, 'ball']], 2, 1, { view: 'both' }), { kind: 'views', n: 3, last: 'From above, the ball is a circle.', eq: 'circle' }],
+    // E: plan and model
+    ['Compare the farms. Explain: same or different?', 'Different: the cow is next to the tree, not under the tree.', T(FARM, 4, 3, { copy: true, words: true }), { kind: 'copy', n: 3, last: 'The cow is in a different place. They are not the same.', eq: 'No' }],
+    ['Compare the scenes: same or different?', 'Same: the tree, the house, the girl and the cat. Different: the car is next to the tree, not in front of the house.', T([[0, 1, 'girl'], [1, 1, 'house'], [2, 1, 'tree'], [2, 2, 'cat'], [1, 0, 'car']], 3, 3, { copy: true, words: true }), { kind: 'copy', n: 3, last: 'The car is in a different place.', eq: 'No' }],
+    ['Show the same tower.', '', T([[1, 0, 'red cube'], [1, 0, 'blue cube'], [1, 0, 'yellow cube']], 3, 3, { copy: true, words: true }), { kind: 'copy', n: 3, last: 'Put the yellow cube on top.', eq: 'yellow' }],
+    // no plan: the problem gives no place word Show me can trust, or its points of view disagree
+    ['Find things on the map.', '', T(MAP, 4, 5, { view: 'both' }), null],
+    ['Find the giraffe. Explain where it is.', '', T([[1, 1, 'log'], [1, 0, 'giraffe']], 3, 3, { from: 'front', words: true }), null],
+    ['Find the camel. Explain what Ali and Sara see.', 'Ali: The camel is in front of the log. Sara: The camel is behind the log.', T([[1, 1, 'log'], [1, 0, 'camel']], 3, 3, { from: 'front', words: true }), null],
+    ['Show the same scene.', '', T(FARM, 4, 3, { copy: true, words: true }), null],
+    // what moved is never a guess: no answer naming it, no plan
+    ['Compare the 2 farms. Circle what is different.', '', T(FARM, 4, 3, { copy: true, words: true }), null],
+  ];
+  for (const [text, answer, cfg, want] of CASES) {
+    const r = await p.evaluate(([text, answer, cfg]) => {
+      const TK = window.AwsajTK, d = TK.defs.topview, P = { text, ex: TK.probExpr(text), ans: [], gives: [], answer };
+      const S0 = d.init(cfg, {}); S0.col = {}; S0.ink = [];
+      const c = { start: JSON.stringify(S0), s: S0, mode: 'show' }, plan = d.demo(c, P); if (!plan) return { plan: null };
+      const S = JSON.parse(JSON.stringify(S0)), pics = [];
+      plan.steps.forEach(st => { st.run && st.run(S); pics.push(JSON.parse(JSON.stringify(S.dm || null))); });
+      const txt = h => { const e = document.createElement('div'); e.innerHTML = h; return e.textContent.replace(/\s+/g, ' ').trim(); };
+      const says = plan.steps.map(st => txt(st.say)), L = pics[pics.length - 1], F = pics[0];
+      return { plan: true, kind: plan.kind, look: plan.look, n: says.length, says, last: says[says.length - 1], eq0: txt(plan.eq(false)), eq1: txt(plan.eq(true)),
+        w: L.w || null, wd: L.wd || null, eye: !!L.eye, sel0: F.sel || null, show0: F.show || null, walk: pics.some(V => V.o && V.o.walk != null) && L.o && L.o.walk > 0,
+        dots: says.some(x => /\.\./.test(x)), anim: plan.steps.slice(1).every(st => typeof st.anim === 'function'), contra: c._tv && c._tv.R ? c._tv.R.w : null };
+    }, [text, answer, cfg]);
+    const tag = `topview "${text.slice(0, 46)}"`;
+    if (!want) { ok(!r.plan, `${tag}: no Show me plan (the free tool)`); continue; }
+    ok(r.plan, `${tag}: Show me has a plan`); if (!r.plan) continue;
+    ok(r.kind === want.kind && (!want.look || r.look === want.look), `${tag}: ${want.kind}${want.look ? ', look ' + want.look : ''} (${r.kind}, ${r.look})`);
+    ok(r.n === want.n, `${tag}: ${want.n} steps (${r.n}: ${r.says.join(' / ').slice(0, 260)})`);
+    ok(r.last.includes(want.last) && /Why\?/.test(r.last) && /Class echo/.test(r.last), `${tag}: the last step says "${want.last}" with Why and Class echo ("${r.last}")`);
+    ok(!r.dots, `${tag}: no double full stops`);
+    ok(r.eq1.includes(want.eq) && (want.kind === 'views' || !r.eq0.includes(want.eq) || want.eq === 'The table from above'), `${tag}: the strip shows "${want.eq}" only at the end ("${r.eq0}" -> "${r.eq1}")`);
+    if (want.word) {
+      ok(r.w === want.word && (r.wd || r.w) === (want.wd || want.word), `${tag}: the picture shows the problem's word "${want.wd || want.word}" (${r.w} / ${r.wd})`);
+      // never contradict the problem: no other place word in any step
+      const other = ['under', 'on top', 'next to', 'in front of', 'behind', 'inside'].filter(x => !(want.wd || want.word).includes(x) && !(want.word === 'in' && x === 'inside'));
+      ok(!r.says.some(x => other.some(o => new RegExp(`\\bis ${o}\\b`).test(x))), `${tag}: no step says another place word (${r.says.join(' / ').slice(0, 200)})`);
+      ok(r.show0 === 'y' || r.sel0 == null, `${tag}: the first step shows only the ${'Y'} thing, no word picked yet`);
+    }
+    if (want.eye) ok(r.eye, `${tag}: the eye shows where we look from`);
+    if (want.walk) ok(r.walk, `${tag}: the walker moves along the route`);
+    ok(r.anim, `${tag}: each step after the first animates from the step before`);
+  }
+  // Try it on the live tool: drag the ball to the drop zones (wrong -> a gentle toast), then pick the sentence; a map tap
+  const t = await p.evaluate(async ([C, T1, T2]) => {
+    const c = eval(C)('topview'), d = c.def, sleep = ms => new Promise(r => setTimeout(r, ms)), out = {}, msgs = [];
+    const t0 = c.toast; c.toast = m => { msgs.push(m); t0(m); };
+    const set = (cfg, P) => { const S = d.init(cfg, c); S.col = {}; S.ink = []; Object.keys(c.s).forEach(k => delete c.s[k]); Object.assign(c.s, S); c.start = JSON.stringify(c.s); c.dplan = d.demo(c, P); c.stp = null; c.mode = 'try'; c.draw(); };
+    const card = () => [...c.v.box.querySelectorAll('svg text')].map(x => x.textContent).join(' ');
+    const tapEl = async el => { if (el) d.tap(c, el, el.getBoundingClientRect()); await sleep(60); return !!el; };
+    set(T1, { text: 'Circle the ball under the table.', ans: [], gives: [], answer: '' }); await sleep(60);
+    const zones = [...c.v.box.querySelectorAll('[data-zone]')].map(z => z.dataset.zone);
+    out.s1 = [c.s.tr.st, /Step 1 of 2/.test(card()), zones.join(','), !!c.v.box.querySelector('[data-drag]'), !c.v.box.querySelector('[data-chip]'), (d.tryTarget(c) || { dataset: {} }).dataset.zone];
+    let n0 = msgs.length; await tapEl(c.v.box.querySelector('[data-zone="on"]'));
+    out.w1 = [c.s.tr.st, msgs.length > n0 ? msgs[msgs.length - 1] : ''];
+    // a real drag (the mouse, below): the ball follows the finger, drops on "under"
+    const dr = c.v.box.querySelector('[data-drag]'), zr = c.v.box.querySelector('[data-zone="under"]');
+    if (dr && zr) { const a = dr.getBoundingClientRect(), z = zr.getBoundingClientRect(); out.drag = [a.left + a.width / 2, a.top + a.height / 2, z.left + z.width / 2, z.top + z.height / 2]; }
+    c.toast = t0; window.__tvMsgs = msgs;
+    return out;
+  }, [C, T([[1, 1, 'table'], [1, 0, 'ball']], 3, 2, { words: true }), SHOP]);
+  let moved = false;
+  if (t.drag) {
+    const [x0, y0, x1, y1] = t.drag; await p.mouse.move(x0, y0); await p.mouse.down();
+    for (let i = 1; i <= 10; i++) { await p.mouse.move(x0 + (x1 - x0) * i / 10, y0 + (y1 - y0) * i / 10); if (i === 5) moved = await p.evaluate(() => { const e = document.querySelector('[data-tool="topview"] [data-drag], [data-drag]'); return !!(e && /translate/.test((e.getAttribute('transform') || '') + (e.style.transform || ''))); }); }
+    await p.mouse.up(); await p.waitForTimeout(150);
+  }
+  Object.assign(t, await p.evaluate(async ([C, T1, T2, moved]) => {
+    const c = eval(C)('topview'), d = c.def, sleep = ms => new Promise(r => setTimeout(r, ms)), out = {}, msgs = window.__tvMsgs || [];
+    const t0 = c.toast; c.toast = m => { msgs.push(m); t0(m); };
+    const set = (cfg, P) => { const S = d.init(cfg, c); S.col = {}; S.ink = []; Object.keys(c.s).forEach(k => delete c.s[k]); Object.assign(c.s, S); c.start = JSON.stringify(c.s); c.dplan = d.demo(c, P); c.stp = null; c.mode = 'try'; c.draw(); };
+    const card = () => [...c.v.box.querySelectorAll('svg text')].map(x => x.textContent).join(' ');
+    const tapEl = async el => { if (el) d.tap(c, el, el.getBoundingClientRect()); await sleep(60); return !!el; };
+    let n0;
+    out.dropped = c.s.tr.st === 2;
+    if (c.s.tr.st === 1) await tapEl(d.tryTarget(c));
+    out.s2 = [c.s.tr.st, /Step 2 of 2/.test(card()), c.v.box.querySelectorAll('[data-chip]').length, (d.tryTarget(c) || { dataset: {} }).dataset.chip, moved, out.dropped];
+    n0 = msgs.length; await tapEl(c.v.box.querySelector('[data-chip="on"]')); out.w2 = [c.s.tr.done, msgs.length > n0];
+    await tapEl(c.v.box.querySelector('[data-chip="under"]'));
+    out.s3 = [c.s.tr.done, /Yes!/.test(card()), d.shows(c).includes('under'), c.v.mrow.textContent.includes('under')];
+    // a route: tap the place you pass first
+    set(T2, { text: 'Start at the house. Find what you pass first.', ans: [], gives: [], answer: '' }); await sleep(60);
+    out.r1 = [d.summary(c).tryKind, /Tap the place you pass first/.test(card()), (d.tryTarget(c) || { dataset: {} }).dataset.it];
+    n0 = msgs.length; await tapEl(c.v.box.querySelector('[data-it="3"]')); out.r2 = [c.s.tr.done, msgs.length > n0];
+    await tapEl(d.tryTarget(c)); out.r3 = [c.s.tr.done, /Yes!/.test(card())];
+    // no plan: the free tool
+    set(T1, { text: 'Find the ball. Talk about it.', ans: [], gives: [], answer: '' }); await sleep(60);
+    out.free = [!c.dplan, d.summary(c).tryKind];
+    c.toast = t0; c.dplan = null; c.reset(); await sleep(60);
+    return out;
+  }, [C, T([[1, 1, 'table'], [1, 0, 'ball']], 3, 2, { words: true }), SHOP, moved]));
+  ok(t.s1[0] === 1 && t.s1[1] && t.s1[2].split(',').includes('under') && t.s1[2].split(',').length >= 2 && t.s1[3] && t.s1[4] && t.s1[5] === 'under', `topview Try it: step 1 card, dashed drop zones (${t.s1[2]}), the ball to drag, no word chips yet, the target "under" (${t.s1.join(', ')})`);
+  ok(t.w1[0] === 1 && /Look again/.test(t.w1[1]), `topview Try it: a drop on "on" stays on step 1 with a gentle toast (${t.w1.join(' | ')})`);
+  ok(t.s2[0] === 2 && t.s2[1] && t.s2[2] >= 3 && t.s2[3] === 'under', `topview Try it: the ball dropped under the table goes to step 2, the sentence chips (${t.s2.join(', ')})`);
+  ok(t.s2[4] && t.s2[5], `topview Try it: the ball follows the finger while it is dragged, and a drop on "under" counts (${t.s2.slice(4).join(', ')})`);
+  ok(!t.w2[0] && t.w2[1], `topview Try it: the chip "on" gets a toast, not done (${t.w2.join(', ')})`);
+  ok(t.s3.every(Boolean), `topview Try it: "under" is right: "Yes!", the word in the strip (${t.s3.join(', ')})`);
+  ok(t.r1[0] === 'tap' && t.r1[1] && t.r1[2] === '1' && !t.r2[0] && t.r2[1] && t.r3.every(Boolean), `topview Try it route: tap the shop (a wrong tap gets a toast) (${[t.r1, t.r2, t.r3].join(' / ')})`);
+  ok(t.free[0] && t.free[1] === 'free', `topview no plan: the free tool (${t.free.join(', ')})`);
+  ok(!p.errs.length, `topview plans: no console errors (${p.errs.join(' | ').slice(0, 200)})`);
+  await ctx.close();
+  // the walker walks in Show me (Web Animations); things glide and fade in; with reduced motion nothing moves
+  for (const rm of [false, true]) {
+    const o = await open(b, { rm }); await tool(o.p, 'topview');
+    const a = await o.p.evaluate(async ([C, cfg]) => {
+      const c = eval(C)('topview'), d = c.def, sleep = ms => new Promise(r => setTimeout(r, ms));
+      const S = d.init(cfg, c); S.col = {}; S.ink = []; Object.keys(c.s).forEach(k => delete c.s[k]); Object.assign(c.s, S);
+      c.start = JSON.stringify(c.s); c.dplan = d.demo(c, { text: 'Start at the house. Find what you pass first.', ans: [], gives: [], answer: '' }); c.stp = null; c.mode = 'try'; c.draw(); await sleep(60);
+      const sw = c.v.mrow.querySelector('[data-mode="show"]'); if (sw) sw.click(); await sleep(120);
+      const nx = () => c.v.dm.querySelector('[data-dm="next"]');
+      if (nx()) nx().click(); await sleep(300);
+      const wk = c.v.box.querySelector('[data-id="walker"]');
+      const mid = { anims: document.getAnimations().filter(x => x.playState === 'running').length, walker: !!wk, walking: !!(wk && wk.getAnimations().some(x => x.playState === 'running')) };
+      await sleep(2600);
+      const fin = { anims: document.getAnimations().filter(x => x.playState === 'running').length };
+      if (nx()) nx().click(); await sleep(120);
+      const all = { anims: document.getAnimations().filter(x => x.playState === 'running').length, last: !!c.s.all || !nx() };
+      return { sw: !!sw, mid, fin, all };
+    }, [C, SHOP]);
+    const tag = `topview Show me${rm ? ' (reduced motion)' : ''}`;
+    if (!rm) {
+      ok(a.sw && a.mid.walker && a.mid.walking, `${tag}: the walker walks along the road (${JSON.stringify(a.mid)})`);
+      ok(a.fin.anims === 0, `${tag}: then it rests (${JSON.stringify(a.fin)})`);
+    } else ok(a.sw && a.mid.anims === 0 && !a.mid.walking && a.all.anims === 0, `${tag}: nothing moves, each step shows at once (${JSON.stringify([a.mid, a.all])})`);
+    ok(!o.p.errs.length, `${tag}: no console errors (${o.p.errs.join(' | ').slice(0, 200)})`);
+    await o.ctx.close();
+  }
+}
+
 // ---------------------------------------------------------------- screenshots for Tim (1366 x 768, normal and A+ x2)
 async function shots(b) {
   if (!SHOTS) return;
@@ -1126,7 +1285,7 @@ async function shots(b) {
 (async () => {
   const t0 = Date.now();
   const b = await chromium.launch();
-  try { await frame(b); await load(b); await steps(b); await clearBtn(b); await bundlesDemo(b); await cubeDemo(b); await stickDemo(b); await barBuilderDemo(b); await compareDemo(b); await mixedFracDemo(b); await timelineDemo(b); await shots(b); } finally { await b.close(); }
+  try { await frame(b); await load(b); await steps(b); await clearBtn(b); await bundlesDemo(b); await cubeDemo(b); await stickDemo(b); await barBuilderDemo(b); await compareDemo(b); await mixedFracDemo(b); await timelineDemo(b); await topviewDemo(b); await shots(b); } finally { await b.close(); }
   console.log(`\n${passes} passed, ${fails} failed (${Math.round((Date.now() - t0) / 1000)} s)`);
   if (fails) { console.log(failList.map(x => ' - ' + x).join('\n')); process.exit(1); }
 })();
