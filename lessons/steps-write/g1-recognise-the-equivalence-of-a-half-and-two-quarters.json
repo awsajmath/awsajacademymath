@@ -42,7 +42,7 @@
    "Check: the 2 bars are the same length.",
    "Top bar: 1 of 2 parts is shaded: 1 half.",
    "Bottom bar: count the shaded fourths: 1, 2.",
-   "Follow the red line: both end at the same place.",
+   "Look at the line: both end at the same place.",
    "So 1 half = 2 fourths."
   ],
   "why": "On bars the same length, 2 fourths fill the same space as 1 half.",

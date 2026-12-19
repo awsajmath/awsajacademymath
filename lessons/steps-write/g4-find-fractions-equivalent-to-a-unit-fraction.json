@@ -233,5 +233,38 @@
    "732 − 458 = 274."
   ],
   "answer": "732 − 458 = 274."
+ },
+ "wedo-1": {
+  "goal": "We find: a fraction equal to 1/3, using the bars.",
+  "steps": [
+   "Split the top bar into 3 equal parts. Shade 1.",
+   "Split each part of the bottom bar into 3: 9 parts.",
+   "Shade the bottom bar up to the gold line.",
+   "Count the shaded parts: 3 ninths.",
+   "So 1/3 = 3/9."
+  ],
+  "why": "The shaded length stays the same; the parts are smaller and there are more of them.",
+  "say": [
+   "Each third splits into 3.",
+   "Same amount, more parts.",
+   "1 third = 3 ninths."
+  ],
+  "answer": "Shade the first third (3 small parts): 1/3 = 3/9"
+ },
+ "exit-1": {
+  "goal": "We find: a fraction equal to 1/3, using the bars.",
+  "steps": [
+   "Split the top bar into 3 equal parts. Shade 1.",
+   "Split each part of the bottom bar into 4: 12 parts.",
+   "Count the parts up to the gold line: 4 twelfths.",
+   "So 1/3 = 4/12."
+  ],
+  "why": "The shaded length stays the same; the parts are smaller and there are more of them.",
+  "say": [
+   "Each third splits into 4.",
+   "Same amount, more parts.",
+   "1 third = 4 twelfths."
+  ],
+  "answer": "1/3 = 4/12 (accept any equivalent, such as 2/6 or 3/9)"
  }
 }

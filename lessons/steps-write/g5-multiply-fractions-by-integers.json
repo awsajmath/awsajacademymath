@@ -17,17 +17,17 @@
  "warm-1": {
   "goal": "We find: 9 twelfths in simplest form.",
   "steps": [
-   "The biggest number that divides 9 and 12 is 3.",
-   "9 ÷ 3 = 3 and 12 ÷ 3 = 4.",
-   "So 9/12 = 3/4 in simplest form."
+   "The bar shows 9 twelfths. The rings make groups of 3.",
+   "12 parts make 4 groups. 9 shaded parts make 3 groups.",
+   "So 9 twelfths = 3 fourths."
   ],
-  "why": "Dividing top and bottom by the same number makes bigger parts, so the amount stays the same.",
+  "why": "Dividing the top and bottom by the same number keeps the same amount.",
   "say": [
-   "Divide top and bottom by 3.",
-   "Same amount, bigger parts.",
+   "Ring the parts in groups of 3.",
+   "Count the groups.",
    "9 twelfths = 3 fourths."
   ],
-  "answer": "9/12 = 3/4 (3 fourths)"
+  "answer": "3 fourths (quarters): 9/12 = 3/4"
  },
  "warm-2": {
   "goal": "We find: 3.45 + 1.2.",

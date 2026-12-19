@@ -207,7 +207,8 @@
   "why": "Every bar is shaded to the same middle point, so each fraction is 1 half.",
   "say": [
    "All shaded to the middle.",
-   "1/2 = 2/4 = 3/6 = 4/8."
+   "2 fourths, 3 sixths, 4 eighths.",
+   "They all equal 1 half."
   ],
   "answer": "1/2 = 2/4 = 3/6 = 4/8."
  },

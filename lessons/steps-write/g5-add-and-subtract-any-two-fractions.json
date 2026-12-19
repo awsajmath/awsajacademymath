@@ -313,15 +313,13 @@
  "warm-1": {
   "goal": "We find: 8/12 in simplest form.",
   "steps": [
-   "List the factors of 8: 1, 2, 4, 8.",
-   "List the factors of 12: 1, 2, 3, 4, 6, 12.",
-   "The biggest common factor is 4.",
+   "The rings make equal groups of 4. 4 is a common factor.",
    "8 ÷ 4 = 2 and 12 ÷ 4 = 3.",
    "So 8/12 = 2/3."
   ],
   "why": "Dividing the top and bottom by the same number keeps the same amount.",
   "say": [
-   "4 goes into 8 and 12.",
+   "Ring equal groups of 4.",
    "Divide top and bottom by 4.",
    "8/12 = 2/3."
   ],

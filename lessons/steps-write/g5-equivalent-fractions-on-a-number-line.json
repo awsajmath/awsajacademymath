@@ -45,18 +45,18 @@
   "answer": "63 ÷ 9 = 7."
  },
  "exit-1": {
-  "goal": "We find: 6/10 in its simplest form.",
+  "goal": "We find: 6/10 in simplest form.",
   "steps": [
-   "Factors of 6: 1, 2, 3, 6.",
-   "Factors of 10: 1, 2, 5, 10.",
-   "The biggest common factor is 2.",
+   "Draw a bar in 10 equal parts. Shade 6.",
+   "2 is a common factor of 6 and 10. Ring groups of 2.",
    "6 ÷ 2 = 3 and 10 ÷ 2 = 5.",
-   "So 6/10 in its simplest form is 3/5."
+   "Check: no common factor is left.",
+   "So 6/10 = 3/5."
   ],
   "why": "Dividing the numerator and the denominator by the same number keeps the same value.",
   "say": [
-   "The biggest common factor is 2.",
-   "Divide top and bottom.",
+   "2 is a common factor.",
+   "Divide top and bottom by 2.",
    "6/10 = 3/5."
   ],
   "answer": "6/10 = 3/5 in its simplest form.",
@@ -65,32 +65,29 @@
  "pre-1": {
   "goal": "We find: the missing numerator in 1/3 = ?/9.",
   "steps": [
-   "Top line: 3 equal parts. Bottom line: 9 equal parts.",
-   "Mark 1/3. Go straight down. Count the ninths: 3.",
-   "Check: 1 × 3 = 3 and 3 × 3 = 9.",
+   "Look at the denominators: 3 × 3 = 9.",
+   "Do the same to the numerator: 1 × 3 = 3.",
    "So 1/3 = 3/9."
   ],
-  "why": "Fractions at the same point on lines of the same length are equivalent.",
+  "why": "Multiplying the top and bottom by the same number keeps the same amount.",
   "say": [
-   "The same point",
-   "is the same value.",
-   "1/3 = 3/9."
+   "3 × 3 = 9.",
+   "1 × 3 = 3.",
+   "1 third = 3 ninths."
   ],
   "answer": "1/3 = 3/9."
  },
  "pre-2": {
-  "goal": "We find: 4/10 in its simplest form.",
+  "goal": "We find: 4/10 in simplest form.",
   "steps": [
-   "Factors of 4: 1, 2, 4.",
-   "Factors of 10: 1, 2, 5, 10.",
-   "The biggest common factor is 2.",
+   "The rings make equal groups of 2. 2 is a common factor.",
    "4 ÷ 2 = 2 and 10 ÷ 2 = 5.",
-   "So 4/10 in its simplest form is 2/5."
+   "So 4/10 = 2/5."
   ],
-  "why": "Dividing the numerator and the denominator by the same number keeps the same value.",
+  "why": "Dividing the top and bottom by the same number keeps the same amount.",
   "say": [
-   "The biggest common factor is 2.",
-   "Divide top and bottom.",
+   "Ring equal groups of 2.",
+   "Divide top and bottom by 2.",
    "4/10 = 2/5."
   ],
   "answer": "4/10 = 2/5 in its simplest form."

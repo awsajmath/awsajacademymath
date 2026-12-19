@@ -46,15 +46,15 @@
  "warm-3": {
   "goal": "We find: 6/8 in simplest form.",
   "steps": [
-   "The biggest number that divides 6 and 8 is 2.",
+   "The rings make equal groups of 2. 2 is a common factor.",
    "6 ÷ 2 = 3 and 8 ÷ 2 = 4.",
-   "So 6/8 = 3/4 in simplest form."
+   "So 6/8 = 3/4."
   ],
-  "why": "Dividing top and bottom by the same number makes bigger parts, so the amount stays the same.",
+  "why": "Dividing the top and bottom by the same number keeps the same amount.",
   "say": [
+   "Ring equal groups of 2.",
    "Divide top and bottom by 2.",
-   "Same amount, bigger parts.",
-   "6 eighths = 3 fourths."
+   "6/8 = 3/4."
   ],
   "answer": "6/8 = 3/4"
  },
