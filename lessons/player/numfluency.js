@@ -289,7 +289,7 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:non
 .svrow{display:flex;justify-content:flex-end;gap:10px;margin-top:18px}
 .msets{display:flex;gap:6px;align-items:center;flex-wrap:wrap;margin-top:6px;font-weight:700}.msets button{min-width:34px;height:32px;border-radius:8px;border:1.5px solid #c9d6ea;background:#fff;font:700 15px Lexend;cursor:pointer}.msets button.on{background:#1F4E8C;color:#fff;border-color:#1F4E8C}
 .svdlg.wide{width:min(760px,94vw);max-height:90vh;overflow:auto}.optl{margin-top:10px;display:flex;flex-direction:column}
-.qmb{display:flex;gap:12px;margin-top:14px}.qmb .big{flex:1;margin:0}.seg.qlv{flex-wrap:wrap}.seg.qlv button{min-width:38px;flex:0 0 auto}.seg.qg button{font-size:14px;padding:0 6px}
+.qmdlg{width:min(1180px,96vw);max-height:92vh;display:flex;gap:22px;overflow:auto}.qmdlg .qml{flex:1 1 0;min-width:0}.qmdlg .qmr{flex:0 0 min(380px,34vw);display:flex;flex-direction:column}.qmpv{flex:1;min-height:420px;border:1px solid #D9D4CA;border-radius:12px;background:#E9E6DF;padding:8px;display:flex}.qmf{flex:1;border:0;background:#fff;box-shadow:0 2px 8px rgba(0,0,0,.12);aspect-ratio:210/297;max-height:100%}.qmb{display:flex;gap:12px;margin-top:14px}.qmb .big{flex:1;margin:0}.qmb .big.on{border-color:#1F4E8C;box-shadow:0 0 0 3px #1F4E8C inset;background:#EEF3FA}.seg.qlv{flex-wrap:wrap}.seg.qlv button{min-width:38px;flex:0 0 auto}.seg.qg button{font-size:14px;padding:0 6px}
 .cgbar{display:flex;align-items:center;gap:14px;flex:none;background:#FFF4DC;border:1.5px solid #E8D2A8;border-radius:14px;padding:8px 14px;font:16px Lexend}.cgbar>b{display:flex;align-items:center;gap:6px;font:700 17px Lexend}.cgbar .ic{width:20px;height:20px;color:#C99A2E}.cgbar .cgbest{margin-left:auto;color:#55606C;font-size:15px}
 .cgwin{position:fixed;inset:0;z-index:80;display:flex;align-items:center;justify-content:center;background:rgba(28,39,51,.35);overflow:hidden}
 .cgconf i{position:absolute;top:-20px;width:12px;height:18px;border-radius:3px;animation:cgfall 2.6s ease-in forwards}
@@ -659,15 +659,32 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:non
     if (!QM) return '';
     const D = cache[QM.g] && cache[QM.g].v; if (!D) { loadV(QM.g).then(render); return ''; }
     const L = D.levels || [], lv = levelOf(D, QM.lv) || L[0], sk = (lv ? lv.skills : []).slice(0, 4).map(id => skillOf(D, id)).filter(Boolean);
+    if (QM.kind === 'sections' && sk.length < 2) QM.kind = 'across';
     const gB = GRADES.map(g => `<button class="${QM.g === g ? 'on' : ''}" data-act="qmg" data-v="${g}">${GNAME(g)}</button>`).join('');
     const lB = L.map(x => `<button class="${lv && lv.l === x.l ? 'on' : ''}" data-act="qml" data-v="${x.l}">${x.l}</button>`).join('');
-    return `<div class="svov"><div class="svdlg wide" role="dialog" aria-label="Quick mix"><h3>${I('zap')} Quick mix by level</h3><div class="sub">Pick a ladder and a level. The sheet mixes that level's skills, with review built in. Students see the level, never a grade.</div>
+    const kB = (k, t, sub, dis) => `<button class="big w${QM.kind === k ? ' on' : ''}" data-act="qmk" data-v="${k}" ${dis ? 'disabled' : ''}><span><b>${t}</b><small>${sub}</small></span></button>`;
+    setTimeout(qmPreview, 0);
+    return `<div class="svov"><div class="svdlg qmdlg" role="dialog" aria-label="Quick mix"><div class="qml"><h3>${I('zap')} Quick mix by level</h3><div class="sub">Pick a ladder and a level. The sheet mixes that level's skills, with review built in. Students see the level, never a grade.</div>
       <div class="lab" style="margin-top:12px">Ladder</div><div class="seg qg">${gB}</div>
       <div class="lab">Level${QM.here && QM.g === GID ? ' <small style="font-weight:400">· this lesson is Level ' + QM.here + '</small>' : ''}</div><div class="seg qlv">${lB}</div>
       <div class="sub" style="margin-top:8px"><b style="color:#1C2733">Level ${lv ? lv.l : ''}:</b> ${esc(sk.map(x => x.name).join(', '))}${lv && lv.skills.length > 4 ? ', and review' : ''}</div>
-      <div class="qmb"><button class="big w" data-act="qmgo" data-v="across"><span><b>Mixed practice</b><small>All of Level ${lv ? lv.l : ''}, shuffled on one page</small></span></button>
-      <button class="big w" data-act="qmgo" data-v="sections" ${sk.length > 1 ? '' : 'disabled'}><span><b>Sections</b><small>A band for each of its ${sk.length} main skills, each with its own score</small></span></button></div>
-      <div class="svrow"><button class="b" data-act="qmx">Cancel</button></div></div></div>`;
+      <div class="qmb">${kB('across', 'Mixed practice', 'All of Level ' + (lv ? lv.l : '') + ', shuffled on one page')}${kB('sections', 'Sections', 'A band for each of its ' + sk.length + ' main skills, each with its own score', sk.length < 2)}</div>
+      <div class="svrow"><button class="b" data-act="qmx">Cancel</button><button class="b pri" data-act="qmgo">Use this sheet</button></div></div>
+      <div class="qmr"><div class="lab">Preview <small style="font-weight:400">· page 1</small></div><div class="qmpv"><iframe class="qmf" title="Preview of the sheet" tabindex="-1"></iframe></div></div></div></div>`;
+  }
+  // the sheet the teacher will get, always in view while they pick (Tim 19 Dec)
+  const qmPicks = (D, lv, kind) => kind === 'sections' ? lv.skills.slice(0, 4).map(id => ({ g: QM.g, k: 'S', id })) : [{ g: QM.g, k: 'L', id: lv.l }];
+  function qmPreview() {
+    const fr = root.querySelector('.qmf'); if (!fr || !QM) return;
+    NPload(() => {
+      const D = cache[QM.g] && cache[QM.g].v, lv = D && (levelOf(D, QM.lv) || D.levels[0]); if (!lv || !window.AwsajNFPrint) return;
+      const P = qmPicks(D, lv, QM.kind).map(p => ({ name: PNAME(p), level: PLEVEL(p), facts: pool(p) })).filter(p => p.facts.length); if (!P.length) return;
+      const o = Object.assign(pOpt(), { sets: 1, keys: 'none', key: false, week: false, qrUrl: null });
+      const H = window.AwsajNFPrint.doc(QM.kind, P, o).html, css = (/<style>([\s\S]*?)<\/style>/.exec(H) || [])[1] || '';
+      const sheet = '<section class="sheet' + (H.split('<section class="sheet')[1] || '').replace(/<\/body>[\s\S]*$/, '');
+      fr.onload = () => { const d = fr.contentDocument, sh = d && d.querySelector('.sheet'); if (!sh) return; const k = Math.min(fr.clientWidth / sh.offsetWidth, fr.clientHeight / sh.offsetHeight); sh.style.transform = `translate(${((fr.clientWidth - sh.offsetWidth * k) / 2).toFixed(1)}px,0) scale(${k.toFixed(4)})`; };
+      fr.srcdoc = `<!doctype html><html><head><meta charset="utf-8"><style>${css}html,body{background:#fff;margin:0;overflow:hidden;height:100%}.sheet{margin:0;transform-origin:0 0;box-shadow:none}</style></head><body>${sheet}</body></html>`;
+    });
   }
   /* --- Class goal (Tim 19 Dec): count the hands, try to beat the class's best. Kept only while the page is open */
   let CG_BEST = null;
@@ -1563,13 +1580,14 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
     if (a === 'printsheet') { const NP = window.AwsajNFPrint; if (NP) { NP.open(SET.ptype, PP(SET.ptype), Object.assign(pOpt(), codeOpt(SET.ptype))); remember(curRec()); } return; }
     if (a === 'popts') { OPTS = true; return render(); }
     if (a === 'poptsx') { OPTS = false; return render(); }
-    if (a === 'qmix') { const D = cache[GID] && cache[GID].v, here = D ? (D.lessons || {})[slug] || 0 : 0; QM = { g: GID, lv: here || 1, here }; return render(); }
+    if (a === 'qmix') { const D = cache[GID] && cache[GID].v, here = D ? (D.lessons || {})[slug] || 0 : 0; QM = { g: GID, lv: here || 1, here, kind: 'across' }; return render(); }
+    if (a === 'qmk') { QM.kind = d.v; return render(); }
     if (a === 'qmg') { QM.g = d.v; QM.lv = 1; return render(); }
     if (a === 'qml') { QM.lv = +d.v; return render(); }
     if (a === 'qmx') { QM = null; return render(); }
     if (a === 'qmgo') { const D = cache[QM.g].v, lv = levelOf(D, QM.lv) || D.levels[0];
-      picks = d.v === 'sections' ? lv.skills.slice(0, 4).map(id => ({ g: QM.g, k: 'S', id })) : [{ g: QM.g, k: 'L', id: lv.l }];
-      SET.ptype = d.v; SET.psec = 'skill'; SET.pnod = false; save(); QM = null; return render(); }
+      picks = qmPicks(D, lv, QM.kind);
+      SET.ptype = QM.kind; SET.psec = 'skill'; SET.pnod = false; save(); QM = null; return render(); }
     if (a === 'cgn') { G.cg = Math.max(0, (G.cg || 0) + (+d.v)); const v = root.querySelector('.cgv'); if (v) v.textContent = G.cg; return; }
     if (a === 'cgok') { const n = G.cg || 0, best = CG_BEST; if (best == null || n > best) { CG_BEST = n; cgCelebrate(n, best); } const bst = root.querySelector('.cgbest'); if (bst) bst.textContent = 'Best today: ' + CG_BEST; return; }
     if (a === 'cgclose') { const w = root.querySelector('.cgwin'); if (w) w.remove(); return; }
