@@ -125,7 +125,7 @@
    "Step 1: draw a Put together bar. The parts are 32 and 26. The whole is the ? box.",
    "The whole is missing: add. 32 + 26 = 58.",
    "Step 2: draw a Take away bar. The whole is 58. 20 go away. The part that is left is the ? box.",
-   "A part is missing. Take 20 from 58.",
+   "Look at bar 2. The whole is 58. A part is missing.",
    "So 58 − 20 = 38. Add, then subtract. 38 beads are left."
   ],
   "why": "The red and blue beads make the whole. Then 20 go away. Check: 38 + 20 = 58.",
@@ -161,7 +161,7 @@
    "Step 1: draw a Put together bar. The parts are 36 and 17. The whole is the ? box.",
    "The whole is missing: add. 36 + 17 = 53.",
    "Step 2: draw a Take away bar. The whole is 53. 20 go away. The part that is left is the ? box.",
-   "A part is missing. Take 20 from 53.",
+   "Look at bar 2. The whole is 53. A part is missing.",
    "So 53 − 20 = 33. Add, then subtract. Joud has 33 shells now."
   ],
   "why": "Joud finds more, then gives some away. Check: 33 + 20 = 53.",
@@ -179,7 +179,7 @@
    "Circle 90, 38 and 27.",
    "Draw a Put together bar. The whole is 90. The parts you know are 38 and 27. The other part is the ? box.",
    "Step 1: the full seats are one part. Add: 38 + 27 = 65.",
-   "Step 2: a part is missing. Take 65 from 90.",
+   "Step 2: the whole is 90. One part is 65. A part is missing.",
    "So 90 − 65 = 25. Add, then subtract. 25 seats are empty."
   ],
   "why": "The children and adults fill some seats. The empty seats are the part left. Check: 65 + 25 = 90.",
@@ -197,7 +197,7 @@
    "Step 1: draw a Take away bar. The whole is 46. 18 go away. The part that is left is the ? box.",
    "A part is missing: subtract. 46 − 18 = 28.",
    "Step 2: draw a Put together bar. One part is 28. The other part is 25. The whole is the ? box.",
-   "The whole is missing. Add 25 to 28.",
+   "Look at bar 2. The parts are 28 and 25. The whole is missing.",
    "So 28 + 25 = 53. Subtract, then add. 53 books are on the shelf now."
   ],
   "why": "18 books go away, then 25 come back. Check: 53 − 25 = 28.",
@@ -216,7 +216,7 @@
    "Circle 34 and 15.",
    "Draw a Compare bar. Sara’s bar is 34. Amy’s bar is the same and 15 more. Both bars together are the ? box.",
    "Step 1: Amy’s bar is missing. It is 34 and 15 more: add. 34 + 15 = 49.",
-   "Step 2: both bars together are the whole. Add Sara’s 34 and Amy’s 49.",
+   "Step 2: both bars together are the whole. The whole is missing.",
    "So 34 + 49 = 83. Add, then add. They have 83 beads altogether."
   ],
   "why": "Amy’s bar is Sara’s bar and 15 more. Then both bars make the whole. Check: 83 − 49 = 34.",

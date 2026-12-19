@@ -91,10 +91,10 @@
   "goal": "We find: how long the crayon is.",
   "steps": [
    "The crayon starts at 0.",
-   "Jump 1 cm at a time to the end: 4 jumps.",
-   "So the crayon is 4 cm long."
+   "Jump 1 cm at a time to the other end. Count the jumps.",
+   "So there are 4 jumps. The crayon is 4 cm long."
   ],
-  "why": "Each jump is 1 cm, and we started at 0, so 4 jumps is 4 cm.",
+  "why": "Each jump is 1 cm. The number of jumps from 0 is the length.",
   "say": [
    "Start at 0.",
    "Jump 1 cm at a time.",
@@ -107,10 +107,10 @@
   "goal": "We find: how long the pencil is.",
   "steps": [
    "The pencil starts at 0.",
-   "Jump 1 inch at a time to the end: 5 jumps.",
-   "So the pencil is 5 inches long."
+   "Jump 1 inch at a time to the other end. Count the jumps.",
+   "So there are 5 jumps. The pencil is 5 inches long."
   ],
-  "why": "Each jump is 1 inch, and we started at 0, so 5 jumps is 5 inches.",
+  "why": "Each jump is 1 inch. The number of jumps from 0 is the length.",
   "say": [
    "Start at 0.",
    "Jump 1 inch at a time.",

@@ -53,13 +53,13 @@
    "Each inch has 2 equal parts. Each small step is 1/2 inch.",
    "The ribbon starts at 0.",
    "The last whole inch before the end is 3.",
-   "Count the small steps after 3: 1 step is 1/2 inch.",
-   "So the ribbon is 3 1/2 inches long."
+   "Count the small steps after 3, 1/2 inch each.",
+   "So 3 inches and 1 small step. The ribbon is 3 1/2 inches long."
   ],
-  "why": "We count the whole inches first, then the 1/2 inch steps after the last whole inch.",
+  "why": "We count the whole inches first, then the small steps after the last whole inch.",
   "say": [
-   "Whole inches first,",
-   "then the 1/2 steps.",
+   "Count the whole inches first.",
+   "Then count the small steps.",
    "It is 3 1/2 inches."
   ],
   "answer": "The ribbon is 3 1/2 inches long.",
@@ -71,13 +71,13 @@
    "Each inch has 4 equal parts. Each small step is 1/4 inch.",
    "The pencil starts at 0.",
    "The last whole inch before the end is 2.",
-   "Count the small steps after 2: 1, 2, 3. That is 3/4 inch.",
-   "So the pencil is 2 3/4 inches long."
+   "Count the small steps after 2, 1/4 inch each.",
+   "So 2 inches and 3 small steps. That is 3/4 inch. The pencil is 2 3/4 inches long."
   ],
-  "why": "We count the whole inches first, then the 1/4 inch steps after the last whole inch.",
+  "why": "We count the whole inches first, then the small steps after the last whole inch.",
   "say": [
-   "Whole inches first,",
-   "then the 1/4 steps.",
+   "Count the whole inches first.",
+   "Then count the small steps.",
    "It is 2 3/4 inches."
   ],
   "answer": "The pencil is 2 3/4 inches long.",
@@ -117,5 +117,21 @@
    "3 eighths is less than 5 eighths."
   ],
   "answer": "3 eighths < 5 eighths (3 eighths is less than 5 eighths)."
+ },
+ "pre-0": {
+  "goal": "We find: how long the crayon is.",
+  "steps": [
+   "Each small step is 1/2 inch.",
+   "Count the whole inches. Then count the small steps to the end.",
+   "So 1 inch and 1 small step. The crayon is 1 1/2 inches long."
+  ],
+  "why": "We count the whole inches first, then the small steps after the last whole inch.",
+  "say": [
+   "Count the whole inches first.",
+   "Then count the small steps.",
+   "It is 1 1/2 inches."
+  ],
+  "answer": "The crayon is 1 1/2 inches long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  }
 }

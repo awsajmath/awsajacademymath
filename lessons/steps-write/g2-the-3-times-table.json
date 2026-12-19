@@ -33,19 +33,20 @@
   "answer": "The money is 47 dirhams."
  },
  "warm-2": {
-  "goal": "We find: how long is the pencil?",
+  "goal": "We find: how long the pencil is.",
   "steps": [
-   "One end of the pencil is at 0.",
-   "Read the number at the other end: 7.",
-   "So the pencil is 7 cm long."
+   "The pencil starts at 0.",
+   "Jump 1 cm at a time to the other end. Count the jumps.",
+   "So there are 7 jumps. The pencil is 7 cm long."
   ],
-  "why": "The pencil starts at 0 and ends at 7, so it covers 7 cm.",
+  "why": "Each jump is 1 cm. The number of jumps from 0 is the length.",
   "say": [
-   "One end is at 0.",
-   "The other end is at 7.",
-   "The pencil is 7 cm long."
+   "Start at 0.",
+   "Jump 1 cm at a time.",
+   "It is 7 cm long."
   ],
-  "answer": "The pencil is 7 cm long."
+  "answer": "The pencil is 7 cm long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "warm-3": {
   "goal": "We find: how many stickers Ali has now.",

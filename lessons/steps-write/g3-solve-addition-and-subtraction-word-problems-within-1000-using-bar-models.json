@@ -128,7 +128,7 @@
   ],
   "why": "The extra piece of the long bar is the difference. Check: 280 + 170 = 450.",
   "say": [
-   "I find the gap.",
+   "I find the extra piece.",
    "450 − 280 = 170.",
    "Amal reads 170 more pages."
   ],
@@ -218,7 +218,7 @@
   ],
   "why": "The extra piece of the long bar is the difference. Check: 340 + 220 = 560.",
   "say": [
-   "I find the gap.",
+   "I find the extra piece.",
    "560 − 340 = 220.",
    "Huda has 220 more stickers."
   ],

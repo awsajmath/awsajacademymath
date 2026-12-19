@@ -323,5 +323,21 @@
    "41 is greater than 19."
   ],
   "answer": "41 > 19."
+ },
+ "warm-1": {
+  "goal": "We find: how long the pencil is.",
+  "steps": [
+   "The pencil starts at 0.",
+   "Jump 1 cm at a time to the other end. Count the jumps.",
+   "So there are 6 jumps. The pencil is 6 cm long."
+  ],
+  "why": "Each jump is 1 cm. The number of jumps from 0 is the length.",
+  "say": [
+   "Start at 0.",
+   "Jump 1 cm at a time.",
+   "It is 6 cm long."
+  ],
+  "answer": "The pencil is 6 cm long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  }
 }

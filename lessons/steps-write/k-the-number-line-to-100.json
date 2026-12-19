@@ -307,7 +307,8 @@
  "warm-2": {
   "goal": "We find: how many birds there are now.",
   "steps": [
-   "Read it two times. Teacher reads, class says it back. Circle 5 and 2.",
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 5 and 2.",
    "Draw a Put together bar. The parts are 5 and 2. The whole is the ? box.",
    "Add the parts: 5 + 2.",
    "So 5 + 2 = 7. There are 7 birds now."

@@ -34,7 +34,8 @@
  "warm-2": {
   "goal": "We find: how many apples there are now.",
   "steps": [
-   "Read it two times. Teacher reads, class says it back. Circle 6 and 3.",
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 6 and 3.",
    "Draw a Put together bar. The parts are 6 and 3. The whole is the ? box.",
    "Add the parts: 6 + 3.",
    "So 6 + 3 = 9. There are 9 apples now."

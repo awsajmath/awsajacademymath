@@ -160,10 +160,10 @@
    "Circle 7 and 3.",
    "Draw a Put together bar. The parts are 7 and 3. The whole is the ? box.",
    "Add the parts: 7 + 3.",
-   "Start at 7. Count on 3.",
+   "Do you know the number bond for 7 and 3? Use it.",
    "So 7 + 3 = 10. They have 10 pens in all."
   ],
-  "why": "The whole is missing. We add the parts. Check: 10 − 3 = 7.",
+  "why": "The whole is missing. We add the parts. 7 and 3 is a bond to 10. Check: 10 − 3 = 7.",
   "say": [
    "The whole is missing.",
    "7 + 3 = 10.",

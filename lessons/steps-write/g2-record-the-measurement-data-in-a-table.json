@@ -33,10 +33,10 @@
   "goal": "We find: how long the crayon is.",
   "steps": [
    "The crayon starts at 0.",
-   "Jump 1 inch at a time to the end: 3 jumps.",
-   "So the crayon is 3 inches long."
+   "Jump 1 inch at a time to the other end. Count the jumps.",
+   "So there are 3 jumps. The crayon is 3 inches long."
   ],
-  "why": "Each jump is 1 inch, and we started at 0, so 3 jumps is 3 inches.",
+  "why": "Each jump is 1 inch. The number of jumps from 0 is the length.",
   "say": [
    "Start at 0.",
    "Jump 1 inch at a time.",
@@ -192,5 +192,22 @@
    "The crayon is 3 inches shorter."
   ],
   "answer": "7 − 4 = 3. The crayon is 3 inches shorter."
+ },
+ "pre-2": {
+  "goal": "We find: the length of the marker to the nearest inch.",
+  "steps": [
+   "The marker starts at 0.",
+   "The other end is between 3 and 4.",
+   "Is the end before the halfway mark, or past it?",
+   "So the end is past halfway. It is nearer to 4. The marker is about 4 inches long."
+  ],
+  "why": "We pick the whole number that the end is nearer to.",
+  "say": [
+   "The end is between 3 and 4.",
+   "Look at the halfway mark.",
+   "It is about 4 inches."
+  ],
+  "answer": "The marker is about 4 inches long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  }
 }

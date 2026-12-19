@@ -312,5 +312,21 @@
    "530 − 147 = 383."
   ],
   "answer": "530 − 147 = 383."
+ },
+ "pre-0": {
+  "goal": "We find: how long the blue line is.",
+  "steps": [
+   "The blue line starts at 0.",
+   "Jump 1 cm at a time to the other end. Count the jumps.",
+   "So there are 5 jumps. The blue line is 5 cm long."
+  ],
+  "why": "Each jump is 1 cm. The number of jumps from 0 is the length.",
+  "say": [
+   "Start at 0.",
+   "Jump 1 cm at a time.",
+   "It is 5 cm long."
+  ],
+  "answer": "The blue line is 5 cm long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  }
 }

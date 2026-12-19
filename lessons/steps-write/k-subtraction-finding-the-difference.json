@@ -43,7 +43,7 @@
   ],
   "why": "The extra piece of the long bar is the difference. Check: 5 + 4 = 9.",
   "say": [
-   "I find the gap.",
+   "I find the extra piece.",
    "9 − 5 = 4.",
    "Ali has 4 more cars."
   ],
@@ -61,7 +61,7 @@
   ],
   "why": "The extra piece of the long bar is the difference. Check: 4 + 4 = 8.",
   "say": [
-   "I find the gap.",
+   "I find the extra piece.",
    "8 − 4 = 4.",
    "Bilal has 4 fewer than Joud."
   ],
@@ -78,7 +78,7 @@
   ],
   "why": "The extra piece of the long bar is the difference. Check: 12 + 3 = 15.",
   "say": [
-   "I find the gap.",
+   "I find the extra piece.",
    "15 − 12 = 3."
   ],
   "answer": "The difference between 15 and 12 is 3."
