@@ -1,5 +1,8 @@
 // My Teaching, browser only (Tim, 16 Dec; home/teaching.js). Design: 10 questions + mockups, progress-page/simple/.
 //   python3 -m http.server PORT   (repo root)   then   node lessons/_kit/handoff/team/tests/my_teaching_test.js PORT [shots-dir]
+// UX redesign 19 Dec (mockups 36 B / 37 / 38 / 10c): bands that fold and pin, the Upcoming assessment strip, This week
+// (big today tile), Lessons to the end (milestones), pop-ups, the grouping guidance; the calendar moved (G3 OA now ends
+// Wed 6 Jan 2027, W15 has 4 days), so the stop / test-day / new-domain days follow it.
 // Checks: the My Teaching button opens the page; no sign-in and nothing sent to the tracker; the set-up (name, grades I
 // teach, groups, the calendar grade of an intervention group, the note on top); Taught | Skip on day blocks and on the
 // shared lesson rows (yellow / red, tap again to undo); days behind; test days from the calendar (move one, put it back);
@@ -52,40 +55,78 @@ const ok = (c, m) => { if (c) passes++; else { fails++; console.log('  FAIL', m)
   // ----- a normal teaching day (Wed 18 Nov, inside Grade 3 Operations & Algebraic Thinking)
   await p.evaluate(([A, F]) => { AwsajTeaching.store.patch(A, { since: '2026-11-08' }); AwsajTeaching.store.patch(F, { since: '2026-11-08' }); }, [A, F]); await p.waitForTimeout(300);
   const card = `[data-mt-group="${A}"]`;
-  ok(/days? behind the calendar/.test(await p.locator(card + ' [data-mt-status]').innerText()), 'a group with unmarked past lessons is "N days behind the calendar"');
-  const todayB = card + ' .mt-day.today';
-  ok(await p.locator(todayB + ' .ll-pdf').count() >= 1 && await p.locator(todayB + ' .ll-b.pri').count() >= 1 && await p.locator(card + ' .mt-day .mt-ts').count() === 0, "day blocks: only the green PDF and black Slides buttons");
+  ok(/days? behind/.test(await p.locator(card + ' [data-mt-status]').innerText()), 'a group with unmarked past lessons is "N days behind the calendar"');
+  const todayB = card + ' [data-mt-today]';
+  ok(await p.locator(todayB + ' .ll-pdf').count() >= 1 && await p.locator(todayB + ' .ll-b.pri').count() >= 1 && await p.locator(todayB + ' .mt-ts').count() >= 1 && await p.locator(card + ' .mt-day2 .mt-ts').count() === 0, "big today tile: PDF, Slides and Taught | Skip; the other day tiles have no Taught | Skip");
+  ok(await p.locator(card + ' .mt-day2').count() >= 3, 'This week: the other school days as smaller tiles');
+  const firstSec = await p.locator(card + ' .mt-bbody > *').first().getAttribute('data-mt-up');
+  ok(firstSec === '1', 'the Upcoming assessment strip comes first in the band');
   const rows = card + ' [data-mt-week-rows] .ll-ls';
   ok(await p.locator(rows).count() >= 2, "this week's lesson rows are open right below the day blocks");
   ok((await p.locator(rows + ' .mt-ts.two').first().innerText()).replace(/\s+/g, ' ').trim() === '✓ Taught Skip', 'the button shows both words: Taught | Skip');
-  const k0 = await p.locator(todayB + ' .mt-dl').first().evaluate(e => e.closest('[data-mt-day]') && e.querySelector('b').textContent);
+  const k0 = await p.locator(todayB + ' .mt-tt').first().textContent();
   const r0 = p.locator(rows).filter({ hasText: k0 }).first();
   await r0.locator('[data-mt-do="t"]').click(); await p.waitForSelector(rows + ' .mt-ts.taught');
   ok(await p.locator(todayB + ' .mt-tag.taught').count() === 1, "the day block shows the lesson as taught");
   const bg = await p.locator(rows + ' .mt-ts.taught').first().evaluate(e => getComputedStyle(e).backgroundColor + '|' + getComputedStyle(e).boxShadow);
   ok(/255, 210, 63/.test(bg) && bg.split('|')[1] !== 'none', 'Taught is sunny yellow with a glow');
-  ok(await p.locator(card + ' .mt-strip i.taught').count() === 1, 'the strip shows one taught block');
+  ok(/Taught 1 of/.test(await p.locator(card + ' .mt-week .mt-sech .mt-sr').innerText()), 'This week counts one taught lesson');
     ok(await p.locator(rows).count() >= 2 && await p.locator(rows + ' .mt-ts').count() === await p.locator(rows).count(), "this week's rows: each has Taught | Skip in front");
   ok(await p.locator(rows + ' .ll-pdf').count() >= 1 && /More resources/.test(await p.locator(rows).first().innerText()), 'the rows are the site\'s shared lesson rows (PDF, Slides, More resources)');
   await p.locator(rows).filter({ has: p.locator('.mt-ts.two') }).first().locator('[data-mt-do="s"]').click(); await p.waitForSelector(rows + ' .mt-ts.skipped');
   const red = await p.locator(rows + ' .mt-ts.skipped').first().evaluate(e => getComputedStyle(e).backgroundColor + '|' + getComputedStyle(e).boxShadow);
   ok(/229, 72, 58/.test(red) && red.split('|')[1] !== 'none', 'Skipped is red with a glow');
-  ok(await p.locator(card + ' .mt-strip i.skipped').count() === 1 && /come back to \(1\)/.test(await p.locator(card).innerText()), 'a skipped lesson is on the strip and on the list to come back to');
+  ok(/come back to \(1\)/.test(await p.locator(card).innerText()), 'a skipped lesson is on the list to come back to');
   await shot('2-group-cards');
   await p.click(rows + ' .mt-ts.skipped'); await p.waitForTimeout(200);
   ok(await p.locator(card + ' .mt-ts.skipped').count() === 0, 'tap Skipped again: undone');
   // test days come from the calendar; one can be moved for a group and put back
-  const dom = card + ' [data-mt-test^="exam:"]';
-  ok(/Thu 17 Dec/i.test(await p.locator(dom).innerText()), 'the domain test day comes from the calendar (Thu 17 Dec)');
-  await p.click(dom + ' .mt-link'); await p.fill(dom + ' input[type=date]', '2026-12-15'); await p.waitForSelector(dom + ' .mt-moved');
-  ok(/You moved this\. Calendar says Thu 17 Dec/i.test(await p.locator(dom).innerText()), 'a moved test day says so');
-  await p.click(dom + ' .mt-moved .mt-link'); await p.waitForTimeout(200);
-  ok(await p.locator(dom + ' .mt-moved').count() === 0, 'Put it back');
-  ok(/Optional/i.test(await p.locator(card + ' [data-mt-test^="strand2:"]').first().innerText()), 'the strand test at the end is optional');
+  // the milestones: hover a lesson shows its pop-up (the shared row with Taught | Skip); a click keeps one open
+  const ms1 = p.locator(card + ' .mt-m.lesson button.mt-mb, ' + card + ' .mt-m.today button.mt-mb').first(); await ms1.hover(); await p.waitForTimeout(150);
+  ok(await p.locator(card + ' [data-mt-popkind="lesson"] .ll-ls .mt-ts').count() === 1, 'hover a lesson on the line: its pop-up has the shared row with Taught | Skip');
+  await p.mouse.move(2, 2); await p.waitForTimeout(450);
+  ok(await p.locator(card + ' [data-mt-pop]').count() === 0, 'moving away closes a hover pop-up');
+  const dom = card + ' [data-mt-popat^="a:exam:"]', pop = card + ' [data-mt-pop]';
+  await p.click(dom); await p.mouse.move(2, 2); await p.waitForTimeout(450);
+  ok(await p.locator(pop).count() === 1 && /Wed 6 Jan/i.test(await p.locator(pop).innerText()), 'click the domain assessment: the pop-up stays open; its day comes from the calendar (Wed 6 Jan)');
+  ok(await p.locator(pop + ' .mt-3b .mt-3p').count() === 3 && await p.locator(pop + ' [data-mt-give]').count() === 1, 'assessment pop-up: Paper | On the board | Key and Mark given');
+  await p.click(pop + ' .mt-link'); await p.fill(pop + ' input[type=date]', '2027-01-05'); await p.waitForSelector(pop + ' .mt-moved');
+  ok(/You moved this\. Calendar says Wed 6 Jan/i.test(await p.locator(pop).innerText()), 'a moved assessment day says so');
+  await p.click(pop + ' .mt-moved .mt-link'); await p.waitForTimeout(200);
+  ok(await p.locator(pop + ' .mt-moved').count() === 0, 'Put it back');
+  await p.keyboard.press('Escape'); await p.waitForTimeout(150);
+  ok(await p.locator(pop).count() === 0 && await p.locator('[data-mt-page]').count() === 1, 'Escape closes the pop-up and stays on the page');
+  await p.click(card + ' [data-mt-popat^="a:strand2:"]');
+  ok(/Optional/i.test(await p.locator(pop).innerText()), 'the strand assessment at the end is optional');
+  await p.keyboard.press('Escape');
+  ok(await p.locator(card + ' .mt-up .mt-3b .mt-3p').count() === 3 && /Coming up/i.test(await p.locator(card + ' .mt-up').innerText()), 'the Upcoming assessment strip: the three-part button and Coming up');
+  ok(/Weekly quiz/.test(await p.locator(card + ' .mt-coming').innerText()), 'Coming up includes the weekly quizzes');
+  // fold, open, pin: saved on this device
+  await p.click('[data-mt-fold-all]'); await p.waitForTimeout(200);
+  ok(await p.locator('[data-mt-folded]').count() === 2, 'Fold all folds every group');
+  const fh = await p.locator(card).evaluate(e => e.getBoundingClientRect().height);
+  ok(fh <= 140, 'a folded group is about 124 px (' + Math.round(fh) + ')');
+  await p.click(`[data-mt-pin="${A}"]`); await p.click('[data-mt-fold-all]'); await p.waitForTimeout(200);
+  ok(await p.locator(card + '[data-mt-open-band]').count() === 1, 'a pinned group stays open on Fold all');
+  await p.reload(); await p.waitForSelector('[data-mt-group]'); await p.waitForTimeout(600);
+  ok(await p.locator(card + '[data-mt-open-band]').count() === 1 && await p.locator(`[data-mt-group="${F}"][data-mt-folded]`).count() === 1, 'fold and pin are saved on this device');
+  await p.click('[data-mt-open-all]'); await p.waitForTimeout(200);
+  // How this works: the grouping guidance
+  await p.click(card + ' [data-mt-how]'); await p.waitForSelector('[data-mt-dialog="guide"]');
+  ok(/Make 1 to 3 groups/.test(await p.locator('[data-mt-dialog="guide"]').innerText()) && /generally best/i.test(await p.locator('[data-mt-dialog="guide"]').innerText()), 'How this works opens the grouping guidance');
+  await p.keyboard.press('Escape'); await p.waitForTimeout(150);
+  ok(await p.locator('[data-mt-dialog]').count() === 0 && await p.locator('[data-mt-page]').count() === 1, 'Escape closes the guidance and stays on the page');
   // the intervention group follows the Grade 3 calendar
-  ok(/follows the Grade 3 calendar/.test(await p.locator(`[data-mt-group="${F}"]`).innerText()) && await p.locator(`[data-mt-group="${F}"] .mt-day.today .ll-pdf`).count() === 1, 'the intervention group follows its calendar grade and has a lesson today');
-  // ----- the lessons ended (Sun 13 Dec) and the group has lessons left: the stop pop-up
-  await day('2026-12-13'); await p.waitForSelector('[data-mt-dialog="stop"]');
+  ok(/follows the Grade 3 calendar/i.test(await p.locator(`[data-mt-group="${F}"]`).innerText()) && await p.locator(`[data-mt-group="${F}"] [data-mt-today] .ll-pdf`).count() === 1, 'the intervention group follows its calendar grade and has a lesson today');
+  // ----- the assessment day (Wed 6 Jan, the last day of Grade 3 Operations & Algebraic Thinking)
+  await day('2027-01-06');
+  ok(await p.locator(card + ' [data-mt-due]').count() === 1, 'assessment day: the Upcoming assessment strip says it is due');
+  await p.click(card + ' [data-mt-today] [data-mt-popat^="a:exam:"]'); await p.waitForSelector(card + ' [data-mt-pop]');
+  await p.click(card + ' [data-mt-pop] [data-mt-give]'); await p.waitForTimeout(200);
+  ok((await st()).groups[0].given['exam:G3:1'] === 'g', 'Mark given (from the day tile pop-up) is saved');
+  await shot('4-test-days');
+  // ----- the lessons ended (Sun 10 Jan) and the group has lessons left: the stop pop-up
+  await day('2027-01-10'); await p.waitForSelector('[data-mt-dialog="stop"]');
   const stopT = await p.locator('[data-mt-dialog="stop"]').innerText();
   ok(/Tigers has \d+ lessons left/.test(stopT) && /SUGGESTED\s*Stop with the grade/i.test(stopT) && /Keep going until finished/.test(stopT), 'stop pop-up: stop with the grade is suggested, keep going is offered');
   await shot('3-stop-pop-up');
@@ -95,23 +136,15 @@ const ok = (c, m) => { if (c) passes++; else { fails++; console.log('  FAIL', m)
   await p.click('[data-mt-stop]'); await p.waitForTimeout(300);
   ok(await p.locator('[data-mt-dialog="stop"]').count() === 0 && (await st()).groups[0].stop['d:1'] === 1, 'Stop with the grade is saved');
   ok(/Stopped with the grade · \d+ lessons? to come back to/.test(await p.locator(card + ' [data-mt-status]').innerText()), 'the card says it stopped and how many lessons to come back to');
-  // ----- the test day (Thu 17 Dec): the tests take over the card
-  await day('2026-12-17');
-  const due = card + ' [data-mt-due]';
-  ok(await p.locator(due + ' .mt-test.big').count() >= 2 && /Must take/i.test(await p.locator(due + ' [data-mt-test^="exam:"]').innerText()), 'test day: big numbered boxes, the domain test is a must');
-  ok(await p.locator(card + ' .mt-days').count() === 0, 'the lessons fold away on a test day');
-  await p.click(due + ' [data-mt-test^="exam:"] [data-mt-give]'); await p.waitForTimeout(200);
-  ok((await st()).groups[0].given['exam:G3:1'] === 'g', 'Mark given is saved');
-  await shot('4-test-days');
-  // ----- a new domain (Sun 3 Jan): ONE pop-up for all groups
-  await day('2027-01-03'); await p.waitForSelector('[data-mt-dialog="next"]');
+  // ----- a new domain (Sun 17 Jan: Grade 3 Priority starts Fractions in W17): ONE pop-up for all groups
+  await day('2027-01-17'); await p.waitForSelector('[data-mt-dialog="next"]');
   ok(await p.locator('[data-mt-next-group]').count() === 2, 'one pop-up lists both groups');
   ok(await p.locator(`[data-mt-next-group="${F}"] [data-mt-f="strand"]`).inputValue() === 'fractions-decimals-percentages', 'the intervention group is offered the strand of the new domain');
   ok(/Continue grade level/.test(await p.locator(`[data-mt-next-group="${A}"] .mt-seg .on`).innerText()) && /Continue intervention/.test(await p.locator(`[data-mt-next-group="${F}"] .mt-seg .on`).innerText()), 'each group is filled in: continue its pathway');
   await shot('5-all-groups-pop-up');
   await p.click('[data-mt-confirm]'); await p.waitForTimeout(400); S = await st();
   ok(await p.locator('[data-mt-dialog="next"]').count() === 0 && S.groups[1].strand === 'fractions-decimals-percentages' && S.groups[0].ok['d:2'] === 1, 'Confirm saves every group');
-  ok(/Fractions/.test(await p.locator(card + ' .mt-what').innerText()), 'the grade level group is on the new domain');
+  ok(/Fractions/i.test(await p.locator(card + ' .mt-what').innerText()), 'the grade level group is on the new domain');
   await p.reload(); await p.waitForSelector('[data-mt-group]'); await p.waitForTimeout(600);
   ok(await p.locator('[data-mt-dialog]').count() === 0, 'no pop-up again after Confirm');
   await shot('6-new-domain');
