@@ -1,6 +1,20 @@
 {
  "note": "regen-80 round 3 (18 Dec): more PK to G3 picture problems (types/pk2.js). nparam: the lesson's number goes into params.d.",
  "rules": [
+  {"type": "pv_orderpic", "match": "^Count each group\\. Write the numbers from smallest to greatest\\. \\| , ,$", "grades": "G1 G2", "params": {}, "number": "(\\d+)\\D*$", "nparam": "d", "answer": "^A = \\d\\d, B = \\d\\d, C = \\d\\d\\. \\d\\d, \\d\\d, \\d\\d", "note": "regen-80 round 6"},
+  {"type": "pk_matchlines", "match": "^Match (?:the cards to the numbers|each card to its number)\\. \\|$", "grades": "PK", "params": {"say": ["^(Match[^|]+\\.)", 1, "str"], "k": 3}, "number": "to (\\d+)", "nparam": "d", "note": "regen-80 round 6: draw lines, one right set (teacher check, the key draws the lines)"},
+  {"type": "pk_matchlines", "match": "^Match the numbers to the dot plates\\. \\|$", "grades": "PK", "params": {"say": ["^(Match[^|]+\\.)", 1, "str"], "k": 3, "look": "plate"}, "number": "to (\\d+)", "nparam": "d"},
+  {"type": "pk_matchlines", "match": "^Match (?:the plates to the numbers|the number to the plate)\\. \\|$", "grades": "PK", "params": {"say": ["^(Match[^|]+\\.)", 1, "str"], "k": 2, "look": "plate"}, "number": "to (\\d+)", "nparam": "d"},
+  {"type": "pk_matchlines", "match": "^Match (?:the number|each picture to its number)\\. \\|$", "grades": "PK", "params": {"say": ["^(Match[^|]+\\.)", 1, "str"], "k": 2}, "number": "to (\\d+)", "nparam": "d"},
+  {"type": "pk_matchlines", "match": "^Match the same number\\. \\|$", "grades": "PK", "params": {"say": ["^(Match[^|]+\\.)", 1, "str"], "k": 2, "d": 5}, "nparam": "x", "answer": "to 5\\b"},
+  {"type": "pk_matchlines", "match": "^Match the plate to the ten frame\\. \\|$", "grades": "PK", "params": {"to": "frame", "k": 2}, "number": "ten frame of (\\d+)", "nparam": "d"},
+  {"type": "pk_matchlines", "match": "^Match each group to 1 less\\. \\|$", "grades": "PK", "params": {"to": "less", "k": 2, "obj": ["(frogs|ducks|fish|apples)", 1, "str", "answer"]}, "number": "(\\d+) (?:frogs|ducks|fish|apples) to", "nparam": "d"},
+  {"type": "pk_matchlines", "match": "^Match the parts that make 10\\. \\|$", "grades": "PK", "params": {"to": "bond", "k": 2, "d": 10}, "nparam": "x"},
+  {"type": "pv_shows", "match": "^Circle all the pictures that show (2[1-9]|[3-9]\\d)\\. \\| A B C$", "grades": "G1 G2", "params": {"q": "all", "k": 3}, "number": "show (\\d+)", "nparam": "d", "note": "regen-80 round 6: circle-all with a fixed set (base 10 pictures)"},
+  {"type": "pv_shows", "match": "^Which pictures show ([1-9]0)\\? Circle the letters\\. \\|$", "grades": "K", "params": {"q": "which"}, "number": "show (\\d+)", "nparam": "d", "answer": "^[A-D] and [A-D]\\b"},
+  {"type": "pv_shows", "match": "^Circle the models that show (\\d\\d)\\. \\| A B C D$", "grades": "G1 G2", "params": {"q": "models", "flex": 1, "r3": 1}, "number": "show (\\d+)", "nparam": "d", "answer": "^[A-D], [A-D] and [A-D]$"},
+  {"type": "pk_drawpv", "match": "^Draw (\\d\\d) with tens and ones\\. Then complete\\. \\| \\d+ = \\+$", "grades": "G1 G2", "params": {"how": "tens", "box": "plus", "q": "with"}, "number": "Draw (\\d+)", "nparam": "d"},
+  {"type": "pk_drawpv", "match": "^Draw tens and ones to show (\\d\\d)\\. Write the parts\\. \\|$", "grades": "K G1", "params": {"how": "tens", "box": "and", "q": "parts"}, "number": "show (\\d+)", "nparam": "d"},
   {
    "type": "pk_plates",
    "match": "^Find 2 plates that make (\\d+)\\. \\|$",

@@ -341,6 +341,29 @@ const solve = {
     return { answer: [String(a), String(b)], score: [dp, dp === 2 && u < 10 ? 1 : 0] };
   },
   fractions_dec_numline(p, H) {
+    let mk;
+    // round 10 (r6): draw arrows / mark and label points; the key picture has a red arrow (and a letter) at each number
+    if ((mk = /^(?:Draw (?:an arrow|arrows) (?:to show |to )(.+)\.|Mark and label each point: (.+)|Mark and label each point on the number line: (.+))$/.exec(p.prompt))) {
+      const key = p.meta.keyPicture, tk = ticks(p.picture), lab = texts(H.part(p.picture, 'line')).map((t) => t.t);
+      const xs = [...H.part(p.picture, 'line').matchAll(/<text x="([\d.]+)"/g)].map((m) => +m[1]);
+      const v0 = dparse(lab[0]), v1 = dparse(lab[lab.length - 1]), u0 = same(v0[0], v0, 3), u1 = same(v1[0], v1, 3);
+      const i0 = tk.findIndex((x) => Math.abs(x - xs[0]) < 0.02), i1 = tk.findIndex((x) => Math.abs(x - xs[xs.length - 1]) < 0.02), step = (u1 - u0) / (i1 - i0);
+      H.ok(tk.length === 11 && Number.isInteger(step) && !/data-part="key/.test(p.picture), 'fractions_dec_numline: mark: an empty line of 10 jumps');
+      let want, names = null;
+      if (mk[1]) want = mk[1].split(/, | and /);
+      else if (mk[2]) { const it = [...mk[2].matchAll(/([A-D]) is ([\d.]+)\./g)]; names = it.map((m) => m[1]); want = it.map((m) => m[2]); H.ok(it.map((m) => m[0]).join(' ') === mk[2], 'fractions_dec_numline: mark: label wording'); }
+      else { const it = [...mk[3].matchAll(/([A-D]) ([\d.]+)/g)]; names = it.map((m) => m[1]); want = it.map((m) => m[2]); H.ok(it.map((m) => m[0]).join(', ') === mk[3], 'fractions_dec_numline: mark: label2 wording'); }
+      H.ok(want.length === (/^Draw an arrow /.test(p.prompt) ? 1 : want.length) && new Set(want).size === want.length, 'fractions_dec_numline: mark: different numbers');
+      want.forEach((w, j) => {
+        const g = H.part(key, 'key' + j), x = +/<line x1="([\d.]+)"/.exec(g)[1], at = tk.findIndex((t) => Math.abs(t - x) < 0.02);
+        H.ok(at > 0 && at < 10 && dtrim(dfmt(u0 + step * (at - i0), 3)) === w, 'fractions_dec_numline: mark: the key arrow sits on ' + w);
+        if (names) H.ok(texts(g).map((t) => t.t).join('') === names[j], 'fractions_dec_numline: mark: the key letter');
+      });
+      H.ok(!H.part(key, 'key' + want.length), 'fractions_dec_numline: mark: one key arrow for each number');
+      const and = (a) => (a.length === 1 ? a[0] : a.slice(0, -1).join(', ') + ' and ' + a[a.length - 1]);
+      const keyText = names ? and(want.map((w, j) => names[j] + ' at ' + w)) : (want.length === 1 ? 'An arrow at ' : 'Arrows at ') + and(want);
+      return { answer: [], key: keyText, score: [step === 100 ? 0 : step === 10 ? 1 : 2, u0 ? 1 : 0, -lab.length] };
+    }
     const tk = ticks(p.picture), lab = texts(H.part(p.picture, 'line')).map((t) => t.t), ax = arrowX(H, p.picture);
     const xs = [...H.part(p.picture, 'line').matchAll(/<text x="([\d.]+)"/g)].map((m) => +m[1]);
     const dp = Math.max(...lab.map((s) => dparse(s)[1]), 1);
@@ -414,6 +437,24 @@ const solve = {
   },
   fractions_dec_pv(p, H) {
     const order = ['T', 'O', 't', 'h', 'th'], cols = order.filter((k) => H.part(p.picture, 'col' + k));
+    let mk;
+    // round 10 (r6): draw counters (the key shows them) or write the digits in the chart; the chart starts empty
+    if ((mk = /^(?:Draw counters to show ([\d.]+)\.|Write ([\d.]+) in the chart\.( One digit in each column\.)?)$/.exec(p.prompt))) {
+      const n = mk[1] || mk[2], [w, f] = n.split('.'), digs = w.split('').concat(f.split(''));
+      const want = (w.length === 2 ? ['T', 'O'] : ['O']).concat(['t', 'h', 'th'].slice(0, f.length));
+      H.ok(JSON.stringify(cols) === JSON.stringify(want) && cols.every((k) => !/<circle/.test(H.part(p.picture, 'col' + k))), 'fractions_dec_pv: an empty chart with a column for each digit of ' + n);
+      const NAME = { T: ['ten', 'tens'], O: ['one', 'ones'], t: ['tenth', 'tenths'], h: ['hundredth', 'hundredths'], th: ['thousandth', 'thousandths'] };
+      const score = [cols.length, /0/.test(f) ? 1 : 0];
+      if (mk[1]) {
+        const key = p.meta.keyPicture, got = cols.map((k) => (H.part(key, 'col' + k).match(/<circle/g) || []).length);
+        H.ok(got.join('') === digs.join(''), 'fractions_dec_pv: the key has the counters for each digit');
+        const said = cols.map((k, i) => digs[i] + ' ' + NAME[k][+digs[i] === 1 ? 0 : 1]);
+        return { answer: [], key: said.length === 1 ? said[0] : said.slice(0, -1).join(', ') + ' and ' + said[said.length - 1], score };
+      }
+      const cap = { T: 'Tens', O: 'Ones', t: 'Tenths', h: 'Hundredths', th: 'Thousandths' };
+      H.ok(p.frame === cols.map((k) => cap[k] + ' []').join('   '), 'fractions_dec_pv: write: one box for each column');
+      return { answer: digs, score };
+    }
     const dig = {}; cols.forEach((k) => { dig[k] = (H.part(p.picture, 'col' + k).match(/<circle/g) || []).length; });
     const w = cols.filter((k) => k === 'T' || k === 'O').map((k) => dig[k]).join(''), f = cols.filter((k) => k !== 'T' && k !== 'O').map((k) => dig[k]).join('');
     H.ok(cols.includes('O'), 'fractions_dec_pv: the chart has a ones column');
@@ -649,6 +690,10 @@ const params = {
   fractions_dec_convert: [{ dir: 'todec' }, { dir: 'tofrac' }, { dir: 'todec', form: 'words' }],
   fractions_dec_shaded: [{}, { as: 'fraction' }],
   fractions_dec_digit: [{}, { ask: 'times', grades: ['G5'] }],
+  // round 10 (r6): draw it / mark it forms
+  fractions_dec_pv: [{}, { form: 'draw' }, { form: 'write' }, { form: 'write', one: 1 }, { form: 'draw', tier: 0, grades: ['G3'] }, { form: 'draw', tier: 3, grades: ['G4'] }, { form: 'write', tier: 2, grades: ['G5'] }],
+  fractions_dec_numline: [{}, { form: 'mark', ask: 'to', k: 2 }, { form: 'mark', ask: 'show', k: 1 }, { form: 'mark', ask: 'label', k: 3 }, { form: 'mark', ask: 'label2', k: 3 },
+    { form: 'mark', ask: 'to', k: 2, tier: 0, grades: ['G3'] }, { form: 'mark', ask: 'show', k: 1, tier: 2, grades: ['G3'] }, { form: 'mark', ask: 'label2', k: 3, tier: 4, grades: ['G4'] }],
   fractions_dec_shift: [{ op: '÷', power: 1 }, { op: '÷', power: 2 }, { op: '÷', power: 3 }, { op: '×', power: 1 }, { op: '×', power: 2 }, { op: '×', power: 3 },
     { op: '×', power: 2, exp: true, grades: ['G5'] }, { op: '÷', power: 3, exp: true, grades: ['G5'] }]
 };

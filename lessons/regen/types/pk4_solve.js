@@ -77,6 +77,24 @@ module.exports = {
       return { answer: [p.choices.letters[correct[0]] || ''], correct, score: [D, it.length, extra] };
     },
 
+    pv_ways(p, H) {
+      const lines = p.frame.split('\n'), out = [];
+      H.ok(/^(Partition (\d+) in (\d) ways|Find (\d) ways to partition (\d+)|Exchange 1 ten for 10 ones\. Complete)\.$/.test(p.prompt), 'pv_ways: the question');
+      let n = null;
+      for (const ln of lines) {
+        const a = /^(\d+) = (\d+) \+ \[\]$/.exec(ln), b = /^(\d+) = (\d+) tens? and \[\] ones?$/.exec(ln), m = a || b;
+        H.ok(!!m, 'pv_ways: each line is a partition with one box');
+        if (!m) return { answer: [''], score: [0] };
+        if (n == null) n = +m[1];
+        H.ok(+m[1] === n, 'pv_ways: the same number on each line');
+        const part = a ? +a[2] : 10 * +b[2];
+        out.push(n - part);
+      }
+      H.ok(out.every((x, i) => x > 0 && (i === 0 || x === out[i - 1] + 10)) && out[0] < 20, 'pv_ways: one more ten moves to the ones each line');
+      const pm = /(\d+)/.exec(p.prompt.replace(/ in \d ways| \d ways to/, ''));
+      if (!/Exchange/.test(p.prompt)) H.ok(pm && +pm[1] === n && new RegExp('(in|Find) ' + lines.length + ' ways').test(p.prompt), 'pv_ways: the prompt names the number and the ways');
+      return { answer: out.map(String), score: [n] };
+    },
     pv_half(p, H) {
       const m = /^(?:Half of ([\d,]+)|([\d,]+) ÷ 2) = \[\]$/.exec(p.frame);
       H.ok(!!m && (p.prompt === 'Complete.' || p.prompt === 'Find half.'), 'pv_half: the sum');
@@ -94,6 +112,7 @@ module.exports = {
       { ask: 'parts', blank: 'all', tid: 'D6', grades: 'G4' }, { ask: 'flex', num: 674000, grades: 'G4' }, { ask: 'whole', grades: 'G2 G3' }, { ask: 'parts', blank: 1, num: 425, grades: 'G2 G3' }],
     pv_pick: [{ ask: 'times' }, { ask: 'times', k: 3 }, { ask: 'times', q: 'look' }, { ask: 'tenth' }, { ask: 'tenth', q: 'words', k: 3 }, { ask: 'place' },
       { ask: 'round' }, { ask: 'round', edge: 1 }, { ask: 'round', edge: 2, num: 40000 }, { ask: 'times', k: 3, num: 8240 }, { ask: 'place', num: 834492 }, { ask: 'round', q: 'circle', edge: 1, num: 300000 }, { ask: 'round', q: 'short', k: 3, num: 500000, grades: 'G5' }],
+    pv_ways: [{ say: 'part' }, { say: 'find', ways: 3 }, { say: 'exch', form: 'tens', grades: 'G2' }, { say: 'part', num: 45 }, { say: 'part', start: 1, num: 63 }],
     pv_half: [{}, { q: 'half' }, { q: 'find' }, { num: 1000, grades: 'G3 G4 G5' }, { q: 'half', num: 10 }, { num: 500 }, { q: 'find', num: 10000, grades: 'G3 G4 G5' }, { num: 1000000, grades: 'G4 G5' }]
   }
 };

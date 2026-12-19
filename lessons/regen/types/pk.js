@@ -228,13 +228,17 @@
   //   same   Draw the same number of dots. (a plate of dots and an empty plate)
   //   make10 Draw counters to make 10. (a ten frame with some counters; params.box: 6 and [] make 10.)
   //   makeN  Make 8. Draw more counters. (a full top row)
-  //   teen   Draw counters to show 12. (2 empty ten frames; params.box: 12 has 1 ten and [] ones.)
+  //   teen   Draw counters to show 12. (2 empty ten frames; params.box: 12 has 1 ten and [] ones. / params.box 'is10':
+  //          12 is 10 and [].; params.q 'fill': Draw 18. Fill the first ten frame. Draw the ones in the next frame.)
+  //   teen10 the first ten frame is full: Draw the counters for 13. (params.q 'for') / Draw 2 pom-poms in the empty box.
+  //          Make 12. (params.q 'make', params.obj: a box of 10 and an empty box; regen-80 round 6)
   // A drawing has no boxes: meta.check 'teacher', meta.answerText what the drawing shows, meta.keyPicture the finished
   // picture (the drawn part in blue).
   var DR_TIERS = {
     n: [{ dlo: 1, dhi: 3, simple: 1 }, { dlo: 4, dhi: 6, simple: 1 }, { dlo: 7, dhi: 8, simple: 1 }, { dlo: 9, dhi: 10, simple: 1 }],
     n5: [{ dlo: 1, dhi: 1, simple: 1 }, { dlo: 2, dhi: 4, simple: 1 }, { dlo: 5, dhi: 5, simple: 1 }],
     teen: [{ dlo: 11, dhi: 12, simple: 1 }, { dlo: 13, dhi: 15, simple: 1 }, { dlo: 16, dhi: 18, simple: 1 }, { dlo: 19, dhi: 20, simple: 1 }],
+    teen10: [{ dlo: 11, dhi: 11, simple: 1 }, { dlo: 12, dhi: 14, simple: 1 }, { dlo: 15, dhi: 17, simple: 1 }, { dlo: 18, dhi: 19, simple: 1 }],
     make10: [{ dlo: 1, dhi: 2, simple: 1 }, { dlo: 3, dhi: 6, simple: 1 }, { dlo: 7, dhi: 8, simple: 1 }, { dlo: 9, dhi: 9, simple: 1 }],
     makeN: [{ dlo: 4, dhi: 5, simple: 1 }, { dlo: 6, dhi: 8, simple: 1 }, { dlo: 9, dhi: 10, simple: 1 }],
     more: [{ dlo: 1, dhi: 3, simple: 1 }, { dlo: 4, dhi: 6, simple: 1 }, { dlo: 7, dhi: 8, simple: 1 }, { dlo: 9, dhi: 9, simple: 1 }],
@@ -251,7 +255,17 @@
   // the picture: the things given (left) and the empty place to draw; key: the drawn things in blue
   function drPic(v, P, key) {
     var a = P.ask || 'n', n = v.n, body = '', W = 0, H = 0, s = 44;
-    if (a === 'teen') {
+    if (a === 'teen10' && P.q === 'make') {
+      var bs = 40, bw = 5 * bs + 24, bh = 2 * bs + 24;
+      body += '<rect x="0" y="0" width="' + bw + '" height="' + bh + '" rx="14" fill="#fff" stroke="#4a7a2a" stroke-width="2.5"/><g data-part="given">' + grid('dot', 10, 5, bs, 12, 12, RED) + '</g>';
+      body += '<rect x="' + (bw + 30) + '" y="0" width="' + bw + '" height="' + bh + '" rx="14" fill="#fff" stroke="#4a7a2a" stroke-width="2.5" stroke-dasharray="8 6"/>';
+      body += '<g data-part="drawn">' + (key ? grid('dot', n - 10, 5, bs, bw + 42, 12, BLUE) : '') + '</g>';
+      W = 2 * bw + 30; H = bh;
+    } else if (a === 'teen10') {
+      var fs2 = 40;
+      body += '<g data-part="given">' + frame(10, 0, 0, fs2, 10, RED) + '</g><g data-part="drawn">' + frame(0, 5 * fs2 + 20, 0, fs2, 10, RED, key ? n - 10 : 0, BLUE) + '</g>';
+      W = 10 * fs2 + 20; H = 2 * fs2;
+    } else if (a === 'teen') {
       var fs = 40;
       body += '<g data-part="frames">' + frame(key ? 10 : 0, 0, 0, fs, 10, BLUE) + frame(key ? n - 10 : 0, 5 * fs + 20, 0, fs, 10, BLUE) + '</g>';
       W = 10 * fs + 20; H = 2 * fs;
@@ -304,7 +318,7 @@
   }
   Regen.register('pk_draw', {
     label: 'Draw it (counters, dots, things)', grades: ['PK', 'K'], defaults: {},
-    tiers: function (P) { var t = DR_TIERS[drKey(P)]; return P.box && P.ask === 'teen' ? TEEN_BOX : t; },
+    tiers: function (P) { var t = DR_TIERS[drKey(P)]; return P.box === 1 && P.ask === 'teen' ? TEEN_BOX : t; },
     defaultTier: function (P, list) { return tierOfD(list, P.d, 'd', 1); },
     pick: function (r, t, P) {
       var a = P.ask || 'n';
@@ -316,7 +330,10 @@
         else if (a === 'more') { v.n = d; v.draw = 1; }
         else { v.n = d; v.draw = d; }
         if (a === 'teen' && P.box && d === 11) continue;
+        if (a === 'teen' && P.box === 'is10' && d === 20) continue;
+        if (a === 'color' && P.holder === 'frame10' && d >= 10) continue;   // color some: at least 1 stays white
         if (a === 'color') v.m = P.holder === 'frame10' ? 10 : Math.min(12, d + ri(r, 2, 3));
+        if (a === 'n' && P.holder === 'frame5') v.dots = ri(r, 0, 1);   // only 5 numbers: dots or counters gives a full practice page
         return v;
       }
       throw new Error('pk_draw');
@@ -326,7 +343,7 @@
       var said = P.word ? NUMW(n) : String(n), steps;
       var thingWord = function (k) { return P.obj ? (k === 1 ? String(P.obj).replace(/s$/, '') : P.obj) : 'counters'; };
       if (a === 'n') {
-        var h = P.holder || 'box', what = h === 'plate' ? 'dots' : h === 'box' ? thingWord(n) : 'counters';
+        var h = P.holder || 'box', what = h === 'plate' || (h === 'frame5' && v.dots) ? 'dots' : h === 'box' ? thingWord(n) : 'counters';
         if (n === 1) what = what.replace(/s$/, '');
         prompt = 'Draw ' + said + ' ' + what + (h === 'plate' ? ' on the plate' : h === 'frame5' ? ' on the five frame' : h === 'frame10' ? ' on the ten frame' : '') + '.' + (P.top ? ' Fill the top row first.' : '');
         txt = n + ' ' + what + ' drawn' + (h === 'frame10' && n > 5 ? ': 5 on top and ' + (n - 5) + ' below' : '');
@@ -360,9 +377,16 @@
         prompt = 'Make ' + n + '. Draw more counters.';
         txt = v.draw + (v.draw === 1 ? ' counter' : ' counters') + ' drawn: ' + v.given + ' and ' + v.draw + ' make ' + n;
         steps = [{ text: 'Count the counters: ' + v.given + '.', change: String(v.given), say: 'There are ' + v.given + '.' }, { text: 'Count on to ' + n + '.', change: (v.given + 1) + ' ... ' + n, say: 'Draw one and count on.' }, { text: v.given + ' and ' + v.draw + ' make ' + n + '.', change: txt, say: 'Stop at ' + n + '.' }];
+      } else if (a === 'teen10') {
+        var pw = P.obj || 'counters', ones = n - 10;
+        prompt = P.q === 'make' ? 'Draw ' + ones + ' ' + (ones === 1 ? pw.replace(/s$/, '') : pw) + ' in the empty box. Make ' + n + '.' : 'Draw the counters for ' + n + '.';
+        txt = ones + ' ' + (ones === 1 ? pw.replace(/s$/, '') : pw) + ' drawn in the empty ' + (P.q === 'make' ? 'box' : 'frame') + ': 10 and ' + ones + ' is ' + n;
+        steps = [{ text: 'Count the full ' + (P.q === 'make' ? 'box' : 'ten frame') + ': 10.', change: '10', say: 'A full ten is 10.' }, { text: 'Count on from 10 to ' + n + '.', change: '11 ... ' + n, say: 'Draw one and count on.' }, { text: '10 and ' + ones + ' is ' + n + '.', change: txt, say: 'Stop at ' + n + '.' }];
       } else {   // teen
         prompt = 'Draw counters to show ' + n + '.';
-        if (P.box) { frameT = n + ' has 1 ten and [] ones.'; ans = [String(n - 10)]; }
+        if (P.q === 'fill') prompt = 'Draw ' + n + '. Fill the first ten frame. Draw the ones in the next frame.';
+        if (P.box === 'is10') { frameT = n + ' is 10 and [].'; ans = [String(n - 10)]; }
+        else if (P.box) { frameT = n + ' has 1 ten and [] ones.'; ans = [String(n - 10)]; }
         txt = '10 in the first frame and ' + (n - 10) + ' in the second';
         steps = [{ text: 'Fill the first ten frame: 10.', change: '10', say: 'A full ten frame is 10.' }, { text: 'Draw the ones in the next frame.', change: String(n - 10), say: '10 and ' + (n - 10) + ' make ' + n + '.' }, { text: n + ' has 1 ten and ' + (n - 10) + ' ones.', change: P.box ? String(n - 10) : txt, say: 'Count on from 10 to check.' }];
       }
@@ -762,6 +786,202 @@
       ch = { style: 'circle', items: its, right: its.indexOf(w2), why: its.map(function (w) { return w === w2 ? '' : x + ' is not ' + w + ' ' + y; }), pre: x + ' is', post: y + '.' };
       steps = [{ text: 'Compare ' + x + ' and ' + y + '.', change: x + ' and ' + y, say: x > 10 || y > 10 ? 'Compare the tens, then the ones.' : 'Count both. Which is more?' }, { text: x + ' is ' + w2 + ' ' + y + '.', change: 'circle ' + w2, say: 'Circle ' + w2 + '.' }];
       return { prompt: prompt, frame: '', picture: '', ans: [w2], steps: steps, mistake: '', choices: ch, meta: { max: Math.max(x, y) } };
+    }
+  });
+
+
+  // ======================================================================== pk_colors (color the parts; regen-80 round 6)
+  // A teacher-checked drawing with ONE right finished picture: "Color 1 red. Color 3 blue." / "Color 1 red. Color 4 yellow."
+  // (a row of empty counters, as many as the whole) / "Draw 2 red dots and 2 blue dots." (an empty box) / "Color 6 red,
+  // 2 yellow, 2 blue." (3 parts; the top tier 4 parts of 10) / "Color 10 cubes yellow. Color 9 cubes blue." (2 rows of 10
+  // cubes). params.q color | draw | list | cubes; params.c1, c2, c3: the lesson's colors; params.a, b, c: its numbers (the
+  // whole picks the Same tier). The key colors the counters part by part (<g data-part="c0">, "c1" ...).
+  var PCOL = { red: RED, blue: BLUE, yellow: '#f2b705', green: '#3f9b3a' };
+  var CO_TIERS = {
+    two: [{ wlo: 2, whi: 3, k: 2, simple: 1 }, { wlo: 4, whi: 5, k: 2, simple: 1 }, { wlo: 6, whi: 8, k: 2, simple: 1 }, { wlo: 9, whi: 10, k: 2, simple: 1 }],
+    list: [{ wlo: 3, whi: 5, k: 3, simple: 1 }, { wlo: 6, whi: 8, k: 3, simple: 1 }, { wlo: 10, whi: 10, k: 3, simple: 1 }, { wlo: 10, whi: 10, k: 4, simple: 1 }],
+    cubes: [{ wlo: 11, whi: 13, k: 2, simple: 1 }, { wlo: 14, whi: 16, k: 2, simple: 1 }, { wlo: 17, whi: 19, k: 2, simple: 1 }, { wlo: 20, whi: 20, k: 2, simple: 1 }]
+  };
+  function coKey(P) { return P.q === 'list' ? 'list' : P.q === 'cubes' ? 'cubes' : 'two'; }
+  function coCols(P, k) {
+    var c = [P.c1 || 'red', P.c2 || 'blue', P.c3 || 'yellow'];
+    var rest = ['red', 'blue', 'yellow', 'green'].filter(function (x) { return c.indexOf(x) < 0; });
+    while (c.length < k) c.push(rest.shift());
+    return c.slice(0, k);
+  }
+  function coPic(v, P, key) {
+    var w = v.parts.reduce(function (x, y) { return x + y; }, 0), cols = coCols(P, v.parts.length), s = 52, body = '', W, H;
+    var at = function (i) { var per = P.q === 'cubes' ? 10 : 5; return [(i % per) * s + s / 2, Math.floor(i / per) * s + s / 2]; };
+    if (P.q === 'draw') {
+      var c3 = cols5(Math.max(w, 5)); W = c3 * s + 40; H = Math.max(2, Math.ceil(w / c3)) * s + 40;
+      body += '<rect x="0" y="0" width="' + W + '" height="' + H + '" rx="16" fill="#fff" stroke="#4a7a2a" stroke-width="2.5" stroke-dasharray="8 6"/>';
+      if (key) { var j = 0; v.parts.forEach(function (n, pi) { var b = ''; for (var i = 0; i < n; i++, j++) b += dot(20 + (j % c3) * s + s / 2, 20 + Math.floor(j / c3) * s + s / 2, s * 0.36, PCOL[cols[pi]]); body += '<g data-part="c' + pi + '">' + b + '</g>'; }); }
+    } else {
+      var per = P.q === 'cubes' ? 10 : 5, idx = 0;
+      W = Math.min(w, per) * s; H = Math.ceil(w / per) * s;
+      if (!key) {
+        for (var i2 = 0; i2 < w; i2++) {
+          var q = at(i2);
+          body += P.q === 'cubes' ? '<rect data-slot="1" x="' + r1(q[0] - s * 0.42) + '" y="' + r1(q[1] - s * 0.42) + '" width="' + r1(s * 0.84) + '" height="' + r1(s * 0.84) + '" fill="#fff" stroke="' + INK + '" stroke-width="2"/>'
+            : '<circle data-slot="1" cx="' + r1(q[0]) + '" cy="' + r1(q[1]) + '" r="' + r1(s * 0.38) + '" fill="#fff" stroke="' + INK + '" stroke-width="2"/>';
+        }
+      } else {
+        v.parts.forEach(function (n, pi) {
+          var b = '';
+          for (var i = 0; i < n; i++, idx++) {
+            var q = at(idx);
+            b += P.q === 'cubes' ? '<rect data-cube="1" x="' + r1(q[0] - s * 0.42) + '" y="' + r1(q[1] - s * 0.42) + '" width="' + r1(s * 0.84) + '" height="' + r1(s * 0.84) + '" fill="' + PCOL[cols[pi]] + '" stroke="' + INK + '" stroke-width="2"/>'
+              : dot(q[0], q[1], s * 0.38, PCOL[cols[pi]]);
+          }
+          body += '<g data-part="c' + pi + '">' + b + '</g>';
+        });
+      }
+    }
+    return svgWrap(r1(W + 8), r1(H + 8), '<g transform="translate(4,4)">' + body + '</g>', key ? 'colored parts' : 'color the parts');
+  }
+  Regen.register('pk_colors', {
+    label: 'Color the parts (a set number in each color)', grades: ['PK', 'K'], defaults: {},
+    tiers: function (P) { return CO_TIERS[coKey(P)]; },
+    defaultTier: function (P, list) {
+      var w = (P.a || 0) + (P.b || 0) + (P.c || 0);
+      if (!w) return 1;
+      for (var i = 0; i < list.length; i++) if (list[i].wlo <= w && w <= list[i].whi) return i;
+      return 1;
+    },
+    pick: function (r, t, P) {
+      for (var tries = 0; tries < 300; tries++) {
+        var w = ri(r, t.wlo, t.whi), parts = [];
+        if (P.q === 'cubes') parts = [10, w - 10];
+        else {
+          var left = w;
+          for (var i = 0; i < t.k - 1; i++) { var x = ri(r, 1, left - (t.k - 1 - i)); parts.push(x); left -= x; }
+          parts.push(left);
+        }
+        if (parts.some(function (x) { return x < 1; })) continue;
+        if (t.k === 2 && P.q !== 'cubes' && parts[0] === parts[1] && w > 4) continue;
+        return { parts: parts };
+      }
+      throw new Error('pk_colors');
+    },
+    build: function (v, P) {
+      var parts = v.parts, cols = coCols(P, parts.length), w = parts.reduce(function (x, y) { return x + y; }, 0), prompt;
+      var each = parts.map(function (n, i) { return n + ' ' + cols[i]; });
+      var txt = (parts.length === 2 ? each.join(' and ') : each.slice(0, -1).join(', ') + ' and ' + each[each.length - 1]) + ': ' + w + ' in all';
+      if (P.q === 'draw') prompt = 'Draw ' + parts.map(function (n, i) { return n + ' ' + cols[i] + ' ' + (n === 1 ? 'dot' : 'dots'); }).join(' and ') + '.';
+      else if (P.q === 'list') prompt = 'Color ' + each.slice(0, -1).join(', ') + ', ' + each[each.length - 1] + '.';
+      else if (P.q === 'cubes') prompt = parts.map(function (n, i) { return 'Color ' + n + ' ' + (n === 1 ? 'cube' : 'cubes') + ' ' + cols[i] + '.'; }).join(' ');
+      else prompt = each.map(function (x) { return 'Color ' + x + '.'; }).join(' ');
+      var steps = parts.map(function (n, i) { return { text: (P.q === 'draw' ? 'Draw ' : 'Color ') + n + ' ' + cols[i] + '.', change: n + ' ' + cols[i], say: 'Count ' + n + ' as you ' + (P.q === 'draw' ? 'draw' : 'color') + '.' }; });
+      steps.push({ text: 'Count them all.', change: txt, say: each.join(' and ') + ' make ' + w + '.' });
+      return { prompt: prompt, frame: '', picture: coPic(v, P, false), ans: [], steps: steps,
+        mistake: 'Coloring one too many in a color: count each color again.',
+        meta: { check: 'teacher', answerText: txt, checkNote: 'Teacher check: ' + txt + '.', keyPicture: coPic(v, P, true), max: w, n: w } };
+    }
+  });
+
+  // ======================================================================== pk_split (any 2 parts; regen-80 round 6)
+  // Show a number in 2 parts, any split: "Draw 3 dots in the 2 hoops." / "Draw 3 sheep in the 2 fields." (params.q 'hoops',
+  // params.obj, params.place 'fields') / "Draw dots on both sides. Show 8." (q 'sides': a card with 2 sides) / "Color the
+  // counters red and yellow." / "Color the five frame red and yellow." (q 'counters'; params.hw 'frame5': 5 is a five frame) /
+  // "Color 2 parts: one red, one blue. Show 7." (q 'show') / "The whole is 4. Color 2 parts." (q 'whole') / "Show 2 parts of 5.
+  // Color some red. Color the rest yellow." (q 'some').
+  // Many drawings are right: the answer says "for example" and the key shows one split (both parts 1 or more).
+  var SPL_TIERS = [{ wlo: 2, whi: 2, simple: 1 }, { wlo: 3, whi: 3, simple: 1 }, { wlo: 4, whi: 4, simple: 1 }, { wlo: 5, whi: 5, simple: 1 },
+    { wlo: 6, whi: 7, simple: 1 }, { wlo: 8, whi: 9, simple: 1 }, { wlo: 10, whi: 10, simple: 1 }];
+  function splCols(P) { return [P.c1 || 'red', P.c2 || (P.q === 'show' ? 'blue' : 'yellow')]; }
+  function splPic(v, P, key) {
+    var w = v.a + v.b, q = P.q || 'counters', s = 52, body = '', W, H, cols = splCols(P);
+    if (q === 'hoops' || q === 'sides') {
+      var kind = q === 'hoops' ? (kindOf(P.obj) || 'dot') : 'dot', cw = Math.max(3, Math.min(5, Math.ceil(Math.sqrt(w + 1)) + 1)) * s, ch = Math.max(2, Math.ceil(w / 3)) * s;
+      var cell = function (x0, n, nm) {
+        var b = '', c = Math.max(1, Math.min(3, n));
+        for (var i = 0; i < n; i++) b += thing(kind, x0 + (cw - c * s) / 2 + (i % c) * s + s / 2, (ch - Math.ceil(n / c) * s) / 2 + Math.floor(i / c) * s + s / 2, s, BLUE);
+        return '<g data-part="' + nm + '">' + b + '</g>';
+      };
+      for (var h = 0; h < 2; h++) {
+        var x0 = h * (cw + (q === 'sides' ? 0 : 30));
+        if (q === 'sides') body += '<rect x="' + x0 + '" y="0" width="' + cw + '" height="' + ch + '" fill="#fff" stroke="' + INK + '" stroke-width="3"/>';
+        else if (P.place === 'fields') body += '<rect x="' + x0 + '" y="0" width="' + cw + '" height="' + ch + '" rx="10" fill="#cfe8b0" stroke="#4a7a2a" stroke-width="3"/>';
+        else body += '<ellipse cx="' + r1(x0 + cw / 2) + '" cy="' + r1(ch / 2) + '" rx="' + r1(cw / 2) + '" ry="' + r1(ch / 2) + '" fill="#fff5f0" stroke="' + RED + '" stroke-width="5"/>';
+        if (key) body += cell(x0, h ? v.b : v.a, h ? 'b' : 'a');
+      }
+      W = 2 * cw + (q === 'sides' ? 0 : 30); H = ch;
+    } else {
+      var five = P.hw === 'frame5' && w === 5;
+      if (five) body += '<g>' + frame(0, 0, 0, s, 5, RED) + '</g>';
+      var per = 5, slot = '', pa = '', pb = '';
+      for (var i = 0; i < w; i++) {
+        var cx = (i % per) * s + s / 2, cy = Math.floor(i / per) * s + s / 2;
+        if (!key) { if (!five) slot += '<circle data-slot="1" cx="' + r1(cx) + '" cy="' + r1(cy) + '" r="' + r1(s * 0.38) + '" fill="#fff" stroke="' + INK + '" stroke-width="2"/>'; else slot += '<circle data-slot="1" cx="' + r1(cx) + '" cy="' + r1(cy) + '" r="' + r1(s * 0.36) + '" fill="#fff" stroke="' + INK + '" stroke-width="1.5"/>'; }
+        else if (i < v.a) pa += dot(cx, cy, s * 0.36, PCOL[cols[0]]); else pb += dot(cx, cy, s * 0.36, PCOL[cols[1]]);
+      }
+      body += key ? '<g data-part="a">' + pa + '</g><g data-part="b">' + pb + '</g>' : slot;
+      W = Math.min(w, per) * s; H = Math.ceil(w / per) * s;
+    }
+    return svgWrap(r1(W + 8), r1(H + 8), '<g transform="translate(4,4)">' + body + '</g>', key ? 'two parts' : 'show two parts');
+  }
+  Regen.register('pk_split', {
+    label: 'Show a number in 2 parts (any split)', grades: ['PK'], defaults: {},
+    tiers: function () { return SPL_TIERS; },
+    defaultTier: function (P, list) { return tierOfD(list, P.d, 'w', 2); },
+    pick: function (r, t) { var w = ri(r, t.wlo, t.whi), a = ri(r, 1, w - 1); return { a: a, b: w - a }; },
+    build: function (v, P) {
+      var w = v.a + v.b, q = P.q || 'counters', cols = splCols(P), prompt, txt, place = P.place || 'hoops';
+      var objN = function (n) { return q === 'hoops' ? (P.obj && kindOf(P.obj) ? noun(kindOf(P.obj), n) : n === 1 ? 'dot' : 'dots') : n === 1 ? 'dot' : 'dots'; };
+      if (q === 'hoops') { prompt = 'Draw ' + w + ' ' + objN(w) + ' in the 2 ' + place + '.'; txt = w + ' ' + objN(w) + ' in all, for example ' + v.a + ' in one ' + place.replace(/s$/, '') + ' and ' + v.b + ' in the other'; }
+      else if (q === 'sides') { prompt = 'Draw dots on both sides. Show ' + w + '.'; txt = 'any 2 parts that make ' + w + ', for example ' + v.a + ' and ' + v.b; }
+      else {
+        if (q === 'show') prompt = 'Color 2 parts: one ' + cols[0] + ', one ' + cols[1] + '. Show ' + w + '.';
+        else if (q === 'whole') prompt = 'The whole is ' + w + '. Color 2 parts.';
+        else if (q === 'some') prompt = 'Show 2 parts of ' + w + '. Color some ' + cols[0] + '. Color the rest ' + cols[1] + '.';
+        else prompt = P.hw === 'frame5' && w === 5 ? 'Color the five frame ' + cols[0] + ' and ' + cols[1] + '.' : 'Color the counters ' + cols[0] + ' and ' + cols[1] + '.';
+        txt = 'any 2 parts that make ' + w + ', for example ' + (q === 'whole' ? v.a + ' and ' + v.b : v.a + ' ' + cols[0] + ' and ' + v.b + ' ' + cols[1]);
+      }
+      var steps = [{ text: 'Find the whole: ' + w + '.', change: String(w), say: 'We need ' + w + ' in all.' },
+        { text: 'Make 2 parts.', change: v.a + ' and ' + v.b, say: 'For example ' + v.a + ' and ' + v.b + '.' },
+        { text: 'Check: the parts make ' + w + '.', change: txt, say: v.a + ' and ' + v.b + ' make ' + w + '.' }];
+      return { prompt: prompt, frame: '', picture: splPic(v, P, false), ans: [], steps: steps,
+        mistake: 'The 2 parts do not make ' + w + ' in all: count all of them again.',
+        meta: { check: 'teacher', answerText: txt, checkNote: 'Teacher check: ' + txt + '. Other splits of ' + w + ' are right too.', keyPicture: splPic(v, P, true), max: w, n: w } };
+    }
+  });
+
+
+  // ======================================================================== pk_towers (draw towers to compare; regen-80 round 6)
+  // "Draw towers to show 1 is less than 3." / "Draw towers to show 4 is greater than 3." / "Draw a picture to show 2 is equal
+  // to 2." (params.rel lt | gt | eq). The picture: 2 empty places with the numbers under them; the key draws the 2 towers.
+  // params.d: the lesson's bigger number.
+  var TW_TIERS = { ne: [{ dlo: 2, dhi: 2, simple: 1 }, { dlo: 3, dhi: 4, simple: 1 }, { dlo: 5, dhi: 7, simple: 1 }, { dlo: 8, dhi: 10, simple: 1 }],
+    eq: [{ dlo: 1, dhi: 1, simple: 1 }, { dlo: 2, dhi: 4, simple: 1 }, { dlo: 5, dhi: 7, simple: 1 }, { dlo: 8, dhi: 10, simple: 1 }] };
+  function twPic(a, b, key) {
+    var s = 34, gap = 120, base = 10 * s + 10, W = 2 * s + gap + 80, body = '';
+    [a, b].forEach(function (n, i) {
+      var x = 40 + i * (s + gap);
+      body += '<line x1="' + (x - 20) + '" y1="' + base + '" x2="' + (x + s + 20) + '" y2="' + base + '" stroke="#555" stroke-width="3"/>';
+      body += '<text x="' + r1(x + s / 2) + '" y="' + (base + 34) + '" text-anchor="middle" font-size="28" font-weight="700" font-family="Andika, sans-serif" fill="#1F4E8C">' + n + '</text>';
+      body += '<g data-part="' + (i ? 'b' : 'a') + '">' + (key ? tower(n, x, base, s).replace(/#3f9b3a/g, BLUE).replace(/#1d5c1a/g, '#173a6b') : '') + '</g>';
+    });
+    return svgWrap(W, base + 46, body, key ? 'towers drawn' : 'draw towers');
+  }
+  Regen.register('pk_towers', {
+    label: 'Draw towers to compare 2 numbers', grades: ['K'], defaults: {},
+    tiers: function (P) { return TW_TIERS[P.rel === 'eq' ? 'eq' : 'ne']; },
+    defaultTier: function (P, list) { return tierOfD(list, P.d, 'd', 1); },
+    pick: function (r, t, P) {
+      var hi = ri(r, t.dlo, t.dhi);
+      if (P.rel === 'eq') return { a: hi, b: hi };
+      var lo = ri(r, 1, hi - 1);
+      return P.rel === 'gt' ? { a: hi, b: lo } : { a: lo, b: hi };
+    },
+    build: function (v, P) {
+      var a = v.a, b = v.b, rel = P.rel === 'eq' ? 'is equal to' : P.rel === 'gt' ? 'is greater than' : 'is less than', sign = P.rel === 'eq' ? '=' : P.rel === 'gt' ? '>' : '<';
+      var cubes = function (n) { return n + (n === 1 ? ' cube' : ' cubes'); };
+      var txt = 'a tower of ' + cubes(a) + ' and a tower of ' + cubes(b) + ': ' + a + ' ' + sign + ' ' + b;
+      var prompt = (P.rel === 'eq' ? 'Draw a picture to show ' : 'Draw towers to show ') + a + ' ' + rel + ' ' + b + '.';
+      var steps = [{ text: 'Draw a tower of ' + cubes(a) + '.', change: cubes(a), say: 'Count as you draw.' }, { text: 'Draw a tower of ' + cubes(b) + '.', change: cubes(b), say: 'Count as you draw.' },
+        { text: 'Compare the towers.', change: txt, say: a + ' ' + rel + ' ' + b + '.' }];
+      return { prompt: prompt, frame: a + ' ' + b, picture: twPic(a, b, false), ans: [], steps: steps, mistake: 'Drawing the towers the same height: count the cubes in each tower.',
+        meta: { check: 'teacher', answerText: txt, checkNote: 'Teacher check: ' + txt + '.', keyPicture: twPic(a, b, true), max: Math.max(a, b) } };
     }
   });
 

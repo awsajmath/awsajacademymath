@@ -616,6 +616,8 @@
   // ======================================================================== pk_drawpv (draw a number with tens and ones)
   // params.how: base10 (Draw base 10 to show 47.) | counters (Draw counters to show 423.) | lines (Draw 43 with lines and
   // dots.) | tens (Draw tens and ones to show 23.); params.box: the boxes "[] tens and [] ones" (else a teacher check);
+  // params.box 'plus' / 'and' (regen-80 round 6): "47 = [] + []" / "[] and []" with params.q 'with' (Draw 47 with tens and
+  // ones. Then complete.) or 'parts' (Draw tens and ones to show 26. Write the parts.);
   // params.d: the number. The picture: an empty place value chart (Tens Ones, or Hundreds Tens Ones); the key draws it.
   var DP2 = [{ dlo: 11, dhi: 19 }, { dlo: 20, dhi: 39 }, { dlo: 40, dhi: 69 }, { dlo: 70, dhi: 99 }];
   var DP3 = [{ dlo: 101, dhi: 299 }, { dlo: 300, dhi: 599 }, { dlo: 600, dhi: 999 }];
@@ -660,6 +662,7 @@
       for (var tries = 0; tries < 200; tries++) {
         var n = ri(r, t.dlo, t.dhi);
         if (P.box && n % 10 === Math.floor(n / 10) % 10) continue;
+        if ((P.box === 'plus' || P.box === 'and') && n % 10 === 0) continue;
         if (n >= 100 && Math.floor(n / 100) > 9) continue;
         if (P.how === 'counters' && n >= 100 && (Math.floor(n / 10) % 10 > 8 || n % 10 > 8)) continue;
         return { n: n };
@@ -673,6 +676,12 @@
       var steps = [{ text: 'Find the digits of ' + n + '.', change: (D === 3 ? pvW(h, 'hundred') + ', ' : '') + pvW(t, 'ten') + ', ' + pvW(o, 'one'), say: n + ' has ' + (D === 3 ? pvW(h, 'hundred') + ', ' : '') + pvW(t, 'ten') + ' and ' + pvW(o, 'one') + '.' },
         { text: 'Draw ' + pieces + '.', change: txt, say: 'Draw each one in its column.' }];
       var keyPic = dpChart(n, D, how, true), pic = dpChart(n, D, how, false);
+      if (P.q === 'with') prompt = 'Draw ' + n + ' with tens and ones. Then complete.';
+      else if (P.q === 'parts') prompt = 'Draw tens and ones to show ' + n + '. Write the parts.';
+      if (P.box === 'plus' || P.box === 'and') {   // regen-80 round 6: 47 = [] + [] / [] and []
+        steps.push({ text: 'Write the parts: the tens and the ones.', change: (10 * t) + ' and ' + o, say: pvW(t, 'ten') + ' is ' + (10 * t) + '. ' + pvW(o, 'one') + ' is ' + o + '.' });
+        return { prompt: prompt, frame: P.box === 'plus' ? n + ' = [] + []' : '[] and []', picture: pic, ans: [String(10 * t), String(o)], steps: steps, mistake: t + ' and ' + o + ' = the digits, not what the tens are worth', meta: { keyPicture: keyPic, max: n } };
+      }
       if (P.box) {
         steps.push({ text: 'Write the tens and the ones.', change: t + ', ' + o, say: pvW(t, 'ten') + ' and ' + pvW(o, 'one') + '.' });
         return { prompt: prompt, frame: '[] ' + (t === 1 ? 'ten' : 'tens') + ' and [] ' + (o === 1 ? 'one' : 'ones'), picture: pic, ans: [String(t), String(o)], steps: steps, mistake: o + ' tens and ' + t + ' ones = the digits swapped', meta: { keyPicture: keyPic, max: n } };
@@ -829,6 +838,217 @@
         { text: 'Circle its number.', change: 'circle ' + m, say: 'The tower of ' + m + ' is missing.' }];
       return { prompt: P.q === 'which' ? 'Which tower is missing? Circle its number.' : 'Find the missing tower. Circle its number.', frame: '', picture: twPic(v.list, v.gap), ans: [String(m)], steps: steps, mistake: '',
         choices: { style: 'circle', items: items.map(String), right: 1, why: why }, meta: { max: m } };
+    }
+  });
+
+  // ======================================================================== pv_shows (circle all the base 10 pictures; regen-80 round 6)
+  // "Which pictures show 30? Circle the letters." (K: tens only) / "Circle all the pictures that show 32." / "Circle the models
+  // that show 45." (G1, G2). 3 or 4 lettered pictures of rods (tens) and cubes (ones); a FIXED number of them show the number
+  // (2, or 3 at the top tier). The others are real mistakes: the digits swapped (54 for 45), a ten too few, one too few, only
+  // the ones (4 cubes for 40). The right pictures differ: rods and cubes, place value counters (10s and 1s); flex tiers: a right picture may show a ten as 10 ones (3 tens and 15 ones for 45).
+  // params.q which | all | models; params.k: 3 or 4 pictures; params.d: the lesson's number (its Same tier); params.flex; params.r3 (3 right).
+  // A teacher check: the key loops every right picture; the answer is their letters.
+  var PS_TIERS = {
+    K: [{ nlo: 10, nhi: 20, tens: 1 }, { nlo: 30, nhi: 50, tens: 1 }, { nlo: 60, nhi: 90, tens: 1 }, { nlo: 60, nhi: 90, tens: 1, near: 1 }],
+    G: [{ nlo: 11, nhi: 19 }, { nlo: 21, nhi: 49 }, { nlo: 51, nhi: 98 }, { nlo: 21, nhi: 98, flex: 1 }, { nlo: 21, nhi: 49, flex: 1, r3: 1 }, { nlo: 51, nhi: 98, flex: 1, r3: 1 }]
+  };
+  function psCard(c, x, y, W, H) {
+    var g = '<rect x="' + r1(x) + '" y="' + r1(y) + '" width="' + W + '" height="' + H + '" rx="12" fill="#fff" stroke="#7a7a7a" stroke-width="2.5"/>';
+    if (c.s === 'disks') {   // place value counters: a 10 counter for each ten, a 1 counter for each one
+      var R = 17, d = 2 * R + 5, tc = c.t > 4 ? 3 : 2, oc = c.o > 4 ? 3 : 2, tw = c.t ? tc * d : 0, ow = c.o ? oc * d : 0;
+      var dx = x + (W - tw - ow - (c.t && c.o ? 14 : 0)) / 2, ty = y + (H - Math.ceil(c.t / tc) * d) / 2, oy = y + (H - Math.ceil(c.o / oc) * d) / 2;
+      for (var a = 0; a < c.t; a++) { var ax = dx + (a % tc) * d + d / 2, ay = ty + Math.floor(a / tc) * d + d / 2; g += '<g data-pv="10"><circle cx="' + r1(ax) + '" cy="' + r1(ay) + '" r="' + R + '" fill="#f2c300" stroke="#222" stroke-width="1.5"/>' + text(ax, ay + 6, '10', 15, '#222') + '</g>'; }
+      var ox = dx + tw + (c.t ? 14 : 0);
+      for (var b = 0; b < c.o; b++) { var bx = ox + (b % oc) * d + d / 2, by = oy + Math.floor(b / oc) * d + d / 2; g += '<g data-pv="1"><circle cx="' + r1(bx) + '" cy="' + r1(by) + '" r="' + R + '" fill="#d62828" stroke="#222" stroke-width="1.5"/>' + text(bx, by + 6, '1', 16, '#fff') + '</g>'; }
+      return g;
+    }
+    var rw = 14, rh = 120, gap = 5, rodsW = c.t * (rw + gap), cs = 18, ccols = c.o > 10 ? 4 : c.o > 6 ? 3 : 2, cubesW = c.o ? ccols * (cs + 3) : 0;
+    var x0 = x + (W - rodsW - (c.o ? cubesW + 12 : 0)) / 2, y0 = y + (H - rh) / 2;
+    for (var i = 0; i < c.t; i++) g += '<rect data-pv="10" x="' + r1(x0 + i * (rw + gap)) + '" y="' + r1(y0) + '" width="' + rw + '" height="' + rh + '" fill="#f2c300" stroke="#9a7a00" stroke-width="1.5"/>';
+    var cx0 = x0 + rodsW + 12, cy0 = y + (H - Math.ceil(c.o / ccols) * (cs + 3)) / 2;
+    for (var j = 0; j < c.o; j++) g += '<rect data-pv="1" x="' + r1(cx0 + (j % ccols) * (cs + 3)) + '" y="' + r1(cy0 + Math.floor(j / ccols) * (cs + 3)) + '" width="' + cs + '" height="' + cs + '" fill="#d62828" stroke="#7a1010" stroke-width="1.5"/>';
+    return g;
+  }
+  function psPic(cards, keys) {
+    var W = 230, H = 170, gap = 22, top = 36, body = '';
+    cards.forEach(function (c, i) {
+      var x = (i % 2) * (W + gap), y = top + Math.floor(i / 2) * (H + gap + top);
+      body += text(x + W / 2, y - 8, 'ABCD'[i], 26, NAVY) + '<g data-set="' + i + '">' + psCard(c, x, y, W, H) + (keys && keys.indexOf(i) >= 0 ? loopRect(x, y, W, H) : '') + '</g>';
+    });
+    var rows = Math.ceil(cards.length / 2);
+    return svgWrap(2 * W + gap + 20, rows * (H + gap + top) - gap + 20, '<g transform="translate(10,10)">' + body + '</g>', 'base 10 pictures');
+  }
+  function psWhy(c, n) {
+    var v = 10 * c.t + c.o, t = Math.floor(n / 10), o = n % 10;
+    if (c.t === 0) return v + ': only ' + v + (v === 1 ? ' one' : ' ones') + ', no tens';
+    if (c.o === t && c.t === o && v !== n) return v + ': the tens and ones are swapped';
+    return v + ': ' + c.t + (c.t === 1 ? ' ten' : ' tens') + ' and ' + c.o + (c.o === 1 ? ' one' : ' ones');
+  }
+  Regen.register('pv_shows', {
+    label: 'Circle all the base 10 pictures that show a number', grades: ['K', 'G1', 'G2'], defaults: {},
+    tiers: function (P) { return PS_TIERS[P.grade === 'K' ? 'K' : 'G']; },
+    defaultTier: function (P, list) {
+      if (P.d == null) return 1;
+      for (var i = 0; i < list.length; i++) if (list[i].nlo <= P.d && P.d <= list[i].nhi && !!list[i].flex === !!P.flex && !!list[i].r3 === !!P.r3) return i;
+      return 1;
+    },
+    pick: function (r, t, P) {
+      var k = t.r3 ? 4 : P.k || 4, right = t.r3 ? 3 : 2;
+      for (var tries = 0; tries < 500; tries++) {
+        var n = t.tens ? 10 * ri(r, t.nlo / 10, t.nhi / 10) : ri(r, t.nlo, t.nhi), tn = Math.floor(n / 10), o = n % 10;
+        if (!t.tens && (o === 0 || o === tn)) continue;
+        var good = [{ t: tn, o: o, s: 'rods' }];
+        if (t.flex) good.push({ t: tn - 1, o: o + 10, s: 'rods' });
+        if (good.length < right) good.push({ t: tn, o: o, s: 'disks' });
+        var bad = t.tens ? [{ t: 0, o: tn }, { t: tn - 1, o: 0 }, { t: tn + 1, o: 0 }, { t: tn - 1, o: 1 }, { t: tn - 1, o: 5 }]
+          : [{ t: o, o: tn }, { t: tn - 1, o: o }, { t: tn, o: o - 1 }, { t: tn - 1, o: o + 1 }, { t: tn + 1, o: o }];
+        if (t.near) bad = [{ t: tn - 1, o: 9 }, { t: tn, o: 1 }];
+        bad = bad.filter(function (c) { return c.t >= 0 && c.o >= 0 && c.t <= 9 && c.o <= 9 && 10 * c.t + c.o !== n && (c.t > 0 || c.o > 0); });
+        bad = shuffle(r, bad).slice(0, k - right).map(function (c) { c.s = r() < 0.5 ? 'rods' : 'disks'; return c; });
+        if (bad.length < k - right) continue;
+        var cards = shuffle(r, good.concat(bad));
+        return { n: n, cards: cards };
+      }
+      throw new Error('pv_shows');
+    },
+    build: function (v, P) {
+      var n = v.n, right = v.cards.map(function (c, i) { return 10 * c.t + c.o === n ? i : -1; }).filter(function (i) { return i >= 0; }), L = 'ABCD';
+      var q = P.q || 'all', prompt = q === 'which' ? 'Which pictures show ' + n + '? Circle the letters.' : q === 'models' ? 'Circle the models that show ' + n + '.' : 'Circle all the pictures that show ' + n + '.';
+      var txt = right.map(function (i) { return L[i]; }).join(right.length === 3 ? ', ' : ' and ').replace(/, (\w)$/, ' and $1');
+      var vals = v.cards.map(function (c, i) { return L[i] + ' is ' + (10 * c.t + c.o); }).join(', ');
+      var wrong = v.cards.map(function (c, i) { return 10 * c.t + c.o === n ? '' : L[i] + ' is ' + psWhy(c, n); }).filter(Boolean);
+      var steps = [{ text: 'Count the tens, then the ones, in each picture.', change: vals, say: 'Count the rods in tens: 10, 20, 30. Then count on the cubes.' },
+        { text: 'Find every picture that makes ' + n + '.', change: right.length + ' pictures', say: right.length + ' pictures show ' + n + '.' },
+        { text: 'Circle their letters.', change: txt, say: 'I circle ' + txt + '.' }];
+      if (v.cards.some(function (c) { return c.o >= 10; })) steps.splice(1, 0, { text: '10 ones make 1 ten.', change: 'exchange 10 ones', say: 'More than 9 cubes: make a ten.' });
+      return { prompt: prompt, frame: '', picture: psPic(v.cards, null), ans: [], steps: steps, mistake: wrong.join('; ') + '.',
+        meta: { check: 'teacher', answerText: txt, checkNote: 'Teacher check: ' + txt + '.', keyPicture: psPic(v.cards, right), max: n } };
+    }
+  });
+
+  // ======================================================================== pk_matchlines (draw lines to match; regen-80 round 6)
+  // "Match each card to its number." / "Match the numbers to the dot plates." / "Match each picture to its number." (cards on
+  // the left, numerals on the right in another order) / "Match the plate to the ten frame." (params.to 'frame') / "Match each
+  // group to 1 less." (params.to 'less': groups of the lesson's things) / "Match the parts that make 10." (params.to 'bond':
+  // numerals to numerals). params.say: the lesson's own words (no numbers in them); params.look: plate | mixed; params.k: 2 or
+  // 3 cards; params.d: the lesson's biggest number. ONE right set of lines: a teacher check, meta.keyPicture draws the lines.
+  var ML_SAY = ['Match the cards to the numbers.', 'Match each card to its number.', 'Match the numbers to the dot plates.', 'Match the plates to the numbers.',
+    'Match the number to the plate.', 'Match the number.', 'Match the same number.', 'Match each picture to its number.', 'Match the plate to the ten frame.',
+    'Match each group to 1 less.'];
+  var ML_TIERS = {
+    num: [{ nlo: 1, nhi: 2, k: 2 }, { nlo: 1, nhi: 3 }, { nlo: 3, nhi: 5 }, { nlo: 6, nhi: 8 }, { nlo: 8, nhi: 10 }, { nlo: 11, nhi: 15 }, { nlo: 15, nhi: 20 }, { nlo: 11, nhi: 20, k: 3 }],
+    frame: [{ nlo: 2, nhi: 4 }, { nlo: 3, nhi: 5 }, { nlo: 6, nhi: 8 }, { nlo: 8, nhi: 10 }, { nlo: 6, nhi: 10, k: 3 }],
+    less: [{ nlo: 2, nhi: 3 }, { nlo: 3, nhi: 5 }, { nlo: 5, nhi: 7 }, { nlo: 7, nhi: 10 }, { nlo: 5, nhi: 10, k: 3 }],
+    bond: [{ tot: 5, k: 2 }, { tot: 10, k: 2 }, { tot: 10, k: 3 }, { tot: 10, k: 4 }]
+  };
+  function mlTo(P) { return P.to === 'frame' || P.to === 'less' || P.to === 'bond' ? P.to : 'num'; }
+  function mlPic(v, P, key) {
+    var k = v.left.length, W = 170, Hh = 130, gap = 26, colGap = 150, body = '', to = mlTo(P);
+    var rx = W + colGap, rW = to === 'num' || to === 'bond' ? 90 : W;
+    v.left.forEach(function (c, i) { body += '<g data-set="' + i + '">' + shCard(c, 0, i * (Hh + gap), W, Hh) + '</g>'; });
+    v.right.forEach(function (c, j) { body += '<g data-set="' + (k + j) + '">' + shCard(c, rx, j * (Hh + gap), rW, Hh) + '</g>'; });
+    if (key) v.pairs.forEach(function (j, i) {
+      body += '<line data-key="1" data-l="' + i + '" data-r="' + j + '" x1="' + (W + 6) + '" y1="' + r1(i * (Hh + gap) + Hh / 2) + '" x2="' + (rx - 6) + '" y2="' + r1(j * (Hh + gap) + Hh / 2) + '" stroke="' + KEYC + '" stroke-width="5" stroke-linecap="round"/>';
+    });
+    return svgWrap(rx + rW + 8, k * (Hh + gap) - gap + 8, '<g transform="translate(4,4)">' + body + '</g>', key ? 'lines drawn' : 'match');
+  }
+  function mlName(c) {
+    if (c.kind === 'numeral') return String(c.n);
+    if (c.n > 10) return '10 and ' + (c.n - 10);
+    var w = c.kind === 'plate' ? (c.n === 1 ? 'dot' : 'dots') : c.kind === 'frame' ? (c.n === 1 ? 'counter' : 'counters') : Regen.objNoun(c.obj, c.n);
+    return c.n + ' ' + w;
+  }
+  Regen.register('pk_matchlines', {
+    label: 'Match: draw lines (cards to numbers)', grades: ['PK', 'K'], defaults: {},
+    tiers: function (P) { return ML_TIERS[mlTo(P)]; },
+    defaultTier: function (P, list) {
+      if (mlTo(P) === 'bond') { for (var b = 0; b < list.length; b++) if (list[b].tot === (P.d || 10) && list[b].k === (P.k || 2)) return b; return 1; }
+      if (P.d == null) return 1;
+      for (var i = 0; i < list.length; i++) if (list[i].nlo <= P.d && P.d <= list[i].nhi && !list[i].k) return i;
+      return 1;
+    },
+    pick: function (r, t, P) {
+      var to = mlTo(P), k = t.k || P.k || 2;
+      for (var tries = 0; tries < 400; tries++) {
+        var left = [], right = [], ns = [], obj = pick(r, SH_THINGS);
+        if (to === 'bond') {
+          var avail = []; for (var a = 1; a < t.tot; a++) if (a !== t.tot - a) avail.push(a);
+          ns = shuffle(r, avail).slice(0, k);
+          if (ns.some(function (x, i) { return ns.indexOf(t.tot - x) >= 0; })) continue;
+          left = ns.map(function (x) { return { n: x, kind: 'numeral' }; });
+          right = ns.map(function (x) { return { n: t.tot - x, kind: 'numeral' }; });
+        } else {
+          var pool = []; for (var x = t.nlo; x <= t.nhi; x++) pool.push(x);
+          if (pool.length < k) continue;
+          ns = shuffle(r, pool).slice(0, k);
+          if (ns.indexOf(t.nhi) < 0) continue;   // the tier's top number is always there (each tier is a real step up)
+          var kinds = P.look === 'plate' || to === 'frame' ? ['plate'] : ns.some(function (q) { return q > 10; }) ? ['frame'] : ['objs', 'plate', 'frame'];
+          kinds = shuffle(r, kinds);
+          left = ns.map(function (q, i) { var kd = kinds[i % kinds.length]; if (kd === 'plate' && q > 9) kd = 'frame'; return { n: q, kind: kd, obj: obj }; });
+          if (to === 'less' || P.obj) left.forEach(function (c) { c.kind = 'objs'; c.obj = kindOfObj(P.obj) || obj; });
+          right = ns.map(function (q) { return to === 'frame' ? { n: q, kind: 'frame' } : to === 'less' ? { n: q - 1, kind: 'objs', obj: left[0].obj } : { n: q, kind: 'numeral' }; });
+        }
+        var order = shuffle(r, right.map(function (c, i) { return i; }));
+        if (order.every(function (j, i) { return j === i; })) continue;   // the lines must cross: not straight across
+        var rr = order.map(function (j) { return right[j]; }), pairs = left.map(function (c, i) { return order.indexOf(i); });
+        if (to === 'less' && rr.some(function (c) { return c.n < 1; })) continue;
+        return { left: left, right: rr, pairs: pairs, tot: t.tot || 0 };
+      }
+      throw new Error('pk_matchlines');
+    },
+    build: function (v, P) {
+      var to = mlTo(P), prompt = to === 'bond' ? 'Match the parts that make ' + v.tot + '.' : ML_SAY.indexOf(P.say) >= 0 ? P.say : to === 'frame' ? 'Match the plate to the ten frame.' : to === 'less' ? 'Match each group to 1 less.' : 'Match each card to its number.';
+      var lines = v.left.map(function (c, i) { var rc = v.right[v.pairs[i]]; return (to === 'frame' ? 'the plate of ' + c.n : mlName(c)) + ' to ' + (to === 'frame' ? 'the ten frame of ' + rc.n : mlName(rc)); });
+      var txt = lines.join('; ');
+      var steps = [{ text: to === 'bond' ? 'Read each number.' : 'Count each card.', change: v.left.map(function (c) { return c.n; }).join(', '), say: to === 'bond' ? 'Find the part that makes ' + v.tot + '.' : 'Touch and count.' },
+        { text: to === 'less' ? 'Find the group with 1 less.' : to === 'bond' ? 'Find its partner to make ' + v.tot + '.' : 'Find the same number.', change: lines[0], say: to === 'less' ? '1 less: count back 1.' : 'They match.' },
+        { text: 'Draw a line for each one.', change: txt, say: 'Each card gets one line.' }];
+      return { prompt: prompt, frame: '', picture: mlPic(v, P, false), ans: [], steps: steps, mistake: 'Drawing a line to a number next to it, not the same number: count again.',
+        meta: { check: 'teacher', answerText: txt, checkNote: 'Teacher check: ' + txt + '.', keyPicture: mlPic(v, P, true), max: Math.max.apply(null, v.left.concat(v.right).map(function (c) { return c.n; })) } };
+    }
+  });
+  function kindOfObj(w) {
+    if (!w) return null;
+    var m = { frogs: 'frog', frog: 'frog', fish: 'fish', ducks: 'duck', duck: 'duck', apples: 'apple', apple: 'apple' };
+    return m[String(w).toLowerCase()] || null;
+  }
+
+  // ======================================================================== pv_orderpic (count base 10 groups, then order; regen-80 round 6)
+  // "Count each group. Write the numbers from smallest to greatest. | [], [], []": 3 groups A, B, C of rods (tens) and cubes
+  // (ones). The tiers go by the biggest number: teens, 20s, 30 to 49, 50 to 69, 70 to 99. params.d: the lesson's biggest number.
+  var OP_TIERS = [{ lo: 11, hi: 19 }, { lo: 20, hi: 29 }, { lo: 30, hi: 49 }, { lo: 50, hi: 69 }, { lo: 70, hi: 99 }];
+  function opPic(ns) {
+    var W = 230, H = 170, gap = 22, top = 36, body = '';
+    ns.forEach(function (n, i) {
+      var x = i * (W + gap);
+      body += text(x + W / 2, top - 8, 'ABC'[i], 26, NAVY) + '<g data-set="' + i + '">' + psCard({ t: Math.floor(n / 10), o: n % 10, s: 'rods' }, x, top, W, H) + '</g>';
+    });
+    return svgWrap(3 * W + 2 * gap + 8, top + H + 8, '<g transform="translate(4,4)">' + body + '</g>', 'base 10 groups');
+  }
+  Regen.register('pv_orderpic', {
+    label: 'Count base 10 groups, then order them', grades: ['G1', 'G2'], defaults: {},
+    tiers: function () { return OP_TIERS; },
+    defaultTier: function (P, list) { for (var i = 0; i < list.length; i++) if (P.d >= list[i].lo && P.d <= list[i].hi) return i; return 2; },
+    pick: function (r, t) {
+      for (var tries = 0; tries < 300; tries++) {
+        var mx = ri(r, t.lo, t.hi), ns = [mx], g = 0;
+        while (ns.length < 3 && g++ < 50) { var x = ri(r, Math.max(11, mx - 20), mx - 1); if (ns.indexOf(x) < 0) ns.push(x); }
+        if (ns.length < 3) continue;
+        if (ns.some(function (x) { return x % 10 === 0 && x < 20; })) continue;
+        var sorted = ns.slice().sort(function (a, b) { return a - b; });
+        ns = shuffle(r, ns);
+        if (ns.join() === sorted.join()) continue;   // not in order already
+        return { ns: ns };
+      }
+      throw new Error('pv_orderpic');
+    },
+    build: function (v) {
+      var ns = v.ns, sorted = ns.slice().sort(function (a, b) { return a - b; });
+      var steps = [{ text: 'Count each group: tens, then ones.', change: ns.map(function (n, i) { return 'ABC'[i] + ' = ' + n; }).join(', '), say: 'Count the rods in tens, then count on the cubes.' },
+        { text: 'Compare the tens first.', change: 'smallest ' + sorted[0], say: 'Fewer tens is smaller. Same tens? Look at the ones.' },
+        { text: 'Write them from smallest to greatest.', change: sorted.join(', '), say: sorted.join(', ') + '.' }];
+      return { prompt: 'Count each group. Write the numbers from smallest to greatest.', frame: '[], [], []', picture: opPic(ns), ans: sorted.map(String), steps: steps,
+        mistake: 'Writing ' + ns.join(', ') + ': that is the order A, B, C, not smallest to greatest.', meta: { max: sorted[2], nums: ns } };
     }
   });
 })(typeof window !== 'undefined' ? window : this);
