@@ -75,23 +75,31 @@
       const all = base.flatMap(p => p.facts);
       const ws = all.map(f => wid(f, K)).sort((a, b) => a - b), w60 = ws[Math.floor((ws.length - 1) * .6)];
       let cols = w60 <= 38 ? 4 : w60 <= 53.5 ? 3 : 2;
-      let pools = poolsOf(picks, f => plainFact(f) && f.f !== 'bar' && oneStep(f) && span(f, cols, K) === 1);
-      if (!pools.length) { cols = 2; pools = poolsOf(picks, f => plainFact(f) && oneStep(f) && span(f, 2, K) === 1); }
+      const one = (f, c) => wid(f, K) + 3 <= 186 / c - 8.5;   // a little room to spare: a sprint cell must never spill
+      let pools = poolsOf(picks, f => plainFact(f) && f.f !== 'bar' && oneStep(f) && one(f, cols));
+      if (!pools.length) { cols = 2; pools = poolsOf(picks, f => plainFact(f) && oneStep(f) && one(f, 2)); }
       if (!pools.length) return { ok: false, why: 'The facts are too long for a sprint. Try Across the page.' };
-      const space = K.BODY - 17, maxRows = Math.floor(space / 18.5), cap = maxRows * cols;
+      const space = K.BODY - 17, unitOf = ps => Math.max(17, ...ps.flatMap(p => p.facts).map(f => Math.min(26, K.rowMin(f)))) + 1.5;   // stacked fractions need taller rows (26 mm is enough at sprint size)
+      let unit = unitOf(pools);
+      if (Math.floor(space / unit) * cols < 20) {   // tall facts would leave fewer than 20: drop them when the other facts can fill the sprint
+        const flat = poolsOf(picks, f => plainFact(f) && f.f !== 'bar' && oneStep(f) && one(f, cols) && K.rowMin(f) <= 18);
+        if (flat.length) { pools = flat; unit = unitOf(pools); }
+      }
+      const maxRows = Math.floor(space / unit), cap = maxRows * cols;
       const n = K.want(opt, cap);
-      return { ok: true, n, cols, pools, rows: Math.ceil(n / cols) };
+      return { ok: true, n, cols, pools, unit, rows: Math.ceil(n / cols) };
     },
     build(ctx, K) {
       const pl = ctx.pl, pools = pl.pools.map(p => p.facts);
       let list = take(K, ctx, pools, pl.n);
       if (!ctx.opt.order && pools.length > 1) list = K.shuffle(list, ctx.r);
-      const t = title1(ctx), rh = Math.min(19 * 1.25, (K.BODY - 17) / pl.rows);
+      // a long skill name stays in its pill: three title lines would push the grid off the page
+      const t = title1(ctx), rh = Math.min((pl.unit + .5) * 1.25, (K.BODY - 17) / pl.rows);
       const bar = '<div class="sprintbar"><span>I got to number <i class="ln"></i></span><span>Right: <i class="ln"></i></span><span>My best so far: <i class="ln"></i></span></div>';
       return {
-        o: { title: (t || (pools.length > 1 ? 'Mixed facts' : 'Fluency facts')) + ' sprint', instr: 'Start at 1. Go across each row. Do as many as you can.', foot: (t || 'Mixed') + ' · sprint', time: ctx.time || K.TIMES[60], tags: ctx.tags.concat('Sprint') },
+        o: { title: t && t.length > 30 ? 'Timed sprint' : (t || (pools.length > 1 ? 'Mixed facts' : 'Fluency facts')) + ' sprint', instr: 'Start at 1. Go across each row. Do as many as you can.', foot: (t || 'Mixed') + ' · sprint', time: ctx.time || K.TIMES[60], tags: ctx.tags.concat('Sprint') },
         sprint: bar, used: list,
-        mk: key => K.grid(pl.cols, list.map((f, i) => K.cell(i + 1, inn(f, key, K))), rh >= 23.7 ? rh : Array(Math.ceil(list.length / pl.cols)).fill('1fr'), 'spr', false),   // a full page shares the room (a long title can take two lines)
+        mk: key => K.grid(pl.cols, list.map((f, i) => K.cell(i + 1, inn(f, key, K))), rh >= (pl.unit + .5) * 1.25 - .01 ? rh : Array(Math.ceil(list.length / pl.cols)).fill('1fr'), 'spr', false),   // a full page shares the room (a long title can take two lines)
       };
     },
   });

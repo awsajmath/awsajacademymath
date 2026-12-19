@@ -8,7 +8,7 @@
    same problems again. Paper shows levels, never grades. Nothing about students is kept.
    API: window.AwsajNFPrint = { TYPES, plan(type, picks, opt), doc(type, picks, opt), open(type, picks, opt) }
      picks: [{ name, level, facts: [{t, a, f, x, d, p}] }] (each pick's whole pool)
-     opt: { count: 'fit'|20|30|40, timer: 0|30|60|120|180|300 (seconds), key: bool, sets: 1|2, code: number, fonts: url } */
+     opt: { count: 'fit'|20|30|40, timer: 0|30|60|120|180|300 (seconds), key: bool, keys: 'each'|'end'|'none', sets: 1-10, code: number, fonts: url } */
 (function () {
   'use strict';
   if (window.AwsajNFPrint) return;
@@ -94,7 +94,7 @@
   }
   const gq = f => f.t.replace(/^[^?]*\?\s*/, '');
   function inner(f, key) {
-    if (f.g) return `<div class="pic gp ${f.g.k}"><div class="svg">${gPic(f.g)}</div><div class="h">${gq(f).split('□').map(esc).join(box(f.a, key))}</div></div>`;
+    if (f.g) return `<div class="pic gp ${f.g.k}"><div class="svg"${f.g.k === 'money' ? ` style="width:${Math.min(4, f.g.v.length) * 19 + 2}mm;max-width:100%"` : ''}>${gPic(f.g)}</div><div class="h">${gq(f).split('□').map(esc).join(box(f.a, key))}</div></div>`;
     if (f.f === 'bracket' && f.x) return ldiv(f.x[0], f.x[1], f.a, key);
     if (f.p) return `<div class="pic"><div class="svg">${f.p}</div><div class="h">${box(f.a, key)}</div></div>`;
     if (f.d) return `<div class="pic">${dotsHTML(f.d)}<div class="h">${box(f.a, key)}</div></div>`;
@@ -369,7 +369,7 @@
       const byS = picks.every(p => p.hint);   // Sections by strategy (numfluency.js stratPicks): each band has its strategy's hint and example
       o = byS ? { title: 'Strategy sections', instr: 'One strategy in each section. Read the example at the top, then use it.' + go, foot: 'Sections · ' + names.join(', ') } : { title: 'Sections', instr: 'Do one section at a time. Read the line at the top of each section.' + go, foot: 'Sections · ' + names.join(', ') };
       mk = key => parts.map((p, i) => { const h = k >= 1.9 ? mins[i].map(x => x * 1.9) : mins[i].map(x => x + 'fr');
-        return sec('ABCDEF'[i], names[i], picks[i].hint || 'Solve.', p.list.length, k >= 1.9 ? 0 : mins[i].reduce((a, b) => a + b, 0) + 9, grid(p.s.cols, p.cells.map((x, j) => cell(p.start + j + 1, inner(x.f, key), '', x.s)), h, 'insec' + (p.s.cols <= 2 ? ' wide' : ''), false)); }).join('');
+        return sec('ABCDEF'[i], names[i], picks[i].hint || 'Solve.', p.list.length, k >= 1.9 ? 0 : mins[i].reduce((a, b) => a + b, 0) + 9, grid(p.s.cols, p.cells.map((x, j) => cell(p.start + j + 1, inner(x.f, key), width(x.f) > 177 ? 'wrap' : '', x.s)), h, 'insec' + (p.s.cols <= 2 ? ' wide' : ''), false)); }).join('');
     } else if (type === 'div3') {
       const pool = shuffle(pl.div, r), take = k => Array.from({ length: 10 }, (_, i) => pool[(k * 10 + i) % pool.length]);
       const A = take(0), B = take(pool.length >= 20 ? 1 : 0), C = take(pool.length >= 30 ? 2 : 0);
@@ -396,30 +396,36 @@
 
   function doc(type, picks, opt) {
     opt = Object.assign({ count: 'fit', timer: 0, key: true, sets: 1, code: 1000 }, opt || {});
+    if (opt.keys === 'none') opt.key = false;
+    const atEnd = opt.key && opt.keys === 'end';   // 19 Dec (Tim): the answer keys after each set, or all together at the end
     // a page for each pick (Tim 18 Dec): each skill on its own across page, each with its key; pages numbered on
     if (type === 'each') {
-      const parts = picks.map((p, i) => doc('across', [p], Object.assign({}, opt, { code: (opt.code || 1000) + i, codeStr: opt.codeEach ? opt.codeEach[i] : null }))).filter(Boolean);
+      const parts = picks.map((p, i) => doc('across', [p], Object.assign({}, opt, { keys: atEnd ? 'each' : opt.keys, code: (opt.code || 1000) + i, codeStr: opt.codeEach ? opt.codeEach[i] : null }))).filter(Boolean);
       if (!parts.length) return null;
       let pg = 0;
       const pages = parts.map(d => d.html.match(/<\/div>(<section[\s\S]*)<\/body>/)[1]).join('').replace(/<div class="pg">\d+<\/div>/g, m => { return m; });
       // number the student sheets 1, 2, 3 and give each key the number of its sheet
-      const out = pages.split('<section class="sheet').slice(1).map(sec => { const key = /^ key/.test(sec); if (!key) pg++; return '<section class="sheet' + sec.replace(/<div class="pg">\d+<\/div>/, '<div class="pg">' + pg + '</div>'); }).join('');
+      const secs = pages.split('<section class="sheet').slice(1).map(sec => { const key = /^ key/.test(sec); if (!key) pg++; return { key, h: '<section class="sheet' + sec.replace(/<div class="pg">\d+<\/div>/, '<div class="pg">' + pg + '</div>') }; });
+      const out = atEnd ? secs.filter(x => !x.key).concat(secs.filter(x => x.key)).map(x => x.h).join('') : secs.map(x => x.h).join('');
       const n = parts.reduce((t, d) => t + d.n, 0), np = parts.reduce((t, d) => t + d.pages, 0);
-      return { n, items: parts.flatMap(d => d.items), pages: np, html: parts[0].html.replace(/<div class="tools">[\s\S]*<\/body>/, `<div class="tools"><button onclick="print()">Print or save as PDF</button> &nbsp; ${np} A4 pages: a page for each skill${opt.key ? ', each followed by its answer key' : ''}.</div>${out}</body>`) };
+      return { n, items: parts.flatMap(d => d.items), pages: np, html: parts[0].html.replace(/<div class="tools">[\s\S]*<\/body>/, `<div class="tools"><button onclick="print()">Print or save as PDF</button> &nbsp; ${np} A4 pages: a page for each skill${opt.key ? (atEnd ? ', then all the answer keys' : ', each followed by its answer key') : ''}.</div>${out}</body>`) };
     }
-    const out = [], items = []; let avoid = [], pg = 1, order = null, shape = null, n = 0;
+    const out = [], keys = [], items = []; let avoid = [], pg = 1, order = null, shape = null, n = 0;
+    const K_ = atEnd ? keys : out;
     for (let s = 1; s <= (opt.sets || 1); s++) {
       const B = build(type, picks, Object.assign({}, opt, { order, shape }), s, avoid);
       if (!B) return null;
       // twin sets: set 2 takes the same skill at each place, new numbers
       order = B.used.map(f => f.k || 0); shape = B.shape; avoid = avoid.concat(B.used.map(keyOf)); if (s === 1) n = B.n;
       B.o.pg = pg; pg += B.o.npages || 1; items.push({ code: B.o.code, title: B.o.title, list: B.used, secs: B.secs });
-      if (B.raw) { out.push(B.mk(false)); if (opt.key) out.push(B.mk(true)); continue; }
+      if (B.raw) { out.push(B.mk(false)); if (opt.key) K_.push(B.mk(true)); continue; }
       out.push(sheet(B.o, B.sprint + B.mk(false), false));
-      if (opt.key) out.push(sheet(Object.assign({}, B.o, { pg: B.o.pg }), B.sprint.replace(/<i class="ln"><\/i>/g, '<i class="ln"></i>') + B.mk(true), true));
+      if (opt.key) K_.push(sheet(Object.assign({}, B.o, { pg: B.o.pg }), B.sprint.replace(/<i class="ln"><\/i>/g, '<i class="ln"></i>') + B.mk(true), true));
     }
-    const pages = out.join('');
-    return { n, items, pages: out.length, html: `<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Number Fluency practice sheet</title><style>${css(opt.fonts || '')}</style></head><body><div class="tools"><button onclick="print()">Print or save as PDF</button> &nbsp; ${out.length} A4 ${out.length > 1 ? 'pages' : 'page'}${opt.key ? ': each sheet, then its answer key' : ''}.</div>${pages}</body></html>` };
+    const sets = opt.sets || 1; out.push(...keys);
+    const pages = out.join(''), np = (pages.match(/<section class="sheet/g) || []).length || out.length;
+    const what = !opt.key ? '' : sets > 1 ? (atEnd ? ': the sets, then all the answer keys' : ': each set, then its answer key') : ': the sheet, then its answer key';
+    return { n, items, pages: np, html: `<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Number Fluency practice sheet</title><style>${css(opt.fonts || '')}</style></head><body><div class="tools"><button onclick="print()">Print or save as PDF</button> &nbsp; ${np} A4 ${np > 1 ? 'pages' : 'page'}${what}.</div>${pages}</body></html>` };
   }
   function open(type, picks, opt) {
     const D = doc(type, picks, opt); if (!D) { if (opt && opt.win) opt.win.close(); return null; }
