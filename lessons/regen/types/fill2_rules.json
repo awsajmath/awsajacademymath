@@ -26,6 +26,7 @@
  {"type": "fl_addc", "match": "^Add \\d counters to the (hundred thousands|thousands)\\. What is the number now\\? \\|$", "grades": "G4 G5", "params": {"tier": 1}, "nparam": "x"},
  {"type": "fl_rods", "match": "^Count the tens\\. How many groups of 100 can you make\\? \\| tens group of 100 and tens left$", "grades": "G2", "params": {"form": "how", "tier": 1}, "nparam": "x"},
  {"type": "fl_rods", "match": "^Count the tens\\. Make groups of 100\\. Complete\\. \\| hundred tens left$", "grades": "G2", "params": {"form": "make", "tier": 1}, "nparam": "x"},
+ {"type": "fl_rods", "match": "^10 tens make 100\\. Count the tens\\. How many groups of 100\\? \\| There are tens\\. tens = group of 100$", "grades": "G2", "params": {"form": "ten", "tier": 0}, "nparam": "x"},
  {"type": "fl_blocks", "match": "^What is the number\\? \\|$", "grades": "G2", "answer": "^(223|257)$", "params": {"form": "blocks", "tier": 1}, "nparam": "x"},
  {"type": "fl_blocks", "match": "^What is the number\\? Complete the part-whole model\\. \\| \\[PIC\\]$", "grades": "G2", "answer": "^[2-4]\\d\\d · ", "params": {"form": "pwm", "tier": 1}, "nparam": "x"},
  {"type": "tf_frame", "match": "^Is the ten frame full\\? Circle yes or no\\. \\| yes no (?:There are \\.|more makes 10\\.)$", "grades": "K", "params": {"ask": "full", "tier": 0}},

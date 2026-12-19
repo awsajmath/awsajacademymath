@@ -98,6 +98,10 @@ const solve = {
     H.ok(rods.every((g) => (g[1].match(/<line /g) || []).length === 9), 'fl_rods: each rod is a ten');
     const T = rods.length, h = Math.floor(T / 10), left = T % 10;
     let answer;
+    if (p.prompt === '10 tens make 100. Count the tens. How many groups of 100?') {
+      H.ok(p.frame === 'There are [] tens.\n[] tens = [] groups of 100' && left === 0 && h >= 2, 'fl_rods: whole hundreds');
+      return { answer: [T, T, h].map(String), score: [h <= 3 ? 0 : h <= 6 ? 1 : 2] };
+    }
     if (p.prompt === 'Count the tens. How many groups of 100 can you make?') { H.ok(p.frame === '[] tens\n[] ' + (h === 1 ? 'group' : 'groups') + ' of 100 and [] tens left', 'fl_rods: the frame'); answer = [T, h, left]; }
     else { H.ok(p.prompt === 'Count the tens. Make groups of 100. Complete.' && p.frame === '[] ' + (h === 1 ? 'hundred' : 'hundreds') + '\n[] tens left', 'fl_rods: the question and frame'); answer = [h, left]; }
     H.ok(h >= 1 && left >= 1, 'fl_rods: at least 1 hundred and some tens left');
@@ -148,7 +152,7 @@ module.exports = {
     fl_fifties: [{ form: 'box', tier: 1 }, { form: 'box', frame: 'list', tier: 1 }, { form: 'coins', tier: 2 }],
     fl_hidden: [{ form: 'blocks', tier: 1, grades: 'G2' }, { form: 'counters', tier: 1, grades: 'G3' }, { form: 'text', tier: 1, grades: 'G3' }],
     fl_addc: [{ tier: 1 }, { tier: 2 }],
-    fl_rods: [{ form: 'how', tier: 1 }, { form: 'make', tier: 1 }],
+    fl_rods: [{ form: 'how', tier: 1 }, { form: 'make', tier: 1 }, { form: 'ten', tier: 1 }],
     fl_blocks: [{ form: 'blocks', tier: 1 }, { form: 'pwm', tier: 1 }],
     pk_fitwords: [{ tier: 1 }]
   }

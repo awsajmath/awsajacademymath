@@ -372,31 +372,38 @@
   // G2: rods of ten. params.form 'how' (Count the tens. How many groups of 100 can you make? [] tens / [] group of 100 and
   // [] tens left) | 'make' (Count the tens. Make groups of 100. Complete. [] hundred / [] tens left).
   var RT = [{ lo: 11, hi: 13 }, { lo: 14, hi: 19 }, { lo: 21, hi: 29 }, { lo: 31, hi: 39 }];
+  // params.form 'ten' (10 tens make 100. Count the tens. How many groups of 100?): whole hundreds only, never 10 tens
+  // (10 is on the page); tiers 20 to 30, 40 to 60, 70 to 90 tens
+  var RT10 = [{ lo: 2, hi: 3 }, { lo: 4, hi: 6 }, { lo: 7, hi: 9 }];
   reg('fl_rods', {
     label: 'Make groups of 100 from tens', grades: ['G2'], defaults: {},
-    tiers: function (P) { return keep('fl_rods', copy(RT), P); },
+    tiers: function (P) { return keep('fl_rods', copy(P.form === 'ten' ? RT10 : RT), P); },
     defaultTier: function (P, list) { return clampTier(list, P.tier != null ? P.tier : 1); },
-    pick: function (r, t) { return { tens: ri(r, t.lo, t.hi) }; },
+    pick: function (r, t, P) { return { tens: P.form === 'ten' ? 10 * ri(r, t.lo, t.hi) : ri(r, t.lo, t.hi) }; },
     build: function (v, P) {
       var T = v.tens, h = Math.floor(T / 10), left = T % 10, body = '', form = P.form || 'how';
+      // 'ten': a row of 10 tens for each hundred, small; otherwise up to 20 tens a row
+      var per = form === 'ten' ? 10 : 20, rows = Math.ceil(T / per), rh = form === 'ten' ? 60 : 90, rw = form === 'ten' ? 7 : 10, dx = rw + 4, c9 = rh / 10;
       for (var i = 0; i < T; i++) {
-        var x = 6 + i * 14 + Math.floor(i / 10) * 0;
-        body += '<g data-part="rod"><rect x="' + x + '" y="6" width="10" height="90" fill="#f5c518" stroke="#8a6d00" stroke-width="1.2"/>';
-        for (var k = 1; k < 10; k++) body += '<line x1="' + x + '" y1="' + (6 + k * 9) + '" x2="' + (x + 10) + '" y2="' + (6 + k * 9) + '" stroke="#8a6d00" stroke-width="0.5"/>';
+        var x = 6 + (i % per) * dx, y = 6 + Math.floor(i / per) * (rh + 10);
+        body += '<g data-part="rod"><rect x="' + x + '" y="' + y + '" width="' + rw + '" height="' + rh + '" fill="#f5c518" stroke="#8a6d00" stroke-width="1.2"/>';
+        for (var k = 1; k < 10; k++) body += '<line x1="' + x + '" y1="' + (y + k * c9) + '" x2="' + (x + rw) + '" y2="' + (y + k * c9) + '" stroke="#8a6d00" stroke-width="0.5"/>';
         body += '</g>';
       }
-      var pic = svgWrap(T * 14 + 10, 102, body, 'tens'), gw = h === 1 ? 'group' : 'groups', hw = h === 1 ? 'hundred' : 'hundreds';
-      var prompt = form === 'how' ? 'Count the tens. How many groups of 100 can you make?' : 'Count the tens. Make groups of 100. Complete.';
-      var frame = form === 'how' ? '[] tens\n[] ' + gw + ' of 100 and [] tens left' : '[] ' + hw + '\n[] tens left';
-      var ans = form === 'how' ? [String(T), String(h), String(left)] : [String(h), String(left)];
+      var pic = svgWrap(Math.min(T, per) * dx + 10, rows * (rh + 10) + 2, body, 'tens'), gw = h === 1 ? 'group' : 'groups', hw = h === 1 ? 'hundred' : 'hundreds';
+      var prompt = form === 'how' ? 'Count the tens. How many groups of 100 can you make?' : form === 'ten' ? '10 tens make 100. Count the tens. How many groups of 100?' : 'Count the tens. Make groups of 100. Complete.';
+      var frame = form === 'how' ? '[] tens\n[] ' + gw + ' of 100 and [] tens left' : form === 'ten' ? 'There are [] tens.\n[] tens = [] groups of 100' : '[] ' + hw + '\n[] tens left';
+      var ans = form === 'how' ? [String(T), String(h), String(left)] : form === 'ten' ? [String(T), String(T), String(h)] : [String(h), String(left)];
       var steps = [st('Count the tens: ' + T + '.', String(T), 'There are ' + T + ' tens.'),
         st('10 tens make 1 hundred.', '10 tens = 100', 'Make a group of 10 tens.'),
+        form === 'ten' ? st(T + ' tens is ' + h + ' groups of 10 tens.', ans.join(', '), T + ' tens make ' + h + ' hundreds.') :
         st(T + ' tens is ' + h + ' ' + gw + ' of 10 tens and ' + left + ' more.', ans.join(', '), h + ' ' + hw + ' and ' + left + ' tens left.')];
       return { prompt: prompt, frame: frame, picture: pic, ans: ans, join: ', ', steps: steps,
         mistake: T + ' hundreds = called each ten a hundred; 10 tens make 1 hundred.', meta: { tens: T } };
     },
     demo: [
       { label: 'G2, 15 tens', params: { grade: 'G2', form: 'how', tier: 1 }, values: { tens: 15 }, src: 'Grade 2 · Hundreds · You Do 4: "Count the tens. How many groups of 100 can you make?" (15 tens, 1 group, 5 tens left)' },
+      { label: 'G2, 20 tens', params: { grade: 'G2', form: 'ten', tier: 0 }, values: { tens: 20 }, src: 'Grade 2 · Represent numbers to 100 · You Do 6: "10 tens make 100. Count the tens. How many groups of 100?" (10 tens in the lesson; 10 is on the page, so 20 to 90 tens here)' },
       { label: 'G2, 15 tens, complete', params: { grade: 'G2', form: 'make', tier: 1 }, values: { tens: 15 }, src: 'Grade 2 · Hundreds · You Do 6: "Count the tens. Make groups of 100. Complete." (1 hundred, 5 tens left)' }]
   });
 
