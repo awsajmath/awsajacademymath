@@ -139,6 +139,41 @@ const solve = {
     H.ok(a % b === 0 && /^10+$/.test(String(a / b)), 'qk_times10 ratio: 10 or 100 times');
     return { answer: [H.fmt(a / b)], score: [len(a / b), len(a), nz(a)] };
   },
+  qk_change(p, H) {
+    let n, d, more, m;
+    if ((m = /^What is ([\d,]+) (more|less) than ([\d,]+)\? Circle the digit that changes\.$/.exec(p.prompt))) {
+      d = num(m[1]); more = m[2] === 'more'; n = num(m[3]);
+      H.ok(p.frame === m[1] + ' ' + m[2] + ': []', 'qk_change what: the box');
+    } else if ((m = /^\[\] is ([\d,]+) (more|less) than ([\d,]+)\.$/.exec(p.frame))) {
+      d = num(m[1]); more = m[2] === 'more'; n = num(m[3]);
+      H.ok(p.prompt === 'Complete. Circle the digit that changes.', 'qk_change complete: the question');
+    } else {
+      m = /^Find ([\d,]+) ([+−]) ([\d,]+)\. Circle the place that changes\.$/.exec(p.prompt);
+      H.ok(!!m && p.frame === m[1] + ' ' + m[2] + ' ' + m[3] + ' = []', 'qk_change find: the question and the box');
+      n = num(m[1]); more = m[2] === '+'; d = num(m[3]);
+    }
+    H.ok(/^10*$/.test(String(d)), 'qk_change: 1, 10, 100 or 1,000');
+    const a = more ? n + d : n - d, k = len(d) - 1;
+    const changed = PLACES.filter((x, j) => j < Math.max(len(n), len(a)) && digitAt(n, j) !== digitAt(a, j));
+    H.ok(changed.length === 1, 'qk_change: exactly one digit changes');
+    const right = p.choices.items.indexOf(changed[0]);
+    H.ok(right >= 0 && p.choices.items.every((x) => PLACES.indexOf(x) >= 0), 'qk_change: the places to circle');
+    return { correct: [right], answer: [H.fmt(a)], score: [len(n), len(n) === 2 ? (n < 20 ? 0 : n < 50 ? 1 : 2) : d > 1 && n % d === 0 ? 0 : /0/.test(String(n)) ? 2 : 1] };
+  },
+  qk_jumps(p, H) {
+    const m = /^How many jumps from (\d+) to (\d+)\?$/.exec(p.prompt);
+    H.ok(!!m && p.frame === '[] jumps' && /number line/.test(p.picture), 'qk_jumps: the question, the box, the line');
+    const a = +m[1], b = +m[2], j = Math.abs(b - a);
+    const labels = (String(p.picture).match(/>(\d+)<\/text>/g) || []).map((x) => +x.replace(/\D/g, ''));
+    H.ok(labels.indexOf(a) >= 0 && labels.indexOf(b) >= 0 && labels.indexOf(j) < 0, 'qk_jumps: both numbers on the line, not the answer');
+    return { answer: [String(j)], score: [b < a ? 1 : 0, j] };
+  },
+  qk_teen(p, H) {
+    H.ok(p.prompt === 'Complete the number sentence.' && p.frame === '10 + [] = []', 'qk_teen: the sentence');
+    const n = (String(p.picture).match(/<circle /g) || []).length;
+    H.ok(n >= 11 && n <= 20, 'qk_teen: a teen number in the frames');
+    return { answer: [String(n - 10), String(n)], score: [n < 14 ? 0 : n < 17 ? 1 : n < 20 ? 2 : 3] };
+  },
   qk_tens(p, H) {
     const m = /^(\d) tens?\. Write the number\.$/.exec(p.prompt);
     if (m) { H.ok(p.frame === '[]', 'qk_tens num: one box'); return { answer: [String(10 * m[1])], score: [+m[1]] }; }
@@ -156,7 +191,7 @@ function extra(H, R) {
     H.ok(demo.length >= 1, t + ': has demo entries from real lesson problems');
     for (const d of demo) {
       const p = R.build(t, d.params, d.values), s = solve[t](p, H);
-      H.ok(JSON.stringify(s.answer) === JSON.stringify(p.answer.split(', ')) && !!d.src, t + ' demo ' + d.label + ': answer is correct, names its lesson');
+      H.ok(JSON.stringify(s.answer) === JSON.stringify((p.choices && p.choices.boxes ? p.answer.slice(p.answer.indexOf('; ') + 2) : p.answer).split(', ')) && !!d.src, t + ' demo ' + d.label + ': answer is correct, names its lesson');
     }
   }
 }
@@ -177,6 +212,10 @@ module.exports = {
       { dir: 'on', q: 'name', lo: 50, tier: 1, grades: 'K' }, { dir: 'back', q: 'name', lo: 50, tier: 2, grades: 'K' }, { dir: 'back', q: 'from', lo: 50, tier: 2, grades: 'K' }, { dir: 'back', q: 'track', lo: 50, tier: 2, grades: 'K' }],
     qk_between: [{ q: 'riddle' }, { q: 'name' }, { q: 'cubes', grades: 'K' }, { q: 'riddle', tier: 3, grades: 'G1' }, { q: 'name', tier: 3, grades: 'K' }, { q: 'cubes', tier: 1, grades: 'K' }],
     qk_times10: [{ form: 'times' }, { form: 'ratio' }, { form: 'times', tier: 3, grades: 'G4' }, { form: 'times', tier: 1, grades: 'G4' }, { form: 'times', tier: 2, grades: 'G4' }, { form: 'ratio', tier: 1, grades: 'G4' }, { form: 'ratio', tier: 2, grades: 'G4' }],
+    qk_change: [{ delta: 1, dir: 'more', grades: 'K G1 G2' }, { delta: 100, dir: 'more', order: 'up', grades: 'G2 G3' }, { delta: 1, dir: 'less', q: 'complete', order: 'up', grades: 'G2' }, { delta: 100, dir: 'less', q: 'find', grades: 'G3 G4 G5' }, { delta: 1000, dir: 'more', q: 'find', grades: 'G4 G5' },
+      { delta: 1, dir: 'more', q: 'what', order: 'down', tier: 1, grades: 'K' }, { delta: 1, dir: 'less', q: 'complete', order: 'up', tier: 3, grades: 'G2' }, { delta: 100, dir: 'less', q: 'find', tier: 3, grades: 'G4' }, { delta: 100, dir: 'more', q: 'what', order: 'up', tier: 1, grades: 'G2' }],
+    qk_jumps: [{ tier: 1 }, { tier: 2 }, { tier: 3 }, { tier: 2, grades: 'G1' }],
+    qk_teen: [{ tier: 1 }, { tier: 2 }, { tier: 1, grades: 'G1' }],
     qk_tens: [{ form: 'both' }, { form: 'num' }, { form: 'both', tier: 1, grades: 'K' }, { form: 'num', tier: 1, grades: 'K' }]
   }
 };

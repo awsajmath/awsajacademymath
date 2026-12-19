@@ -38,6 +38,16 @@
  {"type": "est_half", "match": "^Find the midpoint of [1-9]00 and [1-9]00\\. \\| The midpoint is ?\\.?\\s*$", "grades": "G3 G4", "params": {"word": "midpoint", "tier": 9}, "nparam": "x", "note": "hundreds 100 apart, no picture (est_half tier s3 start1 nopic)"},
  {"type": "cb_next", "match": "^\\w+ says: “After [5-8]9 comes \\d+\\.” Circle True or False\\. \\| True False After \\d+ comes \\.$", "grades": "K", "params": {"tier": 2}, "nparam": "x"},
  {"type": "cb_next", "match": "^Tiny counts in 50s: “850, 900, 950, \\d+\\.” Is Tiny right\\? Circle Yes or No\\. \\| Yes No After 950 comes \\.$", "grades": "G2", "params": {"ask": "yesno", "tier": 3}, "nparam": "x"},
- {"type": "qk_tens", "match": "^2 tens\\. Write the number\\. \\|$", "grades": "K", "params": {"form": "num", "tier": 1}, "nparam": "x"}
+ {"type": "qk_tens", "match": "^2 tens\\. Write the number\\. \\|$", "grades": "K", "params": {"form": "num", "tier": 1}, "nparam": "x"},
+ {"type": "moreless", "match": "^(?:First \\d \\w+\\. Then 1 more \\w+ jumps in\\.|1 more \\w+ comes\\.) How many now\\? \\| 1 more than (\\d) is \\.$", "grades": "K", "number": "than (\\d)", "nparam": "x", "params": {"delta": 1, "dir": "more"}},
+ {"type": "moreless", "match": "^Roll the dice\\. Find 1 less\\. \\| 1 less than (\\d) is \\.$", "grades": "K", "number": "than (\\d)", "nparam": "x", "params": {"delta": 1, "dir": "less"}},
+ {"type": "qk_change", "match": "^What is 1 more than \\d+\\? Which digit changed\\? \\| 1 more: The tens ones digit changed\\.$", "grades": "K", "nparam": "x", "params": {"delta": 1, "dir": "more", "q": "what", "order": "down", "tier": 1}},
+ {"type": "qk_change", "match": "^What is 100 more than \\d+\\? Circle the digit that changes\\. \\| 100 more: ones tens hundreds$", "grades": "G2", "nparam": "x", "params": {"delta": 100, "dir": "more", "q": "what", "order": "up", "tier": 1}},
+ {"type": "qk_change", "match": "^1\\. Complete\\. 2\\. Circle the digit that changes\\. \\| is 1 less than \\d+ ones tens hundreds$", "grades": "G2", "nparam": "x", "params": {"delta": 1, "dir": "less", "q": "complete", "order": "up", "tier": 3}},
+ {"type": "qk_change", "match": "^Find [\\d,]+ − 100\\. Circle the place that changes\\. \\| [\\d,]+ − 100 = thousands hundreds tens ones$", "grades": "G4", "nparam": "x", "params": {"delta": 100, "dir": "less", "q": "find", "tier": 3}},
+ {"type": "qk_jumps", "match": "^How many jumps from [0-7] to (?:[3-9]|10)\\? \\| jumps$", "grades": "K", "nparam": "x", "params": {"tier": 1}, "answer": "^3$"},
+ {"type": "qk_jumps", "match": "^How many jumps from [0-6] to (?:[4-9]|10)\\? \\| jumps$", "grades": "K", "nparam": "x", "params": {"tier": 2}, "answer": "^[45]$"},
+ {"type": "qk_jumps", "match": "^How many jumps from (?:[2-9]|10) to [0-8]\\? \\| jumps$", "grades": "K", "nparam": "x", "params": {"tier": 3}, "answer": "^[23]$"},
+ {"type": "qk_teen", "match": "^Complete the number sentence\\. \\| 10 \\+ =$", "grades": "K", "nparam": "x", "params": {"tier": 2}, "answer": "^10 \\+ [7-9] = 1[7-9]$"}
  ]
 }

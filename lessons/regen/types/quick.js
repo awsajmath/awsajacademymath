@@ -11,7 +11,10 @@
  *               'track': a number track of 6, the last 3 empty (Amir counts forwards from 50. Fill the 3 empty boxes.)
  *   qk_between  exactly 2 whole numbers fit: "I am greater than 32 and less than 35." I could be [] or [].
  *   qk_times10  form 'times': What is 10 times 600? 10 x 600 = []   'ratio': What is 700 / 70? 700 / 70 = []
+ *   qk_change   What is 100 more than 718? Circle the digit that changes. (a row to circle, then the box: choices.boxes)
  *   qk_tens     K: 20 is [] tens. / 20 is [] ones.   (form 'num': 2 tens. Write the number.)
+ *   qk_jumps    K: How many jumps from 8 to 5? [] jumps (a number line 0 to 10)
+ *   qk_teen     K: ten frames; 10 + [] = []
  *
  * Solver: quick_solve.js (reads only the prompt, the story, the frame and the picture).
  */
@@ -460,6 +463,113 @@
       { label: 'K, 20 is [] tens', params: { grade: 'K', form: 'both', tier: 1 }, values: { c: 2, ctx: 1 }, src: 'KG · Understand 20 · I Do 2: "Complete the sentences. 20 is ___ tens. 20 is ___ ones."' }]
   });
 
-  if (root && root.AwsajRegenView && root.AwsajRegenView.strand) TYPES.forEach(function (t) { if (t !== 'qk_track') root.AwsajRegenView.strand(t, true); });
+
+  // ======================================================================== qk_change
+  // more or less, then circle the digit (place) that changes (choices.boxes: the row to circle, then the box).
+  // params.delta 1, 10, 100, 1,000; params.dir 'more' or 'less'; params.q 'what' ("What is 100 more than 718? Circle
+  // the digit that changes." 100 more: []), 'complete' ("Complete. Circle the digit that changes." [] is 1 less than
+  // 699.), 'find' ("Find 1,256 − 100. Circle the place that changes." 1,256 − 100 = []); params.order 'up' (ones
+  // first, as the Grade 2 lessons) or 'down'. No exchange: only the digit in the delta's place changes.
+  reg('qk_change', {
+    label: 'More or less: circle the digit that changes', grades: ['K', 'G1', 'G2', 'G3', 'G4', 'G5'], defaults: {},
+    tiers: function (P) {
+      var k = nd(P.delta || 1) - 1, max = GMAX[P.grade], out = [];
+      if (k === 0) out.push({ D: 2, lo: 11, hi: 19, simple: 1 }, { D: 2, lo: 21, hi: 49, simple: 1 }, { D: 2, lo: 51, hi: 99, simple: 1 });
+      if (k > 0) out.push({ D: Math.max(3, k + 1), round: 1, simple: 1 });   // round: 0s below the place (700 + 100)
+      for (var D = Math.max(3, k + 1); D <= Math.min(nd(max), 7); D++) out.push({ D: D, z: 0, simple: 1 }, { D: D, z: 1, simple: 1 });   // z: a 0 digit inside
+      return keep('qk_change', out, P);
+    },
+    defaultTier: function (P, list) { return clampTier(list, P.tier != null ? P.tier : 1); },
+    pick: function (r, t, P) {
+      var d = P.delta || 1, k = nd(d) - 1, more = P.dir !== 'less', max = GMAX[P.grade];
+      for (var tries = 0; tries < 400; tries++) {
+        var n = t.lo ? ri(r, t.lo, t.hi) : ri(r, P10(t.D - 1), Math.min(P10(t.D) - 1, max)), dk;
+        if (t.round) n = n - n % d;
+        dk = digitAt(n, k);
+        if (more ? dk === 9 : dk === 0) continue;          // no exchange: one digit changes
+        if (k > 0 && !!t.round !== (n % d === 0)) continue;
+        if (t.D >= 3 && !t.round && !!t.z !== /0/.test(String(n))) continue;
+        var m = more ? n + d : n - d;
+        if (m > max || nd(m) !== nd(n)) continue;
+        return { n: n, m: m };
+      }
+      throw new Error('qk_change');
+    },
+    build: function (v, P) {
+      var d = P.delta || 1, k = nd(d) - 1, more = P.dir !== 'less', D = nd(v.n), q = P.q || 'what';
+      var places = []; for (var j = 0; j < Math.min(D, 4); j++) places.push(j);
+      if (places.indexOf(k) < 0) places = [k - 3, k - 2, k - 1, k].filter(function (j) { return j >= 0; });
+      if (P.order !== 'up') places.reverse();
+      var items = places.map(function (j) { return PLACE[j]; }), right = places.indexOf(k);
+      var why = places.map(function (j) { return j === k ? '' : 'the ' + PLACE[j] + ' digit stays ' + digitAt(v.n, j) + ': only the ' + PLACE[k] + ' change'; });
+      var word = more ? ' more' : ' less', sign = more ? ' + ' : ' − ', calc = fmt(v.n) + sign + fmt(d) + ' = ' + fmt(v.m);
+      var prompt, frame;
+      if (q === 'find') { prompt = 'Find ' + fmt(v.n) + sign + fmt(d) + '. Circle the place that changes.'; frame = fmt(v.n) + sign + fmt(d) + ' = []'; }
+      else if (q === 'complete') { prompt = 'Complete. Circle the digit that changes.'; frame = '[] is ' + fmt(d) + word + ' than ' + fmt(v.n) + '.'; }
+      else { prompt = 'What is ' + fmt(d) + word + ' than ' + fmt(v.n) + '? Circle the digit that changes.'; frame = fmt(d) + word + ': []'; }
+      var steps = [st(fmt(d) + ' is 1 ' + K.PLACE1[k] + '.', fmt(d) + ' = 1 ' + K.PLACE1[k], 'Only the ' + PLACE[k] + ' place changes.'),
+        st((more ? 'Add 1 to the ' : 'Take 1 from the ') + PLACE[k] + ' digit.', digitAt(v.n, k) + ' → ' + digitAt(v.m, k), 'The other digits stay the same.'),
+        st('Write the number. Circle ' + PLACE[k] + '.', PLACE[k] + '; ' + fmt(v.m), calc + '. The ' + PLACE[k] + ' digit changes.')];
+      return { prompt: prompt, frame: frame, picture: '', focus: '', ans: [fmt(v.m)],
+        choices: { style: 'circle', items: items, right: right, why: why, boxes: true }, steps: steps,
+        mistake: items.filter(function (x, i) { return i !== right; }).map(function (x) { return x + ' = ' + why[items.indexOf(x)]; }).join('; ') + '.',
+        meta: { n: v.n, m: v.m, d: d } };
+    },
+    demo: [
+      { label: 'G2, 100 more than 718', params: { grade: 'G2', delta: 100, dir: 'more', q: 'what', order: 'up', tier: 1 }, values: { n: 718, m: 818 }, src: 'Grade 2 · Find 1, 10 or 100 more or less · You Do 6: "What is 100 more than 718? Circle the digit that changes."' },
+      { label: 'G4, 1,256 − 100', params: { grade: 'G4', delta: 100, dir: 'less', q: 'find', tier: 3 }, values: { n: 1256, m: 1156 }, src: 'Grade 4 · Numbers to 10,000 · Exit ticket 2: "Find 1,256 − 100. Circle the place that changes."' }]
+  });
+
+  // ======================================================================== qk_jumps
+  // K: How many jumps from 8 to 5? [] jumps. A number line 0 to 10 with 0, 10 and the two numbers labelled.
+  // Tiers: forwards 2 jumps, 3 jumps, 4 or 5 jumps; backwards 2 or 3, 4 to 6.
+  var JT = [{ back: 0, lo: 2, hi: 2, simple: 1 }, { back: 0, lo: 3, hi: 3, simple: 1 }, { back: 0, lo: 4, hi: 5, simple: 1 }, { back: 1, lo: 2, hi: 3, simple: 1 }, { back: 1, lo: 4, hi: 6, simple: 1 }];
+  reg('qk_jumps', {
+    label: 'Number line: how many jumps', grades: ['K', 'G1'], defaults: {},
+    tiers: function (P) { return JT.map(function (t) { return Object.assign({}, t); }); },
+    defaultTier: function (P, list) { return clampTier(list, P.tier != null ? P.tier : 1); },
+    pick: function (r, t, P) {
+      for (var tries = 0; tries < 400; tries++) {
+        var j = ri(r, t.lo, t.hi), a = ri(r, 0, 10), b = t.back ? a - j : a + j;
+        if (b < 0 || b > 10 || j === a || j === b || a === 0 && !t.back) continue;   // the answer is not a number on the page
+        return { a: a, b: b };
+      }
+      throw new Error('qk_jumps');
+    },
+    build: function (v, P) {
+      var j = Math.abs(v.b - v.a), back = v.b < v.a, labels = [0, 10, v.a, v.b].filter(function (x, i, s) { return s.indexOf(x) === i; });
+      var steps = [st('Put your finger on ' + v.a + '.', 'start at ' + v.a, 'Find ' + v.a + ' on the line.'),
+        st('Jump ' + (back ? 'back' : 'on') + ' to ' + v.b + ', 1 at a time.', (back ? 'back ' : 'on ') + 'to ' + v.b, 'Each jump goes to the next mark.'),
+        st('Count the jumps.', j + ' jumps', 'From ' + v.a + ' to ' + v.b + ' is ' + j + ' jumps.')];
+      return { prompt: 'How many jumps from ' + v.a + ' to ' + v.b + '?', frame: '[] jumps', picture: K.numberLine(0, 1, 10, labels, null), ans: [String(j)], steps: steps,
+        mistake: (j + 1) + ' = counted the numbers, not the jumps.', meta: { a: v.a, b: v.b, max: 10 } };
+    },
+    demo: [
+      { label: 'K, from 8 to 5', params: { grade: 'K', tier: 3 }, values: { a: 8, b: 5 }, src: 'KG · The number line · I Do 2: "How many jumps from 8 to 5?"' },
+      { label: 'K, from 1 to 5', params: { grade: 'K', tier: 2 }, values: { a: 1, b: 5 }, src: 'KG · The number line · You Do 6: "How many jumps from 1 to 5?"' }]
+  });
+
+  // ======================================================================== qk_teen
+  // K: Complete the number sentence. Ten frames show a teen number; 10 + [] = [] (the ones, then the number).
+  // Tiers: 11 to 13, 14 to 16, 17 to 19, 20 (two full frames).
+  var ET = [{ lo: 11, hi: 13, simple: 1 }, { lo: 14, hi: 16, simple: 1 }, { lo: 17, hi: 19, simple: 1 }, { lo: 20, hi: 20, simple: 1 }];
+  reg('qk_teen', {
+    label: 'Teen numbers: 10 and some more', grades: ['K', 'G1'], defaults: {},
+    tiers: function (P) { return ET.map(function (t) { return Object.assign({}, t); }); },
+    defaultTier: function (P, list) { return clampTier(list, P.tier != null ? P.tier : 1); },
+    pick: function (r, t, P) { return { n: ri(r, t.lo, t.hi) }; },
+    build: function (v, P) {
+      var o = v.n - 10;
+      var steps = [st('Count the full ten frame.', '10', 'A full ten frame is 10.'),
+        st('Count the counters in the next frame.', String(o), 'There ' + (o === 1 ? 'is 1 more' : 'are ' + o + ' more') + '.'),
+        st('Write the number sentence.', '10 + ' + o + ' = ' + v.n, '10 and ' + o + ' make ' + v.n + '.')];
+      return { prompt: 'Complete the number sentence.', frame: '10 + [] = []', picture: K.tenFrames(v.n, 'counters', 34), ans: [String(o), String(v.n)], join: ', ', leak: 'joined', steps: steps,
+        mistake: o === 10 ? 'Writing 0 in the first box: the second full frame is 10 more.' : (o + 1) + ' = counted 1 too many in the second frame.', meta: { n: v.n, max: v.n } };
+    },
+    demo: [{ label: 'K, 10 + 7', params: { grade: 'K', tier: 2 }, values: { n: 17 }, src: 'KG · Understand 17, 18 and 19 · We Do 1: "Complete the number sentence. 10 + ___ = ___"' }]
+  });
+
+
+  if (root && root.AwsajRegenView && root.AwsajRegenView.strand) TYPES.forEach(function (t) { if (t !== 'qk_track' && t !== 'qk_change') root.AwsajRegenView.strand(t, true); });
   if (typeof module !== 'undefined' && module.exports) module.exports = { TYPES: TYPES };
 })(typeof window !== 'undefined' ? window : this);
