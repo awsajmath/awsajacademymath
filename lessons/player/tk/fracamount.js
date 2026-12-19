@@ -7,11 +7,17 @@
    Show me (3 steps): find the part = cut the whole, one part = whole ÷ den, num parts = num × one part (blue);
    find the whole = the part is num parts, one part = part ÷ num, den parts = den × one part (blue). Then Why + Class echo.
    Touch (Try it): tap a part to shade up to it (tap a shaded part to shade fewer); "One part" writes one part's value in
-   every part. With the right number shaded and the parts filled, the answer shows in blue. */
+   every part. With the right number shaded and the parts filled, the answer shows in blue.
+   Shapes (shared kit, TK.FS): the whole can be a bar (the default), a circle, square, triangle or hexagon cut into den exactly
+   equal parts (pill row over the picture, or the gear); the steps and numbers are the same in every shape. No Mixed |
+   Improper view here: a fraction of an amount never goes past 1 whole. */
 (function () {
   'use strict';
   const TK = window.AwsajTK; if (!TK) return;
   const { esc, NS, HELPBTN, size } = TK.util;
+  const FS = TK.FS, SHAPES = ['bar', 'circle', 'square', 'triangle', 'hexagon'];
+  const shapeOf = ctx => FS.cur(ctx, ctx.s && ctx.s.shp0, 'bar');
+  const SW = 760, SH = 300, SY = 14, SS = 272;   // a shape's picture: its width, height, the shape's top and size (the numbers at its sides)
   const BLUE = '#1857b8', INK = '#1d2733', GREY = '#8a93a0', OR = '#e07a1f', ORF = '#ffd8b5', ORT = '#b85a14';
   const W = 720, H = 300, X0 = 24, BW = 672, BY = 96, BH = 108;
   const B = x => `<b>${esc(x)}</b>`;
@@ -66,15 +72,17 @@
 
   /* ---------------- the tool */
   const def = {
-    key: 'fracamount', title: 'Fraction of an amount', icon: '▭', place: 'tab', kit: 'Cells', headH: 0, winId: 'p-fracamount', ctrlAt: 'under',
+    key: 'fracamount', title: 'Fraction of an amount', icon: '▭', place: 'tab', kit: 'Cells', headH: 0, winId: 'p-fracamount', ctrlAt: 'under', fsTool: true,
     winW: (ctx, AW) => Math.min(AW * 0.6, 820),
-    init(cfg) { let t = ''; try { t = TK.textOf(TK.probEl()) || ''; } catch (e) { t = ''; } return parse(cfg || {}, t); },
+    init(cfg) { let t = ''; try { t = TK.textOf(TK.probEl()) || ''; } catch (e) { t = ''; } const S0 = parse(cfg || {}, t); S0.shp0 = FS.norm((cfg || {}).shape); return S0; },
+    fsPick(ctx, v, inAct) { const k = FS.norm(v); if (!k) return; ctx._fsShp = k; FS.setPick(k, ctx); if (!inAct) ctx.draw(); },
     fix(ctx) { const s = ctx.s; s.shaded = s.shaded || 0; },
     hideAnswer(cfg) { return Object.assign({}, cfg); },
     controls(ctx) {
       const s = ctx.s;
       return [
         { t: 'btn', k: 'one', label: 'Write one part in every part', html: 'One part', ic: 'pencil', on: !!s.vals, run: () => { s.vals = !s.vals; def.check(s); } },
+        { t: 'seg', k: 'shp', label: 'Shape', val: shapeOf(ctx), opt: true, opts: FS.KINDS.filter(k => SHAPES.includes(k[0])), pick: v => { def.fsPick(ctx, v, true); } },
         { t: 'btn', k: 'clear', label: 'Start again', ic: 'rotate-ccw', clear: true, run: () => { const z = JSON.parse(ctx.start || 'null') || def.init(ctx.cfg || {}); Object.keys(z).forEach(k => { if (k !== 'ink') s[k] = z[k]; }); s.all = false; } },
       ];
     },
@@ -84,7 +92,9 @@
     demo(ctx) { const s0 = JSON.parse(ctx.start || 'null'); return s0 ? plan(s0) : null; },
     answer(ctx, on) { const s = ctx.s; s.all = !!on; if (on) { s.shaded = s.num; s.vals = true; } },
     draw(ctx) {
-      const s = ctx.s, done = s.fin || s.all, pw = BW / s.den, o = one(s), fs = s.den <= 6 ? 30 : s.den <= 8 ? 26 : 22;
+      const s = ctx.s, done = s.fin || s.all, pw = BW / s.den, o = one(s), fs = s.den <= 6 ? 30 : s.den <= 8 ? 26 : 22, shp = shapeOf(ctx);
+      FS.head(ctx, { kinds: SHAPES, shape: shp, hide: ctx.v.host.clientHeight < 250 });
+      if (shp !== 'bar') return def.drawShape(ctx, shp);
       let g = '';
       for (let i = 0; i < s.den; i++) {
         const x = X0 + i * pw, on = i < s.shaded;
@@ -103,6 +113,25 @@
       ctx.v.box.innerHTML = `<svg viewBox="0 0 ${W} ${H}" xmlns="${NS}" role="img" aria-label="Fraction of an amount">${g}</svg>`;
       size(ctx, W, H);
     },
+    // the whole as one shape cut into den equal parts: the whole's number over it, the shaded parts' number under it
+    drawShape(ctx, shp) {
+      const s = ctx.s, done = s.fin || s.all, o = one(s), P = FS.parts(shp, s.den, SW / 2 - SS / 2, SY, SS, SS);
+      let g = '';
+      P.parts.forEach((p, i) => { const on = i < s.shaded, ar = Math.sqrt(FS.area(p.poly)), fz = Math.max(14, Math.min(40, ar * 0.4, ar * 1.6 / Math.max(1, fmt(o).length)));
+        g += `<path data-pt="${i}" d="${p.path}" fill="${on ? ORF : '#fff'}" stroke="${on ? OR : '#9aa3ad'}" stroke-width="3" stroke-linejoin="round"/>`;
+        if (s.vals) g += `<text x="${p.c[0].toFixed(1)}" y="${p.c[1].toFixed(1)}" text-anchor="middle" dominant-baseline="central" font-size="${fz.toFixed(1)}" font-weight="800" fill="${on ? ORT : INK}" pointer-events="none">${fmt(o)}</text>`; });
+      g += `<path d="${P.edge}" fill="none" stroke="${INK}" stroke-width="4" stroke-linejoin="round" pointer-events="none"/>`;
+      // the whole at the left, the shaded parts' amount at the right (a short wide room, like the bar's)
+      const wq = s.unk === 'whole' && !done, wc = s.unk === 'whole' && done ? BLUE : wq ? GREY : INK, xl = (SW / 2 - SS / 2) / 2, xr = SW - xl, ym = SY + SS / 2;
+      const two = (x, a, b, ca, cb) => `<text x="${x}" y="${ym - 26}" text-anchor="middle" font-size="28" font-weight="800" fill="${ca}" pointer-events="none">${a}</text><text x="${x}" y="${ym + 30}" text-anchor="middle" font-size="48" font-weight="800" fill="${cb}" pointer-events="none">${b}</text>`;
+      g += two(xl, 'The whole', wq ? '?' : esc(M(s, s.whole)), wc, wq ? '#d33' : wc);
+      if (s.shaded === s.num) {
+        const pq = s.unk === 'part' && !done, pc = s.unk === 'part' ? (done ? BLUE : GREY) : ORT;
+        g += two(xr, `${s.num}/${s.den} of it`, pq ? '?' : esc(M(s, s.part)), ORT, pq ? '#d33' : pc);
+      } else if (ctx.mode === 'try') g += `<text x="${xr}" y="${ym}" text-anchor="middle" font-size="22" font-weight="700" fill="${GREY}" pointer-events="none">${s.shaded ? s.shaded + ' of ' + s.den + ' shaded' : 'Tap ' + s.num + ' parts'}</text>`;
+      ctx.v.box.innerHTML = `<svg viewBox="0 0 ${SW} ${SH}" xmlns="${NS}" role="img" aria-label="Fraction of an amount, as a ${shp}">${g}</svg>`;
+      size(ctx, SW, SH);
+    },
     // taps on the picture reach def.tap through the shared touch frame
     mount(ctx) { if (window.AwsajW1 && window.AwsajW1.gestures) window.AwsajW1.gestures(ctx, { noRing: () => true }); },
     parts: '[data-pt]',
@@ -113,7 +142,7 @@
       return ctx.act(() => { s.shaded = i < s.shaded && i + 1 === s.shaded ? i : i + 1; def.check(s);
         if (s.shaded > s.num) ctx.toast(`How many parts is ${s.num}/${s.den}?`); });
     },
-    summary: ctx => { const s = ctx.s; return { den: s.den, num: s.num, whole: s.whole, part: s.part, unk: s.unk, shaded: s.shaded }; },
+    summary: ctx => { const s = ctx.s; return { den: s.den, num: s.num, whole: s.whole, part: s.part, unk: s.unk, shaded: s.shaded, shape: shapeOf(ctx) }; },
     help: [{ demo: 'tap', say: 'Tap the parts to shade them. Tap One part to write each part.', show: () => ({ tap: true, pts: [] }) }],
     tips: ['Ask "How many equal parts is the whole cut into?"', 'Ask "What is one part?" before "What are the shaded parts?"', 'For find the whole: "Is the number we know the whole, or only some parts?"'],
     coach: [HELPBTN],

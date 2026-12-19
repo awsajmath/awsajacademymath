@@ -50,6 +50,11 @@
     mute: '<path d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z"/><line x1="22" x2="16" y1="9" y2="15"/><line x1="16" x2="22" y1="9" y2="15"/>',
     tup: '<path d="M7 10v12"/><path d="M15 5.88 14 10h5.83a2 2 0 0 1 1.92 2.56l-2.33 8A2 2 0 0 1 17.5 22H4a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2h2.76a2 2 0 0 0 1.79-1.11L12 2a3.13 3.13 0 0 1 3 3.88Z"/>',
     tdown: '<path d="M17 14V2"/><path d="M9 18.12 10 14H4.17a2 2 0 0 1-1.92-2.56l2.33-8A2 2 0 0 1 6.5 2H20a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-2.76a2 2 0 0 0-1.79 1.11L12 22a3.13 3.13 0 0 1-3-3.88Z"/>',
+    folder: '<path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"/>',
+    fplus: '<path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"/><line x1="12" x2="12" y1="10" y2="16"/><line x1="9" x2="15" y1="13" y2="13"/>',
+    clock: '<circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/>',
+    trash: '<path d="M3 6h18"/><path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"/><path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"/>',
+    save: '<path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/>',
     file: '<path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M16 13H8"/><path d="M16 17H8"/>',
   };
   const I = (n, cls) => `<svg class="ic${cls ? ' ' + cls : ''}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${P[n]}</svg>`;
@@ -249,10 +254,52 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:non
 .nf .el{font:400 clamp(32px,7vh,72px)/1.15 Andika,Lexend;color:#1C2733;padding:4px 36px;border:3px solid transparent;border-radius:18px;white-space:nowrap}.nf .el b{color:#1F4E8C;font-weight:700}.nf .el.on{background:#FFF4DC;border-color:#F6C96A}
 .nf .ebt{display:flex;gap:16px;margin-top:6px}.nf .ebt .go{width:auto;min-width:300px;padding:8px 40px}
 @media (max-width:1100px){.nf .side{width:330px}.nf .t{min-width:0;padding:0 12px}.nf .t small{display:none}}
+.psrow{display:flex;align-items:center;gap:12px;margin-top:8px}.psrow .sub{flex:1;min-width:0;margin:0}
+.step{display:flex;align-items:center;border:1.5px solid #c9d6ea;border-radius:12px;overflow:hidden;background:#fff}.step button{width:40px;height:36px;font:700 22px Lexend;border:0;background:#EEF2F7;color:#1F4E8C;cursor:pointer}.step button:disabled{opacity:.35;cursor:default}.step b{width:44px;text-align:center;font:700 20px Lexend}
+.kstrip{display:flex;gap:5px;align-items:center;margin-top:6px;padding:5px 12px;background:#F4F7FB;border:1.5px solid #D9E3F0;border-radius:12px}
+.kstrip small{font:13px Lexend;color:#55606C;margin-left:10px;line-height:1.3}
+.kp{width:22px;height:30px;flex:none;background:#fff;border:1.5px solid #9DB4D6;border-radius:3px;position:relative;display:flex;flex-direction:column;gap:3px;padding:11px 3px 0}.kp i{display:block;height:2px;background:#C9D6EA;border-radius:1px}
+.kp b{position:absolute;top:2px;left:2px;font:700 9px/12px Lexend;min-width:12px;height:12px;border-radius:6px;background:#F6C96A;color:#1C2733;text-align:center;padding:0 2px}
+.kp.k{border-color:#C8102E}.kp.k b{background:#C8102E;color:#fff}.kp.k i{background:#F2B8C0}.kgap{width:8px;flex:none}.kmore{font:700 16px Lexend;color:#55606C}
+.b.psave{flex:none;border:2px solid #1F4E8C;color:#1F4E8C;font-weight:700;padding:0 18px;display:flex;align-items:center;gap:8px}.b.psave .ic{width:20px;height:20px}
+.b.pri{background:#1F4E8C;color:#fff;border-color:#1F4E8C}
+.tb .ic{width:18px;height:18px;vertical-align:-3px;margin-right:4px}
+.ms{display:flex;gap:16px;flex:1;min-height:0}
+.msside{width:250px;flex:none;display:flex;flex-direction:column;gap:6px;overflow:auto}
+.msf{display:flex;align-items:center;gap:10px;font:600 16px Lexend;padding:10px 12px;border-radius:12px;color:#1C2733;border:1.5px solid transparent;background:none;text-align:left;cursor:pointer;width:100%}
+.msf .ic{width:20px;height:20px;color:#1F4E8C;flex:none}.msf span{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.msf em{font:600 13px Lexend;font-style:normal;color:#55606C;background:#EEF2F7;border-radius:10px;padding:1px 8px}
+.msf.on{background:#E6EEF8;border-color:#1F4E8C}.msf.add{color:#1F4E8C;border:1.5px dashed #9DB4D6}
+.msfold,.svname,.svnew{font:600 16px Lexend;padding:9px 12px;border:2px solid #c9d6ea;border-radius:10px;width:100%;box-sizing:border-box}.svnew{width:180px}
+.mssep{font:700 12px Lexend;letter-spacing:.08em;text-transform:uppercase;color:#55606C;margin:10px 4px 2px}
+.msl{flex:1;min-width:0;display:flex;flex-direction:column}.mshd{display:flex;align-items:center;gap:10px;margin-bottom:8px}.mshd h3{font:700 20px Lexend;margin:0}
+.mslist{flex:1;overflow:auto;display:flex;flex-direction:column;gap:10px;padding-right:4px}
+.msi{display:flex;align-items:center;gap:14px;border:1.5px solid #D9E3F0;border-radius:14px;padding:10px 14px;background:#fff}
+.msth{width:38px;height:52px;flex:none;background:#fff;border:1.5px solid #9DB4D6;border-radius:4px;padding:13px 5px 0;display:flex;flex-direction:column;gap:4px;position:relative}.msth i{height:3px;background:#C9D6EA;border-radius:2px}.msth u{position:absolute;top:3px;left:5px;right:5px;height:6px;background:#1F4E8C;border-radius:2px}.msth.nd u{background:#F6C96A}
+.msi .t{flex:1;min-width:0}.msi .t b{font:700 16px Lexend;display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.msi .t small{font:13.5px Lexend;color:#55606C;display:block;margin-top:2px}
+.mscd{font:700 13px Lexend;background:#FFF4DC;border:1.5px solid #E8D2A8;border-radius:8px;padding:2px 8px;color:#1C2733;white-space:nowrap;flex:none}
+.msi .bt{display:flex;gap:8px;flex:none;align-items:center}
+.msib{width:40px;height:40px;border-radius:10px;border:1.5px solid #c9d6ea;background:#fff;display:flex;align-items:center;justify-content:center;color:#1F4E8C;cursor:pointer}.msib .ic{width:20px;height:20px}
+.msmove{height:40px;border-radius:10px;border:1.5px solid #c9d6ea;font:600 14px Lexend;color:#1C2733;padding:0 6px;max-width:140px;background:#fff}
+.svov{position:fixed;inset:0;background:rgba(28,39,51,.45);display:flex;align-items:center;justify-content:center;z-index:50}
+.svdlg{background:#fff;border-radius:18px;padding:22px 24px;width:min(560px,92vw);box-shadow:0 20px 60px rgba(0,0,0,.25)}
+.svdlg h3{font:700 22px Lexend;margin:0 0 4px;display:flex;align-items:center;gap:10px}.svdlg h3 .ic{width:24px;height:24px;color:#1F4E8C}
+.fcs{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px;align-items:center}
+.fc{display:inline-flex;align-items:center;gap:7px;font:600 15px Lexend;padding:8px 12px;border:1.5px solid #c9d6ea;border-radius:10px;background:#fff;color:#1C2733;cursor:pointer}.fc .ic{width:18px;height:18px;color:#1F4E8C}
+.fc.on{background:#E6EEF8;border-color:#1F4E8C;box-shadow:inset 0 0 0 1px #1F4E8C}.fc.add{border-style:dashed;color:#1F4E8C}
+.svrow{display:flex;justify-content:flex-end;gap:10px;margin-top:18px}
+.msets{display:flex;gap:6px;align-items:center;flex-wrap:wrap;margin-top:6px;font-weight:700}.msets button{min-width:34px;height:32px;border-radius:8px;border:1.5px solid #c9d6ea;background:#fff;font:700 15px Lexend;cursor:pointer}.msets button.on{background:#1F4E8C;color:#fff;border-color:#1F4E8C}
+.svdlg.wide{width:min(760px,94vw);max-height:90vh;overflow:auto}.optl{margin-top:10px;display:flex;flex-direction:column}
+.qmdlg{width:min(1180px,96vw);max-height:92vh;display:flex;gap:22px;overflow:auto}.qmdlg .qml{flex:1 1 0;min-width:0}.qmdlg .qmr{flex:0 0 min(380px,34vw);display:flex;flex-direction:column}.qmpv{flex:1;min-height:420px;border:1px solid #D9D4CA;border-radius:12px;background:#E9E6DF;padding:8px;display:flex}.qmf{flex:1;border:0;background:#fff;box-shadow:0 2px 8px rgba(0,0,0,.12);aspect-ratio:210/297;max-height:100%}.qmb{display:flex;gap:12px;margin-top:14px}.qmb .big{flex:1;margin:0}.qmb .big.on{border-color:#1F4E8C;box-shadow:0 0 0 3px #1F4E8C inset;background:#EEF3FA}.seg.qlv{flex-wrap:wrap}.seg.qlv button{min-width:38px;flex:0 0 auto}.seg.qg button{font-size:14px;padding:0 6px}
+.cgbar{display:flex;align-items:center;gap:14px;flex:none;background:#FFF4DC;border:1.5px solid #E8D2A8;border-radius:14px;padding:8px 14px;font:16px Lexend}.cgbar>b{display:flex;align-items:center;gap:6px;font:700 17px Lexend}.cgbar .ic{width:20px;height:20px;color:#C99A2E}.cgbar .cgbest{margin-left:auto;color:#55606C;font-size:15px}
+.cgwin{position:fixed;inset:0;z-index:80;display:flex;align-items:center;justify-content:center;background:rgba(28,39,51,.35);overflow:hidden}
+.cgconf i{position:absolute;top:-20px;width:12px;height:18px;border-radius:3px;animation:cgfall 2.6s ease-in forwards}
+@keyframes cgfall{to{transform:translateY(110vh) rotate(540deg);opacity:.9}}
+.cgmsg{position:relative;background:#fff;border-radius:22px;padding:28px 34px;display:flex;flex-direction:column;align-items:center;gap:10px;box-shadow:0 20px 60px rgba(0,0,0,.3);text-align:center}
+.cgmsg b{font:700 40px Lexend;color:#1F4E8C}.cgmsg span{font:20px Lexend;color:#1C2733}.cgst .ic{width:64px;height:64px;color:#F6C96A;fill:#F6C96A}.cgmsg .go{width:auto;padding:12px 28px}
 `;
 
   /* ---------------------------------------------------------------- settings (no student data, settings only) */
-  const DEF = { sec: 7, count: 10, answer: 'paper', sound: 'loud', beeps3: true, beepEach: true, rw: true, end: 'boxes', who: 'class', seats: 10, rec: '10x4', ptype: 'across', pcount: 'fit', ptimer: 0, pkey: true, psets: 1, pnod: false, nodHalf: 0, round: 'one', csteps: 8, scard: true, echoEnd: true, psec: 'skill', reveal: 'box' };
+  const DEF = { sec: 7, count: 10, answer: 'paper', sound: 'loud', beeps3: true, beepEach: true, rw: true, end: 'boxes', who: 'class', seats: 10, rec: '10x4', ptype: 'across', pcount: 'fit', ptimer: 0, pkey: true, psets: 1, pnod: false, nodHalf: 0, round: 'one', csteps: 8, scard: true, echoEnd: true, psec: 'skill', reveal: 'box', pkeys: 'each', pweek: false, pqr: false, pbeat: false, psecret: false, pfold: false, cgoal: false };
   let SET = Object.assign({}, DEF);
   try { Object.assign(SET, JSON.parse(localStorage.getItem('awsajNF:set') || '{}')); } catch (e) { }
   const save = () => { try { localStorage.setItem('awsajNF:set', JSON.stringify(SET)); } catch (e) { } };
@@ -317,12 +364,18 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:non
     return '<span class="tf">' + h + '</span>';
   }
   // pictures for the time and money skills: the house clock (paper/clock.js) and plain riyal notes
-  const NOTE = { 1: '#E8E3D3', 5: '#D9E4CF', 10: '#D3DEEC', 50: '#EAD9C6', 100: '#D8EBDD', 200: '#E3D6E8', 500: '#D6E5E8' };
-  function notesSVG(v) {
-    const W = 66, H = 34, per = Math.min(4, v.length), rows = Math.ceil(v.length / per);
-    let h = `<svg class="notes" viewBox="0 0 ${per * (W + 6)} ${rows * (H + 6)}" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="riyal notes">`;
-    v.forEach((n, i) => { const x = (i % per) * (W + 6) + 2, y = Math.floor(i / per) * (H + 6) + 2;
-      h += `<rect x="${x}" y="${y}" width="${W}" height="${H}" rx="4" fill="${NOTE[n] || '#E5E5E5'}" stroke="#555" stroke-width="1.5"/><rect x="${x + 4}" y="${y + 4}" width="${W - 8}" height="${H - 8}" rx="2.5" fill="none" stroke="#888" stroke-width=".8"/><text x="${x + W / 2}" y="${y + H / 2 + 1}" text-anchor="middle" dominant-baseline="central" font-family="Andika, Lexend, sans-serif" font-weight="700" font-size="15" fill="#222">QR ${n}</text>`; });
+  // riyal notes and dirham coins in the colors of the real money (as the Money tool, coins.js REAL): notes by riyals, coins by dirhams
+  const NOTE = { 1: ['#CDE8C4', '#3E8E41'], 5: ['#E8D2B8', '#8B5A2B'], 10: ['#C8DAF2', '#2F5FA8'], 50: ['#F4C7C2', '#B83A32'], 100: ['#BFE5E3', '#1F8A86'], 200: ['#F9D3AC', '#D2691E'], 500: ['#DDCCEE', '#6E4A9E'] };
+  const COIN = { 1: ['#E3A67C', '#9C5A2E'], 5: ['#E3A67C', '#9C5A2E'], 10: ['#E3A67C', '#9C5A2E'], 25: ['#DADEE3', '#7D858F'], 50: ['#DADEE3', '#7D858F'] };
+  function notesSVG(v, c) {
+    v = v || []; c = c || [];
+    const W = 66, H = 34, R = 19, items = v.map(n => ({ n })).concat(c.map(n => ({ n, coin: 1 }))), per = Math.min(4, items.length), rows = Math.ceil(items.length / per);
+    let h = `<svg class="notes" viewBox="0 0 ${per * (W + 6)} ${rows * (H + 6)}" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="${c.length && !v.length ? 'dirham coins' : c.length ? 'riyal notes and dirham coins' : 'riyal notes'}">`;
+    items.forEach((it, i) => { const x = (i % per) * (W + 6) + 2, y = Math.floor(i / per) * (H + 6) + 2, n = it.n;
+      if (it.coin) { const k = COIN[n] || ['#E5E5E5', '#555'], cx = x + W / 2, cy = y + H / 2;
+        h += `<circle cx="${cx}" cy="${cy}" r="${R}" fill="${k[0]}" stroke="${k[1]}" stroke-width="1.6"/><circle cx="${cx}" cy="${cy}" r="${R - 3.5}" fill="none" stroke="${k[1]}" stroke-width=".8"/><text x="${cx}" y="${cy - 2}" text-anchor="middle" dominant-baseline="central" font-family="Andika, Lexend, sans-serif" font-weight="700" font-size="${n > 9 ? 14 : 16}" fill="#1A1614">${n}</text><text x="${cx}" y="${cy + 10}" text-anchor="middle" dominant-baseline="central" font-family="Andika, Lexend, sans-serif" font-weight="700" font-size="8" fill="#1A1614">dh</text>`; return; }
+      const k = NOTE[n] || ['#E5E5E5', '#555'];
+      h += `<rect x="${x}" y="${y}" width="${W}" height="${H}" rx="4" fill="${k[0]}" stroke="${k[1]}" stroke-width="1.5"/><rect x="${x + 4}" y="${y + 4}" width="${W - 8}" height="${H - 8}" rx="2.5" fill="none" stroke="${k[1]}" stroke-width=".8"/><text x="${x + W / 2}" y="${y + H / 2 + 1}" text-anchor="middle" dominant-baseline="central" font-family="Andika, Lexend, sans-serif" font-weight="700" font-size="15" fill="#1A1614">QR ${n}</text>`; });
     return h + '</svg>';
   }
   // pictures for the fraction skills: a bar, circle or rectangle cut into d equal parts, n shaded (one strong blue, dark lines)
@@ -346,7 +399,7 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:non
   }
   function gPic(g, size) {
     if (g.k === 'clock') return window.AwsajClock ? window.AwsajClock.clockSVG(g.h, g.m, { size: size || '4.5cm' }) : '<b>' + g.h + ':' + String(g.m).padStart(2, '0') + '</b>';
-    if (g.k === 'money') return notesSVG(g.v);
+    if (g.k === 'money') return notesSVG(g.v, g.c);
     if (g.k === 'frac') return fracSVG(g);
     return '';
   }
@@ -399,12 +452,19 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:non
     root = sr.querySelector('.nf');
     root.addEventListener('click', onClick);
     // the set code box: typing stays in the box (the lesson player must not take the keys); 4 digits = that set
-    root.addEventListener('keydown', e => { if (e.target.classList && (e.target.classList.contains('pcode') || e.target.classList.contains('mcode'))) { e.stopPropagation(); if (e.key === 'Enter') e.target.blur(); } });
+    root.addEventListener('keydown', e => { const cl = e.target.classList; if (!cl) return;
+      if (cl.contains('pcode') || cl.contains('mcode')) { e.stopPropagation(); if (e.key === 'Enter') e.target.blur(); return; }
+      if (cl.contains('svname') || cl.contains('svnew') || cl.contains('msfold')) { e.stopPropagation();
+        if (e.key === 'Escape') { if (cl.contains('msfold')) MS.adding = false; else SV = null; return render(); }
+        if (e.key !== 'Enter') return; e.preventDefault();
+        if (cl.contains('msfold')) { const id = addFolder(e.target.value); MS.adding = false; if (id) MS.view = id; return render(); }
+        if (cl.contains('svnew')) { const nm = root.querySelector('.svname'); if (nm) SV.name = nm.value; const id = addFolder(e.target.value); if (id) SV.folder = id; SV.adding = false; return render(); }
+        doSave(); return render(); } });
     root.addEventListener('change', e => { const t = e.target; if (!t.classList) return;
       if (t.classList.contains('mcode')) { findSheet(t.value.trim()).then(render); return; }
+      if (t.classList.contains('msmove')) { const S = shelf(), r = S.saved.find(x => x.id === t.dataset.id); if (r) { r.folder = t.value; shelfPut(S); } return render(); }
       if (t.classList.contains('pcode')) { const v = t.value.trim(), c = decCode(v);
-        if (c) { pcode = c.seed; SET.ptype = c.type; SET.pcount = c.count; SET.ptimer = c.timer; SET.psets = c.sets; save();   // a full code sets the sheet up again
-          return Promise.all(c.ps.map(p => loadV(p.g))).then(() => { picks = c.ps.map(p => p.k === 'L' ? { g: p.g, k: 'L', id: p.n + 1 } : { g: p.g, k: 'S', id: ((cache[p.g].v.skills || [])[p.n] || {}).id }).filter(p => p.id); render(); }); }
+        if (c) return loadCode(c).then(ps => { picks = ps; render(); });   // a full code sets the sheet up again
         const m4 = /^(?:ND-?)?(\d{4})$/i.exec(v); if (m4) { pcode = Math.min(9989, +m4[1]); render(); } } });
     return root;
   }
@@ -437,7 +497,7 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:non
     if (!root || root.classList.contains('full')) return;
     savePicks();
     let h = nav();
-    if (tab === 'mix') h += mixView(); else if (tab === 'pick') h += pickView(); else if (tab === 'print') h += printView(); else if (tab === 'set') h += setView(); else if (tab === 'mark') h += markView();
+    if (tab === 'mix') h += mixView(); else if (tab === 'pick') h += pickView(); else if (tab === 'print') h += printView() + saveDlg() + optsDlg() + qmixDlg(); else if (tab === 'set') h += setView(); else if (tab === 'mark') h += markView();
     root.innerHTML = h;
   }
 
@@ -539,7 +599,7 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:non
        ${SET.answer === 'say' ? `<div class="lab">Seats</div>${seg('seats', [[6, '6'], [8, '8'], [10, '10'], [12, '12']])}` : ''}` : who === 'class' ? `<div class="sub" style="margin-top:8px">Print the answer sheet: Print, Recording paper, More answer sheets (${rd === 'four' ? 'four boxes' : 'chains'}).</div>` : `<div class="sub" style="margin-top:12px">The student says the answer out loud. You tap Right or Wrong (or press R, W, S to skip). When time runs out the problem counts as not yet.</div>`}</div>
       <div style="flex:1;min-width:380px"><div class="lab">Sounds</div>${seg('sound', [['loud', 'Loud'], ['soft', 'Soft'], ['off', 'Off']])}
        ${sw('beeps3', '3 beeps before it starts', 'Beep 3, beep 2, beep 1, then problem 1.')}${sw('beepEach', 'Beep on each new problem', 'A loud beep when the next problem comes.')}${sw('rw', 'Right and Wrong sounds', 'A happy sound for thumbs up, a low sound for thumbs down.')}
-       ${who === 'class' && rd === 'one' ? sw('scard', 'Strategy card before the round', 'A worked example of the round’s main strategy.') + sw('echoEnd', 'Class echo at the end', 'Say the strategy and a fact together, then the answers.') : ''}
+       ${who === 'class' ? sw('cgoal', 'Class goal', 'After a round, count the hands and try to beat the class’s best. Kept only while this page is open.') : ''}${who === 'class' && rd === 'one' ? sw('scard', 'Strategy card before the round', 'A worked example of the round’s main strategy.') + sw('echoEnd', 'Class echo at the end', 'Say the strategy and a fact together, then the answers.') : ''}
        ${who === 'class' && rd === 'one' && SET.answer === 'paper' ? `<div class="lab">At the end</div>${seg('end', [['boxes', 'Problems as boxes'], ['all', 'Show every answer']])}` : ''}</div></div>
       </div><div style="display:flex;gap:12px;margin-top:12px"><button class="b" style="min-height:76px" data-tab="mix">${I('left')} Back</button><button class="go" style="flex:1;min-height:76px" data-act="play" data-who="${who}"><span>${I('play')} ${goT}</span><small>${goS}</small></button></div></div>`;
   }
@@ -547,9 +607,10 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:non
   /* --- Print: recording paper */
   const RECS = [['10x4', 10, 4], ['10x5', 10, 5], ['15x3', 15, 3], ['20x2', 20, 2], ['30x1', 30, 1]];
   let psub = 'sheets', pcode = 1000 + Math.floor(Math.random() * 8990);
-  const psubTabs = () => `<div class="tabs" style="margin-bottom:12px"><button class="tb${psub === 'sheets' ? ' on' : ''}" data-psub="sheets">Practice sheets <small>problems on paper</small></button><button class="tb${psub === 'rec' ? ' on' : ''}" data-psub="rec">Recording paper <small>for the board rounds</small></button></div>`;
+  const psubTabs = () => `<div class="tabs" style="margin-bottom:12px"><button class="tb${psub === 'sheets' ? ' on' : ''}" data-psub="sheets">Practice sheets</button><button class="tb${psub === 'rec' ? ' on' : ''}" data-psub="rec">Recording paper</button><button class="tb${psub === 'mine' ? ' on' : ''}" data-psub="mine">${I('folder')} My sheets</button></div>`;
   function printView() {
     if (psub === 'sheets') return sheetsView();
+    if (psub === 'mine') return mineView();
     if (!window.AwsajNFTemplates && !npWait) NPload(render);
     const cards = RECS.map(([k, n, r]) => `<button class="rec${SET.rec === k ? ' on' : ''}" data-set="rec" data-v="${k}"><b>${n} answers a round</b><small>${r} ${r > 1 ? 'rounds' : 'round'} on one sheet</small>${recMini(n, r)}</button>`).join('');
     return `<div class="body"><div class="card" style="flex:1;overflow:auto">${psubTabs()}<div style="display:flex;align-items:center;gap:12px">${I('printer')}<span class="h1">Recording paper</span></div>
@@ -570,7 +631,8 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:non
   const PNAME = p => { if (p.k === 'L') return 'Level ' + p.id; const D = cache[p.g] && cache[p.g].v, sk = D && skillOf(D, p.id); return sk ? sk.name : String(p.id); };
   const PLEVEL = p => p.k === 'L' ? p.id : 0;   // a skill spans levels: its pill names it, no level pill
   const printPicks = () => picks.map(p => ({ name: PNAME(p), level: PLEVEL(p), facts: pool(p) })).filter(p => p.facts.length);
-  const pOpt = () => ({ count: SET.pcount, timer: +SET.ptimer || 0, key: !!SET.pkey, sets: +SET.psets || 1, code: pcode, fonts: new URL(DIR + 'fonts/', location.href).href });
+  const pKeys = () => ['each', 'end', 'none'].includes(SET.pkeys) ? SET.pkeys : 'each';
+  const pOpt = () => ({ count: SET.pcount, timer: +SET.ptimer || 0, key: pKeys() !== 'none', keys: pKeys(), sets: Math.max(1, Math.min(10, +SET.psets || 1)), week: !!SET.pweek, beat: !!SET.pbeat, secret: !!SET.psecret, fold: !!SET.pfold, qrUrl: SET.pqr ? markURL : null, code: pcode, fonts: new URL(DIR + 'fonts/', location.href).href });
   // the sheet code holds the whole sheet; a page each gives every pick its own code
   const codeOpt = type => { const ps = picks.filter(p => pool(p).length); return type === 'each' ? { codeEach: ps.map((p, i) => encCode('across', [p], pOpt(), pcode + i)) } : { codeStr: encCode(type, ps, pOpt(), pcode) }; };
   const PSKETCH = {   // a tiny drawing of each page
@@ -578,12 +640,155 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:non
     runs: '<i class="v"></i><i class="v"></i><i class="v"></i><i class="v"></i><b></b><i class="v"></i><i class="v"></i><i class="v"></i><i class="v"></i>',
     sections: '<b></b><i></i><i></i><i></i><i></i><b></b><i></i><i></i><i></i><i></i>', div3: '<b></b><i></i><i></i><i></i><i></i><b></b><i class="v"></i><i class="v"></i><i class="v"></i><i class="v"></i>',
     pics: '<b></b><i class="p"></i><i class="p"></i><i class="p"></i><i class="p"></i>' };
+  /* --- Paper options (Tim 19 Dec): week pack, QR code to mark, Beat my score, Secret word, fold-under answers */
+  const markURL = code => location.origin + location.pathname + '?nf=mark&c=' + encodeURIComponent(code);
+  const optN = () => ['pweek', 'pqr', 'pbeat', 'psecret', 'pfold'].filter(k => SET[k]).length;
+  let OPTS = false, QM = null;
+  function qrLoad() { if (window.qrcode || document.querySelector('script[src$="vendor/qrcode.min.js"]')) return; const sc = document.createElement('script'); sc.src = DIR + 'vendor/qrcode.min.js'; sc.onload = render; document.head.appendChild(sc); }
+  function optsDlg() {
+    if (!OPTS) return '';
+    return `<div class="svov"><div class="svdlg wide" role="dialog" aria-label="Paper options"><h3>${I('star')} Paper options</h3><div class="sub">Each one is a switch for the practice sheets. Nothing about students is kept.</div>
+      <div class="optl">${sw('pweek', 'Week pack', 'Five sets named Monday to Friday, with the keys at the end. One print for the week.')}
+      ${sw('pqr', 'QR code to mark', 'A small QR code on each sheet. Scan it to open Mark with the class with the code filled in.')}
+      ${sw('pbeat', 'Beat my score', '"Last time" and "Today" lines and a star to color. Students track their own growth on paper.')}
+      ${sw('psecret', 'Secret word', 'Some answers give letters that spell a word, so students can check themselves. Across, Stacked, Runs and Sections pages.')}
+      ${sw('pfold', 'Fold-under answers', 'Half-page homework: an upside-down answer strip to fold under, so students check their own work.')}</div>
+      <div class="svrow"><button class="b pri" data-act="poptsx">Done</button></div></div></div>`;
+  }
+  function qmixDlg() {
+    if (!QM) return '';
+    const D = cache[QM.g] && cache[QM.g].v; if (!D) { loadV(QM.g).then(render); return ''; }
+    const L = D.levels || [], lv = levelOf(D, QM.lv) || L[0], sk = (lv ? lv.skills : []).slice(0, 4).map(id => skillOf(D, id)).filter(Boolean);
+    if (QM.kind === 'sections' && sk.length < 2) QM.kind = 'across';
+    const gB = GRADES.map(g => `<button class="${QM.g === g ? 'on' : ''}" data-act="qmg" data-v="${g}">${GNAME(g)}</button>`).join('');
+    const lB = L.map(x => `<button class="${lv && lv.l === x.l ? 'on' : ''}" data-act="qml" data-v="${x.l}">${x.l}</button>`).join('');
+    const kB = (k, t, sub, dis) => `<button class="big w${QM.kind === k ? ' on' : ''}" data-act="qmk" data-v="${k}" ${dis ? 'disabled' : ''}><span><b>${t}</b><small>${sub}</small></span></button>`;
+    setTimeout(qmPreview, 0);
+    return `<div class="svov"><div class="svdlg qmdlg" role="dialog" aria-label="Quick mix"><div class="qml"><h3>${I('zap')} Quick mix by level</h3><div class="sub">Pick a ladder and a level. The sheet mixes that level's skills, with review built in. Students see the level, never a grade.</div>
+      <div class="lab" style="margin-top:12px">Ladder</div><div class="seg qg">${gB}</div>
+      <div class="lab">Level${QM.here && QM.g === GID ? ' <small style="font-weight:400">· this lesson is Level ' + QM.here + '</small>' : ''}</div><div class="seg qlv">${lB}</div>
+      <div class="sub" style="margin-top:8px"><b style="color:#1C2733">Level ${lv ? lv.l : ''}:</b> ${esc(sk.map(x => x.name).join(', '))}${lv && lv.skills.length > 4 ? ', and review' : ''}</div>
+      <div class="qmb">${kB('across', 'Mixed practice', 'All of Level ' + (lv ? lv.l : '') + ', shuffled on one page')}${kB('sections', 'Sections', 'A band for each of its ' + sk.length + ' main skills, each with its own score', sk.length < 2)}</div>
+      <div class="svrow"><button class="b" data-act="qmx">Cancel</button><button class="b pri" data-act="qmgo">Use this sheet</button></div></div>
+      <div class="qmr"><div class="lab">Preview <small style="font-weight:400">· page 1</small></div><div class="qmpv"><iframe class="qmf" title="Preview of the sheet" tabindex="-1"></iframe></div></div></div></div>`;
+  }
+  // the sheet the teacher will get, always in view while they pick (Tim 19 Dec)
+  const qmPicks = (D, lv, kind) => kind === 'sections' ? lv.skills.slice(0, 4).map(id => ({ g: QM.g, k: 'S', id })) : [{ g: QM.g, k: 'L', id: lv.l }];
+  function qmPreview() {
+    const fr = root.querySelector('.qmf'); if (!fr || !QM) return;
+    NPload(() => {
+      const D = cache[QM.g] && cache[QM.g].v, lv = D && (levelOf(D, QM.lv) || D.levels[0]); if (!lv || !window.AwsajNFPrint) return;
+      const P = qmPicks(D, lv, QM.kind).map(p => ({ name: PNAME(p), level: PLEVEL(p), facts: pool(p) })).filter(p => p.facts.length); if (!P.length) return;
+      const o = Object.assign(pOpt(), { sets: 1, keys: 'none', key: false, week: false, qrUrl: null });
+      const H = window.AwsajNFPrint.doc(QM.kind, P, o).html, css = (/<style>([\s\S]*?)<\/style>/.exec(H) || [])[1] || '';
+      const sheet = '<section class="sheet' + (H.split('<section class="sheet')[1] || '').replace(/<\/body>[\s\S]*$/, '');
+      fr.onload = () => { const d = fr.contentDocument, sh = d && d.querySelector('.sheet'); if (!sh) return; const k = Math.min(fr.clientWidth / sh.offsetWidth, fr.clientHeight / sh.offsetHeight); sh.style.transform = `translate(${((fr.clientWidth - sh.offsetWidth * k) / 2).toFixed(1)}px,0) scale(${k.toFixed(4)})`; };
+      fr.srcdoc = `<!doctype html><html><head><meta charset="utf-8"><style>${css}html,body{background:#fff;margin:0;overflow:hidden;height:100%}.sheet{margin:0;transform-origin:0 0;box-shadow:none}</style></head><body>${sheet}</body></html>`;
+    });
+  }
+  /* --- Class goal (Tim 19 Dec): count the hands, try to beat the class's best. Kept only while the page is open */
+  let CG_BEST = null;
+  function cgCelebrate(n, best) {
+    const C = ['#F6C96A', '#1F4E8C', '#C8102E', '#3E8E41', '#2F7DD3'], bits = Array.from({ length: 60 }, (_, i) => `<i style="left:${(i * 37) % 100}%;background:${C[i % 5]};animation-delay:${(i % 12) * 0.06}s"></i>`).join('');
+    root.insertAdjacentHTML('beforeend', `<div class="cgwin"><div class="cgconf">${bits}</div><div class="cgmsg"><span class="cgst">${I('star')}</span><b>${best == null ? 'Class goal set!' : 'New class best!'}</b><span>${n} today${best != null ? ', best before: ' + best : ''}. Can we beat it next time?</span><button class="go" data-act="cgclose"><span>Keep going</span></button></div></div>`);
+    setTimeout(() => { const w = root.querySelector('.cgwin'); if (w) w.remove(); }, 7000);
+  }
+  function cgBar(n) {
+    return `<div class="cgbar"><b>${I('star')} Class goal</b><span>How many got ${Math.max(1, n - 1)} or more? Count the hands.</span><div class="step"><button data-act="cgn" data-v="-1">−</button><b class="cgv">${G.cg || 0}</b><button data-act="cgn" data-v="1">+</button></div><button class="b pri sm" data-act="cgok">Save</button><span class="cgbest">${CG_BEST == null ? 'First round today' : 'Best today: ' + CG_BEST}</span></div>`;
+  }
+  /* --- Print: sets and where the keys go (Tim 19 Dec) */
+  function setsKeys(D) {
+    const n = Math.max(1, Math.min(10, +SET.psets || 1)), k = pKeys();
+    return `<div class="psrow"><div class="lab" style="margin:0">Sets</div><div class="step"><button data-act="psets" data-v="-1" ${n <= 1 ? 'disabled' : ''} aria-label="One set fewer">−</button><b>${n}</b><button data-act="psets" data-v="1" ${n >= 10 ? 'disabled' : ''} aria-label="One set more">+</button></div><span class="sub">${n > 1 ? 'new numbers in each set' : 'one set'} (up to 10)</span></div>
+       <div class="lab">Answer keys</div>${seg('pkeys', [['each', n > 1 ? 'After each set' : 'After the sheet'], ['end', 'All at the end'], ['none', 'No keys']])}
+       ${D ? keyStrip(n, k) : ''}`;
+  }
+  function keyStrip(n, k) {
+    const pg = (t, key) => `<span class="kp${key ? ' k' : ''}"><b>${t}</b><i></i><i></i><i></i><i></i></span>`, show = Math.min(n, 5);
+    const sets = Array.from({ length: show }, (_, i) => i + 1), more = n > show ? '<span class="kmore">…</span>' : '';
+    let h, t;
+    if (k === 'none') { h = sets.map(i => pg(i)).join('') + more; t = n > 1 ? 'The sets, no answer keys.' : 'The sheet, no answer key.'; }
+    else if (k === 'end' && n > 1) { h = sets.map(i => pg(i)).join('') + more + '<span class="kgap"></span>' + sets.map(i => pg('K' + i, 1)).join('') + more; t = 'All the sets, then all the keys together, easy to pull off.'; }
+    else { h = sets.map(i => pg(i) + pg('K' + i, 1)).join('<span class="kgap"></span>') + more; t = n > 1 ? 'Each set, then its key.' : 'The sheet, then its key.'; }
+    return `<div class="kstrip">${h}<small>${t}</small></div>`;
+  }
+  const keysLine = o => !o.key ? 'no answer keys' : o.sets > 1 ? (o.keys === 'end' ? 'the keys all at the end' : 'each set followed by its key') : 'with its answer key';
+
+  /* --- My sheets: saved sheets, folders and the last 20 prints. Kept in this browser only: names, folders and codes, never students */
+  const SHELF = 'awsajNF:sheets';
+  function shelf() { try { const o = JSON.parse(localStorage.getItem(SHELF) || '{}'); return { folders: o.folders || [], saved: o.saved || [], recent: o.recent || [] }; } catch (e) { return { folders: [], saved: [], recent: [] }; } }
+  function shelfPut(S) { try { localStorage.setItem(SHELF, JSON.stringify(S)); } catch (e) { /* full or blocked: nothing is kept */ } }
+  const sameRec = (a, b) => a.kind === b.kind && a.code === b.code && (a.keys || '') === (b.keys || '') && !!a.half === !!b.half;
+  function remember(r) { const S = shelf(); r.when = Date.now(); r.id = r.id || uid(); S.recent = [r].concat(S.recent.filter(x => !sameRec(x, r))).slice(0, 20); shelfPut(S); }
+  const uid = () => Date.now().toString(36) + Math.floor(Math.random() * 1296).toString(36);
+  function curRec(nod) {
+    if (nod) { const lv = nodLevel(), half = nodHalf(); return { kind: 'nd', code: 'ND-' + pcode, seed: pcode, lv, half, key: !!SET.pkey, title: 'Number of the Day · Level ' + lv, sub: (half ? 'half page, two copies' : 'full page') + (SET.pkey ? ' with key' : '') }; }
+    const o = pOpt(), NP = window.AwsajNFPrint, t = (NP && NP.TYPES.find(x => x.id === SET.ptype) || {}).name || 'Sheet', D = NP && NP.doc(SET.ptype, PP(SET.ptype), Object.assign({}, o, codeOpt(SET.ptype)));
+    return { kind: 'nf', code: codeNow(SET.ptype), keys: o.keys, title: pickList(picks.filter(p => pool(p).length)) + ' · ' + t, sub: (o.sets > 1 ? o.sets + ' sets' : '1 set') + ' · ' + (o.key ? (o.sets > 1 && o.keys === 'end' ? 'keys at the end' : o.sets > 1 ? 'keys after each' : 'with key') : 'no keys') + (D ? ' · ' + D.pages + ' pages' : '') };
+  }
+  function whenTxt(ms) {
+    const d = new Date(ms), now = new Date(), day = x => new Date(x.getFullYear(), x.getMonth(), x.getDate()).getTime(), diff = Math.round((day(now) - day(d)) / 864e5);
+    const hm = d.toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit' });
+    return diff === 0 ? 'Today ' + hm : diff === 1 ? 'Yesterday ' + hm : d.toLocaleDateString('en-US', { weekday: 'short', day: 'numeric', month: 'short' });
+  }
+  // set the panel up from a code (typed, or from My sheets)
+  function loadCode(c) {
+    pcode = c.seed; SET.ptype = c.type; SET.pcount = c.count; SET.ptimer = c.timer; SET.psets = c.sets; SET.pbeat = !!c.beat; SET.psecret = !!c.secret; SET.psec = c.ss ? 'strat' : 'skill'; SET.pnod = false; save();
+    return Promise.all(c.ps.map(p => loadV(p.g))).then(() => c.ps.map(p => p.k === 'L' ? { g: p.g, k: 'L', id: p.n + 1 } : { g: p.g, k: 'S', id: ((cache[p.g].v.skills || [])[p.n] || {}).id }).filter(p => p.id));
+  }
+  function printAgain(r) {
+    const win = window.open('', '_blank'); if (win) win.document.write('<p style="font:18px system-ui;padding:20px">Making the sheet…</p>');
+    if (r.kind === 'nd') {
+      const go = () => { nodLv = r.lv; SET.nodHalf = r.half ? 1 : 0; SET.pkey = r.key; SET.pnod = true; pcode = r.seed; save(); window.AwsajNFDay.open(r.lv, Object.assign(nodOpt(), { win })); remember(Object.assign({}, r)); render(); };
+      if (window.AwsajNFDay) return go(); const sc = document.createElement('script'); sc.src = DIR + 'nfday.js'; sc.onload = go; document.body.appendChild(sc); return;
+    }
+    const cs = (r.codes || [r.code]).map(decCode).filter(Boolean); if (!cs.length) { if (win) win.close(); return; }
+    Promise.all(cs.map(loadCode)).then(lists => { picks = [].concat(...lists); SET.pkeys = r.keys || 'each'; save();
+      const t = r.kind === 'each' ? 'each' : cs[0].type;
+      NPload(() => { window.AwsajNFPrint.open(t, PP(t), Object.assign(pOpt(), codeOpt(t), { win })); remember(Object.assign({}, r)); render(); }); });
+  }
+  let MS = { view: 'recent', adding: false }, SV = null;   // My sheets view; the Save box {rec, name, folder, adding}
+  function mineView() {
+    const S = shelf(), F = S.folders, cnt = id => S.saved.filter(x => x.folder === id).length;
+    if (MS.view !== 'recent' && MS.view !== 'saved' && !F.some(f => f.id === MS.view)) MS.view = 'recent';
+    const fl = (id, ic, name, n) => `<button class="msf${MS.view === id ? ' on' : ''}" data-act="msview" data-v="${id}">${I(ic)}<span>${esc(name)}</span><em>${n}</em></button>`;
+    const list = MS.view === 'recent' ? S.recent : MS.view === 'saved' ? S.saved : S.saved.filter(x => x.folder === MS.view);
+    const fname = id => (F.find(f => f.id === id) || {}).name;
+    const item = r => { const sv = MS.view === 'recent' ? S.saved.find(x => sameRec(x, r)) : r, where = sv ? (sv.folder ? 'in ' + fname(sv.folder) : 'saved') : 'not saved';
+      return `<div class="msi"><span class="msth${r.kind === 'nd' ? ' nd' : ''}"><u></u><i></i><i></i><i></i><i></i></span><div class="t"><b>${esc(MS.view === 'recent' ? r.title : r.name || r.title)}</b><small>${esc(whenTxt(r.when))} · ${esc(r.sub)} · ${esc(where)}</small></div><span class="mscd">${esc(r.kind === 'each' ? r.codes.length + ' codes' : r.code)}</span>
+        <div class="bt"><button class="b sm pri" data-act="msprint" data-id="${r.id}">${I('printer')} Print again</button>${r.kind === 'nf' ? `<button class="b sm" data-act="msmark" data-id="${r.id}">${I('check')} Mark</button>` : ''}
+        ${MS.view === 'recent' ? (sv ? '' : `<button class="msib" data-act="mssave" data-id="${r.id}" title="Save" aria-label="Save">${I('save')}</button>`) : `<select class="msmove" data-id="${r.id}" aria-label="Move to a folder" title="Move to a folder"><option value="">No folder</option>${F.map(f => `<option value="${f.id}" ${r.folder === f.id ? 'selected' : ''}>${esc(f.name)}</option>`).join('')}</select>`}
+        <button class="msib" data-act="msdel" data-id="${r.id}" title="${MS.view === 'recent' ? 'Take off this list' : 'Delete'}" aria-label="Delete">${I('trash')}</button></div></div>`; };
+    const head = MS.view === 'recent' ? ['Recently printed', 'the last 20 prints, newest first · save one to keep it'] : MS.view === 'saved' ? ['All saved', 'every sheet you saved'] : [fname(MS.view), 'a folder'];
+    const empty = MS.view === 'recent' ? 'Nothing printed yet. Sheets you print show up here.' : 'No sheets here yet. Press Save next to Print, or save one from Recently printed.';
+    return `<div class="body"><div class="card" style="flex:1;display:flex;flex-direction:column;overflow:hidden">${psubTabs()}
+      <div class="ms"><div class="msside">${fl('recent', 'clock', 'Recently printed', S.recent.length)}${fl('saved', 'save', 'All saved', S.saved.length)}
+        <div class="mssep">Folders</div>${F.map(f => fl(f.id, 'folder', f.name, cnt(f.id))).join('')}
+        ${MS.adding ? `<input class="msfold" placeholder="Folder name" maxlength="40" aria-label="New folder name">` : `<button class="msf add" data-act="msadd">${I('fplus')}<span>New folder</span></button>`}
+        <span class="sp"></span><div class="sub" style="font-size:13px">Kept in this browser only: names, folders and sheet codes. No student data.</div></div>
+      <div class="msl"><div class="mshd"><h3>${esc(head[0])}</h3><span class="sub">${esc(head[1])}</span><span class="sp"></span>${F.some(f => f.id === MS.view) ? `<button class="b sm" data-act="msfdel" data-v="${MS.view}">${I('trash')} Delete folder</button>` : ''}</div>
+        <div class="mslist">${list.length ? list.map(item).join('') : `<div class="sub" style="padding:18px 4px">${empty}</div>`}</div></div></div></div></div>`;
+  }
+  function saveDlg() {
+    if (!SV) return '';
+    const F = shelf().folders, fc = (id, name) => `<button class="fc${SV.folder === id ? ' on' : ''}" data-act="svfold" data-v="${id}">${I('folder')} ${esc(name)}</button>`;
+    return `<div class="svov"><div class="svdlg" role="dialog" aria-label="Save this sheet"><h3>${I('save')} Save this sheet</h3><div class="sub">It is kept in this browser only. We keep the sheet code, never student names.</div>
+      <div class="lab" style="margin-top:14px">Name</div><input class="svname" value="${esc(SV.name)}" maxlength="80" aria-label="Name">
+      <div class="lab" style="margin-top:14px">Folder</div><div class="fcs">${fc('', 'No folder')}${F.map(f => fc(f.id, f.name)).join('')}${SV.adding ? `<input class="svnew" placeholder="Folder name" maxlength="40" aria-label="New folder name">` : `<button class="fc add" data-act="svadd">${I('fplus')} New folder</button>`}</div>
+      <div class="svrow"><button class="b" data-act="svcancel">Cancel</button><button class="b pri" data-act="svok">${I('save')} Save</button></div></div></div>`;
+  }
+  function addFolder(name) { name = String(name || '').trim().slice(0, 40); if (!name) return null; const S = shelf(); let f = S.folders.find(x => x.name.toLowerCase() === name.toLowerCase()); if (!f) { f = { id: 'f' + uid(), name }; S.folders.push(f); shelfPut(S); } return f.id; }
+  function doSave() {
+    if (!SV) return; const nm = root.querySelector('.svname'); if (nm) SV.name = nm.value.trim() || SV.rec.title;
+    const nw = root.querySelector('.svnew'); if (nw && nw.value.trim()) SV.folder = addFolder(nw.value);
+    const S = shelf(); S.saved = [Object.assign({}, SV.rec, { id: uid(), name: SV.name, folder: SV.folder || '', when: SV.rec.when || Date.now() })].concat(S.saved.filter(x => !sameRec(x, SV.rec))).slice(0, 300); shelfPut(S); SV = null;
+  }
   function sheetsView() {
-    SET.psets2 = SET.psets > 1;
     const NP = window.AwsajNFPrint;
     if (!NP || !NP.ready) { NPload(render); return `<div class="body"><div class="card" style="flex:1">${psubTabs()}<div class="sub">Loading…</div></div>${side()}</div>`; }
     const need = picks.filter(p => !(cache[p.g] && cache[p.g].v));
     if (need.length) { Promise.all(need.map(p => loadV(p.g))).then(render); return `<div class="body"><div class="card" style="flex:1">${psubTabs()}<div class="sub">Loading…</div></div>${side()}</div>`; }
+    if (SET.pqr) qrLoad();
     const opt = pOpt();
     const tiles = NP.TYPES.map(t => { const pl = NP.plan(t.id, PP(t.id), opt), on = SET.ptype === t.id;
       return `<button class="ptile${on && !SET.pnod ? ' on' : ''}${pl.ok ? '' : ' off'}" data-set="ptype" data-v="${t.id}" ${pl.ok ? '' : 'disabled'}><span class="sk ${t.id}">${PSKETCH[t.id] || t.sketch || ''}</span><span style="min-width:0"><b>${t.name}</b><small>${esc(pl.ok ? t.what : pl.why)}</small></span></button>`; }).join('')
@@ -595,16 +800,16 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:non
     const asked = SET.pcount === 'fit' ? 0 : +SET.pcount, short = D && asked && D.n < asked;
     const note = !D ? '' : SET.ptype === 'sections' && SET.psec === 'strat' && PP('sections')[0].hint == null ? 'These skills use only one strategy, so the sections are by skill.' : short ? `${asked} problems do not fit on one page with these facts. This page holds ${D.n}.` : (pl.note || '');
     return `<div class="body"><div class="card" style="flex:1.35;overflow:auto;display:flex;flex-direction:column">${psubTabs()}
-      <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">${SET.pnod ? '<span class="sub" style="color:#1C2733">Number of the Day does not use the skills: it makes its own number.</span>' : chips() + `<span class="sp"></span><button class="b sm" data-tab="pick">${I('list')} Change the skills</button>`}</div>
+      <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">${SET.pnod ? '<span class="sub" style="color:#1C2733">Number of the Day does not use the skills: it makes its own number.</span>' : chips() + `<span class="sp"></span><button class="b sm" data-act="qmix">${I('zap')} Quick mix</button><button class="b sm" data-tab="pick">${I('list')} Change the skills</button>`}</div>
       <div class="lab">Page <small style="font-weight:400">· each sheet has its answer key · students see the level, never a grade</small></div><div class="ptiles">${tiles}</div></div>
       ${SET.pnod ? nodSide() : `<div class="card" style="flex:1;overflow:auto;display:flex;flex-direction:column;min-width:360px">
        ${SET.ptype === 'sections' ? `<div class="lab">Sections by</div>${seg('psec', [['skill', 'Skill'], ['strat', 'Strategy']])}` : ''}
        <div class="lab">Problems${fixed ? ' <small style="font-weight:400">· this page always has ' + (D ? D.n : '') + '</small>' : ''}</div>${fixed ? '' : seg('pcount', [[20, '20'], [30, '30'], [40, '40'], ['fit', 'Fill the page']])}
        <div class="lab">Timer</div>${seg('ptimer', [[0, 'None'], [30, '30 s'], [60, '1 min'], [120, '2 min'], [180, '3 min'], [300, '5 min']])}
-       <div style="margin-top:6px">${sw('pkey', 'Answer key', 'The answers in red, after each sheet.')}${sw('psets2', 'Twin sets', 'Set 1 and Set 2: same skills, new numbers.')}</div>
-       <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:8px"><span class="sub" style="color:#1C2733"><b>Set code</b></span><span class="chip pcodechip" style="font:700 17px Lexend;background:#FFF4DC;border:1.5px solid #E8D2A8">${esc(D ? codeNow(SET.ptype) : 'NF-' + pcode)}</span><button class="b sm" data-act="pnew">${I('redo')} New problems</button><button class="b sm" data-act="markopen" ${D ? '' : 'disabled'}>${I('check')} Mark with the class</button><input class="pcode" inputmode="numeric" maxlength="4" placeholder="Type a code" aria-label="Print a set code again" style="width:118px;font:700 15px Lexend;padding:7px 8px;border:2px solid #c9d6ea;border-radius:10px"></div>
+       ${setsKeys(D)}
+       <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:8px"><span class="sub" style="color:#1C2733"><b>Set code</b></span><span class="chip pcodechip" style="font:700 17px Lexend;background:#FFF4DC;border:1.5px solid #E8D2A8">${esc(D ? codeNow(SET.ptype) : 'NF-' + pcode)}</span><button class="b sm" data-act="pnew">${I('redo')} New problems</button><button class="b sm" data-act="markopen" ${D ? '' : 'disabled'}>${I('check')} Mark with the class</button><button class="b sm" data-act="popts">${I('star')} Paper options${optN() ? ' · ' + optN() + ' on' : ''}</button><input class="pcode" inputmode="numeric" maxlength="4" placeholder="Type a code" aria-label="Print a set code again" style="width:118px;font:700 15px Lexend;padding:7px 8px;border:2px solid #c9d6ea;border-radius:10px"></div>
        ${note ? `<div class="sub" style="margin-top:8px;color:#7A4A00">${esc(note)}</div>` : ''}<span class="sp"></span>
-       <button class="go" style="margin-top:12px" data-act="printsheet" ${D ? '' : 'disabled'}><span>${I('printer')} Print the practice sheet</span><small>${D ? D.n + ' problems · ' + D.pages + ' A4 ' + (D.pages > 1 ? 'pages' : 'page') + ' · same code, same problems' : 'Pick a skill first'}</small></button>
+       <div style="display:flex;gap:10px;margin-top:12px;align-items:stretch"><button class="go" style="flex:1;margin:0" data-act="printsheet" ${D ? '' : 'disabled'}><span>${I('printer')} ${opt.sets > 1 ? 'Print ' + opt.sets + ' sets' : 'Print the practice sheet'}</span><small>${D ? D.n * opt.sets + ' problems · ' + D.pages + ' A4 ' + (D.pages > 1 ? 'pages' : 'page') + ' · ' + keysLine(opt) : 'Pick a skill first'}</small></button><button class="b psave" data-act="psave" ${D ? '' : 'disabled'}>${I('save')} Save</button></div>
       </div>`}</div>`;
   }
   /* --- Print: Number of the Day (nfday.js, loaded the first time it is picked). Level 1 to 7, the lesson's level first */
@@ -628,7 +833,7 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:non
        <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:8px"><span class="sub" style="color:#1C2733"><b>Set code</b></span><span class="chip pcodechip" style="font:700 17px Lexend;background:#FFF4DC;border:1.5px solid #E8D2A8">ND-${pcode}</span><button class="b sm" data-act="pnew">${I('redo')} New problems</button><input class="pcode" inputmode="numeric" maxlength="7" placeholder="Type a code" aria-label="Print a set code again" style="width:118px;font:700 15px Lexend;padding:7px 8px;border:2px solid #c9d6ea;border-radius:10px"></div>
        <div class="sub" style="margin-top:8px">Today’s number: <b style="color:#1C2733;font-size:18px">${esc(typeof D.number === 'number' ? D.number.toLocaleString('en-US') : D.number)}</b></div>
        <span class="sp"></span>
-       <button class="go" style="margin-top:12px" data-act="printnod"><span>${I('printer')} Print Number of the Day</span><small>Level ${lv} · ${full ? 'full page' : 'half page, two copies'} · ${D.pages} A4 ${D.pages > 1 ? 'pages' : 'page'} · same code, same number</small></button>
+       <div style="display:flex;gap:10px;margin-top:12px;align-items:stretch"><button class="go" style="flex:1;margin:0" data-act="printnod"><span>${I('printer')} Print Number of the Day</span><small>Level ${lv} · ${full ? 'full page' : 'half page, two copies'} · ${D.pages} A4 ${D.pages > 1 ? 'pages' : 'page'} · same code, same number</small></button><button class="b psave" data-act="psave" data-nod="1">${I('save')} Save</button></div>
       </div>`;
   }
   function recMini(n, r) {
@@ -809,6 +1014,7 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
       while (w() && s > (hasBox ? 28 : 30)) { s -= 2; e.style.fontSize = s + 'px'; }
       if (w()) { e.style.whiteSpace = 'normal'; e.style.textAlign = 'center'; while ((w() || e.scrollHeight > e.parentNode.clientHeight - 96) && s > 16) { s -= 2; e.style.fontSize = s + 'px'; } } });
     BIGX = { o: G, list: G.list, from: 0, to: n, redraw: () => boxes() };
+    if (SET.cgoal && G.who === 'class') root.querySelector('.stage').insertAdjacentHTML('beforeend', cgBar(n));
     fitPics(); addBig(); keyFn = e => { if (bigKey(e)) return; if (e.key === 'Escape') stopToPanel(); };
   }
   function result() {
@@ -821,6 +1027,7 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
       <div class="kick">This round</div><div class="score">${r}<span style="font-size:54px;color:#55606C"> / ${n}</span></div><div style="font:700 28px Lexend">${pct}% right</div>
       <span class="goal ${met ? 'met' : 'not'}">${met ? I('check') + ' Goal met: 90% or more' : 'Goal: 90% (' + Math.ceil(n * 0.9) + ' right)'}</span>
       <div class="sub">${met ? (up ? 'Ready for the next level.' : 'Well done. Keep these facts fresh.') : 'Practice the facts below, then play again.'} Nothing is saved: write the score on the recording paper if you want to keep it.</div>
+      ${SET.cgoal ? `<span class="goal ${CG_BEST == null || r > CG_BEST ? 'met' : 'not'}">${I('star')} ${CG_BEST == null ? 'Class goal: ' + r + ' to beat next time' : r > CG_BEST ? 'New class best! Before: ' + CG_BEST : 'Class best today: ' + CG_BEST}</span>` : ''}
       <span class="sp"></span>${up ? `<button class="go" data-act="levelup"><span>${I('up')} Move up to Level ${lp.id + 1}</span><small>${GNAME(lp.g)} ladder</small></button>` : ''}
       <div style="display:flex;gap:10px;width:100%"><button class="b" style="flex:1" data-act="again">${I('redo')} Play again</button><button class="b pri" style="flex:1" data-act="done">Done</button></div></div>
       <div class="card" style="flex:1;overflow:auto"><div class="h2">${miss.length ? 'Facts to practice (' + miss.length + ')' : 'Every answer was right.'}</div>
@@ -939,24 +1146,29 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
     const ti = Math.max(0, C_TYPES.indexOf(type)); if (ti < 6) { put(1, 2); put(ti, 3); } else { put(2, 2); put(ti, 4); } put(Math.max(0, C_COUNT.indexOf(opt.count === 'fit' ? 'fit' : +opt.count)), 2);
     put(Math.max(0, C_TIMER.indexOf(+opt.timer || 0)), 3); put(opt.sets > 1 ? 1 : 0, 1); put(ps.length - 1, 3);
     for (const p of ps) { const D = cache[p.g] && cache[p.g].v; put(GRADES.indexOf(p.g), 3); put(p.k === 'L' ? 0 : 1, 1); put(p.k === 'L' ? p.id - 1 : Math.max(0, (D.skills || []).findIndex(s => s.id === p.id)), 5); }
-    if (type === 'sections' && SET.psec === 'strat') put(1, 1);   // 18 Dec: Sections by strategy. Appended after the picks, so older codes read as by skill
+    const ext = opt.sets > 2 || opt.beat || opt.secret;   // 19 Dec: more sets and the paper options that change the page
+    if (type === 'sections' && (SET.psec === 'strat' || ext)) put(SET.psec === 'strat' ? 1 : 0, 1);   // 18 Dec: Sections by strategy. Appended after the picks, so older codes read as by skill
+    if (ext) { put(1, 1); put(Math.max(1, Math.min(10, opt.sets || 1)) - 1, 4); put(opt.beat ? 1 : 0, 1); put(opt.secret ? 1 : 0, 1); }   // a 1, the sets, Beat my score, Secret word (older codes end in zeros)
     while (bits.length % 5) bits.push(0); put(ck(bits, seed), 5);   // the last letter is the check
     let s = ''; for (let i = 0; i < bits.length; i += 5) s += B32[bits.slice(i, i + 5).reduce((v, b) => v * 2 + b, 0)];
     return 'NF-' + seed + '-' + s;
   }
   function decCode(str) {
-    const m = /^(?:NF)?-?(\d{4})-?([0-9A-Z]{5,})(?:-([12]))?$/.exec(String(str).toUpperCase().replace(/\s+/g, '').replace(/[IL]/g, '1').replace(/O/g, '0'));
+    const m = /^(?:NF)?-?(\d{4})-?([0-9A-Z]{5,})(?:-(10|[1-9]))?$/.exec(String(str).toUpperCase().replace(/\s+/g, '').replace(/[IL]/g, '1').replace(/O/g, '0'));
     if (!m) return null;
     const seed = +m[1], bits = [];
     for (const c of m[2]) { const v = B32.indexOf(c); if (v < 0) return null; for (let i = 4; i >= 0; i--) bits.push(v >> i & 1); }
     let at = 0; const get = n => { let v = 0; for (let i = 0; i < n; i++) v = v * 2 + (bits[at++] || 0); return v; };
     const ver = get(2); if (ver !== 1 && ver !== 2) return null;
-    const type = C_TYPES[get(ver === 1 ? 3 : 4)], count = C_COUNT[get(2)], timer = C_TIMER[get(3)], sets = get(1) ? 2 : 1, np = get(3) + 1, ps = [];
+    const type = C_TYPES[get(ver === 1 ? 3 : 4)], count = C_COUNT[get(2)], timer = C_TIMER[get(3)], sets2 = get(1) ? 2 : 1, np = get(3) + 1, ps = [];
     for (let i = 0; i < np; i++) { const g = GRADES[get(3)], k = get(1) ? 'S' : 'L', id = get(5); if (!g) return null; ps.push({ g, k, n: id }); }
-    const body = bits.slice(0, bits.length - 5), ss = type === 'sections' && at < body.length ? get(1) : 0; if (at > body.length || body.slice(at).some(x => x)) return null;
+    const body = bits.slice(0, bits.length - 5), ss = type === 'sections' && at < body.length ? get(1) : 0;
+    let sets = sets2, beat = 0, secret = 0; if (at < body.length && body[at] === 1) { at++; sets = get(4) + 1; beat = get(1); secret = get(1); }
+    if (at > body.length || body.slice(at).some(x => x)) return null;
     at = body.length; const c = get(5);
     if (!type || count == null || timer == null || c !== ck(body, seed)) return null;
-    return { seed, type, count, timer, sets, set: +(m[3] || 1), ps, ss, code: 'NF-' + seed + '-' + m[2] };
+    const set = +(m[3] || 1);
+    return { seed, type, count, timer, sets, set, ps, ss, beat, secret, code: 'NF-' + seed + '-' + m[2] };
   }
   // the code for what is set up now (same seed, same picks, same page): printed on the sheet
   const codeNow = (type, ps) => encCode(type || SET.ptype, (ps || picks).filter(p => pool(p).length), pOpt(), pcode);
@@ -1148,8 +1360,10 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
       if (!j || !ok || v[i] + (at - i) * j !== num(f.a)) return null;
       return { q: esc(f.t), w: (j > 0 ? 'Jump of ' + cs(j) : 'Jump back ' + cs(-j)) + ': ' + Bb(f.a), p: f.t + ': jump ' + (j > 0 ? 'of ' + cs(j) : 'back ' + cs(-j)) }; }],
     clock: ['Telling time', 'Short hand: the hour. Long hand: the minutes.', 'Short hand hour, long hand minutes.', 'Short hand: hour. Long hand: minutes.', f => ({ q: gPic(f.g, '120px'), w: 'It is ' + Bb(f.a), p: '' })],
-    money: ['Counting money', 'Start with the biggest note. Count on.', 'Start with the biggest note.', 'Biggest note first.', f => { const v = f.g.v.slice().sort((a, b) => b - a), s = v.map((n, i) => v.slice(0, i + 1).reduce((t, x) => t + x, 0));
-      return s[s.length - 1] !== num(f.a) ? null : { q: notesSVG(f.g.v), w: s.slice(0, -1).concat([Bb('QR ' + f.a)]).join(', '), p: '' }; }],
+    money: ['Counting money', 'Start with the biggest note or coin. Count on.', 'Start with the biggest one.', 'Biggest first.', f => {   // all in dirhams: notes first, then coins
+      const c = (f.g.c || []).slice().sort((a, b) => b - a), dh = f.g.v.slice().sort((a, b) => b - a).map(n => n * 100).concat(c), s = dh.map((n, i) => dh.slice(0, i + 1).reduce((t, x) => t + x, 0));
+      const onlyC = !f.g.v.length, fmt = x => onlyC ? x + ' dh' : x % 100 ? 'QR ' + (x / 100).toFixed(2) : 'QR ' + x / 100, want = onlyC ? num(f.a) : Math.round(num(f.a) * 100);
+      return s[s.length - 1] !== want ? null : { q: notesSVG(f.g.v, f.g.c), w: s.slice(0, -1).map(fmt).concat([Bb(fmt(want))]).join(', '), p: '' }; }],
     frac: ['Fractions', 'Count the shaded parts. Then count all the parts.', 'Shaded parts over all the parts.', 'Shaded parts over all parts.', f => ({ q: fracSVG(f.g), w: f.g.n + ' of ' + f.g.d + ' equal parts: ' + Bb(f.a), p: '' })],
   };
   Object.keys(ST).forEach(k => { const s = ST[k]; ST[k] = { name: s[0], line: s[1], echo: s[2], print: s[3], ex: f => { try { return s[4](f); } catch (e) { return null; } } }; });
@@ -1187,11 +1401,11 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
       const ps = c.ps.map(p => { const D = cache[p.g].v; return p.k === 'L' ? { g: p.g, k: 'L', id: p.n + 1 } : { g: p.g, k: 'S', id: ((D.skills || [])[p.n] || {}).id }; });
       if (ps.some(p => p.k === 'S' && !p.id)) { MK.err = 'That code names a skill this site does not have.'; return; }
       const P0 = ps.map(p => ({ name: PNAME(p), level: PLEVEL(p), facts: pool(p) })).filter(p => p.facts.length), S = c.ss ? stratPicks(P0) : [], P = S.length > 1 ? S : P0;
-      const D = window.AwsajNFPrint.doc(c.type, P, { count: c.count, timer: c.timer, sets: c.sets, key: true, code: c.seed, codeStr: c.code, fonts: new URL(DIR + 'fonts/', location.href).href });
+      const D = window.AwsajNFPrint.doc(c.type, P, { count: c.count, timer: c.timer, sets: c.sets, beat: !!c.beat, secret: !!c.secret, key: true, code: c.seed, codeStr: c.code, fonts: new URL(DIR + 'fonts/', location.href).href });
       const it = D && D.items[c.set - 1]; if (!it) { MK.err = 'That sheet could not be made again.'; return; }
       const tname = (window.AwsajNFPrint.TYPES.find(t => t.id === c.type) || {}).name || 'Sheet';
       const secs_ = D.html.split('<section class="sheet').slice(1).map(x => '<section class="sheet' + x.replace(/<\/body>[\s\S]*$/, ''));
-      MK.found = { page: { css: (/<style>([\s\S]*?)<\/style>/.exec(D.html) || [])[1] || '', sheet: secs_[2 * (c.set - 1)], key: secs_[2 * (c.set - 1) + 1] }, title: it.title, list: it.list, secs: it.secs, code: it.code, info: tname + ' · ' + it.list.length + ' problems · ' + pickList(ps) + (c.sets > 1 ? ' · Set ' + c.set : '') };
+      MK.found = { page: { css: (/<style>([\s\S]*?)<\/style>/.exec(D.html) || [])[1] || '', sheet: secs_[2 * (c.set - 1)], key: secs_[2 * (c.set - 1) + 1] }, title: it.title, list: it.list, secs: it.secs, code: it.code, info: tname + ' · ' + it.list.length + ' problems · ' + pickList(ps) + (c.sets > 1 ? ' · Set ' + c.set + ' of ' + c.sets : ''), sets: c.sets, set: c.set, base: c.code };
     });
     return new Promise(res => NPload(() => NPgo().then(res)));
   }
@@ -1208,7 +1422,7 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
       <div style="display:flex;align-items:center;gap:12px">${TILE(56)}<div><div class="kick">Mark together</div><h2 class="h1">Mark a sheet with the class</h2></div></div>
       <div class="sub" style="margin-top:8px">Type the code from the top of the sheet. The same problems come up on the board with their answers, pictures and Class echo. Students tick or circle on their own sheet. Nothing about students is saved.</div>
       <div style="display:flex;gap:14px;align-items:stretch;margin-top:16px;flex-wrap:wrap"><input class="mcode" value="${esc(MK.txt)}" placeholder="NF-4821-3K7Q" aria-label="Sheet code" autocomplete="off" spellcheck="false">
-      <div class="mfound ${F ? 'ok' : MK.err ? 'bad' : ''}">${F ? `<b>${I('check')} Sheet found</b><span>${esc(F.info)}</span>` : MK.err ? `<b>Not found</b><span>${esc(MK.err)}</span>` : '<b>Type or paste the code</b><span>It is at the top of every practice sheet, next to Number Fluency.</span>'}</div></div>
+      <div class="mfound ${F ? 'ok' : MK.err ? 'bad' : ''}">${F ? `<b>${I('check')} Sheet found</b><span>${esc(F.info)}</span>${F.sets > 1 ? `<span class="msets">Which set? ${Array.from({ length: F.sets }, (_, i) => `<button class="${F.set === i + 1 ? 'on' : ''}" data-act="mset" data-v="${i + 1}">${i + 1}</button>`).join('')}</span>` : ''}` : MK.err ? `<b>Not found</b><span>${esc(MK.err)}</span>` : '<b>Type or paste the code</b><span>It is at the top of every practice sheet, next to Number Fluency.</span>'}</div></div>
       <div class="lab" style="margin-top:18px">1. How should it look?</div>
       <div class="pq3">${opt('look', 'slides', 'Slides', 'Big problems, one screen at a time')}${opt('look', 'sheet', 'The sheet (PDF)', 'The printed page, zoomed in')}</div>
       <div class="lab" style="margin-top:14px">2. What shows at a time?</div>
@@ -1337,8 +1551,7 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
     if (d.tab) { tab = d.tab; if (tab === 'pick' && !INDEX) loadIndex().then(render); return render(); }
     if (d.ptab) { ptab = d.ptab; return render(); }
     if (d.set) { SET[d.set] = /^\d+$/.test(d.v) ? +d.v : d.v; if (d.set === 'ptype') SET.pnod = false; save(); return render(); }
-    if (d.tg === 'psets2') { SET.psets = SET.psets > 1 ? 1 : 2; save(); return render(); }
-    if (d.tg) { SET[d.tg] = !SET[d.tg]; save(); return render(); }
+    if (d.tg) { SET[d.tg] = !SET[d.tg]; if (d.tg === 'pweek' && SET.pweek) { SET.psets = 5; SET.pkeys = 'end'; } save(); return render(); }
     if (d.psub) { psub = d.psub; if (d.tab) tab = d.tab; return render(); }
     const a = d.act;
     if (a === 'close') return close();
@@ -1363,11 +1576,39 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
     if (a === 'recq') { SET.rec = d.v; save(); return printRec(); }
     if (a === 'pnod') { SET.pnod = true; save(); return render(); }
     if (a === 'nodlv') { nodLv = +d.v; return render(); }
-    if (a === 'printnod') { if (window.AwsajNFDay) window.AwsajNFDay.open(nodLevel(), nodOpt()); return; }
-    if (a === 'printsheet') { const NP = window.AwsajNFPrint; if (NP) NP.open(SET.ptype, PP(SET.ptype), Object.assign(pOpt(), codeOpt(SET.ptype))); return; }
+    if (a === 'printnod') { if (window.AwsajNFDay) { window.AwsajNFDay.open(nodLevel(), nodOpt()); remember(curRec(true)); } return; }
+    if (a === 'printsheet') { const NP = window.AwsajNFPrint; if (NP) { NP.open(SET.ptype, PP(SET.ptype), Object.assign(pOpt(), codeOpt(SET.ptype))); remember(curRec()); } return; }
+    if (a === 'popts') { OPTS = true; return render(); }
+    if (a === 'poptsx') { OPTS = false; return render(); }
+    if (a === 'qmix') { const D = cache[GID] && cache[GID].v, here = D ? (D.lessons || {})[slug] || 0 : 0; QM = { g: GID, lv: here || 1, here, kind: 'across' }; return render(); }
+    if (a === 'qmk') { QM.kind = d.v; return render(); }
+    if (a === 'qmg') { QM.g = d.v; QM.lv = 1; return render(); }
+    if (a === 'qml') { QM.lv = +d.v; return render(); }
+    if (a === 'qmx') { QM = null; return render(); }
+    if (a === 'qmgo') { const D = cache[QM.g].v, lv = levelOf(D, QM.lv) || D.levels[0];
+      picks = qmPicks(D, lv, QM.kind);
+      SET.ptype = QM.kind; SET.psec = 'skill'; SET.pnod = false; save(); QM = null; return render(); }
+    if (a === 'cgn') { G.cg = Math.max(0, (G.cg || 0) + (+d.v)); const v = root.querySelector('.cgv'); if (v) v.textContent = G.cg; return; }
+    if (a === 'cgok') { const n = G.cg || 0, best = CG_BEST; if (best == null || n > best) { CG_BEST = n; cgCelebrate(n, best); } const bst = root.querySelector('.cgbest'); if (bst) bst.textContent = 'Best today: ' + CG_BEST; return; }
+    if (a === 'cgclose') { const w = root.querySelector('.cgwin'); if (w) w.remove(); return; }
+    if (a === 'psets') { SET.psets = Math.max(1, Math.min(10, (+SET.psets || 1) + (+d.v))); if (SET.psets !== 5) SET.pweek = false; save(); return render(); }
+    if (a === 'psave') { const r = curRec(!!d.nod); SV = { rec: r, name: r.title, folder: MS.view && MS.view[0] === 'f' ? MS.view : '', adding: false }; return render(); }
+    if (a === 'svfold') { const nm = root.querySelector('.svname'); if (nm) SV.name = nm.value; SV.folder = d.v; return render(); }
+    if (a === 'svadd') { const nm = root.querySelector('.svname'); if (nm) SV.name = nm.value; SV.adding = true; render(); const i = root.querySelector('.svnew'); if (i) i.focus(); return; }
+    if (a === 'svcancel') { SV = null; return render(); }
+    if (a === 'svok') { doSave(); return render(); }
+    if (a === 'msview') { MS.view = d.v; MS.adding = false; return render(); }
+    if (a === 'msadd') { MS.adding = true; render(); const i = root.querySelector('.msfold'); if (i) i.focus(); return; }
+    if (a === 'msfdel') { const S = shelf(); S.folders = S.folders.filter(f => f.id !== d.v); S.saved.forEach(x => { if (x.folder === d.v) x.folder = ''; }); shelfPut(S); MS.view = 'saved'; return render(); }
+    if (a === 'msprint' || a === 'msmark' || a === 'mssave' || a === 'msdel') { const S = shelf(), list = MS.view === 'recent' ? S.recent : S.saved, r = list.find(x => x.id === d.id); if (!r) return render();
+      if (a === 'msprint') return printAgain(r);
+      if (a === 'msmark') { tab = 'mark'; return findSheet(r.code).then(render); }
+      if (a === 'mssave') { SV = { rec: r, name: r.title, folder: '', adding: false }; return render(); }
+      if (MS.view === 'recent') S.recent = S.recent.filter(x => x !== r); else S.saved = S.saved.filter(x => x !== r); shelfPut(S); return render(); }
     if (a === 'markopen') { tab = 'mark'; if (picks.length && window.AwsajNFPrint) return findSheet(codeNow()).then(render); return render(); }
     if (a === 'mstart') return markStart();
     if (a === 'mopt') { MK[d.k] = d.v; return render(); }
+    if (a === 'mset' && MK.found) return findSheet(MK.found.base + '-' + d.v).then(render);
     if (a === 'pgview') { if (d.v === 'one') { const R = pgRange(), f = M.shown.slice(R.from, R.to).indexOf(false); M.i = f >= 0 ? R.from + f : R.from; M.last = null; } M.view = d.v; if (d.v === 'sec' && !M.secs) M.secs = Array.from({ length: Math.ceil(M.list.length / 10) }, (_, i) => ({ L: 'ABCDEF'[i] || String(i + 1), name: 'Problems ' + (i * 10 + 1) + ' to ' + Math.min(M.list.length, i * 10 + 10), from: i * 10, to: Math.min(M.list.length, i * 10 + 10) })); if (d.v === 'sec') M.sec = M.secs.findIndex(x => M.i >= x.from && M.i < x.to); if (M.sec < 0) M.sec = 0; return drawPage(); }
     if (a === 'pgnext') return pgNext();
     if (a === 'pgprev') return pgPrev();
@@ -1390,7 +1631,9 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
     if (a === 'pquick') {   // Pick skills: print the selected skills (Tim 18 Dec)
       const win = window.open('', '_blank');   // opened now, while it is still the click, so the browser lets it through
       if (win) win.document.write('<p style="font:18px system-ui;padding:20px">Making the sheet…</p>');
-      const go = () => Promise.all(picks.map(p => loadV(p.g))).then(() => window.AwsajNFPrint.open(d.t, PP(d.t), Object.assign(pOpt(), codeOpt(d.t), { key: true, win })));
+      const go = () => Promise.all(picks.map(p => loadV(p.g))).then(() => { const co = codeOpt(d.t), NP = window.AwsajNFPrint, D = NP.open(d.t, PP(d.t), Object.assign(pOpt(), co, { key: pKeys() !== 'none', win })); if (!D) return;
+        const t = (NP.TYPES.find(x => x.id === d.t) || {}).name || (d.t === 'each' ? 'a page each' : 'Sheet'), o = pOpt();
+        remember(Object.assign({ id: uid(), title: pickList(picks.filter(p => pool(p).length)) + ' · ' + t, keys: o.keys, sub: (o.sets > 1 ? o.sets + ' sets · ' : '') + (o.key ? 'with keys' : 'no keys') + ' · ' + D.pages + ' pages' }, d.t === 'each' ? { kind: 'each', codes: co.codeEach, code: co.codeEach.join(' ') } : { kind: 'nf', code: co.codeStr })); });
       NPload(go);
       return;
     }
@@ -1474,6 +1717,10 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
   // ?nf=1 (the site's lesson rows, the "Fluency · 2 min" chip): open on This lesson's mix once the header button is in
   if (slug && /[?&]nf=1(&|$)/.test(location.search)) { let w = 0; const t = setInterval(() => { if (!($('apNF') || $('navNF')) && ++w < 40) return; clearInterval(t);
     picks = []; open('mix'); try { history.replaceState(history.state, '', location.pathname + location.hash); } catch (e) { } }, 250); }
+  // ?nf=mark&c=NF-... (the QR code on a sheet): open Mark with the class with that code found
+  const qm = /[?&]nf=mark&c=([^&#]+)/.exec(location.search);
+  if (slug && qm) { let w = 0; const t = setInterval(() => { if (!($('apNF') || $('navNF')) && ++w < 40) return; clearInterval(t);
+    open('mark'); findSheet(decodeURIComponent(qm[1])).then(render); try { history.replaceState(history.state, '', location.pathname + location.hash); } catch (e) { } }, 250); }
   window.AwsajNF = { open, close, facts: (ps, n) => facts(ps || picks, n || 10), loadV, factHTML, plain, notesSVG, fracSVG, gPic };
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
 })();
