@@ -170,7 +170,7 @@
   "answer": "18 ÷ 2 = 9."
  },
  "warm-3": {
-  "goal": "We find: 36 + 27 = .",
+  "goal": "We find: 36 + 27 = ?",
   "steps": [
    "Write 36 over 27, ones under ones.",
    "Ones: 6 + 7 = 13. Exchange 10 ones for 1 ten. 3 ones left.",

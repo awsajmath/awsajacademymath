@@ -30,19 +30,19 @@
   "answer": "8 × 9 = 72."
  },
  "warm-3": {
-  "goal": "We find: 450 + 375 = .",
+  "goal": "We find: 450 + 375 = ?",
   "steps": [
-   "Write 450 over 375, ones under ones.",
-   "Ones: 0 + 5 = 5.",
-   "Tens: 5 + 7 = 12. Exchange 10 tens for 1 hundred. 2 tens left.",
-   "Hundreds: 4 + 3 + the exchanged 1 = 8.",
+   "Start at 450. 375 is 300, 70 and 5.",
+   "Jump on 300: 450 + 300 = 750.",
+   "Jump on 70: 750 + 70 = 820.",
+   "Jump on 5 from 820.",
    "So 450 + 375 = 825."
   ],
-  "why": "10 in one column make 1 in the next column, so we exchange and add it there.",
+  "why": "We start at the bigger number and jump on 375 one place at a time.",
   "say": [
-   "Ones: 0 + 5 = 5.",
-   "5 + 7 = 12.",
-   "4 + 3 + 1 = 8.",
+   "Start at 450.",
+   "Jump 300, then 70.",
+   "Then jump 5.",
    "450 + 375 = 825."
   ],
   "answer": "450 + 375 = 825."

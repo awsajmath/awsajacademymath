@@ -350,7 +350,7 @@
   "answer": "9 × 6 = 54."
  },
  "warm-2": {
-  "goal": "We find: 538 + 274 = .",
+  "goal": "We find: 538 + 274 = ?",
   "steps": [
    "Write 538 over 274, ones under ones.",
    "Ones: 8 + 4 = 12. Exchange 10 ones for 1 ten. 2 ones left.",

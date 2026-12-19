@@ -306,5 +306,22 @@
    "It is 3:45."
   ],
   "answer": "The time is 3:45 (quarter to 4)."
+ },
+ "warm-0": {
+  "goal": "We find: 36 + 47 = ?",
+  "steps": [
+   "Write 36 over 47, ones under ones.",
+   "Ones: 6 + 7 = 13. Exchange 10 ones for 1 ten. 3 ones left.",
+   "Tens: 3 + 4 + the exchanged 1 = 8.",
+   "So 36 + 47 = 83."
+  ],
+  "why": "10 ones make 1 ten, so we exchange them and add the ten to the tens.",
+  "say": [
+   "Add the ones first.",
+   "6 + 7 = 13.",
+   "Exchange 10 ones for 1 ten.",
+   "36 + 47 = 83."
+  ],
+  "answer": "36 + 47 = 83."
  }
 }

@@ -48,16 +48,16 @@
  "warm-3": {
   "goal": "We find: 65 + 27 = ?",
   "steps": [
-   "Add the ones: 5 + 7 = 12.",
-   "12 ones is 1 ten and 2 ones. Write 2.",
-   "Add the tens: 6 + 2 + 1 = 9.",
+   "Write 65 over 27, ones under ones.",
+   "Ones: 5 + 7 = 12. Exchange 10 ones for 1 ten. 2 ones left.",
+   "Tens: 6 + 2 + the exchanged 1 = 9.",
    "So 65 + 27 = 92."
   ],
-  "why": "12 ones made 1 more ten: 9 tens and 2 ones.",
+  "why": "10 ones make 1 ten, so we exchange them and add the ten to the tens.",
   "say": [
-   "Ones with ones.",
+   "Add the ones first.",
    "5 + 7 = 12.",
-   "Tens with tens.",
+   "Exchange 10 ones for 1 ten.",
    "65 + 27 = 92."
   ],
   "answer": "65 + 27 = 92."

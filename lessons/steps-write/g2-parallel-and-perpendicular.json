@@ -329,7 +329,7 @@
   "answer": "1 minute = 60 seconds."
  },
  "warm-0": {
-  "goal": "We find: 36 + 25 = .",
+  "goal": "We find: 36 + 25 = ?",
   "steps": [
    "Write 36 over 25, ones under ones.",
    "Ones: 6 + 5 = 11. Exchange 10 ones for 1 ten: 1 one left.",

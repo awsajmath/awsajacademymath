@@ -149,7 +149,7 @@
   "answer": "4 faces, 6 edges, 4 vertices."
  },
  "warm-3": {
-  "goal": "We find: 456 + 238 = .",
+  "goal": "We find: 456 + 238 = ?",
   "steps": [
    "Write 456 over 238, ones under ones.",
    "Ones: 6 + 8 = 14. Exchange 10 ones for 1 ten. 4 ones left.",

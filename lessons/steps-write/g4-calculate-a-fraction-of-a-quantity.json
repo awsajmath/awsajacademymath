@@ -332,7 +332,7 @@
   "answer": "482 rounds to 500."
  },
  "warm-3": {
-  "goal": "We find: 426 + 357 = .",
+  "goal": "We find: 426 + 357 = ?",
   "steps": [
    "Write 426 over 357, ones under ones.",
    "Ones: 6 + 7 = 13. Exchange 10 ones for 1 ten. 3 ones left.",

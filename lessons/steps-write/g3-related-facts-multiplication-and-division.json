@@ -49,17 +49,17 @@
  "warm-3": {
   "goal": "We find: 345 + 428 = ?",
   "steps": [
-   "Write 428 under 345. Line up the places.",
-   "Ones: 5 + 8 = 13. Write 3, exchange 1 ten.",
-   "Tens: 4 + 2 + 1 = 7.",
+   "Write 345 over 428, ones under ones.",
+   "Ones: 5 + 8 = 13. Exchange 10 ones for 1 ten. 3 ones left.",
+   "Tens: 4 + 2 + the exchanged 1 = 7.",
    "Hundreds: 3 + 4 = 7.",
    "So 345 + 428 = 773."
   ],
-  "why": "13 ones is 1 ten and 3 ones, so the tens go up to 7.",
+  "why": "10 ones make 1 ten, so we exchange them and add the ten to the tens.",
   "say": [
-   "Ones: 5 + 8 = 13.",
-   "Write 3. Exchange 1 ten.",
-   "Tens make 7. Hundreds make 7.",
+   "Add the ones first.",
+   "5 + 8 = 13.",
+   "Exchange 10 ones for 1 ten.",
    "345 + 428 = 773."
   ],
   "answer": "345 + 428 = 773."

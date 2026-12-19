@@ -85,19 +85,18 @@
   "answer": "134 × 5 = 670 dinners."
  },
  "warm-2": {
-  "goal": "We find: 470 + 299 = .",
+  "goal": "We find: 470 + 299 = ?",
   "steps": [
-   "Write 470 over 299, ones under ones.",
-   "Ones: 0 + 9 = 9.",
-   "Tens: 7 + 9 = 16. Exchange 10 tens for 1 hundred. 6 tens left.",
-   "Hundreds: 4 + 2 + the exchanged 1 = 7.",
+   "Start at 470. 299 is 1 less than 300.",
+   "Jump on 300: 470 + 300 = 770.",
+   "Jump back 1 from 770.",
    "So 470 + 299 = 769."
   ],
-  "why": "10 tens make 1 hundred, so we exchange them and add the hundred to the hundreds.",
+  "why": "300 is easy to add. 299 is 1 less than 300, so we jump on 300, then back 1.",
   "say": [
-   "Add the ones, then the tens.",
-   "16 tens: exchange 10 tens.",
-   "10 tens make 1 hundred.",
+   "Start at 470.",
+   "Jump on 300.",
+   "Jump back 1.",
    "470 + 299 = 769."
   ],
   "answer": "470 + 299 = 769."

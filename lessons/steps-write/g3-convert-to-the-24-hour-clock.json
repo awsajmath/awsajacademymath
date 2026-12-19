@@ -439,7 +439,7 @@
   "answer": "350 g + 400 g = 750 g."
  },
  "warm-3": {
-  "goal": "We find: 425 + 138 = .",
+  "goal": "We find: 425 + 138 = ?",
   "steps": [
    "Write 425 over 138, ones under ones.",
    "Ones: 5 + 8 = 13. Exchange 10 ones for 1 ten. 3 ones left.",

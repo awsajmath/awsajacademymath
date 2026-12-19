@@ -203,7 +203,7 @@
   "answer": "7 × 6 = 42."
  },
  "warm-2": {
-  "goal": "We find: 462 + 375 = .",
+  "goal": "We find: 462 + 375 = ?",
   "steps": [
    "Write 462 over 375, ones under ones.",
    "Ones: 2 + 5 = 7.",

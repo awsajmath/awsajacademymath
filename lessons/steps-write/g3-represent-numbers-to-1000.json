@@ -391,5 +391,22 @@
   ],
   "answer": "2 hundreds, 0 tens, 1 one are missing.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "warm-0": {
+  "goal": "We find: 48 + 35 = ?",
+  "steps": [
+   "Write 48 over 35, ones under ones.",
+   "Ones: 8 + 5 = 13. Exchange 10 ones for 1 ten. 3 ones left.",
+   "Tens: 4 + 3 + the exchanged 1 = 8.",
+   "So 48 + 35 = 83."
+  ],
+  "why": "10 ones make 1 ten, so we exchange them and add the ten to the tens.",
+  "say": [
+   "Add the ones first.",
+   "8 + 5 = 13.",
+   "Exchange 10 ones for 1 ten.",
+   "48 + 35 = 83."
+  ],
+  "answer": "48 + 35 = 83."
  }
 }

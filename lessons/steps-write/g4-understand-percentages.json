@@ -342,7 +342,7 @@
   "answer": "100 ÷ 10 = 10."
  },
  "warm-3": {
-  "goal": "We find: 465 + 378 = .",
+  "goal": "We find: 465 + 378 = ?",
   "steps": [
    "Write 465 over 378, ones under ones.",
    "Ones: 5 + 8 = 13. Exchange 10 ones for 1 ten: 3 ones left.",

@@ -318,7 +318,7 @@
   "answer": "6 × 8 = 48."
  },
  "warm-3": {
-  "goal": "We find: 456 + 378 = .",
+  "goal": "We find: 456 + 378 = ?",
   "steps": [
    "Write 456 over 378, ones under ones.",
    "Ones: 6 + 8 = 14. Exchange 10 ones for 1 ten: 4 ones left.",

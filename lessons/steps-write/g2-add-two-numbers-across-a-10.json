@@ -96,7 +96,7 @@
   "answer": "765 g (526 + 239)."
  },
  "exit-0": {
-  "goal": "We find: 136 + 457 = .",
+  "goal": "We find: 136 + 457 = ?",
   "steps": [
    "Write 136 over 457, ones under ones.",
    "Ones: 6 + 7 = 13. Exchange 10 ones for 1 ten. 3 ones left.",
@@ -115,7 +115,7 @@
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
  },
  "ido-1": {
-  "goal": "We find: 243 + 108 = .",
+  "goal": "We find: 243 + 108 = ?",
   "steps": [
    "Write 243 over 108, ones under ones.",
    "Ones: 3 + 8 = 11. Exchange 10 ones for 1 ten. 1 one left.",
@@ -133,7 +133,7 @@
   "answer": "243 + 108 = 351."
  },
  "wedo-1": {
-  "goal": "We find: 225 + 147 = .",
+  "goal": "We find: 225 + 147 = ?",
   "steps": [
    "Write 225 over 147, ones under ones.",
    "Ones: 5 + 7 = 12. Exchange 10 ones for 1 ten. 2 ones left.",
@@ -151,13 +151,13 @@
   "answer": "225 + 147 = 372."
  },
  "youdo-0": {
-  "goal": "We find: 46 + 37 = ? and 517 + 234 = .",
+  "goal": "We find: 46 + 37 = ? and 517 + 234 = ?",
   "steps": [
    "Write each sum in columns, ones under ones.",
-   "46 + 37: ones 6 + 7 = 13. Exchange 10 ones for 1 ten.",
-   "Tens: 4 + 3 + the exchanged 1 = 8. 46 + 37 = 83.",
-   "517 + 234: ones 7 + 4 = 11. Exchange 10 ones for 1 ten.",
-   "Tens: 1 + 3 + 1 = 5. Hundreds: 5 + 2 = 7.",
+   "46 + 37: ones 6 + 7 = 13. Exchange 10 ones for 1 ten. 3 ones left.",
+   "Tens: 4 + 3 + the exchanged 1 = 8.",
+   "517 + 234: ones 7 + 4 = 11. Exchange 10 ones for 1 ten. 1 one left.",
+   "Tens: 1 + 3 + the exchanged 1 = 5. Hundreds: 5 + 2 = 7.",
    "So 46 + 37 = 83 and 517 + 234 = 751."
   ],
   "why": "10 ones make 1 ten, so we exchange and add it with the tens.",

@@ -383,5 +383,22 @@
    "It is 3:25."
   ],
   "answer": "The time is 3:25."
+ },
+ "warm-1": {
+  "goal": "We find: 46 + 27 = ?",
+  "steps": [
+   "Write 46 over 27, ones under ones.",
+   "Ones: 6 + 7 = 13. Exchange 10 ones for 1 ten. 3 ones left.",
+   "Tens: 4 + 2 + the exchanged 1 = 7.",
+   "So 46 + 27 = 73."
+  ],
+  "why": "10 ones make 1 ten, so we exchange them and add the ten to the tens.",
+  "say": [
+   "Add the ones first.",
+   "6 + 7 = 13.",
+   "Exchange 10 ones for 1 ten.",
+   "46 + 27 = 73."
+  ],
+  "answer": "46 + 27 = 73."
  }
 }

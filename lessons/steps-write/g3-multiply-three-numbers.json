@@ -260,5 +260,22 @@
    "It is 4:35."
   ],
   "answer": "The time is 4:35."
+ },
+ "warm-0": {
+  "goal": "We find: 64 + 28 = ?",
+  "steps": [
+   "Write 64 over 28, ones under ones.",
+   "Ones: 4 + 8 = 12. Exchange 10 ones for 1 ten. 2 ones left.",
+   "Tens: 6 + 2 + the exchanged 1 = 9.",
+   "So 64 + 28 = 92."
+  ],
+  "why": "10 ones make 1 ten, so we exchange them and add the ten to the tens.",
+  "say": [
+   "Add the ones first.",
+   "4 + 8 = 12.",
+   "Exchange 10 ones for 1 ten.",
+   "64 + 28 = 92."
+  ],
+  "answer": "64 + 28 = 92."
  }
 }

@@ -244,7 +244,7 @@
   "answer": "a = 45°."
  },
  "pre-0": {
-  "goal": "We find: 92 + 47 = .",
+  "goal": "We find: 92 + 47 = ?",
   "steps": [
    "Write 92 over 47, ones under ones.",
    "Ones: 2 + 7 = 9.",

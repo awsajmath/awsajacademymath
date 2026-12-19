@@ -191,5 +191,22 @@
    "4 groups of 4 is 16."
   ],
   "answer": "4 groups of 4 = 16"
+ },
+ "youdo-7": {
+  "goal": "We find: 38 + 25 = ?",
+  "steps": [
+   "Start at 38. 25 is 2 tens and 5 ones.",
+   "Add the tens first: jump on 20. 38 + 20 = 58.",
+   "Jump on the 5 ones from 58. You pass 60.",
+   "So 38 + 25 = 63."
+  ],
+  "why": "We jump the tens, then the ones. 58 needs 2 to make 60, then 3 more.",
+  "say": [
+   "Start at 38.",
+   "Jump on 20 to 58.",
+   "Then jump on 5.",
+   "38 + 25 = 63."
+  ],
+  "answer": "38 + 25 = 63."
  }
 }

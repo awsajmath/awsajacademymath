@@ -29,5 +29,22 @@
    "12 thirds in 4 wholes."
   ],
   "answer": "12 thirds (12/3)."
+ },
+ "warm-0": {
+  "goal": "We find: 57 + 26 = ?",
+  "steps": [
+   "Write 57 over 26, ones under ones.",
+   "Ones: 7 + 6 = 13. Exchange 10 ones for 1 ten. 3 ones left.",
+   "Tens: 5 + 2 + the exchanged 1 = 8.",
+   "So 57 + 26 = 83."
+  ],
+  "why": "10 ones make 1 ten, so we exchange them and add the ten to the tens.",
+  "say": [
+   "Add the ones first.",
+   "7 + 6 = 13.",
+   "Exchange 10 ones for 1 ten.",
+   "57 + 26 = 83."
+  ],
+  "answer": "57 + 26 = 83."
  }
 }

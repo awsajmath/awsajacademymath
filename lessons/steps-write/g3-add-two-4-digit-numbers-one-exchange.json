@@ -254,5 +254,22 @@
    "482 + 365 = 847."
   ],
   "answer": "482 + 365 = 847."
+ },
+ "pre-0": {
+  "goal": "We find: 55 + 37 = ?",
+  "steps": [
+   "Write 55 over 37, ones under ones.",
+   "Ones: 5 + 7 = 12. Exchange 10 ones for 1 ten. 2 ones left.",
+   "Tens: 5 + 3 + the exchanged 1 = 9.",
+   "So 55 + 37 = 92."
+  ],
+  "why": "10 ones make 1 ten, so we exchange them and add the ten to the tens.",
+  "say": [
+   "Add the ones first.",
+   "5 + 7 = 12.",
+   "Exchange 10 ones for 1 ten.",
+   "55 + 37 = 92."
+  ],
+  "answer": "55 + 37 = 92."
  }
 }

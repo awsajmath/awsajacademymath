@@ -244,7 +244,7 @@
   "answer": "4 × 6 = 24."
  },
  "warm-3": {
-  "goal": "We find: 325 + 487 = .",
+  "goal": "We find: 325 + 487 = ?",
   "steps": [
    "Write 325 over 487, ones under ones.",
    "Ones: 5 + 7 = 12. Exchange 10 ones for 1 ten. 2 ones left.",

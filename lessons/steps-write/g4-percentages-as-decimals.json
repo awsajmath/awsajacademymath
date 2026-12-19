@@ -342,19 +342,18 @@
   "answer": "34 × 3 = 102."
  },
  "warm-2": {
-  "goal": "We find: 460 + 350 = .",
+  "goal": "We find: 460 + 350 = ?",
   "steps": [
-   "Write 460 over 350, ones under ones.",
-   "Ones: 0 + 0 = 0.",
-   "Tens: 6 + 5 = 11. Exchange 10 tens for 1 hundred. 1 ten left.",
-   "Hundreds: 4 + 3 + the exchanged 1 = 8.",
+   "Start at 460. 350 is 300 and 50.",
+   "Jump on 300: 460 + 300 = 760.",
+   "Jump on 50 from 760.",
    "So 460 + 350 = 810."
   ],
-  "why": "10 in one column make 1 in the next column, so we exchange and add it there.",
+  "why": "We start at the bigger number and jump on 350 one place at a time.",
   "say": [
-   "Ones: 0 + 0 = 0.",
-   "6 + 5 = 11.",
-   "4 + 3 + 1 = 8.",
+   "Start at 460.",
+   "Jump 300.",
+   "Then jump 50.",
    "460 + 350 = 810."
   ],
   "answer": "460 + 350 = 810."

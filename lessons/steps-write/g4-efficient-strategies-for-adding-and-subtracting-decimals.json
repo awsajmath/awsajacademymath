@@ -100,20 +100,18 @@
   "answer": "845 − 321 = 524."
  },
  "warm-3": {
-  "goal": "We find: 406 + 295 = .",
+  "goal": "We find: 406 + 295 = ?",
   "steps": [
-   "Write 406 over 295, ones under ones.",
-   "Ones: 6 + 5 = 11. Exchange 10 ones for 1 ten. 1 one left.",
-   "Tens: 0 + 9 + the exchanged 1 = 10.",
-   "Exchange 10 tens for 1 hundred. 0 tens left.",
-   "Hundreds: 4 + 2 + the exchanged 1 = 7.",
+   "Start at 406. 295 is 5 less than 300.",
+   "Jump on 300: 406 + 300 = 706.",
+   "Jump back 5 from 706.",
    "So 406 + 295 = 701."
   ],
-  "why": "10 in one column make 1 in the next column, so we exchange and add it there.",
+  "why": "300 is easy to add. 295 is 5 less than 300, so we jump on 300, then back 5.",
   "say": [
-   "Ones: 6 + 5 = 11.",
-   "0 + 9 + 1 = 10.",
-   "4 + 2 + 1 = 7.",
+   "Start at 406.",
+   "Jump on 300.",
+   "Jump back 5.",
    "406 + 295 = 701."
   ],
   "answer": "406 + 295 = 701."

@@ -112,7 +112,7 @@
   "answer": "252 + 23 = 275."
  },
  "exit-0": {
-  "goal": "We find: 156 + 63 = .",
+  "goal": "We find: 156 + 63 = ?",
   "steps": [
    "Write 156 over 63, ones under ones.",
    "Ones: 6 + 3 = 9.",
@@ -130,7 +130,7 @@
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
  },
  "pre-2": {
-  "goal": "We find: 156 + 263 = .",
+  "goal": "We find: 156 + 263 = ?",
   "steps": [
    "Write 156 over 263, ones under ones.",
    "Ones: 6 + 3 = 9.",
@@ -147,7 +147,7 @@
   "answer": "156 + 263 = 419."
  },
  "wedo-1": {
-  "goal": "We find: 328 + 36 = .",
+  "goal": "We find: 328 + 36 = ?",
   "steps": [
    "Write 328 over 36, ones under ones.",
    "Ones: 8 + 6 = 14. Exchange 10 ones for 1 ten: 4 ones left.",
@@ -164,7 +164,7 @@
   "answer": "328 + 36 = 364."
  },
  "wedo-3": {
-  "goal": "We find: 234 + 57 = .",
+  "goal": "We find: 234 + 57 = ?",
   "steps": [
    "57 is 50 and 7.",
    "Start at 234. Jump on the tens: 234 + 50 = 284.",
@@ -179,7 +179,7 @@
   "answer": "234 + 50 = 284. 284 + 7 = 291. So 234 + 57 = 291."
  },
  "youdo-1": {
-  "goal": "We find: 147 + 38 = .",
+  "goal": "We find: 147 + 38 = ?",
   "steps": [
    "Write 147 over 38, ones under ones.",
    "Ones: 7 + 8 = 15. Exchange 10 ones for 1 ten: 5 ones left.",
@@ -196,7 +196,7 @@
   "answer": "147 + 38 = 185."
  },
  "youdo-2": {
-  "goal": "We find: 845 + 72 = .",
+  "goal": "We find: 845 + 72 = ?",
   "steps": [
    "Write 845 over 72, ones under ones.",
    "Ones: 5 + 2 = 7.",

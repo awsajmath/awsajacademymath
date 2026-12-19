@@ -96,11 +96,11 @@
   "answer": "5 × 2 = 10."
  },
  "ido-1": {
-  "goal": "We find: 16 + 24 + 35 + 12 = .",
+  "goal": "We find: 16 + 24 + 35 + 12 = ?",
   "steps": [
    "Ones: 6 and 4 make 10.",
    "10 + 5 + 2 = 17 ones.",
-   "Tens: 10 + 20 + 30 + 10 = 70.",
+   "Tens: 1 + 2 + 3 + 1 = 7 tens = 70.",
    "So 70 + 17 = 87."
   ],
   "why": "17 ones is 1 ten and 7 ones, so the ones give a new ten.",
@@ -112,11 +112,11 @@
   "answer": "Tens: 70. Ones: 17. 70 + 17 = 87."
  },
  "wedo-1": {
-  "goal": "We find: 14 + 26 + 33 = .",
+  "goal": "We find: 14 + 26 + 33 = ?",
   "steps": [
    "Ones: 4 + 6 = 10.",
    "10 + 3 = 13 ones.",
-   "Tens: 10 + 20 + 30 = 60.",
+   "Tens: 1 + 2 + 3 = 6 tens = 60.",
    "So 60 + 13 = 73."
   ],
   "why": "13 ones is 1 ten and 3 ones, so the new ten joins the tens.",
@@ -128,7 +128,7 @@
   "answer": "Tens: 60. Ones: 13. 60 + 13 = 73."
  },
  "wedo-2": {
-  "goal": "We find: 25 + 13 + 32 + 18 = .",
+  "goal": "We find: 25 + 13 + 32 + 18 = ?",
   "steps": [
    "Write the 4 numbers in the chart, ones under ones.",
    "Ones: 8 + 2 = 10. 10 + 5 + 3 = 18.",
@@ -144,11 +144,11 @@
   "answer": "Ones: 18. Tens: 70. 70 + 18 = 88."
  },
  "youdo-3": {
-  "goal": "We find: 17 + 13 + 25 = .",
+  "goal": "We find: 17 + 13 + 25 = ?",
   "steps": [
    "Ones: 7 + 3 = 10.",
    "10 + 5 = 15 ones.",
-   "Tens: 10 + 10 + 20 = 40.",
+   "Tens: 1 + 1 + 2 = 4 tens = 40.",
    "So 40 + 15 = 55."
   ],
   "why": "15 ones is 1 ten and 5 ones, so the new ten joins the tens.",

@@ -334,20 +334,18 @@
   "answer": "8 × 2 = 16."
  },
  "warm-2": {
-  "goal": "We find: 75 + 25 = .",
+  "goal": "We find: 75 + 25 = ?",
   "steps": [
-   "Write 75 over 25, ones under ones.",
-   "Ones: 5 + 5 = 10. Exchange 10 ones for 1 ten. 0 ones left.",
-   "Tens: 7 + 2 + the exchanged 1 = 10.",
-   "Exchange 10 tens for 1 hundred. 0 tens left.",
-   "Hundreds: the exchanged 1 makes 1 hundred.",
+   "Start at 75. 25 is 5 and 20.",
+   "Jump on 5 to the next ten: 75 + 5 = 80.",
+   "Jump on 20 from 80.",
    "So 75 + 25 = 100."
   ],
-  "why": "10 in one column make 1 in the next column, so we exchange and add it there.",
+  "why": "75 needs 5 to make 80. Then 20 more is easy to add.",
   "say": [
-   "5 + 5 = 10 ones.",
-   "7 + 2 + 1 = 10.",
-   "10 tens make 1 hundred.",
+   "Start at 75.",
+   "Jump 5 to 80.",
+   "Then jump 20.",
    "75 + 25 = 100."
   ],
   "answer": "75 + 25 = 100."

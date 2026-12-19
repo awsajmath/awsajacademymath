@@ -275,18 +275,18 @@
   "answer": "500 − 365 = 135."
  },
  "pre-2": {
-  "goal": "We find: 350 + 475 = .",
+  "goal": "We find: 350 + 475 = ?",
   "steps": [
-   "Write 350 over 475, ones under ones.",
-   "Ones: 0 + 5 = 5.",
-   "Tens: 5 + 7 = 12. Exchange 10 tens for 1 hundred: 2 tens left.",
-   "Hundreds: 3 + 4 + the exchanged 1 = 8.",
+   "Start at 475. 350 is 300 and 50.",
+   "Jump on 300: 475 + 300 = 775.",
+   "Jump on 50 from 775.",
    "So 350 + 475 = 825."
   ],
-  "why": "10 tens make 1 hundred. The exchanged 1 is added in the next column.",
+  "why": "We start at the bigger number and jump on 350 one place at a time.",
   "say": [
-   "Ones under ones.",
-   "Tens: 12. Exchange 10.",
+   "Start at 475.",
+   "Jump 300.",
+   "Then jump 50.",
    "350 + 475 = 825."
   ],
   "answer": "350 + 475 = 825."

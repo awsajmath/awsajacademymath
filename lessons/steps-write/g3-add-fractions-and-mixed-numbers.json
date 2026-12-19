@@ -14,7 +14,7 @@
   "answer": "7 × 6 = 42."
  },
  "warm-2": {
-  "goal": "We find: 356 + 248 = .",
+  "goal": "We find: 356 + 248 = ?",
   "steps": [
    "Write 356 over 248, ones under ones.",
    "Ones: 6 + 8 = 14. Exchange 10 ones for 1 ten: 4 ones left.",

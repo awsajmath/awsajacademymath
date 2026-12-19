@@ -113,7 +113,7 @@
   "answer": "35 + 21 = 56."
  },
  "exit-0": {
-  "goal": "We find: 35 + 26 = .",
+  "goal": "We find: 35 + 26 = ?",
   "steps": [
    "Write 35 over 26, ones under ones.",
    "Ones: 5 + 6 = 11. Exchange 10 ones for 1 ten. 1 one left.",
@@ -131,7 +131,7 @@
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
  },
  "ido-1": {
-  "goal": "We find: 45 + 37 = .",
+  "goal": "We find: 45 + 37 = ?",
   "steps": [
    "Write 45 over 37, ones under ones.",
    "Ones: 5 + 7 = 12. Exchange 10 ones for 1 ten. 2 ones left.",
@@ -148,7 +148,7 @@
   "answer": "5 + 7 = 12 ones = 1 ten 2 ones. 45 + 37 = 82."
  },
  "wedo-0": {
-  "goal": "We find: 38 + 24 = .",
+  "goal": "We find: 38 + 24 = ?",
   "steps": [
    "Write 38 over 24, ones under ones.",
    "Ones: 8 + 4 = 12. Exchange 10 ones for 1 ten. 2 ones left.",
@@ -165,7 +165,7 @@
   "answer": "8 + 4 = 12 ones = 1 ten 2 ones. 38 + 24 = 62."
  },
  "youdo-1": {
-  "goal": "We find: 47 + 15 = .",
+  "goal": "We find: 47 + 15 = ?",
   "steps": [
    "Write 47 over 15, ones under ones.",
    "Ones: 7 + 5 = 12. Exchange 10 ones for 1 ten. 2 ones left.",
@@ -182,7 +182,7 @@
   "answer": "7 + 5 = 12 ones = 1 ten 2 ones. 47 + 15 = 62."
  },
  "youdo-2": {
-  "goal": "We find: 18 + 64 = .",
+  "goal": "We find: 18 + 64 = ?",
   "steps": [
    "Write 18 over 64, ones under ones.",
    "Ones: 8 + 4 = 12. Exchange 10 ones for 1 ten. 2 ones left.",

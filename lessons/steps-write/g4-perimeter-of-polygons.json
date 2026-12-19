@@ -268,19 +268,18 @@
   "answer": "500 − 125 = 375."
  },
  "warm-2": {
-  "goal": "We find: 250 + 350 = .",
+  "goal": "We find: 250 + 350 = ?",
   "steps": [
-   "Write 250 over 350, ones under ones.",
-   "Ones: 0 + 0 = 0.",
-   "Tens: 5 + 5 = 10. Exchange 10 tens for 1 hundred. 0 tens left.",
-   "Hundreds: 2 + 3 + the exchanged 1 = 6.",
+   "Start at 350. 250 is 200 and 50.",
+   "Jump on 200: 350 + 200 = 550.",
+   "Jump on 50 from 550.",
    "So 250 + 350 = 600."
   ],
-  "why": "10 tens make 1 hundred, so we exchange them and add the hundred to the hundreds.",
+  "why": "We start at the bigger number and jump on 250 one place at a time.",
   "say": [
-   "Add the ones, then the tens.",
-   "10 tens: exchange 10 tens.",
-   "10 tens make 1 hundred.",
+   "Start at 350.",
+   "Jump 200.",
+   "Then jump 50.",
    "250 + 350 = 600."
   ],
   "answer": "250 + 350 = 600."

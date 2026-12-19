@@ -111,7 +111,7 @@
   "answer": "248 + 390 = 638 stickers altogether."
  },
  "exit-0": {
-  "goal": "We find: 284 + 135 = .",
+  "goal": "We find: 284 + 135 = ?",
   "steps": [
    "Write 284 and 135 in a place value chart. Line up the ones.",
    "Ones: 4 + 5 = 9.",
@@ -130,7 +130,7 @@
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
  },
  "ido-0": {
-  "goal": "We find: 243 + 172 = .",
+  "goal": "We find: 243 + 172 = ?",
   "steps": [
    "Write 243 and 172 in a place value chart. Line up the ones.",
    "Ones: 3 + 2 = 5.",
@@ -148,7 +148,7 @@
   "answer": "243 + 172 = 415."
  },
  "pre-2": {
-  "goal": "We find: 156 + 128 = .",
+  "goal": "We find: 156 + 128 = ?",
   "steps": [
    "Write 156 over 128, ones under ones.",
    "Ones: 6 + 8 = 14. Exchange 10 ones for 1 ten. 4 ones left.",
@@ -166,7 +166,7 @@
   "answer": "156 + 128 = 284."
  },
  "wedo-0": {
-  "goal": "We find: 254 + 162 = .",
+  "goal": "We find: 254 + 162 = ?",
   "steps": [
    "Write 254 and 162 in a place value chart. Line up the ones.",
    "Ones: 4 + 2 = 6.",
@@ -184,7 +184,7 @@
   "answer": "254 + 162 = 416."
  },
  "youdo-1": {
-  "goal": "We find: 187 + 471 = .",
+  "goal": "We find: 187 + 471 = ?",
   "steps": [
    "Write 187 and 471 in a place value chart. Line up the ones.",
    "Ones: 7 + 1 = 8.",
@@ -202,7 +202,7 @@
   "answer": "187 + 471 = 658."
  },
  "youdo-2": {
-  "goal": "We find: 392 + 144 = .",
+  "goal": "We find: 392 + 144 = ?",
   "steps": [
    "Write 392 and 144 in a place value chart. Line up the ones.",
    "Ones: 2 + 4 = 6.",

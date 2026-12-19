@@ -158,5 +158,22 @@
    "3 + 3 = 6."
   ],
   "answer": "The rule is add 3. The missing output is 6."
+ },
+ "warm-3": {
+  "goal": "We find: 58 + 36 = ?",
+  "steps": [
+   "Write 58 over 36, ones under ones.",
+   "Ones: 8 + 6 = 14. Exchange 10 ones for 1 ten. 4 ones left.",
+   "Tens: 5 + 3 + the exchanged 1 = 9.",
+   "So 58 + 36 = 94."
+  ],
+  "why": "10 ones make 1 ten, so we exchange them and add the ten to the tens.",
+  "say": [
+   "Add the ones first.",
+   "8 + 6 = 14.",
+   "Exchange 10 ones for 1 ten.",
+   "58 + 36 = 94."
+  ],
+  "answer": "58 + 36 = 94."
  }
 }

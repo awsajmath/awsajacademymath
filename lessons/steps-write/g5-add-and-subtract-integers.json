@@ -81,7 +81,7 @@
   "answer": "56,307 + 21,452 = 77,759."
  },
  "pre-0": {
-  "goal": "We find: 623 + 358 = .",
+  "goal": "We find: 623 + 358 = ?",
   "steps": [
    "Write 623 over 358, ones under ones.",
    "Ones: 3 + 8 = 11. Exchange 10 ones for 1 ten. 1 one left.",

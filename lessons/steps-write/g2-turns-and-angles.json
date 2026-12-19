@@ -62,7 +62,7 @@
   "answer": "Sara faces S."
  },
  "warm-3": {
-  "goal": "We find: 28 + 46 = .",
+  "goal": "We find: 28 + 46 = ?",
   "steps": [
    "Write 28 over 46, ones under ones.",
    "Ones: 8 + 6 = 14. Exchange 10 ones for 1 ten: 4 ones left.",

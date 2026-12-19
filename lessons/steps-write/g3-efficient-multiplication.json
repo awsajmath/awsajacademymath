@@ -254,5 +254,22 @@
    "Double 16 is 32."
   ],
   "answer": "Double 16 is 32."
+ },
+ "warm-0": {
+  "goal": "We find: 38 + 54 = ?",
+  "steps": [
+   "Write 38 over 54, ones under ones.",
+   "Ones: 8 + 4 = 12. Exchange 10 ones for 1 ten. 2 ones left.",
+   "Tens: 3 + 5 + the exchanged 1 = 9.",
+   "So 38 + 54 = 92."
+  ],
+  "why": "10 ones make 1 ten, so we exchange them and add the ten to the tens.",
+  "say": [
+   "Add the ones first.",
+   "8 + 4 = 12.",
+   "Exchange 10 ones for 1 ten.",
+   "38 + 54 = 92."
+  ],
+  "answer": "38 + 54 = 92."
  }
 }

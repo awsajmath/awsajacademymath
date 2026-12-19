@@ -200,7 +200,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "warm-1": {
-  "goal": "We find: 45 + 38 = .",
+  "goal": "We find: 45 + 38 = ?",
   "steps": [
    "Write 45 over 38, ones under ones.",
    "Ones: 5 + 8 = 13. Exchange 10 ones for 1 ten. 3 ones left.",

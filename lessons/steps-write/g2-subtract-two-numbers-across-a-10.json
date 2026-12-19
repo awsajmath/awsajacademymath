@@ -83,7 +83,7 @@
   "answer": "234 − 123 = 111."
  },
  "warm-3": {
-  "goal": "We find: 36 + 48 = .",
+  "goal": "We find: 36 + 48 = ?",
   "steps": [
    "Write 36 over 48, ones under ones.",
    "Ones: 6 + 8 = 14. Exchange 10 ones for 1 ten. 4 ones left.",

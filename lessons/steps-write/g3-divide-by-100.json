@@ -303,7 +303,7 @@
   "answer": "1,000 = 10 hundreds."
  },
  "warm-0": {
-  "goal": "We find: 47 + 38 = .",
+  "goal": "We find: 47 + 38 = ?",
   "steps": [
    "Write 47 over 38, ones under ones.",
    "Ones: 7 + 8 = 15. Exchange 10 ones for 1 ten: 5 ones left.",

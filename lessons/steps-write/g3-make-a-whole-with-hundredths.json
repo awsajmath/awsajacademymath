@@ -329,5 +329,22 @@
    "It is 8:15."
   ],
   "answer": "The time is 8:15 (quarter past 8)."
+ },
+ "warm-0": {
+  "goal": "We find: 45 + 38 = ?",
+  "steps": [
+   "Write 45 over 38, ones under ones.",
+   "Ones: 5 + 8 = 13. Exchange 10 ones for 1 ten. 3 ones left.",
+   "Tens: 4 + 3 + the exchanged 1 = 8.",
+   "So 45 + 38 = 83."
+  ],
+  "why": "10 ones make 1 ten, so we exchange them and add the ten to the tens.",
+  "say": [
+   "Add the ones first.",
+   "5 + 8 = 13.",
+   "Exchange 10 ones for 1 ten.",
+   "45 + 38 = 83."
+  ],
+  "answer": "45 + 38 = 83."
  }
 }

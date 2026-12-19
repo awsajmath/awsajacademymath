@@ -48,16 +48,16 @@
  "warm-3": {
   "goal": "We find: 63 + 28 = ?",
   "steps": [
-   "Line up the digits. Ones under ones.",
-   "Ones: 3 + 8 = 11. Write 1, exchange 1 ten.",
-   "Tens: 6 + 2 + 1 = 9.",
+   "Write 63 over 28, ones under ones.",
+   "Ones: 3 + 8 = 11. Exchange 10 ones for 1 ten. 1 one left.",
+   "Tens: 6 + 2 + the exchanged 1 = 9.",
    "So 63 + 28 = 91."
   ],
-  "why": "11 ones is 1 ten and 1 one. Check: 91 − 28 = 63.",
+  "why": "10 ones make 1 ten, so we exchange them and add the ten to the tens.",
   "say": [
-   "Ones: 3 + 8 = 11.",
-   "Exchange 1 ten.",
-   "Tens make 9.",
+   "Add the ones first.",
+   "3 + 8 = 11.",
+   "Exchange 10 ones for 1 ten.",
    "63 + 28 = 91."
   ],
   "answer": "63 + 28 = 91."

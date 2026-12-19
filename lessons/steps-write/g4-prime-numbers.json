@@ -350,7 +350,7 @@
   "answer": "8 × 7 = 56."
  },
  "warm-2": {
-  "goal": "We find: 527 + 346 = .",
+  "goal": "We find: 527 + 346 = ?",
   "steps": [
    "Write 527 over 346, ones under ones.",
    "Ones: 7 + 6 = 13. Exchange 10 ones for 1 ten: 3 ones left.",

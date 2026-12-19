@@ -77,7 +77,7 @@
   "answer": "A < B."
  },
  "warm-2": {
-  "goal": "We find: 45 + 45 = .",
+  "goal": "We find: 45 + 45 = ?",
   "steps": [
    "Write 45 over 45, ones under ones.",
    "Ones: 5 + 5 = 10. Exchange 10 ones for 1 ten: 0 ones left.",

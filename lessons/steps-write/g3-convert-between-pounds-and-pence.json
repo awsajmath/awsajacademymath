@@ -342,7 +342,7 @@
   "answer": "The missing part is 22."
  },
  "warm-3": {
-  "goal": "We find: 435 + 287 = .",
+  "goal": "We find: 435 + 287 = ?",
   "steps": [
    "Write 435 over 287, ones under ones.",
    "Ones: 5 + 7 = 12. Exchange 10 ones for 1 ten: 2 ones left.",

@@ -160,7 +160,7 @@
   "say": [
    "Ones under ones.",
    "7 + 6 = 13.",
-   "Write 3. The ten goes up.",
+   "The ten goes with the tens.",
    "2 + 1 = 3 tens."
   ],
   "answer": "27 + 6 = 33."
@@ -268,7 +268,7 @@
   "say": [
    "Ones under ones.",
    "8 + 5 = 13.",
-   "Write 3. The ten goes up.",
+   "The ten goes with the tens.",
    "3 + 1 = 4 tens."
   ],
   "answer": "38 + 5 = 43."

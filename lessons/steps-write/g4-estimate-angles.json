@@ -170,18 +170,18 @@
   "answer": "800 − 375 = 425."
  },
  "pre-2": {
-  "goal": "We find: 90 + 45 = .",
+  "goal": "We find: 90 + 45 = ?",
   "steps": [
-   "Write 90 over 45, ones under ones.",
-   "Ones: 0 + 5 = 5.",
-   "Tens: 9 + 4 = 13. Exchange 10 tens for 1 hundred: 3 tens left.",
-   "Hundreds: just the exchanged 1. 45 has no hundreds.",
+   "Start at 90. 45 is 40 and 5.",
+   "Jump on 40: 90 + 40 = 130.",
+   "Jump on 5 from 130.",
    "So 90 + 45 = 135."
   ],
-  "why": "10 tens make 1 hundred. The exchanged 1 is added in the next column.",
+  "why": "We start at the bigger number and jump on 45 one place at a time.",
   "say": [
-   "Ones under ones.",
-   "Tens: 13. Exchange 10.",
+   "Start at 90.",
+   "Jump 40.",
+   "Then jump 5.",
    "90 + 45 = 135."
   ],
   "answer": "90 + 45 = 135."

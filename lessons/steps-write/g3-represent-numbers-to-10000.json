@@ -362,5 +362,22 @@
    "Then make 5,320."
   ],
   "answer": "e.g. 2,053 and 5,320 (any order, but 0 cannot go first)."
+ },
+ "warm-0": {
+  "goal": "We find: 58 + 37 = ?",
+  "steps": [
+   "Write 58 over 37, ones under ones.",
+   "Ones: 8 + 7 = 15. Exchange 10 ones for 1 ten. 5 ones left.",
+   "Tens: 5 + 3 + the exchanged 1 = 9.",
+   "So 58 + 37 = 95."
+  ],
+  "why": "10 ones make 1 ten, so we exchange them and add the ten to the tens.",
+  "say": [
+   "Add the ones first.",
+   "8 + 7 = 15.",
+   "Exchange 10 ones for 1 ten.",
+   "58 + 37 = 95."
+  ],
+  "answer": "58 + 37 = 95."
  }
 }
