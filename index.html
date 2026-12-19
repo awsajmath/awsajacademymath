@@ -1317,7 +1317,7 @@ function MaGradeLessons({ grade }) {
     return o[0].replace(/(<\/a>)(<a class="ll-b" href)/, (m, a2, b2) => a2 + (sl ? '<a class="ll-b pri" href="' + maEsc(sl) + '" target="_blank" rel="noreferrer">' + TPLAY + 'Slides</a>' : "") + b2) + o.slice(1).join("") +
       '<button type="button" class="ll-b" data-print-pdf="' + maEsc(P.filter(p => p[1])[0][1]) + '">Print</button>'; };
   const tRow = (key, kind, tag, title, sub, P, attrs) => h("div", Object.assign({ key, className: "ll-ls ll-tr ll-tr-" + kind, dangerouslySetInnerHTML: { __html:
-    '<div class="t"><b>' + (A && A.chip ? A.chip({ strand: "strand", unit: "unit", stop: "unit", quiz: "quiz", dom: "domain" }[kind] || "unit") : '<span class="ll-trt">' + maEsc(tag) + '</span>') + maEsc(title) + '</b><small>' + maEsc(sub) + '</small></div><div class="ll-lb">' + (A ? tLinks(P) : "") + '</div>' } }, attrs || {}));
+    '<div class="t"><b>' + (A && A.chip ? A.chip({ strand: "strand", unit: "unit", stop: "unit", quiz: "quiz", dom: "domain" }[kind] || "unit") : '<span class="ll-trt">' + maEsc(tag) + '</span>') + maEsc(title) + '</b><small>' + maEsc(sub) + '</small></div>' + (A && A.block3 ? A.block3(P) : '<div class="ll-lb">' + (A ? tLinks(P) : "") + '</div>') } }, attrs || {}));
   const strandRow = (id, wk) => { const sl = sHere(id), sf = A ? A.pick(A.strandTest(T, sl)) : {};
     return tRow("ts" + id, "strand", "Strand assessment", "Strand assessment: " + strandName(sl), "Start of the unit · " + wk + " · Form A or Form B", [["Form A", sf.A, sf.AKey], ["Form B", sf.B, sf.BKey]], { "data-unit-assess": id, "data-strand-row": sl }); };
   const preRow = (id, wk, day2) => { const f = ckOf(id).f;

@@ -58,7 +58,7 @@
     const AA = A();
     return list.map(q => { const p = rel((q.files || {}).paper), k = rel((q.files || {}).key);
       return `<details class="al-q"><summary>${esc((q.title || '').replace(/ quiz$/i, ''))}${q.kind === 'grade' ? `<small>${W2(q.week)}</small>` : ''}</summary>` +
-        `<div class="al-qb">${AA.btn('Open', p)}${AA.keys([['Key', k]])}${AA.printBtn('Print', p)}<span class="al-qs">${esc(q.subtitle || '')}${q.questions ? ' · ' + plural(q.questions, 'question') : ''}</span></div></details>`; }).join('');
+        `<div class="al-qb">${AA.block3([['One form', p, k]])}<span class="al-qs">${esc(q.subtitle || '')}${q.questions ? ' · ' + plural(q.questions, 'question') : ''}</span></div></details>`; }).join('');
   }
 
   function gradeHtml(d, g, pace) {
@@ -73,13 +73,13 @@
       const shown = {};
       b.units.forEach(u => {
         if (b.exam && u.strand && !shown[u.strand]) { shown[u.strand] = 1; const f = AA.placement(d.T || {}, u.strand), nm = (ST.find(x => x[0] === u.strand) || [u.strand, u.strand])[1];
-          h += `<div class="al-row al-c-violet"><span class="al-wk"></span>${AA.chip('strand')}<span class="al-rt">Strand assessment: ${esc(nm)}</span><span class="al-rs">Start of the unit below · Form A or Form B</span>` +
-            `<span class="al-bs">${AA.btn('Form A', f.A)}${AA.keys([['Key A', f.AKey]])}${AA.btn('Form B', f.B)}${AA.keys([['Key B', f.BKey]])}</span></div>`; }
-        h += `<div class="al-row al-c-blue"><span class="al-wk">${u.week ? W2(u.week) : ''}</span>${AA.chip('unit')}<span class="al-rt">Unit: ${esc(u.name)}</span><span class="al-rs">Pre on the unit's first day · post on its last day${u.items ? ' · ' + plural(u.items, 'question') : ''}</span>` +
-          `<span class="al-bs">${AA.btn('Pre', rel(u.pre))}${AA.keys([['Pre key', rel(u.preKey)]])}${AA.btn('Post', rel(u.post))}${AA.keys([['Post key', rel(u.postKey)]])}</span></div>`;
+          h += `<div class="al-row al-c-violet"><span class="al-wk"></span><div class="al-main"><div class="al-head">${AA.chip('strand')}<span class="al-rt">Strand assessment: ${esc(nm)}</span><span class="al-rs">Start of the unit below · Form A or Form B</span></div>` +
+            `${AA.block3([['Form A', f.A, f.AKey], ['Form B', f.B, f.BKey]])}</div></div>`; }
+        h += `<div class="al-row al-c-blue"><span class="al-wk">${u.week ? W2(u.week) : ''}</span><div class="al-main"><div class="al-head">${AA.chip('unit')}<span class="al-rt">Unit: ${esc(u.name)}</span><span class="al-rs">Pre on the unit's first day · post on its last day${u.items ? ' · ' + plural(u.items, 'question') : ''}</span></div>` +
+          `${AA.block3([['Pre', rel(u.pre), rel(u.preKey)], ['Post', rel(u.post), rel(u.postKey)]])}</div></div>`;
       });
-      if (b.quizzes.length) h += `<div class="al-row al-c-teal"><span class="al-wk"></span>${AA.chip('quiz')}<span class="al-rt al-rq">Weekly quizzes</span><div class="al-qw">${quizChips(b.quizzes)}</div></div>`;
-      if (e && (e.pre || e.post)) h += `<div class="al-row al-c-red"><span class="al-wk">${esc(e.postWeek || '')}</span>${AA.chip('domain')}<span class="al-rt">Domain assessment</span><span class="al-rs">End of the domain · A for everyone, B to retake${b.items ? ' · ' + plural(b.items, 'question') : ''}</span><span class="al-bs">${AA.btn('Version A', e.pre)}${AA.keys([['Key A', e.preKey]])}${AA.btn('Version B', e.post)}${AA.keys([['Key B', e.postKey]])}</span></div>`;
+      if (b.quizzes.length) h += `<div class="al-row al-c-teal"><span class="al-wk"></span><div class="al-main"><div class="al-head">${AA.chip('quiz')}<span class="al-rt al-rq">Weekly quizzes</span><span class="al-rs">One each week · tap a week</span></div><div class="al-qw">${quizChips(b.quizzes)}</div></div></div>`;
+      if (e && (e.pre || e.post)) h += `<div class="al-row al-c-red"><span class="al-wk">${esc(e.postWeek || '')}</span><div class="al-main"><div class="al-head">${AA.chip('domain')}<span class="al-rt">Domain assessment: ${esc(b.name)}</span><span class="al-rs">End of the domain · Version A for everyone, Version B to retake${b.items ? ' · ' + plural(b.items, 'question') : ''}</span></div>${AA.block3([['Version A', e.pre, e.preKey], ['Version B', e.post, e.postKey]])}</div></div>`;
       h += '</section>';
     });
     return h;
@@ -89,17 +89,19 @@
     const AA = A(), T = d.T || {}, W = d.W || {}, s = ST.find(x => x[0] === slug) || [slug, slug, '#E5DED1', '#F1EDE4'];
     const f = AA.placement(T, slug);
     let h = AA.namesKey() + `<section class="al-blk al-place"><div class="al-bh"><span class="al-bt">Strand assessment</span><span class="al-bw">Once per strand, at the start · it shows which step each student starts on</span></div>` +
-      `<div class="al-row al-c-violet">${AA.chip('strand')}<span class="al-bs">${AA.btn('Form A', f.A)}${AA.keys([['Form A key', f.AKey]])}${AA.printBtn('Print', f.A)}<span class="al-gap"></span>${AA.btn('Form B', f.B)}${AA.keys([['Form B key', f.BKey]])}${AA.printBtn('Print', f.B)}</span></div></section>`;
+      `<div class="al-row al-c-violet"><span class="al-wk"></span><div class="al-main"><div class="al-head">${AA.chip('strand')}<span class="al-rt">Strand assessment: ${esc(s[1])}</span><span class="al-rs">Form A or Form B</span></div>${AA.block3([['Form A', f.A, f.AKey], ['Form B', f.B, f.BKey]])}</div></div></section>`;
     GR.forEach(([g]) => {
       const parts = AA.stepChecks(T, slug, g), pq = AA.pathQuizzes(W, slug, g);
       if (!parts.length && !pq.length) return;
       h += `<section class="al-blk"><div class="al-bh" style="background:${s[3]}"><span class="al-bt">${esc(gname(g))} step</span><span class="al-bw">Exit: 80% overall and every key skill</span></div>`;
+      // the three-part block on every assessment row (Tim, 19 Dec, 15c + 15d Design 3): the switch, then Paper | On the board | Key
+      const row = (cls, chip, title, sub, forms) => `<div class="al-row ${cls}"><span class="al-wk"></span><div class="al-main"><div class="al-head">${chip}<span class="al-rt al-rq">${title}</span>${sub ? `<span class="al-rs">${sub}</span>` : ''}</div>${AA.block3(forms)}</div></div>`;
       parts.forEach(p => { const nm = parts.length > 1 ? ' · ' + p.name : '';
-        h += `<div class="al-row al-c-green">${AA.chip('step')}<span class="al-rt al-rq">First day${esc(nm)}</span><span class="al-bs">${AA.btn('Before', p.before)}${AA.keys([['Key', p.beforeKey]])}${AA.printBtn('Print', p.before)}</span></div>`; });
-      if (pq.length) h += `<div class="al-row al-c-teal">${AA.chip('quiz', 'PATHWAY QUIZ')}<span class="al-rt al-rq">Review day</span><div class="al-qw">${quizChips(pq.map(q => ({ kind: 'pathway', title: q.title, subtitle: q.sub, questions: q.questions, files: { paper: q.paper, key: q.key } })))}</div></div>`;
+        h += row('al-c-green', AA.chip('step'), 'First day' + esc(nm), 'Step check: Before', [['Before', p.before, p.beforeKey]]); });
+      if (pq.length) h += `<div class="al-row al-c-teal"><span class="al-wk"></span><div class="al-main"><div class="al-head">${AA.chip('quiz', 'PATHWAY QUIZ')}<span class="al-rt al-rq">Review day</span><span class="al-rs">Tap a quiz</span></div><div class="al-qw">${quizChips(pq.map(q => ({ kind: 'pathway', title: q.title, subtitle: q.sub, questions: q.questions, files: { paper: q.paper, key: q.key } })))}</div></div></div>`;
       parts.forEach(p => { const nm = parts.length > 1 ? ' · ' + p.name : '';
-        h += `<div class="al-row al-c-green">${AA.chip('step')}<span class="al-rt al-rq">Last day${esc(nm)}</span><span class="al-bs">${AA.btn('After A', p.afterA)}${AA.keys([['Key', p.afterAKey]])}${AA.printBtn('Print', p.afterA)}` +
-          (p.afterB ? `<span class="al-gap"></span><span class="al-bnote">Missed skills only:</span>${AA.btn('After B', p.afterB)}${AA.keys([['Key', p.afterBKey]])}` : '') + '</span></div>'; });
+        h += row('al-c-green', AA.chip('step'), 'Last day' + esc(nm), p.afterB ? 'Step check: After A for everyone · After B for missed skills only' : 'Step check: After A',
+          [['After A', p.afterA, p.afterAKey], ['After B', p.afterB, p.afterBKey]]); });
       h += '</section>';
     });
     return h + trackerStrand(slug);

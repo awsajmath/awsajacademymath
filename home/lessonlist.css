@@ -498,3 +498,5 @@
 .ll-g{padding:0 9px}.ll-g-teach{padding-left:0}.ll-gb{gap:5px}
 .ll-g-help .ll-sup{gap:3px}.ll-g-help .ll-sup .ll-sc{width:27px}
 .ll-g-teach .ll-b{padding:0 11px;font-size:16px}
+/* assessment rows in the lesson list: the three-part Poster block on its own line under the name (Tim, 19 Dec, 15c + 15d) */
+.ll-tr .ab3{flex:1 1 100%;margin:0 0 6px}

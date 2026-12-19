@@ -307,6 +307,44 @@
   const namesKey = () => `<details class="an-key"><summary>? Assessment names</summary><div class="an-card"><h3>Assessment names</h3>` +
     Object.keys(NAMES).map(k => `<div class="an-kr">${chip(k)}<span><b>When:</b> ${esc(NAMES[k][2])} <b>Then:</b> ${esc(NAMES[k][3])}</span></div>`).join('') + '</div></details>';
 
+  /* ---------- the three-part "Poster block" button (Tim, 19 Dec, mockups 15c and 15d Design 3): one squared block with a thick
+     ink outline and a hard shadow, in three EQUAL parts: green PRINT Paper, black SHOW On the board, purple CHECK Key. A fixed
+     width Form switch (Form A | B, Pre | Post, Version A | B) sits before it, so the three parts line up on every row; a row
+     with one form leaves that space empty. Extras after the block: Print (no new tab) and Key on the board (key slides).
+     forms: [[label, paper, key], ...] (1 or 2; empty papers are dropped). Used by assess-lib.js (Assessments page) and
+     index.html (assessment rows in the grade page lesson list). */
+  const IC3 = {
+    paper: '<svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"><path d="M6 4l14 8-14 8z"/></svg>',
+    board: '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="1.5"/><path d="M12 16v4M8 20h8"/></svg>',
+    key: '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="7.5" cy="12" r="3.5"/><path d="M11 12h10M17 12v3M20 12v2"/></svg>'
+  };
+  function part3(kind, word, label, h, title) {
+    const inner = `<small>${esc(word)}</small><b>${IC3[kind]}${esc(label)}</b>`;
+    return h ? `<a class="ab3-p ab3-${kind}" href="${esc(url(h))}" target="_blank" rel="noreferrer" title="${esc(title)}" data-ab3-part="${kind}">${inner}</a>`
+      : `<span class="ab3-p ab3-${kind} ab3-off" aria-disabled="true" title="${esc(label)}: not ready yet" data-ab3-part="${kind}">${inner}</span>`;
+  }
+  function block3Inner(f) {
+    const sl = slidesHref(f[1]), ks = slidesHref(f[2]);
+    return `<span class="ab3-blk">${part3('paper', 'Print', 'Paper', f[1], 'The paper (PDF) to print for each student')}` +
+      `${part3('board', 'Show', 'On the board', sl, 'The questions on the board, one at a time, no answers')}${part3('key', 'Check', 'Key', f[2], 'The answer key (PDF)')}</span>` +
+      `<span class="ab3-x">${f[1] ? `<button type="button" class="ab3-xb" data-print-pdf="${esc(url(f[1]))}" title="Print the paper without leaving the page">Print</button>` : ''}` +
+      `${ks ? `<a class="ab3-xb ab3-ks" href="${esc(url(ks))}" target="_blank" rel="noreferrer" title="Go over the key one question at a time (Show answer, step by step)">Key on the board</a>` : ''}</span>`;
+  }
+  function block3(forms, attrs) {
+    forms = (forms || []).filter(f => f && f[1]);
+    if (!forms.length) return `<div class="ab3"${attrs || ''}><span class="ab3-sw"></span><span class="as-none">not built yet</span></div>`;
+    const sw = forms.length > 1 ? `<span class="ab3-sw" role="group" aria-label="Which form">${forms.map((f, i) => `<button type="button" class="ab3-f" data-ab3-i="${i}" aria-pressed="${i ? 'false' : 'true'}">${esc(f[0])}</button>`).join('')}</span>`
+      : `<span class="ab3-sw ab3-one"></span>`;
+    return `<div class="ab3" data-ab3-forms="${esc(JSON.stringify(forms))}"${attrs || ''}>${sw}<span class="ab3-in">${block3Inner(forms[0])}</span></div>`;
+  }
+  document.addEventListener('click', e => {
+    const b = e.target.closest && e.target.closest('.ab3-f'); if (!b) return;
+    const w = b.closest('.ab3'); let F = []; try { F = JSON.parse(w.dataset.ab3Forms || '[]'); } catch (er) { }
+    const f = F[+b.dataset.ab3I]; if (!f) return;
+    w.querySelectorAll('.ab3-f').forEach(x => x.setAttribute('aria-pressed', x === b ? 'true' : 'false'));
+    w.querySelector('.ab3-in').innerHTML = block3Inner(f);
+  });
+
   window.AwsajAssess = { load, weeklyQuiz, pathQuizzes, domainExam, placement, stepChecks, ccssOf, strandTest, unitIds, unitTests, rungTests, siteUnits, links, gname, WHEN,
-    pick, url, strip, NAMES, chip, namesKey, strandPanel, strandStep, prePostSteps, ccssBtn, keys, btn, ckBtn, slidesHref, printBtn, printPdf, formOf, formBtn, setPrefix: p => { PREFIX = p || ''; } };
+    pick, url, strip, NAMES, chip, namesKey, block3, strandPanel, strandStep, prePostSteps, ccssBtn, keys, btn, ckBtn, slidesHref, printBtn, printPdf, formOf, formBtn, setPrefix: p => { PREFIX = p || ''; } };
 })();
