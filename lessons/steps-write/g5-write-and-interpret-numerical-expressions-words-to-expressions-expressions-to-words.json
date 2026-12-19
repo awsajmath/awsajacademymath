@@ -29,5 +29,23 @@
    "81 ÷ 9 = 9."
   ],
   "answer": "81 ÷ 9 = 9."
+ },
+ "warm-2": {
+  "goal": "We find: 4,850 rounded to the nearest 100.",
+  "steps": [
+   "4,850 is between 4,800 and 4,900.",
+   "Mark halfway: 4,850.",
+   "4,850 is exactly halfway.",
+   "Halfway rounds up to 4,900.",
+   "So 4,850 rounds to 4,900."
+  ],
+  "why": "4,850 is exactly halfway between 4,800 and 4,900, and halfway rounds up.",
+  "say": [
+   "4,850 is between 4,800 and 4,900.",
+   "It is exactly halfway.",
+   "Halfway rounds up.",
+   "4,850 rounds to 4,900."
+  ],
+  "answer": "4,850 rounds to 4,900."
  }
 }

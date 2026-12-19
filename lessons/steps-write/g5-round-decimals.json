@@ -313,5 +313,22 @@
    "7 × 9 = 63."
   ],
   "answer": "7 × 9 = 63."
+ },
+ "ido-1": {
+  "goal": "We find: 5.47 rounded to the nearest tenth.",
+  "steps": [
+   "Count in tenths: 5.47 is between 5.4 and 5.5.",
+   "Mark halfway: 5.45.",
+   "5.47 is after halfway.",
+   "5.47 is nearer 5.5 than 5.4.",
+   "So 5.47 rounds to 5.5."
+  ],
+  "why": "5.47 is after halfway, 5.45, so it is nearer 5.5.",
+  "say": [
+   "5.47 is between 5.4 and 5.5.",
+   "It is after halfway.",
+   "5.47 rounds to 5.5."
+  ],
+  "answer": "5.47 rounds to 5.5."
  }
 }

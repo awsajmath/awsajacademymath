@@ -287,5 +287,38 @@
    "7 × 8 = 56."
   ],
   "answer": "A = 35, B = 21. 35 + 21 = 56. So 7 × 8 = 56."
+ },
+ "warm-1": {
+  "goal": "We find: 347 rounded to the nearest 100.",
+  "steps": [
+   "347 is between 300 and 400.",
+   "Mark halfway: 350.",
+   "347 is before halfway.",
+   "347 is nearer 300 than 400.",
+   "So 347 rounds to 300."
+  ],
+  "why": "347 is before halfway, 350, so it is nearer 300.",
+  "say": [
+   "347 is between 300 and 400.",
+   "It is before halfway.",
+   "347 rounds to 300."
+  ],
+  "answer": "347 rounds to 300."
+ },
+ "warm-2": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "Count in 5s from 12 to the long hand: 5, 10, 15.",
+   "The short hand is between 7 and 8. It has gone past 7. That is the hour.",
+   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
+   "So the time is 7:15."
+  ],
+  "why": "The long hand shows 15 minutes, and the short hand has gone past 7.",
+  "say": [
+   "Count in 5s to the long hand.",
+   "The short hand is past 7.",
+   "It is 7:15."
+  ],
+  "answer": "The time is 7:15 (quarter past 7)."
  }
 }

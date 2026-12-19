@@ -14,5 +14,288 @@
    "10 − 4 = 6."
   ],
   "answer": "10 − 4 = 6."
+ },
+ "warm-1": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "The long hand points to 6. It has gone half way round: half past.",
+   "The short hand is halfway between 7 and 8. It has gone past 7.",
+   "So the time is half past 7."
+  ],
+  "why": "Half way round is 30 minutes, so it is 30 minutes past 7.",
+  "say": [
+   "The long hand is on 6.",
+   "That means half past.",
+   "It is half past 7."
+  ],
+  "answer": "The time is half past 7."
+ },
+ "warm-3": {
+  "goal": "We find: where the hands go for half past 4.",
+  "steps": [
+   "Half past: the long hand goes half way round from 12.",
+   "The short hand moves half way to the next number.",
+   "So draw both hands: the long hand points to 6, and the short hand is halfway between 4 and 5."
+  ],
+  "why": "Half past is 30 minutes. The short hand is half way from 4 to 5.",
+  "say": [
+   "The long hand shows the minutes.",
+   "The short hand shows the hour.",
+   "Draw half past 4."
+  ],
+  "answer": "The long hand points to 6. The short hand is halfway between 4 and 5."
+ },
+ "pre-0": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "Count in 5s from 12 to the long hand: 5, 10, 15, 20.",
+   "The short hand is between 2 and 3. It has gone past 2. That is the hour.",
+   "So the time is 20 minutes past 2."
+  ],
+  "why": "The long hand shows 20 minutes, and the short hand has gone past 2.",
+  "say": [
+   "Count in 5s to the long hand.",
+   "The short hand is past 2.",
+   "It is 20 minutes past 2."
+  ],
+  "answer": "The time is 20 minutes past 2."
+ },
+ "pre-1": {
+  "goal": "We find: where the minute hand is at quarter to.",
+  "steps": [
+   "Quarter to: the minute hand has a quarter of the way to go to 12.",
+   "Count back in 5s from 12: 5, 10, 15. Stop there.",
+   "So the minute hand points to 9."
+  ],
+  "why": "From 9 to 12 is 15 minutes: a quarter of the way round.",
+  "say": [
+   "A quarter of the way to go.",
+   "Count back 15 minutes.",
+   "The minute hand is on 9."
+  ],
+  "answer": "At quarter to, the minute hand points to 9."
+ },
+ "ido-0": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "The long hand is on the left: the “to” side.",
+   "Count back in 5s from 12 to the long hand: 5, 10, 15, 20.",
+   "The short hand has gone past 6. It is going to 7. That is the hour.",
+   "So the time is 20 minutes to 7."
+  ],
+  "why": "The long hand is 20 minutes before 12, and the short hand is going to 7. Check: 40 + 20 = 60.",
+  "say": [
+   "Long hand on the “to” side.",
+   "Count back from 12.",
+   "It is 20 minutes to 7."
+  ],
+  "answer": "The time is 20 minutes to 7."
+ },
+ "ido-1": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "The long hand is on the left: the “to” side.",
+   "Count back in 5s from 12 to the long hand: 5, 10.",
+   "The short hand is nearly at 5. That is the hour it is going to.",
+   "So the time is 10 minutes to 5."
+  ],
+  "why": "The long hand is 10 minutes before 12, and the short hand is going to 5. Check: 50 + 10 = 60.",
+  "say": [
+   "Long hand on the “to” side.",
+   "Count back from 12.",
+   "It is 10 minutes to 5."
+  ],
+  "answer": "The time is 10 minutes to 5."
+ },
+ "ido-2": {
+  "goal": "We find: where the hands go for quarter to 3.",
+  "steps": [
+   "Quarter to: the long hand stops a quarter of the way before 12.",
+   "It is not 3 o’clock yet. The short hand is not there yet.",
+   "So draw both hands: the long hand points to 9, and the short hand is nearly at 3."
+  ],
+  "why": "Quarter to is 15 minutes before 3 o’clock.",
+  "say": [
+   "The long hand shows the minutes.",
+   "The short hand shows the hour.",
+   "Draw quarter to 3."
+  ],
+  "answer": "The long hand points to 9. The short hand is nearly at 3."
+ },
+ "wedo-0": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "The long hand is on the left: the “to” side.",
+   "Count back in 5s from 12 to the long hand: 5, 10, 15, 20, 25.",
+   "The short hand has gone past 8. It is going to 9. That is the hour.",
+   "So the time is 25 minutes to 9."
+  ],
+  "why": "The long hand is 25 minutes before 12, and the short hand is going to 9. Check: 35 + 25 = 60.",
+  "say": [
+   "Long hand on the “to” side.",
+   "Count back from 12.",
+   "It is 25 minutes to 9."
+  ],
+  "answer": "The time is 25 minutes to 9."
+ },
+ "wedo-1": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "The long hand is on the left: the “to” side.",
+   "Count back in 5s from 12 to the long hand: 5.",
+   "The short hand is nearly at 11. That is the hour it is going to.",
+   "So the time is 5 minutes to 11."
+  ],
+  "why": "The long hand is 5 minutes before 12, and the short hand is going to 11. Check: 55 + 5 = 60.",
+  "say": [
+   "Long hand on the “to” side.",
+   "Count back from 12.",
+   "It is 5 minutes to 11."
+  ],
+  "answer": "The time is 5 minutes to 11."
+ },
+ "wedo-2": {
+  "goal": "We decide: which time the clock shows.",
+  "steps": [
+   "The long hand points to 9. It has a quarter of the way to go to 12: quarter to.",
+   "The short hand is nearly at 2. That is the hour it is going to.",
+   "a) quarter past 1: no. The long hand is not on 3.",
+   "b) quarter to 1: no. The short hand is going to 2, not 1.",
+   "c) quarter to 2: yes.",
+   "So circle c) quarter to 2."
+  ],
+  "why": "A quarter of the way to go is 15 minutes, so it is 15 minutes to 2. Check: 45 + 15 = 60.",
+  "say": [
+   "The long hand is on 9.",
+   "That means quarter to.",
+   "It is quarter to 2."
+  ],
+  "answer": "The time is quarter to 2. Circle c) quarter to 2."
+ },
+ "youdo-0": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "The long hand is on the left: the “to” side.",
+   "Count back in 5s from 12 to the long hand: 5, 10.",
+   "The short hand is nearly at 4. That is the hour it is going to.",
+   "So the time is 10 minutes to 4."
+  ],
+  "why": "The long hand is 10 minutes before 12, and the short hand is going to 4. Check: 50 + 10 = 60.",
+  "say": [
+   "Long hand on the “to” side.",
+   "Count back from 12.",
+   "It is 10 minutes to 4."
+  ],
+  "answer": "The time is 10 minutes to 4."
+ },
+ "youdo-1": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "The long hand points to 9. It has a quarter of the way to go to 12: quarter to.",
+   "The short hand is nearly at 12. That is the hour it is going to.",
+   "So the time is quarter to 12."
+  ],
+  "why": "A quarter of the way to go is 15 minutes, so it is 15 minutes to 12. Check: 45 + 15 = 60.",
+  "say": [
+   "The long hand is on 9.",
+   "That means quarter to.",
+   "It is quarter to 12."
+  ],
+  "answer": "The time is quarter to 12."
+ },
+ "youdo-2": {
+  "goal": "We find: where the hands go for 7 o’clock.",
+  "steps": [
+   "O’clock: the long hand goes all the way round, back to the top.",
+   "The short hand points to the hour.",
+   "So draw both hands: the long hand points to 12, and the short hand points to 7."
+  ],
+  "why": "At o’clock the long hand is on 12 and the short hand is on the hour.",
+  "say": [
+   "The long hand shows the minutes.",
+   "The short hand shows the hour.",
+   "Draw 7 o’clock."
+  ],
+  "answer": "The long hand points to 12. The short hand points to 7."
+ },
+ "youdo-3": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "The long hand is on the left: the “to” side.",
+   "Count back in 5s from 12 to the long hand: 5, 10, 15, 20.",
+   "The short hand has gone past 9. It is going to 10. That is the hour.",
+   "So the time is 20 minutes to 10."
+  ],
+  "why": "The long hand is 20 minutes before 12, and the short hand is going to 10. Check: 40 + 20 = 60.",
+  "say": [
+   "Long hand on the “to” side.",
+   "Count back from 12.",
+   "It is 20 minutes to 10."
+  ],
+  "answer": "The time is 20 minutes to 10."
+ },
+ "exit-0": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "The long hand is on the left: the “to” side.",
+   "Count back in 5s from 12 to the long hand: 5, 10.",
+   "The short hand is nearly at 8. That is the hour it is going to.",
+   "So the time is 10 minutes to 8."
+  ],
+  "why": "The long hand is 10 minutes before 12, and the short hand is going to 8. Check: 50 + 10 = 60.",
+  "say": [
+   "Long hand on the “to” side.",
+   "Count back from 12.",
+   "It is 10 minutes to 8."
+  ],
+  "answer": "The time is 10 minutes to 8.",
+  "note": "Exit key is empty on the card; the time 7:50 is read from the card’s clock."
+ },
+ "youdo-4": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "The long hand is on the left: the “to” side.",
+   "Count back in 5s from 12 to the long hand: 5, 10, 15, 20, 25.",
+   "The short hand has gone past 2. It is going to 3. That is the hour.",
+   "So the time is 25 minutes to 3."
+  ],
+  "why": "The long hand is 25 minutes before 12, and the short hand is going to 3. Check: 35 + 25 = 60.",
+  "say": [
+   "Long hand on the “to” side.",
+   "Count back from 12.",
+   "It is 25 minutes to 3."
+  ],
+  "answer": "The time is 25 minutes to 3."
+ },
+ "youdo-5": {
+  "goal": "We find: where the hands go for 10 minutes to 6.",
+  "steps": [
+   "The “to” side is the left side.",
+   "Count back in 5s from 12: 5, 10. Stop there.",
+   "It is not 6 o’clock yet. The short hand is not there yet.",
+   "So draw both hands: the long hand points to 10, and the short hand is nearly at 6."
+  ],
+  "why": "10 minutes to 6 is 10 minutes before 6 o’clock. Check: 50 + 10 = 60.",
+  "say": [
+   "The long hand shows the minutes.",
+   "The short hand shows the hour.",
+   "Draw 10 minutes to 6."
+  ],
+  "answer": "The long hand points to 10. The short hand is nearly at 6."
+ },
+ "exit-1": {
+  "goal": "We find: where the hands go for quarter to 5.",
+  "steps": [
+   "Quarter to: the long hand stops a quarter of the way before 12.",
+   "It is not 5 o’clock yet. The short hand is not there yet.",
+   "So draw both hands: the long hand points to 9, and the short hand is nearly at 5."
+  ],
+  "why": "Quarter to is 15 minutes before 5 o’clock.",
+  "say": [
+   "The long hand shows the minutes.",
+   "The short hand shows the hour.",
+   "Draw quarter to 5."
+  ],
+  "answer": "The long hand points to 9. The short hand is nearly at 5."
  }
 }

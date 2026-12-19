@@ -364,5 +364,21 @@
    "8 × 6 = 48."
   ],
   "answer": "8 × 6 = 48."
+ },
+ "warm-1": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "Count in 5s from 12 to the long hand: 5, 10, 15.",
+   "The short hand is between 7 and 8. It has gone past 7. That is the hour.",
+   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
+   "So the time is 7:15."
+  ],
+  "why": "The long hand shows 15 minutes, and the short hand has gone past 7.",
+  "say": [
+   "Count in 5s to the long hand.",
+   "The short hand is past 7.",
+   "It is 7:15."
+  ],
+  "answer": "The time is 7:15 (quarter past 7)."
  }
 }

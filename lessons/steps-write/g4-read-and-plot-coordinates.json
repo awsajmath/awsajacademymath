@@ -12,5 +12,22 @@
    "8 × 7 = 56."
   ],
   "answer": "8 × 7 = 56."
+ },
+ "warm-3": {
+  "goal": "We find: 567 rounded to the nearest 100.",
+  "steps": [
+   "567 is between 500 and 600.",
+   "Mark halfway: 550.",
+   "567 is after halfway.",
+   "567 is nearer 600 than 500.",
+   "So 567 rounds to 600."
+  ],
+  "why": "567 is after halfway, 550, so it is nearer 600.",
+  "say": [
+   "567 is between 500 and 600.",
+   "It is after halfway.",
+   "567 rounds to 600."
+  ],
+  "answer": "567 rounds to 600."
  }
 }

@@ -28,5 +28,22 @@
    "6 × 9 = 54."
   ],
   "answer": "6 × 9 = 54."
+ },
+ "warm-3": {
+  "goal": "We find: 3,684 rounded to the nearest hundred.",
+  "steps": [
+   "3,684 is between 3,600 and 3,700.",
+   "Mark halfway: 3,650.",
+   "3,684 is after halfway.",
+   "3,684 is nearer 3,700 than 3,600.",
+   "So 3,684 rounds to 3,700."
+  ],
+  "why": "3,684 is after halfway, 3,650, so it is nearer 3,700.",
+  "say": [
+   "3,684 is between 3,600 and 3,700.",
+   "It is after halfway.",
+   "3,684 rounds to 3,700."
+  ],
+  "answer": "3,684 rounds to 3,700."
  }
 }

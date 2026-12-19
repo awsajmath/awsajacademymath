@@ -44,5 +44,22 @@
    "63 ÷ 7 = 9."
   ],
   "answer": "63 ÷ 7 = 9."
+ },
+ "warm-2": {
+  "goal": "We find: 367 rounded to the nearest 10.",
+  "steps": [
+   "367 is between 360 and 370.",
+   "Mark halfway: 365.",
+   "367 is after halfway.",
+   "367 is nearer 370 than 360.",
+   "So 367 rounds to 370."
+  ],
+  "why": "367 is after halfway, 365, so it is nearer 370.",
+  "say": [
+   "367 is between 360 and 370.",
+   "It is after halfway.",
+   "367 rounds to 370."
+  ],
+  "answer": "367 rounds to 370."
  }
 }

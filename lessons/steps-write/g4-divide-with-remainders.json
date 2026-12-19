@@ -239,5 +239,22 @@
    "63 ÷ 7 = 9."
   ],
   "answer": "63 ÷ 7 = 9."
+ },
+ "warm-2": {
+  "goal": "We find: 785 rounded to the nearest 100.",
+  "steps": [
+   "785 is between 700 and 800.",
+   "Mark halfway: 750.",
+   "785 is after halfway.",
+   "785 is nearer 800 than 700.",
+   "So 785 rounds to 800."
+  ],
+  "why": "785 is after halfway, 750, so it is nearer 800.",
+  "say": [
+   "785 is between 700 and 800.",
+   "It is after halfway.",
+   "785 rounds to 800."
+  ],
+  "answer": "785 rounds to 800."
  }
 }

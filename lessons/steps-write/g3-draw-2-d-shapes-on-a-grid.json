@@ -117,5 +117,22 @@
    "8 × 4 = 32."
   ],
   "answer": "8 × 4 = 32."
+ },
+ "warm-3": {
+  "goal": "We find: 260 rounded to the nearest 100.",
+  "steps": [
+   "260 is between 200 and 300.",
+   "Mark halfway: 250.",
+   "260 is after halfway.",
+   "260 is nearer 300 than 200.",
+   "So 260 rounds to 300."
+  ],
+  "why": "260 is after halfway, 250, so it is nearer 300.",
+  "say": [
+   "260 is between 200 and 300.",
+   "It is after halfway.",
+   "260 rounds to 300."
+  ],
+  "answer": "260 rounds to 300."
  }
 }

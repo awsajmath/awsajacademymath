@@ -122,5 +122,22 @@
    "c = QR 70."
   ],
   "answer": "5 × 10 = 50. c = QR 70."
+ },
+ "warm-1": {
+  "goal": "We find: 6,482 rounded to the nearest 100.",
+  "steps": [
+   "6,482 is between 6,400 and 6,500.",
+   "Mark halfway: 6,450.",
+   "6,482 is after halfway.",
+   "6,482 is nearer 6,500 than 6,400.",
+   "So 6,482 rounds to 6,500."
+  ],
+  "why": "6,482 is after halfway, 6,450, so it is nearer 6,500.",
+  "say": [
+   "6,482 is between 6,400 and 6,500.",
+   "It is after halfway.",
+   "6,482 rounds to 6,500."
+  ],
+  "answer": "6,482 rounds to 6,500."
  }
 }

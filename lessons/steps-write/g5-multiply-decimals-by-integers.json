@@ -248,5 +248,22 @@
    "Amir is not correct."
   ],
   "answer": "No. 3.4 × 4 = 13.6."
+ },
+ "warm-1": {
+  "goal": "We find: 3,762 rounded to the nearest 100.",
+  "steps": [
+   "3,762 is between 3,700 and 3,800.",
+   "Mark halfway: 3,750.",
+   "3,762 is after halfway.",
+   "3,762 is nearer 3,800 than 3,700.",
+   "So 3,762 rounds to 3,800."
+  ],
+  "why": "3,762 is after halfway, 3,750, so it is nearer 3,800.",
+  "say": [
+   "3,762 is between 3,700 and 3,800.",
+   "It is after halfway.",
+   "3,762 rounds to 3,800."
+  ],
+  "answer": "3,762 rounds to 3,800."
  }
 }

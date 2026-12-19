@@ -270,5 +270,22 @@
    "9 × 6 = 54."
   ],
   "answer": "9 × 6 = 54."
+ },
+ "warm-2": {
+  "goal": "We find: 6,451,309 rounded to the nearest 10,000.",
+  "steps": [
+   "6,451,309 is between 6,450,000 and 6,460,000.",
+   "Mark halfway: 6,455,000.",
+   "6,451,309 is before halfway.",
+   "6,451,309 is nearer 6,450,000 than 6,460,000.",
+   "So 6,451,309 rounds to 6,450,000."
+  ],
+  "why": "6,451,309 is before halfway, 6,455,000, so it is nearer 6,450,000.",
+  "say": [
+   "6,451,309 is between 6,450,000 and 6,460,000.",
+   "It is before halfway.",
+   "6,451,309 rounds to 6,450,000."
+  ],
+  "answer": "6,451,309 rounds to 6,450,000."
  }
 }

@@ -313,5 +313,21 @@
    "15 ÷ 3 = 5."
   ],
   "answer": "15 ÷ 3 = 5."
+ },
+ "warm-1": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "Count in 5s from 12 to the long hand: 5, 10, 15.",
+   "The short hand is between 8 and 9. It has gone past 8. That is the hour.",
+   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
+   "So the time is 8:15."
+  ],
+  "why": "The long hand shows 15 minutes, and the short hand has gone past 8.",
+  "say": [
+   "Count in 5s to the long hand.",
+   "The short hand is past 8.",
+   "It is 8:15."
+  ],
+  "answer": "The time is 8:15 (quarter past 8)."
  }
 }

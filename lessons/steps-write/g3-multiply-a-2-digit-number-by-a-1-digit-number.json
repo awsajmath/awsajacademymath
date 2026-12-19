@@ -59,5 +59,22 @@
    "4 × 6 = 24."
   ],
   "answer": "4 × 6 = 24."
+ },
+ "warm-1": {
+  "goal": "We find: 462 rounded to the nearest 100.",
+  "steps": [
+   "462 is between 400 and 500.",
+   "Mark halfway: 450.",
+   "462 is after halfway.",
+   "462 is nearer 500 than 400.",
+   "So 462 rounds to 500."
+  ],
+  "why": "462 is after halfway, 450, so it is nearer 500.",
+  "say": [
+   "462 is between 400 and 500.",
+   "It is after halfway.",
+   "462 rounds to 500."
+  ],
+  "answer": "462 rounds to 500."
  }
 }

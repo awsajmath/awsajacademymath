@@ -324,5 +324,39 @@
    "7 × 8 = 56."
   ],
   "answer": "7 × 8 = 56."
+ },
+ "youdo-2": {
+  "goal": "We find: 4,630 rounded to the nearest 1,000.",
+  "steps": [
+   "4,630 is between 4,000 and 5,000.",
+   "Mark halfway: 4,500.",
+   "4,630 is after halfway.",
+   "4,630 is nearer 5,000 than 4,000.",
+   "So 4,630 rounds to 5,000."
+  ],
+  "why": "4,630 is after halfway, 4,500, so it is nearer 5,000.",
+  "say": [
+   "4,630 is between 4,000 and 5,000.",
+   "It is after halfway.",
+   "4,630 rounds to 5,000."
+  ],
+  "answer": "4,630 rounds to 5,000."
+ },
+ "ido-1": {
+  "goal": "We find: 2,755 rounded to the nearest 10, 100 and 1,000.",
+  "steps": [
+   "Nearest 10: 2,755 is halfway between 2,750 and 2,760. Halfway rounds up to 2,760.",
+   "Nearest 100: 2,755 is between 2,700 and 2,800, after 2,750. It is nearer 2,800.",
+   "Nearest 1,000: 2,755 is between 2,000 and 3,000, after 2,500. It is nearer 3,000.",
+   "So 2,755 rounds to 2,760 (nearest 10), 2,800 (nearest 100) and 3,000 (nearest 1,000)."
+  ],
+  "why": "2,755 is exactly halfway for the nearest 10, so it rounds up; it is after halfway for the nearest 100 and 1,000.",
+  "say": [
+   "Find the numbers before and after.",
+   "Mark halfway.",
+   "Go to the nearer one.",
+   "Halfway rounds up."
+  ],
+  "answer": "2,755 rounds to 2,760 (nearest 10), 2,800 (nearest 100) and 3,000 (nearest 1,000)."
  }
 }

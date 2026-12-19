@@ -154,5 +154,22 @@
    "2,000 ÷ 10 = 200."
   ],
   "answer": "2,000 ÷ 10 = 200."
+ },
+ "warm-1": {
+  "goal": "We find: 46,382 rounded to the nearest 1,000.",
+  "steps": [
+   "46,382 is between 46,000 and 47,000.",
+   "Mark halfway: 46,500.",
+   "46,382 is before halfway.",
+   "46,382 is nearer 46,000 than 47,000.",
+   "So 46,382 rounds to 46,000."
+  ],
+  "why": "46,382 is before halfway, 46,500, so it is nearer 46,000.",
+  "say": [
+   "46,382 is between 46,000 and 47,000.",
+   "It is before halfway.",
+   "46,382 rounds to 46,000."
+  ],
+  "answer": "46,382 rounds to 46,000."
  }
 }

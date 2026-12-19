@@ -296,5 +296,22 @@
    "3 × 4 = 12."
   ],
   "answer": "There are 12 combinations."
+ },
+ "warm-1": {
+  "goal": "We decide: which time the clock shows.",
+  "steps": [
+   "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25.",
+   "The short hand is between 2 and 3. It has gone past 2. That is the hour.",
+   "2:25: yes.",
+   "5:10: no. At 5:10 the long hand points to 2.",
+   "So circle 2:25."
+  ],
+  "why": "The long hand shows 25 minutes, and the short hand has gone past 2.",
+  "say": [
+   "Count in 5s to the long hand.",
+   "The short hand is past 2.",
+   "It is 2:25."
+  ],
+  "answer": "The time is 2:25. Circle 2:25."
  }
 }

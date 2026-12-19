@@ -292,5 +292,38 @@
    "9 × 6 = 54."
   ],
   "answer": "9 × 6 = 54."
+ },
+ "warm-2": {
+  "goal": "We find: 68 rounded to the nearest 10.",
+  "steps": [
+   "68 is between 60 and 70.",
+   "Mark halfway: 65.",
+   "68 is after halfway.",
+   "68 is nearer 70 than 60.",
+   "So 68 rounds to 70."
+  ],
+  "why": "68 is after halfway, 65, so it is nearer 70.",
+  "say": [
+   "68 is between 60 and 70.",
+   "It is after halfway.",
+   "68 rounds to 70."
+  ],
+  "answer": "68 rounds to 70."
+ },
+ "warm-1": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35, 40, 45.",
+   "The short hand is between 7 and 8. It has gone past 7. That is the hour.",
+   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
+   "So the time is 7:45."
+  ],
+  "why": "The long hand shows 45 minutes, and the short hand has gone past 7.",
+  "say": [
+   "Count in 5s to the long hand.",
+   "The short hand is past 7.",
+   "It is 7:45."
+  ],
+  "answer": "The time is 7:45."
  }
 }

@@ -13,5 +13,22 @@
    "3 km = 3,000 m."
   ],
   "answer": "3 km = 3,000 m."
+ },
+ "warm-3": {
+  "goal": "We find: 734 rounded to the nearest 10.",
+  "steps": [
+   "734 is between 730 and 740.",
+   "Mark halfway: 735.",
+   "734 is before halfway.",
+   "734 is nearer 730 than 740.",
+   "So 734 rounds to 730."
+  ],
+  "why": "734 is before halfway, 735, so it is nearer 730.",
+  "say": [
+   "734 is between 730 and 740.",
+   "It is before halfway.",
+   "734 rounds to 730."
+  ],
+  "answer": "734 rounds to 730."
  }
 }

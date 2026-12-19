@@ -135,5 +135,22 @@
    "20 is 5 times 4."
   ],
   "answer": "20 ÷ 4 = 5. 20 is 5 times as many as 4."
+ },
+ "warm-1": {
+  "goal": "We find: 362 rounded to the nearest 10.",
+  "steps": [
+   "362 is between 360 and 370.",
+   "Mark halfway: 365.",
+   "362 is before halfway.",
+   "362 is nearer 360 than 370.",
+   "So 362 rounds to 360."
+  ],
+  "why": "362 is before halfway, 365, so it is nearer 360.",
+  "say": [
+   "362 is between 360 and 370.",
+   "It is before halfway.",
+   "362 rounds to 360."
+  ],
+  "answer": "362 rounds to 360."
  }
 }
