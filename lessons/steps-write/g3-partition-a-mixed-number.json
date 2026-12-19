@@ -61,5 +61,38 @@
    "It is 7:45."
   ],
   "answer": "The time is 7:45."
+ },
+ "warm-2": {
+  "goal": "We find: 456 + 238.",
+  "steps": [
+   "Write 456 and 238 in columns, ones under ones.",
+   "Ones: 6 + 8 = 14. Exchange 10 ones for 1 ten. Write 4.",
+   "Tens: 5 + 3 + the exchanged 1 = 9.",
+   "So hundreds: 4 + 2 = 6. 456 + 238 = 694."
+  ],
+  "why": "10 in one column makes 1 in the next column, so we exchange.",
+  "say": [
+   "Ones under ones.",
+   "10 or more? I exchange.",
+   "1 exchange.",
+   "456 + 238 = 694."
+  ],
+  "answer": "456 + 238 = 694."
+ },
+ "exit-0": {
+  "goal": "We find: the whole number and the fraction in 4 2/3.",
+  "steps": [
+   "The 4 full bars make the whole number: 4.",
+   "The part bar has 2 of 3 parts shaded: 2/3.",
+   "So 4 2/3 = 4 + 2/3."
+  ],
+  "why": "A mixed number is wholes and a fraction put together.",
+  "say": [
+   "The whole number is 4.",
+   "The fraction is 2/3.",
+   "4 2/3 = 4 + 2/3."
+  ],
+  "answer": "Whole number 4, fraction 2/3: 4 2/3 = 4 + 2/3.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
  }
 }

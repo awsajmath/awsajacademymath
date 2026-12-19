@@ -58,5 +58,21 @@
    "12 and 8 make 20."
   ],
   "answer": "The other part is 8."
+ },
+ "warm-2": {
+  "goal": "We decide: is 17 odd or even.",
+  "steps": [
+   "Put 17 dots in pairs.",
+   "Count the pairs: 8 pairs.",
+   "1 dot is left over.",
+   "So 17 is odd."
+  ],
+  "why": "1 dot has no partner, so the number is odd.",
+  "say": [
+   "I make pairs.",
+   "1 dot is left over.",
+   "17 is odd."
+  ],
+  "answer": "17 is odd."
  }
 }

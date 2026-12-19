@@ -75,5 +75,219 @@
    "It is 7:30."
   ],
   "answer": "The time is 7:30 (half past 7)."
+ },
+ "exit-0": {
+  "goal": "We find: how many combinations.",
+  "steps": [
+   "Draw a table: 3 hats down the side, 2 scarves across the top.",
+   "Each box is 1 way. Each row has 2 ways.",
+   "Count in 2s, row by row: 2, 4, 6.",
+   "So 3 × 2 = 6. There are 6 combinations."
+  ],
+  "why": "For every hat, there are 2 scarves, so we multiply.",
+  "say": [
+   "For every hat, 2 scarves.",
+   "Multiply is equal groups.",
+   "3 × 2 = 6 combinations."
+  ],
+  "answer": "3 × 2 = 6 combinations",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-1": {
+  "goal": "We find: how many ways.",
+  "steps": [
+   "For every hat, there are 3 scarves.",
+   "Draw a table: 4 hats down the side, 3 scarves across the top.",
+   "Each box is 1 way. Each row has 3 ways.",
+   "Count in 3s, row by row: 3, 6, 9, 12.",
+   "So 4 × 3 = 12. There are 12 ways."
+  ],
+  "why": "For every hat, there are 3 scarves, so we multiply.",
+  "say": [
+   "For every hat, 3 scarves.",
+   "Multiply is equal groups.",
+   "4 × 3 = 12 ways."
+  ],
+  "answer": "For every hat, there are 3 scarves. 4 × 3 = 12 ways."
+ },
+ "wedo-0": {
+  "goal": "We find: how many ways.",
+  "steps": [
+   "For every fruit, there are 2 drinks.",
+   "Draw a table: 4 fruits down the side, 2 drinks across the top.",
+   "Each box is 1 way. Each row has 2 ways.",
+   "Count in 2s, row by row: 2, 4, 6, 8.",
+   "So 4 × 2 = 8. There are 8 ways."
+  ],
+  "why": "For every fruit, there are 2 drinks, so we multiply.",
+  "say": [
+   "For every fruit, 2 drinks.",
+   "Multiply is equal groups.",
+   "4 × 2 = 8 ways."
+  ],
+  "answer": "For every fruit, there are 2 drinks. 4 × 2 = 8 ways."
+ },
+ "wedo-1": {
+  "goal": "We find: how many outfits.",
+  "steps": [
+   "Draw a table: 3 shirts down the side, 2 shorts across the top.",
+   "Each box is 1 way. Each row has 2 ways.",
+   "Count in 2s, row by row: 2, 4, 6.",
+   "So 3 × 2 = 6. There are 6 outfits."
+  ],
+  "why": "For every shirt, there are 2 shorts, so we multiply.",
+  "say": [
+   "For every shirt, 2 shorts.",
+   "Multiply is equal groups.",
+   "3 × 2 = 6 outfits."
+  ],
+  "answer": "3 × 2 = 6 outfits"
+ },
+ "youdo-0": {
+  "goal": "We find: how many ways.",
+  "steps": [
+   "Draw a table: 2 hats down the side, 2 scarves across the top.",
+   "Each box is 1 way. Each row has 2 ways.",
+   "Count in 2s, row by row: 2, 4.",
+   "So 2 × 2 = 4. There are 4 ways."
+  ],
+  "why": "For every hat, there are 2 scarves, so we multiply.",
+  "say": [
+   "For every hat, 2 scarves.",
+   "Multiply is equal groups.",
+   "2 × 2 = 4 ways."
+  ],
+  "answer": "2 × 2 = 4 ways"
+ },
+ "youdo-1": {
+  "goal": "We find: how many ways.",
+  "steps": [
+   "Draw a table: 3 fruits down the side, 2 drinks across the top.",
+   "Each box is 1 way. Each row has 2 ways.",
+   "Count in 2s, row by row: 2, 4, 6.",
+   "So 3 × 2 = 6. There are 6 ways."
+  ],
+  "why": "For every fruit, there are 2 drinks, so we multiply.",
+  "say": [
+   "For every fruit, 2 drinks.",
+   "Multiply is equal groups.",
+   "3 × 2 = 6 ways."
+  ],
+  "answer": "3 × 2 = 6 ways"
+ },
+ "youdo-3": {
+  "goal": "We find: how many outfits.",
+  "steps": [
+   "Draw a table: 4 shirts down the side, 2 shorts across the top.",
+   "Each box is 1 way. Each row has 2 ways.",
+   "Count in 2s, row by row: 2, 4, 6, 8.",
+   "So 4 × 2 = 8. There are 8 outfits."
+  ],
+  "why": "For every shirt, there are 2 shorts, so we multiply.",
+  "say": [
+   "For every shirt, 2 shorts.",
+   "Multiply is equal groups.",
+   "4 × 2 = 8 outfits."
+  ],
+  "answer": "4 × 2 = 8 outfits"
+ },
+ "youdo-4": {
+  "goal": "We find: how many ways.",
+  "steps": [
+   "Draw a table: 5 sandwiches down the side, 3 juices across the top.",
+   "Each box is 1 way. Each row has 3 ways.",
+   "Count in 3s, row by row: 3, 6, 9, 12, 15.",
+   "So 5 × 3 = 15. There are 15 ways."
+  ],
+  "why": "For every sandwich, there are 3 juices, so we multiply.",
+  "say": [
+   "For every sandwich, 3 juices.",
+   "Multiply is equal groups.",
+   "5 × 3 = 15 ways."
+  ],
+  "answer": "5 × 3 = 15 ways"
+ },
+ "ido-2": {
+  "goal": "We find: how many sauces.",
+  "steps": [
+   "There are 24 ways in all.",
+   "Each one of the sauces gives 8 ways.",
+   "Count up in 8s to 24: 8, 16, 24.",
+   "That is 3 jumps.",
+   "So 8 × 3 = 24. There are 3 sauces."
+  ],
+  "why": "Each one of the sauces makes 8 ways, so the jumps of 8 count the sauces.",
+  "say": [
+   "8 times what is 24?",
+   "8, 16, 24.",
+   "There are 3 sauces."
+  ],
+  "answer": "3 sauces (8 × 3 = 24)"
+ },
+ "wedo-3": {
+  "goal": "We find: how many fillings.",
+  "steps": [
+   "There are 10 ways in all.",
+   "Each one of the fillings gives 2 ways.",
+   "Count up in 2s to 10: 2, 4, 6, 8, 10.",
+   "That is 5 jumps.",
+   "So 2 × 5 = 10. There are 5 fillings."
+  ],
+  "why": "Each one of the fillings makes 2 ways, so the jumps of 2 count the fillings.",
+  "say": [
+   "2 times what is 10?",
+   "2, 4, 6, 8, 10.",
+   "There are 5 fillings."
+  ],
+  "answer": "5 fillings (2 × 5 = 10)"
+ },
+ "youdo-5": {
+  "goal": "We find: how many scarves.",
+  "steps": [
+   "There are 12 ways in all.",
+   "Each one of the scarves gives 3 ways.",
+   "Count up in 3s to 12: 3, 6, 9, 12.",
+   "That is 4 jumps.",
+   "So 3 × 4 = 12. There are 4 scarves."
+  ],
+  "why": "Each one of the scarves makes 3 ways, so the jumps of 3 count the scarves.",
+  "say": [
+   "3 times what is 12?",
+   "3, 6, 9, 12.",
+   "There are 4 scarves."
+  ],
+  "answer": "4 scarves"
+ },
+ "pre-0": {
+  "goal": "We find: 2 + 2 + 2 = .",
+  "steps": [
+   "Draw a number line from 0.",
+   "Make 1 jump of 2 for each 2: 3 jumps.",
+   "Count in 2s: 2, 4, 6.",
+   "So 2 + 2 + 2 = 6."
+  ],
+  "why": "There are 3 groups of 2, so we count in 2s 3 times.",
+  "say": [
+   "3 groups of 2.",
+   "Count in 2s.",
+   "2, 4, 6."
+  ],
+  "answer": "2 + 2 + 2 = 6"
+ },
+ "warm-0": {
+  "goal": "We find: 34 + 25 = .",
+  "steps": [
+   "Write 34 and 25 in columns, ones under ones.",
+   "Ones: 4 + 5 = 9.",
+   "Tens: 3 + 2 = 5. That is 50.",
+   "So 34 + 25 = 59."
+  ],
+  "why": "We add ones with ones and tens with tens.",
+  "say": [
+   "Ones under ones.",
+   "Ones first, then tens.",
+   "34 + 25 = 59."
+  ],
+  "answer": "34 + 25 = 59."
  }
 }

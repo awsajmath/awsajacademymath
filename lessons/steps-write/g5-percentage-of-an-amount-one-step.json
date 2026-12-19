@@ -310,5 +310,38 @@
    "624 ÷ 2 = 312."
   ],
   "answer": "624 ÷ 2 = 312."
+ },
+ "warm-3": {
+  "goal": "We find: how many vertices a cube has.",
+  "steps": [
+   "A vertex is a corner where edges meet.",
+   "Count the vertices on the top: 4.",
+   "Count the vertices on the bottom: 4.",
+   "4 + 4 = 8.",
+   "So a cube has 8 vertices."
+  ],
+  "why": "Every vertex is on the top or the bottom, so we count each once.",
+  "say": [
+   "A vertex is a corner.",
+   "4 on top, 4 on the bottom.",
+   "4 + 4 = 8."
+  ],
+  "answer": "A cube has 8 vertices."
+ },
+ "warm-2": {
+  "goal": "We find: x in x + 15 = 40.",
+  "steps": [
+   "Undo + 15: take 15 away from 40.",
+   "40 − 15 = 25.",
+   "Check: 25 + 15 = 40.",
+   "So x = 25."
+  ],
+  "why": "Subtracting undoes adding, so x is 40 − 15.",
+  "say": [
+   "Subtract undoes add.",
+   "40 − 15 = 25.",
+   "x = 25."
+  ],
+  "answer": "x = 25."
  }
 }

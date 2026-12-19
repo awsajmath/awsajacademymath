@@ -313,5 +313,104 @@
    "It is 2:25."
   ],
   "answer": "The time is 2:25. Circle 2:25."
+ },
+ "exit-0": {
+  "goal": "We find: how many sandwiches.",
+  "steps": [
+   "Draw a table: 4 breads down the side, 5 fillings across the top.",
+   "Each box is 1 way. Each row has 5 ways.",
+   "Count in 5s, row by row: 5, 10, 15, 20.",
+   "So 4 × 5 = 20. There are 20 sandwiches."
+  ],
+  "why": "For each one of the breads, there are 5 fillings.",
+  "say": [
+   "For each one, 5 ways.",
+   "5, 10, 15, 20.",
+   "4 × 5 = 20."
+  ],
+  "answer": "4 × 5 = 20. There are 20 sandwiches.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "wedo-3": {
+  "goal": "We find: how many outfits.",
+  "steps": [
+   "Draw a table: 5 shirts down the side, 2 shorts across the top.",
+   "Each box is 1 way. Each row has 2 ways.",
+   "Count in 2s, row by row: 2, 4, 6, 8, 10.",
+   "So 5 × 2 = 10. There are 10 outfits."
+  ],
+  "why": "For each one of the shirts, there are 2 shorts.",
+  "say": [
+   "For each one, 2 ways.",
+   "2, 4, 6, 8, 10.",
+   "5 × 2 = 10."
+  ],
+  "answer": "5 × 2 = 10. There are 10 outfits."
+ },
+ "youdo-10": {
+  "goal": "We find: how many combinations.",
+  "steps": [
+   "Draw a table: 5 shirts down the side, 3 caps across the top.",
+   "Each box is 1 way. Each row has 3 ways.",
+   "Count in 3s, row by row: 3, 6, 9, 12, 15.",
+   "So 5 × 3 = 15. There are 15 combinations."
+  ],
+  "why": "For each one of the shirts, there are 3 caps.",
+  "say": [
+   "For each one, 3 ways.",
+   "3, 6, 9, 12, 15.",
+   "5 × 3 = 15."
+  ],
+  "answer": "5 × 3 = 15. There are 15 combinations."
+ },
+ "youdo-3": {
+  "goal": "We find: how many meals.",
+  "steps": [
+   "Draw a table: 6 sandwiches down the side, 2 drinks across the top.",
+   "Each box is 1 way. Each row has 2 ways.",
+   "Count in 2s, row by row: 2, 4, 6, 8, 10, 12.",
+   "So 6 × 2 = 12. There are 12 meals."
+  ],
+  "why": "For each one of the sandwiches, there are 2 drinks.",
+  "say": [
+   "For each one, 2 ways.",
+   "Count in 2s.",
+   "6 × 2 = 12."
+  ],
+  "answer": "6 × 2 = 12. There are 12 meals."
+ },
+ "youdo-11": {
+  "goal": "We find: the missing number in 5 × ? = 10.",
+  "steps": [
+   "There are 10 ways in all.",
+   "Each one of the drinks gives 5 ways.",
+   "Count up in 5s to 10: 5, 10.",
+   "That is 2 jumps.",
+   "So 5 × 2 = 10. There are 2 drinks."
+  ],
+  "why": "Each jump of 5 is 1 more of the drinks.",
+  "say": [
+   "Count in 5s to 10.",
+   "5, 10.",
+   "5 × 2 = 10."
+  ],
+  "answer": "5 × 2 = 10. There are 2 drinks. The missing number is 2."
+ },
+ "youdo-4": {
+  "goal": "We find: the missing number in 4 × ? = 12.",
+  "steps": [
+   "There are 12 ways in all.",
+   "Each one of the caps gives 4 ways.",
+   "Count up in 4s to 12: 4, 8, 12.",
+   "That is 3 jumps.",
+   "So 4 × 3 = 12. There are 3 caps."
+  ],
+  "why": "Each jump of 4 is 1 more of the caps.",
+  "say": [
+   "Count in 4s to 12.",
+   "4, 8, 12.",
+   "4 × 3 = 12."
+  ],
+  "answer": "4 × 3 = 12. There are 3 caps. The missing number is 3."
  }
 }

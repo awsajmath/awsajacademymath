@@ -57,5 +57,24 @@
    "It is 7:20."
   ],
   "answer": "The time is 7:20."
+ },
+ "pre-2": {
+  "goal": "We find: 700 − 348 = .",
+  "steps": [
+   "Write 700 over 348, ones under ones.",
+   "Ones: 0 − 8? There are no tens to exchange.",
+   "Exchange 1 hundred for 10 tens, then 1 ten for 10 ones.",
+   "Now 6 hundreds, 9 tens, 10 ones. Ones: 10 − 8 = 2.",
+   "Tens: 9 − 4 = 5. Hundreds: 6 − 3 = 3.",
+   "So 700 − 348 = 352."
+  ],
+  "why": "Exchanging keeps the number the same: 700 is also 6 hundreds, 9 tens, 10 ones.",
+  "say": [
+   "No tens, so exchange",
+   "1 hundred, then 1 ten.",
+   "Top take away bottom.",
+   "700 − 348 = 352."
+  ],
+  "answer": "700 − 348 = 352."
  }
 }

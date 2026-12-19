@@ -336,5 +336,21 @@
    "Half of 10 is 5."
   ],
   "answer": "Half of 10 = 5."
+ },
+ "pre-0": {
+  "goal": "We find: how many in each group when we share 8 onto 4.",
+  "steps": [
+   "Deal 8 counters onto 4 plates, 1 at a time.",
+   "Each plate has 2.",
+   "Check: 2 + 2 + 2 + 2 = 8. The groups are equal.",
+   "So 8 shared into 4 equal groups is 2 in each group."
+  ],
+  "why": "Dealing 1 at a time gives every group the same number.",
+  "say": [
+   "1 for each group.",
+   "Again until none are left.",
+   "2 in each group."
+  ],
+  "answer": "2 in each group."
  }
 }

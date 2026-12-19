@@ -366,5 +366,22 @@
    "24 ÷ 3 = 8."
   ],
   "answer": "24 ÷ 3 = 8."
+ },
+ "warm-1": {
+  "goal": "We find: QR 500 take away QR 275.",
+  "steps": [
+   "Draw a number line. Start at QR 275. Count up to QR 500.",
+   "Jump QR 5 to QR 280.",
+   "Jump QR 220 to QR 500.",
+   "Add the jumps: 5 + 220 = 225.",
+   "So QR 500 − QR 275 = QR 225."
+  ],
+  "why": "Counting up from the smaller amount finds the gap, which is the difference.",
+  "say": [
+   "Start at QR 275.",
+   "Count up to QR 500.",
+   "It is QR 225."
+  ],
+  "answer": "QR 225"
  }
 }

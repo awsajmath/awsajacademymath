@@ -333,5 +333,24 @@
    "20 ÷ 2 = 10."
   ],
   "answer": "20 ÷ 2 = 10."
+ },
+ "warm-2": {
+  "goal": "We find: 347 + 286 = .",
+  "steps": [
+   "Write 347 over 286, ones under ones.",
+   "Ones: 7 + 6 = 13. Exchange 10 ones for 1 ten. 3 ones left.",
+   "Tens: 4 + 8 + the exchanged 1 = 13.",
+   "Exchange 10 tens for 1 hundred. 3 tens left.",
+   "Hundreds: 3 + 2 + the exchanged 1 = 6.",
+   "So 347 + 286 = 633."
+  ],
+  "why": "10 ones make 1 ten and 10 tens make 1 hundred, so we exchange twice.",
+  "say": [
+   "Ones, then tens, then hundreds.",
+   "Exchange 10 ones for 1 ten.",
+   "Exchange 10 tens for 1 hundred.",
+   "347 + 286 = 633."
+  ],
+  "answer": "347 + 286 = 633."
  }
 }

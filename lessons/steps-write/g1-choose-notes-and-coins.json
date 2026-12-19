@@ -348,5 +348,21 @@
    "Both make QR 10."
   ],
   "answer": "Way 1: QR 10. Way 2: QR 5 + QR 5."
+ },
+ "warm-2": {
+  "goal": "We find: how many tally marks there are.",
+  "steps": [
+   "Each gate is 5 marks: 4 marks and 1 across.",
+   "There is 1 gate and 3 single marks.",
+   "Count the gates in 5s, then the ones: 5, 6, 7, 8.",
+   "So there are 8 tally marks."
+  ],
+  "why": "Each gate is 5, so we count the gates in 5s and then the single marks.",
+  "say": [
+   "A gate is 5 marks.",
+   "Count gates in 5s, then 1s.",
+   "5, 6, 7, 8."
+  ],
+  "answer": "There are 8 tally marks."
  }
 }

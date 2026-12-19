@@ -349,5 +349,22 @@
    "It is 3:10."
   ],
   "answer": "The time is 3:10."
+ },
+ "warm-3": {
+  "goal": "We find: 456 + 275.",
+  "steps": [
+   "Write 456 and 275 in columns, ones under ones.",
+   "Ones: 6 + 5 = 11. Exchange 10 ones for 1 ten. Write 1.",
+   "Tens: 5 + 7 + 1 = 13. Exchange 10 tens for 1 hundred.",
+   "So hundreds: 4 + 2 + the exchanged 1 = 7. 456 + 275 = 731."
+  ],
+  "why": "10 in one column makes 1 in the next column, so we exchange.",
+  "say": [
+   "Ones under ones.",
+   "10 or more? I exchange.",
+   "2 exchanges.",
+   "456 + 275 = 731."
+  ],
+  "answer": "456 + 275 = 731."
  }
 }

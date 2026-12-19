@@ -45,5 +45,112 @@
    "9 × 12 = 108."
   ],
   "answer": "9 × 12 = 108."
+ },
+ "warm-1": {
+  "goal": "We find: the third angle of a triangle with 50° and 60°.",
+  "steps": [
+   "The angles in a triangle add to 180°.",
+   "Add the angles you know: 50° + 60° = 110°.",
+   "Take that from 180°: 180° − 110° = 70°.",
+   "So the third angle is 70°."
+  ],
+  "why": "The 3 corners of a triangle fit together on a straight line, so they add to 180°.",
+  "say": [
+   "Triangle angles add to 180°.",
+   "50° + 60° = 110°.",
+   "180° − 110° = 70°.",
+   "The third angle is 70°."
+  ],
+  "answer": "180° − 110° = 70°. The third angle is 70°."
+ },
+ "wedo-2": {
+  "goal": "We find: the missing angle p.",
+  "steps": [
+   "A pentagon splits into 3 triangles: 3 × 180° = 540°.",
+   "Add: 96° + 128° + 135° + 109° = 468°.",
+   "Take that from 540°: 540° − 468° = 72°.",
+   "So p = 72°."
+  ],
+  "why": "The 5 angles of a pentagon fill 3 triangles, so they add to 540°.",
+  "say": [
+   "Pentagon angles add to 540°.",
+   "The 4 angles sum to 468°.",
+   "540° − 468° = 72°.",
+   "p is 72°."
+  ],
+  "answer": "540° − 468° = 72°, so p = 72°."
+ },
+ "youdo-4": {
+  "goal": "We find: the missing angle q.",
+  "steps": [
+   "A hexagon splits into 4 triangles: 4 × 180° = 720°.",
+   "Add: 111° + 147° + 82° + 140° + 132° = 612°.",
+   "Take that from 720°: 720° − 612° = 108°.",
+   "So q = 108°."
+  ],
+  "why": "The 6 angles of a hexagon fill 4 triangles, so they add to 720°.",
+  "say": [
+   "Hexagon angles add to 720°.",
+   "The 5 angles sum to 612°.",
+   "720° − 612° = 108°.",
+   "q is 108°."
+  ],
+  "answer": "The 5 angles sum to 612°. 720° − 612° = 108°, so q = 108°.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-6": {
+  "goal": "We find: angle x, where a square and 2 equilateral triangles meet.",
+  "steps": [
+   "A square corner is 90°.",
+   "Each angle of an equilateral triangle is 60°.",
+   "Angles around a point add to 360°.",
+   "Add the angles you know: 60° + 90° + 60° = 210°.",
+   "Take that from 360°: 360° − 210° = 150°.",
+   "So x = 150°."
+  ],
+  "why": "The angles at the point make a full turn, so together they add to 360°.",
+  "say": [
+   "Around a point is 360°.",
+   "90° + 60° + 60° = 210°.",
+   "360° − 210° = 150°.",
+   "x is 150°."
+  ],
+  "answer": "360° − 210° = 150°, so x = 150°."
+ },
+ "pre-2": {
+  "goal": "We find: 180 × 3.",
+  "steps": [
+   "Write 180 with 3 under the ones.",
+   "Ones: 0 × 3 = 0. Write 0.",
+   "Tens: 8 × 3 = 24. Write 4, exchange 2 hundreds.",
+   "Hundreds: 1 × 3 = 3. Add 2: 5.",
+   "So 180 × 3 = 540."
+  ],
+  "why": "Each place is multiplied by 3, and 10 of one place make 1 of the next.",
+  "say": [
+   "Start with the ones.",
+   "10 or more: exchange.",
+   "Add the exchanged digit."
+  ],
+  "answer": "180 × 3 = 540."
+ },
+ "warm-3": {
+  "goal": "We find: 1,456 + 2,789.",
+  "steps": [
+   "Write 1,456 and 2,789 in a chart, ones under ones.",
+   "Ones: 6 + 9 = 15. Write 5, exchange 10 ones for 1 ten.",
+   "Tens: 5 + 8 + the exchanged 1 = 14. Write 4, exchange 1 hundred.",
+   "Hundreds: 4 + 7 + the exchanged 1 = 12. Write 2, exchange 1 thousand.",
+   "Thousands: 1 + 2 + the exchanged 1 = 4.",
+   "So 1,456 + 2,789 = 4,245."
+  ],
+  "why": "10 in one column make 1 in the next column, so the total stays the same.",
+  "say": [
+   "Ones under ones.",
+   "10 ones make 1 ten.",
+   "I exchange three times.",
+   "1,456 + 2,789 = 4,245."
+  ],
+  "answer": "1,456 + 2,789 = 4,245."
  }
 }

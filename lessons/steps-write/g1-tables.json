@@ -47,5 +47,197 @@
    "14 − 8 = 6."
   ],
   "answer": "14 − 8 = 6."
+ },
+ "pre-0": {
+  "goal": "We find: how many tally marks there are.",
+  "steps": [
+   "Each gate is 5 marks: 4 marks and 1 across.",
+   "There are 2 gates and 2 single marks.",
+   "Count the gates in 5s, then the ones: 5, 10, 11, 12.",
+   "So there are 12 tally marks."
+  ],
+  "why": "Each gate is 5, so we count the gates in 5s and then the single marks.",
+  "say": [
+   "A gate is 5 marks.",
+   "Count gates in 5s, then 1s.",
+   "5, 10, 11, 12."
+  ],
+  "answer": "There are 12 tally marks."
+ },
+ "warm-1": {
+  "goal": "We find: how many tally marks there are.",
+  "steps": [
+   "Each gate is 5 marks: 4 marks and 1 across.",
+   "There is 1 gate and 2 single marks.",
+   "Count the gates in 5s, then the ones: 5, 6, 7.",
+   "So there are 7 tally marks."
+  ],
+  "why": "Each gate is 5, so we count the gates in 5s and then the single marks.",
+  "say": [
+   "A gate is 5 marks.",
+   "Count gates in 5s, then 1s.",
+   "5, 6, 7."
+  ],
+  "answer": "There are 7 tally marks."
+ },
+ "ido-1": {
+  "goal": "We find: the total for each row of tally marks.",
+  "steps": [
+   "Each gate is 5 marks. Count gates in 5s, then single marks.",
+   "Sun: 5, 6, 7, 8, 9. Sun is 9.",
+   "Rain: 5, 6, 7, 8. Rain is 8.",
+   "Cloud: 5, 10, 11, 12, 13, 14. Cloud is 14.",
+   "So sun is 9, rain is 8 and cloud is 14."
+  ],
+  "why": "Each gate is 5, so we count the gates in 5s and then the single marks.",
+  "say": [
+   "A gate is 5 marks.",
+   "Count gates, then the ones.",
+   "Sun 9, rain 8,",
+   "cloud 14."
+  ],
+  "answer": "Sun 9, rain 8, cloud 14."
+ },
+ "youdo-5": {
+  "goal": "We find: the total for each row of tally marks.",
+  "steps": [
+   "Each gate is 5 marks. Count gates in 5s, then single marks.",
+   "Red: 5, 6. Red is 6.",
+   "Blue: 5, 10, 11. Blue is 11.",
+   "Green: 1, 2, 3. Green is 3.",
+   "So red is 6, blue is 11 and green is 3."
+  ],
+  "why": "Each gate is 5, so we count the gates in 5s and then the single marks.",
+  "say": [
+   "A gate is 5 marks.",
+   "Count gates, then the ones.",
+   "Red 6, blue 11,",
+   "green 3."
+  ],
+  "answer": "Red 6, blue 11, green 3."
+ },
+ "pre-2": {
+  "goal": "We find: the bigger number, 16 or 8.",
+  "steps": [
+   "Line up 16 dots and 8 dots, one under the other.",
+   "Match each dot with a partner.",
+   "8 of the 16 dots have no partner.",
+   "So 16 is bigger. Circle 16."
+  ],
+  "why": "The row with dots left over has more, so its number is bigger.",
+  "say": [
+   "Match each dot.",
+   "8 dots have no partner.",
+   "16 is bigger."
+  ],
+  "answer": "16 is bigger. Circle 16."
+ },
+ "exit-0": {
+  "goal": "We find: how many more chose chocolate than vanilla.",
+  "steps": [
+   "Find chocolate and vanilla in the table.",
+   "Chocolate is 13 and vanilla is 7.",
+   "How many more means subtract. Find the extra part.",
+   "13 − 7 = 6.",
+   "So 6 more chose chocolate than vanilla."
+  ],
+  "why": "How many more is the difference between the two numbers, so we subtract.",
+  "say": [
+   "How many more means subtract.",
+   "13 − 7 = 6.",
+   "6 more chose chocolate."
+  ],
+  "answer": "13 − 7 = 6. 6 more chose chocolate.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "wedo-0": {
+  "goal": "We find: how many children chose tennis.",
+  "steps": [
+   "Find tennis in the table.",
+   "Slide across the tennis row to the Children column.",
+   "The number in that box is 8.",
+   "So 8 children chose tennis."
+  ],
+  "why": "Each row pairs one thing with its number, so we read across the row.",
+  "say": [
+   "I find the row.",
+   "I slide across.",
+   "8 children chose tennis."
+  ],
+  "answer": "8 children chose tennis.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-2": {
+  "goal": "We find: how many more chose football than tennis.",
+  "steps": [
+   "Find football and tennis in the table.",
+   "Football is 16 and tennis is 8.",
+   "How many more means subtract. Find the extra part.",
+   "16 − 8 = 8.",
+   "So 8 more chose football than tennis."
+  ],
+  "why": "How many more is the difference between the two numbers, so we subtract.",
+  "say": [
+   "How many more means subtract.",
+   "16 − 8 = 8.",
+   "8 more chose football."
+  ],
+  "answer": "16 − 8 = 8. 8 more chose football.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-0": {
+  "goal": "We find: how many children chose banana.",
+  "steps": [
+   "Find banana in the table.",
+   "Slide across the banana row to the Children column.",
+   "The number in that box is 4.",
+   "So 4 children chose banana."
+  ],
+  "why": "Each row pairs one thing with its number, so we read across the row.",
+  "say": [
+   "I find the row.",
+   "I slide across.",
+   "4 children chose banana."
+  ],
+  "answer": "4 children chose banana.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-4": {
+  "goal": "We find: how many more chose orange than banana.",
+  "steps": [
+   "Find orange and banana in the table.",
+   "Orange is 9 and banana is 4.",
+   "How many more means subtract. Find the extra part.",
+   "9 − 4 = 5.",
+   "So 5 more chose orange than banana."
+  ],
+  "why": "How many more is the difference between the two numbers, so we subtract.",
+  "say": [
+   "How many more means subtract.",
+   "9 − 4 = 5.",
+   "5 more chose orange."
+  ],
+  "answer": "9 − 4 = 5. 5 more chose orange.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-6": {
+  "goal": "We find: how many children there are in all.",
+  "steps": [
+   "Find the Children column: 7, 4, 9 and 5.",
+   "The total is all the parts put together.",
+   "7 + 4 = 11.",
+   "11 + 9 = 20.",
+   "20 + 5 = 25.",
+   "So there are 25 children in all."
+  ],
+  "why": "In all means the whole, so we add every row.",
+  "say": [
+   "In all means add.",
+   "7 + 4 = 11.",
+   "11 + 9 = 20.",
+   "20 + 5 = 25."
+  ],
+  "answer": "7 + 4 + 9 + 5 = 25 children.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  }
 }

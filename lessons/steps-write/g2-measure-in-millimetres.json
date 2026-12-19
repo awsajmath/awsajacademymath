@@ -74,5 +74,150 @@
    "4 × 5 = 20."
   ],
   "answer": "4 × 5 = 20."
+ },
+ "exit-1": {
+  "goal": "We find: how long the line is in mm.",
+  "steps": [
+   "Each cm has 10 small steps. 1 cm = 10 mm.",
+   "The line starts at 0. The last cm mark is 7 cm.",
+   "7 cm = 70 mm.",
+   "Count the small marks after 7 cm: 5 mm.",
+   "70 + 5 = 75.",
+   "So the line is 75 mm long."
+  ],
+  "why": "Each cm is 10 mm, so 7 cm is 70 mm. Then we add the extra mm.",
+  "say": [
+   "Each cm is 10 mm.",
+   "7 cm is 70 mm.",
+   "70 + 5 = 75."
+  ],
+  "answer": "The line is 75 mm long.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide. The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "ido-0": {
+  "goal": "We find: how long the green line is in mm.",
+  "steps": [
+   "The labels go up in 10s. Each small step is 1 mm.",
+   "The green line starts at 0.",
+   "The other end is right on a label: 40.",
+   "Count the labels in 10s: 10, 20, 30, 40.",
+   "So the green line is 40 mm long."
+  ],
+  "why": "Each label is 10 mm more, so the label at the end is the length in mm.",
+  "say": [
+   "I count in 10s.",
+   "10, 20, 30, 40.",
+   "It is 40 mm long."
+  ],
+  "answer": "The green line is 40 mm long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "ido-1": {
+  "goal": "We find: how long the blue line is in mm.",
+  "steps": [
+   "Each cm has 10 small steps. 1 cm = 10 mm.",
+   "The blue line starts at 0. The last cm mark is 6 cm.",
+   "6 cm = 60 mm.",
+   "Count the small marks after 6 cm: 4 mm.",
+   "60 + 4 = 64.",
+   "So the blue line is 64 mm long."
+  ],
+  "why": "Each cm is 10 mm, so 6 cm is 60 mm. Then we add the extra mm.",
+  "say": [
+   "Each cm is 10 mm.",
+   "6 cm is 60 mm.",
+   "60 + 4 = 64."
+  ],
+  "answer": "The blue line is 64 mm long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "pre-0": {
+  "goal": "We find: how long the line is.",
+  "steps": [
+   "The line starts at 0.",
+   "Jump 1 cm at a time to the end: 9 jumps.",
+   "So the line is 9 cm long."
+  ],
+  "why": "Each jump is 1 cm, and we started at 0, so 9 jumps is 9 cm.",
+  "say": [
+   "Start at 0.",
+   "Jump 1 cm at a time.",
+   "It is 9 cm long."
+  ],
+  "answer": "The line is 9 cm long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-0": {
+  "goal": "We find: how long the crayon is in mm.",
+  "steps": [
+   "The labels go up in 10s. Each small step is 1 mm.",
+   "The crayon starts at 0.",
+   "The last label before the end is 50 mm.",
+   "Count on the small marks: 51, 52, 53, 54, 55.",
+   "So the crayon is 55 mm long."
+  ],
+  "why": "We start at the last label and count on 1 mm for each small step.",
+  "say": [
+   "Start at 50.",
+   "Count on 1 mm each.",
+   "It is 55 mm long."
+  ],
+  "answer": "The crayon is 55 mm long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-0": {
+  "goal": "We find: how long the red line is in mm.",
+  "steps": [
+   "The labels go up in 10s. Each small step is 1 mm.",
+   "The red line starts at 0.",
+   "The other end is right on a label: 30.",
+   "Count the labels in 10s: 10, 20, 30.",
+   "So the red line is 30 mm long."
+  ],
+  "why": "Each label is 10 mm more, so the label at the end is the length in mm.",
+  "say": [
+   "I count in 10s.",
+   "10, 20, 30.",
+   "It is 30 mm long."
+  ],
+  "answer": "The red line is 30 mm long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-1": {
+  "goal": "We find: how long the pencil is in mm.",
+  "steps": [
+   "The labels go up in 10s. Each small step is 1 mm.",
+   "The pencil starts at 0.",
+   "The other end is right on a label: 50.",
+   "Count the labels in 10s: 10, 20, 30, 40, 50.",
+   "So the pencil is 50 mm long."
+  ],
+  "why": "Each label is 10 mm more, so the label at the end is the length in mm.",
+  "say": [
+   "I count in 10s.",
+   "10, 20, 30, 40, 50.",
+   "It is 50 mm long."
+  ],
+  "answer": "The pencil is 50 mm long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-3": {
+  "goal": "We find: how long the orange line is in mm.",
+  "steps": [
+   "Each cm has 10 small steps. 1 cm = 10 mm.",
+   "The orange line starts at 0. The last cm mark is 4 cm.",
+   "4 cm = 40 mm.",
+   "Count the small marks after 4 cm: 6 mm.",
+   "40 + 6 = 46.",
+   "So the orange line is 46 mm long."
+  ],
+  "why": "Each cm is 10 mm, so 4 cm is 40 mm. Then we add the extra mm.",
+  "say": [
+   "Each cm is 10 mm.",
+   "4 cm is 40 mm.",
+   "40 + 6 = 46."
+  ],
+  "answer": "The orange line is 46 mm long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  }
 }

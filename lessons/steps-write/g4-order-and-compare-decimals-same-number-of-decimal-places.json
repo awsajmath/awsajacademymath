@@ -272,5 +272,106 @@
    "63 ÷ 7 = 9."
   ],
   "answer": "63 ÷ 7 = 9."
+ },
+ "wedo-0": {
+  "goal": "We find: which bag has a smaller mass.",
+  "steps": [
+   "Flour: 0.542 kg. Sugar: 0.508 kg.",
+   "Line up the decimal points.",
+   "Ones and tenths: the same.",
+   "Hundredths: 4 and 0. 0 hundredths is less than 4.",
+   "So sugar has the smaller mass."
+  ],
+  "why": "The hundredths decide: 0 hundredths is less than 4 hundredths.",
+  "say": [
+   "Line up the decimal points.",
+   "4 hundredths is more.",
+   "0.542 > 0.508."
+  ],
+  "answer": "Sugar has the smaller mass: 0.508 kg < 0.542 kg."
+ },
+ "wedo-2": {
+  "goal": "We decide: is Joud right that 0.299 is greater than 0.312?",
+  "steps": [
+   "Line up the decimal points.",
+   "Tenths: 2 and 3. 2 tenths is less than 3 tenths.",
+   "The tenths decide. The 9s do not matter.",
+   "So No. 3 tenths are more than 2 tenths, so 0.312 is greater."
+  ],
+  "why": "The first different place is the tenths, and 3 tenths is more than 2 tenths.",
+  "say": [
+   "The tenths decide.",
+   "3 tenths is more.",
+   "Joud is not right."
+  ],
+  "answer": "No. 3 tenths are more than 2 tenths, so 0.312 is greater."
+ },
+ "wedo-3": {
+  "goal": "We find: A, B, C and D in descending order.",
+  "steps": [
+   "A = 3.628, B = 3.631, C = 3.639, D = 3.624.",
+   "Line up the decimal points.",
+   "Hundredths: 2, 3, 3 and 2.",
+   "3.628 and 3.624: thousandths 8 and 4.",
+   "3.631 and 3.639: thousandths 1 and 9.",
+   "So greatest first: 3.639, 3.631, 3.628, 3.624."
+  ],
+  "why": "Numbers further right on the line are greater.",
+  "say": [
+   "Start at the greatest place.",
+   "Same digit? Move to the next place.",
+   "Greatest first."
+  ],
+  "answer": "From greatest to smallest: 3.639, 3.631, 3.628, 3.624."
+ },
+ "youdo-6": {
+  "goal": "We find: a number greater than 1.236 and less than 1.241.",
+  "steps": [
+   "Start at 1.236.",
+   "Count on from 1.236 in thousandths.",
+   "Stop before 1.241.",
+   "So write 1.237, 1.238, 1.239 or 1.240."
+  ],
+  "why": "Counting on in thousandths from 1.236 gives the numbers before 1.241.",
+  "say": [
+   "Count on in thousandths.",
+   "Stop before 1.241.",
+   "Pick one."
+  ],
+  "answer": "Any of 1.237, 1.238, 1.239 or 1.240, for example 1.236 < 1.238 < 1.241."
+ },
+ "youdo-4": {
+  "goal": "We find: the distances in order, shortest first.",
+  "steps": [
+   "Line up the decimal points.",
+   "Ones: 2, 1, 2 and 2.",
+   "2.212, 2.214 and 2.002: tenths 2, 2 and 0.",
+   "2.212 and 2.214: thousandths 2 and 4.",
+   "So shortest first: 1.985 km, 2.002 km, 2.212 km, 2.214 km."
+  ],
+  "why": "The greatest place decides first. Same digit? The next place decides.",
+  "say": [
+   "Start at the greatest place.",
+   "Same digit? Move to the next place.",
+   "Smallest first."
+  ],
+  "answer": "Shortest first: 1.985 km, 2.002 km, 2.212 km, 2.214 km.",
+  "note": "The numbers are only in the card's picture; taken from the key and guide."
+ },
+ "warm-3": {
+  "goal": "We find: 46 × 3.",
+  "steps": [
+   "Write 46 with 3 under the ones.",
+   "Ones: 6 × 3 = 18. Write 8, exchange 1 ten.",
+   "Tens: 4 × 3 = 12. Add 1: 13.",
+   "So 46 × 3 = 138."
+  ],
+  "why": "Each place is multiplied by 3, and 10 of one place make 1 of the next.",
+  "say": [
+   "Start with the ones.",
+   "10 or more: exchange.",
+   "Add the exchanged digit."
+  ],
+  "answer": "46 × 3 = 138."
  }
 }

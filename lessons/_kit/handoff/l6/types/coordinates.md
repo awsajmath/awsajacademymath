@@ -1,0 +1,892 @@
+# coordinates: problem list for L5 (Write it pass)
+
+146 problems in 18 lessons (by grade: G3 56, G4 50, G5 40). Template: lessons/player/cpa_types.js, coordinates. Each line: lesson, problem id, mode, problem text, then the Make it (M) and See it (S) steps.
+
+
+## g3-describe-position-using-coordinates
+- **wedo-1** (line): Write the coordinates of each point.
+  - M: Make a big grid on the floor. Put a counter on 0. Slide it along the x-axis, then up to a point. Count the squares each way.
+  - M: Say the 2 counts in order: along first, then up.
+  - S: Start at 0. Go along the x-axis until you are right under A. That number is the x-coordinate.
+  - S: Then go up to A. Count the squares: that is the y-coordinate. Do the same for each point.
+  - S: So write each point as (x, y): along first, then up.
+- **wedo-3** (line): Write the coordinates of each vertex.
+  - M: Make a big grid on the floor. Put a counter on 0. Slide it along the x-axis, then up to a point. Count the squares each way.
+  - M: Say the 2 counts in order: along first, then up.
+  - S: Start at 0. Go along the x-axis until you are right under A. That number is the x-coordinate.
+  - S: Then go up to A. Count the squares: that is the y-coordinate. Do the same for each point.
+  - S: So write each point as (x, y): along first, then up.
+- **youdo-0** (line): ★ Write the coordinates of the circle.
+  - M: Make a big grid on the floor. Put a counter on 0. Slide it along the x-axis, then up to the circle. Count the squares each way.
+  - M: Say the 2 counts in order: along first, then up.
+  - S: Start at 0. Go along the x-axis until you are right under the circle. That number is the x-coordinate.
+  - S: Then go up to the circle. Count the squares: that is the y-coordinate.
+  - S: So write the coordinates as (x, y): along first, then up.
+- **youdo-3** (line): ★★ Write the coordinates of each point.
+  - M: Make a big grid on the floor. Put a counter on 0. Slide it along the x-axis, then up to a point. Count the squares each way.
+  - M: Say the 2 counts in order: along first, then up.
+  - S: Start at 0. Go along the x-axis until you are right under A. That number is the x-coordinate.
+  - S: Then go up to A. Count the squares: that is the y-coordinate. Do the same for each point.
+  - S: So write each point as (x, y): along first, then up.
+- **exit-0** (pill): Write the coordinates of P.
+  - M: Make a big grid on the floor. Put a counter on 0. Slide it along the x-axis, then up to P. Count the squares each way.
+  - M: Say the 2 counts in order: along first, then up.
+  - S: Start at 0. Go along the x-axis until you are right under P. That number is the x-coordinate.
+  - S: Then go up to P. Count the squares: that is the y-coordinate.
+  - S: So write the coordinates as (x, y): along first, then up.
+- **youdo-1** (line): ★ Write the coordinates of A and B.
+  - M: Make a big grid on the floor. Put a counter on 0. Slide it along the x-axis, then up to a point. Count the squares each way.
+  - M: Say the 2 counts in order: along first, then up.
+  - S: Start at 0. Go along the x-axis until you are right under A. That number is the x-coordinate.
+  - S: Then go up to A. Count the squares: that is the y-coordinate. Do the same for each point.
+  - S: So write each point as (x, y): along first, then up.
+- **youdo-4** (line): ★★ Write the coordinates of G and H.
+  - M: Make a big grid on the floor. Put a counter on 0. Slide it along the x-axis, then up to a point. Count the squares each way.
+  - M: Say the 2 counts in order: along first, then up.
+  - S: Start at 0. Go along the x-axis until you are under a point, or on it. That number is the x-coordinate.
+  - S: Then count the squares up to the point: that is the y-coordinate. If you do not go along, or do not go up, that number is 0. Do the same for each point.
+  - S: So write each point as (x, y): along first, then up.
+- **youdo-5** (line): ★★ Write the coordinates of the square and the triangle.
+  - M: Make a big grid on the floor. Put a counter on 0. Slide it along the x-axis, then up to a point. Count the squares each way.
+  - M: Say the 2 counts in order: along first, then up.
+  - S: Start at 0. Go along the x-axis until you are right under the square. That number is the x-coordinate.
+  - S: Then go up to the square. Count the squares: that is the y-coordinate. Do the same for each point.
+  - S: So write each point as (x, y): along first, then up.
+- **youdo-7** (line): ★★★ Write the coordinates of the 3 vertices of the triangle.
+  - M: Make a big grid on the floor. Put a counter on 0. Slide it along the x-axis, then up to a point. Count the squares each way.
+  - M: Say the 2 counts in order: along first, then up.
+  - S: Start at 0. Go along the x-axis until you are right under the vertex. That number is the x-coordinate.
+  - S: Then go up to the vertex. Count the squares: that is the y-coordinate. Do the same for each vertex.
+  - S: So write each vertex as (x, y): along first, then up.
+
+## g3-describe-translation-on-a-grid
+- **pre-0** (quick): Write the coordinates of A.
+  - S: Start at 0. Go along the x-axis until you are right under A. That number is the x-coordinate.
+- **pre-1** (quick): A is at (1, 3). Move it 2 squares right.
+  - S: Start at A. Count 2 squares right, along the dashed line.
+- **pre-2** (quick): Count the squares from A to B.
+  - S: Start at A. Count the squares right or left until you reach B.
+- **ido-0** (full): Describe the translation from A to B. squares
+  - M: Put a counter on A. Slide it to B: right or left first, then up or down.
+  - M: Count the squares for each move. Say which way it went.
+  - S: Start at A. Count the squares right or left until you reach B.
+  - S: So write the number of squares and the way for each move.
+- **ido-1** (full): Describe the translation from B to C. squares squares
+  - M: Put a counter on B. Slide it to C: right or left first, then up or down.
+  - M: Count the squares for each move. Say which way it went.
+  - S: Start at B. Count the squares right or left until you are right above C.
+  - S: Then count the squares up or down to C.
+  - S: So write the number of squares and the way for each move: right or left first, then up or down.
+- **wedo-0** (full): Describe the translation from P to Q. squares
+  - M: Put a counter on P. Slide it to Q: right or left first, then up or down.
+  - M: Count the squares for each move. Say which way it went.
+  - S: Start at P. Count the squares up or down to Q.
+  - S: So write the number of squares and the way for each move.
+- **wedo-1** (line): Describe the translation from D to E. squares squares
+  - M: Put a counter on D. Slide it to E: right or left first, then up or down.
+  - M: Count the squares for each move. Say which way it went.
+  - S: Start at D. Count the squares right or left until you are right above E.
+  - S: Then count the squares up or down to E.
+  - S: So write the number of squares and the way for each move: right or left first, then up or down.
+- **youdo-0** (line): ★ Describe the translation from A to B. squares
+  - M: Put a counter on A. Slide it to B: right or left first, then up or down.
+  - M: Count the squares for each move. Say which way it went.
+  - S: Start at A. Count the squares right or left until you reach B.
+  - S: So write the number of squares and the way for each move.
+- **youdo-1** (line): ★ Describe the translation from C to D. squares
+  - M: Put a counter on C. Slide it to D: right or left first, then up or down.
+  - M: Count the squares for each move. Say which way it went.
+  - S: Start at C. Count the squares up or down to D.
+  - S: So write the number of squares and the way for each move.
+- **youdo-2** (line): ★ Describe the translation from E to F. squares squares
+  - M: Put a counter on E. Slide it to F: right or left first, then up or down.
+  - M: Count the squares for each move. Say which way it went.
+  - S: Start at E. Count the squares right or left until you are right under F.
+  - S: Then count the squares up or down to F.
+  - S: So write the number of squares and the way for each move: right or left first, then up or down.
+- **youdo-3** (line): ★★ Describe the translation from G to H. squares squares
+  - M: Put a counter on G. Slide it to H: right or left first, then up or down.
+  - M: Count the squares for each move. Say which way it went.
+  - S: Start at G. Count the squares right or left until you are right above H.
+  - S: Then count the squares up or down to H.
+  - S: So write the number of squares and the way for each move: right or left first, then up or down.
+- **exit-0** (pill): Describe the translation from A to B. ___ squares
+  - M: Put a counter on A. Slide it to B: right or left first, then up or down.
+  - M: Count the squares for each move. Say which way it went.
+  - S: Start at A. Count the squares right or left until you reach B.
+  - S: So write the number of squares and the way for each move.
+- **exit-1** (line): Describe the translation from X to Y. squares squares
+  - M: Put a counter on X. Slide it to Y: right or left first, then up or down.
+  - M: Count the squares for each move. Say which way it went.
+  - S: Start at X. Count the squares right or left until you are right under Y.
+  - S: Then count the squares up or down to Y.
+  - S: So write the number of squares and the way for each move: right or left first, then up or down.
+
+## g3-draw-2-d-shapes-on-a-grid
+- **pre-0** (quick): Plot (3, 5): 3 across, then 5 up.
+  - S: (3, 5): start at 0. Go 3 right along the x-axis.
+- **pre-1** (quick): Write the coordinates of B.
+  - S: Start at 0. Go along the x-axis until you are right under B. That number is the x-coordinate.
+- **youdo-4** (line): ★★ Write the coordinates of each vertex. A ( x across , y up ) B ( x across , y up ) C ( x across , y up )
+  - M: Make a big grid on the floor. Put a counter on 0. Slide it along the x-axis, then up to a point. Count the squares each way.
+  - M: Say the 2 counts in order: along first, then up.
+  - S: Start at 0. Go along the x-axis until you are right under A. That number is the x-coordinate.
+  - S: Then go up to A. Count the squares: that is the y-coordinate. Do the same for each point.
+  - S: So write each point as (x, y): along first, then up.
+
+## g3-plot-coordinates
+- **ido-0** (full): Plot (3, 7). Label it A.
+  - M: Make a big grid on the floor. Put a counter on 0. Slide it 3 along the x-axis, then 7 up. Put it down there.
+  - M: Check the order: along first, then up. (3, 7) is not the same point as (7, 3).
+  - S: A (3, 7): start at 0. Go 3 right along the x-axis.
+  - S: From there, go 7 up along the dashed line. Do not go up first.
+  - S: So mark the point with a cross and write its letter.
+- **ido-2** (full): Plot (1, 8), (3, 6) and (5, 4). Join them.
+  - M: Make a big grid on the floor. Put a counter on 0. Slide it 1 along the x-axis, then 8 up. Put it down there.
+  - M: Check the order: along first, then up. (1, 8) is not the same point as (8, 1).
+  - S: (1, 8): start at 0. Go 1 right along the x-axis.
+  - S: From there, go 8 up along the dashed line. Do not go up first. Do the same for each point.
+  - S: So mark each point with a cross. Join the points with a ruler.
+- **wedo-0** (full): Plot (0, 5) and (5, 0). Label them G and H.
+  - M: Make a big grid on the floor. Put a counter on 0. Slide it 5 along the x-axis. Put it down there.
+  - M: Check the order: along first, then up. (5, 0) is not the same point as (0, 5).
+  - S: H (5, 0): start at 0. Go 5 right along the x-axis.
+  - S: The y-coordinate is 0, so stay on the x-axis. Do the same for each point.
+  - S: So mark each point with a cross and write its letter.
+- **wedo-1** (line): Plot (1, 3), (2, 3), (3, 3) and (4, 3). Join them.
+  - M: Make a big grid on the floor. Put a counter on 0. Slide it 1 along the x-axis, then 3 up. Put it down there.
+  - M: Check the order: along first, then up. (1, 3) is not the same point as (3, 1).
+  - S: (1, 3): start at 0. Go 1 right along the x-axis.
+  - S: From there, go 3 up along the dashed line. Do not go up first. Do the same for each point.
+  - S: So mark each point with a cross. Join the points with a ruler.
+- **youdo-0** (line): ★ Plot (4, 2). Label it A.
+  - M: Make a big grid on the floor. Put a counter on 0. Slide it 4 along the x-axis, then 2 up. Put it down there.
+  - M: Check the order: along first, then up. (4, 2) is not the same point as (2, 4).
+  - S: A (4, 2): start at 0. Go 4 right along the x-axis.
+  - S: From there, go 2 up along the dashed line. Do not go up first.
+  - S: So mark the point with a cross and write its letter.
+- **youdo-1** (line): ★ Plot (3, 1) and (1, 3). Label them B and C.
+  - M: Make a big grid on the floor. Put a counter on 0. Slide it 3 along the x-axis, then 1 up. Put it down there.
+  - M: Check the order: along first, then up. (3, 1) is not the same point as (1, 3).
+  - S: B (3, 1): start at 0. Go 3 right along the x-axis.
+  - S: From there, go 1 up along the dashed line. Do not go up first. Do the same for each point.
+  - S: So mark each point with a cross and write its letter.
+- **youdo-2** (line): ★ Plot the 3 points. Label them.
+  - M: Make a big grid on the floor. Put a counter on 0. Slide it 4 along the x-axis, then 4 up. Put it down there.
+  - M: Check the order: along first, then up.
+  - S: D (4, 4): start at 0. Go 4 right along the x-axis.
+  - S: From there, go 4 up along the dashed line. Do not go up first. Do the same for each point.
+  - S: So mark each point with a cross and write its letter.
+- **youdo-3** (line): ★★ Plot the 3 points. Label them.
+  - M: Make a big grid on the floor. Put a counter on 0. Slide it 7 along the x-axis, then 8 up. Put it down there.
+  - M: Check the order: along first, then up. (7, 8) is not the same point as (8, 7).
+  - S: J (7, 8): start at 0. Go 7 right along the x-axis.
+  - S: From there, go 8 up along the dashed line. Do not go up first. Do the same for each point.
+  - S: So mark each point with a cross and write its letter.
+- **youdo-4** (line): ★★ Plot X, Y and Z. Join them.
+  - M: Make a big grid on the floor. Put a counter on 0. Slide it 1 along the x-axis, then 3 up. Put it down there.
+  - M: Check the order: along first, then up. (1, 3) is not the same point as (3, 1).
+  - S: X (1, 3): start at 0. Go 1 right along the x-axis.
+  - S: From there, go 3 up along the dashed line. Do not go up first. Do the same for each point.
+  - S: So mark each point with a cross and write its letter. Join the points with a ruler.
+- **exit-0** (pill): Plot (5, 2). Label it P.
+  - M: Make a big grid on the floor. Put a counter on 0. Slide it 5 along the x-axis, then 2 up. Put it down there.
+  - M: Check the order: along first, then up. (5, 2) is not the same point as (2, 5).
+  - S: P (5, 2): start at 0. Go 5 right along the x-axis.
+  - S: From there, go 2 up along the dashed line. Do not go up first.
+  - S: So mark the point with a cross and write its letter.
+- **exit-1** (pill): Plot (0, 3). Label it Q.
+  - M: Make a big grid on the floor. Put a counter on 0. Slide it 3 up the y-axis. Put it down there.
+  - M: Check the order: along first, then up. (0, 3) is not the same point as (3, 0).
+  - S: Q (0, 3): the x-coordinate is 0, so stay on the y-axis.
+  - S: Go 3 up the y-axis.
+  - S: So mark the point with a cross and write its letter.
+- **youdo-8** (line): ★ Plot (2, 5). Label it A.
+  - M: Make a big grid on the floor. Put a counter on 0. Slide it 2 along the x-axis, then 5 up. Put it down there.
+  - M: Check the order: along first, then up. (2, 5) is not the same point as (5, 2).
+  - S: A (2, 5): start at 0. Go 2 right along the x-axis.
+  - S: From there, go 5 up along the dashed line. Do not go up first.
+  - S: So mark the point with a cross and write its letter.
+- **youdo-9** (line): ★ Plot (1, 4) and (5, 3). Label them B and C.
+  - M: Make a big grid on the floor. Put a counter on 0. Slide it 1 along the x-axis, then 4 up. Put it down there.
+  - M: Check the order: along first, then up. (1, 4) is not the same point as (4, 1).
+  - S: B (1, 4): start at 0. Go 1 right along the x-axis.
+  - S: From there, go 4 up along the dashed line. Do not go up first. Do the same for each point.
+  - S: So mark each point with a cross and write its letter.
+- **youdo-10** (line): ★★ Plot the 3 points. Label them.
+  - M: Make a big grid on the floor. Put a counter on 0. Slide it 5 along the x-axis, then 3 up. Put it down there.
+  - M: Check the order: along first, then up. (5, 3) is not the same point as (3, 5).
+  - S: J (5, 3): start at 0. Go 5 right along the x-axis.
+  - S: From there, go 3 up along the dashed line. Do not go up first. Do the same for each point.
+  - S: So mark each point with a cross and write its letter.
+- **youdo-11** (line): ★★ Plot X, Y and Z. Join them.
+  - M: Make a big grid on the floor. Put a counter on 0. Slide it 1 along the x-axis, then 1 up. Put it down there.
+  - M: Check the order: along first, then up.
+  - S: X (1, 1): start at 0. Go 1 right along the x-axis.
+  - S: From there, go 1 up along the dashed line. Do not go up first. Do the same for each point.
+  - S: So mark each point with a cross and write its letter. Join the points with a ruler.
+
+## g3-translate-on-a-grid
+- **pre-0** (quick): What are the coordinates of A?
+  - S: Start at 0. Go along the x-axis until you are right under A. That number is the x-coordinate.
+- **pre-1** (quick): How many squares from A to B?
+  - S: Start at A. Count the squares right or left until you reach B.
+- **ido-0** (full): Translate (2, 4) 4 squares right. Write the new coordinates. ( x across , y up )
+  - M: Put a counter on (2, 4) on a big grid. Slide it 4 squares right.
+  - M: Count each square as the counter moves. Look where it stops.
+  - S: Find (2, 4): 2 along, 4 up. The move starts here.
+  - S: Right and left change the x-coordinate: 2 + 4.
+  - S: There is no move up or down, so the y-coordinate does not change.
+  - S: So write the new coordinates.
+- **ido-1** (full): Translate (2, 4) 3 squares down. Write the new coordinates. ( x across , y up )
+  - M: Put a counter on (2, 4) on a big grid. Slide it 3 squares down.
+  - M: Count each square as the counter moves. Look where it stops.
+  - S: Find (2, 4): 2 along, 4 up. The move starts here.
+  - S: There is no move right or left, so the x-coordinate does not change.
+  - S: Up and down change the y-coordinate: 4 − 3.
+  - S: So write the new coordinates.
+- **ido-2** (full): Translate the rectangle 2 squares right and 3 squares up.
+  - M: Put a counter on each vertex of the rectangle.
+  - M: Slide every counter 2 squares right, then 3 squares up. The counters keep the same shape.
+  - S: Put a dot on each vertex of the rectangle.
+  - S: Move one vertex: count 2 squares right, then 3 squares up. Mark the new vertex.
+  - S: Do the same for each vertex. Count from the old vertex each time.
+  - S: So join the new vertices with a ruler. The new rectangle is the same size and faces the same way.
+- **wedo-0** (full): Translate B 2 squares right and 3 squares down. Mark it. Write the new coordinates. ( x across , y up )
+  - M: Put a counter on B on a big grid. Slide it 2 squares right, then 3 squares down.
+  - M: Count each square as the counter moves. Look where it stops.
+  - S: Find B. Read its coordinates: along the x-axis first, then up.
+  - S: Right and left change the x-coordinate: add 2.
+  - S: Up and down change the y-coordinate: take away 3.
+  - S: So mark the new point and write its coordinates.
+- **wedo-1** (line): Translate the triangle 4 squares right.
+  - M: Put a counter on each vertex of the triangle.
+  - M: Slide every counter 4 squares right. The counters keep the same shape.
+  - S: Put a dot on each vertex of the triangle.
+  - S: Move one vertex: count 4 squares right. Mark the new vertex.
+  - S: Do the same for each vertex. Count from the old vertex each time.
+  - S: So join the new vertices with a ruler. The new triangle is the same size and faces the same way.
+- **wedo-2** (line): Describe the translation from A to B. squares right squares up
+  - M: Put a counter on A. Slide it to B: right or left first, then up or down.
+  - M: Count the squares for each move. Say which way it went.
+  - S: Start at A. Count the squares right or left until you are right under B.
+  - S: Then count the squares up or down to B.
+  - S: So write the number of squares and the way for each move: right or left first, then up or down.
+- **youdo-0** (line): ★ Translate (1, 3) 3 squares right. Write the new coordinates. ( x across , y up )
+  - M: Put a counter on (1, 3) on a big grid. Slide it 3 squares right.
+  - M: Count each square as the counter moves. Look where it stops.
+  - S: Find (1, 3): 1 along, 3 up. The move starts here.
+  - S: Right and left change the x-coordinate: 1 + 3.
+  - S: There is no move up or down, so the y-coordinate does not change.
+  - S: So write the new coordinates.
+- **youdo-3** (line): ★★ Translate (1, 2) 5 squares right and 2 squares up. Write the new coordinates. ( x across , y up )
+  - M: Put a counter on (1, 2) on a big grid. Slide it 5 squares right, then 2 squares up.
+  - M: Count each square as the counter moves. Look where it stops.
+  - S: Find (1, 2): 1 along, 2 up. The move starts here.
+  - S: Right and left change the x-coordinate: 1 + 5.
+  - S: Up and down change the y-coordinate: 2 + 2.
+  - S: So write the new coordinates.
+- **exit-0** (pill): Translate (2, 5) 4 squares right and 2 squares down. Write the new coordinates. ( , )
+  - M: Put a counter on (2, 5) on a big grid. Slide it 4 squares right, then 2 squares down.
+  - M: Count each square as the counter moves. Look where it stops.
+  - S: Find (2, 5): 2 along, 5 up. The move starts here.
+  - S: Right and left change the x-coordinate: 2 + 4.
+  - S: Up and down change the y-coordinate: 5 − 2.
+  - S: So write the new coordinates.
+- **exit-1** (pill): A is at (1, 1). B is at (4, 3). Describe the translation from A to B. squares right squares up
+  - M: Put a counter on A. Slide it to B: right or left first, then up or down.
+  - M: Count the squares for each move. Say which way it went.
+  - S: Right or left: count along the x-axis from 1 to 4.
+  - S: Up or down: count from 1 to 3.
+  - S: So write the number of squares and the way for each move: right or left first, then up or down.
+- **youdo-1** (line): ★ Translate (3, 1) 2 squares up. Write the new coordinates. ( x across , y up )
+  - M: Put a counter on (3, 1) on a big grid. Slide it 2 squares up.
+  - M: Count each square as the counter moves. Look where it stops.
+  - S: Find (3, 1): 3 along, 1 up. The move starts here.
+  - S: There is no move right or left, so the x-coordinate does not change.
+  - S: Up and down change the y-coordinate: 1 + 2.
+  - S: So write the new coordinates.
+- **youdo-4** (line): ★★ Translate the square 3 squares right and 1 square down.
+  - M: Put a counter on each vertex of the square.
+  - M: Slide every counter 3 squares right, then 1 square down. The counters keep the same shape.
+  - S: Put a dot on each vertex of the square.
+  - S: Move one vertex: count 3 squares right, then 1 square down. Mark the new vertex.
+  - S: Do the same for each vertex. Count from the old vertex each time.
+  - S: So join the new vertices with a ruler. The new square is the same size and faces the same way.
+- **youdo-5** (line): ★★ Describe the translation from A to B. squares left squares down
+  - M: Put a counter on A. Slide it to B: right or left first, then up or down.
+  - M: Count the squares for each move. Say which way it went.
+  - S: Start at A. Count the squares right or left until you are right above B.
+  - S: Then count the squares up or down to B.
+  - S: So write the number of squares and the way for each move: right or left first, then up or down.
+- **youdo-7** (line): ★★★ A rectangle has vertices (1, 2), (3, 2), (3, 4) and (1, 4). Translate it 3 squares right and 2 squares up. Write the 4 new vertices.
+  - M: Put a counter on each vertex of the rectangle.
+  - M: Slide every counter 3 squares right, then 2 squares up. The counters keep the same shape.
+  - S: The vertices are (1, 2), (3, 2), (3, 4) and (1, 4).
+  - S: 3 right: add 3 to each x-coordinate.
+  - S: 2 up: add 2 to each y-coordinate.
+  - S: So write the 4 new vertices.
+
+## g4-estimate-volume
+- **warm-1** (quick): Translation(4, 2) moves 3 up: new point?
+  - S: Find (4, 2): 4 along, 2 up. The move starts here.
+
+## g4-read-and-plot-coordinates
+- **ido-2** (full): Plot the 5 points.
+  - M: Make a big grid on the floor. Put a counter on 0. Slide it 2 along the x-axis, then 4 up. Put it down there.
+  - M: Check the order: along first, then up. (2, 4) is not the same point as (4, 2).
+  - S: (2, 4): start at 0. Go 2 right along the x-axis.
+  - S: From there, go 4 up along the dashed line. Do not go up first. Do the same for each point.
+  - S: So mark each point with a cross.
+- **youdo-0** (line): ★ Write the coordinates of A, B and C.
+  - M: Make a big grid on the floor. Put a counter on 0. Slide it along the x-axis, then up to a point. Count the squares each way.
+  - M: Say the 2 counts in order: along first, then up.
+  - S: Start at 0. Go along the x-axis until you are right under A. That number is the x-coordinate.
+  - S: Then go up to A. Count the squares: that is the y-coordinate. Do the same for each point.
+  - S: So write each point as (x, y): along first, then up.
+- **youdo-1** (line): ★ Plot the 3 points. Label them.
+  - M: Make a big grid on the floor. Put a counter on 0. Slide it 3 along the x-axis, then 8 up. Put it down there.
+  - M: Check the order: along first, then up. (3, 8) is not the same point as (8, 3).
+  - S: D (3, 8): start at 0. Go 3 right along the x-axis.
+  - S: From there, go 8 up along the dashed line. Do not go up first. Do the same for each point.
+  - S: So mark each point with a cross and write its letter.
+- **exit-0** (pill): Write the coordinates of A.
+  - M: Make a big grid on the floor. Put a counter on 0. Slide it along the x-axis, then up to A. Count the squares each way.
+  - M: Say the 2 counts in order: along first, then up.
+  - S: Start at 0. Go along the x-axis until you are right under A. That number is the x-coordinate.
+  - S: Then go up to A. Count the squares: that is the y-coordinate.
+  - S: So write the coordinates as (x, y): along first, then up.
+- **exit-1** (line): Plot (0, 7). Label it B.
+  - M: Make a big grid on the floor. Put a counter on 0. Slide it 7 up the y-axis. Put it down there.
+  - M: Check the order: along first, then up. (0, 7) is not the same point as (7, 0).
+  - S: B (0, 7): the x-coordinate is 0, so stay on the y-axis.
+  - S: Go 7 up the y-axis.
+  - S: So mark the point with a cross and write its letter.
+
+## g4-reflection-in-horizontal-and-vertical-lines
+- **warm-1** (quick): Translation(5, 2) moves 3 up: new point?
+  - S: Find (5, 2): 5 along, 2 up. The move starts here.
+- **pre-0** (quick): What are the coordinates of A?
+  - S: Start at 0. Go along the x-axis until you are right under A. That number is the x-coordinate.
+- **ido-0** (full): Reflect point A in the dashed line. Write the coordinates of the image.
+  - M: Put a counter on A. Lay a ruler on the line: it is the mirror.
+  - M: Count the squares from the counter to the ruler. Count the same number of squares on the other side. Put a new counter there.
+  - S: Count the squares from A straight across to the line.
+  - S: Count the same number of squares on the other side of the line. The image stays in the same row.
+  - S: So mark the image and write its coordinates.
+- **ido-1** (full): Reflect the triangle in the vertical line.
+  - M: Put a counter on each vertex. Lay a ruler on the line: it is the mirror.
+  - M: Count the squares from each counter to the ruler. Count the same number of squares on the other side. Put a new counter there.
+  - S: Count the squares from one vertex straight across to the line.
+  - S: Count the same number of squares on the other side of the line. The new vertex stays in the same row.
+  - S: Do the same for each vertex. A vertex on the line stays where it is.
+  - S: So join the new vertices with a ruler. The new triangle is flipped, like in a mirror.
+- **ido-2** (full): Reflect the rectangle in the horizontal line.
+  - M: Put a counter on each vertex. Lay a ruler on the line: it is the mirror.
+  - M: Count the squares from each counter to the ruler. Count the same number of squares on the other side. Put a new counter there.
+  - S: Count the squares from one vertex straight across to the line.
+  - S: Count the same number of squares on the other side of the line. The new vertex stays in the same column.
+  - S: Do the same for each vertex. A vertex on the line stays where it is.
+  - S: So join the new vertices with a ruler. The new rectangle is flipped, like in a mirror.
+- **wedo-1** (line): Reflect the shape in the vertical line.
+  - M: Put a counter on each vertex. Lay a ruler on the line: it is the mirror.
+  - M: Count the squares from each counter to the ruler. Count the same number of squares on the other side. Put a new counter there.
+  - S: Count the squares from one vertex straight across to the line.
+  - S: Count the same number of squares on the other side of the line. The new vertex stays in the same row.
+  - S: Do the same for each vertex. A vertex on the line stays where it is.
+  - S: So join the new vertices with a ruler. The new shape is flipped, like in a mirror.
+- **wedo-2** (line): Reflect the triangle in the horizontal line.
+  - M: Put a counter on each vertex. Lay a ruler on the line: it is the mirror.
+  - M: Count the squares from each counter to the ruler. Count the same number of squares on the other side. Put a new counter there.
+  - S: Count the squares from one vertex straight across to the line.
+  - S: Count the same number of squares on the other side of the line. The new vertex stays in the same column.
+  - S: Do the same for each vertex. A vertex on the line stays where it is.
+  - S: So join the new vertices with a ruler. The new triangle is flipped, like in a mirror.
+- **youdo-0** (line): ★ Reflect point B in the dashed line. Write the coordinates of the image.
+  - M: Put a counter on B. Lay a ruler on the line: it is the mirror.
+  - M: Count the squares from the counter to the ruler. Count the same number of squares on the other side. Put a new counter there.
+  - S: Count the squares from B straight across to the line.
+  - S: Count the same number of squares on the other side of the line. The image stays in the same row.
+  - S: So mark the image and write its coordinates.
+- **youdo-1** (line): ★ Reflect the rectangle in the vertical line.
+  - M: Put a counter on each vertex. Lay a ruler on the line: it is the mirror.
+  - M: Count the squares from each counter to the ruler. Count the same number of squares on the other side. Put a new counter there.
+  - S: Count the squares from one vertex straight across to the line.
+  - S: Count the same number of squares on the other side of the line. The new vertex stays in the same row.
+  - S: Do the same for each vertex. A vertex on the line stays where it is.
+  - S: So join the new vertices with a ruler. The new rectangle is flipped, like in a mirror.
+- **youdo-2** (line): ★ Reflect the square in the horizontal line.
+  - M: Put a counter on each vertex. Lay a ruler on the line: it is the mirror.
+  - M: Count the squares from each counter to the ruler. Count the same number of squares on the other side. Put a new counter there.
+  - S: Count the squares from one vertex straight across to the line.
+  - S: Count the same number of squares on the other side of the line. The new vertex stays in the same column.
+  - S: Do the same for each vertex. A vertex on the line stays where it is.
+  - S: So join the new vertices with a ruler. The new square is flipped, like in a mirror.
+- **youdo-4** (line): ★★ Reflect the triangle in the horizontal line.
+  - M: Put a counter on each vertex. Lay a ruler on the line: it is the mirror.
+  - M: Count the squares from each counter to the ruler. Count the same number of squares on the other side. Put a new counter there.
+  - S: Count the squares from one vertex straight across to the line.
+  - S: Count the same number of squares on the other side of the line. The new vertex stays in the same column.
+  - S: Do the same for each vertex. A vertex on the line stays where it is.
+  - S: So join the new vertices with a ruler. The new triangle is flipped, like in a mirror.
+- **youdo-5** (line): ★★ The triangle touches the line. Reflect it in the vertical line.
+  - M: Put a counter on each vertex. Lay a ruler on the line: it is the mirror.
+  - M: Count the squares from each counter to the ruler. Count the same number of squares on the other side. Put a new counter there.
+  - S: Count the squares from one vertex straight across to the line.
+  - S: Count the same number of squares on the other side of the line. The new vertex stays in the same row.
+  - S: Do the same for each vertex. A vertex on the line stays where it is.
+  - S: So join the new vertices with a ruler. The new triangle is flipped, like in a mirror.
+
+## g4-translation
+- **pre-0** (quick): How many squares from A to B?
+  - S: Start at A. Count the squares right or left until you reach B.
+- **pre-2** (quick): Move A 3 squares down.
+  - S: Start at A. Count 3 squares down, along the dashed line.
+- **ido-1** (full): Translate the square 3 squares right.
+  - M: Put a counter on each vertex of the square.
+  - M: Slide every counter 3 squares right. The counters keep the same shape.
+  - S: Put a dot on each vertex of the square.
+  - S: Move one vertex: count 3 squares right. Mark the new vertex.
+  - S: Do the same for each vertex. Count from the old vertex each time.
+  - S: So join the new vertices with a ruler. The new square is the same size and faces the same way.
+- **ido-2** (full): Describe the translation from A to B. squares right and squares down
+  - M: Put a counter on the corner of shape A. Slide it to the same corner of shape B: right or left first, then up or down.
+  - M: Count the squares for each move. Say which way it went.
+  - S: Pick one corner of shape A. Find the same corner of shape B.
+  - S: Start at the corner of shape A. Count the squares right or left until you are right above the same corner of shape B.
+  - S: Then count the squares up or down to the same corner of shape B.
+  - S: So write the number of squares and the way for each move: right or left first, then up or down.
+- **wedo-0** (full): Translate the triangle 5 squares left.
+  - M: Put a counter on each vertex of the triangle.
+  - M: Slide every counter 5 squares left. The counters keep the same shape.
+  - S: Put a dot on each vertex of the triangle.
+  - S: Move one vertex: count 5 squares left. Mark the new vertex.
+  - S: Do the same for each vertex. Count from the old vertex each time.
+  - S: So join the new vertices with a ruler. The new triangle is the same size and faces the same way.
+- **wedo-1** (line): Translate the rectangle 2 squares right and 3 squares down.
+  - M: Put a counter on each vertex of the rectangle.
+  - M: Slide every counter 2 squares right, then 3 squares down. The counters keep the same shape.
+  - S: Put a dot on each vertex of the rectangle.
+  - S: Move one vertex: count 2 squares right, then 3 squares down. Mark the new vertex.
+  - S: Do the same for each vertex. Count from the old vertex each time.
+  - S: So join the new vertices with a ruler. The new rectangle is the same size and faces the same way.
+- **wedo-2** (line): Describe the translation from A to B. squares left right squares up down
+  - M: Put a counter on the corner of shape A. Slide it to the same corner of shape B: right or left first, then up or down.
+  - M: Count the squares for each move. Say which way it went.
+  - S: Pick one corner of shape A. Find the same corner of shape B.
+  - S: Start at the corner of shape A. Count the squares right or left until you are right under the same corner of shape B.
+  - S: Then count the squares up or down to the same corner of shape B.
+  - S: So write the number of squares and the way for each move: right or left first, then up or down.
+- **youdo-0** (line): ★ Translate the point 3 squares right and 1 square down. Mark it.
+  - M: Put a counter on A on a big grid. Slide it 3 squares right, then 1 square down.
+  - M: Count each square as the counter moves. Look where it stops.
+  - S: Start at A. Count 3 squares right, along the dashed line.
+  - S: From there, count 1 square down.
+  - S: So mark the new point.
+- **youdo-1** (line): ★ Translate the square 4 squares left.
+  - M: Put a counter on each vertex of the square.
+  - M: Slide every counter 4 squares left. The counters keep the same shape.
+  - S: Put a dot on each vertex of the square.
+  - S: Move one vertex: count 4 squares left. Mark the new vertex.
+  - S: Do the same for each vertex. Count from the old vertex each time.
+  - S: So join the new vertices with a ruler. The new square is the same size and faces the same way.
+- **youdo-2** (line): ★ A moves right to B. How many squares? squares
+  - M: Put a counter on the corner of shape A. Slide it to the same corner of shape B: right or left first, then up or down.
+  - M: Count the squares for each move. Say which way it went.
+  - S: Pick one corner of shape A. Find the same corner of shape B.
+  - S: Start at the corner of shape A. Count the squares right or left until you reach the same corner of shape B.
+  - S: So write the number of squares and the way for each move.
+- **youdo-3** (line): ★★ Translate the triangle 3 squares right and 2 squares up.
+  - M: Put a counter on each vertex of the triangle.
+  - M: Slide every counter 3 squares right, then 2 squares up. The counters keep the same shape.
+  - S: Put a dot on each vertex of the triangle.
+  - S: Move one vertex: count 3 squares right, then 2 squares up. Mark the new vertex.
+  - S: Do the same for each vertex. Count from the old vertex each time.
+  - S: So join the new vertices with a ruler. The new triangle is the same size and faces the same way.
+- **youdo-4** (line): ★★ Describe the translation from A to B. squares left right squares up down
+  - M: Put a counter on the corner of shape A. Slide it to the same corner of shape B: right or left first, then up or down.
+  - M: Count the squares for each move. Say which way it went.
+  - S: Pick one corner of shape A. Find the same corner of shape B.
+  - S: Start at the corner of shape A. Count the squares right or left until you are right above the same corner of shape B.
+  - S: Then count the squares up or down to the same corner of shape B.
+  - S: So write the number of squares and the way for each move: right or left first, then up or down.
+- **exit-0** (pill): Translate the shape 5 squares right and 3 squares down.
+  - M: Put a counter on each vertex of the shape.
+  - M: Slide every counter 5 squares right, then 3 squares down. The counters keep the same shape.
+  - S: Put a dot on each vertex of the shape.
+  - S: Move one vertex: count 5 squares right, then 3 squares down. Mark the new vertex.
+  - S: Do the same for each vertex. Count from the old vertex each time.
+  - S: So join the new vertices with a ruler. The new shape is the same size and faces the same way.
+- **exit-1** (line): Describe the translation from A to B. squares left right squares up down
+  - M: Put a counter on the corner of shape A. Slide it to the same corner of shape B: right or left first, then up or down.
+  - M: Count the squares for each move. Say which way it went.
+  - S: Pick one corner of shape A. Find the same corner of shape B.
+  - S: Start at the corner of shape A. Count the squares right or left until you are right above the same corner of shape B.
+  - S: Then count the squares up or down to the same corner of shape B.
+  - S: So write the number of squares and the way for each move: right or left first, then up or down.
+
+## g4-translation-with-coordinates
+- **pre-0** (quick): What are the coordinates of A?
+  - S: Start at 0. Go along the x-axis until you are right under A. That number is the x-coordinate.
+- **pre-2** (quick): How many squares from A to B?
+  - S: Start at A. Count the squares right or left until you reach B.
+- **ido-0** (full): Translate A 4 squares right. Write the new coordinates.
+  - M: Put a counter on A on a big grid. Slide it 4 squares right.
+  - M: Count each square as the counter moves. Look where it stops.
+  - S: Find A. Read its coordinates: along the x-axis first, then up.
+  - S: Right and left change the x-coordinate: add 4.
+  - S: There is no move up or down, so the y-coordinate does not change.
+  - S: So write the new coordinates.
+- **ido-1** (full): Translate B 1 square right and 2 squares up. Write the new coordinates.
+  - M: Put a counter on B on a big grid. Slide it 1 square right, then 2 squares up.
+  - M: Count each square as the counter moves. Look where it stops.
+  - S: Find B. Read its coordinates: along the x-axis first, then up.
+  - S: Right and left change the x-coordinate: add 1.
+  - S: Up and down change the y-coordinate: add 2.
+  - S: So write the new coordinates.
+- **ido-2** (full): Translate the rectangle 3 squares right and 5 squares up.
+  - M: Put a counter on each vertex of the rectangle.
+  - M: Slide every counter 3 squares right, then 5 squares up. The counters keep the same shape.
+  - S: Put a dot on each vertex of the rectangle.
+  - S: Move one vertex: count 3 squares right, then 5 squares up. Mark the new vertex.
+  - S: Do the same for each vertex. Count from the old vertex each time.
+  - S: So join the new vertices with a ruler. The new rectangle is the same size and faces the same way.
+- **wedo-0** (full): Translate (9, 6) 1 square left and 2 squares down. Write the new coordinates.
+  - M: Put a counter on (9, 6) on a big grid. Slide it 1 square left, then 2 squares down.
+  - M: Count each square as the counter moves. Look where it stops.
+  - S: Find (9, 6): 9 along, 6 up. The move starts here.
+  - S: Right and left change the x-coordinate: 9 − 1.
+  - S: Up and down change the y-coordinate: 6 − 2.
+  - S: So write the new coordinates.
+- **wedo-1** (line): Translate (2, 7) 4 squares right and 3 squares down. Write the new coordinates.
+  - M: Put a counter on (2, 7) on a big grid. Slide it 4 squares right, then 3 squares down.
+  - M: Count each square as the counter moves. Look where it stops.
+  - S: Find (2, 7): 2 along, 7 up. The move starts here.
+  - S: Right and left change the x-coordinate: 2 + 4.
+  - S: Up and down change the y-coordinate: 7 − 3.
+  - S: So write the new coordinates.
+- **youdo-0** (line): ★ Translate (2, 3) 3 squares right. Write the new coordinates.
+  - M: Put a counter on (2, 3) on a big grid. Slide it 3 squares right.
+  - M: Count each square as the counter moves. Look where it stops.
+  - S: Find (2, 3): 2 along, 3 up. The move starts here.
+  - S: Right and left change the x-coordinate: 2 + 3.
+  - S: There is no move up or down, so the y-coordinate does not change.
+  - S: So write the new coordinates.
+- **youdo-1** (line): ★ Translate (6, 7) 2 squares down. Write the new coordinates.
+  - M: Put a counter on (6, 7) on a big grid. Slide it 2 squares down.
+  - M: Count each square as the counter moves. Look where it stops.
+  - S: Find (6, 7): 6 along, 7 up. The move starts here.
+  - S: There is no move right or left, so the x-coordinate does not change.
+  - S: Up and down change the y-coordinate: 7 − 2.
+  - S: So write the new coordinates.
+- **youdo-2** (line): ★ Translate the triangle 4 squares right.
+  - M: Put a counter on each vertex of the triangle.
+  - M: Slide every counter 4 squares right. The counters keep the same shape.
+  - S: Put a dot on each vertex of the triangle.
+  - S: Move one vertex: count 4 squares right. Mark the new vertex.
+  - S: Do the same for each vertex. Count from the old vertex each time.
+  - S: So join the new vertices with a ruler. The new triangle is the same size and faces the same way.
+- **youdo-4** (line): ★★ Translate (15, 20) 10 right and 5 down. Write the new coordinates.
+  - M: Put a counter on (15, 20) on a big grid. Slide it 10 squares right, then 5 squares down.
+  - M: Count each square as the counter moves. Look where it stops.
+  - S: Find (15, 20): 15 along, 20 up. The move starts here.
+  - S: Right and left change the x-coordinate: 15 + 10.
+  - S: Up and down change the y-coordinate: 20 − 5.
+  - S: So write the new coordinates.
+- **youdo-5** (line): ★★ Describe the translation from A to B. right and up
+  - M: Put a counter on A. Slide it to B: right or left first, then up or down.
+  - M: Count the squares for each move. Say which way it went.
+  - S: Start at A. Count the squares right or left until you are right under B.
+  - S: Then count the squares up or down to B.
+  - S: So write the number of squares and the way for each move: right or left first, then up or down.
+- **youdo-6** (line): ★★★ A rectangle has vertices (2, 1), (6, 1), (6, 4) and (2, 4). It is translated 3 right and 4 up. Write the new vertices.
+  - M: Put a counter on each vertex of the rectangle.
+  - M: Slide every counter 3 squares right, then 4 squares up. The counters keep the same shape.
+  - S: The vertices are (2, 1), (6, 1), (6, 4) and (2, 4).
+  - S: 3 right: add 3 to each x-coordinate.
+  - S: 4 up: add 4 to each y-coordinate.
+  - S: So write the 4 new vertices.
+- **exit-0** (pill): Translate (5, 3) 2 right and 4 up. Write the new coordinates.
+  - M: Put a counter on (5, 3) on a big grid. Slide it 2 squares right, then 4 squares up.
+  - M: Count each square as the counter moves. Look where it stops.
+  - S: Find (5, 3): 5 along, 3 up. The move starts here.
+  - S: Right and left change the x-coordinate: 5 + 2.
+  - S: Up and down change the y-coordinate: 3 + 4.
+  - S: So write the new coordinates.
+- **exit-1** (pill): Translate (8, 6) 3 left and 5 down. Write the new coordinates.
+  - M: Put a counter on (8, 6) on a big grid. Slide it 3 squares left, then 5 squares down.
+  - M: Count each square as the counter moves. Look where it stops.
+  - S: Find (8, 6): 8 along, 6 up. The move starts here.
+  - S: Right and left change the x-coordinate: 8 − 3.
+  - S: Up and down change the y-coordinate: 6 − 5.
+  - S: So write the new coordinates.
+- **youdo-8** (line): ★ Translate (3, 4) 5 squares right. Write the new coordinates.
+  - M: Put a counter on (3, 4) on a big grid. Slide it 5 squares right.
+  - M: Count each square as the counter moves. Look where it stops.
+  - S: Find (3, 4): 3 along, 4 up. The move starts here.
+  - S: Right and left change the x-coordinate: 3 + 5.
+  - S: There is no move up or down, so the y-coordinate does not change.
+  - S: So write the new coordinates.
+- **youdo-9** (line): ★ Translate (7, 9) 3 squares down. Write the new coordinates.
+  - M: Put a counter on (7, 9) on a big grid. Slide it 3 squares down.
+  - M: Count each square as the counter moves. Look where it stops.
+  - S: Find (7, 9): 7 along, 9 up. The move starts here.
+  - S: There is no move right or left, so the x-coordinate does not change.
+  - S: Up and down change the y-coordinate: 9 − 3.
+  - S: So write the new coordinates.
+- **youdo-10** (line): ★★ Translate the triangle 2 squares right and 3 squares up.
+  - M: Put a counter on each vertex of the triangle.
+  - M: Slide every counter 2 squares right, then 3 squares up. The counters keep the same shape.
+  - S: Put a dot on each vertex of the triangle.
+  - S: Move one vertex: count 2 squares right, then 3 squares up. Mark the new vertex.
+  - S: Do the same for each vertex. Count from the old vertex each time.
+  - S: So join the new vertices with a ruler. The new triangle is the same size and faces the same way.
+
+## g5-add-and-subtract-simple-fractions
+- **warm-2** (quick): CoordinatesWrite the coordinates of point C.
+  - S: Start at 0. Go along the x-axis until you are right under C. That number is the x-coordinate.
+
+## g5-compare-and-order-denominator
+- **warm-2** (quick): CoordinatesWrite the coordinates of point B.
+  - S: Start at 0. Go along the x-axis until you are right under B. That number is the x-coordinate.
+
+## g5-equivalent-fractions-and-simplifying
+- **warm-1** (quick): CoordinatesWrite the coordinates of point A.
+  - S: Start at 0. Go along the x-axis until you are right under A. That number is the x-coordinate.
+
+## g5-read-and-plot-points-in-four-quadrants
+- **pre-1** (quick): A = ( , )
+  - S: Start at 0. Go along the x-axis until you are right under A. That number is the x-coordinate.
+- **ido-0** (full): Write the coordinates of A. ( x across , y up )
+  - M: Make a big grid on the floor. Put a counter on 0. Slide it right or left along the x-axis, then up or down to A. Count the squares each way.
+  - M: Say the 2 counts in order: across first, then up or down.
+  - S: Start at 0. Go along the x-axis until you are right under A. That number is the x-coordinate. Left of 0 is negative.
+  - S: Then go up or down to A. Count the squares: that is the y-coordinate. Down from 0 is negative.
+  - S: So write the coordinates as (x, y): across first, then up or down.
+- **ido-1** (full): Write the coordinates of B. ( x across , y up )
+  - M: Make a big grid on the floor. Put a counter on 0. Slide it right or left along the x-axis, then up or down to B. Count the squares each way.
+  - M: Say the 2 counts in order: across first, then up or down.
+  - S: Start at 0. Go along the x-axis until you are right under B. That number is the x-coordinate. Left of 0 is negative.
+  - S: Then go up or down to B. Count the squares: that is the y-coordinate. Down from 0 is negative.
+  - S: So write the coordinates as (x, y): across first, then up or down.
+- **ido-2** (full): Write the coordinates of C. ( x across , y up )
+  - M: Make a big grid on the floor. Put a counter on 0. Slide it right or left along the x-axis, then up or down to C. Count the squares each way.
+  - M: Say the 2 counts in order: across first, then up or down.
+  - S: Start at 0. Go along the x-axis until you are right above C. That number is the x-coordinate. Left of 0 is negative.
+  - S: Then go up or down to C. Count the squares: that is the y-coordinate. Down from 0 is negative.
+  - S: So write the coordinates as (x, y): across first, then up or down.
+- **wedo-0** (full): Write the coordinates of D. ( x across , y up )
+  - M: Make a big grid on the floor. Put a counter on 0. Slide it right or left along the x-axis, then up or down to D. Count the squares each way.
+  - M: Say the 2 counts in order: across first, then up or down.
+  - S: Start at 0. Go along the x-axis until you are right above D. That number is the x-coordinate. Left of 0 is negative.
+  - S: Then go up or down to D. Count the squares: that is the y-coordinate. Down from 0 is negative.
+  - S: So write the coordinates as (x, y): across first, then up or down.
+- **wedo-1** (line): Plot P (2, −4) and Q (−3, −1).
+  - M: Make a big grid on the floor. Put a counter on 0. Slide it 2 right along the x-axis, then 4 down. Put it down there.
+  - M: Check the order: along first, then up or down. (2, −4) is not the same point as (−4, 2).
+  - S: P (2, −4): start at 0. Go 2 right along the x-axis.
+  - S: From there, go 4 down along the dashed line. Do not go down first. Do the same for each point.
+  - S: So mark each point with a cross and write its letter.
+- **youdo-0** (line): ★ Write the coordinates of F. ( x across , y up )
+  - M: Make a big grid on the floor. Put a counter on 0. Slide it right or left along the x-axis, then up or down to F. Count the squares each way.
+  - M: Say the 2 counts in order: across first, then up or down.
+  - S: Start at 0. Go along the x-axis until you are right under F. That number is the x-coordinate. Left of 0 is negative.
+  - S: Then go up or down to F. Count the squares: that is the y-coordinate. Down from 0 is negative.
+  - S: So write the coordinates as (x, y): across first, then up or down.
+- **youdo-1** (line): ★ Write the coordinates of H. ( x across , y up )
+  - M: Make a big grid on the floor. Put a counter on 0. Slide it right or left along the x-axis, then up or down to H. Count the squares each way.
+  - M: Say the 2 counts in order: across first, then up or down.
+  - S: Start at 0. Go along the x-axis until you are right above H. That number is the x-coordinate. Left of 0 is negative.
+  - S: Then go up or down to H. Count the squares: that is the y-coordinate. Down from 0 is negative.
+  - S: So write the coordinates as (x, y): across first, then up or down.
+- **youdo-3** (line): ★★ Plot J (−4, −4) and K (0, 3).
+  - M: Make a big grid on the floor. Put a counter on 0. Slide it 4 left along the x-axis, then 4 down. Put it down there.
+  - M: Check the order: along first, then up or down.
+  - S: J (−4, −4): start at 0. Go 4 left along the x-axis.
+  - S: From there, go 4 down along the dashed line. Do not go down first. Do the same for each point.
+  - S: So mark each point with a cross and write its letter.
+- **exit-0** (pill): Write the coordinates of T. ( , )
+  - M: Make a big grid on the floor. Put a counter on 0. Slide it right or left along the x-axis, then up or down to T. Count the squares each way.
+  - M: Say the 2 counts in order: across first, then up or down.
+  - S: Start at 0. Go along the x-axis until you are right above T. That number is the x-coordinate. Left of 0 is negative.
+  - S: Then go up or down to T. Count the squares: that is the y-coordinate. Down from 0 is negative.
+  - S: So write the coordinates as (x, y): across first, then up or down.
+- **youdo-5** (line): ★★ Write the coordinates of M and N. M = ( x across , y up ) N = ( x across , y up )
+  - M: Make a big grid on the floor. Put a counter on 0. Slide it right or left along the x-axis, then up or down to a point. Count the squares each way.
+  - M: Say the 2 counts in order: across first, then up or down.
+  - S: Start at 0. Go along the x-axis until you are right above M. That number is the x-coordinate. Left of 0 is negative.
+  - S: Then go up or down to M. Count the squares: that is the y-coordinate. Down from 0 is negative. Do the same for each point.
+  - S: So write each point as (x, y): across first, then up or down.
+
+## g5-reflections
+- **ido-0** (full): Reflect A in the y-axis. Mark it B. Write the coordinates of B. ( x across , y up )
+  - M: Put a counter on A. Lay a ruler on the y-axis: it is the mirror.
+  - M: Count the squares from the counter to the ruler. Count the same number of squares on the other side. Put a new counter there.
+  - S: Count the squares from A straight across to the y-axis.
+  - S: Count the same number of squares on the other side of the y-axis. The image stays in the same row.
+  - S: So mark B there and write its coordinates.
+- **ido-1** (full): Reflect the triangle in the y-axis. Write the new vertices. ( x across , y up ) ( x across , y up ) ( x across , y up )
+  - M: Put a counter on each vertex. Lay a ruler on the y-axis: it is the mirror.
+  - M: Count the squares from each counter to the ruler. Count the same number of squares on the other side. Put a new counter there.
+  - S: Count the squares from one vertex straight across to the y-axis.
+  - S: Count the same number of squares on the other side of the y-axis. The new vertex stays in the same row.
+  - S: Do the same for each vertex. A vertex on the line stays where it is.
+  - S: So write the new vertices.
+- **ido-2** (full): Reflect the rectangle in the x-axis. Draw it.
+  - M: Put a counter on each vertex. Lay a ruler on the x-axis: it is the mirror.
+  - M: Count the squares from each counter to the ruler. Count the same number of squares on the other side. Put a new counter there.
+  - S: Count the squares from one vertex straight across to the x-axis.
+  - S: Count the same number of squares on the other side of the x-axis. The new vertex stays in the same column.
+  - S: Do the same for each vertex. A vertex on the line stays where it is.
+  - S: So join the new vertices with a ruler. The new rectangle is flipped, like in a mirror.
+- **wedo-0** (full): Reflect C in the x-axis. Write the new coordinates. ( x across , y up )
+  - M: Put a counter on C. Lay a ruler on the x-axis: it is the mirror.
+  - M: Count the squares from the counter to the ruler. Count the same number of squares on the other side. Put a new counter there.
+  - S: Count the squares from C straight across to the x-axis.
+  - S: Count the same number of squares on the other side of the x-axis. The image stays in the same column.
+  - S: So mark the image and write its coordinates.
+- **wedo-1** (line): Reflect the shape in the x-axis. Draw it.
+  - M: Put a counter on each vertex. Lay a ruler on the x-axis: it is the mirror.
+  - M: Count the squares from each counter to the ruler. Count the same number of squares on the other side. Put a new counter there.
+  - S: Count the squares from one vertex straight across to the x-axis.
+  - S: Count the same number of squares on the other side of the x-axis. The new vertex stays in the same column.
+  - S: Do the same for each vertex. A vertex on the line stays where it is.
+  - S: So join the new vertices with a ruler. The new shape is flipped, like in a mirror.
+- **youdo-0** (line): ★ Reflect D in the y-axis. Write the new coordinates. ( x across , y up )
+  - M: Put a counter on D. Lay a ruler on the y-axis: it is the mirror.
+  - M: Count the squares from the counter to the ruler. Count the same number of squares on the other side. Put a new counter there.
+  - S: Count the squares from D straight across to the y-axis.
+  - S: Count the same number of squares on the other side of the y-axis. The image stays in the same row.
+  - S: So mark the image and write its coordinates.
+- **youdo-1** (line): ★ Reflect E in the x-axis. Write the new coordinates. ( x across , y up )
+  - M: Put a counter on E. Lay a ruler on the x-axis: it is the mirror.
+  - M: Count the squares from the counter to the ruler. Count the same number of squares on the other side. Put a new counter there.
+  - S: Count the squares from E straight across to the x-axis.
+  - S: Count the same number of squares on the other side of the x-axis. The image stays in the same column.
+  - S: So mark the image and write its coordinates.
+- **youdo-2** (line): ★ Reflect the triangle in the y-axis. Draw it.
+  - M: Put a counter on each vertex. Lay a ruler on the y-axis: it is the mirror.
+  - M: Count the squares from each counter to the ruler. Count the same number of squares on the other side. Put a new counter there.
+  - S: Count the squares from one vertex straight across to the y-axis.
+  - S: Count the same number of squares on the other side of the y-axis. The new vertex stays in the same row.
+  - S: Do the same for each vertex. A vertex on the line stays where it is.
+  - S: So join the new vertices with a ruler. The new triangle is flipped, like in a mirror.
+- **exit-0** (pill): Reflect the triangle in the x-axis. Write the new vertices. ( , ) ( , ) ( , )
+  - M: Put a counter on each vertex. Lay a ruler on the x-axis: it is the mirror.
+  - M: Count the squares from each counter to the ruler. Count the same number of squares on the other side. Put a new counter there.
+  - S: Count the squares from one vertex straight across to the x-axis.
+  - S: Count the same number of squares on the other side of the x-axis. The new vertex stays in the same column.
+  - S: Do the same for each vertex. A vertex on the line stays where it is.
+  - S: So write the new vertices.
+- **youdo-4** (line): ★★ Reflect the shape in the x-axis. Draw it.
+  - M: Put a counter on each vertex. Lay a ruler on the x-axis: it is the mirror.
+  - M: Count the squares from each counter to the ruler. Count the same number of squares on the other side. Put a new counter there.
+  - S: Count the squares from one vertex straight across to the x-axis.
+  - S: Count the same number of squares on the other side of the x-axis. The new vertex stays in the same column.
+  - S: Do the same for each vertex. A vertex on the line stays where it is.
+  - S: So join the new vertices with a ruler. The new shape is flipped, like in a mirror.
+
+## g5-solve-problems-with-coordinates
+- **pre-0** (quick): P = ( , )
+  - S: Start at 0. Go along the x-axis until you are right under P. That number is the x-coordinate. Left of 0 is negative.
+
+## g5-the-first-quadrant
+- **ido-1** (full): Write the coordinates of B and C. They are on an axis. B ( x across , y up ) C ( x across , y up )
+  - M: Make a big grid on the floor. Put a counter on 0. Slide it along the x-axis, then up to a point. Count the squares each way.
+  - M: Say the 2 counts in order: along first, then up.
+  - S: Start at 0. Go along the x-axis until you are under a point, or on it. That number is the x-coordinate.
+  - S: Then count the squares up to the point: that is the y-coordinate. If you do not go along, or do not go up, that number is 0. Do the same for each point.
+  - S: So write each point as (x, y): along first, then up.
+- **wedo-0** (full): Write the coordinates of each point. A ( x across , y up ) B ( x across , y up ) C ( x across , y up )
+  - M: Make a big grid on the floor. Put a counter on 0. Slide it along the x-axis, then up to a point. Count the squares each way.
+  - M: Say the 2 counts in order: along first, then up.
+  - S: Start at 0. Go along the x-axis until you are right under A. That number is the x-coordinate.
+  - S: Then go up to A. Count the squares: that is the y-coordinate. Do the same for each point.
+  - S: So write each point as (x, y): along first, then up.
+- **youdo-0** (line): ★ Write the coordinates of A and B. A ( x across , y up ) B ( x across , y up )
+  - M: Make a big grid on the floor. Put a counter on 0. Slide it along the x-axis, then up to a point. Count the squares each way.
+  - M: Say the 2 counts in order: along first, then up.
+  - S: Start at 0. Go along the x-axis until you are right under A. That number is the x-coordinate.
+  - S: Then go up to A. Count the squares: that is the y-coordinate. Do the same for each point.
+  - S: So write each point as (x, y): along first, then up.
+- **youdo-1** (line): ★ Plot and label P (3, 8), Q (6, 2) and R (5, 5).
+  - M: Make a big grid on the floor. Put a counter on 0. Slide it 3 along the x-axis, then 8 up. Put it down there.
+  - M: Check the order: along first, then up. (3, 8) is not the same point as (8, 3).
+  - S: P (3, 8): start at 0. Go 3 right along the x-axis.
+  - S: From there, go 8 up along the dashed line. Do not go up first. Do the same for each point.
+  - S: So mark each point with a cross and write its letter.
+- **youdo-2** (line): ★ These points are on an axis. Write their coordinates. D ( x across , y up ) E ( x across , y up )
+  - M: Make a big grid on the floor. Put a counter on 0. Slide it along the x-axis, then up to a point. Count the squares each way.
+  - M: Say the 2 counts in order: along first, then up.
+  - S: Start at 0. Go along the x-axis until you are under a point, or on it. That number is the x-coordinate.
+  - S: Then count the squares up to the point: that is the y-coordinate. If you do not go along, or do not go up, that number is 0. Do the same for each point.
+  - S: So write each point as (x, y): along first, then up.
+
+## g5-translations
+- **ido-1** (full): Translate the triangle 4 squares right and 3 squares down.
+  - M: Put a counter on each vertex of the triangle.
+  - M: Slide every counter 4 squares right, then 3 squares down. The counters keep the same shape.
+  - S: Put a dot on each vertex of the triangle.
+  - S: Move one vertex: count 4 squares right, then 3 squares down. Mark the new vertex.
+  - S: Do the same for each vertex. Count from the old vertex each time.
+  - S: So join the new vertices with a ruler. The new triangle is the same size and faces the same way.
+- **ido-2** (full): (2, 3) is translated 4 squares right and 5 squares down. Write the new coordinates. ( , )
+  - M: Put a counter on (2, 3) on a big grid. Slide it 4 squares right, then 5 squares down.
+  - M: Count each square as the counter moves. Look where it stops.
+  - S: Find (2, 3): 2 right, 3 up. The move starts here.
+  - S: Right and left change the x-coordinate: 2 + 4.
+  - S: Up and down change the y-coordinate: 3 − 5.
+  - S: So write the new coordinates.
+- **wedo-1** (line): Translate the rectangle 3 squares left and 2 squares up.
+  - M: Put a counter on each vertex of the rectangle.
+  - M: Slide every counter 3 squares left, then 2 squares up. The counters keep the same shape.
+  - S: Put a dot on each vertex of the rectangle.
+  - S: Move one vertex: count 3 squares left, then 2 squares up. Mark the new vertex.
+  - S: Do the same for each vertex. Count from the old vertex each time.
+  - S: So join the new vertices with a ruler. The new rectangle is the same size and faces the same way.
+- **youdo-0** (line): ★ Complete the translation from P to Q. squares right
+  - M: Put a counter on P. Slide it to Q: right or left first, then up or down.
+  - M: Count the squares for each move. Say which way it went.
+  - S: Start at P. Count the squares right or left until you reach Q.
+  - S: So write the number of squares and the way for each move.
+- **youdo-1** (line): ★ Translate A 3 squares down. Write the new coordinates. ( , )
+  - M: Put a counter on A on a big grid. Slide it 3 squares down.
+  - M: Count each square as the counter moves. Look where it stops.
+  - S: Find A. Read its coordinates: along the x-axis first, then up.
+  - S: There is no move right or left, so the x-coordinate does not change.
+  - S: Up and down change the y-coordinate: take away 3.
+  - S: So write the new coordinates.
+- **youdo-6** (line): ★★★ A shape has vertices (−5, 5), (−5, 1), (−1, 2) and (−1, 4). Translate it 3 squares right and 4 squares down. Draw the new shape.
+  - M: Put a counter on each vertex of the shape.
+  - M: Slide every counter 3 squares right, then 4 squares down. The counters keep the same shape.
+  - S: Put a dot on each vertex of the shape.
+  - S: Move one vertex: count 3 squares right, then 4 squares down. Mark the new vertex.
+  - S: Do the same for each vertex. Count from the old vertex each time.
+  - S: So join the new vertices with a ruler. The new shape is the same size and faces the same way.
+- **exit-0** (pill): (1, 4) is translated 3 squares right and 6 squares down. Write the new coordinates. ( , )
+  - M: Put a counter on (1, 4) on a big grid. Slide it 3 squares right, then 6 squares down.
+  - M: Count each square as the counter moves. Look where it stops.
+  - S: Find (1, 4): 1 right, 4 up. The move starts here.
+  - S: Right and left change the x-coordinate: 1 + 3.
+  - S: Up and down change the y-coordinate: 4 − 6.
+  - S: So write the new coordinates.
+- **exit-1** (pill): Complete the translation from (−1, 2) to (3, −1). squares right and squares down
+  - M: Put a counter on (−1, 2). Slide it to (3, −1): right or left first, then up or down.
+  - M: Count the squares for each move. Say which way it went.
+  - S: Right or left: count along the x-axis from −1 to 3.
+  - S: Up or down: count from 2 to −1.
+  - S: So write the number of squares and the way for each move: right or left first, then up or down.
+- **youdo-2** (line): ★ Translate the triangle 6 squares left.
+  - M: Put a counter on each vertex of the triangle.
+  - M: Slide every counter 6 squares left. The counters keep the same shape.
+  - S: Put a dot on each vertex of the triangle.
+  - S: Move one vertex: count 6 squares left. Mark the new vertex.
+  - S: Do the same for each vertex. Count from the old vertex each time.
+  - S: So join the new vertices with a ruler. The new triangle is the same size and faces the same way.
+- **youdo-4** (line): ★★ Complete the translation from A to B. Use a corresponding vertex. squares right and squares up
+  - M: Put a counter on the corner of shape A. Slide it to the same corner of shape B: right or left first, then up or down.
+  - M: Count the squares for each move. Say which way it went.
+  - S: Pick one corner of shape A. Find the same corner of shape B.
+  - S: Start at the corner of shape A. Count the squares right or left until you are right under the same corner of shape B.
+  - S: Then count the squares up or down to the same corner of shape B.
+  - S: So write the number of squares and the way for each move: right or left first, then up or down.

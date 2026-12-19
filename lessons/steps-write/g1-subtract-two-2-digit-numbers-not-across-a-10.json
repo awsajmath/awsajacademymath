@@ -47,5 +47,180 @@
    "8 − 7 = 1."
   ],
   "answer": "8 − 7 = 1."
+ },
+ "wedo-3": {
+  "goal": "We find: how many stickers Tamim has now.",
+  "steps": [
+   "Draw a bar model. The whole is 47.",
+   "16 go away. The part that is left is the ? box.",
+   "Take the part from the whole: 47 − 16 = 31.",
+   "So Tamim has 31 stickers now."
+  ],
+  "why": "The whole take away one part leaves the other part.",
+  "say": [
+   "47 is the whole.",
+   "I take away the part.",
+   "Tamim has 31 stickers."
+  ],
+  "answer": "47 − 16 = 31. Tamim has 31 stickers."
+ },
+ "exit-0": {
+  "goal": "We find: 47 − 12 = .",
+  "steps": [
+   "Write 47 and 12 in a place value chart, ones under ones.",
+   "Ones: 7 − 2 = 5.",
+   "Tens: 4 − 1 = 3. That is 30.",
+   "So 47 − 12 = 35."
+  ],
+  "why": "We take ones from ones and tens from tens, so each place is right.",
+  "say": [
+   "Ones under ones.",
+   "7 − 2 = 5.",
+   "4 − 1 = 3 tens.",
+   "47 − 12 = 35."
+  ],
+  "answer": "47 − 12 = 35.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: 57 − 25 = .",
+  "steps": [
+   "Write 57 and 25 in a place value chart, ones under ones.",
+   "Ones: 7 − 5 = 2.",
+   "Tens: 5 − 2 = 3. That is 30.",
+   "So 57 − 25 = 32."
+  ],
+  "why": "We take ones from ones and tens from tens, so each place is right.",
+  "say": [
+   "Ones under ones.",
+   "7 − 5 = 2.",
+   "5 − 2 = 3 tens.",
+   "57 − 25 = 32."
+  ],
+  "answer": "7 − 5 = 2 ones. 5 − 2 = 3 tens. 57 − 25 = 32."
+ },
+ "wedo-0": {
+  "goal": "We find: 76 − 43 = .",
+  "steps": [
+   "Write 76 and 43 in a place value chart, ones under ones.",
+   "Ones: 6 − 3 = 3.",
+   "Tens: 7 − 4 = 3. That is 30.",
+   "So 76 − 43 = 33."
+  ],
+  "why": "We take ones from ones and tens from tens, so each place is right.",
+  "say": [
+   "Ones under ones.",
+   "6 − 3 = 3.",
+   "7 − 4 = 3 tens.",
+   "76 − 43 = 33."
+  ],
+  "answer": "3 ones and 3 tens are left. 76 − 43 = 33."
+ },
+ "wedo-1": {
+  "goal": "We find: the missing part, 68 − 47 = .",
+  "steps": [
+   "68 is the whole. 47 is a part. Subtract.",
+   "Write 68 and 47 in a place value chart, ones under ones.",
+   "Ones: 8 − 7 = 1.",
+   "Tens: 6 − 4 = 2. That is 20.",
+   "So 68 − 47 = 21."
+  ],
+  "why": "We take ones from ones and tens from tens, so each place is right.",
+  "say": [
+   "A part is missing.",
+   "8 − 7 = 1.",
+   "6 − 4 = 2 tens.",
+   "68 − 47 = 21."
+  ],
+  "answer": "68 − 47 = 21."
+ },
+ "wedo-2": {
+  "goal": "We find: the missing part, 97 − 62 = .",
+  "steps": [
+   "97 is the whole. 62 is a part. Subtract.",
+   "Write 97 and 62 in a place value chart, ones under ones.",
+   "Ones: 7 − 2 = 5.",
+   "Tens: 9 − 6 = 3. That is 30.",
+   "So 97 − 62 = 35."
+  ],
+  "why": "We take ones from ones and tens from tens, so each place is right.",
+  "say": [
+   "A part is missing.",
+   "7 − 2 = 5.",
+   "9 − 6 = 3 tens.",
+   "97 − 62 = 35."
+  ],
+  "answer": "97 − 62 = 35."
+ },
+ "youdo-2": {
+  "goal": "We find: 48 − 11 = .",
+  "steps": [
+   "Write 48 and 11 in a place value chart, ones under ones.",
+   "Ones: 8 − 1 = 7.",
+   "Tens: 4 − 1 = 3. That is 30.",
+   "So 48 − 11 = 37."
+  ],
+  "why": "We take ones from ones and tens from tens, so each place is right.",
+  "say": [
+   "Ones under ones.",
+   "8 − 1 = 7.",
+   "4 − 1 = 3 tens.",
+   "48 − 11 = 37."
+  ],
+  "answer": "48 − 11 = 37."
+ },
+ "youdo-3": {
+  "goal": "We find: the whole, 43 + 25 = .",
+  "steps": [
+   "The whole is missing, so add the parts.",
+   "Write 43 and 25 in a place value chart, ones under ones.",
+   "Ones: 3 + 5 = 8.",
+   "Tens: 4 + 2 = 6. That is 60.",
+   "So 43 + 25 = 68."
+  ],
+  "why": "We add ones to ones and tens to tens, so each place is right.",
+  "say": [
+   "The whole is missing.",
+   "3 + 5 = 8.",
+   "4 + 2 = 6 tens.",
+   "43 + 25 = 68."
+  ],
+  "answer": "43 + 25 = 68."
+ },
+ "youdo-4": {
+  "goal": "We find: the missing part, 87 − 53 = .",
+  "steps": [
+   "87 is the whole. 53 is a part. Subtract.",
+   "Write 87 and 53 in a place value chart, ones under ones.",
+   "Ones: 7 − 3 = 4.",
+   "Tens: 8 − 5 = 3. That is 30.",
+   "So 87 − 53 = 34."
+  ],
+  "why": "We take ones from ones and tens from tens, so each place is right.",
+  "say": [
+   "A part is missing.",
+   "7 − 3 = 4.",
+   "8 − 5 = 3 tens.",
+   "87 − 53 = 34."
+  ],
+  "answer": "87 − 53 = 34."
+ },
+ "youdo-7": {
+  "goal": "We find: the difference between 59 and 33.",
+  "steps": [
+   "Difference means subtract the smaller from the bigger.",
+   "Write 59 and 33 in a place value chart, ones under ones.",
+   "Ones: 9 − 3 = 6.",
+   "Tens: 5 − 3 = 2. That is 20.",
+   "So 59 − 33 = 26."
+  ],
+  "why": "We take ones from ones and tens from tens, so each place is right.",
+  "say": [
+   "Difference means subtract.",
+   "9 − 3 = 6.",
+   "5 − 3 = 2 tens.",
+   "59 − 33 = 26."
+  ],
+  "answer": "59 − 33 = 26."
  }
 }

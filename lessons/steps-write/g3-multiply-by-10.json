@@ -357,5 +357,23 @@
    "It is 11:35."
   ],
   "answer": "The time is 11:35."
+ },
+ "warm-1": {
+  "goal": "We find: 472 + 156.",
+  "steps": [
+   "Write 472 and 156 in a chart, ones under ones.",
+   "Ones: 2 + 6 = 8.",
+   "Tens: 7 + 5 = 12. Write 2, exchange 10 tens for 1 hundred.",
+   "Hundreds: 4 + 1 + the exchanged 1 = 6.",
+   "So 472 + 156 = 628."
+  ],
+  "why": "10 tens make 1 hundred, so the exchange keeps the total the same.",
+  "say": [
+   "Ones under ones.",
+   "10 tens make 1 hundred.",
+   "I exchange.",
+   "472 + 156 = 628."
+  ],
+  "answer": "472 + 156 = 628."
  }
 }

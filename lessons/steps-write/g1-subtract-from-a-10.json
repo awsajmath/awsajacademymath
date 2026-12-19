@@ -45,5 +45,120 @@
    "4 + 6 = 10."
   ],
   "answer": "4 + 6 = 10."
+ },
+ "exit-0": {
+  "goal": "We find: 10 − 6 = ? and 50 − 6.",
+  "steps": [
+   "10 − 6: start at 10. Jump back 6: 4.",
+   "50 − 6: start at 50. Jump back 6, the same jump.",
+   "The ones are 4. There is 1 ten fewer: the 40s.",
+   "So 10 − 6 = 4 and 50 − 6 = 44."
+  ],
+  "why": "The bond to 10 gives the ones, and there is 1 ten fewer.",
+  "say": [
+   "The bond to 10 gives the ones.",
+   "There is 1 ten fewer.",
+   "50 − 6 = 44."
+  ],
+  "answer": "10 − 6 = 4, so 50 − 6 = 44.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: 10 − 4 = ? and 20 − 4.",
+  "steps": [
+   "10 − 4: start at 10. Jump back 4: 6.",
+   "20 − 4: start at 20. Jump back 4, the same jump.",
+   "One frame changes. The other ten is still full: 1 ten and 6.",
+   "So if 10 − 4 = 6, then 20 − 4 = 16."
+  ],
+  "why": "The bond to 10 gives the ones, and there is 1 ten fewer.",
+  "say": [
+   "The bond to 10 gives the ones.",
+   "There is 1 ten fewer.",
+   "20 − 4 = 16."
+  ],
+  "answer": "If 10 − 4 = 6, then 20 − 4 = 16."
+ },
+ "warm-3": {
+  "goal": "We find: 47 + 6.",
+  "steps": [
+   "Start at 47. 47 needs 3 to make 50.",
+   "6 is 3 and 3. Jump 3 to 50.",
+   "Then jump 3 more: 50 + 3 = 53.",
+   "So 47 + 6 = 53."
+  ],
+  "why": "We made the next ten first: 47 + 3 = 50. Then 3 more is 53.",
+  "say": [
+   "47 needs 3 to make 50.",
+   "6 is 3 and 3.",
+   "50 + 3 = 53."
+  ],
+  "answer": "47 + 6 = 53."
+ },
+ "wedo-0": {
+  "goal": "We find: 10 − 4 = ? and 80 − 4.",
+  "steps": [
+   "10 − 4: start at 10. Jump back 4: 6.",
+   "80 − 4: start at 80. Jump back 4, the same jump.",
+   "The ones are 6. There is 1 ten fewer: the 70s.",
+   "So if 10 − 4 = 6, then 80 − 4 = 76."
+  ],
+  "why": "The bond to 10 gives the ones, and there is 1 ten fewer.",
+  "say": [
+   "The bond to 10 gives the ones.",
+   "There is 1 ten fewer.",
+   "80 − 4 = 76."
+  ],
+  "answer": "If 10 − 4 = 6, then 80 − 4 = 76."
+ },
+ "youdo-0": {
+  "goal": "We find: 20 − 2 = ? and 20 − 8.",
+  "steps": [
+   "20 − 2: start at 20. Jump back 2.",
+   "10 − 2 = 8. One ten stays: 18.",
+   "20 − 8: start at 20. Jump back 8.",
+   "10 − 8 = 2. One ten stays: 12.",
+   "So 20 − 2 = 18 and 20 − 8 = 12."
+  ],
+  "why": "We take from one full ten. The other ten stays full.",
+  "say": [
+   "The bond to 10 gives the ones.",
+   "There is 1 ten fewer.",
+   "20 − 2 = 18.",
+   "20 − 8 = 12."
+  ],
+  "answer": "20 − 2 = 18. 20 − 8 = 12."
+ },
+ "youdo-1": {
+  "goal": "We find: 40 − 1 = ? and 40 − 4.",
+  "steps": [
+   "40 − 1: start at 40. Jump back 1: 39.",
+   "40 − 4: start at 40. Jump back 4: 39, 38, 37, 36.",
+   "So 40 − 1 = 39 and 40 − 4 = 36."
+  ],
+  "why": "Going back from 40 takes us into the 30s.",
+  "say": [
+   "I count back",
+   "on the number line.",
+   "40 − 1 = 39.",
+   "40 − 4 = 36."
+  ],
+  "answer": "40 − 1 = 39. 40 − 4 = 36."
+ },
+ "youdo-2": {
+  "goal": "We find: 10 − 6 = ? and 70 − 6.",
+  "steps": [
+   "10 − 6: start at 10. Jump back 6: 4.",
+   "70 − 6: start at 70. Jump back 6, the same jump.",
+   "The ones are 4. There is 1 ten fewer: the 60s.",
+   "So 10 − 6 = 4, so 70 − 6 = 64."
+  ],
+  "why": "The bond to 10 gives the ones, and there is 1 ten fewer.",
+  "say": [
+   "The bond to 10 gives the ones.",
+   "There is 1 ten fewer.",
+   "70 − 6 = 64."
+  ],
+  "answer": "10 − 6 = 4, so 70 − 6 = 64."
  }
 }

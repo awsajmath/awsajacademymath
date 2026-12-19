@@ -330,5 +330,40 @@
    "7 × 4 = 28."
   ],
   "answer": "7 × 4 = 28."
+ },
+ "warm-2": {
+  "goal": "We decide: which is greater, 4 sevenths or 4 ninths.",
+  "steps": [
+   "Draw 2 bars the same length, in 7 and 9 equal parts.",
+   "Shade 4 parts on each bar.",
+   "The more parts in a whole, the smaller each part.",
+   "Ninths are smaller parts than sevenths.",
+   "So 4 sevenths is greater. Circle 4 sevenths."
+  ],
+  "why": "Both have 4 parts, and sevenths are bigger parts than ninths, so 4 sevenths is greater.",
+  "say": [
+   "More parts means smaller parts.",
+   "Sevenths are bigger parts.",
+   "4 sevenths is greater."
+  ],
+  "answer": "4 sevenths (circle 4 sevenths)."
+ },
+ "warm-1": {
+  "goal": "We find: 2,346 + 1,528.",
+  "steps": [
+   "Write 2,346 and 1,528 in columns, ones under ones.",
+   "Ones: 6 + 8 = 14. Exchange 10 ones for 1 ten. Write 4.",
+   "Tens: 4 + 2 + the exchanged 1 = 7.",
+   "Hundreds: 3 + 5 = 8.",
+   "So thousands: 2 + 1 = 3. 2,346 + 1,528 = 3,874."
+  ],
+  "why": "10 in one column makes 1 in the next column, so we exchange.",
+  "say": [
+   "Ones under ones.",
+   "10 or more? I exchange.",
+   "1 exchange.",
+   "2,346 + 1,528 = 3,874."
+  ],
+  "answer": "2,346 + 1,528 = 3,874."
  }
 }

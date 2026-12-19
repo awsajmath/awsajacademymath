@@ -42,5 +42,141 @@
    "The pencil that goes further is longer."
   ],
   "answer": "A is longer."
+ },
+ "exit-0": {
+  "goal": "We find: the next 2 shapes in the pattern.",
+  "steps": [
+   "Touch each shape and say its name.",
+   "The part that repeats is circle, circle, square.",
+   "The last ring is full. Start the part again.",
+   "Next come circle, then circle.",
+   "So draw 2 circles."
+  ],
+  "why": "The pattern repeats circle, circle, square, so after a square come 2 circles.",
+  "say": [
+   "Circle, circle, square repeats.",
+   "Next comes circle,",
+   "then circle."
+  ],
+  "answer": "circle, circle",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: the pattern and the next shape.",
+  "steps": [
+   "Say it: square, triangle, square, triangle.",
+   "The part that repeats is square, triangle.",
+   "The last ring is full. Start the part again: square.",
+   "So the next shape is a square. Circle square."
+  ],
+  "why": "Square, triangle repeats, so after a triangle comes a square.",
+  "say": [
+   "Square, triangle repeats.",
+   "After triangle",
+   "comes square."
+  ],
+  "answer": "square (square, triangle repeats)",
+  "note": "The shapes are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-0": {
+  "goal": "We find: the next shape in the pattern.",
+  "steps": [
+   "Say it: cylinder, cone, cylinder, cone, cylinder.",
+   "The part that repeats is cylinder, cone.",
+   "The last solid is a cylinder. After a cylinder comes a cone.",
+   "So the next shape is a cone. Circle cone."
+  ],
+  "why": "Cylinder, cone repeats, so after a cylinder comes a cone.",
+  "say": [
+   "Cylinder, cone repeats.",
+   "Next comes cone."
+  ],
+  "answer": "cone",
+  "note": "The shapes are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-0": {
+  "goal": "We find: the next 2 shapes in the pattern.",
+  "steps": [
+   "Say the colors: blue, yellow, blue, yellow.",
+   "The part that repeats is blue, yellow.",
+   "The last ring is full. Start again: blue, then yellow.",
+   "So draw a blue circle, then a yellow circle."
+  ],
+  "why": "Blue, yellow repeats, so the next 2 circles are blue, then yellow.",
+  "say": [
+   "Blue, yellow repeats.",
+   "Next comes blue,",
+   "then yellow."
+  ],
+  "answer": "blue circle, yellow circle",
+  "note": "The shapes are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-1": {
+  "goal": "We find: the next shape in the pattern.",
+  "steps": [
+   "Say it: rectangle, square, rectangle.",
+   "The part that repeats is rectangle, square.",
+   "The last shape is a rectangle. After it comes a square.",
+   "So draw a square."
+  ],
+  "why": "Rectangle, square repeats, so after a rectangle comes a square.",
+  "say": [
+   "Rectangle, square repeats.",
+   "Next comes square."
+  ],
+  "answer": "square",
+  "note": "The shapes are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-2": {
+  "goal": "We find: the next shape in the pattern.",
+  "steps": [
+   "Say it: triangle, square, triangle, square, triangle.",
+   "The part that repeats is triangle, square.",
+   "The last shape is a triangle. Next comes a square.",
+   "Find the square in A, B, C: it is B.",
+   "So the next shape is a square. Circle B."
+  ],
+  "why": "Triangle, square repeats, so after a triangle comes a square.",
+  "say": [
+   "Triangle, square repeats.",
+   "Next comes square.",
+   "I circle B."
+  ],
+  "answer": "B (square)",
+  "note": "The shapes are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-3": {
+  "goal": "We decide: which 2 shapes fit the gap.",
+  "steps": [
+   "Say it: triangle, circle, triangle, circle.",
+   "The part that repeats is triangle, circle.",
+   "The gap needs the next 2 shapes: triangle, then circle.",
+   "Find triangle, circle in A, B, C: it is A.",
+   "So circle A: triangle, circle."
+  ],
+  "why": "Triangle, circle repeats, so the 2 shapes in the gap are triangle, then circle.",
+  "say": [
+   "Triangle, circle repeats.",
+   "The gap is triangle, circle.",
+   "I circle A."
+  ],
+  "answer": "A (triangle, circle)",
+  "note": "The shapes are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-4": {
+  "goal": "We find: the next shape in the pattern.",
+  "steps": [
+   "Say it: cube, cylinder, cube, cylinder, cube.",
+   "The part that repeats is cube, cylinder.",
+   "The last solid is a cube. After a cube comes a cylinder.",
+   "So the next shape is a cylinder. Circle cylinder."
+  ],
+  "why": "Cube, cylinder repeats, so after a cube comes a cylinder.",
+  "say": [
+   "Cube, cylinder repeats.",
+   "Next comes cylinder."
+  ],
+  "answer": "cylinder",
+  "note": "The shapes are only in the card's picture; they are taken from the key and guide."
  }
 }

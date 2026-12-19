@@ -358,5 +358,20 @@
    "1,000 ÷ 2 = 500."
   ],
   "answer": "1,000 ÷ 2 = 500."
+ },
+ "pre-1": {
+  "goal": "We find: 100 ÷ 2.",
+  "steps": [
+   "100 is 10 tens.",
+   "10 tens ÷ 2 = 5 tens.",
+   "So 100 ÷ 2 = 50."
+  ],
+  "why": "Share the tens like ones: 10 ÷ 2 = 5.",
+  "say": [
+   "Count in tens.",
+   "Share them into 2 groups.",
+   "50 in each."
+  ],
+  "answer": "100 ÷ 2 = 50."
  }
 }

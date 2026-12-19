@@ -369,5 +369,24 @@
    "647 rounds to 650."
   ],
   "answer": "647 rounds to 650."
+ },
+ "warm-3": {
+  "goal": "We find: 702 − 358 = .",
+  "steps": [
+   "Write 702 over 358, ones under ones.",
+   "Ones: 2 − 8? There are no tens to exchange.",
+   "Exchange 1 hundred for 10 tens, then 1 ten for 10 ones.",
+   "Now 6 hundreds, 9 tens, 12 ones. Ones: 12 − 8 = 4.",
+   "Tens: 9 − 5 = 4. Hundreds: 6 − 3 = 3.",
+   "So 702 − 358 = 344."
+  ],
+  "why": "Exchanging keeps the number the same: 702 is also 6 hundreds, 9 tens, 12 ones.",
+  "say": [
+   "No tens, so exchange",
+   "1 hundred, then 1 ten.",
+   "Top take away bottom.",
+   "702 − 358 = 344."
+  ],
+  "answer": "702 − 358 = 344."
  }
 }

@@ -355,5 +355,21 @@
    "Circle True."
   ],
   "answer": "True. 1 ten = 10 ones."
+ },
+ "warm-2": {
+  "goal": "We find: the bigger number, 36 or 63.",
+  "steps": [
+   "Count the tens: 3 tens and 6 tens.",
+   "3 tens is less than 6 tens.",
+   "So circle 63."
+  ],
+  "why": "The tens decide: 6 tens is more than 3 tens, so 63 is greater.",
+  "say": [
+   "Compare the tens first.",
+   "The first different place decides.",
+   "63 is the bigger."
+  ],
+  "answer": "63 is the bigger number.",
+  "note": "The card's number list runs together in the lesson text; read with the key and guide."
  }
 }

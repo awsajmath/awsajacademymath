@@ -242,5 +242,24 @@
    "4 × 6 = 24."
   ],
   "answer": "4 × 6 = 24."
+ },
+ "warm-3": {
+  "goal": "We find: 325 + 487 = .",
+  "steps": [
+   "Write 325 over 487, ones under ones.",
+   "Ones: 5 + 7 = 12. Exchange 10 ones for 1 ten. 2 ones left.",
+   "Tens: 2 + 8 + the exchanged 1 = 11.",
+   "Exchange 10 tens for 1 hundred. 1 ten left.",
+   "Hundreds: 3 + 4 + the exchanged 1 = 8.",
+   "So 325 + 487 = 812."
+  ],
+  "why": "10 ones make 1 ten and 10 tens make 1 hundred, so we exchange twice.",
+  "say": [
+   "Ones, then tens, then hundreds.",
+   "Exchange 10 ones for 1 ten.",
+   "Exchange 10 tens for 1 hundred.",
+   "325 + 487 = 812."
+  ],
+  "answer": "325 + 487 = 812."
  }
 }

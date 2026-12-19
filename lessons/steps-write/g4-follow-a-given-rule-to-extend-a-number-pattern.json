@@ -112,5 +112,293 @@
    "Quarter to 9 is 8:45."
   ],
   "answer": "Quarter to 9 is 8:45."
+ },
+ "pre-2": {
+  "goal": "We find: 60 − 8.",
+  "steps": [
+   "Write 60 over 8, ones under ones.",
+   "Ones: 0 is less than 8. Exchange 1 ten: 10 − 8 = 2.",
+   "Tens: 6 is now 5. Nothing to take away.",
+   "So 60 − 8 = 52."
+  ],
+  "why": "There were not enough ones, so we exchanged 1 ten for 10 ones. The number stays the same.",
+  "say": [
+   "Not enough ones.",
+   "Exchange 1 ten for 10 ones.",
+   "10 − 8 = 2.",
+   "60 − 8 = 52."
+  ],
+  "answer": "60 − 8 = 52."
+ },
+ "exit-0": {
+  "goal": "We find: the numbers in the pattern from 9, adding 6.",
+  "steps": [
+   "Start at 9. The rule is add 6.",
+   "9 + 6 = 15. 15 + 6 = 21.",
+   "21 + 6 = 27.",
+   "27 + 6 = 33.",
+   "So the pattern is 9, 15, 21, 27, 33."
+  ],
+  "why": "Each number is 6 more than the number before.",
+  "say": [
+   "Add 6 each time.",
+   "Add to the last number.",
+   "9, 15, 21, 27, 33."
+  ],
+  "answer": "9, 15, 21, 27, 33.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: the numbers in the pattern from 6, adding 2.",
+  "steps": [
+   "Start at 6. The rule is add 2.",
+   "6 + 2 = 8. 8 + 2 = 10.",
+   "10 + 2 = 12. 12 + 2 = 14.",
+   "14 + 2 = 16.",
+   "So the pattern is 6, 8, 10, 12, 14, 16."
+  ],
+  "why": "Each number is 2 more than the number before.",
+  "say": [
+   "The rule is add 2.",
+   "Add to the last number.",
+   "6, 8, 10, 12, 14, 16."
+  ],
+  "answer": "6, 8, 10, 12, 14, 16."
+ },
+ "ido-1": {
+  "goal": "We find: the numbers in the pattern from 71, subtracting 4.",
+  "steps": [
+   "Start at 71. The rule is subtract 4.",
+   "71 − 4 = 67. 67 − 4 = 63.",
+   "63 − 4 = 59.",
+   "59 − 4 = 55.",
+   "So the pattern is 71, 67, 63, 59, 55."
+  ],
+  "why": "Each number is 4 less than the number before.",
+  "say": [
+   "Subtract 4 each time.",
+   "The numbers get smaller.",
+   "71, 67, 63, 59, 55."
+  ],
+  "answer": "71, 67, 63, 59, 55."
+ },
+ "ido-2": {
+  "goal": "We find: the numbers in the pattern from 3, multiplying by 2.",
+  "steps": [
+   "Start at 3. The rule is multiply by 2.",
+   "3 × 2 = 6. 6 × 2 = 12.",
+   "12 × 2 = 24.",
+   "24 × 2 = 48.",
+   "So the pattern is 3, 6, 12, 24, 48."
+  ],
+  "why": "Each number is 2 times the number before.",
+  "say": [
+   "× 2 means double.",
+   "Double the last number.",
+   "3, 6, 12, 24, 48."
+  ],
+  "answer": "3, 6, 12, 24, 48."
+ },
+ "wedo-0": {
+  "goal": "We find: the numbers in the pattern from 18, adding 8.",
+  "steps": [
+   "Start at 18. The rule is add 8.",
+   "18 + 8 = 26. 26 + 8 = 34.",
+   "34 + 8 = 42. 42 + 8 = 50.",
+   "50 + 8 = 58.",
+   "So the pattern is 18, 26, 34, 42, 50, 58."
+  ],
+  "why": "Each number is 8 more than the number before.",
+  "say": [
+   "The rule is add 8.",
+   "18 + 8 = 26.",
+   "18, 26, 34, 42, 50, 58."
+  ],
+  "answer": "18, 26, 34, 42, 50, 58."
+ },
+ "wedo-1": {
+  "goal": "We find: the missing numbers in the pattern from 60, subtracting 10.",
+  "steps": [
+   "Start at 60. The rule is subtract 10.",
+   "60 − 10 = 50. 50 − 10 = 40.",
+   "40 − 10 = 30.",
+   "30 − 10 = 20.",
+   "So the missing numbers are 30 and 20."
+  ],
+  "why": "Subtract 10 makes the tens digit go down by 1.",
+  "say": [
+   "Only the tens change.",
+   "60, 50, 40, 30, 20."
+  ],
+  "answer": "60, 50, 40, 30, 20. The missing numbers are 30 and 20."
+ },
+ "wedo-2": {
+  "goal": "We find: the rule and the next 2 terms.",
+  "steps": [
+   "27 to 25: the numbers go down by 2.",
+   "Check: 25 to 23 is − 2. 23 to 21 is − 2.",
+   "The rule is subtract 2.",
+   "21 − 2 = 19. 19 − 2 = 17.",
+   "So the rule is subtract 2. The next terms are 19 and 17."
+  ],
+  "why": "A rule makes the same jump every time, so we check each jump.",
+  "say": [
+   "From 27 to 25 is − 2.",
+   "The rule is subtract 2.",
+   "Next come 19 and 17."
+  ],
+  "answer": "Rule: subtract 2. The next 2 terms are 19 and 17."
+ },
+ "youdo-0": {
+  "goal": "We find: the missing numbers in the pattern from 5, adding 5.",
+  "steps": [
+   "Start at 5. The rule is add 5.",
+   "5 + 5 = 10. 10 + 5 = 15.",
+   "15 + 5 = 20.",
+   "20 + 5 = 25.",
+   "So the missing numbers are 15, 20 and 25."
+  ],
+  "why": "Each number is 5 more than the number before.",
+  "say": [
+   "Add 5 each time.",
+   "Add to the last number.",
+   "5, 10, 15, 20, 25."
+  ],
+  "answer": "5, 10, 15, 20, 25. The missing numbers are 15, 20 and 25."
+ },
+ "youdo-10": {
+  "goal": "We find: the rule and the next 2 terms.",
+  "steps": [
+   "35 to 31: the numbers go down by 4.",
+   "Check: 31 to 27 is − 4. 27 to 23 is − 4.",
+   "The rule is subtract 4.",
+   "23 − 4 = 19. 19 − 4 = 15.",
+   "So the rule is subtract 4. The next terms are 19 and 15."
+  ],
+  "why": "A rule makes the same jump every time, so we check each jump.",
+  "say": [
+   "From 35 to 31 is − 4.",
+   "The rule is subtract 4.",
+   "Next come 19 and 15."
+  ],
+  "answer": "Rule: subtract 4. The next 2 terms are 19 and 15."
+ },
+ "youdo-11": {
+  "goal": "We find: the missing numbers in the pattern from 1, multiplying by 3.",
+  "steps": [
+   "Start at 1. The rule is multiply by 3.",
+   "1 × 3 = 3. 3 × 3 = 9.",
+   "9 × 3 = 27.",
+   "27 × 3 = 81.",
+   "So the missing numbers are 9, 27 and 81."
+  ],
+  "why": "Each number is 3 times the number before.",
+  "say": [
+   "× 3 each time.",
+   "3 times 9 is 27.",
+   "1, 3, 9, 27, 81."
+  ],
+  "answer": "1, 3, 9, 27, 81. The missing numbers are 9, 27 and 81."
+ },
+ "youdo-2": {
+  "goal": "We find: the missing numbers in the pattern from 12, adding 2.",
+  "steps": [
+   "Start at 12. The rule is add 2.",
+   "12 + 2 = 14. 14 + 2 = 16.",
+   "16 + 2 = 18.",
+   "18 + 2 = 20.",
+   "So the missing numbers are 14, 16, 18 and 20."
+  ],
+  "why": "Each number is 2 more than the number before.",
+  "say": [
+   "Add 2 each time.",
+   "12 plus 2 is 14.",
+   "12, 14, 16, 18, 20."
+  ],
+  "answer": "12, 14, 16, 18, 20. The missing numbers are 14, 16, 18 and 20."
+ },
+ "youdo-3": {
+  "goal": "We find: the missing numbers in the pattern from 77, subtracting 7.",
+  "steps": [
+   "Start at 77. The rule is subtract 7.",
+   "77 − 7 = 70. 70 − 7 = 63.",
+   "63 − 7 = 56.",
+   "56 − 7 = 49.",
+   "So the missing numbers are 63, 56 and 49."
+  ],
+  "why": "Each number is 7 less than the number before.",
+  "say": [
+   "Subtract 7 each time.",
+   "70 minus 7 is 63.",
+   "77, 70, 63, 56, 49."
+  ],
+  "answer": "77, 70, 63, 56, 49. The missing numbers are 63, 56 and 49."
+ },
+ "youdo-4": {
+  "goal": "We find: the rule and the next 2 terms.",
+  "steps": [
+   "3 to 6: the numbers go up by 3.",
+   "Check: 6 to 9 is + 3. 9 to 12 is + 3.",
+   "The rule is add 3.",
+   "12 + 3 = 15. 15 + 3 = 18.",
+   "So the rule is add 3. The next terms are 15 and 18."
+  ],
+  "why": "A rule makes the same jump every time, so we check each jump.",
+  "say": [
+   "From 3 to 6 is + 3.",
+   "The rule is add 3.",
+   "Next come 15 and 18."
+  ],
+  "answer": "Rule: add 3. The next 2 terms are 15 and 18."
+ },
+ "youdo-8": {
+  "goal": "We find: the missing numbers in the pattern from 8, adding 4.",
+  "steps": [
+   "Start at 8. The rule is add 4.",
+   "8 + 4 = 12. 12 + 4 = 16.",
+   "16 + 4 = 20.",
+   "20 + 4 = 24.",
+   "So the missing numbers are 16, 20 and 24."
+  ],
+  "why": "Each number is 4 more than the number before.",
+  "say": [
+   "Add 4 each time.",
+   "12 plus 4 is 16.",
+   "8, 12, 16, 20, 24."
+  ],
+  "answer": "8, 12, 16, 20, 24. The missing numbers are 16, 20 and 24."
+ },
+ "youdo-9": {
+  "goal": "We find: the missing numbers in the pattern from 90, subtracting 10.",
+  "steps": [
+   "Start at 90. The rule is subtract 10.",
+   "90 − 10 = 80. 80 − 10 = 70.",
+   "70 − 10 = 60.",
+   "60 − 10 = 50.",
+   "So the missing numbers are 70, 60 and 50."
+  ],
+  "why": "Subtract 10 makes the tens digit go down by 1.",
+  "say": [
+   "Only the tens change.",
+   "80 minus 10 is 70.",
+   "90, 80, 70, 60, 50."
+  ],
+  "answer": "90, 80, 70, 60, 50. The missing numbers are 70, 60 and 50."
+ },
+ "pre-1": {
+  "goal": "We find: 47 + 6.",
+  "steps": [
+   "Start at 47. 47 needs 3 to make 50.",
+   "6 is 3 and 3. Jump 3 to 50.",
+   "Then jump 3 more: 50 + 3 = 53.",
+   "So 47 + 6 = 53."
+  ],
+  "why": "We made the next ten first: 47 + 3 = 50. Then 3 more is 53.",
+  "say": [
+   "47 needs 3 to make 50.",
+   "6 is 3 and 3.",
+   "50 + 3 = 53."
+  ],
+  "answer": "47 + 6 = 53."
  }
 }

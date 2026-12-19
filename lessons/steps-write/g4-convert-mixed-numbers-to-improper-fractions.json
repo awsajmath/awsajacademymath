@@ -26,5 +26,214 @@
    "5 × 6 = 30."
   ],
   "answer": "5 × 6 = 30."
+ },
+ "warm-3": {
+  "goal": "We find: 300,000 + 40,000 + 5,000 + 20 = ?",
+  "steps": [
+   "300,000 is 3 hundred thousands. 40,000 is 4 ten thousands.",
+   "5,000 is 5 thousands. 20 is 2 tens.",
+   "No hundreds and ones: write 0 there.",
+   "So 300,000 + 40,000 + 5,000 + 20 = 345,020."
+  ],
+  "why": "Each part fills one place; 0 holds the hundreds and ones.",
+  "say": [
+   "Each part fills one place.",
+   "Write 0 in an empty place.",
+   "345,020."
+  ],
+  "answer": "300,000 + 40,000 + 5,000 + 20 = 345,020."
+ },
+ "exit-0": {
+  "goal": "We find: 2 1/4 as an improper fraction.",
+  "steps": [
+   "Each whole is 4 fourths.",
+   "2 wholes are 8 fourths.",
+   "8 fourths and 1 fourth make 9 fourths.",
+   "So 2 1/4 = 9/4."
+  ],
+  "why": "Each whole is 4 fourths, so we count all the fourths in the wholes and the part.",
+  "say": [
+   "Each whole is 4 fourths.",
+   "8 and 1 make 9.",
+   "2 1/4 = 9/4."
+  ],
+  "answer": "2 1/4 = 9/4.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: 5 1/6 as an improper fraction.",
+  "steps": [
+   "Each whole is 6 sixths.",
+   "5 wholes: 5 × 6 = 30 sixths.",
+   "Add the 1 sixth: 30 + 1 = 31.",
+   "So 5 1/6 = 31/6."
+  ],
+  "why": "Each whole is 6 sixths, so we multiply, then add the extra sixth.",
+  "say": [
+   "5 × 6 = 30.",
+   "30 + 1 = 31.",
+   "The denominator stays 6."
+  ],
+  "answer": "5 1/6 = 31/6."
+ },
+ "ido-0": {
+  "goal": "We find: how many halves are in 3 cakes.",
+  "steps": [
+   "Each cake is 1 whole.",
+   "Each whole is 2 halves.",
+   "Count the halves: 2, 4, 6.",
+   "So there are 6 halves: 3 = 6/2."
+  ],
+  "why": "Each cake is cut into 2 halves, so we count 2 for each cake.",
+  "say": [
+   "Each cake is 2 halves.",
+   "2, 4, 6.",
+   "There are 6 halves."
+  ],
+  "answer": "6 halves (3 = 6/2)."
+ },
+ "ido-1": {
+  "goal": "We find: 2 1/3 as an improper fraction.",
+  "steps": [
+   "Each whole is 3 thirds.",
+   "2 wholes are 6 thirds.",
+   "6 thirds and 1 third make 7 thirds.",
+   "So 2 1/3 = 7/3."
+  ],
+  "why": "Each whole is 3 thirds, so we count all the thirds in the wholes and the part.",
+  "say": [
+   "Each whole is 3 thirds.",
+   "6 and 1 make 7.",
+   "2 1/3 = 7/3."
+  ],
+  "answer": "2 1/3 = 7/3."
+ },
+ "ido-2": {
+  "goal": "We find: 4 1/6 as an improper fraction.",
+  "steps": [
+   "Each whole is 6 sixths.",
+   "4 wholes: 4 × 6 = 24 sixths.",
+   "Add the 1 sixth: 24 + 1 = 25.",
+   "So 4 1/6 = 25/6."
+  ],
+  "why": "Each whole is 6 sixths, so we multiply, then add the extra sixth.",
+  "say": [
+   "4 × 6 = 24.",
+   "24 + 1 = 25.",
+   "The denominator stays 6."
+  ],
+  "answer": "4 1/6 = 25/6."
+ },
+ "wedo-0": {
+  "goal": "We find: 3 5/8 as an improper fraction.",
+  "steps": [
+   "Each whole is 8 eighths.",
+   "3 wholes: 8 + 8 + 8 = 24 eighths.",
+   "Add the 5 eighths: 24 + 5 = 29.",
+   "So 3 5/8 = 29/8."
+  ],
+  "why": "Each whole is 8 eighths, so we count the eighths in the wholes, then add the rest.",
+  "say": [
+   "Each whole is 8 eighths.",
+   "24 + 5 = 29.",
+   "The denominator stays 8."
+  ],
+  "answer": "3 5/8 = 29/8."
+ },
+ "wedo-1": {
+  "goal": "We find: 3 1/4 as an improper fraction.",
+  "steps": [
+   "Each whole is 4 fourths.",
+   "3 wholes: 4 + 4 + 4 = 12 fourths.",
+   "Add the 1 fourth: 12 + 1 = 13.",
+   "So 3 1/4 = 13/4."
+  ],
+  "why": "Each whole is 4 fourths, so we count the fourths in the wholes, then add the rest.",
+  "say": [
+   "Each whole is 4 fourths.",
+   "12 + 1 = 13.",
+   "The denominator stays 4."
+  ],
+  "answer": "3 1/4 = 13/4."
+ },
+ "wedo-2": {
+  "goal": "We find: 2 4/5 as an improper fraction.",
+  "steps": [
+   "Each whole is 5 fifths.",
+   "2 wholes: 2 × 5 = 10 fifths.",
+   "Add the 4 fifths: 10 + 4 = 14.",
+   "So 2 4/5 = 14/5."
+  ],
+  "why": "Each whole is 5 fifths, so we multiply, then add the extra fifths.",
+  "say": [
+   "2 × 5 = 10.",
+   "10 + 4 = 14.",
+   "The denominator stays 5."
+  ],
+  "answer": "2 4/5 = 14/5."
+ },
+ "wedo-3": {
+  "goal": "We find: 10 5/6 as an improper fraction.",
+  "steps": [
+   "Each whole is 6 sixths.",
+   "10 wholes: 10 × 6 = 60 sixths.",
+   "Add the 5 sixths: 60 + 5 = 65.",
+   "So 10 5/6 = 65/6."
+  ],
+  "why": "Each whole is 6 sixths, so we multiply, then add the extra sixths.",
+  "say": [
+   "10 × 6 = 60.",
+   "60 + 5 = 65.",
+   "The denominator stays 6."
+  ],
+  "answer": "10 5/6 = 65/6."
+ },
+ "youdo-0": {
+  "goal": "We find: 2 3/4 as an improper fraction.",
+  "steps": [
+   "Each whole is 4 fourths.",
+   "2 wholes are 8 fourths.",
+   "8 fourths and 3 fourths make 11 fourths.",
+   "So 2 3/4 = 11/4."
+  ],
+  "why": "Each whole is 4 fourths, so we count all the fourths in the wholes and the part.",
+  "say": [
+   "Each whole is 4 fourths.",
+   "8 and 3 make 11.",
+   "2 3/4 = 11/4."
+  ],
+  "answer": "2 3/4 = 11/4."
+ },
+ "youdo-1": {
+  "goal": "We find: 2 3/8 as an improper fraction.",
+  "steps": [
+   "Each whole is 8 eighths.",
+   "2 wholes: 8 + 8 = 16 eighths.",
+   "Add the 3 eighths: 16 + 3 = 19.",
+   "So 2 3/8 = 19/8."
+  ],
+  "why": "Each whole is 8 eighths, so we count the eighths in the wholes, then add the rest.",
+  "say": [
+   "Each whole is 8 eighths.",
+   "16 + 3 = 19.",
+   "The denominator stays 8."
+  ],
+  "answer": "2 3/8 = 19/8."
+ },
+ "youdo-3": {
+  "goal": "We find: 3 1/3 as an improper fraction.",
+  "steps": [
+   "Each whole is 3 thirds.",
+   "3 wholes: 3 × 3 = 9 thirds.",
+   "Add the 1 third: 9 + 1 = 10.",
+   "So 3 1/3 = 10/3."
+  ],
+  "why": "Each whole is 3 thirds, so we multiply, then add the extra third.",
+  "say": [
+   "3 × 3 = 9.",
+   "9 + 1 = 10.",
+   "The denominator stays 3."
+  ],
+  "answer": "3 1/3 = 10/3."
  }
 }

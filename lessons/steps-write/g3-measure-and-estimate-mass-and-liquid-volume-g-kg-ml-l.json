@@ -57,5 +57,194 @@
    "7 × 9 = 63."
   ],
   "answer": "7 × 9 = 63."
+ },
+ "exit-0": {
+  "goal": "We find: the mass on the scale.",
+  "steps": [
+   "Find 2 labeled marks: 300 g and 400 g.",
+   "From 300 g to 400 g there are 2 small steps.",
+   "100 ÷ 2 = 50, so each step is 50 g.",
+   "Start at 400 g. Count on: 400, 450. That is 1 step.",
+   "So the mass is 450 g."
+  ],
+  "why": "The 2 equal steps share 100 g, so each step is 50 g.",
+  "say": [
+   "Each step is 50 g.",
+   "I start at 400.",
+   "1 step more: 450.",
+   "The mass is 450 g."
+  ],
+  "answer": "450 g",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: the mass on the scale.",
+  "steps": [
+   "Find the pointer.",
+   "It is right on a labeled mark. Read the label: 400.",
+   "So the mass is 400 g."
+  ],
+  "why": "When the pointer is on a label, the label is the reading.",
+  "say": [
+   "Each long line is 100 g.",
+   "It is on 400.",
+   "The mass is 400 g."
+  ],
+  "answer": "400 g",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "ido-1": {
+  "goal": "We find: the volume of water.",
+  "steps": [
+   "Find the top of the water.",
+   "It is right on a labeled mark. Read the label: 600.",
+   "So the volume is 600 mL."
+  ],
+  "why": "When the top of the water is on a label, the label is the reading.",
+  "say": [
+   "Each long line is 100 mL.",
+   "It is on 600.",
+   "The volume is 600 mL."
+  ],
+  "answer": "600 mL",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-0": {
+  "goal": "We find: the mass on the scale.",
+  "steps": [
+   "Find the pointer.",
+   "It is right on a labeled mark. Read the label: 3.",
+   "So the mass is 3 kg."
+  ],
+  "why": "When the pointer is on a label, the label is the reading.",
+  "say": [
+   "I count in kilograms.",
+   "It is on 3.",
+   "The mass is 3 kg."
+  ],
+  "answer": "3 kg",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-1": {
+  "goal": "We find: the volume of water.",
+  "steps": [
+   "Find 2 labeled marks: 300 mL and 400 mL.",
+   "From 300 mL to 400 mL there are 2 small steps.",
+   "100 ÷ 2 = 50, so each step is 50 mL.",
+   "Start at 300 mL. Count on: 300, 350. That is 1 step.",
+   "So the volume is 350 mL."
+  ],
+  "why": "The 2 equal steps share 100 mL, so each step is 50 mL.",
+  "say": [
+   "Each step is 50 mL.",
+   "I start at 300.",
+   "1 step more: 350.",
+   "The volume is 350 mL."
+  ],
+  "answer": "350 mL",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-0": {
+  "goal": "We find: the mass on the scale.",
+  "steps": [
+   "Find the pointer.",
+   "It is right on a labeled mark. Read the label: 200.",
+   "So the mass is 200 g."
+  ],
+  "why": "When the pointer is on a label, the label is the reading.",
+  "say": [
+   "I count in 100s.",
+   "It is on 200.",
+   "The mass is 200 g."
+  ],
+  "answer": "200 g",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-1": {
+  "goal": "We find: the volume of water.",
+  "steps": [
+   "Find the top of the water.",
+   "It is right on a labeled mark. Read the label: 800.",
+   "So the volume is 800 mL."
+  ],
+  "why": "When the top of the water is on a label, the label is the reading.",
+  "say": [
+   "The labels go up in 200s.",
+   "It is on 800.",
+   "The volume is 800 mL."
+  ],
+  "answer": "800 mL",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-3": {
+  "goal": "We find: the mass on the scale.",
+  "steps": [
+   "Find 2 labeled marks: 600 g and 800 g.",
+   "From 600 g to 800 g there are 4 small steps.",
+   "200 ÷ 4 = 50, so each step is 50 g.",
+   "Start at 600 g. Count on: 600, 650, 700, 750. That is 3 steps.",
+   "So the mass is 750 g."
+  ],
+  "why": "The 4 equal steps share 200 g, so each step is 50 g.",
+  "say": [
+   "Each step is 50 g.",
+   "I start at 600.",
+   "650, 700, 750.",
+   "The mass is 750 g."
+  ],
+  "answer": "750 g",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-3": {
+  "goal": "We find: the total mass of the 2 bags.",
+  "steps": [
+   "Draw a bar model. The parts are 5 kg and 3 kg.",
+   "The whole is the total.",
+   "Both are in kg, so we add: 5 + 3 = 8.",
+   "So 5 kg + 3 kg = 8 kg."
+  ],
+  "why": "Both masses are in kg, so we can add them.",
+  "say": [
+   "Both are in kg.",
+   "5 + 3 = 8.",
+   "The total is 8 kg."
+  ],
+  "answer": "5 + 3 = 8. The total mass is 8 kg."
+ },
+ "youdo-5": {
+  "goal": "We find: how much juice is left.",
+  "steps": [
+   "Draw a bar model. The whole is 900 mL. One part is 350 mL.",
+   "The other part is what is left.",
+   "Ones: 0 − 0 = 0.",
+   "Tens: 0 − 5? Exchange 1 hundred for 10 tens. 10 − 5 = 5.",
+   "Hundreds: 8 − 3 = 5.",
+   "So 900 mL − 350 mL = 550 mL."
+  ],
+  "why": "The juice poured out is a part of the whole, so we take it away.",
+  "say": [
+   "Poured out is a part.",
+   "900 − 350 = 550.",
+   "550 mL is left."
+  ],
+  "answer": "900 mL − 350 mL = 550 mL. 550 mL is left."
+ },
+ "youdo-6": {
+  "goal": "We find: how much flour is left.",
+  "steps": [
+   "Draw a bar with 4 equal parts. Each part is 2 kg.",
+   "Count in 2s: 2, 4, 6, 8. Or find 4 × 2 = 8.",
+   "The total is 8 kg.",
+   "Then take away 3 kg: 8 − 3 = 5.",
+   "So 5 kg of flour is left."
+  ],
+  "why": "Equal bags make a total, then using some leaves less.",
+  "say": [
+   "Equal bags: I multiply.",
+   "4 × 2 = 8.",
+   "Uses some: I take away.",
+   "8 − 3 = 5 kg."
+  ],
+  "answer": "4 × 2 = 8 kg. 8 − 3 = 5 kg. 5 kg of flour is left."
  }
 }

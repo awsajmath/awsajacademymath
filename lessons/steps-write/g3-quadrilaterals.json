@@ -349,5 +349,22 @@
    "4,385 rounds to 4,400."
   ],
   "answer": "4,385 rounds to 4,400."
+ },
+ "warm-1": {
+  "goal": "We find: 1,000 dh take away 650 dh.",
+  "steps": [
+   "Draw a number line. Start at 650 dh.",
+   "Jump 50 dh to 700 dh.",
+   "Jump 300 dh to 1,000 dh.",
+   "Add the jumps: 50 + 300 = 350.",
+   "So the answer is 350 dh."
+  ],
+  "why": "The jumps from 650 up to 1,000 are the difference, and a friendly stop at 700 makes them easy.",
+  "say": [
+   "Count on to find the difference.",
+   "650 to 700 is 50.",
+   "700 to 1,000 is 300."
+  ],
+  "answer": "350 dh"
  }
 }

@@ -379,5 +379,21 @@
   ],
   "answer": "Circle B.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "pre-0": {
+  "goal": "We find: how many counters fill a ten frame.",
+  "steps": [
+   "A ten frame has 2 rows of 5 spaces.",
+   "Count the top row: 1, 2, 3, 4, 5.",
+   "Count on the bottom row: 6, 7, 8, 9, 10.",
+   "So 10 counters fill a ten frame."
+  ],
+  "why": "A ten frame has 10 spaces, so a full ten frame holds 10.",
+  "say": [
+   "A ten frame",
+   "has 10 spaces.",
+   "A full frame is 10."
+  ],
+  "answer": "10 counters fill a ten frame."
  }
 }

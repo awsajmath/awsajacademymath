@@ -258,5 +258,22 @@
    "7 × 8 = 56."
   ],
   "answer": "7 × 8 = 56."
+ },
+ "youdo-1": {
+  "goal": "We find: 963 ÷ 3 and 884 ÷ 4.",
+  "steps": [
+   "963 is 900, 60 and 3.",
+   "900 ÷ 3 = 300. 60 ÷ 3 = 20. 3 ÷ 3 = 1.",
+   "884 is 800, 80 and 4.",
+   "800 ÷ 4 = 200. 80 ÷ 4 = 20. 4 ÷ 4 = 1.",
+   "So 963 ÷ 3 = 321 and 884 ÷ 4 = 221."
+  ],
+  "why": "Each part is shared, so the part answers add up to the whole answer.",
+  "say": [
+   "Split into parts.",
+   "Divide each part.",
+   "Add the answers."
+  ],
+  "answer": "963 ÷ 3 = 321. 884 ÷ 4 = 221."
  }
 }

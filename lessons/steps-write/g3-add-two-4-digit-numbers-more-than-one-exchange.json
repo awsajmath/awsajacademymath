@@ -40,5 +40,261 @@
    "42 ÷ 6 = 7."
   ],
   "answer": "42 ÷ 6 = 7."
+ },
+ "wedo-3": {
+  "goal": "We find: how many birds there are altogether.",
+  "steps": [
+   "Draw a bar. The parts are 368 and 456. The whole is ?.",
+   "Add the parts: 368 + 456 = 824.",
+   "So there are 824 birds altogether."
+  ],
+  "why": "The parts put together make the whole, so we add.",
+  "say": [
+   "The parts are 368 and 456.",
+   "The whole is missing. Add.",
+   "368 + 456 = 824."
+  ],
+  "answer": "368 + 456 = 824 birds."
+ },
+ "youdo-6": {
+  "goal": "We find: how many books the library has now.",
+  "steps": [
+   "Draw a bar. The parts are 285, 346 and 268.",
+   "The whole is ?.",
+   "Add 2 parts: 285 + 346 = 631.",
+   "Add the last part: 631 + 268 = 899.",
+   "So the library has 899 books now."
+  ],
+  "why": "The three parts put together make the whole, so we add them all.",
+  "say": [
+   "The whole is missing. Add.",
+   "285 + 346 = 631.",
+   "631 + 268 = 899."
+  ],
+  "answer": "285 + 346 = 631. 631 + 268 = 899 books."
+ },
+ "warm-3": {
+  "goal": "We find: 151 + 426 = .",
+  "steps": [
+   "Write 151 and 426 in columns, ones under ones.",
+   "Ones: 1 + 6 = 7.",
+   "Tens: 5 + 2 = 7.",
+   "Hundreds: 1 + 4 = 5.",
+   "So 151 + 426 = 577."
+  ],
+  "why": "We add each place to the same place, starting with the ones.",
+  "say": [
+   "Ones under ones.",
+   "Start with the ones.",
+   "151 + 426 = 577."
+  ],
+  "answer": "151 + 426 = 577."
+ },
+ "warm-2": {
+  "goal": "We decide: which is greater, 2 ninths or 2 fifths.",
+  "steps": [
+   "Draw 2 bars the same length, in 9 and 5 equal parts.",
+   "Shade 2 parts on each bar.",
+   "The more parts in a whole, the smaller each part.",
+   "Ninths are smaller parts than fifths.",
+   "So 2 fifths is greater. Circle 2 fifths."
+  ],
+  "why": "Both have 2 parts, and fifths are bigger parts than ninths, so 2 fifths is greater.",
+  "say": [
+   "More parts means smaller parts.",
+   "Fifths are bigger parts.",
+   "2 fifths is greater."
+  ],
+  "answer": "2 fifths (circle 2 fifths)."
+ },
+ "exit-0": {
+  "goal": "We find: 268 + 457.",
+  "steps": [
+   "Write 268 and 457 in columns, ones under ones.",
+   "Ones: 8 + 7 = 15. Exchange 10 ones for 1 ten. Write 5.",
+   "Tens: 6 + 5 + 1 = 12. Exchange 10 tens for 1 hundred.",
+   "So hundreds: 2 + 4 + the exchanged 1 = 7. 268 + 457 = 725."
+  ],
+  "why": "10 in one column makes 1 in the next column, so we exchange.",
+  "say": [
+   "Ones under ones.",
+   "10 or more? I exchange.",
+   "2 exchanges.",
+   "268 + 457 = 725."
+  ],
+  "answer": "268 + 457 = 725.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: 348 + 275.",
+  "steps": [
+   "Write 348 and 275 in columns, ones under ones.",
+   "Ones: 8 + 5 = 13. Exchange 10 ones for 1 ten. Write 3.",
+   "Tens: 4 + 7 + 1 = 12. Exchange 10 tens for 1 hundred.",
+   "So hundreds: 3 + 2 + the exchanged 1 = 6. 348 + 275 = 623."
+  ],
+  "why": "10 in one column makes 1 in the next column, so we exchange.",
+  "say": [
+   "Ones under ones.",
+   "10 or more? I exchange.",
+   "2 exchanges.",
+   "348 + 275 = 623."
+  ],
+  "answer": "348 + 275 = 623."
+ },
+ "ido-1": {
+  "goal": "We find: 735 + 86.",
+  "steps": [
+   "Write 735 and 86 in columns, ones under ones.",
+   "Ones: 5 + 6 = 11. Exchange 10 ones for 1 ten. Write 1.",
+   "Tens: 3 + 8 + 1 = 12. Exchange 10 tens for 1 hundred.",
+   "So hundreds: 7 + the exchanged 1 = 8. 735 + 86 = 821."
+  ],
+  "why": "10 in one column makes 1 in the next column, so we exchange.",
+  "say": [
+   "Ones under ones.",
+   "10 or more? I exchange.",
+   "2 exchanges.",
+   "735 + 86 = 821."
+  ],
+  "answer": "735 + 86 = 821."
+ },
+ "ido-2": {
+  "goal": "We find: 357 + 465.",
+  "steps": [
+   "Write 357 and 465 in columns, ones under ones.",
+   "Ones: 7 + 5 = 12. Exchange 10 ones for 1 ten. Write 2.",
+   "Tens: 5 + 6 + 1 = 12. Exchange 10 tens for 1 hundred.",
+   "So hundreds: 3 + 4 + the exchanged 1 = 8. 357 + 465 = 822."
+  ],
+  "why": "10 in one column makes 1 in the next column, so we exchange.",
+  "say": [
+   "Ones under ones.",
+   "10 or more? I exchange.",
+   "2 exchanges.",
+   "357 + 465 = 822."
+  ],
+  "answer": "357 + 465 = 822."
+ },
+ "pre-2": {
+  "goal": "We find: 345 + 437.",
+  "steps": [
+   "Write 345 and 437 in columns, ones under ones.",
+   "Ones: 5 + 7 = 12. Exchange 10 ones for 1 ten. Write 2.",
+   "Tens: 4 + 3 + the exchanged 1 = 8.",
+   "So hundreds: 3 + 4 = 7. 345 + 437 = 782."
+  ],
+  "why": "10 in one column makes 1 in the next column, so we exchange.",
+  "say": [
+   "Ones under ones.",
+   "10 or more? I exchange.",
+   "1 exchange.",
+   "345 + 437 = 782."
+  ],
+  "answer": "345 + 437 = 782."
+ },
+ "wedo-0": {
+  "goal": "We find: 345 + 57.",
+  "steps": [
+   "Write 345 and 57 in columns, ones under ones.",
+   "Ones: 5 + 7 = 12. Exchange 10 ones for 1 ten. Write 2.",
+   "Tens: 4 + 5 + 1 = 10. Exchange 10 tens for 1 hundred.",
+   "So hundreds: 3 + the exchanged 1 = 4. 345 + 57 = 402."
+  ],
+  "why": "10 in one column makes 1 in the next column, so we exchange.",
+  "say": [
+   "Ones under ones.",
+   "10 or more? I exchange.",
+   "2 exchanges.",
+   "345 + 57 = 402."
+  ],
+  "answer": "345 + 57 = 402."
+ },
+ "wedo-1": {
+  "goal": "We find: 248 + 376.",
+  "steps": [
+   "Write 248 and 376 in columns, ones under ones.",
+   "Ones: 8 + 6 = 14. Exchange 10 ones for 1 ten. Write 4.",
+   "Tens: 4 + 7 + 1 = 12. Exchange 10 tens for 1 hundred.",
+   "So hundreds: 2 + 3 + the exchanged 1 = 6. 248 + 376 = 624."
+  ],
+  "why": "10 in one column makes 1 in the next column, so we exchange.",
+  "say": [
+   "Ones under ones.",
+   "10 or more? I exchange.",
+   "2 exchanges.",
+   "248 + 376 = 624."
+  ],
+  "answer": "248 + 376 = 624."
+ },
+ "youdo-0": {
+  "goal": "We find: 457 + 365.",
+  "steps": [
+   "Write 457 and 365 in columns, ones under ones.",
+   "Ones: 7 + 5 = 12. Exchange 10 ones for 1 ten. Write 2.",
+   "Tens: 5 + 6 + 1 = 12. Exchange 10 tens for 1 hundred.",
+   "So hundreds: 4 + 3 + the exchanged 1 = 8. 457 + 365 = 822."
+  ],
+  "why": "10 in one column makes 1 in the next column, so we exchange.",
+  "say": [
+   "Ones under ones.",
+   "10 or more? I exchange.",
+   "2 exchanges.",
+   "457 + 365 = 822."
+  ],
+  "answer": "457 + 365 = 822.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-1": {
+  "goal": "We find: 679 + 248.",
+  "steps": [
+   "Write 679 and 248 in columns, ones under ones.",
+   "Ones: 9 + 8 = 17. Exchange 10 ones for 1 ten. Write 7.",
+   "Tens: 7 + 4 + 1 = 12. Exchange 10 tens for 1 hundred.",
+   "So hundreds: 6 + 2 + the exchanged 1 = 9. 679 + 248 = 927."
+  ],
+  "why": "10 in one column makes 1 in the next column, so we exchange.",
+  "say": [
+   "Ones under ones.",
+   "10 or more? I exchange.",
+   "2 exchanges.",
+   "679 + 248 = 927."
+  ],
+  "answer": "679 + 248 = 927.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-2": {
+  "goal": "We find: 586 + 245.",
+  "steps": [
+   "Write 586 and 245 in columns, ones under ones.",
+   "Ones: 6 + 5 = 11. Exchange 10 ones for 1 ten. Write 1.",
+   "Tens: 8 + 4 + 1 = 13. Exchange 10 tens for 1 hundred.",
+   "So hundreds: 5 + 2 + the exchanged 1 = 8. 586 + 245 = 831."
+  ],
+  "why": "10 in one column makes 1 in the next column, so we exchange.",
+  "say": [
+   "Ones under ones.",
+   "10 or more? I exchange.",
+   "2 exchanges.",
+   "586 + 245 = 831."
+  ],
+  "answer": "586 + 245 = 831."
+ },
+ "youdo-3": {
+  "goal": "We find: 658 + 247.",
+  "steps": [
+   "Write 658 and 247 in columns, ones under ones.",
+   "Ones: 8 + 7 = 15. Exchange 10 ones for 1 ten. Write 5.",
+   "Tens: 5 + 4 + 1 = 10. Exchange 10 tens for 1 hundred.",
+   "So hundreds: 6 + 2 + the exchanged 1 = 9. 658 + 247 = 905."
+  ],
+  "why": "10 in one column makes 1 in the next column, so we exchange.",
+  "say": [
+   "Ones under ones.",
+   "10 or more? I exchange.",
+   "2 exchanges.",
+   "658 + 247 = 905."
+  ],
+  "answer": "658 + 247 = 905."
  }
 }
