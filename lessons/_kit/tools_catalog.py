@@ -216,6 +216,14 @@ T('convert', 'Convert units', T2, 'Two-column conversion table ("1 gallon = 4 qu
 T('clock', 'Clock', T1, 'Analog clock with draggable hands; digital tap-to-show; start and end time with the time between.',
   'telling time to hour/half/5 min/1 min, elapsed time', '1.MD.B.3, 2.MD.C.7, 3.MD.A.1', '1-3',
   'time ("3:45"), to (end time), digital, hands', {'time': '9:20', 'to': '9:45'})
+T('timeline', 'Time line (elapsed time)', 'tk/timeline.js', 'A bold time line from the start time to the end time: jumps to the next o\'clock, then hours, then minutes (animated); a.m./p.m. and 24-hour labels, small clocks; Show me step by step and Try it (tap where each jump lands, pick the total).',
+  'elapsed time (how long), end time, start time (count back), crossing 12:00 and noon, 24-hour timetables, reading a clock', '2.MD.C.7, 3.MD.A.1, 4.MD.A.2', '1-4',
+  'start ("9:40"), end ("11:15"), ticks (5|10|30), clock (true: small clocks), jumps (list of times to hop through)',
+  {'start': '9:40', 'end': '11:15', 'ticks': 5})
+T('thermometer', 'Thermometer', 'tk/thermometer.js', 'An upright clip-art thermometer (°C): a glass tube with red liquid, chunky marks, bold labels, a blue band below 0; Show me finds what one mark is worth (count the jumps between two labels), counts up from a label, colours to a temperature, goes up for warmer and down for colder, counts on to the next ten for a difference, compares 2 or 3 thermometers with a level line; Try it: drag the top of the red line (it stops on each mark), pick the mark value and the temperature, tap the warmer one.',
+  'reading a scale whose marks are worth 1, 2, 5 or 10, temperature, warmer / colder (change), difference, comparing temperatures, below zero', '2.MD.B.6 (readiness), 3.MD (readiness), 6.NS.C (readiness)', '1-5',
+  'min, max, step (one mark), value, value2 (the change: + warmer, − colder; or the difference), lab (a label every lab degrees), unit ("°C")',
+  {'min': 0, 'max': 20, 'step': 2, 'value': 14, 'unit': '°C'})
 T('calendar', 'Calendar', T2, 'A month (or the year); tap 2 dates to count the days between.',
   'days, weeks, months; durations in days', '1.MD, 3.MD.A.1', 'K-3', 'month, start, days, year, highlight, from, to, mode ("year")',
   {'month': 'March', 'from': 3, 'to': 20})
@@ -350,16 +358,6 @@ P('equationbalance', 'Number balance (equations)', 11, 400, 'K-5', 'K.OA.A.3, 1.
   {'left': '8 + 4', 'right': '? + 5', 'answer': 7},
   'A real pan balance with cubes → the equation balance → the equals sign as "the same as", not "the answer is".',
   near='balance, scale, partwhole')
-P('timeline', 'Time number line (elapsed time)', 12, 400, '1-4', '2.MD.C.7, 3.MD.A.1, 4.MD.A.2',
-  'Hops along a time number line from a start time to an end time to find the time between.',
-  'A horizontal line labeled in hours with 5-minute (or 15-minute) ticks, from the start time to the end time, beside an '
-  'analog clock that moves as the hops are added. Jumps go to the next o\'clock first, then hours, then minutes '
-  '(9:40 → 10:00 is 20 min, → 11:00 is 1 h, → 11:15 is 15 min: 1 h 35 min). Unknown start, end or duration as "?". '
-  'a.m./p.m. and 24-hour labels optional.',
-  'start ("9:40"), end ("11:15"), duration, ticks (5|15|30), jumps (list of times to hop through), clock (true)',
-  {'start': '9:40', 'end': '11:15', 'ticks': 5},
-  'Moving the hands on a real clock → hops on a time line → elapsed time as an addition of hours and minutes.',
-  near='clock (to), numberline')
 P('perimeter', 'Area and perimeter explorer (rectilinear shapes)', 13, 320, '2-5', '3.MD.C.5-7, 3.MD.D.8, 4.MD.A.3, 5.MD.C (readiness)',
   'Rectilinear shapes on squares: count area inside and perimeter around, split into rectangles, missing sides.',
   'A shape on a square grid (or a sketch with side lengths, not to scale). Tap the inside to count squares (area), tap '
@@ -438,14 +436,6 @@ P('linegraph', 'Line graph', 22, 60, '4-5', '5.G.A.2, 4.MD (readiness)',
   {'xs': ['9:00', '10:00', '11:00', '12:00'], 'ys': [18, 21, 25, 27], 'step': 5},
   'A real temperature reading each hour → plotted points → reading the change.',
   near='barchart, coordgrid')
-P('thermometer', 'Thermometer', 23, 50, '1-5', '2.MD.B.6 (readiness), 3.MD (readiness), 6.NS (readiness)',
-  'A vertical number line thermometer (°C) with intervals, negatives, and temperature change.',
-  'A thermometer from a min to a max with intervals of 1, 2, 5 or 10; drag the liquid; read the temperature; show the '
-  'change between two readings as a jump (including below zero).',
-  'min, max, step, value, value2 (change), unit ("°C")',
-  {'min': -10, 'max': 40, 'step': 5, 'value': 23},
-  'A real thermometer → the vertical number line → temperature differences as subtraction.',
-  near='numberline, scale (dial)')
 P('percentgrid', 'Percent grid', 24, 50, '5', '5.NBT (readiness), 6.RP.A.3c (readiness)',
   'A 100 grid read as percent, fraction and decimal at once.',
   'A 10 × 10 grid; shade n squares and read n% = n/100 = 0.n; common percents (50%, 25%, 10%) as quick buttons.',
@@ -639,7 +629,7 @@ PLACE = {
              'countmat', 'zoomline', 'shapes2d'],
     'split': ['base10', 'bundles', 'pvchart', 'areatiles', 'areamodel', 'array', 'hundred', 'multchart', 'decimalgrid', 'column', 'grid',
               'coordgrid', 'gridmap', 'patternblocks', 'tangram', 'volume', 'shapes3d', 'equalgroups', 'partmat', 'sharemat', 'geoboard', 'partition',
-              'calendar', 'jug', 'scale'],     # squarer drawings with small text in a tab (tool audit D15)
+              'calendar', 'jug', 'scale', 'thermometer'],     # squarer drawings with small text in a tab (tool audit D15)
     'overlay': ['ruler', 'protractor', 'angle'],
 }
 for _pl, _keys in PLACE.items():
