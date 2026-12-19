@@ -11154,13 +11154,16 @@
      (how many more or fewer: 2 rows), total (some rows or all of them), plot-count (the Xs over one number, over the
      numbers longer than n, or all the Xs), plot-more, plot-most (the length with the most Xs), key-count ("1 circle = 5.
      How many circles show 15?"), key-find ("5 squares show 50 children. Write the key.").
+     Also: G2-G3 picture graphs with no header row (the key under the chart, half and 3-quarter circles drawn as paths),
+     line plots with fraction labels (5/8, 1 3/4), keys of 1 in key-count.
      Left out: complete, draw or shade a chart, make a tally chart, circle, which, true or false, says, two questions,
-     fractions on the card (line plot values like 1 3/4), tables of numbers (tables-data), keys of 1 in key-count,
-     a half symbol in key-count, anything the chart reader is not sure of.
+     tables of numbers (tables-data), a half symbol in key-count, a 3-quarter circle in a row asked about, anything the
+     chart reader is not sure of.
      Make it: craft sticks for tally marks; a counter (key of 1) or a cube tower of the key on each symbol; cubes in
      columns for blocks; a paper number line with a cube for each X.
-     See it: the card's chart drawn again with the key and the rows or numbers ringed in gold; the value of each row in
-     a 2-step question; the value the child writes is never shown. */
+     See it: the card's chart drawn again with the key and the rows or numbers ringed in gold; one idea a step; the row
+     values counted (in 2s, 5s, 10s) before they are told in a 2-step question; block diagrams keep their number scale;
+     the value the child writes is never shown. */
   // the card's chart: {kind: 'tally'|'picto'|'block'|'plot', ...}; null when not sure
   function ptRead(el) {
     if (!el || !el.querySelectorAll) return null;
@@ -11192,11 +11195,16 @@
         const ticks = lines.filter(l => Math.abs(l.x1 - l.x2) < .5 && Math.min(l.y1, l.y2) < Y && Math.max(l.y1, l.y2) > Y).map(l => l.x1).sort((a, b) => a - b);
         if (ticks.length < 3) return null;
         // the number under a tick: one whole number right under it (mixed numbers and fractions: a label we do not read)
-        const tk = ticks.map(x => { const under = texts.filter(t => t.y > Y && t.y < Y + 70 && Math.abs(t.x - x) < 16 && /^\d+$/.test(t.s));
+        const gap = Math.min(...ticks.slice(1).map((x, i) => x - ticks[i])), win = Math.max(16, Math.min(28, gap / 2 - 2));
+        const tk = ticks.map(x => { const under = texts.filter(t => t.y > Y && t.y < Y + 90 && Math.abs(t.x - x) < win && /^\d+$/.test(t.s));
           const whole = under.length === 1 && Math.abs(under[0].x - x) < 1.5 ? +under[0].s : null;
-          return { x, v: whole, lab: under.slice().sort((a, b) => a.x - b.x || a.y - b.y).map(t => t.s), n: 0 }; });
+          // a fraction label: the top number over the bottom one, maybe a whole number to its left (1 3/4)
+          const u = under.slice().sort((a, b) => a.x - b.x || a.y - b.y), fr = (a, b) => Math.abs(a.x - b.x) < 1.5 && a.y < b.y && +b.s > 0;
+          const name = whole != null ? String(whole) : u.length === 2 && fr(u[0], u[1]) ? `${u[0].s}/${u[1].s}` : u.length === 3 && fr(u[1], u[2]) && u[0].x < u[1].x - 3 ? `${u[0].s} ${u[1].s}/${u[2].s}` : null;
+          const fv = whole != null ? whole : !name ? null : u.length === 2 ? +u[0].s / +u[1].s : +u[0].s + +u[1].s / +u[2].s;
+          return { x, v: whole, fv, name, lab: u.map(t => t.s), n: 0 }; });
         for (const X of Xs) { if (X.y > Y) return null; const t = tk.find(t => Math.abs(t.x - X.x) < 1.5); if (!t) return null; t.n++; }
-        const unit = (texts.find(t => /^[A-Z][a-z]+ \(([a-z]+)\)$/.test(t.s)) || {}).s;
+        const unit = (texts.find(t => /^[A-Z][a-z]+(?: [a-z]+)* \(([a-z]+)\)$/.test(t.s)) || {}).s;
         found.push({ kind: 'plot', ticks: tk, unit: unit ? /\(([a-z]+)\)/.exec(unit)[1] : null, title: unit || '' });
         continue;
       }
@@ -11220,7 +11228,38 @@
         const names = rows.map(r => { const c = texts.filter(t => Math.abs(t.y - 8 - r.y) < 16 && t.x < r.x0); return c.length === 1 ? c[0].s : null; });
         if (rows.length > 1 && names.some(n => !n)) return null;
         if (rows.length === 1 && names[0] == null && texts.length) return null;
-        found.push({ kind: 'tally', rows: rows.map((r, i) => ({ lab: names[i], n: r.n, gates: r.gates, ones: r.ones })) });
+        const out = rows.map((r, i) => ({ lab: names[i], n: r.n, gates: r.gates, ones: r.ones, y: r.y }));
+        // a table row with no marks (Fish: no marks): a name in the first column, under no header cell
+        if (rows.length > 1) { const x0 = Math.min(...rows.map(r => r.x0)), hd = rects.filter(r => r.f === '#dcebfa');
+          texts.filter(t => t.x < x0 && !names.includes(t.s) && !hd.some(r => t.x > r.x && t.x < r.x + r.w && t.y > r.y && t.y < r.y + r.h + 8))
+            .forEach(t => out.push({ lab: t.s, n: 0, gates: 0, ones: 0, y: t.y - 8 }));
+          out.sort((a, b) => a.y - b.y); }
+        found.push({ kind: 'tally', rows: out.map(r => ({ lab: r.lab, n: r.n, gates: r.gates, ones: r.ones })) });
+        continue;
+      }
+      // a picture graph with no header row (G2-G3): one white box for each row, a line between the name and the symbols,
+      // whole circles and one part circle (a half or 3 quarters, drawn as a path) at the end of a row, "Key: (circle) = 4 T-shirts"
+      const rowB = rects.filter(r => r.f === 'white' && r.e.hasAttribute('data-cell') && r.w >= 200);
+      if (rowB.length && !rects.some(r => r.f === '#dcebfa') && lines.length === rowB.length && !own(S, 'polygon, ellipse').length) {
+        const divs = rowB.map(r => lines.find(l => Math.abs(l.x1 - l.x2) < .5 && l.x1 > r.x && l.x1 < r.x + r.w && Math.abs(Math.min(l.y1, l.y2) - r.y) < 1.5 && Math.abs(Math.max(l.y1, l.y2) - r.y - r.h) < 1.5));
+        if (divs.some(d => !d) || rects.length !== rowB.length) return null;
+        const keyT = texts.find(t => /^Key:?$/.test(t.s)), keyV = texts.find(t => /^=\s*\d+\s+[a-z]/i.test(t.s)), cs = own(S, 'circle').map(e => ({ e, x: A(e, 'cx'), y: A(e, 'cy'), r: A(e, 'r'), f: low(e, 'fill') }));
+        if (!keyT || !keyV || Math.abs(keyT.y - keyV.y) > 2) return null;
+        const km = /^=\s*(\d+)\s+(.+)$/.exec(keyV.s), kc = cs.filter(c => Math.abs(c.y - (keyT.y - 12)) < 20 && c.x > keyT.x - 10 && c.x < keyV.x);
+        if (!km || kc.length !== 1) return null;
+        const R = kc[0].r, rows = [];
+        const parts = own(S, 'path').map(e => { const m = /^M\s*([-\d.]+)[ ,]([-\d.]+)\s*L\s*([-\d.]+)[ ,]([-\d.]+)\s*A\s*([-\d.]+)[ ,]([-\d.]+)\s+0\s+([01])\s+1\s+([-\d.]+)[ ,]([-\d.]+)\s*Z$/.exec(String(e.getAttribute('d') || '').trim());
+          if (!m) return null; const [cx, cy, lx, ly, r, , , ex, ey] = m.slice(1).map(Number);
+          if (Math.abs(lx - cx) > .5 || Math.abs(cy - r - ly) > .5 || Math.abs(r - R) > .5) return null;
+          let a = Math.atan2(ex - cx, cy - ey) / (2 * Math.PI); if (a <= 0) a += 1;
+          const pf = [.25, .5, .75].find(q => Math.abs(q - a) < .02); return pf ? { x: cx, y: cy, pf, f: low(e, 'fill') } : null; });
+        if (parts.some(p => !p)) return null;
+        rowB.forEach((rb, i) => { const dx = divs[i].x1, nm = texts.filter(t => t.x < dx && t.y > rb.y && t.y < rb.y + rb.h), inR = c => c.y > rb.y && c.y < rb.y + rb.h && c.x > dx;
+          const w = cs.filter(inR).sort((a, b) => a.x - b.x), p = parts.filter(inR);
+          if (nm.length !== 1 || p.length > 1 || w.some(c => Math.abs(c.r - R) > .5) || p.length && w.some(c => c.x > p[0].x)) { rows.push(null); return; }
+          rows.push({ lab: nm[0].s, full: w.length, half: p.length, pf: p.length ? p[0].pf : 0, col: (w[0] || p[0] || kc[0]).f }); });
+        if (rows.some(r => !r) || cs.length !== rows.reduce((a, r) => a + r.full, 0) + 1) return null;
+        found.push({ kind: 'picto', g3: true, key: { k: +km[1], noun: km[2].trim() }, shape: 'circle', mark: null, col: kc[0].f, rows, head: '' });
         continue;
       }
       if (dk.some(l => !(Math.hypot(l.x2 - l.x1, l.y2 - l.y1) > 150 && (Math.abs(l.x1 - l.x2) < .5 || Math.abs(l.y1 - l.y2) < .5)))) continue;   // only axes may be drawn
@@ -11285,52 +11324,68 @@
     }
     return found.length === 1 ? found[0] : null;
   }
-  const PT_SYM = { circle: 'circle', square: 'square', star: 'star', triangle: 'triangle' };
   const ptS = (n, w) => `${n} ${w}${n === 1 ? '' : 's'}`;
-  // a row of symbols (full, then one half) at x, y; o.cube: a cube tower of k on each symbol
+  // one of a plural noun: "Each X is 1 crayon.", "1 leaf", "1 paper strip"
+  const PT_ONE = { leaves: 'leaf', children: 'child', people: 'person', knives: 'knife' };
+  const ptOne = nn => { const ws = String(nn).split(' '), l = ws.pop(); return ws.concat(PT_ONE[l] || l.replace(/ies$/, 'y').replace(/(ch|sh|x)es$/, '$1').replace(/s$/, '')).join(' '); };
+  const PT_CB = 14;   // a cube in the Make it pictures: big enough to count
+  // one symbol at cx, y (32 px): the card's own mark, or a circle, square, star or triangle; part: a half (the left half,
+  // as G1-G2 cards draw it) or, with o.wedge, a part of a circle from the top round to the right (as G3 cards draw it)
   let ptId = 0;
+  function ptOneSym(cx, y, shape, col, o, part) {
+    o = o || {};
+    if (part && o.wedge && part !== 1) { const a = 2 * Math.PI * part, ex = cx + 16 * Math.sin(a), ey = y - 16 * Math.cos(a);
+      return `<path d="M${cx},${y} L${cx},${y - 16} A16,16 0 ${part > .5 ? 1 : 0} 1 ${ex.toFixed(2)},${ey.toFixed(2)} Z" fill="${col}" stroke="${INK}" stroke-width="2"/>`; }
+    const half = part && part !== 1, id = `ptH${++ptId}`, clip = half ? `<clipPath id="${id}"><rect x="${cx - 18}" y="${y - 18}" width="18" height="36"/></clipPath>` : '', cp = half ? ` clip-path="url(#${id})"` : '';
+    if (o.mark) { const M = o.mark, sc = 32 / Math.max(M.w, M.h);
+      return clip + `<g${cp}><g transform="translate(${(cx - (M.x + M.w / 2) * sc).toFixed(2)},${(y - (M.y + M.h / 2) * sc).toFixed(2)}) scale(${sc.toFixed(4)})">${M.html}</g></g>`; }
+    if (shape === 'square') return clip + `<rect x="${cx - 16}" y="${y - 16}" width="32" height="32" fill="${col}" stroke="${INK}" stroke-width="2"${cp}/>`;
+    if (shape === 'star') { const p = []; for (let i = 0; i < 10; i++) { const a = Math.PI / 5 * i - Math.PI / 2, rr = i % 2 ? 8 : 18; p.push(`${(cx + rr * Math.cos(a)).toFixed(1)},${(y + 1 + rr * Math.sin(a)).toFixed(1)}`); }
+      return clip + `<polygon points="${p.join(' ')}" fill="${col}" stroke="${INK}" stroke-width="2"${cp}/>`; }
+    if (shape === 'triangle') return clip + `<polygon points="${cx},${y - 16} ${cx + 17},${y + 14} ${cx - 17},${y + 14}" fill="${col}" stroke="${INK}" stroke-width="2"${cp}/>`;
+    return clip + `<circle cx="${cx}" cy="${y}" r="16" fill="${col}" stroke="${INK}" stroke-width="2"${cp}/>`;
+  }
+  // a cube tower of n cubes standing on y (bottom), centered on cx
+  const ptTower = (cx, y, n, cb) => { cb = cb || PT_CB; let s = ''; for (let q = 0; q < n; q++) s += `<rect x="${cx - cb / 2}" y="${y - (q + 1) * cb}" width="${cb}" height="${cb}" fill="#FFE08A" stroke="${GOLD}" stroke-width="1.5"/>`; return s; };
+  // a row of symbols (full, then one part) at x, y; o.cube: a cube tower of k (k times the part) on each symbol; o.ctr: a counter
   function ptSyms(x, y, r, shape, col, o) {
-    o = o || {}; let s = '';
-    const one = (cx, half) => { if (o.mark) { const M = o.mark, sc = 32 / Math.max(M.w, M.h), id = `ptH${++ptId}`;
-        const g = `<g transform="translate(${(cx - (M.x + M.w / 2) * sc).toFixed(2)},${(y - (M.y + M.h / 2) * sc).toFixed(2)}) scale(${sc.toFixed(4)})">${M.html}</g>`;
-        return half ? `<clipPath id="${id}"><rect x="${cx - 18}" y="${y - 18}" width="18" height="36"/></clipPath><g clip-path="url(#${id})">${g}</g>` : g; } const clip = half ? `<clipPath id="ptH${Math.round(cx)}_${Math.round(y)}"><rect x="${cx - 17}" y="${y - 17}" width="17" height="34"/></clipPath>` : '';
-      const cp = half ? ` clip-path="url(#ptH${Math.round(cx)}_${Math.round(y)})"` : '';
-      if (shape === 'square') return clip + `<rect x="${cx - 16}" y="${y - 16}" width="32" height="32" fill="${col}" stroke="${INK}" stroke-width="2"${cp}/>`;
-      if (shape === 'star') { const p = []; for (let i = 0; i < 10; i++) { const a = Math.PI / 5 * i - Math.PI / 2, rr = i % 2 ? 8 : 18; p.push(`${(cx + rr * Math.cos(a)).toFixed(1)},${(y + 1 + rr * Math.sin(a)).toFixed(1)}`); }
-        return clip + `<polygon points="${p.join(' ')}" fill="${col}" stroke="${INK}" stroke-width="2"${cp}/>`; }
-      return clip + `<circle cx="${cx}" cy="${y}" r="16" fill="${col}" stroke="${INK}" stroke-width="2"${cp}/>`; };
-    for (let i = 0; i < r.full + r.half; i++) { const cx = x + 22 + i * 44, half = i >= r.full; s += one(cx, half);
-      if (o.cube && o.k) { const kk = half ? o.k / 2 : o.k, ch = Math.min(6, 60 / o.k); for (let q = 0; q < kk; q++) s += `<rect x="${cx - (half ? 14 : 6)}" y="${y - 20 - (q + 1) * ch}" width="12" height="${ch}" fill="#FFE08A" stroke="${GOLD}" stroke-width="1"/>`; }
+    o = o || {}; let s = ''; col = r.col || col;
+    for (let i = 0; i < r.full + r.half; i++) { const cx = x + 22 + i * 44, part = i >= r.full ? (r.pf || .5) : 1; s += ptOneSym(cx, y, shape, col, o, part);
+      if (o.cube && o.k) s += ptTower(part < 1 && !o.wedge ? cx - 8 : cx, y - 18, Math.round(o.k * part));
       if (o.ctr) s += `<circle cx="${cx}" cy="${y}" r="9" fill="#FFE08A" stroke="${GOLD}" stroke-width="2.5"/>`; }
     return s;
   }
   // the pictogram drawn again: o.ring: row names ringed in gold; o.val: {name: value} written in a box right of the row;
   // o.key: ring the key; o.cube / o.ctr: cube towers or counters on the symbols of the ringed rows
   function ptPicto(C, o) {
-    o = o || {}; const ring = new Set(o.ring || []), shape = C.shape || (C.key && /star/.test(C.key.noun) ? 'star' : 'circle');
+    o = o || {}; const ring = new Set(o.ring || []), shape = C.shape || (C.key && /star/.test(C.key.noun) ? 'star' : 'circle'), so = { mark: C.mark, wedge: C.g3 };
     const NW = Math.max(110, ...C.rows.map(r => r.lab.length * 14 + 24)), maxS = Math.max(...C.rows.map(r => r.full + r.half), 3);
-    const kk = C.key ? C.key.k : 1, tallH = o.cube ? Math.min(6, 60 / kk) * kk + 16 : 0, RHs = C.rows.map(r => 56 + (ring.has(r.lab) ? tallH : 0)), Ys = RHs.map((h, i) => RHs.slice(0, i).reduce((a, b) => a + b, 0));
-    const keyW = C.key ? 150 + (`= ${C.key.k} ${C.key.noun}`).length * 13 : 0, top = C.key ? 62 : 12, SW = 44 * maxS + 20, VW = o.val ? 80 : 10, W = Math.max(NW + SW + VW + 20, keyW + 16);
+    const kk = C.key ? C.key.k : 1, tallH = o.cube ? PT_CB * kk + 8 : 0, RHs = C.rows.map(r => 56 + (ring.has(r.lab) ? tallH : 0)), Ys = RHs.map((h, i) => RHs.slice(0, i).reduce((a, b) => a + b, 0));
+    const keyW = C.key ? 150 + (`= ${C.key.k} ${C.key.noun}`).length * 13 : 0, top = C.key && !C.g3 ? 62 : 12, SW = 44 * maxS + 20, VW = o.val ? 80 : 10, W = Math.max(NW + SW + VW + 20, keyW + 16);
+    const KY = C.g3 ? top + RHs.reduce((a, b) => a + b, 0) + 8 : 6;   // the key: under the chart on G3 cards, as the card has it
     let s = '';
-    if (C.key) { s += txt(14, 32, 'Key:', { size: 24, anchor: 'start' }) + ptSyms(76, 30, { full: 1, half: 0 }, shape, C.col, { mark: C.mark }) + txt(130, 32, `= ${C.key.k} ${C.key.noun}`, { size: 24, anchor: 'start' });
-      if (o.key) s += `<rect x="6" y="6" width="${keyW}" height="50" rx="10" fill="none" stroke="${GOLD}" stroke-width="4"/>`; }
+    if (C.key) { s += txt(14, KY + 26, 'Key:', { size: 24, anchor: 'start' }) + ptSyms(76, KY + 24, { full: 1, half: 0 }, shape, C.col, so) + txt(130, KY + 26, `= ${C.key.k} ${C.key.noun}`, { size: 24, anchor: 'start' });
+      if (o.key) s += `<rect x="6" y="${KY}" width="${keyW}" height="50" rx="10" fill="none" stroke="${GOLD}" stroke-width="4"/>`; }
     C.rows.forEach((r, i) => { const RH = RHs[i], y = top + Ys[i], on = ring.has(r.lab), cy = y + RH - 28;
       s += `<rect x="10" y="${y}" width="${NW}" height="${RH}" fill="${on ? '#FFF4CC' : '#fff'}" stroke="${INK}" stroke-width="2"/><rect x="${10 + NW}" y="${y}" width="${SW}" height="${RH}" fill="${on ? '#FFF4CC' : '#fff'}" stroke="${INK}" stroke-width="2"/>`;
-      s += txt(10 + NW / 2, cy + 1, r.lab, { size: 22 }) + ptSyms(10 + NW + 4, cy, r, shape, C.col, on ? { cube: o.cube, k: C.key ? C.key.k : 1, ctr: o.ctr, mark: C.mark } : { mark: C.mark });
+      s += txt(10 + NW / 2, cy + 1, r.lab, { size: 22 }) + ptSyms(10 + NW + 4, cy, r, shape, C.col, on ? Object.assign({ cube: o.cube, k: kk, ctr: o.ctr }, so) : so);
       if (o.val && o.val[r.lab] != null) s += box(10 + NW + SW + 44, cy, o.val[r.lab], o.vcol && o.vcol[r.lab] || INK, 24); });
     C.rows.forEach((r, i) => { if (ring.has(r.lab)) s += `<rect x="6" y="${top + Ys[i] - 4}" width="${NW + SW + 8}" height="${RHs[i] + 8}" rx="8" fill="none" stroke="${GOLD}" stroke-width="4"/>`; });
-    return svg(W, top + RHs.reduce((a, b) => a + b, 0) + 12, s);
+    return svg(W, top + RHs.reduce((a, b) => a + b, 0) + (C.g3 ? 68 : 12), s);
   }
-  // a block diagram drawn again: o.ring: column names ringed; o.val: values written over the columns
+  // a block diagram drawn again with the card's number scale at the left: o.ring: column names ringed; o.val: values
+  // written over the columns; o.line: a red dashed line from the top of these columns across to the scale
   function ptBlock(C, o) {
-    o = o || {}; const ring = new Set(o.ring || []), cap = Math.max(...C.rows.map(r => r.cap)), bh = 24, cw = Math.max(80, ...C.rows.map(r => r.lab.length * 12 + 16)), top = o.val ? 50 : 16;
-    let s = '';
-    C.rows.forEach((r, i) => { const x = 20 + i * cw;
+    o = o || {}; const ring = new Set(o.ring || []), line = new Set(o.line || []), cap = Math.max(...C.rows.map(r => r.cap)), bh = 24, cw = Math.max(80, ...C.rows.map(r => r.lab.length * 12 + 16)), top = o.val ? 50 : 16, X0 = 50;
+    let s = `<line x1="${X0 - 4}" x2="${X0 - 4}" y1="${top}" y2="${top + cap * bh}" stroke="${INK}" stroke-width="2"/>`;
+    for (let q = 0; q <= cap; q++) s += txt(X0 - 12, top + (cap - q) * bh, q, { size: 19, anchor: 'end' });
+    C.rows.forEach((r, i) => { const x = X0 + i * cw;
       for (let q = 0; q < cap; q++) { const sh = q < r.n; s += `<rect x="${x + 6}" y="${top + (cap - q - 1) * bh}" width="${cw - 12}" height="${bh}" fill="${sh ? r.col : '#fff'}" stroke="${sh ? INK : '#bbb'}" stroke-width="${sh ? 1.6 : 1.2}"/>`; }
       s += txt(x + cw / 2, top + cap * bh + 22, r.lab, { size: 20 });
       if (ring.has(r.lab)) s += `<rect x="${x + 1}" y="${top - 5}" width="${cw - 2}" height="${cap * bh + 44}" rx="8" fill="none" stroke="${GOLD}" stroke-width="4"/>`;
       if (o.val && o.val[r.lab] != null) s += box(x + cw / 2, 24, o.val[r.lab], o.vcol && o.vcol[r.lab] || INK, 22); });
-    return svg(40 + C.rows.length * cw, top + cap * bh + 50, s);
+    C.rows.forEach((r, i) => { if (line.has(r.lab)) { const yy = top + (cap - r.n) * bh; s += `<line x1="${X0 - 4}" x2="${X0 + i * cw + cw - 6}" y1="${yy}" y2="${yy}" stroke="${RED}" stroke-width="3" stroke-dasharray="8 6"/>`; } });
+    return svg(X0 + 20 + C.rows.length * cw, top + cap * bh + 50, s);
   }
   // tally marks drawn again (sticks for Make it): one row per line; gates ringed in gold with "5" under each when o.five
   function ptTally(C, o) {
@@ -11346,158 +11401,238 @@
       for (let q = 0; q < r.ones; q++) { s += `<line x1="${x + 6}" x2="${x + 6}" y1="${y + 4}" y2="${y + 50}" stroke="${col}" stroke-width="${sw}" stroke-linecap="round"/>`; if (o.five) s += txt(x + 6, y + 74, '1', { size: 18, fill: BLUE }); x += 16; } });
     return svg(W, 12 + C.rows.length * RH, s);
   }
-  // a line plot drawn again: o.ring: tick values ringed in gold; o.cube: cubes for Xs; o.val: {value: count} over a column
+  // a number line label: a whole number, or a fraction stacked as on the card (1 3/4: the whole number at the left)
+  const ptLab = (x, y, name) => { const m = /^(?:(\d+) )?(\d+)\/(\d+)$/.exec(name || ''); if (!m) return txt(x, y, name || '', { size: 21 });
+    const fx = m[1] ? x + 9 : x; let s = m[1] ? txt(x - 9, y, m[1], { size: 21 }) : '';
+    return s + txt(fx, y - 11, m[2], { size: 16 }) + `<line x1="${fx - 8}" x2="${fx + 8}" y1="${y}" y2="${y}" stroke="${INK}" stroke-width="1.8"/>` + txt(fx, y + 12, m[3], { size: 16 }); };
+  // a line plot drawn again: o.ring: tick values ringed in gold; o.stack: only the Xs over these values ringed;
+  // o.cube: cubes for Xs; o.val: {value: count} over a column; the axis title under the line
   function ptPlot(C, o) {
-    o = o || {}; const ring = new Set(o.ring || []), n = C.ticks.length, sp = Math.max(52, Math.min(80, 560 / n)), x0 = 40, mx = Math.max(...C.ticks.map(t => t.n), 1);
-    const Y = 40 + mx * 30 + (o.val ? 40 : 0); let s = `<line x1="${x0 - 20}" x2="${x0 + (n - 1) * sp + 20}" y1="${Y}" y2="${Y}" stroke="${INK}" stroke-width="3"/>`;
-    C.ticks.forEach((t, i) => { const x = x0 + i * sp, on = ring.has(t.v);
+    o = o || {}; const ring = new Set(o.ring || []), stk = new Set(o.stack || []), n = C.ticks.length, frac = C.ticks.some(t => /\//.test(t.name || '')), sp = Math.max(frac ? 60 : 52, Math.min(80, 560 / n)), x0 = 46, mx = Math.max(...C.ticks.map(t => t.n), 1);
+    const Y = 40 + mx * 30 + (o.val ? 40 : 0), LY = Y + (frac ? 38 : 32); let s = `<line x1="${x0 - 20}" x2="${x0 + (n - 1) * sp + 20}" y1="${Y}" y2="${Y}" stroke="${INK}" stroke-width="3"/>`;
+    C.ticks.forEach((t, i) => { const x = x0 + i * sp, on = ring.has(t.fv);
       s += `<line x1="${x}" x2="${x}" y1="${Y - 9}" y2="${Y + 9}" stroke="${INK}" stroke-width="2.4"/>`;
-      const lab = t.v != null ? String(t.v) : t.lab.length === 3 ? `${t.lab[0]} ${t.lab[1]}/${t.lab[2]}` : t.lab.length === 2 ? `${t.lab[0]}/${t.lab[1]}` : '';
-      if (on) s += `<rect x="${x - 22}" y="${Y + 14}" width="44" height="34" rx="8" fill="#FFE08A" stroke="${GOLD}" stroke-width="3"/>`;
-      s += txt(x, Y + 32, lab, { size: lab.length > 3 ? 15 : 21 });
+      if (on) s += `<rect x="${x - 26}" y="${LY - (frac ? 22 : 17)}" width="52" height="${frac ? 46 : 34}" rx="8" fill="#FFE08A" stroke="${GOLD}" stroke-width="3"/>`;
+      s += ptLab(x, LY, t.name);
       for (let q = 0; q < t.n; q++) s += o.cube ? `<rect x="${x - 12}" y="${Y - 6 - (q + 1) * 26}" width="24" height="24" fill="#E8F0FB" stroke="${BLUE}" stroke-width="2"/>` : txt(x, Y - 18 - q * 28, 'X', { size: 24, fill: '#2a5db0' });
-      if (on && t.n) s += `<rect x="${x - 20}" y="${Y - 10 - t.n * 28}" width="40" height="${t.n * 28 + 4}" rx="8" fill="none" stroke="${GOLD}" stroke-width="3.5"/>`;
-      if (o.val && o.val[t.v] != null) s += box(x, 26, o.val[t.v], o.vcol && o.vcol[t.v] || INK, 22); });
-    return svg(x0 + (n - 1) * sp + 44, Y + 56, s);
+      if ((on || stk.has(t.fv)) && t.n) s += `<rect x="${x - 20}" y="${Y - 10 - t.n * 28}" width="40" height="${t.n * 28 + 4}" rx="8" fill="none" stroke="${GOLD}" stroke-width="3.5"/>`;
+      if (o.val && o.val[t.fv] != null) s += box(x, 26, o.val[t.fv], o.vcol && o.vcol[t.fv] || INK, 22); });
+    const TY = LY + (frac ? 44 : 34);
+    if (C.title) s += txt(x0 + (n - 1) * sp / 2, TY, C.title, { size: 18 });
+    return svg(Math.max(x0 + (n - 1) * sp + 50, C.title ? C.title.length * 10 + 40 : 0), (C.title ? TY + 18 : LY + 24), s);
+  }
+  // the key with no chart: "Key: (circle) = 2 votes" in a gold ring
+  function ptKey(sym, k, nn) {
+    const t = `= ${k}${nn ? ' ' + nn : ''}`, w = 140 + t.length * 13;
+    return svg(w + 16, 62, txt(14, 32, 'Key:', { size: 24, anchor: 'start' }) + ptOneSym(94, 30, sym, '#5aa9e6') + txt(118, 32, t, { size: 24, anchor: 'start' }) + `<rect x="6" y="6" width="${w}" height="50" rx="10" fill="none" stroke="${GOLD}" stroke-width="4"/>`);
+  }
+  // cubes in towers or groups for the keys with no chart: n towers of per cubes; o.sym: the symbol over each tower
+  function ptGroups(n, per, o) {
+    o = o || {}; const cb = Math.max(8, Math.min(22, Math.floor(150 / per))), gap = Math.max(cb + 22, 46), H = per * cb + (o.sym ? 56 : 14), W = 30 + n * gap;
+    let s = '';
+    for (let i = 0; i < n; i++) { const cx = 24 + i * gap; s += ptTower(cx, H - 6, per, cb); if (o.sym) s += ptOneSym(cx, 22, o.sym, '#5aa9e6'); }
+    return svg(W, H, s);
+  }
+  // the symbols drawn for a key: 1 symbol for each count, the count under it (2, 4, 6 ...); o.end: words at the end of the row;
+  // o.key: the key under the row with an empty box for the number
+  function ptCountRow(sym, n, k, o) {
+    o = o || {}; let s = '';
+    for (let i = 0; i < n; i++) { s += ptOneSym(26 + i * 46, 26, sym, '#5aa9e6'); if (!o.end) s += txt(26 + i * 46, 64, (i + 1) * k, { size: 18, fill: BLUE }); }
+    if (o.end) s += txt(26 + n * 46, 28, o.end, { size: 22, anchor: 'start' });
+    if (o.key) s += txt(14, 90, 'Key:', { size: 24, anchor: 'start' }) + ptOneSym(94, 88, sym, '#5aa9e6') + txt(118, 90, '=', { size: 24, anchor: 'start' }) + `<rect x="140" y="70" width="56" height="40" rx="6" fill="#fff" stroke="${INK}" stroke-width="2" stroke-dasharray="5 4"/>`;
+    return svg(Math.max(200, 36 + n * 46 + (o.end ? o.end.length * 13 + 10 : 0)), o.key ? 120 : o.end ? 56 : 80, s);
   }
   T.push({ id: 'pictogram-tally', match(t, ctx) {
     ctx = ctx || {};
     const G = String(ctx.grade || (window.LESSON || {}).grade || '').toUpperCase(), quick = ctx.mode === 'quick';
     if (!/^G[1-5]$/.test(G) || !ctx.el) return null;
     let w = cmdWords(ctx.el) || t;
-    w = w.replace(/^[^\w★]*/, '').replace(/^(Data|Tally|Pictograms?|Charts?)(?=[A-Z★])/, '').replace(/^[^\w]*★*\s*/, '').replace(/\s+([.,?:])/g, '$1').replace(/\s+/g, ' ').trim();
-    if (/\b(True|False|Circle|Explain|Which|Draw|Shade|Colou?r|Complete|Make a|Show|Choose)\b/.test(w) || /\bsays?\b|\bright\b|better|best|\b1\.|\//i.test(w)) return null;
-    const ret = (kind, make, see) => quick ? { type: 'pictogram-tally', kind, make: [], see: [see[0]] } : { type: 'pictogram-tally', kind, make, see };
-    const plural = (n, nn) => n === 1 ? nn.replace(/ren$/, '').replace(/s$/, '') : nn;
+    // fractions written as stacked .sfrac (3 over 8): read them as 3/8 (cmdWords hides them), for the line plots
+    if (ctx.el.querySelector && ctx.el.querySelector('.sfrac')) { const c = ctx.el.cloneNode(true); let bad = false;
+      c.querySelectorAll('.sfrac').forEach(f => { const n = f.querySelector('.fn'), d = f.querySelector('.fd'); if (!n || !d || f.children.length !== 2) bad = true; else { f.textContent = ` ${n.textContent.trim()}/${d.textContent.trim()} `; f.removeAttribute('class'); } });
+      if (bad) return null; const tmp = ctx.el.ownerDocument.createElement('div'); tmp.appendChild(c); w = cmdWords(tmp); }
+    w = w.replace(/^[^\w★]*/, '').replace(/^(Data|Tally|Pictograms?|Charts?|Statistics)(?=[A-Z★]|\d)/, '').replace(/^[^\w]*★*\s*/, '').replace(/\s+([.,?:])/g, '$1').replace(/\s+/g, ' ').trim();
+    if (/\b(True|False|Circle|Explain|Which|Draw|Shade|Colou?r|Complete|Make a|Show|Choose)\b/.test(w) || /\bsays?\b|\bright\b|better|best|\b1\./i.test(w)) return null;
+    const slash = /\//.test(w);   // fractions: only on a line plot
+    const ret = (kind, make, see, qsee) => quick ? { type: 'pictogram-tally', kind, make: [], see: [qsee || see[0]] } : { type: 'pictogram-tally', kind, make, see };
+    const cap = x => x[0].toUpperCase() + x.slice(1);
     // the keys with no chart: "1 circle = 5. How many circles show 15?", "5 squares show 50 children. Write the key."
-    let m = /^(?:In a (?:picture graph|pictogram), )?1 (circle|square|star|triangle) (?:=|stands for) (\d+)(?: ([a-z]+(?: [a-z]+)?))?\. (?:([A-Z][a-z]+) has (\d+)(?: \3)?\. )?How many \1s (?:show|do you draw for|does \4 need(?: to show)?)(?: (\d+))?(?: \3)?\?(?: \1s)?$/.exec(w);
+    let m = !slash && /^(?:In a (?:picture graph|pictogram), )?1 (circle|square|star|triangle) (?:=|stands for) (\d+)(?: ([a-z]+(?: [a-z]+)?))?\. (?:([A-Z][a-z]+) has (\d+)(?: \3)?\. )?How many \1s (?:show|do you draw for|does \4 need(?: to show)?)(?: (\d+))?(?: \3| [a-z]+)?\?(?: \1s)?$/.exec(w);
     if (m) {
-      const sym = m[1], k = +m[2], nn = m[3] || '', N = +(m[6] || m[5]); if (!N || k < 2 || N % k || N / k > 12 || (m[4] && m[6])) return null;
+      const sym = m[1], k = +m[2], nn = m[3] || '', N = +(m[6] || m[5]); if (!N || !k || N % k || N / k > 12 || (m[4] && m[6])) return null;
+      const n = N / k;
+      if (k === 1) return ret('key-count', [{ text: `Count out ${N} cubes.`, pic: () => ptGroups(N, 1) }, { text: `Each cube is 1 ${sym}. Count the cubes.` }],
+        [{ text: `The key says 1 ${sym} = 1${nn ? ' ' + nn : ''}.`, pic: () => ptKey(sym, 1, nn) }, { text: `Draw 1 ${sym} for each ${nn ? ptOne(nn) : 'count'}. Count up to ${N}.`, pic: () => ptCountRow(sym, n, 1) }, { text: `So write how many ${sym}s.` }]);
       const tower = k === 10 ? 'ten rod' : `tower of ${k} cubes`;
-      return ret('key-count', [{ text: `Count out ${N} cubes. Make them into ${k === 10 ? 'ten rods' : `towers of ${k}`}.` }, { text: `Each ${tower} is 1 ${sym}. Count the ${k === 10 ? 'rods' : 'towers'}.` }],
-        [{ text: `The key says 1 ${sym} = ${k}${nn ? ' ' + nn : ''}. Count in ${k}s up to ${N}.` }, { text: `Draw 1 ${sym} for each ${k} you say.` }, { text: `So write how many ${sym}s.` }]);
+      return ret('key-count', [{ text: `Count out ${N} cubes. Make them into ${k === 10 ? 'ten rods' : `towers of ${k}`}.`, pic: () => ptGroups(n, k) }, { text: `Each ${tower} is 1 ${sym}. Count the ${k === 10 ? 'rods' : 'towers'}.` }],
+        [{ text: `The key says 1 ${sym} = ${k}${nn ? ' ' + nn : ''}. Count in ${k}s up to ${N}.`, pic: () => ptKey(sym, k, nn) }, { text: `Draw 1 ${sym} for each ${k} you say.`, pic: () => ptCountRow(sym, n, k) }, { text: `So write how many ${sym}s.` }]);
     }
-    m = /^(?:([A-Z][a-z]+) drew )?(\d+) (circle|square|star|triangle)s (?:show|for) (\d+) ([a-z]+(?: [a-z]+)?)\. Write the key\.(?: 1 \3 = \5)?$/.exec(w);
+    m = !slash && /^(?:([A-Z][a-z]+) drew )?(\d+) (circle|square|star|triangle)s (?:show|for) (\d+) ([a-z]+(?: [a-z]+)?)\. Write the key\.(?: 1 \3 = \5)?$/.exec(w);
     if (m) {
-      const n = +m[2], sym = m[3], N = +m[4], nn = m[5]; if (n < 2 || N % n || N / n < 2) return null;
-      return ret('key-find', [{ text: `Count out ${N} cubes. Share them into ${n} equal groups, 1 group for each ${sym}.` }, { text: 'Count the cubes in 1 group.' }],
-        [{ text: `${n} ${sym}s show ${N} ${nn}. Each ${sym} shows the same number.` }, { text: `Share ${N} into ${n} equal groups: ${N} ÷ ${n}.` }, { text: `So write the key: 1 ${sym} = the number in 1 group.` }]);
+      const n = +m[2], sym = m[3], N = +m[4], nn = m[5]; if (n < 2 || N % n || N / n < 2 || N / n > 12) return null;
+      return ret('key-find', [{ text: `Count out ${N} cubes. Share them into ${n} equal groups, 1 group for each ${sym}.`, pic: () => ptGroups(n, N / n, { sym }) }, { text: 'Count the cubes in 1 group.' }],
+        [{ text: `${n} ${sym}s show ${N} ${nn}. Each ${sym} shows the same number.`, pic: () => ptCountRow(sym, n, 0, { end: `= ${N} ${nn}`, key: true }) }, { text: `Share ${N} into ${n} equal groups: ${N} ÷ ${n}.` }, { text: `So write the key: 1 ${sym} = the number in 1 group.` }]);
     }
     const C = ptRead(ctx.el); if (!C) return null;
-    // the question: the first sentence asks; a title before it ("Pencil lengths.") and the answer words after it are allowed
+    if (slash && C.kind !== 'plot') return null;
+    // the question: the first sentence asks; a title or the key before it ("Pencil lengths.", "1 circle = 2 children.")
+    // and the answer words after it ("children", "Tuesday: T-shirts") are allowed
     const sents = w.match(/[^.?]+[.?]?/g).map(s => s.trim()).filter(Boolean);
     const qi = sents.findIndex(s => /^(Find|How many|Count)\b/.test(s)); if (qi < 0) return null;
     const q = sents[qi], before = sents.slice(0, qi), after = sents.slice(qi + 1);
-    if (before.some(s => !/^[A-Z][a-z]+(?: [a-z]+)? (lengths|heights)\.$/.test(s))) return null;
+    for (const s of before) { let b;
+      if (/^[A-Z][a-z]+(?: [a-z]+)? (lengths|heights)\.$/.test(s)) continue;
+      if ((b = /^1 (circle|square|star|triangle) (?:=|stands for) (\d+)(?: [a-z]+)?\.$/.exec(s)) && C.kind === 'picto' && C.key && C.key.k === +b[2] && C.shape === b[1]) continue;
+      if ((b = /^([A-Z][a-z]+) has (\d+) (circle|square|star|triangle)s\.$/.exec(s)) && C.kind === 'picto' && C.shape === b[3] && C.rows.some(r => r.lab === b[1] && r.full === +b[2] && !r.half)) continue;
+      return null; }
     let numSent = false;
-    for (const s of after) { if (/^Write the number sentence\.$/.test(s)) numSent = true; else if (!/^(Write the (number|totals|number of [a-z]+)\.|(?:[a-z]+ ?){1,2})$/.test(s)) return null; }
+    for (const s of after) { if (/^Write the number sentence\.$/.test(s)) numSent = true; else if (!/^(Write the (number|totals|number of [a-z]+)\.|(?:[a-z]+ ?){1,2}|[A-Z][a-z]+: [A-Za-z-]+)$/.test(s)) return null; }
     const ql = q.toLowerCase();
     // tally marks
     if (C.kind === 'tally') {
-      if (!/^Count the tally marks\.$/.test(q)) return null;
+      const tm = /^Count the tally marks: (\d+) gates? of 5 and (\d+) more\.$/.exec(q);
+      if (!/^(?:Count the tally marks\.|How many tally marks\?)$/.test(q) && !tm) return null;
       const many = C.rows.length > 1; if (many && !/Write the totals/.test(w)) return null;
       if (!many && C.rows[0].lab) return null;
-      const r0 = C.rows[0], gw = r => r.gates ? `${ptS(r.gates, 'gate')}${r.ones ? ` and ${ptS(r.ones, 'single mark')}` : ''}` : r.ones ? ptS(r.ones, 'single mark') : 'no marks', cap = x => x[0].toUpperCase() + x.slice(1);
-      const make = [{ text: `Lay out craft sticks like the tally: 1 stick for each mark. 4 sticks stand up and the 5th lies across them. That is a gate of 5.`, pic: () => ptTally(C, { stick: true }) },
-        { text: 'Count the gates in 5s. Then count on the single sticks in 1s.' }];
+      const r0 = C.rows[0], gw = r => r.gates ? `${ptS(r.gates, 'gate')}${r.ones ? ` and ${ptS(r.ones, 'single mark')}` : ''}` : r.ones ? ptS(r.ones, 'single mark') : 'no marks';
+      if (tm && (many || +tm[1] !== r0.gates || +tm[2] !== r0.ones)) return null;
+      const ones = C.rows.some(r => r.ones && r.gates) || C.rows.some(r => r.ones) && many;
+      const make = [{ text: 'Lay out craft sticks like the tally: 1 stick for each mark.', pic: () => ptTally(C, { stick: true }) },
+        { text: 'In each gate, 4 sticks stand up and the 5th lies across.' },
+        { text: ones ? 'Count the gates in 5s. Then count on the single sticks in 1s.' : 'Count the gates in 5s.' }];
       if (!many) {
         if (!r0.gates) return ret('tally', [{ text: 'Lay out 1 craft stick for each tally mark.', pic: () => ptTally(C, { stick: true }) }, { text: 'Touch each stick and count.' }],
           [{ text: 'There is no gate yet: every mark is a single mark. Count them in 1s.', pic: () => ptTally(C, { five: true }) }, { text: 'So write how many tally marks.' }]);
-        const cnt = r0.ones ? `Count the gates in 5s. Then count on ${r0.ones} in 1s.` : 'Count the gates in 5s.';
-        return ret('tally', make, [{ text: `Each gate is 5 marks: 4 marks and 1 across. There ${r0.gates === 1 ? 'is' : 'are'} ${gw(r0)}.`, pic: () => ptTally(C, { five: true }) },
-          { text: cnt }, { text: 'So write how many tally marks.' }]);
+        return ret('tally', make, [{ text: 'Each gate is 5 marks: 4 marks and 1 across.', pic: () => ptTally(C, { five: true }) },
+          { text: `There ${r0.gates === 1 ? 'is' : 'are'} ${gw(r0)}.` },
+          { text: r0.ones ? 'Count the gates in 5s. Then count on the single marks in 1s.' : 'Count the gates in 5s.' }, { text: 'So write how many tally marks.' }],
+          { text: r0.ones ? 'Each gate is 5. Count the gates in 5s. Then count on the single marks.' : 'Each gate is 5. Count the gates in 5s.', pic: () => ptTally(C, { five: true }) });
       }
-      return ret('tally', make, [{ text: `Each gate is 5 marks: 4 marks and 1 across. ${C.rows.map(r => `${cap(r.lab)}: ${gw(r)}.`).join(' ')}`, pic: () => ptTally(C, { five: true }) },
-        { text: 'For each row, count the gates in 5s. Then count on the single marks in 1s.' }, { text: 'So write the total for each row.' }]);
+      const empty = C.rows.filter(r => !r.n);
+      return ret('tally', make, [{ text: 'Each gate is 5 marks: 4 marks and 1 across.', pic: () => ptTally(C, { five: true }) },
+        { text: 'Look at one row at a time. Count the gates in 5s.' }].concat(C.rows.some(r => r.ones) ? [{ text: 'Then count on the single marks in 1s.' }] : [],
+        empty.length ? [{ text: `${cmdList(empty.map(r => cap(r.lab)))} ${empty.length > 1 ? 'have' : 'has'} no marks.` }] : [], [{ text: 'So write the total for each row.' }]));
     }
-    // a line plot
+    // a line plot: the numbers may be fractions (1 3/4, 5/8): the step says the label as the card writes it
     if (C.kind === 'plot') {
-      const unit = C.unit || 'inches', ws = Math.max(...C.ticks.map(t => t.n));
+      const unit = C.unit || 'inches', ws = Math.max(...C.ticks.map(t => t.n)), NUM = '(\\d+ \\d+/\\d+|\\d+/\\d+|\\d+)';
+      const num = s => { const r = /^(?:(\d+) )?(\d+)\/(\d+)$/.exec(s); return r ? +(r[1] || 0) + +r[2] / +r[3] : /^\d+$/.test(s) ? +s : null; };
+      const tick = s => { const v = num(s); return v == null ? null : C.ticks.find(t => t.fv != null && Math.abs(t.fv - v) < 1e-9) || null; };
+      const each = nn => ({ text: `Each X is 1 ${ptOne(nn)}.`, pic: () => ptPlot(C, {}) });
       const mk = [{ text: 'Draw the number line on a paper strip. Put 1 cube above its number for each X, in a stack.', pic: () => ptPlot(C, { cube: true }) }];
-      const tick = v => C.ticks.find(t => t.v === v);
-      if ((m = /^(?:Count the|Find how many) ((?!that )[a-z]+(?: (?!that )[a-z]+)?) (?:that )?are (\d+) (inch|inches|cm|feet|foot) long\.$/.exec(q))) {
-        const v = +m[2], T0 = tick(v); if (!T0) return null;
+      const un = (T0, u) => T0.fv === 1 ? u.replace(/inches/, 'inch').replace(/feet/, 'foot') : u;
+      if ((m = new RegExp(`^(?:Find how many|How many) X marks are above ${NUM}[.?]$`).exec(q))) {
+        const T0 = tick(m[1]); if (!T0) return null; const v = T0.name;
         return ret('plot-count', mk.concat([{ text: `Find the stack above ${v}. Touch each cube and count.` }]),
-          [{ text: `Each X is 1 of the ${m[1]}. Find ${v} on the number line.`, pic: () => ptPlot(C, { ring: [v] }) }, { text: `Touch each X above ${v} and count.` }, { text: `So write how many ${m[1]} are ${v} ${v === 1 ? m[3].replace(/inches/, 'inch').replace(/feet/, 'foot') : m[3]} long.` }]);
+          [{ text: `Find ${v} on the number line.`, pic: () => ptPlot(C, { ring: [T0.fv] }) }, { text: `Touch each X above ${v} and count.` }, { text: `So write how many X marks are above ${v}.` }],
+          { text: `Find ${v} on the number line. Touch each X above ${v} and count.`, pic: () => ptPlot(C, { ring: [T0.fv] }) });
       }
-      if ((m = /^Count (?:the ([a-z]+) that are|how many ([a-z]+) are) longer than (\d+) (inch|inches)\.$/.exec(q))) {
-        const v = +m[3], nn = m[1] || m[2], vs = C.ticks.filter(t => t.v != null && t.v > v && t.n).map(t => t.v);
-        if (!tick(v) || C.ticks.some(t => t.v == null) || vs.length < 2) return null;
-        const val = {}; vs.forEach(x => { val[x] = tick(x).n; });
-        return ret('plot-count', mk.concat([{ text: `Find the stacks to the right of ${v}. Count all their cubes.` }]),
-          [{ text: `Longer than ${v} ${m[4]} means the numbers to the right of ${v}: ${cmdList(vs.map(String))}.`, pic: () => ptPlot(C, { ring: vs }) },
-            { text: `Count the Xs above each one: ${cmdList(vs.map(x => `${x} has ${val[x]}`))}.`, pic: () => ptPlot(C, { ring: vs, val }) },
-            { text: `So add ${vs.map(x => val[x]).join(' + ')} and write how many ${nn}.` }]);
+      if ((m = new RegExp(`^(?:Count the|Find how many) ((?!that )[a-z]+(?: (?!that )[a-z]+)?) (?:that )?are ${NUM} (inch|inches|cm|feet|foot) long\\.$`).exec(q))) {
+        const T0 = tick(m[2]); if (!T0) return null; const v = T0.name;
+        return ret('plot-count', mk.concat([{ text: `Find the stack above ${v}. Touch each cube and count.` }]),
+          [each(m[1]), { text: `Find ${v} on the number line.`, pic: () => ptPlot(C, { ring: [T0.fv] }) }, { text: `Touch each X above ${v} and count.` }, { text: `So write how many ${m[1]} are ${v} ${un(T0, m[3])} long.` }],
+          { text: `Find ${v} on the number line. Touch each X above ${v} and count.`, pic: () => ptPlot(C, { ring: [T0.fv] }) });
+      }
+      if ((m = new RegExp(`^(?:Count (?:the ([a-z]+) that are|how many ([a-z]+) are)|Find how many ([a-z]+) are) longer than ${NUM} (inch|inches)\\.$`).exec(q))) {
+        const T0 = tick(m[4]), nn = m[1] || m[2] || m[3]; if (!T0 || C.ticks.some(t => t.fv == null)) return null;
+        const ts = C.ticks.filter(t => t.fv > T0.fv && t.n); if (ts.length < 2) return null;
+        const val = {}, vs = ts.map(t => t.fv); ts.forEach(t => { val[t.fv] = t.n; });
+        return ret('plot-count', mk.concat([{ text: `Find the stacks to the right of ${T0.name}. Count all their cubes.` }]),
+          [each(nn), { text: `Longer than ${T0.name} ${m[5]} means the numbers to the right of ${T0.name}: ${cmdList(ts.map(t => t.name))}.`, pic: () => ptPlot(C, { ring: vs }) },
+            { text: 'Count the Xs above each one.', pic: () => ptPlot(C, { ring: vs, val }) },
+            { text: `So add ${ts.map(t => t.n).join(' + ')} and write how many ${nn}.` }]);
       }
       if ((m = /^Count all the (?:([a-z]+)|X's|Xs)\.$/.exec(q))) {
-        const nn = m[1] || (/number of ([a-z]+)/.exec(w) || [])[1] || 'Xs', vs = C.ticks.filter(t => t.n).map(t => t.v); if (vs.some(v => v == null) || vs.length < 2) return null;
-        const val = {}; vs.forEach(x => { val[x] = tick(x).n; });
+        const nn = m[1] || (/number of ([a-z]+)/.exec(w) || [])[1] || 'Xs', ts = C.ticks.filter(t => t.n); if (ts.some(t => t.fv == null) || ts.length < 2) return null;
+        const val = {}; ts.forEach(t => { val[t.fv] = t.n; });
         return ret('plot-count', mk.concat([{ text: 'Count all the cubes, stack by stack.' }]),
-          [{ text: `Each X is 1 of the ${nn}. Count the Xs above each number: ${cmdList(vs.map(x => `${x} has ${val[x]}`))}.`, pic: () => ptPlot(C, { val }) },
-            { text: `So add ${vs.map(x => val[x]).join(' + ')} and write how many ${nn}.` }]);
+          (nn === 'Xs' ? [] : [each(nn)]).concat([{ text: 'Count the Xs above each number.', pic: () => ptPlot(C, { val }) },
+            { text: `So add ${ts.map(t => t.n).join(' + ')} and write how many ${nn}.` }]));
       }
-      if ((m = /^Find how many more ([a-z]+) are (\d+) (?:inch|inches) than (\d+) (?:inch|inches)\.$/.exec(q))) {
-        const a = +m[2], b = +m[3], A0 = tick(a), B0 = tick(b); if (!A0 || !B0 || A0.n <= B0.n) return null;
-        const val = { [a]: A0.n, [b]: B0.n }, vcol = { [a]: RED, [b]: BLUE };
+      if ((m = new RegExp(`^Find how many more ([a-z]+) are ${NUM} (?:inch|inches) than ${NUM} (?:inch|inches)\\.$`).exec(q))) {
+        const A0 = tick(m[2]), B0 = tick(m[3]); if (!A0 || !B0 || A0.n <= B0.n) return null;
+        const a = A0.name, b = B0.name, val = { [A0.fv]: A0.n, [B0.fv]: B0.n }, vcol = { [A0.fv]: RED, [B0.fv]: BLUE };
         return ret('plot-more', mk.concat([{ text: `Put the stack above ${a} next to the stack above ${b}. Count the extra cubes.` }]),
-          [{ text: `Find ${a} and ${b} on the number line.`, pic: () => ptPlot(C, { ring: [a, b] }) },
-            { text: `Count the Xs: ${a} has ${A0.n} and ${b} has ${B0.n}.`, pic: () => ptPlot(C, { ring: [a, b], val, vcol }) },
+          [each(m[1]), { text: `Find ${a} and ${b} on the number line.`, pic: () => ptPlot(C, { ring: [A0.fv, B0.fv] }) },
+            { text: `Count the Xs above ${a} and above ${b}.`, pic: () => ptPlot(C, { ring: [A0.fv, B0.fv], val, vcol }) },
             { text: `So subtract ${A0.n} − ${B0.n} and write how many more.` }]);
       }
       if (/^Find the (?:length with the most Xs|most common length)\.$/.test(q)) {
         if (C.ticks.filter(t => t.n === ws).length !== 1) return null;
-        const tt = C.ticks.find(t => t.n === ws); if (tt.v == null) return null;
+        const tt = C.ticks.find(t => t.n === ws); if (tt.fv == null) return null;
+        const tb = before.map(s => /^([A-Z][a-z]+(?: [a-z]+)?) (?:lengths|heights)\.$/.exec(s)).find(Boolean), tc = /^([A-Z][a-z]+(?: [a-z]+)*) (?:length|height) \(/.exec(C.title || '');
+        const noun = tb ? tb[1].toLowerCase() : tc ? tc[1].toLowerCase() : 'object';
         return ret('plot-most', mk.concat([{ text: 'Find the tallest stack of cubes.' }]),
-          [{ text: 'Each X is 1 thing. Look at the stacks of Xs.', pic: () => ptPlot(C, {}) }, { text: 'Find the tallest stack. Look at the number under it.' }, { text: `So write that length in ${unit}.` }]);
+          [{ text: `Each X is 1 ${noun}. Look at the stacks of Xs.`, pic: () => ptPlot(C, {}) }, { text: 'Find the tallest stack.', pic: () => ptPlot(C, { stack: [tt.fv] }) }, { text: 'Look at the number under it.' }, { text: `So write that length in ${unit}.` }]);
       }
       return null;
     }
     // a pictogram or a block diagram: the rows the question names
     const k = C.kind === 'picto' ? (C.key ? C.key.k : 1) : 1;
     if (C.kind === 'picto' && !C.key && C.rows.some(r => r.half)) return null;
-    if (C.rows.some(r => r.half && k % 2)) return null;
-    const val = r => C.kind === 'block' ? r.n : r.full * k + r.half * k / 2;
+    const pf = r => r.half ? (r.pf || .5) : 0, halves = C.rows.some(r => r.half);
+    if (C.rows.some(r => r.half && (k * pf(r)) % 1)) return null;
+    const val = r => C.kind === 'block' ? r.n : r.full * k + k * pf(r);
     if (!/^(?:Find )?how many\b/i.test(q)) return null;
     const esc = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-    const hits = C.rows.map(r => ({ r, i: ql.search(new RegExp(`(?:^|[^a-z])${esc(r.lab.toLowerCase())}(?![a-z])`)) })).filter(h => h.i >= 0).sort((a, b) => a.i - b.i);
+    let hits = C.rows.map(r => ({ r, i: ql.search(new RegExp(`(?:^|[^a-z])${esc(r.lab.toLowerCase())}${/^(mon|tue|wed|thu|fri|sat|sun)$/i.test(r.lab) ? '[a-z]*' : ''}(?![a-z])`)) })).filter(h => h.i >= 0).sort((a, b) => a.i - b.i);
     const names = new Set(C.rows.map(r => r.lab.toLowerCase())); if (names.size !== C.rows.length) return null;
     const isMore = /\b(more|fewer)\b.*\bthan\b/.test(ql), allWord = /altogether|in total|in all|in the class|\bvoted\b(?! for)|there are in all/.test(ql);
-    const thing = C.kind === 'block' ? 'column' : 'row', Thing = thing[0].toUpperCase() + thing.slice(1), sym = C.kind === 'block' ? 'block' : C.shape || 'symbol';
-    const keyTxt = C.kind === 'block' ? 'Each shaded block is 1.' : k === 1 ? `The key: 1 ${sym} = ${C.key ? `1 ${C.key.noun}` : '1'}.` : `The key: 1 ${sym} = ${k}${C.rows.some(r => r.half) ? `, so half a ${sym} = ${k / 2}` : ''}.`;
+    if (C.rows.length === 1) { if (isMore || hits.length > 1) return null; hits = [{ r: C.rows[0], i: 0 }]; }
+    const thing = C.kind === 'block' ? 'column' : 'row', sym = C.kind === 'block' ? 'block' : C.shape || 'symbol';
+    const keyTxt = C.kind === 'block' ? 'Each shaded block is 1.' : k === 1 ? `The key: 1 ${sym} = ${C.key ? `1 ${C.key.noun}` : '1'}.` : `The key: 1 ${sym} = ${k}.`;
+    const whole = halves ? 'whole ' : '';
+    const halfStep = rs => rs.some(r => r.half) ? [{ text: `Half a ${sym} is half of ${k}. That is ${k / 2}.` }] : [];
     const pic = o => () => C.kind === 'block' ? ptBlock(C, o) : ptPicto(C, Object.assign({ key: o.ring && o.ring.length && !o.val }, o));
-    const howRead = r => C.kind === 'block' ? `Count the shaded blocks in the ${r.lab} column.`
-      : k === 1 ? `Count the ${sym}s in the ${r.lab} row, 1 for each ${sym}.`
-      : `The ${r.lab} row has ${ptS(r.full, 'whole ' + sym)}${r.half ? ` and half a ${sym}` : ''}. Count in ${k}s, 1 count for each whole ${sym}.${r.half ? ` Then add ${k / 2} for the half.` : ''}`;
     const inR = rs => rs.length === C.rows.length && rs.length > 2 ? `in every ${thing}` : `in the ${cmdList(rs.map(r => r.lab))} ${thing}${rs.length > 1 ? 's' : ''}`;
     const mkOn = rs => C.kind === 'block' ? [{ text: `Build a cube tower for ${rs.length === C.rows.length && rs.length > 2 ? 'every column' : `the ${cmdList(rs.map(r => r.lab))} column${rs.length > 1 ? 's' : ''}`}: 1 cube for each shaded block.`, pic: pic({ ring: rs.map(r => r.lab) }) }]
+      : rs.length === 1 && !val(rs[0]) ? [{ text: `Look at the ${rs[0].lab} row. Is there a ${sym} to put a ${k === 1 ? 'counter' : 'cube'} on?`, pic: pic({ ring: rs.map(r => r.lab) }) }]
       : k === 1 ? [{ text: `Put a counter on each ${sym} ${inR(rs)}.`, pic: pic({ ring: rs.map(r => r.lab), ctr: true }) }]
-      : [{ text: `Each ${sym} stands for ${k}. Put a ${k === 10 ? 'ten rod' : `tower of ${k} cubes`} on each whole ${sym}${rs.some(r => r.half) ? ` and ${ptS(k / 2, 'cube')} on each half` : ''} ${inR(rs)}.`, pic: pic({ ring: rs.map(r => r.lab), cube: true }) }];
-    const soQ = q.replace(/^(?:Find )?how many/i, 'how many').replace(/[.?]$/, '');
+      : [{ text: `Each ${sym} stands for ${k}. Put a ${k === 10 ? 'ten rod' : `tower of ${k} cubes`} on each ${whole}${sym}${rs.some(r => r.half) ? ` and ${ptS(k / 2, 'cube')} on each half` : ''} ${inR(rs)}.`, pic: pic({ ring: rs.map(r => r.lab), cube: true }) }];
+    // the counting step before the row values (the idea of the lesson: count in 2s, 5s or 10s)
+    const countAll = rs => C.kind === 'block' ? `Count the shaded blocks in each ${thing}.` : k === 1 ? `Count the ${sym}s in each row.`
+      : rs.some(r => r.half) ? `Count each row in ${k}s, 1 count for each whole ${sym}. Then add ${k / 2} for a half.` : `Count each row in ${k}s, 1 count for each ${sym}.`;
+    const vals = (rs, vv) => `${cap(rs[0].lab)} is ${vv[rs[0].lab]}${rs.length > 2 ? ', ' + rs.slice(1, -1).map(r => `${r.lab} is ${vv[r.lab]}`).join(', ') : ''} and ${rs[rs.length - 1].lab} is ${vv[rs[rs.length - 1].lab]}.`;
+    const soQ = q.replace(/^(?:Find )?how many/i, 'how many').replace(/[.?]$/, '').replace(/^(how many [a-z-]+(?: [a-z-]+)?) did ([A-Z][a-z]+) /, '$1 $2 ');
     if (isMore) {
       if (hits.length !== 2) return null;
       const fewer = /\bfewer\b/.test(ql), [a, b] = hits.map(h => h.r), va = val(a), vb = val(b);
       if (fewer ? va >= vb : va <= vb) return null;
+      if ([a, b].some(r => r.half && pf(r) !== .5)) return null;
       const big = fewer ? b : a, sm = fewer ? a : b, vv = { [a.lab]: va, [b.lab]: vb }, vcol = { [big.lab]: RED, [sm.lab]: BLUE };
       return ret('more', mkOn([a, b]).concat([{ text: `Count each ${C.kind === 'block' ? 'tower' : k === 1 ? 'row of counters' : 'set of cubes'}. Take away the smaller number from the bigger one.` }]),
-        [{ text: `Find the ${a.lab} ${thing} and the ${b.lab} ${thing}. ${keyTxt}`, pic: pic({ ring: [a.lab, b.lab] }) },
-          { text: `${a.lab[0].toUpperCase() + a.lab.slice(1)} is ${va} and ${b.lab} is ${vb}.`, pic: pic({ ring: [a.lab, b.lab], val: vv, vcol }) },
-          { text: `So subtract ${val(big)} − ${val(sm)} and write how many ${fewer ? 'fewer' : 'more'}.` }]);
+        [{ text: `Find the ${a.lab} ${thing} and the ${b.lab} ${thing}. ${keyTxt}`, pic: pic({ ring: [a.lab, b.lab] }) }].concat(halfStep([a, b]),
+          [{ text: countAll([a, b]) },
+          { text: vals([a, b], vv), pic: pic({ ring: [a.lab, b.lab], val: vv, vcol, line: [a.lab, b.lab] }) },
+          { text: `So subtract ${val(big)} − ${val(sm)} and write how many ${fewer ? 'fewer' : 'more'}.` }]));
     }
     if (hits.length >= 2 || (allWord && !hits.length)) {
       if (hits.length >= 2 && !/\bor\b|\band\b/.test(ql)) return null;
       if (hits.length >= 2 && /how many [a-z ]*\band how many\b/.test(ql)) return null;
       const rs = hits.length ? hits.map(h => h.r) : C.rows, vv = {}; rs.forEach(r => { vv[r.lab] = val(r); });
-      if (rs.length < 2) return null;
+      if (rs.length < 2 || rs.some(r => r.half && pf(r) !== .5)) return null;
       const all = rs.length === C.rows.length;
       return ret('total', mkOn(rs).concat([{ text: `Count all the ${C.kind === 'block' || k > 1 ? 'cubes' : 'counters'} together.` }]),
-        [{ text: `${all ? `Look at every ${thing}.` : `Find the ${cmdList(rs.map(r => r.lab))} ${thing}s.`} ${keyTxt}`, pic: pic({ ring: rs.map(r => r.lab) }) },
-          { text: `Find the number for each ${thing}: ${cmdList(rs.map(r => `${r.lab} ${vv[r.lab]}`))}.`, pic: pic({ ring: rs.map(r => r.lab), val: vv }) },
-          { text: `So add ${rs.map(r => vv[r.lab]).join(' + ')} and write the ${numSent ? 'number sentence' : 'total'}.` }]);
+        [{ text: `${all ? `Look at every ${thing}.` : `Find the ${cmdList(rs.map(r => r.lab))} ${thing}s.`} ${keyTxt}`, pic: pic({ ring: rs.map(r => r.lab) }) }].concat(halfStep(rs),
+          [{ text: countAll(rs) },
+          { text: vals(rs, vv), pic: pic({ ring: rs.map(r => r.lab), val: vv, line: rs.map(r => r.lab) }) },
+          { text: `So add ${rs.map(r => vv[r.lab]).join(' + ')} and write the ${numSent ? 'number sentence' : 'total'}.` }]));
     }
-    if (hits.length !== 1 || allWord || /\b(and|or)\b/.test(ql)) return null;
-    const r = hits[0].r;
-    return ret('read', mkOn([r]).concat([{ text: C.kind === 'block' ? 'Count the cubes.' : k === 1 ? 'Count the counters.' : `Count the cubes in ${k}s, 1 count for each ${k === 10 ? 'rod' : 'tower'}.` }]),
-      [{ text: `Find the ${r.lab} ${thing}. ${keyTxt}`, pic: pic({ ring: [r.lab] }) }, { text: howRead(r) }, { text: `So write ${soQ}.` }]);
+    if (hits.length !== 1 || allWord && C.rows.length > 1 || /\b(and|or)\b/.test(ql)) return null;
+    const r = hits[0].r, v = val(r);
+    if (r.half && (pf(r) !== .5 || !r.full)) return null;
+    const mkCount = C.kind === 'block' ? 'Count the cubes.' : !v ? `Count the ${k === 1 ? 'counters' : 'cubes'} in the ${r.lab} row.` : k === 1 ? 'Count the counters.'
+      : r.half ? (k === 10 ? `Count the rods in 10s. Then count on the ${k / 2} cubes.` : `Count the towers in ${k}s. Then count on the ${ptS(k / 2, 'cube')}.`)
+      : `Count in ${k}s, 1 count for each ${k === 10 ? 'rod' : 'tower'}.`;
+    const see = C.kind === 'block' ? [{ text: `Count the shaded blocks in the ${r.lab} column.`, pic: pic({ ring: [r.lab], line: [r.lab] }) }]
+      : !v ? [{ text: `Look for ${sym}s in the ${r.lab} row. Are there any?` }]
+      : k === 1 ? [{ text: `Count the ${sym}s in the ${r.lab} row.` }]
+      : [{ text: `The ${r.lab} row has ${ptS(r.full, whole + sym)}${r.half ? ` and half a ${sym}` : ''}.` },
+        { text: r.half ? `Count in ${k}s for the whole ${sym}${r.full > 1 ? 's' : ''}. Then add ${k / 2} for the half.` : `Count in ${k}s, 1 count for each ${sym}.` }];
+    const qsee = C.kind === 'block' ? `Find the ${r.lab} column. Count the shaded blocks.` : !v ? `Find the ${r.lab} row. Look for ${sym}s.` : k === 1 ? `Find the ${r.lab} row. Count the ${sym}s.`
+      : `Find the ${r.lab} row. Count in ${k}s, 1 count for each ${whole}${sym}.${r.half ? ` Then add ${k / 2} for the half.` : ''}`;
+    return ret('read', mkOn([r]).concat([{ text: mkCount }]),
+      [{ text: `Find the ${r.lab} ${thing}. ${keyTxt}`, pic: pic({ ring: [r.lab] }) }].concat(v ? halfStep([r]) : [], see, [{ text: `So write ${soQ}.` }]), { text: qsee, pic: pic({ ring: [r.lab], key: true }) });
   } });
 
   /* ---------------------------------------------------------------- identify-angles: identify, compare and classify angles; turns (G2-G5)
