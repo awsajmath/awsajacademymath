@@ -13,6 +13,7 @@
 - Pictures: around a point and the Make it fans are drawn again from the card's first line, the same way round, every arc the same size (radius 100), each known part its own light tint, labels inside their part (outside with a short line under 35°), the unknown red, the gold dashed circle 20 outside. A rectangle's corner is drawn with the diagonal at the labeled angle. The isosceles second bottom angle is labeled (red letter, or blue size in its own step). The whole angle's size is on its gold arc. Torn corners and folded parts are all tinted.
 - Quick (Warm-up, Check): See it only, one step ("A straight line is 180°. Take 70° from 180°.").
 - US spelling, no em dashes, no step starts with So but the last.
+- Spot-check fixes (19 Dec, /tmp/review-ma/SPOTCHECK.md): the same angle twice in Make it is counted in words ("Trace the two 90° angles on paper. Cut them out.", "Trace the three 30° angles ..."; from the words alone "Cut out two paper angles of 90°."); in the shape pictures each corner takes the card's label nearest to it, so 2 square corners that both say "90°" keep both labels (g5-angles-in-quadrilaterals ido-2); the unknown's red letter sits on its arc's middle line, 30 px in from the arc (ido-2, wedo-1 and every shape picture).
 
 ## Left out (declined) and why
 - True/False, "says", Explain, Circle the fact, "Find the sum", sets of angles, "3 times", estimate and classify, two unknowns, vertically opposite angles (a later kind: about 9 problems), two-step "Find b. Then find c." (a later kind: about 10).
@@ -139,7 +140,7 @@
   - S: Take 30° from 90°.
   - S: So write the missing angle.
 - **youdo-5** (line): ★★ Find the whole angle. 30 + 30 + 30 =
-  - M: Trace the 30°, 30° and 30° angles on paper. Cut them out.
+  - M: Trace the three 30° angles on paper. Cut them out.
   - M: Put them side by side, corners together, with no gap.
   - M: Together they make the whole angle.
   - S: 30°, 30° and 30° make the whole angle.
@@ -246,7 +247,7 @@
   - S: So write y.
 - **exit-0** (pill): Find angle x. x = °
   - M: Mark a point on paper.
-  - M: Trace the 90° and 90° angles on paper. Cut them out.
+  - M: Trace the two 90° angles on paper. Cut them out.
   - M: Put their corners on the point, side by side.
   - M: The gap that is left, all the way around, is x.
   - S: 90°, 90° and x go all the way around a point. A full turn is 360°.

@@ -10265,6 +10265,7 @@
     const at = (V, s) => { const m = (s + 30) * Math.PI / 180; return { V, s, sp: 60, r: 34, col: RED, lab: '?', lx: V[0] + 62 * Math.cos(m), ly: V[1] - 62 * Math.sin(m) }; };
     return maDraw({ segs, secs: [at(P[0], 0), at(P[1], 120), at(P[2], 240)], cap: 'the 3 angles: 180°' });
   }
+  const MA_NW = [, 'one', 'two', 'three', 'four', 'five', 'six'];
   T.push({ id: 'missing-angles', match(t, ctx) {
     ctx = ctx || {};
     const G = String(ctx.grade || (window.LESSON || {}).grade || '').toUpperCase(), quick = ctx.mode === 'quick';
@@ -10349,8 +10350,10 @@
         }
         if (isoW && kind !== 'isosceles' && !(isoW === 'equilateral' && n === 3)) return null;
         D = { segs: R.segs, ticks: R.ticks, secs: at.map((c, i) => { const z = c.x; if (!z) return { V: shape[i], s: c.c.s, sp: c.c.sp, r: 40, col: MUTE };
-          const t2 = z.lab && R.texts.find(q => q.s === z.lab && maIn(maA(q.x - z.V[0], q.y - z.V[1]), z.s, z.sp, 1));
-          return { V: z.V, s: z.s, sp: z.sp, r: Math.max(...z.rs), right: z.right, col: !c.l ? MUTE : c.l.u ? RED : BLUE, lab: z.lab, lx: t2 ? t2.x : null, ly: t2 ? t2.y : null }; }) };
+          // the label nearest this corner (2 corners may carry the same "90°")
+          const t2 = z.lab && R.texts.filter(q => q.s === z.lab && maIn(maA(q.x - z.V[0], q.y - z.V[1]), z.s, z.sp, 1)).sort((a, b) => maD([a.x, a.y], z.V) - maD([b.x, b.y], z.V))[0];
+          const rr = Math.max(...z.rs), mm = (z.s + z.sp / 2) * Math.PI / 180, inU = c.l && c.l.u;   // the unknown's letter on its arc's middle line, 30 px in
+          return { V: z.V, s: z.s, sp: z.sp, r: rr, right: z.right, col: !c.l ? MUTE : c.l.u ? RED : BLUE, lab: z.lab, lx: inU ? z.V[0] + (rr + 30) * Math.cos(mm) : t2 ? t2.x : null, ly: inU ? z.V[1] - (rr + 30) * Math.sin(mm) : t2 ? t2.y : null }; }) };
         D.cap = kind === 'isosceles' || kind === 'triangle' ? 'the 3 angles: 180°' : `the ${n} angles: ${fmt(tot)}°`;
         sqN = at.filter(c => c.x && c.x.lab == null && c.l && c.l.right).length;
         if (kind === 'isosceles') {   // the other bottom angle: red with the letter when it is the unknown, blue with its size in its own step
@@ -10465,6 +10468,7 @@
     // the paper angles: traced from the card's diagram and cut out (no protractor); from the words alone, cut to size
     const traced = !textOnly && !!D;
     const cutK = () => know.length === 1 ? (traced ? `Trace the ${kn[0]} angle on paper. Cut it out.` : `Cut out a paper angle of ${kn[0]}.`)
+      : kn.every(x => x === kn[0]) ? (traced ? `Trace the ${MA_NW[kn.length] || kn.length} ${kn[0]} angles on paper. Cut them out.` : `Cut out ${MA_NW[kn.length] || kn.length} paper angles of ${kn[0]}.`)   // the same angle twice: "the two 90° angles"
       : traced ? `Trace the ${cmdList(kn)} angles on paper. Cut them out.` : `Cut out paper angles of ${cmdList(kn)}.`;
     const ownVals = () => { const v = know.map(x => ({ v: x, lab: deg(x) })); for (let i = 0; i < nU; i++) v.push({ v: (tot - sumK) / nU, lab: eqTri ? '?' : name, unk: true }); return v; };
     const quickTail = () => `${know.length ? `Take ${cmdList(kn)} from ${TOT}.` : `Divide ${TOT} by ${nU}.`}${know.length && nU > 1 ? ` Divide what is left by ${nU}.` : ''}`;
@@ -10851,43 +10855,62 @@
     return { type: 'measure-length', kind, make, see };
   } });
 
-  /* ---------------------------------------------------------------- shapes-3d: faces, edges and vertices of a named 3D shape (G1-G5)
+  /* ---------------------------------------------------------------- shapes-3d: faces, edges and vertices of a 3D shape (G1-G5)
      The words name the solid: "How many edges does a cuboid have?", "Count the vertices of a triangular prism.",
      "Count the faces, edges and vertices of the square-based pyramid.", "A rectangular prism has faces, edges and
      vertices.", "How many straws and clay balls make a square-based pyramid?", "Look at the sphere. How many edges? How
      many vertices?", "Count the flat faces of the cylinder.", "What shape is each face of a cube?", "How many squares are
-     in the net of a cube?", the rectangles and triangles in the net of a triangular prism. Solids: cube, cuboid
-     (rectangular prism), triangular prism, square-based and triangle-based pyramid, cylinder (flat faces, edges), sphere
-     (edges, vertices). A bare "pyramid", a cone, the card's picture alone, claims, choices, circle, sort, order, match
-     and stories are left out.
-     Make it: a real solid with a sticker on each face; the solid built from straws (edges) and clay balls (vertices).
-     See it: the solid drawn (oblique, hidden parts dashed) with its faces shaded, edges and vertices marked; then one
-     picture per group to count (the top and the bottom, then around the sides; the front triangle, the back triangle,
-     then the edges that join them; the base, then up to the top), each group in its own color. No step says a count or
-     the name of a face's shape; the last step says what to write. */
+     in the net of a cube?", the rectangles and triangles in the net of a triangular prism, "How many faces does a cube
+     have? Circle the answer. a) 4 b) 6 c) 8". Solids: cube, cuboid (rectangular prism), triangular prism, square-based
+     and triangle-based pyramid, cylinder (flat faces, edges), sphere (edges, vertices).
+     The card's picture alone ("How many faces?", "Count the faces, edges and vertices.", "Count the straws and the clay
+     balls.", "Count the faces in the net.") and a bare "pyramid": the solid is read from the card's own lines (the You Do
+     answer list on a list card, else the guide's first sentence, then the whole guide), and only when they name one solid.
+     Left out: a cone, two solids on one card, claims, choices other than a circled number, sort, order, match, stories.
+     Make it: a real solid with a sticker on each face; the solid built from straws (edges) and clay balls (vertices); a
+     net cut out and folded.
+     See it: the solid drawn (oblique, hidden edges dashed, hidden corners open dots); faces are marked by a dot in the
+     middle of each face (a hidden face: an open ring), so every face can be counted without shading one over another;
+     then one picture per group to count (the top and the bottom, then around the sides; the front triangle, the back
+     triangle, then the edges that join them; the base, then up to the top), each group in its own color, with a gold
+     tick on each edge, a gold ring round each vertex and a tick in each face dot as it is counted. Faces, edges and
+     vertices on one card: one picture per part with a color key under it, then "Add the 2 numbers.". Nets: the net is
+     drawn (a cross of 6 squares; 3 rectangles with a triangle on each side) and each shape gets a tick. No step says a
+     count or the name of a face's shape; the last step says what to write. */
   const S3_COL = [RED, BLUE, '#2E7D32'], S3_CN = ['red', 'blue', 'green'], S3_TINT = ['#F4A9A9', '#9EC2EE', '#A3D3AB'];
   const S3_A = 0.42, S3_B = 0.3;   // oblique: depth z goes up and to the right
   const s3Box = (w, h, d) => ({ v: [[0, 0, 0], [w, 0, 0], [w, h, 0], [0, h, 0], [0, 0, d], [w, 0, d], [w, h, d], [0, h, d]],
     f: [[0, 1, 2, 3], [4, 5, 6, 7], [0, 1, 5, 4], [3, 2, 6, 7], [0, 3, 7, 4], [1, 2, 6, 5]],
     fg: (n) => Math.abs(n[1]) > .5 ? 0 : 1, eg: (p, q) => p[1] > 0 && q[1] > 0 ? 0 : p[1] === 0 && q[1] === 0 ? 1 : 2, vg: p => p[1] > 0 ? 0 : 1,
     F: ['the top and the bottom', 'the faces around the sides'], E: ['the edges around the top', 'the edges around the bottom', 'the edges that go up the sides'],
-    V: ['the vertices on the top', 'the vertices on the bottom'] });
+    V: ['the vertices on the top', 'the vertices on the bottom'],
+    K: { F: ['top and bottom', 'around the sides'], E: ['around the top', 'around the bottom', 'up the sides'], V: ['on the top', 'on the bottom'] } });
   const S3 = {
     cube: s3Box(1, 1, 1), cuboid: s3Box(1.7, 1, 1),
     tprism: { v: [[0, 0, 0], [1.3, 0, 0], [.65, 1.05, 0], [0, 0, 1.9], [1.3, 0, 1.9], [.65, 1.05, 1.9]], f: [[0, 1, 2], [3, 4, 5], [0, 1, 4, 3], [1, 2, 5, 4], [2, 0, 3, 5]],
       fg: n => Math.abs(n[2]) > .5 ? 0 : 1, eg: (p, q) => p[2] === 0 && q[2] === 0 ? 0 : p[2] > 0 && q[2] > 0 ? 1 : 2, vg: p => p[2] === 0 ? 0 : 1,
       F: ['the triangle faces at the ends', 'the rectangle faces around the sides'], E: ['the edges of the front triangle', 'the edges of the back triangle', 'the edges that join the 2 triangles'],
-      V: ['the vertices of the front triangle', 'the vertices of the back triangle'] },
+      V: ['the vertices of the front triangle', 'the vertices of the back triangle'],
+      K: { F: ['the 2 ends', 'around the sides'], E: ['front triangle', 'back triangle', 'joining edges'], V: ['front triangle', 'back triangle'] } },
     spyr: { v: [[0, 0, 0], [1.4, 0, 0], [1.4, 0, 1.4], [0, 0, 1.4], [.7, 1.35, .7]], f: [[0, 1, 2, 3], [0, 1, 4], [1, 2, 4], [2, 3, 4], [3, 0, 4]],
       fg: n => n[1] < -.5 ? 0 : 1, eg: (p, q) => p[1] === 0 && q[1] === 0 ? 0 : 1, vg: p => p[1] === 0 ? 0 : 1,
-      F: ['the square face on the bottom', 'the triangle faces around the sides'], E: ['the edges around the bottom', 'the edges that go up to the top'], V: ['the vertices around the bottom', 'the vertex at the top'] },
-    tpyr: { v: [[0, 0, 0], [1.6, 0, 0], [.5, 0, 1.3], [.7, 1.35, .43]], f: [[0, 1, 2], [0, 1, 3], [1, 2, 3], [2, 0, 3]],
+      F: ['the square face on the bottom', 'the triangle faces around the sides'], E: ['the edges around the bottom', 'the edges that go up to the top'], V: ['the vertices around the bottom', 'the vertex at the top'],
+      K: { F: ['the bottom', 'around the sides'], E: ['around the bottom', 'up to the top'], V: ['around the bottom', 'the top'] } },
+    // the base turned so that 2 side faces show (the card's view): only the back edge of the base is hidden
+    tpyr: { v: [[0, 0, 1], [.8, 0, 0], [1.6, 0, 1.1], [.8, 1.5, .7]], f: [[0, 1, 2], [0, 1, 3], [1, 2, 3], [2, 0, 3]],
       fg: n => n[1] < -.5 ? 0 : 1, eg: (p, q) => p[1] === 0 && q[1] === 0 ? 0 : 1, vg: p => p[1] === 0 ? 0 : 1,
-      F: ['the face on the bottom', 'the faces that go up to the top'], E: ['the edges around the bottom', 'the edges that go up to the top'], V: ['the vertices around the bottom', 'the vertex at the top'] },
-    cylinder: { curved: true, F: ['the flat face on the top', 'the flat face on the bottom'], E: ['the curved edge around the top', 'the curved edge around the bottom'] },
+      F: ['the face on the bottom', 'the faces that go up to the top'], E: ['the edges around the bottom', 'the edges that go up to the top'], V: ['the vertices around the bottom', 'the vertex at the top'],
+      K: { F: ['the bottom', 'up to the top'], E: ['around the bottom', 'up to the top'], V: ['around the bottom', 'the top'] } },
+    cylinder: { curved: true, F: ['the flat face on the top', 'the flat face on the bottom'], E: ['the curved edge around the top', 'the curved edge around the bottom'],
+      K: { F: ['the top', 'the bottom'], E: ['the top', 'the bottom'] } },
     sphere: { curved: true } };
   const s3Sub = (p, q) => [p[0] - q[0], p[1] - q[1], p[2] - q[2]], s3X = (a, b) => [a[1] * b[2] - a[2] * b[1], a[2] * b[0] - a[0] * b[2], a[0] * b[1] - a[1] * b[0]];
-  // the solid drawn; hl = {a: 'F'|'E'|'V', g: group index or -1 for every group in its color}; straws: the straws and clay model
+  // a counted face: a dot in its middle (open ring when hidden) with a tick in it; gray: every face, no tick
+  const s3Dot = (x, y, col, vis, tick) => `<circle cx="${x}" cy="${y}" r="${tick ? 15 : 10}" fill="${vis ? col : '#fff'}" stroke="${col}" stroke-width="${vis ? 2 : 3.5}"/>`
+    + (tick ? `<path d="M${(+x - 7).toFixed(1)} ${(+y).toFixed(1)}L${(+x - 1.5).toFixed(1)} ${(+y + 6).toFixed(1)}L${(+x + 8).toFixed(1)} ${(+y - 6).toFixed(1)}" fill="none" stroke="${vis ? '#fff' : col}" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>` : '');
+  // the color key under a picture: one line a group, in its color
+  const s3Key = (keys, W, y) => keys.map((k, i) => txt(W / 2, y + i * 26, `${S3_CN[k[0]]}: ${k[1]}`, { size: 19, w: 700, fill: S3_COL[k[0]] })).join('');
+  // the solid drawn; hl = {a: 'F'|'E'|'V', g: group index, -1 for every group in its color, -2 every face in gray}; opt.straws: the straws and clay model
   function s3Draw(id, hl, opt) {
     hl = hl || {}; opt = opt || {};
     const S = S3[id]; if (!S) return '';
@@ -10900,30 +10923,37 @@
     const faces = S.f.map(ix => { let n = s3X(s3Sub(S.v[ix[1]], S.v[ix[0]]), s3Sub(S.v[ix[2]], S.v[ix[0]]));
       const c = [0, 1, 2].map(k => ix.reduce((a, i) => a + S.v[i][k], 0) / ix.length), L = Math.hypot(...n); n = n.map(x => x / L);
       if (n[0] * (c[0] - cen[0]) + n[1] * (c[1] - cen[1]) + n[2] * (c[2] - cen[2]) < 0) n = n.map(x => -x);
-      return { i: faceI++, ix, n, vis: n[0] * S3_A + n[1] * S3_B - n[2] > 1e-6, g: S.fg(n) }; });
+      return { i: faceI++, ix, n, c, vis: n[0] * S3_A + n[1] * S3_B - n[2] > 1e-6, g: S.fg(n) }; });
     const edges = []; faces.forEach(F => F.ix.forEach((a, k) => { const b = F.ix[(k + 1) % F.ix.length], key = Math.min(a, b) + '-' + Math.max(a, b);
       let e = edges.find(x => x.key === key); if (!e) edges.push(e = { key, a, b, vis: false, g: S.eg(S.v[a], S.v[b]) }); if (F.vis) e.vis = true; }));
     const vvis = S.v.map((_, i) => faces.some(F => F.vis && F.ix.includes(i)));
-    const on = (a, g, fi) => hl.a === a && (hl.fi != null ? fi === hl.fi : hl.g === -1 || hl.g === g);
+    const on = (a, g, fi) => hl.a === a && (hl.fi != null ? fi === hl.fi : hl.g === -1 || hl.g === -2 || hl.g === g);
     const poly = (F, fill, extra) => `<polygon points="${F.ix.map(i => X(pts[i]) + ',' + Y(pts[i])).join(' ')}" fill="${fill}" ${extra || ''}/>`;
     let s = '';
-    if (!opt.straws) {
-      faces.filter(F => F.vis).forEach(F => { const lt = .55 + .45 * Math.max(0, F.n[1] * .8 - F.n[0] * .3 - F.n[2] * .4);
-        const base = `rgb(${Math.round(196 + 40 * lt)},${Math.round(214 + 30 * lt)},${Math.round(236 + 16 * lt)})`;
-        s += poly(F, on('F', F.g, F.i) ? S3_TINT[hl.fi != null ? 0 : F.g] : base); });
-      faces.filter(F => !F.vis && on('F', F.g, F.i)).forEach(F => { s += poly(F, S3_TINT[F.g], `fill-opacity=".3" stroke="${S3_COL[F.g]}" stroke-width="3" stroke-dasharray="8 6"`); });
-    }
+    if (!opt.straws) faces.filter(F => F.vis).forEach(F => { const lt = .55 + .45 * Math.max(0, F.n[1] * .8 - F.n[0] * .3 - F.n[2] * .4);
+      const base = `rgb(${Math.round(196 + 40 * lt)},${Math.round(214 + 30 * lt)},${Math.round(236 + 16 * lt)})`;
+      s += poly(F, hl.fi != null && F.i === hl.fi ? S3_TINT[0] : base); });   // only the lifted face (s3Face) is shaded; counted faces get a dot
     const eLine = (e, col, wd, dash) => `<line x1="${X(pts[e.a])}" y1="${Y(pts[e.a])}" x2="${X(pts[e.b])}" y2="${Y(pts[e.b])}" stroke="${col}" stroke-width="${wd}" stroke-linecap="round"${dash ? ' stroke-dasharray="7 7"' : ''}/>`;
     edges.filter(e => !e.vis).forEach(e => { s += opt.straws ? eLine(e, '#C9A227', 7, false) : eLine(e, on('E', e.g) ? S3_COL[e.g] : '#556', on('E', e.g) ? 6 : 2.6, true); });
     edges.filter(e => e.vis).forEach(e => { s += opt.straws ? eLine(e, '#E0B93A', 8, false) : eLine(e, on('E', e.g) ? S3_COL[e.g] : INK, on('E', e.g) ? 7 : 3.4, false); });
+    // a gold tick across the middle of each counted edge
+    if (hl.a === 'E' && !opt.straws) edges.filter(e => on('E', e.g)).forEach(e => { const p = pts[e.a], q = pts[e.b], mx = (p[0] + q[0]) / 2 - x0, my = (p[1] + q[1]) / 2 - y0, L = Math.hypot(q[0] - p[0], q[1] - p[1]) || 1, nx = -(q[1] - p[1]) / L * 11, ny = (q[0] - p[0]) / L * 11;
+      s += `<line x1="${(mx - nx).toFixed(1)}" y1="${(my - ny).toFixed(1)}" x2="${(mx + nx).toFixed(1)}" y2="${(my + ny).toFixed(1)}" stroke="${GOLD}" stroke-width="5" stroke-linecap="round"/>`; });
     S.v.forEach((v, i) => { const p = pts[i], g = S.vg(v), h = on('V', g), vis = vvis[i];
       if (opt.straws) s += `<circle cx="${X(p)}" cy="${Y(p)}" r="12" fill="#EF6C00" stroke="#8A3D00" stroke-width="2"/>`;
-      else if (h) s += `<circle cx="${X(p)}" cy="${Y(p)}" r="${vis ? 11 : 10}" fill="${vis ? S3_COL[g] : '#fff'}" stroke="${S3_COL[g]}" stroke-width="3.5"/>`;
+      else if (h) s += `<circle cx="${X(p)}" cy="${Y(p)}" r="19" fill="none" stroke="${GOLD}" stroke-width="3.5"/><circle cx="${X(p)}" cy="${Y(p)}" r="${vis ? 11 : 10}" fill="${vis ? S3_COL[g] : '#fff'}" stroke="${S3_COL[g]}" stroke-width="3.5"/>`;
       else s += `<circle cx="${X(p)}" cy="${Y(p)}" r="${vis ? 5.5 : 4.5}" fill="${vis ? INK : '#fff'}" stroke="${INK}" stroke-width="2"/>`; });
-    const note = opt.straws ? 'straws are edges, clay balls are vertices' : 'dashed lines: the back, hidden';
+    // a dot in the middle of each counted face (hidden: an open ring), drawn last so that none hides another
+    if (hl.a === 'F' && hl.fi == null) { const ds = faces.filter(F => on('F', F.g, F.i)).map(F => ({ F, p: P(F.c) }));
+      // a hidden face's ring is moved off a dot it would cover (at least 34 px apart)
+      ds.filter(d => !d.F.vis).forEach(d => { for (let k = 0; k < 20; k++) { const o = ds.filter(e => e !== d).sort((a, b) => Math.hypot(a.p[0] - d.p[0], a.p[1] - d.p[1]) - Math.hypot(b.p[0] - d.p[0], b.p[1] - d.p[1]))[0];
+        if (!o) break; const dx = d.p[0] - o.p[0], dy = d.p[1] - o.p[1], L = Math.hypot(dx, dy); if (L >= 34) break; d.p = [d.p[0] + (L ? dx / L : 0) * 4, d.p[1] + (L ? dy / L : 1) * 4]; } });
+      ds.forEach(d => { s += s3Dot(X(d.p), Y(d.p), hl.g === -2 ? INK : S3_COL[d.F.g], d.F.vis, hl.g !== -2); }); }
+    const note = opt.straws ? 'straws are edges, clay balls are vertices' : hl.a === 'F' ? 'open rings: faces at the back' : 'dashed lines: the back, hidden';
     s += txt(W / 2, H + 14, note, { size: 19, w: 500, fill: '#5F6B7A' });
-    const FW = Math.max(W, note.length * 10 + 20);
-    return svg(FW, H + 34, `<g transform="translate(${((FW - W) / 2).toFixed(1)},0)">${s}</g>`);
+    const keys = hl.g === -1 && S.K && S.K[hl.a] ? S.K[hl.a].map((k, i) => [i, k]) : [];
+    const FW = Math.max(W, note.length * 10 + 20, ...keys.map(k => (k[1].length + 6) * 11 + 20)), KH = keys.length * 26;
+    return svg(FW, H + 34 + KH, `<g transform="translate(${((FW - W) / 2).toFixed(1)},0)">${s}</g>` + s3Key(keys, FW, H + 42));
   }
   function s3Curved(id, hl) {
     const on = (a, g) => hl.a === a && (hl.g === -1 || hl.g === g);
@@ -10932,17 +10962,20 @@
       s += `<circle cx="150" cy="140" r="110" fill="#CFE0F3" stroke="${INK}" stroke-width="3.4"/><ellipse cx="112" cy="98" rx="34" ry="20" fill="#fff" fill-opacity=".7" transform="rotate(-30 112 98)"/>`;
     } else {
       const cx = 150, rx = 95, ry = 28, yt = 50, yb = 230;
-      const topC = on('F', 0) ? S3_TINT[0] : '#EAF2FB';
       s += `<path d="M${cx - rx} ${yt}L${cx - rx} ${yb}A${rx} ${ry} 0 0 0 ${cx + rx} ${yb}L${cx + rx} ${yt}Z" fill="#CFE0F3"/>`;
-      if (on('F', 1)) s += `<ellipse cx="${cx}" cy="${yb}" rx="${rx}" ry="${ry}" fill="${S3_TINT[1]}" fill-opacity=".85" stroke="${S3_COL[1]}" stroke-width="3" stroke-dasharray="8 6"/>`;
-      s += `<ellipse cx="${cx}" cy="${yt}" rx="${rx}" ry="${ry}" fill="${topC}"/>`;
+      s += `<ellipse cx="${cx}" cy="${yt}" rx="${rx}" ry="${ry}" fill="#EAF2FB"/>`;
       const eb = on('E', 1), et = on('E', 0);
       s += `<path d="M${cx - rx} ${yb}A${rx} ${ry} 0 0 1 ${cx + rx} ${yb}" fill="none" stroke="${eb ? S3_COL[1] : '#556'}" stroke-width="${eb ? 6 : 2.6}" stroke-dasharray="7 7"/>`;
       s += `<path d="M${cx - rx} ${yb}A${rx} ${ry} 0 0 0 ${cx + rx} ${yb}" fill="none" stroke="${eb ? S3_COL[1] : INK}" stroke-width="${eb ? 7 : 3.4}"/>`;
       s += `<line x1="${cx - rx}" y1="${yt}" x2="${cx - rx}" y2="${yb}" stroke="${INK}" stroke-width="3.4"/><line x1="${cx + rx}" y1="${yt}" x2="${cx + rx}" y2="${yb}" stroke="${INK}" stroke-width="3.4"/>`;
       s += `<ellipse cx="${cx}" cy="${yt}" rx="${rx}" ry="${ry}" fill="none" stroke="${et ? S3_COL[0] : INK}" stroke-width="${et ? 7 : 3.4}"/>`;
+      // a gold tick on each counted curved edge; a dot on each counted flat face (the bottom one hidden: an open ring)
+      [[et, yt], [eb, yb]].forEach(([o, y]) => { if (o) s += `<line x1="${cx}" y1="${y + ry - 12}" x2="${cx}" y2="${y + ry + 12}" stroke="${GOLD}" stroke-width="5" stroke-linecap="round"/>`; });
+      if (on('F', 0)) s += s3Dot(cx, yt, S3_COL[0], true, true);
+      if (on('F', 1)) s += s3Dot(cx, yb, S3_COL[1], false, true);
     }
-    s += txt(150, H - 16, id === 'sphere' ? 'one curved surface' : 'dashed lines: the back, hidden', { size: 19, w: 500, fill: '#5F6B7A' });
+    const note = id === 'sphere' ? 'one curved surface' : hl.a === 'F' && on('F', 1) ? 'open ring: the face at the bottom' : 'dashed lines: the back, hidden';
+    s += txt(150, H - 16, note, { size: 19, w: 500, fill: '#5F6B7A' });
     return svg(W, H, s);
   }
   // a face lifted off the cube, drawn flat beside it (no name)
@@ -10950,34 +10983,87 @@
     const c = s3Draw('cube', { a: 'F', fi: 0 }).replace(/^<svg[^>]*>/, '').replace(/<\/svg>$/, '');
     return svg(460, 260, `<g>${c}</g><path d="M232 120L300 120" stroke="${GOLD}" stroke-width="4" marker-end="url(#cpaAh)"/>${defs}<rect x="318" y="60" width="120" height="120" fill="${S3_TINT[0]}" stroke="${RED}" stroke-width="4"/>`);
   }
+  // the net drawn flat (the card's own layout): cube, a cross of 6 squares; triangular prism, 3 rectangles with a triangle on each side.
+  // o.g: the group ticked (cube 0: every square; prism 0: the triangles, 1: the rectangles); o.solid: the folded solid beside it
+  function s3Net(id, o) {
+    o = o || {}; const u = 64, sh = [];
+    if (id === 'cube') [[1, 0], [0, 1], [1, 1], [2, 1], [3, 1], [1, 2]].forEach(([c, r]) => sh.push({ g: 0, p: [[c * u, r * u], [c * u + u, r * u], [c * u + u, r * u + u], [c * u, r * u + u]] }));
+    else { const L = 56, w = 192; for (let r = 0; r < 3; r++) sh.push({ g: 1, p: [[L, r * u], [L + w, r * u], [L + w, r * u + u], [L, r * u + u]] });
+      sh.push({ g: 0, p: [[L, u], [L, 2 * u], [0, 1.5 * u]] }, { g: 0, p: [[L + w, u], [L + w, 2 * u], [2 * L + w, 1.5 * u]] }); }
+    const W = Math.max(...sh.flatMap(x => x.p.map(p => p[0]))), H = Math.max(...sh.flatMap(x => x.p.map(p => p[1]))), m = 14;
+    let s = '';
+    sh.forEach(x => { const t = o.g != null && x.g === o.g, col = id === 'cube' ? BLUE : S3_COL[x.g];
+      s += `<polygon points="${x.p.map(p => `${p[0] + m},${p[1] + m}`).join(' ')}" fill="${t ? S3_TINT[id === 'cube' ? 1 : x.g] : '#E3EEF9'}" stroke="${t ? col : INK}" stroke-width="${t ? 4 : 3}" stroke-linejoin="round"/>`;
+      if (t) { const cx = x.p.reduce((a, p) => a + p[0], 0) / x.p.length + m, cy = x.p.reduce((a, p) => a + p[1], 0) / x.p.length + m; s += s3Dot(cx.toFixed(1), cy.toFixed(1), col, true, true); } });
+    let FW = W + 2 * m, FH = H + 2 * m;
+    if (o.solid) { const sv = s3Draw(id === 'cube' ? 'cube' : 'tprism', null), mw = /width="([\d.]+)"/.exec(sv), mh = /height="([\d.]+)"/.exec(sv), k = .62;
+      const sw = +mw[1] * k, shh = +mh[1] * k, inner = sv.replace(/^<svg[^>]*>/, '').replace(/<\/svg>$/, '');
+      s += `<path d="M${FW + 6} ${FH / 2}L${FW + 56} ${FH / 2}" stroke="${GOLD}" stroke-width="4" marker-end="url(#cpaAh)"/>${defs}`;
+      s += `<g transform="translate(${FW + 74},${Math.max(0, (FH - shh) / 2).toFixed(1)}) scale(${k})">${inner}</g>`;
+      FW += 80 + sw; FH = Math.max(FH, shh); }
+    return svg(Math.round(FW), Math.round(FH), s);
+  }
   const S3_NAME = String.raw`(cube|cuboid|rectangular prism|triangular prism|square-based pyramid|square pyramid|triangle-based pyramid|triangular-based pyramid|triangular pyramid|cylinder|sphere)`;
   const s3Id = nm => ({ cube: 'cube', cuboid: 'cuboid', 'rectangular prism': 'cuboid', 'triangular prism': 'tprism', 'square-based pyramid': 'spyr', 'square pyramid': 'spyr',
-    'triangle-based pyramid': 'tpyr', 'triangular-based pyramid': 'tpyr', 'triangular pyramid': 'tpyr', cylinder: 'cylinder', sphere: 'sphere' })[nm];
+    'triangle-based pyramid': 'tpyr', 'triangular-based pyramid': 'tpyr', 'triangular pyramid': 'tpyr', cylinder: 'cylinder', sphere: 'sphere' })[String(nm).toLowerCase()];
+  // the solid the card's own lines name, when the words do not: a list card's answer line, else the guide's first sentence, then the
+  // guide and the hands-on lines; only one solid may be named. pyr: the words say a bare "pyramid" (the square or triangle base decides).
+  function s3FromCard(ctx, pyr) {
+    const el = ctx.el, li = el && el.closest && el.closest('ol.ylist > li');
+    let first = '', all = '';
+    if (li) { const i = [...li.parentElement.children].indexOf(li), A = el.ownerDocument && el.ownerDocument.querySelector('ol.ylist.ans'), a = A && A.children[i] && A.children[i].querySelector('.a');
+      if (!a) return null; first = all = a.textContent; }
+    else { const c = ctx.card || {}; first = String(c.tp || '').split(/(?<=\.)\s/)[0]; all = [c.tp || ''].concat(c.make || [], c.see || []).join(' . '); }
+    const pick = tx => { const ids = new Set(), nms = []; for (const m of tx.matchAll(new RegExp(S3_NAME, 'gi'))) { ids.add(s3Id(m[1])); nms.push(m[1].toLowerCase()); }
+      return ids.size === 1 ? nms[0] : null; };
+    let nm = pick(first) || pick(all);
+    if (pyr) { const id = nm && s3Id(nm);
+      if (id === 'spyr' || id === 'tpyr') return id;
+      const sq = /\bsquare base\b|\bsquare-based\b|1 square and 4 triangles/i.test(all), tr = /\btriangle base\b|\btriangle-based\b|\btriangular base\b/i.test(all);
+      return sq !== tr ? (sq ? 'spyr' : 'tpyr') : null; }
+    return nm;
+  }
   T.push({ id: 'shapes-3d', match(t, ctx) {
     ctx = ctx || {};
-    const G = String(ctx.grade || (window.LESSON || {}).grade || '').toUpperCase(), quick = ctx.mode === 'quick';
+    const G = String(ctx.grade || (window.LESSON || {}).grade || '').toUpperCase(), quick = ctx.mode === 'quick', full = ctx.mode === 'full';
     if (!/^G[1-5]$/.test(G)) return null;
     let w = (ctx.el ? cmdWords(ctx.el) : t) || t;
     w = w.replace(/^[^\w★]*/, '').replace(/^(3D shapes|Shapes?|Geometry)(?=[A-Z★])/, '').replace(/^[★\s]+/, '').replace(/\s+([.,?:])/g, '$1').replace(/\s+/g, ' ').trim();
-    if (/\b(?:True|False|says?|Explain|Circle|Which|choose|Agree|Order|Match|Sort|Tick|odd one|wrong|times|prisms|cubes)\b/i.test(w)) return null;
-    const N = S3_NAME, AT = '(flat faces|faces|edges|vertices)', AR = '(?:a|an|the)';
-    let m, nm = null, attrs = null, kind = null, last = null;
+    const N = S3_NAME.replace(/\)$/, '|pyramid)'), AT = '(flat faces|faces|edges|vertices)', AR = '(?:a|an|the)';
+    let m, nm = null, attrs = null, kind = null, last = null, circle = false, fromCard = false;
     const one = a => a === 'flat faces' ? ['FF'] : [{ faces: 'F', edges: 'E', vertices: 'V' }[a]];
-    if ((m = new RegExp(`^How many ${AT} does ${AR} ${N} have\\?(?: (?:A|An) \\2 has (?:curved )?\\1\\.)?$`).exec(w))) { nm = m[2]; attrs = one(m[1]); }
-    else if ((m = new RegExp(`^How many ${AT}\\? (?:A|An) ${N} has \\1\\.$`).exec(w))) { nm = m[2]; attrs = one(m[1]); }
-    else if ((m = new RegExp(`^Count the ${AT} of ${AR} ${N}(: the top, the bottom, then the sides)?\\.(?: \\1)?(?: \\+ =)?$`).exec(w))) { nm = m[2]; attrs = one(m[1]); if (m[3] && !/^(cube|cuboid|rectangular prism)$/.test(nm)) return null; }
-    else if ((m = new RegExp(`^Put a sticker on each (edge|face|vertex)\\. Count the stickers\\. (?:A|An) ${N} has (edges|faces|vertices)\\.$`).exec(w))) {
-      if ({ edge: 'edges', face: 'faces', vertex: 'vertices' }[m[1]] !== m[3]) return null; nm = m[2]; attrs = one(m[3]); kind = 'sticker'; }
-    else if ((m = new RegExp(`^Count the faces, edges and vertices of ${AR} ${N}\\.(?: Count the hidden ones too\\.)? faces edges vertices$`).exec(w))) { nm = m[1]; attrs = ['F', 'E', 'V']; }
-    else if ((m = new RegExp(`^(?:Complete\\. )?(?:A|An) ${N} has faces, edges and vertices\\.$`).exec(w))) { nm = m[1]; attrs = ['F', 'E', 'V']; }
-    else if ((m = new RegExp(`^(?:A|An) ${N} has ${AT}\\.$`).exec(w))) { nm = m[1]; attrs = one(m[2]); }
-    else if ((m = new RegExp(`^Look at the ${N}\\. How many edges\\? How many vertices\\? edges: vertices:$`).exec(w))) { nm = m[1]; attrs = ['E', 'V']; }
-    else if ((m = new RegExp(`^How many straws and clay balls make ${AR} ${N}\\? straws clay balls$`).exec(w))) { nm = m[1]; attrs = ['E', 'V']; kind = 'straws'; if (/cylinder|sphere/.test(nm)) return null; }
-    else if (/^What shape (?:is each face|are the faces) of a cube\?$/.test(w)) { nm = 'cube'; kind = 'face-shape'; }
-    else if (/^How many squares are in the net of a cube\?(?: squares)?$/.test(w)) { nm = 'cube'; attrs = ['F']; kind = 'net-squares'; }
-    else if (/^Complete the sentence about the net of a triangular prism\. rectangles and triangles$/.test(w)) { nm = 'triangular prism'; attrs = ['F']; kind = 'net-faces'; }
-    else return null;
-    const id = s3Id(nm), S = S3[id]; if (!S) return null;
+    // a circled number: "How many faces does a cube have? Circle the answer. a) 4 b) 6 c) 8"
+    if ((m = new RegExp(`^How many ${AT} does ${AR} ${N} have\\? Circle the answer\\.(?: ?[a-d]\\) ?\\d+)+$`).exec(w))) { nm = m[2]; attrs = one(m[1]); circle = true; }
+    else {
+      if (/\b(?:True|False|says?|Explain|Circle|Which|choose|Agree|Order|Match|Sort|Tick|odd one|wrong|times|prisms|cubes)\b/i.test(w)) return null;
+      if ((m = new RegExp(`^How many ${AT} does ${AR} ${N} have\\?(?: (?:A|An) \\2 has (?:curved )?\\1\\.)?$`).exec(w))) { nm = m[2]; attrs = one(m[1]); }
+      else if ((m = new RegExp(`^How many ${AT}\\? (?:A|An) ${N} has \\1\\.$`).exec(w))) { nm = m[2]; attrs = one(m[1]); }
+      else if ((m = new RegExp(`^Count the ${AT} of ${AR} ${N}(: the top, the bottom, then the sides)?\\.(?: \\1)?(?: \\+ =)?$`).exec(w))) { nm = m[2]; attrs = one(m[1]); if (m[3] && !/^(cube|cuboid|rectangular prism)$/.test(nm)) return null; }
+      else if ((m = new RegExp(`^Count the faces of ${AR} pyramid\\. faces square triangles$`).exec(w))) { nm = 'pyramid'; attrs = ['F']; kind = 'face-split'; }
+      else if ((m = new RegExp(`^Put a sticker on each (edge|face|vertex)\\. Count the stickers\\. (?:A|An) ${N} has (edges|faces|vertices)\\.$`).exec(w))) {
+        if ({ edge: 'edges', face: 'faces', vertex: 'vertices' }[m[1]] !== m[3]) return null; nm = m[2]; attrs = one(m[3]); kind = 'sticker'; }
+      else if ((m = new RegExp(`^Count the faces, edges and vertices of ${AR} ${N}\\.(?: Count the hidden ones too\\.)? faces edges vertices$`).exec(w))) { nm = m[1]; attrs = ['F', 'E', 'V']; }
+      else if ((m = new RegExp(`^(?:Complete\\. )?(?:A|An) ${N} has faces, edges and vertices\\.$`).exec(w))) { nm = m[1]; attrs = ['F', 'E', 'V']; }
+      else if ((m = new RegExp(`^(?:A|An) ${N} has ${AT}\\.$`).exec(w))) { nm = m[1]; attrs = one(m[2]); }
+      else if ((m = new RegExp(`^Look at the ${N}\\. How many edges\\? How many vertices\\? edges: vertices:$`).exec(w))) { nm = m[1]; attrs = ['E', 'V']; }
+      else if ((m = new RegExp(`^How many straws and clay balls make ${AR} ${N}\\? straws clay balls$`).exec(w))) { nm = m[1]; attrs = ['E', 'V']; kind = 'straws'; }
+      else if (/^What shape (?:is each face|are the faces) of a cube\?$/.test(w)) { nm = 'cube'; kind = 'face-shape'; }
+      else if (/^How many squares are in the net of a cube\?(?: squares)?$/.test(w)) { nm = 'cube'; attrs = ['F']; kind = 'net-squares'; }
+      else if (/^Complete the sentence about the net of a triangular prism\. rectangles and triangles$/.test(w)) { nm = 'triangular prism'; attrs = ['F']; kind = 'net-faces'; }
+      // the card's picture alone: the solid from the card's own lines
+      else if ((m = new RegExp(`^How many ${AT}\\? \\1$`).exec(w))) { attrs = one(m[1]); fromCard = true; }
+      else if (/^Count the faces, edges and vertices\. faces edges vertices$/.test(w)) { attrs = ['F', 'E', 'V']; fromCard = true; }
+      else if (/^Count the straws and the clay balls\. straws clay balls$/.test(w)) { attrs = ['E', 'V']; kind = 'straws'; fromCard = true; }
+      else if (/^Count the faces in the net\. faces$/.test(w)) { const c = ctx.card || {}; if (!/\b6 squares\b/.test(c.tp || '') || /prism|pyramid|cuboid/i.test(c.tp || '')) return null; nm = 'cube'; attrs = ['F']; kind = 'net-count'; }
+      else return null;
+    }
+    let id;
+    if (fromCard) { nm = s3FromCard(ctx, false); if (!nm) return null; id = s3Id(nm); }
+    else if (nm === 'pyramid') { id = s3FromCard(ctx, true); if (!id) return null; }
+    else id = s3Id(nm);
+    const S = S3[id]; if (!S) return null;
+    if (kind === 'face-split' && id !== 'spyr') return null;
+    if (kind === 'straws' && S.curved) return null;
     if (attrs) {
       // a curved solid: only the flat faces and edges of a cylinder, the edges and vertices of a sphere
       if (id === 'cylinder' && attrs.some(a => a !== 'FF' && a !== 'E')) return null;
@@ -10985,7 +11071,7 @@
       if (attrs.includes('FF') && id !== 'cylinder') { if (S.curved) return null; attrs = ['F']; }
     }
     const an = /^[aeiou]/.test(nm) ? 'an' : 'a', A = `${an} ${nm}`, The = `the ${nm}`;
-    const word = { F: 'faces', FF: 'flat faces', E: 'edges', V: 'vertices' };
+    const word = { F: 'faces', FF: 'flat faces', E: 'edges', V: 'vertices' }, one1 = { F: 'face', FF: 'flat face', E: 'edge', V: 'vertex' };
     const grp = a => a === 'FF' ? S.F : S[a];
     const pic = (a, g) => () => s3Draw(id, a ? { a: a === 'FF' ? 'F' : a, g } : null);
     const solidPic = pic(null);
@@ -10994,50 +11080,68 @@
     if (kind === 'face-shape') {
       make = [{ text: 'Hold a real cube. Press one face on paper and draw around it.' }, { text: 'Look at the shape you drew. Count its sides and corners.' }];
       see = [{ text: 'Look at one face of the cube. Lift it off and lay it flat.', pic: s3Face }, { text: 'Count its sides. Count its corners.' },
-        { text: 'Check the sides: are they all the same length? Check the corners: are they all right angles?' }, { text: 'Every face of a cube is the same as this one.' },
+        { text: 'Check the sides: are they all the same length?' }, { text: 'Check the corners: are they all right angles?' }, { text: 'Every face of a cube is the same as this one.' },
         { text: 'So write the name of the shape.' }];
-      if (quick) see = [{ text: 'Look at one face of the cube. Count its sides. Check: are the sides all the same length, and the corners all right angles?', pic: s3Face }];
-      return { type: 'shapes-3d', kind, make: quick ? [] : make, see: quick ? [see[0]] : see };
+      if (quick) return { type: 'shapes-3d', kind, make: [], see: [{ text: 'Look at one face of the cube. Count its sides and its corners.', pic: s3Face }] };
+      return { type: 'shapes-3d', kind, make, see };
     }
-    const sphereLook = { E: 'look all over the sphere for an edge: a line where 2 faces meet.', V: 'look all over the sphere for a vertex: a corner or a point.' };
-    const lead = { F: `The faces of ${The} are its flat sides.`, FF: `A cylinder has a curved surface and flat faces. Count only the flat faces.`,
-      E: `An edge is a line where 2 faces meet.`, V: `A vertex is a corner where edges meet.` };
+    const lead = { F: 'A face is a flat surface.', E: 'An edge is a line where 2 faces meet.', V: 'A vertex is a corner where edges meet.' };
+    const back = { F: 'Open rings show the faces at the back. Count them too.', E: 'Dashed lines show the back. Count them too.', V: 'Open dots show the corners at the back. Count them too.' };
+    const backL = { F: 'Count the open rings too.', E: 'Count the dashed ones too.', V: 'Count the open dots too.' };
+    const tick = a => ({ text: `Tick each ${one1[a]} as you count it.` });
     if (attrs.length === 1) {
       const a = attrs[0], gs = id === 'sphere' ? [] : grp(a);
-      if (kind === 'net-squares' || kind === 'net-faces') {
+      const net = /^net-/.test(kind || '');
+      if (net) {
+        const sq = id === 'cube';
         make = [{ text: `Cut out a net of ${A}. Fold it up.` }, { text: `Each shape in the net is now one face of the ${nm}.` }];
-        see = [{ text: `The net folds up to make ${A}. Each shape in the net becomes one face.`, pic: solidPic }];
+        see = [{ text: `The net folds up to make ${A}.`, pic: () => s3Net(id, { solid: true }) }, { text: `Each ${sq ? 'square' : 'shape'} in the net becomes one face.`, pic: () => s3Net(id) }];
+        if (sq) see.push({ text: 'Tick each square. Count the ticks.', pic: () => s3Net(id, { g: 0 }) });
+        else see.push({ text: 'Tick each rectangle (blue). Count the ticks.', pic: () => s3Net(id, { g: 1 }) }, { text: 'Tick each triangle (red). Count the ticks.', pic: () => s3Net(id, { g: 0 }) });
+        last = kind === 'net-squares' ? 'So write the number of squares.' : kind === 'net-faces' ? 'So write how many rectangles and how many triangles.' : 'So write the number of faces.';
+        if (quick) see = [{ text: sq ? 'Each square in the net is one face. Tick each square.' : 'Each shape in the net is one face. Tick each rectangle, then each triangle.', pic: () => s3Net(id, { g: sq ? 0 : 1 }) }];
       } else if (id === 'sphere') {
-        make = [{ text: 'Hold a ball.' }, { text: 'Run your finger all over it. Feel for a line where 2 faces meet, or a corner.' }];
-        see = [{ text: `Look at the sphere. ${lead[a]}`, pic: solidPic }, { text: `Run your finger all over a ball. Then ${sphereLook[a]}` }];
+        make = [{ text: 'Hold a ball.' }, { text: a === 'E' ? 'Run your finger all over it. Feel for a line where 2 faces meet.' : 'Run your finger all over it. Feel for a corner or a point.' }];
+        see = [{ text: 'Look at the sphere. It has one curved surface.', pic: solidPic }, { text: a === 'E' ? 'An edge is a line where 2 faces meet. Look for one.' : 'A vertex is a corner or a point. Look for one.' }];
+        if (quick) see = [{ text: `${a === 'E' ? lead.E : 'A vertex is a corner or a point.'} Look all over the sphere for one.`, pic: solidPic }];
       } else if (id === 'cylinder') {
         make = a === 'E' ? [{ text: 'Hold a real cylinder, like a can.' }, { text: 'Run your finger around the rim at the top, then at the bottom.' }]
           : [{ text: 'Hold a real cylinder, like a can.' }, { text: 'Press each flat face on paper and draw around it. The curved side does not lie flat.' }];
-        see = [{ text: `Look at the cylinder. ${a === 'E' ? 'An edge is where 2 surfaces meet. Here the edges are curved.' : lead.FF}`, pic: solidPic }];
+        see = a === 'E' ? [{ text: 'Look at the cylinder. An edge is where 2 surfaces meet.', pic: solidPic }, { text: 'Here the edges are curved.' }, tick('E')]
+          : [{ text: 'Look at the cylinder. It has a curved surface and flat faces.', pic: solidPic }, { text: 'Count only the flat faces.' }, tick('FF')];
       } else {
         if (a === 'F') make = [{ text: `Hold a real ${nm}.` }, { text: 'Put a sticker on each face as you count it. Turn it to find the faces at the back and the bottom.' }, { text: 'A face with a sticker is counted. Do not count it again.' }];
         else if (kind === 'sticker') make = [{ text: `Hold a real ${nm}.` }, { text: `Put a small sticker on each ${a === 'E' ? 'edge' : 'vertex'} as you count it. Turn it to find the back.` }, { text: 'Do not count a sticker twice.' }];
         else make = built().concat({ text: a === 'E' ? 'Count the straws.' : 'Count the clay balls.' });
-        see = [{ text: `Look at ${The}. ${lead[a]} Dashed lines show the back.`, pic: solidPic }];
+        const all = a === 'F' ? () => s3Draw(id, { a: 'F', g: -2 }) : solidPic;
+        see = full ? [{ text: `Look at ${The}. ${lead[a]}`, pic: solidPic }, { text: back[a], pic: all }, tick(a)]
+          : [{ text: `${lead[a]} ${backL[a]}`, pic: all }, tick(a)];
       }
-      if (kind === 'net-faces') see.push({ text: `Count ${gs[1]} (blue).`, pic: pic(a, 1) }, { text: `Count ${gs[0]} (red).`, pic: pic(a, 0) });
-      else { gs.forEach((p, i) => see.push({ text: `Count ${p} (${S3_CN[i]}).`, pic: pic(a, i) })); if (gs.length > 1) see.push({ text: `Add the ${gs.length} numbers.` }); }
-      last = kind === 'net-squares' ? 'So write the number of squares.' : kind === 'net-faces' ? 'So write how many rectangles and how many triangles.' : `So write the number of ${word[a]}.`;
-      if (quick) see = [id === 'sphere' ? { text: `${lead[a]} Look all over the sphere for one.`, pic: solidPic }
-        : { text: `Count ${gs.map((p, i) => `${p} (${S3_CN[i]})`).join(', then ')}.${gs.length > 1 && kind !== 'net-faces' ? ' Add the numbers.' : ''}`, pic: pic(a, -1) }];
+      if (!net && id !== 'sphere') { gs.forEach((p, i) => see.push({ text: `Count ${p} (${S3_CN[i]}).`, pic: pic(a, i) })); if (gs.length > 1) see.push({ text: `Add the ${gs.length} numbers.` }); }
+      if (!last) last = circle ? 'So find the number in the list. Circle it.' : kind === 'face-split' ? 'So write the number of faces, squares and triangles.' : `So write the number of ${word[a]}.`;
+      if (quick && !net && id !== 'sphere') see = [{ text: `Count ${gs.map((p, i) => `${p} (${S3_CN[i]})`).join(', then ')}.${gs.length > 1 ? ' Add the numbers.' : ''}`, pic: pic(a, -1) }];
     } else {
-      make = kind === 'straws' || id === 'sphere' ? (id === 'sphere' ? [{ text: 'Hold a ball.' }, { text: 'Run your finger all over it. Feel for a line where 2 faces meet. Feel for a corner.' }] : built().concat({ text: 'Count the straws. Count the clay balls.' }))
-        : built().concat({ text: 'Count the straws and the clay balls. Then put a sticker on each face of a real one and count them.' });
-      see = [{ text: kind === 'straws' ? `Each straw is an edge of ${The}. Each clay ball is a vertex. Dashed lines show the back.` : id === 'sphere' ? 'Look at the sphere. It has one curved surface.' : `Look at ${The}. Dashed lines show the back.`, pic: solidPic }];
-      const cap = { F: 'Faces', E: 'Edges', V: 'Vertices' }, sw = { E: 'Straws (edges)', V: 'Clay balls (vertices)' };
-      attrs.forEach(a => { if (id === 'sphere') { see.push({ text: `${cap[a]}: ${sphereLook[a]}` }); return; }
-        const gs = grp(a), lst = gs.map((p, i) => `${p} (${S3_CN[i]})`);
-        see.push({ text: `${kind === 'straws' ? sw[a] : cap[a]}: count ${lst.length > 1 ? lst.slice(0, -1).join(', ') + ', then ' + lst[lst.length - 1] : lst[0]}. Add the numbers.`, pic: pic(a, -1) }); });
+      const cap = { F: 'Faces', E: 'Edges', V: 'Vertices' }, sw = { E: 'Straws', V: 'Clay balls' };
+      if (id === 'sphere') {
+        make = [{ text: 'Hold a ball.' }, { text: 'Run your finger all over it.' }, { text: 'Feel for a line where 2 faces meet. Feel for a corner.' }];
+        see = [{ text: 'Look at the sphere. It has one curved surface.', pic: solidPic }];
+        attrs.forEach(a => see.push({ text: a === 'E' ? 'Edges: look all over the sphere for a line where 2 faces meet.' : 'Vertices: look all over the sphere for a corner or a point.' }));
+      } else {
+        make = kind === 'straws' ? built().concat({ text: 'Count the straws. Count the clay balls.' })
+          : built().concat({ text: 'Count the straws. Count the clay balls.' }, { text: `Hold a real ${nm}. Put a sticker on each face. Count the stickers.` });
+        const backW = kind === 'straws' ? 'Dashed lines and open dots show the back. Count them too.' : 'Dashed lines, open dots and open rings show the back. Count them too.';
+        see = kind === 'straws' ? [{ text: 'Each straw is an edge. Each clay ball is a vertex.', pic: solidPic }, { text: backW }, { text: 'Tick each one as you count it.' }]
+          : full ? [{ text: `Look at ${The}.`, pic: solidPic }, { text: backW }, { text: 'Tick each one as you count it.' }]
+            : [{ text: `Look at ${The}. Count the hidden ones too.`, pic: solidPic }, { text: 'Tick each one as you count it.' }];
+        // each part: one picture with its groups in their colors and a key under it, then add
+        attrs.forEach(a => { const n = grp(a).length, cols = S3_CN.slice(0, n);
+          see.push({ text: `${kind === 'straws' ? sw[a] : cap[a]}: count the ${cols.slice(0, -1).join(' ones, the ')} ones, then the ${cols[n - 1]} ones.`, pic: pic(a, -1) }, { text: `Add the ${n} numbers.` }); });
+      }
       last = kind === 'straws' ? 'So write the number of straws and clay balls.' : `So write the number of ${attrs.map(a => word[a]).join(attrs.length > 2 ? ', ' : ' and ').replace(/, (?=[a-z]+$)/, ' and ')}.`;
-      if (quick) see = [see[1]];
+      if (quick) see = [see[id === 'sphere' ? 1 : see.length - 2 * attrs.length]];
     }
     see.push({ text: last });
-    if (see.some(x => !x || /undefined|NaN/.test(x.text))) return null;
+    if (see.some(x => !x || /undefined|NaN/.test(x.text)) || make.some(x => /undefined|NaN/.test(x.text))) return null;
     if (quick) return { type: 'shapes-3d', kind: kind || 'count-' + attrs.join(''), make: [], see: [see[0]] };
     return { type: 'shapes-3d', kind: kind || 'count-' + attrs.join(''), make, see };
   } });
