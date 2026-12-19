@@ -11453,7 +11453,8 @@
      blue counters for each red one. See it: rings of dots, a number line with equal jumps from 0 (the end in an empty box),
      or a table with a dot for every pair. The numbers come from the words; when the groups are only in the card's picture,
      the plates are read from it (egRead) and the steps name no number the student must find. Sharing and grouping (early
-     division), doubles (a + a), arrays, money and angle sums are left to their own types. */
+     division), doubles (a + a), arrays, money and angle sums are left to their own types. Tens (10 + 10 + 10) are ten rods;
+     K See it is rings with the running count under them (the K cards), G1 up a number line. Design check fixes 19 Dec. */
   function egEls(S) {   // every shape of an svg with its box in the outer svg's frame (nested svgs, translate / scale groups)
     const els = [];
     S.querySelectorAll('rect, circle, ellipse, line, polygon, polyline, path').forEach(e => {
@@ -11486,6 +11487,7 @@
     if (!el || !el.querySelectorAll) return null;
     const svgs = [...el.querySelectorAll('svg')].filter(x => !(x.closest && x.closest('.cpa-pill, .cpa-chips, .ps-layer, .answer, button, .pm')) && !(x.parentElement && x.parentElement.closest && x.parentElement.closest('svg')));
     if (svgs.length !== 1) return null;
+    if (/MAKE IT|SEE IT|WRITE IT/i.test(svgs[0].textContent || '')) return null;   // a card of 3 method panels, not one picture of groups
     const els = egEls(svgs[0]); if (els.length < 4) return null;
     const inside = (p, c) => p !== c && p.x > c.b[0] && p.x < c.b[2] && p.y > c.b[1] && p.y < c.b[3] && p.w * p.h < .5 * c.w * c.h;
     const boxIn = (p, c) => p.b[0] >= c.b[0] - 1 && p.b[2] <= c.b[2] + 1 && p.b[1] >= c.b[1] - 1 && p.b[3] <= c.b[3] + 1;
@@ -11525,7 +11527,7 @@
   // plates (Make it) or rings (See it, o.sketch), one per group, with its counters; o.labels[i]: a number or 'box' under plate i;
   // o.hi: plate i outlined in gold; o.cols: counter colors; o.add[i]: the last o.add[i] counters of plate i in gold (added)
   function egPlates(groups, o) {
-    o = o || {}; const n = groups.length, per = Math.min(n, 5), mx = Math.max(1, ...groups), pr = mx > 6 ? 5 : mx > 4 ? 3 : mx > 1 ? 2 : 1, rws = Math.ceil(mx / pr);
+    o = o || {}; const n = groups.length, per = n <= 5 ? n : Math.ceil(n / 2), mx = Math.max(1, ...groups), pr = mx > 6 ? 5 : mx > 4 ? 3 : mx > 1 ? 2 : 1, rws = Math.ceil(mx / pr);
     const sk = !!o.sketch, r = sk ? 9 : 12, sp = sk ? 26 : 30, pw = Math.max(110, pr * sp + 34), ph = Math.max(84, rws * sp + 30), gx = 24, lab = o.labels ? 52 : 0;
     const W = 20 + per * (pw + gx), rowsP = Math.ceil(n / per), H = 16 + rowsP * (ph + lab + 18);
     let s = '';
@@ -11564,7 +11566,7 @@
       s += `<path d="M${p} ${Y - 6}Q${mx} ${Y - 6 - h * 2} ${q} ${Y - 6}" fill="none" stroke="${o.hi ? GOLD : BLUE}" stroke-width="${o.hi ? 4 : 3}" ${o.hi ? '' : `marker-end="url(#cpaAh)"`}/>`;
       if (o.size) s += txt(mx, Y - 16 - h, '+' + a, { size: n > 8 ? 15 : 19, w: 600, fill: '#5F6B7A' }); }
     const top = Math.floor(Y - 34 - Math.min(44, (X(a) - X(0)) * .55));
-    return svgV(W, top, 206 - top, s);
+    return svgV(W, top, 220 - top, s);
   }
   // two sums on one scale (do they end at the same number?): each {n, a}
   function egJumps2(p, q) {
@@ -11573,41 +11575,61 @@
     [[p, 100, RED], [q, 230, BLUE]].forEach(([z, Y, col]) => { s += `<line x1="${x0 - 14}" x2="${W - 18}" y1="${Y}" y2="${Y}" stroke="${INK}" stroke-width="3"/>`;
       for (let k = 0; k <= z.n; k++) { const x = X(k * z.a); s += `<line x1="${x}" x2="${x}" y1="${Y - 8}" y2="${Y + 8}" stroke="${INK}" stroke-width="2"/>`; if (k < z.n) s += txt(x, Y + 30, k * z.a, { size: 20, w: 500, fill: '#444' }); }
       s += `<rect x="${X(z.n * z.a) - 24}" y="${Y + 12}" width="48" height="36" rx="6" fill="#fff" stroke="${INK}" stroke-width="2.4"/>`;
-      for (let k = 0; k < z.n; k++) { const a = X(k * z.a), b = X((k + 1) * z.a), mx = (a + b) / 2, h = Math.min(34, (b - a) * .5); s += `<path d="M${a} ${Y - 5}Q${mx} ${Y - 5 - h * 2} ${b} ${Y - 5}" fill="none" stroke="${col}" stroke-width="3"/>`; } });
-    return svg(W, 280, s);
+      for (let k = 0; k < z.n; k++) { const a = X(k * z.a), b = X((k + 1) * z.a), mx = (a + b) / 2, h = Math.min(34, (b - a) * .5); s += `<path d="M${a} ${Y - 5}Q${mx} ${Y - 5 - h * 2} ${b} ${Y - 5}" fill="none" stroke="${col}" stroke-width="3"/>` + txt(mx, Y - 15 - h, '+' + z.a, { size: z.n > 8 ? 14 : 17, w: 600, fill: '#5F6B7A' }); } });
+    return svg(W, 294, s);
   }
   // pairs: a red counters (the first things) each with a row of b blue counters (the second things); stage 0 red only, 1 red and
-  // the b blue set aside, 2 a row of blue for each red, 3 with the running count (the last in a box)
+  // the b blue set aside (level with the first red), 2 a row of blue for each red, 3 with the running count (the last in a box),
+  // 4 the running count of the ways under each blue column (a, 2a, ...; the last, given, in red)
   function egPairs(a, b, stage, n1, n2) {
-    const sp = 40, r = 14, x0 = 50, y0 = (stage === 1 ? 90 : 40) + (n1 ? 30 : 0), W = x0 + 80 + Math.max(b, 3) * sp + 120, H = y0 + a * 50 + 10;
+    const sp = 40, r = 14, x0 = 50, y0 = 40 + (n1 || n2 ? 30 : 0), bx = stage === 1 ? x0 + 110 : x0 + 72;
+    let n2x = bx + (b - 1) * sp / 2; if (n1 && n2) n2x = Math.max(n2x, x0 + 5.5 * (String(n1).length + String(n2).length) + 16);
+    const W = Math.max(bx + Math.max(b, 3) * sp + 120, n2x + 6 * String(n2 || '').length + 20), H = y0 + a * 50 + 10 + (stage === 4 ? 34 : 0);
     let s = '';
     for (let i = 0; i < a; i++) { const y = y0 + i * 50; s += DOT(x0, y, r + 2, RED);
       if (stage >= 2) { s += `<line x1="${x0 + r + 4}" x2="${x0 + 52}" y1="${y}" y2="${y}" stroke="${MUTE}" stroke-width="2.5"/>`; for (let k = 0; k < b; k++) s += DOT(x0 + 72 + k * sp, y, r, BLUE); }
       if (stage === 3) { const xl = x0 + 72 + b * sp + 30; s += i === a - 1 ? `<rect x="${xl - 26}" y="${y - 19}" width="52" height="38" rx="6" fill="#fff" stroke="${INK}" stroke-width="2.6"/>` : txt(xl, y + 1, (i + 1) * b, { size: 22, w: 600, fill: '#5F6B7A' }); } }
-    if (stage === 1) for (let k = 0; k < b; k++) s += DOT(x0 + 92 + k * sp, 34 + (n1 ? 30 : 0), r, BLUE);
+    if (stage === 4) for (let k = 0; k < b; k++) s += txt(x0 + 72 + k * sp, y0 + a * 50 + 14, (k + 1) * a, { size: 20, w: k === b - 1 ? 700 : 600, fill: k === b - 1 ? RED : '#5F6B7A' });
+    if (stage === 1) for (let k = 0; k < b; k++) s += DOT(bx + k * sp, y0, r, BLUE);
     if (n1) s += txt(x0, 18, n1, { size: 20, w: 600, fill: RED });
-    if (n2 && stage >= 1) s += txt(stage === 1 ? x0 + 92 + (b - 1) * sp / 2 : x0 + 72 + (b - 1) * sp / 2, stage === 1 ? 26 : 18, n2, { size: 20, w: 600, fill: BLUE, anchor: 'middle' });
+    if (n2 && stage >= 1) s += txt(n2x, 18, n2, { size: 20, w: 600, fill: BLUE, anchor: 'middle' });
     return svg(W, Math.max(H, 120), s);
   }
   // the table of every pair: a rows (red, the first things) by b columns (blue); o.dots: a dot in each box; o.counts: running count at the right (the last in a box)
   function egTable(a, b, o) {
-    o = o || {}; const c = 56, x0 = 78, y0 = 66 + (o.n2 ? 30 : 0), W = x0 + b * c + (o.counts ? 90 : 20), H = y0 + a * c + 14 + (o.n1 ? 30 : 0);
+    o = o || {}; const c = 56, x0 = 78, y0 = 66 + (o.n1 || o.n2 ? 30 : 0);
+    let n2x = x0 + b * c / 2; if (o.n1 && o.n2) n2x = Math.max(n2x, 8 + 11 * String(o.n1).length + 16 + 5.5 * String(o.n2).length);
+    const W = Math.max(x0 + b * c + (o.counts ? 90 : 20), n2x + 6 * String(o.n2 || '').length + 16), H = y0 + a * c + 14;
     let s = '';
-    if (o.n2) s += txt(x0 + b * c / 2, 18, o.n2, { size: 20, w: 600, fill: BLUE });
-    if (o.n1) s += txt(x0 - 30, y0 + a * c + 30, o.n1, { size: 20, w: 600, fill: RED, anchor: 'start' });
+    if (o.n2) s += txt(n2x, 18, o.n2, { size: 20, w: 600, fill: BLUE });
+    if (o.n1) s += txt(8, 18, o.n1, { size: 20, w: 600, fill: RED, anchor: 'start' });
     for (let k = 0; k < b; k++) s += DOT(x0 + k * c + c / 2, y0 - 28, 15, BLUE) + txt(x0 + k * c + c / 2, y0 - 27, k + 1, { size: 15, fill: '#fff' });
     for (let i = 0; i < a; i++) { const y = y0 + i * c; s += DOT(x0 - 30, y + c / 2, 15, RED) + txt(x0 - 30, y + c / 2 + 1, i + 1, { size: 15, fill: '#fff' });
       for (let k = 0; k < b; k++) { s += `<rect x="${x0 + k * c}" y="${y}" width="${c}" height="${c}" fill="#fff" stroke="${INK}" stroke-width="2"/>`;
-        if (o.dots) s += DOT(x0 + k * c + c / 2 - 9, y + c / 2, 8, RED) + DOT(x0 + k * c + c / 2 + 9, y + c / 2, 8, BLUE); }
+        if (o.dots) s += `<circle cx="${x0 + k * c + c / 2}" cy="${y + c / 2}" r="10" fill="#3A3F47"/>`; }
       if (o.counts) { const xl = x0 + b * c + 44; s += i === a - 1 ? `<rect x="${xl - 26}" y="${y + c / 2 - 19}" width="52" height="38" rx="6" fill="#fff" stroke="${INK}" stroke-width="2.6"/>` : txt(xl, y + c / 2 + 1, (i + 1) * b, { size: 22, w: 600, fill: '#5F6B7A' }); } }
+    return svg(W, H, s);
+  }
+  // ten rods (towers of 10 cubes) side by side; o.labels[i]: a number or 'box' under rod i; o.hi: all rods outlined in gold
+  function egRods(n, o) {
+    o = o || {}; const gx = 64, x0 = 40, rh = 200, cw = 34, W = Math.max(200, x0 * 2 + n * gx), H = 20 + rh + (o.labels ? 62 : 14);
+    let s = '';
+    for (let i = 0; i < n; i++) { const x = x0 + i * gx + (gx - cw) / 2, cx = x + cw / 2;
+      for (let k = 0; k < 10; k++) s += `<rect x="${x}" y="${12 + k * rh / 10}" width="${cw}" height="${rh / 10}" fill="${RED}" stroke="${INK}" stroke-width="1.6"/>`;
+      if (o.hi) s += `<rect x="${x - 4}" y="8" width="${cw + 8}" height="${rh + 8}" rx="4" fill="none" stroke="${GOLD}" stroke-width="4"/>`;
+      if (o.labels && o.labels[i] != null) s += o.labels[i] === 'box' ? `<rect x="${cx - 28}" y="${rh + 24}" width="56" height="40" rx="6" fill="#fff" stroke="${INK}" stroke-width="2.6"/>` : txt(cx, rh + 44, o.labels[i], { size: 22, w: 600, fill: '#5F6B7A' }); }
     return svg(W, H, s);
   }
   const egSing = w => { w = String(w); if (/^shorts$/.test(w)) return 'pair of shorts'; if (/ves$/.test(w)) return w.replace(/ves$/, 'f'); if (/(ch|sh|x|ss)es$/.test(w)) return w.replace(/es$/, ''); if (/ies$/.test(w)) return w.replace(/ies$/, 'y'); return w.replace(/s$/, ''); };
   T.push({ id: 'equal-groups', match(t, ctx) {
     ctx = ctx || {}; const mode = ctx.mode, quick = mode === 'quick';
     const lid = String((window.LESSON || {}).id || '').toLowerCase().replace(/_/g, '-');
-    if (/share|divid|grouping|sharing|half|halv|quarter|third|fraction|money|dollars|coin|angle|degree|doubl|perimeter|hours|(?:^|-)time(?:-|$)|odd-and-even|count-objects|tens|count-in-10s|ratio/.test(lid.replace(/^(pk|k|g\d)-/, '')) && !/equal-and-unequal-parts/.test(lid)) return null;
-    if (/\bdh\b|dirhams?|riyals?|\bQR\b|°|\bkg\b|\bcm\b|\bm\b|hours?\b|\bshare|shared|\bdouble|odd|even|half|fourth|third|÷|\d\/\d|\d\.\d|Circle all the additions|\barray\b/i.test(t)) return null;
+    const bareSum = quick && /^(?:Add\s*)?(\d+)(?:\s*\+\s*\1)+\s*(?:=\s*(?:×\s*\d+)?|is lots of \d+\.?)\s*$/.test(t) && !/money|dollars|coin|riyal|dirham|angle|degree|hours|time|clock/.test(lid);   // a bare repeated addition: fine in most lessons (not money, angle or time ones)
+    const eqList = /^Are the groups equal\?\s*\d+(?:,\s*\d+)*\s+and\s+\d+\.?\s*$/.test(t);   // "Are the groups equal? 3, 3 and 2": the groups are in the words
+    if (/share|divid|grouping|sharing|half|halv|quarter|third|fraction|money|dollars|coin|(?:^|-)angles?(?:-|$)|degree|doubl|perimeter|hours|(?:^|-)time(?:-|$)|odd-and-even|count-objects|tens|count-in-10s|ratio/.test(lid.replace(/^(pk|k|g\d)-/, '')) && !/equal-and-unequal-parts/.test(lid) && !bareSum && !eqList) return null;
+    const shareEq = /Are the groups equal/i.test(t) && !/How many (?:on|in) each|each get/i.test(t);   // "Sara and Omar share 6 dates. Are the groups equal?": the sharing is done, only equal or not is asked
+    if (/\bshare|shared/i.test(t) && !shareEq) return null;
+    if (/\bdh\b|dirhams?|riyals?|\bQR\b|°|\bkg\b|\bcm\b|\bm\b|hours?\b|\bdouble|odd|even|half|fourth|third|÷|\d\/\d|\d\.\d|Circle all the additions|\barray\b/i.test(t)) return null;
     const out = (kind, make, see) => ({ type: 'equal-groups', kind, make: quick ? [] : make, see });
     const say = /([A-Z][a-z]+) says,?:? “([^”]*)”/.exec(t), name = say ? say[1] : '';
     const tf = /True\s*False|Yes\s*No|correct\?|right\?/i.test(t) && !!say;
@@ -11625,22 +11647,23 @@
       if (tot && uniq.length === 1 && askN) {   // missing number: 3 hats, 12 ways: how many scarves?
         const a = uniq[0].n, T0 = +tot[1], p1 = uniq[0].w, s1 = egSing(p1), p2 = askN[1].toLowerCase(), s2 = egSing(p2);
         if (!a || T0 % a || T0 / a > 10 || a > 10) return null;
-        const b = T0 / a;
-        return out('ways-missing', [
-          { text: `Make ${a} red counters, one for each ${s1}.`, pic: () => egPairs(a, 1, 0, p1, p2) },
-          { text: `Give each red counter 1 blue counter for a ${s2}. That makes ${a} ways.`, pic: () => egPairs(a, 1, 2, p1, p2) },
-          { text: `Give each red counter 1 more blue counter. Count the ways in ${a}s.`, pic: () => egPairs(a, Math.min(2, b), 2, p1, p2) },
-          { text: `Stop at ${T0} ways. Count the blue counters in 1 row.` }],
+        const b = T0 / a, unit = /combinations/i.test(tq) ? 'combinations' : 'ways';
+        const m1 = { text: `Put out ${a} red counters, one for each ${s1}.` }; if (a < 6) m1.pic = () => egPairs(a, 1, 0, p1, p2);
+        const m3 = { text: `Give each red counter 1 more blue counter. Count the ${unit} in ${a}s.` }; if (b > 2) m3.pic = () => egPairs(a, 2, 2, p1, p2);
+        return out('ways-missing', [m1,
+          { text: `Give each red counter 1 blue counter for a ${s2}. That makes ${a} ${unit}.`, pic: () => egPairs(a, 1, 2, p1, p2) },
+          m3,
+          { text: `Stop at ${T0} ${unit}. Count the blue counters in 1 row.`, pic: () => egPairs(a, b, 4, p1, p2) }],
           [{ text: `Count up in ${a}s to ${T0} on a number line.`, pic: () => egJumps(b, a, { end: 'show', labels: true }) },
            { text: `Count the jumps. Each jump is 1 more ${s2}.`, pic: () => egJumps(b, a, { end: 'show', labels: true, hi: true }) }]);
       }
       if (uniq.length !== 2 || tot) return null;
       const [A, B] = uniq, a = A.n, b = B.n, s1 = egSing(A.w), s2 = egSing(B.w), p1 = A.w, p2 = B.w;
       if (a < 1 || b < 1 || a > 8 || b > 8) return null;
-      const wm = /\b(outfits|meals|combinations|choices|sandwiches|ice creams|pizzas)\b/i.exec(tq) || /\b(outfits|meals|combinations|choices)\b/i.exec(t), what = wm ? egSing(wm[1].toLowerCase()) : 'way';
+      const wm = /How many (outfits|meals|combinations|choices|sandwiches|ice creams|pizzas)\b/i.exec(tq) || /\b(outfits|meals|combinations|choices)\b/i.exec(tq) || /\b(outfits|meals|combinations|choices)\b/i.exec(t), what = wm && ![p1, p2].includes(wm[1].toLowerCase()) ? egSing(wm[1].toLowerCase()) : 'way';
       const claim = say && /(\d+)\s*(?:outfits|ways|choices|combinations)/.exec(say[2]);
-      const mk = [{ text: `Make ${a} red counters, one for each ${s1}.`, pic: () => egPairs(a, b, 0, p1, p2) },
-        { text: `Make ${b} blue counters, one for each ${s2}.`, pic: () => egPairs(a, b, 1, p1, p2) },
+      const mk = [{ text: `Put out ${a} red counters, one for each ${s1}.`, pic: () => egPairs(a, b, 0, p1, p2) },
+        { text: `Put out ${b} blue counters, one for each ${s2}.`, pic: () => egPairs(a, b, 1, p1, p2) },
         { text: `Give each red counter a row of ${b} blue counters. Each red and blue pair is 1 ${what}.`, pic: () => egPairs(a, b, 2, p1, p2) },
         { text: `Count the pairs in ${b}s, row by row.`, pic: () => egPairs(a, b, 3, p1, p2) }];
       const sp = [{ text: `Draw a table. Put the ${p1} down the side and the ${p2} across the top.`, pic: () => egTable(a, b, { n1: p1, n2: p2 }) },
@@ -11660,8 +11683,8 @@
       if (S1.some(z => z.a > 12 || z.n > 10)) return null;
       if (S1.length === 2 && S1[0].a * S1[0].n === S1[1].a * S1[1].n && S1[0].a !== S1[1].a) {   // 5 + 5 = 2 + 2 + 2 + 2 + 2: both make the same?
         const [p, q] = S1, P = `${p.a} + `.repeat(p.n - 1) + p.a, Q = `${q.a} + `.repeat(q.n - 1) + q.a;
-        return out('rep-two', [{ text: `Make ${P}: ${egS(p.n, 'plate')} with ${p.a} counters on each.`, pic: () => egPlates(Array(p.n).fill(p.a)) },
-          { text: `Make ${Q}: ${egS(q.n, 'plate')} with ${q.a} counters on each.`, pic: () => egPlates(Array(q.n).fill(q.a), { cols: Array(q.n).fill(BLUE) }) },
+        const two = (z, Z, c) => z.a === 10 ? { text: `Make ${Z}: ${egS(z.n, 'ten rod')}.`, pic: () => egRods(z.n) } : { text: `Make ${Z}: ${egS(z.n, 'plate')} with ${z.a} counters on each.`, pic: () => egPlates(Array(z.n).fill(z.a), c ? { cols: Array(z.n).fill(BLUE) } : undefined) };
+        return out('rep-two', [two(p, P, false), two(q, Q, true),
           { text: 'Count all the counters in each set. Are they the same?' }],
           [{ text: `Draw both on number lines from 0: ${egS(p.n, 'jump')} of ${p.a}, then ${egS(q.n, 'jump')} of ${q.a}.`, pic: () => egJumps2(p, q) },
            { text: 'Write where each one lands. Do they land on the same number?' }]);
@@ -11672,21 +11695,36 @@
       if (/\d\s*×\s*$/.test(t)) return null;   // 4 + 4 + 4 = 3 × ☐: the size is asked, not the groups
       const timesAsk = /×/.test(t) && !/\d\s*×\s*\d/.test(t) && !/×\s*\d+\s*=\s*\d/.test(t.replace(/×\s*\d+\s*=\s*$/, ''));
       const groupsAsk = /(?:^|[^\d\s]\s*)(?:equal )?groups of\b|is lots of/i.test(t) && !/\d+ (?:equal )?groups of \d/.test(t.replace(/groups of \d+(?= \d+ \+)/, ''));
-      const totalAsk = z.eq && z.tot == null;
+      const totalAsk = z.eq && z.tot == null && !/^\s*×\s*\d*\s*$/.test(after);   // "5 + 5 + 5 = ×": the × is asked, not the total
       if (!timesAsk && !groupsAsk && !totalAsk && !tf) return null;
-      if (/×\s*\d/.test(t) && !/×\s*\d+\s*=?\s*$/.test(t) && !/× \d+ =\s*$/.test(t) && timesAsk) { /* "× 4 =": the size is given */ }
-      const findN = timesAsk || groupsAsk, ones = n === 1 ? '' : 's';
+      const findN = timesAsk || groupsAsk, ones = n === 1 ? '' : 's', K = /^K$/i.test(String(ctx.grade || ''));
       const word = /cubes?/.test(t) && /tower|rod/.test(t) ? 'cubes' : 'counters';
-      const Pf = Array(n).fill(a), each = a === 1 ? 'counter' : word;
-      const mk = [{ text: findN ? `Put out a plate for each ${a} in the addition. Put ${a} ${each} on each plate.` : `Put out ${n} plate${ones}. Put ${a} ${each} on each plate.`, pic: () => egPlates(Pf) }];
-      if (findN) mk.push({ text: 'Count the plates. That is the number of groups.', pic: () => egPlates(Pf, { hi: 'all' }) });
-      if (totalAsk) mk.push({ text: `Count in ${a}s, one plate at a time.`, pic: () => egPlates(Pf, { labels: Pf.map((_, i) => i === n - 1 ? 'box' : (i + 1) * a) }) });
-      const sp = /\bDraw a picture|\bDraw (?:them|the groups)/i.test(t) ? [{ text: findN ? `Draw a ring for each ${a} in the addition. Draw ${a} dot${a === 1 ? '' : 's'} in each ring.` : `Draw ${n} ring${ones}. Draw ${a} dot${a === 1 ? '' : 's'} in each ring.`, pic: () => egPlates(Pf, { sketch: true }) }] : [];
-      sp.push({ text: findN ? `Draw a number line. Draw a jump of ${a} for each ${a} in the addition.` : `Draw a number line from 0. Draw ${n} jump${ones} of ${a}.`, pic: () => egJumps(n, a, { end: totalAsk ? 'box' : z.tot != null ? 'show' : 'box', labels: true, size: true }) });
-      if (findN) sp.push({ text: timesAsk ? 'Count the jumps. The number of jumps comes first in the ×.' : 'Count the jumps. That is the number of groups.', pic: () => egJumps(n, a, { end: z.tot != null ? 'show' : 'box', labels: true, hi: true }) });
-      else if (totalAsk) sp.push({ text: 'Write the number where the last jump lands.' });
+      const Pf = Array(n).fill(a), each = a === 1 ? 'counter' : word, dots = `${a} dot${a === 1 ? '' : 's'}`, rod = a === 10;
+      const runL = Pf.map((_, i) => i === n - 1 ? 'box' : (i + 1) * a);
+      const mk = rod ? [{ text: findN ? 'Put out a ten rod for each 10 in the addition.' : `Put out ${n} ten rod${ones}.`, pic: () => egRods(n) }]
+        : [{ text: findN ? `Put out a plate for each ${a} in the addition.` : `Put out ${n} plate${ones}.`, pic: () => egPlates(Pf.map(() => 0)) },
+          { text: `Put ${a} ${each} on each plate.`, pic: () => egPlates(Pf) }];
+      if (findN) mk.push(rod ? { text: 'Count the rods. That is the number of groups.', pic: () => egRods(n, { hi: true }) } : { text: 'Count the plates. That is the number of groups.', pic: () => egPlates(Pf, { hi: 'all' }) });
+      if (totalAsk) mk.push(rod ? { text: 'Count in 10s, one rod at a time.', pic: () => egRods(n, { labels: runL }) } : { text: `Count in ${a}s, one plate at a time.`, pic: () => egPlates(Pf, { labels: runL }) });
+      const rings = [{ text: findN ? `Draw a ring for each ${a} in the addition.` : `Draw ${n} ring${ones}.`, pic: () => egPlates(Pf.map(() => 0), { sketch: true }) },
+        { text: `Draw ${dots} in each ring.`, pic: () => egPlates(Pf, { sketch: true }) }];
+      let sp;
+      if (K && rod) {   // K tens: draw the rods, count in 10s under them
+        sp = [{ text: findN ? 'Draw a ten rod for each 10 in the addition.' : `Draw ${n} ten rod${ones}.`, pic: () => egRods(n) }];
+        if (findN) sp.push({ text: 'Count the rods. That is the number of groups.', pic: () => egRods(n, { hi: true }) });
+        if (totalAsk) sp.push({ text: 'Count in 10s. Write the number under each rod.', pic: () => egRods(n, { labels: runL }) });
+      } else if (K) {   // the K cards draw circles of dots with the running count under them
+        sp = rings.slice();
+        if (findN) sp.push({ text: 'Count the rings. That is the number of groups.', pic: () => egPlates(Pf, { sketch: true, hi: 'all' }) });
+        if (totalAsk) sp.push({ text: `Count in ${a}s. Write the number under each ring.`, pic: () => egPlates(Pf, { sketch: true, labels: runL }) });
+      } else {
+        sp = /\bDraw a picture|\bDraw (?:them|the groups)/i.test(t) ? rings.slice() : [];
+        sp.push({ text: findN ? `Draw a number line. Draw a jump of ${a} for each ${a} in the addition.` : `Draw a number line from 0. Draw ${n} jump${ones} of ${a}.`, pic: () => egJumps(n, a, { end: totalAsk ? 'box' : z.tot != null ? 'show' : 'box', labels: true, size: true }) });
+        if (findN) sp.push({ text: timesAsk ? 'Count the jumps. The number of jumps comes first in the ×.' : 'Count the jumps. That is the number of groups.', pic: () => egJumps(n, a, { end: z.tot != null ? 'show' : 'box', labels: true, hi: true }) });
+        if (totalAsk) sp.push({ text: 'Write the number where the last jump lands.' });
+      }
       if (tf) { const c = `Is it what ${name} says?`; mk.push({ text: c }); sp.push({ text: c }); }
-      if (quick) return out('rep', [], [{ text: findN ? `Draw a jump of ${a} for each ${a}. Count the jumps.` : `Draw ${n} jump${ones} of ${a} from 0. Write where you land.`, pic: () => egJumps(n, a, { end: z.tot != null ? 'show' : 'box', labels: true, size: true }) }]);
+      if (quick) return out('rep', [], [{ text: findN ? `Draw a jump of ${a} for each ${a}. Count the jumps.${totalAsk ? ' Write where you land.' : ''}` : `Draw ${n} jump${ones} of ${a} from 0. Write where you land.`, pic: () => egJumps(n, a, { end: z.tot != null ? 'show' : 'box', labels: true, size: true }) }]);
       return out('rep', mk, sp);
     }
     if (sums.length) return null;
@@ -11710,20 +11748,32 @@
     }
     if (g) {
       if (/Draw more|more counters|and \d+ more/i.test(t)) return null;
-      if (/\d+\s*×\s*\d/.test(t) || /Ring|Circle groups|Share|Put the \d+|Move/i.test(t)) return null;
+      const xm = /(\d+)\s*×\s*(\d+)/.exec(t);   // a × fact is fine only when it is the same groups (4 plates, 0 on each: 4 × 0 =)
+      if ((xm && !(+xm[1] === g.n && +xm[2] === g.a && !/(\d+)\s*×\s*(\d+)[^]*×/.test(t))) || /Ring|Circle groups|Share|Put the \d+|Move/i.test(t)) return null;
       const { n, a } = g; if (n < 1 || n > 10 || a > 12) return null;
       const draw = /\bDraw\b|\bMake \d+ equal groups/i.test(t), totalAsk = /altogether|in all|how many|Find how many|=\s*$|=\s*[A-Za-z]/i.test(t) || /×\s*=/.test(t);
       const pickPic = /Circle the picture|Circle all the pictures|Match/i.test(t);
       if (tf) return null;
       if (!draw && !totalAsk && !pickPic) return null;
-      const Pf = Array(n).fill(a), cnt = a === 1 ? 'counter' : 'counters';
-      const mk = [{ text: a === 0 ? `Put out ${egS(n, 'plate')}. Put 0 counters on each plate.` : `Put out ${egS(n, 'plate')}. Put ${a} ${cnt} on each plate.`, pic: () => egPlates(Pf) }];
+      const K = /^K$/i.test(String(ctx.grade || '')), rod = a === 10 && !pickPic;
+      const Pf = Array(n).fill(a), cnt = a === 1 ? 'counter' : 'counters', dots = `${a} dot${a === 1 ? '' : 's'}`, runL = Pf.map((_, i) => i === n - 1 ? 'box' : (i + 1) * a);
+      const mk = rod ? [{ text: `Put out ${egS(n, 'ten rod')}.`, pic: () => egRods(n) }]
+        : [{ text: `Put out ${egS(n, 'plate')}.`, pic: () => egPlates(Pf.map(() => 0)) }, { text: `Put ${a} ${cnt} on each plate.`, pic: () => egPlates(Pf) }];
+      const rings = [{ text: `Draw ${egS(n, 'ring')}.`, pic: () => egPlates(Pf.map(() => 0), { sketch: true }) }, { text: a === 0 ? 'Draw no dots in them.' : `Draw ${dots} in each ring.`, pic: () => egPlates(Pf, { sketch: true }) }];
       const sp = [];
-      if (pickPic) { sp.push({ text: `Look at each picture. Find ${egS(n, 'group')} with ${a} in each group.`, pic: () => egPlates(Pf, { sketch: true }) }); return out('groups-pick', mk, sp); }
-      if (a === 0) { mk.push({ text: 'Count the counters on all the plates.' }); sp.push({ text: `Draw ${egS(n, 'ring')}. Draw no dots in them.`, pic: () => egPlates(Pf, { sketch: true }) }, { text: 'Count the dots in all the rings.' }); return out('groups', mk, sp); }
-      if (draw) sp.push({ text: `Draw ${egS(n, 'ring')}. Draw ${a} dot${a === 1 ? '' : 's'} in each ring.`, pic: () => egPlates(Pf, { sketch: true }) });
-      if (totalAsk) { mk.push({ text: `Count in ${a}s, one plate at a time.`, pic: () => egPlates(Pf, { labels: Pf.map((_, i) => i === n - 1 ? 'box' : (i + 1) * a) }) });
-        sp.push({ text: `Draw a number line from 0. Draw ${egS(n, 'jump')} of ${a}.`, pic: () => egJumps(n, a, { end: 'box', labels: true, size: true }) }, { text: 'Write the number where the last jump lands.' }); }
+      if (pickPic) {
+        const all = /Circle all/i.test(t) ? 'every picture' : 'the picture';
+        mk.push({ text: 'Count the plates: that is the number of groups. Count 1 plate: that is the number in each group.', pic: () => egPlates(Pf, { hi: 0 }) });
+        sp.push({ text: 'Under each picture, write how many groups and how many in each group.' }, { text: `Find ${all} with ${egS(n, 'group')} and ${a} in each group.`, pic: () => egPlates(Pf, { sketch: true }) });
+        return out('groups-pick', mk, sp);
+      }
+      if (a === 0) { mk.push({ text: 'Count the counters on all the plates.' }); sp.push(...rings, { text: 'Count the dots in all the rings.' }); return out('groups', mk, sp); }
+      if (K && rod && totalAsk) { sp.push({ text: `Draw ${egS(n, 'ten rod')}.`, pic: () => egRods(n) }, { text: 'Count in 10s. Write the number under each rod.', pic: () => egRods(n, { labels: runL }) });
+        mk.push({ text: 'Count in 10s, one rod at a time.', pic: () => egRods(n, { labels: runL }) }); return out('groups', mk, sp); }
+      if (draw || (K && totalAsk)) sp.push(...rings);
+      if (totalAsk) { mk.push(rod ? { text: 'Count in 10s, one rod at a time.', pic: () => egRods(n, { labels: runL }) } : { text: `Count in ${a}s, one plate at a time.`, pic: () => egPlates(Pf, { labels: runL }) });
+        if (K) sp.push({ text: `Count in ${a}s. Write the number under each ring.`, pic: () => egPlates(Pf, { sketch: true, labels: runL }) });
+        else sp.push({ text: `Draw a number line from 0. Draw ${egS(n, 'jump')} of ${a}.`, pic: () => egJumps(n, a, { end: 'box', labels: true, size: true }) }, { text: 'Write the number where the last jump lands.' }); }
       return out('groups', mk, sp);
     }
 
@@ -11742,42 +11792,49 @@
     }
 
     /* ---- groups in the card's picture: plates, rings, bags, dice (only in lessons on equal groups and the early times tables) */
-    if (!/recognise-equal-groups|add-equal-groups|make-equal-groups$|introduce-the-multiplication-symbol|multiplication-sentences|multiplication-equal-groups|equal-and-unequal-parts|k-equal-parts|the-(?:2|3|4|5|10)-times-table$|multiply-by-[34]$|multiples-of-2$|multiply-by-1-and-0/.test(lid)) return null;
+    if (!/recognise-equal-groups|add-equal-groups|make-equal-groups$|introduce-the-multiplication-symbol|multiplication-sentences|multiplication-equal-groups|equal-and-unequal-parts|k-equal-parts|the-(?:2|3|4|5|10)-times-table$|multiply-by-[34]$|multiples-of-2$|multiply-by-1-and-0/.test(lid) && !eqList) return null;
     if (/\d\s*×\s*\d/.test(t)) return null;
-    const R = egRead(ctx.el);
+    const wl = /^(?:Are the groups equal\?\s*|.*?\bAre )(\d+(?:,\s*\d+)*\s+and\s+\d+)(?:\.?\s*$| equal groups\?)/.exec(t);   // the groups in the words: 2, 2, 2 and 3
+    const R = wl ? { groups: wl[1].split(/,\s*|\s+and\s+/).map(Number), words: true } : egRead(ctx.el);
     const groupsAsk = /equal groups of|groups of\s*(?:$|[.=]|\d+ =|altogether|in all)|groups (?:in each|of \d+ =)|Count the groups|How many groups of \d+\?|Describe the|Count the (?:shoes|eggs|groups of)|boxes in each box/i.test(t) && !/\d+ (?:equal )?groups of \d+\s*(?:$|\.|[A-Z])/.test(t);
     const timesW = /×\s*=\s*(?:\d+\s*)?(?:$|\+)|× \d+ =\s*$/.test(t);
     const addW = /(?:^|[^\d\s]\s*)\+(?:\s*\+)*\s*=/.test(t);   // + + = : write the addition
-    const eqAsk = /Are the groups equal|Are they equal|Are the \d+ groups equal|Equal\s*Unequal|equal or unequal|equal or not equal|equalnot equal|equal\s+not equal|Do the plates have the same|Which group is not|is not (?:equal|the same)|not equal to the others/i.test(t);
+    const eqAsk = !!wl || /Are the groups equal|Are they equal|Are the \d+ groups equal|Equal\s*Unequal|equal or unequal|equal or not equal|equalnot equal|equal\s+not equal|Do the plates have the same|Which group is not|is not (?:equal|the same)|not equal to the others/i.test(t);
     const fixAsk = /Draw 1 more counter to make the groups equal|Draw the missing group/i.test(t);
     const pickAll = /Circle all the (?:pictures|sets) (?:with|of) equal groups/i.test(t);
     const matchAsk = /Circle the addition that matches/i.test(t);
-    if (!R || /\bA:.*\bB:|\bA has\b.*\bB has\b|Ring|Move|Share|Put the \d+|Circle the letter|Which group is not/i.test(t)) return null;
+    if (!R || /\bA:.*\bB:|\bA has\b.*\bB has\b|Ring|Move|Put the \d+|Circle the letter|Which group is not/i.test(t) || (/Share/i.test(t) && !(shareEq && eqAsk))) return null;
     const G = R.groups, n = G.length, eq = G.every(c => c === G[0]), mx = Math.max(...G);
     if (n < 2 || mx < 1) return null;
     const lookDiff = /look different|spread out|joined/i.test(t);
-    const cardMk = [{ text: 'Put out a plate for each group on the card.', pic: () => egPlates(G.map(() => 0)) },
+    const gl = R.words ? G.slice(0, -1).join(', ') + ' and ' + G[n - 1] : '';
+    const cardMk = R.words ? [{ text: `Put out ${egS(n, 'plate')}.`, pic: () => egPlates(G.map(() => 0)) }, { text: `Put ${gl} counters on the plates.`, pic: () => egPlates(G) }]
+      : [{ text: 'Put out a plate for each group on the card.', pic: () => egPlates(G.map(() => 0)) },
       { text: 'Put the same counters on each plate as the card.', pic: () => egPlates(G) }];
-    const ringSee = { text: 'Draw a ring for each group. Draw its dots inside.', pic: () => egPlates(G, { sketch: true }) };
+    const ringSee = R.words ? { text: `Draw ${egS(n, 'ring')}. Draw ${gl} dots in them.`, pic: () => egPlates(G, { sketch: true }) } : { text: 'Draw a ring for each group. Draw its dots inside.', pic: () => egPlates(G, { sketch: true }) };
     const chk = name ? [{ text: `Is it what ${name} says?` }] : [];
     if (eqAsk || (tf && /equal|same|Each plate has/i.test(say[2]) && !/\d+ equal groups of \d+/.test(say[2]))) {
       const mk = cardMk.slice();
       if (lookDiff || (say && /look different/i.test(say[2]))) mk.push({ text: 'Spread out or close, it does not matter. Only the number on each plate counts.' });
       mk.push({ text: 'Line up the counters of each plate in a row, one row under the other.', pic: () => egRows(G) },
         { text: 'Are all the rows the same length? Equal groups have the same number in each group.', pic: () => egRows(G, { end: true }) });
-      const sp = [ringSee, { text: 'Count the dots in each ring. Write the number under it.', pic: () => egPlates(G, { sketch: true, labels: G.map(() => 'box') }) },
+      const sp = R.words ? [ringSee, { text: 'Do all the rings have the same number of dots?' }] : [ringSee, { text: 'Count the dots in each ring. Write the number under it.', pic: () => egPlates(G, { sketch: true, labels: G.map(() => 'box') }) },
         { text: 'Are all the numbers the same?' }];
+      if (R.words && /One group has/i.test(t)) { mk.push({ text: 'Find the row that is not the same. Count its counters.' }); sp.push({ text: 'Find the ring that is not the same. Write how many dots it has.' }); }
       if (groupsAsk) { mk.push({ text: 'Count the plates. Count the counters on 1 plate.' }); sp.push({ text: 'Write how many rings. Write how many dots in 1 ring.' }); }
       if (say && /\d+ [a-z]+\.?$/.test(say[2].trim())) mk.push({ text: 'Count all the counters.' });
-      if (quick) return out('equal-or-not', [], [{ text: 'Draw a ring for each group with its dots. Write the number under each ring. Are they all the same?', pic: () => egPlates(G, { sketch: true, labels: G.map(() => 'box') }) }]);
+      if (quick) return out('equal-or-not', [], [{ text: R.words ? `Draw ${egS(n, 'ring')} with ${gl} dots. Are they all the same?` : 'Draw a ring for each group with its dots. Write the number under each ring. Are they all the same?', pic: () => egPlates(G, { sketch: true, labels: G.map(() => 'box') }) }]);
       return out('equal-or-not', mk.concat(chk), sp.concat(chk));
     }
     if (fixAsk) {
       if (eq) return null; const full = mx, add = G.map(c => full - c);
       if (add.filter(x => x > 0).length !== 1) return null;
-      return out('make-equal', cardMk.concat([{ text: 'Count the counters on a full plate.' },
-        { text: 'Add counters to the plate with fewer, 1 at a time, until it has the same.', pic: () => egPlates(G.map(() => full), { add }) }]),
-        [{ text: 'Draw the dots that are missing in the group with fewer.', pic: () => egPlates(G.map(() => full), { sketch: true, add }) }, { text: 'Count each ring to check. Every ring has the same number.' }]);
+      const empty = G.some(c => c === 0);
+      const mk = cardMk.concat([{ text: 'Count the counters on a full plate.' },
+        { text: empty ? 'Put the same number on the empty plate, 1 at a time.' : 'Add counters to the plate with fewer, 1 at a time, until it has the same.', pic: () => egPlates(G.map(() => full), { add }) }]);
+      const sp = [{ text: empty ? 'Draw the same dots in the empty ring.' : 'Draw the dots that are missing in the group with fewer.', pic: () => egPlates(G.map(() => full), { sketch: true, add }) }, { text: 'Count each ring to check. Every ring has the same number.' }];
+      if (/groups of/i.test(t)) { mk.push({ text: 'Count the plates. Count the counters on 1 plate.' }); sp.push({ text: 'Write how many rings. Write how many dots in 1 ring.' }); }
+      return out('make-equal', mk, sp);
     }
     if (pickAll) return null;
     if (tf && /\d+ equal groups of \d+/.test(say[2])) {
@@ -11789,10 +11846,10 @@
       [ringSee, { text: 'Find the addition with one number for each ring. Each number is the dots in 1 ring.' }]);
     const gAsk = groupsAsk || timesW || addW || /in each|altogether|in total|in all/i.test(t);
     if (!gAsk) return null;
-    const totalAsk = /altogether|in total|in all|=\s*$|groups of\s*=|×\s*=\s*$|\+\s*=\s*$/i.test(t) && !/altogether\s*\./.test(t.replace(/ altogether\s*$/, ''));
+    const totalAsk = /altogether|in total|in all|=\s*$|groups of\s*=|×\s*=\s*$|\+\s*=\s*$/i.test(t) && !/\d+\s+(?:[a-z]+\s+)?altogether/i.test(t);   // "There are altogether." asks; "12 altogether." tells
     const eachGiven = /Each (?:box|bag|tower|plate) has (\d+)|(\d+) in each group|groups of (\d+)|×\s*(\d+)\s*=/.exec(t), a = eachGiven ? +(eachGiven[1] || eachGiven[2] || eachGiven[3] || eachGiven[4]) : null;
     if (a != null && a !== G[0]) return null;
-    if (quickPic) return out('groups-card', [], [{ text: a != null ? `Draw a ring for each group of ${a} with its dots. Count the rings.` : 'Draw a ring for each group with its dots. Count the rings. Count the dots in 1 ring.', pic: () => egPlates(G, { sketch: true }) }]);
+    if (quickPic) return out('groups-card', [], [{ text: a != null ? `Draw a ring for each group of ${a} with its dots. Count the rings.` : (/\d+ equal groups/.test(t) ? 'Draw a ring for each group with its dots. Count the dots in 1 ring.' : 'Draw a ring for each group with its dots. Count the rings. Count the dots in 1 ring.'), pic: () => egPlates(G, { sketch: true }) }]);
     const mk = cardMk.slice();
     mk.push({ text: 'Count the plates. That is the number of groups.', pic: () => egPlates(G, { hi: 'all' }) });
     if (a == null) mk.push({ text: 'Count the counters on 1 plate. That is how many in each group.', pic: () => egPlates(G, { hi: 0 }) });
