@@ -270,20 +270,19 @@
   "answer": "a = 45°."
  },
  "warm-3": {
-  "goal": "We find: 4,306 − 1,580 = .",
+  "goal": "We find: 4,306 − 1,580 = ?",
   "steps": [
    "Write 4,306 over 1,580, ones under ones.",
    "Ones: 6 − 0 = 6.",
-   "Tens: 0 is less than 8. Exchange 1 hundred: 10 − 8 = 2.",
+   "Tens: there are no tens. Exchange 1 hundred: 10 − 8 = 2.",
    "Hundreds: 2 is less than 5. Exchange 1 thousand: 12 − 5 = 7.",
    "Thousands: 3 − 1 = 2.",
    "So 4,306 − 1,580 = 2,726."
   ],
-  "why": "When a top digit is too small, we exchange 1 from the next place for 10. The number keeps its value.",
+  "why": "When a top digit is too small, we exchange 1 from the next place; the value stays the same.",
   "say": [
-   "Start with the ones.",
-   "Not enough? I exchange.",
-   "Take away in each column.",
+   "Ones under ones.",
+   "No tens? Exchange 1 hundred.",
    "4,306 − 1,580 = 2,726."
   ],
   "answer": "4,306 − 1,580 = 2,726."

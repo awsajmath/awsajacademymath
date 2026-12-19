@@ -249,19 +249,18 @@
   "answer": "QR 3 and 75 dh (total QR 6 and 25 dh)"
  },
  "warm-2": {
-  "goal": "We find: 523 − 248 = .",
+  "goal": "We find: 523 − 248 = ?",
   "steps": [
    "Write 523 over 248, ones under ones.",
-   "Ones: 3 − 8? Exchange 1 ten for 10 ones. 13 − 8 = 5.",
-   "Tens: 1 − 4? Exchange 1 hundred for 10 tens. 11 − 4 = 7.",
+   "Ones: 3 is less than 8. Exchange 1 ten: 13 − 8 = 5.",
+   "Tens: 1 is less than 4. Exchange 1 hundred: 11 − 4 = 7.",
    "Hundreds: 4 − 2 = 2.",
    "So 523 − 248 = 275."
   ],
-  "why": "Exchanging keeps the number the same, so each column has enough to take away.",
+  "why": "When a top digit is too small, we exchange 1 from the next place; the value stays the same.",
   "say": [
    "Ones under ones.",
-   "Not enough? Exchange.",
-   "Top take away bottom.",
+   "Not enough? I exchange 1.",
    "523 − 248 = 275."
   ],
   "answer": "523 − 248 = 275."

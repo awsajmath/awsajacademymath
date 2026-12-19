@@ -153,20 +153,18 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "warm-3": {
-  "goal": "We find: 800 − 375 = .",
+  "goal": "We find: 800 − 375 = ?",
   "steps": [
-   "Write 800 over 375, ones under ones.",
-   "Ones: 0 is less than 5, and there are no tens.",
-   "Exchange 1 hundred for 10 tens, then 1 ten for 10 ones.",
-   "Now 7 hundreds, 9 tens, 10 ones. 10 − 5 = 5.",
-   "Tens: 9 − 7 = 2. Hundreds: 7 − 3 = 4.",
+   "Start at 375. Count on to 800.",
+   "375 + 25 = 400.",
+   "400 + 400 = 800.",
+   "Add the jumps: 25 + 400.",
    "So 800 − 375 = 425."
   ],
-  "why": "There are no tens, so we exchange from the next place first. The number keeps its value.",
+  "why": "The difference is how far it is from 375 to 800.",
   "say": [
-   "No tens? Exchange a hundred first.",
-   "Then exchange 1 ten.",
-   "Take away in each column.",
+   "Count on from 375.",
+   "Jumps of 25, then 400.",
    "800 − 375 = 425."
   ],
   "answer": "800 − 375 = 425."

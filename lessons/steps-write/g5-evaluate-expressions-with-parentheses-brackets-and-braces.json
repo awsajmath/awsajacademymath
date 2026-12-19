@@ -95,20 +95,19 @@
   "answer": "248,615 rounds to 250,000."
  },
  "warm-2": {
-  "goal": "We find: 4,312 − 1,856 = .",
+  "goal": "We find: 4,312 − 1,856 = ?",
   "steps": [
    "Write 4,312 over 1,856, ones under ones.",
    "Ones: 2 is less than 6. Exchange 1 ten: 12 − 6 = 6.",
-   "Tens: 0 is less than 5. Exchange 1 hundred: 10 − 5 = 5.",
+   "Tens: there are no tens. Exchange 1 hundred: 10 − 5 = 5.",
    "Hundreds: 2 is less than 8. Exchange 1 thousand: 12 − 8 = 4.",
    "Thousands: 3 − 1 = 2.",
    "So 4,312 − 1,856 = 2,456."
   ],
-  "why": "When a top digit is too small, we exchange 1 from the next place for 10. The number keeps its value.",
+  "why": "When a top digit is too small, we exchange 1 from the next place; the value stays the same.",
   "say": [
-   "Start with the ones.",
-   "Not enough? I exchange.",
-   "Take away in each column.",
+   "Ones under ones.",
+   "No tens? Exchange 1 hundred.",
    "4,312 − 1,856 = 2,456."
   ],
   "answer": "4,312 − 1,856 = 2,456."

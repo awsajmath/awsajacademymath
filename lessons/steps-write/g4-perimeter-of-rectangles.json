@@ -296,19 +296,18 @@
   "answer": "A right angle is 90 degrees."
  },
  "warm-3": {
-  "goal": "We find: 530 − 147 = .",
+  "goal": "We find: 530 − 147 = ?",
   "steps": [
    "Write 530 over 147, ones under ones.",
-   "Ones: 0 is less than 7. Exchange 1 ten for 10 ones.",
-   "Ones: 10 − 7 = 3.",
-   "Tens: 2 is less than 4. Exchange 1 hundred for 10 tens.",
-   "Tens: 12 − 4 = 8. Hundreds: 4 − 1 = 3.",
+   "Ones: there are no ones. Exchange 1 ten: 10 − 7 = 3.",
+   "Tens: 2 is less than 4. Exchange 1 hundred: 12 − 4 = 8.",
+   "Hundreds: 4 − 1 = 3.",
    "So 530 − 147 = 383."
   ],
   "why": "When a top digit is too small, we exchange 1 from the next place; the value stays the same.",
   "say": [
    "Ones under ones.",
-   "Not enough? Exchange 1.",
+   "No ones? Exchange 1 ten.",
    "530 − 147 = 383."
   ],
   "answer": "530 − 147 = 383."

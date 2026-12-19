@@ -76,201 +76,194 @@
   "answer": "384 ml (258 + 258 = 516; 900 − 516 = 384)."
  },
  "exit-0": {
-  "goal": "We find: 634 − 275 = .",
+  "goal": "We find: 634 − 275 = ?",
   "steps": [
    "Write 634 over 275, ones under ones.",
-   "Ones: 4 is less than 5. Exchange 1 ten for 10 ones.",
-   "Ones: 14 − 5 = 9.",
-   "Tens: 2 is less than 7. Exchange 1 hundred for 10 tens.",
-   "Tens: 12 − 7 = 5. Hundreds: 5 − 2 = 3.",
+   "Ones: 4 is less than 5. Exchange 1 ten: 14 − 5 = 9.",
+   "Tens: 2 is less than 7. Exchange 1 hundred: 12 − 7 = 5.",
+   "Hundreds: 5 − 2 = 3.",
    "So 634 − 275 = 359."
   ],
   "why": "When a top digit is too small, we exchange 1 from the next place; the value stays the same.",
   "say": [
    "Ones under ones.",
-   "Not enough? Exchange 1.",
+   "Not enough? I exchange 1.",
    "634 − 275 = 359."
   ],
   "answer": "634 − 275 = 359.",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
  },
  "exit-1": {
-  "goal": "We find: 702 − 128 = .",
+  "goal": "We find: 702 − 128 = ?",
   "steps": [
    "Write 702 over 128, ones under ones.",
-   "Ones: 2 is less than 8, and there are no tens.",
-   "Exchange 1 hundred for 10 tens, then 1 ten for 10 ones.",
-   "Now 6 hundreds, 9 tens, 12 ones. Ones: 12 − 8 = 4.",
-   "Tens: 9 − 2 = 7. Hundreds: 6 − 1 = 5.",
+   "Ones: 2 is less than 8. No tens: exchange 1 hundred for 10 tens.",
+   "Then 1 ten for 10 ones: 6 hundreds, 9 tens, 12 ones.",
+   "Ones: 12 − 8 = 4. Tens: 9 − 2 = 7.",
+   "Hundreds: 6 − 1 = 5.",
    "So 702 − 128 = 574."
   ],
   "why": "A 0 has nothing to give, so we exchange from the next place that has some; the value stays the same.",
   "say": [
    "Ones under ones.",
-   "A 0? Exchange from the next place.",
+   "No tens? Exchange 1 hundred first.",
    "702 − 128 = 574."
   ],
   "answer": "702 − 128 = 574.",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
  },
  "ido-0": {
-  "goal": "We find: 435 − 268 = .",
+  "goal": "We find: 435 − 268 = ?",
   "steps": [
    "Write 435 over 268, ones under ones.",
-   "Ones: 5 is less than 8. Exchange 1 ten for 10 ones.",
-   "Ones: 15 − 8 = 7.",
-   "Tens: 2 is less than 6. Exchange 1 hundred for 10 tens.",
-   "Tens: 12 − 6 = 6. Hundreds: 3 − 2 = 1.",
+   "Ones: 5 is less than 8. Exchange 1 ten: 15 − 8 = 7.",
+   "Tens: 2 is less than 6. Exchange 1 hundred: 12 − 6 = 6.",
+   "Hundreds: 3 − 2 = 1.",
    "So 435 − 268 = 167."
   ],
   "why": "When a top digit is too small, we exchange 1 from the next place; the value stays the same.",
   "say": [
    "Ones under ones.",
-   "Not enough? Exchange 1.",
+   "Not enough? I exchange 1.",
    "435 − 268 = 167."
   ],
   "answer": "435 − 268 = 167."
  },
  "ido-1": {
-  "goal": "We find: 402 − 119 = .",
+  "goal": "We find: 402 − 119 = ?",
   "steps": [
    "Write 402 over 119, ones under ones.",
-   "Ones: 2 is less than 9, and there are no tens.",
-   "Exchange 1 hundred for 10 tens, then 1 ten for 10 ones.",
-   "Now 3 hundreds, 9 tens, 12 ones. Ones: 12 − 9 = 3.",
-   "Tens: 9 − 1 = 8. Hundreds: 3 − 1 = 2.",
+   "Ones: 2 is less than 9. No tens: exchange 1 hundred for 10 tens.",
+   "Then 1 ten for 10 ones: 3 hundreds, 9 tens, 12 ones.",
+   "Ones: 12 − 9 = 3. Tens: 9 − 1 = 8.",
+   "Hundreds: 3 − 1 = 2.",
    "So 402 − 119 = 283."
   ],
   "why": "A 0 has nothing to give, so we exchange from the next place that has some; the value stays the same.",
   "say": [
    "Ones under ones.",
-   "A 0? Exchange from the next place.",
+   "No tens? Exchange 1 hundred first.",
    "402 − 119 = 283."
   ],
   "answer": "402 − 119 = 283."
  },
  "ido-2": {
-  "goal": "We find: 500 − 174 = .",
+  "goal": "We find: 500 − 174 = ?",
   "steps": [
    "Write 500 over 174, ones under ones.",
-   "Ones: 0 is less than 4, and there are no tens.",
-   "Exchange 1 hundred for 10 tens, then 1 ten for 10 ones.",
-   "Now 4 hundreds, 9 tens, 10 ones. Ones: 10 − 4 = 6.",
-   "Tens: 9 − 7 = 2. Hundreds: 4 − 1 = 3.",
+   "Ones: there are no ones. No tens: exchange 1 hundred for 10 tens.",
+   "Then 1 ten for 10 ones: 4 hundreds, 9 tens, 10 ones.",
+   "Ones: 10 − 4 = 6. Tens: 9 − 7 = 2.",
+   "Hundreds: 4 − 1 = 3.",
    "So 500 − 174 = 326."
   ],
   "why": "A 0 has nothing to give, so we exchange from the next place that has some; the value stays the same.",
   "say": [
    "Ones under ones.",
-   "A 0? Exchange from the next place.",
+   "No tens? Exchange 1 hundred first.",
    "500 − 174 = 326."
   ],
   "answer": "500 − 174 = 326."
  },
  "wedo-0": {
-  "goal": "We find: 461 − 278 = .",
+  "goal": "We find: 461 − 278 = ?",
   "steps": [
    "Write 461 over 278, ones under ones.",
-   "Ones: 1 is less than 8. Exchange 1 ten for 10 ones.",
-   "Ones: 11 − 8 = 3.",
-   "Tens: 5 is less than 7. Exchange 1 hundred for 10 tens.",
-   "Tens: 15 − 7 = 8. Hundreds: 3 − 2 = 1.",
+   "Ones: 1 is less than 8. Exchange 1 ten: 11 − 8 = 3.",
+   "Tens: 5 is less than 7. Exchange 1 hundred: 15 − 7 = 8.",
+   "Hundreds: 3 − 2 = 1.",
    "So 461 − 278 = 183."
   ],
   "why": "When a top digit is too small, we exchange 1 from the next place; the value stays the same.",
   "say": [
    "Ones under ones.",
-   "Not enough? Exchange 1.",
+   "Not enough? I exchange 1.",
    "461 − 278 = 183."
   ],
   "answer": "461 − 278 = 183."
  },
  "youdo-0": {
-  "goal": "We find: 725 − 436 = .",
+  "goal": "We find: 725 − 436 = ?",
   "steps": [
    "Write 725 over 436, ones under ones.",
-   "Ones: 5 is less than 6. Exchange 1 ten for 10 ones.",
-   "Ones: 15 − 6 = 9.",
-   "Tens: 1 is less than 3. Exchange 1 hundred for 10 tens.",
-   "Tens: 11 − 3 = 8. Hundreds: 6 − 4 = 2.",
+   "Ones: 5 is less than 6. Exchange 1 ten: 15 − 6 = 9.",
+   "Tens: 1 is less than 3. Exchange 1 hundred: 11 − 3 = 8.",
+   "Hundreds: 6 − 4 = 2.",
    "So 725 − 436 = 289."
   ],
   "why": "When a top digit is too small, we exchange 1 from the next place; the value stays the same.",
   "say": [
    "Ones under ones.",
-   "Not enough? Exchange 1.",
+   "Not enough? I exchange 1.",
    "725 − 436 = 289."
   ],
   "answer": "725 − 436 = 289."
  },
  "youdo-1": {
-  "goal": "We find: 712 − 398 = .",
+  "goal": "We find: 712 − 398 = ?",
   "steps": [
    "Write 712 over 398, ones under ones.",
-   "Ones: 2 is less than 8. Exchange 1 ten for 10 ones.",
-   "Ones: 12 − 8 = 4.",
-   "Tens: 0 is less than 9. Exchange 1 hundred for 10 tens.",
-   "Tens: 10 − 9 = 1. Hundreds: 6 − 3 = 3.",
+   "Ones: 2 is less than 8. Exchange 1 ten: 12 − 8 = 4.",
+   "Tens: there are no tens. Exchange 1 hundred: 10 − 9 = 1.",
+   "Hundreds: 6 − 3 = 3.",
    "So 712 − 398 = 314."
   ],
   "why": "When a top digit is too small, we exchange 1 from the next place; the value stays the same.",
   "say": [
    "Ones under ones.",
-   "Not enough? Exchange 1.",
+   "No tens? Exchange 1 hundred.",
    "712 − 398 = 314."
   ],
   "answer": "712 − 398 = 314."
  },
  "youdo-2": {
-  "goal": "We find: 654 − 178 = .",
+  "goal": "We find: 654 − 178 = ?",
   "steps": [
    "Write 654 over 178, ones under ones.",
-   "Ones: 4 is less than 8. Exchange 1 ten for 10 ones.",
-   "Ones: 14 − 8 = 6.",
-   "Tens: 4 is less than 7. Exchange 1 hundred for 10 tens.",
-   "Tens: 14 − 7 = 7. Hundreds: 5 − 1 = 4.",
+   "Ones: 4 is less than 8. Exchange 1 ten: 14 − 8 = 6.",
+   "Tens: 4 is less than 7. Exchange 1 hundred: 14 − 7 = 7.",
+   "Hundreds: 5 − 1 = 4.",
    "So 654 − 178 = 476."
   ],
   "why": "When a top digit is too small, we exchange 1 from the next place; the value stays the same.",
   "say": [
    "Ones under ones.",
-   "Not enough? Exchange 1.",
+   "Not enough? I exchange 1.",
    "654 − 178 = 476."
   ],
   "answer": "654 − 178 = 476."
  },
  "youdo-3": {
-  "goal": "We find: 502 − 263 = .",
+  "goal": "We find: 502 − 263 = ?",
   "steps": [
    "Write 502 over 263, ones under ones.",
-   "Ones: 2 is less than 3, and there are no tens.",
-   "Exchange 1 hundred for 10 tens, then 1 ten for 10 ones.",
-   "Now 4 hundreds, 9 tens, 12 ones. Ones: 12 − 3 = 9.",
-   "Tens: 9 − 6 = 3. Hundreds: 4 − 2 = 2.",
+   "Ones: 2 is less than 3. No tens: exchange 1 hundred for 10 tens.",
+   "Then 1 ten for 10 ones: 4 hundreds, 9 tens, 12 ones.",
+   "Ones: 12 − 3 = 9. Tens: 9 − 6 = 3.",
+   "Hundreds: 4 − 2 = 2.",
    "So 502 − 263 = 239."
   ],
   "why": "A 0 has nothing to give, so we exchange from the next place that has some; the value stays the same.",
   "say": [
    "Ones under ones.",
-   "A 0? Exchange from the next place.",
+   "No tens? Exchange 1 hundred first.",
    "502 − 263 = 239."
   ],
   "answer": "502 − 263 = 239."
  },
  "youdo-4": {
-  "goal": "We find: 910 − 456 = .",
+  "goal": "We find: 910 − 456 = ?",
   "steps": [
    "Write 910 over 456, ones under ones.",
-   "Ones: 0 is less than 6. Exchange 1 ten for 10 ones.",
-   "Ones: 10 − 6 = 4.",
-   "Tens: 0 is less than 5. Exchange 1 hundred for 10 tens.",
-   "Tens: 10 − 5 = 5. Hundreds: 8 − 4 = 4.",
+   "Ones: there are no ones. Exchange 1 ten: 10 − 6 = 4.",
+   "Tens: there are no tens. Exchange 1 hundred: 10 − 5 = 5.",
+   "Hundreds: 8 − 4 = 4.",
    "So 910 − 456 = 454."
   ],
   "why": "When a top digit is too small, we exchange 1 from the next place; the value stays the same.",
   "say": [
    "Ones under ones.",
-   "Not enough? Exchange 1.",
+   "No ones? Exchange 1 ten.",
    "910 − 456 = 454."
   ],
   "answer": "910 − 456 = 454."

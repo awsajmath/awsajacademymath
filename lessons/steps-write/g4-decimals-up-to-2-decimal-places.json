@@ -172,20 +172,19 @@
   "answer": "8 × 7 = 56."
  },
  "warm-3": {
-  "goal": "We find: 406 − 258 = .",
+  "goal": "We find: 406 − 258 = ?",
   "steps": [
    "Write 406 over 258, ones under ones.",
-   "Ones: 6 is less than 8, and there are no tens.",
-   "Exchange 1 hundred for 10 tens, then 1 ten for 10 ones.",
-   "Now 3 hundreds, 9 tens, 16 ones. 16 − 8 = 8.",
-   "Tens: 9 − 5 = 4. Hundreds: 3 − 2 = 1.",
+   "Ones: 6 is less than 8. No tens: exchange 1 hundred for 10 tens.",
+   "Then 1 ten for 10 ones: 3 hundreds, 9 tens, 16 ones.",
+   "Ones: 16 − 8 = 8. Tens: 9 − 5 = 4.",
+   "Hundreds: 3 − 2 = 1.",
    "So 406 − 258 = 148."
   ],
-  "why": "There are no tens, so we exchange from the next place first. The number keeps its value.",
+  "why": "A 0 has nothing to give, so we exchange from the next place that has some; the value stays the same.",
   "say": [
-   "No tens? Exchange a hundred first.",
-   "Then exchange 1 ten.",
-   "Take away in each column.",
+   "Ones under ones.",
+   "No tens? Exchange 1 hundred first.",
    "406 − 258 = 148."
   ],
   "answer": "406 − 258 = 148."

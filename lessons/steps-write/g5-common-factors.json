@@ -376,19 +376,19 @@
   "answer": "7.46 rounds to 7.5."
  },
  "warm-2": {
-  "goal": "We find: 6,000 − 2,450 = .",
+  "goal": "We find: 6,000 − 2,450 = ?",
   "steps": [
-   "Write 6,000 over 2,450, ones under ones. Ones: 0 − 0 = 0.",
-   "Tens: 0 is less than 5. No hundreds: exchange 1 thousand for 10 hundreds.",
+   "Write 6,000 over 2,450, ones under ones.",
+   "Ones: 0 − 0 = 0.",
+   "Tens: there are no tens. No hundreds: exchange 1 thousand for 10 hundreds.",
    "Then 1 hundred for 10 tens: 5 thousands, 9 hundreds, 10 tens.",
-   "Tens: 10 − 5 = 5. Hundreds: 9 − 4 = 5.",
-   "Thousands: 5 − 2 = 3.",
+   "Tens: 10 − 5 = 5. Hundreds: 9 − 4 = 5. Thousands: 5 − 2 = 3.",
    "So 6,000 − 2,450 = 3,550."
   ],
-  "why": "1 thousand is 10 hundreds and 1 hundred is 10 tens, so the number stays the same.",
+  "why": "A 0 has nothing to give, so we exchange from the next place that has some; the value stays the same.",
   "say": [
    "Ones under ones.",
-   "No hundreds: I exchange 1 thousand.",
+   "No hundreds? Exchange 1 thousand first.",
    "6,000 − 2,450 = 3,550."
   ],
   "answer": "6,000 − 2,450 = 3,550."

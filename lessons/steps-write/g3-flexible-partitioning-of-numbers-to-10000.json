@@ -328,20 +328,19 @@
   "answer": "5,000 + 1,400 = 6,400. 6,400 + 29 = 6,429. Esraa is not right: 1,400 is 1 thousand and 4 hundreds, so the total is 6,429."
  },
  "warm-3": {
-  "goal": "We find: 602 − 245 = .",
+  "goal": "We find: 602 − 245 = ?",
   "steps": [
    "Write 602 over 245, ones under ones.",
-   "Ones: 2 is less than 5, and there are no tens.",
-   "Exchange 1 hundred for 10 tens, then 1 ten for 10 ones.",
-   "Now 5 hundreds, 9 tens, 12 ones. 12 − 5 = 7.",
-   "Tens: 9 − 4 = 5. Hundreds: 5 − 2 = 3.",
+   "Ones: 2 is less than 5. No tens: exchange 1 hundred for 10 tens.",
+   "Then 1 ten for 10 ones: 5 hundreds, 9 tens, 12 ones.",
+   "Ones: 12 − 5 = 7. Tens: 9 − 4 = 5.",
+   "Hundreds: 5 − 2 = 3.",
    "So 602 − 245 = 357."
   ],
-  "why": "There are no tens, so we exchange from the next place first. The number keeps its value.",
+  "why": "A 0 has nothing to give, so we exchange from the next place that has some; the value stays the same.",
   "say": [
-   "No tens? Exchange a hundred first.",
-   "Then exchange 1 ten.",
-   "Take away in each column.",
+   "Ones under ones.",
+   "No tens? Exchange 1 hundred first.",
    "602 − 245 = 357."
   ],
   "answer": "602 − 245 = 357."

@@ -339,7 +339,7 @@
   "answer": "Any number from 1.26 to 1.39, for example 1.3."
  },
  "warm-3": {
-  "goal": "We find: 602 − 245 = .",
+  "goal": "We find: 602 − 245 = ?",
   "steps": [
    "Write 602 over 245, ones under ones.",
    "Ones: 2 is less than 5. No tens: exchange 1 hundred for 10 tens.",
@@ -348,10 +348,10 @@
    "Hundreds: 5 − 2 = 3.",
    "So 602 − 245 = 357."
   ],
-  "why": "1 hundred is 10 tens and 1 ten is 10 ones, so the number stays the same.",
+  "why": "A 0 has nothing to give, so we exchange from the next place that has some; the value stays the same.",
   "say": [
    "Ones under ones.",
-   "No tens: I exchange 1 hundred.",
+   "No tens? Exchange 1 hundred first.",
    "602 − 245 = 357."
   ],
   "answer": "602 − 245 = 357."

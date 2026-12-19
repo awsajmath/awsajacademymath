@@ -80,19 +80,19 @@
   "answer": "(4, 5)"
  },
  "warm-3": {
-  "goal": "We find: 605 − 248 = .",
+  "goal": "We find: 605 − 248 = ?",
   "steps": [
-   "Write 605 over 248, ones under ones.",
-   "Ones: 5 is less than 8, and there are no tens.",
-   "Exchange 1 hundred for 10 tens, then 1 ten for 10 ones.",
-   "Now 5 hundreds, 9 tens, 15 ones. Ones: 15 − 8 = 7.",
-   "Tens: 9 − 4 = 5. Hundreds: 5 − 2 = 3.",
+   "Start at 248. Count on to 605.",
+   "248 + 2 = 250.",
+   "250 + 350 = 600.",
+   "600 + 5 = 605.",
+   "Add the jumps: 2 + 350 + 5.",
    "So 605 − 248 = 357."
   ],
-  "why": "A 0 has nothing to give, so we exchange from the next place that has some; the value stays the same.",
+  "why": "The difference is how far it is from 248 to 605.",
   "say": [
-   "Ones under ones.",
-   "A 0? Exchange from the next place.",
+   "Count on from 248.",
+   "Jumps of 2, 350 and 5.",
    "605 − 248 = 357."
   ],
   "answer": "605 − 248 = 357."

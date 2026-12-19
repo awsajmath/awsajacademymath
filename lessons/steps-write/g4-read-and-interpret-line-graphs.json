@@ -14,18 +14,18 @@
   "answer": "72 ÷ 8 = 9."
  },
  "warm-2": {
-  "goal": "We find: 642 − 318 = .",
+  "goal": "We find: 642 − 318 = ?",
   "steps": [
    "Write 642 over 318, ones under ones.",
-   "Ones: 2 − 8? Exchange 1 ten for 10 ones. 12 − 8 = 4.",
-   "Tens: 3 − 1 = 2. Hundreds: 6 − 3 = 3.",
+   "Ones: 2 is less than 8. Exchange 1 ten: 12 − 8 = 4.",
+   "Tens: 3 − 1 = 2.",
+   "Hundreds: 6 − 3 = 3.",
    "So 642 − 318 = 324."
   ],
-  "why": "Exchanging keeps the number the same, so each column has enough to take away.",
+  "why": "1 ten is 10 ones, so the number stays the same.",
   "say": [
    "Ones under ones.",
-   "Not enough? Exchange.",
-   "Top take away bottom.",
+   "Not enough? I exchange 1.",
    "642 − 318 = 324."
   ],
   "answer": "642 − 318 = 324."

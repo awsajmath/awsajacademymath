@@ -31,20 +31,19 @@
   "answer": "4.7 rounds to 5."
  },
  "warm-3": {
-  "goal": "We find: 400 − 135 = .",
+  "goal": "We find: 400 − 135 = ?",
   "steps": [
    "Write 400 over 135, ones under ones.",
-   "Ones: 0 is less than 5, and there are no tens.",
-   "Exchange 1 hundred for 10 tens, then 1 ten for 10 ones.",
-   "Now 3 hundreds, 9 tens, 10 ones. 10 − 5 = 5.",
-   "Tens: 9 − 3 = 6. Hundreds: 3 − 1 = 2.",
+   "Ones: there are no ones. No tens: exchange 1 hundred for 10 tens.",
+   "Then 1 ten for 10 ones: 3 hundreds, 9 tens, 10 ones.",
+   "Ones: 10 − 5 = 5. Tens: 9 − 3 = 6.",
+   "Hundreds: 3 − 1 = 2.",
    "So 400 − 135 = 265."
   ],
-  "why": "There are no tens, so we exchange from the next place first. The number keeps its value.",
+  "why": "A 0 has nothing to give, so we exchange from the next place that has some; the value stays the same.",
   "say": [
-   "No tens? Exchange a hundred first.",
-   "Then exchange 1 ten.",
-   "Take away in each column.",
+   "Ones under ones.",
+   "No tens? Exchange 1 hundred first.",
    "400 − 135 = 265."
   ],
   "answer": "400 − 135 = 265."

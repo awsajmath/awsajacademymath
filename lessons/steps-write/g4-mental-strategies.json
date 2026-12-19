@@ -92,19 +92,19 @@
   "answer": "The 7 in 47,215 is worth 7,000."
  },
  "youdo-5": {
-  "goal": "We find: 6,254 − 2,138 = .",
+  "goal": "We find: 6,254 − 2,138 = ?",
   "steps": [
    "Write 6,254 over 2,138, ones under ones.",
-   "Ones: 4 − 8? Exchange 1 ten for 10 ones. 14 − 8 = 6.",
-   "Tens: 4 − 3 = 1. Hundreds: 2 − 1 = 1.",
+   "Ones: 4 is less than 8. Exchange 1 ten: 14 − 8 = 6.",
+   "Tens: 4 − 3 = 1.",
+   "Hundreds: 2 − 1 = 1.",
    "Thousands: 6 − 2 = 4.",
    "So 6,254 − 2,138 = 4,116."
   ],
-  "why": "Exchanging keeps the number the same, so each column has enough to take away.",
+  "why": "1 ten is 10 ones, so the number stays the same.",
   "say": [
    "Ones under ones.",
-   "Not enough? Exchange.",
-   "Top take away bottom.",
+   "Not enough? I exchange 1.",
    "6,254 − 2,138 = 4,116."
   ],
   "answer": "6,254 − 2,138 = 4,116."

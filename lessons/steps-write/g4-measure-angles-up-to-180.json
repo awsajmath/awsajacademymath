@@ -47,19 +47,19 @@
   "answer": "A right angle is 90 degrees."
  },
  "warm-3": {
-  "goal": "We find: 400 − 125 = .",
+  "goal": "We find: 400 − 125 = ?",
   "steps": [
    "Write 400 over 125, ones under ones.",
-   "Ones: 0 is less than 5, and there are no tens.",
-   "Exchange 1 hundred for 10 tens, then 1 ten for 10 ones.",
-   "Now 3 hundreds, 9 tens, 10 ones. Ones: 10 − 5 = 5.",
-   "Tens: 9 − 2 = 7. Hundreds: 3 − 1 = 2.",
+   "Ones: there are no ones. No tens: exchange 1 hundred for 10 tens.",
+   "Then 1 ten for 10 ones: 3 hundreds, 9 tens, 10 ones.",
+   "Ones: 10 − 5 = 5. Tens: 9 − 2 = 7.",
+   "Hundreds: 3 − 1 = 2.",
    "So 400 − 125 = 275."
   ],
   "why": "A 0 has nothing to give, so we exchange from the next place that has some; the value stays the same.",
   "say": [
    "Ones under ones.",
-   "A 0? Exchange from the next place.",
+   "No tens? Exchange 1 hundred first.",
    "400 − 125 = 275."
   ],
   "answer": "400 − 125 = 275."

@@ -344,19 +344,18 @@
   "answer": "The 4 in 345,120 is worth 40,000."
  },
  "warm-3": {
-  "goal": "We find: 612 − 348 = .",
+  "goal": "We find: 612 − 348 = ?",
   "steps": [
    "Write 612 over 348, ones under ones.",
-   "Ones: 2 − 8? Exchange 1 ten for 10 ones. 12 − 8 = 4.",
-   "Tens: 0 − 4? Exchange 1 hundred for 10 tens. 10 − 4 = 6.",
+   "Ones: 2 is less than 8. Exchange 1 ten: 12 − 8 = 4.",
+   "Tens: there are no tens. Exchange 1 hundred: 10 − 4 = 6.",
    "Hundreds: 5 − 3 = 2.",
    "So 612 − 348 = 264."
   ],
-  "why": "Exchanging keeps the number the same, so each column has enough to take away.",
+  "why": "When a top digit is too small, we exchange 1 from the next place; the value stays the same.",
   "say": [
    "Ones under ones.",
-   "Not enough? Exchange.",
-   "Top take away bottom.",
+   "No tens? Exchange 1 hundred.",
    "612 − 348 = 264."
   ],
   "answer": "612 − 348 = 264."

@@ -36,18 +36,17 @@
  "warm-2": {
   "goal": "We find: 503 − 128 = ?",
   "steps": [
-   "Line up the digits. Ones under ones.",
-   "Ones: 3 − 8. Not enough ones, and 0 tens.",
-   "Exchange 1 hundred for 10 tens. Now 4 hundreds, 10 tens.",
-   "Exchange 1 ten for 10 ones. Now 9 tens, 13 ones.",
-   "13 − 8 = 5. 9 − 2 = 7. 4 − 1 = 3.",
+   "Write 503 over 128, ones under ones.",
+   "Ones: 3 is less than 8. No tens: exchange 1 hundred for 10 tens.",
+   "Then 1 ten for 10 ones: 4 hundreds, 9 tens, 13 ones.",
+   "Ones: 13 − 8 = 5. Tens: 9 − 2 = 7.",
+   "Hundreds: 4 − 1 = 3.",
    "So 503 − 128 = 375."
   ],
-  "why": "Check: 375 + 128 = 503.",
+  "why": "A 0 has nothing to give, so we exchange from the next place that has some; the value stays the same.",
   "say": [
-   "Not enough ones. 0 tens.",
-   "Exchange 1 hundred, then 1 ten.",
-   "13 − 8 = 5.",
+   "Ones under ones.",
+   "No tens? Exchange 1 hundred first.",
    "503 − 128 = 375."
   ],
   "answer": "503 − 128 = 375."

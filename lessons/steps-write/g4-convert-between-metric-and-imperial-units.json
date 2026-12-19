@@ -320,20 +320,19 @@
   "answer": "8 × 6 = 48."
  },
  "warm-3": {
-  "goal": "We find: 700 − 365 = .",
+  "goal": "We find: 700 − 365 = ?",
   "steps": [
    "Write 700 over 365, ones under ones.",
-   "Ones: 0 − 5? There are no tens to exchange.",
-   "Exchange 1 hundred for 10 tens, then 1 ten for 10 ones.",
-   "Now 6 hundreds, 9 tens, 10 ones. Ones: 10 − 5 = 5.",
-   "Tens: 9 − 6 = 3. Hundreds: 6 − 3 = 3.",
+   "Ones: there are no ones. No tens: exchange 1 hundred for 10 tens.",
+   "Then 1 ten for 10 ones: 6 hundreds, 9 tens, 10 ones.",
+   "Ones: 10 − 5 = 5. Tens: 9 − 6 = 3.",
+   "Hundreds: 6 − 3 = 3.",
    "So 700 − 365 = 335."
   ],
-  "why": "Exchanging keeps the number the same: 700 is also 6 hundreds, 9 tens, 10 ones.",
+  "why": "A 0 has nothing to give, so we exchange from the next place that has some; the value stays the same.",
   "say": [
-   "No tens, so exchange",
-   "1 hundred, then 1 ten.",
-   "Top take away bottom.",
+   "Ones under ones.",
+   "No tens? Exchange 1 hundred first.",
    "700 − 365 = 335."
   ],
   "answer": "700 − 365 = 335."

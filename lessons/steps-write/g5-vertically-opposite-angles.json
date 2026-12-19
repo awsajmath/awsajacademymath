@@ -46,19 +46,18 @@
   "answer": "a = 150° (angles on a straight line)."
  },
  "pre-0": {
-  "goal": "We find: 180 − 132 = .",
+  "goal": "We find: 180 − 132 = ?",
   "steps": [
-   "Write 180 over 132, ones under ones.",
-   "Ones: 0 is less than 2. Exchange 1 ten: 10 − 2 = 8.",
-   "Tens: 7 − 3 = 4.",
-   "Hundreds: 1 − 1 = 0.",
+   "Start at 132. Count on to 180.",
+   "132 + 8 = 140.",
+   "140 + 40 = 180.",
+   "Add the jumps: 8 + 40.",
    "So 180 − 132 = 48."
   ],
-  "why": "When a top digit is too small, we exchange 1 from the next place for 10. The number keeps its value.",
+  "why": "The difference is how far it is from 132 to 180.",
   "say": [
-   "Start with the ones.",
-   "Not enough? I exchange.",
-   "Take away in each column.",
+   "Count on from 132.",
+   "Jumps of 8, then 40.",
    "180 − 132 = 48."
   ],
   "answer": "180 − 132 = 48."

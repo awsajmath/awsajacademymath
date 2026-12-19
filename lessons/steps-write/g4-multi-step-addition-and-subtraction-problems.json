@@ -58,5 +58,23 @@
    "75 + 25 = 100."
   ],
   "answer": "The next number is 100."
+ },
+ "pre-0": {
+  "goal": "We find: 7,114 − 2,009 = ?",
+  "steps": [
+   "Write 7,114 over 2,009, ones under ones.",
+   "Ones: 4 is less than 9. Exchange 1 ten: 14 − 9 = 5.",
+   "Tens: 0 − 0 = 0.",
+   "Hundreds: 1 − 0 = 1.",
+   "Thousands: 7 − 2 = 5.",
+   "So 7,114 − 2,009 = 5,105."
+  ],
+  "why": "1 ten is 10 ones, so the number stays the same.",
+  "say": [
+   "Ones under ones.",
+   "Not enough? I exchange 1.",
+   "7,114 − 2,009 = 5,105."
+  ],
+  "answer": "7,114 − 2,009 = 5,105."
  }
 }

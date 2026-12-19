@@ -32,19 +32,17 @@
   "answer": "2/5 = 8/20"
  },
  "warm-1": {
-  "goal": "We find: 800 − 250 = .",
+  "goal": "We find: 800 − 250 = ?",
   "steps": [
-   "Write 800 over 250, ones under ones.",
-   "Ones: 0 − 0 = 0.",
-   "Tens: 0 is less than 5. Exchange 1 hundred: 10 − 5 = 5.",
-   "Hundreds: 7 − 2 = 5.",
+   "Split 250 into 200 and 50.",
+   "Take away the hundreds: 800 − 200 = 600.",
+   "Take away the tens: 600 − 50.",
    "So 800 − 250 = 550."
   ],
-  "why": "When a top digit is too small, we exchange 1 from the next place for 10. The number keeps its value.",
+  "why": "We take away 200, then 50: that is 250 in all.",
   "say": [
-   "Start with the ones.",
-   "Not enough? I exchange.",
-   "Take away in each column.",
+   "Take away the hundreds first.",
+   "800 − 200 = 600.",
    "800 − 250 = 550."
   ],
   "answer": "800 − 250 = 550."

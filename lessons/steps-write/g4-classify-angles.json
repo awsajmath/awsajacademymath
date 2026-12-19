@@ -97,7 +97,7 @@
   "answer": "Acute: 12° and 89°. Obtuse: 91°. Reflex: 199°."
  },
  "warm-3": {
-  "goal": "We find: 756 − 389 = .",
+  "goal": "We find: 756 − 389 = ?",
   "steps": [
    "Write 756 over 389, ones under ones.",
    "Ones: 6 is less than 9. Exchange 1 ten: 16 − 9 = 7.",
@@ -105,11 +105,10 @@
    "Hundreds: 6 − 3 = 3.",
    "So 756 − 389 = 367."
   ],
-  "why": "When a top digit is too small, we exchange 1 from the next place for 10. The number keeps its value.",
+  "why": "When a top digit is too small, we exchange 1 from the next place; the value stays the same.",
   "say": [
-   "Start with the ones.",
-   "Not enough? I exchange.",
-   "Take away in each column.",
+   "Ones under ones.",
+   "Not enough? I exchange 1.",
    "756 − 389 = 367."
   ],
   "answer": "756 − 389 = 367."

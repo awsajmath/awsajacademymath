@@ -44,19 +44,19 @@
   "answer": "8 × 4 = 32."
  },
  "warm-3": {
-  "goal": "We find: 5,236 − 1,415 = .",
+  "goal": "We find: 5,236 − 1,415 = ?",
   "steps": [
    "Write 5,236 over 1,415, ones under ones.",
-   "Ones: 6 − 5 = 1. Tens: 3 − 1 = 2.",
-   "Hundreds: 2 is less than 4.",
-   "Exchange 1 thousand: 12 − 4 = 8.",
-   "Thousands: 5 is now 4. 4 − 1 = 3.",
+   "Ones: 6 − 5 = 1.",
+   "Tens: 3 − 1 = 2.",
+   "Hundreds: 2 is less than 4. Exchange 1 thousand: 12 − 4 = 8.",
+   "Thousands: 4 − 1 = 3.",
    "So 5,236 − 1,415 = 3,821."
   ],
   "why": "1 thousand is 10 hundreds, so the number stays the same.",
   "say": [
    "Ones under ones.",
-   "I exchange 1 thousand for 10 hundreds.",
+   "Not enough? I exchange 1.",
    "5,236 − 1,415 = 3,821."
   ],
   "answer": "5,236 − 1,415 = 3,821."

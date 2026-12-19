@@ -365,20 +365,19 @@
   "answer": "46 rounds to 50."
  },
  "warm-2": {
-  "goal": "We find: 45,662 − 28,915 = .",
+  "goal": "We find: 45,662 − 28,915 = ?",
   "steps": [
-   "Write 45,662 over 28,915. Ones: 2 − 5? Exchange 1 ten for 10 ones.",
-   "Ones: 12 − 5 = 7. Tens: 5 − 1 = 4.",
-   "Hundreds: 6 − 9? Exchange 1 thousand for 10 hundreds. 16 − 9 = 7.",
-   "Thousands: 4 − 8? Exchange 1 ten thousand. 14 − 8 = 6.",
+   "Write 45,662 over 28,915, ones under ones.",
+   "Ones: 2 is less than 5. Exchange 1 ten: 12 − 5 = 7. Tens: 5 − 1 = 4.",
+   "Hundreds: 6 is less than 9. Exchange 1 thousand: 16 − 9 = 7.",
+   "Thousands: 4 is less than 8. Exchange 1 ten thousand: 14 − 8 = 6.",
    "Ten thousands: 3 − 2 = 1.",
    "So 45,662 − 28,915 = 16,747."
   ],
-  "why": "Exchanging keeps the number the same, so each column has enough to take away.",
+  "why": "When a top digit is too small, we exchange 1 from the next place; the value stays the same.",
   "say": [
    "Ones under ones.",
-   "Not enough? Exchange.",
-   "Top take away bottom.",
+   "Not enough? I exchange 1.",
    "45,662 − 28,915 = 16,747."
   ],
   "answer": "45,662 − 28,915 = 16,747."

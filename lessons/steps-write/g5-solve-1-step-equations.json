@@ -30,19 +30,19 @@
   "answer": "56 ÷ 8 = 7."
  },
  "warm-3": {
-  "goal": "We find: 5,031 − 2,784 = .",
+  "goal": "We find: 5,031 − 2,784 = ?",
   "steps": [
-   "Write 5,031 over 2,784. Ones: exchange 1 ten. 11 − 4 = 7.",
-   "Tens: 2 is less than 8, and there are no hundreds.",
-   "Exchange 1 thousand for 10 hundreds, then 1 hundred for 10 tens.",
-   "Tens: 12 − 8 = 4. Hundreds: 9 − 7 = 2.",
-   "Thousands: 4 − 2 = 2.",
+   "Write 5,031 over 2,784, ones under ones.",
+   "Ones: 1 is less than 4. Exchange 1 ten: 11 − 4 = 7.",
+   "Tens: 2 is less than 8. No hundreds: exchange 1 thousand for 10 hundreds.",
+   "Then 1 hundred for 10 tens: 4 thousands, 9 hundreds, 12 tens.",
+   "Tens: 12 − 8 = 4. Hundreds: 9 − 7 = 2. Thousands: 4 − 2 = 2.",
    "So 5,031 − 2,784 = 2,247."
   ],
   "why": "A 0 has nothing to give, so we exchange from the next place that has some; the value stays the same.",
   "say": [
    "Ones under ones.",
-   "A 0? Exchange from the next place.",
+   "No hundreds? Exchange 1 thousand first.",
    "5,031 − 2,784 = 2,247."
   ],
   "answer": "5,031 − 2,784 = 2,247."

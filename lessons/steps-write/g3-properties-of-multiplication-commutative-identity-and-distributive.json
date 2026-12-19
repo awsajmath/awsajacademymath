@@ -50,18 +50,16 @@
  "warm-3": {
   "goal": "We find: 352 − 27 = ?",
   "steps": [
-   "Write 27 under 352. Ones under ones.",
-   "Ones: 2 − 7? Not enough ones.",
-   "Exchange 1 ten for 10 ones. 12 − 7 = 5.",
+   "Write 352 over 27, ones under ones.",
+   "Ones: 2 is less than 7. Exchange 1 ten: 12 − 7 = 5.",
    "Tens: 4 − 2 = 2.",
-   "Hundreds: 3.",
+   "Hundreds: 3, nothing to take away.",
    "So 352 − 27 = 325."
   ],
-  "why": "Check: 325 + 27 = 352.",
+  "why": "1 ten is 10 ones, so the number stays the same.",
   "say": [
-   "Exchange 1 ten for 10 ones.",
-   "12 − 7 = 5.",
-   "Tens: 4 − 2 = 2.",
+   "Ones under ones.",
+   "Not enough? I exchange 1.",
    "352 − 27 = 325."
   ],
   "answer": "352 − 27 = 325."

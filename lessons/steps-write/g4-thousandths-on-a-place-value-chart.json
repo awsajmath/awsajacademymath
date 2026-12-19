@@ -286,19 +286,19 @@
   "answer": "True. False. 0.4 is 4 tenths = 400 thousandths; 0.004 is only 4 thousandths."
  },
  "warm-3": {
-  "goal": "We find: 400 − 136 = .",
+  "goal": "We find: 400 − 136 = ?",
   "steps": [
    "Write 400 over 136, ones under ones.",
-   "Ones: 0 is less than 6. No tens: exchange 1 hundred for 10 tens.",
+   "Ones: there are no ones. No tens: exchange 1 hundred for 10 tens.",
    "Then 1 ten for 10 ones: 3 hundreds, 9 tens, 10 ones.",
    "Ones: 10 − 6 = 4. Tens: 9 − 3 = 6.",
    "Hundreds: 3 − 1 = 2.",
    "So 400 − 136 = 264."
   ],
-  "why": "1 hundred is 10 tens and 1 ten is 10 ones, so the number stays the same.",
+  "why": "A 0 has nothing to give, so we exchange from the next place that has some; the value stays the same.",
   "say": [
    "Ones under ones.",
-   "No tens: I exchange 1 hundred.",
+   "No tens? Exchange 1 hundred first.",
    "400 − 136 = 264."
   ],
   "answer": "400 − 136 = 264."

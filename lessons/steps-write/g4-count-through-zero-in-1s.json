@@ -59,19 +59,18 @@
   "answer": "2 is smaller than 6. Circle 2."
  },
  "warm-3": {
-  "goal": "We find: 615 − 238 = .",
+  "goal": "We find: 615 − 238 = ?",
   "steps": [
    "Write 615 over 238, ones under ones.",
    "Ones: 5 is less than 8. Exchange 1 ten: 15 − 8 = 7.",
-   "Tens: 0 is less than 3. Exchange 1 hundred: 10 − 3 = 7.",
+   "Tens: there are no tens. Exchange 1 hundred: 10 − 3 = 7.",
    "Hundreds: 5 − 2 = 3.",
    "So 615 − 238 = 377."
   ],
-  "why": "When a top digit is too small, we exchange 1 from the next place for 10. The number keeps its value.",
+  "why": "When a top digit is too small, we exchange 1 from the next place; the value stays the same.",
   "say": [
-   "Start with the ones.",
-   "Not enough? I exchange.",
-   "Take away in each column.",
+   "Ones under ones.",
+   "No tens? Exchange 1 hundred.",
    "615 − 238 = 377."
   ],
   "answer": "615 − 238 = 377."

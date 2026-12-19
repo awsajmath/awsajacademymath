@@ -47,20 +47,19 @@
   "answer": "The area is 24 m²."
  },
  "warm-3": {
-  "goal": "We find: 5,000 − 2,346 = .",
+  "goal": "We find: 5,000 − 2,346 = ?",
   "steps": [
-   "Write 5,000 over 2,346. Ones: 0 − 6? No tens or hundreds.",
-   "Exchange 1 thousand for 10 hundreds, then 1 hundred for 10 tens.",
-   "Then 1 ten for 10 ones. Now 4 thousands, 9 hundreds, 9 tens, 10 ones.",
+   "Write 5,000 over 2,346, ones under ones.",
+   "Ones: there are no ones. No tens or hundreds: exchange 1 thousand for 10 hundreds.",
+   "Then 1 hundred for 10 tens, then 1 ten for 10 ones: 4 thousands, 9 hundreds, 9 tens, 10 ones.",
    "Ones: 10 − 6 = 4. Tens: 9 − 4 = 5.",
    "Hundreds: 9 − 3 = 6. Thousands: 4 − 2 = 2.",
    "So 5,000 − 2,346 = 2,654."
   ],
-  "why": "Exchanging keeps the number the same: 5,000 is also 4 thousands, 9 hundreds, 9 tens, 10 ones.",
+  "why": "A 0 has nothing to give, so we exchange from the next place that has some; the value stays the same.",
   "say": [
-   "No tens or hundreds:",
-   "exchange 1 thousand first.",
-   "Top take away bottom.",
+   "Ones under ones.",
+   "A 0? Exchange from the next place.",
    "5,000 − 2,346 = 2,654."
   ],
   "answer": "5,000 − 2,346 = 2,654."

@@ -45,7 +45,7 @@
   "answer": "1/4 = 3/12. The missing numerator is 3."
  },
  "warm-3": {
-  "goal": "We find: 904 − 518 = .",
+  "goal": "We find: 904 − 518 = ?",
   "steps": [
    "Write 904 over 518, ones under ones.",
    "Ones: 4 is less than 8. No tens: exchange 1 hundred for 10 tens.",
@@ -54,10 +54,10 @@
    "Hundreds: 8 − 5 = 3.",
    "So 904 − 518 = 386."
   ],
-  "why": "1 hundred is 10 tens and 1 ten is 10 ones, so the number stays the same.",
+  "why": "A 0 has nothing to give, so we exchange from the next place that has some; the value stays the same.",
   "say": [
    "Ones under ones.",
-   "No tens: I exchange 1 hundred.",
+   "No tens? Exchange 1 hundred first.",
    "904 − 518 = 386."
   ],
   "answer": "904 − 518 = 386."

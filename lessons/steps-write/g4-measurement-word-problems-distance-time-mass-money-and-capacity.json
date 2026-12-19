@@ -257,19 +257,19 @@
   "answer": "45 × 4 = 180 minutes (3 hours)."
  },
  "warm-2": {
-  "goal": "We find: 500 − 365 = .",
+  "goal": "We find: 500 − 365 = ?",
   "steps": [
    "Write 500 over 365, ones under ones.",
-   "Ones: 0 is less than 5. No tens: exchange 1 hundred for 10 tens.",
+   "Ones: there are no ones. No tens: exchange 1 hundred for 10 tens.",
    "Then 1 ten for 10 ones: 4 hundreds, 9 tens, 10 ones.",
    "Ones: 10 − 5 = 5. Tens: 9 − 6 = 3.",
    "Hundreds: 4 − 3 = 1.",
    "So 500 − 365 = 135."
   ],
-  "why": "1 hundred is 10 tens and 1 ten is 10 ones, so the number stays the same.",
+  "why": "A 0 has nothing to give, so we exchange from the next place that has some; the value stays the same.",
   "say": [
    "Ones under ones.",
-   "No tens: I exchange 1 hundred.",
+   "No tens? Exchange 1 hundred first.",
    "500 − 365 = 135."
   ],
   "answer": "500 − 365 = 135."

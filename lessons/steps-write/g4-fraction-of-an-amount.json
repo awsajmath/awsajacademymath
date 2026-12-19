@@ -316,18 +316,18 @@
   "answer": "7 × 3 = 21."
  },
  "warm-2": {
-  "goal": "We find: 526 − 318 = .",
+  "goal": "We find: 526 − 318 = ?",
   "steps": [
    "Write 526 over 318, ones under ones.",
-   "Ones: 6 is less than 8. Exchange 1 ten for 10 ones.",
-   "Ones: 16 − 8 = 8. Tens: 1 − 1 = 0.",
+   "Ones: 6 is less than 8. Exchange 1 ten: 16 − 8 = 8.",
+   "Tens: 1 − 1 = 0.",
    "Hundreds: 5 − 3 = 2.",
    "So 526 − 318 = 208."
   ],
-  "why": "When a top digit is too small, we exchange 1 from the next place; the value stays the same.",
+  "why": "1 ten is 10 ones, so the number stays the same.",
   "say": [
    "Ones under ones.",
-   "Not enough? Exchange 1.",
+   "Not enough? I exchange 1.",
    "526 − 318 = 208."
   ],
   "answer": "526 − 318 = 208."

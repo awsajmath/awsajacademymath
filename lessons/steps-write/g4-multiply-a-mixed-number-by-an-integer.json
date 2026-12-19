@@ -62,20 +62,19 @@
   "answer": "34,567 rounds to 35,000."
  },
  "warm-1": {
-  "goal": "We find: 702 − 348 = .",
+  "goal": "We find: 702 − 348 = ?",
   "steps": [
    "Write 702 over 348, ones under ones.",
-   "Ones: 2 − 8? There are no tens to exchange.",
-   "Exchange 1 hundred for 10 tens, then 1 ten for 10 ones.",
-   "Now 6 hundreds, 9 tens, 12 ones. Ones: 12 − 8 = 4.",
-   "Tens: 9 − 4 = 5. Hundreds: 6 − 3 = 3.",
+   "Ones: 2 is less than 8. No tens: exchange 1 hundred for 10 tens.",
+   "Then 1 ten for 10 ones: 6 hundreds, 9 tens, 12 ones.",
+   "Ones: 12 − 8 = 4. Tens: 9 − 4 = 5.",
+   "Hundreds: 6 − 3 = 3.",
    "So 702 − 348 = 354."
   ],
-  "why": "Exchanging keeps the number the same: 702 is also 6 hundreds, 9 tens, 12 ones.",
+  "why": "A 0 has nothing to give, so we exchange from the next place that has some; the value stays the same.",
   "say": [
-   "No tens, so exchange",
-   "1 hundred, then 1 ten.",
-   "Top take away bottom.",
+   "Ones under ones.",
+   "No tens? Exchange 1 hundred first.",
    "702 − 348 = 354."
   ],
   "answer": "702 − 348 = 354."

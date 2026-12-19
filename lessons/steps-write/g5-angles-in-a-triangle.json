@@ -262,19 +262,18 @@
   "answer": "92 + 47 = 139."
  },
  "pre-1": {
-  "goal": "We find: 180 − 139 = .",
+  "goal": "We find: 180 − 139 = ?",
   "steps": [
-   "Write 180 over 139, ones under ones.",
-   "Ones: 0 is less than 9.",
-   "Exchange 1 ten: 10 − 9 = 1.",
-   "Tens: 8 is now 7. 7 − 3 = 4.",
-   "Hundreds: 1 − 1 = 0.",
+   "Start at 139. Count on to 180.",
+   "139 + 1 = 140.",
+   "140 + 40 = 180.",
+   "Add the jumps: 1 + 40.",
    "So 180 − 139 = 41."
   ],
-  "why": "1 ten is 10 ones, so the number stays the same.",
+  "why": "The difference is how far it is from 139 to 180.",
   "say": [
-   "Ones under ones.",
-   "I exchange 1 ten for 10 ones.",
+   "Count on from 139.",
+   "Jumps of 1, then 40.",
    "180 − 139 = 41."
   ],
   "answer": "180 − 139 = 41."

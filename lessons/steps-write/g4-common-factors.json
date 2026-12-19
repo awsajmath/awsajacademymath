@@ -370,19 +370,18 @@
   "answer": "6 × 8 = 48."
  },
  "warm-2": {
-  "goal": "We find: 524 − 267 = .",
+  "goal": "We find: 524 − 267 = ?",
   "steps": [
    "Write 524 over 267, ones under ones.",
-   "Ones: 4 − 7? Exchange 1 ten for 10 ones. 14 − 7 = 7.",
-   "Tens: 1 − 6? Exchange 1 hundred for 10 tens. 11 − 6 = 5.",
+   "Ones: 4 is less than 7. Exchange 1 ten: 14 − 7 = 7.",
+   "Tens: 1 is less than 6. Exchange 1 hundred: 11 − 6 = 5.",
    "Hundreds: 4 − 2 = 2.",
    "So 524 − 267 = 257."
   ],
-  "why": "Exchanging keeps the number the same, so each column has enough to take away.",
+  "why": "When a top digit is too small, we exchange 1 from the next place; the value stays the same.",
   "say": [
    "Ones under ones.",
-   "Not enough? Exchange.",
-   "Top take away bottom.",
+   "Not enough? I exchange 1.",
    "524 − 267 = 257."
   ],
   "answer": "524 − 267 = 257."

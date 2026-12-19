@@ -335,20 +335,19 @@
   "answer": "1/4 = 3/12. The missing numerator is 3."
  },
  "warm-3": {
-  "goal": "We find: 7,500 − 2,368 = .",
+  "goal": "We find: 7,500 − 2,368 = ?",
   "steps": [
-   "Write 7,500 over 2,368. Ones: 0 is less than 8. No tens.",
-   "Exchange 1 hundred for 10 tens, then 1 ten for 10 ones.",
-   "Now 4 hundreds, 9 tens, 10 ones. 10 − 8 = 2.",
-   "Tens: 9 − 6 = 3. Hundreds: 4 − 3 = 1.",
-   "Thousands: 7 − 2 = 5.",
+   "Write 7,500 over 2,368, ones under ones.",
+   "Ones: there are no ones. No tens: exchange 1 hundred for 10 tens.",
+   "Then 1 ten for 10 ones: 4 hundreds, 9 tens, 10 ones.",
+   "Ones: 10 − 8 = 2. Tens: 9 − 6 = 3.",
+   "Hundreds: 4 − 3 = 1. Thousands: 7 − 2 = 5.",
    "So 7,500 − 2,368 = 5,132."
   ],
-  "why": "There are no tens, so we exchange from the next place first. The number keeps its value.",
+  "why": "A 0 has nothing to give, so we exchange from the next place that has some; the value stays the same.",
   "say": [
-   "No tens? Exchange a hundred first.",
-   "Then exchange 1 ten.",
-   "Take away in each column.",
+   "Ones under ones.",
+   "No tens? Exchange 1 hundred first.",
    "7,500 − 2,368 = 5,132."
   ],
   "answer": "7,500 − 2,368 = 5,132."

@@ -345,20 +345,19 @@
   "answer": "9 × 6 = 54."
  },
  "warm-3": {
-  "goal": "We find: 500 − 236 = .",
+  "goal": "We find: 500 − 236 = ?",
   "steps": [
    "Write 500 over 236, ones under ones.",
-   "Ones: 0 − 6? There are no tens to exchange.",
-   "Exchange 1 hundred for 10 tens, then 1 ten for 10 ones.",
-   "Now 4 hundreds, 9 tens, 10 ones. Ones: 10 − 6 = 4.",
-   "Tens: 9 − 3 = 6. Hundreds: 4 − 2 = 2.",
+   "Ones: there are no ones. No tens: exchange 1 hundred for 10 tens.",
+   "Then 1 ten for 10 ones: 4 hundreds, 9 tens, 10 ones.",
+   "Ones: 10 − 6 = 4. Tens: 9 − 3 = 6.",
+   "Hundreds: 4 − 2 = 2.",
    "So 500 − 236 = 264."
   ],
-  "why": "Exchanging keeps the number the same: 500 is also 4 hundreds, 9 tens, 10 ones.",
+  "why": "A 0 has nothing to give, so we exchange from the next place that has some; the value stays the same.",
   "say": [
-   "No tens, so exchange",
-   "1 hundred, then 1 ten.",
-   "Top take away bottom.",
+   "Ones under ones.",
+   "No tens? Exchange 1 hundred first.",
    "500 − 236 = 264."
   ],
   "answer": "500 − 236 = 264."

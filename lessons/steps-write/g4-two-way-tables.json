@@ -48,20 +48,18 @@
   "answer": "450 + 375 = 825."
  },
  "pre-1": {
-  "goal": "We find: 100 − 66 = .",
+  "goal": "We find: 100 − 66 = ?",
   "steps": [
-   "Write 100 over 66, ones under ones.",
-   "Ones: 0 − 6? There are no tens to exchange.",
-   "Exchange 1 hundred for 10 tens, then 1 ten for 10 ones.",
-   "Now 9 tens, 10 ones. Ones: 10 − 6 = 4.",
-   "Tens: 9 − 6 = 3.",
+   "Start at 66. Count on to 100.",
+   "66 + 4 = 70.",
+   "70 + 30 = 100.",
+   "Add the jumps: 4 + 30.",
    "So 100 − 66 = 34."
   ],
-  "why": "Exchanging keeps the number the same: 100 is also 9 tens and 10 ones.",
+  "why": "The difference is how far it is from 66 to 100.",
   "say": [
-   "No tens, so exchange",
-   "1 hundred, then 1 ten.",
-   "Top take away bottom.",
+   "Count on from 66.",
+   "Jumps of 4, then 30.",
    "100 − 66 = 34."
   ],
   "answer": "100 − 66 = 34."
