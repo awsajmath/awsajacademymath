@@ -23,13 +23,17 @@ module.exports = {
     pk_fingers(p, H) {
       const pr = p.prompt;
       if (p.meta && p.meta.check === 'teacher') {
-        const m = /^(?:Look at the (\w+)\. Show how many on your fingers|Show how many (\w+) on your fingers|Count the (\w+)\. Show the number on your fingers|Count the (\w+)\. Show me on your fingers|How many (\w+)\? Show me on your fingers|Show the number on your fingers)\.$/.exec(pr);
+        const m = /^(?:Look at the (\w+)\. Show how many on your fingers|Show how many (\w+) on your fingers|Count the (\w+)\. Show the number on your fingers|Count the (\w+)\. Show me on your fingers|How many (\w+)\? Show me on your fingers|Show the number on your fingers|Show how many (\w+)\. Do not count|How many (\w+)\? Do not count|How many\? Do not count)\.$/.exec(pr);
         H.ok(!!m, 'pk_fingers: the question');
         const n = cnt(part(p.picture, 'things'), 'thing'), key = p.meta.keyPicture;
         H.ok(n >= 1 && n <= 10, 'pk_fingers: 1 to 10 things to count');
         H.ok(cnt(p.picture, 'finger') === 0 && cnt(part(key, 'things'), 'thing') === n, 'pk_fingers: no hands on the page; the key shows the same things');
         H.ok(cnt(part(key, 'hands'), 'finger') + cnt(part(key, 'hands'), 'fold') === (n > 5 ? 10 : 5), 'pk_fingers: every hand has 5 fingers, up or folded');
         H.ok(cnt(part(key, 'hands'), 'finger') === n, 'pk_fingers: the key hands hold up ' + n + ' fingers');
+        if (/Do not count/.test(pr)) {
+          const w = (m && (m[7] || m[8])) || 'dots';
+          return { answer: [], key: 'There ' + pl(n, 'is ', 'are ') + n + ' ' + (n === 1 ? w.replace(/s$/, '') : w) + ': say ' + n + ' or show ' + n + ' ' + pl(n, 'finger', 'fingers'), score: [n] };
+        }
         return { answer: [], key: n + ' ' + pl(n, 'finger', 'fingers') + ' up' + (n > 5 ? ': 5 on one hand and ' + (n - 5) + ' on the other' : ''), score: [n] };
       }
       const f = cnt(part(p.picture, 'hands'), 'finger');
@@ -91,7 +95,7 @@ module.exports = {
     }
   },
   PARAMS: {
-    pk_fingers: [{ ask: 'show' }, { ask: 'show', obj: 'candles', q: 'how' }, { ask: 'show', q: 'countnum' }, { ask: 'show', obj: 'cars', q: 'countme' }, { ask: 'show', q: 'howmany' }, { ask: 'show', obj: 'cubes', q: 'num' },
+    pk_fingers: [{ ask: 'show' }, { ask: 'show', obj: 'candles', q: 'how' }, { ask: 'show', q: 'countnum' }, { ask: 'show', obj: 'cars', q: 'countme' }, { ask: 'show', q: 'howmany' }, { ask: 'show', obj: 'cubes', q: 'num' }, { ask: 'show', q: 'flash' }, { ask: 'show', q: 'flashhow' }, { ask: 'show', q: 'flashq', lay: 'frame' },
       { ask: 'count', form: 'circle' }, { ask: 'count', form: 'circle', q: 'all' }, { ask: 'count', form: 'circle', q: 'how' }, { ask: 'fold' }],
     pk_drawcmp: [{ q: 'more' }, { q: 'you' }, { q: 'fewer' }, { q: 'moredots' }, { q: 'same' }, { q: 'dice' }, { q: 'more', obj: 'cubes' }, { q: 'fewer', obj: 'counters' }],
     pk_drawfor: [{ q: 'cake' }, { q: 'each', pair: 'bird' }, { q: 'each', pair: 'cat' }, { q: 'story', obj: 'cars' }, { q: 'story', obj: 'candies', lead2: 'has' }]

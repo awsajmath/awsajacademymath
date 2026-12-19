@@ -1,6 +1,34 @@
 {
  "note": "regen-80 round 7 (19 Dec): CPV rules for types/pk5.js (pk_fingers, pk_drawcmp, pk_drawfor) and more wordings for older types.",
  "rules": [
+ {
+  "type": "pk_fingers",
+  "match": "^\\| Show how many dots\\. Do not count\\. \\[PIC\\]$",
+  "grades": "PK",
+  "answer": "^[1-9]$",
+  "params": {"ask": "show", "q": "flash"},
+  "number": "\\| (\\d+)$",
+  "nparam": "d",
+  "note": "regen-80 round 7: a flash card of dots; say the number or show it on the fingers (teacher check)"
+ },
+ {
+  "type": "pk_fingers",
+  "match": "^\\| How many dots\\? Do not count\\. \\[PIC\\]$",
+  "grades": "PK",
+  "answer": "^[1-9]$",
+  "params": {"ask": "show", "q": "flashhow"},
+  "number": "\\| (\\d+)$",
+  "nparam": "d"
+ },
+ {
+  "type": "pk_fingers",
+  "match": "^\\| How many\\? Do not count\\. \\[PIC\\]$",
+  "grades": "PK",
+  "answer": "^[1-9] \\(a full row\\)$",
+  "params": {"ask": "show", "q": "flashq", "lay": "frame"},
+  "number": "\\| (\\d+) \\(",
+  "nparam": "d"
+ },
   {
    "type": "pk_fingers",
    "match": "^Look at the dots\\. Show how many on your fingers\\. \\|$",

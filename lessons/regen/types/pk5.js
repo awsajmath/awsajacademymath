@@ -137,23 +137,29 @@
     label: 'Fingers: show how many, count the fingers', grades: ['PK'], defaults: {},
     tiers: function (P) { return fgTiers(P); },
     defaultTier: function (P, list) { return tierOfD(list, P.d, 2); },
-    pick: function (r, t) { return { n: ri(r, t.dlo, t.dhi), look: { tone: ri(r, 0, 2), mir: ri(r, 0, 1), col: ri(r, 0, 2), lay: pick(r, ['dice', 'line', 'frame']), row: ri(r, 0, 2) } }; },
+    pick: function (r, t, P) { var lay = pick(r, ['dice', 'line', 'frame']); return { n: ri(r, t.dlo, t.dhi), look: { tone: ri(r, 0, 2), mir: ri(r, 0, 1), col: ri(r, 0, 2), lay: P.lay || lay, row: ri(r, 0, 2) } }; },
     build: function (v, P) {
       var n = v.n, ask = P.ask || 'show', steps, out;
       if (ask === 'show') {
         var obj = P.obj || 'dots', w = OBJ_WORD[obj] || 'dots', q = P.q || 'look', prompt;
         prompt = q === 'how' ? 'Show how many ' + w + ' on your fingers.' : q === 'countnum' ? 'Count the ' + w + '. Show the number on your fingers.' :
           q === 'countme' ? 'Count the ' + w + '. Show me on your fingers.' : q === 'howmany' ? 'How many ' + w + '? Show me on your fingers.' :
-          q === 'num' ? 'Show the number on your fingers.' : 'Look at the ' + w + '. Show how many on your fingers.';
+          q === 'num' ? 'Show the number on your fingers.' : q === 'flash' ? 'Show how many ' + w + '. Do not count.' : q === 'flashhow' ? 'How many ' + w + '? Do not count.' :
+          q === 'flashq' ? 'How many? Do not count.' : 'Look at the ' + w + '. Show how many on your fingers.';
+        var flash = /^flash/.test(q);
         var th = things(P, n, v.look), hd = hands(n, 0, 0, v.look), gap = 40;
         var pic = svgWrap(th.w + 8, th.h + 8, '<g data-part="things">' + th.body + '</g>', w);
         var kh = Math.max(th.h, 170), key = svgWrap(r1(th.w + gap + hd.w + 8), kh + 8,
           '<g data-part="things">' + th.body + '</g><g data-part="hands" transform="translate(' + (th.w + gap) + ' ' + (kh - 170 + 4) + ')">' + hd.body + '</g>', 'hands showing ' + n);
-        var txt = n + ' ' + pl(n, 'finger', 'fingers') + ' up' + (n > 5 ? ': 5 on one hand and ' + (n - 5) + ' on the other' : '');
-        steps = [{ text: 'Look at the ' + w + '. How many?', change: String(n), say: n <= 5 && obj === 'dots' ? 'Can you see it without counting?' : 'Touch and count each one.' },
+        var txt = flash ? 'There ' + pl(n, 'is ', 'are ') + n + ' ' + (n === 1 ? w.replace(/s$/, '') : w) + ': say ' + n + ' or show ' + n + ' ' + pl(n, 'finger', 'fingers') :
+          n + ' ' + pl(n, 'finger', 'fingers') + ' up' + (n > 5 ? ': 5 on one hand and ' + (n - 5) + ' on the other' : '');
+        if (flash) steps = [{ text: 'Look at the ' + w + ' for 2 seconds.', change: 'look', say: 'Do not count. What do you see?' },
+          { text: n > 5 ? 'See 5 and ' + (n - 5) + ' more.' : 'See the shape of the ' + w + '.', change: n > 5 ? '5 and ' + (n - 5) : String(n), say: 'I can see ' + n + '.' },
+          { text: 'Say the number. Show it on your fingers.', change: txt, say: 'There are ' + n + '.' }];
+        else steps = [{ text: 'Look at the ' + w + '. How many?', change: String(n), say: n <= 5 && obj === 'dots' ? 'Can you see it without counting?' : 'Touch and count each one.' },
           { text: n > 5 ? 'Show 5 on one hand. Show ' + (n - 5) + ' more.' : 'Hold up ' + n + ' ' + pl(n, 'finger', 'fingers') + '.', change: n + ' ' + pl(n, 'finger', 'fingers'), say: 'Count your fingers to check.' },
           { text: 'Check: the same number.', change: txt, say: 'There are ' + n + ' ' + w + '. I show ' + n + ' fingers.' }];
-        return { prompt: prompt, frame: '', picture: pic, ans: [], steps: steps, mistake: 'Showing one finger too many or too few: count the ' + w + ' again.',
+        return { prompt: prompt, frame: '', picture: pic, ans: [], steps: steps, mistake: flash ? 'Counting one by one: look at the shape of the ' + w + '.' : 'Showing one finger too many or too few: count the ' + w + ' again.',
           meta: { keyPicture: key, check: 'teacher', answerText: txt, checkNote: 'Teacher check: ' + txt + '.', max: n } };
       }
       // count / fold: the picture is the hands
