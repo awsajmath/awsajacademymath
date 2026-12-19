@@ -52,7 +52,8 @@
   const normOps = s => String(s || '').replace(/[−–]/g, '-').replace(/×/g, '*').replace(/÷/g, '/').replace(/(\d)\s*[xX]\s*(\d)/g, '$1 * $2');
   const cleanRaw = s => String(s || '').replace(/<[^>]+>/g, ' ').replace(/&nbsp;/g, ' ').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#x27;|&#39;/g, "'").replace(/\s+/g, ' ').trim();
   // the slide's decimal point (<b class="gdp">.</b>) kept in its number: 2.48, never "2 . 48"
-  const clean = s => String(s || '').replace(/<b class="gdp"[^>]*>\s*\.\s*<\/b>/g, '.').replace(/<[^>]+>/g, ' ').replace(/&nbsp;/g, ' ').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#x27;|&#39;/g, "'").replace(/\s+/g, ' ').trim();
+  // only real tags go (a letter after the <): a step that compares, "So 56 < 65, 71 > 70", keeps its signs (L5 compare pass, 18 Dec)
+  const clean = s => String(s || '').replace(/<b class="gdp"[^>]*>\s*\.\s*<\/b>/g, '.').replace(/<!--[\s\S]*?-->|<\/?[a-zA-Z][^>]*>/g, ' ').replace(/&nbsp;/g, ' ').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#x27;|&#39;/g, "'").replace(/\s+/g, ' ').trim();
   // a slide fraction (<span class="sfrac"><span class="fn">1</span><span class="fd">4</span></span>) read as "1⁄4" (the
   // fraction slash: never read as a division; shown stacked in the Steps, "1/4" in the Guide panel), never "1 4"
   const FRS = '\u2044';
@@ -4171,6 +4172,9 @@
       if (/\b(?:in 1s|ones|1 at a time|count (?:on|back))\b/i.test(t0) && Math.abs(b - a) <= 10) { const L = []; for (let v = a; v !== b + d; v += d) L.push(v); return L.join(', '); }
       return `${a} → ${b}`; }
     const t = clean(s0.text || '').replace(/[.!?]+$/, ''), eq = /(?:[^.?!:]|(?<=\d)\.(?=\d))*=\s*(?:[^.?!]|(?<=\d)\.(?=\d))+$/.exec(t);
+    // a comparison ("So 401 < 426", "So 56 < 65, 71 > 70 and 40 = 40"): the signed sentences, never the last number alone (L5 compare pass, 18 Dec)
+    const cmp = t.match(new RegExp(`(?:${NUM})(?:\\s*[<>=]\\s*(?:${NUM}))+`, 'g'));
+    if (cmp && cmp.some(x => /[<>]/.test(x))) { const all = cmp.join(' · '); return all.length <= 28 ? all : cmp[cmp.length - 1]; }
     if (eq && eq[0].trim().length <= 28) return eq[0].trim();
     const ns = t.match(new RegExp(`(?:${NUM})(?:\\s+[a-z]+)?`, 'gi')); if (ns && ns.length) return ns[ns.length - 1];
     return t.length <= 28 ? t : t.split(/\s+/).slice(0, 4).join(' ') + ' ...';

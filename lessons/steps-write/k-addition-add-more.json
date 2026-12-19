@@ -109,5 +109,215 @@
    "Mom gave 5 more."
   ],
   "answer": "Mom gave 5 more. 3 + 5 = 8."
+ },
+ "youdo-0": {
+  "goal": "We find: how many frogs there are now.",
+  "steps": [
+   "Draw a bar model. The parts are 2 and 4.",
+   "The whole is the ? box.",
+   "Add the parts: 2 + 4 = 6.",
+   "So there are 6 frogs now."
+  ],
+  "why": "The whole is all the parts together, so we add.",
+  "say": [
+   "The ? is the whole.",
+   "I add the parts.",
+   "There are 6 frogs."
+  ],
+  "answer": "2 + 4 = 6. There are 6 frogs."
+ },
+ "youdo-1": {
+  "goal": "We find: how many children are on the bus now.",
+  "steps": [
+   "Draw a bar model. The parts are 5 and 2.",
+   "The whole is the ? box.",
+   "Add the parts: 5 + 2 = 7.",
+   "So 7 children are on the bus now."
+  ],
+  "why": "The whole is all the parts together, so we add.",
+  "say": [
+   "The ? is the whole.",
+   "I add the parts.",
+   "There are 7 children."
+  ],
+  "answer": "5 + 2 = 7. There are 7 children."
+ },
+ "warm-2": {
+  "goal": "We find: the greater number, 7 or 4.",
+  "steps": [
+   "Line up 7 dots and 4 dots, one under the other.",
+   "Match each dot with a partner. 3 of the 7 dots have no partner.",
+   "7 is more than 4.",
+   "So 7 is greater. Circle 7."
+  ],
+  "why": "The row with dots left over has more, so its number is greater.",
+  "say": [
+   "Match each dot.",
+   "3 dots have no partner.",
+   "7 is greater."
+  ],
+  "answer": "7 is greater than 4. Circle 7."
+ },
+ "exit-0": {
+  "goal": "We find: how many now? 6 + 2.",
+  "steps": [
+   "Start at 6 on the number track.",
+   "Make 2 jumps of 1: 7, 8.",
+   "You land on 8.",
+   "So 6 + 2 = 8."
+  ],
+  "why": "Each jump is 1 more, so 2 jumps from 6 lands on 8.",
+  "say": [
+   "Start at 6.",
+   "Count on 2: 7, 8.",
+   "6 + 2 = 8."
+  ],
+  "answer": "6 + 2 = 8. There are 8 now.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: where we land. 5 + 3.",
+  "steps": [
+   "Start at 5 on the number track.",
+   "Make 3 jumps of 1: 6, 7, 8.",
+   "You land on 8.",
+   "So 5 + 3 = 8."
+  ],
+  "why": "Each jump is 1 more, so 3 jumps from 5 lands on 8.",
+  "say": [
+   "Start at 5.",
+   "Count on 3: 6, 7, 8.",
+   "5 + 3 = 8."
+  ],
+  "answer": "You land on 8. 5 + 3 = 8.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: how many birds now.",
+  "steps": [
+   "Start at 3 on the number track.",
+   "Make 2 jumps of 1: 4, 5.",
+   "You land on 5.",
+   "So 3 + 2 = 5. There are 5 birds."
+  ],
+  "why": "Each jump is 1 more, so 2 jumps from 3 lands on 5.",
+  "say": [
+   "Start at 3.",
+   "Count on 2: 4, 5.",
+   "3 + 2 = 5."
+  ],
+  "answer": "3 + 2 = 5. Now there are 5 birds."
+ },
+ "ido-1": {
+  "goal": "We find: how many children now.",
+  "steps": [
+   "Start at 4 on the number line.",
+   "Make 2 jumps of 1: 5, 6.",
+   "You land on 6.",
+   "So 4 + 2 = 6. There are 6 children."
+  ],
+  "why": "Each jump is 1 more, so 2 jumps from 4 lands on 6.",
+  "say": [
+   "Start at 4.",
+   "Count on 2: 5, 6.",
+   "4 + 2 = 6."
+  ],
+  "answer": "4 + 2 = 6. There are 6 children."
+ },
+ "wedo-0": {
+  "goal": "We find: how many children now.",
+  "steps": [
+   "Start at 7 on the number track.",
+   "Make 2 jumps of 1: 8, 9.",
+   "You land on 9.",
+   "So 7 + 2 = 9. There are 9 children."
+  ],
+  "why": "Each jump is 1 more, so 2 jumps from 7 lands on 9.",
+  "say": [
+   "Start at 7.",
+   "Count on 2: 8, 9.",
+   "7 + 2 = 9."
+  ],
+  "answer": "7 + 2 = 9. There are 9 children."
+ },
+ "wedo-2": {
+  "goal": "We find: where we land. 7 + 3.",
+  "steps": [
+   "Start at 7 on the number track.",
+   "Make 3 jumps of 1: 8, 9, 10.",
+   "You land on 10.",
+   "So 7 + 3 = 10."
+  ],
+  "why": "Each jump is 1 more, so 3 jumps from 7 lands on 10.",
+  "say": [
+   "Start at 7.",
+   "Count on 3: 8, 9, 10.",
+   "7 + 3 = 10."
+  ],
+  "answer": "7 + 3 = 10. You land on 10."
+ },
+ "youdo-2": {
+  "goal": "We find: how many counters now.",
+  "steps": [
+   "Start at 6 on the number track.",
+   "Make 1 jump of 1: 7.",
+   "You land on 7.",
+   "So 6 + 1 = 7. There are 7 counters."
+  ],
+  "why": "Each jump is 1 more, so 1 jump from 6 lands on 7.",
+  "say": [
+   "Start at 6.",
+   "Count on 1: 7.",
+   "6 + 1 = 7."
+  ],
+  "answer": "6 + 1 = 7. There are 7 counters."
+ },
+ "youdo-3": {
+  "goal": "We find: 3 + 4.",
+  "steps": [
+   "Start at 3 on the number track.",
+   "Make 4 jumps of 1: 4, 5, 6, 7.",
+   "You land on 7.",
+   "So 3 + 4 = 7."
+  ],
+  "why": "Each jump is 1 more, so 4 jumps from 3 lands on 7.",
+  "say": [
+   "Start at 3.",
+   "Count on 4.",
+   "3 + 4 = 7."
+  ],
+  "answer": "3 + 4 = 7. You land on 7."
+ },
+ "youdo-4": {
+  "goal": "We find: how many coins Mo has now.",
+  "steps": [
+   "Start at 4 on the number track.",
+   "Make 5 jumps of 1: 5, 6, 7, 8, 9.",
+   "You land on 9.",
+   "So 4 + 5 = 9. There are 9 coins."
+  ],
+  "why": "Each jump is 1 more, so 5 jumps from 4 lands on 9.",
+  "say": [
+   "Start at 4.",
+   "Count on 5.",
+   "4 + 5 = 9."
+  ],
+  "answer": "4 + 5 = 9. Mo has 9 coins now."
+ },
+ "youdo-5": {
+  "goal": "We find: 6 + 3.",
+  "steps": [
+   "Start at 6 on the number track.",
+   "Make 3 jumps of 1: 7, 8, 9.",
+   "You land on 9.",
+   "So 6 + 3 = 9."
+  ],
+  "why": "Each jump is 1 more, so 3 jumps from 6 lands on 9.",
+  "say": [
+   "Start at 6.",
+   "Count on 3: 7, 8, 9.",
+   "6 + 3 = 9."
+  ],
+  "answer": "6 + 3 = 9. You land on 9."
  }
 }

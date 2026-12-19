@@ -46,5 +46,55 @@
    "There are 9 counters."
   ],
   "answer": "There are 9 counters."
+ },
+ "warm-2": {
+  "goal": "We decide: which number is smaller, 17 or 12.",
+  "steps": [
+   "Line up 17 dots and 12 dots, one under the other.",
+   "Match each dot with a partner.",
+   "5 of the 17 dots have no partner.",
+   "The 12 row runs out first. 12 is less than 17.",
+   "So 12 is the smaller number. Circle 12."
+  ],
+  "why": "The row that runs out first has fewer dots, so 12 is less.",
+  "say": [
+   "Match each dot.",
+   "12 runs out first.",
+   "12 is smaller than 17."
+  ],
+  "answer": "12 is smaller than 17. Circle 12."
+ },
+ "pre-2": {
+  "goal": "We find: 15 + 3.",
+  "steps": [
+   "We know 5 + 3 = 8.",
+   "15 is 10 and 5. The ten stays.",
+   "The ones: 5 + 3 = 8.",
+   "10 and 8 make 18.",
+   "So 15 + 3 = 18."
+  ],
+  "why": "The ten stays the same. Only the ones change, and 5 + 3 = 8.",
+  "say": [
+   "5 + 3 = 8.",
+   "The ten stays.",
+   "15 + 3 = 18."
+  ],
+  "answer": "15 + 3 = 18."
+ },
+ "wedo-2": {
+  "goal": "We find: 4 + 8.",
+  "steps": [
+   "The parts are 4 and 8.",
+   "Draw 4 red dots and 8 blue dots.",
+   "Start at 4. Count on 8: 5, 6, 7, 8, 9, 10, 11, 12.",
+   "So 4 + 8 = 12. Write 12 after the =."
+  ],
+  "why": "The whole is both parts together: 4 and 8 make 12.",
+  "say": [
+   "The parts are 4 and 8.",
+   "Count all the dots.",
+   "The whole is 12."
+  ],
+  "answer": "4 + 8 = 12. The whole is 12."
  }
 }

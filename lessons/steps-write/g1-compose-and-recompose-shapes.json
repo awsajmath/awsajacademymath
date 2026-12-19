@@ -127,5 +127,71 @@
    "2 half circles."
   ],
   "answer": "1 line across the middle (or from top to bottom) makes 2 half circles."
+ },
+ "exit-0": {
+  "goal": "We find: the shape the 2 triangles make.",
+  "steps": [
+   "Put the 2 triangles side by side. Match the 2 long sides.",
+   "Leave no gap between them.",
+   "Trace the outside: 4 sides, all the same length, 4 corners.",
+   "So they make a square. Circle square."
+  ],
+  "why": "Joined on the long sides, the 2 triangles make 4 equal sides and 4 corners.",
+  "say": [
+   "I join the long sides.",
+   "4 equal sides.",
+   "I made a square."
+  ],
+  "answer": "square",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "wedo-0": {
+  "goal": "We find: the shape the 2 trapezoids make.",
+  "steps": [
+   "Put the 2 trapezoids side by side. Match the 2 long sides.",
+   "Trace the outside and count the sides: 6.",
+   "A shape with 6 sides is a hexagon.",
+   "So they make a hexagon. Circle hexagon."
+  ],
+  "why": "The 2 trapezoids are the 2 halves of a hexagon, so the new shape has 6 sides.",
+  "say": [
+   "I join the long sides.",
+   "I count the sides: 6.",
+   "I made a hexagon."
+  ],
+  "answer": "hexagon"
+ },
+ "youdo-0": {
+  "goal": "We find: the shape the 2 squares make.",
+  "steps": [
+   "Put the 2 squares side by side. Match 2 sides.",
+   "Leave no gap between them.",
+   "Trace the outside: 2 long sides, 2 short sides.",
+   "So they make a rectangle. Circle rectangle."
+  ],
+  "why": "2 squares side by side make 2 long sides and 2 short sides, and that is a rectangle.",
+  "say": [
+   "I joined 2 squares.",
+   "2 long sides, 2 short.",
+   "I made a rectangle."
+  ],
+  "answer": "rectangle"
+ },
+ "youdo-1": {
+  "goal": "We find: how many triangles are in the square.",
+  "steps": [
+   "Look at the 2 dashed lines inside the square.",
+   "Color one small triangle. Say 1.",
+   "Color each next triangle once: 2, 3, 4.",
+   "So there are 4 triangles. Write 4."
+  ],
+  "why": "The 2 dashed lines cut the square into small triangles, and we count each one once.",
+  "say": [
+   "The dashed lines show the pieces.",
+   "I touch each piece once.",
+   "The square has 4 triangles."
+  ],
+  "answer": "4",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  }
 }

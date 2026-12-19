@@ -48,5 +48,201 @@
    "It is QR 6."
   ],
   "answer": "The total is QR 6."
+ },
+ "exit-0": {
+  "goal": "We find: how much money Lina has now.",
+  "steps": [
+   "Draw a bar model: QR 30 and QR 15 together.",
+   "Add them: 30 + 15 = 45. That is QR 45.",
+   "Take away QR 20: 45 − 20 = 25.",
+   "So Lina has QR 25 now."
+  ],
+  "why": "We add what comes in, then take away what goes out.",
+  "say": [
+   "Step 1: add.",
+   "Step 2: take away.",
+   "Lina has QR 25."
+  ],
+  "answer": "QR 25 (30 + 15 = 45, 45 − 20 = 25)",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: the total cost, then Ali's change.",
+  "steps": [
+   "The whole is QR 20. The parts are QR 8, QR 5 and the change.",
+   "First add: 8 + 5 = 13. The total cost is QR 13.",
+   "Count up from QR 13 to QR 20: jump QR 7.",
+   "So the cost is QR 13 and the change is QR 7."
+  ],
+  "why": "The change is the money given minus the total cost.",
+  "say": [
+   "Total first,",
+   "then the change.",
+   "The change is QR 7."
+  ],
+  "answer": "QR 13; QR 7"
+ },
+ "ido-0": {
+  "goal": "We find: how much money Saad has now.",
+  "steps": [
+   "Draw a bar model: QR 15 and QR 12 together.",
+   "Add them: 15 + 12 = 27. That is QR 27.",
+   "Take away QR 17: 27 − 17 = 10.",
+   "So Saad has QR 10 now."
+  ],
+  "why": "We add what comes in, then take away what goes out.",
+  "say": [
+   "Step 1 is the total.",
+   "It is the whole in step 2.",
+   "Saad has QR 10."
+  ],
+  "answer": "QR 10 (15 + 12 = 27, 27 − 17 = 10)"
+ },
+ "ido-1": {
+  "goal": "We find: the change Ali gets from QR 1.",
+  "steps": [
+   "The whole is QR 1, or 100 dh. Parts: 36 dh, 25 dh, change.",
+   "First add: 36 + 25 = 61. The total cost is 61 dh.",
+   "Count up: jump 9 dh to 70 dh. Jump 30 dh to 100 dh.",
+   "Add the jumps: 9 + 30 = 39.",
+   "So the change is 39 dh."
+  ],
+  "why": "The change is the money given minus the total cost.",
+  "say": [
+   "QR 1 is 100 dh.",
+   "Total first, then the change.",
+   "The change is 39 dh."
+  ],
+  "answer": "39 dh (36 + 25 = 61, 100 − 61 = 39)"
+ },
+ "pre-0": {
+  "goal": "We find: the total of QR 15 and QR 12.",
+  "steps": [
+   "Draw a bar model. The parts are QR 15 and QR 12.",
+   "The whole is the total.",
+   "Ones: 5 + 2 = 7. Tens: 10 + 10 = 20.",
+   "So the total is QR 27."
+  ],
+  "why": "The parts together make the whole, so we add them.",
+  "say": [
+   "Total means all together.",
+   "QR 15 + QR 12",
+   "is QR 27."
+  ],
+  "answer": "QR 27"
+ },
+ "pre-1": {
+  "goal": "We find: what is left when QR 7 is taken from QR 20.",
+  "steps": [
+   "Draw a number line. Start at QR 7. Count up to QR 20.",
+   "Jump QR 3 to QR 10. Jump QR 10 to QR 20.",
+   "Add the jumps: 3 + 10 = 13.",
+   "So QR 20 − QR 7 = QR 13."
+  ],
+  "why": "Counting up from the smaller amount finds the gap, which is the difference.",
+  "say": [
+   "Start at QR 7.",
+   "Count up to QR 20.",
+   "It is QR 13."
+  ],
+  "answer": "QR 13"
+ },
+ "wedo-2": {
+  "goal": "We find: the total of 3 prices.",
+  "steps": [
+   "The parts are QR 25, QR 32 and QR 19. The whole is the total.",
+   "Add QR 25 and QR 32 first: 25 + 32 = 57.",
+   "Then add QR 19: 57 + 19 = 76.",
+   "So QR 57 + QR 19 = QR 76."
+  ],
+  "why": "The 3 prices together make the whole, so we add them all.",
+  "say": [
+   "Add 2 prices first.",
+   "Then add the third.",
+   "That is QR 76."
+  ],
+  "answer": "QR 57; QR 57 + QR 19 = QR 76"
+ },
+ "wedo-3": {
+  "goal": "We find: how much Joud has left.",
+  "steps": [
+   "Write QR 64 on top and QR 28 under it, ones under ones.",
+   "Ones: 4 − 8? Not enough. Exchange 1 ten for 10 ones.",
+   "Ones: 14 − 8 = 6. Tens: 5 − 2 = 3.",
+   "Check: 36 + 28 = 64.",
+   "So QR 36 is left."
+  ],
+  "why": "Exchanging 1 ten for 10 ones keeps the amount the same, so we can subtract.",
+  "say": [
+   "4 − 8? I exchange",
+   "1 ten for 10 ones.",
+   "64 − 28 = 36."
+  ],
+  "answer": "QR 36"
+ },
+ "youdo-1": {
+  "goal": "We find: how much money Sara has now.",
+  "steps": [
+   "Draw a bar model: QR 20 and QR 5 together.",
+   "Add them: 20 + 5 = 25. That is QR 25.",
+   "Take away QR 10: 25 − 10 = 15.",
+   "So Sara has QR 15 now."
+  ],
+  "why": "We add what comes in, then take away what goes out.",
+  "say": [
+   "Step 1: add.",
+   "Step 2: take away.",
+   "Sara has QR 15."
+  ],
+  "answer": "QR 25; QR 15"
+ },
+ "youdo-2": {
+  "goal": "We find: the total cost, then Omar's change.",
+  "steps": [
+   "The whole is QR 10. The parts are QR 6, QR 3 and the change.",
+   "First add: 6 + 3 = 9. The total cost is QR 9.",
+   "Count up from QR 9 to QR 10: jump QR 1.",
+   "So the cost is QR 9 and the change is QR 1."
+  ],
+  "why": "The change is the money given minus the total cost.",
+  "say": [
+   "Total first,",
+   "then the change.",
+   "The change is QR 1."
+  ],
+  "answer": "QR 9; QR 1"
+ },
+ "youdo-3": {
+  "goal": "We find: the total of QR 47 and QR 26.",
+  "steps": [
+   "Write the amounts in columns, ones under ones.",
+   "Ones: 7 + 6 = 13. Write 3. Exchange 10 ones for 1 ten.",
+   "Tens: 4 + 2 + 1 = 7.",
+   "So the total is QR 73."
+  ],
+  "why": "10 ones make 1 ten, so the new ten goes in the tens column.",
+  "say": [
+   "Start with the ones.",
+   "10 ones make 1 ten.",
+   "So it is QR 73."
+  ],
+  "answer": "QR 73"
+ },
+ "youdo-5": {
+  "goal": "We find: how much money is left in the box.",
+  "steps": [
+   "The whole is QR 83. Parts: QR 22, QR 37 and what is left.",
+   "First add: 22 + 37 = 59.",
+   "From QR 59: jump QR 1 to QR 60. Jump QR 23 to QR 83.",
+   "Add the jumps: 1 + 23 = 24.",
+   "So QR 24 is left in the box."
+  ],
+  "why": "The money taken and the money left make the whole QR 83.",
+  "say": [
+   "Add what they take.",
+   "Count up to QR 83.",
+   "QR 24 is left."
+  ],
+  "answer": "QR 24 (83 − 22 = 61, 61 − 37 = 24)"
  }
 }

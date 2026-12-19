@@ -78,5 +78,230 @@
    "There are 7 counters."
   ],
   "answer": "There are 7 counters."
+ },
+ "exit-0": {
+  "goal": "We find: 6 − 3 = ? and 16 − 3.",
+  "steps": [
+   "Draw 6 dots. Cross out 3. 3 are left: 6 − 3 = 3.",
+   "16 is 1 ten and 6 ones. The ten stays.",
+   "Take 3 from the ones: 1 ten and 3. 16 − 3 = 13.",
+   "So 6 − 3 = 3 and 16 − 3 = 13."
+  ],
+  "why": "Both take 3 from the same 6 ones. 16 has a ten that stays.",
+  "say": [
+   "16 is 1 ten, 6 ones.",
+   "The ten stays.",
+   "6 − 3 = 3.",
+   "So 16 − 3 = 13."
+  ],
+  "answer": "6 − 3 = 3. 16 − 3 = 13.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: 18 − 2.",
+  "steps": [
+   "You know 8 − 2 = 6.",
+   "18 is 1 ten and 8 ones. The ten stays.",
+   "The ones are 8 − 2 = 6 too.",
+   "1 ten and 6 is 16.",
+   "So 18 − 2 = 16."
+  ],
+  "why": "The ones are the same fact, 8 − 2 = 6, and the ten stays.",
+  "say": [
+   "I use the fact.",
+   "The ten stays.",
+   "8 − 2 = 6.",
+   "So 18 − 2 = 16."
+  ],
+  "answer": "18 − 2 = 16."
+ },
+ "wedo-1": {
+  "goal": "We find: 19 − 4.",
+  "steps": [
+   "You know 9 − 4 = 5.",
+   "19 is 1 ten and 9 ones. The ten stays.",
+   "The ones are 9 − 4 = 5 too.",
+   "1 ten and 5 is 15.",
+   "So 19 − 4 = 15."
+  ],
+  "why": "The ones are the same fact, 9 − 4 = 5, and the ten stays.",
+  "say": [
+   "I use the fact.",
+   "The ten stays.",
+   "9 − 4 = 5.",
+   "So 19 − 4 = 15."
+  ],
+  "answer": "19 − 4 = 15."
+ },
+ "ido-0": {
+  "goal": "We find: 8 − 3.",
+  "steps": [
+   "Start with 8. Draw 8 dots.",
+   "Cross out 3 of them.",
+   "Count the dots left: 5.",
+   "So 8 − 3 = 5."
+  ],
+  "why": "We take away 3, so we count only the ones not crossed out: 8 − 3 = 5.",
+  "say": [
+   "Start with 8.",
+   "Cross out 3.",
+   "5 are left."
+  ],
+  "answer": "8 − 3 = 5."
+ },
+ "youdo-0": {
+  "goal": "We find: 7 − 4.",
+  "steps": [
+   "Start with 7. Draw 7 dots.",
+   "Cross out 4 of them.",
+   "Count the dots left: 3.",
+   "So 7 − 4 = 3."
+  ],
+  "why": "We take away 4, so we count only the ones not crossed out: 7 − 4 = 3.",
+  "say": [
+   "Start with 7.",
+   "Cross out 4.",
+   "3 are left."
+  ],
+  "answer": "7 − 4 = 3."
+ },
+ "ido-1": {
+  "goal": "We find: 18 − 3.",
+  "steps": [
+   "18 is 1 ten and 8 ones.",
+   "The ten stays the same.",
+   "Look at the ones: 8 − 3 = 5.",
+   "1 ten and 5 is 15.",
+   "So 18 − 3 = 15."
+  ],
+  "why": "We take away only ones, so the ten stays: 8 − 3 = 5, and 10 and 5 is 15.",
+  "say": [
+   "18 is 1 ten, 8 ones.",
+   "The ten stays.",
+   "8 − 3 = 5.",
+   "So 18 − 3 = 15."
+  ],
+  "answer": "18 − 3 = 15."
+ },
+ "youdo-1": {
+  "goal": "We find: 17 − 4.",
+  "steps": [
+   "17 is 1 ten and 7 ones.",
+   "The ten stays the same.",
+   "Look at the ones: 7 − 4 = 3.",
+   "1 ten and 3 is 13.",
+   "So 17 − 4 = 13."
+  ],
+  "why": "We take away only ones, so the ten stays: 7 − 4 = 3, and 10 and 3 is 13.",
+  "say": [
+   "17 is 1 ten, 7 ones.",
+   "The ten stays.",
+   "7 − 4 = 3.",
+   "So 17 − 4 = 13."
+  ],
+  "answer": "17 − 4 = 13."
+ },
+ "youdo-2": {
+  "goal": "We find: 15 − 2.",
+  "steps": [
+   "15 is 1 ten and 5 ones.",
+   "The ten stays the same.",
+   "Look at the ones: 5 − 2 = 3.",
+   "1 ten and 3 is 13.",
+   "So 15 − 2 = 13."
+  ],
+  "why": "We take away only ones, so the ten stays: 5 − 2 = 3, and 10 and 3 is 13.",
+  "say": [
+   "15 is 1 ten, 5 ones.",
+   "The ten stays.",
+   "5 − 2 = 3.",
+   "So 15 − 2 = 13."
+  ],
+  "answer": "15 − 2 = 13."
+ },
+ "wedo-0": {
+  "goal": "We find: 7 − 2 = ? and 17 − 2.",
+  "steps": [
+   "Draw 7 dots. Cross out 2. 5 are left: 7 − 2 = 5.",
+   "17 is 1 ten and 7 ones. The ten stays.",
+   "Take 2 from the ones: 1 ten and 5. 17 − 2 = 15.",
+   "So 7 − 2 = 5 and 17 − 2 = 15."
+  ],
+  "why": "Both take 2 from the same 7 ones. 17 has a ten that stays.",
+  "say": [
+   "17 is 1 ten, 7 ones.",
+   "The ten stays.",
+   "7 − 2 = 5.",
+   "So 17 − 2 = 15."
+  ],
+  "answer": "7 − 2 = 5. 17 − 2 = 15."
+ },
+ "wedo-3": {
+  "goal": "We find: 6 − 4 = ? and 16 − 4.",
+  "steps": [
+   "Draw 6 dots. Cross out 4. 2 are left: 6 − 4 = 2.",
+   "16 is 1 ten and 6 ones. The ten stays.",
+   "Take 4 from the ones: 1 ten and 2. 16 − 4 = 12.",
+   "So 6 − 4 = 2 and 16 − 4 = 12."
+  ],
+  "why": "Both take 4 from the same 6 ones. 16 has a ten that stays.",
+  "say": [
+   "16 is 1 ten, 6 ones.",
+   "The ten stays.",
+   "6 − 4 = 2.",
+   "So 16 − 4 = 12."
+  ],
+  "answer": "6 − 4 = 2. 16 − 4 = 12."
+ },
+ "youdo-3": {
+  "goal": "We find: 8 − 1 = ? and 18 − 1.",
+  "steps": [
+   "Draw 8 dots. Cross out 1. 7 are left: 8 − 1 = 7.",
+   "18 is 1 ten and 8 ones. The ten stays.",
+   "Take 1 from the ones: 1 ten and 7. 18 − 1 = 17.",
+   "So 8 − 1 = 7 and 18 − 1 = 17."
+  ],
+  "why": "Both take 1 from the same 8 ones. 18 has a ten that stays.",
+  "say": [
+   "18 is 1 ten, 8 ones.",
+   "The ten stays.",
+   "8 − 1 = 7.",
+   "So 18 − 1 = 17."
+  ],
+  "answer": "8 − 1 = 7. 18 − 1 = 17."
+ },
+ "youdo-4": {
+  "goal": "We find: 9 − 5 = ? and 19 − 5.",
+  "steps": [
+   "Draw 9 dots. Cross out 5. 4 are left: 9 − 5 = 4.",
+   "19 is 1 ten and 9 ones. The ten stays.",
+   "Take 5 from the ones: 1 ten and 4. 19 − 5 = 14.",
+   "So 9 − 5 = 4 and 19 − 5 = 14."
+  ],
+  "why": "Both take 5 from the same 9 ones. 19 has a ten that stays.",
+  "say": [
+   "19 is 1 ten, 9 ones.",
+   "The ten stays.",
+   "9 − 5 = 4.",
+   "So 19 − 5 = 14."
+  ],
+  "answer": "9 − 5 = 4. 19 − 5 = 14."
+ },
+ "youdo-6": {
+  "goal": "We find: 7 − 3 = ? and 17 − 3.",
+  "steps": [
+   "Draw 7 dots. Cross out 3. 4 are left: 7 − 3 = 4.",
+   "17 is 1 ten and 7 ones. The ten stays.",
+   "Take 3 from the ones: 1 ten and 4. 17 − 3 = 14.",
+   "So 7 − 3 = 4 and 17 − 3 = 14."
+  ],
+  "why": "Both take 3 from the same 7 ones. 17 has a ten that stays.",
+  "say": [
+   "17 is 1 ten, 7 ones.",
+   "The ten stays.",
+   "7 − 3 = 4.",
+   "So 17 − 3 = 14."
+  ],
+  "answer": "7 − 3 = 4. 17 − 3 = 14."
  }
 }

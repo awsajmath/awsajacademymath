@@ -49,5 +49,294 @@
    "8 × 7 = 56."
   ],
   "answer": "8 × 7 = 56."
+ },
+ "warm-1": {
+  "goal": "We find: the coordinates of A.",
+  "steps": [
+   "Start at 0. Go along the x-axis to 3, right under A.",
+   "Then go up to A. Count the squares: 2.",
+   "So A is (3, 2): along first, then up."
+  ],
+  "why": "Along first, then up: the first number is always the x-coordinate.",
+  "say": [
+   "Along first, then up.",
+   "Along 3, up 2.",
+   "A is at (3, 2)."
+  ],
+  "answer": "(3, 2)",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "exit-0": {
+  "goal": "We find: 9/12 in simplest form.",
+  "steps": [
+   "List the factors of 9: 1, 3, 9.",
+   "List the factors of 12: 1, 2, 3, 4, 6, 12.",
+   "The biggest common factor is 3.",
+   "9 ÷ 3 = 3 and 12 ÷ 3 = 4.",
+   "So 9/12 = 3/4."
+  ],
+  "why": "Dividing the top and bottom by the same number keeps the same amount.",
+  "say": [
+   "3 goes into 9 and 12.",
+   "Divide top and bottom by 3.",
+   "9/12 = 3/4."
+  ],
+  "answer": "9/12 = 3/4.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: 6/9 in simplest form.",
+  "steps": [
+   "List the factors of 6: 1, 2, 3, 6.",
+   "List the factors of 9: 1, 3, 9.",
+   "The biggest common factor is 3.",
+   "6 ÷ 3 = 2 and 9 ÷ 3 = 3.",
+   "So 6/9 = 2/3."
+  ],
+  "why": "Dividing the top and bottom by the same number keeps the same amount.",
+  "say": [
+   "3 goes into 6 and 9.",
+   "Divide top and bottom by 3.",
+   "6/9 = 2/3."
+  ],
+  "answer": "6/9 = 2/3."
+ },
+ "ido-1": {
+  "goal": "We find: 12/16 in simplest form.",
+  "steps": [
+   "List the factors of 12: 1, 2, 3, 4, 6, 12.",
+   "List the factors of 16: 1, 2, 4, 8, 16.",
+   "The biggest common factor is 4.",
+   "12 ÷ 4 = 3 and 16 ÷ 4 = 4.",
+   "So 12/16 = 3/4."
+  ],
+  "why": "Dividing the top and bottom by the same number keeps the same amount.",
+  "say": [
+   "4 goes into 12 and 16.",
+   "Divide top and bottom by 4.",
+   "12/16 = 3/4."
+  ],
+  "answer": "12/16 = 3/4 (÷ 4 in one step, or ÷ 2 twice)."
+ },
+ "ido-2": {
+  "goal": "We find: 5/10 in simplest form.",
+  "steps": [
+   "List the factors of 5: 1, 5.",
+   "List the factors of 10: 1, 2, 5, 10.",
+   "The biggest common factor is 5.",
+   "5 ÷ 5 = 1 and 10 ÷ 5 = 2.",
+   "So 5/10 = 1/2."
+  ],
+  "why": "Dividing the top and bottom by the same number keeps the same amount.",
+  "say": [
+   "5 goes into 5 and 10.",
+   "Divide top and bottom by 5.",
+   "5/10 = 1/2."
+  ],
+  "answer": "5/10 = 1/2."
+ },
+ "pre-0": {
+  "goal": "We find: 3/4 = ?/12.",
+  "steps": [
+   "Look at the denominators: 4 × 3 = 12.",
+   "Do the same to the numerator: 3 × 3 = 9.",
+   "So 3/4 = 9/12."
+  ],
+  "why": "Multiplying the top and bottom by the same number keeps the same amount.",
+  "say": [
+   "4 × 3 = 12.",
+   "3 × 3 = 9.",
+   "3 fourths = 9 twelfths."
+  ],
+  "answer": "3/4 = 9/12."
+ },
+ "wedo-0": {
+  "goal": "We find: 4/8 in simplest form.",
+  "steps": [
+   "List the factors of 4: 1, 2, 4.",
+   "List the factors of 8: 1, 2, 4, 8.",
+   "The biggest common factor is 4.",
+   "4 ÷ 4 = 1 and 8 ÷ 4 = 2.",
+   "So 4/8 = 1/2."
+  ],
+  "why": "Dividing the top and bottom by the same number keeps the same amount.",
+  "say": [
+   "4 goes into 4 and 8.",
+   "Divide top and bottom by 4.",
+   "4/8 = 1/2."
+  ],
+  "answer": "4/8 = 1/2."
+ },
+ "wedo-1": {
+  "goal": "We find: 6/10 in simplest form.",
+  "steps": [
+   "List the factors of 6: 1, 2, 3, 6.",
+   "List the factors of 10: 1, 2, 5, 10.",
+   "The biggest common factor is 2.",
+   "6 ÷ 2 = 3 and 10 ÷ 2 = 5.",
+   "So 6/10 = 3/5."
+  ],
+  "why": "Dividing the top and bottom by the same number keeps the same amount.",
+  "say": [
+   "2 goes into 6 and 10.",
+   "Divide top and bottom by 2.",
+   "6/10 = 3/5."
+  ],
+  "answer": "6/10 = 3/5."
+ },
+ "wedo-2": {
+  "goal": "We find: 30/42 in simplest form.",
+  "steps": [
+   "List the factors of 30: 1, 2, 3, 5, 6, 10, 15, 30.",
+   "List the factors of 42: 1, 2, 3, 6, 7, 14, 21, 42.",
+   "The biggest common factor is 6.",
+   "30 ÷ 6 = 5 and 42 ÷ 6 = 7.",
+   "So 30/42 = 5/7."
+  ],
+  "why": "Dividing the top and bottom by the same number keeps the same amount.",
+  "say": [
+   "6 goes into 30 and 42.",
+   "Divide top and bottom by 6.",
+   "30/42 = 5/7."
+  ],
+  "answer": "30/42 = 5/7."
+ },
+ "youdo-0": {
+  "goal": "We find: 2/4 in simplest form.",
+  "steps": [
+   "List the factors of 2: 1, 2.",
+   "List the factors of 4: 1, 2, 4.",
+   "The biggest common factor is 2.",
+   "2 ÷ 2 = 1 and 4 ÷ 2 = 2.",
+   "So 2/4 = 1/2."
+  ],
+  "why": "Dividing the top and bottom by the same number keeps the same amount.",
+  "say": [
+   "2 goes into 2 and 4.",
+   "Divide top and bottom by 2.",
+   "2/4 = 1/2."
+  ],
+  "answer": "2/4 = 1/2."
+ },
+ "youdo-1": {
+  "goal": "We find: 3/9 in simplest form.",
+  "steps": [
+   "List the factors of 3: 1, 3.",
+   "List the factors of 9: 1, 3, 9.",
+   "The biggest common factor is 3.",
+   "3 ÷ 3 = 1 and 9 ÷ 3 = 3.",
+   "So 3/9 = 1/3."
+  ],
+  "why": "Dividing the top and bottom by the same number keeps the same amount.",
+  "say": [
+   "3 goes into 3 and 9.",
+   "Divide top and bottom by 3.",
+   "3/9 = 1/3."
+  ],
+  "answer": "3/9 = 1/3."
+ },
+ "youdo-2": {
+  "goal": "We find: 4/10 in simplest form.",
+  "steps": [
+   "List the factors of 4: 1, 2, 4.",
+   "List the factors of 10: 1, 2, 5, 10.",
+   "The biggest common factor is 2.",
+   "4 ÷ 2 = 2 and 10 ÷ 2 = 5.",
+   "So 4/10 = 2/5."
+  ],
+  "why": "Dividing the top and bottom by the same number keeps the same amount.",
+  "say": [
+   "2 goes into 4 and 10.",
+   "Divide top and bottom by 2.",
+   "4/10 = 2/5."
+  ],
+  "answer": "4/10 = 2/5."
+ },
+ "youdo-3": {
+  "goal": "We find: 10/15 in simplest form.",
+  "steps": [
+   "List the factors of 10: 1, 2, 5, 10.",
+   "List the factors of 15: 1, 3, 5, 15.",
+   "The biggest common factor is 5.",
+   "10 ÷ 5 = 2 and 15 ÷ 5 = 3.",
+   "So 10/15 = 2/3."
+  ],
+  "why": "Dividing the top and bottom by the same number keeps the same amount.",
+  "say": [
+   "5 goes into 10 and 15.",
+   "Divide top and bottom by 5.",
+   "10/15 = 2/3."
+  ],
+  "answer": "10/15 = 2/3."
+ },
+ "youdo-4": {
+  "goal": "We find: 18/24 in simplest form.",
+  "steps": [
+   "List the factors of 18: 1, 2, 3, 6, 9, 18.",
+   "List the factors of 24: 1, 2, 3, 4, 6, 8, 12, 24.",
+   "The biggest common factor is 6.",
+   "18 ÷ 6 = 3 and 24 ÷ 6 = 4.",
+   "So 18/24 = 3/4."
+  ],
+  "why": "Dividing the top and bottom by the same number keeps the same amount.",
+  "say": [
+   "6 goes into 18 and 24.",
+   "Divide top and bottom by 6.",
+   "18/24 = 3/4."
+  ],
+  "answer": "18/24 = 3/4."
+ },
+ "youdo-5": {
+  "goal": "We find: 4 12/16 in simplest form.",
+  "steps": [
+   "The whole number 4 stays the same.",
+   "List the factors of 12: 1, 2, 3, 4, 6, 12.",
+   "List the factors of 16: 1, 2, 4, 8, 16.",
+   "The biggest common factor is 4.",
+   "12 ÷ 4 = 3 and 16 ÷ 4 = 4.",
+   "So 4 12/16 = 4 3/4."
+  ],
+  "why": "Dividing the top and bottom by the same number keeps the same amount.",
+  "say": [
+   "The whole number 4 stays.",
+   "4 goes into 12 and 16.",
+   "Divide top and bottom by 4.",
+   "4 12/16 = 4 3/4."
+  ],
+  "answer": "4 12/16 = 4 3/4."
+ },
+ "youdo-7": {
+  "goal": "We find: 2 fractions that simplify to 2/5.",
+  "steps": [
+   "Draw a bar in 5 equal parts. Shade 2.",
+   "Times 2: 2 × 2 = 4 and 5 × 2 = 10.",
+   "Times 3: 2 × 3 = 6 and 5 × 3 = 15.",
+   "So 4/10 and 6/15 both simplify to 2/5."
+  ],
+  "why": "Multiplying the top and bottom by the same number keeps the same amount.",
+  "say": [
+   "Times 2: 4 tenths.",
+   "Times 3: 6 fifteenths.",
+   "Both equal 2 fifths."
+  ],
+  "answer": "For example, 4/10 and 6/15."
+ },
+ "warm-3": {
+  "goal": "We find: 4,527 + 1,386.",
+  "steps": [
+   "Write 4,527 and 1,386 in columns, ones under ones.",
+   "Ones: 7 + 6 = 13. Exchange 10 ones for 1 ten. Write 3.",
+   "Tens: 2 + 8 + 1 = 11. Exchange 10 tens for 1 hundred.",
+   "Hundreds: 5 + 3 + the exchanged 1 = 9.",
+   "So thousands: 4 + 1 = 5. 4,527 + 1,386 = 5,913."
+  ],
+  "why": "10 in one column makes 1 in the next column, so we exchange.",
+  "say": [
+   "Ones under ones.",
+   "10 or more? I exchange.",
+   "2 exchanges.",
+   "4,527 + 1,386 = 5,913."
+  ],
+  "answer": "4,527 + 1,386 = 5,913."
  }
 }

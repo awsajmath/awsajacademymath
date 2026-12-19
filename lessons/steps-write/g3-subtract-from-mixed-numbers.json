@@ -29,5 +29,212 @@
    "It is 8:15."
   ],
   "answer": "The time is 8:15."
+ },
+ "warm-0": {
+  "goal": "We find: 72 − 35.",
+  "steps": [
+   "Write 72 over 35, ones under ones. Ones: 2 is less than 5.",
+   "Exchange 1 ten for 10 ones. Ones: 12 − 5 = 7.",
+   "Tens: 7 is now 6. 6 − 3 = 3.",
+   "So 72 − 35 = 37."
+  ],
+  "why": "Exchanging 1 ten for 10 ones keeps the number the same, so we can take away.",
+  "say": [
+   "Not enough ones: exchange.",
+   "Ones: 12 − 5 = 7.",
+   "Tens: 6 − 3 = 3.",
+   "72 − 35 = 37."
+  ],
+  "answer": "72 − 35 = 37."
+ },
+ "ido-0": {
+  "goal": "We find: 3 3/4 − 2.",
+  "steps": [
+   "3 3/4 is 3 wholes and 3 fourths.",
+   "Cross out 2 whole squares: 3 − 2 = 1 whole left.",
+   "The 3 fourths stay.",
+   "So 3 3/4 − 2 is 1 3/4."
+  ],
+  "why": "We take away wholes, so only the wholes change. The fraction stays.",
+  "say": [
+   "I take wholes.",
+   "The fraction stays.",
+   "3 − 2 = 1.",
+   "The answer is 1 3/4."
+  ],
+  "answer": "3 3/4 − 2 is 1 3/4."
+ },
+ "ido-1": {
+  "goal": "We find: 1 9/10 − 3/10.",
+  "steps": [
+   "1 9/10 is 1 whole and 9 tenths.",
+   "Cross out 3 tenths from the end: 9 − 3 = 6 tenths.",
+   "The 1 whole stays.",
+   "So 1 9/10 − 3/10 = 1 6/10."
+  ],
+  "why": "We take away a fraction, so only the parts change. The wholes stay.",
+  "say": [
+   "I take a fraction.",
+   "The whole stays.",
+   "9 − 3 = 6.",
+   "The answer is 1 6/10."
+  ],
+  "answer": "1 9/10 − 3/10 = 1 6/10."
+ },
+ "wedo-0": {
+  "goal": "We find: 2 2/5 − 1.",
+  "steps": [
+   "2 2/5 is 2 wholes and 2 fifths.",
+   "Cross out 1 whole square: 2 − 1 = 1 whole left.",
+   "The 2 fifths stay.",
+   "So 2 2/5 − 1 is 1 2/5."
+  ],
+  "why": "We take away wholes, so only the wholes change. The fraction stays.",
+  "say": [
+   "I take wholes.",
+   "The fraction stays.",
+   "2 − 1 = 1.",
+   "The answer is 1 2/5."
+  ],
+  "answer": "2 2/5 − 1 is 1 2/5."
+ },
+ "wedo-1": {
+  "goal": "We find: 1 5/7 − 3/7.",
+  "steps": [
+   "1 5/7 is 1 whole and 5 sevenths.",
+   "Cross out 3 sevenths from the end: 5 − 3 = 2 sevenths.",
+   "The 1 whole stays.",
+   "So 1 5/7 − 3/7 = 1 2/7."
+  ],
+  "why": "We take away a fraction, so only the parts change. The wholes stay.",
+  "say": [
+   "I take a fraction.",
+   "The whole stays.",
+   "5 − 3 = 2.",
+   "The answer is 1 2/7."
+  ],
+  "answer": "1 5/7 − 3/7 = 1 2/7."
+ },
+ "wedo-2": {
+  "goal": "We find: 2 4/8 − 7/8.",
+  "steps": [
+   "2 4/8 is 2 wholes and 4 eighths.",
+   "4 eighths are not enough to take away 7 eighths.",
+   "Exchange 1 whole for 8 eighths: 4 + 8 = 12 eighths.",
+   "Now there is 1 whole and 12 eighths.",
+   "Cross out 7 eighths: 12 − 7 = 5 eighths.",
+   "So 2 4/8 − 7/8 = 1 5/8."
+  ],
+  "why": "1 whole is 8 eighths, so we exchange it to get enough parts to take away.",
+  "say": [
+   "Not enough parts.",
+   "Exchange 1 whole.",
+   "12 − 7 = 5.",
+   "The answer is 1 5/8."
+  ],
+  "answer": "2 4/8 − 7/8 = 1 5/8."
+ },
+ "youdo-0": {
+  "goal": "We find: 4 1/3 − 2.",
+  "steps": [
+   "4 1/3 is 4 wholes and 1 third.",
+   "Cross out 2 whole squares: 4 − 2 = 2 wholes left.",
+   "The 1 third stays.",
+   "So 4 1/3 − 2 is 2 1/3."
+  ],
+  "why": "We take away wholes, so only the wholes change. The fraction stays.",
+  "say": [
+   "I take wholes.",
+   "The fraction stays.",
+   "4 − 2 = 2.",
+   "The answer is 2 1/3."
+  ],
+  "answer": "4 1/3 − 2 is 2 1/3."
+ },
+ "youdo-1": {
+  "goal": "We find: 2 5/8 − 2.",
+  "steps": [
+   "2 5/8 is 2 wholes and 5 eighths.",
+   "Cross out 2 whole squares: 2 − 2 = 0 wholes left.",
+   "The 5 eighths stay.",
+   "So 2 5/8 − 2 is 5/8."
+  ],
+  "why": "We take away all the wholes, so only the fraction is left.",
+  "say": [
+   "I take all the wholes.",
+   "2 − 2 = 0.",
+   "Only 5/8 is left."
+  ],
+  "answer": "2 5/8 − 2 is 5/8."
+ },
+ "youdo-2": {
+  "goal": "We find: 2 7/8 − 4/8.",
+  "steps": [
+   "2 7/8 is 2 wholes and 7 eighths.",
+   "Cross out 4 eighths from the end: 7 − 4 = 3 eighths.",
+   "The 2 wholes stay.",
+   "So 2 7/8 − 4/8 = 2 3/8."
+  ],
+  "why": "We take away a fraction, so only the parts change. The wholes stay.",
+  "say": [
+   "I take a fraction.",
+   "The whole stays.",
+   "7 − 4 = 3.",
+   "The answer is 2 3/8."
+  ],
+  "answer": "2 7/8 − 4/8 = 2 3/8."
+ },
+ "youdo-4": {
+  "goal": "We find: 2 3/8 − 6/8.",
+  "steps": [
+   "2 3/8 is 2 wholes and 3 eighths.",
+   "3 eighths are not enough to take away 6 eighths.",
+   "Exchange 1 whole for 8 eighths: 3 + 8 = 11 eighths.",
+   "Now there is 1 whole and 11 eighths.",
+   "Cross out 6 eighths: 11 − 6 = 5 eighths.",
+   "So 2 3/8 − 6/8 = 1 5/8."
+  ],
+  "why": "1 whole is 8 eighths, so we exchange it to get enough parts to take away.",
+  "say": [
+   "Not enough parts.",
+   "Exchange 1 whole.",
+   "11 − 6 = 5.",
+   "The answer is 1 5/8."
+  ],
+  "answer": "2 3/8 − 6/8 = 1 5/8."
+ },
+ "youdo-5": {
+  "goal": "We find: how long the plank is now, 4 2/5 − 4/5.",
+  "steps": [
+   "Cuts off means take away: 4 2/5 − 4/5.",
+   "4 2/5 is 4 wholes and 2 fifths.",
+   "2 fifths are not enough to take away 4 fifths.",
+   "Exchange 1 whole for 5 fifths: 2 + 5 = 7 fifths.",
+   "Cross out 4 fifths: 7 − 4 = 3 fifths.",
+   "So 4 2/5 − 4/5 = 3 3/5. The plank is 3 3/5 m long."
+  ],
+  "why": "1 whole is 5 fifths, so we exchange it to get enough parts to take away.",
+  "say": [
+   "Not enough parts.",
+   "Exchange 1 whole.",
+   "7 − 4 = 3.",
+   "The answer is 3 3/5 m."
+  ],
+  "answer": "The plank is 3 3/5 m long. 4 2/5 − 4/5 = 3 3/5."
+ },
+ "pre-0": {
+  "goal": "We find: the whole and the fraction in 3 and 2 sixths.",
+  "steps": [
+   "The 3 whole bars make the whole number: 3.",
+   "The part bar has 2 of 6 parts shaded: 2/6.",
+   "So 3 2/6 is the whole 3 and the fraction 2/6."
+  ],
+  "why": "A mixed number is wholes and a fraction put together.",
+  "say": [
+   "The whole number is 3.",
+   "The fraction is 2/6.",
+   "3 and 2 sixths."
+  ],
+  "answer": "Whole 3 and fraction 2/6 (3 2/6)."
  }
 }

@@ -335,5 +335,37 @@
    "There are 12 counters."
   ],
   "answer": "There are 12 counters."
+ },
+ "warm-1": {
+  "goal": "We decide: which number is smaller, 12 or 8.",
+  "steps": [
+   "Line up 12 dots and 8 dots, one under the other.",
+   "Match each dot with a partner.",
+   "4 of the 12 dots have no partner.",
+   "The 8 row runs out first. 8 is less than 12.",
+   "So 8 is the smaller number. Circle 8."
+  ],
+  "why": "The row that runs out first has fewer dots, so 8 is less.",
+  "say": [
+   "Match each dot.",
+   "8 runs out first.",
+   "8 is smaller than 12."
+  ],
+  "answer": "8 is smaller than 12. Circle 8."
+ },
+ "warm-3": {
+  "goal": "We find: double 3.",
+  "steps": [
+   "Double 3 is 3 + 3.",
+   "Count 3 dots, then 3 more: 6.",
+   "So double 3 is 6."
+  ],
+  "why": "Double means the same number again: 3 and 3 more.",
+  "say": [
+   "Double 3 is 3 + 3.",
+   "3 and 3 more.",
+   "Double 3 is 6."
+  ],
+  "answer": "Double 3 is 6."
  }
 }

@@ -62,5 +62,193 @@
    "5 + 3 = 8."
   ],
   "answer": "5 + 3 = 8. The missing number is 3."
+ },
+ "ido-0": {
+  "goal": "We find: how many cars there are now.",
+  "steps": [
+   "Draw a bar. The parts are 5 and 3. The whole is ?.",
+   "Add the parts: 5 + 3 = 8.",
+   "So there are 8 cars now."
+  ],
+  "why": "The parts put together make the whole, so we add.",
+  "say": [
+   "The parts are 5 and 3.",
+   "The whole is missing. Add.",
+   "5 + 3 = 8."
+  ],
+  "answer": "5 + 3 = 8 cars."
+ },
+ "ido-1": {
+  "goal": "We find: how many candies Sara has now.",
+  "steps": [
+   "Draw a bar. The parts are 4 and 3. The whole is ?.",
+   "Count on from 4: 5, 6, 7.",
+   "Add the parts: 4 + 3 = 7.",
+   "So Sara has 7 candies now."
+  ],
+  "why": "The parts put together make the whole, so we add.",
+  "say": [
+   "The parts are 4 and 3.",
+   "The whole is missing. Add.",
+   "4 + 3 = 7."
+  ],
+  "answer": "I count on from 4. 4 + 3 = 7 candies."
+ },
+ "ido-2": {
+  "goal": "We find: how many marbles Ali has now.",
+  "steps": [
+   "Draw a bar. The parts are 6 and 3. The whole is ?.",
+   "Add the parts: 6 + 3 = 9.",
+   "So Ali has 9 marbles now."
+  ],
+  "why": "The parts put together make the whole, so we add.",
+  "say": [
+   "The parts are 6 and 3.",
+   "The whole is missing. Add.",
+   "6 + 3 = 9."
+  ],
+  "answer": "6 + 3 = 9 marbles."
+ },
+ "youdo-0": {
+  "goal": "We find: how many children are on the bus now.",
+  "steps": [
+   "Draw a bar. The parts are 6 and 2. The whole is ?.",
+   "Add the parts: 6 + 2 = 8.",
+   "So 8 children are on the bus now."
+  ],
+  "why": "The parts put together make the whole, so we add.",
+  "say": [
+   "The parts are 6 and 2.",
+   "The whole is missing. Add.",
+   "6 + 2 = 8."
+  ],
+  "answer": "6 + 2 = 8 children."
+ },
+ "youdo-2": {
+  "goal": "We find: how many shells Saad has now.",
+  "steps": [
+   "Draw a bar. The parts are 5 and 2. The whole is ?.",
+   "Add the parts: 5 + 2 = 7.",
+   "So Saad has 7 shells now."
+  ],
+  "why": "The parts put together make the whole, so we add.",
+  "say": [
+   "The parts are 5 and 2.",
+   "The whole is missing. Add.",
+   "5 + 2 = 7."
+  ],
+  "answer": "5 + 2 = 7 shells."
+ },
+ "exit-0": {
+  "goal": "We find: 7 + 3.",
+  "steps": [
+   "Start at 7 on the number track.",
+   "Make 3 jumps of 1: 8, 9, 10.",
+   "You land on 10.",
+   "So 7 + 3 = 10."
+  ],
+  "why": "Each jump is 1 more, so 3 jumps from 7 lands on 10.",
+  "say": [
+   "Start at 7.",
+   "Count on 3: 8, 9, 10.",
+   "7 + 3 = 10."
+  ],
+  "answer": "7 + 3 = 10.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "pre-2": {
+  "goal": "We find: how many in all.",
+  "steps": [
+   "The top row is full: 5.",
+   "Start at 5. Count on 2: 6, 7.",
+   "So there are 7 in all. 5 + 2 = 7."
+  ],
+  "why": "The top row is 5, so we count on 2 more from 5.",
+  "say": [
+   "The top row is 5.",
+   "Count on 2: 6, 7.",
+   "There are 7."
+  ],
+  "answer": "There are 7. 5 + 2 = 7."
+ },
+ "wedo-0": {
+  "goal": "We find: 6 + 4.",
+  "steps": [
+   "Start at 6 on the number track.",
+   "Make 4 jumps of 1: 7, 8, 9, 10.",
+   "You land on 10.",
+   "So 6 + 4 = 10."
+  ],
+  "why": "Each jump is 1 more, so 4 jumps from 6 lands on 10.",
+  "say": [
+   "Start at 6.",
+   "Count on 4.",
+   "6 + 4 = 10."
+  ],
+  "answer": "6 + 4 = 10."
+ },
+ "wedo-1": {
+  "goal": "We find: 3 + 4.",
+  "steps": [
+   "Start at 3 on the number track. Ring it.",
+   "Make 4 jumps of 1: 4, 5, 6, 7.",
+   "You land on 7.",
+   "So 3 + 4 = 7."
+  ],
+  "why": "Each jump is 1 more, so 4 jumps from 3 lands on 7.",
+  "say": [
+   "Start at 3.",
+   "Count on 4.",
+   "3 + 4 = 7."
+  ],
+  "answer": "3 + 4 = 7."
+ },
+ "youdo-1": {
+  "goal": "We find: 7 + 2.",
+  "steps": [
+   "Start at 7 on the number track.",
+   "Make 2 jumps of 1: 8, 9.",
+   "You land on 9.",
+   "So 7 + 2 = 9."
+  ],
+  "why": "Each jump is 1 more, so 2 jumps from 7 lands on 9.",
+  "say": [
+   "Start at 7.",
+   "Count on 2: 8, 9.",
+   "7 + 2 = 9."
+  ],
+  "answer": "7 + 2 = 9."
+ },
+ "youdo-3": {
+  "goal": "We find: 4 + 4.",
+  "steps": [
+   "Start at 4 on the number track. Ring it.",
+   "Make 4 jumps of 1: 5, 6, 7, 8.",
+   "You land on 8.",
+   "So 4 + 4 = 8."
+  ],
+  "why": "Each jump is 1 more, so 4 jumps from 4 lands on 8.",
+  "say": [
+   "Start at 4.",
+   "Count on 4.",
+   "4 + 4 = 8."
+  ],
+  "answer": "4 + 4 = 8."
+ },
+ "warm-1": {
+  "goal": "We find: 5 take away 2. How many are left.",
+  "steps": [
+   "Start with 5. Draw 5 dots.",
+   "Cross out 2 of them.",
+   "Count the dots left: 3.",
+   "So 5 − 2 = 3."
+  ],
+  "why": "We take away 2, so we count only the ones not crossed out: 5 − 2 = 3.",
+  "say": [
+   "Start with 5.",
+   "Cross out 2.",
+   "3 are left."
+  ],
+  "answer": "3 are left: 5 − 2 = 3."
  }
 }

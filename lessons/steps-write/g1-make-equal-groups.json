@@ -61,5 +61,107 @@
    "There are 10 counters."
   ],
   "answer": "There are 10 counters."
+ },
+ "exit-0": {
+  "goal": "We find: how many groups, and how many in each.",
+  "steps": [
+   "Count the groups: 5. There are 5 groups.",
+   "Count 1 group: 4. Each group has 4.",
+   "The first number is the groups. The second is in each.",
+   "So there are 5 equal groups of 4."
+  ],
+  "why": "We count the groups first, then how many are in 1 group.",
+  "say": [
+   "I count the groups first.",
+   "Then how many in each.",
+   "5 equal groups of 4."
+  ],
+  "answer": "There are 5 equal groups of 4.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: how many groups, and how many in each.",
+  "steps": [
+   "Count the plates: 3. There are 3 groups.",
+   "Count 1 plate: 5. Each group has 5.",
+   "The first number is the groups. The second is in each.",
+   "So there are 3 equal groups of 5."
+  ],
+  "why": "We count the groups first, then how many are in 1 group.",
+  "say": [
+   "I count the groups first.",
+   "Then how many in each.",
+   "3 equal groups of 5."
+  ],
+  "answer": "There are 3 equal groups of 5.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-0": {
+  "goal": "We find: how many groups, and how many in each.",
+  "steps": [
+   "Count the dice: 2. There are 2 groups.",
+   "Count the dots on 1 die: 4. Each group has 4.",
+   "The first number is the groups. The second is in each.",
+   "So there are 2 equal groups of 4."
+  ],
+  "why": "We count the groups first, then how many are in 1 group.",
+  "say": [
+   "I count the groups first.",
+   "Then how many in each.",
+   "2 equal groups of 4."
+  ],
+  "answer": "There are 2 equal groups of 4.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-3": {
+  "goal": "We find: how many groups, and how many in each.",
+  "steps": [
+   "Count the rings: 3. There are 3 groups.",
+   "Count 1 ring: 10. Each group has 10.",
+   "The first number is the groups. The second is in each.",
+   "So there are 3 equal groups of 10."
+  ],
+  "why": "We count the groups first, then how many are in 1 group.",
+  "say": [
+   "I count the groups first.",
+   "Then how many in each.",
+   "3 equal groups of 10."
+  ],
+  "answer": "There are 3 equal groups of 10.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-0": {
+  "goal": "We find: how many groups, and how many in each.",
+  "steps": [
+   "Count the plates: 5. There are 5 groups.",
+   "Count 1 plate: 2. Each group has 2.",
+   "The first number is the groups. The second is in each.",
+   "So there are 5 equal groups of 2."
+  ],
+  "why": "We count the groups first, then how many are in 1 group.",
+  "say": [
+   "I count the groups first.",
+   "Then how many in each.",
+   "5 equal groups of 2."
+  ],
+  "answer": "There are 5 equal groups of 2.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-1": {
+  "goal": "We find: how many groups, and how many in each.",
+  "steps": [
+   "Count the rings: 2. There are 2 groups.",
+   "Count 1 ring: 5. Each group has 5.",
+   "The first number is the groups. The second is in each.",
+   "So there are 2 equal groups of 5."
+  ],
+  "why": "We count the groups first, then how many are in 1 group.",
+  "say": [
+   "I count the groups first.",
+   "Then how many in each.",
+   "2 equal groups of 5."
+  ],
+  "answer": "There are 2 equal groups of 5.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  }
 }

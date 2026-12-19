@@ -45,5 +45,24 @@
    "347 rounds to 350."
   ],
   "answer": "347 rounds to 350."
+ },
+ "warm-1": {
+  "goal": "We find: 456 + 278 = .",
+  "steps": [
+   "Write 456 over 278, ones under ones.",
+   "Ones: 6 + 8 = 14. Exchange 10 ones for 1 ten. 4 ones left.",
+   "Tens: 5 + 7 + the exchanged 1 = 13.",
+   "Exchange 10 tens for 1 hundred. 3 tens left.",
+   "Hundreds: 4 + 2 + the exchanged 1 = 7.",
+   "So 456 + 278 = 734."
+  ],
+  "why": "10 in one column make 1 in the next column, so we exchange and add it there.",
+  "say": [
+   "Ones: 6 + 8 = 14.",
+   "5 + 7 + 1 = 13.",
+   "4 + 2 + 1 = 7.",
+   "456 + 278 = 734."
+  ],
+  "answer": "456 + 278 = 734."
  }
 }

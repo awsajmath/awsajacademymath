@@ -65,5 +65,59 @@
    "7 × 8 = 56."
   ],
   "answer": "7 × 8 = 56."
+ },
+ "youdo-2": {
+  "goal": "We find: the dinners in 5 days.",
+  "steps": [
+   "The story is 134 × 5.",
+   "Write 134 with 5 under the ones.",
+   "Ones: 4 × 5 = 20. Write 0, exchange 2 tens.",
+   "Tens: 3 × 5 = 15. Add 2: 17. Write 7, exchange 1 hundred.",
+   "Hundreds: 1 × 5 = 5. Add 1: 6.",
+   "So 134 × 5 = 670 dinners."
+  ],
+  "why": "Each place is multiplied by 5, and 10 of one place make 1 of the next.",
+  "say": [
+   "Start with the ones.",
+   "10 or more: exchange.",
+   "Add the exchanged digit."
+  ],
+  "answer": "134 × 5 = 670 dinners."
+ },
+ "warm-2": {
+  "goal": "We find: 470 + 299 = .",
+  "steps": [
+   "Write 470 over 299, ones under ones.",
+   "Ones: 0 + 9 = 9.",
+   "Tens: 7 + 9 = 16. Exchange 10 tens for 1 hundred. 6 tens left.",
+   "Hundreds: 4 + 2 + the exchanged 1 = 7.",
+   "So 470 + 299 = 769."
+  ],
+  "why": "10 tens make 1 hundred, so we exchange them and add the hundred to the hundreds.",
+  "say": [
+   "Add the ones, then the tens.",
+   "16 tens: exchange 10 tens.",
+   "10 tens make 1 hundred.",
+   "470 + 299 = 769."
+  ],
+  "answer": "470 + 299 = 769."
+ },
+ "ido-0": {
+  "goal": "We find: how far the plane flies in 12 flights.",
+  "steps": [
+   "The story is 1,497 × 12. Write 1,497 with 12 under it.",
+   "Ones row: 1,497 × 2 = 2,994. Exchange 1 ten, then 1 hundred.",
+   "Tens row: write 0 first. 1,497 × 10 = 14,970.",
+   "Add the 2 rows: 2,994 + 14,970 = 17,964.",
+   "So the plane flies 17,964 miles."
+  ],
+  "why": "12 flights of 1,497 miles is 12 equal groups, so we multiply.",
+  "say": [
+   "12 flights of 1,497.",
+   "Ones row, then tens row.",
+   "Add the 2 rows.",
+   "It flies 17,964 miles."
+  ],
+  "answer": "14,970 + 2,994 = 17,964. The plane flies 17,964 miles."
  }
 }

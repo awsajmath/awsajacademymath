@@ -104,5 +104,20 @@
    "28 + 2 = 30."
   ],
   "answer": "8 + 2 = 10. 28 + 2 = 30."
+ },
+ "ido-0": {
+  "goal": "We find: 6 + 4 = ? and 16 + 4.",
+  "steps": [
+   "6 + 4: start at 6. Jump 4 to the next ten: 10.",
+   "16 + 4: start at 16. Jump 4 to the next ten: 20.",
+   "So 6 + 4 = 10 and 16 + 4 = 20."
+  ],
+  "why": "6 and 4 make 10, so 16 and 4 make the next ten, 20.",
+  "say": [
+   "6 and 4 make 10.",
+   "16 + 4 makes the next 10.",
+   "16 + 4 = 20."
+  ],
+  "answer": "6 + 4 = 10. 16 + 4 = 20."
  }
 }

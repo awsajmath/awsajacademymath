@@ -74,5 +74,58 @@
    "9 × 8 = 72."
   ],
   "answer": "9 × 8 = 72."
+ },
+ "warm-1": {
+  "goal": "We find: the value of the 7 in 47,215.",
+  "steps": [
+   "Write 47,215 in a place value chart.",
+   "The 7 is in the thousands place.",
+   "7 thousands is 7,000.",
+   "So the 7 is worth 7,000."
+  ],
+  "why": "The 7 is in the thousands place, so it is worth 7 thousands.",
+  "say": [
+   "Find the 7.",
+   "It is in the thousands.",
+   "It is worth 7,000."
+  ],
+  "answer": "The 7 in 47,215 is worth 7,000."
+ },
+ "youdo-5": {
+  "goal": "We find: 6,254 − 2,138 = .",
+  "steps": [
+   "Write 6,254 over 2,138, ones under ones.",
+   "Ones: 4 − 8? Exchange 1 ten for 10 ones. 14 − 8 = 6.",
+   "Tens: 4 − 3 = 1. Hundreds: 2 − 1 = 1.",
+   "Thousands: 6 − 2 = 4.",
+   "So 6,254 − 2,138 = 4,116."
+  ],
+  "why": "Exchanging keeps the number the same, so each column has enough to take away.",
+  "say": [
+   "Ones under ones.",
+   "Not enough? Exchange.",
+   "Top take away bottom.",
+   "6,254 − 2,138 = 4,116."
+  ],
+  "answer": "6,254 − 2,138 = 4,116."
+ },
+ "youdo-0": {
+  "goal": "We find: 3,425 + 2,316.",
+  "steps": [
+   "Write 3,425 and 2,316 in a chart, ones under ones.",
+   "Ones: 5 + 6 = 11. Write 1, exchange 10 ones for 1 ten.",
+   "Tens: 2 + 1 + the exchanged 1 = 4.",
+   "Hundreds: 4 + 3 = 7.",
+   "Thousands: 3 + 2 = 5.",
+   "So 3,425 + 2,316 = 5,741."
+  ],
+  "why": "10 ones make 1 ten, so the exchange keeps the total the same.",
+  "say": [
+   "Ones under ones.",
+   "10 ones make 1 ten.",
+   "I exchange.",
+   "3,425 + 2,316 = 5,741."
+  ],
+  "answer": "3,425 + 2,316 = 5,741."
  }
 }

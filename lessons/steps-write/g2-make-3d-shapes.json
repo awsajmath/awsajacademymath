@@ -14,5 +14,74 @@
    "10 and 5 is 15."
   ],
   "answer": "6 + 9 = 15."
+ },
+ "warm-2": {
+  "goal": "We find: what is left when 20 dh is taken from 50 dh.",
+  "steps": [
+   "Draw a number line. Start at 20 dh. Count up to 50 dh.",
+   "Jump 30 dh from 20 dh to 50 dh.",
+   "Check: 20 + 30 = 50.",
+   "So 50 dh − 20 dh = 30 dh."
+  ],
+  "why": "Counting up from the smaller amount finds the gap, which is the difference.",
+  "say": [
+   "5 tens take away 2 tens",
+   "is 3 tens.",
+   "It is 30 dirhams."
+  ],
+  "answer": "30 dh"
+ },
+ "exit-0": {
+  "goal": "We find: how many straws and clay balls make a square-based pyramid.",
+  "steps": [
+   "Each straw is an edge. Each clay ball is a vertex.",
+   "Straws: 4 edges around the bottom, 4 going up. 4 + 4 = 8.",
+   "Clay balls: 4 vertices around the bottom, 1 at the top.",
+   "4 + 1 = 5.",
+   "So we need 8 straws and 5 clay balls."
+  ],
+  "why": "One straw makes each edge and one clay ball makes each vertex.",
+  "say": [
+   "Straws are edges.",
+   "Clay balls are vertices.",
+   "8 straws and 5 clay balls."
+  ],
+  "answer": "8 straws and 5 clay balls.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "pre-1": {
+  "goal": "We find: how many faces a cube has.",
+  "steps": [
+   "A face is a flat surface. Dashed lines show the back.",
+   "Count the top and the bottom: 2.",
+   "Count the faces around the sides: 4.",
+   "2 + 4 = 6.",
+   "So a cube has 6 faces."
+  ],
+  "why": "We count each part once, so every face is counted, hidden ones too.",
+  "say": [
+   "A face is flat.",
+   "Top and bottom: 2.",
+   "Around the sides: 4.",
+   "A cube has 6 faces."
+  ],
+  "answer": "A cube has 6 faces."
+ },
+ "warm-3": {
+  "goal": "We find: 34 + 25 = .",
+  "steps": [
+   "Write 34 and 25 in columns, ones under ones.",
+   "Ones: 4 + 5 = 9.",
+   "Tens: 3 + 2 = 5. That is 50.",
+   "So 34 + 25 = 59."
+  ],
+  "why": "We add ones to ones and tens to tens, so each place is right.",
+  "say": [
+   "Ones under ones.",
+   "4 + 5 = 9.",
+   "3 + 2 = 5 tens.",
+   "34 + 25 = 59."
+  ],
+  "answer": "34 + 25 = 59."
  }
 }

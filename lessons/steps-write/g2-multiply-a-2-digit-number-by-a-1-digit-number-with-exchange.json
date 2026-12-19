@@ -78,5 +78,229 @@
    "It is half past 2."
   ],
   "answer": "The time is half past 2."
+ },
+ "exit-0": {
+  "goal": "We find: 7 × 3, 20 × 3 and 27 × 3.",
+  "steps": [
+   "Partition 27: 20 + 7.",
+   "7 × 3 = 21.",
+   "20 × 3 = 60.",
+   "Add the parts: 60 + 21 = 81.",
+   "So 27 × 3 = 81."
+  ],
+  "why": "27 is 20 and 7, so 3 groups of 27 are 3 groups of 20 and 3 groups of 7.",
+  "say": [
+   "Partition 27 into 20 and 7.",
+   "Multiply each part by 3.",
+   "60 + 21 = 81."
+  ],
+  "answer": "7 × 3 = 21, 20 × 3 = 60, 27 × 3 = 81.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: 45 × 3 = .",
+  "steps": [
+   "Partition 45: 40 + 5.",
+   "5 × 3 = 15.",
+   "40 × 3 = 120.",
+   "Add the parts: 120 + 15 = 135.",
+   "So 45 × 3 = 135."
+  ],
+  "why": "45 is 40 and 5, so 3 groups of 45 are 3 groups of 40 and 3 groups of 5.",
+  "say": [
+   "Partition 45 into 40 and 5.",
+   "Multiply each part by 3.",
+   "120 + 15 = 135."
+  ],
+  "answer": "45 × 3 = 135.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: how many rolls are on 4 shelves of 24.",
+  "steps": [
+   "The story is 24 × 4.",
+   "Partition 24: 20 + 4.",
+   "4 × 4 = 16.",
+   "20 × 4 = 80.",
+   "Add the parts: 80 + 16 = 96.",
+   "So there are 96 rolls."
+  ],
+  "why": "24 is 20 and 4, so 4 groups of 24 are 4 groups of 20 and 4 groups of 4.",
+  "say": [
+   "Partition 24 into 20 and 4.",
+   "Multiply each part by 4.",
+   "80 + 16 = 96."
+  ],
+  "answer": "4 × 4 = 16, 20 × 4 = 80, 80 + 16 = 96. There are 96 rolls."
+ },
+ "ido-1": {
+  "goal": "We find: 26 × 3 = .",
+  "steps": [
+   "Partition 26: 20 + 6.",
+   "6 × 3 = 18.",
+   "20 × 3 = 60.",
+   "Add the parts: 60 + 18 = 78.",
+   "So 26 × 3 = 78."
+  ],
+  "why": "26 is 20 and 6, so 3 groups of 26 are 3 groups of 20 and 3 groups of 6.",
+  "say": [
+   "Partition 26 into 20 and 6.",
+   "Multiply each part by 3.",
+   "60 + 18 = 78."
+  ],
+  "answer": "6 × 3 = 18, 20 × 3 = 60, 60 + 18 = 78. So 26 × 3 = 78."
+ },
+ "pre-2": {
+  "goal": "We find: 23 × 2 = .",
+  "steps": [
+   "Partition 23: 20 + 3.",
+   "3 × 2 = 6.",
+   "20 × 2 = 40.",
+   "Add the parts: 40 + 6 = 46.",
+   "So 23 × 2 = 46."
+  ],
+  "why": "23 is 20 and 3, so 2 groups of 23 are 2 groups of 20 and 2 groups of 3.",
+  "say": [
+   "Partition 23 into 20 and 3.",
+   "Multiply each part by 2.",
+   "40 + 6 = 46."
+  ],
+  "answer": "23 × 2 = 46."
+ },
+ "wedo-2": {
+  "goal": "We find: 10 × 4, 4 × 4 and 14 × 4.",
+  "steps": [
+   "Partition 14: 10 + 4.",
+   "10 × 4 = 40.",
+   "4 × 4 = 16.",
+   "Add the parts: 40 + 16 = 56.",
+   "So 14 × 4 = 56."
+  ],
+  "why": "14 is 10 and 4, so 4 groups of 14 are 4 groups of 10 and 4 groups of 4.",
+  "say": [
+   "Partition 14 into 10 and 4.",
+   "Multiply each part by 4.",
+   "40 + 16 = 56."
+  ],
+  "answer": "10 × 4 = 40, 4 × 4 = 16, 14 × 4 = 56."
+ },
+ "youdo-0": {
+  "goal": "We find: how many marbles are in 5 jars of 23.",
+  "steps": [
+   "The story is 23 × 5.",
+   "Partition 23: 20 + 3.",
+   "5 × 3 = 15.",
+   "5 × 20 = 100.",
+   "Add the parts: 100 + 15 = 115.",
+   "So there are 115 marbles."
+  ],
+  "why": "23 is 20 and 3, so 5 groups of 23 are 5 groups of 20 and 5 groups of 3.",
+  "say": [
+   "Partition 23 into 20 and 3.",
+   "Multiply each part by 5.",
+   "100 + 15 = 115."
+  ],
+  "answer": "5 × 3 = 15, 5 × 20 = 100, 100 + 15 = 115. There are 115 marbles."
+ },
+ "youdo-1": {
+  "goal": "We find: 3 × 4, 3 × 20 and 3 × 24.",
+  "steps": [
+   "Partition 24: 20 + 4.",
+   "3 × 4 = 12.",
+   "3 × 20 = 60.",
+   "Add the parts: 60 + 12 = 72.",
+   "So 3 × 24 = 72."
+  ],
+  "why": "24 is 20 and 4, so 3 groups of 24 are 3 groups of 20 and 3 groups of 4.",
+  "say": [
+   "Partition 24 into 20 and 4.",
+   "Multiply each part by 3.",
+   "60 + 12 = 72."
+  ],
+  "answer": "3 × 4 = 12, 3 × 20 = 60, 3 × 24 = 72."
+ },
+ "youdo-2": {
+  "goal": "We find: 4 × 5, 4 × 30 and 35 × 4.",
+  "steps": [
+   "Partition 35: 30 + 5.",
+   "4 × 5 = 20.",
+   "4 × 30 = 120.",
+   "Add the parts: 120 + 20 = 140.",
+   "So 35 × 4 = 140."
+  ],
+  "why": "35 is 30 and 5, so 4 groups of 35 are 4 groups of 30 and 4 groups of 5.",
+  "say": [
+   "Partition 35 into 30 and 5.",
+   "Multiply each part by 4.",
+   "120 + 20 = 140."
+  ],
+  "answer": "4 × 5 = 20, 4 × 30 = 120, 35 × 4 = 140."
+ },
+ "youdo-3": {
+  "goal": "We find: 3 × 17 = .",
+  "steps": [
+   "Partition 17: 10 + 7.",
+   "7 × 3 = 21.",
+   "10 × 3 = 30.",
+   "Add the parts: 30 + 21 = 51.",
+   "So 3 × 17 = 51."
+  ],
+  "why": "17 is 10 and 7, so 3 groups of 17 are 3 groups of 10 and 3 groups of 7.",
+  "say": [
+   "Partition 17 into 10 and 7.",
+   "Multiply each part by 3.",
+   "30 + 21 = 51."
+  ],
+  "answer": "3 × 17 = 51."
+ },
+ "youdo-4": {
+  "goal": "We find: 34 × 4 = .",
+  "steps": [
+   "Partition 34: 30 + 4.",
+   "4 × 4 = 16.",
+   "30 × 4 = 120.",
+   "Add the parts: 120 + 16 = 136.",
+   "So 34 × 4 = 136."
+  ],
+  "why": "34 is 30 and 4, so 4 groups of 34 are 4 groups of 30 and 4 groups of 4.",
+  "say": [
+   "Partition 34 into 30 and 4.",
+   "Multiply each part by 4.",
+   "120 + 16 = 136."
+  ],
+  "answer": "34 × 4 = 136."
+ },
+ "youdo-5": {
+  "goal": "We find: 25 × 5 = .",
+  "steps": [
+   "Partition 25: 20 + 5.",
+   "5 × 5 = 25.",
+   "20 × 5 = 100.",
+   "Add the parts: 100 + 25 = 125.",
+   "So 25 × 5 = 125."
+  ],
+  "why": "25 is 20 and 5, so 5 groups of 25 are 5 groups of 20 and 5 groups of 5.",
+  "say": [
+   "Partition 25 into 20 and 5.",
+   "Multiply each part by 5.",
+   "100 + 25 = 125."
+  ],
+  "answer": "25 × 5 = 125."
+ },
+ "warm-0": {
+  "goal": "We find: 45 + 8.",
+  "steps": [
+   "Start at 45. 45 needs 5 to make 50.",
+   "8 is 5 and 3. Jump 5 to 50.",
+   "Then jump 3 more: 50 + 3 = 53.",
+   "So 45 + 8 = 53."
+  ],
+  "why": "We made the next ten first: 45 + 5 = 50. Then 3 more is 53.",
+  "say": [
+   "45 needs 5 to make 50.",
+   "8 is 5 and 3.",
+   "50 + 3 = 53."
+  ],
+  "answer": "45 + 8 = 53."
  }
 }

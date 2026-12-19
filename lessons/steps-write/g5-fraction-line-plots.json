@@ -45,5 +45,56 @@
    "6,750 rounds to 7,000."
   ],
   "answer": "6,750 rounds to 7,000."
+ },
+ "ido-0": {
+  "goal": "We find: how many crayons are 2 inches long.",
+  "steps": [
+   "Each X is 1 of the crayons.",
+   "Find 2 on the number line.",
+   "Touch each X above 2 and count: 1, 2, 3.",
+   "So 3 crayons are 2 inches long."
+  ],
+  "why": "Each X is 1 of the crayons, so the Xs above 2 show how many are 2 inches long.",
+  "say": [
+   "Each X is 1 thing.",
+   "Count the Xs above 2.",
+   "There are 3."
+  ],
+  "answer": "3 crayons are 2 inches long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-0": {
+  "goal": "We find: how many paper strips are 1 inch long.",
+  "steps": [
+   "Each X is 1 of the paper strips.",
+   "Find 1 on the number line.",
+   "Touch each X above 1 and count: 1, 2, 3.",
+   "So 3 paper strips are 1 inch long."
+  ],
+  "why": "Each X is 1 of the paper strips, so the Xs above 1 show how many are 1 inch long.",
+  "say": [
+   "Each X is 1 thing.",
+   "Count the Xs above 1.",
+   "There are 3."
+  ],
+  "answer": "3 paper strips are 1 inch long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "warm-1": {
+  "goal": "We find: how many cubes there are.",
+  "steps": [
+   "1 layer has 2 rows of 4 cubes: 4 × 2 = 8.",
+   "There are 2 layers.",
+   "Multiply: 8 × 2 = 16.",
+   "So there are 16 cubes."
+  ],
+  "why": "Counting 1 layer, then the layers, counts every cube once, even hidden ones.",
+  "say": [
+   "I count 1 layer.",
+   "Then I count the layers.",
+   "8 × 2 = 16 cubes."
+  ],
+  "answer": "There are 16 cubes.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  }
 }

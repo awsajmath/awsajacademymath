@@ -89,5 +89,220 @@
    "It is 6:15."
   ],
   "answer": "The time is 6:15."
+ },
+ "exit-0": {
+  "goal": "We find: what 1 interval is worth, then the mass.",
+  "steps": [
+   "From 1 kg to 2 kg is 1,000 g. There are 10 small steps.",
+   "1,000 ÷ 10 = 100, so 1 interval is 100 g.",
+   "Start at 1 kg, the last label before the arrow.",
+   "Count on: 100, 200, 300, 400, 500.",
+   "So each interval is 100 g. The mass is 1 kg 500 g."
+  ],
+  "why": "1 kg is 1,000 g, so 10 equal intervals are 100 g each.",
+  "say": [
+   "1 kg = 1,000 g.",
+   "Each interval is 100 g.",
+   "1 kg 500 g."
+  ],
+  "answer": "Each interval is 100 g. The mass is 1 kg 500 g.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: the mass in kg.",
+  "steps": [
+   "The numbers on this dial are kilograms.",
+   "The arrow is right on a labeled mark.",
+   "Read the label: 3.",
+   "So the mass is 3 kg."
+  ],
+  "why": "The arrow is on a labeled mark, so the label is the reading.",
+  "say": [
+   "The numbers are kilograms.",
+   "The arrow is on 3.",
+   "The mass is 3 kg."
+  ],
+  "answer": "The mass is 3 kg."
+ },
+ "ido-1": {
+  "goal": "We find: what each interval is worth.",
+  "steps": [
+   "From 1 kg to 2 kg is 1,000 g.",
+   "There are 10 small steps, all the same size.",
+   "So 1,000 ÷ 10 = 100. Each interval is 100 g."
+  ],
+  "why": "The 10 equal intervals share 1,000 g.",
+  "say": [
+   "1 kg is 1,000 g.",
+   "There are 10 intervals.",
+   "Each is 100 g."
+  ],
+  "answer": "1,000 g ÷ 10 = 100 g. Each interval is 100 g."
+ },
+ "youdo-4": {
+  "goal": "We find: what each interval is worth.",
+  "steps": [
+   "From 2 kg to 3 kg is 1,000 g.",
+   "There are 5 small steps, all the same size.",
+   "So 1,000 ÷ 5 = 200. Each interval is 200 g."
+  ],
+  "why": "The 5 equal intervals share 1,000 g.",
+  "say": [
+   "1 kg is 1,000 g.",
+   "There are 5 intervals.",
+   "Each is 200 g."
+  ],
+  "answer": "1,000 g ÷ 5 = 200 g. Each interval is 200 g."
+ },
+ "ido-2": {
+  "goal": "We find: the mass in kilograms and grams.",
+  "steps": [
+   "From 2 kg to 3 kg is 1,000 g. There are 10 small steps.",
+   "1,000 ÷ 10 = 100, so each step is 100 g.",
+   "Start at 2 kg, the last label before the pointer.",
+   "Count on: 100.",
+   "So the mass is 2 kg 100 g."
+  ],
+  "why": "1 kg is 1,000 g, so 10 equal steps are 100 g each.",
+  "say": [
+   "Each step is 100 g.",
+   "I count on from 2 kg.",
+   "2 kg 100 g."
+  ],
+  "answer": "The mass is 2 kg 100 g."
+ },
+ "wedo-0": {
+  "goal": "We find: the mass in kilograms and grams.",
+  "steps": [
+   "From 1 kg to 2 kg is 1,000 g. There are 10 small steps.",
+   "1,000 ÷ 10 = 100, so each step is 100 g.",
+   "Start at 1 kg, the last label before the arrow.",
+   "Count on: 100, 200, 300, 400, 500.",
+   "So the mass is 1 kg 500 g."
+  ],
+  "why": "1 kg is 1,000 g, so 10 equal steps are 100 g each.",
+  "say": [
+   "Each step is 100 g.",
+   "I count on from 1 kg.",
+   "1 kg 500 g."
+  ],
+  "answer": "The mass is 1 kg 500 g."
+ },
+ "wedo-1": {
+  "goal": "We find: the mass in kilograms and grams.",
+  "steps": [
+   "From 1 kg to 2 kg is 1,000 g. There are 10 small steps.",
+   "1,000 ÷ 10 = 100, so each step is 100 g.",
+   "Start at 1 kg, the last label before the pointer.",
+   "Count on: 100, 200, 300.",
+   "So the mass is 1 kg 300 g."
+  ],
+  "why": "1 kg is 1,000 g, so 10 equal steps are 100 g each.",
+  "say": [
+   "Each step is 100 g.",
+   "I count on from 1 kg.",
+   "1 kg 300 g."
+  ],
+  "answer": "The mass is 1 kg 300 g."
+ },
+ "youdo-1": {
+  "goal": "We find: the mass in kilograms and grams.",
+  "steps": [
+   "From 1 kg to 2 kg is 1,000 g. There are 10 small steps.",
+   "1,000 ÷ 10 = 100, so each step is 100 g.",
+   "Start at 1 kg, the last label before the arrow.",
+   "Count on: 100, 200, 300, 400, 500, 600, 700.",
+   "So the mass is 1 kg 700 g."
+  ],
+  "why": "1 kg is 1,000 g, so 10 equal steps are 100 g each.",
+  "say": [
+   "Each step is 100 g.",
+   "I count on from 1 kg.",
+   "1 kg 700 g."
+  ],
+  "answer": "The mass is 1 kg 700 g."
+ },
+ "youdo-3": {
+  "goal": "We find: the mass in kilograms and grams.",
+  "steps": [
+   "From 2 kg to 3 kg is 1,000 g. There are 10 small steps.",
+   "1,000 ÷ 10 = 100, so each step is 100 g.",
+   "Start at 3 kg, the last label before the pointer.",
+   "Count on: 100, 200, 300, 400.",
+   "So the mass is 3 kg 400 g."
+  ],
+  "why": "1 kg is 1,000 g, so 10 equal steps are 100 g each.",
+  "say": [
+   "Each step is 100 g.",
+   "I count on from 3 kg.",
+   "3 kg 400 g."
+  ],
+  "answer": "The mass is 3 kg 400 g."
+ },
+ "youdo-5": {
+  "goal": "We find: the mass in kilograms and grams.",
+  "steps": [
+   "From 2 kg to 3 kg is 1,000 g. There are 5 small steps.",
+   "1,000 ÷ 5 = 200, so each step is 200 g.",
+   "Start at 2 kg, the last label before the arrow.",
+   "Count on: 200, 400, 600.",
+   "So the mass is 2 kg 600 g."
+  ],
+  "why": "1 kg is 1,000 g, so 5 equal steps are 200 g each.",
+  "say": [
+   "Each step is 200 g.",
+   "I count on from 2 kg.",
+   "2 kg 600 g."
+  ],
+  "answer": "The mass is 2 kg 600 g."
+ },
+ "pre-2": {
+  "goal": "We find: the mass the scale shows.",
+  "steps": [
+   "Each long mark is 100 g.",
+   "The pointer is right on a labeled mark.",
+   "Count from 0: 100, 200, 300.",
+   "So the mass is 300 g."
+  ],
+  "why": "The pointer is on a labeled mark, so the label is the reading.",
+  "say": [
+   "I count in 100s.",
+   "100, 200, 300.",
+   "The mass is 300 g."
+  ],
+  "answer": "The mass is 300 g."
+ },
+ "youdo-0": {
+  "goal": "We find: the mass in kg.",
+  "steps": [
+   "The numbers on this dial are kilograms.",
+   "The arrow is right on a labeled mark.",
+   "Read the label: 2.",
+   "So the mass is 2 kg."
+  ],
+  "why": "The arrow is on a labeled mark, so the label is the reading.",
+  "say": [
+   "The numbers are kilograms.",
+   "The arrow is on 2.",
+   "The mass is 2 kg."
+  ],
+  "answer": "The mass is 2 kg."
+ },
+ "warm-2": {
+  "goal": "We find: 81 − 47.",
+  "steps": [
+   "Write 81 over 47, ones under ones.",
+   "Ones: 1 is less than 7. Exchange 1 ten: 11 − 7 = 4.",
+   "Tens: 8 is now 7. 7 − 4 = 3.",
+   "So 81 − 47 = 34."
+  ],
+  "why": "There were not enough ones, so we exchanged 1 ten for 10 ones. The number stays the same.",
+  "say": [
+   "Not enough ones.",
+   "Exchange 1 ten for 10 ones.",
+   "11 − 7 = 4.",
+   "81 − 47 = 34."
+  ],
+  "answer": "81 − 47 = 34."
  }
 }
