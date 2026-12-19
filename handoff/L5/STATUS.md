@@ -488,3 +488,6 @@ Fixed the Write it faults of the Fable design check (/tmp/review-position-direct
 - W10 (ruling): the card's words "forwards / backwards" everywhere (goal, steps, why, say, answer), as in L6.
 - Entries follow the new L6 steps: the arrow under the track (forwards / backwards), the 2 choices in the direction question, 2 counts for "Complete the moves", the pattern steps (shape 1 to shape 2, then the check), triangles only / arrows only in g1-shape-patterns-with-turns wedo-3, "Which way do clock hands turn?".
 - Checks: JSON parse; chain.py and check_write.py report nothing in these lessons (their other errors are earlier ones in other lessons); publish.py --check OK; own script on all 146: 2-6 steps, only the last starts with So, say 2-4 chunks of 7 words or fewer, no em dash, no banned word, no he/she, no "forward / backward", untouched keys byte-equal to HEAD.
+
+## Types 11-20 Write it summary (other account, 19 Dec)
+Every problem the 10 templates claim (1,372) has a Write it entry that follows the current L6 steps; entries of problems that left a type were kept (multiply-by-1-digit's 9 and column-subtract's 18 rewritten in their cards' own method). Checks: JSON parse of all files, chain.py and check_write.py give no new lines, publish.py --check OK. Ready for Tim's browser tests (node handoff/L6-L5/run_browser_tests.js on this branch head).
