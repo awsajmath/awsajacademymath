@@ -89,5 +89,141 @@
   ],
   "answer": "The straw is longer.",
   "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "exit-0": {
+  "goal": "We find: how many cubes long the pencil is.",
+  "steps": [
+   "The first cube is level with one end of the pencil.",
+   "The cubes go end to end. There are no gaps.",
+   "Touch and count each cube once: 1, 2, 3, 4, 5.",
+   "So the pencil is 5 cubes long."
+  ],
+  "why": "The cubes are all the same size with no gaps, so the count is the length.",
+  "say": [
+   "Start level with the end.",
+   "No gaps.",
+   "It is 5 cubes long."
+  ],
+  "answer": "The pencil is 5 cubes long.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide. The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "ido-0": {
+  "goal": "We find: how many cubes long the pencil is.",
+  "steps": [
+   "The first cube is level with one end of the pencil.",
+   "The cubes go end to end. There are no gaps.",
+   "Touch and count each cube once: 1, 2, 3, 4, 5, 6.",
+   "So the pencil is 6 cubes long."
+  ],
+  "why": "The cubes are all the same size with no gaps, so the count is the length.",
+  "say": [
+   "Start level with the end.",
+   "No gaps.",
+   "It is 6 cubes long."
+  ],
+  "answer": "The pencil is 6 cubes long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "ido-1": {
+  "goal": "We find: how many paper clips long the pencil is.",
+  "steps": [
+   "The first paper clip is level with one end of the pencil.",
+   "The paper clips go end to end. There are no gaps.",
+   "Touch and count each paper clip once: 1, 2, 3.",
+   "So the pencil is 3 paper clips long."
+  ],
+  "why": "The paper clips are all the same size with no gaps, so the count is the length.",
+  "say": [
+   "Start level with the end.",
+   "No gaps.",
+   "It is 3 paper clips long."
+  ],
+  "answer": "The pencil is 3 paper clips long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-0": {
+  "goal": "We find: how many cubes long the ribbon is.",
+  "steps": [
+   "The first cube is level with one end of the ribbon.",
+   "The cubes go end to end. There are no gaps.",
+   "Touch and count each cube once: 1, 2, 3, 4.",
+   "So the ribbon is 4 cubes long."
+  ],
+  "why": "The cubes are all the same size with no gaps, so the count is the length.",
+  "say": [
+   "Start level with the end.",
+   "No gaps.",
+   "It is 4 cubes long."
+  ],
+  "answer": "The ribbon is 4 cubes long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-0": {
+  "goal": "We find: how many cubes long the crayon is.",
+  "steps": [
+   "The first cube is level with one end of the crayon.",
+   "The cubes go end to end. There are no gaps.",
+   "Touch and count each cube once: 1, 2, 3, 4.",
+   "So the crayon is 4 cubes long."
+  ],
+  "why": "The cubes are all the same size with no gaps, so the count is the length.",
+  "say": [
+   "Start level with the end.",
+   "No gaps.",
+   "It is 4 cubes long."
+  ],
+  "answer": "The crayon is 4 cubes long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-1": {
+  "goal": "We find: how many cubes long the straw is.",
+  "steps": [
+   "The first cube is level with one end of the straw.",
+   "The cubes go end to end. There are no gaps.",
+   "Touch and count each cube once: 1, 2, 3, 4, 5, 6, 7.",
+   "So the straw is 7 cubes long."
+  ],
+  "why": "The cubes are all the same size with no gaps, so the count is the length.",
+  "say": [
+   "Start level with the end.",
+   "No gaps.",
+   "It is 7 cubes long."
+  ],
+  "answer": "The straw is 7 cubes long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-2": {
+  "goal": "We find: how many cubes long the ribbon is.",
+  "steps": [
+   "The first cube is level with one end of the ribbon.",
+   "The cubes go end to end. There are no gaps.",
+   "Touch and count each cube once: 1, 2, 3, 4, 5.",
+   "So the ribbon is 5 cubes long."
+  ],
+  "why": "The cubes are all the same size with no gaps, so the count is the length.",
+  "say": [
+   "Start level with the end.",
+   "No gaps.",
+   "It is 5 cubes long."
+  ],
+  "answer": "The ribbon is 5 cubes long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-3": {
+  "goal": "We find: how many paper clips long the pen is.",
+  "steps": [
+   "The first paper clip is level with one end of the pen.",
+   "The paper clips go end to end. There are no gaps.",
+   "Touch and count each paper clip once: 1, 2.",
+   "So the pen is 2 paper clips long."
+  ],
+  "why": "The paper clips are all the same size with no gaps, so the count is the length.",
+  "say": [
+   "Start level with the end.",
+   "No gaps.",
+   "It is 2 paper clips long."
+  ],
+  "answer": "The pen is 2 paper clips long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  }
 }

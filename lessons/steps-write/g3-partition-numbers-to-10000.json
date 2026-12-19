@@ -321,5 +321,55 @@
    "8 × 6 = 48."
   ],
   "answer": "8 × 6 = 48."
+ },
+ "exit-1": {
+  "goal": "We decide: which is equal to 9,108?",
+  "steps": [
+   "9,108 is 9 thousands, 1 hundred, 0 tens, 8 ones.",
+   "a) has 80, not 8. c) has 900, not 9,000.",
+   "d) has 10, not 100. b) is 9,000 + 100 + 8.",
+   "So circle b) 9,000 + 100 + 8."
+  ],
+  "why": "A 0 digit gets no part.",
+  "say": [
+   "Say the columns of 9,108.",
+   "Check each choice.",
+   "Circle b."
+  ],
+  "answer": "b) 9,000 + 100 + 8",
+  "note": "The card's number list runs together in the lesson text; read with the key and guide."
+ },
+ "youdo-5": {
+  "goal": "We decide: which make 4,285?",
+  "steps": [
+   "4,000 + 200 + 80 + 5 = 4,285: yes.",
+   "4 + 2 + 8 + 5 = 19: no.",
+   "5 + 80 + 200 + 4,000 = 4,285: yes.",
+   "4,000 + 28 + 5 = 4,033: no.",
+   "So circle the 1st and 3rd."
+  ],
+  "why": "Add each one by value; order does not matter.",
+  "say": [
+   "Add each one.",
+   "Two make 4,285.",
+   "Circle those 2."
+  ],
+  "answer": "4,000 + 200 + 80 + 5 and 5 + 80 + 200 + 4,000.",
+  "note": "The card's number list runs together in the lesson text; read with the key and guide."
+ },
+ "youdo-7": {
+  "goal": "We decide: is 7,000 + 3 + 20 + 700 = 7,327?",
+  "steps": [
+   "Put each part in its column: 7,000, 700, 20, 3.",
+   "7 thousands, 7 hundreds, 2 tens, 3 ones: 7,723.",
+   "So Joud is not right: circle No. The number is 7,723."
+  ],
+  "why": "Each part fills the place of its value, even out of order.",
+  "say": [
+   "700 is 7 hundreds.",
+   "3 is 3 ones.",
+   "The number is 7,723."
+  ],
+  "answer": "No. 700 is 7 hundreds, 20 is 2 tens, 3 is 3 ones. The number is 7,723."
  }
 }

@@ -341,5 +341,22 @@
    "4 × 10 = 40."
   ],
   "answer": "4 × 10 = 40."
+ },
+ "warm-0": {
+  "goal": "We find: 83 − 47.",
+  "steps": [
+   "Write 83 over 47, ones under ones. Ones: 3 is less than 7.",
+   "Exchange 1 ten for 10 ones. Ones: 13 − 7 = 6.",
+   "Tens: 8 is now 7. 7 − 4 = 3.",
+   "So 83 − 47 = 36."
+  ],
+  "why": "Exchanging 1 ten for 10 ones keeps the number the same, so we can take away.",
+  "say": [
+   "Not enough ones: exchange.",
+   "Ones: 13 − 7 = 6.",
+   "Tens: 7 − 4 = 3.",
+   "83 − 47 = 36."
+  ],
+  "answer": "83 − 47 = 36."
  }
 }

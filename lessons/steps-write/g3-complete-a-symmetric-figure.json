@@ -14,5 +14,278 @@
    "8 × 6 = 48."
   ],
   "answer": "8 × 6 = 48."
+ },
+ "warm-1": {
+  "goal": "We find: the total of QR 250 and QR 125.",
+  "steps": [
+   "Draw a bar model. The parts are QR 250 and QR 125.",
+   "The whole is the total.",
+   "Add the hundreds: 200 + 100 = 300.",
+   "Add the rest: 50 + 25 = 75.",
+   "So the total is QR 375. 250 + 125 = 375."
+  ],
+  "why": "Adding the hundreds and then the rest gives the same total, in smaller steps.",
+  "say": [
+   "Add the hundreds.",
+   "Then add the rest.",
+   "The total is 375."
+  ],
+  "answer": "QR 375"
+ },
+ "warm-3": {
+  "goal": "We find: 456 + 378 = .",
+  "steps": [
+   "Write 456 over 378, ones under ones.",
+   "Ones: 6 + 8 = 14. Exchange 10 ones for 1 ten. 4 ones left.",
+   "Tens: 5 + 7 + the exchanged 1 = 13.",
+   "Exchange 10 tens for 1 hundred. 3 tens left.",
+   "Hundreds: 4 + 3 + the exchanged 1 = 8.",
+   "So 456 + 378 = 834."
+  ],
+  "why": "10 ones make 1 ten and 10 tens make 1 hundred, so we exchange twice.",
+  "say": [
+   "Ones, then tens, then hundreds.",
+   "Exchange 10 ones for 1 ten.",
+   "Exchange 10 tens for 1 hundred.",
+   "456 + 378 = 834."
+  ],
+  "answer": "456 + 378 = 834."
+ },
+ "exit-0": {
+  "goal": "We find: the squares to shade to make the pattern symmetrical.",
+  "steps": [
+   "Take one blue square. Count the squares straight across to the line.",
+   "On the other side, count the same in the same row. Shade that square.",
+   "Do this for all 4 blue squares.",
+   "So shade 4 more squares, each the same distance from the line."
+  ],
+  "why": "Each square and its partner are the same distance from the mirror line.",
+  "say": [
+   "Each partner is",
+   "the same distance from the line.",
+   "I shade 4 more squares."
+  ],
+  "answer": "Shade 4 more squares on the other side, each the same distance from the line.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: the whole shape and its name.",
+  "steps": [
+   "Each vertex is 2 squares left of the line.",
+   "Mark each new vertex 2 squares right of the line.",
+   "Join the vertices. 2 + 2 = 4 squares wide. It is 4 tall.",
+   "So all 4 sides are equal. It is a square."
+  ],
+  "why": "Each new vertex is the same distance from the line, so the shape is 4 by 4.",
+  "say": [
+   "2 left becomes 2 right.",
+   "4 equal sides.",
+   "It is a square."
+  ],
+  "answer": "It is a square.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "ido-0": {
+  "goal": "We find: the squares to shade to make the pattern symmetrical.",
+  "steps": [
+   "Take one blue square. Count the squares straight across to the line.",
+   "On the other side, count the same in the same row. Shade that square.",
+   "Do this for all 3 blue squares.",
+   "So shade 3 squares on the right, each the same distance from the line."
+  ],
+  "why": "Each square's partner is the same number of squares from the line, on the other side.",
+  "say": [
+   "Flip it, do not slide it.",
+   "Same distance from the line.",
+   "I shade 3 squares."
+  ],
+  "answer": "Shade 3 squares on the right: (4, 1), (6, 2), (5, 3) counted from the left, top row 0, the same distance from the line.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "ido-1": {
+  "goal": "We find: the whole shape and its name.",
+  "steps": [
+   "Each gold vertex is 2 squares left of the line.",
+   "Mark each new vertex 2 squares right of the line.",
+   "Join the vertices in order, around the shape.",
+   "So the shape has 4 square corners. It is a rectangle."
+  ],
+  "why": "Each new vertex is the same distance from the line as its partner.",
+  "say": [
+   "2 squares left of the line.",
+   "2 squares right of the line.",
+   "It is a rectangle."
+  ],
+  "answer": "It is a rectangle.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "ido-2": {
+  "goal": "We find: the whole shape and its name.",
+  "steps": [
+   "The line goes straight across.",
+   "The 2 vertices on the line stay where they are.",
+   "The top vertex is 2 squares above the line. Mark 2 squares below.",
+   "So join the 4 vertices. It is a rhombus."
+  ],
+  "why": "A vertex on the line is 0 squares away, so it stays; the others flip across.",
+  "say": [
+   "The top vertex is 2 above.",
+   "Its reflection is 2 below.",
+   "It is a rhombus."
+  ],
+  "answer": "It is a rhombus.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "pre-0": {
+  "goal": "We decide: is the dashed line a line of symmetry.",
+  "steps": [
+   "Fold the rectangle on the dashed line in your mind.",
+   "Check each corner. The 2 parts fit exactly.",
+   "So yes, it is a line of symmetry."
+  ],
+  "why": "A line of symmetry folds a shape into 2 halves that match.",
+  "say": [
+   "I fold on the line.",
+   "The halves match.",
+   "I circle Yes."
+  ],
+  "answer": "Yes"
+ },
+ "pre-1": {
+  "goal": "We find: how many squares from the dot to the line.",
+  "steps": [
+   "Start at the dot.",
+   "Count the squares straight across: 1, 2, 3. Stop at the line.",
+   "So the dot is 3 squares from the line."
+  ],
+  "why": "We count squares, not lines, and stop at the mirror line.",
+  "say": [
+   "I count each square.",
+   "I stop at the line.",
+   "It is 3 squares."
+  ],
+  "answer": "3 squares",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-0": {
+  "goal": "We find: the squares to shade to make the pattern symmetrical.",
+  "steps": [
+   "The line goes straight across.",
+   "Take one blue square. Count the squares straight down to the line.",
+   "Below the line, count the same in the same column. Shade that square.",
+   "Do this for all 4 blue squares. 3 rows above becomes 3 rows below.",
+   "So shade 4 more squares below the line, the mirror image."
+  ],
+  "why": "Each partner is the same number of rows from the line, on the other side.",
+  "say": [
+   "The line goes across.",
+   "Same distance below the line.",
+   "I shade 4 squares."
+  ],
+  "answer": "The mirror image below the line: 4 more squares (rows 5, 4, 4 and 3).",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-1": {
+  "goal": "We find: the whole shape and its name.",
+  "steps": [
+   "The top vertex is 1 square from the line. Mark 1 square across.",
+   "The bottom vertex is 2 squares from the line. Mark 2 squares across.",
+   "Join the vertices. The top is 2 squares and the bottom is 4.",
+   "So the top and bottom are parallel but not equal. It is a trapezoid."
+  ],
+  "why": "Each new vertex is the same distance from the line as its partner.",
+  "say": [
+   "1 square becomes 1 square.",
+   "2 squares become 2.",
+   "It is a trapezoid."
+  ],
+  "answer": "It is a trapezoid.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-3": {
+  "goal": "We find: the whole shape, and how far A and its reflection are from the line.",
+  "steps": [
+   "Count from A straight across to the line: 1, 2, 3.",
+   "Count 3 squares on the other side. Mark the new vertex.",
+   "Do the other vertices the same way. Join them: 6 vertices.",
+   "So A is 3 squares from the line. Its reflection is 3 squares from the line."
+  ],
+  "why": "A point and its reflection are the same distance from the mirror line.",
+  "say": [
+   "A is 3 squares away.",
+   "Its reflection is 3 squares.",
+   "It is a hexagon."
+  ],
+  "answer": "A is 3 squares from the mirror line. Its reflection is 3 squares from the line. The shape is a hexagon.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-0": {
+  "goal": "We find: the squares to shade to make the pattern symmetrical.",
+  "steps": [
+   "Take one blue square. Count the squares straight across to the line.",
+   "On the right, count the same in the same row. Shade that square.",
+   "Do this for all 3 blue squares. Next to the line stays next to it.",
+   "So shade 3 more squares, the mirror image on the right."
+  ],
+  "why": "Each square's partner is the same distance from the line, on the other side.",
+  "say": [
+   "Count from the line.",
+   "Same distance on the right.",
+   "I shade 3 more squares."
+  ],
+  "answer": "The mirror image on the right: 3 more squares.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-1": {
+  "goal": "We find: the whole shape and its name.",
+  "steps": [
+   "Each gold vertex is 2 squares left of the line.",
+   "Mark each new vertex 2 squares right of the line.",
+   "Join the vertices. 2 + 2 = 4 squares wide. It is 2 tall.",
+   "So the sides are not all equal. It is a rectangle."
+  ],
+  "why": "Each new vertex is the same distance from the line as its partner.",
+  "say": [
+   "2 squares left.",
+   "So 2 squares right.",
+   "It is a rectangle."
+  ],
+  "answer": "It is a rectangle.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-2": {
+  "goal": "We find: the whole shape and its name.",
+  "steps": [
+   "The top vertex is on the line. It stays.",
+   "The bottom vertex is 2 squares left. Mark 2 squares right.",
+   "Join the new vertex to the top vertex.",
+   "So the shape has 3 sides. It is a triangle."
+  ],
+  "why": "A vertex on the mirror line is its own partner, so it stays.",
+  "say": [
+   "A vertex on the line stays.",
+   "2 left becomes 2 right.",
+   "It is a triangle."
+  ],
+  "answer": "It is a triangle.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-3": {
+  "goal": "We find: the squares to shade to make the pattern symmetrical.",
+  "steps": [
+   "The line goes straight across.",
+   "Take one blue square. Count the squares straight down to the line.",
+   "Below the line, count the same in the same column. Shade that square.",
+   "Do this for all 5 blue squares. Count from the line.",
+   "So shade 5 more squares, the mirror image below the line."
+  ],
+  "why": "Rows above the line match rows the same distance below it.",
+  "say": [
+   "I count rows to the line.",
+   "Then the same below.",
+   "I shade 5 more squares."
+  ],
+  "answer": "The mirror image below the line: 5 more squares.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  }
 }

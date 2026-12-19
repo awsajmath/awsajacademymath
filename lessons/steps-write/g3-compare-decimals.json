@@ -305,5 +305,73 @@
    "8 × 7 = 56."
   ],
   "answer": "8 × 7 = 56."
+ },
+ "wedo-0": {
+  "goal": "We decide: is Khadija right that 0.16 is greater than 0.3?",
+  "steps": [
+   "Line up the decimal points.",
+   "Ones: 0 and 0. The same.",
+   "Tenths: 1 and 3. 1 tenth is less than 3 tenths.",
+   "So No. 1 tenth is less than 3 tenths, so 0.16 < 0.3."
+  ],
+  "why": "0.3 has 3 tenths and 0.16 has only 1 tenth.",
+  "say": [
+   "Line up the decimal points.",
+   "1 tenth is less than 3 tenths.",
+   "Khadija is not right."
+  ],
+  "answer": "No. 1 tenth is less than 3 tenths, so 0.16 < 0.3."
+ },
+ "youdo-6": {
+  "goal": "We find: a digit for 0.34 < 0.3? and a digit for 2.42 > 2.4?.",
+  "steps": [
+   "0.34 < 0.3?: ones and tenths are the same.",
+   "The hundredths must be more than 4: 5, 6, 7, 8 or 9.",
+   "2.42 > 2.4?: the hundredths must be less than 2: 0 or 1.",
+   "So 5, 6, 7, 8 or 9 in the first, and 0 or 1 in the second."
+  ],
+  "why": "Ones and tenths are the same, so the hundredths decide each one.",
+  "say": [
+   "Ones and tenths are the same.",
+   "The hundredths decide.",
+   "Write a digit that works."
+  ],
+  "answer": "First: 5, 6, 7, 8 or 9. Second: 0 or 1."
+ },
+ "youdo-7": {
+  "goal": "We find: a number between 3.04 and 3.19.",
+  "steps": [
+   "The ones are 3.",
+   "Try 3.1. It has 1 tenth.",
+   "3.04 has 0 tenths, so 3.04 < 3.1.",
+   "3.1 is 3.10, and 3.10 < 3.19.",
+   "So write 3.1. Any number from 3.05 to 3.18 works."
+  ],
+  "why": "3.1 is greater than 3.04 and less than 3.19.",
+  "say": [
+   "The ones are 3.",
+   "Look at the tenths.",
+   "Check both signs."
+  ],
+  "answer": "Any number from 3.05 to 3.18, for example 3.04 < 3.1 < 3.19."
+ },
+ "warm-3": {
+  "goal": "We find: 345 + 278 = .",
+  "steps": [
+   "Write 345 over 278, ones under ones.",
+   "Ones: 5 + 8 = 13. Exchange 10 ones for 1 ten: 3 ones left.",
+   "Tens: 4 + 7 + the exchanged 1 = 12.",
+   "Exchange 10 tens for 1 hundred: 2 tens left.",
+   "Hundreds: 3 + 2 + the exchanged 1 = 6.",
+   "So 345 + 278 = 623."
+  ],
+  "why": "10 ones make 1 ten, and 10 tens make 1 hundred. The exchanged 1 is added in the next column.",
+  "say": [
+   "Ones under ones.",
+   "Ones: 13. Exchange 10.",
+   "Tens: 12. Exchange 10.",
+   "345 + 278 = 623."
+  ],
+  "answer": "345 + 278 = 623."
  }
 }

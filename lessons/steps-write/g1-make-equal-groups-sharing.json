@@ -218,5 +218,86 @@
    "15 ÷ 5 = 3."
   ],
   "answer": "There are 3 pencils in each pot. 15 ÷ 5 = 3."
+ },
+ "exit-1": {
+  "goal": "We find: the division for 30 flowers in 5 vases.",
+  "steps": [
+   "Draw a bar for 30. Split it into 5 equal parts.",
+   "Deal 30 into the parts, 1 at a time. Each part is 6.",
+   "Check: 6 + 6 + 6 + 6 + 6 = 30.",
+   "So 30 ÷ 5 = 6. There are 6 flowers in each vase."
+  ],
+  "why": "Equal parts have the same number, so we share equally.",
+  "say": [
+   "5 equal parts.",
+   "Each part is 6.",
+   "30 ÷ 5 = 6."
+  ],
+  "answer": "30 ÷ 5 = 6."
+ },
+ "pre-1": {
+  "goal": "We find: how many groups of 3 in 12.",
+  "steps": [
+   "Count out 12 counters.",
+   "Put a ring around each 3: 3, 6, 9, 12.",
+   "Count the rings: 4.",
+   "So 12 in groups of 3 makes 4 groups."
+  ],
+  "why": "Each ring has 3, so the rings tell us how many groups.",
+  "say": [
+   "12 in groups of 3.",
+   "3, 6, 9, 12.",
+   "There are 4 groups."
+  ],
+  "answer": "4 groups."
+ },
+ "wedo-1": {
+  "goal": "We find: 6 tens shared into 3 equal groups, and 60 ÷ 3.",
+  "steps": [
+   "Draw a bar for 60. Split it into 3 equal parts.",
+   "Deal the 6 tens, 1 at a time. Each part has 2 tens.",
+   "2 tens is 20.",
+   "60 ÷ 3 = 20.",
+   "So there are 2 tens in each group, and 60 ÷ 3 = 20."
+  ],
+  "why": "We share tens like ones: 6 ÷ 3 = 2, so 6 tens ÷ 3 = 2 tens.",
+  "say": [
+   "I share tens like ones.",
+   "2 tens in each group.",
+   "60 ÷ 3 = 20."
+  ],
+  "answer": "2 tens in each group; 60 ÷ 3 = 20."
+ },
+ "youdo-0": {
+  "goal": "We find: how many in each group when 8 are shared into 4.",
+  "steps": [
+   "Draw a bar for 8. Split it into 4 equal parts.",
+   "Deal 8 into the parts, 1 at a time. Each part is 2.",
+   "Check: 2 + 2 + 2 + 2 = 8.",
+   "So there are 2 in each group."
+  ],
+  "why": "Equal parts have the same number, so we share equally.",
+  "say": [
+   "4 equal parts.",
+   "Each part is 2.",
+   "2 in each group."
+  ],
+  "answer": "There are 2 in each group."
+ },
+ "youdo-6": {
+  "goal": "We find: 4 tens shared into 2 equal groups, 40 ÷ 2.",
+  "steps": [
+   "Draw a bar for 40. Split it into 2 equal parts.",
+   "Deal the 4 tens, 1 at a time. Each part has 2 tens.",
+   "2 tens is 20.",
+   "So 40 ÷ 2 = 20. There are 2 tens in each group."
+  ],
+  "why": "We share tens like ones: 4 ÷ 2 = 2, so 4 tens ÷ 2 = 2 tens.",
+  "say": [
+   "I share tens like ones.",
+   "2 tens in each group.",
+   "40 ÷ 2 = 20."
+  ],
+  "answer": "40 ÷ 2 = 20 (2 tens in each group)."
  }
 }

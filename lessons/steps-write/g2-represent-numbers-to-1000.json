@@ -261,5 +261,122 @@
    "A 0 column stays empty."
   ],
   "answer": "Draw 3 squares and 7 dots: 3 hundreds, 0 tens and 7 ones."
+ },
+ "wedo-1": {
+  "goal": "We find: how many dates there are.",
+  "steps": [
+   "Count the boxes: 100 ... 600.",
+   "There are no tens: write 0.",
+   "Count on the ones: 601 ... 605.",
+   "So there are 605 dates."
+  ],
+  "why": "The 0 holds the tens place.",
+  "say": [
+   "Count the boxes.",
+   "No tens: write 0.",
+   "605 dates."
+  ],
+  "answer": "605 dates (6 hundreds, 0 tens, 5 ones).",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-2": {
+  "goal": "We find: the crayons to circle for 342.",
+  "steps": [
+   "342 is 3 hundreds, 4 tens, 2 ones.",
+   "Circle 3 boxes of 100 and 4 boxes of 10.",
+   "So circle 2 single crayons too."
+  ],
+  "why": "Each digit tells how many of that box.",
+  "say": [
+   "342 is 3, 4, 2.",
+   "Circle the boxes.",
+   "Then 2 single crayons."
+  ],
+  "answer": "Circle 3 boxes of 100, 4 boxes of 10 and 2 single crayons.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-3": {
+  "goal": "We find: the hidden pieces of 327.",
+  "steps": [
+   "327 is 3 hundreds, 2 tens, 7 ones.",
+   "I see 2 hundreds and 1 ten: 1 of each is hidden.",
+   "So I see 4 ones: 3 ones are hidden."
+  ],
+  "why": "Hidden = needed − seen, in each place.",
+  "say": [
+   "327 needs 3, 2, 7.",
+   "Take what I see.",
+   "1, 1 and 3 hidden."
+  ],
+  "answer": "1 hundred, 1 ten and 3 ones are hidden.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-2": {
+  "goal": "We find: how many dates there are.",
+  "steps": [
+   "Count the boxes: 100, 200.",
+   "Count on the bags: 210 ... 270.",
+   "No ones: write 0.",
+   "So there are 270 dates."
+  ],
+  "why": "The 0 holds the ones place.",
+  "say": [
+   "Boxes, then bags.",
+   "No ones: write 0.",
+   "270 dates."
+  ],
+  "answer": "270 dates",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-5": {
+  "goal": "We find: the hidden pieces of 573.",
+  "steps": [
+   "573 is 5 hundreds, 7 tens, 3 ones.",
+   "I see 3 hundreds and 5 tens: 2 of each are hidden.",
+   "So I see 1 one: 2 ones are hidden."
+  ],
+  "why": "Hidden = needed − seen, in each place.",
+  "say": [
+   "573 needs 5, 7, 3.",
+   "Take what I see.",
+   "2, 2 and 2 hidden."
+  ],
+  "answer": "2 hundreds, 2 tens and 2 ones are hidden.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-6": {
+  "goal": "We decide: do Dana and Aisha make the same number?",
+  "steps": [
+   "Dana: 2 hundreds, 2 tens, 2 ones = 222.",
+   "Aisha: 1 hundred, 12 tens, 2 ones.",
+   "12 tens = 1 hundred and 2 tens, so Aisha has 222.",
+   "So Tamim is right: circle Yes. The number is 222."
+  ],
+  "why": "10 tens can be exchanged for 1 hundred, so a number can be made in different ways.",
+  "say": [
+   "12 tens is 120.",
+   "Both make 222.",
+   "Circle Yes."
+  ],
+  "answer": "Yes. Aisha uses 10 tens for 1 hundred. Both make 222.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "warm-3": {
+  "goal": "We find: how much longer the pencil is.",
+  "steps": [
+   "Draw 2 bars from the same start: 14 cm and 9 cm.",
+   "The extra part of the longer bar is the difference.",
+   "Count up from 9 to 10: 1. Then 10 to 14: 4.",
+   "1 + 4 = 5.",
+   "So 14 cm − 9 cm = 5 cm."
+  ],
+  "why": "How much longer is the gap between the bars, so we find the difference.",
+  "say": [
+   "How much longer?",
+   "Find the gap.",
+   "14 − 9 = 5.",
+   "It is 5 cm longer."
+  ],
+  "answer": "14 cm − 9 cm = 5 cm. The pencil is 5 cm longer."
  }
 }

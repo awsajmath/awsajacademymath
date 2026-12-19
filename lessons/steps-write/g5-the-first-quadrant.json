@@ -28,5 +28,108 @@
    "8 × 7 = 56."
   ],
   "answer": "8 × 7 = 56."
+ },
+ "ido-1": {
+  "goal": "We find: the coordinates of B and C.",
+  "steps": [
+   "Start at 0. Ask: how far along? How far up? No move is 0.",
+   "B is on the y-axis: 0 along, then up to 8. B is (0, 8).",
+   "C is on the x-axis: along to 9, then 0 up. C is (9, 0).",
+   "So B is (0, 8) and C is (9, 0)."
+  ],
+  "why": "Every point needs 2 numbers; if we do not move one way, that number is 0.",
+  "say": [
+   "No move is 0.",
+   "B is (0, 8).",
+   "C is (9, 0)."
+  ],
+  "answer": "B (0, 8); C (9, 0)",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-0": {
+  "goal": "We find: the coordinates of A, B and C.",
+  "steps": [
+   "Start at 0 each time. Go along the x-axis, then up.",
+   "A: go along to 6, then up to 8. A is (6, 8).",
+   "B: go along to 3, then up to 4. B is (3, 4).",
+   "C is on the y-axis: 0 along, then up to 3. C is (0, 3).",
+   "So A is (6, 8), B is (3, 4) and C is (0, 3)."
+  ],
+  "why": "Along first, then up, so every point has its own pair.",
+  "say": [
+   "Across first, then up.",
+   "A (6, 8), B (3, 4),",
+   "C (0, 3)."
+  ],
+  "answer": "A (6, 8); B (3, 4); C (0, 3)",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-0": {
+  "goal": "We find: the coordinates of A and B.",
+  "steps": [
+   "Start at 0 each time. Go along the x-axis, then up.",
+   "A: go along to 4, then up to 7. A is (4, 7).",
+   "B: go along to 8, then up to 2. B is (8, 2).",
+   "So A is (4, 7) and B is (8, 2)."
+  ],
+  "why": "Along first, then up, so every point has its own pair.",
+  "say": [
+   "Across first, then up.",
+   "A is (4, 7).",
+   "B is (8, 2)."
+  ],
+  "answer": "A (4, 7); B (8, 2)",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-1": {
+  "goal": "We find: where to plot P, Q and R.",
+  "steps": [
+   "P (3, 8): start at 0. Go 3 right, then 8 up. Not up first.",
+   "Q (6, 2): go 6 right, then 2 up.",
+   "R (5, 5): go 5 right, then 5 up.",
+   "So mark each point with a cross and write its letter."
+  ],
+  "why": "The first number is along and the second is up, so each pair gives one point.",
+  "say": [
+   "The first number is across.",
+   "Then go up.",
+   "Label every dot."
+  ],
+  "answer": "P: across 3, up 8. Q: across 6, up 2. R: across 5, up 5."
+ },
+ "youdo-2": {
+  "goal": "We find: the coordinates of D and E.",
+  "steps": [
+   "Start at 0. Ask: how far along? How far up? No move is 0.",
+   "D is on the y-axis: 0 along, then up to 7. D is (0, 7).",
+   "E is on the x-axis: along to 5, then 0 up. E is (5, 0).",
+   "So D is (0, 7) and E is (5, 0)."
+  ],
+  "why": "Every point needs 2 numbers; if we do not move one way, that number is 0.",
+  "say": [
+   "On an axis, one number is 0.",
+   "D is (0, 7).",
+   "E is (5, 0)."
+  ],
+  "answer": "D (0, 7); E (5, 0)",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "warm-2": {
+  "goal": "We find: 1,245 × 3.",
+  "steps": [
+   "Write 1,245 with 3 under the ones.",
+   "Ones: 5 × 3 = 15. Write 5, exchange 1 ten.",
+   "Tens: 4 × 3 = 12. Add 1: 13. Write 3, exchange 1 hundred.",
+   "Hundreds: 2 × 3 = 6. Add 1: 7. Write 7.",
+   "Thousands: 1 × 3 = 3.",
+   "So 1,245 × 3 = 3,735."
+  ],
+  "why": "Each place is multiplied by 3, and 10 of one place make 1 of the next.",
+  "say": [
+   "Start with the ones.",
+   "10 or more: exchange.",
+   "Add the exchanged digit."
+  ],
+  "answer": "1,245 × 3 = 3,735."
  }
 }

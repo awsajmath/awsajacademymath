@@ -175,5 +175,191 @@
    "1 and 9 make 10."
   ],
   "answer": "1 and 9 make 10."
+ },
+ "warm-1": {
+  "goal": "We find: the greater number, 6 or 9.",
+  "steps": [
+   "Line up 6 dots and 9 dots, one under the other.",
+   "Match each dot with a partner. 3 of the 9 dots have no partner.",
+   "9 is more than 6.",
+   "So 9 is greater. Circle 9."
+  ],
+  "why": "The row with dots left over has more, so its number is greater.",
+  "say": [
+   "Match each dot.",
+   "3 dots have no partner.",
+   "9 is greater."
+  ],
+  "answer": "9 is greater than 6. Circle 9."
+ },
+ "exit-0": {
+  "goal": "We decide: does the ten frame show 10.",
+  "steps": [
+   "Count the red counters: 1, 2.",
+   "Keep counting the yellow counters: 3, 4, 5, 6, 7, 8, 9, 10.",
+   "There are no empty spaces. The frame is full.",
+   "So yes, it shows 10. Circle yes."
+  ],
+  "why": "2 and 8 make 10, and a full ten frame is 10 in any colors.",
+  "say": [
+   "No empty spaces",
+   "means full.",
+   "2 and 8 make 10.",
+   "I circle yes."
+  ],
+  "answer": "Yes, it shows 10.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We decide: is the ten frame full? How many.",
+  "steps": [
+   "Touch each space, 1 at a time.",
+   "There are no empty spaces.",
+   "Count the dots: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10.",
+   "So yes, the ten frame is full. There are 10."
+  ],
+  "why": "No empty spaces means full, and a full ten frame is always 10.",
+  "say": [
+   "No empty spaces",
+   "means full.",
+   "Full is 10.",
+   "There are 10."
+  ],
+  "answer": "Yes, the ten frame is full. There are 10.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "ido-1": {
+  "goal": "We find: 4 and 6 make .",
+  "steps": [
+   "Count the red dots: 1, 2, 3, 4.",
+   "Count on the yellow dots: 5, 6, 7, 8, 9, 10.",
+   "There are no empty spaces.",
+   "So 4 and 6 make 10."
+  ],
+  "why": "4 red and 6 yellow fill the frame, and a full ten frame is 10.",
+  "say": [
+   "Two colors,",
+   "the frame is full.",
+   "4 and 6 make 10."
+  ],
+  "answer": "4 and 6 make 10."
+ },
+ "wedo-1": {
+  "goal": "We decide: is the ten frame full? How many more make 10.",
+  "steps": [
+   "Touch each space, 1 at a time.",
+   "1 space has no dot. The frame is not full.",
+   "The empty space needs 1 more dot.",
+   "So no, it is not full. 1 more makes 10."
+  ],
+  "why": "9 is not full, and 1 more fills the frame: 10.",
+  "say": [
+   "1 space is empty.",
+   "It is not full.",
+   "I circle no.",
+   "1 more makes 10."
+  ],
+  "answer": "No. 1 more makes 10.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-2": {
+  "goal": "We find: 5 and 5 make .",
+  "steps": [
+   "Count the red dots: 1, 2, 3, 4, 5.",
+   "Count on the yellow dots: 6, 7, 8, 9, 10.",
+   "There are no empty spaces.",
+   "So 5 and 5 make 10."
+  ],
+  "why": "5 and 5 fill the frame, and a full ten frame is 10.",
+  "say": [
+   "5 and 5",
+   "fill the frame.",
+   "5 and 5 make 10."
+  ],
+  "answer": "5 and 5 make 10."
+ },
+ "youdo-0": {
+  "goal": "We decide: is the ten frame full.",
+  "steps": [
+   "Touch each space, 1 at a time.",
+   "Count the dots: 1, 2, 3, 4, 5, 6, 7, 8.",
+   "2 spaces have no dot.",
+   "So no, the ten frame is not full. Circle no."
+  ],
+  "why": "There are only 8 counters, and empty spaces mean not full.",
+  "say": [
+   "2 spaces are empty.",
+   "It is not full.",
+   "I circle no."
+  ],
+  "answer": "No, it is not full. There are 8.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-1": {
+  "goal": "We decide: is the ten frame full.",
+  "steps": [
+   "Touch each space, 1 at a time.",
+   "Count the dots: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10.",
+   "There are no empty spaces.",
+   "So yes, the ten frame is full. Circle yes."
+  ],
+  "why": "No empty spaces means full, and a full ten frame is 10.",
+  "say": [
+   "No empty spaces",
+   "means full.",
+   "I circle yes."
+  ],
+  "answer": "Yes, it is full. There are 10.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-2": {
+  "goal": "We decide: is the ten frame full.",
+  "steps": [
+   "Touch each space, 1 at a time.",
+   "Count the dots: 1, 2, 3, 4, 5, 6, 7, 8, 9.",
+   "1 space has no dot.",
+   "So no, the ten frame is not full. Circle no."
+  ],
+  "why": "There are only 9 counters, and an empty space means not full.",
+  "say": [
+   "1 space is empty.",
+   "It is not full.",
+   "I circle no."
+  ],
+  "answer": "No, it is not full. There are 9.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-5": {
+  "goal": "We find: 3 and 7 make .",
+  "steps": [
+   "Count the red dots: 1, 2, 3.",
+   "Count on the yellow dots: 4, 5, 6, 7, 8, 9, 10.",
+   "There are no empty spaces.",
+   "So 3 and 7 make 10."
+  ],
+  "why": "3 and 7 fill the frame, and a full ten frame is 10.",
+  "say": [
+   "3 and 7",
+   "fill the frame.",
+   "3 and 7 make 10."
+  ],
+  "answer": "3 and 7 make 10."
+ },
+ "youdo-7": {
+  "goal": "We find: how many ones are in 1 ten.",
+  "steps": [
+   "Draw the rod: a long box split into squares.",
+   "Tick each square as you count: 1, 2, 3, 4, 5.",
+   "Keep going: 6, 7, 8, 9, 10.",
+   "So there are 10 ones in 1 ten."
+  ],
+  "why": "A ten rod is 10 ones joined together.",
+  "say": [
+   "10 ones make",
+   "1 ten.",
+   "There are 10 ones."
+  ],
+  "answer": "There are 10 ones in 1 ten.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  }
 }

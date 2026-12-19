@@ -291,5 +291,22 @@
    "It is 20 minutes past 5."
   ],
   "answer": "The time is 20 minutes past 5."
+ },
+ "warm-2": {
+  "goal": "We find: 34 + 25 = .",
+  "steps": [
+   "Write 34 and 25 in columns, ones under ones.",
+   "Ones: 4 + 5 = 9.",
+   "Tens: 3 + 2 = 5. That is 50.",
+   "So 34 + 25 = 59."
+  ],
+  "why": "We add ones to ones and tens to tens; each column makes 9 or less.",
+  "say": [
+   "Ones first, then tens.",
+   "4 + 5 = 9 ones.",
+   "3 + 2 = 5 tens.",
+   "34 + 25 = 59."
+  ],
+  "answer": "34 + 25 = 59."
  }
 }

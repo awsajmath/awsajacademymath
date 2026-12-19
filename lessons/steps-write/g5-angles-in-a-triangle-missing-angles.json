@@ -12,5 +12,91 @@
    "8 × 6 = 48."
   ],
   "answer": "8 × 6 = 48."
+ },
+ "exit-0": {
+  "goal": "We find: d, and the reason.",
+  "steps": [
+   "137° and d are on a straight line.",
+   "Angles on a straight line add to 180°.",
+   "Take 137° from 180°: 180° − 137° = 43°.",
+   "So d = 43° because angles on a straight line add to 180°."
+  ],
+  "why": "A straight line is a half turn, 180°, and the 2 angles share it.",
+  "say": [
+   "A straight line is 180°.",
+   "180° − 137° = 43°.",
+   "d is 43°."
+  ],
+  "answer": "d = 43° because angles on a straight line add to 180°.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "pre-0": {
+  "goal": "We find: d, next to 137° on a straight line.",
+  "steps": [
+   "137° and d are on a straight line.",
+   "A straight line is 180°.",
+   "Take 137° from 180°: 180° − 137° = 43°.",
+   "So d = 43°."
+  ],
+  "why": "A straight line is a half turn, 180°, and the 2 angles share it.",
+  "say": [
+   "A straight line is 180°.",
+   "180° − 137° = 43°.",
+   "d is 43°."
+  ],
+  "answer": "d = 43°."
+ },
+ "youdo-2": {
+  "goal": "We find: the missing angle c.",
+  "steps": [
+   "The angles in a triangle add to 180°.",
+   "Add the angles you know: 40° + 85° = 125°.",
+   "Take that from 180°: 180° − 125° = 55°.",
+   "So c = 55°."
+  ],
+  "why": "The 3 corners of a triangle fit together on a straight line, so they add to 180°.",
+  "say": [
+   "Triangle angles add to 180°.",
+   "40° + 85° = 125°.",
+   "180° − 125° = 55°.",
+   "c is 55°."
+  ],
+  "answer": "180° − 125° = 55°, so c = 55°.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "warm-2": {
+  "goal": "We find: the volume of the cuboid.",
+  "steps": [
+   "The cuboid is 5 cm by 2 cm by 3 cm.",
+   "1 layer: 5 × 2 = 10 cubes.",
+   "There are 3 layers.",
+   "3 layers: 10 × 3 = 30.",
+   "So the volume is 30 cubic cm."
+  ],
+  "why": "Every layer has the same cubes, so cubes in 1 layer × layers counts them all.",
+  "say": [
+   "1 layer is 5 × 2.",
+   "5 × 2 = 10.",
+   "10 × 3 = 30.",
+   "The volume is 30 cubic cm."
+  ],
+  "answer": "The volume is 30 cubic cm."
+ },
+ "warm-1": {
+  "goal": "We find: the mean of 2, 4, 6 and 8.",
+  "steps": [
+   "Add the 4 numbers: 2 + 4 + 6 + 8 = 20.",
+   "There are 4 numbers, so share 20 into 4 equal parts.",
+   "20 ÷ 4 = 5.",
+   "So the mean is 5."
+  ],
+  "why": "The mean shares the total equally between all the numbers.",
+  "say": [
+   "The mean shares the total.",
+   "The total is 20.",
+   "20 ÷ 4 = 5.",
+   "The mean is 5."
+  ],
+  "answer": "The mean is 5."
  }
 }

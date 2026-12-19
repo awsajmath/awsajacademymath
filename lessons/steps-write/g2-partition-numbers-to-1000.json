@@ -324,5 +324,20 @@
    "It is half past 3."
   ],
   "answer": "The time is half past 3. Circle half past 3."
+ },
+ "youdo-6": {
+  "goal": "We decide: is 538 = 500 + 3 + 8 true or false?",
+  "steps": [
+   "538 is 5 hundreds, 3 tens, 8 ones.",
+   "The 3 is in the tens: it is worth 30, not 3.",
+   "So circle False: 538 = 500 + 30 + 8."
+  ],
+  "why": "Each digit is worth its place.",
+  "say": [
+   "The 3 is 3 tens.",
+   "It is worth 30.",
+   "Circle False."
+  ],
+  "answer": "False · 538 = 500 + 30 + 8"
  }
 }

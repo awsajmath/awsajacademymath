@@ -29,5 +29,163 @@
    "682 rounds to 700."
   ],
   "answer": "682 rounds to 700."
+ },
+ "pre-1": {
+  "goal": "We find: 90 ÷ 2.",
+  "steps": [
+   "Tens: 9 ÷ 2 = 4 r 1. Exchange 1 ten for 10 ones.",
+   "Ones: 10 ÷ 2 = 5.",
+   "So 90 ÷ 2 = 45."
+  ],
+  "why": "Share one place at a time from the left; any left over is exchanged for 10 of the next place.",
+  "say": [
+   "Start at the left.",
+   "Exchange what is left over.",
+   "Write each answer on top."
+  ],
+  "answer": "90 ÷ 2 = 45."
+ },
+ "exit-1": {
+  "goal": "We find: about how big the angle is.",
+  "steps": [
+   "Put a paper corner (90°) on the angle, one side on a line.",
+   "The angle is smaller than 90°. It is acute.",
+   "Half a right angle is 45°. The angle is smaller than 45°.",
+   "It is between 0° and 45°.",
+   "So the angle is about 30°."
+  ],
+  "why": "We compare the angle with 90° and 45°, angles we know.",
+  "say": [
+   "It is acute.",
+   "It is less than 45°.",
+   "It is about 30°."
+  ],
+  "answer": "About 30° (20° to 40° is fine).",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "ido-2": {
+  "goal": "We find: about how big the angle is.",
+  "steps": [
+   "Put a paper corner (90°) on the angle, one side on a line.",
+   "The angle is bigger than 90°.",
+   "A straight line is 180°. Halfway between 90° and 180° is 135°.",
+   "The angle is nearest 135°: a right angle and half more.",
+   "90 + 45 = 135.",
+   "So the angle is about 135°."
+  ],
+  "why": "We compare the angle with 90°, 135° and 180°, angles we know.",
+  "say": [
+   "A right angle and half more.",
+   "90 + 45 = 135.",
+   "It is about 135°."
+  ],
+  "answer": "About 135° (125° to 145° is fine).",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "pre-0": {
+  "goal": "We decide: is the angle acute, obtuse or reflex.",
+  "steps": [
+   "Put a paper corner on the angle, one side on a line.",
+   "The angle is bigger than the corner.",
+   "The gold line is a straight line. The angle is smaller.",
+   "So the angle is obtuse."
+  ],
+  "why": "Bigger than a right angle and smaller than a straight line is obtuse.",
+  "say": [
+   "It is wider than a right angle.",
+   "It is not past straight.",
+   "The angle is obtuse."
+  ],
+  "answer": "Obtuse."
+ },
+ "wedo-0": {
+  "goal": "We find: about how big the angle is.",
+  "steps": [
+   "Put a paper corner (90°) on the angle, one side on a line.",
+   "The angle is bigger than 90°. It is obtuse.",
+   "Halfway between 90° and 180° is 135°.",
+   "The angle is nearer 180°. It is nearly a straight line.",
+   "It is a bit less than 180°.",
+   "So the angle is about 165°."
+  ],
+  "why": "We compare the angle with 90°, 135° and 180°, angles we know.",
+  "say": [
+   "It is nearly a straight line.",
+   "A bit less than 180°.",
+   "It is about 165°."
+  ],
+  "answer": "About 165° (150° to 175° is fine).",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-3": {
+  "goal": "We find: about how big the angle is.",
+  "steps": [
+   "Put a paper corner (90°) on the angle, one side on a line.",
+   "The angle is a bit smaller than 90°. It is acute.",
+   "Half a right angle is 45°. The angle is nearer 90°.",
+   "So the angle is about 80°."
+  ],
+  "why": "We compare the angle with 45° and 90°, angles we know.",
+  "say": [
+   "It is a bit less",
+   "than a right angle.",
+   "It is about 80°."
+  ],
+  "answer": "About 80° (70° to 85° is fine).",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-4": {
+  "goal": "We find: about how big the angle is.",
+  "steps": [
+   "Put a paper corner (90°) on the angle, one side on a line.",
+   "The angle is bigger than 90°. It is obtuse.",
+   "Halfway between 90° and 180° is 135°.",
+   "The angle is between 135° and 180°.",
+   "So the angle is about 150°."
+  ],
+  "why": "We compare the angle with 90°, 135° and 180°, angles we know.",
+  "say": [
+   "It is obtuse.",
+   "Between 135° and 180°.",
+   "It is about 150°."
+  ],
+  "answer": "About 150° (140° to 160° is fine).",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "warm-3": {
+  "goal": "We find: 800 − 375 = .",
+  "steps": [
+   "Write 800 over 375, ones under ones.",
+   "Ones: 0 is less than 5, and there are no tens.",
+   "Exchange 1 hundred for 10 tens, then 1 ten for 10 ones.",
+   "Now 7 hundreds, 9 tens, 10 ones. 10 − 5 = 5.",
+   "Tens: 9 − 7 = 2. Hundreds: 7 − 3 = 4.",
+   "So 800 − 375 = 425."
+  ],
+  "why": "There are no tens, so we exchange from the next place first. The number keeps its value.",
+  "say": [
+   "No tens? Exchange a hundred first.",
+   "Then exchange 1 ten.",
+   "Take away in each column.",
+   "800 − 375 = 425."
+  ],
+  "answer": "800 − 375 = 425."
+ },
+ "pre-2": {
+  "goal": "We find: 90 + 45 = .",
+  "steps": [
+   "Write 90 over 45, ones under ones.",
+   "Ones: 0 + 5 = 5.",
+   "Tens: 9 + 4 = 13. Exchange 10 tens for 1 hundred: 3 tens left.",
+   "Hundreds: just the exchanged 1. 45 has no hundreds.",
+   "So 90 + 45 = 135."
+  ],
+  "why": "10 tens make 1 hundred. The exchanged 1 is added in the next column.",
+  "say": [
+   "Ones under ones.",
+   "Tens: 13. Exchange 10.",
+   "90 + 45 = 135."
+  ],
+  "answer": "90 + 45 = 135."
  }
 }

@@ -340,5 +340,24 @@
    "100 ÷ 10 = 10."
   ],
   "answer": "100 ÷ 10 = 10."
+ },
+ "warm-3": {
+  "goal": "We find: 465 + 378 = .",
+  "steps": [
+   "Write 465 over 378, ones under ones.",
+   "Ones: 5 + 8 = 13. Exchange 10 ones for 1 ten: 3 ones left.",
+   "Tens: 6 + 7 + the exchanged 1 = 14.",
+   "Exchange 10 tens for 1 hundred: 4 tens left.",
+   "Hundreds: 4 + 3 + the exchanged 1 = 8.",
+   "So 465 + 378 = 843."
+  ],
+  "why": "10 ones make 1 ten, and 10 tens make 1 hundred. The exchanged 1 is added in the next column.",
+  "say": [
+   "Ones under ones.",
+   "Ones: 13. Exchange 10.",
+   "Tens: 14. Exchange 10.",
+   "465 + 378 = 843."
+  ],
+  "answer": "465 + 378 = 843."
  }
 }

@@ -137,5 +137,136 @@
    "65 is greater."
   ],
   "answer": "65 is the greater number."
+ },
+ "ido-2": {
+  "goal": "We find: how many crayons Ali has.",
+  "steps": [
+   "Draw a bar model. The parts are 6, 5 and 4.",
+   "The whole is the ? box.",
+   "6 and 4 make 10. 10 + 5 = 15.",
+   "Add the parts: 6 + 5 + 4 = 15.",
+   "So Ali has 15 crayons."
+  ],
+  "why": "The whole is all the parts together, so we add.",
+  "say": [
+   "The ? is the whole.",
+   "I add the parts.",
+   "Ali has 15 crayons."
+  ],
+  "answer": "Ali has 15 crayons. 6 + 5 + 4 = 15"
+ },
+ "wedo-2": {
+  "goal": "We find: how many things Sara has in all.",
+  "steps": [
+   "Draw a bar model. The parts are 3, 5 and 7.",
+   "The whole is the ? box.",
+   "3 and 7 make 10. 10 + 5 = 15.",
+   "Add the parts: 3 + 5 + 7 = 15.",
+   "So Sara has 15 in all."
+  ],
+  "why": "The whole is all the parts together, so we add.",
+  "say": [
+   "The ? is the whole.",
+   "I add the parts.",
+   "Sara has 15 in all."
+  ],
+  "answer": "Sara has 15 in all. 3 + 5 + 7 = 15"
+ },
+ "youdo-5": {
+  "goal": "We find: how many crayons Ali has.",
+  "steps": [
+   "Draw a bar model. The parts are 6, 6 and 5.",
+   "The whole is the ? box.",
+   "6 + 6 = 12. 12 + 5 = 17.",
+   "Add the parts: 6 + 6 + 5 = 17.",
+   "So Ali has 17 crayons."
+  ],
+  "why": "The whole is all the parts together, so we add.",
+  "say": [
+   "The ? is the whole.",
+   "I add the parts.",
+   "Ali has 17 crayons."
+  ],
+  "answer": "Ali has 17 crayons. 6 + 6 + 5 = 17"
+ },
+ "wedo-0": {
+  "goal": "We find: 7 + 6 + 3.",
+  "steps": [
+   "Find 2 numbers that make 10: 7 and 3.",
+   "7 + 3 = 10.",
+   "Add the 6 to 10: 10 + 6 = 16.",
+   "So 7 + 6 + 3 = 16."
+  ],
+  "why": "We can add in any order, so we make 10 first. Then 10 and 6 is 16.",
+  "say": [
+   "7 and 3 make 10.",
+   "Then add 6.",
+   "10 + 6 = 16."
+  ],
+  "answer": "7 + 6 + 3 = 16."
+ },
+ "youdo-0": {
+  "goal": "We find: 2 + 5 + 8.",
+  "steps": [
+   "Find 2 numbers that make 10: 2 and 8.",
+   "2 + 8 = 10.",
+   "Add the 5 to 10: 10 + 5 = 15.",
+   "So 2 + 5 + 8 = 15."
+  ],
+  "why": "We can add in any order, so we make 10 first. Then 10 and 5 is 15.",
+  "say": [
+   "2 and 8 make 10.",
+   "Then add 5.",
+   "10 + 5 = 15."
+  ],
+  "answer": "2 + 5 + 8 = 15."
+ },
+ "youdo-1": {
+  "goal": "We find: 9 + 2 + 1.",
+  "steps": [
+   "Find 2 numbers that make 10: 9 and 1.",
+   "9 + 1 = 10.",
+   "Add the 2 to 10: 10 + 2 = 12.",
+   "So 9 + 2 + 1 = 12."
+  ],
+  "why": "We can add in any order, so we make 10 first. Then 10 and 2 is 12.",
+  "say": [
+   "9 and 1 make 10.",
+   "Then add 2.",
+   "10 + 2 = 12."
+  ],
+  "answer": "9 + 2 + 1 = 12."
+ },
+ "youdo-2": {
+  "goal": "We find: 6 + 4 + 7.",
+  "steps": [
+   "Find 2 numbers that make 10: 6 and 4.",
+   "6 + 4 = 10.",
+   "Add the 7 to 10: 10 + 7 = 17.",
+   "So 6 + 4 + 7 = 17."
+  ],
+  "why": "We can add in any order, so we make 10 first. Then 10 and 7 is 17.",
+  "say": [
+   "6 and 4 make 10.",
+   "Then add 7.",
+   "10 + 7 = 17."
+  ],
+  "answer": "6 + 4 + 7 = 17."
+ },
+ "youdo-3": {
+  "goal": "We find: 9 + 2 + 3.",
+  "steps": [
+   "Add 9 + 2 first. Start at 9 on the number track.",
+   "Make 2 jumps of 1: 10, 11. So far 11.",
+   "Start at 11. Count on 3: 12, 13, 14.",
+   "So 9 + 2 + 3 = 14."
+  ],
+  "why": "No 2 numbers make 10, so we add 2 numbers first, then count on the last one.",
+  "say": [
+   "Add 9 + 2 first.",
+   "9 + 2 = 11.",
+   "11 + 3 = 14."
+  ],
+  "answer": "9 + 2 + 3 = 14."
  }
 }

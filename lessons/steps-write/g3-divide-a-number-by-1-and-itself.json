@@ -248,5 +248,38 @@
    "It is 4:30."
   ],
   "answer": "The time is 4:30."
+ },
+ "warm-0": {
+  "goal": "We find: 63 + 25 = .",
+  "steps": [
+   "Write 63 and 25 in columns, ones under ones.",
+   "Ones: 3 + 5 = 8.",
+   "Tens: 6 + 2 = 8. That is 80.",
+   "So 63 + 25 = 88."
+  ],
+  "why": "We add ones to ones and tens to tens, so each place is right.",
+  "say": [
+   "Ones under ones.",
+   "3 + 5 = 8.",
+   "6 + 2 = 8 tens.",
+   "63 + 25 = 88."
+  ],
+  "answer": "63 + 25 = 88."
+ },
+ "warm-1": {
+  "goal": "We decide: which is greater, 3 eighths or 5 eighths.",
+  "steps": [
+   "Draw 2 bars the same length, each in 8 equal parts.",
+   "Shade 3 parts and 5 parts.",
+   "The parts are the same size. Compare the shaded parts: 3 and 5.",
+   "So 5 eighths is greater. Circle 5 eighths."
+  ],
+  "why": "The parts are the same size, so more shaded parts means a greater fraction.",
+  "say": [
+   "Same denominator: same size parts.",
+   "More parts is more.",
+   "5 eighths is greater."
+  ],
+  "answer": "5 eighths is greater."
  }
 }

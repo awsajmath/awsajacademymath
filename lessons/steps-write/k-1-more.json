@@ -369,5 +369,21 @@
    "There are 6 counters."
   ],
   "answer": "There are 6 counters."
+ },
+ "warm-2": {
+  "goal": "We find: the bigger number, 3 or 8.",
+  "steps": [
+   "Line up 3 dots and 8 dots, one under the other.",
+   "Match each dot with a partner. 5 of the 8 dots have no partner.",
+   "8 is more than 3.",
+   "So 8 is bigger. Circle 8."
+  ],
+  "why": "The row with dots left over has more, so its number is bigger.",
+  "say": [
+   "Match each dot.",
+   "5 dots have no partner.",
+   "8 is bigger."
+  ],
+  "answer": "8 is bigger than 3. Circle 8."
  }
 }

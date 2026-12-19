@@ -78,5 +78,157 @@
    "The missing part is 20."
   ],
   "answer": "520 = 500 + 20."
+ },
+ "warm-3": {
+  "goal": "We find: what is left when 20 dh is taken from 50 dh.",
+  "steps": [
+   "Draw a number line. Start at 20 dh. Count up to 50 dh.",
+   "Jump 30 dh from 20 dh to 50 dh.",
+   "Check: 20 + 30 = 50.",
+   "So 50 dh − 20 dh = 30 dh."
+  ],
+  "why": "Counting up from the smaller amount finds the gap, which is the difference.",
+  "say": [
+   "5 tens take away 2 tens",
+   "is 3 tens.",
+   "It is 30 dirhams."
+  ],
+  "answer": "30 dh"
+ },
+ "pre-2": {
+  "goal": "We find: 50 − 3.",
+  "steps": [
+   "Write 50 over 3, ones under ones. Ones: 0 is less than 3.",
+   "Exchange 1 ten for 10 ones. Ones: 10 − 3 = 7.",
+   "Tens: 5 is now 4. Nothing to take away.",
+   "So 50 − 3 = 47."
+  ],
+  "why": "Exchanging 1 ten for 10 ones keeps the number the same, so we can take away.",
+  "say": [
+   "Not enough ones: exchange.",
+   "Ones: 10 − 3 = 7.",
+   "50 − 3 = 47."
+  ],
+  "answer": "50 − 3 = 47."
+ },
+ "exit-0": {
+  "goal": "We find: 452 − 6.",
+  "steps": [
+   "Draw a number line. Start at 452.",
+   "6 is 2 and 4.",
+   "Jump back 2 to the ten: 452 − 2 = 450.",
+   "Jump back 4 more: 450 − 4 = 446.",
+   "So 452 − 6 = 446."
+  ],
+  "why": "Jumping to the ten first splits 6 into 2 easy jumps.",
+  "say": [
+   "Jump back to the ten.",
+   "6 is 2 and 4.",
+   "452 − 6 = 446."
+  ],
+  "answer": "452 − 6 = 446.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-1": {
+  "goal": "We find: 245 − 8.",
+  "steps": [
+   "Draw a number line. Start at 245.",
+   "8 is 5 and 3.",
+   "Jump back 5 to the ten: 245 − 5 = 240.",
+   "Jump back 3 more: 240 − 3 = 237.",
+   "So 245 − 8 = 237."
+  ],
+  "why": "Jumping to the ten first splits 8 into 2 easy jumps.",
+  "say": [
+   "Jump back to the ten.",
+   "8 is 5 and 3.",
+   "245 − 8 = 237."
+  ],
+  "answer": "245 − 8 = 237."
+ },
+ "wedo-1": {
+  "goal": "We find: 341 − 5.",
+  "steps": [
+   "Draw a number line. Start at 341.",
+   "5 is 1 and 4.",
+   "Jump back 1 to the ten: 341 − 1 = 340.",
+   "Jump back 4 more: 340 − 4 = 336.",
+   "So 341 − 5 = 336."
+  ],
+  "why": "Jumping to the ten first splits 5 into 2 easy jumps.",
+  "say": [
+   "Jump back to the ten.",
+   "5 is 1 and 4.",
+   "341 − 5 = 336."
+  ],
+  "answer": "−1 to 340, −4 to 336. 341 − 5 = 336."
+ },
+ "youdo-0": {
+  "goal": "We find: 63 − 5.",
+  "steps": [
+   "Draw a number line. Start at 63.",
+   "5 is 3 and 2.",
+   "Jump back 3 to the ten: 63 − 3 = 60.",
+   "Jump back 2 more: 60 − 2 = 58.",
+   "So 63 − 5 = 58."
+  ],
+  "why": "Jumping to the ten first splits 5 into 2 easy jumps.",
+  "say": [
+   "Jump back to the ten.",
+   "5 is 3 and 2.",
+   "63 − 5 = 58."
+  ],
+  "answer": "63 − 5 = 58."
+ },
+ "youdo-1": {
+  "goal": "We find: 24 − 4 = ? and 20 − 2.",
+  "steps": [
+   "Draw a number line. Start at 24.",
+   "6 is 4 and 2.",
+   "Jump back 4 to the ten: 24 − 4 = 20.",
+   "Jump back 2 more: 20 − 2 = 18.",
+   "So 24 − 6 = 18."
+  ],
+  "why": "Jumping to the ten first splits 6 into 2 easy jumps.",
+  "say": [
+   "Jump back to the ten.",
+   "6 is 4 and 2.",
+   "24 − 6 = 18."
+  ],
+  "answer": "24 − 4 = 20. 20 − 2 = 18. 24 − 6 = 18."
+ },
+ "youdo-2": {
+  "goal": "We find: 371 − 4.",
+  "steps": [
+   "Draw a number line. Start at 371.",
+   "4 is 1 and 3.",
+   "Jump back 1 to the ten: 371 − 1 = 370.",
+   "Jump back 3 more: 370 − 3 = 367.",
+   "So 371 − 4 = 367."
+  ],
+  "why": "Jumping to the ten first splits 4 into 2 easy jumps.",
+  "say": [
+   "Jump back to the ten.",
+   "4 is 1 and 3.",
+   "371 − 4 = 367."
+  ],
+  "answer": "−1, −3. 371 − 4 = 367."
+ },
+ "youdo-3": {
+  "goal": "We find: 526 − 9.",
+  "steps": [
+   "Draw a number line. Start at 526.",
+   "9 is 6 and 3.",
+   "Jump back 6 to the ten: 526 − 6 = 520.",
+   "Jump back 3 more: 520 − 3 = 517.",
+   "So 526 − 9 = 517."
+  ],
+  "why": "Jumping to the ten first splits 9 into 2 easy jumps.",
+  "say": [
+   "Jump back to the ten.",
+   "9 is 6 and 3.",
+   "526 − 9 = 517."
+  ],
+  "answer": "−6 to 520, −3 to 517. 526 − 9 = 517."
  }
 }

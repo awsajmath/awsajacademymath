@@ -45,5 +45,231 @@
    "5,280 rounds to 5,300."
   ],
   "answer": "5,280 rounds to 5,300."
+ },
+ "exit-0": {
+  "goal": "We find: the new vertices after reflecting in the x-axis.",
+  "steps": [
+   "Count each vertex down to the x-axis. Count the same below it.",
+   "(1, 1) → (1, −1). (3, 1) → (3, −1).",
+   "(1, 4) is 4 above. Count 4 below: (1, 4) → (1, −4).",
+   "Each new vertex stays in the same column. x stays.",
+   "So the new vertices are (1, −1), (3, −1), (1, −4)."
+  ],
+  "why": "A reflection is a flip: each vertex is the same distance from the x-axis on the other side.",
+  "say": [
+   "In the x-axis, y changes sign.",
+   "x stays.",
+   "(1, −1), (3, −1), (1, −4)."
+  ],
+  "answer": "(1, −1) (3, −1) (1, −4)",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: the coordinates of B.",
+  "steps": [
+   "Count the squares from A (3, 2) straight across to the y-axis: 3.",
+   "Count 3 squares on the other side of the y-axis. Stay in the same row.",
+   "x changes sign. y stays 2.",
+   "So B is (−3, 2)."
+  ],
+  "why": "A reflection is a flip: each vertex is the same distance from the y-axis on the other side.",
+  "say": [
+   "Same distance, other side.",
+   "A is 3 right.",
+   "B is 3 left: (−3, 2)."
+  ],
+  "answer": "(−3, 2)",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "ido-1": {
+  "goal": "We find: the new vertices after reflecting in the y-axis.",
+  "steps": [
+   "Count each vertex across to the y-axis. Count the same on the other side.",
+   "(1, 1) → (−1, 1). (4, 1) → (−4, 1).",
+   "(3, 4) is 3 right. Count 3 left: (3, 4) → (−3, 4).",
+   "Each new vertex stays in the same row. y stays.",
+   "So the new vertices are (−1, 1), (−4, 1), (−3, 4)."
+  ],
+  "why": "A reflection is a flip: each vertex is the same distance from the y-axis on the other side.",
+  "say": [
+   "In the y-axis, x changes sign.",
+   "y stays.",
+   "(−1, 1), (−4, 1), (−3, 4)."
+  ],
+  "answer": "(−1, 1) (−4, 1) (−3, 4)",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "ido-2": {
+  "goal": "We find: the vertices of the reflected rectangle.",
+  "steps": [
+   "Count each vertex down to the x-axis. Count the same below it.",
+   "(−4, 1) → (−4, −1). (−1, 1) → (−1, −1).",
+   "(−1, 3) → (−1, −3). (−4, 3) → (−4, −3).",
+   "Each new vertex stays in the same column. y changes sign.",
+   "So join (−4, −1), (−1, −1), (−1, −3), (−4, −3) with a ruler."
+  ],
+  "why": "A reflection is a flip: each vertex is the same distance from the x-axis on the other side.",
+  "say": [
+   "In the x-axis, y changes sign.",
+   "x stays.",
+   "Join the 4 new vertices."
+  ],
+  "answer": "(−4, −1) (−1, −1) (−1, −3) (−4, −3)",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-0": {
+  "goal": "We find: the new coordinates of C.",
+  "steps": [
+   "Count the squares from C (−2, 4) straight across to the x-axis: 4.",
+   "Count 4 squares below the x-axis. Stay in the same column.",
+   "y changes sign. x stays −2.",
+   "So the image of C is (−2, −4)."
+  ],
+  "why": "A reflection is a flip: each vertex is the same distance from the x-axis on the other side.",
+  "say": [
+   "C is 4 up.",
+   "Its image is 4 down.",
+   "(−2, −4)."
+  ],
+  "answer": "(−2, −4)",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-1": {
+  "goal": "We find: the vertices of the reflected shape.",
+  "steps": [
+   "Count each vertex down to the x-axis. Count the same below it.",
+   "(−3, 2) → (−3, −2). (1, 2) → (1, −2).",
+   "(0, 4) → (0, −4). (−2, 4) → (−2, −4).",
+   "Each new vertex stays in the same column. Count: 4 vertices.",
+   "So join (−3, −2), (1, −2), (0, −4), (−2, −4) with a ruler."
+  ],
+  "why": "A reflection is a flip: each vertex is the same distance from the x-axis on the other side.",
+  "say": [
+   "In the x-axis, y changes sign.",
+   "x stays.",
+   "4 in, 4 out."
+  ],
+  "answer": "(−3, −2) (1, −2) (0, −4) (−2, −4)",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-0": {
+  "goal": "We find: the new coordinates of D.",
+  "steps": [
+   "Count the squares from D (4, 3) straight across to the y-axis: 4.",
+   "Count 4 squares on the other side of the y-axis. Stay in the same row.",
+   "x changes sign. y stays 3.",
+   "So the image of D is (−4, 3)."
+  ],
+  "why": "A reflection is a flip: each vertex is the same distance from the y-axis on the other side.",
+  "say": [
+   "In the y-axis, x changes sign.",
+   "y stays.",
+   "(4, 3) goes to (−4, 3)."
+  ],
+  "answer": "(−4, 3)",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-1": {
+  "goal": "We find: the new coordinates of E.",
+  "steps": [
+   "Count the squares from E (2, 5) straight across to the x-axis: 5.",
+   "Count 5 squares below the x-axis. Stay in the same column.",
+   "y changes sign. x stays 2.",
+   "So the image of E is (2, −5)."
+  ],
+  "why": "A reflection is a flip: each vertex is the same distance from the x-axis on the other side.",
+  "say": [
+   "In the x-axis, y changes sign.",
+   "x stays.",
+   "(2, 5) goes to (2, −5)."
+  ],
+  "answer": "(2, −5)",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-2": {
+  "goal": "We find: the vertices of the reflected triangle.",
+  "steps": [
+   "Count each vertex across to the y-axis. Count the same on the other side.",
+   "(1, 2) → (−1, 2). (4, 2) → (−4, 2).",
+   "(1, 5) is 1 right. Count 1 left: (1, 5) → (−1, 5).",
+   "Each new vertex stays in the same row. y stays.",
+   "So join (−1, 2), (−4, 2), (−1, 5) with a ruler."
+  ],
+  "why": "A reflection is a flip: each vertex is the same distance from the y-axis on the other side.",
+  "say": [
+   "In the y-axis, x changes sign.",
+   "y stays.",
+   "One vertex at a time."
+  ],
+  "answer": "(−1, 2) (−4, 2) (−1, 5)",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-4": {
+  "goal": "We find: the vertices of the reflected shape.",
+  "steps": [
+   "Count each vertex down to the x-axis. Count the same below it.",
+   "(1, 1) → (1, −1). (2, 1) → (2, −1). (2, 3) → (2, −3).",
+   "(4, 3) → (4, −3). (4, 4) → (4, −4). (1, 4) → (1, −4).",
+   "Each new vertex stays in the same column. Count: 6 vertices.",
+   "So join the 6 new vertices in order with a ruler."
+  ],
+  "why": "A reflection is a flip: each vertex is the same distance from the x-axis on the other side.",
+  "say": [
+   "In the x-axis, y changes sign.",
+   "Count the vertices first: 6."
+  ],
+  "answer": "(1, −1) (2, −1) (2, −3) (4, −3) (4, −4) (1, −4)",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "warm-3": {
+  "goal": "We find: 6,005 − 2,348 = .",
+  "steps": [
+   "Write 6,005 over 2,348, ones under ones.",
+   "Ones: 5 is less than 8. No tens or hundreds, so exchange 1 thousand.",
+   "Then exchange 1 hundred and 1 ten: 5 thousands, 9 hundreds, 9 tens, 15 ones.",
+   "Ones: 15 − 8 = 7. Tens: 9 − 4 = 5.",
+   "Hundreds: 9 − 3 = 6. Thousands: 5 − 2 = 3.",
+   "So 6,005 − 2,348 = 3,657."
+  ],
+  "why": "Each exchange gives 10 of the next place down, so the number stays the same.",
+  "say": [
+   "Ones under ones.",
+   "I exchange 1 thousand first.",
+   "6,005 − 2,348 = 3,657."
+  ],
+  "answer": "6,005 − 2,348 = 3,657."
+ },
+ "wedo-3": {
+  "goal": "We find: the square's vertices after a reflection in the y-axis.",
+  "steps": [
+   "In the y-axis, y stays the same. x gets the opposite sign.",
+   "(2, 1) becomes (−2, 1). (5, 1) becomes (−5, 1).",
+   "(5, 4) becomes (−5, 4). (2, 4) becomes (−2, 4).",
+   "So the new vertices are (−2, 1), (−5, 1), (−5, 4), (−2, 4)."
+  ],
+  "why": "Each vertex stays the same distance from the y-axis, on the other side.",
+  "say": [
+   "In the y-axis,",
+   "x changes sign.",
+   "y stays."
+  ],
+  "answer": "(−2, 1), (−5, 1), (−5, 4), (−2, 4)"
+ },
+ "youdo-7": {
+  "goal": "We find: the rectangle's last vertices after 2 reflections.",
+  "steps": [
+   "y-axis first: y stays, x gets the opposite sign.",
+   "New vertices: (−1, 2), (−4, 2), (−4, 5), (−1, 5).",
+   "Then the x-axis: x stays, y gets the opposite sign.",
+   "Last vertices: (−1, −2), (−4, −2), (−4, −5), (−1, −5).",
+   "So the last vertices are (−1, −2), (−4, −2), (−4, −5), (−1, −5)."
+  ],
+  "why": "Each reflection keeps every vertex the same distance from the mirror axis.",
+  "say": [
+   "y-axis, then x-axis:",
+   "both signs change.",
+   "(1, 2) to (−1, −2)."
+  ],
+  "answer": "After the y-axis: (−1, 2), (−4, 2), (−4, 5), (−1, 5). After the x-axis: (−1, −2), (−4, −2), (−4, −5), (−1, −5)."
  }
 }

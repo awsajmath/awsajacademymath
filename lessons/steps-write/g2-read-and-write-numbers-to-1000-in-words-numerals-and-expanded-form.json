@@ -391,5 +391,54 @@
    "It is half past 7."
   ],
   "answer": "The time is half past 7. Circle half past 7."
+ },
+ "youdo-10": {
+  "goal": "We decide: which 2 are the same as 470?",
+  "steps": [
+   "400 + 70 = 470: yes.",
+   "four hundred seven is 407: no.",
+   "four hundred seventy is 470: yes.",
+   "4 + 7 + 0 = 11: no.",
+   "So circle 400 + 70 and four hundred seventy."
+  ],
+  "why": "470 is 4 hundreds and 7 tens.",
+  "say": [
+   "Check each card.",
+   "470 is 400 + 70.",
+   "Say four hundred seventy."
+  ],
+  "answer": "400 + 70 and four hundred seventy.",
+  "note": "The card's number list runs together in the lesson text; read with the key and guide."
+ },
+ "youdo-9": {
+  "goal": "We decide: is three hundred four written 3004?",
+  "steps": [
+   "three hundred: 3 in the hundreds.",
+   "No tens: 0. Four: 4 ones.",
+   "So Khawla is not right: circle No. Three hundred four is 304."
+  ],
+  "why": "Three hundred four has 3 places; 3004 has 4.",
+  "say": [
+   "Three hundred is 3.",
+   "No tens: 0.",
+   "304, not 3004."
+  ],
+  "answer": "No. Three hundred four is 304."
+ },
+ "warm-3": {
+  "goal": "We find: 56 − 23 = .",
+  "steps": [
+   "Write 56 and 23 in columns, ones under ones.",
+   "Ones: 6 − 3 = 3.",
+   "Tens: 5 − 2 = 3. That is 30.",
+   "So 56 − 23 = 33."
+  ],
+  "why": "We take away ones from ones and tens from tens.",
+  "say": [
+   "Ones under ones.",
+   "Ones first, then tens.",
+   "56 − 23 = 33."
+  ],
+  "answer": "56 − 23 = 33."
  }
 }

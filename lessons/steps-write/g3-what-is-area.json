@@ -214,5 +214,72 @@
    "Both are 20."
   ],
   "answer": "5 × 4 = 4 × 5."
+ },
+ "pre-1": {
+  "goal": "We find: the sign between 15 and 12.",
+  "steps": [
+   "Line up 15 dots and 12 dots, one under the other.",
+   "Match each dot with a partner. 3 of the 15 dots have no partner.",
+   "15 is more than 12.",
+   "So the open side faces 15: 15 > 12."
+  ],
+  "why": "The open side of the sign always faces the greater number.",
+  "say": [
+   "15 is more than 12.",
+   "The open side faces",
+   "the greater number, 15."
+  ],
+  "answer": "15 > 12. 15 is greater than 12."
+ },
+ "warm-3": {
+  "goal": "We find: 562 − 238 = .",
+  "steps": [
+   "Write 562 over 238, ones under ones.",
+   "Ones: 2 − 8? Exchange 1 ten for 10 ones. 12 − 8 = 4.",
+   "Tens: 5 − 3 = 2. Hundreds: 5 − 2 = 3.",
+   "So 562 − 238 = 324."
+  ],
+  "why": "Exchanging keeps the number the same, so each column has enough to take away.",
+  "say": [
+   "Ones under ones.",
+   "Not enough? Exchange.",
+   "Top take away bottom.",
+   "562 − 238 = 324."
+  ],
+  "answer": "562 − 238 = 324."
+ },
+ "warm-1": {
+  "goal": "We find: 23 × 3 = .",
+  "steps": [
+   "Partition 23: 20 + 3.",
+   "20 × 3 = 60.",
+   "3 × 3 = 9.",
+   "Add the parts: 60 + 9 = 69.",
+   "So 23 × 3 = 69."
+  ],
+  "why": "23 is 20 and 3, so 3 groups of 23 are 3 groups of 20 and 3 groups of 3.",
+  "say": [
+   "Partition 23 into 20 and 3.",
+   "Multiply each part by 3.",
+   "60 + 9 = 69."
+  ],
+  "answer": "23 × 3 = 69."
+ },
+ "warm-2": {
+  "goal": "We find: the sign between 1 fourth and 1 third.",
+  "steps": [
+   "Draw 2 bars the same length, in 4 and 3 equal parts.",
+   "Shade 1 part of each bar.",
+   "The more parts in a whole, the smaller each part.",
+   "Thirds are bigger parts than fourths.",
+   "So 1 fourth < 1 third. The open side faces 1 third."
+  ],
+  "why": "With the same number of shaded parts, the fraction with bigger parts is greater.",
+  "say": [
+   "Same numerator: 1 part.",
+   "More parts, smaller parts.",
+   "1 fourth < 1 third."
+  ],
+  "answer": "1 fourth < 1 third"
  }
 }

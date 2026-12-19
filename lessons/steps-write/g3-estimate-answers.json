@@ -327,5 +327,39 @@
    "4 × 8 = 32."
   ],
   "answer": "4 × 8 = 32."
+ },
+ "pre-2": {
+  "goal": "We find: 37 + 26 = .",
+  "steps": [
+   "Write 37 over 26, ones under ones.",
+   "Ones: 7 + 6 = 13. Exchange 10 ones for 1 ten. 3 ones left.",
+   "Tens: 3 + 2 + the exchanged 1 = 6.",
+   "So 37 + 26 = 63."
+  ],
+  "why": "10 in one column make 1 in the next column, so we exchange and add it there.",
+  "say": [
+   "7 + 6 = 13 ones.",
+   "Exchange 10 ones for 1 ten.",
+   "3 + 2 + 1 = 6.",
+   "37 + 26 = 63."
+  ],
+  "answer": "37 + 26 = 63."
+ },
+ "warm-2": {
+  "goal": "We find: 531 − 215 = .",
+  "steps": [
+   "Write 531 over 215, ones under ones.",
+   "Ones: 1 is less than 5. Exchange 1 ten for 10 ones.",
+   "Ones: 11 − 5 = 6. Tens: 2 − 1 = 1.",
+   "Hundreds: 5 − 2 = 3.",
+   "So 531 − 215 = 316."
+  ],
+  "why": "When a top digit is too small, we exchange 1 from the next place; the value stays the same.",
+  "say": [
+   "Ones under ones.",
+   "Not enough? Exchange 1.",
+   "531 − 215 = 316."
+  ],
+  "answer": "531 − 215 = 316."
  }
 }

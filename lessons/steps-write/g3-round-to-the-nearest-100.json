@@ -330,5 +330,24 @@
    "36 ÷ 4 = 9."
   ],
   "answer": "36 ÷ 4 = 9."
+ },
+ "warm-3": {
+  "goal": "We find: how much longer the desk is than the mat.",
+  "steps": [
+   "Draw 2 bars from the same start: 76 cm and 48 cm.",
+   "The extra part of the longer bar is the difference.",
+   "Count up from 48 to 50: 2.",
+   "Count up from 50 to 76: 26.",
+   "2 + 26 = 28.",
+   "So the desk is 28 cm longer."
+  ],
+  "why": "How much longer is the gap between the 2 bars, so we count up.",
+  "say": [
+   "Longer means the difference.",
+   "48 to 50 is 2.",
+   "50 to 76 is 26.",
+   "The desk is 28 cm longer."
+  ],
+  "answer": "28 cm."
  }
 }

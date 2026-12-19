@@ -312,5 +312,22 @@
    "4 × 5 = 20."
   ],
   "answer": "4 × 5 = 20."
+ },
+ "warm-1": {
+  "goal": "We find: 75 − 32 = .",
+  "steps": [
+   "Write 75 and 32 in columns, ones under ones.",
+   "Ones: 5 − 2 = 3.",
+   "Tens: 7 − 3 = 4. That is 40.",
+   "So 75 − 32 = 43."
+  ],
+  "why": "We take away ones from ones and tens from tens. Check: 43 + 32 = 75.",
+  "say": [
+   "Ones first, then tens.",
+   "5 − 2 = 3 ones.",
+   "7 − 3 = 4 tens.",
+   "75 − 32 = 43."
+  ],
+  "answer": "75 − 32 = 43."
  }
 }

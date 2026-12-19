@@ -48,5 +48,21 @@
    "10 and 4 is 14."
   ],
   "answer": "9 + 5 = 14."
+ },
+ "warm-1": {
+  "goal": "We find: how long the line is.",
+  "steps": [
+   "The line starts at 0.",
+   "Jump 1 cm at a time to the end: 7 jumps.",
+   "So the line is 7 cm long."
+  ],
+  "why": "Each jump is 1 cm, and we started at 0, so 7 jumps is 7 cm.",
+  "say": [
+   "Start at 0.",
+   "Jump 1 cm at a time.",
+   "It is 7 cm long."
+  ],
+  "answer": "The line is 7 cm long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  }
 }
