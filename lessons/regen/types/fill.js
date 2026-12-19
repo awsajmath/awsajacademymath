@@ -92,12 +92,18 @@
         if (t.hi === 100 && step === 10 && vals[n - 1] < 60) continue;
         if (back) vals.reverse();
         if (step === 1 && t.lo >= 20 && t.lo < 100 && !t.end && !vals.slice(1).some(function (x) { return x % 10 === 0; })) continue;   // the track reaches a ten
-        return { vals: vals };
+        var q = P.q || 'fill', vp = null;
+        if (q !== 'say' && r() < 0.5) {   // the given cells in other places (as many): more problems to pick from
+          var idx = shuffle(r, Array.from({ length: n }, function (x, i) { return i; })), gN = pat.split('G').length - 1;
+          vp = Array.from({ length: n }, function (x, i) { return idx.indexOf(i) < gN ? 'G' : '_'; }).join('');
+          if (vp === pat || (step === 1 && (q === 'fill') && vp.indexOf('GG') < 0)) vp = null;
+        }
+        return vp ? { vals: vals, pat: vp } : { vals: vals };
       }
       throw new Error('fl_track: no track');
     },
     build: function (v, P) {
-      var pat = P.pat || 'GG___', step = P.step || 1, back = P.dir === 'back', q = P.q || 'fill', vals = v.vals;
+      var pat = v.pat || P.pat || 'GG___', step = P.step || 1, back = P.dir === 'back', q = P.q || 'fill', vals = v.vals;
       var cells = vals.map(function (x, i) { return pat[i] === '_' ? null : x; });
       var ans = vals.filter(function (x, i) { return pat[i] === '_'; }).map(fmt), given = vals.filter(function (x, i) { return pat[i] !== '_'; }).map(fmt);
       var prompt = { less: '1 less each time. Write the numbers.', tens: 'Count in tens. Complete the track.', back: 'This track counts backwards. Complete it.', fill: 'Fill in the track.' }[q];
@@ -160,12 +166,18 @@
     pick: function (r, t, P) {
       var len = P.len || 4;
       if (t.hi < len) throw new Error('fl_stairs: too short');
-      return { n: ri(r, Math.max(t.lo, len), t.hi) };
+      var n = ri(r, Math.max(t.lo, len), t.hi), given = P.given == null ? 2 : P.given, giv = null;
+      if (given >= 1 && given < len && r() < 0.5) {   // the given numbers in other places (the first one stays): more problems to pick from
+        var rest = shuffle(r, Array.from({ length: len - 1 }, function (x, i) { return i + 1; })).slice(0, given - 1);
+        giv = [0].concat(rest).sort(function (a, b) { return a - b; });
+      }
+      return giv ? { n: n, giv: giv } : { n: n };
     },
     build: function (v, P) {
       var len = P.len || 4, given = P.given == null ? 2 : P.given, obj = P.obj || 'cubes', ns = [];
       for (var i = 0; i < len; i++) ns.push(v.n - i);
-      var frame = ns.map(function (x, i) { return i < given ? String(x) : '[]'; }).join(', '), ans = ns.slice(given).map(String);
+      var isG = function (i) { return v.giv ? v.giv.indexOf(i) >= 0 : i < given; };
+      var frame = ns.map(function (x, i) { return isG(i) ? String(x) : '[]'; }).join(', '), ans = ns.filter(function (x, i) { return !isG(i); }).map(String);
       var thing = obj === 'counters' ? 'counters' : 'cubes';
       var steps = [st('Count the ' + thing + ' in the first ' + (obj === 'counters' ? 'frame' : 'tower') + '.', String(ns[0]), 'Touch each one and count.'),
         st('Each one has 1 less.', ns.slice(0, Math.max(2, given)).join(', '), 'Count back 1 each time.'),
