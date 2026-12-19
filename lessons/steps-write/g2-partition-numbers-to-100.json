@@ -33,19 +33,18 @@
   "answer": "15 − 7 is 8."
  },
  "warm-2": {
-  "goal": "We find: the total of 10, 10 and 5 dh.",
+  "goal": "We find: the total of 10 dh, 10 dh and 5 dh.",
   "steps": [
-   "Start with the biggest coins: 10, 20.",
-   "Count on 5: 25.",
-   "So the total is 25 dh."
+   "Start at 10 dh. Count on 10 dh: 20 dh.",
+   "So 20 dh + 5 dh = 25 dh. The total is 25 dh."
   ],
-  "why": "10 + 10 + 5 = 25.",
+  "why": "We start with the biggest coin, then count on the rest.",
   "say": [
-   "Start with the greatest coins.",
-   "10, 20, 25.",
-   "The total is 25 dh."
+   "Start with the 10s.",
+   "10, 20.",
+   "25 dh."
   ],
-  "answer": "The total is 25 dh."
+  "answer": "25 dh"
  },
  "warm-3": {
   "goal": "We find: the next number in 30, 40, 50, ?",

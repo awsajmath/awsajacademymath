@@ -32,9 +32,8 @@
  "ido-1": {
   "goal": "We find: the coordinates of B and C.",
   "steps": [
-   "Start at 0. Ask: how far along? How far up? No move is 0.",
-   "B is on the y-axis: 0 along, then up to 8. B is (0, 8).",
-   "C is on the x-axis: along to 9, then 0 up. C is (9, 0).",
+   "B is on the y-axis. Do not go across: 0 across. Go up to 8.",
+   "C is on the x-axis. Go across to 9. Do not go up: 0 up.",
    "So B is (0, 8) and C is (9, 0)."
   ],
   "why": "Every point needs 2 numbers; if we do not move one way, that number is 0.",
@@ -49,13 +48,13 @@
  "wedo-0": {
   "goal": "We find: the coordinates of A, B and C.",
   "steps": [
-   "Start at 0 each time. Go along the x-axis, then up.",
-   "A: go along to 6, then up to 8. A is (6, 8).",
-   "B: go along to 3, then up to 4. B is (3, 4).",
-   "C is on the y-axis: 0 along, then up to 3. C is (0, 3).",
+   "Start at 0 each time. Go across the x-axis, then up.",
+   "A: go across to 6, then up to 8.",
+   "B: go across to 3, then up to 4.",
+   "C is on the y-axis: 0 across, then up to 3.",
    "So A is (6, 8), B is (3, 4) and C is (0, 3)."
   ],
-  "why": "Along first, then up, so every point has its own pair.",
+  "why": "Across first, then up, so every point has its own pair.",
   "say": [
    "Across first, then up.",
    "A (6, 8), B (3, 4),",
@@ -67,12 +66,12 @@
  "youdo-0": {
   "goal": "We find: the coordinates of A and B.",
   "steps": [
-   "Start at 0 each time. Go along the x-axis, then up.",
-   "A: go along to 4, then up to 7. A is (4, 7).",
-   "B: go along to 8, then up to 2. B is (8, 2).",
+   "Start at 0 each time. Go across the x-axis, then up.",
+   "A: go across to 4, then up to 7.",
+   "B: go across to 8, then up to 2.",
    "So A is (4, 7) and B is (8, 2)."
   ],
-  "why": "Along first, then up, so every point has its own pair.",
+  "why": "Across first, then up, so every point has its own pair.",
   "say": [
    "Across first, then up.",
    "A is (4, 7).",
@@ -84,12 +83,12 @@
  "youdo-1": {
   "goal": "We find: where to plot P, Q and R.",
   "steps": [
-   "P (3, 8): start at 0. Go 3 right, then 8 up. Not up first.",
-   "Q (6, 2): go 6 right, then 2 up.",
-   "R (5, 5): go 5 right, then 5 up.",
+   "P (3, 8): start at 0. Go 3 across, then 8 up.",
+   "Q (6, 2): go 6 across, then 2 up.",
+   "R (5, 5): go 5 across, then 5 up.",
    "So mark each point with a cross and write its letter."
   ],
-  "why": "The first number is along and the second is up, so each pair gives one point.",
+  "why": "The first number is across and the second is up, so each pair gives one point.",
   "say": [
    "The first number is across.",
    "Then go up.",
@@ -100,9 +99,8 @@
  "youdo-2": {
   "goal": "We find: the coordinates of D and E.",
   "steps": [
-   "Start at 0. Ask: how far along? How far up? No move is 0.",
-   "D is on the y-axis: 0 along, then up to 7. D is (0, 7).",
-   "E is on the x-axis: along to 5, then 0 up. E is (5, 0).",
+   "D is on the y-axis. Do not go across: 0 across. Go up to 7.",
+   "E is on the x-axis. Go across to 5. Do not go up: 0 up.",
    "So D is (0, 7) and E is (5, 0)."
   ],
   "why": "Every point needs 2 numbers; if we do not move one way, that number is 0.",
@@ -131,5 +129,20 @@
    "Add the exchanged digit."
   ],
   "answer": "1,245 × 3 = 3,735."
+ },
+ "ido-0": {
+  "goal": "We find: the coordinates of point A.",
+  "steps": [
+   "Start at 0. Go across the x-axis until you are right under A: 2.",
+   "Then go up to A. Count the squares: 4.",
+   "So A is (2, 4)."
+  ],
+  "why": "Across first, then up: the first number is how far across, the second how far up.",
+  "say": [
+   "Across first, then up.",
+   "Across 2, up 4."
+  ],
+  "answer": "A (2, 4)",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  }
 }

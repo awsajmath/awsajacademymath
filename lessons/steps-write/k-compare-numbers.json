@@ -34,16 +34,17 @@
  "warm-2": {
   "goal": "We find: how many frogs there are now.",
   "steps": [
-   "Draw a bar model. The parts are 4 and 1.",
-   "The whole is the ? box.",
-   "Add the parts: 4 + 1 = 5.",
-   "So there are 5 frogs now."
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 4 and 1.",
+   "Draw a Put together bar. The parts are 4 and 1. The whole is the ? box.",
+   "Add the parts: 4 + 1.",
+   "So 4 + 1 = 5. There are 5 frogs now."
   ],
-  "why": "The whole is all the parts together, so we add.",
+  "why": "The whole is missing. We add the parts. Check: 5 − 1 = 4.",
   "say": [
-   "The ? is the whole.",
-   "I add the parts.",
-   "There are 5 frogs."
+   "The whole is missing.",
+   "4 + 1 = 5.",
+   "There are 5 frogs now."
   ],
   "answer": "4 + 1 = 5. There are 5 frogs."
  },

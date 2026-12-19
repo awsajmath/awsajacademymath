@@ -49,19 +49,18 @@
  "exit-0": {
   "goal": "We find: how many edges a triangular prism has.",
   "steps": [
-   "An edge is where 2 faces meet. Dashed lines show the back.",
+   "An edge is a line where 2 faces meet. Count the dashed edges too.",
    "Count the edges of the front triangle: 3.",
    "Count the edges of the back triangle: 3.",
    "Count the edges that join the 2 triangles: 3.",
-   "3 + 3 + 3 = 9.",
-   "So a triangular prism has 9 edges."
+   "Add the 3 numbers.",
+   "So 3 + 3 + 3 = 9. A triangular prism has 9 edges."
   ],
-  "why": "Counting front, back, then the joining edges counts each edge once.",
+  "why": "Counting in parts, dashed edges too, counts each edge once.",
   "say": [
-   "3 at the front.",
-   "3 at the back.",
-   "3 long edges.",
-   "3 + 3 + 3 = 9."
+   "Front, back, then joining.",
+   "3 + 3 + 3 = 9.",
+   "A triangular prism has 9 edges."
   ],
   "answer": "A triangular prism has 9 edges.",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
@@ -69,53 +68,51 @@
  "ido-0": {
   "goal": "We find: how many edges a cuboid has.",
   "steps": [
-   "An edge is where 2 faces meet. Dashed lines show the back.",
+   "An edge is a line where 2 faces meet. Count the dashed edges too.",
    "Count the edges around the top: 4.",
    "Count the edges around the bottom: 4.",
    "Count the edges that go up the sides: 4.",
-   "4 + 4 + 4 = 12.",
-   "So a cuboid has 12 edges."
+   "Add the 3 numbers.",
+   "So 4 + 4 + 4 = 12. A cuboid has 12 edges."
   ],
-  "why": "We count top, bottom, then sides, so no edge is missed or counted twice.",
+  "why": "Counting in parts, dashed edges too, counts each edge once.",
   "say": [
-   "I count the top,",
-   "the bottom, then the sides.",
-   "4 + 4 + 4 = 12."
+   "Top, bottom, then sides.",
+   "4 + 4 + 4 = 12.",
+   "A cuboid has 12 edges."
   ],
   "answer": "Top 4 + bottom 4 + sides 4 = 12. A cuboid has 12 edges."
  },
  "ido-1": {
   "goal": "We find: how many edges a square-based pyramid has.",
   "steps": [
-   "An edge is where 2 faces meet. Dashed lines show the back.",
-   "Put a sticker on each edge once.",
+   "An edge is a line where 2 faces meet. Count the dashed edges too.",
    "Count the edges around the bottom: 4.",
    "Count the edges that go up to the top: 4.",
-   "4 + 4 = 8.",
-   "So a square-based pyramid has 8 edges."
+   "Add the 2 numbers.",
+   "So 4 + 4 = 8. A square-based pyramid has 8 edges."
   ],
-  "why": "A sticker marks each edge once, so we count every edge one time.",
+  "why": "Counting in parts, dashed edges too, counts each edge once.",
   "say": [
-   "A sticker marks each edge once.",
-   "4 on the bottom,",
-   "4 going up.",
-   "The pyramid has 8 edges."
+   "The bottom, then up.",
+   "4 + 4 = 8.",
+   "A square-based pyramid has 8 edges."
   ],
   "answer": "A square-based pyramid has 8 edges: 4 on the bottom and 4 going up to the top."
  },
  "pre-0": {
   "goal": "We find: how many faces a cuboid has.",
   "steps": [
-   "A face is a flat surface. Some faces are at the back.",
+   "A face is a flat surface. Count the faces at the back too.",
    "Count the top and the bottom: 2.",
    "Count the faces around the sides: 4.",
-   "2 + 4 = 6.",
-   "So a cuboid has 6 faces."
+   "Add the 2 numbers.",
+   "So 2 + 4 = 6. A cuboid has 6 faces."
   ],
-  "why": "We count each part once, so every face is counted, hidden ones too.",
+  "why": "Counting in parts, hidden faces too, counts each face once.",
   "say": [
-   "A face is flat.",
-   "I count each face once.",
+   "Top and bottom, then around.",
+   "2 + 4 = 6.",
    "A cuboid has 6 faces."
   ],
   "answer": "A cuboid has 6 faces."
@@ -123,51 +120,50 @@
  "wedo-2": {
   "goal": "We find: how many edges a triangle-based pyramid has.",
   "steps": [
-   "An edge is where 2 faces meet. Dashed lines show the back.",
+   "An edge is a line where 2 faces meet. Count the dashed edges too.",
    "Count the edges around the bottom: 3.",
    "Count the edges that go up to the top: 3.",
-   "3 + 3 = 6.",
-   "So a triangle-based pyramid has 6 edges."
+   "Add the 2 numbers.",
+   "So 3 + 3 = 6. A triangle-based pyramid has 6 edges."
   ],
-  "why": "Counting the bottom, then the edges going up, counts each edge once.",
+  "why": "Counting in parts, dashed edges too, counts each edge once.",
   "say": [
-   "I count the bottom,",
-   "then the edges going up.",
-   "3 + 3 = 6."
+   "The bottom, then up.",
+   "3 + 3 = 6.",
+   "A triangle-based pyramid has 6 edges."
   ],
   "answer": "Bottom 3 + sides 3 = 6. A triangle-based pyramid has 6 edges."
  },
  "wedo-3": {
-  "goal": "We find: how many edges a cylinder has.",
+  "goal": "We find: how many curved edges a cylinder has.",
   "steps": [
    "An edge is where 2 surfaces meet. Here the edges are curved.",
    "Count the curved edge around the top: 1.",
    "Count the curved edge around the bottom: 1.",
-   "1 + 1 = 2.",
-   "So a cylinder has 2 curved edges."
+   "Add the numbers.",
+   "So 1 + 1 = 2. A cylinder has 2 curved edges."
   ],
-  "why": "Each flat face meets the curved surface in one curved edge.",
+  "why": "The curved side meets the top and the bottom, so there are 2 curved edges.",
   "say": [
-   "An edge is where",
-   "a flat face meets",
-   "the curved surface.",
-   "A cylinder has 2 edges."
+   "The top, then the bottom.",
+   "1 + 1 = 2.",
+   "A cylinder has 2 curved edges."
   ],
   "answer": "A cylinder has 2 curved edges: one around the top, one around the bottom."
  },
  "youdo-0": {
   "goal": "We find: how many edges a cube has.",
   "steps": [
-   "An edge is where 2 faces meet. Count the dashed edges too.",
+   "An edge is a line where 2 faces meet. Count the dashed edges too.",
    "Count the edges around the top: 4.",
    "Count the edges around the bottom: 4.",
    "Count the edges that go up the sides: 4.",
-   "4 + 4 + 4 = 12.",
-   "So a cube has 12 edges."
+   "Add the 3 numbers.",
+   "So 4 + 4 + 4 = 12. A cube has 12 edges."
   ],
-  "why": "We count top, bottom, then sides, so no edge is missed or counted twice.",
+  "why": "Counting in parts, dashed edges too, counts each edge once.",
   "say": [
-   "Top, bottom, sides:",
+   "Top, bottom, then sides.",
    "4 + 4 + 4 = 12.",
    "A cube has 12 edges."
   ],
@@ -176,16 +172,16 @@
  "youdo-1": {
   "goal": "We find: how many edges a cuboid has.",
   "steps": [
-   "An edge is where 2 faces meet. Count the dashed edges too.",
+   "An edge is a line where 2 faces meet. Count the dashed edges too.",
    "Count the edges around the top: 4.",
    "Count the edges around the bottom: 4.",
    "Count the edges that go up the sides: 4.",
-   "4 + 4 + 4 = 12.",
-   "So a cuboid has 12 edges."
+   "Add the 3 numbers.",
+   "So 4 + 4 + 4 = 12. A cuboid has 12 edges."
   ],
-  "why": "We count top, bottom, then sides, so no edge is missed or counted twice.",
+  "why": "Counting in parts, dashed edges too, counts each edge once.",
   "say": [
-   "Top, bottom, sides:",
+   "Top, bottom, then sides.",
    "4 + 4 + 4 = 12.",
    "A cuboid has 12 edges."
   ],
@@ -196,14 +192,13 @@
   "steps": [
    "An edge is a line where 2 faces meet.",
    "Look all over the sphere. It has one curved surface.",
-   "There are no faces, so no faces meet.",
-   "So a sphere has 0 edges."
+   "It has no flat faces. Look for a place where 2 faces meet.",
+   "So there is no edge. A sphere has 0 edges."
   ],
-  "why": "An edge needs 2 faces to meet, and a sphere has no faces.",
+  "why": "A sphere has no flat faces, so no 2 faces meet.",
   "say": [
-   "An edge is where",
-   "2 faces meet.",
-   "A sphere has no faces.",
+   "A sphere has 1 curved surface.",
+   "No faces meet.",
    "A sphere has 0 edges."
   ],
   "answer": "A sphere has 0 edges."

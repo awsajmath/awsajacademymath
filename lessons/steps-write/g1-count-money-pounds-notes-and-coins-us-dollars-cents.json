@@ -223,7 +223,7 @@
    "Tens: 4 + 3 + 1 = 8.",
    "So they have QR 83 in all."
   ],
-  "why": "45 + 38 = 83; check: 83 − 38 = 45.",
+  "why": "10 ones make 1 ten. The new ten goes in the tens column.",
   "say": [
    "Ones: 13. Exchange.",
    "Tens: 8.",

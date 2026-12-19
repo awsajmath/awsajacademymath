@@ -16,18 +16,17 @@
   "answer": "6 + 9 = 15."
  },
  "warm-2": {
-  "goal": "We find: what is left when 20 dh is taken from 50 dh.",
+  "goal": "We find: 50 dh − 20 dh = ?",
   "steps": [
-   "Draw a number line. Start at 20 dh. Count up to 50 dh.",
-   "Jump 30 dh from 20 dh to 50 dh.",
-   "Check: 20 + 30 = 50.",
-   "So 50 dh − 20 dh = 30 dh."
+   "Start at 50 dh. That is 5 tens.",
+   "Take away 20 dh. That is 2 tens.",
+   "So 5 tens − 2 tens = 3 tens. 50 dh − 20 dh = 30 dh."
   ],
-  "why": "Counting up from the smaller amount finds the gap, which is the difference.",
+  "why": "5 − 2 = 3. 5 tens − 2 tens = 3 tens.",
   "say": [
-   "5 tens take away 2 tens",
-   "is 3 tens.",
-   "It is 30 dirhams."
+   "5 tens take 2 tens.",
+   "3 tens.",
+   "30 dh."
   ],
   "answer": "30 dh"
  },
@@ -35,12 +34,12 @@
   "goal": "We find: how many straws and clay balls make a square-based pyramid.",
   "steps": [
    "Each straw is an edge. Each clay ball is a vertex.",
-   "Straws: 4 edges around the bottom, 4 going up. 4 + 4 = 8.",
-   "Clay balls: 4 vertices around the bottom, 1 at the top.",
-   "4 + 1 = 5.",
-   "So we need 8 straws and 5 clay balls."
+   "Straws: 4 around the bottom, 4 going up.",
+   "Clay balls: 4 around the bottom, 1 at the top.",
+   "Add the numbers for each one.",
+   "So 4 + 4 = 8 straws and 4 + 1 = 5 clay balls."
   ],
-  "why": "One straw makes each edge and one clay ball makes each vertex.",
+  "why": "Straws are the edges and clay balls are the vertices, so we count each part once.",
   "say": [
    "Straws are edges.",
    "Clay balls are vertices.",
@@ -52,17 +51,16 @@
  "pre-1": {
   "goal": "We find: how many faces a cube has.",
   "steps": [
-   "A face is a flat surface. Dashed lines show the back.",
+   "A face is a flat surface. Count the faces at the back too.",
    "Count the top and the bottom: 2.",
    "Count the faces around the sides: 4.",
-   "2 + 4 = 6.",
-   "So a cube has 6 faces."
+   "Add the 2 numbers.",
+   "So 2 + 4 = 6. A cube has 6 faces."
   ],
-  "why": "We count each part once, so every face is counted, hidden ones too.",
+  "why": "Counting in parts, hidden faces too, counts each face once.",
   "say": [
-   "A face is flat.",
-   "Top and bottom: 2.",
-   "Around the sides: 4.",
+   "Top and bottom, then around.",
+   "2 + 4 = 6.",
    "A cube has 6 faces."
   ],
   "answer": "A cube has 6 faces."
@@ -83,5 +81,90 @@
    "34 + 25 = 59."
   ],
   "answer": "34 + 25 = 59."
+ },
+ "ido-0": {
+  "goal": "We find: how many straws and clay balls are in the frame.",
+  "steps": [
+   "Each straw is an edge. Each clay ball is a vertex.",
+   "Straws: top 4, bottom 4, sides 4.",
+   "Clay balls: top 4, bottom 4.",
+   "Add the numbers for each one.",
+   "So 4 + 4 + 4 = 12 straws and 4 + 4 = 8 clay balls."
+  ],
+  "why": "Straws are the edges and clay balls are the vertices, so we count each part once.",
+  "say": [
+   "Straws are edges.",
+   "Clay balls are vertices.",
+   "12 straws and 8 clay balls."
+  ],
+  "answer": "12 straws and 8 clay balls."
+ },
+ "ido-2": {
+  "goal": "We find: how many straws and clay balls are in the frame.",
+  "steps": [
+   "Each straw is an edge. Each clay ball is a vertex.",
+   "Straws: 4 around the bottom, 4 going up.",
+   "Clay balls: 4 around the bottom, 1 at the top.",
+   "Add the numbers for each one.",
+   "So 4 + 4 = 8 straws and 4 + 1 = 5 clay balls."
+  ],
+  "why": "Straws are the edges and clay balls are the vertices, so we count each part once.",
+  "say": [
+   "Straws are edges.",
+   "Clay balls are vertices.",
+   "8 straws and 5 clay balls."
+  ],
+  "answer": "8 straws and 5 clay balls."
+ },
+ "wedo-0": {
+  "goal": "We find: how many straws and clay balls are in the frame.",
+  "steps": [
+   "Each straw is an edge. Each clay ball is a vertex.",
+   "Straws: top 4, bottom 4, sides 4.",
+   "Clay balls: top 4, bottom 4.",
+   "Add the numbers for each one.",
+   "So 4 + 4 + 4 = 12 straws and 4 + 4 = 8 clay balls."
+  ],
+  "why": "Straws are the edges and clay balls are the vertices, so we count each part once.",
+  "say": [
+   "Straws are edges.",
+   "Clay balls are vertices.",
+   "12 straws and 8 clay balls."
+  ],
+  "answer": "12 straws and 8 clay balls."
+ },
+ "youdo-0": {
+  "goal": "We find: how many straws and clay balls are in the frame.",
+  "steps": [
+   "Each straw is an edge. Each clay ball is a vertex.",
+   "Straws: 3 around the bottom, 3 going up.",
+   "Clay balls: 3 around the bottom, 1 at the top.",
+   "Add the numbers for each one.",
+   "So 3 + 3 = 6 straws and 3 + 1 = 4 clay balls."
+  ],
+  "why": "Straws are the edges and clay balls are the vertices, so we count each part once.",
+  "say": [
+   "Straws are edges.",
+   "Clay balls are vertices.",
+   "6 straws and 4 clay balls."
+  ],
+  "answer": "6 straws and 4 clay balls."
+ },
+ "youdo-3": {
+  "goal": "We find: how many straws and clay balls are in the frame.",
+  "steps": [
+   "Each straw is an edge. Each clay ball is a vertex.",
+   "Straws: front 3, back 3, joining 3.",
+   "Clay balls: front 3, back 3.",
+   "Add the numbers for each one.",
+   "So 3 + 3 + 3 = 9 straws and 3 + 3 = 6 clay balls."
+  ],
+  "why": "Straws are the edges and clay balls are the vertices, so we count each part once.",
+  "say": [
+   "Straws are edges.",
+   "Clay balls are vertices.",
+   "9 straws and 6 clay balls."
+  ],
+  "answer": "9 straws and 6 clay balls."
  }
 }

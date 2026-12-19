@@ -216,5 +216,20 @@
    "4/5, 4/7, 4/9, 4/11."
   ],
   "answer": "Descending order: 4/5, 4/7, 4/9, 4/11."
+ },
+ "warm-2": {
+  "goal": "We find: the change from QR 20 for QR 13.",
+  "steps": [
+   "Count up from QR 13 to QR 20.",
+   "Count on: 14, 15, 16, 17, 18, 19, 20.",
+   "So the jump is QR 7. The change is QR 7."
+  ],
+  "why": "Change is the gap from the price up to the money paid.",
+  "say": [
+   "Start at QR 13.",
+   "Count up to QR 20.",
+   "The change is QR 7."
+  ],
+  "answer": "QR 7"
  }
 }

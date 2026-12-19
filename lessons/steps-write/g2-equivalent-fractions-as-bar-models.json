@@ -34,10 +34,10 @@
   "goal": "We find: how long the crayon is.",
   "steps": [
    "The crayon starts at 0.",
-   "Jump 1 cm at a time to the end: 7 jumps.",
-   "So the crayon is 7 cm long."
+   "Jump 1 cm at a time to the other end. Count the jumps.",
+   "So there are 7 jumps. The crayon is 7 cm long."
   ],
-  "why": "Each jump is 1 cm, and we started at 0, so 7 jumps is 7 cm.",
+  "why": "Each jump is 1 cm. The number of jumps from 0 is the length.",
   "say": [
    "Start at 0.",
    "Jump 1 cm at a time.",
@@ -227,5 +227,19 @@
    "63 − 27 = 36."
   ],
   "answer": "63 − 27 = 36."
+ },
+ "warm-1": {
+  "goal": "We find: 25 dh + 25 dh + 10 dh = ?",
+  "steps": [
+   "Start at 25 dh. Count on 25 dh: 50 dh.",
+   "So 50 dh + 10 dh = 60 dh. That is 60 dirhams."
+  ],
+  "why": "We start with the biggest coin, then count on the rest.",
+  "say": [
+   "Two 25s make 50.",
+   "10 more.",
+   "60 dirhams."
+  ],
+  "answer": "60 dirhams"
  }
 }

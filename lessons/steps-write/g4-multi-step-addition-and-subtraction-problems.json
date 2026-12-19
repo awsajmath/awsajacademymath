@@ -31,16 +31,16 @@
  "pre-1": {
   "goal": "We find: how many more Dana has than Talal.",
   "steps": [
-   "Draw 2 bars. Dana: 45. Talal: 30. The extra bit is ?.",
-   "Find the difference: 45 − 30 = 15.",
-   "Check: 30 + 15 = 45.",
-   "So Dana has 15 more."
+   "Read the story two times. Circle 45 and 30.",
+   "Draw a Compare bar: 2 bars that start together. Dana: 45. Talal: 30. The extra piece of the long bar is the ? box.",
+   "Find the difference: 45 − 30.",
+   "So 45 − 30 = 15. Dana has 15 more."
   ],
-  "why": "The bars start together, so the extra bit of the long bar is the difference.",
+  "why": "The extra piece of the long bar is the difference. Check: 30 + 15 = 45.",
   "say": [
-   "The bars start together.",
-   "The extra bit is the difference.",
-   "45 − 30 = 15."
+   "I find the extra piece.",
+   "45 − 30 = 15.",
+   "Dana has 15 more."
   ],
   "answer": "45 − 30 = 15. Dana has 15 more."
  },
@@ -58,5 +58,22 @@
    "75 + 25 = 100."
   ],
   "answer": "The next number is 100."
+ },
+ "youdo-1": {
+  "goal": "We find: how many stickers Bilal has, then the stickers altogether.",
+  "steps": [
+   "Read the story two times.",
+   "Circle 250 and 75.",
+   "Draw a Compare bar. Ali’s bar is 250. Bilal’s bar is the same and 75 more. Both bars together are the ? box.",
+   "Step 1: Bilal has 75 more than Ali: 250 + 75 = 325.",
+   "Step 2: add Ali’s 250 and 325.",
+   "So 250 + 325 = 575. Bilal has 325 stickers. They have 575 stickers altogether."
+  ],
+  "why": "Step 1 finds the second bar. Both bars together make the whole.",
+  "say": [
+   "Step 1: 250 + 75 = 325.",
+   "Step 2: 250 + 325 = 575."
+  ],
+  "answer": "Bilal 325. Altogether 575."
  }
 }

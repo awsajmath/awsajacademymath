@@ -33,92 +33,92 @@
  "exit-0": {
   "goal": "We find: where to plot (5, 2).",
   "steps": [
-   "P (5, 2): start at 0. Go 5 right along the x-axis.",
-   "From there, go 2 up. Do not go up first.",
+   "P (5, 2): start at 0. Go 5 across on the x-axis.",
+   "From there, go 2 up.",
    "So mark the point with a cross and write P next to it."
   ],
-  "why": "The first number tells how far along; the second tells how far up.",
+  "why": "The first number tells how far across; the second tells how far up.",
   "say": [
-   "Along first,",
+   "Across first,",
    "then up.",
-   "Along 5, up 2."
+   "Across 5, up 2."
   ],
-  "answer": "P is at (5, 2): 5 along the x-axis, 2 up.",
+  "answer": "P is at (5, 2): 5 across the x-axis, 2 up.",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
  },
  "exit-1": {
   "goal": "We find: where to plot (0, 3).",
   "steps": [
-   "Q (0, 3): the x-coordinate is 0, so stay on the y-axis.",
+   "Q (0, 3): the x-coordinate is 0. Stay on the y-axis.",
    "Go 3 up the y-axis.",
    "So mark the point with a cross and write Q next to it."
   ],
-  "why": "An x-coordinate of 0 means do not move along, so the point is on the y-axis.",
+  "why": "An x-coordinate of 0 means do not move across, so the point is on the y-axis.",
   "say": [
-   "0 along:",
+   "0 across:",
    "stay on the y-axis.",
    "Then 3 up."
   ],
-  "answer": "Q is on the y-axis at 3: 0 along, 3 up.",
+  "answer": "Q is on the y-axis at 3: 0 across, 3 up.",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
  },
  "ido-0": {
   "goal": "We find: where to plot (3, 7).",
   "steps": [
-   "A (3, 7): start at 0. Go 3 right along the x-axis.",
-   "From there, go 7 up. Do not go up first.",
+   "A (3, 7): start at 0. Go 3 across on the x-axis.",
+   "From there, go 7 up.",
    "So mark the point with a cross and write A next to it."
   ],
-  "why": "The first number tells how far along; the second tells how far up.",
+  "why": "The first number tells how far across; the second tells how far up.",
   "say": [
-   "Along first,",
+   "Across first,",
    "then up.",
-   "Along 3, up 7."
+   "Across 3, up 7."
   ],
   "answer": "A cross at 3 across, 7 up, labeled A."
  },
  "youdo-0": {
   "goal": "We find: where to plot (4, 2).",
   "steps": [
-   "A (4, 2): start at 0. Go 4 right along the x-axis.",
-   "From there, go 2 up. Do not go up first.",
+   "A (4, 2): start at 0. Go 4 across on the x-axis.",
+   "From there, go 2 up.",
    "So mark the point with a cross and write A next to it."
   ],
-  "why": "The first number tells how far along; the second tells how far up.",
+  "why": "The first number tells how far across; the second tells how far up.",
   "say": [
-   "Along first,",
+   "Across first,",
    "then up.",
-   "Along 4, up 2."
+   "Across 4, up 2."
   ],
   "answer": "A at 4 across, 2 up."
  },
  "youdo-8": {
   "goal": "We find: where to plot (2, 5).",
   "steps": [
-   "A (2, 5): start at 0. Go 2 right along the x-axis.",
-   "From there, go 5 up. Do not go up first.",
+   "A (2, 5): start at 0. Go 2 across on the x-axis.",
+   "From there, go 5 up.",
    "So mark the point with a cross and write A next to it."
   ],
-  "why": "The first number tells how far along; the second tells how far up.",
+  "why": "The first number tells how far across; the second tells how far up.",
   "say": [
-   "Along first,",
+   "Across first,",
    "then up.",
-   "Along 2, up 5."
+   "Across 2, up 5."
   ],
   "answer": "A at 2 across, 5 up."
  },
  "ido-2": {
   "goal": "We find: what the 3 joined points make.",
   "steps": [
-   "(1, 8): go 1 right, then 8 up. Mark a cross.",
-   "(3, 6): go 3 right, then 6 up. Mark a cross.",
-   "(5, 4): go 5 right, then 4 up. Mark a cross.",
+   "(1, 8): go 1 across, then 8 up. Mark a cross.",
+   "(3, 6): go 3 across, then 6 up. Mark a cross.",
+   "(5, 4): go 5 across, then 4 up. Mark a cross.",
    "Join them with a ruler. Each point is 2 right, 2 down from the last.",
    "So the points make a straight line going down. Next is (7, 2)."
   ],
   "why": "Each point moves the same way from the last, so the points are on one straight line.",
   "say": [
-   "Along first, then up.",
+   "Across first, then up.",
    "2 right, 2 down.",
    "Next is (7, 2)."
   ],
@@ -127,9 +127,9 @@
  "wedo-0": {
   "goal": "We find: where to plot G (0, 5) and H (5, 0).",
   "steps": [
-   "G (0, 5): the x-coordinate is 0, so stay on the y-axis. Go 5 up.",
-   "H (5, 0): go 5 right along the x-axis.",
-   "The y-coordinate is 0, so stay on the x-axis.",
+   "G (0, 5): the x-coordinate is 0. Stay on the y-axis. Go 5 up.",
+   "H (5, 0): go 5 across on the x-axis.",
+   "The y-coordinate is 0. Stay on the x-axis.",
    "So G is on the y-axis at 5. H is on the x-axis at 5."
   ],
   "why": "A coordinate of 0 means do not move that way, so the point is on an axis.",
@@ -143,7 +143,7 @@
  "wedo-1": {
   "goal": "We find: what line the 4 points make.",
   "steps": [
-   "(1, 3): go 1 right, then 3 up. Mark a cross.",
+   "(1, 3): go 1 across, then 3 up. Mark a cross.",
    "Do the same for (2, 3), (3, 3) and (4, 3).",
    "Join the points with a ruler. Every point is 3 up.",
    "So the points make a horizontal line. The y-coordinate is 3 every time."
@@ -159,13 +159,13 @@
  "youdo-1": {
   "goal": "We find: where to plot B (3, 1) and C (1, 3).",
   "steps": [
-   "B (3, 1): start at 0. Go 3 right, then 1 up. Mark a cross.",
-   "C (1, 3): start at 0. Go 1 right, then 3 up. Mark a cross.",
+   "B (3, 1): start at 0. Go 3 across, then 1 up. Mark a cross.",
+   "C (1, 3): start at 0. Go 1 across, then 3 up. Mark a cross.",
    "So B and C are 2 different points. Write each letter next to its cross."
   ],
-  "why": "The first number tells how far along; the second tells how far up.",
+  "why": "The first number tells how far across; the second tells how far up.",
   "say": [
-   "Along first, then up.",
+   "Across first, then up.",
    "Same numbers, different order.",
    "2 different points."
   ],
@@ -174,29 +174,29 @@
  "youdo-9": {
   "goal": "We find: where to plot B (1, 4) and C (5, 3).",
   "steps": [
-   "B (1, 4): start at 0. Go 1 right, then 4 up. Mark a cross.",
-   "C (5, 3): start at 0. Go 5 right, then 3 up. Mark a cross.",
+   "B (1, 4): start at 0. Go 1 across, then 4 up. Mark a cross.",
+   "C (5, 3): start at 0. Go 5 across, then 3 up. Mark a cross.",
    "So write B and C next to their crosses."
   ],
-  "why": "The first number tells how far along; the second tells how far up.",
+  "why": "The first number tells how far across; the second tells how far up.",
   "say": [
    "One point at a time.",
-   "Along first, then up."
+   "Across first, then up."
   ],
   "answer": "B at 1 across, 4 up. C at 5 across, 3 up."
  },
  "youdo-10": {
   "goal": "We find: where to plot G, H and J.",
   "steps": [
-   "G (0, 6): the x-coordinate is 0, so stay on the y-axis. Go 6 up.",
-   "H (7, 0): go 7 right. The y-coordinate is 0, so stay on the x-axis.",
-   "J (5, 3): go 5 right, then 3 up. Do not go up first.",
+   "G (0, 6): the x-coordinate is 0. Stay on the y-axis. Go 6 up.",
+   "H (7, 0): go 7 across. The y-coordinate is 0. Stay on the x-axis.",
+   "J (5, 3): go 5 across, then 3 up.",
    "So G is on the y-axis, H is on the x-axis, J is (5, 3)."
   ],
   "why": "A coordinate of 0 means do not move that way, so the point is on an axis.",
   "say": [
    "0 means do not move.",
-   "Along first, then up."
+   "Across first, then up."
   ],
   "answer": "G on the y-axis at 6, H on the x-axis at 7, J (5, 3).",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -204,15 +204,15 @@
  "youdo-3": {
   "goal": "We find: where to plot G, H and J.",
   "steps": [
-   "G (0, 5): the x-coordinate is 0, so stay on the y-axis. Go 5 up.",
-   "H (9, 0): go 9 right. The y-coordinate is 0, so stay on the x-axis.",
-   "J (7, 8): go 7 right, then 8 up. Do not go up first.",
+   "G (0, 5): the x-coordinate is 0. Stay on the y-axis. Go 5 up.",
+   "H (9, 0): go 9 across. The y-coordinate is 0. Stay on the x-axis.",
+   "J (7, 8): go 7 across, then 8 up.",
    "So G is on the y-axis, H is on the x-axis, J is (7, 8)."
   ],
   "why": "A coordinate of 0 means do not move that way, so the point is on an axis.",
   "say": [
    "0 means do not move.",
-   "Along first, then up."
+   "Across first, then up."
   ],
   "answer": "G on the y-axis at 5, H on the x-axis at 9, J (7, 8).",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -220,15 +220,15 @@
  "youdo-2": {
   "goal": "We find: where to plot D, E and F.",
   "steps": [
-   "D (4, 4): start at 0. Go 4 right, then 4 up. Mark a cross.",
-   "E (2, 3): go 2 right, then 3 up. Mark a cross.",
-   "F (6, 5): go 6 right, then 5 up. Mark a cross.",
+   "D (4, 4): start at 0. Go 4 across, then 4 up. Mark a cross.",
+   "E (2, 3): go 2 across, then 3 up. Mark a cross.",
+   "F (6, 5): go 6 across, then 5 up. Mark a cross.",
    "So write each letter next to its cross: D (4, 4), E (2, 3), F (6, 5)."
   ],
-  "why": "The first number tells how far along; the second tells how far up.",
+  "why": "The first number tells how far across; the second tells how far up.",
   "say": [
    "One point at a time.",
-   "Along first, then up."
+   "Across first, then up."
   ],
   "answer": "D (4, 4), E (2, 3), F (6, 5) plotted and labeled.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -236,14 +236,14 @@
  "youdo-11": {
   "goal": "We find: what X, Y and Z make when joined.",
   "steps": [
-   "X (1, 1): start at 0. Go 1 right, then 1 up. Mark a cross.",
-   "Y (3, 2): 3 right, 2 up. Z (5, 3): 5 right, 3 up.",
-   "Join them with a ruler. Each point is 2 right, 1 up from the last.",
+   "X (1, 1): start at 0. Go 1 across, then 1 up. Mark a cross.",
+   "Y (3, 2): 3 across, 2 up. Z (5, 3): 5 across, 3 up.",
+   "Join them with a ruler. Each point is 2 across, 1 up from the last.",
    "So the points make a straight line: 2 across and 1 up each time."
   ],
   "why": "Each point moves the same way from the last, so the points are on one straight line.",
   "say": [
-   "Along first, then up.",
+   "Across first, then up.",
    "2 across, 1 up.",
    "A straight line."
   ],
@@ -253,14 +253,14 @@
  "youdo-4": {
   "goal": "We find: what X, Y and Z make when joined.",
   "steps": [
-   "X (1, 3): start at 0. Go 1 right, then 3 up. Mark a cross.",
-   "Y (2, 5): 2 right, 5 up. Z (3, 7): 3 right, 7 up.",
-   "Join them with a ruler. Each point is 1 right, 2 up from the last.",
+   "X (1, 3): start at 0. Go 1 across, then 3 up. Mark a cross.",
+   "Y (2, 5): 2 across, 5 up. Z (3, 7): 3 across, 7 up.",
+   "Join them with a ruler. Each point is 1 across, 2 up from the last.",
    "So the points make a straight line: 1 across and 2 up each time."
   ],
   "why": "Each point moves the same way from the last, so the points are on one straight line.",
   "say": [
-   "Along first, then up.",
+   "Across first, then up.",
    "1 across, 2 up.",
    "A straight line."
   ],

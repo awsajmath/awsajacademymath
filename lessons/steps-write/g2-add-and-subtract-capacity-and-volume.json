@@ -63,21 +63,21 @@
   "answer": "15 ÷ 5 = 3."
  },
  "pre-0": {
-  "goal": "We find: how many milliliters are in the jug.",
+  "goal": "We find: the volume of water.",
   "steps": [
-   "Each step is 100 mL.",
-   "Start at 0, the bottom of the jug.",
-   "Count on in 100s to the water: 100, 200, 300, 400.",
-   "So the jug has 400 mL."
+   "Find 0 at the bottom of the jug and the first labeled mark, 500 mL. There are 5 small steps between them.",
+   "5 steps make 500 mL. Count in 100s up to 500. Each step is 100 mL.",
+   "Start at 0, the bottom of the jug. Count on 4 steps of 100 mL.",
+   "So 100, 200, 300, 400. The volume is 400 mL."
   ],
-  "why": "Each mark is 100 mL more, and the water is at the 4th mark.",
+  "why": "The 5 equal steps share 500 mL. We count on from the last label.",
   "say": [
-   "1 mark is 100 mL.",
-   "100, 200, 300, 400.",
-   "The jug has 400 mL."
+   "Each step is 100 mL.",
+   "I start at 0.",
+   "I count on 4 steps.",
+   "The volume is 400 mL."
   ],
-  "answer": "400 mL",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "answer": "400 mL"
  },
  "warm-3": {
   "goal": "We find: 65 − 21 = .",

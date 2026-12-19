@@ -360,5 +360,20 @@
    "The area is 3/4 m²."
   ],
   "answer": "3/4 m² (3 halves times 1 half is 3/4)."
+ },
+ "warm-1": {
+  "goal": "We find: 5/6 − 2/6.",
+  "steps": [
+   "Shade 5 sixths on a bar of 6 equal parts. Cross out 2 sixths.",
+   "The parts are the same size. Subtract the numerators. The denominator stays 6.",
+   "So 5 − 2 = 3: 5/6 − 2/6 = 3/6."
+  ],
+  "why": "The parts are all sixths. We take some away, and the denominator stays 6.",
+  "say": [
+   "Sixths stay sixths.",
+   "I subtract the numerators.",
+   "The denominator stays 6."
+  ],
+  "answer": "3/6"
  }
 }

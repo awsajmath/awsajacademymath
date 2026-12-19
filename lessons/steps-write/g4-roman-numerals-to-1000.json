@@ -235,5 +235,21 @@
    "240 is less than 260."
   ],
   "answer": "CCXL < CCLX (240 < 260)."
+ },
+ "warm-2": {
+  "goal": "We find: the size of a right angle.",
+  "steps": [
+   "A full turn is 360°.",
+   "A right angle is 1 of 4 equal parts of a full turn.",
+   "Share 360° into 4 equal parts: 360 ÷ 4.",
+   "So 360 ÷ 4 = 90. Circle 90°."
+  ],
+  "why": "4 right angles make a full turn, so each one is a quarter of 360°.",
+  "say": [
+   "A full turn is 360°.",
+   "360 ÷ 4 = 90.",
+   "A right angle is 90°."
+  ],
+  "answer": "b) 90°."
  }
 }

@@ -47,21 +47,19 @@
   "answer": "A square has 4 right angles."
  },
  "warm-3": {
-  "goal": "We find: the total of 25, 25, 10 and 5 dh.",
+  "goal": "We find: the total of 25 dh, 25 dh, 10 dh and 5 dh.",
   "steps": [
-   "Start with the biggest coin: 25.",
-   "Count on 25: 50.",
-   "Count on 10: 60.",
-   "Count on 5: 65.",
-   "So the total is 65 dh."
+   "Start at 25 dh. Count on 25 dh: 50 dh.",
+   "Count on 10 dh: 60 dh.",
+   "So 60 dh + 5 dh = 65 dh. The total is 65 dh."
   ],
-  "why": "25 + 25 + 10 + 5 = 65.",
+  "why": "We start with the biggest coin, then count on the rest.",
   "say": [
-   "Start with the greatest coin.",
-   "25, 50, 60, 65.",
-   "The total is 65 dirhams."
+   "Biggest coins first.",
+   "25, 50, 60.",
+   "65 dh."
   ],
-  "answer": "The total is 65 dirhams."
+  "answer": "65 dh"
  },
  "pre-0": {
   "goal": "We find: 5 × 2 = ?",

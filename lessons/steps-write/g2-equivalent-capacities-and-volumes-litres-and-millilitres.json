@@ -349,21 +349,21 @@
   "answer": "The time is 1:35."
  },
  "warm-1": {
-  "goal": "We find: the mass the scale shows.",
+  "goal": "We find: the mass in kilograms and grams.",
   "steps": [
-   "From 1 kg to 2 kg is 1,000 g. There are 10 small steps.",
-   "1,000 ÷ 10 = 100, so each step is 100 g.",
-   "Start at 1 kg, the last label before the arrow.",
-   "Count on 4 steps: 100, 200, 300, 400.",
-   "So the scale shows 1 kg 400 g."
+   "Find 2 labeled marks: 1 kg and 2 kg. There are 10 small steps between them.",
+   "From 1 kg to 2 kg is 1,000 g. 10 steps make 1,000 g. Count in 100s up to 1,000. Each step is 100 g.",
+   "Start at 1 kg. Count on 4 steps of 100 g.",
+   "So 4 steps of 100 g make 400 g past 1 kg. The mass is 1 kg 400 g."
   ],
-  "why": "1 kg is 1,000 g, so 10 equal steps are 100 g each.",
+  "why": "The 10 equal steps share 1,000 g. We count on from the last label.",
   "say": [
    "Each step is 100 g.",
-   "I count on from 1 kg.",
-   "1 kg 400 g."
+   "I start at 1 kg.",
+   "I count on 4 steps.",
+   "The mass is 1 kg 400 g."
   ],
-  "answer": "The scale shows 1 kg 400 g."
+  "answer": "1 kg 400 g"
  },
  "warm-2": {
   "goal": "We find: 93 − 48.",

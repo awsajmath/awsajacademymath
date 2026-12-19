@@ -65,15 +65,18 @@
  "exit-0": {
   "goal": "We find: how many stickers Dawood and Fatima have in total.",
   "steps": [
-   "Draw a bar. The parts are 5 and 3. The whole is ?.",
-   "Add the parts: 5 + 3 = 8.",
-   "So they have 8 stickers in total."
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 5 and 3.",
+   "Draw a Put together bar. The parts are 5 and 3. The whole is the ? box.",
+   "Add the parts: 5 + 3.",
+   "Start at 5. Count on 3.",
+   "So 5 + 3 = 8. They have 8 stickers in total."
   ],
-  "why": "The parts put together make the whole, so we add.",
+  "why": "The whole is missing. We add the parts. Check: 8 − 3 = 5.",
   "say": [
-   "The parts are 5 and 3.",
-   "The whole is missing. Add.",
-   "5 + 3 = 8."
+   "The whole is missing.",
+   "5 + 3 = 8.",
+   "They have 8 stickers in total."
   ],
   "answer": "5 + 3 = 8 stickers.",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
@@ -81,107 +84,126 @@
  "exit-1": {
   "goal": "We find: how many children are on the bus now.",
   "steps": [
-   "Draw a bar. The parts are 6 and 2. The whole is ?.",
-   "Add the parts: 6 + 2 = 8.",
-   "So 8 children are on the bus now."
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 6 and 2.",
+   "Draw a Put together bar. The parts are 6 and 2. The whole is the ? box.",
+   "Add the parts: 6 + 2.",
+   "Start at 6. Count on 2.",
+   "So 6 + 2 = 8. 8 children are on the bus now."
   ],
-  "why": "The parts put together make the whole, so we add.",
+  "why": "The whole is missing. We add the parts. Check: 8 − 2 = 6.",
   "say": [
-   "The parts are 6 and 2.",
-   "The whole is missing. Add.",
-   "6 + 2 = 8."
+   "The whole is missing.",
+   "6 + 2 = 8.",
+   "8 children are on the bus now."
   ],
   "answer": "6 + 2 = 8. 8 children now."
  },
  "ido-0": {
   "goal": "We find: how many stickers Khadija and Rashid have in all.",
   "steps": [
-   "Draw a bar. The parts are 2 and 4. The whole is ?.",
-   "Add the parts: 2 + 4 = 6.",
-   "So they have 6 stickers in all."
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 2 and 4.",
+   "Draw a Put together bar. The parts are 2 and 4. The whole is the ? box.",
+   "Add the parts: 2 + 4.",
+   "Start at 4. Count on 2.",
+   "So 2 + 4 = 6. They have 6 stickers in all."
   ],
-  "why": "The parts put together make the whole, so we add.",
+  "why": "The whole is missing. We add the parts. Check: 6 − 4 = 2.",
   "say": [
-   "The parts are 2 and 4.",
-   "The whole is missing. Add.",
-   "2 + 4 = 6."
+   "The whole is missing.",
+   "2 + 4 = 6.",
+   "They have 6 stickers in all."
   ],
   "answer": "2 + 4 = 6 stickers in all."
  },
  "ido-1": {
   "goal": "We find: how many cookies Mo has in total.",
   "steps": [
-   "Draw a bar. The parts are 4 and 3. The whole is ?.",
-   "Add the parts: 4 + 3 = 7.",
-   "So Mo has 7 cookies in total."
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 4 and 3.",
+   "Draw a Put together bar. The parts are 4 and 3. The whole is the ? box.",
+   "Add the parts: 4 + 3.",
+   "Start at 4. Count on 3.",
+   "So 4 + 3 = 7. Mo has 7 cookies in total."
   ],
-  "why": "The parts put together make the whole, so we add.",
+  "why": "The whole is missing. We add the parts. Check: 7 − 3 = 4.",
   "say": [
-   "The parts are 4 and 3.",
-   "The whole is missing. Add.",
-   "4 + 3 = 7."
+   "The whole is missing.",
+   "4 + 3 = 7.",
+   "Mo has 7 cookies in total."
   ],
   "answer": "4 + 3 = 7 cookies in total."
  },
  "wedo-0": {
   "goal": "We find: how many cats Amal and Bilal have in total.",
   "steps": [
-   "Draw a bar. The parts are 3 and 2. The whole is ?.",
-   "Add the parts: 3 + 2 = 5.",
-   "So they have 5 cats in total."
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 3 and 2.",
+   "Draw a Put together bar. The parts are 3 and 2. The whole is the ? box.",
+   "Add the parts: 3 + 2.",
+   "Start at 3. Count on 2.",
+   "So 3 + 2 = 5. They have 5 cats in total."
   ],
-  "why": "The parts put together make the whole, so we add.",
+  "why": "The whole is missing. We add the parts. Check: 5 − 2 = 3.",
   "say": [
-   "The parts are 3 and 2.",
-   "The whole is missing. Add.",
-   "3 + 2 = 5."
+   "The whole is missing.",
+   "3 + 2 = 5.",
+   "They have 5 cats in total."
   ],
   "answer": "3 + 2 = 5 cats in total."
  },
  "wedo-2": {
   "goal": "We find: how many pens Dawood and Khawla have in all.",
   "steps": [
-   "Draw a bar. The parts are 7 and 3. The whole is ?.",
-   "Add the parts: 7 + 3 = 10.",
-   "So they have 10 pens in all."
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 7 and 3.",
+   "Draw a Put together bar. The parts are 7 and 3. The whole is the ? box.",
+   "Add the parts: 7 + 3.",
+   "Do you know the number bond for 7 and 3? Use it.",
+   "So 7 + 3 = 10. They have 10 pens in all."
   ],
-  "why": "7 and 3 is a bond to 10, so the parts make a whole of 10.",
+  "why": "The whole is missing. We add the parts. 7 and 3 is a bond to 10. Check: 10 − 3 = 7.",
   "say": [
-   "The parts are 7 and 3.",
-   "The whole is missing. Add.",
-   "7 + 3 = 10."
+   "The whole is missing.",
+   "7 + 3 = 10.",
+   "They have 10 pens in all."
   ],
   "answer": "7 + 3 = 10 pens. 7 and 3 is a bond to 10."
  },
  "youdo-2": {
   "goal": "We find: how many stickers Saad has now.",
   "steps": [
-   "Draw a bar. The parts are 3 and 4. The whole is ?.",
-   "Add the parts: 3 + 4 = 7.",
-   "So Saad has 7 stickers now."
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 3 and 4.",
+   "Draw a Put together bar. The parts are 3 and 4. The whole is the ? box.",
+   "Add the parts: 3 + 4.",
+   "Start at 4. Count on 3.",
+   "So 3 + 4 = 7. Saad has 7 stickers now."
   ],
-  "why": "The parts put together make the whole, so we add.",
+  "why": "The whole is missing. We add the parts. Check: 7 − 4 = 3.",
   "say": [
-   "The parts are 3 and 4.",
-   "The whole is missing. Add.",
-   "3 + 4 = 7."
+   "The whole is missing.",
+   "3 + 4 = 7.",
+   "Saad has 7 stickers now."
   ],
   "answer": "3 + 4 = 7 stickers now."
  },
  "youdo-4": {
   "goal": "We find: how many pens Dawood and Khawla have in total.",
   "steps": [
-   "Draw a bar for Dawood: 2.",
-   "Khawla's bar is the same and 3 more.",
-   "Step 1: Khawla has 2 + 3 = 5.",
-   "Step 2: add both: 2 + 5 = 7.",
-   "So they have 7 pens in total."
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 2 and 3.",
+   "Draw a Compare bar. Dawood’s bar is 2. Khawla’s bar is the same and 3 more. Both bars together are the ? box.",
+   "Step 1: Khawla has 3 more than Dawood: 2 + 3 = 5.",
+   "Step 2: add Dawood’s 2 and 5.",
+   "So 2 + 5 = 7. They have 7 pens in total."
   ],
-  "why": "Khawla's bar is Dawood's 2 and 3 more, then both bars together make the whole.",
+  "why": "Step 1 finds the second bar. Both bars together make the whole.",
   "say": [
-   "Find Khawla first.",
-   "2 + 3 = 5.",
-   "Add both: 2 + 5 = 7."
+   "Step 1: 2 + 3 = 5.",
+   "Step 2: 2 + 5 = 7.",
+   "They have 7 pens in total."
   ],
   "answer": "Khawla has 5. 2 + 5 = 7 pens in total."
  },

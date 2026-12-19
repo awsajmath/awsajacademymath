@@ -43,120 +43,205 @@
   "answer": "36 ÷ 4 = 9."
  },
  "exit-0": {
-  "goal": "We find: the difference between the two amounts.",
+  "goal": "We find: the difference between QR 3 and 70 dh and QR 8 and 45 dh.",
   "steps": [
-   "Start at QR 3 and 70 dh. Count up to QR 8 and 45 dh.",
-   "Jump 30 dh to QR 4. Jump QR 4 to QR 8.",
-   "Jump 45 dh to QR 8 and 45 dh.",
-   "Add the dirhams: 30 + 45 = 75. The riyals: QR 4.",
-   "So the difference is QR 4 and 75 dh."
+   "Draw a number line from QR 3 and 70 dh to QR 8 and 45 dh.",
+   "Jump from QR 3 and 70 dh to QR 4: 30 dh.",
+   "Jump from QR 4 to QR 8: QR 4.",
+   "Jump from QR 8 to QR 8 and 45 dh: 45 dh.",
+   "So 30 dh + 45 dh = 75 dh. The difference is QR 4 and 75 dh."
   ],
-  "why": "Counting up from the smaller amount to the larger finds the difference.",
+  "why": "The difference is the gap from the smaller amount up to the bigger one.",
   "say": [
-   "I count up from QR 3.",
-   "I add the jumps.",
+   "Count up from the smaller.",
+   "Add the jumps.",
    "QR 4 and 75 dh."
   ],
   "answer": "QR 4 and 75 dh",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the card's numbers."
  },
  "ido-2": {
-  "goal": "We find: the difference between the two amounts.",
+  "goal": "We find: the difference between QR 3 and 70 dh and QR 8 and 45 dh.",
   "steps": [
-   "Start at QR 3 and 70 dh. Count up to QR 8 and 45 dh.",
-   "Jump 30 dh to QR 4. Jump QR 4 to QR 8.",
-   "Jump 45 dh to QR 8 and 45 dh.",
-   "Add the dirhams: 30 + 45 = 75. The riyals: QR 4.",
-   "So the difference is QR 4 and 75 dh."
+   "Draw a number line from QR 3 and 70 dh to QR 8 and 45 dh.",
+   "Jump from QR 3 and 70 dh to QR 4: 30 dh.",
+   "Jump from QR 4 to QR 8: QR 4.",
+   "Jump from QR 8 to QR 8 and 45 dh: 45 dh.",
+   "So 30 dh + 45 dh = 75 dh. The difference is QR 4 and 75 dh."
   ],
-  "why": "Counting up from the smaller amount to the larger finds the difference.",
+  "why": "The difference is the gap from the smaller amount up to the bigger one.",
   "say": [
-   "I count up from QR 3.",
-   "I add the jumps.",
+   "Count up from the smaller.",
+   "Add the jumps.",
    "QR 4 and 75 dh."
   ],
   "answer": "QR 4 and 75 dh"
  },
  "youdo-3": {
-  "goal": "We find: the difference between the two amounts.",
+  "goal": "We find: the difference between QR 8 and 20 dh and QR 15 and 50 dh.",
   "steps": [
-   "Start at QR 8 and 20 dh. Count up to QR 15 and 50 dh.",
-   "Jump 80 dh to QR 9. Jump QR 6 to QR 15.",
-   "Jump 50 dh to QR 15 and 50 dh.",
-   "Add the dirhams: 80 + 50 = 130. That is 1 riyal 30 dirhams.",
-   "Add the riyals: 6 + 1 = 7.",
-   "So the difference is QR 7 and 30 dh."
+   "Draw a number line from QR 8 and 20 dh to QR 15 and 50 dh.",
+   "Jump from QR 8 and 20 dh to QR 9: 80 dh.",
+   "Jump from QR 9 to QR 15: QR 6.",
+   "Jump from QR 15 to QR 15 and 50 dh: 50 dh.",
+   "Dirham jumps: 80 dh + 50 dh = 130 dh. Exchange 100 dh for QR 1.",
+   "So QR 6 + QR 1 = QR 7. The difference is QR 7 and 30 dh."
   ],
-  "why": "Counting up from the smaller amount to the larger finds the difference.",
+  "why": "The difference is the gap from the smaller amount up to the bigger one. 100 dh make QR 1.",
   "say": [
-   "I count up from QR 8.",
-   "I add the jumps.",
+   "Count up from the smaller.",
+   "Exchange 100 dh for QR 1.",
    "QR 7 and 30 dh."
   ],
   "answer": "QR 7 and 30 dh"
  },
  "pre-0": {
-  "goal": "We find: QR 1 − 50 dh.",
+  "goal": "We find: QR 1 − 50 dh = ?",
   "steps": [
-   "QR 1 is 100 dh. Draw a number line from 50 dh to QR 1.",
-   "Jump 50 dh to QR 1. Check: 50 + 50 = 100.",
-   "So QR 1 − 50 dh = 50 dh."
+   "QR 1 is 100 dh.",
+   "Count up from 50 dh to 100 dh in jumps of 10 dh. Count the jumps.",
+   "So 5 jumps of 10 dh make 50 dh. QR 1 − 50 dh = 50 dh."
   ],
-  "why": "QR 1 is 100 dh, so we count up from 50 to 100.",
+  "why": "QR 1 is 100 dh. We count up to 100 dh.",
   "say": [
    "QR 1 is 100 dh.",
-   "100 − 50 = 50.",
-   "The answer is 50 dh."
+   "Count up from 50.",
+   "50 dh."
   ],
   "answer": "50 dh"
  },
  "warm-1": {
-  "goal": "We find: the total.",
+  "goal": "We find: 345 dh + 230 dh = ?",
   "steps": [
-   "The parts are 345 dh and 230 dh. The whole is the total.",
-   "Line up ones under ones. Add the ones, then tens, then hundreds.",
-   "Add the parts: 345 + 230 = 575.",
-   "So the total is 575 dh."
+   "Add the hundreds: 300 dh + 200 dh = 500 dh.",
+   "Add the tens: 40 dh + 30 dh = 70 dh.",
+   "Add the ones: 5 dh + 0 dh = 5 dh.",
+   "So 500 dh + 70 dh + 5 dh = 575 dh."
   ],
-  "why": "The whole is the two parts put together.",
+  "why": "We add each place: hundreds, tens, then ones. No place makes 10.",
   "say": [
-   "Put the parts together.",
-   "345 + 230 = 575.",
-   "The total is 575 dh."
+   "Hundreds first.",
+   "Then tens, then ones.",
+   "575 dh."
   ],
   "answer": "575 dh"
  },
  "youdo-0": {
-  "goal": "We find: the total of the juice and the bag.",
+  "goal": "We find: QR 2 and 25 dh + QR 3 and 50 dh = ?",
   "steps": [
-   "Write the amounts in a chart: riyals and dirhams.",
-   "Add the dirhams: 25 + 50 = 75.",
-   "Add the riyals: 2 + 3 = 5.",
+   "Draw a bar model. One part is QR 2 and 25 dh.",
+   "The other part is QR 3 and 50 dh. The whole is the total.",
+   "Add the riyals: QR 2 + QR 3 = QR 5.",
+   "Add the dirhams: 25 dh + 50 dh = 75 dh.",
    "So the total is QR 5 and 75 dh."
   ],
-  "why": "We add riyals with riyals and dirhams with dirhams.",
+  "why": "Riyals add to riyals. Dirhams add to dirhams.",
   "say": [
-   "Total means add.",
-   "Dirhams, then riyals.",
+   "Add the riyals.",
+   "Add the dirhams.",
    "QR 5 and 75 dh."
   ],
   "answer": "QR 5 and 75 dh"
  },
  "youdo-1": {
-  "goal": "We find: how much money Omar has left.",
+  "goal": "We find: QR 10 − QR 6 and 40 dh = ?",
   "steps": [
-   "The whole is QR 10. One part is QR 6 and 40 dh.",
-   "Count up from QR 6 and 40 dh. Jump 60 dh to QR 7.",
-   "Jump QR 3 from QR 7 to QR 10.",
-   "Add the jumps: QR 3 and 60 dh.",
-   "So QR 3 and 60 dh is left."
+   "Draw a number line from QR 6 and 40 dh to QR 10.",
+   "Jump from QR 6 and 40 dh to QR 7: 60 dh.",
+   "Jump from QR 7 to QR 10: QR 3.",
+   "So the jumps make QR 3 and 60 dh. That is the money left."
   ],
-  "why": "Counting up from what he spends to QR 10 gives what is left.",
+  "why": "What is left is the gap from the money spent up to the money at the start.",
   "say": [
-   "Left means subtract.",
-   "I count up to QR 10.",
-   "QR 3 and 60 dh."
+   "Coins to the next riyal.",
+   "Then notes to QR 10.",
+   "QR 3 and 60 dh is left."
   ],
   "answer": "QR 3 and 60 dh"
+ },
+ "ido-1": {
+  "goal": "We find: 3 × QR 3 and 60 dh = ?",
+  "steps": [
+   "Draw a bar model with 3 equal parts. Each part is QR 3 and 60 dh.",
+   "Multiply the riyals: 3 × QR 3 = QR 9.",
+   "Multiply the dirhams: 3 × 60 dh = 180 dh.",
+   "180 dh is QR 1 and 80 dh. Exchange 100 dh for QR 1.",
+   "So QR 9 + QR 1 = QR 10. 3 caps cost QR 10 and 80 dh."
+  ],
+  "why": "Each one costs the same. Equal parts mean we multiply.",
+  "say": [
+   "3 equal parts.",
+   "Multiply riyals, then dirhams.",
+   "QR 10 and 80 dh."
+  ],
+  "answer": "QR 10 and 80 dh"
+ },
+ "wedo-0": {
+  "goal": "We find: QR 1 and 50 dh + QR 1 and 50 dh + QR 4 and 25 dh = ?",
+  "steps": [
+   "Draw a bar model. The parts are the 3 amounts.",
+   "Add the riyals: QR 1 + QR 1 + QR 4 = QR 6.",
+   "Add the dirhams: 50 dh + 50 dh + 25 dh = 125 dh.",
+   "125 dh is QR 1 and 25 dh. Exchange 100 dh for QR 1.",
+   "So QR 6 + QR 1 = QR 7. Reem spends QR 7 and 25 dh."
+  ],
+  "why": "100 dh make QR 1. We exchange 100 dh for a QR 1 note.",
+  "say": [
+   "Add the riyals.",
+   "Add the dirhams.",
+   "Reem spends QR 7 and 25 dh."
+  ],
+  "answer": "QR 7 and 25 dh"
+ },
+ "wedo-1": {
+  "goal": "We find: QR 15 and 50 dh ÷ 5 = ?",
+  "steps": [
+   "Draw a bar model: QR 15 and 50 dh in 5 equal parts.",
+   "Share the riyals: QR 15 ÷ 5 = QR 3. Count in 5s: 5, 10, 15.",
+   "Share the dirhams: 50 dh ÷ 5 = 10 dh.",
+   "So each friend gets QR 3 and 10 dh."
+  ],
+  "why": "Share equally means each part is the same. We share the riyals, then the dirhams.",
+  "say": [
+   "5 equal parts.",
+   "Share riyals, then dirhams.",
+   "QR 3 and 10 dh each."
+  ],
+  "answer": "QR 3 and 10 dh"
+ },
+ "exit-1": {
+  "goal": "We find: QR 1 and 50 dh + QR 1 and 50 dh + QR 4 and 25 dh = ?",
+  "steps": [
+   "Draw a bar model. The parts are the 3 amounts.",
+   "Add the riyals: QR 1 + QR 1 + QR 4 = QR 6.",
+   "Add the dirhams: 50 dh + 50 dh + 25 dh = 125 dh.",
+   "125 dh is QR 1 and 25 dh. Exchange 100 dh for QR 1.",
+   "So QR 6 + QR 1 = QR 7. Reem spends QR 7 and 25 dh."
+  ],
+  "why": "100 dh make QR 1. We exchange 100 dh for a QR 1 note.",
+  "say": [
+   "Add the riyals.",
+   "Add the dirhams.",
+   "Reem spends QR 7 and 25 dh."
+  ],
+  "answer": "QR 7 and 25 dh",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the card's numbers."
+ },
+ "youdo-2": {
+  "goal": "We find: 4 × QR 1 and 25 dh = ?",
+  "steps": [
+   "Draw a bar model with 4 equal parts. Each part is QR 1 and 25 dh.",
+   "Multiply the riyals: 4 × QR 1 = QR 4.",
+   "Multiply the dirhams: 4 × 25 dh = 100 dh.",
+   "Exchange 100 dh for QR 1. Add it to the riyals.",
+   "So QR 4 + QR 1 = QR 5. 4 pencils cost QR 5 and 0 dh."
+  ],
+  "why": "Each one costs the same. Equal parts mean we multiply.",
+  "say": [
+   "4 equal parts.",
+   "100 dh make QR 1.",
+   "4 pencils cost QR 5."
+  ],
+  "answer": "QR 5 (QR 5 and 0 dh)"
  }
 }

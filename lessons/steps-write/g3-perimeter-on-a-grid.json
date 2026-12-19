@@ -233,18 +233,18 @@
   "answer": "3 × 7 = 21."
  },
  "warm-1": {
-  "goal": "We find: 500 dh − 150 dh.",
+  "goal": "We find: 500 dh − 150 dh = ?",
   "steps": [
-   "Draw a number line from 150 dh to 500 dh.",
-   "Jump 50 dh to 200 dh. Jump 300 dh to 500 dh.",
-   "Add the jumps: 50 + 300 = 350.",
-   "So 500 dh − 150 dh = 350 dh."
+   "Count up from 150 dh to 500 dh.",
+   "Jump from 150 dh to 200 dh: 50 dh.",
+   "Jump from 200 dh to 500 dh: 300 dh.",
+   "So 50 dh + 300 dh = 350 dh. 500 dh − 150 dh = 350 dh."
   ],
-  "why": "Counting up from the smaller amount finds the difference.",
+  "why": "We count up from the smaller amount. The jumps make the difference.",
   "say": [
-   "I count up to 200.",
-   "Then I count to 500.",
-   "The answer is 350 dh."
+   "Jump to 200 dh.",
+   "Then jump to 500 dh.",
+   "350 dh."
   ],
   "answer": "350 dh"
  },

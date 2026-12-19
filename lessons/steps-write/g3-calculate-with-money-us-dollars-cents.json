@@ -47,103 +47,106 @@
   "answer": "347 rounds to 350."
  },
  "exit-0": {
-  "goal": "We find: the total of QR 2 and 36 dh and QR 1 and 42 dh.",
+  "goal": "We find: QR 2 and 36 dh + QR 1 and 42 dh = ?",
   "steps": [
-   "Write the amounts in a chart: riyals and dirhams.",
-   "Add the dirhams: 36 + 42 = 78.",
-   "Add the riyals: 2 + 1 = 3.",
+   "Draw a bar model. One part is QR 2 and 36 dh.",
+   "The other part is QR 1 and 42 dh. The whole is the total.",
+   "Add the riyals: QR 2 + QR 1 = QR 3.",
+   "Add the dirhams: 36 dh + 42 dh = 78 dh.",
    "So the total is QR 3 and 78 dh."
   ],
-  "why": "Riyals add to riyals and dirhams add to dirhams, because they are different units.",
+  "why": "Riyals add to riyals. Dirhams add to dirhams.",
   "say": [
-   "Riyals with riyals.",
-   "Dirhams with dirhams.",
+   "Add the riyals.",
+   "Add the dirhams.",
    "QR 3 and 78 dh."
   ],
   "answer": "QR 3 and 78 dh",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the card's numbers."
  },
  "exit-1": {
-  "goal": "We find: QR 6 take away QR 3 and 45 dh.",
+  "goal": "We find: QR 6 − QR 3 and 45 dh = ?",
   "steps": [
-   "Number line: start at QR 3 and 45 dh. Count up to QR 6.",
-   "Jump 5 dh to QR 3 and 50 dh.",
-   "Jump 50 dh to QR 4. Jump QR 2 to QR 6.",
-   "Add the jumps: 5 + 50 = 55 dh, and QR 2.",
-   "So the answer is QR 2 and 55 dh."
+   "Draw a number line from QR 3 and 45 dh to QR 6.",
+   "Jump from QR 3 and 45 dh to QR 4: 55 dh.",
+   "Jump from QR 4 to QR 6: QR 2.",
+   "So the jumps make QR 2 and 55 dh. That is the difference."
   ],
-  "why": "Counting up from the smaller amount finds the gap, which is the difference.",
+  "why": "The difference is the gap from the smaller amount up to the bigger one.",
   "say": [
-   "I count up",
-   "from QR 3 and 45 dh",
-   "to QR 6.",
-   "It is QR 2 and 55 dh."
+   "Coins to the next riyal.",
+   "Then notes to QR 6.",
+   "QR 2 and 55 dh."
   ],
   "answer": "QR 2 and 55 dh",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the card's numbers."
  },
  "ido-0": {
-  "goal": "We find: the total of QR 3 and 19 dh and QR 1 and 54 dh.",
+  "goal": "We find: QR 3 and 19 dh + QR 1 and 54 dh = ?",
   "steps": [
-   "Write the amounts in a chart: riyals and dirhams.",
-   "Add the dirhams: 19 + 54 = 73.",
-   "Add the riyals: 3 + 1 = 4.",
+   "Draw a bar model. One part is QR 3 and 19 dh.",
+   "The other part is QR 1 and 54 dh. The whole is the total.",
+   "Add the riyals: QR 3 + QR 1 = QR 4.",
+   "Add the dirhams: 19 dh + 54 dh = 73 dh.",
    "So the total is QR 4 and 73 dh."
   ],
-  "why": "Riyals add to riyals and dirhams add to dirhams, because they are different units.",
+  "why": "Riyals add to riyals. Dirhams add to dirhams.",
   "say": [
-   "Riyals with riyals.",
-   "Dirhams with dirhams.",
-   "Total: QR 4 and 73 dh."
+   "Add the riyals.",
+   "Add the dirhams.",
+   "QR 4 and 73 dh."
   ],
   "answer": "QR 4 and 73 dh"
  },
  "ido-1": {
-  "goal": "We find: the total of QR 2 and 65 dh and QR 1 and 50 dh.",
+  "goal": "We find: QR 2 and 65 dh + QR 1 and 50 dh = ?",
   "steps": [
-   "Write the amounts in a chart: riyals and dirhams.",
-   "Add the dirhams: 65 + 50 = 115.",
-   "115 dh is more than 100 dh. 115 dh is 1 riyal 15 dirhams.",
-   "Add the riyals: 2 + 1 + 1 = 4.",
-   "So the total is QR 4 and 15 dh."
+   "Draw a bar model. One part is QR 2 and 65 dh.",
+   "The other part is QR 1 and 50 dh. The whole is the total.",
+   "Add the riyals: QR 2 + QR 1 = QR 3.",
+   "Add the dirhams: 65 dh + 50 dh = 115 dh.",
+   "115 dh is QR 1 and 15 dh. Exchange 100 dh for QR 1.",
+   "So QR 3 + QR 1 = QR 4. The total is QR 4 and 15 dh."
   ],
-  "why": "100 dh is 1 riyal, so we exchange 100 dh for QR 1.",
+  "why": "100 dh make QR 1. We exchange 100 dh for a QR 1 note.",
   "say": [
+   "Add the riyals.",
    "Add the dirhams.",
-   "100 dh make QR 1.",
+   "Exchange 100 dh for QR 1.",
    "QR 4 and 15 dh."
   ],
   "answer": "QR 3 and 115 dh = QR 4 and 15 dh"
  },
  "ido-2": {
-  "goal": "We find: 500 dh take away 252 dh.",
+  "goal": "We find: 500 dh − 252 dh = ?",
   "steps": [
-   "Draw a number line. Start at 252 dh. Count up to 500 dh.",
-   "Jump 8 dh to 260 dh. Jump 40 dh to 300 dh.",
-   "Jump 200 dh to 500 dh.",
-   "Add the jumps: 8 + 40 + 200 = 248.",
-   "So 500 dh − 252 dh = 248 dh, or QR 2 and 48 dh."
+   "Draw a number line from 252 dh to 500 dh.",
+   "Jump from 252 dh to 260 dh: 8 dh.",
+   "Jump from 260 dh to 300 dh: 40 dh.",
+   "Jump from 300 dh to 500 dh: 200 dh.",
+   "So 8 dh + 40 dh + 200 dh = 248 dh: QR 2 and 48 dh."
   ],
-  "why": "Counting up from the smaller amount finds the gap, which is the difference.",
+  "why": "We count up from the smaller amount. The jumps make the difference.",
   "say": [
-   "I count up",
-   "from 252 to 500.",
-   "It is 248 dh."
+   "Jump to the next 10.",
+   "Then to the next 100.",
+   "248 dh."
   ],
   "answer": "248 dh (QR 2 and 48 dh)"
  },
  "wedo-0": {
-  "goal": "We find: QR 4 and 80 dh take away QR 1 and 30 dh.",
+  "goal": "We find: QR 4 and 80 dh − QR 1 and 30 dh = ?",
   "steps": [
-   "Write the amounts in a chart: riyals and dirhams.",
-   "Take away the dirhams: 80 − 30 = 50.",
-   "Take away the riyals: 4 − 1 = 3.",
-   "So the answer is QR 3 and 50 dh."
+   "Draw a bar model. The whole is QR 4 and 80 dh.",
+   "One part is QR 1 and 30 dh. The other part is what is left.",
+   "Subtract the riyals: QR 4 − QR 1 = QR 3.",
+   "Subtract the dirhams: 80 dh − 30 dh = 50 dh.",
+   "So what is left is QR 3 and 50 dh."
   ],
-  "why": "Riyals subtract from riyals and dirhams from dirhams, because they are different units.",
+  "why": "We take riyals from riyals and dirhams from dirhams.",
   "say": [
-   "Dirhams from dirhams.",
-   "Riyals from riyals.",
+   "Take away the riyals.",
+   "Take away the dirhams.",
    "QR 3 and 50 dh."
   ],
   "answer": "QR 3 and 50 dh"
@@ -166,33 +169,35 @@
   "answer": "583 dh = QR 5 and 83 dh"
  },
  "youdo-0": {
-  "goal": "We find: the total of QR 2 and 30 dh and QR 4 and 50 dh.",
+  "goal": "We find: QR 2 and 30 dh + QR 4 and 50 dh = ?",
   "steps": [
-   "Write the amounts in a chart: riyals and dirhams.",
-   "Add the dirhams: 30 + 50 = 80.",
-   "Add the riyals: 2 + 4 = 6.",
+   "Draw a bar model. One part is QR 2 and 30 dh.",
+   "The other part is QR 4 and 50 dh. The whole is the total.",
+   "Add the riyals: QR 2 + QR 4 = QR 6.",
+   "Add the dirhams: 30 dh + 50 dh = 80 dh.",
    "So the total is QR 6 and 80 dh."
   ],
-  "why": "Riyals add to riyals and dirhams add to dirhams, because they are different units.",
+  "why": "Riyals add to riyals. Dirhams add to dirhams.",
   "say": [
-   "Riyals with riyals.",
-   "Dirhams with dirhams.",
+   "Add the riyals.",
+   "Add the dirhams.",
    "QR 6 and 80 dh."
   ],
   "answer": "QR 6 and 80 dh"
  },
  "youdo-1": {
-  "goal": "We find: QR 7 and 60 dh take away QR 3 and 20 dh.",
+  "goal": "We find: QR 7 and 60 dh − QR 3 and 20 dh = ?",
   "steps": [
-   "Write the amounts in a chart: riyals and dirhams.",
-   "Take away the dirhams: 60 − 20 = 40.",
-   "Take away the riyals: 7 − 3 = 4.",
-   "So the answer is QR 4 and 40 dh."
+   "Draw a bar model. The whole is QR 7 and 60 dh.",
+   "One part is QR 3 and 20 dh. The other part is what is left.",
+   "Subtract the riyals: QR 7 − QR 3 = QR 4.",
+   "Subtract the dirhams: 60 dh − 20 dh = 40 dh.",
+   "So what is left is QR 4 and 40 dh."
   ],
-  "why": "Riyals subtract from riyals and dirhams from dirhams, because they are different units.",
+  "why": "We take riyals from riyals and dirhams from dirhams.",
   "say": [
-   "Dirhams from dirhams.",
-   "Riyals from riyals.",
+   "Take away the riyals.",
+   "Take away the dirhams.",
    "QR 4 and 40 dh."
   ],
   "answer": "QR 4 and 40 dh"
@@ -215,36 +220,39 @@
   "answer": "467 dh = QR 4 and 67 dh"
  },
  "youdo-3": {
-  "goal": "We find: the total of QR 3 and 75 dh and QR 2 and 50 dh.",
+  "goal": "We find: QR 3 and 75 dh + QR 2 and 50 dh = ?",
   "steps": [
-   "Write the amounts in a chart: riyals and dirhams.",
-   "Add the dirhams: 75 + 50 = 125.",
-   "125 dh is more than 100 dh. 125 dh is 1 riyal 25 dirhams.",
-   "Add the riyals: 3 + 2 + 1 = 6.",
-   "So the total is QR 6 and 25 dh."
+   "Draw a bar model. One part is QR 3 and 75 dh.",
+   "The other part is QR 2 and 50 dh. The whole is the total.",
+   "Add the riyals: QR 3 + QR 2 = QR 5.",
+   "Add the dirhams: 75 dh + 50 dh = 125 dh.",
+   "125 dh is QR 1 and 25 dh. Exchange 100 dh for QR 1.",
+   "So QR 5 + QR 1 = QR 6. The total is QR 6 and 25 dh."
   ],
-  "why": "100 dh is 1 riyal, so we exchange 100 dh for QR 1.",
+  "why": "100 dh make QR 1. We exchange 100 dh for a QR 1 note.",
   "say": [
+   "Add the riyals.",
    "Add the dirhams.",
-   "100 dh make QR 1.",
+   "Exchange 100 dh for QR 1.",
    "QR 6 and 25 dh."
   ],
   "answer": "QR 6 and 25 dh"
  },
  "youdo-6": {
-  "goal": "We find: Ali's change from QR 10.",
+  "goal": "We find: the total cost, then the change from QR 10.",
   "steps": [
-   "The whole is QR 10. The parts are the pen, notebook and change.",
-   "Dirhams: 45 + 80 = 125. That is 1 riyal 25 dirhams.",
-   "Riyals: 2 + 3 + 1 = 6. Total cost: QR 6 and 25 dh.",
-   "Count up: jump 75 dh to QR 7. Jump QR 3 to QR 10.",
-   "So the change is QR 3 and 75 dh."
+   "Draw a bar model. The whole is QR 10, the money paid.",
+   "Riyals: QR 2 + QR 3 = QR 5. Dirhams: 45 dh + 80 dh = 125 dh.",
+   "Exchange 100 dh for QR 1. The total cost is QR 6 and 25 dh.",
+   "Jump from QR 6 and 25 dh to QR 7: 75 dh.",
+   "Jump from QR 7 to QR 10: QR 3.",
+   "So the jumps make QR 3 and 75 dh. That is Ali's change."
   ],
-  "why": "The change is the money given minus the total cost.",
+  "why": "First we find the total cost. Then we count up to the money paid.",
   "say": [
-   "Total cost first.",
-   "Then count up to QR 10.",
-   "QR 3 and 75 dh."
+   "Add the prices first.",
+   "Count up to QR 10.",
+   "Change: QR 3 and 75 dh."
   ],
   "answer": "QR 3 and 75 dh (total QR 6 and 25 dh)"
  },
@@ -282,5 +290,38 @@
    "82 − 55 = 27."
   ],
   "answer": "82 − 55 = 27."
+ },
+ "wedo-2": {
+  "goal": "We find: the change from QR 10 for QR 6 and 75 dh.",
+  "steps": [
+   "Draw a number line from QR 6 and 75 dh to QR 10.",
+   "Jump from QR 6 and 75 dh to QR 7: 25 dh.",
+   "Jump from QR 7 to QR 10: QR 3.",
+   "So the jumps make QR 3 and 25 dh. That is Nadia's change."
+  ],
+  "why": "Change is the gap from the price up to the money paid.",
+  "say": [
+   "Coins to the next riyal.",
+   "Then notes to QR 10.",
+   "QR 3 and 25 dh."
+  ],
+  "answer": "QR 3 and 25 dh",
+  "note": "The book's price, QR 6 and 75 dh, is only on the card's price tag picture."
+ },
+ "youdo-4": {
+  "goal": "We find: QR 10 − QR 4 and 35 dh = ?",
+  "steps": [
+   "Draw a number line from QR 4 and 35 dh to QR 10.",
+   "Jump from QR 4 and 35 dh to QR 5: 65 dh.",
+   "Jump from QR 5 to QR 10: QR 5.",
+   "So the jumps make QR 5 and 65 dh. Circle b) QR 5 and 65 dh."
+  ],
+  "why": "The difference is the gap from the smaller amount up to the bigger one.",
+  "say": [
+   "Coins to the next riyal.",
+   "Then notes to QR 10.",
+   "Circle QR 5 and 65 dh."
+  ],
+  "answer": "b) QR 5 and 65 dh"
  }
 }

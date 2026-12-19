@@ -204,5 +204,20 @@
   ],
   "answer": "The volume is 6 cm³.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "warm-3": {
+  "goal": "We find: 2/5 + 1/5.",
+  "steps": [
+   "Shade 2 fifths and then 1 fifth more on a bar of 5 equal parts.",
+   "The parts are the same size. Add the numerators. The denominator stays 5.",
+   "So 2 + 1 = 3: 3 fifths."
+  ],
+  "why": "The parts are all fifths. We count them, and the denominator stays 5.",
+  "say": [
+   "Fifths stay fifths.",
+   "I add the numerators.",
+   "The denominator stays 5."
+  ],
+  "answer": "3"
  }
 }

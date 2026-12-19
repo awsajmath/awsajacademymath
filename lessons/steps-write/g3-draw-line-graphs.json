@@ -44,18 +44,17 @@
   "answer": "100 ÷ 2 = 50."
  },
  "warm-2": {
-  "goal": "We find: the total of 50 dh and 30 dh.",
+  "goal": "We find: 50 dh + 30 dh = ?",
   "steps": [
-   "Draw a bar model. The parts are 50 dh and 30 dh.",
-   "The whole is the total.",
-   "5 tens + 3 tens = 8 tens. 50 + 30 = 80.",
-   "So the total is 80 dh."
+   "Start at 50 dh, the bigger amount.",
+   "Count on 30 dh in 10s.",
+   "So 50 dh + 30 dh = 80 dh."
   ],
-  "why": "50 and 30 are 5 tens and 3 tens, so we add the tens like ones.",
+  "why": "5 tens and 3 tens make 8 tens.",
   "say": [
-   "50 is 5 tens.",
-   "30 is 3 tens.",
-   "8 tens is 80 dh."
+   "Start at 50 dh.",
+   "Count on in 10s.",
+   "80 dh."
   ],
   "answer": "80 dh"
  },

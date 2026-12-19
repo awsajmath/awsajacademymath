@@ -63,34 +63,35 @@
   "answer": "85 is the greatest number."
  },
  "warm-2": {
-  "goal": "We find: the total of 25 dh and 10 dh.",
+  "goal": "We find: 25 dh + 10 dh = ?",
   "steps": [
-   "Draw a bar model. The parts are 25 dh and 10 dh.",
-   "The whole is the total.",
-   "Start at 25. Count on 10: 25 + 10 = 35.",
-   "So the total is 35 dirhams."
+   "Start at 25 dh, the bigger amount.",
+   "Count on 10 dh.",
+   "So 25 dh + 10 dh = 35 dh. That is 35 dirhams."
   ],
-  "why": "The parts together make the whole, so we add them.",
+  "why": "We start with the biggest coin, then count on the rest.",
   "say": [
-   "Start with the greater amount.",
+   "Start at 25 dh.",
    "Count on 10.",
-   "It is 35 dirhams."
+   "35 dirhams."
   ],
   "answer": "35 dirhams"
  },
  "wedo-3": {
   "goal": "We find: how many counters are orange.",
   "steps": [
-   "Draw a bar model. The whole is 56.",
-   "One part is 29. The other part is the ? box.",
-   "Take the part from the whole: 56 − 29 = 27.",
-   "So 27 counters are orange."
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 56 and 29.",
+   "Draw a Take away bar. The whole is 56. One part is 29. The other part is the ? box.",
+   "Take the part from the whole: 56 − 29.",
+   "Exchange 1 ten for 10 ones first. Take away the ones. Then take away the tens.",
+   "So 56 − 29 = 27. 27 counters are orange."
   ],
-  "why": "The whole take away one part leaves the other part.",
+  "why": "A part is missing. We take the part we know from the whole. Check: 29 + 27 = 56.",
   "say": [
-   "56 is the whole.",
-   "I take away the part.",
-   "27 are orange."
+   "A part is missing.",
+   "56 − 29 = 27.",
+   "27 counters are orange."
   ],
   "answer": "56 − 29 = 27. 27 counters are orange."
  },

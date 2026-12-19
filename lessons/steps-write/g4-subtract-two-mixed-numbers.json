@@ -302,5 +302,20 @@
    "2 2/3 kg is left."
   ],
   "answer": "2 2/3 kg of dog food is left."
+ },
+ "pre-1": {
+  "goal": "We find: 7/8 − 1/4.",
+  "steps": [
+   "Change to eighths: 1/4 = 2/8.",
+   "Subtract the numerators. The denominator stays 8.",
+   "So 7/8 − 2/8 = 5/8."
+  ],
+  "why": "We can only take away parts of the same size. We change to one size first.",
+  "say": [
+   "Make the parts the same size.",
+   "Split each fourth into 2.",
+   "Then subtract the numerators."
+  ],
+  "answer": "5/8"
  }
 }

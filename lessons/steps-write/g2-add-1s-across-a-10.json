@@ -208,5 +208,21 @@
    "60 + 3 = 63."
   ],
   "answer": "58 + 2 = 60. 60 + 3 = 63. So 58 + 5 = 63."
+ },
+ "youdo-6": {
+  "goal": "We find: 57 dh + 6 dh + 5 dh = ?",
+  "steps": [
+   "Draw a bar model. The parts are 57 dh, 6 dh and 5 dh.",
+   "Add the first two. 6 is 3 and 3: 57 dh + 3 dh = 60 dh.",
+   "60 dh + 3 dh = 63 dh.",
+   "So 63 dh + 5 dh = 68 dh. Amna has 68 dh now."
+  ],
+  "why": "We add the first two amounts, then add the third.",
+  "say": [
+   "Add to 60 first.",
+   "Then add 5 dh.",
+   "Amna has 68 dh."
+  ],
+  "answer": "63 dh; 68 dh"
  }
 }

@@ -47,17 +47,18 @@
  "youdo-6": {
   "goal": "We find: where Sara faces after 2 turns.",
   "steps": [
-   "Sara starts facing W. Each quarter turn moves 1 letter.",
+   "Sara starts facing W. Each quarter turn moves 1 letter around the circle.",
    "Quarter turn clockwise: W to N.",
-   "A half turn is 2 quarter turns. Move 2 letters: N, E, S.",
-   "So Sara faces S."
+   "A half turn is 2 quarter turns.",
+   "Start from the new letter. Move 2 letters from N.",
+   "So N, E, S. Sara faces S."
   ],
-  "why": "N, E, S and W go round the circle, and each quarter turn moves 1 letter.",
+  "why": "N, E, S and W go around the circle, and each quarter turn moves 1 letter.",
   "say": [
    "Start at W.",
    "Quarter turn clockwise: N.",
    "Half turn: 2 letters to S.",
-   "She faces S."
+   "Sara faces S."
   ],
   "answer": "Sara faces S."
  },

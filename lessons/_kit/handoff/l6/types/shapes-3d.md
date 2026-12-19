@@ -1,6 +1,33 @@
 # shapes-3d: problem list for L5 (Write it pass)
 
-36 problems in 12 lessons (by grade: G1 16, G2 6, G4 8, G5 6). Template: lessons/player/cpa_types.js, shapes-3d. Each line: lesson, problem id, mode, problem text, then the Make it (M) and See it (S) steps.
+52 problems in 12 lessons (by grade: G1 22, G2 14, G4 9, G5 7; was 36: G1 16, G2 6, G4 8, G5 6). Template: lessons/player/cpa_types.js, shapes-3d (s3Draw, s3Curved, s3Face, s3Net, s3FromCard). Each line: lesson, problem id, mode, problem text, then the Make it (M) and See it (S) steps.
+
+## Rules
+- Kinds: one part of one solid (faces, edges, vertices, flat faces of a cylinder, edges or vertices of a sphere); faces, edges and vertices together; straws and clay balls (edges and vertices of a frame); the shape of a cube's face; the net of a cube (squares, or faces) and of a triangular prism (rectangles and triangles); a circled count ("Circle the answer. a) 4 b) 6 c) 8").
+- The solid comes from the words. When the words do not name it (the card's picture alone, or a bare "pyramid"), it comes from the card's own lines: on a list card the You Do answer line, else the guide's first sentence, then the guide and hands-on lines; only one solid may be named ("square base", "1 square and 4 triangles" settle a bare pyramid). Names follow the card's own word ("cuboid" or "rectangular prism"; "triangle-based", "triangular" or "square-based" pyramid).
+- Groups per solid (the cards' own counting plan): box faces top and bottom, then around the sides; edges around the top, around the bottom, up the sides; vertices on the top, on the bottom. Triangular prism: the 2 ends, around the sides; front triangle, back triangle, joining edges; front triangle, back triangle. Pyramids: the bottom, then up to the top. Cylinder: the top, the bottom. Sphere: look all over it for one.
+- Words: "A face is a flat surface." "An edge is a line where 2 faces meet." "A vertex is a corner where edges meet." Curved solids: "curved surface", "curved edge"; a sphere's vertex is "a corner or a point".
+- See it, one idea a step. Full mode: "Look at the cuboid. An edge is a line where 2 faces meet." / "Dashed lines show the back. Count them too." (faces: "Open rings show the faces at the back."; vertices: "Open dots show the corners at the back.") / "Tick each edge as you count it." / one step a group, "Count the edges around the top (red)." / "Add the 3 numbers." / "So write the number of edges." Line and pill mode: "An edge is a line where 2 faces meet. Count the dashed ones too." / "Tick each edge as you count it." / the groups.
+- Faces, edges and vertices: "Look at the cube." / "Dashed lines, open dots and open rings show the back. Count them too." (line and pill: "Look at the cube. Count the hidden ones too.") / "Tick each one as you count it." / for each part "Faces: count the red ones, then the blue ones." with one picture and a color key under it (red: top and bottom, blue: around the sides) / "Add the 2 numbers." Straws: "Each straw is an edge. Each clay ball is a vertex." first, then "Straws: ..." and "Clay balls: ...".
+- Pictures: the solid drawn oblique, hidden edges dashed, hidden corners open dots. No face is shaded over another: a counted face gets a dot in its middle (a hidden face an open ring, moved off any dot it would cover) with a tick in it; a counted edge is thick in its group color with a gold tick across its middle; a counted vertex is a big dot in its color with a gold ring. The triangle-based pyramid is turned as on the card, 2 side faces showing and only the back edge of the base dashed. The cylinder's flat faces: a dot on the top, an open ring on the bottom.
+- Nets: the net drawn flat in the card's layout (a cross of 6 squares; 3 rectangles in a column with a triangle on each side of the middle one), first with the folded solid beside it ("The net folds up to make a cube."), then "Each square in the net becomes one face.", then "Tick each square. Count the ticks." (prism: rectangles blue, then triangles red).
+- Make it: a real solid with a sticker on each face; the frame built from straws and clay balls ("Count the straws. Count the clay balls."); for faces, edges and vertices also "Hold a real cube. Put a sticker on each face. Count the stickers."; a net cut out and folded; a ball felt all over for a sphere.
+- Face shape: "Check the sides: are they all the same length?" and "Check the corners: are they all right angles?" are 2 steps; quick: "Look at one face of the cube. Count its sides and its corners."
+- No step says a count or a face's shape name. The last step: "So write the number of edges." (circle cards: "So find the number in the list. Circle it."). Quick (Warm-up, Check): See it only, one step with every group and the key. US spelling elsewhere, no em dashes.
+
+## Left out (declined) and why
+- True/False, "says", Agree, Explain, Which, Circle the shape, Order, Sort, Match, riddles ("What am I?"), "more or fewer", which net, draw a net, cubes that make a shape (volume), stories.
+- From the design check's possible list: the cone (g1-count-vertices-on-3d-shapes wedo-1: the only clean cone problem; it needs a new cone drawing and the cards' "the point is a vertex" rule, left for a later "name the solid / cone" kind); two solids on one card (g1-count-vertices-on-3d-shapes ido-2 and youdo-1, g1-count-faces-on-3d-shapes exit-0, g4-3d-shapes youdo-3: the steps would run twice with two pictures, and a cylinder's vertices and a plain "faces of a cylinder" are not in this template); g2-make-3d-shapes youdo-5 (edges, then double for 2 prisms: a 2-step story).
+- Naming and sorting solids (most of K-G1 3D lessons) have no template yet (recommendation: a "name the solid" kind).
+
+## Card faults for Tim (lesson data, not fixed)
+- "cuboid" (UK) beside "rectangular prism" (US) in 22 problem texts; 3 names for one solid ("triangle-based", "triangular", "triangular-based pyramid"). The steps keep each card's word.
+- g1-count-faces-on-3d-shapes youdo-0 to youdo-3, youdo-6: the key field holds the whole card text.
+- g1-count-vertices-on-3d-shapes exit-0: empty Exit key; the card picture and guide show a square-based pyramid (5), not a triangle-based one.
+- On the list card g1-count-faces-on-3d-shapes, every You Do gets the first problem's guide lines (cube); the template reads the solid from the answer list there instead.
+
+## Design check fixes (19 Dec)
+- From /tmp/review-3d/REPORT.md, all 9 L6 faults (6 to 14) fixed as in the Rules above: split first steps, short part steps with a color key, faces countable by dots and open rings (no purple overlaps), nets drawn, the triangle-based pyramid with depth, ticks and gold rings as each part is counted, the sphere steps, the Make it steps, the face-shape checks and the cylinder's bottom ring. Claims: the 16 clean ones added (36 to 52); the possible ones left out (above). Mockups: wrm-l6-l5/mockups/shapes-3d/.
 
 
 ## g1-count-edges-on-3d-shapes
@@ -10,7 +37,9 @@
   - M: Build a cuboid from straws and clay balls.
   - M: Each straw is an edge. Each clay ball is a vertex.
   - M: Count the straws.
-  - S: Look at the cuboid. An edge is a line where 2 faces meet. Dashed lines show the back.
+  - S: Look at the cuboid. An edge is a line where 2 faces meet.
+  - S: Dashed lines show the back. Count them too.
+  - S: Tick each edge as you count it.
   - S: Count the edges around the top (red).
   - S: Count the edges around the bottom (blue).
   - S: Count the edges that go up the sides (green).
@@ -20,7 +49,9 @@
   - M: Hold a real square-based pyramid.
   - M: Put a small sticker on each edge as you count it. Turn it to find the back.
   - M: Do not count a sticker twice.
-  - S: Look at the square-based pyramid. An edge is a line where 2 faces meet. Dashed lines show the back.
+  - S: Look at the square-based pyramid. An edge is a line where 2 faces meet.
+  - S: Dashed lines show the back. Count them too.
+  - S: Tick each edge as you count it.
   - S: Count the edges around the bottom (red).
   - S: Count the edges that go up to the top (blue).
   - S: Add the 2 numbers.
@@ -29,7 +60,8 @@
   - M: Build a triangle-based pyramid from straws and clay balls.
   - M: Each straw is an edge. Each clay ball is a vertex.
   - M: Count the straws.
-  - S: Look at the triangle-based pyramid. An edge is a line where 2 faces meet. Dashed lines show the back.
+  - S: An edge is a line where 2 faces meet. Count the dashed ones too.
+  - S: Tick each edge as you count it.
   - S: Count the edges around the bottom (red).
   - S: Count the edges that go up to the top (blue).
   - S: Add the 2 numbers.
@@ -37,7 +69,9 @@
 - **wedo-3** (line): How many edges does a cylinder have? A cylinder has curved edges.
   - M: Hold a real cylinder, like a can.
   - M: Run your finger around the rim at the top, then at the bottom.
-  - S: Look at the cylinder. An edge is where 2 surfaces meet. Here the edges are curved.
+  - S: Look at the cylinder. An edge is where 2 surfaces meet.
+  - S: Here the edges are curved.
+  - S: Tick each edge as you count it.
   - S: Count the curved edge around the top (red).
   - S: Count the curved edge around the bottom (blue).
   - S: Add the 2 numbers.
@@ -46,7 +80,8 @@
   - M: Build a cube from straws and clay balls.
   - M: Each straw is an edge. Each clay ball is a vertex.
   - M: Count the straws.
-  - S: Look at the cube. An edge is a line where 2 faces meet. Dashed lines show the back.
+  - S: An edge is a line where 2 faces meet. Count the dashed ones too.
+  - S: Tick each edge as you count it.
   - S: Count the edges around the top (red).
   - S: Count the edges around the bottom (blue).
   - S: Count the edges that go up the sides (green).
@@ -56,7 +91,8 @@
   - M: Build a cuboid from straws and clay balls.
   - M: Each straw is an edge. Each clay ball is a vertex.
   - M: Count the straws.
-  - S: Look at the cuboid. An edge is a line where 2 faces meet. Dashed lines show the back.
+  - S: An edge is a line where 2 faces meet. Count the dashed ones too.
+  - S: Tick each edge as you count it.
   - S: Count the edges around the top (red).
   - S: Count the edges around the bottom (blue).
   - S: Count the edges that go up the sides (green).
@@ -64,15 +100,16 @@
   - S: So write the number of edges.
 - **youdo-2** (line): ★ How many edges? A sphere has edges.
   - M: Hold a ball.
-  - M: Run your finger all over it. Feel for a line where 2 faces meet, or a corner.
-  - S: Look at the sphere. An edge is a line where 2 faces meet.
-  - S: Run your finger all over a ball. Then look all over the sphere for an edge: a line where 2 faces meet.
+  - M: Run your finger all over it. Feel for a line where 2 faces meet.
+  - S: Look at the sphere. It has one curved surface.
+  - S: An edge is a line where 2 faces meet. Look for one.
   - S: So write the number of edges.
 - **exit-0** (pill): How many edges? A triangular prism has edges.
   - M: Build a triangular prism from straws and clay balls.
   - M: Each straw is an edge. Each clay ball is a vertex.
   - M: Count the straws.
-  - S: Look at the triangular prism. An edge is a line where 2 faces meet. Dashed lines show the back.
+  - S: An edge is a line where 2 faces meet. Count the dashed ones too.
+  - S: Tick each edge as you count it.
   - S: Count the edges of the front triangle (red).
   - S: Count the edges of the back triangle (blue).
   - S: Count the edges that join the 2 triangles (green).
@@ -84,9 +121,52 @@
   - M: Hold a real rectangular prism.
   - M: Put a sticker on each face as you count it. Turn it to find the faces at the back and the bottom.
   - M: A face with a sticker is counted. Do not count it again.
-  - S: Look at the rectangular prism. The faces of the rectangular prism are its flat sides. Dashed lines show the back.
+  - S: Look at the rectangular prism. A face is a flat surface.
+  - S: Open rings show the faces at the back. Count them too.
+  - S: Tick each face as you count it.
   - S: Count the top and the bottom (red).
   - S: Count the faces around the sides (blue).
+  - S: Add the 2 numbers.
+  - S: So write the number of faces.
+- **ido-1** (full): Count the faces of a pyramid. faces square triangles
+  - M: Hold a real pyramid.
+  - M: Put a sticker on each face as you count it. Turn it to find the faces at the back and the bottom.
+  - M: A face with a sticker is counted. Do not count it again.
+  - S: Look at the pyramid. A face is a flat surface.
+  - S: Open rings show the faces at the back. Count them too.
+  - S: Tick each face as you count it.
+  - S: Count the square face on the bottom (red).
+  - S: Count the triangle faces around the sides (blue).
+  - S: Add the 2 numbers.
+  - S: So write the number of faces, squares and triangles.
+- **youdo-0** (line): ★How many faces? faces
+  - M: Hold a real cube.
+  - M: Put a sticker on each face as you count it. Turn it to find the faces at the back and the bottom.
+  - M: A face with a sticker is counted. Do not count it again.
+  - S: A face is a flat surface. Count the open rings too.
+  - S: Tick each face as you count it.
+  - S: Count the top and the bottom (red).
+  - S: Count the faces around the sides (blue).
+  - S: Add the 2 numbers.
+  - S: So write the number of faces.
+- **youdo-1** (line): ★How many faces? faces
+  - M: Hold a real rectangular prism.
+  - M: Put a sticker on each face as you count it. Turn it to find the faces at the back and the bottom.
+  - M: A face with a sticker is counted. Do not count it again.
+  - S: A face is a flat surface. Count the open rings too.
+  - S: Tick each face as you count it.
+  - S: Count the top and the bottom (red).
+  - S: Count the faces around the sides (blue).
+  - S: Add the 2 numbers.
+  - S: So write the number of faces.
+- **youdo-2** (line): ★How many faces? faces
+  - M: Hold a real triangular pyramid.
+  - M: Put a sticker on each face as you count it. Turn it to find the faces at the back and the bottom.
+  - M: A face with a sticker is counted. Do not count it again.
+  - S: A face is a flat surface. Count the open rings too.
+  - S: Tick each face as you count it.
+  - S: Count the face on the bottom (red).
+  - S: Count the faces that go up to the top (blue).
   - S: Add the 2 numbers.
   - S: So write the number of faces.
 
@@ -97,7 +177,9 @@
   - M: Build a cube from straws and clay balls.
   - M: Each straw is an edge. Each clay ball is a vertex.
   - M: Count the clay balls.
-  - S: Look at the cube. A vertex is a corner where edges meet. Dashed lines show the back.
+  - S: Look at the cube. A vertex is a corner where edges meet.
+  - S: Open dots show the corners at the back. Count them too.
+  - S: Tick each vertex as you count it.
   - S: Count the vertices on the top (red).
   - S: Count the vertices on the bottom (blue).
   - S: Add the 2 numbers.
@@ -106,9 +188,31 @@
   - M: Build a triangular prism from straws and clay balls.
   - M: Each straw is an edge. Each clay ball is a vertex.
   - M: Count the clay balls.
-  - S: Look at the triangular prism. A vertex is a corner where edges meet. Dashed lines show the back.
+  - S: Look at the triangular prism. A vertex is a corner where edges meet.
+  - S: Open dots show the corners at the back. Count them too.
+  - S: Tick each vertex as you count it.
   - S: Count the vertices of the front triangle (red).
   - S: Count the vertices of the back triangle (blue).
+  - S: Add the 2 numbers.
+  - S: So write the number of vertices.
+- **youdo-0** (line): ★ How many vertices? vertices
+  - M: Build a triangle-based pyramid from straws and clay balls.
+  - M: Each straw is an edge. Each clay ball is a vertex.
+  - M: Count the clay balls.
+  - S: A vertex is a corner where edges meet. Count the open dots too.
+  - S: Tick each vertex as you count it.
+  - S: Count the vertices around the bottom (red).
+  - S: Count the vertex at the top (blue).
+  - S: Add the 2 numbers.
+  - S: So write the number of vertices.
+- **exit-0** (pill): How many vertices? vertices
+  - M: Build a square-based pyramid from straws and clay balls.
+  - M: Each straw is an edge. Each clay ball is a vertex.
+  - M: Count the clay balls.
+  - S: A vertex is a corner where edges meet. Count the open dots too.
+  - S: Tick each vertex as you count it.
+  - S: Count the vertices around the bottom (red).
+  - S: Count the vertex at the top (blue).
   - S: Add the 2 numbers.
   - S: So write the number of vertices.
 
@@ -125,38 +229,154 @@
 ## g2-make-3d-shapes
 - **pre-1** (quick): How many faces does a cube have?
   - S: Count the top and the bottom (red), then the faces around the sides (blue). Add the numbers.
+- **ido-0** (full): Count the straws and the clay balls. straws clay balls
+  - M: Build a cube from straws and clay balls.
+  - M: Each straw is an edge. Each clay ball is a vertex.
+  - M: Count the straws. Count the clay balls.
+  - S: Each straw is an edge. Each clay ball is a vertex.
+  - S: Dashed lines and open dots show the back. Count them too.
+  - S: Tick each one as you count it.
+  - S: Straws: count the red ones, the blue ones, then the green ones.
+  - S: Add the 3 numbers.
+  - S: Clay balls: count the red ones, then the blue ones.
+  - S: Add the 2 numbers.
+  - S: So write the number of straws and clay balls.
+- **ido-2** (full): Count the straws and the clay balls. straws clay balls
+  - M: Build a square-based pyramid from straws and clay balls.
+  - M: Each straw is an edge. Each clay ball is a vertex.
+  - M: Count the straws. Count the clay balls.
+  - S: Each straw is an edge. Each clay ball is a vertex.
+  - S: Dashed lines and open dots show the back. Count them too.
+  - S: Tick each one as you count it.
+  - S: Straws: count the red ones, then the blue ones.
+  - S: Add the 2 numbers.
+  - S: Clay balls: count the red ones, then the blue ones.
+  - S: Add the 2 numbers.
+  - S: So write the number of straws and clay balls.
+- **wedo-0** (full): Count the straws and the clay balls. straws clay balls
+  - M: Build a rectangular prism from straws and clay balls.
+  - M: Each straw is an edge. Each clay ball is a vertex.
+  - M: Count the straws. Count the clay balls.
+  - S: Each straw is an edge. Each clay ball is a vertex.
+  - S: Dashed lines and open dots show the back. Count them too.
+  - S: Tick each one as you count it.
+  - S: Straws: count the red ones, the blue ones, then the green ones.
+  - S: Add the 3 numbers.
+  - S: Clay balls: count the red ones, then the blue ones.
+  - S: Add the 2 numbers.
+  - S: So write the number of straws and clay balls.
+- **youdo-0** (line): ★ Count the straws and the clay balls. straws clay balls
+  - M: Build a triangle-based pyramid from straws and clay balls.
+  - M: Each straw is an edge. Each clay ball is a vertex.
+  - M: Count the straws. Count the clay balls.
+  - S: Each straw is an edge. Each clay ball is a vertex.
+  - S: Dashed lines and open dots show the back. Count them too.
+  - S: Tick each one as you count it.
+  - S: Straws: count the red ones, then the blue ones.
+  - S: Add the 2 numbers.
+  - S: Clay balls: count the red ones, then the blue ones.
+  - S: Add the 2 numbers.
+  - S: So write the number of straws and clay balls.
+- **youdo-3** (line): ★★ Count the straws and the clay balls. straws clay balls
+  - M: Build a triangular prism from straws and clay balls.
+  - M: Each straw is an edge. Each clay ball is a vertex.
+  - M: Count the straws. Count the clay balls.
+  - S: Each straw is an edge. Each clay ball is a vertex.
+  - S: Dashed lines and open dots show the back. Count them too.
+  - S: Tick each one as you count it.
+  - S: Straws: count the red ones, the blue ones, then the green ones.
+  - S: Add the 3 numbers.
+  - S: Clay balls: count the red ones, then the blue ones.
+  - S: Add the 2 numbers.
+  - S: So write the number of straws and clay balls.
 - **exit-0** (pill): How many straws and clay balls make a square-based pyramid? straws clay balls
   - M: Build a square-based pyramid from straws and clay balls.
   - M: Each straw is an edge. Each clay ball is a vertex.
   - M: Count the straws. Count the clay balls.
-  - S: Each straw is an edge of the square-based pyramid. Each clay ball is a vertex. Dashed lines show the back.
-  - S: Straws (edges): count the edges around the bottom (red), then the edges that go up to the top (blue). Add the numbers.
-  - S: Clay balls (vertices): count the vertices around the bottom (red), then the vertex at the top (blue). Add the numbers.
+  - S: Each straw is an edge. Each clay ball is a vertex.
+  - S: Dashed lines and open dots show the back. Count them too.
+  - S: Tick each one as you count it.
+  - S: Straws: count the red ones, then the blue ones.
+  - S: Add the 2 numbers.
+  - S: Clay balls: count the red ones, then the blue ones.
+  - S: Add the 2 numbers.
   - S: So write the number of straws and clay balls.
 
 ## g2-recognise-and-describe-3d-shapes
 - **ido-0** (full): Count the faces, edges and vertices of the cube. faces edges vertices
   - M: Build a cube from straws and clay balls.
   - M: Each straw is an edge. Each clay ball is a vertex.
-  - M: Count the straws and the clay balls. Then put a sticker on each face of a real one and count them.
-  - S: Look at the cube. Dashed lines show the back.
-  - S: Faces: count the top and the bottom (red), then the faces around the sides (blue). Add the numbers.
-  - S: Edges: count the edges around the top (red), the edges around the bottom (blue), then the edges that go up the sides (green). Add the numbers.
-  - S: Vertices: count the vertices on the top (red), then the vertices on the bottom (blue). Add the numbers.
+  - M: Count the straws. Count the clay balls.
+  - M: Hold a real cube. Put a sticker on each face. Count the stickers.
+  - S: Look at the cube.
+  - S: Dashed lines, open dots and open rings show the back. Count them too.
+  - S: Tick each one as you count it.
+  - S: Faces: count the red ones, then the blue ones.
+  - S: Add the 2 numbers.
+  - S: Edges: count the red ones, the blue ones, then the green ones.
+  - S: Add the 3 numbers.
+  - S: Vertices: count the red ones, then the blue ones.
+  - S: Add the 2 numbers.
   - S: So write the number of faces, edges and vertices.
 - **ido-1** (full): Count the faces of the rectangular prism. faces
   - M: Hold a real rectangular prism.
   - M: Put a sticker on each face as you count it. Turn it to find the faces at the back and the bottom.
   - M: A face with a sticker is counted. Do not count it again.
-  - S: Look at the rectangular prism. The faces of the rectangular prism are its flat sides. Dashed lines show the back.
+  - S: Look at the rectangular prism. A face is a flat surface.
+  - S: Open rings show the faces at the back. Count them too.
+  - S: Tick each face as you count it.
   - S: Count the top and the bottom (red).
   - S: Count the faces around the sides (blue).
   - S: Add the 2 numbers.
   - S: So write the number of faces.
+- **wedo-1** (line): Count the faces, edges and vertices of the pyramid. faces edges vertices
+  - M: Build a pyramid from straws and clay balls.
+  - M: Each straw is an edge. Each clay ball is a vertex.
+  - M: Count the straws. Count the clay balls.
+  - M: Hold a real pyramid. Put a sticker on each face. Count the stickers.
+  - S: Look at the pyramid. Count the hidden ones too.
+  - S: Tick each one as you count it.
+  - S: Faces: count the red ones, then the blue ones.
+  - S: Add the 2 numbers.
+  - S: Edges: count the red ones, then the blue ones.
+  - S: Add the 2 numbers.
+  - S: Vertices: count the red ones, then the blue ones.
+  - S: Add the 2 numbers.
+  - S: So write the number of faces, edges and vertices.
+- **youdo-3** (line): ★★ Count the faces, edges and vertices. faces edges vertices
+  - M: Build a triangular prism from straws and clay balls.
+  - M: Each straw is an edge. Each clay ball is a vertex.
+  - M: Count the straws. Count the clay balls.
+  - M: Hold a real triangular prism. Put a sticker on each face. Count the stickers.
+  - S: Look at the triangular prism. Count the hidden ones too.
+  - S: Tick each one as you count it.
+  - S: Faces: count the red ones, then the blue ones.
+  - S: Add the 2 numbers.
+  - S: Edges: count the red ones, the blue ones, then the green ones.
+  - S: Add the 3 numbers.
+  - S: Vertices: count the red ones, then the blue ones.
+  - S: Add the 2 numbers.
+  - S: So write the number of faces, edges and vertices.
+- **exit-0** (pill): Count the faces, edges and vertices. faces edges vertices
+  - M: Build a rectangular prism from straws and clay balls.
+  - M: Each straw is an edge. Each clay ball is a vertex.
+  - M: Count the straws. Count the clay balls.
+  - M: Hold a real rectangular prism. Put a sticker on each face. Count the stickers.
+  - S: Look at the rectangular prism. Count the hidden ones too.
+  - S: Tick each one as you count it.
+  - S: Faces: count the red ones, then the blue ones.
+  - S: Add the 2 numbers.
+  - S: Edges: count the red ones, the blue ones, then the green ones.
+  - S: Add the 3 numbers.
+  - S: Vertices: count the red ones, then the blue ones.
+  - S: Add the 2 numbers.
+  - S: So write the number of faces, edges and vertices.
 - **youdo-1** (line): ★ Count the flat faces of the cylinder. flat faces
   - M: Hold a real cylinder, like a can.
   - M: Press each flat face on paper and draw around it. The curved side does not lie flat.
-  - S: Look at the cylinder. A cylinder has a curved surface and flat faces. Count only the flat faces.
+  - S: Look at the cylinder. It has a curved surface and flat faces.
+  - S: Count only the flat faces.
+  - S: Tick each flat face as you count it.
   - S: Count the flat face on the top (red).
   - S: Count the flat face on the bottom (blue).
   - S: Add the 2 numbers.
@@ -168,88 +388,139 @@
 
 ## g4-3d-shapes
 - **pre-2** (quick): What shape is each face of a cube?
-  - S: Look at one face of the cube. Count its sides. Check: are the sides all the same length, and the corners all right angles?
+  - S: Look at one face of the cube. Count its sides and its corners.
 - **ido-0** (full): Count the faces, edges and vertices of the cube. faces edges vertices
   - M: Build a cube from straws and clay balls.
   - M: Each straw is an edge. Each clay ball is a vertex.
-  - M: Count the straws and the clay balls. Then put a sticker on each face of a real one and count them.
-  - S: Look at the cube. Dashed lines show the back.
-  - S: Faces: count the top and the bottom (red), then the faces around the sides (blue). Add the numbers.
-  - S: Edges: count the edges around the top (red), the edges around the bottom (blue), then the edges that go up the sides (green). Add the numbers.
-  - S: Vertices: count the vertices on the top (red), then the vertices on the bottom (blue). Add the numbers.
+  - M: Count the straws. Count the clay balls.
+  - M: Hold a real cube. Put a sticker on each face. Count the stickers.
+  - S: Look at the cube.
+  - S: Dashed lines, open dots and open rings show the back. Count them too.
+  - S: Tick each one as you count it.
+  - S: Faces: count the red ones, then the blue ones.
+  - S: Add the 2 numbers.
+  - S: Edges: count the red ones, the blue ones, then the green ones.
+  - S: Add the 3 numbers.
+  - S: Vertices: count the red ones, then the blue ones.
+  - S: Add the 2 numbers.
   - S: So write the number of faces, edges and vertices.
 - **ido-1** (full): Count the faces, edges and vertices of the triangular prism. faces edges vertices
   - M: Build a triangular prism from straws and clay balls.
   - M: Each straw is an edge. Each clay ball is a vertex.
-  - M: Count the straws and the clay balls. Then put a sticker on each face of a real one and count them.
-  - S: Look at the triangular prism. Dashed lines show the back.
-  - S: Faces: count the triangle faces at the ends (red), then the rectangle faces around the sides (blue). Add the numbers.
-  - S: Edges: count the edges of the front triangle (red), the edges of the back triangle (blue), then the edges that join the 2 triangles (green). Add the numbers.
-  - S: Vertices: count the vertices of the front triangle (red), then the vertices of the back triangle (blue). Add the numbers.
+  - M: Count the straws. Count the clay balls.
+  - M: Hold a real triangular prism. Put a sticker on each face. Count the stickers.
+  - S: Look at the triangular prism.
+  - S: Dashed lines, open dots and open rings show the back. Count them too.
+  - S: Tick each one as you count it.
+  - S: Faces: count the red ones, then the blue ones.
+  - S: Add the 2 numbers.
+  - S: Edges: count the red ones, the blue ones, then the green ones.
+  - S: Add the 3 numbers.
+  - S: Vertices: count the red ones, then the blue ones.
+  - S: Add the 2 numbers.
   - S: So write the number of faces, edges and vertices.
 - **wedo-0** (full): Count the faces, edges and vertices of the square-based pyramid. faces edges vertices
   - M: Build a square-based pyramid from straws and clay balls.
   - M: Each straw is an edge. Each clay ball is a vertex.
-  - M: Count the straws and the clay balls. Then put a sticker on each face of a real one and count them.
-  - S: Look at the square-based pyramid. Dashed lines show the back.
-  - S: Faces: count the square face on the bottom (red), then the triangle faces around the sides (blue). Add the numbers.
-  - S: Edges: count the edges around the bottom (red), then the edges that go up to the top (blue). Add the numbers.
-  - S: Vertices: count the vertices around the bottom (red), then the vertex at the top (blue). Add the numbers.
+  - M: Count the straws. Count the clay balls.
+  - M: Hold a real square-based pyramid. Put a sticker on each face. Count the stickers.
+  - S: Look at the square-based pyramid.
+  - S: Dashed lines, open dots and open rings show the back. Count them too.
+  - S: Tick each one as you count it.
+  - S: Faces: count the red ones, then the blue ones.
+  - S: Add the 2 numbers.
+  - S: Edges: count the red ones, then the blue ones.
+  - S: Add the 2 numbers.
+  - S: Vertices: count the red ones, then the blue ones.
+  - S: Add the 2 numbers.
   - S: So write the number of faces, edges and vertices.
 - **wedo-1** (line): Count the faces, edges and vertices of the rectangular prism. Count the hidden ones too. faces edges vertices
   - M: Build a rectangular prism from straws and clay balls.
   - M: Each straw is an edge. Each clay ball is a vertex.
-  - M: Count the straws and the clay balls. Then put a sticker on each face of a real one and count them.
-  - S: Look at the rectangular prism. Dashed lines show the back.
-  - S: Faces: count the top and the bottom (red), then the faces around the sides (blue). Add the numbers.
-  - S: Edges: count the edges around the top (red), the edges around the bottom (blue), then the edges that go up the sides (green). Add the numbers.
-  - S: Vertices: count the vertices on the top (red), then the vertices on the bottom (blue). Add the numbers.
+  - M: Count the straws. Count the clay balls.
+  - M: Hold a real rectangular prism. Put a sticker on each face. Count the stickers.
+  - S: Look at the rectangular prism. Count the hidden ones too.
+  - S: Tick each one as you count it.
+  - S: Faces: count the red ones, then the blue ones.
+  - S: Add the 2 numbers.
+  - S: Edges: count the red ones, the blue ones, then the green ones.
+  - S: Add the 3 numbers.
+  - S: Vertices: count the red ones, then the blue ones.
+  - S: Add the 2 numbers.
   - S: So write the number of faces, edges and vertices.
 - **wedo-2** (line): Look at the sphere. How many edges? How many vertices? edges: vertices:
   - M: Hold a ball.
-  - M: Run your finger all over it. Feel for a line where 2 faces meet. Feel for a corner.
+  - M: Run your finger all over it.
+  - M: Feel for a line where 2 faces meet. Feel for a corner.
   - S: Look at the sphere. It has one curved surface.
-  - S: Edges: look all over the sphere for an edge: a line where 2 faces meet.
-  - S: Vertices: look all over the sphere for a vertex: a corner or a point.
+  - S: Edges: look all over the sphere for a line where 2 faces meet.
+  - S: Vertices: look all over the sphere for a corner or a point.
   - S: So write the number of edges and vertices.
 - **youdo-1** (line): ★ Count the faces, edges and vertices of the triangular pyramid. faces edges vertices
   - M: Build a triangular pyramid from straws and clay balls.
   - M: Each straw is an edge. Each clay ball is a vertex.
-  - M: Count the straws and the clay balls. Then put a sticker on each face of a real one and count them.
-  - S: Look at the triangular pyramid. Dashed lines show the back.
-  - S: Faces: count the face on the bottom (red), then the faces that go up to the top (blue). Add the numbers.
-  - S: Edges: count the edges around the bottom (red), then the edges that go up to the top (blue). Add the numbers.
-  - S: Vertices: count the vertices around the bottom (red), then the vertex at the top (blue). Add the numbers.
+  - M: Count the straws. Count the clay balls.
+  - M: Hold a real triangular pyramid. Put a sticker on each face. Count the stickers.
+  - S: Look at the triangular pyramid. Count the hidden ones too.
+  - S: Tick each one as you count it.
+  - S: Faces: count the red ones, then the blue ones.
+  - S: Add the 2 numbers.
+  - S: Edges: count the red ones, then the blue ones.
+  - S: Add the 2 numbers.
+  - S: Vertices: count the red ones, then the blue ones.
+  - S: Add the 2 numbers.
   - S: So write the number of faces, edges and vertices.
+- **youdo-2** (line): ★ How many faces does a cube have? Circle the answer. a) 4b) 6c) 8
+  - M: Hold a real cube.
+  - M: Put a sticker on each face as you count it. Turn it to find the faces at the back and the bottom.
+  - M: A face with a sticker is counted. Do not count it again.
+  - S: A face is a flat surface. Count the open rings too.
+  - S: Tick each face as you count it.
+  - S: Count the top and the bottom (red).
+  - S: Count the faces around the sides (blue).
+  - S: Add the 2 numbers.
+  - S: So find the number in the list. Circle it.
 - **exit-0** (pill): Complete. A rectangular prism has faces, edges and vertices.
   - M: Build a rectangular prism from straws and clay balls.
   - M: Each straw is an edge. Each clay ball is a vertex.
-  - M: Count the straws and the clay balls. Then put a sticker on each face of a real one and count them.
-  - S: Look at the rectangular prism. Dashed lines show the back.
-  - S: Faces: count the top and the bottom (red), then the faces around the sides (blue). Add the numbers.
-  - S: Edges: count the edges around the top (red), the edges around the bottom (blue), then the edges that go up the sides (green). Add the numbers.
-  - S: Vertices: count the vertices on the top (red), then the vertices on the bottom (blue). Add the numbers.
+  - M: Count the straws. Count the clay balls.
+  - M: Hold a real rectangular prism. Put a sticker on each face. Count the stickers.
+  - S: Look at the rectangular prism. Count the hidden ones too.
+  - S: Tick each one as you count it.
+  - S: Faces: count the red ones, then the blue ones.
+  - S: Add the 2 numbers.
+  - S: Edges: count the red ones, the blue ones, then the green ones.
+  - S: Add the 3 numbers.
+  - S: Vertices: count the red ones, then the blue ones.
+  - S: Add the 2 numbers.
   - S: So write the number of faces, edges and vertices.
 
 ## g5-nets-of-3d-shapes
 - **pre-0** (quick): How many faces does a cube have?
   - S: Count the top and the bottom (red), then the faces around the sides (blue). Add the numbers.
 - **pre-2** (quick): What shape are the faces of a cube?
-  - S: Look at one face of the cube. Count its sides. Check: are the sides all the same length, and the corners all right angles?
+  - S: Look at one face of the cube. Count its sides and its corners.
+- **youdo-0** (line): ★ Count the faces in the net. faces
+  - M: Cut out a net of a cube. Fold it up.
+  - M: Each shape in the net is now one face of the cube.
+  - S: The net folds up to make a cube.
+  - S: Each square in the net becomes one face.
+  - S: Tick each square. Count the ticks.
+  - S: So write the number of faces.
 - **exit-0** (pill): How many squares are in the net of a cube? squares
   - M: Cut out a net of a cube. Fold it up.
   - M: Each shape in the net is now one face of the cube.
-  - S: The net folds up to make a cube. Each shape in the net becomes one face.
-  - S: Count the top and the bottom (red).
-  - S: Count the faces around the sides (blue).
-  - S: Add the 2 numbers.
+  - S: The net folds up to make a cube.
+  - S: Each square in the net becomes one face.
+  - S: Tick each square. Count the ticks.
   - S: So write the number of squares.
 - **youdo-4** (line): ★★ Complete the sentence about the net of a triangular prism. rectangles and triangles
   - M: Cut out a net of a triangular prism. Fold it up.
   - M: Each shape in the net is now one face of the triangular prism.
-  - S: The net folds up to make a triangular prism. Each shape in the net becomes one face.
-  - S: Count the rectangle faces around the sides (blue).
-  - S: Count the triangle faces at the ends (red).
+  - S: The net folds up to make a triangular prism.
+  - S: Each shape in the net becomes one face.
+  - S: Tick each rectangle (blue). Count the ticks.
+  - S: Tick each triangle (red). Count the ticks.
   - S: So write how many rectangles and how many triangles.
 
 ## g5-percentage-of-an-amount-one-step

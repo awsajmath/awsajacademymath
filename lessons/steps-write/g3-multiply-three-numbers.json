@@ -260,5 +260,20 @@
    "It is 4:35."
   ],
   "answer": "The time is 4:35."
+ },
+ "warm-1": {
+  "goal": "We find: 2 sevenths + 3 sevenths.",
+  "steps": [
+   "Shade 2 sevenths and then 3 sevenths more on a bar of 7 equal parts.",
+   "The parts are the same size. Add the numerators. The denominator stays 7.",
+   "So 2 + 3 = 5: 2 sevenths + 3 sevenths = 5 sevenths."
+  ],
+  "why": "The parts are all sevenths. We count them, and the denominator stays 7.",
+  "say": [
+   "Sevenths stay sevenths.",
+   "I add the numerators.",
+   "The denominator stays 7."
+  ],
+  "answer": "5 sevenths"
  }
 }

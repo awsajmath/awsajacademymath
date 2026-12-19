@@ -313,10 +313,10 @@
   "goal": "We find: how long the line is.",
   "steps": [
    "The line starts at 0.",
-   "Jump 1 cm at a time to the end: 6 jumps.",
-   "So the line is 6 cm long."
+   "Jump 1 cm at a time to the other end. Count the jumps.",
+   "So there are 6 jumps. The line is 6 cm long."
   ],
-  "why": "Each jump is 1 cm, and we started at 0, so 6 jumps is 6 cm.",
+  "why": "Each jump is 1 cm. The number of jumps from 0 is the length.",
   "say": [
    "Start at 0.",
    "Jump 1 cm at a time.",

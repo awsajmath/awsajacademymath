@@ -305,20 +305,20 @@
  "youdo-6": {
   "goal": "We find: how many cars there are now.",
   "steps": [
-   "9 red cars and 5 blue cars.",
-   "9 needs 1 to make 10.",
-   "5 is 1 and 4. 10 + 4 = 14.",
-   "2 more cars come. 14 + 2 = 16.",
-   "So there are 16 cars now."
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 9, 5 and 2.",
+   "Draw a Put together bar. The parts are 9, 5 and 2. The whole is the ? box.",
+   "Step 1: add 2 parts: 9 + 5 = 14.",
+   "Step 2: add 2 to 14.",
+   "So 14 + 2 = 16. There are 16 cars now."
   ],
-  "why": "We added the cars in 2 steps: 14, then 16.",
+  "why": "Each new part joins the whole, one at a time.",
   "say": [
-   "9 needs 1 to make 10.",
-   "9 + 5 = 14.",
-   "2 more come.",
-   "14 + 2 = 16."
+   "Step 1: 9 + 5 = 14.",
+   "Step 2: 14 + 2 = 16.",
+   "There are 16 cars now."
   ],
-  "answer": "There are 16 cars now."
+  "answer": "9 + 5 = 14. 14 + 2 = 16. 16 cars."
  },
  "youdo-7": {
   "goal": "We find: 9 + 6 and 10 + 5.",

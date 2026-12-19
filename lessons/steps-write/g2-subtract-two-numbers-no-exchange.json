@@ -65,16 +65,17 @@
  "youdo-7": {
   "goal": "We find: how many books are left.",
   "steps": [
-   "Draw a bar model. The whole is 486.",
-   "125 and 140 go away. The part that is left is the ? box.",
-   "Take away 125: 486 − 125 = 361.",
-   "Take away 140: 361 − 140 = 221.",
-   "So 221 books are left."
+   "Read the story two times.",
+   "Circle 486, 125 and 140.",
+   "Draw a Take away bar. The whole is 486. 125 and 140 go away. The part that is left is the ? box.",
+   "Step 1: take away 125: 486 − 125 = 361.",
+   "Step 2: take away 140 from 361.",
+   "So 361 − 140 = 221. 221 books are left."
   ],
-  "why": "Each day takes away a part, so we subtract two times.",
+  "why": "Each part that goes away comes off the whole, one at a time.",
   "say": [
-   "Take away 125 first.",
-   "Then take away 140.",
+   "Step 1: 486 − 125 = 361.",
+   "Step 2: 361 − 140 = 221.",
    "221 books are left."
   ],
   "answer": "486 − 125 = 361, 361 − 140 = 221. 221 books are left."

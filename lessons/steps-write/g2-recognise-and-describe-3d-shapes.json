@@ -17,54 +17,51 @@
  "ido-0": {
   "goal": "We find: how many faces, edges and vertices the cube has.",
   "steps": [
-   "Dashed lines show the back. Count the hidden ones too.",
-   "Faces: top and bottom 2, around the sides 4. 2 + 4 = 6.",
-   "Edges: top 4, bottom 4, sides 4. 4 + 4 + 4 = 12.",
-   "Vertices: top 4, bottom 4. 4 + 4 = 8.",
-   "So the cube has 6 faces, 12 edges and 8 vertices."
+   "Look at the cube. Count the hidden ones too.",
+   "Faces: top and bottom 2, around the sides 4.",
+   "Edges: top 4, bottom 4, sides 4.",
+   "Vertices: top 4, bottom 4.",
+   "Add the numbers for each one.",
+   "So 2 + 4 = 6 faces, 4 + 4 + 4 = 12 edges and 4 + 4 = 8 vertices."
   ],
-  "why": "Counting in parts, hidden ones too, counts each face, edge and vertex once.",
+  "why": "Counting each part in groups, hidden ones too, counts each one once.",
   "say": [
    "I count the hidden ones too.",
-   "6 faces, 12 edges,",
-   "8 vertices."
+   "6 faces, 12 edges, 8 vertices."
   ],
   "answer": "6 faces, 12 edges, 8 vertices."
  },
  "ido-1": {
   "goal": "We find: how many faces the rectangular prism has.",
   "steps": [
-   "The faces are its flat sides. Dashed lines show the back.",
+   "A face is a flat surface. Count the faces at the back too.",
    "Count the top and the bottom: 2.",
    "Count the faces around the sides: 4.",
-   "2 + 4 = 6.",
-   "So the rectangular prism has 6 faces."
+   "Add the 2 numbers.",
+   "So 2 + 4 = 6. A rectangular prism has 6 faces."
   ],
-  "why": "We count the hidden faces too, so every face is counted once.",
+  "why": "Counting in parts, hidden faces too, counts each face once.",
   "say": [
-   "I count the hidden faces too.",
-   "Top and bottom: 2.",
-   "Around the sides: 4.",
-   "It has 6 faces."
+   "Top and bottom, then around.",
+   "2 + 4 = 6.",
+   "A rectangular prism has 6 faces."
   ],
   "answer": "The rectangular prism has 6 faces."
  },
  "youdo-1": {
   "goal": "We find: how many flat faces the cylinder has.",
   "steps": [
-   "A cylinder has a curved surface and flat faces.",
-   "The curved surface is not a face. Count only flat faces.",
+   "Count only the flat faces. The curved side is not flat.",
    "Count the flat face on the top: 1.",
    "Count the flat face on the bottom: 1.",
-   "1 + 1 = 2.",
-   "So the cylinder has 2 flat faces."
+   "Add the numbers.",
+   "So 1 + 1 = 2. A cylinder has 2 flat faces."
   ],
-  "why": "Only the top and bottom circles are flat; the curved part is not a face.",
+  "why": "The curved side is not flat. Only the top and the bottom are flat faces.",
   "say": [
-   "A curved surface",
-   "is not a face.",
-   "Top and bottom circles.",
-   "It has 2 flat faces."
+   "The top, then the bottom.",
+   "1 + 1 = 2.",
+   "A cylinder has 2 flat faces."
   ],
   "answer": "The cylinder has 2 flat faces."
  },
@@ -84,5 +81,57 @@
    "45 + 38 = 83."
   ],
   "answer": "45 + 38 = 83."
+ },
+ "wedo-1": {
+  "goal": "We find: how many faces, edges and vertices the pyramid has.",
+  "steps": [
+   "Look at the pyramid. Count the hidden ones too.",
+   "Faces: 1 square on the bottom, 4 triangles around.",
+   "Edges: 4 around the bottom, 4 going up.",
+   "Vertices: 4 around the bottom, 1 at the top.",
+   "Add the numbers for each one.",
+   "So 1 + 4 = 5 faces, 4 + 4 = 8 edges and 4 + 1 = 5 vertices."
+  ],
+  "why": "Counting each part in groups, hidden ones too, counts each one once.",
+  "say": [
+   "I count the hidden ones too.",
+   "5 faces, 8 edges, 5 vertices."
+  ],
+  "answer": "5 faces, 8 edges, 5 vertices."
+ },
+ "youdo-3": {
+  "goal": "We find: how many faces, edges and vertices the triangular prism has.",
+  "steps": [
+   "Look at the triangular prism. Count the hidden ones too.",
+   "Faces: 2 triangles at the ends, 3 rectangles around.",
+   "Edges: front 3, back 3, joining 3.",
+   "Vertices: front 3, back 3.",
+   "Add the numbers for each one.",
+   "So 2 + 3 = 5 faces, 3 + 3 + 3 = 9 edges and 3 + 3 = 6 vertices."
+  ],
+  "why": "Counting each part in groups, hidden ones too, counts each one once.",
+  "say": [
+   "I count the hidden ones too.",
+   "5 faces, 9 edges, 6 vertices."
+  ],
+  "answer": "5 faces, 9 edges, 6 vertices."
+ },
+ "exit-0": {
+  "goal": "We find: how many faces, edges and vertices the rectangular prism has.",
+  "steps": [
+   "Look at the rectangular prism. Count the hidden ones too.",
+   "Faces: top and bottom 2, around the sides 4.",
+   "Edges: top 4, bottom 4, sides 4.",
+   "Vertices: top 4, bottom 4.",
+   "Add the numbers for each one.",
+   "So 2 + 4 = 6 faces, 4 + 4 + 4 = 12 edges and 4 + 4 = 8 vertices."
+  ],
+  "why": "Counting each part in groups, hidden ones too, counts each one once.",
+  "say": [
+   "I count the hidden ones too.",
+   "6 faces, 12 edges, 8 vertices."
+  ],
+  "answer": "6 faces, 12 edges, 8 vertices.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
  }
 }

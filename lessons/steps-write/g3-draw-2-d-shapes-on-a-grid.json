@@ -138,14 +138,14 @@
  "pre-0": {
   "goal": "We find: where to plot (3, 5).",
   "steps": [
-   "(3, 5): start at 0. Go 3 right along the x-axis.",
-   "From there, go 5 up. Do not go up first.",
-   "So mark P with a cross at (3, 5): along first, then up."
+   "(3, 5): start at 0. Go 3 across on the x-axis.",
+   "From there, go 5 up.",
+   "So mark P with a cross at (3, 5): across first, then up."
   ],
-  "why": "The first number tells how far along and the second tells how far up.",
+  "why": "The first number tells how far across and the second tells how far up.",
   "say": [
-   "Along first, then up.",
-   "Along 3, up 5.",
+   "Across first, then up.",
+   "Across 3, up 5.",
    "P is at (3, 5)."
   ],
   "answer": "P at (3, 5)"
@@ -153,14 +153,14 @@
  "pre-1": {
   "goal": "We find: the coordinates of B.",
   "steps": [
-   "Start at 0. Go along the x-axis to 5, right under B.",
+   "Start at 0. Go across the x-axis to 5, right under B.",
    "Then go up to B. Count the squares: 2.",
-   "So B is (5, 2): along first, then up."
+   "So B is (5, 2): across first, then up."
   ],
-  "why": "Along first, then up: the first number is always the x-coordinate.",
+  "why": "Across first, then up: the first number is always the x-coordinate.",
   "say": [
-   "Along first, then up.",
-   "Along 5, up 2.",
+   "Across first, then up.",
+   "Across 5, up 2.",
    "B is at (5, 2)."
   ],
   "answer": "(5, 2)",
@@ -169,31 +169,31 @@
  "youdo-4": {
   "goal": "We find: the coordinates of each vertex.",
   "steps": [
-   "Start at 0. Go along the x-axis to 1, then up to 1.",
-   "A: along 1, up 1. B: along 4, up 1.",
-   "C: along 1, up 4.",
-   "So A (1, 1), B (4, 1), C (1, 4): along first, then up."
+   "Start at 0. Go across the x-axis to 1, then up to 1.",
+   "A: across 1, up 1. B: across 4, up 1.",
+   "C: across 1, up 4.",
+   "So A (1, 1), B (4, 1), C (1, 4): across first, then up."
   ],
-  "why": "Along first, then up: the first number is always the x-coordinate.",
+  "why": "Across first, then up: the first number is always the x-coordinate.",
   "say": [
-   "Along first, then up.",
+   "Across first, then up.",
    "Do the same for each point."
   ],
   "answer": "A (1, 1), B (4, 1), C (1, 4)",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "warm-2": {
-  "goal": "We find: QR 5 − QR 1 and 50 dh.",
+  "goal": "We find: QR 5 − QR 1 and 50 dh = ?",
   "steps": [
-   "Draw a number line from QR 1 and 50 dh to QR 5.",
-   "Jump 50 dh to QR 2. Jump QR 3 from QR 2 to QR 5.",
-   "Add the jumps: QR 3 and 50 dh.",
-   "So QR 5 − QR 1 and 50 dh is QR 3 and 50 dh."
+   "Count up from QR 1 and 50 dh to QR 5.",
+   "Jump from QR 1 and 50 dh to QR 2: 50 dh.",
+   "Jump from QR 2 to QR 5: QR 3.",
+   "So the jumps make QR 3 and 50 dh."
   ],
-  "why": "Counting up from the smaller amount finds the difference.",
+  "why": "QR 1 is 100 dh. We count up to the next riyal, then in riyals.",
   "say": [
-   "I count up to QR 2.",
-   "Then I count to QR 5.",
+   "Coins to the next riyal.",
+   "Then notes to QR 5.",
    "QR 3 and 50 dh."
   ],
   "answer": "QR 3 and 50 dh"

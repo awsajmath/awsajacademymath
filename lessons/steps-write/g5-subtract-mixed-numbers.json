@@ -296,5 +296,20 @@
    "4,375 + 2,846 = 7,221."
   ],
   "answer": "4,375 + 2,846 = 7,221."
+ },
+ "pre-1": {
+  "goal": "We find: 5/6 − 1/4.",
+  "steps": [
+   "Change to twelfths: 5/6 = 10/12 and 1/4 = 3/12.",
+   "Subtract the numerators. The denominator stays 12.",
+   "So 10/12 − 3/12 = 7/12."
+  ],
+  "why": "We can only take away parts of the same size. We change to one size first.",
+  "say": [
+   "Make the parts the same size.",
+   "12 is in both times tables.",
+   "Then subtract the numerators."
+  ],
+  "answer": "7/12"
  }
 }

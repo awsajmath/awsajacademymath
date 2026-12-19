@@ -61,20 +61,19 @@
   "answer": "24 g is heavier than 12 g."
  },
  "pre-0": {
-  "goal": "We find: how many grams the scale shows.",
+  "goal": "We find: the mass on the scale.",
   "steps": [
    "Find the pointer.",
    "The pointer is right on a labeled mark.",
-   "Read the label: 70.",
-   "So the mass is 70 g."
+   "So read the label. The mass is 70 g."
   ],
-  "why": "The pointer is on a labeled mark, so the label is the reading.",
+  "why": "When the pointer is on a label, the label is the reading.",
   "say": [
-   "I find the pointer.",
-   "It is on a label.",
-   "It is 70 g."
+   "The pointer is on a label.",
+   "I read the label.",
+   "The mass is 70 g."
   ],
-  "answer": "The mass is 70 g."
+  "answer": "70 g"
  },
  "exit-0": {
   "goal": "We find: the total mass of the car and the bus.",

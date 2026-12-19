@@ -164,5 +164,19 @@
    "19 is odd."
   ],
   "answer": "True. False (2 × 9 = 18). 19 is odd, so it is not a multiple of 2."
+ },
+ "warm-3": {
+  "goal": "We find: 25 dh + 25 dh + 10 dh = ?",
+  "steps": [
+   "Start at 25 dh. Count on 25 dh: 50 dh.",
+   "So 50 dh + 10 dh = 60 dh. That is 60 dirhams."
+  ],
+  "why": "We start with the biggest coin, then count on the rest.",
+  "say": [
+   "Two 25s make 50.",
+   "10 more.",
+   "60 dirhams."
+  ],
+  "answer": "60 dirhams"
  }
 }

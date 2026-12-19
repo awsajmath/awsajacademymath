@@ -81,32 +81,36 @@
  "ido-1": {
   "goal": "We find: how many points Omar and Mariam score altogether.",
   "steps": [
-   "Draw a bar model. The parts are 371 and 263.",
-   "The whole is the ? box.",
-   "Add the parts: 371 + 263 = 634.",
-   "So they score 634 points altogether."
+   "Read the story two times.",
+   "Circle 371 and 263.",
+   "Draw a Put together bar. The parts are 371 and 263. The whole is the ? box.",
+   "Add the parts: 371 + 263.",
+   "Write 371 + 263 in columns. Start with the ones. Exchange when you need to.",
+   "So 371 + 263 = 634. They score 634 points altogether."
   ],
-  "why": "The whole is all the parts together, so we add.",
+  "why": "The whole is missing. We add the parts. Check: 634 − 263 = 371.",
   "say": [
-   "The ? is the whole.",
-   "I add the parts.",
-   "They score 634 points."
+   "The whole is missing.",
+   "371 + 263 = 634.",
+   "They score 634 points altogether."
   ],
   "answer": "371 + 263 = 634 points altogether."
  },
  "youdo-3": {
   "goal": "We find: how many stickers Omar and Mariam have altogether.",
   "steps": [
-   "Draw a bar model. The parts are 248 and 390.",
-   "The whole is the ? box.",
-   "Add the parts: 248 + 390 = 638.",
-   "So they have 638 stickers altogether."
+   "Read the story two times.",
+   "Circle 248 and 390.",
+   "Draw a Put together bar. The parts are 248 and 390. The whole is the ? box.",
+   "Add the parts: 248 + 390.",
+   "Write 248 + 390 in columns. Start with the ones. Exchange when you need to.",
+   "So 248 + 390 = 638. They have 638 stickers altogether."
   ],
-  "why": "The whole is all the parts together, so we add.",
+  "why": "The whole is missing. We add the parts. Check: 638 − 390 = 248.",
   "say": [
-   "The ? is the whole.",
-   "I add the parts.",
-   "They have 638 stickers."
+   "The whole is missing.",
+   "248 + 390 = 638.",
+   "They have 638 stickers altogether."
   ],
   "answer": "248 + 390 = 638 stickers altogether."
  },

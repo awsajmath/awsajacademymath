@@ -32,175 +32,163 @@
   "answer": "16 − 5 = 11."
  },
  "exit-0": {
-  "goal": "We find: the volume of water in liters.",
+  "goal": "We find: the volume of water.",
   "steps": [
-   "Each line is worth 2 L.",
-   "Count in 2s up to the water: 2, 4.",
-   "The top of the water is right on a labeled mark. Read the label.",
-   "So the volume is 4 L."
+   "Find the top of the water.",
+   "The top of the water is right on a labeled mark.",
+   "So read the label. The volume is 4 L."
   ],
-  "why": "Each line is 2 L, and the water is on the second line: 2, 4.",
+  "why": "When the top of the water is on a label, the label is the reading.",
   "say": [
-   "Each line is worth 2 L.",
-   "2, 4.",
+   "The water is on a label.",
+   "I read the label.",
    "The volume is 4 L."
   ],
   "answer": "4 L",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the scale."
  },
  "ido-0": {
-  "goal": "We find: the volume of water in liters.",
+  "goal": "We find: the volume of water.",
   "steps": [
-   "The lines go up in 1s: 1, 2, 3, 4, 5.",
-   "The top of the water is right on a labeled mark. Read the label.",
-   "So the volume is 2 L."
+   "Find the top of the water.",
+   "The top of the water is right on a labeled mark.",
+   "So read the label. The volume is 2 L."
   ],
-  "why": "The top of the water is on the 2 L mark, so we read 2.",
+  "why": "When the top of the water is on a label, the label is the reading.",
   "say": [
-   "Each line is 1 liter.",
-   "1, 2.",
+   "The water is on a label.",
+   "I read the label.",
    "The volume is 2 L."
   ],
-  "answer": "2 L",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "answer": "2 L"
  },
  "ido-1": {
-  "goal": "We find: what 1 line is worth and the volume.",
+  "goal": "We find: what 1 line is worth, then the volume.",
   "steps": [
-   "Find 2 labeled marks: 2 L and 4 L.",
-   "From 2 L to 4 L is 2 L. Each line is 2 L.",
-   "The water is right on a labeled mark. Read the label: 8 L.",
-   "So 1 line is 2 L, and the volume is 8 L."
+   "Find 2 labeled marks: 2 L and 4 L. Every mark has a label.",
+   "From 2 L to 4 L is 1 line.",
+   "The top of the water is right on a labeled mark.",
+   "So 1 line is 2 L. The volume is 8 L."
   ],
-  "why": "The labels go 2, 4, 6, 8, so each line is 2 L more.",
+  "why": "The labels go up by the same jump each time.",
   "say": [
-   "The numbers jump by 2.",
-   "Each line is 2 L.",
+   "1 line is 2 L.",
+   "The water is on a label.",
    "The volume is 8 L."
   ],
-  "answer": "1 line = 2 L; volume = 8 L",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "answer": "1 line = 2 L. The volume is 8 L."
  },
  "ido-2": {
-  "goal": "We find: the volume of water in liters.",
+  "goal": "We find: the volume of water.",
   "steps": [
-   "Find 2 labeled marks: 2 L and 4 L. Each step is 2 L.",
-   "Start at 2 L, the last labeled mark below the water.",
-   "The water stops halfway to 4 L. Half of 2 L is 1 L.",
-   "2 + 1 = 3.",
-   "So the volume is 3 L."
+   "Find the top of the water.",
+   "It is halfway between 2 L and 4 L.",
+   "From 2 L to 4 L is 2 L. Find half of 2 L.",
+   "So half of 2 L is 1 L. 2 + 1 = 3. The volume is 3 L."
   ],
-  "why": "Halfway between 2 and 4 is half a step past 2, which is 3.",
+  "why": "Halfway between 2 marks is half the jump past the first mark.",
   "say": [
-   "Halfway between 2 and 4",
-   "is 3.",
+   "It is halfway.",
+   "Halfway between 2 and 4 is 3.",
    "The volume is 3 L."
   ],
-  "answer": "3 L",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "answer": "3 L"
  },
  "pre-0": {
-  "goal": "We find: the volume of water in milliliters.",
+  "goal": "We find: the volume of water.",
   "steps": [
-   "The lines go up in 10s: 10, 20, 30, 40.",
-   "The top of the water is right on a labeled mark. Read the label.",
-   "So the volume is 40 mL."
+   "Find the top of the water.",
+   "The top of the water is right on a labeled mark.",
+   "So read the label. The volume is 40 mL."
   ],
-  "why": "The top of the water is on the 40 mL mark, so we read 40.",
+  "why": "When the top of the water is on a label, the label is the reading.",
   "say": [
-   "The lines go up in 10s.",
-   "10, 20, 30, 40.",
+   "The water is on a label.",
+   "I read the label.",
    "The volume is 40 mL."
   ],
-  "answer": "40 mL",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "answer": "40 mL"
  },
  "wedo-0": {
-  "goal": "We find: what 1 line is worth and the volume.",
+  "goal": "We find: what 1 line is worth, then the volume.",
   "steps": [
-   "Find 2 labeled marks: 5 L and 10 L.",
-   "From 5 L to 10 L is 5 L. Each line is 5 L.",
-   "The water is right on a labeled mark. Read the label: 15 L.",
-   "So 1 line is 5 L, and the volume is 15 L."
+   "Find 2 labeled marks: 5 L and 10 L. Every mark has a label.",
+   "From 5 L to 10 L is 1 line.",
+   "The top of the water is right on a labeled mark.",
+   "So 1 line is 5 L. The volume is 15 L."
   ],
-  "why": "The labels go 5, 10, 15, 20, so each line is 5 L more.",
+  "why": "The labels go up by the same jump each time.",
   "say": [
-   "The numbers jump by 5.",
-   "Each line is 5 L.",
+   "1 line is 5 L.",
+   "The water is on a label.",
    "The volume is 15 L."
   ],
-  "answer": "1 line = 5 L; volume = 15 L",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "answer": "1 line = 5 L. The volume is 15 L."
  },
  "youdo-0": {
-  "goal": "We find: the volume of water in liters.",
+  "goal": "We find: the volume of water.",
   "steps": [
-   "The lines go up in 1s. Count up from 0: 1, 2, 3, 4.",
-   "The top of the water is right on a labeled mark. Read the label.",
-   "So the volume is 4 L."
+   "Find the top of the water.",
+   "The top of the water is right on a labeled mark.",
+   "So read the label. The volume is 4 L."
   ],
-  "why": "The top of the water is on the 4 L mark, so we read 4.",
+  "why": "When the top of the water is on a label, the label is the reading.",
   "say": [
-   "Each line is 1 liter.",
-   "1, 2, 3, 4.",
+   "The water is on a label.",
+   "I read the label.",
    "The volume is 4 L."
   ],
-  "answer": "4 L",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "answer": "4 L"
  },
  "youdo-1": {
-  "goal": "We find: the volume of water in liters.",
+  "goal": "We find: the volume of water.",
   "steps": [
-   "Find 2 labeled marks: 6 L and 8 L. There are 2 small steps.",
-   "2 ÷ 2 = 1, so each step is 1 L.",
-   "Start at 6 L, the last labeled mark below the water.",
-   "Count on: 6, 7. That is 1 step past 6.",
-   "So the volume is 7 L."
+   "Find 2 labeled marks: 6 L and 8 L. There are 2 small steps between them.",
+   "2 steps make 2 L. Each step is 1 L.",
+   "Start at 6 L. Count on 1 step of 1 L.",
+   "So 6 + 1 = 7. The volume is 7 L."
   ],
-  "why": "Equal steps share the jump between 2 labeled marks. Here 2 steps share 2 L, so each step is 1 L.",
+  "why": "The 2 equal steps share 2 L. We count on from the last label.",
   "say": [
-   "Each line is worth 1 L.",
-   "6, then 7.",
+   "Each step is 1 L.",
+   "I start at 6.",
+   "I count on 1 step.",
    "The volume is 7 L."
   ],
-  "answer": "7 L",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "answer": "7 L"
  },
  "youdo-3": {
-  "goal": "We find: what 1 line is worth and the volume.",
+  "goal": "We find: what 1 line is worth, then the volume.",
   "steps": [
-   "Find 2 labeled marks: 10 L and 20 L. There are 5 small steps.",
-   "10 ÷ 5 = 2, so each line is 2 L.",
-   "Start at 10 L, the last labeled mark below the water.",
-   "Count on: 10, 12, 14. That is 2 steps past 10.",
-   "So 1 line is 2 L, and the volume is 14 L."
+   "Find 2 labeled marks: 10 L and 20 L. There are 5 small steps between them.",
+   "5 steps make 10 L. Count in equal jumps until you land on 10.",
+   "Start at 10 L. Count on 2 steps.",
+   "So 1 line is 2 L. 12, 14. The volume is 14 L."
   ],
-  "why": "Equal steps share the jump between 2 labeled marks. Here 5 steps share 10 L, so each step is 2 L.",
+  "why": "The 5 equal steps share 10 L. We count on from the last label.",
   "say": [
-   "Each line is 2 L.",
-   "10, 12, 14.",
+   "1 line is 2 L.",
+   "I start at 10.",
+   "I count on 2 steps.",
    "The volume is 14 L."
   ],
-  "answer": "1 line = 2 L; volume = 14 L",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "answer": "1 line = 2 L. The volume is 14 L."
  },
  "youdo-4": {
-  "goal": "We find: the volume of water in liters.",
+  "goal": "We find: the volume of water.",
   "steps": [
-   "Find 2 labeled marks: 30 L and 40 L. Each step is 10 L.",
-   "Start at 30 L, the last labeled mark below the water.",
-   "The water stops halfway to 40 L. Half of 10 L is 5 L.",
-   "30 + 5 = 35.",
-   "So the volume is 35 L."
+   "Find the top of the water.",
+   "It is halfway between 30 L and 40 L.",
+   "From 30 L to 40 L is 10 L. Find half of 10 L.",
+   "So half of 10 L is 5 L. 30 + 5 = 35. The volume is 35 L."
   ],
-  "why": "Halfway between 30 and 40 is half a step past 30, which is 35.",
+  "why": "Halfway between 2 marks is half the jump past the first mark.",
   "say": [
-   "Halfway between 30 and 40",
-   "is 35.",
+   "It is halfway.",
+   "Halfway between 30 and 40 is 35.",
    "The volume is 35 L."
   ],
-  "answer": "35 L (halfway between 30 and 40)",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "answer": "35 L"
  },
  "warm-1": {
   "goal": "We find: 30 g + 50 g = ? g",

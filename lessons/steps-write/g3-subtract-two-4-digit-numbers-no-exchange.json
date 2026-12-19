@@ -65,49 +65,54 @@
  "ido-2": {
   "goal": "We find: how many more steps Ali walks than Huda.",
   "steps": [
-   "Draw 2 bars. Ali: 8,850. Huda: 4,810. The extra bit is ?.",
-   "Find the difference: 8,850 − 4,810 = 4,040.",
-   "Check: 4,810 + 4,040 = 8,850.",
-   "So Ali walks 4,040 more steps."
+   "Read the story two times.",
+   "Circle 8,850 and 4,810.",
+   "Draw a Compare bar: 2 bars that start together. Ali: 8,850. Huda: 4,810. The extra piece of the long bar is the ? box.",
+   "Find the difference: 8,850 − 4,810.",
+   "Write 8,850 − 4,810 in columns. Start with the ones.",
+   "So 8,850 − 4,810 = 4,040. Ali walks 4,040 more steps."
   ],
-  "why": "The bars start together, so the extra bit of the long bar is the difference.",
+  "why": "The extra piece of the long bar is the difference. Check: 4,810 + 4,040 = 8,850.",
   "say": [
-   "The bars start together.",
-   "The extra bit is the difference.",
-   "8,850 − 4,810 = 4,040."
+   "I find the extra piece.",
+   "8,850 − 4,810 = 4,040.",
+   "Ali walks 4,040 more steps."
   ],
   "answer": "8,850 − 4,810 = 4,040 more steps."
  },
  "youdo-5": {
   "goal": "We find: how many pencils are not blue.",
   "steps": [
-   "Draw a bar. The whole is 3,749. 1,642 are blue. The rest is ?.",
-   "Take the part from the whole: 3,749 − 1,642 = 2,107.",
-   "Check: 2,107 + 1,642 = 3,749.",
-   "So 2,107 pencils are not blue."
+   "Read the story two times.",
+   "Circle 3,749 and 1,642.",
+   "Draw a Take away bar. The whole is 3,749. One part is 1,642. The other part is the ? box.",
+   "Take the part from the whole: 3,749 − 1,642.",
+   "Write 3,749 − 1,642 in columns. Start with the ones.",
+   "So 3,749 − 1,642 = 2,107. 2,107 pencils are not blue."
   ],
-  "why": "The whole and one part are known, so we subtract to find the other part.",
+  "why": "A part is missing. We take the part we know from the whole. Check: 1,642 + 2,107 = 3,749.",
   "say": [
-   "The whole is 3,749.",
-   "A part is missing. Subtract.",
-   "3,749 − 1,642 = 2,107."
+   "A part is missing.",
+   "3,749 − 1,642 = 2,107.",
+   "2,107 pencils are not blue."
   ],
   "answer": "3,749 − 1,642 = 2,107 pencils."
  },
  "youdo-6": {
   "goal": "We find: how many points Huda and Ali score altogether.",
   "steps": [
-   "Draw a bar for Huda: 1,353.",
-   "Ali's bar is 230 shorter.",
-   "Step 1: Ali: 1,353 − 230 = 1,123.",
-   "Step 2: altogether: 1,353 + 1,123 = 2,476.",
-   "So they score 2,476 points altogether."
+   "Read the story two times.",
+   "Circle 1,353 and 230.",
+   "Draw a Compare bar. Huda’s bar is 1,353. Ali’s bar is 230 shorter. Find Ali’s bar first. Both bars together are the ? box.",
+   "Step 1: Ali scores 230 fewer than Huda: 1,353 − 230 = 1,123.",
+   "Step 2: add Huda’s 1,353 and 1,123.",
+   "So 1,353 + 1,123 = 2,476. They score 2,476 points altogether."
   ],
-  "why": "Ali's bar is Huda's bar take away 230, then both bars together make the whole.",
+  "why": "Step 1 finds the second bar. Both bars together make the whole.",
   "say": [
-   "Find Ali first: subtract 230.",
-   "1,353 − 230 = 1,123.",
-   "Then add both bars."
+   "Step 1: 1,353 − 230 = 1,123.",
+   "Step 2: 1,353 + 1,123 = 2,476.",
+   "They score 2,476 points altogether."
   ],
   "answer": "Ali: 1,353 − 230 = 1,123 points. Altogether: 1,353 + 1,123 = 2,476 points."
  },
@@ -307,5 +312,23 @@
    "3/8 < 5/8."
   ],
   "answer": "3/8 < 5/8"
+ },
+ "wedo-3": {
+  "goal": "We find: how many tickets are for away fans.",
+  "steps": [
+   "Read the story two times.",
+   "Circle 3,658 and 3,443.",
+   "Draw a Take away bar. The whole is 3,658. One part is 3,443. The other part is the ? box.",
+   "Take the part from the whole: 3,658 − 3,443.",
+   "Write 3,658 − 3,443 in columns. Start with the ones.",
+   "So 3,658 − 3,443 = 215. 215 tickets are for away fans."
+  ],
+  "why": "A part is missing. We take the part we know from the whole. Check: 3,443 + 215 = 3,658.",
+  "say": [
+   "A part is missing.",
+   "3,658 − 3,443 = 215.",
+   "215 tickets are for away fans."
+  ],
+  "answer": "215 tickets."
  }
 }

@@ -355,16 +355,15 @@
  "warm-1": {
   "goal": "We find: 2 fifths + 1 fifth.",
   "steps": [
-   "Shade 2 fifths on a bar of 5 equal parts.",
-   "Shade 1 fifth more.",
-   "The parts are the same size: add the numerators. 2 + 1 = 3.",
-   "So 2/5 + 1/5 = 3/5. The denominator stays 5."
+   "Shade 2 fifths and then 1 fifth more on a bar of 5 equal parts.",
+   "The parts are the same size. Add the numerators. The denominator stays 5.",
+   "So 2 + 1 = 3: 2 fifths + 1 fifth = 3 fifths."
   ],
-  "why": "The parts are the same size, so we count them and the denominator stays the same.",
+  "why": "The parts are all fifths. We count them, and the denominator stays 5.",
   "say": [
-   "2 fifths plus 1 fifth",
-   "Add the numerators",
-   "The denominator stays 5"
+   "Fifths stay fifths.",
+   "I add the numerators.",
+   "The denominator stays 5."
   ],
   "answer": "3 fifths (3/5)"
  },
@@ -373,8 +372,8 @@
   "steps": [
    "A full turn is 360°.",
    "A right angle is 1 of 4 equal parts of a full turn.",
-   "Share 360° into 4 equal parts: 360 ÷ 4 = 90.",
-   "So a right angle is 90°."
+   "Share 360° into 4 equal parts: 360 ÷ 4.",
+   "So 360 ÷ 4 = 90. A right angle is 90°."
   ],
   "why": "4 right angles make a full turn, so each one is a quarter of 360°.",
   "say": [

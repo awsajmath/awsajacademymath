@@ -247,15 +247,17 @@
  "warm-1": {
   "goal": "We find: 1 half + 1 half.",
   "steps": [
-   "Shade 1 half on a bar of 2 equal parts.",
-   "Shade 1 half more.",
-   "Count the shaded parts: 2 halves.",
-   "So 1 half + 1 half = 2 halves = 1 whole."
+   "Shade 1 half and then 1 half more on a bar of 2 equal parts.",
+   "The parts are the same size. Add the numerators. The denominator stays 2.",
+   "Look at the bar. Is it full?",
+   "So 1 + 1 = 2: 1 half + 1 half = 2 halves = 1."
   ],
-  "why": "2 halves fill the whole bar, so 2 halves make 1 whole.",
+  "why": "The parts are all halves. We count them, and the denominator stays 2. 2 halves make 1 whole.",
   "say": [
-   "1 half plus 1 half",
-   "2 halves make 1 whole"
+   "Halves stay halves.",
+   "I add the numerators.",
+   "The denominator stays 2.",
+   "2 halves make 1 whole."
   ],
   "answer": "1"
  },

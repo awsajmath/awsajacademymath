@@ -46,5 +46,22 @@
    "68 − 23 = 45."
   ],
   "answer": "68 − 23 = 45."
+ },
+ "pre-2": {
+  "goal": "We find: the number at the arrow.",
+  "steps": [
+   "Find 2 labeled marks: 0 and 5. There are 5 small steps between them.",
+   "5 steps make 5. Each step is 1.",
+   "Start at 0. Count on 3 steps of 1.",
+   "So 1, 2, 3. The arrow points to 3."
+  ],
+  "why": "The 5 equal steps share 5. We count on from the last label.",
+  "say": [
+   "Each step is 1.",
+   "I start at 0.",
+   "I count on 3 steps.",
+   "The arrow points to 3."
+  ],
+  "answer": "3"
  }
 }

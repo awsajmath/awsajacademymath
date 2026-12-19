@@ -47,35 +47,34 @@
   "answer": "20 ÷ 5 = 4."
  },
  "pre-1": {
-  "goal": "We find: 2 sixths + 1 sixth.",
+  "goal": "We find: 2/6 + 1/6.",
   "steps": [
-   "Shade 2 sixths on a bar of 6 equal parts.",
-   "Shade 1 sixth more.",
-   "The parts are the same size: add the numerators. 2 + 1 = 3.",
-   "So 2/6 + 1/6 = 3/6. The denominator stays 6."
+   "Shade 2 sixths and then 1 sixth more on a bar of 6 equal parts.",
+   "The parts are the same size. Add the numerators. The denominator stays 6.",
+   "So 2 + 1 = 3: 2/6 + 1/6 = 3/6."
   ],
-  "why": "The parts are the same size, so we count them and the denominator stays the same.",
+  "why": "The parts are all sixths. We count them, and the denominator stays 6.",
   "say": [
-   "2 sixths plus 1 sixth",
-   "Add the numerators",
-   "The denominator stays 6"
+   "Sixths stay sixths.",
+   "I add the numerators.",
+   "The denominator stays 6."
   ],
   "answer": "3/6"
  },
  "exit-0": {
   "goal": "We find: 1/4 + 1/8.",
   "steps": [
-   "Draw a bar for each fraction. Shade 1/4 and 1/8.",
-   "The parts are not the same size.",
-   "Fourths and eighths: split each fourth into 2. 1/4 = 2/8.",
-   "Add the numerators: 2 + 1 = 3. Keep 8.",
-   "So 1/4 + 1/8 = 3/8."
+   "Draw a bar for each fraction, all the same length. Shade 1/4 in orange and 1/8 in green.",
+   "The parts are not the same size. Split each fourth into 2.",
+   "1/4 = 2/8. Now both are eighths.",
+   "Add the numerators. The denominator stays 8.",
+   "So 2/8 + 1/8 = 3/8."
   ],
-  "why": "We can add only parts of the same size, so we change fourths to eighths first.",
+  "why": "We can only add parts of the same size. We change to one size first.",
   "say": [
-   "Make the parts the same",
-   "1/4 is 2/8",
-   "3 eighths in all"
+   "Make the parts the same size.",
+   "Split each fourth into 2.",
+   "Then add the numerators."
   ],
   "answer": "3/8",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
@@ -83,17 +82,17 @@
  "exit-1": {
   "goal": "We find: 2/3 + 2/9.",
   "steps": [
-   "Draw a bar for each fraction. Shade 2/3 and 2/9.",
-   "The parts are not the same size.",
-   "Thirds and ninths: split each third into 3. 2/3 = 6/9.",
-   "Add the numerators: 6 + 2 = 8. Keep 9.",
-   "So 2/3 + 2/9 = 8/9."
+   "Draw a bar for each fraction, all the same length. Shade 2/3 in orange and 2/9 in green.",
+   "The parts are not the same size. Split each third into 3.",
+   "2/3 = 6/9. Now both are ninths.",
+   "Add the numerators. The denominator stays 9.",
+   "So 6/9 + 2/9 = 8/9."
   ],
-  "why": "We can add only parts of the same size, so we change thirds to ninths first.",
+  "why": "We can only add parts of the same size. We change to one size first.",
   "say": [
-   "Make the parts the same",
-   "2/3 is 6/9",
-   "8 ninths in all"
+   "Make the parts the same size.",
+   "Split each third into 3.",
+   "Then add the numerators."
   ],
   "answer": "8/9",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
@@ -101,204 +100,204 @@
  "ido-0": {
   "goal": "We find: 1/3 + 1/6.",
   "steps": [
-   "Draw a bar for each fraction. Shade 1/3 and 1/6.",
-   "The parts are not the same size.",
-   "Thirds and sixths: split each third into 2. 1/3 = 2/6.",
-   "Add the numerators: 2 + 1 = 3. Keep 6.",
-   "So 1/3 + 1/6 = 3/6."
+   "Draw a bar for each fraction, all the same length. Shade 1/3 in orange and 1/6 in green.",
+   "The parts are not the same size. Split each third into 2.",
+   "1/3 = 2/6. Now both are sixths.",
+   "Add the numerators. The denominator stays 6.",
+   "So 2/6 + 1/6 = 3/6."
   ],
-  "why": "We can add only parts of the same size, so we change thirds to sixths first.",
+  "why": "We can only add parts of the same size. We change to one size first.",
   "say": [
-   "Make the parts the same",
-   "1/3 is 2/6",
-   "3 sixths in all"
+   "Make the parts the same size.",
+   "Split each third into 2.",
+   "Then add the numerators."
   ],
   "answer": "3/6"
  },
  "ido-1": {
   "goal": "We find: 3/4 + 1/12.",
   "steps": [
-   "Draw a bar for each fraction. Shade 3/4 and 1/12.",
-   "The parts are not the same size.",
-   "Fourths and twelfths: split each fourth into 3. 3/4 = 9/12.",
-   "Add the numerators: 9 + 1 = 10. Keep 12.",
-   "So 3/4 + 1/12 = 10/12."
+   "Draw a bar for each fraction, all the same length. Shade 3/4 in orange and 1/12 in green.",
+   "The parts are not the same size. Split each fourth into 3.",
+   "3/4 = 9/12. Now both are twelfths.",
+   "Add the numerators. The denominator stays 12.",
+   "So 9/12 + 1/12 = 10/12."
   ],
-  "why": "We can add only parts of the same size, so we change fourths to twelfths first.",
+  "why": "We can only add parts of the same size. We change to one size first.",
   "say": [
-   "Make the parts the same",
-   "3/4 is 9/12",
-   "10 twelfths in all"
+   "Make the parts the same size.",
+   "Split each fourth into 3.",
+   "Then add the numerators."
   ],
   "answer": "10/12"
  },
  "ido-2": {
   "goal": "We find: 7/20 + 2/5.",
   "steps": [
-   "Draw a bar for each fraction. Shade 7/20 and 2/5.",
-   "The parts are not the same size.",
-   "Fifths and twentieths: split each fifth into 4. 2/5 = 8/20.",
-   "Add the numerators: 7 + 8 = 15. Keep 20.",
-   "So 7/20 + 2/5 = 15/20."
+   "Draw a bar for each fraction, all the same length. Shade 7/20 in orange and 2/5 in green.",
+   "The parts are not the same size. Split each fifth into 4.",
+   "2/5 = 8/20. Now both are twentieths.",
+   "Add the numerators. The denominator stays 20.",
+   "So 7/20 + 8/20 = 15/20."
   ],
-  "why": "We can add only parts of the same size, so we change fifths to twentieths first.",
+  "why": "We can only add parts of the same size. We change to one size first.",
   "say": [
-   "Make the parts the same",
-   "2/5 is 8/20",
-   "15 twentieths in all"
+   "Make the parts the same size.",
+   "Split each fifth into 4.",
+   "Then add the numerators."
   ],
   "answer": "15/20"
  },
  "wedo-0": {
   "goal": "We find: 1/4 + 3/8.",
   "steps": [
-   "Draw a bar for each fraction. Shade 1/4 and 3/8.",
-   "The parts are not the same size.",
-   "Fourths and eighths: split each fourth into 2. 1/4 = 2/8.",
-   "Add the numerators: 2 + 3 = 5. Keep 8.",
-   "So 1/4 + 3/8 = 5/8."
+   "Draw a bar for each fraction, all the same length. Shade 1/4 in orange and 3/8 in green.",
+   "The parts are not the same size. Split each fourth into 2.",
+   "1/4 = 2/8. Now both are eighths.",
+   "Add the numerators. The denominator stays 8.",
+   "So 2/8 + 3/8 = 5/8."
   ],
-  "why": "We can add only parts of the same size, so we change fourths to eighths first.",
+  "why": "We can only add parts of the same size. We change to one size first.",
   "say": [
-   "Make the parts the same",
-   "1/4 is 2/8",
-   "5 eighths in all"
+   "Make the parts the same size.",
+   "Split each fourth into 2.",
+   "Then add the numerators."
   ],
   "answer": "5/8"
  },
  "wedo-1": {
   "goal": "We find: 2/5 + 3/10.",
   "steps": [
-   "Draw a bar for each fraction. Shade 2/5 and 3/10.",
-   "The parts are not the same size.",
-   "Fifths and tenths: split each fifth into 2. 2/5 = 4/10.",
-   "Add the numerators: 4 + 3 = 7. Keep 10.",
-   "So 2/5 + 3/10 = 7/10."
+   "Draw a bar for each fraction, all the same length. Shade 2/5 in orange and 3/10 in green.",
+   "The parts are not the same size. Split each fifth into 2.",
+   "2/5 = 4/10. Now both are tenths.",
+   "Add the numerators. The denominator stays 10.",
+   "So 4/10 + 3/10 = 7/10."
   ],
-  "why": "We can add only parts of the same size, so we change fifths to tenths first.",
+  "why": "We can only add parts of the same size. We change to one size first.",
   "say": [
-   "Make the parts the same",
-   "2/5 is 4/10",
-   "7 tenths in all"
+   "Make the parts the same size.",
+   "Split each fifth into 2.",
+   "Then add the numerators."
   ],
   "answer": "7/10"
  },
  "wedo-2": {
   "goal": "We find: 1/3 + 1/9.",
   "steps": [
-   "Draw a bar for each fraction. Shade 1/3 and 1/9.",
-   "The parts are not the same size.",
-   "Thirds and ninths: split each third into 3. 1/3 = 3/9.",
-   "Add the numerators: 3 + 1 = 4. Keep 9.",
-   "So 1/3 + 1/9 = 4/9."
+   "Draw a bar for each fraction, all the same length. Shade 1/3 in orange and 1/9 in green.",
+   "The parts are not the same size. Split each third into 3.",
+   "1/3 = 3/9. Now both are ninths.",
+   "Add the numerators. The denominator stays 9.",
+   "So 3/9 + 1/9 = 4/9."
   ],
-  "why": "We can add only parts of the same size, so we change thirds to ninths first.",
+  "why": "We can only add parts of the same size. We change to one size first.",
   "say": [
-   "Make the parts the same",
-   "1/3 is 3/9",
-   "4 ninths in all"
+   "Make the parts the same size.",
+   "Split each third into 3.",
+   "Then add the numerators."
   ],
   "answer": "4/9"
  },
  "youdo-0": {
   "goal": "We find: 1/2 + 1/4.",
   "steps": [
-   "Draw a bar for each fraction. Shade 1/2 and 1/4.",
-   "The parts are not the same size.",
-   "Halves and fourths: split each half into 2. 1/2 = 2/4.",
-   "Add the numerators: 2 + 1 = 3. Keep 4.",
-   "So 1/2 + 1/4 = 3/4."
+   "Draw a bar for each fraction, all the same length. Shade 1/2 in orange and 1/4 in green.",
+   "The parts are not the same size. Split each half into 2.",
+   "1/2 = 2/4. Now both are fourths.",
+   "Add the numerators. The denominator stays 4.",
+   "So 2/4 + 1/4 = 3/4."
   ],
-  "why": "We can add only parts of the same size, so we change halves to fourths first.",
+  "why": "We can only add parts of the same size. We change to one size first.",
   "say": [
-   "Make the parts the same",
-   "1/2 is 2/4",
-   "3 fourths in all"
+   "Make the parts the same size.",
+   "Split each half into 2.",
+   "Then add the numerators."
   ],
   "answer": "3/4"
  },
  "youdo-1": {
   "goal": "We find: 1/5 + 2/10.",
   "steps": [
-   "Draw a bar for each fraction. Shade 1/5 and 2/10.",
-   "The parts are not the same size.",
-   "Fifths and tenths: split each fifth into 2. 1/5 = 2/10.",
-   "Add the numerators: 2 + 2 = 4. Keep 10.",
-   "So 1/5 + 2/10 = 4/10."
+   "Draw a bar for each fraction, all the same length. Shade 1/5 in orange and 2/10 in green.",
+   "The parts are not the same size. Split each fifth into 2.",
+   "1/5 = 2/10. Now both are tenths.",
+   "Add the numerators. The denominator stays 10.",
+   "So 2/10 + 2/10 = 4/10."
   ],
-  "why": "We can add only parts of the same size, so we change fifths to tenths first.",
+  "why": "We can only add parts of the same size. We change to one size first.",
   "say": [
-   "Make the parts the same",
-   "1/5 is 2/10",
-   "4 tenths in all"
+   "Make the parts the same size.",
+   "Split each fifth into 2.",
+   "Then add the numerators."
   ],
   "answer": "4/10"
  },
  "youdo-2": {
   "goal": "We find: 2/3 + 1/6.",
   "steps": [
-   "Draw a bar for each fraction. Shade 2/3 and 1/6.",
-   "The parts are not the same size.",
-   "Thirds and sixths: split each third into 2. 2/3 = 4/6.",
-   "Add the numerators: 4 + 1 = 5. Keep 6.",
-   "So 2/3 + 1/6 = 5/6."
+   "Draw a bar for each fraction, all the same length. Shade 2/3 in orange and 1/6 in green.",
+   "The parts are not the same size. Split each third into 2.",
+   "2/3 = 4/6. Now both are sixths.",
+   "Add the numerators. The denominator stays 6.",
+   "So 4/6 + 1/6 = 5/6."
   ],
-  "why": "We can add only parts of the same size, so we change thirds to sixths first.",
+  "why": "We can only add parts of the same size. We change to one size first.",
   "say": [
-   "Make the parts the same",
-   "2/3 is 4/6",
-   "5 sixths in all"
+   "Make the parts the same size.",
+   "Split each third into 2.",
+   "Then add the numerators."
   ],
   "answer": "5/6"
  },
  "youdo-3": {
   "goal": "We find: 3/8 + 1/4.",
   "steps": [
-   "Draw a bar for each fraction. Shade 3/8 and 1/4.",
-   "The parts are not the same size.",
-   "Fourths and eighths: split each fourth into 2. 1/4 = 2/8.",
-   "Add the numerators: 3 + 2 = 5. Keep 8.",
-   "So 3/8 + 1/4 = 5/8."
+   "Draw a bar for each fraction, all the same length. Shade 3/8 in orange and 1/4 in green.",
+   "The parts are not the same size. Split each fourth into 2.",
+   "1/4 = 2/8. Now both are eighths.",
+   "Add the numerators. The denominator stays 8.",
+   "So 3/8 + 2/8 = 5/8."
   ],
-  "why": "We can add only parts of the same size, so we change fourths to eighths first.",
+  "why": "We can only add parts of the same size. We change to one size first.",
   "say": [
-   "Make the parts the same",
-   "1/4 is 2/8",
-   "5 eighths in all"
+   "Make the parts the same size.",
+   "Split each fourth into 2.",
+   "Then add the numerators."
   ],
   "answer": "5/8"
  },
  "youdo-4": {
   "goal": "We find: 1/6 + 1/2.",
   "steps": [
-   "Draw a bar for each fraction. Shade 1/6 and 1/2.",
-   "The parts are not the same size.",
-   "Halves and sixths: split each half into 3. 1/2 = 3/6.",
-   "Add the numerators: 1 + 3 = 4. Keep 6.",
-   "So 1/6 + 1/2 = 4/6."
+   "Draw a bar for each fraction, all the same length. Shade 1/6 in orange and 1/2 in green.",
+   "The parts are not the same size. Split each half into 3.",
+   "1/2 = 3/6. Now both are sixths.",
+   "Add the numerators. The denominator stays 6.",
+   "So 1/6 + 3/6 = 4/6."
   ],
-  "why": "We can add only parts of the same size, so we change halves to sixths first.",
+  "why": "We can only add parts of the same size. We change to one size first.",
   "say": [
-   "Make the parts the same",
-   "1/2 is 3/6",
-   "4 sixths in all"
+   "Make the parts the same size.",
+   "Split each half into 3.",
+   "Then add the numerators."
   ],
   "answer": "4/6"
  },
  "youdo-5": {
   "goal": "We find: the total, 1/4 liter + 5/8 liter.",
   "steps": [
-   "Draw a bar for each fraction. Shade 1/4 and 5/8.",
-   "The parts are not the same size.",
-   "Fourths and eighths: split each fourth into 2. 1/4 = 2/8.",
-   "Add the numerators: 2 + 5 = 7. Keep 8.",
-   "So 1/4 + 5/8 = 7/8 liter."
+   "Draw a bar for each fraction, all the same length. Shade 1/4 in orange and 5/8 in green.",
+   "The parts are not the same size. Split each fourth into 2.",
+   "1/4 = 2/8. Now both are eighths.",
+   "Add the numerators. The denominator stays 8.",
+   "So 2/8 + 5/8 = 7/8. The total is 7/8 liter."
   ],
-  "why": "We can add only parts of the same size, so we change fourths to eighths first.",
+  "why": "We can only add parts of the same size. We change to one size first.",
   "say": [
-   "Make the parts the same",
-   "1/4 is 2/8",
-   "7 eighths in all"
+   "Make the parts the same size.",
+   "Split each fourth into 2.",
+   "Then add the numerators."
   ],
   "answer": "7/8 liter"
  },

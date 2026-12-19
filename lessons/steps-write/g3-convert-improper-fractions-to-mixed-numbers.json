@@ -31,5 +31,20 @@
    "503 − 278 = 225."
   ],
   "answer": "503 − 278 = 225."
+ },
+ "warm-0": {
+  "goal": "We find: QR 10 + QR 5 + QR 5 = ?",
+  "steps": [
+   "Start at QR 10, the biggest amount.",
+   "Count on QR 5: QR 15.",
+   "So QR 15 + QR 5 = QR 20."
+  ],
+  "why": "We start with the biggest note, then count on the rest.",
+  "say": [
+   "Start with QR 10.",
+   "Count on 5, then 5.",
+   "QR 20."
+  ],
+  "answer": "QR 20"
  }
 }

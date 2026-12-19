@@ -47,34 +47,103 @@
  "warm-2": {
   "goal": "We find: how many stickers Ali has now.",
   "steps": [
-   "Draw a bar. The parts are 14 and 5. The whole is ?.",
-   "Start at 14. Count on 5: 15, 16, 17, 18, 19.",
-   "Add the parts: 14 + 5 = 19.",
-   "So Ali has 19 stickers now."
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 14 and 5.",
+   "Draw a Put together bar. The parts are 14 and 5. The whole is the ? box.",
+   "Add the parts: 14 + 5.",
+   "So 14 + 5 = 19. Ali has 19 stickers now."
   ],
-  "why": "The parts put together make the whole, so we add.",
+  "why": "The whole is missing. We add the parts. Check: 19 − 5 = 14.",
   "say": [
-   "The parts are 14 and 5.",
-   "The whole is missing. Add.",
-   "14 + 5 = 19."
+   "The whole is missing.",
+   "14 + 5 = 19.",
+   "Ali has 19 stickers now."
   ],
   "answer": "14 + 5 = 19 stickers."
  },
  "ido-0": {
   "goal": "We find: how many faces a rectangular prism has.",
   "steps": [
-   "The faces are its flat sides. Dashed lines show the back.",
+   "A face is a flat surface. Count the faces at the back too.",
    "Count the top and the bottom: 2.",
    "Count the faces around the sides: 4.",
-   "2 + 4 = 6.",
-   "So a rectangular prism has 6 faces."
+   "Add the 2 numbers.",
+   "So 2 + 4 = 6. A rectangular prism has 6 faces."
   ],
-  "why": "We count each face once, hidden ones too, so none is missed.",
+  "why": "Counting in parts, hidden faces too, counts each face once.",
   "say": [
-   "I touch each face once.",
-   "I turn the shape.",
-   "It has 6 faces."
+   "Top and bottom, then around.",
+   "2 + 4 = 6.",
+   "A rectangular prism has 6 faces."
   ],
   "answer": "A rectangular prism has 6 faces."
+ },
+ "ido-1": {
+  "goal": "We find: how many faces a pyramid has.",
+  "steps": [
+   "A face is a flat surface. Count the face on the bottom too.",
+   "Count the square face on the bottom: 1.",
+   "Count the triangle faces around the sides: 4.",
+   "Add the 2 numbers.",
+   "So 1 + 4 = 5. The pyramid has 5 faces: 1 square and 4 triangles."
+  ],
+  "why": "Counting in parts, hidden faces too, counts each face once.",
+  "say": [
+   "1 square and 4 triangles.",
+   "1 + 4 = 5.",
+   "The pyramid has 5 faces."
+  ],
+  "answer": "A square-based pyramid has 5 faces: 1 square and 4 triangles."
+ },
+ "youdo-0": {
+  "goal": "We find: how many faces the cube has.",
+  "steps": [
+   "A face is a flat surface. Count the faces at the back too.",
+   "Count the top and the bottom: 2.",
+   "Count the faces around the sides: 4.",
+   "Add the 2 numbers.",
+   "So 2 + 4 = 6. A cube has 6 faces."
+  ],
+  "why": "Counting in parts, hidden faces too, counts each face once.",
+  "say": [
+   "Top and bottom, then around.",
+   "2 + 4 = 6.",
+   "A cube has 6 faces."
+  ],
+  "answer": "A cube has 6 faces."
+ },
+ "youdo-1": {
+  "goal": "We find: how many faces the rectangular prism has.",
+  "steps": [
+   "A face is a flat surface. Count the faces at the back too.",
+   "Count the top and the bottom: 2.",
+   "Count the faces around the sides: 4.",
+   "Add the 2 numbers.",
+   "So 2 + 4 = 6. A rectangular prism has 6 faces."
+  ],
+  "why": "Counting in parts, hidden faces too, counts each face once.",
+  "say": [
+   "Top and bottom, then around.",
+   "2 + 4 = 6.",
+   "A rectangular prism has 6 faces."
+  ],
+  "answer": "A rectangular prism has 6 faces."
+ },
+ "youdo-2": {
+  "goal": "We find: how many faces the triangular pyramid has.",
+  "steps": [
+   "A face is a flat surface. Count the faces at the back too.",
+   "Count the face on the bottom: 1.",
+   "Count the faces that go up to the top: 3.",
+   "Add the 2 numbers.",
+   "So 1 + 3 = 4. A triangular pyramid has 4 faces."
+  ],
+  "why": "Counting in parts, hidden faces too, counts each face once.",
+  "say": [
+   "The bottom, then up.",
+   "1 + 3 = 4.",
+   "A triangular pyramid has 4 faces."
+  ],
+  "answer": "A triangular pyramid has 4 faces."
  }
 }

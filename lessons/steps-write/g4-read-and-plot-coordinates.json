@@ -33,11 +33,11 @@
  "exit-0": {
   "goal": "We find: the coordinates of A.",
   "steps": [
-   "Start at 0. Go along the x-axis until you are right under A: 6.",
+   "Start at 0. Go across the x-axis until you are right under A: 6.",
    "Then go up to A. Count the squares: 3.",
-   "So A is (6, 3): along first, then up."
+   "So A is (6, 3): across first, then up."
   ],
-  "why": "Along first, then up, so every point has its own pair.",
+  "why": "Across first, then up, so every point has its own pair.",
   "say": [
    "Across first, then up.",
    "6 across, 3 up.",
@@ -49,7 +49,7 @@
  "exit-1": {
   "goal": "We find: where to plot B (0, 7).",
   "steps": [
-   "B (0, 7): the x-coordinate is 0, so stay on the y-axis.",
+   "B (0, 7): the x-coordinate is 0. Stay on the y-axis.",
    "Go 7 up the y-axis.",
    "So mark B with a cross on the y-axis at 7."
   ],
@@ -64,13 +64,13 @@
  "ido-2": {
   "goal": "We find: where to plot the 5 points.",
   "steps": [
-   "(2, 4): start at 0. Go 2 right, then 4 up. Not up first.",
-   "(4, 2): 4 right, then 2 up. (5, 7): 5 right, then 7 up.",
-   "(0, 6): 0 across, so stay on the y-axis. Go 6 up.",
-   "(9, 0): go 9 right. 0 up, so it is on the x-axis.",
+   "(2, 4): start at 0. Go 2 across, then 4 up.",
+   "(4, 2): 4 across, then 2 up. (5, 7): 5 across, then 7 up.",
+   "(0, 6): 0 across. Stay on the y-axis. Go 6 up.",
+   "(9, 0): go 9 across. 0 up. It is on the x-axis.",
    "So mark each point with a cross: (0, 6) on the y-axis, (9, 0) on the x-axis."
   ],
-  "why": "Along first, then up, so each pair gives one point; a 0 puts it on an axis.",
+  "why": "Across first, then up, so each pair gives one point; a 0 puts it on an axis.",
   "say": [
    "Across first, then up.",
    "0 across: on the y-axis.",
@@ -81,13 +81,13 @@
  "youdo-0": {
   "goal": "We find: the coordinates of A, B and C.",
   "steps": [
-   "Start at 0 each time. Go along the x-axis, then up.",
-   "A: go along to 1, then up to 7. A is (1, 7).",
-   "B: go along to 6, then up to 9. B is (6, 9).",
-   "C: go along to 8, then up to 2. C is (8, 2).",
+   "Start at 0 each time. Go across the x-axis, then up.",
+   "A: go across to 1, then up to 7.",
+   "B: go across to 6, then up to 9.",
+   "C: go across to 8, then up to 2.",
    "So A is (1, 7), B is (6, 9) and C is (8, 2)."
   ],
-  "why": "Along first, then up, so every point has its own pair.",
+  "why": "Across first, then up, so every point has its own pair.",
   "say": [
    "Across first, then up.",
    "A (1, 7), B (6, 9),",
@@ -99,12 +99,12 @@
  "youdo-1": {
   "goal": "We find: where to plot D, E and F.",
   "steps": [
-   "D (3, 8): start at 0. Go 3 right, then 8 up. Not up first.",
-   "E (6, 2): go 6 right, then 2 up.",
-   "F (0, 4): 0 across, so stay on the y-axis. Go 4 up.",
+   "D (3, 8): start at 0. Go 3 across, then 8 up.",
+   "E (6, 2): go 6 across, then 2 up.",
+   "F (0, 4): 0 across. Stay on the y-axis. Go 4 up.",
    "So mark each point with a cross and write its letter. F is on the y-axis."
   ],
-  "why": "Along first, then up; a 0 means we do not move that way.",
+  "why": "Across first, then up; a 0 means we do not move that way.",
   "say": [
    "Across first, then up.",
    "0 across: on the y-axis.",
@@ -114,19 +114,33 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "warm-2": {
-  "goal": "We find: the total of QR 25 and QR 50.",
+  "goal": "We find: QR 25 + QR 50 = ?",
   "steps": [
-   "Draw a bar model. The parts are QR 25 and QR 50.",
-   "The whole is the total.",
-   "Ones: 5. Tens: 20 + 50 = 70.",
-   "So the total is QR 75."
+   "Add the tens: QR 20 + QR 50 = QR 70.",
+   "Add the ones: QR 5.",
+   "So QR 70 + QR 5 = QR 75."
   ],
-  "why": "The parts together make the whole, so we add them.",
+  "why": "We add the tens, then the ones.",
   "say": [
-   "Add the ones.",
-   "Add the tens.",
-   "It is QR 75."
+   "2 tens and 5 tens.",
+   "Then 5 more.",
+   "QR 75."
   ],
   "answer": "QR 75"
+ },
+ "ido-0": {
+  "goal": "We find: the coordinates of A.",
+  "steps": [
+   "Start at 0. Go across the x-axis until you are right under A: 2.",
+   "Then go up to A. Count the squares: 4.",
+   "So A is (2, 4)."
+  ],
+  "why": "Across first, then up: the first number is how far across, the second how far up.",
+  "say": [
+   "Across first, then up.",
+   "2 across, 4 up."
+  ],
+  "answer": "(2, 4)",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  }
 }

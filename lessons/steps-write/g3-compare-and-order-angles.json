@@ -31,17 +31,16 @@
   "answer": "8 × 6 = 48."
  },
  "warm-1": {
-  "goal": "We find: QR 3 + QR 2 and 50 dh.",
+  "goal": "We find: QR 3 + QR 2 and 50 dh = ?",
   "steps": [
-   "Write the amounts in a chart: riyals and dirhams.",
-   "Add the dirhams: 0 + 50 = 50.",
-   "Add the riyals: 3 + 2 = 5.",
+   "Add the riyals: QR 3 + QR 2 = QR 5.",
+   "The dirhams: only 50 dh. Keep them.",
    "So the total is QR 5 and 50 dh."
   ],
-  "why": "We add riyals with riyals and dirhams with dirhams.",
+  "why": "Riyals add to riyals. The dirhams stay as they are.",
   "say": [
-   "Riyals with riyals.",
-   "Dirhams with dirhams.",
+   "Add the riyals.",
+   "Keep the 50 dh.",
    "QR 5 and 50 dh."
   ],
   "answer": "QR 5 and 50 dh"

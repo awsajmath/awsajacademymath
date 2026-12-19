@@ -65,17 +65,17 @@
    "Each inch has 2 equal parts. Each small step is 1/2 inch.",
    "The pencil starts at 0.",
    "The last whole inch before the end is 5.",
-   "Count the small steps after 5: 1 step is 1/2 inch.",
-   "So the pencil is 5 1/2 inches long."
+   "Count the small steps after 5, 1/2 inch each.",
+   "So 5 inches and 1 small step. The pencil is 5 1/2 inches long."
   ],
-  "why": "We count the whole inches first, then the 1/2 inch steps after the last whole inch.",
+  "why": "We count the whole inches first, then the small steps after the last whole inch.",
   "say": [
-   "Whole inches first,",
-   "then the 1/2 steps.",
+   "Count the whole inches first.",
+   "Then count the small steps.",
    "It is 5 1/2 inches."
   ],
   "answer": "The pencil is 5 1/2 inches long.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide. The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
  },
  "exit-1": {
   "goal": "We find: the length of the crayon to the nearest quarter inch.",
@@ -83,17 +83,17 @@
    "Each inch has 4 equal parts. Each small step is 1/4 inch.",
    "The crayon starts at 0.",
    "The last whole inch before the end is 1.",
-   "Count the small steps after 1: 1, 2, 3. That is 3/4 inch.",
-   "So the crayon is 1 3/4 inches long."
+   "Count the small steps after 1, 1/4 inch each.",
+   "So 1 inch and 3 small steps. That is 3/4 inch. The crayon is 1 3/4 inches long."
   ],
-  "why": "We count the whole inches first, then the 1/4 inch steps after the last whole inch.",
+  "why": "We count the whole inches first, then the small steps after the last whole inch.",
   "say": [
-   "Whole inches first,",
-   "then the 1/4 steps.",
+   "Count the whole inches first.",
+   "Then count the small steps.",
    "It is 1 3/4 inches."
   ],
   "answer": "The crayon is 1 3/4 inches long.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide. The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
  },
  "ido-0": {
   "goal": "We find: the length of the pencil to the nearest half inch.",
@@ -101,13 +101,13 @@
    "Each inch has 2 equal parts. Each small step is 1/2 inch.",
    "The pencil starts at 0.",
    "The last whole inch before the end is 3.",
-   "Count the small steps after 3: 1 step is 1/2 inch.",
-   "So the pencil is 3 1/2 inches long."
+   "Count the small steps after 3, 1/2 inch each.",
+   "So 3 inches and 1 small step. The pencil is 3 1/2 inches long."
   ],
-  "why": "We count the whole inches first, then the 1/2 inch steps after the last whole inch.",
+  "why": "We count the whole inches first, then the small steps after the last whole inch.",
   "say": [
-   "Whole inches first,",
-   "then the 1/2 steps.",
+   "Count the whole inches first.",
+   "Then count the small steps.",
    "It is 3 1/2 inches."
   ],
   "answer": "The pencil is 3 1/2 inches long.",
@@ -119,13 +119,13 @@
    "Each inch has 4 equal parts. Each small step is 1/4 inch.",
    "The pencil starts at 0.",
    "The last whole inch before the end is 2.",
-   "Count the small steps after 2: 1. That is 1/4 inch.",
-   "So the pencil is 2 1/4 inches long."
+   "Count the small steps after 2, 1/4 inch each.",
+   "So 2 inches and 1 small step. That is 1/4 inch. The pencil is 2 1/4 inches long."
   ],
-  "why": "We count the whole inches first, then the 1/4 inch steps after the last whole inch.",
+  "why": "We count the whole inches first, then the small steps after the last whole inch.",
   "say": [
-   "Whole inches first,",
-   "then the 1/4 steps.",
+   "Count the whole inches first.",
+   "Then count the small steps.",
    "It is 2 1/4 inches."
   ],
   "answer": "The pencil is 2 1/4 inches long.",
@@ -137,13 +137,13 @@
    "Each inch has 4 equal parts. Each small step is 1/4 inch.",
    "The crayon starts at 0.",
    "The last whole inch before the end is 4.",
-   "Count the small steps after 4: 1, 2, 3. That is 3/4 inch.",
-   "So the crayon is 4 3/4 inches long."
+   "Count the small steps after 4, 1/4 inch each.",
+   "So 4 inches and 3 small steps. That is 3/4 inch. The crayon is 4 3/4 inches long."
   ],
-  "why": "We count the whole inches first, then the 1/4 inch steps after the last whole inch.",
+  "why": "We count the whole inches first, then the small steps after the last whole inch.",
   "say": [
-   "Whole inches first,",
-   "then the 1/4 steps.",
+   "Count the whole inches first.",
+   "Then count the small steps.",
    "It is 4 3/4 inches."
   ],
   "answer": "The crayon is 4 3/4 inches long.",
@@ -155,13 +155,13 @@
    "Each inch has 2 equal parts. Each small step is 1/2 inch.",
    "The pencil starts at 0.",
    "The last whole inch before the end is 1.",
-   "Count the small steps after 1: 1 step is 1/2 inch.",
-   "So the pencil is 1 1/2 inches long."
+   "Count the small steps after 1, 1/2 inch each.",
+   "So 1 inch and 1 small step. The pencil is 1 1/2 inches long."
   ],
-  "why": "We count the whole inches first, then the 1/2 inch steps after the last whole inch.",
+  "why": "We count the whole inches first, then the small steps after the last whole inch.",
   "say": [
-   "Whole inches first,",
-   "then the 1/2 steps.",
+   "Count the whole inches first.",
+   "Then count the small steps.",
    "It is 1 1/2 inches."
   ],
   "answer": "The pencil is 1 1/2 inches long.",
@@ -173,13 +173,13 @@
    "Each inch has 4 equal parts. Each small step is 1/4 inch.",
    "The pencil starts at 0.",
    "The last whole inch before the end is 3.",
-   "Count the small steps after 3: 1. That is 1/4 inch.",
-   "So the pencil is 3 1/4 inches long."
+   "Count the small steps after 3, 1/4 inch each.",
+   "So 3 inches and 1 small step. That is 1/4 inch. The pencil is 3 1/4 inches long."
   ],
-  "why": "We count the whole inches first, then the 1/4 inch steps after the last whole inch.",
+  "why": "We count the whole inches first, then the small steps after the last whole inch.",
   "say": [
-   "Whole inches first,",
-   "then the 1/4 steps.",
+   "Count the whole inches first.",
+   "Then count the small steps.",
    "It is 3 1/4 inches."
   ],
   "answer": "The pencil is 3 1/4 inches long.",
@@ -191,13 +191,13 @@
    "Each inch has 2 equal parts. Each small step is 1/2 inch.",
    "The pencil starts at 0.",
    "The last whole inch before the end is 4.",
-   "Count the small steps after 4: 1 step is 1/2 inch.",
-   "So the pencil is 4 1/2 inches long."
+   "Count the small steps after 4, 1/2 inch each.",
+   "So 4 inches and 1 small step. The pencil is 4 1/2 inches long."
   ],
-  "why": "We count the whole inches first, then the 1/2 inch steps after the last whole inch.",
+  "why": "We count the whole inches first, then the small steps after the last whole inch.",
   "say": [
-   "Whole inches first,",
-   "then the 1/2 steps.",
+   "Count the whole inches first.",
+   "Then count the small steps.",
    "It is 4 1/2 inches."
   ],
   "answer": "The pencil is 4 1/2 inches long.",
@@ -209,13 +209,14 @@
    "Each inch has 4 equal parts. Each small step is 1/4 inch.",
    "The pencil starts at 0.",
    "The last whole inch before the end is 2.",
-   "Count the small steps after 2: 2 steps, 2/4 inch. 2/4 = 1/2.",
-   "So the pencil is 2 1/2 inches long."
+   "Count the small steps after 2, 1/4 inch each.",
+   "2 quarter steps are the same as 1 half inch.",
+   "So 2 inches and 2 small steps. That is 1/2 inch. The pencil is 2 1/2 inches long."
   ],
-  "why": "We count the whole inches first, then the 1/4 inch steps after the last whole inch.",
+  "why": "We count the whole inches first, then the small steps after the last whole inch.",
   "say": [
-   "Whole inches first,",
-   "then the 1/4 steps.",
+   "Count the whole inches first.",
+   "Then count the small steps.",
    "It is 2 1/2 inches."
   ],
   "answer": "The pencil is 2 1/2 inches long (2 2/4 inches).",
@@ -227,13 +228,13 @@
    "Each inch has 4 equal parts. Each small step is 1/4 inch.",
    "The crayon starts at 0.",
    "The last whole inch before the end is 3.",
-   "Count the small steps after 3: 1, 2, 3. That is 3/4 inch.",
-   "So the crayon is 3 3/4 inches long."
+   "Count the small steps after 3, 1/4 inch each.",
+   "So 3 inches and 3 small steps. That is 3/4 inch. The crayon is 3 3/4 inches long."
   ],
-  "why": "We count the whole inches first, then the 1/4 inch steps after the last whole inch.",
+  "why": "We count the whole inches first, then the small steps after the last whole inch.",
   "say": [
-   "Whole inches first,",
-   "then the 1/4 steps.",
+   "Count the whole inches first.",
+   "Then count the small steps.",
    "It is 3 3/4 inches."
   ],
   "answer": "The crayon is 3 3/4 inches long.",
@@ -245,13 +246,13 @@
    "Each inch has 4 equal parts. Each small step is 1/4 inch.",
    "The pencil starts at 0.",
    "The last whole inch before the end is 5.",
-   "Count the small steps after 5: 1. That is 1/4 inch.",
-   "So the pencil is 5 1/4 inches long."
+   "Count the small steps after 5, 1/4 inch each.",
+   "So 5 inches and 1 small step. That is 1/4 inch. The pencil is 5 1/4 inches long."
   ],
-  "why": "We count the whole inches first, then the 1/4 inch steps after the last whole inch.",
+  "why": "We count the whole inches first, then the small steps after the last whole inch.",
   "say": [
-   "Whole inches first,",
-   "then the 1/4 steps.",
+   "Count the whole inches first.",
+   "Then count the small steps.",
    "It is 5 1/4 inches."
   ],
   "answer": "The pencil is 5 1/4 inches long.",
@@ -262,19 +263,34 @@
   "steps": [
    "Each inch has 4 equal parts. Each small step is 1/4 inch.",
    "The crayon does not start at 0. It starts at 1.",
-   "Jump 1 inch at a time from 1 to 3: 2 inches.",
-   "Count the small steps after 3: 2 steps, 2/4 inch. 2/4 = 1/2.",
-   "The end is at 3 1/2.",
-   "So the crayon is 2 1/2 inches long."
+   "Jump 1 inch at a time from 1 to 3. Count the jumps.",
+   "Count the small steps after 3, 1/4 inch each.",
+   "2 quarter steps are the same as 1 half inch.",
+   "So 2 inches and 2 small steps. That is 1/2 inch. The crayon is 2 1/2 inches long."
   ],
-  "why": "The length is the distance between the two ends, so we count from 1, not from 0.",
+  "why": "We count the jumps from the start, not from 0. Then we count the small steps.",
   "say": [
-   "It starts at 1.",
-   "2 whole inches to 3.",
-   "Then 1/2 inch more.",
+   "Start at 1, not 0.",
+   "Count the jumps, then the small steps.",
    "It is 2 1/2 inches."
   ],
   "answer": "It starts at 1 and ends at 3 1/2. The crayon is 2 1/2 inches long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "pre-2": {
+  "goal": "We find: how long the pencil is.",
+  "steps": [
+   "The pencil starts at 0.",
+   "Jump 1 inch at a time to the other end. Count the jumps.",
+   "So there are 3 jumps. The pencil is 3 inches long."
+  ],
+  "why": "Each jump is 1 inch. The number of jumps from 0 is the length.",
+  "say": [
+   "Start at 0.",
+   "Jump 1 inch at a time.",
+   "It is 3 inches long."
+  ],
+  "answer": "The pencil is 3 inches long.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  }
 }

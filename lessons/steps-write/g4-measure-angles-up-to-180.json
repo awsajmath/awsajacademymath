@@ -34,8 +34,8 @@
   "steps": [
    "A full turn is 360°.",
    "A right angle is 1 of 4 equal parts of a full turn.",
-   "Share 360° into 4 equal parts: 360 ÷ 4 = 90.",
-   "So a right angle is 90°."
+   "Share 360° into 4 equal parts: 360 ÷ 4.",
+   "So 360 ÷ 4 = 90. A right angle is 90°."
   ],
   "why": "4 right angles make a full turn, so each one is a quarter of 360°.",
   "say": [
@@ -280,5 +280,20 @@
    "The angle is 120°."
   ],
   "answer": "The angle is 120°."
+ },
+ "youdo-2": {
+  "goal": "We decide: the name of the angle.",
+  "steps": [
+   "Put a paper corner on the angle, one side on a line.",
+   "The other line opens past the paper corner. The angle is bigger.",
+   "So the angle is obtuse. Circle obtuse."
+  ],
+  "why": "An obtuse angle is bigger than a right angle and smaller than a straight line.",
+  "say": [
+   "Check with a paper corner.",
+   "It is bigger than a right angle.",
+   "It is obtuse."
+  ],
+  "answer": "The angle is obtuse."
  }
 }

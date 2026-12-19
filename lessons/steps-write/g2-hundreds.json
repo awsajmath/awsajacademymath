@@ -317,16 +317,16 @@
  "warm-3": {
   "goal": "We find: how many stickers Noor has left.",
   "steps": [
-   "Draw a bar model. The whole is 26.",
-   "9 go away. The part that is left is the ? box.",
-   "Take away 6, then 3: 26 − 6 = 20, 20 − 3 = 17.",
-   "So Noor has 17 stickers left."
+   "Read the story two times. Circle 26 and 9.",
+   "Draw a Take away bar. The whole is 26. 9 go away. The part that is left is the ? box.",
+   "Take the part from the whole: 26 − 9.",
+   "So 26 − 9 = 17. Noor has 17 stickers left."
   ],
-  "why": "The whole take away one part leaves the other part.",
+  "why": "A part is missing. We take the part we know from the whole. Check: 9 + 17 = 26.",
   "say": [
-   "26 is the whole.",
-   "Take away 6, then 3.",
-   "17 stickers are left."
+   "A part is missing.",
+   "26 − 9 = 17.",
+   "Noor has 17 stickers left."
   ],
   "answer": "26 − 9 = 17. Noor has 17 stickers left."
  }

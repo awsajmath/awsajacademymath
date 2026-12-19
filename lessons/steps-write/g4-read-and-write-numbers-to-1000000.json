@@ -353,19 +353,18 @@
   "answer": "213. The comma splits the thousands from the ones: two hundred thirteen thousand, six hundred forty."
  },
  "warm-1": {
-  "goal": "We find: QR 20 take away QR 7.",
+  "goal": "We find: QR 20 − QR 7 = ?",
   "steps": [
-   "Draw a number line. Start at QR 7.",
-   "Jump QR 3 to QR 10.",
-   "Jump QR 10 to QR 20.",
-   "Add the jumps: 3 + 10 = 13.",
-   "So the answer is QR 13."
+   "Count up from QR 7 to QR 20.",
+   "Jump from QR 7 to QR 10: QR 3.",
+   "Jump from QR 10 to QR 20: QR 10.",
+   "So QR 3 + QR 10 = QR 13. QR 20 − QR 7 = QR 13."
   ],
-  "why": "The jumps from QR 7 up to QR 20 are the difference, and a stop at 10 makes them easy.",
+  "why": "We count up from the smaller amount. The jumps make the gap.",
   "say": [
-   "Count on from 7.",
-   "7 to 10 is 3.",
-   "10 to 20 is 10."
+   "Count up to 10.",
+   "Then count up to 20.",
+   "QR 13."
   ],
   "answer": "QR 13"
  }

@@ -225,5 +225,39 @@
    "72 − 45 = 27."
   ],
   "answer": "72 − 45 = 27."
+ },
+ "ido-0": {
+  "goal": "We find: how long the ribbon is.",
+  "steps": [
+   "The ribbon does not start at 0. It starts at 2.",
+   "Jump 1 cm at a time from 2 to the other end. Count the jumps.",
+   "Check: read the number at the other end. Take 2 away.",
+   "So the start is 2 cm and the end is 5 cm. 5 − 2 = 3. The ribbon is 3 cm long."
+  ],
+  "why": "The length is the jumps from the start to the end, not the number at the end.",
+  "say": [
+   "Start at 2, not 0.",
+   "Count the jumps to the end.",
+   "It is 3 cm long."
+  ],
+  "answer": "Start: 2 cm. End: 5 cm. 5 − 2 = 3 cm.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-0": {
+  "goal": "We find: how long the pencil is.",
+  "steps": [
+   "The pencil does not start at 0. It starts at 3.",
+   "Jump 1 cm at a time from 3 to the other end. Count the jumps.",
+   "Check: read the number at the other end. Take 3 away.",
+   "So there are 4 jumps. 7 − 3 = 4. The pencil is 4 cm long."
+  ],
+  "why": "The length is the jumps from the start to the end, not the number at the end.",
+  "say": [
+   "Start at 3, not 0.",
+   "Count the jumps to the end.",
+   "It is 4 cm long."
+  ],
+  "answer": "7 − 3 = 4 cm",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  }
 }

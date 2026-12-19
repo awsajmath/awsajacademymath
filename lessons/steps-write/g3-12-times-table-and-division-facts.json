@@ -354,21 +354,22 @@
   "answer": "13 × 12 = 130 + 26 = 156."
  },
  "youdo-7": {
-  "goal": "We find: how much change does Ali get?",
+  "goal": "We find: 3 × QR 12, then the change from QR 50.",
   "steps": [
-   "We know: 3 notebooks, QR 12 each. Ali pays QR 50.",
-   "Find the cost: 3 × 12.",
-   "Count in 12s, 3 times: 12, 24, 36. QR 36.",
-   "Find the change: 50 − 36 = 14.",
-   "So Ali gets QR 14 change."
+   "Draw a bar model. The whole is QR 50, the money paid.",
+   "Find the cost: 3 × QR 12. Count in 12s: 12, 24, 36.",
+   "The cost is QR 36.",
+   "Jump from QR 36 to QR 40: QR 4.",
+   "Jump from QR 40 to QR 50: QR 10.",
+   "So QR 4 + QR 10 = QR 14. Ali gets QR 14 change."
   ],
-  "why": "3 notebooks cost QR 36, and 50 − 36 = 14.",
+  "why": "First we find the total cost. Then we count up to the money paid.",
   "say": [
-   "3 notebooks at QR 12.",
-   "3 × 12 = 36.",
-   "50 − 36 = 14."
+   "3 notebooks cost QR 36.",
+   "Count up to QR 50.",
+   "The change is QR 14."
   ],
-  "answer": "Ali gets QR 14 change."
+  "answer": "QR 14"
  },
  "exit-0": {
   "goal": "We find: 5 × 7, 24 ÷ 8, 12 × 10 and 90 ÷ 9.",

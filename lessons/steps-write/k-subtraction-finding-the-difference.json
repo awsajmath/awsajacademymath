@@ -35,17 +35,17 @@
  "exit-0": {
   "goal": "We find: how many more cars Ali has than Mo.",
   "steps": [
-   "Draw 2 bars, one under the other.",
-   "Ali: 9. Mo: 5.",
-   "The extra piece of the long bar is the ? box.",
-   "Find the difference: 9 − 5 = 4.",
-   "So Ali has 4 more cars."
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 5 and 9.",
+   "Draw a Compare bar: 2 bars that start together. Ali: 9. Mo: 5. The extra piece of the long bar is the ? box.",
+   "Find the difference: 9 − 5.",
+   "So 9 − 5 = 4. Ali has 4 more cars."
   ],
-  "why": "The difference is the extra piece of the longer bar.",
+  "why": "The extra piece of the long bar is the difference. Check: 5 + 4 = 9.",
   "say": [
-   "I compare the 2 bars.",
    "I find the extra piece.",
-   "Ali has 4 more."
+   "9 − 5 = 4.",
+   "Ali has 4 more cars."
   ],
   "answer": "9 − 5 = 4. Ali has 4 more cars.",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
@@ -53,34 +53,33 @@
  "wedo-0": {
   "goal": "We find: how many fewer cookies Bilal has than Joud.",
   "steps": [
-   "Draw 2 bars, one under the other.",
-   "Joud: 8. Bilal: 4.",
-   "The extra piece of the long bar is the ? box.",
-   "Find the difference: 8 − 4 = 4.",
-   "So Bilal has 4 fewer than Joud."
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 4 and 8.",
+   "Draw a Compare bar: 2 bars that start together. Joud: 8. Bilal: 4. The extra piece of the long bar is the ? box.",
+   "Find the difference: 8 − 4.",
+   "So 8 − 4 = 4. Bilal has 4 fewer than Joud."
   ],
-  "why": "The difference is the extra piece of the longer bar.",
+  "why": "The extra piece of the long bar is the difference. Check: 4 + 4 = 8.",
   "say": [
-   "I compare the 2 bars.",
    "I find the extra piece.",
-   "Bilal has 4 fewer."
+   "8 − 4 = 4.",
+   "Bilal has 4 fewer than Joud."
   ],
   "answer": "8 − 4 = 4. Bilal has 4 fewer than Joud."
  },
  "youdo-5": {
   "goal": "We find: the difference between 15 and 12.",
   "steps": [
-   "Draw 2 bars, one under the other.",
-   "Majid: 15. Tariq: 12.",
-   "The extra piece of the long bar is the ? box.",
-   "Find the difference: 15 − 12 = 3.",
-   "So the difference between 15 and 12 is 3."
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 12 and 15.",
+   "Draw a Compare bar: 2 bars that start together. Majid: 15. Tariq: 12. The extra piece of the long bar is the ? box.",
+   "Find the difference: 15 − 12.",
+   "So 15 − 12 = 3. The difference between 15 and 12 is 3."
   ],
-  "why": "The difference is the extra piece of the longer bar.",
+  "why": "The extra piece of the long bar is the difference. Check: 12 + 3 = 15.",
   "say": [
-   "I compare the 2 bars.",
    "I find the extra piece.",
-   "The difference is 3."
+   "15 − 12 = 3."
   ],
   "answer": "The difference between 15 and 12 is 3."
  },
@@ -164,5 +163,39 @@
    "The difference is 3."
   ],
   "answer": "The difference between 10 and 7 is 3. 10 − 7 = 3."
+ },
+ "wedo-3": {
+  "goal": "We find: how many marbles Khawla has.",
+  "steps": [
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 6 and 2.",
+   "Draw a Compare bar. Hamad’s bar is 6. Khawla’s bar is 2 shorter. Khawla’s bar is the ? box.",
+   "Khawla has 2 fewer: 6 − 2.",
+   "So 6 − 2 = 4. Khawla has 4 marbles."
+  ],
+  "why": "The bar we find is shorter. A part of the long bar is missing. Check: 2 + 4 = 6.",
+  "say": [
+   "A part is missing.",
+   "6 − 2 = 4.",
+   "Khawla has 4 marbles."
+  ],
+  "answer": "4. 6 − 2 = 4."
+ },
+ "youdo-6": {
+  "goal": "We find: how many marbles Khawla has.",
+  "steps": [
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 12 and 4.",
+   "Draw a Compare bar. Hamad’s bar is 12. Khawla’s bar is 4 shorter. Khawla’s bar is the ? box.",
+   "Khawla has 4 fewer: 12 − 4.",
+   "So 12 − 4 = 8. Khawla has 8 marbles."
+  ],
+  "why": "The bar we find is shorter. A part of the long bar is missing. Check: 4 + 8 = 12.",
+  "say": [
+   "A part is missing.",
+   "12 − 4 = 8.",
+   "Khawla has 8 marbles."
+  ],
+  "answer": "8. 12 − 4 = 8."
  }
 }

@@ -51,11 +51,11 @@
   "steps": [
    "One end of the ribbon is lined up with 0.",
    "The other end is between 6 and 7.",
-   "The halfway mark is 6 and a half.",
-   "The end is before the halfway mark, so it is nearer to 6.",
-   "So the ribbon is about 6 inches long."
+   "Find the halfway mark: 6 and a half.",
+   "Is the end before the halfway mark, or past it?",
+   "So the end is before halfway. It is nearer to 6. The ribbon is about 6 inches long."
   ],
-  "why": "We pick the whole inch mark that the end is nearer to.",
+  "why": "We pick the whole number that the end is nearer to.",
   "say": [
    "The end is between 6 and 7.",
    "Look at the halfway mark.",
@@ -69,11 +69,11 @@
   "steps": [
    "One end of the crayon is lined up with 0.",
    "The other end is between 8 and 9.",
-   "The halfway mark is 8 and a half.",
-   "The end is past the halfway mark, so it is nearer to 9.",
-   "So the crayon is about 9 cm long."
+   "Find the halfway mark: 8 and a half.",
+   "Is the end before the halfway mark, or past it?",
+   "So the end is past halfway. It is nearer to 9. The crayon is about 9 cm long."
   ],
-  "why": "We pick the whole centimeter mark that the end is nearer to.",
+  "why": "We pick the whole number that the end is nearer to.",
   "say": [
    "The end is between 8 and 9.",
    "Look at the halfway mark.",
@@ -87,11 +87,11 @@
   "steps": [
    "One end of the pencil is lined up with 0.",
    "The other end is between 5 and 6.",
-   "The halfway mark is 5 and a half.",
-   "The end is before the halfway mark, so it is nearer to 5.",
-   "So the pencil is about 5 inches long."
+   "Find the halfway mark: 5 and a half.",
+   "Is the end before the halfway mark, or past it?",
+   "So the end is before halfway. It is nearer to 5. The pencil is about 5 inches long."
   ],
-  "why": "We pick the whole inch mark that the end is nearer to.",
+  "why": "We pick the whole number that the end is nearer to.",
   "say": [
    "The end is between 5 and 6.",
    "Look at the halfway mark.",
@@ -105,11 +105,11 @@
   "steps": [
    "One end of the crayon is lined up with 0.",
    "The other end is between 7 and 8.",
-   "The halfway mark is 7 and a half.",
-   "The end is past the halfway mark, so it is nearer to 8.",
-   "So the crayon is about 8 cm long."
+   "Find the halfway mark: 7 and a half.",
+   "Is the end before the halfway mark, or past it?",
+   "So the end is past halfway. It is nearer to 8. The crayon is about 8 cm long."
   ],
-  "why": "We pick the whole centimeter mark that the end is nearer to.",
+  "why": "We pick the whole number that the end is nearer to.",
   "say": [
    "The end is between 7 and 8.",
    "Look at the halfway mark.",
@@ -121,16 +121,15 @@
  "pre-0": {
   "goal": "We find: how long the pencil is in inches.",
   "steps": [
-   "One end of the pencil is lined up with 0.",
+   "The pencil starts at 0.",
    "Jump 1 inch at a time to the other end. Count the jumps.",
-   "The other end is at 4. That is 4 jumps.",
-   "So the pencil is 4 inches long."
+   "So there are 4 jumps. The pencil is 4 inches long."
   ],
-  "why": "Each jump is 1 inch, so the number of jumps from 0 is the length.",
+  "why": "Each jump is 1 inch. The number of jumps from 0 is the length.",
   "say": [
    "Start at 0.",
    "Jump 1 inch at a time.",
-   "The pencil is 4 inches."
+   "It is 4 inches long."
   ],
   "answer": "The pencil is 4 inches long.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -140,11 +139,11 @@
   "steps": [
    "One end of the marker is lined up with 0.",
    "The other end is between 4 and 5.",
-   "The halfway mark is 4 and a half.",
-   "The end is past the halfway mark, so it is nearer to 5.",
-   "So the marker is about 5 inches long."
+   "Find the halfway mark: 4 and a half.",
+   "Is the end before the halfway mark, or past it?",
+   "So the end is past halfway. It is nearer to 5. The marker is about 5 inches long."
   ],
-  "why": "We pick the whole inch mark that the end is nearer to.",
+  "why": "We pick the whole number that the end is nearer to.",
   "say": [
    "The end is between 4 and 5.",
    "Look at the halfway mark.",
@@ -158,11 +157,11 @@
   "steps": [
    "One end of the ribbon is lined up with 0.",
    "The other end is between 9 and 10.",
-   "The halfway mark is 9 and a half.",
-   "The end is before the halfway mark, so it is nearer to 9.",
-   "So the ribbon is about 9 cm long."
+   "Find the halfway mark: 9 and a half.",
+   "Is the end before the halfway mark, or past it?",
+   "So the end is before halfway. It is nearer to 9. The ribbon is about 9 cm long."
   ],
-  "why": "We pick the whole centimeter mark that the end is nearer to.",
+  "why": "We pick the whole number that the end is nearer to.",
   "say": [
    "The end is between 9 and 10.",
    "Look at the halfway mark.",
@@ -176,11 +175,11 @@
   "steps": [
    "One end of the crayon is lined up with 0.",
    "The other end is between 3 and 4.",
-   "The halfway mark is 3 and a half.",
-   "The end is before the halfway mark, so it is nearer to 3.",
-   "So the crayon is about 3 inches long."
+   "Find the halfway mark: 3 and a half.",
+   "Is the end before the halfway mark, or past it?",
+   "So the end is before halfway. It is nearer to 3. The crayon is about 3 inches long."
   ],
-  "why": "We pick the whole inch mark that the end is nearer to.",
+  "why": "We pick the whole number that the end is nearer to.",
   "say": [
    "The end is between 3 and 4.",
    "Look at the halfway mark.",
@@ -194,11 +193,11 @@
   "steps": [
    "One end of the stick is lined up with 0.",
    "The other end is between 6 and 7.",
-   "The halfway mark is 6 and a half.",
-   "The end is before the halfway mark, so it is nearer to 6.",
-   "So the stick is about 6 cm long."
+   "Find the halfway mark: 6 and a half.",
+   "Is the end before the halfway mark, or past it?",
+   "So the end is before halfway. It is nearer to 6. The stick is about 6 cm long."
   ],
-  "why": "We pick the whole centimeter mark that the end is nearer to.",
+  "why": "We pick the whole number that the end is nearer to.",
   "say": [
    "The end is between 6 and 7.",
    "Look at the halfway mark.",
@@ -212,11 +211,11 @@
   "steps": [
    "One end of the straw is lined up with 0.",
    "The other end is between 4 and 5.",
-   "The halfway mark is 4 and a half.",
-   "The end is past the halfway mark, so it is nearer to 5.",
-   "So the straw is about 5 inches long."
+   "Find the halfway mark: 4 and a half.",
+   "Is the end before the halfway mark, or past it?",
+   "So the end is past halfway. It is nearer to 5. The straw is about 5 inches long."
   ],
-  "why": "We pick the whole inch mark that the end is nearer to.",
+  "why": "We pick the whole number that the end is nearer to.",
   "say": [
    "The end is between 4 and 5.",
    "Look at the halfway mark.",
@@ -230,11 +229,11 @@
   "steps": [
    "One end of the glue stick is lined up with 0.",
    "The other end is between 7 and 8.",
-   "The halfway mark is 7 and a half.",
-   "The end is before the halfway mark, so it is nearer to 7.",
-   "So the glue stick is about 7 cm long."
+   "Find the halfway mark: 7 and a half.",
+   "Is the end before the halfway mark, or past it?",
+   "So the end is before halfway. It is nearer to 7. The glue stick is about 7 cm long."
   ],
-  "why": "We pick the whole centimeter mark that the end is nearer to.",
+  "why": "We pick the whole number that the end is nearer to.",
   "say": [
    "The end is between 7 and 8.",
    "Look at the halfway mark.",
@@ -246,17 +245,18 @@
  "youdo-6": {
   "goal": "We find: the length of the pencil to the nearest inch.",
   "steps": [
-   "The pencil starts at 2, not 0.",
+   "The pencil does not start at 0. It starts at 2.",
    "The other end is between 6 and 7.",
-   "The halfway mark is 6 and a half.",
-   "The end is before the halfway mark, so it is nearer to 6.",
-   "Take away the start: 6 − 2 = 4.",
-   "So the pencil is about 4 inches long."
+   "Find the halfway mark: 6 and a half.",
+   "Is the end before the halfway mark, or past it?",
+   "Take the start, 2, away from the nearer number.",
+   "So the end is before halfway. It is nearer to 6. 6 − 2 = 4. The pencil is about 4 inches long."
   ],
-  "why": "We pick the whole inch mark that the end is nearer to.",
+  "why": "We pick the whole number that the end is nearer to.",
   "say": [
-   "The end is between 6 and 7.",
-   "Look at the halfway mark.",
+   "Start at 2, not 0.",
+   "The end is nearer to 6.",
+   "Take 2 away.",
    "It is about 4 inches."
   ],
   "answer": "The pencil is about 4 inches long.",

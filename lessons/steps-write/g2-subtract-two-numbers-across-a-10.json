@@ -224,5 +224,23 @@
   ],
   "answer": "415 − 109 = 306.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-2": {
+  "goal": "We find: how many marbles Khalid has.",
+  "steps": [
+   "Read the story two times.",
+   "Circle 243 and 135.",
+   "Draw a Compare bar. Ahmed’s bar is 243. Khalid’s bar is 135 shorter. Khalid’s bar is the ? box.",
+   "Khalid has 135 fewer: 243 − 135.",
+   "Write 243 − 135 in columns. Start with the ones. Exchange when you need to.",
+   "So 243 − 135 = 108. Khalid has 108 marbles."
+  ],
+  "why": "The bar we find is shorter. A part of the long bar is missing. Check: 135 + 108 = 243.",
+  "say": [
+   "A part is missing.",
+   "243 − 135 = 108.",
+   "Khalid has 108 marbles."
+  ],
+  "answer": "Khalid has 108 marbles."
  }
 }

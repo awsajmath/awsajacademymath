@@ -66,15 +66,13 @@
   "steps": [
    "65° and a are on a straight line.",
    "A straight line is 180°.",
-   "Take 65° from 180°: 180° − 65° = 115°.",
-   "Check: 115° + 65° = 180°.",
-   "So a = 115°."
+   "Take 65° from 180°.",
+   "So 180° − 65° = 115°. a = 115°."
   ],
-  "why": "The angles on a straight line make a half turn, 180°, so they add to 180°.",
+  "why": "The angles on a straight line make a half turn, 180°. Check: all the angles add to 180°.",
   "say": [
-   "A straight line is 180°.",
-   "180° − 65° = 115°.",
-   "a = 115°."
+   "Angles on a line make 180°.",
+   "180° − 65° = 115°."
   ],
   "answer": "a = 115°.",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
@@ -82,18 +80,18 @@
  "exit-1": {
   "goal": "We find: angle a on the straight line.",
   "steps": [
+   "The square mark shows a right angle: 90°.",
    "90°, 42° and a are on a straight line.",
    "A straight line is 180°.",
    "Add the angles you know: 90° + 42° = 132°.",
-   "Take that from 180°: 180° − 132° = 48°.",
-   "So a = 48°."
+   "Take 132° from 180°.",
+   "So 180° − 132° = 48°. a = 48°."
   ],
-  "why": "The angles on a straight line make a half turn, 180°, so they add to 180°.",
+  "why": "The angles on a straight line make a half turn, 180°. Check: all the angles add to 180°.",
   "say": [
-   "Add the angles you know.",
+   "Angles on a line make 180°.",
    "90° + 42° = 132°.",
-   "180° − 132° = 48°.",
-   "a = 48°."
+   "180° − 132° = 48°."
   ],
   "answer": "a = 48°.",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
@@ -103,50 +101,46 @@
   "steps": [
    "70° and a are on a straight line.",
    "A straight line is 180°.",
-   "Take 70° from 180°: 180° − 70° = 110°.",
-   "Check: 110° + 70° = 180°.",
-   "So a = 110°."
+   "Take 70° from 180°.",
+   "So 180° − 70° = 110°. a = 110°."
   ],
-  "why": "The angles on a straight line make a half turn, 180°, so they add to 180°.",
+  "why": "The angles on a straight line make a half turn, 180°. Check: all the angles add to 180°.",
   "say": [
-   "A straight line is 180°.",
-   "180° − 70° = 110°.",
-   "a = 110°."
+   "Angles on a line make 180°.",
+   "180° − 70° = 110°."
   ],
   "answer": "a = 110°."
  },
  "ido-1": {
   "goal": "We find: angle a on the straight line.",
   "steps": [
+   "The square mark shows a right angle: 90°.",
    "90°, 32° and a are on a straight line.",
    "A straight line is 180°.",
-   "Add the angles you know: 90° + 32° = 122°.",
-   "Take that from 180°: 180° − 122° = 58°.",
-   "So a = 58°."
+   "Add the angles you know: 90° + 32°.",
+   "Take the sum from 180°.",
+   "So 90° + 32° = 122°. a = 180° − 122° = 58°."
   ],
-  "why": "The angles on a straight line make a half turn, 180°, so they add to 180°.",
+  "why": "The angles on a straight line make a half turn, 180°. Check: all the angles add to 180°.",
   "say": [
-   "Add the angles you know.",
+   "Angles on a line make 180°.",
    "90° + 32° = 122°.",
-   "180° − 122° = 58°.",
-   "a = 58°."
+   "180° − 122° = 58°."
   ],
-  "answer": "90° + 32° = 122°. a = 180° − 122° = 58°."
+  "answer": "90° + 32° = 122°. a = 58°."
  },
  "ido-2": {
-  "goal": "We find: angle a when the angles are equal.",
+  "goal": "We find: angle a on the straight line.",
   "steps": [
-   "There are 3 equal angles a on a straight line.",
+   "a, a and a are on a straight line.",
    "A straight line is 180°.",
-   "3 equal angles share 180°: 180 ÷ 3 = 60.",
-   "Check: 3 × 60 = 180.",
-   "So a = 60°."
+   "The 3 equal angles share 180°. Divide 180° by 3.",
+   "So 180° ÷ 3 = 60°. a = 60°."
   ],
-  "why": "The 3 equal angles fill the straight line, so each one is 180° ÷ 3.",
+  "why": "The angles on a straight line make a half turn, 180°. Check: all the angles add to 180°.",
   "say": [
-   "3 equal angles share 180°.",
-   "180 ÷ 3 = 60.",
-   "a = 60°."
+   "Angles on a line make 180°.",
+   "180° ÷ 3 = 60°."
   ],
   "answer": "a = 60°."
  },
@@ -155,50 +149,46 @@
   "steps": [
    "135° and a are on a straight line.",
    "A straight line is 180°.",
-   "Take 135° from 180°: 180° − 135° = 45°.",
-   "Check: 45° + 135° = 180°.",
-   "So a = 45°."
+   "Take 135° from 180°.",
+   "So 180° − 135° = 45°. a = 45°."
   ],
-  "why": "The angles on a straight line make a half turn, 180°, so they add to 180°.",
+  "why": "The angles on a straight line make a half turn, 180°. Check: all the angles add to 180°.",
   "say": [
-   "A straight line is 180°.",
-   "180° − 135° = 45°.",
-   "a = 45°."
+   "Angles on a line make 180°.",
+   "180° − 135° = 45°."
   ],
   "answer": "a = 45°."
  },
  "wedo-1": {
   "goal": "We find: angle a on the straight line.",
   "steps": [
+   "The square mark shows a right angle: 90°.",
    "40°, 90° and a are on a straight line.",
    "A straight line is 180°.",
    "Add the angles you know: 40° + 90° = 130°.",
-   "Take that from 180°: 180° − 130° = 50°.",
-   "So a = 50°."
+   "Take 130° from 180°.",
+   "So 180° − 130° = 50°. a = 50°."
   ],
-  "why": "The angles on a straight line make a half turn, 180°, so they add to 180°.",
+  "why": "The angles on a straight line make a half turn, 180°. Check: all the angles add to 180°.",
   "say": [
-   "Add the angles you know.",
+   "Angles on a line make 180°.",
    "40° + 90° = 130°.",
-   "180° − 130° = 50°.",
-   "a = 50°."
+   "180° − 130° = 50°."
   ],
-  "answer": "a = 180° − 90° − 40° = 50°."
+  "answer": "a = 50°."
  },
  "wedo-3": {
-  "goal": "We find: angle a when the angles are equal.",
+  "goal": "We find: angle a on the straight line.",
   "steps": [
-   "There are 4 equal angles a on a straight line.",
+   "a, a, a and a are on a straight line.",
    "A straight line is 180°.",
-   "4 equal angles share 180°: 180 ÷ 4 = 45.",
-   "Check: 4 × 45 = 180.",
-   "So a = 45°."
+   "The 4 equal angles share 180°. Divide 180° by 4.",
+   "So 180° ÷ 4 = 45°. a = 45°."
   ],
-  "why": "The 4 equal angles fill the straight line, so each one is 180° ÷ 4.",
+  "why": "The angles on a straight line make a half turn, 180°. Check: all the angles add to 180°.",
   "say": [
-   "4 equal angles share 180°.",
-   "180 ÷ 4 = 45.",
-   "a = 45°."
+   "Angles on a line make 180°.",
+   "180° ÷ 4 = 45°."
   ],
   "answer": "a = 45°."
  },
@@ -207,15 +197,13 @@
   "steps": [
    "50° and a are on a straight line.",
    "A straight line is 180°.",
-   "Take 50° from 180°: 180° − 50° = 130°.",
-   "Check: 130° + 50° = 180°.",
-   "So a = 130°."
+   "Take 50° from 180°.",
+   "So 180° − 50° = 130°. a = 130°."
   ],
-  "why": "The angles on a straight line make a half turn, 180°, so they add to 180°.",
+  "why": "The angles on a straight line make a half turn, 180°. Check: all the angles add to 180°.",
   "say": [
-   "A straight line is 180°.",
-   "180° − 50° = 130°.",
-   "a = 130°."
+   "Angles on a line make 180°.",
+   "180° − 50° = 130°."
   ],
   "answer": "a = 130°."
  },
@@ -224,33 +212,31 @@
   "steps": [
    "75° and a are on a straight line.",
    "A straight line is 180°.",
-   "Take 75° from 180°: 180° − 75° = 105°.",
-   "Check: 105° + 75° = 180°.",
-   "So a = 105°."
+   "Take 75° from 180°.",
+   "So 180° − 75° = 105°. a = 105°."
   ],
-  "why": "The angles on a straight line make a half turn, 180°, so they add to 180°.",
+  "why": "The angles on a straight line make a half turn, 180°. Check: all the angles add to 180°.",
   "say": [
-   "A straight line is 180°.",
-   "180° − 75° = 105°.",
-   "a = 105°."
+   "Angles on a line make 180°.",
+   "180° − 75° = 105°."
   ],
   "answer": "a = 105°."
  },
  "youdo-3": {
   "goal": "We find: angle a on the straight line.",
   "steps": [
+   "The square mark shows a right angle: 90°.",
    "90°, 25° and a are on a straight line.",
    "A straight line is 180°.",
    "Add the angles you know: 90° + 25° = 115°.",
-   "Take that from 180°: 180° − 115° = 65°.",
-   "So a = 65°."
+   "Take 115° from 180°.",
+   "So 180° − 115° = 65°. a = 65°."
   ],
-  "why": "The angles on a straight line make a half turn, 180°, so they add to 180°.",
+  "why": "The angles on a straight line make a half turn, 180°. Check: all the angles add to 180°.",
   "say": [
-   "Add the angles you know.",
+   "Angles on a line make 180°.",
    "90° + 25° = 115°.",
-   "180° − 115° = 65°.",
-   "a = 65°."
+   "180° − 115° = 65°."
   ],
   "answer": "a = 65°."
  },
@@ -259,33 +245,30 @@
   "steps": [
    "35°, 60° and a are on a straight line.",
    "A straight line is 180°.",
-   "Add the angles you know: 35° + 60° = 95°.",
-   "Take that from 180°: 180° − 95° = 85°.",
-   "So a = 85°."
+   "Add the angles you know: 35° + 60°.",
+   "Take the sum from 180°.",
+   "So 35° + 60° = 95°. a = 180° − 95° = 85°."
   ],
-  "why": "The angles on a straight line make a half turn, 180°, so they add to 180°.",
+  "why": "The angles on a straight line make a half turn, 180°. Check: all the angles add to 180°.",
   "say": [
-   "Add the angles you know.",
+   "Angles on a line make 180°.",
    "35° + 60° = 95°.",
-   "180° − 95° = 85°.",
-   "a = 85°."
+   "180° − 95° = 85°."
   ],
-  "answer": "35° + 60° = 95°. a = 180° − 95° = 85°."
+  "answer": "35° + 60° = 95°. a = 85°."
  },
  "youdo-5": {
-  "goal": "We find: angle a when the angles are equal.",
+  "goal": "We find: angle a on the straight line.",
   "steps": [
-   "There are 5 equal angles a on a straight line.",
+   "a, a, a, a and a are on a straight line.",
    "A straight line is 180°.",
-   "5 equal angles share 180°: 180 ÷ 5 = 36.",
-   "Check: 5 × 36 = 180.",
-   "So a = 36°."
+   "The 5 equal angles share 180°. Divide 180° by 5.",
+   "So 180° ÷ 5 = 36°. a = 36°."
   ],
-  "why": "The 5 equal angles fill the straight line, so each one is 180° ÷ 5.",
+  "why": "The angles on a straight line make a half turn, 180°. Check: all the angles add to 180°.",
   "say": [
-   "5 equal angles share 180°.",
-   "180 ÷ 5 = 36.",
-   "a = 36°."
+   "Angles on a line make 180°.",
+   "180° ÷ 5 = 36°."
   ],
   "answer": "a = 36°."
  },
@@ -294,8 +277,8 @@
   "steps": [
    "A full turn is 360°.",
    "A right angle is 1 of 4 equal parts of a full turn.",
-   "Share 360° into 4 equal parts: 360 ÷ 4 = 90.",
-   "So a right angle is 90°."
+   "Share 360° into 4 equal parts: 360 ÷ 4.",
+   "So 360 ÷ 4 = 90. A right angle is 90°."
   ],
   "why": "4 right angles make a full turn, so each one is a quarter of 360°.",
   "say": [
@@ -311,8 +294,8 @@
   "steps": [
    "A straight line is a half turn: 2 right angles.",
    "Each right angle is 90°.",
-   "Add: 90° + 90° = 180°.",
-   "So a straight line is 180°."
+   "Add: 90° + 90°.",
+   "So 90° + 90° = 180°. A straight line is 180°."
   ],
   "why": "2 right angles side by side make a straight line.",
   "say": [
@@ -325,10 +308,10 @@
  "warm-1": {
   "goal": "We find: how many degrees in angles around a point.",
   "steps": [
-   "Angles around a point make a full turn: 4 right angles.",
+   "Angles around a point go all the way around: a full turn, 4 right angles.",
    "Each right angle is 90°.",
-   "Add: 90° + 90° + 90° + 90° = 360°.",
-   "So angles around a point = 360°."
+   "Add: 90° + 90° + 90° + 90°.",
+   "So 90° + 90° + 90° + 90° = 360°. Angles around a point = 360°."
   ],
   "why": "Angles around a point fill a full turn, and a full turn is 4 right angles.",
   "say": [
@@ -337,5 +320,20 @@
    "They make 360°."
   ],
   "answer": "Angles around a point = 360°."
+ },
+ "youdo-2": {
+  "goal": "We find: angle a on the straight line.",
+  "steps": [
+   "25° and a are on a straight line.",
+   "A straight line is 180°.",
+   "Take 25° from 180°.",
+   "So 180° − 25° = 155°. a = 155°. Circle b) 155°."
+  ],
+  "why": "The angles on a straight line make a half turn, 180°. Check: all the angles add to 180°.",
+  "say": [
+   "Angles on a line make 180°.",
+   "180° − 25° = 155°."
+  ],
+  "answer": "b) 155°"
  }
 }

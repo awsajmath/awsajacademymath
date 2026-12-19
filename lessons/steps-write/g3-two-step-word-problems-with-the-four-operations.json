@@ -158,5 +158,39 @@
    "3 + 3 = 6."
   ],
   "answer": "The rule is add 3. The missing output is 6."
+ },
+ "wedo-2": {
+  "goal": "We find: 2 × QR 15, then what is left of QR 50.",
+  "steps": [
+   "Draw a bar model. The whole is QR 50, Omar's money.",
+   "Find the money spent: 2 × QR 15 = QR 30.",
+   "Count up from QR 30 to QR 50 in jumps of QR 10. Count the jumps.",
+   "So 2 jumps of QR 10 make QR 20. n = 50 − 30 = 20."
+  ],
+  "why": "First we find the money spent. Then we count up to the money at the start.",
+  "say": [
+   "2 books cost QR 30.",
+   "Count up to QR 50.",
+   "QR 20 is left."
+  ],
+  "answer": "2 × 15 = 30. n = QR 20."
+ },
+ "exit-1": {
+  "goal": "We find: 2 × QR 7, then what is left of QR 30.",
+  "steps": [
+   "Draw a bar model. The whole is QR 30, Huda's money.",
+   "Find the money spent: 2 × QR 7 = QR 14.",
+   "Count up. Jump from QR 14 to QR 20: QR 6.",
+   "Jump from QR 20 to QR 30: QR 10.",
+   "So QR 6 + QR 10 = QR 16. Huda has QR 16 left."
+  ],
+  "why": "First we find the money spent. Then we count up to the money at the start.",
+  "say": [
+   "2 pens cost QR 14.",
+   "Count up to QR 30.",
+   "QR 16 is left."
+  ],
+  "answer": "QR 16",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the card's numbers."
  }
 }

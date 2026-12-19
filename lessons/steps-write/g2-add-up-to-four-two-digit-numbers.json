@@ -158,5 +158,23 @@
    "40 + 15 = 55."
   ],
   "answer": "Tens: 40. Ones: 15. 40 + 15 = 55."
+ },
+ "youdo-5": {
+  "goal": "We find: how many flowers Noor plants.",
+  "steps": [
+   "Read the story two times.",
+   "Circle 25, 32 and 19.",
+   "Draw a Put together bar. The parts are 25, 32 and 19. The whole is the ? box.",
+   "Add the parts: 25 + 32 + 19.",
+   "Write 25 + 32 + 19 in columns. Start with the ones. Exchange when you need to.",
+   "So 25 + 32 + 19 = 76. Noor plants 76 flowers."
+  ],
+  "why": "The whole is missing. We add the parts.",
+  "say": [
+   "The whole is missing.",
+   "25 + 32 + 19 = 76.",
+   "Noor plants 76 flowers."
+  ],
+  "answer": "Tens 20 + 30 + 10 = 60. Ones 5 + 2 + 9 = 16. 60 + 16 = 76 flowers."
  }
 }

@@ -34,7 +34,7 @@
   "goal": "We find: how A moves to B.",
   "steps": [
    "Start at A. Count the squares right until you reach B.",
-   "A to B: 2 squares right. No other move.",
+   "Count each jump: 1, 2. There is no move up or down.",
    "So the translation is 2 squares right."
   ],
   "why": "A translation slides a point: we count the squares it moves and say which way.",
@@ -66,7 +66,7 @@
   "goal": "We find: how A moves to B.",
   "steps": [
    "Start at A. Count the squares right until you reach B.",
-   "A to B: 3 squares right. No other move.",
+   "Count each jump: 1, 2, 3. There is no move up or down.",
    "So the translation is 3 squares right."
   ],
   "why": "A translation slides a point: we count the squares it moves and say which way.",
@@ -97,14 +97,14 @@
  "pre-0": {
   "goal": "We find: the coordinates of A.",
   "steps": [
-   "Start at 0. Go along the x-axis to 3, right under A.",
+   "Start at 0. Go across the x-axis to 3, right under A.",
    "The x-coordinate is 3.",
    "Then go up to A: 2. The y-coordinate is 2.",
-   "So A is (3, 2): along first, then up."
+   "So A is (3, 2): across first, then up."
   ],
-  "why": "The first number tells how far along, and the second tells how far up.",
+  "why": "The first number tells how far across, and the second tells how far up.",
   "say": [
-   "Along first, then up.",
+   "Across first, then up.",
    "A is at (3, 2)."
   ],
   "answer": "(3, 2)",
@@ -118,7 +118,7 @@
    "Moving right does not change y. y stays 3.",
    "So the new point is (3, 3)."
   ],
-  "why": "A move right changes only how far along, so only the first number changes.",
+  "why": "A move right changes only how far across, so only the first number changes.",
   "say": [
    "Right changes x.",
    "y stays 3.",
@@ -145,7 +145,7 @@
   "goal": "We find: how P moves to Q.",
   "steps": [
    "Start at P. Any squares right or left? No.",
-   "Count the squares up or down to Q: 4 squares up.",
+   "Q is above P. Count the squares up to Q: 1, 2, 3, 4.",
    "So the translation is 4 squares up."
   ],
   "why": "A translation slides a point: we count the squares it moves and say which way.",
@@ -177,7 +177,7 @@
   "goal": "We find: how A moves to B.",
   "steps": [
    "Start at A. Count the squares right until you reach B.",
-   "A to B: 4 squares right. No other move.",
+   "Count each jump: 1, 2, 3, 4. There is no move up or down.",
    "So the translation is 4 squares right."
   ],
   "why": "A translation slides a point: we count the squares it moves and say which way.",
@@ -192,7 +192,7 @@
   "goal": "We find: how C moves to D.",
   "steps": [
    "Start at C. Any squares right or left? No.",
-   "Count the squares up or down to D: 3 squares down.",
+   "D is below C. Count the squares down to D: 1, 2, 3.",
    "So the translation is 3 squares down."
   ],
   "why": "A translation slides a point: we count the squares it moves and say which way.",
@@ -253,5 +253,39 @@
    "It is QR 375."
   ],
   "answer": "QR 375"
+ },
+ "ido-2": {
+  "goal": "We find: how triangle A moves to triangle B.",
+  "steps": [
+   "Pick the ringed corner of triangle A. Find the same corner of triangle B.",
+   "Count the squares right until you are under that corner of B: 4.",
+   "Then count the squares up to the corner of B: 2.",
+   "So triangle A moves 4 squares right and 2 squares up."
+  ],
+  "why": "Every corner moves the same way, so one corner shows the whole move.",
+  "say": [
+   "Use the same corner.",
+   "Count right, then up.",
+   "4 right, 2 up."
+  ],
+  "answer": "4 squares right and 2 squares up",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-4": {
+  "goal": "We find: how rectangle A moves to rectangle B.",
+  "steps": [
+   "Pick the top left corner of rectangle A. Find the same corner of rectangle B.",
+   "Count the squares left until you are above that corner of B: 4.",
+   "Then count the squares down to the corner of B: 3.",
+   "So rectangle A moves 4 squares left and 3 squares down."
+  ],
+  "why": "Every corner moves the same way, so one corner shows the whole move.",
+  "say": [
+   "Use the same corner.",
+   "Count left, then down.",
+   "4 left, 3 down."
+  ],
+  "answer": "4 squares left and 3 squares down",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  }
 }

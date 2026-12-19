@@ -93,200 +93,195 @@
  "exit-0": {
   "goal": "We find: what 1 interval is worth, then the mass.",
   "steps": [
-   "From 1 kg to 2 kg is 1,000 g. There are 10 small steps.",
-   "1,000 ÷ 10 = 100, so 1 interval is 100 g.",
-   "Start at 1 kg, the last label before the arrow.",
-   "Count on: 100, 200, 300, 400, 500.",
-   "So each interval is 100 g. The mass is 1 kg 500 g."
+   "Find 2 labeled marks: 1 kg and 2 kg. There are 10 small steps between them.",
+   "From 1 kg to 2 kg is 1,000 g. Share 1,000 g into 10 equal steps.",
+   "Start at 1 kg. Count on 5 steps.",
+   "So 1 interval is 100 g. 5 steps of 100 g make 500 g past 1 kg. The mass is 1 kg 500 g."
   ],
-  "why": "1 kg is 1,000 g, so 10 equal intervals are 100 g each.",
+  "why": "The 10 equal steps share 1,000 g. We count on from the last label.",
   "say": [
-   "1 kg = 1,000 g.",
-   "Each interval is 100 g.",
-   "1 kg 500 g."
+   "1 interval is 100 g.",
+   "I start at 1 kg.",
+   "I count on 5 steps.",
+   "The mass is 1 kg 500 g."
   ],
   "answer": "Each interval is 100 g. The mass is 1 kg 500 g.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the scale."
  },
  "ido-0": {
-  "goal": "We find: the mass in kg.",
+  "goal": "We find: the mass on the scale.",
   "steps": [
-   "The numbers on this dial are kilograms.",
-   "The arrow is right on a labeled mark.",
-   "Read the label: 3.",
-   "So the mass is 3 kg."
+   "Find the pointer.",
+   "The pointer is right on a labeled mark.",
+   "So read the label. The mass is 3 kg."
   ],
-  "why": "The arrow is on a labeled mark, so the label is the reading.",
+  "why": "When the pointer is on a label, the label is the reading.",
   "say": [
-   "The numbers are kilograms.",
-   "The arrow is on 3.",
+   "The pointer is on a label.",
+   "I read the label.",
    "The mass is 3 kg."
   ],
-  "answer": "The mass is 3 kg."
+  "answer": "3 kg"
  },
  "ido-1": {
   "goal": "We find: what each interval is worth.",
   "steps": [
-   "From 1 kg to 2 kg is 1,000 g.",
-   "There are 10 small steps, all the same size.",
-   "So 1,000 ÷ 10 = 100. Each interval is 100 g."
+   "Find 2 labeled marks: 1 kg and 2 kg. There are 10 small steps between them.",
+   "From 1 kg to 2 kg is 1,000 g. The 10 steps are all the same size.",
+   "So 1,000 ÷ 10 = 100. Each interval is worth 100 g."
   ],
-  "why": "The 10 equal intervals share 1,000 g.",
+  "why": "The 10 equal steps share the jump from 1 kg to 2 kg.",
   "say": [
-   "1 kg is 1,000 g.",
-   "There are 10 intervals.",
-   "Each is 100 g."
+   "I count the steps, not the marks.",
+   "1,000 ÷ 10 = 100."
   ],
-  "answer": "1,000 g ÷ 10 = 100 g. Each interval is 100 g."
+  "answer": "Each interval is 100 g."
  },
  "youdo-4": {
   "goal": "We find: what each interval is worth.",
   "steps": [
-   "From 2 kg to 3 kg is 1,000 g.",
-   "There are 5 small steps, all the same size.",
-   "So 1,000 ÷ 5 = 200. Each interval is 200 g."
+   "Find 2 labeled marks: 2 kg and 3 kg. There are 5 small steps between them.",
+   "From 2 kg to 3 kg is 1,000 g. The 5 steps are all the same size.",
+   "So 1,000 ÷ 5 = 200. Each interval is worth 200 g."
   ],
-  "why": "The 5 equal intervals share 1,000 g.",
+  "why": "The 5 equal steps share the jump from 2 kg to 3 kg.",
   "say": [
-   "1 kg is 1,000 g.",
-   "There are 5 intervals.",
-   "Each is 200 g."
+   "I count the steps, not the marks.",
+   "1,000 ÷ 5 = 200."
   ],
-  "answer": "1,000 g ÷ 5 = 200 g. Each interval is 200 g."
+  "answer": "Each interval is 200 g."
  },
  "ido-2": {
   "goal": "We find: the mass in kilograms and grams.",
   "steps": [
-   "From 2 kg to 3 kg is 1,000 g. There are 10 small steps.",
-   "1,000 ÷ 10 = 100, so each step is 100 g.",
-   "Start at 2 kg, the last label before the pointer.",
-   "Count on: 100.",
-   "So the mass is 2 kg 100 g."
+   "Find 2 labeled marks: 2 kg and 3 kg. There are 10 small steps between them.",
+   "From 2 kg to 3 kg is 1,000 g. 10 steps make 1,000 g. Count in 100s up to 1,000. Each step is 100 g.",
+   "Start at 2 kg. Count on 1 step of 100 g.",
+   "So 1 step of 100 g makes 100 g past 2 kg. The mass is 2 kg 100 g."
   ],
-  "why": "1 kg is 1,000 g, so 10 equal steps are 100 g each.",
+  "why": "The 10 equal steps share 1,000 g. We count on from the last label.",
   "say": [
    "Each step is 100 g.",
-   "I count on from 2 kg.",
-   "2 kg 100 g."
+   "I start at 2 kg.",
+   "I count on 1 step.",
+   "The mass is 2 kg 100 g."
   ],
-  "answer": "The mass is 2 kg 100 g."
+  "answer": "2 kg 100 g"
  },
  "wedo-0": {
   "goal": "We find: the mass in kilograms and grams.",
   "steps": [
-   "From 1 kg to 2 kg is 1,000 g. There are 10 small steps.",
-   "1,000 ÷ 10 = 100, so each step is 100 g.",
-   "Start at 1 kg, the last label before the arrow.",
-   "Count on: 100, 200, 300, 400, 500.",
-   "So the mass is 1 kg 500 g."
+   "Find 2 labeled marks: 1 kg and 2 kg. There are 10 small steps between them.",
+   "From 1 kg to 2 kg is 1,000 g. 10 steps make 1,000 g. Count in 100s up to 1,000. Each step is 100 g.",
+   "Start at 1 kg. Count on 5 steps of 100 g.",
+   "So 5 steps of 100 g make 500 g past 1 kg. The mass is 1 kg 500 g."
   ],
-  "why": "1 kg is 1,000 g, so 10 equal steps are 100 g each.",
+  "why": "The 10 equal steps share 1,000 g. We count on from the last label.",
   "say": [
    "Each step is 100 g.",
-   "I count on from 1 kg.",
-   "1 kg 500 g."
+   "I start at 1 kg.",
+   "I count on 5 steps.",
+   "The mass is 1 kg 500 g."
   ],
-  "answer": "The mass is 1 kg 500 g."
+  "answer": "1 kg 500 g"
  },
  "wedo-1": {
   "goal": "We find: the mass in kilograms and grams.",
   "steps": [
-   "From 1 kg to 2 kg is 1,000 g. There are 10 small steps.",
-   "1,000 ÷ 10 = 100, so each step is 100 g.",
-   "Start at 1 kg, the last label before the pointer.",
-   "Count on: 100, 200, 300.",
-   "So the mass is 1 kg 300 g."
+   "Find 2 labeled marks: 1 kg and 2 kg. There are 10 small steps between them.",
+   "From 1 kg to 2 kg is 1,000 g. 10 steps make 1,000 g. Count in 100s up to 1,000. Each step is 100 g.",
+   "Start at 1 kg. Count on 3 steps of 100 g.",
+   "So 3 steps of 100 g make 300 g past 1 kg. The mass is 1 kg 300 g."
   ],
-  "why": "1 kg is 1,000 g, so 10 equal steps are 100 g each.",
+  "why": "The 10 equal steps share 1,000 g. We count on from the last label.",
   "say": [
    "Each step is 100 g.",
-   "I count on from 1 kg.",
-   "1 kg 300 g."
+   "I start at 1 kg.",
+   "I count on 3 steps.",
+   "The mass is 1 kg 300 g."
   ],
-  "answer": "The mass is 1 kg 300 g."
+  "answer": "1 kg 300 g"
  },
  "youdo-1": {
   "goal": "We find: the mass in kilograms and grams.",
   "steps": [
-   "From 1 kg to 2 kg is 1,000 g. There are 10 small steps.",
-   "1,000 ÷ 10 = 100, so each step is 100 g.",
-   "Start at 1 kg, the last label before the arrow.",
-   "Count on: 100, 200, 300, 400, 500, 600, 700.",
-   "So the mass is 1 kg 700 g."
+   "Find 2 labeled marks: 1 kg and 2 kg. There are 10 small steps between them.",
+   "From 1 kg to 2 kg is 1,000 g. 10 steps make 1,000 g. Count in 100s up to 1,000. Each step is 100 g.",
+   "Start at 1 kg. Count on 7 steps of 100 g.",
+   "So 7 steps of 100 g make 700 g past 1 kg. The mass is 1 kg 700 g."
   ],
-  "why": "1 kg is 1,000 g, so 10 equal steps are 100 g each.",
+  "why": "The 10 equal steps share 1,000 g. We count on from the last label.",
   "say": [
    "Each step is 100 g.",
-   "I count on from 1 kg.",
-   "1 kg 700 g."
+   "I start at 1 kg.",
+   "I count on 7 steps.",
+   "The mass is 1 kg 700 g."
   ],
-  "answer": "The mass is 1 kg 700 g."
+  "answer": "1 kg 700 g"
  },
  "youdo-3": {
   "goal": "We find: the mass in kilograms and grams.",
   "steps": [
-   "From 2 kg to 3 kg is 1,000 g. There are 10 small steps.",
-   "1,000 ÷ 10 = 100, so each step is 100 g.",
-   "Start at 3 kg, the last label before the pointer.",
-   "Count on: 100, 200, 300, 400.",
-   "So the mass is 3 kg 400 g."
+   "Find 2 labeled marks: 2 kg and 3 kg. There are 10 small steps between them.",
+   "From 2 kg to 3 kg is 1,000 g. 10 steps make 1,000 g. Count in 100s up to 1,000. Each step is 100 g.",
+   "Start at 3 kg. Count on 4 steps of 100 g. The steps after 3 kg are the same size.",
+   "So 4 steps of 100 g make 400 g past 3 kg. The mass is 3 kg 400 g."
   ],
-  "why": "1 kg is 1,000 g, so 10 equal steps are 100 g each.",
+  "why": "The 10 equal steps share 1,000 g. We count on from the last label.",
   "say": [
    "Each step is 100 g.",
-   "I count on from 3 kg.",
-   "3 kg 400 g."
+   "I start at 3 kg.",
+   "I count on 4 steps.",
+   "The mass is 3 kg 400 g."
   ],
-  "answer": "The mass is 3 kg 400 g."
+  "answer": "3 kg 400 g"
  },
  "youdo-5": {
   "goal": "We find: the mass in kilograms and grams.",
   "steps": [
-   "From 2 kg to 3 kg is 1,000 g. There are 5 small steps.",
-   "1,000 ÷ 5 = 200, so each step is 200 g.",
-   "Start at 2 kg, the last label before the arrow.",
-   "Count on: 200, 400, 600.",
-   "So the mass is 2 kg 600 g."
+   "Find 2 labeled marks: 2 kg and 3 kg. There are 5 small steps between them.",
+   "From 2 kg to 3 kg is 1,000 g. 5 steps make 1,000 g. Count in 200s up to 1,000. Each step is 200 g.",
+   "Start at 2 kg. Count on 3 steps of 200 g.",
+   "So 3 steps of 200 g make 600 g past 2 kg. The mass is 2 kg 600 g."
   ],
-  "why": "1 kg is 1,000 g, so 5 equal steps are 200 g each.",
+  "why": "The 5 equal steps share 1,000 g. We count on from the last label.",
   "say": [
    "Each step is 200 g.",
-   "I count on from 2 kg.",
-   "2 kg 600 g."
+   "I start at 2 kg.",
+   "I count on 3 steps.",
+   "The mass is 2 kg 600 g."
   ],
-  "answer": "The mass is 2 kg 600 g."
+  "answer": "2 kg 600 g"
  },
  "pre-2": {
-  "goal": "We find: the mass the scale shows.",
+  "goal": "We find: the mass on the scale.",
   "steps": [
-   "Each long mark is 100 g.",
+   "Find the pointer.",
    "The pointer is right on a labeled mark.",
-   "Count from 0: 100, 200, 300.",
-   "So the mass is 300 g."
+   "So read the label. The mass is 300 g."
   ],
-  "why": "The pointer is on a labeled mark, so the label is the reading.",
+  "why": "When the pointer is on a label, the label is the reading.",
   "say": [
-   "I count in 100s.",
-   "100, 200, 300.",
+   "The pointer is on a label.",
+   "I read the label.",
    "The mass is 300 g."
   ],
-  "answer": "The mass is 300 g."
+  "answer": "300"
  },
  "youdo-0": {
-  "goal": "We find: the mass in kg.",
+  "goal": "We find: the mass on the scale.",
   "steps": [
-   "The numbers on this dial are kilograms.",
-   "The arrow is right on a labeled mark.",
-   "Read the label: 2.",
-   "So the mass is 2 kg."
+   "Find the pointer.",
+   "The pointer is right on a labeled mark.",
+   "So read the label. The mass is 2 kg."
   ],
-  "why": "The arrow is on a labeled mark, so the label is the reading.",
+  "why": "When the pointer is on a label, the label is the reading.",
   "say": [
-   "The numbers are kilograms.",
-   "The arrow is on 2.",
+   "The pointer is on a label.",
+   "I read the label.",
    "The mass is 2 kg."
   ],
-  "answer": "The mass is 2 kg."
+  "answer": "2 kg"
  },
  "warm-2": {
   "goal": "We find: 81 − 47.",

@@ -352,5 +352,20 @@
    "13/9 = 1 4/9."
   ],
   "answer": "13/9 = 1 4/9."
+ },
+ "pre-1": {
+  "goal": "We find: 2/7 + 3/7.",
+  "steps": [
+   "Shade 2 sevenths and then 3 sevenths more on a bar of 7 equal parts.",
+   "The parts are the same size. Add the numerators. The denominator stays 7.",
+   "So 2 + 3 = 5: 2/7 + 3/7 = 5/7."
+  ],
+  "why": "The parts are all sevenths. We count them, and the denominator stays 7.",
+  "say": [
+   "Sevenths stay sevenths.",
+   "I add the numerators.",
+   "The denominator stays 7."
+  ],
+  "answer": "5/7"
  }
 }

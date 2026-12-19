@@ -97,34 +97,33 @@
   "answer": "467 rounds to 470."
  },
  "ido-2": {
-  "goal": "We find: the total cost of the notebook and the pen.",
+  "goal": "We find: QR 4.50 + QR 2.25 = ?",
   "steps": [
-   "Write QR 4.50 and QR 2.25 in a chart: riyals, then dirhams.",
-   "Add the dirhams: 50 + 25 = 75 dh.",
-   "Add the riyals: 4 + 2 = 6 riyals.",
-   "So the total cost is QR 6.75."
+   "Draw a bar model. The parts are QR 4.50 and QR 2.25.",
+   "Add the riyals: QR 4 + QR 2 = QR 6.",
+   "Add the dirhams: 50 dh + 25 dh = 75 dh.",
+   "So the total is QR 6 and 75 dh. With a point, that is QR 6.75."
   ],
-  "why": "Total cost means both prices together, so we add riyals to riyals and dirhams to dirhams.",
+  "why": "Riyals add to riyals. Dirhams add to dirhams. The point sits between them.",
   "say": [
-   "Total means I add.",
-   "Dirhams: 50 and 25 is 75.",
-   "Riyals: 4 and 2 is 6."
+   "Add the riyals.",
+   "Add the dirhams.",
+   "QR 6.75."
   ],
   "answer": "QR 6.75"
  },
  "wedo-2": {
-  "goal": "We find: Ali's change from QR 10.",
+  "goal": "We find: QR 10 − QR 3.75 = ?",
   "steps": [
-   "Draw a number line. Start at QR 3.75.",
-   "Jump 25 dh to QR 4.00.",
-   "Jump QR 6 to QR 10.",
-   "Add the jumps: QR 6 and 25 dh.",
-   "So the change is QR 6.25."
+   "Draw a number line from QR 3.75 to QR 10.",
+   "Jump from QR 3.75 to QR 4: 25 dh.",
+   "Jump from QR 4 to QR 10: QR 6.",
+   "So the jumps make QR 6 and 25 dh. Ali's change is QR 6.25."
   ],
-  "why": "Change is the money back, so we count up from the price to the money given.",
+  "why": "Change is the gap from the price up to the money paid.",
   "say": [
-   "Change is money back.",
-   "Count up from QR 3.75.",
+   "Coins to the next riyal.",
+   "Then notes to QR 10.",
    "The change is QR 6.25."
   ],
   "answer": "QR 6.25"
@@ -290,5 +289,39 @@
    "350 + 475 = 825."
   ],
   "answer": "350 + 475 = 825."
+ },
+ "youdo-4": {
+  "goal": "We find: 3 × QR 2.50 = ?",
+  "steps": [
+   "Draw a bar model with 3 equal parts. Each part is QR 2.50.",
+   "Multiply the riyals: 3 × QR 2 = QR 6.",
+   "Multiply the dirhams: 3 × 50 dh = 150 dh.",
+   "150 dh is QR 1 and 50 dh. Exchange 100 dh for QR 1.",
+   "So QR 6 + QR 1 = QR 7. QR 7 and 50 dh is QR 7.50."
+  ],
+  "why": "Each one costs the same. Equal parts mean we multiply.",
+  "say": [
+   "3 equal parts.",
+   "Multiply riyals, then dirhams.",
+   "QR 7.50."
+  ],
+  "answer": "QR 7.50"
+ },
+ "youdo-7": {
+  "goal": "We find: 2 × QR 6.50, then the change from QR 20.",
+  "steps": [
+   "Draw a bar model. The whole is QR 20, Omar's money.",
+   "Riyals: 2 × QR 6 = QR 12. Dirhams: 2 × 50 dh = 100 dh.",
+   "Exchange 100 dh for QR 1. The cost is QR 13.",
+   "Count up from QR 13 to QR 20: 14, 15, 16, 17, 18, 19, 20.",
+   "So the jump is QR 7. The cost is QR 13. The change is QR 7."
+  ],
+  "why": "First we find the total cost. Then we count up to the money at the start.",
+  "say": [
+   "2 books cost QR 13.",
+   "Count up to QR 20.",
+   "The change is QR 7."
+  ],
+  "answer": "cost QR 13 · change QR 7"
  }
 }

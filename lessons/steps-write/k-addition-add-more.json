@@ -113,32 +113,36 @@
  "youdo-0": {
   "goal": "We find: how many frogs there are now.",
   "steps": [
-   "Draw a bar model. The parts are 2 and 4.",
-   "The whole is the ? box.",
-   "Add the parts: 2 + 4 = 6.",
-   "So there are 6 frogs now."
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 2 and 4.",
+   "Draw a Put together bar. The parts are 2 and 4. The whole is the ? box.",
+   "Add the parts: 2 + 4.",
+   "Start at 4. Count on 2.",
+   "So 2 + 4 = 6. There are 6 frogs now."
   ],
-  "why": "The whole is all the parts together, so we add.",
+  "why": "The whole is missing. We add the parts. Check: 6 − 4 = 2.",
   "say": [
-   "The ? is the whole.",
-   "I add the parts.",
-   "There are 6 frogs."
+   "The whole is missing.",
+   "2 + 4 = 6.",
+   "There are 6 frogs now."
   ],
   "answer": "2 + 4 = 6. There are 6 frogs."
  },
  "youdo-1": {
   "goal": "We find: how many children are on the bus now.",
   "steps": [
-   "Draw a bar model. The parts are 5 and 2.",
-   "The whole is the ? box.",
-   "Add the parts: 5 + 2 = 7.",
-   "So 7 children are on the bus now."
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 5 and 2.",
+   "Draw a Put together bar. The parts are 5 and 2. The whole is the ? box.",
+   "Add the parts: 5 + 2.",
+   "Start at 5. Count on 2.",
+   "So 5 + 2 = 7. 7 children are on the bus now."
   ],
-  "why": "The whole is all the parts together, so we add.",
+  "why": "The whole is missing. We add the parts. Check: 7 − 2 = 5.",
   "say": [
-   "The ? is the whole.",
-   "I add the parts.",
-   "There are 7 children."
+   "The whole is missing.",
+   "5 + 2 = 7.",
+   "7 children are on the bus now."
   ],
   "answer": "5 + 2 = 7. There are 7 children."
  },

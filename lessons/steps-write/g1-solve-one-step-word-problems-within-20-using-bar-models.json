@@ -97,205 +97,226 @@
  "exit-1": {
   "goal": "We find: how many cups are left.",
   "steps": [
-   "Draw a bar. The whole is 16. 7 break. The rest is ?.",
-   "Take the part from the whole: 16 − 7 = 9.",
-   "Check: 9 + 7 = 16.",
-   "So 9 cups are left."
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 16 and 7.",
+   "Draw a Take away bar. The whole is 16. 7 go away. The part that is left is the ? box.",
+   "Take the part from the whole: 16 − 7.",
+   "So 16 − 7 = 9. 9 cups are left."
   ],
-  "why": "The whole and one part are known, so we subtract to find the other part.",
+  "why": "A part is missing. We take the part we know from the whole. Check: 7 + 9 = 16.",
   "say": [
-   "The whole is 16.",
-   "A part is missing. Subtract.",
-   "16 − 7 = 9."
+   "A part is missing.",
+   "16 − 7 = 9.",
+   "9 cups are left."
   ],
   "answer": "16 − 7 = 9 cups."
  },
  "ido-0": {
   "goal": "We find: how many pens Sara has in all.",
   "steps": [
-   "Draw a bar. The parts are 8 and 5. The whole is ?.",
-   "Add the parts: 8 + 5 = 13.",
-   "So Sara has 13 pens in all."
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 8 and 5.",
+   "Draw a Put together bar. The parts are 8 and 5. The whole is the ? box.",
+   "Add the parts: 8 + 5.",
+   "Start at 8. Count on 5.",
+   "So 8 + 5 = 13. Sara has 13 pens in all."
   ],
-  "why": "The parts put together make the whole, so we add.",
+  "why": "The whole is missing. We add the parts. Check: 13 − 5 = 8.",
   "say": [
-   "The parts are 8 and 5.",
-   "The whole is missing. Add.",
-   "8 + 5 = 13."
+   "The whole is missing.",
+   "8 + 5 = 13.",
+   "Sara has 13 pens in all."
   ],
   "answer": "8 + 5 = 13 pens."
  },
  "ido-1": {
   "goal": "We find: how many dates are left.",
   "steps": [
-   "Draw a bar. The whole is 15. Ali eats 6. The rest is ?.",
-   "Take the part from the whole: 15 − 6 = 9.",
-   "Check: 9 + 6 = 15.",
-   "So 9 dates are left."
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 15 and 6.",
+   "Draw a Take away bar. The whole is 15. 6 go away. The part that is left is the ? box.",
+   "Take the part from the whole: 15 − 6.",
+   "So 15 − 6 = 9. 9 dates are left."
   ],
-  "why": "The whole and one part are known, so we subtract to find the other part.",
+  "why": "A part is missing. We take the part we know from the whole. Check: 6 + 9 = 15.",
   "say": [
-   "The whole is 15.",
-   "A part is missing. Subtract.",
-   "15 − 6 = 9."
+   "A part is missing.",
+   "15 − 6 = 9.",
+   "9 dates are left."
   ],
   "answer": "15 − 6 = 9 dates."
  },
  "ido-2": {
   "goal": "We find: how many more stickers Omar has than Mona.",
   "steps": [
-   "Draw 2 bars. Omar: 12. Mona: 7. The extra bit is ?.",
-   "Find the difference: 12 − 7 = 5.",
-   "Check: 7 + 5 = 12.",
-   "So Omar has 5 more stickers."
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 12 and 7.",
+   "Draw a Compare bar: 2 bars that start together. Omar: 12. Mona: 7. The extra piece of the long bar is the ? box.",
+   "Find the difference: 12 − 7.",
+   "So 12 − 7 = 5. Omar has 5 more stickers."
   ],
-  "why": "The bars start together, so the extra bit of the long bar is the difference.",
+  "why": "The extra piece of the long bar is the difference. Check: 7 + 5 = 12.",
   "say": [
-   "The bars start together.",
-   "The extra bit is the difference.",
-   "12 − 7 = 5."
+   "I find the extra piece.",
+   "12 − 7 = 5.",
+   "Omar has 5 more stickers."
   ],
   "answer": "12 − 7 = 5 more stickers."
  },
  "wedo-0": {
   "goal": "We find: how many children are on the bus now.",
   "steps": [
-   "Draw a bar. The parts are 9 and 7. The whole is ?.",
-   "Add the parts: 9 + 7 = 16.",
-   "So 16 children are on the bus now."
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 9 and 7.",
+   "Draw a Put together bar. The parts are 9 and 7. The whole is the ? box.",
+   "Add the parts: 9 + 7.",
+   "Start at 9. Count on 7.",
+   "So 9 + 7 = 16. 16 children are on the bus now."
   ],
-  "why": "The parts put together make the whole, so we add.",
+  "why": "The whole is missing. We add the parts. Check: 16 − 7 = 9.",
   "say": [
-   "The parts are 9 and 7.",
-   "The whole is missing. Add.",
-   "9 + 7 = 16."
+   "The whole is missing.",
+   "9 + 7 = 16.",
+   "16 children are on the bus now."
   ],
   "answer": "9 + 7 = 16 children."
  },
  "wedo-1": {
   "goal": "We find: how many balloons are left.",
   "steps": [
-   "Draw a bar. The whole is 14. 5 pop. The rest is ?.",
-   "Take the part from the whole: 14 − 5 = 9.",
-   "Check: 9 + 5 = 14.",
-   "So 9 balloons are left."
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 14 and 5.",
+   "Draw a Take away bar. The whole is 14. 5 go away. The part that is left is the ? box.",
+   "Take the part from the whole: 14 − 5.",
+   "So 14 − 5 = 9. 9 balloons are left."
   ],
-  "why": "The whole and one part are known, so we subtract to find the other part.",
+  "why": "A part is missing. We take the part we know from the whole. Check: 5 + 9 = 14.",
   "say": [
-   "The whole is 14.",
-   "A part is missing. Subtract.",
-   "14 − 5 = 9."
+   "A part is missing.",
+   "14 − 5 = 9.",
+   "9 balloons are left."
   ],
   "answer": "14 − 5 = 9 balloons."
  },
  "wedo-3": {
   "goal": "We find: how many cars Saad has.",
   "steps": [
-   "Draw a bar for Bilal: 10.",
-   "Draw a bar for Saad: the same and 4 more.",
-   "Saad has 4 more: 10 + 4 = 14.",
-   "So Saad has 14 cars."
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 10 and 4.",
+   "Draw a Compare bar. Bilal’s bar is 10. Saad’s bar is the same and 4 more. Saad’s bar is the ? box.",
+   "Saad has 4 more: 10 + 4.",
+   "Start at 10. Count on 4.",
+   "So 10 + 4 = 14. Saad has 14 cars."
   ],
-  "why": "Saad's bar is Bilal's 10 and 4 more, so we add.",
+  "why": "The bar we find is the other bar and some more. The whole bar is missing. Check: 14 − 4 = 10.",
   "say": [
-   "Saad has 4 more.",
-   "Bilal's 10 and 4 more.",
-   "10 + 4 = 14."
+   "The whole is missing.",
+   "10 + 4 = 14.",
+   "Saad has 14 cars."
   ],
   "answer": "10 + 4 = 14 cars."
  },
  "youdo-0": {
   "goal": "We find: how many apples there are in all.",
   "steps": [
-   "Draw a bar. The parts are 7 and 6. The whole is ?.",
-   "Add the parts: 7 + 6 = 13.",
-   "So there are 13 apples in all."
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 7 and 6.",
+   "Draw a Put together bar. The parts are 7 and 6. The whole is the ? box.",
+   "Add the parts: 7 + 6.",
+   "Start at 7. Count on 6.",
+   "So 7 + 6 = 13. There are 13 apples in all."
   ],
-  "why": "The parts put together make the whole, so we add.",
+  "why": "The whole is missing. We add the parts. Check: 13 − 6 = 7.",
   "say": [
-   "The parts are 7 and 6.",
-   "The whole is missing. Add.",
-   "7 + 6 = 13."
+   "The whole is missing.",
+   "7 + 6 = 13.",
+   "There are 13 apples in all."
   ],
   "answer": "7 + 6 = 13 apples."
  },
  "youdo-1": {
   "goal": "We find: how many birds are left.",
   "steps": [
-   "Draw a bar. The whole is 12. 4 fly away. The rest is ?.",
-   "Take the part from the whole: 12 − 4 = 8.",
-   "Check: 8 + 4 = 12.",
-   "So 8 birds are left."
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 12 and 4.",
+   "Draw a Take away bar. The whole is 12. 4 go away. The part that is left is the ? box.",
+   "Take the part from the whole: 12 − 4.",
+   "So 12 − 4 = 8. 8 birds are left."
   ],
-  "why": "The whole and one part are known, so we subtract to find the other part.",
+  "why": "A part is missing. We take the part we know from the whole. Check: 4 + 8 = 12.",
   "say": [
-   "The whole is 12.",
-   "A part is missing. Subtract.",
-   "12 − 4 = 8."
+   "A part is missing.",
+   "12 − 4 = 8.",
+   "8 birds are left."
   ],
   "answer": "12 − 4 = 8 birds."
  },
  "youdo-2": {
   "goal": "We find: how many cubes Rami has in all.",
   "steps": [
-   "Draw a bar. The parts are 5 and 9. The whole is ?.",
-   "Add the parts: 5 + 9 = 14.",
-   "So Rami has 14 cubes in all."
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 5 and 9.",
+   "Draw a Put together bar. The parts are 5 and 9. The whole is the ? box.",
+   "Add the parts: 5 + 9.",
+   "Start at 9. Count on 5.",
+   "So 5 + 9 = 14. Rami has 14 cubes in all."
   ],
-  "why": "The parts put together make the whole, so we add.",
+  "why": "The whole is missing. We add the parts. Check: 14 − 9 = 5.",
   "say": [
-   "The parts are 5 and 9.",
-   "The whole is missing. Add.",
-   "5 + 9 = 14."
+   "The whole is missing.",
+   "5 + 9 = 14.",
+   "Rami has 14 cubes in all."
   ],
   "answer": "5 + 9 = 14 cubes."
  },
  "youdo-3": {
   "goal": "We find: how many children are girls.",
   "steps": [
-   "Draw a bar. The whole is 17. 8 are boys. The rest is ?.",
-   "Take the part from the whole: 17 − 8 = 9.",
-   "Check: 9 + 8 = 17.",
-   "So 9 children are girls."
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 17 and 8.",
+   "Draw a Take away bar. The whole is 17. One part is 8. The other part is the ? box.",
+   "Take the part from the whole: 17 − 8.",
+   "So 17 − 8 = 9. 9 children are girls."
   ],
-  "why": "The whole and one part are known, so we subtract to find the other part.",
+  "why": "A part is missing. We take the part we know from the whole. Check: 8 + 9 = 17.",
   "say": [
-   "The whole is 17.",
-   "A part is missing. Subtract.",
-   "17 − 8 = 9."
+   "A part is missing.",
+   "17 − 8 = 9.",
+   "9 children are girls."
   ],
   "answer": "17 − 8 = 9 girls."
  },
  "youdo-4": {
   "goal": "We find: how many fewer stickers Lulwa has than Asma.",
   "steps": [
-   "Draw 2 bars. Asma: 16. Lulwa: 9. The extra bit is ?.",
-   "Find the difference: 16 − 9 = 7.",
-   "Check: 9 + 7 = 16.",
-   "So Lulwa has 7 fewer stickers."
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 16 and 9.",
+   "Draw a Compare bar: 2 bars that start together. Asma: 16. Lulwa: 9. The extra piece of the long bar is the ? box.",
+   "Find the difference: 16 − 9.",
+   "So 16 − 9 = 7. Lulwa has 7 fewer stickers."
   ],
-  "why": "The bars start together, so the extra bit of the long bar is the difference.",
+  "why": "The extra piece of the long bar is the difference. Check: 9 + 7 = 16.",
   "say": [
-   "The bars start together.",
-   "The extra bit is the difference.",
-   "16 − 9 = 7."
+   "I find the extra piece.",
+   "16 − 9 = 7.",
+   "Lulwa has 7 fewer stickers."
   ],
   "answer": "16 − 9 = 7 fewer stickers."
  },
  "youdo-6": {
   "goal": "We find: how many fish were in the tank at first.",
   "steps": [
-   "Draw a bar. The whole is 13. One part is 6.",
-   "The part at first is ?.",
-   "Take the part from the whole: 13 − 6 = 7.",
-   "Check: 7 + 6 = 13.",
-   "So there were 7 fish at first."
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 6 and 13.",
+   "Draw a Put together bar. The whole is 13. One part is 6. The ? box is the part at first.",
+   "Take the part from the whole: 13 − 6.",
+   "So 13 − 6 = 7. There were 7 fish at first."
   ],
-  "why": "13 is the whole and 6 is a part, so we subtract to find the first part.",
+  "why": "A part is missing. We take the part we know from the whole. Check: 6 + 7 = 13.",
   "say": [
-   "13 is the whole.",
-   "The first part is missing.",
-   "13 − 6 = 7."
+   "A part is missing.",
+   "13 − 6 = 7.",
+   "There were 7 fish at first."
   ],
   "answer": "? + 6 = 13, so ? = 7. There were 7 fish at first."
  },
@@ -328,5 +349,40 @@
    "5 + 5 = 10."
   ],
   "answer": "2 + 3 + 5 = 10."
+ },
+ "exit-0": {
+  "goal": "We find: how many pencils there are now.",
+  "steps": [
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 11 and 3.",
+   "Draw a Put together bar. The parts are 11 and 3. The whole is the ? box.",
+   "Add the parts: 11 + 3.",
+   "Start at 11. Count on 3.",
+   "So 11 + 3 = 14. The bar shows 11, 3 and 14. There are 14 pencils now."
+  ],
+  "why": "The whole is missing. We add the parts. Check: 14 − 3 = 11.",
+  "say": [
+   "The whole is missing.",
+   "11 + 3 = 14."
+  ],
+  "answer": "Bar: ? on top, 11 and 3 below. 11 + 3 = 14 pencils.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "youdo-5": {
+  "goal": "We find: how many cars there are in all.",
+  "steps": [
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 7 and 8.",
+   "Draw a Put together bar. The parts are 7 and 8. The whole is the ? box.",
+   "Add the parts: 7 + 8.",
+   "Start at 8. Count on 7.",
+   "So 7 + 8 = 15. The bar shows 7, 8 and 15. There are 15 cars in all."
+  ],
+  "why": "The whole is missing. We add the parts. Check: 15 − 8 = 7.",
+  "say": [
+   "The whole is missing.",
+   "7 + 8 = 15."
+  ],
+  "answer": "Whole ?, parts 7 and 8. 7 + 8 = 15 cars."
  }
 }

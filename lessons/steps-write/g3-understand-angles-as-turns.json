@@ -48,10 +48,10 @@
  "exit-0": {
   "goal": "We find: the size and the direction of the turn.",
   "steps": [
-   "The arrow starts pointing up. It ends pointing right.",
-   "The dashed lines cut the circle into 4 quarters.",
-   "Follow the blue arrow from up to right. Count the quarters: 1.",
-   "Clockwise is the way clock hands go. Up to right goes that way.",
+   "The gray arrow is the start, up. The red arrow is the end, right.",
+   "Follow the blue arrow. Count the quarters: 1.",
+   "Clockwise is the way clock hands go. Counterclockwise is the other way.",
+   "The blue arrow goes the way clock hands go.",
    "So it is a quarter turn clockwise."
   ],
   "why": "Up to right is 1 of 4 quarters, the way clock hands go.",
@@ -66,10 +66,10 @@
  "exit-1": {
   "goal": "We find: which way I face after a half turn.",
   "steps": [
-   "N, E, S, W go round the circle clockwise. I start at N.",
-   "Each quarter turn moves 1 letter.",
-   "A half turn is 2 quarter turns. Move 2 letters: N, E, S.",
-   "So I face south."
+   "I start facing north. Each quarter turn moves 1 letter around the circle.",
+   "A half turn is 2 quarter turns.",
+   "Move 2 letters.",
+   "So N, E, S. I face south."
   ],
   "why": "A half turn is 2 quarter turns, so we face the opposite way.",
   "say": [
@@ -84,13 +84,12 @@
   "goal": "We find: the size and the direction of the turn.",
   "steps": [
    "The gray arrow is the start. The red arrow is the end.",
-   "The dashed lines cut the circle into 4 quarters.",
-   "Follow the blue arrow. Count the quarters: 1. That is a quarter turn.",
+   "Follow the blue arrow. Count the quarters: 1.",
    "Clockwise is the way clock hands go. Counterclockwise is the other way.",
-   "The blue arrow goes the way clock hands go: clockwise.",
+   "The blue arrow goes the way clock hands go.",
    "So it is a quarter turn clockwise."
   ],
-  "why": "The blue arrow goes round 1 of 4 quarters, the way clock hands go.",
+  "why": "The blue arrow goes around 1 of 4 quarters, the way clock hands go.",
   "say": [
    "Up to right is 1 quarter.",
    "The way clock hands go.",
@@ -102,11 +101,10 @@
   "goal": "We find: the size and the direction of the turn.",
   "steps": [
    "The gray arrow is the start. The red arrow is the end.",
-   "The dashed lines cut the circle into 4 quarters.",
-   "Follow the blue arrow. Count the quarters: 2. That is a half turn.",
+   "Follow the blue arrow. Count the quarters: 2.",
    "Clockwise is the way clock hands go. Counterclockwise is the other way.",
-   "The blue arrow goes the other way: counterclockwise.",
-   "So it is a half turn counterclockwise."
+   "The blue arrow goes the other way.",
+   "So 2 quarters make a half turn. It is a half turn counterclockwise."
   ],
   "why": "2 quarters make a half turn, and the arrow goes against the clock hands.",
   "say": [
@@ -119,14 +117,14 @@
  "ido-2": {
   "goal": "We find: which way Mo faces after a quarter turn clockwise.",
   "steps": [
-   "N, E, S, W go round the circle clockwise. Mo starts at N.",
-   "Each quarter turn moves 1 letter.",
-   "Move 1 letter clockwise, the way clock hands go: N to E.",
-   "So Mo faces east."
+   "Mo starts facing north. Each quarter turn moves 1 letter around the circle.",
+   "N, E, S, W go around the circle clockwise.",
+   "Move 1 letter clockwise, the way clock hands go.",
+   "So N to E. Mo faces east."
   ],
-  "why": "A quarter turn clockwise moves 1 letter round the compass, from N to E.",
+  "why": "A quarter turn clockwise moves 1 letter around the compass, from N to E.",
   "say": [
-   "Clockwise is the clock hands' way.",
+   "Clockwise is the way clock hands go.",
    "North, then east.",
    "Mo faces east."
   ],
@@ -135,10 +133,10 @@
  "youdo-3": {
   "goal": "We find: which way Sara faces after a half turn.",
   "steps": [
-   "N, E, S, W go round the circle clockwise. Sara starts at E.",
-   "Each quarter turn moves 1 letter.",
-   "A half turn is 2 quarter turns. Move 2 letters: E, S, W.",
-   "So Sara faces west."
+   "Sara starts facing east. Each quarter turn moves 1 letter around the circle.",
+   "A half turn is 2 quarter turns.",
+   "Move 2 letters.",
+   "So E, S, W. Sara faces west."
   ],
   "why": "A half turn is 2 quarter turns, so Sara faces the opposite way.",
   "say": [
@@ -151,10 +149,11 @@
  "youdo-6": {
   "goal": "We find: which way Ali faces after each turn.",
   "steps": [
-   "N, E, S, W go round the circle clockwise. Ali starts at N.",
-   "Turn 1: a quarter turn clockwise moves 1 letter. N to E.",
-   "Turn 2: start at E. A half turn moves 2 letters: E, S, W.",
-   "So Ali faces east after turn 1 and west after turn 2."
+   "Ali starts facing north. Each quarter turn moves 1 letter around the circle.",
+   "Turn 1: a quarter turn clockwise moves 1 letter from N.",
+   "A half turn is 2 quarter turns.",
+   "Turn 2: start from the new letter. Move 2 letters more.",
+   "So N to E, then E, S, W. Ali faces east after turn 1 and west after turn 2."
   ],
   "why": "Each quarter turn moves 1 letter, so we do 1 turn at a time.",
   "say": [

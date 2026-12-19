@@ -80,15 +80,18 @@
  "wedo-1": {
   "goal": "We find: how many pencils Omar and Ali have altogether.",
   "steps": [
-   "Draw a bar. The parts are 46 and 23. The whole is ?.",
-   "Add the parts: 46 + 23 = 69.",
-   "So Omar and Ali have 69 pencils altogether."
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 46 and 23.",
+   "Draw a Put together bar. The parts are 46 and 23. The whole is the ? box.",
+   "Add the parts: 46 + 23.",
+   "Add the ones. Then add the tens.",
+   "So 46 + 23 = 69. Omar and Ali have 69 pencils altogether."
   ],
-  "why": "The parts put together make the whole, so we add.",
+  "why": "The whole is missing. We add the parts. Check: 69 − 23 = 46.",
   "say": [
-   "The parts are 46 and 23.",
-   "The whole is missing. Add.",
-   "46 + 23 = 69."
+   "The whole is missing.",
+   "46 + 23 = 69.",
+   "Omar and Ali have 69 pencils altogether."
   ],
   "answer": "46 + 23 = 69 pencils."
  },
@@ -177,5 +180,39 @@
    "17 + 32 = 49."
   ],
   "answer": "21 + 13 = 34 and 17 + 32 = 49."
+ },
+ "wedo-3": {
+  "goal": "We find: how many marbles Khalid has, then how many altogether.",
+  "steps": [
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 12 and 13.",
+   "Draw a Compare bar. Mariam’s bar is 12. Khalid’s bar is the same and 13 more. Both bars together are the ? box.",
+   "Step 1: Khalid has 13 more than Mariam: 12 + 13 = 25.",
+   "Step 2: add Mariam’s 12 and 25.",
+   "So 12 + 25 = 37. Khalid has 25 marbles. They have 37 marbles altogether."
+  ],
+  "why": "Step 1 finds the second bar. Both bars together make the whole.",
+  "say": [
+   "Step 1: 12 + 13 = 25.",
+   "Step 2: 12 + 25 = 37."
+  ],
+  "answer": "Khalid has 25. Altogether 12 + 25 = 37."
+ },
+ "youdo-3": {
+  "goal": "We find: how many stickers Noor has, then how many altogether.",
+  "steps": [
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 11 and 14.",
+   "Draw a Compare bar. Hamad’s bar is 11. Noor’s bar is the same and 14 more. Both bars together are the ? box.",
+   "Step 1: Noor has 14 more than Hamad: 11 + 14 = 25.",
+   "Step 2: add Hamad’s 11 and 25.",
+   "So 11 + 25 = 36. Noor has 25 stickers. They have 36 stickers altogether."
+  ],
+  "why": "Step 1 finds the second bar. Both bars together make the whole.",
+  "say": [
+   "Step 1: 11 + 14 = 25.",
+   "Step 2: 11 + 25 = 36."
+  ],
+  "answer": "Noor has 25. Altogether 36."
  }
 }

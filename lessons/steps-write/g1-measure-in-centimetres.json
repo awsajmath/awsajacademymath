@@ -66,14 +66,13 @@
   "goal": "We find: how many cubes long the marker is.",
   "steps": [
    "The cubes start at one end of the marker. There are no gaps.",
-   "Touch each cube once and count.",
-   "The last number we say is 9.",
-   "So the marker is 9 cubes long."
+   "Touch each cube under the marker once and count.",
+   "So there are 9 cubes. The marker is 9 cubes long."
   ],
-  "why": "The cubes are the same size and touch, so each cube is 1 unit.",
+  "why": "The cubes are all the same size with no gaps. The count is the length.",
   "say": [
-   "No gaps between the cubes.",
-   "Touch each cube once.",
+   "Start at one end.",
+   "No gaps.",
    "It is 9 cubes long."
   ],
   "answer": "The marker is 9 cubes long.",
@@ -83,14 +82,13 @@
   "goal": "We find: how many cubes long the pencil is.",
   "steps": [
    "The cubes start at one end of the pencil. There are no gaps.",
-   "Touch each cube once and count.",
-   "The last number we say is 8.",
-   "So the pencil is 8 cubes long."
+   "Touch each cube under the pencil once and count.",
+   "So there are 8 cubes. The pencil is 8 cubes long."
   ],
-  "why": "The cubes are the same size and touch, so each cube is 1 unit.",
+  "why": "The cubes are all the same size with no gaps. The count is the length.",
   "say": [
-   "No gaps between the cubes.",
-   "Touch each cube once.",
+   "Start at one end.",
+   "No gaps.",
    "It is 8 cubes long."
   ],
   "answer": "The pencil is 8 cubes long.",
@@ -99,15 +97,13 @@
  "pre-0": {
   "goal": "We find: how many cubes long the pencil is.",
   "steps": [
-   "The cubes start at one end of the pencil. There are no gaps.",
-   "Touch each cube once and count.",
-   "The last number we say is 4.",
-   "So the pencil is 4 cubes long."
+   "Count the cubes under the pencil, from one end to the other.",
+   "So there are 4 cubes. The pencil is 4 cubes long."
   ],
-  "why": "The cubes are the same size and touch, so each cube is 1 unit.",
+  "why": "The cubes are all the same size with no gaps. The count is the length.",
   "say": [
-   "No gaps between the cubes.",
-   "Touch each cube once.",
+   "Start at one end.",
+   "Touch each one once.",
    "It is 4 cubes long."
   ],
   "answer": "The pencil is 4 cubes long.",
@@ -117,14 +113,13 @@
   "goal": "We find: how many cubes long the crayon is.",
   "steps": [
    "The cubes start at one end of the crayon. There are no gaps.",
-   "Touch each cube once and count.",
-   "The last number we say is 6.",
-   "So the crayon is 6 cubes long."
+   "Touch each cube under the crayon once and count.",
+   "So there are 6 cubes. The crayon is 6 cubes long."
   ],
-  "why": "The cubes are the same size and touch, so each cube is 1 unit.",
+  "why": "The cubes are all the same size with no gaps. The count is the length.",
   "say": [
-   "No gaps between the cubes.",
-   "Touch each cube once.",
+   "Start at one end.",
+   "No gaps.",
    "It is 6 cubes long."
   ],
   "answer": "The crayon is 6 cubes long.",
@@ -134,14 +129,13 @@
   "goal": "We find: how many cubes long the eraser is.",
   "steps": [
    "The cubes start at one end of the eraser. There are no gaps.",
-   "Touch each cube once and count.",
-   "The last number we say is 4.",
-   "So the eraser is 4 cubes long."
+   "Touch each cube under the eraser once and count.",
+   "So there are 4 cubes. The eraser is 4 cubes long."
   ],
-  "why": "The cubes are the same size and touch, so each cube is 1 unit.",
+  "why": "The cubes are all the same size with no gaps. The count is the length.",
   "say": [
-   "No gaps between the cubes.",
-   "Touch each cube once.",
+   "Start at one end.",
+   "No gaps.",
    "It is 4 cubes long."
   ],
   "answer": "The eraser is 4 cubes long.",
@@ -151,14 +145,13 @@
   "goal": "We find: how many cubes long the pencil is.",
   "steps": [
    "The cubes start at one end of the pencil. There are no gaps.",
-   "Touch each cube once and count.",
-   "The last number we say is 11.",
-   "So the pencil is 11 cubes long."
+   "Touch each cube under the pencil once and count.",
+   "So there are 11 cubes. The pencil is 11 cubes long."
   ],
-  "why": "The cubes are the same size and touch, so each cube is 1 unit.",
+  "why": "The cubes are all the same size with no gaps. The count is the length.",
   "say": [
-   "No gaps between the cubes.",
-   "Touch each cube once.",
+   "Start at one end.",
+   "No gaps.",
    "It is 11 cubes long."
   ],
   "answer": "The pencil is 11 cubes long.",
@@ -170,8 +163,7 @@
    "The stick does not start at the first cube.",
    "It starts over cube 4.",
    "Count only the cubes under the stick. Touch each one once.",
-   "There are 7 cubes under the stick.",
-   "So the stick is 7 cubes long."
+   "So 7 cubes are under the stick. The stick is 7 cubes long."
   ],
   "why": "Only the cubes under the stick are its length.",
   "say": [
@@ -181,5 +173,22 @@
   ],
   "answer": "The stick is 7 cubes long.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "exit-1": {
+  "goal": "We find: how many cubes long the line is.",
+  "steps": [
+   "The line does not start at the first cube.",
+   "It starts over cube 3.",
+   "Count only the cubes under the line. Touch each one once.",
+   "So 6 cubes are under the line. The line is 6 cubes long."
+  ],
+  "why": "Only the cubes under the line are its length.",
+  "say": [
+   "It starts over cube 3.",
+   "Count only the cubes under it.",
+   "It is 6 cubes long."
+  ],
+  "answer": "The line is 6 cubes long.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
  }
 }

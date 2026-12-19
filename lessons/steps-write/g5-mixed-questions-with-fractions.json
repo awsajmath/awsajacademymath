@@ -14,34 +14,34 @@
   "answer": "63 ÷ 9 = 7."
  },
  "pre-0": {
-  "goal": "We find: 2 thirds + 2 thirds.",
+  "goal": "We find: 2/3 + 2/3.",
   "steps": [
-   "Shade 2 thirds on a bar of 3 equal parts.",
-   "Shade 2 thirds more. You need a second bar.",
-   "The parts are the same size: add the numerators. 2 + 2 = 4.",
-   "4 thirds is 1 whole and 1 third more.",
-   "So 2/3 + 2/3 = 4/3 = 1 1/3."
+   "Shade 2 thirds and then 2 thirds more on 2 bars of 3 equal parts.",
+   "The parts are the same size. Add the numerators. The denominator stays 3.",
+   "3 thirds make 1 whole. Ring the full bar.",
+   "So 2 + 2 = 4: 2/3 + 2/3 = 4/3 = 1 1/3."
   ],
-  "why": "The parts are the same size, so we count them; 3 thirds make 1 whole.",
+  "why": "The parts are all thirds. We count them, and the denominator stays 3. 3 thirds make 1 whole.",
   "say": [
-   "2 thirds plus 2 thirds",
-   "4 thirds",
-   "1 whole and 1 third"
+   "Thirds stay thirds.",
+   "I add the numerators.",
+   "The denominator stays 3.",
+   "3 thirds make 1 whole."
   ],
   "answer": "4/3 = 1 1/3"
  },
  "warm-1": {
   "goal": "We find: 5 eighths − 2 eighths.",
   "steps": [
-   "Shade 5 eighths on a bar of 8 equal parts.",
-   "Cross out 2 of the 5 eighths: 3 eighths are left.",
-   "The parts are the same size: 5 − 2 = 3.",
-   "So 5/8 − 2/8 = 3/8. The denominator stays 8."
+   "Shade 5 eighths on a bar of 8 equal parts. Cross out 2 eighths.",
+   "The parts are the same size. Subtract the numerators. The denominator stays 8.",
+   "So 5 − 2 = 3: 5 eighths − 2 eighths = 3 eighths."
   ],
-  "why": "The parts are the same size, so we take away parts and the denominator stays the same.",
+  "why": "The parts are all eighths. We take some away, and the denominator stays 8.",
   "say": [
-   "5 eighths take away 2 eighths",
-   "3 eighths are left"
+   "Eighths stay eighths.",
+   "I subtract the numerators.",
+   "The denominator stays 8."
   ],
   "answer": "3 eighths (3/8)"
  },

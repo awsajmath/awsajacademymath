@@ -354,14 +354,14 @@
   "steps": [
    "Each gate is 5 marks: 4 marks and 1 across.",
    "There is 1 gate and 3 single marks.",
-   "Count the gates in 5s, then the ones: 5, 6, 7, 8.",
-   "So there are 8 tally marks."
+   "Count the gates in 5s. Then count on the single marks in 1s.",
+   "So 5, 6, 7, 8. There are 8 tally marks."
   ],
-  "why": "Each gate is 5, so we count the gates in 5s and then the single marks.",
+  "why": "A gate is a group of 5, so we count in 5s, then count on the ones.",
   "say": [
-   "A gate is 5 marks.",
-   "Count gates in 5s, then 1s.",
-   "5, 6, 7, 8."
+   "A gate is 5.",
+   "Count in 5s, then count on.",
+   "There are 8 tally marks."
   ],
   "answer": "There are 8 tally marks."
  }

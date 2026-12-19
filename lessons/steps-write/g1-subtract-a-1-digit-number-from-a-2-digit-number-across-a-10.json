@@ -116,18 +116,17 @@
   "answer": "No. 34 − 7 = 27."
  },
  "warm-2": {
-  "goal": "We find: the total of 25 dh and 5 dh.",
+  "goal": "We find: 25 dh + 5 dh = ?",
   "steps": [
-   "Draw a bar model. The parts are 25 dh and 5 dh.",
-   "The whole is the total.",
-   "Start at 25. Count on 5: 25 + 5 = 30.",
-   "So the total is 30 dirhams."
+   "Start at 25 dh, the bigger amount.",
+   "Count on 5 dh.",
+   "So 25 dh + 5 dh = 30 dh. That is 30 dirhams."
   ],
-  "why": "The parts together make the whole, so we add them.",
+  "why": "We start with the biggest coin, then count on the rest.",
   "say": [
-   "Count the value of each coin.",
-   "25 and 5 more",
-   "is 30 dirhams."
+   "Start at 25 dh.",
+   "Count on 5.",
+   "30 dirhams."
   ],
   "answer": "30 dirhams"
  },

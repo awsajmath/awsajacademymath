@@ -63,16 +63,15 @@
  "warm-1": {
   "goal": "We find: 2 ninths + 5 ninths.",
   "steps": [
-   "Shade 2 ninths on a bar of 9 equal parts.",
-   "Shade 5 ninths more.",
-   "The parts are the same size: add the numerators. 2 + 5 = 7.",
-   "So 2/9 + 5/9 = 7/9. The denominator stays 9."
+   "Shade 2 ninths and then 5 ninths more on a bar of 9 equal parts.",
+   "The parts are the same size. Add the numerators. The denominator stays 9.",
+   "So 2 + 5 = 7: 2 ninths + 5 ninths = 7 ninths."
   ],
-  "why": "The parts are the same size, so we count them and the denominator stays the same.",
+  "why": "The parts are all ninths. We count them, and the denominator stays 9.",
   "say": [
-   "2 ninths plus 5 ninths",
-   "Add the numerators",
-   "The denominator stays 9"
+   "Ninths stay ninths.",
+   "I add the numerators.",
+   "The denominator stays 9."
   ],
   "answer": "7 ninths (7/9)"
  },

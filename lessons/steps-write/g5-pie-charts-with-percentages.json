@@ -294,5 +294,20 @@
    "8 × 4 = 32."
   ],
   "answer": "40% = 32 (8 × 4)"
+ },
+ "warm-3": {
+  "goal": "We decide: the type of a 120° angle.",
+  "steps": [
+   "A right angle is 90°. A straight line is 180°.",
+   "120° is more than 90° and less than 180°.",
+   "So 120° is obtuse. Circle obtuse."
+  ],
+  "why": "An obtuse angle is more than 90° and less than 180°.",
+  "say": [
+   "Compare with 90° and 180°.",
+   "120 is between them.",
+   "120° is obtuse."
+  ],
+  "answer": "120° is obtuse."
  }
 }

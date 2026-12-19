@@ -48,12 +48,12 @@
  "ido-2": {
   "goal": "We find: the reflex angle when the small angle is 140°.",
   "steps": [
-   "The small angle and the reflex angle make a full turn: 360°.",
+   "The small angle and the reflex angle go all the way around.",
+   "A full turn is 360°.",
    "Take 140° from 360°.",
-   "360° − 140° = 220°.",
-   "So the reflex angle is 220°."
+   "So 360° − 140° = 220°. The reflex angle is 220°."
   ],
-  "why": "The 2 angles go all the way round, so the reflex angle is the rest of 360°.",
+  "why": "The 2 angles go all the way around, so the reflex angle is the rest of 360°.",
   "say": [
    "A full turn is 360°.",
    "Reflex is the rest of the turn.",
@@ -66,8 +66,8 @@
   "steps": [
    "A full turn is 360°.",
    "A right angle is 1 of 4 equal parts of a full turn.",
-   "Share 360° into 4 equal parts: 360 ÷ 4 = 90.",
-   "So a right angle is 90°."
+   "Share 360° into 4 equal parts: 360 ÷ 4.",
+   "So 360 ÷ 4 = 90. A right angle is 90°."
   ],
   "why": "4 right angles make a full turn, so each one is a quarter of 360°.",
   "say": [
@@ -83,8 +83,8 @@
   "steps": [
    "A straight line is a half turn: 2 right angles.",
    "Each right angle is 90°.",
-   "Add: 90° + 90° = 180°.",
-   "So a straight line is 180°."
+   "Add: 90° + 90°.",
+   "So 90° + 90° = 180°. A straight line is 180°."
   ],
   "why": "2 right angles side by side make a straight line.",
   "say": [
@@ -97,12 +97,12 @@
  "youdo-6": {
   "goal": "We find: the reflex angle when the small angle is 70°.",
   "steps": [
-   "The small angle and the reflex angle make a full turn: 360°.",
+   "The small angle and the reflex angle go all the way around.",
+   "A full turn is 360°.",
    "Take 70° from 360°.",
-   "360° − 70° = 290°.",
-   "So the reflex angle is 290°."
+   "So 360° − 70° = 290°. The reflex angle is 290°."
   ],
-  "why": "The 2 angles go all the way round, so the reflex angle is the rest of 360°.",
+  "why": "The 2 angles go all the way around, so the reflex angle is the rest of 360°.",
   "say": [
    "A full turn is 360°.",
    "Use 360, not 180.",
@@ -252,5 +252,86 @@
    "Join the dot to the mark."
   ],
   "answer": "Mark 65 on the scale that starts at the 0 on the line (the 0 on the right), then join the dot to the mark: an acute angle of 65°."
+ },
+ "ido-0": {
+  "goal": "We decide: the name of the angle.",
+  "steps": [
+   "Put a paper corner on the angle, one side on a line.",
+   "The gold line is a straight line: 2 right angles.",
+   "Acute is smaller than a right angle. Obtuse is between a right angle and a straight line. Reflex is bigger than a straight line.",
+   "The angle is smaller than the paper corner.",
+   "So the angle is acute. Circle acute."
+  ],
+  "why": "An acute angle is smaller than a right angle.",
+  "say": [
+   "Check with a paper corner.",
+   "It is smaller than the corner.",
+   "It is acute."
+  ],
+  "answer": "The angle is acute."
+ },
+ "youdo-0": {
+  "goal": "We decide: the name of the angle.",
+  "steps": [
+   "Put a paper corner on the angle, one side on a line.",
+   "The gold line is a straight line: 2 right angles.",
+   "The angle is bigger than the paper corner. It is smaller than the straight line.",
+   "So the angle is obtuse. Circle obtuse."
+  ],
+  "why": "An obtuse angle is bigger than a right angle and smaller than a straight line.",
+  "say": [
+   "Check the corner and the straight line.",
+   "It is between them.",
+   "It is obtuse."
+  ],
+  "answer": "The angle is obtuse."
+ },
+ "wedo-3": {
+  "goal": "We decide: the type of a 91° angle.",
+  "steps": [
+   "A right angle is 90°. A straight line is 180°.",
+   "Compare 91° with 90°: 91° is more.",
+   "Compare 91° with 180°: 91° is less.",
+   "So 91° is obtuse. Circle obtuse."
+  ],
+  "why": "An obtuse angle is more than 90° and less than 180°.",
+  "say": [
+   "Compare with 90°.",
+   "91 is more than 90.",
+   "91° is obtuse."
+  ],
+  "answer": "Obtuse. 91° is more than 90°."
+ },
+ "youdo-2": {
+  "goal": "We decide: the type of an 89° angle.",
+  "steps": [
+   "A right angle is 90°. A straight line is 180°.",
+   "Compare 89° with 90°: 89° is less.",
+   "So 89° is acute. Circle acute."
+  ],
+  "why": "An acute angle is less than 90°.",
+  "say": [
+   "Compare with 90°.",
+   "89 is less than 90.",
+   "89° is acute."
+  ],
+  "answer": "Acute. 89° is less than 90°."
+ },
+ "exit-0": {
+  "goal": "We decide: the type of a 122° angle.",
+  "steps": [
+   "A right angle is 90°. A straight line is 180°.",
+   "Compare 122° with 90°: 122° is more.",
+   "Compare 122° with 180°: 122° is less.",
+   "So 122° is obtuse. Circle obtuse."
+  ],
+  "why": "An obtuse angle is more than 90° and less than 180°.",
+  "say": [
+   "Compare with 90°.",
+   "122 is more than 90.",
+   "122° is obtuse."
+  ],
+  "answer": "Obtuse. 122° is more than 90°.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the card."
  }
 }

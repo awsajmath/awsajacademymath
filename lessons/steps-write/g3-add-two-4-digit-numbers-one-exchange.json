@@ -61,34 +61,36 @@
  "youdo-3": {
   "goal": "We find: how many books the school has now.",
   "steps": [
-   "Draw a bar model. The parts are 346 and 528.",
-   "The whole is the ? box.",
-   "Add the parts: 346 + 528 = 874.",
-   "So the school has 874 books now."
+   "Read the story two times.",
+   "Circle 346 and 528.",
+   "Draw a Put together bar. The parts are 346 and 528. The whole is the ? box.",
+   "Add the parts: 346 + 528.",
+   "Write 346 + 528 in columns. Start with the ones. Exchange when you need to.",
+   "So 346 + 528 = 874. The school has 874 books now."
   ],
-  "why": "The whole is all the parts together, so we add.",
+  "why": "The whole is missing. We add the parts. Check: 874 − 528 = 346.",
   "say": [
-   "The ? is the whole.",
-   "I add the parts.",
-   "The school has 874 books."
+   "The whole is missing.",
+   "346 + 528 = 874.",
+   "The school has 874 books now."
   ],
   "answer": "346 + 528 = 874. The school has 874 books."
  },
  "youdo-6": {
   "goal": "We find: how many stickers Mo and Amir have altogether.",
   "steps": [
-   "Draw a bar for Mo: 215.",
-   "Draw a bar for Amir: the same and 130 more.",
-   "Both bars together are the ? box.",
-   "Step 1: Amir has 215 + 130 = 345.",
-   "Step 2: add both bars: 215 + 345 = 560.",
-   "So they have 560 stickers altogether."
+   "Read the story two times.",
+   "Circle 215 and 130.",
+   "Draw a Compare bar. Mo’s bar is 215. Amir’s bar is the same and 130 more. Both bars together are the ? box.",
+   "Step 1: Amir has 130 more than Mo: 215 + 130 = 345.",
+   "Step 2: add Mo’s 215 and 345.",
+   "So 215 + 345 = 560. They have 560 stickers altogether."
   ],
-  "why": "First find Amir's bar, then add both bars to get the whole.",
+  "why": "Step 1 finds the second bar. Both bars together make the whole.",
   "say": [
-   "Amir has 130 more.",
-   "Find Amir first: 345.",
-   "Then add: 560 altogether."
+   "Step 1: 215 + 130 = 345.",
+   "Step 2: 215 + 345 = 560.",
+   "They have 560 stickers altogether."
   ],
   "answer": "Amir: 215 + 130 = 345. Altogether: 215 + 345 = 560 stickers."
  },

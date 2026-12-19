@@ -283,8 +283,8 @@
   "steps": [
    "A full turn is 360°.",
    "A right angle is 1 of 4 equal parts of a full turn.",
-   "Share 360° into 4 equal parts: 360 ÷ 4 = 90.",
-   "So a right angle is 90°."
+   "Share 360° into 4 equal parts: 360 ÷ 4.",
+   "So 360 ÷ 4 = 90. A right angle is 90°."
   ],
   "why": "4 right angles make a full turn, so each one is a quarter of 360°.",
   "say": [
@@ -312,5 +312,21 @@
    "530 − 147 = 383."
   ],
   "answer": "530 − 147 = 383."
+ },
+ "pre-0": {
+  "goal": "We find: how long the blue line is.",
+  "steps": [
+   "The blue line starts at 0.",
+   "Jump 1 cm at a time to the other end. Count the jumps.",
+   "So there are 5 jumps. The blue line is 5 cm long."
+  ],
+  "why": "Each jump is 1 cm. The number of jumps from 0 is the length.",
+  "say": [
+   "Start at 0.",
+   "Jump 1 cm at a time.",
+   "It is 5 cm long."
+  ],
+  "answer": "The blue line is 5 cm long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  }
 }

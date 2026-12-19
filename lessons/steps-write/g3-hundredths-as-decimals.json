@@ -356,5 +356,20 @@
    "It is 9:15."
   ],
   "answer": "The time is 9:15."
+ },
+ "warm-2": {
+  "goal": "We find: 5 eighths − 2 eighths.",
+  "steps": [
+   "Shade 5 eighths on a bar of 8 equal parts. Cross out 2 eighths.",
+   "The parts are the same size. Subtract the numerators. The denominator stays 8.",
+   "So 5 − 2 = 3: 5 eighths − 2 eighths = 3 eighths."
+  ],
+  "why": "The parts are all eighths. We take some away, and the denominator stays 8.",
+  "say": [
+   "Eighths stay eighths.",
+   "I subtract the numerators.",
+   "The denominator stays 8."
+  ],
+  "answer": "3 eighths"
  }
 }

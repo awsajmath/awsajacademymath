@@ -371,5 +371,20 @@
    "The number is 7,723."
   ],
   "answer": "No. 700 is 7 hundreds, 20 is 2 tens, 3 is 3 ones. The number is 7,723."
+ },
+ "warm-1": {
+  "goal": "We find: how many right angles a square has.",
+  "steps": [
+   "Put a paper corner in each corner of the square.",
+   "Count the corners where it fits.",
+   "So it fits 4 times. A square has 4 right angles."
+  ],
+  "why": "Every corner of a square is a square corner.",
+  "say": [
+   "Check every corner.",
+   "The paper corner fits 4 times.",
+   "A square has 4 right angles."
+  ],
+  "answer": "4 right angles."
  }
 }

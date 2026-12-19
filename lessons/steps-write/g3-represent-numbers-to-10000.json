@@ -362,5 +362,21 @@
    "Then make 5,320."
   ],
   "answer": "e.g. 2,053 and 5,320 (any order, but 0 cannot go first)."
+ },
+ "warm-3": {
+  "goal": "We find: the change from QR 2 for 75 dh.",
+  "steps": [
+   "Count up from 75 dh to QR 2.",
+   "Jump from 75 dh to QR 1: 25 dh.",
+   "Jump from QR 1 to QR 2: QR 1.",
+   "So the jumps make QR 1 and 25 dh. That is the change."
+  ],
+  "why": "Change is the gap from the price up to the money paid.",
+  "say": [
+   "Coins to QR 1.",
+   "Then a note to QR 2.",
+   "QR 1 and 25 dh."
+  ],
+  "answer": "QR 1 and 25 dh"
  }
 }

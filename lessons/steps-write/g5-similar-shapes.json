@@ -142,5 +142,20 @@
    "The perimeter is 40 cm."
   ],
   "answer": "40 cm (B is 12 cm by 8 cm)"
+ },
+ "warm-3": {
+  "goal": "We find: 1 fourth + 2 fourths.",
+  "steps": [
+   "Shade 1 fourth and then 2 fourths more on a bar of 4 equal parts.",
+   "The parts are the same size. Add the numerators. The denominator stays 4.",
+   "So 1 + 2 = 3: 1/4 + 2/4 = 3/4, 3 fourths."
+  ],
+  "why": "The parts are all fourths. We count them, and the denominator stays 4.",
+  "say": [
+   "Fourths stay fourths.",
+   "I add the numerators.",
+   "The denominator stays 4."
+  ],
+  "answer": "3 fourths"
  }
 }
