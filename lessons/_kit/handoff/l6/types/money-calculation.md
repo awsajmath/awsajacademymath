@@ -1,7 +1,7 @@
 # money-calculation: the problems (L6 type 27)
 
-172 problems in 68 lessons (built 19 Dec by the L6 builder from e0b292aa59): G1 54, G2 48, G3 45, G4 14, G5 11 (K 0). Modes: line 79, quick 48, full 28, pill 17 (G1 full 10, line 30, quick 9, pill 5; G2 full 9, line 20, quick 15, pill 4; G3 full 7, line 18, quick 15, pill 5; G4 full 1, line 6, quick 6, pill 1; G5 full 1, line 5, quick 3, pill 2).
-Kinds: total 56, diff 31, change 24, left 12, columns 12, times 8, total-change 6, times-change 6, missing 5, total-left 4, gain-left 3, share 2, times-left 2, diff-back 1.
+169 problems in 70 lessons after the design check fixes (19 Dec; built as 172 from e0b292aa59): G1 54, G2 50, G3 43, G4 11, G5 11 (K 0). Modes: line 76, quick 50, full 27, pill 16.
+Kinds: total 57, change 26, diff 18, columns 12, subtract 10, left 7, total-change 6, times-change 6, times 6, take-away 5, missing 5, total-left 3, gain-left 3, share 2, times-left 2, diff-back 1.
 CATALOG.md counted about 277 money problems; the rest are declined (below) or already typed by count-money and other types (the template sits above the TYPES 1-10 marker, so it only sees problems no earlier type takes). The dump diff shows only untyped -> money-calculation.
 
 ## Rules
@@ -13,6 +13,18 @@ CATALOG.md counted about 277 money problems; the rest are declined (below) or al
 - "Count back on the number line": take away the riyals, then the dirhams, landing in empty boxes.
 - No step names the answer; no step starts with So; "exchange" only; US spelling; no em dashes. "Circle the answer" cards end "Find your answer in the list. Circle it."
 - Quick (Warm-up, Check): one See it step ("Count up from QR 7 to QR 20: QR 10, then QR 20. Add the jumps.").
+
+## Design check fixes (19 Dec, /tmp/review-money/REPORT.md, 26 faults)
+- New kind subtract (10): "Subtract the money" and "left" stories where both amounts have riyals and the bigger one has dirhams: put down the bigger amount (QR 1 notes, 10 dh and 1 dh coins when 12 pieces or fewer), take away the riyals in notes, "Not enough dirhams. Exchange a QR 1 note for 100 dh in coins." in its own step, take away the dirhams in coins. See it: bar model (whole, one part, ?), the exchange line ("20 dh is less than 50 dh. Exchange QR 1 for 100 dh: QR 5 and 120 dh."), subtract the riyals, subtract the dirhams. Count up stays where the card says count on, count up or difference, and where the bigger amount is whole riyals.
+- New kind take-away (5): dirhams only or riyals only with no exchange ("50 dh − 20 dh", "QR 7 − QR 3", g1-calculate-with-money wedo-2): one piece a digit (five 10 dh coins), take away, jump back on the line.
+- Count up: the two-step stories name the stops ("Add 1 dh coins to make 40 dh." ...) instead of "Use coins to the next riyal, then notes", and draw the count-up line from an empty box; dirham jumps of 100 dh or more get an exchange step (g3-solve youdo-3); 20 dh to 50 dh says "Add 10 dh coins"; QR 0.45 to QR 1 stops at QR 0.50 with "QR 0.45 is 45 dh." first; "the money at the start" when the story says has.
+- Totals: one part a sentence when a part has riyals and dirhams; "the 3 amounts" for 3 parts; chained frames ("25 + 32 = _ + 19 =") add the first two, then the next; See it boxes carry their unit (QR ☐, ☐ dh, QR ☐ and ☐ dh); "2 notes of QR 10" counted first (g1-two-step wedo-0); gain-left second line "Take away QR 17 from that total."
+- Quick totals: "biggest amount" for 3 or more, no "bigger" on a tie; "Add the tens, then the ones" (hundreds too) when the amount counted on is past 10, not one coin, and has 2 digits that are not 0; coin totals show the coins in a row.
+- Columns: take away by digits ("Take away 7 coins of 10 dh, then 3 notes of QR 1."), one exchange a step; See it "Add the ones, then the tens." plus one exchange line naming what is exchanged (only when it happens).
+- Share: piles, exchange the big notes, share the notes, exchange the coins, share the coins: one idea a step.
+- Pictures: past 6 pieces a row or 4 rows, one row and "Picture 8 rows like this."; put-together pictures dropped past 12 pieces; 6 or more equal bar parts label the first part and get a bracket "8 parts"; equal parts one color; number lines with 2-row labels 240 tall.
+- Claims: unclaimed g1-calculate-with-money ido-1 (who has more), g3-related-facts wedo-3 (past QR 100), g3-one-step youdo-6 (times sentence to write), the 3 decimal column problems (g4-add/subtract-decimals), and g2-subtract-1s-across-a-10 youdo-6 (take away twice; belongs to the subtract lesson). Claimed g1-find-change youdo-3, g2-find-change youdo-4 ("Circle the change"), g2-partition-numbers-to-100 warm-2, g2-the-2-4-and-8-times-tables warm-3 ("Find the total: 10, 10 and 5 dh.").
+- Not taken: recommendation 2 (a shop picture after the count-up steps: a new drawing), recommendation 7 (bold serif ☐ lines: the render.js mockup font only, needs a browser check).
 
 ## Left out (declined) and why
 - Estimates and rounding (g3-estimate-with-money, "about QR", nearest, round and adjust).
@@ -40,4 +52,4 @@ CATALOG.md counted about 277 money problems; the rest are declined (below) or al
 - None found: every card answer key matched the computed answer (172 of 172 where a key exists).
 
 ## Mockups
-wrm-l6-l5/mockups/money-calculation/ (24): totals, change, left, diff, diff-back, columns add and subtract, total-change, times-change, times, share, missing, gain-left, total-left, quick, choose, decimals G4-G5.
+wrm-l6-l5/mockups/money-calculation/ (24 build; 23 fix-*.png after the design check): totals, change, left, diff, diff-back, columns add and subtract, total-change, times-change, times, share, missing, gain-left, total-left, quick, choose, decimals G4-G5.
