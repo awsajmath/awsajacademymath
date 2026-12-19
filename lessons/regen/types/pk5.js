@@ -441,11 +441,15 @@
   function pvAll(n) { var out = [], k = 0; while (n > 0) { var d = n % 10; if (d) out.unshift(d * Math.pow(10, k)); n = Math.floor(n / 10); k++; } return out; }
   function ceNum(r, t, kd) {
     if (t.x && kd === 'nn') return ri(r, 2, 9) * Math.pow(10, t.D - 1) + (t.m ? ri(r, 1, 9) * Math.pow(10, t.D - 2) : 0);   // 600,000 and 599,999 (m: 640,000 and 639,999)
+    if (t.D >= 4) {   // built from its parts: the top digit, then 1 or 2 more places (2 at most from 10,000 up)
+      var maxp = t.D >= 5 ? 2 : 3, np = ri(r, 2, maxp), places = shuffle(r, Array.from({ length: t.D - 1 }, function (_, k) { return k; })).slice(0, np - 1);
+      return ri(r, 1, 9) * Math.pow(10, t.D - 1) + places.reduce(function (x, k) { return x + ri(r, 1, 9) * Math.pow(10, k); }, 0);
+    }
     for (var i = 0; i < 400; i++) {
       var n = t.lo ? ri(r, t.lo, t.hi) : ri(r, Math.pow(10, t.D - 1), Math.pow(10, t.D) - 1);
       if (n % 10 === 0 && !t.x && (t.lo || t.D <= 3)) continue;
       if (t.D === 3 && !!t.z !== /0/.test(String(n).slice(1))) continue;
-      if (t.D >= 4 && pvAll(n).length > 3) continue;                   // 3 parts at most (40,000 + 6)
+      if (t.D >= 4 && pvAll(n).length > (t.D >= 5 ? 2 : 3)) continue;   // 3 parts at most, 2 from 10,000 up (40,000 + 6): one line fits
       if ((kd === 'ns' || kd === 'sn') && pvAll(n).length < 2) continue;   // a sum has 2 parts at least
       return n;
     }
@@ -460,7 +464,7 @@
       var b = a - d;   // rel is the sign of a [] b: a < b means b is bigger
       if (rel === '<') b = a + Math.abs(d); else b = a - Math.abs(d);
       if (b < min || b > max || b === a) continue;
-      if (t.D >= 4 && pvAll(b).length > 3) continue;
+      if (t.D >= 4 && pvAll(b).length > (t.D >= 5 ? 2 : 3)) continue;
       if (pvAll(b).length < 2) continue;
       if (t.D === 3 && !t.z && /0/.test(String(b).slice(1))) continue;   // D3: no zero inside on either side (D3z has one)
       if (Math.floor(b / Math.pow(10, k + 1)) !== Math.floor(a / Math.pow(10, k + 1)) && k < parts - 1) continue;   // only that place changes
