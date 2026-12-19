@@ -377,6 +377,15 @@
     defaultTier: function (P, list) { var lo = { PK: 10, K: 21, G1: 21 }[P.grade]; return firstAt(list, function (t) { return t.lo === lo; }); },
     pick: function (r, t, P) {
       var after = String(P.dir).toLowerCase() !== 'before', max = NEXT_MAX[P.grade];
+      if (P.dir === 'both') {   // 16 comes after [] and before []: no ten crossed on either side, unless the tier crosses
+        for (var tb = 0; tb < 300; tb++) {
+          var nb = t.cross ? (t.big ? pick(r, [100, 110]) : 10 * ri(r, 3, 9)) : ri(r, Math.max(2, t.lo), t.hi);
+          if (!t.cross && (nb % 10 === 0 || nb % 10 === 9) && nb >= 19) continue;
+          if (nb + 1 > max || nb - 1 < 1) continue;
+          return { n: nb, ctx: Math.floor(r() * 1e9) };
+        }
+        throw new Error('num_next: too big for the grade');
+      }
       for (var tries = 0; tries < 300; tries++) {
         var n = ri(r, t.lo, t.hi) + (after ? 0 : 1);
         if (t.cross) { if (t.big) n = pick(r, after ? [99, 109] : [100, 110]); else n = after ? 10 * ri(r, 2, 8) + 9 : 10 * ri(r, 3, 9); }
@@ -389,6 +398,14 @@
       throw new Error('num_next: too big for the grade');
     },
     build: function (v, P) {
+      if (P.dir === 'both') {   // regen-80 round 7 (PK): 16 comes after [] and before [].
+        var nb = v.n, stb = [
+          { text: 'Find ' + fmt(nb) + ' on the track.', change: fmt(nb), say: 'Point to ' + fmt(nb) + '.' },
+          { text: 'Count back 1: the number before.', change: fmt(nb - 1), say: fmt(nb) + ' comes after ' + fmt(nb - 1) + '.' },
+          { text: 'Count on 1: the number after.', change: fmt(nb - 1) + ', ' + fmt(nb + 1), say: fmt(nb) + ' comes before ' + fmt(nb + 1) + '.' }];
+        return { prompt: 'Write the missing numbers.', frame: fmt(nb) + ' comes after [] and before [].', picture: K.track([null, nb, null]), ans: [fmt(nb - 1), fmt(nb + 1)], steps: stb,
+          mistake: fmt(nb + 1) + ' and ' + fmt(nb - 1) + ': after and before swapped.', meta: { n: nb, max: nb + 1 } };
+      }
       var after = String(P.dir).toLowerCase() !== 'before', n = v.n, m = after ? n + 1 : n - 1, word = after ? 'after' : 'before';
       var cells = after ? [n - 1, n, null] : [null, n, n + 1];
       if (after && n - 1 < 0) cells = [n, null, null];

@@ -140,6 +140,14 @@ module.exports = {
     },
 
     num_next(p, H) {
+      const b = /^([\d,]+) comes after \[\] and before \[\]\.$/.exec(p.frame || '');
+      if (b) {
+        H.ok(p.prompt === 'Write the missing numbers.', 'num_next: the question reads as expected');
+        const n = H.num(b[1]), top = n + 1;
+        H.ok(H.svgTexts(p.picture).map(H.num).indexOf(n) >= 0, 'num_next: the track shows the number');
+        const band = top <= 5 ? 0 : top <= 10 ? 1 : top <= 19 ? 2 : top <= 99 ? 3 : 4, cross = n % 10 === 0 || n % 10 === 9;
+        return { answer: [H.fmt(n - 1), H.fmt(n + 1)], score: [band, cross && top >= 20 ? 1 : 0] };
+      }
       const m = /^(?:Write the number|Circle the number that comes) (after|before) ([\d,]+)\.$/.exec(p.prompt);
       H.ok(!!m, 'num_next: the question reads as expected');
       const n = H.num(m[2]), after = m[1] === 'after', a = after ? n + 1 : n - 1, top = Math.max(n, a);
@@ -344,7 +352,7 @@ module.exports = {
     pv_units: [{}, { u: 100, grades: 'G2 G3 G4 G5' }, { form: 'circle', grades: 'G1 G2 G3 G4 G5' }, { u: 1000, grades: 'G4 G5' },
       { ask: 'in', grades: 'G2 G3 G4 G5' }, { ask: 'in', u: 100, q: 'there', grades: 'G4 G5' }, { ask: 'in', u: 1000, q: 'eq', grades: 'G4 G5' }],
     pv_frames: [{}, { q: 'there' }, { ask: 'tens' }, { ask: 'count', model: 'rods' }, { ask: 'count', model: 'flats', grades: 'G2 G3' }],
-    num_next: [{}, { dir: 'before' }, { form: 'circle' }, { dir: 'before', form: 'circle' }],
+    num_next: [{}, { dir: 'before' }, { form: 'circle' }, { dir: 'before', form: 'circle' }, { dir: 'both' }],
     num_find: [{}, { say: 'word' }],
     cmp_most: [{}, { which: 'smallest' }, { form: 'list' }, { form: 'list', which: 'smallest' }],
     tf_frame: [{}, { q: 'ten' }, { ask: 'shows' }, { ask: 'shows', yn: 1 }],
