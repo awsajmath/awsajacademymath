@@ -1,4 +1,4 @@
-> **14 Dec 2026: work paused.** To resume, read `handoff/L6-L5/RESTART_PROMPT.md` first (it lists types done, head commits, method, rules and the next type, add-sub-one-place).
+> **19 Dec 2026: Duet session stopped; work moved to Tim's other Claude Code session.** Read `handoff/L6-L5/RESTART_PROMPT.md` first (types done, all on main at 4c7732e543; next type money-calculation; tests, merge steps, rules, open questions). The sections below are the 14 Dec history.
 
 # L5 Steps pass: status at handoff (14 Dec 2026)
 
