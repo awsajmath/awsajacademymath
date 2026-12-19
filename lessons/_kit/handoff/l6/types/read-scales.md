@@ -5,7 +5,7 @@
 ## Rules
 - Only single-scale reading and "find what each interval is worth" problems, read from the card's own picture: a kitchen scale dial, a measuring jug or beaker (also an empty one, for the interval only), a thermometer (standing up or lying down, red bar or arrow), or a straight scale with an arrow (also the bare number scales of "Use scales"). 2 scales on one card are left to compare-measures (Tim's two-scale picture).
 - Method: 2 labeled marks (the card's own sum where the card divides, e.g. 1,000 ÷ 4 from 0 to 1 L), the small steps between them, what 1 step is worth, then count on from the last labeled mark before the pointer. Full mode splits step 1: "Find 2 labeled marks ..." / "From 20 g to 30 g there are 5 small steps."
-- What 1 step is worth: Grade 1 never divides ("5 steps make 10 g. Count in 2s: 2, 4, 6, 8, 10. Each step is 2 g."); G2 divides only when the card's own text has ÷, else counts (more than 5 steps: "Count in 100s: 100, 200, 300 ... 1,000."; "Count in 5s up to 20." when the list would hold the reading, as in a count from 0); G3-G4 "200 ÷ 4 = 50. Each step is 50 g."; a step of 1: "2 steps make 2 kg. Each step is 1 kg." (no 2 ÷ 2 = 1). kg/g and L/mL: "From 1 kg to 2 kg is 1,000 g." first.
+- What 1 step is worth: Grade 1 never divides ("5 steps make 10 g. Count in 2s: 2, 4, 6, 8, 10. Each step is 2 g."); G2 divides only when the card's own text has ÷, else counts (more than 5 steps: "Count in 100s: 100, 200, 300 ... 1,000."; "Count in 5s up to 20." when the list would hold the reading, as in a count from 0 or the grams past a kilogram); G3-G4 "200 ÷ 4 = 50. Each step is 50 g."; a step of 1: "2 steps make 2 kg. Each step is 1 kg." (no 2 ÷ 2 = 1). kg/g and L/mL: "From 1 kg to 2 kg is 1,000 g." first.
 - When the card asks for the interval ("1 mark = °C", "Each interval is mL", "Line = L", "Find what each interval is worth"), its value is never said: "Share 1,000 mL into 5 equal steps. That is what 1 interval is worth." (G1: "5 steps make 10 °C. Count in equal jumps until you land on 10."); interval kind ends "Divide 200 by 5. Write what each interval is worth." (G1 counts in equal jumps).
 - Halfway is taught as halfway, never by counting past the level: between 2 labeled marks next to each other (or the 2 the card names) "The top of the water is halfway between 2 L and 4 L." / "From 2 L to 4 L is 2 L. Find half of 2 L. Add it to 2 L."; past whole steps "Count on in steps of 100 mL to the last mark before the top of the water." / "The top of the water stops halfway to the next mark. Add half of 100 mL." Picture: a gold bracket with a tick at its middle.
 - Below 0 on a thermometer: "Start at 0. The end of the red bar is to the left of 0. Count back in steps of 1 °C to the end of the red bar." with back jumps from 0 ("above" only on a standing thermometer).
@@ -27,6 +27,7 @@
 ## Fable design check fixes (19 Dec)
 - From /tmp/review-rs/REPORT.md (15 L6 faults), all fixed as in the Rules above; claims added: g1-measure-in-grams youdo-5, g1-measure-in-kilograms youdo-5 (circle), g2-measure-capacity-and-volume-in-litres-and-millilitres youdo-2, g2-measure-capacity-and-volume-in-millilitres youdo-2 (empty jug), g2-measure-mass-in-grams pre-0, g2-fractions-and-scales pre-2.
 - Mockups: wrm-l6-l5/mockups/read-scales/.
+
 
 
 
@@ -375,7 +376,7 @@
   - M: Find the labeled mark just below the water. Touch each small mark up to the top of the water, and count.
   - S: Find 2 labeled marks: 1 L and 2 L.
   - S: From 1 L to 2 L there are 5 small steps.
-  - S: From 1 L to 2 L is 1,000 mL. 5 steps make 1,000 mL. Count in 200s: 200, 400, 600, 800, 1,000. Each step is 200 mL.
+  - S: From 1 L to 2 L is 1,000 mL. 5 steps make 1,000 mL. Count in 200s up to 1,000. Each step is 200 mL.
   - S: Start at 1 L, the last labeled mark before the top of the water. Count on in steps of 200 mL to the top of the water.
   - S: Write the volume in liters and milliliters.
 - **wedo-0** (full): Write the volume. mL
@@ -390,7 +391,7 @@
   - M: Pour water into a measuring jug. Look at the top of the water with your eyes level with it.
   - M: Find the labeled mark just below the water. Touch each small mark up to the top of the water, and count.
   - S: Find 2 labeled marks: 1 L and 2 L. From 1 L to 2 L there are 5 small steps.
-  - S: From 1 L to 2 L is 1,000 mL. 5 steps make 1,000 mL. Count in 200s: 200, 400, 600, 800, 1,000. Each step is 200 mL.
+  - S: From 1 L to 2 L is 1,000 mL. 5 steps make 1,000 mL. Count in 200s up to 1,000. Each step is 200 mL.
   - S: Start at 1 L, the last labeled mark before the top of the water. Count on in steps of 200 mL to the top of the water.
   - S: Write the volume in liters and milliliters.
 - **youdo-0** (line): ★ Write the volume. mL
@@ -435,14 +436,14 @@
   - M: Pour water into a measuring jug. Look at the top of the water with your eyes level with it.
   - M: Find the labeled mark just below the water. Touch each small mark up to the top of the water, and count.
   - S: Find 2 labeled marks: 1 L and 2 L. From 1 L to 2 L there are 5 small steps.
-  - S: From 1 L to 2 L is 1,000 mL. 5 steps make 1,000 mL. Count in 200s: 200, 400, 600, 800, 1,000. Each step is 200 mL.
+  - S: From 1 L to 2 L is 1,000 mL. 5 steps make 1,000 mL. Count in 200s up to 1,000. Each step is 200 mL.
   - S: Start at 1 L, the last labeled mark before the top of the water. Count on in steps of 200 mL to the top of the water.
   - S: Write the volume in liters and milliliters.
 - **exit-1** (line): Write the volume. L mL
   - M: Pour water into a measuring jug. Look at the top of the water with your eyes level with it.
   - M: Find the labeled mark just below the water. Touch each small mark up to the top of the water, and count.
   - S: Find 2 labeled marks: 1 L and 2 L. From 1 L to 2 L there are 5 small steps.
-  - S: From 1 L to 2 L is 1,000 mL. 5 steps make 1,000 mL. Count in 200s: 200, 400, 600, 800, 1,000. Each step is 200 mL.
+  - S: From 1 L to 2 L is 1,000 mL. 5 steps make 1,000 mL. Count in 200s up to 1,000. Each step is 200 mL.
   - S: Start at 1 L, the last labeled mark before the top of the water. Count on in steps of 200 mL to the top of the water.
   - S: Write the volume in liters and milliliters.
 
@@ -629,7 +630,7 @@
   - M: Find the labeled mark just before the pointer. Touch each small mark after it, up to the pointer, and count.
   - S: Find 2 labeled marks: 2 kg and 3 kg.
   - S: From 2 kg to 3 kg there are 10 small steps.
-  - S: From 2 kg to 3 kg is 1,000 g. 10 steps make 1,000 g. Count in 100s: 100, 200, 300 ... 1,000. Each step is 100 g.
+  - S: From 2 kg to 3 kg is 1,000 g. 10 steps make 1,000 g. Count in 100s up to 1,000. Each step is 100 g.
   - S: Start at 2 kg, the last labeled mark before the pointer. Count on in steps of 100 g to the pointer.
   - S: Write the mass in kilograms and grams.
 - **wedo-0** (full): Write the mass. kg g
@@ -637,14 +638,14 @@
   - M: Add small weights one at a time. Watch the pointer move one mark each time.
   - S: Find 2 labeled marks: 1 kg and 2 kg.
   - S: From 1 kg to 2 kg there are 10 small steps.
-  - S: From 1 kg to 2 kg is 1,000 g. 10 steps make 1,000 g. Count in 100s: 100, 200, 300 ... 1,000. Each step is 100 g.
+  - S: From 1 kg to 2 kg is 1,000 g. 10 steps make 1,000 g. Count in 100s up to 1,000. Each step is 100 g.
   - S: Start at 1 kg, the last labeled mark before the arrow. Count on in steps of 100 g to the arrow.
   - S: Write the mass in kilograms and grams.
 - **wedo-1** (line): Write the mass. kg g
   - M: Put a heavy bag on a scale. Wait for the pointer to stop.
   - M: Find the labeled mark just before the pointer. Touch each small mark after it, up to the pointer, and count.
   - S: Find 2 labeled marks: 1 kg and 2 kg. From 1 kg to 2 kg there are 10 small steps.
-  - S: From 1 kg to 2 kg is 1,000 g. 10 steps make 1,000 g. Count in 100s: 100, 200, 300 ... 1,000. Each step is 100 g.
+  - S: From 1 kg to 2 kg is 1,000 g. 10 steps make 1,000 g. Count in 100s up to 1,000. Each step is 100 g.
   - S: Start at 1 kg, the last labeled mark before the pointer. Count on in steps of 100 g to the pointer.
   - S: Write the mass in kilograms and grams.
 - **youdo-0** (line): ★ Write the mass. kg
@@ -656,14 +657,14 @@
   - M: Put 1 kg bags on a kitchen scale. Stop at the last whole kilogram.
   - M: Add small weights one at a time. Watch the pointer move one mark each time.
   - S: Find 2 labeled marks: 1 kg and 2 kg. From 1 kg to 2 kg there are 10 small steps.
-  - S: From 1 kg to 2 kg is 1,000 g. 10 steps make 1,000 g. Count in 100s: 100, 200, 300 ... 1,000. Each step is 100 g.
+  - S: From 1 kg to 2 kg is 1,000 g. 10 steps make 1,000 g. Count in 100s up to 1,000. Each step is 100 g.
   - S: Start at 1 kg, the last labeled mark before the arrow. Count on in steps of 100 g to the arrow.
   - S: Write the mass in kilograms and grams.
 - **youdo-3** (line): ★★ Write the mass. kg g
   - M: Put a heavy bag on a scale. Wait for the pointer to stop.
   - M: Find the labeled mark just before the pointer. Touch each small mark after it, up to the pointer, and count.
   - S: Find 2 labeled marks: 2 kg and 3 kg. From 2 kg to 3 kg there are 10 small steps.
-  - S: From 2 kg to 3 kg is 1,000 g. 10 steps make 1,000 g. Count in 100s: 100, 200, 300 ... 1,000. Each step is 100 g.
+  - S: From 2 kg to 3 kg is 1,000 g. 10 steps make 1,000 g. Count in 100s up to 1,000. Each step is 100 g.
   - S: Start at 3 kg, the last labeled mark before the pointer. Count on in steps of 100 g to the pointer. The steps after 3 kg are the same size.
   - S: Write the mass in kilograms and grams.
 - **exit-0** (pill): Write the mass. Each interval is g. kg g
@@ -683,7 +684,7 @@
   - M: Put 1 kg bags on a kitchen scale. Stop at the last whole kilogram.
   - M: Add small weights one at a time. Watch the pointer move one mark each time.
   - S: Find 2 labeled marks: 2 kg and 3 kg. From 2 kg to 3 kg there are 5 small steps.
-  - S: From 2 kg to 3 kg is 1,000 g. 5 steps make 1,000 g. Count in 200s: 200, 400, 600, 800, 1,000. Each step is 200 g.
+  - S: From 2 kg to 3 kg is 1,000 g. 5 steps make 1,000 g. Count in 200s up to 1,000. Each step is 200 g.
   - S: Start at 2 kg, the last labeled mark before the arrow. Count on in steps of 200 g to the arrow.
   - S: Write the mass in kilograms and grams.
 
