@@ -3,7 +3,7 @@
    steps, each with its own picture. A problem no template reads keeps the lines from its Concrete/visual card.
    Look: Tim's approved /mnt/project-files/large/L6/q/steps-make-see-write.png (given numbers in colored boxes: the first
    red, the second blue; moves in gold; the answer is never shaded).
-   Types built: make-10-to-add, number-bonds, times-table-array, count-sequence, shapes-2d, fraction-of-shape, add-sub-one-place, rounding, quick-fact, time-durations, fraction-of-set, count-money, powers-of-10, number-line-position, count-objects, factors-multiples-primes, convert-units, compare-measures, tens-ones, fraction-decimal-percent, compare-multi-digit, place-value-3-4-digit, divide-by-1-digit, perimeter, area-rectangles, decimal-place-value, tell-time, money-calculation, coordinates, add-sub-fractions, read-scales, bar-model-word-problem, missing-angles, measure-length, shapes-3d, pictogram-tally, identify-angles, compare-small, equal-groups, add-sub-2-digit-no-exchange, measure-calculation, equivalent-fractions, column-subtract, add-2-digit-exchange, multiply-by-1-digit, subtract-2-digit-exchange, position-direction, compare-fractions, add-sub-mixed, ratio-proportion, column-add, place-value-large, doubles-halves, teen-numbers. */
+   Types built: make-10-to-add, number-bonds, times-table-array, count-sequence, shapes-2d, fraction-of-shape, add-sub-one-place, rounding, quick-fact, time-durations, fraction-of-set, count-money, powers-of-10, number-line-position, count-objects, factors-multiples-primes, convert-units, compare-measures, tens-ones, fraction-decimal-percent, compare-multi-digit, place-value-3-4-digit, divide-by-1-digit, perimeter, area-rectangles, decimal-place-value, tell-time, money-calculation, coordinates, add-sub-fractions, read-scales, bar-model-word-problem, missing-angles, measure-length, shapes-3d, pictogram-tally, identify-angles, compare-small, equal-groups, add-sub-2-digit-no-exchange, measure-calculation, equivalent-fractions, column-subtract, add-2-digit-exchange, multiply-by-1-digit, subtract-2-digit-exchange, position-direction, compare-fractions, add-sub-mixed, ratio-proportion, column-add, place-value-large, doubles-halves, teen-numbers, add-sub-decimals, share-group-divide, equation-balance. */
 (function () {
   'use strict';
   if (window.AwsajCPATypes) return;
@@ -11957,6 +11957,782 @@
     }
     if (quick) { if (!qk) return null; return { type: 'teen-numbers', kind: K.k, make: [], see: [qk] }; }
     return { type: 'teen-numbers', kind: K.k, make, see };
+  } });
+
+  /* ---------------------------------------------------------------- add-sub-decimals: add and subtract decimals (G3-G5)
+     Two decimals (or a decimal and a whole number; three numbers for addition) with + or −, from the words or the card's
+     own column chart ("Subtract in columns."). Kinds: column ("Add. Line up the decimal points. 1.4 + 2.53 =", "Find
+     6.73 − 1.3. Write the placeholder 0 first.", "12.25 + 3.09 =", "3.2 + 1.84 + 0.931"), column-exchange (the same with at
+     least one exchange), make-1 (across a whole number: "Add 0.7 + 0.5. Fill the first ten frame first.", "Subtract 1.3 −
+     0.7. Jump back to 1, then take away the rest.", "0.8 + = 1 1 + ="), tenths-hundredths (both within 1: "I know 34 + 15 =
+     49. Use it to add. 0.34 + 0.15 =", "0.67 − 0.25 ="), whole-and-decimal ("Find 16 − 6.33. Subtract 6, then subtract
+     0.33.", "6 + 3.4 ="), near-whole ("Find 4.99 + 2.3. 4.99 is close to 5.") and story (one-step and two-step length,
+     mass and capacity stories: "A plank is 2.6 m long. A worker cuts off 0.52 m. How long is the plank now?").
+     Left out: claims (says, True or False, Yes or No), Circle/Which, Explain, compare, missing digits or numbers, number
+     cards, part-whole and bar models to complete, "Where did you exchange?", estimates, rounding, money, ×, ÷, two
+     questions, stories it cannot read, and any other words.
+     Make it: place value counters (1, 0.1, 0.01) one under the other, put each place together and exchange 10 for 1, or
+     make the first number, exchange 1 for 10 and take away; tenths on ten frames (fill the frame first) for make-1.
+     See it: the column method lined up at the point (placeholder 0s in gray, the exchanges marked), a number line with
+     jumps (to the whole number, or the ones then the decimal part), a tenths strip or hundred square, or a bar model with ?
+     for a story. The answer row and the end box stay empty (a ? in the last step); no step says a column's total, a landing
+     number or a blank the child fills. */
+  const DCM_N = String.raw`(?<![\d.,])\d+(?:\.\d+)?(?![\d,]*\d|\.\d)`;
+  const DCM_COL = [RED, BLUE, '#2E7D32'];
+  const dcmDp = s => (String(s).split('.')[1] || '').length;
+  const dcmSc = (s, L) => Math.round(parseFloat(s) * 10 ** L);
+  const dcmF = (v, L) => { let s = (v / 10 ** L).toFixed(L); if (L) s = s.replace(/0+$/, '').replace(/\.$/, ''); return s; };
+  const dcmPl = (k, n) => P10_W[k][n === 1 ? 0 : 1];
+  const dcmTool = (hi, lo) => { const v = []; for (let k = hi; k >= lo; k--) v.push(P10_V(k)); return `place value counters (${v.join(', ')})`; };
+  // the column method lined up at the point: rows of numbers (red, blue, green), gray placeholder 0s, the sign before the last row,
+  // a line and an empty answer row with its point; o.ex {k: n}: a small exchanged n at the top of column k; o.mk {k: [new numbers]}:
+  // the top digit crossed out and the new numbers over it; o.hi: columns in gold; o.ask: ? in each answer box; o.top: the highest place
+  function dcmChart(rows, op, o) {
+    o = o || {}; const ds = rows.map(r => p10Dig(String(r))), lo = -Math.max(...rows.map(dcmDp));
+    const hi = Math.max(o.top || 0, ...ds.map(d => Math.max(0, ...Object.keys(d).map(Number)))), cols = []; for (let k = hi; k >= lo; k--) cols.push(k);
+    const cw = cols.length >= 6 ? 66 : 74, x0 = 64, W = x0 + cols.length * cw + 20, hd = 12, ex = hd + 40, r0 = ex + 36, rh = 60, ln = r0 + rows.length * rh + 4, ra = ln + 10, H = ra + 66, xk = k => x0 + (hi - k) * cw;
+    const hiC = o.hi || [], mk = o.mk || {}, exm = o.ex || {}, BR = '#6E4300';
+    const cross = (x, y, w, sw) => `<line x1="${x - w}" y1="${y + 16}" x2="${x + w}" y2="${y - 16}" stroke="${BR}" stroke-width="${sw || 3.5}" stroke-linecap="round"/>`;
+    let s = '';
+    cols.forEach(k => { const x = xk(k), cx = x + cw / 2, on = hiC.includes(k), nv = mk[k] || [];
+      s += `<rect x="${x}" y="${hd}" width="${cw}" height="40" fill="#F1F4F8" stroke="${INK}" stroke-width="2"/>` + txt(cx, hd + 21, P10_HD[k], { size: 22, fill: P10_COL[k] });
+      s += `<rect x="${x}" y="${ex}" width="${cw}" height="${ln - ex - 4}" fill="${on ? '#FFF3C4' : '#fff'}" stroke="${on ? GOLD : INK}" stroke-width="${on ? 4 : 2}"/>`;
+      if (exm[k]) s += `<rect x="${cx - 15}" y="${ex + 4}" width="30" height="28" rx="5" fill="#FFE08A" stroke="${GOLD}" stroke-width="2.4"/>` + txt(cx, ex + 19, exm[k], { size: 22, w: 800, fill: BR });
+      if (nv.length) { const parts = nv.map(String), tw = parts.reduce((p, q) => p + q.length * 13 + 8, -8); let px = cx - tw / 2;
+        parts.forEach((v, i) => { const w = v.length * 13; s += txt(px + w / 2, ex + 19, v, { size: 24, w: 800, fill: i === parts.length - 1 ? BR : '#B89A70' });
+          if (i < parts.length - 1) s += cross(px + w / 2, ex + 19, w / 2 + 2, 2.5); px += w + 8; }); }
+      ds.forEach((d, i) => { const y = r0 + i * rh + 30, old = i === 0 && nv.length;
+        if (d[k] != null) s += txt(cx, y, d[k], { size: 38, w: 800, fill: old ? '#C9A0A0' : DCM_COL[i] });
+        else if (k < 0) s += txt(cx, y, 0, { size: 38, w: 600, fill: old ? '#C9A0A0' : MUTE });   // a placeholder 0
+        if (old && (d[k] != null || k < 0)) s += cross(cx, y, 14); });
+      s += `<rect x="${x + 10}" y="${ra + 4}" width="${cw - 20}" height="52" rx="6" fill="#fff" stroke="${INK}" stroke-width="2.4"/>`;
+      if (o.ask) s += txt(cx, ra + 31, '?', { size: 32, w: 800, fill: GOLD }); });
+    if (lo < 0) { const px = xk(0) + cw; rows.forEach((r, i) => { s += `<circle cx="${px}" cy="${r0 + i * rh + 46}" r="5.5" fill="${INK}"/>`; }); s += `<circle cx="${px}" cy="${ra + 50}" r="5.5" fill="${INK}"/>`; }
+    s += txt(x0 - 26, r0 + (rows.length - 1) * rh + 30, op, { size: 40, w: 800 }) + `<line x1="${x0 - 46}" x2="${x0 + cols.length * cw}" y1="${ln}" y2="${ln}" stroke="${INK}" stroke-width="4"/>`;
+    return svg(W, H, s);
+  }
+  // a number line (not to scale) from start with jumps [{d, lab}] (lab '': an empty box), forward or o.back; o.stops {i: label} under
+  // the stop after jump i; the end box is empty (o.ask: ?, o.endLab: a given number)
+  function dcmHops(start, hops, o) {
+    o = o || {}; const M = Math.max(...hops.map(h => h.d)), ws = hops.map(h => 120 + 170 * h.d / M), tot = ws.reduce((p, q) => p + q, 0), W = Math.max(520, tot + 200), Y = 150;
+    const xs = [o.back ? (W + tot) / 2 : (W - tot) / 2]; ws.forEach(w => xs.push(xs[xs.length - 1] + (o.back ? -w : w)));
+    let s = defs + `<line x1="40" x2="${W - 40}" y1="${Y}" y2="${Y}" stroke="${INK}" stroke-width="3"/>` + `<path d="M40 ${Y}l10 -8M40 ${Y}l10 8M${W - 40} ${Y}l-10 -8M${W - 40} ${Y}l-10 8" stroke="${INK}" stroke-width="3"/>`;
+    hops.forEach((h, i) => { const xa = xs[i], xb = xs[i + 1], mx = (xa + xb) / 2, lw = h.lab ? h.lab.length * 11 + 18 : 60, top = Y - 84;
+      s += `<line x1="${xb}" x2="${xb}" y1="${Y - 10}" y2="${Y + 10}" stroke="${INK}" stroke-width="2.4"/>`;
+      s += `<path d="M${xa} ${Y - 6}Q${mx} ${Y - 110} ${xb} ${Y - 6}" fill="none" stroke="${GOLD}" stroke-width="3.5" marker-end="url(#cpaAh)"/>`;
+      s += `<rect x="${mx - lw / 2}" y="${top - 30}" width="${lw}" height="28" rx="7" fill="${h.lab ? '#FFE08A' : '#fff'}" stroke="${GOLD}" stroke-width="2.2"/>` + (h.lab ? txt(mx, top - 15, h.lab, { size: 18, fill: '#6E4300' }) : '');
+      if (o.stops && o.stops[i] != null && i < hops.length - 1) s += txt(xb, Y + 34, o.stops[i], { size: 22, w: 700, fill: INK }); });
+    const xe = xs[xs.length - 1], bw = Math.max(70, String(start).length * 15 + 24);
+    s += `<rect x="${xe - bw / 2}" y="${Y + 18}" width="${bw}" height="40" rx="6" fill="#fff" stroke="${INK}" stroke-width="2.6"/>` + (o.ask ? txt(xe, Y + 39, '?', { size: 26, w: 800, fill: GOLD }) : o.endLab != null ? txt(xe, Y + 39, o.endLab, { size: 22, w: 700 }) : '');
+    s += `<line x1="${xs[0]}" x2="${xs[0]}" y1="${Y - 12}" y2="${Y + 12}" stroke="${INK}" stroke-width="3"/>` + box(xs[0], Y + 38, start, RED, 22);
+    return svg(W, 220, s);
+  }
+  // tenths on ten frames: one count (red counters) for each frame
+  function dcmFrames(ns) {
+    let s = ''; ns.forEach((n, j) => { s += frame(20 + j * 300, 16, i => i < n ? { c: RED } : null); });
+    return svg(20 + ns.length * 300, 136, s);
+  }
+  // a tenths strip (L 1) or a hundred square (L 2, a column for each tenth): a red, then b blue (+) or the last b of a crossed out (−)
+  function dcmGrid(a, b, op, L) {
+    const n = L === 1 ? 10 : 100, c = L === 1 ? 52 : 28, per = L === 1 ? 1 : 10, W = L === 1 ? 40 + 10 * c : 40 + 10 * c, H = L === 1 ? 40 + c : 40 + 10 * c; let s = '';
+    for (let i = 0; i < n; i++) { const x = 20 + Math.floor(i / per) * c, y = 20 + (i % per) * c, red = i < a, blue = op === '+' && i >= a && i < a + b, gone = op === '−' && i < a && i >= a - b;
+      s += `<rect x="${x}" y="${y}" width="${c}" height="${c}" fill="${gone ? '#fff' : red ? '#F4A6A6' : blue ? '#9EC2F0' : '#fff'}" stroke="${INK}" stroke-width="${L === 1 ? 2.4 : 1.2}"/>`;
+      if (gone) s += `<path d="M${x + 5} ${y + 5}L${x + c - 5} ${y + c - 5}M${x + c - 5} ${y + 5}L${x + 5} ${y + c - 5}" stroke="${GOLD}" stroke-width="${L === 1 ? 4 : 2.4}" stroke-linecap="round"/>`; }
+    if (L === 2) for (let j = 1; j < 10; j++) s += `<line x1="${20 + j * c}" x2="${20 + j * c}" y1="20" y2="${20 + 10 * c}" stroke="${INK}" stroke-width="2.6"/>`;
+    s += `<rect x="20" y="20" width="${10 * c}" height="${L === 1 ? c : 10 * c}" fill="none" stroke="${INK}" stroke-width="3.5"/>`;
+    return svg(W, H, s);
+  }
+  // x is close to the whole number w: d apart
+  function dcmNear(x, w, d) {
+    const Y = 120, xa = 190, xb = 380; let s = `<line x1="60" x2="510" y1="${Y}" y2="${Y}" stroke="${INK}" stroke-width="3"/>`;
+    [xa, xb].forEach(q => { s += `<line x1="${q}" x2="${q}" y1="${Y - 12}" y2="${Y + 12}" stroke="${INK}" stroke-width="3"/>`; });
+    s += box(xa, Y + 38, x, RED, 22) + box(xb, Y + 38, w, BLUE, 22);
+    s += `<path d="M${xa} ${Y - 24}V${Y - 34}H${xb}V${Y - 24}" fill="none" stroke="${GOLD}" stroke-width="3"/>` + `<rect x="${(xa + xb) / 2 - 40}" y="${Y - 72}" width="80" height="30" rx="7" fill="#FFE08A" stroke="${GOLD}" stroke-width="2"/>` + txt((xa + xb) / 2, Y - 56, d, { size: 19, fill: '#6E4300' });
+    return svg(570, 190, s);
+  }
+  // the card's own column chart: place headers (O, t, h, Tth, Hth, Ones, Tenths ...), a + or − sign and 2 or 3 rows of digits:
+  // {nums, op}; null when there is none; false when a picture with place headers holds something else
+  function dcmRead(el) {
+    if (!el || !el.querySelectorAll) return null;
+    const HD = { H: 2, T: 1, O: 0, Tth: -1, Hth: -2, t: -1, h: -2, th: -3, Hundreds: 2, Tens: 1, Ones: 0, Tenths: -1, Hundredths: -2, Thousandths: -3 }; let got = null;
+    for (const S of csSvgs(el)) {
+      const T = [...S.querySelectorAll('text')].filter(x => x.closest('svg') === S).map(x => ({ s: x.textContent.trim(), x: +x.getAttribute('x') || 0, y: +x.getAttribute('y') || 0 })).filter(x => x.s);
+      const H = T.filter(x => Object.prototype.hasOwnProperty.call(HD, x.s)); if (!H.length) continue;
+      if (got || !H.some(h => HD[h.s] < 0) || new Set(H.map(h => h.s)).size !== H.length) return false;
+      const sg = T.filter(x => x.s === '+' || x.s === '−'); if (sg.length !== 1) return false;
+      if (T.some(x => !Object.prototype.hasOwnProperty.call(HD, x.s) && x.s !== '+' && x.s !== '−' && !/^\d$/.test(x.s))) return false;
+      const D = T.filter(x => /^\d$/.test(x.s)), rows = [...new Set(D.map(z => Math.round(z.y)))].sort((p, q) => p - q);
+      if (rows.length < 2 || rows.length > 3) return false;
+      const nums = [];
+      for (const ry of rows) { const dig = {};
+        for (const z of D.filter(q => Math.round(q.y) === ry)) { const h = H.find(q => Math.abs(q.x - z.x) < 3 && q.y < z.y); if (!h || dig[HD[h.s]] != null) return false; dig[HD[h.s]] = z.s; }
+        const ks = Object.keys(dig).map(Number).sort((p, q) => q - p); if (!ks.includes(0)) return false;
+        for (let k = ks[0]; k >= ks[ks.length - 1]; k--) if (dig[k] == null) return false;
+        let s = ''; ks.forEach(k => { if (k === -1) s += '.'; s += dig[k]; }); nums.push(s.replace(/^0+(?=\d)/, '')); }
+      got = { nums, op: sg[0].s };
+    }
+    return got;
+  }
+  const DCM_U = String.raw`km|cm|mm|m|kg|g|mL|L|liters?`;
+  T.push({ id: 'add-sub-decimals', match(t, ctx) {
+    ctx = ctx || {};
+    const G = String(ctx.grade || (window.LESSON || {}).grade || '').toUpperCase(), quick = ctx.mode === 'quick', el = ctx.el;
+    if (!/^G[3-5]$/.test(G)) return null;
+    const tagEl = el && el.querySelector ? el.querySelector('.wtag') : null, tag = tagEl ? tagEl.textContent.trim() : '';
+    if (tag && !/^(Add decimals|Subtract decimals(?: across 1)?|Decimals|Add and subtract decimals)$/.test(tag)) return null;
+    let w = (el ? cmdWords(el) : t) || t;
+    w = w.replace(/★/g, ' ').replace(/\s+([.,?:])/g, '$1').replace(/\s+/g, ' ').trim();
+    if (/True|False|\bsays?\b|Explain|Circle|Which|choose|right\?|correct|\bYes\b|\bNo\b|cards?\b|missing|digits|[<>]|compare|greatest|smallest|estimat|round|nearest|perimeter|part-whole|bar model|Where|ways|[×÷]|\bQR\b|\bdh\b|riyal|\$|%|\/|(?:^|\s)1\. .*\s2\. /.test(w)) return null;
+    const N = DCM_N, num = s => parseFloat(s), cap = cmdCap;
+    const hasU = new RegExp(`${N} ?(?:${DCM_U})\\b`).test(w);
+    let make = [], see = [], kind = null, qk = null;
+    if (hasU) {   // ---------------- a story
+      const AM = new RegExp(`(${N}) ?(${DCM_U})\\b`, 'g'), A = [...w.matchAll(AM)].map(m => ({ s: m[1], u: m[2].replace(/s$/, ''), i: m.index, len: m[0].length }));
+      if (A.length < 2 || A.length > 5 || A.some(a => a.u !== A[0].u) || !A.some(a => /\./.test(a.s))) return null;
+      let S = '', last = 0; A.forEach((a, k) => { S += w.slice(last, a.i) + '@' + k; last = a.i + a.len; }); S += w.slice(last);
+      const sn = S.match(/[^.?!]+[.?!]?/g).map(x => x.trim()).filter(Boolean), NM = String.raw`(?:she|he|it|they|[A-Z][a-z]+|An? [a-z]+)`;
+      const steps = []; let start = null, q = null, tail = [];
+      for (const x of sn) {
+        let m;
+        if (start == null) {
+          if ((m = /^(?:An?|The) [a-z]+ (?:is|holds|has(?: a mass of)?) @(\d)(?: long| of [a-z]+)?\.$/.exec(x)) || (m = /^(?:[A-Z][a-z]+|An? [a-z]+) (?:runs|walks|swims|drives) @(\d)\.$/.exec(x))) { start = +m[1]; continue; }
+          return null; }
+        if (q == null) {
+          if ((m = new RegExp(`^Then ${NM} (?:runs|walks|swims|drives) @(\\d)(?: more)?\\.$`).exec(x)) || (m = /^Then @(\d) (?:is|are) added\.$/.exec(x))) { steps.push({ op: '+', k: +m[1] }); continue; }
+          if ((m = new RegExp(`^(?:Then )?${NM} (?:cuts off|drinks|uses|pours out) @(\\d)\\.$`).exec(x)) || (m = /^(?:Then )?@(\d) (?:is|are) used\.$/.exec(x))) { steps.push({ op: '−', k: +m[1] }); continue; }
+          if (/^(?:How far does (?:she|he|it|[A-Z][a-z]+) (?:run|walk|swim|drive)\?|How long is the [a-z]+ now\?|How much [a-z]+ is left\?|Find the total distance\.|How much [a-z]+ is in the [a-z]+ now\?)$/.test(x)) { q = x; continue; }
+          return null; }
+        tail.push(x); }
+      if (start !== 0 || q == null || !steps.length || steps.length > 2 || steps.some((z, i) => z.k !== i + 1)) return null;
+      // after the question: only the unit, or the calculation with the given amounts
+      const tl = tail.join('').replace(/@(\d)/g, (z, k) => ` ${A[+k].s} `);
+      if (!tl.split(/\s+/).filter(Boolean).every(x => new RegExp(`^(?:${DCM_U}|[=+−_])$`).test(x) || A.some(a => a.s === x))) return null;
+      const ops = steps.map(z => z.op).join('');
+      if (/far|total distance/.test(q) && ops !== '+') return null;
+      if (/left|now/.test(q) && !/−/.test(ops)) return null;
+      const U = A[0].u === 'liter' ? 'liters' : A[0].u, Lb = s => `${s} ${U}`, Ld = Math.max(...A.map(a => dcmDp(a.s))), v = A.map(a => dcmSc(a.s, Ld));
+      let cur = v[0]; for (const z of steps) { cur += z.op === '+' ? v[z.k] : -v[z.k]; if (cur <= 0) return null; }
+      if (A.length !== steps.length + 1) return null;
+      const s0 = A[0].s, s1 = A[1].s, s2 = A[2] ? A[2].s : null, lo0 = -Math.max(...A.map(a => dcmDp(a.s))), hi0 = Math.max(0, ...A.map(a => String(Math.floor(num(a.s))).length - 1));
+      kind = 'story';
+      const tool = dcmTool(hi0, lo0);
+      make = [{ text: `Make ${s0} with ${tool}.`, pic: () => cmdChart([s0], { mode: 'cnt' }) }];
+      steps.forEach((z, i) => { const s = A[z.k].s;
+        make.push({ text: z.op === '+' ? `${i ? 'Then add' : 'Add'} ${s}: put the same places together. Exchange 10 for 1 when you need to.` : `${i ? 'Then take away' : 'Take away'} ${s}. When there are not enough in a place, exchange 1 from the next place for 10.` }); });
+      const seg = (s, col, k) => ({ v: num(s), lab: Lb(s), col: col || DCM_COL[k] });
+      if (ops === '+') see.push({ text: `Draw a bar model. The parts are ${Lb(s0)} and ${Lb(s1)}. The whole is what you find.`, pic: () => mqBar([[seg(s0, RED), seg(s1, BLUE)]], '?') });
+      else if (ops === '−') see.push({ text: `Draw a bar model. The whole is ${Lb(s0)}. Take away ${Lb(s1)}. The other part is what is left.`, pic: () => mqBar([[seg(s1, BLUE), { v: Math.max(num(s0) - num(s1), num(s0) * .14), lab: '?', dash: true }]], Lb(s0), RED) });
+      else if (ops === '−−') see.push({ text: `Draw a bar model. The whole is ${Lb(s0)}. Take away ${Lb(s1)} and ${Lb(s2)}. The last part is what is left.`, pic: () => mqBar([[seg(s1, BLUE), seg(s2, '#2E7D32'), { v: Math.max(num(s0) - num(s1) - num(s2), num(s0) * .14), lab: '?', dash: true }]], Lb(s0), RED) });
+      else if (ops === '−+') see.push({ text: `Draw a bar model. The whole is ${Lb(s0)}. Take away ${Lb(s1)}. Then put ${Lb(s2)} with what is left.`, pic: () => mqBar([[seg(s1, BLUE), { v: Math.max(num(s0) - num(s1), num(s0) * .14), lab: 'left', dash: true }]], Lb(s0), RED) });
+      else return null;
+      const o1 = steps[0].op;
+      see.push({ text: steps.length === 1 ? `Write the calculation: ${s0} ${o1} ${s1}. Line up the decimal points.` : `First work out ${s0} ${o1} ${s1}. Line up the decimal points.`, pic: () => dcmChart([s0, s1], o1, { top: o1 === '+' ? String(Math.floor((v[0] + v[1]) / 10 ** Ld)).length - 1 : 0 }) });
+      if (steps.length === 2) see.push({ text: steps[1].op === '+' ? `Then add ${s2} to what is left.` : `Then take away ${s2} from what is left.` });
+      see.push({ text: `So work it out and write the answer in ${U}.` });
+      if (quick) return { type: 'add-sub-decimals', kind, make: [], see: [see[0]] };
+      return { type: 'add-sub-decimals', kind, make, see };
+    }
+    // ---------------- a calculation
+    const w0 = w;
+    let fact = null, unitPh = null; const ph = {};
+    w = w.replace(new RegExp(`I know (${N}) ([+−]) (${N}) = (${N})\\. Use it to (add|subtract)\\.`), (m, x, op, y, z, vb) => { fact = { x, op, y, z, vb }; return ' '; });
+    w = w.replace(/\b(\d+) (tenths|hundredths) ([+−]) (\d+) \2 = \2\b/, (m, x, u, op, y) => { unitPh = { x: +x, u, op, y: +y }; return ' '; });
+    const PH = [[`Partition (${N}) to make (${N})\\.`, ['pb', 'W']], [`Subtract (${N}), then subtract (${N})\\.`, ['j0', 'j1']], [`Jump (${N}), then jump (${N})\\.`, ['j0', 'j1']], [`(${N}) is close to (${N})\\.`, ['nx', 'nW']],
+      [`by making (${N})\\.`, ['W']], [`Make (${N}) first\\.`, ['W']], [`Jump to (${N}), then add the rest\\.`, ['W']], [`Jump back to (${N}), then take away the rest\\.`, ['W']], [`Take away down to (${N}) first\\.`, ['W']]];
+    for (const [re, keys] of PH) w = w.replace(new RegExp(re), (...m) => { keys.forEach((k, i) => { ph[k] = m[i + 1]; }); return ' '; });
+    // the calculation: the first one in the words (or the card's chart); every copy of it goes
+    const EX = new RegExp(`(${N}) ?([+−]) ?(${N})(?: ?\\+ ?(${N}))?`, 'g');
+    let main = null; const exs = [...w.matchAll(EX)];
+    if (exs.length) { const m = exs[0]; main = { nums: [m[1], m[3]].concat(m[4] ? [m[4]] : []), op: m[2] }; }
+    const rd = dcmRead(el);
+    if (rd === false) return null;
+    if (rd) { if (main) { if (main.op !== rd.op || main.nums.length !== rd.nums.length || main.nums.some((x, i) => num(x) !== num(rd.nums[i]))) return null; }
+      else main = rd; }
+    if (!main) return null;
+    const same = m => m[2] === main.op && [m[1], m[3]].concat(m[4] ? [m[4]] : []).every((x, i) => main.nums[i] != null && num(x) === num(main.nums[i])) && (m[4] ? 3 : 2) === main.nums.length;
+    w = w.replace(EX, (...m) => same(m) ? ' E ' : m[0]);
+    const nums = main.nums, op = main.op, add = op === '+';
+    if (nums.length === 3 && !add) return null;
+    if (!nums.some(x => /\./.test(x)) || nums.some(x => dcmDp(x) > 3 || num(x) >= 1000 || num(x) <= 0)) return null;
+    if ((/\bAdd\b|\bsum\b/.test(w0) && !add) || (/\bSubtract\b/.test(w0) && add)) return null;
+    const L = Math.max(...nums.map(dcmDp)), V = nums.map(x => dcmSc(x, L)), [sa, sb, sc] = nums, [A, B] = V;
+    if (!add && A <= B) return null;
+    const TOT = add ? V.reduce((p, q) => p + q, 0) : A - B, U1 = 10 ** L;
+    // the words left: instructions only
+    const OK = ['Line up the decimal points.', 'Line up the points.', 'Write a placeholder 0.', 'Write the placeholder 0 first.', 'Exchange when a place has 10 or more.', 'Exchange when you need to.', 'Make an exchange.',
+      'Use the column method.', 'Complete the column method.', 'Exchange 1 one for 10 tenths.', 'Exchange 1 tenth for 10 hundredths.', 'Exchange 10 hundredths for 1 tenth.', 'Exchange 10 tenths for 1 one.',
+      'Subtract in columns.', 'Add in columns.', 'in columns', '(column method)', 'Find the sum.', 'Find the value of', 'Find the value.', 'Find the answer.', 'on the place value chart.', 'Use the place value chart.',
+      'Fill the first ten frame first.', 'Write each jump.', 'Jump the ones, then the tenths, then the hundredths.', 'Start with the greater number.', 'on the number line.', 'Think: tenths with tenths.',
+      'Work out', 'Find', 'Add.', 'Subtract.', 'Add', 'Subtract'];
+    const said = p => w0.includes(p);
+    OK.forEach(p => { w = w.split(p).join(' '); });
+    const rest = (w.match(new RegExp(N, 'g')) || []);
+    if (!/^[\sE=?.:_+−\d]*$/.test(w)) return null;
+    const colW = !!rd || /column|placeholder|place value chart|Line up|Exchange when|Make an exchange/.test(w0);
+    const whole = nums.map(x => !/\./.test(x)), two = nums.length === 2;
+    const within = two && V.every(z => z < U1) && (!add || TOT <= U1);
+    const across = two && L <= 2 && B < U1 && !whole[0] && !whole[1] && (add ? Math.ceil(A / U1) * U1 < A + B : Math.floor(A / U1) * U1 > A - B);
+    const way = ph.nx ? 'near' : fact || unitPh ? (within ? 'within' : null) : colW || !two ? 'column' : whole.some(Boolean) ? 'whole' : within ? 'within' : across ? 'across' : 'column';
+    if (!way) return null;
+    let allow = [];
+    if (way === 'near') {
+      if (!add || !two) return null;
+      const xi = nums.findIndex(x => num(x) === num(ph.nx)); if (xi < 0 || /\./.test(ph.nW)) return null;
+      const Wv = dcmSc(ph.nW, L), d = Wv - V[xi]; if (!(d > 0) || ![1, 10, 100].includes(d) || d >= U1) return null;
+      kind = 'near-whole'; const x = nums[xi], y = nums[1 - xi], ds = dcmF(d, L), Ws = ph.nW;
+      allow = [Ws, y, ds, x];
+      make = [{ text: `Make ${Ws} and ${y} with ${dcmTool(Math.max(0, String(Math.floor(num(y))).length - 1, Ws.length - 1), -L)}. ${Ws} is a little more than ${x}.` },
+        { text: `Put them together. Then take away ${ds}. Exchange when you need to.` }];
+      see = [{ text: `${x} is close to ${Ws}. It is ${ds} less than ${Ws}.`, pic: () => dcmNear(x, Ws, ds) },
+        { text: `Add ${Ws} instead: ${Ws} + ${y}. That is ${ds} too much.` },
+        { text: `So find ${Ws} + ${y}. Then take away ${ds}.` }];
+      qk = { text: `${x} is ${ds} less than ${Ws}. Find ${Ws} + ${y}, then take away ${ds}.`, pic: () => dcmNear(x, Ws, ds) };
+    } else if (way === 'column') {
+      // ---- the column method
+      if (ph.W || ph.j0 || ph.pb || fact || unitPh || said('number line') || said('jump') || said('ten frame') || said('tenths with tenths')) return null;
+      const lo = -L, digs = v => { const o = {}; for (let k = lo; k <= 5; k++) o[k] = Math.floor(v / 10 ** (k + L)) % 10; return o; };
+      const nI = v => Math.max(1, String(Math.floor(v / U1)).length), hiIn = Math.max(...V.map(nI)) - 1, D = V.map(digs), pl = k => P10_W[k][1], sg = k => P10_W[k][0];
+      const tool = dcmTool(hiIn, lo), list = cmdList(nums);
+      const pads = nums.filter(x => dcmDp(x) < L).map(x => `${x} has no ${cmdList([...Array(L - dcmDp(x)).keys()].map(i => pl(-L + i)).reverse())}: write 0 there.`).join(' ');
+      if (add) {
+        const exm = {}, work = []; let c = 0;
+        for (let k = lo; k <= hiIn; k++) { const sum = D.reduce((p, d) => p + d[k], 0) + c, ds = D.map(d => d[k]).filter((x, i) => k <= nI(V[i]) - 1 || k < 0), cin = c; c = Math.floor(sum / 10); work.push({ k, ex: c, cin, ds }); if (c) exm[k + 1] = c; }
+        const top = nI(TOT) - 1, exAll = work.filter(z => z.ex);
+        kind = exAll.length ? 'column-exchange' : 'column';
+        make = [{ text: `Make ${list} with ${tool}, one under the other. Ones under ones.`, pic: () => cmdChart(nums, { mode: 'cnt', labs: nums }) }];
+        let run = [];
+        const flush = () => { if (run.length) { make.push({ text: `${make.length === 1 ? 'Start with the smallest place. Put' : 'Then put'} the ${cmdList(run.map(pl))} together.` }); run = []; } };
+        work.forEach(z => { if (!z.ex) { run.push(z.k); return; } flush();
+          make.push({ text: `${make.length === 1 ? 'Start with the smallest place. Put' : 'Then put'} the ${pl(z.k)} together. There are 10 or more: exchange ${z.ex > 1 ? `each 10 ${pl(z.k)}` : `10 ${pl(z.k)}`} for 1 ${sg(z.k + 1)}. Put ${z.ex > 1 ? 'them' : 'it'} with the ${pl(z.k + 1)}.` }); });
+        flush();
+        see = [{ text: `Write ${list} in a place value chart, one under the other. Line up the decimal points.${pads ? ' ' + pads : ''}`, pic: () => dcmChart(nums, '+', { top }) }];
+        const sayEx = z => `${cap(pl(z.k))}: ${z.ds.join(' + ')}${z.cin ? ` + the small ${z.cin}` : ''} is 10 or more. Exchange ${z.ex > 1 ? `each 10 ${pl(z.k)}` : `10 ${pl(z.k)}`} for 1 ${sg(z.k + 1)}: write a small ${z.ex} at the top of the ${pl(z.k + 1)}.`;
+        const mUp = k => { const o = {}; Object.keys(exm).forEach(q => { if (+q <= k + 1) o[q] = exm[q]; }); return o; };
+        const grp = exAll.length <= 3 ? exAll.map(z => [z]) : [[exAll[0]], [exAll[1]], exAll.slice(2)];
+        grp.forEach(g => { const lz = g[g.length - 1]; see.push({ text: g.map(sayEx).join(' '), pic: () => dcmChart(nums, '+', { top, ex: mUp(lz.k), hi: [...new Set(g.flatMap(z => [z.k, z.k + 1]))] }) }); });
+        see.push({ text: `So add each column, from the ${pl(lo)}${exAll.length ? ', with the small numbers' : ''}. Write the decimal point in the answer, under the other points.`, pic: () => dcmChart(nums, '+', { top, ex: exm, ask: true }) });
+        qk = { text: `Write ${list} one under the other. Line up the decimal points.${pads ? ' ' + pads : ''} Add each column, from the ${pl(lo)}.${exAll.length ? ' Exchange 10 for 1 when a column has 10 or more.' : ''}`, pic: () => dcmChart(nums, '+', { top, ex: exm, ask: true }) };
+      } else {
+        const da = D[0], db = D[1], d = Object.assign({}, da), work = [];
+        for (let k = lo; k <= hiIn; k++) { const topD = d[k], chain = [];
+          if (d[k] < db[k]) { let j = k + 1; while (j <= hiIn && !d[j]) j++; if (j > hiIn) return null;
+            for (let i = j; i > k; i--) { chain.push(i); d[i] -= 1; d[i - 1] += 10; } }
+          work.push({ k, top: topD, m: db[k], chain, after: Object.assign({}, d) }); }
+        const exs2 = work.filter(z => z.chain.length);
+        kind = exs2.length ? 'column-exchange' : 'column';
+        const marks = upTo => { const mk = {}, d2 = Object.assign({}, da);
+          work.filter(z => z.k <= upTo).forEach(z => z.chain.forEach(i => { d2[i] -= 1; d2[i - 1] += 10; (mk[i] = mk[i] || []).push(d2[i]); (mk[i - 1] = mk[i - 1] || []).push(d2[i - 1]); }));
+          return mk; };
+        const allMk = marks(hiIn), aNo = dcmDp(sa) < L ? ` ${sa} has no ${pl(lo)}.` : '';
+        const bParts = []; for (let k = hiIn; k >= lo; k--) if (db[k]) bParts.push(`${db[k]} ${dcmPl(k, db[k])}`);
+        make = [{ text: `Make ${sa} with ${tool}.${aNo} Do not make ${sb}.`, pic: () => cmdChart([sa], { mode: 'cnt' }) }];
+        const cnt = Object.assign({}, da);
+        exs2.slice(0, 3).forEach((z, zi) => { z.chain.forEach((g, gi) => {
+          const pre = gi ? 'Then e' : `${z.top ? `There are not enough ${pl(z.k)} to take away ${z.m}.` : `There are no ${pl(z.k)}.`}${z.chain.length > 1 ? ` There are no ${cmdList(z.chain.slice(1).map(pl))} either.` : ''} E`;
+          cnt[g] -= 1; cnt[g - 1] += 10; const cc = {}; for (let k = hiIn; k >= lo; k--) cc[k] = cnt[k];
+          make.push({ text: `${pre}xchange 1 ${sg(g)} for 10 ${pl(g - 1)}.`, pic: zi === 0 && gi === z.chain.length - 1 ? () => p10Chart(hiIn, lo, { cnt: cc }) : null }); }); });
+        if (exs2.length > 3) make.push({ text: 'Exchange the same way in the other places when there are not enough.' });
+        make.push({ text: `Take away ${sb}: ${cmdList(bParts)}.` });
+        see = [{ text: `Write ${sa} over ${sb} in a place value chart. Line up the decimal points.${pads ? ' ' + pads : ''}`, pic: () => dcmChart(nums, '−', {}) }];
+        const exSay = z => { const af = z.after, ks = [...z.chain, z.k], links = z.chain.map(i => `exchange 1 ${sg(i)} for 10 ${pl(i - 1)}`);
+          const lead = `${cap(pl(z.k))}: ${z.top} is less than ${z.m}${z.chain.length > 1 ? `, and there are no ${cmdList(z.chain.slice(1).map(pl))}` : ''}.`;
+          return `${lead} ${cap(links[0])}.${links.slice(1).map(x => ` Then ${x}.`).join('')} Cross out and write the new numbers: ${cmdList(ks.map(i => `${pl(i)} ${af[i]}`))}.`; };
+        const grp = exs2.length <= 3 ? exs2.map(z => [z]) : [[exs2[0]], [exs2[1]], exs2.slice(2)];
+        grp.forEach(g => { const lz = g[g.length - 1]; see.push({ text: g.map(exSay).join(' '), pic: () => dcmChart(nums, '−', { mk: marks(lz.k), hi: [...new Set(g.flatMap(z => [z.k, ...z.chain]))] }) }); });
+        see.push({ text: `So take away in each column, from the ${pl(lo)}. Write the decimal point in the answer, under the other points.`, pic: () => dcmChart(nums, '−', { mk: allMk, ask: true }) });
+        qk = { text: `Write ${sa} over ${sb}. Line up the decimal points.${pads ? ' ' + pads : ''} Take away in each column, from the ${pl(lo)}.${exs2.length ? ' When the top digit is too small, exchange 1 from the next place for 10.' : ''}`, pic: () => dcmChart(nums, '−', { mk: allMk, ask: true }) };
+      }
+    } else if (way === 'whole') {
+      // ---- a whole number and a decimal: jumps on a number line
+      if (ph.W || ph.pb || fact || unitPh || said('ten frame') || said('tenths with tenths')) return null;
+      const st = add ? (A >= B ? 0 : 1) : 0, other = add ? 1 - st : 1, sv = nums[st], ov = V[other], split = said('then the tenths, then the hundredths');
+      const ints = Math.floor(ov / U1) * U1, dec = ov - ints, jumps = [];
+      if (ints) jumps.push(ints);
+      if (dec) { if (split && L >= 2) { const t1 = Math.floor(dec / 10 ** (L - 1)) * 10 ** (L - 1); if (t1) jumps.push(t1); if (dec - t1) jumps.push(dec - t1); } else jumps.push(dec); }
+      if (!jumps.length || jumps.length > 3) return null;
+      if (ph.j0 && (dcmSc(ph.j0, L) !== jumps[0] || dcmSc(ph.j1, L) !== jumps[1] || jumps.length !== 2)) return null;
+      if (said('Start with the greater number') && !add) return null;
+      kind = 'whole-and-decimal';
+      allow = jumps.map(j => dcmF(j, L));
+      const js = jumps.map(j => dcmF(j, L)), dir = add ? '' : 'back ', hop = n => jumps.slice(0, n).map((j, i) => ({ d: j, lab: (add ? '+' : '−') + js[i] }));
+      const hiIn = Math.max(...V.map(v => String(Math.floor(v / U1)).length)) - 1, tool = dcmTool(hiIn, -L);
+      const exNeed = !add && dcmDp(sa) < L;
+      make = add ? [{ text: `Make ${sv} with ${tool}.`, pic: () => cmdChart([sv], { mode: 'cnt' }) }, { text: js.length > 1 ? `Add ${nums[other]}: ${cmdList(js)}. Put each part in its place.` : `Add ${nums[other]}. Put it in its place.` }]
+        : [{ text: `Make ${sa} with ${tool}.`, pic: () => cmdChart([sa], { mode: 'cnt' }) }, { text: `Take away ${sb}${js.length > 1 ? `: first ${js[0]}, then ${js.slice(1).join(', then ')}` : ''}.${exNeed ? ` There are no ${P10_W[-1][1]}${L > 1 ? ` or ${P10_W[-2][1]}` : ''}: exchange 1 one for 10 tenths${L > 1 ? ', then 1 tenth for 10 hundredths' : ''}.` : ''}` }];
+      see = [{ text: `Draw a number line. Start at ${sv}.${add && st === 1 ? ' It is the greater number.' : ''} Jump ${dir}${js[0]}.`, pic: () => dcmHops(sv, hop(1), { back: !add }) }];
+      for (let i = 1; i < js.length; i++) { const n = i + 1; see.push({ text: `Then jump ${dir}${js[i]}.`, pic: () => dcmHops(sv, hop(n), { back: !add }) }); }
+      see.push({ text: 'So write the number where you land.', pic: () => dcmHops(sv, hop(js.length), { back: !add, ask: true }) });
+      qk = { text: `Start at ${sv} on a number line. Jump ${dir}${cmdList(js)}${js.length > 1 ? ', one jump at a time' : ''}.`, pic: () => dcmHops(sv, hop(js.length), { back: !add, ask: true }) };
+    } else if (way === 'within') {
+      // ---- both within 1: count in tenths or hundredths
+      if (L > 2 || ph.W || ph.j0 || ph.pb || said('number line') || said('jump') || said('ten frame')) return null;
+      const unit = L === 1 ? 'tenths' : 'hundredths';
+      if (fact && (num(fact.x) !== A || num(fact.y) !== B || fact.op !== op || (fact.vb === 'add') !== add || num(fact.z) !== (add ? A + B : A - B))) return null;
+      if (unitPh && (unitPh.x !== A || unitPh.y !== B || unitPh.op !== op || unitPh.u !== unit)) return null;
+      kind = 'tenths-hundredths';
+      const say = (s, n) => dcmDp(s) < L ? `${s} is ${n / 10} ${dcmPl(-1, n / 10)}, that is ${n} ${unit}` : `${s} is ${n} ${n === 1 ? unit.replace(/s$/, '') : unit}`;
+      const tool = dcmTool(-1, -L), da = A % 10, db = B % 10, exH = L === 2 && (add ? da + db >= 10 : da < db), exT = add && L === 1 && A + B === 10;
+      make = add ? [{ text: `Make ${sa} and ${sb} with ${tool}, one under the other.`, pic: () => cmdChart([sa, sb], { mode: 'cnt', labs: [sa, sb] }) },
+        { text: `Put the same places together.${exH ? ' There are 10 or more hundredths: exchange 10 hundredths for 1 tenth.' : exT ? ' 10 tenths make 1 one.' : ''}` }]
+        : [{ text: `Make ${sa} with ${tool}. Do not make ${sb}.`, pic: () => cmdChart([sa], { mode: 'cnt' }) },
+          { text: `${exH ? 'There are not enough hundredths: exchange 1 tenth for 10 hundredths. ' : ''}Take away ${sb}.` }];
+      const pic = () => dcmGrid(A, B, op, L);
+      see = [{ text: `${L === 1 ? 'Use a strip of 10 tenths.' : 'Use a hundred square: each small square is 1 hundredth.'} ${say(sa, A)}. ${say(sb, B)}.`, pic },
+        { text: fact ? `Use the fact you know: ${fact.x} ${op} ${fact.y} = ${fact.z}. Here the numbers are ${unit}.` : `Think of the whole numbers: ${A} ${op} ${B}. Here they are ${unit}.` },
+        { text: `So find ${A} ${unit} ${op} ${B} ${unit}. Write the answer as a decimal.` }];
+      qk = { text: `${say(sa, A)}. ${say(sb, B)}. Find ${A} ${op} ${B} ${unit}, then write it as a decimal.`, pic };
+    } else {
+      // ---- across a whole number: jump to the whole number, then the rest
+      if (fact || unitPh || ph.j0 || said('tenths with tenths')) return null;
+      const Wv = add ? Math.ceil(A / U1) * U1 : Math.floor(A / U1) * U1, g = add ? Wv - A : A - Wv, r = B - g, Ws = dcmF(Wv, L), gs = dcmF(g, L), rs = dcmF(r, L);
+      if (!(g > 0 && r > 0)) return null;
+      if (ph.W && dcmSc(ph.W, L) !== Wv) return null;
+      if (ph.pb && (num(ph.pb) !== num(sb) || dcmSc(ph.W, L) !== Wv)) return null;
+      allow = [sa, sb, Ws, gs, rs];
+      const restN = rest.map(num), gGiven = restN.includes(num(gs)), rGiven = r !== g && restN.includes(num(rs));
+      kind = 'make-1';
+      const dir = add ? '' : 'back ', hops = o => [{ d: g, lab: gGiven ? (add ? '+' : '−') + gs : '' }, { d: r, lab: rGiven ? (add ? '+' : '−') + rs : '' }].slice(0, o);
+      const frames = L === 1 && A + (add ? B : 0) <= 20 && (add ? A < 10 : A > 10 && A < 20);
+      if (frames) make = add ? [{ text: `Put ${A} tenth counters on a ten frame. That is ${sa}.`, pic: () => dcmFrames([A, 0]) },
+        { text: `Add ${B} more tenth counters. Fill the frame first: a full frame is 10 tenths, 1 whole.` }, { text: 'Put the other counters on the next frame.' }]
+        : [{ text: `Show ${sa} with tenth counters: 1 full ten frame and ${A - 10} on the next frame. A full frame is 10 tenths, 1 whole.`, pic: () => dcmFrames([10, A - 10]) },
+          { text: `Take away ${B} tenth counters. Take the counters from the part frame first, then the rest from the full frame.` }];
+      else { const hiIn = String(Math.floor(A / U1)).length - 1, tool = dcmTool(hiIn, -L);
+        make = [{ text: `Make ${sa} with ${tool}.`, pic: () => cmdChart([sa], { mode: 'cnt' }) },
+          { text: add ? `Add ${sb}: first add just enough to make ${Ws}. Then add the rest.` : `Take away ${sb}: first take away just enough to get to ${Ws}. Then exchange 1 one for 10 tenths and take away the rest.` }]; }
+      see = [{ text: `Draw a number line. Start at ${sa}. Jump ${dir}to ${Ws}.${gGiven ? ` That is a jump of ${gs}.` : ` How far is it from ${sa} to ${Ws}?`}`, pic: () => dcmHops(sa, hops(1), { back: !add, endLab: Ws }) },
+        { text: `Then jump ${dir}the rest of ${sb}.${rGiven ? ` That is ${rs}.` : ''}`, pic: () => dcmHops(sa, hops(2), { back: !add, stops: { 0: Ws } }) },
+        { text: 'So write the number where you land.', pic: () => dcmHops(sa, hops(2), { back: !add, stops: { 0: Ws }, ask: true }) }];
+      qk = { text: `Start at ${sa} on a number line. Jump ${dir}to ${Ws}, then jump ${dir}the rest of ${sb}.`, pic: () => dcmHops(sa, hops(2), { back: !add, stops: { 0: Ws }, ask: true }) };
+    }
+    // every other number in the words must be one the steps may name
+    if (rest.some(x => !allow.some(y => num(y) === num(x)))) return null;
+    if (quick) return { type: 'add-sub-decimals', kind, make: [], see: [qk] };
+    return { type: 'add-sub-decimals', kind, make, see };
+  } });
+
+  /* ---------------------------------------------------------------- share-group-divide: share and group, early division (K-G5)
+     Full problems only in the sharing and grouping lessons (SGD_L); Warm-up and Check items in any lesson when the words are
+     a plain share or group ("9 shared onto 3 plates. How many on each plate?", "12 counters in groups of 3. How many groups?").
+     A whole fact with numbers (12 ÷ 3 =) is caught first by times-table-array (held). Kinds:
+     share ("Share 15 counters onto 3 plates.", "5 children share 10 apples.", "Ali has 12 dates. He shares them equally
+     between 3 friends.", "Dana has 16 stickers. She shares them equally with 1 friend." = 2 people): Make it: count out the
+     counters, put out the plates, deal 1 to each plate, keep going. See it: a bar for the total split into equal parts, a ?
+     in each part (K: draw the plates and deal dots, then count 1 plate).
+     share-tens ("Share 6 tens into 3 equal groups. 60 ÷ 3 ="): ten rods dealt onto plates, then the bar.
+     group ("10 counters. Circle groups of 2.", "How many groups of 5 can you make from 35?", "Put 15 counters into groups
+     of 5."): Make it: count out, ring 1 group, keep going. See it: a bar for the total, 1 part of n marked, the rest still to
+     mark (K: draw the dots, ring 1 group). group-picture ("Circle groups of 4. groups of 4": the total is in the card's own
+     picture): ring the things in the picture, then count the rings.
+     Left out: True/False, says, Yes/No, Circle it a) b) c), Circle the answer or the pictures, sharing or grouping, Explain,
+     3 ways, more than 1 step (Then, 2 people's things added), money, remainders, any other number. */
+  const SGD_L = /^(k-make-equal-groups-(sharing|grouping)|g1-make-equal-groups-(sharing|grouping)|g2-sharing-and-grouping|g1-divide-by-(2|5|10)|k-equal-parts|g2-multiplication-equal-groups)$/;
+  const SGD_BOX = /^(plates?|groups?|equal groups|parts?|equal parts|bags?|boxes|box|pots?|vases?|cups?|baskets?|books?)$/;
+  const sgdOne = s => ({ vases: 'vase', boxes: 'box', box: 'box', children: 'child', people: 'person', glasses: 'glass' })[s] || s.replace(/s$/, '');
+  const SGD_WHO = /^(children|child|friends|friend|people|girls|boys|students|teachers)$/;
+  // b plates; dealt counters (or ten rods) dealt so far, 1 at a time; the rest wait in a pile under the plates
+  function sgdPlates(c, b, dealt, o) {
+    o = o || {}; const rod = o.rod, n = rod ? c / 10 : c, q = n / b, cols = Math.min(b, 5), pw = rod ? 100 : 110, ph = rod ? 100 : 90, rows = Math.ceil(b / cols);
+    const left = n - dealt, per = 12, pileH = left ? Math.ceil(left / per) * (rod ? 74 : 26) + 40 : 0;
+    const W = Math.max(370, 40 + cols * (pw + 20)), top = 70, pTop = top + rows * (ph + 26), H = pTop + pileH + 14; let s = '';
+    s += box(60, 30, rod ? n : c, RED, 24) + txt(110, 31, rod ? 'ten rods' : o.sketch ? 'dots' : 'counters', { anchor: 'start', size: 20, w: 500 })
+      + txt(W - 24, 31, `${b} ${o.what || 'plates'}`, { anchor: 'end', size: 20, w: 600, fill: BLUE });
+    const rodAt = (x, y, col) => { let r = `<rect x="${x - 8}" y="${y}" width="16" height="70" rx="2" fill="${col}" stroke="${INK}" stroke-width="1.6"/>`; for (let k = 1; k < 10; k++) r += `<line x1="${x - 8}" x2="${x + 8}" y1="${y + k * 7}" y2="${y + k * 7}" stroke="#fff" stroke-width="1.2"/>`; return r; };
+    const dot = (cx, cy, col) => o.sketch ? `<circle cx="${cx}" cy="${cy}" r="7" fill="#3A3F47"/>` : DOT(cx, cy, 9, col);
+    for (let p = 0; p < b; p++) { const px = 20 + (p % cols) * (pw + 20), py = top + Math.floor(p / cols) * (ph + 26), k0 = Math.floor(dealt / b) + (p < dealt % b ? 1 : 0), k = Math.min(q, k0);
+      s += `<ellipse cx="${px + pw / 2}" cy="${py + ph / 2}" rx="${pw / 2}" ry="${ph / 2}" fill="#fff" stroke="${INK}" stroke-width="${o.sketch ? 2 : 2.4}"/>`;
+      for (let j = 0; j < k; j++) { if (rod) s += rodAt(px + pw / 2 + (j - (k - 1) / 2) * 22, py + ph / 2 - 35, RED);
+        else { const pr = 4, cx = px + pw / 2 + ((j % pr) - (Math.min(k, pr) - 1) / 2) * 22, cy = py + ph / 2 + (Math.floor(j / pr) - (Math.ceil(k / pr) - 1) / 2) * 22; s += dot(cx, cy, RED); } } }
+    if (left) { s += txt(20, pTop + 8, 'still to share', { anchor: 'start', size: 18, w: 500, fill: '#5F6B7A' });
+      for (let j = 0; j < left; j++) { const x = 34 + (j % per) * (rod ? 26 : 24), y = pTop + 30 + Math.floor(j / per) * (rod ? 74 : 26);
+        s += rod ? rodAt(x, y - 4, RED) : dot(x, y, RED); } }
+    return svg(W, H, s);
+  }
+  // c dots (counters); the first g ringed in gold (1 group made), the rest loose beside it
+  function sgdRing(c, g, o) {
+    o = o || {}; const gc = Math.min(g, 5), gr = Math.ceil(g / 5), gw = gc * 22 + 24, gh = gr * 22 + 24, rest = c - g, per = Math.min(8, Math.max(rest, 1)), rx = 40 + gw + 30;
+    const W = Math.max(390, rx + per * 24 + 20), H = Math.max(70 + gh + 20, 70 + Math.ceil(rest / per) * 24 + 30);
+    const dot = (cx, cy) => o.sketch ? `<circle cx="${cx}" cy="${cy}" r="7" fill="#3A3F47"/>` : DOT(cx, cy, 9, RED);
+    let s = box(60, 30, c, RED, 26) + txt(110, 31, o.sketch ? 'dots' : 'counters', { anchor: 'start', size: 20, w: 500 }) + txt(W - 24, 31, `groups of ${g}`, { anchor: 'end', size: 20, w: 600, fill: BLUE });
+    s += `<rect x="30" y="70" width="${gw}" height="${gh}" rx="${Math.min(gh, gw) / 2}" fill="none" stroke="${GOLD}" stroke-width="3.5"/>`;
+    for (let k = 0; k < g; k++) s += dot(30 + 23 + (k % 5) * 22, 70 + 23 + Math.floor(k / 5) * 22);
+    for (let k = 0; k < rest; k++) s += dot(rx + (k % per) * 24, 82 + Math.floor(k / per) * 24);
+    return svg(W, H, s);
+  }
+  // a bar for c: o.parts equal parts with a ? in each (sharing), or o.size: 1 part of size marked, the rest dashed (grouping; o.ask: ? parts)
+  function sgdBar(c, o) {
+    const W = 600, x0 = 30, w = W - 60; let s = `<line x1="${x0}" x2="${x0 + w}" y1="40" y2="40" stroke="${INK}" stroke-width="2"/>` + box(x0 + w / 2, 30, c, RED, 24);
+    if (o.parts) { const pw = w / o.parts; for (let k = 0; k < o.parts; k++) s += `<rect x="${x0 + k * pw}" y="70" width="${pw}" height="70" fill="#fff" stroke="${INK}" stroke-width="2.4"/>` + txt(x0 + k * pw + pw / 2, 106, '?', { size: o.parts > 6 ? 22 : 28, w: 800, fill: BLUE });
+      s += txt(x0 + w / 2, 170, `${o.parts} equal parts`, { size: 22, fill: INK }); }
+    else { const pw = 100;   // not to scale: the part's width must not show how many parts fit
+      s += `<rect x="${x0 + pw}" y="70" width="${w - pw}" height="70" fill="#fff" stroke="${MUTE}" stroke-width="2.4" stroke-dasharray="7 5"/>` + `<rect x="${x0}" y="70" width="${pw}" height="70" fill="#E8F0FB" stroke="${INK}" stroke-width="2.4"/>` + txt(x0 + pw / 2, 106, o.size, { size: 26, w: 800, fill: BLUE });
+      s += txt(x0 + pw + (w - pw) / 2, 104, '. . .', { size: 30, w: 800, fill: MUTE }) + txt(x0 + w / 2, 170, o.ask ? `? parts of ${o.size}` : `parts of ${o.size}`, { size: 22, fill: o.ask ? BLUE : INK }); }
+    return svg(W, 200, s);
+  }
+  T.push({ id: 'share-group-divide', match(t, ctx) {
+    ctx = ctx || {};
+    const L = String((window.LESSON || {}).id || '').toLowerCase().replace(/_/g, '-'), quick = ctx.mode === 'quick';
+    const G = String(ctx.grade || (window.LESSON || {}).grade || '').toUpperCase(), K = G === 'K', early = /^(K|G1)$/.test(G);
+    if (!quick && !SGD_L.test(L)) return null;
+    let w = (ctx.el ? cmdWords(ctx.el) : t) || t;
+    w = w.replace(/^[^\w★]*★*\s*/, '').replace(/\s+([.,?:])/g, '$1').replace(/\s+/g, ' ').trim();
+    if (quick) w = w.replace(/^(Divide|Division|Sharing|Grouping)(?=\d|[A-Z])/, '');
+    if (/\b(True|False|Explain|Which|Yes|No|Match|Choose|correct|wrong|right|ways?|Then|more|left|over|remainder|riyals?|QR|dh|dollars?|cents?|mL|L|kg|g|cm|m|half|quarter|third|fifth|sixth|tenth)\b|\bsays?\b|\b[a-d]\)|___|\/|×|\+|−/.test(w)) return null;
+    if (/\bCircle\b(?! groups of \d)|\bRing\b|\bsharing\b|\bgrouping\b|\b1\. /i.test(w)) return null;
+    const ret = (kind, make, see) => quick ? { type: 'share-group-divide', kind, make: [], see: [see[0]] } : { type: 'share-group-divide', kind, make, see };
+    const nums = (w.match(/\d+/g) || []).map(Number);
+    // the rest of the words after the share or group: only the asks below may be left (all taken away, nothing remains)
+    const restOK = (r, ok) => { r = ' ' + r + ' '; let prev; do { prev = r; for (const x of ok) r = r.replace(x, ' '); } while (r !== prev); return !r.trim(); };
+    const DIV = / (\d+ )?÷ (\d+ )?= /g;
+    let m, S = null;   // share: {c, b, thing, what (plates / children), people, tens}
+    if ((m = /^Share (\d+) (tens|[a-z]+ )?(?:equally )?(onto|into|between|on) (\d+) ((?:equal )?[a-z]+)\. ?/.exec(w + ' '))) {
+      const what = m[5]; if (!SGD_BOX.test(what)) return null;
+      S = { c: +m[1], b: +m[4], thing: (m[2] || '').trim(), what: what.replace(/^equal /, ''), rest: w.slice(m[0].length).trim() };
+      if (S.thing === 'tens') { S.tens = S.c; S.c *= 10; }
+    } else if ((m = /^(\d+) ([a-z]+) (?:are|is) shared (?:equally )?(onto|into|between|on) (\d+) ((?:equal )?[a-z]+)[.?] ?/.exec(w + ' ')) || (quick && (m = /^(\d+)() shared (?:equally )?(onto|into|between|on) (\d+) ((?:equal )?[a-z]+)[.?] ?/.exec(w + ' ')))) {
+      const what = m[5]; if (!SGD_BOX.test(what)) return null;
+      S = { c: +m[1], b: +m[4], thing: m[2], what: what.replace(/^equal /, ''), rest: w.slice(m[0].length).trim() };
+    } else if ((m = /^Put (?:the )?(\d+) ([a-z]+) into (\d+) (equal groups|groups)\. ?/.exec(w + ' '))) {
+      S = { c: +m[1], b: +m[3], thing: m[2], what: 'groups', rest: w.slice(m[0].length).trim() };
+    } else if ((m = /^(\d+) (children|friends|people|girls|boys) share (\d+) ([a-z]+)(?: equally)?\. ?/.exec(w + ' '))) {
+      S = { c: +m[3], b: +m[1], thing: m[4], what: m[2], people: true, rest: w.slice(m[0].length).trim() };
+    } else if ((m = /^([A-Z][a-z]+) has (\d+) ([a-z]+)\. (?:He|She|[A-Z][a-z]+) shares them equally (?:between (\d+) ([a-z]+)|with (\d+) (friends?))\. ?/.exec(w + ' '))) {
+      const wh = m[5] || m[7]; if (!SGD_WHO.test(wh)) return null;
+      S = { c: +m[2], b: m[4] ? +m[4] : +m[6] + 1, thing: m[3], what: m[4] ? wh : 'people', people: true, name: m[1], plus: m[6] ? +m[6] : 0, rest: w.slice(m[0].length).trim() };
+    }
+    if (S) {
+      const { c, b } = S, q = c / b, th = S.thing && !/^(counters|tens)$/.test(S.thing) ? S.thing : '';
+      if (b < 2 || b > 10 || c % b || q < 2 || (S.tens ? (q % 10 || S.tens > 10) : (q > 10 || c > 40))) return null;
+      const x = S.tens || c, okN = new Set([c, b, S.tens, S.plus].filter(v => v != null));
+      if (nums.some(v => !okN.has(v))) return null;
+      const per = '(?:in|on) each (?:' + (S.what ? sgdOne(S.what) : 'x') + '|group|part|plate|bag|box|pot|vase)';
+      const ok = [new RegExp(` ${c} shared into ${b} groups is ${per}\\. `), / Draw them\. /, / Complete the sentence\. /, / Make the groups equal\. /, / Write the number in each part\. /, / Write the division\. /,
+        new RegExp(` How many (?:[a-z]+ )?(?:are |is )?${per}\\? `), / How many does each (?:child|friend|person) get\? /, new RegExp(` How many [a-z]+ does each (?:child|friend|person|girl|boy) get\\? `),
+        new RegExp(` Each (?:child|friend|person|plate|${sgdOne(S.what)}) (?:gets|has)(?: [a-z]+)?\\. `), new RegExp(` (?:There are |There is )?(?:[a-z]+ )?${per}\\.? `),
+        / [a-z]+ each /, / There are altogether\. /, / There are groups\. /, new RegExp(` There are ${b} equal groups of\\. `), / How many (?:are )?(?:in|on) each\? /,
+        / tens in each group /, / ÷ = /, new RegExp(` ${c} ÷ ${b} = `), new RegExp(` (?:${S.thing || 'counters'}|${S.what}) (?=[\\d÷]|$)`)];
+      if (!restOK(S.rest, ok)) return null;
+      const hasDiv = /÷/.test(S.rest), blankDiv = /(^| )÷ =/.test(S.rest), all3 = /There are altogether/.test(S.rest);
+      const what = S.what, one = sgdOne(what), unitW = S.tens ? 'ten rods' : 'counters', oneUnit = S.tens ? 'rod' : 'counter';
+      const fr = S.plus === 1 ? 'the friend' : 'each friend';
+      const plateFor = S.plus ? `Put out 1 plate for ${S.name} and 1 plate for ${fr}.` : S.people ? `Put out ${b} plates, 1 for each ${one}.` : /^(plates|groups|parts)$/.test(what) ? `Put out ${b} plates.` : `Put out ${b} plates, 1 for each ${one}.`;
+      const who = '';
+      const lbl = S.people ? (what === 'people' ? 'people' : what) : 'plates';
+      const make = [{ text: S.tens ? `Take ${S.tens} ten rods for ${c}.` : `Count out ${c} counters${th ? ` for the ${th}` : ''}.`, pic: () => S.tens ? sgdPlates(c, b, 0, { rod: true, what: lbl }) : loosePic(c) },
+        { text: `${who}${plateFor} Give 1 ${oneUnit} to each plate.`, pic: () => sgdPlates(c, b, b, { rod: S.tens, what: lbl }) },
+        { text: `Keep going, 1 at a time, until all ${S.tens || c} ${unitW} are on the plates. Check that each plate has the same number.` }];
+      const each = S.tens ? 'how many tens are in each part' : 'how many are in each part';
+      const so = all3 ? `So write the total, the number of groups and the number in each group. Then write the division: ${c} ÷ ${b}.`
+        : S.tens ? `So write ${each}. Then write ${c} ÷ ${b}.`
+        : blankDiv ? `So find ${each}. Write the division: ${c} ÷ ${S.plus ? 'the number of people' : b} = the number in each part.`
+        : hasDiv ? `So find ${each}. Write it and finish ${c} ÷ ${b}.`
+        : `So write ${each}${S.people ? `: how many ${th || 'things'} each ${one} gets` : ''}.`;
+      if (K && !S.tens) return ret('share', make,
+        [{ text: `${who}Draw ${b} plates. Draw 1 dot on each plate. Keep going until you have drawn ${c} dots.`, pic: () => sgdPlates(c, b, b, { sketch: true, what: lbl }) },
+          { text: `So count the dots on 1 plate.` }]);
+      if (quick && early) return ret('share', make, [{ text: `Deal ${c} counters onto ${b} plates, 1 at a time. Count 1 plate.`, pic: () => sgdPlates(c, b, b, {}) }]);
+      return ret(S.tens ? 'share-tens' : 'share', make,
+        [{ text: `${who}Draw a bar for ${c}. Split it into ${S.plus ? `equal parts: 1 for ${S.name} and 1 for ${fr}` : `${b} equal parts${S.people ? `, 1 for each ${one}` : ''}`}.`, pic: () => barPic(c, b) },
+          { text: so, pic: () => sgdBar(c, { parts: b }) }]);
+    }
+    // group: c things put into groups of g
+    let Gp = null;
+    if ((m = /^(\d+) ([a-z]+)\. (?:Circle|Make) groups of (\d+)\. ?/.exec(w + ' '))) Gp = { c: +m[1], g: +m[3], thing: m[2], rest: w.slice(m[0].length).trim() };
+    else if ((m = /^(\d+) ([a-z]+)\. (\d+) ([a-z]+) (?:on|in) each ([a-z]+)\. How many ([a-z]+)\? ?/.exec(w + ' ')) && m[2] === m[4] && m[6].replace(/(es|s)$/, '') === m[5].replace(/(es|s)$/, '')) Gp = { c: +m[1], g: +m[3], thing: m[2], box: m[5], rest: w.slice(m[0].length).trim() };
+    else if ((m = /^How many groups of (\d+) can (?:you make|be made) from (\d+)\? ?/.exec(w + ' '))) Gp = { c: +m[2], g: +m[1], rest: w.slice(m[0].length).trim() };
+    else if ((m = /^Put (\d+) counters into groups of (\d+)\. ?/.exec(w + ' '))) Gp = { c: +m[1], g: +m[2], rest: w.slice(m[0].length).trim() };
+    else if (quick && (m = /^(\d+) (?:(counters|cubes) )?in (?:groups|rings) of (\d+)(?:\. How many groups(?: of \d+)?\?|: groups)$/.exec(w))) Gp = { c: +m[1], g: +m[3], rest: '' };
+    else if (!quick && (m = /^(?:Circle|Make) groups of (\d+)\. ?/.exec(w + ' '))) Gp = { c: 0, g: +m[1], rest: w.slice(m[0].length).trim() };
+    if (!Gp) return null;
+    const { c, g } = Gp, q = c / g;
+    if (c) { if (g < 2 || g > 10 || c % g || q < 2 || q > 10 || c > 40) return null; if (nums.some(v => v !== c && v !== g)) return null; }
+    else { if (g < 2 || g > 10 || nums.some(v => v !== g) || !ctx.el || !ctx.el.querySelector || !ctx.el.querySelector('svg')) return null; }
+    const okG = [new RegExp(` groups of ${g} `), / How many groups\? /, / There are groups\. /, / groups /, / There are [a-z]+\. /, / ÷ = /, new RegExp(` ${c} ÷ ${g} = `),
+      / There are altogether\. /, / There are in each group\. /];
+    if (!restOK(Gp.rest, okG)) return null;
+    if (/ There are ([a-z]+)\. /.test(' ' + Gp.rest + ' ') && !(Gp.box && new RegExp(`There are ${Gp.box.replace(/(es|s)$/, '')}e?s\\.`).test(Gp.rest)) && !/There are groups\./.test(Gp.rest)) return null;
+    const all3 = /There are altogether/.test(Gp.rest), div = /÷/.test(Gp.rest), boxW = Gp.box ? Gp.box.replace(/(es|s)$/, '') : '';
+    if (!c) return ret('group-picture', [{ text: 'Count the things in the picture. Take 1 counter for each one.' }, { text: `Put ${g} counters together in a ring. Keep going until all the counters are in rings.` }],
+      [{ text: `Circle ${g} things in the picture. Then circle ${g} more. Keep going until every one is in a ring.` }, { text: 'So count the rings.' }]);
+    const make = [{ text: `Count out ${c} counters${Gp.thing && Gp.thing !== 'counters' ? ` for the ${Gp.thing}` : ''}.`, pic: () => loosePic(c) },
+      { text: boxW ? `Put ${g} counters on a plate. That is 1 ${boxW}.` : `Take ${g} counters. Put a ring around them. That is 1 group.`, pic: () => sgdRing(c, g) },
+      { text: boxW ? `Keep filling plates with ${g} until all ${c} counters are used.` : `Keep making groups of ${g} until all ${c} counters are in rings.` }];
+    if (K) return ret('group', make, [{ text: `Draw ${c} dots. Circle ${g} dots. Then circle ${g} more, until every dot is in a ring.`, pic: () => sgdRing(c, g, { sketch: true }) }, { text: 'So count the rings.' }]);
+    if (quick && early) return ret('group', make, [{ text: `Count out ${c} counters. Put a ring around each ${g}. Count the rings.`, pic: () => sgdRing(c, g) }]);
+    const so = all3 ? `So write the total, the number of groups and the number in each group. Then write the division: ${c} ÷ ${g}.`
+      : `So count the parts. Write how many ${boxW ? `${boxW}s` : 'groups'}${div ? ` and finish ${c} ÷ ${g}` : ''}.`;
+    return ret('group', make, [{ text: `Draw a bar for ${c}. Mark off a part of ${g}. Keep marking parts of ${g} to the end of the bar.`, pic: () => sgdBar(c, { size: g }) },
+      { text: so, pic: () => sgdBar(c, { size: g, ask: true }) }]);
+  } });
+
+  /* ---------------------------------------------------------------- equation-balance: missing numbers and equations (balance)
+     Kinds: same (G1-G4: 10 + 6 = 12 + ?, 34 − 7 = 30 − ?, 563 − 99 = ? − 100; keep the total or the difference the same),
+     mixed (17 − ? = 10 + 2: work out the known side first), one-step (G4-G5: x + 3 = 8, 3c = 9, m − 4 = 10, q ÷ 4 = 5, 12 = p − 6),
+     two-step (G5: 2s + 2 = 10, 4t − 4 = 36, 26 = 4b + 2), two-unknowns (G5: a + b = 30 and a is 4 more than b, q is double p, s is half of r).
+     Make it: cubes on a balance (a cup for the unknown), ten rods and cubes, or cube towers. See it: the balance level with both
+     sides labeled, then a bar model with the unknown (dashed, ?), then the undo (inverse) or the compare arrows. No step and no
+     picture gives the missing number or a blank on the card (2s =, 30 − 4 =). One So line. */
+  const EB_N = String.raw`\d{1,3}(?:,\d{3})+|\d+`;
+  const ebNum = s => +String(s).replace(/,/g, '');
+  // compare arrows: rows [from, to, tag]; from and to in boxes (? plain), a gold arrow with the tag over it
+  function ebArrows(rows) {
+    const W = 520, rh = 92; let s = defs;
+    rows.forEach(([a, b, tag, ca, cb], i) => { const y = 54 + i * rh;
+      s += box(110, y, a, ca || RED) + box(410, y, b, b === '?' ? INK : (cb || BLUE)) + arrow(185, y, 330, y) + txt(258, y - 24, tag, { size: 22, fill: '#6E4300' }); });
+    return svg(W, 20 + rows.length * rh, s);
+  }
+  // bar model rows: [{lab (left of the row), parts: [{w, lab, dash, gold, gone}]}]; o.brace: a brace on the right over all rows; o.top: a brace over row 0
+  function ebBars(rows, o) {
+    o = o || {}; const x0 = 70, BW = 470, rh = 76, y0 = o.top ? 66 : 16, tot = Math.max(...rows.map(r => r.parts.reduce((p, q) => p + q.w, 0)));
+    const W = x0 + BW + (o.brace ? 110 : 24); let s = '';
+    if (o.top) { const tw = BW * rows[0].parts.reduce((p, q) => p + q.w, 0) / tot; s += `<path d="M${x0} ${y0 - 8}V${y0 - 20}H${x0 + tw}V${y0 - 8}" fill="none" stroke="${INK}" stroke-width="2.5"/>` + txt(x0 + tw / 2, y0 - 42, o.top, { size: 24 }); }
+    rows.forEach((r, i) => { const y = y0 + i * rh; let x = x0;
+      if (r.lab) s += txt(x0 - 22, y + 30, r.lab, { size: 26, fill: BLUE });
+      r.parts.forEach(p => { const w = BW * p.w / tot;
+        s += `<rect x="${x}" y="${y}" width="${w}" height="60" fill="${p.gone ? '#F1F1F1' : p.gold ? '#FFF4D6' : p.dash ? '#fff' : '#E3F2E1'}" stroke="${p.gold ? GOLD : INK}" stroke-width="2.5" ${p.dash || p.gold ? 'stroke-dasharray="8 6"' : ''}/>`;
+        if (p.lab) s += txt(x + w / 2, y + 31, p.lab, { size: w < 50 ? 16 : w < 80 ? 20 : 24, fill: p.gone ? MUTE : p.gold ? '#6E4300' : INK });
+        if (p.gone) s += `<path d="M${x + 6} ${y + 54}L${x + w - 6} ${y + 6}" stroke="${RED}" stroke-width="3"/>`;
+        x += w; }); });
+    if (o.brace) { const xb = x0 + BW * (o.braceW || tot) / tot + 12, yA = y0, yB = y0 + rows.length * rh - 16;
+      s += `<path d="M${xb} ${yA}H${xb + 14}V${yB}H${xb}" fill="none" stroke="${INK}" stroke-width="2.5"/>` + txt(xb + 52, (yA + yB) / 2, o.brace, { size: 24 }); }
+    return svg(W, y0 + rows.length * rh + 4, s);
+  }
+  const ebBal = (l, r, tilt) => () => cmBalance({ l, r, tilt: tilt || 0 });
+  T.push({ id: 'equation-balance', match(t, ctx) {
+    ctx = ctx || {};
+    const G = String(ctx.grade || (window.LESSON || {}).grade || '').toUpperCase(), quick = ctx.mode === 'quick', el = ctx.el;
+    if (!/^G[1-5]$/.test(G)) return null;
+    const tagEl = el && el.querySelector ? el.querySelector('.wtag') : null, tag = tagEl ? tagEl.textContent.trim() : '';
+    if (tag && t.startsWith(tag)) t = t.slice(tag.length).trim();
+    t = t.replace(/^[★\s]+/, '').replace(/_{2,}/g, '□').replace(/△/g, '□').replace(/\s+/g, ' ').trim();
+    if (/True|False|Circle|\bsays?\b|Explain|Which|\bYes\b/.test(t)) return null;
+    const N = EB_N, gn = +G.slice(1);
+    let m, K = null;
+    /* ---- same: two sums or two differences, one number missing */
+    const OP = `(${N}|□)?`, EQ = `${OP} ?([+−]) ?${OP} ?= ?${OP} ?([+−]) ?${OP}`;
+    const PRE = String.raw`(?:Find the missing number\. Make both sides the same\. |Partition (?:${N}) to find the missing number\. |Complete the part-whole model\. Then find the missing number\. |Find the missing number\. Use [A-Z][a-z]+'s way\. |Find the missing number\. )?`;
+    let sm0 = null, st0 = null;
+    if (gn <= 4) { sm0 = new RegExp(`^${PRE}${EQ}(?: ${EQ})?(\\. What is □\\? □ =)?$`).exec(t);
+      if (!sm0) st0 = new RegExp(`^An? ([a-z]+) \\(QR (${N})\\) and an? ([a-z]+) \\(QR (${N})\\) cost the same as an? ([a-z]+) \\(QR (${N})\\) and an? ([a-z]+)\\. Find the cost of the \\7\\. ${EQ} The \\7 costs riyals\\.$`).exec(t); }
+    if (sm0 || st0) {
+      let e1, e2 = null, story = null;
+      if (sm0) { e1 = sm0.slice(1, 7); if (sm0.slice(7, 13).some(x => x !== undefined)) e2 = sm0.slice(7, 13); if (sm0[13] && !e1.includes('□')) return null; }
+      else { story = st0; e1 = st0.slice(8, 14); }
+      const norm = e => [e[0], e[2], e[3], e[5]].map(x => x === undefined || x === '□' ? null : ebNum(x));
+      const A = norm(e1), ops = [e1[1], e1[4]];
+      if (e2) { const B = norm(e2); if (e2[1] !== ops[0] || e2[4] !== ops[1] || A.some((v, i) => v !== B[i])) return null; }
+      const miss = A.map((v, i) => v === null ? i : -1).filter(i => i >= 0); if (miss.length !== 1) return null;
+      if (story && (ebNum(story[2]) !== A[0] || ebNum(story[4]) !== A[1] || ebNum(story[6]) !== A[2] || miss[0] !== 3 || ops.join('') !== '++')) return null;
+      const u = miss[0], uS = u < 2 ? 0 : 1, kS = 1 - uS;   // the side with the missing number, the known side
+      const kv = ops[kS] === '+' ? A[kS * 2] + A[kS * 2 + 1] : A[kS * 2] - A[kS * 2 + 1]; if (kv < 0) return null;
+      const p = A[uS * 2 + (u % 2 === 0 ? 1 : 0)], uFirst = u % 2 === 0, uop = ops[uS];   // p: the known partner of the missing number
+      const ans = uop === '+' ? kv - p : uFirst ? kv + p : p - kv;
+      if (!(ans > 0) || !Number.isInteger(ans)) return null;
+      const side = i => { const a = A[i * 2], b = A[i * 2 + 1]; return `${a === null ? '?' : fmt(a)} ${ops[i]} ${b === null ? '?' : fmt(b)}`; };
+      K = { k: 'same', A, ops, u, uS, kS, kv, p, uFirst, uop, ans, L: side(0), R: side(1), story: story ? story[7] : null, pw: /part-whole/.test(t), mx: Math.max(...A.filter(v => v !== null), kv) };
+      // compare: the same operation on both sides, and a pair that is not the same number
+      let cmp = null;
+      if (ops[0] === ops[1]) {
+        const ks = [A[kS * 2], A[kS * 2 + 1]];
+        if (uop === '+') {   // p + ? = x + y: compare p with x or y (the nearer), ? moves the other way from the one left
+          const c = ks.map((q, i) => ({ q, r: ks[1 - i], d: p - q })).filter(c => c.d !== 0).sort((a, b) => Math.abs(a.d) - Math.abs(b.d))[0];
+          if (c) cmp = { q: c.q, d: c.d, r: c.r, same: -1 };
+        } else if (uFirst) { if (p !== ks[1]) cmp = { q: ks[1], d: p - ks[1], r: ks[0], same: 1, start: true }; }   // ? − p = x − y
+        else if (p !== ks[0]) cmp = { q: ks[0], d: p - ks[0], r: ks[1], same: 1 };   // p − ? = x − y
+      }
+      K.cmp = cmp; if (!cmp) K.k = 'mixed';
+    }
+    /* ---- one-step and two-step: one letter (or a blank), a number on the other side */
+    else if (gn >= 4) {
+      const PRE2 = String.raw`(?:Solve:? |The scale is level\. Solve |Each cup has the same number of counters\. (?:There are (${N}) counters in all\. )?Solve |The bar model shows |Find the input\. Then complete the equation\. |([A-Z][a-z]+) has some ([a-z]+)\. (?:She|He) gets (${N}) more\. Now (?:she|he) has (${N})\. Solve )?`;
+      const LIN = String.raw`(?:\d+ × [a-z□]|[a-z□] × \d+|\d*[a-z□](?: [+−÷] \d+)?)`;
+      // one side: {a, v, op, b, txt}
+      const lin = x => { let q;
+        if ((q = /^(\d+) × ([a-z□])$/.exec(x)) || (q = /^([a-z□]) × (\d+)$/.exec(x))) { const d = /^\d/.test(q[1]); return { a: +(d ? q[1] : q[2]), v: d ? q[2] : q[1], op: null, b: null, txt: x }; }
+        q = /^(\d*)([a-z□])(?: ([+−÷]) (\d+))?$/.exec(x); if (!q) return null;
+        return { a: q[1] ? +q[1] : 1, v: q[2], op: q[3] || null, b: q[4] ? +q[4] : null, txt: x }; };
+      let s = t;
+      if (/^[+−×÷] \d/.test(s)) s = '□ ' + s;   // "+ 8 = 20": the blank is first
+      const mm = new RegExp(`^${PRE2}(?:(${LIN}) = (${N})|(${N}) = (${LIN}))(.*)$`).exec(s);
+      const pre = mm ? mm.slice(1, 6) : [], left = mm && mm[6] !== undefined;
+      const E = mm ? lin(left ? mm[6] : mm[9]) : null;
+      if (E && E.v && E.a >= 1 && !(/^(?:Solve|The scale|Each cup|The bar|Find the input|[A-Z][a-z]+ has)/.test(s) && E.v === '□')) {
+        const { a, v, op, b } = E, tot = ebNum(left ? mm[7] : mm[8]), tail = mm[10];
+        const two = a > 1 && !!op && op !== '÷';
+        const bad = (a > 1 && op === '÷') || (two && gn < 5) || (pre[0] !== undefined && ebNum(pre[0]) !== tot) || (pre[1] !== undefined && (op !== '+' || a !== 1 || b !== ebNum(pre[3]) || tot !== ebNum(pre[4])));
+        const vs = v === '□' ? '?' : v, av = a > 1 ? `${a}${vs}` : vs;
+        const rx = x => String(x).replace(/[.*+?^${}()|[\]\\□]/g, '\\$&');
+        const tl = tail.replace(/^\. /, '').trim(), T2 = two ? `${rx(av)} = ${rx(vs)} =` : `${rx(vs)} =`;
+        let so = null;
+        if (tl === '' || tl === '.') so = `So write ${v === '□' ? 'the missing number' : vs}.`;
+        else if (new RegExp(`^(?:, so |, )?${T2}$`).test(tl)) so = two ? `So write ${av}, then ${vs}.` : `So write ${vs}.`;
+        else if (!two && new RegExp(`^(?:Use the bar model\\. )?${rx(vs)} = Check: ${a > 1 ? rx(`${a} × =`) : op ? rx(`${op} ${b} =`) : '='} ${rx(fmt(tot))}$`).test(tl)) so = `So write ${vs}. Then fill in the check.`;
+        else if (two && new RegExp(`^(?:Solve it\\. |Show both steps\\. )${T2}$`).test(tl)) so = `So write ${av}, then ${vs}.`;
+        else if (two && new RegExp(`^Then check your answer\\. ${T2}$`).test(tl)) so = `So write ${av}, then ${vs}. Then check it.`;
+        else if (new RegExp(`^What is ${rx(vs)}\\?$`).test(tl)) so = `So write ${vs}.`;
+        // the answer must be more than 0: a whole number, or tenths (10g − 2 = 46)
+        const ans = !op ? tot / a : op === '+' ? (tot - b) / a : op === '−' ? (tot + b) / a : tot * b;
+        if (!bad && so && ans > 0 && Math.abs(ans * 10 - Math.round(ans * 10)) < 1e-9)
+          K = { k: two ? 'two-step' : 'one-step', a, v: vs, op, b, tot, left, so, av, txt: E.txt.replace('□', '?') };
+      }
+    }
+    /* ---- two unknowns: a sum and a difference, or a sum and times as many */
+    if (!K && gn === 5) {
+      const V2 = '([a-z])';
+      const REL = String.raw`(?:(\d+) (more|less) than|(double|half of|(\d+) times))`;
+      let A1, B1, S, who, other, d = null, kk = null, less = false, tail, lbl = null;
+      if ((m = new RegExp(`^(?:${V2} \\+ ${V2} = (${N})|The sum of ${V2} and ${V2} is (${N}))\\. ([a-z]) is ${REL} ([a-z])\\. (?:Draw a bar model\\. )?Find ([a-z]) and ([a-z])\\. (.*)$`).exec(t))) {
+        A1 = m[1] || m[4]; B1 = m[2] || m[5]; S = ebNum(m[3] || m[6]); who = m[7]; other = m[12];
+        if (m[8]) { d = +m[8]; less = m[9] === 'less'; } else kk = m[10] === 'double' ? 2 : m[10] === 'half of' ? 0.5 : +m[11];
+        if (!(new Set([A1, B1]).size === 2 && [who, other].sort().join() === [A1, B1].sort().join() && [m[13], m[14]].join() === [A1, B1].join())) return null;
+        tail = m[15];
+      } else if ((m = new RegExp(`^${V2} \\+ ${V2} = (${N})\\. \\1 − \\2 = (${N})\\. Find \\1 and \\2\\. (.*)$`).exec(t))) {
+        A1 = m[1]; B1 = m[2]; S = ebNum(m[3]); who = A1; other = B1; d = ebNum(m[4]); tail = m[5];
+      } else if ((m = new RegExp(`^The sum of 2 numbers is (${N})\\. One number is (\\d+) more than the other\\. Draw a bar model\\. Find the numbers\\. (smaller = larger =)$`).exec(t))) {
+        A1 = 'larger'; B1 = 'smaller'; S = ebNum(m[1]); who = A1; other = B1; d = +m[2]; tail = m[3]; lbl = true;
+      } else return null;
+      // big and small
+      let big, small, parts = null;
+      if (d !== null) { big = less ? other : who; small = less ? who : other; }
+      else if (kk === 0.5) { big = other; small = who; parts = 2; }
+      else { big = who; small = other; parts = kk; }
+      if (parts !== null && !(parts >= 2 && parts <= 9)) return null;
+      const sm = d !== null ? (S - d) / 2 : S / (parts + 1);
+      if (!(sm > 0) || !Number.isInteger(sm)) return null;
+      // the tail: the card's blanks, in any order, with the first step's blank (30 − 4 =, 36 ÷ 3 =) when the card gives it
+      const tw = tail.replace(new RegExp(`^${fmt(S)} [−÷] \\d+ = `), x => { const ok = d !== null ? x === `${fmt(S)} − ${d} = ` : x === `${fmt(S)} ÷ ${parts + 1} = `; return ok ? '' : '#'; });
+      const order = lbl ? ['smaller', 'larger'] : (tw.match(/^([a-z]) = ([a-z]) =$/) || []).slice(1);
+      if (!lbl && !(order.length === 2 && order.sort().join() === [A1, B1].sort().join())) return null;
+      const ord = lbl ? ['the smaller number', 'the larger number'] : (tw.match(/^([a-z]) = ([a-z]) =$/) || []).slice(1);
+      K = { k: 'two-unknowns', S, d, parts, big, small, ord, lbl };
+    }
+    if (!K) return null;
+    let make = [], see = [], qk = null;
+    const pl = (n, w) => `${fmt(n)} ${w}${n === 1 ? '' : 's'}`;
+    if (K.k === 'same' || K.k === 'mixed') {
+      const { A, ops, uS, kS, p, uop, uFirst } = K, kSide = kS === 0 ? K.L : K.R, uSide = uS === 0 ? K.L : K.R;
+      const bal = ebBal(K.L, K.R, 0);
+      // Make it: cubes on a balance (sums to 20), ten rods and cubes (to 100); bigger numbers have no Make it
+      if (K.mx <= 100 && K.k === 'same') {
+        const big = K.mx > 20;
+        if (uop === '+') {
+          const ka = A[kS * 2], kb = A[kS * 2 + 1];
+          make = big ? [{ text: `Make ${fmt(ka)} and ${fmt(kb)} with ten rods and cubes.` }, { text: `Make ${fmt(p)} next to it.` },
+            { text: `Add cubes to ${fmt(p)}, 1 at a time, until both sides have the same number of cubes. Count the cubes you add.` }]
+            : [{ text: `Put ${pl(ka, 'cube')} and ${pl(kb, 'cube')} on one side of a balance.` }, { text: `Put ${pl(p, 'cube')} on the other side. That side goes up: it is lighter.`, pic: ebBal(kS === 0 ? kSide : fmt(p), kS === 0 ? fmt(p) : kSide, kS === 0 ? -1 : 1) },
+              { text: 'Add cubes to the lighter side, 1 at a time, until it is level. Count the cubes you add.' }];
+        } else if (!uFirst) {
+          const ka = A[kS * 2], kb = A[kS * 2 + 1];
+          make = [{ text: `Make ${fmt(ka)} with ${big ? 'ten rods and cubes' : 'cubes'}. Take away ${fmt(kb)}.` }, { text: `Make ${fmt(p)} next to it.` },
+            { text: `Take cubes away from ${fmt(p)}, 1 at a time, until both piles are the same.${big ? ' Exchange a ten rod for 10 cubes when you need to.' : ''} Count the cubes you take away.` }];
+        }
+      }
+      see.push({ text: `Both sides must be the same. The scale is level: ${K.L} on one side, ${K.R} on the other.`, pic: bal });
+      if (K.k === 'same') {
+        const c = K.cmp, dd = Math.abs(c.d), mo = c.d > 0 ? 'more' : 'less';
+        if (uop === '+') {
+          const kRow = [A[kS * 2], A[kS * 2 + 1]], uRow = uFirst ? [null, p] : [p, null];
+          const rowParts = r => r.map(x => ({ w: x === null ? K.kv - p : x, lab: x === null ? '?' : fmt(x), dash: x === null }));
+          const rows = uS === 0 ? [{ parts: rowParts(uRow) }, { parts: rowParts(kRow) }] : [{ parts: rowParts(kRow) }, { parts: rowParts(uRow) }];
+          see.push({ text: `Draw 2 bars the same length: ${K.L}, and ${K.R}.`, pic: () => ebBars(rows) });
+          const back = c.d > 0 ? 'less' : 'more';
+          const cTxt = `${fmt(p)} is ${dd} ${mo} than ${fmt(c.q)}. To keep the total the same, the missing number must be ${dd} ${back} than ${fmt(c.r)}.`;
+          const cPic = () => ebArrows([[fmt(c.q), fmt(p), `${c.d > 0 ? '+' : '−'} ${dd}`], [fmt(c.r), '?', `${c.d > 0 ? '−' : '+'} ${dd}`]]);
+          see.push({ text: cTxt, pic: cPic }); qk = { text: cTxt, pic: cPic };
+        } else {
+          const cTxt = c.start ? `${fmt(p)} is ${dd} ${mo} than ${fmt(c.q)}. To keep the difference the same, the start number must be ${dd} ${mo} than ${fmt(c.r)}.`
+            : `${fmt(p)} is ${dd} ${mo} than ${fmt(c.q)}. To keep the difference the same, the number you take away must be ${dd} ${mo} than ${fmt(c.r)}.`;
+          const tg = `${c.d > 0 ? '+' : '−'} ${dd}`;
+          const cPic = () => ebArrows([[fmt(c.q), fmt(p), tg], [fmt(c.r), '?', tg]]);
+          see.push({ text: cTxt, pic: cPic }); qk = { text: cTxt, pic: cPic };
+        }
+      } else {
+        const kTxt = `Work out the side with no missing number: ${kSide}. The other side must make the same number.`;
+        const how = uop === '+' ? `What do you add to ${fmt(p)} to make that number? Count on from ${fmt(p)}.` : uFirst ? `What number take away ${fmt(p)} makes that number? Add ${fmt(p)} to it.` : `What do you take away from ${fmt(p)} to make that number? Count back from ${fmt(p)}.`;
+        see.push({ text: kTxt }, { text: how }); qk = { text: `${kTxt} ${how}` };
+      }
+      see.push({ text: K.story ? `So write the cost of the ${K.story}.` : K.pw ? 'So complete the part-whole model. Then write the missing number.' : 'So write the missing number.' });
+    } else if (K.k === 'one-step' || K.k === 'two-step') {
+      const { a, v, op, b, tot, av } = K, T0 = fmt(tot), expr = K.txt;
+      const eqs = K.left ? `${expr} = ${T0}` : `${T0} = ${expr}`;
+      const rev = K.left ? [] : [{ text: `Read it the other way: ${expr} = ${T0}.` }];
+      const cupW = a > 1 ? `${a} cups of ${v}` : `a cup of ${v}`, many = tot <= 40 && (b || 0) <= 40;
+      const balL = op === '+' || op === null ? (K.left ? ebBal(expr, T0) : ebBal(T0, expr)) : null;
+      const vParts = (n, lab) => Array.from({ length: n }, () => ({ w: 1, lab, dash: true }));
+      if (K.k === 'one-step') {
+        if (op === '+') {
+          if (many) make = [{ text: `Put a cup (${v}) and ${pl(b, 'counter')} on one side of a balance. Put ${pl(tot, 'counter')} on the other side. It is level.`, pic: balL },
+            { text: `Take ${pl(b, 'counter')} off each side. It is still level.` }, { text: 'The cup balances the counters that are left. Count them.' }];
+          const bar = () => ebBars([{ parts: [{ w: 1.6, lab: T0 }] }, { parts: [{ w: 1, lab: v, dash: true }, { w: 0.6, lab: fmt(b) }] }]);
+          see = rev.concat([{ text: `The scale is level: ${expr} on one side, ${T0} on the other.`, pic: balL },
+            { text: `Draw a bar. ${T0} is the whole. ${v === '?' ? 'The missing number' : v} and ${b} are the parts.`, pic: bar },
+            { text: `Undo + ${b}: take ${b} away from both sides. ${v === '?' ? 'The missing number' : v} is the same as ${T0} − ${b}.`, pic: () => ebBars([{ parts: [{ w: 1.6, lab: T0 }] }, { parts: [{ w: 1, lab: v, dash: true }, { w: 0.6, lab: fmt(b), gone: true }] }]) }]);
+          qk = { text: `Undo + ${b}: take ${b} away from ${T0}.`, pic: bar };
+        } else if (op === '−') {
+          if (tot + b <= 40) make = [{ text: `Put ${pl(tot, 'counter')} in a row. They are what is left.` }, { text: `Put back the ${b} that were taken away, at the end of the row.` }, { text: `All the counters together are ${v}. Count them.` }];
+          const bar = () => ebBars([{ parts: [{ w: 1.6, lab: v, dash: true }] }, { parts: [{ w: 1, lab: T0 }, { w: 0.6, lab: fmt(b) }] }]);
+          see = rev.concat([{ text: `Draw a bar. ${v} is the whole. Take ${b} away and ${T0} is left.`, pic: bar },
+            { text: `Undo − ${b}: add ${b} to both sides. ${v} is the same as ${T0} + ${b}.`, pic: bar }]);
+          qk = { text: `Undo − ${b}: add ${b} to ${T0}.`, pic: bar };
+        } else if (op === '÷') {
+          if (tot * b <= 40) make = [{ text: `Make ${b} equal groups of ${pl(tot, 'counter')}.` }, { text: `${v} is all the counters. Count them.` }];
+          const bar = () => ebBars([{ parts: [{ w: b, lab: v, dash: true }] }, { parts: Array.from({ length: b }, () => ({ w: 1, lab: T0 })) }]);
+          see = rev.concat([{ text: `Draw a bar. ${v} is the whole. It is split into ${b} equal parts. Each part is ${T0}.`, pic: bar },
+            { text: `Undo ÷ ${b}: multiply both sides by ${b}. ${v} is the same as ${b} × ${T0}.`, pic: bar }]);
+          qk = { text: `Undo ÷ ${b}: multiply ${T0} by ${b}.`, pic: bar };
+        } else {
+          if (many) make = [{ text: `Put ${cupW} on one side of a balance. Put ${pl(tot, 'counter')} on the other side. It is level.`, pic: balL },
+            { text: `Share the ${tot} counters into ${a} equal groups, 1 for each cup, 1 at a time.` }, { text: 'Count the counters in 1 group.' }];
+          const bar = () => ebBars([{ parts: [{ w: a, lab: T0 }] }, { parts: vParts(a, v) }]);
+          see = rev.concat([{ text: `The scale is level: ${expr} on one side, ${T0} on the other.`, pic: balL },
+            { text: `Draw a bar. ${T0} is the whole. It is ${a} equal parts. Each part is ${v}.`, pic: bar },
+            { text: `Undo × ${a}: share ${T0} into ${a} equal parts. ${v} is 1 part: ${T0} ÷ ${a}.`, pic: bar }]);
+          qk = { text: `Undo × ${a}: share ${T0} into ${a} equal parts.`, pic: bar };
+        }
+      } else {
+        const plus = op === '+';
+        if (plus && many) make = [{ text: `Put ${cupW} and ${pl(b, 'counter')} on one side of a balance. Put ${pl(tot, 'counter')} on the other side. It is level.`, pic: balL },
+          { text: `Take ${pl(b, 'counter')} off each side. It is still level.` }, { text: `Share the counters that are left into ${a} equal groups, 1 for each cup.` }];
+        else if (!plus && tot + b <= 40) make = [{ text: `Put ${pl(tot, 'counter')} in a row. Put back the ${b} that were taken away.` }, { text: `Share all the counters into ${a} equal groups, 1 at a time.` }, { text: `${v} is 1 group.` }];
+        const bw = 0.5 * a;
+        const bar1 = plus ? () => ebBars([{ parts: [{ w: a + bw, lab: T0 }] }, { parts: vParts(a, v).concat([{ w: bw, lab: fmt(b) }]) }])
+          : () => ebBars([{ parts: vParts(a, v) }, { parts: [{ w: a - bw, lab: T0 }, { w: bw, lab: fmt(b) }] }]);
+        const bar2 = plus ? () => ebBars([{ parts: [{ w: a + bw, lab: T0 }] }, { parts: vParts(a, v).concat([{ w: bw, lab: fmt(b), gone: true }]) }]) : bar1;
+        const bar3 = () => ebBars([{ parts: vParts(a, v) }], { top: av });
+        see = rev.concat(plus ? [{ text: `The scale is level: ${expr} on one side, ${T0} on the other.`, pic: balL },
+          { text: `Draw a bar. ${T0} is the whole. The parts are ${a} equal parts of ${v}, and ${b}.`, pic: bar1 },
+          { text: `Undo + ${b} first: take ${b} away from both sides. ${av} is the same as ${T0} − ${b}.`, pic: bar2 }]
+          : [{ text: `Draw a bar. ${av} is ${a} equal parts of ${v}. Take ${b} away and ${T0} is left.`, pic: bar1 },
+            { text: `Undo − ${b} first: add ${b} to both sides. ${av} is the same as ${T0} + ${b}.`, pic: bar1 }]);
+        see.push({ text: `Then undo × ${a}: share ${av} into ${a} equal parts. ${v} is 1 part.`, pic: bar3 });
+        qk = { text: plus ? `Undo + ${b} first: take ${b} away from ${T0}. Then share into ${a} equal parts.` : `Undo − ${b} first: add ${b} to ${T0}. Then share into ${a} equal parts.`, pic: bar1 };
+      }
+      see.push({ text: K.so });
+    } else if (K.k === 'two-unknowns') {
+      const { S, d, parts, big, small, ord, lbl } = K, S0 = fmt(S);
+      const nm = x => lbl ? `the ${x} number` : x, Nm = x => lbl ? `The ${x} number` : x;
+      if (d !== null) {
+        const r0 = gone => [{ lab: lbl ? 'L' : big, parts: [{ w: 3, dash: false }, { w: 1, lab: String(d), gold: !gone, gone }] }, { lab: lbl ? 'S' : small, parts: [{ w: 3 }] }];
+        if (S <= 60) make = [{ text: `Take ${S} cubes. Put ${d} cubes aside: they are the extra for ${nm(big)}.` }, { text: 'Share the rest into 2 equal towers, 1 cube at a time.' }, { text: `Put the ${d} cubes on top of 1 tower. That tower is ${nm(big)}. The other tower is ${nm(small)}.` }];
+        see = [{ text: `Draw 2 bars. ${Nm(small)} is the short bar. ${Nm(big)} is as long as ${nm(small)}, and ${d} more.`, pic: () => ebBars(r0(false)) },
+          { text: `The 2 bars together make ${S0}.`, pic: () => ebBars(r0(false), { brace: S0 }) },
+          { text: `Take away the extra ${d}: work out ${S0} − ${d}. What is left is 2 equal bars.`, pic: () => ebBars(r0(true), { brace: S0 }) },
+          { text: `Share it into 2 equal parts. 1 part is ${nm(small)}. Add ${d} to it to get ${nm(big)}.` }];
+        qk = { text: `Take away the extra ${d} from ${S0}. Then share what is left into 2 equal parts.` };
+      } else {
+        const k = parts;
+        const rows = [{ lab: big, parts: Array.from({ length: k }, () => ({ w: 1, lab: small, dash: true })) }, { lab: small, parts: [{ w: 1, lab: small, dash: true }] }];
+        if (S <= 60) make = [{ text: `Take ${S} cubes. Deal them into ${k + 1} equal towers, 1 cube at a time.` }, { text: `${small} is 1 tower. ${big} is ${k} towers together.` }];
+        const relT = k === 2 ? `${big} is double ${small}` : `${big} is ${k} times ${small}`;
+        see = [{ text: `Draw 2 bars. ${small} is 1 part. ${relT}: ${k} parts the same size.`, pic: () => ebBars(rows) },
+          { text: `The bars together make ${S0}. That is ${k + 1} equal parts.`, pic: () => ebBars(rows, { brace: S0, braceW: k }) },
+          { text: `Share ${S0} into ${k + 1} equal parts. ${small} is 1 part. ${big} is ${k} parts.` }];
+        qk = { text: `${k + 1} equal parts make ${S0}. Share ${S0} into ${k + 1} equal parts.` };
+      }
+      see.push({ text: `So write ${ord[0]} and ${ord[1]}.` });
+    }
+    if (quick) { if (!qk) return null; return { type: 'equation-balance', kind: K.k, make: [], see: [qk] }; }
+    return { type: 'equation-balance', kind: K.k, make, see };
   } });
 
   function words(el) {
