@@ -67,5 +67,22 @@
    "The volume is 30 cubic cm."
   ],
   "answer": "The volume is 30 cubic cm."
+ },
+ "warm-1": {
+  "goal": "We find: the mean of 2, 4, 6 and 8.",
+  "steps": [
+   "Add the 4 numbers: 2 + 4 + 6 + 8 = 20.",
+   "There are 4 numbers, so share 20 into 4 equal parts.",
+   "20 ÷ 4 = 5.",
+   "So the mean is 5."
+  ],
+  "why": "The mean shares the total equally between all the numbers.",
+  "say": [
+   "The mean shares the total.",
+   "The total is 20.",
+   "20 ÷ 4 = 5.",
+   "The mean is 5."
+  ],
+  "answer": "The mean is 5."
  }
 }

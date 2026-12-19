@@ -221,5 +221,36 @@
    "A right angle is 90°."
   ],
   "answer": "A right angle is 90°."
+ },
+ "pre-1": {
+  "goal": "We find: how many squares from A to the line.",
+  "steps": [
+   "Start at A.",
+   "Count the squares straight across to the line: 1, 2, 3.",
+   "So A is 3 squares from the line."
+  ],
+  "why": "We count the squares between A and the line, not the line's number.",
+  "say": [
+   "I count the squares",
+   "from A to the line.",
+   "A is 3 squares away."
+  ],
+  "answer": "3 squares.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "pre-2": {
+  "goal": "We decide: is the dashed line a line of symmetry.",
+  "steps": [
+   "Picture folding one half of the rectangle onto the other half.",
+   "The halves fit exactly, corner on corner.",
+   "So yes, the dashed line is a line of symmetry."
+  ],
+  "why": "When the 2 halves fit exactly on a fold, each half is a reflection of the other.",
+  "say": [
+   "A line of symmetry",
+   "makes 2 matching halves.",
+   "I circle Yes."
+  ],
+  "answer": "Yes."
  }
 }

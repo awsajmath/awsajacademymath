@@ -95,5 +95,21 @@
    "19 + 4 = 23."
   ],
   "answer": "The next number is 23."
+ },
+ "warm-3": {
+  "goal": "We find: the mean of 4, 6 and 8.",
+  "steps": [
+   "Add all the numbers: 4 + 6 + 8 = 18.",
+   "There are 3 numbers.",
+   "Share the total equally: 18 ÷ 3 = 6.",
+   "So the mean is 6."
+  ],
+  "why": "The mean shares the total equally, like level towers.",
+  "say": [
+   "The mean shares the total.",
+   "4 + 6 + 8 = 18.",
+   "18 ÷ 3 = 6."
+  ],
+  "answer": "The mean is 6."
  }
 }

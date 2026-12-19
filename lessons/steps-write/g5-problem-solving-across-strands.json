@@ -167,5 +167,21 @@
    "4 × 2 = 8 cm³."
   ],
   "answer": "The volume is 8 cm³."
+ },
+ "youdo-2": {
+  "goal": "We find: the mean of 6, 8 and 10.",
+  "steps": [
+   "Add all the numbers: 6 + 8 + 10 = 24.",
+   "There are 3 numbers.",
+   "Share the total equally: 24 ÷ 3 = 8.",
+   "So the mean is 8."
+  ],
+  "why": "The mean shares the total equally, like level towers.",
+  "say": [
+   "The mean shares the total.",
+   "6 + 8 + 10 = 24.",
+   "24 ÷ 3 = 8."
+  ],
+  "answer": "The mean is 8 (24 ÷ 3 = 8)."
  }
 }

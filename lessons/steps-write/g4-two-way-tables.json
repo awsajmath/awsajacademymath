@@ -51,5 +51,255 @@
    "100 − 66 = 34."
   ],
   "answer": "100 − 66 = 34."
+ },
+ "exit-0": {
+  "goal": "We find: how many boys go by bus.",
+  "steps": [
+   "Find the Boys row.",
+   "Find the Bus column.",
+   "Look where the row and the column meet: 18.",
+   "So 18 boys go by bus."
+  ],
+  "why": "Each box belongs to one row and one column, so we read where they meet.",
+  "say": [
+   "Find the row.",
+   "Find the column.",
+   "Read where they meet.",
+   "Boys and Bus: 18."
+  ],
+  "answer": "18 boys go by bus.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: a and b.",
+  "steps": [
+   "There are 2 boxes to find.",
+   "a: look at the Girls row. a = 22 − 9 = 13.",
+   "b: look at the Total row. b = 42 − 22 = 20.",
+   "So a = 13 and b = 20."
+  ],
+  "why": "A part is the total take away the other part, so we subtract from each total.",
+  "say": [
+   "a is a part.",
+   "a = 22 − 9 = 13.",
+   "b = 42 − 22 = 20."
+  ],
+  "answer": "a = 22 − 9 = 13; b = 42 − 22 = 20.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide. The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "ido-0": {
+  "goal": "We find: how many girls go to Art club.",
+  "steps": [
+   "Find the Art row.",
+   "Find the Girls column.",
+   "Look where the row and the column meet: 11.",
+   "So 11 girls go to Art club."
+  ],
+  "why": "Each box belongs to one row and one column, so we read where they meet.",
+  "say": [
+   "Find the row.",
+   "Find the column.",
+   "Read where they meet.",
+   "Art and Girls: 11."
+  ],
+  "answer": "11 girls go to Art club.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "ido-1": {
+  "goal": "We find: the missing number a.",
+  "steps": [
+   "Look at the Football row.",
+   "20 is the total. 14 is the part we know.",
+   "Take the part away from the total.",
+   "20 − 14 = 6.",
+   "So a = 6."
+  ],
+  "why": "The total is the whole, so whole take away a part gives the missing part.",
+  "say": [
+   "The total is the whole.",
+   "Whole take away part.",
+   "20 − 14 = 6."
+  ],
+  "answer": "20 − 14 = 6. a = 6.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "ido-2": {
+  "goal": "We find: the missing total b.",
+  "steps": [
+   "Look at the Boys column.",
+   "The parts are 14 and 5.",
+   "Add the parts to find the total.",
+   "14 + 5 = 19.",
+   "So b is 19."
+  ],
+  "why": "A total is the whole, so we add the parts in the column.",
+  "say": [
+   "b is the total",
+   "of the Boys column.",
+   "14 + 5 = 19."
+  ],
+  "answer": "14 + 5 = 19. b is 19.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "pre-0": {
+  "goal": "We find: how many blue pencils there are.",
+  "steps": [
+   "Find the Pencils row.",
+   "Find the Blue column.",
+   "Look where they meet: 9.",
+   "So there are 9 blue pencils."
+  ],
+  "why": "Each box belongs to one row and one column, so we read where they meet.",
+  "say": [
+   "I find the row",
+   "and the column.",
+   "Blue pencils: 9."
+  ],
+  "answer": "Blue pencils: 9.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-0": {
+  "goal": "We find: how many girls go by car.",
+  "steps": [
+   "Find the Girls row.",
+   "Find the Car column.",
+   "Look where the row and the column meet: 12.",
+   "So 12 girls go by car."
+  ],
+  "why": "Each box belongs to one row and one column, so we read where they meet.",
+  "say": [
+   "Find the row.",
+   "Find the column.",
+   "Read where they meet.",
+   "Girls and Car: 12."
+  ],
+  "answer": "12 girls go by car.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-1": {
+  "goal": "We find: a and b.",
+  "steps": [
+   "There are 2 boxes to find.",
+   "a: look at the Class 4B row. a = 25 − 12 = 13.",
+   "b: look at the Total row. b = 49 − 21 = 28.",
+   "Check b: 15 + 13 = 28.",
+   "So a = 13 and b = 28."
+  ],
+  "why": "A part is the total take away the other part, and a total is the parts added.",
+  "say": [
+   "a is a part.",
+   "a = 25 − 12 = 13.",
+   "b is a total.",
+   "b = 15 + 13 = 28."
+  ],
+  "answer": "a = 25 − 12 = 13; b = 15 + 13 = 28.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-3": {
+  "goal": "We find: the 3 missing numbers in the table.",
+  "steps": [
+   "There are 3 boxes to find.",
+   "Boys, Walk: look at the Boys row. 24 − 16 = 8.",
+   "Girls, Bus: look at the Girls row. 26 − 11 = 15.",
+   "Total, Walk: look at the Total row. 50 − 31 = 19.",
+   "So boys walk 8, girls by bus 15, walk total 19."
+  ],
+  "why": "Each missing box is in a line with a total, so whole take away part gives it.",
+  "say": [
+   "Start with 1 gap.",
+   "Boys walk: 8.",
+   "Girls bus: 15.",
+   "Walk total: 19."
+  ],
+  "answer": "Boys walk: 24 − 16 = 8. Girls by bus: 26 − 11 = 15. Walk total: 50 − 31 = 19.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-0": {
+  "goal": "We find: how many children in Grade 4 like bananas.",
+  "steps": [
+   "Find the Grade 4 row.",
+   "Find the Banana column.",
+   "Look where the row and the column meet: 29.",
+   "So 29 children in Grade 4 like bananas."
+  ],
+  "why": "Each box belongs to one row and one column, so we read where they meet.",
+  "say": [
+   "Find the row.",
+   "Find the column.",
+   "Read where they meet.",
+   "Grade 4 and Banana: 29."
+  ],
+  "answer": "29 children in Grade 4 like bananas.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-1": {
+  "goal": "We find: how many children like apples altogether.",
+  "steps": [
+   "Find the Apple column.",
+   "Go down to the Total row. Read the box: 38.",
+   "Check: 22 + 16 = 38.",
+   "So 38 children like apples altogether."
+  ],
+  "why": "The Total box at the end of a column is all of that column added.",
+  "say": [
+   "Altogether means the total.",
+   "Apple and Total: 38.",
+   "38 children like apples."
+  ],
+  "answer": "38 children like apples altogether.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-2": {
+  "goal": "We find: the missing number a.",
+  "steps": [
+   "Look at the Boys row.",
+   "30 is the total. 21 is the part we know.",
+   "Take the part away from the total.",
+   "30 − 21 = 9.",
+   "So a = 9."
+  ],
+  "why": "The total is the whole, so whole take away a part gives the missing part.",
+  "say": [
+   "The total is the whole.",
+   "Whole take away part.",
+   "30 − 21 = 9."
+  ],
+  "answer": "30 − 21 = 9. a = 9.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-3": {
+  "goal": "We find: the missing number b.",
+  "steps": [
+   "Look at the Girls row.",
+   "30 is the total. 6 is the part we know.",
+   "Take the part away from the total.",
+   "30 − 6 = 24.",
+   "So b = 24."
+  ],
+  "why": "The total is the whole, so whole take away a part gives the missing part.",
+  "say": [
+   "The total is the whole.",
+   "Whole take away part.",
+   "30 − 6 = 24."
+  ],
+  "answer": "30 − 6 = 24. b = 24.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-4": {
+  "goal": "We find: a and b.",
+  "steps": [
+   "There are 2 boxes to find.",
+   "a: look at the Class 4B row. a = 26 − 10 = 16.",
+   "b: look at the Total row. b = 45 − 18 = 27.",
+   "So a = 16 and b = 27."
+  ],
+  "why": "A part is the total take away the other part, so we subtract from each total.",
+  "say": [
+   "a is a part.",
+   "a = 26 − 10 = 16.",
+   "b = 45 − 18 = 27."
+  ],
+  "answer": "a = 26 − 10 = 16; b = 45 − 18 = 27.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  }
 }

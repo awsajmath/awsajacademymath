@@ -67,5 +67,170 @@
    "32 − 14 = 18."
   ],
   "answer": "32 − 14 = 18."
+ },
+ "exit-0": {
+  "goal": "We find: how many more children chose blue than red.",
+  "steps": [
+   "Find blue and red in the table.",
+   "Blue is 17 and red is 3.",
+   "Compare: subtract to find the extra part. 17 − 3 = 14.",
+   "So 14 more children chose blue."
+  ],
+  "why": "How many more is the difference, so we subtract the smaller number.",
+  "say": [
+   "How many more means subtract.",
+   "17 − 3 = 14.",
+   "14 more children."
+  ],
+  "answer": "17 − 3 = 14. 14 more children chose blue than red.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: how many people swim on Thursday.",
+  "steps": [
+   "Find Thu and Swimmers in the table.",
+   "Slide along to the box where they meet.",
+   "Read the number in that box: 37.",
+   "So 37 people swim on Thursday."
+  ],
+  "why": "The row and the column meet at one box, which holds the number we need.",
+  "say": [
+   "Find the row and the column.",
+   "Read where they meet.",
+   "37 people on Thursday."
+  ],
+  "answer": "37 people swim on Thursday."
+ },
+ "ido-1": {
+  "goal": "We find: how many people swim on Friday.",
+  "steps": [
+   "Fri and Sat make 103 people in all.",
+   "Fri is the part we do not know.",
+   "Sat is 41. Take it away: 103 − 41 = 62.",
+   "So 62 people swim on Friday."
+  ],
+  "why": "The total take away the part we know gives the missing part.",
+  "say": [
+   "Total take away the part.",
+   "103 − 41 = 62.",
+   "62 people on Friday."
+  ],
+  "answer": "103 − 41 = 62. 62 people swim on Friday."
+ },
+ "pre-0": {
+  "goal": "We find: how many children chose banana.",
+  "steps": [
+   "Find banana in the Fruit column.",
+   "Go across to the Children column. Read 12.",
+   "So 12 children chose banana."
+  ],
+  "why": "Each row is one fruit, so banana's number is in the banana row.",
+  "say": [
+   "Find the row first.",
+   "Then read across.",
+   "12 children chose banana."
+  ],
+  "answer": "12 children chose banana."
+ },
+ "wedo-1": {
+  "goal": "We find: how many Grade 2 children are in the table.",
+  "steps": [
+   "Find the Grade 2 column: 5, 32, 18 and 3.",
+   "Add 5 + 3 = 8.",
+   "Add 32 + 18 = 50.",
+   "Add the two totals: 8 + 50 = 58.",
+   "So there are 58 Grade 2 children."
+  ],
+  "why": "The total is all the parts put together, so we add every number in the column.",
+  "say": [
+   "Add every number.",
+   "5 + 3 = 8.",
+   "32 + 18 = 50.",
+   "8 + 50 = 58 children."
+  ],
+  "answer": "5 + 32 + 18 + 3 = 58. There are 58 Grade 2 children."
+ },
+ "wedo-3": {
+  "goal": "We find: how many lunches were sold on Thursday.",
+  "steps": [
+   "Sun to Thu make 145 lunches in all.",
+   "Thu is the part we do not know.",
+   "Add the days we know: 23 + 18 + 26 + 27 = 94.",
+   "Take that away from the total: 145 − 94 = 51.",
+   "So 51 lunches were sold on Thursday."
+  ],
+  "why": "The total take away the parts we know gives the missing part.",
+  "say": [
+   "Add the days you know.",
+   "Sun to Wed is 94.",
+   "145 − 94 = 51.",
+   "51 lunches on Thursday."
+  ],
+  "answer": "23 + 18 + 26 + 27 = 94. 145 − 94 = 51. 51 lunches on Thursday."
+ },
+ "youdo-0": {
+  "goal": "We find: how many books on Tuesday.",
+  "steps": [
+   "Find Tuesday in the Day column.",
+   "Go across to the Books column. Read 17.",
+   "So there are 17 books on Tuesday."
+  ],
+  "why": "The row and the column meet at one box, which holds the number we need.",
+  "say": [
+   "Find the row first.",
+   "Then read across.",
+   "17 books on Tuesday."
+  ],
+  "answer": "There are 17 books on Tuesday."
+ },
+ "youdo-2": {
+  "goal": "We find: how many more books on Thursday than on Sunday.",
+  "steps": [
+   "Find Thursday and Sunday in the table.",
+   "Thursday is 30 and Sunday is 14.",
+   "Compare: subtract to find the extra part. 30 − 14 = 16.",
+   "So there are 16 more books on Thursday."
+  ],
+  "why": "How many more is the difference, so we subtract the smaller number.",
+  "say": [
+   "How many more means subtract.",
+   "30 − 14 = 16.",
+   "16 more books."
+  ],
+  "answer": "30 − 14 = 16. There are 16 more books on Thursday."
+ },
+ "youdo-3": {
+  "goal": "We find: how many children are in class 4B.",
+  "steps": [
+   "Find the 4B row: 14 boys and 11 girls.",
+   "All the children are the boys and the girls together.",
+   "Add: 14 + 11 = 25.",
+   "So class 4B has 25 children."
+  ],
+  "why": "The total is all the parts put together, so we add across the row.",
+  "say": [
+   "Find the row.",
+   "Add across.",
+   "14 + 11 = 25.",
+   "4B has 25 children."
+  ],
+  "answer": "14 + 11 = 25. Class 4B has 25 children."
+ },
+ "youdo-5": {
+  "goal": "We find: how many children saw more than 3 birds.",
+  "steps": [
+   "More than 3 birds means the \"4\" and \"5 or more\" rows.",
+   "More than 3 does not include 3.",
+   "Those rows have 2 and 3 children.",
+   "Add: 2 + 3 = 5.",
+   "So 5 children saw more than 3 birds."
+  ],
+  "why": "More than 3 starts at 4, so we add the rows from 4 up.",
+  "say": [
+   "More than 3 starts at 4.",
+   "2 + 3 = 5.",
+   "5 children."
+  ],
+  "answer": "2 + 3 = 5. 5 children saw more than 3 birds."
  }
 }

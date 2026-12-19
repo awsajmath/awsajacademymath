@@ -69,5 +69,180 @@
    "503 − 276 = 227."
   ],
   "answer": "503 − 276 = 227."
+ },
+ "exit-0": {
+  "goal": "We find: how many more hours of sun on Wednesday than on Friday.",
+  "steps": [
+   "Find the Wed bar and the Fri bar. The scale goes up in 2s.",
+   "Wednesday is 5 and Friday is 3.",
+   "How many more: subtract. 5 − 3 = 2.",
+   "So there are 2 more hours of sun on Wednesday."
+  ],
+  "why": "How many more is the difference between the 2 bars.",
+  "say": [
+   "How many more is the difference.",
+   "5 − 3 = 2.",
+   "2 more hours."
+  ],
+  "answer": "5 − 3 = 2 more hours.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: how many hours of sun on Monday and Tuesday in all.",
+  "steps": [
+   "Find the Mon and Tue bars. The scale goes up in 2s.",
+   "Monday is 7 and Tuesday is 4.",
+   "In all means add: 7 + 4 = 11.",
+   "So there are 11 hours of sun in all."
+  ],
+  "why": "In all means we put the 2 bars together.",
+  "say": [
+   "In all means add.",
+   "7 + 4 = 11.",
+   "11 hours in all."
+  ],
+  "answer": "7 + 4 = 11 hours.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: how many more hours of sun on Monday than on Friday.",
+  "steps": [
+   "Find the Mon bar and the Fri bar. The scale goes up in 2s.",
+   "Monday is 7 and Friday is 3.",
+   "How many more: subtract. 7 − 3 = 4.",
+   "So there are 4 more hours of sun on Monday."
+  ],
+  "why": "How many more is the difference, the gap between the 2 bars.",
+  "say": [
+   "How many more is the difference.",
+   "7 − 3 = 4.",
+   "4 more hours."
+  ],
+  "answer": "7 − 3 = 4 more hours.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "ido-1": {
+  "goal": "We find: how many hours of sun in all.",
+  "steps": [
+   "Look at every bar. The scale goes up in 2s.",
+   "Mon is 7, Tue is 4, Wed is 5 and Fri is 3.",
+   "Thu has no bar, so Thu is 0.",
+   "Make 10: 7 + 3 = 10. Then 4 + 5 = 9.",
+   "So 7 + 4 + 5 + 0 + 3 = 19 hours."
+  ],
+  "why": "In all means add every day, even the day with 0.",
+  "say": [
+   "In all means add every bar.",
+   "7 and 3 make 10.",
+   "4 + 5 = 9.",
+   "10 + 9 = 19 hours."
+  ],
+  "answer": "7 + 4 + 5 + 0 + 3 = 19 hours.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "pre-1": {
+  "goal": "We find: the number the bar shows.",
+  "steps": [
+   "Find the bar. The scale goes up in 2s.",
+   "Count up the scale in 2s: 0, 2, 4, 6.",
+   "Read across from the top of the bar: it is on 6.",
+   "So the bar shows 6."
+  ],
+  "why": "We read the scale numbers, not the count of lines.",
+  "say": [
+   "I read the scale.",
+   "0, 2, 4, 6.",
+   "The bar shows 6."
+  ],
+  "answer": "The bar shows 6.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-0": {
+  "goal": "We find: how many children chose banana.",
+  "steps": [
+   "Find the Banana bar. The scale goes up in 4s.",
+   "Read across from the top of the bar to the scale.",
+   "The top is right on 20.",
+   "So 20 children chose banana."
+  ],
+  "why": "The top of the bar lines up with its number on the scale.",
+  "say": [
+   "I read the scale,",
+   "then the bar.",
+   "20 children chose banana."
+  ],
+  "answer": "20 children chose banana.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-1": {
+  "goal": "We find: how many more children chose banana than apple.",
+  "steps": [
+   "Find the Banana bar and the Apple bar. The scale goes up in 4s.",
+   "Banana is 20 and Apple is 12.",
+   "How many more: subtract. 20 − 12 = 8.",
+   "So 8 more children chose banana than apple."
+  ],
+  "why": "How many more is the difference between the 2 bars.",
+  "say": [
+   "How many more is the difference.",
+   "20 − 12 = 8.",
+   "8 more children."
+  ],
+  "answer": "20 − 12 = 8 more children.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-2": {
+  "goal": "We find: how many fewer children chose grape than orange.",
+  "steps": [
+   "Find the Grape bar and the Orange bar. The scale goes up in 4s.",
+   "Grape is 6 and Orange is 8.",
+   "How many fewer: subtract. 8 − 6 = 2.",
+   "So 2 fewer children chose grape than orange."
+  ],
+  "why": "How many fewer is also the difference between the 2 bars.",
+  "say": [
+   "How many fewer is a difference.",
+   "8 − 6 = 2.",
+   "2 fewer children."
+  ],
+  "answer": "8 − 6 = 2 fewer children.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-3": {
+  "goal": "We find: how many children in all.",
+  "steps": [
+   "Look at every bar. The scale goes up in 4s.",
+   "Apple is 12, Banana is 20, Grape is 6 and Orange is 8.",
+   "Make 20: 12 + 8 = 20.",
+   "20 + 20 = 40. 40 + 6 = 46.",
+   "So 12 + 20 + 6 + 8 = 46 children."
+  ],
+  "why": "In all means we add every bar.",
+  "say": [
+   "Total means add all 4 bars.",
+   "12 and 8 make 20.",
+   "20 + 20 + 6 = 46."
+  ],
+  "answer": "12 + 20 + 6 + 8 = 46 children.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-7": {
+  "goal": "We find: how many more children chose apple and grape than orange.",
+  "steps": [
+   "Find the Apple, Grape and Orange bars. The scale goes up in 4s.",
+   "Apple is 12, Grape is 6 and Orange is 8.",
+   "Add Apple and Grape: 12 + 6 = 18.",
+   "Subtract Orange: 18 − 8 = 10.",
+   "So 10 more children chose apple and grape than orange."
+  ],
+  "why": "We put apple and grape together first, then find the difference with orange.",
+  "say": [
+   "First add, then subtract.",
+   "12 + 6 = 18.",
+   "18 − 8 = 10.",
+   "10 more children."
+  ],
+  "answer": "12 + 6 = 18. 18 − 8 = 10 more children.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  }
 }

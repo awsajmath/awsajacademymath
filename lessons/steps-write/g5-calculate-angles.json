@@ -284,5 +284,22 @@
    "360 − 275 = 85."
   ],
   "answer": "360 − 275 = 85."
+ },
+ "warm-1": {
+  "goal": "We find: the mean of 4, 6 and 8.",
+  "steps": [
+   "Add the 3 numbers: 4 + 6 + 8 = 18.",
+   "There are 3 numbers, so share 18 into 3 equal parts.",
+   "18 ÷ 3 = 6.",
+   "So the mean is 6."
+  ],
+  "why": "The mean shares the total equally between all the numbers.",
+  "say": [
+   "The mean shares the total.",
+   "The total is 18.",
+   "18 ÷ 3 = 6.",
+   "The mean is 6."
+  ],
+  "answer": "The mean is 6."
  }
 }

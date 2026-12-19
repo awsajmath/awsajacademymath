@@ -94,5 +94,22 @@
    "There are 9 tally marks."
   ],
   "answer": "There are 9 tally marks."
+ },
+ "youdo-4": {
+  "goal": "We find: how many shapes in all.",
+  "steps": [
+   "Find the Total column: 6, 8 and 4.",
+   "Add 2 numbers first: 6 + 8 = 14.",
+   "Add the last number: 14 + 4 = 18.",
+   "So there are 18 shapes in all."
+  ],
+  "why": "The total is all the parts put together, so we add every row.",
+  "say": [
+   "Add every row.",
+   "6 + 8 = 14.",
+   "14 + 4 = 18.",
+   "There are 18 shapes."
+  ],
+  "answer": "6 + 8 + 4 = 18. There are 18 shapes."
  }
 }
