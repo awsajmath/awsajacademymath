@@ -48,16 +48,15 @@
  "exit-1": {
   "goal": "We find: how many degrees Sara turns.",
   "steps": [
-   "N, E, S, W go round the circle clockwise. Start at N.",
-   "Go clockwise to W, 1 letter at a time: E, S, W.",
+   "Start at north. Go clockwise to west, 1 letter at a time: E, S, W.",
    "That is 3 quarter turns.",
-   "Each quarter turn is 90°. 90 + 90 + 90 = 270.",
-   "So Sara turns 270°."
+   "Each quarter turn is 90°. Add 90° for each one.",
+   "So 90 + 90 + 90 = 270. Sara turns 270°."
   ],
   "why": "Each quarter turn is 90°, and north to west clockwise is 3 quarter turns.",
   "say": [
-   "North to west, clockwise,",
-   "is 3 quarter turns.",
+   "North to west is 3 quarter turns.",
+   "90 + 90 + 90 = 270.",
    "Sara turns 270°."
   ],
   "answer": "Sara turns 270°."
@@ -65,14 +64,14 @@
  "ido-0": {
   "goal": "We find: how many degrees are in a full turn.",
   "steps": [
-   "A full turn goes all the way round: 4 right angles.",
+   "A full turn goes all the way around: 4 right angles.",
    "Each right angle is 90°.",
-   "Add: 90 + 90 + 90 + 90 = 360.",
-   "So a full turn is 360°."
+   "Add: 90° + 90° + 90° + 90°.",
+   "So 90° + 90° + 90° + 90° = 360°. A full turn is 360°."
   ],
   "why": "A full turn is 4 right angles, and each right angle is 90°.",
   "say": [
-   "A full turn goes all the way.",
+   "It goes all the way around.",
    "It is 4 right angles.",
    "A full turn is 360°."
   ],
@@ -83,8 +82,8 @@
   "steps": [
    "A full turn is 360°.",
    "A quarter turn is 1 of 4 equal parts.",
-   "Share 360° into 4 equal parts: 360 ÷ 4 = 90.",
-   "So a quarter turn is 90°."
+   "Share 360° into 4 equal parts: 360 ÷ 4.",
+   "So 360 ÷ 4 = 90. A quarter turn is 90°."
   ],
   "why": "4 equal quarter turns make 360°, so 1 quarter turn is 360 ÷ 4.",
   "say": [
@@ -99,8 +98,8 @@
   "steps": [
    "A three-quarter turn is 3 quarter turns.",
    "Each quarter turn is 90°.",
-   "Add: 90 + 90 + 90 = 270.",
-   "So a three-quarter turn is 270°."
+   "Add: 90° + 90° + 90°.",
+   "So 90° + 90° + 90° = 270°. A three-quarter turn is 270°."
   ],
   "why": "A three-quarter turn is 3 quarter turns of 90° each.",
   "say": [
@@ -114,11 +113,11 @@
   "goal": "We find: the size and the direction of the turn.",
   "steps": [
    "Start at the gray arrow. Follow the blue arrow to the red arrow.",
-   "Count the quarters: 1. It is a quarter turn.",
-   "It goes the way clock hands go: clockwise.",
+   "Count the quarters: 1.",
+   "Clockwise is the way clock hands go. The blue arrow goes that way.",
    "So it is a quarter turn clockwise."
   ],
-  "why": "The arrow goes round 1 of 4 quarters, the way clock hands go.",
+  "why": "The arrow goes around 1 of 4 quarters, the way clock hands go.",
   "say": [
    "Up to right is 1 quarter.",
    "The way clock hands go.",
@@ -131,8 +130,8 @@
   "steps": [
    "A half turn is 2 right angles.",
    "Each right angle is 90°.",
-   "Add: 90 + 90 = 180.",
-   "So a half turn is 180°."
+   "Add: 90° + 90°.",
+   "So 90° + 90° = 180°. A half turn is 180°."
   ],
   "why": "A half turn is 2 right angles of 90° each. It makes a straight line.",
   "say": [
@@ -145,10 +144,10 @@
  "wedo-1": {
   "goal": "We find: which way Talal faces after turning 90° clockwise.",
   "steps": [
-   "N, E, S, W go round the circle clockwise. Talal starts at N.",
-   "90° is a quarter turn. Each quarter turn moves 1 letter.",
-   "Move 1 letter clockwise, the way clock hands go: N to E.",
-   "So Talal faces east."
+   "Talal starts facing north. Each quarter turn moves 1 letter around the circle.",
+   "90° is a quarter turn.",
+   "Move 1 letter clockwise, the way clock hands go.",
+   "So N to E. Talal faces east."
   ],
   "why": "90° is a quarter turn, and a quarter turn clockwise moves from N to E.",
   "say": [
@@ -161,14 +160,15 @@
  "wedo-2": {
   "goal": "We find: how many degrees the minute hand turns from 12 to 3.",
   "steps": [
-   "From 12 to 3 is a quarter of the clock.",
-   "That is a quarter turn: 1 right angle.",
-   "A right angle is 90°.",
-   "So the minute hand turns 90°."
+   "From 12 to 3 is a quarter of the clock: a quarter turn.",
+   "A full turn is 360°. A quarter turn is 1 of 4 equal parts.",
+   "Share 360° into 4 equal parts: 360 ÷ 4.",
+   "So 360 ÷ 4 = 90. The minute hand turns 90°."
   ],
-  "why": "12 to 3 is a quarter turn, and a quarter turn is 90°.",
+  "why": "12 to 3 is a quarter turn, and a quarter turn is 1 of 4 equal parts of 360°.",
   "say": [
    "12 to 3 is a quarter turn.",
+   "360 ÷ 4 = 90.",
    "It turns 90°."
   ],
   "answer": "It turns 90°."
@@ -177,9 +177,9 @@
   "goal": "We find: the degrees in a quarter turn and a half turn.",
   "steps": [
    "A full turn is 360°. A quarter turn is 1 of 4 equal parts.",
-   "Quarter turn: 360 ÷ 4 = 90. It is 90°.",
-   "Half turn: 2 quarter turns. 90 + 90 = 180. It is 180°.",
-   "So a quarter turn is 90° and a half turn is 180°."
+   "Quarter turn: share 360° into 4 equal parts, 360 ÷ 4.",
+   "Half turn: 2 quarter turns. Add the quarter turn 2 times.",
+   "So 360 ÷ 4 = 90 and 90 + 90 = 180. A quarter turn is 90°. A half turn is 180°."
   ],
   "why": "A quarter turn is 1 of 4 equal parts of 360°, and a half turn is 2 quarters.",
   "say": [
@@ -192,10 +192,10 @@
  "youdo-1": {
   "goal": "We find: how many degrees the minute hand turns from 12 to 9.",
   "steps": [
-   "From 12 to 9: 12 to 3, 3 to 6, 6 to 9.",
-   "That is 3 quarter turns: a three-quarter turn, 3 right angles.",
-   "Each right angle is 90°. Add: 90 + 90 + 90 = 270.",
-   "So the minute hand turns 270°."
+   "From 12 to 9 is a three-quarter turn: 3 right angles.",
+   "Each right angle is 90°.",
+   "Add: 90 + 90 + 90.",
+   "So 90 + 90 + 90 = 270. The minute hand turns 270°."
   ],
   "why": "12 to 9 is 3 quarter turns, and each quarter turn is 90°.",
   "say": [
@@ -208,10 +208,10 @@
  "youdo-2": {
   "goal": "We find: which way Ali faces after turning 180°.",
   "steps": [
-   "N, E, S, W go round the circle clockwise. Ali starts at E.",
+   "Ali starts facing east. Each quarter turn moves 1 letter around the circle.",
    "180° is a half turn: 2 quarter turns.",
-   "Each quarter turn moves 1 letter. Move 2 letters: E, S, W.",
-   "So Ali faces west."
+   "Move 2 letters.",
+   "So E, S, W. Ali faces west."
   ],
   "why": "180° is a half turn, so Ali faces the opposite way.",
   "say": [
@@ -224,10 +224,10 @@
  "youdo-4": {
   "goal": "We find: how many degrees the minute hand turns from 12 to 6.",
   "steps": [
-   "From 12 to 6 is half of the clock.",
-   "That is a half turn: 2 right angles.",
-   "Each right angle is 90°. Add: 90 + 90 = 180.",
-   "So the minute hand turns 180°."
+   "From 12 to 6 is a half turn: 2 right angles.",
+   "Each right angle is 90°.",
+   "Add: 90 + 90.",
+   "So 90 + 90 = 180. The minute hand turns 180°."
   ],
   "why": "12 to 6 is a half turn, 2 right angles of 90° each.",
   "say": [
@@ -242,8 +242,7 @@
    "Mo turns 90°, then 180° more, the same way.",
    "Add: 90 + 180 = 270.",
    "A quarter turn is 90°. Count the 90s in 270: 90, 180, 270.",
-   "That is 3 quarter turns.",
-   "So Mo turns 270°. That is a three-quarter turn."
+   "So Mo turns 270°. 3 quarter turns make a three-quarter turn."
   ],
   "why": "Both turns go the same way, so we add them; 3 quarter turns make a three-quarter turn.",
   "say": [
@@ -271,5 +270,42 @@
    "456 + 375 = 831."
   ],
   "answer": "456 + 375 = 831."
+ },
+ "youdo-3": {
+  "goal": "We decide: the name of each angle.",
+  "steps": [
+   "Acute is less than 90°. Right is 90°. Obtuse is between 90° and 180°.",
+   "45° is less than 90°: acute.",
+   "90° is exactly 90°: right.",
+   "120° is between 90° and 180°: obtuse.",
+   "179° is between 90° and 180°: obtuse.",
+   "So 45° acute, 90° right, 120° obtuse, 179° obtuse."
+  ],
+  "why": "A right angle is 90° and a straight line is 180°, so we compare each angle with them.",
+  "say": [
+   "Compare with 90°.",
+   "90° is right.",
+   "179° is still obtuse."
+  ],
+  "answer": "45° acute, 90° right, 120° obtuse, 179° obtuse."
+ },
+ "exit-0": {
+  "goal": "We decide: the name of each angle.",
+  "steps": [
+   "Acute is less than 90°. Right is 90°. Obtuse is between 90° and 180°.",
+   "89° is less than 90°: acute.",
+   "91° is between 90° and 180°: obtuse.",
+   "174° is between 90° and 180°: obtuse.",
+   "90° is exactly 90°: right.",
+   "So 89° acute, 91° obtuse, 174° obtuse, 90° right."
+  ],
+  "why": "A right angle is 90° and a straight line is 180°, so we compare each angle with them.",
+  "say": [
+   "Compare with 90°.",
+   "89 is less. 91 is more.",
+   "90° is right."
+  ],
+  "answer": "89° acute, 91° obtuse, 174° obtuse, 90° right.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the card."
  }
 }

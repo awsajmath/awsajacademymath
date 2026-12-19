@@ -262,8 +262,8 @@
   "steps": [
    "The fan turns 35°, then 40° more.",
    "More turn means add.",
-   "Add: 35° + 40° = 75°.",
-   "So the total turn is 75°."
+   "Add: 35° + 40°.",
+   "So 35° + 40° = 75°. The total turn is 75°."
   ],
   "why": "The 2 turns sit side by side with no gap, so their sizes add.",
   "say": [

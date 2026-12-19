@@ -200,5 +200,20 @@
    "475 + 238 = 713."
   ],
   "answer": "475 + 238 = 713."
+ },
+ "warm-3": {
+  "goal": "We find: how many right angles a rectangle has.",
+  "steps": [
+   "Put a paper corner in each corner of the rectangle.",
+   "Count the corners where it fits.",
+   "So it fits 4 times. A rectangle has 4 right angles."
+  ],
+  "why": "Every corner of a rectangle is a square corner.",
+  "say": [
+   "Check every corner.",
+   "The paper corner fits 4 times.",
+   "A rectangle has 4 right angles."
+  ],
+  "answer": "4 right angles."
  }
 }

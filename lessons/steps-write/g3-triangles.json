@@ -383,5 +383,20 @@
    "It is QR 225."
   ],
   "answer": "QR 225"
+ },
+ "pre-1": {
+  "goal": "We decide: is this a right angle?",
+  "steps": [
+   "Put a paper corner on the angle, one side on a line.",
+   "The other line fits along the paper corner.",
+   "So yes, it is a right angle."
+  ],
+  "why": "A right angle is a square corner, so it fits the paper corner.",
+  "say": [
+   "Check with a paper corner.",
+   "It fits the corner.",
+   "It is a right angle."
+  ],
+  "answer": "Yes, it is a right angle."
  }
 }

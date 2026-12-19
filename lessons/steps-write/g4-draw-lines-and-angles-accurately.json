@@ -293,5 +293,36 @@
   ],
   "answer": "The blue line is 6 cm long.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-2": {
+  "goal": "We decide: is 35° acute or obtuse?",
+  "steps": [
+   "A right angle is 90°.",
+   "Compare 35° with 90°: 35° is less.",
+   "So 35° is acute. Circle acute."
+  ],
+  "why": "An acute angle is less than 90°.",
+  "say": [
+   "Compare with 90°.",
+   "35 is less than 90.",
+   "35° is acute."
+  ],
+  "answer": "Acute. 35° is less than 90°."
+ },
+ "exit-1": {
+  "goal": "We decide: is 110° acute or obtuse?",
+  "steps": [
+   "A right angle is 90°.",
+   "Compare 110° with 90°: 110° is more.",
+   "So 110° is obtuse. Circle obtuse."
+  ],
+  "why": "An obtuse angle is more than 90° and less than 180°.",
+  "say": [
+   "Compare with 90°.",
+   "110 is more than 90.",
+   "110° is obtuse."
+  ],
+  "answer": "Obtuse. 110° is more than 90°.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the card."
  }
 }

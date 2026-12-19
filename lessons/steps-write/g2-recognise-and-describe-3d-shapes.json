@@ -57,7 +57,7 @@
    "Add the numbers.",
    "So 1 + 1 = 2. A cylinder has 2 flat faces."
   ],
-  "why": "The curved side is not flat, so only the top and the bottom are faces.",
+  "why": "The curved side is not flat. Only the top and the bottom are flat faces.",
   "say": [
    "The top, then the bottom.",
    "1 + 1 = 2.",

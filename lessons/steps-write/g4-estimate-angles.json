@@ -69,9 +69,9 @@
    "Put a paper corner (90°) on the angle, one side on a line.",
    "The angle is bigger than 90°.",
    "A straight line is 180°. Halfway between 90° and 180° is 135°.",
-   "The angle is nearest 135°: a right angle and half more.",
-   "90 + 45 = 135.",
-   "So the angle is about 135°."
+   "The angle is about halfway between 90° and 180°.",
+   "Half a right angle is 45°. Add it to 90°.",
+   "So 90 + 45 = 135. The angle is about 135°."
   ],
   "why": "We compare the angle with 90°, 135° and 180°, angles we know.",
   "say": [
@@ -127,8 +127,8 @@
   ],
   "why": "We compare the angle with 45° and 90°, angles we know.",
   "say": [
-   "It is a bit less",
-   "than a right angle.",
+   "It is acute.",
+   "It is nearly a right angle.",
    "It is about 80°."
   ],
   "answer": "About 80° (70° to 85° is fine).",

@@ -67,14 +67,15 @@
   "goal": "We find: what shape the faces of a cube are.",
   "steps": [
    "Look at one face of the cube.",
-   "Count its sides: 4.",
-   "The 4 sides are the same length. The corners are right angles.",
+   "Count its sides: 4. Count its corners: 4.",
+   "The sides are the same length. The corners are right angles.",
    "So the faces of a cube are squares."
   ],
   "why": "A shape with 4 equal sides and 4 right angles is a square.",
   "say": [
-   "Every face of a cube",
-   "is a square."
+   "4 sides the same length.",
+   "4 right angles.",
+   "Each face is a square."
   ],
   "answer": "The faces of a cube are squares."
  },

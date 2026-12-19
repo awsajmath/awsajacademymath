@@ -82,5 +82,35 @@
    "34 + 25 = 59."
   ],
   "answer": "34 + 25 = 59."
+ },
+ "pre-0": {
+  "goal": "We decide: is this a right angle?",
+  "steps": [
+   "Put a paper corner on the angle, one side on a line.",
+   "The other line fits along the paper corner.",
+   "So yes, it is a right angle."
+  ],
+  "why": "A right angle is a square corner, so it fits the paper corner.",
+  "say": [
+   "Check with a paper corner.",
+   "It fits the corner.",
+   "It is a right angle."
+  ],
+  "answer": "Yes, it is a right angle."
+ },
+ "pre-1": {
+  "goal": "We decide: which angle is acute.",
+  "steps": [
+   "Acute is less than 90°.",
+   "130° and 90° are not less than 90°.",
+   "So B, 50°, is acute."
+  ],
+  "why": "50° is less than a right angle, 90°.",
+  "say": [
+   "Acute is less than 90°.",
+   "50 is less than 90.",
+   "B is acute."
+  ],
+  "answer": "B."
  }
 }

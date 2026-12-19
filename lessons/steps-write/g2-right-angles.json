@@ -118,10 +118,10 @@
   "goal": "We find: how many right angles are in a quarter turn and a full turn.",
   "steps": [
    "A right angle is a square corner.",
-   "Look at 1 quarter of the circle: 1 square corner.",
-   "A full turn goes all the way round: 4 quarters.",
-   "Count the square corners in all 4 quarters: 1, 2, 3, 4.",
-   "So a quarter turn is 1 right angle. A full turn is 4."
+   "Look at 1 quarter of the circle. Count its square corners.",
+   "A full turn goes all the way around: 4 quarters.",
+   "Count the square corners in all 4 quarters.",
+   "So a quarter turn is 1 right angle. A full turn is 4 right angles."
   ],
   "why": "Each quarter of the circle is 1 square corner, and a full turn is 4 quarters.",
   "say": [
@@ -136,10 +136,10 @@
   "goal": "We find: how many right angles are in a quarter turn and a full turn.",
   "steps": [
    "A right angle is a square corner.",
-   "Look at 1 quarter of the circle: 1 square corner.",
-   "A full turn goes all the way round: 4 quarters.",
-   "Count the square corners in all 4 quarters: 1, 2, 3, 4.",
-   "So a quarter turn is 1 right angle. A full turn is 4."
+   "Look at 1 quarter of the circle. Count its square corners.",
+   "A full turn goes all the way around: 4 quarters.",
+   "Count the square corners in all 4 quarters.",
+   "So a quarter turn is 1 right angle. A full turn is 4 right angles."
   ],
   "why": "Each quarter of the circle is 1 square corner, and a full turn is 4 quarters.",
   "say": [
@@ -153,15 +153,15 @@
   "goal": "We find: what turn 4 quarter turns make.",
   "steps": [
    "A quarter turn is 1 of 4 equal parts of a circle.",
-   "Shade 4 parts: the whole circle is shaded.",
-   "We go all the way round and face the start again.",
-   "So 4 quarter turns make a full turn."
+   "Shade 4 parts. Look at how much is shaded.",
+   "We go all the way around and face the start again.",
+   "So the whole circle is shaded. 4 quarter turns make a full turn."
   ],
-  "why": "4 quarters make the whole circle, so 4 quarter turns go all the way round.",
+  "why": "4 quarters make the whole circle, so 4 quarter turns go all the way around.",
   "say": [
-   "4 quarter turns",
-   "go all the way round.",
-   "They make a full turn."
+   "4 quarters make the whole circle.",
+   "We go all the way around.",
+   "4 quarter turns make a full turn."
   ],
   "answer": "4 quarter turns make a full turn."
  },
@@ -169,9 +169,9 @@
   "goal": "We find: what turn 2 quarter turns make.",
   "steps": [
    "A quarter turn is 1 of 4 equal parts of a circle.",
-   "Shade 2 parts: half of the circle is shaded.",
+   "Shade 2 parts. Look at how much is shaded.",
    "We face the other way, the back.",
-   "So 2 quarter turns make a half turn."
+   "So half of the circle is shaded. 2 quarter turns make a half turn."
   ],
   "why": "2 of the 4 equal parts is half of the circle.",
   "say": [
@@ -183,13 +183,12 @@
  "warm-1": {
   "goal": "We find: which way the arrow faces after a quarter turn clockwise.",
   "steps": [
-   "N, E, S, W go round the circle clockwise.",
+   "N, E, S, W go around the circle clockwise.",
    "Start at N.",
    "A quarter turn moves 1 letter. Clockwise is the way clock hands go.",
-   "N to E.",
-   "So the arrow faces E."
+   "So N to E. The arrow faces E."
   ],
-  "why": "A quarter turn clockwise moves 1 letter round the compass, from N to E.",
+  "why": "A quarter turn clockwise moves 1 letter around the compass, from N to E.",
   "say": [
    "Start at N.",
    "Move 1 letter clockwise.",
@@ -202,8 +201,8 @@
   "steps": [
    "A quarter turn is 1 right angle.",
    "A half turn is 2 right angles.",
-   "Add the 2 turns: 1 + 2 = 3.",
-   "So Saad turned 3 right angles."
+   "Add the 2 turns: 1 + 2.",
+   "So 1 + 2 = 3. Saad turned 3 right angles."
   ],
   "why": "We add the right angles in each turn to find the total turn.",
   "say": [

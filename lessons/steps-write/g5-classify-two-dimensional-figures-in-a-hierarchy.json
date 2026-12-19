@@ -202,15 +202,15 @@
  "youdo-2": {
   "goal": "We find: how many right angles are in the rectangle.",
   "steps": [
-   "The rectangle is turned. Turning does not change its angles.",
-   "Find the small square mark at each vertex.",
-   "Count them: 1, 2, 3, 4.",
-   "So the rectangle has 4 right angles."
+   "Put the paper corner in one corner of the rectangle. It fits: a right angle.",
+   "Check each corner, one at a time.",
+   "Count the corners where it fits.",
+   "So it fits 4 times. The rectangle has 4 right angles."
   ],
   "why": "Every rectangle has 4 right angles, even when it is turned.",
   "say": [
-   "Turning a shape",
-   "does not change its angles.",
+   "Check every corner.",
+   "The paper corner fits 4 times.",
    "A rectangle has 4 right angles."
   ],
   "answer": "The rectangle has 4 right angles."
@@ -352,13 +352,13 @@
   "goal": "We find: how many right angles the rectangle has.",
   "steps": [
    "Put a paper corner in each corner of the rectangle.",
-   "It fits in all 4 corners. Count: 1, 2, 3, 4.",
-   "So the rectangle has 4 right angles."
+   "Count the corners where it fits.",
+   "So it fits 4 times. A rectangle has 4 right angles."
   ],
   "why": "Every corner of a rectangle is a square corner.",
   "say": [
    "Check every corner.",
-   "Count: 1, 2, 3, 4.",
+   "The paper corner fits 4 times.",
    "A rectangle has 4 right angles."
   ],
   "answer": "4 right angles."

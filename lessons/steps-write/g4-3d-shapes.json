@@ -69,14 +69,15 @@
   "goal": "We find: what shape each face of a cube is.",
   "steps": [
    "Look at one face of the cube.",
-   "Count its sides: 4.",
-   "The 4 sides are the same length. The corners are right angles.",
+   "Count its sides: 4. Count its corners: 4.",
+   "The sides are the same length. The corners are right angles.",
    "So each face of a cube is a square."
   ],
   "why": "A shape with 4 equal sides and 4 right angles is a square.",
   "say": [
-   "Every face of a cube",
-   "is a square."
+   "4 sides the same length.",
+   "4 right angles.",
+   "Each face is a square."
   ],
   "answer": "Each face of a cube is a square."
  },
@@ -181,5 +182,20 @@
    "I circle b) 6."
   ],
   "answer": "b) 6"
+ },
+ "warm-1": {
+  "goal": "We decide: is 130° acute or obtuse?",
+  "steps": [
+   "A right angle is 90°.",
+   "130° is more than 90°.",
+   "So 130° is obtuse."
+  ],
+  "why": "An obtuse angle is more than 90° and less than 180°.",
+  "say": [
+   "Compare with 90°.",
+   "130 is more than 90.",
+   "130° is obtuse."
+  ],
+  "answer": "130° is obtuse."
  }
 }

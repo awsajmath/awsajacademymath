@@ -277,8 +277,8 @@
   "steps": [
    "A full turn is 360°.",
    "A right angle is 1 of 4 equal parts of a full turn.",
-   "Share 360° into 4 equal parts: 360 ÷ 4 = 90.",
-   "So a right angle is 90°."
+   "Share 360° into 4 equal parts: 360 ÷ 4.",
+   "So 360 ÷ 4 = 90. A right angle is 90°."
   ],
   "why": "4 right angles make a full turn, so each one is a quarter of 360°.",
   "say": [
@@ -294,8 +294,8 @@
   "steps": [
    "A straight line is a half turn: 2 right angles.",
    "Each right angle is 90°.",
-   "Add: 90° + 90° = 180°.",
-   "So a straight line is 180°."
+   "Add: 90° + 90°.",
+   "So 90° + 90° = 180°. A straight line is 180°."
   ],
   "why": "2 right angles side by side make a straight line.",
   "say": [
@@ -308,14 +308,14 @@
  "warm-1": {
   "goal": "We find: how many degrees in angles around a point.",
   "steps": [
-   "Angles around a point make a full turn: 4 right angles.",
+   "Angles around a point go all the way around: a full turn, 4 right angles.",
    "Each right angle is 90°.",
-   "Add: 90° + 90° + 90° + 90° = 360°.",
-   "So angles around a point = 360°."
+   "Add: 90° + 90° + 90° + 90°.",
+   "So 90° + 90° + 90° + 90° = 360°. Angles around a point = 360°."
   ],
   "why": "Angles around a point fill a full turn, and a full turn is 4 right angles.",
   "say": [
-   "Around a point is a full turn.",
+   "Aaround a point is a full turn.",
    "4 right angles: 90, 180, 270, 360.",
    "They make 360°."
   ],

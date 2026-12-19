@@ -324,5 +324,20 @@
    "Add the exchanged digit."
   ],
   "answer": "23 × 4 = 92."
+ },
+ "warm-2": {
+  "goal": "We decide: is 35° acute, right or obtuse?",
+  "steps": [
+   "A right angle is 90°.",
+   "35° is less than 90°.",
+   "So 35° is acute."
+  ],
+  "why": "An acute angle is less than 90°.",
+  "say": [
+   "Compare with 90°.",
+   "35 is less than 90.",
+   "35° is acute."
+  ],
+  "answer": "35° is acute."
  }
 }

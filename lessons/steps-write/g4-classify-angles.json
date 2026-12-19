@@ -35,8 +35,8 @@
   "steps": [
    "A full turn is 360°.",
    "A right angle is 1 of 4 equal parts of a full turn.",
-   "Share 360° into 4 equal parts: 360 ÷ 4 = 90.",
-   "So a right angle is 90°."
+   "Share 360° into 4 equal parts: 360 ÷ 4.",
+   "So 360 ÷ 4 = 90. A right angle is 90°."
   ],
   "why": "4 right angles make a full turn, so each one is a quarter of 360°.",
   "say": [
@@ -52,8 +52,8 @@
   "steps": [
    "A straight line is a half turn: 2 right angles.",
    "Each right angle is 90°.",
-   "Add: 90° + 90° = 180°.",
-   "So a straight line is 180°."
+   "Add: 90° + 90°.",
+   "So 90° + 90° = 180°. A straight line is 180°."
   ],
   "why": "2 right angles side by side make a straight line.",
   "say": [
@@ -130,5 +130,90 @@
    "4 × 25 = 100."
   ],
   "answer": "4 × 25 = 100."
+ },
+ "ido-0": {
+  "goal": "We decide: the name of the angle.",
+  "steps": [
+   "Put a paper corner on the angle, one side on a line.",
+   "The gold line is a straight line: 2 right angles.",
+   "Acute is smaller than a right angle. Obtuse is between a right angle and a straight line. Reflex is bigger than a straight line.",
+   "The angle is smaller than the paper corner.",
+   "So the angle is acute. Circle acute."
+  ],
+  "why": "An acute angle is smaller than a right angle.",
+  "say": [
+   "Check with a paper corner.",
+   "It is smaller than the corner.",
+   "It is acute."
+  ],
+  "answer": "The angle is acute."
+ },
+ "ido-1": {
+  "goal": "We decide: the name of the angle.",
+  "steps": [
+   "Put a paper corner on the angle, one side on a line.",
+   "The gold line is a straight line: 2 right angles.",
+   "Acute is smaller than a right angle. Obtuse is between a right angle and a straight line. Reflex is bigger than a straight line.",
+   "The angle is bigger than the paper corner. It is smaller than the straight line.",
+   "So the angle is obtuse. Circle obtuse."
+  ],
+  "why": "An obtuse angle is bigger than a right angle and smaller than a straight line.",
+  "say": [
+   "Check the corner and the straight line.",
+   "It is between them.",
+   "It is obtuse."
+  ],
+  "answer": "The angle is obtuse."
+ },
+ "ido-2": {
+  "goal": "We decide: the name of the angle.",
+  "steps": [
+   "Put a paper corner on the angle, one side on a line.",
+   "The gold line is a straight line: 2 right angles.",
+   "Acute is smaller than a right angle. Obtuse is between a right angle and a straight line. Reflex is bigger than a straight line.",
+   "The angle goes past the gold straight line. It is bigger than the straight line.",
+   "So the angle is reflex. Circle reflex."
+  ],
+  "why": "A reflex angle is bigger than a straight line.",
+  "say": [
+   "Check with a straight line.",
+   "It goes past the straight line.",
+   "It is reflex."
+  ],
+  "answer": "The angle is reflex."
+ },
+ "youdo-2": {
+  "goal": "We decide: the name of each angle.",
+  "steps": [
+   "Acute is less than 90°. Obtuse is between 90° and 180°. Reflex is more than 180°.",
+   "45° is less than 90°: acute.",
+   "120° is between 90° and 180°: obtuse.",
+   "300° is more than 180°: reflex.",
+   "So 45° acute, 120° obtuse, 300° reflex."
+  ],
+  "why": "A right angle is 90° and a straight line is 180°, so we compare each angle with them.",
+  "say": [
+   "Compare with 90°.",
+   "Then compare with 180°.",
+   "Name each angle."
+  ],
+  "answer": "45° acute, 120° obtuse, 300° reflex."
+ },
+ "youdo-5": {
+  "goal": "We decide: which angle is obtuse.",
+  "steps": [
+   "Obtuse is between 90° and 180°.",
+   "85° is less than 90°. 90° is a right angle.",
+   "190° is more than 180°.",
+   "So 105° is obtuse. Circle 105°."
+  ],
+  "why": "105° is more than a right angle and less than a straight line.",
+  "say": [
+   "Obtuse is between 90° and 180°.",
+   "85 and 90 are too small.",
+   "190 is too big.",
+   "105° is obtuse."
+  ],
+  "answer": "105°."
  }
 }

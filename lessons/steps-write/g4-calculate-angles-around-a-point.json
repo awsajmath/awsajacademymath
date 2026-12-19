@@ -268,12 +268,12 @@
  "pre-0": {
   "goal": "We find: how many degrees in a full turn.",
   "steps": [
-   "A full turn goes all the way round: 4 right angles.",
+   "A full turn goes all the way around: 4 right angles.",
    "Each right angle is 90°.",
-   "Add: 90° + 90° + 90° + 90° = 360°.",
-   "So a full turn is 360°."
+   "Add: 90° + 90° + 90° + 90°.",
+   "So 90° + 90° + 90° + 90° = 360°. A full turn is 360°."
   ],
-  "why": "4 right angles fill the whole way round.",
+  "why": "4 right angles fill the whole way around.",
   "say": [
    "A full turn is 4 right angles.",
    "90, 180, 270, 360.",

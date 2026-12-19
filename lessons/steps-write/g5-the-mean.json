@@ -305,5 +305,20 @@
    "15 − 10 = 5."
   ],
   "answer": "Total 5 × 3 = 15. 2 + 4 + 3 + 1 = 10. 15 − 10 = 5 goals."
+ },
+ "warm-1": {
+  "goal": "We decide: is 130° acute or obtuse?",
+  "steps": [
+   "A right angle is 90°.",
+   "130° is more than 90°.",
+   "So 130° is obtuse."
+  ],
+  "why": "An obtuse angle is more than 90° and less than 180°.",
+  "say": [
+   "Compare with 90°.",
+   "130 is more than 90.",
+   "130° is obtuse."
+  ],
+  "answer": "130° is obtuse."
  }
 }

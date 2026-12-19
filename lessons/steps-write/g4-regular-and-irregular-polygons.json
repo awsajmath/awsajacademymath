@@ -340,5 +340,20 @@
    "4,672 rounds to 4,700."
   ],
   "answer": "4,672 rounds to 4,700."
+ },
+ "pre-2": {
+  "goal": "We decide: is a 60° angle acute?",
+  "steps": [
+   "Acute is less than 90°.",
+   "60° is less than 90°.",
+   "So yes, a 60° angle is acute."
+  ],
+  "why": "An acute angle is less than 90°.",
+  "say": [
+   "Acute is less than 90°.",
+   "60 is less than 90.",
+   "Yes, it is acute."
+  ],
+  "answer": "Yes, a 60° angle is acute."
  }
 }
