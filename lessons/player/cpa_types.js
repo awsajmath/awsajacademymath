@@ -11103,6 +11103,8 @@
       (two ? [[cx - r * .7, CS_COL[i]], [cx + r * .7, CS_COL[vals.lastIndexOf(k)]]] : [[cx, col]]).forEach(([x, c]) => { sv += `<circle cx="${x}" cy="${by - r - 8}" r="${two ? r * .8 : r}" fill="${c}" stroke="${INK}" stroke-width="1.6"/>`; }); }
     return svg(W, by + bw + 16, sv);
   }
+  // the site's base 10 colors (tk.css): ones red, tens yellow, each with a dark edge and unit lines in the edge color
+  const CSM_B10 = { one: '#e8352e', oneE: '#6e1210', ten: '#ffd21f', tenE: '#7a5c00' };
   // numbers past 10 as ten rods and loose cubes standing on one floor (a ten rod is 10 cubes joined); o.ring 'tens' | 'ones': a gold
   // ring round the rods or round the loose cubes; o.nums: number boxes under each build; o.labs: names under them
   function csmRods(vals, o) {
@@ -11110,9 +11112,9 @@
     let sv = `<line x1="16" x2="${W - 16}" y1="${floor}" y2="${floor}" stroke="${INK}" stroke-width="3"/>`;
     vals.forEach((n, i) => { const col = o.cols ? o.cols[i] : CS_COL[i], tn = Math.floor(n / 10), on = n % 10, rw = tn ? tn * (s + 8) - 8 : 0;
       const cw = rw + (tn && on ? 22 : 0) + (on ? s : 0), cx = 20 + gap / 2 + i * gap, x0 = cx - cw / 2, ox = x0 + rw + (tn ? 22 : 0);
-      for (let r = 0; r < tn; r++) { const rx = x0 + r * (s + 8); sv += `<rect x="${rx}" y="${floor - 3 - 10 * s}" width="${s}" height="${10 * s}" rx="3" fill="${col}" stroke="${INK}" stroke-width="2"/>`;
-        for (let k = 1; k < 10; k++) sv += `<line x1="${rx + 1}" x2="${rx + s - 1}" y1="${floor - 3 - k * s}" y2="${floor - 3 - k * s}" stroke="#fff" stroke-width="1.6"/>`; }
-      for (let k = 0; k < on; k++) sv += `<rect x="${ox}" y="${floor - 3 - (k + 1) * s + 2}" width="${s}" height="${s - 4}" rx="3" fill="${col}" stroke="${INK}" stroke-width="1.6"/>`;   // loose cubes: a small gap between each
+      for (let r = 0; r < tn; r++) { const rx = x0 + r * (s + 8); sv += `<rect x="${rx}" y="${floor - 3 - 10 * s}" width="${s}" height="${10 * s}" rx="3" fill="${CSM_B10.ten}" stroke="${CSM_B10.tenE}" stroke-width="2"/>`;
+        for (let k = 1; k < 10; k++) sv += `<line x1="${rx + 1}" x2="${rx + s - 1}" y1="${floor - 3 - k * s}" y2="${floor - 3 - k * s}" stroke="${CSM_B10.tenE}" stroke-width="1.4"/>`; }
+      for (let k = 0; k < on; k++) sv += `<rect x="${ox}" y="${floor - 3 - (k + 1) * s + 2}" width="${s}" height="${s - 4}" rx="3" fill="${CSM_B10.one}" stroke="${CSM_B10.oneE}" stroke-width="1.6"/>`;   // loose cubes: a small gap between each
       if (o.ring === 'tens' && tn) sv += `<rect x="${x0 - 6}" y="${floor - 9 - 10 * s}" width="${rw + 12}" height="${10 * s + 12}" rx="10" fill="none" stroke="${GOLD}" stroke-width="4"/>`;
       if (o.ring === 'ones' && on) sv += `<rect x="${ox - 6}" y="${floor - 9 - on * s}" width="${s + 12}" height="${on * s + 12}" rx="10" fill="none" stroke="${GOLD}" stroke-width="4"/>`;
       if (o.nums) sv += box(cx, floor + 34, o.nums[i], col);
@@ -11610,12 +11612,13 @@
       if (o.counts) { const xl = x0 + b * c + 44; s += i === a - 1 ? `<rect x="${xl - 26}" y="${y + c / 2 - 19}" width="52" height="38" rx="6" fill="#fff" stroke="${INK}" stroke-width="2.6"/>` : txt(xl, y + c / 2 + 1, (i + 1) * b, { size: 22, w: 600, fill: '#5F6B7A' }); } }
     return svg(W, H, s);
   }
+  const EG_TEN = '#ffd21f', EG_TEN_E = '#7a5c00';   // the site's ten rod colors (tk.css): yellow, a dark edge and unit lines
   // ten rods (towers of 10 cubes) side by side; o.labels[i]: a number or 'box' under rod i; o.hi: all rods outlined in gold
   function egRods(n, o) {
     o = o || {}; const gx = 64, x0 = 40, rh = 200, cw = 34, W = Math.max(200, x0 * 2 + n * gx), H = 20 + rh + (o.labels ? 62 : 14);
     let s = '';
     for (let i = 0; i < n; i++) { const x = x0 + i * gx + (gx - cw) / 2, cx = x + cw / 2;
-      for (let k = 0; k < 10; k++) s += `<rect x="${x}" y="${12 + k * rh / 10}" width="${cw}" height="${rh / 10}" fill="${RED}" stroke="${INK}" stroke-width="1.6"/>`;
+      for (let k = 0; k < 10; k++) s += `<rect x="${x}" y="${12 + k * rh / 10}" width="${cw}" height="${rh / 10}" fill="${EG_TEN}" stroke="${EG_TEN_E}" stroke-width="1.6"/>`;
       if (o.hi) s += `<rect x="${x - 4}" y="8" width="${cw + 8}" height="${rh + 8}" rx="4" fill="none" stroke="${GOLD}" stroke-width="4"/>`;
       if (o.labels && o.labels[i] != null) s += o.labels[i] === 'box' ? `<rect x="${cx - 28}" y="${rh + 24}" width="56" height="40" rx="6" fill="#fff" stroke="${INK}" stroke-width="2.6"/>` : txt(cx, rh + 44, o.labels[i], { size: 22, w: 600, fill: '#5F6B7A' }); }
     return svg(W, H, s);
@@ -11879,6 +11882,7 @@
   const AS2_CORE = /^(add-two-2digit-not-across-10|subtract-two-2digit-not-across-10|add-two-numbers-no-exchange|subtract-two-numbers-no-exchange|add-and-subtract-on-a-number-line|add-2digit-and-3digit-numbers|subtract-2digit-from-3digit|add-up-to-four-two-digit-numbers|mixed-addition-and-subtraction|add-up-to-two-4-digit-numbers-no-exchange|subtract-two-4-digit-numbers-no-exchange|add-two-4digit-numbers-one-exchange|subtract-two-4digit-numbers-one-exchange|add-two-4digit-numbers-more-than-one-exchange|subtract-two-4-digit-numbers-more-than-one-exchange|add-whole-numbers-more-than-four-digits|subtract-whole-numbers-more-than-four-digits|add-and-subtract-integers)$/;   // lesson ids (LESSON.id without the grade), not the folder names
   const AS2_ROW = [RED, BLUE, '#2E7D32', '#8A5A00'];
   const AS2_TINT = { [RED]: '#FDECEC', [BLUE]: '#E8F0FB', '#2E7D32': '#E7F4E8', '#8A5A00': '#FFF6DA' };
+  const AS2_B10 = [{ f: '#e8352e', e: '#6e1210' }, { f: '#ffd21f', e: '#7a5c00' }, { f: '#3d8be0', e: '#123e6e' }];   // the site's base 10 colors (tk.css): ones, tens, hundreds
   const as2Places = v => dgt(v, ndig(v)).filter(x => x).length;
   // no exchange in any column: adding, every column total 9 or less; taking away, every top digit at least the one under it
   function as2NoEx(nums, op) {
@@ -11909,12 +11913,12 @@
     let s = '', x = LW;
     const xs = []; for (let k = n - 1; k >= 0; k--) { xs[k] = x; x += CW(k); }
     const piece = (k, cx, cy, fill, crossed, added) => {
-      const l = SZ(k), st = crossed ? MUTE : added ? GOLD : INK, f = crossed ? '#fff' : added ? '#FFD54F' : fill, dash = crossed ? 'stroke-dasharray="4 3"' : '', sw = added ? 2.6 : 1.6;
-      let p = '';
+      const bc = AS2_B10[Math.min(k, 2)], l = SZ(k), st = crossed ? MUTE : added ? GOLD : blk ? bc.e : INK, f = crossed ? '#fff' : added && !blk ? '#FFD54F' : fill, dash = crossed ? 'stroke-dasharray="4 3"' : '', sw = added ? (blk ? 3 : 2.6) : 1.6;
+      let p = '';   // base ten pieces in the site's colors (an added one keeps its color, ringed in gold); counters as before
       if (blk && k === 1) { p += `<rect x="${cx + 2}" y="${cy + 2}" width="${l.w - 4}" height="${l.h - 4}" fill="${f}" stroke="${st}" stroke-width="${sw}" ${dash}/>`;
-        for (let c = 1; c < 10; c++) p += `<line x1="${cx + 2}" x2="${cx + l.w - 2}" y1="${cy + 2 + c * (l.h - 4) / 10}" y2="${cy + 2 + c * (l.h - 4) / 10}" stroke="${crossed ? MUTE : added ? '#8A5A00' : '#0D3C78'}" stroke-width="0.8"/>`; }
+        for (let c = 1; c < 10; c++) p += `<line x1="${cx + 2}" x2="${cx + l.w - 2}" y1="${cy + 2 + c * (l.h - 4) / 10}" y2="${cy + 2 + c * (l.h - 4) / 10}" stroke="${crossed ? MUTE : bc.e}" stroke-width="1.2"/>`; }
       else if (blk && k === 2) { p += `<rect x="${cx + 2}" y="${cy + 2}" width="${l.w - 4}" height="${l.h - 4}" fill="${f}" stroke="${st}" stroke-width="${sw}" ${dash}/>`;
-        for (let c = 1; c < 10; c++) p += `<path d="M${cx + 2 + c * (l.w - 4) / 10} ${cy + 2}V${cy + l.h - 2}M${cx + 2} ${cy + 2 + c * (l.h - 4) / 10}H${cx + l.w - 2}" stroke="${crossed ? MUTE : added ? '#8A5A00' : '#0D3C78'}" stroke-width="0.6"/>`; }
+        for (let c = 1; c < 10; c++) p += `<path d="M${cx + 2 + c * (l.w - 4) / 10} ${cy + 2}V${cy + l.h - 2}M${cx + 2} ${cy + 2 + c * (l.h - 4) / 10}H${cx + l.w - 2}" stroke="${crossed ? MUTE : bc.e}" stroke-width="0.5"/>`; }
       else if (blk) p += `<rect x="${cx + 2}" y="${cy + 2}" width="${l.w - 4}" height="${l.h - 4}" fill="${f}" stroke="${st}" stroke-width="${sw}" ${dash}/>`;
       else if (k >= 3) { p += `<rect x="${cx + 3}" y="${cy + 3}" width="${l.w - 6}" height="${l.h - 6}" rx="${(l.h - 6) / 2}" fill="${f}" stroke="${st}" stroke-width="1.6" ${dash}/>` + (crossed ? '' : txt(cx + l.w / 2, cy + l.h / 2 + 1, fmt(10 ** k), { size: 15, fill: '#fff' })); }
       else { const lab = fmt(10 ** k), fs = lab.length <= 2 ? 15 : 12;
@@ -11925,7 +11929,7 @@
     const group = (k, c, x0, y0, w, h, cross, add, dim, ring) => {
       const l = SZ(k), per = PER(k), lines = Math.max(1, Math.ceil(c / per)), inLine = Math.min(c, per), gx = x0 + (w - inLine * l.w) / 2, gy = y0 + (h - lines * l.h) / 2;
       let p = '', bx = [Infinity, Infinity, -Infinity, -Infinity];
-      for (let i = 0; i < c; i++) { const px = gx + (i % per) * l.w, py = gy + Math.floor(i / per) * l.h, pc = piece(k, px, py, blk ? '#7FB2E5' : PCOL[k], i >= c - (cross || 0), i >= c - (add || 0));
+      for (let i = 0; i < c; i++) { const px = gx + (i % per) * l.w, py = gy + Math.floor(i / per) * l.h, pc = piece(k, px, py, blk ? AS2_B10[Math.min(k, 2)].f : PCOL[k], i >= c - (cross || 0), i >= c - (add || 0));
         p += i >= c - (dim || 0) ? `<g opacity="0.3">${pc}</g>` : pc;
         if (i < c - (dim || 0)) bx = [Math.min(bx[0], px), Math.min(bx[1], py), Math.max(bx[2], px + l.w), Math.max(bx[3], py + l.h)]; }
       if (ring && c > (dim || 0)) p += `<rect x="${bx[0] - 5}" y="${bx[1] - 5}" width="${bx[2] - bx[0] + 10}" height="${bx[3] - bx[1] + 10}" rx="10" fill="none" stroke="${GOLD}" stroke-width="4"/>`;
@@ -12381,6 +12385,7 @@
   // place value counters (G4-G5) or base ten blocks (G2-G3) in columns: cnt[k] pieces in place k; o.add[k] / o.gone[k]: the last ones new (gold) or taken away
   // (crossed out); o.ring: the first 10 in place k ringed (to exchange); o.title: a line over the chart
   const mqDg = (v, n) => { const d = []; for (let k = 0; k < n; k++) d.push(Math.floor(v / 10 ** k) % 10); return d; };
+  const MQ_B10 = [{ f: '#e8352e', e: '#6e1210' }, { f: '#ffd21f', e: '#7a5c00' }, { f: '#3d8be0', e: '#123e6e' }];   // the site's base 10 colors (tk.css): ones, tens, hundreds and thousands
   function mqPVPic(cnt, o) {
     o = o || {}; const n = cnt.length, per = 5, cell = 27, cw = per * cell + 18, ty = o.title ? 34 : 0, top = ty + 44, rows = Math.max(1, ...cnt.map(c => Math.ceil(c / per))), H = top + rows * cell + 36;
     let s = o.title ? txt((n * cw) / 2 + 10, 20, o.title, { size: 20, fill: '#6E4300' }) : '';
@@ -12388,12 +12393,12 @@
       s += `<rect x="${x0}" y="${top - 38}" width="${cw}" height="38" fill="${PBG[k]}" stroke="${INK}" stroke-width="2"/>` + txt(x0 + cw / 2, top - 18, PHD[k], { size: 22, fill: PCOL[k] });
       s += `<rect x="${x0}" y="${top}" width="${cw}" height="${rows * cell + 22}" fill="#fff" stroke="${INK}" stroke-width="2"/>`;
       for (let i = 0; i < cnt[k]; i++) { const cx = x0 + 9 + (i % per) * cell + cell / 2, cy = top + 11 + Math.floor(i / per) * cell + cell / 2, nw = i >= cnt[k] - add, gn = i >= cnt[k] - gone;
-        const st = gn ? MUTE : nw ? GOLD : INK, sw = nw ? 3.4 : 1.4, fill = gn ? '#fff' : o.blocks ? '#7FB2E5' : PCOL[k], dash = gn ? ' stroke-dasharray="4 3"' : '';
+        const bc = MQ_B10[Math.min(k, 2)], st = gn ? MUTE : nw ? GOLD : o.blocks ? bc.e : INK, sw = nw ? 3.4 : 1.4, fill = gn ? '#fff' : o.blocks ? bc.f : PCOL[k], dash = gn ? ' stroke-dasharray="4 3"' : '';
         if (o.blocks) { const w = k === 0 ? 14 : k === 1 ? 8 : 22, h = k === 0 ? 14 : k === 1 ? 24 : 22;
           s += `<rect x="${cx - w / 2}" y="${cy - h / 2}" width="${w}" height="${h}" fill="${fill}" stroke="${st}" stroke-width="${sw}"${dash}/>`;
-          if (k >= 1 && !gn) for (let j = 1; j < 10; j++) s += `<line x1="${cx - w / 2}" x2="${cx + w / 2}" y1="${cy - h / 2 + j * h / 10}" y2="${cy - h / 2 + j * h / 10}" stroke="#0D3C78" stroke-width="0.6"/>`;
-          if (k >= 2 && !gn) for (let j = 1; j < 10; j++) s += `<line x1="${cx - w / 2 + j * w / 10}" x2="${cx - w / 2 + j * w / 10}" y1="${cy - h / 2}" y2="${cy + h / 2}" stroke="#0D3C78" stroke-width="0.6"/>`;
-          if (k >= 3 && !gn) s += `<path d="M${cx - w / 2} ${cy - h / 2}l5 -5h${w}v${h}l-5 5" fill="#A9CBEF" stroke="${INK}" stroke-width="1"/>`; }
+          if (k >= 1 && !gn) for (let j = 1; j < 10; j++) s += `<line x1="${cx - w / 2}" x2="${cx + w / 2}" y1="${cy - h / 2 + j * h / 10}" y2="${cy - h / 2 + j * h / 10}" stroke="${bc.e}" stroke-width="0.5"/>`;
+          if (k >= 2 && !gn) for (let j = 1; j < 10; j++) s += `<line x1="${cx - w / 2 + j * w / 10}" x2="${cx - w / 2 + j * w / 10}" y1="${cy - h / 2}" y2="${cy + h / 2}" stroke="${bc.e}" stroke-width="0.5"/>`;
+          if (k >= 3 && !gn) s += `<path d="M${cx - w / 2} ${cy - h / 2}l5 -5h${w}v${h}l-5 5" fill="#8FBCEE" stroke="${bc.e}" stroke-width="1"/>`; }
         else { const lab = fmt(10 ** k); s += `<circle cx="${cx}" cy="${cy}" r="11.5" fill="${fill}" stroke="${st}" stroke-width="${sw}"${dash}/>` + (gn ? '' : txt(cx, cy + 1, lab, { size: lab.length <= 2 ? 11 : lab.length <= 3 ? 9 : 6.5, fill: '#fff' })); }
         if (gn) s += `<path d="M${cx - 9} ${cy - 9}L${cx + 9} ${cy + 9}M${cx + 9} ${cy - 9}L${cx - 9} ${cy + 9}" stroke="${GOLD}" stroke-width="3.4" stroke-linecap="round"/>`; }
       if (o.ring === k && cnt[k] >= 10) s += `<rect x="${x0 + 8}" y="${top + 6}" width="${cw - 16}" height="${2 * cell + 10}" rx="10" fill="none" stroke="${GOLD}" stroke-width="3.5" stroke-dasharray="8 5"/>`; }
@@ -13620,6 +13625,47 @@
     s += `<line x1="${X(a)}" x2="${X(a)}" y1="${Y - 12}" y2="${Y + 12}" stroke="${INK}" stroke-width="3"/>` + box(X(a), Y + 38, fmt(a), RED, 22);
     return svg(W, low ? 292 : 244, s);
   }
+  const ADE_B10 = [{ f: '#e8352e', e: '#6e1210' }, { f: '#ffd21f', e: '#7a5c00' }, { f: '#3d8be0', e: '#123e6e' }];   // the site's base 10 colors (tk.css): ones, tens, hundreds
+  // pvPic in the base 10 colors (the shared pvPic is left as it is; counters draw the same)
+  function adePvPic(cnt, o) {
+    o = o || {}; const n = cnt.length, blk = !!o.blocks;
+    const cw0 = n >= 5 ? 50 : 38, L = k => blk ? (k === 0 ? { w: 30, h: 30, c: 2 } : k === 1 ? { w: 20, h: 104, c: 5 } : { w: 44, h: 44, c: 2 }) : { w: cw0, h: cw0, c: 2 };
+    const bw = k => { const l = L(k); return l.c * l.w; }, bh = k => { const l = L(k); return Math.ceil(10 / l.c) * l.h; };
+    const ncol = k => Math.max(1, Math.ceil(cnt[k] / 10)), CW = k => Math.max(112, ncol(k) * (bw(k) + 14) + 18);
+    const rowsH = k => { const l = L(k), r = Math.min(Math.ceil(Math.min(cnt[k], 10) / l.c), Math.ceil(10 / l.c)); return Math.max(r, 1) * l.h; };
+    const lab = o.add || o.gone || (o.gave && o.gave.length), top = 46, inner = Math.max(...cnt.map((_, k) => rowsH(k))) + 22 + (lab ? 30 : 0), H = top + inner + (o.ring != null ? 40 : 8);
+    const xs = []; let x = 10; for (let k = n - 1; k >= 0; k--) { xs[k] = x; x += CW(k); } const W = x + 10;
+    let s = defs;
+    for (let k = n - 1; k >= 0; k--) {
+      const x0 = xs[k], w = CW(k), l = L(k);
+      s += `<rect x="${x0}" y="${top}" width="${w}" height="${inner}" fill="${o.shade === k ? '#FFF3C4' : '#fff'}" stroke="${INK}" stroke-width="2"/>` +
+        `<rect x="${x0}" y="${top - 38}" width="${w}" height="38" fill="${PBG[k]}" stroke="${INK}" stroke-width="2"/>` + txt(x0 + w / 2, top - 18, PHD[k], { size: 22, fill: PCOL[k] });
+      const nb = ncol(k), gx = x0 + (w - (nb * bw(k) + (nb - 1) * 14)) / 2;
+      for (let i = 0; i < cnt[k]; i++) {
+        const b = Math.floor(i / 10), j = i % 10, cx = gx + b * (bw(k) + 14) + (j % l.c) * l.w, cy = top + 12 + Math.floor(j / l.c) * l.h;
+        const isNew = o.add && o.add.k === k && i >= cnt[k] - o.add.m, gone = o.gone && o.gone.k === k && i >= cnt[k] - o.gone.m;
+        const bc = ADE_B10[Math.min(k, 2)], fill = gone ? '#fff' : blk ? bc.f : PCOL[k], st = gone ? MUTE : isNew ? GOLD : blk ? bc.e : INK, sw = isNew ? (o.sep && blk ? 2.6 : 4) : 1.6, dash = gone ? 'stroke-dasharray="4 3"' : '';
+        if (blk) {
+          if (k === 0) s += `<rect x="${cx + 2}" y="${cy + 2}" width="${l.w - 4}" height="${l.h - 4}" fill="${fill}" stroke="${st}" stroke-width="${sw}" ${dash}/>`;
+          else if (k === 1) { const ins = o.sep && isNew ? 4 : 2; s += `<rect x="${cx + ins}" y="${cy + 2}" width="${l.w - 2 * ins}" height="${l.h - 4}" fill="${fill}" stroke="${st}" stroke-width="${sw}" ${dash}/>`;
+            for (let c = 1; c < 10; c++) s += `<line x1="${cx + ins}" x2="${cx + l.w - ins}" y1="${cy + 2 + c * (l.h - 4) / 10}" y2="${cy + 2 + c * (l.h - 4) / 10}" stroke="${gone ? MUTE : bc.e}" stroke-width="1.2"/>`; }
+          else { s += `<rect x="${cx + 2}" y="${cy + 2}" width="${l.w - 4}" height="${l.h - 4}" fill="${fill}" stroke="${st}" stroke-width="${sw}" ${dash}/>`;
+            for (let c = 1; c < 10; c++) s += `<path d="M${cx + 2 + c * 4} ${cy + 2}V${cy + l.h - 2}M${cx + 2} ${cy + 2 + c * 4}H${cx + l.w - 2}" stroke="${gone ? MUTE : bc.e}" stroke-width="0.5"/>`; }
+        } else {
+          const r = l.w / 2 - 3, lab = fmt(10 ** k), fs = lab.length <= 2 ? 15 : lab.length <= 3 ? 12 : lab.length <= 5 ? (n >= 5 ? 12 : 9) : 10;
+          s += `<circle cx="${cx + l.w / 2}" cy="${cy + l.h / 2}" r="${r}" fill="${fill}" stroke="${st}" stroke-width="${sw}" ${dash}/>` + (gone ? '' : txt(cx + l.w / 2, cy + l.h / 2 + 1, lab, { size: fs, fill: '#fff' }));
+        }
+        if (gone) s += `<path d="M${cx + 4} ${cy + 4}L${cx + l.w - 4} ${cy + l.h - 4}M${cx + l.w - 4} ${cy + 4}L${cx + 4} ${cy + l.h - 4}" stroke="${GOLD}" stroke-width="4" stroke-linecap="round"/>`;
+      }
+      if (o.add && o.add.k === k) s += txt(x0 + w / 2, top + inner - 14, `${o.add.m} more`, { size: 18, fill: '#6E4300' });
+      if (o.gone && o.gone.k === k) s += txt(x0 + w / 2, top + inner - 14, `take ${o.gone.m}`, { size: 18, fill: '#6E4300' });
+      if (o.gave && o.gave.includes(k)) s += txt(x0 + w / 2, top + inner - 14, '1 exchanged', { size: 15, fill: '#6E4300' });
+      if (o.ring === k && cnt[k] >= 10) { const bx = gx - 6, by = top + 6, rw = bw(k) + 12, rh = bh(k) + 12;
+        s += `<rect x="${bx}" y="${by}" width="${rw}" height="${rh}" rx="10" fill="none" stroke="${GOLD}" stroke-width="3.5" stroke-dasharray="8 5"/>`;
+        if (k + 1 < n) { const tx = xs[k + 1] + CW(k + 1) / 2; s += `<path d="M${bx + 10} ${by + rh}Q${(bx + tx) / 2} ${H - 4} ${tx} ${top + inner - 30}" fill="none" stroke="${GOLD}" stroke-width="4" marker-end="url(#cpaAh)"/>` + txt((bx + tx) / 2, H - 14, '10 → 1', { size: 17, fill: '#6E4300' }); } }
+    }
+    return svg(W, H, s);
+  }
   // the place value chart with blocks or counters in groups: cols[k] = [{m, gold, ring, lab}]; each group stands apart (stacks of 10),
   // gold: a gold outline; ring: a dashed gold ring round the group; lab: a line under the column
   function adeGroups(cols, o) {
@@ -13640,11 +13686,11 @@
       gs(k).forEach(g => {
         for (let i = 0; i < g.m; i++) {
           const b = Math.floor(i / 10), j = i % 10, cx = gx + b * (l.c * l.w + gap) + (j % l.c) * l.w, cy = top + 14 + Math.floor(j / l.c) * l.h;
-          const fill = blk ? '#7FB2E5' : PCOL[k], sc = g.gold ? GOLD : INK, sw = g.gold ? 3.4 : 1.6;
+          const bc = ADE_B10[Math.min(k, 2)], fill = blk ? bc.f : PCOL[k], sc = g.gold ? GOLD : blk ? bc.e : INK, sw = g.gold ? 3.4 : 1.6;
           if (blk) {
             s += `<rect x="${cx + 2}" y="${cy + 2}" width="${l.w - 4}" height="${l.h - 4}" fill="${fill}" stroke="${sc}" stroke-width="${sw}"/>`;
-            if (k === 1) for (let c = 1; c < 10; c++) s += `<line x1="${cx + 2}" x2="${cx + l.w - 2}" y1="${cy + 2 + c * (l.h - 4) / 10}" y2="${cy + 2 + c * (l.h - 4) / 10}" stroke="#0D3C78" stroke-width="0.8"/>`;
-            if (k === 2) for (let c = 1; c < 10; c++) s += `<path d="M${cx + 2 + c * 4} ${cy + 2}V${cy + l.h - 2}M${cx + 2} ${cy + 2 + c * 4}H${cx + l.w - 2}" stroke="#0D3C78" stroke-width="0.6"/>`;
+            if (k === 1) for (let c = 1; c < 10; c++) s += `<line x1="${cx + 2}" x2="${cx + l.w - 2}" y1="${cy + 2 + c * (l.h - 4) / 10}" y2="${cy + 2 + c * (l.h - 4) / 10}" stroke="${bc.e}" stroke-width="1.2"/>`;
+            if (k === 2) for (let c = 1; c < 10; c++) s += `<path d="M${cx + 2 + c * 4} ${cy + 2}V${cy + l.h - 2}M${cx + 2} ${cy + 2 + c * 4}H${cx + l.w - 2}" stroke="${bc.e}" stroke-width="0.5"/>`;
           } else { const lb = fmt(10 ** k), fs = lb.length <= 2 ? 15 : lb.length <= 3 ? 12 : 9;
             s += `<circle cx="${cx + l.w / 2}" cy="${cy + l.h / 2}" r="${l.w / 2 - 3}" fill="${fill}" stroke="${sc}" stroke-width="${sw}"/>` + txt(cx + l.w / 2, cy + l.h / 2 + 1, lb, { size: fs, fill: '#fff' }); }
         }
@@ -13659,7 +13705,7 @@
   function adeCubes(n, f, o) {
     o = o || {}; const c = 44, g = f ? 40 : 0, W = n * c + g + 60, H = o.labs ? 128 : 92; let s = '';
     for (let i = 0; i < n; i++) { const x = 30 + i * c + (f && i >= f ? g : 0);
-      s += `<rect x="${x + 3}" y="24" width="${c - 6}" height="${c - 6}" rx="4" fill="#4F8AD6" stroke="${INK}" stroke-width="1.8"/>`; }
+      s += `<rect x="${x + 3}" y="24" width="${c - 6}" height="${c - 6}" rx="4" fill="${ADE_B10[0].f}" stroke="${ADE_B10[0].e}" stroke-width="1.8"/>`; }
     if (f) s += `<rect x="20" y="14" width="${f * c + 20}" height="${c + 14}" rx="10" fill="none" stroke="${GOLD}" stroke-width="3.5" stroke-dasharray="8 5"/>`;
     if (o.labs) { s += txt(30 + f * c / 2, 104, o.labs[0], { size: 19, fill: '#6E4300' }); s += txt(30 + f * c + g + (n - f) * c / 2, 104, o.labs[1], { size: 19, fill: '#6E4300' }); }
     return svg(Math.max(W, 220), H, s);
@@ -13741,9 +13787,9 @@
     const grp = extra => adeGroups(Array.from({ length: nT }, (_, j) => extra(j)), { blocks });
     if (many) {
       make.push({ text: `Make ${cmdList(e.v.map(fmt))} with ${tool}.`, pic: () => grp(k => e.v.map(v => ({ m: dgt(v, nT)[k] }))) });
-      make.push({ text: `Put all the ${PC[1]} together and all the ${PC[0]} together.`, pic: () => pvPic(raw.slice(), { blocks }) });
+      make.push({ text: `Put all the ${PC[1]} together and all the ${PC[0]} together.`, pic: () => adePvPic(raw.slice(), { blocks }) });
     } else if (!lineW) {
-      make.push({ text: `Make ${A} with ${tool}: ${partsOf(a)}.`, pic: () => pvPic(dgt(a, nT), { blocks }) });
+      make.push({ text: `Make ${A} with ${tool}: ${partsOf(a)}.`, pic: () => adePvPic(dgt(a, nT), { blocks }) });
       make.push({ text: `Add ${B}: put ${partsOf(b)} in with them.`, pic: () => grp(k => { const m = dgt(b, nT)[k]; return [{ m: dgt(a, nT)[k] }, { m, gold: true, ring: m > 0, lab: m ? `${m} more` : '' }]; }) });   // the new blocks: their own ringed group
     }
     const cnt = raw.slice(), nw = raw.map(() => 0);
@@ -13753,7 +13799,7 @@
           const c = cnt.slice();
           if (many && k === 0 && pr && !nw[1]) { const r = c[0] - 10;
             make.push({ text: `Find a 10 in the ${PC[0]}: ${unit(0, pr[0])} and ${unit(0, pr[1])}. Exchange them for 1 ${P1[1]}.`, pic: () => grp(j => j === 0 ? [{ m: 10, ring: true, gold: true, lab: `${pr[0]} + ${pr[1]}` }, { m: r }] : [{ m: c[j] }]) }); }
-          else make.push({ text: `There are 10 or more ${PC[k]}. Ring 10 ${PC[k]}. Exchange them for 1 ${P1[k + 1]}.`, pic: () => pvPic(c, { blocks, ring: k }) });
+          else make.push({ text: `There are 10 or more ${PC[k]}. Ring 10 ${PC[k]}. Exchange them for 1 ${P1[k + 1]}.`, pic: () => adePvPic(c, { blocks, ring: k }) });
           cnt[k] -= 10; cnt[k + 1] += 1; nw[k + 1] += 1;
         }
       }
@@ -13781,7 +13827,7 @@
         { text: `So jump on the ones: +${on}. Write where you land.`, pic: () => adeHops(a, [{ d: tn, lab: `+${tn}` }, { d: on, lab: `+${on}` }]) }];
       // Make it: the card's tens then ones, no exchange
       const dA = dgt(a, nT), t1 = dA.slice(); t1[1] += tn / 10;
-      make.push({ text: `Make ${A} with ${tool}: ${partsOf(a)}.`, pic: () => pvPic(dgt(a, nT), { blocks }) });
+      make.push({ text: `Make ${A} with ${tool}: ${partsOf(a)}.`, pic: () => adePvPic(dgt(a, nT), { blocks }) });
       make.push({ text: `Add ${B}: put in the ${unit(1, tn / 10)} first, one at a time. Count on in tens.`, pic: () => grp(k => k === 1 ? [{ m: dA[1] }, { m: tn / 10, gold: true, ring: true, lab: `${tn / 10} more` }] : [{ m: dA[k] }]) });
       make.push({ text: `Now put in the ${unit(0, on)}. Count on in ones.`, pic: () => grp(k => k === 0 ? [{ m: dA[0] }, { m: on, gold: true, ring: true, lab: `${on} more` }] : [{ m: t1[k] }]) });
     } else if (many) {

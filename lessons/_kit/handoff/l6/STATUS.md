@@ -1665,3 +1665,15 @@ Fixed the faults of the Fable design check (/tmp/review-add-2-digit-exchange/REP
 - Fixed template faults 1-13: "Add and subtract" Warm-up tag (2-digit sums only), 2-digit sums in 4-digit lessons, the "Draw the jumps" card (22 new claims); number line Make it follows the card (split cubes; rods then cubes, no exchange); a box under every landing; quick items whose card's See it is a number line with a round number, near ten or hundred, or ones making 10 show those jumps (10 items, back jumps drawn under the line); exchange split into its own step; "So the hundreds stay the same"; the added number is its own ringed group; the exchange shown finished in the last Make it step; 3 or 4 numbers: apart, together, find a 10, count; quick column text names the numbers; the pair's second sum is a caption line.
 - Not done: unit ticks on the 1-digit number line and "Tens: Ones:" boxes (recommendations only).
 - Checks: node --check; all 19,798 dumped one grade at a time with --pics to /tmp/add-2-digit-exchange-fix/ and diffed against /tmp/m3: 135 changed, all add-2-digit-exchange (113 steps changed, 22 untyped -> add-2-digit-exchange), no other problem changed. Every distinct step pattern read; script check clean (no em dash, swap words, he/she, So only last, no total in any step, every picture draws). 17 before/after mockups in /mnt/project-files/l6-11-20/mockups/add-2-digit-exchange/.
+
+## base 10 colors (other account, 19 Dec)
+
+Ana: "Make sure to use our base 10 colors." Every base ten piece drawn by types 11-17 now uses the tk.css colors: ones red #e8352e (edge #6e1210), tens yellow #ffd21f (edge #7a5c00), hundreds and thousands blue #3d8be0 (edge #123e6e), unit lines in the edge color. Gold rings and highlights for new or exchanged pieces are unchanged. Place value counters (circles) are unchanged.
+- compare-small: csmRods (ten rods and loose cubes; before, each build used its set color). CSM_B10.
+- equal-groups: egRods (ten rods were red). EG_TEN, EG_TEN_E.
+- add-sub-2-digit-no-exchange: the blocks chart (blocks were all light blue; an added block now keeps its color, ringed in gold). AS2_B10.
+- measure-calculation: mqPVPic blocks. MQ_B10.
+- add-2-digit-exchange: adeGroups and adeCubes recolored; adePvPic is a copy of the shared pvPic in the base 10 colors (pvPic itself is untouched). ADE_B10.
+- equivalent-fractions, column-subtract: no base ten pieces (fraction strips; column-subtract draws counters only), no change.
+- Check: all 19,798 problems dumped with --pics and diffed against /tmp/m4: no type, step text or picture text changed; pictures changed only in those 5 types: 87 problems (324 pictures): add-sub-2-digit-no-exchange 47, add-2-digit-exchange 26, measure-calculation 6, compare-small 4, equal-groups 4.
+- Before/after mockups: /mnt/project-files/l6-11-20/mockups/base10-colors/ (12 problems).
