@@ -82,19 +82,17 @@
   "answer": "8 is 5 and 3. 45 − 5 = 40. 40 − 3 = 37, so 45 − 8 = 37."
  },
  "ido-1": {
-  "goal": "We find: 23 − 7 = ?",
+  "goal": "We find: 23 − 7.",
   "steps": [
-   "23 is 2 tens and 3 ones.",
-   "3 ones: not enough to take 7.",
-   "Exchange 1 ten for 10 ones: 1 ten and 13 ones.",
-   "13 − 7 = 6. 1 ten and 6 ones is 16.",
+   "Write 23 over 7, ones under ones. Ones: 3 is less than 7.",
+   "Exchange 1 ten for 10 ones. Ones: 13 − 7 = 6.",
+   "Tens: 2 is now 1. Nothing to take away.",
    "So 23 − 7 = 16."
   ],
-  "why": "The number is still 23 after the exchange. Check on the number line: 23 − 3 = 20, 20 − 4 = 16.",
+  "why": "Exchanging 1 ten for 10 ones keeps the number the same, so we can take away.",
   "say": [
-   "Not enough ones.",
-   "Exchange 1 ten for 10 ones.",
-   "13 − 7 = 6.",
+   "Not enough ones: exchange.",
+   "Ones: 13 − 7 = 6.",
    "23 − 7 = 16."
   ],
   "answer": "Exchange 1 ten for 10 ones: 13 − 7 = 6, so 23 − 7 = 16."

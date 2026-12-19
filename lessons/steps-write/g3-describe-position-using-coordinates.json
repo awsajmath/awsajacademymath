@@ -204,16 +204,16 @@
  "warm-1": {
   "goal": "We find: 62 − 28.",
   "steps": [
-   "Write 62 over 28, ones under ones.",
-   "Ones: 2 is less than 8. Exchange 1 ten: 12 − 8 = 4.",
+   "Write 62 over 28, ones under ones. Ones: 2 is less than 8.",
+   "Exchange 1 ten for 10 ones. Ones: 12 − 8 = 4.",
    "Tens: 6 is now 5. 5 − 2 = 3.",
    "So 62 − 28 = 34."
   ],
-  "why": "There were not enough ones, so we exchanged 1 ten for 10 ones. The number stays the same.",
+  "why": "Exchanging 1 ten for 10 ones keeps the number the same, so we can take away.",
   "say": [
-   "Not enough ones.",
-   "Exchange 1 ten for 10 ones.",
-   "12 − 8 = 4.",
+   "Not enough ones: exchange.",
+   "Ones: 12 − 8 = 4.",
+   "Tens: 5 − 2 = 3.",
    "62 − 28 = 34."
   ],
   "answer": "62 − 28 = 34."

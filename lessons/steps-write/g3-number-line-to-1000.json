@@ -373,16 +373,16 @@
  "warm-1": {
   "goal": "We find: 84 − 37.",
   "steps": [
-   "Write 84 over 37, ones under ones.",
-   "Ones: 4 is less than 7. Exchange 1 ten: 14 − 7 = 7.",
+   "Write 84 over 37, ones under ones. Ones: 4 is less than 7.",
+   "Exchange 1 ten for 10 ones. Ones: 14 − 7 = 7.",
    "Tens: 8 is now 7. 7 − 3 = 4.",
    "So 84 − 37 = 47."
   ],
-  "why": "There were not enough ones, so we exchanged 1 ten for 10 ones. The number stays the same.",
+  "why": "Exchanging 1 ten for 10 ones keeps the number the same, so we can take away.",
   "say": [
-   "Not enough ones.",
-   "Exchange 1 ten for 10 ones.",
-   "14 − 7 = 7.",
+   "Not enough ones: exchange.",
+   "Ones: 14 − 7 = 7.",
+   "Tens: 7 − 3 = 4.",
    "84 − 37 = 47."
   ],
   "answer": "84 − 37 = 47."

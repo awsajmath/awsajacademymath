@@ -50,18 +50,18 @@
   "answer": "Half of 16 is 8."
  },
  "warm-3": {
-  "goal": "We find: 72 − 28 = ?",
+  "goal": "We find: 72 − 28.",
   "steps": [
-   "Take away 20: 72 − 20 = 52.",
-   "Take away 2 to get to 50: 52 − 2 = 50.",
-   "Take away 6 more: 50 − 6 = 44.",
+   "Write 72 over 28, ones under ones. Ones: 2 is less than 8.",
+   "Exchange 1 ten for 10 ones. Ones: 12 − 8 = 4.",
+   "Tens: 7 is now 6. 6 − 2 = 4.",
    "So 72 − 28 = 44."
   ],
-  "why": "We took 20, 2 and 6. That is 28. Check: 44 + 28 = 72.",
+  "why": "Exchanging 1 ten for 10 ones keeps the number the same, so we can take away.",
   "say": [
-   "72 − 20 = 52.",
-   "52 − 2 = 50.",
-   "50 − 6 = 44.",
+   "Not enough ones: exchange.",
+   "Ones: 12 − 8 = 4.",
+   "Tens: 6 − 2 = 4.",
    "72 − 28 = 44."
   ],
   "answer": "72 − 28 = 44."

@@ -47,18 +47,19 @@
   "answer": "There are 50 dirhams."
  },
  "warm-3": {
-  "goal": "We find: 92 − 45 = ?",
+  "goal": "We find: 92 − 45.",
   "steps": [
-   "Take away 40: 92 − 40 = 52.",
-   "Take away 5 in 2 jumps: 52 − 2 = 50.",
-   "50 − 3 = 47.",
+   "Write 92 over 45, ones under ones. Ones: 2 is less than 5.",
+   "Exchange 1 ten for 10 ones. Ones: 12 − 5 = 7.",
+   "Tens: 9 is now 8. 8 − 4 = 4.",
    "So 92 − 45 = 47."
   ],
-  "why": "Check: 47 + 45 = 92.",
+  "why": "Exchanging 1 ten for 10 ones keeps the number the same, so we can take away.",
   "say": [
-   "92 − 40 = 52.",
-   "52 − 2 = 50.",
-   "50 − 3 = 47."
+   "Not enough ones: exchange.",
+   "Ones: 12 − 5 = 7.",
+   "Tens: 8 − 4 = 4.",
+   "92 − 45 = 47."
   ],
   "answer": "92 − 45 = 47."
  },

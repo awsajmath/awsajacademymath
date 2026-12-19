@@ -291,16 +291,16 @@
  "warm-2": {
   "goal": "We find: 81 − 47.",
   "steps": [
-   "Write 81 over 47, ones under ones.",
-   "Ones: 1 is less than 7. Exchange 1 ten: 11 − 7 = 4.",
+   "Write 81 over 47, ones under ones. Ones: 1 is less than 7.",
+   "Exchange 1 ten for 10 ones. Ones: 11 − 7 = 4.",
    "Tens: 8 is now 7. 7 − 4 = 3.",
    "So 81 − 47 = 34."
   ],
-  "why": "There were not enough ones, so we exchanged 1 ten for 10 ones. The number stays the same.",
+  "why": "Exchanging 1 ten for 10 ones keeps the number the same, so we can take away.",
   "say": [
-   "Not enough ones.",
-   "Exchange 1 ten for 10 ones.",
-   "11 − 7 = 4.",
+   "Not enough ones: exchange.",
+   "Ones: 11 − 7 = 4.",
+   "Tens: 7 − 4 = 3.",
    "81 − 47 = 34."
   ],
   "answer": "81 − 47 = 34."

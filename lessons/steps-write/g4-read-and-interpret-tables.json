@@ -66,16 +66,16 @@
  "pre-1": {
   "goal": "We find: 32 − 14.",
   "steps": [
-   "Write 32 over 14, ones under ones.",
-   "Ones: 2 is less than 4. Exchange 1 ten: 12 − 4 = 8.",
+   "Write 32 over 14, ones under ones. Ones: 2 is less than 4.",
+   "Exchange 1 ten for 10 ones. Ones: 12 − 4 = 8.",
    "Tens: 3 is now 2. 2 − 1 = 1.",
    "So 32 − 14 = 18."
   ],
-  "why": "There were not enough ones, so we exchanged 1 ten for 10 ones. The number stays the same.",
+  "why": "Exchanging 1 ten for 10 ones keeps the number the same, so we can take away.",
   "say": [
-   "Not enough ones.",
-   "Exchange 1 ten for 10 ones.",
-   "12 − 4 = 8.",
+   "Not enough ones: exchange.",
+   "Ones: 12 − 4 = 8.",
+   "Tens: 2 − 1 = 1.",
    "32 − 14 = 18."
   ],
   "answer": "32 − 14 = 18."

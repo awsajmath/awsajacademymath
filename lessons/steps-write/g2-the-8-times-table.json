@@ -45,20 +45,19 @@
   "answer": "3 × 5 = 15."
  },
  "warm-3": {
-  "goal": "We find: 83 − 46 = ?",
+  "goal": "We find: 83 − 46.",
   "steps": [
-   "46 is 40, 3 and 3.",
-   "Take away 40: 83 − 40 = 43.",
-   "Take away 3: 43 − 3 = 40.",
-   "Take away 3 more: 40 − 3 = 37.",
+   "Write 83 over 46, ones under ones. Ones: 3 is less than 6.",
+   "Exchange 1 ten for 10 ones. Ones: 13 − 6 = 7.",
+   "Tens: 8 is now 7. 7 − 4 = 3.",
    "So 83 − 46 = 37."
   ],
-  "why": "Check: 37 + 46 = 83.",
+  "why": "Exchanging 1 ten for 10 ones keeps the number the same, so we can take away.",
   "say": [
-   "46 is 40, 3 and 3.",
-   "83 − 40 = 43.",
-   "43 − 3 = 40.",
-   "40 − 3 = 37."
+   "Not enough ones: exchange.",
+   "Ones: 13 − 6 = 7.",
+   "Tens: 7 − 4 = 3.",
+   "83 − 46 = 37."
   ],
   "answer": "83 − 46 = 37."
  },
