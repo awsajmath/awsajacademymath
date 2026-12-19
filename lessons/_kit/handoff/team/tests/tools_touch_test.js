@@ -20,7 +20,8 @@
 //     Clear wipes the drawing and the class's marks (the tool's own clear, or back to the start when that is the same).
 //  9. Bundles Show me plans; 10. Cube towers Show me plans and Try it; 11. Counting stick Show me plans and Try it; 12. Bar builder
 //     Show me plans and Try it; 13. Compare Show me plans and Try it (tools audit 18 Dec); 14. Mixed numbers Show me plans
-//     and Try it, the shared shape kit (every shape cuts into exactly equal parts) and the Mixed | Improper | Both view.
+//     and Try it, the shared shape kit (every shape cuts into exactly equal parts) and the Mixed | Improper | Both view; 15. Time
+//     line Show me plans (how long, end time, count back, a clock; 12:00, midnight, 24-hour), Try it, the jumps animated.
 'use strict';
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
@@ -34,7 +35,7 @@ const TOOLS = ['fractionbar', 'numberline', 'pvchart', 'barmodel', 'tenframe', '
   'array', 'column', 'partwhole', 'equalgroups', 'multchart',
   'numbertrack', 'areatiles', 'cube', 'shapes2d', 'bundles', 'counters',
   'fractionstrips', 'dotcards', 'hundred', 'decimalgrid', 'countingstick', 'arrowcards',
-  'geoboard', 'clock', 'paperfold', 'coins', 'barbuilder', 'convert',
+  'geoboard', 'clock', 'timeline', 'paperfold', 'coins', 'barbuilder', 'convert',
   'doublenumberline', 'objects', 'mixedfrac', 'compare', 'fractionlines', 'gridmap',
   'areamodel', 'sharemat', 'matchline', 'ruler', 'countmat', 'numcards', 'rekenrek', 'zoomline', 'angle', 'fingers', 'storymat', 'patternblocks', 'shapes3d', 'datatable', 'partmat', 'unitmeasure', 'partition',
   'jug', 'barchart', 'scale', 'sorter', 'ruletable', 'turns', 'tally', 'patternmaker', 'factorpairs', 'position', 'volume', 'dice',
@@ -52,6 +53,7 @@ const PROB = {
   hundred: { k: 'hundred', window: [1, 40], hide: [20], answer: 20 }, decimalgrid: { k: 'decimalgrid', grid: 100, shaded: 75, show: 'hidden', answer: 0.75 },
   countingstick: { k: 'countingstick', step: 11, ask: [2, 4], answer: 44 }, arrowcards: { k: 'arrowcards', n: '?', answer: 67, split: true },
   geoboard: { k: 'geoboard', size: 5, shapes: [[[0, 0], [4, 0], [2, 3]]], show: ['sides'], answer: 3 }, clock: { k: 'clock', time: '8:45', to: '?', answer: '10:10' },
+  timeline: { k: 'timeline', start: '3:25', end: '4:10', ticks: 5, answer: '45 minutes' },
   paperfold: { k: 'paperfold', shape: 'strip', parts: 4, shade: 3, answer: '3/4' }, coins: { k: 'coins', coins: [50, 25, 10], answer: 85 },
   barbuilder: { k: 'barbuilder', story: 'Ali has 386 marbles. Sam has 125 fewer marbles than Ali. How many marbles does Sam have?', target: { mode: 'compare', bars: [{ label: 'Ali', value: 386 }, { label: 'Sam', value: '?' }], diff: 125 }, answer: 261 },
   convert: { k: 'convert', pair: 'wk-d', rows: [1, 2, 3], answer: 14 },
@@ -970,6 +972,137 @@ async function mixedFracDemo(b) {
   await ctx.close();
 }
 
+
+// ---------------------------------------------------------------- 15: Time line Show me plans and Try it (tools audit 18 Dec,
+// mockup timeline_mock round 2, #A-#F): how long (to the next o'clock, then on, then the total; whole hours as blue jumps,
+// "1 hour 15 minutes"), the end time (+ jumps; after 12 noon it is p.m.; 12:00 on the 12-hour clock; midnight), 24-hour
+// times (13:50, 08:10), the start time by counting back (the arrows point left), reading a clock (half past 9); no plan for
+// a true-or-false claim, answers that are not the trip, a "which is faster" question or two clock times to choose from.
+// Try it: 1 tap where the first jump lands (a wrong tap: a toast, no change), 2 tap the end, 3 pick the total. The jumps
+// animate (the arc draws, a ball rides it); with reduced motion nothing moves.
+async function timelineDemo(b) {
+  if (!KEYS.includes('timeline')) return;
+  console.log('15. Time line Show me plans (how long, end time, count back, a clock), Try it, the jumps animated');
+  const { ctx, p } = await open(b); await tool(p, 'timeline');
+  // [text, answers, set-up, want: { kind, look, n steps, last words, eq: the answer in the strip, hops: [[from, to, colour]], pins } or null]
+  const CASES = [
+    ['How long is it from 3:25 to 4:10?', [], { start: '3:25', end: '4:10' }, { kind: 'long', look: 'A', n: 3, last: '35 + 10 = 45 minutes.', eq: '45 min', hops: [[205, 240, 'o'], [240, 250, 'g']], pins: ['3:25', '4:10'] }],
+    ['How long is the trip from 9:40 to 11:15?', [], { start: '9:40', end: '11:15' }, { kind: 'long', look: 'C', n: 4, last: 'Total: 1 hour 35 minutes.', eq: '1 h 35 min', hops: [[580, 600, 'o'], [600, 660, 'b'], [660, 675, 'g']], pins: ['9:40', '11:15'] }],
+    ['The train leaves at 13:50 and arrives at 15:05. How long is the journey?', [1, 15], { start: '13:50', end: '15:05' }, { kind: 'long', look: 'C', n: 4, last: 'Then 5 minutes to 15:05. Total: 1 hour 15 minutes.', eq: '1 h 15 min', hops: [[830, 840, 'o'], [840, 900, 'b'], [900, 905, 'g']], pins: ['13:50', '15:05'] }],
+    ['A film starts at 3:45. It lasts 40 minutes. What time does it end?', [4, 25], { start: '3:45', end: '4:25' }, { kind: 'end', look: 'B', n: 3, last: '4:00 + 25 = 4:25.', eq: '4:25', hops: [[225, 240, 'o'], [240, 265, 'g']], pins: ['3:45', '4:25'] }],
+    ['Lunch starts at 11:50. It lasts 25 minutes. What time does it end?', [], { start: '11:50', end: '12:15' }, { kind: 'end', look: 'B', n: 3, last: '12:00 + 15 = 12:15. After 12 noon it is p.m.', eq: '12:15', hops: [[710, 720, 'o'], [720, 735, 'g']], pins: ['11:50', '12:15'] }],
+    ['The bus leaves at 08:10. It takes 35 minutes. What time does it arrive?', [], { start: '08:10', end: '08:45' }, { kind: 'end', look: 'B', n: 2, last: '08:10 + 35 = 08:45.', eq: '08:45', hops: [[490, 525, 'o']], pins: ['08:10', '08:45'] }],
+    ['The class starts at 11:30 a.m. It lasts 1 hour. What time does it end?', [], { start: '11:30 a.m.', end: '12:30 p.m.', ticks: 30, clock: true }, { kind: 'end', look: 'B', n: 2, last: 'After 12 noon it is p.m. So it is 12:30 p.m.', eq: '12:30 p.m.', hops: [[690, 750, 'b']], pins: ['11:30 a.m.', '12:30 p.m.'], first: 'Start at 11:30 a.m. Add 1 hour.' }],
+    ['The party starts at 11:30 p.m. It lasts 45 minutes. When does it end?', [], { start: '11:30 p.m.', end: '12:15 a.m.' }, { kind: 'end', look: 'B', n: 3, last: 'After 12 midnight it is a.m. So it is 12:15 a.m.', eq: '12:15 a.m.', hops: [[1410, 1440, 'o'], [1440, 1455, 'g']], pins: ['11:30 p.m.', '12:15 a.m.'] }],
+    ['The show ended at 4:10. It lasted 45 minutes. What time did it start?', [3, 25], { start: '3:25', end: '4:10' }, { kind: 'start', look: 'D', n: 3, last: 'Then 35 more back to 3:25.', eq: '3:25', hops: [[250, 240, 'g'], [240, 205, 'o']], pins: ['3:25', '4:10'] }],
+    ['What time is it? half past 9', [], { start: '9:00', end: '9:30', ticks: 30 }, { kind: 'read', look: 'E', n: 2, last: '30 minutes after 9 is half past 9.', eq: 'half past 9', hops: [], pins: [] }],
+    ['True or false: 3:25 to 4:10 is 85 minutes.', [], { start: '3:25', end: '4:10' }, null],
+    ['How long from 3:25 to 4:10?', [85], { start: '3:25', end: '4:10' }, null],
+    ['Which bus is faster, Bus A or Bus B?', [], { start: '07:50', end: '09:05' }, null],
+    ["Circle the time. 9 o'clock half past 9", [], { start: '9:00', end: '9:30' }, null],
+  ];
+  for (const [text, ans, cfg, want] of CASES) {
+    const r = await p.evaluate(([text, ans, cfg]) => {
+      const TK = window.AwsajTK, d = TK.defs.timeline, P = { text, ex: TK.probExpr(text), ans, gives: [] };
+      const S0 = d.init(Object.assign({ k: 'timeline', ticks: 5 }, cfg), {}); S0.col = {}; S0.ink = [];
+      const c = { start: JSON.stringify(S0), s: S0, mode: 'show' }, plan = d.demo(c, P); if (!plan) return { plan: null };
+      const S = JSON.parse(JSON.stringify(S0)), pics = [];
+      plan.steps.forEach(st => { st.run && st.run(S); pics.push(JSON.parse(JSON.stringify(S.dm || null))); });
+      const says = plan.steps.map(st => { const e = document.createElement('div'); e.innerHTML = st.say; return e.textContent.replace(/\s+/g, ' ').trim(); });
+      const L = pics[pics.length - 1], txt = h => { const e = document.createElement('div'); e.innerHTML = h; return e.textContent.replace(/\s+/g, ' ').trim(); };
+      const ansPin = (pics[0].pins || []).filter(q => q.show === 'y' && q.ans).length;
+      return { plan: true, kind: plan.kind, look: plan.look, n: says.length, says, last: says[says.length - 1], eq0: plan.eq(false), eq1: plan.eq(true), eqT: txt(plan.eq(true)),
+        hops: (L.hops || []).map(h => [h.x1, h.x2, h.c]), pins: (L.pins || []).map(q => q.lab), ansPin, hops0: (pics[0].hops || []).length,
+        dots: says.some(x => /\.\./.test(x)), anim: plan.steps.slice(1).every(st => typeof st.anim === 'function') };
+    }, [text, ans, cfg]);
+    const tag = `timeline "${text.slice(0, 44)}" (${cfg.start} to ${cfg.end})`;
+    if (!want) { ok(!r.plan, `${tag}: no Show me plan`); continue; }
+    ok(r.plan, `${tag}: Show me has a plan`); if (!r.plan) continue;
+    ok(r.kind === want.kind && r.look === want.look, `${tag}: ${want.kind}, look ${want.look} (${r.kind}, ${r.look})`);
+    ok(r.n === want.n, `${tag}: ${want.n} steps (${r.n}: ${r.says.join(' / ').slice(0, 260)})`);
+    ok(r.last.includes(want.last) && /Why\?/.test(r.last) && /Class echo/.test(r.last), `${tag}: the last step says "${want.last}" with Why and Class echo ("${r.last}")`);
+    if (want.first) ok(r.says[0] === want.first, `${tag}: the first step says "${want.first}" ("${r.says[0]}")`);
+    ok(!r.dots, `${tag}: no double full stops (${r.says.join(' / ').slice(0, 200)})`);
+    ok(!/eq-a">[^<]/.test(r.eq0) && r.eq1.includes(`>${want.eq}</span>`) && r.eqT.includes(want.eq), `${tag}: the strip's answer box is empty, then "${want.eq}" in blue (${r.eqT})`);
+    ok(JSON.stringify(r.hops) === JSON.stringify(want.hops), `${tag}: the last picture's jumps ${JSON.stringify(want.hops)} (${JSON.stringify(r.hops)})`);
+    ok(JSON.stringify(r.pins) === JSON.stringify(want.pins), `${tag}: the times on the line ${want.pins.join(', ')} (${r.pins.join(', ')})`);
+    ok(r.hops0 === 0 && r.ansPin === 0, `${tag}: the first step has no jumps and no answer yet`);
+    ok(r.anim, `${tag}: each step after the first animates from the step before`);
+  }
+  // Try it on the live tool: 3:25 to 4:10 (tap 4:00, tap 4:10, pick 45 min), the end time 3:45 + 40 min, a single jump (1 of 2)
+  const t = await p.evaluate(async ([C]) => {
+    const c = eval(C)('timeline'), d = c.def, sleep = ms => new Promise(r => setTimeout(r, ms)), out = {}, msgs = [];
+    const t0 = c.toast; c.toast = m => { msgs.push(m); t0(m); };
+    const set = (cfg, P) => { const S = d.init(Object.assign({ k: 'timeline', ticks: 5 }, cfg), c); S.col = {}; S.ink = []; Object.keys(c.s).forEach(k => delete c.s[k]); Object.assign(c.s, S); c.start = JSON.stringify(c.s); c.dplan = d.demo(c, P); c.stp = null; c.mode = 'try'; c.draw(); };
+    const card = () => [...c.v.box.querySelectorAll('svg > text, svg > g > text')].map(x => x.textContent).join(' ');
+    const tapEl = async el => { if (el) d.tap(c, el, el.getBoundingClientRect()); await sleep(60); return !!el; };
+    const pick = async v => { const bt = [...c.root.querySelectorAll('[data-ck="pick"] button[data-cv]')].find(x => x.dataset.cv === String(v)); if (bt) bt.click(); await sleep(80); return !!bt; };
+    const picks = () => [...c.root.querySelectorAll('[data-ck="pick"] button[data-cv]')].map(x => x.dataset.cv);
+    set({ start: '3:25', end: '4:10' }, { text: 'How long is it from 3:25 to 4:10?', ans: [], gives: [] }); await sleep(60);
+    out.s1 = [c.s.tr.st, /Step 1 of 3: tap where the first jump lands/.test(card()), c.v.box.querySelectorAll('[data-hit="m"]').length > 5, picks().length, !/eq-a">[^<]/.test(c.v.mrow.innerHTML), (d.tryTarget(c) || { dataset: {} }).dataset.m];
+    let n0 = msgs.length; await tapEl(c.v.box.querySelector('[data-hit="m"][data-m="230"]'));
+    out.w1 = [c.s.tr.st, msgs.length > n0 ? msgs[msgs.length - 1] : ''];
+    await tapEl(d.tryTarget(c)); out.s2 = [c.s.tr.st, /Step 2 of 3: tap the end time/.test(card()), d.summary(c).hops.length];
+    n0 = msgs.length; await tapEl(c.v.box.querySelector('[data-hit="m"][data-m="245"]')); out.w2 = [c.s.tr.st, msgs.length > n0];
+    await tapEl(d.tryTarget(c)); await sleep(60); out.s3 = [c.s.tr.st, /Step 3 of 3: pick the total/.test(card()), d.summary(c).hops.length, picks().join(',')];
+    n0 = msgs.length; await pick(85); out.pw = [c.s.tr.done, msgs.length > n0];
+    await pick(45); out.pr = [c.s.tr.done, /Yes!/.test(card()), /3:25 to 4:10 is 45 minutes\./.test(card()), c.v.mrow.innerHTML.includes('>45 min</span>'), d.shows(c).includes('45 minutes')];
+    set({ start: '3:45', end: '4:25' }, { text: 'A film starts at 3:45. It lasts 40 minutes. What time does it end?', ans: [], gives: [] }); await sleep(60);
+    out.e1 = [c.s.tr.st, (d.tryTarget(c) || { dataset: {} }).dataset.m, !/4:25/.test(card())];
+    await tapEl(d.tryTarget(c)); await tapEl(d.tryTarget(c)); await sleep(60);
+    out.e3 = [c.s.tr.st, /pick the end time/.test(card()), picks().includes('265')]; await pick(265); out.e3.push(c.s.tr.done, /The end time is 4:25\./.test(card()));
+    set({ start: '08:10', end: '08:45' }, { text: 'The bus leaves at 08:10. It takes 35 minutes. What time does it arrive?', ans: [], gives: [] }); await sleep(60);
+    out.one = [c.s.tr.st, /Step 1 of 2/.test(card()), (d.tryTarget(c) || { dataset: {} }).dataset.m];
+    // no plan: the free line (tap to jump), the jumps add up
+    set({ start: '3:25', end: '4:10' }, { text: 'True or false: 3:25 to 4:10 is 85 minutes.', ans: [], gives: [] }); await sleep(60);
+    await tapEl(c.v.box.querySelector('[data-hit="m"][data-m="240"]')); await tapEl(c.v.box.querySelector('[data-hit="m"][data-m="250"]'));
+    out.free = [!c.dplan, d.summary(c).free, d.summary(c).fj.join(','), /You got to the end!/.test(card())];
+    c.toast = t0; c.dplan = null; c.reset(); await sleep(60);
+    return out;
+  }, [C]);
+  ok(t.s1[0] === 1 && t.s1[1] && t.s1[2] && t.s1[3] === 0 && t.s1[4] && t.s1[5] === '240', `timeline Try it 3:25 to 4:10: step 1 card, the line tappable, no choices yet, the strip empty, the target 4:00 (${t.s1.join(', ')})`);
+  ok(t.w1[0] === 1 && /o'clock/.test(t.w1[1]), `timeline Try it: a tap that is not the next o'clock stays on step 1 with a gentle toast (${t.w1.join(' | ')})`);
+  ok(t.s2[0] === 2 && t.s2[1] && t.s2[2] === 1, `timeline Try it: a tap on 4:00 goes to step 2 and draws the first jump (${t.s2.join(', ')})`);
+  ok(t.w2[0] === 2 && t.w2[1], `timeline Try it: a tap that is not the end gets a toast (${t.w2.join(', ')})`);
+  ok(t.s3[0] === 3 && t.s3[1] && t.s3[2] === 2 && t.s3[3].split(',').includes('45'), `timeline Try it: a tap on 4:10 goes to step 3, both jumps, the choices (${t.s3.join(', ')})`);
+  ok(!t.pw[0] && t.pw[1], `timeline Try it: "85" (an hour as 100 minutes) gets a toast, not done (${t.pw.join(', ')})`);
+  ok(t.pr.every(Boolean), `timeline Try it: 45 min is right: "Yes!", the answer in the strip (${t.pr.join(', ')})`);
+  ok(t.e1[0] === 1 && t.e1[1] === '240' && t.e1[2] && t.e3.every(Boolean), `timeline Try it the end time: 4:25 hidden, tap 4:00, tap 4:25, pick 4:25 (${[t.e1, t.e3].join(' / ')})`);
+  ok(t.one[0] === 2 && t.one[1] && t.one[2] === '525', `timeline Try it one jump (08:10 + 35 min): Step 1 of 2, tap 08:45 (${t.one.join(', ')})`);
+  ok(t.free[0] && t.free[1] && t.free[2] === '240,250' && t.free[3], `timeline no plan: the free line, two taps jump to the end (${t.free.join(', ')})`);
+  ok(!p.errs.length, `timeline plans: no console errors (${p.errs.join(' | ').slice(0, 200)})`);
+  await ctx.close();
+  // the jumps animate in Show me (Web Animations, the arc draws, a ball rides it); with reduced motion nothing moves
+  for (const rm of [false, true]) {
+    const o = await open(b, { rm }); await tool(o.p, 'timeline');
+    const a = await o.p.evaluate(async ([C]) => {
+      const c = eval(C)('timeline'), d = c.def, sleep = ms => new Promise(r => setTimeout(r, ms));
+      const S = d.init({ k: 'timeline', start: '3:25', end: '4:10', ticks: 5 }, c); S.col = {}; S.ink = []; Object.keys(c.s).forEach(k => delete c.s[k]); Object.assign(c.s, S);
+      c.start = JSON.stringify(c.s); c.dplan = d.demo(c, { text: 'How long is it from 3:25 to 4:10?', ans: [], gives: [] }); c.stp = null; c.mode = 'try'; c.draw(); await sleep(60);
+      const sw = c.v.mrow.querySelector('[data-mode="show"]'); if (sw) sw.click(); await sleep(120);
+      const nx = () => c.v.dm.querySelector('[data-dm="next"]');
+      if (nx()) nx().click(); await sleep(250);
+      // the hop runs on animation frames (AwsajHop: .hop-ball rides the arc as it draws); the other parts fade in (Web Animations)
+      const arc = c.v.box.querySelector('.tl-arc');
+      const mid = { anims: document.getAnimations().length, hop: !!c.hop, ball: !!c.v.box.querySelector('.hop-ball'), drawing: !!(arc && arc.style.strokeDashoffset && +arc.style.strokeDashoffset > 0) };
+      await sleep(2600);
+      const fin = { anims: document.getAnimations().filter(x => x.playState === 'running').length, ball: !!c.v.box.querySelector('.hop-ball'), arcs: c.v.box.querySelectorAll('.tl-arc').length, lab: [...c.v.box.querySelectorAll('.tl-lab')].map(x => getComputedStyle(x).opacity).join(',') };
+      if (nx()) nx().click(); await sleep(120);
+      const all = { anims: document.getAnimations().length, hop: !!c.hop, arcs: c.v.box.querySelectorAll('.tl-arc').length, last: !!c.s.all };
+      return { sw: !!sw, mid, fin, all };
+    }, [C]);
+    const tag = `timeline Show me${rm ? ' (reduced motion)' : ''}`;
+    if (!rm) {
+      ok(a.sw && a.mid.hop && a.mid.ball && a.mid.drawing, `${tag}: the first jump plays (the arc drawing itself, the ball on it) (${JSON.stringify(a.mid)})`);
+      ok(a.fin.anims === 0 && !a.fin.ball && a.fin.arcs === 1 && a.fin.lab === '1', `${tag}: then it rests: one arc, its label shown (${JSON.stringify(a.fin)})`);
+    } else {
+      ok(a.sw && a.mid.anims === 0 && !a.mid.hop && !a.mid.ball && !a.mid.drawing && a.all.anims === 0 && !a.all.hop && a.all.arcs === 2 && a.all.last, `${tag}: nothing moves, each step shows at once (${JSON.stringify([a.mid, a.all])})`);
+    }
+    ok(!o.p.errs.length, `${tag}: no console errors (${o.p.errs.join(' | ').slice(0, 200)})`);
+    await o.ctx.close();
+  }
+}
+
 // ---------------------------------------------------------------- screenshots for Tim (1366 x 768, normal and A+ x2)
 async function shots(b) {
   if (!SHOTS) return;
@@ -993,7 +1126,7 @@ async function shots(b) {
 (async () => {
   const t0 = Date.now();
   const b = await chromium.launch();
-  try { await frame(b); await load(b); await steps(b); await clearBtn(b); await bundlesDemo(b); await cubeDemo(b); await stickDemo(b); await barBuilderDemo(b); await compareDemo(b); await mixedFracDemo(b); await shots(b); } finally { await b.close(); }
+  try { await frame(b); await load(b); await steps(b); await clearBtn(b); await bundlesDemo(b); await cubeDemo(b); await stickDemo(b); await barBuilderDemo(b); await compareDemo(b); await mixedFracDemo(b); await timelineDemo(b); await shots(b); } finally { await b.close(); }
   console.log(`\n${passes} passed, ${fails} failed (${Math.round((Date.now() - t0) / 1000)} s)`);
   if (fails) { console.log(failList.map(x => ' - ' + x).join('\n')); process.exit(1); }
 })();

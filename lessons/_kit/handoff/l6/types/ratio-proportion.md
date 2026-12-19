@@ -1,0 +1,520 @@
+# ratio-proportion: problem list for L5 (Write it pass)
+
+79 problems in 12 lessons (by grade: G5 79). Template: lessons/player/cpa_types.js, ratio-proportion. Each line: lesson, problem id, mode, problem text, then the Make it (M) and See it (S) steps.
+
+
+## g5-introduction-to-the-ratio-symbol
+- **exit-0** (pill): For every 4 red, there are 5 yellow. Write red : yellow. Then write yellow : red. red to yellow: : yellow to red: :
+  - M: Put out 4 red counters and 5 yellow counters.
+  - S: Draw 1 group: 4 red and 5 yellow.
+  - S: So write the red number first for red : yellow. Then write the yellow number first for yellow : red.
+
+## g5-percentage-of-an-amount-multi-step
+- **warm-2** (quick): RatioFor every 2 red cubes there are 3 blue cubes. 10 red cubes: how many blue?
+  - S: Draw a ratio table: 2 red cubes and 3 blue cubes. Put 10 under the red cubes. 10 is 5 groups of 2: × 5. Do the same to the blue cubes.
+
+## g5-proportion-problems
+- **pre-0** (quick): 1 pack has 10 pens. How many pens in 3 packs?
+  - S: Draw a ratio table: 1 pack, 10 pens. Go to 3 packs: × 3. Do the same to the pens.
+- **ido-0** (full): 4 pens cost QR 2.68. Find the cost of 12 pens. QR
+  - M: Use counters for the pens. Make a group of 4. Put a card with QR 2.68 by it.
+  - M: Make more groups of 4, each with a card, until there are 12 counters.
+  - M: Count the cards: each card is QR 2.68.
+  - S: Draw a ratio table: pens and the cost. Write the first row: 4 pens, QR 2.68.
+  - S: Go from 4 pens to 12 pens: 4 × 3 = 12. Write × 3 on the arrow.
+  - S: So do the same to the cost: × 3. Write the cost.
+- **ido-1** (full): 3 bread rolls cost QR 0.75. Find the cost of 5 rolls. QR
+  - M: Put 3 counters in a row for the 3 bread rolls. Put a paper strip under them for QR 0.75.
+  - M: Fold the strip into 3 equal parts. Each part goes with 1 bread roll.
+  - M: Take 5 parts for 5 bread rolls.
+  - S: Draw a ratio table: bread rolls and the cost. Write the first row: 3 bread rolls, QR 0.75.
+  - S: Go from 3 bread rolls to 1 bread roll: 3 ÷ 3 = 1. Write ÷ 3 on the arrow.
+  - S: Then go from 1 bread roll to 5 bread rolls: 1 × 5 = 5. Write × 5 on the arrow.
+  - S: So do the same to the cost: ÷ 3, then × 5. Write the cost.
+- **wedo-0** (full): 2 books cost QR 18. Find the cost of 6 books. QR
+  - M: Use counters for the books. Make a group of 2. Put a card with QR 18 by it.
+  - M: Make more groups of 2, each with a card, until there are 6 counters.
+  - M: Count the cards: each card is QR 18.
+  - S: Draw a ratio table: books and the cost. Write the first row: 2 books, QR 18.
+  - S: Go from 2 books to 6 books: 2 × 3 = 6. Write × 3 on the arrow.
+  - S: So do the same to the cost: × 3. Write the cost.
+- **wedo-2** (line): 3 boxes hold 36 pencils. Find the pencils in 7 boxes. pencils
+  - M: Put 3 counters in a row for the 3 boxes. Put a paper strip under them for 36 pencils.
+  - M: Fold the strip into 3 equal parts. Each part goes with 1 box.
+  - M: Take 7 parts for 7 boxes.
+  - S: Draw a ratio table: boxes and pencils. Write the first row: 3 boxes, 36 pencils.
+  - S: Go from 3 boxes to 1 box: 3 ÷ 3 = 1. Write ÷ 3 on the arrow.
+  - S: Then go from 1 box to 7 boxes: 1 × 7 = 7. Write × 7 on the arrow.
+  - S: So do the same to the pencils: ÷ 3, then × 7. Write the pencils.
+- **youdo-0** (line): ★ 1 notebook costs QR 3. Find the cost of 5 notebooks. QR
+  - M: Use counters for the notebooks. Make 1 counter. Put a card with QR 3 by it.
+  - M: Make more counters, each with a card, until there are 5 counters.
+  - M: Count the cards: each card is QR 3.
+  - S: Draw a ratio table: notebooks and the cost. Write the first row: 1 notebook, QR 3.
+  - S: Go from 1 notebook to 5 notebooks: 1 × 5 = 5. Write × 5 on the arrow.
+  - S: So do the same to the cost: × 5. Write the cost.
+- **youdo-1** (line): ★ 2 bottles hold 3 liters. Find the liters in 10 bottles. liters
+  - M: Use counters for the bottles. Make a group of 2. Put a card with 3 liters by it.
+  - M: Make more groups of 2, each with a card, until there are 10 counters.
+  - M: Count the cards: each card is 3 liters.
+  - S: Draw a ratio table: bottles and liters. Write the first row: 2 bottles, 3 liters.
+  - S: Go from 2 bottles to 10 bottles: 2 × 5 = 10. Write × 5 on the arrow.
+  - S: So do the same to the liters: × 5. Write the liters.
+- **youdo-3** (line): ★★ 3 pizzas cost QR 45. Find the cost of 5 pizzas. QR
+  - M: Put 3 counters in a row for the 3 pizzas. Put a paper strip under them for QR 45.
+  - M: Fold the strip into 3 equal parts. Each part goes with 1 pizza.
+  - M: Take 5 parts for 5 pizzas.
+  - S: Draw a ratio table: pizzas and the cost. Write the first row: 3 pizzas, QR 45.
+  - S: Go from 3 pizzas to 1 pizza: 3 ÷ 3 = 1. Write ÷ 3 on the arrow.
+  - S: Then go from 1 pizza to 5 pizzas: 1 × 5 = 5. Write × 5 on the arrow.
+  - S: So do the same to the cost: ÷ 3, then × 5. Write the cost.
+- **exit-0** (pill): 3 juices cost QR 2.40. Find the cost of 5 juices. QR
+  - M: Put 3 counters in a row for the 3 juices. Put a paper strip under them for QR 2.40.
+  - M: Fold the strip into 3 equal parts. Each part goes with 1 juice.
+  - M: Take 5 parts for 5 juices.
+  - S: Draw a ratio table: juices and the cost. Write the first row: 3 juices, QR 2.40.
+  - S: Go from 3 juices to 1 juice: 3 ÷ 3 = 1. Write ÷ 3 on the arrow.
+  - S: Then go from 1 juice to 5 juices: 1 × 5 = 5. Write × 5 on the arrow.
+  - S: So do the same to the cost: ÷ 3, then × 5. Write the cost.
+- **exit-1** (pill): 5 pencils cost QR 3.50. Find the cost of 15 pencils. QR
+  - M: Use counters for the pencils. Make a group of 5. Put a card with QR 3.50 by it.
+  - M: Make more groups of 5, each with a card, until there are 15 counters.
+  - M: Count the cards: each card is QR 3.50.
+  - S: Draw a ratio table: pencils and the cost. Write the first row: 5 pencils, QR 3.50.
+  - S: Go from 5 pencils to 15 pencils: 5 × 3 = 15. Write × 3 on the arrow.
+  - S: So do the same to the cost: × 3. Write the cost.
+- **youdo-2** (line): ★ 4 tickets cost QR 20. Find the cost of 2 tickets. QR
+  - M: Put 4 counters in a row for the 4 tickets. Put a paper strip under them for QR 20.
+  - M: Fold the strip into 2 equal parts. Each part goes with 2 tickets.
+  - S: Draw a ratio table: tickets and the cost. Write the first row: 4 tickets, QR 20.
+  - S: Go from 4 tickets to 2 tickets: 4 ÷ 2 = 2. Write ÷ 2 on the arrow.
+  - S: So do the same to the cost: ÷ 2. Write the cost.
+- **youdo-5** (line): ★★ 6 eggs cost QR 4.80. Find the cost of 9 eggs. QR
+  - M: Put 6 counters in a row for the 6 eggs. Put a paper strip under them for QR 4.80.
+  - M: Fold the strip into 2 equal parts. Each part goes with 3 eggs.
+  - M: Take 3 parts for 9 eggs.
+  - S: Draw a ratio table: eggs and the cost. Write the first row: 6 eggs, QR 4.80.
+  - S: Go from 6 eggs to 3 eggs: 6 ÷ 2 = 3. Write ÷ 2 on the arrow.
+  - S: Then go from 3 eggs to 9 eggs: 3 × 3 = 9. Write × 3 on the arrow.
+  - S: So do the same to the cost: ÷ 2, then × 3. Write the cost.
+
+## g5-ratio-and-fractions
+- **pre-2** (quick): 2 : 3 has parts altogether.
+  - S: Draw a bar: 2 boxes, then 3 boxes. Count all the boxes.
+- **ido-0** (full): 3 red and 4 yellow. Write the ratio and the fractions. red to yellow: : There are parts altogether. The fraction that is red is /
+  - M: Make the ratio with counters in a row: 3 red counters and 4 yellow counters.
+  - M: Count all the counters. They are the whole.
+  - S: Draw a bar: 3 boxes for red and 4 boxes for yellow.
+  - S: Count all the boxes. That is the number of parts altogether: the denominator.
+  - S: So write red : yellow. Then write the parts altogether. The fraction that is red is the red boxes over all the boxes.
+- **ido-2** (full): 4/9 of the fruit are apples. The rest are pears. Write apples : pears. apples to pears: :
+  - M: Put out 9 counters: the whole. Make 4 of them red for the apples.
+  - M: The other counters are the pears. Make them blue.
+  - S: Draw a bar of 9 equal boxes: the whole. Shade 4 boxes for the apples.
+  - S: The rest of the boxes are pears.
+  - S: So count the shaded boxes and the white boxes. Write apples : pears.
+- **wedo-1** (line): A : B : C = 1 : 2 : 4. Write each fraction of the whole. A = / B = / C = /
+  - M: Make the ratio with counters: 1 red for A, 2 blue for B and 4 yellow for C, in a row.
+  - M: Count all the counters. They are the whole.
+  - S: Draw a bar: 1 for A, 2 for B and 4 for C.
+  - S: Count all the boxes. That is the denominator of each fraction.
+  - S: So write each part over all the boxes: A, then B, then C.
+- **youdo-3** (line): ★★ boys : girls = 4 : 5. Find the fraction that is girls. The fraction that is girls is /
+  - M: Make the ratio with counters in a row: 4 red counters for the boys and 5 blue counters for the girls.
+  - M: Count all the counters. They are the whole.
+  - S: Draw a bar: 4 boxes for boys and 5 boxes for girls. All the boxes are the same size.
+  - S: Count all the boxes. That is the whole: the denominator.
+  - S: So write the fraction: the girls boxes over all the boxes.
+- **exit-0** (pill): blue : green = 2 : 3. Find the number of parts and the fraction that is blue. There are parts altogether. The fraction that is blue is /
+  - M: Make the ratio with counters in a row: 2 blue counters and 3 green counters.
+  - M: Count all the counters. They are the whole.
+  - S: Draw a bar: 2 boxes for blue and 3 boxes for green. All the boxes are the same size.
+  - S: Count all the boxes. That is the whole: the denominator.
+  - S: So write the parts altogether. The fraction that is blue is the blue boxes over all the boxes.
+- **youdo-2** (line): ★ green : purple = 2 : 5. Find how many parts there are altogether. There are parts altogether.
+  - M: Make the ratio with counters in a row: 2 green counters and 5 purple counters.
+  - M: Count all the counters. They are the whole.
+  - S: Draw a bar: 2 boxes for green and 5 boxes for purple. All the boxes are the same size.
+  - S: So count all the boxes: 2 + 5. Write the number of parts altogether.
+- **youdo-4** (line): ★★ 2/7 of the cars are red. The rest are white. Write red : white. red to white: :
+  - M: Put out 7 counters: the whole. Make 2 of them red for the red cars.
+  - M: The other counters are the white cars. Make them blue.
+  - S: Draw a bar of 7 equal boxes: the whole. Shade 2 boxes for the red.
+  - S: The rest of the boxes are white.
+  - S: So count the shaded boxes and the white boxes. Write red : white.
+
+## g5-ratio-problems
+- **ido-0** (full): For every 2 red beads there are 3 blue beads. There are 8 red beads. Find the blue beads. blue beads
+  - M: Make 1 group: 2 red counters for the red beads and 3 blue counters for the blue beads.
+  - M: Make more groups the same until there are 8 red counters.
+  - M: Count the blue counters in all the groups.
+  - S: Draw a ratio table. Write red beads and blue beads at the top. Write 1 group under them: 2 and 3.
+  - S: Write 8 under the red beads. 8 ÷ 2 = 4, so it is 4 groups. Write × 4 on the arrow.
+  - S: So multiply the blue beads by 4 too. Write the blue beads.
+- **ido-1** (full): For every 2 cows there are 7 sheep. There are 4 cows. Find the sheep. sheep
+  - M: Make 1 group: 2 red counters for the cows and 7 blue counters for the sheep.
+  - M: Make more groups the same until there are 4 red counters.
+  - M: Count the blue counters in all the groups.
+  - S: Draw a ratio table. Write cows and sheep at the top. Write 1 group under them: 2 and 7.
+  - S: Write 4 under the cows. 4 ÷ 2 = 2, so it is 2 groups. Write × 2 on the arrow.
+  - S: So multiply the sheep by 2 too. Write the sheep.
+- **ido-2** (full): Red : blue = 1 : 3. There are 24 counters in all. Find the red counters. red counters
+  - M: Make 1 group: 1 red counter and 3 blue counters.
+  - M: Make more groups the same until there are 24 counters in all.
+  - M: Count the red counters.
+  - S: Draw a bar model: 1 box for the red and 3 boxes for the blue. All the boxes are the same size.
+  - S: There are 1 + 3 = 4 boxes. Together they are 24. Find 1 box: 24 ÷ 4.
+  - S: So the red counters are 1 box. Write the red counters.
+- **wedo-2** (line): Juice : water = 2 : 5. There are 6 cups of juice. Find the cups of water. cups of water
+  - M: Make 1 group: 2 red counters for the juice and 5 blue counters for the water.
+  - M: Make more groups the same until there are 6 red counters.
+  - M: Count the blue counters in all the groups.
+  - S: Draw a ratio table. Write juice and water at the top. Write 1 group under them: 2 and 5.
+  - S: Write 6 under the juice. 6 ÷ 2 = 3, so it is 3 groups. Write × 3 on the arrow.
+  - S: So multiply the water by 3 too. Write the cups of water.
+- **youdo-3** (line): ★★ Pens : pencils = 3 : 5. There are 12 pens. Find the pencils. pencils
+  - M: Make 1 group: 3 red counters for the pens and 5 blue counters for the pencils.
+  - M: Make more groups the same until there are 12 red counters.
+  - M: Count the blue counters in all the groups.
+  - S: Draw a ratio table. Write pens and pencils at the top. Write 1 group under them: 3 and 5.
+  - S: Write 12 under the pens. 12 ÷ 3 = 4, so it is 4 groups. Write × 4 on the arrow.
+  - S: So multiply the pencils by 4 too. Write the pencils.
+- **exit-0** (pill): For every 1 apple there are 4 oranges. There are 10 apples. Find the oranges. oranges
+  - M: Make 1 group: 1 red counter for the apple and 4 blue counters for the oranges.
+  - M: Make more groups the same until there are 10 red counters.
+  - M: Count the blue counters in all the groups.
+  - S: Draw a ratio table. Write apples and oranges at the top. Write 1 group under them: 1 and 4.
+  - S: Write 10 under the apples. 10 ÷ 1 = 10, so it is 10 groups. Write × 10 on the arrow.
+  - S: So multiply the oranges by 10 too. Write the oranges.
+- **exit-1** (pill): Cows : sheep = 2 : 5. There are 35 animals. Find the cows. cows
+  - M: Make 1 group: 2 red counters for the cows and 5 blue counters for the sheep.
+  - M: Make more groups the same until there are 35 counters in all.
+  - M: Count the red counters.
+  - S: Draw a bar model: 2 boxes for the cows and 5 boxes for the sheep. All the boxes are the same size.
+  - S: There are 2 + 5 = 7 boxes. Together they are 35. Find 1 box: 35 ÷ 7.
+  - S: So the cows are 2 boxes. Write the cows.
+- **youdo-5** (line): ★★ Red : blue = 2 : 3. There are 30 counters in all. Find the blue counters. blue counters
+  - M: Make 1 group: 2 red counters and 3 blue counters.
+  - M: Make more groups the same until there are 30 counters in all.
+  - M: Count the blue counters.
+  - S: Draw a bar model: 2 boxes for the red and 3 boxes for the blue. All the boxes are the same size.
+  - S: There are 2 + 3 = 5 boxes. Together they are 30. Find 1 box: 30 ÷ 5.
+  - S: So the blue counters are 3 boxes. Write the blue counters.
+
+## g5-recipes
+- **warm-1** (quick): RatioRed : blue = 2 : 3. There are 10 red. How many blue?
+  - S: Draw a ratio table: 2 red and 3 blue. Put 10 under the red. 10 is 5 groups of 2: × 5. Do the same to the blue.
+- **pre-0** (quick): 4 lemons for every 1 apple. 12 lemons: how many apples?
+  - S: Draw a ratio table: 4 lemons and 1 apple. Put 12 under the lemons. How many groups of 4 make 12? Do the same to the apples.
+- **pre-1** (quick): 3 cakes need 6 eggs. How many eggs for 1 cake?
+  - S: Draw a ratio table: 3 cakes, 6 eggs. Go to 1 cake: ÷ 3. Do the same to the eggs.
+- **ido-0** (full): Soup for 4 people uses 2 onions and 600 mL water. Find the amounts for 8 people.
+  - M: Lay out a card for each part of the recipe for 4 people: 2 onions and 600 mL water.
+  - M: 8 people is 2 times 4 people. Make 2 copies of every card.
+  - M: Add up the copies of each card.
+  - S: Draw a ratio table: people, onions and water. Write the recipe for 4 people in the first row: 2 onions and 600 mL water.
+  - S: Go from 4 people to 8 people: 4 × 2 = 8. Write × 2 on the arrow.
+  - S: So do the same to every ingredient: × 2. Write the amounts for 8 people.
+- **ido-1** (full): 4 carrots feed 2 people. Find the carrots for 1 person. Then for 6 people.
+  - M: Put out a card for 2 people and a card for 4 carrots.
+  - M: Split the carrots card into 2 equal parts: 1 part for each person.
+  - M: Then take 6 parts for 6 people.
+  - S: Draw a ratio table: people and carrots. Write 2 people, 4 carrots.
+  - S: Go from 2 people to 1 person: 2 ÷ 2 = 1. Write ÷ 2 on the arrow.
+  - S: Then go from 1 person to 6 people: 1 × 6 = 6. Write × 6 on the arrow.
+  - S: So do the same to the carrots: ÷ 2, then × 6. Write the carrots for 1 person, then for 6 people.
+- **ido-2** (full): Pancakes for 4 people use 200 g flour. Find the flour for 10 people.
+  - M: Lay out a card for each part of the recipe for 4 people: 200 g flour.
+  - M: Split every card into 2 equal parts. 1 part is for 2 people.
+  - M: Take 5 of those parts of every card for 10 people.
+  - S: Draw a ratio table: people and flour. Write the recipe for 4 people in the first row: 200 g flour.
+  - S: Go from 4 people to 2 people: 4 ÷ 2 = 2. Write ÷ 2 on the arrow.
+  - S: Then go from 2 people to 10 people: 2 × 5 = 10. Write × 5 on the arrow.
+  - S: So do the same to the flour: ÷ 2, then × 5. Write the flour for 10 people.
+- **wedo-0** (full): Rice for 2 people uses 150 g rice and 300 mL water. Find the amounts for 6 people.
+  - M: Lay out a card for each part of the recipe for 2 people: 150 g rice and 300 mL water.
+  - M: 6 people is 3 times 2 people. Make 3 copies of every card.
+  - M: Add up the copies of each card.
+  - S: Draw a ratio table: people, rice and water. Write the recipe for 2 people in the first row: 150 g rice and 300 mL water.
+  - S: Go from 2 people to 6 people: 2 × 3 = 6. Write × 3 on the arrow.
+  - S: So do the same to every ingredient: × 3. Write the amounts for 6 people.
+- **wedo-1** (line): Date cookies for 12 people use 300 g flour. Find the flour for 6 people.
+  - M: Lay out a card for each part of the recipe for 12 people: 300 g flour.
+  - M: How many lots of 6 people make 12 people? Split every card into that many equal parts. Keep 1 part.
+  - S: Draw a ratio table: people and flour. Write the recipe for 12 people in the first row: 300 g flour.
+  - S: Go from 12 people to 6 people. Is it × or ÷, and by what number? Write it on the arrow.
+  - S: So do the same to the flour. Write the flour for 6 people.
+- **youdo-0** (line): ★ Hummus for 2 people uses 100 g chickpeas. Find the chickpeas for 4 people.
+  - M: Lay out a card for each part of the recipe for 2 people: 100 g chickpeas.
+  - M: 4 people is 2 times 2 people. Make 2 copies of every card.
+  - M: Add up the copies of each card.
+  - S: Draw a ratio table: people and chickpeas. Write the recipe for 2 people in the first row: 100 g chickpeas.
+  - S: Go from 2 people to 4 people: 2 × 2 = 4. Write × 2 on the arrow.
+  - S: So do the same to the chickpeas: × 2. Write the chickpeas for 4 people.
+- **youdo-3** (line): ★★ Tea for 4 cups uses 8 g tea and 400 mL milk. Find the amounts for 12 cups.
+  - M: Lay out a card for each part of the recipe for 4 cups: 8 g tea and 400 mL milk.
+  - M: How many lots of 4 cups make 12 cups? Make that many copies of every card.
+  - S: Draw a ratio table: cups, tea and milk. Write the recipe for 4 cups in the first row: 8 g tea and 400 mL milk.
+  - S: Go from 4 cups to 12 cups. Is it × or ÷, and by what number? Write it on the arrow.
+  - S: So do the same to every ingredient. Write the amounts for 12 cups.
+- **youdo-6** (line): ★★★ 4 cakes use 50 g sugar. Sara has 200 g sugar. Find the greatest number of cakes she can make. cakes
+  - M: Put out a card for 4 cakes and a card for 50 g sugar.
+  - M: Make more copies of the 50 g card until they make 200 g. Make a 4 cakes card for each one.
+  - M: Count the cakes on the cards.
+  - S: Draw a ratio table: cakes and sugar. Write 4 cakes, 50 g.
+  - S: Write 200 g under the sugar. 200 ÷ 50 = 4. Write × 4 on the arrow.
+  - S: So multiply the cakes by 4 too. Write the greatest number of cakes.
+- **exit-0** (pill): Flapjacks for 10 use 200 g butter and 360 g oats. Find the amounts for 5 flapjacks. g butter g oats
+  - M: Lay out a card for each part of the recipe for 10 flapjacks: 200 g butter and 360 g oats.
+  - M: Split every card into 2 equal parts. 1 part is for 5 flapjacks.
+  - S: Draw a ratio table: flapjacks, butter and oats. Write the recipe for 10 flapjacks in the first row: 200 g butter and 360 g oats.
+  - S: Go from 10 flapjacks to 5 flapjacks: 10 ÷ 2 = 5. Write ÷ 2 on the arrow.
+  - S: So do the same to every ingredient: ÷ 2. Write the amounts for 5 flapjacks.
+- **youdo-5** (line): ★★ Cookies for 4 people use 120 g butter. Find the butter for 6 people.
+  - M: Lay out a card for each part of the recipe for 4 people: 120 g butter.
+  - M: Split every card into 2 equal parts. 1 part is for 2 people.
+  - M: Take 3 of those parts of every card for 6 people.
+  - S: Draw a ratio table: people and butter. Write the recipe for 4 people in the first row: 120 g butter.
+  - S: Go from 4 people to 2 people: 4 ÷ 2 = 2. Write ÷ 2 on the arrow.
+  - S: Then go from 2 people to 6 people: 2 × 3 = 6. Write × 3 on the arrow.
+  - S: So do the same to the butter: ÷ 2, then × 3. Write the butter for 6 people.
+- **exit-1** (line): 6 cookies use 60 g chocolate chips. Amir has 240 g. Find the greatest number of cookies. cookies
+  - M: Put out a card for 6 cookies and a card for 60 g chocolate chips.
+  - M: Make more copies of the 60 g card until they make 240 g. Make a 6 cookies card for each one.
+  - M: Count the cookies on the cards.
+  - S: Draw a ratio table: cookies and chocolate chips. Write 6 cookies, 60 g.
+  - S: Write 240 g under the chocolate chips. 240 ÷ 60 = 4. Write × 4 on the arrow.
+  - S: So multiply the cookies by 4 too. Write the greatest number of cookies.
+
+## g5-scale-drawing
+- **youdo-0** (line): ★ Each square represents 2 cm. A line is 10 cm. Find the squares. squares
+  - M: Take a strip of squared paper. Write 2 cm in the first square: it stands for 2 cm.
+  - M: Write 2 cm in the next square, and the next. Count up in 2s until you reach 10 cm.
+  - M: Count the squares you used.
+  - S: Draw a ratio table: squares and cm. Write 1 square, 2 cm.
+  - S: Write 10 cm under the cm. 2 × ? = 10. Find 10 ÷ 2.
+  - S: So write how many squares.
+- **youdo-6** (line): ★★★ Each square represents 5 cm. A rectangle is 8 squares by 5 squares. Find the real perimeter. cm
+  - M: Use squared paper. Each square stands for 5 cm.
+  - M: Count along 8 squares for the length and 5 squares for the width, 5 cm for each square.
+  - S: Draw a ratio table: squares and cm. Write 1 square, 5 cm.
+  - S: Write 8 squares and 5 squares under it. Write × 8 and × 5 on the arrows.
+  - S: So multiply 5 by 8 and by 5 for the real length and width. Then add the 4 sides: length + width + length + width.
+- **exit-0** (pill): Each square represents 2 cm. A square has sides of 8 cm. Find the squares on each side. squares
+  - M: Take a strip of squared paper. Write 2 cm in the first square: it stands for 2 cm.
+  - M: Write 2 cm in the next square, and the next. Count up in 2s until you reach 8 cm.
+  - M: Count the squares you used.
+  - S: Draw a ratio table: squares and cm. Write 1 square, 2 cm.
+  - S: Write 8 cm under the cm. 2 × ? = 8. Find 8 ÷ 2.
+  - S: So write the squares on each side.
+
+## g5-similar-shapes
+- **pre-0** (quick): 5 cm, scale factor 2. New length?
+  - S: Scale factor 2: the new length is 2 times as long. Find 5 × 2.
+- **pre-1** (quick): 3 cm becomes 6 cm. Scale factor?
+  - S: The scale factor is the number you multiply by. 3 × ? = 6. Find 6 ÷ 3.
+- **ido-2** (full): A is 10 cm long and 6 cm wide. B is similar to A. B is 5 cm long. Find the width of B. cm
+  - M: Draw rectangle A on squared paper: 10 by 6, 1 square for 1 cm.
+  - M: Draw the length of B: 5 squares. The width must change in the same way.
+  - S: Draw both rectangles. A is 10 cm long and 6 cm wide. B is 5 cm long.
+  - S: Look at the lengths: 10 ÷ 2 = 5. Write ÷ 2 on the arrow.
+  - S: So divide the width by 2 too. Write the width of B.
+- **youdo-3** (line): ★★ A is 4 cm by 2 cm. B is similar to A. The scale factor is 3. Find the sides of B. length = cm width = cm
+  - M: Make the rectangle with square tiles: 4 by 2.
+  - M: Make each side 3 times as long: put 3 tiles for each tile along each side.
+  - M: Count the tiles along each new side.
+  - S: Draw the rectangle: 4 cm by 2 cm. Scale factor 3: every side of the new one is 3 times as long.
+  - S: Put the sides in a table. Write × 3 on the arrow.
+  - S: So multiply each side by 3. Write the sides of the new rectangle.
+- **youdo-6** (line): ★★★ A is 3 cm by 2 cm. B is similar to A. The scale factor is 4. Find the perimeter of B. cm
+  - M: Make the rectangle with square tiles: 3 by 2.
+  - M: Make each side 4 times as long: put 4 tiles for each tile along each side.
+  - M: Count the tiles along each new side.
+  - S: Draw the rectangle: 3 cm by 2 cm. Scale factor 4: every side of the new one is 4 times as long.
+  - S: Put the sides in a table. Write × 4 on the arrow.
+  - S: So multiply each side by 4. Then add the 4 sides of B.
+- **exit-1** (pill): 2 rectangles are similar. The small one is 4 cm wide and 6 cm long. The big one is 12 cm wide. Find its length. cm
+  - M: Draw the small rectangle on squared paper: 4 by 6, 1 square for 1 cm.
+  - M: Draw the width of the big one: 12 squares. The length must change in the same way.
+  - S: Draw both rectangles. The small one is 4 cm wide and 6 cm long. The big one is 12 cm wide.
+  - S: Look at the widths: 4 × 3 = 12. Write × 3 on the arrow.
+  - S: So multiply the length by 3 too. Write the length of the big one.
+
+## g5-solve-ratio-problems-with-a-ratio-table
+- **ido-0** (full): For every 1 teacher, there are 5 students. How many students for 3 teachers? students
+  - M: Make 1 group: 1 red counter for the teacher and 5 blue counters for the students.
+  - M: Make more groups the same until there are 3 red counters.
+  - M: Count the blue counters in all the groups.
+  - S: Draw a ratio table. Write teachers and students at the top. Write 1 group under them: 1 and 5.
+  - S: Write 3 under the teachers. 3 ÷ 1 = 3, so it is 3 groups. Write × 3 on the arrow.
+  - S: So multiply the students by 3 too. Write the students.
+- **ido-1** (full): For every 3 red beads, there are 2 blue beads. How many blue beads for 12 red beads? blue beads
+  - M: Make 1 group: 3 red counters for the red beads and 2 blue counters for the blue beads.
+  - M: Make more groups the same until there are 12 red counters.
+  - M: Count the blue counters in all the groups.
+  - S: Draw a ratio table. Write red beads and blue beads at the top. Write 1 group under them: 3 and 2.
+  - S: Write 12 under the red beads. 12 ÷ 3 = 4, so it is 4 groups. Write × 4 on the arrow.
+  - S: So multiply the blue beads by 4 too. Write the blue beads.
+- **ido-2** (full): For every 2 eggs, there are 5 cups of flour. How many eggs for 10 cups of flour? eggs
+  - M: Make 1 group: 2 red counters for the eggs and 5 blue counters for the cups of flour.
+  - M: Make more groups the same until there are 10 blue counters.
+  - M: Count the red counters in all the groups.
+  - S: Draw a ratio table. Write eggs and cups of flour at the top. Write 1 group under them: 2 and 5.
+  - S: Write 10 under the cups of flour. 10 ÷ 5 = 2, so it is 2 groups. Write × 2 on the arrow.
+  - S: So multiply the eggs by 2 too. Write the eggs.
+- **wedo-0** (full): For every 4 pencils, there are 3 erasers. How many erasers for 12 pencils? erasers
+  - M: Make 1 group: 4 red counters for the pencils and 3 blue counters for the erasers.
+  - M: Make more groups the same until there are 12 red counters.
+  - M: Count the blue counters in all the groups.
+  - S: Draw a ratio table. Write pencils and erasers at the top. Write 1 group under them: 4 and 3.
+  - S: Write 12 under the pencils. 12 ÷ 4 = 3, so it is 3 groups. Write × 3 on the arrow.
+  - S: So multiply the erasers by 3 too. Write the erasers.
+- **wedo-1** (line): For every 5 boys, there are 4 girls. How many girls for 20 boys? girls
+  - M: Make 1 group: 5 red counters for the boys and 4 blue counters for the girls.
+  - M: Make more groups the same until there are 20 red counters.
+  - M: Count the blue counters in all the groups.
+  - S: Draw a ratio table. Write boys and girls at the top. Write 1 group under them: 5 and 4.
+  - S: Write 20 under the boys. 20 ÷ 5 = 4, so it is 4 groups. Write × 4 on the arrow.
+  - S: So multiply the girls by 4 too. Write the girls.
+- **wedo-2** (line): For every 2 laps, there are 7 minutes. How many minutes for 6 laps? minutes
+  - M: Make 1 group: 2 red counters for the laps and 7 blue counters for the minutes.
+  - M: Make more groups the same until there are 6 red counters.
+  - M: Count the blue counters in all the groups.
+  - S: Draw a ratio table. Write laps and minutes at the top. Write 1 group under them: 2 and 7.
+  - S: Write 6 under the laps. 6 ÷ 2 = 3, so it is 3 groups. Write × 3 on the arrow.
+  - S: So multiply the minutes by 3 too. Write the minutes.
+- **wedo-3** (line): For every 3 cups of rice, there are 2 cups of water. How many cups of rice for 8 cups of water? cups of rice
+  - M: Make 1 group: 3 red counters for the cups of rice and 2 blue counters for the cups of water.
+  - M: Make more groups the same until there are 8 blue counters.
+  - M: Count the red counters in all the groups.
+  - S: Draw a ratio table. Write cups of rice and cups of water at the top. Write 1 group under them: 3 and 2.
+  - S: Write 8 under the cups of water. 8 ÷ 2 = 4, so it is 4 groups. Write × 4 on the arrow.
+  - S: So multiply the cups of rice by 4 too. Write the cups of rice.
+- **youdo-0** (line): ★ For every 1 car, there are 4 wheels. How many wheels for 5 cars? wheels
+  - M: Make 1 group: 1 red counter for the car and 4 blue counters for the wheels.
+  - M: Make more groups the same until there are 5 red counters.
+  - M: Count the blue counters in all the groups.
+  - S: Draw a ratio table. Write cars and wheels at the top. Write 1 group under them: 1 and 4.
+  - S: Write 5 under the cars. 5 ÷ 1 = 5, so it is 5 groups. Write × 5 on the arrow.
+  - S: So multiply the wheels by 5 too. Write the wheels.
+- **youdo-3** (line): ★★ For every 6 boys, there are 5 girls. How many boys for 30 girls? boys
+  - M: Make 1 group: 6 red counters for the boys and 5 blue counters for the girls.
+  - M: Make more groups the same until there are 30 blue counters.
+  - M: Count the red counters in all the groups.
+  - S: Draw a ratio table. Write boys and girls at the top. Write 1 group under them: 6 and 5.
+  - S: Write 30 under the girls. 30 ÷ 5 = 6, so it is 6 groups. Write × 6 on the arrow.
+  - S: So multiply the boys by 6 too. Write the boys.
+- **youdo-6** (line): ★★★ A recipe uses 2 cups of flour for every 3 cups of milk. How much milk for 8 cups of flour? cups of milk
+  - M: Make 1 group: 2 red counters for the cups of flour and 3 blue counters for the cups of milk.
+  - M: Make more groups the same until there are 8 red counters.
+  - M: Count the blue counters in all the groups.
+  - S: Draw a ratio table. Write cups of flour and cups of milk at the top. Write 1 group under them: 2 and 3.
+  - S: Write 8 under the cups of flour. 8 ÷ 2 = 4, so it is 4 groups. Write × 4 on the arrow.
+  - S: So multiply the cups of milk by 4 too. Write the milk.
+- **exit-0** (pill): For every 3 red cubes, there are 4 yellow cubes. How many yellow cubes for 15 red cubes? yellow
+  - M: Make 1 group: 3 red counters for the red cubes and 4 yellow counters for the yellow cubes.
+  - M: Make more groups the same until there are 15 red counters.
+  - M: Count the yellow counters in all the groups.
+  - S: Draw a ratio table. Write red cubes and yellow cubes at the top. Write 1 group under them: 3 and 4.
+  - S: Write 15 under the red cubes. 15 ÷ 3 = 5, so it is 5 groups. Write × 5 on the arrow.
+  - S: So multiply the yellow cubes by 5 too. Write the yellow cubes.
+- **exit-1** (pill): For every 5 stickers, there are 2 stars. How many stickers for 8 stars? stickers
+  - M: Make 1 group: 5 red counters for the stickers and 2 blue counters for the stars.
+  - M: Make more groups the same until there are 8 blue counters.
+  - M: Count the red counters in all the groups.
+  - S: Draw a ratio table. Write stickers and stars at the top. Write 1 group under them: 5 and 2.
+  - S: Write 8 under the stars. 8 ÷ 2 = 4, so it is 4 groups. Write × 4 on the arrow.
+  - S: So multiply the stickers by 4 too. Write the stickers.
+- **youdo-1** (line): ★ For every 2 red cubes, there are 3 blue cubes. How many blue cubes for 6 red cubes? blue cubes
+  - M: Make 1 group: 2 red counters for the red cubes and 3 blue counters for the blue cubes.
+  - M: Make more groups the same until there are 6 red counters.
+  - M: Count the blue counters in all the groups.
+  - S: Draw a ratio table. Write red cubes and blue cubes at the top. Write 1 group under them: 2 and 3.
+  - S: Write 6 under the red cubes. 6 ÷ 2 = 3, so it is 3 groups. Write × 3 on the arrow.
+  - S: So multiply the blue cubes by 3 too. Write the blue cubes.
+- **youdo-2** (line): ★ For every 3 apples, there are 5 oranges. How many oranges for 9 apples? oranges
+  - M: Make 1 group: 3 red counters for the apples and 5 blue counters for the oranges.
+  - M: Make more groups the same until there are 9 red counters.
+  - M: Count the blue counters in all the groups.
+  - S: Draw a ratio table. Write apples and oranges at the top. Write 1 group under them: 3 and 5.
+  - S: Write 9 under the apples. 9 ÷ 3 = 3, so it is 3 groups. Write × 3 on the arrow.
+  - S: So multiply the oranges by 3 too. Write the oranges.
+- **youdo-4** (line): ★★ For every 4 blue cubes, there are 7 green cubes. How many green cubes for 20 blue cubes? green cubes
+  - M: Make 1 group: 4 blue counters for the blue cubes and 7 green counters for the green cubes.
+  - M: Make more groups the same until there are 20 blue counters.
+  - M: Count the green counters in all the groups.
+  - S: Draw a ratio table. Write blue cubes and green cubes at the top. Write 1 group under them: 4 and 7.
+  - S: Write 20 under the blue cubes. 20 ÷ 4 = 5, so it is 5 groups. Write × 5 on the arrow.
+  - S: So multiply the green cubes by 5 too. Write the green cubes.
+- **youdo-5** (line): ★★ For every 3 cats, there are 8 dogs. How many dogs for 21 cats? dogs
+  - M: Make 1 group: 3 red counters for the cats and 8 blue counters for the dogs.
+  - M: Make more groups the same until there are 21 red counters.
+  - M: Count the blue counters in all the groups.
+  - S: Draw a ratio table. Write cats and dogs at the top. Write 1 group under them: 3 and 8.
+  - S: Write 21 under the cats. 21 ÷ 3 = 7, so it is 7 groups. Write × 7 on the arrow.
+  - S: So multiply the dogs by 7 too. Write the dogs.
+- **youdo-7** (line): ★★★ In a class, for every 2 boys there are 3 girls. There are 12 girls. How many boys? boys
+  - M: Make 1 group: 2 red counters for the boys and 3 blue counters for the girls.
+  - M: Make more groups the same until there are 12 blue counters.
+  - M: Count the red counters in all the groups.
+  - S: Draw a ratio table. Write boys and girls at the top. Write 1 group under them: 2 and 3.
+  - S: Write 12 under the girls. 12 ÷ 3 = 4, so it is 4 groups. Write × 4 on the arrow.
+  - S: So multiply the boys by 4 too. Write the boys.
+
+## g5-substitution
+- **warm-1** (quick): RatioFor every 1 red bead there are 4 blue beads. There are 3 red beads. Find the number of blue beads.
+  - S: Draw a ratio table: 1 red bead and 4 blue beads. Put 3 under the red beads. 3 is 3 groups of 1: × 3. Do the same to the blue beads.
+
+## g5-use-ratio-language
+- **ido-0** (full): 4 apples and 2 pears. Describe them 2 ways. For every apples, there are pears. For every pears, there are apples.
+  - M: Put out 4 red counters for the apples and 2 blue counters for the pears.
+  - S: Draw 4 apples and 2 pears in 2 rows.
+  - S: So write the first sentence with the apples first. Then write the second with the pears first.
+- **ido-2** (full): 12 squares and 6 circles. Divide both by 6. For every squares, there are circles.
+  - M: Put out 12 red counters for the squares and 6 blue counters for the circles.
+  - M: Share both colors into 6 equal groups.
+  - M: Look at 1 group.
+  - S: Draw a ratio table: squares and circles. Write 12 and 6.
+  - S: Divide both by 6. Write ÷ 6 on each arrow.
+  - S: So find 12 ÷ 6 and 6 ÷ 6. Write the sentence.
+- **youdo-6** (line): ★★★ For every 1 red cube, there are 3 green cubes. There are 12 green cubes. Find the number of red cubes.
+  - M: Make 1 group: 1 red counter for the red cube and 3 green counters for the green cubes.
+  - M: Make more groups the same until there are 12 green counters.
+  - M: Count the red counters in all the groups.
+  - S: Draw a ratio table. Write red cubes and green cubes at the top. Write 1 group under them: 1 and 3.
+  - S: Write 12 under the green cubes. How many groups of 3 make 12? Write × ? on the arrow.
+  - S: So each group has 1 red cube. Find 12 ÷ 3. Write the red cubes.
+- **exit-0** (pill): 6 red and 3 yellow. Write the simplest sentence. For every red, there are yellow.
+  - M: Put out 6 red counters and 3 yellow counters.
+  - M: Share both colors into 3 equal groups.
+  - M: Look at 1 group.
+  - S: Draw a ratio table: red and yellow. Write 6 and 3.
+  - S: 6 and 3 can both be divided by 3. Write ÷ 3 on each arrow.
+  - S: So find 6 ÷ 3 and 3 ÷ 3. Write the sentence.
+
+## g5-use-scale-factors
+- **ido-2** (full): A rectangle is 6 cm by 5 cm. Enlarge it by scale factor 4. Complete the table.
+  - M: Make the rectangle with square tiles: 6 by 5.
+  - M: Make each side 4 times as long: put 4 tiles for each tile along each side.
+  - M: Count the tiles along each new side.
+  - S: Draw the rectangle: 6 cm by 5 cm. Scale factor 4: every side of the new one is 4 times as long.
+  - S: Put the sides in a table. Write × 4 on the arrow.
+  - S: So multiply each side by 4. Write the sides of the new rectangle.
+- **youdo-1** (line): ★ A rectangle is 7 cm by 2 cm. Enlarge it by scale factor 3. Complete the table.
+  - M: Make the rectangle with square tiles: 7 by 2.
+  - M: Make each side 3 times as long: put 3 tiles for each tile along each side.
+  - M: Count the tiles along each new side.
+  - S: Draw the rectangle: 7 cm by 2 cm. Scale factor 3: every side of the new one is 3 times as long.
+  - S: Put the sides in a table. Write × 3 on the arrow.
+  - S: So multiply each side by 3. Write the sides of the new rectangle.
+- **youdo-6** (line): ★★★ A rectangle is enlarged by scale factor 5. The new rectangle is 30 cm by 15 cm. Find the sides of the original rectangle.
+  - S: The new rectangle is 30 cm by 15 cm. Every side is 5 times as long as in the original. Draw both.
+  - S: Go back from new to original: divide every side by 5. Write ÷ 5 on the arrow.
+  - S: So find 30 ÷ 5 and 15 ÷ 5. Write the sides of the original rectangle.
+- **exit-0** (pill): A rectangle is 5 cm by 3 cm. Enlarge it by scale factor 4. Find the new sides. cm by cm
+  - M: Make the rectangle with square tiles: 5 by 3.
+  - M: Make each side 4 times as long: put 4 tiles for each tile along each side.
+  - M: Count the tiles along each new side.
+  - S: Draw the rectangle: 5 cm by 3 cm. Scale factor 4: every side of the new one is 4 times as long.
+  - S: Put the sides in a table. Write × 4 on the arrow.
+  - S: So multiply each side by 4. Write the sides of the new rectangle.
