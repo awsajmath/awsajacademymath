@@ -164,9 +164,9 @@
 
   // Tim, 13 Dec: the rebuilt types. The strand assessment before every unit is gone: the placement check is given once per strand.
   const WHEN = {
-    grade: ['Start of each strand\'s first unit in a domain: the strand placement test (Form A or Form B). The unit pre-assessment on the unit\'s first day (day 2 when the strand placement test is on day 1), in the version that matches the pacing (Standard, Priority or Essential).',
-            'End of each week: the weekly quiz. Last day of the unit: the unit post-assessment. End of the domain: the domain test, Version A for everyone and Version B to retake.'],
-    intervention: ['Once per strand, at the start: the strand placement test (Form A or Form B). It shows the grade where each student starts.',
+    grade: ['Start of each strand\'s first unit in a domain: the strand assessment (Form A or Form B). The unit pre-assessment on the unit\'s first day (day 2 when the strand assessment is on day 1), in the version that matches the pacing (Standard, Priority or Essential).',
+            'End of each week: the weekly quiz. Last day of the unit: the unit post-assessment. End of the domain: the domain assessment, Version A for everyone and Version B to retake.'],
+    intervention: ['Once per strand, at the start: the strand assessment (Form A or Form B). It shows the grade where each student starts.',
                    'Each grade: the step check Before on the first day, a weekly quiz on each review day, After A on the last day, and After B only for students who missed After A.']
   };
 
@@ -292,6 +292,21 @@
     const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = me.src.replace(/assess\.js(\?.*)?$/, 'assess.css'); l.dataset.assessCss = '1'; document.head.appendChild(l);
   })();
 
+  /* ---------- one name per assessment (Tim, 19 Dec, mockup 05 B): a coloured chip with a black hover tip (gold title),
+     and one "Assessment names" key card. Teacher words: "Strand assessment", never "strand test" or "placement test". */
+  const NAMES = {
+    strand: ['Strand assessment', 'STRAND ASSESSMENT', "First day of a strand's first unit. Form A or Form B.", 'Use the score to place each student on the right step.'],
+    unit: ['Unit pre/post', 'UNIT PRE/POST', "Pre on the unit's first day, post on its last day.", 'Reteach the gaps, then see the growth.'],
+    quiz: ['Weekly quiz', 'WEEKLY QUIZ', 'End of each week, 4 questions.', 'Catch gaps early.'],
+    domain: ['Domain assessment', 'DOMAIN ASSESSMENT', 'End of the domain. Version A for everyone, Version B to retake.', 'See what each student kept from the domain.'],
+    step: ['Step check', 'STEP CHECK', 'Before and after each Intervention step.', 'Move up a step, or repeat it.']
+  };
+  const chip = (kind, label) => { const n = NAMES[kind] || NAMES.unit;
+    return `<span class="an-chip an-${kind in NAMES ? kind : 'unit'}" tabindex="0" data-an="${esc(kind)}">${esc(label || n[1])}<span class="an-tip" role="tooltip"><b>${esc(n[0])}</b>` +
+      `<span><i>When:</i> ${esc(n[2])}</span><span><i>Then:</i> ${esc(n[3])}</span></span></span>`; };
+  const namesKey = () => `<details class="an-key"><summary>? Assessment names</summary><div class="an-card"><h3>Assessment names</h3>` +
+    Object.keys(NAMES).map(k => `<div class="an-kr">${chip(k)}<span><b>When:</b> ${esc(NAMES[k][2])} <b>Then:</b> ${esc(NAMES[k][3])}</span></div>`).join('') + '</div></details>';
+
   window.AwsajAssess = { load, weeklyQuiz, pathQuizzes, domainExam, placement, stepChecks, ccssOf, strandTest, unitIds, unitTests, rungTests, siteUnits, links, gname, WHEN,
-    pick, url, strip, strandPanel, strandStep, prePostSteps, ccssBtn, keys, btn, ckBtn, slidesHref, printBtn, printPdf, formOf, formBtn, setPrefix: p => { PREFIX = p || ''; } };
+    pick, url, strip, NAMES, chip, namesKey, strandPanel, strandStep, prePostSteps, ccssBtn, keys, btn, ckBtn, slidesHref, printBtn, printPdf, formOf, formBtn, setPrefix: p => { PREFIX = p || ''; } };
 })();
