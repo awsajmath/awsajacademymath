@@ -75,23 +75,31 @@
       const all = base.flatMap(p => p.facts);
       const ws = all.map(f => wid(f, K)).sort((a, b) => a - b), w60 = ws[Math.floor((ws.length - 1) * .6)];
       let cols = w60 <= 38 ? 4 : w60 <= 53.5 ? 3 : 2;
-      let pools = poolsOf(picks, f => plainFact(f) && f.f !== 'bar' && oneStep(f) && span(f, cols, K) === 1);
-      if (!pools.length) { cols = 2; pools = poolsOf(picks, f => plainFact(f) && oneStep(f) && span(f, 2, K) === 1); }
+      const one = (f, c) => wid(f, K) + 3 <= 186 / c - 8.5;   // a little room to spare: a sprint cell must never spill
+      let pools = poolsOf(picks, f => plainFact(f) && f.f !== 'bar' && oneStep(f) && one(f, cols));
+      if (!pools.length) { cols = 2; pools = poolsOf(picks, f => plainFact(f) && oneStep(f) && one(f, 2)); }
       if (!pools.length) return { ok: false, why: 'The facts are too long for a sprint. Try Across the page.' };
-      const space = K.BODY - 17, maxRows = Math.floor(space / 18.5), cap = maxRows * cols;
+      const space = K.BODY - 17, unitOf = ps => Math.max(17, ...ps.flatMap(p => p.facts).map(f => Math.min(26, K.rowMin(f)))) + 1.5;   // stacked fractions need taller rows (26 mm is enough at sprint size)
+      let unit = unitOf(pools);
+      if (Math.floor(space / unit) * cols < 20) {   // tall facts would leave fewer than 20: drop them when the other facts can fill the sprint
+        const flat = poolsOf(picks, f => plainFact(f) && f.f !== 'bar' && oneStep(f) && one(f, cols) && K.rowMin(f) <= 18);
+        if (flat.length) { pools = flat; unit = unitOf(pools); }
+      }
+      const maxRows = Math.floor(space / unit), cap = maxRows * cols;
       const n = K.want(opt, cap);
-      return { ok: true, n, cols, pools, rows: Math.ceil(n / cols) };
+      return { ok: true, n, cols, pools, unit, rows: Math.ceil(n / cols) };
     },
     build(ctx, K) {
       const pl = ctx.pl, pools = pl.pools.map(p => p.facts);
       let list = take(K, ctx, pools, pl.n);
       if (!ctx.opt.order && pools.length > 1) list = K.shuffle(list, ctx.r);
-      const t = title1(ctx), rh = Math.min(19 * 1.25, (K.BODY - 17) / pl.rows);
+      // a long skill name stays in its pill: three title lines would push the grid off the page
+      const t = title1(ctx), rh = Math.min((pl.unit + .5) * 1.25, (K.BODY - 17) / pl.rows);
       const bar = '<div class="sprintbar"><span>I got to number <i class="ln"></i></span><span>Right: <i class="ln"></i></span><span>My best so far: <i class="ln"></i></span></div>';
       return {
-        o: { title: (t || (pools.length > 1 ? 'Mixed facts' : 'Fluency facts')) + ' sprint', instr: 'Start at 1. Go across each row. Do as many as you can.', foot: (t || 'Mixed') + ' · sprint', time: ctx.time || K.TIMES[60], tags: ctx.tags.concat('Sprint') },
+        o: { title: t && t.length > 30 ? 'Timed sprint' : (t || (pools.length > 1 ? 'Mixed facts' : 'Fluency facts')) + ' sprint', instr: 'Start at 1. Go across each row. Do as many as you can.', foot: (t || 'Mixed') + ' · sprint', time: ctx.time || K.TIMES[60], tags: ctx.tags.concat('Sprint') },
         sprint: bar, used: list,
-        mk: key => K.grid(pl.cols, list.map((f, i) => K.cell(i + 1, inn(f, key, K))), rh >= 23.7 ? rh : Array(Math.ceil(list.length / pl.cols)).fill('1fr'), 'spr', false),   // a full page shares the room (a long title can take two lines)
+        mk: key => K.grid(pl.cols, list.map((f, i) => K.cell(i + 1, inn(f, key, K))), rh >= (pl.unit + .5) * 1.25 - .01 ? rh : Array(Math.ceil(list.length / pl.cols)).fill('1fr'), 'spr', false),   // a full page shares the room (a long title can take two lines)
       };
     },
   });
@@ -181,7 +189,9 @@
 .adult .ln{display:inline-block;border-bottom:1.2px solid var(--ink);width:55mm;height:5mm;vertical-align:bottom}.adult span{font-size:7.5pt;color:#6B7280}
 .cut{display:flex;align-items:center;gap:2mm;font-size:8.5pt;color:var(--mute);white-space:nowrap;padding:2.5mm 0;flex:none}
 .cut:before,.cut:after{content:'';flex:1;border-top:1.4px dashed #6B7280}
-.cut i{width:4.5mm;height:4.5mm;display:inline-block}`,
+.cut i{width:4.5mm;height:4.5mm;display:inline-block}
+.fold{flex:none;margin-top:1.5mm;border-top:1.4px dashed var(--blue);padding-top:.8mm}.fold .fl{display:block;font:700 7.5pt Lexend;color:var(--blue);letter-spacing:.04em;text-transform:uppercase}
+.fold .fa{display:flex;flex-wrap:wrap;gap:.6mm 4mm;font-size:9.5pt;transform:rotate(180deg);padding:.8mm 0;color:var(--ink)}.fold .fa b{font:700 7.5pt Lexend;color:#fff;background:var(--blue);border-radius:50%;width:4.2mm;height:4.2mm;display:inline-block;text-align:center;line-height:4.2mm;margin-right:.6mm}`,
     plan(picks, opt, K) {
       const ok = f => plainFact(f) && K.rowMin(f) <= 17;
       const all = poolsOf(picks, ok).flatMap(p => p.facts);
@@ -199,7 +209,7 @@
       const t = title1(ctx), rows = Math.ceil(pl.n / pl.cols);
       const o = { title: 'Homework mix', instr: 'Try all ' + pl.n + '. No timer. Write one digit in each space.', foot: 'Homework mix', time: '', tags: shortTags(ctx, 2), npages: 1 };
       if (t) o.title = 'Homework: ' + t;
-      const half = key => `<div class="half">${K.head(o, key)}${K.grid(pl.cols, list.map((f, i) => K.cell(i + 1, inn(f, key, K))), Array(rows).fill('1fr'), 'hw', true)}<div class="adult"><div>${key ? '' : 'An adult at home saw this: <i class="ln"></i>'}</div><span>Number Fluency · code ${K.esc(o.code)}${key ? ' · answer key' : ''}</span></div></div>`;
+      const half = key => `<div class="half">${K.head(o, key)}${K.grid(pl.cols, list.map((f, i) => K.cell(i + 1, inn(f, key, K))), Array(rows).fill('1fr'), 'hw', true)}${ctx.opt.fold && !key ? `<div class="fold"><span class="fl">Fold this strip under, then check your answers</span><div class="fa">${list.map((f, i) => `<span><b>${i + 1}</b> ${K.esc(f.a)}</span>`).join('')}</div></div>` : ''}<div class="adult"><div>${key ? '' : 'An adult at home saw this: <i class="ln"></i>'}</div><span>Number Fluency · code ${K.esc(o.code)}${key ? ' · answer key' : ''}</span></div></div>`;
       return {
         o, used: list, raw: true,
         mk: key => `<section class="sheet halves${key ? ' key' : ''}">${half(key)}<div class="cut"><i>${SCISSORS}</i>cut here · 2 students for each page</div>${half(key)}</section>`,

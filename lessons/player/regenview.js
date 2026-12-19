@@ -284,6 +284,8 @@
         (p.meta && p.meta.check === 'teacher' ? (opts.key ? '<div class="rg-keynote">' + esc(p.meta.checkNote || 'Teacher check: the drawing matches this clock.') + '</div>' : '') :
           p.choices && p.choices.style === 'picture' ? '' : p.choices ? '<div class="rg-ans rg-list">' + choicesHTML(p, opts.key, p.boxSize * cm / 1.2) + '</div>' : p.line ? lineHTML(p, opts.key, cm) :
           inFrameS(p) || slotted ? '' : '<div class="rg-ans">' + answerS(p, opts.key, cm, null) + '</div>') +
+        // an open answer (meta.keyNote, round 10): the box shows one right answer; the note says it is an example and lists every right one
+        (opts.key && p.meta && p.meta.keyNote ? '<div class="rg-keynote">' + esc(p.meta.keyNote) + '</div>' : '') +
         (opts.key && p.key.mistake ? '<div class="rg-keynote">Common mistake: ' + esc(p.key.mistake) + '</div>' : '') + '</div>';
     }
     return { problemHTML: problemS };

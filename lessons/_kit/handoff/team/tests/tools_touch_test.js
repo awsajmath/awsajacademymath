@@ -19,7 +19,8 @@
 //  8. Clear (Tim, 4 Dec: every tool has one, on the bottom bar, never behind the gear): after moves and a pen line,
 //     Clear wipes the drawing and the class's marks (the tool's own clear, or back to the start when that is the same).
 //  9. Bundles Show me plans; 10. Cube towers Show me plans and Try it; 11. Counting stick Show me plans and Try it; 12. Bar builder
-//     Show me plans and Try it; 13. Compare Show me plans and Try it (tools audit 18 Dec).
+//     Show me plans and Try it; 13. Compare Show me plans and Try it (tools audit 18 Dec); 14. Mixed numbers Show me plans
+//     and Try it, the shared shape kit (every shape cuts into exactly equal parts) and the Mixed | Improper | Both view.
 'use strict';
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
@@ -829,6 +830,146 @@ async function compareDemo(b) {
   await ctx.close();
 }
 
+// ---------------------------------------------------------------- 14: Mixed numbers Show me plans, Try it, shapes, the view
+async function mixedFracDemo(b) {
+  if (!KEYS.includes('mixedfrac')) return;
+  console.log('14. Mixed numbers Show me plans and Try it; the shape kit; Mixed | Improper | Both');
+  const { ctx, p } = await open(b); await tool(p, 'mixedfrac');
+  // [text, answers, set-up, want: { kind, n, last words, answer in the equation } or null (no plan: the plan must land on the answer)]
+  const CASES = [
+    ['Write 2 1/3 as an improper fraction.', [7 / 3], { whole: 2, num: 1, den: 3, show: 'mixed' }, { kind: 'A', n: 3, last: '3, 6, 7. So 2 1/3 = 7 thirds = 7/3.', ans: '7' }],
+    ['Write 13/4 as a mixed number.', [3.25], { num: 13, den: 4 }, { kind: 'B', n: 3, last: '13 ÷ 4 = 3, 1 left over. So 13/4 = 3 1/4.', ans: '3' }],
+    ['Find 2 3/4 + 1 2/4.', [4.25], { whole: 4, num: 1, den: 4 }, { kind: 'C', n: 3, last: '5 fourths make 1 whole and 1 fourth. 3 + 1 = 4, so the answer is 4 1/4.', ans: '4' }],
+    ['Find 1 2/3 + 2 7/9 .', [4 + 4 / 9], { whole: 4, num: 4, den: 9, show: 'mixed' }, { kind: 'C', n: 3, last: 'so the answer is 4 4/9.', ans: '4' }],
+    ['Find 3 1/4 − 1 3/4.', [1.5], { whole: 3, num: 1, den: 4 }, { kind: 'D', n: 3, last: '3 1/4 = 2 5/4. Take away 1 whole and 3 fourths. 1 2/4 is left.', ans: '1' }],
+    ['Find 3 3/4 − 2.', [1.75], { whole: 3, num: 3, den: 4 }, { kind: 'D', n: 3, last: '1 3/4 is left.', ans: '1' }],
+    ['Multiply. Write a mixed number. 3/5 × 2 =', [1.2], { num: 6, den: 5 }, { kind: 'E', n: 3, last: '3/5 × 2 = 6/5 = 1 1/5.', ans: '1' }],
+    ['What is 3 × 1 3/8 ? Circle it.', [4.125], { num: 9, den: 8, show: 'improper' }, { kind: 'E', n: 3, last: 'So 3 × 1 3/8 = 4 1/8.', ans: '4' }],
+    ['Which is greater, 2 1/3 or 1 2/3 ?', [2.333, 1.667], { whole: 2, num: 1, den: 3 }, null],
+    ['Find 2 1/5 + 3 3/5 .', [7], { whole: 5, num: 4, den: 5 }, null],
+    ['Find 2 3/4 + 1 2/4.', [9], { whole: 4, num: 1, den: 4 }, null],
+  ];
+  for (const [text, ans, cfg, want] of CASES) {
+    const r = await p.evaluate(([text, ans, cfg]) => {
+      const TK = window.AwsajTK, d = TK.defs.mixedfrac, P = { text, ex: TK.probExpr(text), ans, gives: [] };
+      const S0 = d.init(Object.assign({ k: 'mixedfrac' }, cfg), {}); S0.col = {}; S0.ink = [];
+      const c = { start: JSON.stringify(S0), s: S0, mode: 'show' }, plan = d.demo(c, P); if (!plan) return { plan: null };
+      const S = JSON.parse(JSON.stringify(S0)), pics = [];
+      plan.steps.forEach(st => { st.run && st.run(S); pics.push(JSON.parse(JSON.stringify(S.dm || null))); });
+      const says = plan.steps.map(st => { const e = document.createElement('div'); e.innerHTML = st.say; return e.textContent.replace(/\s+/g, ' ').trim(); });
+      // the last picture: its wholes' shaded parts (orange / green / blue)
+      const L = pics[pics.length - 1], codes = L.groups.flatMap(g => g.wh.map(w => w.c)).join('');
+      return { plan: true, kind: plan.kind, n: says.length, says, last: says[says.length - 1], eq0: plan.eq(false), eq1: plan.eq(true), ansC: plan.tr.ans.c, d: plan.tr.ans.d,
+        choices: plan.tr.choices.map(x => [x.c, x.ok]), codes, anim: plan.steps.slice(1).every(st => typeof st.anim === 'function') };
+    }, [text, ans, cfg]);
+    const tag = `mixedfrac "${text.slice(0, 40)}" (${JSON.stringify(cfg)})`;
+    if (!want) { ok(!r.plan, `${tag}: no Show me plan (a plan would not land on the problem's answer)`); continue; }
+    ok(r.plan, `${tag}: Show me has a plan`); if (!r.plan) continue;
+    ok(r.kind === want.kind, `${tag}: plan ${want.kind} (${r.kind})`);
+    ok(r.n === want.n, `${tag}: ${want.n} steps (${r.n}: ${r.says.join(' / ').slice(0, 240)})`);
+    ok(r.last.includes(want.last) && /Why\?/.test(r.last) && /Class echo/.test(r.last), `${tag}: the last step says "${want.last}" with Why and Class echo ("${r.last}")`);
+    const a1 = r.eq1.split('class="eq-a"')[1] || '';
+    ok(!r.eq0.replace(/<[^>]+>/g, '').endsWith(a1.replace(/<[^>]+>/g, '').replace(/^[^>]*>/, '')) && a1.includes(want.ans) && /eq-g/.test(r.eq1), `${tag}: the answer box is empty, then the answer in blue (${r.eq1.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ')})`);
+    const sh = (r.codes.match(/[ogb]/g) || []).length;
+    ok(Math.abs(r.ansC / r.d - ans[0]) < 0.01 && (want.kind === 'D' || sh === r.ansC), `${tag}: the plan lands on the problem's answer, and the last picture shows it (${r.ansC}/${r.d}, ${sh} parts shaded)`);
+    ok(r.choices.length === 3 && r.choices.filter(x => x[1]).length === 1 && r.choices.find(x => x[1])[0] === r.ansC, `${tag}: Try it offers 3 answers, one right (${JSON.stringify(r.choices)})`);
+    ok(r.anim, `${tag}: each step after the first glides from the step before`);
+  }
+  // the shape kit: every shape, any number of parts, cuts into parts of exactly the same area, each label inside its part
+  const k = await p.evaluate(() => {
+    const FS = window.AwsajTK.FS, bad = [];
+    const inside = (P, q) => { let c = false; for (let i = 0, j = P.length - 1; i < P.length; j = i++) { const [xi, yi] = P[i], [xj, yj] = P[j]; if ((yi > q[1]) !== (yj > q[1]) && q[0] < (xj - xi) * (q[1] - yi) / (yj - yi) + xi) c = !c; } return c; };
+    let worst = 0, n = 0;
+    FS.KINDS.map(x => x[0]).forEach(kind => [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 16, 24].forEach(d => {
+      const P = FS.parts(kind, d, 10, 20, 300, 300), A = P.parts.map(q => FS.area(q.poly)), m = A.reduce((a, b) => a + b, 0) / A.length;
+      const e = Math.max(...A.map(a => Math.abs(a - m) / m)); worst = Math.max(worst, e); n++;
+      if (P.parts.length !== d || e > 1e-6) bad.push(`${kind} ${d}: ${P.parts.length} parts, ${e.toExponential(1)}`);
+      if (d > 1) P.parts.forEach((q, i) => { if (!inside(q.poly, q.c)) bad.push(`${kind} ${d}: label ${i} outside`); });
+    }));
+    return { bad, worst, n, kinds: FS.KINDS.map(x => x[0]).join(',') };
+  });
+  ok(k.kinds === 'bar,circle,square,triangle,hexagon' && k.n === 65 && !k.bad.length, `the shape kit: ${k.n} cuts (5 shapes, 1 to 24 parts) all exactly equal, every label inside its part (worst ${k.worst.toExponential(1)}; ${k.bad.slice(0, 4).join('; ')})`);
+  // Try it on the live tool: 2 3/4 + 1 2/4: shade 2 3/4 (step 1), add 1 2/4 in green (step 2), a wrong answer, then the right one
+  const t = await p.evaluate(async ([C]) => {
+    const c = eval(C)('mixedfrac'), d = c.def, sleep = ms => new Promise(r => setTimeout(r, ms)), out = {}, msgs = [];
+    const t0 = c.toast; c.toast = m => { msgs.push(m); t0(m); };
+    const set = (cfg, P) => { const S = d.init(Object.assign({ k: 'mixedfrac' }, cfg), c); S.col = {}; S.ink = []; Object.keys(c.s).forEach(k => delete c.s[k]); Object.assign(c.s, S); c.start = JSON.stringify(c.s); c.dplan = d.demo(c, P); c.stp = null; c.mode = 'try'; c.draw(); };
+    const card = () => [...c.v.box.querySelectorAll('svg text')].map(x => x.textContent).join(' ');
+    const tap = async i => { const el = c.v.box.querySelector(`[data-part="${i}"]`); if (el) d.tap(c, el, el.getBoundingClientRect()); await sleep(30); return !!el; };
+    set({ whole: 4, num: 1, den: 4 }, { text: 'Find 2 3/4 + 1 2/4.', ans: [4.25], gives: [] }); await sleep(60);
+    out.s1 = [c.s.tr.st, /Step 1 of 3: shade 2 3\/4 in orange/.test(card()), c.v.box.querySelectorAll('[data-part]').length, /eq-a[^>]*>\?/.test(c.v.mrow.innerHTML)];
+    for (let i = 0; i < 11; i++) await tap(i);
+    out.s2 = [c.s.tr.st, /Step 2 of 3: add the second number in green/.test(card())];
+    let n0 = msgs.length; await tap(0); out.s2wrong = [c.s.tr.st, msgs.length > n0];
+    for (let i = 11; i < 17; i++) await tap(i);
+    out.s3 = [c.s.tr.st, /Step 3 of 3: pick the answer/.test(card()), !!c.root.querySelector('[data-ck="pick"]')];
+    const pick = v => { const bt = [...c.root.querySelectorAll('[data-ck="pick"] button')].find(x => +x.dataset.cv === v); if (bt) bt.click(); return !!bt; };
+    n0 = msgs.length; out.wrongPick = [pick(13), c.s.tr.done, msgs.length > n0]; await sleep(60);
+    out.rightPick = [pick(17), c.s.tr.done]; await sleep(60);
+    out.end = [/Yes!/.test(card()), /4 1\/4/.test(card()), c.v.mrow.innerHTML.includes('eq-a') && !/eq-a[^>]*>\?/.test(c.v.mrow.innerHTML), d.shows(c).includes('4 1/4')];
+    // a shape and the view, on the same steps: circles keep the parts and the answer; Both writes the two sentences
+    c._fsShp = 'circle'; c._fsView = 'both'; c.draw(); await sleep(60);
+    out.circ = [c.v.box.querySelectorAll('[data-part]').length, d.summary(c).shape, /Mixed counts wholes, then parts: 1, 2, 3, 4 wholes and 1 fourth\./.test(card()), /Improper counts every part: 1, 2, 3 … 17 fourths\./.test(card()), c.s.tr.done];
+    c._fsView = 'improper'; c.draw(); await sleep(40);
+    out.imp = [...c.v.box.querySelectorAll('svg text')].map(x => x.textContent.trim()).filter(x => /^\d+$/.test(x)).map(Number).sort((a, b) => a - b).slice(-1)[0];
+    c._fsShp = null; c._fsView = null; c.draw(); await sleep(40);
+    // the pills over the picture: a shape pill draws the tool in it and keeps the pick (one key, no student data)
+    const pill = c.root.querySelector('.fs-pill[data-fs="triangle"]'); out.pill = !!pill; if (pill) { pill.click(); await sleep(60); }
+    out.pick = [d.summary(c).shape, localStorage.getItem('awsajTK:fracShape')];
+    c._fsShp = null; localStorage.removeItem('awsajTK:fracShape'); c.draw();
+    // no plan (a compare problem): the free tool
+    set({ whole: 2, num: 1, den: 3 }, { text: 'Which is greater, 2 1/3 or 1 2/3 ?', ans: [], gives: [] }); await sleep(40);
+    out.free = [!c.dplan, c.v.box.querySelectorAll('[data-part]').length > 0];
+    return out;
+  }, [C]);
+  ok(t.s1[0] === 1 && t.s1[1] && t.s1[2] >= 16 && t.s1[3], `mixedfrac Try it: step 1 asks to shade 2 3/4 in orange, the answer is a "?" (${t.s1})`);
+  ok(t.s2[0] === 2 && t.s2[1], `mixedfrac Try it: 11 orange parts go on to step 2, add 1 2/4 in green (${t.s2})`);
+  ok(t.s2wrong[0] === 2 && t.s2wrong[1], `mixedfrac Try it: a tap on an orange part in step 2 says why (${t.s2wrong})`);
+  ok(t.s3[0] === 3 && t.s3[1] && t.s3[2], `mixedfrac Try it: 6 green parts go on to step 3, pick the answer (${t.s3})`);
+  ok(t.wrongPick[0] && !t.wrongPick[1] && t.wrongPick[2], `mixedfrac Try it: a wrong answer is not taken, a toast says look again (${t.wrongPick})`);
+  ok(t.rightPick[0] && t.rightPick[1] && t.end.every(Boolean), `mixedfrac Try it: 4 1/4 finishes it: Yes!, the answer in blue (${t.rightPick} ${t.end})`);
+  ok(t.circ[0] === 20 && t.circ[1] === 'circle' && t.circ[2] && t.circ[3] && t.circ[4], `mixedfrac: in circles the same 5 wholes of 4 parts, and Both writes how each is counted (${t.circ})`);
+  ok(t.imp === 17, `mixedfrac: Improper numbers every counted part, 1 to 17 (${t.imp})`);
+  ok(t.pill && t.pick[0] === 'triangle' && t.pick[1] === '"triangle"', `mixedfrac: the Triangles pill draws triangles and the pick is kept for the fraction tools (${t.pick})`);
+  ok(t.free.every(Boolean), `mixedfrac: a problem with no plan opens the free tool (${t.free})`);
+  // the other fraction tools: the same shape pick, the same parts and taps (fraction bar, wall, fraction of an amount, equal parts)
+  const o = await p.evaluate(async () => {
+    const T = window.AwsajTK, sleep = ms => new Promise(r => setTimeout(r, ms)), out = {};
+    const live = k => T.live().find(x => x.def === T.defs[k] && x.root.isConnected);
+    const load = (k, cfg) => { const c = live(k), d = c.def, S = d.init(Object.assign({ k }, cfg), c); S.col = {}; S.ink = []; S.rev = S.rev || {}; Object.keys(c.s).forEach(x => delete c.s[x]); Object.assign(c.s, S); c.start = JSON.stringify(c.s); c.dplan = null; c.mode = 'try'; c.draw(); return c; };
+    localStorage.setItem('awsajTK:fracShape', JSON.stringify('circle'));
+    window.AwsajAplus.openTool('fractionbar'); await sleep(500);
+    let c = load('fractionbar', { den: 4, shaded: 11 }); await sleep(60);
+    out.fb = [c.def.summary(c).drawn, c.v.box.querySelectorAll('path.fb-part').length, c.v.box.querySelectorAll('path.fb-part.on').length];
+    const el = c.v.box.querySelector('[data-i="0:11"]'); if (el) c.def.tap(c, el); await sleep(30); out.fbTap = c.def.summary(c).shaded;
+    c._fsView = 'both'; c.draw(); await sleep(30);
+    const tx = [...c.v.box.querySelectorAll('svg text')].map(x => x.textContent).join(' ');
+    out.fbView = [/1 whole/.test(tx), /Mixed counts wholes, then parts: 1, 2, 3 wholes\./.test(tx), /Improper counts every part: 1, 2, 3 … 12 fourths\./.test(tx)];
+    c._fsView = null; c._fsShp = 'bar'; c.draw(); out.fbBar = c.v.box.querySelectorAll('rect.fb-part').length; c._fsShp = null;
+    window.AwsajAplus.openTool('fractionstrips'); await sleep(500);
+    c = load('fractionstrips', { dens: [1, 2, 4, 8], shade: { 4: 3 }, line: '3/4' }); await sleep(60);
+    out.fs = [c.def.summary(c).drawn, c.v.box.querySelectorAll('path.fs-p').length, c.v.box.querySelectorAll('path.fs-rl').length, c.def.summary(c).aligned.join(',')];
+    window.AwsajAplus.openTool('fracamount'); await sleep(500);
+    c = load('fracamount', { total: 12, num: 2, den: 3, answer: 8 }); await sleep(60);
+    out.fa = [c.def.summary(c).shape, c.v.box.querySelectorAll('path[data-pt]').length];
+    window.AwsajAplus.openTool('partition'); await sleep(500);
+    c = load('partition', { parts: 4 }); await sleep(60);
+    out.pt = [c.s.sh, c.def.summary(c).pieces.every(x => x.equal)];
+    c = load('partition', { shape: 'rectangle', parts: 4 }); out.pt2 = c.s.sh;
+    localStorage.removeItem('awsajTK:fracShape');
+    return out;
+  });
+  ok(o.fb[0] === 'circle' && o.fb[1] === 12 && o.fb[2] === 11, `fraction bars open in the teacher's pick (circles): 3 circles of 4 parts, 11 shaded (${o.fb})`);
+  ok(o.fbTap === 12, `fraction bars: a tap on a circle's part shades it (${o.fbTap})`);
+  ok(o.fbView.every(Boolean), `fraction bars past 1 whole: Both labels each full whole and writes how each is counted (${o.fbView})`);
+  ok(o.fbBar === 12, `fraction bars: the Bars pick draws bars again (${o.fbBar})`);
+  ok(o.fs[0] === 'circle' && o.fs[1] === 15 && o.fs[2] === 4 && o.fs[3] === '4,8', `fraction wall in circles: 15 parts, the line a ray in each strip, 3/4 = 6/8 ringed (${o.fs})`);
+  ok(o.fa[0] === 'circle' && o.fa[1] === 3, `fraction of an amount in a circle of 3 equal parts (${o.fa})`);
+  ok(o.pt[0] === 'circle' && o.pt[1] && o.pt2 === 'rectangle', `equal parts: a set-up with no shape takes the pick (circle), a set-up's own shape stays (${o.pt} ${o.pt2})`);
+  ok(!p.errs.length, `mixed numbers and the shape kit: no console errors (${p.errs.join(' | ').slice(0, 200)})`);
+  await ctx.close();
+}
+
 // ---------------------------------------------------------------- screenshots for Tim (1366 x 768, normal and A+ x2)
 async function shots(b) {
   if (!SHOTS) return;
@@ -852,7 +993,7 @@ async function shots(b) {
 (async () => {
   const t0 = Date.now();
   const b = await chromium.launch();
-  try { await frame(b); await load(b); await steps(b); await clearBtn(b); await bundlesDemo(b); await cubeDemo(b); await stickDemo(b); await barBuilderDemo(b); await compareDemo(b); await shots(b); } finally { await b.close(); }
+  try { await frame(b); await load(b); await steps(b); await clearBtn(b); await bundlesDemo(b); await cubeDemo(b); await stickDemo(b); await barBuilderDemo(b); await compareDemo(b); await mixedFracDemo(b); await shots(b); } finally { await b.close(); }
   console.log(`\n${passes} passed, ${fails} failed (${Math.round((Date.now() - t0) / 1000)} s)`);
   if (fails) { console.log(failList.map(x => ' - ' + x).join('\n')); process.exit(1); }
 })();
