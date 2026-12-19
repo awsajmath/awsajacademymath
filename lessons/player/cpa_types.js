@@ -13021,14 +13021,15 @@
           const n = pick(true), d = pick(false); if (n === undefined || d === undefined) return null;
           it.push({ k: 'f', n, d, x: (l.x1 + l.x2) / 2, x1: l.x1 });
         }
-        T.filter(x => !usedT.has(x) && /^\d{1,2}$/.test(x.s) && Math.abs(x.y - ry) < 14).forEach(x => { usedT.add(x); it.push({ k: 'w', v: +x.s, x: x.x }); });
+        const ix0 = Math.min(...it.map(q => q.x1 != null ? q.x1 : q.x)) - 70, ix1 = Math.max(...it.map(q => q.x)) + 70;   // a whole number sits just before a fraction (not in a wall beside it)
+        T.filter(x => !usedT.has(x) && /^\d{1,2}$/.test(x.s) && Math.abs(x.y - ry) < 14 && x.x > ix0 && x.x < ix1).forEach(x => { usedT.add(x); it.push({ k: 'w', v: +x.s, x: x.x }); });
         it.sort((a, b) => a.x - b.x);
         const terms = []; let want = 'f';
         for (let i = 0; i < it.length; i++) { const q = it[i];
           if (want === 'f') { if (q.k === 'w') { const f = it[i + 1]; if (!f || f.k !== 'f') return null; terms.push({ w: q.v, n: f.n, d: f.d }); i++; } else if (q.k === 'f') terms.push({ w: 0, n: q.n, d: q.d }); else return null; want = '='; }
           else { if (q.k !== '=') return null; want = 'f'; } }
         if (want !== '=' || terms.length < 2) return null;
-        rows.push({ terms, mult: null, y: ry });
+        rows.push({ terms, mult: null, y: ry, xa: (it[0].x1 != null ? it[0].x1 : it[0].x) - 30, xb: it[it.length - 1].x + 60 });
       }
       // × / ÷ arrows: "×3" given, or "×" with a box after it (the card asks for it); anything else left near the equation: unsure
       const ar = T.filter(x => !usedT.has(x) && /^[×÷]\s*\d*$/.test(x.s));
@@ -13036,8 +13037,9 @@
         if (k == null) { const b = B.find(x => !usedB.has(x) && Math.abs(x.y - a.y) < 14 && x.x > a.x && x.x - a.x < 60); if (!b) return null; usedB.add(b); }
         if (rows.length !== 1) return null; const m = rows[0].mult; const op = a.s[0];
         if (m && (m.op !== op || m.k !== k)) return null; rows[0].mult = { op, k }; }
-      if (B.some(x => !usedB.has(x) && rows.some(r => Math.abs(x.y - r.y) < 70))) return null;
-      if (T.some(x => !usedT.has(x) && /\d|[?=]/.test(x.s) && rows.some(r => Math.abs(x.y - r.y) < 60))) return null;
+      const near = (x, dy) => rows.some(r => Math.abs(x.y - r.y) < dy && x.x > r.xa && x.x < r.xb);
+      if (B.some(x => !usedB.has(x) && near(x, 70))) return null;
+      if (T.some(x => !usedT.has(x) && /\d|[?=]/.test(x.s) && near(x, 60))) return null;
     }
     return rows;
   }
@@ -13073,20 +13075,20 @@
       if (k !== row.mult.k || (row.mult.op === '×') !== ((x.d != null ? x.d : x.dd) > g.d)) return null; } }
     return { g, t, w };
   }
-  // a double number line from lo to hi: top in p parts, bottom in q parts; o.marks [{line: 0 | 1, at (in parts), lab, col}], o.gold [{from: line, at, to}]
-  function efNL(lo, hi, p, q, o) {
-    o = o || {}; const W = 640, x0 = 40, x1 = W - 40, Y = [70, 190], X = v => x0 + (v - lo) / (hi - lo) * (x1 - x0); let s = '';
-    [p, q].forEach((n, li) => { const y = Y[li], tot = n * (hi - lo);
+  // number lines from lo to hi, one under the other: ds the parts in each whole on each line (top first); o.marks [{line, at (in wholes from lo), lab, col | q}], o.gold [{at}]
+  function efNL(lo, hi, ds, o) {
+    o = o || {}; const W = 640, x0 = 40, x1 = W - 40, n = ds.length, Y = ds.map((_, i) => n === 2 ? 70 + 120 * i : 70 + 108 * i), X = v => x0 + (v - lo) / (hi - lo) * (x1 - x0); let s = '';
+    ds.forEach((dn, li) => { const y = Y[li], tot = dn * (hi - lo);
       s += `<line x1="${x0 - 10}" x2="${x1 + 10}" y1="${y}" y2="${y}" stroke="${INK}" stroke-width="3"/>`;
-      for (let i = 0; i <= tot; i++) { const x = X(lo + i / n), big = i % n === 0; s += `<line x1="${x}" x2="${x}" y1="${y - (big ? 14 : 9)}" y2="${y + (big ? 14 : 9)}" stroke="${INK}" stroke-width="${big ? 3 : 2}"/>`;
-        if (big) s += txt(x, li ? y + 34 : y - 32, lo + i / n, { size: 22 }); } });
-    (o.gold || []).forEach(g => { const x = X(lo + g.at); s += `<line x1="${x}" x2="${x}" y1="${Y[0]}" y2="${Y[1]}" stroke="${GOLD}" stroke-width="3" stroke-dasharray="7 5"/>`; });
+      for (let i = 0; i <= tot; i++) { const x = X(lo + i / dn), big = i % dn === 0; s += `<line x1="${x}" x2="${x}" y1="${y - (big ? 14 : 9)}" y2="${y + (big ? 14 : 9)}" stroke="${INK}" stroke-width="${big ? 3 : 2}"/>`;
+        if (big) s += txt(x, li ? y + 34 : y - 32, lo + i / dn, { size: 22 }); } });
+    (o.gold || []).forEach(g => { const x = X(lo + g.at); s += `<line x1="${x}" x2="${x}" y1="${Y[0]}" y2="${Y[n - 1]}" stroke="${GOLD}" stroke-width="3" stroke-dasharray="7 5"/>`; });
     (o.marks || []).forEach(m => { const x = X(lo + m.at), y = Y[m.line];
       s += `<circle cx="${x}" cy="${y}" r="8" fill="${m.q ? '#fff' : m.col}" stroke="${m.q ? GOLD : INK}" stroke-width="2.5"/>`;
       const ly = m.line ? y + 36 : y - 34;
       s += m.q ? `<rect x="${x - 18}" y="${ly - 18}" width="36" height="36" rx="6" fill="#FFE08A" stroke="${GOLD}" stroke-width="2"/>` + txt(x, ly + 1, '?', { size: 22, fill: '#6E4300' })
         : `<rect x="${x - (m.lab.length > 4 ? 46 : 36)}" y="${ly - 17}" width="${m.lab.length > 4 ? 92 : 72}" height="34" rx="6" fill="${m.col === RED ? '#FDECEC' : '#E8F0FB'}" stroke="${m.col}" stroke-width="2.4"/>` + txt(x, ly + 1, m.lab, { size: 19, fill: m.col }); });
-    return svg(W, 250, s);
+    return svg(W, Y[n - 1] + 60, s);
   }
   // the fraction and its partner with gold arrows over and under: g {w, n, d}, h {n, d} (null: ?), top / bot: the arrow labels
   function efArrows(g, h, top, bot) {
@@ -13103,8 +13105,9 @@
   }
   // bars the same length: rows [{d, sub, shade (cells), groups (thick gold outline every k cells)}], line: the gold line at that part of the width
   function efBars(rows, line) {
-    const LW = 20, W = 640, BW = W - 40, BH = 54, GAP = 22; let s = '', y = 12;
+    const labs = rows.some(r => r.lab), LW = labs ? 96 : 20, W = 640, BW = W - LW - 20, BH = 54, GAP = 22; let s = '', y = 12;
     rows.forEach(r => { const sub = r.sub || 1, n = r.d * sub, cw = BW / n;
+      if (r.lab) s += txt(LW / 2, y + BH / 2 + 1, r.lab, { size: 26, fill: /\?/.test(r.lab) ? '#6E4300' : RED });
       for (let i = 0; i < n; i++) s += `<rect x="${LW + i * cw}" y="${y}" width="${cw}" height="${BH}" fill="${i < (r.shade || 0) ? ASF_BS : '#fff'}"/>`;
       for (let i = 1; i < n; i++) { const xx = LW + i * cw; s += i % sub ? `<line x1="${xx}" x2="${xx}" y1="${y}" y2="${y + BH}" stroke="${GOLD}" stroke-width="2.4" stroke-dasharray="6 4"/>` : `<line x1="${xx}" x2="${xx}" y1="${y}" y2="${y + BH}" stroke="${INK}" stroke-width="2.6"/>`; }
       s += `<rect x="${LW}" y="${y}" width="${BW}" height="${BH}" fill="none" stroke="${INK}" stroke-width="3.5"/>`;
@@ -13113,11 +13116,43 @@
     if (line != null) { const xx = LW + line * BW; s += `<line x1="${xx}" x2="${xx}" y1="4" y2="${y - GAP + 8}" stroke="${GOLD}" stroke-width="4" stroke-dasharray="9 5"/>`; }
     return svg(W, y - GAP + 12, s);
   }
+  // fraction strip sets stop at twelfths (no 1/7, 1/9 or 1/11 pieces)
+  const EF_STRIP = new Set([2, 3, 4, 5, 6, 8, 10, 12]), efStrip = (...ds) => ds.every(x => EF_STRIP.has(x));
+  const efS = n => n === 1 ? '' : 's';
+  // Make it when the pieces are not in a strip set: fold paper strips (up to sixths) or towers of cubes; ks the multipliers (null: the card asks for it), to the new denominators
+  function efMakeMul(a, b, ks, to) {
+    if (ks.length === 1) { const k = ks[0];
+      if (b <= 6) return [{ text: `Fold a paper strip into ${b} equal parts. Color ${a} part${efS(a)}.` },
+        { text: k ? `Fold every part into ${k}. Count the small parts, and the colored ones.` : `Fold every part again into equal parts, until there are ${to[0]} parts. Count the colored ones.` }];
+      if (b > 12) return null;
+      return [{ text: k ? `Make ${b} towers of ${k} cubes. Color ${a} tower${efS(a)}.` : `Make ${b} towers with the same number of cubes, ${to[0]} cubes in all. Color ${a} tower${efS(a)}.` },
+        { text: k ? 'Count all the cubes, and the colored cubes.' : 'Count the cubes in 1 tower, and all the colored cubes.' }]; }
+    if (b > 6 || ks.some(k => !k)) return null;
+    const ord = ['second', 'third', 'fourth'];
+    return [{ text: `Fold ${ks.length + 1} paper strips the same length into ${b} equal parts. Color ${a} part${efS(a)} of the top strip.` },
+      { text: `Fold each part ${ks.map((k, i) => `of the ${ord[i]} strip into ${k}`).join(' and ')}. Count the small parts up to the end of the color.` }];
+  }
+  const efMakeDiv = (a, d, k) => [{ text: `Make ${a} counters and ${d} counters. Put each set in ${k ? `groups of ${k}` : 'equal groups of the same size'}.` }, { text: 'Count the groups in each set.' }];
+  // the card's 2 bars: the top bar's parts and the bottom bar's parts (its rects plus the dashed cuts in them), or null
+  function efBarDen(el) {
+    if (!el || !el.querySelectorAll) return null;
+    for (const S of el.querySelectorAll('svg svg')) {
+      if (S.closest && S.closest('.answer, .cpa-pill, .ps-layer')) continue;
+      const R = [...S.querySelectorAll('rect')].filter(e => !e.hasAttribute('rx') && +e.getAttribute('height') >= 30 && +e.getAttribute('width') >= 20);
+      const ys = [...new Set(R.map(e => +e.getAttribute('y')))].sort((x, y) => x - y);
+      if (ys.length !== 2) continue;
+      const top = R.filter(e => +e.getAttribute('y') === ys[0]).length, bot = R.filter(e => +e.getAttribute('y') === ys[1]).length;
+      const cuts = [...S.querySelectorAll('line')].filter(e => e.hasAttribute('stroke-dasharray') && +e.getAttribute('x1') === +e.getAttribute('x2') && Math.abs(+e.getAttribute('y1') - ys[1]) < 4).length;
+      if (top < 2 || bot !== top || cuts % bot) continue;
+      return { top, bot: bot + cuts };
+    }
+    return null;
+  }
   T.push({ id: 'equivalent-fractions', match(t, ctx) {
     ctx = ctx || {};
     const G = String(ctx.grade || (window.LESSON || {}).grade || '').toUpperCase(), L = String((window.LESSON || {}).id || '').toLowerCase().replace(/_/g, '-'), quick = ctx.mode === 'quick';
     if (!/^G[1-5]$/.test(G)) return null;
-    if (/decimal|percent|tenths|hundredths|thousandths|ratio/.test(L) || !quick && /money|measure|mass|capacit|length|time|angle|pie-chart|express|operator|multiply|divide|convert/.test(L)) return null;   // a Warm-up or Check item is its own review
+    if (!quick && /decimal|percent|tenths|hundredths|thousandths|ratio/.test(L) || !quick && /money|measure|mass|capacit|length|time|angle|pie-chart|express|operator|multiply|divide|convert/.test(L)) return null;   // a Warm-up or Check item is its own review
     let w = (ctx.el ? asfWords(ctx.el) : t) || t;
     w = w.replace(/^[^\w★?\/]*★*\s*/, '').replace(/\s+([.,!?:])(?!\d)/g, '$1').replace(/\s+/g, ' ').trim();
     if (/True|False|\bYes|\bNo\b|Circle|Explain|\bsays?\b|agree|right\?|correct|mistake|wrong|Why|Which|choose|could|Colou?r|Draw|Order|greater|smaller|bigger|less than|more than|[<>×÷%]|\d\.\d|\bof \d|\bpoint\b|Count on|arrow|because|reason|What does/i.test(w.replace(/in line with which|Show the × arrows\.|at the same point/gi, ''))) return null;
@@ -13129,16 +13164,30 @@
       let W0 = +(m[1] || m[4] || 0), a = +(m[2] || m[5] || m[7] || m[9]), d = m[3] || m[6] ? +(m[3] || m[6]) : EF_W[m[8] || m[10]];
       if (!d || (m[8] || m[10]) && ASF_N[d] && !ASF_N[d].includes(m[8] || m[10])) return null;
       const h = efGcd(a, d); if (h < 2 || a >= d || d > 100) return null;
-      const s = `${a}/${d}`, wh = W0 ? `The whole number ${W0} stays the same. ` : '', fa = efFactors(a), fd = efFactors(d);
+      const s = `${a}/${d}`, wh = W0 ? `The whole number ${W0} stays the same. ` : '', fa = efFactors(a), fd = efFactors(d), word = m[8] || m[10];
       const bars = d <= 24 ? () => efBars([{ d, shade: a, groups: h }]) : null;
-      const make = d <= 24 ? [{ text: `${wh}Make ${s} with ${efPcs(d)} fraction strip pieces, under a 1 whole strip.`, pic: () => asfStrips([Array.from({ length: a }, () => ({ d, col: 1 }))]) },
+      if (quick) return { type: 'equivalent-fractions', kind: 'simplify', make: [], see: [{ text: !bars ? `${wh}Find the biggest number that divides ${a} and ${d}. Divide the numerator and the denominator by it.`
+        : word ? `The bar shows ${a} ${word}. The gold rings put the parts in equal groups. Count the groups, and the shaded groups.`
+        : `${wh}The gold rings put the parts in equal groups of the same size. Divide the numerator and the denominator by the number in each group.`, pic: bars }] };
+      // the card's 2 sets of boxes (12/16 = [ ]/[ ] = [ ]/[ ]): divide by a small common factor, then again
+      const cr = ctx.el ? efEqRead(ctx.el) : undefined, sp = efFactors(h).find(x => x > 1);
+      const two = d <= 24 && sp < h && cr && cr.length === 1 && cr[0].terms.length === 3 && cr[0].terms[0].n === a && cr[0].terms[0].d === d && !cr[0].terms[0].w && cr[0].terms.slice(1).every(f => f.n == null && f.d == null);
+      const make = efStrip(d, d / h) ? [{ text: `${wh}Make ${s} with ${efPcs(d)} fraction strip pieces, under a 1 whole strip.`, pic: () => asfStrips([Array.from({ length: a }, () => ({ d, col: 1 }))]) },
         { text: 'Find the biggest strip pieces of one size that cover the same length, with no gaps. Count them.' }]
+        : d <= 24 ? (two ? efMakeDiv(a, d, sp) : efMakeDiv(a, d, h)).map((x, i) => i ? x : { text: wh + x.text })
         : [{ text: `${wh}Write the factors of ${a} and of ${d} on cards.` }, { text: 'Find the cards that are in both sets.' }];
-      const see = [{ text: `${wh}List the factors. ${a}: ${fa.join(', ')}. ${d}: ${fd.join(', ')}.` },
+      let see;
+      if (two) { const k2 = h / sp;
+        see = [{ text: `Draw a bar in ${d} equal parts. Shade ${a} parts.`, pic: () => efBars([{ d, shade: a }]) },
+          { text: `${sp} is a common factor of ${a} and ${d}. Divide the numerator and the denominator by ${sp}.`, pic: () => efArrows({ w: 0, n: a, d }, { n: null, d: null }, `÷ ${sp}`, `÷ ${sp}`) },
+          { text: `Look at the new fraction. Is there a common factor left? Divide by ${k2}${k2 === sp ? ' again' : ''}.`, pic: () => efArrows({ w: 0, n: null, d: null }, { n: null, d: null }, `÷ ${k2}`, `÷ ${k2}`) },
+          { text: 'So write both fractions. The last one is the simplest form.' }];
+      } else if (bars) see = [{ text: `${wh}Draw a bar in ${d} equal parts. Shade ${a} parts.`, pic: () => efBars([{ d, shade: a }]) },
+        { text: `${h} is a common factor of ${a} and ${d}. Ring the parts in groups of ${h}.`, pic: bars },
+        { text: `Divide the numerator and the denominator by ${h}.`, pic: () => efArrows({ w: W0, n: a, d }, { n: null, d: null }, `÷ ${h}`, `÷ ${h}`) }];
+      else see = [{ text: `${wh}Find the factors of ${a}: ${fa.join(', ')}.` }, { text: `Find the factors of ${d}: ${fd.join(', ')}.` },
         { text: `The biggest number in both lists is ${h}. Divide the numerator and the denominator by ${h}.`, pic: () => efArrows({ w: W0, n: a, d }, { n: null, d: null }, `÷ ${h}`, `÷ ${h}`) }];
-      if (bars) see.splice(1, 0, { text: `On the bar, ${s} is shaded. Each gold group is ${h} parts.`, pic: bars });
-      see.push({ text: W0 ? `So write ${W0} and the simplest fraction.` : 'So write the fraction in its simplest form.' });
-      if (quick) return { type: 'equivalent-fractions', kind: 'simplify', make: [], see: [{ text: `${wh}Find the biggest number that divides ${a} and ${d}. Divide the numerator and the denominator by it.`, pic: bars }] };
+      if (!two) see.push({ text: `So write ${W0 ? `${W0} and the new fraction` : 'the new fraction'}. Check: no common factor is left.` });
       return { type: 'equivalent-fractions', kind: 'simplify', make, see };
     }
     /* ---- any: "Write three fractions equivalent to 4/7.", "Write one fraction equal to 4/6.", "Write 2 fractions that simplify to 2/5." */
@@ -13146,10 +13195,13 @@
     if (m) {
       const a = +m[2], d = +m[3], k = { one: 1, a: 1, two: 2, 2: 2, three: 3, 3: 3 }[m[1]]; if (a >= d || d > 12 || a < 1) return null;
       const s = `${a}/${d}`, many = k > 1;
-      return ret('any', [{ text: `Make ${s} with ${a === 1 ? `a ${efPcs(d)} fraction strip piece` : `${efPcs(d)} fraction strip pieces`}, under a 1 whole strip.`, pic: () => asfStrips([Array.from({ length: a }, () => ({ d, col: 1 }))]) },
-        { text: `Under ${a === 1 ? 'it' : 'them'}, put smaller pieces of one size that make the same length.${many ? ' Try another size too.' : ''}` }],
+      const make = efStrip(d, 2 * d) && (!many || efStrip(3 * d) || efStrip(4 * d)) ? [{ text: `Make ${s} with ${a === 1 ? `a ${efPcs(d)} fraction strip piece` : `${efPcs(d)} fraction strip pieces`}, under a 1 whole strip.`, pic: () => asfStrips([Array.from({ length: a }, () => ({ d, col: 1 }))]) },
+        { text: `Under ${a === 1 ? 'it' : 'them'}, put smaller pieces of one size that make the same length.${many ? ' Try another size too.' : ''}` }]
+        : [{ text: `Make ${d} towers of 2 cubes. Color ${a} tower${efS(a)}.` }, { text: `Count all the cubes, and the colored cubes.${many ? ' Try towers of 3 too.' : ''}` }];
+      return ret('any', make,
         [{ text: `Draw a bar in ${d} equal parts. Shade ${a} part${a === 1 ? '' : 's'}.`, pic: () => efBars([{ d, shade: a }]) },
-          { text: `Split every part into the same number of equal parts. The shaded length stays the same. This is the same as multiplying the numerator and the denominator by the same number.` },
+          { text: 'Split every part into 2 equal parts. The shaded length stays the same.', pic: () => efBars([{ d, sub: 2, shade: 2 * a }]) },
+          { text: 'This is the same as multiplying the numerator and the denominator by 2.' },
           { text: many ? `So multiply by 2, then by 3${k > 2 ? ', then by 4' : ''}. Write the fractions.` : 'So pick a number, like 2. Multiply the numerator and the denominator by it. Write the fraction.' }]);
     }
     /* ---- the equations */
@@ -13169,7 +13221,7 @@
       // the words before the equation (or before the picture's equation): only these sentences
       const OK = [/^Complete(?: the (?:equivalent (?:improper )?fractions?|family|fractions equivalent to (\d{1,2})\/(\d{1,2})))?[.:]?\s*/, /^Use the (?:bars?|number lines?|double number line|fraction wall)(?: to (?:help|complete the family))?\.\s*/, /^Use the fraction wall to complete the family\.\s*/,
         /^Find the fractions at the same point\.\s*/, /^Write the missing numbers?\.\s*/, /^Shade the bottom bar(?: to show the same amount)?\.\s*/, /^Split each part\.\s*/, /^Count the equal divisions\.\s*/,
-        /^Find (?:the|a) fraction (?:equal|equivalent) to (\d{1,2})\/(\d{1,2})\.\s*/, /^Read straight (?:down|up)\.\s*/, /^Show the × arrows\.\s*/, /^Multiply\.\s*/, /^Complete the equivalent fraction\.\s*/, /^(Multiply|Divide) the numerator and the denominator by (\d+)\.\s*/, SPLIT, /^Complete\s*(?=\d|\?|\/)/];
+        /^(?:Find|Write) (?:the|a) fraction (?:equal|equivalent) to (\d{1,2})\/(\d{1,2})\.\s*/, /^Look at the fraction wall\.\s*/, /^Read straight (?:down|up)\.\s*/, /^Show the × arrows\.\s*/, /^Multiply\.\s*/, /^Complete the equivalent fraction\.\s*/, /^(Multiply|Divide) the numerator and the denominator by (\d+)\.\s*/, SPLIT, /^Complete\s*(?=\d|\?|\/)/];
       let rest = w, said = [], split = [], k2 = null, eqOf = null, guard = 0;
       while (rest && guard++ < 6) { let hit = false;
         for (const re of OK) { const q = re.exec(rest); if (!q || !q[0]) continue;
@@ -13181,7 +13233,10 @@
       if (!said.length && !/^[\d?\/]/.test(rest)) return null;
       if (/\bfamily\b/.test(w) && !/Complete the family|complete the family/.test(w)) return null;
       if (rest) { rows = efEqText(rest.replace(/\.$/, '')); if (!rows) return null; txtRows = true; }
-      else { rows = ctx.el ? efEqRead(ctx.el) : null; if (!rows) return null; }
+      else { rows = ctx.el ? efEqRead(ctx.el) : null; if (!rows) return null;
+        // 3/4 = [ ]/[ ] under 2 bars: the bottom bar's parts give the new denominator
+        if (rows.length === 1 && !rows[0].mult && /Shade the bottom bar|Use the bars/.test(w)) { const bd = efBarDen(ctx.el), r = rows[0], f0 = r.terms[0];
+          if (bd && r.terms.length === 2 && f0.n != null && f0.d === bd.top && !f0.w && r.terms[1].n == null && r.terms[1].d == null && bd.bot > bd.top) r.terms[1] = { w: 0, n: null, d: bd.bot }; } }
       if (split.length === 1 && !k2) mk = split[0].k;
       if (k2) { mk = k2.k; rows.forEach(r => { if (r.mult && (r.mult.op !== k2.op || (r.mult.k != null && r.mult.k !== k2.k))) rows = null; else r.mult = { op: k2.op, k: k2.k, said: true }; }); if (!rows) return null; }
       if (split.some(x => !x.d)) return null;
@@ -13199,37 +13254,60 @@
     const dens = new Set(); pairs.forEach(p => { dens.add(p.g.d); p.t.forEach(x => dens.add(x.d != null ? x.d : x.dd)); });
     const numberLine = /number-line/.test(L) || inLine || /number line|same point|divisions/i.test(hint);
     let kind;
-    if (numberLine && onlyNum && dens.size === 2 && pairs.every(p => p.t.length === 1) && Math.max(...dens) <= 24 && !hideMult) kind = 'number-line';
-    else if (!numberLine && onlyNum && pairs.length === 1 && !mixedAny && !imp && Math.max(...dens) <= 24 && P0.t.length <= 3 && !hideMult && (/^G[1-3]$/.test(G) || /bar|Split|Shade|wall|family/i.test(hint))) kind = 'bars';
+    if (numberLine && !quick && onlyNum && dens.size === 2 && pairs.every(p => p.t.length === 1) && Math.max(...dens) <= 24 && !hideMult) kind = 'number-line';
+    else if (numberLine && !quick && onlyNum && pairs.length === 1 && P0.t.length > 1 && P0.t.length <= 3 && dens.size === P0.t.length + 1 && !mixedAny && !imp && Math.max(...dens) <= 24 && !hideMult) kind = 'number-line';   // one fraction on 3 or 4 lines
+    else if (!numberLine && onlyNum && pairs.length === 1 && !mixedAny && !imp && Math.max(...dens) <= 24 && P0.t.length <= 3 && !hideMult && (/^G[1-3]$/.test(G) || !quick && P0.t.length > 1 || /bar|Split|Shade|wall|family/i.test(hint))) kind = 'bars';
     else if (/^G[3-5]$/.test(G) && !(numberLine && /number line/i.test(hint))) kind = 'arrows';
     else return null;
     const many = pairs.length > 1 || P0.t.length > 1, numW = many ? 'numerators' : 'numerator';
     if (kind === 'bars') {
-      const a = g0.n, b = g0.d, ts = P0.t.map(x => x.d), s = `${a}/${b}`;
-      const top = { d: b, shade: a }, plain = ts.map(c => c > b ? { d: b } : { d: c }), done = ts.map(c => c > b ? { d: b, sub: c / b } : { d: c });
-      const lay = ts.map(c => `${efPcs(c)} pieces`);
-      const make = [{ text: `Make ${s} with ${a === 1 ? `a ${efPcs(b)} fraction strip piece` : `${efPcs(b)} fraction strip pieces`}, under a 1 whole strip.`, pic: () => asfStrips([Array.from({ length: a }, () => ({ d: b, col: 1 }))]) },
-        { text: `Under ${a === 1 ? 'it' : 'them'}, lay ${cmdList(lay)} until ${ts.length > 1 ? 'each row is' : 'the rows are'} the same length. Count the pieces.` }];
-      const splitT = ts.map((c, i) => c > b ? `Split each part of the ${ts.length > 1 ? ['second', 'third', 'fourth'][i] : 'bottom'} bar into ${c / b} equal parts: ${c} parts.` : `The ${ts.length > 1 ? ['second', 'third', 'fourth'][i] : 'bottom'} bar has ${c} equal parts. Each one is as long as ${b / c} top parts.`).join(' ');
-      const see = [{ text: `Draw ${ts.length + 1} bars the same length. Split the top bar into ${b} equal parts. Shade ${a} part${a === 1 ? '' : 's'}. It shows ${efNm(a, b)}.`, pic: () => efBars([top].concat(plain)) },
-        { text: `${splitT} The gold line shows the end of the shaded length.`, pic: () => efBars([top].concat(done), a / b) },
-        { text: `So count the parts up to the gold line on the ${ts.length > 1 ? 'other bars' : 'bottom bar'}. Write the missing ${numW}.` }];
+      const a = g0.n, b = g0.d, ts = P0.t.map(x => x.d), s = `${a}/${b}`, T = ts.length, N = T + 1, young = /^G[12]$/.test(G);
+      // read up the wall when every new fraction has bigger parts: the given bar at the bottom, the rows by denominator as on the card's wall
+      const rev = ts.every(c => c < b), byDen = ts.map((c, i) => i).sort((i, j) => ts[i] - ts[j]);
+      const gRow = rev ? N - 1 : 0, tRow = ts.map((c, i) => rev ? byDen.indexOf(i) : i + 1);
+      const pos = r => r === 0 ? 'top' : r === N - 1 ? 'bottom' : N === 3 ? 'middle' : ['second', 'third'][r - 1];
+      const lab = c => `?/${c}`, plainR = i => ({ d: 1, lab: lab(ts[i]) }), doneR = i => ts[i] > b ? { d: b, sub: ts[i] / b, lab: lab(ts[i]) } : { d: ts[i], lab: lab(ts[i]) };
+      const pic = (done, line) => () => { const rows = []; rows[gRow] = { d: b, shade: a, lab: s }; ts.forEach((c, i) => { rows[tRow[i]] = done.includes(i) ? doneR(i) : plainR(i); }); return efBars(rows, line); };
+      let make;
+      const ks = ts.map(c => c / b);
+      if (efStrip(b, ...ts)) { const pc = (c, one) => young ? (one ? `a ${asfSg(c)} strip piece` : `${asfSg(c)} pieces`) : (one ? `a ${efPcs(c)} fraction strip piece` : `${efPcs(c)} pieces`);
+        make = [{ text: `Make ${young ? efNm(a, b) : s} with ${a === 1 ? pc(b, true) : young ? `${asfSg(b)} strip pieces` : `${efPcs(b)} fraction strip pieces`}, under a 1 whole strip.`, pic: () => asfStrips([Array.from({ length: a }, () => ({ d: b, col: 1 }))]) },
+          { text: `Under ${a === 1 ? 'it' : 'them'}, lay ${cmdList(ts.map(c => pc(c)))} until ${T > 1 ? 'each row is' : 'the rows are'} the same length. Count the pieces.` }];
+      } else make = ks.every(k => k === Math.round(k) && k > 1) && efMakeMul(a, b, ks, ts);
+      if (!make) return null;
+      const see = [{ text: `Draw ${N} bars the same length. Split the ${pos(gRow)} bar into ${b} equal parts. Shade ${a} part${efS(a)}.${T === 1 ? ` It shows ${efNm(a, b)}.` : ''}`, pic: pic([]) }];
+      const steps = ts.map((c, i) => i).sort((i, j) => rev ? tRow[j] - tRow[i] : tRow[i] - tRow[j]), done = [];
+      steps.forEach(i => { const c = ts[i]; done.push(i); const d0 = done.slice();
+        see.push({ text: c > b ? `Split each part of the ${pos(tRow[i])} bar into ${c / b} equal parts: ${c} parts.` : `Split the ${pos(tRow[i])} bar into ${c} equal parts.`, pic: pic(d0) }); });
+      see.push({ text: `Draw a gold line straight ${rev ? 'up' : 'down'} from the end of the shaded part${efS(a)}.`, pic: pic(done.slice(), a / b) });
+      see.push({ text: `So count the parts before the gold line on the ${T > 1 ? 'other bars' : `${pos(tRow[0])} bar`}. Write the missing ${numW}.` });
       return ret('bars', make, see);
     }
     if (kind === 'number-line') {
-      const ds = [...dens].sort((x, y) => x - y), p = ds[0], q = ds[1];
+      const ds = [...dens].sort((x, y) => x - y), nL = ds.length, p = ds[0], q = ds[1];
       const val = f => f.w + f.n / f.d;
       const lo = Math.min(...pairs.map(pp => Math.floor(val(pp.g) - 1e-9 < 0 ? 0 : (pp.w || 0)))), hi = Math.max(...pairs.map(pp => Math.max(Math.ceil(val(pp.g) - 1e-9), (pp.w || 0) + 1)));
-      if (hi - lo > 3 || q * (hi - lo) > 36) return null;
+      if (hi - lo > 3 || ds[nL - 1] * (hi - lo) > 36) return null;
       const marks = [], gold = [], qs = [];
-      pairs.forEach((pp, i) => { const g = pp.g, at = val(g) - lo, li = g.d === p ? 0 : 1;
-        marks.push({ line: li, at, lab: efFr(g).replace(' ', '\u00a0\u00a0'), col: i ? BLUE : RED }); qs.push({ line: 1 - li, at, q: true }); gold.push({ at }); });
+      pairs.forEach((pp, i) => { const g = pp.g, at = val(g) - lo;
+        marks.push({ line: ds.indexOf(g.d), at, lab: efFr(g).replace(' ', '\u00a0\u00a0'), col: i ? BLUE : RED }); pp.t.forEach(x => qs.push({ line: ds.indexOf(x.d), at, q: true })); gold.push({ at }); });
       const range = `from ${lo} to ${hi}`, gs = pairs.map(pp => efFr(pp.g));
-      const make = [{ text: `Take 2 paper strips the same length. Fold one into ${p} equal parts and the other into ${q} equal parts${hi - lo > 1 ? ' for each whole' : ''}.` },
-        { text: `Lay the strips under each other. Find the fold that lines up with ${cmdList(gs)}. Count the parts.` }];
-      const see = [{ text: `Draw 2 number lines the same length, ${range}. Split each whole into ${p} equal parts on the top line and ${q} equal parts on the bottom line. Mark ${cmdList(gs)}.`, pic: () => efNL(lo, hi, p, q, { marks }) },
-        { text: `Go straight ${pairs.every(pp => pp.g.d === p) ? 'down' : pairs.every(pp => pp.g.d === q) ? 'up' : 'across'} to the other line. The fractions at the same point are equivalent.`, pic: () => efNL(lo, hi, p, q, { marks: marks.concat(qs), gold }) },
-        { text: `So count the parts from ${pairs.some(pp => pp.w) ? 'the whole number' : '0'} to each ? on its line. Write the missing ${numW}.` }];
+      let make, see1, dir;
+      if (nL === 2) {
+        make = [{ text: hi - lo > 1 ? `Make 2 rows of paper strips, 1 strip for each whole. Fold the top strips into ${p} equal parts and the bottom strips into ${q} equal parts.` : `Take 2 paper strips the same length. Fold one into ${p} equal parts and the other into ${q} equal parts.` },
+          { text: `Lay the ${hi - lo > 1 ? 'rows' : 'strips'} under each other. Find the fold that lines up with ${cmdList(gs)}. Count the parts.` }];
+        see1 = `Draw 2 number lines the same length, ${range}. Split each whole into ${p} equal parts on the top line and ${q} equal parts on the bottom line. Mark ${cmdList(gs)}.`;
+        dir = pairs.every(pp => pp.g.d === p) ? 'Go straight down to the other line.' : pairs.every(pp => pp.g.d === q) ? 'Go straight up to the other line.' : pairs.map(pp => `Go straight ${pp.g.d === p ? 'down' : 'up'} from ${efFr(pp.g)}.`).join(' ');
+      } else {
+        const gi = ds.indexOf(g0.d);
+        make = [{ text: `Take ${nL} paper strips the same length. Fold them into ${cmdList(ds.map(String))} equal parts.` },
+          { text: `Lay the strips under each other. Find the folds that line up with ${gs[0]}. Count the parts.` }];
+        see1 = `Draw ${nL} number lines the same length, ${range}. Split them into ${cmdList(ds.map(String))} equal parts, from the top line down. Mark ${gs[0]}.`;
+        dir = `Go straight ${gi === 0 ? 'down' : gi === nL - 1 ? 'up' : 'up and down'} from ${gs[0]} to the other lines.`;
+      }
+      const see = [{ text: see1, pic: () => efNL(lo, hi, ds, { marks }) },
+        { text: `${dir} The fractions at the same point are equivalent.`, pic: () => efNL(lo, hi, ds, { marks: marks.concat(qs), gold }) },
+        { text: `So count the parts from ${pairs.some(pp => pp.w) ? 'the whole number just before each ?' : '0 to each ?'} on its line. Write the missing ${numW}.` }];
       return ret('number-line', make, see);
     }
     // arrows: multiply or divide the numerator and the denominator by the same number (up to 3 missing numbers)
@@ -13237,25 +13315,27 @@
     if (items.length > 3 || (hideMult && items.length > 1)) return null;
     const one = ({ pp, x }) => { const g = pp.g, wh = pp.w ? `The whole number ${pp.w} stays the same. ` : '';
       if (x.both) { const lab = `${x.op} ${x.k}`, V = x.op === '×' ? 'Multiply' : 'Divide';
-        return { t1: `${wh}${V} the numerator ${g.n} by ${x.k}. ${V} the denominator ${g.d} by ${x.k} too.`, pic: () => efArrows(g, { n: null, d: null }, lab, lab), so: 'the new numerator and denominator', up: x.op === '×', k: x.k, q: efFr(g), to: x.op === '×' ? g.d * x.k : g.d / x.k }; }
+        return { t1: `${wh}${V} the numerator ${g.n} by ${x.k}. ${V} the denominator ${g.d} by ${x.k} too.`, tA: `${wh}${V} the numerator ${g.n} by ${x.k}.`, tB: `${V} the denominator ${g.d} by ${x.k} too.`, pic: () => efArrows(g, { n: null, d: null }, lab, lab), so: 'the new numerator and denominator', up: x.op === '×', k: x.k, q: efFr(g), to: x.op === '×' ? g.d * x.k : g.d / x.k }; }
       const byD = x.d != null, from = byD ? g.d : g.n, to = byD ? x.d : x.n, up = to > from, k = up ? to / from : from / to, op = up ? '×' : '÷', lab = hideMult ? `${op} ?` : `${op} ${k}`;
       const nm = byD ? 'denominator' : 'numerator', other = byD ? 'numerator' : 'denominator', h = byD ? { n: null, d: x.d } : { n: x.n, d: null };
       const find = hideMult ? `Find the number: ${from} ${op} ? = ${to}.` : `${from} ${op} ${k} = ${to}.`;
-      return { t1: `${wh}Look at the ${nm}s. ${find} Do the same to the ${other}: ${up ? 'multiply' : 'divide'} ${byD ? g.n : g.d} by ${hideMult ? 'that number' : k}.`, up, k, byD, pic: () => efArrows(g, h, lab, lab), so: hideMult ? `the number on both arrows and the missing ${other}` : `the missing ${other}`, to: byD ? x.d : x.dd, q: `${efFr(g)} = ${efFr(Object.assign({ w: g.w }, h))}` };
+      return { t1: `${wh}Look at the ${nm}s. ${find} Do the same to the ${other}: ${up ? 'multiply' : 'divide'} ${byD ? g.n : g.d} by ${hideMult ? 'that number' : k}.`, tA: `${wh}Look at the ${nm}s. ${find}`, tB: `Do the same to the ${other}: ${up ? 'multiply' : 'divide'} ${byD ? g.n : g.d} by ${hideMult ? 'that number' : k}.`, up, k, byD, pic: () => efArrows(g, h, lab, lab), so: hideMult ? `the number on both arrows and the missing ${other}` : `the missing ${other}`, to: byD ? x.d : x.dd, q: `${efFr(g)} = ${efFr(Object.assign({ w: g.w }, h))}` };
     };
     const S = items.map(one), it0 = items[0], g1 = it0.pp.g, s0 = S[0], gs = items.map(z => efFr(z.pp.g));
     const proper = !it0.pp.w && g1.n < g1.d, fn = g1.n, fd = g1.d;
     const pcs = n => n === 1 ? `a ${efPcs(fd)} fraction strip piece` : `${efPcs(fd)} fraction strip pieces`;
     let make;
-    if (proper && fd <= 12 && s0.to <= 24) make = [{ text: `Make ${fn}/${fd} with ${pcs(fn)}, under a 1 whole strip.`, pic: () => asfStrips([Array.from({ length: fn }, () => ({ d: fd, col: 1 }))]) },
+    if (proper && efStrip(fd, s0.to)) make = [{ text: `Make ${fn}/${fd} with ${pcs(fn)}, under a 1 whole strip.`, pic: () => asfStrips([Array.from({ length: fn }, () => ({ d: fd, col: 1 }))]) },
       { text: s0.up ? `Under ${fn === 1 ? 'it' : 'them'}, lay ${efPcs(s0.to)} pieces until the rows are the same length. Count the pieces.` : `Find bigger pieces, ${efPcs(s0.to)} pieces, that cover the same length. Count them.` }];
+    else if (proper && (make = s0.up ? efMakeMul(fn, fd, [hideMult ? null : s0.k], [s0.to]) : efMakeDiv(fn, fd, hideMult ? null : s0.k))) { /* folds, cubes or counters */ }
     else if (proper || it0.pp.w) make = [{ text: `${it0.pp.w ? `The whole number ${it0.pp.w} stays the same. ` : ''}Fold a paper strip into ${fd} equal parts. Shade ${fn} part${fn === 1 ? '' : 's'}.` },
       { text: s0.up ? 'Fold every part again in the same way. The shaded part stays the same size. Count the parts, and the shaded parts.' : `Put the parts in equal groups${hideMult ? '' : ` of ${s0.k}`}. Count the groups, and the shaded groups.` }];
     else { const ns = Math.ceil(fn / fd); if (ns > 4) return null;
       make = [{ text: `Fold ${ns} paper strips into ${fd} equal parts each. Shade ${fn} parts.` },
         { text: s0.up ? 'Fold every part again in the same way. The shaded part stays the same size. Count the parts in 1 strip, and the shaded parts.' : `Put the parts in equal groups${hideMult ? '' : ` of ${s0.k}`}. Count the groups in 1 strip, and the shaded groups.` }]; }
-    const see = [{ text: s0.t1, pic: s0.pic }];
-    S.slice(1).forEach(z => see.push({ text: `Next, ${z.q}. ${z.t1}`, pic: z.pic }));
+    let see;
+    if (S.length === 2) see = [{ text: s0.tA, pic: s0.pic }, { text: s0.tB, pic: s0.pic }, { text: `Next, ${S[1].q}. ${S[1].tA}`, pic: S[1].pic }, { text: S[1].tB, pic: S[1].pic }];   // 2 equations: one idea a step
+    else { see = [{ text: s0.t1, pic: s0.pic }]; S.slice(1).forEach(z => see.push({ text: `Next, ${z.q}. ${z.t1}`, pic: z.pic })); }
     if (S.length === 1) see.push({ text: s0.up ? 'The fraction stays the same size: the parts get smaller, and there are more of them.' : 'The fraction stays the same size: the parts get bigger, and there are fewer of them.' });
     see.push({ text: S.length === 1 ? `So write ${s0.so}.` : 'So write the missing numbers.' });
     if (quick) return { type: 'equivalent-fractions', kind, make: [], see: [{ text: s0.t1, pic: s0.pic }] };
