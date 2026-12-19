@@ -34,7 +34,7 @@
   "goal": "We find: how A moves to B.",
   "steps": [
    "Start at A. Count the squares right until you reach B.",
-   "A to B: 2 squares right. No other move.",
+   "Count each jump: 1, 2. There is no move up or down.",
    "So the translation is 2 squares right."
   ],
   "why": "A translation slides a point: we count the squares it moves and say which way.",
@@ -66,7 +66,7 @@
   "goal": "We find: how A moves to B.",
   "steps": [
    "Start at A. Count the squares right until you reach B.",
-   "A to B: 3 squares right. No other move.",
+   "Count each jump: 1, 2, 3. There is no move up or down.",
    "So the translation is 3 squares right."
   ],
   "why": "A translation slides a point: we count the squares it moves and say which way.",
@@ -145,7 +145,7 @@
   "goal": "We find: how P moves to Q.",
   "steps": [
    "Start at P. Any squares right or left? No.",
-   "Count the squares up or down to Q: 4 squares up.",
+   "Q is above P. Count the squares up to Q: 1, 2, 3, 4.",
    "So the translation is 4 squares up."
   ],
   "why": "A translation slides a point: we count the squares it moves and say which way.",
@@ -177,7 +177,7 @@
   "goal": "We find: how A moves to B.",
   "steps": [
    "Start at A. Count the squares right until you reach B.",
-   "A to B: 4 squares right. No other move.",
+   "Count each jump: 1, 2, 3, 4. There is no move up or down.",
    "So the translation is 4 squares right."
   ],
   "why": "A translation slides a point: we count the squares it moves and say which way.",
@@ -192,7 +192,7 @@
   "goal": "We find: how C moves to D.",
   "steps": [
    "Start at C. Any squares right or left? No.",
-   "Count the squares up or down to D: 3 squares down.",
+   "D is below C. Count the squares down to D: 1, 2, 3.",
    "So the translation is 3 squares down."
   ],
   "why": "A translation slides a point: we count the squares it moves and say which way.",

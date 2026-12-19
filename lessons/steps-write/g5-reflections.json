@@ -49,10 +49,9 @@
  "exit-0": {
   "goal": "We find: the new vertices after reflecting in the x-axis.",
   "steps": [
-   "Count each vertex down to the x-axis. Count the same below it.",
-   "(1, 1) → (1, −1). (3, 1) → (3, −1).",
-   "(1, 4) is 4 above. Count 4 below: (1, 4) → (1, −4).",
-   "Each new vertex stays in the same column. x stays.",
+   "(1, 1) and (3, 1) are 1 square above the x-axis. Count 1 below it.",
+   "(1, 4) is 4 squares above the x-axis. Count 4 below it.",
+   "Each new vertex stays in the same column.",
    "So the new vertices are (1, −1), (3, −1), (1, −4)."
   ],
   "why": "A reflection is a flip: each vertex is the same distance from the x-axis on the other side.",
@@ -72,7 +71,7 @@
    "x changes sign. y stays 2.",
    "So B is (−3, 2)."
   ],
-  "why": "A reflection is a flip: each vertex is the same distance from the y-axis on the other side.",
+  "why": "A reflection is a flip: the image is the same distance from the y-axis on the other side.",
   "say": [
    "Same distance, other side.",
    "A is 3 right.",
@@ -84,10 +83,10 @@
  "ido-1": {
   "goal": "We find: the new vertices after reflecting in the y-axis.",
   "steps": [
-   "Count each vertex across to the y-axis. Count the same on the other side.",
-   "(1, 1) → (−1, 1). (4, 1) → (−4, 1).",
-   "(3, 4) is 3 right. Count 3 left: (3, 4) → (−3, 4).",
-   "Each new vertex stays in the same row. y stays.",
+   "(1, 1) is 1 square right of the y-axis. Count 1 left of it.",
+   "(4, 1) is 4 squares right of the y-axis. Count 4 left of it.",
+   "(3, 4) is 3 squares right of the y-axis. Count 3 left of it.",
+   "Each new vertex stays in the same row.",
    "So the new vertices are (−1, 1), (−4, 1), (−3, 4)."
   ],
   "why": "A reflection is a flip: each vertex is the same distance from the y-axis on the other side.",
@@ -102,10 +101,9 @@
  "ido-2": {
   "goal": "We find: the vertices of the reflected rectangle.",
   "steps": [
-   "Count each vertex down to the x-axis. Count the same below it.",
-   "(−4, 1) → (−4, −1). (−1, 1) → (−1, −1).",
-   "(−1, 3) → (−1, −3). (−4, 3) → (−4, −3).",
-   "Each new vertex stays in the same column. y changes sign.",
+   "(−4, 1) and (−1, 1) are 1 square above the x-axis. Count 1 below it.",
+   "(−1, 3) and (−4, 3) are 3 squares above the x-axis. Count 3 below it.",
+   "Each new vertex stays in the same column.",
    "So join (−4, −1), (−1, −1), (−1, −3), (−4, −3) with a ruler."
   ],
   "why": "A reflection is a flip: each vertex is the same distance from the x-axis on the other side.",
@@ -125,7 +123,7 @@
    "y changes sign. x stays −2.",
    "So the image of C is (−2, −4)."
   ],
-  "why": "A reflection is a flip: each vertex is the same distance from the x-axis on the other side.",
+  "why": "A reflection is a flip: the image is the same distance from the x-axis on the other side.",
   "say": [
    "C is 4 up.",
    "Its image is 4 down.",
@@ -137,10 +135,9 @@
  "wedo-1": {
   "goal": "We find: the vertices of the reflected shape.",
   "steps": [
-   "Count each vertex down to the x-axis. Count the same below it.",
-   "(−3, 2) → (−3, −2). (1, 2) → (1, −2).",
-   "(0, 4) → (0, −4). (−2, 4) → (−2, −4).",
-   "Each new vertex stays in the same column. Count: 4 vertices.",
+   "(−3, 2) and (1, 2) are 2 squares above the x-axis. Count 2 below it.",
+   "(0, 4) and (−2, 4) are 4 squares above the x-axis. Count 4 below it.",
+   "Each new vertex stays in the same column.",
    "So join (−3, −2), (1, −2), (0, −4), (−2, −4) with a ruler."
   ],
   "why": "A reflection is a flip: each vertex is the same distance from the x-axis on the other side.",
@@ -160,7 +157,7 @@
    "x changes sign. y stays 3.",
    "So the image of D is (−4, 3)."
   ],
-  "why": "A reflection is a flip: each vertex is the same distance from the y-axis on the other side.",
+  "why": "A reflection is a flip: the image is the same distance from the y-axis on the other side.",
   "say": [
    "In the y-axis, x changes sign.",
    "y stays.",
@@ -177,7 +174,7 @@
    "y changes sign. x stays 2.",
    "So the image of E is (2, −5)."
   ],
-  "why": "A reflection is a flip: each vertex is the same distance from the x-axis on the other side.",
+  "why": "A reflection is a flip: the image is the same distance from the x-axis on the other side.",
   "say": [
    "In the x-axis, y changes sign.",
    "x stays.",
@@ -189,10 +186,9 @@
  "youdo-2": {
   "goal": "We find: the vertices of the reflected triangle.",
   "steps": [
-   "Count each vertex across to the y-axis. Count the same on the other side.",
-   "(1, 2) → (−1, 2). (4, 2) → (−4, 2).",
-   "(1, 5) is 1 right. Count 1 left: (1, 5) → (−1, 5).",
-   "Each new vertex stays in the same row. y stays.",
+   "(1, 2) and (1, 5) are 1 square right of the y-axis. Count 1 left of it.",
+   "(4, 2) is 4 squares right of the y-axis. Count 4 left of it.",
+   "Each new vertex stays in the same row.",
    "So join (−1, 2), (−4, 2), (−1, 5) with a ruler."
   ],
   "why": "A reflection is a flip: each vertex is the same distance from the y-axis on the other side.",
@@ -207,10 +203,10 @@
  "youdo-4": {
   "goal": "We find: the vertices of the reflected shape.",
   "steps": [
-   "Count each vertex down to the x-axis. Count the same below it.",
-   "(1, 1) → (1, −1). (2, 1) → (2, −1). (2, 3) → (2, −3).",
-   "(4, 3) → (4, −3). (4, 4) → (4, −4). (1, 4) → (1, −4).",
-   "Each new vertex stays in the same column. Count: 6 vertices.",
+   "(1, 1) and (2, 1) are 1 square above the x-axis. Count 1 below it.",
+   "(2, 3) and (4, 3) are 3 squares above the x-axis. Count 3 below it.",
+   "(4, 4) and (1, 4) are 4 squares above the x-axis. Count 4 below it.",
+   "Each new vertex stays in the same column.",
    "So join the 6 new vertices in order with a ruler."
   ],
   "why": "A reflection is a flip: each vertex is the same distance from the x-axis on the other side.",

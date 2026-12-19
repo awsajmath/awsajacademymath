@@ -128,7 +128,7 @@
   "goal": "We find: where to plot G (0, 5) and H (5, 0).",
   "steps": [
    "G (0, 5): the x-coordinate is 0. Stay on the y-axis. Go 5 up.",
-   "H (5, 0): go 5 across across the x-axis.",
+   "H (5, 0): go 5 across on the x-axis.",
    "The y-coordinate is 0. Stay on the x-axis.",
    "So G is on the y-axis at 5. H is on the x-axis at 5."
   ],

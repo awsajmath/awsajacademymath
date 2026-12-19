@@ -65,9 +65,8 @@
   "goal": "We find: the new vertices of the triangle.",
   "steps": [
    "Each vertex moves 4 right and 3 down.",
-   "(−4, 1) → (0, −2). (−2, 1) → (2, −2).",
-   "(−4, 4) → (0, 1).",
-   "Join the new vertices with a ruler.",
+   "4 right: add 4 to each x-coordinate. −4 + 4. −2 + 4.",
+   "3 down: take away 3 from each y-coordinate. 1 − 3. 4 − 3.",
    "So the new vertices are (0, −2), (2, −2), (0, 1)."
   ],
   "why": "Every vertex moves the same way, so the triangle keeps its size and faces the same way.",
@@ -99,9 +98,8 @@
   "goal": "We find: the new vertices of the rectangle.",
   "steps": [
    "Each vertex moves 3 left and 2 up.",
-   "(1, −4) → (−2, −2). (4, −4) → (1, −2).",
-   "(4, −2) → (1, 0). (1, −2) → (−2, 0).",
-   "Join the new vertices with a ruler.",
+   "3 left: take away 3 from each x-coordinate. 1 − 3. 4 − 3.",
+   "2 up: add 2 to each y-coordinate. −4 + 2. −2 + 2.",
    "So the new vertices are (−2, −2), (1, −2), (1, 0), (−2, 0)."
   ],
   "why": "Every vertex moves the same way, so the rectangle keeps its size and faces the same way.",
@@ -148,10 +146,9 @@
  "youdo-2": {
   "goal": "We find: the new vertices of the triangle.",
   "steps": [
-   "Each vertex moves 6 left. y stays the same.",
-   "(1, 1) → (−5, 1). (2, 5) → (−4, 5).",
-   "(3, 4) → (−3, 4).",
-   "Join the new vertices with a ruler.",
+   "Each vertex moves 6 left.",
+   "6 left: take away 6 from each x-coordinate. 1 − 6. 2 − 6. 3 − 6.",
+   "There is no move up or down. Each y-coordinate stays the same.",
    "So the new vertices are (−5, 1), (−4, 5), (−3, 4)."
   ],
   "why": "Every vertex moves the same way, so the triangle keeps its size and faces the same way.",
@@ -183,9 +180,8 @@
   "goal": "We find: the new vertices of the shape.",
   "steps": [
    "Each vertex moves 3 right and 4 down.",
-   "(−5, 5) → (−2, 1). (−5, 1) → (−2, −3).",
-   "(−1, 2) → (2, −2). (−1, 4) → (2, 0).",
-   "Join the new vertices with a ruler.",
+   "3 right: add 3 to each x-coordinate. −5 + 3. −1 + 3.",
+   "4 down: take away 4 from each y-coordinate. 5 − 4. 1 − 4. 2 − 4. 4 − 4.",
    "So the new vertices are (−2, 1), (−2, −3), (2, −2), (2, 0)."
   ],
   "why": "Every vertex moves the same way, so the shape keeps its size and faces the same way.",

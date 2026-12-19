@@ -166,7 +166,7 @@
   "goal": "We find: where to plot P and Q.",
   "steps": [
    "P (2, −4): start at 0. Go 2 right on the x-axis.",
-   "From there, go 4 down. Do not go down first.",
+   "From there, go 4 down.",
    "Q (−3, −1): start at 0. Go 3 left, then 1 down.",
    "So mark each point with a cross: P right 2, down 4; Q left 3, down 1."
   ],
@@ -182,7 +182,7 @@
   "goal": "We find: where to plot J and K.",
   "steps": [
    "J (−4, −4): start at 0. Go 4 left on the x-axis.",
-   "From there, go 4 down. Do not go down first.",
+   "From there, go 4 down.",
    "K (0, 3): x is 0. Do not move across. Go 3 up.",
    "So mark each point: J left 4, down 4; K on the y-axis, up 3."
   ],
