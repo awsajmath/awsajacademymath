@@ -53,7 +53,8 @@
  "warm-1": {
   "goal": "We find: the coordinates of A.",
   "steps": [
-   "Start at 0. Go across the x-axis to 3, right under A.",
+   "Start at 0.",
+   "Go across the x-axis to 3, right under A.",
    "Then go up to A. Count the squares: 2.",
    "So A is (3, 2): across first, then up."
   ],
