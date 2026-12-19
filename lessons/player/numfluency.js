@@ -20,7 +20,11 @@
   const DIR = HERE ? HERE.slice(0, HERE.lastIndexOf('/') + 1) : '../player/';
   const L = window.LESSON || {};
   const slug = (location.pathname.match(/\/lessons\/([^/]+)\/(?:index\.html)?$/) || [])[1] || '';
-  const GID = L.grade || ({ pk: 'PK', k: 'K', g1: 'G1', g2: 'G2', g3: 'G3', g4: 'G4', g5: 'G5' })[(slug.split('-')[0] || '')] || 'G3';
+  // the Number Fluency home page (number-fluency.html, <html data-nf="home">): no lesson; the grade and level chosen on
+  // that page stand in for the lesson's (awsajNF:home on this device)
+  const HOME = !slug && document.documentElement.getAttribute('data-nf') === 'home';
+  let HG = null; try { HG = JSON.parse(localStorage.getItem('awsajNF:home') || 'null'); } catch (e) { }
+  let GID = (HOME && HG && HG.g) || L.grade || ({ pk: 'PK', k: 'K', g1: 'G1', g2: 'G2', g3: 'G3', g4: 'G4', g5: 'G5' })[(slug.split('-')[0] || '')] || 'G3';
   const GRADES = ['PK', 'K', 'G1', 'G2', 'G3', 'G4', 'G5'];
   const GNAME = g => g === 'PK' ? 'PK4' : g === 'K' ? 'Kindergarten' : 'Grade ' + g.slice(1);
   const GSHORT = g => g === 'PK' ? 'PK4' : g === 'K' ? 'K' : g.slice(1);
@@ -34,6 +38,7 @@
     zap: '<path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"/>',
     user: '<path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/>',
     printer: '<path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><path d="M6 9V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6"/><rect x="6" y="14" width="12" height="8" rx="1"/>',
+    hand: '<path d="M18 11V6a2 2 0 0 0-2-2a2 2 0 0 0-2 2"/><path d="M14 10V4a2 2 0 0 0-2-2a2 2 0 0 0-2 2v2"/><path d="M10 10.5V6a2 2 0 0 0-2-2a2 2 0 0 0-2 2v8"/><path d="M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15"/>',   // Lucide hand (ISC)
     play: '<polygon points="6 3 20 12 6 21 6 3"/>', pause: '<rect x="14" y="4" width="4" height="16" rx="1"/><rect x="6" y="4" width="4" height="16" rx="1"/>',
     check: '<path d="M20 6 9 17l-5-5"/>', x: '<path d="M18 6 6 18"/><path d="m6 6 12 12"/>',
     right: '<path d="m9 18 6-6-6-6"/>', left: '<path d="m15 18-6-6 6-6"/>',
@@ -298,6 +303,107 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:non
 .cgmsg b{font:700 40px Lexend;color:#1F4E8C}.cgmsg span{font:20px Lexend;color:#1C2733}.cgst .ic{width:64px;height:64px;color:#F6C96A;fill:#F6C96A}.cgmsg .go{width:auto;padding:12px 28px}
 `;
 
+  const RD_CSS = `
+/* Run a drill, step by step (bold look: gold head, black band with gold dots, thick ink outlines, hard shadows) */
+.nf{--rdink:#1A1614;--rdgold:#F6C96A;--rdcream:#FBF7EF;--rdf:Archivo,Lexend,'Segoe UI',sans-serif;--rdser:Fraunces,Georgia,serif;--rdmono:'JetBrains Mono',ui-monospace,Menlo,monospace}
+.nf .rdwrap{padding:12px 14px}
+.nf .rd{flex:1;min-width:0;display:flex;flex-direction:column;background:var(--rdcream);border:3px solid var(--rdink);border-radius:14px;box-shadow:6px 6px 0 var(--rdink);overflow:hidden;font-family:var(--rdf)}
+.nf .rdh{flex:none;display:flex;align-items:center;gap:14px;background:var(--rdgold);padding:10px 14px;border-bottom:3px solid var(--rdink)}
+.nf .rdz{width:52px;height:52px;border-radius:10px;background:var(--rdink);display:flex;align-items:center;justify-content:center}.nf .rdz .ic{width:30px;height:30px;fill:var(--rdgold);stroke:var(--rdgold)}
+.nf .rdt b{font:800 30px var(--rdf);letter-spacing:-.02em}.nf .rdt i{font:italic 500 28px var(--rdser)}
+.nf .rdclock{background:var(--rdink);color:#fff;border-radius:10px;padding:6px 16px;display:grid;grid-template-columns:auto auto;column-gap:10px;align-items:baseline}
+.nf .rdclock small{grid-column:1/3;font:500 12px var(--rdmono);letter-spacing:.16em;text-transform:uppercase;color:#E8DCC0}
+.nf .rdclock b{font:800 26px var(--rdf);color:var(--rdgold)}.nf .rdclock em{font:600 14px var(--rdf);font-style:normal;color:#E8DCC0}
+.nf .rdband,.nf .rdtray{flex:none;display:flex;align-items:center;gap:18px;background:var(--rdink);color:#fff;padding:10px 18px}
+.nf .rdyd{flex:none;width:150px}.nf .rdyd small{display:block;font:500 13px var(--rdmono);letter-spacing:.18em;text-transform:uppercase;color:#fff}.nf .rdyd b{display:block;font:700 14px var(--rdmono);letter-spacing:.16em;text-transform:uppercase;color:var(--rdgold);margin-top:3px}
+.nf .rddots{flex:1;display:flex;align-items:flex-start}
+.nf .rddot{flex:none;width:150px;display:flex;flex-direction:column;align-items:center;gap:3px;background:none;border:0;color:#fff;padding:0}
+.nf .rdc{width:40px;height:40px;border-radius:50%;border:2.5px solid #8C8274;color:#BDB3A3;display:flex;align-items:center;justify-content:center;font:800 18px var(--rdf)}
+.nf .rddot b{font:700 16px var(--rdf);color:#BDB3A3}.nf .rddot small{font:600 13px var(--rdf);color:#8C8274;max-width:148px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.nf .rddot.done .rdc{background:#fff;border-color:#fff;color:var(--rdink)}.nf .rddot.done .rdc .ic{width:22px;height:22px;stroke-width:3}.nf .rddot.done b{color:#fff}.nf .rddot.done small{color:#9ED39E}
+.nf .rddot.now .rdc{background:var(--rdgold);border-color:var(--rdgold);color:var(--rdink);box-shadow:0 0 0 5px rgba(246,201,106,.35)}.nf .rddot.now b{color:var(--rdgold)}.nf .rddot.now small{color:var(--rdgold);font:700 12px var(--rdmono);letter-spacing:.16em}
+.nf .rdln{flex:1;height:3px;background:#5A5248;margin-top:19px}.nf .rdln.on{background:#fff}
+.nf .rdbody{flex:1;min-height:0;overflow:auto;padding:14px 22px 16px}
+.nf .rdfoot{flex:none;display:flex;align-items:center;gap:14px;padding:10px 16px;border-top:2px solid #E5DED1;background:#fff}
+.nf .rdbk{display:inline-flex;align-items:center;gap:6px;min-height:56px;padding:0 20px;border:3px solid var(--rdink);border-radius:10px;background:#fff;font:800 20px var(--rdf);color:var(--rdink)}
+.nf .rdnx{display:inline-flex;align-items:center;gap:6px;min-height:56px;padding:0 24px;border:3px solid var(--rdink);border-radius:10px;background:var(--rdink);color:var(--rdgold);font:800 22px var(--rdf);box-shadow:4px 4px 0 #CFC6B6}
+.nf .rdnx:disabled{opacity:.35;cursor:default}
+.nf .rdtoday{flex:1;display:inline-flex;align-items:center;justify-content:center;gap:8px;background:none;border:0;font:700 19px var(--rdf);color:var(--rdink)}.nf .rdtoday .ic{fill:var(--rdink);width:18px;height:18px}.nf .rdtoday u{text-underline-offset:4px;text-decoration-thickness:2px}
+.nf .rdsave{font:600 15px var(--rdf);color:#3B322A;display:inline-flex;align-items:center;gap:6px}
+.nf .rdq{display:flex;align-items:center;gap:14px;margin-bottom:12px}.nf .rdq h2{font:800 30px var(--rdf);letter-spacing:-.015em;margin:0}.nf .rdq p{margin:2px 0 0;font:500 17px var(--rdf);color:#3B322A}
+.nf .rdnum{flex:none;width:44px;height:44px;border-radius:50%;background:var(--rdgold);border:3px solid var(--rdink);display:inline-flex;align-items:center;justify-content:center;font:800 21px var(--rdf);color:var(--rdink)}
+.nf .rdp{font:500 16px var(--rdf);color:#3B322A;margin:8px 0}
+.nf .rdtiles{display:grid;gap:16px;margin-top:6px}.nf .rdtiles.t3{grid-template-columns:repeat(3,1fr)}.nf .rdtiles.t4{grid-template-columns:repeat(4,1fr)}
+.nf .rdtile{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;min-height:150px;padding:20px 12px 14px;background:#fff;border:3px solid #D6CDBD;border-radius:12px;font-family:var(--rdf);color:var(--rdink);text-align:center}
+.nf .rdtile:hover{border-color:var(--rdink)}
+.nf .rdtile.on{background:#FFF3D6;border-color:var(--rdink);box-shadow:5px 5px 0 var(--rdink);outline:3px solid var(--rdgold);outline-offset:-7px}
+.nf .rdtile>b{font:800 22px var(--rdf)}.nf .rdtile>small{font:500 15px var(--rdf);color:#3B322A}
+.nf .rdtile>.ic{width:44px;height:44px}
+.nf .rdrec{position:absolute;top:-14px;left:50%;transform:translateX(-50%);background:var(--rdink);color:var(--rdgold);font:700 12px var(--rdmono);letter-spacing:.14em;text-transform:uppercase;padding:5px 10px;border-radius:6px;white-space:nowrap;display:inline-flex;gap:5px;align-items:center}.nf .rdrec .ic{width:14px;height:14px;fill:var(--rdgold)}
+.nf .rdbig{display:inline-flex;align-items:center;gap:8px;font:800 64px/1 var(--rdf);letter-spacing:-.03em}.nf .rdbig .ic{width:52px;height:52px}
+.nf .rdsix .rdtile{min-height:146px;padding-top:16px}.nf .rdsix .rdbig{font-size:58px}
+.nf .rdpic{display:flex;align-items:center;justify-content:center;min-height:64px;margin-bottom:6px}
+.nf .rdfx{font-size:34px;background:#1C2733;color:#fff;border-radius:10px;padding:6px 14px}.nf .rdfx .ab{border-color:#fff;background:#1C2733}.nf .rdfx .ab i{color:#fff}
+.nf .rdone{font-size:32px;background:#1C3F6E;color:#fff;border-radius:10px;padding:8px 18px}
+.nf .rdfour{display:grid;grid-template-columns:auto auto;gap:4px;font-size:16px}.nf .rdfour i{font-style:normal;background:#1C3F6E;color:#fff;border-radius:5px;padding:4px 8px}
+.nf .rdchain{gap:5px;font-size:16px;color:#6B6158}.nf .rdchain i{font-style:normal;border:2px solid var(--rdink);border-radius:5px;padding:3px 7px;color:var(--rdink);background:#fff}.nf .rdchain i:last-child{background:var(--rdgold)}
+.nf .rdstu{position:relative}.nf .rdstu>.ic{width:54px;height:54px}.nf .rdstu .ok,.nf .rdstu .no{position:absolute;width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff}.nf .rdstu .ok{background:#2E7D32;top:0;right:-22px}.nf .rdstu .no{background:#B42318;bottom:0;right:-22px}.nf .rdstu .ok .ic,.nf .rdstu .no .ic{width:16px;height:16px;stroke-width:3}
+.nf .rdkinds{display:grid;grid-template-columns:repeat(4,22px);gap:5px}.nf .rdkinds i{height:22px;border-radius:5px}
+.nf .rdstairs{align-items:flex-end;gap:4px}.nf .rdstairs i{width:14px;background:#7A9AC2;border:2px solid var(--rdink);border-radius:3px}
+.nf .rdmore{display:flex;align-items:center;gap:12px;margin-top:14px;font:500 16px var(--rdf);color:#3B322A}
+.nf .rdlnk{display:inline-flex;align-items:center;gap:6px;background:none;border:0;padding:6px 0;font:800 17px var(--rdf);color:var(--rdink);text-decoration:underline;text-underline-offset:4px}.nf .rdlnk .ic{width:16px;height:16px}.nf .rdlnk.on{background:var(--rdgold);padding:6px 10px;border-radius:6px}
+.nf .rdready{display:flex;gap:0;border:3px solid var(--rdink);border-radius:12px;overflow:hidden;background:#fff;min-height:300px}
+.nf .rdrl{flex:1;padding:22px 24px}.nf .rdrr{flex:none;width:340px;background:var(--rdink);color:#fff;padding:22px;display:flex;flex-direction:column;gap:6px}
+.nf .rdlbl{font:600 13px var(--rdmono);letter-spacing:.16em;text-transform:uppercase;color:#6B6158;display:flex;align-items:center;gap:8px}.nf .rdrr .rdlbl{color:#E8DCC0}.nf .rdlbl .ic{width:16px;height:16px}
+.nf .rdsent{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin:16px 0}.nf .rdsent>span{font:800 26px var(--rdf);color:#8C8274}
+.nf .rdpart{display:inline-flex;align-items:center;gap:10px;border:3px solid var(--rdink);border-radius:10px;background:#fff;padding:8px 14px 8px 8px;font:800 26px var(--rdf);color:var(--rdink);box-shadow:3px 3px 0 var(--rdink)}.nf .rdpart .rdnum{width:36px;height:36px;font-size:17px}
+.nf .rdall{display:flex;align-items:baseline;gap:8px}.nf .rdall i{font:italic 500 28px var(--rdser)}.nf .rdall b{font:800 88px/1 var(--rdf);color:var(--rdgold)}.nf .rdall b.sm{font-size:40px}
+.nf .rdrr small{font:500 15px var(--rdf);color:#E8DCC0}
+.nf .rdstart{margin-top:auto;display:flex;align-items:center;justify-content:center;gap:10px;min-height:76px;border:3px solid var(--rdgold);border-radius:12px;background:var(--rdgold);color:var(--rdink);font:800 32px var(--rdf);box-shadow:4px 4px 0 #6B5A2E}.nf .rdstart .ic{fill:var(--rdink);width:28px;height:28px}
+.nf .rdrecent{display:flex;align-items:center;flex-wrap:wrap;gap:8px;padding:10px 12px;margin-bottom:14px;border:2px dashed #C9BC9F;border-radius:10px;background:#FFF9EA}
+.nf .rdrecent .rdlbl small{text-transform:none;letter-spacing:0;font-family:var(--rdf)}
+.nf .rdrc{display:inline-flex;align-items:center;gap:5px;border:2px solid var(--rdink);border-radius:999px;background:#fff;padding:5px 12px;font:700 15px var(--rdf);color:var(--rdink)}.nf .rdrc .ic{width:14px;height:14px}.nf .rdrc em{font:600 11px var(--rdmono);font-style:normal;background:#EFE8D8;border-radius:4px;padding:1px 5px}.nf .rdrc.on{background:var(--rdgold)}
+.nf .rdtray{border-top:3px solid var(--rdink)}
+.nf .rdchips{flex:1;display:flex;flex-wrap:wrap;gap:8px;min-height:40px;align-items:center;border:2px dashed #5A5248;border-radius:8px;padding:5px 8px}
+.nf .rdhint{font:500 15px var(--rdf);color:#BDB3A3}
+.nf .rdchip{display:inline-flex;align-items:center;gap:6px;background:var(--rdgold);color:var(--rdink);border-radius:6px;padding:4px 4px 4px 10px;font:800 15px var(--rdf)}.nf .rdchip em{font:600 11px var(--rdmono);font-style:normal;background:rgba(0,0,0,.12);border-radius:4px;padding:1px 4px}
+.nf .rdchip button{width:30px;height:30px;border-radius:5px;border:2px solid var(--rdink);background:#fff;display:flex;align-items:center;justify-content:center;padding:0}.nf .rdchip button .ic{width:16px;height:16px;stroke-width:3}
+.nf .rdup{display:inline-flex;align-items:center;gap:4px;border:2px solid var(--rdink);border-radius:8px;background:#fff;padding:6px 12px;font:800 15px var(--rdf);color:var(--rdink);margin-bottom:10px}.nf .rdup .ic{width:16px;height:16px}
+.nf .rdkinds8{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.nf .rdkind{display:flex;flex-direction:column;align-items:flex-start;gap:2px;min-height:112px;min-width:0;padding:12px 14px;background:#fff;border:3px solid #D6CDBD;border-top:8px solid var(--kc);border-radius:12px;font-family:var(--rdf);color:var(--rdink);text-align:left}
+.nf .rdkind:hover{border-color:var(--rdink);border-top-color:var(--kc)}
+.nf .rdkx{font-size:24px;color:#1F4E8C;height:42px;max-width:100%;display:flex;align-items:center;white-space:nowrap;overflow:hidden}.nf .rdkx .gpic svg{max-height:1.4em}
+.nf .rdkind b{font:800 20px var(--rdf)}.nf .rdkind small{font:500 14px var(--rdf);color:#3B322A}
+.nf .rdkh{display:flex;align-items:center;gap:12px;margin:2px 0 10px}.nf .rdkh i{width:18px;height:18px;border-radius:4px;background:var(--kc);border:2px solid var(--rdink)}.nf .rdkh h2{font:800 28px var(--rdf);margin:0}.nf .rdkh small{font:500 16px var(--rdf);color:#3B322A}
+.nf .rdglbl{font:600 13px var(--rdmono);letter-spacing:.14em;text-transform:uppercase;color:#3B322A;margin:12px 0 6px;padding-bottom:4px;border-bottom:2px solid var(--rdink)}.nf .rdglbl small{text-transform:none;letter-spacing:0;font-family:var(--rdf);color:#6B6158;margin-left:8px}
+.nf .rdrows{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.nf .rdrow,.nf .rdwhole{display:flex;align-items:center;gap:10px;min-height:56px;padding:6px 12px;background:#fff;border:2px solid #D6CDBD;border-radius:10px;font-family:var(--rdf);color:var(--rdink);text-align:left}
+.nf .rdrow:hover,.nf .rdwhole:hover{border-color:var(--rdink)}
+.nf .rdrow b{font:700 16px var(--rdf);flex:1;min-width:0}.nf .rdrow.on,.nf .rdwhole.on{background:#FFF3D6;border:3px solid var(--rdink);box-shadow:3px 3px 0 var(--rdgold)}
+.nf .rdcb{flex:none;width:28px;height:28px;border:2.5px solid var(--rdink);border-radius:6px;background:#fff;display:flex;align-items:center;justify-content:center}.nf .on>.rdcb{background:var(--rdink);color:#fff}.nf .rdcb .ic{width:18px;height:18px;stroke-width:3}
+.nf .rdex{flex:none;font-size:17px;color:#1F4E8C;max-width:190px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}.nf .rdex .gpic svg{max-height:1.3em}.nf .rdex .pic svg{height:1.2em}
+.nf .rdg{flex:none;font:600 11px var(--rdmono);background:#EFE8D8;border-radius:4px;padding:2px 6px}
+.nf .rdnew{flex:none;font:700 11px var(--rdmono);letter-spacing:.1em;text-transform:uppercase;background:#2E7D32;color:#fff;border-radius:4px;padding:2px 6px}
+.nf .rdwhole{width:100%;background:var(--rdgold);border:3px solid var(--rdink);box-shadow:4px 4px 0 var(--rdink);margin-bottom:6px}.nf .rdwhole b{font:800 20px var(--rdf);flex:1}.nf .rdwhole small{font:600 14px var(--rdf)}
+.nf .rdfold{margin-top:10px;border:2px solid #D6CDBD;border-radius:10px;background:#FFFDF8;padding:4px 12px}.nf .rdfold summary{display:flex;align-items:center;gap:8px;min-height:48px;cursor:pointer;font:800 17px var(--rdf);list-style:none}.nf .rdfold summary::-webkit-details-marker{display:none}
+.nf .rdfold summary .ic{width:18px;height:18px;transition:transform .15s}.nf .rdfold[open] summary .ic{transform:rotate(90deg)}.nf .rdfold[open]{padding-bottom:12px}
+.nf .rdgp{font:600 13px var(--rdf);border:1.5px solid #D6CDBD;border-radius:999px;padding:2px 9px;background:#fff}.nf .rdgp b{font-weight:800}
+.nf .rdpills{display:flex;gap:6px;margin-bottom:14px}.nf .rdpills button{flex:1;min-height:52px;border:2px solid #D6CDBD;border-radius:10px;background:#fff;font:800 16px var(--rdf);color:var(--rdink);display:flex;flex-direction:column;align-items:center;justify-content:center}
+.nf .rdpills button small{font:600 10.5px var(--rdmono);letter-spacing:.08em;text-transform:uppercase}.nf .rdpills button.on{background:var(--rdgold);border:3px solid var(--rdink)}
+.nf .rdlad{display:flex;align-items:flex-end;gap:6px;height:190px;padding-top:6px;padding:0 4px;border-bottom:3px solid var(--rdink)}
+.nf .rdbar{position:relative;flex:1;min-width:0;border:2.5px solid var(--rdink);border-bottom:0;border-radius:6px 6px 0 0;padding:6px 0 0;display:flex;justify-content:center;align-items:flex-start;font-family:var(--rdf)}
+.nf .rdbar b{font:800 16px var(--rdf);color:var(--rdink)}.nf .rdbar:hover{filter:brightness(1.07);outline:3px solid var(--rdink)}
+.nf .rdbar.now{outline:4px solid var(--rdgold);outline-offset:2px}.nf .rdstar{position:absolute;top:-28px;left:50%;transform:translateX(-50%)}.nf .rdstar .ic{width:22px;height:22px;fill:var(--rdgold);stroke:var(--rdink)}
+.nf .rdkeys{display:flex;flex-wrap:wrap;gap:6px 18px;margin:8px 0 12px;font:500 14px var(--rdf)}.nf .rdkeys span{display:inline-flex;align-items:center;gap:6px}.nf .rdkeys i{width:16px;height:10px;border:1.5px solid var(--rdink);border-radius:2px}.nf .rdkeys small{color:#6B6158}
+.nf .rdextra{display:flex;align-items:center;gap:12px;width:100%;min-height:56px;padding:6px 14px;border:3px solid var(--rdink);border-radius:10px;background:#fff;font-family:var(--rdf);text-align:left;color:var(--rdink)}.nf .rdextra b{font:800 19px var(--rdf)}.nf .rdextra small{flex:1;font:500 14px var(--rdf);color:#3B322A}
+/* the Play box: today's choices at once, or step by step */
+.nf .rdgo{display:flex;flex-direction:column;align-items:flex-start;width:100%;min-height:72px;margin-top:8px;padding:10px 14px;border:3px solid #1A1614;border-radius:12px;background:#F6C96A;color:#1A1614;box-shadow:4px 4px 0 #1A1614;text-align:left;font:800 20px Archivo,Lexend,sans-serif}
+.nf .rdgo span{display:flex;align-items:center;gap:8px}.nf .rdgo .ic{fill:#1A1614}.nf .rdgo small{font:600 13.5px Archivo,Lexend,sans-serif;color:#3B322A;margin-top:3px}
+.nf .rdstep{display:flex;align-items:center;gap:10px;width:100%;min-height:56px;margin-top:10px;padding:6px 14px;border:3px solid #1A1614;border-radius:12px;background:#fff;color:#1A1614;text-align:left;font:800 18px Archivo,Lexend,sans-serif}
+.nf .rdstep small{display:block;font:500 13px Archivo,Lexend,sans-serif;color:#55606C}
+.nf .rdrow3{display:flex;gap:6px;margin-top:10px}.nf .rdrow3 .b{flex:1;min-width:0;padding:0 8px;font-size:15px}
+`;
+
   /* ---------------------------------------------------------------- settings (no student data, settings only) */
   const DEF = { sec: 7, count: 10, answer: 'paper', sound: 'loud', beeps3: true, beepEach: true, rw: true, end: 'boxes', who: 'class', seats: 10, rec: '10x4', ptype: 'across', pcount: 'fit', ptimer: 0, pkey: true, psets: 1, pnod: false, nodHalf: 0, round: 'one', csteps: 8, scard: true, echoEnd: true, psec: 'skill', reveal: 'box', pkeys: 'each', pweek: false, pqr: false, pbeat: false, psecret: false, pfold: false, cgoal: false };
   let SET = Object.assign({}, DEF);
@@ -448,7 +554,7 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:non
     if (root) return root;
     const host = document.createElement('div'); host.id = 'nfRoot'; document.body.appendChild(host);
     const sr = host.attachShadow({ mode: 'open' });
-    sr.innerHTML = '<style>' + CSS_IN + '</style><div class="nf" role="dialog" aria-label="Number Fluency" style="display:none"></div>';
+    sr.innerHTML = '<style>' + CSS_IN + RD_CSS + '</style><div class="nf" role="dialog" aria-label="Number Fluency" style="display:none"></div>';
     root = sr.querySelector('.nf');
     root.addEventListener('click', onClick);
     // the set code box: typing stays in the box (the lesson player must not take the keys); 4 digits = that set
@@ -468,17 +574,18 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:non
         const m4 = /^(?:ND-?)?(\d{4})$/i.exec(v); if (m4) { pcode = Math.min(9989, +m4[1]); render(); } } });
     return root;
   }
-  function headerBottom() { const h = $('aphdr') || $('navbar'); return h ? Math.round(h.getBoundingClientRect().bottom) : 64; }
+  function headerBottom() { const h = $('aphdr') || $('navbar') || $('nfTop'); return h ? Math.round(h.getBoundingClientRect().bottom) : 64; }
   function setBtns(on) { document.querySelectorAll('.nf-btn').forEach(b => b.classList.toggle('on', on)); }
   function open(t) {
     ensureRoot(); if (t) tab = t;
+    if (t === 'run') RD = { step: 1, sub: '', kind: '', g: '', lv: 0, more: false };
     if (window.AwsajRes && window.AwsajRes.close) window.AwsajRes.close();
     if (window.AwsajNav && window.AwsajNav.closeAll) window.AwsajNav.closeAll();
     root.classList.remove('full'); root.style.top = headerBottom() + 'px'; root.style.display = 'flex'; setBtns(true);
     root.innerHTML = '<div class="body"><div class="card" style="flex:1"><div class="sub">Loading the fluency ladder…</div></div></div>';
-    loadV(GID).then(D => {
+    return loadV(GID).then(D => {
       if (!D) { root.innerHTML = '<div class="body"><div class="card" style="flex:1"><div class="h2">The fluency facts could not load.</div><div class="sub">Check the internet connection and try again.</div></div></div>'; return; }
-      lessonLevel = (D.lessons || {})[slug] || 0;
+      lessonLevel = HOME ? Math.max(1, Math.min(D.levels.length, +(HG && HG.l) || 1)) : (D.lessons || {})[slug] || 0;
       if (!picks.length) picks = [{ g: GID, k: 'L', id: lessonLevel || 9 }];
       if (!lessonLevel) lessonLevel = 9;
       return Promise.all(picks.map(p => loadV(p.g))).then(render);
@@ -490,14 +597,14 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:non
   function nav() {
     const T = (k, ic, b, s) => `<button class="t${tab === k ? ' on' : ''}" data-tab="${k}"><b>${I(ic)}${b}</b><small>${s}</small></button>`;
     const nsk = INDEX ? Object.values(INDEX.grades).reduce((s, g) => s + g.skills.length, 0) : '';
-    return `<div class="fnav"><div class="strip"><div class="tagv">${I('zap')}</div>${T('mix', 'star', 'This lesson’s mix', 'Recommended')}${T('pick', 'list', 'Pick skills', nsk ? nsk + ' skills, 7 grades' : 'Ladders, strands, grades')}${T('print', 'printer', 'Print', 'Sheets and recording paper')}</div>
-      <span class="sp"></span><button class="b" data-act="fb" title="Feedback on Number Fluency: tell us what is wrong or what you need">${I('chat')} Feedback</button><button class="b" data-act="close">${I('x')} Close</button></div>`;
+    return `<div class="fnav"><div class="strip"><div class="tagv">${I('zap')}</div>${T('mix', 'star', mixName(), HOME ? GNAME(GID) + ' · Level ' + lessonLevel : 'Recommended')}${T('run', 'zap', 'Run a drill', 'Step by step')}${T('pick', 'list', 'Pick skills', nsk ? nsk + ' skills, 7 grades' : 'Ladders, strands, grades')}${T('print', 'printer', 'Print', 'Sheets and recording paper')}</div>
+      <span class="sp"></span>${window.AwsajPlayer && window.AwsajPlayer.feedback ? `<button class="b" data-act="fb" title="Feedback on Number Fluency: tell us what is wrong or what you need">${I('chat')} Feedback</button>` : ''}<button class="b" data-act="close">${I('x')} Close</button></div>`;
   }
   function render() {
     if (!root || root.classList.contains('full')) return;
     savePicks();
     let h = nav();
-    if (tab === 'mix') h += mixView(); else if (tab === 'pick') h += pickView(); else if (tab === 'print') h += printView() + saveDlg() + optsDlg() + qmixDlg(); else if (tab === 'set') h += setView(); else if (tab === 'mark') h += markView();
+    if (tab === 'mix') h += mixView(); else if (tab === 'pick') h += pickView(); else if (tab === 'print') h += printView() + saveDlg() + optsDlg() + qmixDlg(); else if (tab === 'set') h += setView(); else if (tab === 'run') h += runView(); else if (tab === 'mark') h += markView();
     root.innerHTML = h;
   }
 
@@ -511,8 +618,8 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:non
     }).join('');
     const custom = !p ? `<div class="mixrow" style="background:#fff1de;border:2px dashed #C26A00">You are playing your own pick (${picks.length} ${picks.length > 1 ? 'skills' : 'skill'}). <button class="b sm" data-act="mix" style="margin-left:auto">${I('redo')} Back to the lesson’s mix</button></div>` : '';
     return `<div class="body"><div class="card" style="flex:1;overflow:auto">
-      <div style="display:flex;align-items:center;gap:14px">${TILE(56)}<div><div class="kick">Recommended for this lesson</div><h2 class="h1">This lesson’s mix</h2></div><span class="sp"></span><span class="chip">${GNAME(GID)} · Level ${lv.l} of ${D.levels.length}</span></div>
-      <div class="sub" style="margin-top:8px">Picked for <b style="color:#1C2733">${esc(L.title || 'this lesson')}</b>: Level ${lv.l} of the ${GNAME(GID)} fluency ladder${atLesson ? ', the level this lesson is at' : ''}. It mixes the facts of this part of the year with facts from earlier weeks.</div>
+      <div style="display:flex;align-items:center;gap:14px">${TILE(56)}<div><div class="kick">${HOME ? 'Chosen on this page' : 'Recommended for this lesson'}</div><h2 class="h1">${mixName()}</h2></div><span class="sp"></span><span class="chip">${GNAME(GID)} · Level ${lv.l} of ${D.levels.length}</span></div>
+      <div class="sub" style="margin-top:8px">${HOME ? `Level ${lv.l} of the ${GNAME(GID)} fluency ladder${atLesson ? ', the level chosen on this page' : ''}.` : `Picked for <b style="color:#1C2733">${esc(L.title || 'this lesson')}</b>: Level ${lv.l} of the ${GNAME(GID)} fluency ladder${atLesson ? ', the level this lesson is at' : ''}.`} It mixes the facts of this part of the year with facts from earlier weeks.</div>
       <div style="display:flex;gap:10px;margin-top:12px;flex-wrap:wrap"><button class="b" data-act="lvl" data-d="-1" ${lv.l <= 1 ? 'disabled' : ''}>${I('minus')} Easier: Level ${Math.max(1, lv.l - 1)}</button><button class="b" data-act="lvl" data-d="1" ${lv.l >= D.levels.length ? 'disabled' : ''}>${I('plus')} Harder: Level ${Math.min(D.levels.length, lv.l + 1)}</button>
       ${atLesson ? '' : `<button class="b" data-act="mix">${I('redo')} Back to Level ${lessonLevel}</button>`}<button class="b" data-tab="pick">${I('list')} Change the skills</button></div>
       ${custom}${rows}
@@ -521,14 +628,14 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:non
   function side() {
     const n = SET.count, s = SET.sec === 'tap' ? 'tap to go on' : SET.sec + ' seconds each';
     return `<div class="side"><div class="playbox"><div class="gh">${I('play')} Play</div>
-      <button class="big" data-act="play" data-who="class">${I('monitor')}<span><b>Whole class on the board</b><small>${clsLine() || `${n} problems · ${s} · ${SET.answer === 'say' ? 'say it, around the class' : 'write on the recording paper'}`}</small></span></button>
-      <button class="big w" data-act="play" data-who="one">${I('user')}<span><b>One student</b><small>${n} problems · says the answer · you tap Right or Wrong</small></span></button>
-      <button class="big w" data-tab="set">${I('timer')}<span><b>Settings</b><small>Time, problems, how students answer, sounds</small></span></button></div>
+      <button class="rdgo" data-act="today"><span>${I('play')} Start with today’s choices</span><small>${esc(drillLine())}</small></button>
+      <button class="rdstep" data-act="rdopen">${I('list')}<span>Choose step by step<small>4 short steps: facts, drill, time, how many</small></span></button>
+      <div class="rdrow3"><button class="b sm" data-act="play" data-who="class" title="Whole class on the board: ${esc(clsLine() || `${n} problems · ${s}`)}">${I('monitor')} Whole class</button><button class="b sm" data-act="play" data-who="one" title="One student: ${n} problems · says the answer · you tap Right or Wrong">${I('user')} One student</button><button class="b sm" data-tab="set" title="Time, problems, how students answer, sounds">${I('timer')} Settings</button></div></div>
       <div class="printbox"><div class="gh">${I('printer')} Print</div>
       <button class="big w" style="margin-top:0" data-tab="print" data-psub="sheets">${I('file')}<span><b>Practice sheets</b><small>${esc(title())} · 7 kinds of page, with answer keys</small></span></button>
       <button class="big w" data-act="markopen">${I('check')}<span><b>Mark a sheet with the class</b><small>Type the sheet’s code · answers on the board</small></span></button>
       ${recQuick()}
-      ${GID && cache[GID].v ? `<button class="big w" data-act="flupage">${I('file')}<span><b>Fluency page and answer card</b><small>${GNAME(GID)} · Level ${lessonLevel} · 40 facts on paper</small></span></button>` : ''}</div>
+      ${GID && cache[GID].v && !HOME ? `<button class="big w" data-act="flupage">${I('file')}<span><b>Fluency page and answer card</b><small>${GNAME(GID)} · Level ${lessonLevel} · 40 facts on paper</small></span></button>` : ''}</div>
       <div class="card" style="display:flex;gap:12px;align-items:center">${TILE(44)}<div class="sub" style="color:#1C2733"><b>Nothing about students is saved.</b> Scores stay on the recording paper. Only your settings are kept on this device.</div></div></div>`;
   }
 
@@ -602,6 +709,211 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:non
        ${who === 'class' ? sw('cgoal', 'Class goal', 'After a round, count the hands and try to beat the class’s best. Kept only while this page is open.') : ''}${who === 'class' && rd === 'one' ? sw('scard', 'Strategy card before the round', 'A worked example of the round’s main strategy.') + sw('echoEnd', 'Class echo at the end', 'Say the strategy and a fact together, then the answers.') : ''}
        ${who === 'class' && rd === 'one' && SET.answer === 'paper' ? `<div class="lab">At the end</div>${seg('end', [['boxes', 'Problems as boxes'], ['all', 'Show every answer']])}` : ''}</div></div>
       </div><div style="display:flex;gap:12px;margin-top:12px"><button class="b" style="min-height:76px" data-tab="mix">${I('left')} Back</button><button class="go" style="flex:1;min-height:76px" data-act="play" data-who="${who}"><span>${I('play')} ${goT}</span><small>${goS}</small></button></div></div>`;
+  }
+
+
+  /* ---------------------------------------------------------------- Run a drill, step by step (Tim 19 Dec; mockups
+     ux-audit 47 option A, 47b, 48 both routes). One question per screen: 1 Which facts, 2 Which drill, 3 How long,
+     4 How many, then Ready (the whole drill in one sentence and one gold Start). "Start with today's choices" on every
+     screen starts at once with what is set now. The choices are the same settings as Settings (awsajNF:set, this device);
+     Recently used skills are kept on this device too (awsajNF:recent). Nothing about students is saved. */
+  // the eight kinds of maths, from the real 139 skills: addsub splits into bonds / doubles / complements and the rest,
+  // muldiv into the named tables (and all-tables facts) and the rest (the mockup 48 mapping, data48.py)
+  const TABLES = new Set('G1-12 G1-13 G1-14 G2-7 G2-8 G2-9 G2-10 G2-11 G2-12 G3-1 G3-2 G3-3 G3-4 G3-5 G3-6 G3-7 G3-8 G3-9 G3-10 G4-4 G4-5 G4-6 G4-7 G4-8 G5-3 G5-4 G5-5 G5-6'.split(' '));
+  const BONDS = new Set('PK-m-bond5 PK-m-double PK-3 PK-5 PK-6 K-m-double K-m-bond10 K-2 K-4 G1-m-dblhalf G1-m-bond20 G1-2 G1-6 G1-10 G2-m-bond100 G2-5 G2-6 G3-p2 G3-x-bond1000 G4-1 G4-x-bond1000 G5-1'.split(' '));
+  const KINDS = [['count', 'Counting', '#0F766E'], ['bonds', 'Bonds and doubles', '#1F4E8C'], ['addsub', 'Add and subtract', '#C26A00'], ['tables', 'Times tables', '#6A3FA0'],
+    ['bigx', 'Bigger × and ÷', '#4A2D7A'], ['pv', 'Place value', '#A8540F'], ['fdp', 'Fractions and decimals', '#B42318'], ['meas', 'Time and money', '#3F6212']];
+  const kindOf = s => s[2] === 'muldiv' ? (TABLES.has(s[0]) ? 'tables' : 'bigx') : s[2] === 'addsub' ? (BONDS.has(s[0]) ? 'bonds' : 'addsub') : s[2];
+  const RUNS = ['#7A9AC2', '#F2B562', '#9AB88B', '#B9A6DA', '#E8A0A0', '#7FBFB4'];
+  let RD = { step: 1, sub: '', kind: '', g: '', lv: 0, more: false };
+  const REC = 'awsajNF:recent';
+  const recent = () => { try { const a = JSON.parse(localStorage.getItem(REC) || '[]'); return Array.isArray(a) ? a.filter(p => p && p.g && p.k && p.id != null).slice(0, 8) : []; } catch (e) { return []; } };
+  function addRecent(ps) { const a = recent(); ps.slice().reverse().forEach(p => { const j = a.findIndex(x => same(x, p)); if (j >= 0) a.splice(j, 1); a.unshift({ g: p.g, k: p.k, id: p.id }); }); try { localStorage.setItem(REC, JSON.stringify(a.slice(0, 8))); } catch (e) { } }
+  // the drill: one SET value for the four big pictures (and Say it, under More options)
+  const drillOf = () => SET.who === 'one' ? 'one' : SET.round === 'four' ? 'four' : SET.round === 'chain' ? 'chain' : SET.answer === 'say' ? 'say' : 'paper';
+  function setDrill(v) {
+    if (v === 'one') SET.who = 'one';
+    else { SET.who = 'class'; SET.round = v === 'four' ? 'four' : v === 'chain' ? 'chain' : 'one'; if (v === 'say' || v === 'paper') SET.answer = v; }
+    save();
+  }
+  const DRILLS = { paper: 'One at a time', four: 'Four boxes', chain: 'Chain', one: 'One student', say: 'Say it, around the class' };
+  const fmtT = s => s < 60 ? s + ' s' : Math.floor(s / 60) + ' min' + (s % 60 ? ' ' + (s % 60) + ' s' : '');
+  // how many problems (or steps) the drill has, and how they are counted
+  function rdCount() {
+    const d = drillOf();
+    if (d === 'four') return { n: 8, txt: '2 sets of 4', short: '2 sets of 4' };
+    if (d === 'chain') { const c = +SET.csteps || 8; return { n: 3 * c, txt: '3 chains of ' + c + ' steps', short: '3 chains of ' + c }; }
+    return { n: +SET.count || 10, txt: (+SET.count || 10) + ' problems', short: (+SET.count || 10) + ' problems' };
+  }
+  const rdClock = (sec) => { sec = sec == null ? SET.sec : sec; const c = rdCount(); return sec === 'tap' ? null : { t: c.n * sec, by: c.n + ' × ' + sec + ' s' }; };
+  function factsShort() {
+    if (isMix()) return 'Level ' + lessonLevel + ' mix';
+    if (picks.length === 1) { const p = picks[0]; return p.k === 'L' ? (p.g === GID ? '' : GSHORT(p.g) + ' · ') + 'Level ' + p.id + ' mix' : pickName(p).t; }
+    return picks.length + ' skills, mixed';
+  }
+  const mixName = () => HOME ? 'Today’s mix' : 'This lesson’s mix';
+  function rdDots() {
+    const lab = [['Which facts', factsShort()], ['Which drill', DRILLS[drillOf()]], ['How long', SET.sec === 'tap' ? 'Tap · no timer' : SET.sec + ' seconds'], ['How many', rdCount().short]];
+    return lab.map(([b, s], i) => { const k = i + 1, now = RD.step === k, done = RD.step > k;
+      return `${i ? `<i class="rdln${RD.step >= k ? ' on' : ''}"></i>` : ''}<button class="rddot${now ? ' now' : done ? ' done' : ''}" data-act="rdgo" data-s="${k}" aria-label="Step ${k}: ${b}"><span class="rdc">${done ? I('check') : k}</span><b>${b}</b><small>${now ? 'NOW' : esc(s)}</small></button>`; }).join('');
+  }
+  function rdShell(body, foot, tray) {
+    const ck = rdClock();
+    return `<div class="rd"><div class="rdh"><span class="rdz">${I('zap')}</span><span class="rdt"><b>Run a drill</b> <i>step by step</i></span><span class="sp"></span>
+      <div class="rdclock"><small>On the clock</small><b>${ck ? fmtT(ck.t) : 'No timer'}</b><em>${ck ? ck.by : 'you set the pace'}</em></div></div>
+      <div class="rdband"><div class="rdyd"><small>Your drill</small><b>${RD.step > 4 ? 'Ready' : 'Step ' + RD.step + ' of 4'}</b></div><div class="rddots">${rdDots()}</div></div>
+      <div class="rdbody">${body}</div>${tray || ''}<div class="rdfoot">${foot}</div></div>`;
+  }
+  const rdQ = (n, t, s) => `<div class="rdq"><span class="rdnum">${n}</span><div><h2>${t}</h2>${s ? `<p>${s}</p>` : ''}</div></div>`;
+  const rdTile = (on, act, v, inner, rec, extra) => `<button class="rdtile${on ? ' on' : ''}${rec ? ' rec' : ''}" data-act="${act}" data-v="${v}"${extra || ''}>${rec ? `<span class="rdrec">${I('star')} Recommended</span>` : ''}${inner}</button>`;
+  const todayLink = () => `<button class="rdtoday" data-act="today">${I('play')} <u>Start with today’s choices</u></button>`;
+  function rdFoot(nextOk) {
+    const back = `<button class="rdbk" data-act="rdback">${I('left')} Back</button>`;
+    if (RD.step > 4) return back + `<span class="sp"></span><span class="rdsave">${I('check')} Saved on this device for next time · nothing about students is saved</span><span class="sp"></span>`;
+    return back + todayLink() + `<button class="rdnx" data-act="rdnext" ${nextOk === false ? 'disabled' : ''}>${RD.step === 4 ? 'Ready' : 'Next'} ${I('right')}</button>`;
+  }
+  // one skill as a tick row: name, a real fact, its grade
+  function rdRow(g, s, isNew) {
+    const p = { g, k: 'S', id: s[0] }, on = picks.some(x => same(x, p)), D = cache[g] && cache[g].v, sk = D && skillOf(D, s[0]), f = sk && sk.facts[0];
+    return `<button class="rdrow${on ? ' on' : ''}" data-act="rtog" data-g="${g}" data-k="S" data-id="${esc(s[0])}"><span class="rdcb">${on ? I('check') : ''}</span><b>${esc(s[1])}</b>${isNew ? '<span class="rdnew">New</span>' : ''}<span class="rdex fact">${f ? factHTML(f, false) : ''}</span><span class="rdg">${GSHORT(g) === 'PK4' || GSHORT(g) === 'K' ? GSHORT(g) : 'G' + GSHORT(g)}</span></button>`;
+  }
+  function trayHTML() {
+    const ch = picks.map((p, i) => `<span class="rdchip">${esc(pickName(p).t)}${p.g !== GID ? ` <em>${GSHORT(p.g)}</em>` : ''}<button data-act="unpick" data-i="${i}" aria-label="Take out">${I('x')}</button></span>`).join('');
+    return `<div class="rdtray"><div class="rdyd"><small>Your skills</small><b>${picks.length} of 6</b></div><div class="rdchips">${ch || '<span class="rdhint">Tap a skill to add it here.</span>'}</div></div>`;
+  }
+  function recentHTML() {
+    const r = recent().filter(p => (p.k === 'L' && INDEX) || (INDEX && INDEX.grades[p.g] && INDEX.grades[p.g].skills.some(s => s[0] === p.id)));
+    if (!r.length) return '';
+    return `<div class="rdrecent"><span class="rdlbl">${I('redo')} Recently used <small>on this device</small></span>${r.map((p, i) => `<button class="rdrc${picks.some(x => same(x, p)) ? ' on' : ''}" data-act="rdrecent" data-i="${i}">${I('plus')} ${esc(pickName(p).t)} <em>${GSHORT(p.g)}</em></button>`).join('')}</div>`;
+  }
+  function rdFacts() {
+    if (!INDEX) { loadIndex().then(render); return rdQ(1, 'Which facts?') + '<p class="rdp">Loading…</p>'; }
+    const D = cache[GID].v, lv = levelOf(D, lessonLevel) || D.levels[0];
+    if (RD.sub === 'kind') return rdKind();
+    if (RD.sub === 'grade') return rdGrade();
+    const ex = lv.facts[0];
+    return rdQ(1, 'Which facts?', HOME ? `${GNAME(GID)}, Level ${lessonLevel} is chosen on this page.` : 'Today’s mix is this lesson’s level. Or pick up to 6 skills.') + recentHTML() + `<div class="rdtiles t3">
+      ${rdTile(isMix(), 'rdmix', '', `<span class="rdpic rdfx fact">${ex ? factHTML(ex, false) : ''}</span><b>${mixName()}</b><small>${GNAME(GID)} · Level ${lv.l} · ${lv.skills.length} skills${HOME ? '' : ' picked for this lesson'}</small>`, 1)}
+      ${rdTile(false, 'rdsub', 'kind', `<span class="rdpic rdkinds">${KINDS.slice(0, 8).map(k => `<i style="background:${k[2]}"></i>`).join('')}</span><b>By kind of maths</b><small>8 groups: counting, bonds, tables…</small>`)}
+      ${rdTile(false, 'rdsub', 'grade', `<span class="rdpic rdstairs">${[1, 2, 3, 4, 5, 6, 7, 8].map(i => `<i style="height:${8 + i * 6}px${i === 5 ? ';background:#F6C96A' : ''}"></i>`).join('')}</span><b>By grade and level</b><small>A step on the ladder, or one skill</small>`)}
+      </div>`;
+  }
+  function rdKind() {
+    const all = GRADES.flatMap(g => (INDEX.grades[g].skills || []).map(s => ({ g, s, k: kindOf(s) })));
+    if (GRADES.some(g => !cache[g] || !cache[g].v)) Promise.all(GRADES.map(loadV)).then(render);
+    if (!RD.kind) {
+      const tiles = KINDS.map(([k, name, col]) => { const list = all.filter(x => x.k === k), mine = list.filter(x => x.g === GID), ex = (mine[0] || list[0]);
+        const D = ex && cache[ex.g] && cache[ex.g].v, sk = D && skillOf(D, ex.s[0]), f = sk && sk.facts[Math.min(1, sk.facts.length - 1)];
+        return `<button class="rdkind" data-act="rdkind" data-v="${k}" style="--kc:${col}"><span class="rdkx fact">${f ? factHTML(f, false) : ''}</span><b>${esc(name)}</b><small>${list.length} skills · ${mine.length} in ${GNAME(GID)}</small></button>`; }).join('');
+      return `<button class="rdup" data-act="rdsub" data-v="">${I('left')} Which facts</button>` + rdQ(1, 'By kind of maths', 'Tap a group, then a skill. Up to 6 skills, mixed.') + recentHTML() + `<div class="rdkinds8">${tiles}</div>`;
+    }
+    const K = KINDS.find(x => x[0] === RD.kind), list = all.filter(x => x.k === RD.kind), gi = GRADES.indexOf(GID);
+    const mine = list.filter(x => x.g === GID), early = list.filter(x => GRADES.indexOf(x.g) < gi), late = list.filter(x => GRADES.indexOf(x.g) > gi);
+    const pills = l => GRADES.map(g => { const n = l.filter(x => x.g === g).length; return n ? `<span class="rdgp">${GNAME(g)} <b>${n}</b></span>` : ''; }).join('');
+    const fold = (t, l) => l.length ? `<details class="rdfold"${l.some(x => picks.some(p => p.g === x.g && p.id === x.s[0])) ? ' open' : ''}><summary>${I('right')} ${t}<span class="sp"></span>${pills(l)}</summary>${GRADES.filter(g => l.some(x => x.g === g)).map(g => `<div class="rdglbl">${GNAME(g)}</div><div class="rdrows">${l.filter(x => x.g === g).map(x => rdRow(g, x.s)).join('')}</div>`).join('')}</details>` : '';
+    return `<button class="rdup" data-act="rdkind" data-v="">${I('left')} All groups</button><div class="rdkh" style="--kc:${K[2]}"><i></i><h2>${esc(K[1])}</h2><small>${list.length} skills</small></div>
+      <div class="rdglbl">${GNAME(GID)} · your class · ${mine.length} ${mine.length === 1 ? 'skill' : 'skills'}</div><div class="rdrows">${mine.map(x => rdRow(GID, x.s)).join('') || '<p class="rdp">No skills of this kind in this grade. Look in Earlier or Later grades.</p>'}</div>
+      ${fold('Earlier grades', early)}${fold('Later grades', late)}`;
+  }
+  function rdGrade() {
+    const g = RD.g || GID, IG = INDEX.grades[g], D = cache[g] && cache[g].v;
+    if (!D) loadV(g).then(render);
+    const pills = `<div class="rdpills">${GRADES.map(x => `<button class="${x === g ? 'on' : ''}" data-act="rdg" data-v="${x}">${GNAME(x)}${x === GID ? `<small>${HOME ? 'chosen' : 'your class'}</small>` : ''}</button>`).join('')}</div>`;
+    const levels = IG.levels || [], extras = IG.skills.filter(s => !s[3] || !s[3].length);
+    if (!RD.lv) {
+      let run = -1, prev = null;
+      const bars = levels.map(([l, name], i) => { if (name !== prev) { run++; prev = name; } const today = g === GID && l === lessonLevel;
+        return `<button class="rdbar${today ? ' now' : ''}" data-act="rdlv" data-v="${l}" style="height:${34 + Math.round(i * 140 / Math.max(1, levels.length - 1))}px;background:${RUNS[run % RUNS.length]}" title="Level ${l}: ${esc(name)}">${today ? `<span class="rdstar">${I('star')}</span>` : ''}<b>${l}</b></button>`; }).join('');
+      run = -1; prev = null; const keys = []; levels.forEach(([l, name]) => { if (name !== prev) { run++; prev = name; keys.push([name, l, l, run]); } else keys[keys.length - 1][2] = l; });
+      return `<button class="rdup" data-act="rdsub" data-v="">${I('left')} Which facts</button>` + rdQ(1, 'By grade and level', 'Tap a step on the ladder. Each step shows the facts it brings.') + pills +
+        `<div class="rdlad">${bars}</div><div class="rdkeys">${keys.map(([n, a, b, r]) => `<span><i style="background:${RUNS[r % RUNS.length]}"></i><b>${esc(n)}</b> <small>Level${a === b ? ' ' + a : 's ' + a + '–' + b}</small></span>`).join('')}</div>
+        ${extras.length ? `<button class="rdextra" data-act="rdlv" data-v="x"><b>Extras</b><small>${extras.length} ${GNAME(g)} ${extras.length === 1 ? 'skill' : 'skills'} not on the ladder: ${esc(extras.slice(0, 4).map(s => s[1]).join(', '))}${extras.length > 4 ? '…' : ''}</small>${I('right')}</button>` : ''}`;
+    }
+    const up = `<button class="rdup" data-act="rdlv" data-v="0">${I('left')} Ladder</button>`;
+    if (RD.lv === 'x') return up + `<div class="rdkh" style="--kc:#1A1614"><i></i><h2>${GNAME(g)} · Extras</h2><small>${extras.length} skills on no level</small></div><div class="rdrows">${extras.map(s => rdRow(g, s)).join('')}</div>`;
+    const lv = levels.find(x => x[0] === RD.lv) || levels[0], p = { g, k: 'L', id: lv[0] }, on = picks.some(x => same(x, p));
+    const sk = lv[2].map(id => IG.skills.find(s => s[0] === id)).filter(Boolean);
+    return up + `<div class="rdkh" style="--kc:#F6C96A"><i></i><h2>${GNAME(g)} · Level ${lv[0]}</h2><small>${esc(lv[1])} · ${sk.length} skills</small></div>
+      <button class="rdwhole${on ? ' on' : ''}" data-act="rtog" data-g="${g}" data-k="L" data-id="${lv[0]}"><span class="rdcb">${on ? I('check') : ''}</span><b>Use the whole Level ${lv[0]} mix</b><small>all ${sk.length} skills, one tap</small></button>
+      <div class="rdglbl">Or one skill <small>New marks this level’s new skill</small></div><div class="rdrows">${sk.map(s => rdRow(g, s, s[3] && s[3][0] === lv[0])).join('')}</div>`;
+  }
+  const PIC = {
+    paper: () => `<span class="rdpic rdone fact">6 × 4</span>`,
+    four: () => `<span class="rdpic rdfour fact"><i>8+5</i><i>9+3</i><i>40+60</i><i>7×4</i></span>`,
+    chain: () => `<span class="rdpic rdchain fact"><i>5</i>→<i>+3</i>→<i>×2</i>→<i>?</i></span>`,
+    one: () => `<span class="rdpic rdstu">${I('user')}<span class="ok">${I('check')}</span><span class="no">${I('x')}</span></span>`,
+    say: () => `<span class="rdpic rdstu">${I('chat')}</span>`,
+  };
+  function rdDrill() {
+    const d = drillOf(), T = (v, b, s, rec) => rdTile(d === v, 'rddrill', v, PIC[v]() + `<b>${b}</b><small>${s}</small>`, rec);
+    return rdQ(2, 'Which drill?', 'How the class answers.') + `<div class="rdtiles t4">${T('paper', 'One at a time', 'Whole class · recording paper', 1)}${T('four', 'Four boxes', '4 problems at once · 2 sets')}${T('chain', 'Chain', '3 chains · one step at a time')}${T('one', 'One student', 'You tap Right or Wrong')}</div>
+      <div class="rdmore"><button class="rdlnk" data-act="rdmore">${I(RD.more ? 'minus' : 'plus')} More options</button><span>Say it, around the class · Sounds · Strategy card · Class echo</span></div>
+      ${RD.more ? `<div class="rdtiles t4" style="margin-top:10px">${T('say', 'Say it, around the class', 'One seat answers each problem')}<button class="rdtile" data-tab="set">${I('timer')}<b>All settings</b><small>Sounds, 3 beeps, strategy card, class echo</small></button></div>` : ''}`;
+  }
+  function rdTime() {
+    const c = rdCount(), tile = v => { const on = String(SET.sec) === String(v);
+      return rdTile(on, 'rdsec', v, v === 'tap' ? `<span class="rdbig">${I('hand')}Tap</span><b>No timer</b><small>you set the pace</small>` : `<span class="rdbig">${v} s</span><small>${c.n} × ${v} s =</small><b>${fmtT(c.n * v)}</b>`, v === 7); };
+    return rdQ(3, drillOf() === 'chain' ? 'How long for each step?' : 'How long for each problem?', 'The clock updates with each choice.') + `<div class="rdtiles t3 rdsix">${[5, 7, 10, 15, 20, 'tap'].map(tile).join('')}</div>
+      <div class="rdmore"><button class="rdlnk${String(SET.sec) === '3' ? ' on' : ''}" data-act="rdsec" data-v="3">Also</button><span>3 s, for very quick recall${String(SET.sec) === '3' ? ' · chosen' : ''}</span></div>`;
+  }
+  function rdHow() {
+    const d = drillOf(), sec = SET.sec, per = n => sec === 'tap' ? 'you set the pace' : '× ' + sec + ' s = ' + fmtT(n * sec);
+    if (d === 'four') return rdQ(4, 'How many problems?', 'Four boxes always has 2 sets of 4, as on the four-box answer sheet.') + `<div class="rdtiles t3">${rdTile(true, 'rdn', 'four', `<span class="rdbig">2 × 4</span><b>2 sets of 4</b><small>8 problems ${per(8)}</small>`, 1)}</div>`;
+    if (d === 'chain') return rdQ(4, 'How many steps?', 'Three chains, as on the chain answer sheet.') + `<div class="rdtiles t3">${[5, 8, 10].map(v => rdTile(+SET.csteps === v, 'rdn', 'c' + v, `<span class="rdbig">${v}</span><b>3 chains of ${v} steps</b><small>${3 * v} steps ${per(3 * v)}</small>`, v === 8)).join('')}</div>`;
+    return rdQ(4, 'How many problems?', 'One at a time: 10, 15 or 20.') + `<div class="rdtiles t3">${[10, 15, 20].map(v => rdTile(+SET.count === v, 'rdn', v, `<span class="rdbig">${v}</span><small>${per(v)}</small>`, v === 10)).join('')}</div>`;
+  }
+  function rdReady() {
+    const ck = rdClock(), c = rdCount(), d = drillOf();
+    const part = (n, t) => `<button class="rdpart" data-act="rdgo" data-s="${n}"><span class="rdnum">${n}</span>${esc(t)}</button>`;
+    const facts = isMix() ? mixName() + ' · Level ' + lessonLevel : factsShort();
+    const total = ck ? Math.max(1, Math.round((ck.t + 45) / 60)) : 0;
+    return `<div class="rdready"><div class="rdrl"><div class="rdlbl">Ready${HOME ? '' : ' · ' + esc(L.title || '')}</div>
+      <div class="rdsent">${part(1, facts)}<span>·</span>${part(2, DRILLS[d])}<span>·</span>${part(3, SET.sec === 'tap' ? 'Tap, no timer' : SET.sec + ' seconds')}<span>·</span>${part(4, c.txt)}</div>
+      <p class="rdp">Tap a part above to change it. ${d === 'one' ? 'The student says each answer; you tap Right or Wrong.' : d === 'four' || d === 'chain' ? 'Print the answer sheet: Print, Recording paper, More answer sheets.' : d === 'say' ? 'One seat answers each problem; you tap thumbs up or down.' : 'Pencils ready: students write each answer on the recording paper.'}</p></div>
+      <div class="rdrr"><div class="rdlbl">In all</div><div class="rdall">${ck ? `<i>about</i> <b>${total}</b> <i>${total === 1 ? 'minute' : 'minutes'}</i>` : '<b class="sm">Your pace</b>'}</div><small>${ck ? ck.t + ' s of problems, then the answers' : 'no timer: tap to go on'}</small>
+      <button class="rdstart" data-act="rdstart">${I('play')} Start</button></div></div>`;
+  }
+  function runView() {
+    let body = '', ok = true, tray = '';
+    if (RD.step === 1) { body = rdFacts(); ok = picks.length > 0; if (INDEX) tray = trayHTML(); }
+    else if (RD.step === 2) body = rdDrill(); else if (RD.step === 3) body = rdTime(); else if (RD.step === 4) body = rdHow(); else body = rdReady();
+    return `<div class="body rdwrap">${rdShell(body, rdFoot(ok), tray)}</div>`;
+  }
+  // the panel's own Play box: today's choices at once, or step by step
+  function drillLine() { const ck = rdClock(); return `${DRILLS[drillOf()]} · ${factsShort()} · ${SET.sec === 'tap' ? 'tap to go on' : SET.sec + ' s'} · ${rdCount().short}${ck ? ' · ' + fmtT(ck.t) : ''}`; }
+  function rdStart() { if (!picks.length) return; addRecent(isMix() ? [] : picks); startPlay(SET.who === 'one' ? 'one' : 'class'); }
+  function rdAct(a, d) {
+    if (a === 'rdopen') { tab = 'run'; RD = { step: +d.s || 1, sub: '', kind: '', g: '', lv: 0, more: false }; if (!INDEX) loadIndex().then(render); return render(); }
+    if (a === 'today') return rdStart();
+    if (a === 'rdstart') return rdStart();
+    if (a === 'rdgo') { RD.step = Math.max(1, Math.min(5, +d.s)); return render(); }
+    if (a === 'rdnext') { if (RD.step === 1 && !picks.length) return; RD.step = Math.min(5, RD.step + 1); return render(); }
+    if (a === 'rdback') {
+      if (RD.step === 1 && RD.sub === 'kind' && RD.kind) RD.kind = '';
+      else if (RD.step === 1 && RD.sub === 'grade' && RD.lv) RD.lv = 0;
+      else if (RD.step === 1 && RD.sub) RD.sub = '';
+      else if (RD.step === 1) { if (HOME) return close(); tab = 'mix'; }
+      else RD.step--;
+      return render(); }
+    if (a === 'rdsub') { RD.sub = d.v; RD.kind = ''; RD.lv = 0; RD.g = GID; return render(); }
+    if (a === 'rdkind') { RD.kind = d.v; return render(); }
+    if (a === 'rdg') { RD.g = d.v; RD.lv = 0; return loadV(d.v).then(render); }
+    if (a === 'rdlv') { RD.lv = d.v === 'x' ? 'x' : +d.v; return render(); }
+    if (a === 'rdmix') { picks = [{ g: GID, k: 'L', id: lessonLevel }]; return render(); }
+    if (a === 'rdrecent') { const p = recent().filter(p => (p.k === 'L' && INDEX) || (INDEX && INDEX.grades[p.g] && INDEX.grades[p.g].skills.some(s => s[0] === p.id)))[+d.i]; if (!p) return;
+      return addPick(p); }
+    if (a === 'rddrill') { setDrill(d.v); return render(); }
+    if (a === 'rdmore') { RD.more = !RD.more; return render(); }
+    if (a === 'rdsec') { SET.sec = d.v === 'tap' ? 'tap' : +d.v; save(); return render(); }
+    if (a === 'rdn') { if (d.v[0] === 'c') SET.csteps = +d.v.slice(1); else if (d.v !== 'four') SET.count = +d.v; save(); return render(); }
+    return false;
+  }
+  // a tick: picking a skill starts from an empty tray when the tray holds only today's mix (Tim 19 Dec: no extra ✕)
+  function addPick(p) {
+    const j = picks.findIndex(x => same(x, p));
+    if (j >= 0) picks.splice(j, 1);
+    else { if (isMix() && !same(picks[0], p)) picks = []; if (picks.length >= 6) picks.shift(); picks.push(p); }
+    return loadV(p.g).then(render);
   }
 
   /* --- Print: recording paper */
@@ -1555,19 +1867,19 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
     if (d.psub) { psub = d.psub; if (d.tab) tab = d.tab; return render(); }
     const a = d.act;
     if (a === 'close') return close();
+    if (a && (a === 'today' || a.slice(0, 2) === 'rd') && rdAct(a, d) !== false) return;
+    if (a === 'rtog') return addPick({ g: d.g, k: d.k, id: d.k === 'L' ? +d.id : d.id });
     // Feedback (Tim 18 Dec: feedback on every new panel): the player's own Feedback box, named after the screen open now
     if (a === 'fb') { const P = window.AwsajPlayer, m = document.getElementById('fbm'); if (!P || !P.feedback) return;
       if (G && !G.end && !G.paused) togglePause();   // the clock stops while the teacher writes
-      const part = 'Number Fluency · ' + (M ? 'Mark a sheet' : G ? 'Playing' : ({ mix: 'This lesson’s mix', pick: 'Pick skills', print: SET.pnod ? 'Print · Number of the Day' : 'Print' })[tab] || tab);
+      const part = 'Number Fluency · ' + (M ? 'Mark a sheet' : G ? 'Playing' : ({ mix: 'This lesson’s mix', run: 'Run a drill', pick: 'Pick skills', print: SET.pnod ? 'Print · Number of the Day' : 'Print' })[tab] || tab);
       if (m) m.style.zIndex = '100000'; P.feedback({ part }); return; }
     if (a === 'lvl') { const D = cache[GID].v, cur = picks.length === 1 && picks[0].k === 'L' && picks[0].g === GID ? picks[0].id : lessonLevel; picks = [{ g: GID, k: 'L', id: Math.max(1, Math.min(D.levels.length, cur + +d.d)) }]; return render(); }
     if (a === 'mix') { picks = [{ g: GID, k: 'L', id: lessonLevel }]; tab = 'mix'; return render(); }
     if (a === 'lgrade') { lgrade = d.g; return render(); }
     if (a === 'bgrade') { bgrade = d.g; return render(); }
     if (a === 'tog') {
-      const p = { g: d.g, k: d.k, id: d.k === 'L' ? +d.id : d.id }, j = picks.findIndex(x => same(x, p));
-      if (j >= 0) picks.splice(j, 1); else { if (picks.length >= 6) { picks.shift(); } picks.push(p); }
-      return loadV(p.g).then(render);
+      return addPick({ g: d.g, k: d.k, id: d.k === 'L' ? +d.id : d.id });
     }
     if (a === 'unpick') { picks.splice(+d.i, 1); return render(); }
     if (a === 'play') { SET.who = d.who; save(); return startPlay(d.who); }
@@ -1721,6 +2033,10 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
   const qm = /[?&]nf=mark&c=([^&#]+)/.exec(location.search);
   if (slug && qm) { let w = 0; const t = setInterval(() => { if (!($('apNF') || $('navNF')) && ++w < 40) return; clearInterval(t);
     open('mark'); findSheet(decodeURIComponent(qm[1])).then(render); try { history.replaceState(history.state, '', location.pathname + location.hash); } catch (e) { } }, 250); }
-  window.AwsajNF = { open, close, facts: (ps, n) => facts(ps || picks, n || 10), loadV, factHTML, plain, notesSVG, fracSVG, gPic };
+  // the home page: set the grade and level (kept on this device), and run a panel action as if its button was pressed
+  function home(g, l) { GID = GRADES.includes(g) ? g : GID; HG = { g: GID, l: +l || 1 }; try { localStorage.setItem('awsajNF:home', JSON.stringify(HG)); } catch (e) { }
+    lessonLevel = HG.l; picks = [{ g: GID, k: 'L', id: HG.l }]; lgrade = bgrade = GID; savePicks(); }
+  function act(d) { const b = document.createElement('button'); Object.assign(b.dataset, d); root.appendChild(b); b.style.display = 'none'; b.click(); b.remove(); }
+  window.AwsajNF = { open, close, home, act, isOpen, facts: (ps, n) => facts(ps || picks, n || 10), loadV, factHTML, plain, notesSVG, fracSVG, gPic };
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
 })();
