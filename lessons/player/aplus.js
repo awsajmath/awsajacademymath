@@ -365,7 +365,7 @@
       }
       if (af !== autoFold) { autoFold = af; render(); }
       deck.style.width = deckW() + 'px';
-      $('#apBody').style.width = bodyW() + 'px';
+      $('#apBody').style.width = (LY.deckW != null && !folded() ? LY.deckW : bodyW()) + 'px';
       const b = curBox();
       stHost.classList.toggle('on', !!b);
       ['top', 'bottom', 'left', 'right'].forEach(e => stHost.classList.toggle('e-' + e, !!b && b.e === e));

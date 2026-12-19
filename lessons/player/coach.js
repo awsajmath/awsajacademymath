@@ -327,7 +327,7 @@
     syncView();
   }
   function addFullGuide() {
-    const g = $('#apBody'); if (!g || $('#lyFullG')) return;
+    const g = $('#guideBody'); if (!g || $('#lyFullG')) return;
     const b = el('button', 'ly-fullg', `${icon('book-open')}<span>Open the full Guide</span>`); b.type = 'button'; b.id = 'lyFullG';
     b.title = 'Back to the slide with the whole Guide beside it'; b.onclick = () => setView('slides');
     g.parentElement.insertBefore(b, g);
@@ -389,7 +389,7 @@
     { id: 'parts', sel: '#coachRow .pb-track', t: 'Lesson parts', d: 'Tap a part or a dot to go there. Paper opens the paper version.', at: 'below' },
     { id: 'clock', sel: '#coachChip', t: 'Lesson clock', d: 'Time for this part. Tap it for Pause and Plan.', at: 'below' },
     { id: 'rail', sel: '#apPen', t: 'Pens', d: 'Pointer, Pen, Magic pen, Board, zoom and undo.', at: 'right' },
-    { id: 'stage', sel: '#wrap', t: 'The slide', d: 'Tap a problem to focus it. The arrow keys move through the problems.', at: 'center', view: 'slides' },
+    { id: 'stage', sel: '#stage', t: 'The slide', d: 'Tap a problem to focus it. The arrow keys move through the problems.', at: 'center', view: 'slides' },
     { id: 'sheet', sel: '#sheet', t: 'The student sheet', d: 'The same pens work here.', at: 'center', view: 'sheet' },
     { id: 'guide', sel: '#apdeck', t: 'Guide', d: 'What to say, ask and point to for this problem. Support has ELL and Tier 2-3 help.', at: 'center' },
     { id: 'unit', sel: '#lyUnit', t: 'Unit', d: 'Every lesson and assessment of the unit.', at: 'above' },
@@ -406,37 +406,37 @@
   }
   function drawMap() {
     const v = sheetView() && !both ? 'sheet' : 'slides';
-    let h = '<div class="ly-mh"><b>How this works</b><span>The main parts of this screen.</span><button type="button" class="ly-mx" data-close>' + icon('x') + '<span>Close</span></button></div>';
     const boxes = [];
-    ITEMS.forEach((it, i) => {
+    ITEMS.forEach(it => {
       if (it.view && it.view !== v && !(both && it.id === 'sheet')) return;
       const r = rect(it); if (!r) return;
       boxes.push({ it, r, n: boxes.length + 1 });
     });
-    boxes.forEach(({ it, r, n }) => {
-      h += `<div class="ly-mb" style="left:${r.x}px;top:${r.y}px;width:${r.w}px;height:${r.h}px"></div>`;
-      h += `<div class="ly-ml at-${it.at}" data-mi="${it.id}" data-x="${r.x}" data-y="${r.y}" data-w="${r.w}" data-h="${r.h}"><i>${n}</i><span><b>${esc(it.t)}</b><small>${esc(it.d)}</small></span></div>`;
-    });
+    // the outlines first, then a short name tag at each part, then the legend card (number, name, one line) with Close
+    let h = boxes.map(({ r }) => `<div class="ly-mb" style="left:${r.x}px;top:${r.y}px;width:${r.w}px;height:${r.h}px"></div>`).join('');
+    h += boxes.map(({ it, n }) => `<div class="ly-ml" data-mi="${it.id}"><i>${n}</i><b>${esc(it.t)}</b></div>`).join('');
+    h += '<div class="ly-mh" role="document"><div class="ly-mht"><b>How this works</b><span>The main parts of this screen</span></div><ol>' +
+      boxes.map(({ it, n }) => `<li><i>${n}</i><span><b>${esc(it.t)}</b> ${esc(it.d)}</span></li>`).join('') +
+      '</ol><button type="button" class="ly-mx" data-close>' + icon('x') + '<span>Close</span></button></div>';
     map.innerHTML = h;
-    // place each label beside its box, kept on screen
-    map.querySelectorAll('.ly-ml').forEach(l => {
-      const x = +l.dataset.x, y = +l.dataset.y, w = +l.dataset.w, hh = +l.dataset.h, lw = l.offsetWidth, lh = l.offsetHeight, at = l.className.match(/at-(\w+)/)[1];
-      let lx = x + w / 2 - lw / 2, ly = y + hh + 10;
-      if (at === 'above') ly = y - lh - 10;
-      if (at === 'right') { lx = x + w + 12; ly = y + 40; }
-      if (at === 'center') { ly = y + hh / 2 - lh / 2; }
-      l.style.left = Math.round(Math.max(8, Math.min(innerWidth - lw - 8, lx))) + 'px'; l.style.top = Math.round(Math.max(8, Math.min(innerHeight - lh - 8, ly))) + 'px';
+    const tags = [...map.querySelectorAll('.ly-ml')], placed = [];
+    const hit = (a, b) => a.x < b.x + b.w && b.x < a.x + a.w && a.y < b.y + b.h && b.y < a.y + a.h;
+    tags.forEach((t, k) => {
+      const { it, r } = boxes[k], tw = t.offsetWidth, th = t.offsetHeight;
+      let x = r.x + 6, y = r.y + 6;
+      if (it.at === 'below') y = r.y + r.h + 6;
+      if (it.at === 'above') y = r.y - th - 6;
+      if (it.at === 'right') { x = r.x + r.w + 8; y = r.y + 8; }
+      x = Math.max(6, Math.min(innerWidth - tw - 6, x)); y = Math.max(6, Math.min(innerHeight - th - 6, y));
+      let box = { x, y, w: tw, h: th }, n = 0;
+      while (placed.some(p => hit(box, p)) && n++ < 30) { box.x += 24; if (box.x + tw > innerWidth - 6) { box.x = 6; box.y += th + 4; } }
+      placed.push(box); t.style.left = Math.round(box.x) + 'px'; t.style.top = Math.round(box.y) + 'px';
     });
-    // labels that still overlap move down (or up, above the bottom bar) until they are clear
-    const ls = [...map.querySelectorAll('.ly-ml')];
-    for (let i = 0; i < ls.length; i++) for (let j = 0; j < i; j++) {
-      const a = ls[i].getBoundingClientRect(), b = ls[j].getBoundingClientRect();
-      if (a.left < b.right && b.left < a.right && a.top < b.bottom && b.top < a.bottom) {
-        const up = ls[i].classList.contains('at-above'); const ny = up ? b.top - a.height - 6 : b.bottom + 6;
-        ls[i].style.top = Math.round(Math.max(8, Math.min(innerHeight - a.height - 8, ny))) + 'px'; j = -1;
-        if (++ls[i]._n > 8) break; ls[i]._n = ls[i]._n || 1;
-      }
-    }
+    // the legend card sits over the middle of the slide area
+    const card = map.querySelector('.ly-mh'), F = A.freeRect ? A.freeRect() : { x: 0, y: 0, w: innerWidth, h: innerHeight };
+    const cw = card.offsetWidth, ch = card.offsetHeight;
+    card.style.left = Math.round(Math.max(8, Math.min(innerWidth - cw - 8, F.x + F.w / 2 - cw / 2))) + 'px';
+    card.style.top = Math.round(Math.max(8, Math.min(innerHeight - ch - 8, F.y + F.h / 2 - ch / 2))) + 'px';
   }
   function openMap() {
     if (!map) {
