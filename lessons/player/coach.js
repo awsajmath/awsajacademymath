@@ -18,7 +18,10 @@
   const C = window.AwsajCoach = {};
   const L = window.LESSON || {};
   const LSK = 'awsajPlayer:coach', LID = L.id || location.pathname;
-  const ROW = 64, HDR = 64, BAR = 0;          // layout C (Tim, 6 Dec): no bottom bar: the buttons sit at the foot of the side panel
+  const ROW0 = 64, HDR = 64, BAR0 = 0;
+  // the one-top-bar layout (Tim, 19 Dec, 44a "Option A", ly44 below): a 46 px lesson-parts row and a 56 px bottom bar
+  const LY = () => root.classList.contains('ly44');
+  const rowH = () => (LY() ? 46 : ROW0), barH = () => (LY() ? 56 : BAR0);          // layout C (Tim, 6 Dec): no bottom bar: the buttons sit at the foot of the side panel
   const PARTS = ['Warm-up', 'I Do', 'We Do', 'You Do', 'Exit'];
   // minutes per part, by grade (Tim: PK4 shorter)
   const DEF = { PK: [4, 5, 7, 6, 3], K: [5, 6, 8, 8, 3], G1: [5, 8, 10, 12, 5], G2: [5, 8, 10, 12, 5], G3: [5, 10, 10, 15, 5], G4: [5, 10, 10, 15, 5], G5: [5, 10, 10, 15, 5] };
@@ -42,9 +45,9 @@
   function frame() {
     const folded = st.bar === 'folded', thin = st.top === 'thin';
     root.classList.toggle('coach-barfold', folded); root.classList.toggle('coach-thin', thin);
-    if (timer) { const pr = document.getElementById('apHdrPrint'); if (thin) row.insertBefore(timer, topT); else if (pr) pr.parentElement.insertBefore(timer, pr); }
+    if (timer) { const pr = document.getElementById('apHdrPrint'); if (thin || LY()) row.insertBefore(timer, topT); else if (pr) pr.parentElement.insertBefore(timer, pr); }
     if (topT) { topT.innerHTML = icon(thin ? 'chevron-down' : 'chevron-up'); topT.title = thin ? 'Show the whole top' : 'Fold the top to a thin strip'; topT.setAttribute('aria-label', topT.title); topT.setAttribute('aria-expanded', String(!thin)); }
-    if (AP && AP.frame) AP.frame(thin ? THIN : HDR + ROW, folded ? 0 : BAR);
+    if (AP && AP.frame) AP.frame(thin ? THIN : HDR + rowH(), folded ? 0 : barH());
     try { window.AwsajBar && window.AwsajBar.sync(); } catch (e) { }
   }
   function foldBar(v) { st.bar = v ? 'folded' : 'open'; put({ bar: st.bar }); frame(); }
@@ -92,7 +95,10 @@
     const cur = pl.find(p => p.name === pn), pe = cur ? clock.parts[pn] || 0 : 0, pc = pace(pn);
     timer.className = 'pc-' + pc.cls + (clock.paused ? ' paused' : '');
     timer.title = (cur ? pn + ' ' + mmss(pe) + ' of ' + cur.min + ' min. ' : '') + 'Lesson ' + mmss(clock.all) + ' of ' + total + ' min' + (pc.txt ? '. ' + pc.txt : '') + '. Tap for Pause and Plan.';
-    timer.innerHTML = `${icon(clock.paused ? 'pause' : 'clock')}<span class="ch-t">${cur ? `<b>${esc(pn)}</b> ${mmss(pe)} / ${cur.min}` : `<b>Lesson</b> ${mmss(clock.all)} / ${total}`}</span>` +
+    // the one-top-bar layout: a small caps kicker ("WARM-UP CLOCK") over the time ("0:02 / 5 min")
+    if (LY()) timer.innerHTML = `${icon(clock.paused ? 'pause' : 'clock')}<span class="ch-t"><small class="ch-k">${esc(cur ? pn : 'Lesson')} clock</small><span>${cur ? `${mmss(pe)} / ${cur.min} min` : `${mmss(clock.all)} / ${total} min`}</span></span>` +
+      `<i class="ch-line"><i style="width:${cur ? Math.min(100, 100 * pe / (cur.min * 60000)) : Math.min(100, 100 * clock.all / Math.max(1, total * 60000))}%"></i></i>`;
+    else timer.innerHTML = `${icon(clock.paused ? 'pause' : 'clock')}<span class="ch-t">${cur ? `<b>${esc(pn)}</b> ${mmss(pe)} / ${cur.min}` : `<b>Lesson</b> ${mmss(clock.all)} / ${total}`}</span>` +
       `<i class="ch-line"><i style="width:${cur ? Math.min(100, 100 * pe / (cur.min * 60000)) : Math.min(100, 100 * clock.all / Math.max(1, total * 60000))}%"></i></i>`;
     if (pop && !pop.hidden) drawPop(pn);
   }
@@ -160,6 +166,10 @@
     if (!ok && tries++ < 300) return setTimeout(wait, 50);
     if (!ok || !root.classList.contains('aplus') || !window.AwsajBar.on) return;
     root.classList.add('coach');
+    // the one-top-bar layout is on unless this device turned it off (localStorage awsajPlayer:ly44 = off, or ?ly=old)
+    try { const q = (location.search.match(/[?&]ly=(\w+)/) || [])[1]; if (q) localStorage.setItem('awsajPlayer:ly44', q === 'old' ? 'off' : 'on'); } catch (e) { }
+    let lyOn = true; try { lyOn = localStorage.getItem('awsajPlayer:ly44') !== 'off'; } catch (e) { }
+    if (lyOn) { root.classList.add('ly44'); const b = document.createElement('div'); b.id = 'lyBot'; b.className = 'ap-ui'; b.setAttribute('role', 'toolbar'); b.setAttribute('aria-label', 'Lesson bottom bar'); document.body.appendChild(b); }
     row = document.createElement('div'); row.id = 'coachRow'; document.body.appendChild(row);
     placePartbar(); new MutationObserver(placePartbar).observe(document.getElementById('aphdr'), { childList: true });
     // the toolbar's fold button (on the bar) and its handle (when folded)
@@ -184,4 +194,286 @@
     C.ready = true;
   })();
   Object.assign(C, { foldBar, setThin, plan, clock: () => clock, openPlan, openPop, frame });
+})();
+
+/* The one-top-bar lesson screen (Tim, 19 Dec: design review 44, "Option A, One strong top bar", picture
+   ux-audit/mockups/44a-player-option-a.png). It regroups the Coach layout's own buttons; nothing is rebuilt, every button
+   still presses the one it pressed before, so every feature and key works as it did.
+   - Top bar (black): "‹ Back to <where you came from>" and the kicker + title | VIEW: Slides · PDF · Both | TOOLS: Number
+     Fluency · Resources · Print · How this works · More (the toolbar's More menu, Settings and Feedback in it).
+   - The lesson-parts row under it (partbar.js), with the lesson clock, the Stations timer and the fold button at its end.
+   - The pen rail with a word under every button, in groups PENS / ZOOM / UNDO (aplus.js), Full screen at its foot.
+   - The Guide on the right with a black heading bar; Best tools, Materials and Teach it as shaded boxes (coach.css).
+   - The bottom bar: Unit (the lesson sequence timeline, seqbar.js, in a pop-up), big Back and Next with the slide count
+     between, Clear and Answer (simplebar.js's row, moved here).
+   - Both: the slide and the student sheet side by side; the Guide slims to its Teach it strip ("Open the full Guide").
+   - How this works: a labeled map of the screen (window.AwsajLayoutMap: the parts are data, a later tour can reuse them).
+   Off on this device: localStorage awsajPlayer:ly44 = off (or ?ly=old). */
+(function () {
+  'use strict';
+  if (window.AwsajLayoutMap) return;
+  const root = document.documentElement;
+  const L = window.LESSON || {};
+  const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+  const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  const OWN = { ellipsis: '<circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/><circle cx="5" cy="12" r="1"/>' };
+  const icon = n => window.AwsajIcons && window.AwsajIcons.has(n) ? window.AwsajIcons.svg(n, { cls: 'lu' })
+    : `<svg class="lu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${OWN[n] || ''}</svg>`;
+  const el = (tag, cls, html) => { const e = document.createElement(tag); if (cls) e.className = cls; if (html != null) e.innerHTML = html; return e; };
+  const HERE = (document.currentScript && document.currentScript.src) || '';
+  const DIR = HERE ? HERE.slice(0, HERE.lastIndexOf('/') + 1) : '';
+  const RAILW = 72;                 // the rail with words; the Guide gives up the same 24 px, so the slide keeps today's size
+  const VK = 'awsajPlayer:ly44view';
+  const M = window.AwsajLayoutMap = { ready: false };
+  let P, A;
+
+  /* ---------------------------------------------------------------- the top bar */
+  // Back names where it goes: the site's own note (awsajReturn.label, when the website saves one), else this lesson's place
+  // in the pathway the teacher follows (seqbar.js: "Grade 3 · Week 5", or the strand), else "the website"
+  function backName() {
+    let r = null; try { r = JSON.parse(localStorage.getItem('awsajReturn') || 'null'); } catch (e) { }
+    let fresh = false; try { fresh = !!(r && r.href && new URL(r.href).origin === location.origin && Date.now() - (r.t || 0) < 864e5); } catch (e) { }
+    if (!fresh) return 'the website';
+    if (r.label) return String(r.label);
+    const w = window.AwsajSeq && window.AwsajSeq.where ? window.AwsajSeq.where() : null;
+    if (w && w.kind === 'grade' && w.grade) return w.grade + (w.week ? ' · ' + w.week : '');
+    if (w && w.strand) return w.strand;
+    return 'the website';
+  }
+  function kicker() {
+    const w = window.AwsajSeq && window.AwsajSeq.where ? window.AwsajSeq.where() : null;
+    const g = (w && w.grade) || L.gradeName || (L.grade ? 'Grade ' + String(L.grade).replace(/^G/i, '') : '');
+    return [w && w.n ? 'Lesson ' + w.n : '', w && w.kind === 'intervention' ? w.rung : g, w && w.week].filter(Boolean).join(' · ');
+  }
+  function words() {
+    const b = $('#apBack .bl'), n = backName();
+    if (b) { b.textContent = 'Back to ' + n; $('#apBack').title = 'Back to ' + n + ' (the page you opened this lesson from)'; }
+    const k = $('#aphdr .ly-k'); if (k) k.textContent = kicker();
+    unitWords();
+  }
+  let tools;
+  function buildTop() {
+    const hdr = $('#aphdr'), back = $('#apBack'), ttl = hdr.querySelector('.ttl');
+    const gl = el('div', 'ly-g ly-gl'); hdr.insertBefore(gl, hdr.firstChild); gl.appendChild(back); if (ttl) { gl.appendChild(ttl); ttl.insertBefore(el('small', 'ly-k'), ttl.firstChild); }
+    const has = !!(L.sheet || L.sheetHtml);
+    const gv = el('div', 'ly-g ly-view', `<i class="ly-gh">View</i><div class="ly-seg" role="group" aria-label="View">` +
+      `<button type="button" data-lv="slides" title="Slides: one slide at a time">${icon('presentation')}<span>Slides</span></button>` +
+      `<button type="button" data-lv="pdf" class="pdf" title="${has ? 'PDF: the student sheet here in the player, with the same pens (S)' : 'This lesson has no student sheet yet'}"${has ? '' : ' disabled'}>${icon('file-text')}<span>PDF</span></button>` +
+      `<button type="button" data-lv="both" title="${has ? 'Both: the slide and the student sheet side by side' : 'This lesson has no student sheet yet'}"${has ? '' : ' disabled'}>${icon('columns-2')}<span>Both</span></button></div>`);
+    gl.after(gv);
+    const gt = el('div', 'ly-g ly-tools', '<i class="ly-gh">Tools</i><div class="ly-tb"></div>');
+    gv.after(gt); tools = gt.querySelector('.ly-tb');
+    const pr = $('#apHdrPrint'); if (pr) tools.appendChild(pr);
+    const how = el('button', 'ap-btn', `${icon('circle-help')}<span class="bl">How this works</span>`); how.type = 'button'; how.id = 'lyHow';
+    how.title = 'How this works: a map of this screen'; how.setAttribute('aria-haspopup', 'dialog'); how.onclick = () => openMap(); tools.appendChild(how);
+    const more = el('button', 'ap-btn', `${icon('ellipsis')}<span class="bl">More</span>`); more.type = 'button'; more.id = 'lyMore';
+    more.title = 'More: every other button, Settings and Feedback'; more.setAttribute('aria-haspopup', 'menu'); more.setAttribute('aria-expanded', 'false');
+    more.onclick = () => { const B = window.AwsajBar; if (B && B.open) B.open(!(B.isOpen && B.isOpen())); }; tools.appendChild(more);
+    gv.addEventListener('click', e => { const b = e.target.closest('[data-lv]'); if (b && !b.disabled) setView(b.dataset.lv); });
+    adopt();
+    // Number Fluency, Resources (and a pinned No writing access) come in later, each beside Print: they join the Tools
+    new MutationObserver(adopt).observe(hdr, { childList: true });
+  }
+  function adopt() {
+    const pr = $('#apHdrPrint'); if (!tools || !pr) return;
+    ['#apNF', '#apRes', '#apNp'].forEach(s => { const b = $(s); if (b && b.parentElement !== tools) tools.insertBefore(b, pr); });
+    const nf = $('#apNF'), rs = $('#apRes'); if (nf && rs && nf.nextElementSibling !== rs) tools.insertBefore(nf, rs);
+    // the Stations timer chip: at the right end of the lesson-parts row, before the lesson clock
+    const st = $('#stChip'), row = $('#coachRow'), ck = $('#coachChip'), ft = $('#coachTopT');
+    if (st && row && st.parentElement !== row) row.insertBefore(st, ck && ck.parentElement === row ? ck : ft);
+  }
+  // the parts row: its pieces get tighter until they fit (Paper words, then the dots' gaps, then the Homework count)
+  function fitRow() {
+    const pb = $('#coachRow #partbar'); if (!pb) return;
+    pb.classList.remove('ly-t1', 'ly-t2', 'ly-t3');
+    const over = () => { const t = pb.querySelector('.pb-track'); return t && t.scrollWidth > t.clientWidth + 1 || pb.scrollWidth > pb.clientWidth + 1; };
+    ['ly-t1', 'ly-t2', 'ly-t3'].forEach(c => { if (over()) pb.classList.add(c); });
+  }
+
+  /* ---------------------------------------------------------------- the view: Slides · PDF · Both */
+  const sheetView = () => document.body.classList.contains('sheetmode') || (A.view && A.view() === 'sheet');
+  let both = false;
+  function curView() { return both ? 'both' : sheetView() ? 'pdf' : 'slides'; }
+  function syncView() {
+    const v = curView();
+    $$('#aphdr [data-lv]').forEach(b => { const on = b.dataset.lv === v; b.classList.toggle('on', on); b.setAttribute('aria-pressed', String(on)); });
+  }
+  function setView(v) {
+    try { localStorage.setItem(VK, v === 'both' ? 'both' : ''); } catch (e) { }
+    if (v === 'both') { if (sheetView()) { A.setView('slides'); setTimeout(() => setBoth(true), 260); } else setBoth(true); return syncView(); }
+    if (both) setBoth(false);
+    A.setView(v === 'pdf' ? 'sheet' : 'slides');
+    setTimeout(syncView, 300); syncView();
+  }
+  // Both: the slide at the left, the student sheet at the right (its pages scroll), the Guide a narrow Teach it strip
+  function bothSizes() {
+    const deck = Math.max(200, Math.min(260, Math.round(innerWidth * 0.153))), free = innerWidth - RAILW - deck;
+    return { deck, sheet: Math.round(free * 0.42) };
+  }
+  function setBoth(on) {
+    both = !!on; root.classList.toggle('ly-both', both);
+    const btn = $('#lyFullG');
+    if (both) {
+      if (P.loadSheet) try { P.loadSheet(); } catch (e) { }
+      const z = bothSizes();
+      root.style.setProperty('--ly-sheet', z.sheet + 'px'); root.style.setProperty('--ly-deck', z.deck + 'px');
+      A.ly({ deckW: z.deck, extraR: z.sheet });
+      if (!btn) addFullGuide();
+      setTimeout(() => { dispatchEvent(new Event('resize')); ringSheet(true); }, 80);
+    } else {
+      A.ly({ deckW: null, extraR: 0 });
+      setTimeout(() => dispatchEvent(new Event('resize')), 60);
+    }
+    syncView();
+  }
+  function addFullGuide() {
+    const g = $('#apBody'); if (!g || $('#lyFullG')) return;
+    const b = el('button', 'ly-fullg', `${icon('book-open')}<span>Open the full Guide</span>`); b.type = 'button'; b.id = 'lyFullG';
+    b.title = 'Back to the slide with the whole Guide beside it'; b.onclick = () => setView('slides');
+    g.parentElement.insertBefore(b, g);
+  }
+  // the problem in focus on the slide is ringed on the sheet too (the player's own sheet frame), and kept in view
+  let lastQ = null;
+  function ringSheet(force) {
+    if (!both || !A.sheetEntry || !P.focusSheet) return;
+    let m = null; try { m = A.sheetEntry(); } catch (e) { }
+    if (!m) return;
+    const key = m.q + '/' + m.p + '/' + m.l;
+    if (key === lastQ && !force) return; lastQ = key;
+    try { P.focusSheet(m); } catch (e) { }
+    const f = $('#sheet .sfocus'), box = $('#sheet');
+    if (f && box) { const r = f.getBoundingClientRect(), b = box.getBoundingClientRect(); box.scrollTop += (r.top + r.height / 2) - (b.top + b.height / 2); }
+  }
+
+  /* ---------------------------------------------------------------- the bottom bar: Unit, Back / Next, Clear / Answer */
+  let unitB, unitPop;
+  function buildBottom() {
+    const bot = $('#lyBot'); if (!bot) return;
+    unitB = el('button', 'ly-unit', `${icon('list')}<span class="ly-ut"><small>Unit</small><b></b></span>${icon('chevron-up')}`); unitB.type = 'button'; unitB.id = 'lyUnit';
+    unitB.setAttribute('aria-haspopup', 'dialog'); unitB.setAttribute('aria-expanded', 'false'); unitB.hidden = true;
+    unitB.onclick = e => { e.stopPropagation(); openUnit(unitPop.hidden); };
+    const left = el('div', 'ly-left'); left.appendChild(unitB); bot.insertBefore(left, bot.firstChild);
+    const lab = el('span', 'ly-this', 'This slide'); bot.appendChild(lab);
+    unitPop = el('div', 'ly-unitpop ap-ui', '<div class="ly-uph"><b>Unit</b><span></span><button type="button" class="ly-x" aria-label="Close">' + icon('x') + '</button></div><div class="ly-upb"></div>');
+    unitPop.id = 'lyUnitPop'; unitPop.hidden = true; unitPop.setAttribute('role', 'dialog'); unitPop.setAttribute('aria-label', 'Every lesson and assessment of the unit');
+    unitPop.querySelector('.ly-x').onclick = () => openUnit(false);
+    document.body.appendChild(unitPop);
+    document.addEventListener('pointerdown', e => { if (!unitPop.hidden && !unitPop.contains(e.target) && !unitB.contains(e.target) && !(e.target.closest && e.target.closest('#sqTip'))) openUnit(false); }, true);
+    if (window.AwsajBar && window.AwsajBar.rebuild) window.AwsajBar.rebuild();
+  }
+  function unitWords() {
+    if (!unitB) return;
+    const S = window.AwsajSeq, w = S && S.where ? S.where() : null;
+    const row = $('#seqbar');
+    unitB.hidden = !(w && row);
+    if (!w) return;
+    const name = w.kind === 'grade' ? (w.unit ? w.unit : w.grade) : [w.strand, w.rung].filter(Boolean).join(' · ');
+    const t = (name || 'This unit') + (w.n ? ' · lesson ' + w.n + ' of ' + w.N : '');
+    unitB.querySelector('b').textContent = t;
+    unitB.title = 'Unit: ' + t + '. Every lesson and assessment, this lesson ringed';
+    unitPop.querySelector('.ly-uph span').textContent = t;
+    if (row && row.parentElement !== unitPop.querySelector('.ly-upb')) unitPop.querySelector('.ly-upb').appendChild(row);
+  }
+  function openUnit(on) {
+    unitPop.hidden = !on; unitB.setAttribute('aria-expanded', String(!!on)); unitB.classList.toggle('on', !!on);
+    if (on) { const S = window.AwsajSeq; if (S && S.relayout) requestAnimationFrame(() => S.relayout()); const c = unitPop.querySelector('.sq-i[aria-current]'); if (c) c.focus({ preventScroll: true }); }
+  }
+
+  /* ---------------------------------------------------------------- How this works: a labeled map of the screen */
+  // The parts are data (sel: where it is; t: its name; d: one short line; at: where the label goes). A later tour can
+  // walk the same list (window.AwsajLayoutMap.items, .rect(item), .open(), .close()).
+  const ITEMS = [
+    { id: 'back', sel: '#apBack', t: 'Back', d: 'Back to the page you came from.', at: 'below' },
+    { id: 'view', sel: '#aphdr .ly-view', t: 'View', d: 'Slides, the PDF sheet, or Both side by side.', at: 'below' },
+    { id: 'tools', sel: '#aphdr .ly-tools', t: 'Tools', d: 'Number Fluency, Resources, Print, this map. More has every other button, Settings and Feedback.', at: 'below' },
+    { id: 'parts', sel: '#coachRow .pb-track', t: 'Lesson parts', d: 'Tap a part or a dot to go there. Paper opens the paper version.', at: 'below' },
+    { id: 'clock', sel: '#coachChip', t: 'Lesson clock', d: 'Time for this part. Tap it for Pause and Plan.', at: 'below' },
+    { id: 'rail', sel: '#apPen', t: 'Pens', d: 'Pointer, Pen, Magic pen, Board, zoom and undo.', at: 'right' },
+    { id: 'stage', sel: '#wrap', t: 'The slide', d: 'Tap a problem to focus it. The arrow keys move through the problems.', at: 'center', view: 'slides' },
+    { id: 'sheet', sel: '#sheet', t: 'The student sheet', d: 'The same pens work here.', at: 'center', view: 'sheet' },
+    { id: 'guide', sel: '#apdeck', t: 'Guide', d: 'What to say, ask and point to for this problem. Support has ELL and Tier 2-3 help.', at: 'center' },
+    { id: 'unit', sel: '#lyUnit', t: 'Unit', d: 'Every lesson and assessment of the unit.', at: 'above' },
+    { id: 'nav', sel: '#lyBot [data-sb="next"]', t: 'Back and Next', d: 'The next or the last slide or problem (← →).', at: 'above' },
+    { id: 'slide', sel: '#lyBot .clr', t: 'This slide', d: 'Clear takes every mark off. Answer shows the answer.', at: 'above' }
+  ];
+  let map;
+  function rect(it) {
+    const e = $(it.sel); if (!e) return null;
+    const cs = getComputedStyle(e); if (cs.display === 'none' || cs.visibility === 'hidden') return null;
+    const r = e.getBoundingClientRect(); if (r.width < 4 || r.height < 4) return null;
+    const x = Math.max(0, r.left), y = Math.max(0, r.top);
+    return { x, y, w: Math.min(innerWidth, r.right) - x, h: Math.min(innerHeight, r.bottom) - y };
+  }
+  function drawMap() {
+    const v = sheetView() && !both ? 'sheet' : 'slides';
+    let h = '<div class="ly-mh"><b>How this works</b><span>The main parts of this screen.</span><button type="button" class="ly-mx" data-close>' + icon('x') + '<span>Close</span></button></div>';
+    const boxes = [];
+    ITEMS.forEach((it, i) => {
+      if (it.view && it.view !== v && !(both && it.id === 'sheet')) return;
+      const r = rect(it); if (!r) return;
+      boxes.push({ it, r, n: boxes.length + 1 });
+    });
+    boxes.forEach(({ it, r, n }) => {
+      h += `<div class="ly-mb" style="left:${r.x}px;top:${r.y}px;width:${r.w}px;height:${r.h}px"></div>`;
+      h += `<div class="ly-ml at-${it.at}" data-mi="${it.id}" data-x="${r.x}" data-y="${r.y}" data-w="${r.w}" data-h="${r.h}"><i>${n}</i><span><b>${esc(it.t)}</b><small>${esc(it.d)}</small></span></div>`;
+    });
+    map.innerHTML = h;
+    // place each label beside its box, kept on screen
+    map.querySelectorAll('.ly-ml').forEach(l => {
+      const x = +l.dataset.x, y = +l.dataset.y, w = +l.dataset.w, hh = +l.dataset.h, lw = l.offsetWidth, lh = l.offsetHeight, at = l.className.match(/at-(\w+)/)[1];
+      let lx = x + w / 2 - lw / 2, ly = y + hh + 10;
+      if (at === 'above') ly = y - lh - 10;
+      if (at === 'right') { lx = x + w + 12; ly = y + 40; }
+      if (at === 'center') { ly = y + hh / 2 - lh / 2; }
+      l.style.left = Math.round(Math.max(8, Math.min(innerWidth - lw - 8, lx))) + 'px'; l.style.top = Math.round(Math.max(8, Math.min(innerHeight - lh - 8, ly))) + 'px';
+    });
+    // labels that still overlap move down (or up, above the bottom bar) until they are clear
+    const ls = [...map.querySelectorAll('.ly-ml')];
+    for (let i = 0; i < ls.length; i++) for (let j = 0; j < i; j++) {
+      const a = ls[i].getBoundingClientRect(), b = ls[j].getBoundingClientRect();
+      if (a.left < b.right && b.left < a.right && a.top < b.bottom && b.top < a.bottom) {
+        const up = ls[i].classList.contains('at-above'); const ny = up ? b.top - a.height - 6 : b.bottom + 6;
+        ls[i].style.top = Math.round(Math.max(8, Math.min(innerHeight - a.height - 8, ny))) + 'px'; j = -1;
+        if (++ls[i]._n > 8) break; ls[i]._n = ls[i]._n || 1;
+      }
+    }
+  }
+  function openMap() {
+    if (!map) {
+      map = el('div', 'ly-map ap-ui'); map.id = 'lyMap'; map.setAttribute('role', 'dialog'); map.setAttribute('aria-label', 'How this works: a map of this screen');
+      map.addEventListener('click', e => { if (e.target.closest('[data-close]') || e.target === map) closeMap(); });
+      document.body.appendChild(map);
+    }
+    const B = window.AwsajBar; if (B && B.open) B.open(false);
+    map.hidden = false; drawMap(); const x = map.querySelector('[data-close]'); if (x) x.focus();
+  }
+  function closeMap() { if (map) map.hidden = true; const h = $('#lyHow'); if (h) h.focus(); }
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape' && map && !map.hidden) { closeMap(); e.stopPropagation(); e.preventDefault(); }
+    else if (e.key === 'Escape' && unitPop && !unitPop.hidden) { openUnit(false); e.stopPropagation(); }
+  }, true);
+  addEventListener('resize', () => { if (map && !map.hidden) drawMap(); if (both) { const z = bothSizes(); root.style.setProperty('--ly-sheet', z.sheet + 'px'); root.style.setProperty('--ly-deck', z.deck + 'px'); if (A.ly().extraR !== z.sheet || A.ly().deckW !== z.deck) A.ly({ deckW: z.deck, extraR: z.sheet }); } fitRow(); });
+
+  /* ---------------------------------------------------------------- start once the Coach layout is up */
+  let tries = 0;
+  (function wait() {
+    const C = window.AwsajCoach;
+    if (!(C && C.ready) && tries++ < 400) return setTimeout(wait, 50);
+    if (!(C && C.ready) || !root.classList.contains('ly44')) return;
+    P = window.AwsajPlayer; A = window.AwsajAplus;
+    if (DIR && !document.querySelector('link[href*="home/fonts.css"]')) { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = new URL('../../home/fonts.css', DIR).href; document.head.appendChild(l); }
+    buildTop(); buildBottom();
+    A.ly({ penW: RAILW, shift: RAILW - 48 });
+    C.frame();
+    words(); syncView(); fitRow();
+    if (A.railRender) A.railRender();
+    // the pathway (seqbar.js) loads after: the names follow
+    let n = 0; const t = setInterval(() => { words(); if ((window.AwsajSeq && window.AwsajSeq.ready) || ++n > 60) { clearInterval(t); words(); fitRow(); } }, 250);
+    new MutationObserver(() => { syncView(); }).observe(document.body, { attributes: true, attributeFilter: ['class'] });
+    const pb = $('#partbar'); if (pb) new MutationObserver(() => requestAnimationFrame(fitRow)).observe(pb, { childList: true, subtree: true });
+    setInterval(() => ringSheet(false), 400);
+    try { if (localStorage.getItem(VK) === 'both' && (L.sheet || L.sheetHtml)) setTimeout(() => setView('both'), 400); } catch (e) { }
+    M.ready = true;
+  })();
+  Object.assign(M, { items: ITEMS, rect, open: openMap, close: closeMap, setView, view: curView });
 })();

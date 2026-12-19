@@ -156,8 +156,11 @@
     // layout C (Tim, 6 Dec): no bottom bar in A+: the row is one compact icon row at the foot of the right panel (the side
     // deck); Pen, Eraser and Magic color are on the pen rail at the left, Magic answer is in More
     const dk = AP() && $('#apdeck');
-    if (dk && bar.parentElement !== dk) dk.appendChild(bar);
-    root.classList.toggle('sb-foot', !!dk);
+    // the one-top-bar layout (coach.js, 44a): the row is the bottom bar again, full width (Unit, Back / Next, Clear, Answer)
+    const ly = dk && root.classList.contains('ly44') && $('#lyBot');
+    const host = ly || dk;
+    if (host && bar.parentElement !== host) host.appendChild(bar);
+    root.classList.toggle('sb-foot', !!dk && !ly);
     const RAILED = ['pen', 'eraser', 'mgcolor', 'mganswer', 'fs', 'view'];   // Full screen sits at the foot of the pen rail (Tim, 6 Dec); Slides | PDF just above it (Tim, 13 Dec)
     let h = '<div class="sb-in">';
     const hasPdf = !!(window.LESSON || {}).sheet;
@@ -234,10 +237,15 @@
   }
   function openMenu(on) {
     if (!menu) return;
-    menu.hidden = !on; const mb = $('#sbMoreBtn'); if (mb) { mb.setAttribute('aria-expanded', String(!!on)); mb.classList.toggle('on', !!on); }
+    menu.hidden = !on; [$('#sbMoreBtn'), $('#lyMore')].forEach(mb => { if (mb) { mb.setAttribute('aria-expanded', String(!!on)); mb.classList.toggle('on', !!on); } });
     if (on) { sync(); placeMenu(); }
   }
   function placeMenu() {
+    // the one-top-bar layout: More is in the top bar's Tools; the menu opens under it
+    const tm = root.classList.contains('ly44') && $('#lyMore');
+    if (tm && tm.offsetWidth) { const r = tm.getBoundingClientRect(); menu.style.bottom = 'auto'; menu.style.top = (r.bottom + 8) + 'px';
+      menu.style.right = Math.max(8, innerWidth - r.right) + 'px'; menu.style.maxHeight = Math.max(200, innerHeight - r.bottom - 16) + 'px'; return; }
+    menu.style.top = '';
     const mb = $('#sbMoreBtn'); if (!mb) return;
     const r = mb.getBoundingClientRect(), br = bar.getBoundingClientRect();
     if (bar.parentElement && bar.parentElement.classList.contains('collapsed')) {       // layout C, the deck folded: beside the row
@@ -248,7 +256,7 @@
     menu.style.right = Math.max(8, innerWidth - r.right) + 'px';
     menu.style.maxHeight = Math.max(200, br.top - 16) + 'px';
   }
-  document.addEventListener('pointerdown', e => { if (menu && !menu.hidden && !menu.contains(e.target) && !e.target.closest('#sbMoreBtn')) openMenu(false); }, true);
+  document.addEventListener('pointerdown', e => { if (menu && !menu.hidden && !menu.contains(e.target) && !e.target.closest('#sbMoreBtn, #lyMore')) openMenu(false); }, true);
   document.addEventListener('keydown', e => { if (e.key === 'Escape' && menu && !menu.hidden) { openMenu(false); e.stopPropagation(); } }, true);
   document.addEventListener('keyup', () => later());
 
@@ -318,5 +326,5 @@
     const dk = $('#apdeck'); if (dk) new MutationObserver(later).observe(dk, { attributes: true, attributeFilter: ['class'] });
     setTimeout(fillColors, 1500);
   })();
-  Object.assign(B, { el: id => { const it = byId(id); return it && it.el ? it.el() : null; }, items: () => all().map(i => i.id), pins: () => pins.slice(), open: openMenu, sync: () => sync(), reset: resetPins, pin: togglePin });
+  Object.assign(B, { el: id => { const it = byId(id); return it && it.el ? it.el() : null; }, items: () => all().map(i => i.id), pins: () => pins.slice(), open: openMenu, isOpen: () => !!(menu && !menu.hidden), rebuild: () => build(), sync: () => sync(), reset: resetPins, pin: togglePin });
 })();

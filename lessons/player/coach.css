@@ -84,3 +84,199 @@ html.coach.coach-thin #coachChip{height:38px;margin-right:0}
 
 /* the toolbar's fold button sits at its right end: the buttons keep clear of it */
 html.coach #sbar{padding-right:64px}
+
+/* ================================================================ the one-top-bar lesson screen (coach.js "ly44"; Tim,
+   19 Dec, design review 44a "Option A, One strong top bar"). Bold look: black bars, cream panels with black heading bars,
+   gold = current, green = PDF / paper, thick ink outlines. Every rule starts with html.ly44. */
+html.ly44{--ly-ink:#1A1614;--ly-gold:#F6C96A;--ly-cream:#F6EEDC;--ly-green:#2E7D32;--ly-purple:#5B3FA8;--ly-mono:'JetBrains Mono',ui-monospace,Menlo,monospace;--ly-head:Archivo,Lexend,'Segoe UI',sans-serif}
+/* ---------- top bar: Back + title | VIEW | TOOLS */
+html.aplus.ly44 #aphdr{background:var(--ly-ink);border-bottom:0;color:#fff;gap:14px;padding:0 10px;justify-content:flex-start}
+html.ly44 #aphdr .ly-g{display:flex;align-items:center;gap:12px;flex:none;min-width:0}
+html.ly44 #aphdr .ly-gl{flex:1 1 auto}
+html.ly44 #aphdr .ly-view,html.ly44 #aphdr .ly-tools{flex-direction:column;align-items:flex-start;gap:3px}
+html.ly44 #aphdr .ly-gh{font:700 10px/1 var(--ly-mono);letter-spacing:.14em;text-transform:uppercase;color:var(--ly-gold);font-style:normal;padding-left:2px}
+html.ly44 #aphdr .ly-tb{display:flex;gap:6px;align-items:center}
+html.coach.ly44 #aphdr .ttl{position:static;transform:none;max-width:none;text-align:left;flex:1 1 auto;min-width:40px;display:flex;flex-direction:column;align-items:flex-start;gap:3px;overflow:hidden}
+html.ly44 #aphdr .ttl .ly-k{font:700 11px/1 var(--ly-mono);letter-spacing:.12em;text-transform:uppercase;color:var(--ly-gold);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+html.ly44 #aphdr .ttl .ly-k:empty{display:none}
+html.coach.ly44 #aphdr .ttl b{font:800 19px/1.15 var(--ly-head);color:#fff;letter-spacing:-.01em;max-width:100%}
+html.ly44 #aphdr .ttl > span{display:none!important}
+html.aplus.ly44 #aphdr #apBack{min-height:44px;height:44px;max-width:260px;padding:0 14px 0 10px;border:2px solid #fff;border-radius:8px;background:#fff;color:var(--ly-ink);font:800 15px/1 var(--ly-head);box-shadow:3px 3px 0 #000;gap:4px}
+html.ly44 #aphdr #apBack .bl{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+html.ly44 #aphdr #apBack .ap-ic,html.ly44 #aphdr #apBack svg{flex:none;width:20px;height:20px}
+/* the tool buttons: a word on every button, light outline on black */
+html.aplus.ly44 #aphdr .ly-tb .ap-btn{min-height:40px;height:40px;min-width:0;padding:0 11px;gap:6px;border:2px solid rgba(246,238,220,.75);border-radius:7px;background:transparent;color:#fff;font:700 15px/1 var(--ly-head)}
+html.aplus.ly44 #aphdr .ly-tb .ap-btn:hover{background:rgba(255,255,255,.12)}
+html.aplus.ly44 #aphdr .ly-tb .ap-btn.on,html.aplus.ly44 #aphdr .ly-tb .ap-btn[aria-expanded=true]{background:var(--ly-gold);border-color:var(--ly-gold);color:var(--ly-ink)}
+html.aplus.ly44 #aphdr .ly-tb .ap-btn svg{width:19px;height:19px;flex:none}
+html.aplus.ly44 #aphdr #apNF{border-color:var(--ly-gold)}
+html.aplus.ly44 #aphdr #apNF .nf-tile{width:24px;height:24px}
+html.aplus.ly44 #aphdr #apNF .bl,html.aplus.ly44 #aphdr #apRes .bl{display:inline!important}
+html.aplus.ly44 #aphdr #apNF .bs{display:none!important}
+html.aplus.ly44 #aphdr #apRes{color:#fff;border-color:rgba(246,238,220,.75)}
+html.aplus.ly44 #aphdr #apRes.on{background:var(--ly-gold);color:var(--ly-ink)}
+/* VIEW: one joined switch, the current one gold, the PDF icon green */
+html.ly44 #aphdr .ly-seg{display:inline-flex;border:2px solid var(--ly-gold);border-radius:8px;overflow:hidden;background:var(--ly-ink)}
+html.ly44 #aphdr .ly-seg button{display:inline-flex;align-items:center;gap:6px;height:38px;padding:0 13px;border:0;border-left:2px solid var(--ly-gold);background:transparent;color:#fff;font:800 15px/1 var(--ly-head);cursor:pointer}
+html.ly44 #aphdr .ly-seg button:first-child{border-left:0}
+html.ly44 #aphdr .ly-seg button svg{width:19px;height:19px}
+html.ly44 #aphdr .ly-seg button.pdf svg{color:#6FD47A}
+html.ly44 #aphdr .ly-seg button.on{background:var(--ly-gold);color:var(--ly-ink)}
+html.ly44 #aphdr .ly-seg button.on.pdf svg{color:var(--ly-green)}
+html.ly44 #aphdr .ly-seg button:hover:not(.on):not(:disabled){background:rgba(255,255,255,.12)}
+html.ly44 #aphdr .ly-seg button:disabled{opacity:.4;cursor:default}
+html.ly44 #aphdr .ly-seg button:focus-visible{outline:3px solid #fff;outline-offset:-3px}
+@media (max-width:1400px){html.ly44 #aphdr{gap:10px}html.aplus.ly44 #aphdr .ly-tb .ap-btn{padding:0 8px;font-size:14px}html.ly44 #aphdr .ly-seg button{padding:0 9px;font-size:14px}
+  html.aplus.ly44 #aphdr #apBack{max-width:220px;font-size:14px}html.coach.ly44 #aphdr .ttl b{font-size:17px}}
+@media (max-width:1300px){html.aplus.ly44 #aphdr #apNF .bl{display:none!important}html.aplus.ly44 #aphdr #apNF .bs{display:inline!important}html.aplus.ly44 #aphdr #apBack{max-width:215px;font-size:13px}
+  html.ly44 #aphdr .ly-gh{display:none}html.ly44 #aphdr .ly-view,html.ly44 #aphdr .ly-tools{gap:0}}
+@media (max-width:1180px){html.ly44 #lyHow .bl::before{content:'Help'}html.ly44 #lyHow .bl{font-size:0}html.ly44 #lyHow .bl::before{font-size:14px}}
+/* ---------- the lesson-parts row */
+html.coach.ly44 #coachRow{top:64px;height:46px;padding:0 6px;gap:6px;background:var(--ly-cream);border-bottom:3px solid var(--ly-ink)}
+html.coach.ly44.coach-thin #coachRow{top:0}
+html.coach.ly44 #coachRow #partbar{height:40px;gap:6px;padding:0}
+html.ly44 #coachRow #partbar .pb-track{background:transparent;box-shadow:none;border-radius:0;padding:0;flex:1 1 auto;min-width:0;justify-content:flex-start;align-items:center;overflow:hidden}
+html.ly44 #coachRow #partbar .pb-lab{writing-mode:horizontal-tb;transform:none;background:none;color:var(--ly-ink);font-size:0;padding:0 8px 0 2px;flex:none;align-self:center;border-radius:0}
+html.ly44 #coachRow #partbar .pb-lab::before{content:'Lesson parts';display:block;width:50px;font:700 10px/1.25 var(--ly-mono);letter-spacing:.1em;text-transform:uppercase;white-space:normal}
+html.coach.ly44 #coachRow #partbar .pb-part{flex:none;flex-direction:row;align-items:center;gap:7px;padding:0 10px;height:36px;border-right:2px solid rgba(26,22,20,.18);border-radius:0;min-width:0;background:transparent}
+html.coach.ly44 #coachRow #partbar .pb-part.here{background:#fff;box-shadow:inset 0 0 0 2px var(--ly-ink);border-radius:6px}
+html.ly44 #coachRow #partbar .pb-top{gap:6px}
+html.coach.ly44 #coachRow #partbar .pb-name{font:800 15px/1 var(--ly-head)}
+html.ly44 #coachRow #partbar .pb-badge{background:var(--ly-gold);color:var(--ly-ink);border:1.5px solid var(--ly-ink);font:700 11px/1 Lexend,sans-serif;padding:3px 7px}
+html.coach.ly44 #coachRow #partbar .pb-dots{gap:4px}
+html.coach.ly44 #coachRow #partbar .pb-dot{width:12px;height:12px}
+html.coach.ly44 #coachRow #partbar .pb-dot.c{width:15px;height:15px}
+html.ly44 #coachRow #partbar .pb-paper{width:auto;height:22px;padding:0 6px;gap:3px;border:0;border-radius:5px;background:var(--ly-green);color:#fff;margin-left:4px}
+html.ly44 #coachRow #partbar .pb-paper span{display:inline;font:700 12px/1 Lexend,sans-serif}
+html.ly44 #coachRow #partbar .pb-paper .lu{width:13px;height:13px}
+html.ly44 #coachRow #partbar .pb-pills{height:36px}
+html.coach.ly44 #coachRow #partbar .pb-pill{height:36px;border:2px solid var(--ly-green);border-radius:7px;background:#fff;color:var(--ly-green)}
+html.ly44 #coachRow #partbar .pb-pill b{font:800 15px/1 var(--ly-head)}
+html.ly44 #coachRow #partbar .pb-pill .pb-pt{flex-direction:row;align-items:baseline;gap:6px}
+html.ly44 #coachRow #partbar .pb-pill small{color:var(--ly-ink)}
+html.ly44 #coachRow #partbar .pb-pill.pk-practice{border-color:var(--ly-purple);color:var(--ly-purple)}
+/* tighter, in steps, until the row fits (coach.js fitRow) */
+html.ly44 #coachRow #partbar.ly-t1 .pb-paper span{display:none}
+html.ly44 #coachRow #partbar.ly-t1 .pb-paper{padding:0 4px}
+html.coach.ly44 #coachRow #partbar.ly-t2 .pb-part{padding:0 7px;gap:5px}
+html.coach.ly44 #coachRow #partbar.ly-t2 .pb-dot{width:10px;height:10px}
+html.coach.ly44 #coachRow #partbar.ly-t2 .pb-dots{gap:3px}
+html.coach.ly44 #coachRow #partbar.ly-t2 .pb-name{font-size:14px}
+html.ly44 #coachRow #partbar.ly-t3 .pb-pill small{display:none}
+html.ly44 #coachRow #partbar.ly-t3 .pb-badge{font-size:10px;padding:2px 5px}
+/* the lesson clock, the Stations timer and the fold button at the right end */
+html.ly44 #coachRow #stChip{height:38px;margin:0;border:2px solid var(--ly-ink);background:#fff}
+html.ly44 #coachRow #stChip.off{width:40px}
+html.ly44 #coachChip{height:38px;margin:0;padding:0 10px 4px 8px;border:2px solid var(--ly-ink);border-radius:7px;background:#fff;gap:6px}
+html.ly44 #coachChip .ch-t{display:flex;flex-direction:column;align-items:flex-start;line-height:1}
+html.ly44 #coachChip .ch-k{font:700 9px/1 var(--ly-mono);letter-spacing:.1em;text-transform:uppercase;color:#5d544c;margin-bottom:2px}
+html.ly44 #coachChip .ch-t > span{font:800 14px/1 var(--ly-head);font-variant-numeric:tabular-nums}
+html.ly44 #coachChip .ch-line{left:8px;right:8px;bottom:3px;height:3px}
+html.ly44 #coachTopT{width:40px;height:38px;margin-left:0;border:2px solid var(--ly-ink);border-radius:7px;background:#fff}
+/* ---------- the pen rail: a word under every button, in groups (aplus.js data-w, .ap-rg) */
+html.aplus.ly44 #apPen.ap-rail{width:72px;background:var(--ly-ink);border-right:0;padding:6px 0 6px;gap:2px;color:#fff}
+html.aplus.ly44 #apPen .ap-rg{display:block;width:100%;text-align:center;font:700 10px/1 var(--ly-mono);letter-spacing:.14em;text-transform:uppercase;color:var(--ly-gold);font-style:normal;padding:6px 0 3px;flex:none}
+html.aplus.ly44 #apPen hr{display:none}
+html.aplus.ly44 #apPen .ap-rb{width:64px;height:50px;flex-direction:column;gap:3px;border-radius:8px;color:#fff;border:2px solid transparent}
+html.aplus.ly44 #apPen .ap-rb::after{content:attr(data-w);font:700 11px/1 Lexend,'Segoe UI',sans-serif;white-space:nowrap}
+html.aplus.ly44 #apPen .ap-rb svg{width:22px;height:22px}
+html.aplus.ly44 #apPen .ap-rb:hover{background:rgba(255,255,255,.12)}
+html.aplus.ly44 #apPen .ap-rb.on{background:var(--ly-gold);color:var(--ly-ink);border-color:var(--ly-gold)}
+html.aplus.ly44 #apPen .ap-rb .mini{top:6px;right:12px;border:1.5px solid #fff}
+html.aplus.ly44 #apPen .ap-rviews{display:none!important}
+html.aplus.ly44 #apPen .ap-rfs{margin-top:auto}
+html.aplus.ly44 #apPen .ap-fly{left:78px;color:var(--c-ink)}
+html.aplus.ly44.ap-penR #apPen .ap-fly{left:auto;right:78px}
+html.aplus.ly44.ap-penR #apdeck{right:72px}
+html.aplus.ly44.ap-deckL #apdeck{left:72px}
+html.aplus.ly44.ap-deckL.ap-penR #apdeck{left:0}
+@media (max-height:860px){html.aplus.ly44 #apPen .ap-rb{height:44px;gap:2px}html.aplus.ly44 #apPen .ap-rb svg{width:20px;height:20px}html.aplus.ly44 #apPen .ap-rg{padding:4px 0 2px}}
+@media (max-height:760px){html.aplus.ly44 #apPen .ap-rb{height:40px}html.aplus.ly44 #apPen .ap-rb::after{font-size:10px}html.aplus.ly44 #apPen .ap-rb svg{width:18px;height:18px}html.aplus.ly44 #apPen .ap-rg{padding:3px 0 1px;font-size:9px}}
+/* ---------- the Guide: a black heading bar with bold tabs, Aa and fold; shaded boxes with black headings */
+html.aplus.ly44 #apdeck{border-left:3px solid var(--ly-ink)}
+html.aplus.ly44 #apTabbar{background:var(--ly-ink);border-bottom:0}
+html.aplus.ly44 #apTabbar .ap-tab{color:#fff;background:transparent;border-color:transparent}
+html.aplus.ly44 #apTabbar .ap-tab .tn{font:800 17px/1 var(--ly-head);color:inherit}
+html.aplus.ly44 #apTabbar .ap-tab.on{background:var(--ly-gold);color:var(--ly-ink);border-color:var(--ly-gold)}
+html.aplus.ly44 #apTabbar .ap-tab.on::after,html.aplus.ly44 #apTabbar .ap-tab.on::before{display:none}
+html.aplus.ly44 #apTabbar .ap-tab .tbadge{background:#E8742A;color:#fff}
+html.aplus.ly44 #apTabbar #apTsz,html.aplus.ly44 #apTabbar #apCollapse{color:#fff;border:2px solid rgba(246,238,220,.75);border-radius:7px;width:44px;height:44px;margin:0 2px}
+html.aplus.ly44 #apTabbar #apTsz:hover,html.aplus.ly44 #apTabbar #apCollapse:hover{background:rgba(255,255,255,.12)}
+html.ly44 #guide .g3moretools,html.ly44 #guide .g3matw{border:3px solid var(--ly-ink);border-radius:4px;background:var(--ly-cream);overflow:hidden}
+html.ly44 #guide .g3moretools{padding:0 8px 8px}
+html.ly44 #guide .g3moretools{border-style:solid;color:var(--ly-ink)}
+html.ly44 #guide .g3moretools .g3mth{display:block;flex:0 0 calc(100% + 16px);margin:0 -8px 2px;padding:7px 10px;background:var(--ly-ink);color:#fff;font-size:0;text-align:left}
+html.ly44 #guide .g3moretools .g3mth::before{content:'Best tools';font:800 13px/1 var(--ly-head);letter-spacing:.08em;text-transform:uppercase}
+html.ly44 #guide .g3matw .g3mat{margin:0;padding:7px 10px;background:transparent;border:0}
+html.ly44 #guide .g3matw .g3mat b{font:800 14px/1 var(--ly-head)}
+html.ly44 #guide .g3teach,html.ly44 #guide .g3lesson{border:3px solid var(--ly-ink)!important;border-radius:4px;background:var(--ly-cream)!important;padding-top:0!important;overflow:hidden}
+html.ly44 #guide .g3teach > .g3gh2,html.ly44 #guide .g3lesson > .g3gh2{margin:0 -14px 10px;padding:8px 14px;background:var(--ly-ink);color:#fff!important;font:800 13px/1 var(--ly-head);letter-spacing:.08em;text-transform:uppercase}
+html.ly44 #guide .g3teach .g3l,html.ly44 #guide .g3teach .g3idea,html.ly44 #guide .g3teach .g3stepsec{background:#fff}
+/* ---------- the bottom bar: Unit | Back · slide · Next | This slide: Clear, Answer */
+#lyBot{display:none}
+html.ly44 #lyBot{display:flex;align-items:center;gap:10px;position:fixed;left:0;right:0;bottom:0;height:56px;padding:0 10px;box-sizing:border-box;background:var(--ly-cream);border-top:3px solid var(--ly-ink);z-index:46;font-family:Lexend,'Segoe UI',sans-serif}
+html.coach.ly44.coach-barfold #lyBot{display:none}
+html.ly44 #lyBot #sbar,html.ly44 #lyBot .sb-in{display:contents!important}
+html.ly44 #lyBot .ly-left{flex:1 1 0;min-width:0;display:flex;order:1}
+html.ly44 #lyBot .sb-gap,html.ly44 #lyBot #sbMoreBtn{display:none!important}
+html.ly44 #lyBot [data-sb="back"]{order:2}
+html.ly44 #lyBot #sbCount{order:3;display:flex!important;flex-direction:column;align-items:center;justify-content:center;min-width:104px;text-align:center;font:800 15px/1.15 var(--ly-head);color:var(--ly-ink)}
+html.ly44 #lyBot #sbCount small{font:600 12px/1.2 Lexend,sans-serif;color:#4a423b}
+html.ly44 #lyBot [data-sb="next"]{order:4}
+html.ly44 #lyBot .ly-this{order:5;flex:1 1 0;text-align:right;font:700 11px/1 var(--ly-mono);letter-spacing:.12em;text-transform:uppercase;color:#4a423b;white-space:nowrap;min-width:0;overflow:hidden}
+html.ly44 #lyBot .sb-b.clr{order:6}
+html.ly44 #lyBot .sb-b.ans{order:7}
+html.ly44 #lyBot .sb-b.pinned{order:8}
+html.ly44 #lyBot #coachBarF{order:10;position:static;transform:none;flex:none;width:40px;height:40px;border:2px solid var(--ly-ink);background:#fff}
+html.ly44 #lyBot .sb-b{display:inline-flex!important;align-items:center;justify-content:center;gap:6px;height:44px!important;min-width:44px;width:auto!important;padding:0 14px!important;border:2px solid var(--ly-ink)!important;border-radius:8px!important;background:#fff!important;color:var(--ly-ink)!important;font:800 15px/1 var(--ly-head)!important;box-shadow:none;flex:none}
+html.ly44 #lyBot .sb-b[hidden]{display:none!important}
+html.ly44 #lyBot .sb-b .sb-w{display:inline!important;font:inherit!important;position:static!important}
+html.ly44 #lyBot .sb-b svg{width:20px!important;height:20px!important;flex:none}
+html.ly44 #lyBot .sb-b:disabled{opacity:.45}
+html.ly44 #lyBot .sb-b.on{background:var(--ly-gold)!important}
+html.ly44 #lyBot [data-sb="back"],html.ly44 #lyBot [data-sb="next"]{min-width:112px;height:46px!important;border-width:3px!important;font-size:18px!important;box-shadow:3px 3px 0 var(--ly-ink)!important}
+html.ly44 #lyBot [data-sb="next"]{background:var(--ly-gold)!important}
+html.ly44 #lyBot [data-sb="next"] .sb-w{order:-1}
+html.ly44 #lyBot .ly-unit{display:inline-flex;align-items:center;gap:9px;height:44px;max-width:100%;min-width:0;padding:0 10px;border:2px solid var(--ly-ink);border-radius:8px;background:#fff;color:var(--ly-ink);cursor:pointer;text-align:left}
+html.ly44 #lyBot .ly-unit[hidden]{display:none}
+html.ly44 #lyBot .ly-unit.on{background:var(--ly-gold)}
+html.ly44 #lyBot .ly-unit svg{width:20px;height:20px;flex:none}
+html.ly44 #lyBot .ly-ut{display:flex;flex-direction:column;min-width:0;line-height:1.1}
+html.ly44 #lyBot .ly-ut small{font:700 10px/1 var(--ly-mono);letter-spacing:.12em;text-transform:uppercase;color:#5d544c;margin-bottom:2px}
+html.ly44 #lyBot .ly-ut b{font:800 14px/1.1 var(--ly-head);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@media (max-width:1300px){html.ly44 #lyBot .ly-this{display:none}html.ly44 #lyBot .sb-b{padding:0 10px!important}html.ly44 #lyBot [data-sb="back"],html.ly44 #lyBot [data-sb="next"]{min-width:96px}}
+/* the Unit pop-up: the lesson sequence timeline (seqbar.js) */
+.ly-unitpop{position:fixed;left:10px;bottom:66px;width:min(1180px,calc(100vw - 20px));z-index:72;background:#fff;border:3px solid var(--ly-ink,#1A1614);border-radius:6px;box-shadow:6px 6px 0 var(--ly-ink,#1A1614);overflow:hidden}
+.ly-unitpop[hidden]{display:none}
+.ly-unitpop .ly-uph{display:flex;align-items:center;gap:10px;height:40px;padding:0 6px 0 12px;background:var(--ly-ink,#1A1614);color:#fff}
+.ly-unitpop .ly-uph b{font:700 11px/1 var(--ly-mono);letter-spacing:.14em;text-transform:uppercase;color:var(--ly-gold,#F6C96A)}
+.ly-unitpop .ly-uph span{flex:1;font:800 15px/1 var(--ly-head);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ly-unitpop .ly-x{width:32px;height:32px;border:2px solid rgba(255,255,255,.7);border-radius:6px;background:transparent;color:#fff;display:flex;align-items:center;justify-content:center;cursor:pointer}
+.ly-unitpop .ly-x svg{width:18px;height:18px}
+.ly-unitpop .ly-upb{padding:6px 0}
+html.ly44 .ly-unitpop #seqbar{display:flex!important;position:static;height:48px;border-top:0;background:#fff}
+/* ---------- Both: the slide and the student sheet side by side; the Guide a narrow Teach it strip */
+html.aplus.ly44.ly-both #sheet{display:block!important;visibility:visible!important;left:auto!important;right:var(--ly-deck,220px)!important;width:var(--ly-sheet,480px)!important;overflow-x:hidden!important;overflow-y:auto!important;touch-action:pan-y!important;border-left:3px solid var(--ly-ink);padding:10px 12px 40px!important;box-sizing:border-box;z-index:2;opacity:1!important}
+html.aplus.ly44.ly-both #sheet .apcam{transform:none!important;position:static!important;width:auto!important;height:auto!important;left:auto!important;top:auto!important}
+html.aplus.ly44.ly-both #sheet .spage{width:100%!important;margin:0 0 12px!important;position:relative!important;left:auto!important;top:auto!important;transform:none!important}
+html.aplus.ly44.ly-both #sheet .sheetnote{display:none}
+html.ly44 .ly-fullg{display:none}
+html.ly44.ly-both .ly-fullg{display:flex;align-items:center;justify-content:center;gap:6px;width:calc(100% - 16px);margin:8px;height:40px;border:2px solid var(--ly-ink);border-radius:7px;background:var(--ly-gold);color:var(--ly-ink);font:800 14px/1 var(--ly-head);cursor:pointer;flex:none}
+html.ly44.ly-both .ly-fullg svg{width:18px;height:18px}
+html.aplus.ly44.ly-both #apTabbar #apTsz,html.aplus.ly44.ly-both #apTabbar #apScroll,html.aplus.ly44.ly-both #apPins .ap-tab:not(.on){display:none!important}
+html.ly44.ly-both #guide .gh,html.ly44.ly-both #guide .g3ph,html.ly44.ly-both #guide .g3moretools,html.ly44.ly-both #guide .g3matw,html.ly44.ly-both #guide .g3lesson,
+html.ly44.ly-both #guide .g3-look,html.ly44.ly-both #guide .g3-ss,html.ly44.ly-both #guide #gWhole,html.ly44.ly-both #guide .g3t-say{display:none!important}
+/* ---------- How this works: the labeled map */
+.ly-map{position:fixed;inset:0;z-index:300;background:rgba(26,22,20,.5)}
+.ly-map[hidden]{display:none}
+.ly-map .ly-mb{position:absolute;box-sizing:border-box;border:3px solid #F6C96A;border-radius:6px;box-shadow:0 0 0 2px #1A1614,inset 0 0 0 2px #1A1614;pointer-events:none}
+.ly-map .ly-ml{position:absolute;display:flex;gap:8px;align-items:flex-start;max-width:250px;box-sizing:border-box;padding:8px 11px 9px 8px;background:#1A1614;color:#fff;border:2px solid #F6C96A;border-radius:6px;box-shadow:4px 4px 0 #000}
+.ly-map .ly-ml i{flex:none;display:flex;align-items:center;justify-content:center;width:24px;height:24px;border-radius:50%;background:#F6C96A;color:#1A1614;font:800 13px/1 Archivo,Lexend,sans-serif;font-style:normal}
+.ly-map .ly-ml span{display:flex;flex-direction:column;gap:3px}
+.ly-map .ly-ml b{font:800 15px/1.1 Archivo,Lexend,sans-serif;color:#F6C96A}
+.ly-map .ly-ml small{font:13px/1.3 Lexend,'Segoe UI',sans-serif}
+.ly-map .ly-mh{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);display:flex;flex-direction:column;align-items:center;gap:6px;padding:16px 22px;background:#F6EEDC;color:#1A1614;border:3px solid #1A1614;border-radius:6px;box-shadow:6px 6px 0 #1A1614;text-align:center;z-index:1}
+.ly-map .ly-mh b{font:800 26px/1 Archivo,Lexend,sans-serif}
+.ly-map .ly-mh span{font:15px/1.3 Lexend,sans-serif}
+.ly-map .ly-mx{display:inline-flex;align-items:center;gap:6px;height:44px;padding:0 16px;margin-top:4px;border:3px solid #1A1614;border-radius:7px;background:#F6C96A;color:#1A1614;font:800 16px/1 Archivo,Lexend,sans-serif;cursor:pointer}
+.ly-map .ly-mx svg{width:18px;height:18px}
