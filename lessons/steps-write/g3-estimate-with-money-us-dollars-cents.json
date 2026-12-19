@@ -202,5 +202,22 @@
    "7 × 8 = 56."
   ],
   "answer": "7 × 8 = 56."
+ },
+ "warm-2": {
+  "goal": "We find: 352 rounded to the nearest 100.",
+  "steps": [
+   "352 is between 300 and 400.",
+   "Mark halfway: 350.",
+   "352 is after halfway.",
+   "352 is nearer 400 than 300.",
+   "So 352 rounds to 400."
+  ],
+  "why": "352 is after halfway, 350, so it is nearer 400.",
+  "say": [
+   "352 is between 300 and 400.",
+   "It is after halfway.",
+   "352 rounds to 400."
+  ],
+  "answer": "352 rounds to 400."
  }
 }

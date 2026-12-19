@@ -307,5 +307,22 @@
    "3 hundreds is 300."
   ],
   "answer": "Circle 300. The 3 is worth 300."
+ },
+ "warm-1": {
+  "goal": "We decide: which time the clock shows.",
+  "steps": [
+   "The long hand points to 6. It has gone half way round: half past.",
+   "The short hand is halfway between 3 and 4. It has gone past 3.",
+   "3 o’clock: no. The long hand is not on 12.",
+   "Half past 3: yes.",
+   "So circle half past 3."
+  ],
+  "why": "Half way round is 30 minutes, so it is 30 minutes past 3.",
+  "say": [
+   "The long hand is on 6.",
+   "That means half past.",
+   "It is half past 3."
+  ],
+  "answer": "The time is half past 3. Circle half past 3."
  }
 }

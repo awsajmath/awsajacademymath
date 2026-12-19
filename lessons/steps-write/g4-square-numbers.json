@@ -320,5 +320,22 @@
    "3 × 3 = 9."
   ],
   "answer": "3 × 3 = 9."
+ },
+ "warm-3": {
+  "goal": "We find: 4,637 rounded to the nearest 100.",
+  "steps": [
+   "4,637 is between 4,600 and 4,700.",
+   "Mark halfway: 4,650.",
+   "4,637 is before halfway.",
+   "4,637 is nearer 4,600 than 4,700.",
+   "So 4,637 rounds to 4,600."
+  ],
+  "why": "4,637 is before halfway, 4,650, so it is nearer 4,600.",
+  "say": [
+   "4,637 is between 4,600 and 4,700.",
+   "It is before halfway.",
+   "4,637 rounds to 4,600."
+  ],
+  "answer": "4,637 rounds to 4,600."
  }
 }

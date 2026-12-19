@@ -183,5 +183,20 @@
    "Half of 16 is 8."
   ],
   "answer": "16 ÷ 2 = 8."
+ },
+ "warm-3": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "The minute hand points to 12. That means o’clock.",
+   "The hour hand points to 4. That is the hour.",
+   "So the time is 4 o’clock."
+  ],
+  "why": "The minute hand on 12 means o’clock, and the hour hand shows the hour.",
+  "say": [
+   "The minute hand is on 12.",
+   "That means o’clock.",
+   "It is 4 o’clock."
+  ],
+  "answer": "The time is 4 o’clock."
  }
 }

@@ -12,5 +12,22 @@
    "54 ÷ 6 = 9."
   ],
   "answer": "54 ÷ 6 = 9."
+ },
+ "warm-1": {
+  "goal": "We find: 4,682 rounded to the nearest 100.",
+  "steps": [
+   "4,682 is between 4,600 and 4,700.",
+   "Mark halfway: 4,650.",
+   "4,682 is after halfway.",
+   "4,682 is nearer 4,700 than 4,600.",
+   "So 4,682 rounds to 4,700."
+  ],
+  "why": "4,682 is after halfway, 4,650, so it is nearer 4,700.",
+  "say": [
+   "4,682 is between 4,600 and 4,700.",
+   "It is after halfway.",
+   "4,682 rounds to 4,700."
+  ],
+  "answer": "4,682 rounds to 4,700."
  }
 }

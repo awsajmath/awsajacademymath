@@ -253,5 +253,23 @@
    "28 ÷ 4 = 7."
   ],
   "answer": "28 ÷ 4 = 7."
+ },
+ "warm-3": {
+  "goal": "We find: 750 rounded to the nearest 100.",
+  "steps": [
+   "750 is between 700 and 800.",
+   "Mark halfway: 750.",
+   "750 is exactly halfway.",
+   "Halfway rounds up to 800.",
+   "So 750 rounds to 800."
+  ],
+  "why": "750 is exactly halfway between 700 and 800, and halfway rounds up.",
+  "say": [
+   "750 is between 700 and 800.",
+   "It is exactly halfway.",
+   "Halfway rounds up.",
+   "750 rounds to 800."
+  ],
+  "answer": "750 rounds to 800."
  }
 }

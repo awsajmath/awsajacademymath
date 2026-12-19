@@ -45,5 +45,20 @@
    "4 + 4 = 8."
   ],
   "answer": "4 + 4 = 8."
+ },
+ "warm-3": {
+  "goal": "We find: the smaller number, 12 or 21.",
+  "steps": [
+   "Compare the tens: 1 and 2.",
+   "1 is less than 2.",
+   "So 12 is smaller. Circle 12."
+  ],
+  "why": "The first different column decides: 2 tens is more than 1 tens.",
+  "say": [
+   "Start at the left.",
+   "First different column: the tens.",
+   "12 is smaller."
+  ],
+  "answer": "12 is the smaller number."
  }
 }

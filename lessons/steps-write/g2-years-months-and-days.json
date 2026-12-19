@@ -103,5 +103,21 @@
    "4 weeks is 28 days."
   ],
   "answer": "4 × 7 = 28 days."
+ },
+ "warm-1": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35, 40.",
+   "The short hand is between 10 and 11. It has gone past 10. That is the hour.",
+   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
+   "So the time is 10:40."
+  ],
+  "why": "The long hand shows 40 minutes, and the short hand has gone past 10.",
+  "say": [
+   "Count in 5s to the long hand.",
+   "The short hand is past 10.",
+   "It is 10:40."
+  ],
+  "answer": "The time is 10:40."
  }
 }

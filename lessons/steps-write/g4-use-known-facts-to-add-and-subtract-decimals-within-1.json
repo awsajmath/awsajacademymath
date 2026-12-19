@@ -59,5 +59,22 @@
    "8 × 7 = 56."
   ],
   "answer": "8 × 7 = 56."
+ },
+ "warm-1": {
+  "goal": "We find: 346 rounded to the nearest 10.",
+  "steps": [
+   "346 is between 340 and 350.",
+   "Mark halfway: 345.",
+   "346 is after halfway.",
+   "346 is nearer 350 than 340.",
+   "So 346 rounds to 350."
+  ],
+  "why": "346 is after halfway, 345, so it is nearer 350.",
+  "say": [
+   "346 is between 340 and 350.",
+   "It is after halfway.",
+   "346 rounds to 350."
+  ],
+  "answer": "346 rounds to 350."
  }
 }

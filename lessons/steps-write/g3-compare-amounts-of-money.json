@@ -73,5 +73,22 @@
    "9 × 6 = 54."
   ],
   "answer": "9 × 6 = 54."
+ },
+ "warm-3": {
+  "goal": "We find: 2,748 rounded to the nearest 10.",
+  "steps": [
+   "2,748 is between 2,740 and 2,750.",
+   "Mark halfway: 2,745.",
+   "2,748 is after halfway.",
+   "2,748 is nearer 2,750 than 2,740.",
+   "So 2,748 rounds to 2,750."
+  ],
+  "why": "2,748 is after halfway, 2,745, so it is nearer 2,750.",
+  "say": [
+   "2,748 is between 2,740 and 2,750.",
+   "It is after halfway.",
+   "2,748 rounds to 2,750."
+  ],
+  "answer": "2,748 rounds to 2,750."
  }
 }

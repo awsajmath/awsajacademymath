@@ -288,5 +288,22 @@
    "Triangle: 24 ÷ 3 = 8 cm."
   ],
   "answer": "Square: 6 cm. Triangle: 8 cm."
+ },
+ "warm-3": {
+  "goal": "We find: 846 rounded to the nearest 10.",
+  "steps": [
+   "846 is between 840 and 850.",
+   "Mark halfway: 845.",
+   "846 is after halfway.",
+   "846 is nearer 850 than 840.",
+   "So 846 rounds to 850."
+  ],
+  "why": "846 is after halfway, 845, so it is nearer 850.",
+  "say": [
+   "846 is between 840 and 850.",
+   "It is after halfway.",
+   "846 rounds to 850."
+  ],
+  "answer": "846 rounds to 850."
  }
 }

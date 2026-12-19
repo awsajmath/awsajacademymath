@@ -338,5 +338,21 @@
    "6 × 2 = 12."
   ],
   "answer": "6 × 2 = 12."
+ },
+ "warm-1": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "Count in 5s from 12 to the long hand: 5, 10, 15.",
+   "The short hand is between 4 and 5. It has gone past 4. That is the hour.",
+   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
+   "So the time is 4:15."
+  ],
+  "why": "The long hand shows 15 minutes, and the short hand has gone past 4.",
+  "say": [
+   "Count in 5s to the long hand.",
+   "The short hand is past 4.",
+   "It is 4:15."
+  ],
+  "answer": "The time is 4:15."
  }
 }

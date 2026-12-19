@@ -44,5 +44,22 @@
    "9 × 6 = 54."
   ],
   "answer": "9 × 6 = 54."
+ },
+ "warm-1": {
+  "goal": "We find: 4,862 rounded to the nearest hundred.",
+  "steps": [
+   "4,862 is between 4,800 and 4,900.",
+   "Mark halfway: 4,850.",
+   "4,862 is after halfway.",
+   "4,862 is nearer 4,900 than 4,800.",
+   "So 4,862 rounds to 4,900."
+  ],
+  "why": "4,862 is after halfway, 4,850, so it is nearer 4,900.",
+  "say": [
+   "4,862 is between 4,800 and 4,900.",
+   "It is after halfway.",
+   "4,862 rounds to 4,900."
+  ],
+  "answer": "4,862 rounds to 4,900."
  }
 }

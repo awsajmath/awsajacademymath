@@ -48,5 +48,195 @@
    "50 + 30 = 80."
   ],
   "answer": "50 + 30 = 80."
+ },
+ "pre-0": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "The long hand points to 12. That means o’clock.",
+   "The short hand points to 8. That is the hour.",
+   "So the time is 8 o’clock."
+  ],
+  "why": "The long hand on 12 means o’clock, and the short hand shows the hour.",
+  "say": [
+   "The long hand is on 12.",
+   "That means o’clock.",
+   "It is 8 o’clock."
+  ],
+  "answer": "The time is 8 o’clock."
+ },
+ "ido-0": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "The long hand points to 6. It has gone half way round: half past.",
+   "The short hand is halfway between 2 and 3. It has gone past 2.",
+   "So the time is half past 2."
+  ],
+  "why": "Half way round is 30 minutes, so it is 30 minutes past 2.",
+  "say": [
+   "The long hand is on 6.",
+   "That means half past.",
+   "It is half past 2."
+  ],
+  "answer": "The time is half past 2."
+ },
+ "ido-1": {
+  "goal": "We find: where the hands go for 4:30.",
+  "steps": [
+   "4:30 is 30 minutes past 4.",
+   "Count in 5s from 12: 5, 10, 15, 20, 25, 30. Stop there.",
+   "The short hand moves half way to the next number.",
+   "So draw both hands: the long hand points to 6, and the short hand is halfway between 4 and 5."
+  ],
+  "why": "30 minutes past 4: the long hand counts the minutes, and the short hand has gone past 4.",
+  "say": [
+   "The long hand shows the minutes.",
+   "The short hand shows the hour.",
+   "Draw 4:30."
+  ],
+  "answer": "The long hand points to 6. The short hand is halfway between 4 and 5."
+ },
+ "wedo-1": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "The long hand points to 6. It has gone half way round: half past.",
+   "The short hand is halfway between 10 and 11. It has gone past 10.",
+   "Half past is 30 minutes. Now write it: the hour, then :, then the minutes.",
+   "So it is half past 10. Write 10:30."
+  ],
+  "why": "Half way round is 30 minutes, so it is 30 minutes past 10.",
+  "say": [
+   "The long hand is on 6.",
+   "That means half past.",
+   "It is half past 10."
+  ],
+  "answer": "It is half past 10. 10:30."
+ },
+ "wedo-2": {
+  "goal": "We find: where the hands go for 11 o’clock.",
+  "steps": [
+   "O’clock: the long hand goes all the way round, back to the top.",
+   "The short hand points to the hour.",
+   "So draw both hands: the long hand points to 12, and the short hand points to 11."
+  ],
+  "why": "At o’clock the long hand is on 12 and the short hand is on the hour.",
+  "say": [
+   "The long hand shows the minutes.",
+   "The short hand shows the hour.",
+   "Draw 11 o’clock."
+  ],
+  "answer": "The long hand points to 12. The short hand points to 11."
+ },
+ "youdo-0": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "The long hand points to 6. It has gone half way round: half past.",
+   "The short hand is halfway between 1 and 2. It has gone past 1.",
+   "So the time is half past 1."
+  ],
+  "why": "Half way round is 30 minutes, so it is 30 minutes past 1.",
+  "say": [
+   "The long hand is on 6.",
+   "That means half past.",
+   "It is half past 1."
+  ],
+  "answer": "The time is half past 1."
+ },
+ "youdo-1": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "The long hand points to 12. That means o’clock.",
+   "The short hand points to 4. That is the hour.",
+   "So the time is 4 o’clock."
+  ],
+  "why": "The long hand on 12 means o’clock, and the short hand shows the hour.",
+  "say": [
+   "The long hand is on 12.",
+   "That means o’clock.",
+   "It is 4 o’clock."
+  ],
+  "answer": "The time is 4 o’clock."
+ },
+ "youdo-3": {
+  "goal": "We find: where the hands go for 9:30.",
+  "steps": [
+   "9:30 is 30 minutes past 9.",
+   "Count in 5s from 12: 5, 10, 15, 20, 25, 30. Stop there.",
+   "The short hand moves half way to the next number.",
+   "So draw both hands: the long hand points to 6, and the short hand is halfway between 9 and 10."
+  ],
+  "why": "30 minutes past 9: the long hand counts the minutes, and the short hand has gone past 9.",
+  "say": [
+   "The long hand shows the minutes.",
+   "The short hand shows the hour.",
+   "Draw 9:30."
+  ],
+  "answer": "The long hand points to 6. The short hand is halfway between 9 and 10."
+ },
+ "exit-0": {
+  "goal": "We find: where the hands go for 6:30.",
+  "steps": [
+   "6:30 is 30 minutes past 6.",
+   "Count in 5s from 12: 5, 10, 15, 20, 25, 30. Stop there.",
+   "The short hand moves half way to the next number.",
+   "So draw both hands: the long hand points to 6, and the short hand is halfway between 6 and 7."
+  ],
+  "why": "30 minutes past 6: the long hand counts the minutes, and the short hand has gone past 6.",
+  "say": [
+   "The long hand shows the minutes.",
+   "The short hand shows the hour.",
+   "Draw 6:30."
+  ],
+  "answer": "The long hand points to 6. The short hand is halfway between 6 and 7.",
+  "note": "Exit key is empty on the card; the time 6:30 is read from the card’s clock."
+ },
+ "youdo-2": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "The long hand points to 12. That is o’clock: 0 minutes.",
+   "The short hand points to 2. That is the hour.",
+   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
+   "So the time is 2:00."
+  ],
+  "why": "The long hand on 12 means 0 minutes past 2.",
+  "say": [
+   "The long hand is on 12.",
+   "That is 0 minutes.",
+   "It is 2:00."
+  ],
+  "answer": "The time is 2:00."
+ },
+ "youdo-5": {
+  "goal": "We decide: which time the clock shows.",
+  "steps": [
+   "The long hand points to 6. It has gone half way round: half past.",
+   "The short hand is halfway between 5 and 6. It has gone past 5.",
+   "a) 5 o’clock: no. The long hand is not on 12.",
+   "b) half past 5: yes.",
+   "c) half past 6: no. The short hand has gone past 5, not 6.",
+   "So circle b) half past 5."
+  ],
+  "why": "Half way round is 30 minutes, so it is 30 minutes past 5.",
+  "say": [
+   "The long hand is on 6.",
+   "That means half past.",
+   "It is half past 5."
+  ],
+  "answer": "The time is half past 5. Circle b) half past 5."
+ },
+ "exit-1": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "The long hand points to 6. It has gone half way round: half past.",
+   "The short hand is halfway between 8 and 9. It has gone past 8.",
+   "Half past is 30 minutes. Now write it: the hour, then :, then the minutes.",
+   "So it is half past 8. Write 8:30."
+  ],
+  "why": "Half way round is 30 minutes, so it is 30 minutes past 8.",
+  "say": [
+   "The long hand is on 6.",
+   "That means half past.",
+   "It is half past 8."
+  ],
+  "answer": "It is half past 8. 8:30."
  }
 }

@@ -215,5 +215,22 @@
    "7 × 2 = 14 cm²."
   ],
   "answer": "The area is 14 cm²."
+ },
+ "warm-3": {
+  "goal": "We find: 3,462 rounded to the nearest 1,000.",
+  "steps": [
+   "3,462 is between 3,000 and 4,000.",
+   "Mark halfway: 3,500.",
+   "3,462 is before halfway.",
+   "3,462 is nearer 3,000 than 4,000.",
+   "So 3,462 rounds to 3,000."
+  ],
+  "why": "3,462 is before halfway, 3,500, so it is nearer 3,000.",
+  "say": [
+   "3,462 is between 3,000 and 4,000.",
+   "It is before halfway.",
+   "3,462 rounds to 3,000."
+  ],
+  "answer": "3,462 rounds to 3,000."
  }
 }

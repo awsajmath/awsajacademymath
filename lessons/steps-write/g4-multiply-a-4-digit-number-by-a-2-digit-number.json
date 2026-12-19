@@ -12,5 +12,22 @@
    "9 × 7 = 63."
   ],
   "answer": "9 × 7 = 63."
+ },
+ "warm-2": {
+  "goal": "We find: 47,382 rounded to the nearest 1,000.",
+  "steps": [
+   "47,382 is between 47,000 and 48,000.",
+   "Mark halfway: 47,500.",
+   "47,382 is before halfway.",
+   "47,382 is nearer 47,000 than 48,000.",
+   "So 47,382 rounds to 47,000."
+  ],
+  "why": "47,382 is before halfway, 47,500, so it is nearer 47,000.",
+  "say": [
+   "47,382 is between 47,000 and 48,000.",
+   "It is before halfway.",
+   "47,382 rounds to 47,000."
+  ],
+  "answer": "47,382 rounds to 47,000."
  }
 }

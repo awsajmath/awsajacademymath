@@ -28,5 +28,21 @@
    "4 tens and 6 ones is 46."
   ],
   "answer": "4 tens and 6 ones is 46."
+ },
+ "warm-2": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25, 30.",
+   "The short hand is halfway between 10 and 11. It has gone past 10.",
+   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
+   "So the time is 10:30."
+  ],
+  "why": "The long hand shows 30 minutes, and the short hand has gone past 10.",
+  "say": [
+   "Count in 5s to the long hand.",
+   "The short hand is past 10.",
+   "It is 10:30."
+  ],
+  "answer": "The time is 10:30."
  }
 }

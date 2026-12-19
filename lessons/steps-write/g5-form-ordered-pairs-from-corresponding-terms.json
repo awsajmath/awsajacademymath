@@ -43,5 +43,22 @@
    "7 × 8 = 56."
   ],
   "answer": "7 × 8 = 56."
+ },
+ "warm-1": {
+  "goal": "We find: 3,452 rounded to the nearest 100.",
+  "steps": [
+   "3,452 is between 3,400 and 3,500.",
+   "Mark halfway: 3,450.",
+   "3,452 is after halfway.",
+   "3,452 is nearer 3,500 than 3,400.",
+   "So 3,452 rounds to 3,500."
+  ],
+  "why": "3,452 is after halfway, 3,450, so it is nearer 3,500.",
+  "say": [
+   "3,452 is between 3,400 and 3,500.",
+   "It is after halfway.",
+   "3,452 rounds to 3,500."
+  ],
+  "answer": "3,452 rounds to 3,500."
  }
 }

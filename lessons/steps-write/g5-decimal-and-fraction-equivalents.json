@@ -343,5 +343,22 @@
    "72 ÷ 8 = 9."
   ],
   "answer": "72 ÷ 8 = 9."
+ },
+ "warm-3": {
+  "goal": "We find: 47,362 rounded to the nearest thousand.",
+  "steps": [
+   "47,362 is between 47,000 and 48,000.",
+   "Mark halfway: 47,500.",
+   "47,362 is before halfway.",
+   "47,362 is nearer 47,000 than 48,000.",
+   "So 47,362 rounds to 47,000."
+  ],
+  "why": "47,362 is before halfway, 47,500, so it is nearer 47,000.",
+  "say": [
+   "47,362 is between 47,000 and 48,000.",
+   "It is before halfway.",
+   "47,362 rounds to 47,000."
+  ],
+  "answer": "47,362 rounds to 47,000."
  }
 }

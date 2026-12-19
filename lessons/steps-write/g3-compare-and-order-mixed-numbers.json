@@ -28,5 +28,21 @@
    "7 × 6 = 42."
   ],
   "answer": "7 × 6 = 42."
+ },
+ "warm-1": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "Count in 5s from 12 to the minute hand: 5, 10, 15, 20, 25, 30, 35, 40, 45.",
+   "The hour hand is between 4 and 5. It has gone past 4. That is the hour.",
+   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
+   "So the time is 4:45."
+  ],
+  "why": "The minute hand shows 45 minutes, and the hour hand has gone past 4.",
+  "say": [
+   "Count in 5s to the minute hand.",
+   "The hour hand is past 4.",
+   "It is 4:45."
+  ],
+  "answer": "The time is 4:45."
  }
 }

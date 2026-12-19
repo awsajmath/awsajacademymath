@@ -46,5 +46,22 @@
    "6 × 8 = 48."
   ],
   "answer": "6 × 8 = 48."
+ },
+ "warm-2": {
+  "goal": "We find: 682 rounded to the nearest 10.",
+  "steps": [
+   "682 is between 680 and 690.",
+   "Mark halfway: 685.",
+   "682 is before halfway.",
+   "682 is nearer 680 than 690.",
+   "So 682 rounds to 680."
+  ],
+  "why": "682 is before halfway, 685, so it is nearer 680.",
+  "say": [
+   "682 is between 680 and 690.",
+   "It is before halfway.",
+   "682 rounds to 680."
+  ],
+  "answer": "682 rounds to 680."
  }
 }

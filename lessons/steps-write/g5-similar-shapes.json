@@ -27,5 +27,23 @@
    "12 ÷ 4 = 3."
   ],
   "answer": "12 ÷ 4 = 3."
+ },
+ "warm-1": {
+  "goal": "We find: 4,650 rounded to the nearest 100.",
+  "steps": [
+   "4,650 is between 4,600 and 4,700.",
+   "Mark halfway: 4,650.",
+   "4,650 is exactly halfway.",
+   "Halfway rounds up to 4,700.",
+   "So 4,650 rounds to 4,700."
+  ],
+  "why": "4,650 is exactly halfway between 4,600 and 4,700, and halfway rounds up.",
+  "say": [
+   "4,650 is between 4,600 and 4,700.",
+   "It is exactly halfway.",
+   "Halfway rounds up.",
+   "4,650 rounds to 4,700."
+  ],
+  "answer": "4,650 rounds to 4,700."
  }
 }
