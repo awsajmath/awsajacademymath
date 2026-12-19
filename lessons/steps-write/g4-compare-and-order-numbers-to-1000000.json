@@ -260,5 +260,105 @@
    "8 × 7 = 56."
   ],
   "answer": "8 × 7 = 56."
+ },
+ "wedo-4": {
+  "goal": "We decide: is Dana right that 7,489 > 74,890?",
+  "steps": [
+   "Dana compared the first digits. Count the digits first.",
+   "7,489 has 4 digits. 74,890 has 5 digits.",
+   "More digits means a greater whole number.",
+   "So circle False. 7,489 < 74,890."
+  ],
+  "why": "74,890 has more digits, so it is greater.",
+  "say": [
+   "Count the digits first.",
+   "74,890 has 5 digits.",
+   "It is False."
+  ],
+  "answer": "False. 74,890 has 5 digits and 7,489 has 4, so 7,489 < 74,890."
+ },
+ "youdo-2": {
+  "goal": "We find: <, > or = for each pair.",
+  "steps": [
+   "Line up the places. Find the first place that is different.",
+   "600,000 and 599,999: 6 hundred thousands is more than 5.",
+   "40,000 + 6 = 40,006.",
+   "40,006 and 40,006: every place is the same.",
+   "So 600,000 > 599,999 and 40,000 + 6 = 40,006."
+  ],
+  "why": "The hundred thousands decide the first pair. The second pair is the same number.",
+  "say": [
+   "Start at the greatest place.",
+   "Work out 40,000 + 6.",
+   "Then write the signs."
+  ],
+  "answer": "600,000 > 599,999 and 40,000 + 6 = 40,006."
+ },
+ "youdo-6": {
+  "goal": "We find: a digit for 43?,500 > 438,500 and for 9?5,000 < 915,000.",
+  "steps": [
+   "43?,500 > 438,500: the thousands decide.",
+   "The digit must be more than 8: 9.",
+   "9?5,000 < 915,000: the ten thousands decide.",
+   "The digit must be less than 1: 0.",
+   "So write 9 in the first box and 0 in the second."
+  ],
+  "why": "439,500 > 438,500 and 905,000 < 915,000.",
+  "say": [
+   "Find the deciding column.",
+   "Choose a digit that works.",
+   "9, then 0."
+  ],
+  "answer": "9 (439,500 > 438,500) and 0 (905,000 < 915,000)."
+ },
+ "youdo-7": {
+  "goal": "We decide: is Mariam right that 318,240 is less than 318,420?",
+  "steps": [
+   "Line up the places.",
+   "Hundred thousands, ten thousands and thousands: the same.",
+   "Hundreds: 2 and 4. 2 hundreds is less than 4 hundreds.",
+   "So the first different column is hundreds. Mariam is right."
+  ],
+  "why": "The hundreds decide: 2 is less than 4, so 318,240 < 318,420.",
+  "say": [
+   "Line up the places.",
+   "The hundreds are different.",
+   "Mariam is right."
+  ],
+  "answer": "The first different column is the hundreds (2 < 4). Mariam is right."
+ },
+ "pre-1": {
+  "goal": "We find: the value of the 4 in 345,120.",
+  "steps": [
+   "Write 345,120 in a place value chart.",
+   "The 4 is in the ten thousands place.",
+   "4 ten thousands is 40,000.",
+   "So the 4 is worth 40,000."
+  ],
+  "why": "The 4 is in the ten thousands place, so it is worth 4 ten thousands.",
+  "say": [
+   "Find the 4.",
+   "It is in the ten thousands.",
+   "It is worth 40,000."
+  ],
+  "answer": "The 4 in 345,120 is worth 40,000."
+ },
+ "warm-3": {
+  "goal": "We find: 612 − 348 = .",
+  "steps": [
+   "Write 612 over 348, ones under ones.",
+   "Ones: 2 − 8? Exchange 1 ten for 10 ones. 12 − 8 = 4.",
+   "Tens: 0 − 4? Exchange 1 hundred for 10 tens. 10 − 4 = 6.",
+   "Hundreds: 5 − 3 = 2.",
+   "So 612 − 348 = 264."
+  ],
+  "why": "Exchanging keeps the number the same, so each column has enough to take away.",
+  "say": [
+   "Ones under ones.",
+   "Not enough? Exchange.",
+   "Top take away bottom.",
+   "612 − 348 = 264."
+  ],
+  "answer": "612 − 348 = 264."
  }
 }

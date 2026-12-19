@@ -288,5 +288,84 @@
    "3 × 5 = 15."
   ],
   "answer": "3 × 5 = 15."
+ },
+ "ido-0": {
+  "goal": "We find: the greater number, A or B.",
+  "steps": [
+   "Read A: 324. Read B: 267.",
+   "Hundreds: 3 and 2. 3 hundreds is more than 2 hundreds.",
+   "So circle A. 324 is greater."
+  ],
+  "why": "The hundreds decide: 3 hundreds is more than 2 hundreds, so 324 is greater.",
+  "say": [
+   "Start at the greatest place.",
+   "3 hundreds is more.",
+   "324 > 267."
+  ],
+  "answer": "A. 324 is greater than 267.",
+  "note": "The numbers are only in the card's picture; taken from the key and guide."
+ },
+ "youdo-3": {
+  "goal": "We find: the greater number, A or B.",
+  "steps": [
+   "Count A: 203. Count B: 198.",
+   "Hundreds: 2 and 1. 2 hundreds is more than 1 hundred.",
+   "So circle A. 203 > 198."
+  ],
+  "why": "The hundreds decide: 2 hundreds is more than 1 hundred, so 203 is greater.",
+  "say": [
+   "Start at the greatest place.",
+   "2 hundreds is more.",
+   "203 > 198."
+  ],
+  "answer": "A. 203 > 198.",
+  "note": "The numbers are only in the card's picture; taken from the key and guide."
+ },
+ "youdo-5": {
+  "goal": "We find: <, > or = for 392 and 300 + 90 + 2.",
+  "steps": [
+   "Add the parts: 300 + 90 + 2 = 392.",
+   "392 and 392: every place is the same.",
+   "So 392 = 300 + 90 + 2."
+  ],
+  "why": "300 + 90 + 2 is 392, so both sides are equal.",
+  "say": [
+   "Add the parts.",
+   "300 + 90 + 2 is 392.",
+   "392 = 392."
+  ],
+  "answer": "392 = 300 + 90 + 2."
+ },
+ "youdo-7": {
+  "goal": "We find: which film is longer.",
+  "steps": [
+   "Film A: 200 minutes. Film B: 185 minutes.",
+   "Hundreds: 2 and 1. 2 hundreds is more than 1 hundred.",
+   "So Film A is longer."
+  ],
+  "why": "200 has 2 hundreds and 185 has 1 hundred, so 200 > 185.",
+  "say": [
+   "Compare the hundreds.",
+   "2 hundreds is more.",
+   "Film A is longer."
+  ],
+  "answer": "Film A is longer: 200 > 185."
+ },
+ "youdo-8": {
+  "goal": "We find: a digit that makes 621 > 6?4 true.",
+  "steps": [
+   "Hundreds: 6 and 6. The same.",
+   "The tens decide. 621 has 2 tens.",
+   "The missing tens digit must be less than 2.",
+   "Check: 604 and 614 are less than 621.",
+   "So write 0 or 1."
+  ],
+  "why": "With 0 or 1 tens, the number has fewer tens than 621.",
+  "say": [
+   "Same hundreds.",
+   "The tens decide.",
+   "Write 0 or 1."
+  ],
+  "answer": "The digit is 0 or 1: 621 > 604 and 621 > 614."
  }
 }

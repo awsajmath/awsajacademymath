@@ -201,5 +201,23 @@
    "7 × 6 = 42."
   ],
   "answer": "7 × 6 = 42."
+ },
+ "warm-2": {
+  "goal": "We find: 462 + 375 = .",
+  "steps": [
+   "Write 462 over 375, ones under ones.",
+   "Ones: 2 + 5 = 7.",
+   "Tens: 6 + 7 = 13. Exchange 10 tens for 1 hundred. 3 tens left.",
+   "Hundreds: 4 + 3 + the exchanged 1 = 8.",
+   "So 462 + 375 = 837."
+  ],
+  "why": "10 tens make 1 hundred, so we exchange them and add the hundred to the hundreds.",
+  "say": [
+   "Add the ones, then the tens.",
+   "13 tens: exchange 10 tens.",
+   "10 tens make 1 hundred.",
+   "462 + 375 = 837."
+  ],
+  "answer": "462 + 375 = 837."
  }
 }

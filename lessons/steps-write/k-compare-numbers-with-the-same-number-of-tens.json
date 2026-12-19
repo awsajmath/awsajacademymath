@@ -259,5 +259,100 @@
    "Circle each one greater than 63."
   ],
   "answer": "65 and 68."
+ },
+ "wedo-2": {
+  "goal": "We decide: is Amna right? Same tens, compare the ones.",
+  "steps": [
+   "34 and 36 both have 3 tens.",
+   "The tens are the same, so they do not decide.",
+   "Ones: 4 and 6. 4 ones is less than 6 ones.",
+   "So circle True. Same tens: the ones decide."
+  ],
+  "why": "With the same tens, only the ones are different, so they decide: 34 < 36.",
+  "say": [
+   "The tens are the same.",
+   "I compare the ones.",
+   "It is True."
+  ],
+  "answer": "True. 34 and 36 both have 3 tens, and 4 ones < 6 ones.",
+  "note": "The numbers are only in the card's picture; taken from the key and guide."
+ },
+ "youdo-4": {
+  "goal": "We find: <, > or = for 72 and 7 tens 5 ones.",
+  "steps": [
+   "7 tens 5 ones is 75.",
+   "Tens: 7 and 7. The same.",
+   "Ones: 2 and 5. 2 ones is less than 5 ones.",
+   "So 72 < 7 tens 5 ones."
+  ],
+  "why": "7 tens 5 ones is 75, and 2 ones is less than 5 ones, so 72 < 75.",
+  "say": [
+   "7 tens 5 ones is 75.",
+   "2 ones is less.",
+   "72 < 75."
+  ],
+  "answer": "72 < 75 (7 tens 5 ones)."
+ },
+ "youdo-5": {
+  "goal": "We decide: is Majid right that 38 > 39?",
+  "steps": [
+   "38 and 39 both have 3 tens.",
+   "Ones: 8 and 9. 8 ones is less than 9 ones.",
+   "So circle False. 38 < 39."
+  ],
+  "why": "Same tens, so the ones decide: 8 ones is less than 9 ones.",
+  "say": [
+   "The tens are the same.",
+   "8 ones is less.",
+   "It is False."
+  ],
+  "answer": "False. 8 ones is less than 9 ones, so 38 < 39."
+ },
+ "youdo-7": {
+  "goal": "We find: a number between 54 and 58.",
+  "steps": [
+   "Keep 5 tens.",
+   "The ones must be more than 4 and less than 8.",
+   "So write 55, 56 or 57."
+  ],
+  "why": "55, 56 and 57 have 5 tens and 5, 6 or 7 ones.",
+  "say": [
+   "Keep 5 tens.",
+   "Ones between 4 and 8.",
+   "55, 56 or 57."
+  ],
+  "answer": "Any of 55, 56 or 57: for example 54 < 56 < 58."
+ },
+ "exit-1": {
+  "goal": "We find: <, > or = for 64 and 4 ones and 6 tens.",
+  "steps": [
+   "4 ones and 6 tens is 64.",
+   "Tens: 6 and 6. Ones: 4 and 4.",
+   "So 64 = 4 ones and 6 tens."
+  ],
+  "why": "Same tens and same ones, so the numbers are equal.",
+  "say": [
+   "4 ones and 6 tens is 64.",
+   "Same tens, same ones.",
+   "64 = 64."
+  ],
+  "answer": "64 = 64 (4 ones and 6 tens is 64)."
+ },
+ "pre-1": {
+  "goal": "We decide: which number is greater, 3 or 6.",
+  "steps": [
+   "Line up 3 dots and 6 dots, one under the other.",
+   "Match each dot with a partner.",
+   "3 of the 6 dots have no partner.",
+   "6 is more than 3.",
+   "So 6 is the greater number. Circle 6."
+  ],
+  "why": "The row with dots left over has more, so 6 is greater.",
+  "say": [
+   "Match each dot.",
+   "6 has dots left over.",
+   "6 is greater than 3."
+  ],
+  "answer": "6 is greater than 3. Circle 6."
  }
 }

@@ -64,5 +64,103 @@
    "It is false."
   ],
   "answer": "False. 3.4 × 10 = 34."
+ },
+ "exit-1": {
+  "goal": "We decide: is 0.6 greater than 0.58?",
+  "steps": [
+   "Write 0.6 as 0.60. A 0 at the end keeps the value.",
+   "Tenths: 6 and 5. 6 tenths is more than 5 tenths.",
+   "So circle True. 0.6 > 0.58."
+  ],
+  "why": "0.6 = 0.60, and 6 tenths is more than 5 tenths.",
+  "say": [
+   "Write 0.6 as 0.60.",
+   "6 tenths is more.",
+   "It is True."
+  ],
+  "answer": "True. 0.6 = 0.60, and 0.60 > 0.58.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "youdo-4": {
+  "goal": "We decide: is Eman right that 0.25 is greater than 0.3?",
+  "steps": [
+   "Write 0.3 as 0.30.",
+   "Tenths: 2 and 3. 2 tenths is less than 3 tenths.",
+   "25 and 3 are not the right things to compare.",
+   "So circle False. 0.3 > 0.25."
+  ],
+  "why": "0.3 = 0.30, and 30 hundredths is more than 25 hundredths.",
+  "say": [
+   "Write 0.3 as 0.30.",
+   "3 tenths is more.",
+   "It is False."
+  ],
+  "answer": "False. 0.3 = 0.30, and 30 hundredths is more than 25 hundredths."
+ },
+ "warm-3": {
+  "goal": "We find: 3 eighths + 4 eighths.",
+  "steps": [
+   "Shade 3 eighths on a bar of 8 equal parts.",
+   "Shade 4 eighths more.",
+   "The parts are the same size: add the numerators. 3 + 4 = 7.",
+   "So 3/8 + 4/8 = 7/8. The denominator stays 8."
+  ],
+  "why": "The parts are the same size, so we count them and the denominator stays the same.",
+  "say": [
+   "3 eighths plus 4 eighths",
+   "Add the numerators",
+   "The denominator stays 8"
+  ],
+  "answer": "7 eighths (7/8)"
+ },
+ "warm-2": {
+  "goal": "We find: 3,452 − 1,267 = .",
+  "steps": [
+   "Write 3,452 over 1,267, ones under ones.",
+   "Ones: exchange 1 ten for 10 ones. 12 − 7 = 5.",
+   "Tens: exchange 1 hundred for 10 tens. 14 − 6 = 8.",
+   "Hundreds: 3 − 2 = 1. Thousands: 3 − 1 = 2.",
+   "So 3,452 − 1,267 = 2,185."
+  ],
+  "why": "When a top digit is too small, we exchange 1 from the next place; the value stays the same.",
+  "say": [
+   "Ones under ones.",
+   "Not enough? Exchange 1.",
+   "3,452 − 1,267 = 2,185."
+  ],
+  "answer": "3,452 − 1,267 = 2,185."
+ },
+ "pre-1": {
+  "goal": "We decide: is 15 odd or even.",
+  "steps": [
+   "Put 15 dots in pairs.",
+   "Count the pairs: 7 pairs.",
+   "1 dot is left over.",
+   "So 15 is odd."
+  ],
+  "why": "1 dot has no partner, so the number is odd.",
+  "say": [
+   "I make pairs.",
+   "1 dot is left over.",
+   "15 is odd."
+  ],
+  "answer": "15 is odd."
+ },
+ "pre-0": {
+  "goal": "We find: 0.5 + 0.25.",
+  "steps": [
+   "0.5 is 5 tenths. That is 50 hundredths.",
+   "0.25 is 25 hundredths.",
+   "50 + 25 = 75. That is 75 hundredths.",
+   "75 hundredths is 0.75.",
+   "So 0.5 + 0.25 = 0.75."
+  ],
+  "why": "Both numbers in hundredths means we add like with like.",
+  "say": [
+   "0.5 is 50 hundredths.",
+   "50 + 25 = 75.",
+   "0.5 + 0.25 = 0.75."
+  ],
+  "answer": "0.5 + 0.25 = 0.75."
  }
 }

@@ -350,5 +350,22 @@
    "I look at the ends."
   ],
   "answer": "The top line is longer."
+ },
+ "warm-2": {
+  "goal": "We decide: which number is bigger, 12 or 15.",
+  "steps": [
+   "Line up 12 dots and 15 dots, one under the other.",
+   "Match each dot with a partner.",
+   "3 of the 15 dots have no partner.",
+   "15 is more than 12.",
+   "So 15 is the bigger number. Circle 15."
+  ],
+  "why": "The row with dots left over has more, so 15 is bigger.",
+  "say": [
+   "Match each dot.",
+   "15 has dots left over.",
+   "15 is bigger than 12."
+  ],
+  "answer": "15 is bigger than 12. Circle 15."
  }
 }

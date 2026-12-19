@@ -29,5 +29,203 @@
    "4 × 5 = 20."
   ],
   "answer": "4 × 5 = 20."
+ },
+ "warm-3": {
+  "goal": "We find: how long the crayon is.",
+  "steps": [
+   "The crayon starts at 0.",
+   "Jump 1 cm at a time to the end: 7 jumps.",
+   "So the crayon is 7 cm long."
+  ],
+  "why": "Each jump is 1 cm, and we started at 0, so 7 jumps is 7 cm.",
+  "say": [
+   "Start at 0.",
+   "Jump 1 cm at a time.",
+   "It is 7 cm long."
+  ],
+  "answer": "The crayon is 7 cm long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "exit-0": {
+  "goal": "We find: how many eighths are the same as 1/4.",
+  "steps": [
+   "Split the top bar into 4 equal parts. Shade 1.",
+   "Split each part of the bottom bar into 2: 8 parts.",
+   "Count the parts up to the gold line: 2 eighths.",
+   "So 1/4 = 2/8."
+  ],
+  "why": "Each fourth splits into 2 equal parts, so the shaded length stays the same.",
+  "say": [
+   "Split every part the same way.",
+   "Same length, same amount.",
+   "1/4 = 2/8."
+  ],
+  "answer": "1/4 = 2/8.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-1": {
+  "goal": "We find: how many eighths are the same as 1/2.",
+  "steps": [
+   "Split the top bar into 2 equal parts. Shade 1.",
+   "Split each part of the bottom bar into 4: 8 parts.",
+   "Count the parts up to the gold line: 4 eighths.",
+   "So 1/2 = 4/8."
+  ],
+  "why": "Each half splits into 4 equal parts, so the shaded length stays the same.",
+  "say": [
+   "Split every part the same way.",
+   "Same length, same amount.",
+   "1/2 = 4/8."
+  ],
+  "answer": "4 eighths: 1/2 = 4/8."
+ },
+ "ido-2": {
+  "goal": "We find: how many ninths are the same as 1/3.",
+  "steps": [
+   "Split the top bar into 3 equal parts. Shade 1.",
+   "Split each part of the bottom bar into 3: 9 parts.",
+   "Count the parts up to the gold line: 3 ninths.",
+   "So 1/3 = 3/9."
+  ],
+  "why": "Each third splits into 3 equal parts, so the shaded length stays the same.",
+  "say": [
+   "Split every part the same way.",
+   "Same length, same amount.",
+   "1/3 = 3/9."
+  ],
+  "answer": "1/3 = 3/9."
+ },
+ "wedo-1": {
+  "goal": "We find: how many sixths are the same as 2/3.",
+  "steps": [
+   "Split the top bar into 3 equal parts. Shade 2.",
+   "Split each part of the bottom bar into 2: 6 parts.",
+   "Count the parts up to the gold line: 4 sixths.",
+   "So 2/3 = 4/6."
+  ],
+  "why": "Each third splits into 2 equal parts, so the shaded length stays the same.",
+  "say": [
+   "Split every part the same way.",
+   "Same length, same amount.",
+   "2/3 = 4/6."
+  ],
+  "answer": "2/3 = 4/6."
+ },
+ "youdo-0": {
+  "goal": "We find: how many fourths are the same as 1/2.",
+  "steps": [
+   "Split the top bar into 2 equal parts. Shade 1.",
+   "Split each part of the bottom bar into 2: 4 parts.",
+   "Shade the bottom bar up to the gold line.",
+   "Count the parts up to the gold line: 2 fourths.",
+   "So 1/2 = 2/4."
+  ],
+  "why": "Each half splits into 2 equal parts, so the shaded length stays the same.",
+  "say": [
+   "Split every part the same way.",
+   "Same length, same amount.",
+   "1/2 = 2/4."
+  ],
+  "answer": "Shade 2 fourths: 1/2 = 2/4."
+ },
+ "youdo-1": {
+  "goal": "We find: how many sixths are the same as 1/3.",
+  "steps": [
+   "Split the top bar into 3 equal parts. Shade 1.",
+   "Split each part of the bottom bar into 2: 6 parts.",
+   "Shade the bottom bar up to the gold line.",
+   "Count the parts up to the gold line: 2 sixths.",
+   "So 1/3 = 2/6."
+  ],
+  "why": "Each third splits into 2 equal parts, so the shaded length stays the same.",
+  "say": [
+   "Split every part the same way.",
+   "Same length, same amount.",
+   "1/3 = 2/6."
+  ],
+  "answer": "Shade 2 sixths: 1/3 = 2/6."
+ },
+ "youdo-2": {
+  "goal": "We find: how many sixths are the same as 1/2.",
+  "steps": [
+   "Split the top bar into 2 equal parts. Shade 1.",
+   "Split each part of the bottom bar into 3: 6 parts.",
+   "Shade the bottom bar up to the gold line.",
+   "Count the parts up to the gold line: 3 sixths.",
+   "So 1/2 = 3/6."
+  ],
+  "why": "Each half splits into 3 equal parts, so the shaded length stays the same.",
+  "say": [
+   "Split every part the same way.",
+   "Same length, same amount.",
+   "1/2 = 3/6."
+  ],
+  "answer": "Shade 3 sixths: 1/2 = 3/6."
+ },
+ "youdo-3": {
+  "goal": "We find: how many ninths are the same as 2/3.",
+  "steps": [
+   "Split the top bar into 3 equal parts. Shade 2.",
+   "Split each part of the bottom bar into 3: 9 parts.",
+   "Shade the bottom bar up to the gold line.",
+   "Count the parts up to the gold line: 6 ninths.",
+   "So 2/3 = 6/9."
+  ],
+  "why": "Each third splits into 3 equal parts, so the shaded length stays the same.",
+  "say": [
+   "Split every part the same way.",
+   "Same length, same amount.",
+   "2/3 = 6/9."
+  ],
+  "answer": "Shade 6 ninths: 2/3 = 6/9."
+ },
+ "youdo-5": {
+  "goal": "We find: how many tenths are the same as 2/5.",
+  "steps": [
+   "Find 2/5 on the fraction wall: 5 equal parts, 2 shaded.",
+   "Look straight down to the tenths row: 10 parts.",
+   "Count the parts up to the gold line: 4 tenths.",
+   "So 2/5 = 4/10."
+  ],
+  "why": "Each fifth splits into 2 equal parts, so the shaded length stays the same.",
+  "say": [
+   "Split every part the same way.",
+   "Same length, same amount.",
+   "2/5 = 4/10."
+  ],
+  "answer": "2/5 = 4/10."
+ },
+ "youdo-7": {
+  "goal": "We find: the fourths, sixths and eighths that are the same as 1/2.",
+  "steps": [
+   "Split the top bar into 2 equal parts. Shade 1.",
+   "Fourths bar: count up to the gold line: 2.",
+   "Sixths bar: count up to the gold line: 3.",
+   "Eighths bar: count up to the gold line: 4.",
+   "So 1/2 = 2/4 = 3/6 = 4/8."
+  ],
+  "why": "Every bar is shaded to the same middle point, so each fraction is 1 half.",
+  "say": [
+   "All shaded to the middle.",
+   "1/2 = 2/4 = 3/6 = 4/8."
+  ],
+  "answer": "1/2 = 2/4 = 3/6 = 4/8."
+ },
+ "warm-2": {
+  "goal": "We find: 63 − 27.",
+  "steps": [
+   "Write 63 over 27, ones under ones.",
+   "Ones: 3 is less than 7. Exchange 1 ten: 13 − 7 = 6.",
+   "Tens: 6 is now 5. 5 − 2 = 3.",
+   "So 63 − 27 = 36."
+  ],
+  "why": "There were not enough ones, so we exchanged 1 ten for 10 ones. The number stays the same.",
+  "say": [
+   "Not enough ones.",
+   "Exchange 1 ten for 10 ones.",
+   "13 − 7 = 6.",
+   "63 − 27 = 36."
+  ],
+  "answer": "63 − 27 = 36."
  }
 }

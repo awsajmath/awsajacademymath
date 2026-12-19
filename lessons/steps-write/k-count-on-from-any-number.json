@@ -349,5 +349,22 @@
    "There are 3 counters."
   ],
   "answer": "There are 3 counters."
+ },
+ "warm-2": {
+  "goal": "We decide: which number is smaller, 9 or 4.",
+  "steps": [
+   "Line up 9 dots and 4 dots, one under the other.",
+   "Match each dot with a partner.",
+   "5 of the 9 dots have no partner.",
+   "The 4 row runs out first. 4 is less than 9.",
+   "So 4 is the smaller number. Circle 4."
+  ],
+  "why": "The row that runs out first has fewer dots, so 4 is less.",
+  "say": [
+   "Match each dot.",
+   "4 runs out first.",
+   "4 is smaller than 9."
+  ],
+  "answer": "4 is smaller than 9. Circle 4."
  }
 }

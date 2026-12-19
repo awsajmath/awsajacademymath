@@ -93,5 +93,240 @@
    "Huda got 5 books."
   ],
   "answer": "6 + 5 = 11. Huda got 5 books."
+ },
+ "exit-1": {
+  "goal": "We find: how many cups are left.",
+  "steps": [
+   "Draw a bar. The whole is 16. 7 break. The rest is ?.",
+   "Take the part from the whole: 16 − 7 = 9.",
+   "Check: 9 + 7 = 16.",
+   "So 9 cups are left."
+  ],
+  "why": "The whole and one part are known, so we subtract to find the other part.",
+  "say": [
+   "The whole is 16.",
+   "A part is missing. Subtract.",
+   "16 − 7 = 9."
+  ],
+  "answer": "16 − 7 = 9 cups."
+ },
+ "ido-0": {
+  "goal": "We find: how many pens Sara has in all.",
+  "steps": [
+   "Draw a bar. The parts are 8 and 5. The whole is ?.",
+   "Add the parts: 8 + 5 = 13.",
+   "So Sara has 13 pens in all."
+  ],
+  "why": "The parts put together make the whole, so we add.",
+  "say": [
+   "The parts are 8 and 5.",
+   "The whole is missing. Add.",
+   "8 + 5 = 13."
+  ],
+  "answer": "8 + 5 = 13 pens."
+ },
+ "ido-1": {
+  "goal": "We find: how many dates are left.",
+  "steps": [
+   "Draw a bar. The whole is 15. Ali eats 6. The rest is ?.",
+   "Take the part from the whole: 15 − 6 = 9.",
+   "Check: 9 + 6 = 15.",
+   "So 9 dates are left."
+  ],
+  "why": "The whole and one part are known, so we subtract to find the other part.",
+  "say": [
+   "The whole is 15.",
+   "A part is missing. Subtract.",
+   "15 − 6 = 9."
+  ],
+  "answer": "15 − 6 = 9 dates."
+ },
+ "ido-2": {
+  "goal": "We find: how many more stickers Omar has than Mona.",
+  "steps": [
+   "Draw 2 bars. Omar: 12. Mona: 7. The extra bit is ?.",
+   "Find the difference: 12 − 7 = 5.",
+   "Check: 7 + 5 = 12.",
+   "So Omar has 5 more stickers."
+  ],
+  "why": "The bars start together, so the extra bit of the long bar is the difference.",
+  "say": [
+   "The bars start together.",
+   "The extra bit is the difference.",
+   "12 − 7 = 5."
+  ],
+  "answer": "12 − 7 = 5 more stickers."
+ },
+ "wedo-0": {
+  "goal": "We find: how many children are on the bus now.",
+  "steps": [
+   "Draw a bar. The parts are 9 and 7. The whole is ?.",
+   "Add the parts: 9 + 7 = 16.",
+   "So 16 children are on the bus now."
+  ],
+  "why": "The parts put together make the whole, so we add.",
+  "say": [
+   "The parts are 9 and 7.",
+   "The whole is missing. Add.",
+   "9 + 7 = 16."
+  ],
+  "answer": "9 + 7 = 16 children."
+ },
+ "wedo-1": {
+  "goal": "We find: how many balloons are left.",
+  "steps": [
+   "Draw a bar. The whole is 14. 5 pop. The rest is ?.",
+   "Take the part from the whole: 14 − 5 = 9.",
+   "Check: 9 + 5 = 14.",
+   "So 9 balloons are left."
+  ],
+  "why": "The whole and one part are known, so we subtract to find the other part.",
+  "say": [
+   "The whole is 14.",
+   "A part is missing. Subtract.",
+   "14 − 5 = 9."
+  ],
+  "answer": "14 − 5 = 9 balloons."
+ },
+ "wedo-3": {
+  "goal": "We find: how many cars Saad has.",
+  "steps": [
+   "Draw a bar for Bilal: 10.",
+   "Draw a bar for Saad: the same and 4 more.",
+   "Saad has 4 more: 10 + 4 = 14.",
+   "So Saad has 14 cars."
+  ],
+  "why": "Saad's bar is Bilal's 10 and 4 more, so we add.",
+  "say": [
+   "Saad has 4 more.",
+   "Bilal's 10 and 4 more.",
+   "10 + 4 = 14."
+  ],
+  "answer": "10 + 4 = 14 cars."
+ },
+ "youdo-0": {
+  "goal": "We find: how many apples there are in all.",
+  "steps": [
+   "Draw a bar. The parts are 7 and 6. The whole is ?.",
+   "Add the parts: 7 + 6 = 13.",
+   "So there are 13 apples in all."
+  ],
+  "why": "The parts put together make the whole, so we add.",
+  "say": [
+   "The parts are 7 and 6.",
+   "The whole is missing. Add.",
+   "7 + 6 = 13."
+  ],
+  "answer": "7 + 6 = 13 apples."
+ },
+ "youdo-1": {
+  "goal": "We find: how many birds are left.",
+  "steps": [
+   "Draw a bar. The whole is 12. 4 fly away. The rest is ?.",
+   "Take the part from the whole: 12 − 4 = 8.",
+   "Check: 8 + 4 = 12.",
+   "So 8 birds are left."
+  ],
+  "why": "The whole and one part are known, so we subtract to find the other part.",
+  "say": [
+   "The whole is 12.",
+   "A part is missing. Subtract.",
+   "12 − 4 = 8."
+  ],
+  "answer": "12 − 4 = 8 birds."
+ },
+ "youdo-2": {
+  "goal": "We find: how many cubes Rami has in all.",
+  "steps": [
+   "Draw a bar. The parts are 5 and 9. The whole is ?.",
+   "Add the parts: 5 + 9 = 14.",
+   "So Rami has 14 cubes in all."
+  ],
+  "why": "The parts put together make the whole, so we add.",
+  "say": [
+   "The parts are 5 and 9.",
+   "The whole is missing. Add.",
+   "5 + 9 = 14."
+  ],
+  "answer": "5 + 9 = 14 cubes."
+ },
+ "youdo-3": {
+  "goal": "We find: how many children are girls.",
+  "steps": [
+   "Draw a bar. The whole is 17. 8 are boys. The rest is ?.",
+   "Take the part from the whole: 17 − 8 = 9.",
+   "Check: 9 + 8 = 17.",
+   "So 9 children are girls."
+  ],
+  "why": "The whole and one part are known, so we subtract to find the other part.",
+  "say": [
+   "The whole is 17.",
+   "A part is missing. Subtract.",
+   "17 − 8 = 9."
+  ],
+  "answer": "17 − 8 = 9 girls."
+ },
+ "youdo-4": {
+  "goal": "We find: how many fewer stickers Lulwa has than Asma.",
+  "steps": [
+   "Draw 2 bars. Asma: 16. Lulwa: 9. The extra bit is ?.",
+   "Find the difference: 16 − 9 = 7.",
+   "Check: 9 + 7 = 16.",
+   "So Lulwa has 7 fewer stickers."
+  ],
+  "why": "The bars start together, so the extra bit of the long bar is the difference.",
+  "say": [
+   "The bars start together.",
+   "The extra bit is the difference.",
+   "16 − 9 = 7."
+  ],
+  "answer": "16 − 9 = 7 fewer stickers."
+ },
+ "youdo-6": {
+  "goal": "We find: how many fish were in the tank at first.",
+  "steps": [
+   "Draw a bar. The whole is 13. One part is 6.",
+   "The part at first is ?.",
+   "Take the part from the whole: 13 − 6 = 7.",
+   "Check: 7 + 6 = 13.",
+   "So there were 7 fish at first."
+  ],
+  "why": "13 is the whole and 6 is a part, so we subtract to find the first part.",
+  "say": [
+   "13 is the whole.",
+   "The first part is missing.",
+   "13 − 6 = 7."
+  ],
+  "answer": "? + 6 = 13, so ? = 7. There were 7 fish at first."
+ },
+ "warm-1": {
+  "goal": "We find: how many dots.",
+  "steps": [
+   "The full frame is 1 ten: 10.",
+   "Count on the dots: 11, 12, 13, 14.",
+   "So there are 14 dots."
+  ],
+  "why": "A full ten frame is 10, so we count on from 10.",
+  "say": [
+   "A full ten frame is 10.",
+   "Count on from 10.",
+   "10 and 4 more is 14."
+  ],
+  "answer": "14"
+ },
+ "warm-3": {
+  "goal": "We find: 2 + 3 + 5.",
+  "steps": [
+   "Add 2 + 3 first: 2 + 3 = 5.",
+   "Start at 5. Count on 5: 6, 7, 8, 9, 10.",
+   "So 2 + 3 + 5 = 10."
+  ],
+  "why": "We can add in any order. 2 and 3 make 5, and 5 and 5 make 10.",
+  "say": [
+   "2 + 3 = 5.",
+   "Then count on 5.",
+   "5 + 5 = 10."
+  ],
+  "answer": "2 + 3 + 5 = 10."
  }
 }

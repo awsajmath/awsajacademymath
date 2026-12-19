@@ -28,5 +28,169 @@
    "5 × 7 = 35."
   ],
   "answer": "5 × 7 = 35."
+ },
+ "pre-1": {
+  "goal": "We find: how long the crayon is.",
+  "steps": [
+   "The crayon starts at 0.",
+   "Jump 1 inch at a time to the end: 3 jumps.",
+   "So the crayon is 3 inches long."
+  ],
+  "why": "Each jump is 1 inch, and we started at 0, so 3 jumps is 3 inches.",
+  "say": [
+   "Start at 0.",
+   "Jump 1 inch at a time.",
+   "It is 3 inches long."
+  ],
+  "answer": "The crayon is 3 inches long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "ido-2": {
+  "goal": "We find: how many children write 9 inches.",
+  "steps": [
+   "Each row is one child.",
+   "Look down the Length column. Find each 9.",
+   "Touch each 9 and count: 1, 2, 3.",
+   "So 3 children write 9 inches."
+  ],
+  "why": "Each row is one child, so counting the 9s counts the children.",
+  "say": [
+   "Each row is one child.",
+   "I count the 9s.",
+   "3 children write 9 inches."
+  ],
+  "answer": "3 children write 9 inches."
+ },
+ "pre-0": {
+  "goal": "We find: how many toys Noor has.",
+  "steps": [
+   "Find Noor in the Name column.",
+   "Go across to the Toys column. Read 6.",
+   "So Noor has 6 toys."
+  ],
+  "why": "Each row is one child, so Noor's number is in Noor's row.",
+  "say": [
+   "Find the name first.",
+   "Then read across.",
+   "Noor has 6 toys."
+  ],
+  "answer": "Noor has 6 toys."
+ },
+ "wedo-2": {
+  "goal": "We find: how many pencils are 7 inches long.",
+  "steps": [
+   "Each row is one pencil.",
+   "Look down the Length column. Find each 7.",
+   "Touch each 7 and count: 1, 2.",
+   "So 2 pencils are 7 inches long."
+  ],
+  "why": "Each row is one pencil, so counting the 7s counts the pencils.",
+  "say": [
+   "Each row is one pencil.",
+   "I count the 7s.",
+   "2 pencils are 7 inches."
+  ],
+  "answer": "2 pencils are 7 inches long."
+ },
+ "wedo-3": {
+  "goal": "We find: how many of each length.",
+  "steps": [
+   "The lengths are 6, 4, 6, 5, 6.",
+   "Find each 4 and count: 4 is there 1 time.",
+   "Find each 5 and count: 5 is there 1 time.",
+   "Find each 6 and count: 6 is there 3 times.",
+   "Check: 1 + 1 + 3 = 5 lengths.",
+   "So 4: 1, 5: 1 and 6: 3."
+  ],
+  "why": "We count each length once, so the counts add up to all 5 lengths.",
+  "say": [
+   "Count each length.",
+   "Cross out as you count.",
+   "1 + 1 + 3 = 5.",
+   "4: 1, 5: 1, 6: 3."
+  ],
+  "answer": "4 inches: 1. 5 inches: 1. 6 inches: 3."
+ },
+ "youdo-2": {
+  "goal": "We find: the length of the marker.",
+  "steps": [
+   "Find marker in the Object column.",
+   "Go across to the Length column. Read 5.",
+   "So the marker is 5 inches long."
+  ],
+  "why": "Each row is one object, so the marker's length is in the marker row.",
+  "say": [
+   "Find the row first.",
+   "Then read across.",
+   "The marker is 5 inches."
+  ],
+  "answer": "The marker is 5 inches long."
+ },
+ "youdo-4": {
+  "goal": "We find: how many of each length.",
+  "steps": [
+   "The lengths are 3, 5, 3, 4, 3.",
+   "Find each 3 and count: 3 is there 3 times.",
+   "Find each 4 and count: 4 is there 1 time.",
+   "Find each 5 and count: 5 is there 1 time.",
+   "Check: 3 + 1 + 1 = 5 lengths.",
+   "So 3: 3, 4: 1 and 5: 1."
+  ],
+  "why": "We count each length once, so the counts add up to all 5 lengths.",
+  "say": [
+   "Count each length.",
+   "Cross out as you count.",
+   "3 + 1 + 1 = 5.",
+   "3: 3, 4: 1, 5: 1."
+  ],
+  "answer": "3 inches: 3. 4 inches: 1. 5 inches: 1."
+ },
+ "youdo-5": {
+  "goal": "We find: how much longer Mariam's ribbon is than Hamad's.",
+  "steps": [
+   "Find Mariam and Hamad in the table.",
+   "Mariam is 8 and Hamad is 6.",
+   "Compare: subtract to find the extra part. 8 − 6 = 2.",
+   "So Mariam's ribbon is 2 inches longer."
+  ],
+  "why": "Both lengths are in inches, so we subtract to find the difference.",
+  "say": [
+   "Same unit: subtract to compare.",
+   "8 − 6 = 2.",
+   "Mariam's is 2 inches longer."
+  ],
+  "answer": "8 − 6 = 2. Mariam's ribbon is 2 inches longer."
+ },
+ "youdo-6": {
+  "goal": "We find: the length that most children write.",
+  "steps": [
+   "Look down the Length column: 24, 25, 24, 24, 23.",
+   "Count each length: 24 is there 3 times.",
+   "25 is there 1 time. 23 is there 1 time.",
+   "So most children write 24 inches."
+  ],
+  "why": "Most means the length that comes up the most times, not the longest.",
+  "say": [
+   "Each row is one child.",
+   "24 is there 3 times.",
+   "Most write 24 inches."
+  ],
+  "answer": "24 inches (3 children write it)."
+ },
+ "youdo-7": {
+  "goal": "We find: how much shorter the crayon is than the pencil.",
+  "steps": [
+   "Find pencil and crayon in the table.",
+   "Pencil is 7 and crayon is 4.",
+   "Compare: subtract to find the gap. 7 − 4 = 3.",
+   "So the crayon is 3 inches shorter."
+  ],
+  "why": "Both lengths are in inches, so we subtract to find the difference.",
+  "say": [
+   "Same unit: subtract to compare.",
+   "7 − 4 = 3.",
+   "The crayon is 3 inches shorter."
+  ],
+  "answer": "7 − 4 = 3. The crayon is 3 inches shorter."
  }
 }

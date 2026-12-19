@@ -1,0 +1,974 @@
+# add-sub-fractions: problem list for L5 (Write it pass)
+
+145 problems in 21 lessons (by grade: G2 18, G3 27, G4 60, G5 40). Template: lessons/player/cpa_types.js, add-sub-fractions. Each line: lesson, problem id, mode, problem text, then the Make it (M) and See it (S) steps.
+
+
+## g2-add-fractions
+- **ido-0** (full): Add. Use the bar.
+  - M: Make 1 seventh and 2 sevenths with 1/7 fraction strip pieces, one color for each. All the pieces are the same size.
+  - M: Join the pieces in a line under the 1 whole strip. Count the sevenths.
+  - S: Draw a bar in 7 equal parts. Shade 1 seventh in red.
+  - S: Shade 2 sevenths more in blue, next to the red part.
+  - S: So count all the shaded parts and write the total in sevenths.
+- **wedo-0** (full): Add. Use the bar.
+  - M: Make 2 ninths and 4 ninths with 1/9 fraction strip pieces, one color for each. All the pieces are the same size.
+  - M: Join the pieces in a line under the 1 whole strip. Count the ninths.
+  - S: Draw a bar in 9 equal parts. Shade 2 ninths in red.
+  - S: Shade 4 ninths more in blue, next to the red parts.
+  - S: So count all the shaded parts and write the total in ninths.
+- **youdo-0** (line): ★ Add. Use the bar.
+  - M: Make 1 third and 1 third with 1/3 fraction strip pieces, one color for each. All the pieces are the same size.
+  - M: Join the pieces in a line under the 1 whole strip. Count the thirds.
+  - S: Draw a bar in 3 equal parts. Shade 1 third in red.
+  - S: Shade 1 third more in blue, next to the red part.
+  - S: So count all the shaded parts and write the total in thirds.
+- **exit-0** (pill): Add.
+  - M: Make 5 eighths and 2 eighths with 1/8 fraction strip pieces, one color for each. All the pieces are the same size.
+  - M: Join the pieces in a line under the 1 whole strip. Count the eighths.
+  - S: Draw a bar in 8 equal parts. Shade 5 eighths in red.
+  - S: Shade 2 eighths more in blue, next to the red parts.
+  - S: So count all the shaded parts and write the total in eighths.
+- **youdo-1** (line): ★ Add. Use the bar.
+  - M: Make 1 fifth and 2 fifths with 1/5 fraction strip pieces, one color for each. All the pieces are the same size.
+  - M: Join the pieces in a line under the 1 whole strip. Count the fifths.
+  - S: Draw a bar in 5 equal parts. Shade 1 fifth in red.
+  - S: Shade 2 fifths more in blue, next to the red part.
+  - S: So count all the shaded parts and write the total in fifths.
+- **youdo-2** (line): ★ Shade the bar. Then add.
+  - M: Make 1 sixth and 4 sixths with 1/6 fraction strip pieces, one color for each. All the pieces are the same size.
+  - M: Join the pieces in a line under the 1 whole strip. Count the sixths.
+  - S: Draw a bar in 6 equal parts. Shade 1 sixth in red.
+  - S: Shade 4 sixths more in blue, next to the red part.
+  - S: So count all the shaded parts and write the total in sixths.
+- **youdo-7** (line): ★★★ Add the 3 fractions.
+  - M: Make 2 sevenths, 3 sevenths and 1 seventh with 1/7 fraction strip pieces, one color for each. All the pieces are the same size.
+  - M: Join the pieces in a line under the 1 whole strip. Count the sevenths.
+  - S: Draw a bar in 7 equal parts. Shade 2 sevenths in red.
+  - S: Shade 3 sevenths more in blue and 1 seventh more in green, next to the red parts.
+  - S: So count all the shaded parts and write the total in sevenths.
+
+## g2-subtract-fractions
+- **pre-0** (quick): 3/7 + 2/7 =
+  - S: Shade 3 sevenths and then 2 sevenths more on bars of 7 equal parts. Count the shaded parts.
+- **ido-0** (full): Take away. Use the bar.
+  - M: Make 5 sevenths with 1/7 fraction strip pieces.
+  - M: Take away 3 sevenths. Count the pieces that are left.
+  - S: Draw a bar in 7 equal parts. Shade 5 sevenths.
+  - S: Cross out 3 sevenths of the shaded parts, from the end.
+  - S: So count the shaded parts that are not crossed out and write the answer in sevenths.
+- **ido-1** (full): Amir did 9/10 of his homework. Mo did 3/10 . Find how much more Amir did.
+  - M: Make 9 tenths with 1/10 fraction strip pieces.
+  - M: Take away 3 tenths. Count the pieces that are left.
+  - S: Draw a bar in 10 equal parts. Shade 9 tenths.
+  - S: Cross out 3 tenths of the shaded parts, from the end.
+  - S: So count the shaded parts that are not crossed out and write the answer in tenths.
+- **wedo-0** (full): Take away. Use the bar.
+  - M: Make 8 ninths with 1/9 fraction strip pieces.
+  - M: Take away 5 ninths. Count the pieces that are left.
+  - S: Draw a bar in 9 equal parts. Shade 8 ninths.
+  - S: Cross out 5 ninths of the shaded parts, from the end.
+  - S: So count the shaded parts that are not crossed out and write the answer in ninths.
+- **wedo-1** (line): Khadija read 5/6 of a book. Tariq read 2/6 . Find how much more Khadija read.
+  - M: Make 5 sixths with 1/6 fraction strip pieces.
+  - M: Take away 2 sixths. Count the pieces that are left.
+  - S: Draw a bar in 6 equal parts. Shade 5 sixths.
+  - S: Cross out 2 sixths of the shaded parts, from the end.
+  - S: So count the shaded parts that are not crossed out and write the answer in sixths.
+- **youdo-0** (line): ★ Take away. Use the bar.
+  - M: Make 3 fifths with 1/5 fraction strip pieces.
+  - M: Take away 1 fifth. Count the pieces that are left.
+  - S: Draw a bar in 5 equal parts. Shade 3 fifths.
+  - S: Cross out 1 fifth of the shaded parts, from the end.
+  - S: So count the shaded parts that are not crossed out and write the answer in fifths.
+- **exit-0** (pill): Complete.
+  - M: Make 6 eighths with 1/8 fraction strip pieces.
+  - M: Take away 2 eighths. Count the pieces that are left.
+  - S: Draw a bar in 8 equal parts. Shade 6 eighths.
+  - S: Cross out 2 eighths of the shaded parts, from the end.
+  - S: So count the shaded parts that are not crossed out and write the answer in eighths.
+- **youdo-1** (line): ★ Take away. Use the bar.
+  - M: Make 6 eighths with 1/8 fraction strip pieces.
+  - M: Take away 1 eighth. Count the pieces that are left.
+  - S: Draw a bar in 8 equal parts. Shade 6 eighths.
+  - S: Cross out 1 eighth of the shaded parts, from the end.
+  - S: So count the shaded parts that are not crossed out and write the answer in eighths.
+- **youdo-4** (line): ★★ Complete.
+  - M: Make 8 elevenths with 1/11 fraction strip pieces.
+  - M: Take away 3 elevenths. Count the pieces that are left.
+  - S: Draw a bar in 11 equal parts. Shade 8 elevenths.
+  - S: Cross out 3 elevenths of the shaded parts, from the end.
+  - S: So count the shaded parts that are not crossed out and write the answer in elevenths.
+- **youdo-5** (line): ★★ Jassim has 7/8 of a bar. Jassim eats 4/8 . Find the fraction left.
+  - M: Make 7 eighths with 1/8 fraction strip pieces.
+  - M: Take away 4 eighths. Count the pieces that are left.
+  - S: Draw a bar in 8 equal parts. Shade 7 eighths.
+  - S: Cross out 4 eighths of the shaded parts, from the end.
+  - S: So count the shaded parts that are not crossed out and write the answer in eighths.
+- **youdo-7** (line): ★★★ Take away from 1 whole.
+  - M: Make 1 whole with 1/8 fraction strip pieces: fill a 1 whole strip.
+  - M: Take away 3 eighths. Count the pieces that are left.
+  - S: Draw a bar for 1 whole. Split it into 8 equal parts. Shade all the parts.
+  - S: Cross out 3 eighths, from the end.
+  - S: So count the parts that are not crossed out and write the answer.
+
+## g3-add-two-or-more-fractions
+- **ido-0** (full): Add 2/7 + 4/7 . Shade both on one bar.
+  - M: Make 2 sevenths and 4 sevenths with 1/7 fraction strip pieces, one color for each. All the pieces are the same size.
+  - M: Join the pieces in a line under the 1 whole strip. Count the sevenths.
+  - S: Draw a bar in 7 equal parts. Shade 2 sevenths in red.
+  - S: Shade 4 sevenths more in blue, next to the red parts.
+  - S: So count all the shaded parts and write the total in sevenths.
+- **ido-1** (full): Add three fractions: 4/8 + 1/8 + 2/8 .
+  - M: Make 4 eighths, 1 eighth and 2 eighths with 1/8 fraction strip pieces, one color for each. All the pieces are the same size.
+  - M: Join the pieces in a line under the 1 whole strip. Count the eighths.
+  - S: Draw a bar in 8 equal parts. Shade 4 eighths in red.
+  - S: Shade 1 eighth more in blue and 2 eighths more in green, next to the red parts.
+  - S: So count all the shaded parts and write the total in eighths.
+- **wedo-1** (line): Add 2/5 + 4/5 .
+  - M: Make 2 fifths and 4 fifths with 1/5 fraction strip pieces, one color for each. All the pieces are the same size.
+  - M: Join the pieces in a line under the 1 whole strip: fill 1 whole, then go on under a new strip. Count the fifths.
+  - S: Draw 2 bars, each in 5 equal parts: each bar is 1 whole. Shade 2 fifths in red.
+  - S: Shade 4 fifths more in blue, next to the red parts.
+  - S: So count all the shaded parts and write the total in fifths.
+- **youdo-0** (line): ★ Add 1/5 + 2/5 .
+  - M: Make 1 fifth and 2 fifths with 1/5 fraction strip pieces, one color for each. All the pieces are the same size.
+  - M: Join the pieces in a line under the 1 whole strip. Count the fifths.
+  - S: Draw a bar in 5 equal parts. Shade 1 fifth in red.
+  - S: Shade 2 fifths more in blue, next to the red part.
+  - S: So count all the shaded parts and write the total in fifths.
+- **youdo-3** (line): ★★ Add 4/11 + 4/11 + 6/11 .
+  - M: Make 4 elevenths, 4 elevenths and 6 elevenths with 1/11 fraction strip pieces, one color for each. All the pieces are the same size.
+  - M: Join the pieces in a line under the 1 whole strip: fill 1 whole, then go on under a new strip. Count the elevenths.
+  - S: Draw 2 bars, each in 11 equal parts: each bar is 1 whole. Shade 4 elevenths in red.
+  - S: Shade 4 elevenths more in blue and 6 elevenths more in green, next to the red parts.
+  - S: So count all the shaded parts and write the total in elevenths.
+- **youdo-6** (line): ★★★ Mariam walks 5/8 km. Yusuf walks 7/8 km. Noor walks 3/8 km. How far do they walk altogether? They walk km.
+  - M: Make 5 eighths, 7 eighths and 3 eighths with 1/8 fraction strip pieces, one color for each. All the pieces are the same size.
+  - M: Join the pieces in a line under the 1 whole strip: fill 1 whole, then go on under a new strip. Count the eighths.
+  - S: Draw 2 bars, each in 8 equal parts: each bar is 1 whole. Shade 5 eighths in red.
+  - S: Shade 7 eighths more in blue and 3 eighths more in green, next to the red parts.
+  - S: So count all the shaded parts and write the total in eighths.
+- **exit-0** (pill): Add 3/8 + 1/8 .
+  - M: Make 3 eighths and 1 eighth with 1/8 fraction strip pieces, one color for each. All the pieces are the same size.
+  - M: Join the pieces in a line under the 1 whole strip. Count the eighths.
+  - S: Draw a bar in 8 equal parts. Shade 3 eighths in red.
+  - S: Shade 1 eighth more in blue, next to the red parts.
+  - S: So count all the shaded parts and write the total in eighths.
+- **exit-1** (pill): Add 3/5 + 4/5 . Write it as a mixed number too.
+  - M: Make 3 fifths and 4 fifths with 1/5 fraction strip pieces, one color for each. All the pieces are the same size.
+  - M: Join the pieces in a line under the 1 whole strip: fill 1 whole, then go on under a new strip. Count the fifths.
+  - S: Draw 2 bars, each in 5 equal parts: each bar is 1 whole. Shade 3 fifths in red.
+  - S: Shade 4 fifths more in blue, next to the red parts.
+  - S: So count all the shaded parts and write the total in fifths. Then write it as a mixed number.
+- **youdo-1** (line): ★ Add 3/8 + 3/8 .
+  - M: Make 3 eighths and 3 eighths with 1/8 fraction strip pieces, one color for each. All the pieces are the same size.
+  - M: Join the pieces in a line under the 1 whole strip. Count the eighths.
+  - S: Draw a bar in 8 equal parts. Shade 3 eighths in red.
+  - S: Shade 3 eighths more in blue, next to the red parts.
+  - S: So count all the shaded parts and write the total in eighths.
+
+## g3-count-squares
+- **warm-1** (quick): Fractions1 half + 1 half =
+  - S: Shade 1 half and then 1 half more on bars of 2 equal parts. Count the shaded parts.
+
+## g3-subtract-from-whole-amounts
+- **pre-1** (quick): 8 eighths − 2 eighths =
+  - S: Shade 8 eighths on bars of 8 equal parts. Cross out 2 eighths. Count the shaded parts that are left.
+- **ido-0** (full): Find 1 − 3/10 .
+  - M: Make 1 whole with 1/10 fraction strip pieces: fill a 1 whole strip.
+  - M: Take away 3 tenths. Count the pieces that are left.
+  - S: Draw a bar for 1 whole. Split it into 10 equal parts. Shade all the parts.
+  - S: Cross out 3 tenths, from the end.
+  - S: So count the parts that are not crossed out and write the answer.
+- **ido-1** (full): Find 2 − 3/5 . Draw one bar for each whole.
+  - M: Make 2 wholes with 1/5 fraction strip pieces: fill 2 whole strips.
+  - M: Take away 3 fifths. Count the pieces that are left.
+  - S: Draw 2 bars for 2 wholes. Split each bar into 5 equal parts. Shade all the parts.
+  - S: Cross out 3 fifths, from the end.
+  - S: So count the parts that are not crossed out and write the answer.
+- **wedo-0** (full): Find 1 − 5/8 .
+  - M: Make 1 whole with 1/8 fraction strip pieces: fill a 1 whole strip.
+  - M: Take away 5 eighths. Count the pieces that are left.
+  - S: Draw a bar for 1 whole. Split it into 8 equal parts. Shade all the parts.
+  - S: Cross out 5 eighths, from the end.
+  - S: So count the parts that are not crossed out and write the answer.
+- **wedo-1** (line): Find 3 − 5/3 .
+  - M: Make 3 wholes with 1/3 fraction strip pieces: fill 3 whole strips.
+  - M: Take away 5 thirds. Count the pieces that are left.
+  - S: Draw 3 bars for 3 wholes. Split each bar into 3 equal parts. Shade all the parts.
+  - S: Cross out 5 thirds, from the end.
+  - S: So count the parts that are not crossed out and write the answer.
+- **youdo-0** (line): ★ Find 1 − 2/3 .
+  - M: Make 1 whole with 1/3 fraction strip pieces: fill a 1 whole strip.
+  - M: Take away 2 thirds. Count the pieces that are left.
+  - S: Draw a bar for 1 whole. Split it into 3 equal parts. Shade all the parts.
+  - S: Cross out 2 thirds, from the end.
+  - S: So count the parts that are not crossed out and write the answer.
+- **youdo-1** (line): ★ Find 2 − 2/3 .
+  - M: Make 2 wholes with 1/3 fraction strip pieces: fill 2 whole strips.
+  - M: Take away 2 thirds. Count the pieces that are left.
+  - S: Draw 2 bars for 2 wholes. Split each bar into 3 equal parts. Shade all the parts.
+  - S: Cross out 2 thirds, from the end.
+  - S: So count the parts that are not crossed out and write the answer.
+- **youdo-3** (line): ★★ Find 4 − 5/7 .
+  - M: Make 4 wholes with 1/7 fraction strip pieces: fill 4 whole strips.
+  - M: Take away 5 sevenths. Count the pieces that are left.
+  - S: Draw 4 bars for 4 wholes. Split each bar into 7 equal parts. Shade all the parts.
+  - S: Cross out 5 sevenths, from the end.
+  - S: So count the parts that are not crossed out and write the answer.
+- **exit-0** (pill): Find 2 − 5/8 . Draw on the bars if it helps.
+  - M: Make 2 wholes with 1/8 fraction strip pieces: fill 2 whole strips.
+  - M: Take away 5 eighths. Count the pieces that are left.
+  - S: Draw 2 bars for 2 wholes. Split each bar into 8 equal parts. Shade all the parts.
+  - S: Cross out 5 eighths, from the end.
+  - S: So count the parts that are not crossed out and write the answer.
+- **youdo-2** (line): ★ Find 2 − 5/7 .
+  - M: Make 2 wholes with 1/7 fraction strip pieces: fill 2 whole strips.
+  - M: Take away 5 sevenths. Count the pieces that are left.
+  - S: Draw 2 bars for 2 wholes. Split each bar into 7 equal parts. Shade all the parts.
+  - S: Cross out 5 sevenths, from the end.
+  - S: So count the parts that are not crossed out and write the answer.
+- **youdo-4** (line): ★★ Find 3 − 8/5 .
+  - M: Make 3 wholes with 1/5 fraction strip pieces: fill 3 whole strips.
+  - M: Take away 8 fifths. Count the pieces that are left.
+  - S: Draw 3 bars for 3 wholes. Split each bar into 5 equal parts. Shade all the parts.
+  - S: Cross out 8 fifths, from the end.
+  - S: So count the parts that are not crossed out and write the answer.
+
+## g3-subtract-two-fractions
+- **ido-0** (full): Take away. Cross out 1 eighth.
+  - M: Make 7 eighths with 1/8 fraction strip pieces.
+  - M: Take away 1 eighth. Count the pieces that are left.
+  - S: Draw a bar in 8 equal parts. Shade 7 eighths.
+  - S: Cross out 1 eighth of the shaded parts, from the end.
+  - S: So count the shaded parts that are not crossed out and write the answer in eighths.
+- **wedo-0** (full): Take away. Cross out 2 fifths.
+  - M: Make 4 fifths with 1/5 fraction strip pieces.
+  - M: Take away 2 fifths. Count the pieces that are left.
+  - S: Draw a bar in 5 equal parts. Shade 4 fifths.
+  - S: Cross out 2 fifths of the shaded parts, from the end.
+  - S: So count the shaded parts that are not crossed out and write the answer in fifths.
+- **youdo-0** (line): ★ Take away. Cross out 1 fifth.
+  - M: Make 4 fifths with 1/5 fraction strip pieces.
+  - M: Take away 1 fifth. Count the pieces that are left.
+  - S: Draw a bar in 5 equal parts. Shade 4 fifths.
+  - S: Cross out 1 fifth of the shaded parts, from the end.
+  - S: So count the shaded parts that are not crossed out and write the answer in fifths.
+- **exit-0** (pill): Subtract. Then write it as a whole number.
+  - M: Make 11 sixths with 1/6 fraction strip pieces.
+  - M: Take away 5 sixths. Count the pieces that are left.
+  - S: Draw 2 bars, each in 6 equal parts: each bar is 1 whole. Shade 11 sixths.
+  - S: Cross out 5 sixths of the shaded parts, from the end.
+  - S: So count the shaded parts that are not crossed out and write the answer in sixths. Then write it as a whole number.
+- **exit-1** (pill): Subtract.
+  - M: Make 7 ninths with 1/9 fraction strip pieces.
+  - M: Take away 5 ninths. Count the pieces that are left.
+  - S: Draw a bar in 9 equal parts. Shade 7 ninths.
+  - S: Cross out 5 ninths of the shaded parts, from the end.
+  - S: So count the shaded parts that are not crossed out and write the answer in ninths.
+- **youdo-2** (line): ★ Shade 7 parts. Cross out 4 parts. Then subtract.
+  - M: Make 7 ninths with 1/9 fraction strip pieces.
+  - M: Take away 4 ninths. Count the pieces that are left.
+  - S: Draw a bar in 9 equal parts. Shade 7 ninths.
+  - S: Cross out 4 ninths of the shaded parts, from the end.
+  - S: So count the shaded parts that are not crossed out and write the answer in ninths.
+
+## g4-add-and-subtract-fractions-with-the-same-denominator
+- **ido-0** (full): Ali eats 2/5 of a bar. Sara eats 4/5 of a bar. Find how much they eat in all.
+  - M: Make 2 fifths and 4 fifths with 1/5 fraction strip pieces, one color for each. All the pieces are the same size.
+  - M: Join the pieces in a line under the 1 whole strip: fill 1 whole, then go on under a new strip. Count the fifths.
+  - S: Draw 2 bars, each in 5 equal parts: each bar is 1 whole. Shade 2 fifths in red.
+  - S: Shade 4 fifths more in blue, next to the red parts.
+  - S: So count all the shaded parts and write the total in fifths.
+- **ido-1** (full): Add three fractions. Write the answer as a mixed number.
+  - M: Make 3 eighths, 3 eighths and 7 eighths with 1/8 fraction strip pieces, one color for each. All the pieces are the same size.
+  - M: Join the pieces in a line under the 1 whole strip: fill 1 whole, then go on under a new strip. Count the eighths.
+  - S: Draw 2 bars, each in 8 equal parts: each bar is 1 whole. Shade 3 eighths in red.
+  - S: Shade 3 eighths more in blue and 7 eighths more in green, next to the red parts.
+  - S: So count all the shaded parts and write the total in eighths. Then write it as a mixed number.
+- **ido-2** (full): Subtract. Cross out the parts you take away.
+  - M: Make 11 eighths with 1/8 fraction strip pieces.
+  - M: Take away 2 eighths. Count the pieces that are left.
+  - S: Draw 2 bars, each in 8 equal parts: each bar is 1 whole. Shade 11 eighths.
+  - S: Cross out 2 eighths of the shaded parts, from the end.
+  - S: So count the shaded parts that are not crossed out and write the answer in eighths.
+- **wedo-0** (full): Add. Write the answer as a mixed number.
+  - M: Make 4 sevenths and 5 sevenths with 1/7 fraction strip pieces, one color for each. All the pieces are the same size.
+  - M: Join the pieces in a line under the 1 whole strip: fill 1 whole, then go on under a new strip. Count the sevenths.
+  - S: Draw 2 bars, each in 7 equal parts: each bar is 1 whole. Shade 4 sevenths in red.
+  - S: Shade 5 sevenths more in blue, next to the red parts.
+  - S: So count all the shaded parts and write the total in sevenths. Then write it as a mixed number.
+- **wedo-1** (line): Subtract. Cross out 1 fourth (quarter).
+  - M: Make 7 fourths with 1/4 fraction strip pieces.
+  - M: Take away 1 fourth. Count the pieces that are left.
+  - S: Draw 2 bars, each in 4 equal parts: each bar is 1 whole. Shade 7 fourths.
+  - S: Cross out 1 fourth of the shaded parts, from the end.
+  - S: So count the shaded parts that are not crossed out and write the answer in fourths.
+- **wedo-2** (line): Subtract from 1 whole.
+  - M: Make 1 whole with 1/5 fraction strip pieces: fill a 1 whole strip.
+  - M: Take away 3 fifths. Count the pieces that are left.
+  - S: Draw a bar for 1 whole. Split it into 5 equal parts. Shade all the parts.
+  - S: Cross out 3 fifths, from the end.
+  - S: So count the parts that are not crossed out and write the answer.
+- **youdo-0** (line): ★ Use the bars. Add.
+  - M: Make 3 fifths and 4 fifths with 1/5 fraction strip pieces, one color for each. All the pieces are the same size.
+  - M: Join the pieces in a line under the 1 whole strip: fill 1 whole, then go on under a new strip. Count the fifths.
+  - S: Draw 2 bars, each in 5 equal parts: each bar is 1 whole. Shade 3 fifths in red.
+  - S: Shade 4 fifths more in blue, next to the red parts.
+  - S: So count all the shaded parts and write the total in fifths.
+- **exit-0** (pill): Find 7/9 + 8/9 . Write the answer as a mixed number.
+  - M: Make 7 ninths and 8 ninths with 1/9 fraction strip pieces, one color for each. All the pieces are the same size.
+  - M: Join the pieces in a line under the 1 whole strip: fill 1 whole, then go on under a new strip. Count the ninths.
+  - S: Draw 2 bars, each in 9 equal parts: each bar is 1 whole. Shade 7 ninths in red.
+  - S: Shade 8 ninths more in blue, next to the red parts.
+  - S: So count all the shaded parts and write the total in ninths. Then write it as a mixed number.
+- **exit-1** (pill): Find 3 − 5/7 . Use the bars.
+  - M: Make 3 wholes with 1/7 fraction strip pieces: fill 3 whole strips.
+  - M: Take away 5 sevenths. Count the pieces that are left.
+  - S: Draw 3 bars for 3 wholes. Split each bar into 7 equal parts. Shade all the parts.
+  - S: Cross out 5 sevenths, from the end.
+  - S: So count the parts that are not crossed out and write the answer.
+- **youdo-1** (line): ★ Cross out 3 fifths. Subtract.
+  - M: Make 9 fifths with 1/5 fraction strip pieces.
+  - M: Take away 3 fifths. Count the pieces that are left.
+  - S: Draw 2 bars, each in 5 equal parts: each bar is 1 whole. Shade 9 fifths.
+  - S: Cross out 3 fifths of the shaded parts, from the end.
+  - S: So count the shaded parts that are not crossed out and write the answer in fifths.
+
+## g4-add-fractions-with-total-greater-than-1
+- **pre-0** (quick): 3/4 + 1/12 =
+  - S: Change to twelfths: split the fourths into equal parts so every bar has 12 equal parts. Then add the twelfths.
+- **ido-0** (full): Find 2/3 + 5/6 .
+  - M: Make 2 thirds and 5 sixths with fraction strip pieces. The pieces are not the same size.
+  - M: Change to one size first: cover each piece with 1/6 pieces.
+  - M: Now all the pieces are sixths. Join them and count.
+  - S: Draw a bar for each fraction, all the same length. Shade 2 thirds and 5 sixths.
+  - S: The parts are not the same size. Split the thirds into equal parts so every bar has 6 equal parts.
+  - S: Count the shaded sixths in each bar. Add them.
+  - S: So write the answer in sixths.
+- **ido-1** (full): Find 3/4 + 7/12 .
+  - M: Make 3 fourths and 7 twelfths with fraction strip pieces. The pieces are not the same size.
+  - M: Change to one size first: cover each piece with 1/12 pieces.
+  - M: Now all the pieces are twelfths. Join them and count.
+  - S: Draw a bar for each fraction, all the same length. Shade 3 fourths and 7 twelfths.
+  - S: The parts are not the same size. Split the fourths into equal parts so every bar has 12 equal parts.
+  - S: Count the shaded twelfths in each bar. Add them.
+  - S: So write the answer in twelfths.
+- **ido-2** (full): Find 11/20 + 4/5 .
+  - M: Make 11 twentieths and 4 fifths with fraction strip pieces. The pieces are not the same size.
+  - M: Change to one size first: cover each piece with 1/20 pieces.
+  - M: Now all the pieces are twentieths. Join them and count.
+  - S: Draw a bar for each fraction, all the same length. Shade 11 twentieths and 4 fifths.
+  - S: The parts are not the same size. Split the fifths into equal parts so every bar has 20 equal parts.
+  - S: Count the shaded twentieths in each bar. Add them.
+  - S: So write the answer in twentieths.
+- **wedo-0** (full): Find 1/2 + 3/4 .
+  - M: Make 1 half and 3 fourths with fraction strip pieces. The pieces are not the same size.
+  - M: Change to one size first: cover each piece with 1/4 pieces.
+  - M: Now all the pieces are fourths. Join them and count.
+  - S: Draw a bar for each fraction, all the same length. Shade 1 half and 3 fourths.
+  - S: The parts are not the same size. Split the halves into equal parts so every bar has 4 equal parts.
+  - S: Count the shaded fourths in each bar. Add them.
+  - S: So write the answer in fourths.
+- **wedo-1** (line): Find 4/5 + 7/10 .
+  - M: Make 4 fifths and 7 tenths with fraction strip pieces. The pieces are not the same size.
+  - M: Change to one size first: cover each piece with 1/10 pieces.
+  - M: Now all the pieces are tenths. Join them and count.
+  - S: Draw a bar for each fraction, all the same length. Shade 4 fifths and 7 tenths.
+  - S: The parts are not the same size. Split the fifths into equal parts so every bar has 10 equal parts.
+  - S: Count the shaded tenths in each bar. Add them.
+  - S: So write the answer in tenths.
+- **wedo-2** (line): Find 7/8 + 1/2 .
+  - M: Make 7 eighths and 1 half with fraction strip pieces. The pieces are not the same size.
+  - M: Change to one size first: cover each piece with 1/8 pieces.
+  - M: Now all the pieces are eighths. Join them and count.
+  - S: Draw a bar for each fraction, all the same length. Shade 7 eighths and 1 half.
+  - S: The parts are not the same size. Split the halves into equal parts so every bar has 8 equal parts.
+  - S: Count the shaded eighths in each bar. Add them.
+  - S: So write the answer in eighths.
+- **youdo-0** (line): ★ Find 1/2 + 5/8 .
+  - M: Make 1 half and 5 eighths with fraction strip pieces. The pieces are not the same size.
+  - M: Change to one size first: cover each piece with 1/8 pieces.
+  - M: Now all the pieces are eighths. Join them and count.
+  - S: Draw a bar for each fraction, all the same length. Shade 1 half and 5 eighths.
+  - S: The parts are not the same size. Split the halves into equal parts so every bar has 8 equal parts.
+  - S: Count the shaded eighths in each bar. Add them.
+  - S: So write the answer in eighths.
+- **youdo-1** (line): ★ Find 5/6 + 1/3 .
+  - M: Make 5 sixths and 1 third with fraction strip pieces. The pieces are not the same size.
+  - M: Change to one size first: cover each piece with 1/6 pieces.
+  - M: Now all the pieces are sixths. Join them and count.
+  - S: Draw a bar for each fraction, all the same length. Shade 5 sixths and 1 third.
+  - S: The parts are not the same size. Split the thirds into equal parts so every bar has 6 equal parts.
+  - S: Count the shaded sixths in each bar. Add them.
+  - S: So write the answer in sixths.
+- **youdo-3** (line): ★★ Find 5/6 + 5/12 .
+  - M: Make 5 sixths and 5 twelfths with fraction strip pieces. The pieces are not the same size.
+  - M: Change to one size first: cover each piece with 1/12 pieces.
+  - M: Now all the pieces are twelfths. Join them and count.
+  - S: Draw a bar for each fraction, all the same length. Shade 5 sixths and 5 twelfths.
+  - S: The parts are not the same size. Split the sixths into equal parts so every bar has 12 equal parts.
+  - S: Count the shaded twelfths in each bar. Add them.
+  - S: So write the answer in twelfths.
+- **youdo-6** (line): ★★★ Find 3/5 + 1/2 + 6/10 .
+  - M: Make 3 fifths, 1 half and 6 tenths with fraction strip pieces. The pieces are not the same size.
+  - M: Change to one size first: cover each piece with 1/10 pieces.
+  - M: Now all the pieces are tenths. Join them and count.
+  - S: Draw a bar for each fraction, all the same length. Shade 3 fifths, 1 half and 6 tenths.
+  - S: The parts are not the same size. Split the fifths and halves into equal parts so every bar has 10 equal parts.
+  - S: Count the shaded tenths in each bar. Add them.
+  - S: So write the answer in tenths.
+- **exit-0** (pill): Find 3/4 + 5/12 .
+  - M: Make 3 fourths and 5 twelfths with fraction strip pieces. The pieces are not the same size.
+  - M: Change to one size first: cover each piece with 1/12 pieces.
+  - M: Now all the pieces are twelfths. Join them and count.
+  - S: Draw a bar for each fraction, all the same length. Shade 3 fourths and 5 twelfths.
+  - S: The parts are not the same size. Split the fourths into equal parts so every bar has 12 equal parts.
+  - S: Count the shaded twelfths in each bar. Add them.
+  - S: So write the answer in twelfths.
+- **exit-1** (pill): Find 4/5 + 7/20 .
+  - M: Make 4 fifths and 7 twentieths with fraction strip pieces. The pieces are not the same size.
+  - M: Change to one size first: cover each piece with 1/20 pieces.
+  - M: Now all the pieces are twentieths. Join them and count.
+  - S: Draw a bar for each fraction, all the same length. Shade 4 fifths and 7 twentieths.
+  - S: The parts are not the same size. Split the fifths into equal parts so every bar has 20 equal parts.
+  - S: Count the shaded twentieths in each bar. Add them.
+  - S: So write the answer in twentieths.
+- **youdo-2** (line): ★ Find 3/5 + 7/10 .
+  - M: Make 3 fifths and 7 tenths with fraction strip pieces. The pieces are not the same size.
+  - M: Change to one size first: cover each piece with 1/10 pieces.
+  - M: Now all the pieces are tenths. Join them and count.
+  - S: Draw a bar for each fraction, all the same length. Shade 3 fifths and 7 tenths.
+  - S: The parts are not the same size. Split the fifths into equal parts so every bar has 10 equal parts.
+  - S: Count the shaded tenths in each bar. Add them.
+  - S: So write the answer in tenths.
+- **youdo-4** (line): ★★ Find 7/9 + 2/3 .
+  - M: Make 7 ninths and 2 thirds with fraction strip pieces. The pieces are not the same size.
+  - M: Change to one size first: cover each piece with 1/9 pieces.
+  - M: Now all the pieces are ninths. Join them and count.
+  - S: Draw a bar for each fraction, all the same length. Shade 7 ninths and 2 thirds.
+  - S: The parts are not the same size. Split the thirds into equal parts so every bar has 9 equal parts.
+  - S: Count the shaded ninths in each bar. Add them.
+  - S: So write the answer in ninths.
+
+## g4-add-fractions-within-1
+- **pre-1** (quick): 2/6 + 1/6 =
+  - S: Shade 2 sixths and then 1 sixth more on bars of 6 equal parts. Count the shaded parts.
+- **ido-0** (full): Find 1/3 + 1/6 .
+  - M: Make 1 third and 1 sixth with fraction strip pieces. The pieces are not the same size.
+  - M: Change to one size first: cover each piece with 1/6 pieces.
+  - M: Now all the pieces are sixths. Join them and count.
+  - S: Draw a bar for each fraction, all the same length. Shade 1 third and 1 sixth.
+  - S: The parts are not the same size. Split the thirds into equal parts so every bar has 6 equal parts.
+  - S: Count the shaded sixths in each bar. Add them.
+  - S: So write the answer in sixths.
+- **ido-1** (full): Find 3/4 + 1/12 .
+  - M: Make 3 fourths and 1 twelfth with fraction strip pieces. The pieces are not the same size.
+  - M: Change to one size first: cover each piece with 1/12 pieces.
+  - M: Now all the pieces are twelfths. Join them and count.
+  - S: Draw a bar for each fraction, all the same length. Shade 3 fourths and 1 twelfth.
+  - S: The parts are not the same size. Split the fourths into equal parts so every bar has 12 equal parts.
+  - S: Count the shaded twelfths in each bar. Add them.
+  - S: So write the answer in twelfths.
+- **ido-2** (full): Find 7/20 + 2/5 .
+  - M: Make 7 twentieths and 2 fifths with fraction strip pieces. The pieces are not the same size.
+  - M: Change to one size first: cover each piece with 1/20 pieces.
+  - M: Now all the pieces are twentieths. Join them and count.
+  - S: Draw a bar for each fraction, all the same length. Shade 7 twentieths and 2 fifths.
+  - S: The parts are not the same size. Split the fifths into equal parts so every bar has 20 equal parts.
+  - S: Count the shaded twentieths in each bar. Add them.
+  - S: So write the answer in twentieths.
+- **wedo-0** (full): Find 1/4 + 3/8 .
+  - M: Make 1 fourth and 3 eighths with fraction strip pieces. The pieces are not the same size.
+  - M: Change to one size first: cover each piece with 1/8 pieces.
+  - M: Now all the pieces are eighths. Join them and count.
+  - S: Draw a bar for each fraction, all the same length. Shade 1 fourth and 3 eighths.
+  - S: The parts are not the same size. Split the fourths into equal parts so every bar has 8 equal parts.
+  - S: Count the shaded eighths in each bar. Add them.
+  - S: So write the answer in eighths.
+- **wedo-1** (line): Find 2/5 + 3/10 .
+  - M: Make 2 fifths and 3 tenths with fraction strip pieces. The pieces are not the same size.
+  - M: Change to one size first: cover each piece with 1/10 pieces.
+  - M: Now all the pieces are tenths. Join them and count.
+  - S: Draw a bar for each fraction, all the same length. Shade 2 fifths and 3 tenths.
+  - S: The parts are not the same size. Split the fifths into equal parts so every bar has 10 equal parts.
+  - S: Count the shaded tenths in each bar. Add them.
+  - S: So write the answer in tenths.
+- **wedo-2** (line): Find 1/3 + 1/9 .
+  - M: Make 1 third and 1 ninth with fraction strip pieces. The pieces are not the same size.
+  - M: Change to one size first: cover each piece with 1/9 pieces.
+  - M: Now all the pieces are ninths. Join them and count.
+  - S: Draw a bar for each fraction, all the same length. Shade 1 third and 1 ninth.
+  - S: The parts are not the same size. Split the thirds into equal parts so every bar has 9 equal parts.
+  - S: Count the shaded ninths in each bar. Add them.
+  - S: So write the answer in ninths.
+- **youdo-0** (line): ★ Find 1/2 + 1/4 .
+  - M: Make 1 half and 1 fourth with fraction strip pieces. The pieces are not the same size.
+  - M: Change to one size first: cover each piece with 1/4 pieces.
+  - M: Now all the pieces are fourths. Join them and count.
+  - S: Draw a bar for each fraction, all the same length. Shade 1 half and 1 fourth.
+  - S: The parts are not the same size. Split the halves into equal parts so every bar has 4 equal parts.
+  - S: Count the shaded fourths in each bar. Add them.
+  - S: So write the answer in fourths.
+- **youdo-1** (line): ★ Find 1/5 + 2/10 .
+  - M: Make 1 fifth and 2 tenths with fraction strip pieces. The pieces are not the same size.
+  - M: Change to one size first: cover each piece with 1/10 pieces.
+  - M: Now all the pieces are tenths. Join them and count.
+  - S: Draw a bar for each fraction, all the same length. Shade 1 fifth and 2 tenths.
+  - S: The parts are not the same size. Split the fifths into equal parts so every bar has 10 equal parts.
+  - S: Count the shaded tenths in each bar. Add them.
+  - S: So write the answer in tenths.
+- **youdo-3** (line): ★★ Find 3/8 + 1/4 .
+  - M: Make 3 eighths and 1 fourth with fraction strip pieces. The pieces are not the same size.
+  - M: Change to one size first: cover each piece with 1/8 pieces.
+  - M: Now all the pieces are eighths. Join them and count.
+  - S: Draw a bar for each fraction, all the same length. Shade 3 eighths and 1 fourth.
+  - S: The parts are not the same size. Split the fourths into equal parts so every bar has 8 equal parts.
+  - S: Count the shaded eighths in each bar. Add them.
+  - S: So write the answer in eighths.
+- **exit-0** (pill): Find 1/4 + 1/8 .
+  - M: Make 1 fourth and 1 eighth with fraction strip pieces. The pieces are not the same size.
+  - M: Change to one size first: cover each piece with 1/8 pieces.
+  - M: Now all the pieces are eighths. Join them and count.
+  - S: Draw a bar for each fraction, all the same length. Shade 1 fourth and 1 eighth.
+  - S: The parts are not the same size. Split the fourths into equal parts so every bar has 8 equal parts.
+  - S: Count the shaded eighths in each bar. Add them.
+  - S: So write the answer in eighths.
+- **exit-1** (pill): Find 2/3 + 2/9 .
+  - M: Make 2 thirds and 2 ninths with fraction strip pieces. The pieces are not the same size.
+  - M: Change to one size first: cover each piece with 1/9 pieces.
+  - M: Now all the pieces are ninths. Join them and count.
+  - S: Draw a bar for each fraction, all the same length. Shade 2 thirds and 2 ninths.
+  - S: The parts are not the same size. Split the thirds into equal parts so every bar has 9 equal parts.
+  - S: Count the shaded ninths in each bar. Add them.
+  - S: So write the answer in ninths.
+- **youdo-2** (line): ★ Find 2/3 + 1/6 .
+  - M: Make 2 thirds and 1 sixth with fraction strip pieces. The pieces are not the same size.
+  - M: Change to one size first: cover each piece with 1/6 pieces.
+  - M: Now all the pieces are sixths. Join them and count.
+  - S: Draw a bar for each fraction, all the same length. Shade 2 thirds and 1 sixth.
+  - S: The parts are not the same size. Split the thirds into equal parts so every bar has 6 equal parts.
+  - S: Count the shaded sixths in each bar. Add them.
+  - S: So write the answer in sixths.
+- **youdo-4** (line): ★★ Find 1/6 + 1/2 .
+  - M: Make 1 sixth and 1 half with fraction strip pieces. The pieces are not the same size.
+  - M: Change to one size first: cover each piece with 1/6 pieces.
+  - M: Now all the pieces are sixths. Join them and count.
+  - S: Draw a bar for each fraction, all the same length. Shade 1 sixth and 1 half.
+  - S: The parts are not the same size. Split the halves into equal parts so every bar has 6 equal parts.
+  - S: Count the shaded sixths in each bar. Add them.
+  - S: So write the answer in sixths.
+- **youdo-5** (line): ★★ A jug has 1/4 liter. Ali adds 5/8 liter. Find the total.
+  - M: Make 1 fourth and 5 eighths with fraction strip pieces. The pieces are not the same size.
+  - M: Change to one size first: cover each piece with 1/8 pieces.
+  - M: Now all the pieces are eighths. Join them and count.
+  - S: Draw a bar for each fraction, all the same length. Shade 1 fourth and 5 eighths.
+  - S: The parts are not the same size. Split the fourths into equal parts so every bar has 8 equal parts.
+  - S: Count the shaded eighths in each bar. Add them.
+  - S: So write the answer in eighths.
+
+## g4-decompose-a-fraction-into-a-sum-of-fractions-equations-and-drawings
+- **ido-0** (full): Decompose 3/8 in two ways. Each color is one part.
+  - M: Make 3 eighths with 1/8 fraction strip pieces.
+  - M: Split the pieces into groups. Each group is one part of the sum. Then split them a different way.
+  - S: Draw a bar in 8 equal parts. Shade 3 parts.
+  - S: Color the shaded parts in 2 colors. Each color is one part of the sum. Then color them a different way.
+  - S: So write the 2 sums.
+- **ido-2** (full): Decompose 2 1/8 into wholes and eighths.
+  - M: Make 2 wholes and 1 eighth with 1/8 fraction strip pieces. Fill each 1 whole strip with pieces.
+  - M: Count the pieces in each whole. Count the pieces that are left.
+  - S: Draw 2 bars for the wholes and 1 bar for the eighths. Split each bar into 8 equal parts. Shade the whole bars and 1 eighth.
+  - S: Each full bar is 1 whole. Count its parts.
+  - S: So write the sum: each whole, then the eighths.
+- **wedo-0** (full): Color 5/6 in two colors. Write the sum.
+  - M: Make 5 sixths with 1/6 fraction strip pieces.
+  - M: Split the pieces into groups. Each group is one part of the sum.
+  - S: Draw a bar in 6 equal parts. Shade 5 parts.
+  - S: Color the shaded parts in 2 colors. Each color is one part of the sum.
+  - S: So write the sum.
+- **youdo-3** (line): ★★ Write 4/5 as a sum of unit fractions.
+  - M: Make 4 fifths with 1/5 fraction strip pieces.
+  - M: Each piece is 1 fifth. Count the pieces.
+  - S: Draw a bar in 5 equal parts. Shade 4 parts.
+  - S: Each shaded part is 1 fifth: one part of the sum.
+  - S: So write the sum.
+- **youdo-6** (line): ★★★ Decompose 2 3/5 . Use the bars.
+  - M: Make 2 wholes and 3 fifths with 1/5 fraction strip pieces. Fill each 1 whole strip with pieces.
+  - M: Count the pieces in each whole. Count the pieces that are left.
+  - S: Draw 2 bars for the wholes and 1 bar for the fifths. Split each bar into 5 equal parts. Shade the whole bars and 3 fifths.
+  - S: Each full bar is 1 whole. Count its parts.
+  - S: So write the sum: each whole, then the fifths.
+- **exit-0** (pill): Write 4/6 as a sum in two different ways.
+  - M: Make 4 sixths with 1/6 fraction strip pieces.
+  - M: Split the pieces into groups. Each group is one part of the sum. Then split them a different way.
+  - S: Draw a bar in 6 equal parts. Shade 4 parts.
+  - S: Color the shaded parts in 2 colors. Each color is one part of the sum. Then color them a different way.
+  - S: So write the 2 sums.
+- **youdo-4** (line): ★★ Write 5/7 in two different ways. Use the bar to help.
+  - M: Make 5 sevenths with 1/7 fraction strip pieces.
+  - M: Split the pieces into groups. Each group is one part of the sum. Then split them a different way.
+  - S: Draw a bar in 7 equal parts. Shade 5 parts.
+  - S: Color the shaded parts in 2 colors. Each color is one part of the sum. Then color them a different way.
+  - S: So write the 2 sums.
+
+## g4-subtract-fractions
+- **pre-0** (quick): 7/10 − 3/10 =
+  - S: Shade 7 tenths on bars of 10 equal parts. Cross out 3 tenths. Count the shaded parts that are left.
+- **ido-0** (full): Find 3/4 − 3/8 .
+  - M: Make 3 fourths and 3 eighths with fraction strip pieces. The pieces are not the same size.
+  - M: Change to one size first: cover each piece with 1/8 pieces.
+  - M: Now all the pieces are eighths. Take away the pieces of the bottom row from the top row. Count what is left.
+  - S: Draw a bar for each fraction, all the same length. Shade 3 fourths and 3 eighths.
+  - S: The parts are not the same size. Split the fourths into equal parts so every bar has 8 equal parts.
+  - S: Count the shaded eighths in each bar. Take the bottom number away from the top number.
+  - S: So write the answer in eighths.
+- **ido-1** (full): Find 9/15 − 1/5 .
+  - M: Make 9 fifteenths and 1 fifth with fraction strip pieces. The pieces are not the same size.
+  - M: Change to one size first: cover each piece with 1/15 pieces.
+  - M: Now all the pieces are fifteenths. Take away the pieces of the bottom row from the top row. Count what is left.
+  - S: Draw a bar for each fraction, all the same length. Shade 9 fifteenths and 1 fifth.
+  - S: The parts are not the same size. Split the fifths into equal parts so every bar has 15 equal parts.
+  - S: Count the shaded fifteenths in each bar. Take the bottom number away from the top number.
+  - S: So write the answer in fifteenths.
+- **ido-2** (full): Find the difference between 7/10 and 1/5 .
+  - M: Make 7 tenths and 1 fifth with fraction strip pieces. The pieces are not the same size.
+  - M: Change to one size first: cover each piece with 1/10 pieces.
+  - M: Now all the pieces are tenths. Take away the pieces of the bottom row from the top row. Count what is left.
+  - S: Draw a bar for each fraction, all the same length. Shade 7 tenths and 1 fifth.
+  - S: The parts are not the same size. Split the fifths into equal parts so every bar has 10 equal parts.
+  - S: Count the shaded tenths in each bar. Take the bottom number away from the top number.
+  - S: So write the answer in tenths.
+- **wedo-0** (full): Find 5/6 − 1/3 .
+  - M: Make 5 sixths and 1 third with fraction strip pieces. The pieces are not the same size.
+  - M: Change to one size first: cover each piece with 1/6 pieces.
+  - M: Now all the pieces are sixths. Take away the pieces of the bottom row from the top row. Count what is left.
+  - S: Draw a bar for each fraction, all the same length. Shade 5 sixths and 1 third.
+  - S: The parts are not the same size. Split the thirds into equal parts so every bar has 6 equal parts.
+  - S: Count the shaded sixths in each bar. Take the bottom number away from the top number.
+  - S: So write the answer in sixths.
+- **wedo-1** (line): Find 7/8 − 1/4 .
+  - M: Make 7 eighths and 1 fourth with fraction strip pieces. The pieces are not the same size.
+  - M: Change to one size first: cover each piece with 1/8 pieces.
+  - M: Now all the pieces are eighths. Take away the pieces of the bottom row from the top row. Count what is left.
+  - S: Draw a bar for each fraction, all the same length. Shade 7 eighths and 1 fourth.
+  - S: The parts are not the same size. Split the fourths into equal parts so every bar has 8 equal parts.
+  - S: Count the shaded eighths in each bar. Take the bottom number away from the top number.
+  - S: So write the answer in eighths.
+- **wedo-2** (line): Find 11/12 − 2/3 .
+  - M: Make 11 twelfths and 2 thirds with fraction strip pieces. The pieces are not the same size.
+  - M: Change to one size first: cover each piece with 1/12 pieces.
+  - M: Now all the pieces are twelfths. Take away the pieces of the bottom row from the top row. Count what is left.
+  - S: Draw a bar for each fraction, all the same length. Shade 11 twelfths and 2 thirds.
+  - S: The parts are not the same size. Split the thirds into equal parts so every bar has 12 equal parts.
+  - S: Count the shaded twelfths in each bar. Take the bottom number away from the top number.
+  - S: So write the answer in twelfths.
+- **youdo-0** (line): ★ Find 5/6 − 2/3 .
+  - M: Make 5 sixths and 2 thirds with fraction strip pieces. The pieces are not the same size.
+  - M: Change to one size first: cover each piece with 1/6 pieces.
+  - M: Now all the pieces are sixths. Take away the pieces of the bottom row from the top row. Count what is left.
+  - S: Draw a bar for each fraction, all the same length. Shade 5 sixths and 2 thirds.
+  - S: The parts are not the same size. Split the thirds into equal parts so every bar has 6 equal parts.
+  - S: Count the shaded sixths in each bar. Take the bottom number away from the top number.
+  - S: So write the answer in sixths.
+- **youdo-1** (line): ★ Find 7/8 − 3/4 .
+  - M: Make 7 eighths and 3 fourths with fraction strip pieces. The pieces are not the same size.
+  - M: Change to one size first: cover each piece with 1/8 pieces.
+  - M: Now all the pieces are eighths. Take away the pieces of the bottom row from the top row. Count what is left.
+  - S: Draw a bar for each fraction, all the same length. Shade 7 eighths and 3 fourths.
+  - S: The parts are not the same size. Split the fourths into equal parts so every bar has 8 equal parts.
+  - S: Count the shaded eighths in each bar. Take the bottom number away from the top number.
+  - S: So write the answer in eighths.
+- **youdo-2** (line): ★ Find 9/10 − 2/5 .
+  - M: Make 9 tenths and 2 fifths with fraction strip pieces. The pieces are not the same size.
+  - M: Change to one size first: cover each piece with 1/10 pieces.
+  - M: Now all the pieces are tenths. Take away the pieces of the bottom row from the top row. Count what is left.
+  - S: Draw a bar for each fraction, all the same length. Shade 9 tenths and 2 fifths.
+  - S: The parts are not the same size. Split the fifths into equal parts so every bar has 10 equal parts.
+  - S: Count the shaded tenths in each bar. Take the bottom number away from the top number.
+  - S: So write the answer in tenths.
+- **youdo-3** (line): ★★ Find 4/5 − 3/20 .
+  - M: Make 4 fifths and 3 twentieths with fraction strip pieces. The pieces are not the same size.
+  - M: Change to one size first: cover each piece with 1/20 pieces.
+  - M: Now all the pieces are twentieths. Take away the pieces of the bottom row from the top row. Count what is left.
+  - S: Draw a bar for each fraction, all the same length. Shade 4 fifths and 3 twentieths.
+  - S: The parts are not the same size. Split the fifths into equal parts so every bar has 20 equal parts.
+  - S: Count the shaded twentieths in each bar. Take the bottom number away from the top number.
+  - S: So write the answer in twentieths.
+- **youdo-6** (line): ★★★ Jassim walks 7/9 km to school. Aisha walks 2/3 km. How much further does Jassim walk?
+  - M: Make 7 ninths and 2 thirds with fraction strip pieces. The pieces are not the same size.
+  - M: Change to one size first: cover each piece with 1/9 pieces.
+  - M: Now all the pieces are ninths. Take away the pieces of the bottom row from the top row. Count what is left.
+  - S: Draw a bar for each fraction, all the same length. Shade 7 ninths and 2 thirds.
+  - S: The parts are not the same size. Split the thirds into equal parts so every bar has 9 equal parts.
+  - S: Count the shaded ninths in each bar. Take the bottom number away from the top number.
+  - S: So write the answer in ninths.
+- **exit-0** (pill): Find 4/6 − 1/3 .
+  - M: Make 4 sixths and 1 third with fraction strip pieces. The pieces are not the same size.
+  - M: Change to one size first: cover each piece with 1/6 pieces.
+  - M: Now all the pieces are sixths. Take away the pieces of the bottom row from the top row. Count what is left.
+  - S: Draw a bar for each fraction, all the same length. Shade 4 sixths and 1 third.
+  - S: The parts are not the same size. Split the thirds into equal parts so every bar has 6 equal parts.
+  - S: Count the shaded sixths in each bar. Take the bottom number away from the top number.
+  - S: So write the answer in sixths.
+
+## g5-add-and-subtract-any-two-fractions
+- **pre-2** (quick): 5/8 + 1/4 =
+  - S: Change to eighths: split the fourths into equal parts so every bar has 8 equal parts. Then add the eighths.
+- **ido-0** (full): Find 1/3 + 1/4 .
+  - M: Make 1 third and 1 fourth with fraction strip pieces. The pieces are not the same size.
+  - M: Change to one size first: cover each piece with 1/12 pieces.
+  - M: Now all the pieces are twelfths. Join them and count.
+  - S: Draw a bar for each fraction, all the same length. Shade 1 third and 1 fourth.
+  - S: The parts are not the same size. Split the thirds and fourths into equal parts so every bar has 12 equal parts. 12 is in the 3 and 4 times tables.
+  - S: Count the shaded twelfths in each bar. Add them.
+  - S: So write the answer in twelfths.
+- **ido-1** (full): Find 1/4 + 5/6 .
+  - M: Make 1 fourth and 5 sixths with fraction strip pieces. The pieces are not the same size.
+  - M: Change to one size first: cover each piece with 1/12 pieces.
+  - M: Now all the pieces are twelfths. Join them and count.
+  - S: Draw a bar for each fraction, all the same length. Shade 1 fourth and 5 sixths.
+  - S: The parts are not the same size. Split the fourths and sixths into equal parts so every bar has 12 equal parts. 12 is in the 4 and 6 times tables.
+  - S: Count the shaded twelfths in each bar. Add them.
+  - S: So write the answer in twelfths.
+- **ido-2** (full): Find 3/4 − 2/5 .
+  - M: Make 3 fourths and 2 fifths with fraction strip pieces. The pieces are not the same size.
+  - M: Change to one size first: cover each piece with 1/20 pieces.
+  - M: Now all the pieces are twentieths. Take away the pieces of the bottom row from the top row. Count what is left.
+  - S: Draw a bar for each fraction, all the same length. Shade 3 fourths and 2 fifths.
+  - S: The parts are not the same size. Split the fourths and fifths into equal parts so every bar has 20 equal parts. 20 is in the 4 and 5 times tables.
+  - S: Count the shaded twentieths in each bar. Take the bottom number away from the top number.
+  - S: So write the answer in twentieths.
+- **wedo-0** (full): Find 2/3 + 1/5 .
+  - M: Make 2 thirds and 1 fifth with fraction strip pieces. The pieces are not the same size.
+  - M: Change to one size first: cover each piece with 1/15 pieces.
+  - M: Now all the pieces are fifteenths. Join them and count.
+  - S: Draw a bar for each fraction, all the same length. Shade 2 thirds and 1 fifth.
+  - S: The parts are not the same size. Split the thirds and fifths into equal parts so every bar has 15 equal parts. 15 is in the 3 and 5 times tables.
+  - S: Count the shaded fifteenths in each bar. Add them.
+  - S: So write the answer in fifteenths.
+- **wedo-1** (line): Find 5/6 − 1/4 .
+  - M: Make 5 sixths and 1 fourth with fraction strip pieces. The pieces are not the same size.
+  - M: Change to one size first: cover each piece with 1/12 pieces.
+  - M: Now all the pieces are twelfths. Take away the pieces of the bottom row from the top row. Count what is left.
+  - S: Draw a bar for each fraction, all the same length. Shade 5 sixths and 1 fourth.
+  - S: The parts are not the same size. Split the sixths and fourths into equal parts so every bar has 12 equal parts. 12 is in the 6 and 4 times tables.
+  - S: Count the shaded twelfths in each bar. Take the bottom number away from the top number.
+  - S: So write the answer in twelfths.
+- **youdo-0** (line): ★ Find 1/2 + 1/3 .
+  - M: Make 1 half and 1 third with fraction strip pieces. The pieces are not the same size.
+  - M: Change to one size first: cover each piece with 1/6 pieces.
+  - M: Now all the pieces are sixths. Join them and count.
+  - S: Draw a bar for each fraction, all the same length. Shade 1 half and 1 third.
+  - S: The parts are not the same size. Split the halves and thirds into equal parts so every bar has 6 equal parts. 6 is in the 2 and 3 times tables.
+  - S: Count the shaded sixths in each bar. Add them.
+  - S: So write the answer in sixths.
+- **youdo-1** (line): ★ Find 3/4 − 1/3 .
+  - M: Make 3 fourths and 1 third with fraction strip pieces. The pieces are not the same size.
+  - M: Change to one size first: cover each piece with 1/12 pieces.
+  - M: Now all the pieces are twelfths. Take away the pieces of the bottom row from the top row. Count what is left.
+  - S: Draw a bar for each fraction, all the same length. Shade 3 fourths and 1 third.
+  - S: The parts are not the same size. Split the fourths and thirds into equal parts so every bar has 12 equal parts. 12 is in the 4 and 3 times tables.
+  - S: Count the shaded twelfths in each bar. Take the bottom number away from the top number.
+  - S: So write the answer in twelfths.
+- **youdo-3** (line): ★★ Find 1/4 + 5/6 .
+  - M: Make 1 fourth and 5 sixths with fraction strip pieces. The pieces are not the same size.
+  - M: Change to one size first: cover each piece with 1/12 pieces.
+  - M: Now all the pieces are twelfths. Join them and count.
+  - S: Draw a bar for each fraction, all the same length. Shade 1 fourth and 5 sixths.
+  - S: The parts are not the same size. Split the fourths and sixths into equal parts so every bar has 12 equal parts. 12 is in the 4 and 6 times tables.
+  - S: Count the shaded twelfths in each bar. Add them.
+  - S: So write the answer in twelfths.
+- **exit-0** (pill): Find 1/5 + 3/4 .
+  - M: Make 1 fifth and 3 fourths with fraction strip pieces. The pieces are not the same size.
+  - M: Change to one size first: cover each piece with 1/20 pieces.
+  - M: Now all the pieces are twentieths. Join them and count.
+  - S: Draw a bar for each fraction, all the same length. Shade 1 fifth and 3 fourths.
+  - S: The parts are not the same size. Split the fifths and fourths into equal parts so every bar has 20 equal parts. 20 is in the 5 and 4 times tables.
+  - S: Count the shaded twentieths in each bar. Add them.
+  - S: So write the answer in twentieths.
+- **exit-1** (pill): Find 2/3 + 3/4 .
+  - M: Make 2 thirds and 3 fourths with fraction strip pieces. The pieces are not the same size.
+  - M: Change to one size first: cover each piece with 1/12 pieces.
+  - M: Now all the pieces are twelfths. Join them and count.
+  - S: Draw a bar for each fraction, all the same length. Shade 2 thirds and 3 fourths.
+  - S: The parts are not the same size. Split the thirds and fourths into equal parts so every bar has 12 equal parts. 12 is in the 3 and 4 times tables.
+  - S: Count the shaded twelfths in each bar. Add them.
+  - S: So write the answer in twelfths.
+- **youdo-4** (line): ★★ Find 7/8 − 2/3 .
+  - M: Make 7 eighths and 2 thirds with fraction strip pieces. The pieces are not the same size.
+  - M: Change to one size first: cover each piece with 1/24 pieces.
+  - M: Now all the pieces are twenty-fourths. Take away the pieces of the bottom row from the top row. Count what is left.
+  - S: Draw a bar for each fraction, all the same length. Shade 7 eighths and 2 thirds.
+  - S: The parts are not the same size. Split the eighths and thirds into equal parts so every bar has 24 equal parts. 24 is in the 8 and 3 times tables.
+  - S: Count the shaded twenty-fourths in each bar. Take the bottom number away from the top number.
+  - S: So write the answer in twenty-fourths.
+- **youdo-5** (line): ★★ Noor drinks 1/5 l of milk and 3/4 l of water. Find how much she drinks in all.
+  - M: Make 1 fifth and 3 fourths with fraction strip pieces. The pieces are not the same size.
+  - M: Change to one size first: cover each piece with 1/20 pieces.
+  - M: Now all the pieces are twentieths. Join them and count.
+  - S: Draw a bar for each fraction, all the same length. Shade 1 fifth and 3 fourths.
+  - S: The parts are not the same size. Split the fifths and fourths into equal parts so every bar has 20 equal parts. 20 is in the 5 and 4 times tables.
+  - S: Count the shaded twentieths in each bar. Add them.
+  - S: So write the answer in twentieths.
+
+## g5-add-and-subtract-simple-fractions
+- **pre-0** (quick): 7/9 − 4/9 =
+  - S: Shade 7 ninths on bars of 9 equal parts. Cross out 4 ninths. Count the shaded parts that are left.
+- **ido-0** (full): Find 1/5 + 3/10 .
+  - M: Make 1 fifth and 3 tenths with fraction strip pieces. The pieces are not the same size.
+  - M: Change to one size first: cover each piece with 1/10 pieces.
+  - M: Now all the pieces are tenths. Join them and count.
+  - S: Draw a bar for each fraction, all the same length. Shade 1 fifth and 3 tenths.
+  - S: The parts are not the same size. Split the fifths into equal parts so every bar has 10 equal parts.
+  - S: Count the shaded tenths in each bar. Add them.
+  - S: So write the answer in tenths.
+- **ido-1** (full): Find 7/12 − 1/4 .
+  - M: Make 7 twelfths and 1 fourth with fraction strip pieces. The pieces are not the same size.
+  - M: Change to one size first: cover each piece with 1/12 pieces.
+  - M: Now all the pieces are twelfths. Take away the pieces of the bottom row from the top row. Count what is left.
+  - S: Draw a bar for each fraction, all the same length. Shade 7 twelfths and 1 fourth.
+  - S: The parts are not the same size. Split the fourths into equal parts so every bar has 12 equal parts.
+  - S: Count the shaded twelfths in each bar. Take the bottom number away from the top number.
+  - S: So write the answer in twelfths.
+- **ido-2** (full): Find 7/12 + 1/4 .
+  - M: Make 7 twelfths and 1 fourth with fraction strip pieces. The pieces are not the same size.
+  - M: Change to one size first: cover each piece with 1/12 pieces.
+  - M: Now all the pieces are twelfths. Join them and count.
+  - S: Draw a bar for each fraction, all the same length. Shade 7 twelfths and 1 fourth.
+  - S: The parts are not the same size. Split the fourths into equal parts so every bar has 12 equal parts.
+  - S: Count the shaded twelfths in each bar. Add them.
+  - S: So write the answer in twelfths.
+- **wedo-0** (full): Find 1/3 + 1/6 .
+  - M: Make 1 third and 1 sixth with fraction strip pieces. The pieces are not the same size.
+  - M: Change to one size first: cover each piece with 1/6 pieces.
+  - M: Now all the pieces are sixths. Join them and count.
+  - S: Draw a bar for each fraction, all the same length. Shade 1 third and 1 sixth.
+  - S: The parts are not the same size. Split the thirds into equal parts so every bar has 6 equal parts.
+  - S: Count the shaded sixths in each bar. Add them.
+  - S: So write the answer in sixths.
+- **wedo-1** (line): Find 5/8 − 1/4 .
+  - M: Make 5 eighths and 1 fourth with fraction strip pieces. The pieces are not the same size.
+  - M: Change to one size first: cover each piece with 1/8 pieces.
+  - M: Now all the pieces are eighths. Take away the pieces of the bottom row from the top row. Count what is left.
+  - S: Draw a bar for each fraction, all the same length. Shade 5 eighths and 1 fourth.
+  - S: The parts are not the same size. Split the fourths into equal parts so every bar has 8 equal parts.
+  - S: Count the shaded eighths in each bar. Take the bottom number away from the top number.
+  - S: So write the answer in eighths.
+- **youdo-0** (line): ★ Find 1/2 + 1/4 .
+  - M: Make 1 half and 1 fourth with fraction strip pieces. The pieces are not the same size.
+  - M: Change to one size first: cover each piece with 1/4 pieces.
+  - M: Now all the pieces are fourths. Join them and count.
+  - S: Draw a bar for each fraction, all the same length. Shade 1 half and 1 fourth.
+  - S: The parts are not the same size. Split the halves into equal parts so every bar has 4 equal parts.
+  - S: Count the shaded fourths in each bar. Add them.
+  - S: So write the answer in fourths.
+- **youdo-1** (line): ★ Find 3/4 − 1/8 .
+  - M: Make 3 fourths and 1 eighth with fraction strip pieces. The pieces are not the same size.
+  - M: Change to one size first: cover each piece with 1/8 pieces.
+  - M: Now all the pieces are eighths. Take away the pieces of the bottom row from the top row. Count what is left.
+  - S: Draw a bar for each fraction, all the same length. Shade 3 fourths and 1 eighth.
+  - S: The parts are not the same size. Split the fourths into equal parts so every bar has 8 equal parts.
+  - S: Count the shaded eighths in each bar. Take the bottom number away from the top number.
+  - S: So write the answer in eighths.
+- **youdo-3** (line): ★★ Find 5/6 − 1/3 .
+  - M: Make 5 sixths and 1 third with fraction strip pieces. The pieces are not the same size.
+  - M: Change to one size first: cover each piece with 1/6 pieces.
+  - M: Now all the pieces are sixths. Take away the pieces of the bottom row from the top row. Count what is left.
+  - S: Draw a bar for each fraction, all the same length. Shade 5 sixths and 1 third.
+  - S: The parts are not the same size. Split the thirds into equal parts so every bar has 6 equal parts.
+  - S: Count the shaded sixths in each bar. Take the bottom number away from the top number.
+  - S: So write the answer in sixths.
+- **youdo-6** (line): ★★★ Find 1/2 − 3/16 − 1/4 .
+  - M: Make 1 half, 3 sixteenths and 1 fourth with fraction strip pieces. The pieces are not the same size.
+  - M: Change to one size first: cover each piece with 1/16 pieces.
+  - M: Now all the pieces are sixteenths. Take away the pieces of the other rows from the top row. Count what is left.
+  - S: Draw a bar for each fraction, all the same length. Shade 1 half, 3 sixteenths and 1 fourth.
+  - S: The parts are not the same size. Split the halves and fourths into equal parts so every bar has 16 equal parts.
+  - S: Count the shaded sixteenths in each bar. Take the other numbers away from the top number.
+  - S: So write the answer in sixteenths.
+- **exit-0** (pill): Find 1/3 + 7/12 .
+  - M: Make 1 third and 7 twelfths with fraction strip pieces. The pieces are not the same size.
+  - M: Change to one size first: cover each piece with 1/12 pieces.
+  - M: Now all the pieces are twelfths. Join them and count.
+  - S: Draw a bar for each fraction, all the same length. Shade 1 third and 7 twelfths.
+  - S: The parts are not the same size. Split the thirds into equal parts so every bar has 12 equal parts.
+  - S: Count the shaded twelfths in each bar. Add them.
+  - S: So write the answer in twelfths.
+- **exit-1** (pill): Find 3/4 − 5/8 .
+  - M: Make 3 fourths and 5 eighths with fraction strip pieces. The pieces are not the same size.
+  - M: Change to one size first: cover each piece with 1/8 pieces.
+  - M: Now all the pieces are eighths. Take away the pieces of the bottom row from the top row. Count what is left.
+  - S: Draw a bar for each fraction, all the same length. Shade 3 fourths and 5 eighths.
+  - S: The parts are not the same size. Split the fourths into equal parts so every bar has 8 equal parts.
+  - S: Count the shaded eighths in each bar. Take the bottom number away from the top number.
+  - S: So write the answer in eighths.
+- **youdo-2** (line): ★ Find 1/3 + 2/9 .
+  - M: Make 1 third and 2 ninths with fraction strip pieces. The pieces are not the same size.
+  - M: Change to one size first: cover each piece with 1/9 pieces.
+  - M: Now all the pieces are ninths. Join them and count.
+  - S: Draw a bar for each fraction, all the same length. Shade 1 third and 2 ninths.
+  - S: The parts are not the same size. Split the thirds into equal parts so every bar has 9 equal parts.
+  - S: Count the shaded ninths in each bar. Add them.
+  - S: So write the answer in ninths.
+- **youdo-4** (line): ★★ Find 7/10 − 1/5 .
+  - M: Make 7 tenths and 1 fifth with fraction strip pieces. The pieces are not the same size.
+  - M: Change to one size first: cover each piece with 1/10 pieces.
+  - M: Now all the pieces are tenths. Take away the pieces of the bottom row from the top row. Count what is left.
+  - S: Draw a bar for each fraction, all the same length. Shade 7 tenths and 1 fifth.
+  - S: The parts are not the same size. Split the fifths into equal parts so every bar has 10 equal parts.
+  - S: Count the shaded tenths in each bar. Take the bottom number away from the top number.
+  - S: So write the answer in tenths.
+- **youdo-5** (line): ★★ A jug has 3/4 liter of juice. Mo drinks 3/8 liter. Find how much is left.
+  - M: Make 3 fourths and 3 eighths with fraction strip pieces. The pieces are not the same size.
+  - M: Change to one size first: cover each piece with 1/8 pieces.
+  - M: Now all the pieces are eighths. Take away the pieces of the bottom row from the top row. Count what is left.
+  - S: Draw a bar for each fraction, all the same length. Shade 3 fourths and 3 eighths.
+  - S: The parts are not the same size. Split the fourths into equal parts so every bar has 8 equal parts.
+  - S: Count the shaded eighths in each bar. Take the bottom number away from the top number.
+  - S: So write the answer in eighths.
+- **youdo-7** (line): ★★★ The whole is 9/10 . One part is 2/5 . Find the other part.
+  - M: Make 9 tenths and 2 fifths with fraction strip pieces. The pieces are not the same size.
+  - M: Change to one size first: cover each piece with 1/10 pieces.
+  - M: Now all the pieces are tenths. Take away the pieces of the bottom row from the top row. Count what is left.
+  - S: Draw a bar for each fraction, all the same length. Shade 9 tenths and 2 fifths.
+  - S: The parts are not the same size. Split the fifths into equal parts so every bar has 10 equal parts.
+  - S: Count the shaded tenths in each bar. Take the bottom number away from the top number.
+  - S: So write the answer in tenths.
+
+## g5-consolidation-of-arithmetic
+- **warm-3** (quick): Add fractions 1/4 + 2/4 =
+  - S: Shade 1 fourth and then 2 fourths more on bars of 4 equal parts. Count the shaded parts.
+
+## g5-fractions-as-division
+- **warm-1** (quick): Add fractions2 ninths + 5 ninths =
+  - S: Shade 2 ninths and then 5 ninths more on bars of 9 equal parts. Count the shaded parts.
+
+## g5-mental-calculations-and-estimation
+- **warm-3** (quick): Fractions 1/5 + 3/5 =
+  - S: Shade 1 fifth and then 3 fifths more on bars of 5 equal parts. Count the shaded parts.
+
+## g5-mixed-questions-with-fractions
+- **warm-1** (quick): Fractions5 eighths − 2 eighths =
+  - S: Shade 5 eighths on bars of 8 equal parts. Cross out 2 eighths. Count the shaded parts that are left.
+- **pre-0** (quick): 2/3 + 2/3 =
+  - S: Shade 2 thirds and then 2 thirds more on bars of 3 equal parts. Count the shaded parts.
+
+## g5-multi-step-problems
+- **warm-1** (quick): Fractions2 fifths + 1 fifth =
+  - S: Shade 2 fifths and then 1 fifth more on bars of 5 equal parts. Count the shaded parts.
+- **pre-0** (quick): 2/3 + 1/6 =
+  - S: Change to sixths: split the thirds into equal parts so every bar has 6 equal parts. Then add the sixths.
+- **pre-2** (quick): 5/6 − 1/3 =
+  - S: Change to sixths: split the thirds into equal parts so every bar has 6 equal parts. Then subtract the sixths.
+
+## g5-numbers-to-1000000
+- **warm-1** (quick): Fractions2 fifths + 1 fifth =
+  - S: Shade 2 fifths and then 1 fifth more on bars of 5 equal parts. Count the shaded parts.
+
+## g5-proportion-problems
+- **warm-3** (quick): Add fractions2 fifths + 1 fifth =
+  - S: Shade 2 fifths and then 1 fifth more on bars of 5 equal parts. Count the shaded parts.
+
+## g5-reasoning-tasks
+- **warm-3** (quick): Add fractions3 eighths + 4 eighths =
+  - S: Shade 3 eighths and then 4 eighths more on bars of 8 equal parts. Count the shaded parts.

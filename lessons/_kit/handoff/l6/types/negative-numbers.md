@@ -1,0 +1,394 @@
+# negative-numbers: problem list for L5 (Write it pass)
+
+63 problems in 6 lessons (by grade: G4 50, G5 13). Template: lessons/player/cpa_types.js, negative-numbers. Each line: lesson, problem id, mode, problem text, then the Make it (M) and See it (S) steps.
+
+
+## g4-compare-and-order-negative-numbers
+- **pre-1** (quick): 1, 0, , −2
+  - S: 1, 0, −2: each number is 1 less. Jump back 1 for each box. Do not skip 0.
+- **ido-0** (full): Compare −7 and −4. Write < or >. −7 −4
+  - M: Make a paper thermometer strip: 0 in the middle, numbers above 0 and below 0.
+  - M: Put a red clip on −7 and a blue clip on −4. The higher clip is on the greater number.
+  - S: Find −7 and −4 on the number line. Up the line the numbers get greater. Down the line they get less.
+  - S: Look at which dot is higher. The higher number is the greater number.
+  - S: So write < or >.
+- **ido-1** (full): Which temperature is warmer? Write < or >. −3 −1
+  - M: Make a paper thermometer strip: 0 in the middle, numbers above 0 and below 0.
+  - M: Put a red clip on −3 and a blue clip on −1. The higher clip is on the greater number.
+  - S: Find −3 and −1 on the number line. Up the line the numbers get greater. Down the line they get less.
+  - S: The higher number on the thermometer is the warmer one. Look at which dot is higher.
+  - S: So write < or >. Then say which is warmer.
+- **wedo-0** (full): Write < or >. −2 1 −6 −9
+  - M: Make a paper thermometer strip: 0 in the middle, numbers above 0 and below 0.
+  - M: Put a red clip on −2 and a blue clip on 1. The higher clip is on the greater number. Do the same for the next pair.
+  - S: First: find −2 and 1 on the number line. Up the line the numbers get greater. Down the line they get less.
+  - S: Next: find −6 and −9 on the number line. Up the line the numbers get greater. Down the line they get less.
+  - S: Look at which dot is higher each time. The higher number is the greater number.
+  - S: So write < or > for each pair.
+- **youdo-0** (line): ★ Write < or >. −5 −2
+  - M: Make a paper thermometer strip: 0 in the middle, numbers above 0 and below 0.
+  - M: Put a red clip on −5 and a blue clip on −2. The higher clip is on the greater number.
+  - S: Find −5 and −2 on the number line. Up the line the numbers get greater. Down the line they get less.
+  - S: Look at which dot is higher. The higher number is the greater number.
+  - S: So write < or >.
+- **youdo-1** (line): ★ Write < or >. −3 2 0 −4
+  - M: Make a paper thermometer strip: 0 in the middle, numbers above 0 and below 0.
+  - M: Put a red clip on −3 and a blue clip on 2. The higher clip is on the greater number. Do the same for the next pair.
+  - S: First: find −3 and 2 on the number line. Up the line the numbers get greater. Down the line they get less.
+  - S: Next: find 0 and −4 on the number line. Up the line the numbers get greater. Down the line they get less.
+  - S: Look at which dot is higher each time. The higher number is the greater number.
+  - S: So write < or > for each pair.
+- **exit-0** (pill): Write < or >. −6 −2
+  - M: Make a paper thermometer strip: 0 in the middle, numbers above 0 and below 0.
+  - M: Put a red clip on −6 and a blue clip on −2. The higher clip is on the greater number.
+  - S: Find −6 and −2 on the number line. Up the line the numbers get greater. Down the line they get less.
+  - S: Look at which dot is higher. The higher number is the greater number.
+  - S: So write < or >.
+
+## g4-count-through-zero-in-1s
+- **pre-2** (quick): 1 less than 1 is
+  - S: Start at 1. Jump down 1.
+- **ido-0** (full): Count back from 3 to −3. 3, 2, 1, 0, , , −3
+  - M: Make a number strip on paper: one box for each number. Write the numbers you know. Leave the other boxes empty.
+  - M: Put a paper clip on 3. Move it 1 box at a time and say each number: 1 less each time. Say zero when you get to it.
+  - S: Read the numbers you know in order: 3, 2, 1, 0, −3. Each number is 1 less than the number before.
+  - S: Jump back 1 for each box. Keep the same jump past 0. Below 0, the numbers are negative.
+  - S: So write the missing numbers.
+- **ido-1** (full): The temperature is 2 °C. It gets 4 degrees colder. What is the temperature now? The temperature is °C.
+  - M: Make a paper thermometer strip: 0 in the middle, numbers above 0 and below 0.
+  - M: Put a clip on 2. Slide it down 1 mark at a time. Count 4 marks.
+  - S: Start at 2 on the thermometer line.
+  - S: Colder means go down. Jump down 1 degree at a time. 2 jumps take you to 0.
+  - S: Keep jumping down past 0 until you have made 4 jumps in all. Below 0, the numbers are negative.
+  - S: So write the temperature now.
+- **wedo-0** (full): Write the missing numbers.
+  - M: Make a number strip on paper: one box for each number. Write the numbers you know. Leave the other boxes empty.
+  - M: Put a paper clip on 2. Move it 1 box at a time and say each number: 1 less each time. Say zero when you get to it.
+  - S: Read the numbers you know in order: 2, 1, −2, −3. Each number is 1 less than the number before.
+  - S: Jump back 1 for each box. Keep the same jump through 0. Below 0, the numbers are negative.
+  - S: So write the missing numbers.
+- **wedo-1** (line): Count on from −4 to 2. Write the missing numbers.
+  - M: Make a number strip on paper: one box for each number. Write the numbers you know. Leave the other boxes empty.
+  - M: Put a paper clip on −4. Move it 1 box at a time and say each number: 1 more each time. Say zero when you get to it.
+  - S: Read the numbers you know in order: −4, −2, 0, 2. Each number is 1 more than the number before.
+  - S: Jump on 1 for each box. Keep the same jump past 0.
+  - S: So write the missing numbers.
+- **wedo-3** (line): Write the missing numbers.
+  - M: Make a number strip on paper: one box for each number. Write the numbers you know. Leave the other boxes empty.
+  - M: Put a paper clip on −4. Move it 1 box at a time and say each number: 1 more each time. Say zero when you get to it.
+  - S: Read the numbers you know: −4, −3, −1, 0, 2. Each mark is 1 more than the mark below it.
+  - S: Fill each box from the mark next to it: 1 more going up, 1 less going down. Keep the same jump past 0. Below 0, the numbers are negative.
+  - S: So write the missing numbers.
+- **youdo-0** (line): ★ Write the missing numbers.
+  - M: Make a number strip on paper: one box for each number. Write the numbers you know. Leave the other boxes empty.
+  - M: Put a paper clip on 3. Move it 1 box at a time and say each number: 1 less each time. Say zero when you get to it.
+  - S: Read the numbers you know in order: 3, 2, 1, −2. Each number is 1 less than the number before.
+  - S: Jump back 1 for each box. Keep the same jump through 0. Below 0, the numbers are negative.
+  - S: So write the missing numbers.
+- **youdo-1** (line): ★ Write the missing numbers.
+  - M: Make a number strip on paper: one box for each number. Write the numbers you know. Leave the other boxes empty.
+  - M: Put a paper clip on −5. Move it 1 box at a time and say each number: 1 more each time. Say zero when you get to it.
+  - S: Read the numbers you know: −5, −3, −2, 0, 1, 2, 3. Each mark is 1 more than the mark to its left.
+  - S: Fill each box from the mark next to it: 1 more going right, 1 less going left. Keep the same jump past 0. Below 0, the numbers are negative.
+  - S: So write the missing numbers.
+- **youdo-3** (line): ★★ Continue the count.
+  - M: Make a number strip on paper: one box for each number. Write the numbers you know. Leave the other boxes empty.
+  - M: Put a paper clip on −6. Move it 1 box at a time and say each number: 1 less each time.
+  - S: Read the numbers you know in order: −6, −7, −8, −9. Each number is 1 less than the number before.
+  - S: Jump back 1 for each box. Below 0, the numbers are negative.
+  - S: So write the missing numbers.
+- **exit-0** (pill): Write the missing numbers.
+  - M: Make a number strip on paper: one box for each number. Write the numbers you know. Leave the other boxes empty.
+  - M: Put a paper clip on 1. Move it 1 box at a time and say each number: 1 less each time. Say zero when you get to it.
+  - S: Read the numbers you know in order: 1, 0, −3. Each number is 1 less than the number before.
+  - S: Jump back 1 for each box. Keep the same jump past 0. Below 0, the numbers are negative.
+  - S: So write the missing numbers.
+- **exit-1** (pill): Count on. Write the missing numbers.
+  - M: Make a number strip on paper: one box for each number. Write the numbers you know. Leave the other boxes empty.
+  - M: Put a paper clip on −3. Move it 1 box at a time and say each number: 1 more each time. Say zero when you get to it.
+  - S: Read the numbers you know in order: −3, −1, 0. Each number is 1 more than the number before.
+  - S: Jump on 1 for each box. Keep the same jump past 0.
+  - S: So write the missing numbers.
+- **youdo-2** (line): ★ Count on. Write the missing numbers.
+  - M: Make a number strip on paper: one box for each number. Write the numbers you know. Leave the other boxes empty.
+  - M: Put a paper clip on −5. Move it 1 box at a time and say each number: 1 more each time. Say zero when you get to it.
+  - S: Read the numbers you know in order: −5, −4, −2, 0. Each number is 1 more than the number before.
+  - S: Jump on 1 for each box. Keep the same jump past 0.
+  - S: So write the missing numbers.
+- **youdo-4** (line): ★★ It is 1 °C. It gets 5 degrees colder. What is the temperature now? The temperature is °C.
+  - M: Make a paper thermometer strip: 0 in the middle, numbers above 0 and below 0.
+  - M: Put a clip on 1. Slide it down 1 mark at a time. Count 5 marks.
+  - S: Start at 1 on the thermometer line.
+  - S: Colder means go down. Jump down 1 degree at a time. 1 jump takes you to 0.
+  - S: Keep jumping down past 0 until you have made 5 jumps in all. Below 0, the numbers are negative.
+  - S: So write the temperature now.
+
+## g4-count-through-zero-in-multiples
+- **pre-0** (quick): 2, 1, 0,
+  - S: 2, 1, 0: each number is 1 less. Jump back 1 for each box. Do not skip 0.
+- **ido-0** (full): Count back in 2s. Write the missing numbers.
+  - M: Make a number strip on paper: one box for each number. Write the numbers you know. Leave the other boxes empty.
+  - M: Put a paper clip on 8. Move it 1 box at a time and say each number: 2 less each time. Say zero when you get to it.
+  - S: Read the numbers you know in order: 8, 6, 4, 2, 0. Each number is 2 less than the number before.
+  - S: Jump back 2 for each box. Keep the same jump past 0. Below 0, the numbers are negative.
+  - S: So write the missing numbers.
+- **ido-2** (full): Count back in 5s from 2. 2, , ,
+  - M: Make a number strip on paper: one box for each number. Write the numbers you know. Leave the other boxes empty.
+  - M: Put a paper clip on 2. Move it 1 box at a time and say each number: 5 less each time.
+  - S: Start at 2. Each number is 5 less than the number before.
+  - S: Jump back 5 for each box. Below 0, the numbers are negative.
+  - S: So write the missing numbers.
+- **wedo-0** (full): Count back in 3s. Write the missing numbers.
+  - M: Make a number strip on paper: one box for each number. Write the numbers you know. Leave the other boxes empty.
+  - M: Put a paper clip on 6. Move it 1 box at a time and say each number: 3 less each time. Say zero when you get to it.
+  - S: Read the numbers you know in order: 6, 3, 0. Each number is 3 less than the number before.
+  - S: Jump back 3 for each box. Keep the same jump past 0. Below 0, the numbers are negative.
+  - S: So write the missing numbers.
+- **youdo-0** (line): ★ Count back in 2s. Write the missing numbers.
+  - M: Make a number strip on paper: one box for each number. Write the numbers you know. Leave the other boxes empty.
+  - M: Put a paper clip on 6. Move it 1 box at a time and say each number: 2 less each time. Say zero when you get to it.
+  - S: Read the numbers you know in order: 6, 4, 2, −8. Each number is 2 less than the number before.
+  - S: Jump back 2 for each box. Keep the same jump through 0. Below 0, the numbers are negative.
+  - S: So write the missing numbers.
+- **youdo-3** (line): ★★ Write the next 3 numbers. 24, 18, 12, , ,
+  - M: Make a number strip on paper: one box for each number. Write the numbers you know. Leave the other boxes empty.
+  - M: Put a paper clip on 24. Move it 1 box at a time and say each number: 6 less each time. Say zero when you get to it.
+  - S: Read the numbers you know in order: 24, 18, 12. Each number is 6 less than the number before.
+  - S: Jump back 6 for each box. Keep the same jump through 0. Below 0, the numbers are negative.
+  - S: So write the next 3 numbers.
+- **exit-0** (pill): Count back in 4s. Write the missing numbers.
+  - M: Make a number strip on paper: one box for each number. Write the numbers you know. Leave the other boxes empty.
+  - M: Put a paper clip on 8. Move it 1 box at a time and say each number: 4 less each time. Say zero when you get to it.
+  - S: Read the numbers you know in order: 8, 4. Each number is 4 less than the number before.
+  - S: Jump back 4 for each box. Keep the same jump through 0. Below 0, the numbers are negative.
+  - S: So write the missing numbers.
+- **exit-1** (pill): Write the next 3 numbers. −20, −15, −10, , ,
+  - M: Make a number strip on paper: one box for each number. Write the numbers you know. Leave the other boxes empty.
+  - M: Put a paper clip on −20. Move it 1 box at a time and say each number: 5 more each time. Say zero when you get to it.
+  - S: Read the numbers you know in order: −20, −15, −10. Each number is 5 more than the number before.
+  - S: Jump on 5 for each box. Keep the same jump through 0.
+  - S: So write the next 3 numbers.
+- **youdo-1** (line): ★ Count on in 4s. Write the missing numbers.
+  - M: Make a number strip on paper: one box for each number. Write the numbers you know. Leave the other boxes empty.
+  - M: Put a paper clip on −16. Move it 1 box at a time and say each number: 4 more each time. Say zero when you get to it.
+  - S: Read the numbers you know in order: −16, −12, 0, 8. Each number is 4 more than the number before.
+  - S: Jump on 4 for each box. Keep the same jump past 0.
+  - S: So write the missing numbers.
+- **youdo-2** (line): ★ Write the next 3 numbers. −16, −14, −12, , ,
+  - M: Make a number strip on paper: one box for each number. Write the numbers you know. Leave the other boxes empty.
+  - M: Put a paper clip on −16. Move it 1 box at a time and say each number: 2 more each time.
+  - S: Read the numbers you know in order: −16, −14, −12. Each number is 2 more than the number before.
+  - S: Jump on 2 for each box.
+  - S: So write the next 3 numbers.
+
+## g4-find-the-difference
+- **pre-0** (quick): −5, −4, , −2, −1, 0
+  - S: −5, −4, −2, −1, 0: each number is 1 more. Jump on 1 for each box. Do not skip 0.
+- **ido-0** (full): Find the difference between 3 and −2. Count the jumps. jumps
+  - M: Make a paper number strip up and down: 0 in the middle, numbers above 0 and below 0.
+  - M: Put a red clip on 3 and a blue clip on −2. Count the marks from one clip to the other: up to 0, then on from 0.
+  - S: Mark 3 and −2 on the number line.
+  - S: Jump to 0. Count the jumps from −2 up to 0. Then count the jumps from 0 up to 3.
+  - S: So write how many jumps in all.
+- **ido-1** (full): Find the difference between 9 and −8. Jump to 0. 8 + 9 =
+  - M: Make a paper number strip up and down: 0 in the middle, numbers above 0 and below 0.
+  - M: Put a red clip on 9 and a blue clip on −8. Count the marks from one clip to the other: up to 0, then on from 0.
+  - S: Mark 9 and −8 on the number line.
+  - S: Jump to 0. From −8 up to 0 is 8. From 0 up to 9 is 9.
+  - S: Add the 2 parts.
+  - S: So write the difference.
+- **ido-2** (full): London is 8 °C. Moscow is −7 °C. How much warmer is London? °C warmer
+  - M: Make a paper thermometer strip: 0 in the middle, numbers above 0 and below 0.
+  - M: Put a red clip on 8 and a blue clip on −7. Count the marks from one clip to the other: up to 0, then on from 0.
+  - S: Mark 8 and −7 on the number line.
+  - S: Jump to 0. Count the jumps from −7 up to 0. Then count the jumps from 0 up to 8.
+  - S: Add the 2 parts.
+  - S: So write how many degrees warmer London is.
+- **wedo-0** (full): Find the difference between −1 and 2. The difference is .
+  - M: Make a paper number strip up and down: 0 in the middle, numbers above 0 and below 0.
+  - M: Put a red clip on −1 and a blue clip on 2. Count the marks from one clip to the other: up to 0, then on from 0.
+  - S: Mark −1 and 2 on the number line.
+  - S: Jump to 0. Count the jumps from −1 up to 0. Then count the jumps from 0 up to 2.
+  - S: Add the 2 parts.
+  - S: So write the difference.
+- **wedo-1** (line): Find the difference between −5 and 7. Jump to 0. 5 + 7 =
+  - M: Make a paper number strip up and down: 0 in the middle, numbers above 0 and below 0.
+  - M: Put a red clip on −5 and a blue clip on 7. Count the marks from one clip to the other: up to 0, then on from 0.
+  - S: Mark −5 and 7 on the number line.
+  - S: Jump to 0. From −5 up to 0 is 5. From 0 up to 7 is 7.
+  - S: Add the 2 parts.
+  - S: So write the difference.
+- **youdo-0** (line): ★ Find the difference between 2 and −3. The difference is .
+  - M: Make a paper number strip up and down: 0 in the middle, numbers above 0 and below 0.
+  - M: Put a red clip on 2 and a blue clip on −3. Count the marks from one clip to the other: up to 0, then on from 0.
+  - S: Mark 2 and −3 on the number line.
+  - S: Jump to 0. Count the jumps from −3 up to 0. Then count the jumps from 0 up to 2.
+  - S: Add the 2 parts.
+  - S: So write the difference.
+- **youdo-3** (line): ★★ Find the difference between 8 and −4. Jump to 0. 4 + 8 =
+  - M: Make a paper number strip up and down: 0 in the middle, numbers above 0 and below 0.
+  - M: Put a red clip on 8 and a blue clip on −4. Count the marks from one clip to the other: up to 0, then on from 0.
+  - S: Mark 8 and −4 on the number line.
+  - S: Jump to 0. From −4 up to 0 is 4. From 0 up to 8 is 8.
+  - S: Add the 2 parts.
+  - S: So write the difference.
+- **youdo-6** (line): ★★★ Find the difference between −32 and 65. 32 + 65 =
+  - M: Make a paper number strip up and down: 0 in the middle, numbers above 0 and below 0.
+  - M: Put a red clip on −32 and a blue clip on 65. Count the marks from one clip to the other: up to 0, then on from 0.
+  - S: Mark −32 and 65 on the number line.
+  - S: Jump to 0. From −32 up to 0 is 32. From 0 up to 65 is 65.
+  - S: Add the 2 parts.
+  - S: So write the difference.
+- **exit-0** (pill): Find the difference between 5 and −4. Jump to 0. + =
+  - M: Make a paper number strip up and down: 0 in the middle, numbers above 0 and below 0.
+  - M: Put a red clip on 5 and a blue clip on −4. Count the marks from one clip to the other: up to 0, then on from 0.
+  - S: Mark 5 and −4 on the number line.
+  - S: Jump to 0. Count the jumps from −4 up to 0. Then count the jumps from 0 up to 5.
+  - S: So write the 2 counts and add them.
+- **youdo-1** (line): ★ Find the difference between −2 and 5. The difference is .
+  - M: Make a paper number strip up and down: 0 in the middle, numbers above 0 and below 0.
+  - M: Put a red clip on −2 and a blue clip on 5. Count the marks from one clip to the other: up to 0, then on from 0.
+  - S: Mark −2 and 5 on the number line.
+  - S: Jump to 0. Count the jumps from −2 up to 0. Then count the jumps from 0 up to 5.
+  - S: Add the 2 parts.
+  - S: So write the difference.
+- **youdo-2** (line): ★ Find the difference between 3 and −3. The difference is .
+  - M: Make a paper number strip up and down: 0 in the middle, numbers above 0 and below 0.
+  - M: Put a red clip on 3 and a blue clip on −3. Count the marks from one clip to the other: up to 0, then on from 0.
+  - S: Mark 3 and −3 on the number line.
+  - S: Jump to 0. Count the jumps from −3 up to 0. Then count the jumps from 0 up to 3.
+  - S: Add the 2 parts.
+  - S: So write the difference.
+- **youdo-4** (line): ★★ The car park is on floor −3. The flat is on floor 18. How many floors up is it? floors up
+  - M: Make a paper lift strip: floor 0 in the middle, floors above and below.
+  - M: Put a red clip on −3 and a blue clip on 18. Count the marks from one clip to the other: up to 0, then on from 0.
+  - S: Mark −3 and 18 on the number line.
+  - S: Jump to 0. Count the jumps from −3 up to 0. Then count the jumps from 0 up to 18.
+  - S: Add the 2 parts.
+  - S: So write how many floors up it is.
+- **exit-1** (line): Find the difference between −11 and −7. The difference is .
+  - M: Make a paper number strip up and down: 0 in the middle, numbers above 0 and below 0.
+  - M: Put a red clip on −11 and a blue clip on −7. Count the marks from one clip to the other.
+  - S: Mark −11 and −7 on the number line.
+  - S: Count the jumps from −11 up to −7, 1 at a time.
+  - S: So write the difference.
+
+## g4-understand-negative-numbers
+- **pre-0** (quick): Count back: 3, 2, 1,
+  - S: 3, 2, 1: each number is 1 less. Jump back 1 for each box. Do not skip 0.
+- **ido-1** (full): Write the missing numbers.
+  - M: Make a number strip on paper: one box for each number. Write the numbers you know. Leave the other boxes empty.
+  - M: Put a paper clip on −4. Move it 1 box at a time and say each number: 1 more each time. Say zero when you get to it.
+  - S: Read the numbers you know: −4, −2, 0, 1, 2, 3. Each mark is 1 more than the mark to its left.
+  - S: Fill each box from the mark next to it: 1 more going right, 1 less going left. Keep the same jump past 0. Below 0, the numbers are negative.
+  - S: So write the missing numbers.
+- **wedo-1** (line): Write the missing numbers. The line counts in 2s.
+  - M: Make a number strip on paper: one box for each number. Write the numbers you know. Leave the other boxes empty.
+  - M: Put a paper clip on −10. Move it 1 box at a time and say each number: 2 more each time. Say zero when you get to it.
+  - S: Read the numbers you know: −10, −8, −4, 0, 2, 4, 6. Each mark is 2 more than the mark to its left.
+  - S: Fill each box from the mark next to it: 2 more going right, 2 less going left. Keep the same jump past 0. Below 0, the numbers are negative.
+  - S: So write the missing numbers.
+- **youdo-2** (line): ★ Count back in 1s. Write the next 2 numbers. 2, 1, 0, ,
+  - M: Make a number strip on paper: one box for each number. Write the numbers you know. Leave the other boxes empty.
+  - M: Put a paper clip on 2. Move it 1 box at a time and say each number: 1 less each time. Say zero when you get to it.
+  - S: Read the numbers you know in order: 2, 1, 0. Each number is 1 less than the number before.
+  - S: Jump back 1 for each box. Keep the same jump past 0. Below 0, the numbers are negative.
+  - S: So write the next 2 numbers.
+- **youdo-6** (line): ★★★ Find the difference between −3 °C and 4 °C. degrees
+  - M: Make a paper thermometer strip: 0 in the middle, numbers above 0 and below 0.
+  - M: Put a red clip on −3 and a blue clip on 4. Count the marks from one clip to the other: up to 0, then on from 0.
+  - S: Mark −3 and 4 on the number line.
+  - S: Jump to 0. Count the jumps from −3 up to 0. Then count the jumps from 0 up to 4.
+  - S: Add the 2 parts.
+  - S: So write the difference in degrees.
+- **youdo-5** (line): ★★ It is 4 °C. The temperature falls by 6 degrees. Find the new temperature. °C
+  - M: Make a paper thermometer strip: 0 in the middle, numbers above 0 and below 0.
+  - M: Put a clip on 4. Slide it down 1 mark at a time. Count 6 marks.
+  - S: Start at 4 on the thermometer line.
+  - S: Colder means go down. Jump down 1 degree at a time. 4 jumps take you to 0.
+  - S: Keep jumping down past 0 until you have made 6 jumps in all. Below 0, the numbers are negative.
+  - S: So write the new temperature.
+
+## g5-negative-numbers
+- **pre-0** (quick): Find the missing number on the line: −4, −3, , −1, 0
+  - S: −4, −3, −1, 0: each number is 1 more. Jump on 1 for each box. Do not skip 0.
+- **pre-1** (quick): 5 − 8 = (use a number line)
+  - S: Start at 5. Jump down 8, 1 at a time.
+- **ido-0** (full): Find 4 less than 1. 1 − 4 =
+  - M: Make a paper number strip up and down: 0 in the middle, numbers above 0 and below 0.
+  - M: Put a clip on 1. Slide it down 4 marks.
+  - S: Start at 1 on the number line. − 4 means jump down 4.
+  - S: Jump down 1 at a time. Count 4 jumps. Do not skip 0 on the way.
+  - S: So write the answer.
+- **ido-1** (full): The temperature is 9 °C. At night it is −4 °C. Find the difference. degrees
+  - M: Make a paper thermometer strip: 0 in the middle, numbers above 0 and below 0.
+  - M: Put a red clip on 9 and a blue clip on −4. Count the marks from one clip to the other: up to 0, then on from 0.
+  - S: Mark 9 and −4 on the number line.
+  - S: Jump to 0. Count the jumps from −4 up to 0. Then count the jumps from 0 up to 9.
+  - S: Add the 2 parts.
+  - S: So write the difference in degrees.
+- **ido-2** (full): Complete. −3 + 5 = −4 + 4 =
+  - M: Make a paper number strip up and down: 0 in the middle, numbers above 0 and below 0.
+  - M: Put a clip on −3. Slide it up 5 marks. Then put a clip on −4. Slide it up 4 marks.
+  - S: −3 + 5: start at −3 on the number line. + 5 means jump up 5.
+  - S: Jump up 1 at a time. Count 5 jumps. Do not skip 0 on the way.
+  - S: −4 + 4: start at −4 on the number line. + 4 means jump up 4.
+  - S: Jump up 1 at a time. Count 4 jumps.
+  - S: So write the 2 answers.
+- **wedo-0** (full): Find 5 more than −3. −3 + 5 =
+  - M: Make a paper number strip up and down: 0 in the middle, numbers above 0 and below 0.
+  - M: Put a clip on −3. Slide it up 5 marks.
+  - S: Start at −3 on the number line. + 5 means jump up 5.
+  - S: Jump up 1 at a time. Count 5 jumps. Do not skip 0 on the way.
+  - S: So write the answer.
+- **wedo-2** (line): A ship sits in the sea. Its base is 5 m below sea level. Its top is 11 m above sea level. How tall is the ship? m
+  - M: Make a paper number strip up and down: 0 in the middle, numbers above 0 and below 0.
+  - M: Put a red clip on −5 and a blue clip on 11. Count the marks from one clip to the other: up to 0, then on from 0.
+  - S: Mark −5 and 11 on the number line.
+  - S: Jump to 0. Count the jumps from −5 up to 0. Then count the jumps from 0 up to 11.
+  - S: Add the 2 parts.
+  - S: So write how tall the ship is.
+- **youdo-0** (line): ★ Complete the number line.
+  - M: Make a number strip on paper: one box for each number. Write the numbers you know. Leave the other boxes empty.
+  - M: Put a paper clip on −6. Move it 1 box at a time and say each number: 1 more each time. Say zero when you get to it.
+  - S: Read the numbers you know: −6, −4, −2, 0, 1, 3, 4. Each mark is 1 more than the mark to its left.
+  - S: Fill each box from the mark next to it: 1 more going right, 1 less going left. Keep the same jump past 0. Below 0, the numbers are negative.
+  - S: So write the missing numbers.
+- **youdo-1** (line): ★ Complete. 3 − 5 = −1 + 3 =
+  - M: Make a paper number strip up and down: 0 in the middle, numbers above 0 and below 0.
+  - M: Put a clip on 3. Slide it down 5 marks. Then put a clip on −1. Slide it up 3 marks.
+  - S: 3 − 5: start at 3 on the number line. − 5 means jump down 5.
+  - S: Jump down 1 at a time. Count 5 jumps. Do not skip 0 on the way.
+  - S: −1 + 3: start at −1 on the number line. + 3 means jump up 3.
+  - S: Jump up 1 at a time. Count 3 jumps. Do not skip 0 on the way.
+  - S: So write the 2 answers.
+- **youdo-3** (line): ★★ Complete. −1 − 3 = −4 + 7 =
+  - M: Make a paper number strip up and down: 0 in the middle, numbers above 0 and below 0.
+  - M: Put a clip on −1. Slide it down 3 marks. Then put a clip on −4. Slide it up 7 marks.
+  - S: −1 − 3: start at −1 on the number line. − 3 means jump down 3.
+  - S: Jump down 1 at a time. Count 3 jumps.
+  - S: −4 + 7: start at −4 on the number line. + 7 means jump up 7.
+  - S: Jump up 1 at a time. Count 7 jumps. Do not skip 0 on the way.
+  - S: So write the 2 answers.
+- **youdo-4** (line): ★★ A lift is on floor 3. It goes down 5 floors. Which floor is it on now? floor
+  - M: Make a paper lift strip: floor 0 in the middle, floors above and below.
+  - M: Put a clip on 3. Slide it down 1 mark at a time. Count 5 marks.
+  - S: Start at 3 on the lift line.
+  - S: Down means go down the line. Jump down 1 floor at a time. 3 jumps take you to 0.
+  - S: Keep jumping down past 0 until you have made 5 jumps in all. Below 0, the numbers are negative.
+  - S: So write the floor the lift is on now.
+- **exit-0** (pill): Complete. 2 − 6 = −5 + 8 =
+  - M: Make a paper number strip up and down: 0 in the middle, numbers above 0 and below 0.
+  - M: Put a clip on 2. Slide it down 6 marks. Then put a clip on −5. Slide it up 8 marks.
+  - S: 2 − 6: start at 2 on the number line. − 6 means jump down 6.
+  - S: Jump down 1 at a time. Count 6 jumps. Do not skip 0 on the way.
+  - S: −5 + 8: start at −5 on the number line. + 8 means jump up 8.
+  - S: Jump up 1 at a time. Count 8 jumps. Do not skip 0 on the way.
+  - S: So write the 2 answers.
+- **youdo-5** (line): ★★ Find the difference between −6 °C and 8 °C. degrees
+  - M: Make a paper thermometer strip: 0 in the middle, numbers above 0 and below 0.
+  - M: Put a red clip on −6 and a blue clip on 8. Count the marks from one clip to the other: up to 0, then on from 0.
+  - S: Mark −6 and 8 on the number line.
+  - S: Jump to 0. Count the jumps from −6 up to 0. Then count the jumps from 0 up to 8.
+  - S: Add the 2 parts.
+  - S: So write the difference in degrees.

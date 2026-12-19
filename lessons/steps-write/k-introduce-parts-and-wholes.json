@@ -77,5 +77,21 @@
    "There are 7 counters."
   ],
   "answer": "There are 7 counters."
+ },
+ "warm-2": {
+  "goal": "We find: the greater number, 6 or 9.",
+  "steps": [
+   "Line up 6 dots and 9 dots, one under the other.",
+   "Match each dot with a partner.",
+   "3 of the 9 dots have no partner.",
+   "So 9 is greater. Circle 9."
+  ],
+  "why": "The row with dots left over has more, so its number is greater.",
+  "say": [
+   "Match each dot.",
+   "3 dots have no partner.",
+   "9 is greater."
+  ],
+  "answer": "9 is greater. Circle 9."
  }
 }

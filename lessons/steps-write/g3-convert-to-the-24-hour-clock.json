@@ -421,5 +421,39 @@
    "It is 4:15."
   ],
   "answer": "The time is 4:15."
+ },
+ "warm-2": {
+  "goal": "We find: 350 g + 400 g = ? g",
+  "steps": [
+   "Draw a bar model. The parts are 350 g and 400 g.",
+   "Add the hundreds: 300 + 400 = 700.",
+   "Add the 50: 700 + 50 = 750.",
+   "So 350 g + 400 g = 750 g."
+  ],
+  "why": "Masses in the same unit add like numbers.",
+  "say": [
+   "Same unit, add like numbers.",
+   "300 + 400 = 700.",
+   "700 + 50 = 750 g."
+  ],
+  "answer": "350 g + 400 g = 750 g."
+ },
+ "warm-3": {
+  "goal": "We find: 425 + 138 = .",
+  "steps": [
+   "Write 425 over 138, ones under ones.",
+   "Ones: 5 + 8 = 13. Exchange 10 ones for 1 ten. 3 ones left.",
+   "Tens: 2 + 3 + the exchanged 1 = 6.",
+   "Hundreds: 4 + 1 = 5.",
+   "So 425 + 138 = 563."
+  ],
+  "why": "10 in one column make 1 in the next column, so we exchange and add it there.",
+  "say": [
+   "Ones: 5 + 8 = 13.",
+   "2 + 3 + 1 = 6.",
+   "4 + 1 = 5.",
+   "425 + 138 = 563."
+  ],
+  "answer": "425 + 138 = 563."
  }
 }

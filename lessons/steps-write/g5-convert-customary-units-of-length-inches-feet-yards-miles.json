@@ -350,5 +350,24 @@
    "4 × 12 = 48."
   ],
   "answer": "4 × 12 = 48."
+ },
+ "warm-2": {
+  "goal": "We find: 3,508 − 1,276 = .",
+  "steps": [
+   "Write 3,508 over 1,276, ones under ones.",
+   "Ones: 8 − 6 = 2.",
+   "Tens: 0 is less than 7. Exchange 1 hundred: 10 − 7 = 3.",
+   "Hundreds: 4 − 2 = 2.",
+   "Thousands: 3 − 1 = 2.",
+   "So 3,508 − 1,276 = 2,232."
+  ],
+  "why": "When a top digit is too small, we exchange 1 from the next place for 10. The number keeps its value.",
+  "say": [
+   "Start with the ones.",
+   "Not enough? I exchange.",
+   "Take away in each column.",
+   "3,508 − 1,276 = 2,232."
+  ],
+  "answer": "3,508 − 1,276 = 2,232."
  }
 }

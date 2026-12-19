@@ -361,5 +361,23 @@
    "8 × 6 = 48."
   ],
   "answer": "8 × 6 = 48."
+ },
+ "warm-3": {
+  "goal": "We find: 2,675 + 4,836.",
+  "steps": [
+   "Write 2,675 and 4,836 in columns, ones under ones.",
+   "Ones: 5 + 6 = 11. Exchange 10 ones for 1 ten. Write 1.",
+   "Tens: 7 + 3 + 1 = 11. Exchange 10 tens for 1 hundred.",
+   "Hundreds: 6 + 8 + 1 = 15. Exchange 10 hundreds for 1 thousand.",
+   "So thousands: 2 + 4 + the exchanged 1 = 7. 2,675 + 4,836 = 7,511."
+  ],
+  "why": "10 in one column makes 1 in the next column, so we exchange.",
+  "say": [
+   "Ones under ones.",
+   "10 or more? I exchange.",
+   "3 exchanges.",
+   "2,675 + 4,836 = 7,511."
+  ],
+  "answer": "2,675 + 4,836 = 7,511."
  }
 }

@@ -358,5 +358,22 @@
    "4,562 rounds to 5,000."
   ],
   "answer": "4,562 rounds to 5,000."
+ },
+ "warm-1": {
+  "goal": "We find: the greater number, 4,056 or 4,506.",
+  "steps": [
+   "Line up the places. Start at the greatest place.",
+   "Thousands: 4 and 4. The same.",
+   "Hundreds: 0 and 5. 0 hundreds is less than 5 hundreds.",
+   "So circle 4,506."
+  ],
+  "why": "The hundreds decide: 5 hundreds is more than 0 hundreds, so 4,506 is greater.",
+  "say": [
+   "Start at the greatest place.",
+   "The first different place decides.",
+   "4,506 is the greater."
+  ],
+  "answer": "4,506 is the greater number.",
+  "note": "The card's number list runs together in the lesson text; read with the key and guide."
  }
 }

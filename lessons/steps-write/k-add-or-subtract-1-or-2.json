@@ -297,5 +297,21 @@
    "The other part is 2."
   ],
   "answer": "The other part is 2."
+ },
+ "warm-2": {
+  "goal": "We find: the biggest number, 6, 9 or 3.",
+  "steps": [
+   "Draw a row of dots for 6, 9 and 3.",
+   "Start each row at the left.",
+   "The row of 9 is the longest.",
+   "So 9 is the biggest. Circle 9."
+  ],
+  "why": "The longest row has the most dots, so its number is the biggest.",
+  "say": [
+   "Line up the rows.",
+   "The row of 9 is longest.",
+   "9 is the biggest."
+  ],
+  "answer": "9 is the biggest. Circle 9."
  }
 }

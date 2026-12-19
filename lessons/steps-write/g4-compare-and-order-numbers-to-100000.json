@@ -327,5 +327,88 @@
    "8 × 6 = 48."
   ],
   "answer": "8 × 6 = 48."
+ },
+ "wedo-3": {
+  "goal": "We decide: is Hamad right that 9,345 is greater than 34,975?",
+  "steps": [
+   "Line up the ones, not the first digits.",
+   "Ten thousands: 0 and 3.",
+   "9,345 has 4 digits. 34,975 has 5 digits.",
+   "So circle False. 34,975 is greater."
+  ],
+  "why": "Hamad compared the first digits, not the columns. 34,975 has more digits.",
+  "say": [
+   "Line up the ones.",
+   "34,975 has 5 digits.",
+   "It is False."
+  ],
+  "answer": "False. 34,975 has 5 digits and 9,345 has 4, so 34,975 is greater."
+ },
+ "youdo-4": {
+  "goal": "We find: <, > or = for 4,000 + 10,000 and 13,000.",
+  "steps": [
+   "Work out the left side: 4,000 + 10,000 = 14,000.",
+   "Line up the places.",
+   "Ten thousands: 1 and 1. The same.",
+   "Thousands: 4 and 3. 4 thousands is more than 3 thousands.",
+   "So 4,000 + 10,000 > 13,000."
+  ],
+  "why": "4,000 + 10,000 is 14,000, and 14,000 > 13,000.",
+  "say": [
+   "Work out the left side.",
+   "14,000 and 13,000.",
+   "14,000 is greater."
+  ],
+  "answer": "4,000 + 10,000 > 13,000 (14,000 > 13,000)."
+ },
+ "youdo-6": {
+  "goal": "We find: a digit that makes 6,473 > 6,?73 true.",
+  "steps": [
+   "Thousands: 6 and 6. The same.",
+   "The hundreds decide.",
+   "4 must be more than the missing digit.",
+   "So write 0, 1, 2 or 3."
+  ],
+  "why": "With 0, 1, 2 or 3 hundreds, 6,?73 is less than 6,473.",
+  "say": [
+   "Same thousands.",
+   "The hundreds decide.",
+   "0, 1, 2 or 3."
+  ],
+  "answer": "The digit can be 0, 1, 2 or 3."
+ },
+ "pre-2": {
+  "goal": "We find: the value of the 5 in 45,302.",
+  "steps": [
+   "Write 45,302 in a place value chart.",
+   "The 5 is in the thousands place.",
+   "5 thousands is 5,000.",
+   "So the 5 is worth 5,000."
+  ],
+  "why": "The 5 is in the thousands place, so it is worth 5 thousands.",
+  "say": [
+   "Find the 5.",
+   "It is in the thousands.",
+   "It is worth 5,000."
+  ],
+  "answer": "The 5 in 45,302 is worth 5,000."
+ },
+ "warm-2": {
+  "goal": "We find: 700 − 250 = .",
+  "steps": [
+   "Write 700 over 250, ones under ones.",
+   "Ones: 0 − 0 = 0.",
+   "Tens: 0 is less than 5. Exchange 1 hundred: 10 − 5 = 5.",
+   "Hundreds: 6 − 2 = 4.",
+   "So 700 − 250 = 450."
+  ],
+  "why": "When a top digit is too small, we exchange 1 from the next place for 10. The number keeps its value.",
+  "say": [
+   "Start with the ones.",
+   "Not enough? I exchange.",
+   "Take away in each column.",
+   "700 − 250 = 450."
+  ],
+  "answer": "700 − 250 = 450."
  }
 }

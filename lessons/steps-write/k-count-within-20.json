@@ -290,5 +290,22 @@
    "4 and 2 make 6."
   ],
   "answer": "There are 6 apples in all."
+ },
+ "warm-1": {
+  "goal": "We decide: which number is bigger, 3 or 7.",
+  "steps": [
+   "Line up 3 dots and 7 dots, one under the other.",
+   "Match each dot with a partner.",
+   "4 of the 7 dots have no partner.",
+   "7 is more than 3.",
+   "So 7 is the bigger number. Circle 7."
+  ],
+  "why": "The row with dots left over has more, so 7 is bigger.",
+  "say": [
+   "Match each dot.",
+   "7 has dots left over.",
+   "7 is bigger than 3."
+  ],
+  "answer": "7 is bigger than 3. Circle 7."
  }
 }

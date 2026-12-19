@@ -222,5 +222,132 @@
    "It is 7:40."
   ],
   "answer": "The time is 7:40."
+ },
+ "ido-0": {
+  "goal": "We find: how many candies are in the jars of 1,000.",
+  "steps": [
+   "Each jar is 1,000.",
+   "Count in 1,000s: 1,000, 2,000 ... 7,000.",
+   "So there are 7,000 candies: seven thousand."
+  ],
+  "why": "7 jars of 1,000 is 7 thousands.",
+  "say": [
+   "Each jar is 1,000.",
+   "Count in thousands.",
+   "Seven thousand."
+  ],
+  "answer": "7,000 candies · seven thousand",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "ido-1": {
+  "goal": "We find: the number shown by the 1,000 cubes and the next multiple of 1,000.",
+  "steps": [
+   "Each cube is 1,000.",
+   "Count: 1,000 ... 5,000. That is five thousand.",
+   "So one more thousand is 6,000."
+  ],
+  "why": "Counting in 1,000s adds 1 to the thousands digit.",
+  "say": [
+   "Count in thousands.",
+   "5,000 is five thousand.",
+   "Next is 6,000."
+  ],
+  "answer": "5,000 = five thousand · next is 6,000",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-3": {
+  "goal": "We decide: which pictures show 4,000?",
+  "steps": [
+   "A: 4 hundreds = 400.",
+   "B: 4 thousand cubes = 4,000.",
+   "C: 4 thousand counters = 4,000.",
+   "So circle B and C."
+  ],
+  "why": "Read the value on each piece, not just how many there are.",
+  "say": [
+   "Read each value.",
+   "A is 400.",
+   "Circle B and C."
+  ],
+  "answer": "B and C (A is only 400).",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-0": {
+  "goal": "We find: the number shown by the 1,000 cubes.",
+  "steps": [
+   "Each cube is 1,000.",
+   "Touch each cube: 1,000, 2,000, 3,000.",
+   "So the number is 3,000."
+  ],
+  "why": "3 cubes of 1,000 is 3 thousands.",
+  "say": [
+   "Each cube is 1,000.",
+   "Count in thousands.",
+   "3,000."
+  ],
+  "answer": "3,000",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-1": {
+  "goal": "We find: how many beads are in the jars of 1,000.",
+  "steps": [
+   "Each jar is 1,000.",
+   "Count the jars in thousands: 1,000 ... 6,000.",
+   "So there are 6,000 beads: six thousand."
+  ],
+  "why": "6 jars of 1,000 is 6 thousands.",
+  "say": [
+   "Each jar is 1,000.",
+   "Count in thousands.",
+   "Six thousand."
+  ],
+  "answer": "6,000 · six thousand",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-6": {
+  "goal": "We decide: are all of Reem’s numbers, counting in thousands from 0, even?",
+  "steps": [
+   "Count in thousands: 1,000, 2,000, 3,000.",
+   "Look at the ones digit of each: 0.",
+   "So every multiple of 1,000 ends in 0, and is even."
+  ],
+  "why": "A number that ends in 0 is even.",
+  "say": [
+   "Count in thousands.",
+   "Each ends in 0.",
+   "They are even."
+  ],
+  "answer": "Yes. Every multiple of 1,000 ends in 0, so it is even."
+ },
+ "youdo-7": {
+  "goal": "We find: the points for Dhiyab’s 9 stickers and for Amir, who has 4 fewer.",
+  "steps": [
+   "Dhiyab: 9 stickers = 9,000 points.",
+   "Amir: 9 − 4 = 5 stickers.",
+   "So Amir has 5 stickers = 5,000 points."
+  ],
+  "why": "Each sticker is 1,000, so count stickers in thousands.",
+  "say": [
+   "9 stickers is 9,000.",
+   "Amir has 5 stickers.",
+   "5,000 points."
+  ],
+  "answer": "9,000 points · 5,000 points"
+ },
+ "warm-1": {
+  "goal": "We find: the total of 425 dh and 250 dh.",
+  "steps": [
+   "Draw a bar model. The parts are 425 dh and 250 dh.",
+   "The whole is the total.",
+   "Hundreds: 400 + 200 = 600. The rest: 25 + 50 = 75.",
+   "So the total is 675 dh."
+  ],
+  "why": "The parts together make the whole, so we add them.",
+  "say": [
+   "Add the hundreds.",
+   "Add the rest.",
+   "It is 675 dh."
+  ],
+  "answer": "675 dh"
  }
 }

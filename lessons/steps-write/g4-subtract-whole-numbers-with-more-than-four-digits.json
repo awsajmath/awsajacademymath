@@ -59,5 +59,205 @@
    "67,450 rounds to 70,000."
   ],
   "answer": "67,450 rounds to 70,000."
+ },
+ "ido-0": {
+  "goal": "We find: 36,582 − 13,201 = .",
+  "steps": [
+   "Write 36,582 and 13,201 in columns, ones under ones.",
+   "Ones: 2 − 1 = 1. Tens: 8 − 0 = 8.",
+   "Hundreds: 5 − 2 = 3. Thousands: 6 − 3 = 3.",
+   "Ten thousands: 3 − 1 = 2.",
+   "So 36,582 − 13,201 = 23,381."
+  ],
+  "why": "We take away in each place on its own, ones first.",
+  "say": [
+   "Ones under ones.",
+   "Ones first, then each place.",
+   "36,582 − 13,201 = 23,381."
+  ],
+  "answer": "36,582 − 13,201 = 23,381."
+ },
+ "exit-0": {
+  "goal": "We find: 52,413 − 18,265 = .",
+  "steps": [
+   "Write 52,413 over 18,265, ones under ones.",
+   "Ones: exchange 1 ten. 13 − 5 = 8.",
+   "Tens: exchange 1 hundred. 10 − 6 = 4. Hundreds: 3 − 2 = 1.",
+   "Thousands: exchange 1 ten thousand. 12 − 8 = 4.",
+   "Ten thousands: 4 − 1 = 3.",
+   "So 52,413 − 18,265 = 34,148."
+  ],
+  "why": "When a top digit is too small, we exchange 1 from the next place; the value stays the same.",
+  "say": [
+   "Ones under ones.",
+   "Not enough? Exchange 1.",
+   "52,413 − 18,265 = 34,148."
+  ],
+  "answer": "52,413 − 18,265 = 34,148.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide. The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: 10,000 − 3,456 = .",
+  "steps": [
+   "Write 10,000 over 3,456. There are no ones, tens, hundreds or thousands.",
+   "Exchange down one place at a time, from the ten thousands to the ones.",
+   "Now 9 thousands, 9 hundreds, 9 tens, 10 ones.",
+   "Ones: 10 − 6 = 4. Tens: 9 − 5 = 4.",
+   "Hundreds: 9 − 4 = 5. Thousands: 9 − 3 = 6.",
+   "So 10,000 − 3,456 = 6,544."
+  ],
+  "why": "A 0 has nothing to give, so we exchange from the next place that has some; the value stays the same.",
+  "say": [
+   "Ones under ones.",
+   "A 0? Exchange from the next place.",
+   "10,000 − 3,456 = 6,544."
+  ],
+  "answer": "10,000 − 3,456 = 6,544.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-1": {
+  "goal": "We find: 31,534 − 3,274 = .",
+  "steps": [
+   "Write 31,534 over 3,274, ones under ones.",
+   "Ones: 4 − 4 = 0. Tens: exchange 1 hundred. 13 − 7 = 6.",
+   "Hundreds: 4 − 2 = 2.",
+   "Thousands: exchange 1 ten thousand. 11 − 3 = 8.",
+   "Ten thousands: 2, nothing to take away.",
+   "So 31,534 − 3,274 = 28,260."
+  ],
+  "why": "When a top digit is too small, we exchange 1 from the next place; the value stays the same.",
+  "say": [
+   "Ones under ones.",
+   "Not enough? Exchange 1.",
+   "31,534 − 3,274 = 28,260."
+  ],
+  "answer": "31,534 − 3,274 = 28,260."
+ },
+ "ido-2": {
+  "goal": "We find: 30,723 − 4,516 = .",
+  "steps": [
+   "Write 30,723 over 4,516, ones under ones.",
+   "Ones: exchange 1 ten for 10 ones. 13 − 6 = 7.",
+   "Tens: 1 − 1 = 0. Hundreds: 7 − 5 = 2.",
+   "Thousands: exchange 1 ten thousand for 10 thousands. 10 − 4 = 6.",
+   "Ten thousands: 2, nothing to take away.",
+   "So 30,723 − 4,516 = 26,207."
+  ],
+  "why": "When a top digit is too small, we exchange 1 from the next place; the value stays the same.",
+  "say": [
+   "Ones under ones.",
+   "Not enough? Exchange 1.",
+   "30,723 − 4,516 = 26,207."
+  ],
+  "answer": "30,723 − 4,516 = 26,207."
+ },
+ "pre-0": {
+  "goal": "We find: 5,841 − 1,920 = .",
+  "steps": [
+   "Write 5,841 over 1,920, ones under ones.",
+   "Ones: 1 − 0 = 1. Tens: 4 − 2 = 2.",
+   "Hundreds: 8 is less than 9. Exchange 1 thousand for 10 hundreds.",
+   "Hundreds: 18 − 9 = 9. Thousands: 4 − 1 = 3.",
+   "So 5,841 − 1,920 = 3,921."
+  ],
+  "why": "When a top digit is too small, we exchange 1 from the next place; the value stays the same.",
+  "say": [
+   "Ones under ones.",
+   "Not enough? Exchange 1.",
+   "5,841 − 1,920 = 3,921."
+  ],
+  "answer": "5,841 − 1,920 = 3,921."
+ },
+ "wedo-0": {
+  "goal": "We find: 4,214 − 2,539 = .",
+  "steps": [
+   "Write 4,214 over 2,539, ones under ones.",
+   "Ones: exchange 1 ten for 10 ones. 14 − 9 = 5.",
+   "Tens: exchange 1 hundred for 10 tens. 10 − 3 = 7.",
+   "Hundreds: exchange 1 thousand for 10 hundreds. 11 − 5 = 6.",
+   "Thousands: 3 − 2 = 1.",
+   "So 4,214 − 2,539 = 1,675."
+  ],
+  "why": "When a top digit is too small, we exchange 1 from the next place; the value stays the same.",
+  "say": [
+   "Ones under ones.",
+   "Not enough? Exchange 1.",
+   "4,214 − 2,539 = 1,675."
+  ],
+  "answer": "4,214 − 2,539 = 1,675.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-1": {
+  "goal": "We find: 46,832 − 19,024 = .",
+  "steps": [
+   "Write 46,832 over 19,024, ones under ones.",
+   "Ones: exchange 1 ten for 10 ones. 12 − 4 = 8.",
+   "Tens: 2 − 2 = 0. Hundreds: 8 − 0 = 8.",
+   "Thousands: exchange 1 ten thousand for 10 thousands. 16 − 9 = 7.",
+   "Ten thousands: 3 − 1 = 2.",
+   "So 46,832 − 19,024 = 27,808."
+  ],
+  "why": "When a top digit is too small, we exchange 1 from the next place; the value stays the same.",
+  "say": [
+   "Ones under ones.",
+   "Not enough? Exchange 1.",
+   "46,832 − 19,024 = 27,808."
+  ],
+  "answer": "46,832 − 19,024 = 27,808.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-2": {
+  "goal": "We find: 34,520 − 679 = .",
+  "steps": [
+   "Write 34,520 over 679, ones under ones.",
+   "Ones: exchange 1 ten for 10 ones. 10 − 9 = 1.",
+   "Tens: exchange 1 hundred for 10 tens. 11 − 7 = 4.",
+   "Hundreds: exchange 1 thousand for 10 hundreds. 14 − 6 = 8.",
+   "Thousands: 3, nothing to take away. Ten thousands: 3, nothing to take away.",
+   "So 34,520 − 679 = 33,841."
+  ],
+  "why": "When a top digit is too small, we exchange 1 from the next place; the value stays the same.",
+  "say": [
+   "Ones under ones.",
+   "Not enough? Exchange 1.",
+   "34,520 − 679 = 33,841."
+  ],
+  "answer": "34,520 − 679 = 33,841."
+ },
+ "youdo-3": {
+  "goal": "We find: 245,630 − 128,415 = .",
+  "steps": [
+   "Write 245,630 over 128,415, ones under ones.",
+   "Ones: exchange 1 ten for 10 ones. 10 − 5 = 5.",
+   "Tens: 2 − 1 = 1. Hundreds: 6 − 4 = 2.",
+   "Thousands: exchange 1 ten thousand for 10 thousands. 15 − 8 = 7.",
+   "Ten thousands: 3 − 2 = 1. Hundred thousands: 2 − 1 = 1.",
+   "So 245,630 − 128,415 = 117,215."
+  ],
+  "why": "When a top digit is too small, we exchange 1 from the next place; the value stays the same.",
+  "say": [
+   "Ones under ones.",
+   "Not enough? Exchange 1.",
+   "245,630 − 128,415 = 117,215."
+  ],
+  "answer": "245,630 − 128,415 = 117,215.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "warm-1": {
+  "goal": "We find: 472 + 365.",
+  "steps": [
+   "Write 472 and 365 in columns, ones under ones.",
+   "Ones: 2 + 5 = 7.",
+   "Tens: 7 + 6 = 13. Exchange 10 tens for 1 hundred. Write 3.",
+   "So hundreds: 4 + 3 + the exchanged 1 = 8. 472 + 365 = 837."
+  ],
+  "why": "10 in one column makes 1 in the next column, so we exchange.",
+  "say": [
+   "Ones under ones.",
+   "10 or more? I exchange.",
+   "1 exchange.",
+   "472 + 365 = 837."
+  ],
+  "answer": "472 + 365 = 837."
  }
 }

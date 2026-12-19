@@ -214,5 +214,38 @@
    "Draw half past 11."
   ],
   "answer": "The long hand points to 6. The short hand is halfway between 11 and 12."
+ },
+ "warm-2": {
+  "goal": "We decide: which number is bigger, 9 or 4.",
+  "steps": [
+   "Line up 9 dots and 4 dots, one under the other.",
+   "Match each dot with a partner.",
+   "5 of the 9 dots have no partner.",
+   "9 is more than 4.",
+   "So 9 is the bigger number. Circle 9."
+  ],
+  "why": "The row with dots left over has more, so 9 is bigger.",
+  "say": [
+   "Match each dot.",
+   "9 has dots left over.",
+   "9 is bigger than 4."
+  ],
+  "answer": "9 is bigger than 4. Circle 9."
+ },
+ "warm-1": {
+  "goal": "We decide: is it a quarter turn or a half turn.",
+  "steps": [
+   "Start at the gray arrow.",
+   "Follow the blue arrow to the red arrow.",
+   "Count the quarters it goes round: 1, 2.",
+   "So it is a half turn."
+  ],
+  "why": "A quarter turn goes 1 fourth of the way round; a half turn goes 2 quarters.",
+  "say": [
+   "Count the quarters.",
+   "It goes round 2 quarters.",
+   "It is a half turn."
+  ],
+  "answer": "Half turn."
  }
 }

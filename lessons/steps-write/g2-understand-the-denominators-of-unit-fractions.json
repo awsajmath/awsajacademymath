@@ -359,5 +359,22 @@
    "It is 4:15."
   ],
   "answer": "The time is 4:15."
+ },
+ "warm-1": {
+  "goal": "We find: 64 − 23 = .",
+  "steps": [
+   "Write 64 and 23 in columns, ones under ones.",
+   "Ones: 4 − 3 = 1.",
+   "Tens: 6 − 2 = 4. That is 40.",
+   "So 64 − 23 = 41."
+  ],
+  "why": "We take ones from ones and tens from tens, so each place is right.",
+  "say": [
+   "Ones under ones.",
+   "4 − 3 = 1.",
+   "6 − 2 = 4 tens.",
+   "64 − 23 = 41."
+  ],
+  "answer": "64 − 23 = 41."
  }
 }

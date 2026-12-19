@@ -233,5 +233,57 @@
    "7 × 9 = 63."
   ],
   "answer": "7 × 9 = 63."
+ },
+ "pre-2": {
+  "goal": "We find: 90 ÷ 5.",
+  "steps": [
+   "Tens: 9 ÷ 5 = 1 r 4. Exchange 4 tens for 40 ones.",
+   "Ones: 40 ÷ 5 = 8.",
+   "So 90 ÷ 5 = 18."
+  ],
+  "why": "Share one place at a time from the left; any left over is exchanged for 10 of the next place.",
+  "say": [
+   "Start at the left.",
+   "Exchange what is left over.",
+   "Write each answer on top."
+  ],
+  "answer": "90 ÷ 5 = 18."
+ },
+ "warm-3": {
+  "goal": "We find: 500 − 125 = .",
+  "steps": [
+   "Write 500 over 125, ones under ones.",
+   "Ones: 0 is less than 5, and there are no tens.",
+   "Exchange 1 hundred for 10 tens, then 1 ten for 10 ones.",
+   "Now 4 hundreds, 9 tens, 10 ones. 10 − 5 = 5.",
+   "Tens: 9 − 2 = 7. Hundreds: 4 − 1 = 3.",
+   "So 500 − 125 = 375."
+  ],
+  "why": "There are no tens, so we exchange from the next place first. The number keeps its value.",
+  "say": [
+   "No tens? Exchange a hundred first.",
+   "Then exchange 1 ten.",
+   "Take away in each column.",
+   "500 − 125 = 375."
+  ],
+  "answer": "500 − 125 = 375."
+ },
+ "warm-2": {
+  "goal": "We find: 250 + 350 = .",
+  "steps": [
+   "Write 250 over 350, ones under ones.",
+   "Ones: 0 + 0 = 0.",
+   "Tens: 5 + 5 = 10. Exchange 10 tens for 1 hundred. 0 tens left.",
+   "Hundreds: 2 + 3 + the exchanged 1 = 6.",
+   "So 250 + 350 = 600."
+  ],
+  "why": "10 tens make 1 hundred, so we exchange them and add the hundred to the hundreds.",
+  "say": [
+   "Add the ones, then the tens.",
+   "10 tens: exchange 10 tens.",
+   "10 tens make 1 hundred.",
+   "250 + 350 = 600."
+  ],
+  "answer": "250 + 350 = 600."
  }
 }

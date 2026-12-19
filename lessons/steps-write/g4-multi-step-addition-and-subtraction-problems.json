@@ -27,5 +27,36 @@
    "9 × 6 = 54."
   ],
   "answer": "9 × 6 = 54."
+ },
+ "pre-1": {
+  "goal": "We find: how many more Dana has than Talal.",
+  "steps": [
+   "Draw 2 bars. Dana: 45. Talal: 30. The extra bit is ?.",
+   "Find the difference: 45 − 30 = 15.",
+   "Check: 30 + 15 = 45.",
+   "So Dana has 15 more."
+  ],
+  "why": "The bars start together, so the extra bit of the long bar is the difference.",
+  "say": [
+   "The bars start together.",
+   "The extra bit is the difference.",
+   "45 − 30 = 15."
+  ],
+  "answer": "45 − 30 = 15. Dana has 15 more."
+ },
+ "warm-2": {
+  "goal": "We find: the next number after 75.",
+  "steps": [
+   "25 to 50 is + 25. The numbers go up.",
+   "Check: 50 to 75 is + 25. Same jump.",
+   "Next: 75 + 25 = 100.",
+   "So the next number is 100."
+  ],
+  "why": "The pattern makes the same jump of 25 every time.",
+  "say": [
+   "Each jump is + 25.",
+   "75 + 25 = 100."
+  ],
+  "answer": "The next number is 100."
  }
 }

@@ -60,5 +60,213 @@
    "It is 8:20."
   ],
   "answer": "The time is 8:20."
+ },
+ "exit-0": {
+  "goal": "We find: what each interval is worth.",
+  "steps": [
+   "Find 2 labeled marks: 0 and 100. There are 5 small steps.",
+   "The jump from 0 to 100 is 100. The steps are all the same size.",
+   "100 ÷ 5 = 20.",
+   "So each interval is worth 20."
+  ],
+  "why": "5 equal steps share the jump of 100, so we divide.",
+  "say": [
+   "I count the gaps,",
+   "not the marks.",
+   "100 ÷ 5 = 20."
+  ],
+  "answer": "Each interval is 20.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-2": {
+  "goal": "We find: what each interval is worth.",
+  "steps": [
+   "Find 2 labeled marks: 0 and 200. There are 5 small steps.",
+   "The jump from 0 to 200 is 200. The steps are all the same size.",
+   "200 ÷ 5 = 40.",
+   "So each interval is worth 40."
+  ],
+  "why": "5 equal steps share the jump of 200, so we divide.",
+  "say": [
+   "I count the gaps,",
+   "not the marks.",
+   "200 ÷ 5 = 40."
+  ],
+  "answer": "Each interval is 40."
+ },
+ "wedo-0": {
+  "goal": "We find: what each interval is worth.",
+  "steps": [
+   "Find 2 labeled marks: 0 and 100. There are 4 small steps.",
+   "The jump from 0 to 100 is 100. The steps are all the same size.",
+   "100 ÷ 4 = 25.",
+   "So each interval is worth 25."
+  ],
+  "why": "4 equal steps share the jump of 100, so we divide.",
+  "say": [
+   "I count the gaps,",
+   "not the marks.",
+   "100 ÷ 4 = 25."
+  ],
+  "answer": "Each interval is 25."
+ },
+ "youdo-0": {
+  "goal": "We find: what each interval is worth.",
+  "steps": [
+   "Find 2 labeled marks: 0 and 100. There are 2 small steps.",
+   "The jump from 0 to 100 is 100. The steps are all the same size.",
+   "100 ÷ 2 = 50.",
+   "So each interval is worth 50."
+  ],
+  "why": "2 equal steps share the jump of 100, so we divide.",
+  "say": [
+   "I count the gaps,",
+   "not the marks.",
+   "100 ÷ 2 = 50."
+  ],
+  "answer": "Each interval is 50."
+ },
+ "exit-1": {
+  "goal": "We find: the number the arrow points to.",
+  "steps": [
+   "Find 2 labeled marks: 0 and 200. There are 5 small steps.",
+   "200 ÷ 5 = 40, so each step is 40.",
+   "Start at 0, the last labeled mark before the arrow.",
+   "Count on: 40, 80, 120. That is 3 steps.",
+   "So the arrow points to 120."
+  ],
+  "why": "5 equal steps share the jump of 200, so each step is 40.",
+  "say": [
+   "Each interval is 40.",
+   "40, 80, 120.",
+   "The arrow is at 120."
+  ],
+  "answer": "120",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "ido-1": {
+  "goal": "We find: the number the arrow points to.",
+  "steps": [
+   "Find 2 labeled marks: 0 and 100. There are 5 small steps.",
+   "100 ÷ 5 = 20, so each step is 20.",
+   "Start at 0, the last labeled mark before the arrow.",
+   "Count on: 20, 40, 60. That is 3 steps.",
+   "So the arrow points to 60."
+  ],
+  "why": "5 equal steps share the jump of 100, so each step is 20.",
+  "say": [
+   "Each interval is 20.",
+   "20, 40, 60.",
+   "The arrow is at 60."
+  ],
+  "answer": "60",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-2": {
+  "goal": "We find: the number the arrow points to.",
+  "steps": [
+   "Find 2 labeled marks: 100 and 200. There are 10 small steps.",
+   "100 ÷ 10 = 10, so each step is 10.",
+   "Start at 100, the last labeled mark before the arrow.",
+   "Count on: 110, 120, 130, 140, 150. That is 5 steps past 100.",
+   "So the arrow points to 150."
+  ],
+  "why": "10 equal steps share the jump of 100, so each step is 10.",
+  "say": [
+   "Each interval is 10.",
+   "130, 140, 150.",
+   "The arrow is at 150."
+  ],
+  "answer": "150",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-1": {
+  "goal": "We find: the number the arrow points to.",
+  "steps": [
+   "Find 2 labeled marks: 0 and 100. There are 10 small steps.",
+   "100 ÷ 10 = 10, so each step is 10.",
+   "Start at 0, the last labeled mark before the arrow.",
+   "Count on: 10, 20, 30, 40. That is 4 steps.",
+   "So the arrow points to 40."
+  ],
+  "why": "10 equal steps share the jump of 100, so each step is 10.",
+  "say": [
+   "Each interval is 10.",
+   "20, 30, 40.",
+   "The arrow is at 40."
+  ],
+  "answer": "40",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-3": {
+  "goal": "We find: the number the arrow points to.",
+  "steps": [
+   "Find 2 labeled marks: 0 and 100. There are 4 small steps.",
+   "100 ÷ 4 = 25, so each step is 25.",
+   "Start at 0, the last labeled mark before the arrow.",
+   "Count on: 25, 50, 75. That is 3 steps.",
+   "So the arrow points to 75."
+  ],
+  "why": "4 equal steps share the jump of 100, so each step is 25.",
+  "say": [
+   "Each interval is 25.",
+   "25, 50, 75.",
+   "The arrow is at 75."
+  ],
+  "answer": "75",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-4": {
+  "goal": "We find: the number the arrow points to.",
+  "steps": [
+   "Find 2 labeled marks: 0 and 200. There are 10 small steps.",
+   "200 ÷ 10 = 20, so each step is 20.",
+   "Start at 0, the last labeled mark before the arrow.",
+   "Count on: 20, 40, 60, 80, 100, 120. That is 6 steps.",
+   "So the arrow points to 120."
+  ],
+  "why": "10 equal steps share the jump of 200, so each step is 20.",
+  "say": [
+   "Each interval is 20.",
+   "80, 100, 120.",
+   "The arrow is at 120."
+  ],
+  "answer": "120",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-6": {
+  "goal": "We find: the number the arrow points to.",
+  "steps": [
+   "Find 2 labeled marks: 0 and 200. There are 4 small steps.",
+   "200 ÷ 4 = 50, so each step is 50.",
+   "Start at 0, the last labeled mark before the arrow.",
+   "Count on: 50, 100, 150. That is 3 steps.",
+   "So the arrow points to 150."
+  ],
+  "why": "4 equal steps share the jump of 200, so each step is 50.",
+  "say": [
+   "Each interval is 50.",
+   "50, 100, 150.",
+   "The arrow is at 150."
+  ],
+  "answer": "150",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "warm-2": {
+  "goal": "We find: 58 + 26 = .",
+  "steps": [
+   "Write 58 over 26, ones under ones.",
+   "Ones: 8 + 6 = 14. Exchange 10 ones for 1 ten. 4 ones left.",
+   "Tens: 5 + 2 + the exchanged 1 = 8.",
+   "So 58 + 26 = 84."
+  ],
+  "why": "10 ones make 1 ten, so we exchange them and add the ten to the tens.",
+  "say": [
+   "Add the ones first.",
+   "8 + 6 = 14.",
+   "Exchange 10 ones for 1 ten.",
+   "58 + 26 = 84."
+  ],
+  "answer": "58 + 26 = 84."
  }
 }

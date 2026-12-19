@@ -29,5 +29,90 @@
    "It is 4 o’clock."
   ],
   "answer": "The time is 4 o’clock. Circle 4 o’clock."
+ },
+ "ido-0": {
+  "goal": "We find: the number of squares.",
+  "steps": [
+   "Count the squares in the top row: 4.",
+   "Count the rows: 2. Every row has 4 squares.",
+   "4 + 4 = 8.",
+   "So the area is 8 squares."
+  ],
+  "why": "Every row has the same number of squares, so add the rows.",
+  "say": [
+   "Count one row.",
+   "Count the rows.",
+   "Add the rows."
+  ],
+  "answer": "The area is 8 squares.",
+  "note": "The squares are only in the card's picture; the counts are taken from the guide and key."
+ },
+ "wedo-0": {
+  "goal": "We find: the number of squares.",
+  "steps": [
+   "Count the squares in the top row: 5.",
+   "Count the rows: 3. Every row has 5 squares.",
+   "5 + 5 + 5 = 15.",
+   "So the area is 15 squares."
+  ],
+  "why": "Every row has the same number of squares, so add the rows.",
+  "say": [
+   "Count one row.",
+   "Count the rows.",
+   "Add the rows."
+  ],
+  "answer": "The area is 15 squares.",
+  "note": "The squares are only in the card's picture; the counts are taken from the guide and key."
+ },
+ "youdo-0": {
+  "goal": "We find: the number of squares.",
+  "steps": [
+   "Count the squares in the top row: 5.",
+   "Count the rows: 2. Every row has 5 squares.",
+   "5 + 5 = 10.",
+   "So the area is 10 squares."
+  ],
+  "why": "Every row has the same number of squares, so add the rows.",
+  "say": [
+   "Count one row.",
+   "Count the rows.",
+   "Add the rows."
+  ],
+  "answer": "The area is 10 squares.",
+  "note": "The squares are only in the card's picture; the counts are taken from the guide and key."
+ },
+ "youdo-2": {
+  "goal": "We find: the number of squares.",
+  "steps": [
+   "Count the squares in the top row: 2.",
+   "Count the rows: 3. Every row has 2 squares.",
+   "2 + 2 + 2 = 6.",
+   "So the area is 6 squares."
+  ],
+  "why": "Every row has the same number of squares, so add the rows.",
+  "say": [
+   "Count one row.",
+   "Count the rows.",
+   "Add the rows."
+  ],
+  "answer": "The area is 6 squares.",
+  "note": "The squares are only in the card's picture; the counts are taken from the guide and key."
+ },
+ "exit-1": {
+  "goal": "We find: the number of squares.",
+  "steps": [
+   "Count the squares in the top row: 3.",
+   "Count the rows: 4. Every row has 3 squares.",
+   "3 + 3 + 3 + 3 = 12.",
+   "So the area is 12 squares."
+  ],
+  "why": "Every row has the same number of squares, so add the rows.",
+  "say": [
+   "Count one row.",
+   "Count the rows.",
+   "Add the rows."
+  ],
+  "answer": "The area is 12 squares.",
+  "note": "The squares are only in the card's picture; the counts are taken from the guide and key."
  }
 }

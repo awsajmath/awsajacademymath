@@ -123,5 +123,23 @@
   ],
   "answer": "The school bag is shorter than 1 m.",
   "note": "The bag and the meter stick are only in the picture; the steps follow the guide and the key (shorter). The card's teaching point in the dump is for another problem (a rug and meter sticks)."
+ },
+ "wedo-2": {
+  "goal": "We find: the length of the bench to the nearest meter.",
+  "steps": [
+   "One end of the bench is at 0.",
+   "The other end is between 2 and 3.",
+   "The halfway mark is 2 and a half.",
+   "The end is past the halfway mark, so it is nearer to 3.",
+   "So the bench is about 3 m long."
+  ],
+  "why": "The nearest meter is the whole number the end is closest to.",
+  "say": [
+   "It is between 2 and 3.",
+   "It is nearer to 3.",
+   "About 3 m."
+  ],
+  "answer": "The bench is about 3 m long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  }
 }

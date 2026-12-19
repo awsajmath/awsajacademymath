@@ -1,0 +1,271 @@
+# share-group-divide: problem list for L5 (Write it pass)
+
+48 problems in 19 lessons (by grade: K 22, G1 13, G2 10, G3 1, G4 1, G5 1). Template: lessons/player/cpa_types.js, share-group-divide. Each line: lesson, problem id, mode, problem text, then the Make it (M) and See it (S) steps.
+
+
+## k-equal-parts
+- **youdo-6** (line): ★★★ Share 10 dates equally on 2 plates. Draw them. How many on each plate?
+  - M: Count out 10 counters for the dates.
+  - M: Put out 2 plates. Give 1 counter to each plate.
+  - M: Keep going, 1 at a time, until all 10 counters are on the plates. Check that each plate has the same number.
+  - S: Draw 2 plates. Draw 1 dot on each plate. Keep going until you have drawn 10 dots.
+  - S: So count the dots on 1 plate.
+
+## k-make-equal-groups-grouping
+- **ido-0** (full): 8 balls. Circle groups of 2. groups of 2
+  - M: Count out 8 counters for the balls.
+  - M: Take 2 counters. Put a ring around them. That is 1 group.
+  - M: Keep making groups of 2 until all 8 counters are in rings.
+  - S: Draw 8 dots. Circle 2 dots. Then circle 2 more, until every dot is in a ring.
+  - S: So count the rings.
+- **wedo-0** (full): 6 children. Circle groups of 3. groups of 3
+  - M: Count out 6 counters for the children.
+  - M: Take 3 counters. Put a ring around them. That is 1 group.
+  - M: Keep making groups of 3 until all 6 counters are in rings.
+  - S: Draw 6 dots. Circle 3 dots. Then circle 3 more, until every dot is in a ring.
+  - S: So count the rings.
+- **wedo-1** (line): Circle groups of 4. groups of 4
+  - M: Count the things in the picture. Take 1 counter for each one.
+  - M: Put 4 counters together in a ring. Keep going until all the counters are in rings.
+  - S: Circle 4 things in the picture. Then circle 4 more. Keep going until every one is in a ring.
+  - S: So count the rings.
+- **wedo-3** (line): Circle groups of 5. groups of 5
+  - M: Count the things in the picture. Take 1 counter for each one.
+  - M: Put 5 counters together in a ring. Keep going until all the counters are in rings.
+  - S: Circle 5 things in the picture. Then circle 5 more. Keep going until every one is in a ring.
+  - S: So count the rings.
+- **youdo-0** (line): ★ Circle groups of 2. groups of 2
+  - M: Count the things in the picture. Take 1 counter for each one.
+  - M: Put 2 counters together in a ring. Keep going until all the counters are in rings.
+  - S: Circle 2 things in the picture. Then circle 2 more. Keep going until every one is in a ring.
+  - S: So count the rings.
+- **youdo-2** (line): ★ Circle groups of 5. groups of 5
+  - M: Count the things in the picture. Take 1 counter for each one.
+  - M: Put 5 counters together in a ring. Keep going until all the counters are in rings.
+  - S: Circle 5 things in the picture. Then circle 5 more. Keep going until every one is in a ring.
+  - S: So count the rings.
+- **youdo-4** (line): ★★ Circle groups of 3. groups of 3
+  - M: Count the things in the picture. Take 1 counter for each one.
+  - M: Put 3 counters together in a ring. Keep going until all the counters are in rings.
+  - S: Circle 3 things in the picture. Then circle 3 more. Keep going until every one is in a ring.
+  - S: So count the rings.
+- **exit-0** (pill): 15 counters. Circle groups of 5. groups of 5
+  - M: Count out 15 counters.
+  - M: Take 5 counters. Put a ring around them. That is 1 group.
+  - M: Keep making groups of 5 until all 15 counters are in rings.
+  - S: Draw 15 dots. Circle 5 dots. Then circle 5 more, until every dot is in a ring.
+  - S: So count the rings.
+- **youdo-6** (line): ★★★ Circle groups of 10. groups of 10
+  - M: Count the things in the picture. Take 1 counter for each one.
+  - M: Put 10 counters together in a ring. Keep going until all the counters are in rings.
+  - S: Circle 10 things in the picture. Then circle 10 more. Keep going until every one is in a ring.
+  - S: So count the rings.
+- **exit-1** (line): 30 counters. Circle groups of 10. groups of 10
+  - M: Count out 30 counters.
+  - M: Take 10 counters. Put a ring around them. That is 1 group.
+  - M: Keep making groups of 10 until all 30 counters are in rings.
+  - S: Draw 30 dots. Circle 10 dots. Then circle 10 more, until every dot is in a ring.
+  - S: So count the rings.
+
+## k-make-equal-groups-sharing
+- **ido-0** (full): Share 8 candies between 2 plates. Draw them. Each plate has candies.
+  - M: Count out 8 counters for the candies.
+  - M: Put out 2 plates. Give 1 counter to each plate.
+  - M: Keep going, 1 at a time, until all 8 counters are on the plates. Check that each plate has the same number.
+  - S: Draw 2 plates. Draw 1 dot on each plate. Keep going until you have drawn 8 dots.
+  - S: So count the dots on 1 plate.
+- **wedo-0** (full): Share 6 counters into 3 groups. Draw them. in each group
+  - M: Count out 6 counters.
+  - M: Put out 3 plates. Give 1 counter to each plate.
+  - M: Keep going, 1 at a time, until all 6 counters are on the plates. Check that each plate has the same number.
+  - S: Draw 3 plates. Draw 1 dot on each plate. Keep going until you have drawn 6 dots.
+  - S: So count the dots on 1 plate.
+- **wedo-2** (line): 5 children share 10 apples. How many does each child get? Each child gets apples.
+  - M: Count out 10 counters for the apples.
+  - M: Put out 5 plates, 1 for each child. Give 1 counter to each plate.
+  - M: Keep going, 1 at a time, until all 10 counters are on the plates. Check that each plate has the same number.
+  - S: Draw 5 plates. Draw 1 dot on each plate. Keep going until you have drawn 10 dots.
+  - S: So count the dots on 1 plate.
+- **wedo-3** (line): Share 12 cookies between 2 plates. Draw them. Each plate has cookies.
+  - M: Count out 12 counters for the cookies.
+  - M: Put out 2 plates. Give 1 counter to each plate.
+  - M: Keep going, 1 at a time, until all 12 counters are on the plates. Check that each plate has the same number.
+  - S: Draw 2 plates. Draw 1 dot on each plate. Keep going until you have drawn 12 dots.
+  - S: So count the dots on 1 plate.
+- **youdo-0** (line): ★ Share 4 cookies between 2 plates. on each plate
+  - M: Count out 4 counters for the cookies.
+  - M: Put out 2 plates. Give 1 counter to each plate.
+  - M: Keep going, 1 at a time, until all 4 counters are on the plates. Check that each plate has the same number.
+  - S: Draw 2 plates. Draw 1 dot on each plate. Keep going until you have drawn 4 dots.
+  - S: So count the dots on 1 plate.
+- **youdo-1** (line): ★ Share 6 stars between 2 plates. on each plate
+  - M: Count out 6 counters for the stars.
+  - M: Put out 2 plates. Give 1 counter to each plate.
+  - M: Keep going, 1 at a time, until all 6 counters are on the plates. Check that each plate has the same number.
+  - S: Draw 2 plates. Draw 1 dot on each plate. Keep going until you have drawn 6 dots.
+  - S: So count the dots on 1 plate.
+- **exit-0** (pill): Share 12 counters into 3 groups. Draw them. 12 shared into 3 groups is in each group.
+  - M: Count out 12 counters.
+  - M: Put out 3 plates. Give 1 counter to each plate.
+  - M: Keep going, 1 at a time, until all 12 counters are on the plates. Check that each plate has the same number.
+  - S: Draw 3 plates. Draw 1 dot on each plate. Keep going until you have drawn 12 dots.
+  - S: So count the dots on 1 plate.
+- **youdo-2** (line): ★ 10 counters are shared into 2 groups. How many in each group? in each group
+  - M: Count out 10 counters.
+  - M: Put out 2 plates. Give 1 counter to each plate.
+  - M: Keep going, 1 at a time, until all 10 counters are on the plates. Check that each plate has the same number.
+  - S: Draw 2 plates. Draw 1 dot on each plate. Keep going until you have drawn 10 dots.
+  - S: So count the dots on 1 plate.
+- **youdo-4** (line): ★★ Share 9 stars into 3 groups. in each group
+  - M: Count out 9 counters for the stars.
+  - M: Put out 3 plates. Give 1 counter to each plate.
+  - M: Keep going, 1 at a time, until all 9 counters are on the plates. Check that each plate has the same number.
+  - S: Draw 3 plates. Draw 1 dot on each plate. Keep going until you have drawn 9 dots.
+  - S: So count the dots on 1 plate.
+- **youdo-6** (line): ★★★ Share 20 balls into 5 boxes. How many in each box? in each box
+  - M: Count out 20 counters for the balls.
+  - M: Put out 5 plates, 1 for each box. Give 1 counter to each plate.
+  - M: Keep going, 1 at a time, until all 20 counters are on the plates. Check that each plate has the same number.
+  - S: Draw 5 plates. Draw 1 dot on each plate. Keep going until you have drawn 20 dots.
+  - S: So count the dots on 1 plate.
+- **exit-1** (line): Share 15 counters into 5 groups. in each group
+  - M: Count out 15 counters.
+  - M: Put out 5 plates. Give 1 counter to each plate.
+  - M: Keep going, 1 at a time, until all 15 counters are on the plates. Check that each plate has the same number.
+  - S: Draw 5 plates. Draw 1 dot on each plate. Keep going until you have drawn 15 dots.
+  - S: So count the dots on 1 plate.
+
+## g1-find-a-half
+- **pre-1** (quick): Share 6 counters onto 2 plates. Make the groups equal.
+  - S: Deal 6 counters onto 2 plates, 1 at a time. Count 1 plate.
+
+## g1-find-a-quarter
+- **pre-2** (quick): Share 8 counters onto 4 plates. Make the groups equal.
+  - S: Deal 8 counters onto 4 plates, 1 at a time. Count 1 plate.
+
+## g1-find-a-third
+- **pre-1** (quick): 9 shared onto 3 plates. How many on each plate?
+  - S: Deal 9 counters onto 3 plates, 1 at a time. Count 1 plate.
+
+## g1-find-three-quarters
+- **pre-0** (quick): Share 8 into 4 equal groups. How many in each group?
+  - S: Deal 8 counters onto 4 plates, 1 at a time. Count 1 plate.
+
+## g1-four-operations-with-mass
+- **warm-1** (quick): SharingShare 10 into 2 equal groups. How many in each?
+  - S: Deal 10 counters onto 2 plates, 1 at a time. Count 1 plate.
+
+## g1-make-equal-groups-grouping
+- **youdo-0** (line): ★ 12 counters. Circle groups of 2. There are groups.
+  - M: Count out 12 counters.
+  - M: Take 2 counters. Put a ring around them. That is 1 group.
+  - M: Keep making groups of 2 until all 12 counters are in rings.
+  - S: Draw a bar for 12. Mark off a part of 2. Keep marking parts of 2 to the end of the bar.
+  - S: So count the parts. Write how many groups.
+- **exit-1** (line): How many groups of 4 can you make from 20? groups
+  - M: Count out 20 counters.
+  - M: Take 4 counters. Put a ring around them. That is 1 group.
+  - M: Keep making groups of 4 until all 20 counters are in rings.
+  - S: Draw a bar for 20. Mark off a part of 4. Keep marking parts of 4 to the end of the bar.
+  - S: So count the parts. Write how many groups.
+
+## g1-make-equal-groups-sharing
+- **pre-1** (quick): 12 counters in groups of 3. How many groups?
+  - S: Count out 12 counters. Put a ring around each 3. Count the rings.
+- **wedo-1** (line): Share 6 tens into 3 equal groups. tens in each group 60 ÷ 3 =
+  - M: Take 6 ten rods for 60.
+  - M: Put out 3 plates. Give 1 rod to each plate.
+  - M: Keep going, 1 at a time, until all 6 ten rods are on the plates. Check that each plate has the same number.
+  - S: Draw a bar for 60. Split it into 3 equal parts.
+  - S: So write how many tens are in each part. Then write 60 ÷ 3.
+- **youdo-0** (line): ★ 8 counters are shared into 4 groups. Complete the sentence. There are in each group.
+  - M: Count out 8 counters.
+  - M: Put out 4 plates. Give 1 counter to each plate.
+  - M: Keep going, 1 at a time, until all 8 counters are on the plates. Check that each plate has the same number.
+  - S: Draw a bar for 8. Split it into 4 equal parts.
+  - S: So write how many are in each part.
+- **youdo-6** (line): ★★★ Share 4 tens into 2 equal groups. 40 ÷ 2 =
+  - M: Take 4 ten rods for 40.
+  - M: Put out 2 plates. Give 1 rod to each plate.
+  - M: Keep going, 1 at a time, until all 4 ten rods are on the plates. Check that each plate has the same number.
+  - S: Draw a bar for 40. Split it into 2 equal parts.
+  - S: So write how many tens are in each part. Then write 40 ÷ 2.
+- **exit-1** (line): 30 flowers are shared into 5 vases. Write the division. ÷ =
+  - M: Count out 30 counters for the flowers.
+  - M: Put out 5 plates, 1 for each vase. Give 1 counter to each plate.
+  - M: Keep going, 1 at a time, until all 30 counters are on the plates. Check that each plate has the same number.
+  - S: Draw a bar for 30. Split it into 5 equal parts.
+  - S: So find how many are in each part. Write the division: 30 ÷ 5 = the number in each part.
+
+## g1-recognise-a-half
+- **pre-2** (quick): Share 10 cubes onto 2 plates.
+  - S: Deal 10 counters onto 2 plates, 1 at a time. Count 1 plate.
+
+## g2-divide-by-3
+- **pre-2** (quick): 12 cubes in rings of 3. How many groups of 3?
+  - S: Draw a bar for 12. Mark off a part of 3. Keep marking parts of 3 to the end of the bar.
+
+## g2-divide-by-4
+- **warm-1** (quick): Divide10 shared into 2 groups. How many in each?
+  - S: Draw a bar for 10. Split it into 2 equal parts.
+
+## g2-multiplication-equal-groups
+- **wedo-2** (line): Share 12 counters into 3 equal groups. Draw them. There are 3 equal groups of .
+  - M: Count out 12 counters.
+  - M: Put out 3 plates. Give 1 counter to each plate.
+  - M: Keep going, 1 at a time, until all 12 counters are on the plates. Check that each plate has the same number.
+  - S: Draw a bar for 12. Split it into 3 equal parts.
+  - S: So write how many are in each part.
+- **youdo-3** (line): ★★ Put the 6 coins into 3 equal groups. Draw them. There are coins in each group.
+  - M: Count out 6 counters for the coins.
+  - M: Put out 3 plates. Give 1 counter to each plate.
+  - M: Keep going, 1 at a time, until all 6 counters are on the plates. Check that each plate has the same number.
+  - S: Draw a bar for 6. Split it into 3 equal parts.
+  - S: So write how many are in each part.
+
+## g2-sharing-and-grouping
+- **ido-0** (full): Share 15 counters equally into 5 groups. There are altogether. There are groups. There are in each group. ÷ =
+  - M: Count out 15 counters.
+  - M: Put out 5 plates. Give 1 counter to each plate.
+  - M: Keep going, 1 at a time, until all 15 counters are on the plates. Check that each plate has the same number.
+  - S: Draw a bar for 15. Split it into 5 equal parts.
+  - S: So write the total, the number of groups and the number in each group. Then write the division: 15 ÷ 5.
+- **ido-1** (full): Put 15 counters into groups of 5. There are altogether. There are groups. There are in each group. ÷ =
+  - M: Count out 15 counters.
+  - M: Take 5 counters. Put a ring around them. That is 1 group.
+  - M: Keep making groups of 5 until all 15 counters are in rings.
+  - S: Draw a bar for 15. Mark off a part of 5. Keep marking parts of 5 to the end of the bar.
+  - S: So write the total, the number of groups and the number in each group. Then write the division: 15 ÷ 5.
+- **youdo-1** (line): ★ Circle groups of 6. How many groups? groups
+  - M: Count the things in the picture. Take 1 counter for each one.
+  - M: Put 6 counters together in a ring. Keep going until all the counters are in rings.
+  - S: Circle 6 things in the picture. Then circle 6 more. Keep going until every one is in a ring.
+  - S: So count the rings.
+- **youdo-3** (line): ★★ How many groups of 5 can be made from 35? groups
+  - M: Count out 35 counters.
+  - M: Take 5 counters. Put a ring around them. That is 1 group.
+  - M: Keep making groups of 5 until all 35 counters are in rings.
+  - S: Draw a bar for 35. Mark off a part of 5. Keep marking parts of 5 to the end of the bar.
+  - S: So count the parts. Write how many groups.
+- **youdo-6** (line): ★★★ Dana has 16 stickers. She shares them equally with 1 friend. How many stickers does each person get? ÷ =
+  - M: Count out 16 counters for the stickers.
+  - M: Put out 1 plate for Dana and 1 plate for the friend. Give 1 counter to each plate.
+  - M: Keep going, 1 at a time, until all 16 counters are on the plates. Check that each plate has the same number.
+  - S: Draw a bar for 16. Split it into equal parts: 1 for Dana and 1 for the friend.
+  - S: So find how many are in each part. Write the division: 16 ÷ the number of people = the number in each part.
+
+## g2-unit-fractions-of-a-set-of-objects
+- **pre-1** (quick): Share 12 counters onto 3 plates. Make the groups equal.
+  - S: Draw a bar for 12. Split it into 3 equal parts.
+
+## g3-multiply-and-divide-by-6
+- **pre-2** (quick): 12 in groups of 3: groups
+  - S: Draw a bar for 12. Mark off a part of 3. Keep marking parts of 3 to the end of the bar.
+
+## g4-calculate-a-fraction-of-a-quantity
+- **pre-0** (quick): Share 20 into 5 equal groups. How many in each?
+  - S: Draw a bar for 20. Split it into 5 equal parts.
+
+## g5-solve-problems-with-two-unknowns
+- **pre-0** (quick): 12 shared into 2 equal parts?
+  - S: Draw a bar for 12. Split it into 2 equal parts.

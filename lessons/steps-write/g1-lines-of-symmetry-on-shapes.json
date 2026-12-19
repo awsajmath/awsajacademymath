@@ -43,5 +43,184 @@
    "60 − 20 = 40."
   ],
   "answer": "60 − 20 = 40."
+ },
+ "exit-0": {
+  "goal": "We find: the vertical line of symmetry on each shape.",
+  "steps": [
+   "A vertical line goes straight down.",
+   "Rectangle: fold left onto right. The halves fit exactly, corner on corner.",
+   "Triangle: fold left onto right. The halves fit exactly, corner on corner.",
+   "So draw a line straight down the middle of each shape. Both sides are the same."
+  ],
+  "why": "A line of symmetry folds a shape into 2 halves that match.",
+  "say": [
+   "A vertical line goes straight down.",
+   "I draw down the middle.",
+   "Both sides are the same."
+  ],
+  "answer": "A vertical line straight down the middle of the rectangle and of the triangle. Both sides are the same.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We decide: does this triangle have a vertical line of symmetry.",
+  "steps": [
+   "Picture a line straight down the middle of the triangle.",
+   "Picture the left part folding over that line.",
+   "Check each corner and each edge. The 2 parts do not fit exactly.",
+   "So circle No. When I fold it, the sides do not match."
+  ],
+  "why": "A line of symmetry needs 2 halves that fit exactly; these do not.",
+  "say": [
+   "I fold on the line.",
+   "The two sides do not match.",
+   "I circle No."
+  ],
+  "answer": "No. When I fold it, the two sides do not match."
+ },
+ "ido-0": {
+  "goal": "We decide: do both halves of the oval match.",
+  "steps": [
+   "The dashed line cuts the oval into 2 parts.",
+   "Picture the left part folding over the dashed line.",
+   "Check all around the edge. The 2 parts fit exactly.",
+   "So circle Yes. It is symmetrical because both sides are the same."
+  ],
+  "why": "When 2 halves fit exactly on a fold, the line is a line of symmetry.",
+  "say": [
+   "I fold on the line.",
+   "The halves match.",
+   "Both sides are the same."
+  ],
+  "answer": "Yes. It is symmetrical because both sides are the same."
+ },
+ "pre-1": {
+  "goal": "We decide: are the two halves the same.",
+  "steps": [
+   "Flip the left half over in your mind.",
+   "Put it on the right half. They fit exactly.",
+   "So yes, the halves are the same. One is a mirror of the other."
+  ],
+  "why": "A flipped half that fits exactly is the mirror of the other half.",
+  "say": [
+   "Flip one half over.",
+   "The halves match like a mirror.",
+   "Yes, they are the same."
+  ],
+  "answer": "Yes (one is a mirror of the other)."
+ },
+ "wedo-0": {
+  "goal": "We decide: is Faisal's line a line of symmetry.",
+  "steps": [
+   "The dashed line cuts the shape into 2 parts.",
+   "Picture the left part folding over the dashed line.",
+   "Check each corner and each edge. The 2 parts do not fit exactly.",
+   "So circle No. The two sides are not the same."
+  ],
+  "why": "A line in the middle is not always a line of symmetry; the halves must match.",
+  "say": [
+   "Middle is not enough.",
+   "The halves must match.",
+   "No, the sides are not the same."
+  ],
+  "answer": "No. The two sides are not the same."
+ },
+ "wedo-1": {
+  "goal": "We find: the vertical line of symmetry on each shape.",
+  "steps": [
+   "A vertical line goes straight down.",
+   "House: fold left onto right from the top vertex. The halves fit exactly.",
+   "Rhombus: fold left onto right from the top vertex. The halves fit exactly.",
+   "So draw a line straight down the middle of each shape, top vertex to bottom."
+  ],
+  "why": "A line of symmetry folds a shape into 2 halves that fit exactly.",
+  "say": [
+   "A vertical line goes straight down.",
+   "I start at the top vertex.",
+   "I draw down the middle."
+  ],
+  "answer": "A line straight down the middle of each shape, from the top vertex to the bottom."
+ },
+ "youdo-1": {
+  "goal": "We find: the vertical line of symmetry on each shape.",
+  "steps": [
+   "A vertical line goes straight down.",
+   "Trapezoid: fold left onto right. The halves fit exactly, corner on corner.",
+   "Kite: fold left onto right. The halves fit exactly, corner on corner.",
+   "So draw a vertical line down the middle of each shape."
+  ],
+  "why": "A line of symmetry folds a shape into 2 halves that fit exactly.",
+  "say": [
+   "A vertical line goes straight down.",
+   "I draw down the middle.",
+   "Both halves match."
+  ],
+  "answer": "A vertical line down the middle of each shape."
+ },
+ "youdo-2": {
+  "goal": "We find: the vertical line of symmetry on each shape.",
+  "steps": [
+   "A vertical line goes straight down.",
+   "Hexagon: fold left onto right. The halves fit exactly, corner on corner.",
+   "Pentagon: fold left onto right. The halves fit exactly, corner on corner.",
+   "So draw a vertical line down the middle of each shape."
+  ],
+  "why": "A line of symmetry folds a shape into 2 halves that fit exactly.",
+  "say": [
+   "A vertical line goes straight down.",
+   "I draw down the middle.",
+   "Both halves match."
+  ],
+  "answer": "A vertical line down the middle of each shape."
+ },
+ "youdo-4": {
+  "goal": "We find: the whole shape, and its sides and vertices.",
+  "steps": [
+   "Find each vertex of the half. A vertex on the line stays.",
+   "Count the squares from each vertex straight across to the line.",
+   "Count the same number of squares on the other side. Mark a new vertex.",
+   "Join the vertices. The slope goes the other way.",
+   "So it is a triangle with 3 sides and 3 vertices."
+  ],
+  "why": "Each new vertex is the same distance from the line as its partner.",
+  "say": [
+   "I draw the same",
+   "on the other side.",
+   "It is a triangle."
+  ],
+  "answer": "A triangle: 3 sides and 3 vertices."
+ },
+ "youdo-5": {
+  "goal": "We find: the whole shape, and its sides and vertices.",
+  "steps": [
+   "Find each vertex of the half. A vertex on the line stays.",
+   "Count the squares from each vertex straight across to the line.",
+   "Count the same number of squares on the other side. Mark a new vertex.",
+   "Join the vertices. The dashed line is not a side.",
+   "So it is a pentagon with 5 sides and 5 vertices."
+  ],
+  "why": "Each new vertex is the same distance from the line as its partner.",
+  "say": [
+   "I draw the same",
+   "on the other side.",
+   "It is a pentagon."
+  ],
+  "answer": "A pentagon: 5 sides and 5 vertices."
+ },
+ "youdo-6": {
+  "goal": "We find: the whole shape, and its sides and vertices.",
+  "steps": [
+   "Find each vertex of the half. A vertex on the line stays.",
+   "Count the squares from each vertex straight across to the line.",
+   "Count the same number of squares on the other side. Mark a new vertex.",
+   "Join the vertices. Copy the vertices one at a time.",
+   "So it is a T shape with 8 sides and 8 vertices."
+  ],
+  "why": "Each new vertex is the same distance from the line as its partner.",
+  "say": [
+   "I draw the same",
+   "on the other side.",
+   "It is a T shape."
+  ],
+  "answer": "A T shape: 8 sides and 8 vertices."
  }
 }

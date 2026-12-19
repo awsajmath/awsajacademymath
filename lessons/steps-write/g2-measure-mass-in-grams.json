@@ -43,5 +43,217 @@
    "It is 30 g."
   ],
   "answer": "50 ÷ 5 = 10 g. The mass is 30 g."
+ },
+ "exit-0": {
+  "goal": "We find: what 1 interval is worth, then the mass.",
+  "steps": [
+   "Find 2 labeled marks: 0 and 50 g.",
+   "From 0 to 50 g there are 5 small steps.",
+   "50 ÷ 5 = 10, so each step is 10 g.",
+   "Start at 0. Count on: 0, 10, 20, 30, 40. That is 4 steps.",
+   "So 1 interval = 10 g. The mass is 40 g."
+  ],
+  "why": "The 5 equal steps share 50 g, so each step is 10 g.",
+  "say": [
+   "5 steps share 50 g.",
+   "50 ÷ 5 = 10.",
+   "1 interval is 10 g.",
+   "The mass is 40 g."
+  ],
+  "answer": "1 interval = 10 g. The mass is 40 g.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: the mass when the arrow is halfway between 600 g and 700 g.",
+  "steps": [
+   "Find 2 labeled marks: 600 g and 700 g.",
+   "From 600 g to 700 g there are 2 small steps.",
+   "100 ÷ 2 = 50, so each step is 50 g.",
+   "Start at 600 g. Count on: 600, 650. That is 1 step.",
+   "So the mass is 650 g."
+  ],
+  "why": "The 2 equal steps share 100 g, so each step is 50 g.",
+  "say": [
+   "Each step is 50 g.",
+   "I start at 600.",
+   "1 step more: 650.",
+   "The mass is 650 g."
+  ],
+  "answer": "650 g"
+ },
+ "ido-0": {
+  "goal": "We find: the mass of the melon.",
+  "steps": [
+   "Find the pointer.",
+   "It is right on a labeled mark. Read the label: 300.",
+   "So the melon is 300 g."
+  ],
+  "why": "When the pointer is on a label, the label is the reading.",
+  "say": [
+   "I count in 100s.",
+   "It is on 300.",
+   "The mass is 300 g."
+  ],
+  "answer": "300 g",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "ido-1": {
+  "goal": "We find: the mass of the apples.",
+  "steps": [
+   "Find 2 labeled marks: 600 g and 700 g.",
+   "From 600 g to 700 g there are 2 small steps.",
+   "100 ÷ 2 = 50, so each step is 50 g.",
+   "Start at 600 g. Count on: 600, 650. That is 1 step.",
+   "So the apples are 650 g."
+  ],
+  "why": "The 2 equal steps share 100 g, so each step is 50 g.",
+  "say": [
+   "Each step is 50 g.",
+   "I start at 600.",
+   "1 step more: 650.",
+   "The mass is 650 g."
+  ],
+  "answer": "650 g",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "warm-1": {
+  "goal": "We find: how many milliliters are in the jug.",
+  "steps": [
+   "Find the top of the water.",
+   "It is right on a labeled mark. Read the label: 300.",
+   "So the jug has 300 mL."
+  ],
+  "why": "When the top of the water is on a label, the label is the reading.",
+  "say": [
+   "I read the top of the water.",
+   "It is on 300.",
+   "The volume is 300 mL."
+  ],
+  "answer": "300 mL",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-0": {
+  "goal": "We find: the mass of the rice.",
+  "steps": [
+   "Find the pointer.",
+   "It is right on a labeled mark. Read the label: 800.",
+   "So the rice is 800 g."
+  ],
+  "why": "When the pointer is on a label, the label is the reading.",
+  "say": [
+   "I count in 100s.",
+   "It is on 800.",
+   "The mass is 800 g."
+  ],
+  "answer": "800 g",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-1": {
+  "goal": "We find: the mass of the book.",
+  "steps": [
+   "Find 2 labeled marks: 150 g and 200 g.",
+   "From 150 g to 200 g there are 5 small steps.",
+   "50 ÷ 5 = 10, so each step is 10 g.",
+   "Start at 150 g. Count on: 150, 160, 170. That is 2 steps.",
+   "So the book is 170 g."
+  ],
+  "why": "The 5 equal steps share 50 g, so each step is 10 g.",
+  "say": [
+   "Each step is 10 g.",
+   "I start at 150.",
+   "160, 170.",
+   "The mass is 170 g."
+  ],
+  "answer": "170 g",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-0": {
+  "goal": "We find: the mass of the can.",
+  "steps": [
+   "Find the pointer.",
+   "It is right on a labeled mark. Read the label: 200.",
+   "So the can is 200 g."
+  ],
+  "why": "When the pointer is on a label, the label is the reading.",
+  "say": [
+   "I count in 100s.",
+   "It is on 200.",
+   "The mass is 200 g."
+  ],
+  "answer": "200 g",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-1": {
+  "goal": "We find: the mass of the bag.",
+  "steps": [
+   "Find 2 labeled marks: 400 g and 500 g.",
+   "From 400 g to 500 g there are 2 small steps.",
+   "100 ÷ 2 = 50, so each step is 50 g.",
+   "Start at 400 g. Count on: 400, 450. That is 1 step.",
+   "So the bag is 450 g."
+  ],
+  "why": "The 2 equal steps share 100 g, so each step is 50 g.",
+  "say": [
+   "Each step is 50 g.",
+   "I start at 400.",
+   "1 step more: 450.",
+   "The mass is 450 g."
+  ],
+  "answer": "450 g",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-2": {
+  "goal": "We find: what 1 interval is worth, then the mass of the eraser.",
+  "steps": [
+   "Find 2 labeled marks: 50 g and 100 g.",
+   "From 50 g to 100 g there are 5 small steps.",
+   "50 ÷ 5 = 10, so each step is 10 g.",
+   "Start at 50 g. Count on: 50, 60. That is 1 step.",
+   "So 1 interval = 10 g. The eraser is 60 g."
+  ],
+  "why": "The 5 equal steps share 50 g, so each step is 10 g.",
+  "say": [
+   "5 steps share 50 g.",
+   "1 interval is 10 g.",
+   "I start at 50. Then 60.",
+   "The mass is 60 g."
+  ],
+  "answer": "1 interval = 10 g. The mass is 60 g.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-4": {
+  "goal": "We find: how many grams of dates are left.",
+  "steps": [
+   "Draw a bar model. The whole is 164 g. One part is 96 g.",
+   "Ones: 4 − 6? Exchange 1 ten for 10 ones: 14 − 6 = 8.",
+   "Tens: 5 − 9? Exchange 1 hundred for 10 tens: 15 − 9 = 6.",
+   "Hundreds: 0 are left.",
+   "So 164 g − 96 g = 68 g are left."
+  ],
+  "why": "She eats some, so we subtract; a column with too few needs an exchange.",
+  "say": [
+   "She eats some: subtract.",
+   "Exchange 1 ten, then 1 hundred.",
+   "164 − 96 = 68 g."
+  ],
+  "answer": "68 g."
+ },
+ "youdo-7": {
+  "goal": "We find: how much rice Sara has left.",
+  "steps": [
+   "Draw a bar model. First put 250 g and 140 g together.",
+   "250 + 140 = 390 g.",
+   "Then take away 90 g from the total.",
+   "390 − 90 = 300 g.",
+   "So 300 g of rice is left."
+  ],
+  "why": "She buys more, so we add; she uses some, so then we take away.",
+  "say": [
+   "Buy more: add.",
+   "250 + 140 = 390 g.",
+   "Use some: subtract.",
+   "390 − 90 = 300 g."
+  ],
+  "answer": "250 + 140 = 390 g; 390 − 90 = 300 g. 300 g is left."
  }
 }

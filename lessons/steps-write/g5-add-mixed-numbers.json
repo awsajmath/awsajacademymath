@@ -31,5 +31,296 @@
    "0.66 is the greatest."
   ],
   "answer": "0.66 is the greatest number."
+ },
+ "pre-1": {
+  "goal": "We find: the missing numerator in 2/3 = ?/12.",
+  "steps": [
+   "Look at the denominators: 3 × 4 = 12.",
+   "Do the same to the numerator: 2 × 4 = 8.",
+   "So 2/3 = 8/12."
+  ],
+  "why": "Multiplying the numerator and the denominator by the same number keeps the same value.",
+  "say": [
+   "Top and bottom, same number.",
+   "3 × 4 = 12.",
+   "2 × 4 = 8."
+  ],
+  "answer": "2/3 = 8/12. The missing numerator is 8."
+ },
+ "exit-0": {
+  "goal": "We find: 2 2/3 + 1 1/6.",
+  "steps": [
+   "Make the denominators the same: 6.",
+   "2/3 = 4/6.",
+   "Wholes: 2 + 1 = 3.",
+   "Parts: 4/6 + 1/6 = 5/6.",
+   "So 2 2/3 + 1 1/6 = 3 5/6."
+  ],
+  "why": "Parts must be the same size to add. We add wholes to wholes and parts to parts.",
+  "say": [
+   "Same denominators first.",
+   "Add the wholes.",
+   "Add the parts.",
+   "The total is 3 5/6."
+  ],
+  "answer": "2 2/3 + 1 1/6 = 3 5/6.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: 7 5/8 + 1 2/3.",
+  "steps": [
+   "Make the denominators the same: 24.",
+   "5/8 = 15/24 and 2/3 = 16/24.",
+   "Wholes: 7 + 1 = 8.",
+   "Parts: 15/24 + 16/24 = 31/24.",
+   "31/24 is 1 whole and 7/24.",
+   "So 8 + 1 = 9 wholes: 7 5/8 + 1 2/3 = 9 7/24."
+  ],
+  "why": "Parts must be the same size to add. A full set of parts makes 1 more whole.",
+  "say": [
+   "Same denominators first.",
+   "Wholes: 8. Parts: 31/24.",
+   "31/24 is 1 7/24.",
+   "The total is 9 7/24."
+  ],
+  "answer": "7 5/8 + 1 2/3 = 9 7/24.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: 2 1/3 + 1 1/2.",
+  "steps": [
+   "Make the denominators the same: 6.",
+   "1/3 = 2/6 and 1/2 = 3/6.",
+   "Wholes: 2 + 1 = 3.",
+   "Parts: 2/6 + 3/6 = 5/6.",
+   "So 2 1/3 + 1 1/2 = 3 5/6."
+  ],
+  "why": "Parts must be the same size to add. We add wholes to wholes and parts to parts.",
+  "say": [
+   "Same denominators first.",
+   "Add the wholes.",
+   "Add the parts.",
+   "The total is 3 5/6."
+  ],
+  "answer": "2 1/3 + 1 1/2 = 3 5/6."
+ },
+ "ido-1": {
+  "goal": "We find: 1 3/4 + 3 2/5.",
+  "steps": [
+   "Make the denominators the same: 20.",
+   "3/4 = 15/20 and 2/5 = 8/20.",
+   "Wholes: 1 + 3 = 4.",
+   "Parts: 15/20 + 8/20 = 23/20.",
+   "23/20 is 1 whole and 3/20.",
+   "So 4 + 1 = 5 wholes: 1 3/4 + 3 2/5 = 5 3/20."
+  ],
+  "why": "Parts must be the same size to add. A full set of parts makes 1 more whole.",
+  "say": [
+   "Same denominators first.",
+   "Wholes: 4. Parts: 23/20.",
+   "23/20 is 1 3/20.",
+   "The total is 5 3/20."
+  ],
+  "answer": "1 3/4 + 3 2/5 = 5 3/20."
+ },
+ "ido-2": {
+  "goal": "We find: 3 5/6 + 2 1/4.",
+  "steps": [
+   "Make the denominators the same: 12.",
+   "5/6 = 10/12 and 1/4 = 3/12.",
+   "Wholes: 3 + 2 = 5.",
+   "Parts: 10/12 + 3/12 = 13/12.",
+   "13/12 is 1 whole and 1/12.",
+   "So 5 + 1 = 6 wholes: 3 5/6 + 2 1/4 = 6 1/12."
+  ],
+  "why": "Parts must be the same size to add. A full set of parts makes 1 more whole.",
+  "say": [
+   "Same denominators first.",
+   "Wholes: 5. Parts: 13/12.",
+   "13/12 is 1 1/12.",
+   "The total is 6 1/12."
+  ],
+  "answer": "3 5/6 + 2 1/4 = 6 1/12."
+ },
+ "wedo-0": {
+  "goal": "We find: 1 1/2 + 2 1/5.",
+  "steps": [
+   "Make the denominators the same: 10.",
+   "1/2 = 5/10 and 1/5 = 2/10.",
+   "Wholes: 1 + 2 = 3.",
+   "Parts: 5/10 + 2/10 = 7/10.",
+   "So 1 1/2 + 2 1/5 = 3 7/10."
+  ],
+  "why": "Parts must be the same size to add. We add wholes to wholes and parts to parts.",
+  "say": [
+   "Same denominators first.",
+   "Add the wholes.",
+   "Add the parts.",
+   "The total is 3 7/10."
+  ],
+  "answer": "1 1/2 + 2 1/5 = 3 7/10."
+ },
+ "wedo-1": {
+  "goal": "We find: 2 1/4 + 1 1/3.",
+  "steps": [
+   "Make the denominators the same: 12.",
+   "1/4 = 3/12 and 1/3 = 4/12.",
+   "Wholes: 2 + 1 = 3.",
+   "Parts: 3/12 + 4/12 = 7/12.",
+   "So 2 1/4 + 1 1/3 = 3 7/12."
+  ],
+  "why": "Parts must be the same size to add. We add wholes to wholes and parts to parts.",
+  "say": [
+   "Same denominators first.",
+   "Add the wholes.",
+   "Add the parts.",
+   "The total is 3 7/12."
+  ],
+  "answer": "2 1/4 + 1 1/3 = 3 7/12."
+ },
+ "wedo-3": {
+  "goal": "We find: 4 3/5 + 1 1/2.",
+  "steps": [
+   "Make the denominators the same: 10.",
+   "3/5 = 6/10 and 1/2 = 5/10.",
+   "Wholes: 4 + 1 = 5.",
+   "Parts: 6/10 + 5/10 = 11/10.",
+   "11/10 is 1 whole and 1/10.",
+   "So 5 + 1 = 6 wholes: 4 3/5 + 1 1/2 = 6 1/10."
+  ],
+  "why": "Parts must be the same size to add. A full set of parts makes 1 more whole.",
+  "say": [
+   "Same denominators first.",
+   "Wholes: 5. Parts: 11/10.",
+   "11/10 is 1 1/10.",
+   "The total is 6 1/10."
+  ],
+  "answer": "4 3/5 + 1 1/2 = 6 1/10."
+ },
+ "youdo-0": {
+  "goal": "We find: 1 1/4 + 2 1/3.",
+  "steps": [
+   "Make the denominators the same: 12.",
+   "1/4 = 3/12 and 1/3 = 4/12.",
+   "Wholes: 1 + 2 = 3.",
+   "Parts: 3/12 + 4/12 = 7/12.",
+   "So 1 1/4 + 2 1/3 = 3 7/12."
+  ],
+  "why": "Parts must be the same size to add. We add wholes to wholes and parts to parts.",
+  "say": [
+   "Same denominators first.",
+   "Add the wholes.",
+   "Add the parts.",
+   "The total is 3 7/12."
+  ],
+  "answer": "1 1/4 + 2 1/3 = 3 7/12."
+ },
+ "youdo-1": {
+  "goal": "We find: 3 1/2 + 1 1/3.",
+  "steps": [
+   "Make the denominators the same: 6.",
+   "1/2 = 3/6 and 1/3 = 2/6.",
+   "Wholes: 3 + 1 = 4.",
+   "Parts: 3/6 + 2/6 = 5/6.",
+   "So 3 1/2 + 1 1/3 = 4 5/6."
+  ],
+  "why": "Parts must be the same size to add. We add wholes to wholes and parts to parts.",
+  "say": [
+   "Same denominators first.",
+   "Add the wholes.",
+   "Add the parts.",
+   "The total is 4 5/6."
+  ],
+  "answer": "3 1/2 + 1 1/3 = 4 5/6."
+ },
+ "youdo-3": {
+  "goal": "We find: 2 3/4 + 1 2/3.",
+  "steps": [
+   "Make the denominators the same: 12.",
+   "3/4 = 9/12 and 2/3 = 8/12.",
+   "Wholes: 2 + 1 = 3.",
+   "Parts: 9/12 + 8/12 = 17/12.",
+   "17/12 is 1 whole and 5/12.",
+   "So 3 + 1 = 4 wholes: 2 3/4 + 1 2/3 = 4 5/12."
+  ],
+  "why": "Parts must be the same size to add. A full set of parts makes 1 more whole.",
+  "say": [
+   "Same denominators first.",
+   "Wholes: 3. Parts: 17/12.",
+   "17/12 is 1 5/12.",
+   "The total is 4 5/12."
+  ],
+  "answer": "2 3/4 + 1 2/3 = 4 5/12."
+ },
+ "youdo-4": {
+  "goal": "We find: 5 4/5 + 2 1/3.",
+  "steps": [
+   "Make the denominators the same: 15.",
+   "4/5 = 12/15 and 1/3 = 5/15.",
+   "Wholes: 5 + 2 = 7.",
+   "Parts: 12/15 + 5/15 = 17/15.",
+   "17/15 is 1 whole and 2/15.",
+   "So 7 + 1 = 8 wholes: 5 4/5 + 2 1/3 = 8 2/15."
+  ],
+  "why": "Parts must be the same size to add. A full set of parts makes 1 more whole.",
+  "say": [
+   "Same denominators first.",
+   "Wholes: 7. Parts: 17/15.",
+   "17/15 is 1 2/15.",
+   "The total is 8 2/15."
+  ],
+  "answer": "5 4/5 + 2 1/3 = 8 2/15."
+ },
+ "youdo-5": {
+  "goal": "We find: the total distance Ali walks, 1 3/4 + 2 1/3 km.",
+  "steps": [
+   "Make the denominators the same: 12.",
+   "3/4 = 9/12 and 1/3 = 4/12.",
+   "Wholes: 1 + 2 = 3.",
+   "Parts: 9/12 + 4/12 = 13/12.",
+   "13/12 is 1 whole and 1/12.",
+   "So 3 + 1 = 4 wholes: 1 3/4 + 2 1/3 = 4 1/12 km."
+  ],
+  "why": "Parts must be the same size to add. A full set of parts makes 1 more whole.",
+  "say": [
+   "Same denominators first.",
+   "Wholes: 3. Parts: 13/12.",
+   "13/12 is 1 1/12.",
+   "The total is 4 1/12 km."
+  ],
+  "answer": "Ali walks 4 1/12 km in total. 1 3/4 + 2 1/3 = 4 1/12."
+ },
+ "pre-0": {
+  "goal": "We find: 19/15 as a mixed number.",
+  "steps": [
+   "19 fifteenths: 15 fifteenths make 1 whole.",
+   "19 − 15 = 4. 4 fifteenths are left.",
+   "So 19/15 = 1 4/15."
+  ],
+  "why": "15 fifteenths make 1 whole, so we make as many wholes as we can and keep the rest.",
+  "say": [
+   "15 fifteenths make 1 whole.",
+   "1 whole, 4 left.",
+   "19/15 = 1 4/15."
+  ],
+  "answer": "19/15 = 1 4/15."
+ },
+ "warm-3": {
+  "goal": "We find: 36 × 24.",
+  "steps": [
+   "Write 36 with 24 under it. Line up the ones.",
+   "Ones row: 36 × 4 = 144. Exchange 2 tens.",
+   "Tens row: write 0 first. 36 × 20 = 720.",
+   "Add the 2 rows: 144 + 720 = 864.",
+   "So 36 × 24 = 864."
+  ],
+  "why": "24 is 20 and 4, so 36 × 24 is 36 × 4 plus 36 × 20.",
+  "say": [
+   "Ones row first.",
+   "Then a 0 and the tens.",
+   "Add the 2 rows.",
+   "36 × 24 = 864."
+  ],
+  "answer": "36 × 24 = 864."
  }
 }

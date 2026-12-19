@@ -295,5 +295,72 @@
    "6 × 3 = 18."
   ],
   "answer": "6 × 3 = 18."
+ },
+ "ido-2": {
+  "goal": "We find: the number shown, which Badr reads as 134.",
+  "steps": [
+   "Count the places: 4.",
+   "Thousands 1, hundreds 3, tens 4.",
+   "Ones: empty, write 0.",
+   "So the number is 1,340, not 134."
+  ],
+  "why": "The 0 holds the ones place, so each digit stays in its place.",
+  "say": [
+   "Count the places.",
+   "Empty ones: write 0.",
+   "The number is 1,340."
+  ],
+  "answer": "1 thousand, 3 hundreds, 4 tens, 0 ones. The number is 1,340.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-4": {
+  "goal": "We decide: did Mo make 3,250?",
+  "steps": [
+   "Read Mo’s chart: 3 thousands, 2 hundreds, 0 tens, 5 ones.",
+   "Mo made 3,205.",
+   "3,250 has 5 tens and 0 ones.",
+   "So Mo is not correct: the 5 should be in the tens."
+  ],
+  "why": "Each counter must sit in the place it stands for.",
+  "say": [
+   "Read Mo’s chart.",
+   "Mo made 3,205.",
+   "The 5 goes in tens."
+  ],
+  "answer": "No. Mo made 3,205. The 5 should be in the tens place.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-6": {
+  "goal": "We find: the number shown on the Gattegno chart.",
+  "steps": [
+   "Find the shaded thousands: 3,000.",
+   "Hundreds: 600.",
+   "Tens: 40. Ones: 2.",
+   "So 3,000 + 600 + 40 + 2 = 3,642."
+  ],
+  "why": "Each shaded cell is one part; add the parts.",
+  "say": [
+   "Read each row.",
+   "Add the parts.",
+   "The number is 3,642."
+  ],
+  "answer": "3,642",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-7": {
+  "goal": "We find: two 4-digit numbers from the cards 2, 0, 5 and 3.",
+  "steps": [
+   "The first card cannot be 0.",
+   "Put 2 first: 2,053.",
+   "Change the order, 5 first: 5,320.",
+   "So two numbers are 2,053 and 5,320 (others work too)."
+  ],
+  "why": "A 4-digit number needs a digit that is not 0 in the thousands.",
+  "say": [
+   "Do not start with 0.",
+   "Make 2,053.",
+   "Then make 5,320."
+  ],
+  "answer": "e.g. 2,053 and 5,320 (any order, but 0 cannot go first)."
  }
 }

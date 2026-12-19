@@ -77,5 +77,66 @@
    "6,750 rounds to 7,000."
   ],
   "answer": "6,750 rounds to 7,000."
+ },
+ "pre-0": {
+  "goal": "We find: the missing numerator in 1/2 = ?/6.",
+  "steps": [
+   "Look at the denominators: 2 × 3 = 6.",
+   "Do the same to the numerator: 1 × 3 = 3.",
+   "So 1/2 = 3/6."
+  ],
+  "why": "Multiplying the numerator and the denominator by the same number keeps the same value.",
+  "say": [
+   "Top and bottom, same number.",
+   "2 × 3 = 6.",
+   "1 × 3 = 3."
+  ],
+  "answer": "1/2 = 3/6. The missing numerator is 3."
+ },
+ "wedo-0": {
+  "goal": "We find: the sixths and twelfths that are the same as 2/3.",
+  "steps": [
+   "Find 2/3 on the fraction wall: 3 equal parts, 2 shaded.",
+   "Sixths row: count up to the gold line: 4.",
+   "Twelfths row: count up to the gold line: 8.",
+   "So 2/3 = 4/6 = 8/12."
+  ],
+  "why": "All three rows are shaded to the same length, so the fractions are equal.",
+  "say": [
+   "Same length, same value.",
+   "2/3 = 4/6 = 8/12."
+  ],
+  "answer": "2/3 = 4/6 = 8/12."
+ },
+ "youdo-0": {
+  "goal": "We find: the missing numbers in 1/2 = ?/4 = ?/8.",
+  "steps": [
+   "Fourths: 2 × 2 = 4, so 1 × 2 = 2.",
+   "Eighths: 2 × 4 = 8, so 1 × 4 = 4.",
+   "So 1/2 = 2/4 = 4/8."
+  ],
+  "why": "Multiplying the numerator and the denominator by the same number keeps the same value.",
+  "say": [
+   "Top and bottom, same number.",
+   "1/2 = 2/4 = 4/8."
+  ],
+  "answer": "1/2 = 2/4 = 4/8."
+ },
+ "warm-1": {
+  "goal": "We decide: which is greater, 1/3 or 1/5.",
+  "steps": [
+   "Draw 2 bars the same length, in 3 and 5 equal parts.",
+   "Shade 1 part of each bar.",
+   "The more parts in a whole, the smaller each part.",
+   "Thirds are bigger parts than fifths.",
+   "So 1/3 is greater. Circle 1/3."
+  ],
+  "why": "With the same number of shaded parts, the fraction with bigger parts is greater.",
+  "say": [
+   "Same numerator: 1 part.",
+   "More parts, smaller parts.",
+   "1/3 is greater."
+  ],
+  "answer": "1/3 is greater."
  }
 }

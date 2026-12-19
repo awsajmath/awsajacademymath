@@ -350,5 +350,22 @@
    "27 rounds to 30."
   ],
   "answer": "27 rounds to 30."
+ },
+ "warm-2": {
+  "goal": "We decide: which is greater, 3/7 or 6/7.",
+  "steps": [
+   "Draw 2 bars the same length, each in 7 equal parts.",
+   "Shade 3 parts and 6 parts.",
+   "The parts are the same size (sevenths).",
+   "Compare the shaded parts: 6 is more than 3.",
+   "So 6/7 is greater. Circle 6/7."
+  ],
+  "why": "The parts are the same size, so the fraction with more parts is greater.",
+  "say": [
+   "Both are sevenths.",
+   "More parts is greater.",
+   "6/7 is greater than 3/7."
+  ],
+  "answer": "6/7 (circle 6/7)."
  }
 }

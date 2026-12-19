@@ -332,5 +332,22 @@
    "The area is 24 square cm."
   ],
   "answer": "Area = 24 square cm."
+ },
+ "warm-3": {
+  "goal": "We find: 450 + 270.",
+  "steps": [
+   "Write 450 and 270 in columns, ones under ones.",
+   "Ones: 0 + 0 = 0.",
+   "Tens: 5 + 7 = 12. Exchange 10 tens for 1 hundred. Write 2.",
+   "So hundreds: 4 + 2 + the exchanged 1 = 7. 450 + 270 = 720."
+  ],
+  "why": "10 in one column makes 1 in the next column, so we exchange.",
+  "say": [
+   "Ones under ones.",
+   "10 or more? I exchange.",
+   "1 exchange.",
+   "450 + 270 = 720."
+  ],
+  "answer": "450 + 270 = 720."
  }
 }
