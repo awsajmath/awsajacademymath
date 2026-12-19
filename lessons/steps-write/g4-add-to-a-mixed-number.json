@@ -292,5 +292,21 @@
    "6 sixths make 1 whole."
   ],
   "answer": "2 3/6"
+ },
+ "warm-1": {
+  "goal": "We find: the next term after 17.",
+  "steps": [
+   "The rule is add 4. Each number is 4 more.",
+   "Check: 5 + 4 = 9. 9 + 4 = 13.",
+   "Add 4 to 17: 17 + 4 = 21.",
+   "So the next term is 21."
+  ],
+  "why": "The pattern makes the same jump of 4 every time.",
+  "say": [
+   "The rule is add 4.",
+   "17 + 4 = 21.",
+   "The next term is 21."
+  ],
+  "answer": "The next term is 21."
  }
 }

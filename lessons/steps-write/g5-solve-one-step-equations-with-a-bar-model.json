@@ -290,5 +290,20 @@
    "n = 18."
   ],
   "answer": "n = 18. Check: 18 + 12 = 30."
+ },
+ "warm-3": {
+  "goal": "We find: the output when 6 goes in.",
+  "steps": [
+   "The input is 6. The rule is × 4.",
+   "6 × 4 = 24.",
+   "So the output is 24."
+  ],
+  "why": "To find the output, we do the rule to the input.",
+  "say": [
+   "Do the rule",
+   "to the input.",
+   "6 × 4 = 24."
+  ],
+  "answer": "6 × 4 = 24. The output is 24."
  }
 }

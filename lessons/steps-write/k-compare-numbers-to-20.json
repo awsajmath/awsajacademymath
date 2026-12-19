@@ -173,5 +173,22 @@
    "the greater number, 11."
   ],
   "answer": "9 < 11. 9 is less than 11."
+ },
+ "warm-1": {
+  "goal": "We find: what comes next in the pattern.",
+  "steps": [
+   "Say the pattern: circle, square, circle, square.",
+   "The part that repeats is circle, square.",
+   "Say it again past the end: circle.",
+   "So draw a circle."
+  ],
+  "why": "The pattern repeats circle, square, so after a square comes a circle.",
+  "say": [
+   "A pattern repeats.",
+   "Circle, square, circle, square.",
+   "Next is a circle."
+  ],
+  "answer": "a circle",
+  "note": "The shapes are only in the card's picture; they are taken from the key and guide."
  }
 }

@@ -202,5 +202,21 @@
    "Then up again."
   ],
   "answer": "a flag pointing left (a quarter turn more), then the first flag again (pointing up)"
+ },
+ "pre-2": {
+  "goal": "We find: the next shape in the pattern.",
+  "steps": [
+   "The part that repeats is triangle, arrow.",
+   "The last shape is a triangle.",
+   "After a triangle comes an arrow.",
+   "So an arrow comes next."
+  ],
+  "why": "The 2 shapes take turns, so an arrow always follows a triangle.",
+  "say": [
+   "The 2 shapes take turns.",
+   "Triangle, arrow, triangle,",
+   "then arrow."
+  ],
+  "answer": "an arrow"
  }
 }

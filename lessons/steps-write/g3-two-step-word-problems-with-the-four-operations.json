@@ -14,5 +14,22 @@
    "35 − 12 = 23."
   ],
   "answer": "35 − 12 = 23."
+ },
+ "warm-0": {
+  "goal": "We find: the rule, and the output when 3 goes in.",
+  "steps": [
+   "First pair: 1 goes in, 4 comes out. 1 + 3 = 4.",
+   "Check: 2 + 3 = 5. The rule works.",
+   "Use the rule on 3: 3 + 3 = 6.",
+   "So the rule is add 3. The output is 6."
+  ],
+  "why": "A rule does the same thing to every input.",
+  "say": [
+   "The same rule every row.",
+   "1 + 3 = 4.",
+   "The rule is add 3.",
+   "3 + 3 = 6."
+  ],
+  "answer": "The rule is add 3. The missing output is 6."
  }
 }

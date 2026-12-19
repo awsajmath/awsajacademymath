@@ -357,5 +357,37 @@
    "2/9 is greater than 2/11."
   ],
   "answer": "2/9 > 2/11 (2/9 is greater than 2/11)."
+ },
+ "warm-1": {
+  "goal": "We find: the output when 5 goes in.",
+  "steps": [
+   "Put 5 into the machine.",
+   "First box: × 3. 5 × 3 = 15.",
+   "Next box: + 2. 15 + 2 = 17.",
+   "So the output is 17."
+  ],
+  "why": "The machine does the boxes in order, first box first.",
+  "say": [
+   "First box, then next box.",
+   "5 times 3 is 15.",
+   "15 add 2 is 17."
+  ],
+  "answer": "The output is 17."
+ },
+ "warm-2": {
+  "goal": "We find: the next term after 11.",
+  "steps": [
+   "Find the jump: 2 to 5 is + 3.",
+   "Check: 5 to 8 is + 3. 8 to 11 is + 3.",
+   "Make the same jump: 11 + 3 = 14.",
+   "So the next term is 14."
+  ],
+  "why": "A rule makes the same jump every time.",
+  "say": [
+   "Each jump is 3.",
+   "The rule is add 3.",
+   "11 + 3 = 14."
+  ],
+  "answer": "The next term is 14."
  }
 }

@@ -247,5 +247,21 @@
    "837 − 659 = 178."
   ],
   "answer": "837 − 659 = 178."
+ },
+ "warm-3": {
+  "goal": "We find: the rule, and the output when 4 goes in.",
+  "steps": [
+   "First pair: 2 goes in, 8 comes out. 2 × 4 = 8.",
+   "Check: 3 × 4 = 12. The rule works.",
+   "Use the rule on 4: 4 × 4 = 16.",
+   "So the rule is multiply by 4. The output is 16."
+  ],
+  "why": "A rule does the same thing to every input.",
+  "say": [
+   "2 makes 8, 3 makes 12.",
+   "The rule is multiply by 4.",
+   "4 × 4 = 16."
+  ],
+  "answer": "The rule is multiply by 4. The missing output is 16."
  }
 }

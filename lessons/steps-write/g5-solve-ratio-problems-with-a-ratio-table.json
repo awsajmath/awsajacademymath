@@ -289,5 +289,20 @@
    "2 × 4 = 8."
   ],
   "answer": "8 boys"
+ },
+ "warm-3": {
+  "goal": "We find: the next number in 5, 10, 15.",
+  "steps": [
+   "5 to 10: the numbers go up by 5.",
+   "Check: 10 to 15 is + 5.",
+   "15 + 5 = 20.",
+   "So the next number is 20."
+  ],
+  "why": "A rule makes the same jump every time.",
+  "say": [
+   "Each jump is + 5.",
+   "5, 10, 15, 20."
+  ],
+  "answer": "5, 10, 15, 20. The next number is 20."
  }
 }

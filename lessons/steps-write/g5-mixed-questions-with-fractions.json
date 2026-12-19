@@ -30,5 +30,20 @@
    "3 eighths are left"
   ],
   "answer": "3 eighths (3/8)"
+ },
+ "warm-2": {
+  "goal": "We find: the next term after 13.",
+  "steps": [
+   "4 to 7 is + 3. The numbers go up.",
+   "Check: 7 to 10 and 10 to 13 are + 3.",
+   "Next: 13 + 3 = 16.",
+   "So the next term is 16."
+  ],
+  "why": "The pattern makes the same jump of 3 every time.",
+  "say": [
+   "The rule is add 3.",
+   "13 + 3 = 16."
+  ],
+  "answer": "The next term is 16."
  }
 }
