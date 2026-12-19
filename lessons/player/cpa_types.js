@@ -3,7 +3,7 @@
    steps, each with its own picture. A problem no template reads keeps the lines from its Concrete/visual card.
    Look: Tim's approved /mnt/project-files/large/L6/q/steps-make-see-write.png (given numbers in colored boxes: the first
    red, the second blue; moves in gold; the answer is never shaded).
-   Types built: make-10-to-add, number-bonds, times-table-array, count-sequence, shapes-2d, fraction-of-shape, add-sub-one-place, rounding, quick-fact, time-durations, fraction-of-set, count-money, powers-of-10, number-line-position, count-objects, factors-multiples-primes, convert-units, compare-measures, tens-ones, fraction-decimal-percent, compare-multi-digit, place-value-3-4-digit, divide-by-1-digit, perimeter, area-rectangles, decimal-place-value, tell-time, money-calculation, coordinates, add-sub-fractions, read-scales, bar-model-word-problem, missing-angles, measure-length, shapes-3d, pictogram-tally, identify-angles, compare-small, equal-groups, add-sub-2-digit-no-exchange, measure-calculation, equivalent-fractions, column-subtract, add-2-digit-exchange, multiply-by-1-digit, subtract-2-digit-exchange, position-direction, compare-fractions, add-sub-mixed, ratio-proportion, column-add, place-value-large, doubles-halves, teen-numbers, add-sub-decimals, share-group-divide, equation-balance, mixed-improper, expressions-order-ops, add-within-20, shape-patterns, fraction-number-line, function-machine-rule. */
+   Types built: make-10-to-add, number-bonds, times-table-array, count-sequence, shapes-2d, fraction-of-shape, add-sub-one-place, rounding, quick-fact, time-durations, fraction-of-set, count-money, powers-of-10, number-line-position, count-objects, factors-multiples-primes, convert-units, compare-measures, tens-ones, fraction-decimal-percent, compare-multi-digit, place-value-3-4-digit, divide-by-1-digit, perimeter, area-rectangles, decimal-place-value, tell-time, money-calculation, coordinates, add-sub-fractions, read-scales, bar-model-word-problem, missing-angles, measure-length, shapes-3d, pictogram-tally, identify-angles, compare-small, equal-groups, add-sub-2-digit-no-exchange, measure-calculation, equivalent-fractions, column-subtract, add-2-digit-exchange, multiply-by-1-digit, subtract-2-digit-exchange, position-direction, compare-fractions, add-sub-mixed, ratio-proportion, column-add, place-value-large, doubles-halves, teen-numbers, add-sub-decimals, share-group-divide, equation-balance, mixed-improper, expressions-order-ops, add-within-20, shape-patterns, fraction-number-line, function-machine-rule, negative-numbers, fraction-times-whole, volume. */
 (function () {
   'use strict';
   if (window.AwsajCPATypes) return;
@@ -14471,6 +14471,901 @@
       }
     }
     return null;
+  } });
+
+  /* ---------------------------------------------------------------- negative-numbers: count through zero, compare, add, subtract and find the difference with negative numbers (G4-G5)
+     Only in the 6 negative number lessons (NN_L). Kinds: fill (a count through 0: the card's own number line, across or up and
+     down, or its row of number tiles, with empty boxes: "Write the missing numbers.", "Count back in 2s. Write the missing
+     numbers.", "Count on from −4 to 2. ...", "Continue the count.", "Complete the number line.", "The line counts in 2s.";
+     or a list in the words: "Count back from 3 to −3. 3, 2, 1, 0, , , −3", "Write the next 3 numbers. 24, 18, 12, , ,",
+     "Count back in 5s from 2. 2, , ,", "2, 1, 0,"), compare ("Compare −7 and −4. Write < or >.", "Write < or >. −2 1 −6 −9",
+     "Which temperature is warmer? Write < or >. −3 −1"), change (a temperature that gets colder or falls, a lift that goes
+     down, past 0), calc ("Find 4 less than 1. 1 − 4 =", "Find 5 more than −3. −3 + 5 =", "5 − 8 = (use a number line)",
+     "Complete. 3 − 5 = −1 + 3 =", "1 less than 1 is") and diff ("Find the difference between 3 and −2. Count the jumps.",
+     "... Jump to 0. 8 + 9 =", "Find the difference between −3 °C and 4 °C.", London and Moscow, day and night, floors, a ship
+     below and above sea level). A count must reach a negative number (or reach 0 going back).
+     Left out: claims (says, True or False, Explain), Circle / Which (but "Which floor is it on now?"), ordering, the card's
+     tables (Madrid and Oslo), "Find the step", forwards or backwards, the diver, 2-step stories, reading a letter on a line,
+     counts that never reach 0, the large number lessons (add and subtract integers, compare and order any integers).
+     Make it: a paper number strip or thermometer strip with 0 in the middle and a paper clip moved 1 mark at a time.
+     See it: our own number line (across for a count, like the card; up and down for the rest, 0 in the middle, greater up the
+     line) with the given numbers in red and blue, gold jumps, empty boxes and a gold ? where the answer goes. The number in a
+     box, the landing number, the difference and the sign are never said or drawn; one So line, no picture. */
+  const NN_L = /^(g4-understand-negative-numbers|g4-count-through-zero-in-1s|g4-count-through-zero-in-multiples|g4-compare-and-order-negative-numbers|g4-find-the-difference|g5-negative-numbers)$/;
+  const NN_N = '[−-]?\\d{1,3}';
+  const nnV = s => +String(s).replace('−', '-');
+  const nnF = v => v < 0 ? '−' + (-v) : String(v);
+  const nnFill = c => c === RED ? '#FDECEC' : c === BLUE ? '#E8F0FB' : '#fff';
+  // a number line through the slots vals (evenly spaced, or by value with o.prop). o.vert: up and down (vals[0] at the bottom).
+  // o.lab [i] numbers printed (default all), o.box [i] empty boxes, o.q i a gold ? in place of the number, o.dots {i: color},
+  // o.arcs [{a, b, lab}] gold jumps from slot a to slot b, o.cap a word over the line (°C), o.side {i: word} beside a slot
+  function nnDraw(vals, o) {
+    o = o || {}; const n = vals.length, vert = !!o.vert, span = vals[n - 1] - vals[0];
+    const pos = i => n === 1 ? 0 : o.prop ? (vals[i] - vals[0]) / span : i / (n - 1);
+    const lab = new Set(o.lab || vals.map((_, i) => i)), box = new Set(o.box || []), dots = o.dots || {};
+    const zi = vals.indexOf(0);
+    let s = defs;
+    if (!vert) {
+      const x0 = 46, x1 = 594, sp = (x1 - x0) / Math.max(1, n - 1), X = i => x0 + pos(i) * (x1 - x0);
+      const arcH = (o.arcs || []).length ? Math.min(70, 26 + Math.max(...o.arcs.map(r => Math.abs(X(r.b) - X(r.a)))) * .22) : 0;
+      const Y = 40 + arcH + ((o.arcs || []).some(r => r.lab) ? 30 : 0), fs = o.prop ? 22 : sp < 40 ? 17 : sp < 52 ? 20 : 24;
+      s += `<line x1="${x0 - 26}" x2="${x1 + 26}" y1="${Y}" y2="${Y}" stroke="${INK}" stroke-width="3"/>`;
+      vals.forEach((v, i) => { const z = i === zi; s += `<line x1="${X(i)}" x2="${X(i)}" y1="${Y - (z ? 17 : 11)}" y2="${Y + (z ? 17 : 11)}" stroke="${INK}" stroke-width="${z ? 3.4 : 2.2}"/>`; });
+      vals.forEach((v, i) => { const x = X(i), c = dots[i];
+        if (box.has(i)) { const w = Math.min(50, sp - 6); s += `<rect x="${x - w / 2}" y="${Y + 22}" width="${w}" height="36" rx="6" fill="#fff" stroke="${INK}" stroke-width="2.4"/>`; }
+        else if (o.q === i) s += txt(x, Y + 40, '?', { size: 28, w: 800, fill: GOLD });
+        else if (lab.has(i)) { if (c) { const w = Math.max(38, nnF(v).length * fs * .62 + 12); s += `<rect x="${x - w / 2}" y="${Y + 22}" width="${w}" height="36" rx="6" fill="${nnFill(c)}" stroke="${c}" stroke-width="2.4"/>`; }
+          s += txt(x, Y + 40, nnF(v), { size: fs, w: i === zi || c ? 700 : 500, fill: c || INK }); }
+        if (c) s += `<circle cx="${x}" cy="${Y}" r="8" fill="${c}"/>`; });
+      (o.arcs || []).forEach(r => { const a = X(r.a), b = X(r.b), h = Math.min(70, 26 + Math.abs(b - a) * .22), m = (a + b) / 2;
+        s += `<path d="M${a} ${Y - 8}Q${m} ${Y - 8 - h * 1.6} ${b + (b > a ? -3 : 3)} ${Y - 9}" fill="none" stroke="${GOLD}" stroke-width="3.5" marker-end="url(#cpaAh)"/>`;
+        if (r.lab) { const w = Math.max(40, String(r.lab).length * 13 + 16); s += `<rect x="${m - w / 2}" y="${Y - 8 - h * .8 - 44}" width="${w}" height="30" rx="7" fill="#FFE08A" stroke="${GOLD}" stroke-width="2"/>` + txt(m, Y - 8 - h * .8 - 29, r.lab, { size: 19, fill: '#6E4300' }); } });
+      return svg(640, Y + 70, s);
+    }
+    const L = o.prop ? 400 : Math.min(40, 420 / Math.max(1, n - 1)) * Math.max(1, n - 1), sp = n > 1 ? L / (n - 1) : 40, top = o.cap ? 52 : 26, Y = i => top + (1 - pos(i)) * L;
+    const arcW = (o.arcs || []).length ? Math.min(90, 26 + Math.max(...o.arcs.map(r => Math.abs(Y(r.b) - Y(r.a)))) * .2) : 0, labW = (o.arcs || []).some(r => r.lab) ? 56 : 0;
+    const X = 40 + labW + arcW + 10, fs = o.prop ? 22 : sp < 22 ? 15 : sp < 30 ? 18 : 22;
+    if (o.cap) s += txt(X, 20, o.cap, { size: 20, w: 600, fill: '#5F6B7A' });
+    s += `<line x1="${X}" x2="${X}" y1="${top - 16}" y2="${top + L + 16}" stroke="${INK}" stroke-width="3"/>`;
+    vals.forEach((v, i) => { const z = i === zi; s += `<line x1="${X - (z ? 17 : 11)}" x2="${X + (z ? 17 : 11)}" y1="${Y(i)}" y2="${Y(i)}" stroke="${INK}" stroke-width="${z ? 3.4 : 2.2}"/>`; });
+    let wMax = 0;
+    vals.forEach((v, i) => { const y = Y(i), c = dots[i], lx = X + 24;
+      if (box.has(i)) { const h = Math.min(34, sp - 4); s += `<rect x="${lx}" y="${y - h / 2}" width="54" height="${h}" rx="6" fill="#fff" stroke="${INK}" stroke-width="2.4"/>`; wMax = Math.max(wMax, 60); }
+      else if (o.q === i) { s += txt(lx + 4, y + 1, '?', { size: Math.max(20, fs + 4), w: 800, fill: GOLD, anchor: 'start' }); wMax = Math.max(wMax, 24); }
+      else if (lab.has(i)) { const w = nnF(v).length * fs * .62 + 12;
+        if (c) s += `<rect x="${lx - 4}" y="${y - Math.min(17, sp / 2)}" width="${w}" height="${Math.min(34, sp)}" rx="6" fill="${nnFill(c)}" stroke="${c}" stroke-width="2.4"/>`;
+        s += txt(lx + 2, y + 1, nnF(v), { size: fs, w: i === zi || c ? 700 : 500, fill: c || INK, anchor: 'start' }); wMax = Math.max(wMax, w); }
+      if (c) s += `<circle cx="${X}" cy="${y}" r="8" fill="${c}"/>`;
+      if (o.side && o.side[i]) { s += txt(X + 24 + wMax + 14, y + 1, o.side[i], { size: 18, w: 600, fill: '#5F6B7A', anchor: 'start' }); } });
+    (o.arcs || []).forEach(r => { const a = Y(r.a), b = Y(r.b), w = Math.min(90, 26 + Math.abs(b - a) * .2), m = (a + b) / 2;
+      s += `<path d="M${X - 8} ${a}Q${X - 8 - w * 1.6} ${m} ${X - 9} ${b + (b > a ? -3 : 3)}" fill="none" stroke="${GOLD}" stroke-width="3.5" marker-end="url(#cpaAh)"/>`;
+      if (r.lab) { const lw = Math.max(40, String(r.lab).length * 13 + 16); s += `<rect x="${X - 8 - w * .8 - lw - 6}" y="${m - 15}" width="${lw}" height="30" rx="7" fill="#FFE08A" stroke="${GOLD}" stroke-width="2"/>` + txt(X - 8 - w * .8 - lw / 2 - 6, m + 1, r.lab, { size: 19, fill: '#6E4300' }); } });
+    const sideW = o.side ? Math.max(...Object.values(o.side).map(t => String(t).length * 10)) + 20 : 0;
+    return svg(Math.max(220, X + 24 + wMax + sideW + 20), top + L + 30, s);
+  }
+  // the card's own picture: a number line (across, or up and down) or a row of tiles, with numbers and empty boxes.
+  // -> {kind: 'line' | 'row', vert, vals: [v], lab: [i], box: [i]} with equal integer steps, or null
+  function nnPic(el) {
+    if (!el || !el.querySelectorAll) return null;
+    const svgs = [...el.querySelectorAll('svg')].filter(x => !(x.closest && x.closest('.cpa-pill, .cpa-chips, .ps-layer, .answer, button, .pm')) && !(x.parentElement && x.parentElement.closest && x.parentElement.closest('svg')));
+    if (svgs.length !== 1) return null;
+    const S = svgs[0]; if (S.querySelector('[transform], image, foreignObject, circle, ellipse, g')) return null;
+    const A = (e, k) => parseFloat(e.getAttribute(k)) || 0, light = c => /^(white|#fff|#ffffff|none)$/i.test(c || '');
+    const TX = [...S.querySelectorAll('text')].map(e => ({ x: A(e, 'x'), y: A(e, 'y'), s: e.textContent.replace(/\s+/g, '').trim(), start: e.getAttribute('text-anchor') === 'start' })).filter(q => q.s);
+    if (!TX.length || TX.some(q => !/^[−-]?\d{1,3}$/.test(q.s))) return null;   // words, letters, units: not ours
+    const RC = [...S.querySelectorAll('rect')].filter(r => !light(r.getAttribute('stroke')) && A(r, 'width') > 0).map(r => ({ x: A(r, 'x'), y: A(r, 'y'), w: A(r, 'width'), h: A(r, 'height') }));
+    const inR = (r, q) => q.x >= r.x - 2 && q.x <= r.x + r.w + 2 && q.y - 8 >= r.y - 4 && q.y - 8 <= r.y + r.h + 4;
+    const LN = [...S.querySelectorAll('line')].map(l => ({ x1: Math.min(A(l, 'x1'), A(l, 'x2')), x2: Math.max(A(l, 'x1'), A(l, 'x2')), y1: Math.min(A(l, 'y1'), A(l, 'y2')), y2: Math.max(A(l, 'y1'), A(l, 'y2')) }));
+    const fit = (lab, k) => {   // lab: [[i, v]]; equal integer steps
+      if (lab.length < 2) return null; lab.sort((a, b) => a[0] - b[0]);
+      const [i0, v0] = lab[0], [i1, v1] = lab[lab.length - 1], st = (v1 - v0) / (i1 - i0);
+      if (!Number.isInteger(st) || !st || lab.some(([i, v]) => v !== v0 + (i - i0) * st)) return null;
+      return Array.from({ length: k }, (_, i) => v0 + (i - i0) * st);
+    };
+    const len = l => Math.max(l.x2 - l.x1, l.y2 - l.y1), main = LN.slice().sort((a, b) => len(b) - len(a))[0];
+    if (main && len(main) >= 150) {
+      const vert = main.x2 - main.x1 < .5; if (!vert && main.y2 - main.y1 > .5) return null;
+      const c = vert ? main.x1 : main.y1;
+      const others = LN.filter(l => l !== main);
+      if (others.some(l => vert ? !(l.y2 - l.y1 < .5 && l.x1 < c && l.x2 > c) : !(l.x2 - l.x1 < .5 && l.y1 < c && l.y2 > c))) return null;
+      const tk = [...new Set(others.map(l => Math.round((vert ? l.y1 : l.x1) * 2) / 2))].sort((a, b) => vert ? b - a : a - b);   // up and down: from the bottom
+      if (tk.length < 4 || tk.length > 16) return null;
+      const sp = Math.abs(tk[tk.length - 1] - tk[0]) / (tk.length - 1); if (tk.some((t, i) => i && Math.abs(Math.abs(t - tk[i - 1]) - sp) > sp * .06)) return null;
+      const at = a => tk.findIndex(t => Math.abs(t - a) <= sp * .3);
+      const lab = [], box = [], used = new Set();
+      for (const q of TX) { if (vert ? (q.x < c || !q.start) : q.y < c) return null; const i = at(vert ? q.y - 9 : q.x); if (i < 0 || used.has(i)) return null; used.add(i); lab.push([i, nnV(q.s)]); }
+      for (const r of RC) { if (vert ? r.x < c : r.y < c) return null; if (TX.some(q => inR(r, q))) return null; const i = at(vert ? r.y + r.h / 2 : r.x + r.w / 2); if (i < 0 || used.has(i)) return null; used.add(i); box.push(i); }
+      if (!box.length) return null;
+      const vals = fit(lab, tk.length); if (!vals || vals[1] < vals[0]) return null;
+      return { kind: 'line', vert, vals, lab: lab.map(x => x[0]), box: box.sort((a, b) => a - b) };
+    }
+    if (LN.length || S.querySelector('polygon, path, polyline')) return null;
+    const tiles = RC.slice().sort((a, b) => a.x - b.x);
+    if (tiles.length < 3 || tiles.length > 10 || tiles.some(r => Math.abs(r.w - tiles[0].w) > 3 || Math.abs(r.h - tiles[0].h) > 3 || Math.abs(r.y - tiles[0].y) > 3)) return null;
+    if (tiles.some((r, i) => i && (r.x < tiles[i - 1].x + tiles[i - 1].w - 1 || r.x > tiles[i - 1].x + tiles[i - 1].w + 30))) return null;
+    const lab = [], box = [];
+    for (const q of TX) { const i = tiles.findIndex(r => inR(r, q)); if (i < 0 || lab.some(x => x[0] === i)) return null; lab.push([i, nnV(q.s)]); }
+    tiles.forEach((r, i) => { if (!lab.some(x => x[0] === i)) box.push(i); });
+    if (!box.length) return null;
+    const vals = fit(lab, tiles.length); if (!vals) return null;
+    return { kind: 'row', vert: false, vals, lab: lab.map(x => x[0]), box };
+  }
+  const nnRange = (lo, hi) => Array.from({ length: hi - lo + 1 }, (_, i) => lo + i);
+  T.push({ id: 'negative-numbers', match(t, ctx) {
+    ctx = ctx || {};
+    const G = String(ctx.grade || (window.LESSON || {}).grade || '').toUpperCase(), quick = ctx.mode === 'quick', el = ctx.el;
+    if (!/^G[45]$/.test(G)) return null;
+    const LS = String((window.LESSON || {}).id || '').toLowerCase().replace(/_/g, '-');
+    if (!NN_L.test(LS)) return null;
+    let w = (el ? cmdWords(el) : t) || t;
+    w = w.replace(/[★]/g, ' ').replace(/_+/g, ' ').replace(/-(?=\d)/g, '−').replace(/\s+([.,?:])/g, '$1').replace(/\s+/g, ' ').trim();
+    const ret = (kind, make, see) => {
+      if (!see.length || see.concat(make).some(x => !x || /undefined|NaN/.test(x.text) || (x.pic && /undefined|NaN/.test(x.pic())))) return null;
+      if (see.slice(0, -1).some(x => /^So\b/.test(x.text)) || (!quick && !/^So\b/.test(see[see.length - 1].text))) return null;
+      return quick ? { type: 'negative-numbers', kind, make: [], see: [see[0]] } : { type: 'negative-numbers', kind, make, see }; };
+    const N = NN_N;
+    let m;
+
+    /* ---- fill: a count through 0, in the words or on the card's number line / tiles */
+    {
+      let seq = null, pre = '';
+      const LIST = /^(?:[−]?\d{1,3})?(?:, ?(?:[−]?\d{1,3})?)+$/;
+      const cut = w.search(/(?:^|[.:] )(?:[−]?\d{1,3})?(?:, ?(?:[−]?\d{1,3})?)+$/);
+      if (cut >= 0) {
+        const tail = w.slice(cut).replace(/^[.:] /, ''); pre = w.slice(0, cut + (cut ? 1 : 0)).trim();
+        if (LIST.test(tail) && /,/.test(tail)) { const it = tail.split(',').map(x => x.trim()); seq = { src: 'words', vals: it.map(x => x === '' ? null : nnV(x)) }; }
+      }
+      let P = null, Wd = null;
+      if (seq) {
+        Wd = /^(?:Count (back|on)(?: in (\d+)s)?(?: from ([−]?\d{1,3}))?(?: to ([−]?\d{1,3}))?[.:] ?)?(?:Write the next (\d) numbers\. ?)?(?:Find the missing number on the line: ?)?$/.exec(pre);
+        if (!Wd) seq = null;
+      } else if ((Wd = /^(?:Count (back|on)(?: in (\d+)s)?(?: from ([−]?\d{1,3}) to ([−]?\d{1,3}))?\. )?(?:Write the missing numbers\.|Complete the number line\.|Continue the count\.)(?: The line counts in (\d+)s\.)?$/.exec(w))) {
+        P = nnPic(el); if (!P) return null;
+        Wd = [Wd[0], Wd[1], Wd[2] || Wd[5], Wd[3], Wd[4], null];
+      }
+      if (seq || P) {
+        const dir = Wd[1] || '', inN = Wd[2] ? +Wd[2] : null, from = Wd[3] != null ? nnV(Wd[3]) : null, to = Wd[4] != null ? nnV(Wd[4]) : null, nextK = Wd[5] ? +Wd[5] : null;
+        let vals, box, step, order;   // order: the counting order of the slots (indices)
+        if (seq) {
+          const v = seq.vals, kn = v.map((x, i) => x == null ? -1 : i).filter(i => i >= 0); if (!kn.length || v.length < 3 || v.length > 12) return null;
+          if (kn.length >= 2) { const a = kn[0], b = kn[kn.length - 1], st = (v[b] - v[a]) / (b - a); if (!Number.isInteger(st) || !st || kn.some(i => v[i] !== v[a] + (i - a) * st)) return null; step = st; }
+          else { if (!inN || !dir) return null; step = dir === 'back' ? -inN : inN; }
+          if (inN && Math.abs(step) !== inN) return null; if (dir && (dir === 'back') !== (step < 0)) return null;
+          if (from != null && v[0] !== from) return null; if (to != null && v[v.length - 1] !== to) return null;
+          if (nextK) { const tr = v.length - 1 - kn[kn.length - 1]; if (tr !== nextK) return null; }
+          vals = v.map((x, i) => v[kn[0]] + (i - kn[0]) * step); box = v.map((x, i) => x == null ? i : -1).filter(i => i >= 0); order = vals.map((_, i) => i);
+          if (!box.length) return null;
+        } else {
+          vals = P.vals; box = P.box; const st = vals[1] - vals[0];
+          if (inN && st !== inN) return null;
+          if (P.kind === 'row') { step = st; if (dir && (dir === 'back') !== (st < 0)) return null; order = vals.map((_, i) => i); }
+          else { step = dir === 'back' ? -st : st; order = dir === 'back' ? vals.map((_, i) => vals.length - 1 - i) : vals.map((_, i) => i); }
+          if (from != null && vals[order[0]] !== from) return null; if (to != null && vals[order[order.length - 1]] !== to) return null;
+        }
+        // through 0: a negative number in the count, or a count back that reaches 0
+        if (!(vals.some(v => v < 0) || (step < 0 && vals.includes(0)))) return null;
+        const back = step < 0, d = Math.abs(step), vert = !!(P && P.vert);
+        const kn = order.filter(i => !box.includes(i)), first = kn[0];
+        const knS = kn.map(i => nnF(vals[i])).join(', ');
+        const lineLike = !!(P && P.kind === 'line'), across = lineLike && !dir;
+        const pic0 = () => nnDraw(vals, { vert, lab: vals.map((_, i) => i).filter(i => !box.includes(i)), box });
+        // gold jumps into each box, from the slot before it in the counting order
+        const arcs = []; order.forEach((i, k) => { if (k && box.includes(i)) arcs.push({ a: order[k - 1], b: i }); });
+        const pic1 = () => nnDraw(vals, { vert, lab: vals.map((_, i) => i).filter(i => !box.includes(i)), box, arcs });
+        const more = across ? (vert ? `Each mark is ${d} more than the mark below it.` : `Each mark is ${d} more than the mark to its left.`) : `Each number is ${d} ${back ? 'less' : 'more'} than the number before.`;
+        const zeroIn = vals.includes(0), zb = box.includes(vals.indexOf(0));
+        const z0 = zeroIn ? ` Keep the same jump ${zb ? 'through' : 'past'} 0.` : '';
+        const see = [{ text: kn.length === 1 ? `Start at ${knS}. ${more}` : `Read the numbers you know${across ? '' : ' in order'}: ${knS}. ${more}`, pic: pic0 },
+          { text: across ? `Fill each box from the mark next to it: ${d} more going ${vert ? 'up' : 'right'}, ${d} less going ${vert ? 'down' : 'left'}.${z0} Below 0, the numbers are negative.`
+            : `Jump ${back ? 'back' : 'on'} ${d} for each box.${z0}${back ? ' Below 0, the numbers are negative.' : ''}`, pic: pic1 },
+          { text: nextK ? `So write the next ${nextK} numbers.` : box.length === 1 ? 'So write the missing number.' : 'So write the missing numbers.' }];
+        if (quick) see[0] = { text: `${knS}: each number is ${d} ${back ? 'less' : 'more'}${across ? ' than the one on its left' : ''}. Jump ${back ? 'back' : 'on'} ${d} for each box.${zeroIn ? ' Do not skip 0.' : ''}`, pic: pic1 };
+        const make = [{ text: `Make a number strip on paper: one box for each number. Write the numbers you know. Leave the other boxes empty.`, pic: pic0 },
+          { text: `Put a paper clip on ${nnF(vals[first])}. Move it 1 box at a time and say each number: ${d} ${back ? 'less' : 'more'} each time.${zeroIn ? ' Say zero when you get to it.' : ''}` }];
+        return ret('fill', make, see);
+      }
+    }
+
+    /* ---- compare: Write < or > (1 or 2 pairs) */
+    if ((m = new RegExp(`^(?:Compare (${N}) and (${N})\\. |(Which temperature is warmer\\?) )?Write < or >\\. ((?:${N} ){1,3}${N})$`).exec(w))) {
+      const ns = m[4].split(' ').map(nnV); if (ns.length !== 2 && ns.length !== 4) return null;
+      if (m[1] && (nnV(m[1]) !== ns[0] || nnV(m[2]) !== ns[1] || ns.length !== 2)) return null;
+      if (!ns.some(v => v < 0)) return null;
+      const warm = !!m[3], pairs = []; for (let i = 0; i < ns.length; i += 2) { if (ns[i] === ns[i + 1]) return null; pairs.push([ns[i], ns[i + 1]]); }
+      const pic = ([a, b]) => { const lo = Math.min(a, b, 0) - 1, hi = Math.max(a, b, 0) + 1, vals = nnRange(lo, hi), dots = {}; dots[a - lo] = RED; dots[b - lo] = BLUE;
+        return () => nnDraw(vals, { vert: true, dots, cap: warm ? '°C' : '' }); };
+      const see = [];
+      pairs.forEach((p, k) => { see.push({ text: `${pairs.length > 1 ? (k ? 'Next: ' : 'First: ') : ''}find ${nnF(p[0])} and ${nnF(p[1])} on the number line. Up the line the numbers get greater. Down the line they get less.`, pic: pic(p) }); });
+      see[0].text = see[0].text.replace(/^f/, 'F');
+      see.push({ text: warm ? 'The higher number on the thermometer is the warmer one. Look at which dot is higher.' : `Look at which dot is higher${pairs.length > 1 ? ' each time' : ''}. The higher number is the greater number.`, pic: pic(pairs[pairs.length - 1]) });
+      see.push({ text: warm ? 'So write < or >. Then say which is warmer.' : pairs.length > 1 ? 'So write < or > for each pair.' : 'So write < or >.' });
+      if (quick) see[0] = { text: `Find ${nnF(pairs[0][0])} and ${nnF(pairs[0][1])} on the number line. The higher one is greater.`, pic: pic(pairs[0]) };
+      const make = [{ text: 'Make a paper thermometer strip: 0 in the middle, numbers above 0 and below 0.' },
+        { text: `Put a red clip on ${nnF(pairs[0][0])} and a blue clip on ${nnF(pairs[0][1])}. The higher clip is on the greater number.${pairs.length > 1 ? ' Do the same for the next pair.' : ''}` }];
+      return ret('compare', make, see);
+    }
+
+    /* ---- change: a temperature gets colder or falls, a lift goes down, past 0 */
+    {
+      let C = null;
+      if ((m = /^(?:The temperature is|It is) (\d{1,2}) °C\. It gets (\d{1,2}) degrees colder\. What is the temperature now\? The temperature is °C\.$/.exec(w))) C = { s: +m[1], k: +m[2], u: 'deg', so: 'So write the temperature now.' };
+      else if ((m = /^It is (\d{1,2}) °C\. The temperature falls by (\d{1,2}) degrees\. Find the new temperature\. °C$/.exec(w))) C = { s: +m[1], k: +m[2], u: 'deg', so: 'So write the new temperature.' };
+      else if ((m = /^A lift is on floor (\d{1,2})\. It goes down (\d{1,2}) floors\. Which floor is it on now\? floor$/.exec(w))) C = { s: +m[1], k: +m[2], u: 'floor', so: 'So write the floor the lift is on now.' };
+      if (C) {
+        const { s, k } = C, e = s - k; if (k <= s || k > 12) return null;
+        const lo = e - 1, hi = s + 1, vals = nnRange(lo, hi), I = v => v - lo, deg = C.u === 'deg';
+        const dots = {}; dots[I(s)] = RED;
+        const arcsTo0 = nnRange(1, s).map(j => ({ a: I(s - j + 1), b: I(s - j) })), arcsAll = nnRange(1, k).map(j => ({ a: I(s - j + 1), b: I(s - j) }));
+        const o = x => Object.assign({ vert: true, dots, q: I(e), cap: deg ? '°C' : 'floor', side: deg ? null : { [I(0)]: 'ground' } }, x);
+        const thing = deg ? 'degree' : 'floor';
+        const see = [{ text: `Start at ${s} on the ${deg ? 'thermometer' : 'lift'} line.`, pic: () => nnDraw(vals, o({})) },
+          { text: `${deg ? 'Colder means go down.' : 'Down means go down the line.'} Jump down 1 ${thing} at a time. ${s} ${s === 1 ? 'jump takes' : 'jumps take'} you to 0.`, pic: () => nnDraw(vals, o({ arcs: arcsTo0 })) },
+          { text: `Keep jumping down past 0 until you have made ${k} jumps in all. Below 0, the numbers are negative.`, pic: () => nnDraw(vals, o({ arcs: arcsAll })) },
+          { text: C.so }];
+        if (quick) see[0] = { text: `Start at ${s}. Jump down ${k}, 1 at a time, past 0.`, pic: () => nnDraw(vals, o({ arcs: arcsAll })) };
+        const make = [{ text: deg ? 'Make a paper thermometer strip: 0 in the middle, numbers above 0 and below 0.' : 'Make a paper lift strip: floor 0 in the middle, floors above and below.' },
+          { text: `Put a clip on ${s}. Slide it down 1 mark at a time. Count ${k} marks.` }];
+        return ret('change', make, see);
+      }
+    }
+
+    /* ---- calc: add or subtract on the number line (1 or 2 number sentences) */
+    {
+      let Q = null;
+      const EQ = `(${N}) ([+−]) (\\d{1,2}) =`;
+      if ((m = new RegExp(`^Find (\\d{1,2}) (less|more) than (${N})\\. \\3 ([+−]) \\1 =$`).exec(w))) { if ((m[2] === 'less') !== (m[4] === '−')) return null; Q = [{ a: nnV(m[3]), op: m[4], b: +m[1] }]; }
+      else if ((m = new RegExp(`^(\\d{1,2}) less than (${N}) is$`).exec(w))) Q = [{ a: nnV(m[2]), op: '−', b: +m[1] }];
+      else if ((m = new RegExp(`^${EQ} \\(use a number line\\)$`).exec(w))) Q = [{ a: nnV(m[1]), op: m[2], b: +m[3] }];
+      else if ((m = new RegExp(`^Complete\\. ${EQ}(?: ${EQ})?$`).exec(w))) { Q = [{ a: nnV(m[1]), op: m[2], b: +m[3] }]; if (m[4]) Q.push({ a: nnV(m[4]), op: m[5], b: +m[6] }); }
+      if (Q) {
+        for (const q of Q) { q.e = q.op === '+' ? q.a + q.b : q.a - q.b; if (!(q.a < 0 || q.e < 0 || (q.e === 0 && q.op === '−')) || q.b < 1 || q.b > 12 || Math.abs(q.a) > 12) return null; }
+        const picOf = (q, arcs) => { const lo = Math.min(q.a, q.e, 0) - 1, hi = Math.max(q.a, q.e, 0) + 1, vals = nnRange(lo, hi), I = v => v - lo, dots = {}; dots[I(q.a)] = RED;
+          const up = q.op === '+', as = arcs ? nnRange(1, q.b).map(j => ({ a: I(q.a + (up ? j - 1 : 1 - j)), b: I(q.a + (up ? j : -j)) })) : [];
+          return () => nnDraw(vals, { vert: true, dots, q: I(q.e), arcs: as }); };
+        const see = [];
+        Q.forEach((q, k) => { const up = q.op === '+', pass = (q.a > 0 && q.e < 0) || (q.a < 0 && q.e > 0);
+          see.push({ text: `${Q.length > 1 ? `${nnF(q.a)} ${q.op} ${q.b}: s` : 'S'}tart at ${nnF(q.a)} on the number line. ${up ? '+' : '−'} ${q.b} means jump ${up ? 'up' : 'down'} ${q.b}.`, pic: picOf(q, false) });
+          see.push({ text: `Jump ${up ? 'up' : 'down'} 1 at a time. Count ${q.b} ${q.b === 1 ? 'jump' : 'jumps'}.${pass ? ' Do not skip 0 on the way.' : ''}`, pic: picOf(q, true) }); });
+        see.push({ text: Q.length > 1 ? 'So write the 2 answers.' : /less than .* is$/.test(w) ? 'So write the number.' : 'So write the answer.' });
+        if (quick) see[0] = { text: `Start at ${nnF(Q[0].a)}. Jump ${Q[0].op === '+' ? 'up' : 'down'} ${Q[0].b}${Q[0].b > 1 ? ', 1 at a time' : ''}.`, pic: picOf(Q[0], true) };
+        const make = [{ text: 'Make a paper number strip up and down: 0 in the middle, numbers above 0 and below 0.' },
+          { text: Q.map((q, k) => `${k ? 'Then put' : 'Put'} a clip on ${nnF(q.a)}. Slide it ${q.op === '+' ? 'up' : 'down'} ${q.b} ${q.b === 1 ? 'mark' : 'marks'}.`).join(' ') }];
+        return ret('calc', make, see);
+      }
+    }
+
+    /* ---- diff: the difference between 2 numbers */
+    {
+      let D = null;
+      if ((m = new RegExp(`^Find the difference between (${N})( °C)? and (${N})(?: °C)?\\. ?(.*)$`).exec(w))) {
+        const a = nnV(m[1]), b = nnV(m[3]), tl = m[4], deg = !!m[2];
+        let pq = null, so = 'So write the difference.', blanks = false;
+        if (tl === 'Count the jumps. jumps') so = 'So write how many jumps in all.';
+        else if (/^The difference is ?\.$/.test(tl) || tl === '') so = 'So write the difference.';
+        else if (tl === 'degrees' && deg) so = 'So write the difference in degrees.';
+        else if ((m = /^(?:Jump to 0\. )?(\d{1,2}) \+ (\d{1,2}) =$/.exec(tl))) pq = [+m[1], +m[2]];
+        else if (tl === 'Jump to 0. + =') { blanks = true; so = 'So write the 2 counts and add them.'; }
+        else return null;
+        D = { a, b, pq, so, blanks, kind: deg ? 'deg' : 'num' };
+      }
+      else if ((m = new RegExp(`^([A-Z][a-z]+) is (${N}) °C\\. ([A-Z][a-z]+) is (${N}) °C\\. How much warmer is \\1\\? °C warmer$`).exec(w))) { if (!(nnV(m[2]) > nnV(m[4]))) return null; D = { a: nnV(m[2]), b: nnV(m[4]), so: `So write how many degrees warmer ${m[1]} is.`, kind: 'deg' }; }
+      else if ((m = new RegExp(`^The temperature is (${N}) °C\\. At night it is (${N}) °C\\. Find the difference\\. degrees$`).exec(w))) D = { a: nnV(m[1]), b: nnV(m[2]), so: 'So write the difference in degrees.', kind: 'deg' };
+      else if ((m = new RegExp(`^The ([a-z]+(?: [a-z]+)?) is on floor (${N})\\. The ([a-z]+(?: [a-z]+)?) is on floor (${N})\\. How many floors up is it\\? floors up$`).exec(w))) { if (!(nnV(m[4]) > nnV(m[2]))) return null; D = { a: nnV(m[2]), b: nnV(m[4]), so: 'So write how many floors up it is.', kind: 'floor' }; }
+      else if ((m = /^A ship sits in the sea\. Its base is (\d{1,2}) m below sea level\. Its top is (\d{1,2}) m above sea level\. How tall is the ship\? m$/.exec(w))) D = { a: -m[1], b: +m[2], so: 'So write how tall the ship is.', kind: 'm' };
+      if (D) {
+        const lo0 = Math.min(D.a, D.b), hi0 = Math.max(D.a, D.b); if (lo0 === hi0 || lo0 >= 0) return null;
+        if (D.pq) { const [p, q] = D.pq; if (!(lo0 < 0 && hi0 > 0 && p === -lo0 && q === hi0)) return null; }
+        const cross = lo0 < 0 && hi0 > 0, big = hi0 - lo0 > 22;
+        if (big && !(D.pq && cross)) return null;
+        const cap = D.kind === 'deg' ? '°C' : D.kind === 'floor' ? 'floor' : D.kind === 'm' ? 'm' : '';
+        let vals, I, lab = null;
+        if (big) { vals = [lo0, 0, hi0]; I = v => vals.indexOf(v); }
+        else { const lo = Math.min(lo0, 0) - 1, hi = Math.max(hi0, 0) + 1; vals = nnRange(lo, hi); I = v => v - lo; }
+        const dots = {}; dots[I(D.a)] = RED; dots[I(D.b)] = BLUE;
+        const side = D.kind === 'm' ? { [I(0)]: 'sea level' } : D.kind === 'floor' ? { [I(0)]: 'ground' } : null;
+        const unit = (x, y) => big || y - x > 8 ? [{ a: I(x), b: I(y) }] : nnRange(1, y - x).map(j => ({ a: I(x + j - 1), b: I(x + j) }));
+        if (!big && vals.length > 16) lab = vals.map((v, i) => i).filter(i => vals[i] % 5 === 0 || vals[i] === D.a || vals[i] === D.b);
+        const o = x => Object.assign({ vert: true, dots, prop: big, cap, side, lab }, x);
+        const arcs = cross ? (D.pq ? [{ a: I(lo0), b: I(0), lab: String(D.pq[0]) }, { a: I(0), b: I(hi0), lab: String(D.pq[1]) }] : unit(lo0, 0).concat(unit(0, hi0))) : unit(lo0, hi0);
+        const see = [{ text: `Mark ${nnF(D.a)} and ${nnF(D.b)} on the number line.`, pic: () => nnDraw(vals, o({})) }];
+        if (cross && D.pq) see.push({ text: `Jump to 0. From ${nnF(lo0)} up to 0 is ${D.pq[0]}. From 0 up to ${hi0} is ${D.pq[1]}.`, pic: () => nnDraw(vals, o({ arcs })) });
+        else if (cross) see.push({ text: `Jump to 0. Count the jumps from ${nnF(lo0)} up to 0. Then count the jumps from 0 up to ${hi0}.`, pic: () => nnDraw(vals, o({ arcs })) });
+        else see.push({ text: `Count the jumps from ${nnF(lo0)} up to ${nnF(hi0)}, 1 at a time.`, pic: () => nnDraw(vals, o({ arcs })) });
+        if (cross && !D.blanks && !/jumps in all/.test(D.so)) see.push({ text: 'Add the 2 parts.', pic: () => nnDraw(vals, o({ arcs })) });
+        see.push({ text: D.so });
+        if (quick) see[0] = { text: `Mark ${nnF(D.a)} and ${nnF(D.b)}. Count the jumps from one to the other${cross ? ', through 0' : ''}.`, pic: () => nnDraw(vals, o({ arcs })) };
+        const make = [{ text: D.kind === 'floor' ? 'Make a paper lift strip: floor 0 in the middle, floors above and below.' : D.kind === 'deg' ? 'Make a paper thermometer strip: 0 in the middle, numbers above 0 and below 0.' : 'Make a paper number strip up and down: 0 in the middle, numbers above 0 and below 0.' },
+          { text: `Put a red clip on ${nnF(D.a)} and a blue clip on ${nnF(D.b)}. Count the marks from one clip to the other${cross ? ': up to 0, then on from 0' : ''}.` }];
+        return ret('diff', make, see);
+      }
+    }
+    return null;
+  } });
+
+  /* ---------------------------------------------------------------- fraction-times-whole: multiply fractions (G4-G5)
+     Kinds: frac-whole (2/5 × 3, 4 × 1/6, 2 thirds × 6: n groups of the fraction), mixed-whole (2 1/5 × 3, 3 × 2 2/5:
+     partition, multiply the wholes, multiply the fraction), frac-frac (1/2 × 3/5, "Use the grid." over 2 fractions: paper
+     folded one way then the other), area (G5 "Square: 1 unit by 1 unit. Find the shaded area. 1 1/2 × 2/3 =", "A tile is
+     3/4 m long and 1/2 m wide. Find its area.", a rectangle with fraction sides in the card's picture), operator (G4 "Complete.
+     3/4 × 12 = 3/4 of 12 =": both ways). The expression comes from the words or from the card's own picture (stacked
+     fractions with × and =; the 3 rows of "Partition the mixed number."). A few stories with one fraction and one count
+     (a jug each day, rice for each pot, ribbons, reading for part of an hour). Only in the multiply-fractions lessons
+     (FTW_L); a Warm-up or Check item that is only the product (2/5 × 3 =) anywhere in G4-G5.
+     Left out: claims (says, True or False, Yes or No, Explain), Circle / Which, missing numbers, number lines and jumps,
+     "Write the multiplication." (bars only), × with + or ( ), fraction of a mixed number in a story (recipes), improper
+     fractions as a factor, big numbers (more than 12 groups, more than 60 parts).
+     Make it: fraction strip pieces (n groups of the pieces), fraction circles (mixed numbers), a paper square folded one way
+     then the other (fraction × fraction), counters shared into equal groups (operator).
+     See it: n bars each with the fraction shaded; then the parts laid bar after bar, each group its own color, full bars
+     ringed in gold; for fraction × fraction a unit square split into columns (red) and rows (blue), the parts shaded both
+     ways purple. The product, its numerator or denominator, or the number of wholes is never said. One So line, no picture. */
+  const FTW_L = /^(g4-multiply-a-unit-fraction-by-an-integer|g4-multiply-a-non-unit-fraction-by-an-integer|g4-multiply-a-mixed-number-by-an-integer|g4-use-fractions-as-operators|g5-multiply-fractions-by-integers|g5-multiply-fractions-by-fractions|g5-area-rectangle-fractional-sides|g5-mixed-questions-with-fractions)$/;
+  const FTW_P = '#C8A2DC';   // shaded both ways
+  const ftwPl = d => CF_N[d][1], ftwSg = d => CF_N[d][0], ftwNm = (n, d) => `${n} ${n === 1 ? ftwSg(d) : ftwPl(d)}`;
+  const ftwS = x => x.k === 'w' ? String(x.v) : x.k === 'f' ? `${x.n}/${x.d}` : `${x.w} ${x.n}/${x.d}`;   // a term as written
+  // one term: "2 1/5", "2/5", "2 thirds", "3 fourths (quarters)", "12"
+  function ftwTerm(s) {
+    let m = /^(\d{1,2}) (\d{1,2})\/(\d{1,2})$/.exec(s); if (m) return { k: 'm', w: +m[1], n: +m[2], d: +m[3] };
+    m = /^(\d{1,2})\/(\d{1,2})$/.exec(s); if (m) return { k: 'f', n: +m[1], d: +m[2] };
+    m = /^(\d{1,2}) ([a-z]+)(?: \(quarters?\))?$/.exec(s);
+    if (m) { const d = CF_W[m[2]], n = +m[1]; if (!d || m[2] !== (n === 1 ? ftwSg(d) : ftwPl(d)) && !(d === 4 && m[2] === (n === 1 ? 'quarter' : 'quarters'))) return null; return { k: 'f', n, d, word: s }; }
+    m = /^(\d{1,3})$/.exec(s); if (m) return { k: 'w', v: +m[1] };
+    return null;
+  }
+  const FTW_T = String.raw`\d{1,2} \d{1,2}\/\d{1,2}|\d{1,2}\/\d{1,2}|\d{1,2} (?:[a-z]+s|half|third|fourth|fifth|sixth|seventh|eighth|ninth|tenth|quarter)(?: \(quarters?\))?|\d{1,3}`;
+  const ftwSame = (a, b) => a && b && ftwS(a) === ftwS(b);
+  // the expressions in the card's own pictures: [{a, b}] (terms), each picture its own; null: a × picture that is not one plain product
+  function ftwSvgExprs(el) {
+    const out = [];
+    if (!el || !el.querySelectorAll) return out;
+    for (const S of [...el.querySelectorAll('svg')].filter(x => !(x.closest && x.closest('.answer, .cpa-pill, .ps-layer')))) {
+      const T = [...S.querySelectorAll('text')].filter(x => x.closest('svg') === S).map(x => { let dx = 0, dy = 0, p = x.parentElement;
+        while (p && p !== S) { const m = /translate\(\s*([-\d.]+)[ ,]+([-\d.]+)?/.exec(p.getAttribute && p.getAttribute('transform') || ''); if (m) { dx += +m[1]; dy += +(m[2] || 0); } p = p.parentElement; }
+        return { s: x.textContent.trim(), x: (+x.getAttribute('x') || 0) + dx, y: (+x.getAttribute('y') || 0) + dy }; }).filter(x => x.s);
+      const X = T.filter(x => x.s === '×');
+      if (!X.length) continue;
+      if (X.length > 1) return null;
+      const ym = X[0].y, it = [];
+      for (const x of T) {
+        if (/^[×=]$/.test(x.s)) { if (Math.abs(x.y - ym) > 6) return null; it.push({ k: x.s, x: x.x }); continue; }
+        if (!/^\d{1,2}$/.test(x.s) || Math.abs(x.y - ym) > 60) return null;
+        it.push({ k: Math.abs(x.y - ym) <= 8 ? 'w' : x.y < ym ? 'n' : 'd', v: +x.s, x: x.x });
+      }
+      const seq = it.filter(i => i.k !== 'n' && i.k !== 'd'), ds = it.filter(i => i.k === 'd');
+      for (const n of it.filter(i => i.k === 'n')) { const d = ds.filter(q => Math.abs(q.x - n.x) < 4); if (d.length !== 1 || d[0].used) return null; d[0].used = true; seq.push({ k: 'f', n: n.v, d: d[0].v, x: n.x }); }
+      if (ds.some(q => !q.used)) return null;
+      seq.sort((a, b) => a.x - b.x);
+      const tm = [];   // a whole number right before a fraction (no sign between) is a mixed number
+      for (let i = 0; i < seq.length; i++) { const q = seq[i], nx = seq[i + 1];
+        if (q.k === 'w' && nx && nx.k === 'f' && nx.x - q.x < 70) { tm.push({ k: 'm', w: q.v, n: nx.n, d: nx.d }); i++; }
+        else if (q.k === 'w') tm.push({ k: 'w', v: q.v }); else if (q.k === 'f') tm.push({ k: 'f', n: q.n, d: q.d }); else tm.push({ k: q.k }); }
+      if (tm.length < 4 || tm[1].k !== '×' || tm[3].k !== '=' || !/^[wfm]$/.test(tm[0].k) || !/^[wfm]$/.test(tm[2].k) || tm.slice(4).some(q => q.k !== '=')) return null;
+      out.push({ a: tm[0], b: tm[2] });
+    }
+    return out;
+  }
+  // stacked fractions alone in one picture (a grid with its 2 side fractions; a rectangle with 2 fraction sides and a unit):
+  // {fr: [terms], unit}; null when anything else is there
+  function ftwSvgSides(el) {
+    if (!el || !el.querySelectorAll) return null;
+    const S0 = [...el.querySelectorAll('svg')].filter(x => !(x.closest && x.closest('.answer, .cpa-pill, .ps-layer')) && [...x.querySelectorAll('text')].some(t => t.textContent.trim()));
+    if (S0.length !== 1) return null;
+    const T = [...S0[0].querySelectorAll('text')].map(x => ({ s: x.textContent.trim(), x: +x.getAttribute('x') || 0, y: +x.getAttribute('y') || 0 })).filter(x => x.s);
+    const units = T.filter(x => !/^\d{1,2}$/.test(x.s)), dig = T.filter(x => /^\d{1,2}$/.test(x.s));
+    if (units.some(u => !/^(m|cm|ft|in)$/.test(u.s)) || new Set(units.map(u => u.s)).size > 1) return null;
+    const fr = [];
+    for (const a of dig) { if (a.used) continue;
+      const b = dig.filter(z => !z.used && z !== a && Math.abs(z.x - a.x) < 4 && z.y - a.y > 18 && z.y - a.y < 50);
+      if (b.length !== 1) continue; a.used = b[0].used = true; fr.push({ k: 'f', n: +a.s, d: +b[0].s, x: a.x, y: (a.y + b[0].y) / 2 }); }
+    for (const w of dig.filter(z => !z.used)) {   // a whole just left of a fraction: a mixed number
+      const f = fr.find(q => !q.w && q.x - w.x > 10 && q.x - w.x < 50 && Math.abs(q.y - w.y) < 14); if (!f) return null;
+      f.k = 'm'; f.w = +w.s; w.used = true; }
+    if (fr.length !== 2) return null;
+    return { fr: fr.map(q => q.k === 'm' ? { k: 'm', w: q.w, n: q.n, d: q.d } : { k: 'f', n: q.n, d: q.d }), unit: units.length ? units[0].s : '', nu: units.length };
+  }
+  // n strips, each split into b equal parts with a shaded and a/b over it
+  function ftwStrips(n, a, b) {
+    const per = n <= 4 ? n : n <= 6 ? 3 : 4, rows = Math.ceil(n / per), GX = 22, SW = Math.min(200, (640 - 24 - (per - 1) * GX) / per), SH = 40, RH = SH + 46, cw = SW / b;
+    const W = 24 + per * SW + (per - 1) * GX; let s = '';
+    for (let i = 0; i < n; i++) { const r = Math.floor(i / per), c = i % per, x = 12 + c * (SW + GX), y = 34 + r * RH;
+      s += txt(x + SW / 2, y - 16, `${a}/${b}`, { size: 20, fill: RED });
+      for (let j = 0; j < b; j++) s += `<rect x="${x + j * cw}" y="${y}" width="${cw}" height="${SH}" fill="${j < a ? ASF_RS : '#fff'}" stroke="${INK}" stroke-width="1.8"/>`;
+      s += `<rect x="${x}" y="${y}" width="${SW}" height="${SH}" fill="none" stroke="${INK}" stroke-width="3"/>`; }
+    return svg(W, 34 + rows * RH - 34, s);
+  }
+  // bars of b parts (each bar 1 whole), the parts of n groups of a laid bar after bar, each group its own color; o.ring: ring full bars
+  function ftwBars(n, a, b, o) {
+    o = o || {}; const N = n * a, nb = Math.max(1, Math.ceil(N / b)), PER = Math.min(3, nb), GX = 22, BW = (640 - 24 - (PER - 1) * GX) / PER, BH = 46, GY = 26, cw = BW / b;
+    let s = '', y = 12;
+    for (let i = 0; i < nb; i++) { const c = i % PER, x = 12 + c * (BW + GX); if (i && !c) y += BH + GY;
+      for (let j = 0; j < b; j++) { const k = i * b + j; s += `<rect x="${x + j * cw}" y="${y}" width="${cw}" height="${BH}" fill="${k < N ? (Math.floor(k / a) % 2 ? ASF_BS : ASF_RS) : '#fff'}" stroke="${INK}" stroke-width="1.8"/>`; }
+      s += `<rect x="${x}" y="${y}" width="${BW}" height="${BH}" fill="none" stroke="${INK}" stroke-width="3.5"/>`;
+      if (o.ring && N - i * b >= b) s += `<rect x="${x - 6}" y="${y - 6}" width="${BW + 12}" height="${BH + 12}" rx="8" fill="none" stroke="${GOLD}" stroke-width="5"/>`; }
+    return svg(640, y + BH + 14, s);
+  }
+  // k rows, each the mixed number W n/d: W whole bars (shaded, 1) and a bar of d parts with n shaded
+  function ftwMixRows(W, n, d, k, o) {
+    o = o || {}; const per = W + 1, GX = 16, BW = Math.min(170, (640 - 24 - (per - 1) * GX) / per), BH = 40, GY = 16, cw = BW / d; let s = '', y = 10;
+    for (let r = 0; r < k; r++) {
+      for (let i = 0; i < per; i++) { const x = 12 + i * (BW + GX);
+        if (i < W) s += `<rect x="${x}" y="${y}" width="${BW}" height="${BH}" fill="${o.goldW ? '#FFE7A3' : MI_FILL}"/>` + txt(x + BW / 2, y + BH / 2 + 1, '1', { size: 20 });
+        else { for (let j = 0; j < d; j++) s += `<rect x="${x + j * cw}" y="${y}" width="${cw}" height="${BH}" fill="${j < n ? (o.goldF ? '#FFE7A3' : ASF_BS) : '#fff'}" stroke="${INK}" stroke-width="1.6"/>`; }
+        s += `<rect x="${x}" y="${y}" width="${BW}" height="${BH}" fill="none" stroke="${INK}" stroke-width="3"/>`; }
+      y += BH + GY; }
+    return svg(Math.ceil(24 + per * BW + (per - 1) * GX), y - GY + 10, s);
+  }
+  // a fraction × fraction area model: unit squares, each split into P.d columns and Q.d rows; o.red: P across (columns), o.blue: Q down (rows)
+  function ftwGrid(P, Q, o) {
+    o = o || {}; const cs = Math.ceil(P.n / P.d), rs = Math.ceil(Q.n / Q.d), SQ = Math.min(230, Math.floor(520 / cs), Math.floor(300 / rs));
+    const LX = 70, TY = 12, cw = SQ / P.d, rh = SQ / Q.d, W = LX + cs * SQ + 20, H = TY + rs * SQ + 52; let s = '';
+    for (let c = 0; c < cs * P.d; c++) for (let r = 0; r < rs * Q.d; r++) {
+      const R = o.red && c < P.n, B = o.blue && r < Q.n, f = R && B ? FTW_P : R ? ASF_RS : B ? ASF_BS : '#fff';
+      s += `<rect x="${LX + c * cw}" y="${TY + r * rh}" width="${cw}" height="${rh}" fill="${f}" stroke="#777" stroke-width="1.2"/>`; }
+    for (let c = 0; c < cs; c++) for (let r = 0; r < rs; r++) s += `<rect x="${LX + c * SQ}" y="${TY + r * SQ}" width="${SQ}" height="${SQ}" fill="none" stroke="${INK}" stroke-width="3.5"/>`;
+    if (o.red) s += txt(LX + P.n * cw / 2, TY + rs * SQ + 28, o.pl, { size: 22, fill: RED });
+    if (o.blue) s += txt(LX / 2, TY + Q.n * rh / 2, o.ql, { size: 22, fill: BLUE });
+    if (o.ring) s += `<rect x="${LX - 4}" y="${TY - 4}" width="${P.n * cw + 8}" height="${Q.n * rh + 8}" rx="6" fill="none" stroke="${GOLD}" stroke-width="5"/>`;
+    return svg(W, H, s);
+  }
+  // a bar for N split into b equal parts (? in each); sh parts shaded
+  function ftwOpBar(N, b, sh) {
+    const W = 640, X = 20, BW = 600, BH = 50, cw = BW / b; let s = txt(X + BW / 2, 22, String(N), { size: 24, fill: BLUE }) + `<path d="M${X} 44V36H${X + BW}V44" fill="none" stroke="${INK}" stroke-width="2"/>`;
+    for (let j = 0; j < b; j++) s += `<rect x="${X + j * cw}" y="54" width="${cw}" height="${BH}" fill="${j < sh ? ASF_RS : '#fff'}" stroke="${INK}" stroke-width="2"/>` + txt(X + j * cw + cw / 2, 80, '?', { size: 22, fill: '#666' });
+    s += `<rect x="${X}" y="54" width="${BW}" height="${BH}" fill="none" stroke="${INK}" stroke-width="3.5"/>`;
+    return svg(W, 118, s);
+  }
+  T.push({ id: 'fraction-times-whole', match(t, ctx) {
+    ctx = ctx || {};
+    const G = String(ctx.grade || (window.LESSON || {}).grade || '').toUpperCase(), L = String((window.LESSON || {}).id || '').toLowerCase().replace(/_/g, '-'), quick = ctx.mode === 'quick', el = ctx.el;
+    if (!/^G[45]$/.test(G) || !quick && !FTW_L.test(L)) return null;
+    const tagEl = el && el.querySelector ? el.querySelector('.wtag') : null, tag = tagEl ? tagEl.textContent.trim() : '';
+    let w = String(t || '');
+    if (tag && w.startsWith(tag)) w = w.slice(tag.length);
+    w = w.replace(/^[\s★]+/, '').replace(/\s+([.,!?:])(?!\d)/g, '$1').replace(/\s+/g, ' ').trim();
+    if (/True|False|\bYes\b|\bNo\b|Explain|Circle|Which|\bsays?\b|missing|number line|Jump|agree|right\?|wrong|easier|different|before|Compare|greater|less|[()<>%]|\d\.\d|−/i.test(w.replace(/ \(quarters?\)/g, ''))) return null;
+    let kind = null, A = null, B = null, flags = '', story = null, m;
+    const RE = new RegExp(`(${FTW_T}) × (${FTW_T})`, 'g');
+    if (quick) {   // a Warm-up or Check item: only the product
+      if (!(m = new RegExp(`^(${FTW_T}) × (${FTW_T}) =$`).exec(w))) return null;
+      A = ftwTerm(m[1]); B = ftwTerm(m[2]);
+    } else if ((m = new RegExp(`^(?:Find (\\d{1,2}\\/\\d{1,2}) × (\\d{1,3}) and \\1 of \\2\\. \\1 × \\2 = \\d{1,3}\\/\\d{1,2} = \\1 of \\2 = \\2 ÷ \\d{1,2} =|Find (\\d{1,2}\\/\\d{1,2}) of (\\d{1,3}) and \\3 × \\4\\. \\3 of \\4 = \\4 ÷ \\d{1,2} × \\d{1,2} = \\3 × \\4 = \\d{1,3}\\/\\d{1,2} =|(?:Use the bar model\\. )?Complete\\. (?:(\\d{1,2}\\/\\d{1,2}) × (\\d{1,3}) = \\5 of \\6|(\\d{1,2}\\/\\d{1,2}) of (\\d{1,3}) = \\7 × \\8) =)$`).exec(w))) {
+      kind = 'operator'; A = ftwTerm(m[1] || m[3] || m[5] || m[7]); B = ftwTerm(m[2] || m[4] || m[6] || m[8]);
+      if (/÷/.test(w)) { const dv = /÷ (\d{1,2})/.exec(w); if (!A || +dv[1] !== A.d) return null; }
+    } else if ((m = new RegExp(`^([A-Z][a-z]+) drinks (\\d{1,2}\\/\\d{1,2}) of a jug each day\\. (?:He|She|\\1) drinks for (\\d{1,2}) days\\. How much does (?:he|she|\\1) drink\\?((?: \\2 \\+)+ \\2 = \\/)? \\2 × \\3 = \\/$`).exec(w))) {
+      A = ftwTerm(m[2]); B = ftwTerm(m[3]); story = { lead: `${m[1]} drinks ${m[2]} of a jug each day, for ${m[3]} days.` };
+      if (m[4] && (m[4].match(/\+/g) || []).length + 1 !== +m[3]) return null;
+    } else if ((m = new RegExp(`^([A-Z][a-z]+) uses (\\d{1,2}\\/\\d{1,2}) of a cup of ([a-z]+) for 1 pot\\. (?:He|She|\\1) makes (\\d{1,2}) pots\\. How many cups of \\3 does (?:he|she|\\1) use\\?( Write a mixed number\\.)?$`).exec(w))) {
+      A = ftwTerm(m[2]); B = ftwTerm(m[4]); story = { lead: `${m[1]} makes ${m[4]} pots. Each pot needs ${m[2]} of a cup of ${m[3]}.` }; if (m[5]) flags += 'M';
+    } else if ((m = new RegExp(`^A ([a-z]+) is (\\d{1,2} \\d{1,2}\\/\\d{1,2}|\\d{1,2}\\/\\d{1,2}) (m|cm) long\\. ([A-Z][a-z]+) needs (\\d{1,2}) \\1s\\. Find how many (meters|centimeters) of \\1 \\4 needs\\.$`).exec(w))) {
+      if ((m[3] === 'm') !== (m[6] === 'meters')) return null;
+      A = ftwTerm(m[2]); B = ftwTerm(m[5]); story = { lead: `${m[4]} needs ${m[5]} ${m[1]}s. Each ${m[1]} is ${m[2]} ${m[3]} long.` };
+    } else if ((m = new RegExp(`^([A-Z][a-z]+) reads for (\\d\\/\\d{1,2}) of an hour\\. (?:He|She|\\1) reads a comic for (\\d\\/\\d{1,2}) of that time\\. What fraction of an hour is the comic\\? \\3 × \\2 = \\/$`).exec(w))) {
+      kind = 'frac-frac'; A = ftwTerm(m[3]); B = ftwTerm(m[2]); story = { lead: `The comic is ${m[3]} of ${m[2]} of an hour: ${m[3]} × ${m[2]}.` };
+    } else if ((m = new RegExp(`^A (rectangle|tile|card|mat) is (\\d \\d\\/\\d{1,2}|\\d\\/\\d{1,2}) m long and (\\d\\/\\d{1,2}) m wide\\. Find (?:the|its) area\\.(?: \\2 × \\3 = \\/?)? m²$`).exec(w))) {
+      kind = 'area'; A = ftwTerm(m[2]); B = ftwTerm(m[3]); story = { lead: `The area of the ${m[1]} is length × width: ${m[2]} × ${m[3]}.`, unit: 'm' };
+    } else if ((m = /^Find the area of the (rectangle|square)\. (m|cm|ft)²$/.exec(w))) {
+      const sd = ftwSvgSides(el); if (!sd || sd.unit !== m[2] || sd.nu !== 2) return null;
+      if (m[1] === 'square' ? !ftwSame(sd.fr[0], sd.fr[1]) : ftwSame(sd.fr[0], sd.fr[1])) return null;
+      kind = 'area'; A = sd.fr[0]; B = sd.fr[1]; story = { lead: `The area of the ${m[1]} is length × width: ${ftwS(A)} × ${ftwS(B)}.`, unit: m[2] };
+    } else if (/^Use the grid\. Find the product\.$/.test(w)) {
+      const sd = ftwSvgSides(el); if (!sd || sd.unit || sd.fr.some(f => f.k !== 'f')) return null;
+      if (ftwSvgExprs(el) === null) return null;
+      kind = 'frac-frac'; A = sd.fr[0]; B = sd.fr[1];
+    } else if (/^Partition the mixed number\. Multiply each part\.$/.test(w)) {
+      const ex = ftwSvgExprs(el); if (!ex || ex.length !== 3) return null;
+      const [p, q, r] = ex;
+      if (r.a.k !== 'm' || r.b.k !== 'w' || p.a.k !== 'w' || p.a.v !== r.a.w || q.a.k !== 'f' || q.a.n !== r.a.n || q.a.d !== r.a.d || !ftwSame(p.b, r.b) || !ftwSame(q.b, r.b)) return null;
+      A = r.a; B = r.b; flags += 'P';
+    } else {
+      // instructions only, with the product in the words or in the card's own picture
+      const ex = [...w.matchAll(RE)].map(z => ({ a: ftwTerm(z[1]), b: ftwTerm(z[2]) }));
+      if (ex.some(e => !e.a || !e.b)) return null;
+      const pics = ftwSvgExprs(el); if (pics === null) return null;
+      const all = ex.concat(pics); if (!all.length) return null;
+      const main = all.find(e => e.a.k === 'm' || e.b.k === 'm') || all[0];
+      for (const e of all) {   // every product is the main one, or a part of a mixed number times the same number
+        if (ftwSame(e.a, main.a) && ftwSame(e.b, main.b)) continue;
+        const mx = main.a.k === 'm' ? main.a : null;
+        if (mx && ftwSame(e.b, main.b) && (e.a.k === 'f' && e.a.n === mx.n && e.a.d === mx.d || e.a.k === 'w' && e.a.v === mx.w)) continue;
+        return null; }
+      A = main.a; B = main.b;
+      let r = w.replace(RE, 'E').replace(/\b(\d{1,2} \d{1,2}\/\d{1,2}|\d{1,2}\/\d{1,2})(?= ?\.)/g, 'F').replace(/ ?= ?(\/ ?)?/g, ' ').replace(/ ?square units/g, '').replace(/\s+/g, ' ').replace(/E( E)+/g, 'E').replace(/\s+\./g, '.').trim();
+      const OK = new Set(['Multiply.', 'Multiply E.', 'Find E.', 'Find the answer.', 'Find the product.', 'Partition first.', 'Use the bars.', 'Use the bar.', 'Complete.',
+        'Write a mixed number.', 'Write the answer 2 ways.', 'Then simplify to a whole number.', 'The fraction part is more than 1.', 'Each color is F.', 'Partition the mixed number.', 'Multiply each part.',
+        'Write the answer as a mixed number in simplest form.', 'Write the answer in simplest form.', 'Find the product in simplest form.', 'Write it in simplest form.', 'Write it as a mixed number.',
+        'Write the answer as a mixed number.', 'Write the answer as an improper fraction and as a mixed number.', 'Square: 1 unit by 1 unit.', 'Each square: 1 unit by 1 unit.', 'Find the shaded area.', 'E', 'E.']);
+      const sents = r.split(/(?<=\.) /).map(x => x.trim()).filter(Boolean);
+      if (!sents.length || sents.some(x => !OK.has(x))) return null;
+      if (!ex.length && !pics.length) return null;
+      if (/Each color is (\S+ ?\S*)\./.test(w) && !w.includes(`Each color is ${ftwS(A)}.`)) return null;
+      if (/shaded area/.test(w)) { kind = 'area'; story = { lead: '', unit: 'unit', sq: true }; }
+      if (/Partition/.test(w)) flags += 'P';
+    }
+    if (!A || !B) return null;
+    if (/2 ways|improper fraction and as a mixed/.test(w)) flags += 'B';
+    else if (/mixed number/.test(w)) flags += 'M';
+    if (/simplest form/.test(w)) flags += 'S';
+    if (/simplify to a whole number/.test(w)) flags += 'W';
+    // the shape of the product
+    const ok = f => f && f.d >= 2 && f.d <= 12 && CF_N[f.d] && f.n >= 1;
+    let F, n, M = null, first = (A.word || ftwS(A)) + ' × ' + (B.word || ftwS(B)), P, Q;
+    if (!kind) {
+      if (A.k === 'w' && B.k !== 'w') [F, n] = [B, A.v]; else if (B.k === 'w' && A.k !== 'w') [F, n] = [A, B.v]; else if (A.k === 'f' && B.k === 'f') kind = 'frac-frac'; else return null;
+      if (!kind) kind = F.k === 'm' ? 'mixed-whole' : 'frac-whole';
+    }
+    if (kind === 'operator') { if (A.k !== 'f' || B.k !== 'w' || !ok(A) || A.n >= A.d || B.v % A.d || B.v > 24 || B.v < A.d) return null; }
+    else if (kind === 'frac-whole') { if (!ok(F) || F.n >= F.d || n < 2 || n > 12 || F.n * n > 60 || Math.ceil(F.n * n / F.d) > 12) return null; }
+    else if (kind === 'mixed-whole') { if (!ok(F) || F.n >= F.d || F.w < 1 || F.w > 3 || n < 2 || n > 5 || F.n * n > 40) return null; M = F; }
+    else {   // frac-frac, area
+      const imp = f => f.k === 'm' ? { n: f.w * f.d + f.n, d: f.d } : f.k === 'f' ? { n: f.n, d: f.d } : null;
+      P = imp(A); Q = imp(B); if (!P || !Q || !ok(A) || !ok(B) || A.d > 10 || B.d > 10 || A.n >= A.d || B.n >= B.d) return null;
+      if (A.k === 'm' && (A.w > 1 || kind !== 'area') || B.k === 'm' && (B.w > 1 || kind !== 'area') || A.k === 'm' && B.k === 'm') return null;
+      if (A.word || B.word) return null;
+    }
+    let make = [], see = [], qk;
+    const lead = story && story.lead ? story.lead + ' ' : '';
+    if (kind === 'frac-whole') {
+      const a = F.n, b = F.d, FS = `${a}/${b}`, N = a * n, many = N >= b;
+      const plus = n <= 5 ? Array(n).fill(FS).join(' + ') : `${FS} + ${FS} + ... (${n} times)`;
+      see.push({ text: `${lead}${first} means ${n} groups of ${FS}. Draw ${n} bars, each split into ${b} equal parts. Shade ${FS} of each bar.`, pic: n <= 8 ? () => ftwStrips(n, a, b) : null });
+      see.push({ text: `Add the groups: ${plus}. The parts are all ${ftwPl(b)}, so the denominator stays ${b}.` });
+      see.push({ text: a === 1 ? `Put the shaded parts together, bar after bar. Each group is 1 ${ftwSg(b)}. Count the ${ftwPl(b)}.` : `Put the shaded parts together, bar after bar. Each group is ${a} ${ftwPl(b)}: work out ${a} × ${n} to count the ${ftwPl(b)}.`, pic: () => ftwBars(n, a, b) });
+      const toWhole = /[BMW]/.test(flags) && many;
+      if (toWhole) see.push({ text: `${b} ${ftwPl(b)} make 1 whole. Ring each full bar in gold.`, pic: () => ftwBars(n, a, b, { ring: true }) });
+      if (/S/.test(flags)) see.push({ text: 'Simplify: divide the numerator and the denominator of the fraction by the same number.' });
+      see.push({ text: /W/.test(flags) ? `So write the number of ${ftwPl(b)} over ${b}. Then write the number of full bars.` : /B/.test(flags) && many ? `So write the number of ${ftwPl(b)} over ${b}. Then write it as a mixed number: the full bars and the ${ftwPl(b)} left.`
+        : /M/.test(flags) && many ? `So write the full bars as the whole number and the ${ftwPl(b)} left as the fraction${/S/.test(flags) ? ', in simplest form' : ''}.` : /S/.test(flags) ? `So write the number of ${ftwPl(b)} over ${b}. Then write it in simplest form.` : `So write the number of ${ftwPl(b)} over ${b}.` });
+      qk = { text: `${first} is ${n} groups of ${FS}. Multiply the numerator: ${a} × ${n}. The denominator stays ${b}.`, pic: n <= 8 ? () => ftwStrips(n, a, b) : null };
+      make = [{ text: `Take ${n} groups of ${ftwNm(a, b).replace(/ ([a-z]+)$/, ` ${ftwSg(b)} piece${a === 1 ? '' : 's'}`)} from a fraction strip set.` },
+        { text: `Lay the pieces end to end under strips of 1 whole. Count the ${ftwSg(b)} pieces.${many ? ` ${b} pieces fill 1 whole strip.` : ''}` }];
+    } else if (kind === 'mixed-whole') {
+      const { w: W, n: a, d: b } = M, MS = ftwS(M), FS = `${a}/${b}`, many = a * n >= b;
+      see.push({ text: `${lead}Partition ${MS} into ${W} and ${FS}.`, pic: () => ftwMixRows(W, a, b, 1) });
+      see.push({ text: `${first} is ${n} groups of ${MS}. Multiply the wholes: ${W} × ${n}.`, pic: () => ftwMixRows(W, a, b, n, { goldW: true }) });
+      see.push({ text: `Multiply the fraction: ${FS} × ${n}. Put the ${ftwPl(b)} together, bar after bar.${a > 1 ? ` That is ${a} × ${n} ${ftwPl(b)}.` : ''}`, pic: () => ftwBars(n, a, b) });
+      if (many) see.push({ text: `${b} ${ftwPl(b)} make 1 whole. Ring each full bar: it is 1 more whole.`, pic: () => ftwBars(n, a, b, { ring: true }) });
+      see.push({ text: many ? `So add the wholes, the full bars and the ${ftwPl(b)} left. Write a mixed number.` : `So add the wholes and the ${ftwPl(b)}. Write a mixed number.` });
+      qk = { text: `Partition ${MS} into ${W} and ${FS}. Multiply each part by ${n}. Then add the parts.`, pic: () => ftwMixRows(W, a, b, n) };
+      make = [{ text: `Make ${MS} with fraction circles: ${W} whole circle${W === 1 ? '' : 's'} and ${a} ${ftwSg(b)} piece${a === 1 ? '' : 's'}. Make ${n} sets like this.` },
+        { text: `Put all the whole circles together. Put all the ${ftwSg(b)} pieces together.${many ? ` ${b} pieces make 1 more whole circle.` : ''} Count the wholes and the pieces.` }];
+    } else if (kind === 'frac-frac' || kind === 'area') {
+      const PS = ftwS(A), QS = ftwS(B), cs = Math.ceil(P.n / P.d), rs = Math.ceil(Q.n / Q.d), multi = cs > 1 || rs > 1, sq = kind === 'area';
+      const o = { pl: PS, ql: QS }, g1 = () => ftwGrid(P, Q, Object.assign({ red: true }, o)), g2 = () => ftwGrid(P, Q, Object.assign({ red: true, blue: true }, o)), g3 = () => ftwGrid(P, Q, Object.assign({ red: true, blue: true, ring: true }, o));
+      const unitW = story && story.unit && story.unit !== 'unit' ? `1 ${story.unit} by 1 ${story.unit}` : '1 unit by 1 unit';
+      const sqW = multi ? `Draw ${cs} squares in a row. Each square is ${unitW}.` : sq ? `Draw a square, ${unitW}. It is 1 whole.` : 'Draw a square. It is 1 whole.';
+      see.push({ text: `${lead}${sqW} Split ${multi ? 'each square' : 'it'} into ${P.d} equal columns. Shade ${PS} across in red${multi ? '' : `: ${ftwNm(P.n, P.d)}`}.`, pic: g1 });
+      see.push({ text: `Split ${multi ? 'the squares' : 'the square'} the other way into ${Q.d} equal rows. Shade ${QS} down in blue: ${ftwNm(Q.n, Q.d)}.`, pic: g2 });
+      see.push({ text: `The purple parts are shaded both ways. They show ${PS} × ${QS}. Count the small parts in 1 square, and the purple parts.`, pic: g3 });
+      if (/S/.test(flags)) see.push({ text: 'Simplify: divide the numerator and the denominator by the same number.' });
+      see.push({ text: `So write the purple parts over the small parts in 1 square${/S/.test(flags) ? ', in simplest form' : ''}.${sq ? ` The area is in square ${story.unit === 'unit' ? 'units' : story.unit === 'ft' ? 'feet' : story.unit === 'cm' ? 'centimeters' : 'meters'}.` : ''}` });
+      qk = { text: `Shade ${PS} of a square one way and ${QS} the other way. The parts shaded both ways show the product: multiply the numerators, multiply the denominators.`, pic: g3 };
+      if (!multi) make = [{ text: `Take a square of paper. Fold it into ${P.d} equal strips. Shade ${P.n} strip${P.n === 1 ? '' : 's'} red.` },
+        { text: `Fold it the other way into ${Q.d} equal strips. Shade ${Q.n} strip${Q.n === 1 ? '' : 's'} blue.` },
+        { text: 'Open the paper. Count the small parts in all, and the parts shaded both ways.' }];
+    } else {   // operator
+      const a = A.n, b = A.d, N = B.v, FS = `${a}/${b}`;
+      see.push({ text: `${FS} of ${N}: draw a bar for ${N}. Split it into ${b} equal parts.`, pic: () => ftwOpBar(N, b, 0) });
+      see.push({ text: `Each part is ${N} ÷ ${b}. Shade ${a} part${a === 1 ? '' : 's'}: that is ${FS} of ${N}.`, pic: () => ftwOpBar(N, b, a) });
+      see.push({ text: `${FS} × ${N} is ${N} groups of ${FS}: ${a} × ${N} ${ftwPl(b)}. ${b} ${ftwPl(b)} make 1 whole, so divide by ${b}.` });
+      see.push({ text: `So write both answers. ${FS} × ${N} and ${FS} of ${N} are the same.` });
+      qk = { text: `${FS} of ${N}: share ${N} into ${b} equal parts and take ${a}. ${FS} × ${N} is the same.`, pic: () => ftwOpBar(N, b, a) };
+      make = [{ text: `Take ${N} counters. Share them into ${b} equal groups, 1 at a time.` }, { text: `Keep ${a} group${a === 1 ? '' : 's'}. Count the counters.` }];
+    }
+    const all = see.concat(make, [qk]);
+    if (all.some(x => /undefined|NaN/.test(x.text))) return null;
+    if (see.slice(0, -1).some(x => /^So\b/.test(x.text)) || !/^So\b/.test(see[see.length - 1].text)) return null;
+    if (quick) return { type: 'fraction-times-whole', kind, make: [], see: [qk] };
+    return { type: 'fraction-times-whole', kind, make, see };
+  } });
+
+  /* ---------------------------------------------------------------- volume: volume with cubes, cuboids and compound solids (G4-G5)
+     The card's own picture of unit cubes ("Count the cubes.", "Each cube is 1 cm³. Find the volume.", "Some cubes are
+     hidden.", "Count 1 layer. Then count the layers."): every cube is read from the drawing (hidden ones too), a cuboid of
+     cubes is counted by layers, any other solid layer by layer, 2 colors of cubes as A and B. A labeled cuboid in the
+     picture (3 lengths) or in the words ("6 cm long, 5 cm wide and 2 cm tall", "5 cm by 2 cm by 3 cm", "4 layers of 5
+     cubes"), estimates by layers ("1 layer is about 8 cubes. It is about 7 layers tall."), a missing height ("The volume
+     is 60 m³. The base is 5 m by 3 m. Find the height.") and 2 labeled prisms side by side (or "Prism A is ... Prism B
+     is ..."). Claims, choices, comparing, drawing, nets, "write 3 lengths", cones and cans, water in a tank, towers
+     joined, cube numbers (factors-multiples-primes) and solids that need a subtraction first are left out.
+     Make it: cubes built into the solid, 1 layer first. See it: the solid drawn in cubes, a layer in gold, the layers
+     pulled apart; for 2 prisms, A and B pulled apart. The volume is never shown. */
+  const VO_FC = { blue: ['#8fc1ee', '#c4dff7', '#5f97c9'], gold: ['#f6c35a', '#fbe2a6', '#d39a2a'], pale: ['#e6eef7', '#f3f7fb', '#c8d6e5'] };
+  // a scene of boxes {x, y, z, a, b, c, col, grid, dash, lab: {len, dep, hei}} (x along, y back, z up) drawn in the cards' oblique view
+  function voScene(items, o) {
+    o = o || {}; const pr = (x, y, z) => [x + y * .5, -z - y * .42];
+    let x0 = 1e9, x1 = -1e9, y0 = 1e9, y1 = -1e9;
+    items.forEach(b => [[0, 0, 0], [1, 0, 0], [0, 1, 0], [1, 1, 0], [0, 0, 1], [1, 0, 1], [0, 1, 1], [1, 1, 1]].forEach(([i, j, l]) => { const [px, py] = pr(b.x + i * b.a, b.y + j * b.b, b.z + l * b.c); x0 = Math.min(x0, px); x1 = Math.max(x1, px); y0 = Math.min(y0, py); y1 = Math.max(y1, py); }));
+    const k = Math.min(o.k || 46, 420 / (x1 - x0), 280 / (y1 - y0)), ML = 74, MT = 24 + (o.top ? 30 : 0), W = (x1 - x0) * k + ML + (o.padR || 96), H = (y1 - y0) * k + MT + 52;
+    const P = (x, y, z) => { const [px, py] = pr(x, y, z); return [ML + (px - x0) * k, MT + (py - y0) * k]; }, pt = p => `${p[0].toFixed(1)},${p[1].toFixed(1)}`;
+    const quad = (A, fill, dash) => `<polygon points="${A.map(pt).join(' ')}" fill="${dash ? 'none' : fill}" stroke="${dash ? GOLD : INK}" stroke-width="${dash ? 3 : 1.6}"${dash ? ' stroke-dasharray="8 6"' : ''} stroke-linejoin="round"/>`;
+    const ln = (p, q) => `<line x1="${p[0].toFixed(1)}" y1="${p[1].toFixed(1)}" x2="${q[0].toFixed(1)}" y2="${q[1].toFixed(1)}" stroke="${INK}" stroke-width="1" opacity=".55"/>`;
+    let s = '', lab = '';
+    items.slice().sort((p, q) => (q.y + q.b) - (p.y + p.b) || p.z - q.z || p.x - q.x).forEach(b => {
+      const f = VO_FC[b.col || 'blue'], { x, y, z, a, b: d, c } = b;
+      const front = [P(x, y, z), P(x + a, y, z), P(x + a, y, z + c), P(x, y, z + c)], top = [P(x, y, z + c), P(x + a, y, z + c), P(x + a, y + d, z + c), P(x, y + d, z + c)], side = [P(x + a, y, z), P(x + a, y + d, z), P(x + a, y + d, z + c), P(x + a, y, z + c)];
+      s += quad(front, f[0], b.dash) + quad(top, f[1], b.dash) + quad(side, f[2], b.dash);
+      if (b.grid && !b.dash) {
+        for (let i = 1; i < a; i++) s += ln(P(x + i, y, z), P(x + i, y, z + c)) + ln(P(x + i, y, z + c), P(x + i, y + d, z + c));
+        for (let l = 1; l < c; l++) s += ln(P(x, y, z + l), P(x + a, y, z + l)) + ln(P(x + a, y, z + l), P(x + a, y + d, z + l));
+        for (let j = 1; j < d; j++) s += ln(P(x, y + j, z + c), P(x + a, y + j, z + c)) + ln(P(x + a, y + j, z), P(x + a, y + j, z + c));
+      }
+      const L = b.lab || {}, col = b.labCol || INK;
+      if (L.len) { const p = P(x + a / 2, y, z); lab += txt(p[0], p[1] + 22, L.len, { size: 21, fill: col }); }
+      if (L.hei) { const p = P(x, y, z + c / 2); lab += txt(p[0] - 10, p[1], L.hei, { size: 21, fill: col, anchor: 'end' }); }
+      if (L.dep) { const p = P(x + a, y + d / 2, z); lab += txt(p[0] + 10, p[1] + 6, L.dep, { size: 21, fill: col, anchor: 'start' }); }
+      if (L.mid) { const p = P(x + a / 2, y, z + c / 2); lab += `<circle cx="${p[0]}" cy="${p[1]}" r="17" fill="#fff" stroke="${INK}" stroke-width="2"/>` + txt(p[0], p[1] + 1, L.mid, { size: 20 }); }
+      if (L.depL) { const p = P(x, y + d / 2, z + c); lab += txt(p[0] - 8, p[1] - 4, L.depL, { size: 21, fill: col, anchor: 'end' }); }
+      if (L.lenTop) { const p = P(x + a / 2, y + d, z + c); lab += txt(p[0], p[1] - 16, L.lenTop, { size: 21, fill: col }); }
+      if (L.right) { const p = P(x + a, y + d, z + c / 2); lab += txt(p[0] + 12, p[1], L.right, { size: 21, fill: col, anchor: 'start' }); }
+    });
+    if (o.lab) { const L = o.lab, [a, d, c] = L.box;   // the whole solid's lengths
+      if (L.len) { const p = P(a / 2, 0, 0); lab += txt(p[0], p[1] + 22, L.len, { size: 21 }); }
+      if (L.hei) { const p = P(0, 0, c / 2); lab += txt(p[0] - 10, p[1], L.hei, { size: 21, anchor: 'end' }); }
+      if (L.dep) { const p = P(a, d / 2, 0); lab += txt(p[0] + 10, p[1] + 6, L.dep, { size: 21, anchor: 'start' }); } }
+    (o.notes || []).forEach(n => { const p = P(n.x, 0, 0); lab += txt(p[0], p[1] + 24, n.s, { size: 19, fill: '#5F6B7A', w: 600 }); });
+    if (o.top) lab += txt(W / 2, 22, o.top, { size: 21, fill: '#5F6B7A', w: 600 });
+    return svg(Math.round(W), Math.round(H), s + lab);
+  }
+  // unit cubes {c, d, l, p} as boxes; o.gap pulls the layers apart; o.col(cell) picks a color
+  const voCubeItems = (cells, o) => { o = o || {}; return cells.map(q => ({ x: q.c + (o.dx ? o.dx(q) : 0), y: q.d, z: q.l * (1 + (o.gap || 0)), a: 1, b: 1, c: 1, col: o.col ? o.col(q) : 'blue' })); };
+  // a cuboid a × b × c as 1 box (grid when small), or its layers pulled apart; o.hl: 'bottom' | 'top' layer in gold
+  function voCuboidItems(a, b, c, o) {
+    o = o || {}; const grid = a <= 12 && b <= 12 && c <= 12, out = [];
+    if (o.apart) { for (let l = 0; l < c; l++) out.push({ x: 0, y: 0, z: l * (1 + o.apart), a, b, c: 1, grid, col: (o.hl === 'top' && l === c - 1) || (o.hl === 'bottom' && l === 0) ? 'gold' : 'blue' }); return out; }
+    if (o.hl === 'bottom' && c > 1) return [{ x: 0, y: 0, z: 0, a, b, c: 1, grid, col: 'gold' }, { x: 0, y: 0, z: 1, a, b, c: c - 1, grid, col: o.rest || 'blue', dash: o.restDash }];
+    if (o.hl === 'top' && c > 1) return [{ x: 0, y: 0, z: 0, a, b, c: c - 1, grid, col: 'blue' }, { x: 0, y: 0, z: c - 1, a, b, c: 1, grid, col: 'gold' }];
+    return [{ x: 0, y: 0, z: 0, a, b, c, grid, col: o.hl === 'all' ? 'gold' : 'blue' }];
+  }
+  // absolute position of a node in the card's svg S (g translate, nested svg x / y / viewBox)
+  function voAbs(n, S) {
+    let ox = 0, oy = 0, p = n.parentElement;
+    const chain = []; while (p && p !== S) { chain.push(p); p = p.parentElement; }
+    for (const e of chain) { const tg = e.tagName.toLowerCase();
+      if (tg === 'g') { const tr = e.getAttribute('transform') || ''; if (tr && !/^\s*translate\(\s*[-\d.]+[ ,]*[-\d.]*\s*\)\s*$/.test(tr)) return null; const m = /translate\(\s*([-\d.]+)[ ,]*([-\d.]+)?/.exec(tr); if (m) { ox += +m[1]; oy += +(m[2] || 0); } }
+      else if (tg === 'svg') { const vb = (e.getAttribute('viewBox') || '').trim().split(/[\s,]+/).map(Number), w = +e.getAttribute('width'); const s2 = vb.length === 4 && w ? w / vb[2] : 1;
+        if (Math.abs(s2 - 1) > .02) return null; ox = ox - (vb.length === 4 ? vb[0] : 0) + (+e.getAttribute('x') || 0); oy = oy - (vb.length === 4 ? vb[1] : 0) + (+e.getAttribute('y') || 0); }
+      else return null; }
+    return { ox, oy };
+  }
+  // the card's cube picture: {kind: 'cubes', groups: [{cells, cont}], k} or {kind: 'boxes', boxes: [{L, D, H, x0, y1, col}], u}, with the words in it
+  function voRead(el) {
+    if (!el || !el.querySelectorAll) return null;
+    const svgs = [...el.querySelectorAll('svg')].filter(x => !(x.parentElement && x.parentElement.closest && x.parentElement.closest('svg')) && !(x.closest && x.closest('.answer, .cpa-pill, .ps-layer')));
+    if (svgs.length !== 1) return null;
+    const S = svgs[0];
+    if (S.querySelector('path, line, ellipse, image, use')) return null;
+    if ([...S.querySelectorAll('rect')].some(r => !/^(#fff|#ffffff|white)$/i.test(r.getAttribute('fill') || ''))) return null;   // answer boxes only
+    const tx = []; for (const t of S.querySelectorAll('text')) { const s = t.textContent.trim(); if (!s) continue; const a = voAbs(t, S); if (!a) return null; tx.push({ s, x: +t.getAttribute('x') + a.ox, y: +t.getAttribute('y') + a.oy, fill: String(t.getAttribute('fill') || '').toLowerCase() }); }
+    const labs = [], lets = [];
+    for (const t of tx) { let m; if ((m = /^(\d+) (cm|m|in)$/.exec(t.s))) labs.push(Object.assign({ v: +m[1], u: m[2] }, t)); else if (/^[AB]$/.test(t.s)) lets.push(t); else if (!/^(Total|cm³|m³|cubes|layer \d)$/.test(t.s)) return null; }
+    const layerTags = tx.filter(t => /^layer \d$/.test(t.s));
+    if ([...S.querySelectorAll('circle')].length > lets.length) return null;
+    const Q = [];
+    for (const pg of S.querySelectorAll('polygon')) { const a = voAbs(pg, S); if (!a) return null; const n = (pg.getAttribute('points') || '').trim().split(/[\s,]+/).map(Number);
+      if (n.length !== 8 || n.some(v => !isFinite(v))) return null; const P = [0, 1, 2, 3].map(i => [n[2 * i] + a.ox, n[2 * i + 1] + a.oy]);
+      const ed = P.map((p, i) => [p, P[(i + 1) % 4]]), hz = ed.filter(([p, q]) => Math.abs(p[1] - q[1]) < .6).length, vt = ed.filter(([p, q]) => Math.abs(p[0] - q[0]) < .6).length;
+      Q.push({ P, hz, vt, fill: String(pg.getAttribute('fill') || '').toLowerCase(), cont: pg.parentElement }); }
+    if (!Q.length || Q.length % 3) return null;
+    const fronts = Q.filter(q => q.hz === 2 && q.vt === 2), tops = Q.filter(q => q.hz === 2 && q.vt === 0), sides = Q.filter(q => q.vt === 2 && q.hz === 0);
+    if (fronts.length * 3 !== Q.length || tops.length !== fronts.length || sides.length !== fronts.length) return null;
+    const used = new Set(), F = [];
+    for (const f of fronts) { const xs = f.P.map(p => p[0]), ys = f.P.map(p => p[1]), x0 = Math.min(...xs), x1 = Math.max(...xs), yt = Math.min(...ys), yb = Math.max(...ys);
+      const tp = tops.find(q => !used.has(q) && q.cont === f.cont && q.P.some(p => Math.abs(p[0] - x0) < .6 && Math.abs(p[1] - yt) < .6) && q.P.some(p => Math.abs(p[0] - x1) < .6 && Math.abs(p[1] - yt) < .6));
+      if (!tp) return null; used.add(tp); const back = tp.P.filter(p => Math.abs(p[1] - yt) >= .6); if (back.length !== 2) return null;
+      const dx = Math.min(...back.map(p => p[0])) - x0, dy = back[0][1] - yt; if (!(dx > 0 && dy < 0)) return null;
+      F.push({ x0, x1, yt, yb, dx, dy, fill: f.fill, cont: f.cont }); }
+    const sq = F.every(f => Math.abs((f.x1 - f.x0) - (f.yb - f.yt)) < .6 && Math.abs((f.x1 - f.x0) - (F[0].x1 - F[0].x0)) < .6);
+    if (sq && !labs.length && F.length >= 2) {   // unit cubes
+      const k = F[0].x1 - F[0].x0, dx = F[0].dx, dy = F[0].dy; if (F.some(f => Math.abs(f.dx - dx) > .6 || Math.abs(f.dy - dy) > .6)) return null;
+      const conts = [...new Set(F.map(f => f.cont))], groups = [];
+      for (const ct of conts) { const fs = F.filter(f => f.cont === ct), r = fs[0], cells = [];
+        for (const f of fs) { const X = f.x0 - r.x0, Y = f.yb - r.yb; let hit = null;
+          for (let d = -9; d <= 9; d++) { const c = (X - d * dx) / k, l = -(Y - d * dy) / k; if (Math.abs(c - Math.round(c)) < .03 && Math.abs(l - Math.round(l)) < .03) { if (hit) return null; hit = { c: Math.round(c), d, l: Math.round(l), fill: f.fill }; } }
+          if (!hit) return null; cells.push(hit); }
+        const mc = Math.min(...cells.map(q => q.c)), md = Math.min(...cells.map(q => q.d)), ml = Math.min(...cells.map(q => q.l));
+        cells.forEach(q => { q.c -= mc; q.d -= md; q.l -= ml; });
+        if (new Set(cells.map(q => q.c + ',' + q.d + ',' + q.l)).size !== cells.length) return null;
+        groups.push({ cells, x: Math.min(...fs.map(f => f.x0)) }); }
+      groups.sort((a, b) => a.x - b.x);
+      return { kind: 'cubes', groups, lets, layerTags };
+    }
+    if (sq && F.length === 1 && !labs.length) return { kind: 'cubes', groups: [{ cells: [{ c: 0, d: 0, l: 0, fill: F[0].fill }] }], lets, layerTags };
+    // labeled boxes: one scale for the whole picture, every length a label
+    if (!labs.length || labs.length !== 3 * F.length || F.length > 2 || labs.some(l => l.u !== labs[0].u) || layerTags.length) return null;
+    const want = labs.map(l => l.v).sort((a, b) => a - b).join();
+    for (const l0 of labs) { const sc = (F[0].x1 - F[0].x0) / l0.v; if (!(sc > 0)) continue;
+      const bx = F.map(f => ({ L: (f.x1 - f.x0) / sc, H: (f.yb - f.yt) / sc, D: 2 * f.dx / sc, f }));
+      if (bx.some(b => [b.L, b.H, b.D].some(v => Math.abs(v - Math.round(v)) > .05 || Math.round(v) < 1))) continue;
+      bx.forEach(b => { b.L = Math.round(b.L); b.H = Math.round(b.H); b.D = Math.round(b.D); });
+      if (bx.flatMap(b => [b.L, b.H, b.D]).sort((a, b) => a - b).join() !== want) continue;
+      if (F.some(f => Math.abs(f.dy / f.dx - F[0].dy / F[0].dx) > .03)) return null;
+      if (bx.length === 2) {   // B beside A on the same floor, or B on top of A
+        let pos = null;
+        for (const [P, Qb] of [[bx[0], bx[1]], [bx[1], bx[0]]]) { if (pos) break;
+          const ddx = P.f.dx / P.D, ddy = P.f.dy / P.D, X = Qb.f.x0 - P.f.x0, Y = Qb.f.yb - P.f.yb;
+          for (let y = 0; y <= P.D && !pos; y++) { const x = (X - y * ddx) / sc, z = -(Y - y * ddy) / sc;
+            if (Math.abs(x - Math.round(x)) > .05 || Math.abs(z - Math.round(z)) > .05) continue; const xi = Math.round(x), zi = Math.round(z);
+            if (zi === 0 && y === 0 && xi === P.L) pos = { P, Q: Qb, x: xi, y: 0, z: 0, how: 'side' };
+            else if (zi === P.H && xi >= 0 && xi + Qb.L <= P.L && y + Qb.D <= P.D) pos = { P, Q: Qb, x: xi, y, z: zi, how: 'top' }; } }
+        if (!pos) return null;
+        // names: the letters on the solid, else blue A and yellow B, else A on the left or at the bottom
+        const dist = (t, f) => Math.max(f.x0 - t.x, 0, t.x - f.x1) + Math.max(f.yt - t.y, 0, t.y - f.yb), on = lets.filter(t => bx.some(b => dist(t, b.f) < 40));
+        let A = pos.P, B = pos.Q;
+        if (on.length) { if (on.length !== 2) return null; const near = t => dist(t, bx[0].f) < dist(t, bx[1].f) ? bx[0] : bx[1], tA = on.find(t => t.s === 'A'), tB = on.find(t => t.s === 'B');
+          if (!tA || !tB || near(tA) === near(tB)) return null; A = near(tA); B = near(tB); }
+        else if (bx[0].f.fill !== bx[1].f.fill) { const bl = bx.find(b => b.f.fill === '#8fc1ee'), ye = bx.find(b => b.f.fill === '#f6c35a'); if (!bl || !ye) return null; A = bl; B = ye; }
+        const sg = A === pos.P ? 1 : -1;
+        return { kind: 'boxes', boxes: [A, B], pos: { x: sg * pos.x, y: sg * pos.y, z: sg * pos.z, how: pos.how }, u: labs[0].u };
+      }
+      if (lets.length) return null;
+      return { kind: 'boxes', boxes: bx, u: labs[0].u };
+    }
+    return null;
+  }
+  // 2 prisms side by side: A blue, B gold
+  function voTwo(A, B, u, vu, pic, quick, ret, pos) {
+    if ([...A, ...B].some(v => !(v >= 1 && v <= 20)) || !vu) return null;
+    pos = pos || { x: A[0], y: 0, z: 0, how: 'side' };
+    const U = u ? ' ' + u : '', lab = d => ({ len: `${d[0]}${U}`, dep: `${d[1]}${U}`, hei: `${d[2]}${U}` });
+    const sc = (gap, labs) => () => { const g = pos.how === 'side' ? { x: Math.sign(pos.x) * gap, z: 0 } : { x: 0, z: Math.sign(pos.z) * gap };
+      return voScene([{ x: 0, y: 0, z: 0, a: A[0], b: A[1], c: A[2], col: 'blue', lab: labs ? Object.assign(pos.how === 'side' && pos.x > 0 ? { len: lab(A).len, depL: lab(A).dep, hei: lab(A).hei } : lab(A), { mid: 'A' }) : { mid: 'A' }, labCol: '#2a5db0' },
+        { x: pos.x + g.x, y: pos.y, z: pos.z + g.z, a: B[0], b: B[1], c: B[2], col: 'gold', lab: labs ? Object.assign(pos.how === 'side' ? { len: lab(B).len, dep: lab(B).dep, right: lab(B).hei } : { lenTop: lab(B).len, dep: lab(B).dep, hei: lab(B).hei }, { mid: 'B' }) : { mid: 'B' }, labCol: '#8a5a00' }], { k: 34 }); };
+    const lay = n => `${n} ${n === 1 ? 'layer' : 'layers'}`;
+    const make = [{ text: `Build prism A with blue cubes: ${A[0]} by ${A[1]}, ${lay(A[2])}.`, pic: null },
+      { text: `Build prism B with yellow cubes: ${B[0]} by ${B[1]}, ${lay(B[2])}. Put A and B together.`, pic: sc(0, false) }];
+    const see = [{ text: pic ? 'Split the solid into 2 prisms, A and B.' : 'Draw prism A and prism B side by side.', pic: sc(1.6, true) },
+      { text: `Find the volume of A: ${A[0]} × ${A[1]} × ${A[2]}.` }, { text: `Find the volume of B: ${B[0]} × ${B[1]} × ${B[2]}.` },
+      { text: 'Add the volume of A and the volume of B.' }, { text: `So write the total volume in ${vu}.` }];
+    if (quick) return { type: 'volume', kind: 'two-prisms', make: [], see: [{ text: `Find the volume of A and of B. Add them.`, pic: sc(1.6, true) }] };
+    return ret('two-prisms', make, see);
+  }
+  T.push({ id: 'volume', match(t, ctx) {
+    ctx = ctx || {};
+    const G = String(ctx.grade || (window.LESSON || {}).grade || '').toUpperCase(), L = String((window.LESSON || {}).id || '').toLowerCase().replace(/_/g, '-'), quick = ctx.mode === 'quick', el = ctx.el;
+    if (!/^G[45]$/.test(G) || /cube-numbers|nets|capacity/.test(L)) return null;
+    let w = (el ? cmdWords(el) : t) || t;
+    w = w.replace(/^[^\w★]*/, '').replace(/^(Volume of a cuboid|Volume|Measurement)(?=[A-Z★])/, '').replace(/[★]/g, ' ').replace(/_+/g, ' ').replace(/\s+([.,?:])/g, '$1').replace(/\s+/g, ' ').trim();
+    if (/\b(True|False|Circle|Explain|says?|Which|Draw|Yes|No|notice|right|wrong|correct|could|Write (?:3|one|a|2)|Design|greater|less|best|cone|sphere|can|cylinder|join|tower of|water|deep|whole solid|Omar|compare|same)\b|[<>“”]/i.test(w)) return null;
+    const ret = (kind, make, see) => quick ? { type: 'volume', kind, make: [], see: [see[0]] } : { type: 'volume', kind, make, see };
+    const volU = u => /cubic inch|\bin\b/.test(u) ? 'cubic inches' : /cubic units/.test(u) ? 'cubic units' : /^m$|\bm³/.test(u) ? 'm³' : /^cm$|cm³/.test(u) ? 'cm³' : '';
+    let wu = /cubic inch|cubic in\b/.test(w) ? 'cubic inches' : /cubic units/.test(w) ? 'cubic units' : /\bm³/.test(w) ? 'm³' : /cm³/.test(w) ? 'cm³' : '';
+    const soV = u => u ? `So write the volume in ${u}.` : 'So write the number of cubes.';
+    const mat = u => u === 'cm³' ? 'centimeter cubes' : 'cubes';
+    const D3 = String.raw`(\d+) ?(cm|m|in|inches)?`;
+    let m;
+    // ---- a cuboid in the words
+    let cub = null;
+    if ((m = /^(?:A|The) ([a-z ]+?) is (\d+) (cm|m|inches) (long|wide|tall|high), (\d+) (cm|m|inches) (long|wide|tall|high) and (\d+) (cm|m|inches) (long|wide|tall|high)\. Find (?:its|the) volume\.(?: (?:× × = )?(cm³|m³|cubic inches))?$/.exec(w))) {
+      const d = {}; [[2, 4], [5, 7], [8, 10]].forEach(([v, r]) => { d[m[r] === 'high' ? 'tall' : m[r]] = +m[v]; });
+      if (!(m[3] === m[6] && m[6] === m[9]) || !(d.long && d.wide && d.tall)) return null;
+      cub = { a: d.long, b: d.wide, c: d.tall, u: m[3] === 'inches' ? 'in' : m[3], src: 'words' };
+    } else if ((m = new RegExp(`^(?:(?:Cuboid|A cuboid|A box): )?${D3} (?:by|×) ${D3} (?:by|×) ${D3}\\.? (?:Find the volume\\.|Volume\\?)$`).exec(w)) ||
+      (m = new RegExp(`^(?:Find the volume: |Volume of )${D3} (?:×|by) ${D3} (?:×|by) ${D3}[.?]$`).exec(w))) {
+      if (!(m[2] === m[4] && m[4] === m[6]) || !m[2]) return null;
+      cub = { a: +m[1], b: +m[3], c: +m[5], u: m[2] === 'inches' ? 'in' : m[2], src: 'words' };
+    } else if ((m = /^(?:Find the volume of a|A) (\d+) by (\d+) by (\d+) (cuboid|cube)[.?]? ?(?:Volume\?)?$/.exec(w))) {
+      if (m[4] === 'cube' && !(m[1] === m[2] && m[2] === m[3])) return null;
+      cub = { a: +m[1], b: +m[2], c: +m[3], u: '', src: 'words' };
+    } else if ((m = /^A box holds (\d+) layers of cubes\. Each layer has (\d+) rows of (\d+) cubes\. Find how many cubes fill the box\.$/.exec(w))) {
+      cub = { a: +m[3], b: +m[2], c: +m[1], u: '', src: 'rows' };
+    }
+    if (cub) {
+      const { a, b, c } = cub, u = cub.u, U = u ? ' ' + u : '', vu = volU(u) || wu;
+      if ([a, b, c].some(v => !(v >= 1 && v <= 20))) return null;
+      const labs = { len: `${a}${U}`, dep: `${b}${U}`, hei: `${c}${U}` }, base = o => () => voScene(voCuboidItems(a, b, c, o), { lab: Object.assign({ box: [a, b, c] }, labs) });
+      const lay = cub.src === 'rows' ? `1 layer has ${b} rows of ${a} cubes.` : `1 layer is ${a} by ${b}: ${a} × ${b} cubes.`;
+      const make = [{ text: `Build 1 layer with ${mat(vu)}: ${a} long and ${b} wide.`, pic: () => voScene([{ x: 0, y: 0, z: 0, a, b, c: 1, grid: a <= 12 && b <= 12, col: 'gold', lab: { len: `${a}`, dep: `${b}` } }]) },
+        { text: `Stack layers just like it, until the solid is ${c} ${c === 1 ? 'layer' : 'layers'} tall.`, pic: base({ hl: 'bottom' }) }];
+      const see = [{ text: lay, pic: base({ hl: 'bottom' }) },
+        { text: `There are ${c} layers. Multiply the cubes in 1 layer by ${c}.`, pic: c <= 6 && c > 1 ? () => voScene(voCuboidItems(a, b, c, { apart: .6, hl: 'bottom' })) : null },
+        { text: soV(vu) }];
+      if (quick) return { type: 'volume', kind: 'cuboid', make: [], see: [{ text: `Multiply ${a} × ${b} for 1 layer. Then multiply by ${c} layers.`, pic: base({ hl: 'bottom' }) }] };
+      return ret('cuboid', make, see);
+    }
+    // ---- layers in the words: "4 cubes in each layer. 3 layers." (also about: an estimate)
+    let sl = null;
+    if ((m = /^(?:A cuboid has )?(\d+) cubes in each layer\. (?:It has )?(\d+) layers\. Find the volume\.(?: cm³)?$/.exec(w))) sl = { n: +m[1], h: +m[2], ab: false };
+    else if ((m = /^1 layer (?:of this prism )?(is about|has) (\d+) cubes\. (?:It is|There are) about (\d+) layers(?: tall)?\. Estimate (?:its|the) volume\.(?: about cm³)?$/.exec(w))) sl = { n: +m[2], h: +m[3], ab: true, abN: m[1] === 'is about' };
+    else if ((m = /^A ([a-z ]+?) is about (\d+) cubes in 1 layer\. It is about (\d+) layers tall\. Estimate its volume\.(?: about cm³)?$/.exec(w))) sl = { n: +m[2], h: +m[3], ab: true, abN: true };
+    if (sl) {
+      const { n, h } = sl, vu = wu || 'cm³'; if (!(n >= 1 && n <= 40 && h >= 1 && h <= 12)) return null;
+      const ab = sl.ab ? 'about ' : '', abN = sl.abN ? 'about ' : '';
+      const slabs = (hl, apart) => () => voScene(Array.from({ length: h }, (_, l) => ({ x: 0, y: 0, z: l * (apart ? 1.5 : 1), a: 5, b: 3, c: 1, col: hl && l === 0 ? 'gold' : 'blue', lab: l === 0 ? { right: `1 layer: ${abN}${n} cubes` } : l === h - 1 ? { right: `${ab}${h} layers` } : null })), { k: 30, padR: 250 });
+      const make = [{ text: `Make 1 layer with ${abN}${n} ${mat(vu)}.`, pic: null }, { text: `Stack ${ab}${h} layers like it.`, pic: slabs(true) }];
+      const see = [{ text: `1 layer is ${abN}${n} cubes.`, pic: slabs(true) }, { text: `There are ${ab}${h} layers. Multiply: ${n} × ${h}.` }, { text: sl.ab ? `So write the estimate in ${vu}.` : soV(vu) }];
+      if (quick) return { type: 'volume', kind: sl.ab ? 'estimate' : 'layers', make: [], see: [{ text: `1 layer is ${abN}${n} cubes. There are ${ab}${h} layers. Multiply: ${n} × ${h}.`, pic: slabs(true) }] };
+      return ret(sl.ab ? 'estimate' : 'layers', make, see);
+    }
+    // ---- a missing height
+    if ((m = /^The volume is (\d+) (cm|m)³\. (?:The base is (\d+) (cm|m) by (\d+) (cm|m)|The length is (\d+) (cm|m)\. The width is (\d+) (cm|m))\. Find the height\.(?: (\d+) × (\d+) × = (\d+))?$/.exec(w))) {
+      const V = +m[1], u = m[2], a = +(m[3] || m[7]), b = +(m[5] || m[9]);
+      if ((m[4] || m[8]) !== u || (m[6] || m[10]) !== u) return null;
+      if (m[11] && (+m[11] !== a || +m[12] !== b || +m[13] !== V)) return null;
+      if (!(a <= 12 && b <= 12) || V % (a * b)) return null;
+      const pic = () => voScene([{ x: 0, y: 0, z: 0, a, b, c: 1, grid: true, col: 'gold', lab: { len: `${a} ${u}`, dep: `${b} ${u}` } }, { x: 0, y: 0, z: 1, a, b, c: 2, dash: true, lab: { hei: '?' } }], { top: `volume ${V} ${u}³` });
+      const make = [{ text: `Build 1 layer with cubes: ${a} by ${b}.`, pic: () => voScene([{ x: 0, y: 0, z: 0, a, b, c: 1, grid: true, col: 'gold', lab: { len: `${a}`, dep: `${b}` } }]) },
+        { text: `Keep adding layers just like it until you use ${V} cubes. Count the layers.` }];
+      const see = [{ text: `The base is ${a} ${u} by ${b} ${u}. 1 layer is ${a} × ${b} cubes.`, pic }, { text: `How many layers make ${V}? Divide ${V} by the cubes in 1 layer.` }, { text: `So write the height in ${u}.` }];
+      return ret('missing-height', make, see);
+    }
+    // ---- 2 prisms in the words
+    if ((m = new RegExp(`^Prism A is ${D3} by ${D3} by ${D3}\\. Prism B is ${D3} by ${D3} by ${D3}\\. Find the total volume\\.(?: A = (?:cm³|m³) B = (?:cm³|m³) Total = (?:cm³|m³))?$`).exec(w))) {
+      const us = [2, 4, 6, 8, 10, 12].map(i => m[i]); if (us.some(x => x !== us[0]) || !us[0]) return null;
+      const A = [+m[1], +m[3], +m[5]], B = [+m[7], +m[9], +m[11]], u = us[0];
+      return voTwo(A, B, u, volU(u), false, quick, ret);
+    }
+    // ---- the card's picture
+    const tail = String.raw`(?: (?:1 layer = cubes Volume = (?:cm³|cubic inches|cubic units)|Volume = (?:cm³|cubic inches|cubic units)|× × = (?:cm³|m³)|× = (?:cm³|cubic inches)|\+ \+ = cm³|cm³|m³|cubes|cubic units|cubic in\.|A = cm³ B = cm³))?`;
+    const ask = new RegExp(`^(Count the cubes\\.(?: Write the volume\\.| How many\\?)?|How many cubes(?: in the tower)?\\?|(?:Each cube is 1 (?:cm³|cubic inch)\\. )?(?:Some cubes are hidden\\. |1 cube is hidden\\. )?Find the volume\\.(?: Some cubes are hidden\\.| Each cube is 1 cm³\\.| Multiply the 3 lengths\\.)?|(?:Each cube is 1 cm³\\. )?(?:Find the volume\\. )?Count 1 layer\\.(?: Then)? Count the layers\\.(?: Find the volume\\.)?|Find the volume(?: of the solid)?\\.(?: \\d+ cm, \\d+ cm, \\d+ cm\\.)?|Split the solid into 2 prisms\\. Find the volume\\.|The school stage is 2 blocks\\. Find the total volume\\.|Count the cubes in A\\. Count the cubes in B\\. Find the total\\.|Count the cubes in A and B\\. Find the total\\.)${tail}$`, 'i');
+    if (!(m = ask.exec(w))) return null;
+    const q = m[1], pr = voRead(el); if (!pr) return null;
+    if (/Each cube is 1 cubic inch/.test(w)) wu = 'cubic inches'; else if (/Each cube is 1 cm³/.test(w)) wu = 'cm³';
+    const two = /in A|2 prisms|2 blocks|of the solid/.test(q);
+    if (pr.kind === 'boxes') {
+      const u = pr.u, vu = volU(u) || wu; if (!vu) return null;
+      const bs = pr.boxes.map(b => [b.L, b.D, b.H]);
+      if (bs.length === 2) { if (/Count/.test(q)) return null; return voTwo(bs[0], bs[1], u, vu, true, quick, ret, pr.pos); }
+      if (two || /\d+ cm, \d+ cm/.test(q) && !q.includes(`${bs[0][0]} cm`)) return null;
+      const [a, b, c] = bs[0], U = ' ' + u, labs = { len: `${a}${U}`, dep: `${b}${U}`, hei: `${c}${U}` };
+      const base = o => () => voScene(voCuboidItems(a, b, c, o), { lab: Object.assign({ box: [a, b, c] }, labs) });
+      const make = [{ text: `Build 1 layer with ${mat(vu)}: ${a} long and ${b} wide.`, pic: () => voScene([{ x: 0, y: 0, z: 0, a, b, c: 1, grid: a <= 12 && b <= 12, col: 'gold', lab: { len: `${a}`, dep: `${b}` } }]) },
+        { text: `Stack layers just like it, until the solid is ${c} ${c === 1 ? 'layer' : 'layers'} tall.`, pic: base({ hl: 'bottom' }) }];
+      const see = [{ text: `The bottom layer is ${a} ${u} by ${b} ${u}: ${a} × ${b} cubes.`, pic: base({ hl: 'bottom' }) },
+        { text: `The solid is ${c} ${u} tall. That makes ${c} layers. Multiply the cubes in 1 layer by ${c}.`, pic: c <= 6 && c > 1 ? () => voScene(voCuboidItems(a, b, c, { apart: .6, hl: 'bottom' })) : null },
+        { text: soV(vu) }];
+      if (quick) return { type: 'volume', kind: 'cuboid', make: [], see: [{ text: `Multiply ${a} × ${b} for 1 layer. Then multiply by ${c} layers.`, pic: base({ hl: 'bottom' }) }] };
+      return ret('cuboid', make, see);
+    }
+    // unit cubes
+    if (/\d+ cm, \d+ cm|2 prisms|2 blocks|of the solid|3 lengths/.test(q) && !/^Find the volume\.$/.test(q)) return null;
+    const gs = pr.groups, vu = wu, lc = /layer/.test(q);
+    if (/in A/.test(q)) {   // 2 colors of cubes: blue A, gold B
+      if (gs.length !== 1) return null; const cells = gs[0].cells, fl = [...new Set(cells.map(c => c.fill))];
+      if (fl.length !== 2 || !fl.includes('#8fc1ee') || !fl.includes('#f6c35a')) return null;
+      cells.forEach(c => { c.p = c.fill === '#f6c35a' ? 1 : 0; });
+      const A = cells.filter(c => !c.p), B = cells.filter(c => c.p), axC = Math.max(...A.map(c => c.c)), bxC = Math.min(...B.map(c => c.c));
+      const apart = c => c.p && bxC > axC ? 1.2 : 0;
+      const col = c => c.p ? 'gold' : 'blue', layered = cs => new Set(cs.map(c => c.l)).size > 1;
+      const pic = o => () => voScene(voCubeItems(cells, Object.assign({ col }, o)), { k: 34 });
+      const make = [{ text: 'Build the solid with blue cubes for A and yellow cubes for B.', pic: pic({}) }, { text: 'Pull B away from A. Count the cubes in each part.', pic: bxC > axC ? pic({ dx: apart }) : null }];
+      const see = [{ text: `Count the blue cubes in A${layered(A) ? ', layer by layer' : ''}. Count the hidden cubes too.`, pic: bxC > axC ? pic({ dx: apart }) : pic({}) },
+        { text: `Count the yellow cubes in B${layered(B) ? ', layer by layer' : ''}.` }, { text: 'Add the cubes in A and the cubes in B.' }, { text: 'So write the total number of cubes.' }];
+      return ret('parts-count', make, see);
+    }
+    if (gs.some(g => g.cells.some(c => c.fill !== gs[0].cells[0].fill))) return null;
+    let cells, laid = false;
+    if (gs.length > 1) {   // the card's layers drawn apart, "layer 1", "layer 2", ...
+      if (pr.layerTags.length !== gs.length || pr.lets.length) return null;
+      const key = g => g.cells.map(c => c.c + ',' + c.d + ',' + c.l).sort().join(';');
+      if (gs.some(g => key(g) !== key(gs[0]) || g.cells.some(c => c.l))) return null;
+      cells = []; gs.forEach((g, l) => g.cells.forEach(c => cells.push({ c: c.c, d: c.d, l, fill: c.fill }))); laid = true;
+    } else { if (pr.lets.length || pr.layerTags.length) return null; cells = gs[0].cells; }
+    const C = Math.max(...cells.map(c => c.c)) + 1, Dp = Math.max(...cells.map(c => c.d)) + 1, H = Math.max(...cells.map(c => c.l)) + 1, full = cells.length === C * Dp * H;
+    if (cells.length > 120) return null;
+    if (lc && !full) return null;
+    if (full && H >= 2 && (lc || cells.length >= 8 || laid)) {
+      const sol = o => () => voScene(voCuboidItems(C, Dp, H, o), { k: 40 });
+      const row = `${Dp} ${Dp === 1 ? 'row' : 'rows'} of ${C} cubes`;
+      const make = [{ text: `Build 1 layer with ${mat(vu)}: ${row}.`, pic: () => voScene([{ x: 0, y: 0, z: 0, a: C, b: Dp, c: 1, grid: true, col: 'gold' }], { k: 40 }) },
+        { text: 'Build more layers just like it. Stack them.', pic: sol({ hl: 'bottom' }) }];
+      const see = [{ text: `Look at the top layer: ${row}.`, pic: sol({ hl: 'top' }) },
+        { text: 'Count the layers. Every layer is the same, even the hidden ones.', pic: sol({ apart: .6, hl: 'top' }) },
+        { text: 'Multiply the cubes in 1 layer by the number of layers.' }, { text: soV(vu) }];
+      if (quick) return { type: 'volume', kind: 'layers', make: [], see: [{ text: `1 layer has ${row}. Count the layers. Multiply.`, pic: sol({ apart: .6, hl: 'top' }) }] };
+      return ret('layers', make, see);
+    }
+    const lays = [...new Set(cells.map(c => c.l))].sort((a, b) => a - b), apart = lays.length > 1 && cells.some(c => cells.some(e => e !== c && e.l === c.l));
+    const hidden = cells.some(c => cells.some(e => e.l === c.l + 1 && e.c === c.c && e.d === c.d) && cells.some(e => e.l === c.l && e.c === c.c && e.d === c.d - 1) && cells.some(e => e.l === c.l && e.c === c.c - 1 && e.d === c.d));
+    const all = o => () => voScene(voCubeItems(cells, o), { k: 40 });
+    const step = C + Dp * .5 + 1, nL = lays.length;   // the layers side by side, bottom layer first
+    const side = hl => () => voScene(cells.map(q => ({ x: q.c + lays.indexOf(q.l) * step, y: q.d, z: 0, a: 1, b: 1, c: 1, col: hl && q.l === lays[0] ? 'gold' : 'blue' })),
+      { k: 36, notes: lays.map((l, i) => ({ x: i * step + C / 2, s: i === 0 ? 'bottom' : i === nL - 1 ? 'top' : nL === 3 ? 'middle' : `layer ${i + 1}` })) });
+    const make = [{ text: `Build the solid with ${mat(vu)}. Copy the picture cube by cube.`, pic: all({}) }, { text: 'Take the cubes off 1 at a time. Count them as you go.' }];
+    const see = apart ? [{ text: `Take the solid apart into layers. Put them side by side.${hidden || /hidden/.test(w) ? ' Now the hidden cubes show.' : ''}`, pic: side(false) },
+      { text: 'Count the cubes in each layer. Start with the bottom layer.', pic: side(true) }, { text: 'Add the layers.' }, { text: soV(vu) }]
+      : [{ text: 'Touch each cube once as you count it.', pic: all({}) }, { text: soV(vu) }];
+    if (quick) return { type: 'volume', kind: 'count', make: [], see: [see[0]] };
+    return ret('count', make, see);
   } });
 
   function words(el) {
