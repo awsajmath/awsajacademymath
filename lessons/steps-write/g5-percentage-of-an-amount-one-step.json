@@ -314,17 +314,17 @@
  "warm-3": {
   "goal": "We find: how many vertices a cube has.",
   "steps": [
-   "A vertex is a corner where edges meet.",
+   "A vertex is a corner where edges meet. Count the corners at the back too.",
    "Count the vertices on the top: 4.",
    "Count the vertices on the bottom: 4.",
-   "4 + 4 = 8.",
-   "So a cube has 8 vertices."
+   "Add the 2 numbers.",
+   "So 4 + 4 = 8. A cube has 8 vertices."
   ],
-  "why": "Every vertex is on the top or the bottom, so we count each once.",
+  "why": "Counting in parts, hidden corners too, counts each vertex once.",
   "say": [
-   "A vertex is a corner.",
-   "4 on top, 4 on the bottom.",
-   "4 + 4 = 8."
+   "Top, then bottom.",
+   "4 + 4 = 8.",
+   "A cube has 8 vertices."
   ],
   "answer": "A cube has 8 vertices."
  },

@@ -66,7 +66,7 @@
   "steps": [
    "The triangle is isosceles. The marks show 2 equal sides.",
    "The 2 bottom angles are equal.",
-   "Take 50° from 180°: 180° − 50° = 130°.",
+   "The 3 angles add to 180°. Take 50° from 180°: 180° − 50° = 130°.",
    "The 2 bottom angles share 130°. Divide 130° by 2.",
    "So 130° ÷ 2 = 65°. a = 65°."
   ],
@@ -100,7 +100,7 @@
   "steps": [
    "The triangle is isosceles. The marks show 2 equal sides.",
    "The 2 bottom angles are equal.",
-   "Take 40° from 180°.",
+   "The 3 angles add to 180°. Take 40° from 180°.",
    "The 2 bottom angles share what is left. Divide it by 2.",
    "So 180° − 40° = 140°. a = 140° ÷ 2 = 70°."
   ],
@@ -118,7 +118,7 @@
    "The triangle is isosceles. The marks show 2 equal sides.",
    "The other bottom angle is 65° too.",
    "Add the bottom angles: 65° + 65° = 130°.",
-   "Take 130° from 180°.",
+   "The 3 angles add to 180°. Take 130° from 180°.",
    "So 180° − 130° = 50°. a = 50°."
   ],
   "why": "The 2 bottom angles are equal. The 3 angles of a triangle add to 180°.",
@@ -134,7 +134,7 @@
   "steps": [
    "The triangle is isosceles. The marks show 2 equal sides.",
    "The 2 bottom angles are equal.",
-   "Take 100° from 180°: 180° − 100° = 80°.",
+   "The 3 angles add to 180°. Take 100° from 180°: 180° − 100° = 80°.",
    "The 2 bottom angles share 80°. Divide 80° by 2.",
    "So 80° ÷ 2 = 40°. a = 40°."
   ],
@@ -152,7 +152,7 @@
    "The triangle is isosceles. The marks show 2 equal sides.",
    "The other bottom angle is 75° too.",
    "Add the bottom angles: 75° + 75° = 150°.",
-   "Take 150° from 180°.",
+   "The 3 angles add to 180°. Take 150° from 180°.",
    "So 180° − 150° = 30°. a = 30°."
   ],
   "why": "The 2 bottom angles are equal. The 3 angles of a triangle add to 180°.",
@@ -168,7 +168,7 @@
   "steps": [
    "The triangle is isosceles. The marks show 2 equal sides.",
    "The 2 bottom angles are equal.",
-   "Take the right angle, 90°, from 180°: 180° − 90° = 90°.",
+   "The 3 angles add to 180°. Take the right angle, 90°, from 180°: 180° − 90° = 90°.",
    "The 2 bottom angles share 90°. Divide 90° by 2.",
    "So 90° ÷ 2 = 45°. a = 45°."
   ],
@@ -185,7 +185,7 @@
   "steps": [
    "The triangle is isosceles. The marks show 2 equal sides.",
    "The 2 bottom angles are equal.",
-   "Take 20° from 180°: 180° − 20° = 160°.",
+   "The 3 angles add to 180°. Take 20° from 180°: 180° − 20° = 160°.",
    "The 2 bottom angles share 160°. Divide 160° by 2.",
    "So 160° ÷ 2 = 80°. a = 80°."
   ],
@@ -203,7 +203,7 @@
    "The triangle is isosceles. The marks show 2 equal sides.",
    "The other bottom angle is 35° too.",
    "Add the bottom angles: 35° + 35° = 70°.",
-   "Take 70° from 180°.",
+   "The 3 angles add to 180°. Take 70° from 180°.",
    "So 180° − 70° = 110°. a = 110°."
   ],
   "why": "The 2 bottom angles are equal. The 3 angles of a triangle add to 180°.",
@@ -219,7 +219,7 @@
   "steps": [
    "The triangle is isosceles. The marks show 2 equal sides.",
    "The 2 bottom angles are equal.",
-   "Take 56° from 180°: 180° − 56° = 124°.",
+   "The 3 angles add to 180°. Take 56° from 180°: 180° − 56° = 124°.",
    "The 2 bottom angles share 124°. Divide 124° by 2.",
    "So 124° ÷ 2 = 62°. a = 62°."
   ],
@@ -236,7 +236,7 @@
   "steps": [
    "The triangle is isosceles. The marks show 2 equal sides.",
    "The 2 bottom angles are equal.",
-   "Take the right angle, 90°, from 180°: 180° − 90° = 90°.",
+   "The 3 angles add to 180°. Take the right angle, 90°, from 180°: 180° − 90° = 90°.",
    "The 2 bottom angles share 90°. Divide 90° by 2.",
    "So 90° ÷ 2 = 45°. a = 45°."
   ],

@@ -31,16 +31,16 @@
  "warm-2": {
   "goal": "We find: how many edges a cube has.",
   "steps": [
-   "An edge is where 2 faces meet.",
+   "An edge is a line where 2 faces meet. Count the dashed edges too.",
    "Count the edges around the top: 4.",
    "Count the edges around the bottom: 4.",
    "Count the edges that go up the sides: 4.",
-   "4 + 4 + 4 = 12.",
-   "So a cube has 12 edges."
+   "Add the 3 numbers.",
+   "So 4 + 4 + 4 = 12. A cube has 12 edges."
   ],
-  "why": "We count top, bottom, then sides, so no edge is missed or counted twice.",
+  "why": "Counting in parts, dashed edges too, counts each edge once.",
   "say": [
-   "Top, bottom, sides:",
+   "Top, bottom, then sides.",
    "4 + 4 + 4 = 12.",
    "A cube has 12 edges."
   ],

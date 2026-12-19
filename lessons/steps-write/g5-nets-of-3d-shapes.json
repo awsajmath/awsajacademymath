@@ -31,17 +31,17 @@
  "exit-0": {
   "goal": "We find: how many squares are in the net of a cube.",
   "steps": [
-   "Each shape in the net becomes one face of the cube.",
-   "Count the top and the bottom: 2.",
-   "Count the faces around the sides: 4.",
-   "2 + 4 = 6.",
-   "So the net of a cube has 6 squares."
+   "The net folds up to make a cube. Each square becomes one face.",
+   "Count the squares in the long row: 4.",
+   "Count the square above it and the square below it: 2.",
+   "Add the 2 numbers.",
+   "So 4 + 2 = 6. The net of a cube has 6 squares."
   ],
-  "why": "A cube has 6 square faces, and the net has one square for each face.",
+  "why": "Each square in the net becomes one face of the cube.",
   "say": [
-   "A cube has",
-   "6 square faces.",
-   "The net has 6 squares."
+   "4 in the row.",
+   "1 above, 1 below.",
+   "4 + 2 = 6."
   ],
   "answer": "The net of a cube has 6 squares.",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
@@ -49,17 +49,16 @@
  "pre-0": {
   "goal": "We find: how many faces a cube has.",
   "steps": [
-   "A face is a flat surface. Dashed lines show the back.",
+   "A face is a flat surface. Count the faces at the back too.",
    "Count the top and the bottom: 2.",
    "Count the faces around the sides: 4.",
-   "2 + 4 = 6.",
-   "So a cube has 6 faces."
+   "Add the 2 numbers.",
+   "So 2 + 4 = 6. A cube has 6 faces."
   ],
-  "why": "We count each part once, so every face is counted, hidden ones too.",
+  "why": "Counting in parts, hidden faces too, counts each face once.",
   "say": [
-   "A face is flat.",
-   "Top and bottom: 2.",
-   "Around the sides: 4.",
+   "Top and bottom, then around.",
+   "2 + 4 = 6.",
    "A cube has 6 faces."
   ],
   "answer": "A cube has 6 faces."
@@ -80,18 +79,17 @@
   "answer": "The faces of a cube are squares."
  },
  "youdo-4": {
-  "goal": "We find: how many rectangles and triangles are in the net of a triangular prism.",
+  "goal": "We find: how many rectangles and triangles are in the net.",
   "steps": [
    "Each shape in the net becomes one face of the prism.",
-   "Count the rectangle faces around the sides: 3.",
-   "Count the triangle faces at the ends: 2.",
+   "Tick each rectangle in the net. Count the ticks.",
+   "Tick each triangle in the net. Count the ticks.",
    "So the net has 3 rectangles and 2 triangles."
   ],
-  "why": "A triangular prism has 3 rectangle faces and 2 triangle ends.",
+  "why": "Each face of a triangular prism is one shape in its net.",
   "say": [
-   "3 rectangle faces",
-   "and 2 triangle ends.",
-   "3 rectangles, 2 triangles."
+   "Each shape is one face.",
+   "3 rectangles and 2 triangles."
   ],
   "answer": "3 rectangles and 2 triangles."
  },
@@ -125,5 +123,22 @@
    "18 ÷ 3 = 6."
   ],
   "answer": "The mean is 6."
+ },
+ "youdo-0": {
+  "goal": "We find: how many faces are in the net.",
+  "steps": [
+   "The net folds up to make a cube. Each square becomes one face.",
+   "Count the squares in the long row: 4.",
+   "Count the square above it and the square below it: 2.",
+   "Add the 2 numbers.",
+   "So 4 + 2 = 6. The net has 6 faces."
+  ],
+  "why": "Each square in the net becomes one face of the cube.",
+  "say": [
+   "4 in the row.",
+   "1 above, 1 below.",
+   "4 + 2 = 6."
+  ],
+  "answer": "6 faces."
  }
 }

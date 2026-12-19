@@ -125,7 +125,7 @@
    "Take 280° from 360°.",
    "So 360° − 280° = 80°. x = 80°."
   ],
-  "why": "The 4 angles of a quadrilateral add to 360°. Check: all the angles add to 360°.",
+  "why": "The 4 angles of a quadrilateral add to 360°. Check: x is opposite 80°. Opposite angles in a parallelogram are equal.",
   "say": [
    "Angles in a quadrilateral make 360°.",
    "80° + 100° + 100° = 280°.",
@@ -193,7 +193,7 @@
    "Take 315° from 360°.",
    "So 360° − 315° = 45°. c = 45°."
   ],
-  "why": "The 4 angles of a quadrilateral add to 360°. Check: all the angles add to 360°.",
+  "why": "The 4 angles of a quadrilateral add to 360°. Check: c is opposite 45°. Opposite angles in a parallelogram are equal.",
   "say": [
    "Angles in a quadrilateral make 360°.",
    "45° + 135° + 135° = 315°.",

@@ -54,8 +54,8 @@
   "why": "The angles around a point make a full turn, 360°. Check: all the angles add to 360°.",
   "say": [
    "Angles around a point make 360°.",
-   "Add the angles you know.",
-   "x = 360° − 180°."
+   "90° + 90° = 180°.",
+   "360° − 180° = 180°."
   ],
   "answer": "x = 180°.",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."

@@ -100,17 +100,16 @@
  "warm-3": {
   "goal": "We find: how many faces a cube has.",
   "steps": [
-   "A face is a flat surface. Dashed lines show the back.",
+   "A face is a flat surface. Count the faces at the back too.",
    "Count the top and the bottom: 2.",
    "Count the faces around the sides: 4.",
-   "2 + 4 = 6.",
-   "So a cube has 6 faces."
+   "Add the 2 numbers.",
+   "So 2 + 4 = 6. A cube has 6 faces."
   ],
-  "why": "We count each part once, so every face is counted, hidden ones too.",
+  "why": "Counting in parts, hidden faces too, counts each face once.",
   "say": [
-   "A face is flat.",
-   "Top and bottom: 2.",
-   "Around the sides: 4.",
+   "Top and bottom, then around.",
+   "2 + 4 = 6.",
    "A cube has 6 faces."
   ],
   "answer": "A cube has 6 faces."
