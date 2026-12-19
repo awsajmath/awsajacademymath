@@ -245,34 +245,32 @@
  "wedo-2": {
   "goal": "We find: the group with fewer.",
   "steps": [
-   "Count the cars: 1, 2, 3, 4.",
-   "Count the bears: 1, 2, 3, 4, 5, 6.",
-   "4 is fewer than 6.",
-   "So circle the cars."
+   "Draw a dot for each picture: 4 for the cars, 6 for the bears. Line up the rows.",
+   "Match the dots 1 to 1. The cars run out first.",
+   "So the cars have fewer. Circle cars."
   ],
-  "why": "Fewer means the smaller number. 4 is smaller than 6.",
+  "why": "Match 1 to 1. The row that runs out first has fewer.",
   "say": [
-   "Count each group.",
-   "4 is fewer than 6.",
-   "Circle the cars."
+   "Match 1 to 1.",
+   "The cars run out first.",
+   "The cars have fewer."
   ],
-  "answer": "Circle the cars. 4 is fewer than 6."
+  "answer": "The cars have fewer: 4 is fewer than 6. Circle cars."
  },
  "youdo-5": {
   "goal": "We find: the group with more.",
   "steps": [
-   "Count the balloons: 1, 2, 3, 4, 5.",
-   "Count the bananas: 1, 2, 3, 4, 5, 6, 7.",
-   "7 is more than 5.",
-   "So circle the bananas."
+   "Draw a dot for each picture: 5 for the balloons, 7 for the bananas. Line up the rows.",
+   "Match the dots 1 to 1. The bananas have 2 dots with no partner.",
+   "So the bananas have more. Circle bananas."
   ],
-  "why": "More means the greater number. 7 is greater than 5.",
+  "why": "Match 1 to 1. The row with dots left over has more.",
   "say": [
-   "Count each group.",
-   "7 is more than 5.",
-   "Circle the bananas."
+   "Match 1 to 1.",
+   "The bananas have some left over.",
+   "The bananas have more."
   ],
-  "answer": "Circle the bananas. 7 is more than 5."
+  "answer": "The bananas have more: 7 is more than 5. Circle bananas."
  },
  "wedo-3": {
   "goal": "We find: the one in the wrong group.",
@@ -340,15 +338,14 @@
  "warm-1": {
   "goal": "We find: the bigger number, 12 or 18.",
   "steps": [
-   "Line up 12 dots and 18 dots, one under the other.",
-   "Match each dot with a partner. 6 of the 18 dots have no partner.",
-   "18 is more than 12.",
+   "Draw a number line from 10 to 20. Ring 12 and 18.",
+   "12 comes first. 18 is further along.",
    "So 18 is bigger. Circle 18."
   ],
-  "why": "The row with dots left over has more, so its number is bigger.",
+  "why": "On a number line, the number further along is greater.",
   "say": [
-   "Match each dot.",
-   "6 dots have no partner.",
+   "12 comes first.",
+   "18 is further along.",
    "18 is bigger."
   ],
   "answer": "18 is bigger than 12. Circle 18."

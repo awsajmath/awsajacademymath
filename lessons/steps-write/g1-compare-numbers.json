@@ -393,19 +393,17 @@
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
  },
  "pre-2": {
-  "goal": "We decide: which number is greater, 14 or 20.",
+  "goal": "We find: the greater number, 14 or 20.",
   "steps": [
-   "Line up 14 dots and 20 dots, one under the other.",
-   "Match each dot with a partner.",
-   "6 of the 20 dots have no partner.",
-   "20 is more than 14.",
-   "So 20 is the greater number. Circle 20."
+   "Draw a number line from 10 to 20. Ring 14 and 20.",
+   "14 comes first. 20 is further along.",
+   "So 20 is greater. Circle 20."
   ],
-  "why": "The row with dots left over has more, so 20 is greater.",
+  "why": "On a number line, the number further along is greater.",
   "say": [
-   "Match each dot.",
-   "20 has dots left over.",
-   "20 is greater than 14."
+   "14 comes first.",
+   "20 is further along.",
+   "20 is greater."
   ],
   "answer": "20 is greater than 14. Circle 20."
  }

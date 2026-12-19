@@ -301,17 +301,31 @@
  "warm-2": {
   "goal": "We find: the biggest number, 6, 9 or 3.",
   "steps": [
-   "Draw a row of dots for 6, 9 and 3.",
-   "Start each row at the left.",
-   "The row of 9 is the longest.",
+   "Draw a number line from 0 to 10. Ring 6, 9 and 3.",
+   "3 is nearest the start. 9 is furthest along.",
    "So 9 is the biggest. Circle 9."
   ],
-  "why": "The longest row has the most dots, so its number is the biggest.",
+  "why": "The further along the line, the greater the number.",
   "say": [
-   "Line up the rows.",
-   "The row of 9 is longest.",
+   "Ring them on the line.",
+   "9 is furthest along.",
    "9 is the biggest."
   ],
   "answer": "9 is the biggest. Circle 9."
+ },
+ "pre-2": {
+  "goal": "We find: the row with fewer counters.",
+  "steps": [
+   "Draw the rows again as dots, lined up from the left: 5 on top, 3 at the bottom.",
+   "Match the dots 1 to 1. The bottom row runs out first.",
+   "So the bottom row has fewer. Circle it."
+  ],
+  "why": "Match 1 to 1. The row that runs out first has fewer.",
+  "say": [
+   "Match 1 to 1.",
+   "The bottom row runs out first.",
+   "The bottom row has fewer."
+  ],
+  "answer": "The bottom row (3) has fewer. Circle it."
  }
 }

@@ -393,15 +393,14 @@
  "warm-2": {
   "goal": "We find: the bigger number, 6 or 8.",
   "steps": [
-   "Line up 6 dots and 8 dots, one under the other.",
-   "Match each dot with a partner. 2 of the 8 dots have no partner.",
-   "8 is more than 6.",
+   "Draw a number line from 0 to 10. Ring 6 and 8.",
+   "6 comes first. 8 is further along.",
    "So 8 is bigger. Circle 8."
   ],
-  "why": "The row with dots left over has more, so its number is bigger.",
+  "why": "On a number line, the number further along is greater.",
   "say": [
-   "Match each dot.",
-   "2 dots have no partner.",
+   "6 comes first.",
+   "8 is further along.",
    "8 is bigger."
   ],
   "answer": "8 is bigger than 6. Circle 8."

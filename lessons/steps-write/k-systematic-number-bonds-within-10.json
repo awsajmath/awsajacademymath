@@ -33,16 +33,17 @@
  "warm-2": {
   "goal": "We find: the smaller number, 8 or 5.",
   "steps": [
-   "Build 8 cubes and 5 cubes.",
-   "The 5 tower is shorter.",
+   "Draw 8 dots in one row. Draw 5 under them, lined up.",
+   "Match each dot with a partner. The row of 5 runs out first.",
    "So 5 is smaller. Circle 5."
   ],
-  "why": "5 cubes make a shorter tower than 8 cubes.",
+  "why": "The row that runs out first has fewer, so its number is smaller.",
   "say": [
-   "5 cubes make a shorter tower.",
-   "5 is less than 8."
+   "Match each dot.",
+   "The 5 row runs out first.",
+   "5 is smaller."
   ],
-  "answer": "5 is smaller."
+  "answer": "5 is smaller than 8. Circle 5."
  },
  "warm-3": {
   "goal": "We find: what comes before 7?",

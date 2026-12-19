@@ -259,19 +259,17 @@
   "answer": "6 + 5 = 11 children."
  },
  "pre-1": {
-  "goal": "We decide: which number is bigger, 9 or 6.",
+  "goal": "We find: the bigger number, 9 or 6.",
   "steps": [
-   "Line up 9 dots and 6 dots, one under the other.",
-   "Match each dot with a partner.",
-   "3 of the 9 dots have no partner.",
-   "9 is more than 6.",
-   "So 9 is the bigger number. Circle 9."
+   "Draw a number line from 0 to 10. Ring 9 and 6.",
+   "6 comes first. 9 is further along.",
+   "So 9 is bigger. Circle 9."
   ],
-  "why": "The row with dots left over has more, so 9 is bigger.",
+  "why": "On a number line, the number further along is greater.",
   "say": [
-   "Match each dot.",
-   "9 has dots left over.",
-   "9 is bigger than 6."
+   "6 comes first.",
+   "9 is further along.",
+   "9 is bigger."
   ],
   "answer": "9 is bigger than 6. Circle 9."
  },

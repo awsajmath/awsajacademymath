@@ -63,142 +63,187 @@
   "answer": "5 + 1 = 6. There are 6 birds."
  },
  "exit-0": {
-  "goal": "We find: the numbers in order, smallest first.",
+  "goal": "We find: 16, 18 and 17 in order, smallest first.",
   "steps": [
-   "Draw a row of dots for each number: 16, 18 and 17.",
-   "The 16 row is the shortest. 16 is the smallest.",
-   "The 18 row is the longest. 18 is the greatest.",
-   "17 is in between.",
-   "So the order is 16, 17, 18."
+   "Draw a number line from 10 to 20. Ring 16, 18 and 17.",
+   "16 is nearest the start. 18 is furthest along.",
+   "So, smallest first: 16, 17, 18."
   ],
-  "why": "A shorter row has fewer dots, so its number is smaller.",
+  "why": "The further along the line, the greater the number.",
   "say": [
-   "Shortest row is smallest.",
-   "Longest row is greatest.",
-   "Smallest first."
+   "16 comes first on the line.",
+   "18 is furthest along.",
+   "Smallest first: 16, 17, 18."
   ],
-  "answer": "16, 17, 18.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "answer": "The order is 16, 17, 18.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the card's numbers."
  },
  "exit-1": {
-  "goal": "We find: the numbers in order, greatest first.",
+  "goal": "We find: 9, 20 and 19 in order, greatest first.",
   "steps": [
-   "Draw a row of dots for each number: 9, 20 and 19.",
-   "The 9 row is the shortest. 9 is the smallest.",
-   "The 20 row is the longest. 20 is the greatest.",
-   "19 is in between.",
-   "So the order is 20, 19, 9."
+   "Draw a number line from 5 to 20. Ring 9, 20 and 19.",
+   "9 is nearest the start. 20 is furthest along.",
+   "So, greatest first: 20, 19, 9."
   ],
-  "why": "A shorter row has fewer dots, so its number is smaller.",
+  "why": "The further along the line, the greater the number.",
   "say": [
-   "Shortest row is smallest.",
-   "Longest row is greatest.",
-   "Greatest first."
+   "9 comes first on the line.",
+   "20 is furthest along.",
+   "Greatest first: 20, 19, 9."
   ],
-  "answer": "20, 19, 9."
+  "answer": "The order is 20, 19, 9."
  },
  "pre-0": {
   "goal": "We find: the greater number, 14 or 16.",
   "steps": [
-   "Line up 14 dots and 16 dots, one under the other.",
-   "Match each dot with a partner. 2 of the 16 dots have no partner.",
-   "16 is more than 14.",
+   "Draw a number line from 10 to 20. Ring 14 and 16.",
+   "14 comes first. 16 is further along.",
    "So 16 is greater. Circle 16."
   ],
-  "why": "The row with dots left over has more, so its number is greater.",
+  "why": "On a number line, the number further along is greater.",
   "say": [
-   "Match each dot.",
-   "2 dots have no partner.",
+   "14 comes first.",
+   "16 is further along.",
    "16 is greater."
   ],
   "answer": "16 is greater than 14. Circle 16."
  },
  "youdo-0": {
-  "goal": "We find: the numbers in order, smallest first.",
+  "goal": "We find: 12, 8 and 15 in order, smallest first.",
   "steps": [
-   "Draw a row of dots for each number: 12, 8 and 15.",
-   "The 8 row is the shortest. 8 is the smallest.",
-   "The 15 row is the longest. 15 is the greatest.",
-   "12 is in between.",
-   "So the order is 8, 12, 15."
+   "Draw a number line from 5 to 15. Ring 12, 8 and 15.",
+   "8 is nearest the start. 15 is furthest along.",
+   "So, smallest first: 8, 12, 15."
   ],
-  "why": "A shorter row has fewer dots, so its number is smaller.",
+  "why": "The further along the line, the greater the number.",
   "say": [
-   "Shortest row is smallest.",
-   "Longest row is greatest.",
-   "Smallest first."
+   "8 comes first on the line.",
+   "15 is furthest along.",
+   "Smallest first: 8, 12, 15."
   ],
-  "answer": "8, 12, 15.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "answer": "The order is 8, 12, 15."
  },
  "youdo-1": {
-  "goal": "We find: the numbers in order, smallest first.",
+  "goal": "We find: 20, 13 and 9 in order, smallest first.",
   "steps": [
-   "Draw a row of dots for each number: 20, 13 and 9.",
-   "The 9 row is the shortest. 9 is the smallest.",
-   "The 20 row is the longest. 20 is the greatest.",
-   "13 is in between.",
-   "So the order is 9, 13, 20."
+   "Draw a number line from 5 to 20. Ring 20, 13 and 9.",
+   "9 is nearest the start. 20 is furthest along.",
+   "So, smallest first: 9, 13, 20."
   ],
-  "why": "A shorter row has fewer dots, so its number is smaller.",
+  "why": "The further along the line, the greater the number.",
   "say": [
-   "Shortest row is smallest.",
-   "Longest row is greatest.",
-   "Smallest first."
+   "9 comes first on the line.",
+   "20 is furthest along.",
+   "Smallest first: 9, 13, 20."
   ],
-  "answer": "9, 13, 20.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "answer": "The order is 9, 13, 20."
  },
  "youdo-2": {
-  "goal": "We find: the numbers in order, smallest first.",
+  "goal": "We find: 14, 6 and 11 in order, smallest first.",
   "steps": [
-   "Draw a row of dots for each number: 14, 6 and 11.",
-   "The 6 row is the shortest. 6 is the smallest.",
-   "The 14 row is the longest. 14 is the greatest.",
-   "11 is in between.",
-   "So the order is 6, 11, 14."
+   "Draw a number line from 5 to 15. Ring 14, 6 and 11.",
+   "6 is nearest the start. 14 is furthest along.",
+   "So, smallest first: 6, 11, 14."
   ],
-  "why": "A shorter row has fewer dots, so its number is smaller.",
+  "why": "The further along the line, the greater the number.",
   "say": [
-   "Shortest row is smallest.",
-   "Longest row is greatest.",
-   "Smallest first."
+   "6 comes first on the line.",
+   "14 is furthest along.",
+   "Smallest first: 6, 11, 14."
   ],
-  "answer": "6, 11, 14.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "answer": "The order is 6, 11, 14."
  },
  "youdo-3": {
   "goal": "We find: the greatest number, 12, 7 or 15.",
   "steps": [
-   "Draw a row of dots for each number: 12, 7 and 15.",
-   "Look at the right end of each row.",
-   "The 15 row is the longest.",
+   "Draw a number line from 5 to 15. Ring 12, 7 and 15.",
+   "7 is nearest the start. 15 is furthest along.",
    "So 15 is the greatest. Circle 15."
   ],
-  "why": "The longest row has the most dots, so its number is greatest.",
+  "why": "The further along the line, the greater the number.",
   "say": [
-   "Look at the ends.",
-   "The longest row wins.",
+   "Ring them on the line.",
+   "15 is furthest along.",
    "15 is the greatest."
   ],
   "answer": "15 is the greatest. Circle 15."
  },
  "youdo-5": {
-  "goal": "We find: the numbers in order, greatest first.",
+  "goal": "We find: 16, 7 and 13 in order, greatest first.",
   "steps": [
-   "Draw a row of dots for each number: 16, 7 and 13.",
-   "The 7 row is the shortest. 7 is the smallest.",
-   "The 16 row is the longest. 16 is the greatest.",
-   "13 is in between.",
-   "So the order is 16, 13, 7."
+   "Draw a number line from 5 to 20. Ring 16, 7 and 13.",
+   "7 is nearest the start. 16 is furthest along.",
+   "So, greatest first: 16, 13, 7."
   ],
-  "why": "A shorter row has fewer dots, so its number is smaller.",
+  "why": "The further along the line, the greater the number.",
   "say": [
-   "Shortest row is smallest.",
-   "Longest row is greatest.",
-   "Greatest first."
+   "7 comes first on the line.",
+   "16 is furthest along.",
+   "Greatest first: 16, 13, 7."
   ],
-  "answer": "16, 13, 7.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "answer": "The order is 16, 13, 7."
+ },
+ "pre-2": {
+  "goal": "We find: the tower with the fewest cubes.",
+  "steps": [
+   "Stand the towers on one floor: 5, 2 and 7 cubes.",
+   "Compare the tops. The tower of 2 cubes is the shortest.",
+   "So the 2nd tower has the fewest cubes. Circle it."
+  ],
+  "why": "The shortest tower has the fewest cubes.",
+  "say": [
+   "Stand them on one floor.",
+   "The shortest has the fewest.",
+   "Circle the 2nd tower."
+  ],
+  "answer": "The 2nd tower has the fewest cubes (2). Circle it."
+ },
+ "ido-0": {
+  "goal": "We find: 19, 8 and 11 in order, smallest first.",
+  "steps": [
+   "Read the number on each build: 19, 8 and 11.",
+   "Draw a number line from 5 to 20. Ring 19, 8 and 11.",
+   "8 is nearest the start. 19 is furthest along.",
+   "So, smallest first: 8, 11, 19."
+  ],
+  "why": "The further along the line, the greater the number.",
+  "say": [
+   "8 comes first on the line.",
+   "19 is furthest along.",
+   "Smallest first: 8, 11, 19."
+  ],
+  "answer": "The order is 8, 11, 19."
+ },
+ "wedo-1": {
+  "goal": "We find: 19, 0 and 15 in order, smallest first.",
+  "steps": [
+   "Nineteen is 19. Zero is 0. Fifteen is 15.",
+   "Draw a number line from 0 to 20. Ring 19, 0 and 15.",
+   "0 is nearest the start. 19 is furthest along.",
+   "So, smallest first: 0, 15, 19."
+  ],
+  "why": "The further along the line, the greater the number.",
+  "say": [
+   "0 comes first on the line.",
+   "19 is furthest along.",
+   "Smallest first: 0, 15, 19."
+  ],
+  "answer": "The order is 0, 15, 19."
+ },
+ "youdo-6": {
+  "goal": "We find: 11, 19 and 18 in order, smallest first.",
+  "steps": [
+   "Eleven is 11. Eighteen is 18.",
+   "Draw a number line from 10 to 20. Ring 11, 19 and 18.",
+   "11 is nearest the start. 19 is furthest along.",
+   "So, smallest first: 11, 18, 19."
+  ],
+  "why": "The further along the line, the greater the number.",
+  "say": [
+   "11 comes first on the line.",
+   "19 is furthest along.",
+   "Smallest first: 11, 18, 19."
+  ],
+  "answer": "The order is 11, 18, 19."
  }
 }

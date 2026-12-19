@@ -48,21 +48,19 @@
   "answer": "4 + 1 = 5. There are 5 frogs."
  },
  "exit-0": {
-  "goal": "We find: the sign for 3 ○ 8 and for 7 ○ 7.",
+  "goal": "We find: <, > or = for each pair.",
   "steps": [
-   "Match the dots for 3 and 8. 5 of the 8 have no partner.",
-   "8 is more, so the open side faces 8: 3 < 8.",
-   "Match the dots for 7 and 7. Every dot has a partner: 7 = 7.",
+   "Match 3 dots and 8 dots. 5 of the 8 have no partner.",
+   "Match 7 dots and 7 dots. Every dot has a partner.",
    "So 3 < 8 and 7 = 7."
   ],
-  "why": "Dots with no partner show the greater number. No dots left over means equal.",
+  "why": "Leftover dots show the greater number. No leftovers means equal.",
   "say": [
    "3 is less than 8.",
-   "7 is equal to 7.",
-   "3 < 8 and 7 = 7."
+   "7 is equal to 7."
   ],
   "answer": "3 < 8 and 7 = 7.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the card's numbers."
  },
  "ido-0": {
   "goal": "We find: the sign for 4 ○ 7.",
@@ -117,20 +115,17 @@
  "wedo-0": {
   "goal": "We find: the sign for 6 ○ 9.",
   "steps": [
-   "The card says 6 is less than 9.",
-   "Draw 6 dots in a row. Draw 9 dots under them.",
-   "Match each dot with a partner.",
-   "3 of the 9 dots have no partner.",
-   "9 is more than 6.",
+   "Draw 6 dots in one row. Draw 9 under them, lined up.",
+   "Match each dot with a partner. 3 of the 9 dots have no partner.",
    "So the open side faces 9: 6 < 9."
   ],
   "why": "The row with dots left over has more, so its number is greater.",
   "say": [
-   "3 dots have no partner.",
    "6 is less than 9.",
+   "The open side faces 9.",
    "6 < 9."
   ],
-  "answer": "6 < 9"
+  "answer": "6 < 9. 6 is less than 9."
  },
  "wedo-1": {
   "goal": "We find: the sign for 8 ○ 6.",
@@ -268,20 +263,47 @@
   "answer": "6 > 0"
  },
  "youdo-6": {
-  "goal": "We find: the sign for 1 ○ 2 and for 9 ○ 4.",
+  "goal": "We find: <, > or = for each pair.",
   "steps": [
-   "Match the dots for 1 and 2. 1 of the 2 has no partner.",
-   "2 is more, so the open side faces 2: 1 < 2.",
-   "Match the dots for 9 and 4. 5 of the 9 have no partner.",
-   "9 is more, so the open side faces 9: 9 > 4.",
+   "Draw a number line from 0 to 10. Ring 1 and 2. 1 comes first. 2 is further along.",
+   "Now ring 9 and 4. 4 comes first. 9 is further along.",
    "So 1 < 2 and 9 > 4."
   ],
-  "why": "Dots with no partner show the greater number. The open side faces it.",
+  "why": "On a number line, the number further along is greater.",
   "say": [
    "1 is less than 2.",
-   "9 is greater than 4.",
-   "1 < 2 and 9 > 4."
+   "9 is greater than 4."
   ],
   "answer": "1 < 2 and 9 > 4."
+ },
+ "pre-1": {
+  "goal": "We find: the tower with more cubes.",
+  "steps": [
+   "Stand the towers side by side: 3 cubes and 7 cubes.",
+   "Match the cubes 1 to 1. The 2nd tower has 4 cubes with no partner.",
+   "So the 2nd tower has more. Circle it."
+  ],
+  "why": "Match 1 to 1. The row with cubes left over has more.",
+  "say": [
+   "Match 1 to 1.",
+   "The 2nd tower has some left over.",
+   "The 2nd tower has more."
+  ],
+  "answer": "The 2nd tower (7 cubes) has more. Circle it."
+ },
+ "youdo-7": {
+  "goal": "We decide: is 7 equal to or greater than seven?",
+  "steps": [
+   "Seven is 7.",
+   "Draw 7 dots in one row. Draw 7 under them, lined up.",
+   "Match each dot with a partner. Every dot has a partner.",
+   "So 7 is equal to seven. Circle equal to."
+  ],
+  "why": "Every dot has a partner, so the numbers are equal.",
+  "say": [
+   "They are the same.",
+   "7 is equal to seven."
+  ],
+  "answer": "7 is equal to seven. Circle equal to."
  }
 }

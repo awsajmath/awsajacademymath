@@ -337,19 +337,17 @@
   "answer": "There are 12 counters."
  },
  "warm-1": {
-  "goal": "We decide: which number is smaller, 12 or 8.",
+  "goal": "We find: the smaller number, 12 or 8.",
   "steps": [
-   "Line up 12 dots and 8 dots, one under the other.",
-   "Match each dot with a partner.",
-   "4 of the 12 dots have no partner.",
-   "The 8 row runs out first. 8 is less than 12.",
-   "So 8 is the smaller number. Circle 8."
+   "Draw a number line from 5 to 15. Ring 12 and 8.",
+   "8 comes first. 12 is further along.",
+   "So 8 is smaller. Circle 8."
   ],
-  "why": "The row that runs out first has fewer dots, so 8 is less.",
+  "why": "The number that comes first on the line is smaller.",
   "say": [
-   "Match each dot.",
-   "8 runs out first.",
-   "8 is smaller than 12."
+   "8 comes first.",
+   "12 is further along.",
+   "8 is smaller."
   ],
   "answer": "8 is smaller than 12. Circle 8."
  },

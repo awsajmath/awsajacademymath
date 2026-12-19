@@ -65,19 +65,17 @@
  "warm-2": {
   "goal": "We find: the smaller number, 14 or 11.",
   "steps": [
-   "Line up 14 dots and 11 dots, one under the other.",
-   "Match each dot with a partner.",
-   "3 of the 14 dots have no partner.",
-   "14 is more than 11.",
+   "Draw a number line from 10 to 20. Ring 14 and 11.",
+   "11 comes first. 14 is further along.",
    "So 11 is smaller. Circle 11."
   ],
-  "why": "The row with no dots left over has fewer, so its number is smaller.",
+  "why": "The number that comes first on the line is smaller.",
   "say": [
-   "Match each dot.",
-   "3 dots have no partner.",
+   "11 comes first.",
+   "14 is further along.",
    "11 is smaller."
   ],
-  "answer": "11 is smaller. Circle 11."
+  "answer": "11 is smaller than 14. Circle 11."
  },
  "exit-0": {
   "goal": "We find: how many groups of 5.",

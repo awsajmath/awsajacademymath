@@ -169,5 +169,81 @@
    "Mona has fewer."
   ],
   "answer": "Mona has fewer. Circle fewer."
+ },
+ "wedo-1": {
+  "goal": "We find: the box with more balls.",
+  "steps": [
+   "Draw a dot for each ball: 5 for A, 8 for B. Line up the rows.",
+   "Match the dots 1 to 1. B has 3 dots with no partner.",
+   "So B has more. Circle B."
+  ],
+  "why": "Match 1 to 1. The row with dots left over has more.",
+  "say": [
+   "Match 1 to 1.",
+   "B has some left over.",
+   "B has more."
+  ],
+  "answer": "B (8) has more. Circle B."
+ },
+ "wedo-4": {
+  "goal": "We decide: who has fewer candies?",
+  "steps": [
+   "Draw a dot for each candy: 9 for Khalid, 6 for Yousef. Line up the rows.",
+   "Match the dots 1 to 1. Yousef runs out first.",
+   "So Yousef has fewer. Circle Yousef."
+  ],
+  "why": "Match 1 to 1. The row that runs out first has fewer.",
+  "say": [
+   "Match 1 to 1.",
+   "Yousef runs out first.",
+   "Yousef has fewer."
+  ],
+  "answer": "Yousef has fewer. Circle Yousef."
+ },
+ "exit-0": {
+  "goal": "We find: the box with fewer balls.",
+  "steps": [
+   "Draw a dot for each ball: 6 for A, 9 for B. Line up the rows.",
+   "Match the dots 1 to 1. A runs out first.",
+   "So A has fewer. Circle A."
+  ],
+  "why": "Match 1 to 1. The row that runs out first has fewer.",
+  "say": [
+   "Match 1 to 1.",
+   "A runs out first.",
+   "A has fewer."
+  ],
+  "answer": "A (6) has fewer. Circle A.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the card's numbers."
+ },
+ "youdo-3": {
+  "goal": "We find: the box with more stars.",
+  "steps": [
+   "Draw a dot for each star: 4 for A, 7 for B. Line up the rows.",
+   "Match the dots 1 to 1. B has 3 dots with no partner.",
+   "So B has more. Circle B."
+  ],
+  "why": "Match 1 to 1. The row with dots left over has more.",
+  "say": [
+   "Match 1 to 1.",
+   "B has some left over.",
+   "B has more."
+  ],
+  "answer": "B (7) has more. Circle B."
+ },
+ "youdo-4": {
+  "goal": "We find: the box with fewer apples.",
+  "steps": [
+   "Draw a dot for each apple: 8 for A, 6 for B. Line up the rows.",
+   "Match the dots 1 to 1. B runs out first.",
+   "So B has fewer. Circle B."
+  ],
+  "why": "Match 1 to 1. The row that runs out first has fewer.",
+  "say": [
+   "Match 1 to 1.",
+   "B runs out first.",
+   "B has fewer."
+  ],
+  "answer": "B (6) has fewer. Circle B."
  }
 }

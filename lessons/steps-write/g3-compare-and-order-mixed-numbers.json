@@ -48,18 +48,15 @@
  "pre-1": {
   "goal": "We find: the sign for 7 ○ 4.",
   "steps": [
-   "Draw 7 dots in a row. Draw 4 dots under it.",
-   "Draw a line from each top dot to its partner.",
-   "3 of the 7 dots have no partner.",
-   "7 is greater than 4.",
-   "The open side faces the bigger number: 7 > 4.",
-   "So write >: 7 > 4."
+   "Draw a number line from 0 to 10. Ring 7 and 4.",
+   "4 comes first. 7 is further along.",
+   "So the open side faces 7: 7 > 4."
   ],
-  "why": "The open side of the sign always faces the greater number.",
+  "why": "On a number line, the number further along is greater.",
   "say": [
-   "7 has dots left over.",
    "7 is greater than 4.",
-   "The open side faces 7."
+   "The open side faces 7.",
+   "7 > 4."
   ],
   "answer": "7 > 4. 7 is greater than 4."
  },

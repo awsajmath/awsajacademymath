@@ -17,33 +17,32 @@
  "warm-1": {
   "goal": "We find: the row with more.",
   "steps": [
-   "Match the top and bottom counters 1 to 1.",
-   "The top row has some left over.",
+   "Draw the rows again as dots, lined up from the left: 6 on top, 4 at the bottom.",
+   "Match the dots 1 to 1. The top row has 2 dots with no partner.",
    "So the top row has more. Circle it."
   ],
-  "why": "The top row has counters left over after matching.",
+  "why": "Match 1 to 1. The row with dots left over has more.",
   "say": [
-   "I match them 1 to 1.",
-   "Some are left over.",
+   "Match 1 to 1.",
+   "The top row has some left over.",
    "The top row has more."
   ],
-  "answer": "The top row has more."
+  "answer": "The top row (6) has more. Circle it."
  },
  "warm-2": {
   "goal": "We find: the bigger number, 17 or 12.",
   "steps": [
-   "17 and 12 both have 1 ten.",
-   "Look at the ones: 7 and 2.",
-   "7 ones is more than 2 ones.",
+   "Draw a number line from 10 to 20. Ring 17 and 12.",
+   "12 comes first. 17 is further along.",
    "So 17 is bigger. Circle 17."
   ],
-  "why": "The tens are the same, and 7 ones is more than 2 ones.",
+  "why": "On a number line, the number further along is greater.",
   "say": [
-   "Both have 1 ten.",
-   "7 ones is more than 2.",
+   "12 comes first.",
+   "17 is further along.",
    "17 is bigger."
   ],
-  "answer": "17 is bigger."
+  "answer": "17 is bigger than 12. Circle 17."
  },
  "warm-3": {
   "goal": "We find: what number is the arrow on?",

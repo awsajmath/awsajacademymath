@@ -44,19 +44,17 @@
   "answer": "7 × 8 = 56."
  },
  "pre-1": {
-  "goal": "We decide: which number is smaller, 6 or 2.",
+  "goal": "We find: the smaller number, 6 or 2.",
   "steps": [
-   "Line up 6 dots and 2 dots, one under the other.",
-   "Match each dot with a partner.",
-   "4 of the 6 dots have no partner.",
-   "The 2 row runs out first. 2 is less than 6.",
-   "So 2 is the smaller number. Circle 2."
+   "Draw a number line from 0 to 10. Ring 6 and 2.",
+   "2 comes first. 6 is further along.",
+   "So 2 is smaller. Circle 2."
   ],
-  "why": "The row that runs out first has fewer dots, so 2 is less.",
+  "why": "The number that comes first on the line is smaller.",
   "say": [
-   "Match each dot.",
-   "2 runs out first.",
-   "2 is smaller than 6."
+   "2 comes first.",
+   "6 is further along.",
+   "2 is smaller."
   ],
   "answer": "2 is smaller than 6. Circle 2."
  },

@@ -216,18 +216,17 @@
   "answer": "5 × 4 = 4 × 5."
  },
  "pre-1": {
-  "goal": "We find: the sign between 15 and 12.",
+  "goal": "We find: the sign for 15 ○ 12.",
   "steps": [
-   "Line up 15 dots and 12 dots, one under the other.",
-   "Match each dot with a partner. 3 of the 15 dots have no partner.",
-   "15 is more than 12.",
+   "Draw a number line from 10 to 20. Ring 15 and 12.",
+   "12 comes first. 15 is further along.",
    "So the open side faces 15: 15 > 12."
   ],
-  "why": "The open side of the sign always faces the greater number.",
+  "why": "On a number line, the number further along is greater.",
   "say": [
-   "15 is more than 12.",
-   "The open side faces",
-   "the greater number, 15."
+   "15 is greater than 12.",
+   "The open side faces 15.",
+   "15 > 12."
   ],
   "answer": "15 > 12. 15 is greater than 12."
  },

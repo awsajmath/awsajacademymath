@@ -33,18 +33,17 @@
  "warm-2": {
   "goal": "We find: the greater number, 14 or 19.",
   "steps": [
-   "Line up 14 dots and 19 dots, one under the other.",
-   "Match each dot with a partner.",
-   "5 of the 19 dots have no partner.",
+   "Draw a number line from 10 to 20. Ring 14 and 19.",
+   "14 comes first. 19 is further along.",
    "So 19 is greater. Circle 19."
   ],
-  "why": "The row with dots left over has more, so its number is greater.",
+  "why": "On a number line, the number further along is greater.",
   "say": [
-   "Match each dot.",
-   "5 dots have no partner.",
+   "14 comes first.",
+   "19 is further along.",
    "19 is greater."
   ],
-  "answer": "19 is greater. Circle 19."
+  "answer": "19 is greater than 14. Circle 19."
  },
  "exit-0": {
   "goal": "We find: double 2.",

@@ -356,5 +356,20 @@
    "The higher tower is taller."
   ],
   "answer": "The 1st tower is taller."
+ },
+ "warm-2": {
+  "goal": "We find: the row with fewer counters.",
+  "steps": [
+   "Draw the rows again as dots, lined up from the left: 6 on top, 4 at the bottom.",
+   "Match the dots 1 to 1. The bottom row runs out first.",
+   "So the bottom row has fewer. Circle it."
+  ],
+  "why": "Match 1 to 1. The row that runs out first has fewer.",
+  "say": [
+   "Match 1 to 1.",
+   "The bottom row runs out first.",
+   "The bottom row has fewer."
+  ],
+  "answer": "The bottom row (4) has fewer. Circle it."
  }
 }

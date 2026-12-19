@@ -329,5 +329,20 @@
    "7 is 3 more than 4."
   ],
   "answer": "The difference is 3."
+ },
+ "pre-1": {
+  "goal": "We find: the row with more.",
+  "steps": [
+   "Draw the rows again as dots, lined up from the left: 5 red, 3 blue.",
+   "Match the dots 1 to 1. The red row has 2 dots with no partner.",
+   "So the red row has more. Circle red."
+  ],
+  "why": "Match 1 to 1. The row with dots left over has more.",
+  "say": [
+   "Match 1 to 1.",
+   "The red row has some left over.",
+   "The red row has more."
+  ],
+  "answer": "The red row has more. Circle red."
  }
 }

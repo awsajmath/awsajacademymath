@@ -31,113 +31,106 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "exit-0": {
-  "goal": "We find: the sign between 15 and 13.",
+  "goal": "We find: the sign for 15 ○ 13.",
   "steps": [
-   "Line up 15 dots and 13 dots, one under the other.",
-   "Match each dot with a partner. 2 of the 15 dots have no partner.",
-   "15 is more than 13.",
+   "Draw a number line from 10 to 20. Ring 15 and 13.",
+   "13 comes first. 15 is further along.",
    "So the open side faces 15: 15 > 13."
   ],
-  "why": "The open side of the sign always faces the greater number.",
+  "why": "On a number line, the number further along is greater.",
   "say": [
-   "15 is more than 13.",
-   "The open side faces",
-   "the greater number, 15."
+   "15 is greater than 13.",
+   "The open side faces 15.",
+   "15 > 13."
   ],
   "answer": "15 > 13. 15 is greater than 13.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the card's numbers."
  },
  "exit-1": {
-  "goal": "We decide: is 12 greater than or less than 15.",
+  "goal": "We decide: is 12 less than or greater than 15?",
   "steps": [
-   "Line up 12 dots and 15 dots, one under the other.",
-   "Match each dot with a partner. 3 of the 15 dots have no partner.",
-   "15 is more than 12.",
+   "Draw a number line from 10 to 20. Ring 12 and 15.",
+   "12 comes first. 15 is further along.",
    "So 12 is less than 15. Circle less than."
   ],
-  "why": "The row with dots left over is the greater number.",
+  "why": "On a number line, the number further along is greater.",
   "say": [
-   "15 has dots left over.",
+   "12 comes first.",
    "12 is less than 15."
   ],
   "answer": "12 is less than 15. Circle less than.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the card's numbers."
  },
  "ido-1": {
-  "goal": "We find: the sign between 13 and 19.",
+  "goal": "We find: the sign for 13 ○ 19.",
   "steps": [
-   "Line up 13 dots and 19 dots, one under the other.",
-   "Match each dot with a partner. 6 of the 19 dots have no partner.",
-   "19 is more than 13.",
+   "Draw a number line from 10 to 20. Ring 13 and 19.",
+   "13 comes first. 19 is further along.",
    "So the open side faces 19: 13 < 19."
   ],
-  "why": "The open side of the sign always faces the greater number.",
+  "why": "On a number line, the number further along is greater.",
   "say": [
-   "19 is more than 13.",
-   "The open side faces",
-   "the greater number, 19."
+   "13 is less than 19.",
+   "The open side faces 19.",
+   "13 < 19."
   ],
   "answer": "13 < 19. 13 is less than 19."
  },
  "pre-2": {
   "goal": "We find: the bigger number, 6 or 9.",
   "steps": [
-   "Line up 6 dots and 9 dots, one under the other.",
-   "Match each dot with a partner. 3 of the 9 dots have no partner.",
-   "9 is more than 6.",
+   "Draw a number line from 0 to 10. Ring 6 and 9.",
+   "6 comes first. 9 is further along.",
    "So 9 is bigger. Circle 9."
   ],
-  "why": "The row with dots left over has more, so its number is bigger.",
+  "why": "On a number line, the number further along is greater.",
   "say": [
-   "Match each dot.",
-   "3 dots have no partner.",
+   "6 comes first.",
+   "9 is further along.",
    "9 is bigger."
   ],
   "answer": "9 is bigger than 6. Circle 9."
  },
  "wedo-1": {
-  "goal": "We decide: is 18 greater than or less than 10.",
+  "goal": "We decide: is 18 less than or greater than 10?",
   "steps": [
-   "Line up 18 dots and 10 dots, one under the other.",
-   "Match each dot with a partner. 8 of the 18 dots have no partner.",
-   "18 is more than 10.",
+   "Draw a number line from 10 to 20. Ring 18 and 10.",
+   "10 comes first. 18 is further along.",
    "So 18 is greater than 10. Circle greater than."
   ],
-  "why": "The row with dots left over is the greater number.",
+  "why": "On a number line, the number further along is greater.",
   "say": [
-   "18 has dots left over.",
+   "10 comes first.",
    "18 is greater than 10."
   ],
   "answer": "18 is greater than 10. Circle greater than."
  },
  "wedo-3": {
-  "goal": "We find: the sign between 19 and 20.",
+  "goal": "We find: the sign for 19 ○ 20.",
   "steps": [
-   "Line up 19 dots and 20 dots, one under the other.",
-   "Match each dot with a partner. 1 of the 20 dots has no partner.",
-   "20 is more than 19.",
+   "Draw a number line from 10 to 20. Ring 19 and 20.",
+   "19 comes first. 20 is further along.",
    "So the open side faces 20: 19 < 20."
   ],
-  "why": "The open side of the sign always faces the greater number.",
+  "why": "On a number line, the number further along is greater.",
   "say": [
-   "20 is more than 19.",
-   "The open side faces",
-   "the greater number, 20."
+   "19 is less than 20.",
+   "The open side faces 20.",
+   "19 < 20."
   ],
   "answer": "19 < 20. 19 is less than 20."
  },
  "youdo-3": {
   "goal": "We find: the greater number, 12 or 19.",
   "steps": [
-   "Line up 12 dots and 19 dots, one under the other.",
-   "Match each dot with a partner. 7 of the 19 dots have no partner.",
-   "19 is more than 12.",
+   "Draw a number line from 10 to 20. Ring 12 and 19.",
+   "12 comes first. 19 is further along.",
    "So 19 is greater. Circle 19."
   ],
-  "why": "The row with dots left over has more, so its number is greater.",
+  "why": "On a number line, the number further along is greater.",
   "say": [
-   "Match each dot.",
-   "7 dots have no partner.",
+   "12 comes first.",
+   "19 is further along.",
    "19 is greater."
   ],
   "answer": "19 is greater than 12. Circle 19."
@@ -145,32 +138,30 @@
  "youdo-4": {
   "goal": "We find: the smaller number, 16 or 8.",
   "steps": [
-   "Line up 16 dots and 8 dots, one under the other.",
-   "Match each dot with a partner. 8 of the 16 dots have no partner.",
-   "8 is less than 16. 8 comes first when we count.",
+   "Draw a number line from 5 to 20. Ring 16 and 8.",
+   "8 comes first. 16 is further along.",
    "So 8 is smaller. Circle 8."
   ],
-  "why": "The row with no dots left over has fewer, so its number is smaller.",
+  "why": "The number that comes first on the line is smaller.",
   "say": [
-   "Match each dot.",
-   "16 has dots left over.",
+   "8 comes first.",
+   "16 is further along.",
    "8 is smaller."
   ],
   "answer": "8 is smaller than 16. Circle 8."
  },
  "youdo-6": {
-  "goal": "We find: the sign between 9 and 11.",
+  "goal": "We find: the sign for 9 ○ 11.",
   "steps": [
-   "Line up 9 dots and 11 dots, one under the other.",
-   "Match each dot with a partner. 2 of the 11 dots have no partner.",
-   "11 is more than 9.",
+   "Draw a number line from 5 to 15. Ring 9 and 11.",
+   "9 comes first. 11 is further along.",
    "So the open side faces 11: 9 < 11."
   ],
-  "why": "The open side of the sign always faces the greater number.",
+  "why": "On a number line, the number further along is greater.",
   "say": [
-   "11 is more than 9.",
-   "The open side faces",
-   "the greater number, 11."
+   "9 is less than 11.",
+   "The open side faces 11.",
+   "9 < 11."
   ],
   "answer": "9 < 11. 9 is less than 11."
  },
@@ -190,5 +181,132 @@
   ],
   "answer": "a circle",
   "note": "The shapes are only in the card's picture; they are taken from the key and guide."
+ },
+ "pre-1": {
+  "goal": "We find: the tower with more cubes.",
+  "steps": [
+   "Stand the towers side by side: 3 cubes and 8 cubes.",
+   "Match the cubes 1 to 1. The 2nd tower has 5 cubes with no partner.",
+   "So the 2nd tower has more. Circle it."
+  ],
+  "why": "Match 1 to 1. The row with cubes left over has more.",
+  "say": [
+   "Match 1 to 1.",
+   "The 2nd tower has some left over.",
+   "The 2nd tower has more."
+  ],
+  "answer": "The 2nd tower (8 cubes) has more. Circle it."
+ },
+ "ido-0": {
+  "goal": "We decide: who made the greater number, Omar or Hamad?",
+  "steps": [
+   "Omar made 17. Hamad made 13.",
+   "Draw a number line from 10 to 20. Ring 17 and 13.",
+   "13 comes first. 17 is further along.",
+   "So Omar made the greater number. Circle Omar."
+  ],
+  "why": "On a number line, the number further along is greater.",
+  "say": [
+   "13 comes first.",
+   "17 is further along.",
+   "Omar made the greater number."
+  ],
+  "answer": "Omar made 17. Hamad made 13. Omar made the greater number."
+ },
+ "wedo-0": {
+  "goal": "We decide: who made the greater number, Aisha or Khalid?",
+  "steps": [
+   "Aisha made 15. Khalid made 20.",
+   "Draw a number line from 10 to 20. Ring 15 and 20.",
+   "15 comes first. 20 is further along.",
+   "So Khalid made the greater number. Circle Khalid."
+  ],
+  "why": "On a number line, the number further along is greater.",
+  "say": [
+   "15 comes first.",
+   "20 is further along.",
+   "Khalid made the greater number."
+  ],
+  "answer": "Aisha made 15. Khalid made 20. Khalid made the greater number."
+ },
+ "wedo-2": {
+  "goal": "We decide: is twenty equal to or greater than 20?",
+  "steps": [
+   "Twenty is 20.",
+   "Draw ten frames for 20 and 20. Each has 2 full frames.",
+   "The full frames match. Neither has ones left over.",
+   "So twenty is equal to 20. Circle equal to."
+  ],
+  "why": "Same full frames and same ones means equal.",
+  "say": [
+   "Twenty is 20.",
+   "2 full frames each.",
+   "Twenty is equal to 20."
+  ],
+  "answer": "Twenty is equal to 20. Circle equal to."
+ },
+ "youdo-0": {
+  "goal": "We decide: who made the greater number, Ali or Noor?",
+  "steps": [
+   "Ali made 11. Noor made 18.",
+   "Draw a number line from 10 to 20. Ring 11 and 18.",
+   "11 comes first. 18 is further along.",
+   "So Noor made the greater number. Circle Noor."
+  ],
+  "why": "On a number line, the number further along is greater.",
+  "say": [
+   "11 comes first.",
+   "18 is further along.",
+   "Noor made the greater number."
+  ],
+  "answer": "Ali made 11. Noor made 18. Noor made the greater number."
+ },
+ "youdo-1": {
+  "goal": "We decide: who made the greater number, Mona or Rami?",
+  "steps": [
+   "Mona made 14. Rami made 19.",
+   "Draw a number line from 10 to 20. Ring 14 and 19.",
+   "14 comes first. 19 is further along.",
+   "So Rami made the greater number. Circle Rami."
+  ],
+  "why": "On a number line, the number further along is greater.",
+  "say": [
+   "14 comes first.",
+   "19 is further along.",
+   "Rami made the greater number."
+  ],
+  "answer": "Mona made 14. Rami made 19. Rami made the greater number."
+ },
+ "youdo-2": {
+  "goal": "We decide: who made the greater number, Salma or Yousef?",
+  "steps": [
+   "Salma made 16. Yousef made 12.",
+   "Draw a number line from 10 to 20. Ring 16 and 12.",
+   "12 comes first. 16 is further along.",
+   "So Salma made the greater number. Circle Salma."
+  ],
+  "why": "On a number line, the number further along is greater.",
+  "say": [
+   "12 comes first.",
+   "16 is further along.",
+   "Salma made the greater number."
+  ],
+  "answer": "Salma made 16. Yousef made 12. Salma made the greater number."
+ },
+ "youdo-7": {
+  "goal": "We find: the greatest number, fifteen, 9, twenty or 10.",
+  "steps": [
+   "Fifteen is 15. Twenty is 20.",
+   "Draw a number line from 5 to 20. Ring 15, 9, 20 and 10.",
+   "9 is nearest the start. 20 is furthest along.",
+   "So twenty is the greatest. Circle twenty."
+  ],
+  "why": "The further along the line, the greater the number.",
+  "say": [
+   "Ring them on the line.",
+   "20 is furthest along.",
+   "20 is the greatest."
+  ],
+  "answer": "Twenty (20) is the greatest. Circle twenty."
  }
 }

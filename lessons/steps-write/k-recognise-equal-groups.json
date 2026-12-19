@@ -128,5 +128,20 @@
   ],
   "answer": "There are 5 equal groups of 4.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "pre-1": {
+  "goal": "We find: the plate with more.",
+  "steps": [
+   "Draw a dot for each counter: 5 for plate A, 3 for plate B. Line up the rows.",
+   "Match the dots 1 to 1. Plate A has 2 dots with no partner.",
+   "So plate A has more. Circle A."
+  ],
+  "why": "Match 1 to 1. The row with dots left over has more.",
+  "say": [
+   "Match 1 to 1.",
+   "Plate A has some left over.",
+   "Plate A has more."
+  ],
+  "answer": "Plate A has more. Circle A."
  }
 }

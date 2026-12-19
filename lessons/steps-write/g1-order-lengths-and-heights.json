@@ -326,20 +326,18 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "pre-2": {
-  "goal": "We decide: which number is greatest: 8, 5 or 7.",
+  "goal": "We find: the greatest number, 8, 5 or 7.",
   "steps": [
-   "Make a row of 8 dots, 5 dots and 7 dots.",
-   "Line the rows up at the left.",
-   "The 8 row is the longest.",
-   "8 is more than 5. 8 is more than 7.",
-   "So 8 is the greatest number. Circle 8."
+   "Draw a number line from 0 to 10. Ring 8, 5 and 7.",
+   "5 is nearest the start. 8 is furthest along.",
+   "So 8 is the greatest. Circle 8."
   ],
-  "why": "The longest row has the most dots, so 8 is greatest.",
+  "why": "The further along the line, the greater the number.",
   "say": [
-   "Line up the rows.",
-   "The 8 row is longest.",
+   "Ring them on the line.",
+   "8 is furthest along.",
    "8 is the greatest."
   ],
-  "answer": "8 is the greatest number. Circle 8."
+  "answer": "8 is the greatest. Circle 8."
  }
 }

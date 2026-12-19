@@ -375,19 +375,17 @@
   "answer": "There are 7 counters."
  },
  "warm-2": {
-  "goal": "We decide: which number is bigger, 14 or 19.",
+  "goal": "We find: the bigger number, 14 or 19.",
   "steps": [
-   "Line up 14 dots and 19 dots, one under the other.",
-   "Match each dot with a partner.",
-   "5 of the 19 dots have no partner.",
-   "19 is more than 14.",
-   "So 19 is the bigger number. Circle 19."
+   "Draw a number line from 10 to 20. Ring 14 and 19.",
+   "14 comes first. 19 is further along.",
+   "So 19 is bigger. Circle 19."
   ],
-  "why": "The row with dots left over has more, so 19 is bigger.",
+  "why": "On a number line, the number further along is greater.",
   "say": [
-   "Match each dot.",
-   "19 has dots left over.",
-   "19 is bigger than 14."
+   "14 comes first.",
+   "19 is further along.",
+   "19 is bigger."
   ],
   "answer": "19 is bigger than 14. Circle 19."
  }
