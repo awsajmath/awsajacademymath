@@ -240,20 +240,21 @@
   "answer": "Circle False, True, True."
  },
  "youdo-6": {
-  "goal": "We find: how much juice is left.",
+  "goal": "We find: 3 × 300 mL = ? mL, then how much juice is left.",
   "steps": [
-   "Ali pours 3 × 300 = 900 mL.",
-   "1 L = 1,000 mL, so 2 L = 2,000 mL.",
-   "Take it away: 2,000 − 900.",
-   "So 3 × 300 = 900 mL, and 1,100 mL is left."
+   "Change 2 L to mL: 1 L is 1,000 mL. 2 L is 2,000 mL.",
+   "Step 1: draw a bar in 3 equal parts. Write 300 mL in each part.",
+   "Step 1: 3 × 300 = 900 mL.",
+   "Step 2: draw a bar for 2,000 mL. Mark off the 900 mL. Count up from 900: 100 to 1,000, 1,000 to 2,000.",
+   "So 100 + 1,000 = 1,100. 3 × 300 = 900 mL. 1,100 mL is left."
   ],
-  "why": "2,000 − 900 = 1,100. Check: 1,100 + 900 = 2,000.",
+  "why": "We find how much Ali pours first. Then we take it away from 2 L, in mL.",
   "say": [
-   "Ali pours 900 mL.",
-   "2 L = 2,000 mL.",
+   "2 L is 2,000 mL.",
+   "3 glasses is 900 mL.",
    "1,100 mL is left."
   ],
-  "answer": "3 × 300 = 900 mL, and 1,100 mL is left."
+  "answer": "900 mL; 1,100 mL."
  },
  "youdo-4": {
   "goal": "We decide: the best estimate for a cup.",

@@ -168,19 +168,16 @@
   "answer": "The perimeter is 12 cm."
  },
  "warm-3": {
-  "goal": "We find: 82 cm − 40 cm.",
+  "goal": "We find: 82 cm − 40 cm = ? cm",
   "steps": [
-   "Draw a bar model. The whole is 82 cm. One part is 40 cm.",
-   "40 is 4 tens. Take away 4 tens.",
-   "8 tens − 4 tens is 4 tens.",
-   "The 2 ones stay.",
+   "Start at 82 cm.",
+   "Count back 4 tens: 72, 62, 52, then 1 more ten.",
    "So 82 cm − 40 cm = 42 cm."
   ],
-  "why": "40 has no ones, so only the tens change.",
+  "why": "40 is 4 tens, so we count back 4 tens from 82.",
   "say": [
-   "I take away tens.",
-   "The 2 ones stay.",
-   "82 − 40 = 42.",
+   "Start at 82.",
+   "Count back 4 tens.",
    "It is 42 cm."
   ],
   "answer": "82 cm − 40 cm = 42 cm."

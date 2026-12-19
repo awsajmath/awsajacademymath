@@ -178,5 +178,22 @@
    "47 − 25 = 22."
   ],
   "answer": "47 − 25 = 22."
+ },
+ "ido-0": {
+  "goal": "We find: 10 kg + 5 kg + 2 kg + 1 kg = ? kg",
+  "steps": [
+   "Draw a bar in 4 parts: 10 kg, 5 kg, 2 kg and 1 kg.",
+   "The whole bar is the total mass. Add the parts.",
+   "Start at 10. Add 5: 15.",
+   "Add 2: 16, 17.",
+   "So 17 + 1 = 18. The mass is 18 kg."
+  ],
+  "why": "The weights balance the object, so the total of the weights is its mass.",
+  "say": [
+   "Add the weights.",
+   "Start at 10.",
+   "The mass is 18 kg."
+  ],
+  "answer": "10 + 5 + 2 + 1 = 18 kg."
  }
 }

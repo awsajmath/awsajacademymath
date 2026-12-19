@@ -306,19 +306,20 @@
   "answer": "Circle False. 1 m 5 cm = 105 cm."
  },
  "youdo-7": {
-  "goal": "We find: how many cm of rope are left.",
+  "goal": "We find: 3 m − 120 cm = ? cm",
   "steps": [
-   "Use the same unit first.",
-   "1 m = 100 cm, so 3 m = 300 cm.",
-   "Subtract: 300 − 120.",
-   "So 180 cm are left."
+   "Change 3 m to cm: 1 m is 100 cm. 3 m is 300 cm.",
+   "Draw a bar for 300 cm. Mark off the 120 cm Ali cuts off.",
+   "Take away 100: 300 − 100 = 200.",
+   "Take away 20 more.",
+   "So 200 − 20 = 180. 180 cm are left."
   ],
-  "why": "300 − 120 = 180. Check: 180 + 120 = 300.",
+  "why": "We change 3 m to cm so both lengths are in the same unit. Then we take away.",
   "say": [
-   "Same unit first.",
-   "3 m = 300 cm.",
+   "3 m is 300 cm.",
+   "Take away 120.",
    "180 cm are left."
   ],
-  "answer": "180 cm are left."
+  "answer": "3 m = 300 cm. 300 − 120 = 180 cm."
  }
 }

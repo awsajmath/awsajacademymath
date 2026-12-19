@@ -120,20 +120,21 @@
   "answer": "6,000 g = 6 kg and 80 mm = 8 cm."
  },
  "ido-1": {
-  "goal": "We find: the mass of 3 bags in kg.",
+  "goal": "We find: 3 × 200 g = ? g = ? kg",
   "steps": [
-   "Multiply: 3 × 200 g = 600 g.",
-   "1,000 g = 1 kg. g to kg is small to big: divide by 1,000.",
-   "Write 600 in a place value chart. ÷ 1,000: digits move 3 places right.",
-   "So 3 × 200 g = 600 g = 600 ÷ 1,000 = 0.6 kg."
+   "Draw a bar in 3 equal parts. Write 200 g in each part.",
+   "Think in hundreds: 3 × 2 = 6.",
+   "Write it in kg: 1,000 g is 1 kg.",
+   "So 3 × 200 g = 600 g = 0.6 kg."
   ],
-  "why": "6 hundreds move 3 places right to 6 tenths. Check: 0.6 × 1,000 = 600.",
+  "why": "3 bags of 200 g is 3 × 200 g. 1,000 g make 1 kg, so 600 g is less than 1 kg.",
   "say": [
-   "3 bags make 600 g.",
-   "Divide by 1,000.",
+   "3 bags of 200 g.",
+   "6 hundreds.",
+   "1,000 g is 1 kg.",
    "It is 0.6 kg."
   ],
-  "answer": "3 × 200 g = 600 g = 0.6 kg."
+  "answer": "600 g = 0.6 kg."
  },
  "wedo-2": {
   "goal": "We decide: <, > or = for each pair.",

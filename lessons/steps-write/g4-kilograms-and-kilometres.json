@@ -250,19 +250,21 @@
   "answer": "Circle False, True, True."
  },
  "youdo-6": {
-  "goal": "We find: how many grams of flour are left.",
+  "goal": "We find: 2 kg = ? g, then how many grams are left.",
   "steps": [
-   "1 kg = 1,000 g, so 2 kg = 2,000 g.",
-   "Sara uses 750 g: 2,000 − 750.",
-   "So 2 kg = 2,000 g, and 1,250 g are left."
+   "How many g is 2 kg? 1 kg is 1,000 g.",
+   "2 kg is 2 groups of 1,000 g: 2,000 g.",
+   "Draw a bar for 2,000 g. Mark off the 750 g Sara uses.",
+   "Count up from 750: 250 to 1,000, 1,000 to 2,000.",
+   "So 250 + 1,000 = 1,250. 2 kg = 2,000 g. 1,250 g are left."
   ],
-  "why": "2,000 − 750 = 1,250. Check: 1,250 + 750 = 2,000.",
+  "why": "We change 2 kg to g so both masses are in the same unit. Then we take away.",
   "say": [
-   "2 kg = 2,000 g.",
-   "Take away 750 g.",
+   "2 kg is 2,000 g.",
+   "Count up from 750.",
    "1,250 g are left."
   ],
-  "answer": "2 kg = 2,000 g, and 1,250 g are left."
+  "answer": "2,000 g; 1,250 g."
  },
  "youdo-4": {
   "goal": "We decide: the best estimate for a bag of rice.",

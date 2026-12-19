@@ -287,22 +287,21 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-7": {
-  "goal": "We find: how much water is left in the jug.",
+  "goal": "We find: how much water is left.",
   "steps": [
-   "Draw a bar model. The whole is 1,000 mL.",
-   "The parts are 300 mL, 200 mL and what is left.",
-   "Take away 300 mL first: 1,000 − 300 = 700 mL.",
-   "Then take away 200 mL: 700 − 200 = 500 mL.",
-   "So 500 mL is left."
+   "Step 1: draw a bar for 1,000 mL. Mark off the 300 mL in the glass.",
+   "Step 1: think in hundreds: 10 − 3 = 7. 700 mL is left.",
+   "Step 2: draw a bar for 700 mL. Mark off the 200 mL in the cup.",
+   "Step 2: think in hundreds: 7 − 2.",
+   "So 700 − 200 = 500. 500 mL is left."
   ],
-  "why": "He pours water out 2 times, so we take away 2 times.",
+  "why": "Ali pours out water 2 times, so we take away 2 times.",
   "say": [
-   "Two steps.",
-   "1,000 − 300 = 700.",
-   "700 − 200 = 500.",
+   "Take away 300.",
+   "Then take away 200.",
    "500 mL is left."
   ],
-  "answer": "1,000 − 300 = 700; 700 − 200 = 500. 500 mL is left."
+  "answer": "1,000 − 300 = 700; 700 − 200 = 500 mL."
  },
  "warm-3": {
   "goal": "We find: 45 + 26 = ?",

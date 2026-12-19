@@ -425,16 +425,15 @@
  "warm-2": {
   "goal": "We find: 350 g + 400 g = ? g",
   "steps": [
-   "Draw a bar model. The parts are 350 g and 400 g.",
-   "Add the hundreds: 300 + 400 = 700.",
-   "Add the 50: 700 + 50 = 750.",
-   "So 350 g + 400 g = 750 g."
+   "Draw a bar in 2 parts: 350 g and 400 g.",
+   "Hundreds: 300 + 400 = 700.",
+   "So 700 + 50 = 750. 350 g + 400 g = 750 g."
   ],
-  "why": "Masses in the same unit add like numbers.",
+  "why": "The whole bar is the total. We add the hundreds, then the 50.",
   "say": [
-   "Same unit, add like numbers.",
-   "300 + 400 = 700.",
-   "700 + 50 = 750 g."
+   "Add the hundreds.",
+   "Then add the 50.",
+   "It is 750 g."
   ],
   "answer": "350 g + 400 g = 750 g."
  },

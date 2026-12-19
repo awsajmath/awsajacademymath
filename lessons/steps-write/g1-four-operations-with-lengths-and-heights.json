@@ -156,90 +156,81 @@
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
  },
  "exit-1": {
-  "goal": "We find: how much taller tower A is.",
+  "goal": "We find: 20 cm − 14 cm = ? cm",
   "steps": [
-   "Draw 2 bars from the same start: 20 cm and 14 cm.",
-   "The extra part of the longer bar is the difference.",
-   "Count up from 14 to 20: 6.",
-   "Check: 14 + 6 = 20.",
-   "So A is 6 cm taller."
+   "Draw a bar for 20 cm. Draw a bar for 14 cm under it, lined up at the left.",
+   "The extra part of the 20 cm bar is the difference.",
+   "14 + ? = 20. Count up from 14 to 20.",
+   "So 14 + 6 = 20. Tower A is 6 cm taller."
   ],
-  "why": "The gap between the bars is how much taller A is.",
+  "why": "How much taller is the extra part of the taller tower.",
   "say": [
-   "How much taller means subtract.",
-   "20 − 14 = 6.",
-   "A is 6 cm taller."
+   "Line up the bars.",
+   "Count up from 14.",
+   "Tower A is 6 cm taller."
   ],
-  "answer": "20 − 14 = 6 cm. A is 6 cm taller."
+  "answer": "20 − 14 = 6 cm."
  },
  "ido-0": {
-  "goal": "We find: how long the ribbon was.",
+  "goal": "We find: 50 cm + 30 cm = ? cm",
   "steps": [
-   "Draw a bar. The parts are 50 cm and 30 cm.",
-   "The whole is the total.",
-   "Think in tens: 5 tens and 3 tens.",
-   "5 + 3 = 8. 8 tens is 80.",
-   "So 50 cm + 30 cm = 80 cm."
+   "Draw a bar in 2 parts: 50 cm and 30 cm.",
+   "The whole bar is the ribbon. Add the parts.",
+   "Think in tens: 5 + 3 = 8.",
+   "So 50 cm + 30 cm = 80 cm. The ribbon was 80 cm."
   ],
-  "why": "The 2 pieces are the parts; the whole ribbon is both together.",
+  "why": "The 2 pieces are the parts. The whole ribbon is both together.",
   "say": [
-   "Join the parts.",
+   "The parts make the whole.",
    "5 tens and 3 tens.",
-   "That is 8 tens.",
    "The ribbon was 80 cm."
   ],
   "answer": "50 + 30 = 80 cm."
  },
  "ido-1": {
-  "goal": "We find: how much taller tower A is.",
+  "goal": "We find: 7 cm − 3 cm = ? cm",
   "steps": [
-   "Draw 2 bars from the same start: 7 cm and 3 cm.",
-   "The extra part of the longer bar is the difference.",
-   "Count up from 3 to 7: 4.",
-   "Check: 3 + 4 = 7.",
-   "So 7 cm − 3 cm = 4 cm."
+   "Draw a bar for 7 cm. Draw a bar for 3 cm under it, lined up at the left.",
+   "The extra part of the 7 cm bar is the difference.",
+   "3 + ? = 7. Count up from 3 to 7.",
+   "So 3 + 4 = 7. Tower A is 4 cm taller."
   ],
-  "why": "The gap above B is the difference.",
+  "why": "How much taller is the extra part of the taller tower.",
   "say": [
-   "Line up the towers.",
-   "Find the gap.",
-   "7 − 3 = 4.",
-   "A is 4 cm taller."
+   "Line up the bars.",
+   "Find the extra part.",
+   "Tower A is 4 cm taller."
   ],
   "answer": "7 − 3 = 4 cm."
  },
  "wedo-0": {
-  "goal": "We find: how much longer brick A is.",
+  "goal": "We find: 10 cm − 6 cm = ? cm",
   "steps": [
-   "Draw 2 bars from the same start: 10 cm and 6 cm.",
-   "The extra part of the longer bar is the difference.",
-   "Count up from 6 to 10: 4.",
-   "Check: 6 + 4 = 10.",
-   "So A is 4 cm longer."
+   "Draw a bar for 10 cm. Draw a bar for 6 cm under it, lined up at the left.",
+   "The extra part of the 10 cm bar is the difference.",
+   "6 + ? = 10. Count up from 6 to 10.",
+   "So 6 + 4 = 10. Brick A is 4 cm longer."
   ],
-  "why": "The gap between the bars is the difference.",
+  "why": "How much longer is the extra part of the longer brick.",
   "say": [
-   "How much longer means subtract.",
-   "I find the gap.",
-   "10 − 6 = 4.",
-   "A is 4 cm longer."
+   "Line up the bars.",
+   "Find the extra part.",
+   "Brick A is 4 cm longer."
   ],
   "answer": "10 − 6 = 4 cm."
  },
  "youdo-0": {
   "goal": "We find: 20 cm + 40 cm = ? cm",
   "steps": [
-   "Draw a bar. The parts are 20 cm and 40 cm.",
-   "The whole is the total.",
-   "Think in tens: 2 tens and 4 tens.",
-   "2 + 4 = 6. 6 tens is 60.",
+   "Draw a bar in 2 parts: 20 cm and 40 cm.",
+   "The whole bar is the total. Add the parts.",
+   "Think in tens: 2 + 4 = 6.",
    "So 20 cm + 40 cm = 60 cm."
   ],
   "why": "Altogether means we join the parts to make the whole.",
   "say": [
    "Altogether means add.",
    "2 tens and 4 tens.",
-   "That is 6 tens.",
    "It is 60 cm."
   ],
   "answer": "20 + 40 = 60 cm."
@@ -247,18 +238,16 @@
  "youdo-1": {
   "goal": "We find: 15 cm − 9 cm = ? cm",
   "steps": [
-   "Draw 2 bars from the same start: 15 cm and 9 cm.",
-   "The extra part of the longer bar is the difference.",
+   "Draw a bar for 15 cm. Draw a bar for 9 cm under it, lined up at the left.",
+   "The extra part of the 15 cm bar is the difference.",
    "Count up from 9 to 10: 1. Then 10 to 15: 5.",
-   "1 + 5 = 6.",
-   "So 15 cm − 9 cm = 6 cm."
+   "So 1 + 5 = 6. 15 cm − 9 cm = 6 cm."
   ],
-  "why": "The gap between the bars is the difference. Check: 9 + 6 = 15.",
+  "why": "The difference is the extra part of the longer pencil.",
   "say": [
-   "Difference means subtract.",
+   "Line up the bars.",
    "Count up from 9.",
-   "15 − 9 = 6.",
-   "It is 6 cm."
+   "The difference is 6 cm."
   ],
   "answer": "15 − 9 = 6 cm."
  },
@@ -295,5 +284,53 @@
    "Double 6 is 12."
   ],
   "answer": "Double 6 is 12."
+ },
+ "wedo-1": {
+  "goal": "We find: half of 12 cm = ? cm",
+  "steps": [
+   "Draw a bar for 12 cm. Split it into 2 equal parts.",
+   "Half is 1 of the 2 equal parts: 12 cm ÷ 2.",
+   "Find the double that makes 12: ? + ? = 12.",
+   "So 6 + 6 = 12. Majid's card is 6 cm tall."
+  ],
+  "why": "Half as tall means 2 equal parts. 1 part is half.",
+  "say": [
+   "Half means 2 equal parts.",
+   "Double 6 is 12.",
+   "Majid's card is 6 cm."
+  ],
+  "answer": "12 ÷ 2 = 6 cm."
+ },
+ "wedo-2": {
+  "goal": "We find: double 8 cm = ? cm",
+  "steps": [
+   "Draw a bar in 2 equal parts. Write 8 cm in each part.",
+   "Double 8 is 8 + 8.",
+   "Make 10: 8 + 2 = 10. 6 are left.",
+   "So 10 + 6 = 16. The plant is 16 cm tall now."
+  ],
+  "why": "Double means 2 equal parts. We add 8 and 8.",
+  "say": [
+   "Double means 2 equal parts.",
+   "8 and 2 make 10.",
+   "The plant is 16 cm."
+  ],
+  "answer": "8 + 8 = 16 cm."
+ },
+ "youdo-2": {
+  "goal": "We find: double 7 cm = ? cm",
+  "steps": [
+   "Draw a bar in 2 equal parts. Write 7 cm in each part.",
+   "Double 7 is 7 + 7.",
+   "Make 10: 7 + 3 = 10. 4 are left.",
+   "So 10 + 4 = 14. Double 7 cm = 14 cm."
+  ],
+  "why": "Double means 2 equal parts. We add 7 and 7.",
+  "say": [
+   "Double means 2 equal parts.",
+   "7 and 3 make 10.",
+   "Double 7 cm is 14 cm."
+  ],
+  "answer": "7 + 7 = 14 cm."
  }
 }

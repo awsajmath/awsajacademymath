@@ -205,15 +205,14 @@
  "warm-1": {
   "goal": "We find: 30 g + 50 g = ? g",
   "steps": [
-   "Draw a bar. The parts are 30 g and 50 g.",
-   "30 g is 3 tens. 50 g is 5 tens.",
-   "3 + 5 = 8. 8 tens is 80.",
+   "Start at 50 g, the bigger mass.",
+   "Count on 3 tens: 60, 70, then 1 more ten.",
    "So 30 g + 50 g = 80 g."
   ],
-  "why": "3 tens and 5 tens make 8 tens, just like 3 + 5 = 8.",
+  "why": "We start at the bigger number and count on in tens.",
   "say": [
-   "Add tens like ones.",
-   "3 + 5 = 8.",
+   "Start at 50.",
+   "Count on 3 tens.",
    "The total is 80 g."
   ],
   "answer": "30 g + 50 g = 80 g."

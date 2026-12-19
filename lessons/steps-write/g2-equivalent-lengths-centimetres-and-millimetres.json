@@ -273,20 +273,21 @@
   "answer": "Circle False. 4 cm 6 mm = 46 mm."
  },
  "youdo-7": {
-  "goal": "We find: how many mm longer the pencil is.",
+  "goal": "We find: 9 cm − 65 mm = ? mm",
   "steps": [
-   "Use the same unit first.",
-   "1 cm = 10 mm, so 9 cm = 90 mm.",
-   "Subtract: 90 − 65.",
-   "So the pencil is 25 mm longer."
+   "Change 9 cm to mm: 1 cm is 10 mm. 9 cm is 90 mm.",
+   "Draw a bar for 90 mm. Draw a bar for 65 mm under it, lined up at the left.",
+   "The extra part of the 90 mm bar is the difference.",
+   "Count up from 65: 5 to 70, 20 to 90.",
+   "So 5 + 20 = 25. The pencil is 25 mm longer."
   ],
-  "why": "90 − 65 = 25. Check: 65 + 25 = 90.",
+  "why": "We change cm to mm so both lengths are in the same unit. Then we find the extra part.",
   "say": [
-   "Same unit first.",
-   "9 cm = 90 mm.",
-   "25 mm longer."
+   "9 cm is 90 mm.",
+   "Count up from 65.",
+   "The pencil is 25 mm longer."
   ],
-  "answer": "The pencil is 25 mm longer."
+  "answer": "9 cm = 90 mm. 90 − 65 = 25 mm."
  },
  "warm-0": {
   "goal": "We find: 7 × 10 = ?",

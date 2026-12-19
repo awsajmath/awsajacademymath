@@ -263,5 +263,21 @@
   ],
   "answer": "15 mL",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-3": {
+  "goal": "We find: 3 spoons of 5 mL = ? mL",
+  "steps": [
+   "Draw a bar in 3 equal parts. Write 5 mL in each part.",
+   "The whole bar is the 3 spoons together.",
+   "Count in 5s, one for each part: 5, 10. 1 more part.",
+   "So the next number is 15. 3 spoons hold 15 mL."
+  ],
+  "why": "Each spoon holds the same, so we count in 5s, once for each spoon.",
+  "say": [
+   "3 spoons of 5 mL.",
+   "Count in 5s.",
+   "3 spoons hold 15 mL."
+  ],
+  "answer": "5, 10, 15. 15 mL."
  }
 }

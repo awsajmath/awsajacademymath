@@ -133,110 +133,102 @@
   "goal": "We find: how much juice is left.",
   "steps": [
    "Change 1 L to mL: 1 L is 1,000 mL.",
-   "Draw a bar model. The whole is 1,000 mL.",
-   "Put in 3 equal parts of 200 mL.",
-   "3 × 200 = 600.",
-   "Take that away: 1,000 − 600 = 400.",
-   "So 400 mL of juice is left."
+   "Step 1: draw a bar in 3 equal parts. Write 200 mL in each part.",
+   "Step 1: 3 × 200 = 600 mL.",
+   "Step 2: draw a bar for 1,000 mL. Mark off the 600 mL poured out.",
+   "So 1,000 − 600 = 400. 400 mL of juice is left."
   ],
-  "why": "The 3 equal cups are taken from the whole, so we find the cups, then the part left.",
+  "why": "We find how much Sara pours first. Then we take it away from 1 L, in mL.",
   "say": [
-   "3 equal cups of 200 mL.",
-   "3 × 200 = 600.",
-   "1,000 − 600 = 400.",
+   "1 L is 1,000 mL.",
+   "3 cups is 600 mL.",
    "400 mL is left."
   ],
-  "answer": "3 × 200 = 600 mL. 1,000 − 600 = 400 mL. 400 mL of juice is left.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "answer": "3 × 200 = 600; 1,000 − 600 = 400 mL.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the card."
  },
  "ido-0": {
-  "goal": "We find: how far Omar walks in total.",
+  "goal": "We find: 650 m + 650 m = ? m",
   "steps": [
-   "Draw a bar model. The parts are 650 m and 650 m.",
-   "Ones: 0 + 0 = 0.",
-   "Tens: 5 + 5 = 10. Exchange 10 tens for 1 hundred.",
-   "Hundreds: 6 + 6 + 1 = 13. 13 hundreds is 1,300.",
-   "So 650 m + 650 m = 1,300 m."
+   "Draw a bar in 2 parts: 650 m and 650 m.",
+   "The whole bar is the total distance.",
+   "Hundreds: 600 + 600 = 1,200.",
+   "Tens: 50 + 50 = 100.",
+   "So 1,200 + 100 = 1,300. Omar walks 1,300 m."
   ],
-  "why": "The bar shows 2 parts and an unknown whole, so we add.",
+  "why": "Omar walks there and back, so we add the 2 distances.",
   "say": [
-   "The whole is unknown.",
-   "So I add.",
-   "650 + 650 = 1,300.",
+   "Add the hundreds.",
+   "Then add the tens.",
    "Omar walks 1,300 m."
   ],
-  "answer": "650 m + 650 m = 1,300 m. The total distance is 1,300 m."
+  "answer": "650 + 650 = 1,300 m."
  },
  "wedo-0": {
-  "goal": "We find: the mass of flour left.",
+  "goal": "We find: 2 kg − 750 g = ? g",
   "steps": [
-   "Change 2 kg to g: 1 kg is 1,000 g.",
-   "2 kg = 2,000 g.",
-   "Draw a bar model. The whole is 2,000 g. One part is 750 g.",
-   "Take 750 g from one 1,000 g: 1,000 − 750 = 250.",
-   "Add the other 1,000 g: 250 + 1,000 = 1,250.",
-   "So 2 kg − 750 g = 1,250 g."
+   "Change 2 kg to g: 1 kg is 1,000 g. 2 kg is 2,000 g.",
+   "Draw a bar for 2,000 g. Mark off the 750 g Sara uses.",
+   "Count up from 750: 250 to 1,000.",
+   "Then 1,000 more to 2,000.",
+   "So 250 + 1,000 = 1,250. 1,250 g is left."
   ],
-  "why": "The whole and the part must be in the same unit, so we change kg to g first.",
+  "why": "We change 2 kg to g so both masses are in the same unit. Then we take away.",
   "say": [
-   "Make the units the same.",
    "2 kg is 2,000 g.",
-   "2,000 − 750 = 1,250.",
+   "Count up from 750.",
    "1,250 g is left."
   ],
-  "answer": "2 kg = 2,000 g. 2,000 g − 750 g = 1,250 g. 1,250 g is left."
+  "answer": "2,000 − 750 = 1,250 g."
  },
  "youdo-0": {
-  "goal": "We find: how far the bus goes in total.",
+  "goal": "We find: 25 km + 25 km = ? km",
   "steps": [
-   "Draw a bar model. The parts are 25 km and 25 km.",
-   "Ones: 5 + 5 = 10. Exchange 10 ones for 1 ten.",
-   "Tens: 2 + 2 + 1 = 5. That is 50.",
-   "So 25 km + 25 km = 50 km."
+   "Draw a bar in 2 parts: 25 km and 25 km.",
+   "The whole bar is the total distance.",
+   "Tens: 20 + 20 = 40.",
+   "Ones: 5 + 5 = 10.",
+   "So 40 + 10 = 50. The bus goes 50 km."
   ],
-  "why": "There and back are 2 parts, so we add them to find the whole.",
+  "why": "The bus goes there and back, so we add the 2 distances.",
   "say": [
-   "There and back: 2 parts.",
-   "25 + 25 = 50.",
+   "Add the tens.",
+   "5 and 5 make 10.",
    "The bus goes 50 km."
   ],
-  "answer": "25 km + 25 km = 50 km. The total distance is 50 km."
+  "answer": "25 + 25 = 50 km."
  },
  "youdo-1": {
-  "goal": "We find: the mass of 4 apples.",
+  "goal": "We find: 4 × 150 g = ? g",
   "steps": [
-   "Draw a bar with 4 equal parts. Each part is 150 g.",
-   "Find 4 × 150.",
-   "2 apples: 150 + 150 = 300.",
-   "4 apples: 300 + 300 = 600.",
-   "So 4 × 150 = 600, and 4 apples are 600 g."
+   "Draw a bar in 4 equal parts. Write 150 g in each part.",
+   "4 × 100 = 400.",
+   "4 × 50 = 200.",
+   "So 400 + 200 = 600. 4 apples are 600 g."
   ],
-  "why": "The 4 apples have equal mass, so we multiply 150 g by 4.",
+  "why": "The apples have the same mass, so 4 apples are 4 × 150 g.",
   "say": [
-   "4 equal parts of 150.",
-   "So I multiply.",
-   "4 × 150 = 600.",
+   "4 parts of 150 g.",
+   "4 hundreds and 4 fifties.",
    "4 apples are 600 g."
   ],
-  "answer": "4 × 150 = 600. 4 apples have a mass of 600 g."
+  "answer": "4 × 150 = 600 g."
  },
  "youdo-2": {
-  "goal": "We find: how much water is left.",
+  "goal": "We find: 1 L − 400 mL = ? mL",
   "steps": [
    "Change 1 L to mL: 1 L is 1,000 mL.",
-   "Draw a bar model. The whole is 1,000 mL. One part is 400 mL.",
-   "The other part is what is left.",
-   "10 hundreds − 4 hundreds is 6 hundreds.",
-   "So 1,000 mL − 400 mL = 600 mL."
+   "Draw a bar for 1,000 mL. Mark off the 400 mL Hana drinks.",
+   "Think in hundreds: 10 − 4 = 6.",
+   "So 1,000 mL − 400 mL = 600 mL. 600 mL is left."
   ],
-  "why": "The whole and the part must be in the same unit, so we change L to mL first.",
+  "why": "We change 1 L to mL so both amounts are in the same unit. Then we take away.",
   "say": [
-   "Make the units the same.",
    "1 L is 1,000 mL.",
-   "1,000 − 400 = 600.",
+   "10 hundreds take away 4.",
    "600 mL is left."
   ],
-  "answer": "1 L = 1,000 mL. 1,000 mL − 400 mL = 600 mL. 600 mL is left."
+  "answer": "1,000 − 400 = 600 mL."
  },
  "wedo-3": {
   "goal": "We find: the total minutes of practice in 4 days.",

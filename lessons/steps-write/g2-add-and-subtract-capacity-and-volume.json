@@ -96,85 +96,85 @@
   "answer": "65 − 21 = 44."
  },
  "exit-0": {
-  "goal": "We find: 2 L 600 mL + 1 L 300 mL = .",
+  "goal": "We find: 2 L 600 mL + 1 L 300 mL = ? L ? mL",
   "steps": [
-   "Write the amounts in a chart: L and mL.",
-   "Milliliters: 600 + 300 = 900 mL.",
-   "Liters: 2 + 1 = 3 L.",
-   "So the total is 3 L 900 mL."
+   "Draw a bar in 2 parts: 2 L 600 mL and 1 L 300 mL.",
+   "Add the L: 2 + 1 = 3 L.",
+   "Add the mL: 600 + 300 = 900 mL.",
+   "So 2 L 600 mL + 1 L 300 mL = 3 L 900 mL."
   ],
-  "why": "We add liters with liters and milliliters with milliliters.",
+  "why": "We add liters to liters and milliliters to milliliters.",
   "say": [
-   "mL with mL.",
-   "Liters with liters.",
+   "Add the liters.",
+   "Then add the milliliters.",
    "It is 3 L 900 mL."
   ],
   "answer": "3 L 900 mL.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the card."
  },
  "exit-1": {
   "goal": "We find: 1 L − 450 mL = ? mL",
   "steps": [
-   "Change 1 L to mL: 1 L = 1,000 mL.",
-   "Draw a bar. The whole is 1,000 mL. One part is 450 mL.",
-   "Take away: 1,000 − 450 = 550.",
-   "Check: 450 + 550 = 1,000.",
-   "So 550 mL is left."
+   "Change 1 L to mL: 1 L is 1,000 mL.",
+   "Draw a bar for 1,000 mL. Mark off the 450 mL taken away.",
+   "The other part is what is left. Count up from 450.",
+   "450 to 500 is 50. 500 to 1,000 is 500.",
+   "So 50 + 500 = 550. 1 L − 450 mL = 550 mL."
   ],
-  "why": "We make the units the same before we subtract.",
+  "why": "We change 1 L to mL so both amounts are in the same unit. Then we take away.",
   "say": [
    "1 L is 1,000 mL.",
-   "I take away 450.",
-   "550 mL is left."
+   "Count up from 450.",
+   "It is 550 mL."
   ],
   "answer": "1,000 − 450 = 550 mL.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the card."
  },
  "ido-0": {
   "goal": "We find: 300 mL + 600 mL = ? mL",
   "steps": [
-   "Draw a bar. The parts are 300 mL and 600 mL.",
-   "Think in hundreds: 3 hundreds and 6 hundreds.",
-   "3 + 6 = 9. 9 hundreds is 900.",
+   "Draw a bar in 2 parts: 300 mL and 600 mL.",
+   "The whole bar is the total. Add the parts.",
+   "Think in hundreds: 3 + 6 = 9.",
    "So 300 mL + 600 mL = 900 mL."
   ],
   "why": "Both amounts are in mL, so we can add them.",
   "say": [
    "Both are in mL.",
-   "3 + 6 = 9.",
+   "3 hundreds and 6 hundreds.",
    "The total is 900 mL."
   ],
   "answer": "300 mL + 600 mL = 900 mL."
  },
  "ido-1": {
-  "goal": "We find: 3 L 500 mL + 2 L 400 mL = .",
+  "goal": "We find: 3 L 500 mL + 2 L 400 mL = ? L ? mL",
   "steps": [
-   "Write the amounts in a chart: L and mL.",
-   "Milliliters: 500 + 400 = 900 mL.",
-   "Liters: 3 + 2 = 5 L.",
-   "So the total is 5 L 900 mL."
+   "Draw a bar in 2 parts: 3 L 500 mL and 2 L 400 mL.",
+   "Add the L: 3 + 2 = 5 L.",
+   "Add the mL: 500 + 400 = 900 mL.",
+   "So 3 L 500 mL + 2 L 400 mL = 5 L 900 mL."
   ],
-  "why": "We add liters with liters and milliliters with milliliters.",
+  "why": "We add liters to liters and milliliters to milliliters.",
   "say": [
-   "Liters with liters.",
-   "mL with mL.",
-   "The total is 5 L 900 mL."
+   "Add the liters.",
+   "Then add the milliliters.",
+   "It is 5 L 900 mL."
   ],
-  "answer": "3 L + 2 L = 5 L. 500 mL + 400 mL = 900 mL. Total: 5 L 900 mL."
+  "answer": "3 L + 2 L = 5 L; 500 mL + 400 mL = 900 mL. 5 L 900 mL."
  },
  "ido-2": {
-  "goal": "We find: how much water is left.",
+  "goal": "We find: 1 L − 310 mL = ? mL",
   "steps": [
-   "Change 1 L to mL: 1 L = 1,000 mL.",
-   "Draw a bar. The whole is 1,000 mL. One part is 310 mL.",
-   "Take away: 1,000 − 310 = 690.",
-   "Check: 310 + 690 = 1,000.",
-   "So 690 mL is left."
+   "Change 1 L to mL: 1 L is 1,000 mL.",
+   "Draw a bar for 1,000 mL. Mark off the 310 mL Ali drinks.",
+   "The other part is what is left. Count up from 310.",
+   "310 to 400 is 90. 400 to 1,000 is 600.",
+   "So 90 + 600 = 690. 690 mL is left."
   ],
-  "why": "We make the units the same before we subtract.",
+  "why": "We change 1 L to mL so both amounts are in the same unit. Then we take away.",
   "say": [
    "1 L is 1,000 mL.",
-   "I take away 310.",
+   "Count up from 310.",
    "690 mL is left."
   ],
   "answer": "1,000 − 310 = 690 mL."
@@ -197,33 +197,33 @@
   "answer": "450 mL + 250 mL = 700 mL."
  },
  "wedo-1": {
-  "goal": "We find: 2 L 300 mL + 4 L 200 mL = .",
+  "goal": "We find: 2 L 300 mL + 4 L 200 mL = ? L ? mL",
   "steps": [
-   "Write the amounts in a chart: L and mL.",
-   "Milliliters: 300 + 200 = 500 mL.",
-   "Liters: 2 + 4 = 6 L.",
-   "So the total is 6 L 500 mL."
+   "Draw a bar in 2 parts: 2 L 300 mL and 4 L 200 mL.",
+   "Add the L: 2 + 4 = 6 L.",
+   "Add the mL: 300 + 200 = 500 mL.",
+   "So 2 L 300 mL + 4 L 200 mL = 6 L 500 mL."
   ],
-  "why": "We add liters with liters and milliliters with milliliters.",
+  "why": "We add liters to liters and milliliters to milliliters.",
   "say": [
-   "Liters with liters.",
-   "mL with mL.",
-   "The total is 6 L 500 mL."
+   "Add the liters.",
+   "Then add the milliliters.",
+   "It is 6 L 500 mL."
   ],
-  "answer": "2 L + 4 L = 6 L. 300 mL + 200 mL = 500 mL. Total: 6 L 500 mL."
+  "answer": "2 L + 4 L = 6 L; 300 mL + 200 mL = 500 mL. 6 L 500 mL."
  },
  "wedo-3": {
   "goal": "We find: 1 L − 400 mL = ? mL",
   "steps": [
-   "Change 1 L to mL: 1 L = 1,000 mL.",
-   "Draw a bar. The whole is 1,000 mL. One part is 400 mL.",
-   "Think 10 − 4 = 6. So 1,000 − 400 = 600.",
-   "So 1 L − 400 mL = 600 mL."
+   "Change 1 L to mL: 1 L is 1,000 mL.",
+   "Draw a bar for 1,000 mL. Mark off the 400 mL taken away.",
+   "Think in hundreds: 10 − 4 = 6.",
+   "So 1,000 mL − 400 mL = 600 mL."
   ],
-  "why": "We make the units the same before we subtract.",
+  "why": "We change 1 L to mL so both amounts are in the same unit.",
   "say": [
    "1 L is 1,000 mL.",
-   "I take away 400.",
+   "10 hundreds take away 4.",
    "It is 600 mL."
   ],
   "answer": "1,000 mL − 400 mL = 600 mL."
@@ -231,15 +231,15 @@
  "youdo-0": {
   "goal": "We find: 200 mL + 500 mL = ? mL",
   "steps": [
-   "Draw a bar. The parts are 200 mL and 500 mL.",
-   "Think in hundreds: 2 hundreds and 5 hundreds.",
-   "2 + 5 = 7. 7 hundreds is 700.",
+   "Draw a bar in 2 parts: 200 mL and 500 mL.",
+   "The whole bar is the total. Add the parts.",
+   "Think in hundreds: 2 + 5 = 7.",
    "So 200 mL + 500 mL = 700 mL."
   ],
-  "why": "Both are in mL, so we just add.",
+  "why": "Both amounts are in mL, so we can add them.",
   "say": [
    "Both are in mL.",
-   "2 + 5 = 7.",
+   "2 hundreds and 5 hundreds.",
    "It is 700 mL."
   ],
   "answer": "200 mL + 500 mL = 700 mL."
@@ -262,69 +262,84 @@
   "answer": "450 mL − 150 mL = 300 mL."
  },
  "youdo-2": {
-  "goal": "We find: 1 L 200 mL + 3 L 500 mL = .",
+  "goal": "We find: 1 L 200 mL + 3 L 500 mL = ? L ? mL",
   "steps": [
-   "Write the amounts in a chart: L and mL.",
-   "Milliliters: 200 + 500 = 700 mL.",
-   "Liters: 1 + 3 = 4 L.",
-   "So the total is 4 L 700 mL."
+   "Draw a bar in 2 parts: 1 L 200 mL and 3 L 500 mL.",
+   "Add the L: 1 + 3 = 4 L.",
+   "Add the mL: 200 + 500 = 700 mL.",
+   "So 1 L 200 mL + 3 L 500 mL = 4 L 700 mL."
   ],
-  "why": "We add liters with liters and milliliters with milliliters.",
+  "why": "We add liters to liters and milliliters to milliliters.",
   "say": [
-   "Liters with liters.",
-   "mL with mL.",
+   "Add the liters.",
+   "Then add the milliliters.",
    "It is 4 L 700 mL."
   ],
-  "answer": "1 L + 3 L = 4 L. 200 mL + 500 mL = 700 mL. Total: 4 L 700 mL."
+  "answer": "1 L + 3 L = 4 L; 200 mL + 500 mL = 700 mL. 4 L 700 mL."
  },
  "youdo-3": {
-  "goal": "We find: 3 L 600 mL − 2 L 400 mL = .",
+  "goal": "We find: 3 L 600 mL − 2 L 400 mL = ? L ? mL",
   "steps": [
-   "Write the amounts in a chart: L and mL.",
-   "Milliliters: 600 − 400 = 200 mL.",
-   "Liters: 3 − 2 = 1 L.",
-   "So 1 L 200 mL is left."
+   "Draw a bar for 3 L 600 mL. Mark off the 2 L 400 mL taken away.",
+   "Subtract the L: 3 − 2 = 1 L.",
+   "Subtract the mL: 600 − 400 = 200 mL.",
+   "So 3 L 600 mL − 2 L 400 mL = 1 L 200 mL."
   ],
   "why": "We take liters from liters and milliliters from milliliters.",
   "say": [
-   "mL from mL.",
-   "Liters from liters.",
+   "Take away the liters.",
+   "Then take away the milliliters.",
    "It is 1 L 200 mL."
   ],
-  "answer": "3 L − 2 L = 1 L. 600 mL − 400 mL = 200 mL. It is 1 L 200 mL."
+  "answer": "3 L − 2 L = 1 L; 600 mL − 400 mL = 200 mL. 1 L 200 mL."
  },
  "youdo-5": {
-  "goal": "We find: how much water is left in the tank.",
+  "goal": "We find: 5 L 800 mL − 2 L 300 mL = ? L ? mL",
   "steps": [
-   "Uses means take away.",
-   "Write the amounts in a chart: L and mL.",
-   "Milliliters: 800 − 300 = 500 mL.",
-   "Liters: 5 − 2 = 3 L.",
+   "Draw a bar for 5 L 800 mL. Mark off the 2 L 300 mL Huda uses.",
+   "Subtract the L: 5 − 2 = 3 L.",
+   "Subtract the mL: 800 − 300 = 500 mL.",
    "So 3 L 500 mL of water is left."
   ],
-  "why": "We take liters from liters and milliliters from milliliters.",
+  "why": "Huda uses some water, so we take away: liters from liters, milliliters from milliliters.",
   "say": [
-   "Uses means subtract.",
-   "mL from mL.",
-   "Liters from liters.",
+   "Uses means take away.",
+   "Take away the liters.",
+   "Then the milliliters.",
    "3 L 500 mL is left."
   ],
-  "answer": "5 L − 2 L = 3 L. 800 mL − 300 mL = 500 mL. 3 L 500 mL is left."
+  "answer": "3 L 500 mL."
  },
  "youdo-6": {
-  "goal": "We find: how much more is in jug M.",
+  "goal": "We find: 700 mL − 300 mL = ? mL",
   "steps": [
-   "Draw 2 bars from the same start: 700 mL and 300 mL.",
-   "The extra part of the longer bar is the difference.",
-   "Think in hundreds: 7 − 3 = 4. That is 400.",
-   "So jug M has 400 mL more."
+   "Draw a bar for 700 mL. Draw a bar for 300 mL under it, lined up at the left.",
+   "The extra part of the 700 mL bar is the difference.",
+   "Think in hundreds: 7 − 3 = 4.",
+   "So 700 mL − 300 mL = 400 mL. Jug M has 400 mL more."
   ],
-  "why": "The gap between the bars is how much more.",
+  "why": "How much more is the extra part. We take the smaller from the bigger.",
   "say": [
-   "How much more: subtract.",
-   "7 − 3 = 4.",
+   "Line up the bars.",
+   "7 hundreds take away 3.",
    "Jug M has 400 mL more."
   ],
-  "answer": "700 mL − 300 mL = 400 mL more."
+  "answer": "700 − 300 = 400 mL more."
+ },
+ "youdo-4": {
+  "goal": "We find: 1 L − 250 mL = ? mL",
+  "steps": [
+   "Change 1 L to mL: 1 L is 1,000 mL.",
+   "Draw a bar for 1,000 mL. Mark off the 250 mL taken away.",
+   "Count up from 250: 50 to 300, 700 to 1,000.",
+   "So 50 + 700 = 750. 1 L − 250 mL = 750 mL. Circle a) 750 mL."
+  ],
+  "why": "We change 1 L to mL so both amounts are in the same unit.",
+  "say": [
+   "1 L is 1,000 mL.",
+   "Count up from 250.",
+   "Circle 750 mL."
+  ],
+  "answer": "a) 750 mL."
  }
 }

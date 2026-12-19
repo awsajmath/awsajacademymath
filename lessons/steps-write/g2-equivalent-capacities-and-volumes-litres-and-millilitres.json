@@ -123,15 +123,16 @@
   "answer": "1/2 L = 500 mL."
  },
  "ido-0": {
-  "goal": "We find: 5 × 200 mL = ? mL.",
+  "goal": "We find: 5 × 200 mL = ? mL",
   "steps": [
-   "5 × 200 mL is 5 bottles of 200 mL.",
-   "Count in 200s, 1 for each bottle.",
+   "Draw a bar in 5 equal parts. Write 200 mL in each part.",
+   "The whole bar is 5 bottles of 200 mL.",
+   "Count in 200s, one for each part: 200, 400, 600, 800. 1 more part.",
    "So 5 × 200 mL = 1,000 mL."
   ],
-  "why": "5 jumps of 200 land on 1,000. That is 1 L.",
+  "why": "5 × 200 mL is 5 equal parts of 200 mL.",
   "say": [
-   "5 bottles of 200 mL.",
+   "5 parts of 200 mL.",
    "Count in 200s.",
    "It is 1,000 mL."
   ],
@@ -204,35 +205,37 @@
  "youdo-6": {
   "goal": "We find: how much water is left.",
   "steps": [
-   "1 L = 1,000 mL.",
-   "Sara pours out 200 + 300 = 500 mL.",
-   "Take it away: 1,000 − 500.",
-   "So 500 mL of water is left."
+   "Change 1 L to mL: 1 L is 1,000 mL.",
+   "Step 1: draw a bar for 1,000 mL. Mark off the 200 mL Sara pours out.",
+   "Step 1: 1,000 − 200 = 800 mL.",
+   "Step 2: mark off the 300 mL Sara pours out next. Take it from 800 mL.",
+   "So 800 − 300 = 500. 500 mL of water is left."
   ],
-  "why": "1,000 − 500 = 500 mL. Check: 500 + 500 = 1,000.",
+  "why": "Sara pours out water 2 times, so we take away 2 times.",
   "say": [
    "1 L is 1,000 mL.",
-   "Take away 500 mL.",
+   "Take away 200.",
+   "Then take away 300.",
    "500 mL is left."
   ],
-  "answer": "500 mL of water is left."
+  "answer": "1,000 − 200 = 800; 800 − 300 = 500 mL."
  },
  "exit-0": {
-  "goal": "We find: how many more mL make 1 L.",
+  "goal": "We find: 1 L − 350 mL = ? mL",
   "steps": [
-   "1 L = 1,000 mL.",
-   "Count on from 350. Jump 50 to 400.",
-   "Jump 600 from 400 to 1,000.",
-   "So 650 mL more make 1 L."
+   "Draw a bar for 1 L. 1 L is 1,000 mL.",
+   "One part is 350 mL. The other part is how many more.",
+   "Count up from 350: 50 to 400, 600 to 1,000.",
+   "So 50 + 600 = 650. 650 mL more make 1 L."
   ],
-  "why": "50 + 600 = 650, and 350 + 650 = 1,000.",
+  "why": "1 L is 1,000 mL. The part we need is 1,000 mL take away 350 mL.",
   "say": [
-   "The bottle has 350 mL.",
-   "Count on to 1,000.",
-   "650 mL more."
+   "1 L is 1,000 mL.",
+   "Count up from 350.",
+   "650 mL more make 1 L."
   ],
-  "answer": "650 mL more make 1 L.",
-  "note": "The Exit key is empty; the answer is worked out from the guide."
+  "answer": "1,000 − 350 = 650 mL.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the card."
  },
  "exit-1": {
   "goal": "We decide: which make 1 L?",
@@ -253,16 +256,17 @@
   "note": "The Exit key is empty; the answer is worked out from the guide."
  },
  "youdo-2": {
-  "goal": "We find: 2 × 500 mL = ? mL.",
+  "goal": "We find: 2 × 500 mL = ? mL",
   "steps": [
-   "2 × 500 mL is 2 groups of 500 mL.",
-   "Add them: 500 + 500.",
+   "Draw a bar in 2 equal parts. Write 500 mL in each part.",
+   "The whole bar is 500 mL + 500 mL.",
+   "Think in hundreds: 5 + 5 = 10.",
    "So 2 × 500 mL = 1,000 mL."
   ],
-  "why": "500 + 500 = 1,000 mL. That is 1 L.",
+  "why": "2 × 500 mL is 2 equal parts of 500 mL.",
   "say": [
-   "2 groups of 500.",
-   "500 + 500.",
+   "2 parts of 500 mL.",
+   "5 hundreds and 5 hundreds.",
    "It is 1,000 mL."
   ],
   "answer": "2 × 500 mL = 1,000 mL."

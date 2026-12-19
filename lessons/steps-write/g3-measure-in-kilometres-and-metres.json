@@ -198,20 +198,21 @@
   "answer": "3 km < 3,100 m and 4 km 300 m = 4,300 m."
  },
  "youdo-6": {
-  "goal": "We find: how far Noor runs in total.",
+  "goal": "We find: 1 km 500 m + 2 km 800 m = ? m = ? km ? m",
   "steps": [
-   "1 km 500 m = 1,500 m. 2 km 800 m = 2,800 m.",
-   "Add: 1,500 + 2,800.",
-   "Split 4,300 m: 4,000 m is 4 km. 300 m are left.",
-   "So 1,500 m + 2,800 m = 4,300 m = 4 km 300 m."
+   "Change 1 km 500 m and 2 km 800 m to m. 1 km is 1,000 m.",
+   "1 km 500 m is 1,500 m. 2 km 800 m is 2,800 m.",
+   "Draw a bar in 2 parts: 1,500 m and 2,800 m. Add 1,000 + 2,000 = 3,000.",
+   "Add 500 + 800 = 1,300. Write it in km and m: 1,000 m is 1 km.",
+   "So 3,000 + 1,300 = 4,300. 1,500 m + 2,800 m = 4,300 m = 4 km 300 m."
   ],
-  "why": "1,500 + 2,800 = 4,300, and 4,300 m is 4 km and 300 m.",
+  "why": "We change both runs to m, add them, then 1,000 m make 1 km.",
   "say": [
-   "Change to meters.",
-   "Add the meters.",
-   "4 km 300 m."
+   "Change both to m.",
+   "Add the thousands, then hundreds.",
+   "It is 4 km 300 m."
   ],
-  "answer": "Noor runs 4,300 m in total. That is 4 km 300 m."
+  "answer": "1,500 + 2,800 = 4,300 m = 4 km 300 m."
  },
  "exit-1": {
   "goal": "We decide: which is greater.",
@@ -276,20 +277,20 @@
   "answer": "The order is 900 m, 1 km 200 m, 2 km."
  },
  "youdo-7": {
-  "goal": "We find: how many more meters make 1 km.",
+  "goal": "We find: 650 m + ? = 1 km",
   "steps": [
-   "1 km = 1,000 m.",
-   "Count on from 650: jump 50 to 700.",
-   "Jump 300 from 700 to 1,000.",
-   "So 350 m more make 1 km. I know because 1 km = 1,000 m."
+   "Draw a bar for 1 km. How many m is 1 km?",
+   "One part is 650 m. The other part is how many more.",
+   "Count up from 650: 50 to 700, then 300 more to 1 km.",
+   "So 50 + 300 = 350. 350 m more make 1 km. I know because 1 km = 1,000 m."
   ],
-  "why": "50 + 300 = 350, and 650 + 350 = 1,000.",
+  "why": "1 km is 1,000 m. The part we need is 1,000 m take away 650 m.",
   "say": [
-   "1 km = 1,000 m.",
-   "Count on from 650.",
-   "350 m more."
+   "1 km is 1,000 m.",
+   "Count up from 650.",
+   "350 m more make 1 km."
   ],
-  "answer": "350 m more make 1 km, because 1 km = 1,000 m."
+  "answer": "350 m. 1 km = 1,000 m, and 1,000 − 650 = 350."
  },
  "warm-0": {
   "goal": "We find: 6 × 9 = ?",

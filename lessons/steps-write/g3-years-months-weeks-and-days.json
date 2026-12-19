@@ -339,18 +339,17 @@
   "answer": "7 × 4 = 28."
  },
  "warm-1": {
-  "goal": "We find: 450 g + 300 g.",
+  "goal": "We find: 450 g + 300 g = ? g",
   "steps": [
-   "Draw a bar model. The parts are 450 g and 300 g.",
-   "Add the hundreds: 400 + 300 = 700.",
-   "Add the 50: 700 + 50 = 750.",
+   "Start at 450 g.",
+   "Count on 3 hundreds: 550, 650, then 1 more hundred.",
    "So 450 g + 300 g = 750 g."
   ],
-  "why": "We add masses like numbers, and the unit g stays the same.",
+  "why": "300 is 3 hundreds, so we count on 3 hundreds from 450.",
   "say": [
-   "300 is 3 hundreds.",
-   "4 hundreds + 3 hundreds.",
-   "The total is 750 g."
+   "Start at 450.",
+   "Count on 3 hundreds.",
+   "It is 750 g."
   ],
   "answer": "450 g + 300 g = 750 g."
  },

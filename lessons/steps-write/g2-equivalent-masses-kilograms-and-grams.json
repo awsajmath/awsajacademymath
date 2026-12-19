@@ -169,16 +169,17 @@
   "answer": "Circle 1 kg. It is heavier."
  },
  "ido-1": {
-  "goal": "We find: 10 × 100 g = ? g.",
+  "goal": "We find: 10 × 100 g = ? g",
   "steps": [
-   "10 × 100 g is 10 weights of 100 g.",
-   "Count in 100s, 1 for each weight.",
+   "Draw a bar in 10 equal parts. Write 100 g in each part.",
+   "The whole bar is 10 bags of 100 g.",
+   "Think in hundreds: 10 hundreds.",
    "So 10 × 100 g = 1,000 g."
   ],
-  "why": "10 jumps of 100 land on 1,000. That is 1 kg.",
+  "why": "10 × 100 g is 10 equal parts of 100 g. 10 hundreds is 1 thousand.",
   "say": [
-   "10 weights of 100 g.",
-   "Count in 100s.",
+   "10 parts of 100 g.",
+   "10 hundreds.",
    "It is 1,000 g."
   ],
   "answer": "10 × 100 g = 1,000 g."
@@ -298,18 +299,20 @@
  "youdo-7": {
   "goal": "We find: how many more grams make 1 kg.",
   "steps": [
-   "Noor has 300 + 450 = 750 g.",
-   "1 kg = 1,000 g. Jump 50 to 800.",
-   "Jump 200 from 800 to 1,000.",
-   "So 250 g more make 1 kg."
+   "Step 1: draw a bar in 2 parts: 300 g and 450 g.",
+   "Step 1: 300 + 400 = 700. 700 + 50 = 750 g.",
+   "Step 2: draw a bar for 1 kg. 1 kg is 1,000 g. One part is 750 g.",
+   "Step 2: count up from 750: 50 to 800, 200 to 1,000.",
+   "So 50 + 200 = 250. 250 g more make 1 kg."
   ],
-  "why": "750 + 250 = 1,000 g. Check: 1,000 − 750 = 250.",
+  "why": "First we find how much Noor has. 1 kg is 1,000 g. the rest is 1,000 g take away that.",
   "say": [
-   "Add: 750 g.",
-   "Count on to 1,000.",
-   "250 g more."
+   "First add: 750 g.",
+   "1 kg is 1,000 g.",
+   "Count up from 750.",
+   "250 g more make 1 kg."
   ],
-  "answer": "250 g more make 1 kg."
+  "answer": "300 + 450 = 750; 1,000 − 750 = 250 g."
  },
  "warm-0": {
   "goal": "We find: 2 × 8 = ?",

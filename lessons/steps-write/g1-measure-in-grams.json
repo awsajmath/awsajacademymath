@@ -234,5 +234,21 @@
    "36 + 22 = 58."
   ],
   "answer": "36 + 22 = 58."
+ },
+ "ido-0": {
+  "goal": "We find: 10 g + 2 g + 1 g = ? g",
+  "steps": [
+   "Draw a bar in 3 parts: 10 g, 2 g and 1 g.",
+   "The whole bar is the total mass. Add the parts.",
+   "Start at 10. Add 2: 11, 12.",
+   "So 12 + 1 = 13. The mass is 13 g."
+  ],
+  "why": "The weights balance the object, so the total of the weights is its mass.",
+  "say": [
+   "Add the weights.",
+   "Start at 10.",
+   "The mass is 13 g."
+  ],
+  "answer": "10 + 2 + 1 = 13 g."
  }
 }
