@@ -9719,17 +9719,24 @@
      more-than (Saad has 4 more than Bilal), start-unknown ("Some fish are in a tank. 6 more go in. Now there are 13.
      How many at first?"), change-unknown ("15 birds. Some fly away. Now there are 7. How many fly away?") and two steps:
      join-take, take-join, take-2, part-2, more-than-total.
-     Left out: claims, choices, explain, fill in or draw the bar, money, measures, time, ×, ÷, fractions, "needs", "Ali
-     has 5 more than Saad. How many does Saad have?", two questions, anything not read word by word.
+     Also: Hamad has 2 more than Khawla, how many does Khawla have (less-than); two questions ("How many does Khalid have?
+     How many altogether?"); "Write the numbers in the bar model." / "Fill in the bar." cards (the bar filled in at the
+     end); cards where the child picks + or − (the sign is never said: "Is the whole missing, or a part?").
+     Left out: claims, explain, draw the bar, money, measures, time, ×, ÷, fractions, "needs", two different questions,
+     anything not read word by word.
      Make it: counters for the story (cube towers for each part up to 20, ten rods and cubes to 99, base 10 blocks to 999,
-     place value counters past that); only the given amounts are drawn.
-     See it: a bar model with the whole, the parts and a ? box for the unknown (2 bars for compare), the sum or difference
-     of the given numbers, one So line. The ? value is never written. */
+     place value counters past that, by the biggest amount made); only the given amounts are drawn; exchange is said only
+     where it happens.
+     See it: Read it two times, Circle the numbers, then the bar named as on the card (Put together bar, Take away bar,
+     Compare bar) with the whole (black), the parts and a ? box for the unknown, the sum or difference of the given numbers
+     (2 steps for 2 changes, in the card's order), the way to work it out (count on from the bigger number to 20, ones
+     then tens in G1, columns past that), one So line that names what to write. The ? value is never written. */
   const BM_COL = [RED, BLUE, '#2E7D32'], BM_FILL = { [RED]: '#FDECEC', [BLUE]: '#E8F0FB', '#2E7D32': '#E3F2E1' };
   const BM_NOT = new Set(['There', 'Then', 'Some', 'The', 'A', 'An', 'It', 'They', 'He', 'She', 'Now', 'Find', 'How', 'Write', 'Step', 'Each', 'All', 'Who', 'What', 'This', 'That', 'On', 'In', 'At', 'Mom', 'Dad']);
   const BM_STOP = new Set(['are', 'is', 'were', 'was', 'in', 'on', 'at', 'get', 'go', 'fly', 'pop', 'pops', 'leave', 'break', 'fall', 'sit', 'come', 'came', 'more', 'fewer', 'than', 'and', 'to', 'for', 'of', 'away', 'run', 'swim', 'walk', 'melt', 'arrive', 'join']);
   // the noun after a number: up to 3 lowercase words, cut at a verb or a small word
-  const bmNoun = s => { const out = []; for (const x of String(s || '').trim().split(' ')) { if (!/^[a-z]+$/.test(x) || BM_STOP.has(x) || out.length === 3) break; out.push(x); } return out.join(' '); };
+  const bmNoun = s => { const out = [], xs = String(s || '').trim().split(' '); for (const [i, x] of xs.entries()) { if (x === 'away' && !i && xs.length > 1 && /^[a-z]+$/.test(xs[1]) && !BM_STOP.has(xs[1])) { out.push(x); continue; }   // "away fans"
+    if (!/^[a-z]+$/.test(x) || BM_STOP.has(x) || out.length === 3) break; out.push(x); } return out.join(' '); };
   // how to make n in the Make it step
   const bmMk = (n, top) => (top = Math.max(n, top || 0)) <= 20 ? `Count out ${n} ${n === 1 ? 'counter' : 'counters'}` : top <= 99 ? `Make ${n} with ten rods and cubes` : top <= 999 ? `Make ${n} with base 10 blocks` : `Make ${fmt(n)} with place value counters`;
   const bmFor = nn => nn ? ` for the ${nn}` : '';
@@ -9774,27 +9781,36 @@
   }
   // display widths: no part thinner than 14% of the biggest row, so every label fits
   const bmW = (vs, M) => vs.map(v => Math.max(v, M * .14));
+  const BM_PL = ['ones', 'tens', 'hundreds', 'thousands', 'ten thousands', 'hundred thousands'], BM_ONE = ['one', 'ten', 'hundred', 'thousand', 'ten thousand', 'hundred thousand'];
+  // the places that need an exchange in a − b, column by column (0: 1 ten for 10 ones, 1: 1 hundred for 10 tens ...)
+  function bmSubEx(a, b) { const out = []; let br = 0; for (let i = 0; a > 0 || b > 0; i++) { const d = a % 10 - br, e = b % 10; br = d < e ? 1 : 0; if (br) out.push(i); a = Math.floor(a / 10); b = Math.floor(b / 10); } return out; }
+  // any exchange when the numbers are added in columns
+  function bmAddEx(xs) { xs = xs.slice(); let cy = 0; while (xs.some(v => v > 0)) { const d = xs.reduce((p, v) => p + v % 10, cy); if (d >= 10) return true; cy = 0; xs = xs.map(v => Math.floor(v / 10)); } return false; }
   T.push({ id: 'bar-model-word-problem', match(t, ctx) {
     ctx = ctx || {};
     const G = String(ctx.grade || (window.LESSON || {}).grade || '').toUpperCase(), quick = ctx.mode === 'quick';
     if (!/^(K|G[1-5])$/.test(G)) return null;
     let w = (ctx.el ? cmdWords(ctx.el) : t) || t;
     w = w.replace(/^[^\w★]*/, '').replace(/^[★\s]+/, '').replace(/\s+([.,?!:])/g, '$1').replace(/\s+/g, ' ').trim();
+    // "Write the numbers in the bar model." / "Fill in the bar." cards: the same steps, the bar filled in at the end
+    let fill = false, sign = false;
+    w = w.replace(/^Write the numbers in the bar model\.\s*/, () => { fill = true; return ''; }).replace(/\s*Fill in the bar(?: model)?\.(?: Use ?\? for the unknown\.)?/, () => { fill = true; return ''; }).replace(/\s*Use the bars\./, '').replace(/(^|[.?] )[12]\. (?=Find )/g, '$1');
     if (/True|False|\bIs |\bYes\b|\bNo\b/.test(w)) return null;
-    if (/\bsays?\b|Explain|Circle|Which|choose|Check|wrong|right\b|correct|Fill|\bbars?\b|bar model|Show|know|sentence|×|÷|\*|\btimes\b|\beach\b|\bhalf|halves|third|fourth|quarter|share|equal|\bgroups?\b|\brows?\b|\bpacks?\b|\bbox(es)?\b|\bbags?\b|\bof \d|needs?\b|\bneed\b|exchange|round|nearest|estimate|about|≈|%|\/|\bQR\b|\bdh\b|riyal|dirham|price|costs?\b|\d\.\d|\(|\bor\b|both|same|teams?\b|pairs?\b|left over|Mr\.|Mrs\.|Dr\./i.test(w)) return null;
+    if (/\bsays?\b|Explain|Circle|Which|choose|Check|wrong|right\b|correct|Fill|\bbars?\b|bar model|sentence|×|÷|\*|\btimes\b|\beach\b|\bhalf|halves|third|fourth|quarter|share|equal|\bgroups?\b|\brows?\b|\bpacks?\b|\bbox(es)?\b|\bbags?\b|\bof \d|needs?\b|\bneed\b|exchange|round|nearest|estimate|about|≈|%|\/|\bQR\b|\bdh\b|riyal|dirham|price|costs?\b|\d\.\d|\(|\bor\b|both|same|teams?\b|pairs?\b|left over|Mr\.|Mrs\.|Dr\./i.test(w)) return null;
+    if (/\bShow\b|\b[Kk]now\b/.test(w)) return null;
     if (/\d\s*(?:cm|mm|km|m|g|kg|mL|ml|L|l|lb|oz|ft|in)\b(?! the\b| a\b| her\b| his\b| its\b| one\b)|\b(?:liters?|litres?|hours?|minutes?|seconds?|days?|weeks?|months?|years?|meters?|metres?|inch(?:es)?|feet|foot|pounds?|grams?|kilograms?|miles?|degrees?|tall|long|longer|shorter|taller|heavier|lighter|mass|weighs?)\b/i.test(w)) return null;
     // the card asks which operation (+ and − to circle in its picture): a choice, left out
-    if (ctx.el && ctx.el.querySelectorAll && [...ctx.el.querySelectorAll('svg')].some(S => { const ts = [...S.querySelectorAll('text')].map(x => x.textContent.trim()); return ts.includes('+') && (ts.includes('−') || ts.includes('-')); })) return null;
+    if (ctx.el && ctx.el.querySelectorAll && [...ctx.el.querySelectorAll('svg')].some(S => { const ts = [...S.querySelectorAll('text')].map(x => x.textContent.trim()); return ts.includes('+') && (ts.includes('−') || ts.includes('-')); })) sign = true;
     // the question and the scaffold after it
-    const qm = /^(.*?[.!])\s*((?:Find |Write )?(?:[Hh]ow many|the difference|the total|the subtraction)[^.?]*[.?])(.*)$/.exec(w);
+    const qm = /^(.*?[.!])\s*((?:Find |Write )?(?:[Hh]ow many|the difference|the total|the subtraction|the [a-z]+ altogether)[^.?]*[.?])(.*)$/.exec(w);
     if (!qm) return null;
-    const story = qm[1], Qraw = qm[2], tail = qm[3].replace(/Step [12]:/g, ' ');
+    const story = qm[1], Qraw = qm[2];
+    let two = false, tail = qm[3].replace(/Step [12]:/g, ' ').replace(/^\s*(?:Find )?[Hh]ow many (?:[a-z]+ )?(?:do they have )?(?:altogether|in all|in total)[.?]/, () => { two = true; return ' '; });
     const NUM = /\d{1,3}(?:,\d{3})+|\d+/g, vals = (story.match(NUM) || []).map(x => +x.replace(/,/g, ''));
-    const mk = n => bmMk(n, Math.max(...vals));
     if (vals.length < 2 || vals.length > 4 || vals.some(v => v < 1)) return null;
     if ((Qraw.match(NUM) || []).length) return null;
     if (/[Hh]ow many|\?\s*[A-Za-z]/.test(tail) || (tail.match(/[A-Za-z]+/g) || []).length > 6) return null;
-    if (/\d[\s_]+\d/.test(tail)) return null;   // "23 14 =": the child picks the sign
+    if (/\d[\s_]+\d/.test(tail)) sign = true;   // "23 14 =": the child picks the sign
     if (!/^[\s\d,+−\-=?:_.A-Za-z]*$/.test(tail) || !(tail.match(NUM) || []).every(x => vals.includes(+x.replace(/,/g, '')))) return null;
     // ---- the story, one sentence at a time
     const NM = String.raw`[A-Z][a-z]+`, NN = String.raw`((?:[a-z]+ ){0,2}[a-z]+)`, PL = String.raw`(?: (?:in|on|at|into) (?:a|an|the) [a-z]+(?: [a-z]+)?)?`, WHEN = String.raw`(?: (?:in the (?:morning|afternoon|evening)|on [A-Z][a-z]+|in [A-Z][a-z]+))?`;
@@ -9802,9 +9818,9 @@
     const ev = [];
     const sents = story.match(/[^.!]+[.!]/g) || [];
     for (let sn of sents) {
-      sn = sn.trim().replace(/[.!]$/, '').replace(/^(?:Then|First) /, '').replace(/^There were/, 'There are').replace(/, then /, ' then ');
+      sn = sn.trim().replace(/[.!]$/, '').replace(/^(?:Then|First) /, '').replace(/^There were/, 'There are').replace(/, then /, ' then ').replace(/^(?:At|In) (?:a|an|the) [a-z]+,? there (are|were|is) /, 'There $1 ');
       const ns = (sn.match(NUM) || []).map(x => +x.replace(/,/g, '')); const S = sn.replace(NUM, '#'); let r;
-      if ((r = new RegExp(`^(${NM}) (?:has|had|scores|scored|reads|read|collects|collected) # (?:[a-z]+ )?(more|fewer) (?:${NN} )?than (${NM})$`).exec(S)) && isNm(r[1]) && isNm(r[4]) && ns.length === 1) ev.push({ t: 'cmp', who: r[1], n: ns[0], dir: r[2], base: r[4], noun: r[3] || '' });
+      if ((r = new RegExp(`^(${NM}) (has|had|scores|scored|reads|read|collects|collected) # (?:[a-z]+ )?(more|fewer) (?:${NN} )?than (${NM})$`).exec(S)) && isNm(r[1]) && isNm(r[5]) && ns.length === 1) ev.push({ t: 'cmp', who: r[1], verb: r[2], n: ns[0], dir: r[3], base: r[5], noun: r[4] || '' });
       else if ((r = new RegExp(`^(${NM}) (?:has|had|scores|scored|reads|read|collects|collected|sees|picks|makes|plants|walks|finds) #(?: ${NN})?$`).exec(S)) && isNm(r[1]) && ns.length === 1 && !/ (?:more|fewer)\b/.test(S)) ev.push({ t: 'own', who: r[1], n: ns[0], noun: bmNoun(r[2]) });
       else if ((r = new RegExp(`^(${NM}) (?:has|had|plants|picks|makes) # ${NN}(?:, # ${NN})? and # ${NN}$`).exec(S)) && isNm(r[1])) ev.push({ t: 'parts', who: r[1], ns, nouns: [r[2], r[3], r[4]].filter(Boolean).map(bmNoun) });
       else if ((r = new RegExp(`^There (?:are|were|is) # ${NN}(?:, # ${NN})? and # ${NN}${PL}$`).exec(S))) ev.push({ t: 'parts', ns, nouns: [r[1], r[2], r[3]].filter(Boolean).map(bmNoun) });
@@ -9815,7 +9831,9 @@
       else if ((r = /^# ([a-z]+(?: [a-z]+)?) (?:are|is|were|was) ((?:in|on|at) (?:a|an|the) [a-z]+(?: [a-z]+)?)$/.exec(S)) && ns.length === 1 && !ev.length) ev.push({ t: 'start', n: ns[0], noun: bmNoun(r[1]), where: r[2] });
       else if ((r = /^# ([a-z]+(?: [a-z]+)?)( (?:in|on|at) (?:a|an|the) [a-z]+(?: [a-z]+)?)?$/.exec(S)) && ns.length === 1 && !ev.length && bmNoun(r[1]) === r[1]) ev.push({ t: 'start', n: ns[0], noun: r[1], where: (r[2] || '').trim(), bare: true });
       else if ((r = /^# ([a-z]+ [a-z]+)$/.exec(S)) && ns.length === 1 && ev.length === 1 && ev[0].bare && bmNoun(r[1]) === r[1] && r[1].split(' ')[1] === ev[0].noun.split(' ').pop() && ev[0].noun.includes(' ')) { const f0 = ev.pop(); ev.push({ t: 'parts', ns: [f0.n, ns[0]], nouns: [f0.noun, r[1]] }); }
-      else if ((r = new RegExp(`^# more(?: ${NN})?$`).exec(S)) && ns.length === 1 && ev.length) ev.push({ t: 'join', n: ns[0] });
+      else if ((r = new RegExp(`^# ${NN} (?:are|were) sold$`).exec(S)) && ns.length === 1 && !ev.length && bmNoun(r[1]) === r[1]) ev.push({ t: 'start', n: ns[0], noun: r[1] });
+      // "2 more come." (not "1 more pops": a verb is not a noun)
+      else if ((r = new RegExp(`^# more(?: ${NN})?$`).exec(S)) && ns.length === 1 && ev.length && bmNoun(r[1] || '') === (r[1] || '')) ev.push({ t: 'join', n: ns[0] });
       // an unknown start or change: "Some fish are in a tank.", "Then Joud got some more.", "Some fly away.", "Now there are 13 fish."
       else if ((r = new RegExp(`^(?:Some ${NN} (?:are|is) (?:in|on|at) (?:a|an|the) [a-z]+(?: [a-z]+)?|There are some ${NN}${PL})$`).exec(S)) && !ns.length && !ev.length) ev.push({ t: 'some', noun: bmNoun(r[1] || r[2]) });
       else if ((r = new RegExp(`^(?:(It|Mom|Dad|${NM}) (?:gets|got|finds|found|buys|bought) some more(?: ${NN})?|(?:Some )?[Mm]ore ${NN} (?:come|came|arrive|arrived|get on|got on|go in|went in))$`).exec(S)) && !ns.length && ev.length === 1) ev.push({ t: 'someJoin', who: r[1] });
@@ -9825,14 +9843,14 @@
       else if ((r = new RegExp(`^# (more )?(?:${NN} )?(?:get on|gets on|go in|goes in|get in|come|comes|came|arrive|join|come in|go on|are put back|go back|jump in|jumps in|swim in)(?: the [a-z]+)?$`).exec(S)) && ns.length === 1) ev.push({ t: 'join', n: ns[0] });
       else if ((r = new RegExp(`^(${NM}) (?:gets|got|finds|found|buys|bought|brings|brought|picks|adds) # (more)(?: ${NN})?${WHEN}$`).exec(S)) && (isNm(r[1]) || r[1] === 'It' || /^(Mom|Dad)$/.test(r[1]))) ev.push({ t: 'join', n: ns[0], who: r[1] });
       else if ((r = new RegExp(`^(It|${NM}) (?:gets|buys|bought|got) #(?: ${NN})?${WHEN}$`).exec(S)) && (isNm(r[1]) || r[1] === 'It') && ns.length === 1) ev.push({ t: 'join', n: ns[0], who: r[1] });
-      else if ((r = new RegExp(`^# (?:more )?(?:${NN} )?(?:pop|pops|fly away|flies away|get off|gets off|get out|gets out|leave|leaves|break|breaks|fall|falls|fall down|falls down|are eaten|is eaten|are taken|are taken away|is taken away|are taken out|are sold|are used|run away|swim away|go away|walk away|melt|are lent|are given away)${WHEN}(?: the [a-z]+)?$`).exec(S)) && ns.length === 1 && !/\bmore\b/.test(r[1] || '')) ev.push({ t: 'leave', n: ns[0] });
+      else if ((r = new RegExp(`^# (?:more )?(?:${NN} )?(?:pop|pops|fly away|flies away|get off|gets off|get out|gets out|leave|leaves|break|breaks|fall|falls|fall down|falls down|are eaten|is eaten|are taken|are taken away|is taken away|are taken out|are sold|are used|run away|swim away|go away|walk away|melt|are lent|are given away)${WHEN}(?: the [a-z]+)?$`).exec(S)) && ns.length === 1 && (!/\bmore\b/.test(r[1] || '') || ev.some(e => e.t === 'leave'))) ev.push({ t: 'leave', n: ns[0] });
       else if ((r = new RegExp(`^(It|${NM}) (?:eats|ate|sells|sold|uses|used|loses|lost|takes|took|lends)( away)? #(?: ${NN})?( away)?${WHEN}$`).exec(S)) && (isNm(r[1]) || r[1] === 'It') && ns.length === 1) ev.push({ t: 'leave', n: ns[0], who: r[1], hard: /loses|lost|lends/.test(S) });
       else if ((r = new RegExp(`^(It|${NM}) gives(?: away #(?: ${NN})?| #(?: ${NN})?(?: away| to (${NM})))$`).exec(S)) && (isNm(r[1]) || r[1] === 'It') && ns.length === 1) ev.push({ t: 'leave', n: ns[0], who: r[1], hard: true });
       else if ((r = new RegExp(`^(${NM}) gives (${NM}) # ${NN}$`).exec(S)) && isNm(r[1]) && isNm(r[2])) ev.push({ t: 'leave', n: ns[0], who: r[1], hard: true });
       else if ((r = new RegExp(`^(It|${NM}) (?:sells|sold|uses|used|eats|ate) # (?:in the morning|on [A-Z][a-z]+) and # (?:in the afternoon|on [A-Z][a-z]+)$`).exec(S)) && (isNm(r[1]) || r[1] === 'It')) { ev.push({ t: 'leave', n: ns[0], who: r[1] }); ev.push({ t: 'leave', n: ns[1], who: r[1] }); }
       else if ((r = new RegExp(`^(${NM}) (?:reads|eats|uses) # ${NN} then # ${NN}$`).exec(S)) && isNm(r[1])) { ev.push({ t: 'leave', n: ns[0], who: r[1] }); ev.push({ t: 'leave', n: ns[1], who: r[1] }); }
       // a known part of the whole
-      else if ((r = /^# (?:([a-z]+(?: [a-z]+)?) )?(?:are|is) ((?:not )?[a-z]+|in the [a-z]+)$/.exec(S)) && ns.length === 1 && !['left', 'more', 'fewer', 'there'].includes(r[2])) ev.push({ t: 'part', n: ns[0], noun: bmNoun(r[1] || ''), adj: r[2] });
+      else if ((r = /^# (?:([a-z]+(?: [a-z]+)?) )?(?:are|is) ((?:not )?[a-z]+|in the [a-z]+|for [a-z]+ [a-z]+)$/.exec(S)) && ns.length === 1 && !['left', 'more', 'fewer', 'there'].includes(r[2])) ev.push({ t: 'part', n: ns[0], noun: bmNoun(r[1] || ''), adj: r[2] });
       else if ((r = /^# ([a-z]+) sit down$/.exec(S))) ev.push({ t: 'sit', ns, nouns: [r[1]] });
       else if ((r = /^# ([a-z]+) and # ([a-z]+) sit down$/.exec(S))) ev.push({ t: 'sit', ns, nouns: [r[1], r[2]] });
       else if (/^The rest are [a-z]+$/.test(S)) ev.push({ t: 'rest' });
@@ -9845,15 +9863,16 @@
     if ((r = new RegExp(`^how many (more|fewer) (?:${NN} )?(?:does|do|did) (${NM}) (?:have|read|score|walk|get)$`).exec(Q)) || (r = new RegExp(`^how many (more|fewer) (?:${NN} )?(${NM}) (?:has|reads|scores|walks|gets)$`).exec(Q))) { q = r[1]; qName = r[3]; }
     else if (/^the difference$/.test(Q)) q = 'diff';
     else if (/^how many\b(?:(?! more\b| fewer\b| left\b| now\b| at first\b).)* (?:in all|altogether|in total)$/.test(Q)) q = 'tot';
-    else if (/^the total$/.test(Q)) q = 'tot';
+    else if (/^the total$|^the [a-z]+ altogether$/.test(Q)) q = 'tot';
     else if (/^how many [a-z]+ there are$|^how many (?!now$|left$)[a-z]+$/.test(Q)) q = 'totN';
     else if (/^how many (?:[a-z]+ )?(?:are|is) left$|^how many (?:[a-z]+ )?left$|^how many (?:[a-z]+ )?(?:are|is|does [A-Z][a-z]+ have|do they have) left$/.test(Q)) q = 'left';
     else if (/^how many (?:[a-z]+ )?(?:are |is )?(?:there |there are |are there |does [A-Z][a-z]+ have |do they have |does it have |it has |[A-Z][a-z]+ has |(?:are |is )?(?:on|in) the [a-z]+ )?now$/.test(Q)) q = 'now';
-    else if ((r = /^how many (?:([a-z]+) )?(?:are|is) ((?:not )?(?:[a-z]+|in the [a-z]+))$/.exec(Q)) && !['left', 'there'].includes(r[2])) { q = 'part'; qAdj = r[2]; }
-    else if ((r = new RegExp(`^how many (?:${NN} )?(?:does|did) (${NM}) (?:have|score|read|get)$`).exec(Q)) || (r = new RegExp(`^how many (?:${NN} )?(${NM}) (?:has|scores|reads|gets)$`).exec(Q))) { q = 'who'; qName = r[2]; }
+    else if ((r = /^how many (?:([a-z]+) )?(?:are|is) ((?:not )?(?:[a-z]+|in the [a-z]+)|for [a-z]+ [a-z]+)$/.exec(Q)) && !['left', 'there'].includes(r[2])) { q = 'part'; qAdj = r[2]; }
+    else if ((r = new RegExp(`^how many (?:${NN} )?(?:does|did) (${NM}) (?:have|score|read|get|plant|pick|make)$`).exec(Q)) || (r = new RegExp(`^how many (?:${NN} )?(${NM}) (?:has|scores|reads|gets|plants|picks|makes)$`).exec(Q))) { q = 'who'; qName = r[2]; }
     else if (/^(?:the subtraction|how many are left)$/.test(Q)) q = 'left';
     else if (/^how many\b(?:(?! more\b| fewer\b| left\b| now\b).)* at first$/.test(Q)) q = 'first';
     else if ((r = new RegExp(`^how many (?:${NN} )?(?:did (${NM}) (?:get|find|buy)|(?:come|came|fly away|flew away|leave|left|got on|get on|pop|popped|were sold|are sold|were eaten|are eaten))$`).exec(Q))) { q = 'change'; qName = r[2] || null; }
+    if (q === 'who' && / did /.test(Q) && ev.some(e => e.t === 'someJoin')) q = 'change';   // "How many cards did Joud get?" after "Joud got some more."
     if (!q || (qName && !isNm(qName))) return null;
     // ---- the kind
     const E = ev.filter(e => e.t !== 'rest'), tt = E.map(e => e.t).join(' ');
@@ -9865,7 +9884,7 @@
     if ((first.t === 'start' || first.t === 'own') && E.length >= 2 && E.length <= 3 && E.slice(1).every(e => e.t === 'join' && okJoin(e)) && /^(now|tot|left)$/.test(q) && q !== 'left') { kind = E.length === 2 ? 'join' : 'join-2'; A.parts = E.map(e => e.n); }
     else if (first.t === 'parts' && E.length === 1 && /^(tot|totN|who)$/.test(q) && (q !== 'who' || qName === first.who) && (q !== 'totN' || !first.who)) { kind = 'total'; A.parts = first.ns; A.nouns = first.nouns; }
     else if (tt === 'own own' && q === 'tot' && (first.who !== E[1].who || first.noun && E[1].noun && first.noun !== E[1].noun)) { kind = 'total'; A.parts = [first.n, E[1].n]; if (first.who !== E[1].who) A.names = [first.who, E[1].who]; else A.nouns = [first.noun, E[1].noun]; }
-    else if (tt === 'parts join' && okJoin(E[1]) && /^(now|tot)$/.test(q)) { kind = 'join-2'; A.parts = first.ns.concat(E[1].n); }
+    else if (tt === 'parts join' && okJoin(E[1]) && /^(now|tot)$/.test(q) && first.ns.length === 2) { kind = 'join-2'; A.parts = first.ns.concat(E[1].n); A.nouns = first.nouns; }
     else if ((first.t === 'start' || first.t === 'own') && E.length >= 2 && E.length <= 3 && E.slice(1).every(e => e.t === 'leave' && okLeave(e)) && /^(left|now)$/.test(q)) {
       A.whole = first.n; A.parts = E.slice(1).map(e => e.n); if (A.parts.reduce((p, v) => p + v, 0) >= A.whole) return null; kind = E.length === 2 ? 'take' : 'take-2'; }
     else if ((first.t === 'start' || first.t === 'own') && tt.split(' ').slice(1).join(' ') === 'join leave' && okJoin(E[1]) && okLeave(E[2]) && /^(left|now)$/.test(q)) { kind = 'join-take'; A.a = first.n; A.b = E[1].n; A.c = E[2].n; if (A.c >= A.a + A.b) return null; }
@@ -9883,110 +9902,194 @@
       kind = 'compare'; A.big = big; A.small = small; A.dir = q; }
     else if (tt === 'own cmp' && E[1].base === first.who && E[1].who !== first.who && (q === 'who' && qName === E[1].who || q === 'tot')) {
       const c = E[1]; if (c.dir === 'fewer' && c.n >= first.n) return null;
-      kind = q === 'tot' ? 'more-than-total' : 'more-than'; A.x = first; A.c = c; }
+      kind = q === 'tot' || two ? 'more-than-total' : 'more-than'; A.x = first; A.c = c; }
+    // "Hamad has 6 marbles. Hamad has 2 more than Khawla. How many marbles does Khawla have?"
+    else if (tt === 'own cmp' && E[1].who === first.who && E[1].base !== first.who && E[1].dir === 'more' && q === 'who' && qName === E[1].base && E[1].n < first.n && !two) { kind = 'less-than'; A.x = first; A.c = E[1]; }
     else if (tt === 'some join now' && q === 'first' && okJoin(E[1]) && E[2].n > E[1].n && !E[2].who) { kind = 'start-unknown'; A.whole = E[2].n; A.known = E[1].n; A.join = true; }
     else if (tt === 'some leave now' && q === 'first' && okLeave(E[1]) && !E[2].who) { kind = 'start-unknown'; A.parts = [E[1].n, E[2].n]; A.join = false; }
     else if ((first.t === 'start' || first.t === 'own') && E.length === 3 && E[1].t === 'someJoin' && E[2].t === 'now' && q === 'change' && E[2].n > first.n && (!E[1].who || E[1].who === owner || !owner && !first.place) && (!E[2].who || E[2].who === owner) && (!qName || qName === owner)) { kind = 'change-unknown'; A.whole = E[2].n; A.known = first.n; A.join = true; }
     else if ((first.t === 'start' || first.t === 'own') && E.length === 3 && E[1].t === 'someLeave' && E[2].t === 'now' && q === 'change' && E[2].n < first.n && (!E[1].who || E[1].who === owner) && (!E[2].who || E[2].who === owner) && !qName) { kind = 'change-unknown'; A.whole = first.n; A.known = E[2].n; A.join = false; }
-    if (!kind) return null;
+    if (!kind || (two && kind !== 'more-than-total')) return null;
     // ---- the words for the steps
     const col = i => BM_COL[i] || INK, F = fmt;
     const nn = noun ? noun : '';
-    let make = [], see = [];
+    const sum = a => a.reduce((p, v) => p + v, 0);
+    const card = ctx.card || {}, cardT = [card.tp || ''].concat(card.make || [], card.see || []).join(' ');
+    const ansT = ctx.el && ctx.el.querySelectorAll ? [...ctx.el.querySelectorAll('.answer')].map(x => x.textContent).join(' ') : '';
+    // the bar's name as the card says it (Put together bar, Take away bar, Compare bar)
+    const cnames = [...new Set([...cardT.matchAll(/Draw an? (Put together|Take away|Compare) bar/gi)].map(m => m[1].charAt(0).toUpperCase() + m[1].slice(1).toLowerCase()))];
+    const bn = def => `${cnames.length === 1 ? cnames[0] : def} bar`;
+    const lid = String((window.LESSON || {}).id || '').toLowerCase().replace(/_/g, '-'), g1 = /^(K|G1)$/.test(G);
+    // the tool comes from the biggest amount made (a whole or a total)
+    let top = Math.max(...vals);
+    if (/^(join|join-2|total)$/.test(kind)) top = sum(A.parts);
+    else if (kind === 'join-take') top = A.a + A.b;
+    else if (kind === 'take-join') top = Math.max(A.a, A.a - A.b + A.c);
+    else if (kind === 'more-than' || kind === 'more-than-total') top = (A.c.dir === 'more' ? A.x.n + A.c.n : A.x.n) + (kind === 'more-than-total' ? A.x.n : 0);
+    else if (kind === 'start-unknown' && !A.join) top = sum(A.parts);
+    const mk = n => bmMk(n, top);
+    const countAll = top > 20 ? `Count them all. ${top > 999 ? `Start with the ${top >= 100000 ? 'hundred thousands' : top >= 10000 ? 'ten thousands' : 'thousands'}.` : 'Start with the biggest blocks.'}` : 'Count them all.';
+    const exT = l => { l = [...new Set(l)].sort(); return l.length ? ` Exchange ${l.map(i => `1 ${BM_ONE[i + 1]} for 10 ${BM_PL[i]}`).join(', or ')}${l.length > 1 ? ',' : ''} when you need to.` : ''; };
+    const goes = n => `${F(n)} ${n === 1 ? 'goes' : 'go'} away`;
+    // the way to work it out: count on to 20 (from the bigger number), tens and ones in G1, columns past that
+    const hint1 = (op, xs) => {
+      const all = op === '+' ? xs.concat(sum(xs)) : xs;
+      if (Math.max(...all) <= 20) { if (op !== '+' || xs.length !== 2 || /making-10|across-(?:a-)?10/.test(lid)) return null; const b = Math.max(...xs); return `Start at ${b}. Count on ${sum(xs) - b}.`; }
+      if (all.every(v => v % 100 === 0) && Math.max(...all) < 1000) return op === '+' ? `Add the hundreds: ${xs.map(v => `${v / 100} hundreds`).join(' + ')}.`.replace(/\b1 hundreds/g, '1 hundred') : `Take ${xs[1] / 100} hundreds from ${xs[0] / 100} hundreds.`.replace(/\b1 hundreds/g, '1 hundred');
+      const ex = op === '+' ? bmAddEx(xs) : bmSubEx(xs[0], xs[1]).length > 0;
+      if (g1 && Math.max(...all) <= 99) return op === '+' ? 'Add the ones. Then add the tens.' : `${ex ? 'Exchange 1 ten for 10 ones first. ' : ''}Take away the ones. Then take away the tens.`;
+      return `Write ${xs.map(F).join(` ${op} `)} in columns. Start with the ones.${ex ? ' Exchange when you need to.' : ''}`;
+    };
+    const hint2 = pairs => {
+      const all = pairs.flatMap(([o, x, y]) => [x, y, o === '+' ? x + y : x - y]);
+      if (Math.max(...all) <= 20) return null;
+      const ex = pairs.some(([o, x, y]) => o === '+' ? bmAddEx([x, y]) : bmSubEx(x, y).length > 0);
+      if (!ex && pairs.every(([, , y], i) => i ? /^10+$/.test(String(y)) : /^10+$/.test(String(y)) || /^10+$/.test(String(pairs[0][1])))) return 'In each step, only 1 digit changes.';   // 100 more, then 1,000 fewer
+      if (g1 && Math.max(...all) <= 99) return 'In each step, start with the ones. Then do the tens.';
+      return `Use columns for each step. Start with the ones.${ex ? ' Exchange when you need to.' : ''}`;
+    };
+    let make = [], see = [], last = '', hint = null, pairs = [];
     const small20 = a => a.every(v => v <= 20);
     const sumT = ps => ps.map(F).join(' + ');
     if (kind === 'join' || kind === 'join-2' || kind === 'total') {
-      const ps = A.parts, M = ps.reduce((p, v) => p + v, 0), ws = bmW(ps, M);
+      const ps = A.parts, M = sum(ps), ws = bmW(ps, M), two2 = kind === 'join-2';
       const nouns = A.nouns || (A.names ? A.names.map(n => `${n}’s`) : null);
-      if (kind === 'total' && small20(ps)) make = [{ text: ps.map((v, i) => `Make a tower of ${v} ${v === 1 ? 'cube' : 'cubes'}${nouns && nouns[i] ? (A.names ? ` for ${A.names[i]}` : bmFor(nouns[i])) : ''}.`).join(' '), pic: () => bmTowers(ps.map((v, i) => ({ n: v, col: col(i), lab: F(v) }))) }, { text: 'Put the towers together.' }, { text: 'Count all the cubes.' }];
-      else if (kind === 'total') make = [{ text: ps.map((v, i) => `${mk(v)}${nouns && nouns[i] ? (A.names ? ` for ${A.names[i]}` : bmFor(nouns[i])) : ''}.`).join(' ') }, { text: 'Put them all together.' }, { text: ps.some(v => v > 20) ? 'Count them all. Start with the biggest blocks.' : 'Count them all.' }];
-      else make = [{ text: `${mk(ps[0])}${bmFor(nn)}.`, pic: ps[0] <= 20 ? () => bmCounters(ps[0], col(0), F(ps[0])) : null },
-        { text: ps.slice(1).map((v, i) => `${i ? 'Then put' : 'Put'} ${F(v)} more with them.`).join(' ') }, { text: ps.some(v => v > 20) ? 'Count them all. Start with the biggest blocks.' : 'Count them all.' }];
-      const pl = cmdList(ps.map(F));
-      see = [{ text: `Draw a bar model. The parts are ${pl}. The whole is the ? box.`, pic: () => bmBars([{ segs: ps.map((v, i) => ({ w: ws[i], lab: F(v), col: col(i) })) }], { top: '?' }) },
-        { text: `Add the parts: ${sumT(ps)}.` }, { text: kind === 'total' || q === 'tot' ? 'So write the total.' : 'So write how many there are now.' }];
+      const forI = i => nouns && nouns[i] ? (A.names ? ` for ${A.names[i]}` : bmFor(nouns[i])) : '';
+      if (kind === 'total' && small20(ps)) make = [{ text: ps.map((v, i) => `Make a tower of ${v} ${v === 1 ? 'cube' : 'cubes'}${forI(i)}.`).join(' '), pic: () => bmTowers(ps.map((v, i) => ({ n: v, col: col(i), lab: F(v) }))) }, { text: 'Put the towers together.' }, { text: 'Count all the cubes.' }];
+      else if (kind === 'total') make = [{ text: ps.map((v, i) => `${mk(v)}${forI(i)}.`).join(' ') }, { text: 'Put them all together.' }, { text: countAll }];
+      else if (A.nouns) make = [{ text: `${mk(ps[0])}${bmFor(A.nouns[0])}.`, pic: top <= 20 ? () => bmCounters(ps[0], col(0), F(ps[0])) : null }, { text: `Put ${F(ps[1])} more${bmFor(A.nouns[1])}. Then put ${F(ps[2])} more with them.` }, { text: countAll }];
+      else make = [{ text: `${mk(ps[0])}${bmFor(nn)}.`, pic: top <= 20 ? () => bmCounters(ps[0], col(0), F(ps[0])) : null },
+        { text: ps.slice(1).map((v, i) => `${i ? 'Then put' : 'Put'} ${F(v)} more with them.`).join(' ') }, { text: countAll }];
+      see = [{ text: `Draw a ${bn('Put together')}. The parts are ${cmdList(ps.map(F))}. The whole is the ? box.`, pic: () => bmBars([{ segs: ps.map((v, i) => ({ w: ws[i], lab: F(v), col: col(i) })) }], { top: '?' }) }];
+      if (two2) { see.push({ text: `Step 1: add 2 parts: ${F(ps[0])} + ${F(ps[1])}.`, op: 1 }, { text: `Step 2: add ${F(ps[2])} to your Step 1 answer.`, op: 2 }); hint = hint2([['+', ps[0], ps[1]], ['+', ps[0] + ps[1], ps[2]]]); }
+      else { see.push({ text: `Add the parts: ${sumT(ps)}.`, op: 1 }); hint = hint1('+', ps); }
+      last = kind === 'total' || q === 'tot' ? 'So write the total.' : 'So write how many there are now.';
     } else if (kind === 'take' || kind === 'take-2' || kind === 'part' || kind === 'part-2') {
-      const ps = A.parts, rest = A.whole - ps.reduce((p, v) => p + v, 0), ws = bmW(ps.concat(rest), A.whole), isPart = /^part/.test(kind);
-      const segs = ps.map((v, i) => ({ w: ws[i], lab: F(v), col: col(i + 1) })).concat({ w: ws[ps.length], lab: '?', dash: true });
-      const bar = () => bmBars([{ segs }], { top: F(A.whole), topCol: col(0) });
+      const ps = A.parts, W = A.whole, rest = W - sum(ps), ws = bmW(ps.concat(rest), W), isPart = /^part/.test(kind), two2 = ps.length === 2;
+      const segs = ps.map((v, i) => ({ w: ws[i], lab: F(v), col: col(i) })).concat({ w: ws[ps.length], lab: '?', dash: true });
+      const bar = () => bmBars([{ segs }], { top: F(W) });
+      // 2 parts go away: the card's order (add the 2 parts first, or take away twice)
+      const addFirst = two2 && (isPart || new RegExp(`(?:^|[^\\d,])${F(ps[0])} \\+ ${F(ps[1])}(?![\\d,])|\\b${ps[0]} and ${ps[1]} make\\b`).test(cardT + ' ' + ansT) || /^\s*[\d,]+\s*−\s*=\s*$/.test(tail));
       if (isPart) {
         const pn = A.partNoun ? `${A.partNoun} ` : '';
-        make = [{ text: `${mk(A.whole)}${bmFor(nn)}.`, pic: A.whole <= 20 ? () => bmCounters(A.whole, col(0), F(A.whole)) : null },
+        make = [{ text: `${mk(W)}${bmFor(nn)}.`, pic: W <= 20 ? () => bmCounters(W, INK, F(W)) : null },
           { text: kind === 'part' ? `Move ${F(ps[0])} ${pn}to one side. They are ${A.adj}.` : `Move ${F(ps[0])} to one side. Then move ${F(ps[1])} to one side.` },
           { text: 'Count the rest.' }];
-        see = [{ text: `Draw a bar model. The whole is ${F(A.whole)}. ${kind === 'part' ? `One part is ${F(ps[0])}.` : `The parts you know are ${F(ps[0])} and ${F(ps[1])}.`} The other part is the ? box.`, pic: bar },
-          { text: kind === 'part' ? `Take the part from the whole: ${F(A.whole)} − ${F(ps[0])}.` : `Add the parts you know: ${F(ps[0])} + ${F(ps[1])}. Take that from ${F(A.whole)}.` },
-          { text: 'So write the missing part.' }];
+        see = [{ text: `Draw a ${bn('Put together')}. The whole is ${F(W)}. ${kind === 'part' ? `One part is ${F(ps[0])}.` : `The parts you know are ${F(ps[0])} and ${F(ps[1])}.`} The other part is the ? box.`, pic: bar }];
+        last = 'So write the missing part.';
       } else {
-        make = [{ text: `${mk(A.whole)}${bmFor(nn)}.`, pic: A.whole <= 20 ? () => bmCounters(A.whole, col(0), F(A.whole)) : null },
-          { text: `Take away ${F(ps[0])}.${ps[1] ? ` Then take away ${F(ps[1])}.` : ''}${A.whole >= 100 ? ' Change a ten for 10 ones, or a hundred for 10 tens, when you need to.' : A.whole > 20 ? ' Change a ten for 10 ones when you need to.' : ''}` }, { text: 'Count what is left.' }];
-        see = [{ text: `Draw a bar model. The whole is ${F(A.whole)}. ${ps[1] ? `${F(ps[0])} and ${F(ps[1])} go away.` : `${F(ps[0])} ${ps[0] === 1 ? 'goes' : 'go'} away.`} The part that is left is the ? box.`, pic: bar },
-          { text: ps[1] ? `Take away ${F(ps[0])}, then take away ${F(ps[1])}: ${F(A.whole)} − ${F(ps[0])} − ${F(ps[1])}.` : `Take the part from the whole: ${F(A.whole)} − ${F(ps[0])}.` },
-          { text: 'So write how many are left.' }];
+        make = [{ text: `${mk(W)}${bmFor(nn)}.`, pic: W <= 20 ? () => bmCounters(W, INK, F(W)) : null },
+          { text: `Take away ${F(ps[0])}.${two2 ? ` Then take away ${F(ps[1])}.` : ''}${W > 20 ? exT(bmSubEx(W, ps[0]).concat(two2 ? bmSubEx(W - ps[0], ps[1]) : [])) : ''}` }, { text: 'Count what is left.' }];
+        see = [{ text: `Draw a ${bn('Take away')}. The whole is ${F(W)}. ${two2 ? `${F(ps[0])} and ${F(ps[1])} go away` : goes(ps[0])}. The part that is left is the ? box.`, pic: bar }];
+        last = 'So write how many are left.';
+        if (!two2 && Q === 'the subtraction') last = `So write the subtraction: ${F(W)} − ${F(ps[0])} = ☐.`;
+        else if (!two2 && /^\s*=\s*[\d,]+\s*−/.test(tail)) last = `So write how many are left: ☐ = ${F(W)} − ${F(ps[0])}.`;
       }
+      if (two2 && addFirst) { pairs = [['+', ps[0], ps[1]], ['−', W, ps[0] + ps[1]]];
+        see.push({ text: isPart ? `Step 1: add the parts you know: ${F(ps[0])} + ${F(ps[1])}.` : `Step 1: add the 2 parts that go away: ${F(ps[0])} + ${F(ps[1])}.`, op: 1 }, { text: `Step 2: take your Step 1 answer from ${F(W)}.`, op: 2 }); }
+      else if (two2) { pairs = [['−', W, ps[0]], ['−', W - ps[0], ps[1]]];
+        see.push({ text: `Step 1: take away ${F(ps[0])}: ${F(W)} − ${F(ps[0])}.`, op: 1 }, { text: `Step 2: take away ${F(ps[1])} from your Step 1 answer.`, op: 2 }); }
+      else see.push({ text: `Take the part from the whole: ${F(W)} − ${F(ps[0])}.`, op: 1 });
+      hint = two2 ? hint2(pairs) : hint1('−', [W, ps[0]]);
     } else if (kind === 'join-take' || kind === 'take-join') {
       const { a, b, c } = A, jt = kind === 'join-take', both = !!A.nouns;
-      if (jt) { const M1 = a + b, w1 = bmW([a, b], M1), M2 = a + b, w2 = bmW([c, a + b - c], M2);
-        make = [both ? { text: `${mk(a)}${bmFor(A.nouns[0])}. ${mk(b)}${bmFor(A.nouns[1])}.`.replace(/Count out (\d+) counters/g, 'Count out $1 counters') } : { text: `${mk(a)}${bmFor(nn)}.`, pic: a <= 20 ? () => bmCounters(a, col(0), F(a)) : null },
-          { text: both ? `Put them together. Then take away ${F(c)}.` : `Put ${F(b)} more with them. Then take away ${F(c)}.` }, { text: 'Count what is left.' }];
-        see = [{ text: `Step 1: draw a bar model. The parts are ${F(a)} and ${F(b)}. The whole is the ? box.`, pic: () => bmBars([{ segs: [{ w: w1[0], lab: F(a), col: col(0) }, { w: w1[1], lab: F(b), col: col(1) }] }], { top: '?' }) },
-          { text: `Add: ${F(a)} + ${F(b)}.` },
-          { text: `Step 2: draw a new bar. The whole is your answer to ${F(a)} + ${F(b)}. ${F(c)} ${c === 1 ? 'goes' : 'go'} away. The part that is left is the ? box.`, pic: () => bmBars([{ segs: [{ w: w2[0], lab: F(c), col: col(2) }, { w: w2[1], lab: '?', dash: true }] }], { top: `${F(a)} + ${F(b)}` }) },
-          { text: `Take away ${F(c)} from your Step 1 answer.` }, { text: q === 'left' ? 'So write how many are left.' : 'So write how many there are now.' }];
-      } else { const w1 = bmW([b, a - b], a), M2 = a - b + c, w2 = bmW([a - b, c], M2);
-        make = [{ text: `${mk(a)}${bmFor(nn)}.`, pic: a <= 20 ? () => bmCounters(a, col(0), F(a)) : null }, { text: `Take away ${F(b)}. Then put ${F(c)} more with them.` }, { text: 'Count them all.' }];
-        see = [{ text: `Step 1: draw a bar model. The whole is ${F(a)}. ${F(b)} ${b === 1 ? 'goes' : 'go'} away. The part that is left is the ? box.`, pic: () => bmBars([{ segs: [{ w: w1[0], lab: F(b), col: col(1) }, { w: w1[1], lab: '?', dash: true }] }], { top: F(a) }) },
-          { text: `Take away: ${F(a)} − ${F(b)}.` },
-          { text: `Step 2: draw a new bar. One part is your answer to ${F(a)} − ${F(b)}. The other part is ${F(c)}. The whole is the ? box.`, pic: () => bmBars([{ segs: [{ w: w2[0], lab: `${F(a)} − ${F(b)}`, col: INK }, { w: w2[1], lab: F(c), col: col(2) }] }], { top: '?' }) },
-          { text: `Add ${F(c)} to your Step 1 answer.` }, { text: 'So write how many there are now.' }];
+      if (jt) { const w1 = bmW([a, b], a + b), w2 = bmW([c, a + b - c], a + b);
+        make = [both ? { text: `${mk(a)}${bmFor(A.nouns[0])}. ${mk(b)}${bmFor(A.nouns[1])}.` } : { text: `${mk(a)}${bmFor(nn)}.`, pic: top <= 20 ? () => bmCounters(a, col(0), F(a)) : null },
+          { text: `${both ? 'Put them together.' : `Put ${F(b)} more with them.`} Then take away ${F(c)}.${a + b > 20 ? exT(bmSubEx(a + b, c)) : ''}` }, { text: 'Count what is left.' }];
+        see = [{ text: `Step 1: draw a Put together bar. The parts are ${F(a)} and ${F(b)}. The whole is the ? box.`, pic: () => bmBars([{ segs: [{ w: w1[0], lab: F(a), col: col(0) }, { w: w1[1], lab: F(b), col: col(1) }] }], { top: '?' }) },
+          { text: `Add the parts: ${F(a)} + ${F(b)}.`, op: 1 },
+          { text: `Step 2: draw a Take away bar. The whole is your Step 1 answer. ${goes(c)}. The part that is left is the ? box.`, pic: () => bmBars([{ segs: [{ w: w2[0], lab: F(c), col: col(2) }, { w: w2[1], lab: '?', dash: true }] }], { top: `${F(a)} + ${F(b)}` }) },
+          { text: `Take away ${F(c)} from your Step 1 answer.`, op: 2 }];
+        hint = hint2([['+', a, b], ['−', a + b, c]]);
+        last = q === 'left' ? 'So write how many are left.' : 'So write how many there are now.';
+      } else { const w1 = bmW([b, a - b], a), w2 = bmW([a - b, c], a - b + c);
+        make = [{ text: `${mk(a)}${bmFor(nn)}.`, pic: top <= 20 ? () => bmCounters(a, INK, F(a)) : null }, { text: `Take away ${F(b)}.${a > 20 ? exT(bmSubEx(a, b)) : ''} Then put ${F(c)} more with them.` }, { text: 'Count them all.' }];
+        see = [{ text: `Step 1: draw a Take away bar. The whole is ${F(a)}. ${goes(b)}. The part that is left is the ? box.`, pic: () => bmBars([{ segs: [{ w: w1[0], lab: F(b), col: col(1) }, { w: w1[1], lab: '?', dash: true }] }], { top: F(a) }) },
+          { text: `Take the part from the whole: ${F(a)} − ${F(b)}.`, op: 1 },
+          { text: `Step 2: draw a Put together bar. One part is your Step 1 answer. The other part is ${F(c)}. The whole is the ? box.`, pic: () => bmBars([{ segs: [{ w: w2[0], lab: `${F(a)} − ${F(b)}`, col: INK }, { w: w2[1], lab: F(c), col: col(2) }] }], { top: '?' }) },
+          { text: `Add ${F(c)} to your Step 1 answer.`, op: 2 }];
+        hint = hint2([['−', a, b], ['+', a - b, c]]);
+        last = 'So write how many there are now.';
       }
-      if (quick) see = [see[0]];
     } else if (kind === 'compare') {
       const { big, small } = A, gap = Math.max(big.n - small.n, big.n * .16), sw = Math.max(big.n - gap, big.n * .16), gw = big.n - sw;
       const cb = x => col(x === first ? 0 : 1), more = A.dir !== 'fewer';
-      const rows = [{ name: big.who, segs: [{ w: big.n, lab: F(big.n), col: cb(big) }] }, { name: small.who, segs: [{ w: sw, lab: F(small.n), col: cb(small) }, { w: gw, lab: '?', dash: true }] }];
+      // the long bar: the same as the short bar, then its extra piece (the ? box); its number on top
+      const rows = [{ name: big.who, segs: [{ w: sw, lab: null, col: cb(big) }, { w: gw, lab: '?', dash: true }] }, { name: small.who, segs: [{ w: sw, lab: F(small.n), col: cb(small) }] }];
       make = small20([big.n, small.n]) ? [{ text: `Make a tower of ${big.n} cubes for ${big.who}. Make a tower of ${small.n} ${small.n === 1 ? 'cube' : 'cubes'} for ${small.who}.`, pic: () => bmTowers([first, E[1]].map(x => ({ n: x.n, col: cb(x), lab: `${x.who} ${x.n}` }))) },
         { text: 'Stand the towers side by side.' }, { text: 'Count the extra cubes on the taller tower.' }]
         : [{ text: `${mk(big.n)} for ${big.who}. ${mk(small.n)} for ${small.who}. Put them one under the other.` }, { text: `Start at ${F(small.n)}. Count up to ${F(big.n)}.` }, { text: 'Count how much you added on.' }];
-      see = [{ text: `Draw 2 bars, one under the other. ${big.who}: ${F(big.n)}. ${small.who}: ${F(small.n)}. The extra bit of the long bar is the ? box.`, pic: () => bmBars(rows) },
-        { text: `Find the difference: ${F(big.n)} − ${F(small.n)}.` }, { text: q === 'diff' ? 'So write the difference.' : more ? 'So write how many more.' : 'So write how many fewer.' }];
+      see = [{ text: `Draw a ${bn('Compare')}: 2 bars that start together. ${big.who}: ${F(big.n)}. ${small.who}: ${F(small.n)}. The extra piece of the long bar is the ? box.`, pic: () => bmBars(rows, { top: F(big.n) }) },
+        { text: `Find the difference: ${F(big.n)} − ${F(small.n)}.`, op: 1 }];
+      hint = hint1('−', [big.n, small.n]);
+      last = q === 'diff' ? 'So write the difference.' : more ? 'So write how many more.' : 'So write how many fewer.';
     } else if (kind === 'more-than' || kind === 'more-than-total') {
-      const { x, c } = A, more = c.dir === 'more', tot = kind === 'more-than-total', y = c.who;
+      const { x, c } = A, more = c.dir === 'more', tot = kind === 'more-than-total', y = c.who, vb = c.verb || 'has', yv = more ? x.n + c.n : x.n - c.n;
       const M = more ? x.n + c.n : x.n, wx = more ? bmW([x.n, c.n], M) : bmW([x.n - c.n, c.n], M);
       const rows = more ? [{ name: x.who, segs: [{ w: wx[0], lab: F(x.n), col: col(0) }] }, { name: y, segs: [{ w: wx[0], lab: F(x.n), col: col(0) }, { w: wx[1], lab: F(c.n), col: col(1) }] }]
-        : [{ name: x.who, segs: [{ w: wx[0] + wx[1], lab: F(x.n), col: col(0) }] }, { name: y, segs: [{ w: wx[0], lab: '?', dash: true }] }];
+        : [{ name: x.who, segs: [{ w: wx[0] + wx[1], lab: F(x.n), col: col(0) }] }, { name: y, segs: [{ w: wx[0], lab: tot ? null : '?', dash: true }, { w: wx[1], lab: F(c.n), col: col(1), ghost: true }] }];
       const pic = () => bmBars(rows, tot ? { right: '?' } : more ? { under: '?' } : {});
-      const fw = more ? `${F(c.n)} more` : `${F(c.n)} fewer`;
+      const fw = more ? `${F(c.n)} more` : `${F(c.n)} fewer`, op = more ? '+' : '−';
       make = small20([x.n, more ? x.n + c.n : x.n]) ? [{ text: `Make a tower of ${x.n} ${x.n === 1 ? 'cube' : 'cubes'} for ${x.who}.`, pic: () => bmTowers([{ n: x.n, col: col(0), lab: x.who }]) },
         { text: `Make the same tower for ${y}. ${more ? `Put ${F(c.n)} more ${c.n === 1 ? 'cube' : 'cubes'} on it.` : `Take ${F(c.n)} ${c.n === 1 ? 'cube' : 'cubes'} off it.`}` }, { text: tot ? 'Put both towers together. Count all the cubes.' : `Count the cubes in ${y}’s tower.` }]
-        : [{ text: `${mk(x.n)} for ${x.who}.` }, { text: `Make the same for ${y}. ${more ? `Put ${F(c.n)} more with it.` : `Take away ${F(c.n)}.`}` }, { text: tot ? 'Put them all together. Count them all.' : `Count ${y}’s blocks.` }];
-      const s1 = { text: `Draw a bar for ${x.who}: ${F(x.n)}. Draw a bar for ${y}: ${more ? `the same and ${F(c.n)} more` : `${F(c.n)} shorter`}.${tot ? ' Both bars together are the ? box.' : more ? ` ${y}’s bar is the ? box.` : ` ${y}’s bar is the ? box.`}`, pic };
-      if (!more) rows[1].segs.push({ w: wx[1], lab: F(c.n), col: col(1), ghost: true });
-      see = tot ? [s1, { text: `Step 1: ${y} has ${fw} than ${x.who}: ${F(x.n)} ${more ? '+' : '−'} ${F(c.n)}.` }, { text: `Step 2: add ${x.who}’s ${F(x.n)} and your Step 1 answer.` }, { text: 'So write the total.' }]
-        : [s1, { text: `${y} has ${fw}: ${F(x.n)} ${more ? '+' : '−'} ${F(c.n)}.` }, { text: `So write how many ${y} has.` }];
+        : [{ text: `${mk(x.n)} for ${x.who}.` }, { text: `Make the same for ${y}. ${more ? `Put ${F(c.n)} more with them.` : `Take away ${F(c.n)}.${x.n > 20 ? exT(bmSubEx(x.n, c.n)) : ''}`}` }, { text: tot ? 'Put them all together. Count them all.' : `Count ${y}’s blocks.` }];
+      see = [{ text: `Draw a ${bn('Compare')}. ${x.who}’s bar is ${F(x.n)}. ${y}’s bar is ${more ? `the same and ${F(c.n)} more` : `${F(c.n)} shorter`}.${tot ? `${more ? '' : ` Find ${y}’s bar first.`} Both bars together are the ? box.` : ` ${y}’s bar is the ? box.`}`, pic }];
+      if (tot) { see.push({ text: `Step 1: ${y} ${vb} ${fw} than ${x.who}: ${F(x.n)} ${op} ${F(c.n)}.`, op: 1 }, { text: `Step 2: add ${x.who}’s ${F(x.n)} and your Step 1 answer.`, op: 2 }); hint = hint2([[op, x.n, c.n], ['+', x.n, yv]]);
+        last = two || new RegExp(`\\b${y}\\b`).test(tail) ? `So write how many ${y} ${vb}. Then write the total.` : 'So write the total.'; }
+      else { see.push({ text: `${y} ${vb} ${fw}: ${F(x.n)} ${op} ${F(c.n)}.`, op: 1 }); hint = hint1(op, [x.n, c.n]); last = `So write how many ${y} ${vb}.`; }
+    } else if (kind === 'less-than') {   // x has d more than y: y's bar is d shorter
+      const { x, c } = A, y = c.base, d = c.n, vb = c.verb || 'has', wx = bmW([x.n - d, d], x.n);
+      const rows = [{ name: x.who, segs: [{ w: wx[0] + wx[1], lab: F(x.n), col: col(0) }] }, { name: y, segs: [{ w: wx[0], lab: '?', dash: true }, { w: wx[1], lab: F(d), col: col(1), ghost: true }] }];
+      make = x.n <= 20 ? [{ text: `Make a tower of ${x.n} cubes for ${x.who}.`, pic: () => bmTowers([{ n: x.n, col: col(0), lab: x.who }]) }, { text: `Make the same tower for ${y}. Take ${F(d)} ${d === 1 ? 'cube' : 'cubes'} off it.` }, { text: `Count the cubes in ${y}’s tower.` }]
+        : [{ text: `${mk(x.n)} for ${x.who}.` }, { text: `Make the same for ${y}. Take away ${F(d)}.${exT(bmSubEx(x.n, d))}` }, { text: `Count ${y}’s blocks.` }];
+      see = [{ text: `Draw a ${bn('Compare')}. ${x.who}’s bar is ${F(x.n)}. ${y}’s bar is ${F(d)} shorter. ${y}’s bar is the ? box.`, pic: () => bmBars(rows) },
+        { text: `${y} ${vb} ${F(d)} fewer: ${F(x.n)} − ${F(d)}.`, op: 1 }];
+      hint = hint1('−', [x.n, d]); last = `So write how many ${y} ${vb}.`;
     }
     else if (kind === 'start-unknown' || kind === 'change-unknown') {
       const su = kind === 'start-unknown';
       if (A.join || !su) {   // the whole is known: whole, a known part and the ? part
         const known = A.known, whole = A.whole, ws = bmW([known, whole - known], whole);
         const segs = su ? [{ w: ws[1], lab: '?', dash: true }, { w: ws[0], lab: F(known), col: col(0) }] : A.join ? [{ w: ws[0], lab: F(known), col: col(0) }, { w: ws[1], lab: '?', dash: true }] : [{ w: ws[1], lab: '?', dash: true }, { w: ws[0], lab: F(known), col: col(1) }];
-        const wc = su || A.join ? col(1) : col(0);
         const what = su ? 'the part at first' : A.join ? 'the part that came' : 'the part that went away';
-        make = [{ text: `${mk(whole)}${bmFor(nn)}. That is how many ${su || A.join ? 'there are at the end' : 'there are at the start'}.`, pic: whole <= 20 ? () => bmCounters(whole, wc, F(whole)) : null },
+        make = [{ text: `${mk(whole)}${bmFor(nn)}. That is how many ${su || A.join ? 'there are at the end' : 'there are at the start'}.`, pic: whole <= 20 ? () => bmCounters(whole, INK, F(whole)) : null },
           { text: su ? `Move ${F(known)} to one side. They came last.` : A.join ? `Move ${F(known)} to one side. They were there at the start.` : `Move ${F(known)} to one side. They are the ones left at the end.` },
           { text: 'Count the rest.' }];
-        see = [{ text: `Draw a bar model. The whole is ${F(whole)}. One part is ${F(known)}. The ? box is ${what}.`, pic: () => bmBars([{ segs }], { top: F(whole) }) },
-          { text: `Take the part from the whole: ${F(whole)} − ${F(known)}.` }, { text: su ? 'So write how many there were at first.' : A.join ? 'So write the missing part.' : 'So write how many went away.' }];
+        see = [{ text: `Draw a ${bn(su || A.join ? 'Put together' : 'Take away')}. The whole is ${F(whole)}. One part is ${F(known)}. The ? box is ${what}.`, pic: () => bmBars([{ segs }], { top: F(whole) }) },
+          { text: `Take the part from the whole: ${F(whole)} − ${F(known)}.`, op: 1 }];
+        hint = hint1('−', [whole, known]);
+        last = su ? 'So write how many there were at first.' : A.join ? 'So write the missing part.' : 'So write how many went away.';
       } else {   // some went away, some are left: the whole is the ? box
         const [gone, left] = A.parts, ws = bmW([gone, left], gone + left);
         make = [{ text: `${mk(left)}${bmFor(nn)}. They are the ones left.`, pic: left <= 20 && gone <= 20 ? () => bmTowers([{ n: left, col: col(1), lab: F(left) }, { n: gone, col: col(0), lab: F(gone) }]) : null },
           { text: `Put back the ${F(gone)} that went away.` }, { text: 'Count them all.' }];
-        see = [{ text: `Draw a bar model. One part is ${F(gone)}: they went away. One part is ${F(left)}: they are left. The whole at first is the ? box.`, pic: () => bmBars([{ segs: [{ w: ws[0], lab: F(gone), col: col(0) }, { w: ws[1], lab: F(left), col: col(1) }] }], { top: '?' }) },
-          { text: `Add the parts: ${F(gone)} + ${F(left)}.` }, { text: 'So write how many there were at first.' }];
+        see = [{ text: `Draw a ${bn('Take away')}. One part is ${F(gone)}: they went away. One part is ${F(left)}: they are left. The whole at first is the ? box.`, pic: () => bmBars([{ segs: [{ w: ws[0], lab: F(gone), col: col(0) }, { w: ws[1], lab: F(left), col: col(1) }] }], { top: '?' }) },
+          { text: `Add the parts: ${F(gone)} + ${F(left)}.`, op: 1 }];
+        hint = hint1('+', [gone, left]);
+        last = 'So write how many there were at first.';
       }
     }
     if (!see.length) return null;
     if (quick) return { type: 'bar-model-word-problem', kind, make: [], see: [see[0]] };
+    const qNow = new RegExp(`^how many (?:[a-z]+ )?does (${NM}) have now$`).exec(Q);
+    if (qNow && /^So write how many (?:are left|there are now)\.$/.test(last)) last = `So write how many ${qNow[1]} has now.`;
+    // the child picks the sign: no step says + or −; the model says which
+    if (sign) {
+      const nOps = see.filter(s => s.op).length, drawn2 = see.some(s => /^Step 2: draw/.test(s.text));
+      see.forEach(s => { if (!s.op) return; s.text = nOps === 1 ? 'Look at the bar. Is the whole missing, or a part?' : `${drawn2 ? '' : `Step ${s.op}: `}${drawn2 ? 'Is' : 'is'} the whole missing, or a part? Circle the sign.`; });
+      const big = Math.max(...vals) > 20;
+      hint = !big ? null : g1 && top <= 99 ? (nOps === 1 ? 'Start with the ones. Then do the tens.' : 'In each step, start with the ones. Then do the tens.') : nOps === 1 ? 'Write it in columns. Start with the ones.' : 'Use columns for each step. Start with the ones.';
+      last = nOps === 1 ? `So write + or − in the gap. Then ${last.replace(/^So /, '')}` : `So work out each step. Then ${last.replace(/^So /, '')}`;
+    }
+    if (fill) last = `So write the numbers in the bar. Then ${last.replace(/^So /, '')}`;
+    // the way to work it out: after the sum (one step), or before Step 1's sum (two steps)
+    const firstOp = see.findIndex(s => s.op), nOp = see.filter(s => s.op).length;
+    if (hint) see.splice(sign ? see.length : nOp > 1 ? firstOp : firstOp + 1, 0, { text: hint });   // sign cards: after the signs are picked
+    see.forEach(s => { delete s.op; });
+    // Read and Circle first (Tim's routine: Read, Circle, Draw, Write, Solve)
+    const read = { text: g1 ? 'Read it two times. Teacher reads, class says it back.' : 'Read the story two times.' };
+    const circ = { text: `Circle ${cmdList(vals.map(F))}.` };
+    see = [read, circ, ...see, { text: last }];
     return { type: 'bar-model-word-problem', kind, make, see };
   } });
 
