@@ -21,7 +21,9 @@
 //  9. Bundles Show me plans; 10. Cube towers Show me plans and Try it; 11. Counting stick Show me plans and Try it; 12. Bar builder
 //     Show me plans and Try it; 13. Compare Show me plans and Try it (tools audit 18 Dec); 14. Mixed numbers Show me plans
 //     and Try it, the shared shape kit (every shape cuts into exactly equal parts) and the Mixed | Improper | Both view; 15. Time
-//     line Show me plans (how long, end time, count back, a clock; 12:00, midnight, 24-hour), Try it, the jumps animated.
+//     line Show me plans (how long, end time, count back, a clock; 12:00, midnight, 24-hour), Try it, the jumps animated. 16. Side
+//     and top view. 17. Thermometer Show me plans (read by the mark value, colour to, warmer / colder, the difference, compare,
+//     below zero, a counting pattern), the no-plan guard, Try it (drag the red line, a gentle hint), the hops animated.
 'use strict';
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
@@ -40,7 +42,7 @@ const TOOLS = ['fractionbar', 'numberline', 'pvchart', 'barmodel', 'tenframe', '
   'areamodel', 'sharemat', 'matchline', 'ruler', 'countmat', 'numcards', 'rekenrek', 'zoomline', 'angle', 'fingers', 'storymat', 'patternblocks', 'shapes3d', 'datatable', 'partmat', 'unitmeasure', 'partition',
   'jug', 'barchart', 'scale', 'sorter', 'ruletable', 'turns', 'tally', 'patternmaker', 'factorpairs', 'position', 'volume', 'dice',
   'functionmachine', 'calendar', 'lineplot', 'timer', 'sortcircles', 'walkedge', 'fracamount', 'rodtrain',
-  'ordercards', 'placescene', 'numeralwrite', 'expression', 'roman', 'pour', 'pourfill', 'shapehunt', 'topview', 'actionpattern', 'shapepicture', 'equationbalance', 'linegraph', 'pvslide'];
+  'ordercards', 'placescene', 'numeralwrite', 'expression', 'roman', 'pour', 'pourfill', 'shapehunt', 'topview', 'actionpattern', 'shapepicture', 'equationbalance', 'linegraph', 'pvslide', 'thermometer'];
 // a problem for each tool (Show steps, screenshots)
 const PROB = {
   fractionbar: { k: 'fractionbar', den: 4, shaded: '?', answer: 3 }, numberline: { k: 'numberline', from: 0, to: 10, jumps: [[2, 5, '?'], [5, 9, '?']], answer: 9 },
@@ -109,6 +111,7 @@ const PROB = {
   calendar: {"k": "calendar", "month": "March", "start": "Wednesday", "days": 31, "from": 5, "to": 21, "answer": 16},
   lineplot: {"k": "lineplot", "from": 0, "to": 2, "den": 4, "data": ["1/4", "1/2", "1/2", "3/4", "3/4", "3/4", "1", "1 1/4", "1 1/2"], "answer": "3/4"},
   timer: {"k": "timer", "minutes": 5, "left": 2, "answer": 3},
+  thermometer: { k: 'thermometer', min: 0, max: 20, step: 2, unit: '°C', value: 14 },
 };
 // TOOLS=key,key tests those tools (a tool being converted); PROB='{"key": {cfg}}' gives their problems
 if (process.env.TOOLS) process.env.TOOLS.split(',').forEach(k => { if (!TOOLS.includes(k)) TOOLS.push(k); });
@@ -1262,6 +1265,156 @@ async function topviewDemo(b) {
   }
 }
 
+// ---------------------------------------------------------------- 17. Thermometer: Show me plans, Try it (drag the red line), the hops animated
+async function thermometerDemo(b) {
+  if (!KEYS.includes('thermometer')) return;
+  console.log('17. Thermometer Show me plans (read by the mark value, colour to, warmer / colder, the difference, compare, below zero, a counting pattern), Try it, the hops animated');
+  const { ctx, p } = await open(b); await tool(p, 'thermometer');
+  const TH = (min, max, step, value, o = {}) => Object.assign({ k: 'thermometer', min, max, step, unit: '°C', value }, o);
+  // [text, answer (as written), set-up, want: { kind, n, last, eq (the answer in the strip), lab } or null (no plan)]
+  const CASES = [
+    // the real g1-temperature problems (their words as the page gives them)
+    ['Read the thermometer. 01020°C 1 mark = °C', '2 · 14 °C', TH(0, 20, 2, 14), { kind: 'read', n: 3, last: 'From 10, count on by 2: 12, 14. It is 14 °C.', eq: ['2', '14'], lab: 10 }],
+    ['Read the thermometer. 01020304050°C It is °C.', '35 °C', TH(0, 50, 5, 35), { kind: 'read', n: 3, last: '35 is the mark halfway between 30 and 40. It is 35 °C.', eq: ['35'], lab: 10 }],
+    ['Read the thermometer. 020406080100°C It is °C.', '70 °C', TH(0, 100, 10, 70), { kind: 'read', n: 3, last: 'It is 70 °C.', eq: ['70'], lab: 20 }],
+    ['★Read the thermometer.', '', TH(0, 20, 1, 9), { kind: 'read', n: 3, last: 'From 5, count on by 1: 6, 7, 8, 9. It is 9 °C.', eq: ['9'], lab: 5 }],
+    ['★Read the thermometer.', '', TH(0, 50, 10, 40), { kind: 'read', n: 2, last: 'The red line stops at 40. It is 40 °C.', eq: ['40'], lab: 10 }],
+    ['Hamad says: “It is 35 °C.” Circle True or False. Explain. 010203040°C True False It is °C.', 'False. Each mark is 2. It is 38 °C.', TH(0, 40, 2, 38), { kind: 'read', n: 3, last: 'It is 38 °C. Not 35: False.', eq: ['False'] }],
+    ['Reem says: “The red line is between 18 and 20, so it is 19 °C.” Circle True or False. 02468101214161820°C True False', 'True', TH(0, 20, 1, 19), { kind: 'read', n: 3, last: 'Reem is right: True.', eq: ['True'], lab: 2 }],
+    ['Color the thermometer to show 30 °C. 01020304050°C', 'Red line to 30 °C', TH(0, 50, 5, 30), { kind: 'color', n: 2, last: 'Start at the bulb. Color up to 30.', eq: [] }],
+    ['Color the thermometer to show 45 °C. 01020304050°C', 'Red line to 45 °C', TH(0, 50, 5, 45), { kind: 'color', n: 3, last: 'Color up to 45.', eq: [] }],
+    ['It is 12 °C. It gets 5 °C warmer. Find the new temperature. °C', '17 °C', TH(0, 20, 1, 12, { value2: 5 }), { kind: 'change', n: 3, last: 'Go up 5 marks: 13, 14, 15, 16, 17. It is 17 °C.', eq: ['17'] }],
+    ['It is 17 °C. It gets 3 °C colder. Find the new temperature. °C', '14 °C', TH(10, 20, 1, 17, { value2: -3 }), { kind: 'change', n: 3, last: 'Go down 3 marks: 16, 15, 14. It is 14 °C.', eq: ['14'] }],
+    ['It is 32 °C in Doha. It is 14 °C in London. How much warmer is Doha?', '', TH(0, 40, 2, 14, { value2: 18 }), { kind: 'diff', n: 3, last: '6 + 12 = 18.', eq: ['18'] }],
+    ['Which is warmer? Circle A or B. 0102030°CA0102030°CB', 'B (24 °C is warmer than 18 °C)', TH(0, 30, 2, 24), { kind: 'cmp', n: 2, last: 'B is warmer.', eq: ['B'] }],
+    ['Which temperature is the coldest? Circle it. a) 25 °Cb) 9 °Cc) 31 °C', 'b) 9 °C', TH(0, 40, 5, 9), { kind: 'cmp', n: 2, last: 'b) 9 °C is the coldest.', eq: ['b) 9 °C'] }],
+    ['Which is greater, 25 or 18?', '', TH(0, 30, 1, 25), { kind: 'cmp', n: 2, last: '25 is greater.', eq: ['25'] }],
+    ['10, 20, 30, , 50 10203050', '', TH(0, 50, 10, 40), { kind: 'seq', n: 2, last: '30 and 10 more is 40.', eq: ['40'] }],
+    // Grade 4: below zero (G), and a change across 0
+    ['Which is colder, −2 °C or −5 °C?', '', TH(-10, 5, 1, -5), { kind: 'cmp', n: 2, last: '−5 is less than −2.', eq: ['−5'] }],
+    ['It is 3 °C. It gets 5 °C colder. Find the new temperature.', '−2 °C', TH(-10, 10, 1, 3, { value2: -5 }), { kind: 'change', n: 3, last: 'Go down 5 marks: 2, 1, 0, −1, −2. It is −2 °C.', eq: ['−2'] }],
+    // no plan: the plan would not land on the problem's answer, or the problem does not say
+    ['Read the thermometer.', '15 °C', TH(0, 20, 2, 14), null],
+    ['Which is warmer? Circle A or B.', '', TH(0, 30, 2, 24), null],
+    ['It is 12 °C. It gets 5 °C colder. Find the new temperature.', '', TH(0, 20, 1, 12, { value2: 5 }), null],
+    ['It is 32 °C in Doha. It is 14 °C in London. How much warmer is Doha?', '20 °C', TH(0, 40, 2, 14, { value2: 18 }), null],
+    ['Hamad says: “It is 38 °C.” Circle True or False.', 'False', TH(0, 40, 2, 38), null],
+    ['Color the thermometer to show 25 °C.', '', TH(0, 50, 5, 30), null],
+    ['Draw a picture of a hot day.', '', TH(0, 50, 5, 30), null],
+  ];
+  for (const [text, answer, cfg, want] of CASES) {
+    const r = await p.evaluate(([text, answer, cfg]) => {
+      const TK = window.AwsajTK, d = TK.defs.thermometer, P = { text, ex: TK.probExpr(text), ans: (answer.match(/[−-]?\d+(?:\.\d+)?/g) || []).map(x => +x.replace('−', '-')), gives: [], answer };
+      const S0 = d.init(cfg, {}); S0.col = {}; S0.ink = [];
+      const c = { start: JSON.stringify(S0), s: S0, mode: 'show' }, plan = d.demo(c, P); if (!plan) return { plan: null };
+      const S = JSON.parse(JSON.stringify(S0)), pics = [];
+      plan.steps.forEach(st => { st.run && st.run(S); pics.push(JSON.parse(JSON.stringify(S.dm || null))); });
+      const txt = h => { const e = document.createElement('div'); e.innerHTML = h; return e.textContent.replace(/\s+/g, ' ').trim(); };
+      const says = plan.steps.map(st => txt(st.say)), F = pics[0], L = pics[pics.length - 1];
+      const eqA = on => { const e = document.createElement('div'); e.innerHTML = plan.eq(on); return [...e.querySelectorAll('.eq-a')].map(x => x.textContent); };
+      const echo = (() => { const e = document.createElement('div'); e.innerHTML = plan.steps[plan.steps.length - 1].say; const x = e.querySelector('.dm-echo'); return x ? x.textContent.replace(/^\s*Class echo\s*/, '').trim() : ''; })();
+      // nothing gives the answer away before its step: no readout, no blue answer in the words, the hidden label stays hidden
+      const early = pics.slice(0, -1).some(V => V.ro != null || V.box || (V.dif && V.dif.sum)) || plan.steps.slice(0, -1).some(st => /dm-a/.test(st.say) && !/1 mark =/.test(txt(st.say)));
+      return { plan: true, kind: plan.kind, n: says.length, says, last: says[says.length - 1], eq0: eqA(false), eq1: eqA(true), lab: L.sc && L.sc.lab, early, echo,
+        dots: says.some(x => /\.\./.test(x)), anim: plan.steps.slice(1).every(st => typeof st.anim === 'function'), roLast: L.ro != null || !!L.box || L.level != null || !!(L.dif && L.dif.sum) };
+    }, [text, answer, cfg]);
+    const tag = `thermometer "${text.slice(0, 46)}" (${cfg.value}${cfg.value2 != null ? ', ' + cfg.value2 : ''})`;
+    if (!want) { ok(!r.plan, `${tag}: no Show me plan`); continue; }
+    ok(r.plan, `${tag}: Show me has a plan`); if (!r.plan) continue;
+    ok(r.kind === want.kind, `${tag}: ${want.kind} (${r.kind})`);
+    ok(r.n === want.n, `${tag}: ${want.n} steps (${r.n}: ${r.says.join(' / ').slice(0, 260)})`);
+    ok(r.last.includes(want.last) && /Why\?/.test(r.last) && /Class echo/.test(r.last), `${tag}: the last step says "${want.last}" with Why and Class echo ("${r.last}")`);
+    ok(r.echo && r.echo.split(/[.!?]/).every(ch => ch.trim().split(/\s+/).filter(Boolean).length <= 7), `${tag}: the Class echo is plain, at most 7 words a chunk ("${r.echo}")`);
+    ok(!r.dots, `${tag}: no double full stops`);
+    ok(!r.eq0.length && JSON.stringify(r.eq1) === JSON.stringify(want.eq), `${tag}: the strip's answer boxes are empty, then ${JSON.stringify(want.eq)} in blue (${JSON.stringify(r.eq0)} -> ${JSON.stringify(r.eq1)})`);
+    ok(!r.early && r.roLast, `${tag}: the answer shows only at the last step`);
+    if (want.lab) ok(r.lab === want.lab, `${tag}: labels every ${want.lab} (${r.lab})`);
+    ok(r.anim, `${tag}: each step after the first animates from the step before`);
+  }
+  // Try it on the live tool: colour to 45 by dragging the round handle (a gentle hint at 40), read by picking, tap the warmer one,
+  // the difference (two drags, then the total), no plan: the free red line
+  const cfgP = async (cfg, P) => p.evaluate(async ([C, cfg, P]) => {
+    const c = eval(C)('thermometer'), d = c.def, sleep = ms => new Promise(r => setTimeout(r, ms));
+    const S = d.init(cfg, c); S.col = {}; S.ink = []; Object.keys(c.s).forEach(k => delete c.s[k]); Object.assign(c.s, S);
+    c.start = JSON.stringify(c.s); c.dplan = d.demo(c, P); c.stp = null; c.mode = 'try'; c.draw(); await sleep(80);
+    window.__thMsgs = []; if (!c.__t0) { c.__t0 = c.toast; c.toast = m => { window.__thMsgs.push(m); c.__t0(m); }; }
+    return d.summary(c);
+  }, [C, cfg, P]);
+  // the screen point of a value on the scale (the handle's x)
+  const ptOf = v => p.evaluate(([C, v]) => {
+    const c = eval(C)('thermometer'), sv = c.svg(), m = sv.getScreenCTM(), H = c._tryH, cd = c._tryCd || { h: 0 }, yb = H - 124 - cd.h, yt = 52, s = c.s;
+    const g = sv.querySelector('[data-drag] circle'), x = +g.getAttribute('cx') + (c.W - 440) / 2, y = yb - (v - s.min) / (s.max - s.min) * (yb - yt);
+    return [m.a * x + m.e, m.d * y + m.f];
+  }, [C, v]);
+  const handleAt = () => p.evaluate(([C]) => { const el = eval(C)('thermometer').v.box.querySelector('[data-drag] circle'); if (!el) return null; const r = el.getBoundingClientRect(); return [r.left + r.width / 2, r.top + r.height / 2]; }, [C]);
+  const drag = async v => { const a = await handleAt(); const z = await ptOf(v); if (!a) return false; await p.mouse.move(a[0], a[1]); await p.mouse.down(); await p.mouse.move(a[0], a[1] - 30); for (let i = 1; i <= 8; i++) await p.mouse.move(a[0], a[1] - 30 + (z[1] - a[1] + 30) * i / 8); await p.mouse.up(); await p.waitForTimeout(120); return true; };
+  const state = () => p.evaluate(([C]) => { const c = eval(C)('thermometer'), d = c.def; return Object.assign(d.summary(c), { card: [...c.v.box.querySelectorAll('svg text')].map(x => x.textContent).join(' '), strip: c.v.mrow.textContent, msgs: (window.__thMsgs || []).slice(), picks: [...c.root.querySelectorAll('[data-ck="pick"] button[data-cv]')].map(x => x.dataset.cv) }); }, [C]);
+  const pick = v => p.evaluate(async ([C, v]) => { const c = eval(C)('thermometer'); const bt = [...c.root.querySelectorAll('[data-ck="pick"] button[data-cv]')].find(x => x.dataset.cv === String(v)); if (bt) bt.click(); await new Promise(r => setTimeout(r, 100)); return !!bt; }, [C, v]);
+  const tapTh = i => p.evaluate(async ([C, i]) => { const c = eval(C)('thermometer'), el = c.v.box.querySelector(`[data-th="${i}"]`); if (el) c.def.tap(c, el, el.getBoundingClientRect()); await new Promise(r => setTimeout(r, 80)); return !!el; }, [C, i]);
+  // colour to 45
+  let s0 = await cfgP(TH(0, 50, 5, 45), { text: 'Color the thermometer to show 45 °C.', ans: [45], gives: [], answer: 'Red line to 45 °C' });
+  let st = await state();
+  const c1 = [s0.kind, /Step 1 of 1: Drag the top of the red line up to 45/.test(st.card), !!(await handleAt()), !/45 °C/.test(st.card.replace('up to 45', ''))];
+  await drag(40); const w1 = await state();
+  await drag(45); const r1 = await state();
+  ok(c1[0] === 'color' && c1[1] && c1[2], `thermometer Try it colour to 45: the step card and the round handle (${c1.join(', ')})`);
+  ok(!w1.done && w1.lv === 40 && w1.hint === '40 is close. Go up 1 more mark.' && /40 is close\. Go up 1 more mark\./.test(w1.card), `thermometer Try it: a drag to 40 snaps to the mark and gets a gentle hint (${w1.lv}, "${w1.hint}")`);
+  ok(r1.done && r1.lv === 45 && /Yes!/.test(r1.card) && !r1.hint, `thermometer Try it: a drag to 45 is right: "Yes!" (${r1.lv}, ${r1.done})`);
+  // read: pick the mark value (a wrong pick gets a toast), then the temperature
+  s0 = await cfgP(TH(0, 20, 2, 14), { text: 'Read the thermometer. 01020°C 1 mark = °C', ans: [2, 14], gives: [], answer: '2 · 14 °C' });
+  st = await state();
+  const p1 = [st.pick, st.picks.join(','), /Step 1 of 2/.test(st.card), !/14 °C/.test(st.card)];
+  await pick(1); const pw = await state(); await pick(2); const p2 = await state(); await pick(14); const p3 = await state();
+  ok(p1[0] === 'mark' && p1[1].split(',').includes('2') && p1[2] && p1[3], `thermometer Try it read: step 1 picks the mark value, no answer shown (${p1.join(' | ')})`);
+  ok(pw.st === 1 && pw.msgs.length > 0, `thermometer Try it read: "1 mark = 1" gets a toast, stays on step 1 (${pw.msgs.join(' | ')})`);
+  ok(p2.st === 2 && p2.pick === 'read' && p2.picks.includes('14') && p3.done && /Yes!/.test(p3.card) && /14/.test(p3.strip), `thermometer Try it read: step 2 picks 14 °C, done, the strip shows it (${p2.st}, ${p2.picks}, ${p3.done})`);
+  // compare: tap the warmer one
+  s0 = await cfgP(TH(0, 30, 2, 24), { text: 'Which is warmer? Circle A or B.', ans: [24, 18], gives: [], answer: 'B (24 °C is warmer than 18 °C)' });
+  await tapTh(0); const t1 = await state(); await tapTh(1); const t2 = await state();
+  ok(s0.kind === 'cmp' && !t1.done && /Look again/.test(t1.hint) && t2.done && /Yes!/.test(t2.card), `thermometer Try it compare: A gets a hint, B is right (${t1.hint} / ${t2.done})`);
+  // the difference: drag 14 -> 20, 20 -> 32, pick 18
+  s0 = await cfgP(TH(0, 40, 2, 14, { value2: 18 }), { text: 'It is 32 °C in Doha. It is 14 °C in London. How much warmer is Doha?', ans: [], gives: [], answer: '' });
+  await drag(20); const d1 = await state(); await drag(32); const d2 = await state(); await pick(18); const d3 = await state();
+  ok(s0.kind === 'diff' && d1.st === 2 && d2.st === 3 && d2.pick === 'diff' && d3.done, `thermometer Try it difference: drag to the ten, drag on, pick 18 (${d1.st}, ${d2.st}, ${d2.pick}, ${d3.done})`);
+  // colder: drag down 3 marks
+  s0 = await cfgP(TH(10, 20, 1, 17, { value2: -3 }), { text: 'It is 17 °C. It gets 3 °C colder. Find the new temperature.', ans: [14], gives: [], answer: '14 °C' });
+  await drag(15); const k1 = await state(); await drag(14); const k2 = await state();
+  ok(s0.kind === 'change' && !k1.done && /15 is close\. Go down 1 more mark\./.test(k1.hint) && k2.done, `thermometer Try it colder: 15 gets "Go down 1 more mark", 14 is right (${k1.hint} / ${k2.done})`);
+  // no plan: the free red line
+  s0 = await cfgP(TH(0, 50, 5, 30), { text: 'Draw a picture of a hot day.', ans: [], gives: [], answer: '' });
+  await drag(25); const f1 = await state();
+  ok(s0.free && f1.lv === 25 && /25 °C/.test(f1.card), `thermometer no plan: the free thermometer, the red line drags to 25 (${f1.lv})`);
+  ok(!p.errs.length, `thermometer plans: no console errors (${p.errs.join(' | ').slice(0, 200)})`);
+  await p.evaluate(([C]) => { const c = eval(C)('thermometer'); if (c.__t0) c.toast = c.__t0; c.dplan = null; c.reset(); }, [C]);
+  await ctx.close();
+  // the hops draw themselves and the red line slides in Show me (Web Animations); with reduced motion nothing moves
+  for (const rm of [false, true]) {
+    const o = await open(b, { rm }); await tool(o.p, 'thermometer');
+    const a = await o.p.evaluate(async ([C]) => {
+      const c = eval(C)('thermometer'), d = c.def, sleep = ms => new Promise(r => setTimeout(r, ms));
+      const S = d.init({ k: 'thermometer', min: 10, max: 20, step: 1, value: 17, value2: -3, unit: '°C' }, c); S.col = {}; S.ink = []; Object.keys(c.s).forEach(k => delete c.s[k]); Object.assign(c.s, S);
+      c.start = JSON.stringify(c.s); c.dplan = d.demo(c, { text: 'It is 17 °C. It gets 3 °C colder. Find the new temperature.', ans: [14], gives: [], answer: '14 °C' }); c.stp = null; c.mode = 'try'; c.draw(); await sleep(60);
+      const sw = c.v.mrow.querySelector('[data-mode="show"]'); if (sw) sw.click(); await sleep(120);
+      const nx = () => c.v.dm.querySelector('[data-dm="next"]');
+      if (nx()) nx().click(); await sleep(150);
+      if (nx()) nx().click(); await sleep(200);
+      const run = () => document.getAnimations().filter(x => x.playState === 'running');
+      const liq = c.v.box.querySelector('.th-liq'), arc = c.v.box.querySelector('.th-hop .th-arc');
+      const mid = { anims: run().length, liq: !!(liq && liq.getAnimations().length), arc: !!(arc && arc.getAnimations().length), hops: c.v.box.querySelectorAll('.th-hop').length, last: !!c.s.all };
+      await sleep(2800);
+      const fin = { anims: run().length };
+      return { sw: !!sw, mid, fin };
+    }, [C]);
+    const tag = `thermometer Show me${rm ? ' (reduced motion)' : ''}`;
+    if (!rm) {
+      ok(a.sw && a.mid.anims > 0 && a.mid.liq && a.mid.arc && a.mid.hops >= 1 && a.mid.last, `${tag}: the hops down the tube draw themselves and the red line slides down (${JSON.stringify(a.mid)})`);
+      ok(a.fin.anims === 0, `${tag}: then it rests (${JSON.stringify(a.fin)})`);
+    } else ok(a.sw && a.mid.anims === 0 && a.mid.hops >= 1 && a.mid.last, `${tag}: nothing moves, each step shows at once (${JSON.stringify(a.mid)})`);
+    ok(!o.p.errs.length, `${tag}: no console errors (${o.p.errs.join(' | ').slice(0, 200)})`);
+    await o.ctx.close();
+  }
+}
+
 // ---------------------------------------------------------------- screenshots for Tim (1366 x 768, normal and A+ x2)
 async function shots(b) {
   if (!SHOTS) return;
@@ -1285,7 +1438,7 @@ async function shots(b) {
 (async () => {
   const t0 = Date.now();
   const b = await chromium.launch();
-  try { await frame(b); await load(b); await steps(b); await clearBtn(b); await bundlesDemo(b); await cubeDemo(b); await stickDemo(b); await barBuilderDemo(b); await compareDemo(b); await mixedFracDemo(b); await timelineDemo(b); await topviewDemo(b); await shots(b); } finally { await b.close(); }
+  try { await frame(b); await load(b); await steps(b); await clearBtn(b); await bundlesDemo(b); await cubeDemo(b); await stickDemo(b); await barBuilderDemo(b); await compareDemo(b); await mixedFracDemo(b); await timelineDemo(b); await topviewDemo(b); await thermometerDemo(b); await shots(b); } finally { await b.close(); }
   console.log(`\n${passes} passed, ${fails} failed (${Math.round((Date.now() - t0) / 1000)} s)`);
   if (fails) { console.log(failList.map(x => ' - ' + x).join('\n')); process.exit(1); }
 })();
