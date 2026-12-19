@@ -48,6 +48,23 @@ const solve = {
     H.ok(H.num(f[2]) === a && H.num(f[3]) === b, 'cb_powers: the box multiplies by the same powers of 10');
     return { correct: [circle(p, H, 'cb_powers', a * b === c, yn)], answer: [H.fmt(n * a * b)], score: [Math.log10(a * b), H.digits(n)] };
   },
+  cb_next(p, H) {
+    let m = /^Tiny counts in 50s: \u201c([\d,]+), ([\d,]+), ([\d,]+), ([\d,]+)\.\u201d$/.exec(p.story);
+    if (m) {
+      const yn = askTF(p, H, 'cb_next'), a = [1, 2, 3].map((i) => H.num(m[i])), claim = H.num(m[4]);
+      H.ok(a[1] - a[0] === 50 && a[2] - a[1] === 50, 'cb_next fifty: the count goes up in 50s');
+      H.ok(p.frame === 'After ' + m[3] + ' comes [].', 'cb_next fifty: the box');
+      const nx = a[2] + 50, c = a[2];
+      const kind = c % 50 ? 4 : c === 950 ? 3 : c >= 550 ? 2 : c % 100 ? 1 : 0;
+      return { correct: [circle(p, H, 'cb_next', claim === nx, yn)], answer: [H.fmt(nx)], score: [kind] };
+    }
+    const yn = askTF(p, H, 'cb_next');
+    m = /^After (\d+) comes (\d+)$/.exec(quoteOf(p, H, 'cb_next'));
+    H.ok(!!m, 'cb_next: After x comes y');
+    const x = +m[1];
+    H.ok(p.frame === 'After ' + m[1] + ' comes [].', 'cb_next: the box');
+    return { correct: [circle(p, H, 'cb_next', +m[2] === x + 1, yn)], answer: [String(x + 1)], score: [x <= 18 ? 0 : x < 50 ? 1 : x < 99 ? 2 : 3] };
+  },
   cb_calc(p, H) {
     const yn = askTF(p, H, 'cb_calc'), c = quoteOf(p, H, 'cb_calc');
     let m;
@@ -142,7 +159,8 @@ const PARAMS = {
   cb_units: [{ form: 'tens' }, { form: 'tens', ask: 'yesno' }, { form: 'groups', grades: 'G1 G2' }, { form: 'flex', grades: 'G1 G2' }, { form: 'order', ask: 'yesno', grades: 'G2' }, { form: 'ones', ask: 'yesno', grades: 'G2' }],
   cb_count: [{}, { ask: 'yesno' }],
   cb_midpoint: [{}, { ask: 'yesno' }],
-  cb_words: [{}, { ask: 'yesno' }]
+  cb_words: [{}, { ask: 'yesno' }],
+  cb_next: [{ grades: 'K G1' }, { ask: 'yesno', grades: 'K G1' }, { grades: 'G2' }, { ask: 'yesno', grades: 'G2' }, { tier: 2, grades: 'K' }, { ask: 'yesno', tier: 3, grades: 'G2' }]
 };
 function extra(H) {
   for (const t of Object.keys(PARAMS)) {

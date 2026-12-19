@@ -407,4 +407,67 @@
       { label: 'G2, three hundred four', params: { grade: 'G2', tier: 2, ask: 'yesno' }, values: { n: 304, wrong: 3004, why: 'wrote 300 and then 4 side by side', truth: false }, src: 'Grade 2 · Read and write numbers to 1,000 · You Do 10: "Tiny writes three hundred four as 3004. Is Tiny right?" three hundred four = []' },
       { label: 'G5, one million, seventy thousand, twelve', params: { grade: 'G5', tier: 2 }, values: { n: 1070012, wrong: 1700012, why: 'wrote 70 as 700. Seventy thousand is written 070', truth: false }, src: 'Grade 5 · Read and write numbers to 10,000,000 · You Do 9: "Ali writes one million, seventy thousand, twelve as 1,700,012." Write the correct number.' }]
   });
+
+  // ======================================================================== cb_next
+  // form 'after' (K, G1): "After 79 comes 90." [] = After 79 comes []. (wrong: the ten after that, 7 tens and 10
+  // ones written 710, back to the start of the ten; in the teens one number skipped)
+  // form 'fifty' (G2): Tiny counts in 50s: "850, 900, 950, 100." [] = After 950 comes []. (wrong: 1,000 written 100,
+  // 5 added, not 50, or 100 added)
+  var NX = { after: [{ band: 0, simple: 1 }, { band: 1, simple: 1 }, { band: 2, simple: 1 }, { band: 3, simple: 1 }],
+    fifty: [{ kind: 0, simple: 1 }, { kind: 1, simple: 1 }, { kind: 2, simple: 1 }, { kind: 3, simple: 1 }, { kind: 4, simple: 1 }] };
+  Regen.register('cb_next', {
+    label: 'True or False, then write: the next number', grades: ['K', 'G1', 'G2'], defaults: {},
+    tiers: function (P) {
+      if (P.grade === 'G2' || P.form === 'fifty') return NX.fifty.map(function (t) { return Object.assign({}, t); });
+      return NX.after.filter(function (t) { return P.grade === 'G1' ? t.band >= 1 : true; }).map(function (t) { return Object.assign({}, t); });
+    },
+    defaultTier: defTier(function (P, list) { return P.tier != null ? P.tier : P.grade === 'G2' ? 2 : 1; }),
+    pick: function (r, t, P) {
+      var truth = coin(r);
+      if (P.grade === 'G2' || P.form === 'fifty') {
+        var c;
+        for (var tries = 0; tries < 200; tries++) {
+          c = t.kind === 3 ? 950 : t.kind === 4 ? ri(r, 3, 17) * 50 + pick(r, [10, 20, 30, 40]) : t.kind === 2 ? ri(r, 11, 18) * 50 : ri(r, 3, 9) * 50;
+          if (t.kind === 0 && c % 100) continue;
+          if (t.kind === 1 && c % 100 === 0) continue;
+          break;
+        }
+        var ws = [{ w: c + 5, why: 'added 5, not 50' }, { w: c + 100, why: 'added 100, not 50' }];
+        if (c === 950) ws = [{ w: 100, why: 'wrote 1,000 as 100' }, { w: 1050, why: 'added 100, not 50' }];
+        var w = pick(r, ws);
+        return { c: c, wrong: w.w, why: w.why, truth: truth };
+      }
+      var x;
+      if (t.band === 0) x = ri(r, 11, 18);
+      else if (t.band === 1) x = ri(r, 1, 4) * 10 + 9;
+      else if (t.band === 2) x = ri(r, 5, 8) * 10 + 9;
+      else x = P.grade === 'K' ? 99 : pick(r, [99, 109]);   // K counts to 100
+      var opts = t.band === 0 ? [{ w: x + 2, why: 'skipped a number' }, { w: x - 1, why: 'said the number before' }]
+        : x >= 99 ? [{ w: x === 99 ? 1000 : 200, why: x === 99 ? 'wrote one hundred as 1000' : 'went to the next hundred, not the next ten' }, { w: (x + 1) + 10, why: 'went one ten too far' }]
+        : [{ w: x + 11, why: 'went to the ten after that' }, { w: Number(String(Math.floor(x / 10)) + '10'), why: 'wrote ' + Math.floor(x / 10) + ' tens and 10 ones as ' + Math.floor(x / 10) + '10' }, { w: x - 9, why: 'went back to the start of the ten' }];
+      var o = pick(r, opts);
+      return { x: x, wrong: o.w, why: o.why, truth: truth };
+    },
+    build: function (v, P) {
+      if (v.c != null) {
+        var seq = [v.c - 100, v.c - 50, v.c], nx = v.c + 50, shown = v.truth ? nx : v.wrong;
+        return claimForm(P, {
+          story: 'Tiny counts in 50s: \u201c' + seq.map(fmt).join(', ') + ', ' + fmt(shown) + '.\u201d', truth: v.truth, right: 'after ' + fmt(v.c) + ' comes ' + fmt(nx), why: v.why,
+          work: [st('Each step adds 50.', fmt(seq[0]) + ' + 50 = ' + fmt(seq[1]), 'Check the step: 50 more each time.'),
+            st('Add 50 to the last number.', fmt(v.c) + ' + 50 = ' + fmt(nx), 'The next number is ' + fmt(nx) + '.')],
+          frame: 'After ' + fmt(v.c) + ' comes [].', ans: [fmt(nx)], meta: { c: v.c }
+        });
+      }
+      var x = v.x, n = x + 1, c2 = v.truth ? n : v.wrong;
+      return claimForm(P, {
+        claim: 'after ' + x + ' comes ' + c2, truth: v.truth, right: 'after ' + x + ' comes ' + n, why: v.why,
+        work: [st('Count on 1 from ' + x + '.', x + ' + 1 = ' + n, x % 10 === 9 ? 'After 9 ones comes a new ten.' : 'Say the next number.'),
+          st('The number after ' + x + ' is ' + n + '.', String(n), x + ', ' + n + '.')],
+        frame: 'After ' + x + ' comes [].', ans: [String(n)], meta: { x: x }
+      });
+    },
+    demo: [
+      { label: 'K, after 79', params: { grade: 'K', tier: 2 }, values: { x: 79, wrong: 90, why: 'went to the ten after that', truth: false }, src: 'KG · Count from 50 to 100 · Exit ticket 2: "Noor says: After 79 comes 90." Circle True or False. After 79 comes []' },
+      { label: 'G2, counting in 50s to 1,000', params: { grade: 'G2', ask: 'yesno', tier: 3 }, values: { c: 950, wrong: 100, why: 'wrote 1,000 as 100', truth: false }, src: 'Grade 2 · Count in 50s · You Do 10: "Tiny counts in 50s: 850, 900, 950, 100. Is Tiny right?" After 950 comes []' }]
+  });
 })(typeof window !== 'undefined' ? window : this);
