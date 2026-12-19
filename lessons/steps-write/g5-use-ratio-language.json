@@ -15,5 +15,52 @@
    "15: 1, 3, 5, 15."
   ],
   "answer": "A common factor of 10 and 15 is 5."
+ },
+ "warm-3": {
+  "goal": "We find: the greater number, 0.8 or 0.75.",
+  "steps": [
+   "Write 0 in the empty places: 0.80. Now both have 2 decimal places.",
+   "Both have 0 ones. Compare the tenths: 8 and 7.",
+   "8 is greater than 7.",
+   "So 0.8 is greater. Circle 0.8."
+  ],
+  "why": "A 0 at the end does not change a decimal. The first different column decides: 8 tenths is more than 7 tenths.",
+  "say": [
+   "Start at the left.",
+   "First different column: the tenths.",
+   "0.8 is greater."
+  ],
+  "answer": "0.8 is the greater number."
+ },
+ "warm-0": {
+  "goal": "We find: 72 ÷ 8 = ?",
+  "steps": [
+   "Count up in 8s to 72: 8, 16, 24, 32, 40, 48, 56, 64, 72.",
+   "Count the jumps: 9.",
+   "So 72 ÷ 8 = 9."
+  ],
+  "why": "9 × 8 = 72.",
+  "say": [
+   "How many 8s in 72?",
+   "72 ÷ 8 = 9."
+  ],
+  "answer": "72 ÷ 8 = 9."
+ },
+ "warm-2": {
+  "goal": "We find: 6,750 rounded to the nearest 1,000.",
+  "steps": [
+   "6,750 is between 6,000 and 7,000.",
+   "Mark halfway: 6,500.",
+   "6,750 is after halfway.",
+   "6,750 is nearer 7,000 than 6,000.",
+   "So 6,750 rounds to 7,000."
+  ],
+  "why": "6,750 is after halfway, 6,500, so it is nearer 7,000.",
+  "say": [
+   "6,750 is between 6,000 and 7,000.",
+   "It is after halfway.",
+   "6,750 rounds to 7,000."
+  ],
+  "answer": "6,750 rounds to 7,000."
  }
 }

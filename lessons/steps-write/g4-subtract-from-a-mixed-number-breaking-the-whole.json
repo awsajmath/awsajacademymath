@@ -32,5 +32,36 @@
    "Circle 12 and 24."
   ],
   "answer": "12 and 24 are multiples of 6."
+ },
+ "warm-0": {
+  "goal": "We find: 7 × 8 = ?",
+  "steps": [
+   "Count in 8s, 7 times: 8, 16, 24, 32, 40, 48, 56.",
+   "That is 7 jumps.",
+   "So 7 × 8 = 56."
+  ],
+  "why": "7 jumps of 8 land on 56.",
+  "say": [
+   "Count in 8s, 7 times.",
+   "7 × 8 = 56."
+  ],
+  "answer": "7 × 8 = 56."
+ },
+ "warm-3": {
+  "goal": "We find: 6,482 rounded to the nearest 1,000.",
+  "steps": [
+   "6,482 is between 6,000 and 7,000.",
+   "Mark halfway: 6,500.",
+   "6,482 is before halfway.",
+   "6,482 is nearer 6,000 than 7,000.",
+   "So 6,482 rounds to 6,000."
+  ],
+  "why": "6,482 is before halfway, 6,500, so it is nearer 6,000.",
+  "say": [
+   "6,482 is between 6,000 and 7,000.",
+   "It is before halfway.",
+   "6,482 rounds to 6,000."
+  ],
+  "answer": "6,482 rounds to 6,000."
  }
 }

@@ -107,7 +107,7 @@
   "say": [
    "12:00 and after is p.m.",
    "12:30 is 12:30 p.m.",
-   "Dani is not right."
+   "Dalal is not right."
   ],
   "answer": "False. 12:30 is 12:30 p.m."
  },
@@ -308,5 +308,19 @@
    "Subtract 12 only from 13."
   ],
   "answer": "09:00 is 9:00 a.m. Subtract 12 only when the hour is 13 or more."
+ },
+ "warm-0": {
+  "goal": "We find: 9 × 4 = ?",
+  "steps": [
+   "Count in 4s, 9 times: 4, 8, 12, 16, 20, 24, 28, 32, 36.",
+   "That is 9 jumps.",
+   "So 9 × 4 = 36."
+  ],
+  "why": "9 jumps of 4 land on 36.",
+  "say": [
+   "Count in 4s, 9 times.",
+   "9 × 4 = 36."
+  ],
+  "answer": "9 × 4 = 36."
  }
 }

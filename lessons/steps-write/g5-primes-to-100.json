@@ -332,5 +332,34 @@
    "30 = 2 × 3 × 5."
   ],
   "answer": "30 = 2 × 3 × 5."
+ },
+ "warm-2": {
+  "goal": "We find: the smallest number, 0.5, 0.45 or 0.54.",
+  "steps": [
+   "Write 0 in the empty places: 0.50. Now each has 2 decimal places.",
+   "The ones are the same. Compare the tenths: 5, 4 and 5.",
+   "So 0.45 is the smallest. Circle 0.45."
+  ],
+  "why": "Start at the left. The first column that is different decides.",
+  "say": [
+   "Line up the digits.",
+   "Start at the left.",
+   "0.45 is the smallest."
+  ],
+  "answer": "0.45 is the smallest number."
+ },
+ "warm-0": {
+  "goal": "We find: 8 × 6 = ?",
+  "steps": [
+   "Count in 6s, 8 times: 6, 12, 18, 24, 30, 36, 42, 48.",
+   "That is 8 jumps.",
+   "So 8 × 6 = 48."
+  ],
+  "why": "8 jumps of 6 land on 48.",
+  "say": [
+   "Count in 6s, 8 times.",
+   "8 × 6 = 48."
+  ],
+  "answer": "8 × 6 = 48."
  }
 }

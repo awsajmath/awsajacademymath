@@ -1,544 +1,62 @@
-# area-rectangles: problem list for L5 (Write it pass)
+# area-rectangles: the problems (L6 type 24)
 
-92 problems in 32 lessons (by grade: G2 5, G3 43, G4 30, G5 14). Template: lessons/player/cpa_types.js, area-rectangles (last in T). Each line: lesson, problem id, mode, problem text, then the Make it (M) and See it (S) steps.
+156 problems after the Fable design check fixes (built 18 Dec by the L6 builder from 48ed084002 as 136; fixed 18 Dec from 54817816a6): G3 81, G4 44, G5 31. Modes: line 72, quick 40, full 28, pill 16.
+Kinds: quick 40, rect 36 (+ rect-perimeter 9), split 20, compare 16, count 12, pick 9, cut 4, more 3, miss-perimeter 3, halves 2, miss 1, list 1.
+CATALOG.md counted 295 area problems; the rest are declined (below) or wait on the times-table-array HOLD.
 
+The template is the last in the list, so it only sees problems no other type takes. Grades 3 to 5 only.
 
-## g2-partition-a-rectangle-into-rows-and-columns-of-squares
-- **ido-0** (full): Count the rows. Count the squares in one row. Count all the squares. ___ rows ___ in each row ___ squares
-  - M: Make the rectangle with square tiles. Put the tiles in rows.
-  - M: Count the tiles in 1 row. Count the rows.
-  - S: Count the squares in the top row.
-  - S: Count the rows. Every row has the same number of squares.
-  - S: Add the squares in each row.
-  - S: So write the area: the number of squares.
-- **wedo-0** (full): Count the rows. Count the squares in one row. Count all the squares. rows in each row squares
-  - M: Make the rectangle with square tiles. Put the tiles in rows.
-  - M: Count the tiles in 1 row. Count the rows.
-  - S: Count the squares in the top row.
-  - S: Count the rows. Every row has the same number of squares.
-  - S: Add the squares in each row.
-  - S: So write the area: the number of squares.
-- **youdo-0** (line): ★ Count the rows. Count the squares in one row. Count all the squares. rows in each row squares
-  - M: Make the rectangle with square tiles. Put the tiles in rows.
-  - M: Count the tiles in 1 row. Count the rows.
-  - S: Count the squares in the top row.
-  - S: Count the rows. Every row has the same number of squares.
-  - S: Add the squares in each row.
-  - S: So write the area: the number of squares.
-- **youdo-2** (line): ★ Count the rows. Count the squares in one row. Count all the squares. rows in each row squares
-  - M: Make the rectangle with square tiles. Put the tiles in rows.
-  - M: Count the tiles in 1 row. Count the rows.
-  - S: Count the squares in the top row.
-  - S: Count the rows. Every row has the same number of squares.
-  - S: Add the squares in each row.
-  - S: So write the area: the number of squares.
-- **exit-1** (line): Count the rows. Count the squares in one row. Count all the squares. rows in each row squares
-  - M: Make the rectangle with square tiles. Put the tiles in rows.
-  - M: Count the tiles in 1 row. Count the rows.
-  - S: Count the squares in the top row.
-  - S: Count the rows. Every row has the same number of squares.
-  - S: Add the squares in each row.
-  - S: So write the area: the number of squares.
+## Rules
+- Make it (always, full and line): square tiles. Rectangle: "Make 4 rows of 6 square tiles. Each tile is 1 square cm." (cm, inches, units: "is"; m, feet, mm: "stands for"), "Count the tiles, one row at a time." Shape on a grid: "Cover the shape with square tiles. No gaps, no overlaps." Split: "Make A with square tiles: 2 rows of 6. Make B: 3 rows of 3.", "Push A and B together". Cut-out: make the whole rectangle, take away the tiles in the cut-out. Missing side: count out the area in tiles, lay them in rows of the known side, count the rows. Half squares: cut a tile in half, put 2 halves together. Area + perimeter: add "Lay a string along the edge".
+- See it: the shape drawn big on its grid or with labeled sides (read from the card's picture: grid cells, outlines, labels, red split lines, 2 fill colors, half-square triangles, key square; or built from the words "6 cm by 4 cm", "9 feet long and 8 feet wide", "rows of").
+- Rows of squares: G3 with no × on the card counts in the row size and writes the running total at the end of each row ("Count in 5s ... 5, 10, ☐"); where the card writes × (and G4-G5, and side lengths) the times fact in the card's own order with number line skip count ("4 rows of 6 squares: 6 × 4 = ☐ square cm. Count in 6s on the number line, one jump for each row.").
+- Irregular shapes on a grid: count the squares in each row, then add the rows.
+- Rectilinear: split into 2 rectangles as the card splits them (red line, 2 colors, or the card's teaching point; "Draw a line to split it into 2 rectangles, A and B."), a found side ("Find the missing side: 9 − 5 = ☐ cm."), one fact per part, "Add the 2 areas". Whole minus cut-out where the card subtracts (picture or words: "A 3 m by 4 m corner is cut out", "A pond in it is 4 m by 3 m").
+- Compare (2 to 4 named shapes, no labels): each shape counted (rows of, or count each row) with the others grayed, then "Compare the 2 areas. Write <, > or =." / "Circle the shape with the greater area." / "Order the areas. Start with the smallest." / "greatest".
+- Shade more: count the shaded squares, then "11 − ☐ = ☐. Shade that many more squares, side to side."
+- Lists a) to d) with a target area: one fact per rectangle, then "Which ones are 24 square cm? Circle them."
+- Missing side from the area: "8 × ☐ = 48. Count up in 8s to 48. Count the jumps: ☐ cm." (then the perimeter where the card asks it).
+- Rectangle area + perimeter (labeled rectangle or words, only "area and the perimeter" / "find the perimeter" cards): the rectangle steps, then the perimeter template's "Start at the dot. Tick each side as you add it".
+- Units exactly as the card (square cm, cm², square units, squares, tiles, square feet); no unit where the card has none.
+- Quick (Warm-up, Check): See it only, one step (rect or rows-of facts, count).
+- No step gives the answer; no step starts with So; US spelling; no em dashes.
 
-## g3-area-as-multiplication
-- **ido-0** (full): Find the area. Count the rows. Count the squares in each row. rows of squares × = square units
-  - M: Make the rectangle with square tiles. Put the tiles in rows.
-  - M: Count the tiles in 1 row. Count the rows.
-  - S: Count the squares in the top row.
-  - S: Count the rows. Every row has the same number of squares.
-  - S: Multiply: the number of rows × the squares in a row.
-  - S: So write the area in square units.
-- **ido-1** (full): Find the area. Use the side lengths. × = square cm
-  - M: Cover the rectangle with square tiles in rows: no gaps, no overlaps.
-  - M: Count the tiles in 1 row. Count the rows.
-  - S: 4 rows of 6 square cm: 6 cm along the top, 4 cm down the side.
-  - S: Multiply: 6 × 4.
-  - S: So write the area in square cm.
-- **ido-2** (full): Find the area. There are no squares. Use the side lengths. × = square m
-  - M: Cover the rectangle with square tiles in rows: no gaps, no overlaps.
-  - M: Count the tiles in 1 row. Count the rows.
-  - S: 3 rows of 7 square m: 7 m along the top, 3 m down the side.
-  - S: Multiply: 7 × 3.
-  - S: So write the area in square m.
-- **wedo-0** (full): Find the area. rows of squares × = square units
-  - M: Make the rectangle with square tiles. Put the tiles in rows.
-  - M: Count the tiles in 1 row. Count the rows.
-  - S: Count the squares in the top row.
-  - S: Count the rows. Every row has the same number of squares.
-  - S: Multiply: the number of rows × the squares in a row.
-  - S: So write the area in square units.
-- **wedo-1** (line): Find the area. × = square cm
-  - M: Cover the rectangle with square tiles in rows: no gaps, no overlaps.
-  - M: Count the tiles in 1 row. Count the rows.
-  - S: 2 rows of 8 square cm: 8 cm along the top, 2 cm down the side.
-  - S: Multiply: 8 × 2.
-  - S: So write the area in square cm.
-- **wedo-3** (line): A rug is 4 m wide and 5 m long. Find the area. × = square m
-  - M: Cover the rectangle with square tiles in rows: no gaps, no overlaps.
-  - M: Count the tiles in 1 row. Count the rows.
-  - S: 4 rows of 5 square m: 5 m along the top, 4 m down the side.
-  - S: Multiply: 5 × 4.
-  - S: So write the area in square m.
-- **youdo-0** (line): ★ Find the area. rows of squares × = square units
-  - M: Make the rectangle with square tiles. Put the tiles in rows.
-  - M: Count the tiles in 1 row. Count the rows.
-  - S: Count the squares in the top row.
-  - S: Count the rows. Every row has the same number of squares.
-  - S: Multiply: the number of rows × the squares in a row.
-  - S: So write the area in square units.
-- **youdo-1** (line): ★ Find the area. × = square cm
-  - M: Cover the rectangle with square tiles in rows: no gaps, no overlaps.
-  - M: Count the tiles in 1 row. Count the rows.
-  - S: 3 rows of 4 square cm: 4 cm along the top, 3 cm down the side.
-  - S: Multiply: 4 × 3.
-  - S: So write the area in square cm.
-- **youdo-3** (line): ★★ Find the area. × = square cm
-  - M: Cover the rectangle with square tiles in rows: no gaps, no overlaps.
-  - M: Count the tiles in 1 row. Count the rows.
-  - S: 2 rows of 7 square cm: 7 cm along the top, 2 cm down the side.
-  - S: Multiply: 7 × 2.
-  - S: So write the area in square cm.
-- **exit-0** (pill): Find the area. Area = square units
-  - M: Make the rectangle with square tiles. Put the tiles in rows.
-  - M: Count the tiles in 1 row. Count the rows.
-  - S: Count the squares in the top row.
-  - S: Count the rows. Every row has the same number of squares.
-  - S: Multiply: the number of rows × the squares in a row.
-  - S: So write the area in square units.
-- **exit-1** (pill): A rug is 9 feet wide and 8 feet long. Find its area. Area = square feet
-  - M: Cover the rectangle with square tiles in rows: no gaps, no overlaps.
-  - M: Count the tiles in 1 row. Count the rows.
-  - S: 9 rows of 8 square feet: 8 feet along the top, 9 feet down the side.
-  - S: Multiply: 8 × 9.
-  - S: So write the area in square feet.
-- **youdo-2** (line): ★ Find the area of the square. rows of squares × = square units
-  - M: Make the rectangle with square tiles. Put the tiles in rows.
-  - M: Count the tiles in 1 row. Count the rows.
-  - S: Count the squares in the top row.
-  - S: Count the rows. Every row has the same number of squares.
-  - S: Multiply: the number of rows × the squares in a row.
-  - S: So write the area in square units.
-- **youdo-4** (line): ★★ A garden is 5 m wide and 7 m long. Find the area. × = square m
-  - M: Cover the rectangle with square tiles in rows: no gaps, no overlaps.
-  - M: Count the tiles in 1 row. Count the rows.
-  - S: 5 rows of 7 square m: 7 m along the top, 5 m down the side.
-  - S: Multiply: 7 × 5.
-  - S: So write the area in square m.
+## Left out (declined) and why
+- times-table-array HOLD: cards whose working is a bare times fact ("5 × 4 = cm²", "7 × 2 = cm²", "Use the split to find 6 × 9. A + B =") stay held. When the HOLD lifts these should come here, not to times-table-array: g3-distributive-and-additive-area ido-1, wedo-0, youdo-4; g5-shapes-same-area ido-0, youdo-2 (and the Area-tag warm-ups held now, e.g. g5-problem-solving-across-strands ido-1 garden area and perimeter). Check the held list again then.
+- Lessons: area model multiplication and division, square and cube numbers, volume, coordinates, equations, formulae (A = lw), scaling, powers of 10, fractions (incl. fractional side lengths, multiply fractions); triangles and parallelograms (all 4 G5 triangle/parallelogram lessons apart from plain rectangle warm-ups); estimate area.
+- Partition into equal areas (g3-partition-shapes-into-equal-areas): fractions and equal parts, not area.
+- Reasoning and drawing: says, true or false, explain, Tiny, mistakes, "draw a shape with an area of", "make a shape", 2 different shapes with the same area, factor pairs / ways, "Split it another way. Is the area the same?", difference questions (High Street / Main Road playing fields), seed packets, tile strips.
+- Rectilinear area and perimeter together (g5-area-and-perimeter ido-1, wedo-1, youdo-3, exit-1) and two-part Square A / Rectangle B (g4-area-of-rectangles youdo-6).
+- Pictures the reader cannot read: one warm-up whose cell holds other elements (g4-equivalent-fractions-and-decimals-hundredths warm-3).
 
-## g3-count-squares
-- **ido-0** (full): Find the area of the rectangle. The area is squares.
-  - M: Make the rectangle with square tiles. Put the tiles in rows.
-  - M: Count the tiles in 1 row. Count the rows.
-  - S: Count the squares in the top row.
-  - S: Count the rows. Every row has the same number of squares.
-  - S: Multiply: the number of rows × the squares in a row.
-  - S: So write the area: the number of squares.
-- **ido-1** (full): Number each square. Find the area. The area is squares.
-  - M: Cover the shape with square tiles, 1 tile on each square. No gaps, no overlaps.
-  - M: Take the tiles off 1 at a time and count them.
-  - S: Count the squares row by row. Put a dot on each square as you count it.
-  - S: So write the area: the number of squares.
-- **wedo-0** (full): Count the rows. Find the area. rows of squares. The area is squares.
-  - M: Make the rectangle with square tiles. Put the tiles in rows.
-  - M: Count the tiles in 1 row. Count the rows.
-  - S: Count the squares in the top row.
-  - S: Count the rows. Every row has the same number of squares.
-  - S: Multiply: the number of rows × the squares in a row.
-  - S: So write the area: the number of squares.
-- **wedo-1** (line): Find the area of the shape. The area is squares.
-  - M: Cover the shape with square tiles, 1 tile on each square. No gaps, no overlaps.
-  - M: Take the tiles off 1 at a time and count them.
-  - S: Count the squares row by row. Put a dot on each square as you count it.
-  - S: So write the area: the number of squares.
-- **youdo-0** (line): ★ Find the area of the rectangle. The area is squares.
-  - M: Make the rectangle with square tiles. Put the tiles in rows.
-  - M: Count the tiles in 1 row. Count the rows.
-  - S: Count the squares in the top row.
-  - S: Count the rows. Every row has the same number of squares.
-  - S: Multiply: the number of rows × the squares in a row.
-  - S: So write the area: the number of squares.
-- **exit-0** (pill): Find the area of the shape. The area is squares.
-  - M: Cover the shape with square tiles, 1 tile on each square. No gaps, no overlaps.
-  - M: Take the tiles off 1 at a time and count them.
-  - S: Count the squares row by row. Put a dot on each square as you count it.
-  - S: So write the area: the number of squares.
-- **exit-1** (pill): A rectangle has 3 rows of 4 squares. Find the area. The area is squares.
-  - M: Cover the rectangle with square tiles in rows: no gaps, no overlaps.
-  - M: Count the tiles in 1 row. Count the rows.
-  - S: There are 3 rows of 4 squares.
-  - S: Multiply: 4 × 3.
-  - S: So write the area: the number of squares.
-- **youdo-1** (line): ★ Number each square. Find the area. The area is squares.
-  - M: Cover the shape with square tiles, 1 tile on each square. No gaps, no overlaps.
-  - M: Take the tiles off 1 at a time and count them.
-  - S: Count the squares row by row. Put a dot on each square as you count it.
-  - S: So write the area: the number of squares.
-- **youdo-2** (line): ★ Count the rows. Find the area. rows of squares. The area is squares.
-  - M: Make the rectangle with square tiles. Put the tiles in rows.
-  - M: Count the tiles in 1 row. Count the rows.
-  - S: Count the squares in the top row.
-  - S: Count the rows. Every row has the same number of squares.
-  - S: Multiply: the number of rows × the squares in a row.
-  - S: So write the area: the number of squares.
+## Doubtful (kept)
+- Area-tag warm-ups in other lessons (about 25): plain rectangle facts, claimed as quick facts.
+- g4-extend-growing-shape-patterns pre-0 "How many squares?": a pattern lesson; the step only counts the rows.
+- g3-make-shapes ido-1: ruled 18 Dec: last step "Look at the 2 areas. Are they the same?".
+- Words "4 m wide and 5 m long" read as 4 rows of 5 (G3 cards write 4 × 5).
+- g4-area-of-compound-shapes youdo-4 (find the missing length): fixed 18 Dec (fault 1).
 
-## g3-distributive-and-additive-area
-- **pre-1** (quick): Find the area: 2 rows of 4 squares.
-  - S: There are 2 rows of 4 squares. Multiply: 4 × 2.
-- **ido-0** (full): Find the area of each part. Add. A + B =
-  - M: Cover the shape with square tiles. Use one color for each rectangle.
-  - M: Count the tiles of each color. Put the 2 counts together.
-  - S: Split the shape into 2 rectangles, A and B.
-  - S: Find the area of each rectangle: A is 4 × 4, B is 3 × 4.
-  - S: Add the area of A and the area of B.
-  - S: So write the area in square units.
-- **ido-2** (full): Find the area of the L shape. A + B =
-  - M: Cover the shape with square tiles. Use one color for each rectangle.
-  - M: Count the tiles of each color. Put the 2 counts together.
-  - S: Split the shape into 2 rectangles, A and B.
-  - S: Find the area of each rectangle: A is 6 × 2, B is 3 × 3.
-  - S: Add the area of A and the area of B.
-  - S: So write the area in square units.
-- **wedo-1** (line): Find the area of the L shape. A + B =
-  - M: Cover the shape with square tiles. Use one color for each rectangle.
-  - M: Count the tiles of each color. Put the 2 counts together.
-  - S: Split the shape into 2 rectangles, A and B.
-  - S: Find the area of each rectangle: A is 5 × 2, B is 2 × 3.
-  - S: Add the area of A and the area of B.
-  - S: So write the area in square units.
-- **wedo-2** (line): Find the area of the L shape. A + B = square m
-  - M: Cover the shape with square tiles. Use one color for each rectangle.
-  - M: Count the tiles of each color. Put the 2 counts together.
-  - S: Split the shape into 2 rectangles, A and B.
-  - S: Find the area of each rectangle: A is 7 × 3, B is 4 × 2.
-  - S: Add the area of A and the area of B.
-  - S: So write the area in square m.
-- **youdo-0** (line): ★ Find the area of each part. Add. A + B =
-  - M: Cover the shape with square tiles. Use one color for each rectangle.
-  - M: Count the tiles of each color. Put the 2 counts together.
-  - S: Split the shape into 2 rectangles, A and B.
-  - S: Find the area of each rectangle: A is 4 × 3, B is 2 × 3.
-  - S: Add the area of A and the area of B.
-  - S: So write the area in square units.
-- **youdo-1** (line): ★ Find the area of the L shape. A + B =
-  - M: Cover the shape with square tiles. Use one color for each rectangle.
-  - M: Count the tiles of each color. Put the 2 counts together.
-  - S: Split the shape into 2 rectangles, A and B.
-  - S: Find the area of each rectangle: A is 4 × 2, B is 2 × 2.
-  - S: Add the area of A and the area of B.
-  - S: So write the area in square units.
-- **youdo-3** (line): ★★ Find the area of the L shape. A + B = square cm
-  - M: Cover the shape with square tiles. Use one color for each rectangle.
-  - M: Count the tiles of each color. Put the 2 counts together.
-  - S: Split the shape into 2 rectangles, A and B.
-  - S: Find the area of each rectangle: A is 6 × 3, B is 3 × 2.
-  - S: Add the area of A and the area of B.
-  - S: So write the area in square cm.
-- **exit-0** (pill): Find the area of each part. Add.
-  - M: Cover the shape with square tiles. Use one color for each rectangle.
-  - M: Count the tiles of each color. Put the 2 counts together.
-  - S: Split the shape into 2 rectangles, A and B.
-  - S: Find the area of each rectangle: A is 5 × 4, B is 3 × 4.
-  - S: Add the area of A and the area of B.
-  - S: So write the area in square units.
-- **exit-1** (pill): Find the area of the L shape.
-  - M: Cover the shape with square tiles. Use one color for each rectangle.
-  - M: Count the tiles of each color. Put the 2 counts together.
-  - S: Split the shape into 2 rectangles, A and B.
-  - S: Find the area of each rectangle: A is 6 × 2, B is 4 × 3.
-  - S: Add the area of A and the area of B.
-  - S: So write the area in square cm.
-- **youdo-2** (line): ★ Find the area of each part. Add. A + B =
-  - M: Cover the shape with square tiles. Use one color for each rectangle.
-  - M: Count the tiles of each color. Put the 2 counts together.
-  - S: Split the shape into 2 rectangles, A and B.
-  - S: Find the area of each rectangle: A is 5 × 2, B is 4 × 2.
-  - S: Add the area of A and the area of B.
-  - S: So write the area in square units.
-- **youdo-5** (line): ★★ Find the area of the L shape. A + B = square m
-  - M: Cover the shape with square tiles. Use one color for each rectangle.
-  - M: Count the tiles of each color. Put the 2 counts together.
-  - S: Split the shape into 2 rectangles, A and B.
-  - S: Find the area of each rectangle: A is 8 × 2, B is 3 × 4.
-  - S: Add the area of A and the area of B.
-  - S: So write the area in square m.
-- **youdo-7** (line): ★★★ A room is an L shape. Find the area of the floor. A + B = square m
-  - M: Cover the shape with square tiles. Use one color for each rectangle.
-  - M: Count the tiles of each color. Put the 2 counts together.
-  - S: Split the shape into 2 rectangles, A and B.
-  - S: Find the area of each rectangle: A is 9 × 4, B is 5 × 3.
-  - S: Add the area of A and the area of B.
-  - S: So write the area in square m.
+## Design check fixes (18 Dec, from /tmp/review-area/REPORT.md)
+Faults:
+1. g4-area-of-compound-shapes youdo-4 (and the new wedo-2), a missing length: Make it lays the 2 sides in tiles first ("Lay 9 tiles along the bottom side. Lay 5 tiles along the top side. How many more are on the bottom?", picture: the 2 rows only), then "Now cover the shape: A, then B. ... Add."; See it draws the shape with no squares inside until the missing length is found.
+2. g4-area-of-compound-shapes youdo-1: split kind (A 5 rows of 2: 2 × 5; B 2 rows of 3: 3 × 2). When 2 straight cuts both fit the card's sizes, the one the card writes in one order (width × height for both parts) wins.
+3. One row only: the number at the end of the row is a "?" box (count, halves, compare, shade more), so g3-compare-areas exit-1, g3-what-is-area youdo-2, g3-make-shapes exit-0, g3-count-squares ido-2 no longer show the count.
+4. The times fact follows the card's own order, also from its Make it and See it lines (g4-area-of-rectangles wedo-0: 2 × 7).
+5. Perimeter picture units as the card writes them (feet, not ft, unless the card writes ft).
+6. Cut-out from the words (g4-area-of-compound-shapes exit-1, youdo-6): the cut-out's 2 sides labeled, on the shape's side of them.
+7. 3 or 4 shapes are drawn 2 to a row, all at one size (g3-compare-areas youdo-4: row labels 20 px and more).
+8. Compare and pick: a rectangle counted in rows shows running totals ending in "?" (3, ?), in the shape's blue; more room between shapes.
+9. Rectangle + perimeter: the perimeter picture keeps the given labels on the card's sides (black), the others blue.
+Rulings: g3-make-shapes ido-1 ends "Look at the 2 areas. Are they the same?" (any "Find each area" card whose teaching point says Compare: also g3-what-is-area ido-1, 3 areas). Quick × warm-ups: a small labeled rectangle of the squares above the number line.
+Recommendations: count kind step 1 shows empty boxes at the row ends, step 2 the numbers; shade more draws the card's whole grid (step 2 has a picture); side labels at least 22 px (placed clear of the side); past 50 tiles Make it says "Use grid paper. Draw 8 rows of 9 squares." (rect, split, cut); "Count the rows. Count the squares in one row." shows a "?" on the top side and one on the left side.
+New claims (20): split g3-distributive-and-additive-area ido-0, youdo-0, youdo-2, exit-0 (a whole rectangle split by the card's red line into A and B), g4-area-of-compound-shapes wedo-2, exit-0 (the card's Make it sizes when the teaching point has none, never an "Or ..." line); miss g3-area-as-multiplication youdo-5; miss-perimeter g5-area-and-perimeter ido-2, youdo-4 (the area written inside the shape is read); rect-perimeter g5-area-and-perimeter youdo-1 (a square with one side label: "4 sides of 5 m: 4 × 5"); compare g3-what-is-area ido-1; new kind pick (9): g3-what-is-area wedo-2, youdo-4; g3-make-shapes wedo-2, youdo-3; g3-count-squares youdo-5, wedo-2; g3-area-as-multiplication youdo-6; g5-shapes-same-area wedo-1, youdo-3. Pick: each shape counted ("Shape A: 2 rows of 4. Count in 4s: 4, ☐. Is it 8?"), then "Circle all the shapes that are 8." / "Circle the shape that is 5 square units." / "Circle the shape that is not 8 square units." / "Circle the 2 rectangles that are 12 square units." Pictures of shapes each on their own grid, in nested pictures or groups are read by a second reader (arMulti) only for these pick cards.
+Left as they were: g5-shapes-same-area youdo-4 stays count (its teaching point is row by row; "Or split it" is a second way).
 
-## g3-make-shapes
-- **youdo-2** (line): ★ Find the area of the shape. The area is square units.
-  - M: Cover the shape with square tiles, 1 tile on each square. No gaps, no overlaps.
-  - M: Take the tiles off 1 at a time and count them.
-  - S: Count the squares row by row. Put a dot on each square as you count it.
-  - S: So write the area in square units.
+## Checks
+node --check; publish.py --check OK. Full dump one grade at a time (/tmp/area/{k,g1,g2,g3,g4,g5}.json) against /tmp/perfix (48ed084002): only untyped → area-rectangles (136); no other type's steps changed; K-G2 unchanged. Every claimed problem read; sums checked against the card answers. Rule script on every step: no undefined/NaN/null, em dash, he/she, swap/regroup/trade/borrow/carry, no So before the last step.
+Mockups (before/after): /mnt/project-files/wrm-l6-l5/mockups/area-rectangles/ (47 after the fixes: the first 11 re-rendered, plus the fixed and new cases).
+Fixes (18 Dec): per-grade dumps /tmp/areafix/{k,g1..g5}.json diffed against /tmp/dec (54817816a6), all 19,798: 20 untyped → area-rectangles, 12 area-rectangles problems' steps changed (more changed pictures only), 1 perimeter problem (g3-polygons youdo-7), nothing else. The resvg mockups draw step lines that hold ☐ in a serif fallback font; that is the mockup renderer only.
+Browser tests not run (no Chromium here).
 
-## g3-measure-to-the-half-and-quarter-inch
-- **warm-3** (quick): AreaFind the area: 3 rows of 8 squares.
-  - S: There are 3 rows of 8 squares. Multiply: 8 × 3.
-
-## g3-related-facts-multiplication-and-division
-- **warm-2** (quick): Area4 rows of 6 squares. Find the area.
-  - S: There are 4 rows of 6 squares. Multiply: 6 × 4.
-
-## g3-what-is-area
-- **ido-0** (full): Each square is 1 square unit. Find the area. The shape covers squares. The area is square units.
-  - M: Cover the shape with square tiles, 1 tile on each square. No gaps, no overlaps.
-  - M: Take the tiles off 1 at a time and count them.
-  - S: Count the squares row by row. Put a dot on each square as you count it.
-  - S: So write the area in square units.
-- **wedo-0** (full): Find the area of the rectangle. The area is square units.
-  - M: Make the rectangle with square tiles. Put the tiles in rows.
-  - M: Count the tiles in 1 row. Count the rows.
-  - S: Count the squares in the top row.
-  - S: Count the rows. Every row has the same number of squares.
-  - S: Multiply: the number of rows × the squares in a row.
-  - S: So write the area in square units.
-- **youdo-0** (line): ★ Each square is 1 square unit. Find the area. The area is square units.
-  - M: Cover the shape with square tiles, 1 tile on each square. No gaps, no overlaps.
-  - M: Take the tiles off 1 at a time and count them.
-  - S: Count the squares row by row. Put a dot on each square as you count it.
-  - S: So write the area in square units.
-- **youdo-1** (line): ★ Find the area of the rectangle. The area is square units.
-  - M: Make the rectangle with square tiles. Put the tiles in rows.
-  - M: Count the tiles in 1 row. Count the rows.
-  - S: Count the squares in the top row.
-  - S: Count the rows. Every row has the same number of squares.
-  - S: Multiply: the number of rows × the squares in a row.
-  - S: So write the area in square units.
-- **exit-0** (pill): Each square is 1 square unit. Find the area. The area is square units.
-  - M: Cover the shape with square tiles, 1 tile on each square. No gaps, no overlaps.
-  - M: Take the tiles off 1 at a time and count them.
-  - S: Count the squares row by row. Put a dot on each square as you count it.
-  - S: So write the area in square units.
-
-## g4-add-decimals-with-the-same-number-of-decimal-places
-- **warm-3** (quick): AreaA rectangle is 8 cm long and 6 cm wide. Find the area.
-  - S: 6 rows of 8 square cm: 8 cm along the top, 6 cm down the side. Multiply: 8 × 6.
-
-## g4-add-to-a-mixed-number
-- **warm-2** (quick): MeasurementFind the area of a 6 by 4 rectangle.
-  - S: Count the squares in a row. Count the rows. Multiply.
-
-## g4-area-of-compound-shapes
-- **pre-0** (quick): Find the area of a 5 by 3 rectangle on a cm grid.
-  - S: 3 rows of 5 square cm: 5 cm along the top, 3 cm down the side. Multiply: 5 × 3.
-- **pre-2** (quick): Find the area of a 9 m by 4 m rectangle.
-  - S: 4 rows of 9 square m: 9 m along the top, 4 m down the side. Multiply: 9 × 4.
-- **ido-0** (full): Find the area. Split the shape into A and B. A = cm² B = cm² total = cm²
-  - M: Cover the shape with square tiles. Use one color for each rectangle.
-  - M: Count the tiles of each color. Put the 2 counts together.
-  - S: Split the shape into 2 rectangles, A and B.
-  - S: Find the area of each rectangle: A is 2 × 8, B is 6 × 5.
-  - S: Add the area of A and the area of B.
-  - S: So write the area in cm².
-- **wedo-1** (line): Find the area of the shape. m²
-  - M: Cover the shape with square tiles. Use one color for each rectangle.
-  - M: Count the tiles of each color. Put the 2 counts together.
-  - S: Split the shape into 2 rectangles, A and B.
-  - S: Find the area of each rectangle: A is 4 × 6, B is 10 × 3.
-  - S: Add the area of A and the area of B.
-  - S: So write the area in m².
-- **youdo-0** (line): ★ Find the area. Split the shape into A and B. A = cm² B = cm² total = cm²
-  - M: Cover the shape with square tiles. Use one color for each rectangle.
-  - M: Count the tiles of each color. Put the 2 counts together.
-  - S: Split the shape into 2 rectangles, A and B.
-  - S: Find the area of each rectangle: A is 3 × 8, B is 4 × 3.
-  - S: Add the area of A and the area of B.
-  - S: So write the area in cm².
-- **youdo-6** (line): ★★★ A garden is 12 m long and 8 m wide. A pond in it is 4 m by 3 m. Find the area of the grass. m²
-  - M: Make the whole rectangle with square tiles. Take away the tiles for the part cut out.
-  - M: Count the tiles that are left.
-  - S: Find the area of the whole rectangle: 12 × 8.
-  - S: Find the area of the part cut out: 4 × 3.
-  - S: Take the part cut out away from the whole.
-  - S: So write the area in m².
-- **exit-0** (pill): Find the area. Split it into rectangles. cm²
-  - M: Cover the shape with square tiles. Use one color for each rectangle.
-  - M: Count the tiles of each color. Put the 2 counts together.
-  - S: Split the shape into 2 rectangles, A and B.
-  - S: Find the area of each rectangle: A is 2 × 3, B is 8 × 5.
-  - S: Add the area of A and the area of B.
-  - S: So write the area in cm².
-- **exit-1** (pill): A rectangle is 8 m by 6 m. A 3 m by 4 m corner is cut out. Find the area. m²
-  - M: Make the whole rectangle with square tiles. Take away the tiles for the part cut out.
-  - M: Count the tiles that are left.
-  - S: Find the area of the whole rectangle: 8 × 6.
-  - S: Find the area of the part cut out: 3 × 4.
-  - S: Take the part cut out away from the whole.
-  - S: So write the area in m².
-
-## g4-area-of-rectangles
-- **ido-0** (full): Each square is 1 square cm. Find the area. rows of squares. × = Area = square cm
-  - M: Make the rectangle with square tiles. Put the tiles in rows.
-  - M: Count the tiles in 1 row. Count the rows.
-  - S: Count the squares in the top row.
-  - S: Count the rows. Every row has the same number of squares.
-  - S: Multiply: the number of rows × the squares in a row.
-  - S: So write the area in square cm.
-- **ido-1** (full): Find the area of the rectangle. × = Area = square cm
-  - M: Cover the rectangle with square tiles in rows: no gaps, no overlaps.
-  - M: Count the tiles in 1 row. Count the rows.
-  - S: 4 rows of 6 square cm: 6 cm along the top, 4 cm down the side.
-  - S: Multiply: 6 × 4.
-  - S: So write the area in square cm.
-- **ido-2** (full): Find the area of the rectangle. × = Area = square mm
-  - M: Cover the rectangle with square tiles in rows: no gaps, no overlaps.
-  - M: Count the tiles in 1 row. Count the rows.
-  - S: 4 rows of 12 square mm: 12 mm along the top, 4 mm down the side.
-  - S: Multiply: 12 × 4.
-  - S: So write the area in square mm.
-- **wedo-0** (full): Each square is 1 square cm. Find the area. × = Area = square cm
-  - M: Make the rectangle with square tiles. Put the tiles in rows.
-  - M: Count the tiles in 1 row. Count the rows.
-  - S: Count the squares in the top row.
-  - S: Count the rows. Every row has the same number of squares.
-  - S: Multiply: the number of rows × the squares in a row.
-  - S: So write the area in square cm.
-- **wedo-1** (line): Find the area of the rectangle. × = Area = square cm
-  - M: Cover the rectangle with square tiles in rows: no gaps, no overlaps.
-  - M: Count the tiles in 1 row. Count the rows.
-  - S: 5 rows of 8 square cm: 8 cm along the top, 5 cm down the side.
-  - S: Multiply: 8 × 5.
-  - S: So write the area in square cm.
-- **youdo-0** (line): ★ Each square is 1 square cm. Find the area. × = Area = square cm
-  - M: Make the rectangle with square tiles. Put the tiles in rows.
-  - M: Count the tiles in 1 row. Count the rows.
-  - S: Count the squares in the top row.
-  - S: Count the rows. Every row has the same number of squares.
-  - S: Multiply: the number of rows × the squares in a row.
-  - S: So write the area in square cm.
-- **youdo-3** (line): ★★ Find the area of the rectangle. × = Area = square m
-  - M: Cover the rectangle with square tiles in rows: no gaps, no overlaps.
-  - M: Count the tiles in 1 row. Count the rows.
-  - S: 4 rows of 9 square m: 9 m along the top, 4 m down the side.
-  - S: Multiply: 9 × 4.
-  - S: So write the area in square m.
-- **exit-0** (pill): Find the area of the rectangle. × = Area = square cm
-  - M: Cover the rectangle with square tiles in rows: no gaps, no overlaps.
-  - M: Count the tiles in 1 row. Count the rows.
-  - S: 6 rows of 7 square cm: 7 cm along the top, 6 cm down the side.
-  - S: Multiply: 7 × 6.
-  - S: So write the area in square cm.
-- **exit-1** (pill): A garden is 10 m long and 3 m wide. Find the area. × = Area = square m
-  - M: Cover the rectangle with square tiles in rows: no gaps, no overlaps.
-  - M: Count the tiles in 1 row. Count the rows.
-  - S: 3 rows of 10 square m: 10 m along the top, 3 m down the side.
-  - S: Multiply: 10 × 3.
-  - S: So write the area in square m.
-- **youdo-1** (line): ★ Find the area of the rectangle. × = Area = square cm
-  - M: Cover the rectangle with square tiles in rows: no gaps, no overlaps.
-  - M: Count the tiles in 1 row. Count the rows.
-  - S: 2 rows of 5 square cm: 5 cm along the top, 2 cm down the side.
-  - S: Multiply: 5 × 2.
-  - S: So write the area in square cm.
-- **youdo-2** (line): ★ Complete. 3 rows of 6 squares. × = The area is squares.
-  - M: Cover the rectangle with square tiles in rows: no gaps, no overlaps.
-  - M: Count the tiles in 1 row. Count the rows.
-  - S: There are 3 rows of 6 squares.
-  - S: Multiply: 6 × 3.
-  - S: So write the area: the number of squares.
-- **youdo-7** (line): ★★★ A classroom rug is 9 feet long and 8 feet wide. Find the area of the rug.
-  - M: Cover the rectangle with square tiles in rows: no gaps, no overlaps.
-  - M: Count the tiles in 1 row. Count the rows.
-  - S: 8 rows of 9 square feet: 9 feet along the top, 8 feet down the side.
-  - S: Multiply: 9 × 8.
-  - S: So write the area in square feet.
-
-## g4-compare-and-order-negative-numbers
-- **warm-2** (quick): AreaArea of a 5 cm by 3 cm rectangle = square cm
-  - S: 3 rows of 5 square cm: 5 cm along the top, 3 cm down the side. Multiply: 5 × 3.
-
-## g4-compare-volume
-- **warm-3** (quick): AreaA rectangle is 6 cm long and 4 cm wide. Find the area.
-  - S: 4 rows of 6 square cm: 6 cm along the top, 4 cm down the side. Multiply: 6 × 4.
-
-## g4-count-through-zero-in-multiples
-- **warm-3** (quick): AreaArea of a 6 cm by 4 cm rectangle
-  - S: 4 rows of 6 square cm: 6 cm along the top, 4 cm down the side. Multiply: 6 × 4.
-
-## g4-mental-strategies
-- **warm-3** (quick): AreaFind the area.
-  - S: Count the squares in a row. Count the rows. Multiply.
-
-## g4-multiples-of-10-100-and-1000
-- **warm-3** (quick): AreaA rectangle is 6 cm by 4 cm. Find its area.
-  - S: 4 rows of 6 square cm: 6 cm along the top, 4 cm down the side. Multiply: 6 × 4.
-
-## g4-numbers-to-1000000
-- **warm-2** (quick): AreaA 4 by 3 rectangle. Area = squares
-  - S: Count the squares in a row. Count the rows. Multiply.
-
-## g4-subtract-decimals-with-different-numbers-of-decimal-places
-- **warm-3** (quick): AreaA rectangle is 6 cm long and 4 cm wide. Find the area.
-  - S: 4 rows of 6 square cm: 6 cm along the top, 4 cm down the side. Multiply: 6 × 4.
-
-## g4-subtract-two-mixed-numbers
-- **warm-2** (quick): AreaA rectangle is 7 cm by 3 cm. Find the area.
-  - S: 3 rows of 7 square cm: 7 cm along the top, 3 cm down the side. Multiply: 7 × 3.
-
-## g5-add-and-subtract-decimals
-- **warm-3** (quick): MeasurementA rectangle is 9 m long and 7 m wide. Find the area.
-  - S: 7 rows of 9 square m: 9 m along the top, 7 m down the side. Multiply: 9 × 7.
-
-## g5-area-and-perimeter
-- **pre-0** (quick): Area of a 5 cm by 4 cm rectangle
-  - S: 4 rows of 5 square cm: 5 cm along the top, 4 cm down the side. Multiply: 5 × 4.
-
-## g5-calculate-angles
-- **warm-2** (quick): AreaA rectangle is 8 cm by 5 cm. Find the area.
-  - S: 5 rows of 8 square cm: 8 cm along the top, 5 cm down the side. Multiply: 8 × 5.
-
-## g5-end-of-year-investigation-projects
-- **pre-1** (quick): Find the area of a 5 m by 3 m rectangle.
-  - S: 3 rows of 5 square m: 5 m along the top, 3 m down the side. Multiply: 5 × 3.
-- **youdo-0** (line): ★ A garden bed is 6 m long and 4 m wide. Find the area. m²
-  - M: Cover the rectangle with square tiles in rows: no gaps, no overlaps.
-  - M: Count the tiles in 1 row. Count the rows.
-  - S: 4 rows of 6 square m: 6 m along the top, 4 m down the side.
-  - S: Multiply: 6 × 4.
-  - S: So write the area in m².
-
-## g5-introduction-to-long-division
-- **warm-3** (quick): AreaA rectangle is 9 cm by 6 cm. Find the area.
-  - S: 6 rows of 9 square cm: 9 cm along the top, 6 cm down the side. Multiply: 9 × 6.
-
-## g5-multiplication-as-scaling
-- **warm-3** (quick): AreaFind the area of a rectangle 8 cm by 3 cm.
-  - S: 3 rows of 8 square cm: 8 cm along the top, 3 cm down the side. Multiply: 8 × 3.
-
-## g5-numbers-to-10000000
-- **warm-1** (quick): AreaA rectangle is 8 m by 5 m. Area = square meters
-  - S: 5 rows of 8 square m: 8 m along the top, 5 m down the side. Multiply: 8 × 5.
-
-## g5-read-and-write-decimals-to-thousandths-in-word-form-and-expanded-form
-- **warm-3** (quick): AreaFind the area of a rectangle 6 cm by 4 cm.
-  - S: 4 rows of 6 square cm: 6 cm along the top, 4 cm down the side. Multiply: 6 × 4.
-
-## g5-shapes-same-area
-- **exit-0** (pill): A rectangle is 7 cm by 3 cm. Find its area. cm²
-  - M: Cover the rectangle with square tiles in rows: no gaps, no overlaps.
-  - M: Count the tiles in 1 row. Count the rows.
-  - S: 3 rows of 7 square cm: 7 cm along the top, 3 cm down the side.
-  - S: Multiply: 7 × 3.
-  - S: So write the area in cm².
-- **youdo-4** (line): ★★ Find the area of the rectilinear shape. cm²
-  - M: Cover the shape with square tiles, 1 tile on each square. No gaps, no overlaps.
-  - M: Take the tiles off 1 at a time and count them.
-  - S: Count the squares row by row. Put a dot on each square as you count it.
-  - S: So write the area in cm².
-
-## g5-solve-1-step-equations
-- **warm-1** (quick): AreaArea of a 6 cm by 4 cm rectangle: square cm
-  - S: 4 rows of 6 square cm: 6 cm along the top, 4 cm down the side. Multiply: 6 × 4.
-
-## g5-substitution
-- **warm-2** (quick): AreaA rectangle is 7 cm long and 5 cm wide. Find the area.
-  - S: 5 rows of 7 square cm: 7 cm along the top, 5 cm down the side. Multiply: 7 × 5.
-
-## g5-volume-of-a-cuboid
-- **pre-1** (quick): A rectangle is 6 cm by 4 cm. Find the area.
-  - S: 4 rows of 6 square cm: 6 cm along the top, 4 cm down the side. Multiply: 6 × 4.
+## Notes for Tim
+- Shapes drawn side by side on a card each sit on their own grid; the reader moves each onto one grid (at least 1 square apart) before counting.

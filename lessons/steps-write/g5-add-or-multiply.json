@@ -1,0 +1,33 @@
+{
+ "warm-0": {
+  "goal": "We find: 12 × 6 = ?",
+  "steps": [
+   "Count in 6s, 12 times: 6, 12, 18, 24, 30, 36, 42, 48, 54, 60, 66, 72.",
+   "That is 12 jumps.",
+   "So 12 × 6 = 72."
+  ],
+  "why": "12 jumps of 6 land on 72.",
+  "say": [
+   "Count in 6s, 12 times.",
+   "12 × 6 = 72."
+  ],
+  "answer": "12 × 6 = 72."
+ },
+ "warm-3": {
+  "goal": "We find: 4,567,890 rounded to the nearest million.",
+  "steps": [
+   "4,567,890 is between 4,000,000 and 5,000,000.",
+   "Mark halfway: 4,500,000.",
+   "4,567,890 is after halfway.",
+   "4,567,890 is nearer 5,000,000 than 4,000,000.",
+   "So 4,567,890 rounds to 5,000,000."
+  ],
+  "why": "4,567,890 is after halfway, 4,500,000, so it is nearer 5,000,000.",
+  "say": [
+   "4,567,890 is between 4,000,000 and 5,000,000.",
+   "It is after halfway.",
+   "4,567,890 rounds to 5,000,000."
+  ],
+  "answer": "4,567,890 rounds to 5,000,000."
+ }
+}

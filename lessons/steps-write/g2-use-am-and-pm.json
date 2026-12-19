@@ -27,5 +27,86 @@
    "1 foot = 12 inches."
   ],
   "answer": "1 foot = 12 inches."
+ },
+ "warm-0": {
+  "goal": "We find: 5 × 3 = ?",
+  "steps": [
+   "Turn it: 5 × 3 = 3 × 5.",
+   "Count in 5s, 3 times: 5, 10, 15.",
+   "That is 3 jumps.",
+   "So 5 × 3 = 15."
+  ],
+  "why": "3 jumps of 5 land on 15.",
+  "say": [
+   "Count in 5s, 3 times.",
+   "5, 10, 15.",
+   "5 × 3 = 15."
+  ],
+  "answer": "5 × 3 = 15."
+ },
+ "warm-3": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35.",
+   "The short hand is between 4 and 5. It has gone past 4. That is the hour.",
+   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
+   "So the time is 4:35."
+  ],
+  "why": "The long hand shows 35 minutes, and the short hand has gone past 4.",
+  "say": [
+   "Count in 5s to the long hand.",
+   "The short hand is past 4.",
+   "It is 4:35."
+  ],
+  "answer": "The time is 4:35."
+ },
+ "pre-0": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "Count in 5s from 12 to the long hand: 5, 10.",
+   "The short hand has just gone past 3. That is the hour.",
+   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
+   "So the time is 3:10."
+  ],
+  "why": "The long hand shows 10 minutes, and the short hand has gone past 3.",
+  "say": [
+   "Count in 5s to the long hand.",
+   "The short hand is past 3.",
+   "It is 3:10."
+  ],
+  "answer": "The time is 3:10."
+ },
+ "wedo-3": {
+  "goal": "We find: where the hands go for 7:40 a.m.",
+  "steps": [
+   "7:40 is 40 minutes past 7.",
+   "Count in 5s from 12: 5, 10, 15, 20, 25, 30, 35, 40. Stop there.",
+   "The short hand has gone more than half way to the next number.",
+   "So draw both hands: the long hand points to 8, and the short hand is between 7 and 8."
+  ],
+  "why": "40 minutes past 7: the long hand counts the minutes, and the short hand has gone past 7.",
+  "say": [
+   "The long hand shows the minutes.",
+   "The short hand shows the hour.",
+   "Draw 7:40 a.m."
+  ],
+  "answer": "The long hand points to 8. The short hand is between 7 and 8."
+ },
+ "youdo-5": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25.",
+   "The short hand is between 9 and 10. It has gone past 9. That is the hour.",
+   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
+   "It is in the morning, so write a.m.",
+   "So the time is 9:25 a.m."
+  ],
+  "why": "The long hand shows 25 minutes, and the short hand has gone past 9.",
+  "say": [
+   "Count in 5s to the long hand.",
+   "The short hand is past 9.",
+   "It is 9:25 a.m."
+  ],
+  "answer": "The time is 9:25 a.m."
  }
 }

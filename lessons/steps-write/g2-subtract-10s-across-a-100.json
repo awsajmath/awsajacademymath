@@ -117,7 +117,7 @@
  "wedo-3": {
   "goal": "We decide: is 728 − 50 = 723 right?",
   "steps": [
-   "50 is 5 tens, not 5 ones. Nijah took 5 ones.",
+   "50 is 5 tens, not 5 ones. Nouf took 5 ones.",
    "728 has 2 tens. Jump − 20: 708.",
    "Split 50 into 20 and 30. Jump − 30: 678.",
    "So circle No. 728 − 50 = 678."
@@ -126,7 +126,7 @@
   "say": [
    "50 is 5 tens.",
    "728 − 50 = 678.",
-   "Nijah is not right."
+   "Nouf is not right."
   ],
   "answer": "No. 728 − 50 = 678."
  },

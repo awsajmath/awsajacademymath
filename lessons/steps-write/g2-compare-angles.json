@@ -13,5 +13,34 @@
    "Half of 12 is 6."
   ],
   "answer": "Half of 12 = 6."
+ },
+ "pre-2": {
+  "goal": "We find: the greater number, 34 or 43.",
+  "steps": [
+   "Compare the tens: 3 and 4.",
+   "3 is less than 4.",
+   "So 43 is greater. Circle 43."
+  ],
+  "why": "The first different column decides: 4 tens is more than 3 tens.",
+  "say": [
+   "Start at the left.",
+   "First different column: the tens.",
+   "43 is greater."
+  ],
+  "answer": "43 is the greater number."
+ },
+ "warm-0": {
+  "goal": "We find: 7 × 2 = ?",
+  "steps": [
+   "Count in 2s, 7 times: 2, 4, 6, 8, 10, 12, 14.",
+   "That is 7 jumps.",
+   "So 7 × 2 = 14."
+  ],
+  "why": "7 jumps of 2 land on 14.",
+  "say": [
+   "Count in 2s, 7 times.",
+   "7 × 2 = 14."
+  ],
+  "answer": "7 × 2 = 14."
  }
 }

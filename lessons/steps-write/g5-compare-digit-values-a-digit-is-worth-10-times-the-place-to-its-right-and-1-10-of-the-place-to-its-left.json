@@ -68,5 +68,49 @@
    "10 × 40 = 400."
   ],
   "answer": "10 × 40 = 400."
+ },
+ "pre-0": {
+  "goal": "We find: the value of the 4 in 3,456.",
+  "steps": [
+   "Find the 4 in 3,456.",
+   "The 4 is in the hundreds column.",
+   "So the 4 is worth 400."
+  ],
+  "why": "The 4 is in the hundreds column: 4 hundreds is 400.",
+  "say": [
+   "Find the digit.",
+   "Its column tells its value.",
+   "4 hundreds is 400."
+  ],
+  "answer": "The 4 is worth 400."
+ },
+ "warm-1": {
+  "goal": "We find: 84 ÷ 4 = ?",
+  "steps": [
+   "8 ÷ 4 = 2. 4 ÷ 4 = 1.",
+   "So 84 ÷ 4 = 21."
+  ],
+  "why": "We divide each place from the left. Every place shares with nothing left.",
+  "say": [
+   "Divide each place from the left.",
+   "Write each digit above.",
+   "84 ÷ 4 = 21."
+  ],
+  "answer": "84 ÷ 4 = 21."
+ },
+ "warm-0": {
+  "goal": "We find: 6 × 9 = ?",
+  "steps": [
+   "Count in 9s, 6 times: 9, 18, 27, 36, 45, 54.",
+   "That is 6 jumps.",
+   "So 6 × 9 = 54."
+  ],
+  "why": "6 jumps of 9 land on 54.",
+  "say": [
+   "Count in 9s, 6 times.",
+   "9, 18, 27, 36, 45, 54.",
+   "6 × 9 = 54."
+  ],
+  "answer": "6 × 9 = 54."
  }
 }

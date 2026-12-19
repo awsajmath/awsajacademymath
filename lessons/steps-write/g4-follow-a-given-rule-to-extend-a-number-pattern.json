@@ -50,5 +50,67 @@
    "38 − 4 = 34."
   ],
   "answer": "The rule is subtract 4. The next number is 34."
+ },
+ "warm-1": {
+  "goal": "We find: the perimeter of the rectangle.",
+  "steps": [
+   "Label every side: 6, 4, 6 and 4 cm.",
+   "Add: 6 + 4 = 10. 10 + 6 = 16.",
+   "So 16 + 4 = 20. The perimeter is 20 cm."
+  ],
+  "why": "The perimeter is the distance all the way around. We add every side once.",
+  "say": [
+   "Label every side.",
+   "Add each side once.",
+   "The perimeter is 20 cm."
+  ],
+  "answer": "The perimeter is 20 cm."
+ },
+ "warm-0": {
+  "goal": "We find: 6 × 8 = ?",
+  "steps": [
+   "Count in 8s, 6 times: 8, 16, 24, 32, 40, 48.",
+   "That is 6 jumps.",
+   "So 6 × 8 = 48."
+  ],
+  "why": "6 jumps of 8 land on 48.",
+  "say": [
+   "Count in 8s, 6 times.",
+   "8, 16, 24, 32, 40, 48.",
+   "6 × 8 = 48."
+  ],
+  "answer": "6 × 8 = 48."
+ },
+ "warm-2": {
+  "goal": "We find: 4,682 rounded to the nearest 1,000.",
+  "steps": [
+   "4,682 is between 4,000 and 5,000.",
+   "Mark halfway: 4,500.",
+   "4,682 is after halfway.",
+   "4,682 is nearer 5,000 than 4,000.",
+   "So 4,682 rounds to 5,000."
+  ],
+  "why": "4,682 is after halfway, 4,500, so it is nearer 5,000.",
+  "say": [
+   "4,682 is between 4,000 and 5,000.",
+   "It is after halfway.",
+   "4,682 rounds to 5,000."
+  ],
+  "answer": "4,682 rounds to 5,000."
+ },
+ "warm-3": {
+  "goal": "We find: quarter to 9 in digits.",
+  "steps": [
+   "Quarter to 9 is before 9 o’clock, so the hour is 8.",
+   "Quarter to is 15 minutes to. The minutes past are 60 − 15 = 45.",
+   "So quarter to 9 is 8:45."
+  ],
+  "why": "15 minutes before 9 o’clock is 45 minutes past 8. Check: 45 + 15 = 60.",
+  "say": [
+   "It is before 9 o’clock.",
+   "The hour is 8.",
+   "Quarter to 9 is 8:45."
+  ],
+  "answer": "Quarter to 9 is 8:45."
  }
 }

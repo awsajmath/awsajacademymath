@@ -1,0 +1,232 @@
+{
+ "pre-0": {
+  "goal": "We find: < or > for 965 and 987.",
+  "steps": [
+   "The hundreds are the same. Compare the tens: 6 and 8.",
+   "6 is less than 8.",
+   "So write <: 965 < 987."
+  ],
+  "why": "The first different column decides: 8 tens is more than 6 tens.",
+  "say": [
+   "Start at the left.",
+   "First different column: the tens.",
+   "987 is greater than 965."
+  ],
+  "answer": "965 < 987."
+ },
+ "ido-0": {
+  "goal": "We find: < or > for 0.441 and 0.463.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "The ones and tenths are the same.",
+   "Compare the hundredths: 4 and 6.",
+   "4 is less than 6.",
+   "So write <: 0.441 < 0.463."
+  ],
+  "why": "The first different column decides: 6 hundredths is more than 4 hundredths.",
+  "say": [
+   "Start at the left.",
+   "First different column: the hundredths.",
+   "0.463 is greater than 0.441."
+  ],
+  "answer": "0.441 < 0.463."
+ },
+ "ido-1": {
+  "goal": "We find: < or > for 3.41 and 3.063.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "Write 0 in the empty places: 3.410. Now both have 3 decimal places.",
+   "The ones are the same.",
+   "Compare the tenths: 4 and 0.",
+   "4 is greater than 0.",
+   "So write >: 3.41 > 3.063."
+  ],
+  "why": "A 0 at the end does not change a decimal. The first different column decides: 4 tenths is more than 0 tenths.",
+  "say": [
+   "Start at the left.",
+   "First different column: the tenths.",
+   "3.41 is greater than 3.063."
+  ],
+  "answer": "3.41 > 3.063."
+ },
+ "youdo-0": {
+  "goal": "We find: <, > or = for each pair.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "4.8 and 4.75: write 4.8 as 4.80. Tenths: 8 and 7. 4.8 is greater.",
+   "0.6 and 0.600: write 0.6 as 0.600. They are equal.",
+   "So 4.8 > 4.75 and 0.6 = 0.600."
+  ],
+  "why": "In each pair, the first different column decides. A 0 at the end does not change a decimal.",
+  "say": [
+   "Line up the digits.",
+   "Start at the left.",
+   "Find the first different column."
+  ],
+  "answer": "4.8 > 4.75 and 0.6 = 0.600."
+ },
+ "youdo-1": {
+  "goal": "We find: the greater number, 0.5 or 0.48.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "Write 0 in the empty places: 0.50. Now both have 2 decimal places.",
+   "Both have 0 ones.",
+   "Compare the tenths: 5 and 4.",
+   "5 is greater than 4.",
+   "So 0.5 is greater. Circle 0.5."
+  ],
+  "why": "A 0 at the end does not change a decimal. The first different column decides: 5 tenths is more than 4 tenths.",
+  "say": [
+   "Start at the left.",
+   "First different column: the tenths.",
+   "0.5 is greater."
+  ],
+  "answer": "0.5 is the greater number."
+ },
+ "youdo-2": {
+  "goal": "We find: <, > or = for each pair.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "135.40 and 135.4: write 135.4 as 135.40. They are equal.",
+   "289.68 and 289.7: write 289.7 as 289.70. Tenths: 6 and 7. 289.68 is less.",
+   "So 135.40 = 135.4 and 289.68 < 289.7."
+  ],
+  "why": "In each pair, the first different column decides. A 0 at the end does not change a decimal.",
+  "say": [
+   "Line up the digits.",
+   "Start at the left.",
+   "Find the first different column."
+  ],
+  "answer": "135.40 = 135.4 and 289.68 < 289.7."
+ },
+ "exit-0": {
+  "goal": "We find: <, > or = for each pair.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "2.7 and 2.55: write 2.7 as 2.70. Tenths: 7 and 5. 2.7 is greater.",
+   "46.30 and 46.3: write 46.3 as 46.30. They are equal.",
+   "So 2.7 > 2.55 and 46.30 = 46.3."
+  ],
+  "why": "In each pair, the first different column decides. A 0 at the end does not change a decimal.",
+  "say": [
+   "Line up the digits.",
+   "Start at the left.",
+   "Find the first different column."
+  ],
+  "answer": "2.7 > 2.55 and 46.30 = 46.3.",
+  "note": "Answer key is empty; the answer is worked out from the card numbers."
+ },
+ "exit-1": {
+  "goal": "We find: 0.45, 0.654, 0.546 and 0.405 in order, smallest first.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "Write 0 in the empty places: 0.450. Now each has 3 decimal places.",
+   "The ones are the same. Compare the tenths: 4, 6, 5 and 4.",
+   "0.45 and 0.405 have the same tenths. Compare the hundredths: 5 and 0.",
+   "So the order is 0.405, 0.45, 0.546, 0.654."
+  ],
+  "why": "Start at the left. When the digits are the same, go to the next column.",
+  "say": [
+   "Line up the digits.",
+   "Start at the left.",
+   "Same digits? Go to the next column."
+  ],
+  "answer": "The order is 0.405, 0.45, 0.546, 0.654.",
+  "note": "Answer key is empty; the answer is worked out from the card numbers."
+ },
+ "youdo-4": {
+  "goal": "We find: the number less than 0.7.",
+  "steps": [
+   "Line up each number under 0.7. Start at the left.",
+   "Write 0 in the empty places: 0.700, 0.710 and 0.800.",
+   "0.71: hundredths 1 and 0. Greater. 0.698: tenths 6 and 7. Less.",
+   "0.8: tenths 8 and 7. Greater. 0.70: the same as 0.7. Equal.",
+   "So circle 0.698."
+  ],
+  "why": "Compare each number with 0.7, from the left. The first different column decides.",
+  "say": [
+   "Line up under 0.7.",
+   "Start at the left.",
+   "Circle the one less than 0.7."
+  ],
+  "answer": "0.698."
+ },
+ "youdo-5": {
+  "goal": "We decide: is each one true or false?",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "0.09 and 0.1: write 0.1 as 0.10. Tenths: 0 and 1. 0.09 is less. False.",
+   "4.3 and 4.30: write 4.3 as 4.30. They are equal. True.",
+   "0.25 and 0.205: write 0.25 as 0.250. Hundredths: 5 and 0. 0.25 is greater. False.",
+   "So circle False, then True, then False."
+  ],
+  "why": "Find the first different column. Then read the sign.",
+  "say": [
+   "Line up the digits.",
+   "Start at the left.",
+   "Then read the sign."
+  ],
+  "answer": "False; True; False."
+ },
+ "warm-1": {
+  "goal": "We find: the value of the 5 in 2.035.",
+  "steps": [
+   "Find the 5 in 2.035.",
+   "Its column is the thousandths.",
+   "Write its value: 0, the point, two 0s, then the digit.",
+   "So the 5 is worth 0.005."
+  ],
+  "why": "The 5 is in the thousandths column, so it is worth 5 thousandths.",
+  "say": [
+   "Find the 5.",
+   "It is in the thousandths.",
+   "It is worth 0.005."
+  ],
+  "answer": "The 5 in 2.035 is worth 0.005 (5 thousandths)."
+ },
+ "pre-1": {
+  "goal": "We find: the number of hundredths in 0.3.",
+  "steps": [
+   "Shade 0.3 on a hundred square: 3 columns.",
+   "Each column is 10 hundredths. Count the small squares in 10s, one column at a time.",
+   "So 0.3 = 30 hundredths."
+  ],
+  "why": "Each tenth is 10 hundredths, so 0.3 is 30 hundredths.",
+  "say": [
+   "Each column is 10 hundredths.",
+   "Count in 10s.",
+   "It is 30 hundredths."
+  ],
+  "answer": "0.3 = 30 hundredths."
+ },
+ "pre-2": {
+  "goal": "We find: the value of the 6 in 0.463.",
+  "steps": [
+   "Find the 6 in 0.463.",
+   "Its column is the hundredths.",
+   "Write its value: 0, the point, a 0 for the tenths, then the digit.",
+   "So the 6 is worth 0.06."
+  ],
+  "why": "The 6 is in the hundredths column, so it is worth 6 hundredths.",
+  "say": [
+   "Find the 6.",
+   "It is in the hundredths.",
+   "It is worth 0.06."
+  ],
+  "answer": "The 6 in 0.463 is worth 0.06 (6 hundredths)."
+ },
+ "warm-0": {
+  "goal": "We find: 8 × 9 = ?",
+  "steps": [
+   "Count in 9s, 8 times: 9, 18, 27, 36, 45, 54, 63, 72.",
+   "That is 8 jumps.",
+   "So 8 × 9 = 72."
+  ],
+  "why": "8 jumps of 9 land on 72.",
+  "say": [
+   "Count in 9s, 8 times.",
+   "8 × 9 = 72."
+  ],
+  "answer": "8 × 9 = 72."
+ }
+}

@@ -269,20 +269,20 @@
   "answer": "The best estimate is b) 9,000."
  },
  "youdo-4": {
-  "goal": "We decide: is Annie right that 6,821 + 1,245 = 18,066?",
+  "goal": "We decide: is Amna right that 6,821 + 1,245 = 18,066?",
   "steps": [
    "6,821 rounds to 7,000. 1,245 rounds to 1,000.",
    "7,000 + 1,000 = 8,000.",
    "18,066 is much too big.",
-   "So 7,000 + 1,000 = 8,000. Circle No: Annie's answer is wrong."
+   "So 7,000 + 1,000 = 8,000. Circle No: Amna's answer is wrong."
   ],
   "why": "The answer must be about 8,000, and 18,066 is far from it. The actual answer is 8,066.",
   "say": [
    "The estimate is 8,000.",
    "18,066 is much too big.",
-   "Annie is wrong."
+   "Amna is wrong."
   ],
-  "answer": "7,000 + 1,000 = 8,000. No, Annie's answer is wrong."
+  "answer": "7,000 + 1,000 = 8,000. No, Amna's answer is wrong."
  },
  "youdo-5": {
   "goal": "We find: 2,348 + 3,519, then an estimate to check it.",
@@ -304,18 +304,18 @@
  "youdo-7": {
   "goal": "We decide: whose estimate is closer to 6,684?",
   "steps": [
-   "Dexter: 2,000 + 4,000 = 6,000.",
-   "Whitney: 2,300 + 4,300 = 6,600.",
+   "Dhiyab: 2,000 + 4,000 = 6,000.",
+   "Wafa: 2,300 + 4,300 = 6,600.",
    "6,600 is 84 away from 6,684. 6,000 is 684 away.",
-   "So Dexter: 6,000. Whitney: 6,600. Circle Whitney."
+   "So Dhiyab: 6,000. Wafa: 6,600. Circle Wafa."
   ],
   "why": "Rounding to the nearest 100 changes the numbers less, so 6,600 is closer.",
   "say": [
-   "Dexter gets 6,000.",
-   "Whitney gets 6,600.",
-   "Whitney is closer."
+   "Dhiyab gets 6,000.",
+   "Wafa gets 6,600.",
+   "Wafa is closer."
   ],
-  "answer": "Dexter: 6,000. Whitney: 6,600. Whitney's estimate is closer."
+  "answer": "Dhiyab: 6,000. Wafa: 6,600. Wafa's estimate is closer."
  },
  "warm-1": {
   "goal": "We decide: which numbers are multiples of 3?",
@@ -334,5 +334,19 @@
    "Circle 12 and 21."
   ],
   "answer": "12 and 21 are multiples of 3."
+ },
+ "warm-0": {
+  "goal": "We find: 9 × 6 = ?",
+  "steps": [
+   "Count in 6s, 9 times: 6, 12, 18, 24, 30, 36, 42, 48, 54.",
+   "That is 9 jumps.",
+   "So 9 × 6 = 54."
+  ],
+  "why": "9 jumps of 6 land on 54.",
+  "say": [
+   "Count in 6s, 9 times.",
+   "9 × 6 = 54."
+  ],
+  "answer": "9 × 6 = 54."
  }
 }

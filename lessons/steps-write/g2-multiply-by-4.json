@@ -17,17 +17,15 @@
   "answer": "36 + 20 = 56."
  },
  "warm-1": {
-  "goal": "We find: the number with 6 hundreds, 1 ten, 2 ones.",
+  "goal": "We find: the number for 6 hundreds, 1 ten, 2 ones.",
   "steps": [
-   "6 hundreds: 100, 200, 300, 400, 500, 600.",
-   "1 ten: count on 610.",
-   "2 ones: count on 611, 612.",
+   "Hundreds: 6. Tens: 1. Ones: 2.",
+   "Read the digits from the left.",
    "So the number is 612."
   ],
-  "why": "6 is in the hundreds, 1 in the tens, 2 in the ones.",
+  "why": "Each count is the digit in its column: 6 hundreds, 1 ten and 2 ones is 612.",
   "say": [
-   "6 hundreds is 600.",
-   "1 ten, 2 ones.",
+   "Each count in its column.",
    "The number is 612."
   ],
   "answer": "The number is 612."
@@ -243,22 +241,22 @@
   "answer": "The doubles are 22 and 44, and 11 × 4 = 44."
  },
  "youdo-4": {
-  "goal": "We decide: Ron says to multiply by 4, double, then double again. Is Ron correct? Try 5 × 4.",
+  "goal": "We decide: Rashid says to multiply by 4, double, then double again. Is Rashid correct? Try 5 × 4.",
   "steps": [
    "Double 5: 5 + 5 = 10.",
    "Double again: 10 + 10 = 20.",
    "Check 5 × 4. Count in 4s, 5 times: 4, 8, 12, 16, 20.",
    "Both ways give 20.",
-   "So Yes, Ron is correct. 5 → 10 → 20, and 5 × 4 = 20."
+   "So Yes, Rashid is correct. 5 → 10 → 20, and 5 × 4 = 20."
   ],
   "why": "Double, then double again is × 2 × 2, which is × 4.",
   "say": [
    "Double, then double again.",
    "5, 10, 20.",
    "5 × 4 = 20.",
-   "Ron is correct."
+   "Rashid is correct."
   ],
-  "answer": "Yes, Ron is correct, because 5 × 4 = 20."
+  "answer": "Yes, Rashid is correct, because 5 × 4 = 20."
  },
  "youdo-5": {
   "goal": "We decide: Ms Huda needs 30 liters. Are 7 bottles of 4 liters enough?",
@@ -293,5 +291,52 @@
    "5 × 4 = 20."
   ],
   "answer": "4 × 5 = 20 and 5 × 4 = 20."
+ },
+ "exit-1": {
+  "goal": "We find: 6 × 4 by doubling twice.",
+  "steps": [
+   "× 4 is double, then double again.",
+   "Double 6 is 12.",
+   "Double 12 is 24.",
+   "So 6 × 4 = 24."
+  ],
+  "why": "4 is 2 × 2, so double twice is × 4.",
+  "say": [
+   "6, 12, 24.",
+   "6 × 4 = 24."
+  ],
+  "answer": "6 × 4 = 24."
+ },
+ "wedo-2": {
+  "goal": "We find: how much money Dana gets for 9 cards at 4 dirhams each.",
+  "steps": [
+   "Each card is 4 dirhams. Dana sells 9 cards.",
+   "The bar has 9 parts of 4 dirhams: 9 × 4.",
+   "Count in 4s, 9 times: 4, 8, 12, 16, 20, 24, 28, 32, 36.",
+   "So 9 × 4 = 36. Dana gets 36 dirhams."
+  ],
+  "why": "9 parts of 4 dirhams make 36 dirhams.",
+  "say": [
+   "Each part is 4 dirhams.",
+   "9 × 4 = 36.",
+   "Dana gets 36 dirhams."
+  ],
+  "answer": "9 × 4 = 36. Dana gets 36 dirhams."
+ },
+ "wedo-3": {
+  "goal": "We decide: are 8 sets of 4 pencils enough for 29 children?",
+  "steps": [
+   "Find the total first: 8 sets of 4.",
+   "Count in 4s, 8 times: 4, 8, 12, 16, 20, 24, 28, 32.",
+   "8 × 4 = 32. Compare: 32 is more than 29.",
+   "So circle Yes. 8 × 4 = 32 pencils is enough."
+  ],
+  "why": "32 pencils is more than 29 children.",
+  "say": [
+   "8 × 4 = 32.",
+   "32 is more than 29.",
+   "I circle Yes."
+  ],
+  "answer": "8 × 4 = 32. Yes, 32 is more than 29."
  }
 }

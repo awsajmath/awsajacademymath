@@ -1,0 +1,61 @@
+{
+ "pre-1": {
+  "goal": "We find: 700 + 80 + 9 = ?",
+  "steps": [
+   "700 is 7 hundreds. 80 is 8 tens. 9 is 9 ones.",
+   "Read the digits from the left.",
+   "So 700 + 80 + 9 = 789."
+  ],
+  "why": "Each part is one column's value. Together they make 789.",
+  "say": [
+   "Each part in its column.",
+   "700 + 80 + 9 = 789."
+  ],
+  "answer": "700 + 80 + 9 = 789."
+ },
+ "pre-2": {
+  "goal": "We find: 10 hundreds = ?",
+  "steps": [
+   "Count in 100s, 1 hundred at a time.",
+   "Stop at the 10th hundred.",
+   "So 10 hundreds = 1,000."
+  ],
+  "why": "10 hundreds fill the next column: 10 hundreds is 1 thousand.",
+  "say": [
+   "Count in 100s.",
+   "10 hundreds = 1,000."
+  ],
+  "answer": "10 hundreds = 1,000."
+ },
+ "ido-2": {
+  "goal": "We find: the missing part in 4,326 = 3,000 + ? + 20 + 6.",
+  "steps": [
+   "4,326 is 4 thousands, 3 hundreds, 2 tens and 6 ones.",
+   "3,000 uses 3 of the 4 thousands. 1 thousand is left.",
+   "Exchange it for 10 hundreds.",
+   "10 hundreds and 3 hundreds make 13 hundreds.",
+   "So 4,326 = 3,000 + 1,300 + 20 + 6."
+  ],
+  "why": "1 thousand is the same as 10 hundreds. The parts change, the whole stays the same.",
+  "say": [
+   "Exchange 1 thousand for 10 hundreds.",
+   "Now 13 hundreds.",
+   "The whole stays 4,326."
+  ],
+  "answer": "The missing part is 1,300. 4,326 = 3,000 + 1,300 + 20 + 6."
+ },
+ "warm-0": {
+  "goal": "We find: 7 × 8 = ?",
+  "steps": [
+   "Count in 8s, 7 times: 8, 16, 24, 32, 40, 48, 56.",
+   "That is 7 jumps.",
+   "So 7 × 8 = 56."
+  ],
+  "why": "7 jumps of 8 land on 56.",
+  "say": [
+   "Count in 8s, 7 times.",
+   "7 × 8 = 56."
+  ],
+  "answer": "7 × 8 = 56."
+ }
+}

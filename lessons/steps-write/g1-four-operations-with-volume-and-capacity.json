@@ -31,5 +31,98 @@
    "60 − 30 = 30."
   ],
   "answer": "60 − 30 = 30."
+ },
+ "exit-1": {
+  "goal": "We find: how much water in 4 bottles of 2 L.",
+  "steps": [
+   "There are 4 bottles. Each has 2 L.",
+   "Count in 2s, 4 times: 2, 4, 6, 8.",
+   "That is 4 jumps.",
+   "So 4 × 2 = 8. There is 8 L in all."
+  ],
+  "why": "4 equal groups of 2 L make 8 L.",
+  "say": [
+   "2, 4, 6, 8.",
+   "4 × 2 = 8.",
+   "There is 8 L."
+  ],
+  "answer": "There is 8 L in all.",
+  "note": "Empty Exit answer key; the answer is from the guide."
+ },
+ "ido-2": {
+  "goal": "We find: the total volume of 3 bottles of 2 L.",
+  "steps": [
+   "Saad pours 3 bottles. Each has 2 L.",
+   "Count in 2s, 3 times: 2, 4, 6.",
+   "That is 3 jumps.",
+   "So 3 × 2 = 6. The total volume is 6 L."
+  ],
+  "why": "3 equal groups of 2 L make 6 L.",
+  "say": [
+   "2, 4, 6.",
+   "3 × 2 = 6 L."
+  ],
+  "answer": "The total volume is 6 L."
+ },
+ "wedo-1": {
+  "goal": "We find: the total volume of milk in 4 bottles of 5 L.",
+  "steps": [
+   "There are 4 bottles. Each has 5 L.",
+   "Count in 5s, 4 times: 5, 10, 15, 20.",
+   "That is 4 jumps.",
+   "So 4 × 5 = 20. The total is 20 L."
+  ],
+  "why": "4 equal groups of 5 L make 20 L.",
+  "say": [
+   "5, 10, 15, 20.",
+   "4 × 5 = 20 L."
+  ],
+  "answer": "The total volume is 20 L."
+ },
+ "youdo-2": {
+  "goal": "We find: the total volume of milk in 10 bottles of 2 L.",
+  "steps": [
+   "There are 10 bottles. Each has 2 L.",
+   "Count in 2s, 10 times: 2, 4, 6, 8, 10, 12, 14, 16, 18, 20.",
+   "That is 10 jumps.",
+   "So 10 × 2 = 20. The total is 20 L."
+  ],
+  "why": "10 jumps of 2 land on 20.",
+  "say": [
+   "Count in 2s, 10 times.",
+   "10 × 2 = 20 L."
+  ],
+  "answer": "The total volume is 20 L."
+ },
+ "youdo-4": {
+  "goal": "We find: where to draw the line for 5 spoons of 5 mL.",
+  "steps": [
+   "Each spoon holds 5 mL. Amal pours 5 spoons.",
+   "Count in 5s, 5 times: 5, 10, 15, 20, 25.",
+   "Find 20 and 30 on the beaker. 25 is halfway.",
+   "So 5 × 5 = 25. Draw the line at 25 mL."
+  ],
+  "why": "5 jumps of 5 land on 25, halfway from 20 to 30.",
+  "say": [
+   "5, 10, 15, 20, 25.",
+   "The line is at 25 mL."
+  ],
+  "answer": "Draw the line at 25 mL."
+ },
+ "youdo-5": {
+  "goal": "We decide: which are equal to 20 L? We circle them.",
+  "steps": [
+   "4 × 5 L: 5, 10, 15, 20. It is 20 L. Circle it.",
+   "10 × 2 L: count in 2s 10 times to 20. It is 20 L. Circle it.",
+   "15 L + 5 L = 20 L. Circle it.",
+   "30 L − 5 L = 25 L. It is not 20 L.",
+   "So circle 4 × 5 L, 10 × 2 L and 15 L + 5 L."
+  ],
+  "why": "Three cards make 20 L. 30 − 5 makes 25 L.",
+  "say": [
+   "Check every card.",
+   "3 cards make 20 L."
+  ],
+  "answer": "4 × 5 L, 10 × 2 L and 15 L + 5 L are equal to 20 L."
  }
 }

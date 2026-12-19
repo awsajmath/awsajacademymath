@@ -1,0 +1,17 @@
+{
+ "youdo-1": {
+  "goal": "We find: the perimeter of the garden bed.",
+  "steps": [
+   "A rectangle has 2 long sides and 2 short sides: 6 m and 4 m.",
+   "Start at the dot. Add each side once: 6 + 4 = 10. 10 + 6 = 16.",
+   "So 16 + 4 = 20. The perimeter is 20 m."
+  ],
+  "why": "The perimeter is the distance all the way around. We add every side once.",
+  "say": [
+   "Start at the dot.",
+   "Add each side once.",
+   "The perimeter is 20 m."
+  ],
+  "answer": "The perimeter is 20 m."
+ }
+}

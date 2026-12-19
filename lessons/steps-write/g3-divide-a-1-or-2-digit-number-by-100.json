@@ -263,5 +263,50 @@
    "1 m = 100 cm."
   ],
   "answer": "1 m = 100 cm."
+ },
+ "pre-2": {
+  "goal": "We find: 7 hundredths as a decimal.",
+  "steps": [
+   "7 hundredths: write 7 in the hundredths column.",
+   "No ones and no tenths: write 0 in each. The 0s hold the places.",
+   "Put the decimal point after the ones.",
+   "So 7 hundredths = 0.07."
+  ],
+  "why": "Hundredths are the second place after the decimal point.",
+  "say": [
+   "Hundredths: second place after the point.",
+   "Write 0 in the empty places.",
+   "7 hundredths is 0.07."
+  ],
+  "answer": "7 hundredths = 0.07."
+ },
+ "warm-0": {
+  "goal": "We find: 8 × 3 = ?",
+  "steps": [
+   "Count in 3s, 8 times: 3, 6, 9, 12, 15, 18, 21, 24.",
+   "That is 8 jumps.",
+   "So 8 × 3 = 24."
+  ],
+  "why": "8 jumps of 3 land on 24.",
+  "say": [
+   "Count in 3s, 8 times.",
+   "8 × 3 = 24."
+  ],
+  "answer": "8 × 3 = 24."
+ },
+ "pre-0": {
+  "goal": "We find: 40 ÷ 10 = ?",
+  "steps": [
+   "Count up in 10s to 40: 10, 20, 30, 40.",
+   "Count the jumps: 4.",
+   "So 40 ÷ 10 = 4."
+  ],
+  "why": "4 × 10 = 40.",
+  "say": [
+   "How many 10s in 40?",
+   "10, 20, 30, 40.",
+   "40 ÷ 10 = 4."
+  ],
+  "answer": "40 ÷ 10 = 4."
  }
 }

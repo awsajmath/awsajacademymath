@@ -1,0 +1,341 @@
+{
+ "pre-2": {
+  "goal": "We find: 1 thousand = ? hundreds.",
+  "steps": [
+   "Split 1 thousand into hundreds. Each strip is 1 hundred.",
+   "Count the strips.",
+   "So 1 thousand = 10 hundreds."
+  ],
+  "why": "1 thousand is the same as 10 hundreds. We can exchange 1 thousand for 10 hundreds.",
+  "say": [
+   "Split 1 thousand into hundreds.",
+   "1 thousand = 10 hundreds."
+  ],
+  "answer": "1 thousand = 10 hundreds."
+ },
+ "pre-1": {
+  "goal": "We find: 900 ÷ 3 = ?",
+  "steps": [
+   "9 ÷ 3 = 3. 0 ÷ 3 = 0. 0 ÷ 3 = 0.",
+   "So 900 ÷ 3 = 300."
+  ],
+  "why": "We divide each place from the left. Every place shares with nothing left.",
+  "say": [
+   "Divide each place from the left.",
+   "Write each digit above.",
+   "900 ÷ 3 = 300."
+  ],
+  "answer": "900 ÷ 3 = 300."
+ },
+ "ido-0": {
+  "goal": "We find: 4,884 ÷ 4 = ?",
+  "steps": [
+   "Write 4,884 under the bar and 4 in front.",
+   "Thousands: 4 ÷ 4 = 1. Write 1 above.",
+   "Hundreds: 8 ÷ 4 = 2. Write 2 above.",
+   "Tens: 8 ÷ 4 = 2. Write 2 above.",
+   "Ones: 4 ÷ 4 = 1. Write 1 above.",
+   "So 4,884 ÷ 4 = 1,221."
+  ],
+  "why": "We divide each place from the left. Every place shares with nothing left.",
+  "say": [
+   "Divide each place from the left.",
+   "Write each digit above.",
+   "4,884 ÷ 4 = 1,221."
+  ],
+  "answer": "4,884 ÷ 4 = 1,221."
+ },
+ "ido-1": {
+  "goal": "We find: 5,291 ÷ 4 = ? r ?",
+  "steps": [
+   "Write 5,291 under the division bar and 4 in front.",
+   "Thousands: 5 ÷ 4 = 1 r 1. Write 1 above. Exchange: 1 small before the next digit.",
+   "Hundreds: 12 ÷ 4 = 3. Write 3 above.",
+   "Tens: 9 ÷ 4 = 2 r 1. Write 2 above. Exchange: 1 small before the next digit.",
+   "Ones: 11 ÷ 4 = 2 r 3. Write 2 above. 3 is left: write r 3.",
+   "So 5,291 ÷ 4 = 1,322 r 3."
+  ],
+  "why": "We divide each place from the left. What is left is exchanged into the next place. What is left at the ones is the remainder.",
+  "say": [
+   "Divide each place from the left.",
+   "Write what is left small.",
+   "5,291 ÷ 4 = 1,322 r 3."
+  ],
+  "answer": "5,291 ÷ 4 = 1,322 r 3."
+ },
+ "ido-2": {
+  "goal": "We find: 24,642 ÷ 6 = ?",
+  "steps": [
+   "Write 24,642 under the division bar, 6 in front. 2 is less than 6. Start with 24.",
+   "Thousands: 24 ÷ 6 = 4. Write 4 above.",
+   "Hundreds: 6 ÷ 6 = 1. Write 1 above.",
+   "Tens: 4 ÷ 6 = 0 r 4. Write 0 above. Exchange: 4 small before the next digit.",
+   "Ones: 42 ÷ 6 = 7. Write 7 above.",
+   "So 24,642 ÷ 6 = 4,107."
+  ],
+  "why": "We divide each place from the left. What is left is exchanged into the next place.",
+  "say": [
+   "Divide each place from the left.",
+   "Write what is left small.",
+   "24,642 ÷ 6 = 4,107."
+  ],
+  "answer": "24,642 ÷ 6 = 4,107."
+ },
+ "wedo-0": {
+  "goal": "We find: 9,369 ÷ 3 = ?",
+  "steps": [
+   "Write 9,369 under the division bar and 3 in front.",
+   "Thousands: 9 ÷ 3 = 3. Write 3 above.",
+   "Hundreds: 3 ÷ 3 = 1. Write 1 above.",
+   "Tens: 6 ÷ 3 = 2. Write 2 above.",
+   "Ones: 9 ÷ 3 = 3. Write 3 above.",
+   "So 9,369 ÷ 3 = 3,123."
+  ],
+  "why": "We divide each place from the left. Every place shares with nothing left.",
+  "say": [
+   "Divide each place from the left.",
+   "Write each digit above.",
+   "9,369 ÷ 3 = 3,123."
+  ],
+  "answer": "9,369 ÷ 3 = 3,123."
+ },
+ "wedo-1": {
+  "goal": "We find: 262 ÷ 3 = ? r ?",
+  "steps": [
+   "Write 262 under the division bar and 3 in front.",
+   "Hundreds: 2 is less than 3. Leave its box empty. Start with 26.",
+   "Tens: 26 ÷ 3 = 8 r 2. Write 8 above. Exchange: 2 small before the next digit.",
+   "Ones: 22 ÷ 3 = 7 r 1. Write 7 above. 1 is left: write r 1.",
+   "So 262 ÷ 3 = 87 r 1."
+  ],
+  "why": "We divide each place from the left. What is left is exchanged into the next place. What is left at the ones is the remainder.",
+  "say": [
+   "Divide each place from the left.",
+   "Write what is left small.",
+   "262 ÷ 3 = 87 r 1."
+  ],
+  "answer": "262 ÷ 3 = 87 r 1."
+ },
+ "youdo-0": {
+  "goal": "We find: 8,564 ÷ 4 = ?",
+  "steps": [
+   "Write 8,564 under the division bar and 4 in front.",
+   "Thousands: 8 ÷ 4 = 2. Write 2 above.",
+   "Hundreds: 5 ÷ 4 = 1 r 1. Write 1 above. Exchange: 1 small before the next digit.",
+   "Tens: 16 ÷ 4 = 4. Write 4 above.",
+   "Ones: 4 ÷ 4 = 1. Write 1 above.",
+   "So 8,564 ÷ 4 = 2,141."
+  ],
+  "why": "We divide each place from the left. What is left is exchanged into the next place.",
+  "say": [
+   "Divide each place from the left.",
+   "Write what is left small.",
+   "8,564 ÷ 4 = 2,141."
+  ],
+  "answer": "8,564 ÷ 4 = 2,141."
+ },
+ "youdo-1": {
+  "goal": "We find: 7,085 ÷ 5 = ?",
+  "steps": [
+   "Write 7,085 under the division bar and 5 in front.",
+   "Thousands: 7 ÷ 5 = 1 r 2. Write 1 above. Exchange: 2 small before the next digit.",
+   "Hundreds: 20 ÷ 5 = 4. Write 4 above.",
+   "Tens: 8 ÷ 5 = 1 r 3. Write 1 above. Exchange: 3 small before the next digit.",
+   "Ones: 35 ÷ 5 = 7. Write 7 above.",
+   "So 7,085 ÷ 5 = 1,417."
+  ],
+  "why": "We divide each place from the left. What is left is exchanged into the next place.",
+  "say": [
+   "Divide each place from the left.",
+   "Write what is left small.",
+   "7,085 ÷ 5 = 1,417."
+  ],
+  "answer": "7,085 ÷ 5 = 1,417."
+ },
+ "youdo-2": {
+  "goal": "We find: 637 ÷ 5 = ? r ?",
+  "steps": [
+   "Write 637 under the division bar and 5 in front.",
+   "Hundreds: 6 ÷ 5 = 1 r 1. Write 1 above. Exchange: 1 small before the next digit.",
+   "Tens: 13 ÷ 5 = 2 r 3. Write 2 above. Exchange: 3 small before the next digit.",
+   "Ones: 37 ÷ 5 = 7 r 2. Write 7 above. 2 is left: write r 2.",
+   "So 637 ÷ 5 = 127 r 2."
+  ],
+  "why": "We divide each place from the left. What is left is exchanged into the next place. What is left at the ones is the remainder.",
+  "say": [
+   "Divide each place from the left.",
+   "Write what is left small.",
+   "637 ÷ 5 = 127 r 2."
+  ],
+  "answer": "637 ÷ 5 = 127 r 2."
+ },
+ "youdo-3": {
+  "goal": "We find: 70,827 ÷ 3 = ?",
+  "steps": [
+   "Ten thousands: 7 ÷ 3 = 2 r 1. Write 2 above. Exchange: 1 small before the next digit.",
+   "Thousands: 10 ÷ 3 = 3 r 1. Write 3 above. Exchange: 1 small before the next digit.",
+   "Hundreds: 18 ÷ 3 = 6. Write 6 above.",
+   "Tens: 2 ÷ 3 = 0 r 2. Write 0 above. Exchange: 2 small before the next digit.",
+   "Ones: 27 ÷ 3 = 9. Write 9 above.",
+   "So 70,827 ÷ 3 = 23,609."
+  ],
+  "why": "We divide each place from the left. What is left is exchanged into the next place.",
+  "say": [
+   "Divide each place from the left.",
+   "Write what is left small.",
+   "70,827 ÷ 3 = 23,609."
+  ],
+  "answer": "70,827 ÷ 3 = 23,609."
+ },
+ "youdo-5": {
+  "goal": "We find: how many full boxes 18,451 strawberries make.",
+  "steps": [
+   "Ten thousands: 1 is less than 8. Leave its box empty. Start with 18.",
+   "Thousands: 18 ÷ 8 = 2 r 2. Write 2 above. Exchange: 2 small before the next digit.",
+   "Hundreds: 24 ÷ 8 = 3. Write 3 above.",
+   "Tens: 5 ÷ 8 = 0 r 5. Write 0 above. Exchange: 5 small before the next digit.",
+   "Ones: 51 ÷ 8 = 6 r 3. Write 6 above. 3 is left: write r 3.",
+   "So 18,451 ÷ 8 = 2,306 r 3. The 3 left do not fill a box: 2,306 full boxes."
+  ],
+  "why": "We divide each place from the left. What is left is exchanged into the next place. What is left at the ones is the remainder.",
+  "say": [
+   "Divide each place from the left.",
+   "Write what is left small.",
+   "2,306 full boxes."
+  ],
+  "answer": "18,451 ÷ 8 = 2,306 r 3. 2,306 full boxes."
+ },
+ "youdo-6": {
+  "goal": "We find: how many rides so all 1,136 visitors go once.",
+  "steps": [
+   "Write 1,136 under the bar, 7 in front. 1 is less than 7. Start with 11.",
+   "Hundreds: 11 ÷ 7 = 1 r 4. Write 1 above. Exchange: 4 small before the next digit.",
+   "Tens: 43 ÷ 7 = 6 r 1. Write 6 above. Exchange: 1 small before the next digit.",
+   "Ones: 16 ÷ 7 = 2 r 2. Write 2 above. 2 is left: write r 2.",
+   "Do the visitors left over need a ride? Yes. Add 1 more ride.",
+   "So 1,136 ÷ 7 = 162 r 2. 163 rides."
+  ],
+  "why": "We divide each place from the left. What is left is exchanged into the next place. What is left at the ones is the remainder.",
+  "say": [
+   "Divide each place from the left.",
+   "Write what is left small.",
+   "163 rides."
+  ],
+  "answer": "1,136 ÷ 7 = 162 r 2. 163 rides."
+ },
+ "exit-0": {
+  "goal": "We find: 6,252 ÷ 4 = ?",
+  "steps": [
+   "Write 6,252 under the division bar and 4 in front.",
+   "Thousands: 6 ÷ 4 = 1 r 2. Write 1 above. Exchange: 2 small before the next digit.",
+   "Hundreds: 22 ÷ 4 = 5 r 2. Write 5 above. Exchange: 2 small before the next digit.",
+   "Tens: 25 ÷ 4 = 6 r 1. Write 6 above. Exchange: 1 small before the next digit.",
+   "Ones: 12 ÷ 4 = 3. Write 3 above.",
+   "So 6,252 ÷ 4 = 1,563."
+  ],
+  "why": "We divide each place from the left. What is left is exchanged into the next place.",
+  "say": [
+   "Divide each place from the left.",
+   "Write what is left small.",
+   "6,252 ÷ 4 = 1,563."
+  ],
+  "answer": "6,252 ÷ 4 = 1,563.",
+  "note": "The Exit key is empty; the answer is worked out from the card's numbers."
+ },
+ "exit-1": {
+  "goal": "We find: how many tables are needed for 349 guests.",
+  "steps": [
+   "Write 349 under the bar and 8 in front.",
+   "Hundreds: 3 is less than 8. Leave its box empty. Start with 34.",
+   "Tens: 34 ÷ 8 = 4 r 2. Write 4 above. Exchange: 2 small before the next digit.",
+   "Ones: 29 ÷ 8 = 3 r 5. Write 3 above. 5 is left: write r 5.",
+   "Do the guests left over need a table? Yes. Add 1 more table.",
+   "So 349 ÷ 8 = 43 r 5. 44 tables are needed."
+  ],
+  "why": "We divide each place from the left. What is left is exchanged into the next place. What is left at the ones is the remainder.",
+  "say": [
+   "Divide each place from the left.",
+   "Write what is left small.",
+   "44 tables are needed."
+  ],
+  "answer": "349 ÷ 8 = 43 r 5. 44 tables are needed.",
+  "note": "The Exit key is empty; the answer is worked out from the card's numbers."
+ },
+ "warm-3": {
+  "goal": "We find: the perimeter of the rectangle.",
+  "steps": [
+   "Label every side: 12, 7, 12 and 7 cm.",
+   "Add: 12 + 7 = 19. 19 + 12 = 31.",
+   "So 31 + 7 = 38. The perimeter is 38 cm."
+  ],
+  "why": "The perimeter is the distance all the way around. We add every side once.",
+  "say": [
+   "Label every side.",
+   "Add each side once.",
+   "The perimeter is 38 cm."
+  ],
+  "answer": "The perimeter is 38 cm."
+ },
+ "warm-0": {
+  "goal": "We find: 9 × 8 = ?",
+  "steps": [
+   "Count in 8s, 9 times: 8, 16, 24, 32, 40, 48, 56, 64, 72.",
+   "That is 9 jumps.",
+   "So 9 × 8 = 72."
+  ],
+  "why": "9 jumps of 8 land on 72.",
+  "say": [
+   "Count in 8s, 9 times.",
+   "9 × 8 = 72."
+  ],
+  "answer": "9 × 8 = 72."
+ },
+ "pre-0": {
+  "goal": "We find: 42 ÷ 6 = ?",
+  "steps": [
+   "Count up in 6s to 42: 6, 12, 18, 24, 30, 36, 42.",
+   "Count the jumps: 7.",
+   "So 42 ÷ 6 = 7."
+  ],
+  "why": "7 × 6 = 42.",
+  "say": [
+   "How many 6s in 42?",
+   "42 ÷ 6 = 7."
+  ],
+  "answer": "42 ÷ 6 = 7."
+ },
+ "wedo-2": {
+  "goal": "We decide: is Jaber right that 8,036 ÷ 4 = 209?",
+  "steps": [
+   "Thousands: 8 ÷ 4 = 2.",
+   "Hundreds: 0 ÷ 4 = 0. Write 0.",
+   "Tens: no 4s in 3 tens. Write 0. Exchange 3 tens for 30 ones.",
+   "Ones: 36 ÷ 4 = 9.",
+   "So circle False. 8,036 ÷ 4 = 2,009."
+  ],
+  "why": "Jaber lost the 0s. Check: 209 × 4 = 836, not 8,036.",
+  "say": [
+   "No groups, so I write 0.",
+   "8,036 ÷ 4 = 2,009.",
+   "It is false."
+  ],
+  "answer": "False. 8,036 ÷ 4 = 2,009."
+ },
+ "warm-1": {
+  "goal": "We find: 4,562,318 rounded to the nearest million.",
+  "steps": [
+   "4,562,318 is between 4,000,000 and 5,000,000.",
+   "Mark halfway: 4,500,000.",
+   "4,562,318 is after halfway.",
+   "4,562,318 is nearer 5,000,000 than 4,000,000.",
+   "So 4,562,318 rounds to 5,000,000."
+  ],
+  "why": "4,562,318 is after halfway, 4,500,000, so it is nearer 5,000,000.",
+  "say": [
+   "4,562,318 is between 4,000,000 and 5,000,000.",
+   "It is after halfway.",
+   "4,562,318 rounds to 5,000,000."
+  ],
+  "answer": "4,562,318 rounds to 5,000,000."
+ }
+}

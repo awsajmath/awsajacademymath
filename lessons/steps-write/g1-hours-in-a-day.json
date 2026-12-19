@@ -297,5 +297,20 @@
    "A day is 24 hours."
   ],
   "answer": "The hour hand goes round 2 times. 12 + 12 = 24."
+ },
+ "pre-0": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "The long hand points to 12. That means o’clock.",
+   "The short hand points to 8. That is the hour.",
+   "So the time is 8 o’clock."
+  ],
+  "why": "The long hand on 12 means o’clock, and the short hand shows the hour.",
+  "say": [
+   "The long hand is on 12.",
+   "That means o’clock.",
+   "It is 8 o’clock."
+  ],
+  "answer": "The time is 8 o’clock."
  }
 }

@@ -237,21 +237,21 @@
   "note": "Exit answer key is empty; 4,004 is from the guide."
  },
  "exit-1": {
-  "goal": "We find: Ron's number.",
+  "goal": "We find: Rashid's number.",
   "steps": [
-   "1,000 more than Ron's number is 3,942.",
-   "Then Ron's number is 1,000 less than 3,942.",
+   "1,000 more than Rashid's number is 3,942.",
+   "Then Rashid's number is 1,000 less than 3,942.",
    "Take 1 thousand away: 3 thousands become 2 thousands.",
    "Check: 1,000 more than 2,942 is 3,942.",
-   "So Ron's number is 2,942."
+   "So Rashid's number is 2,942."
   ],
   "why": "1,000 less undoes 1,000 more: 3,942 − 1,000 = 2,942.",
   "say": [
    "I work backwards.",
    "I take 1,000 away.",
-   "Ron's number is 2,942."
+   "Rashid's number is 2,942."
   ],
-  "answer": "Ron's number is 2,942.",
+  "answer": "Rashid's number is 2,942.",
   "note": "Exit answer key is empty; 2,942 is from the guide."
  },
  "youdo-5": {
@@ -273,12 +273,12 @@
   "note": "Card text shows only 'Complete the table'; the number 2,906 and the headings come from the key and guide."
  },
  "youdo-7": {
-  "goal": "We decide: which numbers Dora could make with 1 more counter on 1,314.",
+  "goal": "We decide: which numbers Dana could make with 1 more counter on 1,314.",
   "steps": [
    "Add a 1,000 counter: 2,314.",
    "Add a 100 counter: 1,414.",
    "Add a 10 counter: 1,324. Add a 1 counter: 1,315.",
-   "1,404 and 1,415 change 2 places, so Dora cannot make them.",
+   "1,404 and 1,415 change 2 places, so Dana cannot make them.",
    "So circle 2,314, 1,324 and 1,315."
   ],
   "why": "1 more counter changes just 1 place by 1.",
@@ -286,6 +286,36 @@
    "1 more counter changes 1 place.",
    "2,314, 1,324 and 1,315."
   ],
-  "answer": "Dora could make 2,314, 1,324 and 1,315."
+  "answer": "Dana could make 2,314, 1,324 and 1,315."
+ },
+ "warm-0": {
+  "goal": "We find: 9 × 4 = ?",
+  "steps": [
+   "Count in 4s, 9 times: 4, 8, 12, 16, 20, 24, 28, 32, 36.",
+   "That is 9 jumps.",
+   "So 9 × 4 = 36."
+  ],
+  "why": "9 jumps of 4 land on 36.",
+  "say": [
+   "Count in 4s, 9 times.",
+   "9 × 4 = 36."
+  ],
+  "answer": "9 × 4 = 36."
+ },
+ "warm-3": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25.",
+   "The short hand is between 3 and 4. It has gone past 3. That is the hour.",
+   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
+   "So the time is 3:25."
+  ],
+  "why": "The long hand shows 25 minutes, and the short hand has gone past 3.",
+  "say": [
+   "Count in 5s to the long hand.",
+   "The short hand is past 3.",
+   "It is 3:25."
+  ],
+  "answer": "The time is 3:25."
  }
 }

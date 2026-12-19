@@ -316,5 +316,37 @@
    "70 × 10 = 700."
   ],
   "answer": "70 × 10 = 700."
+ },
+ "warm-0": {
+  "goal": "We find: 720 ÷ 6 = ?",
+  "steps": [
+   "7 ÷ 6 = 1 r 1. Exchange: 1 small before the next digit. 12 ÷ 6 = 2.",
+   "0 ÷ 6 = 0.",
+   "So 720 ÷ 6 = 120."
+  ],
+  "why": "We divide each place from the left. What is left is exchanged into the next place.",
+  "say": [
+   "Divide each place from the left.",
+   "Write what is left small.",
+   "720 ÷ 6 = 120."
+  ],
+  "answer": "720 ÷ 6 = 120."
+ },
+ "warm-3": {
+  "goal": "We find: 4.67 rounded to 1 decimal place.",
+  "steps": [
+   "Count in tenths: 4.67 is between 4.6 and 4.7.",
+   "Mark halfway: 4.65.",
+   "4.67 is after halfway.",
+   "4.67 is nearer 4.7 than 4.6.",
+   "So 4.67 rounds to 4.7."
+  ],
+  "why": "4.67 is after halfway, 4.65, so it is nearer 4.7.",
+  "say": [
+   "4.67 is between 4.6 and 4.7.",
+   "It is after halfway.",
+   "4.67 rounds to 4.7."
+  ],
+  "answer": "4.67 rounds to 4.7."
  }
 }

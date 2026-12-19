@@ -14,5 +14,36 @@
    "True, False, True."
   ],
   "answer": "True. False (put part squares together). True."
+ },
+ "warm-0": {
+  "goal": "We find: 7 × 8 = ?",
+  "steps": [
+   "Count in 8s, 7 times: 8, 16, 24, 32, 40, 48, 56.",
+   "That is 7 jumps.",
+   "So 7 × 8 = 56."
+  ],
+  "why": "7 jumps of 8 land on 56.",
+  "say": [
+   "Count in 8s, 7 times.",
+   "7 × 8 = 56."
+  ],
+  "answer": "7 × 8 = 56."
+ },
+ "warm-2": {
+  "goal": "We find: 347 rounded to the nearest 10.",
+  "steps": [
+   "347 is between 340 and 350.",
+   "Mark halfway: 345.",
+   "347 is after halfway.",
+   "347 is nearer 350 than 340.",
+   "So 347 rounds to 350."
+  ],
+  "why": "347 is after halfway, 345, so it is nearer 350.",
+  "say": [
+   "347 is between 340 and 350.",
+   "It is after halfway.",
+   "347 rounds to 350."
+  ],
+  "answer": "347 rounds to 350."
  }
 }

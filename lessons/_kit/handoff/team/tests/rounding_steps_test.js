@@ -2,12 +2,16 @@
 // roundModel / drawRound / decideHTML). On a G3 round to 10, a G4 round to 1,000, a G5 decimal, one number to three places,
 // a paper question and an assessment key:
 // - full screen Steps, the goal line "We find: ...", one step per Next, earlier steps grey, the Why pill on the last step;
-// - the number big, its place circled, the decider underlined; the rhyme; the Rounding mountain (the ball on the decider
+// - the number big, its place circled, the decider underlined; the rule card in plain words ("5 or more: Up." /
+//   "4 or less: Rest."; Tim, 18 Dec: no rhyme, so "Raise the score" / "Let it rest" must not show); the Rounding mountain (the ball on the decider
 //   from the decide step); the place value chart from the roll up step; every digit after it 0 only on the last step;
 // - "You decide": Rest and Up buttons (46 px or more), Yes for the right one, Look again for the other, Start over clears it;
 // - the answer box empty until the step that finds it, then the problem's own answer; the number line's answer (green)
 //   only on the last step;
 // - nothing outside the Steps view at 1366 x 768; house words (no em dash, no "test").
+// The five lesson problems this test used to run on the mountain (G3 73 and 27 to 10, G4 4,630 to 1,000, G4 2,755 to 10, 100
+// and 1,000, G5 5.47 to a tenth) now have Write it entries (18 Dec): they are checked as WRITE cases below (the rounding
+// model with the entry's own steps, the number line alone, no mountain and no rhyme, the So line last, the answer and Why).
 //   node lessons/_kit/handoff/team/tests/rounding_steps_test.js PORT
 // Serve the repo root first: python3 -m http.server PORT
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
@@ -17,12 +21,8 @@ let fails = 0, passes = 0;
 const ok = (c, m) => { if (c) passes++; else { fails++; console.log('  FAIL', m); } };
 const wait = ms => new Promise(r => setTimeout(r, ms));
 const WORDS = /—|–|\btests?\b|regroup/i;
+// the Rounding mountain run: papers and assessment keys (no Write it data there)
 const CASES = [
-  { tag: 'G3 round to 10', url: 'lessons/g3-round-to-the-nearest-10/index.html', q: 'youdo-0', n: '27', ans: ['30'], M: 5, up: true, place: 'tens' },
-  { tag: 'G3 round to 10 (rest)', url: 'lessons/g3-round-to-the-nearest-10/index.html', q: 'ido-0', n: '73', ans: ['70'], M: 5, up: false, place: 'tens' },
-  { tag: 'G4 round to 1,000', url: 'lessons/g4-round-to-the-nearest-10-100-or-1000/index.html', q: 'youdo-2', n: '4,630', ans: ['5,000'], M: 5, up: true, place: 'thousands' },
-  { tag: 'G5 decimal to a tenth', url: 'lessons/g5-round-decimals/index.html', q: 'ido-1', n: '5.47', ans: ['5.5'], M: 5, up: true, place: 'tenths' },
-  { tag: 'G4 one number to 10, 100, 1,000', url: 'lessons/g4-round-to-the-nearest-10-100-or-1000/index.html', q: 'ido-1', n: '2,755', ans: ['2,760', '2,800', '3,000'], M: 11, up: true, place: 'tens' },
   { tag: 'G3 paper (homework)', url: 'lessons/paper/?src=lessons/papers/g3-round-to-the-nearest-10/homework-core.json', q: 'q-4', n: '83', ans: ['80'], M: 5, up: false, place: 'tens', nobox: true },
   { tag: 'G4 assessment key', url: 'lessons/paper/?pdf=lessons/tests/g4-place-value/standard-pre-key.pdf', q: 'q-6', n: '54', ans: ['50'], M: 5, up: false, place: 'tens', nobox: true }
 ];
@@ -33,7 +33,7 @@ const VIEW = () => { const b = document.querySelector('.ps-layer'); if (!b) retu
   return { side: b.classList.contains('ps-side'), popup: !!b.closest('#pspop'), goal: t(b.querySelector('.ps-goal')), now: t(b.querySelector('.ps-note.ps-now')), was: b.querySelectorAll('.ps-note.ps-was').length,
     boxes: [...b.querySelectorAll('.ps-q .ps-abox')].map(e => e.classList.contains('ps-filled') ? [...e.querySelectorAll('.kd, .ps-sep.on, .js:not(.ps-sep)')].map(x => x.classList.contains('kd') ? x.textContent.trim() : x.classList.contains('jp') ? '.' : x.dataset.c || ',').join('') : ''),
     circle: !!b.querySelector('.rd-circle'), under: !!b.querySelector('.rd-under'), ball: !!b.querySelector('.rd-ball'), zero: b.querySelectorAll('.rd-zero').length, ans: b.querySelectorAll('.rd-ans').length,
-    chart: !!b.querySelector('.rd-chart'), rhyme: /5 or more\? Raise the score!/.test(t(sv)) && /4 or less\? Let it rest\./.test(t(sv)), mountain: /Rounding mountain/.test(t(sv)),
+    chart: !!b.querySelector('.rd-chart'), rule: /5 or more: Up\./.test(t(sv)) && /4 or less: Rest\./.test(t(sv)), rhyme: /Raise the score|Let it rest/i.test(b.textContent), mountain: /Rounding mountain/.test(t(sv)), line: !!b.querySelector('.ps-round-line'),
     why: t(b.querySelector('.ps-why')), dec: [...b.querySelectorAll('.ps-decide button')].map(x => { const q = x.getBoundingClientRect(); return { v: x.dataset.v, w: q.width, h: q.height }; }),
     fb: t(b.querySelector('.ps-dfb')), over: out, inWin: r.left >= -1 && r.top >= -1 && r.right <= innerWidth + 1 && r.bottom <= innerHeight + 1, words: b.textContent }; };
 
@@ -59,7 +59,7 @@ const VIEW = () => { const b = document.querySelector('.ps-layer'); if (!b) retu
       ok(v.inWin && !v.over.length, `${c.tag} step ${k + 1}: nothing outside the Steps view (${v.over.join(', ')})`);
       if (!c.nobox) ok(v.boxes.filter(Boolean).length === done, `${c.tag} step ${k + 1}: ${done} answer boxes filled (${JSON.stringify(v.boxes)})`);
       ok(v.was === k, `${c.tag} step ${k + 1}: earlier steps grey (${v.was})`);
-      ok(v.circle && v.rhyme && v.mountain, `${c.tag} step ${k + 1}: the circled place, the rhyme, the Rounding mountain`);
+      ok(v.circle && v.rule && !v.rhyme && v.mountain, `${c.tag} step ${k + 1}: the circled place, the plain rule card (no rhyme), the Rounding mountain`);
       ok(!WORDS.test(v.words), `${c.tag} step ${k + 1}: house words`);
       if (!last && !finals.includes(k)) ok(!v.why && !v.ans && (finals.includes(k) || !v.zero), `${c.tag} step ${k + 1}: no answer yet (why ${!!v.why}, line ${v.ans}, zeros ${v.zero})`);
       if (k === 0) { ok(new RegExp('^We find: ' + c.n.replace(/[.,]/g, '\\$&') + ' to the nearest').test(v.goal), `${c.tag}: the goal line (${v.goal})`);
@@ -70,7 +70,7 @@ const VIEW = () => { const b = document.querySelector('.ps-layer'); if (!b) retu
         ok(v.dec.length === 2 && v.dec.every(d => d.w >= 46 && d.h >= 46), `${c.tag} step 3: Rest and Up buttons, 46 px or more (${JSON.stringify(v.dec)})`);
         const wrong = c.up ? 'rest' : 'up', right = c.up ? 'up' : 'rest';
         await p.click(`.ps-decide button[data-v="${wrong}"]`); await wait(150); v = await p.evaluate(VIEW);
-        ok(/^Look again/.test(v.fb), `${c.tag} step 3: ${wrong} gets "Look again" (${v.fb})`);
+        ok(/^Look again/.test(v.fb) && !/rhyme/i.test(v.fb), `${c.tag} step 3: ${wrong} gets "Look again", no rhyme (${v.fb})`);
         await p.click(`.ps-decide button[data-v="${right}"]`); await wait(150); v = await p.evaluate(VIEW);
         ok(/^Yes!/.test(v.fb) && (await p.evaluate(() => window.AwsajSteps.state().step)) === 3, `${c.tag} step 3: ${right} gets "Yes!", the step stays (${v.fb})`);
         ok(v.boxes.every(x => !x), `${c.tag} step 3: deciding shows no answer`);
@@ -87,6 +87,43 @@ const VIEW = () => { const b = document.querySelector('.ps-layer'); if (!b) retu
     await p.evaluate(() => { window.AwsajSteps.next(); window.AwsajSteps.next(); }); await wait(250);
     v = await p.evaluate(VIEW);
     ok(!v.fb && v.dec.length === 2, `${c.tag}: Start over clears the choice`);
+    await p.evaluate(() => window.AwsajSteps.close()); await wait(150);
+    ok(!errs.length, `${c.tag}: no page errors (${errs.slice(0, 2).join(' | ')})`);
+    await p.close();
+  }
+  // the five lesson problems with Write it entries: the entry's own steps on the number line, no mountain, no rhyme
+  const WRITE = [
+    { tag: 'G3 73 to 10 (Write it)', url: 'lessons/g3-round-to-the-nearest-10/index.html', q: 'ido-0', ans: ['70'], M: 5 },
+    { tag: 'G3 27 to 10 (Write it)', url: 'lessons/g3-round-to-the-nearest-10/index.html', q: 'youdo-0', ans: ['30'], M: 5 },
+    { tag: 'G4 4,630 to 1,000 (Write it)', url: 'lessons/g4-round-to-the-nearest-10-100-or-1000/index.html', q: 'youdo-2', ans: ['5,000'], M: 5 },
+    { tag: 'G4 2,755 to 10, 100, 1,000 (Write it)', url: 'lessons/g4-round-to-the-nearest-10-100-or-1000/index.html', q: 'ido-1', ans: ['2,760', '2,800', '3,000'], M: 4 },
+    { tag: 'G5 5.47 to a tenth (Write it)', url: 'lessons/g5-round-decimals/index.html', q: 'ido-1', ans: ['5.5'], M: 5 }];
+  for (const c of WRITE) {
+    const p = await ctx.newPage(); const errs = []; p.on('pageerror', e => errs.push(e.message));
+    await p.goto(`http://localhost:${PORT}/${c.url}?layout=aplus&bar=simple`, { waitUntil: 'domcontentloaded' });
+    await p.waitForFunction(() => window.AwsajSteps && window.AwsajSteps.ready, null, { timeout: 45000 }); await wait(300);
+    const has = await p.evaluate(q => window.AwsajSteps.has(q), c.q);
+    ok(has, `${c.tag}: ${c.q} has Steps`); if (!has) { await p.close(); continue; }
+    await p.evaluate(q => window.AwsajSteps.open(q), c.q); await wait(700);
+    const s0 = await p.evaluate(() => window.AwsajSteps.state());
+    ok(s0.visual === 'round' && s0.total === c.M, `${c.tag}: the rounding model with the entry's ${c.M} steps (${s0.visual}, ${s0.total})`);
+    let v;
+    for (let k = 0; k < c.M; k++) {
+      if (k) { await p.evaluate(() => window.AwsajSteps.next()); await wait(250); }
+      v = await p.evaluate(VIEW);
+      const last = k === c.M - 1;
+      ok(v.inWin && !v.over.length, `${c.tag} step ${k + 1}: nothing outside the Steps view (${v.over.join(', ')})`);
+      ok(v.was === k, `${c.tag} step ${k + 1}: earlier steps grey (${v.was})`);
+      ok(v.line && !v.mountain && !v.rhyme && !v.dec.length, `${c.tag} step ${k + 1}: the number line alone, no mountain, no rhyme, no Rest or Up`);
+      ok(!WORDS.test(v.words), `${c.tag} step ${k + 1}: house words`);
+      ok(last === /^\d+\s*So\b/.test(v.now), `${c.tag} step ${k + 1}: only the last step starts with So (${v.now})`);
+      if (k === 0) ok(v.boxes.every(x => !x) && !v.why, `${c.tag} step 1: no answer yet`);
+      if (last) {
+        if (v.boxes.length) ok(JSON.stringify(v.boxes) === JSON.stringify(c.ans), `${c.tag} last step: the answer ${c.ans.join(', ')} (${JSON.stringify(v.boxes)})`);
+        ok(c.ans.every(a => v.now.includes(a)), `${c.tag} last step: says the answer (${v.now})`);
+        ok(v.ans >= 1 && /^Why\?/.test(v.why), `${c.tag} last step: the green jump to the answer, the Why pill (${v.ans}, ${v.why})`);
+      }
+    }
     await p.evaluate(() => window.AwsajSteps.close()); await wait(150);
     ok(!errs.length, `${c.tag}: no page errors (${errs.slice(0, 2).join(' | ')})`);
     await p.close();

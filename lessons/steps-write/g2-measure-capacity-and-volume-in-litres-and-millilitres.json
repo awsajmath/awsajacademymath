@@ -26,5 +26,51 @@
    "1 liter = 1,000 milliliters."
   ],
   "answer": "1 liter = 1,000 milliliters."
+ },
+ "warm-0": {
+  "goal": "We find: 3 × 10 = ?",
+  "steps": [
+   "Count in 10s, 3 times: 10, 20, 30.",
+   "That is 3 jumps.",
+   "So 3 × 10 = 30."
+  ],
+  "why": "3 jumps of 10 land on 30.",
+  "say": [
+   "Count in 10s, 3 times.",
+   "10, 20, 30.",
+   "3 × 10 = 30."
+  ],
+  "answer": "3 × 10 = 30."
+ },
+ "pre-1": {
+  "goal": "We find: 1,000 ÷ 5 = ?",
+  "steps": [
+   "Use a fact you know: 10 ÷ 5 = 2.",
+   "1,000 is 100 times 10, so the answer is 100 times 2.",
+   "2 × 100 = 200.",
+   "So 1,000 ÷ 5 = 200."
+  ],
+  "why": "5 × 200 = 1,000.",
+  "say": [
+   "10 ÷ 5 = 2.",
+   "1,000 ÷ 5 = 200."
+  ],
+  "answer": "1,000 ÷ 5 = 200."
+ },
+ "warm-1": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35, 40, 45, 50.",
+   "The short hand is nearly at 10, but not there yet. It has gone past 9. That is the hour.",
+   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
+   "So the time is 9:50."
+  ],
+  "why": "The long hand shows 50 minutes, and the short hand has gone past 9.",
+  "say": [
+   "Count in 5s to the long hand.",
+   "The short hand is past 9.",
+   "It is 9:50."
+  ],
+  "answer": "The time is 9:50."
  }
 }

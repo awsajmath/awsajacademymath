@@ -182,14 +182,14 @@
   "answer": "The factors of 25 are 1, 5 and 25. No, 25 is not prime."
  },
  "youdo-6": {
-  "goal": "We find: Teddy's prime number from the clues.",
+  "goal": "We find: Talal's prime number from the clues.",
   "steps": [
    "3 less than a multiple of 10: 17, 27 or 37.",
    "27 = 3 × 9. It is not prime.",
    "17: 16 is not a multiple of 6. No.",
    "37: 36 + 1. 36 is a multiple of 6. Yes.",
    "Check: 40 − 3 = 37, and 37 is prime.",
-   "So Teddy's number is 37."
+   "So Talal's number is 37."
   ],
   "why": "37 is prime, 37 = 36 + 1 and 37 = 40 − 3.",
   "say": [
@@ -197,7 +197,7 @@
    "36 + 1 = 37.",
    "40 − 3 = 37."
   ],
-  "answer": "Teddy's number is 37."
+  "answer": "Talal's number is 37."
  },
  "exit-0": {
   "goal": "We find: the factors of 15. We decide: is 15 prime?",
@@ -288,13 +288,13 @@
   "note": "The number grid (51 to 80) is only in the picture; the range follows the guide."
  },
  "youdo-7": {
-  "goal": "We find: Kim's prime number from the clues.",
+  "goal": "We find: Khadija's prime number from the clues.",
   "steps": [
    "Factors of 48: 1, 2, 3, 4, 6, 8, 12, 16, 24, 48.",
    "Take away 1 from each: 0, 1, 2, 3, 5, 7, 11, 15, 23, 47.",
    "1 more than a multiple of 11: 12, 23, 34, 45 ...",
    "23 is in both lists, and 23 is prime.",
-   "So Kim's number is 23."
+   "So Khadija's number is 23."
   ],
   "why": "23 = 22 + 1, 22 is a multiple of 11, and 23 + 1 = 24 is a factor of 48.",
   "say": [
@@ -302,7 +302,7 @@
    "22 + 1 = 23.",
    "23 + 1 = 24."
   ],
-  "answer": "Kim's number is 23."
+  "answer": "Khadija's number is 23."
  },
  "exit-1": {
   "goal": "We decide: which number is the only even prime?",
@@ -334,5 +334,19 @@
    "Kilo means 1,000."
   ],
   "answer": "1 kg = 1,000 g."
+ },
+ "warm-0": {
+  "goal": "We find: 8 × 7 = ?",
+  "steps": [
+   "Count in 7s, 8 times: 7, 14, 21, 28, 35, 42, 49, 56.",
+   "That is 8 jumps.",
+   "So 8 × 7 = 56."
+  ],
+  "why": "8 jumps of 7 land on 56.",
+  "say": [
+   "Count in 7s, 8 times.",
+   "8 × 7 = 56."
+  ],
+  "answer": "8 × 7 = 56."
  }
 }

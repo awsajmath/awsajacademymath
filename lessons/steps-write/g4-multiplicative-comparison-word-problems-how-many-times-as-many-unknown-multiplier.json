@@ -13,5 +13,144 @@
    "It starts at 8:45."
   ],
   "answer": "15 minutes before 9:00 is 8:45."
+ },
+ "warm-0": {
+  "goal": "We find: 56 ÷ 7 = ?",
+  "steps": [
+   "Count up in 7s to 56: 7, 14, 21, 28, 35, 42, 49, 56.",
+   "Count the jumps: 8.",
+   "So 56 ÷ 7 = 8."
+  ],
+  "why": "8 × 7 = 56.",
+  "say": [
+   "How many 7s in 56?",
+   "56 ÷ 7 = 8."
+  ],
+  "answer": "56 ÷ 7 = 8."
+ },
+ "pre-0": {
+  "goal": "We find: 24 ÷ 6 = ?",
+  "steps": [
+   "Count up in 6s to 24: 6, 12, 18, 24.",
+   "Count the jumps: 4.",
+   "So 24 ÷ 6 = 4."
+  ],
+  "why": "4 × 6 = 24.",
+  "say": [
+   "How many 6s in 24?",
+   "6, 12, 18, 24.",
+   "24 ÷ 6 = 4."
+  ],
+  "answer": "24 ÷ 6 = 4."
+ },
+ "ido-0": {
+  "goal": "We find: how many times as long the blue ribbon is. Red: 6 inches. Blue: 18 inches.",
+  "steps": [
+   "How many 6s fit in 18? 18 = n × 6.",
+   "Divide: big ÷ small. n = 18 ÷ 6.",
+   "Count up in 6s to 18: 6, 12, 18. That is 3 jumps.",
+   "So n = 3. The blue ribbon is 3 times as long."
+  ],
+  "why": "3 × 6 = 18.",
+  "say": [
+   "18 = n × 6.",
+   "n = 18 ÷ 6 = 3.",
+   "3 times as long."
+  ],
+  "answer": "n = 18 ÷ 6 = 3. 3 times as long."
+ },
+ "ido-1": {
+  "goal": "We find: how many more and how many times as many. Asma 12, Luay 4.",
+  "steps": [
+   "How many more: subtract. 12 − 4 = 8.",
+   "How many times as many: divide. 12 ÷ 4.",
+   "Count up in 4s to 12: 4, 8, 12. That is 3 jumps.",
+   "So 12 − 4 = 8 more, and 12 ÷ 4 = 3 times as many."
+  ],
+  "why": "4 + 8 = 12 and 3 × 4 = 12.",
+  "say": [
+   "12 − 4 = 8 more.",
+   "12 ÷ 4 = 3 times."
+  ],
+  "answer": "12 − 4 = 8 more. 12 ÷ 4 = 3 times as many."
+ },
+ "ido-2": {
+  "goal": "We find: the cost of the ball. The bike is QR 72. It costs 8 times as much as the ball.",
+  "steps": [
+   "8 copies of the ball make QR 72: 72 = 8 × b.",
+   "Divide: b = 72 ÷ 8.",
+   "Share QR 72 into 8 equal groups, 1 at a time.",
+   "Count 1 group: 9.",
+   "So b = 9. The ball costs QR 9."
+  ],
+  "why": "8 × 9 = 72.",
+  "say": [
+   "72 = 8 × b.",
+   "b = 72 ÷ 8 = 9.",
+   "The ball costs QR 9."
+  ],
+  "answer": "b = 72 ÷ 8 = 9. The ball costs QR 9."
+ },
+ "wedo-1": {
+  "goal": "We find: how many more and how many times as many laps. Joud 24, Majid 6.",
+  "steps": [
+   "How many more: subtract. 24 − 6 = 18.",
+   "How many times as many: divide. 24 ÷ 6.",
+   "Count up in 6s to 24: 6, 12, 18, 24. That is 4 jumps.",
+   "So 24 − 6 = 18 more laps, and 24 ÷ 6 = 4 times as many."
+  ],
+  "why": "6 + 18 = 24 and 4 × 6 = 24.",
+  "say": [
+   "24 − 6 = 18 more.",
+   "24 ÷ 6 = 4 times."
+  ],
+  "answer": "24 − 6 = 18 more laps. 24 ÷ 6 = 4 times as many."
+ },
+ "wedo-2": {
+  "goal": "We find: the weight of the dog. The cat is 12 pounds. The dog weighs 4 times as much.",
+  "steps": [
+   "The times is known: multiply.",
+   "d = 4 × 12.",
+   "Count in 12s, 4 times: 12, 24, 36, 48.",
+   "So d = 48. The dog weighs 48 pounds."
+  ],
+  "why": "4 copies of 12 make 48.",
+  "say": [
+   "d = 4 × 12 = 48.",
+   "The dog weighs 48 pounds."
+  ],
+  "answer": "d = 4 × 12 = 48 pounds."
+ },
+ "youdo-0": {
+  "goal": "We find: how many times as many 20 is as 4.",
+  "steps": [
+   "Small bar: 4. Long bar: 20.",
+   "Divide: 20 ÷ 4. Count up in 4s to 20: 4, 8, 12, 16, 20.",
+   "That is 5 jumps.",
+   "So 20 ÷ 4 = 5. 20 is 5 times as many as 4."
+  ],
+  "why": "5 × 4 = 20.",
+  "say": [
+   "20 ÷ 4 = 5.",
+   "20 is 5 times 4."
+  ],
+  "answer": "20 ÷ 4 = 5. 20 is 5 times as many as 4."
+ },
+ "warm-1": {
+  "goal": "We find: 362 rounded to the nearest 10.",
+  "steps": [
+   "362 is between 360 and 370.",
+   "Mark halfway: 365.",
+   "362 is before halfway.",
+   "362 is nearer 360 than 370.",
+   "So 362 rounds to 360."
+  ],
+  "why": "362 is before halfway, 365, so it is nearer 360.",
+  "say": [
+   "362 is between 360 and 370.",
+   "It is before halfway.",
+   "362 rounds to 360."
+  ],
+  "answer": "362 rounds to 360."
  }
 }

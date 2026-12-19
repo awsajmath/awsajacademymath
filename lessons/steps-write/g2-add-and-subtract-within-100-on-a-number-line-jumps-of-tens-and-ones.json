@@ -1,0 +1,34 @@
+{
+ "warm-0": {
+  "goal": "We find: 6 × 2 = ?",
+  "steps": [
+   "Count in 2s, 6 times: 2, 4, 6, 8, 10, 12.",
+   "That is 6 jumps.",
+   "So 6 × 2 = 12."
+  ],
+  "why": "6 jumps of 2 land on 12.",
+  "say": [
+   "Count in 2s, 6 times.",
+   "2, 4, 6, 8, 10, 12.",
+   "6 × 2 = 12."
+  ],
+  "answer": "6 × 2 = 12."
+ },
+ "warm-1": {
+  "goal": "We decide: which time the clock shows.",
+  "steps": [
+   "The long hand points to 12. That means o’clock.",
+   "The short hand points to 9. That is the hour.",
+   "9 o’clock: yes.",
+   "Half past 9: no. The long hand is not on 6.",
+   "So circle 9 o’clock."
+  ],
+  "why": "The long hand on 12 means o’clock, and the short hand shows the hour.",
+  "say": [
+   "The long hand is on 12.",
+   "That means o’clock.",
+   "It is 9 o’clock."
+  ],
+  "answer": "The time is 9 o’clock. Circle 9 o’clock."
+ }
+}

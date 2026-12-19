@@ -14,5 +14,305 @@
    "The ones part is 3."
   ],
   "answer": "63 = 60 + 3."
+ },
+ "warm-3": {
+  "goal": "We find: the number for 3 hundreds, 4 tens and 6 ones.",
+  "steps": [
+   "Hundreds: 3. Tens: 4. Ones: 6.",
+   "Read the digits from the left.",
+   "So the number is 346."
+  ],
+  "why": "Each count is the digit in its column: 3 hundreds, 4 tens and 6 ones is 346.",
+  "say": [
+   "Each count in its column.",
+   "The number is 346."
+  ],
+  "answer": "The number is 346."
+ },
+ "pre-2": {
+  "goal": "We find: 60 ÷ 3 = ?",
+  "steps": [
+   "6 tens into 3 rows: 2 tens in each row.",
+   "So 60 ÷ 3 = 20."
+  ],
+  "why": "6 tens shared into 3 rows gives 2 tens in each row.",
+  "say": [
+   "Share the biggest place first.",
+   "Read one row.",
+   "60 ÷ 3 = 20."
+  ],
+  "answer": "60 ÷ 3 = 20."
+ },
+ "ido-0": {
+  "goal": "We find: 39 ÷ 3 = ?",
+  "steps": [
+   "Share the 3 tens into 3 rows: 1 ten in each row.",
+   "Share the 9 ones into 3 rows: 3 ones in each row.",
+   "So one row is 1 ten and 3 ones. 39 ÷ 3 = 13."
+  ],
+  "why": "We share the tens first, then the ones. Every row gets the same.",
+  "say": [
+   "Share the tens first.",
+   "Read one row.",
+   "39 ÷ 3 = 13."
+  ],
+  "answer": "39 ÷ 3 = 13."
+ },
+ "ido-1": {
+  "goal": "We find: 84 ÷ 4 = ?",
+  "steps": [
+   "84 is 80 and 4.",
+   "80 is 8 tens. Count in 4s to 8: 4, 8.",
+   "4 ones: share them into 4 groups.",
+   "So 80 ÷ 4 = 20 and 4 ÷ 4 = 1. 84 ÷ 4 = 20 + 1 = 21."
+  ],
+  "why": "We split 84 into parts that 4 divides. We divide each part, then add the answers.",
+  "say": [
+   "Split into parts.",
+   "Divide each part by 4.",
+   "Add the answers.",
+   "84 ÷ 4 = 21."
+  ],
+  "answer": "84 ÷ 4 = 21."
+ },
+ "ido-2": {
+  "goal": "We find: how many dates each friend gets.",
+  "steps": [
+   "Share the 3 tens into 3 rows: 1 ten in each row.",
+   "Share the 6 ones into 3 rows: 2 ones in each row.",
+   "So 36 ÷ 3 = 12. Each friend gets 12 dates."
+  ],
+  "why": "We share the tens first, then the ones. Every row gets the same.",
+  "say": [
+   "Share the tens first.",
+   "Read one row.",
+   "Each friend gets 12 dates."
+  ],
+  "answer": "36 ÷ 3 = 12. Each friend gets 12 dates."
+ },
+ "wedo-1": {
+  "goal": "We find: 66 ÷ 2 = ?",
+  "steps": [
+   "66 is 60 and 6.",
+   "60 is 6 tens. Count in 2s to 6: 2, 4, 6.",
+   "6 ÷ 2: count in 2s to 6: 2, 4, 6.",
+   "So 60 ÷ 2 = 30 and 6 ÷ 2 = 3. 66 ÷ 2 = 30 + 3 = 33."
+  ],
+  "why": "We split 66 into parts that 2 divides. We divide each part, then add the answers.",
+  "say": [
+   "Split into parts.",
+   "Divide each part by 2.",
+   "Add the answers.",
+   "66 ÷ 2 = 33."
+  ],
+  "answer": "66 ÷ 2 = 33."
+ },
+ "youdo-0": {
+  "goal": "We find: 68 ÷ 2 = ?",
+  "steps": [
+   "Share the 6 tens into 2 rows: 3 tens in each row.",
+   "Share the 8 ones into 2 rows: 4 ones in each row.",
+   "So one row is 3 tens and 4 ones. 68 ÷ 2 = 34."
+  ],
+  "why": "We share the tens first, then the ones. Every row gets the same.",
+  "say": [
+   "Share the tens first.",
+   "Read one row.",
+   "68 ÷ 2 = 34."
+  ],
+  "answer": "68 ÷ 2 = 34."
+ },
+ "youdo-1": {
+  "goal": "We find: 69 ÷ 3 = ?",
+  "steps": [
+   "69 is 60 and 9.",
+   "60 is 6 tens. Count in 3s to 6: 3, 6.",
+   "9 ÷ 3: count in 3s to 9: 3, 6, 9.",
+   "So 60 ÷ 3 = 20 and 9 ÷ 3 = 3. 69 ÷ 3 = 20 + 3 = 23."
+  ],
+  "why": "We split 69 into parts that 3 divides. We divide each part, then add the answers.",
+  "say": [
+   "Split into parts.",
+   "Divide each part by 3.",
+   "Add the answers.",
+   "69 ÷ 3 = 23."
+  ],
+  "answer": "69 ÷ 3 = 23."
+ },
+ "youdo-3": {
+  "goal": "We find: 96 ÷ 3 = ?",
+  "steps": [
+   "Share the 9 tens into 3 rows: 3 tens in each row.",
+   "Share the 6 ones into 3 rows: 2 ones in each row.",
+   "So one row is 3 tens and 2 ones. 96 ÷ 3 = 32."
+  ],
+  "why": "We share the tens first, then the ones. Every row gets the same.",
+  "say": [
+   "Share the tens first.",
+   "Read one row.",
+   "96 ÷ 3 = 32."
+  ],
+  "answer": "96 ÷ 3 = 32."
+ },
+ "youdo-6": {
+  "goal": "We find: how many stickers each child gets.",
+  "steps": [
+   "Omar and 2 friends is 3 people.",
+   "Share the 6 tens into 3 rows: 2 tens in each row.",
+   "Share the 3 ones into 3 rows: 1 one in each row.",
+   "So 63 ÷ 3 = 21. Each child gets 21 stickers."
+  ],
+  "why": "We share the tens first, then the ones. Every row gets the same.",
+  "say": [
+   "Share the tens first.",
+   "Read one row.",
+   "Each child gets 21 stickers."
+  ],
+  "answer": "63 ÷ 3 = 21. Each child gets 21 stickers."
+ },
+ "exit-0": {
+  "goal": "We find: 64 ÷ 2 = ?",
+  "steps": [
+   "64 is 60 and 4.",
+   "60 is 6 tens. Count in 2s to 6: 2, 4, 6.",
+   "4 ÷ 2: count in 2s to 4: 2, 4.",
+   "So 60 ÷ 2 = 30 and 4 ÷ 2 = 2. 64 ÷ 2 = 30 + 2 = 32."
+  ],
+  "why": "We split 64 into parts that 2 divides. We divide each part, then add the answers.",
+  "say": [
+   "Split into parts.",
+   "Divide each part by 2.",
+   "Add the answers.",
+   "64 ÷ 2 = 32."
+  ],
+  "answer": "64 ÷ 2 = 32.",
+  "note": "The Exit key is empty; the answer is worked out from the card's numbers."
+ },
+ "youdo-2": {
+  "goal": "We find: 86 ÷ 2 = ?",
+  "steps": [
+   "86 is 80 and 6.",
+   "80 is 8 tens. Count in 2s to 8: 2, 4, 6, 8.",
+   "6 ÷ 2: count in 2s to 6: 2, 4, 6.",
+   "So 80 ÷ 2 = 40 and 6 ÷ 2 = 3. 86 ÷ 2 = 40 + 3 = 43."
+  ],
+  "why": "We split 86 into parts that 2 divides. We divide each part, then add the answers.",
+  "say": [
+   "Split into parts.",
+   "Divide each part by 2.",
+   "Add the answers.",
+   "86 ÷ 2 = 43."
+  ],
+  "answer": "86 ÷ 2 = 43."
+ },
+ "youdo-5": {
+  "goal": "We find: how many pencils each teacher gets.",
+  "steps": [
+   "Share the 4 tens into 4 rows: 1 ten in each row.",
+   "Share the 8 ones into 4 rows: 2 ones in each row.",
+   "So 48 ÷ 4 = 12. Each teacher gets 12 pencils."
+  ],
+  "why": "We share the tens first, then the ones. Every row gets the same.",
+  "say": [
+   "Share the tens first.",
+   "Read one row.",
+   "Each teacher gets 12 pencils."
+  ],
+  "answer": "48 ÷ 4 = 12. Each teacher gets 12 pencils."
+ },
+ "warm-0": {
+  "goal": "We find: 5 × 3 = ?",
+  "steps": [
+   "Turn it: 5 × 3 = 3 × 5.",
+   "Count in 5s, 3 times: 5, 10, 15.",
+   "That is 3 jumps.",
+   "So 5 × 3 = 15."
+  ],
+  "why": "3 jumps of 5 land on 15.",
+  "say": [
+   "Count in 5s, 3 times.",
+   "5, 10, 15.",
+   "5 × 3 = 15."
+  ],
+  "answer": "5 × 3 = 15."
+ },
+ "pre-1": {
+  "goal": "We find: 6 ÷ 3 = ?",
+  "steps": [
+   "Count up in 3s to 6: 3, 6.",
+   "Count the jumps: 2.",
+   "So 6 ÷ 3 = 2."
+  ],
+  "why": "2 × 3 = 6.",
+  "say": [
+   "How many 3s in 6?",
+   "3, 6.",
+   "6 ÷ 3 = 2."
+  ],
+  "answer": "6 ÷ 3 = 2."
+ },
+ "warm-1": {
+  "goal": "We find: 10 × 4 = ?",
+  "steps": [
+   "Turn it: 10 × 4 = 4 × 10.",
+   "Count in 10s, 4 times: 10, 20, 30, 40.",
+   "That is 4 jumps.",
+   "So 10 × 4 = 40."
+  ],
+  "why": "4 jumps of 10 land on 40.",
+  "say": [
+   "Count in 10s, 4 times.",
+   "10, 20, 30, 40.",
+   "10 × 4 = 40."
+  ],
+  "answer": "10 × 4 = 40."
+ },
+ "wedo-0": {
+  "goal": "We find: 48 shared into 4 equal rows.",
+  "steps": [
+   "48 is 4 tens and 8 ones.",
+   "Share the tens: 1 ten in each of the 4 rows.",
+   "Share the ones: 8 ones into 4 rows is 2 in each row.",
+   "Read 1 row: 1 ten and 2 ones is 12.",
+   "So 48 ÷ 4 = 12. Each row has 12."
+  ],
+  "why": "4 × 12 = 48: 4 tens and 8 ones.",
+  "say": [
+   "1 ten, 2 ones in each row.",
+   "48 ÷ 4 = 12."
+  ],
+  "answer": "48 ÷ 4 = 12. Each row has 1 ten and 2 ones."
+ },
+ "wedo-2": {
+  "goal": "We decide: is Dalal right that 44 ÷ 4 = 22?",
+  "steps": [
+   "44 is 4 tens and 4 ones.",
+   "Share the tens into 4 rows: 40 ÷ 4 = 10.",
+   "Share the ones into 4 rows: 4 ÷ 4 = 1.",
+   "Each row is 10 and 1: 11. It is not 22.",
+   "So circle False. 44 ÷ 4 = 11."
+  ],
+  "why": "4 × 11 = 44. Dalal counted counters, not their value.",
+  "say": [
+   "44 ÷ 4 = 11.",
+   "Dalal is not right."
+  ],
+  "answer": "False. 44 ÷ 4 = 11."
+ },
+ "youdo-4": {
+  "goal": "We decide: which answers are 11? We circle them.",
+  "steps": [
+   "a) 22 ÷ 2: 2 tens ÷ 2 = 1 ten, 2 ones ÷ 2 = 1 one. 11.",
+   "b) 55 ÷ 5: 1 ten and 1 one. 11.",
+   "c) 64 ÷ 4: 60 ÷ 4 is not 1 ten. 64 ÷ 4 = 16, not 11.",
+   "d) 88 ÷ 8: 1 ten and 1 one. 11.",
+   "So circle a) 22 ÷ 2, b) 55 ÷ 5 and d) 88 ÷ 8."
+  ],
+  "why": "11 is 1 ten and 1 one in each group. 4 × 16 = 64.",
+  "say": [
+   "Check every choice.",
+   "Three of them are 11."
+  ],
+  "answer": "a) 22 ÷ 2, b) 55 ÷ 5 and d) 88 ÷ 8 are 11."
  }
 }

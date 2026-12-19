@@ -288,5 +288,37 @@
    "Maha is right."
   ],
   "answer": "Yes. 1 day = 24 hours, and 24 + 24 = 48."
+ },
+ "warm-0": {
+  "goal": "We find: 5 × 4 = ?",
+  "steps": [
+   "Turn it: 5 × 4 = 4 × 5.",
+   "Count in 5s, 4 times: 5, 10, 15, 20.",
+   "That is 4 jumps.",
+   "So 5 × 4 = 20."
+  ],
+  "why": "4 jumps of 5 land on 20.",
+  "say": [
+   "Count in 5s, 4 times.",
+   "5, 10, 15, 20.",
+   "5 × 4 = 20."
+  ],
+  "answer": "5 × 4 = 20."
+ },
+ "warm-1": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25.",
+   "The short hand is between 4 and 5. It has gone past 4. That is the hour.",
+   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
+   "So the time is 4:25."
+  ],
+  "why": "The long hand shows 25 minutes, and the short hand has gone past 4.",
+  "say": [
+   "Count in 5s to the long hand.",
+   "The short hand is past 4.",
+   "It is 4:25."
+  ],
+  "answer": "The time is 4:25."
  }
 }

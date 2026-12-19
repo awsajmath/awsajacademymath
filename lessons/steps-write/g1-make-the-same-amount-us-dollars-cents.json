@@ -317,5 +317,20 @@
   ],
   "answer": "Circle A.",
   "note": "The coins are only in the picture; the key says A."
+ },
+ "warm-3": {
+  "goal": "We find: the greater number, 45 or 54.",
+  "steps": [
+   "Compare the tens: 4 and 5.",
+   "4 is less than 5.",
+   "So 54 is greater. Circle 54."
+  ],
+  "why": "The first different column decides: 5 tens is more than 4 tens.",
+  "say": [
+   "Start at the left.",
+   "First different column: the tens.",
+   "54 is greater."
+  ],
+  "answer": "54 is the greater number."
  }
 }

@@ -13,5 +13,52 @@
    "345 + 200 = 545."
   ],
   "answer": "200 more than 345 is 545."
+ },
+ "warm-1": {
+  "goal": "We find: 7 × 8 = ?",
+  "steps": [
+   "Count in 8s, 7 times: 8, 16, 24, 32, 40, 48, 56.",
+   "That is 7 jumps.",
+   "So 7 × 8 = 56."
+  ],
+  "why": "7 jumps of 8 land on 56.",
+  "say": [
+   "Count in 8s, 7 times.",
+   "7 × 8 = 56."
+  ],
+  "answer": "7 × 8 = 56."
+ },
+ "warm-0": {
+  "goal": "We find: 74 rounded to the nearest 10.",
+  "steps": [
+   "74 is between 70 and 80.",
+   "Mark halfway: 75.",
+   "74 is before halfway.",
+   "74 is nearer 70 than 80.",
+   "So 74 rounds to 70."
+  ],
+  "why": "74 is before halfway, 75, so it is nearer 70.",
+  "say": [
+   "74 is between 70 and 80.",
+   "It is before halfway.",
+   "74 rounds to 70."
+  ],
+  "answer": "74 rounds to 70."
+ },
+ "warm-2": {
+  "goal": "We find: an estimate of 398 + 205.",
+  "steps": [
+   "398 is between 300 and 400, after 350. It rounds to 400.",
+   "205 is between 200 and 300, before 250. It rounds to 200.",
+   "400 + 200 = 600.",
+   "So 398 + 205 is about 400 + 200 = 600."
+  ],
+  "why": "398 rounds to 400 and 205 rounds to 200. 400 + 200 = 600.",
+  "say": [
+   "Round each number first.",
+   "400 + 200 = 600.",
+   "The estimate is 600."
+  ],
+  "answer": "398 + 205 is about 400 + 200 = 600."
  }
 }

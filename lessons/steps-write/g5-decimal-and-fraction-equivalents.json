@@ -329,5 +329,36 @@
    "0.6 is greater than 0.58."
   ],
   "answer": "3/5 is greater: 3/5 = 0.6, and 0.6 > 0.58."
+ },
+ "warm-0": {
+  "goal": "We find: 72 ÷ 8 = ?",
+  "steps": [
+   "Count up in 8s to 72: 8, 16, 24, 32, 40, 48, 56, 64, 72.",
+   "Count the jumps: 9.",
+   "So 72 ÷ 8 = 9."
+  ],
+  "why": "9 × 8 = 72.",
+  "say": [
+   "How many 8s in 72?",
+   "72 ÷ 8 = 9."
+  ],
+  "answer": "72 ÷ 8 = 9."
+ },
+ "warm-3": {
+  "goal": "We find: 47,362 rounded to the nearest thousand.",
+  "steps": [
+   "47,362 is between 47,000 and 48,000.",
+   "Mark halfway: 47,500.",
+   "47,362 is before halfway.",
+   "47,362 is nearer 47,000 than 48,000.",
+   "So 47,362 rounds to 47,000."
+  ],
+  "why": "47,362 is before halfway, 47,500, so it is nearer 47,000.",
+  "say": [
+   "47,362 is between 47,000 and 48,000.",
+   "It is before halfway.",
+   "47,362 rounds to 47,000."
+  ],
+  "answer": "47,362 rounds to 47,000."
  }
 }

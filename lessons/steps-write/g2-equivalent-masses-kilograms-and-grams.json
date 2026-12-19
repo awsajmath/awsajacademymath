@@ -310,5 +310,36 @@
    "250 g more."
   ],
   "answer": "250 g more make 1 kg."
+ },
+ "warm-0": {
+  "goal": "We find: 2 × 8 = ?",
+  "steps": [
+   "Count in 8s, 2 times: 8, 16.",
+   "That is 2 jumps.",
+   "So 2 × 8 = 16."
+  ],
+  "why": "2 jumps of 8 land on 16.",
+  "say": [
+   "Count in 8s, 2 times.",
+   "8, 16.",
+   "2 × 8 = 16."
+  ],
+  "answer": "2 × 8 = 16."
+ },
+ "warm-1": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "Count in 5s from 12 to the long hand: 5.",
+   "The short hand has just gone past 11. That is the hour.",
+   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
+   "So the time is 11:05."
+  ],
+  "why": "The long hand shows 5 minutes, and the short hand has gone past 11.",
+  "say": [
+   "Count in 5s to the long hand.",
+   "The short hand is past 11.",
+   "It is 11:05."
+  ],
+  "answer": "The time is 11:05."
  }
 }

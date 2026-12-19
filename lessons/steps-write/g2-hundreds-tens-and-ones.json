@@ -28,5 +28,251 @@
    "It is 47 dirhams."
   ],
   "answer": "The total is 47 dirhams."
+ },
+ "pre-0": {
+  "goal": "We find: 200 + 50 = ?",
+  "steps": [
+   "200 is 2 hundreds. 50 is 5 tens.",
+   "There are no ones. Write 0 in that column.",
+   "Read the digits from the left.",
+   "So 200 + 50 = 250."
+  ],
+  "why": "Each part is one column's value. Together they make 250.",
+  "say": [
+   "Each part in its column.",
+   "The 0 holds the place.",
+   "200 + 50 = 250."
+  ],
+  "answer": "200 + 50 = 250."
+ },
+ "pre-1": {
+  "goal": "We find: the value of the 8 in 384.",
+  "steps": [
+   "Find the 8 in 384.",
+   "The 8 is in the tens column.",
+   "So the 8 is worth 80."
+  ],
+  "why": "The 8 is in the tens column: 8 tens is 80.",
+  "say": [
+   "Find the digit.",
+   "Its column tells its value.",
+   "8 tens is 80."
+  ],
+  "answer": "The 8 is worth 80."
+ },
+ "pre-2": {
+  "goal": "We find: how many hundreds are in 500.",
+  "steps": [
+   "Say 500. Find the hundreds digit.",
+   "So there are 5 hundreds in 500."
+  ],
+  "why": "The hundreds digit tells how many hundreds.",
+  "say": [
+   "Find the hundreds digit.",
+   "There are 5 hundreds in 500."
+  ],
+  "answer": "There are 5 hundreds in 500."
+ },
+ "ido-0": {
+  "goal": "We find: the number shown.",
+  "steps": [
+   "Count the counters in each column. Write each count in its box.",
+   "Hundreds: 3. Tens: 5. Ones: 8.",
+   "Read the digits from the left.",
+   "Write each value: the digit, then a 0 for each place after it.",
+   "So 300 + 50 + 8 = 358."
+  ],
+  "why": "Each count is the digit in its column: 3 hundreds, 5 tens and 8 ones is 358.",
+  "say": [
+   "Count each column.",
+   "Read the digits from the left.",
+   "The number is 358."
+  ],
+  "answer": "3 hundreds, 5 tens, 8 ones. 300 + 50 + 8 = 358.",
+  "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
+ },
+ "ido-1": {
+  "goal": "We find: the number shown.",
+  "steps": [
+   "Count each kind of counter. Write each count in its box.",
+   "Hundreds: 2. Tens: 3. Ones: 3.",
+   "Read the digits from the left.",
+   "Write each value: the digit, then a 0 for each place after it.",
+   "So 200 + 30 + 3 = 233."
+  ],
+  "why": "Each count is the digit in its column: 2 hundreds, 3 tens and 3 ones is 233.",
+  "say": [
+   "Count each column.",
+   "Read the digits from the left.",
+   "The number is 233."
+  ],
+  "answer": "200 + 30 + 3 = 233.",
+  "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
+ },
+ "wedo-0": {
+  "goal": "We find: the number for 2 hundreds, 4 tens and 9 ones.",
+  "steps": [
+   "Write each count in its column.",
+   "Hundreds: 2. Tens: 4. Ones: 9.",
+   "Read the digits from the left. Check: 200 + 40 + 9.",
+   "So the number is 249."
+  ],
+  "why": "Each count is the digit in its column: 2 hundreds, 4 tens and 9 ones is 249.",
+  "say": [
+   "Each count in its column.",
+   "The number is 249."
+  ],
+  "answer": "The number is 249."
+ },
+ "wedo-1": {
+  "goal": "We find: how to draw 423.",
+  "steps": [
+   "Write 423 in a place value chart.",
+   "Hundreds: 4. Tens: 2. Ones: 3.",
+   "Draw that many counters in each column. Write the value on each.",
+   "So draw 4 hundred counters, 2 ten counters and 3 one counters."
+  ],
+  "why": "423 is 4 hundreds, 2 tens and 3 ones.",
+  "say": [
+   "The digit tells how many.",
+   "Draw them in its column."
+  ],
+  "answer": "Draw 4 hundred counters, 2 ten counters and 3 one counters: 4 hundreds, 2 tens and 3 ones."
+ },
+ "wedo-2": {
+  "goal": "We find: the number shown.",
+  "steps": [
+   "Count the counters in each column. Write each count in its box.",
+   "Hundreds: 3. Tens: 0. Ones: 5.",
+   "No tens: write 0. The 0 holds the place.",
+   "Read the digits from the left.",
+   "So the number is 305."
+  ],
+  "why": "Each count is the digit in its column: 3 hundreds, 0 tens and 5 ones is 305.",
+  "say": [
+   "Count each column.",
+   "The 0 holds the place.",
+   "Read the digits from the left.",
+   "The number is 305."
+  ],
+  "answer": "The number is 305.",
+  "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
+ },
+ "wedo-4": {
+  "goal": "We find: Huda's number from 3 tens, 8 ones and 4 hundreds.",
+  "steps": [
+   "Start with the biggest place: 4 hundreds.",
+   "Hundreds: 4. Tens: 3. Ones: 8.",
+   "Read the digits from the left. Check: 400 + 30 + 8.",
+   "So Huda's number is 438."
+  ],
+  "why": "Each count goes in its own column, in any order: 4 hundreds, 3 tens, 8 ones is 438.",
+  "say": [
+   "Biggest place first.",
+   "4 hundreds, 3 tens, 8 ones.",
+   "Huda's number is 438."
+  ],
+  "answer": "Huda's number is 438."
+ },
+ "youdo-0": {
+  "goal": "We find: the number shown.",
+  "steps": [
+   "Count the counters in each column. Write each count in its box.",
+   "Hundreds: 2. Tens: 6. Ones: 8.",
+   "Read the digits from the left.",
+   "So the number is 268."
+  ],
+  "why": "Each count is the digit in its column: 2 hundreds, 6 tens and 8 ones is 268.",
+  "say": [
+   "Count each column.",
+   "Read the digits from the left.",
+   "The number is 268."
+  ],
+  "answer": "The number is 268.",
+  "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
+ },
+ "youdo-1": {
+  "goal": "We find: the number shown.",
+  "steps": [
+   "Count each kind of counter. Write each count in its box.",
+   "Hundreds: 3. Tens: 7. Ones: 4.",
+   "Read the digits from the left.",
+   "So the number is 374."
+  ],
+  "why": "Each count is the digit in its column: 3 hundreds, 7 tens and 4 ones is 374.",
+  "say": [
+   "Count each column.",
+   "Read the digits from the left.",
+   "The number is 374."
+  ],
+  "answer": "The number is 374.",
+  "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
+ },
+ "youdo-2": {
+  "goal": "We find: the number shown.",
+  "steps": [
+   "Count the counters in each column. Write each count in its box.",
+   "Hundreds: 1. Tens: 3. Ones: 5.",
+   "Read the digits from the left.",
+   "So the number is 135."
+  ],
+  "why": "Each count is the digit in its column: 1 hundred, 3 tens and 5 ones is 135.",
+  "say": [
+   "Count each column.",
+   "Read the digits from the left.",
+   "The number is 135."
+  ],
+  "answer": "The number is 135.",
+  "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
+ },
+ "exit-0": {
+  "goal": "We find: the number shown.",
+  "steps": [
+   "Count the counters in each column. Write each count in its box.",
+   "Hundreds: 5. Tens: 2. Ones: 8.",
+   "Read the digits from the left.",
+   "So the number is 528."
+  ],
+  "why": "Each count is the digit in its column: 5 hundreds, 2 tens and 8 ones is 528.",
+  "say": [
+   "Count each column.",
+   "Read the digits from the left.",
+   "The number is 528."
+  ],
+  "answer": "5 hundreds, 2 tens and 8 ones. The number is 528.",
+  "note": "The Exit key is empty; the number is read from the card's picture and the card's own steps."
+ },
+ "youdo-3": {
+  "goal": "We find: how to draw 476.",
+  "steps": [
+   "Write 476 in a place value chart.",
+   "Hundreds: 4. Tens: 7. Ones: 6.",
+   "Draw that many counters in each column. Write the value on each.",
+   "So draw 4 hundred counters, 7 ten counters and 6 one counters."
+  ],
+  "why": "476 is 4 hundreds, 7 tens and 6 ones.",
+  "say": [
+   "The digit tells how many.",
+   "Draw them in its column."
+  ],
+  "answer": "Draw 4 hundred counters, 7 ten counters and 6 one counters: 4 hundreds, 7 tens and 6 ones."
+ },
+ "youdo-7": {
+  "goal": "We find: Omar's number from 4 hundreds, 21 tens and 14 ones.",
+  "steps": [
+   "The parts are 400, 210 and 14.",
+   "14 ones is 1 ten and 4 ones. Add the ten to the tens.",
+   "Now there are 22 tens. That is 2 hundreds and 2 tens.",
+   "Add the 2 hundreds to the 4 hundreds: 6 hundreds.",
+   "Hundreds: 6. Tens: 2. Ones: 4.",
+   "So Omar's number is 624: 400 + 210 + 14 = 624."
+  ],
+  "why": "We exchange 10 ones for 1 ten and 10 tens for 1 hundred until each column has 9 or less.",
+  "say": [
+   "10 ones make 1 ten.",
+   "10 tens make 1 hundred.",
+   "Omar's number is 624."
+  ],
+  "answer": "Omar's number is 624 (400 + 210 + 14)."
  }
 }

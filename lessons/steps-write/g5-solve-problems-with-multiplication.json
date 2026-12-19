@@ -32,5 +32,51 @@
    "6 × 100 = 600."
   ],
   "answer": "6 × 100 = 600."
+ },
+ "warm-0": {
+  "goal": "We find: 7 × 6 = ?",
+  "steps": [
+   "Count in 6s, 7 times: 6, 12, 18, 24, 30, 36, 42.",
+   "That is 7 jumps.",
+   "So 7 × 6 = 42."
+  ],
+  "why": "7 jumps of 6 land on 42.",
+  "say": [
+   "Count in 6s, 7 times.",
+   "7 × 6 = 42."
+  ],
+  "answer": "7 × 6 = 42."
+ },
+ "wedo-2": {
+  "goal": "We decide: true or false for each one.",
+  "steps": [
+   "64 × 5: × 5 is × 10, then halve. 640 ÷ 2 = 320. True.",
+   "6 × 24: 24 = 2 × 12, so 6 × 2 × 12 = 12 × 12. True.",
+   "45 × 99 is 45 × 100 take away 45: 4,500 − 45, not 4,500 − 99. False.",
+   "So 64 × 5: True. 6 × 24: True. 45 × 99: False."
+  ],
+  "why": "99 groups of 45 is 100 groups take away 1 group of 45.",
+  "say": [
+   "True, true, false.",
+   "45 × 99 = 4,500 − 45."
+  ],
+  "answer": "True; True; False (45 × 99 = 4,500 − 45)."
+ },
+ "warm-2": {
+  "goal": "We find: 3,748,215 rounded to the nearest 100,000.",
+  "steps": [
+   "3,748,215 is between 3,700,000 and 3,800,000.",
+   "Mark halfway: 3,750,000.",
+   "3,748,215 is before halfway.",
+   "3,748,215 is nearer 3,700,000 than 3,800,000.",
+   "So 3,748,215 rounds to 3,700,000."
+  ],
+  "why": "3,748,215 is before halfway, 3,750,000, so it is nearer 3,700,000.",
+  "say": [
+   "3,748,215 is between 3,700,000 and 3,800,000.",
+   "It is before halfway.",
+   "3,748,215 rounds to 3,700,000."
+  ],
+  "answer": "3,748,215 rounds to 3,700,000."
  }
 }

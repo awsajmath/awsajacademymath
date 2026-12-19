@@ -30,5 +30,51 @@
    "34 is 3 tens, 4 ones."
   ],
   "answer": "34 = 3 tens and 4 ones."
+ },
+ "warm-0": {
+  "goal": "We find: 9 × 6 = ?",
+  "steps": [
+   "Count in 6s, 9 times: 6, 12, 18, 24, 30, 36, 42, 48, 54.",
+   "That is 9 jumps.",
+   "So 9 × 6 = 54."
+  ],
+  "why": "9 jumps of 6 land on 54.",
+  "say": [
+   "Count in 6s, 9 times.",
+   "9 × 6 = 54."
+  ],
+  "answer": "9 × 6 = 54."
+ },
+ "pre-2": {
+  "goal": "We find: 4 × 6 = ? Is it 10, 24 or 46?",
+  "steps": [
+   "Count in 6s, 4 times: 6, 12, 18, 24.",
+   "That is 4 jumps.",
+   "So 4 × 6 = 24. It is 24."
+  ],
+  "why": "4 jumps of 6 land on 24.",
+  "say": [
+   "Count in 6s, 4 times.",
+   "6, 12, 18, 24.",
+   "4 × 6 = 24."
+  ],
+  "answer": "4 × 6 = 24."
+ },
+ "warm-1": {
+  "goal": "We find: 462 rounded to the nearest 100.",
+  "steps": [
+   "462 is between 400 and 500.",
+   "Mark halfway: 450.",
+   "462 is after halfway.",
+   "462 is nearer 500 than 400.",
+   "So 462 rounds to 500."
+  ],
+  "why": "462 is after halfway, 450, so it is nearer 500.",
+  "say": [
+   "462 is between 400 and 500.",
+   "It is after halfway.",
+   "462 rounds to 500."
+  ],
+  "answer": "462 rounds to 500."
  }
 }

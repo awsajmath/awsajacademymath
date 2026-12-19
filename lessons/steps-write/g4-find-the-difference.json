@@ -13,5 +13,52 @@
    "3 + 4 = 7."
   ],
   "answer": "3 + 4 = 7."
+ },
+ "warm-3": {
+  "goal": "We find: the perimeter of the square.",
+  "steps": [
+   "A square has 4 equal sides. Each side is 7 cm.",
+   "4 sides of 7 cm: 4 × 7.",
+   "Count in 7s, 4 jumps: 7, 14, 21.",
+   "So 4 × 7 = 28. The perimeter is 28 cm."
+  ],
+  "why": "All 4 sides are the same length. 4 sides of 7 is 4 × 7.",
+  "say": [
+   "All the sides are equal.",
+   "Count in 7s, 4 jumps.",
+   "The perimeter is 28 cm."
+  ],
+  "answer": "The perimeter is 28 cm."
+ },
+ "warm-0": {
+  "goal": "We find: 9 × 6 = ?",
+  "steps": [
+   "Count in 6s, 9 times: 6, 12, 18, 24, 30, 36, 42, 48, 54.",
+   "That is 9 jumps.",
+   "So 9 × 6 = 54."
+  ],
+  "why": "9 jumps of 6 land on 54.",
+  "say": [
+   "Count in 6s, 9 times.",
+   "9 × 6 = 54."
+  ],
+  "answer": "9 × 6 = 54."
+ },
+ "warm-2": {
+  "goal": "We find: 486 rounded to the nearest 10.",
+  "steps": [
+   "486 is between 480 and 490.",
+   "Mark halfway: 485.",
+   "486 is after halfway.",
+   "486 is nearer 490 than 480.",
+   "So 486 rounds to 490."
+  ],
+  "why": "486 is after halfway, 485, so it is nearer 490.",
+  "say": [
+   "486 is between 480 and 490.",
+   "It is after halfway.",
+   "486 rounds to 490."
+  ],
+  "answer": "486 rounds to 490."
  }
 }

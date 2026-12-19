@@ -16,5 +16,64 @@
    "10 × 45 = 450."
   ],
   "answer": "10 × 45 = 450."
+ },
+ "warm-1": {
+  "goal": "We find: <, > or = for 45,099 and 45,909.",
+  "steps": [
+   "The ten thousands and thousands are the same. Compare the hundreds: 0 and 9.",
+   "0 is less than 9.",
+   "So write <: 45,099 < 45,909."
+  ],
+  "why": "The first different column decides: 9 hundreds is more than 0 hundreds.",
+  "say": [
+   "Start at the left.",
+   "First different column: the hundreds.",
+   "45,909 is greater than 45,099."
+  ],
+  "answer": "45,099 < 45,909.",
+  "note": "Some numbers are only in the card picture or choice chips."
+ },
+ "warm-0": {
+  "goal": "We find: 56 ÷ 8 = ?",
+  "steps": [
+   "Count up in 8s to 56: 8, 16, 24, 32, 40, 48, 56.",
+   "Count the jumps: 7.",
+   "So 56 ÷ 8 = 7."
+  ],
+  "why": "7 × 8 = 56.",
+  "say": [
+   "How many 8s in 56?",
+   "56 ÷ 8 = 7."
+  ],
+  "answer": "56 ÷ 8 = 7."
+ },
+ "pre-0": {
+  "goal": "We find: 6 × 7 = ?",
+  "steps": [
+   "Turn it: 6 × 7 = 7 × 6.",
+   "Count in 6s, 7 times: 6, 12, 18, 24, 30, 36, 42.",
+   "That is 7 jumps.",
+   "So 6 × 7 = 42."
+  ],
+  "why": "7 jumps of 6 land on 42.",
+  "say": [
+   "Count in 6s, 7 times.",
+   "6 × 7 = 42."
+  ],
+  "answer": "6 × 7 = 42."
+ },
+ "pre-2": {
+  "goal": "We find: 36 ÷ 4 = ?",
+  "steps": [
+   "Count up in 4s to 36: 4, 8, 12, 16, 20, 24, 28, 32, 36.",
+   "Count the jumps: 9.",
+   "So 36 ÷ 4 = 9."
+  ],
+  "why": "9 × 4 = 36.",
+  "say": [
+   "How many 4s in 36?",
+   "36 ÷ 4 = 9."
+  ],
+  "answer": "36 ÷ 4 = 9."
  }
 }

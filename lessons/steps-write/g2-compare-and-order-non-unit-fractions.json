@@ -117,7 +117,7 @@
    "Same numerator (top number): 5 parts each.",
    "The denominator (bottom number) names the size of the parts.",
    "Eighths are smaller parts. 5/8 is less than 5/6.",
-   "Dexter is not right.",
+   "Dhiyab is not right.",
    "So circle False."
   ],
   "why": "Both have 5 parts, but eighths are smaller parts than sixths, so 5/8 is less than 5/6.",
@@ -125,7 +125,7 @@
    "The denominator names",
    "the size of the parts.",
    "5/8 is less than 5/6.",
-   "Dexter is not right."
+   "Dhiyab is not right."
   ],
   "answer": "False: 5/8 < 5/6, because eighths are smaller parts than sixths."
  },
@@ -302,5 +302,20 @@
    "It is 61 dirhams."
   ],
   "answer": "The total is 61 dirhams."
+ },
+ "warm-2": {
+  "goal": "We find: the value of the 4 in 347.",
+  "steps": [
+   "Find the 4 in 347.",
+   "The 4 is in the tens column.",
+   "So the 4 is worth 40."
+  ],
+  "why": "The 4 is in the tens column: 4 tens is 40.",
+  "say": [
+   "Find the digit.",
+   "Its column tells its value.",
+   "4 tens is 40."
+  ],
+  "answer": "The 4 is worth 40."
  }
 }

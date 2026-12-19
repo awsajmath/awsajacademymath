@@ -15,5 +15,34 @@
    "180 − 40 = 140."
   ],
   "answer": "180 − 40 = 140."
+ },
+ "warm-0": {
+  "goal": "We find: 11 × 7 = ?",
+  "steps": [
+   "Count in 7s, 11 times: 7, 14, 21, 28, 35, 42, 49, 56, 63, 70, 77.",
+   "That is 11 jumps.",
+   "So 11 × 7 = 77."
+  ],
+  "why": "11 jumps of 7 land on 77.",
+  "say": [
+   "Count in 7s, 11 times.",
+   "11 × 7 = 77."
+  ],
+  "answer": "11 × 7 = 77."
+ },
+ "pre-1": {
+  "goal": "We find: 20 ÷ 5 = ?",
+  "steps": [
+   "Count up in 5s to 20: 5, 10, 15, 20.",
+   "Count the jumps: 4.",
+   "So 20 ÷ 5 = 4."
+  ],
+  "why": "4 × 5 = 20.",
+  "say": [
+   "How many 5s in 20?",
+   "5, 10, 15, 20.",
+   "20 ÷ 5 = 4."
+  ],
+  "answer": "20 ÷ 5 = 4."
  }
 }

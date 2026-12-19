@@ -283,5 +283,52 @@
    "It rounds to 5.0."
   ],
   "answer": "False. 4.96 rounds to 5.0."
+ },
+ "warm-1": {
+  "goal": "We find: <, > or = for 289.68 and 289.7.",
+  "steps": [
+   "Write 0 in the empty places: 289.70. Now both have 2 decimal places.",
+   "The hundreds, tens and ones are the same. Compare the tenths: 6 and 7.",
+   "6 is less than 7.",
+   "So write <: 289.68 < 289.7."
+  ],
+  "why": "A 0 at the end does not change a decimal. The first different column decides: 7 tenths is more than 6 tenths.",
+  "say": [
+   "Start at the left.",
+   "First different column: the tenths.",
+   "289.7 is greater than 289.68."
+  ],
+  "answer": "289.68 < 289.7."
+ },
+ "warm-0": {
+  "goal": "We find: 7 × 9 = ?",
+  "steps": [
+   "Count in 9s, 7 times: 9, 18, 27, 36, 45, 54, 63.",
+   "That is 7 jumps.",
+   "So 7 × 9 = 63."
+  ],
+  "why": "7 jumps of 9 land on 63.",
+  "say": [
+   "Count in 9s, 7 times.",
+   "7 × 9 = 63."
+  ],
+  "answer": "7 × 9 = 63."
+ },
+ "ido-1": {
+  "goal": "We find: 5.47 rounded to the nearest tenth.",
+  "steps": [
+   "Count in tenths: 5.47 is between 5.4 and 5.5.",
+   "Mark halfway: 5.45.",
+   "5.47 is after halfway.",
+   "5.47 is nearer 5.5 than 5.4.",
+   "So 5.47 rounds to 5.5."
+  ],
+  "why": "5.47 is after halfway, 5.45, so it is nearer 5.5.",
+  "say": [
+   "5.47 is between 5.4 and 5.5.",
+   "It is after halfway.",
+   "5.47 rounds to 5.5."
+  ],
+  "answer": "5.47 rounds to 5.5."
  }
 }

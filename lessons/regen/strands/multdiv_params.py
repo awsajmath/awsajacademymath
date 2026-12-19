@@ -170,6 +170,10 @@ def size_class(t, text):
     if t == "multdiv_divfacts":
         g = nums(r"\d+ × \d+ = (\d+)\. Write")
         return {"c": _pcls(g[0])} if g else {}
+    if t == "multdiv_twofacts" and re.search(r"Write (?:one|a) × fact and (?:one|a) ÷ fact", text):
+        g = nums(r"(\d+) (?:rows|groups) of (\d+)")
+        mix = {"mix": 2 if text.startswith("Here is an array") else 1}  # round 5: one × fact and one ÷ fact
+        return dict(mix, c=min(2, _pcls(g[0] * g[1]))) if g else mix
     if t in ("multdiv_twofacts", "multdiv_fourfacts"):
         g = nums(r"(\d+) (?:rows|groups) of (\d+)")
         return {"c": min(2 if t == "multdiv_twofacts" else 2, _pcls(g[0] * g[1]))} if g else {}
@@ -1063,3 +1067,526 @@ def _divcheck(text):
 
 
 ROUND3["multdiv_divcheck"] = _divcheck
+
+
+# ---- round 5 (Dec 18, evening): circle the number sentence or operation, remainder stories, groups of 10, × and ÷ fact
+def _wocls(a, b):
+    return 0 if max(a, b) <= 5 else 2 if min(a, b) >= 6 else 1
+
+
+def _whichop(text):
+    t = text.lstrip("| ").strip()
+    m = re.match(r"Circle the number sentence for (\d+) groups of (\d+)\. ((?:\d+ [+×−] \d+ ?){2,3})$", t) or re.match(r"Circle (\d+) groups of (\d+)\. ((?:\d+ [+×−] \d+ ?){2,3})$", t)
+    if m:
+        a, b = int(m.group(1)), int(m.group(2))
+        P = {"kind": "groups", "ops": "".join(re.findall(r"[+×−]", m.group(3))), "c": _wocls(a, b)}
+        if t.startswith("Circle " + m.group(1)):
+            P["lead"] = "Circle {a} groups of {b}."
+        return P
+    m = re.match(r"Share (\d+) into (\d+) equal groups\. Circle the number sentence\. ((?:\d+ [+×−÷] \d+ ?){2,3})$", t)
+    if m:
+        n, b = int(m.group(1)), int(m.group(2))
+        return {"kind": "share", "ops": "".join(re.findall(r"[+×−÷]", m.group(3))), "c": _wocls(n // b, b)}
+    m = re.match(r"Circle what (\d+) × (\d+) means\.", t)
+    if m:
+        return {"kind": "means", "c": _wocls(int(m.group(1)), int(m.group(2)))}
+    m = re.match(r"(\d+) [a-z]+\. (\d+) [a-z]+ in each [a-z]+\. How many [a-z]+\? Circle × or ÷\.", t)
+    if m:
+        return {"kind": "op", "c": _wocls(int(m.group(1)), int(m.group(2)))}
+    m = re.match(r"Which is greater\? Circle it\. \| a\) ([\d,]+) × ([\d,]+) b\) ([\d,]+) × ([\d,]+) c\) They are equal\.$", t)
+    if m:
+        big = max(int(x.replace(",", "")) for x in m.groups())
+        return {"kind": "greater", "c": 0 if big <= 20 else 1 if big <= 99 else 2}
+    m = re.match(r"(\d+) is (\d+) times as many as (\d+)\. Circle the equation\.", t)
+    if m:
+        return {"kind": "times", "c": _wocls(int(m.group(2)), int(m.group(3)))}
+    return {}
+
+
+RS_WORDS = [("triangle", "sticks"), ("pencil", "pencils"), ("bottle", "bottles"), ("egg", "eggs"), ("cupcake", "cupcakes"), ("cookie", "cookies"), ("visitor", "visitors"), ("table", "people")]
+
+
+def _remstory(text):
+    head, frame = [x.strip() for x in (text.split("|", 1) + [""])[:2]]
+    ns = [int(x.replace(",", "")) for x in re.findall(r"\d[\d,]*", re.sub(r"\b1 (?=box|pack|table|ride)", "", head))]
+    if len(ns) != 2:
+        return {}
+    n, k = max(ns), min(ns)
+    c = (5 if n >= 1000 else 4) if k >= 12 else 3 if n >= 1000 else 2 if n >= 100 else 1 if n >= 51 else 0
+    ctx = next((v for w, v in RS_WORDS if w in head.lower()), None)
+    if "empty seats" in head:
+        P = {"kind": "seats"}
+    elif "Circle it" in head:
+        P = {"kind": "upc"}
+    elif re.search(r"needed|so all go once", head):
+        P = {"kind": "up", "form": "eq" if " r" in frame else "unit"}
+    elif "can be filled" in head:
+        P = {"kind": "left", "form": "fill"}
+    elif "Full" in frame:
+        P = {"kind": "left", "form": "lab"}
+    elif re.match(r"^full ", frame):
+        P = {"kind": "left", "form": "words"}
+    else:
+        P = {"kind": "left", "form": "eq"}
+    if ctx:
+        P["ctx"] = ctx
+    P["c"] = c
+    return P
+
+
+def _tenframes(text):
+    work = text.split("|", 1)[-1]
+    return {"form": "trays" if "trays" in work else "groups" if "groups of 10" in work else "frames"}
+
+
+ROUND3["multdiv_whichop"] = _whichop
+ROUND3["multdiv_remstory"] = _remstory
+ROUND3["multdiv_tenframes"] = _tenframes
+
+
+def _timesas(text):
+    head, work = [x.strip() for x in (text.split("|", 1) + [""])[:2]]
+    ns = [int(x) for x in re.findall(r"\d+", text)]
+    P = {}
+    if head.startswith("Fill in both numbers"):
+        P["form"] = "fill"
+    elif head.startswith("How many times as many"):
+        P["form"] = "div"
+    elif head.endswith("Write the equation."):
+        P["form"] = "eq"
+    elif head.startswith("Write a sentence and an equation"):
+        P["form"] = "sent"
+    elif re.search(r"times as many [a-z]+ as", head):
+        P["form"] = "story"
+    elif not head and re.match(r"(?:\[PIC\] )?\d+ is times as many as \d+\.$", work):
+        P["form"] = "one"
+    if ns:
+        w = max(ns)
+        P["c"] = 0 if w <= 25 else 1 if w <= 60 else 2
+    return P
+
+
+ROUND3["multdiv_timesas"] = _timesas
+
+
+def _estimate(text):
+    head, work = [x.strip() for x in (text.split("|", 1) + [""])[:2]]
+    ns = [int(x.replace(",", "")) for x in re.findall(r"\d[\d,]*", text)]
+    P = {}
+    if "not more than" in text:
+        P["kind"] = "notmore"
+        k = ns[1] if len(ns) > 1 else 2
+        P["c"] = 0 if k <= 5 else 1 if k <= 9 else 2
+    elif "÷" in text:
+        P["kind"] = "div"
+        P["c"] = 0 if ns[0] < 1000 else 1
+    elif "−" in text:
+        P["kind"] = "sub"
+        if "Circle" not in head:
+            P["form"] = "work"
+            if "Round to the nearest" in head:
+                P["near"] = 1
+        P["c"] = 0 if ns[0] < 1000 else 1
+    else:
+        P["kind"] = "mul"
+        a, b = ns[0], ns[1]
+        n = len(re.findall(r"\b[a-d]\)", work))
+        if n == 4:
+            P["n"] = 4
+        m = re.match(r"(.*?)[\d,]+ × \d+(.*)$", head)
+        if m:
+            P["lead"] = m.group(1) + "{a} × {b}" + m.group(2)
+        P["c"] = 0 if a < 1000 else 1 if b < 10 else 2
+    return P
+
+
+ROUND3["multdiv_estimate"] = _estimate
+
+
+# ---- round 6 (Dec 18, night): two-step word problems (multdiv_multistep). The lesson's story sets form and ctx, its
+# frame sets fr, and its numbers the size class c (the same classes as the solver in multdiv6_test.js).
+MS_RX = [
+    ("mulmul", "packbox", r"^A pack has (\d+) [a-z ]+\. A box holds (\d+) packs\. A shop orders (\d+) boxes\."),
+    ("mulmul", "rows", r"^[A-Z][a-z]+ come in boxes of (\d+) rows of (\d+)\. Find the [a-z]+ in (\d+) boxes\."),
+    ("mulmul", "shelves", r"^The [a-z]+ has (\d+) [a-z]+\. Each [a-z]+ has (\d+) [a-z]+\. Each [a-z]+ has (\d+) [a-z]+\."),
+    ("mulmul", "tiles", r"^A [a-z]+ has (\d+) rows of (\d+) [a-z]+\. Each [a-z]+ costs QR (\d+)\."),
+    ("muldiv", "share", r"^(\d+) packs of (\d+) [a-z]+ are shared between (\d+) people\."),
+    ("muldiv", "machines", r"^(\d+) machines make [a-z]+\. Each machine makes ([\d,]+) [a-z]+\. The [a-z]+ are packed into (\d+) boxes equally\."),
+    ("change", "buy", r"^1 [a-z]+ costs QR ([\d,]+)\. [A-Z][a-z]+ buys (\d+) [a-z]+\. [A-Z][a-z]+ pays with QR ([\d,]+)\."),
+    ("change", "school", r"^A school buys (\d+) [a-z]+ at QR ([\d,]+) each\. It pays with QR ([\d,]+)\."),
+    ("sum", "raise", r"^(\d+) [a-z]+ (?:raise|collect) QR (\d+) each\. (\d+) [a-z]+ (?:raise|collect) QR (\d+) each\."),
+    ("sum", "buy2", r"^A class buys (\d+) [a-z]+ at QR (\d+) each\. Then it buys (\d+) [a-z]+ at QR (\d+) each\."),
+    ("divmul", "balls", r"^A school pays QR ([\d,]+) for (\d+) [a-z]+\. It buys (\d+) more [a-z]+ at the same price\."),
+    ("divmul", "laptops", r"^A school pays QR ([\d,]+) for (\d+) [a-z]+\. Each [a-z]+ costs the same\. Find the cost of 1 [a-z]+\. Then find the cost of (\d+) [a-z]+\."),
+    ("empty", "car", r"^A car park has (\d+) rows of (\d+) spaces\. ([\d,]+) cars are parked\."),
+    ("compare", "packets", r"^[A-Z][a-z]+ has (\d+) [a-z]+ of (\d+) [a-z]+\. [A-Z][a-z]+ has (\d+) [a-z]+ of (\d+) [a-z]+\. Who has more\?"),
+    ("compare", "combos", r"^[A-Z][a-z]+: (\d+) [a-z]+, (\d+) [a-z]+\. [A-Z][a-z]+: (\d+) [a-z]+, (\d+) [a-z]+\. Who has more combinations\?"),
+    ("enough", "pencils", r"^Pencils come in sets of (\d+)\. There are (\d+) children\. The teacher has (\d+) sets\."),
+    ("enough", "juice", r"^A bottle holds (\d+) liters of juice\. [A-Z][A-Za-z ]+ needs (\d+) liters\. [A-Z][A-Za-z ]+ has (\d+) bottles\."),
+    ("upcost", "cakes", r"^A box of (\d+) cakes costs QR (\d+)\. [A-Z][a-z]+ needs ([\d,]+) cakes\."),
+    ("upcost", "balloons", r"^Balloons come in packs of (\d+)\. 1 pack costs QR (\d+)\. [A-Z][a-z]+ needs ([\d,]+) balloons\."),
+]
+
+
+def _multistep(text):
+    head, work = [x.strip() for x in (text.split("|", 1) + [""])[:2]]
+    for form, ctx, rx in MS_RX:
+        m = re.match(rx, head)
+        if not m:
+            continue
+        g = [int(x.replace(",", "")) for x in m.groups()]
+        P = {"form": form, "ctx": ctx}
+        if form == "mulmul":
+            a, b, c = g
+            P["fr"] = "n" if "= n, n =" in work else "three" if re.match(r"\d+ × \d+ × \d+ =", work) else "cost" if "QR" in work and re.match(r"\d+ × \d+ =", work) else "two" if re.match(r"\d+ × \d+ =", work) else ""
+            P["c"] = 0 if max(a, b, c) <= 5 else 1 if max(a, b, c) <= 9 else 2 if max(a, b) <= 9 else 3 if a <= 30 else 4
+        elif form == "muldiv":
+            a, b, d = g
+            P["fr"] = "n" if "= n, n =" in work else ""
+            P["c"] = 4 if a >= 10 else 3 if b >= 100 else 2 if b >= 10 else 0 if max(a, b, d) <= 5 else 1
+        elif form == "change":
+            p = g[0] if ctx == "buy" else g[1]
+            P["c"] = 0 if p <= 5 else 1 if p <= 12 else 2 if p <= 99 else 3 if p <= 999 else 4
+        elif form == "sum":
+            a, p, b, q = g
+            P["c"] = 1 if p <= 9 else 2 if max(a, b) <= 9 else 3 if max(a, b) <= 20 else 4
+        elif form == "divmul":
+            T, n, k = g
+            u = T // n
+            P["c"] = 4 if n >= 10 else 3 if u >= 100 else 2 if u >= 13 else 1
+        elif form == "empty":
+            a, b, _ = g
+            P["c"] = 4 if a >= 100 else 3 if b >= 10 else 2
+        elif form == "compare":
+            xs = g
+            P["c"] = 0 if max(xs) <= 5 or all(x in (2, 3, 4, 5, 10) for x in xs) else 1 if max(xs) <= 9 else 3 if min(xs[0], xs[2]) >= 10 else 2
+        elif form == "enough":
+            k, need, n = g
+            P["c"] = 2 if n >= 10 else 0 if k in (2, 5, 10) else 1
+        elif form == "upcost":
+            k, p, need = g
+            P["c"] = (4 if need >= 1000 else 3) if k >= 10 else 1 if need <= 60 else 2
+        return P
+    return {}
+
+
+ROUND3["multdiv_multistep"] = _multistep
+
+
+def _tens(text):
+    """round 6: "Multiply. Use 4 × 3 = 12. |" with the column 40 × 3 drawn: a 1-digit number of tens times a 1-digit number
+    (D 1, z 1). The words have no tens number and the answer (120, 300) is not the size: the tier fields say it."""
+    return {"D": 1, "z": 1} if re.match(r"^Multiply\.(?: Use \d × \d = \d+\.)? \|$", text) else {}
+
+
+ROUND3["multdiv_tens"] = _tens
+
+
+_EST_THEN = re.compile(r"^(?:Find ([\d,]+) × (\d+)\. Estimate first(?:: [\d,]+ × \d+ = [\d,]+)?\.|Estimate first: [\d,]+ × \d+\. Then work out ([\d,]+) × (\d+)\.) \|")
+
+
+def _estimate6(text):
+    """round 6: estimate first, then the exact product (kind then; form given, first or est), else the round 5 kinds"""
+    m = _EST_THEN.match(text)
+    if not m:
+        return _estimate(text)
+    a, b = [int(x.replace(",", "")) for x in (m.group(1, 2) if m.group(1) else m.group(3, 4))]
+    form = "first" if text.startswith("Estimate first") else "given" if re.match(r"Find [\d,]+ × \d+\. Estimate first: ", text) else "est"
+    return {"kind": "then", "form": form, "c": 0 if a < 100 else 1 if b < 10 else 2}
+
+
+ROUND3["multdiv_estimate"] = _estimate6
+
+
+def _repadd(text):
+    """round 6: equal groups as repeated addition (multdiv_repadd): the form from the lesson's words, c from the number added"""
+    m = re.search(r"((?:\d+ \+ )+\d+) =", text)
+    if not m:
+        return {}
+    k = int(m.group(1).split(" + ")[0])
+    form = ("asmul" if "Write as a multiplication" in text else "both" if "Write the addition and the multiplication" in text
+            else "read" if "Read the rows" in text else "groups" if "Look at the groups" in text else "add" if re.search(r"Add the \d+s\.", text) else "total")
+    return {"form": form, "c": 0 if k in (2, 5, 10) else 1 if k <= 4 else 2}
+
+
+def _placediv(text):
+    """round 6: divide one place at a time (multdiv_placediv): form place or digit (at hundreds or tens), c 3 or 4 digits"""
+    m = re.match(r"(?:Find|Work out) ([\d,]+) ÷ \d", text)
+    if not m:
+        return {}
+    P = {"c": 0 if len(m.group(1).replace(",", "")) == 3 else 1}
+    if "one place at a time" in text:
+        P["form"] = "place"
+    else:
+        P.update(form="digit", at="tens" if "tens place" in text else "hundreds")
+    return P
+
+
+ROUND3["multdiv_repadd"] = _repadd
+ROUND3["multdiv_placediv"] = _placediv
+
+
+# ---------------------------------------------------------------- round 7 (regen-80 round 5, Dec 18 late night)
+def _num(x):
+    return int(str(x).replace(",", ""))
+
+
+def _band(x, cuts):
+    i = 0
+    while i < len(cuts) and x > cuts[i]:
+        i += 1
+    return i
+
+
+_TENW = {"twenty": 2, "thirty": 3, "forty": 4, "fifty": 5, "sixty": 6, "seventy": 7, "eighty": 8, "ninety": 9}
+
+
+def _count10(text):
+    m = re.search(r"Circle (twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety) ?\.", text)
+    if m:
+        k = _TENW[m.group(1)]
+        return {"form": "name", "c": 0 if k <= 3 else 1 if k <= 6 else 2}
+    m = re.search(r"(\d+), (\d+), (\d+), \? Circle\.", text)
+    if m:
+        s = int(m.group(1))
+        return {"form": "next", "c": 0 if s == 0 else 1 if s % 10 == 0 else 2}
+    if text.startswith("Count in 10s. What comes next? Circle."):
+        return {"form": "nextq", "c": 1}
+    m = re.search(r"starts at (\d+) and counts in 10s\. Will [A-Z][a-z]+ say (\d+)\?", text)
+    if m:
+        s = int(m.group(1))
+        return {"form": "say", "c": 0 if s < 5 else 1 if s < 10 else 2}
+    m = re.search(r"There are (\d+) full ten frames, so there are \d+ counters", text)
+    if m:
+        n = int(m.group(1))
+        return {"form": "frames", "c": 0 if n <= 2 else 1 if n <= 5 else 2}
+    m = re.search(r"needs (\d+) [a-z]+\. Does [A-Z][a-z]+ have enough\?", text)
+    if m:
+        x = int(m.group(1))
+        return {"form": "enough", "c": 0 if x <= 30 else 1 if x <= 70 else 2}
+    return {}
+
+
+def _tens_digit(a, b):
+    return max(a // 10, b // 10)
+
+
+def _eqchoice(text):
+    m = re.search(r"Which is the same as (\d+) × (\d+)\? Circle\.", text)
+    if m:
+        a, b = int(m.group(1)), int(m.group(2))
+        if "−" in text:
+            return {"form": "adj", "c": _band(b, [9, 99])}
+        return {"form": "dist", "c": 2 if a > 10 else 0 if b <= 5 else 1}
+    m = re.search(r"Which fact is double (\d+) × (\d+)\?", text)
+    if m:
+        return {"form": "double", "c": _band(int(m.group(1)), [5, 9])}
+    m = re.search(r"Which part of (\d+) × (\d+) is", text)
+    if m:
+        return {"form": "part", "c": _band(_tens_digit(int(m.group(1)), int(m.group(2))), [2, 5])}
+    m = re.search(r"finds (\d+) × (\d+) with only", text)
+    if m:
+        return {"form": "miss", "c": _band(_tens_digit(int(m.group(1)), int(m.group(2))), [2, 5])}
+    m = re.search(r"Which one is equal to \d+ × ([\d,]+)\?", text)
+    if m:
+        return {"form": "tens", "c": _band(_num(m.group(1)), [90, 900])}
+    m = re.search(r"([\d,]+) ÷ ___ = ([\d,]+)\. Circle it\.", text)
+    if m:
+        return {"form": "div", "c": _band(_num(m.group(1)) // _num(m.group(2)), [20, 35])}
+    m = re.search(r"Circle the factor pair of (\d+)\.", text)
+    if m:
+        return {"form": "fpair", "c": _band(int(m.group(1)), [20, 50])}
+    m = re.search(r"Circle the way that is the same as ÷ (\d+)\.", text)
+    if m:
+        return {"form": "way", "c": _band(int(m.group(1)), [10, 18])}
+    m = re.search(r"Is ([\d,]+) divisible by 9\? Circle the answer\.", text)
+    if m:
+        return {"form": "nine", "c": _band(_num(m.group(1)), [99, 999])}
+    return {}
+
+
+def _remq(text):
+    if text.startswith("Write the greatest remainder"):
+        ds = [int(x) for x in re.findall(r"÷ (\d+):", text)]
+        return {"form": "greatest", "c": _band(max(ds), [5, 9]) if ds else 1}
+    m = re.search(r"Which division has a remainder of \d+\? Circle\. \| a\) ([\d,]+) ÷", text)
+    if m:
+        return {"form": "which", "c": _band(_num(m.group(1)), [99, 999])}
+    m = re.search(r"says: “?([\d,]+) ÷ (\d+) = [\d,]+ r \d+\.”? Explain why", text)
+    if m:
+        return {"form": "fix", "c": _band(_num(m.group(1)), [99, 999])}
+    m = re.search(r"divides a number by (\d+)\. [A-Z][a-z]+ gets a remainder of \d+\.", text)
+    if m:
+        return {"form": "can", "c": _band(int(m.group(1)), [5, 9])}
+    return {}
+
+
+def _convert(text):
+    m = re.search(r"Find the days in (\d+) weeks", text)
+    if m:
+        return {"u": "week", "c": _band(int(m.group(1)), [5, 10])}
+    P = {"dir": "mul" if re.search(r"\bFind its [a-z]+ in\b", text) else "div", "fr": "eq" if re.search(r"\| [\d,]+ [×÷] [\d,]+ =", text) else "unit"}
+    m = re.search(r"([\d,]+) (mm|cm|m|g|kg|mL|L) = ([\d,]+) (mm|cm|m|g|kg|mL|L)", text)
+    k = max(_num(m.group(1)), _num(m.group(3))) if m else 100
+    P["c"] = 0 if k == 10 else 1 if k == 100 else 2
+    if re.search(r"\b(?:kg|g)\b", text):
+        P["u"] = "mass"
+    elif re.search(r"\b(?:mL|L)\b", text):
+        P["u"] = "cap"
+    return P
+
+
+def _multiples(text):
+    m = re.search(r"Write the next multiple of (\d+) after ([\d,]+)", text)
+    if m:
+        return {"form": "nb", "m": int(m.group(1)), "c": _band(_num(m.group(2)), [40, 100])}
+    m = re.search(r"(?:Complete the|shaded) multiples of (\d+)\.", text)
+    if not m:
+        return {}
+    k = int(m.group(1))
+    P = {"form": "seq", "c": 0 if k in (2, 5, 10) else 1 if k <= 4 else 2 if k <= 9 else 3 if k <= 12 else 4 if k <= 19 else 5 if k <= 29 else 6}
+    if "Write the next 3" in text:
+        P["wd"] = "next3"
+    return P
+
+
+def _steps10(text):
+    m = re.search(r"Show the 2 steps for ([\d,]+) (×|÷) ([\d,]+)\.", text)
+    if not m:
+        return {}
+    a, op, b = _num(m.group(1)), m.group(2), _num(m.group(3))
+    if op == "×":
+        return {"op": "×", "c": _band(b, [90, 900])}
+    return {"op": "÷", "c": _band(a // b, [9, 90])}
+
+
+def _mental(text):
+    m = re.search(r"Work out ([\d,]+) − ([\d,]+)\. \|", text)
+    if m:
+        return {"form": "near", "c": _band(_num(m.group(1)), [200, 2000])}
+    m = re.search(r"Work out (\d+) − (\d+) in your head\.", text)
+    if m:
+        return {"form": "same", "c": _band(int(m.group(2)), [9, 99])}
+    m = re.search(r"Partition to add\. \| (\d+) \+ (\d+)", text)
+    if m:
+        a, b = int(m.group(1)), int(m.group(2))
+        return {"form": "part", "c": 2 if max(a, b) >= 100 else 0 if a % 10 + b % 10 < 10 else 1}
+    m = re.search(r"Round and adjust: QR (\d+) \+ QR (\d+)", text)
+    if m:
+        return {"form": "round", "c": _band(max(int(m.group(1)), int(m.group(2))), [49, 99])}
+    m = re.search(r"Work out (\d+) \+ (\d+) in your head\.", text)
+    if m:
+        a, b = int(m.group(1)), int(m.group(2))
+        return {"form": "plain", "c": 0 if b < 10 else 1 if max(a, b) < 100 else 2}
+    return {}
+
+
+def _usefactors(text):
+    m = re.search(r"^A [a-z]+ has (\d+) [a-z]+\. How many [a-z]+ are in (\d+) [a-z]+\? Use a factor pair of \d+\.", text)
+    if m:
+        return {"form": "story", "c": _band(int(m.group(1)), [15, 40])}
+    m = re.search(r"\| (\d+) × (\d+) = \d+ × \d+ × \d+ ", text)
+    if m:
+        return {"form": "split", "c": _band(int(m.group(1)), [15, 40])}
+    m = re.search(r"\| (\d+) × (\d+) = \d+ × ", text)
+    if m:
+        return {"form": "whole", "c": _band(int(m.group(1)), [15, 40])}
+    return {}
+
+
+def _tenstory(text):
+    nums = [_num(x) for x in re.findall(r"(?<![\d,])\d[\d,]*", text.split(" | ")[0].replace("1 bus", "bus"))]
+    ctx = "pages" if "pages" in text else "run" if re.search(r"\bruns\b", text) else "ticket"
+    if len(nums) < 2:
+        return {"ctx": ctx}
+    k, n = max(nums), min(nums)
+    return {"ctx": ctx, "c": 2 if k >= 100 else 0 if k <= 50 and n <= 5 else 1}
+
+
+def _adjprice(text):
+    m = re.search(r"^(\d+) children go on a trip", text)
+    if m:
+        return {"form": "count", "c": _band(int(m.group(1)), [9, 39])}
+    m = re.search(r"costs QR ([\d,]+)\. A school buys", text)
+    return {"form": "price", "c": _band(_num(m.group(1)), [500, 3500])} if m else {}
+
+
+_CL7 = [
+    ("divby", r"(?:To find ([\d,]+) ÷ (\d+), I divide by \d+, then by \d+|works out ([\d,]+) ÷ (\d+) by dividing by \d+, then by \d+)"),
+    ("pp", r"(\d\d) × (\d\d) = \d+ × \d+ \+ \d+ × \d+"),
+    ("split3", r"(\d+) × (\d+) = (\d+) × (\d+) × (\d+)"),
+    ("adj", r"(\d+) × 9 = [\d,]+ − \d+"),
+    ("dist", r"(\d+) × (\d+) = \d+ × \d+ \+ \d+"),
+    ("combo", r"(\d+) [a-z]+ and (\d+) [a-z]+ make \d+ choices"),
+]
+
+
+def _claim7(text):
+    story = text.split(" | ", 1)[0]
+    for kind, rx in _CL7:
+        m = re.search(rx, story)
+        if not m:
+            continue
+        g = [x for x in m.groups() if x]
+        if kind == "divby":
+            c = _band(_num(g[0]) // int(g[1]), [12, 99])
+        elif kind == "pp":
+            c = _band(_tens_digit(int(g[0]), int(g[1])), [2, 5])
+        elif kind == "split3":
+            a, b = int(g[0]), int(g[1])
+            n = a if g[4] == g[1] else b
+            c = _band(n, [9, 20])
+        elif kind == "adj":
+            c = _band(int(g[0]), [5, 12])
+        elif kind == "dist":
+            b = int(g[1])
+            c = 2 if b >= 11 else 0 if b <= 3 else 1
+        else:
+            c = _band(max(int(g[0]), int(g[1])), [3, 6])
+        sp = re.match(r"(Tiny|[A-Z][a-z]+) (?:says|works out)", story)
+        P = {"kind": kind, "c": c, "who": "none" if not sp else "tiny" if sp.group(1) == "Tiny" else "name"}
+        P["ask"] = "yesno" if re.search(r"Is \w+ (?:right|correct)\?", story) and "True False" not in text else "tf"
+        if kind == "dist" and re.search(r"\+ \d+ = \d+", story):
+            P["res"] = 1
+        return P
+    return _claim(text)
+
+
+def _estimate7(text):
+    m = re.match(r"Estimate ([\d,]+) × (\d+)\. Then multiply\. \|", text)
+    if m:
+        a, b = _num(m.group(1)), int(m.group(2))
+        return {"kind": "then", "form": "thenmul", "c": 0 if a < 100 else 1 if b < 10 else 2}
+    return _estimate6(text)
+
+
+ROUND3.update({"multdiv_count10": _count10, "multdiv_eqchoice": _eqchoice, "multdiv_remq": _remq, "multdiv_convert": _convert, "multdiv_multiples": _multiples,
+               "multdiv_steps10": _steps10, "multdiv_mental": _mental, "multdiv_usefactors": _usefactors, "multdiv_tenstory": _tenstory,
+               "multdiv_adjprice": _adjprice, "multdiv_claim": _claim7, "multdiv_estimate": _estimate7})
+
+
+def _derive(text):
+    for form, rx in (("dbl", r"Use the 3s to find the 6s\. 6 is double 3\. \| (\d+) ×"), ("treble", r"Treble the 3s fact\. (\d+) × 3"), ("dd", r"Work out (\d+) × 8 another way"),
+                     ("ddd", r"Work out (\d+) × 8\. Double, double, double"), ("split", r"method: (\d+) × 12 = "), ("tenplus", r"Explain how 10 × (\d+) helps you find 11 × \d+"),
+                     ("hd", r"Halve one number\. Double the other\. Work out (\d+) × 5"), ("both5", r"work out (\d+) × 5\. Use both ways")):
+        m = re.search(rx, text)
+        if m:
+            a = int(m.group(1))
+            rg = DV7[form]
+            c = next((i for i, (lo, hi) in enumerate(rg) if lo <= a <= hi), 1)
+            return {"form": form, "c": c}
+    return {}
+
+
+DV7 = {"dbl": [(2, 5), (6, 10), (11, 12)], "treble": [(2, 5), (6, 10), (11, 12)], "dd": [(2, 5), (6, 10), (11, 12)], "ddd": [(2, 5), (6, 10), (11, 12)],
+       "tenplus": [(2, 5), (6, 12), (13, 19)], "split": [(3, 9), (11, 19), (21, 25)], "hd": [(4, 10), (12, 20), (22, 48)], "both5": [(11, 13), (14, 19), (21, 29)]}
+
+
+def _cmp10(text):
+    m = re.search(r"\| ([\d.]+) (×|÷)", text)
+    if not m:
+        return {}
+    return {"op": m.group(2), "c": len((m.group(1).split(".") + [""])[1])}
+
+
+ROUND3.update({"multdiv_derive": _derive, "multdiv_cmp10": _cmp10})

@@ -1,0 +1,44 @@
+{
+ "warm-0": {
+  "goal": "We find: 9 × 7 = ?",
+  "steps": [
+   "Count in 7s, 9 times: 7, 14, 21, 28, 35, 42, 49, 56, 63.",
+   "That is 9 jumps.",
+   "So 9 × 7 = 63."
+  ],
+  "why": "9 jumps of 7 land on 63.",
+  "say": [
+   "Count in 7s, 9 times.",
+   "9 × 7 = 63."
+  ],
+  "answer": "9 × 7 = 63."
+ },
+ "ido-0": {
+  "goal": "We decide: is 2 × 6 greater or less than 6?",
+  "steps": [
+   "Look at the bars. The 2 × 6 bar is 2 times as long as the 6 bar.",
+   "Compare the factor with 1: 2 is greater than 1.",
+   "So 2 × 6 is greater than 6. Circle greater."
+  ],
+  "why": "× 2 makes it 2 times as big: 12 is greater than 6.",
+  "say": [
+   "2 is greater than 1.",
+   "2 × 6 is greater than 6."
+  ],
+  "answer": "Greater."
+ },
+ "youdo-0": {
+  "goal": "We decide: is 3 × 4 greater or less than 4?",
+  "steps": [
+   "Look at the bars: 3 groups of 4 is longer than 1 group of 4.",
+   "Compare the factor with 1: 3 is greater than 1.",
+   "So 3 × 4 is greater than 4. Circle greater."
+  ],
+  "why": "3 × 4 = 12, and 12 is greater than 4.",
+  "say": [
+   "3 is greater than 1.",
+   "3 × 4 is greater than 4."
+  ],
+  "answer": "Greater."
+ }
+}

@@ -278,13 +278,13 @@
   "answer": "The shaded part could be 1/6, 2/6, 3/6 or 4/6."
  },
  "youdo-7": {
-  "goal": "We decide: why Eva is wrong about 4/4.",
+  "goal": "We decide: why Eman is wrong about 4/4.",
   "steps": [
    "The denominator 4 means 4 equal parts in the whole.",
    "The numerator 4 means we count 4 parts.",
    "4 of the 4 parts is all the parts: 1 whole.",
    "4/4 is equal to 1, not less than 1.",
-   "So Eva is not right. Circle the reason: 4/4 is all 4 parts."
+   "So Eman is not right. Circle the reason: 4/4 is all 4 parts."
   ],
   "why": "4/4 counts all 4 equal parts, so it is 1 whole, not less than 1.",
   "say": [
@@ -292,7 +292,7 @@
    "4/4 = 1 whole.",
    "It is not less than 1."
   ],
-  "answer": "Eva is wrong because 4/4 is all 4 parts, which is 1 whole."
+  "answer": "Eman is wrong because 4/4 is all 4 parts, which is 1 whole."
  },
  "warm-2": {
   "goal": "We find: the total of QR 1, 25 dh and 10 dh.",
@@ -309,5 +309,35 @@
    "It is QR 1 and 35 dh."
   ],
   "answer": "The total is QR 1 and 35 dh."
+ },
+ "warm-0": {
+  "goal": "We find: 8 × 4 = ?",
+  "steps": [
+   "Count in 4s, 8 times: 4, 8, 12, 16, 20, 24, 28, 32.",
+   "That is 8 jumps.",
+   "So 8 × 4 = 32."
+  ],
+  "why": "8 jumps of 4 land on 32.",
+  "say": [
+   "Count in 4s, 8 times.",
+   "8 × 4 = 32."
+  ],
+  "answer": "8 × 4 = 32."
+ },
+ "warm-3": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55.",
+   "The short hand is nearly at 9, but not there yet. It has gone past 8. That is the hour.",
+   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
+   "So the time is 8:55."
+  ],
+  "why": "The long hand shows 55 minutes, and the short hand has gone past 8.",
+  "say": [
+   "Count in 5s to the long hand.",
+   "The short hand is past 8.",
+   "It is 8:55."
+  ],
+  "answer": "The time is 8:55."
  }
 }

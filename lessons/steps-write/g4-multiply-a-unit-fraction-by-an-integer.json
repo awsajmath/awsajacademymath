@@ -1,0 +1,49 @@
+{
+ "warm-2": {
+  "goal": "We find: the perimeter of the rectangle.",
+  "steps": [
+   "Label every side: 6, 4, 6 and 4 cm.",
+   "Add: 6 + 4 = 10. 10 + 6 = 16.",
+   "So 16 + 4 = 20. The perimeter is 20 cm."
+  ],
+  "why": "The perimeter is the distance all the way around. We add every side once.",
+  "say": [
+   "Label every side.",
+   "Add each side once.",
+   "The perimeter is 20 cm."
+  ],
+  "answer": "The perimeter is 20 cm."
+ },
+ "warm-0": {
+  "goal": "We find: 6 × 9 = ?",
+  "steps": [
+   "Count in 9s, 6 times: 9, 18, 27, 36, 45, 54.",
+   "That is 6 jumps.",
+   "So 6 × 9 = 54."
+  ],
+  "why": "6 jumps of 9 land on 54.",
+  "say": [
+   "Count in 9s, 6 times.",
+   "9, 18, 27, 36, 45, 54.",
+   "6 × 9 = 54."
+  ],
+  "answer": "6 × 9 = 54."
+ },
+ "warm-3": {
+  "goal": "We find: 3,684 rounded to the nearest hundred.",
+  "steps": [
+   "3,684 is between 3,600 and 3,700.",
+   "Mark halfway: 3,650.",
+   "3,684 is after halfway.",
+   "3,684 is nearer 3,700 than 3,600.",
+   "So 3,684 rounds to 3,700."
+  ],
+  "why": "3,684 is after halfway, 3,650, so it is nearer 3,700.",
+  "say": [
+   "3,684 is between 3,600 and 3,700.",
+   "It is after halfway.",
+   "3,684 rounds to 3,700."
+  ],
+  "answer": "3,684 rounds to 3,700."
+ }
+}

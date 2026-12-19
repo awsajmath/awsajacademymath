@@ -74,5 +74,35 @@
    "7 and 3 make 10."
   ],
   "answer": "7 + 3 = 10."
+ },
+ "warm-2": {
+  "goal": "We find: the greater number, 58 or 85.",
+  "steps": [
+   "Compare the tens: 5 and 8.",
+   "5 is less than 8.",
+   "So 85 is greater. Circle 85."
+  ],
+  "why": "The first different column decides: 8 tens is more than 5 tens.",
+  "say": [
+   "Start at the left.",
+   "First different column: the tens.",
+   "85 is greater."
+  ],
+  "answer": "85 is the greater number."
+ },
+ "youdo-0": {
+  "goal": "We find: 8 + 2 = ? and 28 + 2 = ?",
+  "steps": [
+   "8 + 2 = 10.",
+   "28 has 8 ones. 8 ones and 2 ones make 1 ten.",
+   "2 tens and 1 more ten make 3 tens.",
+   "So 8 + 2 = 10 and 28 + 2 = 30."
+  ],
+  "why": "8 + 2 makes a ten, so 28 + 2 reaches the next ten, 30.",
+  "say": [
+   "8 + 2 = 10.",
+   "28 + 2 = 30."
+  ],
+  "answer": "8 + 2 = 10. 28 + 2 = 30."
  }
 }

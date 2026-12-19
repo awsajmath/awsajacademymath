@@ -13,5 +13,36 @@
    "3 km = 3,000 meters."
   ],
   "answer": "3 km = 3,000 meters."
+ },
+ "warm-0": {
+  "goal": "We find: 7 × 12 = ?",
+  "steps": [
+   "Count in 12s, 7 times: 12, 24, 36, 48, 60, 72, 84.",
+   "That is 7 jumps.",
+   "So 7 × 12 = 84."
+  ],
+  "why": "7 jumps of 12 land on 84.",
+  "say": [
+   "Count in 12s, 7 times.",
+   "7 × 12 = 84."
+  ],
+  "answer": "7 × 12 = 84."
+ },
+ "warm-3": {
+  "goal": "We find: 7,350 rounded to the nearest 1,000.",
+  "steps": [
+   "7,350 is between 7,000 and 8,000.",
+   "Mark halfway: 7,500.",
+   "7,350 is before halfway.",
+   "7,350 is nearer 7,000 than 8,000.",
+   "So 7,350 rounds to 7,000."
+  ],
+  "why": "7,350 is before halfway, 7,500, so it is nearer 7,000.",
+  "say": [
+   "7,350 is between 7,000 and 8,000.",
+   "It is before halfway.",
+   "7,350 rounds to 7,000."
+  ],
+  "answer": "7,350 rounds to 7,000."
  }
 }

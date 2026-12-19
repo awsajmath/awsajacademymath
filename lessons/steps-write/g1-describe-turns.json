@@ -44,5 +44,22 @@
    "It is 3 quarters."
   ],
   "answer": "3 quarters is shaded."
+ },
+ "pre-2": {
+  "goal": "We decide: which time the clock shows.",
+  "steps": [
+   "The long hand points to 12. That means o’clock.",
+   "The short hand points to 3. That is the hour.",
+   "3 o’clock: yes.",
+   "6 o’clock: no. The short hand points to 3, not 6.",
+   "So circle 3 o’clock."
+  ],
+  "why": "The long hand on 12 means o’clock, and the short hand shows the hour.",
+  "say": [
+   "The long hand is on 12.",
+   "That means o’clock.",
+   "It is 3 o’clock."
+  ],
+  "answer": "The time is 3 o’clock. Circle 3 o’clock."
  }
 }

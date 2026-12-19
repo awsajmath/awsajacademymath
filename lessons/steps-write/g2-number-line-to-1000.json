@@ -360,5 +360,35 @@
    "100 less is 2 back."
   ],
   "answer": "B = 450 − 100 = 350."
+ },
+ "warm-0": {
+  "goal": "We find: 4 × 5 = ?",
+  "steps": [
+   "Count in 5s, 4 times: 5, 10, 15, 20.",
+   "That is 4 jumps.",
+   "So 4 × 5 = 20."
+  ],
+  "why": "4 jumps of 5 land on 20.",
+  "say": [
+   "Count in 5s, 4 times.",
+   "5, 10, 15, 20.",
+   "4 × 5 = 20."
+  ],
+  "answer": "4 × 5 = 20."
+ },
+ "warm-2": {
+  "goal": "We find: 3 rows of 4. 3 × 4 = ?",
+  "steps": [
+   "Count the rows: 3. There are 4 in each row.",
+   "Count in 4s, row by row: 4, 8, 12.",
+   "So 3 × 4 = 12."
+  ],
+  "why": "3 rows of 4 make 12.",
+  "say": [
+   "3 rows of 4.",
+   "4, 8, 12.",
+   "3 × 4 = 12."
+  ],
+  "answer": "3 × 4 = 12."
  }
 }

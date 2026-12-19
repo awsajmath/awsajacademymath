@@ -29,5 +29,36 @@
    "Half of 20 is 10."
   ],
   "answer": "Half of 20 = 10."
+ },
+ "warm-0": {
+  "goal": "We find: 6 × 4 = ?",
+  "steps": [
+   "Count in 4s, 6 times: 4, 8, 12, 16, 20, 24.",
+   "That is 6 jumps.",
+   "So 6 × 4 = 24."
+  ],
+  "why": "6 jumps of 4 land on 24.",
+  "say": [
+   "Count in 4s, 6 times.",
+   "4, 8, 12, 16, 20, 24.",
+   "6 × 4 = 24."
+  ],
+  "answer": "6 × 4 = 24."
+ },
+ "warm-1": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "Count in 5s from 12: 5, 10, 15, 20, 25, 30, 35, 40, 45. Then count on the small marks in 1s: 46, 47.",
+   "The short hand is between 3 and 4. It has gone past 3. That is the hour.",
+   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
+   "So the time is 3:47."
+  ],
+  "why": "The long hand shows 47 minutes, and the short hand has gone past 3.",
+  "say": [
+   "Count in 5s, then in 1s.",
+   "The short hand is past 3.",
+   "It is 3:47."
+  ],
+  "answer": "The time is 3:47."
  }
 }

@@ -1,0 +1,48 @@
+{
+ "warm-0": {
+  "goal": "We find: 7 × 4 = ?",
+  "steps": [
+   "Count in 4s, 7 times: 4, 8, 12, 16, 20, 24, 28.",
+   "That is 7 jumps.",
+   "So 7 × 4 = 28."
+  ],
+  "why": "7 jumps of 4 land on 28.",
+  "say": [
+   "Count in 4s, 7 times.",
+   "7 × 4 = 28."
+  ],
+  "answer": "7 × 4 = 28."
+ },
+ "warm-1": {
+  "goal": "We find: the area of the rectangle. Area = 5 × 4.",
+  "steps": [
+   "The rectangle is 5 cm by 4 cm.",
+   "It has 4 rows of 5 squares.",
+   "Count in 5s, 4 times: 5, 10, 15, 20.",
+   "So the area is 20 square cm."
+  ],
+  "why": "4 rows of 5 squares make 20 squares.",
+  "say": [
+   "4 rows of 5.",
+   "The area is 20 square cm."
+  ],
+  "answer": "Area = 20 square cm."
+ },
+ "warm-3": {
+  "goal": "We find: 481 rounded to the nearest 100.",
+  "steps": [
+   "481 is between 400 and 500.",
+   "Mark halfway: 450.",
+   "481 is after halfway.",
+   "481 is nearer 500 than 400.",
+   "So 481 rounds to 500."
+  ],
+  "why": "481 is after halfway, 450, so it is nearer 500.",
+  "say": [
+   "481 is between 400 and 500.",
+   "It is after halfway.",
+   "481 rounds to 500."
+  ],
+  "answer": "481 rounds to 500."
+ }
+}

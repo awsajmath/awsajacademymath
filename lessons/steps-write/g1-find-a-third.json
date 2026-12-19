@@ -339,5 +339,20 @@
    "It is 21 dh."
   ],
   "answer": "The total is 21 dh."
+ },
+ "warm-2": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "The long hand points to 6. It has gone half way round: half past.",
+   "The short hand is halfway between 3 and 4. It has gone past 3.",
+   "So the time is half past 3."
+  ],
+  "why": "Half way round is 30 minutes, so it is 30 minutes past 3.",
+  "say": [
+   "The long hand is on 6.",
+   "That means half past.",
+   "It is half past 3."
+  ],
+  "answer": "The time is half past 3."
  }
 }

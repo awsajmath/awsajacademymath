@@ -1,0 +1,97 @@
+{
+ "youdo-6": {
+  "goal": "We find: the perimeter of the rectangle.",
+  "steps": [
+   "A rectangle has 2 long sides and 2 short sides: 9.3 cm and 4.5 cm.",
+   "Start at the dot. Add each side once: 9.3 + 4.5 = 13.8. 13.8 + 9.3 = 23.1.",
+   "So 23.1 + 4.5 = 27.6. The perimeter is 27.6 cm."
+  ],
+  "why": "The perimeter is the distance all the way around. We add every side once.",
+  "say": [
+   "Start at the dot.",
+   "Add each side once.",
+   "The perimeter is 27.6 cm."
+  ],
+  "answer": "The perimeter is 27.6 cm."
+ },
+ "warm-3": {
+  "goal": "We find: the area of the rectangle.",
+  "steps": [
+   "The sides are 8 cm and 6 cm. That makes 6 rows of 8 squares.",
+   "6 rows of 8: 8 × 6.",
+   "Count in 8s, 6 jumps: 8, 16, 24, 32, 40.",
+   "So 8 × 6 = 48. The area is 48 cm²."
+  ],
+  "why": "6 rows of 8 squares is 8 × 6. Area counts every square inside.",
+  "say": [
+   "6 rows of 8.",
+   "Count in 8s, 6 jumps.",
+   "The area is 48 cm²."
+  ],
+  "answer": "The area is 48 cm²."
+ },
+ "pre-1": {
+  "goal": "We decide: what is the 4 in 1.45 worth?",
+  "steps": [
+   "Find the 4 in 1.45. It is in the tenths column.",
+   "4 is 4 ones. No.",
+   "0.4 is 4 tenths. Yes.",
+   "0.04 is 4 hundredths. No.",
+   "So the 4 is worth 0.4."
+  ],
+  "why": "The 4 is in the tenths column, so it is worth 4 tenths.",
+  "say": [
+   "Find the 4.",
+   "It is in the tenths.",
+   "It is worth 0.4."
+  ],
+  "answer": "The 4 in 1.45 is worth 0.4 (4 tenths)."
+ },
+ "pre-2": {
+  "goal": "We find: what 10 hundredths make.",
+  "steps": [
+   "Take 10 hundredth counters. Ring the 10.",
+   "Exchange the ring for a counter in the tenths column.",
+   "Count the tenths counters.",
+   "So 10 hundredths = 1 tenth."
+  ],
+  "why": "10 counters in one column make 1 counter in the next column to the left.",
+  "say": [
+   "Ring 10 hundredths.",
+   "The ring goes to the tenths.",
+   "10 hundredths is 1 tenth."
+  ],
+  "answer": "10 hundredths = 1 tenth."
+ },
+ "warm-0": {
+  "goal": "We find: 9 × 6 = ?",
+  "steps": [
+   "Count in 6s, 9 times: 6, 12, 18, 24, 30, 36, 42, 48, 54.",
+   "That is 9 jumps.",
+   "So 9 × 6 = 54."
+  ],
+  "why": "9 jumps of 6 land on 54.",
+  "say": [
+   "Count in 6s, 9 times.",
+   "9 × 6 = 54."
+  ],
+  "answer": "9 × 6 = 54."
+ },
+ "warm-2": {
+  "goal": "We find: 367 rounded to the nearest 10.",
+  "steps": [
+   "367 is between 360 and 370.",
+   "Mark halfway: 365.",
+   "367 is after halfway.",
+   "367 is nearer 370 than 360.",
+   "So 367 rounds to 370."
+  ],
+  "why": "367 is after halfway, 365, so it is nearer 370.",
+  "say": [
+   "367 is between 360 and 370.",
+   "It is after halfway.",
+   "367 rounds to 370."
+  ],
+  "answer": "367 rounds to 370."
+ }
+}

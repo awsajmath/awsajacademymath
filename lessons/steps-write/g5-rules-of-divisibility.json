@@ -30,5 +30,51 @@
    "96 is a multiple of 4."
   ],
   "answer": "Yes, 96 is a multiple of 4. 4 × 24 = 96."
+ },
+ "warm-3": {
+  "goal": "We find: the perimeter of the rectangle.",
+  "steps": [
+   "Add the length and the width: 8 + 3 = 11.",
+   "That is half the way around. Double it: 2 × 11.",
+   "So 2 × 11 = 22. The perimeter is 22 cm."
+  ],
+  "why": "A rectangle has 2 lengths and 2 widths. One length and one width go half the way around.",
+  "say": [
+   "Add the length and the width.",
+   "Double it.",
+   "The perimeter is 22 cm."
+  ],
+  "answer": "The perimeter is 22 cm."
+ },
+ "warm-0": {
+  "goal": "We find: 72 ÷ 8 = ?",
+  "steps": [
+   "Count up in 8s to 72: 8, 16, 24, 32, 40, 48, 56, 64, 72.",
+   "Count the jumps: 9.",
+   "So 72 ÷ 8 = 9."
+  ],
+  "why": "9 × 8 = 72.",
+  "say": [
+   "How many 8s in 72?",
+   "72 ÷ 8 = 9."
+  ],
+  "answer": "72 ÷ 8 = 9."
+ },
+ "warm-2": {
+  "goal": "We find: 4.68 rounded to the nearest tenth.",
+  "steps": [
+   "Count in tenths: 4.68 is between 4.6 and 4.7.",
+   "Mark halfway: 4.65.",
+   "4.68 is after halfway.",
+   "4.68 is nearer 4.7 than 4.6.",
+   "So 4.68 rounds to 4.7."
+  ],
+  "why": "4.68 is after halfway, 4.65, so it is nearer 4.7.",
+  "say": [
+   "4.68 is between 4.6 and 4.7.",
+   "It is after halfway.",
+   "4.68 rounds to 4.7."
+  ],
+  "answer": "4.68 rounds to 4.7."
  }
 }

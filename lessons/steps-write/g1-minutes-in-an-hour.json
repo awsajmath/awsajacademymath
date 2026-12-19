@@ -252,16 +252,16 @@
   "steps": [
    "Change Amir’s time to minutes.",
    "1 hour is 60 minutes: 60 + 5 = 65.",
-   "Ann reads 70 minutes. 70 is more than 65.",
-   "So Amir reads 65 minutes. Circle Ann."
+   "Amal reads 70 minutes. 70 is more than 65.",
+   "So Amir reads 65 minutes. Circle Amal."
   ],
-  "why": "Amir reads 65 minutes and Ann reads 70. 70 > 65.",
+  "why": "Amir reads 65 minutes and Amal reads 70. 70 > 65.",
   "say": [
    "Change hours to minutes first.",
    "Amir: 60 + 5 = 65.",
-   "Ann reads for longer."
+   "Amal reads for longer."
   ],
-  "answer": "Amir reads 65 minutes. Ann reads for longer."
+  "answer": "Amir reads 65 minutes. Amal reads for longer."
  },
  "youdo-7": {
   "goal": "We find: why half an hour is 30 minutes.",
@@ -309,5 +309,35 @@
    "It is 75 minutes."
   ],
   "answer": "1 hour and 15 minutes is 75 minutes."
+ },
+ "warm-1": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "The long hand points to 12. That means o’clock.",
+   "The short hand points to 3. That is the hour.",
+   "So the time is 3 o’clock."
+  ],
+  "why": "The long hand on 12 means o’clock, and the short hand shows the hour.",
+  "say": [
+   "The long hand is on 12.",
+   "That means o’clock.",
+   "It is 3 o’clock."
+  ],
+  "answer": "The time is 3 o’clock."
+ },
+ "pre-0": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "The long hand points to 6. It has gone half way round: half past.",
+   "The short hand is halfway between 6 and 7. It has gone past 6.",
+   "So the time is half past 6."
+  ],
+  "why": "Half way round is 30 minutes, so it is 30 minutes past 6.",
+  "say": [
+   "The long hand is on 6.",
+   "That means half past.",
+   "It is half past 6."
+  ],
+  "answer": "The time is half past 6."
  }
 }

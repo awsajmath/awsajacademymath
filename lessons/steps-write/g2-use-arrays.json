@@ -20,15 +20,13 @@
  "warm-1": {
   "goal": "We find: the number for 2 hundreds, 5 tens, 3 ones.",
   "steps": [
-   "Count the hundreds: 100, 200.",
-   "Count on the tens: 210, 220, 230, 240, 250.",
-   "Count on the ones: 251, 252, 253.",
+   "Hundreds: 2. Tens: 5. Ones: 3.",
+   "Read the digits from the left.",
    "So the number is 253."
   ],
-  "why": "2 hundreds, 5 tens and 3 ones make 253.",
+  "why": "Each count is the digit in its column: 2 hundreds, 5 tens and 3 ones is 253.",
   "say": [
-   "2 hundreds is 200.",
-   "5 tens, 3 ones.",
+   "Each count in its column.",
    "The number is 253."
   ],
   "answer": "The number is 253."
@@ -50,19 +48,19 @@
   "answer": "The money is 28 dirhams."
  },
  "warm-3": {
-  "goal": "We find: what time does the clock show?",
+  "goal": "We find: what time the clock shows.",
   "steps": [
    "The long hand points to 12. That means o’clock.",
-   "The short hand points to 11.",
+   "The short hand points to 11. That is the hour.",
    "So the time is 11 o’clock."
   ],
-  "why": "The long hand is on 12 and the short hand is on 11.",
+  "why": "The long hand on 12 means o’clock, and the short hand shows the hour.",
   "say": [
    "The long hand is on 12.",
-   "The short hand is on 11.",
-   "It is 11 o'clock."
+   "That means o’clock.",
+   "It is 11 o’clock."
   ],
-  "answer": "The time is 11 o'clock."
+  "answer": "The time is 11 o’clock."
  },
  "pre-0": {
   "goal": "We find: 4 groups of 2 = ?",
@@ -302,5 +300,21 @@
    "10 × 4 = 40."
   ],
   "answer": "4 × 10 = 40 and 10 × 4 = 40."
+ },
+ "wedo-3": {
+  "goal": "We decide: what mistake did Badr make with 5 × 5 = 24?",
+  "steps": [
+   "An array needs equal rows.",
+   "Look at the rows: the last row has only 4.",
+   "The rows are not equal, so it is not 5 × 5.",
+   "So the mistake is: the rows are not equal. 5 × 5 = 25."
+  ],
+  "why": "5 equal rows of 5 make 25.",
+  "say": [
+   "An array needs equal rows.",
+   "The rows are not equal.",
+   "5 × 5 = 25."
+  ],
+  "answer": "The rows are not equal. 5 × 5 = 25."
  }
 }

@@ -46,5 +46,220 @@
    "It is 75 dirhams."
   ],
   "answer": "The total is 75 dirhams."
+ },
+ "pre-1": {
+  "goal": "We find: the number for 4 hundreds.",
+  "steps": [
+   "Hundreds: 4. Tens: 0. Ones: 0.",
+   "No tens and ones: write a 0 in each. The 0s hold the places.",
+   "Read the digits from the left.",
+   "So 4 hundreds is 400."
+  ],
+  "why": "Each count is the digit in its column: 4 hundreds, 0 tens and 0 ones is 400.",
+  "say": [
+   "Each count in its column.",
+   "The 0 holds the place.",
+   "The number is 400."
+  ],
+  "answer": "4 hundreds is 400."
+ },
+ "pre-2": {
+  "goal": "We find: 10 tens = ?",
+  "steps": [
+   "Count in 10s, 1 ten at a time.",
+   "Stop at the 10th ten.",
+   "So 10 tens = 100."
+  ],
+  "why": "10 tens fill the next column: 10 tens is 1 hundred.",
+  "say": [
+   "Count in 10s.",
+   "10 tens = 100."
+  ],
+  "answer": "10 tens = 100."
+ },
+ "ido-0": {
+  "goal": "We find: the number shown.",
+  "steps": [
+   "Count each kind of block. Write each count in its box.",
+   "Hundreds: 5. Tens: 4. Ones: 8.",
+   "Read the digits from the left.",
+   "So the number is 548."
+  ],
+  "why": "Each count is the digit in its column: 5 hundreds, 4 tens and 8 ones is 548.",
+  "say": [
+   "Count each column.",
+   "Read the digits from the left.",
+   "The number is 548."
+  ],
+  "answer": "5 hundreds, 4 tens and 8 ones. The number is 548.",
+  "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
+ },
+ "ido-1": {
+  "goal": "We find: the number shown.",
+  "steps": [
+   "The pieces are mixed up. Put each kind in its own column.",
+   "Count each kind of block. Write each count in its box.",
+   "Hundreds: 3. Tens: 1. Ones: 6.",
+   "Read the digits from the left.",
+   "So the number is 316."
+  ],
+  "why": "Each count is the digit in its column: 3 hundreds, 1 ten and 6 ones is 316.",
+  "say": [
+   "Count each column.",
+   "Read the digits from the left.",
+   "The number is 316."
+  ],
+  "answer": "3 hundreds, 1 ten and 6 ones. The number is 316.",
+  "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
+ },
+ "wedo-0": {
+  "goal": "We find: the number for 3 hundreds, 6 tens and 2 ones.",
+  "steps": [
+   "Write each count in its column.",
+   "Hundreds: 3. Tens: 6. Ones: 2.",
+   "Read the digits from the left.",
+   "Check with the parts: 300 + 60 + 2.",
+   "So the number is 362."
+  ],
+  "why": "Each count is the digit in its column: 3 hundreds, 6 tens and 2 ones is 362.",
+  "say": [
+   "Each count in its column.",
+   "The number is 362."
+  ],
+  "answer": "The number is 362."
+ },
+ "wedo-4": {
+  "goal": "We find: the whole for 200 + 70 + 5.",
+  "steps": [
+   "200 is 2 hundreds. 70 is 7 tens. 5 is 5 ones.",
+   "Read the digits from the left.",
+   "So the whole is 275."
+  ],
+  "why": "Each part is one column's value. Together they make 275.",
+  "say": [
+   "Each part in its column.",
+   "200 + 70 + 5 = 275."
+  ],
+  "answer": "The whole is 275.",
+  "note": "The parts are only in the card's part-whole model."
+ },
+ "youdo-0": {
+  "goal": "We find: the number shown.",
+  "steps": [
+   "Count each kind of block. Write each count in its box.",
+   "Hundreds: 4. Tens: 3. Ones: 1.",
+   "Read the digits from the left.",
+   "So the number is 431."
+  ],
+  "why": "Each count is the digit in its column: 4 hundreds, 3 tens and 1 one is 431.",
+  "say": [
+   "Count each column.",
+   "Read the digits from the left.",
+   "The number is 431."
+  ],
+  "answer": "The number is 431.",
+  "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
+ },
+ "youdo-1": {
+  "goal": "We find: the number shown.",
+  "steps": [
+   "The pieces are mixed up. Put each kind in its own column.",
+   "Count each kind of block. Write each count in its box.",
+   "Hundreds: 5. Tens: 2. Ones: 9.",
+   "Read the digits from the left.",
+   "So the number is 529."
+  ],
+  "why": "Each count is the digit in its column: 5 hundreds, 2 tens and 9 ones is 529.",
+  "say": [
+   "Count each column.",
+   "Read the digits from the left.",
+   "The number is 529."
+  ],
+  "answer": "The number is 529.",
+  "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
+ },
+ "exit-0": {
+  "goal": "We find: the number shown.",
+  "steps": [
+   "Count each kind of block. Write each count in its box.",
+   "Hundreds: 2. Tens: 5. Ones: 8.",
+   "Read the digits from the left.",
+   "So the number is 258."
+  ],
+  "why": "Each count is the digit in its column: 2 hundreds, 5 tens and 8 ones is 258.",
+  "say": [
+   "Count each column.",
+   "Read the digits from the left.",
+   "The number is 258."
+  ],
+  "answer": "2 hundreds, 5 tens and 8 ones. The number is 258.",
+  "note": "The Exit key is empty; the number is read from the card's picture and the card's own steps."
+ },
+ "youdo-3": {
+  "goal": "We find: the whole for 500 + 20 + 7.",
+  "steps": [
+   "500 is 5 hundreds. 20 is 2 tens. 7 is 7 ones.",
+   "Read the digits from the left.",
+   "So the whole is 527."
+  ],
+  "why": "Each part is one column's value. Together they make 527.",
+  "say": [
+   "Each part in its column.",
+   "500 + 20 + 7 = 527."
+  ],
+  "answer": "The whole is 527.",
+  "note": "The parts are only in the card's part-whole model."
+ },
+ "youdo-4": {
+  "goal": "We find: how to draw 540.",
+  "steps": [
+   "Write 540 in a place value chart.",
+   "Hundreds: 5. Tens: 4. Ones: 0.",
+   "Draw squares for hundreds, lines for tens and dots for ones.",
+   "The ones digit is 0. Draw nothing in that column.",
+   "So draw 5 squares and 4 lines."
+  ],
+  "why": "540 is 5 hundreds, 4 tens and 0 ones.",
+  "say": [
+   "The digit tells how many.",
+   "Draw them in its column.",
+   "A 0 column stays empty."
+  ],
+  "answer": "Draw 5 squares and 4 lines: 5 hundreds, 4 tens and 0 ones."
+ },
+ "youdo-7": {
+  "goal": "We find: the parts of 540.",
+  "steps": [
+   "Write 540 in a place value chart.",
+   "Hundreds: 5. Tens: 4. Ones: 0.",
+   "The ones digit is 0. There is no ones part.",
+   "500 is given. Find the part left.",
+   "So the missing part is 40: 540 = 500 + 40."
+  ],
+  "why": "Each part is a digit's value: 5 hundreds and 4 tens.",
+  "say": [
+   "Each digit has a column.",
+   "The column gives its value.",
+   "A 0 gives no part.",
+   "540 = 500 + 40."
+  ],
+  "answer": "The missing part is 40. 540 = 500 + 40."
+ },
+ "exit-1": {
+  "goal": "We find: how to draw 307.",
+  "steps": [
+   "Write 307 in a place value chart.",
+   "Hundreds: 3. Tens: 0. Ones: 7.",
+   "Draw squares for hundreds, lines for tens and dots for ones.",
+   "The tens digit is 0. Draw nothing in that column.",
+   "So draw 3 squares and 7 dots."
+  ],
+  "why": "307 is 3 hundreds, 0 tens and 7 ones.",
+  "say": [
+   "The digit tells how many.",
+   "Draw them in its column.",
+   "A 0 column stays empty."
+  ],
+  "answer": "Draw 3 squares and 7 dots: 3 hundreds, 0 tens and 7 ones."
  }
 }

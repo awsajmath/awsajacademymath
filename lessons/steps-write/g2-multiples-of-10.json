@@ -162,5 +162,50 @@
    "10 ones make 1 ten."
   ],
   "answer": "1 ten = 10 ones."
+ },
+ "warm-1": {
+  "goal": "We find: 2 × 6 = ?",
+  "steps": [
+   "Turn it: 2 × 6 = 6 × 2.",
+   "Count in 2s, 6 times: 2, 4, 6, 8, 10, 12.",
+   "That is 6 jumps.",
+   "So 2 × 6 = 12."
+  ],
+  "why": "6 jumps of 2 land on 12.",
+  "say": [
+   "Count in 2s, 6 times.",
+   "2, 4, 6, 8, 10, 12.",
+   "2 × 6 = 12."
+  ],
+  "answer": "2 × 6 = 12."
+ },
+ "youdo-1": {
+  "goal": "We find: how much money in 6 coins of 10 dh.",
+  "steps": [
+   "Each coin is 10 dh. There are 6 coins.",
+   "Count in 10s, 6 times: 10, 20, 30, 40, 50, 60.",
+   "So 6 × 10 = 60. It is 60 dh."
+  ],
+  "why": "6 coins of 10 dh make 60 dh.",
+  "say": [
+   "10, 20, 30, 40, 50, 60.",
+   "It is 60 dh."
+  ],
+  "answer": "6 × 10 = 60 dh."
+ },
+ "warm-3": {
+  "goal": "We find: half past 7 in digits.",
+  "steps": [
+   "Half past: the long hand has gone half way round from 12.",
+   "Count in 5s from 12 to 6: 5, 10, 15, 20, 25. Then 1 more 5.",
+   "So half past is 30 minutes. Half past 7 is 7:30."
+  ],
+  "why": "Half way round is 30 minutes, so half past 7 is 30 minutes past 7.",
+  "say": [
+   "Half past is half way round.",
+   "That is 30 minutes.",
+   "Half past 7 is 7:30."
+  ],
+  "answer": "Half past 7 is 7:30."
  }
 }

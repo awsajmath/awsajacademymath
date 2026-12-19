@@ -49,5 +49,35 @@
    "It is 76 dirhams."
   ],
   "answer": "The total is 76 dirhams."
+ },
+ "warm-0": {
+  "goal": "We find: the number for 6 hundreds, 3 tens and 2 ones.",
+  "steps": [
+   "Hundreds: 6. Tens: 3. Ones: 2.",
+   "Read the digits from the left.",
+   "So 6 hundreds, 3 tens and 2 ones = 632."
+  ],
+  "why": "Each count is the digit in its column: 6 hundreds, 3 tens and 2 ones is 632.",
+  "say": [
+   "Each count in its column.",
+   "The number is 632."
+  ],
+  "answer": "6 hundreds, 3 tens and 2 ones = 632."
+ },
+ "warm-3": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35, 40, 45.",
+   "The short hand is between 8 and 9. It has gone past 8. That is the hour.",
+   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
+   "So the time is 8:45."
+  ],
+  "why": "The long hand shows 45 minutes, and the short hand has gone past 8.",
+  "say": [
+   "Count in 5s to the long hand.",
+   "The short hand is past 8.",
+   "It is 8:45."
+  ],
+  "answer": "The time is 8:45."
  }
 }

@@ -154,7 +154,7 @@
    "Use a ruler. Start each line at a vertex.",
    "Draw a kite: 2 short sides and 2 long sides.",
    "Check: 4 sides, 4 vertices. Not a square or a rectangle.",
-   "So Kim's shape can be a kite. It has 4 sides."
+   "So Khadija's shape can be a kite. It has 4 sides."
   ],
   "why": "4 vertices means 4 sides, and a kite has 4 sides but is not a square or a rectangle.",
   "say": [
@@ -271,13 +271,13 @@
   "answer": "Each hexagon has 6 sides and 6 vertices."
  },
  "youdo-5": {
-  "goal": "We decide: is Sam right that it is a triangle?",
+  "goal": "We decide: is Saad right that it is a triangle?",
   "steps": [
    "Mark each side.",
    "Look at the bottom: it is 2 sides.",
    "Count all the sides: 4.",
    "A triangle has 3 sides. 4 is not 3.",
-   "So Sam is not right. Circle No. It has 4 sides."
+   "So Saad is not right. Circle No. It has 4 sides."
   ],
   "why": "The bottom is 2 sides, so the shape has 4 sides, not 3.",
   "say": [
@@ -285,7 +285,7 @@
    "It has 4 sides.",
    "I circle No."
   ],
-  "answer": "No, Sam is not right: it has 4 sides, so it is not a triangle."
+  "answer": "No, Saad is not right: it has 4 sides, so it is not a triangle."
  },
  "youdo-6": {
   "goal": "We find: a shape with 8 vertices and its name.",
@@ -338,5 +338,20 @@
    "10 − 3 = 7."
   ],
   "answer": "10 − 3 = 7."
+ },
+ "warm-3": {
+  "goal": "We find: 41, 14 and 40 in order, smallest first.",
+  "steps": [
+   "Compare the tens: 4, 1 and 4.",
+   "41 and 40 have the same tens. Compare the ones: 1 and 0.",
+   "So the order is 14, 40, 41."
+  ],
+  "why": "Start at the left. When the digits are the same, go to the next column.",
+  "say": [
+   "Line up the digits.",
+   "Start at the left.",
+   "Same digits? Go to the next column."
+  ],
+  "answer": "The order is 14, 40, 41."
  }
 }

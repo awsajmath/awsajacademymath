@@ -1,0 +1,205 @@
+{
+ "warm-3": {
+  "goal": "We find: the perimeter of the rectangle.",
+  "steps": [
+   "Label every side: 8, 3, 8 and 3 cm.",
+   "Add: 8 + 3 = 11. 11 + 8 = 19.",
+   "So 19 + 3 = 22. The perimeter is 22 cm."
+  ],
+  "why": "The perimeter is the distance all the way around. We add every side once.",
+  "say": [
+   "Label every side.",
+   "Add each side once.",
+   "The perimeter is 22 cm."
+  ],
+  "answer": "The perimeter is 22 cm.",
+  "note": "The side lengths are only in the card's picture."
+ },
+ "pre-0": {
+  "goal": "We find: 7 tenths as a decimal.",
+  "steps": [
+   "7 tenths: write 7 in the tenths column.",
+   "No ones: write 0 in the ones.",
+   "Put the decimal point after the ones.",
+   "So 7 tenths = 0.7."
+  ],
+  "why": "Tenths are the first place after the decimal point.",
+  "say": [
+   "Tenths come first after the point.",
+   "No ones: write 0.",
+   "7 tenths is 0.7."
+  ],
+  "answer": "7 tenths = 0.7."
+ },
+ "ido-1": {
+  "goal": "We find: the ones, the tenths and the number.",
+  "steps": [
+   "Count the counters in each column. Write each count in its box.",
+   "Ones: 2. Tenths: 6.",
+   "Write each count in the sentences.",
+   "Write the ones, the decimal point, then the tenths.",
+   "So there are 2 ones and 6 tenths. The number is 2.6."
+  ],
+  "why": "Ones go before the point and tenths after it: 2 ones and 6 tenths is 2.6.",
+  "say": [
+   "Count each column.",
+   "Ones, the point, then tenths.",
+   "The number is 2.6."
+  ],
+  "answer": "2 ones and 6 tenths. The number is 2.6.",
+  "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
+ },
+ "wedo-0": {
+  "goal": "We find: the ones, the tenths and the number.",
+  "steps": [
+   "Count the counters in each column. Write each count in its box.",
+   "Ones: 3. Tenths: 7.",
+   "Write each count in the sentences.",
+   "Write the ones, the decimal point, then the tenths.",
+   "So there are 3 ones and 7 tenths. The number is 3.7."
+  ],
+  "why": "Ones go before the point and tenths after it: 3 ones and 7 tenths is 3.7.",
+  "say": [
+   "Count each column.",
+   "Ones, the point, then tenths.",
+   "The number is 3.7."
+  ],
+  "answer": "3 ones and 7 tenths. The number is 3.7.",
+  "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
+ },
+ "wedo-3": {
+  "goal": "We find: the ones, the tenths and the number.",
+  "steps": [
+   "Read the digit in each column.",
+   "Ones: 3. Tenths: 4.",
+   "Write each count in the sentences.",
+   "Write the ones, the decimal point, then the tenths.",
+   "So there are 3 ones and 4 tenths. The number is 3.4."
+  ],
+  "why": "Ones go before the point and tenths after it: 3 ones and 4 tenths is 3.4.",
+  "say": [
+   "Read each digit.",
+   "Ones, the point, then tenths.",
+   "The number is 3.4."
+  ],
+  "answer": "3 ones and 4 tenths. The number is 3.4.",
+  "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
+ },
+ "youdo-0": {
+  "goal": "We find: the ones, the tenths and the number.",
+  "steps": [
+   "Count the counters in each column. Write each count in its box.",
+   "Ones: 1. Tenths: 4.",
+   "Write each count in the sentences.",
+   "Write the ones, the decimal point, then the tenths.",
+   "So there is 1 one and 4 tenths. The number is 1.4."
+  ],
+  "why": "Ones go before the point and tenths after it: 1 one and 4 tenths is 1.4.",
+  "say": [
+   "Count each column.",
+   "Ones, the point, then tenths.",
+   "The number is 1.4."
+  ],
+  "answer": "1 one and 4 tenths. The number is 1.4.",
+  "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
+ },
+ "youdo-3": {
+  "goal": "We decide: which number has 6 ones and 3 tenths?",
+  "steps": [
+   "6 ones and 3 tenths: 6 in the ones, 3 in the tenths.",
+   "a) 63: 6 tens and 3 ones. No.",
+   "b) 6.3: 6 ones and 3 tenths. Yes.",
+   "c) 3.6: 3 ones and 6 tenths. No.",
+   "d) 0.6: 0 ones and 6 tenths. No.",
+   "So circle b) 6.3."
+  ],
+  "why": "Ones go before the point and tenths after it.",
+  "say": [
+   "6 before the point.",
+   "3 after the point.",
+   "It is 6.3."
+  ],
+  "answer": "b) 6.3"
+ },
+ "exit-0": {
+  "goal": "We find: the number shown.",
+  "steps": [
+   "Count the counters in each column. Write each count in its box.",
+   "Ones: 3. Tenths: 5.",
+   "Put the decimal point after the ones.",
+   "So the number is 3.5."
+  ],
+  "why": "Each count is the digit in its column: 3 ones and 5 tenths is 3.5.",
+  "say": [
+   "Count each column.",
+   "Point after the ones.",
+   "The number is 3.5."
+  ],
+  "answer": "The number is 3.5.",
+  "note": "Empty Exit key; the answer is worked out from the card. The counters are only in the card's picture (3 ones, 5 tenths, as the card's teaching point says)."
+ },
+ "youdo-1": {
+  "goal": "We find: the number shown.",
+  "steps": [
+   "Read the digit in each column.",
+   "Ones: 5. Tenths: 2.",
+   "Put the decimal point after the ones.",
+   "So the number is 5.2."
+  ],
+  "why": "Each count is the digit in its column: 5 ones and 2 tenths is 5.2.",
+  "say": [
+   "Read each digit.",
+   "Point after the ones.",
+   "The number is 5.2."
+  ],
+  "answer": "The number is 5.2.",
+  "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
+ },
+ "youdo-2": {
+  "goal": "We find: the counters that show 3.2.",
+  "steps": [
+   "Write 3.2 in a place value chart.",
+   "Ones digit: draw that many counters. Write 1 on each.",
+   "Tenths digit: draw that many counters. Write 0.1 on each.",
+   "So draw 3 counters of 1 and 2 counters of 0.1."
+  ],
+  "why": "Each digit tells how many counters go in its column: 3 ones and 2 tenths.",
+  "say": [
+   "The digit tells how many.",
+   "Write the value on each.",
+   "3 ones and 2 tenths."
+  ],
+  "answer": "3.2 is 3 ones and 2 tenths: 3 counters of 1 and 2 counters of 0.1."
+ },
+ "youdo-5": {
+  "goal": "We find: 13 tenths as ones and tenths.",
+  "steps": [
+   "Put the 13 tenths in groups of 10.",
+   "Ring each group of 10. Exchange each ring for 1 one.",
+   "Count the rings. Then count the tenths not in a ring.",
+   "Write the ones before the decimal point, the tenths after it.",
+   "So there is 1 one and 3 tenths. The number is 1.3."
+  ],
+  "why": "10 tenths make 1 one. 13 tenths is 1 group of 10 and 3 more.",
+  "say": [
+   "Ring 10 tenths.",
+   "Exchange the ring for 1 one.",
+   "The number is 1.3."
+  ],
+  "answer": "1 one and 3 tenths. The number is 1.3."
+ },
+ "warm-0": {
+  "goal": "We find: 7 × 6 = ?",
+  "steps": [
+   "Count in 6s, 7 times: 6, 12, 18, 24, 30, 36, 42.",
+   "That is 7 jumps.",
+   "So 7 × 6 = 42."
+  ],
+  "why": "7 jumps of 6 land on 42.",
+  "say": [
+   "Count in 6s, 7 times.",
+   "7 × 6 = 42."
+  ],
+  "answer": "7 × 6 = 42."
+ }
+}

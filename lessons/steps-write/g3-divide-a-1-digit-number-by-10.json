@@ -219,10 +219,10 @@
   "answer": "3 ones divided by 10 is equal to 3 tenths."
  },
  "wedo-2": {
-  "goal": "We decide: who is correct, Dora, Alex, both or neither.",
+  "goal": "We decide: who is correct, Dana, Ahmed, both or neither.",
   "steps": [
-   "Try 4 ÷ 10 Dora's way: 4 tenths.",
-   "Try it Alex's way: 0.4.",
+   "Try 4 ÷ 10 Dana's way: 4 tenths.",
+   "Try it Ahmed's way: 0.4.",
    "4 tenths and 0.4 are the same number.",
    "So circle c) both."
   ],
@@ -233,7 +233,7 @@
    "Both are correct."
   ],
   "answer": "Circle c) both.",
-  "note": "Dora's and Alex's words are only in the picture; the guide tries 4 ÷ 10 both ways."
+  "note": "Dana's and Ahmed's words are only in the picture; the guide tries 4 ÷ 10 both ways."
  },
  "wedo-3": {
   "goal": "We decide: <, > or = for 2 ÷ 10 and 10 ÷ 2.",
@@ -329,5 +329,50 @@
    "3 tenths is 0.3."
   ],
   "answer": "3 tenths = 0.3."
+ },
+ "pre-1": {
+  "goal": "We find: how many tenths make 1 one.",
+  "steps": [
+   "The strip is 1 whole.",
+   "It is cut into equal parts. Each part is 1 tenth.",
+   "Count the parts.",
+   "So 1 one = 10 tenths."
+  ],
+  "why": "10 equal parts make 1 whole, so 10 tenths make 1 one.",
+  "say": [
+   "The strip is 1 whole.",
+   "Count the tenths.",
+   "1 one is 10 tenths."
+  ],
+  "answer": "1 one = 10 tenths."
+ },
+ "warm-0": {
+  "goal": "We find: 7 × 4 = ?",
+  "steps": [
+   "Count in 4s, 7 times: 4, 8, 12, 16, 20, 24, 28.",
+   "That is 7 jumps.",
+   "So 7 × 4 = 28."
+  ],
+  "why": "7 jumps of 4 land on 28.",
+  "say": [
+   "Count in 4s, 7 times.",
+   "7 × 4 = 28."
+  ],
+  "answer": "7 × 4 = 28."
+ },
+ "pre-0": {
+  "goal": "We find: 30 ÷ 10 = ?",
+  "steps": [
+   "Count up in 10s to 30: 10, 20, 30.",
+   "Count the jumps: 3.",
+   "So 30 ÷ 10 = 3."
+  ],
+  "why": "3 × 10 = 30.",
+  "say": [
+   "How many 10s in 30?",
+   "10, 20, 30.",
+   "30 ÷ 10 = 3."
+  ],
+  "answer": "30 ÷ 10 = 3."
  }
 }

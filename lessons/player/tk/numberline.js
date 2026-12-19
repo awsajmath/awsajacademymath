@@ -77,7 +77,7 @@
     arcs.forEach(r => { r.h = Math.max(r.h, Math.min(mh0, Math.abs(r.xb - r.xa) * 0.9)); });
     // the room over the line is for every jump the model has (shown or not): revealing one draws it in place, the line never moves
     const jfs = Math.max(30, fs), top = arcs.length ? Math.max(...arcs.map(r => r.h)) + jfs + 34 : s.marks.some(m => m.t != null && m.t !== '') ? 52 : 40;
-    const lineY = top + 24, y0 = lineY + 30, H = y0 + LH + 14;
+    const lineY = top + 24, y0 = lineY + 30, H = y0 + LH + 14 + (halfOn(s) ? Math.round(fs * 0.8) + 16 : 0);
     return { n, pts, X, u, lineY, y0, H, LH, fs, f2, gIdx, thin, arcs, jfs, inR, frac, open, PX, W };
   }
   // a number's label: plain, or stacked fraction (whole number bigger), in a text class
@@ -100,6 +100,25 @@
       `<text x="${fx}" y="${cy - 4}" font-size="${F}" font-weight="700" text-anchor="middle" class="atxt">${m[3]}</text><line x1="${fx - fw / 2 + 2}" y1="${cy}" x2="${fx + fw / 2 - 2}" y2="${cy}" stroke="var(--good)" stroke-width="2.5"/>` +
       `<text x="${fx}" y="${cy + F + 1}" font-size="${F}" font-weight="700" text-anchor="middle" class="atxt">${m[4]}</text>`;
   }
+  /* the halfway mark of a rounding line (tool audit 18 Dec: round 270 to the nearest 100 had no halfway mark): a line from
+     one multiple of 10 (100, 1,000, 0.1 ...) to the next, its numbers the two ends and the middle (labels [200, 250, 300]),
+     a number marked between them; or a problem that says "round ... to the nearest 100" on a line from 200 to 300. The
+     halfway number gets a tall green tick and the word "halfway" under it (green, as Show me's "Halfway is 250"). */
+  const p10 = x => x > 0 && Math.abs(Math.log10(x) - Math.round(Math.log10(x))) < 1e-9;
+  function halfOf(C, a, z, setVals, marks) {
+    const h = +((a + z) / 2).toFixed(9), eq = (x, y) => Math.abs(x - y) < 1e-9;
+    if (!p10(z - a) || !(Math.abs(a / (z - a) - Math.round(a / (z - a))) < 1e-6)) return null;
+    const inside = marks.some(m => !m.q && m.v > a + 1e-9 && m.v < z - 1e-9 && !eq(m.v, h));
+    if (setVals && setVals.length === 3 && [a, h, z].every(x => setVals.some(y => eq(x, y))) && inside) return h;
+    try {
+      const P = window.AwsajPlayer, pr = P && P.currentProblem ? P.currentProblem() : null, t = pr ? String(pr.text || '') : '';
+      const m = /\bround/i.test(t) && t.match(/nearest\s+(\d[\d,]*(?:\.\d+)?|ten thousand|hundred thousand|whole number|[a-z]+)/i);
+      const pl = m ? (/^\d/.test(m[1]) ? parseNum(m[1]) : PLACE[m[1].toLowerCase()]) : null;
+      if (pl > 0 && eq(pl, z - a) && marks.length) return h;
+    } catch (e) { /* no problem open */ }
+    return null;
+  }
+  const halfOn = s => s.half != null && !s.open && s.half > s.a && s.half < s.z;
   const land = s => s.shown ? s.jumps[s.shown - 1].b : s.marker != null ? s.marker : s.jumps.length ? s.jumps[0].a : s.a;
   const isHid = (ctx, k) => ctx.s.hide[k] && !ctx.shown('v' + k);
   function dropJ(s, from) {
@@ -160,8 +179,9 @@
   const PLACE = { ten: 10, tens: 10, hundred: 100, hundreds: 100, thousand: 1000, thousands: 1000, 'ten thousand': 1e4, 'hundred thousand': 1e5, whole: 1, 'whole number': 1, one: 1, ones: 1, tenth: 0.1, tenths: 0.1, hundredth: 0.01, hundredths: 0.01 };
   function roundDemo(S0, P, F) {
     const t = P.text.replace(/\s+/g, ' '), m = t.match(/nearest\s+(\d[\d,]*(?:\.\d+)?|ten thousand|hundred thousand|whole number|[a-z]+)/i);
-    if (!m) return null;
-    const pl = /^\d/.test(m[1]) ? parseNum(m[1]) : PLACE[m[1].toLowerCase()];
+    if (!m && S0.half == null) return null;
+    // "Round 270." on a rounding line (its halfway marked): the place is the line's span
+    const pl = !m ? S0.z - S0.a : /^\d/.test(m[1]) ? parseNum(m[1]) : PLACE[m[1].toLowerCase()];
     if (!(pl > 0)) return null;
     const near = v => Math.abs(v / pl - Math.round(v / pl)) < 1e-6, fx = v => +v.toFixed(6);
     // the number to round: a mark that is not a multiple of the place or its half (46,500 is the halfway dot)
@@ -305,11 +325,12 @@
       if (!D && (z - a) / step > 400) step = nice((z - a) / 100);
       const fixed = C.decimals != null && Number.isFinite(parseNum(C.decimals)) ? clamp(int(C.decimals, 0), 0, 6) : null;
       const hide = {}; nums(C.hide).forEach(v => { hide[key(v)] = true; });
-      return { a, z, step, D, open: !!C.open, fixed, setVals, lmode: setVals ? 'set' : ['all', 'ends', 'none'].includes(C.labels) ? C.labels : 'all',
+      const half = D || C.open ? null : halfOf(C, a, z, setVals, marks);
+      return { a, z, step, D, open: !!C.open, fixed, setVals, half, lmode: setVals ? 'set' : ['all', 'ends', 'none'].includes(C.labels) ? C.labels : 'all',
         marks, jumps, shown: 0, marker: null, hide, flip: {}, jhide: {} };
     },
     col0: () => ({}),
-    fix(ctx) { const s = ctx.s; s.hide = s.hide || {}; s.flip = s.flip || {}; s.jhide = s.jhide || {}; s.jumps = s.jumps || []; s.marks = s.marks || []; },
+    fix(ctx) { const s = ctx.s; if (s.half === undefined) s.half = null; s.hide = s.hide || {}; s.flip = s.flip || {}; s.jhide = s.jhide || {}; s.jumps = s.jumps || []; s.marks = s.marks || []; },
     read(ctx) {
       const s = ctx.s, out = [];
       if (s.jumps.length) {
@@ -421,9 +442,14 @@
         const qm = qAt.has(p.key) && base(p) && s.marks.find(m => m.q && key(m.v) === p.key);
         if (qm && qm.ans != null && String(qm.ans) !== fmtV(s, p.v)) { g += `<text x="${p.x}" y="${G.lineY - 30}" font-size="${G.fs}" text-anchor="middle" class="t-ink" font-weight="700" pointer-events="none">${esc(fmtV(s, p.v))}</text>`; SH.push(fmtV(s, p.v)); }
         if (isHid(ctx, p.key) && !qAt.has(p.key)) g += `<rect class="qbox" data-q="v${p.key}" x="${p.x - 34}" y="${G.y0 - 4}" width="68" height="${G.LH + 8}" rx="10"/><text x="${p.x}" y="${G.y0 + G.LH / 2 + 2}" font-size="32" text-anchor="middle" dominant-baseline="middle" class="qtxt">?</text>`;
-        else if (!qAt.has(p.key) && (base(p) !== !!s.flip[p.key] || (s.hide[p.key] && ctx.shown('v' + p.key)))) { g += `<g pointer-events="none" class="nl-lab">${label(s, G, p.v, p.x, G.y0)}</g>`; SH.push(fmtV(s, p.v)); }
+        // a "?" number once shown is an answer: blue (Tim: answers in blue)
+        else if (!qAt.has(p.key) && (base(p) !== !!s.flip[p.key] || (s.hide[p.key] && ctx.shown('v' + p.key)))) { g += `<g pointer-events="none" class="nl-lab"${s.hide[p.key] ? ' style="--good:var(--dm-blue)"' : ''}>${label(s, G, p.v, p.x, G.y0, s.hide[p.key] ? 'atxt' : 't-ink')}</g>`; SH.push(fmtV(s, p.v)); }
         g += '</g>';
       });
+      if (halfOn(s)) { const x = X(s.half), hk = key(s.half), hid = isHid(ctx, hk);
+        g += `<g class="nl-half" pointer-events="none"><line x1="${x}" x2="${x}" y1="${G.lineY - 34}" y2="${G.lineY + 34}" stroke="${C_P[1]}" stroke-width="7" stroke-linecap="round"/>` +
+          `<text x="${x}" y="${G.y0 + G.LH + Math.round(G.fs * 0.62) + 12}" font-size="${Math.round(G.fs * 0.8)}" font-weight="700" text-anchor="middle" fill="${C_P[1]}">halfway</text></g>`;
+        if (!hid) SH.push('halfway'); }
       s.marks.forEach((m, mi) => {
         if (!G.inR(m.v)) return; const x = X(m.v);
         g += `<g class="nl-mk" data-mark="${mi}"><circle class="nl-mark" cx="${x}" cy="${G.lineY}" r="11"/>`;

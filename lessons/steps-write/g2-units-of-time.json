@@ -197,19 +197,19 @@
  "youdo-6": {
   "goal": "We find: who wins, and how many seconds faster.",
   "steps": [
-   "Change Jo’s time to seconds: 60 + 10 = 70.",
-   "Omar takes 92 seconds. Jo takes 70 seconds.",
+   "Change Joud’s time to seconds: 60 + 10 = 70.",
+   "Omar takes 92 seconds. Joud takes 70 seconds.",
    "The shortest time wins.",
    "Find the difference: 92 − 70 = 22.",
-   "So Jo wins. Jo is 22 seconds faster."
+   "So Joud wins. Joud is 22 seconds faster."
   ],
-  "why": "Jo takes 70 seconds, less than 92, and 92 − 70 = 22.",
+  "why": "Joud takes 70 seconds, less than 92, and 92 − 70 = 22.",
   "say": [
    "Change to the same unit.",
-   "Jo is 70 seconds.",
-   "Jo wins by 22 seconds."
+   "Joud is 70 seconds.",
+   "Joud wins by 22 seconds."
   ],
-  "answer": "Jo wins. Jo is 22 seconds faster."
+  "answer": "Joud wins. Joud is 22 seconds faster."
  },
  "exit-0": {
   "goal": "We decide: the unit for 5 star jumps.",
@@ -341,5 +341,35 @@
    "Half of 20 is 10."
   ],
   "answer": "Half of 20 = 10."
+ },
+ "warm-3": {
+  "goal": "We find: 6 × 5 = ?",
+  "steps": [
+   "Count in 5s, 6 times: 5, 10, 15, 20, 25, 30.",
+   "That is 6 jumps.",
+   "So 6 × 5 = 30."
+  ],
+  "why": "6 jumps of 5 land on 30.",
+  "say": [
+   "Count in 5s, 6 times.",
+   "5, 10, 15, 20, 25, 30.",
+   "6 × 5 = 30."
+  ],
+  "answer": "6 × 5 = 30."
+ },
+ "warm-1": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25.",
+   "The short hand is between 4 and 5. It has gone past 4. That is the hour.",
+   "So the time is 25 minutes past 4."
+  ],
+  "why": "The long hand shows 25 minutes, and the short hand has gone past 4.",
+  "say": [
+   "Count in 5s to the long hand.",
+   "The short hand is past 4.",
+   "It is 25 minutes past 4."
+  ],
+  "answer": "The time is 25 minutes past 4."
  }
 }

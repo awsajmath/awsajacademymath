@@ -47,5 +47,20 @@
    "There are 7 apples."
   ],
   "answer": "There are 7 apples."
+ },
+ "warm-3": {
+  "goal": "We find: the greater number, 25 or 52.",
+  "steps": [
+   "Compare the tens: 2 and 5.",
+   "2 is less than 5.",
+   "So 52 is greater. Circle 52."
+  ],
+  "why": "The first different column decides: 5 tens is more than 2 tens.",
+  "say": [
+   "Start at the left.",
+   "First different column: the tens.",
+   "52 is greater."
+  ],
+  "answer": "52 is the greater number."
  }
 }

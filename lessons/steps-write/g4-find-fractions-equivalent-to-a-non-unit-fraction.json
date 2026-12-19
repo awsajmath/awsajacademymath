@@ -15,5 +15,34 @@
    "Circle 12."
   ],
   "answer": "12 is a common multiple of 3 and 4."
+ },
+ "warm-0": {
+  "goal": "We find: 3 × 8 = ?",
+  "steps": [
+   "Count in 8s, 3 times: 8, 16, 24.",
+   "That is 3 jumps.",
+   "So 3 × 8 = 24."
+  ],
+  "why": "3 jumps of 8 land on 24.",
+  "say": [
+   "Count in 8s, 3 times.",
+   "8, 16, 24.",
+   "3 × 8 = 24."
+  ],
+  "answer": "3 × 8 = 24."
+ },
+ "pre-2": {
+  "goal": "We find: 3 × 3 and 25 ÷ 5.",
+  "steps": [
+   "3 × 3: count in 3s, 3 times: 3, 6, 9.",
+   "25 ÷ 5: count up in 5s to 25: 5, 10, 15, 20, 25. That is 5 jumps.",
+   "So 3 × 3 = 9 and 25 ÷ 5 = 5."
+  ],
+  "why": "3 jumps of 3 land on 9, and 5 × 5 = 25.",
+  "say": [
+   "3 × 3 = 9.",
+   "25 ÷ 5 = 5."
+  ],
+  "answer": "3 × 3 = 9 and 25 ÷ 5 = 5."
  }
 }

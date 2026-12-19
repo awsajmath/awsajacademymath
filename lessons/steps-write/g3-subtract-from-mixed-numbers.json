@@ -1,0 +1,33 @@
+{
+ "warm-1": {
+  "goal": "We find: 4 rows of 5. 4 × 5 = ?",
+  "steps": [
+   "Count the rows: 4. There are 5 in each row.",
+   "Count in 5s, row by row: 5, 10, 15, 20.",
+   "So 4 × 5 = 20."
+  ],
+  "why": "4 rows of 5 make 20.",
+  "say": [
+   "4 rows of 5.",
+   "5, 10, 15, 20.",
+   "4 × 5 = 20."
+  ],
+  "answer": "4 × 5 = 20."
+ },
+ "warm-3": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "Count in 5s from 12 to the long hand: 5, 10, 15.",
+   "The short hand is between 8 and 9. It has gone past 8. That is the hour.",
+   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
+   "So the time is 8:15."
+  ],
+  "why": "The long hand shows 15 minutes, and the short hand has gone past 8.",
+  "say": [
+   "Count in 5s to the long hand.",
+   "The short hand is past 8.",
+   "It is 8:15."
+  ],
+  "answer": "The time is 8:15."
+ }
+}

@@ -10,5 +10,7 @@
    "grades": "K G1 G2 G3 G4 G5", "number": "or (?:to )?([\\d,]+)\\?"},
   {"type": "est_half", "match": "What number is halfway|Write the number (at )?halfway|Find halfway (between|on the)|What is halfway",
    "exclude": "Tiny|True or False|Yes or No|\\bDraw\\b|Draw arrows",
-   "grades": "K G1 G2 G3 G4 G5", "number": "(?:and |to |, , )([\\d,]+)"}
+   "grades": "K G1 G2 G3 G4 G5", "number": "(?:and |to |, , )([\\d,]+)"},
+  {"type": "est_half", "match": "^Find the midpoint of [1-9],000,000 and [1-9],000,000\\. \\| The midpoint is ?\\.?\\s*$", "grades": "G5",
+   "params": {"word": "midpoint", "tier": 20}, "nparam": "x", "note": "regen-80 round 5: the midpoint wording (millions apart)"}
 ]}

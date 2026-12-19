@@ -154,21 +154,21 @@
   "note": "Card text shows only the instruction; the whole 872 and part 572 come from the guide."
  },
  "youdo-6": {
-  "goal": "We find: how many Tommy added.",
+  "goal": "We find: how many Tamim added.",
   "steps": [
-   "Eva: 731 − 300. 7 hundreds − 3 hundreds = 4 hundreds.",
-   "Eva finishes at 431.",
-   "Tommy finishes at 431 too. 231 + ? = 431.",
+   "Eman: 731 − 300. 7 hundreds − 3 hundreds = 4 hundreds.",
+   "Eman finishes at 431.",
+   "Tamim finishes at 431 too. 231 + ? = 431.",
    "The hundreds go from 2 to 4. That is 2 hundreds.",
-   "So 231 + 200 = 431. Tommy added 200."
+   "So 231 + 200 = 431. Tamim added 200."
   ],
-  "why": "Only the hundreds changed, from 2 to 4, so Tommy added 200.",
+  "why": "Only the hundreds changed, from 2 to 4, so Tamim added 200.",
   "say": [
    "731 − 300 = 431.",
    "231 + 200 = 431.",
-   "Tommy added 200."
+   "Tamim added 200."
   ],
-  "answer": "Tommy added 200."
+  "answer": "Tamim added 200."
  },
  "exit-0": {
   "goal": "We find: 462 + 300 and 845 − 800.",
@@ -330,5 +330,50 @@
    "It is 45 dirhams."
   ],
   "answer": "The total is 45 dirhams."
+ },
+ "pre-1": {
+  "goal": "We find: how many hundreds 461 has.",
+  "steps": [
+   "Say 461. Find the hundreds digit.",
+   "So 461 has 4 hundreds."
+  ],
+  "why": "The hundreds digit tells how many hundreds.",
+  "say": [
+   "Find the hundreds digit.",
+   "461 has 4 hundreds."
+  ],
+  "answer": "461 has 4 hundreds."
+ },
+ "pre-2": {
+  "goal": "We find: the number for 5 hundreds and 2 tens.",
+  "steps": [
+   "Hundreds: 5. Tens: 2. Ones: 0.",
+   "No ones: write 0. The 0 holds the place.",
+   "Read the digits from the left.",
+   "So the number is 520."
+  ],
+  "why": "Each count is the digit in its column: 5 hundreds, 2 tens and 0 ones is 520.",
+  "say": [
+   "Each count in its column.",
+   "The 0 holds the place.",
+   "The number is 520."
+  ],
+  "answer": "The number is 520."
+ },
+ "warm-3": {
+  "goal": "We find: 5 groups of 3. 5 × 3 = ?",
+  "steps": [
+   "Turn it: 5 × 3 = 3 × 5.",
+   "Count in 5s, 3 times: 5, 10, 15.",
+   "That is 3 jumps.",
+   "So 5 × 3 = 15."
+  ],
+  "why": "3 jumps of 5 land on 15.",
+  "say": [
+   "Count in 5s, 3 times.",
+   "5, 10, 15.",
+   "5 × 3 = 15."
+  ],
+  "answer": "5 × 3 = 15."
  }
 }

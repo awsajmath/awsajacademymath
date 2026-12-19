@@ -14,5 +14,34 @@
    "15 − 6 = 9."
   ],
   "answer": "15 − 6 = 9."
+ },
+ "warm-1": {
+  "goal": "We find: 42 ÷ 6 = ?",
+  "steps": [
+   "Count up in 6s to 42: 6, 12, 18, 24, 30, 36, 42.",
+   "Count the jumps: 7.",
+   "So 42 ÷ 6 = 7."
+  ],
+  "why": "7 × 6 = 42.",
+  "say": [
+   "How many 6s in 42?",
+   "42 ÷ 6 = 7."
+  ],
+  "answer": "42 ÷ 6 = 7."
+ },
+ "pre-0": {
+  "goal": "We decide: what is the inverse of + 5? We circle it.",
+  "steps": [
+   "+ 5 adds 5.",
+   "The inverse undoes it.",
+   "− 5 takes the 5 away again.",
+   "So the inverse of + 5 is − 5."
+  ],
+  "why": "Add 5, then take away 5: we are back where we started.",
+  "say": [
+   "The inverse undoes it.",
+   "The inverse of + 5 is − 5."
+  ],
+  "answer": "− 5."
  }
 }

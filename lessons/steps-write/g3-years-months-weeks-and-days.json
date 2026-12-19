@@ -83,7 +83,7 @@
    "Find Fri at the top of the calendar.",
    "Go down the Friday column: 1st, 2nd, 3rd Friday.",
    "Read the date in the 3rd box.",
-   "So Jack’s birthday is September 19."
+   "So Jassim’s birthday is September 19."
   ],
   "why": "The third Friday is the 3rd date in the Friday column: 19.",
   "say": [
@@ -91,7 +91,7 @@
    "1st, 2nd, 3rd.",
    "It is September 19."
   ],
-  "answer": "Jack’s birthday is September 19.",
+  "answer": "Jassim’s birthday is September 19.",
   "note": "Card text has no calendar; the date 19 is from the key."
  },
  "wedo-2": {
@@ -291,5 +291,51 @@
    "It is sometimes true."
   ],
   "answer": "B) sometimes true. 31 days + 30 days = 61 days."
+ },
+ "warm-2": {
+  "goal": "We find: the perimeter of the rectangle.",
+  "steps": [
+   "Label every side: 6, 3, 6 and 3 cm.",
+   "Add: 6 + 3 = 9. 9 + 6 = 15.",
+   "So 15 + 3 = 18. The perimeter is 18 cm."
+  ],
+  "why": "The perimeter is the distance all the way around. We add every side once.",
+  "say": [
+   "Label every side.",
+   "Add each side once.",
+   "The perimeter is 18 cm."
+  ],
+  "answer": "The perimeter is 18 cm."
+ },
+ "warm-0": {
+  "goal": "We find: 6 × 7 = ?",
+  "steps": [
+   "Count in 7s, 6 times: 7, 14, 21, 28, 35, 42.",
+   "That is 6 jumps.",
+   "So 6 × 7 = 42."
+  ],
+  "why": "6 jumps of 7 land on 42.",
+  "say": [
+   "Count in 7s, 6 times.",
+   "7, 14, 21, 28, 35, 42.",
+   "6 × 7 = 42."
+  ],
+  "answer": "6 × 7 = 42."
+ },
+ "pre-2": {
+  "goal": "We find: 7 × 4 = ?",
+  "steps": [
+   "Turn it: 7 × 4 = 4 × 7.",
+   "Count in 7s, 4 times: 7, 14, 21, 28.",
+   "That is 4 jumps.",
+   "So 7 × 4 = 28."
+  ],
+  "why": "4 jumps of 7 land on 28.",
+  "say": [
+   "Count in 7s, 4 times.",
+   "7, 14, 21, 28.",
+   "7 × 4 = 28."
+  ],
+  "answer": "7 × 4 = 28."
  }
 }

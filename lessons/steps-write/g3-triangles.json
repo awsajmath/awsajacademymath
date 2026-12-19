@@ -116,22 +116,22 @@
   "answer": "A square has 4 vertices."
  },
  "wedo-0": {
-  "goal": "We decide: is Ron right? We name the shape.",
+  "goal": "We decide: is Rashid right? We name the shape.",
   "steps": [
    "Count the sides: 3 straight sides, closed. A triangle.",
    "Look at the marks: 3 equal sides. Equilateral.",
    "Turning a shape does not change it.",
-   "Ron is not right.",
+   "Rashid is not right.",
    "So circle no. It is an equilateral triangle."
   ],
   "why": "Turning does not change the sides: it still has 3 equal straight sides.",
   "say": [
    "Turning does not",
    "change the shape.",
-   "Ron is not right.",
+   "Rashid is not right.",
    "It is an equilateral triangle."
   ],
-  "answer": "No, Ron is not right: it is an equilateral triangle."
+  "answer": "No, Rashid is not right: it is an equilateral triangle."
  },
  "wedo-1": {
   "goal": "We find: 2 names for this triangle.",
@@ -323,5 +323,48 @@
    "I start from the middle."
   ],
   "answer": "I drew an isosceles triangle with 2 equal sides."
+ },
+ "warm-2": {
+  "goal": "We find: the perimeter of the square.",
+  "steps": [
+   "Label every side: 5, 5, 5 and 5 cm.",
+   "Add: 5 + 5 = 10. 10 + 5 = 15.",
+   "So 15 + 5 = 20. The perimeter is 20 cm."
+  ],
+  "why": "The perimeter is the distance all the way around. We add every side once.",
+  "say": [
+   "Label every side.",
+   "Add each side once.",
+   "The perimeter is 20 cm."
+  ],
+  "answer": "The perimeter is 20 cm."
+ },
+ "warm-0": {
+  "goal": "We find: 8 × 4 = ?",
+  "steps": [
+   "Count in 4s, 8 times: 4, 8, 12, 16, 20, 24, 28, 32.",
+   "That is 8 jumps.",
+   "So 8 × 4 = 32."
+  ],
+  "why": "8 jumps of 4 land on 32.",
+  "say": [
+   "Count in 4s, 8 times.",
+   "8 × 4 = 32."
+  ],
+  "answer": "8 × 4 = 32."
+ },
+ "warm-3": {
+  "goal": "We find: 24 ÷ 3 = ?",
+  "steps": [
+   "Count up in 3s to 24: 3, 6, 9, 12, 15, 18, 21, 24.",
+   "Count the jumps: 8.",
+   "So 24 ÷ 3 = 8."
+  ],
+  "why": "8 × 3 = 24.",
+  "say": [
+   "How many 3s in 24?",
+   "24 ÷ 3 = 8."
+  ],
+  "answer": "24 ÷ 3 = 8."
  }
 }

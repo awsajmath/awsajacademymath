@@ -74,5 +74,230 @@
    "5 tens is 50."
   ],
   "answer": "5 tens is 50."
+ },
+ "pre-0": {
+  "goal": "We find: the greater number, 34 or 36.",
+  "steps": [
+   "The tens are the same. Compare the ones: 4 and 6.",
+   "4 is less than 6.",
+   "So 36 is greater. Circle 36."
+  ],
+  "why": "The first different column decides: 6 ones is more than 4 ones.",
+  "say": [
+   "Start at the left.",
+   "First different column: the ones.",
+   "36 is greater."
+  ],
+  "answer": "36 is the greater number."
+ },
+ "ido-0": {
+  "goal": "We find: <, > or = for 40 and 70.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "Compare the tens: 4 and 7.",
+   "4 is less than 7.",
+   "So write <: 40 < 70."
+  ],
+  "why": "The first different column decides: 7 tens is more than 4 tens.",
+  "say": [
+   "Start at the left.",
+   "First different column: the tens.",
+   "70 is greater than 40."
+  ],
+  "answer": "40 < 70."
+ },
+ "ido-1": {
+  "goal": "We find: <, > or = for 55 and 44.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "Compare the tens: 5 and 4.",
+   "5 is greater than 4.",
+   "So write >: 55 > 44."
+  ],
+  "why": "The first different column decides: 5 tens is more than 4 tens.",
+  "say": [
+   "Start at the left.",
+   "First different column: the tens.",
+   "55 is greater than 44."
+  ],
+  "answer": "55 > 44."
+ },
+ "ido-2": {
+  "goal": "We find: <, > or = for each pair.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "79 and 80: the tens are 7 and 8. 79 is less.",
+   "100 and 93: 93 has no hundreds. 100 is greater.",
+   "So 79 < 80 and 100 > 93."
+  ],
+  "why": "In each pair, the first different column decides.",
+  "say": [
+   "Line up the digits.",
+   "Start at the left.",
+   "Find the first different column."
+  ],
+  "answer": "79 < 80 and 100 > 93."
+ },
+ "wedo-0": {
+  "goal": "We find: <, > or = for 19 and 41.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "Compare the tens: 1 and 4.",
+   "1 is less than 4.",
+   "So write <: 19 < 41."
+  ],
+  "why": "The first different column decides: 4 tens is more than 1 ten.",
+  "say": [
+   "Start at the left.",
+   "First different column: the tens.",
+   "41 is greater than 19."
+  ],
+  "answer": "19 < 41."
+ },
+ "wedo-1": {
+  "goal": "We find: <, > or = for each pair.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "75 and 86: the tens are 7 and 8. 75 is less.",
+   "75 and 68: the tens are 7 and 6. 75 is greater.",
+   "So 75 < 86 and 75 > 68."
+  ],
+  "why": "In each pair, the first different column decides.",
+  "say": [
+   "Line up the digits.",
+   "Start at the left.",
+   "Find the first different column."
+  ],
+  "answer": "75 < 86 and 75 > 68."
+ },
+ "wedo-3": {
+  "goal": "We decide: which one is true?",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "Compare the tens: 5 and 2.",
+   "5 is greater than 2.",
+   "So 51 > 24 is true. Circle it."
+  ],
+  "why": "The first different column decides: 5 tens is more than 2 tens.",
+  "say": [
+   "Start at the left.",
+   "First different column: the tens.",
+   "51 is greater than 24."
+  ],
+  "answer": "51 > 24 is true."
+ },
+ "youdo-0": {
+  "goal": "We find: <, > or = for 30 and 60.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "Compare the tens: 3 and 6.",
+   "3 is less than 6.",
+   "So write <: 30 < 60."
+  ],
+  "why": "The first different column decides: 6 tens is more than 3 tens.",
+  "say": [
+   "Start at the left.",
+   "First different column: the tens.",
+   "60 is greater than 30."
+  ],
+  "answer": "30 < 60."
+ },
+ "youdo-1": {
+  "goal": "We find: <, > or = for 37 and 52.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "Compare the tens: 3 and 5.",
+   "3 is less than 5.",
+   "So write <: 37 < 52."
+  ],
+  "why": "The first different column decides: 5 tens is more than 3 tens.",
+  "say": [
+   "Start at the left.",
+   "First different column: the tens.",
+   "52 is greater than 37."
+  ],
+  "answer": "37 < 52."
+ },
+ "youdo-2": {
+  "goal": "We find: the greater number, 26 or 62.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "Compare the tens: 2 and 6.",
+   "2 is less than 6.",
+   "So 62 is greater. Circle 62."
+  ],
+  "why": "The first different column decides: 6 tens is more than 2 tens.",
+  "say": [
+   "Start at the left.",
+   "First different column: the tens.",
+   "62 is greater."
+  ],
+  "answer": "62 is the greater number."
+ },
+ "youdo-3": {
+  "goal": "We find: <, > or = for each pair.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "48 and 84: the tens are 4 and 8. 48 is less.",
+   "90 and 89: the tens are 9 and 8. 90 is greater.",
+   "So 48 < 84 and 90 > 89."
+  ],
+  "why": "In each pair, the first different column decides.",
+  "say": [
+   "Line up the digits.",
+   "Start at the left.",
+   "Find the first different column."
+  ],
+  "answer": "48 < 84 and 90 > 89."
+ },
+ "youdo-4": {
+  "goal": "We find: <, > or = for each pair.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "100 and 99: 99 has no hundreds. 100 is greater.",
+   "43 and 34: the tens are 4 and 3. 43 is greater.",
+   "So 100 > 99 and 43 > 34."
+  ],
+  "why": "In each pair, the first different column decides.",
+  "say": [
+   "Line up the digits.",
+   "Start at the left.",
+   "Find the first different column."
+  ],
+  "answer": "100 > 99 and 43 > 34."
+ },
+ "youdo-5": {
+  "goal": "We find: all the numbers greater than 45.",
+  "steps": [
+   "Line up each number under 45. Start at the left.",
+   "54: tens 5 and 4. It is greater.",
+   "39: tens 3 and 4. It is less.",
+   "47: same tens, ones 7 and 5. It is greater.",
+   "40: same tens, ones 0 and 5. It is less.",
+   "So circle 54 and 47."
+  ],
+  "why": "Compare each number with 45, from the left. The first different column decides.",
+  "say": [
+   "Line up under 45.",
+   "Start at the left.",
+   "Circle each one greater than 45."
+  ],
+  "answer": "54 and 47."
+ },
+ "exit-1": {
+  "goal": "We find: <, > or = for 61 and 59.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "Compare the tens: 6 and 5.",
+   "6 is greater than 5.",
+   "So write >: 61 > 59."
+  ],
+  "why": "The first different column decides: 6 tens is more than 5 tens.",
+  "say": [
+   "Start at the left.",
+   "First different column: the tens.",
+   "61 is greater than 59."
+  ],
+  "answer": "61 > 59."
  }
 }

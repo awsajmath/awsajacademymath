@@ -27,5 +27,51 @@
    "1 hour is 60 minutes."
   ],
   "answer": "1 hour = 60 minutes."
+ },
+ "youdo-6": {
+  "goal": "We find: < or > for 99,999 and 100,000.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "Compare the hundred thousands: 99,999 has no hundred thousands.",
+   "None is less than 1 hundred thousand.",
+   "So write <: 99,999 < 100,000."
+  ],
+  "why": "100,000 has hundred thousands and 99,999 has none, so 100,000 is greater.",
+  "say": [
+   "Start at the left.",
+   "99,999 has no hundred thousands.",
+   "100,000 is greater than 99,999."
+  ],
+  "answer": "99,999 < 100,000."
+ },
+ "warm-2": {
+  "goal": "We find: the area of the rectangle.",
+  "steps": [
+   "The sides are 4 and 3. That makes 3 rows of 4 squares.",
+   "3 rows of 4: 3 × 4.",
+   "Count in 4s, 3 jumps: 4, 8.",
+   "So 3 × 4 = 12. The area is 12 squares."
+  ],
+  "why": "3 rows of 4 squares is 3 × 4. Area counts every square inside.",
+  "say": [
+   "3 rows of 4.",
+   "Count in 4s, 3 jumps.",
+   "The area is 12 squares."
+  ],
+  "answer": "The area is 12 squares."
+ },
+ "warm-0": {
+  "goal": "We find: 56 ÷ 7 = ?",
+  "steps": [
+   "Count up in 7s to 56: 7, 14, 21, 28, 35, 42, 49, 56.",
+   "Count the jumps: 8.",
+   "So 56 ÷ 7 = 8."
+  ],
+  "why": "8 × 7 = 56.",
+  "say": [
+   "How many 7s in 56?",
+   "56 ÷ 7 = 8."
+  ],
+  "answer": "56 ÷ 7 = 8."
  }
 }

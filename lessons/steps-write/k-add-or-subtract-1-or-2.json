@@ -14,20 +14,20 @@
   "answer": "1 more than 6 is 7."
  },
  "ido-0": {
-  "goal": "We find: how many apples Kim has.",
+  "goal": "We find: how many apples Khadija has.",
   "steps": [
    "Count Mo's apples: 4.",
-   "Kim has 1 more. 1 more means add 1.",
+   "Khadija has 1 more. 1 more means add 1.",
    "Count on 1 from 4.",
-   "So 4 + 1 = 5. Kim has 5 apples."
+   "So 4 + 1 = 5. Khadija has 5 apples."
   ],
   "why": "1 more than 4 is 5.",
   "say": [
    "1 more means add 1.",
    "4 + 1 = 5.",
-   "Kim has 5 apples."
+   "Khadija has 5 apples."
   ],
-  "answer": "Kim has 5 apples."
+  "answer": "Khadija has 5 apples."
  },
  "ido-1": {
   "goal": "We find: 4 + 2 on the number line.",
@@ -64,7 +64,7 @@
  "wedo-0": {
   "goal": "We find: how many candies Mo has.",
   "steps": [
-   "Ron has 7 candies.",
+   "Rashid has 7 candies.",
    "Mo has 2 fewer. Fewer means subtract.",
    "Start at 7. Jump back 2: 6, 5.",
    "So 7 − 2 = 5. Mo has 5 candies."
@@ -101,11 +101,11 @@
    "We land on 3, not 4.",
    "So circle False. 5 − 2 = 3."
   ],
-  "why": "Kim counted the 5 as a jump. 2 jumps back from 5 land on 3.",
+  "why": "Khadija counted the 5 as a jump. 2 jumps back from 5 land on 3.",
   "say": [
    "Do not count the start.",
    "5 − 2 = 3.",
-   "Kim is not right."
+   "Khadija is not right."
   ],
   "answer": "False. 5 − 2 = 3."
  },
@@ -138,20 +138,20 @@
   "answer": "7 − 1 = 6."
  },
  "youdo-2": {
-  "goal": "We find: how many apples Jo has.",
+  "goal": "We find: how many apples Joud has.",
   "steps": [
-   "Count Sam's apples: 5.",
-   "Jo has 2 more. More means add 2.",
+   "Count Saad's apples: 5.",
+   "Joud has 2 more. More means add 2.",
    "Count on 2: 6, 7.",
-   "So 5 + 2 = 7. Jo has 7 apples."
+   "So 5 + 2 = 7. Joud has 7 apples."
   ],
   "why": "2 more than 5 is 7.",
   "say": [
    "More means add.",
    "5 + 2 = 7.",
-   "Jo has 7 apples."
+   "Joud has 7 apples."
   ],
-  "answer": "Jo has 7 apples."
+  "answer": "Joud has 7 apples."
  },
  "youdo-3": {
   "goal": "We find: 8 − 2 with jumps back.",
@@ -236,27 +236,27 @@
   "answer": "Jaber's number is 7."
  },
  "exit-1": {
-  "goal": "We find: how many candies Ben has.",
+  "goal": "We find: how many candies Bilal has.",
   "steps": [
-   "Jo has 9 candies.",
-   "Ben has 2 fewer. Fewer means subtract.",
+   "Joud has 9 candies.",
+   "Bilal has 2 fewer. Fewer means subtract.",
    "Circle 9. Jump back 2: 8, 7.",
-   "So 9 − 2 = 7. Ben has 7 candies."
+   "So 9 − 2 = 7. Bilal has 7 candies."
   ],
   "why": "2 jumps back from 9 land on 7.",
   "say": [
    "Fewer means take away.",
    "9 − 2 = 7.",
-   "Ben has 7 candies."
+   "Bilal has 7 candies."
   ],
-  "answer": "Ben has 7 candies."
+  "answer": "Bilal has 7 candies."
  },
  "youdo-7": {
   "goal": "We find: how many carrots are left.",
   "steps": [
-   "Ned has 8 carrots.",
-   "Ned eats 1: 8 − 1 = 7.",
-   "Then Ned eats 1 more: 7 − 1 = 6.",
+   "Nasser has 8 carrots.",
+   "Nasser eats 1: 8 − 1 = 7.",
+   "Then Nasser eats 1 more: 7 − 1 = 6.",
    "So 6 carrots are left."
   ],
   "why": "8 take away 1 is 7, and 7 take away 1 is 6.",
@@ -265,7 +265,7 @@
    "8, 7, 6.",
    "6 carrots are left."
   ],
-  "answer": "Ned has 6 carrots left."
+  "answer": "Nasser has 6 carrots left."
  },
  "warm-0": {
   "goal": "We find: how many counters?",

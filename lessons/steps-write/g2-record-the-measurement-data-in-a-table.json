@@ -13,5 +13,20 @@
    "It is 31 dirhams."
   ],
   "answer": "The total is 31 dirhams."
+ },
+ "warm-2": {
+  "goal": "We find: 5 × 7 = ?",
+  "steps": [
+   "Turn it: 5 × 7 = 7 × 5.",
+   "Count in 5s, 7 times: 5, 10, 15, 20, 25, 30, 35.",
+   "That is 7 jumps.",
+   "So 5 × 7 = 35."
+  ],
+  "why": "7 jumps of 5 land on 35.",
+  "say": [
+   "Count in 5s, 7 times.",
+   "5 × 7 = 35."
+  ],
+  "answer": "5 × 7 = 35."
  }
 }

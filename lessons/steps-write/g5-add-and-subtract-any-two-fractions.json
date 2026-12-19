@@ -14,5 +14,51 @@
    "12 is a common multiple."
   ],
   "answer": "12 is a common multiple of 4 and 6."
+ },
+ "warm-3": {
+  "goal": "We find: 1,248 ÷ 4 = ?",
+  "steps": [
+   "1 is less than 4: start with 12. 12 ÷ 4 = 3. 4 ÷ 4 = 1.",
+   "8 ÷ 4 = 2.",
+   "So 1,248 ÷ 4 = 312."
+  ],
+  "why": "We divide each place from the left. Every place shares with nothing left.",
+  "say": [
+   "Divide each place from the left.",
+   "Write each digit above.",
+   "1,248 ÷ 4 = 312."
+  ],
+  "answer": "1,248 ÷ 4 = 312."
+ },
+ "warm-0": {
+  "goal": "We find: 8 × 7 = ?",
+  "steps": [
+   "Count in 7s, 8 times: 7, 14, 21, 28, 35, 42, 49, 56.",
+   "That is 8 jumps.",
+   "So 8 × 7 = 56."
+  ],
+  "why": "8 jumps of 7 land on 56.",
+  "say": [
+   "Count in 7s, 8 times.",
+   "8 × 7 = 56."
+  ],
+  "answer": "8 × 7 = 56."
+ },
+ "warm-2": {
+  "goal": "We find: 4,672 rounded to the nearest hundred.",
+  "steps": [
+   "4,672 is between 4,600 and 4,700.",
+   "Mark halfway: 4,650.",
+   "4,672 is after halfway.",
+   "4,672 is nearer 4,700 than 4,600.",
+   "So 4,672 rounds to 4,700."
+  ],
+  "why": "4,672 is after halfway, 4,650, so it is nearer 4,700.",
+  "say": [
+   "4,672 is between 4,600 and 4,700.",
+   "It is after halfway.",
+   "4,672 rounds to 4,700."
+  ],
+  "answer": "4,672 rounds to 4,700."
  }
 }

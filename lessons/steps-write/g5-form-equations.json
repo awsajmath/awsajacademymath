@@ -28,5 +28,50 @@
    "3 m = 300 cm."
   ],
   "answer": "3 m = 300 cm."
+ },
+ "warm-0": {
+  "goal": "We find: 12 × 6 = ?",
+  "steps": [
+   "Count in 6s, 12 times: 6, 12, 18, 24, 30, 36, 42, 48, 54, 60, 66, 72.",
+   "That is 12 jumps.",
+   "So 12 × 6 = 72."
+  ],
+  "why": "12 jumps of 6 land on 72.",
+  "say": [
+   "Count in 6s, 12 times.",
+   "12 × 6 = 72."
+  ],
+  "answer": "12 × 6 = 72."
+ },
+ "pre-2": {
+  "goal": "We find: 3 × 7 + 2 = ?",
+  "steps": [
+   "Multiply first: 3 × 7 = 21.",
+   "Then add: 21 + 2 = 23.",
+   "So 3 × 7 + 2 = 23."
+  ],
+  "why": "3 groups of 7 is 21, and 2 more is 23.",
+  "say": [
+   "3 × 7 = 21.",
+   "21 + 2 = 23."
+  ],
+  "answer": "3 × 7 + 2 = 23."
+ },
+ "warm-1": {
+  "goal": "We find: 4,862 rounded to the nearest hundred.",
+  "steps": [
+   "4,862 is between 4,800 and 4,900.",
+   "Mark halfway: 4,850.",
+   "4,862 is after halfway.",
+   "4,862 is nearer 4,900 than 4,800.",
+   "So 4,862 rounds to 4,900."
+  ],
+  "why": "4,862 is after halfway, 4,850, so it is nearer 4,900.",
+  "say": [
+   "4,862 is between 4,800 and 4,900.",
+   "It is after halfway.",
+   "4,862 rounds to 4,900."
+  ],
+  "answer": "4,862 rounds to 4,900."
  }
 }

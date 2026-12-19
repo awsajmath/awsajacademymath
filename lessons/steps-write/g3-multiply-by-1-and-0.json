@@ -318,16 +318,16 @@
    "1 × 8 is 1 group of 8.",
    "1 group of 8 is 8.",
    "8 is not 9. False.",
-   "Eva added: 1 + 8 = 9.",
-   "So Eva is wrong: False. 1 × 8 = 8."
+   "Eman added: 1 + 8 = 9.",
+   "So Eman is wrong: False. 1 × 8 = 8."
   ],
-  "why": "1 group of 8 is 8. Eva added instead of multiplied.",
+  "why": "1 group of 8 is 8. Eman added instead of multiplied.",
   "say": [
    "1 group of 8 is 8.",
    "8 is not 9. False.",
-   "Eva added 1 + 8."
+   "Eman added 1 + 8."
   ],
-  "answer": "Eva is wrong, so it is False, because 1 × 8 = 8."
+  "answer": "Eman is wrong, so it is False, because 1 × 8 = 8."
  },
  "youdo-6": {
   "goal": "We find: b in (3 × 6) × 8 = b × (6 × 8).",
@@ -393,5 +393,21 @@
    "It is false."
   ],
   "answer": "15 × 0 = 15 is false, because 15 × 0 = 0."
+ },
+ "youdo-10": {
+  "goal": "We decide: which calculations have a product of 7? We circle them.",
+  "steps": [
+   "a) 7 × 1 = 7. × 1 keeps the number.",
+   "b) 7 × 0 = 0. Not 7.",
+   "c) 1 × 7 = 7.",
+   "d) 7 + 1 = 8. Not 7.",
+   "So circle a) 7 × 1 and c) 1 × 7."
+  ],
+  "why": "Times 1 keeps the number. Times 0 makes 0.",
+  "say": [
+   "× 1 keeps the number.",
+   "7 × 1 and 1 × 7."
+  ],
+  "answer": "a) 7 × 1 and c) 1 × 7."
  }
 }

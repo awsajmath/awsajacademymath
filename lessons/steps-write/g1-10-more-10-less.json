@@ -179,19 +179,19 @@
   "note": "Card text shows only the instruction; the sums 15 + 10 and 72 − 10 are worked out from the guide."
  },
  "youdo-6": {
-  "goal": "We find: how much Kim and Jo have.",
+  "goal": "We find: how much Khadija and Joud have.",
   "steps": [
    "Mo has QR 27.",
-   "Kim has 10 more: add 1 ten to 27.",
-   "Jo has 10 less: take 1 ten from 27.",
-   "So Kim has QR 37. Jo has QR 17."
+   "Khadija has 10 more: add 1 ten to 27.",
+   "Joud has 10 less: take 1 ten from 27.",
+   "So Khadija has QR 37. Joud has QR 17."
   ],
   "why": "10 more and 10 less change only the tens digit of 27.",
   "say": [
    "10 more than 27 is 37.",
    "10 less than 27 is 17."
   ],
-  "answer": "Kim has QR 37, and Jo has QR 17."
+  "answer": "Khadija has QR 37, and Joud has QR 17."
  },
  "exit-0": {
   "goal": "We find: 10 more than 13 and 10 less than 81.",

@@ -14,5 +14,37 @@
    "3/4 of 20 is 15."
   ],
   "answer": "3/4 of 20 = 15."
+ },
+ "warm-0": {
+  "goal": "We find: 6 × 12 = ?",
+  "steps": [
+   "Count in 12s, 6 times: 12, 24, 36, 48, 60, 72.",
+   "That is 6 jumps.",
+   "So 6 × 12 = 72."
+  ],
+  "why": "6 jumps of 12 land on 72.",
+  "say": [
+   "Count in 12s, 6 times.",
+   "12, 24, 36, 48, 60, 72.",
+   "6 × 12 = 72."
+  ],
+  "answer": "6 × 12 = 72."
+ },
+ "warm-1": {
+  "goal": "We find: 4,678 rounded to the nearest 100.",
+  "steps": [
+   "4,678 is between 4,600 and 4,700.",
+   "Mark halfway: 4,650.",
+   "4,678 is after halfway.",
+   "4,678 is nearer 4,700 than 4,600.",
+   "So 4,678 rounds to 4,700."
+  ],
+  "why": "4,678 is after halfway, 4,650, so it is nearer 4,700.",
+  "say": [
+   "4,678 is between 4,600 and 4,700.",
+   "It is after halfway.",
+   "4,678 rounds to 4,700."
+  ],
+  "answer": "4,678 rounds to 4,700."
  }
 }

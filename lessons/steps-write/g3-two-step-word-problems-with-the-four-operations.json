@@ -1,0 +1,129 @@
+{
+ "warm-1": {
+  "goal": "We find: 6 × 7 = ?",
+  "steps": [
+   "Count in 7s, 6 times: 7, 14, 21, 28, 35, 42.",
+   "That is 6 jumps.",
+   "So 6 × 7 = 42."
+  ],
+  "why": "6 jumps of 7 land on 42.",
+  "say": [
+   "Count in 7s, 6 times.",
+   "7, 14, 21, 28, 35, 42.",
+   "6 × 7 = 42."
+  ],
+  "answer": "6 × 7 = 42."
+ },
+ "pre-0": {
+  "goal": "We find: 6 × 4 = ?",
+  "steps": [
+   "Count in 4s, 6 times: 4, 8, 12, 16, 20, 24.",
+   "That is 6 jumps.",
+   "So 6 × 4 = 24."
+  ],
+  "why": "6 jumps of 4 land on 24.",
+  "say": [
+   "Count in 4s, 6 times.",
+   "4, 8, 12, 16, 20, 24.",
+   "6 × 4 = 24."
+  ],
+  "answer": "6 × 4 = 24."
+ },
+ "ido-0": {
+  "goal": "We find: how many dates are left. 3 bags of 5 dates. Sara eats 4.",
+  "steps": [
+   "Find all the dates first: 3 bags of 5.",
+   "Count in 5s, 3 times: 5, 10, 15. 3 × 5 = 15.",
+   "Take away the 4 she eats: 15 − 4 = 11.",
+   "So 11 dates are left."
+  ],
+  "why": "3 × 5 = 15 dates, and 15 − 4 = 11.",
+  "say": [
+   "3 × 5 = 15.",
+   "15 − 4 = 11.",
+   "11 dates are left."
+  ],
+  "answer": "3 × 5 = 15. 15 − 4 = 11. 11 dates are left."
+ },
+ "wedo-0": {
+  "goal": "We find: how many chairs have a student. 4 rows of 6 chairs. 5 are empty.",
+  "steps": [
+   "Find all the chairs first: 4 rows of 6.",
+   "Count in 6s, 4 times: 6, 12, 18, 24. 4 × 6 = 24.",
+   "Take away the 5 empty chairs: 24 − 5 = 19.",
+   "So 19 chairs have a student."
+  ],
+  "why": "4 × 6 = 24 chairs, and 24 − 5 = 19.",
+  "say": [
+   "4 × 6 = 24.",
+   "24 − 5 = 19.",
+   "19 chairs have a student."
+  ],
+  "answer": "4 × 6 = 24. 24 − 5 = 19 chairs."
+ },
+ "wedo-3": {
+  "goal": "We decide: does Ali's answer of 39 crayons left make sense?",
+  "steps": [
+   "Find all the crayons first: 4 boxes of 8.",
+   "4 × 8 = 32 crayons in all.",
+   "39 is more than 32. Left must be less than the start.",
+   "Check: 32 − 7 = 25 are left.",
+   "So it does not make sense. 25 crayons are left, not 39."
+  ],
+  "why": "There were only 32 crayons, so fewer than 32 are left.",
+  "say": [
+   "4 × 8 = 32.",
+   "32 − 7 = 25.",
+   "39 does not make sense."
+  ],
+  "answer": "Does not make sense. 4 × 8 = 32, so 25 are left."
+ },
+ "youdo-0": {
+  "goal": "We find: how many oranges are left. 5 bags of 4. 6 are eaten.",
+  "steps": [
+   "Find all the oranges first: 5 bags of 4.",
+   "Count in 4s, 5 times: 4, 8, 12, 16, 20. 5 × 4 = 20.",
+   "Take away the 6 eaten: 20 − 6 = 14.",
+   "So 14 oranges are left."
+  ],
+  "why": "5 × 4 = 20 oranges, and 20 − 6 = 14.",
+  "say": [
+   "5 × 4 = 20.",
+   "20 − 6 = 14.",
+   "14 oranges are left."
+  ],
+  "answer": "5 × 4 = 20. 20 − 6 = 14 oranges."
+ },
+ "youdo-2": {
+  "goal": "We find: the money Noor has left. She has QR 40. She buys 3 toys at QR 8 each.",
+  "steps": [
+   "Find the cost of the toys: 3 × 8.",
+   "Count in 8s, 3 times: 8, 16, 24. 3 × 8 = 24.",
+   "Take it away from QR 40: 40 − 24 = 16.",
+   "So Noor has QR 16 left."
+  ],
+  "why": "The toys cost QR 24, and QR 40 − QR 24 = QR 16.",
+  "say": [
+   "3 × 8 = 24.",
+   "40 − 24 = 16.",
+   "She has QR 16 left."
+  ],
+  "answer": "3 × 8 = 24. 40 − 24 = 16. Noor has QR 16 left."
+ },
+ "youdo-3": {
+  "goal": "We find: the books on each shelf. 27 books equally on 3 shelves, then 2 more on each.",
+  "steps": [
+   "Share 27 equally onto 3 shelves: 27 ÷ 3.",
+   "3 × 9 = 27, so 27 ÷ 3 = 9.",
+   "Each shelf gets 2 more: 9 + 2 = 11.",
+   "So each shelf has 11 books."
+  ],
+  "why": "9 books on each shelf, then 2 more makes 11.",
+  "say": [
+   "27 ÷ 3 = 9.",
+   "9 + 2 = 11.",
+   "Each shelf has 11 books."
+  ],
+  "answer": "27 ÷ 3 = 9. 9 + 2 = 11 books."
+ }
+}

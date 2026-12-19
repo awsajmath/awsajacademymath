@@ -93,22 +93,22 @@
   "answer": "Orange B is cut in half, so circle B."
  },
  "wedo-1": {
-  "goal": "We decide: who shaded a half, Kim, Max or both?",
+  "goal": "We decide: who shaded a half, Khadija, Majid or both?",
   "steps": [
-   "Look at Kim's circle: it is cut across.",
-   "Fold it: the parts match. Kim is right.",
-   "Look at Max's circle: it is cut on a slant.",
-   "Fold it: the parts match. Max is right.",
-   "So Kim is right and Max is right. Circle both."
+   "Look at Khadija's circle: it is cut across.",
+   "Fold it: the parts match. Khadija is right.",
+   "Look at Majid's circle: it is cut on a slant.",
+   "Fold it: the parts match. Majid is right.",
+   "So Khadija is right and Majid is right. Circle both."
   ],
-  "why": "Kim and Max each cut through the middle, so both circles have 2 equal parts.",
+  "why": "Khadija and Majid each cut through the middle, so both circles have 2 equal parts.",
   "say": [
    "A half can be cut",
    "in different ways.",
    "Both have equal parts.",
    "Both show a half."
   ],
-  "answer": "Kim and Max are both right, so circle both."
+  "answer": "Khadija and Majid are both right, so circle both."
  },
  "wedo-2": {
   "goal": "We decide: which shapes show a half?",

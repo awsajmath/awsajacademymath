@@ -296,5 +296,51 @@
    "4,958 + 50 = 5,008."
   ],
   "answer": "4,958 + 50 = 5,008. The thousands, hundreds and tens change."
+ },
+ "warm-0": {
+  "goal": "We find: 7 × 3 = ?",
+  "steps": [
+   "Count in 3s, 7 times: 3, 6, 9, 12, 15, 18, 21.",
+   "That is 7 jumps.",
+   "So 7 × 3 = 21."
+  ],
+  "why": "7 jumps of 3 land on 21.",
+  "say": [
+   "Count in 3s, 7 times.",
+   "7 × 3 = 21."
+  ],
+  "answer": "7 × 3 = 21."
+ },
+ "warm-1": {
+  "goal": "We find: 36 ÷ 9 = ?",
+  "steps": [
+   "Count up in 9s to 36: 9, 18, 27, 36.",
+   "Count the jumps: 4.",
+   "So 36 ÷ 9 = 4."
+  ],
+  "why": "4 × 9 = 36.",
+  "say": [
+   "How many 9s in 36?",
+   "9, 18, 27, 36.",
+   "36 ÷ 9 = 4."
+  ],
+  "answer": "36 ÷ 9 = 4."
+ },
+ "warm-3": {
+  "goal": "We find: 462 rounded to the nearest 100.",
+  "steps": [
+   "462 is between 400 and 500.",
+   "Mark halfway: 450.",
+   "462 is after halfway.",
+   "462 is nearer 500 than 400.",
+   "So 462 rounds to 500."
+  ],
+  "why": "462 is after halfway, 450, so it is nearer 500.",
+  "say": [
+   "462 is between 400 and 500.",
+   "It is after halfway.",
+   "462 rounds to 500."
+  ],
+  "answer": "462 rounds to 500."
  }
 }

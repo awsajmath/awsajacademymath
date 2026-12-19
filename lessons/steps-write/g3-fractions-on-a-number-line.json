@@ -1,0 +1,49 @@
+{
+ "warm-3": {
+  "goal": "We find: the greater number, 389 or 398.",
+  "steps": [
+   "The hundreds are the same. Compare the tens: 8 and 9.",
+   "8 is less than 9.",
+   "So 398 is greater. Circle 398."
+  ],
+  "why": "The first different column decides: 9 tens is more than 8 tens.",
+  "say": [
+   "Start at the left.",
+   "First different column: the tens.",
+   "398 is greater."
+  ],
+  "answer": "398 is the greater number."
+ },
+ "warm-0": {
+  "goal": "We find: 10 × 6 = ?",
+  "steps": [
+   "Turn it: 10 × 6 = 6 × 10.",
+   "Count in 10s, 6 times: 10, 20, 30, 40, 50, 60.",
+   "That is 6 jumps.",
+   "So 10 × 6 = 60."
+  ],
+  "why": "6 jumps of 10 land on 60.",
+  "say": [
+   "Count in 10s, 6 times.",
+   "10, 20, 30, 40, 50, 60.",
+   "10 × 6 = 60."
+  ],
+  "answer": "10 × 6 = 60."
+ },
+ "warm-2": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "Count in 5s from 12 to the long hand: 5, 10, 15, 20.",
+   "The short hand is between 9 and 10. It has gone past 9. That is the hour.",
+   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
+   "So the time is 9:20."
+  ],
+  "why": "The long hand shows 20 minutes, and the short hand has gone past 9.",
+  "say": [
+   "Count in 5s to the long hand.",
+   "The short hand is past 9.",
+   "It is 9:20."
+  ],
+  "answer": "The time is 9:20."
+ }
+}

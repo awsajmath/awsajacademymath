@@ -26,5 +26,37 @@
    "1 m is longer than 1 cm."
   ],
   "answer": "1 m is longer than 1 cm."
+ },
+ "warm-2": {
+  "goal": "We find: 3 rows of 5. 3 × 5 = ?",
+  "steps": [
+   "Count the rows: 3. There are 5 in each row.",
+   "Count in 5s, row by row: 5, 10, 15.",
+   "So 3 × 5 = 15."
+  ],
+  "why": "3 rows of 5 make 15.",
+  "say": [
+   "3 rows of 5.",
+   "5, 10, 15.",
+   "3 × 5 = 15."
+  ],
+  "answer": "3 × 5 = 15."
+ },
+ "warm-0": {
+  "goal": "We decide: which time the clock shows.",
+  "steps": [
+   "The long hand points to 6. It has gone half way round: half past.",
+   "The short hand is halfway between 9 and 10. It has gone past 9.",
+   "9 o’clock: no. The long hand is not on 12.",
+   "Half past 9: yes.",
+   "So circle half past 9."
+  ],
+  "why": "Half way round is 30 minutes, so it is 30 minutes past 9.",
+  "say": [
+   "The long hand is on 6.",
+   "That means half past.",
+   "It is half past 9."
+  ],
+  "answer": "The time is half past 9. Circle half past 9."
  }
 }

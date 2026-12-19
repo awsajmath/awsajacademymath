@@ -172,21 +172,21 @@
   "answer": "The answers are 7 and 70."
  },
  "wedo-2": {
-  "goal": "We find: how many pencils Kim has now.",
+  "goal": "We find: how many pencils Khadija has now.",
   "steps": [
-   "Kim has 400 pencils. Kim buys 500 more.",
-   "Kim gets more, so we add: 400 + 500.",
+   "Khadija has 400 pencils. Khadija buys 500 more.",
+   "Khadija gets more, so we add: 400 + 500.",
    "I know 4 + 5 = 9.",
    "4 hundreds + 5 hundreds = 9 hundreds.",
-   "So Kim has 900 pencils now."
+   "So Khadija has 900 pencils now."
   ],
   "why": "4 + 5 = 9, so 400 + 500 = 900.",
   "say": [
-   "Kim gets more, so I add.",
+   "Khadija gets more, so I add.",
    "4 + 5 = 9.",
    "400 + 500 = 900."
   ],
-  "answer": "Kim has 900 pencils."
+  "answer": "Khadija has 900 pencils."
  },
  "wedo-3": {
   "goal": "We find: the missing part when the whole is 100 and one part is 70.",

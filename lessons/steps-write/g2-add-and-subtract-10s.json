@@ -201,10 +201,10 @@
   "answer": "412 + 40 = 452 and 412 − 10 = 402."
  },
  "youdo-2": {
-  "goal": "We find: Eva's number take away 4 tens.",
+  "goal": "We find: Eman's number take away 4 tens.",
   "steps": [
    "Count the model: 4 hundreds, 6 tens, 3 ones.",
-   "Eva's number is 463.",
+   "Eman's number is 463.",
    "40 is 4 tens. 6 tens − 4 tens = 2 tens.",
    "So 463 − 40 = 423."
   ],
@@ -215,7 +215,7 @@
    "463 − 40 = 423."
   ],
   "answer": "463 − 40 = 423.",
-  "note": "Eva's number (463) is in the picture, not the card text; it comes from the guide."
+  "note": "Eman's number (463) is in the picture, not the card text; it comes from the guide."
  },
  "youdo-4": {
   "goal": "We find: the missing numbers in ? − 40 = 255 and 487 − ? = 417.",
@@ -328,5 +328,36 @@
    "40 is 4 tens."
   ],
   "answer": "40 = 4 tens."
+ },
+ "warm-3": {
+  "goal": "We find: 4 groups of 3. 4 × 3 = ?",
+  "steps": [
+   "Count in 3s, 4 times: 3, 6, 9, 12.",
+   "That is 4 jumps.",
+   "So 4 × 3 = 12."
+  ],
+  "why": "4 jumps of 3 land on 12.",
+  "say": [
+   "Count in 3s, 4 times.",
+   "3, 6, 9, 12.",
+   "4 × 3 = 12."
+  ],
+  "answer": "4 × 3 = 12."
+ },
+ "warm-2": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25, 30.",
+   "The short hand is halfway between 3 and 4. It has gone past 3.",
+   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
+   "So the time is 3:30."
+  ],
+  "why": "The long hand shows 30 minutes, and the short hand has gone past 3.",
+  "say": [
+   "Count in 5s to the long hand.",
+   "The short hand is past 3.",
+   "It is 3:30."
+  ],
+  "answer": "The time is 3:30 (half past 3)."
  }
 }
