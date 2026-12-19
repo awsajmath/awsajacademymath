@@ -242,9 +242,9 @@
   "goal": "We find: the total cost, then the change from QR 10.",
   "steps": [
    "Draw a bar model. The whole is QR 10, the money paid.",
-   "Add the riyals: QR 2 + QR 3 = QR 5.",
-   "Add the dirhams: 45 dh + 80 dh = 125 dh. Exchange 100 dh for QR 1.",
-   "The total cost is QR 6 and 25 dh. Jump 75 dh to QR 7.",
+   "Riyals: QR 2 + QR 3 = QR 5. Dirhams: 45 dh + 80 dh = 125 dh.",
+   "Exchange 100 dh for QR 1. The total cost is QR 6 and 25 dh.",
+   "Jump from QR 6 and 25 dh to QR 7: 75 dh.",
    "Jump from QR 7 to QR 10: QR 3.",
    "So the jumps make QR 3 and 75 dh. That is Ali's change."
   ],
@@ -297,7 +297,7 @@
    "Draw a number line from QR 6 and 75 dh to QR 10.",
    "Jump from QR 6 and 75 dh to QR 7: 25 dh.",
    "Jump from QR 7 to QR 10: QR 3.",
-   "So the jumps make QR 3 and 25 dh. Nadia gets QR 3 and 25 dh change."
+   "So the jumps make QR 3 and 25 dh. That is Nadia's change."
   ],
   "why": "Change is the gap from the price up to the money paid.",
   "say": [

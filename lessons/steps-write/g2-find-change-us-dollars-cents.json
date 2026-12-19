@@ -68,7 +68,7 @@
    "Draw a number line from QR 1 and 30 dh to QR 5.",
    "Jump from QR 1 and 30 dh to QR 2: 70 dh.",
    "Jump from QR 2 to QR 5: QR 3.",
-   "So the jumps make QR 3 and 70 dh. The change is QR 3 and 70 dh."
+   "So the jumps make QR 3 and 70 dh. That is the change."
   ],
   "why": "Change is the gap from the price up to the money paid.",
   "say": [
@@ -100,7 +100,7 @@
    "Draw a number line from QR 2 and 60 dh to QR 5.",
    "Jump from QR 2 and 60 dh to QR 3: 40 dh.",
    "Jump from QR 3 to QR 5: QR 2.",
-   "So the jumps make QR 2 and 40 dh. Hamad gets QR 2 and 40 dh change."
+   "So the jumps make QR 2 and 40 dh. That is Hamad's change."
   ],
   "why": "Change is the gap from the price up to the money paid.",
   "say": [
@@ -146,7 +146,7 @@
    "Draw a number line from QR 8 and 50 dh to QR 10.",
    "Jump from QR 8 and 50 dh to QR 9: 50 dh.",
    "Jump from QR 9 to QR 10: QR 1.",
-   "So the jumps make QR 1 and 50 dh. The change is QR 1 and 50 dh."
+   "So the jumps make QR 1 and 50 dh. That is the change."
   ],
   "why": "Change is the gap from the price up to the money paid.",
   "say": [
@@ -190,12 +190,12 @@
   "goal": "We find: the change, by subtracting in columns.",
   "steps": [
    "Write 100 dh on top, 35 dh under it, ones under ones.",
-   "Ones: 0 is not enough. Exchange 1 hundred for 10 tens.",
+   "Ones: 0 is not enough, and there are 0 tens. Exchange 1 hundred for 10 tens.",
    "Then exchange 1 ten for 10 ones: 9 tens and 10 ones.",
    "Ones: 10 − 5 = 5. Tens: 9 − 3 = 6.",
    "So 100 − 35 = 65. The change is 65 dh."
   ],
-  "why": "Each column is taken away, and an exchange gives enough to take away.",
+  "why": "There were not enough ones and no tens. The exchanges give 9 tens and 10 ones.",
   "say": [
    "I exchange 1 hundred,",
    "then 1 ten.",
@@ -209,7 +209,7 @@
    "Draw a number line from QR 8 and 75 dh to QR 10.",
    "Jump from QR 8 and 75 dh to QR 9: 25 dh.",
    "Jump from QR 9 to QR 10: QR 1.",
-   "So the jumps make QR 1 and 25 dh. The change is QR 1 and 25 dh."
+   "So the jumps make QR 1 and 25 dh. That is the change."
   ],
   "why": "Change is the gap from the price up to the money paid.",
   "say": [
@@ -223,9 +223,9 @@
   "goal": "We find: the total of the 2 tickets, then the change from QR 10.",
   "steps": [
    "Draw a bar model. The whole is QR 10, the money paid.",
-   "Add the riyals: QR 3 + QR 2 = QR 5.",
-   "Add the dirhams: 60 dh + 85 dh = 145 dh. Exchange 100 dh for QR 1.",
-   "The total cost is QR 6 and 45 dh. Jump 55 dh to QR 7.",
+   "Riyals: QR 3 + QR 2 = QR 5. Dirhams: 60 dh + 85 dh = 145 dh.",
+   "Exchange 100 dh for QR 1. The total cost is QR 6 and 45 dh.",
+   "Jump from QR 6 and 45 dh to QR 7: 55 dh.",
    "Jump from QR 7 to QR 10: QR 3.",
    "So the jumps make QR 3 and 55 dh. That is the change."
   ],

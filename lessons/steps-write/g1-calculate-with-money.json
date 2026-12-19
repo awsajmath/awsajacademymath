@@ -166,7 +166,7 @@
    "Add the tens: 2 + 1 = 3.",
    "So the total is 38 dh. 25 + 13 = 38."
   ],
-  "why": "Ones add to ones and tens add to tens, so lining up the columns keeps each place right.",
+  "why": "Ones add to ones. Tens add to tens.",
   "say": [
    "Ones under ones.",
    "5 and 3 is 8.",
@@ -176,13 +176,13 @@
   "answer": "38 dh"
  },
  "youdo-6": {
-  "goal": "We find: 20 dh + 15 dh, then 50 dh − that.",
+  "goal": "We find: 20 dh + 15 dh, then what is left of 50 dh.",
   "steps": [
    "Draw a bar model. The whole is 50 dh, Huda's money.",
    "The parts are the money spent and what is left.",
    "Add the money spent: 20 dh + 15 dh = 35 dh.",
-   "Count up from 35 dh. Jump 5 dh to 40 dh.",
-   "Jump 10 dh from 40 dh to 50 dh.",
+   "Jump from 35 dh to 40 dh: 5 dh.",
+   "Jump from 40 dh to 50 dh: 10 dh.",
    "So 5 dh + 10 dh = 15 dh. Huda has 15 dh left."
   ],
   "why": "First we find the money spent. Then we count up to the money at the start.",

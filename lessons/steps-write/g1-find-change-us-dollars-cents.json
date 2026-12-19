@@ -160,12 +160,12 @@
   "goal": "We find: the change, by subtracting in columns.",
   "steps": [
    "QR 1 is 100 dh. Write 100 on top, 45 under it.",
-   "Ones: 0 is not enough. Exchange 1 hundred for 10 tens.",
+   "Ones: 0 is not enough, and there are 0 tens. Exchange 1 hundred for 10 tens.",
    "Then exchange 1 ten for 10 ones: 9 tens and 10 ones.",
    "Ones: 10 − 5 = 5. Tens: 9 − 4 = 5.",
    "So 100 − 45 = 55. The change is 55 dh."
   ],
-  "why": "Each column is taken away, and an exchange gives enough to take away.",
+  "why": "There were not enough ones and no tens. The exchanges give 9 tens and 10 ones.",
   "say": [
    "I exchange 1 hundred,",
    "then 1 ten.",
@@ -223,12 +223,12 @@
   "goal": "We find: the change, by subtracting in columns.",
   "steps": [
    "QR 1 is 100 dh. Write 100 on top, 64 under it.",
-   "Ones: 0 is not enough. Exchange 1 hundred for 10 tens.",
+   "Ones: 0 is not enough, and there are 0 tens. Exchange 1 hundred for 10 tens.",
    "Then exchange 1 ten for 10 ones: 9 tens and 10 ones.",
    "Ones: 10 − 4 = 6. Tens: 9 − 6 = 3.",
    "So 100 − 64 = 36. The change is 36 dh."
   ],
-  "why": "Each column is taken away, and an exchange gives enough to take away.",
+  "why": "There were not enough ones and no tens. The exchanges give 9 tens and 10 ones.",
   "say": [
    "I exchange 1 hundred,",
    "then 1 ten.",
@@ -256,8 +256,8 @@
   "steps": [
    "Draw a bar model. The whole is QR 1, the money paid.",
    "Add the prices: 36 dh + 18 dh = 54 dh. That is the total cost.",
-   "Count up from 54 dh. Jump 6 dh to 60 dh.",
-   "Jump 40 dh from 60 dh to QR 1.",
+   "Jump from 54 dh to 60 dh: 6 dh.",
+   "Jump from 60 dh to QR 1: 40 dh.",
    "So 6 dh + 40 dh = 46 dh. Total 54 dh, change 46 dh."
   ],
   "why": "First we find the total cost. Then we count up to the money paid.",

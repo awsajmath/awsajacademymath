@@ -297,7 +297,7 @@
    "Multiply the riyals: 3 × QR 2 = QR 6.",
    "Multiply the dirhams: 3 × 50 dh = 150 dh.",
    "150 dh is QR 1 and 50 dh. Exchange 100 dh for QR 1.",
-   "So QR 6 + QR 1 = QR 7. 3 notebooks cost QR 7.50."
+   "So QR 6 + QR 1 = QR 7. QR 7 and 50 dh is QR 7.50."
   ],
   "why": "Each one costs the same. Equal parts mean we multiply.",
   "say": [
@@ -311,12 +311,12 @@
   "goal": "We find: 2 × QR 6.50, then the change from QR 20.",
   "steps": [
    "Draw a bar model. The whole is QR 20, Omar's money.",
-   "Find the cost: 2 × QR 6.50. Riyals: 2 × QR 6 = QR 12.",
-   "Dirhams: 2 × 50 dh = 100 dh, or QR 1. The cost is QR 13.",
+   "Riyals: 2 × QR 6 = QR 12. Dirhams: 2 × 50 dh = 100 dh.",
+   "Exchange 100 dh for QR 1. The cost is QR 13.",
    "Count up from QR 13 to QR 20: 14, 15, 16, 17, 18, 19, 20.",
    "So the jump is QR 7. The cost is QR 13. The change is QR 7."
   ],
-  "why": "First we find the total cost. Then we count up to the money paid.",
+  "why": "First we find the total cost. Then we count up to the money at the start.",
   "say": [
    "2 books cost QR 13.",
    "Count up to QR 20.",

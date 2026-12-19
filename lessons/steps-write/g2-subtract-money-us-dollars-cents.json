@@ -226,7 +226,7 @@
    "Tens: 7 − 3 = 4.",
    "So the answer is 48 dh. 85 − 37 = 48."
   ],
-  "why": "When there are not enough ones, 1 ten is exchanged for 10 ones, so the value stays the same.",
+  "why": "There were not enough ones. 1 ten is 10 ones, and the exchange gives more ones.",
   "say": [
    "5 take 7: not enough.",
    "Exchange 1 ten for 10 ones.",
@@ -239,9 +239,9 @@
   "goal": "We find: the money Huda spends, then what is left of QR 10.",
   "steps": [
    "Draw a bar model. The whole is QR 10.",
-   "Add the riyals: QR 4 + QR 2 = QR 6.",
-   "Add the dirhams: 50 dh + 25 dh = 75 dh.",
-   "Huda spends QR 6 and 75 dh. Jump from there to QR 7: 25 dh.",
+   "Riyals: QR 4 + QR 2 = QR 6. Dirhams: 50 dh + 25 dh = 75 dh.",
+   "Huda spends QR 6 and 75 dh.",
+   "Jump from QR 6 and 75 dh to QR 7: 25 dh.",
    "Jump from QR 7 to QR 10: QR 3.",
    "So the jumps make QR 3 and 25 dh. That is the money left."
   ],

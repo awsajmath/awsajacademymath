@@ -317,7 +317,8 @@
   "steps": [
    "Draw a bar model. The whole is 50 dh, the money paid.",
    "Find the cost: 4 × 5 dh. Count in 5s: 5, 10, 15, 20.",
-   "The cost is 20 dh. Count up to 50 dh in jumps of 10 dh.",
+   "The cost is 20 dh.",
+   "Count up from 20 dh to 50 dh in jumps of 10 dh. Count the jumps.",
    "So 3 jumps of 10 dh make 30 dh. Jassim gets 30 dh change."
   ],
   "why": "First we find the total cost. Then we count up to the money paid.",

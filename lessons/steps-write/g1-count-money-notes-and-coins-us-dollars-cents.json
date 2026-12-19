@@ -309,7 +309,7 @@
    "Tens: 3 + 2 + 1 = 6.",
    "So they have QR 63 in all."
   ],
-  "why": "36 + 27 = 63; check: 63 − 27 = 36.",
+  "why": "10 ones make 1 ten. The new ten goes in the tens column.",
   "say": [
    "Ones: 13. Exchange.",
    "Tens: 6.",

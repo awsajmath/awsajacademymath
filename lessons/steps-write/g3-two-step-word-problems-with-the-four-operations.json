@@ -160,7 +160,7 @@
   "answer": "The rule is add 3. The missing output is 6."
  },
  "wedo-2": {
-  "goal": "We find: 2 × QR 15, then QR 50 − that.",
+  "goal": "We find: 2 × QR 15, then what is left of QR 50.",
   "steps": [
    "Draw a bar model. The whole is QR 50, Omar's money.",
    "Find the money spent: 2 × QR 15 = QR 30.",
@@ -176,7 +176,7 @@
   "answer": "2 × 15 = 30. n = QR 20."
  },
  "exit-1": {
-  "goal": "We find: 2 × QR 7, then QR 30 − that.",
+  "goal": "We find: 2 × QR 7, then what is left of QR 30.",
   "steps": [
    "Draw a bar model. The whole is QR 30, Huda's money.",
    "Find the money spent: 2 × QR 7 = QR 14.",

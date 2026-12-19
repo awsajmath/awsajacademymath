@@ -232,8 +232,8 @@
   "goal": "We find: 5 × QR 3.29, then the change from QR 20.",
   "steps": [
    "Draw a bar model. The whole is QR 20, the money paid.",
-   "Find the cost: 5 × QR 3.29. Riyals: 5 × QR 3 = QR 15.",
-   "Dirhams: 5 × 29 dh = 145 dh, or QR 1.45. The cost is QR 16.45.",
+   "Riyals: 5 × QR 3 = QR 15. Dirhams: 5 × 29 dh = 145 dh.",
+   "Exchange 100 dh for QR 1. The cost is QR 16.45.",
    "Count up. Jump from QR 16.45 to QR 17: 55 dh.",
    "Jump from QR 17 to QR 20: QR 3.",
    "So the jumps make QR 3 and 55 dh. Saad gets QR 3.55 change."

@@ -426,3 +426,17 @@ The Duet session stopped on Tim's word. All work is on main (4c7732e543), includ
 - L6 454ba4dc93 merged (coordinates design check fixes; 157 problems: G3 62, G4 53, G5 42). Every coordinates problem has an entry that follows the new See it: 11 new entries (the claimed twins: g3-describe-position ido-0, ido-2, wedo-2; g3-describe-translation ido-2, youdo-4; g3-lines-of-symmetry warm-1; g4-draw-line-graphs pre-1; g4-read-and-plot ido-0; g4-translation ido-0; g5-the-first-quadrant ido-0; g5-translations ido-0), about 90 rewritten.
 - Faults 17-22 of /tmp/review-coord/REPORT.md: g5-reflections wedo-0 and youdo-1 say "straight down to the x-axis"; g4-translation ido-2 (and wedo-2, youdo-2, youdo-4, exit-1, g5-translations youdo-4) pick the top left vertex, as See it rings it; echo chunks "4 vertices, 4 new vertices." and "Same distance, other side."; multi-point reads stop at the counts and give the pairs only in the So line (10 entries); "across" in place of "along" everywhere (the dashed line keeps "along"); "Do not go up first." / "Not up first." removed; first-quadrant plots say "across"; no ", so" in a middle step; g4-translation-with-coordinates youdo-4 starts "x is 15 and y is 20" (no grid). Axis points keep their own lines.
 - Checks: all 157 entries: 2-6 steps, only the last starts with So, no mid so, echo 2-4 chunks of 7 words or fewer, no em dash or banned words, empty Exit keys carry a note. Only coordinates keys changed (checked against HEAD). JSON parses; chain.py 27 errors (as on HEAD, none in coordinates files); publish.py --check OK. Browser tests not run.
+
+## money-calculation spot-check fixes (19 Dec)
+- Applied all 15 faults from the Fable spot-check (33 entries in 17 files); no math or key changes.
+- Fault 1: g1-two-step-problems wedo-0 Why and goal (goal no longer gives QR 20).
+- Faults 2-7: two-step stories now keep part 1 and part 2 in separate steps ("Riyals: ... Dirhams: ...", then "Exchange 100 dh for QR 1. The cost is ..."); no more "or QR 1.45".
+- Faults 8-9: split the mixed step (g1-the-5-times-table youdo-6 now 5 steps, g3-12-times-table youdo-7 now 6).
+- Fault 10: G1 jump lines use the See it form "Jump from A to B: n."
+- Fault 11: decimal totals after an exchange join riyals and dirhams in the So line ("QR 7 and 50 dh is QR 7.50").
+- Fault 12: So lines no longer say the amount twice ("That is the change.").
+- Fault 13: goals say "then what is left of ..." in place of "− that".
+- Fault 14: kept column entries get short Why lines and "and there are 0 tens" for 100 − n.
+- Fault 15: g3-solve-problems-with-money youdo-2 ends "QR 5 and 0 dh" to match the card blank.
+- Choice cards (ruling C): kept compute-then-circle, no change.
+- Checks: JSON parses; rule script clean on all 169 money entries in steps (2 untouched Why lines in g3-calculate-with-money wedo-1/youdo-2 still have a mid "so"); chain.py 27 errors, same as before; publish.py --check OK. Browser tests not run (no browser here).

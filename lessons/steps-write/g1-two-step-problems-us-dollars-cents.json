@@ -103,8 +103,8 @@
   "steps": [
    "Draw a bar model. The whole is QR 1, the money paid.",
    "Add the prices: 36 dh + 25 dh = 61 dh. That is the total cost.",
-   "Count up from 61 dh. Jump 9 dh to 70 dh.",
-   "Jump 30 dh from 70 dh to QR 1.",
+   "Jump from 61 dh to 70 dh: 9 dh.",
+   "Jump from 70 dh to QR 1: 30 dh.",
    "So 9 dh + 30 dh = 39 dh. Ali gets 39 dh change."
   ],
   "why": "First we find the total cost. Then we count up to the money paid.",
@@ -245,14 +245,14 @@
   "answer": "QR 24 (83 − 22 = 61, 61 − 37 = 24)"
  },
  "wedo-0": {
-  "goal": "We find: QR 10 + QR 10, then QR 20 − QR 12.",
+  "goal": "We find: QR 10 + QR 10, then take away QR 12.",
   "steps": [
    "Add the notes: QR 10 + QR 10 = QR 20.",
    "Tariq spends QR 12. Draw a number line from QR 12 to QR 20.",
    "Jump from QR 12 to QR 20. Count on: 13, 14, 15, 16, 17, 18, 19, 20.",
    "So QR 20 − QR 12 = QR 8. Tariq has QR 8 now."
   ],
-  "why": "First we find the money spent. Then we count up to the money at the start.",
+  "why": "First we add the notes. Then we count up from the money spent.",
   "say": [
    "2 notes make QR 20.",
    "Count up from QR 12.",
@@ -265,8 +265,8 @@
   "steps": [
    "Draw a bar model. The whole is 80 dh.",
    "Add the money spent: 25 dh + 30 dh = 55 dh.",
-   "Count up from 55 dh. Jump 5 dh to 60 dh.",
-   "Jump 20 dh from 60 dh to 80 dh.",
+   "Jump from 55 dh to 60 dh: 5 dh.",
+   "Jump from 60 dh to 80 dh: 20 dh.",
    "So 5 dh + 20 dh = 25 dh. Circle b) 25 dh."
   ],
   "why": "First we find the money spent. Then we count up to the money at the start.",

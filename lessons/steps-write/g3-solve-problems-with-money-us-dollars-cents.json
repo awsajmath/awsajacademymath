@@ -149,7 +149,7 @@
    "Draw a number line from QR 6 and 40 dh to QR 10.",
    "Jump from QR 6 and 40 dh to QR 7: 60 dh.",
    "Jump from QR 7 to QR 10: QR 3.",
-   "So the jumps make QR 3 and 60 dh. Omar has QR 3 and 60 dh left."
+   "So the jumps make QR 3 and 60 dh. That is the money left."
   ],
   "why": "What is left is the gap from the money spent up to the money at the start.",
   "say": [
@@ -234,7 +234,7 @@
    "Multiply the riyals: 4 × QR 1 = QR 4.",
    "Multiply the dirhams: 4 × 25 dh = 100 dh.",
    "Exchange 100 dh for QR 1. Add it to the riyals.",
-   "So QR 4 + QR 1 = QR 5. 4 pencils cost QR 5."
+   "So QR 4 + QR 1 = QR 5. 4 pencils cost QR 5 and 0 dh."
   ],
   "why": "Each one costs the same. Equal parts mean we multiply.",
   "say": [

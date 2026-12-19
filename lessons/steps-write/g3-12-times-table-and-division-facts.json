@@ -358,7 +358,8 @@
   "steps": [
    "Draw a bar model. The whole is QR 50, the money paid.",
    "Find the cost: 3 × QR 12. Count in 12s: 12, 24, 36.",
-   "The cost is QR 36. Jump from QR 36 to QR 40: QR 4.",
+   "The cost is QR 36.",
+   "Jump from QR 36 to QR 40: QR 4.",
    "Jump from QR 40 to QR 50: QR 10.",
    "So QR 4 + QR 10 = QR 14. Ali gets QR 14 change."
   ],
