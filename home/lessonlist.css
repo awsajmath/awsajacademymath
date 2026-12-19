@@ -456,8 +456,6 @@
 .ll-trwrap{margin:14px 0 0}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .ll-tr{--tb:var(--paper)}}
 
-/* Answer key button (Tim 17 Dec): red outline, after Extra Practice */
-.ll-b.ll-akey{color:#B3261E;border:2px solid #B3261E;font-weight:800}
 
 /* the daily Number Fluency chip (approved mockup number-fluency/phase3-mockups/ideas/5-daily-chip): dark with a gold ring,
    right after Print; opens the lesson with the Number Fluency panel on This lesson's mix */
@@ -465,3 +463,38 @@
 .ll-b.ll-nf svg{color:#F6C96A}
 .ll-b.ll-nf:hover{background:#2A2420;filter:none}
 .ll-b.ll-nf:focus-visible{outline:3px solid #1F4E8C;outline-offset:4px}
+
+/* the standard lesson row (Tim, 19 Dec, mockup 07 B): every button stays, in three labeled groups. TEACH big (green PDF,
+   black Slides, white Fluency with the gold bolt); PRACTICE and HELP smaller outline buttons; the Answer key is purple (Key colour) */
+.ll-lb.ll-lb3{align-items:flex-end;gap:8px 0}
+.ll-g{display:inline-flex;flex-direction:column;gap:3px;padding:0 12px;border-left:2px solid var(--line)}
+.ll-g-teach{border-left:0;padding-left:0}
+.ll-lb3>:not(.ll-g){margin-right:12px}
+.ll-gl{font:700 10.5px/1 "JetBrains Mono",ui-monospace,monospace;letter-spacing:.14em;color:var(--ink-3)}
+.ll-gb{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.ll-g-practice .ll-b,.ll-g-help .ll-b{min-height:44px;padding:0 11px;font-size:15px;border-radius:10px;border-width:1.5px;gap:6px}
+.ll-g-practice .ll-b svg,.ll-g-help .ll-b svg{width:16px;height:16px}
+.ll-g-help .ll-mr{min-height:44px}
+.ll-g-help .ll-sup{border-left:0;padding-left:2px}
+.ll-lb3 .ll-b.ll-nf{background:var(--paper);color:var(--ink);border:1.5px solid var(--ink);box-shadow:none;margin:0}
+.ll-lb3 .ll-b.ll-nf svg{color:#B8860B}
+.ll-lb3 .ll-b.ll-nf:hover{background:#FFF4DC}
+.ll-b.ll-akey{color:#5B3FA8;border:2px solid #5B3FA8;font-weight:800}
+.ll-b.ll-akey:hover{background:#F1EDFB}
+@media (max-width:700px){
+  .ll-lb.ll-lb3{display:flex;flex-direction:column;align-items:stretch;gap:8px}
+  .ll-g,.ll-lb3>:not(.ll-g){margin-right:0}
+  .ll-gb{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+  .ll-gb .ll-b,.ll-gb .ll-mr{flex-direction:column;gap:2px;min-height:54px;padding:4px 2px;font-size:13.5px}
+  .ll-gb .ll-sup{grid-column:1/-1}
+}
+/* one line at 1440: compact PRACTICE and HELP (words only, like mockup 07 B), the support chips under the HELP label */
+.ll-lb.ll-lb3{flex:1 1 100%}
+.ll-g-teach .ll-b{padding:0 12px;font-size:16.5px}
+.ll-g-practice .ll-b,.ll-g-help .ll-b,.ll-g-help .ll-mr{padding:0 9px;font-size:14.5px}
+.ll-g-practice .ll-b svg,.ll-g-help .ll-mr span[aria-hidden]{display:none}
+.ll-g-help .ll-sup small{display:none}
+.ll-g-help .ll-sup .ll-sc{width:30px}
+.ll-g{padding:0 9px}.ll-g-teach{padding-left:0}.ll-gb{gap:5px}
+.ll-g-help .ll-sup{gap:3px}.ll-g-help .ll-sup .ll-sc{width:27px}
+.ll-g-teach .ll-b{padding:0 11px;font-size:16px}

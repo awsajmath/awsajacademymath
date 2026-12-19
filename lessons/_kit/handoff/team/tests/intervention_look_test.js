@@ -77,15 +77,16 @@ async function linkOk(href) {
     ok(st.cards.every(c => c.steps.every((n, i) => !i || n > c.steps[i - 1])), `${L}: lessons in chain order`);
     // every row's buttons
     const rows = await p.evaluate(() => [...document.querySelectorAll('.pw-body .ll-ls')].map(r => ({ id: r.dataset.lessonRow, none: !!r.querySelector('.ll-none'),
-      btns: [...r.querySelectorAll('.ll-lb > *:not(.awp-t):not(.ll-sup)')].map(x => (x.dataset.mrBtn !== undefined) ? 'More' : x.textContent.trim().replace(/ · coming$/, '')),
+      btns: [...r.querySelectorAll('.ll-lb .ll-gb > *:not(.awp-t):not(.ll-sup)')].map(x => (x.dataset.mrBtn !== undefined) ? 'More' : x.textContent.trim().replace(/ · coming$/, '')),
       bo: [...r.querySelectorAll('.pwl-bo a')].map(a => a.href) })));
     const built = rows.filter(r => !r.none);
     ok(built.length > 10, `${L}: ${built.length} lesson rows`);
     // Tim 17-18 Dec: Answer key (with the PDF) and the daily Fluency chip (on lessons with a fluency level, home/nf_index.json)
-    const want = btns => { const pdf = btns[0] === 'PDF', x = btns.filter(t => t !== 'PDF' && t !== 'Answer key' && t !== 'Fluency · 2 min');
-      return x.join(',') === 'Slides,Print,Group,HW,Extra Practice,More' && (pdf === btns.includes('Answer key')) && (!btns.includes('Fluency · 2 min') || btns[btns.indexOf('Print') + 1] === 'Fluency · 2 min'); };
+    // 19 Dec (mockup 07 B): TEACH (PDF, Slides, Fluency) · PRACTICE (Print, HW, Extra Practice, Answer key) · HELP (Group, More resources)
+    const want = btns => { const pdf = btns[0] === 'PDF', x = btns.filter(t => t !== 'PDF' && t !== 'Answer key' && t !== 'Fluency');
+      return x.join(',') === 'Slides,Print,HW,Extra Practice,Group,More' && (pdf === btns.includes('Answer key')) && (!btns.includes('Fluency') || btns[btns.indexOf('Slides') + 1] === 'Fluency'); };
     const badRows = built.filter(r => !want(r.btns));
-    ok(!badRows.length, `${L}: every row has PDF, Slides, Print, Group, HW, Extra Practice and More resources, in that order (${badRows.slice(0, 2).map(r => r.id + ':' + r.btns.join('|')).join('; ')})`);
+    ok(!badRows.length, `${L}: every row has PDF, Slides, Fluency | Print, HW, Extra Practice, Answer key | Group, More resources, in that order (${badRows.slice(0, 2).map(r => r.id + ':' + r.btns.join('|')).join('; ')})`);
     // click every link button: a capturing listener records where it goes (and stops the new tab), then the link is checked
     await p.evaluate(() => { window.__went = []; window.__goCap = e => { const a = e.target.closest('a'); if (a && a.closest('.pw-ladder')) { window.__went.push(a.href); e.preventDefault(); } }; document.addEventListener('click', window.__goCap, true); });
     const nA = await p.evaluate(() => { const as = [...document.querySelectorAll('.pw-ladder a')]; as.forEach(a => a.click()); return as.length; });

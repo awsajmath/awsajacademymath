@@ -984,7 +984,7 @@ const MA_ROW_BTNS = [
   ["print", "Print", "print", cl => cl.path + "#print", "Print: tick the parts you want, then print or save as PDF"],
   // the daily Number Fluency chip (approved mockup number-fluency/phase3-mockups/ideas/5-daily-chip): opens the lesson with the
   // Number Fluency panel on This lesson's mix (?nf=1, lessons/player/numfluency.js); lessons without a level: home/nf_index.json
-  ["nf", "Fluency · 2 min", "zap", cl => cl.path + "?nf=1#slides", "Number Fluency: a 2 minute class round of this lesson's facts (This lesson's mix)"],
+  ["nf", "Fluency", "zap", cl => cl.path + "?nf=1#slides", "Number Fluency: a 2 minute class round of this lesson's facts (This lesson's mix)"],
   ["group", "Group", "group", cl => cl.path + "group.html", "Group view: one page for the adult leading one group"],
   ["hw", "HW", "sheet", null, "Homework: this lesson's homework paper, in the player"],
   // Tim 17 Dec: the answer key (lessons/player/sheetkey.js): the sheet with answers in red, then Extra Practice and HW keys
@@ -1161,6 +1161,14 @@ function maRowBtns(cl, only) {
     : k === "nf" ? h(MaNfBtn, { key: k, cl, label, href, title })
     : h("a", { key: k, className: "ll-b" + (pri ? " pri" : "") + (k === "sheet" ? " ll-pdf" : k === "key" ? " ll-akey" : ""), href: href(cl), target: "_blank", rel: "noreferrer", ["data-" + (k === "group" ? "group-view" : k + "-lesson")]: cl.path, title }, h(MaIc, { n: icon, s: 18 }), label));
 }
+// the standard lesson row's buttons in three labeled groups (Tim, 19 Dec, mockup 07 B): TEACH (PDF, Slides, Fluency) ·
+// PRACTICE (Print, HW, Extra Practice, Answer key) · HELP (Group, More resources, the support lessons). Every button stays.
+function maRowGroups(cl, more, chips) {
+  const h = React.createElement, G = (k, label, kids) => h("span", { key: k, className: "ll-g ll-g-" + k, role: "group", "aria-label": label },
+    h("small", { className: "ll-gl", "aria-hidden": "true" }, label.toUpperCase()), h("span", { className: "ll-gb" }, ...kids.filter(Boolean)));
+  return [G("teach", "Teach", maRowBtns(cl, ["sheet", "open", "nf"])), G("practice", "Practice", maRowBtns(cl, ["print", "hw", "key"])),
+    G("help", "Help", maRowBtns(cl, ["group"]).concat([more, chips]))];
+}
 // one More resources panel open at a time, site wide
 let MA_MR_N = 0;
 function useMaMrOpen() {
@@ -1184,8 +1192,7 @@ function MaLessonRow({ gid, st, cl, meta, lead, attrs, noSup }) {
   return h(React.Fragment, null,
     h("div", Object.assign({ className: cls }, a),
       h("div", { className: "t" }, h("b", null, st.n), meta && meta.length !== 0 ? h("small", null, ...[].concat(meta)) : null),
-      h("div", { className: "ll-lb" }, lead || null, ...(cl ? maRowBtns(cl) : [h("span", { key: "nb", className: "ll-none" }, "Not built yet")]),
-        maMrBtn(mr, () => setMr(!mr)), chips)),
+      h("div", { className: "ll-lb ll-lb3" }, lead || null, ...(cl ? maRowGroups(cl, maMrBtn(mr, () => setMr(!mr)), chips) : [h("span", { key: "nb", className: "ll-none" }, "Not built yet"), maMrBtn(mr, () => setMr(!mr)), chips]))),
     mr ? h(MaMoreRes, { gid: st.g || gid, st, chain, sl, onClose: () => setMr(false) }) : null,
     spop ? h(MaSupPop, { at: spop.at, g: spop.g, s2: spop.s2, t: spop.t, onClose: () => setSpop(null) }) : null);
 }
@@ -1194,7 +1201,7 @@ function MaSupPop({ at, g, s2, t, onClose }) {
   const h = React.createElement, sup = useMaSup(), cl = maClBySlug(s2), chain = (sup && sup[s2]) || [], [mr, setMr] = React.useState(false);
   return h(MaGlancePop, { at, cls: "ll-suppop" + (mr ? " wide" : ""), kicker: "Support lesson · " + (MA_SUP_NM[g] || g), title: t, onClose },
     h("div", { className: "ll-ls ll-sprow", "data-support-row": s2 },
-      h("div", { className: "ll-lb" }, ...maRowBtns(cl), maMrBtn(mr, () => setMr(!mr)))),
+      h("div", { className: "ll-lb ll-lb3" }, ...maRowGroups(cl, maMrBtn(mr, () => setMr(!mr)), null))),
     mr ? h(MaMoreRes, { gid: g, st: { n: t, g }, chain, sl: s2, onClose: () => setMr(false) }) : null);
 }
 function MaGradeLessons({ grade }) {
