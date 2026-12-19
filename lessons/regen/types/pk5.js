@@ -11,6 +11,8 @@
  *                'you' (... Draw more cubes for you.), 'fewer' (Omar has 7 counters. Draw fewer counters.),
  *                'moredots' (Draw a group with more dots than this group.), 'same' (Draw the same amount of balls.),
  *                'dice' (Draw the same number of dots as the dice.).                                             PK K
+ *   pk_lunch     A lunch set (a sandwich, an apple and a drink): params.q 'pick' (Circle the lunch box that is a set.,
+ *                2 or 3 boxes) or 'is' (Is this a lunch set? Yes or No).                                          PK
  *   pk_drawfor   Draw it for a set: params.q 'cake' (Draw 5 candles on the cake.), 'each' (Draw 1 worm for each bird.
  *                / Draw 1 ball for each cat.), 'story' (There are 7 cars. Draw 7 counters. A ten frame to fill.)  PK K
  *
@@ -334,6 +336,93 @@
       }
       return { prompt: prompt, frame: '', picture: dfPic(v, P, false), ans: [], steps: steps, mistake: mistake,
         meta: { keyPicture: dfPic(v, P, true), check: 'teacher', answerText: txt, checkNote: 'Teacher check: ' + txt + '.', max: n } };
+    }
+  });
+
+
+  // ======================================================================== pk_lunch (a lunch set: a sandwich, an apple and a drink)
+  // params.q 'pick': Circle the lunch box that is a set. (2 or 3 boxes; the others are real mistakes: a toy in place of
+  // food, a thing missing, 2 of one thing and none of another); 'is': Is this a lunch set? (Yes or No, one box).
+  // Tiers: 2 boxes, a thing missing | 2 boxes, a toy in place of food (the lessons' own) | 2 boxes, 2 of one thing |
+  // 3 boxes (2 on top, 1 below), a toy and a missing thing | 3 boxes, a toy and 2 of one thing.
+  var LS_TIERS = [{ k: 2, w: ['miss'] }, { k: 2, w: ['toy'] }, { k: 2, w: ['double'] }, { k: 3, w: ['toy', 'miss'] }, { k: 3, w: ['toy', 'double'] }];
+  var LS_SET = ['sandwich', 'apple', 'drink'], LS_TOYS = ['ball', 'pencil', 'car'];
+  function sandwich(cx, cy) {
+    return '<g data-item="sandwich"><polygon points="' + (cx - 30) + ',' + (cy + 22) + ' ' + (cx + 30) + ',' + (cy + 22) + ' ' + cx + ',' + (cy - 28) + '" fill="#d9a35b" stroke="' + INK + '" stroke-width="2" stroke-linejoin="round"/>' +
+      '<polygon points="' + (cx - 22) + ',' + (cy + 17) + ' ' + (cx + 22) + ',' + (cy + 17) + ' ' + cx + ',' + (cy - 19) + '" fill="#fbe7c0"/>' +
+      '<path d="M' + (cx - 18) + ' ' + (cy + 8) + ' q9 -6 18 0 t18 0" fill="none" stroke="#3f9b3a" stroke-width="4" stroke-linecap="round"/></g>';
+  }
+  function drink(cx, cy) {
+    return '<g data-item="drink"><rect x="' + (cx - 18) + '" y="' + (cy - 22) + '" width="36" height="48" rx="4" fill="#f59f2a" stroke="' + INK + '" stroke-width="2"/>' +
+      '<rect x="' + (cx - 12) + '" y="' + (cy - 8) + '" width="24" height="18" rx="3" fill="#fff3c4"/>' +
+      '<path d="M' + (cx + 6) + ' ' + (cy - 22) + ' L' + (cx + 10) + ' ' + (cy - 38) + ' L' + (cx + 20) + ' ' + (cy - 40) + '" fill="none" stroke="#2f6fbd" stroke-width="4" stroke-linecap="round"/></g>';
+  }
+  function lsItem(kind, cx, cy) {
+    if (kind === 'sandwich') return sandwich(cx, cy);
+    if (kind === 'drink') return drink(cx, cy);
+    return '<g data-item="' + kind + '">' + Regen.drawObj(kind, cx, cy, 58, 1) + '</g>';
+  }
+  // one lunch box at x0, the things inside in a row
+  function lunchBox(x0, items, set, label) {
+    var w = 250, body = '<g data-set="' + set + '">';
+    body += '<path d="M' + (x0 + w / 2 - 34) + ' 30 v-14 a10 10 0 0 1 10 -10 h48 a10 10 0 0 1 10 10 v14" fill="none" stroke="#6d4c41" stroke-width="6"/>';
+    body += '<rect x="' + x0 + '" y="30" width="' + w + '" height="104" rx="16" fill="#e3f2fd" stroke="' + INK + '" stroke-width="2.5"/>';
+    items.forEach(function (it, i) { body += lsItem(it, x0 + w / 2 + (i - (items.length - 1) / 2) * 76, 84); });
+    body += '</g>';
+    if (label) body += '<text x="' + (x0 + w / 2) + '" y="164" text-anchor="middle" font-size="24" font-weight="700" font-family="Andika, sans-serif" fill="#1F4E8C">' + label + '</text>';
+    return body;
+  }
+  function lsWrong(r, kind) {
+    var a = shuffle(r, LS_SET.slice());
+    if (kind === 'toy') { a[ri(r, 0, 2)] = pick(r, LS_TOYS); return a; }
+    if (kind === 'miss') return a.slice(0, 2);
+    var keep = a.slice(0, 2); return shuffle(r, [keep[0], keep[0], keep[1]]);   // double: 2 of one thing, none of another
+  }
+  function lsWhy(items) {
+    var toy = items.filter(function (x) { return LS_SET.indexOf(x) < 0; })[0], missing = LS_SET.filter(function (x) { return items.indexOf(x) < 0; });
+    var dbl = LS_SET.filter(function (x) { return items.filter(function (y) { return y === x; }).length > 1; })[0];
+    var an = function (x) { return (/^[aeiou]/.test(x) ? 'an ' : 'a ') + x; };
+    if (toy) return 'it has ' + an(toy) + ', not ' + an(missing[0]);
+    if (dbl) return 'it has 2 ' + (dbl === 'sandwich' ? 'sandwiches' : dbl + 's') + ' and no ' + missing[0];
+    return 'it has no ' + missing[0];
+  }
+  Regen.register('pk_lunch', {
+    label: 'A lunch set: circle the set, is it a set?', grades: ['PK'], defaults: {},
+    tiers: function () { return LS_TIERS; },
+    defaultTier: function () { return 1; },
+    pick: function (r, t, P) {
+      if (P.q === 'is') {
+        var truth = r() < 0.5;
+        return { boxes: [truth ? shuffle(r, LS_SET.slice()) : lsWrong(r, pick(r, t.w))], right: truth ? 0 : 1 };
+      }
+      var k = t.k, right = ri(r, 0, k - 1), wr = shuffle(r, t.w.slice()), boxes = [];
+      for (var i = 0, j = 0; i < k; i++) boxes.push(i === right ? shuffle(r, LS_SET.slice()) : lsWrong(r, wr[j++ % wr.length]));
+      return { boxes: boxes, right: right };
+    },
+    build: function (v, P) {
+      var k = v.boxes.length, W = Math.min(k, 2) * 250 + (Math.min(k, 2) - 1) * 30 + 8, H = k > 2 ? 300 : 144, body = '';
+      var names = k === 1 ? [] : k === 2 ? ['the lunch box on the left', 'the lunch box on the right'] : ['the top left lunch box', 'the top right lunch box', 'the bottom lunch box'];
+      var at = function (i) { return i < 2 ? [4 + i * 280, 0] : [4 + 140, 156]; };
+      v.boxes.forEach(function (b, i) { var a = at(i); body += '<g transform="translate(' + a[0] + ' ' + a[1] + ')">' + lunchBox(0, b, i, '') + '</g>'; });
+      var pic = svgWrap(W, H, body, 'lunch boxes'), steps;
+      if (P.q === 'is') {
+        var isSet = v.right === 0, why = lsWhy(v.boxes[0]), items = ['Yes', 'No'];
+        steps = [{ text: 'A lunch set: a sandwich, an apple, a drink.', change: 'sandwich, apple, drink', say: 'One of each thing.' },
+          { text: 'Look in the lunch box.', change: isSet ? 'one of each' : why, say: isSet ? 'It has a sandwich, an apple and a drink.' : 'Look: ' + why + '.' },
+          { text: 'So the answer is ' + items[v.right] + '.', change: items[v.right], say: 'Circle ' + items[v.right] + '.' }];
+        var whyc = isSet ? ['', 'it has a sandwich, an apple and a drink'] : [why, ''];
+        return { prompt: 'Is this a lunch set? Circle Yes or No.', frame: '', picture: pic, ans: [items[v.right]], steps: steps,
+          mistake: items.map(function (x, i) { return i === v.right ? '' : x + ' = ' + whyc[i]; }).filter(Boolean).join('; ') + '.',
+          choices: { style: 'circle', items: items, right: v.right, why: whyc }, meta: { max: 3 } };
+      }
+      var whys = v.boxes.map(function (b, i) { return i === v.right ? '' : lsWhy(b); });
+      steps = [{ text: 'A lunch set: a sandwich, an apple, a drink.', change: 'sandwich, apple, drink', say: 'One of each thing.' },
+        { text: 'Check each lunch box.', change: whys.filter(Boolean).join('; '), say: 'Is something missing? Is something not food?' },
+        { text: 'Circle the lunch set.', change: 'circle ' + names[v.right], say: 'Circle ' + names[v.right] + '.' }];
+      var ka = at(v.right), key = svgWrap(W, H, body + '<rect data-key="1" x="' + (ka[0] - 3) + '" y="' + (ka[1] + 2) + '" width="256" height="140" rx="22" fill="none" stroke="#d62828" stroke-width="5"/>', 'lunch boxes');
+      return { prompt: 'Circle the lunch box that is a set.', frame: '', picture: pic, ans: [names[v.right]], steps: steps,
+        mistake: whys.map(function (w, i) { return w ? names[i] + ': ' + w : ''; }).filter(Boolean).join('; ') + '.',
+        choices: { style: 'picture', items: names, right: v.right, why: whys }, meta: { keyPicture: key, max: k } };
     }
   });
 

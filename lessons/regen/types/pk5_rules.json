@@ -2,6 +2,15 @@
  "note": "regen-80 round 7 (19 Dec): CPV rules for types/pk5.js (pk_fingers, pk_drawcmp, pk_drawfor) and more wordings for older types.",
  "rules": [
  {
+  "type": "pk_lunch",
+  "match": "^Circle the lunch box that is a set\\. \\|$",
+  "grades": "PK",
+  "answer": "^the (?:first|second) lunch box \\(sandwich, apple, drink\\)$",
+  "params": {"q": "pick"},
+  "nparam": "x",
+  "note": "regen-80 round 7: 2 lunch boxes, one is the set (a sandwich, an apple and a drink)"
+ },
+ {
   "type": "pk_fingers",
   "match": "^\\| Show how many dots\\. Do not count\\. \\[PIC\\]$",
   "grades": "PK",

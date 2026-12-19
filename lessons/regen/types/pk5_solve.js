@@ -52,6 +52,28 @@ module.exports = {
       return { answer: [String(want)], score: [f] };
     },
 
+    pk_lunch(p, H) {
+      // each box: <g data-set="i"> ... the things inside, <g data-item="kind">
+      const boxes = [];
+      for (let i = 0; i < 4; i++) {
+        const g = part(p.picture.replace('<g data-set="' + i + '"', '<g data-part="box' + i + '"'), 'box' + i);
+        if (g == null) break;
+        boxes.push([...g.matchAll(/data-item="(\w+)"/g)].map((m) => m[1]));
+      }
+      const SET = ['sandwich', 'apple', 'drink'];
+      const isSet = (b) => b.length === 3 && SET.every((x) => b.filter((y) => y === x).length === 1);
+      H.ok(boxes.length >= 1 && boxes.every((b) => b.length >= 2 && b.length <= 3), 'pk_lunch: lunch boxes with 2 or 3 things');
+      if (/^Is this a lunch set\? Circle Yes or No\.$/.test(p.prompt)) {
+        H.ok(boxes.length === 1, 'pk_lunch: one lunch box');
+        const want = isSet(boxes[0]) ? 'Yes' : 'No';
+        return { answer: [want], correct: p.choices.items.map((x, i) => (x === want ? i : -1)).filter((i) => i >= 0), score: [1, 0] };
+      }
+      H.ok(p.prompt === 'Circle the lunch box that is a set.' && boxes.length === p.choices.items.length, 'pk_lunch: the question; one name for each box');
+      const correct = boxes.map((b, i) => (isSet(b) ? i : -1)).filter((i) => i >= 0);
+      const kinds = boxes.filter((b) => !isSet(b)).map((b) => (b.length === 2 ? 0 : b.some((x) => SET.indexOf(x) < 0) ? 1 : 2));
+      return { answer: [p.choices.items[correct[0]]], correct, score: [boxes.length, Math.max.apply(null, kinds)] };
+    },
+
     pk_drawcmp(p, H) {
       const pr = p.prompt, key = p.meta.keyPicture;
       const giv = part(p.picture, 'given'), n = cnt(giv, 'thing'), m = cnt(part(key, 'drawn'), 'thing');
@@ -98,6 +120,7 @@ module.exports = {
     pk_fingers: [{ ask: 'show' }, { ask: 'show', obj: 'candles', q: 'how' }, { ask: 'show', q: 'countnum' }, { ask: 'show', obj: 'cars', q: 'countme' }, { ask: 'show', q: 'howmany' }, { ask: 'show', obj: 'cubes', q: 'num' }, { ask: 'show', q: 'flash' }, { ask: 'show', q: 'flashhow' }, { ask: 'show', q: 'flashq', lay: 'frame' },
       { ask: 'count', form: 'circle' }, { ask: 'count', form: 'circle', q: 'all' }, { ask: 'count', form: 'circle', q: 'how' }, { ask: 'fold' }],
     pk_drawcmp: [{ q: 'more' }, { q: 'you' }, { q: 'fewer' }, { q: 'moredots' }, { q: 'same' }, { q: 'dice' }, { q: 'more', obj: 'cubes' }, { q: 'fewer', obj: 'counters' }],
+    pk_lunch: [{ q: 'pick' }],
     pk_drawfor: [{ q: 'cake' }, { q: 'each', pair: 'bird' }, { q: 'each', pair: 'cat' }, { q: 'story', obj: 'cars' }, { q: 'story', obj: 'candies', lead2: 'has' }]
   }
 };
