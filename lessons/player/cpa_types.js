@@ -8079,6 +8079,354 @@
 
   /* ==== TYPES 1-10 of the 19 Dec phase (Tim's main project): new T.push blocks go ABOVE this line ==== */
 
+  /* ---------------------------------------------------------------- compare-small: compare and order numbers to 20 (more, fewer, same, <, >), K-G5
+     Make it follows the card: cube towers side by side (default), rows of cubes lined up from the left (the card says row), or
+     ten frames (the card says ten frame; a full frame is 1 ten). See it: two rows of dots lined up, a line from each dot to a
+     partner, the dots with no partner ringed in gold; or a number line when the card uses a line or a track ("further along").
+     Kinds: sym (<, > or =), words (circle the words), gtl (greater than or less than?), pick (circle the greater number),
+     order (3 or 4 numbers), story (Noor has 6. Rami has 4. Circle the word.), groups (towers, rows or boxes on the card's own
+     picture, counted from the picture), tf (“7 > 4.” True or False). The answer key is never read; the last step says the task. */
+  const CS_W = { zero: 0, one: 1, two: 2, three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8, nine: 9, ten: 10, eleven: 11, twelve: 12, thirteen: 13, fourteen: 14, fifteen: 15, sixteen: 16, seventeen: 17, eighteen: 18, nineteen: 19, twenty: 20 };
+  const CS_N = '(\\d{1,2}|zero|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty)';
+  const CS_NX = CS_N.replace('(', '(?:');
+  const CS_COL = [RED, BLUE, '#2E7D32', GOLD];
+  const CS_TINT = { [RED]: '#FDECEC', [BLUE]: '#E8F0FB', '#2E7D32': '#E7F4E8', [GOLD]: '#FFF6DA' };
+  function csTok(s) {   // a number to 20 as {v, s}: "7", "seven", "Twenty"
+    s = String(s).trim(); const w = s.toLowerCase();
+    if (/^\d{1,2}$/.test(s)) { const v = +s; return v <= 20 && !(s.length > 1 && s[0] === '0') ? { v, s, word: false } : null; }
+    return CS_W[w] != null ? { v: CS_W[w], s: w, word: true } : null;
+  }
+  const csList = a => a.length <= 1 ? a.join('') : a.length === 2 ? `${a[0]} and ${a[1]}` : `${a.slice(0, -1).join(', ')} and ${a[a.length - 1]}`;
+  const csPl = (n, w, ws) => `${n} ${n === 1 ? w : (ws || w + 's')}`;
+  // cube towers standing on one floor. o.match: dashed match lines at the shorter towers' tops and the extra cubes ringed;
+  // o.nums: number boxes under the towers; o.labs: names or letters under them; o.ten: cubes past 10 in a lighter shade
+  function csTowers(vals, o) {
+    o = o || {}; const mx = Math.max(1, ...vals), s = Math.min(34, Math.floor(300 / mx)), gap = vals.length > 2 ? 110 : 150, W = 60 + vals.length * gap;
+    const floor = 20 + mx * s + 6, H = floor + (o.nums ? 64 : 14) + (o.labs ? 34 : 0), mn = Math.min(...vals);
+    let sv = `<line x1="16" x2="${W - 16}" y1="${floor}" y2="${floor}" stroke="${INK}" stroke-width="3"/>`;
+    vals.forEach((n, i) => { const x = 30 + gap / 2 + i * gap - s / 2, col = o.cols ? o.cols[i] : CS_COL[i];
+      for (let k = 0; k < n; k++) { const y = floor - 3 - (k + 1) * s, lite = o.ten && k >= 10;
+        sv += `<rect x="${x}" y="${y}" width="${s}" height="${s}" fill="${lite ? CS_TINT[col] : col}" stroke="${lite ? col : INK}" stroke-width="${lite ? 2.4 : 1.6}"/>`; }
+      if (o.match && n > mn) { const top = floor - 3 - n * s, low = floor - 3 - mn * s;
+        sv += `<rect x="${x - 6}" y="${top - 6}" width="${s + 12}" height="${low - top + 12}" rx="10" fill="none" stroke="${GOLD}" stroke-width="4"/>`; }
+      if (o.nums) sv += box(x + s / 2, floor + 34, o.nums[i], col);
+      if (o.labs && o.labs[i]) sv += txt(x + s / 2, floor + (o.nums ? 64 : 14) + 16, o.labs[i], { size: 22, w: 700 });
+    });
+    if (o.match && vals.length >= 2) { const y = floor - 3 - mn * s; sv += `<line x1="24" x2="${W - 24}" y1="${y}" y2="${y}" stroke="${GOLD}" stroke-width="2.4" stroke-dasharray="7 5"/>`; }
+    return svg(W, H, sv);
+  }
+  // rows: dots (See it) or cubes (Make it, o.cubes), one row per number, lined up from the left, a gap after every 5.
+  // o.match: a line from each dot to its partner in the next row, the dots with no partner ringed; o.nums / o.labs at the left
+  function csRows(vals, o) {
+    o = o || {}; const mx = Math.max(1, ...vals), sp = mx > 15 ? 26 : 32, r = o.cubes ? sp / 2 - 2 : sp / 2 - 4, rh = 62;
+    const X0 = (o.nums || o.labs) ? 110 : 24, xs = k => X0 + k * sp + Math.floor(k / 5) * 8 + sp / 2, W = xs(mx - 1) + sp / 2 + 30, H = 14 + vals.length * rh + 6;
+    const mn = Math.min(...vals); let sv = '';
+    vals.forEach((n, i) => { const y = 14 + i * rh + rh / 2, col = o.cols ? o.cols[i] : CS_COL[i];
+      if (o.nums) sv += box(X0 - 52, y, o.nums[i], col);
+      else if (o.labs && o.labs[i]) sv += txt(X0 - 20, y + 1, o.labs[i], { size: 22, w: 700, anchor: 'end' });
+      for (let k = 0; k < n; k++) { const cx = xs(k);
+        sv += o.cubes ? `<rect x="${cx - r}" y="${y - r}" width="${2 * r}" height="${2 * r}" fill="${col}" stroke="${INK}" stroke-width="1.6"/>`
+          : `<circle cx="${cx}" cy="${y}" r="${r}" fill="${col}" stroke="${INK}" stroke-width="1.4"/>`; }
+      if (o.match && i + 1 < vals.length) { const m = Math.min(n, vals[i + 1]); for (let k = 0; k < m; k++) sv += `<line x1="${xs(k)}" x2="${xs(k)}" y1="${y + r + 2}" y2="${y + rh - r - 2}" stroke="#5F6B7A" stroke-width="2.4"/>`; }
+      if (o.match && n > mn && vals.length === 2) { const x1 = xs(mn) - r - 6, x2 = xs(n - 1) + r + 6;
+        sv += `<rect x="${x1}" y="${y - r - 7}" width="${x2 - x1}" height="${2 * r + 14}" rx="${r + 7}" fill="none" stroke="${GOLD}" stroke-width="4"/>`; }
+    });
+    return svg(Math.max(W, 200), H, sv);
+  }
+  // ten frames: one line per number (1 or 2 frames), the number in a box at the left. o.ring 'tens' | 'ones': a gold ring round
+  // the full frames or the ones frames; o.match: the counters of the bigger number past the smaller one ringed (numbers to 10)
+  function csFrames(vals, o) {
+    o = o || {}; const two = vals.some(v => v > 10), FX = 110, fw = 5 * C, gap = 24, rh = 2 * C + 22, W = FX + (two ? 2 * fw + gap : fw) + 20, H = 14 + vals.length * rh;
+    const mn = Math.min(...vals); let sv = '';
+    vals.forEach((n, i) => { const y = 14 + i * rh, col = o.cols ? o.cols[i] : CS_COL[i];
+      sv += o.labs ? txt(FX - 14, y + C, o.labs[i], { size: 22, w: 700, anchor: 'end' }) : box(FX - 52, y + C, o.nums ? o.nums[i] : n, col);
+      const nf = two ? 2 : 1;
+      for (let f = 0; f < nf; f++) { const fx = FX + f * (fw + gap), base = f * 10;
+        sv += frame(fx, y, k => base + k < n ? { c: col, ring: o.match && vals.length === 2 && !two && base + k >= mn } : null); }
+      if (o.ring === 'tens' && n >= 10) sv += `<rect x="${FX - 6}" y="${y - 6}" width="${fw + 12}" height="${2 * C + 12}" rx="12" fill="none" stroke="${GOLD}" stroke-width="4"/>`;
+      if (o.ring === 'ones' && two) { const fx = n >= 10 ? FX + fw + gap : FX; sv += `<rect x="${fx - 6}" y="${y - 6}" width="${fw + 12}" height="${2 * C + 12}" rx="12" fill="none" stroke="${GOLD}" stroke-width="4"/>`; }
+    });
+    return svg(W, H, sv);
+  }
+  // a number line lo..hi, a tick for every number; the given numbers ringed in their colors, numbers big enough to read
+  function csLine(vals, lo, hi) {
+    const W = 660, x0 = 36, st = (W - 2 * x0) / (hi - lo), X = n => x0 + (n - lo) * st, Y = 30, fs = st >= 40 ? 24 : 19, rr = Math.min(st / 2 + 1, 19);
+    let sv = `<line x1="${x0 - 18}" x2="${W - x0 + 18}" y1="${Y}" y2="${Y}" stroke="${INK}" stroke-width="3"/>`;
+    for (let n = lo; n <= hi; n++) { const i = vals.indexOf(n), col = i >= 0 ? CS_COL[i] : null;
+      sv += `<line x1="${X(n)}" x2="${X(n)}" y1="${Y - 9}" y2="${Y + 9}" stroke="${INK}" stroke-width="2"/>`;
+      if (col) sv += `<circle cx="${X(n)}" cy="${Y + 32}" r="${rr}" fill="${CS_TINT[col]}" stroke="${col}" stroke-width="3"/>`;
+      sv += txt(X(n), Y + 33, n, { size: col ? fs + 1 : fs, w: col ? 800 : 500, fill: col || '#444' }); }
+    return svg(W, Y + 60, sv);
+  }
+  // every drawn shape of the card's one picture, in the outer svg's frame: {t, fill, b, w, h, cx, cy, rx}
+  function csShapes(el) {
+    const svgs = el && el.querySelectorAll ? [...el.querySelectorAll('svg')].filter(x => !(x.closest && x.closest('.cpa-pill, .cpa-chips, .ps-layer, .answer, button, .pm')) && !(x.parentElement && x.parentElement.closest && x.parentElement.closest('svg'))) : [];
+    if (svgs.length !== 1) return [];
+    const S = svgs[0], out = [];
+    S.querySelectorAll('rect, circle, ellipse, polygon, path, text').forEach(e => {
+      if (e.closest('defs, marker, clipPath, mask, pattern')) return;
+      const t = e.tagName.toLowerCase(), A = k => parseFloat(e.getAttribute(k)) || 0; let b = null;
+      if (t === 'rect') b = [A('x'), A('y'), A('x') + A('width'), A('y') + A('height')];
+      else if (t === 'text') b = [A('x'), A('y'), A('x'), A('y')];
+      else if (t === 'circle') b = [A('cx') - A('r'), A('cy') - A('r'), A('cx') + A('r'), A('cy') + A('r')];
+      else if (t === 'ellipse') b = [A('cx') - A('rx'), A('cy') - A('ry'), A('cx') + A('rx'), A('cy') + A('ry')];
+      else if (t === 'path') b = coPathBox(e.getAttribute('d'));
+      else { const v = String(e.getAttribute('points') || '').trim().split(/[\s,]+/).map(Number).filter(z => !isNaN(z)); if (v.length >= 4) { const xs = v.filter((_, k) => k % 2 === 0), ys = v.filter((_, k) => k % 2); b = [Math.min(...xs), Math.min(...ys), Math.max(...xs), Math.max(...ys)]; } }
+      if (!b || !b.every(z => isFinite(z))) return;
+      for (let q = e.parentElement; q && q !== S; q = q.parentElement) {
+        const tg = q.tagName.toLowerCase(); let ox = 0, oy = 0, sx = 1, sy = 1;
+        if (tg === 'svg') { const v = String(q.getAttribute('viewBox') || '').trim().split(/[\s,]+/).map(Number), qw = parseFloat(q.getAttribute('width')), qh = parseFloat(q.getAttribute('height'));
+          ox = parseFloat(q.getAttribute('x')) || 0; oy = parseFloat(q.getAttribute('y')) || 0; if (v.length === 4 && qw && qh) { sx = qw / v[2]; sy = qh / v[3]; ox -= v[0] * sx; oy -= v[1] * sy; } }
+        else { const tr = String(q.getAttribute('transform') || ''), m1 = /translate\(\s*([-\d.]+)[\s,]*([-\d.]*)\s*\)/.exec(tr), m2 = /scale\(\s*([-\d.]+)[\s,]*([-\d.]*)\s*\)/.exec(tr);
+          if (/rotate|matrix|skew/.test(tr)) return; if (m2) { sx = +m2[1]; sy = m2[2] ? +m2[2] : sx; } if (m1) { ox = +m1[1]; oy = +(m1[2] || 0); } }
+        b = [b[0] * sx + ox, b[1] * sy + oy, b[2] * sx + ox, b[3] * sy + oy];
+      }
+      out.push({ t, fill: e.getAttribute('fill') || '#000', b, w: b[2] - b[0], h: b[3] - b[1], cx: (b[0] + b[2]) / 2, cy: (b[1] + b[3]) / 2, rx: A('rx'), s: t === 'text' ? e.textContent.trim() : '' });
+    });
+    return out;
+  }
+  // the groups on the card's own picture: towers or trains of cubes, sets in boxes, rows of counters, ten frames, hoops.
+  // Returns {vals, labs, pic: 'tower' | 'train' | 'set'} or null. Each group must be clearly apart and countable.
+  function csGroups(el, want) {
+    const r = coRead(el), sh = csShapes(el);
+    const letters = sh.filter(z => z.t === 'text' && /^(?:[A-D]|[A-Za-z][a-z]{2,})$/.test(z.s)).map(z => ({ s: z.s, x: z.cx, y: z.cy }));
+    const labOf = b => { const L = letters.filter(z => z.x > b[0] - 30 && z.x < b[2] + 30 && z.y > b[1] - 40 && z.y < b[3] + 60).sort((p, q) => Math.hypot(p.x - (b[0] + b[2]) / 2, p.y - b[3]) - Math.hypot(q.x - (b[0] + b[2]) / 2, q.y - b[3]))[0]; return L ? L.s : ''; };
+    const done = gs => { if (gs.length < 2 || gs.length > 4 || gs.some(g => g.n < 0 || g.n > 20)) return null; const labs = gs.map(g => g.lab || ''); if (labs.some(Boolean) && (labs.some(l => !l) || new Set(labs).size < labs.length)) return null;
+      return { vals: gs.map(g => g.n), labs: labs.every(Boolean) ? labs : null, pic: gs.pic }; };
+    // sets in containers (boxes, plates): count the main shape in each
+    {
+      const cont = sh.filter(x => x.fill !== 'none' && ((x.t === 'rect' && x.w > 80 && x.h > 60 && x.rx > 4) || ((x.t === 'circle' || x.t === 'ellipse') && x.w > 90 && x.h > 90)));
+      const inB = (o, b) => o.cx > b[0] && o.cx < b[2] && o.cy > b[1] && o.cy < b[3];
+      const top = cont.filter(c => !cont.some(d => d !== c && inB(c, d.b)));
+      if (top.length >= 2 && top.length <= 4) {
+        const inner = sh.filter(x => !cont.includes(x) && x.w >= 10 && x.h >= 10 && x.fill !== 'none' && !coPlain(x.fill));
+        if (inner.some(x => !top.some(c => inB(x, c.b)))) return null;   // something outside every container
+        const cl = r ? (r.objs || []).map(o => ({ cx: o.x, cy: o.y, w: o.w, h: o.h })) : null;   // coRead's objects: touching shapes make one object (a car and its wheels)
+        const gs = top.map(c => { const cnt = {}; inner.filter(x => inB(x, c.b)).forEach(x => { const k = `${x.t}|${Math.round(x.w / 3)}x${Math.round(x.h / 3)}|${x.fill}`; cnt[k] = (cnt[k] || 0) + 1; });
+          let n = Object.values(cnt).sort((p, q) => q - p)[0] || 0;
+          const mine = cl ? cl.filter(o => inB(o, c.b) && o.w < c.w * .8) : [];
+          if (mine.length) { const ws = mine.map(o => o.w * o.h).sort((p, q) => p - q), md = ws[ws.length >> 1]; if (ws.every(a => a < md * 1.6 && a > md / 1.6) && mine.length <= n) n = mine.length; }   // like objects: count them (shapes with repeated parts, wheels)
+          return { n, lab: labOf(c.b), b: c.b }; })
+          .sort((p, q) => Math.abs(p.b[1] - q.b[1]) > 40 ? p.b[1] - q.b[1] : p.b[0] - q.b[0]);
+        if (gs.some(g => !g.n)) return null; gs.pic = 'set'; return done(gs);
+      }
+    }
+    if (!r) return null;
+    if (r.kind === 'frame') {
+      const nf = r.frames.map(f => f.filter(Boolean).length), names = want && want.names;
+      if (r.loose > (names ? names.length : 0) || r.frames.length < 2) return null;   // only the name tags may sit outside the frames
+      if (names && r.frames.length === 2 * names.length) {   // 2 frames for each name: the first one full when the number is past 10
+        const gs = names.map((nm, i) => ({ n: nf[2 * i] + nf[2 * i + 1], lab: nm })); if (names.some((_, i) => nf[2 * i + 1] && nf[2 * i] !== 10)) return null; gs.pic = 'frame'; return done(gs); }
+      if (r.frames.length > 4) return null; const gs = nf.map(n => ({ n })); gs.pic = 'set'; return done(gs); }
+    if (r.kind === 'hoops') { const gs = r.groups.map(g => ({ n: g.objs.length, lab: g.label })); gs.pic = 'set'; return done(gs); }
+    const objs = r.objs || [];
+    // towers or trains: each object is a stack of equal squares
+    const stack = o => { const a = Math.max(o.w, o.h) / Math.min(o.w, o.h), k = Math.round(a); return Math.abs(a - k) < .15 && k === o.n ? k : 0; };
+    if (objs.length >= 2 && objs.length <= 4 && objs.every(o => stack(o) || o.n === 1 && Math.abs(o.w - o.h) < 2)) {
+      const sz = Math.min(...objs.map(o => Math.min(o.w, o.h))); if (objs.some(o => Math.abs(Math.min(o.w, o.h) - sz) > 2)) return null;
+      const vert = objs.every(o => o.h >= o.w - 1), hor = objs.every(o => o.w >= o.h - 1); if (!vert && !hor) return null;
+      const gs = objs.slice().sort((p, q) => vert ? p.x - q.x : p.y - q.y).map(o => ({ n: Math.max(o.n, stack(o)), lab: labOf(o.b) })); gs.pic = vert ? 'tower' : 'train'; return done(gs);
+    }
+    if (r.kind === 'tray' || r.kind === 'set') {
+      // rows of like objects (counters): 2 or 3 rows, apart in y, objects of one size
+      if (objs.length >= 3 && r.kind === 'set') {
+        const ys = objs.map(o => o.y).sort((p, q) => p - q), hh = Math.max(...objs.map(o => o.h)), rows = [];
+        objs.slice().sort((p, q) => p.y - q.y).forEach(o => { const rw = rows.find(z => Math.abs(z.y - o.y) < hh * .6); if (rw) rw.o.push(o); else rows.push({ y: o.y, o: [o] }); });
+        if (rows.length >= 2 && rows.length <= 3 && rows.every((z, i) => !i || z.y - rows[i - 1].y > hh * 1.2) && ys.length === objs.length) {
+          const gs = rows.map(z => ({ n: z.o.length, lab: labOf([Math.min(...z.o.map(o => o.b[0])), Math.min(...z.o.map(o => o.b[1])), Math.max(...z.o.map(o => o.b[2])), Math.max(...z.o.map(o => o.b[3]))]) }));
+          // a row label sits at the row's start, not under it
+          const L = rows.map(z => { const x0 = Math.min(...z.o.map(o => o.b[0])); const t = letters.find(q => q.x < x0 && Math.abs(q.y - z.y) < hh); return t ? t.s : ''; });
+          gs.forEach((g, i) => { g.lab = L[i]; }); gs.pic = 'row'; return done(gs);
+        }
+      }
+    }
+    return null;
+  }
+  T.push({ id: 'compare-small', match(t, ctx) {
+    ctx = ctx || {};
+    const el = ctx.el && ctx.el.querySelectorAll ? ctx.el : null;
+    const tagEl = el ? el.querySelector('.wtag') : null, tag = tagEl ? tagEl.textContent.trim() : '';
+    if (tag && t.startsWith(tag)) t = t.slice(tag.length).trim();
+    t = t.replace(/^[★\s]+/, '').replace(/\s+/g, ' ').trim();
+    const G = String(ctx.grade || (window.LESSON || {}).grade || '').toUpperCase(), gn = G === 'K' ? 0 : +G.replace(/^G/, '');
+    if (!(gn >= 0 && gn <= 5)) return null;
+    const lid = String((window.LESSON || {}).id || '').toLowerCase().replace(/_/g, '-');
+    const quick = ctx.mode === 'quick', card = ctx.card || {}, cMake = (card.make || []).join(' '), cSee = (card.see || []).join(' ');
+    // another type's work: sums, money, measures, time, fractions, place value words, negatives, shapes, data, angles, stories that add
+    if (/[+×÷−\/°%]|(?<!\w)-\d|\b(?:dh|QR|riyals?|cm|mm|km|kg|mL|L|m|g|lb|oz|inches|feet|hours?|minutes?|o’clock|half past|tens?\b(?! frames?)|ones\b|fourths?|thirds?|halves|eighths|fifths|coins?|notes?|shapes?|sides|vertices|edges|faces|angles?|popular|pictogram|tally|chart|heav|light|long|short|tall(?!er\.)|holds?|capacity|mass|weigh)\b/i.test(t)) return null;
+    if (/\bsays?\b(?!: “\s*\d)|\bthinks?\b|\bright\?|\bagree\b|\bwhy\b|\bExplain\b|between|could|\bany\b|Write a number|Draw|missing|make (?:it|each one) true|that make|each card|cards?\b|\bdouble|\bhow many (?:more|fewer)\b|difference|\bin all\b|altogether|\btotal\b|\bfalse card\b|\bjumps?\b|Count on/i.test(t)) return null;
+    const chips = el ? [...el.querySelectorAll('.sch')].map(x => x.textContent.replace(/\s+/g, ' ').trim()).filter(Boolean) : [];
+    const toks = arr => { const r = arr.map(csTok); return r.every(Boolean) ? r : null; };
+    let kind = '', pairs = [], set = null, dir = 0, last = '', names = null, groups = null, gnoun = '', gobj = '', task = '';
+    const tool0 = /ten frame/i.test(cMake) ? 'frames' : /\brows? of\b|\ba row\b|lined up from the left/i.test(cMake) ? 'rows' : 'towers';
+    const lineSee = /number line|\bline (?:0|10) to|\btrack\b|on a (?:floor )?line|on the line|further along/i.test(cSee + ' ' + t);
+    let m;
+    // ---- a sign between numbers
+    const symRx = new RegExp(`^(?:Count(?: the \\w+)?\\. )?(?:Compare ${CS_N} and ${CS_N}\\. )?(?:Circle ${CS_NX} and ${CS_NX} on the line\\. )?(?:Count(?: the \\w+)?\\. )?(?:Compare\\. )?(Write|Circle) (<, > or =|< or >|>, < or =|the sign)\\.?:? ?(.*)$`, 'i');
+    const symTail = new RegExp(`^${CS_N} ${CS_N}\\. Write (<, > or =|< or >)\\.?$`, 'i');
+    const sameSign = new RegExp(`^${CS_N} is (?:greater|less) than ${CS_N}\\. Write the sign\\. \\1 \\2$`, 'i');
+    const gtl = new RegExp(`^${CS_N} ${CS_N}: (greater than or less than|greater than, less than or equal to)\\?$`, 'i');
+    const tfRx = new RegExp(`^\\w+ says: “${CS_N} ([<>=]) ${CS_N}\\.?” Circle True or False\\.? True False$`);
+    const wordsRx = new RegExp(`^(?:Count\\. )?Circle the words?(?: that fits?)?\\.( .*?)? ${CS_N} is ((?:(?:greater than|less than|equal to) ?){2,3}) ${CS_N}\\.?$`, 'i');
+    if ((m = sameSign.exec(t))) { pairs = [toks([m[1], m[2]])]; kind = 'sym'; last = 'So write the sign. The open side faces the greater number.'; }
+    else if ((m = symTail.exec(t))) { pairs = [toks([m[1], m[2]])]; kind = 'sym'; last = `So write ${m[3]}. The open side faces the greater number.`; }
+    else if ((m = gtl.exec(t))) { pairs = [toks([m[1], m[2]])]; kind = 'gtl'; last = `So say ${/equal/.test(m[3]) ? 'greater than, less than or equal to' : 'greater than or less than'}.`; }
+    else if ((m = tfRx.exec(t))) { pairs = [toks([m[1], m[3]])]; kind = 'tf'; last = 'So read the sign. Is it true? Circle True or False.'; }
+    else if ((m = wordsRx.exec(t))) {
+      if (m[1] && /\d{2}|\?/.test(m[1])) return null;
+      pairs = [toks([m[2], m[4]])]; kind = 'words'; last = `So circle the words${/that fit/i.test(t) ? ' that fit' : ''}.`;
+    } else if ((m = symRx.exec(t))) {
+      const cmp = m[1] ? toks([m[1], m[2]]) : null, signs = m[4].toLowerCase();
+      let rest = m[5].replace(/○/g, ' ').replace(/\s+/g, ' ').trim();
+      const run = new RegExp(`(?:^|[.?] )((?:${CS_N} ?)+)$`, 'i').exec(rest); if (!run) return null;
+      const before = rest.slice(0, rest.length - run[1].length).trim();
+      if (before && (/\d{2}|\?/.test(before) || before.length > 60)) return null;   // only a short hint ("6 is less than 9.") may come first
+      const ts = run[1].trim().split(/\s+/); if (ts.length % 2 || ts.length > 6 || !ts.length) return null;
+      for (let i = 0; i < ts.length; i += 2) pairs.push(toks([ts[i], ts[i + 1]]));
+      if (cmp && pairs[0] && pairs.length === 1 && cmp[0].v === pairs[0][0].v && cmp[1].v === pairs[0][1].v) pairs = [cmp];
+      kind = 'sym';
+      last = signs === 'the sign' ? `So ${m[3].toLowerCase()} the sign. The open side faces the greater number.` : `So write ${signs.replace('>, < or =', '<, > or =')}${pairs.length > 1 ? ' in each box' : ''}. The open side faces the greater number.${signs.includes('=') ? ' The same? Write =.' : ''}`;
+    } else if ((m = new RegExp(`^${CS_N} or ${CS_N}: which is (greater|bigger|smaller)\\?$`, 'i').exec(t)) || (m = new RegExp(`^Circle the (greater|bigger|smaller) number: ${CS_N} or ${CS_N}\\.?$`, 'i').exec(t)) || (m = new RegExp(`^${CS_N} and ${CS_N}\\. Circle the (greater|bigger|smaller) number\\.?$`, 'i').exec(t))) {
+      const ws = m.slice(1).filter(Boolean), w = ws.find(x => /greater|bigger|smaller/i.test(x)), ns = ws.filter(x => x !== w);
+      set = toks(ns); kind = 'pick'; dir = /smaller/i.test(w) ? 1 : -1;
+      last = /^Circle|Circle the/.test(t) ? `So circle the ${w.toLowerCase()} number.` : `So say the ${w.toLowerCase()} number.`;
+    } else if ((m = /^(?:Which is (greater|bigger|smaller|more)\? Circle\.|Which number is the (greatest|smallest)\? Circle it\.|Circle the (greater|bigger|smaller|greatest|smallest|biggest) number\.(?: Use the number line\.)?)(?: (.*))?$/i.exec(t)) && chips.length >= 2) {
+      const w = (m[1] || m[2] || m[3]).toLowerCase().replace('more', 'greater'); m[3] = m[4]; set = toks(chips); if (!set) return null;
+      if (m[3] && m[3].replace(/\s/g, '') !== chips.join('').replace(/\s/g, '')) return null;
+      kind = 'pick'; dir = /small/.test(w) ? 1 : -1;
+      if ((set.length > 2) !== /est$/.test(w)) return null;
+      last = /^Which is more/.test(t) ? 'So circle the one that is more.' : `So circle the ${w} number.`;
+    } else if ((m = new RegExp(`^Circle the (greatest|smallest) number: ((?:${CS_NX},? ?){3,4})\\.?$`, 'i').exec(t))) {
+      set = toks(m[2].split(/[,\s]+/).filter(Boolean)); kind = 'pick'; dir = /small/i.test(m[1]) ? 1 : -1; last = `So circle the ${m[1].toLowerCase()} number.`;
+    } else if ((m = new RegExp(`^(?:Write (?:them |the numbers )?in order, (smallest|greatest) first: ((?:${CS_NX},? ?(?:and )?){3,4})\\.?|Order ((?:${CS_NX},? ?(?:and )?){3,4})\\. Start with the (smallest|greatest)\\.)$`, 'i').exec(t))) {
+      const list = (m[2] || m[3]).split(/,|\band\b|\s+/).map(x => x.trim()).filter(Boolean);
+      set = toks(list); kind = 'order'; dir = /small/i.test(m[1] || m[4]) ? 1 : -1;
+    } else if (/^(?:Write the numbers in order\. Start with the (smallest|greatest)\.|(?:Do all the numbers have a ten\? )?Write them in order, (?:smallest|greatest) first\.|Order (?:the cube trains )?from (smallest|greatest) to (?:greatest|smallest)\.(?: , ,)?|Order the cube trains from (greatest|smallest) to (?:smallest|greatest)\.(?: , ,)?)$/i.test(t)) {
+      const mm = /(smallest|greatest)/i.exec(t); dir = /small/i.test(mm[1]) ? 1 : -1;
+      const sv = cmdSvgNums(el); if (sv) { set = toks(sv); }
+      if (!set && /cube trains/.test(t)) { const g = el ? csGroups(el) : null; if (g && g.pic === 'train' && g.vals.length >= 3) { set = g.vals.map(v => ({ v, s: String(v) })); groups = g; } }
+      if (!set) return null; kind = 'order';
+    } else if ((m = new RegExp(`^(\\w+) has ${CS_N} (\\w+)\\. (\\w+) has ${CS_N} \\3\\. Circle the word\\.(.*)$`).exec(t))) {
+      if (!/^(?: \w+ has (?:more|fewer)\.)?(?: \w+ has(?: \.\.\.)?)? ?(?:fewer|more|same)(?: ?(?:fewer|more|same))*$/.test(m[6])) return null;
+      pairs = [toks([m[2], m[5]])]; names = [m[1], m[4]]; gobj = m[3]; kind = 'story'; last = 'So circle the word.';
+    } else if ((m = new RegExp(`^Who made the (greater|smaller) number\\? Circle the name\\. (\\w+): ${CS_N}\\. (\\w+): ${CS_N}\\. \\2 \\4$`).exec(t))) {
+      pairs = [toks([m[3], m[5]])]; names = [m[2], m[4]]; kind = 'story'; last = `So circle the name of the ${m[1]} number.`;
+    } else if ((m = /^(?:Which (tower|row|box|group|plate|train) has (?:the )?(more|fewer|fewest|most)(?: (\w+))?\? Circle(?: it)?\.|Circle the (tower|row|box|group|plate|train) with (more|fewer)(?: (\w+))?\.|Count each group\. Circle the (greatest|smallest) group\.(?: [A-C] has \d+\.)*|Who has (more|fewer) (\w+)\? Circle the name\.(?: ?[A-Z][a-z]+)+|Count each group\. Circle the group with (more|fewer)\.(?: ?[a-z]+){2}|Who made the (greater|smaller) number\? Circle the name\. ([A-Z][a-z]+) ([A-Z][a-z]+))$/.exec(t))) {
+      if (!el) return null;
+      const g = csGroups(el, m[11] ? { names: [m[12], m[13]] } : null); if (!g) return null;
+      if (m[11] && g.pic !== 'frame') return null;
+      gnoun = m[1] || m[4] || (m[8] || m[11] ? 'name' : 'group'); const w = m[2] || m[5] || m[7] || m[8] || m[10] || m[11]; gobj = m[3] || m[6] || m[9] || (/tower|train/.test(gnoun) ? 'cubes' : '');
+      if (m[8] && !(g.labs && g.labs.every(l => t.includes(l)))) return null;
+      if (/^(?:greatest|smallest|most|fewest)$/.test(w) !== g.vals.length > 2 && !/^(?:greatest|smallest)$/.test(w)) return null;
+      groups = g; kind = 'groups'; dir = /fewer|fewest|smallest/.test(w) ? 1 : -1;
+      task = m[11] ? `the name of the ${w} number` : m[10] ? `the group with ${w}` : m[8] ? `the name with ${w} ${gobj}` : m[7] ? `the ${w} group` : /est$/.test(w) ? `the ${gnoun} with the ${w}${gobj ? ' ' + gobj : ''}` : `the ${gnoun} with ${w}${gobj ? ' ' + gobj : ''}`;
+      last = `So circle ${task}.`;
+    } else return null;
+    if (pairs.length && pairs.some(p => !p)) return null;
+    if (set && (!set.every(Boolean) || set.length < 2 || set.length > 4)) return null;
+    if (kind === 'order' && set.length < 3) return null;
+    if (kind === 'order') last = dir > 0 ? 'So write the numbers from smallest to greatest.' : 'So write the numbers from greatest to smallest.';
+    const all = pairs.length ? pairs.flat() : set ? set : groups.vals.map(v => ({ v }));
+    if (all.some(n => n.v > 20)) return null;
+    const make = [], see = [], hi20 = all.some(n => n.v > 10);
+    const tool = /cube trains/.test(t) ? 'rows' : groups && groups.pic === 'row' ? 'rows' : groups && groups.pic === 'train' ? 'rows' : groups ? (groups.pic === 'tower' ? 'towers' : 'rows') : tool0;
+    const nm = (n, i) => n.word ? `${n.s} (${n.v})` : n.s;
+    const lo = Math.min(...all.map(n => n.v)) >= 10 ? 10 : 0, hi = Math.max(...all.map(n => n.v)) > 10 ? 20 : 10;
+    const ten = hi20;
+    // ---- word numbers first: "five is 5"
+    const wordStep = ns => { const w = ns.filter(n => n.word); return w.length ? { text: `${csList(w.map(n => n.s))} ${w.length > 1 ? 'are' : 'is'} ${csList(w.map(n => String(n.v)))}.` } : null; };
+    // ---- one pair (or the 2 numbers of a pick or story): Make it and See it
+    const pairSteps = (p, labs) => {
+      const [a, b] = p.map(n => n.v), mk = [], sv = [], nums = p.map(n => String(n.v)), cube = csPl;
+      const ws = wordStep(p); if (ws) mk.push(ws);
+      const for2 = labs ? [` for ${labs[0]}`, ` for ${labs[1]}`] : ['', ''];
+      if (tool === 'frames') {
+        if (!hi20) { mk.push({ text: a === 0 || b === 0 ? `Put ${cube(Math.max(a, b), 'counter')} on one ten frame. Leave the other frame empty for 0.` : `Put ${cube(a, 'counter')} on one ten frame${for2[0]} and ${b} on another${for2[1]}.`, pic: () => csFrames([a, b], { nums }) });
+          mk.push({ text: 'Match the counters row by row. Look for counters left over.', pic: () => csFrames([a, b], { nums, match: true }) }); }
+        else { const ta = Math.floor(a / 10), tb = Math.floor(b / 10);
+          mk.push({ text: `Build ${a}${for2[0]} and ${b}${for2[1]} on ten frames. A full frame is 1 ten.`, pic: () => csFrames([a, b], { nums }) });
+          mk.push(ta !== tb ? { text: `Count the full frames first: ${ta} and ${tb}. Which has more?`, pic: () => csFrames([a, b], { nums, ring: 'tens' }) }
+            : { text: `The full tens are the same. Compare the ones: ${a % 10} and ${b % 10}.`, pic: () => csFrames([a, b], { nums, ring: 'ones' }) }); }
+      } else if (tool === 'rows') {
+        mk.push({ text: `Make a row of ${cube(a, 'cube')}${for2[0]}. Make a row of ${b}${for2[1]} under it, lined up from the left.`, pic: () => csRows([a, b], { cubes: true, nums }) });
+        mk.push({ text: 'Match each cube with a cube in the other row. Look for cubes left over.', pic: () => csRows([a, b], { cubes: true, nums, match: true }) });
+      } else {
+        mk.push({ text: a === 0 || b === 0 ? `Build a tower of ${cube(Math.max(a, b), 'cube')}${for2[a ? 0 : 1]}. 0 is no cubes.` : `Build a tower of ${cube(a, 'cube')}${for2[0]} and a tower of ${cube(b, 'cube')}${for2[1]}.`, pic: () => csTowers([a, b], { nums, ten, labs }) });
+        mk.push({ text: a === 0 || b === 0 ? '0 has no cubes to match. Look for cubes left over.' : 'Stand them side by side. Match the cubes 1 to 1. Look for cubes left over.', pic: () => csTowers([a, b], { nums, ten, labs, match: true }) });
+      }
+      if (lineSee) {
+        sv.push({ text: `Draw a number line from ${lo} to ${hi}. Ring ${a} and ${b}.`, pic: () => csLine([a, b], lo, hi) });
+        sv.push({ text: 'The number further along is greater. Which one is further along?' });
+      } else {
+        sv.push({ text: a === 0 || b === 0 ? `Draw ${cube(Math.max(a, b), 'dot')} in one row. 0 is no dots.` : `Draw ${cube(a, 'dot')} in one row${for2[0]}. Draw ${b} under them${for2[1]}, lined up.`, pic: () => csRows([a, b], { nums }) });
+        sv.push({ text: 'Draw a line from each dot to a partner. Ring any dot with no partner.', pic: () => csRows([a, b], { nums, match: true }) });
+      }
+      return { mk, sv };
+    };
+    const quickPair = p => { const [a, b] = p.map(n => n.v), nums = p.map(n => String(n.v));
+      return lineSee ? { text: `Ring ${a} and ${b} on a number line from ${lo} to ${hi}. ${dir > 0 ? 'The smaller number comes first.' : 'Which one is further along?'}`, pic: () => csLine([a, b], lo, hi) }
+        : { text: a === 0 || b === 0 ? `Draw ${cube(Math.max(a, b), 'dot')}. 0 is no dots. Ring any dot with no partner.` : `Draw ${a} dots and ${b} dots in 2 rows, lined up. Ring any dot with no partner.`, pic: () => csRows([a, b], { nums, match: true }) }; };
+    const out = (mk, sv) => ({ type: 'compare-small', kind, vals: all.map(n => n.v), make: quick ? [] : mk, see: sv });
+    if (pairs.length) {
+      if (quick) return out([], [quickPair(pairs[0])].concat(pairs.length > 1 ? [{ text: 'Do the same for the next pair.' }] : []));
+      const r0 = pairSteps(pairs[0], names); make.push(...r0.mk); see.push(...r0.sv);
+      pairs.slice(1).forEach(p => { const [c, d] = p.map(n => n.v), nums = p.map(n => String(n.v)), ws = wordStep(p);
+        make.push({ text: `${ws ? ws.text + ' ' : ''}Do the same for ${c} and ${d}.` });
+        see.push(lineSee ? { text: `Now ring ${c} and ${d}. Which one is further along?`, pic: () => csLine([c, d], lo, hi) }
+          : { text: `Now ${c} and ${d}: draw 2 rows, lined up. Ring any dot with no partner.`, pic: () => csRows([c, d], { nums, match: true }) }); });
+      see.push({ text: last });
+      return out(make, see);
+    }
+    if (kind === 'pick' && set.length === 2) {
+      if (quick) return out([], [quickPair(set)]);
+      const r0 = pairSteps(set); return out(r0.mk, r0.sv.concat({ text: last }));
+    }
+    // ---- 3 or 4 numbers: pick (greatest, smallest) or order
+    if (set) {
+      const vs = set.map(n => n.v), nums = vs.map(String), L = csList(nums);
+      const ws = wordStep(set);
+      if (quick) return out([], [lineSee ? { text: `Ring ${L} on a number line from ${lo} to ${hi}. The further along, the greater.`, pic: () => csLine(vs, lo, hi) }
+        : { text: `Draw a row of dots for each number, lined up. The longest row is the greatest.`, pic: () => csRows(vs, { nums }) }]);
+      if (ws) make.push(ws);
+      if (tool === 'frames' && hi20) { const ts = vs.map(v => Math.floor(v / 10));
+        make.push({ text: `Build ${L} on ten frames. A full frame is 1 ten.`, pic: () => csFrames(vs, { nums }) });
+        make.push(new Set(ts).size === 1 ? { text: `They all have ${csPl(ts[0], 'full ten')}. Compare the ones: ${csList(vs.map(v => String(v % 10)))}.`, pic: () => csFrames(vs, { nums, ring: 'ones' }) }
+          : { text: 'Count the full frames first. More full frames is greater. Then compare the ones.', pic: () => csFrames(vs, { nums, ring: 'tens' }) });
+      } else if (tool === 'rows' || (groups && groups.pic === 'train')) {
+        make.push({ text: `Make a row of cubes for each number: ${L}. Line them up from the left.`, pic: () => csRows(vs, { cubes: true, nums }) });
+        make.push({ text: 'Compare the rows. The longest row is the greatest. The shortest row is the smallest.' });
+      } else {
+        make.push({ text: `Build towers of ${L} cubes.`, pic: () => csTowers(vs, { nums, ten }) });
+        make.push({ text: 'Stand them side by side on the table. The tallest tower is the greatest. The shortest is the smallest.' });
+      }
+      if (lineSee) { see.push({ text: `Draw a number line from ${lo} to ${hi}. Ring ${L}.`, pic: () => csLine(vs, lo, hi) }); see.push({ text: 'The further along the line, the greater the number.' }); }
+      else { see.push({ text: `Draw a row of dots for each number: ${L}. Line them up from the left.`, pic: () => csRows(vs, { nums }) }); see.push({ text: 'The longest row is the greatest. The shortest row is the smallest.' }); }
+      see.push({ text: kind === 'order' ? last : last });
+      return out(make, see);
+    }
+    // ---- groups on the card's picture: counted, never told
+    const vs = groups.vals, labs = groups.labs, gw = gobj || (groups.pic === 'tower' || groups.pic === 'train' ? 'cubes' : 'things'), two = vs.length === 2;
+    const gN = gnoun === 'group' ? 'group' : gnoun, thing = gobj ? ({ candies: 'candy', cherries: 'cherry', strawberries: 'strawberry' }[gobj] || gobj.replace(/s$/, '')) : groups.pic === 'frame' ? 'counter' : 'thing';
+    const rowsTxt = gN === 'row' ? `Draw the rows again as dots, lined up from the left.` : gN === 'name' ? `Draw a dot for each ${thing}: one row for each name, lined up.` : `Draw a dot for each ${thing}: one row for each ${gN}, lined up.`;
+    if (quick) return out([], [groups.pic === 'tower' ? (two ? { text: 'Match the cubes 1 to 1. Ring the cubes with no partner.', pic: () => csTowers(vs, { labs, match: true }) } : { text: `Stand the towers on one floor. The shortest tower has the fewest cubes.`, pic: () => csTowers(vs, { labs }) })
+      : { text: `${rowsTxt}${two ? ' Ring any dot with no partner.' : ' The longest row has the most.'}`, pic: () => csRows(vs, { labs, match: two }) }]);
+    if (groups.pic === 'frame') {
+      const ts = vs.map(v => Math.floor(v / 10));
+      make.push({ text: 'Build each number on ten frames, like the card. A full frame is 1 ten.', pic: () => csFrames(vs, { labs }) });
+      make.push(new Set(ts).size === 1 ? { text: `Both have ${csPl(ts[0], 'full frame')}. Compare the ones.`, pic: () => csFrames(vs, { labs, ring: 'ones' }) } : { text: 'Count the full frames first. Which has more?', pic: () => csFrames(vs, { labs, ring: 'tens' }) });
+    } else if (groups.pic === 'tower' || /\btowers?\b/.test(cMake)) {
+      make.push({ text: groups.pic === 'tower' ? `Build the ${vs.length} towers with cubes. Stand them side by side.` : `Make a tower of cubes for each ${gN}: 1 cube for each ${thing}. Stand them side by side.`, pic: () => csTowers(vs, { labs }) });
+      make.push(two ? { text: 'Match the cubes 1 to 1. Look for cubes left over.', pic: () => csTowers(vs, { labs, match: true }) } : { text: `Compare how tall they are. The tallest tower has the most.` });
+    } else {
+      make.push({ text: gN === 'row' ? `Make each row with cubes: 1 cube for each ${thing}.` : `Make a row of cubes for each ${gN}: 1 cube for each ${thing}.`, pic: () => csRows(vs, { cubes: true, labs }) });
+      make.push(two ? { text: 'Line up the rows from the left. Match the cubes 1 to 1. Look for cubes left over.', pic: () => csRows(vs, { cubes: true, labs, match: true }) } : { text: 'Line up the rows from the left. Compare how long they are.' });
+    }
+    see.push({ text: rowsTxt, pic: () => csRows(vs, { labs }) });
+    see.push(two ? { text: 'Draw a line from each dot to a partner. Ring any dot with no partner.', pic: () => csRows(vs, { labs, match: true }) } : { text: 'The longest row has the most. The shortest row has the fewest.' });
+    see.push({ text: last });
+    return out(make, see);
+  } });
+
   /* ==== TYPES 11-20 of the 19 Dec phase (Tim's other account): new T.push blocks go ABOVE this line ==== */
 
   /* ---------------------------------------------------------------- API */
