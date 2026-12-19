@@ -339,15 +339,36 @@ function checkRows(p, s, what) {
   ok(p.answer === p.answerParts.map((x, i) => (i + 1) + ' ' + x).join(', '), what + ': the answer lists each line');
   ok(p.boxes.length === 0, what + ': no digit boxes');
 }
+// a row to circle AND answer boxes (choices.boxes, regen.js choiceAnswer; round 8): the circle checks (exactly one right
+// item, worked out by the solver; the key names the mistake behind the wrong one) and the box checks (the solver's own
+// answer, one space per digit); one [] in the frame for each box; the answer is the item, then the boxes' answer
+function checkBoth(p, s, what) {
+  const c = p.choices, item = c.items[c.right];
+  ok(c.style === 'circle' && c.items.length >= 2 && c.items.length <= 4 && c.letters.length === 0 && new Set(c.items).size === c.items.length, what + ': 2 to 4 different circle items, no letters');
+  ok(Array.isArray(s.correct) && s.correct.length === 1 && s.correct[0] === c.right, what + ': exactly the one right item');
+  ok(c.items.every((x, i) => i === c.right || (c.why[i] && p.key.mistake.indexOf(x + ' = ' + c.why[i]) >= 0)), what + ': the key names the mistake behind each wrong item');
+  ok(/Circle/.test(p.prompt), what + ': the prompt says Circle');
+  ok(p.boxes.length >= 1 && (p.frame.match(/\[\]/g) || []).length === p.boxes.length, what + ': one [] in the frame for each box');
+  const boxAns = p.answer.slice(item.length + 2);
+  ok(p.answer.indexOf(item + '; ') === 0 && p.key.answer === item + ' (circled); ' + boxAns, what + ': the answer is the circled item, then the boxes');
+  ok(JSON.stringify(s.answer) === JSON.stringify(boxAns.split(p.answerParts.length > 1 ? ', ' : '\u0000')), what + ': the boxes\' answer is correct');
+  p.answerParts.forEach((part, i) => {
+    const shown = s.answer[i] || '', b = p.boxes[i];
+    ok(b.n === shown.replace(/[,.]/g, '').length && part === shown.replace(/[,.]/g, ''), what + ': box has one space per digit');
+    ok((shown.match(/,/g) || []).length === b.commas.length, what + ': commas sit between the spaces');
+  });
+  ok(p.answerDigits.length === p.boxes.length, what + ': answerDigits matches boxes');
+}
 function checkProblem(p, what) {
   const s = solve[p.type](p);
   if (p.choices) {
-    checkChoices(p, s, what);
+    if (p.choices.boxes) checkBoth(p, s, what); else checkChoices(p, s, what);
     ok(p.boxSize === BOX_CM[p.grade], what + ': box size for the grade');
     ok(p.steps.length >= 2 && p.steps.length <= 6, what + ': 2 to 6 steps');
     ok(p.steps.every((st) => st.text && st.text.split(' ').length <= 12 && st.say), what + ': each step is short, with teacher words');
     const last = p.steps[p.steps.length - 1].change;
     ok(p.choices.style === 'rows' ? last === p.answer : last.indexOf(p.choices.items[p.choices.right]) >= 0 || new RegExp('\\b' + p.answer + '\\b').test(last), what + ': the last step gives the answer');
+    if (p.choices.boxes) ok(s.answer.every((a) => last.indexOf(a) >= 0), what + ': the last step gives the boxes\' answer too');
     const visible = [p.prompt, p.story, p.frame, p.key.mistake, ...p.choices.items, ...p.steps.map((x) => x.text + ' ' + x.say + ' ' + x.change)].join(' ');
     ok(!BANNED.test(visible), what + ': US spelling, no em dashes, no banned words');
     ok(!/<svg/.test(p.prompt + p.frame), what + ': text has no markup');

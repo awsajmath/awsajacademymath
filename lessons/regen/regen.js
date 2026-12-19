@@ -1311,6 +1311,15 @@
     }
     if (!ch.items || ch.items.length < 2 || ch.items.length > 4) throw new Error('choices need 2 to 4 items');
     if (!(ch.right >= 0 && ch.right < ch.items.length)) throw new Error('choices.right is out of range');
+    // choices.boxes (round 8): a row to circle AND answer boxes in one problem ("Saad says: 47 has 7 tens." Circle True or
+    // False, then "47 has [] tens."). Circle style only. core.ans are the boxes' answers (one per [] in the frame); the
+    // circled item is choices.right. p.answer = "False; 4"; answerParts, answerDigits and boxes stay the boxes' own.
+    var bx = null;
+    if (ch.boxes) {
+      if (ch.style !== 'circle' || ch.pre != null || ch.post != null) throw new Error('choices.boxes: a plain circle row only');
+      if (!p.boxes.length || (p.frame.match(/\[\]/g) || []).length !== p.boxes.length) throw new Error('choices.boxes: one [] in the frame for each box');
+      bx = { answer: p.answer, parts: p.answerParts, digits: p.answerDigits, boxes: p.boxes };
+    }
     if (ch.style === 'circle' || ch.style === 'picture') {
       // style 'picture' (strands/compare.js): the things drawn in the picture ARE the choices (PK cannot read words); the
       // child circles one in the picture, the items only name them for the key ("the pink worm (top)", or the letter A)
@@ -1324,6 +1333,12 @@
       p.answer = right; p.answerParts = [right]; p.answerDigits = []; p.boxes = [];
       p.key = { answer: right + ' (circled)', parts: [right], mistake: it.map(function (x, i) { return i === ch.right ? '' : x + ' = ' + why[i]; }).filter(Boolean).join('; ') + '.' };
       if (ch.style === 'circle') p.readAloud = [p.readAloud, p.choices.pre != null ? [p.choices.pre, it.join(' or '), p.choices.post].join(' ').trim() : it.join(', ') + '.'].join(' ');
+      if (bx) {
+        p.choices.boxes = true;
+        p.answer = right + '; ' + bx.answer; p.answerParts = bx.parts; p.answerDigits = bx.digits; p.boxes = bx.boxes;
+        p.key.answer = right + ' (circled); ' + bx.answer; p.key.parts = bx.parts;
+        p.readAloud = [p.story, p.prompt, it.join(' or ') + '.', p.frame.replace(/\[\]/g, 'blank')].filter(Boolean).join(' ');
+      }
       return;
     }
     var L = LETTERS[ch.right];
@@ -1369,7 +1384,8 @@
   // a rows card (True or False on each line) is told apart by its lines too: two cards with new sentences are new problems
   // a word circled in a sentence (choices.pre / post: "4 is [less than] 5.") is told apart by its sentence, and a drawing the
   // teacher checks (meta.check 'teacher', types/pk.js) by its picture: the things given to copy or count on from
-  function sig(p) { return p.type + '|' + p.prompt + '|' + p.frame + '|' + p.answer + (p.choices ? '|' + p.choices.items.join(';') + '|' + p.picture + (p.frame ? '' : '|' + p.story) + (p.choices.rows ? '|' + p.choices.rows.map(function (x) { return x.text; }).join(';') : '') + (p.choices.pre != null || p.choices.post != null ? '|' + p.choices.pre + '|' + p.choices.post : '') : '') + (!p.choices && p.meta && p.meta.check === 'teacher' ? '|' + p.picture : ''); }
+  // a claim to circle with boxes after it (choices.boxes) is told apart by its claim (the story) too
+  function sig(p) { return p.type + '|' + p.prompt + '|' + p.frame + '|' + p.answer + (p.choices ? '|' + p.choices.items.join(';') + '|' + p.picture + (p.frame ? '' : '|' + p.story) + (p.choices.rows ? '|' + p.choices.rows.map(function (x) { return x.text; }).join(';') : '') + (p.choices.pre != null || p.choices.post != null ? '|' + p.choices.pre + '|' + p.choices.post : '') + (p.choices.boxes ? '|' + p.story : '') : '') + (!p.choices && p.meta && p.meta.check === 'teacher' ? '|' + p.picture : ''); }
 
   // items: [{type, params, level?}] ; opts: {count: 4..12, level: same|easier|harder|mixed, layout: mixed|sections}
   function practicePage(items, opts, seed) {
