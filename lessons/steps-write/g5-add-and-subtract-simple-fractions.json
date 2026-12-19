@@ -59,7 +59,7 @@
   "say": [
    "Make the parts the same size.",
    "Split each fourth into 2.",
-   "Then take away the numerators."
+   "Then subtract the numerators."
   ],
   "answer": "1/8",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
@@ -96,7 +96,7 @@
   "say": [
    "Make the parts the same size.",
    "Split each fourth into 3.",
-   "Take away, then simplify."
+   "Subtract, then simplify."
   ],
   "answer": "4/12 = 1/3"
  },
@@ -149,7 +149,7 @@
   "say": [
    "Make the parts the same size.",
    "Split each fourth into 2.",
-   "Then take away the numerators."
+   "Then subtract the numerators."
   ],
   "answer": "3/8"
  },
@@ -183,7 +183,7 @@
   "say": [
    "Make the parts the same size.",
    "Split each fourth into 2.",
-   "Then take away the numerators."
+   "Then subtract the numerators."
   ],
   "answer": "5/8"
  },
@@ -218,7 +218,7 @@
   "say": [
    "Make the parts the same size.",
    "Split each third into 2.",
-   "Take away, then simplify."
+   "Subtract, then simplify."
   ],
   "answer": "3/6 = 1/2"
  },
@@ -236,7 +236,7 @@
   "say": [
    "Make the parts the same size.",
    "Split each fifth into 2.",
-   "Take away, then simplify."
+   "Subtract, then simplify."
   ],
   "answer": "5/10 = 1/2"
  },
@@ -247,13 +247,13 @@
    "The parts are not the same size. Split each fourth into 2.",
    "3/4 = 6/8. Now both are eighths.",
    "Cross out 3 eighths in the 3/4 bar.",
-   "So 6/8 − 3/8 = 3/8."
+   "So 6/8 − 3/8 = 3/8. 3/8 liter is left."
   ],
   "why": "We can only take away parts of the same size. We change to one size first.",
   "say": [
    "Make the parts the same size.",
    "Split each fourth into 2.",
-   "Then take away the numerators."
+   "Then subtract the numerators."
   ],
   "answer": "3/8 liter"
  },
@@ -271,7 +271,7 @@
   "say": [
    "Make the parts the same size.",
    "Split each fifth into 2.",
-   "Take away, then simplify."
+   "Subtract, then simplify."
   ],
   "answer": "5/10 = 1/2"
  },
@@ -279,13 +279,13 @@
   "goal": "We find: 7/9 − 4/9.",
   "steps": [
    "Shade 7 ninths on a bar of 9 equal parts. Cross out 4 ninths.",
-   "The parts are the same size. Take away the numerators. The denominator stays 9.",
+   "The parts are the same size. Subtract the numerators. The denominator stays 9.",
    "So 7 − 4 = 3: 7/9 − 4/9 = 3/9."
   ],
   "why": "The parts are all ninths. We take some away, and the denominator stays 9.",
   "say": [
    "Ninths stay ninths.",
-   "I take away the numerators.",
+   "I subtract the numerators.",
    "The denominator stays 9."
   ],
   "answer": "3/9"
@@ -303,7 +303,7 @@
   "say": [
    "Make the parts the same size.",
    "Split each half into 8.",
-   "Then take away the numerators."
+   "Then subtract the numerators."
   ],
   "answer": "1/16"
  },

@@ -80,13 +80,13 @@
   "goal": "We find: 7/8 − 3/8.",
   "steps": [
    "Shade 7 eighths on a bar of 8 equal parts. Cross out 3 eighths.",
-   "The parts are the same size. Take away the numerators. The denominator stays 8.",
+   "The parts are the same size. Subtract the numerators. The denominator stays 8.",
    "So 7 − 3 = 4: 7/8 − 3/8 = 4/8."
   ],
   "why": "The parts are all eighths. We take some away, and the denominator stays 8.",
   "say": [
    "Eighths stay eighths.",
-   "I take away the numerators.",
+   "I subtract the numerators.",
    "The denominator stays 8."
   ],
   "answer": "4/8"

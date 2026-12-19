@@ -18,14 +18,14 @@
   "steps": [
    "Draw 2 bars, each in 6 equal parts. Shade 11 sixths in orange.",
    "Cross out 5 sixths of the shaded parts, from the end.",
-   "The parts are all sixths. Take away the numerators. The denominator stays 6.",
+   "The parts are all sixths. Subtract the numerators. The denominator stays 6.",
    "6 sixths make 1 whole. Ring the full bar.",
    "So 11 − 5 = 6: 11/6 − 5/6 = 6/6 = 1."
   ],
   "why": "The parts are all sixths. We take some away, and the denominator stays 6. 6 sixths make 1 whole.",
   "say": [
    "Sixths stay sixths.",
-   "I take away the numerators.",
+   "I subtract the numerators.",
    "The denominator stays 6.",
    "6 sixths make 1 whole."
   ],
@@ -37,13 +37,13 @@
   "steps": [
    "Draw a bar in 9 equal parts. Shade 7 ninths in orange.",
    "Cross out 5 ninths of the shaded parts, from the end.",
-   "The parts are all ninths. Take away the numerators. The denominator stays 9.",
+   "The parts are all ninths. Subtract the numerators. The denominator stays 9.",
    "So 7 − 5 = 2: 7/9 − 5/9 = 2/9."
   ],
   "why": "The parts are all ninths. We take some away, and the denominator stays 9.",
   "say": [
    "Ninths stay ninths.",
-   "I take away the numerators.",
+   "I subtract the numerators.",
    "The denominator stays 9."
   ],
   "answer": "7/9 − 5/9 = 2/9 (2 ninths)",
@@ -54,13 +54,13 @@
   "steps": [
    "Draw a bar in 8 equal parts. Shade 7 eighths in orange.",
    "Cross out 1 eighth of the shaded parts, from the end.",
-   "The parts are all eighths. Take away the numerators. The denominator stays 8.",
+   "The parts are all eighths. Subtract the numerators. The denominator stays 8.",
    "So 7 − 1 = 6: 7/8 − 1/8 = 6/8."
   ],
   "why": "The parts are all eighths. We take some away, and the denominator stays 8.",
   "say": [
    "Eighths stay eighths.",
-   "I take away the numerators.",
+   "I subtract the numerators.",
    "The denominator stays 8."
   ],
   "answer": "7/8 − 1/8 = 6/8 (6 eighths)",
@@ -71,13 +71,13 @@
   "steps": [
    "Draw a bar in 5 equal parts. Shade 4 fifths in orange.",
    "Cross out 2 fifths of the shaded parts, from the end.",
-   "The parts are all fifths. Take away the numerators. The denominator stays 5.",
+   "The parts are all fifths. Subtract the numerators. The denominator stays 5.",
    "So 4 − 2 = 2: 4/5 − 2/5 = 2/5."
   ],
   "why": "The parts are all fifths. We take some away, and the denominator stays 5.",
   "say": [
    "Fifths stay fifths.",
-   "I take away the numerators.",
+   "I subtract the numerators.",
    "The denominator stays 5."
   ],
   "answer": "4/5 − 2/5 = 2/5 (2 fifths)",
@@ -88,13 +88,13 @@
   "steps": [
    "Draw a bar in 5 equal parts. Shade 4 fifths in orange.",
    "Cross out 1 fifth of the shaded parts, from the end.",
-   "The parts are all fifths. Take away the numerators. The denominator stays 5.",
+   "The parts are all fifths. Subtract the numerators. The denominator stays 5.",
    "So 4 − 1 = 3: 4/5 − 1/5 = 3/5."
   ],
   "why": "The parts are all fifths. We take some away, and the denominator stays 5.",
   "say": [
    "Fifths stay fifths.",
-   "I take away the numerators.",
+   "I subtract the numerators.",
    "The denominator stays 5."
   ],
   "answer": "4/5 − 1/5 = 3/5 (3 fifths)",
@@ -105,13 +105,13 @@
   "steps": [
    "Draw a bar in 9 equal parts. Shade 7 ninths in orange.",
    "Cross out 4 ninths of the shaded parts, from the end.",
-   "The parts are all ninths. Take away the numerators. The denominator stays 9.",
+   "The parts are all ninths. Subtract the numerators. The denominator stays 9.",
    "So 7 − 4 = 3: 7/9 − 4/9 = 3/9."
   ],
   "why": "The parts are all ninths. We take some away, and the denominator stays 9.",
   "say": [
    "Ninths stay ninths.",
-   "I take away the numerators.",
+   "I subtract the numerators.",
    "The denominator stays 9."
   ],
   "answer": "7/9 − 4/9 = 3/9 (3 ninths)",

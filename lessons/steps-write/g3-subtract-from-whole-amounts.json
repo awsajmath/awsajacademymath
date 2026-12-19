@@ -34,13 +34,13 @@
   "goal": "We find: 8 eighths − 2 eighths.",
   "steps": [
    "Shade 8 eighths on a bar of 8 equal parts. Cross out 2 eighths.",
-   "The parts are the same size. Take away the numerators. The denominator stays 8.",
+   "The parts are the same size. Subtract the numerators. The denominator stays 8.",
    "So 8 − 2 = 6: 8/8 − 2/8 = 6/8."
   ],
   "why": "The parts are all eighths. We take some away, and the denominator stays 8.",
   "say": [
    "Eighths stay eighths.",
-   "I take away the numerators.",
+   "I subtract the numerators.",
    "The denominator stays 8."
   ],
   "answer": "6/8"
@@ -52,7 +52,7 @@
    "Each whole is 8/8. Cross out 5/8, from the end.",
    "Count the full bars that are not crossed out.",
    "Count the other parts that are not crossed out.",
-   "So 2 − 5/8 = 11/8 = 1 3/8."
+   "So 1 full bar and 3 eighths are left: 2 − 5/8 = 1 3/8."
   ],
   "why": "1 whole is 8 eighths. We can take eighths away from it.",
   "say": [
@@ -86,7 +86,7 @@
    "Each whole is 5/5. Cross out 3/5, from the end.",
    "Count the full bars that are not crossed out.",
    "Count the other parts that are not crossed out.",
-   "So 2 − 3/5 = 7/5 = 1 2/5."
+   "So 1 full bar and 2 fifths are left: 2 − 3/5 = 1 2/5."
   ],
   "why": "1 whole is 5 fifths. We can take fifths away from it.",
   "say": [
@@ -152,7 +152,7 @@
    "Each whole is 3/3. Cross out 2/3, from the end.",
    "Count the full bars that are not crossed out.",
    "Count the other parts that are not crossed out.",
-   "So 2 − 2/3 = 4/3 = 1 1/3."
+   "So 1 full bar and 1 third are left: 2 − 2/3 = 1 1/3."
   ],
   "why": "1 whole is 3 thirds. We can take thirds away from it.",
   "say": [
@@ -169,7 +169,7 @@
    "Each whole is 7/7. Cross out 5/7, from the end.",
    "Count the full bars that are not crossed out.",
    "Count the other parts that are not crossed out.",
-   "So 2 − 5/7 = 9/7 = 1 2/7."
+   "So 1 full bar and 2 sevenths are left: 2 − 5/7 = 1 2/7."
   ],
   "why": "1 whole is 7 sevenths. We can take sevenths away from it.",
   "say": [
@@ -186,7 +186,7 @@
    "Each whole is 7/7. Cross out 5/7, from the end.",
    "Count the full bars that are not crossed out.",
    "Count the other parts that are not crossed out.",
-   "So 4 − 5/7 = 23/7 = 3 2/7."
+   "So 3 full bars and 2 sevenths are left: 4 − 5/7 = 3 2/7."
   ],
   "why": "1 whole is 7 sevenths. We can take sevenths away from it.",
   "say": [
@@ -234,7 +234,7 @@
   "goal": "We find: 2 − 10/8.",
   "steps": [
    "Draw 2 bars for 2 wholes. Split each bar into 8 equal parts.",
-   "Each whole is 8/8. Shade all the parts.",
+   "2 wholes are 16/8. Shade all the parts.",
    "Cross out 10/8, from the end.",
    "So 16 − 10 = 6: 2 − 10/8 = 16/8 − 10/8 = 6/8."
   ],

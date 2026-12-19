@@ -94,7 +94,7 @@
   "answer": "4 × 5 = 20. 20 × 23 = 460."
  },
  "warm-3": {
-  "goal": "We find: 1 fifth + 3 fifths.",
+  "goal": "We find: 1/5 + 3/5.",
   "steps": [
    "Shade 1 fifth and then 3 fifths more on a bar of 5 equal parts.",
    "The parts are the same size. Add the numerators. The denominator stays 5.",

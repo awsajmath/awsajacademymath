@@ -58,7 +58,7 @@
   "say": [
    "Make the parts the same size.",
    "Split each third into 2.",
-   "Then take away the numerators."
+   "Then subtract the numerators."
   ],
   "answer": "1/3 = 2/6; 4/6 − 2/6 = 2/6",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
@@ -76,7 +76,7 @@
   "say": [
    "Make the parts the same size.",
    "Split each fourth into 2.",
-   "Then take away the numerators."
+   "Then subtract the numerators."
   ],
   "answer": "3/4 = 6/8; 6/8 − 3/8 = 3/8"
  },
@@ -93,7 +93,7 @@
   "say": [
    "Make the parts the same size.",
    "Split each fifth into 3.",
-   "Then take away the numerators."
+   "Then subtract the numerators."
   ],
   "answer": "1/5 = 3/15; 9/15 − 3/15 = 6/15"
  },
@@ -127,7 +127,7 @@
   "say": [
    "Make the parts the same size.",
    "Split each third into 2.",
-   "Then take away the numerators."
+   "Then subtract the numerators."
   ],
   "answer": "1/3 = 2/6; 5/6 − 2/6 = 3/6"
  },
@@ -144,7 +144,7 @@
   "say": [
    "Make the parts the same size.",
    "Split each fourth into 2.",
-   "Then take away the numerators."
+   "Then subtract the numerators."
   ],
   "answer": "1/4 = 2/8; 7/8 − 2/8 = 5/8"
  },
@@ -161,7 +161,7 @@
   "say": [
    "Make the parts the same size.",
    "Split each third into 4.",
-   "Then take away the numerators."
+   "Then subtract the numerators."
   ],
   "answer": "2/3 = 8/12; 11/12 − 8/12 = 3/12"
  },
@@ -178,7 +178,7 @@
   "say": [
    "Make the parts the same size.",
    "Split each third into 2.",
-   "Then take away the numerators."
+   "Then subtract the numerators."
   ],
   "answer": "2/3 = 4/6; 5/6 − 4/6 = 1/6"
  },
@@ -195,7 +195,7 @@
   "say": [
    "Make the parts the same size.",
    "Split each fourth into 2.",
-   "Then take away the numerators."
+   "Then subtract the numerators."
   ],
   "answer": "3/4 = 6/8; 7/8 − 6/8 = 1/8"
  },
@@ -212,7 +212,7 @@
   "say": [
    "Make the parts the same size.",
    "Split each fifth into 2.",
-   "Then take away the numerators."
+   "Then subtract the numerators."
   ],
   "answer": "2/5 = 4/10; 9/10 − 4/10 = 5/10"
  },
@@ -229,7 +229,7 @@
   "say": [
    "Make the parts the same size.",
    "Split each fifth into 4.",
-   "Then take away the numerators."
+   "Then subtract the numerators."
   ],
   "answer": "4/5 = 16/20; 16/20 − 3/20 = 13/20"
  },
@@ -254,13 +254,13 @@
   "goal": "We find: 7/10 − 3/10.",
   "steps": [
    "Shade 7 tenths on a bar of 10 equal parts. Cross out 3 tenths.",
-   "The parts are the same size. Take away the numerators. The denominator stays 10.",
+   "The parts are the same size. Subtract the numerators. The denominator stays 10.",
    "So 7 − 3 = 4: 7/10 − 3/10 = 4/10."
   ],
   "why": "The parts are all tenths. We take some away, and the denominator stays 10.",
   "say": [
    "Tenths stay tenths.",
-   "I take away the numerators.",
+   "I subtract the numerators.",
    "The denominator stays 10."
   ],
   "answer": "4/10"

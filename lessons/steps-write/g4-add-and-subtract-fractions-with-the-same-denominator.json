@@ -41,7 +41,7 @@
    "Shade 4 fifths more in green, next to the orange parts.",
    "The parts are all fifths. Add the numerators. The denominator stays 5.",
    "5 fifths make 1 whole. Ring the full bar.",
-   "So 2 + 4 = 6: 2/5 + 4/5 = 6/5 = 1 1/5."
+   "So 2 + 4 = 6: 2/5 + 4/5 = 6/5 = 1 1/5. They eat 1 1/5 bars in all."
   ],
   "why": "The parts are all fifths. We count them, and the denominator stays 5. 5 fifths make 1 whole.",
   "say": [
@@ -76,14 +76,14 @@
   "steps": [
    "Draw 2 bars, each in 8 equal parts. Shade 11 eighths in orange.",
    "Cross out 2 eighths of the shaded parts, from the end.",
-   "The parts are all eighths. Take away the numerators. The denominator stays 8.",
+   "The parts are all eighths. Subtract the numerators. The denominator stays 8.",
    "8 eighths make 1 whole. Ring the full bar.",
    "So 11 − 2 = 9: 11/8 − 2/8 = 9/8 = 1 1/8."
   ],
   "why": "The parts are all eighths. We take some away, and the denominator stays 8. 8 eighths make 1 whole.",
   "say": [
    "Eighths stay eighths.",
-   "I take away the numerators.",
+   "I subtract the numerators.",
    "The denominator stays 8.",
    "8 eighths make 1 whole."
   ],
@@ -114,14 +114,14 @@
   "steps": [
    "Draw 2 bars, each in 4 equal parts. Shade 7 fourths in orange.",
    "Cross out 1 fourth of the shaded parts, from the end.",
-   "The parts are all fourths. Take away the numerators. The denominator stays 4.",
+   "The parts are all fourths. Subtract the numerators. The denominator stays 4.",
    "4 fourths make 1 whole. Ring the full bar.",
    "So 7 − 1 = 6: 7/4 − 1/4 = 6/4 = 1 2/4."
   ],
   "why": "The parts are all fourths. We take some away, and the denominator stays 4. 4 fourths make 1 whole.",
   "say": [
    "Fourths stay fourths.",
-   "I take away the numerators.",
+   "I subtract the numerators.",
    "The denominator stays 4.",
    "4 fourths make 1 whole."
   ],
@@ -152,14 +152,14 @@
   "steps": [
    "Draw 2 bars, each in 5 equal parts. Shade 9 fifths in orange.",
    "Cross out 3 fifths of the shaded parts, from the end.",
-   "The parts are all fifths. Take away the numerators. The denominator stays 5.",
+   "The parts are all fifths. Subtract the numerators. The denominator stays 5.",
    "5 fifths make 1 whole. Ring the full bar.",
    "So 9 − 3 = 6: 9/5 − 3/5 = 6/5 = 1 1/5."
   ],
   "why": "The parts are all fifths. We take some away, and the denominator stays 5. 5 fifths make 1 whole.",
   "say": [
    "Fifths stay fifths.",
-   "I take away the numerators.",
+   "I subtract the numerators.",
    "The denominator stays 5.",
    "5 fifths make 1 whole."
   ],
@@ -173,7 +173,7 @@
    "Each whole is 7/7. Cross out 5/7, from the end.",
    "Count the full bars that are not crossed out.",
    "Count the other parts that are not crossed out.",
-   "So 3 − 5/7 = 16/7 = 2 2/7."
+   "So 2 full bars and 2 sevenths are left: 3 − 5/7 = 2 2/7."
   ],
   "why": "1 whole is 7 sevenths. We can take sevenths away from it.",
   "say": [

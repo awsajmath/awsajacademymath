@@ -365,13 +365,13 @@
   "goal": "We find: 5/6 − 2/6.",
   "steps": [
    "Shade 5 sixths on a bar of 6 equal parts. Cross out 2 sixths.",
-   "The parts are the same size. Take away the numerators. The denominator stays 6.",
+   "The parts are the same size. Subtract the numerators. The denominator stays 6.",
    "So 5 − 2 = 3: 5/6 − 2/6 = 3/6."
   ],
   "why": "The parts are all sixths. We take some away, and the denominator stays 6.",
   "say": [
    "Sixths stay sixths.",
-   "I take away the numerators.",
+   "I subtract the numerators.",
    "The denominator stays 6."
   ],
   "answer": "3/6"

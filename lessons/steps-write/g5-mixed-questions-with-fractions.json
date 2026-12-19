@@ -14,7 +14,7 @@
   "answer": "63 ÷ 9 = 7."
  },
  "pre-0": {
-  "goal": "We find: 2 thirds + 2 thirds.",
+  "goal": "We find: 2/3 + 2/3.",
   "steps": [
    "Shade 2 thirds and then 2 thirds more on 2 bars of 3 equal parts.",
    "The parts are the same size. Add the numerators. The denominator stays 3.",
@@ -34,13 +34,13 @@
   "goal": "We find: 5 eighths − 2 eighths.",
   "steps": [
    "Shade 5 eighths on a bar of 8 equal parts. Cross out 2 eighths.",
-   "The parts are the same size. Take away the numerators. The denominator stays 8.",
+   "The parts are the same size. Subtract the numerators. The denominator stays 8.",
    "So 5 − 2 = 3: 5 eighths − 2 eighths = 3 eighths."
   ],
   "why": "The parts are all eighths. We take some away, and the denominator stays 8.",
   "say": [
    "Eighths stay eighths.",
-   "I take away the numerators.",
+   "I subtract the numerators.",
    "The denominator stays 8."
   ],
   "answer": "3 eighths (3/8)"

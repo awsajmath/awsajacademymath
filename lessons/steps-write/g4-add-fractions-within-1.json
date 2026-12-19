@@ -47,7 +47,7 @@
   "answer": "20 ÷ 5 = 4."
  },
  "pre-1": {
-  "goal": "We find: 2 sixths + 1 sixth.",
+  "goal": "We find: 2/6 + 1/6.",
   "steps": [
    "Shade 2 sixths and then 1 sixth more on a bar of 6 equal parts.",
    "The parts are the same size. Add the numerators. The denominator stays 6.",
@@ -291,7 +291,7 @@
    "The parts are not the same size. Split each fourth into 2.",
    "1/4 = 2/8. Now both are eighths.",
    "Add the numerators. The denominator stays 8.",
-   "So 2/8 + 5/8 = 7/8."
+   "So 2/8 + 5/8 = 7/8. The total is 7/8 liter."
   ],
   "why": "We can only add parts of the same size. We change to one size first.",
   "say": [

@@ -249,7 +249,7 @@
   "steps": [
    "Shade 1 half and then 1 half more on a bar of 2 equal parts.",
    "The parts are the same size. Add the numerators. The denominator stays 2.",
-   "The bar is full.",
+   "Look at the bar. Is it full?",
    "So 1 + 1 = 2: 1 half + 1 half = 2 halves = 1."
   ],
   "why": "The parts are all halves. We count them, and the denominator stays 2. 2 halves make 1 whole.",

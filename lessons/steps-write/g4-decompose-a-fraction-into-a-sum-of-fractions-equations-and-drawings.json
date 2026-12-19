@@ -58,7 +58,7 @@
    "The denominator stays 6.",
    "More than 1 way is right."
   ],
-  "answer": "4/6 = 1/6 + 3/6 and 4/6 = 1/6 + 1/6 + 2/6 (other sums of sixths that make 4/6 are also right)",
+  "answer": "For example 4/6 = 1/6 + 3/6 and 4/6 = 2/6 + 2/6 (other sums of sixths that make 4/6 are also right)",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
  },
  "ido-0": {

@@ -103,13 +103,13 @@
   "goal": "We find: 9 tenths − 3 tenths.",
   "steps": [
    "Shade 9 tenths on a bar of 10 equal parts. Cross out 3 tenths.",
-   "The parts are the same size. Take away the numerators. The denominator stays 10.",
+   "The parts are the same size. Subtract the numerators. The denominator stays 10.",
    "So 9 − 3 = 6: 9 tenths − 3 tenths = 6 tenths."
   ],
   "why": "The parts are all tenths. We take some away, and the denominator stays 10.",
   "say": [
    "Tenths stay tenths.",
-   "I take away the numerators.",
+   "I subtract the numerators.",
    "The denominator stays 10."
   ],
   "answer": "6 tenths"
