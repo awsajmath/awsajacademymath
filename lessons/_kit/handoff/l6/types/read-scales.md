@@ -5,7 +5,7 @@
 ## Rules
 - Only single-scale reading and "find what each interval is worth" problems, read from the card's own picture: a kitchen scale dial, a measuring jug or beaker (also an empty one, for the interval only), a thermometer (standing up or lying down, red bar or arrow), or a straight scale with an arrow (also the bare number scales of "Use scales"). 2 scales on one card are left to compare-measures (Tim's two-scale picture).
 - Method: 2 labeled marks (the card's own sum where the card divides, e.g. 1,000 ÷ 4 from 0 to 1 L), the small steps between them, what 1 step is worth, then count on from the last labeled mark before the pointer. Full mode splits step 1: "Find 2 labeled marks ..." / "From 20 g to 30 g there are 5 small steps."
-- What 1 step is worth: Grade 1 never divides ("5 steps make 10 g. Count in 2s: 2, 4, 6, 8, 10. Each step is 2 g."); G2 divides only when the card's own text has ÷, else counts (more than 5 steps: "Count in 100s: 100, 200, 300 ... 1,000."); G3-G4 "200 ÷ 4 = 50. Each step is 50 g."; a step of 1: "2 steps make 2 kg. Each step is 1 kg." (no 2 ÷ 2 = 1). kg/g and L/mL: "From 1 kg to 2 kg is 1,000 g." first.
+- What 1 step is worth: Grade 1 never divides ("5 steps make 10 g. Count in 2s: 2, 4, 6, 8, 10. Each step is 2 g."); G2 divides only when the card's own text has ÷, else counts (more than 5 steps: "Count in 100s: 100, 200, 300 ... 1,000."; "Count in 5s up to 20." when the list would hold the reading, as in a count from 0); G3-G4 "200 ÷ 4 = 50. Each step is 50 g."; a step of 1: "2 steps make 2 kg. Each step is 1 kg." (no 2 ÷ 2 = 1). kg/g and L/mL: "From 1 kg to 2 kg is 1,000 g." first.
 - When the card asks for the interval ("1 mark = °C", "Each interval is mL", "Line = L", "Find what each interval is worth"), its value is never said: "Share 1,000 mL into 5 equal steps. That is what 1 interval is worth." (G1: "5 steps make 10 °C. Count in equal jumps until you land on 10."); interval kind ends "Divide 200 by 5. Write what each interval is worth." (G1 counts in equal jumps).
 - Halfway is taught as halfway, never by counting past the level: between 2 labeled marks next to each other (or the 2 the card names) "The top of the water is halfway between 2 L and 4 L." / "From 2 L to 4 L is 2 L. Find half of 2 L. Add it to 2 L."; past whole steps "Count on in steps of 100 mL to the last mark before the top of the water." / "The top of the water stops halfway to the next mark. Add half of 100 mL." Picture: a gold bracket with a tick at its middle.
 - Below 0 on a thermometer: "Start at 0. The end of the red bar is to the left of 0. Count back in steps of 1 °C to the end of the red bar." with back jumps from 0 ("above" only on a standing thermometer).
@@ -27,6 +27,7 @@
 ## Fable design check fixes (19 Dec)
 - From /tmp/review-rs/REPORT.md (15 L6 faults), all fixed as in the Rules above; claims added: g1-measure-in-grams youdo-5, g1-measure-in-kilograms youdo-5 (circle), g2-measure-capacity-and-volume-in-litres-and-millilitres youdo-2, g2-measure-capacity-and-volume-in-millilitres youdo-2 (empty jug), g2-measure-mass-in-grams pre-0, g2-fractions-and-scales pre-2.
 - Mockups: wrm-l6-l5/mockups/read-scales/.
+
 
 
 
@@ -258,7 +259,7 @@
   - M: Pour water into a measuring jug. Look at the top of the water with your eyes level with it.
   - M: Find the labeled mark just below the water. Touch each small mark up to the top of the water, and count.
   - S: Find 2 labeled marks: 0 and 20 mL. From 0 to 20 mL there are 4 small steps.
-  - S: 4 steps make 20 mL. Count in 5s: 5, 10, 15, 20. Each step is 5 mL.
+  - S: 4 steps make 20 mL. Count in 5s up to 20. Each step is 5 mL.
   - S: Start at 0, the last labeled mark before the top of the water. Count on in steps of 5 mL to the top of the water.
   - S: Write the volume.
 - **exit-1** (line): Read the volume. mL
@@ -396,7 +397,7 @@
   - M: Pour water into a measuring jug. Look at the top of the water with your eyes level with it.
   - M: Find the labeled mark just below the water. Touch each small mark up to the top of the water, and count.
   - S: Find 0 at the bottom of the jug and the first labeled mark, 500 mL. From 0 to 500 mL there are 5 small steps.
-  - S: 5 steps make 500 mL. Count in 100s: 100, 200, 300, 400, 500. Each step is 100 mL.
+  - S: 5 steps make 500 mL. Count in 100s up to 500. Each step is 100 mL.
   - S: Start at 0, the bottom of the jug. Count on in steps of 100 mL to the top of the water.
   - S: Write the volume.
 - **youdo-3** (line): ★★ Write the volume. mL
